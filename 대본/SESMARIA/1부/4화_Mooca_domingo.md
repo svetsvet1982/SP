@@ -1,0 +1,483 @@
+# SESMARIA — 1부 4화
+
+## Mooca, domingo (모오카의 일요일)
+
+> **표기 전용 정보 (낭독하지 않음)**
+> - 부/화: 1부 4화 · 서사 기능: 가족 축 도입 · 숨 고르기 속 위협
+> - 배경: 일요일 오전, 상파울루 Mooca, Dona Keiko의 집 앞 → 식탁 → 부엌(Henrique와 Marcela) → 거실(Keiko의 재봉틀) → 집 앞 인도와 은색 SUV → 저녁, 현관 계단
+> - 등장인물: Henrique, Nanda(전화), Dona Keiko, Marcela, Bia, 운전자(SUV), Tatu(전화)
+> - 반영 현안: P1 (불법 감시 「Abin paralela」) · 배경: 청년 기후운동 · 독재기(1980 ABC 파업) 감시의 기억
+> - 난이도: B1+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
+> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 없음).
+> - 이번 화의 복선 설치: **F2 Dona Keiko의 낡은 재봉가위**(「천, 실, 빨랫줄까지 자른다」 → 4부 11화 밧줄 절단, 5부 12화) · Bia의 기후 시위·COP 꿈(→4부) · Marcela와의 냉전(→2부 PagLivre 대리) · Henrique 아버지가 1980년 파업 때 감시당했던 기억 · 은색 SUV
+> - 이번 화의 복선 회수: 3화 표적 1412번 Bia · 1화 Bia의 「할머니가 스토리를 더 올린다」(→위치 노출의 또 다른 통로)
+
+---
+
+## 대본
+
+### 도입 — 일요일 오전 11시, Mooca, Dona Keiko의 집 앞
+
+01. NANDA: O celular dela manda localização a cada dez minutos, tio.
+    난다: 그 애 휴대폰이 10분마다 위치를 보내, 아저씨.
+
+02. HENRIQUE: Para quem?
+    엔히키: 누구한테?
+
+03. NANDA: Para o mesmo servidor da Lumen. Igualzinho ao teu.
+    난다: 루멘이랑 같은 서버로. 아저씨 거랑 똑같이.
+
+04. HENRIQUE: Dá para cortar?
+    엔히키: 끊을 수 있어?
+
+05. NANDA: Dá. Troca o chip, joga o aparelho no rio.
+    난다: 되지. 칩 바꾸고, 기계는 강에 던져.
+
+06. HENRIQUE: E eles percebem na hora que a gente sabe.
+    엔히키: 그럼 우리가 안다는 걸 그쪽이 바로 눈치채겠지.
+
+07. NANDA: Positivo, como diz teu taxista. Ou deixa ligado e a gente olha quem olha.
+    난다: 아저씨 택시기사 말대로 '확인'. 아니면 켜 두고 누가 보는지 우리가 봐.
+
+08. HENRIQUE: Deixa ligado. Por enquanto.
+    엔히키: 켜 둬. 당분간.
+
+09. NANDA: Tio. Tu vai contar pra ela?
+    난다: 아저씨. 그 애한테 말할 거야?
+
+10. HENRIQUE: Contar o quê? Que o pai dela leu o rastro dela num servidor?
+    엔히키: 뭘? 아빠가 서버에서 자기 발자국을 읽었다고?
+
+11. NANDA: Que tem gente seguindo ela. Ela tem dezessete, não sete.
+    난다: 누가 걔를 쫓고 있다고. 걔 열일곱이지, 일곱 살이 아니잖아.
+
+12. HENRIQUE: Hoje é domingo. Domingo, na minha família, ninguém conta nada.
+    엔히키: 오늘은 일요일이야. 우리 집에선 일요일엔 아무도 아무 말 안 해.
+
+13. NANDA: Que família estranha. Bom almoço, tio.
+    난다: 이상한 가족이네. 점심 맛있게 먹어, 아저씨.
+
+14. KEIKO: Henrique! Ara, chegou cedo. Milagre de domingo.
+    케이코: 엔히키! 어머, 일찍 왔네. 일요일의 기적이다.
+
+15. HENRIQUE: Oi, mãe. Trouxe o sorvete. O de flocos.
+    엔히키: 엄마. 아이스크림 사 왔어요. 초코칩으로.
+
+### 장면 1 — Dona Keiko의 식탁
+
+16. KEIKO: Senta, senta. Hoje tem macarronada e tempurá. Mooca e Japão.
+    케이코: 앉아, 앉아. 오늘은 마카로나다랑 덴푸라야. 모오카랑 일본이지.
+
+17. BIA: Oi, pai. Você está com cara de quem não dormiu.
+    비아: 아빠 안녕. 잠 한숨도 못 잔 얼굴이네.
+
+18. HENRIQUE: Dormi três horas. É o meu normal.
+    엔히키: 세 시간 잤어. 아빠한텐 평소야.
+
+19. MARCELA: O normal dele é péssimo. Oi, Henrique.
+    마르셀라: 저 사람 평소가 최악이지. 안녕, 엔히키.
+
+20. HENRIQUE: Oi, Marcela. Bonito o casaco.
+    엔히키: 안녕, 마르셀라. 코트 예쁘네.
+
+21. MARCELA: Ele elogia quando quer alguma coisa. Anota, Bia.
+    마르셀라: 저 사람은 뭘 원할 때 칭찬해. 적어 둬, 비아.
+
+22. BIA: Mãe, sério? Domingo de paz, combinado?
+    비아: 엄마, 진짜? 평화로운 일요일이라며?
+
+23. KEIKO: Itadakimasu. E ninguém briga na minha mesa.
+    케이코: 잘 먹겠습니다. 그리고 내 식탁에선 아무도 싸우지 마.
+
+24. HENRIQUE: E o ato de ontem, filha? Na Paulista?
+    엔히키: 어제 집회는 어땠어, 딸? 파울리스타.
+
+25. BIA: Foi incrível, pai. Tipo assim, umas cinco mil pessoas.
+    비아: 대박이었어, 아빠. 그러니까, 한 오천 명쯤.
+
+26. HENRIQUE: Você foi com a Júlia?
+    엔히키: 줄리아랑 같이 갔어?
+
+27. BIA: Fui. E com o pessoal do grêmio.
+    비아: 응. 학생회 애들이랑도.
+
+28. HENRIQUE: Voltaram como? De metrô?
+    엔히키: 어떻게 돌아왔어? 지하철?
+
+29. BIA: De metrô até a Consolação. Depois a pé.
+    비아: 콘솔라상까지 지하철. 그다음엔 걸어서.
+
+30. HENRIQUE: Pela Angélica ou pela Augusta?
+    엔히키: 안젤리카 길로, 아니면 아우구스타 길로?
+
+31. BIA: Pai. Você está me interrogando?
+    비아: 아빠. 지금 나 심문하는 거야?
+
+32. MARCELA: Ele interroga todo mundo. Até no altar ele perguntou do padre.
+    마르셀라: 저 사람은 다 심문해. 결혼식 제단에서도 신부님 신상을 물었다니까.
+
+33. KEIKO: É verdade. Eu estava lá. Que vergonha, nossa.
+    케이코: 맞아. 나도 거기 있었어. 창피해라, 세상에.
+
+34. HENRIQUE: O padre tinha sotaque de Portugal e dizia que era baiano.
+    엔히키: 그 신부님 포르투갈 억양인데 바이아 사람이라고 했거든요.
+
+35. BIA: E aí? Ele era o quê?
+    비아: 그래서? 뭐였는데?
+
+36. HENRIQUE: Português. Mentiu para parecer simpático.
+    엔히키: 포르투갈 사람. 친근해 보이려고 거짓말한 거지.
+
+37. BIA: Tipo, quem liga, pai?
+    비아: 그러니까, 그게 무슨 상관인데, 아빠?
+
+38. HENRIQUE: Ninguém. Por isso eu reparo.
+    엔히키: 아무도 상관 안 하지. 그래서 아빠가 보는 거야.
+
+39. KEIKO: A Bia vai para Brasília em novembro. Conta para ele, Bia.
+    케이코: 비아가 11월에 브라질리아 간대. 아빠한테 말해, 비아.
+
+40. HENRIQUE: Brasília?
+    엔히키: 브라질리아?
+
+41. BIA: Encontro de jovens do clima. Talvez eu vá para a COP, em Belém.
+    비아: 청소년 기후 모임. 어쩌면 벨렝 COP에도 갈지 몰라.
+
+42. MARCELA: Talvez. Depois do vestibular. Sem negociação.
+    마르셀라: 어쩌면. 수능 끝나고. 협상 없음.
+
+43. BIA: A mãe acha que o planeta espera o vestibular.
+    비아: 엄마는 지구가 수능을 기다려 줄 줄 알아.
+
+44. HENRIQUE: O planeta espera. O vestibular, não.
+    엔히키: 지구는 기다려 줘. 수능은 안 기다려 주고.
+
+45. BIA: Que milagre. Vocês dois concordando.
+    비아: 웬일이래. 두 사람이 의견이 맞다니.
+
+46. KEIKO: Bia, a vó postou tua foto do ato. Ficou linda.
+    케이코: 비아, 할머니가 네 집회 사진 올렸어. 예쁘게 나왔더라.
+
+47. HENRIQUE: Postou onde, mãe?
+    엔히키: 어디에 올리셨어요, 엄마?
+
+48. KEIKO: No Instagram. Com a localização. Para as amigas da igreja verem.
+    케이코: 인스타그램에. 위치도 같이. 교회 친구들 보라고.
+
+49. HENRIQUE: Mãe. Tira a localização. Por favor.
+    엔히키: 엄마. 위치 지워 주세요. 제발요.
+
+50. KEIKO: Ara. Por quê? Todo mundo põe.
+    케이코: 어머. 왜? 다들 올리는데.
+
+### 장면 2 — 부엌(Henrique와 Marcela) → 거실, 재봉틀 앞(Keiko와 Bia)
+
+51. MARCELA: O que está acontecendo, Henrique?
+    마르셀라: 무슨 일이야, 엔히키?
+
+52. HENRIQUE: Nada. Eu estou lavando a louça.
+    엔히키: 아무 일도. 설거지하고 있잖아.
+
+53. MARCELA: Você nunca lava a louça. Fala.
+    마르셀라: 당신 설거지 한 번도 안 하잖아. 말해.
+
+54. HENRIQUE: Quero que a Bia durma aqui na mãe esta semana.
+    엔히키: 비아가 이번 주는 엄마 집에서 잤으면 해.
+
+55. MARCELA: Aqui? Por quê? A escola é em Higienópolis.
+    마르셀라: 여기서? 왜? 학교는 이지에노폴리스인데.
+
+56. HENRIQUE: Eu levo e busco. Todo dia.
+    엔히키: 내가 데려다주고 데려올게. 매일.
+
+57. MARCELA: Você? Você não buscava nem quando morava com a gente.
+    마르셀라: 당신이? 같이 살 때도 안 데리러 갔잖아.
+
+58. HENRIQUE: Agora eu busco.
+    엔히키: 이젠 데리러 가.
+
+59. MARCELA: Isso tem a ver com o Renato?
+    마르셀라: 헤나투랑 관련 있는 거야?
+
+60. HENRIQUE: Quem te falou do Renato?
+    엔히키: 헤나투 얘기는 누가 했어?
+
+61. MARCELA: O jornal, Henrique. Ex-agente cai do sétimo andar. Eu sei ler.
+    마르셀라: 신문이, 엔히키. 전직 요원 7층에서 추락. 나도 글 읽을 줄 알아.
+
+62. HENRIQUE: Tem a ver com prudência.
+    엔히키: 조심하자는 거야.
+
+63. MARCELA: Prudência é palavra de advogado. Eu sou a advogada aqui.
+    마르셀라: 조심은 변호사 단어야. 여기 변호사는 나고.
+
+64. HENRIQUE: Então como advogada: aceita sem perguntar.
+    엔히키: 그럼 변호사로서, 묻지 말고 받아들여.
+
+65. MARCELA: Como advogada, eu nunca aceito nada sem perguntar.
+    마르셀라: 변호사로서, 난 묻지 않고는 아무것도 안 받아들여.
+
+66. HENRIQUE: ...
+    엔히키: ……
+
+67. MARCELA: Viu? Sempre assim. Você fica quieto e eu pago a conta.
+    마르셀라: 봐. 늘 이래. 당신은 입 다물고, 계산은 내가 하지.
+
+68. HENRIQUE: Que conta?
+    엔히키: 무슨 계산?
+
+69. MARCELA: Quem paga a conta, Henrique? Essa frase é sua, não é?
+    마르셀라: 계산은 누가 하지, 엔히키? 그거 당신 말 아니었어?
+
+70. HENRIQUE: É.
+    엔히키: 맞아.
+
+71. MARCELA: Fui eu. Por doze anos. Medo, silêncio, viagem sem explicação.
+    마르셀라: 나였어. 12년 동안. 두려움, 침묵, 설명 없는 출장.
+
+72. HENRIQUE: Três dias. É só o que eu peço.
+    엔히키: 사흘. 그것만 부탁할게.
+
+73. MARCELA: Três dias. Depois você me explica tudo. Ou eu falo com um juiz.
+    마르셀라: 사흘. 그다음엔 전부 설명해. 아니면 판사한테 갈 거야.
+
+74. BIA: Vó, essa tesoura é mais velha que o pai?
+    비아: 할머니, 이 가위 아빠보다 나이 많아?
+
+75. KEIKO: Muito mais. Comprei em 1975, no Bom Retiro. Primeiro salário.
+    케이코: 훨씬 많지. 1975년에 봉헤치루에서 샀어. 첫 월급으로.
+
+76. BIA: Primeiro salário numa tesoura? Tipo, sério?
+    비아: 첫 월급으로 가위를? 그러니까, 진짜?
+
+77. KEIKO: Costureira sem tesoura boa não come. Segura o pano, Bia.
+    케이코: 재봉사가 좋은 가위 없으면 밥 못 먹어. 천 잡아, 비아.
+
+78. BIA: "Não existe planeta B". Ficou torto, vó.
+    비아: "B 행성은 없다". 삐뚤어졌어, 할머니.
+
+79. KEIKO: Torto, mas firme. Igual o teu pai.
+    케이코: 삐뚤어도 튼튼해. 네 아빠처럼.
+
+80. BIA: Ela corta tudo, né? Até esse tecido grosso.
+    비아: 이거 다 자르네? 이렇게 두꺼운 천도.
+
+81. KEIKO: Corta pano, linha, até corda de varal. Nunca afiei.
+    케이코: 천, 실, 빨랫줄까지 잘라. 한 번도 안 갈았어.
+
+82. BIA: Nunca? Em cinquenta anos?
+    비아: 한 번도? 50년 동안?
+
+83. KEIKO: Coisa boa não precisa de conserto. Precisa de cuidado.
+    케이코: 좋은 물건은 고칠 필요 없어. 아껴 주면 돼.
+
+84. BIA: Vó, você está falando da tesoura ou do pai?
+    비아: 할머니, 가위 얘기야 아빠 얘기야?
+
+85. KEIKO: Ara. Esperta demais, essa menina.
+    케이코: 어머. 너무 똑똑하다, 이 아이.
+
+### 절정 — 오후 2시, 거실 창가 → 집 앞 인도
+
+86. HENRIQUE: Mãe, aquele carro prata. Está aí há quanto tempo?
+    엔히키: 엄마, 저 은색 차요. 저기 얼마나 있었어요?
+
+87. KEIKO: Qual? O grandão? Desde antes de você chegar.
+    케이코: 어떤 거? 저 큰 거? 너 오기 전부터.
+
+88. HENRIQUE: Alguém desceu?
+    엔히키: 누가 내렸어요?
+
+89. KEIKO: Ninguém. Deve ser visita da dona Teresa.
+    케이코: 아무도. 테레자 아주머니네 손님인가 보지.
+
+90. HENRIQUE: A dona Teresa recebe visita de SUV blindado?
+    엔히키: 테레자 아주머니가 방탄 SUV 손님을 받아요?
+
+91. KEIKO: Nossa. Como você sabe que é blindado?
+    케이코: 세상에. 방탄인 건 어떻게 알아?
+
+92. HENRIQUE: O vidro. E o carro está baixo demais atrás.
+    엔히키: 유리 보면 알아요. 그리고 뒤가 너무 내려앉았어요.
+
+93. MARCELA: Henrique, aonde você vai?
+    마르셀라: 엔히키, 어디 가?
+
+94. HENRIQUE: Comprar pão. Ninguém sai de casa. Ninguém.
+    엔히키: 빵 사러. 아무도 집 밖으로 나오지 마. 아무도.
+
+95. MARCELA: Domingo, duas da tarde, você vai comprar pão?
+    마르셀라: 일요일 오후 2시에 빵을 사러 간다고?
+
+96. HENRIQUE: Boa tarde. Está perdido, amigo?
+    엔히키: 안녕하세요. 길 잃으셨어요?
+
+97. MOTORISTA: Não.
+    운전자: 아니요.
+
+98. HENRIQUE: Esperando alguém?
+    엔히키: 누구 기다리세요?
+
+99. MOTORISTA: Uber.
+    운전자: 우버요.
+
+100. HENRIQUE: Uber de SUV blindado, na Mooca, há três horas? Paciência rara.
+     엔히키: 방탄 SUV 우버가 모오카에서 세 시간째? 드문 인내심이네요.
+
+101. MOTORISTA: O senhor precisa de alguma coisa?
+     운전자: 뭐 필요한 거 있으세요?
+
+102. HENRIQUE: Preciso. Diga a quem te mandou que eu vi.
+     엔히키: 있죠. 보낸 사람한테 내가 봤다고 전해요.
+
+103. MOTORISTA: Não sei do que o senhor está falando.
+     운전자: 무슨 말씀인지 모르겠는데요.
+
+104. HENRIQUE: Então diga que um desconhecido falou bobagem. Eles vão entender.
+     엔히키: 그럼 모르는 사람이 헛소리했다고 전해요. 알아들을 거예요.
+
+105. MOTORISTA: Boa tarde.
+     운전자: 안녕히 계세요.
+
+106. BIA: Pai! Quem era?
+     비아: 아빠! 누구였어?
+
+107. HENRIQUE: Bia! Eu falei para ninguém sair. Entra.
+     엔히키: 비아! 아무도 나오지 말라고 했잖아. 들어가.
+
+108. BIA: Não. Ele foi embora. Quem era aquele cara?
+     비아: 싫어. 갔잖아. 저 사람 누구였는데?
+
+109. HENRIQUE: Um motorista perdido.
+     엔히키: 길 잃은 운전자.
+
+110. BIA: Você não grita com motorista perdido. Você nunca grita.
+     비아: 아빠는 길 잃은 운전자한테 소리 안 질러. 아빠는 소리를 아예 안 지르잖아.
+
+111. HENRIQUE: Eu não gritei.
+     엔히키: 소리 안 질렀어.
+
+112. BIA: Gritou comigo. Agora. Na rua.
+     비아: 나한테 질렀어. 방금. 길에서.
+
+113. MARCELA: Bia, entra. Henrique, agora você fala. Na frente dela.
+     마르셀라: 비아, 들어가. 엔히키, 이제 말해. 얘 앞에서.
+
+114. HENRIQUE: Aqui, não.
+     엔히키: 여기선 안 돼.
+
+115. MARCELA: Aqui, sim. Ou você fala, ou não chega mais perto dela.
+     마르셀라: 여기서 해. 말하든지, 아니면 다시는 얘 근처에 오지 마.
+
+116. BIA: Mãe!
+     비아: 엄마!
+
+117. MARCELA: É sério, Bia. Seu pai tem um minuto.
+     마르셀라: 진지해, 비아. 네 아빠한테 1분 줄게.
+
+118. HENRIQUE: ...
+     엔히키: ……
+
+119. MARCELA: Cinquenta segundos.
+     마르셀라: 50초.
+
+120. HENRIQUE: Um amigo morreu. Ele tinha medo de umas pessoas.
+     엔히키: 친구가 죽었어. 어떤 사람들을 무서워했어.
+
+121. BIA: E agora essas pessoas estão aqui? Na casa da vó?
+     비아: 그럼 지금 그 사람들이 여기 있어? 할머니 집에?
+
+122. HENRIQUE: Talvez. Talvez estejam só olhando. Olhar não é fazer.
+     엔히키: 어쩌면. 그냥 보고만 있는 걸지도. 보는 거랑 하는 건 달라.
+
+123. MARCELA: Olhando a nossa filha?
+     마르셀라: 우리 딸을 보고 있다고?
+
+124. HENRIQUE: Olhando a mim. Ela está perto de mim. Por isso, três dias.
+     엔히키: 나를 보는 거야. 얘가 내 곁에 있으니까. 그래서 사흘이야.
+
+125. BIA: Pai... você está mentindo um pouco, né? Só um pouco.
+     비아: 아빠…… 조금 거짓말하고 있지? 아주 조금.
+
+### 마무리 — 저녁 7시, Dona Keiko의 집 현관 계단
+
+126. KEIKO: Senta aqui, filho. Trouxe chá.
+     케이코: 여기 앉아, 아들. 차 가져왔어.
+
+127. HENRIQUE: Obrigado, mãe. Elas foram?
+     엔히키: 고마워요, 엄마. 둘은 갔어요?
+
+128. KEIKO: A Marcela foi. A Bia fica. Dormiu no sofá, com o celular na mão.
+     케이코: 마르셀라는 갔어. 비아는 남고. 휴대폰 쥔 채로 소파에서 잠들었어.
+
+129. HENRIQUE: Com o celular.
+     엔히키: 휴대폰을 쥔 채로요.
+
+130. KEIKO: Tirei a localização do Instagram. Não sei por quê, mas tirei.
+     케이코: 인스타그램 위치 지웠어. 왜인지는 모르지만, 지웠어.
+
+131. HENRIQUE: Obrigado.
+     엔히키: 고마워요.
+
+132. KEIKO: Teu pai também ficava assim. Na janela. Em 1980.
+     케이코: 네 아빠도 그랬어. 창가에서. 1980년에.
+
+133. HENRIQUE: Na greve do ABC?
+     엔히키: ABC 파업 때요?
+
+134. KEIKO: Tinha um Opala parado aí na frente. Três semanas.
+     케이코: 저 앞에 오팔라 한 대가 서 있었어. 3주 동안.
+
+135. HENRIQUE: E o que ele fazia?
+     엔히키: 그래서 아빠는 어떻게 했어요?
+
+136. KEIKO: Levava café para o motorista. Todo dia. Com bolacha.
+     케이코: 그 운전사한테 커피를 갖다줬어. 매일. 과자랑 같이.
+
+137. HENRIQUE: Café para o homem que vigiava a casa?
+     엔히키: 집을 감시하던 사람한테 커피를요?
+
+138. KEIKO: Ele dizia: "Quem vigia também tem mãe, Keiko."
+     케이코: 그이가 그랬지. "감시하는 사람도 엄마가 있어, 케이코."
+
+139. HENRIQUE: E o Opala foi embora?
+     엔히키: 그래서 그 오팔라는 갔어요?
+
+140. KEIKO: Foi. Depois levaram o teu pai por dois dias. Voltou magro.
+     케이코: 갔지. 그다음에 네 아빠를 이틀 동안 끌고 갔어. 말라서 돌아왔지.
+
+141. HENRIQUE: Você nunca me contou isso.
+     엔히키: 그 얘기 한 번도 안 해 주셨잖아요.
+
+142. KEIKO: Domingo, na nossa família, ninguém conta nada. Você aprendeu comigo.
+     케이코: 우리 집에선 일요일엔 아무도 아무 말 안 해. 너도 나한테 배웠잖니.
+
+143. HENRIQUE: ...
+     엔히키: ……
+
+144. KEIKO: Teu telefone. Atende. Eu vou ver a Bia.
+     케이코: 전화 왔다. 받아. 난 비아 보러 갈게.
+
+145. TATU: Chefe. Puxei a placa do SUV. Notícia boa e notícia ruim.
+     타투: 대장. SUV 번호판 조회했어요. 좋은 소식이랑 나쁜 소식 있어요.
+
+146. HENRIQUE: A boa.
+     엔히키: 좋은 거부터.
+
+147. TATU: A boa é que o carro é legal. Documento em dia, imposto pago.
+     타투: 좋은 건 차가 합법이라는 거. 서류 멀쩡하고, 세금도 냈고.
+
+148. HENRIQUE: E a ruim?
+     엔히키: 나쁜 건?
+
+149. TATU: A placa é de uma empresa de fachada. Sem funcionário, sem telefone.
+     타투: 번호판이 유령 회사 거예요. 직원도 없고, 전화도 없고.
+
+150. TATU: Endereço: Setor Militar Urbano. Do lado do Quartel-General do Exército, chefe.
+     타투: 주소는 세토르 밀리타르 우르바누. 육군 사령부 바로 옆이에요, 대장.
+
+---
+
+## 다음 화 예고
+
+1부 5화 — «Fonte humana» — 명단 속 기자 Luísa Ferraz에게 Henrique가 접근한다. 이비라푸에라 공원, 감시를 피하는 동선 위에서 시작된 대화. 그녀는 그를 「araponga」라 부르며 경멸하지만, 홍수로 집을 잃은 기자에게도 지켜야 할 것과 팔아야 할 것이 있다. 서로의 패를 반쯤 보인 다음 날 아침, 나쁜 소식이 먼저 도착한다.

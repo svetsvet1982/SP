@@ -1,0 +1,482 @@
+# SESMARIA — 3부 2화
+
+## Embaixada (대사관)
+
+> **표기 전용 정보 (낭독하지 않음)**
+> - 부/화: 3부 2화 · 서사 기능: 외교 무대 진입
+> - 배경: 브라질리아 Lago Sul, 미국 대사관저 정원 리셉션(7월 17일 저녁) → 같은 밤, 리셉션 홀 구석 → 밤 10시, Pontão do Lago Sul의 바 → 자정 무렵, Ponte JK 위 Jack의 차 → 새벽 1시, Tatu의 택시
+> - 등장인물: Helena Saraiva(외무부 참사관), Grant(미 대사관 정무 공사참사관), Henrique, Jack, Garçom(웨이터), Tatu, Nanda(전화)
+> - 반영 현안: P6 (관세 협상 채널의 붕괴) · P13 (Pix와 디지털 주권) · P7 (핵심광물 — 다음 화 예고)
+> - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
+> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 2회: 58·144번 턴).
+> - 이번 화의 복선 설치: Helena Saraiva 첫 등장(2014 월드컵 보안 연락관 시절 Henrique와의 인연) · 「Com todo o respeito」(외교 화법 반복 장치) · Serra Dourada의 이름 첫 언급(→3부 3화) · Farol식 4분 간격 핑(→3부 11화)
+
+---
+
+## 대본
+
+### 도입 — Lago Sul, 미국 대사관저 정원, 7월 17일 저녁 7시
+
+01. HELENA: Com todo o respeito, senhor Grant. Carta não é negociação.
+    엘레나: 외람되지만, 그랜트 씨. 서한은 협상이 아니에요.
+
+02. GRANT: Com todo o respeito, conselheira. A carta é um convite ao diálogo.
+    그랜트: 외람되지만, 참사관님. 그 서한은 대화로의 초대입니다.
+
+03. HELENA: Um convite com data de execução. Primeiro de agosto.
+    엘레나: 집행 날짜가 박힌 초대장이네요. 8월 1일.
+
+04. GRANT: Datas ajudam a concentrar a mente. É uma expressão nossa.
+    그랜트: 날짜는 정신을 집중시켜 주죠. 우리 쪽 표현입니다.
+
+05. HELENA: A nossa expressão é outra. "Faca no pescoço não é conversa."
+    엘레나: 우리 쪽 표현은 달라요. "목에 칼 대고 하는 건 대화가 아니다."
+
+06. GRANT: O Itamaraty pediu reunião técnica. Nós aceitamos. Isso é diálogo.
+    그랜트: 외무부가 실무 회의를 요청했고 우리가 수락했습니다. 그게 대화죠.
+
+07. HELENA: Aceitaram e cancelaram duas vezes. Com uma hora de antecedência.
+    엘레나: 수락하고 두 번 취소했죠. 한 시간 전에.
+
+08. GRANT: Agenda de Washington, conselheira. Não depende de mim.
+    그랜트: 워싱턴 일정 때문입니다, 참사관님. 제 소관이 아니에요.
+
+09. HELENA: Então de quem depende? Me dê um nome e eu ligo.
+    엘레나: 그럼 누구 소관인데요? 이름을 주시면 제가 전화하죠.
+
+10. GRANT: A senhora sabe que eu não posso fazer isso.
+    그랜트: 제가 그럴 수 없다는 걸 아시잖아요.
+
+11. HELENA: Eu sei. Só queria ouvir o senhor dizer.
+    엘레나: 알아요. 직접 듣고 싶었을 뿐이에요.
+
+12. GRANT: Aproveite a festa. O vinho é californiano. Sem tarifa.
+    그랜트: 파티 즐기세요. 와인은 캘리포니아산입니다. 관세 없이.
+
+13. HELENA: Muito gentil. Garçom, uma água, por favor.
+    엘레나: 친절하시네요. 웨이터, 물 한 잔 부탁해요.
+
+14. GARÇOM: Com gás ou sem gás, senhora?
+    웨이터: 탄산수요, 일반 물이요, 손님?
+
+15. HELENA: Sem gás. E... meu Deus. Henrique Prado. Na casa do embaixador americano?
+    엘레나: 일반 물로요. 그리고…… 세상에. 엔히키 프라두. 미국 대사 관저에?
+
+### 장면 1 — 같은 밤, 리셉션 홀 구석
+
+16. HENRIQUE: Boa noite, Helena. Você não mudou nada.
+    엔히키: 안녕, 엘레나. 하나도 안 변했네.
+
+17. HELENA: Mudei, sim. Agora eu sou conselheira. E você é notícia.
+    엘레나: 변했어. 이젠 참사관이고. 넌 뉴스거리가 됐고.
+
+18. HENRIQUE: Notícia velha. Ninguém lembra de araponga depois de uma semana.
+    엔히키: 지난 뉴스야. 스파이는 일주일 지나면 아무도 기억 안 해.
+
+19. HELENA: Eu lembro. Copa de 2014. Você dormia na sala de crise.
+    엘레나: 난 기억해. 2014년 월드컵. 넌 위기상황실에서 잤잖아.
+
+20. HENRIQUE: E você trazia café da Esplanada às quatro da manhã.
+    엔히키: 넌 새벽 4시에 에스플라나다에서 커피를 가져왔고.
+
+21. HELENA: Café horrível. Mas era o único aberto.
+    엘레나: 끔찍한 커피였지. 근데 문 연 데가 거기뿐이었어.
+
+22. HENRIQUE: Era o melhor café da minha vida. Sete a um, lembra?
+    엔히키: 내 인생 최고의 커피였어. 7대 1, 기억나?
+
+23. HELENA: Não me lembra disso. Quem te convidou aqui?
+    엘레나: 그 얘긴 꺼내지 마. 누가 널 여기 초대했어?
+
+24. HENRIQUE: Um adido comercial. Muito simpático. Gosta de parmegiana.
+    엔히키: 상무관 한 사람. 아주 싹싹해. 파르메지아나를 좋아하고.
+
+25. HELENA: Halvorsen.
+    엘레나: 할보르센.
+
+26. HENRIQUE: Você conhece?
+    엔히키: 알아?
+
+27. HELENA: Todo mundo conhece. Ninguém sabe o que ele faz.
+    엘레나: 다들 알지. 그가 뭘 하는지 아는 사람은 없지만.
+
+28. HENRIQUE: Ele diz que vende soja americana.
+    엔히키: 본인 말로는 미국 콩을 판대.
+
+29. HELENA: Ele nunca falou de soja numa reunião. Nem uma vez.
+    엘레나: 회의에서 콩 얘기를 한 적이 없어. 단 한 번도.
+
+30. HENRIQUE: Do que ele fala?
+    엔히키: 그럼 무슨 얘길 하는데?
+
+31. HELENA: De pessoas. Quem manda, quem obedece, quem está cansado.
+    엘레나: 사람들. 누가 명령하고, 누가 따르고, 누가 지쳤는지.
+
+32. HENRIQUE: Isso é trabalho de inteligência, não de comércio.
+    엔히키: 그건 정보 업무지, 무역 업무가 아니잖아.
+
+33. HELENA: Com todo o respeito, Henrique. Hoje é a mesma coisa.
+    엘레나: 외람되지만, 엔히키. 요즘은 그게 같은 거야.
+
+34. HENRIQUE: Você está aqui oficialmente?
+    엔히키: 여기 공식적으로 온 거야?
+
+35. HELENA: Estou aqui para sorrir. Oficialmente.
+    엘레나: 웃으러 왔어. 공식적으로.
+
+36. HENRIQUE: E extraoficialmente?
+    엔히키: 비공식적으로는?
+
+37. HELENA: Para ver quem sorri de volta. E quem desvia o olho.
+    엘레나: 누가 마주 웃는지, 누가 눈을 피하는지 보러.
+
+38. HENRIQUE: Quem desviou?
+    엔히키: 누가 피했는데?
+
+39. HELENA: Três empresários do agro. Um deputado da base. E você.
+    엘레나: 농업계 기업인 셋. 여당 의원 하나. 그리고 너.
+
+40. HENRIQUE: Eu não desviei.
+    엔히키: 난 안 피했어.
+
+41. HELENA: Desviou quando o Halvorsen entrou. Você olhou para a porta.
+    엘레나: 할보르센이 들어올 때 피했어. 넌 문 쪽을 봤지.
+
+42. HENRIQUE: Velho hábito. Eu conto as saídas.
+    엔히키: 옛 버릇이야. 출구를 세거든.
+
+43. HELENA: Quantas?
+    엘레나: 몇 개야?
+
+44. HENRIQUE: Quatro. E dois seguranças que não são da embaixada.
+    엔히키: 네 개. 그리고 대사관 소속이 아닌 경호원 둘.
+
+45. HELENA: São de quem?
+    엘레나: 누구 소속인데?
+
+46. HENRIQUE: Sapato brasileiro. Corte de cabelo de quartel. Te dizem alguma coisa?
+    엔히키: 브라질 구두. 군대식 머리. 뭐 떠오르는 거 있어?
+
+47. HELENA: Me dizem que eu preciso sair daqui. Agora.
+    엘레나: 지금 당장 여기서 나가야 한다는 거.
+
+48. HENRIQUE: Pontão do Lago Sul. Daqui a uma hora?
+    엔히키: 폰탕 두 라구 술. 한 시간 뒤에?
+
+49. HELENA: Não. Uma hora e meia. Se eu sair junto com você, viro notícia também.
+    엘레나: 아니. 한 시간 반 뒤. 너랑 같이 나가면 나도 뉴스거리 돼.
+
+50. HENRIQUE: Com todo o respeito, conselheira. Boa festa.
+    엔히키: 외람되지만, 참사관님. 즐거운 파티 되세요.
+
+### 장면 2 — 밤 10시, Pontão do Lago Sul, 호숫가 바
+
+51. HELENA: Desliga o celular. Não, melhor: deixa no carro.
+    엘레나: 휴대폰 꺼. 아니, 그보다 차에 두고 와.
+
+52. HENRIQUE: Já deixei. E o seu?
+    엔히키: 벌써 두고 왔어. 네 건?
+
+53. HELENA: O meu é do ministério. Eu não posso desligar. Regra.
+    엘레나: 내 건 부처 지급폰이야. 끌 수 없어. 규정이야.
+
+54. HENRIQUE: Então fala baixo. E de costas para o lago.
+    엔히키: 그럼 작게 말해. 호수를 등지고.
+
+55. HELENA: Você continua paranoico.
+    엘레나: 여전히 편집증이네.
+
+56. HENRIQUE: Eu continuo vivo. É quase a mesma coisa.
+    엔히키: 여전히 살아 있지. 거의 같은 거야.
+
+57. HELENA: Eu vou te contar o que não está nos jornais. Uma vez só.
+    엘레나: 신문에 안 나온 걸 말해 줄게. 딱 한 번만.
+
+58. HELENA: (lendo) "Nota reservada. A delegação americana conhecia a nossa proposta antes da reunião. Palavra por palavra. Inclusive os números que não foram enviados."
+    엘레나: (읽으며) "대외비 메모. 미국 대표단은 회의 전에 우리 제안을 알고 있었다. 한 글자도 틀림없이. 발송하지도 않은 수치까지."
+
+59. HENRIQUE: Quem escreveu essa nota?
+    엔히키: 그 메모 누가 썼어?
+
+60. HELENA: Eu. Na semana passada. Para o secretário-geral.
+    엘레나: 내가. 지난주에. 사무총장한테.
+
+61. HENRIQUE: E o que ele respondeu?
+    엔히키: 뭐라고 답했어?
+
+62. HELENA: Nada. Três dias depois, eu fui tirada da equipe de negociação.
+    엘레나: 아무 말도. 사흘 뒤 난 협상팀에서 빠졌고.
+
+63. HENRIQUE: Por falar demais ou por acertar demais?
+    엔히키: 말이 너무 많아서? 아니면 너무 정확해서?
+
+64. HELENA: Pelas duas coisas. No Itamaraty, acertar alto é falta de educação.
+    엘레나: 둘 다. 외무부에선 크게 맞히는 게 예의 없는 일이거든.
+
+65. HENRIQUE: Quem tinha acesso aos números?
+    엔히키: 그 수치에 누가 접근할 수 있었어?
+
+66. HELENA: Seis pessoas. Duas no Planalto. Uma é assessor especial.
+    엘레나: 여섯 명. 대통령궁에 둘. 그중 하나는 특별보좌관이고.
+
+67. HENRIQUE: ...
+    엔히키: ……
+
+68. HELENA: Você ficou pálido. Você conhece o assessor.
+    엘레나: 창백해졌네. 그 보좌관 알지.
+
+69. HENRIQUE: Conheço muitos assessores. Qual é o seu ponto, Helena?
+    엔히키: 보좌관은 많이 알아. 요점이 뭐야, 엘레나?
+
+70. HELENA: O meu ponto é que a tarifa não é sobre suco de laranja.
+    엘레나: 내 요점은, 관세가 오렌지주스 문제가 아니라는 거야.
+
+71. HENRIQUE: É sobre o julgamento. Todo mundo sabe.
+    엔히키: 재판 문제지. 다들 알아.
+
+72. HELENA: O julgamento é a vitrine. O que está atrás da vitrine é pedra.
+    엘레나: 재판은 진열장이야. 진열장 뒤에 있는 건 돌이고.
+
+73. HENRIQUE: Pedra?
+    엔히키: 돌?
+
+74. HELENA: Terra rara. Neodímio, disprósio. O que vai dentro de carro elétrico e míssil.
+    엘레나: 희토류. 네오디뮴, 디스프로슘. 전기차랑 미사일 속에 들어가는 거.
+
+75. HENRIQUE: E onde fica essa pedra?
+    엔히키: 그 돌은 어디 있는데?
+
+76. HELENA: Goiás. Norte do estado. Um projeto chamado Serra Dourada.
+    엘레나: 고이아스. 주 북부. 세하 도우라다라는 프로젝트.
+
+77. HENRIQUE: De quem é a terra?
+    엔히키: 그 땅은 누구 거야?
+
+78. HELENA: Oficialmente, de uma mineradora pequena. Na prática, de uma família de senador.
+    엘레나: 공식적으론 작은 광산 회사. 실제론 어느 상원의원 가문.
+
+79. HENRIQUE: Leme.
+    엔히키: 레미.
+
+80. HELENA: Você disse. Eu não.
+    엘레나: 네가 말했어. 난 안 했고.
+
+81. HENRIQUE: E os americanos querem a pedra.
+    엔히키: 그리고 미국이 그 돌을 원하고.
+
+82. HELENA: Os americanos querem. E os chineses já mandaram uma delegação para Minaçu.
+    엘레나: 미국이 원하지. 그리고 중국은 벌써 미나수에 대표단을 보냈어.
+
+83. HENRIQUE: E o juiz? Onde entra o Rui Albuquerque nisso?
+    엔히키: 판사는? 후이 알부케르키는 여기서 어디에 끼어?
+
+84. HELENA: O processo de licença da mina está no Supremo. O relator é ele.
+    엘레나: 광산 인허가 소송이 대법원에 있어. 주심이 그 사람이야.
+
+85. HENRIQUE: Então a carta não fala do julgamento. Fala da mina.
+    엔히키: 그럼 서한은 재판 얘기가 아니라 광산 얘기네.
+
+### 절정 — 자정 무렵, Ponte JK 위, Jack의 차
+
+86. JACK: O senhor saiu da festa cedo. E encontrou a conselheira Saraiva.
+    잭: 파티에서 일찍 나가셨더군요. 그리고 사라이바 참사관을 만나셨고.
+
+87. HENRIQUE: O senhor me convidou para isso, não foi?
+    엔히키: 그러려고 저를 초대하신 거죠?
+
+88. JACK: Eu convidei o senhor para beber vinho da Califórnia.
+    잭: 캘리포니아 와인을 마시라고 초대했죠.
+
+89. HENRIQUE: O senhor sabia que ela estaria lá. E sabia que a gente se conhecia.
+    엔히키: 그녀가 거기 올 걸 알았죠. 우리가 아는 사이란 것도.
+
+90. JACK: Brasília é pequena. Todo mundo se conhece. Isso não é crime.
+    잭: 브라질리아는 좁잖아요. 다들 서로 알죠. 그건 범죄가 아닙니다.
+
+91. HENRIQUE: Não. É método.
+    엔히키: 아니죠. 방법론이죠.
+
+92. JACK: O senhor leu o documento sobre o ministro?
+    잭: 대법관에 관한 문서는 읽으셨습니까?
+
+93. HENRIQUE: Li. Os lugares são verdadeiros. As interpretações são falsas.
+    엔히키: 읽었어요. 장소는 진짜예요. 해석은 가짜고요.
+
+94. JACK: Meu governo não lê interpretação. Lê conclusão.
+    잭: 우리 정부는 해석을 읽지 않습니다. 결론을 읽죠.
+
+95. HENRIQUE: Então vocês vão punir um homem por jantar com jornalista.
+    엔히키: 그럼 기자와 저녁 먹었다고 사람을 처벌하겠다는 거네요.
+
+96. JACK: Nós vamos punir um homem por razões que o senhor não precisa saber.
+    잭: 당신이 알 필요 없는 이유로 처벌하는 겁니다.
+
+97. HENRIQUE: Então por que precisam de mim?
+    엔히키: 그럼 왜 제가 필요하죠?
+
+98. JACK: Segunda proposta. Esqueça o documento. Eu preciso da conselheira.
+    잭: 두 번째 제안입니다. 그 문서는 잊으세요. 전 참사관이 필요합니다.
+
+99. HENRIQUE: Ela não trabalha para vocês.
+    엔히키: 그녀는 당신들을 위해 일하지 않아요.
+
+100. JACK: Ainda não. Mas ela foi tirada da negociação. Ela está com raiva.
+     잭: 아직은요. 하지만 협상팀에서 빠졌죠. 화가 나 있고요.
+
+101. HENRIQUE: Como o senhor sabe disso? Ela me contou há duas horas.
+     엔히키: 그걸 어떻게 압니까? 두 시간 전에 그녀가 저한테 말한 건데.
+
+102. JACK: Eu sei desde terça-feira.
+     잭: 전 화요일부터 알았습니다.
+
+103. HENRIQUE: Antes dela.
+     엔히키: 그녀보다 먼저.
+
+104. JACK: Antes dela. Gente com raiva fala. O senhor só precisa estar perto.
+     잭: 그녀보다 먼저죠. 화난 사람은 말을 합니다. 당신은 곁에 있기만 하면 돼요.
+
+105. HENRIQUE: E em troca?
+     엔히키: 그 대가로는요?
+
+106. JACK: Em troca, eu te digo quem vendeu o arquivo do ministro.
+     잭: 대가로, 대법관 파일을 누가 팔았는지 알려 드리죠.
+
+107. HENRIQUE: ...
+     엔히키: ……
+
+108. JACK: Silêncio de novo. Eu estou aprendendo a ler o senhor.
+     잭: 또 침묵이군요. 당신을 읽는 법을 배우는 중입니다.
+
+109. HENRIQUE: Contraproposta. Me diga o nome agora. Depois eu penso na Helena.
+     엔히키: 역제안이요. 지금 이름을 말해 주세요. 엘레나 문제는 그다음에 생각하죠.
+
+110. JACK: Não. Primeiro a conselheira. Depois o nome.
+     잭: 안 됩니다. 참사관이 먼저. 이름은 나중.
+
+111. HENRIQUE: Então nada feito. Pode parar o carro aqui.
+     엔히키: 그럼 없던 걸로 하죠. 여기서 차 세워 주세요.
+
+112. JACK: No meio da ponte? À meia-noite?
+     잭: 다리 한가운데서요? 자정에?
+
+113. HENRIQUE: Eu gosto de andar. Ajuda a pensar.
+     엔히키: 걷는 걸 좋아해요. 생각에 도움이 되거든요.
+
+114. JACK: Está bem. Uma pista, então. De graça.
+     잭: 좋습니다. 그럼 힌트 하나. 공짜로.
+
+115. HENRIQUE: Nada é de graça.
+     엔히키: 공짜는 없죠.
+
+116. JACK: Esta é. O vendedor não é americano. E não é chinês.
+     잭: 이건 공짜예요. 판매자는 미국인이 아닙니다. 중국인도 아니고.
+
+117. HENRIQUE: É brasileiro.
+     엔히키: 브라질 사람이군요.
+
+118. JACK: É brasileiro. E vende para quem pagar mais. Nós não somos os únicos.
+     잭: 브라질 사람이죠. 그리고 값을 더 쳐주는 쪽에 팝니다. 우리만 사는 게 아니에요.
+
+119. HENRIQUE: Os chineses também compram.
+     엔히키: 중국도 산다는 거군요.
+
+120. JACK: Eu não disse isso. O senhor disse.
+     잭: 제가 그렇게 말하진 않았습니다. 당신이 말했죠.
+
+121. HENRIQUE: Hoje todo mundo diz que eu disse. Deve ser a ponte.
+     엔히키: 오늘은 다들 제가 말했다고 하네요. 다리 탓인가 봐요.
+
+122. JACK: Pense na conselheira, senhor Sakamoto. O tempo é curto.
+     잭: 참사관 일 생각해 보세요, 사카모투 씨. 시간이 없습니다.
+
+123. HENRIQUE: Primeiro de agosto?
+     엔히키: 8월 1일이요?
+
+124. JACK: Não. Para ela, é antes. Alguém mais está olhando para ela.
+     잭: 아니요. 그녀에겐 더 빠릅니다. 다른 누군가도 그녀를 보고 있어요.
+
+125. HENRIQUE: Quem?
+     엔히키: 누가요?
+
+### 마무리 — 새벽 1시, Eixo Monumental, Tatu의 택시
+
+126. TATU: Embarque autorizado, chefe. Destino?
+     타투: 탑승 승인, 대장. 목적지는?
+
+127. HENRIQUE: Hotel. Pelo caminho mais longo.
+     엔히키: 호텔. 제일 먼 길로.
+
+128. TATU: Positivo. Caminho mais longo é minha especialidade. Taxímetro agradece.
+     타투: 알겠습니다. 먼 길은 제 전문이죠. 미터기가 고마워합니다.
+
+129. HENRIQUE: Tatu, você ainda tem aquele scanner da época do quartel?
+     엔히키: 타투, 아직도 그 부대 시절 스캐너 갖고 있어?
+
+130. TATU: Tenho três. Um funciona. Os outros dois são de estimação.
+     타투: 세 대 있죠. 한 대는 작동하고, 나머지 둘은 애완용이에요.
+
+131. HENRIQUE: Preciso que você siga um celular. Do Ministério das Relações Exteriores.
+     엔히키: 휴대폰 하나 추적해 줘. 외무부 지급폰이야.
+
+132. TATU: Celular do Itamaraty? Chefe, isso dá cadeia. Cadeia federal.
+     타투: 외무부 휴대폰을요? 대장, 그거 감방 가요. 연방 감방.
+
+133. HENRIQUE: Não quero ouvir. Só quero ver se mais alguém está ouvindo.
+     엔히키: 듣자는 게 아니야. 다른 누가 듣고 있는지만 보자는 거지.
+
+134. TATU: Ah, contravigilância. Isso é outra coisa. Isso é quase caridade.
+     타투: 아, 역감시요. 그건 다르죠. 그건 거의 자선 사업이에요.
+
+135. HENRIQUE: O carro dela é um Corolla preto. Placa do ministério.
+     엔히키: 그녀 차는 검은 코롤라야. 부처 번호판.
+
+136. TATU: Passou por nós agora. No sentido do Lago Norte.
+     타투: 방금 우리 옆을 지나갔어요. 라구 노르치 방향으로.
+
+137. HENRIQUE: Segue. Distância de três carros.
+     엔히키: 따라가. 차 세 대 간격.
+
+138. TATU: Dois e meio. Eu sou sargento, não sou santo.
+     타투: 두 대 반이요. 전 부사관이지 성인은 아니거든요.
+
+139. HENRIQUE: O scanner. O que ele mostra?
+     엔히키: 스캐너. 뭐가 떠?
+
+140. TATU: Espera... O telefone dela está falando com uma antena que não existe.
+     타투: 잠깐만…… 그녀 전화가 존재하지 않는 안테나랑 통신하고 있어요.
+
+141. HENRIQUE: Antena falsa. Um captador de IMSI.
+     엔히키: 가짜 안테나. IMSI 캐처야.
+
+142. TATU: E tem um pulso. Regular. Tipo relógio.
+     타투: 그리고 펄스가 있어요. 규칙적으로. 시계처럼.
+
+143. HENRIQUE: Nanda, você está na linha? Confere o intervalo.
+     엔히키: 난다, 연결돼 있지? 간격 확인해 줘.
+
+144. NANDA: (lendo) "Pulso às 01h04, 01h08, 01h12. Coordenada com seis casas. Arredondando o segundo." Tio, é ele.
+     난다: (읽으며) "펄스 01시 04분, 08분, 12분. 좌표 소수점 여섯 자리. 초 반올림." 삼촌, 그거야.
+
+145. HENRIQUE: Quatro minutos.
+     엔히키: 4분.
+
+146. TATU: Quatro minutos o quê, chefe?
+     타투: 4분이 뭔데요, 대장?
+
+147. HENRIQUE: O intervalo do Farol. Eles estão seguindo a Helena.
+     엔히키: 파롤의 간격이야. 놈들이 엘레나를 쫓고 있어.
+
+148. NANDA: Pior, tio. O mesmo sinal pegou um segundo aparelho no bar. Às dez e quinze.
+     난다: 더 나빠, 삼촌. 같은 신호가 10시 15분에 그 바에서 기기 하나를 더 잡았어.
+
+149. HENRIQUE: Eu deixei o meu no carro.
+     엔히키: 난 내 거 차에 두고 왔는데.
+
+150. NANDA: Não era o seu. Chip americano. O gringo estava lá. Na mesa ao lado.
+     난다: 삼촌 거 아니야. 미국 유심이야. 그 외국인이 거기 있었어. 바로 옆 테이블에.
+
+---
+
+## 다음 화 예고
+
+3부 3화 — «Terra rara» — 고이아스 북부, 붉은 흙의 광산 지대. 「Uai」와 「trem」이 오가는 술집에서 광부들은 밤마다 트럭이 어디로 가는지 말하지 않는다. 한 지질학자가 Serra Dourada의 수치가 이상하다고 경고하고, 호텔 로비에서 완벽한 포르투갈어를 쓰는 여인이 Henrique의 이름을 부른다.

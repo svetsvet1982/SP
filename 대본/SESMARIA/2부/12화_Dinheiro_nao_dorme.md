@@ -1,0 +1,483 @@
+# SESMARIA — 2부 12화
+
+## Dinheiro não dorme (돈은 잠들지 않는다)
+
+> **표기 전용 정보 (낭독하지 않음)**
+> - 부/화: 2부 12화 · 서사 기능: 2부 결산 · 대가
+> - 배경: 2025년 7월 · Lapa, 연방경찰 유치장 정문(월요일 새벽 6시) → Mooca, Dona Keiko의 부엌(같은 날 오전 8시) → Higienópolis, Marcela의 아파트 현관(오후 5시) → Débora의 차 안, Marginal Tietê(밤 9시) → 같은 차 안, Otávio의 전화(밤 9시 30분) → Ibirapuera 공원, 호숫가 벤치(일요일 오전 7시)
+> - 등장인물: Marcela, Henrique, Nanda(전화), Âncora(TV 앵커), Keiko, Bia, Débora, Otávio(전화), Jack
+> - 반영 현안: P4 (INSS 무단 공제 환급) · P5 (「Faria Lima」 수사의 여파) · P3 (STF 봉인된 사법거래) · P6 예고 (미국 관세)
+> - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
+> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 3회: 16·17·149번 턴).
+> - 이번 화의 복선 설치: F6 Jack의 명함(뒷면 숫자 7 → 3부 11화) · 「No meu país, laranja é suco. No seu, é pessoa.」(→3부 1화 관세) · Bia 「Eu vou votar pela primeira vez」(→5부 12화) · Otávio 「Rosto queimado não volta pro campo」(→3부 1화 실직)
+> - 이번 화의 복선 회수: 11화 로비 카메라 「놀란 얼굴」 → 유출 사진의 출처 · 10화 STF 인가 봉인 · 10화 Lourenço의 Marcela 진술 · 3화 월 42헤알 · Dona Keiko의 재봉가위(F2, 언급) · 「Quem paga a conta?」 — 이번엔 Jack이 답한다
+
+---
+
+## 대본
+
+### 도입 — Lapa, 연방경찰 유치장 정문, 월요일 새벽 6시
+
+01. MARCELA: Não me abraça. Eu estou cheirando a cela.
+    마르셀라: 안지 마. 감방 냄새 나.
+
+02. HENRIQUE: Eu não ia abraçar.
+    엔히키: 안으려던 거 아니야.
+
+03. MARCELA: Ia sim. Você levanta o ombro esquerdo antes. Doze anos, Henrique.
+    마르셀라: 그러려고 했잖아. 당신은 안기 전에 왼쪽 어깨를 들어. 12년이야, 엔히키.
+
+04. HENRIQUE: Como você saiu? A temporária vencia hoje às oito.
+    엔히키: 어떻게 나왔어? 임시 구금은 오늘 여덟 시에 끝나는 거였는데.
+
+05. MARCELA: O Supremo homologou a delação ontem à noite. Sob sigilo.
+    마르셀라: 대법원이 어젯밤에 사법거래를 인가했어. 비공개로.
+
+06. HENRIQUE: E o Lourenço disse que você assinou sem saber.
+    엔히키: 그리고 로렌수가 당신은 모르고 서명했다고 했고.
+
+07. MARCELA: Ele disse. Com uma vírgula a mais do que eu gostaria.
+    마르셀라: 그랬지. 내가 바라던 것보다 쉼표 하나 더 붙여서.
+
+08. HENRIQUE: Que vírgula?
+    엔히키: 무슨 쉼표?
+
+09. MARCELA: «Sem saber, por confiar demais.» Até na absolvição ele me cobra juros.
+    마르셀라: 「모르고, 너무 믿어서.」 무죄로 빼 주면서도 이자를 받아.
+
+10. HENRIQUE: Você vai voltar a advogar?
+    엔히키: 변호사 일 다시 할 거야?
+
+11. MARCELA: A OAB abriu um processo ético. Vamos ver. Eu me defendo bem.
+    마르셀라: 변호사협회가 징계 절차를 열었어. 두고 보자고. 난 날 잘 변호하니까.
+
+12. HENRIQUE: Disso eu nunca duvidei.
+    엔히키: 그건 한 번도 의심한 적 없어.
+
+13. MARCELA: Seu celular está vibrando. De novo. Há cinco minutos.
+    마르셀라: 당신 폰 울려. 또. 5분째야.
+
+14. HENRIQUE: Nanda? São seis da manhã.
+    엔히키: 난다? 아침 여섯 시야.
+
+15. NANDA: Mano, liga a televisão. Qualquer canal. Você é manchete.
+    난다: 야, TV 켜. 아무 채널이나. 너 헤드라인이야.
+
+### 장면 1 — Mooca, Dona Keiko의 부엌, 오전 8시
+
+16. ÂNCORA: (vídeo) "Exclusivo: o ex-agente da Abin que se infiltrou na Faria Lima. Ele é a testemunha-chave da Operação Combustão."
+    앵커: (영상) "단독: 파리아 리마에 잠입한 전직 아빈 요원. 그가 연소 작전의 핵심 증인입니다."
+
+17. ÂNCORA: (vídeo) "Henrique Sakamoto Prado, quarenta e seis anos, morador da Mooca. Nos bastidores, já o chamam de «Araponga de Faria Lima»."
+    앵커: (영상) "엔히키 사카모투 프라두, 46세, 모오카 거주. 업계에선 벌써 그를 「파리아 리마의 정보원」이라 부릅니다."
+
+18. KEIKO: Ara...
+    케이코: 아라……
+
+19. HENRIQUE: Mãe, desliga isso.
+    엔히키: 엄마, 그거 꺼요.
+
+20. KEIKO: Não. É a primeira vez que meu filho aparece na televisão.
+    케이코: 싫어. 내 아들이 TV에 나온 건 처음인데.
+
+21. HENRIQUE: Não é uma coisa boa, mãe.
+    엔히키: 좋은 일이 아니에요, 엄마.
+
+22. KEIKO: Eu sei que não é boa. Eu tenho setenta e dois anos, não sou boba.
+    케이코: 좋은 일 아닌 거 알아. 일흔둘이지, 바보는 아니야.
+
+23. HENRIQUE: ...
+    엔히키: ……
+
+24. KEIKO: Essa foto. É de onde? Você está com uma cara esquisita.
+    케이코: 이 사진. 어디서 찍힌 거니? 얼굴이 이상하네.
+
+25. HENRIQUE: Da recepção do escritório. Quinta-feira. Sete e dez da manhã.
+    엔히키: 회사 로비요. 목요일. 아침 7시 10분.
+
+26. KEIKO: Cara de quem fingiu que não sabia de nada.
+    케이코: 아무것도 모르는 척하는 사람 얼굴이야.
+
+27. HENRIQUE: A senhora também percebeu.
+    엔히키: 엄마도 알아보셨네요.
+
+28. KEIKO: Você fazia essa cara aos oito anos. Quando quebrou minha máquina de costura.
+    케이코: 여덟 살 때도 그 얼굴 했어. 내 재봉틀 망가뜨렸을 때.
+
+29. HENRIQUE: Eu nunca confessei aquilo.
+    엔히키: 그건 끝까지 자백 안 했는데.
+
+30. KEIKO: Não precisava. Japonês lê cara. Brasileiro lê novela.
+    케이코: 할 필요 없었지. 일본 사람은 얼굴을 읽어. 브라질 사람은 드라마를 읽고.
+
+31. HENRIQUE: Mãe, a senhora está brava comigo?
+    엔히키: 엄마, 저한테 화나셨어요?
+
+32. KEIKO: Você trabalhava pra polícia. E me dizia que fazia «consultoria».
+    케이코: 경찰 일 하면서. 나한텐 「컨설팅」 한다고 했지.
+
+33. HENRIQUE: Eu fazia consultoria. Também.
+    엔히키: 컨설팅도 했어요. 그것도.
+
+34. KEIKO: «Também». Seu pai falava «também» quando ia pra greve.
+    케이코: 「그것도」. 네 아버지도 파업 갈 때 「그것도」라고 했어.
+
+35. HENRIQUE: E a senhora ficava brava com ele?
+    엔히키: 그럼 아버지한테 화내셨어요?
+
+36. KEIKO: Ficava. E fazia marmita pra ele levar. As duas coisas.
+    케이코: 화냈지. 그리고 들고 가라고 도시락을 쌌어. 둘 다.
+
+37. HENRIQUE: ...
+    엔히키: ……
+
+38. KEIKO: Olha o celular. A Bia instalou aquele aplicativo do INSS. Apitou.
+    케이코: 폰 봐. 비아가 그 연금 앱 깔아 줬잖아. 알림 울렸어.
+
+39. HENRIQUE: Deixa eu ver.
+    엔히키: 어디 봐요.
+
+40. KEIKO: Eu não entendo essas letrinhas. Lê pra mim.
+    케이코: 난 이 작은 글씨 몰라. 읽어 줘.
+
+41. HENRIQUE: «Devolução de desconto indevido. Associação AAPB. Mil quinhentos e doze reais.»
+    엔히키: 「무단 공제 환급. AAPB 협회. 1,512헤알.」
+
+42. KEIKO: Mil quinhentos e doze?
+    케이코: 1,512?
+
+43. HENRIQUE: Quarenta e dois reais vezes trinta e seis meses. Tudo de volta.
+    엔히키: 42헤알 곱하기 36개월. 전부 돌아왔어요.
+
+44. KEIKO: Nossa... Ara, ara. Devolveram.
+    케이코: 세상에…… 아라, 아라. 돌려줬네.
+
+45. HENRIQUE: Foi a senhora e mais quatrocentos e doze mil pessoas.
+    엔히키: 엄마랑 다른 41만 2천 명이요.
+
+46. KEIKO: A dona Zélia também? E o seu Osvaldo?
+    케이코: 젤리아 부인도? 오즈바우두 씨도?
+
+47. HENRIQUE: Todos da fila de Santo Amaro.
+    엔히키: 산투아마루에서 줄 섰던 분들 전부요.
+
+48. KEIKO: Então valeu a cara esquisita na televisão.
+    케이코: 그럼 TV에 나온 그 이상한 얼굴도 보람이 있네.
+
+49. HENRIQUE: Valeu, mãe?
+    엔히키: 보람이 있어요, 엄마?
+
+50. KEIKO: Pra mim, valeu. Pra você, eu não sei. Come o arroz. Está esfriando.
+    케이코: 나한텐 있지. 너한텐 모르겠다. 밥 먹어. 식는다.
+
+### 장면 2 — Higienópolis, Marcela의 아파트 현관, 오후 5시
+
+51. BIA: Você não devia ter vindo, pai.
+    비아: 아빠, 오지 말았어야 했어.
+
+52. HENRIQUE: Eu vim ver se você estava bem.
+    엔히키: 너 괜찮은지 보러 왔어.
+
+53. BIA: Eu não estou bem. Tipo assim, nada bem.
+    비아: 안 괜찮아. 그러니까, 전혀 안 괜찮아.
+
+54. HENRIQUE: A escola?
+    엔히키: 학교?
+
+55. BIA: Na escola me chamam de «filha do araponga». Fizeram figurinha no grupo.
+    비아: 학교에서 나를 「정보원 딸」이라고 불러. 단톡방에 스티커도 만들었어.
+
+56. HENRIQUE: Que figurinha?
+    엔히키: 무슨 스티커?
+
+57. BIA: Sua cara de surpreso. Com um chapéu de detetive. Viralizou.
+    비아: 아빠 놀란 얼굴. 탐정 모자 씌워서. 퍼졌어.
+
+58. HENRIQUE: Pelo menos o chapéu é bonito?
+    엔히키: 적어도 모자는 예뻐?
+
+59. BIA: Pai, sério? Não faz piada. Não hoje.
+    비아: 아빠, 진짜? 농담하지 마. 오늘은 아니야.
+
+60. HENRIQUE: Desculpa.
+    엔히키: 미안.
+
+61. MARCELA: Bia, deixa ele entrar. Cinco minutos.
+    마르셀라: 비아, 들어오게 해. 5분만.
+
+62. BIA: Não. Fica aí, pai. Na porta é melhor.
+    비아: 싫어. 거기 있어, 아빠. 문 앞이 나아.
+
+63. HENRIQUE: Tudo bem. Na porta.
+    엔히키: 알았어. 문 앞에서.
+
+64. BIA: O influencer da GolBet foi preso. O Kaio chorou na aula. De alívio.
+    비아: GolBet 인플루언서 잡혀갔어. 카이우가 수업 중에 울었어. 안도해서.
+
+65. HENRIQUE: E você?
+    엔히키: 너는?
+
+66. BIA: Eu fiquei com raiva. Porque eu ri das piadas dele dois anos.
+    비아: 난 화났어. 2년 동안 그 사람 농담에 웃었으니까.
+
+67. HENRIQUE: Ninguém tem culpa de rir, filha.
+    엔히키: 웃은 게 죄는 아니야, 딸.
+
+68. BIA: Tem, sim. Tipo, eu ria e ele roubava o avô do Kaio.
+    비아: 죄야. 그러니까, 내가 웃는 동안 그 사람은 카이우 할아버지 돈을 훔쳤어.
+
+69. HENRIQUE: ...
+    엔히키: ……
+
+70. BIA: Eu preciso de um tempo, pai. Sem você ligando. Sem «tá tudo bem?».
+    비아: 시간이 필요해, 아빠. 아빠 전화 없이. 「괜찮니?」 없이.
+
+71. HENRIQUE: Quanto tempo?
+    엔히키: 얼마나?
+
+72. BIA: Não sei. Não é planilha. Não tem número.
+    비아: 몰라. 스프레드시트 아니잖아. 숫자 없어.
+
+73. MARCELA: Ela está falando igual a você, Henrique.
+    마르셀라: 당신처럼 말하네, 엔히키.
+
+74. BIA: Mãe, não ajuda.
+    비아: 엄마, 거들지 마.
+
+75. HENRIQUE: E a sua segurança? Tem gente que agora sabe quem eu sou.
+    엔히키: 네 안전은? 이제 내가 누군지 아는 사람들이 있어.
+
+76. BIA: Sempre teve, pai. Agora só é público.
+    비아: 늘 있었잖아, 아빠. 이제 공개됐을 뿐이지.
+
+77. HENRIQUE: Bia...
+    엔히키: 비아……
+
+78. BIA: Em março eu faço dezoito. Ano que vem eu voto pela primeira vez.
+    비아: 3월이면 열여덟이야. 내년에 처음으로 투표해.
+
+79. HENRIQUE: Eu sei. Eu já marquei no calendário.
+    엔히키: 알아. 벌써 달력에 표시해 뒀어.
+
+80. BIA: E eu não sei em quem acreditar. Nem em você.
+    비아: 그런데 누굴 믿어야 할지 모르겠어. 아빠도.
+
+81. HENRIQUE: Em mim você não precisa votar.
+    엔히키: 나한텐 투표 안 해도 돼.
+
+82. BIA: Engraçado. Mas não.
+    비아: 웃기네. 근데 아니야.
+
+83. MARCELA: Henrique. Vai. Eu cuido dela.
+    마르셀라: 엔히키. 가. 내가 돌볼게.
+
+84. HENRIQUE: Eu te amo, filha. Isso não é mentira. Pode checar.
+    엔히키: 사랑해, 딸. 이건 거짓말 아니야. 확인해 봐도 돼.
+
+85. BIA: Eu sei, pai. O problema nunca foi esse.
+    비아: 알아, 아빠. 문제는 그게 아니었어.
+
+### 절정 — Marginal Tietê, Débora의 차 안, 밤 9시 → 9시 30분
+
+86. DÉBORA: A foto saiu da câmera da recepção da Sesmaria. Perícia confirmou.
+    데보라: 그 사진은 세스마리아 로비 카메라에서 나왔어요. 감식 확인.
+
+87. HENRIQUE: Eu sei. Ela me disse na mesma manhã. «Sua cara de surpreso é péssima.»
+    엔히키: 알아요. 그날 아침에 본인이 말했어요. 「놀란 얼굴 형편없네요.」
+
+88. DÉBORA: E o nome? E o «testemunha-chave»? Isso só estava no acordo sigiloso.
+    데보라: 이름은요? 「핵심 증인」은요? 그건 비공개 합의서에만 있었어요.
+
+89. HENRIQUE: Então alguém leu o acordo sigiloso.
+    엔히키: 그럼 누군가 비공개 합의서를 읽었겠죠.
+
+90. DÉBORA: Cinco pessoas leram. Eu, a procuradora, o ministro relator, o Paiva, o Lourenço.
+    데보라: 다섯 명이 읽었어요. 나, 검사, 주심 대법관, 파이바, 로렌수.
+
+91. HENRIQUE: E quem dos cinco toma café com a Vitória?
+    엔히키: 그 다섯 중에 비토리아랑 커피 마시는 사람은요?
+
+92. DÉBORA: Talvez nenhum. Talvez o gabinete de um deles.
+    데보라: 아무도 없을지도. 그중 한 사람의 비서실일지도.
+
+93. HENRIQUE: Ou talvez a Vitória não precisasse ler. Ela sabia a hora que eu assinei.
+    엔히키: 아니면 비토리아는 읽을 필요도 없었거나. 내 서명 시각을 알았으니까.
+
+94. DÉBORA: Como você sabe disso?
+    데보라: 그건 어떻게 알아요?
+
+95. HENRIQUE: Eu não sei. Eu calculo. Igual ao Lourenço.
+    엔히키: 몰라요. 계산하는 거죠. 로렌수처럼.
+
+96. DÉBORA: A operação foi um sucesso, Henrique. Quarenta e uma prisões. Um bilhão bloqueado.
+    데보라: 작전은 성공했어요, 엔히키. 체포 41명. 10억 넘게 동결.
+
+97. HENRIQUE: E a Sesmaria Capital?
+    엔히키: 그럼 세스마리아 캐피털은요?
+
+98. DÉBORA: Nenhuma acusação. A perícia do caderno em branco deu nada. Papel novo.
+    데보라: 기소 없음. 백지 공책 감식도 소득 없음. 새 종이였어요.
+
+99. HENRIQUE: Papel novo. Ela trocou o caderno antes da gente chegar.
+    엔히키: 새 종이라. 우리가 오기 전에 공책을 바꿨군요.
+
+100. DÉBORA: E você foi demitido hoje à tarde. Por e-mail. Justa causa.
+     데보라: 그리고 당신은 오늘 오후에 해고됐죠. 이메일로. 징계 해고.
+
+101. HENRIQUE: Motivo?
+     엔히키: 사유는요?
+
+102. DÉBORA: «Quebra de confiança e violação do código de integridade.» Assinado pelo Rafael.
+     데보라: 「신뢰 훼손 및 인테그리티 규정 위반.」 하파엘 서명.
+
+103. HENRIQUE: O Head de Integridade demitido por falta de integridade. Que elegante.
+     엔히키: 인테그리티 총괄이 인테그리티 부족으로 해고. 우아하네요.
+
+104. DÉBORA: Seu celular. Número de Brasília.
+     데보라: 당신 폰. 브라질리아 번호예요.
+
+105. HENRIQUE: Eu conheço esse número.
+     엔히키: 이 번호 알아요.
+
+106. OTÁVIO: Meu filho. Eu vi o jornal. Você está bem?
+     오타비우: 얘야. 뉴스 봤다. 괜찮니?
+
+107. HENRIQUE: Doutor Otávio. O senhor liga quando alguém morre ou quando alguém cai.
+     엔히키: 오타비우 국장님. 국장님은 누가 죽거나 무너질 때 전화하시죠.
+
+108. OTÁVIO: Ninguém morreu. Graças a Deus. Mas você caiu de um andar alto.
+     오타비우: 아무도 안 죽었지. 다행히. 하지만 넌 높은 층에서 떨어졌어.
+
+109. HENRIQUE: Trigésimo segundo.
+     엔히키: 32층이요.
+
+110. OTÁVIO: Eu sempre te disse. Na Abin, a gente aprende uma regra antes de todas.
+     오타비우: 늘 말했잖니. 아빈에선 무엇보다 먼저 배우는 규칙이 하나 있어.
+
+111. HENRIQUE: Rosto queimado não volta pro campo.
+     엔히키: 얼굴 탄 요원은 현장에 못 돌아간다.
+
+112. OTÁVIO: Você lembra. Que bom. A memória é o último patrimônio de um velho.
+     오타비우: 기억하는구나. 다행이다. 기억은 늙은이의 마지막 재산이지.
+
+113. HENRIQUE: O senhor ligou para me consolar ou para me lembrar disso?
+     엔히키: 위로하려고 전화하셨어요, 그걸 상기시키려고 하셨어요?
+
+114. OTÁVIO: Para te oferecer um lugar. Brasília. Longe das câmeras de São Paulo.
+     오타비우: 자리를 하나 주려고. 브라질리아. 상파울루 카메라에서 멀리.
+
+115. HENRIQUE: Que lugar?
+     엔히키: 무슨 자리요?
+
+116. OTÁVIO: Um gabinete, uma mesa, um salário. E ninguém perguntando por você.
+     오타비우: 사무실 하나, 책상 하나, 월급. 그리고 너를 찾는 사람은 아무도 없고.
+
+117. HENRIQUE: Uma sesmaria pequena. Só pra mim.
+     엔히키: 작은 세스마리아네요. 저만을 위한.
+
+118. OTÁVIO: ...
+     오타비우: ……
+
+119. HENRIQUE: O senhor ficou quieto, doutor. O senhor me ensinou o que isso quer dizer.
+     엔히키: 조용해지셨네요, 국장님. 그게 무슨 뜻인지 국장님이 가르쳐 주셨죠.
+
+120. OTÁVIO: Eu te ensinei também a não morder a mão que oferece pão.
+     오타비우: 빵 주는 손을 물지 말라는 것도 가르쳤지.
+
+121. HENRIQUE: Depende de quem pagou o pão.
+     엔히키: 그 빵값을 누가 냈느냐에 달렸죠.
+
+122. OTÁVIO: Quem paga a conta. Sempre a mesma pergunta. Seu pai também era assim.
+     오타비우: 계산은 누가 하나. 늘 같은 질문이구나. 네 아버지도 그랬지.
+
+123. HENRIQUE: O senhor conheceu o meu pai?
+     엔히키: 우리 아버지를 아셨어요?
+
+124. OTÁVIO: Eu li a ficha dele, meu filho. Em mil novecentos e oitenta. Quarenta e um dias.
+     오타비우: 그 사람 기록을 읽었지, 얘야. 1980년에. 41일.
+
+125. OTÁVIO: Dinheiro não dorme. Nem quem conta. Boa noite, Henrique.
+     오타비우: 돈은 잠들지 않아. 세는 사람도. 잘 자라, 엔히키.
+
+### 마무리 — Ibirapuera 공원, 호숫가 벤치, 일요일 오전 7시
+
+126. JACK: Bom dia. Este lugar está ocupado?
+     잭: 좋은 아침입니다. 이 자리 주인 있습니까?
+
+127. HENRIQUE: O banco é público.
+     엔히키: 벤치는 공공재예요.
+
+128. JACK: Como tudo no Brasil. Em teoria.
+     잭: 브라질의 모든 것처럼요. 이론상으로는.
+
+129. HENRIQUE: O senhor fala bem português.
+     엔히키: 포르투갈어 잘하시네요.
+
+130. JACK: Eu falo corretamente. Bem é outra coisa. Minha esposa diz que eu falo como um manual.
+     잭: 정확하게 말할 뿐입니다. 잘하는 건 다르죠. 아내는 제가 설명서처럼 말한답니다.
+
+131. HENRIQUE: E de onde é o manual?
+     엔히키: 어디 설명서인데요?
+
+132. JACK: Minnesota. Muito frio. Muito lago. Pouca conversa.
+     잭: 미네소타요. 아주 춥고. 호수가 많고. 대화는 적죠.
+
+133. HENRIQUE: Aqui também tem lago.
+     엔히키: 여기도 호수는 있어요.
+
+134. JACK: Sim. Mas aqui as pessoas conversam perto do lago. É mais perigoso.
+     잭: 네. 하지만 여기선 사람들이 호숫가에서 대화를 하죠. 더 위험합니다.
+
+135. HENRIQUE: O senhor gosta de suco de laranja?
+     엔히키: 오렌지 주스 좋아하세요?
+
+136. JACK: Muito. Metade do suco de laranja dos Estados Unidos vem do Brasil.
+     잭: 아주요. 미국 오렌지 주스의 절반이 브라질에서 옵니다.
+
+137. HENRIQUE: E a outra metade?
+     엔히키: 나머지 절반은요?
+
+138. JACK: Da Flórida. Que está muito chateada com o Brasil.
+     잭: 플로리다요. 브라질 때문에 아주 언짢아하고 있죠.
+
+139. HENRIQUE: No seu país, laranja é suco. No meu, laranja é pessoa.
+     엔히키: 당신 나라에선 오렌지가 주스죠. 우리나라에선 오렌지가 사람이고요.
+
+140. JACK: Eu sei. Eu li sobre a PagLivre. Quatro milhões de laranjas. Impressionante.
+     잭: 압니다. 파그리브리 기사 읽었어요. 오렌지 4백만 개. 인상적이더군요.
+
+141. HENRIQUE: O senhor leu sobre mim também, imagino.
+     엔히키: 제 기사도 읽으셨겠죠.
+
+142. JACK: Eu li antes do jornal. O jornal só confirmou.
+     잭: 신문보다 먼저 읽었습니다. 신문은 확인만 해 줬을 뿐.
+
+143. HENRIQUE: ...
+     엔히키: ……
+
+144. JACK: O senhor ficou quieto. Os brasileiros me dizem que isso é um sim.
+     잭: 조용해지셨네요. 브라질 사람들이 그건 그렇다는 뜻이라더군요.
+
+145. HENRIQUE: Os brasileiros falam demais com o senhor.
+     엔히키: 브라질 사람들이 당신한테 말이 너무 많네요.
+
+146. JACK: Senhor Sakamoto. Seu país vai ficar muito caro em breve.
+     잭: 사카모투 씨. 당신 나라는 곧 아주 비싸질 겁니다.
+
+147. HENRIQUE: Quem é você?
+     엔히키: 당신 누구야?
+
+148. JACK: Alguém que paga a conta.
+     잭: 계산하는 사람이죠.
+
+149. HENRIQUE: (lendo) "Jack Halvorsen. Adido comercial. Embaixada dos Estados Unidos." E atrás, à caneta... um sete.
+     엔히키: (읽으며) "잭 핼버슨. 상무관. 미국 대사관." 그리고 뒷면엔 펜으로…… 숫자 7.
+
+150. JACK: Guarde o sete, senhor Sakamoto. Em agosto, ele vai valer mais que o real.
+     잭: 그 7은 간직하세요, 사카모투 씨. 8월이면 헤알화보다 값이 더 나갈 겁니다.
+
+---
+
+## 다음 화 예고
+
+3부 1화 — «Cinquenta por cento» — 미국이 브라질산 제품에 50퍼센트 관세를 발표한 날, 파리아 리마는 패닉에 빠진다. 커피·오렌지 주스·항공기 부품 수출업자들의 비명 속에서, 얼굴이 알려져 일자리를 잃은 Henrique에게 Jack이 쇼핑몰 푸드코트에서 첫 정식 제안을 내민다. 그가 건넨 파일 속 STF 판사의 위치 기록에는 — 낯익은 서버의 서명이 남아 있다.
