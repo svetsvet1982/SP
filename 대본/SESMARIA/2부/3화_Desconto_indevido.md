@@ -10,7 +10,7 @@
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내(낭독 예외 1회: 82번 턴). 낭독 턴은 30단어 이내.
 > - 문법 초점: 미래 접속법(se for, assim que eu acordar, se alguém quiser), 반과거 접속법(como se fosse, se ele estivesse vivo, pra que eu guardasse), 조건법(seria, lembraria, perderia), 현재 접속법(antes que, embora, por mais que)
-> - 이번 화의 핵심 어휘: desconto indevido, benefício, extrato, associação de fachada, laranja, lista de presença, cadastro
+> - 핵심 어휘: laranja, desvio/desviar, operador financeiro, desconto indevido, benefício, extrato, associação de fachada, lista de presença, cadastro
 > - 이번 화의 복선 설치: Gerson의 「Eu também sou laranja」와 「Faria Lima의 변호사 사무실」(→2부 8~9화 Marcela) · 「Se eu não aparecer, procura a minha mulher」 · 정체불명의 목소리가 Henrique의 성 「Sakamoto」를 부른다(→2부 4화 Irmandade) · Seu Osvaldo가 기억하는 Henrique 아버지의 파업(→2부 7화, 5부)
 > - 이번 화의 복선 회수: 2부 2화 「Velho tem cadastro limpo」 · 42헤알짜리 입금 수천 건 · Débora의 「Regra cinco: família fora disso」를 Henrique가 깬다 · 계단 세기
 

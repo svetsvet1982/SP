@@ -149,8 +149,8 @@
 42. HENRIQUE: Bia, não!
     엔히키: 비아, 안 돼!
 
-43. BIA: Pai, ele não sabe mexer em celular de bomba. Eu tô com o seu, e sei o que fazer se alguém me guiar.
-    비아: 아빠, 쟤는 폭탄 휴대폰 못 다뤄. 아빠 전화는 나한테 있고, 누가 알려 주면 어떻게 할지 알아.
+43. BIA: Pai, ele não sabe mexer em detonador. Eu tô com o seu celular e sei o que fazer, se alguém me guiar.
+    비아: 아빠, 쟤는 기폭장치 못 다뤄. 아빠 휴대폰은 나한테 있고, 누가 알려 주면 어떻게 할지 알아.
 
 44. LUÍSA: Henrique, olha o trapiche. Embaixo da escada. Homem de boné, que tá ali desde que eu cheguei.
     루이자: 엔히키, 선착장 봐. 계단 밑에. 모자 쓴 남자. 내가 왔을 때부터 거기 있었어.
