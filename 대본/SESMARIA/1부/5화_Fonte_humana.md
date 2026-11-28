@@ -9,6 +9,8 @@
 > - 반영 현안: P1 (불법 감시) · P10 (언론 감시) · P11 (2024 히우그란지두술 대홍수)
 > - 난이도: B1+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 1회: 44번 턴).
+> - 문법 초점: 접속법 과거 + 조건법(se ela fosse queimada, você saberia / ela estaria morta) · presente do subjuntivo (talvez seja / para que / por mais que / que eu saiba + 접속법 현재) · 접속법 과거(esperava que eu viesse, não quis que eu levasse) · 미래 접속법(o que quiser, quando agir) · 관계부사 onde
+> - 핵심 어휘: fonte · queimar a fonte · ponto de encontro · sigilo · cobertura · dossiê · monitoramento · geolocalização · rastrear · araponga · vazar · alvo
 > - 이번 화의 복선 설치: Luísa의 남부식 「tu」·「bah」 첫 등장 · 그녀가 이미 추적 중이던 「Lumen Serviços」의 정부 계약(→1부 6·11화) · 「queimar a fonte」 · 「Ponto Cego」의 최대 후원 펀드(→2부 Faria Lima) · 홍수로 잃은 취재수첩(P11, 전 부)
 > - 이번 화의 복선 회수: 3화 명단 속 Luísa Ferraz · 3화 「Lumen Serviços」 · 4화 Marcela와의 「사흘」 약속(등굣길)
 
@@ -48,17 +50,17 @@
 10. HENRIQUE: Ela está sendo seguida há dois meses. Tem o direito de saber.
     엔히키: 그 사람은 두 달째 미행당하고 있어요. 알 권리가 있죠.
 
-11. DÉBORA: Direito, não. Fato, prova, prazo. Ela vai publicar e queimar tudo.
-    데보라: 권리 말고. 사실, 증거, 기한. 그 여자가 보도하면 다 날아가.
+11. DÉBORA: Direito, não. Fato, prova, prazo. Ela publica, queima a fonte e queima a gente.
+    데보라: 권리는 무슨. 사실, 증거, 기한. 그 여자가 보도하면 정보원도 날아가고 우리도 날아가.
 
-12. HENRIQUE: Ou vai ser a única que acredita na gente.
-    엔히키: 아니면 우리를 믿어 주는 유일한 사람이 되거나요.
+12. HENRIQUE: Ou talvez seja a única que acredite na gente.
+    엔히키: 아니면 우리를 믿어 줄 유일한 사람일지도 모르죠.
 
 13. LUÍSA: Ponto Cego, Luísa falando.
     루이자: 폰투 세구, 루이자입니다.
 
-14. HENRIQUE: Você é seguida desde fevereiro. Ibirapuera, meio-dia. Portão 3.
-    엔히키: 당신은 2월부터 미행당하고 있어요. 이비라푸에라, 정오. 3번 게이트.
+14. HENRIQUE: Você é seguida desde fevereiro. Ponto de encontro: Ibirapuera, meio-dia, portão 3.
+    엔히키: 당신은 2월부터 미행당하고 있어요. 만날 곳은 이비라푸에라, 정오, 3번 게이트.
 
 15. LUÍSA: Bah, que golpe é esse? Quem está falando?
     루이자: 바, 이건 또 무슨 사기야? 누구세요?
@@ -71,14 +73,14 @@
 17. LUÍSA: Tu esperava que eu viesse sem celular falar com um maluco?
     루이자: 휴대폰도 없이 미친 사람 만나러 올 줄 알았어?
 
-18. HENRIQUE: Esperava. Deixa no guarda-volumes da Oca. Depois a gente conversa.
-    엔히키: 그랬죠. 오카 물품보관함에 두세요. 그다음에 얘기해요.
+18. HENRIQUE: Esperava. Deixa no guarda-volumes da Oca, para que não rastreiem a gente.
+    엔히키: 바랐지. 우리가 추적당하지 않게 오카 물품보관소에 맡겨.
 
 19. LUÍSA: E se eu não deixar?
     루이자: 안 두면?
 
-20. HENRIQUE: Então eu vou embora e você continua sem saber.
-    엔히키: 그럼 전 가고, 당신은 계속 모르는 채로 살죠.
+20. HENRIQUE: Então eu vou embora, e você continua sem saber quem te vigia.
+    엔히키: 그럼 난 가고, 당신은 누가 당신을 감시하는지 계속 모르는 거지.
 
 21. LUÍSA: ...
     루이자: ……
@@ -98,8 +100,8 @@
 26. LUÍSA: Por que a Marquise?
     루이자: 왜 마르키즈야?
 
-27. HENRIQUE: Teto baixo, muita gente de patins. Câmera de drone não pega.
-    엔히키: 천장은 낮고 롤러 타는 사람은 많죠. 드론 카메라가 못 잡아요.
+27. HENRIQUE: Teto baixo e muita gente de patins, o que atrapalha câmera de drone.
+    엔히키: 천장이 낮고 롤러스케이트 타는 사람이 많아서 드론 카메라가 방해를 받아.
 
 28. LUÍSA: Tu fala como se isso fosse normal.
     루이자: 그게 정상인 것처럼 말하네.
@@ -122,8 +124,8 @@
 34. LUÍSA: Isso é o sistema da Abin. Aquele de 2022. Desligaram.
     루이자: 그거 아빈 시스템이잖아. 2022년 그거. 껐다던데.
 
-35. HENRIQUE: Desligaram o nome. Não desligaram a máquina.
-    엔히키: 이름만 껐죠. 기계는 안 껐어요.
+35. HENRIQUE: Desligaram o nome. Não desligaram a máquina, por mais que jurem o contrário.
+    엔히키: 이름만 껐지. 아무리 아니라고 맹세해도, 기계는 안 껐어.
 
 36. LUÍSA: E tu sabe disso porque tu é de lá.
     루이자: 그리고 그걸 아는 건 당신이 거기 출신이라서고.
@@ -158,8 +160,8 @@
 46. HENRIQUE: Eles sabem quem é a sua fonte.
     엔히키: 그쪽은 당신 정보원이 누군지 알아요.
 
-47. LUÍSA: Então eu queimei a minha fonte. Sem saber.
-    루이자: 그럼 내가 내 정보원을 태워 먹은 거네. 모르는 사이에.
+47. LUÍSA: Então eu queimei a fonte. Sem saber. Bah, que burra.
+    루이자: 그럼 내가 정보원을 노출시킨 거네. 모르고. 바, 바보같이.
 
 48. HENRIQUE: Ainda não. Se ela fosse queimada, você saberia.
     엔히키: 아직은 아니에요. 태워졌다면 당신이 알았을 거예요.
@@ -199,8 +201,8 @@
 59. ROGÉRIO: Que tipo de lista?
     호제리우: 어떤 명단?
 
-60. LUÍSA: Gente vigiada. Hoje. Jornalista, juiz, deputado. Eu estou nela.
-    루이자: 감시당하는 사람들. 지금 현재. 기자, 판사, 의원. 나도 있어.
+60. LUÍSA: Gente vigiada hoje, com geolocalização: jornalista, juiz, deputado. Eu estou nela.
+    루이자: 지금 위치 추적으로 감시당하는 사람들. 기자, 판사, 의원. 나도 거기 있어.
 
 61. ROGÉRIO: ...
     호제리우: ……
@@ -211,8 +213,8 @@
 63. ROGÉRIO: Tu tem cópia?
     호제리우: 사본 있어?
 
-64. LUÍSA: Uma página. A minha. Ele não quis dar o resto.
-    루이자: 한 장. 내 거. 나머진 안 주려고 했어.
+64. LUÍSA: Uma página, a minha. Ele não quis que eu levasse o resto.
+    루이자: 한 장, 내 거. 나머지는 못 가져가게 했어.
 
 65. ROGÉRIO: Claro que não quis. Araponga não dá. Araponga troca.
     호제리우: 당연히 안 주지. 첩보원은 주지 않아. 바꾸지.
@@ -232,8 +234,8 @@
 70. LUÍSA: Seis. Eu achei mais dois semana passada.
     루이자: 여섯 건. 지난주에 두 건 더 찾았어.
 
-71. ROGÉRIO: Luísa, escuta. O fundo Horizonte renova o nosso apoio na sexta.
-    호제리우: 루이자, 들어 봐. 오리존치 펀드가 금요일에 우리 후원을 갱신해.
+71. ROGÉRIO: Luísa, escuta. O fundo Horizonte, que paga a nossa cobertura, renova o apoio na sexta.
+    호제리우: 루이자, 들어 봐. 우리 취재비를 대는 오리존치 펀드가 금요일에 후원을 갱신해.
 
 72. LUÍSA: E daí?
     루이자: 그래서?
@@ -265,8 +267,8 @@
 81. ROGÉRIO: Quem é esse araponga? Pelo menos isso.
     호제리우: 그 첩보원 누구야? 그거라도 말해.
 
-82. LUÍSA: Não vou dizer o nome. Nem para ti.
-    루이자: 이름은 말 안 해. 너한테도.
+82. LUÍSA: Não vou dizer o nome. Nem para ti. É sigilo de fonte, Rogério.
+    루이자: 이름은 말 안 해. 너한테도. 취재원 비밀 보호야, 호제리우.
 
 83. ROGÉRIO: Então toma cuidado. Araponga sempre trabalha para alguém.
     호제리우: 그럼 조심해. 첩보원은 언제나 누군가를 위해 일해.
@@ -297,8 +299,8 @@
 91. HENRIQUE: Pastel é o melhor momento para alguém mentir.
     엔히키: 파스텔 먹을 때가 사람이 거짓말하기 제일 좋은 순간이에요.
 
-92. LUÍSA: Então vamos direto. Eu quero a lista inteira.
-    루이자: 그럼 바로 가자. 명단 전체를 원해.
+92. LUÍSA: Então vamos direto. Eu quero a lista inteira, o dossiê completo.
+    루이자: 그럼 바로 본론으로 가. 명단 전체, 자료 일체를 원해.
 
 93. HENRIQUE: Não.
     엔히키: 안 돼요.
@@ -312,8 +314,8 @@
 96. LUÍSA: Ficou quieto. Ótimo. Agora tu está interessado.
     루이자: 조용해졌네. 좋아. 이제 관심 생겼구나.
 
-97. HENRIQUE: Eu te dou os jornalistas. Só os jornalistas. Cento e vinte.
-    엔히키: 기자들은 드리죠. 기자들만. 120명.
+97. HENRIQUE: Eu te dou os jornalistas, só os jornalistas, para que você avise cada um.
+    엔히키: 기자들은 줄게. 기자들만. 네가 한 명 한 명 알려 줄 수 있게.
 
 98. LUÍSA: E os juízes? Os deputados?
     루이자: 판사는? 의원은?
@@ -381,8 +383,8 @@
 119. HENRIQUE: E o que você perdeu?
      엔히키: 뭘 잃었어요?
 
-120. LUÍSA: Tudo. Mas o que doeu foram os cadernos. Dez anos de fontes.
-     루이자: 전부. 근데 아팠던 건 수첩들이야. 10년 치 정보원들.
+120. LUÍSA: Tudo. Mas o que doeu foram os cadernos, onde estavam dez anos de fontes.
+     루이자: 전부. 근데 아팠던 건 취재수첩이야. 10년치 취재원이 다 거기 있었거든.
 
 121. HENRIQUE: As fontes sobreviveram. Os cadernos, não.
      엔히키: 정보원들은 살아남았고요. 수첩은 아니고.
@@ -443,8 +445,8 @@
 139. LUÍSA: O e-mail diz: "conduta incompatível com a linha editorial". Que linha?
      루이자: 이메일엔 "편집 방침에 맞지 않는 행위"래. 무슨 방침?
 
-140. HENRIQUE: Você contou para alguém do nosso encontro?
-     엔히키: 우리 만남, 누구한테 말했어요?
+140. HENRIQUE: Você contou para alguém do nosso ponto de encontro?
+     엔히키: 우리가 만난 장소 누구한테 말했어?
 
 141. LUÍSA: Só para o Rogério. Na sala. Com a porta fechada.
      루이자: 호제리우한테만. 사무실에서. 문 닫고.

@@ -9,6 +9,8 @@
 > - 반영 현안: P1 (불법 감시 「Abin paralela」 — 정부 위탁업체를 통한 시스템 존속)
 > - 난이도: B1+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 1회: 104번 턴).
+> - 문법 초점: presente do subjuntivo (quero que / espero que / a não ser que / embora / por mais que / talvez + 접속법 현재·완료) · 접속법 과거(antes que alguém percebesse, medo de que me vissem, como se fosse, achei que estivesse) · 미래 접속법(se esquentar, se não se importar, se vazar, se quiser) · 조건법(deveria, viria) · 관계대명사 cujo
+> - 핵심 어휘: grampear · escuta · metadado · inquérito · mandado · vazar · sigilo · dossiê
 > - 이번 화의 복선 설치: 「Lumen Serviços」가 ABIN 금고실 유지보수 위탁업체(→1부 11화) · Renato가 죽기 전 같은 금고실에서 로그를 복사했다는 Célia의 증언(→1부 11·12화 마지막 백업) · Nanda가 Tatu의 비밀을 눈치챔(→1부 9화) · 87% 복사본(→1부 7·8화)
 > - 이번 화의 복선 회수: 1화 「Vinte e dois degraus」(ABIN 본부 금고실 계단이었다) · 1화 Renato의 「Não confie no café」 · 2화 Tatu의 「Positivo」 · 5화 감시당한 만남(정보 유출 경로 의심)
 
@@ -36,8 +38,8 @@
 06. HENRIQUE: Nanda. O crachá.
     엔히키: 난다. 출입증.
 
-07. NANDA: Feito. Troquei a foto do Renato pela tua no sistema da Lumen.
-    난다: 끝났어. 루멘 시스템에서 헤나투 사진을 아저씨 걸로 바꿨어.
+07. NANDA: Troquei a foto do Renato pela tua no sistema da Lumen, antes que alguém percebesse.
+    난다: 누가 눈치채기 전에 루멘 시스템에서 헤나투 사진을 아저씨 걸로 바꿨어.
 
 08. HENRIQUE: E o nome?
     엔히키: 이름은?
@@ -74,11 +76,11 @@
 18. JOSUÉ: A essa hora?
     조주에: 이 시간에요?
 
-19. HENRIQUE: O alarme de temperatura disparou. Se esquentar, a sala desliga.
-    엔히키: 온도 경보가 울렸대요. 뜨거워지면 그 방이 꺼지거든요.
+19. HENRIQUE: O alarme de temperatura disparou. Se a sala esquentar, os servidores desligam.
+    엔히키: 온도 경보가 울렸어요. 방이 뜨거워지면 서버가 꺼져요.
 
-20. JOSUÉ: Ninguém me avisou de alarme.
-    조주에: 경보 얘긴 아무도 안 해 줬는데.
+20. JOSUÉ: Ninguém me avisou de alarme nenhum. Quero que o senhor espere aqui.
+    조주에: 경보 같은 건 아무도 얘기 안 해 줬는데요. 여기서 기다리세요.
 
 21. NANDA: Tio, mandei agora o alarme pro computador dele. Aparece em três, dois...
     난다: 아저씨, 방금 저 사람 컴퓨터로 경보 보냈어. 셋, 둘 뒤에 떠……
@@ -95,8 +97,8 @@
 25. TATU: Chefe, respira. Fala devagar.
     타투: 대장, 숨 쉬어요. 천천히 말해요.
 
-26. HENRIQUE: Era meu primo. Por isso me mandaram. Ninguém mais sabe a senha do rack.
-    엔히키: 제 사촌이었어요. 그래서 저를 보낸 거고요. 랙 비밀번호 아는 사람이 없어서.
+26. HENRIQUE: Era meu primo. Me mandaram porque ninguém mais sabe a senha do rack.
+    엔히키: 제 사촌이었어요. 랙 비밀번호를 아는 사람이 저밖에 없어서 보낸 거예요.
 
 27. JOSUÉ: Sinto muito. Ele era gente boa. Trazia pão de queijo para a guarita.
     조주에: 유감이에요. 좋은 사람이었는데. 경비실에 치즈빵 사 오곤 했어요.
@@ -116,8 +118,8 @@
 32. NANDA: Elevador não, tio. Tem câmera nova lá dentro.
     난다: 엘리베이터는 안 돼, 아저씨. 안에 새 카메라 있어.
 
-33. HENRIQUE: Eu vou pela escada. Claustrofobia.
-    엔히키: 전 계단으로 갈게요. 폐소공포증이 있어서.
+33. HENRIQUE: Eu vou pela escada, se o senhor não se importar. Claustrofobia.
+    엔히키: 괜찮으시면 계단으로 갈게요. 폐소공포증이라서요.
 
 34. JOSUÉ: Técnico com claustrofobia, que trabalha em sala-cofre?
     조주에: 폐소공포증 있는 기술자가 금고실에서 일해요?
@@ -137,20 +139,20 @@
 39. NANDA: Chora depois, véio. Tio, tem alguém no fim do corredor.
     난다: 울 건 나중에, 아재. 아저씨, 복도 끝에 누구 있어.
 
-40. HENRIQUE: Faxineira. Ela não olha para técnico.
-    엔히키: 청소부야. 기술자는 안 쳐다봐.
+40. HENRIQUE: É a faxineira. Fica tranquila, ela não olha para técnico.
+    엔히키: 청소부야. 걱정 마, 기술자는 쳐다보지도 않아.
 
-41. TATU: Ninguém olha para técnico. Por isso a gente via tudo.
-    타투: 기술자는 아무도 안 봐요. 그래서 우리가 다 봤죠.
+41. TATU: Ninguém olha para técnico. Por isso a gente via tudo, e grampeava tudo também.
+    타투: 아무도 기술자는 안 쳐다보죠. 그래서 우리가 다 봤고, 다 도청도 했고요.
 
 42. HENRIQUE: Esse corredor. O quadro do lago Paranoá ainda está aqui.
     엔히키: 이 복도. 파라노아 호수 그림이 아직 걸려 있네.
 
-43. NANDA: Tio, não é hora de museu. Nove minutos.
-    난다: 아저씨, 박물관 구경할 때 아니야. 9분.
+43. NANDA: Tio, não é hora de museu, a não ser que tu queira ser preso.
+    난다: 아저씨, 잡혀가고 싶은 게 아니면 지금 박물관 구경할 때가 아니야.
 
-44. HENRIQUE: Eu passei dezesseis anos neste corredor, Nanda.
-    엔히키: 이 복도에서 16년을 보냈어, 난다.
+44. HENRIQUE: Eu passei dezesseis anos neste corredor, Nanda, embora pareça que foi ontem.
+    엔히키: 어제 일 같지만, 난 이 복도에서 16년을 보냈어, 난다.
 
 45. NANDA: E agora tu tem nove minutos nele. Porta da escada, esquerda.
     난다: 그리고 이제 여기서 9분 남았어. 계단 문, 왼쪽.
@@ -175,8 +177,8 @@
 51. NANDA: Ele parou de falar. Véio, tu tá ouvindo ele?
     난다: 아저씨가 말을 멈췄어. 아재, 들려?
 
-52. TATU: Não. Sala-cofre bloqueia sinal. Paredes de aço, dois palmos.
-    타투: 아니. 금고실은 신호를 막아. 강철 벽, 두 뼘 두께.
+52. TATU: Não. A sala-cofre bloqueia qualquer sinal. Paredes de aço, dois palmos.
+    타투: 아니. 금고실은 어떤 신호든 다 막아. 강철 벽이 두 뼘이야.
 
 53. NANDA: Como tu sabe da espessura da parede?
     난다: 벽 두께는 어떻게 알아?
@@ -187,17 +189,17 @@
 55. NANDA: Ninguém sabe, mano. Nem o Google sabe.
     난다: 아무도 몰라. 구글도 모른다고.
 
-56. TATU: Eu fui da reserva técnica. Já trabalhei em sala parecida.
-    타투: 나 기술 예비군이었어. 비슷한 방에서 일한 적 있어.
+56. TATU: Eu fui da reserva técnica. Talvez eu tenha trabalhado numa sala parecida.
+    타투: 난 기술 예비역이었어. 비슷한 방에서 일했을 수도 있지.
 
 57. NANDA: Parecida ou essa?
     난다: 비슷한 방이야, 아니면 이 방이야?
 
-58. TATU: Tu faz pergunta igual a ele. Que coisa chata.
-    타투: 너도 대장처럼 질문하네. 지겹게스리.
+58. TATU: Tu faz pergunta igual a ele. Que coisa chata, menina.
+    타투: 너 질문하는 게 대장이랑 똑같다. 피곤하게, 얘는.
 
-59. NANDA: Responde igual a ele, então.
-    난다: 그럼 대장처럼 대답해.
+59. NANDA: Então quero que tu responda igual a ele, véio.
+    난다: 그럼 대답도 대장처럼 해 봐, 아저씨.
 
 60. TATU: ...
     타투: ……
@@ -211,8 +213,8 @@
 63. NANDA: Véio, olha pra mim. Aquela escuta do lustre. Tu conhecia.
     난다: 아재, 나 봐. 그 샹들리에 도청기. 아재가 알던 거지.
 
-64. TATU: Conhecia o modelo. Muita gente conhece.
-    타투: 모델을 알았지. 아는 사람 많아.
+64. TATU: Conhecia o modelo. Muita gente conhece, por mais que pareça estranho.
+    타투: 모델을 알았지. 이상해 보여도 아는 사람 많아.
 
 65. NANDA: Tu ficou branco quando o tio falou do servidor da Lumen.
     난다: 아저씨가 루멘 서버 얘기할 때 아재 얼굴 하얘졌어.
@@ -220,8 +222,8 @@
 66. TATU: Menina, eu tenho cinquenta e oito anos. Eu fico branco subindo escada.
     타투: 얘야, 난 쉰여덟이야. 계단만 올라가도 하얘져.
 
-67. NANDA: Não mente pra mim. Eu fui presa por causa de gente que mentia.
-    난다: 나한테 거짓말하지 마. 난 거짓말하는 사람들 때문에 감옥 갔어.
+67. NANDA: Não mente pra mim. Eu fui presa por causa de gente que mentia, tá ligado?
+    난다: 나한테 거짓말하지 마. 나 거짓말하는 놈들 때문에 감옥 갔었어, 알아?
 
 68. TATU: E eu fui preso por gente que falava a verdade. Em 1987.
     타투: 난 진실 말하는 사람들 때문에 영창 갔다. 1987년에.
@@ -241,8 +243,8 @@
 73. NANDA: Te ouvindo cortado. Descreve.
     난다: 끊겨서 들려. 설명해 봐.
 
-74. HENRIQUE: Doze racks. Um tem etiqueta da Lumen. Luz verde piscando.
-    엔히키: 랙 열두 개. 하나에 루멘 라벨. 초록 불 깜빡이고.
+74. HENRIQUE: Doze racks. Um tem etiqueta da Lumen, cuja luz verde está piscando.
+    엔히키: 랙 열두 개. 하나에 루멘 라벨이 붙어 있고, 거기 초록불이 깜빡여.
 
 75. TATU: O rack do fundo, chefe. Lado esquerdo. Porta com chave tubular.
     타투: 맨 안쪽 랙이에요, 대장. 왼쪽. 원통형 열쇠 문.
@@ -268,8 +270,8 @@
 82. HENRIQUE: Plugado. Luz azul.
     엔히키: 꽂았어. 파란 불.
 
-83. NANDA: Azul é bom. Começou a cópia. Dois por cento.
-    난다: 파란 불이면 좋아. 복사 시작. 2퍼센트.
+83. NANDA: Azul é bom. Começou a cópia, metadado e tudo. Dois por cento.
+    난다: 파란불이면 좋은 거야. 복사 시작했어, 메타데이터까지 전부. 2퍼센트.
 
 84. HENRIQUE: Quanto tempo para cem?
     엔히키: 100까지 얼마나 걸려?
@@ -285,41 +287,41 @@
 87. HENRIQUE: Delegada, agora não.
     엔히키: 수사관님, 지금은 안 돼요.
 
-88. DÉBORA: Fonseca me chamou para uma reunião às dez. Com gente da Abin.
-    데보라: 폰세카가 10시 회의에 날 불렀어. 아빈 사람들이랑.
+88. DÉBORA: Fonseca me chamou para uma reunião às dez. Quer que eu leve o inquérito.
+    데보라: 폰세카가 10시 회의에 날 불렀어. 수사 기록을 가져오래.
 
 89. HENRIQUE: Às dez da noite?
     엔히키: 밤 10시에요?
 
-90. DÉBORA: Às dez da noite. Ele perguntou de você. De novo.
-    데보라: 밤 10시에. 당신 얘길 물었어. 또.
+90. DÉBORA: Às dez da noite. Ele perguntou de você de novo, e se existe mandado.
+    데보라: 밤 10시. 또 당신에 대해 물었어. 영장이 있냐고.
 
 91. HENRIQUE: O que a senhora disse?
     엔히키: 뭐라고 하셨어요?
 
-92. DÉBORA: Que você está em São Paulo. Fato?
-    데보라: 당신은 상파울루에 있다고. 사실이야?
+92. DÉBORA: Que você está em São Paulo. Espero que seja verdade. É fato?
+    데보라: 당신이 상파울루에 있다고. 사실이길 바라. 사실이야?
 
 93. HENRIQUE: Não pergunte o que não quer ouvir.
     엔히키: 듣기 싫은 건 묻지 마세요.
 
-94. DÉBORA: Eu não ouvi esse plano. Nunca. Desligando.
-    데보라: 난 이 계획 못 들었어. 절대. 끊는다.
+94. DÉBORA: Eu não ouvi esse plano. Nunca. E se isso vazar, eu nego. Desligando.
+    데보라: 난 그 계획 못 들었어. 절대. 새어 나가면 난 부인할 거야. 끊는다.
 
 95. NANDA: Vinte e oito por cento. Tio, porta abrindo no corredor.
     난다: 28퍼센트. 아저씨, 복도에서 문 열려.
 
-96. CÉLIA: Quem está aí? Essa sala é restrita.
-    셀리아: 거기 누구예요? 여긴 제한 구역이에요.
+96. CÉLIA: Quem está aí? Essa sala é restrita, nível de sigilo máximo.
+    셀리아: 거기 누구예요? 여긴 출입 제한 구역이에요, 최고 보안 등급.
 
 97. HENRIQUE: Manutenção. Lumen. Alarme de temperatura.
     엔히키: 정비요. 루멘. 온도 경보.
 
-98. CÉLIA: Alarme de temperatura? Eu estou de plantão e não vi alarme.
-    셀리아: 온도 경보요? 저 당직인데 경보 못 봤는데요.
+98. CÉLIA: Alarme? Eu estou de plantão desde as seis e não vi alarme nenhum.
+    셀리아: 경보요? 6시부터 당직인데 경보 같은 건 못 봤어요.
 
-99. HENRIQUE: Chegou na guarita. Pode confirmar com o seu Josué.
-    엔히키: 경비실로 들어왔어요. 조주에 씨한테 확인하셔도 돼요.
+99. HENRIQUE: Chegou na guarita. Pode confirmar com o seu Josué, se quiser.
+    엔히키: 경비실로 들어왔어요. 원하시면 조주에 씨한테 확인해 보세요.
 
 100. CÉLIA: ... Henrique? Henrique Prado?
      셀리아: …… 엔히키? 엔히키 프라두?
@@ -339,8 +341,8 @@
 105. HENRIQUE: Eu sei. Eu fui ao enterro. Você não foi.
      엔히키: 알아. 장례식에 갔었어. 넌 안 왔더라.
 
-106. CÉLIA: Eu não fui porque tive medo. Ele também veio aqui.
-     셀리아: 무서워서 안 간 거야. 그 사람도 여기 왔었어.
+106. CÉLIA: Eu não fui porque tive medo de que me vissem lá. Ele também veio aqui.
+     셀리아: 누가 날 거기서 볼까 봐 무서워서 안 갔어요. 그 사람도 여기 왔었어요.
 
 107. HENRIQUE: Quando?
      엔히키: 언제?
@@ -351,8 +353,8 @@
 109. HENRIQUE: E o que ele fez?
      엔히키: 그래서 뭘 했는데?
 
-110. CÉLIA: A mesma coisa que você. Plugou alguma coisa naquele rack.
-     셀리아: 너랑 똑같은 거. 저 랙에 뭘 꽂았어.
+110. CÉLIA: A mesma coisa que você. Plugou alguma coisa naquele rack, como se fosse dono da sala.
+     셀리아: 당신이랑 똑같은 거요. 자기 방인 것처럼 저 랙에 뭔가를 꽂았어요.
 
 111. NANDA: Cinquenta e cinco. Tio, pergunta se ela vai chamar a segurança.
      난다: 55. 아저씨, 경비 부를 건지 물어봐.
@@ -360,8 +362,8 @@
 112. HENRIQUE: Você vai chamar a segurança, Célia?
      엔히키: 경비 부를 거야, 셀리아?
 
-113. CÉLIA: Eu deveria. Eu tenho um filho na faculdade.
-     셀리아: 불러야지. 대학 다니는 아들이 있는데.
+113. CÉLIA: Eu deveria, e você sabe por quê. Eu tenho um filho na faculdade.
+     셀리아: 그래야겠죠. 이유는 당신도 알잖아요. 대학 다니는 아들이 있어요.
 
 114. HENRIQUE: Eu sei. O Lucas. Engenharia, na UnB.
      엔히키: 알아. 루카스. UnB 공대.
@@ -378,26 +380,26 @@
 118. NANDA: Setenta e um. Tio, ela parou de respirar?
      난다: 71. 아저씨, 이 여자 숨 멈췄어?
 
-119. CÉLIA: O Renato disse uma coisa naquela noite. Que alguém ia vir depois dele.
-     셀리아: 헤나투가 그날 밤 그랬어. 자기 다음에 누가 올 거라고.
+119. CÉLIA: O Renato disse uma coisa naquela noite: que alguém viria depois dele.
+     셀리아: 그날 밤 헤나투가 한마디 했어요. 자기 다음에 누가 올 거라고.
 
 120. HENRIQUE: E você acreditou?
      엔히키: 그래서 믿었어?
 
-121. CÉLIA: Não. Eu achei que ele estava bêbado. Ele não estava.
-     셀리아: 아니. 술 취한 줄 알았어. 취한 게 아니었어.
+121. CÉLIA: Não. Achei que ele estivesse bêbado. Mas ele não estava.
+     셀리아: 아니요. 취한 줄 알았어요. 근데 안 취했더라고요.
 
 122. NANDA: Oitenta e um. Dois minutos para a sincronização, tio.
      난다: 81. 동기화까지 2분, 아저씨.
 
-123. CÉLIA: Eu vou subir. Vou demorar cinco minutos para ligar para a guarita.
-     셀리아: 난 올라갈게. 경비실에 전화하는 데 5분 걸릴 거야.
+123. CÉLIA: Eu vou subir. E vou demorar cinco minutos para ligar para a guarita.
+     셀리아: 난 올라갈게요. 그리고 경비실에 전화하는 데 5분 걸릴 거예요.
 
 124. HENRIQUE: Obrigado, Célia.
      엔히키: 고마워, 셀리아.
 
-125. CÉLIA: Não me agradece. Ele também me agradeceu.
-     셀리아: 고마워하지 마. 그 사람도 나한테 고맙다고 했어.
+125. CÉLIA: Não me agradece. Ele também me agradeceu, e olha onde ele está.
+     셀리아: 고마워하지 마요. 그 사람도 고맙다고 했어요. 그리고 지금 어디 있는지 봐요.
 
 ### 마무리 — 22시 11분, 정전된 금고실 → 비상계단 → 1층 복도
 
@@ -425,8 +427,8 @@
 133. HENRIQUE: Oitenta e sete serve?
      엔히키: 87이면 쓸 만해?
 
-134. NANDA: Depende do que estava nos treze que faltam.
-     난다: 빠진 13에 뭐가 있었는지에 달렸지.
+134. NANDA: Depende do que estava nos treze por cento que faltam. Pode ser o dossiê inteiro.
+     난다: 빠진 13퍼센트에 뭐가 있었느냐에 달렸어. 핵심 자료 전체일 수도 있고.
 
 135. TATU: Chefe, sai agora. Escada. Eu te espero no portão dos fundos.
      타투: 대장, 지금 나와요. 계단으로. 뒷문에서 기다릴게요.

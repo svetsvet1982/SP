@@ -8,7 +8,9 @@
 > - 등장인물: Raimundo(오토바이 택시 기사, 가상), Henrique, Valdomiro(시장, 가상), Bento(공사 현장 경비원, 가상), Flávio Mesquita(브라질리아 로비스트, 전화, 가상), Débora(플립폰), Nanda(전화)
 > - 반영 현안: P3 (「Emendas Pix」 — 사업계획·감독 없이 지자체 계좌로 직접 꽂히는 의원 예산 · 비밀 예산의 후신)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
-> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 2회: 04·77번 턴).
+> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내(낭독 예외 2회: 04·77번 턴). 낭독 턴은 30단어 이내.
+> - 문법 초점: 미래 접속법(se a estrada deixar, assim que cair, enquanto estiver, se tiver), 반과거 접속법 + 조건법(se aparecessem duas, seria melhor; se falasse, seria), 대과거(nem tinha servido), 현재 접속법(antes que, nem que seja, contanto que)
+> - 핵심 어휘: emenda parlamentar, propina, caixa dois, desvio, sigilo bancário, conta-bolsão
 > - 이번 화의 핵심 어휘: emenda parlamentar, transferência especial(emenda Pix), toma lá dá cá, base aliada, curral eleitoral, medição de obra, nota fiscal fria, foro privilegiado, gabinete
 > - 이번 화의 복선 설치: 예산 번호 「Emenda 2024/917」(→2부 8화 컨테이너 장부) · 건설사 Alvorada Engenharia의 PagLivre 계좌 · Flávio 「Quem indica é o gabinete do senador」 · Débora 「Foro privilegiado. Não é meu quintal.」(→2부 10화 Lourenço가 내미는 의회 내 이름 11개) · Seu Bento의 공책
 > - 이번 화의 복선 회수: 2부 1화 Vitória의 아버지 Augusto · 2부 2화 Lourenço의 0.8% · 「Quem paga a conta?」
@@ -49,8 +51,8 @@
 10. HENRIQUE: E quando alguém adoece, vai pra onde?
     엔히키: 누가 아프면 어디로 가요?
 
-11. RAIMUNDO: Pra Codó. Duas horas de estrada. Se a estrada deixar.
-    하이문두: 코도로요. 길로 두 시간. 길이 허락하면.
+11. RAIMUNDO: Pra Codó. Duas horas de estrada, se a estrada deixar e se chover pouco.
+    하이문두: 코두로요. 길이 허락하고 비가 덜 오면 두 시간 걸려요.
 
 12. HENRIQUE: E se não der tempo?
     엔히키: 시간이 모자라면요?
@@ -72,8 +74,8 @@
 17. HENRIQUE: Suco. Obrigado, prefeito.
     엔히키: 주스요. 감사합니다, 시장님.
 
-18. VALDOMIRO: Me disseram que o senhor é de um fundo. Fundo de investimento, né?
-    발도미루: 펀드에서 오셨다고 들었어요. 투자 펀드, 맞죠?
+18. VALDOMIRO: Me disseram que o senhor é de um fundo, desses que compram empresa. Seria isso?
+    발도미루: 회사 사들이는 그런 펀드에서 오셨다던데. 그런 거예요?
 
 19. HENRIQUE: Sesmaria Capital. A gente quer comprar a Alvorada Engenharia.
     엔히키: 세스마리아 캐피털요. 알보라다 엔지니어링을 인수하려고 해요.
@@ -84,8 +86,8 @@
 21. HENRIQUE: E o hospital.
     엔히키: 그리고 병원도요.
 
-22. VALDOMIRO: O hospital está na primeira fase.
-    발도미루: 병원은 1단계에 있어요.
+22. VALDOMIRO: O hospital está na primeira fase. Assim que a segunda emenda cair, a gente começa a segunda.
+    발도미루: 병원은 1단계예요. 두 번째 예산이 들어오는 대로 2단계를 시작하죠.
 
 23. HENRIQUE: A placa diz "obra concluída".
     엔히키: 간판엔 "공사 완료"라고 돼 있던데요.
@@ -99,8 +101,8 @@
 26. VALDOMIRO: Rapaz, o senhor é engraçado. Paulista é tudo assim, apressado.
     발도미루: 이 사람 재밌네. 상파울루 사람들은 다 이렇게 급해요.
 
-27. HENRIQUE: Como esse dinheiro chegou aqui, prefeito?
-    엔히키: 이 돈이 여기 어떻게 왔죠, 시장님?
+27. HENRIQUE: Como esse dinheiro chegou aqui, prefeito, se a cidade nem tem projeto aprovado?
+    엔히키: 시에 승인된 설계도 하나 없는데, 이 돈은 어떻게 여기까지 왔죠, 시장님?
 
 28. VALDOMIRO: Emenda Pix. A coisa mais bonita que Brasília já inventou.
     발도미루: 에멘다 픽스요. 브라질리아가 만든 것 중에 제일 예쁜 거죠.
@@ -111,17 +113,17 @@
 30. VALDOMIRO: Cai direto na conta da prefeitura. Sem convênio, sem projeto, sem fiscal.
     발도미루: 시청 계좌로 바로 꽂혀요. 협약도, 사업계획도, 감독관도 없이.
 
-31. HENRIQUE: Sem ninguém perguntando pra onde vai.
-    엔히키: 어디로 가는지 묻는 사람도 없이.
+31. HENRIQUE: Sem ninguém perguntando pra onde vai, nem quem fica com a diferença.
+    엔히키: 어디로 가는지, 차액은 누가 챙기는지 아무도 안 묻고요.
 
-32. VALDOMIRO: Pergunta pra quê? Vai pro povo. O povo precisa.
-    발도미루: 뭐 하러 물어요? 주민한테 가는 거예요. 주민들이 필요하니까.
+32. VALDOMIRO: Pergunta pra quê? Vai pro povo. Se o povo precisa, o dinheiro tem que vir.
+    발도미루: 물어서 뭐 해요? 주민들한테 가는데. 주민이 필요하면 돈은 와야죠.
 
 33. HENRIQUE: E quem escolheu a Alvorada pra fazer a obra?
     엔히키: 그럼 알보라다를 시공사로 고른 건 누구죠?
 
-34. VALDOMIRO: Teve licitação. Tudo certinho. Uma empresa só apareceu, mas teve.
-    발도미루: 입찰 있었어요. 다 제대로. 업체가 하나만 왔지만, 있긴 있었어요.
+34. VALDOMIRO: Teve licitação, tudo certinho. Só apareceu uma empresa, mas teve. Se aparecessem duas, seria melhor ainda.
+    발도미루: 입찰 있었어요, 다 정식으로. 업체가 하나만 나왔지만 했죠. 둘 나왔으면 더 좋았겠지만.
 
 35. HENRIQUE: Uma só. Por coincidência.
     엔히키: 하나만. 우연히.
@@ -129,17 +131,17 @@
 36. VALDOMIRO: Por coincidência, doutor. Aqui no Maranhão tem muita coincidência.
     발도미루: 우연히요, 선생. 여기 마라냥엔 우연이 많아요.
 
-37. HENRIQUE: E o deputado que mandou a emenda? O que ele ganha?
-    엔히키: 그럼 예산 보낸 의원은요? 그 사람은 뭘 얻죠?
+37. HENRIQUE: E o deputado que mandou a emenda? O que ele ganharia com isso, além de voto?
+    엔히키: 예산을 보낸 하원의원은요? 표 말고 그 사람은 뭘 얻죠?
 
-38. VALDOMIRO: Ganha voto, ora. Eu entrego a cidade, ele entrega o dinheiro.
-    발도미루: 표를 얻지, 뭘. 난 도시를 넘기고, 그 사람은 돈을 넘기고.
+38. VALDOMIRO: Ganha voto, ora. Eu entrego a cidade, ele entrega o dinheiro. Propina é coisa de cidade grande.
+    발도미루: 표를 얻지, 뭘. 난 도시를 주고, 그 사람은 돈을 주고. 뇌물은 대도시 얘기예요.
 
 39. HENRIQUE: Toma lá dá cá.
     엔히키: 주고받기군요.
 
-40. VALDOMIRO: Que palavra feia. Eu chamo de parceria. Base aliada.
-    발도미루: 말이 험하네. 난 파트너십이라고 해요. 여당 연합이죠.
+40. VALDOMIRO: Que palavra feia. Eu chamo de parceria, base aliada. Não é caixa dois, é amizade.
+    발도미루: 말 참 밉게 하네. 난 동반자 관계라고 해요. 여당 연합. 비자금이 아니라 우정이죠.
 
 41. HENRIQUE: E quantos votos tem São Lázaro?
     엔히키: 상라자루엔 표가 몇 개나 있죠?
@@ -150,20 +152,20 @@
 43. HENRIQUE: Noventa e sete por cento. Nem na Coreia do Norte.
     엔히키: 97퍼센트. 북한에서도 안 나오겠네요.
 
-44. VALDOMIRO: É o carinho do povo, doutor. O povo é grato.
-    발도미루: 주민들 애정이죠, 선생. 주민들이 고마워하는 거예요.
+44. VALDOMIRO: É o carinho do povo, doutor. O povo é grato, por mais que reclame.
+    발도미루: 주민들 애정이에요, 선생. 아무리 불평해도 주민들은 고마워해요.
 
 45. HENRIQUE: Grato por um hospital que não existe.
     엔히키: 있지도 않은 병원에 고마워하는군요.
 
-46. VALDOMIRO: Grato pela placa. A placa já é esperança.
-    발도미루: 간판에 고마워하는 거죠. 간판도 희망이에요.
+46. VALDOMIRO: Grato pela placa. Enquanto a placa estiver lá, o povo tem esperança.
+    발도미루: 간판이 고마운 거죠. 간판이 서 있는 한, 주민들은 희망이 있어요.
 
 47. HENRIQUE: E a esperança tem conta bancária?
     엔히키: 그 희망은 은행 계좌도 있나요?
 
-48. VALDOMIRO: Agora o senhor está fazendo pergunta de polícia.
-    발도미루: 이제 경찰 같은 질문을 하시네.
+48. VALDOMIRO: Agora o senhor está fazendo pergunta de polícia. Se eu soubesse, nem tinha servido o suco.
+    발도미루: 이제 경찰 같은 질문을 하시네. 알았으면 주스도 안 내왔지.
 
 49. HENRIQUE: Pergunta de comprador. Quem paga a conta, prefeito?
     엔히키: 사는 사람 질문이에요. 계산은 누가 하죠, 시장님?
@@ -182,8 +184,8 @@
 53. BENTO: O do fundo? Que comprou a firma?
     벤투: 그 펀드 양반? 회사 산다는?
 
-54. HENRIQUE: Que quer comprar. Ainda não comprou nada.
-    엔히키: 사려는 거죠. 아직 아무것도 안 샀어요.
+54. HENRIQUE: Que quer comprar. Ainda não comprou nada, e talvez nem compre.
+    엔히키: 사고 싶어 하는 사람요. 아직 아무것도 안 샀고, 어쩌면 안 살지도 몰라요.
 
 55. BENTO: Então senta aí. Tem rede e tem café. Hospital não tem.
     벤투: 그럼 앉으시오. 해먹도 있고 커피도 있소. 병원은 없지만.
@@ -191,8 +193,8 @@
 56. HENRIQUE: O senhor guarda o quê, aqui, de noite?
     엔히키: 밤에 여기서 뭘 지키세요?
 
-57. BENTO: Nada. A Alvorada me paga mil e duzentos pra guardar nada.
-    벤투: 아무것도. 알보라다가 천2백 주고 아무것도 안 지키게 하지.
+57. BENTO: Nada. A Alvorada me paga mil e duzentos pra guardar nada, contanto que eu fique calado.
+    벤투: 아무것도. 입 다물고 있는 조건으로 아우보라다가 아무것도 안 지키는 데 1,200을 줘요.
 
 58. HENRIQUE: Há quanto tempo?
     엔히키: 언제부터요?
@@ -209,8 +211,8 @@
 62. HENRIQUE: ... Eu sinto muito, Seu Bento.
     엔히키: …… 정말 유감입니다, 벤투 씨.
 
-63. BENTO: Aí veio a placa. E me deram o emprego de vigiar a placa.
-    벤투: 그다음에 간판이 왔지. 그리고 그 간판 지키는 일을 나한테 줬소.
+63. BENTO: Aí veio a placa. E me deram o emprego de vigiar a placa, como se fosse um favor.
+    벤투: 그러고 간판이 왔지. 무슨 은혜라도 베푸는 것처럼 그 간판 지키는 일을 나한테 줬어요.
 
 64. HENRIQUE: Alguma vez veio caminhão? Material? Operário?
     엔히키: 트럭이 온 적은요? 자재나 인부는요?
@@ -221,8 +223,8 @@
 66. HENRIQUE: Foto pra quê?
     엔히키: 사진은 왜요?
 
-67. BENTO: Pra medição. O engenheiro de São Luís disse que precisava mostrar avanço.
-    벤투: 공정 확인용이래. 상루이스에서 온 기사가 진척을 보여 줘야 한다고 했소.
+67. BENTO: Pra medição. O engenheiro de São Luís disse que precisava mostrar avanço, nem que fosse areia.
+    벤투: 기성 측정용으로요. 상루이스에서 온 기술자가 모래라도 진척을 보여 줘야 한다고 했어요.
 
 68. HENRIQUE: E a areia ainda está aí?
     엔히키: 그 모래는 아직 있어요?
@@ -254,8 +256,8 @@
 77. BENTO: (lendo) "Medição três. Estrutura concluída, cem por cento. Valor liberado: dois milhões e cem. Pagamento via PagLivre."
     벤투: (읽으며) "3차 공정 확인. 골조 완료, 100퍼센트. 지급액 210만. 팍리브리로 지급."
 
-78. HENRIQUE: PagLivre. Uma prefeitura do Maranhão pagando por uma fintech de São Paulo.
-    엔히키: 팍리브리. 마라냥 시청이 상파울루 핀테크로 돈을 낸다.
+78. HENRIQUE: PagLivre. Uma prefeitura do Maranhão pagando por uma fintech de São Paulo. Isso é desvio com recibo.
+    엔히키: 팍리브리. 마라냥의 시청이 상파울루 핀테크를 통해 돈을 낸다. 영수증 달린 횡령이네요.
 
 79. BENTO: Eu não entendo dessas palavras. Mas o nome era bonito. Livre.
     벤투: 그런 말은 난 모르오. 근데 이름은 예뻤지. 자유.
@@ -269,8 +271,8 @@
 82. HENRIQUE: O que ele queria?
     엔히키: 뭘 원했는데요?
 
-83. BENTO: Saber se eu falava com alguém. Eu disse que só falo com as cabras.
-    벤투: 내가 누구랑 얘기하는지 알고 싶어 했소. 염소랑만 한다고 했지.
+83. BENTO: Saber se eu falava com alguém. Eu disse que, se falasse, seria com as cabras.
+    벤투: 내가 누구랑 말하는지 알고 싶어 했어요. 말을 한다면 염소들하고나 한다고 했죠.
 
 84. HENRIQUE: E agora o senhor está falando comigo.
     엔히키: 그리고 지금은 저랑 얘기하고 계시네요.
@@ -298,8 +300,8 @@
 91. HENRIQUE: Eu estou na frente de um hospital de oito milhões. É um pasto.
     엔히키: 지금 8백만짜리 병원 앞인데요. 목초지예요.
 
-92. FLÁVIO: É um hospital em fase de maturação. Termo técnico.
-    플라비우: 숙성 단계에 있는 병원이죠. 전문 용어예요.
+92. FLÁVIO: É um hospital em fase de maturação. Termo técnico, caso o senhor queira anotar.
+    플라비우: 숙성 단계에 있는 병원이죠. 적고 싶으시면, 전문 용어예요.
 
 93. HENRIQUE: E a Alvorada recebe pela PagLivre. Termo técnico também?
     엔히키: 알보라다는 팍리브리로 돈을 받고요. 그것도 전문 용어예요?
@@ -310,8 +312,8 @@
 95. HENRIQUE: Porque a Sesmaria vai comprar a Alvorada. E eu assino o risco.
     엔히키: 세스마리아가 알보라다를 살 거고, 리스크 서명은 내가 하니까요.
 
-96. FLÁVIO: Então assina e pronto. A Vitória já aprovou.
-    플라비우: 그럼 서명하고 끝내요. 비토리아가 이미 승인했어요.
+96. FLÁVIO: Então assina e pronto. A Vitória já aprovou, e eu não contrariaria a Vitória.
+    플라비우: 그럼 서명하고 끝내요. 비토리아가 이미 승인했고, 나라면 비토리아를 거스르지 않겠어요.
 
 97. HENRIQUE: A Vitória aprovou uma planilha. Eu estou vendo cabras.
     엔히키: 비토리아는 엑셀을 승인했죠. 난 염소를 보고 있고요.
@@ -328,8 +330,8 @@
 101. HENRIQUE: Garantida por quem?
      엔히키: 누가 보장하는데요?
 
-102. FLÁVIO: Por quem indica. Emenda não cai do céu. Alguém aponta o dedo.
-     플라비우: 지정하는 사람이요. 예산은 하늘에서 안 떨어져요. 누군가 손가락으로 가리키죠.
+102. FLÁVIO: Por quem indica. Emenda não cai do céu; alguém aponta o dedo antes que ela caia.
+     플라비우: 지목하는 사람이요. 예산은 하늘에서 안 떨어져요. 떨어지기 전에 누가 손가락으로 찍어 주죠.
 
 103. HENRIQUE: E o dedo é do deputado que cortou a fita do cemitério.
      엔히키: 그 손가락은 묘지 테이프 자른 의원 거고요.
@@ -340,14 +342,14 @@
 105. HENRIQUE: Quem?
      엔히키: 누구요?
 
-106. FLÁVIO: Ah, não. Isso não se fala por telefone. Nem no Maranhão.
-     플라비우: 아, 안 돼요. 그건 전화로 하는 얘기가 아니에요. 마라냥에서도.
+106. FLÁVIO: Ah, não. Isso não se fala por telefone, nem que a linha seja segura.
+     플라비우: 아, 안 돼요. 그건 회선이 안전하다 해도 전화로 할 얘기가 아니에요.
 
 107. HENRIQUE: Então eu escrevo no relatório: "fornecedor sem obra, risco alto."
      엔히키: 그럼 보고서에 쓰죠. "공사 실적 없는 업체, 고위험."
 
-108. FLÁVIO: Ou o senhor escreve "risco moderado". E ganha um por cento da carteira.
-     플라비우: 아니면 "중간 위험"이라고 쓰시든가. 그리고 포트폴리오의 1퍼센트를 받으시고.
+108. FLÁVIO: Ou o senhor escreve "risco moderado" e ganha um por cento da carteira. Ninguém chamaria de propina.
+     플라비우: 아니면 "리스크 보통"이라고 쓰고 포트폴리오의 1퍼센트를 받든가요. 아무도 뇌물이라고 안 할 거예요.
 
 109. HENRIQUE: Um por cento de quanto?
      엔히키: 얼마의 1퍼센트요?
@@ -361,8 +363,8 @@
 112. FLÁVIO: Silêncio de paulista fazendo conta. Eu conheço esse som.
      플라비우: 상파울루 사람이 계산하는 침묵이네. 그 소리 알아요.
 
-113. HENRIQUE: Eu quero o nome de quem aponta o dedo. Antes do dinheiro.
-     엔히키: 손가락 주인 이름을 원해요. 돈보다 먼저.
+113. HENRIQUE: Eu quero o nome de quem aponta o dedo antes que qualquer dinheiro saia.
+     엔히키: 돈이 한 푼이라도 나가기 전에 손가락으로 찍는 사람 이름을 알고 싶어요.
 
 114. FLÁVIO: O senhor quer o nome. Eu quero o relatório. Ninguém quer o hospital.
      플라비우: 당신은 이름을 원하고, 난 보고서를 원하죠. 병원을 원하는 사람은 없고요.
@@ -376,8 +378,8 @@
 117. HENRIQUE: O homem que vocês pagam pra vigiar uma placa.
      엔히키: 당신들이 간판 지키라고 돈 주는 사람요.
 
-118. FLÁVIO: Ah, o vigia. Ele fala demais. Vou pedir pra Alvorada trocar.
-     플라비우: 아, 경비원. 말이 많더군요. 알보라다에 바꾸라고 해야겠네.
+118. FLÁVIO: Ah, o vigia. Ele fala demais. Vou pedir pra Alvorada que troque o homem.
+     플라비우: 아, 경비. 말이 너무 많아. 아우보라다한테 사람 바꾸라고 해야겠네.
 
 119. HENRIQUE: Se ele perder o emprego, o relatório diz "risco alto". Em inglês.
      엔히키: 그 사람이 일자리를 잃으면, 보고서엔 "고위험"이라고 써요. 영어로.
@@ -402,8 +404,8 @@
 
 ### 마무리 — 「Pousada Itapecuru」 방, 밤 23시
 
-126. DÉBORA: Fala. Ouvi dizer que você está no Maranhão. Quem autorizou?
-     데보라: 말해요. 마라냥에 있다면서요. 누가 허락했어요?
+126. DÉBORA: Fala. Ouvi dizer que você está no Maranhão. Quem autorizou, se eu não autorizei?
+     데보라: 말해요. 마라냥에 있다면서요. 내가 허락 안 했는데, 누가 허락했어요?
 
 127. HENRIQUE: A minha chefe. Due diligence. Viagem paga pela Sesmaria.
      엔히키: 내 상사요. 실사 출장이에요. 비용은 세스마리아가 내고.
@@ -414,20 +416,20 @@
 129. HENRIQUE: Um hospital de oito milhões feito de areia e cabra. Pago pela PagLivre.
      엔히키: 모래랑 염소로 지은 8백만짜리 병원. 팍리브리로 결제된.
 
-130. DÉBORA: Emenda parlamentar. Isso é com o STF, Henrique. Foro privilegiado.
-     데보라: 의원 예산이네요. 그건 대법원 관할이에요, 엔히키. 면책 특권.
+130. DÉBORA: Emenda parlamentar. Se tiver deputado no meio, isso é com o STF, Henrique. Foro privilegiado.
+     데보라: 의원 예산이요. 의원이 끼어 있으면 대법원 소관이에요, 엔히키. 면책 특권 관할이죠.
 
 131. HENRIQUE: E o dinheiro passa pela mesma conta-bolsão dos aposentados.
      엔히키: 그 돈이 노인들 돈이랑 같은 통합 계좌를 지나가요.
 
-132. DÉBORA: Aí é comigo. Mas o deputado não é meu quintal.
-     데보라: 그럼 내 소관이죠. 하지만 의원은 내 앞마당이 아니에요.
+132. DÉBORA: Aí é comigo, e eu peço a quebra do sigilo bancário. Mas o deputado não é meu quintal.
+     데보라: 그건 내 소관이에요. 계좌 추적도 청구하고요. 하지만 하원의원은 내 관할이 아니에요.
 
 133. HENRIQUE: E se não for só um deputado?
      엔히키: 의원 한 명이 아니라면요?
 
-134. DÉBORA: Então é pior. Me traz nome. Nome com documento.
-     데보라: 그럼 더 나쁘죠. 이름을 가져와요. 서류 붙은 이름.
+134. DÉBORA: Então é pior. Me traz nome, nome com documento, antes que alguém apague tudo.
+     데보라: 그럼 더 나쁘죠. 누가 다 지우기 전에 이름을 가져와요. 서류 붙은 이름으로.
 
 135. HENRIQUE: O lobista falou em "gabinete do senador". Sem dizer qual.
      엔히키: 로비스트가 "상원의원 사무실"이라고 했어요. 누군지는 말 안 하고.
@@ -438,8 +440,8 @@
 137. HENRIQUE: Regra dois. Eu só decorei. Dez e trinta e um da noite.
      엔히키: 규칙 2조. 외우기만 했어요. 밤 10시 31분.
 
-138. DÉBORA: Bom menino. Volta amanhã. O primeiro voo.
-     데보라: 착하네. 내일 돌아와요. 첫 비행기로.
+138. DÉBORA: Bom menino. Volta amanhã, no primeiro voo, e não fala com ninguém até chegar.
+     데보라: 착하네. 내일 첫 비행기로 돌아와요. 도착할 때까진 아무하고도 말하지 말고.
 
 139. HENRIQUE: E o Seu Bento?
      엔히키: 벤투 씨는요?
@@ -450,8 +452,8 @@
 141. HENRIQUE: A única pessoa nessa cidade que anota alguma coisa.
      엔히키: 이 도시에서 뭔가를 적어 두는 유일한 사람이요.
 
-142. DÉBORA: Tira foto do caderno. Com data. E deixa o original com ele.
-     데보라: 공책 사진 찍어요. 날짜 넣어서. 원본은 그 사람한테 두고.
+142. DÉBORA: Tira foto do caderno, com data. Deixa o original com ele, pra que ninguém diga que roubou.
+     데보라: 공책 사진 찍어요, 날짜 넣어서. 훔쳤다는 말 안 나오게 원본은 그분한테 두고요.
 
 143. NANDA: Tio! Atende o normal, não o tijolão. Tenho coisa quente.
      난다: 아저씨! 벽돌폰 말고 일반 폰 받아. 뜨거운 거 있어.
