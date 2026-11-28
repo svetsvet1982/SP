@@ -5,7 +5,7 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 8화 · 서사 기능: 추격 · 디지털 위협
 > - 배경: 새벽 4시 50분, Ver-o-Peso 아사이 부두(Feira do Açaí) → 약초 노점 골목 → Pedra do Peixe 생선 부두 → 오전 6시, Porto do Sal의 아사이 배 「Filho de Nazaré」 → 오전 9시, Cidade Velha의 Luísa 임대방 → 오전 11시, 같은 방
-> - 등장인물: Maneco(아사이 짐꾼), Henrique, Débora, Nanda(전화·화상), Dona Rosa(약초 상인 erveira), Seu Benedito(생선 장수), Bia, Kauã, Ivan, Luísa, Vitória(전화), Jandira(전화), 「Bia」(딥페이크 영상)
+> - 등장인물: Maneco(아사이 짐꾼), Henrique, Débora, Nanda(전화·화상), Dona Rosa(약초 상인 erveira), Seu Dico(생선 장수), Bia, Kauã, Ivan, Luísa, Vitória(전화), Jandira(전화), 「Bia」(딥페이크 영상)
 > - 반영 현안: P10 (AI 딥페이크 · 음성 복제 · 조직적 동시 유포 disparo coordenado) · P8/P9 배경(경계 표지 사진이라는 증거)
 > - 난이도: B2+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 2회: 91·150번 턴 — 영상 재생).
@@ -138,38 +138,38 @@
 39. DONA ROSA: Égua, que homem teimoso. Vai, vai logo.
     도나 호자: 에구아, 고집도 세라. 가요, 얼른 가.
 
-40. SEU BENEDITO: Dourada fresquinha, filhote, pescada! Olha o pitiú de primeira!
-    세우 베네지투: 싱싱한 도라다, 필료치, 페스카다! 이 비린내 좀 맡아 봐, 일등품이야!
+40. SEU DICO: Dourada fresquinha, filhote, pescada! Olha o pitiú de primeira!
+    세우 지쿠: 싱싱한 도라다, 필료치, 페스카다! 이 비린내 좀 맡아 봐, 일등품이야!
 
 41. DÉBORA: O senhor viu dois jovens correndo? Umas três da manhã?
     데보라: 젊은 애 둘이 뛰어가는 거 보셨어요? 새벽 세 시쯤?
 
-42. SEU BENEDITO: Três da manhã eu tava descarregando. Vi correria, sim.
-    세우 베네지투: 세 시면 짐 내리고 있었지. 뛰어다니는 건 봤어요.
+42. SEU DICO: Três da manhã eu tava descarregando. Vi correria, sim.
+    세우 지쿠: 세 시면 짐 내리고 있었지. 뛰어다니는 건 봤어요.
 
 43. DÉBORA: E depois?
     데보라: 그다음엔요?
 
-44. SEU BENEDITO: Os dois pularam num barco de açaí. O "Filho de Nazaré".
-    세우 베네지투: 둘이 아사이 배에 뛰어들었어요. "나자레의 아들"호에.
+44. SEU DICO: Os dois pularam num barco de açaí. O "Filho de Nazaré".
+    세우 지쿠: 둘이 아사이 배에 뛰어들었어요. "나자레의 아들"호에.
 
 45. HENRIQUE: E os homens de boné?
     엔히키: 모자 쓴 남자들은요?
 
-46. SEU BENEDITO: Um sumiu no mercado. O outro tinha cara de quem já matou gente.
-    세우 베네지투: 하나는 시장 안으로 사라졌고. 다른 하나는 사람 죽여 본 얼굴이었어요.
+46. SEU DICO: Um sumiu no mercado. O outro tinha cara de quem já matou gente.
+    세우 지쿠: 하나는 시장 안으로 사라졌고. 다른 하나는 사람 죽여 본 얼굴이었어요.
 
 47. HENRIQUE: Alto, cabeça raspada, cicatriz no queixo? Não fala nada?
     엔히키: 키 크고, 머리 밀고, 턱에 흉터? 말 한 마디 안 하고요?
 
-48. SEU BENEDITO: Esse. Ficou no cais, olhando o barco ir. Sem pressa. Esperando.
-    세우 베네지투: 그 사람. 부두에 서서 배가 가는 걸 봤어요. 서두르지도 않고. 기다리듯이.
+48. SEU DICO: Esse. Ficou no cais, olhando o barco ir. Sem pressa. Esperando.
+    세우 지쿠: 그 사람. 부두에 서서 배가 가는 걸 봤어요. 서두르지도 않고. 기다리듯이.
 
 49. DÉBORA: Ivan.
     데보라: 이반.
 
-50. SEU BENEDITO: O "Filho de Nazaré" atraca no Porto do Sal. Vai rápido.
-    세우 베네지투: "나자레의 아들"은 소금 항구에 대요. 빨리 가 봐요.
+50. SEU DICO: O "Filho de Nazaré" atraca no Porto do Sal. Vai rápido.
+    세우 지쿠: "나자레의 아들"은 소금 항구에 대요. 빨리 가 봐요.
 
 ### 장면 2 — Porto do Sal, 아사이 배 「Filho de Nazaré」, 오전 6시
 

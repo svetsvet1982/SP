@@ -393,7 +393,7 @@
 123. HENRIQUE: O senhor conheceu o meu pai?
      엔히키: 우리 아버지를 아셨어요?
 
-124. OTÁVIO: Eu li a ficha dele, meu filho. Em mil novecentos e oitenta. Quarenta e um dias.
+124. OTÁVIO: Li a ficha dele, meu filho. Em 1980. Quarenta e um dias.
      오타비우: 그 사람 기록을 읽었지, 얘야. 1980년에. 41일.
 
 125. OTÁVIO: Dinheiro não dorme. Nem quem conta. Boa noite, Henrique.
@@ -413,7 +413,7 @@
 129. HENRIQUE: O senhor fala bem português.
      엔히키: 포르투갈어 잘하시네요.
 
-130. JACK: Eu falo corretamente. Bem é outra coisa. Minha esposa diz que eu falo como um manual.
+130. JACK: Falo corretamente. Bem é outra coisa. Minha esposa diz: "como um manual".
      잭: 정확하게 말할 뿐입니다. 잘하는 건 다르죠. 아내는 제가 설명서처럼 말한답니다.
 
 131. HENRIQUE: E de onde é o manual?

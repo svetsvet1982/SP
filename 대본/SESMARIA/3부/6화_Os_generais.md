@@ -415,7 +415,7 @@
 130. HENRIQUE: E a lista. Os três nomes no papel do Brito.
      엔히키: 그리고 명단. 브리투 쪽지에 있던 이름 셋.
 
-131. NANDA: O papel eu não tenho. Mas tem uma transmissão às 23h50. Ele leu em voz alta.
+131. NANDA: O papel eu não tenho. Mas tem transmissão às 23h50. Ele leu alto.
      난다: 쪽지는 없어. 근데 23시 50분 송신이 있어. 큰 소리로 읽었더라.
 
 132. HENRIQUE: Por que ele leria em voz alta, no rádio?
