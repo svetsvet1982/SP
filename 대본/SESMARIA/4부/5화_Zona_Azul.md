@@ -9,7 +9,7 @@
 > - 반영 현안: P9 (COP30 블루존 — 유엔 관리 구역 · 개최국 연락창구의 권한), P10 배경(신원 도용 · 디지털 기록 조작)
 > - 난이도: B2+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 22단어 이내(낭독 예외 2회: 22·99번 턴). 유엔 측 인물은 영어·포르투갈어를 섞어 말한다(영어 문장도 22단어 이내).
-> - 문법 초점: 과거 반사실(se eu tivesse perdido…, teria…; se tivessem pedido…) · 대과거(tinha sido impresso, tinham cancelado) · 관계사 cujo/onde · 접속법 현재·과거(antes que, para que, como se, mesmo que) · 조건법(seria, assinaria) · 간접화법
+> - 문법 초점: 과거 반사실(se eu tivesse perdido…, saberia; podia ter sido pior) · 대과거(tinha levado tiro, não tinha me dito) · 관계사 cujo/onde · 접속법 현재·과거(antes que, para que, como se, mesmo que) · 조건법(seria, assinaria) · 간접화법
 > - 핵심 어휘: garimpo/garimpeiro, terra indígena, demarcação, cúpula · 복습(이전 부): araponga, Itamaraty
 > - 언어 포인트: 보안·출입 어휘(credencial, crachá, leitor, segunda via, registro de acesso, escolta), 헤시피 말투(visse, arretado), 영어–포르투갈어 코드 스위칭
 > - 이번 화의 복선 설치: 개최국 요청 코드 「AE-PR-01」 — 대통령실 특별보좌관실(→9화 Otávio) · Henrique의 이름이 블루존 안을 돌아다닌다(→6화 「누명」 설계) · Bira의 PF 진술(→12화)
@@ -278,7 +278,7 @@
     데보라: 에어컨 있고 카샤사는 없어요, 비라 씨.
 
 85. BIRA: Égua. Sempre tem um porém, até na casa da polícia.
-    비라: 이야. 경찰 집에도 늘 '단' 이 붙는구나.
+    비라: 이야. 경찰 집에도 꼭 하나씩 빠지는 게 있구나.
 
 ### 절정 — 오전 11시, 유엔 보안 사무실
 
