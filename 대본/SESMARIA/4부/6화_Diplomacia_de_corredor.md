@@ -25,8 +25,8 @@
 01. DÉBORA: Equipe dois. Posição.
     데보라: 2팀. 위치.
 
-02. RÁDIO: Pavilhão do Brasil. Ninguém com essa descrição, delegada.
-    무전: 브라질관입니다. 인상착의 맞는 사람 없습니다, 수사관님.
+02. RÁDIO: Pavilhão do Brasil. Ninguém com essa descrição por aqui, delegada.
+    무전: 브라질관입니다. 여기엔 그런 인상착의 없습니다, 수사관님.
 
 03. HENRIQUE: Ele passou por aqui há três minutos. Pede as câmeras do pavilhão antes que alguém apague.
     엔히키: 3분 전에 여기를 지나갔어. 누가 지우기 전에 파빌리온 카메라 영상을 요청해.
@@ -46,8 +46,8 @@
 08. DÉBORA: Lixeira da esquerda. Reciclável. Mexe com cuidado, Sakamoto.
     데보라: 왼쪽 쓰레기통. 재활용. 조심해서 뒤져, 사카모투.
 
-09. HENRIQUE: Copo de café. Guardanapo. Um boné azul.
-    엔히키: 커피 컵. 냅킨. 파란 모자.
+09. HENRIQUE: Copo de café, guardanapo e um boné azul, ainda quente.
+    엔히키: 커피 컵, 냅킨, 그리고 파란 모자. 아직 따뜻해.
 
 10. DÉBORA: E?
     데보라: 그리고?
@@ -55,11 +55,11 @@
 11. HENRIQUE: E isto. Cortado em dois.
     엔히키: 그리고 이거. 반으로 잘린.
 
-12. DÉBORA: O crachá. Com a sua cara.
-    데보라: 그 출입증. 네 얼굴 박힌.
+12. DÉBORA: O crachá. Com a sua cara, cortado ao meio.
+    데보라: 출입증이네. 네 얼굴 박힌 채로 반으로 잘렸어.
 
-13. HENRIQUE: Com a minha cara e o meu nome no lugar errado.
-    엔히키: 내 얼굴과 내 이름이 엉뚱한 곳에 있었지.
+13. HENRIQUE: Com a minha cara e o meu nome, jogados no lugar errado.
+    엔히키: 내 얼굴이랑 내 이름이 엉뚱한 데 버려져 있네.
 
 14. DÉBORA: Ou no lugar certo. Depende de quem leia o registro, e de quando.
     데보라: 아니면 제자리에 있는 거거나. 누가, 언제 기록을 읽느냐에 달렸지.
@@ -105,8 +105,8 @@
 27. JOVEM ATIVISTA: Licença, tem tomada aqui? Meu celular morreu no meio da plenária.
     청년 활동가: 실례지만, 여기 콘센트 있어요? 본회의 도중에 폰이 꺼졌어요.
 
-28. GARÇOM: Tomada só atrás do freezer, mana. Pede pro moço ali.
-    종업원: 콘센트는 냉동고 뒤에만 있어, 언니. 저기 아저씨한테 말해 봐.
+28. GARÇOM: Tomada só atrás do freezer, mana. Pede pro moço ali, que ele não morde.
+    종업원: 콘센트는 냉동고 뒤에만 있어, 언니. 저기 아저씨한테 부탁해. 안 물어.
 
 29. HENRIQUE: Pode usar. Eu só estou ocupando a cadeira, enquanto espero alguém.
     엔히키: 쓰세요. 누구 기다리면서 의자만 차지하고 있는 거라서.
@@ -138,8 +138,8 @@
 38. LOBISTA: ... o subsolo não entra no crédito. Fica separado, para outro comprador, que pague mais.
     로비스트: ……지하는 배출권에 안 들어가요. 따로 떼어 놔요. 더 많이 낼 다른 구매자한테.
 
-39. ASSESSOR: Americano ou chinês? O senador vai querer saber.
-    보좌관: 미국인이요, 중국인이요? 의원님이 알고 싶어 하실 텐데.
+39. ASSESSOR: Americano ou chinês? O senador vai querer saber antes de pedir a licença ambiental da mina.
+    보좌관: 미국인이요, 중국인이요? 의원님은 광산 환경 허가를 신청하기 전에 알고 싶어 하실 텐데.
 
 40. LOBISTA: Quem pagar primeiro. Ou os dois, se der. A Sesmaria não tem bandeira, nem soberania.
     로비스트: 먼저 내는 쪽이요. 되면 둘 다. 세스마리아는 국기도 주권도 없어요.
@@ -260,8 +260,8 @@
 78. HENRIQUE: Bem-vindo ao clube. A gente se reúne às três da manhã, todo dia.
     엔히키: 클럽에 오신 걸 환영해요. 우린 매일 새벽 세 시에 모이죠.
 
-79. JACK: Senhor Sakamoto. Não somos amigos.
-    잭: 사카모투 씨. 우리는 친구가 아닙니다.
+79. JACK: Senhor Sakamoto. Não somos amigos, e nunca seremos.
+    잭: 사카모투 씨. 우린 친구가 아니에요. 앞으로도 아닐 거고요.
 
 80. HENRIQUE: Disso eu tenho certeza, Halvorsen.
     엔히키: 그건 확실하죠, 할보르센.
@@ -453,8 +453,8 @@
 141. DÉBORA: Henrique. A Luísa achou o dono dos seis barcos que compraram em dinheiro.
      데보라: 엔히키. 루이자가 현금으로 산 배 여섯 척의 주인을 찾았어.
 
-142. HENRIQUE: Quem?
-     엔히키: 누군데?
+142. HENRIQUE: Quem? Alguém que a gente conheça?
+     엔히키: 누구? 우리가 아는 사람이야?
 
 143. DÉBORA: Uma empresa de Itaituba, cujo endereço é o mesmo da Aurum Tapajós.
      데보라: 이타이투바 회사야. 주소가 아우룸 타파조스랑 같아.
