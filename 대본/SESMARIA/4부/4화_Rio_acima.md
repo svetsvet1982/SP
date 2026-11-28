@@ -187,8 +187,8 @@
 54. HENRIQUE: Às vezes as duas coisas, seu Benedito. Boa tarde, e obrigado por me receber.
     엔히키: 가끔은 둘 다죠, 베네지투 어르신. 안녕하세요. 맞아 주셔서 감사합니다.
 
-55. DONA MARIANA: Ele come peixe?
-    마리아나: 이 사람 생선 먹나?
+55. DONA MARIANA: Ele come peixe, ou é desses que só comem coisa de pacote?
+    마리아나: 마리아나 아주머니: 이 사람 생선 먹어? 아니면 봉지 음식만 먹는 부류야?
 
 56. JANDIRA: Diz que come, mas eu ainda não vi.
     잔지라: 먹는다고는 하는데, 아직 못 봤어요.
@@ -217,8 +217,8 @@
 64. SEU BENEDITO: Eu deixo. Os mortos é que precisam deixar, e eles são mais difíceis que eu.
     베네지투: 베네지투 어르신: 난 허락하지. 허락해야 할 건 죽은 이들이야. 나보다 훨씬 까다롭지.
 
-65. HENRIQUE: Os mortos?
-    엔히키: 죽은 분들이요?
+65. HENRIQUE: Os mortos? Como assim, seu Benedito?
+    엔히키: 죽은 이들이요? 무슨 말씀이세요, 베네지투 어르신?
 
 66. SEU BENEDITO: As placas estão no cemitério, onde a minha mulher está enterrada. Em cima dela.
     베네지투: 베네지투 어르신: 표지판이 묘지에 있어. 우리 집사람이 묻힌 데. 바로 그 위에.
@@ -241,8 +241,8 @@
 72. DONA MARIANA: Vivo. Quebrado, mas vivo. Cuidei dele com óleo de andiroba, como minha avó me ensinou.
     마리아나: 마리아나 아주머니: 살아 있었지. 망가졌지만 살아 있었어. 우리 할머니가 가르쳐 준 대로 안지로바 기름으로 돌봤어.
 
-73. HENRIQUE: Ele tem nome?
-    엔히키: 이름이 있습니까?
+73. HENRIQUE: Ele disse o nome, ou ainda não consegue falar?
+    엔히키: 이름은 말했어요? 아니면 아직 말을 못 해요?
 
 74. DONA MARIANA: Diz que é Bira. Fica perguntando por um paulista que paga cerveja.
     마리아나: 마리아나 아주머니: 비라래. 맥주 사 주는 상파울루 사람을 계속 찾더라.
@@ -271,8 +271,8 @@
 82. BIRA: Me jogaram no rio, amarrado. Acharam que eu não soubesse nadar.
     비라: 묶어서 강에 던졌어. 내가 헤엄 못 칠 줄 알았나 봐.
 
-83. HENRIQUE: E sabia?
-    엔히키: 칠 줄 알았고요?
+83. HENRIQUE: E você sabia nadar, mesmo amarrado?
+    엔히키: 묶인 채로도 헤엄칠 줄 알았어?
 
 84. BIRA: Sou do Tapajós, seu joalheiro. Aqui até defunto nada, se for preciso.
     비라: 난 타파조스 사람이야, 보석상 양반. 여기선 필요하면 송장도 헤엄쳐.
@@ -297,8 +297,8 @@
 90. SEU BENEDITO: Em abril, duas semanas depois que a moça loira tinha vindo aqui.
     베네지투: 베네지투 어르신: 4월에. 금발 아가씨가 여기 다녀가고 2주 뒤에.
 
-91. HENRIQUE: Moça loira?
-    엔히키: 금발 아가씨요?
+91. HENRIQUE: Moça loira? Que moça era essa?
+    엔히키: 금발 아가씨요? 그게 누군데요?
 
 92. JANDIRA: Veio em março, com açaí e papéis de "parceria" em crédito de carbono. Eu rasguei na frente dela.
     잔지라: 3월에 왔어요. 아사이랑 탄소배출권 "파트너십" 서류를 들고. 그 여자 앞에서 찢어 버렸죠.
