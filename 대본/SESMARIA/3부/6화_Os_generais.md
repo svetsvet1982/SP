@@ -8,7 +8,9 @@
 > - 등장인물: Hélio Moura Fontes(예비역 장군), Paiva(예비역 장군), Coronel Brito(예비역 대령), Henrique, Tatu, Ivan, Nanda(화상통화)
 > - 반영 현안: P2 (쿠데타 모의 장성들의 STF 재판 임박) · P1 (Farol 장비의 군 내부 설치 이력)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
-> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(녹취 낭독 예외 3회: 91·92·96번 턴).
+> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 20단어 이내(녹취 낭독 예외 3회: 91·92·96번 턴).
+> - 문법 초점: 접속법 반과거 + 조건법(se morresse um juiz…, seria / se eu fosse o senhor, aprenderia), 과거 반사실(se soubesse, não teria vindo / se não estivessem, eu teria visto), como se + 접속법 반과거, 양보·목적(por mais que, mesmo que, embora, para que, antes que, até que), querer que + 접속법 반과거
+> - 핵심 어휘: golpe/golpista, acórdão, liminar, contrainteligência, agente duplo (재등장: fonte, alvo, araponga)
 > - 이번 화의 복선 설치/회수: HENRIQUE 「Toda fonte mente um pouco. O trabalho é saber quanto.」(바이블 지정 — 1부 1화, 3부 6화, 5부 12화) · Tatu와 Brito 대령의 과거(1부 9화의 Farol 장비 설치 지시자) · 사냥 은어 암호표(javali·batida·ceva) · Plano Bandeira 제거 대상 목록(→3부 9화)
 
 ---
@@ -359,7 +361,7 @@
 112. NANDA: Tipo... deixar que a gente ouvisse o plano errado?
      난다: 그러니까... 우리가 틀린 계획을 듣게 내버려 뒀다는 거야?
 
-113. HENRIQUE: Ou o plano certo, na hora errada. Ou com o alvo errado, para que a gente corresse para o lugar errado.
+113. HENRIQUE: Ou o plano certo, na hora errada. Ou com o alvo errado, para que a gente corresse para outro lugar.
      엔히키: 아니면 맞는 계획을 틀린 시간에. 아니면 틀린 표적으로. 우리가 엉뚱한 데로 달려가게.
 
 114. TATU: Chefe, com todo o respeito. Isso é paranoia de nível general, se o senhor me permite.
