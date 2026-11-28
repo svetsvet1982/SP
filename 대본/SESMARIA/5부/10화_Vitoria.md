@@ -470,11 +470,11 @@
 148. HENRIQUE: Isso é uma ameaça?
      엔히키: 그거 협박이에요?
 
-149. VITÓRIA: É uma escolha. Eu adoro dar escolhas. Como o Otávio adorava.
-     비토리아: 선택이에요. 난 선택권 주는 걸 좋아해요. 오타비우가 그랬듯이.
+149. VITÓRIA: Eu também tenho o arquivo, Henrique. O espelho inteiro.
+     비토리아: 나도 그 아카이브를 갖고 있어요, 엔히키. 거울 전체를.
 
-150. VITÓRIA: Eu também tenho o arquivo. Você publica a minha mentira, ou eu publico a sua verdade.
-     비토리아: 나도 그 아카이브를 갖고 있어요. 당신이 내 거짓말을 발표하든지, 내가 당신의 진실을 발표하든지.
+150. VITÓRIA: Você publica a minha mentira, ou eu publico a sua verdade.
+     비토리아: 당신이 내 거짓말을 발표하든지, 내가 당신의 진실을 발표하든지.
 
 ---
 
