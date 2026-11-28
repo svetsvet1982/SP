@@ -9,6 +9,8 @@
 > - 반영 현안: P1 (불법 감시 「Abin paralela」의 정치적 이용) · P2 (1.8 사태 이후 여야 대립, CPI 정국) · P10 (SNS 유출과 언론)
 > - 난이도: B1+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 2회: 131·144번 턴).
+> - 문법 초점: presente do subjuntivo (quero que, antes que, a não ser que, para que, por mais que, desde que, é melhor que, embora) · imperfeito do subjuntivo (que eu viesse, não queria que fosse) · futuro do subjuntivo (se alguém descobrir, conforme convier, se ele não tiver) · condicional (seria, veria)
+> - 핵심 어휘: grampo, dossiê, cobertura, mandado, inquérito, sigilo, alvo, ponto de encontro, metadado, vazar/vazamento, araponga
 > - 이번 화의 정치 은어: base aliada, governabilidade, CPI, abafar, vazar, blindar, toma lá dá cá, centrão, emenda
 > - 이번 화의 복선 설치: Braga의 제안 「a gente tira o nome da sua filha」(103번 턴 → 편집본에서 Bia가 사라짐 = Henrique에게 누명) · 유출본 속 Débora 「colaboradora」 표기(150번 턴 → 1부 11화 직위해제) · Otávio와 Braga의 「같은 커피」(→ 1부 12화)
 > - 이번 화의 복선 회수: 3화 원본 명단에 Débora 없음 · 3화 1,412번 Bia · 9화 Tatu의 불탄 택시
@@ -28,8 +30,8 @@
 03. LETÍCIA: Aqui dentro, todo mundo é ministro. Celular, por favor.
     레치시아: 이 안에선 다들 장관이에요. 휴대폰 주세요.
 
-04. HENRIQUE: Fica comigo. Desligado.
-    엔히키: 제가 갖고 있을게요. 꺼서요.
+04. HENRIQUE: Fica comigo. Desligado, embora eu duvide que isso adiante aqui.
+    엔히키: 제가 갖고 있을게요. 꺼 두고요. 여기선 별 소용 없겠지만.
 
 05. LETÍCIA: Regra da casa, senhor. Ninguém entra com aparelho no terceiro andar.
     레치시아: 이 건물 규칙입니다. 3층엔 아무도 기기를 갖고 못 들어가요.
@@ -55,8 +57,8 @@
 12. HENRIQUE: Foi o senhor que marcou esta reunião?
     엔히키: 이 면담 잡은 게 국장님입니까?
 
-13. OTÁVIO: Não. O Braga tem as próprias ideias. Algumas ruins.
-    오타비우: 아니. 브라가는 자기 생각이 있어. 몇 개는 형편없지.
+13. OTÁVIO: Não. O Braga tem as próprias ideias, embora algumas sejam ruins.
+    오타비우: 아니. 브라가는 자기 생각이 있는 사람이야. 몇몇은 형편없지만.
 
 14. HENRIQUE: E o café dele? É bom?
     엔히키: 그 사람 커피는요? 괜찮습니까?
@@ -69,8 +71,8 @@
 16. BRAGA: Henrique! Entra, entra. Senta. Café? Água? Um uísque?
     브라가: 엔히키! 들어와요, 들어와. 앉아요. 커피? 물? 위스키?
 
-17. HENRIQUE: Nada, obrigado. O senhor disse que era urgente.
-    엔히키: 괜찮습니다. 급한 일이라고 하셨죠.
+17. HENRIQUE: Nada, obrigado. O senhor disse que era urgente e que eu viesse sozinho.
+    엔히키: 됐습니다. 급한 일이니 혼자 오라고 하셨죠.
 
 18. BRAGA: Tudo aqui é urgente. Mas o seu caso é urgente de verdade.
     브라가: 여기선 다 급해요. 근데 당신 건은 진짜로 급하지.
@@ -78,14 +80,14 @@
 19. HENRIQUE: Qual caso?
     엔히키: 무슨 건이요?
 
-20. BRAGA: Vamos combinar uma coisa? Sem teatro entre nós.
-    브라가: 우리 하나 약속할까요? 서로 연극은 하지 말기로.
+20. BRAGA: Vamos combinar uma coisa? Quero que não haja teatro entre nós.
+    브라가: 하나 약속할까? 우리 사이엔 연극은 없기로.
 
 21. HENRIQUE: Combinado. Sem teatro.
     엔히키: 좋습니다. 연극 없이.
 
-22. BRAGA: Você tem uma lista. Mil e oitocentos nomes. Do Farol.
-    브라가: 당신한테 명단이 있죠. 이름 1,800개. 등대 거.
+22. BRAGA: Você tem uma lista, um dossiê com mil e oitocentos nomes do Farol.
+    브라가: 자네한테 명단이 있지. 등대의 이름 1,800개가 담긴 파일.
 
 23. HENRIQUE: Quem disse isso ao senhor?
     엔히키: 누가 그걸 말해 줬습니까?
@@ -96,11 +98,11 @@
 25. HENRIQUE: E o que o senhor quer com uma lista?
     엔히키: 그럼 명단으로 뭘 하시려고요?
 
-26. BRAGA: Proteger as vítimas. Juízes, jornalistas, parlamentares. É o nosso dever.
-    브라가: 피해자를 보호해야죠. 판사, 기자, 의원들. 그게 우리 의무예요.
+26. BRAGA: Proteger as vítimas, antes que a imprensa faça a cobertura do jeito dela.
+    브라가: 피해자들을 보호하는 거지. 언론이 제멋대로 보도하기 전에.
 
-27. HENRIQUE: A Polícia Federal já tem uma parte. Com mandado.
-    엔히키: 연방경찰이 이미 일부를 갖고 있어요. 영장까지 있고요.
+27. HENRIQUE: A Polícia Federal já tem uma parte, com mandado e inquérito aberto.
+    엔히키: 연방경찰이 이미 일부를 갖고 있어요. 영장도 있고 수사도 개시됐고요.
 
 28. BRAGA: A Polícia Federal vazou a operação de segunda. Todo mundo sabe.
     브라가: 연방경찰은 월요일 작전을 흘렸잖아요. 다들 알아요.
@@ -114,8 +116,8 @@
 31. HENRIQUE: Bonita diferença.
     엔히키: 멋진 차이네요.
 
-32. BRAGA: Daqui a dez dias, a oposição instala uma CPI contra o governo.
-    브라가: 열흘 뒤에 야당이 정부를 겨냥한 국정조사를 열어요.
+32. BRAGA: Em dez dias, a oposição instala uma CPI, a não ser que a gente aja.
+    브라가: 열흘 뒤면 야당이 국정조사를 열 거야. 우리가 손을 쓰지 않는 한.
 
 33. HENRIQUE: E isso tem o quê com o Farol?
     엔히키: 그게 등대랑 무슨 상관이죠?
@@ -132,8 +134,8 @@
 37. HENRIQUE: E os da oposição que também são alvos?
     엔히키: 표적이 된 야당 사람들은요?
 
-38. BRAGA: Esses a gente analisa. Com carinho. Caso a caso.
-    브라가: 그쪽은 검토하죠. 정성껏. 하나하나.
+38. BRAGA: Esses a gente analisa com carinho, caso a caso, conforme convier.
+    브라가: 그쪽은 신중하게 검토하지. 사안별로, 형편 닿는 대로.
 
 39. HENRIQUE: Ou seja, alguns nomes aparecem. Outros somem.
     엔히키: 그러니까 어떤 이름은 나오고, 어떤 건 사라지고.
@@ -141,8 +143,8 @@
 40. BRAGA: Ou seja, a gente faz política. É o meu trabalho.
     브라가: 그러니까 정치를 한다는 거죠. 그게 내 일이고.
 
-41. HENRIQUE: O senhor quer a lista para abafar a CPI.
-    엔히키: 국정조사를 덮으려고 명단을 원하시는군요.
+41. HENRIQUE: O senhor quer a lista para que a CPI morra antes de nascer.
+    엔히키: 실장님은 국정조사가 태어나기도 전에 죽게 하려고 명단을 원하시는 거군요.
 
 42. BRAGA: Abafar? Que palavra feia. Eu quero equilibrar o jogo.
     브라가: 덮는다니? 말이 험하네. 난 균형을 맞추고 싶은 거예요.
@@ -162,8 +164,8 @@
 47. HENRIQUE: Eu não tenho a lista comigo.
     엔히키: 명단은 지금 제게 없습니다.
 
-48. BRAGA: Eu não pedi agora. Eu pedi o original. Sem cópia. Só para nós.
-    브라가: 지금 달라는 게 아니에요. 원본을 달라는 거죠. 사본 없이. 우리끼리만.
+48. BRAGA: Eu não pedi agora. Quero que você me traga o original, sem cópia, sob sigilo.
+    브라가: 지금 달라는 게 아니야. 원본을 가져와 주게. 사본 없이, 비밀리에.
 
 49. HENRIQUE: E o que eu ganho?
     엔히키: 그럼 전 뭘 얻죠?
@@ -179,8 +181,8 @@
 52. QUEIROZ: Braga, o meu pessoal está nervoso. A CPI tem assinatura de sobra.
     케이로스: 브라가, 우리 쪽 사람들이 불안해해. 국정조사 서명이 넘치게 모였어.
 
-53. BRAGA: Calma. Daqui a uma semana, a oposição vai ter outro problema.
-    브라가: 진정해요. 일주일 뒤엔 야당한테 다른 문제가 생길 거예요.
+53. BRAGA: Calma. Em uma semana, por mais que gritem, a oposição vai ter outro problema.
+    브라가: 진정해. 일주일 뒤면, 아무리 떠들어도 야당한테 다른 문제가 생길 거야.
 
 54. QUEIROZ: Que problema?
     케이로스: 무슨 문제?
@@ -194,8 +196,8 @@
 57. BRAGA: Alguns usavam. Outros vão passar a usar. Depois da edição.
     브라가: 몇은 썼죠. 나머지는 쓴 걸로 될 거고. 편집하고 나면.
 
-58. QUEIROZ: Isso é perigoso, Braga.
-    케이로스: 그거 위험해, 브라가.
+58. QUEIROZ: Isso é perigoso, Braga. Se alguém descobrir a edição, a gente cai junto.
+    케이로스: 그거 위험해, 브라가. 누가 편집한 걸 알아내면 우리 다 같이 망해.
 
 59. BRAGA: Perigoso é perder a governabilidade. O centrão quer o quê, desta vez?
     브라가: 위험한 건 국정 운영 능력을 잃는 거죠. 이번엔 중도파가 뭘 원해요?
@@ -236,8 +238,8 @@
 71. BRAGA: Então ele tem medo. Ele tem uma filha de dezessete anos.
     브라가: 그럼 겁이 있겠죠. 열일곱 살 딸이 있거든요.
 
-72. QUEIROZ: Braga, eu não quero saber disso.
-    케이로스: 브라가, 그런 건 알고 싶지 않아.
+72. QUEIROZ: Braga, eu não quero saber disso. É melhor que eu não saiba.
+    케이로스: 브라가, 그런 건 알고 싶지 않아. 내가 모르는 게 낫겠어.
 
 73. BRAGA: Ninguém quer saber. Por isso eu sei por todos.
     브라가: 아무도 알고 싶어 하지 않죠. 그래서 내가 모두 대신 아는 거예요.
@@ -254,8 +256,8 @@
 77. BRAGA: Eu também. Até quinta, Queiroz.
     브라가: 나도 그래요. 목요일에 봐요, 케이로스.
 
-78. TATU: Chefe? É o Tatu. No telefone do hotel. A doutora me escondeu aqui.
-    타투: 대장? 타투예요. 호텔 전화로 해요. 수사관이 날 여기 숨겨 줬어요.
+78. TATU: Chefe? É o Tatu, no hotel. A doutora mudou o ponto de encontro.
+    타투: 대장? 타투예요. 호텔이에요. 박사님이 접선 장소를 바꿨어요.
 
 79. HENRIQUE: Fala rápido. Estou no Planalto.
     엔히키: 빨리 말해. 대통령궁이야.
@@ -275,8 +277,8 @@
 84. TATU: Chefe? O senhor está aí? Positivo?
     타투: 대장? 거기 있어요? 긍정?
 
-85. HENRIQUE: Positivo. Fica no hotel. Não abre a porta para ninguém.
-    엔히키: 긍정. 호텔에 있어. 아무한테도 문 열어 주지 마.
+85. HENRIQUE: Positivo. Fica no hotel e só abre a porta se for a Débora.
+    엔히키: 긍정. 호텔에 있어. 데보라가 아니면 아무한테도 문 열지 마.
 
 ### 절정 — 18시 50분, 다시 비서실장 집무실 — 3박자 협상
 
@@ -295,8 +297,8 @@
 90. BRAGA: O Otávio oferece. Eu assino. É diferente.
     브라가: 오타비우는 제안하고, 난 서명하죠. 다른 거예요.
 
-91. HENRIQUE: Contraproposta: a lista inteira vai para o Supremo. Pelo relator. Pública.
-    엔히키: 역제안. 명단 전체를 대법원으로. 담당 판사를 통해. 공개로.
+91. HENRIQUE: Contraproposta: a lista inteira vai ao Supremo pelo relator, e que seja pública.
+    엔히키: 역제안입니다. 명단 전체를 주심 판사를 통해 대법원에 넘기고, 공개하는 겁니다.
 
 92. BRAGA: Inteira? Com os nomes do governo como usuários? Não.
     브라가: 전체를? 정부 쪽 이름이 사용자로 나오는 것까지? 안 돼요.
@@ -313,8 +315,8 @@
 96. BRAGA: Isso é um "você não sabe o que tem nas mãos".
     브라가: 그건 "당신이 손에 뭘 쥐고 있는지 모른다"는 뜻이에요.
 
-97. HENRIQUE: Então me explica. O major Aguiar, por exemplo.
-    엔히키: 그럼 설명해 주세요. 아기아르 소령, 예를 들면요.
+97. HENRIQUE: Então me explica, já que eu não sei. O major Aguiar, por exemplo.
+    엔히키: 그럼 설명해 주시죠. 제가 모른다니까. 예를 들면 아기아르 소령.
 
 98. BRAGA: Quem?
     브라가: 누구요?
@@ -328,8 +330,8 @@
 101. HENRIQUE: O Otávio conhece todos. Ele sabe até o nome do vigia.
      엔히키: 오타비우는 다 알아요. 경비원 이름까지요.
 
-102. BRAGA: Segunda proposta. Esquece a Abin. Pensa na sua família.
-     브라가: 두 번째 제안. 아빈은 잊어요. 가족을 생각해요.
+102. BRAGA: Segunda proposta. Esquece a Abin. Pensa na sua família antes que seja tarde.
+     브라가: 두 번째 제안이야. ABIN은 잊게. 늦기 전에 가족 생각을 해.
 
 103. BRAGA: A gente tira o nome da sua filha de qualquer lista. Para sempre.
      브라가: 당신 딸 이름은 어떤 명단에서든 빼 드리죠. 영원히.
@@ -385,8 +387,8 @@
 120. HENRIQUE: A resposta é não, doutor Braga. Para as duas propostas.
      엔히키: 대답은 '아니요'입니다, 브라가 실장님. 두 제안 모두.
 
-121. BRAGA: Você está cometendo um erro de principiante.
-     브라가: 초보자 같은 실수를 하고 있군요.
+121. BRAGA: Você está cometendo um erro de principiante. Eu não queria que fosse assim.
+     브라가: 자넨 초짜 같은 실수를 하고 있어. 이렇게 되길 바란 건 아닌데.
 
 122. HENRIQUE: Eu cometi o erro em 2006. Quando entrei nesta cidade.
      엔히키: 그 실수는 2006년에 했죠. 이 도시에 들어왔을 때.
@@ -411,8 +413,8 @@
 128. LUÍSA: Uma parte? Tu prometeu tudo no Ibirapuera.
      루이자: 일부? 이비라푸에라에서 다 준다며.
 
-129. HENRIQUE: Uma parte verificada. Os jornalistas. E quem paga o servidor.
-     엔히키: 검증된 일부요. 기자들. 그리고 서버 비용 내는 쪽.
+129. HENRIQUE: Uma parte verificada: os jornalistas e os metadados de quem paga o servidor.
+     엔히키: 검증된 부분만. 기자들, 그리고 서버 비용을 대는 쪽의 메타데이터.
 
 130. LUÍSA: Quem paga?
      루이자: 누가 내는데?
@@ -420,8 +422,8 @@
 131. HENRIQUE: (lendo) "Lumen Serviços Ltda. Cartão corporativo. Pagamento mensal desde 2022. Endereço: Brasília." O resto, sem nome de vítima.
      엔히키: (읽으며) "루멘 서비스 유한회사. 법인카드. 2022년부터 매월 결제. 주소: 브라질리아." 나머지는 피해자 이름 없이.
 
-132. LUÍSA: Sem vítimas? Isso é metade da matéria, Henrique.
-     루이자: 피해자 없이? 그럼 기사 절반이야, 엔히키.
+132. LUÍSA: Sem vítimas? Isso é metade da matéria, Henrique, por mais que tu tenha razão.
+     루이자: 피해자 없이? 그럼 기사 절반이잖아, 엔히키. 네 말이 아무리 맞아도.
 
 133. HENRIQUE: É a metade que não mata ninguém.
      엔히키: 아무도 안 죽이는 절반이죠.
@@ -432,8 +434,8 @@
 135. HENRIQUE: Mil e oitocentas pessoas. E uma em especial.
      엔히키: 1,800명이요. 그리고 특히 한 명.
 
-136. LUÍSA: Tá. Eu publico amanhã cedo. Com a Lumen na manchete.
-     루이자: 알았어. 내일 아침 일찍 낼게. 루멘을 헤드라인에 걸고.
+136. LUÍSA: Tá. Eu publico amanhã cedo, desde que a Lumen esteja na manchete.
+     루이자: 알았어. 내일 아침 일찍 낼게. 루멘이 헤드라인에 오른다는 조건으로.
 
 137. HENRIQUE: Obrigado.
      엔히키: 고마워요.

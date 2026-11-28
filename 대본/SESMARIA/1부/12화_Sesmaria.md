@@ -9,6 +9,8 @@
 > - 반영 현안: P1 (불법 감시 「Abin paralela」 — STF 수사와 기소) · P2 (1.8 사태 이후 사법부와 정보기관)
 > - 난이도: B1+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 3회: 45·62·141번 턴). Ivan은 「Ainda não.」 한 마디 외에 침묵.
+> - 문법 초점: presente do subjuntivo (antes que, quero que, por mais que, embora, talvez; se tiver) · imperfeito do subjuntivo (como se soubesse) · condicional (esconderia, deveria, gostaria) · orações relativas (que, onde)
+> - 핵심 어휘: araponga, grampo, ponto de encontro, monitoramento, alvo, inquérito, geolocalização, mandado, queimar a fonte, sigilo, cobertura, vazar
 > - 이번 화의 복선 설치: **F4 「Viva a Sesmaria」**(150번 턴 → 5부 10화) · Sesmaria Capital 파트너 채용 제안 메일(141번 턴 → 2부 1화) · Rui가 짚은 관리자 「HSP-01」 질문과 Henrique의 회피(→ 5부 9화) · Ivan의 「Ainda não.」(→ 2부 4화) · Augusto 농장과 Renato 농장의 이웃 관계(→ 3부 Serra Dourada)
 > - 이번 화의 복선 회수: 11화 편집자 서명 「SSM」 = 「SeSMaria」 · 7화 Otávio의 「여섯 개의 이름」 = 기소된 6명 · 8화 「주어진 이름은 골라진 이름」 · 6화 Célia의 증언(Renato의 마지막 복사) · 7화 「Quem planta árvore...」
 
@@ -39,8 +41,8 @@
 07. CLÁUDIA: Quando criança, ele escondia gibi lá. Do pai.
     클라우지아: 어릴 때 거기 만화책을 숨겼대요. 아버지 몰래.
 
-08. HENRIQUE: E a analista da Abin disse que ele copiou os logs. Antes de morrer.
-    엔히키: 그리고 아빈 분석관이 그러더군요. 죽기 전에 로그를 복사했다고.
+08. HENRIQUE: E a analista da Abin disse que ele copiou os logs antes que o matassem.
+    엔히키: 그리고 ABIN 분석관 말로는, 그 사람이 살해당하기 전에 로그를 복사했대요.
 
 09. CLÁUDIA: Henrique. Se tiver alguma coisa lá, eu não quero saber.
     클라우지아: 엔히키. 거기 뭐가 있어도 난 알고 싶지 않아요.
@@ -60,8 +62,8 @@
 14. HENRIQUE: E tem marca de pneu nova. Caminhonete.
     엔히키: 그리고 새 타이어 자국이 있어요. 픽업트럭.
 
-15. TATU: Alguém chegou antes da gente. De novo.
-    타투: 누가 우리보다 먼저 왔네요. 또.
+15. TATU: Alguém chegou antes da gente. De novo, como se soubesse do ponto de encontro.
+    타투: 누가 우리보다 먼저 왔어요. 또요. 접선 장소라도 알았던 것처럼.
 
 ### 장면 1 — 새벽 6시, Fazenda Santa Clara, 마른 우물
 
@@ -89,8 +91,8 @@
 23. DÉBORA: Lacrada?
     데보라: 밀봉돼 있어요?
 
-24. TATU: Com fita isolante. Muita fita. Coisa de araponga.
-    타투: 절연 테이프로요. 엄청 감았네. 첩보원 솜씨예요.
+24. TATU: Com fita isolante. Muita fita. Coisa de araponga com medo de grampo.
+    타투: 절연 테이프로요. 엄청 감았어요. 도청 무서워하는 정보꾼 솜씨예요.
 
 25. HENRIQUE: Não abre aí embaixo. Sobe com ela.
     엔히키: 거기서 열지 마. 들고 올라와.
@@ -158,8 +160,8 @@
 46. DÉBORA: Um HD. E uma carta.
     데보라: 하드디스크. 그리고 편지.
 
-47. HENRIQUE: Cem por cento. Os treze que faltavam.
-    엔히키: 100퍼센트. 빠져 있던 13퍼센트까지.
+47. HENRIQUE: Cem por cento. Os treze que faltavam, embora ainda falte o mais importante.
+    엔히키: 100퍼센트. 빠져 있던 13퍼센트요. 제일 중요한 건 아직 빠져 있지만.
 
 48. TATU: E tem uma pasta escrita à mão. Uma palavra só.
     타투: 그리고 손으로 쓴 서류철이 있어요. 딱 한 단어.
@@ -196,14 +198,14 @@
 58. DÉBORA: Estou, ministro. Por causa da edição.
     데보라: 그렇습니다, 판사님. 그 편집 때문에요.
 
-59. RUI: Então a senhora tem interesse pessoal. Anoto.
-    후이: 그럼 개인적 이해관계가 있군요. 적어 두죠.
+59. RUI: Então a senhora tem interesse pessoal no inquérito. Anoto.
+    후이: 그렇다면 수사관께선 이 수사에 개인적 이해관계가 있군요. 기록해 두죠.
 
 60. HENRIQUE: Ela tem interesse na verdade. O senhor também deveria ter.
     엔히키: 이 사람은 진실에 관심이 있는 겁니다. 판사님도 그러셔야 하고요.
 
-61. RUI: Cuidado, senhor Prado. Este gabinete não é a Abin. Mostre.
-    후이: 조심하세요, 프라두 씨. 이 집무실은 아빈이 아니에요. 보여 주세요.
+61. RUI: Cuidado, senhor Prado. Este gabinete não é a Abin. Quero que me mostre.
+    후이: 조심하시오, 프라두 씨. 이 집무실은 ABIN이 아닙니다. 보여 주시죠.
 
 62. DÉBORA: (lendo) "Registros completos de 2019 a 2025. Mil e oitocentos alvos. Quarenta usuários identificados por cargo e matrícula."
     데보라: (읽으며) "2019년부터 2025년까지 전체 기록. 표적 1,800명. 사용자 40명, 직위와 사번으로 식별."
@@ -211,8 +213,8 @@
 63. RUI: Identificados. Com nome?
     후이: 식별됐다. 이름까지요?
 
-64. HENRIQUE: Seis com nome completo. Os outros, com matrícula.
-    엔히키: 여섯 명은 실명까지요. 나머지는 사번으로.
+64. HENRIQUE: Seis com nome completo. Os outros, com matrícula e geolocalização dos acessos.
+    엔히키: 여섯 명은 실명으로요. 나머지는 직원 번호와 접속 위치 정보로요.
 
 65. RUI: Quais seis?
     후이: 어떤 여섯 명입니까?
@@ -282,8 +284,8 @@
 86. HENRIQUE: Nada, ministro. Um espaço em branco.
     엔히키: 아무것도요, 판사님. 빈칸이에요.
 
-87. RUI: Um espaço em branco não se denuncia.
-    후이: 빈칸은 기소할 수 없죠.
+87. RUI: Um espaço em branco não se denuncia, por mais que a gente queira.
+    후이: 빈칸은 기소할 수 없습니다. 아무리 그러고 싶어도.
 
 88. DÉBORA: Mas os seis, sim.
     데보라: 하지만 여섯 명은 할 수 있죠.
@@ -297,8 +299,8 @@
 91. RUI: O homem do elevador. Petrelli. Mandado de prisão hoje.
     후이: 엘리베이터의 그 남자. 페트렐리. 오늘 체포영장 나갑니다.
 
-92. DÉBORA: Ele estava na fazenda anteontem. Ele vai sumir.
-    데보라: 그 사람 그저께 농장에 있었어요. 사라질 거예요.
+92. DÉBORA: Ele estava na fazenda anteontem. Talvez já tenha sumido.
+    데보라: 그자는 그저께 농장에 있었어요. 벌써 사라졌을지도 몰라요.
 
 93. RUI: Então ele some com mandado nas costas. Já é alguma coisa.
     후이: 그럼 영장을 등에 지고 사라지겠죠. 그것만도 어딥니까.
@@ -348,8 +350,8 @@
 108. HENRIQUE: Eu não abri o embrulho. Mas aposto que sim.
      엔히키: 포장은 안 뜯어 봤어요. 근데 같다는 데 걸겠습니다.
 
-109. DÉBORA: "Não confie em quem te der nomes." O Renato sabia.
-     데보라: "이름을 주는 사람은 믿지 마." 헤나투는 알았던 거예요.
+109. DÉBORA: "Não confie em quem te der nomes." O Renato sabia que iam queimar a fonte.
+     데보라: "이름을 건네는 자를 믿지 마라." 헤나투는 알았던 거예요. 정보원을 태워 버릴 거란 걸.
 
 110. RUI: Então o senhor acha que estes seis foram... sacrificados?
      후이: 그럼 이 여섯 명이…… 희생양이라고 보는 겁니까?
@@ -384,8 +386,8 @@
 120. DÉBORA: E o meu afastamento, ministro?
      데보라: 그럼 제 직위해제는요, 판사님?
 
-121. RUI: Suspenso a partir de hoje. A edição da lista é prova da sua inocência.
-     후이: 오늘부로 정지합니다. 명단 편집 자체가 당신 무죄의 증거니까.
+121. RUI: Suspenso a partir de hoje. Embora corra em sigilo, a edição prova a sua inocência.
+     후이: 오늘부로 정지합니다. 비공개로 진행되긴 하지만, 그 편집이 수사관의 무죄를 증명하니까요.
 
 122. DÉBORA: Obrigada, ministro.
      데보라: 감사합니다, 판사님.
@@ -401,14 +403,14 @@
 
 ### 마무리 — 저녁, 3권 광장 → 밤, 호텔 방 → 같은 밤, Lago Sul 호숫가 저택
 
-126. DÉBORA: Seis denúncias. Na TV vão chamar de vitória.
-     데보라: 기소 여섯 건. TV에선 승리라고 부르겠죠.
+126. DÉBORA: Seis denúncias. Na cobertura da TV, vão chamar de vitória.
+     데보라: 기소 여섯 건. TV 보도에선 승리라고 부르겠죠.
 
 127. HENRIQUE: E você? Chama de quê?
      엔히키: 당신은요? 뭐라고 부를 건데요?
 
-128. DÉBORA: Seis peixes pequenos. O rio continua cheio.
-     데보라: 작은 물고기 여섯 마리. 강은 여전히 가득하고.
+128. DÉBORA: Seis peixes pequenos. O rio continua cheio, por mais que a gente pesque.
+     데보라: 피라미 여섯 마리요. 아무리 낚아도 강은 여전히 가득하죠.
 
 129. HENRIQUE: Pelo menos você voltou a pescar.
      엔히키: 적어도 다시 낚시는 하게 됐잖아요.

@@ -9,6 +9,8 @@
 > - 반영 현안: P1 (불법 감시 「Abin paralela」) · P10 (조작된 유출 문서와 SNS 여론)
 > - 난이도: B1+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 3회: 02·75·99번 턴).
+> - 문법 초점: presente do subjuntivo (é melhor que, quero que, a não ser que, por mais que, caso, para que, antes que, talvez, embora) · imperfeito do subjuntivo (se fosse você, mesmo que fosse) · condicional (seria, assinaria, teria assinado) · pronome relativo cujo
+> - 핵심 어휘: monitoramento, vazar/vazamento, inquérito, sigilo, rastrear, geolocalização, metadado, dossiê, araponga
 > - 이번 화의 기술 어휘(쉬운 설명): metadado(옷의 라벨), histórico de revisão(지우개 자국), carimbo de data e hora, DVR, backup em nuvem
 > - 이번 화의 복선 설치: 편집자 서명 「SSM」(75번 턴 → 1부 12화 「SeSMaria」) · 편집 시각 19시 12분 = Henrique가 Braga 집무실에 있던 시각(→ 알리바이이자 Planalto 연루) · Ivan Petrelli 첫 정체 공개(→ 1부 12화, 2부 4화)
 > - 이번 화의 복선 회수: 7화 Otávio 「라벨이 중요하다」(→ 메타데이터) · 8화 Fonseca의 회피 · 9화 정체불명의 「Homem」 · 10화 「Colaboradora」 · 1화 Renato가 「창가에 있었다」
@@ -28,14 +30,14 @@
 03. DÉBORA: Uma lista editada. Por gente que eu investigo.
     데보라: 편집된 명단이에요. 내가 수사하는 사람들이 고친.
 
-04. CORREGEDORA: Pode ser. A investigação vai dizer.
-    감찰관: 그럴 수도 있죠. 조사가 말해 주겠죠.
+04. CORREGEDORA: Pode ser. É melhor que a investigação diga, não eu.
+    감찰관: 그럴 수도 있죠. 그건 제가 아니라 조사가 말하는 게 낫겠어요.
 
 05. DÉBORA: Quem vai investigar?
     데보라: 누가 조사하는데요?
 
-06. CORREGEDORA: A Diretoria de Inteligência. O delegado Fonseca.
-    감찰관: 정보국이요. 폰세카 경찰관이요.
+06. CORREGEDORA: A Diretoria de Inteligência, que vai abrir um inquérito com o delegado Fonseca.
+    감찰관: 정보국이요. 폰세카 수사관이 맡아서 조사를 개시할 겁니다.
 
 07. DÉBORA: O Fonseca. Claro. Arretado.
     데보라: 폰세카. 그렇겠죠. 기가 막히네.
@@ -52,8 +54,8 @@
 11. DÉBORA: Não sinta. Investigue.
     데보라: 유감스러워하지 말고. 조사하세요.
 
-12. CORREGEDORA: Delegada. Conselho de amiga? Fica longe do ex-agente da Abin.
-    감찰관: 수사관님. 친구로서 충고할까요? 그 전직 아빈 요원한테서 떨어지세요.
+12. CORREGEDORA: Delegada, conselho de amiga: é melhor que fique longe do ex-agente da Abin.
+    감찰관: 수사관님, 친구로서 하는 충고예요. 그 전직 ABIN 요원은 멀리하는 게 좋겠어요.
 
 13. DÉBORA: Por quê?
     데보라: 왜요?
@@ -102,8 +104,8 @@
 27. HENRIQUE: O Braga me ofereceu exatamente isso. Tirar o nome da Bia.
     엔히키: 브라가가 정확히 그걸 제안했어요. 비아 이름을 빼 주겠다고.
 
-28. DÉBORA: E você recusou. E eles tiraram mesmo assim.
-    데보라: 그리고 당신은 거절했고. 그런데도 그쪽은 뺐고.
+28. DÉBORA: E você recusou, embora eles tenham tirado mesmo assim.
+    데보라: 그리고 당신은 거절했죠. 그런데도 그쪽은 결국 지웠고.
 
 29. HENRIQUE: Para parecer que eu aceitei.
     엔히키: 제가 받아들인 것처럼 보이게요.
@@ -123,8 +125,8 @@
 34. HENRIQUE: Você foi afastada por quanto tempo?
     엔히키: 직위해제 얼마나 됐어요?
 
-35. DÉBORA: Sessenta dias. Sem distintivo, sem arma, sem sistema.
-    데보라: 60일. 신분증도, 총도, 시스템 접속도 없이.
+35. DÉBORA: Sessenta dias. Sem distintivo, sem arma e sem acesso a nada sob sigilo.
+    데보라: 60일이요. 배지도, 총도 없이. 기밀 자료엔 아무것도 접근 못 하고.
 
 36. HENRIQUE: Bem-vinda ao lado de fora.
     엔히키: 바깥세상에 오신 걸 환영해요.
@@ -132,8 +134,8 @@
 37. DÉBORA: Não tem graça também.
     데보라: 그것도 안 웃겨요.
 
-38. HENRIQUE: Não era piada. Aqui fora a gente pensa melhor.
-    엔히키: 농담 아니었어요. 바깥에선 생각이 더 잘 돼요.
+38. HENRIQUE: Não era piada. Aqui fora, por mais que doa, a gente pensa melhor.
+    엔히키: 농담 아니었어요. 아무리 아파도, 바깥에선 생각이 더 잘 돼요.
 
 39. DÉBORA: Então pensa. Fato, prova, prazo. Na geladeira.
     데보라: 그럼 생각해요. 사실, 증거, 기한. 냉장고에 붙여요.
@@ -159,11 +161,11 @@
 46. TATU: Taxista sabe tudo, doutora. Eu levei os dois pra casa. Bêbados.
     타투: 택시 기사는 다 알아요, 수사관님. 둘 다 집에 태워다 줬어요. 취해서.
 
-47. DÉBORA: Isso é fato. Mas não é prova.
-    데보라: 그건 사실이죠. 근데 증거는 아니에요.
+47. DÉBORA: Isso é fato. Mas não é prova, a não ser que alguém confirme.
+    데보라: 그건 사실이에요. 하지만 누가 확인해 주지 않는 한 증거는 아니죠.
 
-48. HENRIQUE: A prova está no arquivo. Todo arquivo tem digital.
-    엔히키: 증거는 파일 안에 있어요. 파일마다 지문이 있거든요.
+48. HENRIQUE: A prova está no arquivo. Todo arquivo tem digital, por mais que alguém limpe.
+    엔히키: 증거는 파일 안에 있어요. 아무리 닦아도 모든 파일엔 지문이 남죠.
 
 49. DÉBORA: E quem vai ler essa digital? Eu não tenho mais acesso à perícia.
     데보라: 그 지문은 누가 읽어요? 난 이제 감식팀 접근도 안 되는데.
@@ -182,14 +184,14 @@
 53. NANDA: Café de polícia? Não, valeu. Tem Wi-Fi?
     난다: 경찰 커피요? 아뇨, 됐어요. 와이파이 있어요?
 
-54. DÉBORA: Tem. Mas eu não confio nele.
-    데보라: 있어요. 근데 난 그거 안 믿어요.
+54. DÉBORA: Tem. Mas não confio nele, caso alguém esteja rastreando a minha rede.
+    데보라: 있어. 하지만 안 믿어. 누가 내 네트워크를 추적하고 있을지도 모르니까.
 
 55. NANDA: Tranquilo. Eu trouxe o meu. Ninguém confia no meu também.
     난다: 괜찮아요. 내 거 가져왔어요. 내 것도 아무도 안 믿지만.
 
-56. HENRIQUE: Nanda. A lista vazada. O que você achou?
-    엔히키: 난다. 유출 명단. 뭐 찾았어?
+56. HENRIQUE: Nanda. Quero que você me diga o que achou na lista vazada.
+    엔히키: 난다. 유출된 명단에서 뭘 찾았는지 말해 줘.
 
 57. NANDA: Primeiro, uma aula. Vocês sabem o que é metadado?
     난다: 먼저 수업 하나. 메타데이터가 뭔지 알아요?
@@ -209,8 +211,8 @@
 62. DÉBORA: E essa etiqueta diz o quê?
     데보라: 그 라벨엔 뭐라고 쓰여 있는데요?
 
-63. NANDA: O arquivo vazado é uma planilha. Eles apagaram o nome do autor.
-    난다: 유출된 파일은 스프레드시트예요. 작성자 이름은 지웠어요.
+63. NANDA: O arquivo vazado é uma planilha, cujo autor eles apagaram.
+    난다: 유출된 파일은 스프레드시트야. 작성자 이름은 지워 놨고.
 
 64. DÉBORA: Então não tem nada.
     데보라: 그럼 아무것도 없네요.
@@ -221,8 +223,8 @@
 66. HENRIQUE: O histórico de revisão.
     엔히키: 수정 이력.
 
-67. NANDA: Isso. A planilha guarda quem mexeu e quando. Lá no fundo.
-    난다: 맞아요. 스프레드시트는 누가 언제 건드렸는지 저장해요. 저 밑바닥에.
+67. NANDA: Isso. A planilha guarda quem mexeu, quando e, às vezes, até a geolocalização.
+    난다: 맞아. 스프레드시트엔 누가, 언제 손댔는지, 가끔은 위치 정보까지 남아.
 
 68. DÉBORA: E quem mexeu?
     데보라: 그래서 누가 건드렸는데요?
@@ -257,8 +259,8 @@
 78. DÉBORA: Braga não tem M, seu Walter.
     데보라: 브라가엔 M이 없어요, 월테르 씨.
 
-79. HENRIQUE: E ninguém assina com o próprio nome um crime desses.
-    엔히키: 그리고 이런 범죄에 자기 이름으로 서명하는 사람은 없죠.
+79. HENRIQUE: E ninguém assinaria com o próprio nome um crime desses.
+    엔히키: 그리고 이런 범죄에 자기 이름으로 서명할 사람은 없지.
 
 80. NANDA: Não é nome, tio. É usuário de sistema. Tipo um apelido.
     난다: 이름이 아니에요, 아저씨. 시스템 사용자예요. 별명 같은 거죠.
@@ -272,8 +274,8 @@
 83. HENRIQUE: Isso não importa agora. SSM não está nos logs do Farol?
     엔히키: 그건 지금 중요하지 않아. SSM은 등대 로그에 없어?
 
-84. NANDA: Não. É de fora. Outra casa. Outra empresa, talvez.
-    난다: 없어요. 바깥 거예요. 다른 집. 아마 다른 회사.
+84. NANDA: Não. É de fora, de outra casa. Talvez seja outra empresa.
+    난다: 아니. 외부야. 다른 집안. 어쩌면 다른 회사일지도.
 
 85. DÉBORA: Uma casa maior que o Farol.
     데보라: 등대보다 더 큰 집이네요.
@@ -328,8 +330,8 @@
 101. ARANTES: Na minha opinião, sim. Mas a minha opinião não está no laudo.
      아란치스: 내 소견으로는 그래요. 근데 내 소견은 보고서에 없죠.
 
-102. DÉBORA: O senhor assina um laudo complementar?
-     데보라: 보충 보고서에 서명해 주시겠어요?
+102. DÉBORA: O senhor assinaria um laudo complementar, mesmo que fosse arriscado?
+     데보라: 위험하더라도 보충 소견서에 서명해 주시겠어요?
 
 103. ARANTES: Para quem? A senhora foi afastada ontem. Eu vi no jornal.
      아란치스: 누구한테요? 수사관님 어제 직위해제됐잖아요. 신문에서 봤어요.
@@ -355,8 +357,8 @@
 110. DÉBORA: Obrigada, doutor. De verdade.
      데보라: 감사합니다, 박사님. 진심으로요.
 
-111. ARANTES: Não agradeça. Ache quem fez isso.
-     아란치스: 고마워하지 말고요. 이 짓을 한 사람을 찾아요.
+111. ARANTES: Não agradeça. Ache quem fez isso, antes que ele faça de novo.
+     아란치스: 고마워하지 마세요. 그놈이 또 하기 전에 누군지 찾아내세요.
 
 112. HENRIQUE: Golpe na nuca. Sedativo. Depois a janela.
      엔히키: 뒤통수 가격. 진정제. 그다음 창문.
@@ -385,8 +387,8 @@
 120. VALDIR: Alô? Delegada? A senhora não foi afastada?
      발지르: 여보세요? 수사관님? 직위해제되신 거 아니었어요?
 
-121. DÉBORA: Fui, seu Valdir. Estou ligando como cidadã. O backup das câmeras.
-     데보라: 됐어요, 발지르 씨. 시민으로서 전화하는 거예요. 카메라 백업이요.
+121. DÉBORA: Fui, seu Valdir. Ligo como cidadã, para que o senhor me ajude com o backup.
+     데보라: 됐죠, 발지르 씨. 시민으로서 전화했어요. 카메라 백업 좀 도와주셨으면 해서요.
 
 122. VALDIR: A polícia levou o gravador. Mas a empresa guarda trinta dias na nuvem.
      발지르: 경찰이 녹화기는 가져갔어요. 근데 업체가 클라우드에 30일 보관해요.
@@ -394,8 +396,8 @@
 123. HENRIQUE: Trinta dias. Hoje é o dia vinte e nove.
      엔히키: 30일. 오늘이 29일째예요.
 
-124. VALDIR: Eu tenho a senha. Mas eu não devia dar.
-     발지르: 비밀번호는 있어요. 근데 드리면 안 되는데.
+124. VALDIR: Eu tenho a senha, mas talvez eu não deva dar.
+     발지르: 비밀번호는 있는데, 드리면 안 될 것 같아서요.
 
 125. DÉBORA: Seu Valdir. O Renato morava aí doze anos. O senhor gostava dele.
      데보라: 발지르 씨. 헤나투는 거기서 12년을 살았어요. 좋아하셨잖아요.
@@ -435,8 +437,8 @@
 136. HENRIQUE: O rosto. Dá para ver o rosto?
      엔히키: 얼굴. 얼굴 보여?
 
-137. NANDA: O boné cobre. Ele sabe onde está a câmera.
-     난다: 모자가 가려요. 카메라 위치를 알고 있어요.
+137. NANDA: O boné cobre. Parece que ele estudou o dossiê do prédio.
+     난다: 모자가 가려. 꼭 건물 자료를 다 공부하고 온 것 같아.
 
 138. TATU: Profissional. Olha a postura. Ombro reto. Isso é quartel.
      타투: 전문가네. 자세 봐요. 어깨가 곧아. 저건 군대 물 먹은 거예요.
