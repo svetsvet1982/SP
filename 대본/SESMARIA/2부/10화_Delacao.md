@@ -8,7 +8,9 @@
 > - 등장인물: Lourenço, Henrique, Débora, Clarice Matos(연방검사, 가상), Paiva(Lourenço의 새 변호사, 가상), Marcela
 > - 반영 현안: P3 (Emendas Pix — 의회 내 이름 11개) · P5 (PagLivre·Irmandade) · P4 (AAPB)
 > - 난이도: B2 (사법거래 어휘 집중: delação premiada, colaborador, anexo, homologação, foro privilegiado, regime semiaberto, prisão domiciliar, ressarcimento, corroboração) · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
-> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 1회: 46번 턴). 협상 장면은 3턴 리듬(제안-역제안-침묵).
+> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내 · 화 평균 9단어 이상(낭독 턴은 30단어 이내, 예외 1회: 46번 턴). 협상 장면은 3턴 리듬(제안-역제안-침묵).
+> - 문법 초점: futuro do subjuntivo (caso a gente feche, quando isso chegar, se ele errar), condicional (seria, teria entendido, ganharia, preferiria), imperfeito do subjuntivo (que eu calculasse, se brincasse), presente do subjuntivo (a não ser que, antes que, por mais que), discurso de negociação em três turnos
+> - 핵심 어휘: doleiro, laranja, delação premiada, empresa de fachada, caixa dois, emenda parlamentar, propina, sonegação, sigilo bancário · 1부 어휘 재등장: araponga, fonte, vazar/vazamento, sigilo, alvo
 > - 이번 화의 복선 설치: 「foro privilegiado → STF 인가」(→2부 12화 STF 봉인) · Lourenço 「A moça não está entre os onze」(→2부 11화·5부 10화) · Henrique의 실명 증언 조건(→2부 11화·12화 「Araponga de Faria Lima」 유출)
 > - 이번 화의 복선 회수: 2부 2화 Lourenço의 「의자 세 개」 · 8화 장부 「Aprovação: a moça」 · 9화 Marcela의 위임장 세 장과 USB · 5화 의원 예산 917번
 

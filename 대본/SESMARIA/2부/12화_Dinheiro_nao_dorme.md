@@ -8,7 +8,9 @@
 > - 등장인물: Marcela, Henrique, Nanda(전화), Âncora(TV 앵커), Keiko, Bia, Débora, Otávio(전화), Jack
 > - 반영 현안: P4 (INSS 무단 공제 환급) · P5 (「Faria Lima」 수사의 여파) · P3 (STF 봉인된 사법거래) · P6 예고 (미국 관세)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
-> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 3회: 16·17·149번 턴).
+> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내 · 화 평균 9단어 이상(낭독 턴은 30단어 이내, 예외 3회: 16·17·149번 턴).
+> - 문법 초점: futuro do subjuntivo (se a OAB deixar, se for preciso, se você aceitar, quando eu votar), condicional (seria bom, preferiria, gostaria), imperfeito/mais-que-perfeito do subjuntivo (se eu soubesse, teria rezado; como se tivesse comido; antes que a gente chegasse), presente do subjuntivo (mesmo que seja, por mais que eu ponha)
+> - 핵심 어휘: doleiro, laranja, lavagem de dinheiro, delação premiada, offshore, sonegação, operador financeiro · 1부 어휘 재등장: araponga, vazar/vazamento, sigilo
 > - 이번 화의 복선 설치: F6 Jack의 명함(뒷면 숫자 7 → 3부 11화) · 「No meu país, laranja é suco. No seu, é pessoa.」(→3부 1화 관세) · Bia 「Eu vou votar pela primeira vez」(→5부 12화) · Otávio 「Rosto queimado não volta pro campo」(→3부 1화 실직)
 > - 이번 화의 복선 회수: 11화 로비 카메라 「놀란 얼굴」 → 유출 사진의 출처 · 10화 STF 인가 봉인 · 10화 Lourenço의 Marcela 진술 · 3화 월 42헤알 · Dona Keiko의 재봉가위(F2, 언급) · 「Quem paga a conta?」 — 이번엔 Jack이 답한다
 

@@ -8,7 +8,9 @@
 > - 등장인물: Marcela, Henrique, Secretária(비서), Bia, Nanda, Débora(전화)
 > - 반영 현안: P4 (INSS 무단 공제 — AAPB 회원 명단) · P5 (PagLivre의 offshore 구조) · P14 (GolBet — Bia의 친구)
 > - 난이도: B2 (법률 어휘 집중: sigilo profissional, parte adversa, prova ilícita, cadeia de custódia, mandato, renúncia, procuração, OAB) · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
-> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 1회: 108번 턴).
+> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내 · 화 평균 9단어 이상(낭독 턴은 30단어 이내, 예외 1회: 108번 턴).
+> - 문법 초점: futuro do subjuntivo (se passar, quando o juiz ouvir, se você se atrasar), condicional (seria anulado, teria dito, teria que avisar), imperfeito do subjuntivo (se eu contasse, mesmo que a gente explicasse, nem que estivesse), presente do subjuntivo (por mais que, mesmo que não pareça, caso), voz passiva (seria anulado)
+> - 핵심 어휘: laranja, delação premiada, compliance, offshore, empresa de fachada, desvio, sonegação, sigilo bancário · 1부 어휘 재등장: sigilo, mandado
 > - 이번 화의 복선 설치: Marcela의 USB — AAPB 회원 명단 원본(→2부 10화·12화 Dona Keiko 환급) · Marcela가 서명한 offshore 3곳의 위임장(→2부 10화) · Bia의 거리두기 시작(→2부 12화) · 「Eu não te dei nada. Você achou no chão.」
 > - 이번 화의 복선 회수: 8화 「제3의 인물」 · 2부 3화 Dona Keiko의 월 42헤알 · 2부 6화 GolBet 인플루언서(Bia가 보는 채널) · 「Quem paga a conta?」
 

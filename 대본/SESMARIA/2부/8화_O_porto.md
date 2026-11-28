@@ -8,7 +8,9 @@
 > - 등장인물: Tatu, Henrique, Luísa, Ivan, Nanda, Zé(크레인 기사), Débora, Agente(PF 요원), Marcela
 > - 반영 현안: P5 (조직범죄의 항만·핀테크 침투) · P4 (AAPB) · P14 (GolBet) · P3 (emenda)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
-> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 2회: 120·121번 턴).
+> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내 · 화 평균 9단어 이상(낭독 턴은 30단어 이내, 예외 2회: 120·121번 턴).
+> - 문법 초점: futuro do subjuntivo (quando ela conseguir, se a gente ficar/gritar, se acontecer), condicional e condicional composto (faria, teria proibido, teriam saído), imperfeito do subjuntivo (se fosse), presente do subjuntivo (antes que seja tarde, a não ser que, caso), oração relativa (o que dá pra..., que paga propina)
+> - 핵심 어휘: lavagem de dinheiro, conta-bolsão, offshore, empresa de fachada, emenda parlamentar, propina, desvio, operador financeiro · 1부 어휘 재등장: escuta, araponga, mandado
 > - 이번 화의 복선 설치: 컨테이너 속 장부(→2부 10화 Lourenço의 사법거래 카드) · 장부의 결재란 「a moça」(→2부 11화·5부) · Henrique의 반쯤 한 고백 「Eu escrevi coisas que não devia」(→5부 9화 HSP-01) · Marcela 등장(→2부 9화)
 > - 이번 화의 복선 회수: 7화 컨테이너 번호 · 계단 세기(이번엔 숨 세기) · Tatu의 「Positivo」
 

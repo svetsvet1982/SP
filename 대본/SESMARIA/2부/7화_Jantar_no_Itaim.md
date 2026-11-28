@@ -8,7 +8,9 @@
 > - 등장인물: Débora, Henrique, Vitória, Nanda, Luísa
 > - 반영 현안: P4 (INSS 무단 공제 — Dona Keiko) · P5 (PagLivre) · P3·P14 (emenda·bet 언급)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
-> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 1회: 79번 턴).
+> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내 · 화 평균 9단어 이상(낭독 턴은 30단어 이내, 예외 1회: 79번 턴).
+> - 문법 초점: futuro do subjuntivo (se ela oferecer, quando ele largar, assim que puder), condicional (seria, juraria, preferiria), imperfeito do subjuntivo (como se fosse, desde que pagasse, por mais errado que estivesse), presente do subjuntivo (antes que, embora), mais-que-perfeito composto (se eu tivesse acordado)
+> - 핵심 어휘: doleiro, laranja, compliance, offshore, empresa de fachada, caixa dois, emenda parlamentar, propina, desvio · 1부 어휘 재등장: escuta, fonte, alvo
 > - 이번 화의 복선 설치: F5 「O Brasil sempre foi das sesmarias.」(→5부 10화) · 제보자의 휴대폰 속 컨테이너 번호 TGHU 482117-3(→2부 8화) · Vitória는 Débora와의 접선을 이미 안다(→2부 11화 「완벽하게 깨끗한」 Sesmaria Capital) · Henrique 아버지의 1980년 파업 41일(→5부)
 > - 이번 화의 복선 회수: 「Ficou quieto. Isso é um sim.」(1부 1화) — 이번엔 Henrique가 쓴다 · 「Quem paga a conta?」
 

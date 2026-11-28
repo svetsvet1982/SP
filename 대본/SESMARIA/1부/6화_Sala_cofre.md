@@ -353,7 +353,7 @@
 109. HENRIQUE: E o que ele fez?
      엔히키: 그래서 뭘 했는데?
 
-110. CÉLIA: A mesma coisa que você. Plugou alguma coisa naquele rack, como se fosse dono da sala.
+110. CÉLIA: O mesmo que você. Plugou algo naquele rack, como se fosse dono da sala.
      셀리아: 당신이랑 똑같은 거요. 자기 방인 것처럼 저 랙에 뭔가를 꽂았어요.
 
 111. NANDA: Cinquenta e cinco. Tio, pergunta se ela vai chamar a segurança.

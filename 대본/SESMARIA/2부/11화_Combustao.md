@@ -8,7 +8,9 @@
 > - 등장인물: Débora, Agente Costa(Paulínia 팀), Agente Lima(Vila Olímpia 팀), Agente Sousa(브라질리아 팀), Agente Rocha(Itaim 팀장), Henrique, Tatu, Nanda, Vitória, Bruno, Augusto(전화), Rafael(Sesmaria Capital 컴플라이언스 이사, 가상)
 > - 반영 현안: P5 (「Faria Lima」 수사 — 조직범죄의 연료·핀테크 침투) · P3 (Emendas Pix) · P4 (AAPB) · P14 (GolBet)
 > - 난이도: B2 (작전 어휘: mandado de busca e apreensão, bloqueio de bens, alvo, equipe, câmbio, QAP, cumprimento) · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
-> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 1회: 105번 턴). 도입·장면1은 짧은 턴의 동시다발 교신.
+> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내 · 화 평균 9단어 이상(낭독 턴은 30단어 이내, 예외 1회: 105번 턴). 도입·장면1은 짧은 턴의 동시다발 교신.
+> - 문법 초점: futuro do subjuntivo (se a Débora não bloquear, se o contador abrir a boca, quer você queira), condicional (estaria, seria, assinaria, adiantaria), imperfeito do subjuntivo (como se não soubesse, como se alguém tivesse avisado, antes que ela caísse), presente do subjuntivo (aconteça o que acontecer, antes que, mesmo que pareça)
+> - 핵심 어휘: doleiro, lavagem de dinheiro, conta-bolsão, compliance, empresa de fachada, caixa dois, emenda parlamentar, propina, desvio, sonegação, sigilo bancário, operador financeiro · 1부 어휘 재등장: vazar/vazamento, sigilo, mandado, inquérito
 > - 이번 화의 복선 설치: PagLivre 지분은 Lourenço 체포 3주 전 델라웨어 펀드로 매각됐다 — 매각 근거는 Henrique 자신이 쓴 「평판 세탁」 보고서(→2부 12화 대가, 5부) · Vitória는 Henrique의 실명 증언 서명 시각까지 안다(→2부 12화 유출) · Augusto 「Café ou água?」(→5부 10화) · 2,700만 헤알이 Itaituba의 DTVM에서 금으로 바뀐다(→4부 타파조스 금 세탁망)
 > - 이번 화의 복선 회수: 2부 1화 「PagLivre: limpeza reputacional」 · 2부 2화 델라웨어 투자자 · 7화 Vitória의 「Eu sei que você foi da Abin」 · 10화 「커피는 예스, 물은 노」 · 10화 Lourenço의 「부속서 12번」(PF 내부 유출자)
 
