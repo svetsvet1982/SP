@@ -10,7 +10,7 @@
 > - 난이도: B2+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 22단어 이내(낭독 예외 없음). **Ivan의 대사는 모두 5단어 이하, 단 한 번 6단어(70번 턴 — 그의 생애 가장 긴 대사).**
 > - 문법 초점: 과거 반사실 가정(se a Bia não tivesse ligado o celular, eu não teria ouvido; se eu tivesse esperado, a maré teria levado) · 대과거(tinha trocado, tinha doado) · 접속법 과거·현재(antes que a maré suba, como se fosse, nem que eu tenha que) · 조건법(seria, levaria) · 관계절(cujo piloto, onde, o que)
-> - 핵심 어휘: balsa · ribeirinho · igarapé · cúpula · crédito de carbono · terra indígena · demarcação · garimpo · mercúrio · desmatamento · grileiro · licença ambiental (재등장: rastrear, geolocalização, monitoramento)
+> - 핵심 어휘: balsa · ribeirinho · igarapé · cúpula · crédito de carbono · demarcação · garimpo/garimpeiro · mercúrio · desmatamento · grileiro (재등장: rastrear, geolocalização)
 > - 언어 포인트: 무전 화법(Na escuta, Copiado, Negativo, Positivo, Câmbio) · 폭발물 처리 지시(fita, bateria, chip, fio, detonador) · 조수 어휘(maré, preamar, enchente, pilar, trapiche)
 > - 복선 회수: **F2** Dona Keiko의 재봉가위로 밧줄 절단(103~106번 턴) · **F8** 「Positivo, Tatu.」(125번 턴) · 10화 「Celular ligado」 규칙(그 덕에 Bia가 해체 지시를 받는다) · 10화 두 번째 폭발물 · 10화 Raimundo의 방탄조끼 · 9화 「Ninguém tem um botão só」 · 8화 Ivan의 「Depois.」 · 1부 12화 Ivan의 「Ainda não.」 · 계단 세기의 변주(물 높이 세기)
 > - 이번 화의 복선 설치: Otávio의 이륙 — 북쪽 국경 Oiapoque(→12화)
@@ -149,8 +149,8 @@
 42. HENRIQUE: Bia, não!
     엔히키: 비아, 안 돼!
 
-43. BIA: Pai, ele não sabe mexer em celular de bomba. Eu tô com o seu, e eu sei o que fazer se alguém me disser.
-    비아: 아빠, 쟤는 폭탄 휴대폰 못 다뤄. 아빠 전화는 나한테 있고, 누가 말해 주면 어떻게 할지 알아.
+43. BIA: Pai, ele não sabe mexer em celular de bomba. Eu tô com o seu, e sei o que fazer se alguém me guiar.
+    비아: 아빠, 쟤는 폭탄 휴대폰 못 다뤄. 아빠 전화는 나한테 있고, 누가 알려 주면 어떻게 할지 알아.
 
 44. LUÍSA: Henrique, olha o trapiche. Embaixo da escada. Homem de boné, que tá ali desde que eu cheguei.
     루이자: 엔히키, 선착장 봐. 계단 밑에. 모자 쓴 남자. 내가 왔을 때부터 거기 있었어.
