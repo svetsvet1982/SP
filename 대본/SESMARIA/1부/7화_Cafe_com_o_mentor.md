@@ -10,6 +10,8 @@
 > - 난이도: B1+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 2인 대화극 비율: Otávio·Henrique 단둘의 턴 144/150 (96%)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(이번 화는 낭독 예외 턴 없음).
+> - 문법 초점: presente do subjuntivo (quero que, antes que, a não ser que, por mais que, embora, talvez, duvido que, é melhor que) · imperfeito do subjuntivo (embora olhasse) · condicional (acreditaria) · orações relativas (que, onde, o que)
+> - 핵심 어휘: escuta, grampo, sigilo, alvo, monitoramento, dossiê, fonte, queimar a fonte, geolocalização, cobertura, rastrear, mandado, inquérito, vazamento
 > - 이번 화의 복선 설치: F3 「Quem planta árvore não colhe a sombra.」(124번 턴 → 4부 9화, 5부 2화) · 「처음 벽돌의 지문」(116번 턴, F10 HSP-01의 그림자 → 5부 9화) · 「PF에 누수가 있다」(100번 턴 → 1부 8화) · 「여섯 개의 이름」(120번 턴 → 1부 12화 중간 간부 6명 기소) · 땅을 나눠 적어 둔 포르투갈인들(110번 턴, 「Sesmaria」의 씨앗 → 1부 12화)
 > - 이번 화의 복선 회수: Renato의 「Não confie no café」(1화 49번 턴) · 6화 정전과 87% 복사
 
@@ -28,19 +30,19 @@
 03. TATU: Chefe? Chefe, responde. Caiu a luz do prédio inteiro.
     타투: 대장? 대장, 대답해요. 건물 전체 전기가 나갔어요.
 
-04. OTÁVIO: Mande um abraço para o sargento Ribeiro. Ele está no estacionamento B.
-    오타비우: 히베이루 부사관한테 안부 전해 주게. B 주차장에 있더군.
+04. OTÁVIO: Mande um abraço para o sargento Ribeiro, que está no estacionamento B.
+    오타비우: 히베이루 부사관한테 안부 전해 주게. B 주차장에 있는 그 친구 말이야.
 
 05. HENRIQUE: Tatu, sai daqui. Agora.
     엔히키: 타투, 거기서 빠져. 지금.
 
-06. TATU: Negativo, chefe. Eu não deixo o senhor sozinho aí.
-    타투: 부정, 대장. 거기 혼자 두고는 못 가요.
+06. TATU: Negativo, chefe. Não saio daqui antes que o senhor saia daí.
+    타투: 부정, 대장. 대장이 거기서 나오기 전엔 나 여기서 안 움직여요.
 
 07. NANDA: Tio, o pen drive tá com oitenta e sete por cento. Não entrega, mano.
     난다: 아저씨, USB에 87퍼센트 들어갔어. 넘기지 마, 진짜로.
 
-08. HENRIQUE: Vou desligar o fone. Ninguém entra aqui. Ninguém.
+08. HENRIQUE: Vou desligar o fone. Quero que ninguém entre aqui. Ninguém.
     엔히키: 이어폰 끈다. 아무도 여기 들어오지 마. 아무도.
 
 09. OTÁVIO: Obediente, o sargento. Sempre foi. Vamos de escada?
@@ -69,8 +71,8 @@
 16. HENRIQUE: A mesma garrafa térmica. A azul, com a tampa quebrada.
     엔히키: 그 보온병 그대로네요. 뚜껑 깨진 파란 거.
 
-17. OTÁVIO: Eu mandei guardar. Algumas coisas não se jogam fora.
-    오타비우: 내가 버리지 말라고 했어. 어떤 건 버리는 게 아니거든.
+17. OTÁVIO: Mandei guardar. Por mais que o prédio mude, algumas coisas não se jogam fora.
+    오타비우: 버리지 말라고 했지. 건물이 아무리 바뀌어도 버리지 않는 것들이 있어.
 
 18. HENRIQUE: E outras a gente joga pela janela.
     엔히키: 그리고 어떤 건 창밖으로 던지고요.
@@ -78,17 +80,17 @@
 19. OTÁVIO: Senta. Açúcar, como sempre? Duas colheres.
     오타비우: 앉게. 설탕은 늘 하던 대로? 두 스푼.
 
-20. HENRIQUE: Eu não vou beber.
-    엔히키: 안 마실 겁니다.
+20. HENRIQUE: Eu não vou beber, a não ser que o senhor beba primeiro.
+    엔히키: 안 마실 겁니다. 국장님이 먼저 드시지 않는 한.
 
-21. OTÁVIO: Ainda o médico? Ou é o Renato que não deixa?
-    오타비우: 아직도 의사 핑계인가? 아니면 헤나투가 마시지 말라던가?
+21. OTÁVIO: Ainda o médico? Ou é o Renato que não quer que você beba?
+    오타비우: 아직도 의사 핑계인가? 아니면 헤나투가 자네더러 마시지 말라던가?
 
 22. HENRIQUE: O que o senhor sabe sobre o Renato?
     엔히키: 헤나투에 대해 뭘 아시는 겁니까?
 
-23. OTÁVIO: Que ele mandava áudios demais. Para gente demais.
-    오타비우: 음성메시지를 너무 많이 보냈다는 거. 너무 많은 사람한테.
+23. OTÁVIO: Que ele mandava áudios demais, para gente demais, sem pensar em sigilo.
+    오타비우: 음성메시지를 너무 많은 사람한테 너무 많이 보냈다는 거. 보안 따윈 생각도 안 하고.
 
 24. HENRIQUE: Ele mandou um. Para mim.
     엔히키: 하나 보냈죠. 저한테.
@@ -96,14 +98,14 @@
 25. OTÁVIO: E chegou com três dias de atraso. Coisas da internet, não é?
     오타비우: 그리고 사흘 늦게 도착했지. 인터넷이 원래 그렇잖나?
 
-26. HENRIQUE: Foi o senhor que segurou a mensagem.
-    엔히키: 메시지를 붙잡아 둔 건 국장님이군요.
+26. HENRIQUE: Foi o senhor que segurou a mensagem. Duvido que tenha sido a internet.
+    엔히키: 메시지를 붙잡아 둔 건 국장님이군요. 인터넷 탓이었을 리가 없죠.
 
 27. OTÁVIO: Eu? Sou um velho assessor. Mal sei usar o celular.
     오타비우: 내가? 난 늙은 보좌관이야. 휴대폰도 겨우 쓰는데.
 
-28. HENRIQUE: O senhor escreveu o manual de interceptação de 2008.
-    엔히키: 2008년 감청 매뉴얼을 쓰신 분이잖아요.
+28. HENRIQUE: O senhor escreveu o manual de escuta de 2008, onde cada grampo tinha regra.
+    엔히키: 2008년 감청 매뉴얼을 쓰신 분이잖아요. 도청 하나하나에 규칙이 있던 그 매뉴얼.
 
 29. OTÁVIO: Escrevi. E você corrigiu os meus erros de português.
     오타비우: 썼지. 그리고 자네가 내 맞춤법을 고쳤고.
@@ -150,8 +152,8 @@
 43. HENRIQUE: Vi que a etiqueta era de outro arquivo. Do Itamaraty.
     엔히키: 라벨이 다른 문서 거라는 걸 알았어요. 외교부 거였죠.
 
-44. OTÁVIO: A etiqueta era o que importava. Nunca o conteúdo.
-    오타비우: 중요한 건 라벨이었어. 내용물이 아니라.
+44. OTÁVIO: A etiqueta era o que importava, embora todo mundo olhasse só o conteúdo.
+    오타비우: 중요한 건 라벨이었어. 다들 내용물만 들여다봤지만.
 
 45. HENRIQUE: E hoje? Qual é a etiqueta?
     엔히키: 그럼 오늘은요? 라벨이 뭡니까?
@@ -159,11 +161,11 @@
 46. OTÁVIO: Hoje a etiqueta diz "Farol". E você acha que conhece o conteúdo.
     오타비우: 오늘 라벨엔 "등대"라고 쓰여 있지. 그리고 자넨 내용을 안다고 생각하고.
 
-47. HENRIQUE: Eu conheço. Mil e oitocentos nomes.
-    엔히키: 압니다. 이름 1,800개.
+47. HENRIQUE: Eu conheço. Mil e oitocentos alvos de monitoramento.
+    엔히키: 압니다. 감시 대상 1,800명.
 
-48. OTÁVIO: Nomes também são etiquetas. Quem escreveu os nomes? Isso você não sabe.
-    오타비우: 이름도 라벨이야. 그 이름을 누가 적었나? 그건 모르잖나.
+48. OTÁVIO: Alvos também são etiquetas. Quem escreveu os nomes? Isso você não sabe.
+    오타비우: 대상자도 라벨이야. 그 이름을 누가 적었나? 그건 모르잖나.
 
 49. HENRIQUE: Ainda não.
     엔히키: 아직은요.
@@ -176,8 +178,8 @@
 51. OTÁVIO: E a Dona Keiko? Ainda faz o almoço de domingo?
     오타비우: 케이코 여사는? 아직도 일요일 점심 차리시나?
 
-52. HENRIQUE: Por que o senhor quer saber?
-    엔히키: 그건 왜 알고 싶으신데요?
+52. HENRIQUE: Por que o senhor quer que eu fale da minha mãe?
+    엔히키: 왜 제가 어머니 얘길 하길 바라시는 거죠?
 
 53. OTÁVIO: Porque eu comi aquele yakisoba em 2009. Nunca esqueci.
     오타비우: 2009년에 그 야키소바를 먹어 봤거든. 잊을 수가 없어.
@@ -188,14 +190,14 @@
 55. OTÁVIO: E a delegada Nascimento? Ainda acha que você matou o Renato?
     오타비우: 나시멘투 수사관은? 아직도 자네가 헤나투를 죽였다고 생각하나?
 
-56. HENRIQUE: Pergunta pra ela.
-    엔히키: 그분한테 물어보시죠.
+56. HENRIQUE: Pergunta pra ela. Talvez ela te responda melhor do que eu.
+    엔히키: 그분한테 물어보시죠. 저보다 더 잘 대답해 줄지도 모르니까.
 
 57. OTÁVIO: Eu pergunto. Ela responde com "visse" no final. Simpática.
     오타비우: 물어보지. 끝에 "알았지?"를 붙여서 대답하더군. 귀여워.
 
-58. HENRIQUE: O senhor está me mostrando o que sabe.
-    엔히키: 아시는 걸 저한테 보여 주고 계시네요.
+58. HENRIQUE: O senhor está me mostrando o que sabe, como quem abre um dossiê.
+    엔히키: 아시는 걸 저한테 보여 주고 계시네요. 꼭 신상 파일을 펼치듯이.
 
 59. OTÁVIO: Estou conversando. Você sempre confundiu as duas coisas.
     오타비우: 대화하는 중이야. 자넨 늘 그 둘을 헷갈렸지.
@@ -203,11 +205,11 @@
 60. OTÁVIO: A moça do Ponto Cego. Luísa. Gaúcha, perdeu a casa na enchente.
     오타비우: 폰투 세구의 그 아가씨. 루이자. 남부 사람이고, 홍수에 집을 잃었지.
 
-61. HENRIQUE: Ela não tem nada a ver com isso.
-    엔히키: 그 사람은 이 일이랑 아무 상관 없어요.
+61. HENRIQUE: Ela não tem nada a ver com isso. É jornalista, não fonte.
+    엔히키: 그 사람은 이 일이랑 아무 상관 없어요. 기자지, 정보원이 아니에요.
 
-62. OTÁVIO: Ibirapuera. Vocês andaram quarenta minutos em círculos. Bonito exercício.
-    오타비우: 이비라푸에라. 둘이서 40분 동안 빙빙 돌았지. 좋은 운동이야.
+62. OTÁVIO: Ibirapuera. Quarenta minutos em círculos, e a geolocalização dos celulares desenhou tudo.
+    오타비우: 이비라푸에라. 40분 동안 빙빙 돌았지. 휴대폰 위치 정보가 그 원을 다 그려 줬어.
 
 63. HENRIQUE: ...
     엔히키: ……
@@ -215,11 +217,11 @@
 64. OTÁVIO: Ficou quieto. Isso é um sim.
     오타비우: 조용해졌군. 그렇다는 뜻이지.
 
-65. HENRIQUE: Foi o senhor que mandou demitir o editor dela?
-    엔히키: 그 사람 편집장 자르라고 한 게 국장님입니까?
+65. HENRIQUE: Foi o senhor que mandou demitir o editor dela? Que acabou com a cobertura?
+    엔히키: 그 사람 편집장을 자르라고 한 게 국장님입니까? 그 취재를 끝장낸 게?
 
-66. OTÁVIO: Eu não demito ninguém. Eu só aviso quem tem medo.
-    오타비우: 난 아무도 안 잘라. 겁 많은 사람한테 귀띔만 하지.
+66. OTÁVIO: Eu não demito ninguém. Só aviso quem tem medo, antes que faça besteira.
+    오타비우: 난 아무도 안 잘라. 겁 많은 사람이 일을 그르치기 전에 귀띔만 하지.
 
 67. HENRIQUE: E a menina de Capão Redondo?
     엔히키: 그럼 카팡 헤동두의 그 아이는요?
@@ -233,8 +235,8 @@
 70. OTÁVIO: Cumpriu uma. A justiça tem boa memória quando quer.
     오타비우: 하나는 채웠지. 사법부는 마음만 먹으면 기억력이 좋아.
 
-71. HENRIQUE: Eu entendi o recado. Pode parar.
-    엔히키: 메시지 알아들었습니다. 그만하셔도 돼요.
+71. HENRIQUE: Entendi o recado. É melhor que o senhor pare por aqui.
+    엔히키: 메시지 알아들었습니다. 여기서 그만하시는 게 좋겠네요.
 
 72. OTÁVIO: Não é recado. Recado é coisa de bandido. Isto é cuidado.
     오타비우: 메시지가 아니야. 그런 건 깡패들이나 하지. 이건 걱정이야.
@@ -245,11 +247,11 @@
 74. OTÁVIO: Eu cuido de você há dezenove anos. Mesmo depois que você saiu.
     오타비우: 19년째 자넬 돌봐 왔어. 자네가 나간 뒤에도.
 
-75. HENRIQUE: O senhor quer o pen drive.
-    엔히키: USB를 원하시는군요.
+75. HENRIQUE: O senhor quer o pen drive, por mais que finja que não.
+    엔히키: USB를 원하시잖아요. 아무리 아닌 척하셔도.
 
-76. OTÁVIO: Quero? Eu podia ter pegado no corredor.
-    오타비우: 내가? 복도에서 그냥 가져갈 수도 있었어.
+76. OTÁVIO: Quero? Eu podia ter pegado no corredor, onde não havia luz nem testemunha.
+    오타비우: 내가? 복도에서 그냥 가져갈 수도 있었어. 불도 증인도 없던 데서.
 
 77. HENRIQUE: Então por que não pegou?
     엔히키: 그럼 왜 안 가져가셨어요?
@@ -272,8 +274,8 @@
 83. HENRIQUE: Então o que o senhor quer?
     엔히키: 그럼 원하시는 게 뭡니까?
 
-84. OTÁVIO: Que você me escute. Uma vez. Sem gravador.
-    오타비우: 내 말을 들어 주는 거. 한 번만. 녹음기 없이.
+84. OTÁVIO: Que você me escute. Uma vez. Sem gravador, sem escuta.
+    오타비우: 내 말을 들어 주는 거. 한 번만. 녹음기도 도청기도 없이.
 
 85. HENRIQUE: Eu desliguei o fone. Não tenho gravador.
     엔히키: 이어폰 껐어요. 녹음기 없습니다.
@@ -286,8 +288,8 @@
 87. HENRIQUE: ...
     엔히키: ……
 
-88. OTÁVIO: Pode deixar ligado. O que eu vou dizer não é crime.
-    오타비우: 켜 둬도 돼. 내가 할 말은 범죄가 아니니까.
+88. OTÁVIO: Pode deixar ligado. Embora soe estranho, o que eu vou dizer não é crime.
+    오타비우: 켜 둬도 돼. 이상하게 들리겠지만, 내가 할 말은 범죄가 아니야.
 
 89. HENRIQUE: Então diga.
     엔히키: 그럼 말씀하세요.
@@ -304,23 +306,23 @@
 93. HENRIQUE: E o servidor continua rodando em 2025? Sozinho?
     엔히키: 그런데 서버가 2025년에도 돌아간다고요? 혼자서?
 
-94. OTÁVIO: Ninguém desligou. Ninguém sabia que estava ligado.
+94. OTÁVIO: Ninguém desligou, porque ninguém sabia que ele estava ligado.
     오타비우: 아무도 안 껐어. 켜져 있는 줄 아무도 몰랐으니까.
 
 95. HENRIQUE: O Renato sabia.
     엔히키: 헤나투는 알았죠.
 
-96. OTÁVIO: O Renato descobriu. E levou a descoberta para a pessoa errada.
-    오타비우: 헤나투는 알아냈지. 그리고 그걸 엉뚱한 사람한테 가져갔어.
+96. OTÁVIO: O Renato descobriu, levou à pessoa errada e queimou a fonte que tinha.
+    오타비우: 헤나투는 알아냈지. 그걸 엉뚱한 사람한테 가져가서 자기 정보원을 노출시켰고.
 
 97. HENRIQUE: Para quem?
     엔히키: 누구한테요?
 
-98. OTÁVIO: Não sei. Por isso eu preciso de você.
-    오타비우: 몰라. 그래서 자네가 필요한 거야.
+98. OTÁVIO: Não sei. Por isso preciso que você descubra para mim.
+    오타비우: 몰라. 그래서 자네가 대신 알아내 줘야 해.
 
-99. HENRIQUE: O senhor está no Planalto. Tem a Polícia Federal inteira.
-    엔히키: 국장님은 대통령궁에 계시잖아요. 연방경찰이 통째로 있는데.
+99. HENRIQUE: O senhor está no Planalto e tem a Polícia Federal inteira na mão.
+    엔히키: 국장님은 대통령궁에 계시고, 연방경찰을 통째로 쥐고 계시잖아요.
 
 100. OTÁVIO: A Polícia Federal tem um vazamento. Você vai descobrir isso logo.
      오타비우: 연방경찰엔 새는 구멍이 있어. 곧 알게 될 거야.
@@ -337,8 +339,8 @@
 104. OTÁVIO: Não é. Uma coisa é pecado. A outra é profissão.
      오타비우: 아니야. 하나는 죄고, 하나는 직업이지.
 
-105. HENRIQUE: O Farol vigiava jornalistas. Juízes. Adolescentes, doutor.
-     엔히키: 등대는 기자들을 감시했어요. 판사들을. 십대 아이들까지요, 국장님.
+105. HENRIQUE: O Farol rastreava jornalistas, juízes, adolescentes. Sem mandado, sem inquérito, doutor.
+     엔히키: 등대는 기자, 판사, 십대 아이들까지 추적했어요. 영장도 수사도 없이요, 국장님.
 
 106. OTÁVIO: E no 8 de janeiro? Quem vigiava os que quebraram tudo?
      오타비우: 그럼 1월 8일엔? 다 때려 부순 놈들은 누가 감시했나?
@@ -358,8 +360,8 @@
 111. HENRIQUE: O senhor está defendendo o Farol.
      엔히키: 지금 등대를 변호하고 계시네요.
 
-112. OTÁVIO: Estou defendendo a ideia. O Farol foi mal usado.
-     오타비우: 개념을 변호하는 거야. 등대는 잘못 쓰였을 뿐이고.
+112. OTÁVIO: Estou defendendo a ideia. O Farol foi mal usado, o que é diferente.
+     오타비우: 개념을 변호하는 거야. 등대는 잘못 쓰였을 뿐이고, 그건 다른 얘기지.
 
 113. HENRIQUE: Mal usado por quem?
      엔히키: 누가 잘못 썼는데요?
@@ -376,8 +378,8 @@
 117. HENRIQUE: O que o senhor quer de mim?
      엔히키: 저한테서 원하시는 게 뭡니까?
 
-118. OTÁVIO: Volta. Diretor de Contrainteligência. Você limpa o Farol por dentro.
-     오타비우: 돌아오게. 방첩국장 자리로. 등대를 안에서 청소하는 거야.
+118. OTÁVIO: Volta. Diretor de Contrainteligência. Quero que você limpe o Farol por dentro.
+     오타비우: 돌아오게. 방첩국장 자리로. 자네가 등대를 안에서 청소해 줬으면 해.
 
 119. HENRIQUE: E os desviados?
      엔히키: 그럼 그 일탈자들은요?
@@ -385,11 +387,11 @@
 120. OTÁVIO: Eu te dou seis nomes. Você entrega à delegada. Ela vira heroína.
      오타비우: 이름 여섯 개를 주지. 자넨 그걸 수사관한테 넘기고. 그 여자는 영웅이 되고.
 
-121. HENRIQUE: Eu quero os logs completos. E quem empurrou o Renato.
-     엔히키: 전 로그 전체를 원합니다. 그리고 헤나투를 민 놈도요.
+121. HENRIQUE: Eu quero os logs completos e o nome de quem empurrou o Renato.
+     엔히키: 로그 전체를 원합니다. 그리고 헤나투를 민 놈 이름도요.
 
-122. OTÁVIO: Os logs, talvez. O resto não é meu para dar.
-     오타비우: 로그는 어쩌면. 나머지는 내가 줄 수 있는 게 아니야.
+122. OTÁVIO: Os logs, talvez eu consiga. O resto não é meu para dar.
+     오타비우: 로그는 어쩌면 구해 줄 수 있겠지. 나머지는 내가 줄 수 있는 게 아니야.
 
 123. HENRIQUE: ...
      엔히키: ……
@@ -402,8 +404,8 @@
 
 ### 마무리 — 새벽 1시, ABIN 직원 주차장
 
-126. OTÁVIO: Lenha. Só lenha. Pense até segunda-feira.
-     오타비우: 땔감. 땔감뿐이지. 월요일까지 생각해 보게.
+126. OTÁVIO: Lenha. Só lenha. Pense até segunda-feira, antes que alguém pense por você.
+     오타비우: 땔감. 땔감뿐이지. 월요일까지 생각해 보게. 누가 대신 생각해 버리기 전에.
 
 127. JOSUÉ: Boa noite, doutor Otávio. A luz já voltou.
      조주에: 안녕히 가십시오, 오타비우 국장님. 전기 들어왔습니다.

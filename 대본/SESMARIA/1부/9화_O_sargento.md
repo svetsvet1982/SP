@@ -9,6 +9,8 @@
 > - 반영 현안: P1 (불법 감시 「Abin paralela」 — 가짜 기지국과 하청 기술자들)
 > - 난이도: B1+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 2회: 03·44번 턴).
+> - 문법 초점: presente do subjuntivo (quero que, antes que, para que, sem que, talvez, embora, nem que) · futuro do subjuntivo (se ele pisar, onde ele estiver) · imperfeito do subjuntivo (era melhor que eu não soubesse, como se fosse) · orações relativas (que, onde)
+> - 핵심 어휘: grampo, escuta, araponga, fonte, queimar a fonte, ponto de encontro, cobertura, rastrear, metadado, alvo, dossiê, vazamento
 > - 이번 화의 복선 설치: 「ditado」를 인용하던 전화 속 상관(108번 턴 → 4부 메인 아크) · 「Homem」의 한 단어 대답(→ 1부 11화 Ivan Petrelli 정체 공개, 12화 「Ainda não.」) · Tatu의 손녀 Kauane(→ 3부 10화) · 「Você me deve. Agora trabalha.」
 > - 이번 화의 복선 회수: 2화 Tatu가 얼버무린 도청기 모델(「Depois eu lembro.」) · 「Quem paga a conta?」가 Tatu의 목숨을 구함(148번 턴)
 
@@ -51,8 +53,8 @@
 11. TATU: "Sargento." Faz tempo que o senhor não me chama assim.
     타투: "부사관"이라. 그렇게 부른 지 오래됐는데.
 
-12. HENRIQUE: Catorze pontos. 2021. Você lembra agora?
-    엔히키: 14곳. 2021년. 이제 기억나?
+12. HENRIQUE: Catorze pontos de grampo em 2021. Você lembra agora, ou quer que eu leia?
+    엔히키: 2021년, 도청 지점 열네 곳. 이제 기억나? 아니면 내가 읽어 줄까?
 
 13. TATU: ...
     타투: ……
@@ -77,20 +79,20 @@
 19. TATU: Vou confessar, Nonato. Traz a cerveja e some.
     타투: 고해성사할 거야, 노나투. 맥주 가져오고 꺼져 줘.
 
-20. HENRIQUE: Desliga o celular. E tira a bateria.
-    엔히키: 휴대폰 꺼. 배터리도 빼고.
+20. HENRIQUE: Desliga o celular e tira a bateria, antes que alguém rastreie a gente.
+    엔히키: 휴대폰 꺼. 배터리도 빼. 누가 우릴 추적하기 전에.
 
 21. TATU: Celular de taxista não desliga, chefe. É meu ganha-pão.
     타투: 택시 기사 휴대폰은 안 꺼요, 대장. 밥줄인데.
 
-22. HENRIQUE: Hoje desliga.
-    엔히키: 오늘은 꺼.
+22. HENRIQUE: Hoje desliga. Quero que ninguém saiba onde a gente está.
+    엔히키: 오늘은 꺼. 우리가 어디 있는지 아무도 몰랐으면 하니까.
 
 23. TATU: Pronto. Desligado. Satisfeito?
     타투: 됐어요. 껐어요. 만족해요?
 
-24. HENRIQUE: Começa. Quando?
-    엔히키: 시작해. 언제야?
+24. HENRIQUE: Começa. Quero que você me conte desde o início. Quando?
+    엔히키: 시작해. 처음부터 다 털어놔. 언제였어?
 
 25. TATU: Março de 2021. Seis meses depois que eu fui pra reserva.
     타투: 2021년 3월. 예비역 되고 여섯 달 뒤예요.
@@ -98,14 +100,14 @@
 26. HENRIQUE: Quem te chamou?
     엔히키: 누가 불렀어?
 
-27. TATU: Um ex-colega do quartel. Disse que tinha um bico bom.
-    타투: 부대 옛 동료요. 괜찮은 부업이 있다더라고요.
+27. TATU: Um ex-colega do quartel, que disse que tinha um bico bom.
+    타투: 부대 시절 동료요. 괜찮은 부업이 있다더라고요.
 
 28. HENRIQUE: Que bico?
     엔히키: 무슨 부업?
 
-29. TATU: Instalar antena. Em cima de prédio. Uma firma de telecomunicação.
-    타투: 안테나 설치요. 건물 옥상에. 통신 회사라고 했어요.
+29. TATU: Instalar antena em cima de prédio, para uma firma que servia de cobertura.
+    타투: 건물 옥상에 안테나 다는 일이요. 위장용으로 쓰던 회사 일이었죠.
 
 30. HENRIQUE: Antena de quê?
     엔히키: 무슨 안테나?
@@ -116,8 +118,8 @@
 32. HENRIQUE: Uma ERB falsa. O celular acha que é a operadora.
     엔히키: 가짜 기지국. 휴대폰은 그걸 통신사인 줄 알지.
 
-33. TATU: E entrega tudo. Posição, número, às vezes a conversa.
-    타투: 그리고 다 넘겨요. 위치, 번호, 가끔은 통화 내용까지.
+33. TATU: E entrega tudo: posição, número, metadado e, às vezes, a conversa.
+    타투: 그리고 전부 넘겨주죠. 위치, 번호, 메타데이터, 가끔은 통화 내용까지.
 
 34. HENRIQUE: Onde ficavam os catorze pontos?
     엔히키: 14곳은 어디였어?
@@ -128,14 +130,14 @@
 36. HENRIQUE: Setor de Rádio e TV. As redações.
     엔히키: 방송지구. 언론사 편집국들이네.
 
-37. TATU: Eu não perguntava quem morava embaixo, chefe.
-    타투: 밑에 누가 사는지는 안 물었어요, 대장.
+37. TATU: Eu não perguntava quem morava embaixo, chefe. Era melhor que eu não soubesse.
+    타투: 그 밑에 누가 사는지는 안 물어봤어요, 대장. 모르는 게 나았으니까.
 
 38. HENRIQUE: Você sempre pergunta. É a única coisa que você faz bem.
     엔히키: 넌 늘 물어. 그게 네가 제일 잘하는 거잖아.
 
-39. TATU: Dessa vez eu não perguntei. Pagavam em dinheiro vivo.
-    타투: 그땐 안 물었어요. 현금으로 줬거든요.
+39. TATU: Dessa vez eu não perguntei, porque pagavam em dinheiro vivo e sem recibo.
+    타투: 이번엔 안 물어봤어요. 현금으로, 영수증도 없이 줬으니까.
 
 40. HENRIQUE: Quanto?
     엔히키: 얼마?
@@ -143,8 +145,8 @@
 41. TATU: Três mil por ponto. Mais do que a minha pensão inteira.
     타투: 한 곳에 3천. 내 연금 전부보다 많았어요.
 
-42. HENRIQUE: Você precisava tanto assim?
-    엔히키: 그렇게까지 필요했어?
+42. HENRIQUE: Você precisava tanto assim que nem quis saber quem era o alvo?
+    엔히키: 대상이 누군지 알고 싶지도 않을 만큼 그렇게 돈이 필요했어?
 
 43. TATU: A minha neta, a Kauane. Cirurgia no coração. Fila do SUS de dois anos.
     타투: 내 손녀, 카우아니. 심장 수술. 공공의료 대기 2년이었어요.
@@ -152,20 +154,20 @@
 44. TATU: (lendo) "Kauane Ribeiro, sete anos. Cirurgia realizada. Alta em dez dias." Eu guardo o papel na carteira até hoje.
     타투: (읽으며) "카우아니 히베이루, 7세. 수술 완료. 열흘 뒤 퇴원." 그 종이를 지금도 지갑에 넣고 다녀요.
 
-45. HENRIQUE: E a escuta do lustre? Na casa do Renato?
-    엔히키: 그럼 샹들리에 도청기는? 헤나투네 집에 있던 거.
+45. HENRIQUE: E a escuta do lustre na casa do Renato? Quero que você seja honesto.
+    엔히키: 헤나투 집 샹들리에에 있던 도청기는? 솔직하게 말해.
 
 46. TATU: Não fui eu. Juro pela Kauane. Aquela foi instalada este ano.
     타투: 내가 안 했어요. 카우아니 걸고 맹세해요. 그건 올해 설치된 거예요.
 
-47. HENRIQUE: Mas você conhecia o modelo.
-    엔히키: 근데 모델은 알았지.
+47. HENRIQUE: Mas você conhecia o modelo, embora tenha dito que não lembrava.
+    엔히키: 하지만 그 모델은 알았잖아. 기억 안 난다고 해 놓고.
 
 48. TATU: Conhecia. Eu instalei uns trinta iguais. Em 2022.
     타투: 알았죠. 똑같은 걸 서른 개쯤 달았어요. 2022년에.
 
-49. HENRIQUE: E no apartamento do Renato, você ficou calado. Na frente da delegada.
-    엔히키: 그런데 헤나투네 집에선 입 다물었지. 수사관 앞에서.
+49. HENRIQUE: E no apartamento do Renato você ficou calado, na frente da delegada. Por quê?
+    엔히키: 그런데 헤나투 아파트에선 입 다물고 있었지. 수사관 앞에서. 왜?
 
 50. TATU: O que o senhor queria? "Oi, doutora, eu era araponga de aluguel"?
     타투: 뭘 바랐어요? "안녕하세요, 수사관님, 저 청부 첩보원이었어요"?
@@ -184,8 +186,8 @@
 54. HOMEM: Ordem?
     남자: 지시는?
 
-55. VOZ: Um aviso. Só o carro. Às onze.
-    목소리: 경고만. 차만. 11시에.
+55. VOZ: Um aviso. Só o carro, às onze, para que eles entendam o recado.
+    목소리: 경고만. 차만. 열한 시에. 메시지를 알아듣게.
 
 56. HOMEM: Só?
     남자: 그것만?
@@ -202,8 +204,8 @@
 60. HOMEM: Desligado.
     남자: 꺼졌다.
 
-61. VOZ: Então o resto da conversa a gente imagina.
-    목소리: 그럼 나머지 대화는 상상하는 수밖에.
+61. VOZ: Então o resto da conversa a gente imagina. Talvez seja até melhor.
+    목소리: 그럼 나머지 대화는 상상하지. 오히려 그게 나을지도 몰라.
 
 62. HENRIQUE: Débora. Sou eu. Estou num bar em Ceilândia.
     엔히키: 데보라. 저예요. 세일란지아 술집에 있어요.
@@ -211,8 +213,8 @@
 63. DÉBORA: Sexta-feira, nove da noite. Que surpresa. Com o taxista?
     데보라: 금요일 밤 아홉 시라. 놀랍네요. 그 택시 기사랑?
 
-64. HENRIQUE: Você já viu o log de manutenção.
-    엔히키: 유지보수 로그 벌써 봤군요.
+64. HENRIQUE: Você já viu o log de manutenção, onde aparece o nome dele.
+    엔히키: 유지보수 로그 봤죠? 그 사람 이름이 나오는 거.
 
 65. DÉBORA: Hoje à tarde. W. Ribeiro. Catorze ERBs falsas.
     데보라: 오늘 오후에요. W. 히베이루. 가짜 기지국 14개.
@@ -223,20 +225,20 @@
 67. DÉBORA: Para ver se você me ligava. Você ligou. Ponto para você.
     데보라: 당신이 먼저 전화하나 보려고요. 했네요. 당신 점수 하나.
 
-68. HENRIQUE: Ele está contando tudo. Voluntariamente.
-    엔히키: 다 털어놓고 있어요. 자발적으로.
+68. HENRIQUE: Ele está contando tudo, voluntariamente. É uma fonte que vale ouro.
+    엔히키: 이 친구가 다 털어놓고 있어요. 자발적으로. 금값인 정보원이에요.
 
-69. DÉBORA: Ótimo. Traz ele amanhã de manhã. Depoimento formal.
-    데보라: 좋아요. 내일 아침에 데려와요. 정식 진술로.
+69. DÉBORA: Ótimo. Quero que você traga ele amanhã de manhã para um depoimento formal.
+    데보라: 좋아요. 내일 아침에 정식 진술하게 데려와요.
 
-70. HENRIQUE: Depois do vazamento? Na PF? Ele morre antes do almoço.
-    엔히키: 그 누수가 있었는데요? 연방경찰에서요? 점심 전에 죽어요.
+70. HENRIQUE: Depois do vazamento? Na PF? Se ele pisar lá, morre antes do almoço.
+    엔히키: 그 유출 사건 뒤에? PF로? 거기 발 들이면 점심 전에 죽어요.
 
-71. DÉBORA: Então eu vou até ele. Hoje.
-    데보라: 그럼 내가 그 사람한테 가죠. 오늘.
+71. DÉBORA: Então eu vou até ele hoje, onde ele estiver.
+    데보라: 그럼 오늘 내가 그 사람한테 갈게요. 어디에 있든.
 
-72. HENRIQUE: Não. Me dá setenta e duas horas.
-    엔히키: 안 돼요. 72시간 줘요.
+72. HENRIQUE: Não. Me dá setenta e duas horas, sem que ninguém da PF saiba.
+    엔히키: 안 돼요. 72시간만 줘요. PF 쪽 누구도 모르게.
 
 73. DÉBORA: Vinte e quatro.
     데보라: 24시간.
@@ -300,8 +302,8 @@
 92. HENRIQUE: Você sabe. De quem era a ordem?
     엔히키: 알잖아. 누구 지시였어?
 
-93. TATU: Ele falava "o pessoal de cima". Só isso.
-    타투: "윗선"이라고만 했어요. 그게 다예요.
+93. TATU: Ele falava "o pessoal de cima". Só isso, como se fosse segredo de Estado.
+    타투: "윗분들"이라고만 했어요. 그게 다예요. 무슨 국가 기밀이라도 되는 것처럼.
 
 94. HENRIQUE: Cima de quê? Exército? Abin? Planalto?
     엔히키: 어디 윗선? 군? 아빈? 대통령궁?
@@ -312,8 +314,8 @@
 96. HENRIQUE: Você viu algum documento?
     엔히키: 문서 같은 거 봤어?
 
-97. TATU: Um mapa. Com os catorze pontos marcados a caneta vermelha.
-    타투: 지도 하나요. 14곳이 빨간 펜으로 표시된.
+97. TATU: Um mapa com os catorze pontos marcados a caneta vermelha. Parecia um dossiê.
+    타투: 지도요. 열네 군데가 빨간 펜으로 표시돼 있었어요. 꼭 신상 파일 같았죠.
 
 98. HENRIQUE: Escrito à mão?
     엔히키: 손글씨로?
@@ -330,14 +332,14 @@
 102. HENRIQUE: Até você responder ou até a cerveja acabar.
      엔히키: 네가 대답하거나 맥주가 떨어질 때까지.
 
-103. TATU: Uma vez o major me levou num telefone fixo. Num hotel.
-     타투: 한번은 소령이 날 유선전화 있는 데로 데려갔어요. 어느 호텔에.
+103. TATU: Uma vez o major me levou num hotel, que era o ponto de encontro.
+     타투: 한번은 소령이 날 어느 호텔로 데려갔어요. 거기가 접선 장소였죠.
 
 104. HENRIQUE: Para quê?
      엔히키: 뭐 하러?
 
-105. TATU: O chefe dele queria agradecer. Pessoalmente. Pela voz.
-     타투: 소령의 상관이 고맙다고 하고 싶어 했대요. 직접. 목소리로.
+105. TATU: O chefe dele queria agradecer pelo telefone fixo. Pessoalmente. Pela voz.
+     타투: 그 사람 윗선이 유선전화로 고맙다고 하고 싶다더라고요. 직접. 목소리로.
 
 106. HENRIQUE: E o que a voz disse?
      엔히키: 그 목소리가 뭐라던데?
@@ -354,8 +356,8 @@
 110. TATU: Chefe? Ficou branco. O senhor conhece a voz?
      타투: 대장? 얼굴이 하얘졌어요. 그 목소리 알아요?
 
-111. HENRIQUE: Brasília inteira cita ditado. Continua.
-     엔히키: 브라질리아 사람은 다 속담을 인용해. 계속해.
+111. HENRIQUE: Brasília inteira cita ditado. Continua, antes que eu mude de ideia.
+     엔히키: 브라질리아 사람은 다 속담을 인용해. 계속해. 내 마음이 바뀌기 전에.
 
 112. TATU: Tem mais uma coisa. A pior. Eu juro que é a última.
      타투: 하나 더 있어요. 제일 나쁜 거. 이게 마지막이라고 맹세해요.
@@ -396,8 +398,8 @@
 124. TATU: Me bate, chefe. Me entrega pra delegada. Faz alguma coisa.
      타투: 날 때려요, 대장. 수사관한테 넘기든지. 뭐라도 해요.
 
-125. HENRIQUE: Bater em você não me devolve nada.
-     엔히키: 널 때린다고 돌아오는 건 아무것도 없어.
+125. HENRIQUE: Bater em você não me devolve nada. Nem as conversas que você grampeou.
+     엔히키: 널 때린다고 돌아오는 건 없어. 네가 도청한 그 통화들도.
 
 ### 마무리 — 밤 22시 50분, Bar do Nonato 앞
 
@@ -416,17 +418,17 @@
 130. TATU: Trabalhar? Ainda?
      타투: 일이요? 아직도요?
 
-131. HENRIQUE: O major Aguiar. A Conecta Sul. O hotel do telefone. Tudo.
-     엔히키: 아기아르 소령. 코넥타 술. 그 전화 있던 호텔. 전부.
+131. HENRIQUE: O major Aguiar, a Conecta Sul, o hotel do telefone. Quero que você levante tudo.
+     엔히키: 아기아르 소령, 코넥타 술, 그 전화 호텔. 전부 캐 와.
 
 132. TATU: Positivo, chefe. Positivo.
      타투: 긍정, 대장. 긍정.
 
-133. HENRIQUE: E domingo você fala com a Débora. Comigo do lado.
-     엔히키: 그리고 일요일에 데보라한테 진술해. 내 옆에서.
+133. HENRIQUE: Domingo você fala com a Débora, comigo do lado, antes que alguém queime a fonte.
+     엔히키: 일요일엔 내가 옆에 있을 테니 데보라랑 얘기해. 누가 정보원을 태워 버리기 전에.
 
-134. TATU: A doutora vai me prender.
-     타투: 그 수사관이 날 잡아넣을 거예요.
+134. TATU: A doutora vai me prender, nem que seja por uma noite.
+     타투: 그 박사님이 날 잡아넣을 거예요. 하룻밤이라도.
 
 135. HENRIQUE: Talvez. Mas preso, você está vivo.
      엔히키: 그럴지도. 근데 갇혀 있으면 살아는 있지.

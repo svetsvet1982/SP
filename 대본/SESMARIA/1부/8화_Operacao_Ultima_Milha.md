@@ -9,6 +9,8 @@
 > - 반영 현안: P1 (불법 감시 「Abin paralela」 수사) · P2 (1.8 사태 이후 정국과 정보기관 불신)
 > - 난이도: B1+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 2회: 79·106번 턴).
+> - 문법 초점: presente do subjuntivo (antes que, a não ser que, para que, é melhor que, quero que, espera que, talvez) · imperfeito do subjuntivo (como se fosse, se eu tivesse... estaria) · condicional (seria, estaria) · orações relativas (que, onde)
+> - 핵심 어휘: mandado, sigilo, monitoramento, rastrear, inquérito, metadado, ponto de encontro, cobertura, geolocalização, alvo, vazamento
 > - 이번 화의 복선 설치: 남겨진 메모 「Bom dia, delegada. Cinco horas em ponto.」(79번 턴 → 1부 11화 편집자 서명 추적) · Fonseca의 「Quem sabia do horário?」 회피(→ 2부 PF 내부 누수) · 「주어진 이름은 골라진 이름」(→ 1부 12화 기소된 6명)
 > - 이번 화의 복선 회수: Otávio 「A Polícia Federal tem um vazamento.」(7화 100번 턴) · 「월요일까지 생각해 보게」(7화 126번 턴) · Santa Amália 위협(7화 150번 턴)
 
@@ -45,8 +47,8 @@
 09. HENRIQUE: Essa é a minha resposta para ele.
     엔히키: 이게 그 사람한테 하는 제 대답이에요.
 
-10. DÉBORA: Sua resposta tem mandado judicial. Agradeça a mim.
-    데보라: 당신 대답엔 영장이 붙어 있어요. 나한테 고마워해요.
+10. DÉBORA: Sua resposta tem mandado judicial. Agradeça a mim, antes que eu me arrependa.
+    데보라: 당신 대답엔 영장이 붙어 있어요. 내가 후회하기 전에 나한테 고마워해요.
 
 11. DÉBORA: Um minuto. Ninguém entra antes da minha ordem.
     데보라: 1분. 내 명령 전엔 아무도 진입하지 마.
@@ -107,8 +109,8 @@
 29. DÉBORA: Pescar. Segunda-feira, cinco da manhã.
     데보라: 낚시라. 월요일 새벽 다섯 시에.
 
-30. HENRIQUE: Pergunta a que horas ele saiu.
-    엔히키: 몇 시에 나갔는지 물어봐요.
+30. HENRIQUE: Pergunta a que horas ele saiu. Quero que ela lembre o minuto exato.
+    엔히키: 몇 시에 나갔는지 물어봐요. 정확히 몇 분이었는지까지 떠올리게 해요.
 
 31. DÉBORA: Kátia, pergunta a que horas ele saiu de casa.
     데보라: 카치아, 집에서 몇 시에 나갔는지 물어봐.
@@ -119,8 +121,8 @@
 33. FAUSTO: SIG, oitavo andar. A empresa de fachada. Delegada... não tem nada.
     파우스투: 그래픽산업지구, 8층. 위장 회사. 수사관님…… 아무것도 없습니다.
 
-34. DÉBORA: Como assim, nada? Era uma sala de servidores.
-    데보라: 아무것도 없다니? 서버실이었잖아.
+34. DÉBORA: Como assim, nada? Era uma sala de servidores, onde rodava o monitoramento.
+    데보라: 아무것도 없다니? 감시 시스템이 돌아가던 서버실이었다고.
 
 35. FAUSTO: Era. Tem as marcas no chão. Os cabos cortados.
     파우스투: 그랬었죠. 바닥에 자국이 있어요. 케이블은 잘려 있고요.
@@ -146,8 +148,8 @@
 42. DÉBORA: Mudança. Que coincidência arretada.
     데보라: 이사라. 기가 막힌 우연이네.
 
-43. HENRIQUE: Não existe coincidência às cinco da manhã.
-    엔히키: 새벽 다섯 시에 우연 같은 건 없어요.
+43. HENRIQUE: Não existe coincidência às cinco da manhã, a não ser que alguém a fabrique.
+    엔히키: 새벽 다섯 시에 우연 같은 건 없어요. 누가 만들어 내지 않는 한.
 
 44. DÉBORA: Eu sei disso. Não precisa me ensinar meu trabalho.
     데보라: 나도 알아요. 내 일 가르치려 들지 마요.
@@ -155,8 +157,8 @@
 45. KÁTIA: Delegada. A esposa disse que ele saiu à meia-noite.
     카치아: 수사관님. 부인이 그러는데 자정에 나갔답니다.
 
-46. DÉBORA: Meia-noite. O mandado foi assinado às nove e meia.
-    데보라: 자정. 영장은 아홉 시 반에 서명됐어.
+46. DÉBORA: Meia-noite. E o mandado foi assinado às nove e meia, sob sigilo.
+    데보라: 자정이라. 영장은 아홉 시 반에, 그것도 비공개로 발부됐는데.
 
 47. HENRIQUE: Duas horas e meia depois do mandado.
     엔히키: 영장 나오고 두 시간 반 뒤네요.
@@ -184,8 +186,8 @@
 54. NANDA: Três. Uma van escolar, um Uber e um carro de padaria.
     난다: 세 대요. 스쿨밴 하나, 우버 하나, 빵집 차 하나.
 
-55. HENRIQUE: Anota as placas. Todas.
-    엔히키: 번호판 적어. 전부.
+55. HENRIQUE: Anota as placas, todas, e vê se alguém está rastreando o celular da Bia.
+    엔히키: 번호판 적어. 전부. 그리고 누가 비아 휴대폰을 추적하고 있는지도 봐.
 
 56. NANDA: Já anotei, mano. Eu sou paranoica de graça, tá ligado?
     난다: 벌써 적었죠. 난 공짜로 의심하는 사람이라고요, 알죠?
@@ -208,8 +210,8 @@
 62. MARCELA: Cuidando de quê? O que você não está me contando?
     마르셀라: 뭘 지켜? 나한테 말 안 하는 게 뭐야?
 
-63. HENRIQUE: Por uma semana, leva e busca a Bia. Você mesma.
-    엔히키: 일주일만 비아를 데려다주고 데려와. 당신이 직접.
+63. HENRIQUE: Por uma semana, é melhor que você leve e busque a Bia. Você mesma.
+    엔히키: 일주일만 당신이 비아를 데려다주고 데려오는 게 좋겠어. 당신이 직접.
 
 64. MARCELA: Eu tenho audiência às oito. Todos os dias.
     마르셀라: 나 매일 여덟 시에 재판 있어.
@@ -238,8 +240,8 @@
 72. HENRIQUE: Os servidores rodaram até umas três horas. Talvez quatro.
     엔히키: 서버가 세 시쯤까지 돌았어요. 어쩌면 네 시까지.
 
-73. DÉBORA: Eles tiveram tempo de desmontar tudo com calma.
-    데보라: 다 여유 있게 해체할 시간이 있었던 거네.
+73. DÉBORA: Eles tiveram tempo de desmontar tudo com calma, como se fosse uma mudança.
+    데보라: 놈들은 이사하듯 느긋하게 전부 뜯어 갈 시간이 있었던 거군요.
 
 74. HENRIQUE: E de deixar um presente. Ali, na parede.
     엔히키: 그리고 선물을 남길 시간도요. 저기, 벽에.
@@ -294,8 +296,8 @@
 90. DÉBORA: Uma gravação que você podia ter editado.
     데보라: 당신이 편집했을 수도 있는 녹음이죠.
 
-91. HENRIQUE: Então manda para a perícia. Hoje.
-    엔히키: 그럼 감정에 보내요. 오늘.
+91. HENRIQUE: Então manda para a perícia hoje, para que ninguém diga que eu editei.
+    엔히키: 그럼 오늘 감정에 보내요. 내가 편집했다는 말이 아무한테서도 안 나오게.
 
 92. DÉBORA: Já mandei. No sábado.
     데보라: 이미 보냈어요. 토요일에.
@@ -312,8 +314,8 @@
 96. DÉBORA: E por que você não pegou?
     데보라: 그런데 왜 안 받았어요?
 
-97. HENRIQUE: Porque nome dado é nome escolhido.
-    엔히키: 주어진 이름은 골라진 이름이니까요.
+97. HENRIQUE: Porque nome dado é nome escolhido, e quem escolhe controla o inquérito.
+    엔히키: 받은 이름은 골라진 이름이니까요. 고르는 사람이 수사를 쥐는 거고.
 
 98. DÉBORA: Ou porque você já tinha um acordo com ele.
     데보라: 아니면 이미 그 사람이랑 합의가 돼 있었거나.
@@ -330,8 +332,8 @@
 102. DÉBORA: Fato. Prova. Prazo.
      데보라: 사실. 증거. 기한.
 
-103. HENRIQUE: Fato: o técnico recebeu uma ligação às onze e quarenta.
-     엔히키: 사실. 기술자가 11시 40분에 전화를 받았어요.
+103. HENRIQUE: Fato: o técnico recebeu uma ligação às onze e quarenta. Os metadados confirmam.
+     엔히키: 사실: 기술자는 열한 시 사십 분에 전화를 받았다. 메타데이터가 확인해 주고요.
 
 104. DÉBORA: Fato.
      데보라: 사실.
@@ -378,8 +380,8 @@
 118. DÉBORA: O Fonseca. Meu chefe. Ele aprovou a lista de alvos.
      데보라: 폰세카. 내 상관이요. 표적 명단을 승인한 사람이에요.
 
-119. HENRIQUE: Algum deles bebe café com o Otávio?
-     엔히키: 그중에 오타비우랑 커피 마시는 사람 있어요?
+119. HENRIQUE: Algum deles bebe café com o Otávio? Ou tem um ponto de encontro com ele?
+     엔히키: 그중에 오타비우랑 커피 마시는 사람 있어요? 아니면 따로 만나는 장소가 있거나?
 
 120. DÉBORA: Todo mundo em Brasília bebe café com o Otávio, oxe.
      데보라: 브라질리아 사람은 다 오타비우랑 커피 마셔요, 참 나.
@@ -393,8 +395,8 @@
 123. HENRIQUE: Eu não tenho certeza. Tenho um bilhete e uma ligação.
      엔히키: 확신은 없어요. 쪽지 하나랑 통화 하나가 있죠.
 
-124. DÉBORA: Isso não é prova. É suspeita.
-     데보라: 그건 증거가 아니에요. 의심이죠.
+124. DÉBORA: Isso não é prova, é suspeita. Talvez sirva para abrir um inquérito, não mais.
+     데보라: 그건 증거가 아니라 의심이에요. 수사 개시 정도엔 쓸 수 있을지 몰라도, 그 이상은 아니죠.
 
 125. HENRIQUE: Então busca a prova. Você tem prazo até quando?
      엔히키: 그럼 증거를 찾아요. 기한은 언제까지예요?
@@ -410,11 +412,11 @@
 128. DÉBORA: Bom dia para o senhor também, doutor Fonseca.
      데보라: 국장님도 좋은 아침이에요, 폰세카 국장님.
 
-129. FONSECA: A imprensa já está ligando. Quem é o civil no seu carro?
-     폰세카: 언론에서 벌써 전화가 와. 자네 차에 탄 민간인은 누군가?
+129. FONSECA: A imprensa já está ligando, e a cobertura vai ser péssima. Quem é o civil?
+     폰세카: 언론에서 벌써 전화가 와. 보도가 아주 험하게 나갈 거야. 그 민간인은 누군가?
 
-130. DÉBORA: Um consultor. Ele trouxe os dados da operação.
-     데보라: 자문인이에요. 작전 자료를 가져온 사람이고요.
+130. DÉBORA: Um consultor, que trouxe os dados de geolocalização da operação.
+     데보라: 컨설턴트입니다. 이번 작전에 쓴 위치 정보 데이터를 가져온 사람이에요.
 
 131. FONSECA: Um ex-Abin que foi suspeito numa morte. Brilhante, delegada.
      폰세카: 사망 사건 용의자였던 전직 아빈 요원이라. 훌륭하군, 수사관.
@@ -422,14 +424,14 @@
 132. DÉBORA: Doutor, alguém avisou os alvos às onze e quarenta.
      데보라: 국장님, 누가 11시 40분에 표적들한테 알렸어요.
 
-133. FONSECA: Alguém. Ótimo. Coloca "alguém" no relatório.
-     폰세카: 누군가라. 좋아. 보고서에 "누군가"라고 써 두게.
+133. FONSECA: Alguém. Ótimo. Coloca "alguém" no relatório e espera que o juiz aceite.
+     폰세카: 누군가라. 좋아. 보고서에 "누군가"라고 써 두고, 판사가 받아 주길 빌어 보게.
 
 134. DÉBORA: Quem sabia do horário além da minha equipe, doutor?
      데보라: 우리 팀 말고 누가 시간을 알았죠, 국장님?
 
-135. FONSECA: Cuidado com o tom. Relatório na minha mesa às dez.
-     폰세카: 말조심하게. 보고서는 열 시까지 내 책상에.
+135. FONSECA: Cuidado com o tom. Quero que o relatório esteja na minha mesa às dez.
+     폰세카: 말조심하게. 보고서는 열 시까지 내 책상에 올려놓게.
 
 136. HENRIQUE: Ele não respondeu a pergunta.
      엔히키: 그 사람, 질문에 대답 안 했네요.
@@ -440,8 +442,8 @@
 138. HENRIQUE: Eu cresci aqui dentro. Eu sei.
      엔히키: 전 이 안에서 컸어요. 알죠.
 
-139. DÉBORA: Vai embora, Henrique. Pega o voo. Fica com a sua filha.
-     데보라: 가요, 엔히키. 비행기 타요. 딸 곁에 있어요.
+139. DÉBORA: Vai embora. Pega o voo e fica com a sua filha, antes que te prendam.
+     데보라: 가요. 누가 당신을 잡아 가두기 전에 비행기 타고 딸 곁에 있어요.
 
 140. HENRIQUE: E você?
      엔히키: 그럼 당신은요?

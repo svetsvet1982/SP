@@ -20,35 +20,35 @@
 01. HELENA: Com todo o respeito, senhor Grant. Carta não é negociação.
     엘레나: 외람되지만, 그랜트 씨. 서한은 협상이 아니에요.
 
-02. GRANT: Com todo o respeito, conselheira. A carta é um convite ao diálogo.
-    그랜트: 외람되지만, 참사관님. 그 서한은 대화로의 초대입니다.
+02. GRANT: Com todo o respeito, conselheira. A carta é um convite ao diálogo, embora o tom pareça duro.
+    그랜트: 실례지만, 참사관님. 그 서한은 대화로의 초대입니다. 어조가 거칠게 보이긴 해도요.
 
 03. HELENA: Um convite com data de execução. Primeiro de agosto.
     엘레나: 집행 날짜가 박힌 초대장이네요. 8월 1일.
 
-04. GRANT: Datas ajudam a concentrar a mente. É uma expressão nossa.
-    그랜트: 날짜는 정신을 집중시켜 주죠. 우리 쪽 표현입니다.
+04. GRANT: Datas ajudam a concentrar a mente. É uma expressão nossa, caso a senhora não conheça.
+    그랜트: 기한이 있어야 정신이 집중되죠. 저희 표현입니다. 모르실까 봐 드리는 말씀이지만.
 
 05. HELENA: A nossa expressão é outra. "Faca no pescoço não é conversa."
     엘레나: 우리 쪽 표현은 달라요. "목에 칼 대고 하는 건 대화가 아니다."
 
-06. GRANT: O Itamaraty pediu reunião técnica. Nós aceitamos. Isso é diálogo.
-    그랜트: 외무부가 실무 회의를 요청했고 우리가 수락했습니다. 그게 대화죠.
+06. GRANT: O Itamaraty pediu reunião técnica. Nós aceitamos. Se isso não for diálogo, eu não sei o que seria.
+    그랜트: 외무부가 실무 회의를 요청했고, 저희는 수락했습니다. 그게 대화가 아니라면 뭐가 대화인지 모르겠군요.
 
-07. HELENA: Aceitaram e cancelaram duas vezes. Com uma hora de antecedência.
-    엘레나: 수락하고 두 번 취소했죠. 한 시간 전에.
+07. HELENA: Aceitaram e cancelaram duas vezes, com uma hora de antecedência, como se o nosso chanceler não tivesse agenda.
+    엘레나: 수락하고는 두 번이나 취소했죠. 한 시간 전에. 우리 외무장관은 일정도 없다는 듯이.
 
-08. GRANT: Agenda de Washington, conselheira. Não depende de mim.
-    그랜트: 워싱턴 일정 때문입니다, 참사관님. 제 소관이 아니에요.
+08. GRANT: Agenda de Washington, conselheira. Se dependesse de mim, a reunião já teria acontecido.
+    그랜트: 워싱턴 일정입니다, 참사관님. 제게 달린 일이었다면 회의는 벌써 열렸을 겁니다.
 
-09. HELENA: Então de quem depende? Me dê um nome e eu ligo.
-    엘레나: 그럼 누구 소관인데요? 이름을 주시면 제가 전화하죠.
+09. HELENA: Então de quem depende? Me dê um nome e eu ligo agora mesmo, nem que seja de madrugada.
+    엘레나: 그럼 누구에게 달렸나요? 이름을 주시면 지금 당장 전화하죠. 새벽이라도요.
 
 10. GRANT: A senhora sabe que eu não posso fazer isso.
     그랜트: 제가 그럴 수 없다는 걸 아시잖아요.
 
-11. HELENA: Eu sei. Só queria ouvir o senhor dizer.
-    엘레나: 알아요. 직접 듣고 싶었을 뿐이에요.
+11. HELENA: Eu sei. Só queria que o senhor dissesse isso em voz alta.
+    엘레나: 알아요. 그냥 그 말을 소리 내어 하시는 걸 듣고 싶었어요.
 
 12. GRANT: Aproveite a festa. O vinho é californiano. Sem tarifa.
     그랜트: 파티 즐기세요. 와인은 캘리포니아산입니다. 관세 없이.
@@ -67,14 +67,14 @@
 16. HENRIQUE: Boa noite, Helena. Você não mudou nada.
     엔히키: 안녕, 엘레나. 하나도 안 변했네.
 
-17. HELENA: Mudei, sim. Agora eu sou conselheira. E você é notícia.
-    엘레나: 변했어. 이젠 참사관이고. 넌 뉴스거리가 됐고.
+17. HELENA: Mudei, sim. Agora eu sou conselheira, e você virou notícia, o que eu nunca teria imaginado.
+    엘레나: 변했어요. 이젠 참사관이고, 당신은 뉴스거리가 됐죠. 상상도 못 했던 일이에요.
 
-18. HENRIQUE: Notícia velha. Ninguém lembra de araponga depois de uma semana.
-    엔히키: 지난 뉴스야. 스파이는 일주일 지나면 아무도 기억 안 해.
+18. HENRIQUE: Notícia velha. Ninguém lembra de araponga depois de uma semana, a não ser que ele apareça de novo.
+    엔히키: 지난 뉴스야. 스파이는 일주일 지나면 아무도 기억 안 해. 다시 나타나지만 않으면.
 
-19. HELENA: Eu lembro. Copa de 2014. Você dormia na sala de crise.
-    엘레나: 난 기억해. 2014년 월드컵. 넌 위기상황실에서 잤잖아.
+19. HELENA: Eu lembro. Copa de 2014. Você dormia na sala de crise como se morasse lá.
+    엘레나: 난 기억해요. 2014년 월드컵. 당신은 거기 사는 사람처럼 상황실에서 잤죠.
 
 20. HENRIQUE: E você trazia café da Esplanada às quatro da manhã.
     엔히키: 넌 새벽 4시에 에스플라나다에서 커피를 가져왔고.
@@ -85,8 +85,8 @@
 22. HENRIQUE: Era o melhor café da minha vida. Sete a um, lembra?
     엔히키: 내 인생 최고의 커피였어. 7대 1, 기억나?
 
-23. HELENA: Não me lembra disso. Quem te convidou aqui?
-    엘레나: 그 얘긴 꺼내지 마. 누가 널 여기 초대했어?
+23. HELENA: Não me lembra disso. Agora me diz: quem te convidou para uma festa onde você não devia estar?
+    엘레나: 그 얘긴 꺼내지 마요. 이제 말해 봐요. 당신이 있으면 안 될 파티에 누가 초대했어요?
 
 24. HENRIQUE: Um adido comercial. Muito simpático. Gosta de parmegiana.
     엔히키: 상무관 한 사람. 아주 싹싹해. 파르메지아나를 좋아하고.
@@ -97,26 +97,26 @@
 26. HENRIQUE: Você conhece?
     엔히키: 알아?
 
-27. HELENA: Todo mundo conhece. Ninguém sabe o que ele faz.
-    엘레나: 다들 알지. 그가 뭘 하는지 아는 사람은 없지만.
+27. HELENA: Todo mundo conhece. Ninguém sabe o que ele faz, embora todos finjam que sabem.
+    엘레나: 다들 알죠. 다들 아는 척은 하지만, 그가 뭘 하는지는 아무도 몰라요.
 
 28. HENRIQUE: Ele diz que vende soja americana.
     엔히키: 본인 말로는 미국 콩을 판대.
 
-29. HELENA: Ele nunca falou de soja numa reunião. Nem uma vez.
-    엘레나: 회의에서 콩 얘기를 한 적이 없어. 단 한 번도.
+29. HELENA: Ele nunca falou de soja numa reunião. Nem uma vez, por mais que o tema fosse agricultura.
+    엘레나: 회의에서 콩 얘기는 한 번도 안 했어요. 한 번도요. 주제가 아무리 농업이었어도.
 
 30. HENRIQUE: Do que ele fala?
     엔히키: 그럼 무슨 얘길 하는데?
 
-31. HELENA: De pessoas. Quem manda, quem obedece, quem está cansado.
-    엘레나: 사람들. 누가 명령하고, 누가 따르고, 누가 지쳤는지.
+31. HELENA: De pessoas. Quem manda, quem obedece, quem está cansado e quem aceitaria trocar de lado.
+    엘레나: 사람 얘기요. 누가 지시하고, 누가 따르고, 누가 지쳤고, 누가 편을 바꿀지.
 
-32. HENRIQUE: Isso é trabalho de inteligência, não de comércio.
-    엔히키: 그건 정보 업무지, 무역 업무가 아니잖아.
+32. HENRIQUE: Isso é trabalho de inteligência, ou de contrainteligência, mas não de comércio.
+    엔히키: 그건 정보 업무야. 아니면 방첩이든가. 무역은 아니지.
 
-33. HELENA: Com todo o respeito, Henrique. Hoje é a mesma coisa.
-    엘레나: 외람되지만, 엔히키. 요즘은 그게 같은 거야.
+33. HELENA: Com todo o respeito, Henrique. Hoje, para quem trabalha numa embaixada, é a mesma coisa.
+    엘레나: 실례지만, 엔히키. 요즘 대사관에서 일하는 사람에겐 그게 그거예요.
 
 34. HENRIQUE: Você está aqui oficialmente?
     엔히키: 여기 공식적으로 온 거야?
@@ -127,20 +127,20 @@
 36. HENRIQUE: E extraoficialmente?
     엔히키: 비공식적으로는?
 
-37. HELENA: Para ver quem sorri de volta. E quem desvia o olho.
-    엘레나: 누가 마주 웃는지, 누가 눈을 피하는지 보러.
+37. HELENA: Para ver quem sorri de volta, e quem desvia o olho como se tivesse culpa.
+    엘레나: 누가 마주 웃는지 보려고요. 그리고 누가 죄라도 지은 듯 눈을 피하는지.
 
 38. HENRIQUE: Quem desviou?
     엔히키: 누가 피했는데?
 
-39. HELENA: Três empresários do agro. Um deputado da base. E você.
-    엘레나: 농업계 기업인 셋. 여당 의원 하나. 그리고 너.
+39. HELENA: Três empresários do agro, um deputado da base e você, que eu jamais esperaria ver aqui.
+    엘레나: 농업 기업인 셋, 여당 의원 하나, 그리고 여기서 볼 거라곤 상상도 못 한 당신.
 
 40. HENRIQUE: Eu não desviei.
     엔히키: 난 안 피했어.
 
-41. HELENA: Desviou quando o Halvorsen entrou. Você olhou para a porta.
-    엘레나: 할보르센이 들어올 때 피했어. 넌 문 쪽을 봤지.
+41. HELENA: Desviou quando o Halvorsen entrou. Você olhou para a porta antes que ele chegasse perto.
+    엘레나: 피했어요. 할보르센이 들어왔을 때. 그가 다가오기도 전에 문 쪽을 봤죠.
 
 42. HENRIQUE: Velho hábito. Eu conto as saídas.
     엔히키: 옛 버릇이야. 출구를 세거든.
@@ -148,23 +148,23 @@
 43. HELENA: Quantas?
     엘레나: 몇 개야?
 
-44. HENRIQUE: Quatro. E dois seguranças que não são da embaixada.
-    엔히키: 네 개. 그리고 대사관 소속이 아닌 경호원 둘.
+44. HENRIQUE: Quatro. E dois seguranças que, pelo jeito, não são da embaixada.
+    엔히키: 넷. 그리고 보아하니 대사관 소속이 아닌 경호원 둘.
 
 45. HELENA: São de quem?
     엘레나: 누구 소속인데?
 
-46. HENRIQUE: Sapato brasileiro. Corte de cabelo de quartel. Te dizem alguma coisa?
-    엔히키: 브라질 구두. 군대식 머리. 뭐 떠오르는 거 있어?
+46. HENRIQUE: Sapato brasileiro, corte de cabelo de quartel. Se eu fosse você, ficaria preocupada. Te dizem alguma coisa?
+    엔히키: 브라질 구두에 군대식 머리. 내가 당신이라면 걱정하겠어. 뭐 짚이는 거 있어?
 
-47. HELENA: Me dizem que eu preciso sair daqui. Agora.
-    엘레나: 지금 당장 여기서 나가야 한다는 거.
+47. HELENA: Me dizem que eu preciso sair daqui agora, antes que alguém me veja falando com você.
+    엘레나: 지금 당장 나가야 한다는 거요. 누가 당신이랑 얘기하는 날 보기 전에.
 
 48. HENRIQUE: Pontão do Lago Sul. Daqui a uma hora?
     엔히키: 폰탕 두 라구 술. 한 시간 뒤에?
 
-49. HELENA: Não. Uma hora e meia. Se eu sair junto com você, viro notícia também.
-    엘레나: 아니. 한 시간 반 뒤. 너랑 같이 나가면 나도 뉴스거리 돼.
+49. HELENA: Não. Uma hora e meia. Se eu saísse junto com você, viraria notícia também.
+    엘레나: 아니요. 한 시간 반. 당신이랑 같이 나가면 나도 뉴스거리가 될 거예요.
 
 50. HENRIQUE: Com todo o respeito, conselheira. Boa festa.
     엔히키: 외람되지만, 참사관님. 즐거운 파티 되세요.
@@ -177,20 +177,20 @@
 52. HENRIQUE: Já deixei. E o seu?
     엔히키: 벌써 두고 왔어. 네 건?
 
-53. HELENA: O meu é do ministério. Eu não posso desligar. Regra.
-    엘레나: 내 건 부처 지급폰이야. 끌 수 없어. 규정이야.
+53. HELENA: O meu é do ministério. Mesmo que eu quisesse, eu não poderia desligar. É regra.
+    엘레나: 내 건 부처 거예요. 끄고 싶어도 못 꺼요. 규정이에요.
 
-54. HENRIQUE: Então fala baixo. E de costas para o lago.
-    엔히키: 그럼 작게 말해. 호수를 등지고.
+54. HENRIQUE: Então fala baixo e fica de costas para o lago, onde a voz não se espalha tanto.
+    엔히키: 그럼 작게 말하고 호수 쪽에 등을 돌려. 거기선 목소리가 덜 퍼지니까.
 
 55. HELENA: Você continua paranoico.
     엘레나: 여전히 편집증이네.
 
-56. HENRIQUE: Eu continuo vivo. É quase a mesma coisa.
-    엔히키: 여전히 살아 있지. 거의 같은 거야.
+56. HENRIQUE: Eu continuo vivo, o que, na minha profissão, é quase a mesma coisa.
+    엔히키: 난 아직 살아 있어. 내 직업에선 그게 거의 같은 말이야.
 
-57. HELENA: Eu vou te contar o que não está nos jornais. Uma vez só.
-    엘레나: 신문에 안 나온 걸 말해 줄게. 딱 한 번만.
+57. HELENA: Eu vou te contar o que não está nos jornais. Uma vez só, e como se eu nunca tivesse dito.
+    엘레나: 신문에 안 나온 걸 말해 줄게요. 딱 한 번만. 내가 말한 적 없는 걸로 하고.
 
 58. HELENA: (lendo) "Nota reservada. A delegação americana conhecia a nossa proposta antes da reunião. Palavra por palavra. Inclusive os números que não foram enviados."
     엘레나: (읽으며) "대외비 메모. 미국 대표단은 회의 전에 우리 제안을 알고 있었다. 한 글자도 틀림없이. 발송하지도 않은 수치까지."
@@ -198,62 +198,62 @@
 59. HENRIQUE: Quem escreveu essa nota?
     엔히키: 그 메모 누가 썼어?
 
-60. HELENA: Eu. Na semana passada. Para o secretário-geral.
-    엘레나: 내가. 지난주에. 사무총장한테.
+60. HELENA: Eu. Na semana passada, para o secretário-geral, que pediu que eu não falasse com ninguém.
+    엘레나: 나요. 지난주에, 사무총장에게. 그는 아무에게도 말하지 말라고 했죠.
 
 61. HENRIQUE: E o que ele respondeu?
     엔히키: 뭐라고 답했어?
 
-62. HELENA: Nada. Três dias depois, eu fui tirada da equipe de negociação.
-    엘레나: 아무 말도. 사흘 뒤 난 협상팀에서 빠졌고.
+62. HELENA: Nada. Três dias depois, eu fui tirada da equipe de negociação, sem que ninguém me explicasse por quê.
+    엘레나: 아무 말도요. 사흘 뒤 난 협상팀에서 빠졌어요. 아무도 이유를 설명해 주지 않은 채.
 
 63. HENRIQUE: Por falar demais ou por acertar demais?
     엔히키: 말이 너무 많아서? 아니면 너무 정확해서?
 
-64. HELENA: Pelas duas coisas. No Itamaraty, acertar alto é falta de educação.
-    엘레나: 둘 다. 외무부에선 크게 맞히는 게 예의 없는 일이거든.
+64. HELENA: Pelas duas coisas. No Itamaraty, acertar alto é falta de educação, e falar de retaliação, pior ainda.
+    엘레나: 둘 다요. 외무부에선 큰 소리로 맞히는 건 무례고, 보복을 입에 올리는 건 더 나쁘죠.
 
 65. HENRIQUE: Quem tinha acesso aos números?
     엔히키: 그 수치에 누가 접근할 수 있었어?
 
-66. HELENA: Seis pessoas. Duas no Planalto. Uma é assessor especial.
-    엘레나: 여섯 명. 대통령궁에 둘. 그중 하나는 특별보좌관이고.
+66. HELENA: Seis pessoas. Duas delas no Planalto, e uma é um assessor especial que você conhece bem.
+    엘레나: 여섯 명. 그중 둘은 대통령궁에 있고, 하나는 당신이 잘 아는 특별보좌관이에요.
 
 67. HENRIQUE: ...
     엔히키: ……
 
-68. HELENA: Você ficou pálido. Você conhece o assessor.
-    엘레나: 창백해졌네. 그 보좌관 알지.
+68. HELENA: Você ficou pálido, como se eu tivesse dito o nome dele. Você conhece o assessor.
+    엘레나: 얼굴이 하얘졌네요. 내가 그 이름을 말하기라도 한 것처럼. 그 보좌관 알죠.
 
 69. HENRIQUE: Conheço muitos assessores. Qual é o seu ponto, Helena?
     엔히키: 보좌관은 많이 알아. 요점이 뭐야, 엘레나?
 
-70. HELENA: O meu ponto é que a tarifa não é sobre suco de laranja.
-    엘레나: 내 요점은, 관세가 오렌지주스 문제가 아니라는 거야.
+70. HELENA: O meu ponto é que a tarifa não é sobre suco de laranja, por mais que os jornais digam isso.
+    엘레나: 내 말은, 신문이 아무리 그렇게 써도 관세는 오렌지주스 얘기가 아니라는 거예요.
 
 71. HENRIQUE: É sobre o julgamento. Todo mundo sabe.
     엔히키: 재판 문제지. 다들 알아.
 
-72. HELENA: O julgamento é a vitrine. O que está atrás da vitrine é pedra.
-    엘레나: 재판은 진열장이야. 진열장 뒤에 있는 건 돌이고.
+72. HELENA: O julgamento é a vitrine. O que está atrás da vitrine, e que ninguém quer mostrar, é pedra.
+    엘레나: 재판은 진열장이에요. 진열장 뒤에 있는 것, 아무도 보여 주고 싶어 하지 않는 건 돌이죠.
 
 73. HENRIQUE: Pedra?
     엔히키: 돌?
 
-74. HELENA: Terra rara. Neodímio, disprósio. O que vai dentro de carro elétrico e míssil.
-    엘레나: 희토류. 네오디뮴, 디스프로슘. 전기차랑 미사일 속에 들어가는 거.
+74. HELENA: Terras raras. Neodímio, disprósio. Coisas sem as quais não existiria carro elétrico nem míssil.
+    엘레나: 희토류요. 네오디뮴, 디스프로슘. 그게 없으면 전기차도 미사일도 없죠.
 
 75. HENRIQUE: E onde fica essa pedra?
     엔히키: 그 돌은 어디 있는데?
 
-76. HELENA: Goiás. Norte do estado. Um projeto chamado Serra Dourada.
-    엘레나: 고이아스. 주 북부. 세하 도우라다라는 프로젝트.
+76. HELENA: Goiás, norte do estado, onde fica uma jazida enorme. Um projeto chamado Serra Dourada.
+    엘레나: 고이아스 북부. 거기 거대한 광상이 있어요. 세하 도우라다라는 프로젝트죠.
 
 77. HENRIQUE: De quem é a terra?
     엔히키: 그 땅은 누구 거야?
 
-78. HELENA: Oficialmente, de uma mineradora pequena. Na prática, de uma família de senador.
-    엘레나: 공식적으론 작은 광산 회사. 실제론 어느 상원의원 가문.
+78. HELENA: Oficialmente, de uma mineradora pequena. Na prática, de uma família de senador cujo nome eu não vou dizer.
+    엘레나: 공식적으론 작은 광산 회사 거예요. 실제론 내가 이름을 말하지 않을 어느 상원의원 가문 거고요.
 
 79. HENRIQUE: Leme.
     엔히키: 레미.
@@ -264,22 +264,22 @@
 81. HENRIQUE: E os americanos querem a pedra.
     엔히키: 그리고 미국이 그 돌을 원하고.
 
-82. HELENA: Os americanos querem. E os chineses já mandaram uma delegação para Minaçu.
-    엘레나: 미국이 원하지. 그리고 중국은 벌써 미나수에 대표단을 보냈어.
+82. HELENA: Os americanos querem. E os chineses já mandaram uma delegação para Minaçu, antes que alguém pudesse reagir.
+    엘레나: 미국은 원하죠. 그리고 중국은 누가 손쓰기도 전에 이미 미나수에 대표단을 보냈어요.
 
 83. HENRIQUE: E o juiz? Onde entra o Rui Albuquerque nisso?
     엔히키: 판사는? 후이 알부케르키는 여기서 어디에 끼어?
 
-84. HELENA: O processo de licença da mina está no Supremo. O relator é ele.
-    엘레나: 광산 인허가 소송이 대법원에 있어. 주심이 그 사람이야.
+84. HELENA: O processo de licença da mina está no Supremo, e o relator, por acaso, é ele.
+    엘레나: 광산 인허가 소송이 대법원에 있어요. 그리고 공교롭게도 주심이 그예요.
 
 85. HENRIQUE: Então a carta não fala do julgamento. Fala da mina.
     엔히키: 그럼 서한은 재판 얘기가 아니라 광산 얘기네.
 
 ### 절정 — 자정 무렵, Ponte JK 위, Jack의 차
 
-86. JACK: O senhor saiu da festa cedo. E encontrou a conselheira Saraiva.
-    잭: 파티에서 일찍 나가셨더군요. 그리고 사라이바 참사관을 만나셨고.
+86. JACK: O senhor saiu da festa cedo. E encontrou a conselheira Saraiva, como eu imaginava que faria.
+    잭: 파티에서 일찍 나가셨더군요. 그리고 제가 예상한 대로 사라이바 참사관을 만나셨고요.
 
 87. HENRIQUE: O senhor me convidou para isso, não foi?
     엔히키: 그러려고 저를 초대하신 거죠?
@@ -290,8 +290,8 @@
 89. HENRIQUE: O senhor sabia que ela estaria lá. E sabia que a gente se conhecia.
     엔히키: 그녀가 거기 올 걸 알았죠. 우리가 아는 사이란 것도.
 
-90. JACK: Brasília é pequena. Todo mundo se conhece. Isso não é crime.
-    잭: 브라질리아는 좁잖아요. 다들 서로 알죠. 그건 범죄가 아닙니다.
+90. JACK: Brasília é pequena. Todo mundo se conhece. Isso não seria crime nem no meu país.
+    잭: 브라질리아는 좁죠. 다들 서로 압니다. 우리나라에서도 그건 범죄가 아닐 겁니다.
 
 91. HENRIQUE: Não. É método.
     엔히키: 아니죠. 방법론이죠.
@@ -299,17 +299,17 @@
 92. JACK: O senhor leu o documento sobre o ministro?
     잭: 대법관에 관한 문서는 읽으셨습니까?
 
-93. HENRIQUE: Li. Os lugares são verdadeiros. As interpretações são falsas.
-    엔히키: 읽었어요. 장소는 진짜예요. 해석은 가짜고요.
+93. HENRIQUE: Li. Os lugares são verdadeiros. As interpretações são falsas, como se alguém tivesse escrito a conclusão primeiro.
+    엔히키: 읽었습니다. 장소는 진짜고 해석은 가짜예요. 누가 결론부터 써 놓은 것처럼.
 
 94. JACK: Meu governo não lê interpretação. Lê conclusão.
     잭: 우리 정부는 해석을 읽지 않습니다. 결론을 읽죠.
 
-95. HENRIQUE: Então vocês vão punir um homem por jantar com jornalista.
-    엔히키: 그럼 기자와 저녁 먹었다고 사람을 처벌하겠다는 거네요.
+95. HENRIQUE: Então vocês vão aplicar uma sanção a um homem só porque ele jantou com um jornalista.
+    엔히키: 그럼 기자와 저녁 먹었다는 이유만으로 한 사람에게 제재를 가하겠다는 거군요.
 
-96. JACK: Nós vamos punir um homem por razões que o senhor não precisa saber.
-    잭: 당신이 알 필요 없는 이유로 처벌하는 겁니다.
+96. JACK: Nós vamos punir um homem por razões que o senhor não precisa saber, por mais que queira.
+    잭: 우린 당신이 아무리 알고 싶어도 알 필요 없는 이유로 한 사람을 처벌할 겁니다.
 
 97. HENRIQUE: Então por que precisam de mim?
     엔히키: 그럼 왜 제가 필요하죠?
@@ -320,11 +320,11 @@
 99. HENRIQUE: Ela não trabalha para vocês.
     엔히키: 그녀는 당신들을 위해 일하지 않아요.
 
-100. JACK: Ainda não. Mas ela foi tirada da negociação. Ela está com raiva.
-     잭: 아직은요. 하지만 협상팀에서 빠졌죠. 화가 나 있고요.
+100. JACK: Ainda não. Mas ela foi tirada da negociação, e uma pessoa com raiva faria coisas que nunca faria antes.
+     잭: 아직은요. 하지만 그녀는 협상에서 밀려났고, 화난 사람은 전엔 절대 안 했을 일을 하죠.
 
-101. HENRIQUE: Como o senhor sabe disso? Ela me contou há duas horas.
-     엔히키: 그걸 어떻게 압니까? 두 시간 전에 그녀가 저한테 말한 건데.
+101. HENRIQUE: Como o senhor sabe disso, se ela me contou há apenas duas horas?
+     엔히키: 그녀가 겨우 두 시간 전에 내게 말해 준 걸 당신이 어떻게 압니까?
 
 102. JACK: Eu sei desde terça-feira.
      잭: 전 화요일부터 알았습니다.
@@ -332,29 +332,29 @@
 103. HENRIQUE: Antes dela.
      엔히키: 그녀보다 먼저.
 
-104. JACK: Antes dela. Gente com raiva fala. O senhor só precisa estar perto.
-     잭: 그녀보다 먼저죠. 화난 사람은 말을 합니다. 당신은 곁에 있기만 하면 돼요.
+104. JACK: Antes dela. Gente com raiva fala. O senhor só precisaria estar perto quando ela falasse.
+     잭: 그녀보다 먼저요. 화난 사람은 말을 합니다. 당신은 그녀가 말할 때 곁에 있기만 하면 돼요.
 
 105. HENRIQUE: E em troca?
      엔히키: 그 대가로는요?
 
-106. JACK: Em troca, eu te digo quem vendeu o arquivo do ministro.
-     잭: 대가로, 대법관 파일을 누가 팔았는지 알려 드리죠.
+106. JACK: Em troca, eu te digo quem vendeu o arquivo do ministro, o que vale mais do que dinheiro.
+     잭: 대가로, 장관 파일을 판 자가 누군지 알려 드리죠. 돈보다 값진 거예요.
 
 107. HENRIQUE: ...
      엔히키: ……
 
-108. JACK: Silêncio de novo. Eu estou aprendendo a ler o senhor.
-     잭: 또 침묵이군요. 당신을 읽는 법을 배우는 중입니다.
+108. JACK: Silêncio de novo. Eu estou aprendendo a ler o senhor como se fosse um contrato.
+     잭: 또 침묵이군요. 당신을 계약서처럼 읽는 법을 배우는 중입니다.
 
-109. HENRIQUE: Contraproposta. Me diga o nome agora. Depois eu penso na Helena.
-     엔히키: 역제안이요. 지금 이름을 말해 주세요. 엘레나 문제는 그다음에 생각하죠.
+109. HENRIQUE: Contraproposta. Me diga o nome agora, e depois eu penso no que fazer com a Helena.
+     엔히키: 역제안. 이름을 지금 말해요. 그럼 그다음에 엘레나 일을 생각해 보죠.
 
 110. JACK: Não. Primeiro a conselheira. Depois o nome.
      잭: 안 됩니다. 참사관이 먼저. 이름은 나중.
 
-111. HENRIQUE: Então nada feito. Pode parar o carro aqui.
-     엔히키: 그럼 없던 걸로 하죠. 여기서 차 세워 주세요.
+111. HENRIQUE: Então nada feito. Se o senhor não se importar, pode parar o carro aqui.
+     엔히키: 그럼 거래는 없습니다. 괜찮으시다면 여기서 차 세워 주세요.
 
 112. JACK: No meio da ponte? À meia-noite?
      잭: 다리 한가운데서요? 자정에?
@@ -374,8 +374,8 @@
 117. HENRIQUE: É brasileiro.
      엔히키: 브라질 사람이군요.
 
-118. JACK: É brasileiro. E vende para quem pagar mais. Nós não somos os únicos.
-     잭: 브라질 사람이죠. 그리고 값을 더 쳐주는 쪽에 팝니다. 우리만 사는 게 아니에요.
+118. JACK: É brasileiro, e vende para quem pagar mais. Seria ingenuidade achar que nós somos os únicos.
+     잭: 브라질인이고, 돈 더 내는 쪽에 팝니다. 우리만 산다고 생각하면 순진한 거죠.
 
 119. HENRIQUE: Os chineses também compram.
      엔히키: 중국도 산다는 거군요.
@@ -392,8 +392,8 @@
 123. HENRIQUE: Primeiro de agosto?
      엔히키: 8월 1일이요?
 
-124. JACK: Não. Para ela, é antes. Alguém mais está olhando para ela.
-     잭: 아니요. 그녀에겐 더 빠릅니다. 다른 누군가도 그녀를 보고 있어요.
+124. JACK: Não. Para ela, é antes. Alguém mais está olhando para ela, e não sou eu.
+     잭: 아니요. 그녀에겐 그보다 이릅니다. 다른 누군가가 그녀를 지켜보고 있어요. 제가 아니라.
 
 125. HENRIQUE: Quem?
      엔히키: 누가요?
@@ -412,20 +412,20 @@
 129. HENRIQUE: Tatu, você ainda tem aquele scanner da época do quartel?
      엔히키: 타투, 아직도 그 부대 시절 스캐너 갖고 있어?
 
-130. TATU: Tenho três. Um funciona. Os outros dois são de estimação.
-     타투: 세 대 있죠. 한 대는 작동하고, 나머지 둘은 애완용이에요.
+130. TATU: Tenho três. Um funciona. Os outros dois são de estimação, como se fossem cachorro velho.
+     타투: 세 개 있죠. 하나는 작동하고, 나머지 둘은 늙은 개처럼 정으로 키워요.
 
-131. HENRIQUE: Preciso que você siga um celular. Do Ministério das Relações Exteriores.
-     엔히키: 휴대폰 하나 추적해 줘. 외무부 지급폰이야.
+131. HENRIQUE: Preciso que você siga um celular do Ministério das Relações Exteriores, sem que ninguém perceba.
+     엔히키: 외무부 휴대폰 하나를 따라가 줘. 아무도 눈치채지 못하게.
 
-132. TATU: Celular do Itamaraty? Chefe, isso dá cadeia. Cadeia federal.
-     타투: 외무부 휴대폰을요? 대장, 그거 감방 가요. 연방 감방.
+132. TATU: Celular do Itamaraty? Chefe, se alguém descobrisse, isso daria cadeia. Cadeia federal.
+     타투: 외무부 휴대폰? 대장, 누가 알면 감방 갑니다. 연방 감옥.
 
-133. HENRIQUE: Não quero ouvir. Só quero ver se mais alguém está ouvindo.
-     엔히키: 듣자는 게 아니야. 다른 누가 듣고 있는지만 보자는 거지.
+133. HENRIQUE: Eu não quero ouvir nada. Só quero ver se mais alguém está ouvindo.
+     엔히키: 난 아무것도 안 들을 거야. 다른 누가 듣고 있는지만 보려는 거지.
 
-134. TATU: Ah, contravigilância. Isso é outra coisa. Isso é quase caridade.
-     타투: 아, 역감시요. 그건 다르죠. 그건 거의 자선 사업이에요.
+134. TATU: Ah, contravigilância. Isso é outra coisa, chefe. Se fosse pecado, seria dos pequenos. É quase caridade.
+     타투: 아, 역감시. 그건 얘기가 다르죠, 대장. 죄라 해도 작은 죄. 거의 자선이에요.
 
 135. HENRIQUE: O carro dela é um Corolla preto. Placa do ministério.
      엔히키: 그녀 차는 검은 코롤라야. 부처 번호판.
@@ -442,8 +442,8 @@
 139. HENRIQUE: O scanner. O que ele mostra?
      엔히키: 스캐너. 뭐가 떠?
 
-140. TATU: Espera... O telefone dela está falando com uma antena que não existe.
-     타투: 잠깐만…… 그녀 전화가 존재하지 않는 안테나랑 통신하고 있어요.
+140. TATU: Espera... O telefone dela está falando com uma antena que nem deveria existir.
+     타투: 잠깐만... 그 사람 전화가 있어서는 안 될 안테나랑 통신하고 있어요.
 
 141. HENRIQUE: Antena falsa. Um captador de IMSI.
      엔히키: 가짜 안테나. IMSI 캐처야.
