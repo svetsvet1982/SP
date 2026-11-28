@@ -12,7 +12,7 @@
 > - 이번 화의 복선 설치/회수: F7 재회수 — Lin 「Eu também tenho família aqui.」(3부 3화 「Sua avó era de Okinawa」의 거울) · 「발표 화면」 침입(→5부 7화 Sílvia 「Isolada」) · 「Eles não querem mudar o resultado. Querem um print.」(→5부 10화 「부정선거 증거」 패키지) · 23시 14분 시그니처의 세 번째 등장(1부 1화 → 5부 3화 → 6화) · Nanda 누명(→5부 7화 전자발찌·감시 하의 근무)
 > - 신규 어휘: totalização, boletim de urna, QR code do boletim, hash, assinatura digital, teste público de segurança, ambiente de homologação, credencial, log de acesso
 > - 문법 초점: 수동태(foi afetado, foi carregado, é impresso) · 접속법 현재·반과거(antes que, a não ser que, como se) · 조건법·비현실 가정(se tivessem mexido, o hash não bateria) · 미래 접속법(quando o print viralizar) · 간접화법 · 기술 보고 격식체
-> - 핵심 어휘: totalização, apuração, urna, boletim de urna, mesário, TSE, segundo turno, desinformação, impugnação, disparo em massa, deepfake, pesquisa eleitoral (재등장: fonte, mandado, alvo, inquérito, rastrear, sigilo)
+> - 핵심 어휘: totalização, apuração, urna, boletim de urna, mesário, TSE, segundo turno, desinformação, impugnação, disparo em massa, deepfake, pesquisa eleitoral (재등장: fonte, mandado, dossiê, inquérito, rastrear, sigilo)
 
 ---
 

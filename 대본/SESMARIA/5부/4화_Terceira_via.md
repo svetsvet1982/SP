@@ -10,7 +10,7 @@
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 예외 30단어 이내 3회: 03·70·84번 턴).
 > - 문법 초점: 반사실 가정(se tivesse..., teria...) · 조건법의 완곡 화법(eu diria, seria bom) · 접속법 현재·반과거(quer que, como se, por mais que) · 수동태(foi divulgada, foram trocados) · 간접화법(ele disse que...) · 방송 격식체
-> - 핵심 어휘: pesquisa eleitoral, urna, boletim de urna, TSE, segundo turno, deepfake, disparo em massa, impugnação, inelegível, totalização, apuração (재등장: vazar, caixa dois, propina, emenda parlamentar, fonte, cartório)
+> - 핵심 어휘: pesquisa eleitoral, urna, TSE, segundo turno, deepfake, impugnação, inelegível, totalização, apuração (재등장: vazar, caixa dois, propina, emenda parlamentar, fonte, cartório)
 > - 이번 화의 복선 설치/회수: Fábio의 실언 「fiscais arrependidos」(→3화 미끼 서버 속 대본과 일치) · Augusto 「Minha filha cuida dos números」(→5부 10화, Augusto는 자신이 주인이라 믿음) · Augusto의 제안 「Diretor-geral」(→5부 11화 공개 자백의 대가) · 「Quem paga a conta?」 5부 첫 정면 사용(Augusto가 되받음)
 
 ---

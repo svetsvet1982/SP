@@ -84,6 +84,10 @@ def check_episode(path):
         for tok in d:
             if tok.pos_ in ("VERB", "AUX") and (set(tok.morph.get("Mood")) & {"Sub", "Cnd"} or "Pqp" in tok.morph.get("Tense")):
                 subj += 1
+            # 구어 복합 대과거: tinha/havia + 과거분사 (tinha feito)
+            elif (tok.lemma_.lower() in ("ter", "haver") and "Imp" in tok.morph.get("Tense")
+                  and tok.i + 1 < len(d) and "Part" in d[tok.i + 1].morph.get("VerbForm")):
+                subj += 1
     avg = words / max(1, len(ts))
     if len(ts) != 150:
         errs.append(f"턴 {len(ts)}≠150")
