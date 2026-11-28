@@ -10,7 +10,7 @@
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 30단어 예외 3회: 41·42·121번 턴).
 > - 문법 초점: 접속법 과거(como se fosse, se eu fosse…, quisesse), 조건법(seria, teria, preferiria, levaríamos), 접속법 현재(antes que, por mais que, embora, a não ser que), 수동태(foi renderizado, estão sendo impressos, deve ser cumprida), 관계사(cujo, onde)
-> - 핵심 어휘: urna, apuração, segundo turno, deepfake, disparo em massa, boletim de urna, TSE, desinformação, mesário, pesquisa eleitoral, totalização (복습: metadado, laranja, delação premiada, golpista)
+> - 핵심 어휘: urna, apuração, segundo turno, deepfake, disparo em massa, boletim de urna, TSE, desinformação, mesário, pesquisa eleitoral, totalização (복습: escuta, fonte, metadado, laranja, delação premiada, golpe/golpista)
 > - 이번 화의 복선 회수: Otávio의 「세 개의 날짜」 중 둘째(10월 4일 — 5부 2화. 선거일이자 그 자신의 사망일) · Nanda의 「진짜 농장은 주소가 없다」(5부 3화) · Nanda 누명(5부 6화, 진행 중) · 「Positivo」(F8)의 메아리 — Débora의 거부
 > - 이번 화의 복선 설치: 리베이랑프레투 칩 묶음 속 폴더명 「Vinte e cinco」(→5부 11·12화) · 「그들은 우리의 반응 시간을 쟀다」(→5부 11화) · Otávio의 감방 사망과 꺼진 복도 카메라 11분(→5부 8화)
 

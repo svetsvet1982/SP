@@ -10,7 +10,7 @@
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 30단어 예외 3회: 37·61·111번 턴).
 > - 문법 초점: 접속법 과거(se você não descesse, como se, caso), 조건법(seria, pediria, valeria), 접속법 현재(antes que, a não ser que, por mais que), 수동태(foi editada, seria assinada), 간접화법(ele disse que…), 격식체 협상 화법
-> - 핵심 어휘: urna, boletim de urna, TSE, totalização, segundo turno, mesário, deepfake, impugnação, inelegível, apuração, desinformação, pesquisa eleitoral (복습: escuta, dossiê, mandado, offshore, laranja, cartório)
+> - 핵심 어휘: urna, apuração, segundo turno, deepfake, boletim de urna, TSE, desinformação, mesário, pesquisa eleitoral, inelegível, totalização, impugnação (복습: escuta, vazar/vazamento, mandado, dossiê, laranja, offshore, empresa de fachada, operador financeiro, contrainteligência, cartório)
 > - 이번 화의 복선 회수: **F4** 「Viva a Sesmaria」(1부 12화) — 원본 녹음 두 번째 트랙의 목소리는 Vitória · **F5** 「O Brasil sempre foi das sesmarias」(2부 7화) · **F9** 「O dono da terra você nunca vai tocar」(4부 12화) → «Meu pai acha que é o dono da terra. Eu sou dona do cartório.» · 5부 2화 「cartório」와 「todo sistema tem um espelho」 · 5부 4화 「fiscais arrependidos」·「Minha filha cuida dos números」 · 5부 6화 Nanda 계정 침입 기록 · 5부 8화 SC Participações와 「6시의 변호사」
 > - 이번 화의 복선 설치: 기한 「dia 24, meio-dia」(→5부 11화) · 패키지의 실물 — 서명된 원본 하드 드라이브(→5부 11·12화 운송 차량) · Vitória의 이륙 예정 「Guarulhos, dia 25」(→5부 12화)
 

@@ -10,7 +10,7 @@
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 30단어 예외 2회: 101·146번 턴).
 > - 문법 초점: 접속법 과거(se eu falasse, como se, quisesse que), 조건법(parariam, seria, teria), 과거 반사실(se tivesse lido…, teria…), 대과거(tinha escrito, tinha assinado), 간접화법(você disse que…), 수동태(foi escrito, foram usadas)
-> - 핵심 어휘: segundo turno, TSE, urna, desinformação, deepfake, apuração, pesquisa eleitoral, inelegível, disparo em massa (복습: mandado, alvo, araponga, dossiê, delação premiada, sigilo)
+> - 핵심 어휘: segundo turno, deepfake, disparo em massa, TSE, desinformação, pesquisa eleitoral (복습: araponga, mandado, dossiê, alvo, delação premiada)
 > - 이번 화의 복선 회수: **F10** 「HSP-01」(1부 3화 Nanda의 화면 → 5부 8화 서명란) — Henrique 본인의 고백 · 5부 2화 「12 de março? Não faço a menor ideia.」의 거짓말 · 3부 10화 Tatu의 병실에서 멈춘 고백 · 1부 1화 Bia의 기후 집회 · 1부 7화 Colégio Santa Amália · 5부 1화 「protocolo sem dono」 · 5부 8화 Débora의 「HD 말고 당신한테」
 > - 이번 화의 복선 설치: 할아버지의 1989년 금속노조 배지를 결선날 달겠다는 Bia(→5부 12화) · 공개 날짜 「24 de outubro」— Otávio의 셋째 날짜와 겹침(→5부 11화) · 「lago」 녹음 속 여자 목소리 대조 결과 97%(→5부 10화)
 > - 키 대사: HENRIQUE: «Eu escrevi as regras para caçar terroristas. Eles usaram para caçar vocês.»(103번 턴)

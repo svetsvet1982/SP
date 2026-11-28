@@ -10,7 +10,7 @@
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 30단어 예외 2회: 70·133번 턴). 당선자는 이름도 득표도 말하지 않는다.
 > - 문법 초점: 접속법 과거(se fosse paciente, como se, caso), 조건법(teria, seria, valeria), 과거 반사실(se você tivesse assinado…, eu teria…), 수동태(foi apreendida, foi cancelado, foi proclamado), 간접화법(ele disse que…), 격식체 청문회 화법
-> - 핵심 어휘: segundo turno, boletim de urna, urna, disparo em massa, totalização, apuração, TSE, mesário, deepfake, desinformação, impugnação, inelegível, pesquisa eleitoral (복습: mandado, delação premiada, fonte, dossiê, cartório, lavagem de dinheiro, inquérito)
+> - 핵심 어휘: urna, apuração, deepfake, disparo em massa, boletim de urna, TSE, desinformação, mesário, pesquisa eleitoral, inelegível, totalização, impugnação (복습: fonte, mandado, dossiê, inquérito, lavagem de dinheiro, delação premiada, desvio, cartório)
 > - 이번 화의 복선 회수: **F2** Dona Keiko의 재봉가위(부엌 벽 — 5부 1화) · **F8** 「Positivo, chefe.」(Débora가 처음으로 그 말을 받아들임) · 「Toda fonte mente um pouco」 최종 변주(133번 턴) · 「Quem paga a conta?」 최종 답(149~150번 턴: 돈의 흐름 → 책임) · 할아버지의 1989년 금속노조 배지(5부 1화·9화·11화) · 5부 7화 구급차 딥페이크(→진짜 운반 차량) · 5부 10화 Vitória의 과룰류스 전세기 · 5부 11화 「둘 중 하나는 미끼」 · 5부 9화 Bia의 「사과 목록」
 > - 마지막 5턴(146~150)은 기획안 대사를 그대로 사용.
 

@@ -10,7 +10,7 @@
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 30단어 예외 3회: 33·91·108번 턴).
 > - 문법 초점: 접속법 과거(se você desistisse, como se, caso), 조건법(seria, deveria, faria), 과거 반사실(se eu tivesse lido…, teria…), 수동태(foi expedido, foi registrado, foram fabricados), 간접화법(o ministro disse que…), 격식체 인터뷰 화법
-> - 핵심 어휘: segundo turno, boletim de urna, urna, TSE, deepfake, desinformação, disparo em massa, apuração, totalização, mesário, impugnação, inelegível, pesquisa eleitoral (복습: mandado, fonte, queimar a fonte, inquérito, sigilo)
+> - 핵심 어휘: urna, apuração, segundo turno, deepfake, disparo em massa, boletim de urna, TSE, desinformação, mesário, totalização (복습: fonte, queimar a fonte, mandado, inquérito, contrainteligência, cartório)
 > - 이번 화의 복선 회수: Otávio의 셋째 날짜 「24 de outubro」(5부 2화) · Vitória의 기한 「dia 24, meio-dia」(5부 10화) — 네 시간 먼저 도착한 자백 · 5부 7화 폴더 「Vinte e cinco」와 「그들은 우리의 반응 시간을 쟀다」 · 5부 3화 「A fazenda de verdade não tem endereço」(이동식 서버 트럭) · 5부 4화 Augusto의 「Diretor-geral」 제안 공개 거절 · 5부 9화 Bia의 「줄리아 이름도 말해」 · Nanda의 누명 해소
 > - 이번 화의 복선 설치: 운송 차량 두 대 — 서버 트럭과 구급차(→5부 12화 국도 작전) · Vitória의 Guarulhos 출국편(→5부 12화) · Bia의 「내일 투표하고 바로 올게」(→5부 12화)
 

@@ -10,7 +10,7 @@
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 30단어 예외 3회: 11·137·145번 턴).
 > - 문법 초점: 접속법 과거(se ele não fizesse, como se, caso), 조건법(seria, deveria, poderia), 과거 반사실(se tivesse…, teria…), 수동태(foi lacrado, foram copiadas, foi assinado), 간접화법(ele disse que…), 관계사(cujo, onde)
-> - 핵심 어휘: TSE, segundo turno, urna, desinformação, impugnação, inelegível, apuração (복습: alvo, mandado, sigilo, inquérito, operador financeiro, empresa de fachada, lavagem de dinheiro, rastrear)
+> - 핵심 어휘: segundo turno, TSE, mesário, impugnação (복습: monitoramento, vazar/vazamento, rastrear, sigilo, mandado, alvo, inquérito, lavagem de dinheiro, empresa de fachada, operador financeiro)
 > - 이번 화의 복선 회수: **F1** 「O farol ainda está aceso.」→ 아카이브 비밀번호 「oFarolAindaEstaAceso」 · Renato의 「Não confie no café.」(1부 1화 → Papuda 교도관의 커피) · Nanda 누명의 실마리(5부 6화 — 2025년 압수 노트북에서 복제된 자격증명) · 꺼진 복도 카메라 11분(5부 7화)
 > - 이번 화의 복선 설치: 「Viva a Sesmaria」 원본 녹음의 두 번째 트랙, 여자 목소리(→5부 10화 F4) · 페이퍼컴퍼니 「SC Participações」(→5부 10화) · Débora의 「거기 뭔가 있으면 HD 말고 당신한테 듣고 싶어요」(→5부 9화) · **F10** 「HSP-01」의 정체 — 서명란 공개(→5부 9화 고백) · 서명일 「12 de março de 2019」= Otávio의 첫째 날짜(5부 2화)
 

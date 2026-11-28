@@ -9,8 +9,8 @@
 > - 반영 현안: P9 (COP30 — 파리협정 제6조 탄소시장 · 열대우림 기금 · 화석연료 전환 논쟁), 3부 연결(핵심광물을 둘러싼 미·중 경쟁), P8 (지표의 배출권과 지하의 광물을 따로 파는 이중 판매)
 > - 난이도: B2+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 22단어 이내(낭독 예외 없음). 장면1은 짧은 턴의 커피 브레이크 몽타주.
-> - 문법 초점: 과거 반사실(senão ele não teria jogado, se a senhora tivesse comprado…) · 대과거(tínhamos fechado, tinham oferecido) · 관계사 cujo/onde/o que · 접속법 현재·과거(querem que pareça, antes que, para que, como se) · 조건법(recusaria, ficaria, seria) · 외교적 가정
-> - 핵심 어휘: garimpo/garimpeiro, grilagem/grileiro, crédito de carbono, ribeirinho, desmatamento, terra indígena, cúpula, balsa · 복습(이전 부): grampo/grampear, escuta, inquérito, soberania, terras raras, agente duplo, embaixada
+> - 문법 초점: 과거 반사실(senão ele não teria jogado fora) · 대과거(tínhamos fechado, já tinha ouvido) · 접속법 과거(sem que eu tivesse colocado, como se a tivesse conhecido) · 관계사 cujo/onde/o que · 접속법 현재·과거(querem que pareça, antes que, para que, como se) · 조건법(recusaria, ficaria, seria) · 외교적 가정
+> - 핵심 어휘: garimpo/garimpeiro, grilagem/grileiro, crédito de carbono, ribeirinho, desmatamento, terra indígena, licença ambiental, cúpula, balsa · 복습(이전 부): grampo/grampear, escuta, inquérito, soberania, terras raras, agente duplo, embaixada
 > - 언어 포인트: 외교·협상 어휘(Artigo 6, regras, transição, minerais críticos, subsolo, bilateral), Jack의 문법은 맞지만 어색한 포르투갈어 vs Lin의 완벽한 존칭 화법, 파라 종업원(égua, mana)
 > - 이번 화의 복선 설치: 「Vitrine」(쇼윈도) — 도청된 작전 암호(→10화 Estação das Docas 폭발 계획, 7화 Raquel의 「Uma vitrine」과 공명) · 현금으로 산 강변 주민식 나무배 여섯 척(→10화 「Barcas」) · Lin에게 진 빚 「차 한 잔과 대답 하나」(→5부) · 「누가 Henrique를 준비했나」— 그를 잘 아는 사람(→9화)
 > - 복선 회수: 5화 도용된 출입증(반으로 잘려 버려짐) · 3부 7화 이중 거짓말 · 3부 12화 Jack이 받은 「덮으라」는 명령 · 3부 3화 Lin과 오키나와 할머니(F7) · 2화 Aurum Tapajós · 「Quem paga a conta?」(82번 턴)
