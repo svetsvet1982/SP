@@ -8,7 +8,9 @@
 > - 등장인물: Henrique, Tatu, Capitã Lorena Assis(STF 경비 담당 사법경찰), Luísa(전화), Ministro Rui · Presidente da Turma(법정 음성), Diego(드론 조종자), Ivan
 > - 반영 현안: P2(쿠데타 모의 장성들의 STF 재판) · P6(재판을 둘러싼 국제 압력)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
-> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 3회: 41·86·118번 턴 — 법정 판결 낭독 음성).
+> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 20단어 이내(낭독 턴은 30단어 이내, 예외 3회: 41·86·118번 턴 — 법정 판결 낭독 음성).
+> - 문법 초점: imperfeito do subjuntivo (se eu fosse eles, se tivessem avisado, nem que pagassem, pra que pareça) · condicional (escolheria, inventaria, chegaria gritando) · 과거 반사실 (se ele tivesse usado o velho, estaria vivo) · futuro do subjuntivo (assim que terminar, quem estiver embaixo) · caso/por mais que
+> - 핵심 어휘: relator, golpe/golpista (재활용: araponga, alvo, fonte)
 > - 이번 화의 복선: Plano Bandeira 실행(3부 6화 명단 회수) · Henrique의 계단 세기(옥상까지 「Cento e doze degraus」) · Tatu의 아날로그 군용 무전기 「a velha senhora」(→ 3부 10화 병실, 4부 11화) · Ivan의 한 단어 「Agora.」(1부 12화 「Ainda não.」의 짝) · Diego가 말한 「o homem do Planalto」(→ 3부 11화 Otávio)
 
 ---

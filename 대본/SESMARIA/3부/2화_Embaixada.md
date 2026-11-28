@@ -8,7 +8,9 @@
 > - 등장인물: Helena Saraiva(외무부 참사관), Grant(미 대사관 정무 공사참사관), Henrique, Jack, Garçom(웨이터), Tatu, Nanda(전화)
 > - 반영 현안: P6 (관세 협상 채널의 붕괴) · P13 (Pix와 디지털 주권) · P7 (핵심광물 — 다음 화 예고)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
-> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 2회: 58·144번 턴).
+> - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 20단어 이내(낭독 예외 30단어까지 2회: 58·144번 턴).
+> - 문법 초점: 접속법 반과거 + 조건법(se eu saísse…, viraria / se dependesse de mim…, teria acontecido), como se + 접속법 반과거·대과거, 양보·조건(embora, por mais que, mesmo que, a não ser que, caso, sem que, antes que), 관계사 cujo·onde
+> - 핵심 어휘: Itamaraty, chanceler, tarifa, retaliação, contrainteligência, sanção, terras raras, jazida, relator, embaixada (재등장: araponga)
 > - 이번 화의 복선 설치: Helena Saraiva 첫 등장(2014 월드컵 보안 연락관 시절 Henrique와의 인연) · 「Com todo o respeito」(외교 화법 반복 장치) · Serra Dourada의 이름 첫 언급(→3부 3화) · Farol식 4분 간격 핑(→3부 11화)
 
 ---

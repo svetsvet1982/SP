@@ -170,7 +170,7 @@
 49. LOURENÇO: Todo mundo. Zero vírgula oito por cento por transação, quer o cliente perceba, quer não.
     로렌수: 모두가요. 고객이 알든 모르든 거래당 0.8퍼센트씩.
 
-50. LOURENÇO: O pen drive é criptografado. A senha é o seu CPF, sem pontos, pra que o senhor não esqueça.
+50. LOURENÇO: O pen drive é criptografado. A senha é o seu CPF, sem pontos, pra que não esqueça.
     로렌수: USB는 암호화돼 있습니다. 잊지 않으시게 비밀번호는 당신 주민번호로 했죠. 점 없이.
 
 ### 장면 2 — Capão Redondo, Nanda의 방, 같은 날 밤 22시
