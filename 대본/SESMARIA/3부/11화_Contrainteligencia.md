@@ -130,8 +130,8 @@
 37. HENRIQUE: Fácil demais. Profissional percebe. Coloca uma quarta. Invisível.
     엔히키: 너무 쉬워. 프로는 눈치채. 네 번째를 넣어. 안 보이는 걸로.
 
-38. NANDA: Deixa comigo. Espaço duplo depois de uma vírgula. Linha catorze na A, linha vinte na B.
-    난다: 나한테 맡겨. 쉼표 뒤에 띄어쓰기 두 번. A는 14번째 줄, B는 20번째 줄.
+38. NANDA: Deixa comigo. Espaço duplo depois da vírgula. Linha catorze na A, vinte na B.
+    난다: 나한테 맡겨. 쉼표 뒤에 띄어쓰기 두 번. A는 14번째 줄, B는 20번째.
 
 39. HENRIQUE: Ninguém vê isso?
     엔히키: 아무도 그거 못 봐?
@@ -213,7 +213,7 @@
 64. HENRIQUE: E a sétima?
     엔히키: 그럼 일곱 번째는요?
 
-65. JACK: A sétima é privada. Gente que não está no governo. Mas sabe o que o governo sabe.
+65. JACK: A sétima é privada. Gente fora do governo. Que sabe o que o governo sabe.
     잭: 일곱 번째는 민간이에요. 정부에 없는 사람들. 근데 정부가 아는 걸 알죠.
 
 66. HENRIQUE: O arquivo do ministro Rui veio pela linha sete.
