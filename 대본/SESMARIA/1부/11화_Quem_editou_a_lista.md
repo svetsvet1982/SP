@@ -320,7 +320,7 @@
     아란치스: 깨어 있는 사람은 떨어질 때 몸을 지키려고 해요. 손을 앞으로 내밀죠.
 
 99. ARANTES: (lendo) "Punhos e antebraços sem fratura. Hematoma na nuca anterior à queda. Presença de sedativo no sangue." Ele não se defendeu.
-     아란치스: (읽으며) "손목과 전완부 골절 없음. 추락 이전의 뒤통수 혈종. 혈중 진정제 검출." 그는 방어하지 않았어요.
+    아란치스: (읽으며) "손목과 전완부 골절 없음. 추락 이전의 뒤통수 혈종. 혈중 진정제 검출." 그는 방어하지 않았어요.
 
 100. HENRIQUE: Ele já estava inconsciente quando caiu.
      엔히키: 떨어질 때 이미 의식이 없었던 거군요.

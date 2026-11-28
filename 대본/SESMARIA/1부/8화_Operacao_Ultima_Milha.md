@@ -271,8 +271,8 @@
 83. HENRIQUE: Você está pensando no Otávio.
     엔히키: 오타비우 생각하고 있군요.
 
-84. DÉBORA: Eu estou pensando em você. Tomando café com ele. Sexta à noite.
-    데보라: 난 당신 생각하고 있어요. 그 사람이랑 커피 마시던 당신. 금요일 밤에.
+84. DÉBORA: Eu estou pensando em você. Tomando café com ele. Quinta à noite.
+    데보라: 난 당신 생각하고 있어요. 그 사람이랑 커피 마시던 당신. 목요일 밤에.
 
 85. HENRIQUE: Eu não bebi o café.
     엔히키: 전 커피 안 마셨어요.
@@ -285,8 +285,8 @@
 87. HENRIQUE: Duas horas e quarenta. Eu contei.
     엔히키: 2시간 40분이요. 제가 셌어요.
 
-88. DÉBORA: Fato: três dias depois, cinco alvos somem na mesma noite.
-    데보라: 사실. 사흘 뒤, 표적 다섯 명이 같은 날 밤에 사라졌어요.
+88. DÉBORA: Fato: quatro dias depois, cinco alvos somem na mesma noite.
+    데보라: 사실. 나흘 뒤, 표적 다섯 명이 같은 날 밤에 사라졌어요.
 
 89. HENRIQUE: Fato: eu te entreguei a gravação inteira da conversa.
     엔히키: 사실. 전 그 대화 녹음을 통째로 넘겼어요.
