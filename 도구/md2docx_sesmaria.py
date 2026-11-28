@@ -102,6 +102,11 @@ def convert(md_path: Path):
                 meta["서사 기능"] = sub.group(1).strip()
 
     doc = Document()
+    normal = doc.styles["Normal"]
+    normal.font.name = "Noto Sans CJK KR"
+    rfonts = normal.element.get_or_add_rPr().get_or_add_rFonts()
+    for attr in ("w:ascii", "w:hAnsi", "w:eastAsia", "w:cs"):
+        rfonts.set(qn(attr), "Noto Sans CJK KR")
     sec = doc.sections[0]
     sec.page_width, sec.page_height = Cm(21), Cm(29.7)
     sec.left_margin = sec.right_margin = Cm(2.2)
