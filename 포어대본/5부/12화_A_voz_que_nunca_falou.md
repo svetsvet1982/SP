@@ -8,17 +8,16 @@
 
 ## 핵심 표현
 - **tomar pé da situação** — 상황을 파악하다
-- **cortar o mal pela raiz** — 화근을 뿌리부터 자르다
+- **cortar o mal pela raiz** — 화근을 뿌리부터 자르다 — 화근을 뿌리부터 자르다
 - **pôr lenha na fogueira** — 불난 집에 부채질하다
 - **no olho do furacão** — 사태의 한복판에서
-- **por baixo dos panos** — 몰래, 뒤에서 은밀히
 - **matar a cobra e mostrar o pau** — 말만 하지 않고 증거를 대다
 - **dar as caras** — 모습을 드러내다
 - **meter os pés pelas mãos** — 일을 서두르다 망치다
 - **bater o martelo** — 최종 결정하다
 - **sair pela culatra** — 역효과가 나다
 - **pegar no flagra** — 현장에서 딱 잡다
-- **ficar na dúvida** — 확신하지 못하고 망설이다
+- **deixar na dúvida** — 의심이 들게 하다, 확신을 흔들다(ficar na dúvida: 망설이다) — 확신하지 못하고 망설이다
 - **colocar um ponto final** — 마침표를 찍다, 끝내다
 - **quem vê cara não vê coração** — 겉모습으로는 속마음을 알 수 없다
 - **cadeia de custódia** — 증거보관 연속성(증거가 훼손되지 않았음을 입증하는 기록 체계)
@@ -183,7 +182,7 @@
 051. TADEU: Eu abri o metadado antes de ligar, mas queria que o senhor visse. O campo "software" diz "codificador de áudio, versão genérica", e o campo de data foi limpo. Alguém apagou as informações, mas esqueceu o fuso horário na assinatura do arquivo.
      타데우: 전화 걸기 전에 메타데이터를 열어 봤지만 박사님이 보셨으면 합니다. "소프트웨어" 항목은 "오디오 인코더, 일반 버전"이라고 되어 있고 날짜 항목은 지워졌어요. 누군가 정보를 지웠지만 파일 서명에 시간대를 깜빡했습니다.
 
-052. GONÇALO: Aqui, sim. O fuso é "mais um hora" em relação ao tempo universal. Isso não é o fuso de Brasília, que é "menos três". Quem criou este arquivo estava em um lugar quatro horas à frente do Brasil, ou configurou o computador assim.
+052. GONÇALO: Aqui, sim. O fuso é "mais uma hora" em relação ao tempo universal. Isso não é o fuso de Brasília, que é "menos três". Quem criou este arquivo estava em um lugar quatro horas à frente do Brasil, ou configurou o computador assim.
      곤살루: 여기 있군요. 시간대가 세계표준시보다 "플러스 1시간"입니다. 브라질리아의 "마이너스 3시간"이 아닙니다. 이 파일을 만든 사람은 브라질보다 네 시간 앞선 곳에 있었거나 컴퓨터를 그렇게 설정한 겁니다.
 
 053. KAIO: Quatro horas à frente do Brasil. Isso inclui Lisboa no inverno, Luanda, Lagos, e boa parte da África ocidental. Doutor, a gente ainda não pode afirmar o lugar, certo? Um fuso pode ser configurado por qualquer um.

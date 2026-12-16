@@ -311,7 +311,7 @@
 093. ÍCARO: Boa noite, família! Cheguei com a sobremesa, que é um pudim da padaria da esquina, e com uma notícia: a fila do pão, hoje, só falava de política. Um senhor dizia que o candidato A é ladrão, e outro, na mesma fila, jurava que o B é pior. Eu comprei o pudim e fui embora antes de apanhar.
      이카루: 좋은 저녁, 가족! 후식으로 모퉁이 빵집 푸딩을 들고 왔고 소식도 있어요. 오늘 빵 줄에서 정치 얘기만 했어요. 한 아저씨는 후보 A가 도둑이라 하고 같은 줄의 다른 아저씨는 B가 더 나쁘다고 맹세했죠. 푸딩을 사고 맞기 전에 나왔어요.
 
-094. LUÍZA: Ícaro, você é o único adulto que eu conheço que consegue ir à padaria e voltar com um conflito diplomático. Senta aí, a Kaio está terminando o arroz. Quer vinho ou suco?
+094. LUÍZA: Ícaro, você é o único adulto que eu conheço que consegue ir à padaria e voltar com um conflito diplomático. Senta aí, o Kaio está terminando o arroz. Quer vinho ou suco?
      루이자: 이카루, 빵집에 가서 외교 분쟁을 달고 돌아오는 어른은 네가 유일해. 앉아, 카이우가 밥을 마무리하고 있어. 와인 마실래, 주스 마실래?
 
 095. KAIO: Eu estou terminando o arroz, e ele está ficando bonito, soltinho, uma beleza. Aliás, Ícaro, quem é o seu candidato? Eu pergunto como cunhado, sem nenhum interesse oficial.

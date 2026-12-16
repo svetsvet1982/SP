@@ -1,7 +1,7 @@
 # 4부 11화 — A história que se sustenta (버텨 내는 이야기)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 부에노스아이레스 호텔 방·팔레르모 동네 바 "Bar da Esquina"·브라질리아 ABIN 분석실(통화 연결)  · 시점/날짜: 4부 3막 진입, 10화 다음 날부터 이틀간
+> - 무대: 부에노스아이레스 호텔 방·팔레르모 동네 바 "Bar da Esquina"·브라질리아 ABIN 분석실(통화 연결)  · 시점/날짜: 4부 3막 진입, 10화 다음 날(수요일)부터 이틀간
 > - 등장인물: KAIO(위장명 CAIO MEDEIROS), HELENA, TADEU, NEIDE(전화), GUSTAVO "GRINGO" FERREYRA, HORACIO(바 주인, 단역, 61세)
 > - 난이도: B1 · 첩보 기술: 커버스토리(위장 신분 설계 — 진짜 경력에 90퍼센트를 두고 확인 가능한 세부와 "세 번 연속 질문" 테스트를 견디게 만드는 기법) · 일상 대화 장면: 장면 3~5, 바에서의 축구 중계 논쟁과 정치 농담, 어머니 전화(구어체 리듬/유머/축구)
 > - 말투·방언 포인트: 카이우는 리우식(caraca, mermão는 친구에게만, tá ligado), 엘레나는 미나스식(uai, trem), 타데우는 페르남부쿠식(oxente, visse?). 그링고는 아르헨티나 억양의 "포르투뇰"(대사는 쉬운 포르투갈어에 스페인어 단어가 섞임, [em portuñol] 표기). 오라시우는 부에노스아이레스 토박이로 [em espanhol] 표기, 대사는 포르투갈어로 적고 번역란에 언어 표기. 아르헨티나 사람들은 vos를 쓰고 "che"를 자주 붙인다.
@@ -183,8 +183,8 @@
 051. KAIO: Eu entendo perfeitamente. Se bem que, no meu caso, o santo está mais ocupado em procurar o meu time na tabela de classificação. Há anos que ele procura e não acha, mas eu não perco a fé.
      카이우: 완벽히 이해합니다. 제 경우엔 성인이 순위표에서 제 팀을 찾느라 더 바쁘시죠. 몇 년째 찾는데 못 찾으셔도 저는 믿음을 잃지 않아요.
 
-052. GRINGO: [em portuñol] Você é engraçado, Caio. Faz anos que eu não rio assim. Agora me conta: o que um carioca está fazendo em Palermo numa terça-feira à tarde? Turismo ou trabalho?
-     그링고: [포르투뇰] 재미있는 사람이네, 카이우. 이렇게 웃어 본 지 몇 년 됐어. 이제 말해 봐. 화요일 오후에 리우 사람이 팔레르모에서 뭐 하는 거야? 관광이야, 일이야?
+052. GRINGO: [em portuñol] Você é engraçado, Caio. Faz anos que eu não rio assim. Agora me conta: o que um carioca está fazendo em Palermo numa quarta-feira à tarde? Turismo ou trabalho?
+     그링고: [포르투뇰] 재미있는 사람이네, 카이우. 이렇게 웃어 본 지 몇 년 됐어. 이제 말해 봐. 수요일 오후에 리우 사람이 팔레르모에서 뭐 하는 거야? 관광이야, 일이야?
 
 053. KAIO: Um pouco dos dois, para ser sincero. Eu trabalho com logística de porto, em Santos, e vim estudar o frete refrigerado de carne e de vinho que sai daqui para o Brasil. O resto do tempo eu procuro um lugar decente para ver futebol.
      카이우: 솔직히 둘 다 조금씩요. 산투스에서 항만 물류 일을 하고, 여기서 브라질로 가는 고기와 와인의 냉장 운송을 연구하러 왔어요. 나머지 시간엔 축구 보기 좋은 곳을 찾고요.
@@ -364,8 +364,8 @@
 110. KAIO: Hahaha, o pão de queijo argentino merece uma tese de doutorado. Eu aceito, e prometo não reclamar. Mas só de olhar parece mais um bolinho de queijo do que o nosso. Quando o Gringo chega?
      카이우: 하하하, 아르헨티나식 빵지케이주는 박사 논문감이죠. 받을게요, 불평하지 않겠다고 약속해요. 하지만 보기엔 우리 것보다 치즈 경단 같네요. 그링고는 언제 와요?
 
-111. HORACIO: [em espanhol] Daqui a pouco, ele vem sempre às nove. Hoje está mais ansioso porque a doutora chega amanhã de viagem, e ele fica nervoso quando a doutora aparece. Mas não é por mal. Ele só quer que tudo esteja perfeito para ela.
-     오라시우: [스페인어] 곧 올 거예요, 항상 9시에 오거든요. 오늘은 더 초조해요, 박사님이 내일 여행에서 도착하는데 박사님이 나타나면 긴장해요. 나쁜 뜻은 아니에요. 그녀를 위해 모든 게 완벽하길 바랄 뿐이죠.
+111. HORACIO: [em espanhol] Daqui a pouco, ele vem sempre às nove. Hoje está mais ansioso porque a doutora chega no sábado de viagem, e ele fica nervoso quando a doutora aparece. Mas não é por mal. Ele só quer que tudo esteja perfeito para ela.
+     오라시우: [스페인어] 곧 올 거예요, 항상 9시에 오거든요. 오늘은 더 초조해요, 박사님이 토요일에 여행에서 도착하는데 박사님이 나타나면 긴장해요. 나쁜 뜻은 아니에요. 그녀를 위해 모든 게 완벽하길 바랄 뿐이죠.
 
 112. KAIO: A doutora? Nossa, ele não tinha me contado que tem uma doutora na equipe. Uma médica, imagino, porque o Gringo tem cara de quem precisa de médico.
      카이우: 박사님이요? 어머, 팀에 박사님이 있다고는 안 했는데요. 의사겠죠? 그링고는 의사가 필요해 보이는 얼굴이거든요.
@@ -407,8 +407,8 @@
      카이우: 내기 받아들여요. 그리고 이제 잠시 실례할게요. 입국 서류 갱신 때문에 영사관에 전화해야 해요. 금방이고 약속한 두 잔 중 첫 잔인 커피를 마시러 돌아올게요.
 
 ### 장면 9 — 부에노스아이레스, 호텔 방, 밤 (엘레나가 다음 단계를 지시하며 화가 끝난다)
-125. HELENA: Kaio, você me deu mais do que eu esperava hoje. A Irene chega amanhã, o Gringo vai te apresentar a ela no domingo, e o Vampiro, provavelmente, vai ficar de longe, vendo. O que você pretende fazer para aproveitar?
-     엘레나: 카이우, 오늘 기대 이상을 줬어요. 이레니가 내일 도착하고, 일요일에 그링고가 당신을 소개할 거고, 뱀파이어는 아마 멀리서 지켜볼 거예요. 이를 활용하려면 어떻게 할 생각이죠?
+125. HELENA: Kaio, você me deu mais do que eu esperava hoje. A Irene chega no sábado, o Gringo vai te apresentar a ela no domingo, e o Vampiro, provavelmente, vai ficar de longe, vendo. O que você pretende fazer para aproveitar?
+     엘레나: 카이우, 오늘 기대 이상을 줬어요. 이레니가 토요일에 도착하고, 일요일에 그링고가 당신을 소개할 거고, 뱀파이어는 아마 멀리서 지켜볼 거예요. 이를 활용하려면 어떻게 할 생각이죠?
 
 126. KAIO: Eu pretendo não pretender nada, chefa. É contraditório, eu sei, mas é o que aprendi: se eu chegar com um plano para a Irene, ela percebe. Eu vou ser o Caio, o bobo, o carioca que conta piada ruim. Se ela abrir uma brecha, eu entro.
      카이우: 아무것도 의도하지 않을 생각이에요, 팀장님. 모순이지만 배운 게 이거예요. 이레니에게 계획을 들고 가면 그녀가 알아채요. 저는 서툰 농담을 하는 리우 사람 카이우, 바보가 될 거예요. 그녀가 틈을 열면 들어갈게요.
