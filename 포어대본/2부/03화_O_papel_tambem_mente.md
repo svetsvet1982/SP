@@ -321,7 +321,7 @@
      베투: 관찰을 잘하는군, 젊은이. 맞아, 조용해졌지. 완데를레이 씨는 아주 예의 바른 사람이고 난 그게 좋아. 하지만 내가 창고 얘기를 한 직후에 그렇게 예의 바른 사람이 성주간 생선 얘기를 하면 목덜미가 서늘해지네.
 
 094. KAIO: Eu senti a mesma coisa, mas não quis dizer. Se o senhor concorda, amanhã eu converso com a delegada Simone sobre isso, e a gente combina um jeito de o senhor ficar protegido, sem chamar atenção.
-     카이우: 저도 같은 걸 느꼈지만 말하지 않았어요. 동의하시면 내일 시모니 경감님과 이 일을 얘기하고, 눈에 띄지 않게 선장님이 보호받을 방법을 정할게요.
+     카이우: 저도 같은 걸 느꼈지만 말하지 않았어요. 동의하시면 오늘 밤 시모니 경감님과 이 일을 얘기하고, 눈에 띄지 않게 선장님이 보호받을 방법을 정할게요.
 
 095. BETO: Eu agradeço, mas não quero dar trabalho. Eu estou neste rio desde antes de você nascer, e já passei por coisa pior. Só não quero que o Marcelo se meta em problema, porque ele é menino, e tem a mãe doente em casa.
      베투: 고맙지만 폐 끼치고 싶지 않아. 난 자네가 태어나기 전부터 이 강에 있었고 더한 일도 겪었어. 다만 마르셀루가 문제에 휘말리는 건 싫네, 아직 어린애고 집에 아픈 어머니가 계시거든.

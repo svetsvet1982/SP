@@ -14,17 +14,12 @@
 - **laranja** — (구어) 남의 돈을 대신 굴리는 명의 대여자
 - **empresa de fachada** — 위장 회사
 - **dar a cara a tapa** — (관용구) 위험을 무릅쓰고 나서다
-- **meter o bedelho** — 남의 일에 끼어들다
 - **tirar o chapéu** — 존경을 표하다, 감탄하다
-- **chutar o balde** — (관용구) 다 때려치우다, 판을 엎다
 - **bué** — (앙골라·포르투갈 구어) 아주, 엄청
 - **kota** — (앙골라 구어) 형님, 어르신
-- **fiar-se em alguém** — 누구를 믿다(약간 격식)
 - **a conta fecha** — 계산이 맞다
 - **mão na massa** — 직접 일에 뛰어들기
 - **ficar de olho** — 지켜보다, 주시하다
-- **bola da vez** — 지금 차례(주목 대상)인 사람
-- **deixar a desejar** — 기대에 못 미치다
 
 ## 대본
 
@@ -381,8 +376,8 @@
 115. HELENA: Boa estratégia, mas cuidado com o excesso de ignorância, que também levanta suspeita. Um consultor de logística de mineração sabe um pouco de segurança, porque é o que protege a carga.
      엘레나: 좋은 전략이지만 지나친 무지는 조심해요, 그것도 의심을 사니까요. 광업 물류 컨설턴트는 화물을 지켜 주는 거라 보안을 조금은 알아요.
 
-116. TADEU: E tem outra coisa pra gente considerar. O Kiala falou que a irmã dele, perdão, o irmão pastor... não, deixa pra lá. Eu quis dizer: o recibo que ele prometeu amanhã de manhã, a gente precisa guardar uma cópia.
-     타데우: 그리고 고려할 점이 하나 더 있어요. 키알라가 누이, 아니 목사 형 이야기를... 아니, 됐어요. 제 말은 내일 아침 약속한 영수증 사본을 우리가 보관해야 한다는 거예요.
+116. TADEU: E tem outra coisa pra gente considerar. Outra coisa: o recibo que ele prometeu amanhã de manhã, a gente precisa guardar uma cópia.
+     타데우: 그리고 고려할 점이 하나 더 있어요. 다른 건데, 내일 아침 약속한 영수증 사본을 우리가 보관해야 한다는 거예요.
 
 117. KAIO: Fotografo no banheiro, com o celular de serviço, e passo pro app em código. Já fiz isso uma vez em Brasília e ninguém desconfiou. A privacidade do banheiro é o melhor escritório do espião.
      카이우: 화장실에서 업무용 폰으로 찍어서 앱에 암호로 넘길게요. 브라질리아에서 한 번 해 봤는데 아무도 의심하지 않았어요. 화장실의 사생활이 스파이의 최고의 사무실이에요.

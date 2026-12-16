@@ -317,7 +317,7 @@
 093. KAIO: Tenho. O hotel tem a saída do estacionamento de funcionários, que dá para a rua lateral. Eu desço pelo elevador de serviço às oito, passo pela cozinha, e quem estiver na frente fica olhando a porta errada.
      카이우: 있어. 호텔에는 직원 주차장 출구가 있고 옆 거리로 통해. 8시에 서비스 엘리베이터로 내려가 주방을 지나가면 앞에 있는 사람은 엉뚱한 문만 보게 되지.
 
-094. TADEU: Boa, mas cuidado com o elevador de serviço, que tem câmera. Eu vou desligar o sinal da câmera por dez minutos, usando a rede do hotel. Não é bonito, mas é necessário, e a gente joga limpo quando dá.
+094. TADEU: Boa, mas cuidado com o elevador de serviço, que tem câmera. Eu vou desligar o sinal da câmera por dez minutos, usando a rede do hotel. Não é bonito, mas é necessário, e a gente tenta jogar limpo quando dá.
      타데우: 좋아, 하지만 서비스 엘리베이터는 카메라가 있어. 내가 호텔 망을 이용해 10분 동안 카메라 신호를 끌게. 예쁘진 않지만 필요하고, 우리는 가능하면 정정당당히 하잖아.
 
 095. KAIO: Jogar limpo é a nossa regra, e quando não dá, a gente pelo menos conta a verdade para quem manda. Só me prometa que depois o gerente do hotel não vai achar que a gente é ladrão.
@@ -352,10 +352,10 @@
 104. KAIO: A senhora acha que ele quer me prender? Porque o jeito dele de falar parecia sincero, e a sinceridade dele me pareceu medo, não maldade. Mas eu aprendi a não confiar só no que parece.
      카이우: 그가 저를 가두려 한다고 보십니까? 말하는 방식은 진심 같았고, 그 진심은 악의가 아니라 두려움으로 보였어요. 하지만 보이는 것만 믿지 않는 법을 배웠습니다.
 
-105. INÊS: Eu não acho nada, doutor. Eu sei, e sem papas na língua: ele já trocou de lado uma vez, anos atrás, e quase me custou a carreira. Eu o defendi num processo, e depois descobri que ele tinha dado com a língua nos dentes.
+105. INÊS: Eu não acho nada, doutor. Eu sei, e sem papas na língua: ele já trocou de lado uma vez, anos atrás, e quase me custou a carreira. Eu o defendi num processo, e depois descobri que ele costuma dar com a língua nos dentes.
      이네스: 전 아무것도 추측하지 않아요. 알고 있고, 거침없이 말하자면 그는 몇 년 전 한 번 편을 바꿨고 제 경력이 거의 날아갈 뻔했어요. 소송에서 변호했는데 나중에 그가 입을 열어 비밀을 누설했다는 걸 알았죠.
 
-106. KAIO: Entendi. Então a senhora está dizendo que o Mbala pode ter dado com a língua nos dentes outra vez, e que a conversa de hoje à noite pode sair pela culatra, se for um recado para o outro lado.
+106. KAIO: Entendi. Então a senhora está dizendo que o Mbala pode voltar a dar com a língua nos dentes, e que a conversa de hoje à noite pode sair pela culatra, se for um recado para o outro lado.
      카이우: 알겠습니다. 그러니까 음발라가 또다시 비밀을 누설했을 수 있고, 오늘 밤 대화가 상대 쪽에 보낸 전갈이라면 역효과가 날 수 있다는 말씀이네요.
 
 107. INÊS: Exato. Eu peço que o senhor não vá sozinho, ou pelo menos que leve alguém que o proteja, e que o senhor se prepare para voltar a Lisboa comigo antes de falar de novo com ele.
@@ -364,7 +364,7 @@
 108. KAIO: Doutora, eu respeito o seu conselho, mas o encontro é hoje e eu não posso deixar o homem esperando. Se eu falhar, ele nunca mais volta a falar com ninguém. A senhora conhece o jeito dele melhor que eu.
      카이우: 박사님, 조언은 존중하지만 약속이 오늘이고 그를 기다리게 둘 수 없습니다. 제가 안 가면 그는 다시는 누구와도 얘기하지 않을 거예요. 그의 방식은 박사님이 저보다 잘 아시고요.
 
-109. INÊS: Conheço, e é por isso que eu bato na mesma tecla: o livro que ele diz ter, o que eu tenho, e o que o outro lado procura, não são a mesma coisa. Há mais de um livro, e o senhor ainda não sabe disso.
+109. INÊS: Conheço, e é por isso que eu não me canso de bater na mesma tecla: o livro que ele diz ter, o que eu tenho, e o que o outro lado procura, não são a mesma coisa. Há mais de um livro, e o senhor ainda não sabe disso.
      이네스: 알죠, 그래서 같은 말을 되풀이하는 겁니다. 그가 갖고 있다는 책, 제가 가진 책, 그리고 상대편이 찾는 책은 같은 게 아니에요. 책은 하나가 아니고, 선생님은 아직 그걸 모르십니다.
 
 110. KAIO: Mais de um livro? Isso é novidade para mim, e eu preciso entender melhor. Mas o telefone não é o lugar para isso, e eu imagino que a senhora também pense assim, não é?
