@@ -461,3 +461,7 @@
 
 142. HELENA: Se não tem funcionário e emite nota de milhões, é uma empresa de fachada, uai. Amanhã o Tadeu abre o cadastro dela, e eu quero saber quem assinou o contrato social, onde ela fica e quem recebe a correspondência.
      엘레나: 직원이 없는데 수백만 세금계산서를 발행하면 껍데기 회사예요. 내일 타데우가 그 등록부를 열고, 사회계약에 누가 서명했고 어디 있으며 우편물은 누가 받는지 알고 싶어요.
+
+## 이번 화 메모 (낭독하지 않음)
+- 복선: 14조(채권 양도)에 관심을 보인 리야드의 카림 알나세르와 통역이 번역하지 않은 아랍어 문장, 변호사가 받아 간 무거운 봉투, 유령 컨설팅사 콘섹상 폰치 레스치, 명함을 가져가 위장을 확인하려는 아드리아누 로페스
+- 다음 화로 이어지는 끈: 콘섹상 폰치 레스치 등록부 조사와 세금계산서 확보, 아랍어 문장 번역 의뢰, 마르쿠스의 기술책임서 서명 압박

@@ -11,17 +11,13 @@
 - **nota fiscal** — 세금계산서, 영수증 성격의 공식 문서
 - **empresa de fachada** — 껍데기 회사, 실체 없는 위장 회사
 - **laranja** — 명의만 빌려준 사람(바지 사장)
-- **por debaixo do pano** — 몰래, 뒷거래로
 - **bater com** — 서로 맞아떨어지다
 - **dar mole** — 방심하다, 빈틈을 보이다
 - **tirar o time de campo** — 발을 빼다, 철수하다
 - **pagar o pato** — 남의 잘못 때문에 대가를 치르다
 - **tá na cara** — 뻔하다, 빤히 보이다
 - **dar a volta por cima** — 역경을 딛고 다시 일어나다
-- **em cima da hora** — 아슬아슬하게, 마지막 순간에
-- **fazer vista grossa** — 알고도 모른 척 눈감아 주다
 - **de olho aberto** — 정신 바짝 차리고 경계하며
-- **a olho nu** — 맨눈으로
 - **chutar o balde** — 다 팽개치다, 판을 엎다
 - **gol contra** — 자책골, 스스로에게 불리한 결과를 만드는 일
 - **conforme o acordado** — 합의된 대로
@@ -470,3 +466,7 @@
 
 145. HELENA: Ele costuma trazer as duas coisas, só que a frase vem primeiro. Vai descansar um pouco, Kaio. A gente se fala no fim da tarde, e se o Marcos acionar o aparelho de emergência antes, você sabe o que fazer: corre, mas sem pressa, e com olho aberto.
      엘레나: 보통 둘 다 가져오지만 문장이 먼저 와요. 좀 쉬어요, 카이우. 오후 늦게 얘기해요. 그 전에 마르쿠스가 비상 단말을 누르면 뭘 할지 알죠? 서두르되 허둥대지 말고, 눈을 크게 뜨고 달려가요.
+
+## 이번 화 메모 (낭독하지 않음)
+- 복선: 4년 전에 너무 빨리 종결된 절차에 나온 질베르투 산타나의 이름, 아틀란치카 터미나이스와 하미드 술레이만, 호제리우 이름만 아는 에디바니아의 음성 메시지, 위장 사이트에 대한 필라르 쪽의 새벽 접속, 은색 렌터카
+- 다음 화로 이어지는 끈: 엘레나가 오레스치스를 포함해 두 곳에 전화하기로 한 것, 에디바니아와의 공공장소 접선 준비, 마르쿠스의 비상 단말 대기

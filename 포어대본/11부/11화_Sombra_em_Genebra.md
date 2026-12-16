@@ -289,7 +289,7 @@
 086. KAIO: Mais uma coisa antes de a gente sair do assunto: eu quero um código de emergência. Se eu disser "o chocolate acabou" no ouvido, significa que eu estou em perigo e que o Tadeu tem que entrar na casa, mesmo sem a minha ordem.
      카이우: 이야기를 끝내기 전에 하나 더요. 비상 암호를 원해요. 제가 귀에 대고 "초콜릿이 떨어졌다"고 말하면 위험하다는 뜻이고, 제 명령이 없어도 타데우가 건물로 들어와야 해요.
 
-087. HELENA: Aprovado. E a contraseña de volta: se o Tadeu disser "a pizza esfriou", significa que ele detectou algo fora do plano e você tem que sair em no máximo dois minutos. Repitam as duas frases até virar reflexo.
+087. HELENA: Aprovado. E a senha de volta: se o Tadeu disser "a pizza esfriou", significa que ele detectou algo fora do plano e você tem que sair em no máximo dois minutos. Repitam as duas frases até virar reflexo.
      엘레나: 승인해요. 그리고 돌아오는 암호도요. 타데우가 "피자가 식었다"고 하면 계획 밖의 무언가를 감지했다는 뜻이고, 당신은 늦어도 2분 안에 나와야 해요. 두 문장을 반사적으로 나올 때까지 반복하세요.
 
 088. TADEU: "O chocolate acabou" e "a pizza esfriou". Fácil de lembrar, porque são as duas coisas que a gente mais gosta nessa viagem, visse? Até o Kaio, que tem memória de peixe, vai guardar.

@@ -453,3 +453,7 @@
 
 140. HELENA: Esquisito demais, uai. Regar planta à noite só é normal em Minas se for pra esconder coisa pior. Anota o número da casa dela, sem fazer drama, e me manda de manhã. É só rotina.
      엘레나: 너무 이상하네요. 미나스에서 밤에 화분에 물 주는 건 더 나쁜 걸 숨길 때나 정상이에요. 소란 피우지 말고 그 집 번호를 적어 아침에 보내요. 그냥 일상 절차예요.
+
+## 이번 화 메모 (낭독하지 않음)
+- 복선: 마르쿠스가 말한 필라르 엔지니어링의 보이지 않는 두 번째 사주, 밤 열한 시에 화분에 물 주던 이웃 할머니(우연일 수도 있는 감시 신호), 이카루가 토요일 저녁에 가져오겠다는 포르투갈 와인의 바뀌는 출처
+- 다음 화로 이어지는 끈: 리우 알바라다 사무실에서의 증액 서명 회의(다음 주 금요일)에 카이우와 줄리아가 보험 컨설턴트 위장으로 들어가기로 한 것
