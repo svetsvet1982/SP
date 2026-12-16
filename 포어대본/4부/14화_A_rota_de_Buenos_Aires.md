@@ -3,7 +3,7 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 부에노스아이레스(호텔, 카페, 서점, 피자집, 대성당, 파리야 식당, 임시 안전가옥, 강변 산책로) · 시점/날짜: 4부 3막, 지급분이 부에노스아이레스를 지나기 사흘 전
 > - 등장인물: 카이우, 엘레나, 타데우(통화), 구스타부 "그링고" 페레이라, 발데마르 "밤피루" 크루스, 이레니 소아리스, 네이지 부인(전화), 서점 주인 에르네스투, 피자집 웨이터 파울루, 다른 손님들
-> - 난이도: B1 · 첩보 기술: 감시탐지 경로(rota de detecção de vigilância) — 자연스러운 정차 지점, 방향 전환, 반사 유리·대중교통을 이용해 미행 여부를 확인하는 걷기 루트 · 일상 대화 장면: 장면 4 (피자집에서 축구 논쟁), 장면 5 (대성당, 종교 일화), 장면 6 (어머니와의 전화)
+> - 난이도: B1 · 첩보 기술: 브러시 패스(passagem de relance, brush pass) — 같은 속도로 걷다 스치는 2초 사이에 똑같은 가방이나 물건을 건네는 비접촉에 가까운 전달법. 같은 가방, 평소 걸음, 몸 안쪽 동작, 무심한 시선, 위험하면 취소 ·대중교통을 이용해 미행 여부를 확인하는 걷기 루트 · 일상 대화 장면: 장면 4 (피자집에서 축구 논쟁), 장면 5 (대성당, 종교 일화), 장면 6 (어머니와의 전화)
 > - 말투·방언 포인트: 아르헨티나인 구스타부는 포르투갈어에 스페인어(che, vos, boludo 대신 순화된 표현)가 섞인다. 서점 주인과 웨이터는 느린 스페인어 섞인 포르투갈어를 쓰며 대사는 기본적으로 PT-BR로 표기한다. 엘레나는 "uai", 카이우는 "caraca/pô".
 
 ## 핵심 표현
@@ -17,7 +17,8 @@
 - **passar a perna** — 속이다, 따돌리다
 - **sem pé nem cabeça** — 앞뒤가 안 맞는, 엉터리의
 - **fazer hora** — 시간을 때우다, 일부러 지체하다
-- **tirar o time de campo** — 발을 빼다, 철수하다
+- **passagem de relance** — 스치며 건네기(브러시 패스)
+- **sinal de reconhecimento** — 서로를 알아보는 약속된 신호
 - **dar um nó** — 꼬이게 하다, 어렵게 만들다
 
 ## 대본
@@ -71,7 +72,7 @@
 016. KAIO: Vou precisar mais de sorte que de sapato. Tchau, Tadeu. Fechando o canal e jogando o aparelho fora, em duas lixeiras, como o senhor manda.
      카이우: 신발보다 운이 더 필요하겠어요. 안녕, 타데우. 채널을 닫고 지시대로 쓰레기통 두 곳에 기기를 버릴게요.
 
-### 장면 2 — 부에노스아이레스, 거리 카페 — 아침 (카이우가 걷기 전에 엘레나와 멀리서 신호를 맞춘다)
+### 장면 2 — 부에노스아이레스, 거리 카페 — 아침 (카이우가 엘레나와 스치며 건네기를 연습한다)
 
 017. HELENA: Bom dia, senhor. Posso pedir um favor? Eu sou turista, estou perdida, e o meu espanhol é pior que o meu italiano. Pode me indicar onde fica a Avenida de Mayo?
      엘레나: 안녕하세요, 선생님. 부탁 하나 드려도 될까요? 관광객인데 길을 잃었고 제 스페인어는 이탈리아어보다 서툴러요. 마요 대로가 어딘지 알려 주시겠어요?
@@ -205,8 +206,8 @@
 
 ### 장면 5 — 부에노스아이레스, 대성당 — 오후 4시 (성당 의자에서 이레니가 속삭이듯 접근한다)
 
-059. IRENE: Senhor Rafael, não vire a cabeça. Eu estou duas fileiras atrás e vou falar baixo. Ninguém na igreja repara em quem reza, e é por isso que eu escolhi este lugar.
-     이레니: 하파에우 씨, 고개 돌리지 마세요. 두 줄 뒤에 있고 낮게 말할게요. 성당에서는 누가 기도하는지 아무도 신경 쓰지 않아서 이곳을 골랐어요.
+059. IRENE: Senhor Caio, não vire a cabeça. Eu estou duas fileiras atrás e vou falar baixo. Ninguém na igreja repara em quem reza, e é por isso que eu escolhi este lugar.
+     이레니: 카이우 씨, 고개 돌리지 마세요. 두 줄 뒤에 있고 낮게 말할게요. 성당에서는 누가 기도하는지 아무도 신경 쓰지 않아서 이곳을 골랐어요.
 
 060. KAIO: Doutora Irene, a senhora aqui? Eu achei que estivesse em Luanda, contando torniquete. Eu vim acender uma vela pela minha mãe, que reza por mim todo dia, e acabei encontrando a senhora.
      카이우: 이레니 박사님, 여기요? 루안다에서 지혈대를 세고 계신 줄 알았어요. 매일 저를 위해 기도하시는 어머니를 위해 초를 켜러 왔는데 박사님을 만났네요.
@@ -229,8 +230,8 @@
 066. KAIO: Isso muda tudo. A senhora está arriscando muito, e eu preciso garantir que o material chegue em segurança. Quando e onde a gente pode passar esse caderno sem ninguém ver?
      카이우: 그건 모든 걸 바꿔요. 큰 위험을 지고 계시니 자료가 안전하게 도착하도록 해야 합니다. 언제 어디서 아무도 보지 않게 그 장부를 넘길 수 있을까요?
 
-067. IRENE: Hoje à meia-noite, na Costanera, perto do banco de pedra com a placa de bronze. Eu deixo um embrulho de jornal embaixo do banco. Pegue sem olhar ao redor, como quem apanha uma coisa que caiu.
-     이레니: 오늘 자정 코스타네라, 청동 명판이 있는 돌 벤치 근처요. 벤치 아래 신문 꾸러미를 둘게요. 떨어진 걸 줍듯 주변을 보지 말고 가져가세요.
+067. IRENE: Hoje à meia-noite, na Costanera, perto do banco de pedra com a placa de bronze. Eu vou andando devagar com um jornal dobrado no braço esquerdo e uma sacola de livraria. O senhor vem de frente com uma sacola igual, a gente se cruza sem parar e eu passo o embrulho no meio do gesto. Sem olhar, sem acenar.
+     이레니: 오늘 자정 코스타네라, 청동 명판이 있는 돌 벤치 근처요. 저는 왼팔에 접은 신문을 끼고 서점 가방을 들고 천천히 걸을게요. 선생님은 똑같은 가방을 들고 맞은편에서 오세요. 멈추지 않고 스치면서 제가 꾸러미를 넘길게요. 보지도 손 흔들지도 말고요.
 
 068. KAIO: Entendi. Mais uma coisa, doutora: hoje de manhã um rapaz de jaqueta azul me seguiu. A senhora o conhece? Ele é gente do Valdemar?
      카이우: 알겠어요. 박사님, 하나 더요. 오늘 아침 파란 점퍼 청년이 따라붙었어요. 아시나요? 발데마르 쪽 사람이에요?
@@ -241,8 +242,8 @@
 070. KAIO: Ou é um garoto que alguém contratou pra apertar o meu nervo. De qualquer jeito, eu saio de fininho agora. A senhora fica mais uns minutos, reza, e só depois levanta, como uma fiel qualquer.
      카이우: 아니면 내 신경을 건드리려고 누가 고용한 아이일 수도 있죠. 어쨌든 지금 슬쩍 빠져나갈게요. 박사님은 몇 분 더 기도하다 평범한 신자처럼 일어나세요.
 
-071. IRENE: Que Deus lhe acompanhe, senhor Rafael. E, se isso der errado, cuide para que ninguém na minha família sofra pelo que eu fiz. Eu não pedi coisa nenhuma pra mim, só pra eles.
-     이레니: 하느님이 함께하시길, 하파에우 씨. 이게 잘못되면 제 가족이 제가 한 일로 고통받지 않게 해 주세요. 저 자신을 위해선 아무것도 청하지 않았고 가족을 위한 것뿐이에요.
+071. IRENE: Que Deus lhe acompanhe, senhor Caio. E, se isso der errado, cuide para que ninguém na minha família sofra pelo que eu fiz. Eu não pedi coisa nenhuma pra mim, só pra eles.
+     이레니: 하느님이 함께하시길, 카이우 씨. 이게 잘못되면 제 가족이 제가 한 일로 고통받지 않게 해 주세요. 저 자신을 위해선 아무것도 청하지 않았고 가족을 위한 것뿐이에요.
 
 072. KAIO: Eu dou a minha palavra, doutora. Eu também vou acender a vela agora, pela minha mãe e pelo seu pedido. Até a meia-noite.
      카이우: 약속드립니다, 박사님. 저도 이제 어머니와 박사님의 부탁을 위해 초를 켜겠어요. 자정에 뵙죠.
@@ -281,8 +282,8 @@
 
 ### 장면 7 — 부에노스아이레스, 파리야 식당 — 밤 (구스타부와 발데마르가 카이우와 자금 이야기를 한다)
 
-083. GRINGO: Don Rafael, que bueno verlo! Sente-se, sente-se. Este é o meu amigo Valdemar, que o senhor já conheceu pela voz. Agora pode conhecer pelo olhar, que é mais honesto.
-     구스타부: 하파에우 선생님, 반갑습니다! 앉으세요, 앉으세요. 이쪽은 제 친구 발데마르인데 목소리로는 이미 아시죠. 이제 눈으로 만나시죠, 그게 더 정직합니다.
+083. GRINGO: Don Caio, que bueno verlo! Sente-se, sente-se. Este é o meu amigo Valdemar, que o senhor já viu no asado, mas só de longe. Agora pode conversar à mesa, olho no olho, que é mais honesto.
+     구스타부: 카이우 선생님, 반갑습니다! 앉으세요, 앉으세요. 이쪽은 제 친구 발데마르인데 아사도에서 멀리서 이미 보셨죠. 이제 식탁에서 눈을 마주 보고 이야기하시죠, 그게 더 정직합니다.
 
 084. VAMPIRO: Boa noite, doutor. Antes de começar, eu quero que o senhor entenda uma coisa: aqui eu não sou o homem do telefone. Sou o homem que paga a conta se alguém errar, e a conta costuma ser cara.
      발데마르: 안녕하세요, 박사님. 시작하기 전에 이해하셨으면 합니다. 여기서 저는 전화 속 사람이 아닙니다. 누가 실수하면 계산서를 내는 사람이고 그 계산서는 대개 비쌉니다.
@@ -308,8 +309,8 @@
 091. VAMPIRO: O senhor tem pressa de saber demais, doutor. O nome do patrocinador não está à venda. O que eu posso dizer é que ele fala português, que ele mora longe do mar, e que ele já assinou tantos papéis que a mão dele nem treme.
      발데마르: 너무 급하게 알고 싶어 하시는군요, 박사님. 후원자 이름은 팔지 않습니다. 말할 수 있는 건 포르투갈어를 쓰고, 바다에서 먼 곳에 살며, 서명한 서류가 많아 손도 떨지 않는다는 거죠.
 
-092. GRINGO: Valdemar, calma. Don Rafael é um cliente honesto, e eu o convidei justamente pra que ele sinta confiança. Don Rafael, o senhor aceita um vinho? A casa oferece um tinto que o dono guarda pra poucos.
-     구스타부: 발데마르, 진정해. 하파에우 선생님은 정직한 고객이고 신뢰를 느끼시라고 제가 초대했어. 선생님, 와인 한잔 하시겠어요? 이 집은 주인이 소수에게만 내는 레드를 줍니다.
+092. GRINGO: Valdemar, calma. Don Caio é um cliente honesto, e eu o convidei justamente pra que ele sinta confiança. Don Caio, o senhor aceita um vinho? A casa oferece um tinto que o dono guarda pra poucos.
+     구스타부: 발데마르, 진정해. 카이우 선생님은 정직한 고객이고 신뢰를 느끼시라고 제가 초대했어. 선생님, 와인 한잔 하시겠어요? 이 집은 주인이 소수에게만 내는 레드를 줍니다.
 
 093. KAIO: Aceito um copo pequeno, que amanhã eu tenho reunião cedo. Mas me diga, Gustavo: se o dinheiro passa por três contas e cada uma tem uma justificativa, quem vigia que as três fechem certo?
      카이우: 작은 잔으로 받겠습니다, 내일 일찍 회의가 있어서요. 그런데 구스타부, 돈이 세 계좌를 지나고 각각 명분이 있다면 세 계좌가 맞게 맞물리는지 누가 감시하죠?
@@ -329,11 +330,11 @@
 098. KAIO: Concordo com o senhor Valdemar em parte: confiança é bonita, mas só funciona com procedimento. Já que o dinheiro vai passar por aqui em três dias, eu posso acompanhar a transferência do banco da sociedade?
      카이우: 발데마르 씨와 일부 동의해요. 신뢰는 아름답지만 절차와 함께일 때만 작동하죠. 돈이 사흘 뒤 이곳을 지나니 법인 은행에서 이체를 지켜봐도 될까요?
 
-099. GRINGO: Isso, don Rafael, eu preciso conversar com o Valdemar, mas acho que não vai ter problema. Nós mandamos a confirmação do horário amanhã de manhã, por um canal que o senhor já conhece.
+099. GRINGO: Isso, don Caio, eu preciso conversar com o Valdemar, mas acho que não vai ter problema. Nós mandamos a confirmação do horário amanhã de manhã, por um canal que o senhor já conhece.
      구스타부: 선생님, 그건 발데마르와 상의해야 하지만 문제없을 것 같아요. 내일 아침 이미 아시는 채널로 시간 확인을 보내 드릴게요.
 
-100. VAMPIRO: Deixe a decisão comigo, Gustavo. Doutor Rafael, enquanto o senhor aguarda a confirmação, eu o aconselho a não passear sozinho. A cidade tem gente curiosa, e curiosidade, nesse mundo, atrapalha a saúde.
-     발데마르: 결정은 제게 맡겨, 구스타부. 하파에우 박사님, 확인을 기다리는 동안 혼자 산책하지 않으시길 권합니다. 이 도시엔 호기심 많은 사람들이 있고 이 세계에서 호기심은 건강에 해롭죠.
+100. VAMPIRO: Deixe a decisão comigo, Gustavo. Doutor Caio, enquanto o senhor aguarda a confirmação, eu o aconselho a não passear sozinho. A cidade tem gente curiosa, e curiosidade, nesse mundo, atrapalha a saúde.
+     발데마르: 결정은 제게 맡겨, 구스타부. 카이우 박사님, 확인을 기다리는 동안 혼자 산책하지 않으시길 권합니다. 이 도시엔 호기심 많은 사람들이 있고 이 세계에서 호기심은 건강에 해롭죠.
 
 101. KAIO: Anotado, senhor Valdemar. Eu volto pro hotel e fico no quarto, com um livro de história. Obrigado pela carne, que foi a melhor da viagem.
      카이우: 알겠습니다, 발데마르 씨. 호텔로 돌아가 방에서 역사책이나 읽겠어요. 고기 감사합니다, 이번 여행 중 최고였어요.
@@ -381,14 +382,14 @@
 114. HELENA: Eu sei, você agiu certo. Agora me conte a conversa da igreja, pausadamente. Eu preciso decidir se esse caderno vale o risco de uma operação à meia-noite numa avenida beira-rio.
      엘레나: 알아요, 옳게 행동했어요. 이제 성당 대화를 천천히 말해 줘요. 이 장부가 한밤 강변 대로에서의 작전이라는 위험을 치를 가치가 있는지 판단해야 해요.
 
-115. KAIO: A Irene fotografou páginas do livro-caixa do Gustavo enquanto ele dormia. Ela quer entregar hoje à meia-noite, num embrulho de jornal embaixo de um banco de pedra, na Costanera. Ela está com medo, mas decidida.
-     카이우: 이레니가 구스타부가 자는 동안 장부 페이지를 촬영했어요. 오늘 자정 코스타네라 돌 벤치 아래에 신문 꾸러미로 넘기고 싶대요. 두려워하지만 결심했어요.
+115. KAIO: A Irene fotografou páginas do livro-caixa do Gustavo enquanto ele dormia. Ela quer entregar hoje à meia-noite, numa passagem de relance na Costanera, perto de um banco de pedra. Ela está com medo, mas decidida.
+     카이우: 이레니가 구스타부가 자는 동안 장부 페이지를 촬영했어요. 오늘 자정 코스타네라 돌 벤치 근처에서 스치며 건네고 싶대요. 두려워하지만 결심했어요.
 
-116. HELENA: E se for armadilha? Vampiro já desconfia de mim, de você e, pelo que você contou, da própria Irene. Um embrulho debaixo de um banco é o lugar perfeito pra eu perder um agente.
-     엘레나: 함정이면요? 밤피루는 이미 나, 당신, 그리고 당신 말대로 이레니 본인도 의심해요. 벤치 아래 꾸러미는 요원 하나를 잃기 딱 좋은 장소예요.
+116. HELENA: E se for armadilha? Vampiro já desconfia de mim, de você e, pelo que você contou, da própria Irene. Uma passagem de relance à meia-noite numa avenida beira-rio é o lugar perfeito pra eu perder um agente.
+     엘레나: 함정이면요? 밤피루는 이미 나, 당신, 그리고 당신 말대로 이레니 본인도 의심해요. 자정의 강변 대로에서 스치며 건네는 건 요원 하나를 잃기 딱 좋은 방식이에요.
 
-117. KAIO: Eu sei, e por isso mesmo eu proponho fazer o que o Tadeu treinou: duas rotas de aproximação, uma pela esquerda e outra pela direita, e eu só pego o embrulho se a senhora der o sinal de que a área está limpa.
-     카이우: 알아요, 그래서 타데우가 훈련시킨 대로 하자는 거예요. 좌우 두 접근 경로를 쓰고, 지역이 깨끗하다는 팀장님의 신호가 있을 때만 꾸러미를 집겠어요.
+117. KAIO: Eu sei, e por isso mesmo eu proponho fazer o que o Tadeu treinou: duas rotas de aproximação, uma pela esquerda e outra pela direita, e eu só faço o cruzamento se a senhora der o sinal de que a área está limpa.
+     카이우: 알아요, 그래서 타데우가 훈련시킨 대로 하자는 거예요. 좌우 두 접근 경로를 쓰고, 지역이 깨끗하다는 팀장님의 신호가 있을 때만 스치며 받겠어요.
 
 118. HELENA: O sinal vai ser assim: se eu estiver comendo uma maçã, a área está limpa. Se eu estiver falando ao telefone, desista e volte pro hotel pelo caminho mais longo. Entendeu?
      엘레나: 신호는 이래요. 내가 사과를 먹고 있으면 지역은 깨끗해요. 전화하고 있으면 포기하고 가장 먼 길로 호텔에 돌아가요. 알겠어요?
@@ -425,14 +426,14 @@
 
 ### 장면 10 — 부에노스아이레스, 코스타네라 — 자정 (장부를 받는 순간과 마지막 훅)
 
-129. KAIO: Dona Lúcia, a senhora está comendo uma maçã. Isso é a luz verde, né? Eu vou caminhando devagar até o banco de pedra, como quem vai olhar o rio. Se o vento ajudar, ninguém repara.
-     카이우: 루시아 부인, 사과를 드시네요. 초록불이죠? 강을 보러 가는 사람처럼 천천히 돌 벤치로 갈게요. 바람이 도와주면 아무도 눈치 못 채요.
+129. KAIO: Dona Lúcia, a senhora está comendo uma maçã. Isso é a luz verde, né? Eu vou caminhando devagar em direção ao banco de pedra, com a sacola de livraria, como quem vai olhar o rio. Vejo a Irene vindo de frente com o jornal no braço esquerdo.
+     카이우: 루시아 부인, 사과를 드시네요. 초록불이죠? 서점 가방을 들고 강을 보러 가는 사람처럼 돌 벤치 쪽으로 천천히 걸을게요. 이레니가 왼팔에 신문을 끼고 맞은편에서 오는 게 보여요.
 
-130. HELENA: Maçã, sim. Eu varri a área duas vezes e vi só um casal discutindo e um pescador dormindo. Pegue o embrulho e saia pelo lado oposto. Não corra, não olhe pra trás, não pare pra amarrar sapato.
-     엘레나: 사과 맞아요. 두 번 훑었는데 다투는 커플과 졸고 있는 낚시꾼뿐이에요. 꾸러미를 가지고 반대쪽으로 나가요. 뛰지 말고, 뒤돌아보지 말고, 신발 끈 묶으려 서지도 말아요.
+130. HELENA: Maçã, sim. Eu varri a área duas vezes e vi só um casal discutindo e um pescador dormindo. Faça o cruzamento no ritmo normal e saia pelo lado oposto. Não corra, não olhe pra trás, não pare pra amarrar sapato.
+     엘레나: 사과 맞아요. 두 번 훑었는데 다투는 커플과 졸고 있는 낚시꾼뿐이에요. 평소 속도로 스치고 반대쪽으로 나가요. 뛰지 말고, 뒤돌아보지 말고, 신발 끈 묶으려 서지도 말아요.
 
-131. KAIO: Peguei. Está um pouco úmido, mas o jornal ainda está inteiro. Dentro tem um cartão de memória e um papel dobrado, com uma letra apertada que eu não consigo ler na penumbra.
-     카이우: 가졌어요. 조금 눅눅하지만 신문은 온전해요. 안에 메모리 카드와 접힌 종이가 있는데 빽빽한 글씨라 어둠 속에선 못 읽겠어요.
+131. KAIO: Peguei. Foram dois segundos, e ela nem me olhou. A sacola trocada está um pouco úmida, mas o jornal dentro dela está inteiro. Dentro tem um cartão de memória e um papel dobrado, com uma letra apertada que eu não consigo ler na penumbra.
+     카이우: 받았어요. 2초였고 그녀는 저를 쳐다보지도 않았어요. 바뀐 가방이 조금 눅눅하지만 안의 신문은 온전해요. 안에 메모리 카드와 접힌 종이가 있는데 빽빽한 글씨라 어둠 속에선 못 읽겠어요.
 
 132. IRENE: Se o senhor está ouvindo esta mensagem, é porque eu não consegui falar de outro jeito. Anotei na última página uma coisa que o Gustavo nunca mostrou nem pro Valdemar. Veja o selo do recibo, e não confie em ninguém de farda.
      이레니: 이 메시지를 들으신다면 다른 방법으로 말할 수 없었기 때문입니다. 구스타부가 발데마르에게도 보여 준 적 없는 걸 마지막 장에 적었어요. 영수증 직인을 보세요, 군복 입은 누구도 믿지 마세요.

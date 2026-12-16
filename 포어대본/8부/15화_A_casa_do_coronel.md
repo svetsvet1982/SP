@@ -309,11 +309,11 @@
 
 
 ### 장면 7 — 구금 시설, 심문실, 이튿날 낮 (자카리아스 대령과의 대면)
-092. ZACARIAS: Senhor Kaio Mendonça, finalmente. Pode se sentar, e não se levante antes de eu terminar, que eu gosto de conversa com alguém olhando nos meus olhos.
-     자카리아스: 카이우 멘돈사 씨, 드디어 만나는군요. 앉으세요. 제가 말을 마치기 전엔 일어나지 마세요. 눈을 보고 하는 대화를 좋아합니다.
+092. ZACARIAS: Senhor Kaio Mendonça, voltamos a nos ver, e desta vez sem o recado de cortesia. Pode se sentar, e não se levante antes de eu terminar, que eu gosto de conversa com alguém olhando nos meus olhos.
+     자카리아스: 카이우 멘돈사 씨, 다시 뵙는군요. 이번엔 예의 차린 전갈 없이요. 앉으세요. 내가 끝내기 전에 일어나지 마세요. 눈을 보고 하는 대화를 좋아하니까.
 
-093. KAIO: Coronel Zacarias, eu imaginava que o senhor fosse aparecer, e eu preferia que a gente tivesse se encontrado em condições mais civilizadas.
-     카이우: 자카리아스 대령님, 나타나실 줄 알았습니다. 좀 더 문명적인 조건에서 만났으면 좋았겠습니다.
+093. KAIO: Coronel Zacarias, eu imaginava que o senhor fosse aparecer, e eu preferia que a gente tivesse se reencontrado em condições mais civilizadas.
+     카이우: 자카리아스 대령님, 나타나실 줄 알았습니다. 다시 만나더라도 더 문명적인 조건이었으면 했어요.
 
 094. ZACARIAS: Civilizado é relativo. Eu sirvo chá, dou pão, tenho cama de ferro e luz elétrica. Já vi hotel pior no interior do Brasil.
      자카리아스: 문명은 상대적이죠. 차도 주고 빵도 주고 철제 침대와 전등도 있습니다. 브라질 내륙에는 이보다 나쁜 호텔도 봤어요.

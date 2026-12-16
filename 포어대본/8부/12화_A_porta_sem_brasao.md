@@ -3,7 +3,7 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 루안다 외곽의 이름 없는 건물(독방, 면담실, 복도), 브라질리아 ABIN 사무동(구내식당, 회의실), 회상 속 브라질리아 안가 · 시점/날짜: 8부 3막, 일요일 아침~월요일 밤(구금 이틀째~사흘째)
 > - 등장인물: KAIO MENDONÇA(카이우), CORONEL ZACARIAS(자카리아스 대령, 60세), SARGENTO FILOMENO(필로메누 하사, 간수, 새 단역, 40대), DRA. INÊS MARQUES(이녜스), HELENA DUARTE(엘레나), TADEU BARROS(타데우), ORESTES VILLELA(오레스치스, 58세), LUÍZA(루이자, 33세), 회상 속 JÚLIA는 등장하지 않음(구금 대사·심리 수위는 낮게, 폭력 직접 묘사 없음)
-> - 난이도: B1~B2 · 첩보 기술: 심문 저항 준비 — 잃어도 되는 정보의 '방어선' 정하기, 시간 앵커(날짜·시간 기억 고정), 사소한 진실로 거짓을 감싸기, 침묵의 사용 · 일상 대화 장면: 장면 1(간수와 축구 이야기), 장면 2(구내식당의 정치 농담)
+> - 난이도: B1~B2 · 첩보 기술: 안전가옥 운용(operação de casa segura) — 출구 두 개와 창문 신호, 시간 앵커(날짜·시간 기억 고정), 최소 일과·최소 흔적, 수호자와 탈출 계획으로 은신처에서 버티는 방법(회상 장면) · 일상 대화 장면: 장면 1(간수와 축구 이야기), 장면 2(구내식당의 정치 농담)
 > - 말투·방언 포인트: 자카리아스와 필로메누는 약한 앙골라식 색(정중한 "o senhor", "pois", "mano"는 간수의 친근한 말투). 엘레나 "uai/trem", 타데우 "oxente/visse", 카이우 "caraca/pô", 오레스치스 "meu filho"와 격언. 이녜스는 약한 PT-PT("pois", "olhe"). 대사는 PT-BR 기반.
 
 ## 핵심 표현
@@ -15,6 +15,8 @@
 - **fazer de conta** — ~인 척하다
 - **jogar a toalha** — 포기하다
 - **ponto fraco** — 약점
+- **casa segura** — 안가(은신처로 운용하는 집)
+- **plano de saída** — 탈출 계획
 - **disco riscado** — 고장 난 레코드처럼 같은 말을 반복하는 것
 - **sem rodeios** — 돌려 말하지 않고
 - **na hora H** — 결정적인 순간에
@@ -121,51 +123,51 @@
 032. HELENA: Anotado, professor. E nem me chame de teimosa, que eu sei que é isso que você tá pensando.
      엘레나: 알겠어요, 선생님. 그리고 고집쟁이라고 하지 말아요, 그렇게 생각하는 거 알아요.
 
-### 장면 3 — 회상: 브라질리아 안가, 2년 전 (오레스치스가 카이우에게 심문 저항의 원칙을 가르친다)
-033. ORESTES: Senta, meu filho, e deixa a sua mochila no chão. Hoje vamos falar do pior dia da sua carreira, que eu espero que nunca chegue, mas que, se chegar, precisa encontrar você preparado. Vou te ensinar quatro coisas simples, e você vai repetir comigo.
-     오레스치스: 앉아, 내 아들, 배낭은 바닥에 놔. 오늘은 네 경력 중 최악의 날에 대해 얘기할 거야. 오지 않기를 바라지만 온다면 준비된 너를 만나야 하니까. 단순한 네 가지를 가르칠 테니 같이 반복해.
+### 장면 3 — 회상: 브라질리아 안가, 2년 전 (오레스치스가 카이우에게 안가 운용의 원칙을 가르친다)
+033. ORESTES: Senta, meu filho, e deixa a sua mochila no chão. Hoje a gente vai falar de uma casa, não de um interrogatório. Casa segura é onde você vai ficar escondido quando o resto do mundo estiver procurando, e eu vou te ensinar quatro coisas simples. Repita comigo.
+     오레스치스: 앉아라, 내 아들, 배낭은 바닥에 내려놓고. 오늘은 심문이 아니라 집 이야기를 할 거다. 안가는 세상이 널 찾는 동안 숨어 있을 곳이고, 간단한 네 가지를 가르쳐 주마. 나를 따라 해라.
 
 034. KAIO: Quatro coisas, tá bom. Pode falar, seu Orestes. Eu trouxe caderno, mas pelo jeito o senhor não vai deixar eu anotar.
-     카이우: 네 가지요, 좋아요. 말씀하세요, 오레스치스 선배님. 공책을 가져왔는데 보아하니 적게 두시지 않으실 것 같네요.
+     카이우: 네 가지요, 좋아요. 말씀하세요, 오레스치스 선생님. 공책을 가져왔는데 보아하니 못 적게 하시겠네요.
 
-035. ORESTES: Não vou. Se for pra anotar, não é a sua cabeça que aprende, é a sua mão. A primeira coisa: define antes a sua linha de defesa. Escolha as informações que você aceita perder, como o nome do seu cachorro ou o endereço de um prédio que o inimigo já conhece. Isso você dá com calma, sem sofrimento, pra parecer que está cooperando.
-     오레스치스: 안 돼. 적으면 배우는 건 머리가 아니라 손이야. 첫째, 방어선을 미리 정해. 잃어도 되는 정보를 골라, 가령 네 개 이름이나 적이 이미 아는 건물 주소. 그건 괴로워하지 말고 차분히 줘서 협조하는 것처럼 보이게 하는 거야.
+035. ORESTES: Não vou. Se for pra anotar, não é a sua cabeça que aprende, é a sua mão. A primeira coisa: duas saídas e um sinal na janela. Toda casa segura precisa de uma porta que todos conhecem e outra que só você conhece. Cortina aberta pela metade diz "pode entrar", cortina fechada diz "não se aproxime".
+     오레스치스: 안 된다. 적으면 배우는 건 머리가 아니라 손이야. 첫째, 출구 두 개와 창문 신호다. 안가에는 모두가 아는 문과 너만 아는 문이 있어야 해. 반쯤 열린 커튼은 "들어와도 된다", 닫힌 커튼은 "접근하지 마라"는 뜻이다.
 
-036. KAIO: Entendi: eu escolho antes o que cedo, e aí não decido na hora H com a cabeça embaralhada. E quando a pergunta chega perto do que eu não posso ceder?
-     카이우: 알겠어요. 미리 내가 내줄 걸 고르면 머리가 엉킨 결정적 순간에 결정하지 않아도 된다는 거죠. 그리고 질문이 내줄 수 없는 것에 가까워지면요?
+036. KAIO: Entendi: cortina é o semáforo da casa. E o que eu faço se alguém entrar mesmo com a cortina fechada?
+     카이우: 알겠어요, 커튼이 집의 신호등이군요. 커튼이 닫혀 있는데도 누가 들어오면 어떻게 하죠?
 
-037. ORESTES: Segunda coisa: ancore o tempo. Todos os dias, repita pra si mesmo a data, o dia da semana e três fatos pequenos que você viu. Quando alguém quer te quebrar, o primeiro truque é te fazer perder a noção de horas. Quem sabe a hora, ainda é dono de uma parte de si.
-     오레스치스: 둘째, 시간을 닻으로 고정해. 매일 날짜와 요일, 그리고 네가 본 작은 사실 세 가지를 스스로 되뇌어. 누군가 널 꺾으려 할 때 첫 번째 수법은 시간 감각을 잃게 하는 거야. 시간을 아는 사람은 자신의 일부를 여전히 소유하지.
+037. ORESTES: Segunda coisa: ancore o tempo. Casa segura é solidão, e solidão apaga a noção de horas. Todos os dias, repita pra si mesmo a data, o dia da semana e três fatos pequenos que você viu. Quem sabe a hora, ainda é dono de uma parte de si.
+     오레스치스: 둘째, 시간을 고정해라. 안가는 고독이고 고독은 시간 감각을 지운다. 매일 날짜와 요일, 그리고 본 작은 사실 세 가지를 스스로에게 되뇌어라. 시간을 아는 사람은 아직 자신의 일부를 쥐고 있는 거다.
 
 038. KAIO: Isso me parece simples demais pra funcionar. Mas é por isso que funciona, né? As coisas que a gente repete sem sofrer são as últimas a ir embora.
-     카이우: 작동하기엔 너무 단순해 보여요. 그래서 작동하는 거죠? 힘들이지 않고 반복하는 건 마지막까지 남으니까요.
+     카이우: 너무 단순해서 효과가 없을 것 같네요. 하지만 그래서 효과가 있는 거겠죠? 괴로움 없이 반복하는 것들이 가장 늦게 사라지니까요.
 
-039. ORESTES: Exato. Terceira: cubra a mentira com verdade pequena. Não invente uma história enorme, que ninguém sustenta duas semanas. Pegue um fato que seja seu e acrescente só o necessário. Se você disser que é consultor de logística, saiba mesmo como funciona um armazém de verdade. Quanto mais real o detalhe, mais cansativo pra quem tenta derrubar.
-     오레스치스: 셋째, 거짓을 작은 진실로 덮어. 아무도 2주를 못 버티는 거대한 이야기를 만들지 마. 네 것인 사실 하나를 잡고 필요한 만큼만 더해. 물류 컨설턴트라고 하면 진짜 창고가 어떻게 돌아가는지 알아야 해. 디테일이 사실적일수록 무너뜨리려는 쪽이 더 지치지.
+039. ORESTES: Exato. Terceira: rotina mínima e pegada mínima. Luz acesa sempre nas mesmas horas, lixo levado pra fora, compras em lojas diferentes, nunca a mesma padaria duas vezes seguidas. Casa que parece normal passa despercebida, e casa que muda de hábito chama visita.
+     오레스치스: 맞다. 셋째, 일과는 최소로, 흔적도 최소로. 불은 늘 같은 시간에 켜고, 쓰레기는 밖에 내다 버리고, 장은 매번 다른 가게에서 보고, 같은 빵집을 연달아 두 번 가지 마라. 평범해 보이는 집은 눈에 안 띄고, 습관이 바뀌는 집은 손님을 부른다.
 
-040. KAIO: Eu aprendi isso com a minha mãe, sem querer. Quando eu menti pra ela na adolescência, mentia sempre perto da verdade, e ela só percebia dois dias depois.
-     카이우: 저는 그걸 의도치 않게 어머니에게 배웠어요. 사춘기에 어머니에게 거짓말할 땐 늘 진실 가까이에서 했고, 어머니는 이틀 뒤에야 알아채셨죠.
+040. KAIO: Eu aprendi isso com a minha mãe, sem querer. Quando eu aprontava na adolescência, eu seguia a rotina de sempre, e ela só percebia dois dias depois.
+     카이우: 그건 어머니한테 저도 모르게 배웠어요. 사춘기에 말썽 부릴 때 늘 하던 일과를 그대로 지켰더니 어머니는 이틀 뒤에야 알아챘어요.
 
-041. ORESTES: Dona Neide é a melhor instrutora de contra-inteligência que eu conheço, e nem sabe disso. Quarta coisa, a mais difícil: o silêncio é uma resposta. Quando você não quer responder, não encha o silêncio com palavras. Quem enche o silêncio com explicação acaba dando mais do que queria.
-     오레스치스: 네이지 부인은 내가 아는 최고의 방첩 교관이고 본인은 모르시지. 넷째, 가장 어려운 것. 침묵도 대답이야. 답하고 싶지 않을 때 침묵을 말로 채우지 마. 설명으로 침묵을 채우는 사람은 원하는 것보다 더 많이 주게 돼.
+041. ORESTES: Dona Neide é a melhor instrutora de contra-inteligência que eu conheço, e nem sabe disso. Quarta coisa, a mais difícil: o guardião da casa. Alguém precisa saber que você está lá e saber, em horários combinados, se você está bem, sem que ninguém mais saiba. Você combina um horário de contato e um aviso de socorro.
+     오레스치스: 네이지 여사는 내가 아는 최고의 방첩 교관인데 본인만 모르지. 넷째가 가장 어렵다. 집의 수호자야. 누군가는 네가 거기 있다는 걸 알고, 정해진 시간에 네가 괜찮은지 확인해야 하고, 그 외엔 아무도 몰라야 한다. 연락 시간과 구조 신호를 정해 둬라.
 
-042. KAIO: E se ele fizer uma pergunta que eu não consigo responder sem mentir demais?
-     카이우: 그런데 너무 많이 거짓말하지 않고는 대답 못 할 질문을 하면요?
+042. KAIO: E se o guardião falhar, ou se for ele o problema?
+     카이우: 수호자가 실패하거나 그가 문제라면요?
 
-043. ORESTES: Aí você responde com uma pergunta que seja verdadeira. "Por que o senhor quer saber isso?" é uma pergunta válida em qualquer língua. Ou você pede pra repetir, ou diz "não me lembro", que é a mentira mais honesta que existe. Mas cuidado: não use "não me lembro" mais de duas vezes, pra não parecer um disco riscado.
-     오레스치스: 그럼 진실한 질문으로 대답해. "왜 그걸 알고 싶으십니까?"는 어느 언어에서든 정당한 질문이야. 아니면 다시 말해 달라고 하거나 "기억 안 납니다"라고 해, 가장 정직한 거짓말이지. 하지만 두 번 넘게 쓰지 마, 고장 난 레코드처럼 보이니까.
+043. ORESTES: Aí você tem o plano de saída: uma mochila pronta, dinheiro vivo e a segunda porta. Nunca durma numa casa sem saber como sair dela em trinta segundos. Mas cuidado: não use o plano por qualquer susto, pra não virar disco riscado de alarme falso.
+     오레스치스: 그럼 탈출 계획이 있다. 챙겨 둔 배낭, 현금, 두 번째 문. 30초 안에 나갈 방법을 모르면 그 집에서 자지 마라. 하지만 사소한 놀람에 계획을 쓰지 마라. 거짓 경보를 반복하는 고장 난 레코드가 되니까.
 
-044. KAIO: Entendi. Então, resumindo: linha de defesa, âncora de tempo, verdade pequena e silêncio. Eu confesso que, ao ouvir "pior dia da carreira", imaginei um discurso mais assustador.
-     카이우: 알겠어요. 요약하면 방어선, 시간 닻, 작은 진실, 침묵이네요. 솔직히 "경력 최악의 날"이라고 해서 더 무서운 연설을 상상했어요.
+044. KAIO: Entendi. Então, resumindo: duas saídas e sinal, âncora de tempo, rotina e pegada mínimas, e um guardião com plano de saída. Eu confesso que, ao ouvir "casa segura", imaginei algo mais glamouroso.
+     카이우: 알겠어요. 요약하면 출구 두 개와 신호, 시간 고정, 최소 일과와 최소 흔적, 탈출 계획을 가진 수호자네요. 솔직히 "안가"라고 해서 더 화려한 걸 상상했어요.
 
-045. ORESTES: O assustador não está nas regras, meu filho, está em obedecê-las com fome, sono e saudade. Eu quero que você se lembre disso: o inimigo raramente tem ponto fraco seu que você não tenha mostrado antes. O seu ponto fraco é o que você ama, e ele vai tentar chegar até lá.
-     오레스치스: 무서운 건 규칙에 있지 않아, 내 아들. 배고프고 졸리고 그리울 때 규칙을 지키는 데 있어. 이걸 기억하길 바라. 적이 가진 네 약점은 대개 네가 먼저 드러낸 거야. 네 약점은 네가 사랑하는 것이고, 그들은 거기에 도달하려 할 거다.
+045. ORESTES: O difícil não está nas regras, meu filho, está em obedecê-las com fome, sono e saudade. Eu quero que você se lembre disso: o seu ponto fraco é o que você ama, e quem te procura vai tentar chegar até lá pelo caminho mais curto.
+     오레스치스: 어려운 건 규칙이 아니다, 내 아들. 배고프고 졸리고 그리울 때 그걸 지키는 거지. 기억해라. 네 약점은 네가 사랑하는 것이고, 널 찾는 자는 가장 짧은 길로 거기까지 가려 할 거다.
 
 046. KAIO: Então eu preciso aprender a amar com a cara fechada. Vou tentar, seu Orestes, mas só com a minha mãe e a Luíza, porque nelas eu não consigo fechar a cara.
      카이우: 그럼 저는 무표정하게 사랑하는 법을 배워야겠네요. 노력해 볼게요, 선배님, 하지만 어머니와 루이자에게는 무표정이 안 돼요.
 
-047. ORESTES: E está certo, meu filho. Só não deixe que esse seja o caminho de entrada. Agora vamos treinar: eu sou o interrogador, você é o consultor de logística. Respira e me responde: onde fica o seu armazém?
-     오레스치스: 맞아, 내 아들. 다만 그게 입구가 되게 하지 마. 자, 훈련하자. 내가 심문관이고 넌 물류 컨설턴트야. 숨 쉬고 대답해. 네 창고는 어디에 있지?
+047. ORESTES: E está certo, meu filho. Só não deixe que esse seja o caminho de entrada. Agora vamos treinar: eu sou o vizinho curioso que bate na porta da casa, você é o consultor de logística. Respira e me responde: onde fica o seu armazém?
+     오레스치스: 맞다, 내 아들. 다만 그게 출입구가 되게 하지 마라. 자, 훈련하자. 나는 집 문을 두드리는 호기심 많은 이웃이고 넌 물류 컨설턴트야. 숨 쉬고 대답해 봐. 네 창고는 어디에 있지?
 
 048. KAIO: Em Viana, num galpão de quatro mil metros quadrados, com doca dupla e telhado de zinco que faz um barulho de chuva que dá pena. Eu avalio ele pra uma empresa de distribuição que quer ampliar o estoque de bebidas.
      카이우: 비아나에요, 4천 제곱미터 창고에 이중 하역장이 있고 양철 지붕이 불쌍할 정도로 빗소리를 크게 내요. 음료 재고를 늘리려는 유통 회사를 위해 평가하는 중입니다.

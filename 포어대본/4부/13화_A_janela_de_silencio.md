@@ -113,11 +113,11 @@
 
 ### 장면 3 — 루안다, 옥상 바 — 오후 (카이우가 불안해하는 중개인 마테우스와 만난다)
 
-029. MATEUS: Senhor Rafael, obrigado por vir sem muita demora. Aqui em cima o vento ajuda, e o barulho da rua cobre as nossas vozes, que é exatamente o que eu preciso hoje.
-     마테우스: 하파에우 씨, 지체 없이 와 주셔서 고맙습니다. 이 위는 바람이 있고 거리 소음이 우리 목소리를 덮어 줘서, 오늘 제게 딱 필요한 곳입니다.
+029. MATEUS: Senhor Caio, obrigado por vir sem muita demora. Aqui em cima o vento ajuda, e o barulho da rua cobre as nossas vozes, que é exatamente o que eu preciso hoje.
+     마테우스: 카이우 씨, 지체 없이 와 주셔서 고맙습니다. 이 위는 바람이 있고 거리 소음이 우리 목소리를 덮어 줘서, 오늘 제게 딱 필요한 곳입니다.
 
-030. KAIO: Rafael Medeiros, sempre pontual, que logística não espera. Mas você parece pra lá de cansado, Mateus. Dormiu mal essa noite?
-     카이우: 하파에우 메데이루스는 늘 시간을 지키죠, 물류는 기다려 주지 않으니까요. 그런데 마테우스 씨, 몹시 지쳐 보여요. 어젯밤 잠을 설쳤어요?
+030. KAIO: Caio, sempre pontual, que logística não espera. Mas você parece pra lá de cansado, Mateus. Dormiu mal essa noite?
+     카이우: 카이우는 늘 시간을 지키죠, 물류는 기다려 주지 않으니까요. 그런데 마테우스 씨, 몹시 지쳐 보여요. 어젯밤 잠을 설쳤어요?
 
 031. MATEUS: Dormi mal a semana inteira. O senhor Valdemar trocou todos os telefones da equipe de uma hora pra outra, e agora eu não sei mais quem fala com quem. Isso não é jeito de trabalhar.
      마테우스: 이번 주 내내 못 잤어요. 발데마르 씨가 하루아침에 팀 전원의 전화를 바꿨고, 이제 누가 누구와 통화하는지도 몰라요. 이런 건 일하는 방식이 아니에요.
@@ -161,8 +161,8 @@
 044. KAIO: Mateus, se esse prato resolver a minha semana, eu volto aqui só pra pagar a conta. Mas me diz uma coisa: você já pensou em sair desse negócio?
      카이우: 마테우스 씨, 그 요리가 제 한 주를 구해 주면 계산하러 다시 오겠어요. 그런데 말해 봐요, 이 일에서 빠질 생각은 해 본 적 없어요?
 
-045. MATEUS: Penso todo dia, senhor Rafael, mas sair não é como pedir demissão numa empresa comum. Quem sai desse grupo precisa de um motivo que o Valdemar aceite, e eu ainda não achei nenhum.
-     마테우스: 매일 생각해요, 하파에우 씨, 하지만 이 일을 그만두는 건 일반 회사에서 사직서를 내는 것과 달라요. 발데마르가 받아들일 이유가 있어야 하는데 아직 못 찾았어요.
+045. MATEUS: Penso todo dia, senhor Caio, mas sair não é como pedir demissão numa empresa comum. Quem sai desse grupo precisa de um motivo que o Valdemar aceite, e eu ainda não achei nenhum.
+     마테우스: 매일 생각해요, 카이우 씨, 하지만 이 일을 그만두는 건 일반 회사에서 사직서를 내는 것과 달라요. 발데마르가 받아들일 이유가 있어야 하는데 아직 못 찾았어요.
 
 046. KAIO: Às vezes o motivo aparece sozinho, Mateus, e a gente só precisa estar perto da porta quando ele chegar. Eu não estou te empurrando, estou só dizendo que a janela existe.
      카이우: 이유는 때로 저절로 나타나요, 마테우스 씨, 그때 문 가까이에 있기만 하면 됩니다. 떠밀려는 게 아니라 창문이 있다는 걸 말해 두는 거예요.
@@ -184,8 +184,8 @@
 051. KAIO: Boa tarde, doutor Tadeu. O pessoal do depósito mandou lembranças, e eu liguei só pra dizer que o carregamento está dentro do prazo.
      카이우: 안녕하세요, 타데우 박사님. 창고 사람들이 안부를 전했고, 적재가 기한 안에 있다는 말씀만 드리려고 전화했습니다.
 
-052. TADEU: Que bom, doutor Rafael. Confirmo aqui que a janela abriu às catorze e zero zero. O senhor tem quatro minutos, então vamos direto ao ponto: o Mateus falou alguma coisa?
-     타데우: 좋군요, 하파에우 박사님. 여기서 창이 14시 정각에 열렸음을 확인합니다. 4분 있으니 바로 본론으로 가죠. 마테우스가 뭐라고 했나요?
+052. TADEU: Que bom, doutor Caio. Confirmo aqui que a janela abriu às catorze e zero zero. O senhor tem quatro minutos, então vamos direto ao ponto: o Mateus falou alguma coisa?
+     타데우: 좋군요, 카이우 박사님. 여기서 창이 14시 정각에 열렸음을 확인합니다. 4분 있으니 바로 본론으로 가죠. 마테우스가 뭐라고 했나요?
 
 053. KAIO: Falou o que dava. A segunda parcela precisa estar na conta até o fim da semana, e o dinheiro passa por Buenos Aires, com o argentino organizando tudo. Também falou de cinquenta kits médicos.
      카이우: 할 수 있는 만큼 말했어요. 두 번째 지급분은 주말까지 계좌에 있어야 하고, 돈은 부에노스아이레스를 거치며 아르헨티나 사람이 전부 조직합니다. 의료 키트 쉰 개 얘기도 했어요.
@@ -213,8 +213,8 @@
 
 ### 장면 5 — 루안다, 부둣가 창고형 사무실 — 늦은 오후 (군의관 출신 이레니가 카이우를 시험한다)
 
-061. IRENE: O senhor Rafael, certo? O Mateus disse que o senhor queria ver o estoque de material, e eu aceitei mostrar, mas com uma condição: só pergunte o que um comprador pergunta.
-     이레니: 하파에우 씨 맞죠? 마테우스가 재고를 보고 싶어 하신다고 해서 보여 드리기로 했어요. 조건이 있습니다. 구매자가 묻는 것만 물어보세요.
+061. IRENE: O senhor Caio, certo? O Mateus disse que o senhor queria ver o estoque de material, e eu aceitei mostrar, mas com uma condição: só pergunte o que um comprador pergunta.
+     이레니: 카이우 씨 맞죠? 마테우스가 재고를 보고 싶어 하신다고 해서 보여 드리기로 했어요. 조건이 있습니다. 구매자가 묻는 것만 물어보세요.
 
 062. KAIO: Combinado, doutora. Eu só queria ter certeza de que o material está bem conservado, porque a gente entrega pro cliente final e eu respondo se algo vier vencido.
      카이우: 좋습니다, 박사님. 자재가 잘 보관되어 있는지만 확인하고 싶어요. 최종 고객에게 넘기니까 유통기한이 지난 게 오면 제가 책임을 지거든요.
@@ -249,8 +249,8 @@
 072. KAIO: Obrigado pela visita e pela franqueza. Se precisar de um bom comprador de curativos, a senhora sabe onde me achar, e eu pago em dia, mesmo quando a vida aperta.
      카이우: 방문과 솔직함에 감사합니다. 좋은 지혈대 구매자가 필요하시면 어디서 찾을지 아시죠, 사정이 어려워도 제 때 지불합니다.
 
-073. IRENE: Vá com cuidado, senhor Rafael. A cidade parece calma, mas aqui as paredes escutam, e as paredes dessa região têm muita memória.
-     이레니: 조심해서 가세요, 하파에우 씨. 도시는 평온해 보여도 여기선 벽이 듣고, 이 지역의 벽들은 기억력이 좋아요.
+073. IRENE: Vá com cuidado, senhor Caio. A cidade parece calma, mas aqui as paredes escutam, e as paredes dessa região têm muita memória.
+     이레니: 조심해서 가세요, 카이우 씨. 도시는 평온해 보여도 여기선 벽이 듣고, 이 지역의 벽들은 기억력이 좋아요.
 
 ### 장면 6 — 브라질리아, 오레스치스의 사무실 — 점심 무렵 (엘레나가 선배 오레스치스에게 조언을 구한다)
 
@@ -286,8 +286,8 @@
 
 ### 장면 7 — 루안다, 호텔 방 — 저녁 (부에노스아이레스의 구스타부가 전화로 카이우를 초대한다)
 
-084. GRINGO: Alô, don Rafael, aqui é o Gustavo, o argentino. Perdoe o telefone, que o meu português sai pior quando a linha é ruim, y cuando estoy nervioso me sale todo mezclado.
-     구스타부: 여보세요, 하파에우 선생님, 아르헨티나 사람 구스타부입니다. 전화로 해서 죄송해요, 선이 나쁠수록 제 포르투갈어가 더 엉망이 되고, 긴장하면 전부 뒤섞여서요.
+084. GRINGO: Alô, don Caio, aqui é o Gustavo, o argentino. Perdoe o telefone, que o meu português sai pior quando a linha é ruim, y cuando estoy nervioso me sale todo mezclado.
+     구스타부: 여보세요, 카이우 선생님, 아르헨티나 사람 구스타부입니다. 전화로 해서 죄송해요, 선이 나쁠수록 제 포르투갈어가 더 엉망이 되고, 긴장하면 전부 뒤섞여서요.
 
 085. KAIO: Fica à vontade, Gustavo, eu entendo o seu portunhol melhor do que o meu cunhado entende a tabela do campeonato. O Mateus disse que o senhor organiza a passagem do dinheiro, é verdade?
      카이우: 편하게 하세요, 구스타부 씨. 제 처남이 리그 순위표를 이해하는 것보다 당신의 포르투뇰을 더 잘 이해하니까요. 마테우스 씨 말로는 자금 이동을 조직하신다던데 맞나요?
@@ -298,8 +298,8 @@
 087. KAIO: Carne boa me convence rápido. Mas eu preciso saber se a viagem é necessária, porque a minha agenda está apertada e a passagem não sai barata. O senhor não pode mandar tudo por um portador de confiança?
      카이우: 좋은 고기라면 금방 설득되죠. 하지만 일정이 빡빡하고 항공권도 싸지 않아서 출장이 꼭 필요한지 알아야 해요. 믿을 만한 인편으로 보내 주실 수는 없나요?
 
-088. GRINGO: Portador de confiança é uma contradição, don Rafael, e eu aprendi isso com a vida. Se o dinheiro viaja, eu quero ver o rosto de quem recebe. Aqui nós trabalhamos olho no olho.
-     구스타부: 믿을 만한 인편이란 모순이에요, 하파에우 선생님. 인생에서 배웠습니다. 돈이 이동하면 받는 사람의 얼굴을 보고 싶어요. 우린 눈을 마주 보고 일합니다.
+088. GRINGO: Portador de confiança é uma contradição, don Caio, e eu aprendi isso com a vida. Se o dinheiro viaja, eu quero ver o rosto de quem recebe. Aqui nós trabalhamos olho no olho.
+     구스타부: 믿을 만한 인편이란 모순이에요, 카이우 선생님. 인생에서 배웠습니다. 돈이 이동하면 받는 사람의 얼굴을 보고 싶어요. 우린 눈을 마주 보고 일합니다.
 
 089. KAIO: Respeito o método. E o senhor Valdemar, vai estar presente nesse encontro? Eu prefiro saber de antemão com quem vou sentar à mesa, que nem eu nem o meu patrocinador gostamos de surpresas.
      카이우: 그 방식은 존중합니다. 발데마르 씨도 그 만남에 오나요? 누구와 한 식탁에 앉을지 미리 알고 싶어요. 저도 후원자도 깜짝 놀라는 걸 싫어하거든요.
@@ -316,16 +316,16 @@
 093. KAIO: Tijuca Atlético, o Azulão. É um time que só me dá desgosto, mas desgosto fiel. Eu acho que é por isso que a gente se entende, Gustavo: nós dois torcemos por quem a gente não escolheu.
      카이우: 티주카 아틀레치쿠, 아줄랑이에요. 속상한 일만 주는 팀이지만 충실하게 속상하죠. 그래서 우리가 말이 통하는 것 같아요, 구스타부. 둘 다 선택하지 않은 팀을 응원하니까요.
 
-094. GRINGO: Qué frase linda, don Rafael. Eu mando os detalhes do voo por um canal seguro amanhã. Hasta pronto, e não esqueça de levar apetite, que a parrilla aqui não perdoa quem come pouco.
-     구스타부: 멋진 말이네요, 하파에우 선생님. 내일 안전한 경로로 비행 정보를 보내겠습니다. 곧 뵙죠, 식욕을 가져오세요, 여기 파리야는 적게 먹는 사람을 용서하지 않아요.
+094. GRINGO: Qué frase linda, don Caio. Eu mando os detalhes do voo por um canal seguro amanhã. Hasta pronto, e não esqueça de levar apetite, que a parrilla aqui não perdoa quem come pouco.
+     구스타부: 멋진 말이네요, 카이우 선생님. 내일 안전한 경로로 비행 정보를 보내겠습니다. 곧 뵙죠, 식욕을 가져오세요, 여기 파리야는 적게 먹는 사람을 용서하지 않아요.
 
 ### 장면 8 — 루안다, 호텔 방 — 밤 8시 (두 번째 시간창에 예정에 없던 전화가 걸려 온다)
 
 095. KAIO: Boa noite, doutor Tadeu. O pessoal do depósito mandou lembranças, e eu só ligo pra dizer que o jantar foi bom, nada de novo.
      카이우: 안녕하세요, 타데우 박사님. 창고 사람들이 안부를 전했고, 저녁이 좋았다는 말씀만 드리려 전화했어요, 새 일은 없습니다.
 
-096. VAMPIRO: Boa noite, doutor Rafael. Quem fala aqui não é o doutor Tadeu, seja lá quem ele for. Aqui é o Valdemar Cruz, e eu acho que o senhor discou o número errado.
-     발데마르: 안녕하세요, 하파에우 박사님. 말씀하시는 쪽은 타데우 박사가 아니고, 그가 누구든 말이죠. 발데마르 크루스입니다, 번호를 잘못 거신 것 같군요.
+096. VAMPIRO: Boa noite, doutor Caio. Quem fala aqui não é o doutor Tadeu, seja lá quem ele for. Aqui é o Valdemar Cruz, e eu acho que o senhor discou o número errado.
+     발데마르: 안녕하세요, 카이우 박사님. 말씀하시는 쪽은 타데우 박사가 아니고, 그가 누구든 말이죠. 발데마르 크루스입니다, 번호를 잘못 거신 것 같군요.
 
 097. KAIO: Senhor Valdemar, que surpresa agradável. Eu devo ter confundido os números, esses aparelhos descartáveis parecem todos iguais. O senhor está bem? A voz está diferente.
      카이우: 발데마르 씨, 반가운 놀람이군요. 번호를 헷갈렸나 봐요, 이 일회용 기기들은 다 똑같아 보여서요. 괜찮으세요? 목소리가 달라 보입니다.
@@ -348,8 +348,8 @@
 103. KAIO: O meu chefe é um homem difícil, senhor Valdemar, e cada minuto que eu gasto no telefone com ele custa uma bronca. Quatro minutos é o que eu aguento. O senhor devia ter um assim.
      카이우: 제 상사는 까다로운 분이라 통화 일 분마다 꾸중을 듣습니다. 4분이 제가 견딜 한계예요. 당신도 그런 분이 계시면 좋을 텐데요.
 
-104. VAMPIRO: Eu tenho. E ele me paga pra desconfiar de gente simpática. Boa noite, doutor Rafael. Nos vemos em Buenos Aires. E se eu fosse o senhor, trocaria o aparelho antes do amanhecer.
-     발데마르: 있죠. 그리고 그는 친절한 사람을 의심하라고 제게 돈을 줍니다. 안녕히 주무세요, 하파에우 박사님. 부에노스아이레스에서 봅시다. 제가 당신이라면 동틀 전에 기기를 바꾸겠어요.
+104. VAMPIRO: Eu tenho. E ele me paga pra desconfiar de gente simpática. Boa noite, doutor Caio. Nos vemos em Buenos Aires. E se eu fosse o senhor, trocaria o aparelho antes do amanhecer.
+     발데마르: 있죠. 그리고 그는 친절한 사람을 의심하라고 제게 돈을 줍니다. 안녕히 주무세요, 카이우 박사님. 부에노스아이레스에서 봅시다. 제가 당신이라면 동틀 전에 기기를 바꾸겠어요.
 
 105. KAIO: Boa noite, senhor Valdemar. Eu troco sim, os aparelhos baratos quebram rápido. Desculpe a confusão, e o pessoal do depósito mandou lembranças pro senhor também.
      카이우: 안녕히 주무세요, 발데마르 씨. 바꾸죠, 싼 기기는 금방 망가지니까요. 혼선 죄송합니다, 창고 사람들이 당신께도 안부를 전했어요.

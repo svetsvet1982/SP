@@ -2,7 +2,7 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 리야드의 호텔 로비·회의실·식당, 카이우의 호텔 방 · 시점/날짜: 6부 3막 시작, 계약 서명 전날과 당일
-> - 등장인물: KAIO, JÚLIA, EDUARDO LACERDA(Construtora Alvorada 대표단장, 56세), KARIM AL-NASSER(리야드 사업가, 50세), SAMIRA(통역사, 35세, 신규 단역), NEIDE, BRUNO, TADEU, HELENA
+> - 등장인물: KAIO, JÚLIA, EDUARDO LACERDA(Construtora Alvorada 대표단장, 56세), KARIM AL-NASSER(리야드 사업가, 50세), SAMIRA TANNUS(통역사, 36세, 11화에서 이미 만남), NEIDE, BRUNO, TADEU, HELENA
 > - 난이도: B1~B2 · 첩보 기술: 유도 대화(elicitação) — 직접 묻지 않고 상대가 스스로 말하게 만드는 대화 기법, 그리고 기억에 의존한 사후 복기 · 일상 대화 장면: 장면 4, 네이지 부인과의 전화(구어체 리듬·축구·음식)와 장면 6의 저녁 식사 유머
 > - 말투·방언 포인트: 카이우는 카리오카(caraca, pô, tá ligado), 줄리아는 고이아니아 출신의 또박또박한 말투, 사미라는 레바논계 브라질인 통역사로 영어·아랍어·포르투갈어를 오가며 표준 PT-BR. 카림은 영어로 말하며 [em inglês] 표기, 사미라가 포르투갈어로 옮긴다.
 
@@ -31,8 +31,8 @@
 002. JÚLIA: Entendi, mas confesso que estou com o estômago embrulhado. Até semana passada eu só olhava planilha em Brasília, e hoje vou sentar na mesma mesa do Karim Al-Nasser.
      줄리아: 알겠어요, 근데 솔직히 속이 울렁거려요. 지난주까지만 해도 브라질리아에서 스프레드시트만 봤는데, 오늘은 카림 알나세르와 같은 테이블에 앉는다니요.
 
-003. KAIO: É normal, todo mundo passa por isso. Quando o Marcos Veloso trouxe as notas da Pilar Engenharia, você também achou que não ia dar conta, e olha onde a gente chegou.
-     카이우: 정상이야, 다들 겪는 일이지. 마르쿠스 벨로주가 필라르 엔지니어링 송장을 가져왔을 때도 넌 못 해낼 거라고 생각했는데, 지금 우리가 어디까지 왔는지 봐.
+003. KAIO: É normal, todo mundo passa por isso. Quando o Marcos Veloso trouxe as notas da Pilar Engenharia, você também achou que não ia dar conta, e olha onde a gente chegou. E o Marcos está bem: depois do susto do Parque da Cidade, a PF o achou com o celular sem bateria, e a Helena o convenceu a voltar pra casa com o Bruno de olho.
+     카이우: 정상이야, 다들 겪는 일이지. 마르쿠스 벨로주가 필라르 엔지니어링 송장을 가져왔을 때도 넌 못 해낼 거라고 생각했는데, 지금 우리가 어디까지 왔는지 봐. 그리고 마르쿠스는 괜찮아. 시다지 공원 소동 뒤에 연방경찰이 배터리 나간 휴대폰을 든 그를 찾았고, 엘레나가 브루누를 붙여 집으로 돌려보냈어.
 
 004. JÚLIA: Verdade. Aquelas notas de consultoria com valor redondo e sem nenhum relatório anexado fecharam o quebra-cabeça. Agora falta ver o dinheiro nascendo aqui, deste lado do mundo.
      줄리아: 맞아요. 금액은 딱 떨어지는데 보고서는 하나도 첨부되지 않은 그 컨설팅 송장들이 퍼즐을 맞춰 줬죠. 이제 이 돈이 세계 반대편인 여기서 생겨나는 걸 봐야 해요.
@@ -288,7 +288,7 @@
 086. SAMIRA: Eu também vou, preciso revisar o glossário jurídico. Boa noite a todos, e senhor Kaio, da próxima vez conte aquela piada do cartório, que eu acho que traduz bem para o árabe.
      사미라: 저도 갈게요, 법률 용어집을 복습해야 해서요. 모두 안녕히 주무세요. 카이우 씨, 다음엔 그 등기소 농담을 해 주세요, 아랍어로 잘 번역될 것 같아서요.
 
-### 장면 7 — 카이우의 호텔 방, 밤 10시 40분 (종이 없이, 기억으로 하루를 복원하는 훈련)
+### 장면 7 — 카이우의 호텔 방, 밤 10시 40분 (유도 대화에서 들은 말을 종이 없이 정리해 둔다)
 087. KAIO: Júlia, entra e fecha a porta. Senta aí e pega essa garrafa de água, porque a gente vai fazer o exercício mais chato e mais importante de qualquer missão: reconstruir o dia de cabeça.
      카이우: 줄리아, 들어와서 문 닫아. 거기 앉고 물병 잡아, 어떤 임무에서든 가장 지루하고 가장 중요한 연습을 할 거야. 하루를 머릿속에서 복원하는 거지.
 
@@ -402,8 +402,8 @@
 123. SAMIRA: Combinado. Mas, por favor, não deixe o senhor Lacerda desconfiar. Em Riad, quando alguém tenta puxar o tapete de um contrato, o tapete costuma ser a única coisa que sobra inteira.
      사미라: 그러죠. 하지만 라세르다 씨가 눈치채지 않게 해 주세요. 리야드에서 누가 계약의 판을 뒤집으면, 멀쩡히 남는 건 대개 깔개 하나뿐이거든요.
 
-124. KAIO: Fique tranquila. Obrigado por confiar numa pessoa que você conheceu há dois dias, é mais confiança do que eu mereço. Agora vou atender uma ligação de Brasília, que está tocando.
-     카이우: 안심하세요. 이틀 전에 만난 사람을 믿어 주셔서 고맙습니다, 제가 받을 자격 이상의 신뢰예요. 이제 울리고 있는 브라질리아 전화를 받겠습니다.
+124. KAIO: Fique tranquila. Obrigado por confiar numa pessoa que você conheceu há poucas semanas, é mais confiança do que eu mereço. Agora vou atender uma ligação de Brasília, que está tocando.
+     카이우: 안심하세요. 몇 주 전에 만난 사람을 믿어 주셔서 고맙습니다, 제가 받을 자격 이상의 신뢰예요. 이제 울리고 있는 브라질리아 전화를 받겠습니다.
 
 125. HELENA: Kaio, aqui é a Helena. Uai, a linha está boa, mas a minha paciência não. Preciso de um relatório objetivo, sem enfeite e sem piada, dentro de cinco minutos.
      엘레나: 카이우, 엘레나야. 어머나, 회선은 좋은데 내 인내심은 아니구나. 장식도 농담도 없는 간결한 보고가 5분 안에 필요해.

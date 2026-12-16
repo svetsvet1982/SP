@@ -3,22 +3,22 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 볼리비아 산타크루스 데 라 시에라(공항, 호텔, 식당, 임대 사무실, 밤거리) · 시점/날짜: 7부 2막 중반, 보고타 만남 사흘 뒤 목요일 전후
 > - 등장인물: KAIO MENDONÇA(위장 신분: 곡물 물류 컨설턴트 ROGÉRIO TAVARES), TADEU BARROS, HELENA DUARTE(전화), WILMER CHOQUE, 식당 종업원 DONA ROSÁRIO(단역), 식당 손님 SEU NANDO(단역), CAMILA RESTREPO(메시지로만), 언급: ÍCARO LEMOS, INSPETORA TERESA SALGUEIRO(마지막 장면에서 이름만)
-> - 난이도: B2(방언 대비 장면 포함) · 첩보 기술: 서류 위조 판별 — 종이·서체·도장·일련번호·날짜·연료와 비행시간 같은 내용의 논리 일관성을 겹쳐 확인해 가짜 서류를 가려내는 절차 · 일상 대화 장면: 장면 3, 점심 식당에서의 축구 논쟁과 종교 일화(축구/종교, 존중하는 톤)
+> - 난이도: B2(방언 대비 장면 포함) · 첩보 기술: 증거 보관 기록(cadeia de custódia) — 서류를 만지기 전에 보관 기록 카드를 열어 인수 시각·상태를 적고, 규격 사진과 파일 서명값을 남기고, 봉인 서명과 인계 영수증으로 증거의 흐름을 끊김 없이 증명하는 절차 · 일상 대화 장면: 장면 3, 점심 식당에서의 축구 논쟁과 종교 일화(축구/종교, 존중하는 톤)
 > - 말투·방언 포인트: 볼리비아 동부(캄바) 화자 WILMER는 남부식 "vos"(보스) 호칭과 "nomás", "pues"를 쓰며 일할 때 브라질 사람들과 어울려 포르투갈어를 어느 정도 한다. 고지대 출신은 "colla", 저지대 출신은 "camba"라고 부른다는 설명이 나온다. 스페인 "guay", 콜롬비아 "chévere", 볼리비아 "bacán"(일부) 대비. 카이우는 리우식, 타데우는 페르남부쿠식.
 
 ## 핵심 표현
 - **plano de voo** — 비행 계획서
 - **carta de porte** — 화물 운송장(화물 인도 서류)
 - **de fachada** — 껍데기뿐인, 위장용의(de fachada 회사)
-- **bater com** — ~와 일치하다, 맞아떨어지다
+- **ficha de custódia** — (첩보) 증거 보관 기록 카드
 - **papelada** — 서류 뭉치, 서류 일
 - **carimbo** — 도장, 소인
 - **marca-d'água** — 워터마크
-- **fazer questão** — 꼭 ~하려고 하다, 고집하다
+- **selo** — 봉인, 봉인 도장
 - **nomás** — 그냥, 편히(볼리비아·중남미 스페인어, "senta nomás"처럼 말끝에 붙임)
 - **não é à toa** — 괜히 그런 게 아니다
 - **a conta não fecha** — 계산이 안 맞는다
-- **torcer por** — ~를 응원하다
+- **assinatura digital** — 파일의 변조 여부를 보여 주는 지문 같은 값
 
 ## 대본
 
@@ -87,8 +87,8 @@
 021. HELENA: Boa observação. Falso é feito pra enganar, malfeito é feito com pressa. Os dois enganam, mas só o primeiro tem dono.
      엘레나: 좋은 지적이에요. 가짜는 속이려고 만들고, 엉터리는 서두르다가 만들어요. 둘 다 속이지만 주인이 있는 건 앞의 것뿐이죠.
 
-022. TADEU: E eu tô mandando pro seu celular uma lista curta: papel, tinta, fonte, carimbo, numeração, data e lógica interna. Sete itens, que a gente confere um por um, sem pular nenhum.
-     타데우: 네 휴대폰에 짧은 목록을 보내는 중이야. 종이, 잉크, 서체, 도장, 번호, 날짜, 내부 논리. 일곱 항목을 하나씩 건너뛰지 않고 확인하는 거야.
+022. TADEU: E eu tô mandando pro seu celular o modelo da ficha de custódia: quem entregou, quem recebeu, hora, estado do papel, número do selo, lugar de guarda e assinatura. Sete campos, que a gente preenche um por um, sem pular nenhum.
+     타데우: 네 휴대폰에 보관 기록 카드 양식을 보내는 중이야. 넘긴 사람, 받은 사람, 시각, 종이 상태, 봉인 번호, 보관 장소, 서명. 일곱 칸을 하나씩 건너뛰지 않고 채우는 거야.
 
 023. KAIO: Ótimo, eu gosto de lista. Quem faz lista não esquece a chave, e quem esquece a chave perde a casa.
      카이우: 좋네, 난 목록이 좋아. 목록을 만드는 사람은 열쇠를 안 까먹고, 열쇠를 까먹는 사람은 집을 잃으니까.
@@ -228,59 +228,59 @@
 067. WILMER: Quatro. Eu guardei escondido, um por mês, como quem junta moeda. Os originais eu devolvo ao chefe, mas sempre fico com uma cópia que só eu sei onde está, e hoje eu trouxe essas pra você ver.
      윌메르: 네 장이요. 매달 하나씩 동전 모으듯 몰래 보관했어요. 원본은 두목에게 돌려주지만, 나만 아는 곳에 사본은 늘 남겨 둬요. 오늘은 당신이 보도록 이걸 가져왔어요.
 
-### 장면 6 — 같은 사무실, 오후 5시 (서류를 일곱 항목으로 대조하다)
-068. KAIO: Antes de olhar, eu só peço licença pra usar a minha lupa e uma lanterna pequena. Papel mostra mais coisa com luz de lado do que com luz de frente.
-     카이우: 보기 전에 돋보기와 작은 손전등을 써도 될까요. 종이는 정면 빛보다 옆에서 비출 때 더 많은 걸 보여 주거든요.
+### 장면 6 — 같은 사무실, 오후 5시 (증거 보관 기록: 문서를 촬영하고 봉인하고 인계 기록을 쓰다)
+068. KAIO: Antes de tocar em qualquer folha, eu preciso da sua licença pra abrir um registro. Eu chamo de ficha de custódia: quem entregou, quem recebeu, a hora, o estado do papel e o lugar onde ele fica guardado. Papel sem ficha vira conversa, e conversa não serve de prova.
+     카이우: 어느 서류든 만지기 전에 기록을 시작해도 되는지 허락이 필요해요. 저는 보관 기록 카드라고 불러요. 누가 넘겼고 누가 받았는지, 시각, 종이 상태, 보관 장소요. 카드 없는 서류는 말이 되고, 말은 증거가 안 돼요.
 
 069. WILMER: À vontade, nomás. Você tem mão de relojoeiro, e não é à toa que a Camila confia em você, ela só confia em quem tem paciência.
-     윌메르: 편히 하세요. 시계공 같은 손이네요. 카밀라가 당신을 믿는 게 괜한 건 아니죠, 인내심 있는 사람만 믿으니까요.
+     윌메르: 편하게 하세요, nomás. 당신은 시계공 손을 가졌네요. 카밀라가 당신을 믿는 게 괜한 일이 아니에요, 그녀는 인내심 있는 사람만 믿거든요.
 
-070. KAIO: Primeiro item, o papel. Este aqui de abril tem uma marca-d'água clara, uma espécie de escudo, se eu inclinar contra a luz. O de maio, não tem nada, é liso demais, e parece papel de impressora comum.
-     카이우: 첫 번째 항목은 종이예요. 4월 건은 빛을 기울이면 방패 같은 선명한 워터마크가 있어요. 5월 건은 아무것도 없고 너무 매끈해서 일반 프린터 용지 같아요.
+070. KAIO: Primeira linha da ficha: quatro páginas, abril, maio e duas de junho, recebidas das suas mãos hoje às dezessete horas e três minutos. Eu uso luvas e só seguro pelas bordas, e eu peço que você conte comigo o que cada folha tem, sem comentar o que acha.
+     카이우: 카드 첫 줄입니다. 4월, 5월, 6월 두 장, 총 네 쪽을 오늘 17시 3분에 당신 손에서 받았어요. 장갑을 끼고 가장자리만 잡을 테니, 각 장에 뭐가 있는지 의견 없이 함께 세어 주세요.
 
-071. WILMER: O de maio foi o primeiro que chegou em cima da hora. Eu achei estranho, mas pensei que fosse o escritório sem papel bom.
-     윌메르: 5월 건이 처음으로 직전에 도착한 거였어요. 이상했지만 사무실에 좋은 종이가 없나 보다 생각했죠.
+071. WILMER: Quatro folhas, sem dobra nova, com a marca de café na de abril. Isso fui eu, num voo de madrugada, e eu quero que fique escrito pra ninguém dizer depois que foi o senhor.
+     윌메르: 네 장, 새 접힌 자국 없고 4월 장에는 커피 자국이 있어요. 그건 제가 새벽 비행 중에 낸 거니, 나중에 당신이 그랬다고 하지 않게 적어 주세요.
 
-072. KAIO: Pode ser, mas anota. Segundo item, a tinta. O carimbo de abril tem a tinta mais funda, entrou no papel, e o de maio parece pousado em cima, com uma bordinha brilhante, que sugere impressão a laser e não carimbo de verdade.
-     카이우: 그럴 수도 있지만 적어 두세요. 두 번째 항목은 잉크예요. 4월 도장은 잉크가 깊어서 종이에 스며들었고, 5월 건은 윗면에 얹힌 듯 가장자리가 반짝여서 진짜 도장이 아니라 레이저 인쇄 같아요.
+072. KAIO: Anotado: mancha de café na folha de abril, canto inferior direito, antiga. Agora a foto: cada folha sobre fundo cinza, com uma régua ao lado e a hora no visor, frente e verso, com luz de lado. Quem olhar a foto daqui a um ano tem que ver o papel como ele está agora.
+     카이우: 적었어요. 4월 장 오른쪽 아래, 오래된 커피 자국. 이제 사진이에요. 장마다 회색 바탕 위에 옆에 자를 두고 화면에 시각을 띄워 앞뒤를 옆 조명으로 찍어요. 1년 뒤에 사진을 보는 사람도 지금 상태 그대로 종이를 봐야 하니까요.
 
-073. WILMER: Ah, eu não tinha reparado. O carimbo é do órgão regulador de aviação, ou deveria ser. Só que o de maio tem a estrela torta, vê?
-     윌메르: 아, 눈치채지 못했네요. 도장은 항공 규제 기관 건데, 그래야 하는데요. 5월 건은 별이 비뚤어졌어요, 보여요?
+073. WILMER: Isso é mais cuidado do que o meu mecânico tem com um motor. E a máquina, o aparelho, ele não guarda cópia em lugar nenhum?
+     윌메르: 제 정비공이 엔진에 쏟는 것보다 더 신경을 쓰네요. 그리고 그 기기는 어디에도 사본을 저장하지 않나요?
 
-074. KAIO: Vejo. Terceiro item, a fonte. Os números dos dois primeiros são todos da mesma família de letras, só que no de junho o sete tem um traço mais fino, como se tivesse sido digitado depois, por cima de outro número apagado.
-     카이우: 보여요. 세 번째 항목은 서체예요. 앞의 두 장 숫자는 모두 같은 서체인데, 6월 건의 7은 선이 더 가늘어서 지운 숫자 위에 나중에 입력한 것 같아요.
+074. KAIO: Não guarda na nuvem. As imagens vão pra um cartão, e o cartão ganha um número de série que eu escrevo na ficha. Depois o Tadeu calcula uma assinatura digital de cada arquivo, uma espécie de impressão digital do arquivo, e se um pixel mudar, a assinatura muda.
+     카이우: 클라우드에 저장하지 않아요. 이미지는 카드로 가고 카드에는 일련번호를 붙여 카드에 적어요. 그다음 타데우가 파일마다 디지털 서명, 파일의 지문 같은 값을 계산하는데, 픽셀 하나만 바뀌어도 값이 바뀌어요.
 
-075. WILMER: Esse sete é a minha hora de decolagem. Eu decolei às duas e dez, mas aqui diz quatro e dez, ou seja, duas horas depois.
-     윌메르: 그 7이 제 이륙 시각이에요. 나는 두 시 십 분에 떴는데 여기는 네 시 십 분이라고 되어 있어요, 두 시간 뒤죠.
+075. WILMER: Então se alguém mexer na foto depois, a impressão digital denuncia. Isso eu entendo, é igual ao número do motor no certificado de aeronavegabilidade.
+     윌메르: 그러니까 누가 나중에 사진을 건드리면 지문이 고발하는 거네요. 이해해요, 감항증명서의 엔진 번호와 같은 거예요.
 
-076. KAIO: Então alguém precisava que o voo tivesse saído mais tarde no papel. Quarto item, a numeração. Os formulários têm série contínua. O de abril é quarenta e um mil e vinte, o de maio quarenta e um mil e trinta e cinco, o de junho quarenta e um mil e vinte de novo.
-     카이우: 그럼 누군가 서류상으로는 비행이 더 늦게 출발한 걸로 해야 했던 거네요. 네 번째 항목은 번호예요. 서식은 연속 번호인데 4월은 41,020, 5월은 41,035, 6월은 다시 41,020이에요.
+076. KAIO: Exatamente. Agora uma coisa que eu anoto só como observação, sem laudo: a folha de maio não tem marca-d'água, o número do formulário de junho repete o de abril, e o sete da hora de decolagem parece mais fino. Eu não declaro falsificação, eu registro o que vejo, e quem tem laboratório conclui.
+     카이우: 그렇죠. 이제 감정서 없이 관찰로만 적는 것인데, 5월 장에는 워터마크가 없고 6월 양식 번호가 4월과 같고 이륙 시각의 7이 더 가늘어 보여요. 위조라고 선언하지 않고 보이는 걸 기록하며 결론은 실험실이 내리죠.
 
-077. WILMER: Repetido? Como pode ter dois formulários com o mesmo número em meses diferentes?
-     윌메르: 반복이라고요? 다른 달에 같은 번호의 서식이 두 개일 수 있나요?
+077. WILMER: Então eu digo o que eu vi e o senhor escreve o que o senhor vê. Eu decolei às duas e dez, e o papel diz quatro e dez. Isso eu assino, se quiser.
+     윌메르: 그럼 저는 제가 본 걸 말하고 당신은 당신이 보는 걸 적는 거네요. 저는 2시 10분에 이륙했고 서류에는 4시 10분이라고 돼 있어요. 원하면 이건 서명할게요.
 
-078. KAIO: Não pode, a não ser que alguém copiou o número do modelo antigo e usou como molde. Isso é preguiça de falsificador, e a preguiça deixa rastro. Quinto item, a data. O formato é dia, mês e ano, só que no de junho o mês vem primeiro, como no inglês.
-     카이우: 불가능해요, 누군가 옛 서식 번호를 틀로 베끼지 않았다면요. 위조범의 게으름이고, 게으름은 흔적을 남기죠. 다섯 번째 항목은 날짜예요. 형식이 일, 월, 연인데 6월 건은 월이 먼저 와요, 영어식으로요.
+078. KAIO: Quero sim, em folha separada: declaração sua, com data, hora e o lugar em que você está falando. E sem eu ditar uma palavra, porque depoimento ditado vira roteiro, e roteiro não aguenta uma pergunta de advogado.
+     카이우: 원해요, 별지에 당신 진술로요. 날짜, 시각, 말하는 장소를 쓰고요. 제가 한 단어도 불러 주지 않아야 해요. 불러 준 진술은 대본이 되고 대본은 변호사의 질문 하나를 못 견디니까요.
 
-079. WILMER: Isso é coisa de computador gringo. A minha cidade nunca escreveu a data assim. O despachante que me entrega esses papéis tem um computador novo, de uma loja de fora.
-     윌메르: 외국 컴퓨터 짓이에요. 내 도시는 날짜를 그렇게 쓴 적이 없어요. 이 서류를 건네주는 통관 대리인은 외국 가게에서 산 새 컴퓨터가 있어요.
+079. WILMER: Escrevi. Dois parágrafos, e um erro de ortografia que eu deixei, porque assim fica claro que fui eu. A minha assinatura vai embaixo, e a data, no formato do meu país, o dia primeiro.
+     윌메르: 썼어요. 두 단락이고, 제가 쓴 게 분명하도록 맞춤법 오류 하나는 그대로 뒀어요. 서명은 아래에, 날짜는 제 나라 방식으로 일이 먼저예요.
 
-080. KAIO: Interessante. Sexto item, a assinatura. Em abril a caneta apertou o papel, dá pra sentir o relevo com a unha. Em junho, a assinatura é perfeitamente lisa, sem pressão, como se tivesse sido impressa.
-     카이우: 흥미롭네요. 여섯 번째 항목은 서명이에요. 4월은 펜이 종이를 눌러서 손톱으로 요철이 느껴져요. 6월은 서명이 완전히 매끈하고 압력이 없어서 인쇄한 것 같아요.
+080. KAIO: Perfeito, esse erro é a melhor testemunha do mundo. Agora o envelope: eu ponho as quatro folhas e a declaração num envelope pardo, fecho, passo fita por cima da aba, e nós dois assinamos atravessando a fita. Se alguém abrir, a assinatura quebra.
+     카이우: 완벽해요, 그 오류가 세상에서 가장 좋은 증인이에요. 이제 봉투예요. 네 쪽과 진술서를 갈색 봉투에 넣고 닫고 덮개 위로 테이프를 붙인 뒤 우리 둘이 테이프를 가로질러 서명해요. 누가 열면 서명이 끊어져요.
 
-081. WILMER: Estou ficando enjoado. Eu voei com esses papéis na bolsa, e aquilo que eu achava que era meu escudo era só um pedaço de pano.
-     윌메르: 속이 메스꺼워지네요. 이 서류를 가방에 넣고 비행했는데 방패인 줄 알았던 게 그냥 천 조각이었어요.
+081. WILMER: Assinado, no meio da fita, uma letra que parece uma cobra bêbada. Eu nunca assinei nada com tanta seriedade, nem o contrato de aluguel.
+     윌메르: 테이프 한가운데 서명했어요, 술 취한 뱀 같은 글씨죠. 임대 계약서에도 이렇게 진지하게 서명한 적은 없어요.
 
-082. KAIO: Calma, nem tudo é pior do que parecia. O sétimo item é a lógica interna, e é o mais importante. O plano diz que o voo dura quatro horas, mas o combustível declarado dá três horas de autonomia. Se eu acredito no papel, o avião caiu no meio do caminho.
-     카이우: 진정하세요, 다 보이는 것보다 나쁜 건 아니에요. 일곱 번째 항목은 내부 논리이고 가장 중요해요. 계획서는 비행이 네 시간이라는데 신고된 연료는 세 시간 항속이에요. 서류를 믿으면 비행기는 도중에 추락한 거죠.
+082. KAIO: Última linha da ficha: envelope selado às dezessete e quarenta, duas assinaturas, número do selo, e quem fica com ele. Eu proponho que fique comigo até a Helena decidir o cofre, e que você receba uma cópia do recibo, pra saber que eu não vou sumir com a sua prova.
+     카이우: 카드의 마지막 줄입니다. 17시 40분 봉인, 서명 둘, 봉인 번호, 그리고 누가 보관하는지요. 엘레나가 금고를 정할 때까지 제가 보관하고 당신은 제가 증거를 가지고 사라지지 않는다는 걸 알도록 영수증 사본을 받는 걸 제안해요.
 
-083. WILMER: É exatamente isso que eu falei pra mim mesmo na noite que eu vi isso. Alguém quer que o papel diga que eu me perdi num lugar onde eu nunca estive.
-     윌메르: 그걸 본 날 밤 제가 속으로 한 말이 정확히 그거예요. 누군가 내가 가 본 적 없는 곳에서 사라졌다고 서류에 적히길 바라는 거죠.
+083. WILMER: Aceito. É a primeira vez que um papel me dá mais segurança do que medo. Eu levo o recibo escondido na sola do sapato, que é onde eu guardo as coisas que importam.
+     윌메르: 받아들여요. 종이가 저에게 두려움보다 안심을 주는 건 처음이에요. 영수증은 신발 밑창에 숨겨 가져가겠어요, 중요한 걸 두는 곳이거든요.
 
-084. KAIO: Vamos devagar. Eu vou fotografar as quatro páginas com este aparelho, que não guarda cópia na nuvem, e devolver tudo a você. E peço que não leve de volta pra casa. Esconde num lugar que ninguém conheça.
-     카이우: 천천히 가죠. 이 기기로 네 장을 모두 찍을 건데, 클라우드에 사본이 남지 않는 기기예요. 그리고 전부 돌려드리겠습니다. 집으로 다시 가져가지 말고 아무도 모르는 곳에 숨기세요.
+084. KAIO: Boa escolha, mas sola de sapato molha, então dobra em plástico. Agora eu mando as fotos pro Tadeu por um canal que nem a Helena conhece o nome, e peço que ele confira a assinatura de cada arquivo contra a minha ficha.
+     카이우: 좋은 선택이지만 신발 밑창은 젖으니 비닐에 접어 넣어요. 이제 사진을 엘레나도 이름을 모르는 채널로 타데우에게 보내고, 각 파일의 서명을 제 카드와 대조해 달라고 할게요.
 
-### 장면 7 — 같은 사무실, 오후 6시 (타데우의 원격 대조)
+### 장면 7 — 같은 사무실, 오후 6시 (타데우의 원격 대조와 기록 확인)
 085. TADEU: Kaio, recebi as fotos e tô olhando agora. Pra quem tá vendo de longe, deixa eu confirmar o que você acha: o número repetido é de abril e de junho, e o de junho é o falso, certo?
      타데우: 카이우, 사진 받아서 지금 보고 있어. 멀리서 보는 사람으로서 네 생각을 확인할게. 반복된 번호는 4월과 6월이고 6월 건이 가짜 맞지?
 
@@ -441,5 +441,5 @@
      카이우: 좋은 질문이야, 타데우. 테레자가 답을 알면 좋겠어. 모르면 우리가 알아낼 거야. 오늘 배웠잖아, 서류는 거짓말하지만 제대로 대조한 숫자는 결국 진실을 말한다는 걸.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 서류 판별 7항목(종이·잉크·서체·도장/번호·날짜·서명·내부 논리). 콧수염 남자가 카이우의 방문을 윌메르보다 먼저 알았다는 정보 누출 정황(출처 미상: 카밀라의 친구, 아군 구조 모두 가능). 이카루 번호는 "깨끗하다"로 결론 났으나 카이우가 근거 없는 의심을 부끄러워하는 정서로 처리됨. 윌메르 노트의 "Cabo Verde, Lisboa, 날짜, 거리, Rosa". 정원사(o Jardineiro)와 "옛집".
+- 복선: 증거 보관 기록 7칸(넘긴 사람·받은 사람·시각·종이 상태·봉인 번호·보관 장소·서명)과 서류의 이상 징후 관찰 기록. 콧수염 남자가 카이우의 방문을 윌메르보다 먼저 알았다는 정보 누출 정황(출처 미상: 카밀라의 친구, 아군 구조 모두 가능). 이카루 번호는 "깨끗하다"로 결론 났으나 카이우가 근거 없는 의심을 부끄러워하는 정서로 처리됨. 윌메르 노트의 "Cabo Verde, Lisboa, 날짜, 거리, Rosa". 정원사(o Jardineiro)와 "옛집".
 - 다음 화로 이어지는 끈: 이틀 뒤 리스본행, 테레자 살게이루 경감과의 만남, 목요일 항구 구역 주소, 윌메르의 안전 확보(카밀라가 동행). 통신 보안 문제로 연결.

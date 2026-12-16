@@ -177,8 +177,8 @@
 
 ### 장면 4 — 루안다, 창고형 사무실 건너편 공중전화 — 오후 (이레니가 시간창에 맞춰 결심을 알린다)
 
-050. IRENE: Senhor Rafael, eu tenho quatro minutos, então não vou perder tempo. O Valdemar adiantou a data: o embarque dos homens é amanhã às cinco da manhã, num hangar particular, e eu fui avisada há uma hora.
-     이레니: 하파에우 씨, 4분밖에 없어서 시간 낭비 안 할게요. 발데마르가 날짜를 앞당겼어요. 인원 탑승은 내일 새벽 5시 개인 격납고에서이고 한 시간 전에 통보받았어요.
+050. IRENE: Senhor Caio, eu tenho quatro minutos, então não vou perder tempo. O Valdemar adiantou a data: o embarque dos homens é amanhã às cinco da manhã, num hangar particular, e eu fui avisada há uma hora.
+     이레니: 카이우 씨, 4분밖에 없어서 시간 낭비 안 할게요. 발데마르가 날짜를 앞당겼어요. 인원 탑승은 내일 새벽 5시 개인 격납고에서이고 한 시간 전에 통보받았어요.
 
 051. KAIO: Entendi, doutora. Quantos homens vão embarcar, e quantos kits médicos vão junto? Eu preciso desses números pra conferir contra o que o Tadeu tem de transferência.
      카이우: 알겠어요, 박사님. 몇 명이 타고 의료 키트는 몇 개가 가나요? 타데우가 가진 이체 자료와 대조하려면 숫자가 필요해요.
@@ -207,8 +207,8 @@
 059. KAIO: Isso é ouro, doutora. Agora desligue, quebre o aparelho, e vá com o Mateus. A senhora fez a coisa certa, mesmo que agora ninguém esteja batendo palma.
      카이우: 금이에요, 박사님. 이제 끊고 기기를 부수고 마테우스와 가세요. 지금은 아무도 박수 치지 않아도 옳은 일을 하셨어요.
 
-060. IRENE: Obrigada. Eu só queria ter feito isso vinte anos atrás. Boa sorte, senhor Rafael, ou como quer que o senhor se chame de verdade. Que Deus guarde a todos nós.
-     이레니: 고마워요. 이십 년 전에 했어야 했는데요. 행운을 빌어요, 하파에우 씨, 진짜 이름이 뭐든. 하느님이 우리 모두를 지켜 주시길.
+060. IRENE: Obrigada. Eu só queria ter feito isso vinte anos atrás. Boa sorte, senhor Caio, ou como quer que o senhor se chame de verdade. Que Deus guarde a todos nós.
+     이레니: 고마워요. 이십 년 전에 했어야 했는데요. 행운을 빌어요, 카이우 씨, 진짜 이름이 뭐든. 하느님이 우리 모두를 지켜 주시길.
 
 ### 장면 5 — 브라질리아, ABIN 보안실 — 오후 (감정 결과를 기다리며 엘레나가 PF 연락 담당 델레가두와 통화한다)
 
@@ -326,8 +326,8 @@
 
 ### 장면 8 — 루안다, 구공항 남쪽 도로 — 새벽 (마테우스가 시간창에 맞춰 상황을 알린다)
 
-097. MATEUS: Senhor Rafael, é o Mateus. Eu falo da estrada do sul, de dentro de um carro parado. A polícia local chegou ao hangar às quatro e meia, com um mandado de vistoria de rotina, e os homens do Valdemar não souberam o que fazer.
-     마테우스: 하파에우 씨, 마테우스입니다. 남쪽 도로, 정차한 차 안에서 말합니다. 현지 경찰이 4시 반에 정기 점검 영장을 들고 격납고에 도착했는데 발데마르 사람들이 어쩔 줄 몰랐어요.
+097. MATEUS: Senhor Caio, é o Mateus. Eu falo da estrada do sul, de dentro de um carro parado. A polícia local chegou ao hangar às quatro e meia, com um mandado de vistoria de rotina, e os homens do Valdemar não souberam o que fazer.
+     마테우스: 카이우 씨, 마테우스입니다. 남쪽 도로, 정차한 차 안에서 말합니다. 현지 경찰이 4시 반에 정기 점검 영장을 들고 격납고에 도착했는데 발데마르 사람들이 어쩔 줄 몰랐어요.
 
 098. KAIO: Notícia excelente, Mateus. E o avião? Decolou? E o Valdemar, está com eles? Eu estou na sala segura, Brasília está acordada, e a chefa quer cada detalhe.
      카이우: 아주 좋은 소식이에요, 마테우스 씨. 비행기는 이륙했나요? 발데마르는 거기 있나요? 저는 안전실이고 브라질리아는 깨어 있으며 팀장님이 세부를 다 원해요.
@@ -356,8 +356,8 @@
 106. KAIO: Eu entendi, Mateus, e vou lembrar dessa frase pelo resto da vida. Agora, fique com ela, não volte pra casa por enquanto, e aguarde o contato do nosso pessoal. Muito obrigado, de coração.
      카이우: 저는 이해했어요, 마테우스 씨, 평생 그 말을 기억할 거예요. 이제 그녀와 있고 당분간 집엔 가지 마세요, 우리 쪽 연락을 기다리세요. 진심으로 고맙습니다.
 
-107. MATEUS: Eu é que agradeço, senhor Rafael, que não me deixou sozinho. Se um dia o senhor passar por Luanda de novo, eu o levo pra comer moamba de galinha sem plateia e sem pressa.
-     마테우스: 감사는 제가 드려요, 하파에우 씨, 저를 혼자 두지 않으셨어요. 언젠가 루안다에 또 오시면 관객도 서두름도 없이 닭고기 모암바를 사 드릴게요.
+107. MATEUS: Eu é que agradeço, senhor Caio, que não me deixou sozinho. Se um dia o senhor passar por Luanda de novo, eu o levo pra comer moamba de galinha sem plateia e sem pressa.
+     마테우스: 감사는 제가 드려요, 카이우 씨, 저를 혼자 두지 않으셨어요. 언젠가 루안다에 또 오시면 관객도 서두름도 없이 닭고기 모암바를 사 드릴게요.
 
 108. KAIO: Combinado, e eu pago a próxima rodada de funge. Cuide da Irene e se cuidem os dois. Estamos desligando por segurança.
      카이우: 좋아요, 다음 푼지는 제가 낼게요. 이레니를 돌보고 두 분 다 몸조심하세요. 안전을 위해 끊겠습니다.

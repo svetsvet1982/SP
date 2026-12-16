@@ -3,26 +3,26 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아 ABIN 사무실·전화 통화·시내 보행 구간·카이우의 아파트 · 시점/날짜: 1부 2막 후반부, 수요일부터 금요일 밤까지
 > - 등장인물: 카이우, 엘레나, 타데우, 마를레니 킨탕 검사(전화), 티앙 푸르타두(전화), 루이자, 이카루 레모스
-> - 난이도: A2 · 첩보 기술: 감시탐지 경로(detecção de vigilância) — 일부러 돌아가는 길에 돌아보기 좋은 지점(유리창, 모퉁이, 버스 환승)을 넣어 미행자를 가려내고, 확인되기 전에는 행동을 바꾸지 않는다 · 일상 대화 장면: 장면 5(타데우와 점심, 종교·축구 이야기), 장면 8(루이자·이카루와 저녁 식사, 구어체 농담)
+> - 난이도: A2 · 첩보 기술: 컷아웃(cutout) — 직접 연락이 위험할 때 내용을 모르는 평범한 중계인을 세워 봉한 봉투와 정해진 문장으로만 메시지를 주고받고, 노출되면 그 고리를 닫는다 · 일상 대화 장면: 장면 5(타데우와 점심, 종교·축구 이야기), 장면 8(루이자·이카루와 저녁 식사, 구어체 농담)
 > - 말투·방언 포인트: 타데우의 "oxente", "visse?", "arretado", 엘레나의 "uai", "nó", 카이우의 "caraca", "pô", "bora", "tá ligado", 이카루의 장난기 어린 구어체
 > - 참고: 이번 화부터 위협이 시작된다. 폭력은 결과와 긴장으로만 표현한다.
 
 ## 핵심 표현
-- **detecção de vigilância** — 감시탐지, 미행 여부를 확인하는 절차
-- **dar a volta no quarteirão** — 한 블록을 돌다
+- **cutout** — 컷아웃, 내용을 모르는 연락 중계인
+- **banca de revistas** — 잡지 가판대
 - **perder de vista** — 시야에서 놓치다
-- **fazendo hora** — 시간을 때우는 중 (fazer hora)
+- **elo exposto** — 노출된 고리
 - **de repente** — 갑자기, 문득
 - **sinal de alerta** — 경고 신호
 - **sem olhar para trás** — 뒤돌아보지 않고
-- **na cola** — 바짝 붙어서 (estar na cola, 미행·추적)
+- **ficar com a cabeça no lugar** — 침착함을 유지하다
 - **de olho** — 주시하는 중 (estar de olho)
 - **pisar em ovos** — 매우 조심스럽게 행동하다
 - **muda de ideia** — 생각을 바꾼다 (mudar de ideia)
 - **dividir a conta** — 계산을 나누다
 - **coincidência** — 우연
 - **pulga atrás da orelha** — 의심, 마음에 걸림 (ficar com a pulga atrás da orelha)
-- **pelo reflexo** — 반사된 모습으로
+- **palavras cruzadas** — 낱말 퍼즐
 - **coração na mão** — 가슴이 조마조마함 (estar com o coração na mão)
 
 ## 대본
@@ -168,55 +168,52 @@
      카이우: 아무 일도 없을 겁니다, 티앙 씨. 그래도 부인이 혼자 남는 일은 없을 거라고 약속할게요.
 
 
-### 장면 4 — 브라질리아, ABIN 훈련실, 수요일 오후 (엘레나가 감시탐지 경로를 설명한다)
-046. HELENA: Kaio, hoje à noite você vai ter de andar pela cidade sozinho. Quero que você faça uma rota de detecção de vigilância. Sabe o que é?
-     엘레나: 카이우, 오늘 밤 당신은 혼자 도시를 걸어야 해요. 감시탐지 경로를 만들었으면 해요. 뭔지 알죠?
+### 장면 4 — 브라질리아, ABIN 훈련실, 수요일 오후 (엘레나가 연락 중계인, 즉 컷아웃의 원칙을 설명한다)
 
-047. KAIO: Sei de ouvido, mas nunca fiz na prática. É um caminho para descobrir se alguém está me seguindo, certo?
-     카이우: 말로만 알고 실제로 해 본 적은 없어요. 누가 저를 따라오는지 알아내는 경로 맞죠?
+000. HELENA: Kaio, depois do que aconteceu com a carta debaixo da porta, o seu Tião não pode mais falar diretamente com você. O número novo dele ainda não foi queimado, mas eu não quero esperar que queimem. A gente vai usar um cutout.
+     엘레나: 카이우, 문 밑에 편지가 들어온 일 이후로 티앙 씨는 더 이상 당신과 직접 통화하면 안 돼요. 새 번호가 아직 노출된 건 아니지만 노출되기를 기다리고 싶지 않아요. 컷아웃을 쓸 거예요.
 
-048. HELENA: Isso. Mas o importante é: a rota não serve para fugir, e sim para olhar. Você só quer confirmar se existe uma sombra.
-     엘레나: 맞아요. 하지만 중요한 건 이 경로가 도망가려는 게 아니라 확인하려는 거라는 점이에요. 그림자가 있는지만 확인하는 거죠.
+000. KAIO: Cutout, a pessoa do meio. Eu já li sobre isso, mas na prática é um intermediário que leva a mensagem de um lado pro outro, certo?
+     카이우: 컷아웃, 중간 사람이죠. 읽은 적은 있는데 실제로는 한쪽 메시지를 다른 쪽에 전해 주는 중계인이죠, 맞죠?
 
-049. TADEU: Eu desenhei o mapa, olha. Começa na Rodoviária, passa pelo Setor Comercial Sul, entra numa galeria, sai pelo outro lado, e termina numa praça.
-     타데우: 제가 지도를 그렸어요, 보세요. 로도비아리아에서 시작해 상업지구 남쪽을 지나 갤러리로 들어가고 반대편으로 나와 광장에서 끝나요.
+000. HELENA: Certo, mas com uma regra de ouro: o cutout não pode saber o que está carregando. Ele leva um envelope fechado, entrega a quem tem que entregar e vai embora. Se alguém pegar o cutout, o que ele sabe não vale nada.
+     엘레나: 맞아요, 하지만 황금률이 있어요. 컷아웃은 자기가 나르는 게 뭔지 몰라야 해요. 봉한 봉투를 받아 전해야 할 사람에게 주고 가요. 누군가 컷아웃을 붙잡아도 그가 아는 건 아무 가치가 없죠.
 
-050. KAIO: Por que passar por uma galeria? Parece uma caminhada de turista.
-     카이우: 왜 갤러리를 지나가요? 관광객 산책 같은데요.
+000. TADEU: Eu desenhei a corrente. O senhor Tião fala com o delegado Damião, em Manaus, que mora no mesmo prédio onde o seu Tião vai ficar. O delegado fala com a dona Dulce, em Brasília, por um telefone fixo. E a dona Dulce fala com você.
+     타데우: 사슬을 그려 놨어요. 티앙 씨는 마나우스의 다미앙 경감과 말하는데 경감은 티앙 씨가 머물 건물에 살아요. 경감은 브라질리아의 둘시 부인과 유선 전화로 말하고요. 그리고 둘시 부인이 당신과 말해요.
 
-051. HELENA: Porque uma galeria tem duas saídas, e quem te segue precisa decidir rápido por qual lado vai. Esse segundo de hesitação aparece.
-     엘레나: 갤러리는 출구가 두 개라서 따라오는 사람이 어느 쪽으로 갈지 빨리 결정해야 하거든요. 그 일 초의 망설임이 눈에 띄어요.
+000. KAIO: Dona Dulce? Eu não conheço essa senhora. Ela é da nossa casa?
+     카이우: 둘시 부인이요? 모르는 분인데요. 우리 기관 사람인가요?
 
-052. TADEU: A gente chama isso de "ponto de estrangulamento", que é um lugar onde só passa uma pessoa de cada vez. Quem vem atrás tem de passar também.
-     타데우: 우리는 이걸 "병목 지점"이라고 불러요. 한 번에 한 명만 지나갈 수 있는 곳이죠. 뒤따르는 사람도 지나야 해요.
+000. HELENA: Foi, há vinte e cinco anos. Era a funcionária do protocolo, aposentou e hoje tem uma banca de revistas e de recarga de celular na galeria do Setor Comercial Sul. Ninguém desconfia de uma senhora de sessenta e quatro anos vendendo palavras cruzadas.
+     엘레나: 25년 전에 그랬죠. 접수 담당 직원이었는데 은퇴하고 지금은 상업지구 남쪽 갤러리에서 잡지와 휴대폰 충전 가판대를 운영해요. 낱말 퍼즐 파는 64세 부인을 아무도 의심하지 않아요.
 
-053. KAIO: E tem outro truque? Eu não quero ficar olhando para trás com cara de assustado, que isso chama atenção.
-     카이우: 다른 요령도 있어요? 겁먹은 얼굴로 뒤를 계속 돌아보고 싶진 않아요. 눈에 띄거든요.
+000. KAIO: Perfeito, é o tipo de pessoa que todo mundo vê e ninguém repara. E o que ela sabe sobre o seu Tião e sobre mim?
+     카이우: 완벽하네요, 모두가 보지만 아무도 주목하지 않는 사람이네요. 그분은 티앙 씨와 저에 대해 뭘 알죠?
 
-054. HELENA: Nunca olhe diretamente para trás. Use o reflexo, a vitrine, o vidro do ônibus, o retrovisor de um carro parado. Olhe pelo reflexo.
-     엘레나: 절대 곧장 뒤를 돌아보지 마요. 쇼윈도, 버스 유리, 세워 둔 차의 백미러 같은 반사를 써요. 반사로 보세요.
+000. HELENA: Quase nada, e é de propósito. Ela não sabe o nome do Tião, não sabe que você é da ABIN, e não sabe o que tem dentro do envelope. Sabe só que uma pessoa de camisa clara vai pedir a revista de palavras cruzadas de domingo, e que ela responde com a frase combinada.
+     엘레나: 거의 아무것도 몰라요, 일부러 그래요. 티앙 씨의 이름도, 당신이 ABIN 요원이라는 것도, 봉투 안에 뭐가 있는지도 몰라요. 밝은 셔츠를 입은 사람이 일요일 낱말 퍼즐 잡지를 달라고 하면 정해진 문장으로 답한다는 것만 알아요.
 
-055. KAIO: Boa. E o que eu procuro? Um homem de óculos escuros, com chapéu e jornal na mão?
-     카이우: 좋네요. 뭘 찾아야 하죠? 선글라스 쓰고 모자 쓰고 손에 신문 든 남자요?
+000. TADEU: Eu escolhi a frase: você diz "A senhora tem a revista de palavras cruzadas de domingo?" e ela responde "Só tenho a de sábado, porque a de domingo acabou." Se ela disser outra coisa, você compra uma bala e vai embora.
+     타데우: 문장은 내가 골랐어. 네가 "일요일 낱말 퍼즐 잡지 있나요?"라고 하면 그분이 "토요일 것밖에 없어요, 일요일 것은 다 팔렸어요."라고 답해. 다른 말을 하면 사탕 하나 사고 그냥 가.
 
-056. HELENA: Ha, ha, só nos filmes. Na vida real procure a mesma pessoa, a mesma roupa, o mesmo carro, em dois lugares diferentes. Uma vez é acaso, duas vezes é coincidência, três vezes é vigilância.
-     엘레나: 하하, 영화에서만요. 현실에서는 서로 다른 두 장소에서 같은 사람, 같은 옷, 같은 차를 찾아요. 한 번은 우연, 두 번은 흔치 않은 일치, 세 번은 감시예요.
+000. KAIO: Uma bala e uma retirada educada. Eu gosto. E se ela estiver doente, ou a banca estiver fechada?
+     카이우: 사탕 하나와 정중한 후퇴라. 마음에 들어요. 그분이 아프거나 가판대가 닫혀 있으면요?
 
-057. TADEU: E tem a regra de ouro: se você achar que viu alguém, não mude o seu passo. Faz de conta que está tudo normal e só anota na cabeça.
-     타데우: 그리고 황금률이 있어요. 누군가를 봤다고 생각해도 걸음을 바꾸지 마요. 모든 게 정상인 척하고 머릿속에만 적어 둬요.
+000. HELENA: Você não insiste, e não procura outra pessoa por conta própria. Existe um segundo cutout, que eu só ativo se o primeiro cair. A cadeia nunca depende de uma pessoa só, Kaio, e quem depende de uma pessoa só sempre perde essa pessoa.
+     엘레나: 고집하지 말고 혼자서 다른 사람을 찾지도 말아요. 두 번째 컷아웃이 있고 첫 번째가 무너질 때만 내가 활성화해요. 사슬은 한 사람에게만 의존하면 안 돼요, 한 사람에게만 의존하는 사람은 늘 그 사람을 잃으니까요.
 
-058. KAIO: Por quê? Se eu corro, a pessoa percebe que eu percebi, e perde o interesse em me seguir.
-     카이우: 왜죠? 제가 뛰면 상대가 제가 알아챘다는 걸 알고 따라오기를 포기할 텐데요.
+000. KAIO: Mais uma pergunta, chefe. Por que não deixo um recado na caixa de mensagens do celular dele, que é mais fácil e mais rápido?
+     카이우: 질문 하나 더요, 팀장님. 그의 휴대폰 음성 사서함에 메시지를 남기는 게 더 쉽고 빠르지 않나요?
 
-059. HELENA: Justamente. Se a pessoa para de te seguir, você não descobre quem é nem quem mandou. A ideia é ver, não espantar.
-     엘레나: 바로 그래서예요. 따라오기를 멈추면 그게 누구고 누가 시켰는지 알 수 없어요. 목적은 보는 것이지 쫓아내는 게 아니에요.
+000. HELENA: Porque mensagem eletrônica deixa rastro e chama atenção de quem escuta. O cutout deixa só uma troca de papel entre duas pessoas comuns, e papel dobrado não deixa registro na operadora.
+     엘레나: 전자 메시지는 흔적을 남기고 엿듣는 사람의 눈길을 끌기 때문이에요. 컷아웃은 평범한 두 사람 사이의 종이 교환만 남기고, 접은 종이는 통신사에 기록이 안 남아요.
 
-060. KAIO: Entendi. Eu vou andar como se estivesse fazendo hora, olhando vitrine, comprando um café, e vendo se aparece a mesma pessoa.
-     카이우: 알겠어요. 시간을 때우는 사람처럼 걸을게요. 쇼윈도를 보고 커피를 사면서 같은 사람이 나타나는지 보겠습니다.
+000. TADEU: E tem o lado humano, que a dona Helena não disse. A dona Dulce adora conversar, então pode levar quinze minutos pra pedir a revista. Paciência faz parte do serviço.
+     타데우: 그리고 팀장님이 말 안 한 인간적인 면도 있어. 둘시 부인은 수다를 좋아해서 잡지 하나 달라는 데 15분이 걸릴 수 있어. 인내심도 업무의 일부야.
 
-061. HELENA: Perfeito. O Tadeu vai estar num carro a duas quadras, com um fone no seu ouvido, e a gente conversa se precisar.
-     엘레나: 완벽해요. 타데우가 두 블록 떨어진 차에서 당신의 이어폰으로 대기하다가 필요하면 이야기해요.
-
+000. KAIO: Paciência eu tenho. Eu sou filho da dona Neide, vinte minutos de conversa sobre o preço do tomate nunca me assustaram.
+     카이우: 인내심은 있어요. 네이지 부인 아들인데요, 토마토 값 얘기로 20분 통화하는 건 한 번도 무섭지 않았어요.
 
 ### 장면 5 — 브라질리아, 청사 앞 식당, 목요일 점심 (타데우와 점심, 종교와 축구 수다)
 062. TADEU: Bora almoçar, Kaio. Hoje eu quero um prato bem sustentoso, que a vigilância dá fome, e ontem eu fiquei no carro comendo biscoito.
@@ -262,102 +259,99 @@
      카이우: 조금요. 하지만 몸은 반복으로 배우고 저는 지도를 이미 두 번 외웠어요.
 
 
-### 장면 6 — 브라질리아, 상업지구 남쪽, 목요일 저녁 (카이우가 경로를 걸으며 타데우와 이어폰으로 대화한다)
-076. TADEU: Teste, teste. Está me ouvindo, Kaio? Se estiver, tira o relógio do pulso e coloca de novo, que eu vejo daqui.
-     타데우: 테스트, 테스트. 들려요, 카이우? 들리면 손목시계를 풀었다가 다시 차 봐요. 여기서 보이니까요.
+### 장면 6 — 브라질리아, 상업지구 남쪽 갤러리, 목요일 저녁 (카이우가 둘시 부인의 가판대에서 봉투를 건넨다)
 
-077. KAIO: Estou te ouvindo, tá limpo. Estou saindo da Rodoviária agora, são seis e quarenta, e tem muita gente voltando para casa.
-     카이우: 잘 들려요, 깨끗해요. 지금 로도비아리아에서 나가는 중이고 여섯 시 사십 분이에요. 퇴근하는 사람이 많아요.
+000. TADEU: Teste, teste. Está me ouvindo, Kaio? Se estiver, tira o relógio do pulso e coloca de novo, que eu vejo daqui.
+     타데우: 테스트, 테스트. 들려, 카이우? 들리면 손목시계를 풀었다가 다시 차, 여기서 보이니까.
 
-078. TADEU: Ótimo, é a hora perfeita. Com muita gente, fica mais fácil esconder, mas também mais fácil você reparar numa cara repetida.
-     타데우: 좋아요, 완벽한 시간이에요. 사람이 많으면 숨기도 쉽지만 반복되는 얼굴을 알아채기도 쉬워요.
+000. KAIO: Estou te ouvindo, tá limpo. Entrei na galeria agora, são seis e quarenta, com muita gente voltando pra casa. A banca fica no meio, entre a loja de capinha e a de conserto de celular.
+     카이우: 들려, 깨끗해. 지금 갤러리에 들어왔고 6시 40분이야, 퇴근하는 사람이 많아. 가판대는 휴대폰 케이스 가게와 수리점 사이 가운데에 있어.
 
-079. KAIO: Estou na primeira esquina. Vou dar a volta no quarteirão, como combinado, e passar pela padaria.
-     카이우: 첫 모퉁이에 있어요. 약속대로 한 블록을 돌아 빵집을 지나갈게요.
+000. TADEU: Ótimo. Ela está de lenço verde, e você vai reconhecer pela pilha de palavras cruzadas no balcão. Entra devagar, e pede o troco do jeito que a dona Helena ensinou.
+     타데우: 좋아. 그분은 초록 스카프를 했고 카운터에 쌓인 낱말 퍼즐 더미로 알아볼 수 있어. 천천히 들어가서 팀장님이 가르친 방식으로 잔돈을 달라고 해.
 
-080. TADEU: Isso, devagar. Você está de camisa azul, eu vejo você. Agora, a vitrine da farmácia: olha o reflexo e me diz o que vê.
-     타데우: 그래요, 천천히. 파란 셔츠 입었군요, 보여요. 이제 약국 쇼윈도예요. 반사를 보고 뭐가 보이는지 말해 봐요.
+000. KAIO: Boa tarde, minha senhora. A senhora tem a revista de palavras cruzadas de domingo?
+     카이우: 안녕하세요, 부인. 일요일 낱말 퍼즐 잡지 있나요?
 
-081. KAIO: De repente a rua ficou cheia, mas vejo uma senhora com sacola, dois estudantes de uniforme e um homem de boné cinza parado no ponto de ônibus. Nada demais.
-     카이우: 갑자기 거리가 붐볐지만 장바구니 든 아주머니, 교복 입은 학생 둘, 버스 정류장에 서 있는 회색 모자 쓴 남자가 보여요. 별다른 건 없어요.
+000. DULCE: Boa tarde, meu filho. Só tenho a de sábado, porque a de domingo acabou. Mas essa de sábado é boa, tem uma cruzada difícil de rio, com onze letras, que o povo adora chorar em cima.
+     둘시: 안녕하세요, 젊은이. 토요일 것밖에 없어요, 일요일 것은 다 팔렸어요. 그래도 토요일 것도 좋아요, 11글자짜리 어려운 강 퍼즐이 있는데 사람들이 거기 매달려 울거든요.
 
-082. TADEU: Anota o boné cinza e segue. Agora entra na padaria, pede um café em pé, e fica uns três minutos, como se estivesse fazendo hora.
-     타데우: 회색 모자를 기억하고 계속 가요. 이제 빵집에 들어가 서서 마시는 커피를 시키고 시간을 때우는 척 삼 분쯤 있어요.
+000. KAIO: Então vou levar a de sábado. E já que a senhora tem boa memória, será que lembra de um senhor de óculos que deixa recado pra mim às vezes? Eu queria deixar um bilhete.
+     카이우: 그럼 토요일 걸로 가져갈게요. 기억력이 좋으시니, 가끔 저한테 쪽지를 남기는 안경 쓴 남자분이 기억나세요? 쪽지를 하나 두고 싶어서요.
 
-083. KAIO: Já entrei. O café tá bom, aliás. Pelo vidro da porta eu vejo a rua inteira, e o homem do boné cinza ainda está no ponto.
-     카이우: 들어왔어요. 그런데 커피 괜찮네요. 문 유리로 거리 전체가 보이고 회색 모자 남자는 아직 정류장에 있어요.
+000. DULCE: Deixa, meu filho, eu não leio, eu só guardo. Põe aqui dentro da revista, entre a página trinta e a trinta e um. Em vinte e cinco anos de protocolo eu aprendi uma coisa: quem não lê, não tem o que contar.
+     둘시: 두세요, 젊은이, 나는 읽지 않고 보관만 해요. 잡지 30쪽과 31쪽 사이에 넣어요. 접수 일을 25년 하면서 배운 게 있어요, 읽지 않으면 말할 것도 없다는 거죠.
 
-084. TADEU: Normal, a pessoa só está esperando o ônibus. Termina o café e sai pela porta lateral, aquela que vai para a galeria.
-     타데우: 정상이에요, 버스를 기다리는 거죠. 커피를 마시고 갤러리로 이어지는 옆문으로 나가요.
+000. KAIO: A senhora é uma profissional. O envelope está fechado, e o que está dentro é só um número de dia e hora. Quem vai buscar a revista?
+     카이우: 프로시군요. 봉투는 닫혀 있고 안에는 날짜와 시간 숫자만 있어요. 잡지는 누가 가져가나요?
 
-085. KAIO: Saí. Estou na galeria, é comprida e tem lojinhas de celular dos dois lados. As pessoas passam sem olhar para ninguém.
-     카이우: 나왔어요. 갤러리에 있는데 길고 양쪽에 휴대폰 가게가 있어요. 사람들은 아무도 쳐다보지 않고 지나가요.
+000. DULCE: Um rapaz que vem às sete e meia, e que diz que a esposa gosta de cruzadinha. Eu já vi o rapaz três vezes e nunca perguntei o nome. É o jeito mais fácil de manter a paz.
+     둘시: 7시 반에 오는 청년이 있는데 아내가 낱말 퍼즐을 좋아한다고 해요. 세 번 봤고 이름은 한 번도 안 물었어요. 평화를 유지하는 가장 쉬운 방법이죠.
 
-086. TADEU: Ótimo. Anda até o meio, para na loja de capinha, finge que está escolhendo uma, e olha a entrada pelo espelho de lá.
-     타데우: 좋아요. 중간까지 걸어가서 케이스 가게에 멈춰 고르는 척하고 거기 거울로 입구를 봐요.
+000. TADEU: Kaio, é a minha vez de falar no seu ouvido. Quando ela entregar a revista, não olha pro balcão e não conta o dinheiro de novo. Paga com a nota que já separou, sem pedir troco.
+     타데우: 카이우, 내가 귀에 대고 말할 차례야. 그분이 잡지를 건네면 카운터를 쳐다보지 말고 돈을 다시 세지도 마. 미리 챙긴 지폐로 내고 거스름돈은 받지 마.
 
-087. KAIO: Parei. Escolhendo uma capinha de futebol, uma do Azulão. E pelo espelho, eu vejo a entrada... espera aí.
-     카이우: 멈췄어요. 축구 케이스를 고르는 중인데 아줄랑 걸로요. 그리고 거울로 입구가 보이는데... 잠깐만요.
+000. KAIO: Aqui está, vinte reais. Pode ficar com o troco, dona Dulce, pelo trabalho de guardar a minha revista com tanto carinho.
+     카이우: 여기 20헤알이에요. 거스름돈은 가지세요, 둘시 부인, 제 잡지를 이렇게 정성껏 보관해 주시는 값으로요.
 
-088. TADEU: O que foi? Fala baixo, sem mudar o tom, e continua mexendo na capinha.
-     타데우: 뭐예요? 낮은 목소리로, 톤은 바꾸지 말고 케이스를 계속 만져요.
+000. DULCE: Que moço educado. Se todo cliente fosse assim, eu já estava rica. Agora, meu filho, uma coisa que eu preciso te falar sem alarde: esta semana um homem de jaqueta preta passou duas vezes aqui perguntando se eu vendo cartão de ônibus pra Manaus.
+     둘시: 예의 바른 청년이네. 손님이 다 이렇다면 난 벌써 부자가 됐을 거야. 그런데 청년, 호들갑 없이 말해 둘 게 있어요. 이번 주에 검은 재킷 입은 남자가 두 번 와서 마나우스행 버스 카드 파냐고 물었어요.
 
-089. KAIO: Entrou um homem de jaqueta preta, parou na porta e olhou o celular. Eu o vi duas vezes antes, na Rodoviária e na padaria, do outro lado da rua.
-     카이우: 검은 재킷 입은 남자가 들어와서 입구에 멈추고 휴대폰을 봤어요. 이 남자를 전에 두 번, 로도비아리아와 빵집 건너편에서 봤어요.
+000. KAIO: Cartão de ônibus pra Manaus? Ninguém vai de ônibus de Brasília a Manaus. A senhora lembra o rosto dele?
+     카이우: 마나우스행 버스 카드요? 브라질리아에서 마나우스까지 버스로 가는 사람은 없는데요. 얼굴 기억하세요?
 
-090. TADEU: Duas vezes. Então ainda é só uma coincidência, mas já é um sinal de alerta. Não olha para ele, compra a capinha.
-     타데우: 두 번이요. 그럼 아직은 우연일 뿐이지만 이미 경고 신호예요. 쳐다보지 말고 케이스를 사요.
+000. DULCE: Rosto quadrado, cabelo curto, um relógio grande no pulso. Quando eu disse que não vendia, ele olhou pro meu balcão por muito tempo, e depois pro meu envelope de recibos. Eu guardei o envelope na gaveta.
+     둘시: 각진 얼굴, 짧은 머리, 손목에 큰 시계. 안 판다고 했더니 내 카운터를 오래 보다가 영수증 봉투를 봤어요. 봉투는 서랍에 넣었죠.
 
-091. KAIO: Comprando, tô pagando agora. Dez reais e uma capinha azul, o preço de uma desconfiança.
-     카이우: 사는 중이고 지금 계산해요. 십 헤알에 파란 케이스 하나, 의심의 값이네요.
+000. KAIO: A senhora fez bem. Obrigado pela informação, e obrigado por tudo. A senhora agora vai fechar a banca e ir pra casa?
+     카이우: 잘하셨어요. 정보 감사하고 모든 게 감사합니다. 이제 가판대를 닫고 집에 가시나요?
 
+000. DULCE: Daqui a meia hora, e por favor, meu filho, se esse homem voltar, eu vou ligar pra mulher que você me falou, e não digo nada além do que a gente combinou. Eu tenho sessenta e quatro anos, mas não nasci ontem.
+     둘시: 30분 뒤에요. 그리고 청년, 그 남자가 다시 오면 말씀하신 여자분께 전화할 거고 약속한 것 말고는 아무 말도 안 해요. 나는 64세지만 어제 태어난 사람이 아니에요.
 
-### 장면 7 — 브라질리아, 갤러리 출구와 광장, 목요일 밤 (같은 남자가 세 번째로 나타나 미행이 확인된다)
-092. TADEU: Sai pela porta do fundo, a que dá para a outra rua. Agora vai andando sem pressa, que eu estou de olho na galeria.
-     타데우: 뒷문으로 나가요, 다른 길로 이어지는 문이요. 이제 서두르지 말고 걸어요. 제가 갤러리를 지켜보고 있어요.
+### 장면 7 — 브라질리아, 갤러리 출구와 광장, 목요일 밤 (컷아웃이 노출되고 두 남자의 사진을 확보한다)
 
-093. KAIO: Saí. Estou subindo a rua, tem um ponto de ônibus aqui na frente. Vou ficar parado, como quem espera a condução.
-     카이우: 나왔어요. 길을 올라가는 중이고 앞에 버스 정류장이 있어요. 버스 기다리는 사람처럼 서 있을게요.
+000. TADEU: Kaio, eu ouvi tudo pelo fone. Jaqueta preta, rosto quadrado, relógio grande. Sai pela porta de trás da galeria e vai pra praça, sem pressa, que eu estou de olho na saída principal.
+     타데우: 카이우, 이어폰으로 다 들었어. 검은 재킷, 각진 얼굴, 큰 시계. 갤러리 뒷문으로 나가서 광장으로 가, 서두르지 말고, 나는 정문을 보고 있을게.
 
-094. TADEU: Boa. Eu estou vendo a saída da galeria. Ninguém saiu ainda. Espera, ele saiu. Jaqueta preta, andando rápido, olhando para os dois lados.
-     타데우: 좋아요. 갤러리 출구가 보여요. 아직 아무도 안 나왔어요. 잠깐, 나왔네요. 검은 재킷, 빠르게 걷고 양쪽을 살피고 있어요.
+000. KAIO: Saí. Estou subindo a rua, tem um ponto de ônibus aqui na frente, e eu vou ficar parado como quem espera a condução.
+     카이우: 나왔어. 길을 올라가고 있고 바로 앞에 버스 정류장이 있어, 버스를 기다리는 사람처럼 서 있을게.
 
-095. KAIO: Ele procurou por mim, então. Alguém que só passeia não olha para os dois lados com aquela cara de preocupação.
-     카이우: 그럼 저를 찾은 거네요. 산책하는 사람이라면 그런 걱정스러운 얼굴로 양쪽을 살피지 않아요.
+000. TADEU: Boa. Espera, ele saiu da galeria. Jaqueta preta, andando rápido, olhando pros dois lados. Ele não entrou na banca da dona Dulce, graças a Deus. Passou direto e ficou do lado de fora.
+     타데우: 좋아. 잠깐, 갤러리에서 나왔어. 검은 재킷, 빠르게 걷고 양쪽을 살피고 있어. 둘시 부인의 가판대에는 안 들어갔어, 다행이야. 그냥 지나가서 밖에 서 있어.
 
-096. TADEU: Pois é. Agora ele vai achar você no ponto. Quando o ônibus chegar, não suba. Deixa passar e anda para a praça, sem olhar para trás.
-     타데우: 그렇죠. 이제 정류장에서 당신을 찾을 거예요. 버스가 오면 타지 마요. 보내고 광장 쪽으로 뒤돌아보지 않고 걸어요.
+000. KAIO: Ele procurou por mim, então. Ninguém que só passeia olha pros dois lados com essa cara de preocupação. A dona Dulce estava certa.
+     카이우: 그럼 나를 찾은 거네. 그냥 산책하는 사람은 저런 걱정스러운 얼굴로 양쪽을 안 봐. 둘시 부인 말이 맞았어.
 
-097. KAIO: Ônibus chegou. Não subi. Estou andando em direção à praça, e o homem veio pelo mesmo lado da rua. Pelo reflexo do ônibus, eu o vi.
-     카이우: 버스가 왔어요. 안 탔어요. 광장 쪽으로 걷고 있는데 남자가 같은 쪽 길로 왔어요. 버스 유리 반사로 봤어요.
+000. TADEU: Pois é. Isso quer dizer que a corrente tem um elo exposto, e o elo é a banca. Eu vou ligar pra dona Helena agora e pedir pra fechar esse cutout hoje mesmo. A dona Dulce vai passar uns dias na casa da irmã.
+     타데우: 그러게. 사슬에 노출된 고리가 있다는 뜻이고 그 고리가 가판대야. 지금 엘레나 팀장님께 전화해서 오늘 안으로 이 컷아웃을 닫자고 할게. 둘시 부인은 며칠 언니 집에 가 있을 거야.
 
-098. TADEU: Agora são três vezes: Rodoviária, padaria e ponto de ônibus. Está na cola de você, Kaio. Isso não é acaso, é vigilância.
-     타데우: 이제 세 번이에요. 로도비아리아, 빵집, 버스 정류장. 당신을 바짝 따라붙고 있어요, 카이우. 우연이 아니라 감시예요.
+000. KAIO: Concordo, e prefiro assim. Ela é uma senhora que nunca fez nada de errado, e eu não quero que um homem de relógio grande vá reclamar com ela. Estou chegando na praça.
+     카이우: 동의해, 그게 낫겠어. 아무 잘못도 한 적 없는 분이고 큰 시계 찬 남자가 그분께 따지러 가는 건 싫어. 광장에 거의 다 왔어.
 
-099. KAIO: Eu sei, e o coração está batendo forte. Mas a minha cabeça está no lugar, e eu não vou perder de vista. O que eu faço agora? Sigo a rota até o fim?
-     카이우: 알아요, 심장이 세게 뛰어요. 하지만 정신은 말짱하고 그 남자를 시야에서 놓치지 않을 거예요. 이제 어떻게 하죠? 경로를 끝까지 가나요?
+000. TADEU: Tem um chafariz e um quiosque de água de coco. Compra uma e senta num banco virado pra rua. Daí você vê a entrada da praça, e eu vejo você pelo carro, a duas quadras.
+     타데우: 분수대와 코코넛 워터 가판이 있을 거야. 하나 사서 길을 향한 벤치에 앉아. 거기서 광장 입구가 보이고 나는 두 블록 떨어진 차에서 널 볼게.
 
-100. TADEU: Sim, a rota continua exatamente como estava no mapa. Não muda nada. O homem não pode saber que você já o identificou.
-     타데우: 네, 경로는 지도 그대로 계속돼요. 아무것도 바꾸지 마요. 그 남자는 당신이 이미 자신을 알아챘다는 걸 몰라야 해요.
+000. KAIO: Sentei. O homem de jaqueta preta está do outro lado, perto da árvore, fingindo mexer no celular. E tem um segundo homem na esquina, de camisa branca, que está olhando pra mim sem disfarçar.
+     카이우: 앉았어. 검은 재킷 남자는 반대편 나무 근처에서 휴대폰 만지는 척하고 있어. 그리고 모퉁이에 흰 셔츠 입은 두 번째 남자가 숨기지도 않고 나를 보고 있어.
 
-101. KAIO: Entendido. Estou chegando na praça, e tem um chafariz e um quiosque de água de coco. Vou comprar uma.
-     카이우: 알겠습니다. 광장에 도착하는데 분수와 코코넛 워터 가판대가 있어요. 하나 살게요.
+000. TADEU: Dois homens. Eu tiro uma foto de longe com a câmera do carro, e depois a gente analisa. Termina a água de coco devagar, e fica com a cabeça no lugar.
+     타데우: 두 남자네. 차 카메라로 멀리서 사진을 찍고 나중에 분석하자. 코코넛 워터는 천천히 마시고 침착함을 유지해.
 
-102. TADEU: Compra e senta num banco virado para a rua. De lá você vê toda a entrada da praça, sem precisar virar a cabeça.
-     타데우: 사서 길 쪽을 향한 벤치에 앉아요. 거기서는 고개를 돌리지 않고 광장 입구 전체가 보여요.
+000. KAIO: Estou bebendo. A água de coco está ótima, e a situação, péssima. Mas me diz uma coisa: a dona Dulce nunca me viu antes de hoje. Como esses dois sabem que eu vim aqui?
+     카이우: 마시는 중이야. 코코넛 워터는 훌륭하고 상황은 최악이야. 하지만 말해 줘, 둘시 부인은 오늘 전에는 나를 본 적이 없어. 이 둘은 내가 여기 올 걸 어떻게 알았지?
 
-103. KAIO: Sentei. Ele está do outro lado, perto da árvore, fingindo mexer no celular. Tem um segundo homem na esquina, de camisa branca.
-     카이우: 앉았어요. 그는 반대편 나무 근처에서 휴대폰 만지는 척하고 있어요. 모퉁이에 흰 셔츠 입은 두 번째 남자도 있어요.
+000. TADEU: Essa é a pergunta que eu estou fazendo desde que você entrou na galeria. Só três pessoas sabiam do horário: você, eu e a dona Helena. Eu vou checar os meus aparelhos hoje, linha por linha.
+     타데우: 네가 갤러리에 들어간 순간부터 내가 스스로 하고 있는 질문이야. 시간을 아는 사람은 세 명뿐이었어, 너, 나, 엘레나 팀장님. 오늘 내 기기를 한 줄 한 줄 점검할게.
 
-104. TADEU: Dois homens. Eu tiro uma foto de longe com a câmera do carro e depois a gente analisa. Você termina a água de coco, devagar.
-     타데우: 두 사람이군요. 차 카메라로 멀리서 사진을 찍고 나중에 분석할게요. 코코넛 워터를 천천히 마셔요.
+000. KAIO: Isso me dá uma pulga atrás da orelha, Tadeu. Mas por enquanto a regra é a mesma: não mudar o passo, não olhar demais. O que a dona Helena falou sobre o medo?
+     카이우: 마음에 걸리네, 타데우. 하지만 지금은 규칙이 같아, 걸음을 바꾸지 않고 너무 쳐다보지도 않는 거. 팀장님이 두려움에 대해 뭐라고 하셨더라?
 
-105. KAIO: Estou bebendo. A água de coco está ótima, e a situação, péssima. Quando eu volto para casa?
-     카이우: 마시는 중이에요. 코코넛 워터는 훌륭하고 상황은 최악이네요. 집에는 언제 돌아가요?
+000. TADEU: Que o medo faz parte do trabalho, mas não pode mandar em você. Agora volta de táxi, mas não vai direto pra casa. Pede pro motorista dar uma volta mais, e me avisa quando chegar.
+     타데우: 두려움은 일의 일부지만 널 지배하면 안 된다고 하셨지. 이제 택시로 돌아가되 곧장 집으로 가지 마. 기사에게 한 바퀴 더 돌아 달라고 하고 도착하면 알려 줘.
 
-106. TADEU: Volta do jeito de sempre, de táxi, sem nenhuma pressa. Mas, Kaio, não vai para casa direto. Pede para o taxista dar mais uma volta.
-     타데우: 늘 하던 대로 택시 타고 서두르지 말고 돌아가요. 하지만 카이우, 집으로 곧장 가지 마요. 기사에게 한 바퀴 더 돌아 달라고 해요.
-
+000. KAIO: Entendido. Vou até o ponto de táxi, pego o segundo carro da fila, e conto o troco só quando estiver longe. Se o homem de camisa branca me seguir até lá, a gente já sabe em quem confiar menos.
+     카이우: 알겠어. 택시 승강장에서 줄 두 번째 차를 타고, 멀어진 다음에 거스름돈을 셀게. 흰 셔츠가 거기까지 따라오면 누구를 덜 믿어야 할지 이미 알게 되는 거고.
 
 ### 장면 8 — 브라질리아, 카이우의 아파트, 금요일 밤 (루이자와 이카루와 저녁 식사, 가족 농담)
 107. LUÍZA: Chegou, finalmente! Você sumiu uma semana inteira e volta com uma cara de quem viu fantasma. O jantar já está na mesa.
@@ -422,10 +416,10 @@
 126. KAIO: Não acham nada porque são gente de rua, contratada por poucas horas. Isso é típico de quem não quer ser ligado ao dono.
      카이우: 아무것도 못 찾는 건 몇 시간 일당으로 고용된 거리 사람들이라서겠죠. 주인과 연결되지 않으려는 쪽의 전형이에요.
 
-127. HELENA: Pode ser. Mas o que mais me preocupa é o seguinte: eles sabiam onde você estaria às seis e quarenta, na Rodoviária.
+127. HELENA: Pode ser. Mas o que mais me preocupa é o seguinte: eles sabiam onde você estaria às seis e quarenta, na galeria.
      엘레나: 그럴 수 있어요. 하지만 가장 걱정되는 건 이거예요. 그들은 당신이 여섯 시 사십 분에 로도비아리아에 있을 걸 알았어요.
 
-128. KAIO: Eu pensei nisso também. A rota era secreta, só você, o Tadeu e eu sabíamos. Então ou me seguem desde o escritório, ou alguém falou.
+128. KAIO: Eu pensei nisso também. O encontro da galeria era secreto, só você, o Tadeu e eu sabíamos. Então ou me seguem desde o escritório, ou alguém falou.
      카이우: 저도 그 생각을 했어요. 경로는 비밀이었고 당신과 타데우와 저만 알았어요. 그러니 사무실에서부터 따라왔거나 누가 말한 거예요.
 
 129. HELENA: Desde o escritório é mais provável. Eu mando o Tadeu verificar o seu carro, o seu celular e os seus sapatos, que às vezes tem rastreador até no solado.

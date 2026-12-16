@@ -2,15 +2,15 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 리야드 공항·호텔 로비·사우디 사업가 카림의 사무실 회의실·호텔 객실  · 시점/날짜: 6부 3막 진입, 10화로부터 4일 뒤 도착일부터 이튿날 밤까지
-> - 등장인물: KAIO(위장 신분 "Ricardo Nogueira"), SAMIRA TANNUS(통역, 36세, 레바논계 브라질인, 알보라다가 고용), GILBERTO SAMPAIO(알보라다 국제 담당 이사, 54세), KARIM AL-NASSER(리야드 사업가, 50세, 아랍어·영어 사용, 통역 거침), HELENA(통화), TADEU(통화), DONA NEIDE(전화)
-> - 난이도: B1~B2 · 첩보 기술: 커버스토리(위장 신분) — 확인 가능한 디테일로 가공의 경력을 짜고, 떠보는 질문에도 일관되게 답하도록 외우는 기술 · 일상 대화 장면: 장면 3(어머니와의 전화: 시차·종교·축구), 장면 4(점심: 유머·축구·종교 이야기)
+> - 등장인물: KAIO(위장 신분 "Ricardo Nogueira"), SAMIRA TANNUS(통역, 36세, 레바논계 브라질인, 알보라다가 고용), GILBERTO SANTANA(알보라다 계약 담당 이사, 56세), KARIM AL-NASSER(리야드 사업가, 50세, 아랍어·영어 사용, 통역 거침), HELENA(통화), TADEU(통화), DONA NEIDE(전화)
+> - 난이도: B1~B2 · 첩보 기술: 심문 준비(preparação para interrogatório) — 같은 질문을 다른 모양으로 되풀이해도 답이 변하지 않게 하고, 물은 것에만 짧게 답하며 침묵을 견디고 모를 땐 "확인하고 연락하겠다"고 말하는 압박 질문 대비 기술 · 일상 대화 장면: 장면 3(어머니와의 전화: 시차·종교·축구), 장면 4(점심: 유머·축구·종교 이야기)
 > - 말투·방언 포인트: 카림은 아랍어로 말하고 사미라가 포르투갈어로 옮긴다(대사 앞에 [em árabe]로 표기, 번역란에 언어 표기). 사미라는 상파울루 출신의 표준 브라질 발음, 질베르투는 남부 억양의 사업가 말투("bah", "tchê"는 약하게).
 
 ## 핵심 표현
 - **lenda** — 위장 신분 설정, 가공의 경력(첩보 용어)
-- **cobertura** — 위장 신분, 커버
+- **eu verifico e retorno** — 확인하고 연락드리겠습니다(모르는 질문에 쓰는 안전한 답)
 - **bater o martelo** — 최종 결정을 내리다, 계약을 확정하다
-- **tirar de letra** — 별것 아니라는 듯 거뜬히 해내다
+- **tirar de letra** — 별것 아니라는 듯 거뜬히 해내다(대본: tiro de letra)
 - **estar na corda bamba** — 아슬아슬한 처지에 있다
 - **pisar em ovos** — 조심조심 행동하다
 - **abrir o jogo** — 속셈이나 사실을 솔직히 밝히다
@@ -19,54 +19,53 @@
 - **nas entrelinhas** — 행간에, 말하지 않은 뜻 속에
 - **comissão de consultoria** — 컨설팅 수수료(명목상의 대가)
 - **cláusula** — 계약 조항
-- **perder a linha** — 평정심을 잃다, 선을 넘다
+- **mudar de roupa** — (질문이) 모양만 바꾸다, 같은 내용을 다른 식으로 묻다
 - **dar uma pista** — 단서를 흘리다
 
 ## 대본
 
-### 장면 1 — 리야드 공항에서 호텔로 가는 차 안, 오후 (카이우가 위장 신분을 마지막으로 점검한다)
-001. HELENA: Kaio, o sinal está ruim, mas eu escuto você. Repita pra mim o seu nome, sua empresa e o motivo da viagem, como se eu fosse o agente da imigração lá do aeroporto.
-     엘레나: 카이우, 신호가 안 좋지만 들려요. 내가 공항 입국 심사관이라고 치고 당신 이름, 회사, 방문 목적을 말해 봐요.
+### 장면 1 — 리야드 공항에서 호텔로 가는 차 안, 오후 (엘레나와 압박 질문 연습으로 심문 준비를 마지막으로 점검한다)
+001. HELENA: Kaio, o sinal está ruim, mas eu escuto você. Vamos fazer o ensaio de pressão. Eu sou o agente da imigração lá do aeroporto, e depois eu sou o diretor da Alvorada, e o seu trabalho é aguentar as perguntas sem entregar nada que não esteja no roteiro.
+     엘레나: 카이우, 신호가 안 좋지만 들려요. 압박 연습을 해요. 저는 공항 이민국 직원이고, 그다음엔 알보라다 이사예요. 당신 일은 각본에 없는 건 하나도 내주지 않고 질문을 버티는 거예요.
 
-002. KAIO: Meu nome é Ricardo Nogueira, quarenta e um anos, consultor de conformidade da Nogueira e Prado Consultoria, de São Paulo. Vim a convite da Construtora Alvorada pra revisar cláusulas de um contrato internacional.
-     카이우: 제 이름은 히카르두 노게이라, 41세, 상파울루 노게이라 이 프라두 컨설팅의 준법 컨설턴트입니다. 국제 계약 조항을 검토하려고 알보라다 건설의 초청으로 왔습니다.
+002. KAIO: Entendido. Pode começar, doutora. Estou com o passaporte na mão e com cara de quem dormiu mal no avião, que, aliás, é verdade.
+     카이우: 알겠습니다. 시작하세요, 박사님. 여권을 손에 들었고 비행기에서 잘 못 잔 얼굴이에요, 사실이기도 하고요.
 
-003. HELENA: Bom. Agora vem a pergunta que derruba muita lenda: onde você estudou, e quem era o seu professor de direito societário? Resposta rápida e sem hesitar.
-     엘레나: 좋아요. 이제 많은 위장 신분을 무너뜨리는 질문이에요. 어디서 공부했고 회사법 교수는 누구였죠? 망설임 없이 빨리요.
+003. HELENA: Nome, empresa e motivo da viagem, e eu quero a resposta em uma frase só.
+     엘레나: 이름, 회사, 방문 목적을 말하세요. 답은 한 문장으로 원해요.
 
-004. KAIO: Faculdade de Direito do Largo de São Francisco, turma de dois mil e dois, e meu professor de societário era o doutor Almeida Prado, um senhor de bigode que só falava de assembleia de acionistas.
-     카이우: 상프란시스쿠 광장의 법대, 2002년 입학이고, 회사법 교수는 알메이다 프라두 박사님이었죠. 콧수염이 있고 주주총회 얘기만 하던 분이요.
+004. KAIO: Ricardo Nogueira, consultor de conformidade da Nogueira e Prado Consultoria, de São Paulo, a convite da Construtora Alvorada pra revisar cláusulas de um contrato internacional.
+     카이우: 히카르두 노게이라, 상파울루 노게이라 이 프라두 컨설팅의 준법 컨설턴트이고, 알보라다 건설사의 초청으로 국제 계약 조항을 검토하러 왔습니다.
 
-005. HELENA: Ótimo, e esse professor realmente existiu como figura de apoio na nossa lenda, caso alguém pesquise. Qual é a regra de ouro de uma cobertura, Kaio?
-     엘레나: 좋아요. 그리고 누가 조사해 볼 경우를 대비해 그 교수는 우리 설정 속에 실제로 존재하는 보조 인물이에요. 위장 신분의 황금 규칙은 뭐죠, 카이우?
+005. HELENA: Bom. Agora a pergunta que derruba: o senhor disse que estudou direito. Onde, e quem era o seu professor de societário? Eu vou repetir a pergunta mais duas vezes, de jeitos diferentes, pra ver se a resposta muda.
+     엘레나: 좋아요. 이제 무너뜨리는 질문이에요. 법학을 공부하셨다고요. 어디서, 그리고 회사법 교수는 누구였나요? 답이 바뀌는지 보려고 같은 질문을 다른 모양으로 두 번 더 할 거예요.
 
-006. KAIO: Misturar o máximo possível de verdade com o mínimo de invenção. Meu sotaque é paulistano ensaiado, mas eu gosto de comida de verdade, então a minha vida pessoal fica quase igual. Só o sobrenome muda.
-     카이우: 진실을 최대한 섞고 꾸밈은 최소한으로 하는 거요. 제 억양은 연습한 상파울루 말씨지만 먹는 건 진짜 좋아하니 사생활은 거의 그대로고, 성만 바뀝니다.
+006. KAIO: Faculdade de Direito do Largo de São Francisco, turma de dois mil e dois, professor doutor Almeida Prado. Se a senhora perguntar de novo daqui a dez minutos, vai ouvir a mesma coisa, com as mesmas palavras.
+     카이우: 라르구 지 상 프란시스쿠 법학부, 이천이 년 입학, 알메이다 프라두 박사 교수님입니다. 십 분 뒤에 다시 물으셔도 같은 말, 같은 단어로 들으실 겁니다.
 
-007. HELENA: Isso mesmo. Quem inventa demais esquece o que inventou. Eu já vi agente caindo por causa do nome de um cachorro que nunca teve. Fale pouco sobre a sua vida e peça pro outro falar da dele.
-     엘레나: 그거예요. 너무 많이 지어내는 사람은 자기가 뭘 지어냈는지 잊어요. 키운 적 없는 개 이름 때문에 무너진 요원도 봤어요. 자기 얘기는 적게 하고 상대가 자기 얘기를 하게 만드세요.
+007. HELENA: Ótimo, esse é o primeiro princípio do interrogatório: a resposta não muda quando a pergunta muda de roupa. Segundo princípio: responda só o que foi perguntado. Quem fala demais abre portas que ninguém pediu pra abrir.
+     엘레나: 훌륭해요. 그게 심문의 첫째 원칙이에요. 질문이 옷을 갈아입어도 답은 바뀌지 않아요. 둘째 원칙은 물은 것에만 답하는 거예요. 말이 많은 사람은 아무도 열라고 하지 않은 문을 열어요.
 
-008. KAIO: Entendido. E o tal do Gilberto Sampaio, o diretor da Alvorada, já sabe que eu chego hoje? Eu só quero ter certeza de que a recepção no hotel está no nome certo.
-     카이우: 알겠습니다. 알보라다의 질베르투 삼파이우 이사는 제가 오늘 도착하는 걸 이미 알죠? 호텔 예약이 제대로 된 이름으로 돼 있는지 확인하고 싶어서요.
+008. KAIO: Eu sei, a vontade é de preencher o silêncio. O silêncio incomoda mais quem pergunta do que quem responde, mas o difícil é deixar a pausa existir sem tremer a voz.
+     카이우: 알아요, 침묵을 채우고 싶어져요. 침묵은 대답하는 사람보다 묻는 사람을 더 불편하게 하지만, 어려운 건 목소리가 떨리지 않게 하면서 정적을 그냥 두는 거예요.
 
-009. HELENA: Sabe, e quer jantar com você hoje à noite. Recuse com educação, diga que o voo foi longo. A primeira conversa deve ser com a intérprete, numa situação neutra, sem ele por perto.
-     엘레나: 알아요, 그리고 오늘 밤 같이 저녁 먹자고 할 거예요. 비행이 길었다며 정중히 거절해요. 첫 대화는 중립적인 상황에서 그가 없는 곳에서 통역과 하는 게 좋아요.
+009. HELENA: Treina a pausa, então. Terceiro: nunca discuta com a pergunta, e nunca corrija um detalhe pequeno que o outro errou a seu favor. Quando não souber, a frase é "eu verifico e retorno". Ninguém desconfia de quem promete verificar.
+     엘레나: 그럼 정적을 연습해요. 셋째, 질문과 다투지 말고 상대가 당신에게 유리하게 틀린 작은 디테일은 고치지 마요. 모를 때는 "확인하고 연락드리겠습니다"예요. 확인하겠다는 사람을 아무도 의심하지 않아요.
 
-010. KAIO: Tá certo. Eu vou pisar em ovos com a intérprete, porque se ela estiver ali pra relatar tudo ao diretor, qualquer comentário meu vira fofoca de corredor.
-     카이우: 맞아요. 통역에게는 조심조심 대할게요. 이사에게 모두 보고하러 거기 있는 거라면 제 모든 말이 복도 소문이 될 테니까요.
+010. KAIO: Eu verifico e retorno. Guardei. E o tal do Gilberto Santana, o diretor da Alvorada, já sabe que eu chego hoje? Eu só quero ter certeza de que a recepção no hotel está no nome certo.
+     카이우: 확인하고 연락드린다. 새겼어요. 그런데 알보라다의 질베르투 산타나 이사는 제가 오늘 도착하는 걸 알고 있나요? 호텔 접수가 맞는 이름으로 돼 있는지만 확인하고 싶어서요.
 
-011. HELENA: Exatamente. E me lembre: nunca fale português ao telefone com o Tadeu ou comigo quando houver alguém perto do quarto. Use o código da coluna de esportes, aquele que a gente combinou.
-     엘레나: 맞아요. 그리고 기억해요. 방 근처에 누가 있을 때는 타데우나 나와 절대 포르투갈어로 통화하지 마요. 우리가 정한 스포츠면 암호를 써요.
+011. HELENA: Sabe, e quer jantar com você hoje à noite. Recuse com educação, diga que o voo foi longo. A primeira conversa deve ser com a intérprete, numa situação neutra, sem ele por perto.
+     엘레나: 알고 있고 오늘 밤 저녁을 함께하고 싶어 해요. 정중히 거절하고 비행이 길었다고 하세요. 첫 대화는 통역사와 중립적인 자리에서 그가 없는 곳에서 해야 해요.
 
-012. KAIO: O código dos resultados de futebol, entendi. "O Azulão perdeu" quer dizer que tem gente demais por perto, e "o Azulão empatou" quer dizer que está tudo normal. Isso eu tiro de letra.
-     카이우: 축구 결과 암호요, 알겠어요. "아줄랑이 졌다"는 주변에 사람이 너무 많다는 뜻, "아줄랑이 비겼다"는 이상 없다는 뜻이죠. 그건 거뜬합니다.
+012. KAIO: Tá certo. Eu vou pisar em ovos com a intérprete, porque se ela estiver ali pra relatar tudo ao diretor, qualquer comentário meu vira fofoca de corredor.
+     카이우: 알겠어요. 통역사에게는 살얼음 걷듯 할게요. 그녀가 이사에게 모든 걸 보고하려고 있는 거라면 제 말 한마디가 복도 소문이 되니까요.
 
-013. HELENA: Parece fácil porque você é torcedor de verdade. Boa sorte. E se o diretor perguntar de onde veio o seu interesse por contratos de obras, qual é a história?
-     엘레나: 당신이 진짜 팬이라 쉬워 보이는 거예요. 행운을 빌어요. 이사가 계약에 관심 갖게 된 이유를 물으면 어떤 이야기를 하죠?
+013. HELENA: Exatamente. E me lembre: nunca fale português ao telefone com o Tadeu ou comigo quando houver alguém perto do quarto. Use o código da coluna de esportes: "O Azulão perdeu" é gente demais por perto, "o Azulão empatou" é tudo normal.
+     엘레나: 맞아요. 그리고 상기시켜 줘요. 방 근처에 누가 있으면 타데우나 저와 통화할 때 포르투갈어로 말하지 마요. 스포츠면 암호를 써요. "아줄랑이 졌다"는 주변에 사람이 너무 많다는 뜻이고 "아줄랑이 비겼다"는 이상 없다는 뜻이에요.
 
-014. KAIO: Conto que trabalhei sete anos em auditoria de uma construtora média em Campinas e que vi uma obra pública parar por causa de uma cláusula mal escrita. Parece verdade porque é verdade, só que de outra pessoa.
-     카이우: 캄피나스의 중견 건설사에서 7년간 감사 일을 했고 조항 하나가 잘못 쓰여 공공 공사가 멈추는 걸 봤다고 말하겠습니다. 진짜처럼 들리죠, 다른 사람의 진짜 이야기니까요.
-
+014. KAIO: Entendi, isso eu tiro de letra. Última pergunta do ensaio, doutora: e se o diretor perguntar de onde veio o meu interesse por contratos de obras? Conto que trabalhei sete anos em auditoria numa construtora média em Campinas e vi uma obra pública parar por causa de uma cláusula mal escrita. Parece verdade porque é verdade, só que de outra pessoa.
+     카이우: 알겠어요, 그건 거뜬해요. 연습 마지막 질문입니다, 박사님. 이사가 공사 계약에 관심을 갖게 된 계기를 물으면 어떡하죠? 캄피나스의 중견 건설사에서 감사 일을 칠 년 했고 계약 조항 하나 때문에 공공 공사가 멈추는 걸 봤다고 말하겠어요. 진짜처럼 들리는 건 진짜이기 때문인데, 다른 사람의 이야기일 뿐이죠.
 
 ### 장면 2 — 호텔 로비, 늦은 오후 (통역 사미라와의 첫 만남)
 015. SAMIRA: O senhor deve ser o doutor Ricardo Nogueira. Meu nome é Samira Tannus, serei a sua intérprete. A empresa pediu que eu ficasse à disposição o dia inteiro, até amanhã à noite.
@@ -108,8 +107,8 @@
 027. SAMIRA: O tom, sem dúvida. Uma palavra errada se corrige. Um tom errado pode acabar com uma negociação em dez segundos. Por isso eu prefiro dizer "o senhor Karim sugere" em vez de "o senhor Karim exige".
      사미라: 단연 어조예요. 틀린 단어는 고치면 되지만 틀린 어조는 10초 만에 협상을 끝낼 수 있어요. 그래서 "카림 씨가 요구합니다" 대신 "카림 씨가 제안합니다"라고 하는 편이에요.
 
-028. KAIO: Isso é sabedoria de diplomata. Vou dormir cedo hoje, então. O senhor Sampaio queria jantar, mas eu mando um recado dizendo que o voo foi cansativo e a gente se vê amanhã de manhã.
-     카이우: 외교관 같은 지혜네요. 그럼 오늘은 일찍 잘게요. 삼파이우 씨가 저녁을 하자고 했지만 비행이 피곤했다고 전하고 내일 아침에 뵙겠다고 할게요.
+028. KAIO: Isso é sabedoria de diplomata. Vou dormir cedo hoje, então. O senhor Gilberto queria jantar, mas eu mando um recado dizendo que o voo foi cansativo e a gente se vê amanhã de manhã.
+     카이우: 외교관 같은 지혜네요. 그럼 오늘은 일찍 잘게요. 질베르투 씨가 저녁을 하자고 했지만 비행이 피곤했다고 전하고 내일 아침에 뵙겠다고 할게요.
 
 029. SAMIRA: Eu aviso a ele. Boa noite, doutor Ricardo, e se precisar de qualquer coisa, a recepção tem o meu número. A cidade é bonita, mas as distâncias enganam.
      사미라: 제가 전할게요. 안녕히 주무세요, 노게이라 박사님. 필요한 게 있으면 프런트에 제 번호가 있어요. 도시는 아름답지만 거리가 사람을 속여요.
@@ -148,7 +147,7 @@
 
 
 ### 장면 4 — 호텔 식당, 이튿날 정오 (사미라, 질베르투와 점심)
-040. GILBERTO: Doutor Ricardo, finalmente! Eu sou o Gilberto Sampaio. Peço desculpa por não ter ido buscar o senhor no aeroporto, mas a agenda aqui é uma loucura. Sente, sente, vamos almoçar antes da reunião.
+040. GILBERTO: Doutor Ricardo, finalmente! Eu sou o Gilberto Santana. Peço desculpa por não ter ido buscar o senhor no aeroporto, mas a agenda aqui é uma loucura. Sente, sente, vamos almoçar antes da reunião.
      질베르투: 히카르두 박사님, 드디어! 질베르투 삼파이우입니다. 공항에 못 나가서 죄송합니다. 여기 일정이 정신없어서요. 앉으세요, 앉으세요, 회의 전에 점심부터 합시다.
 
 041. KAIO: Muito prazer, senhor Gilberto. A culpa foi minha de chegar cansado, e a Samira foi uma ótima anfitriã. Ela me explicou como funciona o ritual do chá, que eu confesso não conhecer.
@@ -194,7 +193,7 @@
      질베르투: 네, 그래서 회의는 2시 반에 짧고 간결하게 합니다. 정오에 기도하고 기분 좋게 돌아와요. 4시까지 서명하면 오늘은 성공한 거죠.
 
 
-### 장면 5 — 호텔 비즈니스센터, 오후 1시 (카이우가 거울 앞에서 위장 신분을 점검한다)
+### 장면 5 — 호텔 비즈니스센터, 오후 1시 (카이우가 질문 공세 직전에 마지막 점검을 한다)
 055. TADEU: Kaio, aqui é o Tadeu, e eu falo pelo canal seguro. O Azulão empatou, ou seja, tudo normal. Mas eu fiz uma pesquisa e descobri que a Samira Tannus tem um primo trabalhando na tesouraria da Alvorada.
      타데우: 카이우, 타데우예요, 보안 채널로 말해요. 아줄랑이 비겼어요, 즉 이상 없다는 뜻이죠. 그런데 조사해 보니 사미라 타누스에게 알보라다 재무팀에서 일하는 사촌이 있어요.
 

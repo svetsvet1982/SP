@@ -2,7 +2,7 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 리우 보타포구 호텔, 투카 동네 네이지 부인의 아파트, 알보라다 건설사 센트로 본사 회의실 · 시점/날짜: 5월 마지막 주 수요일 밤~월요일 오전
-> - 등장인물: KAIO, HELENA, ORESTES(전화), DONA NEIDE, TADEU, JÚLIA, BRUNO, MARCOS VELOSO, ROBERTO FALCÃO, DIEGO PINHEIRO, RENATA GOUVEIA(필라르 엔지니어링 대표, 48세, 새 단역), SAMIRA(아랍어 통역사, 새 단역, 대사표기는 INTÉRPRETE), KARIM AL-NASSER(화상 참석, 리야드)
+> - 등장인물: KAIO, HELENA, ORESTES(전화), DONA NEIDE, TADEU, JÚLIA, BRUNO, MARCOS VELOSO, ROBERTO FALCÃO, DIEGO PINHEIRO, RENATA GOUVEIA(필라르 엔지니어링 대표, 48세, 새 단역), SORAYA(아랍어 통역사, 새 단역, 대사표기는 INTÉRPRETE), KARIM AL-NASSER(화상 참석, 리야드)
 > - 난이도: B2 · 첩보 기술: 정보원 관리(administração de fonte) — 정보원의 동기·위험·가족 사정을 헤아려 접촉 빈도와 약속의 한계를 정하고 안전을 먼저 지키는 운용 기술 ·인쇄·번호·날짜·도장의 불일치를 체크리스트로 훑어 가짜 보증서를 가려내는 절차 · 일상 대화 장면: 장면 3(어머니와 이웃 제파 부인의 점심 식탁: 축구·종교·정치 수다)
 > - 말투·방언 포인트: 카이우는 리우식 "caraca", "pô", "tá ligado". 엘레나는 미나스식 "uai", "trem", "nó". 타데우는 "oxente", "visse?". 카림은 [em árabe]로 말하고 통역사가 포르투갈어로 옮긴다(통역은 짧고 정중한 문장). 네이지 부인은 리우 서민 동네의 따뜻한 수다.
 
@@ -281,8 +281,8 @@
 080. ROBERTO: Bom dia a todos. Que bom que a consultoria pôde vir hoje, doutor Kaio, doutora Júlia. O senhor Karim al-Nasser já está conectado de Riad, e a nossa intérprete, a senhora Samira, vai nos ajudar na tradução simultânea.
      로베르투: 여러분 안녕하세요. 오늘 컨설팅에서 와 주셔서 다행입니다, 카이우 박사님, 줄리아 박사님. 카림 알나세르 씨는 리야드에서 이미 접속했고 통역사 사미라 씨가 동시통역을 도와줄 겁니다.
 
-081. INTÉRPRETE: Bom dia a todos. Eu sou Samira Haddad, intérprete juramentada de árabe e português. Peço que falem com frases curtas e façam pausas, para que eu possa traduzir com exatidão. Obrigada.
-     통역사: 안녕하세요, 여러분. 아랍어-포르투갈어 선서 통역사 사미라 하다드입니다. 정확하게 옮길 수 있도록 짧은 문장으로 말하고 중간에 쉬어 주세요. 감사합니다.
+081. INTÉRPRETE: Bom dia a todos. Eu sou Soraya Karam, intérprete juramentada de árabe e português. Peço que falem com frases curtas e façam pausas, para que eu possa traduzir com exatidão. Obrigada.
+     통역사: 안녕하세요, 여러분. 아랍어-포르투갈어 선서 통역사 소라이아 카람입니다. 정확하게 옮길 수 있도록 짧은 문장으로 말하고 중간에 쉬어 주세요. 감사합니다.
 
 082. KARIM: [em árabe] Boa tarde, senhores. Peço desculpas pelo horário, aqui já passa do meio-dia. Agradeço a presença de todos e espero que esta reunião seja breve e produtiva.
      카림: [아랍어] 안녕하십니까, 여러분. 시간대 때문에 죄송합니다, 여기는 벌써 정오가 지났습니다. 모두 참석해 주셔서 감사하고 이 회의가 간결하고 생산적이길 바랍니다.
@@ -296,8 +296,8 @@
 085. KAIO: Doutor Roberto, com licença. Antes de seguir, eu preciso registrar que a consultoria que represento tem um parecer técnico, solicitado pela seguradora de garantia, sobre os efeitos do aditivo na apólice. Posso entregar uma cópia aos presentes?
      카이우: 로베르투 박사님, 실례합니다. 진행 전에 제가 대표하는 컨설팅이 보증 보험사의 요청으로 작성한 추가 합의서가 증권에 미치는 영향에 대한 기술 의견서가 있다는 것을 기록해야 합니다. 참석자분들께 사본을 드려도 될까요?
 
-086. ROBERTO: Naturalmente, doutor Kaio, a transparência é bem-vinda. Samira, por favor, avise ao senhor Karim que há um parecer técnico, e peça um momento para a leitura.
-     로베르투: 물론입니다, 카이우 박사님, 투명성은 환영입니다. 사미라 씨, 카림 씨에게 기술 의견서가 있음을 알리고 읽을 시간을 달라고 전해 주세요.
+086. ROBERTO: Naturalmente, doutor Kaio, a transparência é bem-vinda. Soraya, por favor, avise ao senhor Karim que há um parecer técnico, e peça um momento para a leitura.
+     로베르투: 물론입니다, 카이우 박사님, 투명성은 환영입니다. 소라이아 씨, 카림 씨에게 기술 의견서가 있음을 알리고 읽을 시간을 달라고 전해 주세요.
 
 087. INTÉRPRETE: O senhor Roberto informa que há um parecer técnico de uma consultoria, ligado à seguradora, e solicita um momento para a leitura do documento antes da assinatura.
      통역사: 로베르투 씨가 보험사와 관련된 컨설팅의 기술 의견서가 있다고 알리며, 서명 전에 서류를 읽을 시간을 요청한다고 합니다.
@@ -342,7 +342,7 @@
      줄리아: 하지만 초안에는 그렇게 쓰여 있지 않아요. "추가 합의서를 포함한 계약 총액에 대해"라고 되어 있습니다. 의도가 다르다면 서명 전에 문구를 바꿔야 해요, 아니면 위험한 모호성이 남습니다.
 
 100. ROBERTO: É um erro de redação, doutora, e a gente corrige agora mesmo, com uma emenda de próprio punho. Mas o diabo mora nos detalhes, e eu agradeço a atenção. Samira, faça o favor de explicar ao senhor Karim.
-     로베르투: 문구 오류입니다, 박사님, 지금 바로 자필 수정으로 고치겠습니다. 문제는 디테일에 있으니 주의에 감사드립니다. 사미라 씨, 카림 씨에게 설명해 주시겠습니까.
+     로베르투: 문구 오류입니다, 박사님, 지금 바로 자필 수정으로 고치겠습니다. 문제는 디테일에 있으니 주의에 감사드립니다. 소라이아 씨, 카림 씨에게 설명해 주시겠습니까.
 
 101. INTÉRPRETE: O senhor Roberto explica que a cláusula doze tem um erro de redação, que será corrigido por emenda manuscrita. A taxa de quatro por cento incidiria somente sobre a parcela financiada pelo grupo do senhor Karim.
      통역사: 로베르투 씨는 십이조에 문구 오류가 있어 자필 수정으로 고칠 것이며 사 퍼센트 수수료는 카림 씨 그룹이 조달하는 몫에만 적용된다고 설명합니다.
