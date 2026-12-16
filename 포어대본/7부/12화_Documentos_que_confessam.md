@@ -396,6 +396,39 @@
 120. KAIO: Estarei lá às nove em ponto. E, inspetora, obrigado pelo bacalhau, pela lupa, pela paciência e pela franqueza. A cidade de Lisboa me ensinou mais em um dia do que um mês de relatório.
      카이우: 아홉 시 정각에 가겠습니다. 경감님, 대구와 돋보기, 인내, 솔직함에 감사드려요. 리스본이 하루 만에 한 달치 보고서보다 많이 가르쳐 줬어요.
 
+@@. TERESA: Não agradeças antes do tempo, que ainda não resolvemos nada. Mas deixa-me dizer-te uma coisa de colega para colega. Nesta profissão, quem desconfia de quem ama carrega um peso que ninguém vê, e eu conheço bem esse peso.
+     테레자: 때가 되기 전에 감사하지 마요, 아직 아무것도 해결 못 했어요. 하지만 동료로서 한마디 해 줄게요. 이 직업에서 사랑하는 사람을 의심하는 이는 아무도 못 보는 짐을 지고 있고 저는 그 짐을 잘 알아요.
+
+@@. KAIO: A senhora fala como quem já carregou. Eu não pergunto, mas agradeço a delicadeza. Às vezes a gente só precisa que alguém reconheça o peso, sem tentar tirá-lo das nossas costas.
+     카이우: 짐을 져 본 사람처럼 말씀하시네요. 묻지는 않겠지만 배려에 감사합니다. 가끔은 누가 그 무게를 덜어 주려 하지 않고 그저 알아봐 주길 바라니까요.
+
+@@. TERESA: Dormi mal durante um ano por causa de um irmão meu, e no fim descobri que ele era inocente, e que o meu medo tinha sido a única coisa culpada. Por isso te peço calma, nem acusa, nem absolve até teres papel na mão.
+     테레자: 오빠 때문에 일 년 동안 잠을 설쳤는데 결국 그가 결백하고 유일하게 유죄였던 건 제 두려움이었다는 걸 알았어요. 그래서 침착하라고 부탁해요, 서류를 손에 쥐기 전엔 고발도 사면도 하지 마요.
+
+@@. KAIO: Vou guardar isso, inspetora. Calma, papel e uma vela na igreja. Parece um bom plano para uma quinta-feira em Lisboa, e talvez para o resto da vida.
+     카이우: 새겨 둘게요, 경감님. 침착, 서류, 그리고 성당의 초 한 자루. 리스본의 목요일에, 어쩌면 남은 평생에 좋은 계획 같아요.
+
+@@. LUÍZA: Amor, que alegria, você ligou antes de eu mandar mensagem! Eu estava aqui olhando o sofá e pensando em quanto tempo falta. Como foi o dia, e por favor me diz que você comeu direito, porque a sua mãe me liga todo dia para perguntar.
+     루이자: 여보, 반가워, 내가 메시지 보내기 전에 전화했네! 소파를 보면서 얼마나 남았나 생각 중이었어. 하루는 어땠어, 제대로 먹었다고 말해 줘, 어머님이 매일 전화해서 물으시거든.
+
+@@. KAIO: Comi bacalhau num restaurante pequeno, e depois vim aprender sobre papel falso com um perito que ouve o barulho da folha. Eu sei que parece estranho, mas hoje foi um dos dias mais interessantes da minha carreira.
+     카이우: 작은 식당에서 대구를 먹고 종이 소리를 듣는 전문가에게 위조 종이를 배우러 왔어. 이상하게 들리겠지만 오늘은 내 경력에서 가장 흥미로운 날 중 하나였어.
+
+@@. LUÍZA: Papel falso? Você disse que trabalha em comércio exterior, amor, e agora fala em perito de papel. Eu me pergunto qual é o seu verdadeiro trabalho, mas prefiro não saber, porque o seu sorriso me tranquiliza mais do que qualquer resposta.
+     루이자: 위조 종이? 통상 업무라더니 이제 종이 전문가 얘기를 하네. 진짜 직업이 뭔지 궁금하지만 모르는 게 낫겠어, 당신 미소가 어떤 대답보다 마음을 편하게 해 주니까.
+
+@@. KAIO: O meu trabalho é fazer papel confessar, meu bem, e mais nada que valha a sua preocupação. Quando eu voltar, a gente faz um jantar com o Ícaro e eu conto histórias de bacalhau, sem nenhuma explicação de trabalho.
+     카이우: 내 일은 종이가 자백하게 하는 거야, 여보, 걱정할 만한 건 더 없어. 돌아가면 이카루와 저녁을 먹으면서 일 얘기 없이 대구 이야기를 해 줄게.
+
+@@. LUÍZA: Gostei, o Ícaro vai adorar. Ele me perguntou hoje se você tinha dito alguma coisa sobre a viagem, e eu falei que você só reclama do frio e do café. Ele riu e disse que isso é a sua cara.
+     루이자: 좋아, 이카루가 좋아할 거야. 오늘 당신이 여행에 대해 뭐라고 했냐고 묻길래 추위와 커피 불평만 한다고 했어. 그 애가 웃으며 당신답다고 하더라.
+
+@@. KAIO: Isso é a minha cara mesmo. Dorme bem, meu amor, e dá um beijo no gato do vizinho, que ele vai achar que é de mim. Eu te amo, e daqui a pouco volto para casa.
+     카이우: 정말 나다운 말이네. 잘 자, 내 사랑, 이웃집 고양이에게 뽀뽀해 줘, 내가 한 줄 알 거야. 사랑해, 곧 집에 돌아갈게.
+
+@@. LUÍZA: Também te amo, bobo. Cuida-se, e acende uma vela para a gente em alguma igreja, que eu sei que a sua mãe vai pedir, e eu também quero a minha parte.
+     루이자: 나도 사랑해, 바보. 몸 조심하고 성당 아무 데서나 우리를 위해 초 하나 켜 줘, 어머님이 부탁하실 걸 알고 나도 내 몫을 원해.
+
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 위조 선적 서류의 연필 참조 번호 JS-0421(작전 내부 번호), 세디유 없는 철자 "exportacao", 가운데를 가로지른 7(중부 유럽식 필체), 두 번 접근 요청한 브라질리아 이름(미공개), 사진 속 노란 모자와 운송 회사 "Rio Claro Transportes"(이카루의 회사 고객이기도 함 — 우연 가능성 유지), 헬레나가 접근 목록을 확인하겠다고 약속, 카이우는 아직 누구도 단정하지 않음.
 - 다음 화로 이어지는 끈: 다음 날 아침 아홉 시 테레자의 사무실에서 종이 명단을 확인한다. 윌메르가 개선된 활주로에서 더 무거운 화물 비행을 준비 중이다(13화 이후 작전과 연결 가능).
