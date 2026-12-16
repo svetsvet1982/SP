@@ -155,8 +155,8 @@
 043. WILMER: Boa tarde. O tempo mudou, sim, e mudou depressa, como muda a vida de um piloto. Senta nomás, brasileiro, que ninguém aqui morde, só os mosquitos.
      윌메르: 안녕하세요. 날씨가 바뀐 건 맞아요, 그것도 빨리요, 조종사의 삶이 바뀌듯이. 그냥 앉아요, 브라질 양반. 여기서 무는 건 모기뿐이에요.
 
-044. KAIO: Obrigado. Eu notei que o senhor disse "senta nomás". A Camila me falou desse "nomás", que quer dizer algo tipo "fica à vontade, sem cerimônia", certo?
-     카이우: 고맙습니다. '센타 노마스'라고 하셨죠. 카밀라가 그 '노마스'에 대해 말해 줬는데, '편히 하세요, 격식 없이' 같은 뜻이 맞나요?
+044. KAIO: Obrigado. Eu me lembro desse "nomás" do mercado, e a Camila já me explicou o que ele quer dizer, que quer dizer algo tipo "fica à vontade, sem cerimônia", certo?
+     카이우: 고맙습니다. 시장에서도 그 '노마스'를 들었는데, 카밀라가 그 말에 대해 설명해 줬어요. '편히 하세요, 격식 없이' 같은 뜻이 맞나요?
 
 045. WILMER: Isso mesmo. Em Bogotá a Camila nunca diz "nomás", ela diz "usted" até pro gato. Aqui a gente diz "vos", e eu falo "vos" até com o padre, só que o padre me corrige, e eu faço de conta que não ouvi.
      윌메르: 맞아요. 보고타에서 카밀라는 '노마스'를 절대 안 쓰고 고양이한테도 '우스테드'라고 해요. 여기서는 '보스'라고 하고 저는 신부님한테도 '보스'라고 하는데, 신부님이 고쳐 주면 못 들은 척해요.

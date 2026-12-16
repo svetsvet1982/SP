@@ -154,12 +154,12 @@
 043. TADEU: A gente passa só material de teste nas primeiras vezes, coisa que não machuca ninguém. Se vazar, a gente sabe por onde. É como pôr uma gota de tinta num rio, Kaio.
      타데우: 처음 몇 번은 시험용 자료만 넘겨서 아무도 다치지 않게 해. 새면 어디로 샜는지 알 수 있어. 강에 잉크 한 방울 떨어뜨리는 것과 같아, 카이우.
 
-### 장면 4 — 산타크루스, 소형 비행장 격납고, 오후 4시 (윌메르 초케와 첫 만남)
-044. WILMER: [em espanhol] O senhor é o brasileiro. Chegou pontual, e nesta cidade isso já é motivo de suspeita. Fique onde está, por favor. Quero ver o seu rosto com a luz do hangar antes que diga qualquer coisa.
-     윌메르: [스페인어] 당신이 그 브라질 사람이군요. 정시에 왔는데 이 도시에서는 그것만으로도 의심스럽죠. 그 자리에 계세요. 무슨 말을 하기 전에 격납고 불빛 아래서 얼굴을 보고 싶습니다.
+### 장면 4 — 산타크루스, 소형 비행장 격납고, 오후 4시 (3화 이후 처음 얼굴을 맞대는 윌메르 초케와의 재회)
+044. WILMER: [em espanhol] O senhor é o brasileiro da pimenta de Cochabamba. Chegou pontual outra vez, e nesta cidade isso já é motivo de suspeita. No mercado eu só vi o senhor de relance, então fique onde está, por favor, que eu quero ver o seu rosto com a luz do hangar antes que diga qualquer coisa.
+     윌메르: [스페인어] 코차밤바 고추의 그 브라질 사람이군요. 또 정시에 왔는데 이 도시에서는 그것만으로도 의심스럽죠. 시장에서는 얼핏 봤을 뿐이니 그 자리에 계세요. 무슨 말을 하기 전에 격납고 불빛 아래서 얼굴을 보고 싶습니다.
 
-045. KAIO: [em espanhol] Como o senhor quiser, senhor Choque. Me chamo Caio Moreira, sou consultor de logística, e venho da parte de uma amiga em comum, a Camila. Ela disse que o senhor sabe mais de caminhos que qualquer mapa.
-     카이우: [스페인어] 원하시는 대로 하세요, 초케 씨. 저는 카이우 모레이라, 물류 컨설턴트이고 공통의 친구 카밀라의 소개로 왔습니다. 그녀가 당신은 어떤 지도보다 길을 잘 안다고 하더군요.
+045. KAIO: [em espanhol] Como o senhor quiser, senhor Choque. Desta vez eu não venho pela pimenta, venho como Caio Moreira, consultor de logística, a mando da nossa amiga em comum, a Camila, pra conversar com calma. Ela disse que o senhor sabe mais de caminhos que qualquer mapa.
+     카이우: [스페인어] 원하시는 대로 하세요, 초케 씨. 이번에는 고추 때문이 아니라 카이우 모레이라, 물류 컨설턴트로서 공통의 친구 카밀라의 부탁으로 차분히 얘기하러 왔습니다. 그녀가 당신은 어떤 지도보다 길을 잘 안다고 하더군요.
 
 046. WILMER: [em espanhol] A Camila diz muitas coisas. Algumas são verdade, outras são pra gente se sentir elogiado. Mas já que veio até aqui, sente-se. Aquele banco de madeira está limpo, e o café da garrafa térmica não está tão ruim.
      윌메르: [스페인어] 카밀라는 말이 많아요. 일부는 진실이고 일부는 사람을 우쭐하게 만들려는 말이죠. 하지만 여기까지 오셨으니 앉으세요. 저 나무 벤치는 깨끗하고 보온병 커피도 그렇게 나쁘지 않아요.

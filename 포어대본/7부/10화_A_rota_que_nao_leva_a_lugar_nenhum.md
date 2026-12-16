@@ -33,7 +33,7 @@
 002. HELENA: Bom dia, Kaio. Uai, que ventoinha é essa? Você está num hotel ou numa serraria? Quero ouvir o relatório inteiro, sem pressa e sem enfeite.
      엘레나: 좋은 아침이에요, 카이우. 어머, 무슨 선풍기가 그래요? 호텔이에요, 제재소예요? 보고는 서두르지 말고 꾸밈 없이 전부 듣고 싶어요.
 
-003. KAIO: Vamos por partes. Na semana passada a Camila, em Bogotá, passou o nome do Wilmer Choque, o piloto boliviano que faz o trecho entre Santa Cruz e a fronteira com carga que não consta em nenhum manifesto oficial.
+003. KAIO: Vamos por partes. Na semana passada a Camila, em Bogotá, me levou até o Wilmer Choque, o piloto boliviano que eu já vi uma vez no mercado, que faz o trecho entre Santa Cruz e a fronteira com carga que não consta em nenhum manifesto oficial.
      카이우: 차근차근 말씀드리죠. 지난주에 보고타의 카밀라가 볼리비아 조종사 윌메르 초케의 이름을 넘겼습니다. 산타크루스와 국경 사이를 나르는데, 짐이 어떤 공식 적하목록에도 없습니다.
 
 004. HELENA: Eu li o resumo. O que me preocupa é que o Wilmer aceitou conversar rápido demais. Piloto que aceita de primeira ou está desesperado, ou está sendo usado como isca.
@@ -143,7 +143,7 @@
 038. TADEU: Gravou direitinho, tá mais aplicado que meu sobrinho na escola. Vai com Deus e com o chapéu que a Helena mandou usar. O relógio manda um alerta se você apertar a coroa duas vezes, e eu escuto tudo daqui, viu?
      타데우: 잘 외웠네, 우리 조카보다 열심이야. 하느님과 함께, 그리고 엘레나가 쓰라고 한 모자와 함께 가. 시계 크라운을 두 번 누르면 경고가 가고, 나는 여기서 다 듣고 있어, 알지?
 
-### 장면 4 — 산타크루스 시내, 오전~낮 (카이우가 시장을 걸으며 윌메르 첫 만남의 규칙을 점검하고 타데우는 시계 신호만 받는다)
+### 장면 4 — 산타크루스 시내, 오전~낮 (카이우가 시장을 걸으며 윌메르와 다음 만남의 규칙을 점검하고 타데우는 시계 신호만 받는다)
 039. KAIO: Moça, bom dia. Esta loja vende peça de trator? Eu sou representante de uma firma de Goiás e estou procurando correia para colheitadeira, o tipo que aguenta lama e calor.
      카이우: 아가씨, 안녕하세요. 이 가게에서 트랙터 부품도 파나요? 저는 고이아스 회사 대리인이고 진흙과 더위를 견디는 수확기용 벨트를 찾고 있어요.
 
@@ -229,12 +229,12 @@
 066. CHICO: [em espanhol] Chico, para servirle, y si me dice "vos" yo me siento rejuvenecido. Que le vaya bien con su negocio, hermano.
      치쿠: [스페인어] 치쿠입니다, 도와드릴 일 있으면요. 그리고 "vos"라고 불러 주면 젊어진 기분이에요. 사업 잘 되길 바라요, 형제.
 
-### 장면 6 — 구 공항 옆 카페, 오후 네 시 (윌메르와 첫 대면)
-067. WILMER: Você é o senhor Mendonça, o comprador de Goiás? Eu sou o Wilmer, mas pode me chamar de Choque, que todo mundo aqui me chama assim desde os tempos da escola de aviação.
-     윌메르: 고이아스에서 온 구매자 멘돈사 씨죠? 저는 윌메르인데 초케라고 부르세요. 항공 학교 시절부터 다들 그렇게 불러요.
+### 장면 6 — 구 공항 옆 카페, 오후 네 시 (윌메르와 카페에서 다시 마주 앉다)
+067. WILMER: Então o senhor é o Mendonça, o comprador de Goiás? No mercado eu conheci outro nome, mas aqui todo mundo tem dois, então não reclamo. Continue me chamando de Choque, como todo mundo desde os tempos da escola de aviação.
+     윌메르: 그러니까 고이아스에서 온 구매자 멘돈사 씨군요? 시장에서는 다른 이름을 들었지만 여기선 다들 이름이 둘이니 불평은 안 해요. 계속 초케라고 부르세요, 항공 학교 시절부터 다들 그렇게 불러요.
 
-068. KAIO: Prazer, Choque. Pode me chamar de Kaio, e se for mais confortável, eu uso "vos" e você usa "tu" ou "você", do jeito que a língua sair mais natural pra nós dois.
-     카이우: 반갑습니다, 초케. 저는 카이우예요. 더 편하면 제가 "vos"를 쓰고 당신은 "tu"나 "você"를 써도 돼요. 둘 다 말이 자연스러운 쪽으로 해요.
+068. KAIO: Bom te rever, Choque. Pode me chamar de Kaio daqui pra frente, e se for mais confortável, eu uso "vos" e você usa "tu" ou "você", do jeito que a língua sair mais natural pra nós dois.
+     카이우: 다시 봬서 반가워요, 초케. 이제부터는 카이우라고 불러요. 더 편하면 제가 "vos"를 쓰고 당신은 "tu"나 "você"를 써도 돼요. 둘 다 말이 자연스러운 쪽으로 해요.
 
 069. WILMER: Aqui no oriente a gente é de "vos" mesmo, mas eu falo português com sotaque de fronteira, então me perdoe se eu misturar. Sente, o café da Lupe é forte, daqueles que acordam até defunto.
      윌메르: 이 동부에서는 정말 "vos"를 쓰지만 제 포르투갈어는 국경 억양이라 섞이면 용서하세요. 앉아요, 루페네 커피는 죽은 사람도 깨울 만큼 진해요.
