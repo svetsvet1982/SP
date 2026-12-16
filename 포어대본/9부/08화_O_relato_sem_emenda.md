@@ -1,4 +1,4 @@
-# 9부 8화 — A sala sem janela (창 없는 방)
+# 9부 8화 — O relato sem emenda (이음매 없는 진술)
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아(ABIN 본부 국장실·감찰 면담실·구내식당·지하 주차장), 카이우의 집 근처 바  · 시점/날짜: 9부 2막 중반, 7화 다음 날 새벽부터 밤까지 하루
 > - 등장인물: KAIO, HELENA, TADEU, JÚLIA, BRUNO, ORESTES, FAUSTO, NEIDE(전화)

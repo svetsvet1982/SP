@@ -306,89 +306,133 @@
 089. KAIO: Combinado, Alice. Um beijo, e agradece pelo seu tempo. Eu preciso almoçar, porque prometi pra minha mãe que ia mandar uma foto do prato.
      카이우: 좋아요, 앨리스. 키스 보내고 시간 내 줘서 고마워요. 점심 먹어야 해요, 어머니께 접시 사진을 보내겠다고 약속했거든요.
 
-### 장면 8 — 호텔 방, 저녁 7시 (시모니와 함께 정치인 약점 잡기 분석)
+### 장면 8 — 시내 식당, 오후 2시 30분 (점심과 복기, 축구 이야기)
 
-090. SIMONE: Boa noite. Tadeu me mandou a gravação da reunião, e eu confesso que a parte do deputado Aurélio Bastos me deixou com um nó no estômago. Isso é grave.
+090. TADEU: Chegou o seu prato, Caio Nogueira. Arroz, feijão, bife e ovo frito. Tira a foto e manda pra dona Neide antes que ela mande a polícia atrás de nós.
+     타데우: 네 접시 나왔어, 카이우 노게이라. 밥, 콩, 스테이크, 계란 프라이. 사진 찍어서 네이지 부인께 보내, 경찰 보내시기 전에.
+
+091. KAIO: Já tirei e já mandei. Ela respondeu em dez segundos: "Cadê a salada?". Minha mãe é a única auditora que consegue achar uma folha de alface que está faltando.
+     카이우: 벌써 찍어 보냈어. 십 초 만에 "샐러드는 어디 있니?" 하셨어. 우리 엄마는 없는 상추 한 장을 찾아내는 유일한 감사관이야.
+
+092. TADEU: Agora que o prato está salvo, vamos à nossa auditoria. Você errou uma coisa hoje: o detalhe da lente. Você falou dois dias pra mim, e a Alice entendeu três.
+     타데우: 접시는 구했으니 우리 감사로 가자. 오늘 하나 틀렸어, 렌즈 세부. 나한텐 이틀이라 했고 앨리스는 사흘로 이해했어.
+
+093. KAIO: Eu sei, e foi culpa minha, que expliquei rápido demais. A lição que eu tiro é que cada detalhe da cobertura precisa estar escrito num papel que todo mundo da equipe leia.
+     카이우: 알아, 내 잘못이야, 너무 빨리 설명했어. 내가 얻은 교훈은 위장의 모든 세부를 팀 모두가 읽는 종이에 적어야 한다는 거야.
+
+094. TADEU: Isso. E o lado bom: ela reagiu bem e disse "não lembro direito", que é a melhor saída. Gente de verdade esquece, só mentiroso lembra tudo, tá ligado?
+     타데우: 그래. 좋은 점은 그녀가 잘 대응해서 "정확히 기억 안 나요"라고 했다는 거야, 최고의 탈출구지. 진짜 사람은 잊고 거짓말쟁이만 다 기억해, 알지?
+
+095. KAIO: Falando em lembrar, o que você achou da Adriana? Quando eu falei do pagamento em dinheiro, ela ficou rápida demais, como se tivesse decorado a resposta.
+     카이우: 기억 얘기가 나왔으니, 아드리아나는 어땠어? 현금 지급을 말하자 너무 빠르게 답했고 대답을 외운 듯했어.
+
+096. TADEU: Eu percebi também. Ela disse "nada de estranho" duas vezes, e quem repete isso geralmente está tentando convencer a si mesmo. Aquilo me pareceu um discurso ensaiado pra cliente novo.
+     타데우: 나도 느꼈어. "이상한 건 없어요"를 두 번 말했는데, 그걸 반복하는 사람은 보통 자신을 설득하는 중이야. 신규 고객용으로 연습한 연설 같았어.
+
+097. KAIO: E o Rodrigo, que fala de deputado como quem fala de futebol. Ele realmente acha que é um gênio. E o seu time, o Sport, jogaria melhor que o Azulão se a gente comparasse o ego dele com o do goleiro?
+     카이우: 그리고 의원을 축구처럼 말하는 호드리구는 자신이 천재라고 진짜 믿어. 네 팀 스포르치가 그의 자존심과 우리 골키퍼의 자존심을 비교했을 때 아줄랑보다 잘할까?
+
+098. TADEU: Hahaha, o ego do Rodrigo ia ser o artilheiro e o goleiro ao mesmo tempo. O Sport ia perder de goleada, e o árbitro ia ficar do lado dele, porque ele conhece até o apitador.
+     타데우: 하하하, 호드리구의 자존심이 득점왕이자 골키퍼가 될 거야. 스포르치는 대패하고 심판은 그 편일 거야, 심판까지 아는 사람이니까.
+
+099. KAIO: Brincadeira à parte, a conversa do deputado me deixou com um peso. Tem coisa que a gente descobre e queria não ter descoberto, e isso é uma delas.
+     카이우: 농담은 그만하고 의원 얘기가 마음에 무겁게 남았어. 알게 됐지만 모르고 싶었던 일이 있는데 이게 그런 거야.
+
+100. TADEU: A gente não escolhe o que descobre, Kaio, escolhe o que faz depois. O Rodrigo coleciona vergonha de político, mas a gente coleciona prova de verdade, e prova de verdade pesa mais.
+     타데우: 뭘 알게 될지는 선택 못 해, 카이우, 그 뒤에 뭘 할지만 선택해. 호드리구는 정치인의 수치를 모으지만 우린 진짜 증거를 모아, 진짜 증거가 더 무거워.
+
+101. KAIO: Boa frase. Vou roubar e usar com o meu pai quando ele reclamar do síndico de novo. Anda, termina o prato que a gente tem que voltar pro hotel e escrever o relatório.
+     카이우: 좋은 말이네. 훔쳐서 아버지가 또 관리인 불평하실 때 써야겠다. 어서 접시 비워, 호텔로 돌아가 보고서를 써야 해.
+
+102. TADEU: Escrever relatório depois do almoço é a pior parte do trabalho. A minha cabeça só funciona bem depois do cafezinho, e olha que eu sou pernambucano, a terra do cafezinho forte.
+     타데우: 점심 뒤 보고서 쓰는 게 일의 최악이야. 내 머리는 커피 한 잔 뒤에야 돌아가고, 난 진한 커피의 땅 페르남부쿠 사람인데도 그래.
+
+103. KAIO: Então pede dois, e põe na conta do Caio Nogueira, que é um diretor de produtora com muito dinheiro e pouca memória pra recibo. Bora.
+     카이우: 그럼 두 잔 시켜서 돈 많고 영수증 기억은 약한 제작사 대표 카이우 노게이라 계산에 올려. 가자.
+
+### 장면 9 — 호텔 방, 저녁 7시 (시모니와 함께 정치인 약점 잡기 분석)
+
+104. SIMONE: Boa noite. Tadeu me mandou a gravação da reunião, e eu confesso que a parte do deputado Aurélio Bastos me deixou com um nó no estômago. Isso é grave.
      시모니: 좋은 저녁이에요. 타데우가 회의 녹음을 보냈는데 아우렐리우 바스투스 의원 부분에서 속이 꼬였어요. 이건 심각해요.
 
-091. KAIO: Eu também fiquei assim. O Rodrigo disse, com o maior orgulho, que "guarda uma memória": uma foto, uma nota e uma promessa por escrito. É chantagem descrita como seguro.
+105. KAIO: Eu também fiquei assim. O Rodrigo disse, com o maior orgulho, que "guarda uma memória": uma foto, uma nota e uma promessa por escrito. É chantagem descrita como seguro.
      카이우: 저도 그랬어요. 호드리구가 아주 자랑스럽게 사진, 메모, 서면 약속이라는 "기억"을 보관한다고 했죠. 보험으로 포장한 협박이에요.
 
-092. TADEU: E o padrão bate com o que eu li nos registros. O deputado votou duas vezes a favor de um projeto de incentivo que deu isenção de imposto pra empresas ligadas à Aurora. Votou um mês depois do fim de semana na casa de campo.
+106. TADEU: E o padrão bate com o que eu li nos registros. O deputado votou duas vezes a favor de um projeto de incentivo que deu isenção de imposto pra empresas ligadas à Aurora. Votou um mês depois do fim de semana na casa de campo.
      타데우: 그리고 패턴이 제가 읽은 기록과 맞아요. 의원은 아우로라 연관 회사들에 세금 면제를 준 장려 법안에 두 번 찬성했어요. 별장 주말 한 달 뒤에 투표했고요.
 
-093. SIMONE: Pra ser justa, a gente não pode ligar o voto à festa sem prova. O Rodrigo pode dizer que só foram amigos e que o deputado votou por convicção. Preciso do que ele chama de "memória".
+107. SIMONE: Pra ser justa, a gente não pode ligar o voto à festa sem prova. O Rodrigo pode dizer que só foram amigos e que o deputado votou por convicção. Preciso do que ele chama de "memória".
      시모니: 공정하게 말해 증거 없이 표결과 파티를 연결할 순 없어요. 호드리구는 친구였을 뿐이고 의원은 소신으로 찍었다고 할 수 있죠. 그가 "기억"이라 부르는 게 필요해요.
 
-094. KAIO: A Leilani estava na festa naquele fim de semana, segundo a dona Fátima. Se ela viu alguma coisa, ela pode ser a testemunha que a gente precisa, mas eu não quero expor a menina.
+108. KAIO: A Leilani estava na festa naquele fim de semana, segundo a dona Fátima. Se ela viu alguma coisa, ela pode ser a testemunha que a gente precisa, mas eu não quero expor a menina.
      카이우: 파치마 부인 말로는 레일라니가 그 주말 파티에 있었어요. 뭔가 봤다면 우리에게 필요한 증인일 수 있지만 그 아이를 노출시키고 싶지 않아요.
 
-095. TADEU: Kaio, o seu celular novo está vibrando, e a mensagem é só uma palavra: "mãe". É a Leilani. Ela está pedindo pra falar, e deve ser algo importante.
+109. TADEU: Kaio, o seu celular novo está vibrando, e a mensagem é só uma palavra: "mãe". É a Leilani. Ela está pedindo pra falar, e deve ser algo importante.
      타데우: 카이우, 새 휴대폰이 울려, 메시지는 한 단어 "엄마"야. 레일라니야. 통화를 요청하는데 중요한 일일 거야.
 
-096. KAIO: Eu atendo no viva-voz, mas todo mundo fica calado. Alô, Leilani? Aqui é o Caio. Você está sozinha? Pode falar sem pressa.
+110. KAIO: Eu atendo no viva-voz, mas todo mundo fica calado. Alô, Leilani? Aqui é o Caio. Você está sozinha? Pode falar sem pressa.
      카이우: 스피커로 받을 테니 모두 조용히 해요. 여보세요, 레일라니? 카이우예요. 혼자 있어요? 서두르지 말고 말해요.
 
-097. LEILANI: Estou no banheiro do prédio, com a torneira aberta, pra ninguém ouvir. Eu lembrei de uma coisa e fiquei com medo de esquecer: no fim de semana da casa de campo, eu vi o deputado Aurélio.
+111. LEILANI: Estou no banheiro do prédio, com a torneira aberta, pra ninguém ouvir. Eu lembrei de uma coisa e fiquei com medo de esquecer: no fim de semana da casa de campo, eu vi o deputado Aurélio.
      레일라니: 건물 화장실에서 수도를 틀어 놓고 아무도 못 듣게 하고 있어요. 하나 떠올랐는데 잊을까 봐 겁나요, 별장 주말에 아우렐리우 의원을 봤어요.
 
-098. KAIO: Obrigado por confiar. Fala só o que você tem certeza. Não invente nada, e não tente adivinhar. O que você viu, com que pessoa, em qual cômodo?
+112. KAIO: Obrigado por confiar. Fala só o que você tem certeza. Não invente nada, e não tente adivinhar. O que você viu, com que pessoa, em qual cômodo?
      카이우: 믿어 줘서 고마워요. 확실한 것만 말해요. 아무것도 지어내거나 추측하지 마요. 뭘 봤고, 누구와 있었고, 어느 방이었죠?
 
-099. LEILANI: Ele estava na sala de jogos, com um copo na mão, e o Rodrigo o chamou pra "ver uma coisa". Eu vi um fotógrafo que eu conhecia, o Beto Zonta, com uma câmera, e ele me pediu pra sair do corredor.
+113. LEILANI: Ele estava na sala de jogos, com um copo na mão, e o Rodrigo o chamou pra "ver uma coisa". Eu vi um fotógrafo que eu conhecia, o Beto Zonta, com uma câmera, e ele me pediu pra sair do corredor.
      레일라니: 그는 오락실에서 손에 잔을 들고 있었는데 호드리구가 "뭘 좀 보라"며 불렀어요. 제가 아는 사진가 베투 존타가 카메라를 들고 있었고 복도에서 나가라고 했어요.
 
-100. SIMONE: Leilani, aqui é a delegada Simone. Você tem alguma ideia de onde ele guarda essas fotos? Num computador, num cofre ou num armário?
+114. SIMONE: Leilani, aqui é a delegada Simone. Você tem alguma ideia de onde ele guarda essas fotos? Num computador, num cofre ou num armário?
      시모니: 레일라니, 연방경찰 시모니 서장입니다. 그 사진을 어디 보관하는지 아세요? 컴퓨터, 금고, 아니면 장롱?
 
-101. LEILANI: Eu ouvi o Rodrigo dizer pro Beto Zonta que tudo vai pro "cofre azul" da casa de campo, o mesmo onde ficam os envelopes de dinheiro. Foi só isso, eu juro que não sei de mais nada.
+115. LEILANI: Eu ouvi o Rodrigo dizer pro Beto Zonta que tudo vai pro "cofre azul" da casa de campo, o mesmo onde ficam os envelopes de dinheiro. Foi só isso, eu juro que não sei de mais nada.
      레일라니: 호드리구가 베투 존타에게 전부 별장 "파란 금고"로 간다고 하는 걸 들었어요, 현금 봉투가 있는 그 금고요. 그게 다예요, 더는 정말 몰라요.
 
-102. KAIO: Você foi ótima, Leilani. Agora fecha a torneira, volta pro quarto e faz de conta que nada aconteceu. Se algum dia sentir perigo, manda de novo a palavra "mãe", e a gente chega.
+116. KAIO: Você foi ótima, Leilani. Agora fecha a torneira, volta pro quarto e faz de conta que nada aconteceu. Se algum dia sentir perigo, manda de novo a palavra "mãe", e a gente chega.
      카이우: 아주 잘했어요, 레일라니. 이제 수도를 잠그고 방으로 돌아가 아무 일 없던 척해요. 위험하면 "엄마"라고 다시 보내요, 우리가 가요.
 
-103. LEILANI: Obrigada. Eu só queria ser livre pra voltar pra minha mãe em Goiânia. Boa noite, e que Deus ajude vocês.
+117. LEILANI: Obrigada. Eu só queria ser livre pra voltar pra minha mãe em Goiânia. Boa noite, e que Deus ajude vocês.
      레일라니: 고마워요. 전 그냥 고이아니아 엄마에게 돌아갈 자유가 있으면 좋겠어요. 안녕히 주무세요, 하느님이 여러분을 도우시길.
 
-### 장면 9 — 호텔 방, 밤 9시 20분 (엘레나의 결정과 비앙카의 메시지, 후크)
+### 장면 10 — 호텔 방, 밤 9시 20분 (엘레나의 결정과 비앙카의 메시지, 후크)
 
-104. HELENA: Ouvi tudo pelo canal, e eu preciso de um momento pra processar. Um deputado, um cofre azul, um fotógrafo e uma menina de vinte e três anos com coragem de sobra. Isso virou outro tipo de operação.
+118. HELENA: Ouvi tudo pelo canal, e eu preciso de um momento pra processar. Um deputado, um cofre azul, um fotógrafo e uma menina de vinte e três anos com coragem de sobra. Isso virou outro tipo de operação.
      엘레나: 채널로 다 들었고 정리할 시간이 좀 필요해. 의원, 파란 금고, 사진가, 용기가 넘치는 스물세 살 아가씨. 이건 다른 종류의 작전이 됐어.
 
-105. KAIO: Eu concordo, chefe. Agora temos a perna do cachê, a do aluguel e a da publicidade, e mais uma peça: a coleção de provas contra políticos, que protege o esquema e dá poder ao Rodrigo.
+119. KAIO: Eu concordo, chefe. Agora temos a perna do cachê, a do aluguel e a da publicidade, e mais uma peça: a coleção de provas contra políticos, que protege o esquema e dá poder ao Rodrigo.
      카이우: 동의합니다, 팀장님. 출연료, 임대, 광고 다리에 더해 하나가 더 있어요. 정치인 약점 모음이 구조를 보호하고 호드리구에게 힘을 줍니다.
 
-106. HELENA: Isso significa que, se a gente chegar perto demais, ele não vai só fugir, vai reagir com chantagem. E você, Kaio, tem mulher, família e uma mãe que reza por você. Eu penso nisso toda noite.
+120. HELENA: Isso significa que, se a gente chegar perto demais, ele não vai só fugir, vai reagir com chantagem. E você, Kaio, tem mulher, família e uma mãe que reza por você. Eu penso nisso toda noite.
      엘레나: 그건 우리가 너무 가까이 가면 그가 도망만 치지 않고 협박으로 반응한다는 뜻이야. 그리고 카이우, 자네는 아내와 가족과 기도하는 어머니가 있어. 난 매일 밤 그걸 생각해.
 
-107. KAIO: Eu também penso, chefe. Mas se a gente recuar agora, a Leilani e as outras meninas continuam presas num sistema de papel falso e de medo. Eu não consigo dormir em paz com isso.
+121. KAIO: Eu também penso, chefe. Mas se a gente recuar agora, a Leilani e as outras meninas continuam presas num sistema de papel falso e de medo. Eu não consigo dormir em paz com isso.
      카이우: 저도 생각합니다, 팀장님. 하지만 지금 물러서면 레일라니와 다른 아가씨들은 가짜 서류와 공포의 시스템에 갇힌 채예요. 그러면 마음 편히 못 자요.
 
-108. HELENA: Eu sei, por isso você ainda trabalha pra mim. Escuta: a gente vai montar uma operação de busca no cofre azul, com mandado, com a delegada Simone e um juiz de confiança. Nada de pressa.
+122. HELENA: Eu sei, por isso você ainda trabalha pra mim. Escuta: a gente vai montar uma operação de busca no cofre azul, com mandado, com a delegada Simone e um juiz de confiança. Nada de pressa.
      엘레나: 알아, 그래서 아직 내 밑에서 일하는 거고. 들어: 영장을 갖고 시모니 서장과 믿을 판사와 함께 파란 금고 수색 작전을 짤 거야. 서두르지 않고.
 
-109. SIMONE: Já tenho o nome de uma promotora de confiança, a doutora Cecília Viana, que não se assusta fácil. Ela vai pedir o mandado ao juiz, mas vai querer prova da lavagem em três pontos, e a gente está perto.
+123. SIMONE: Já tenho o nome de uma promotora de confiança, a doutora Cecília Viana, que não se assusta fácil. Ela vai pedir o mandado ao juiz, mas vai querer prova da lavagem em três pontos, e a gente está perto.
      시모니: 믿을 만한 검사 이름이 있어요, 쉽게 놀라지 않는 세실리아 비아나 박사예요. 판사에게 영장을 청구하겠지만 세탁에 대한 세 지점 증거를 원할 텐데 우린 가까워요.
 
-110. TADEU: E ela aceita levar o caso do deputado junto com a lavagem, ou prefere separar? Eu pergunto porque, quando tem político no meio, muita gente de repente fica com pressa de arquivar tudo.
+124. TADEU: E ela aceita levar o caso do deputado junto com a lavagem, ou prefere separar? Eu pergunto porque, quando tem político no meio, muita gente de repente fica com pressa de arquivar tudo.
      타데우: 그리고 검사님은 의원 건을 세탁과 함께 다루나요, 따로 하나요? 정치인이 끼면 갑자기 다들 서둘러 전부 덮으려 해서 묻는 거예요.
 
-111. SIMONE: Ela aceita os dois, mas quer o caso do deputado num pedido separado, pra ninguém dizer que a gente usou a festa pra atingir um político. Está ficando sério, e eu já marquei a conversa pra depois de amanhã.
+125. SIMONE: Ela aceita os dois, mas quer o caso do deputado num pedido separado, pra ninguém dizer que a gente usou a festa pra atingir um político. Está ficando sério, e eu já marquei a conversa pra depois de amanhã.
      시모니: 둘 다 맡지만 의원 건은 별도 청구를 원해요, 우리가 파티를 정치인 공격에 이용했다고 말하지 못하게요. 심각해지고 있고 모레로 대화 약속을 잡았어요.
 
-112. KAIO: Deixa eu ver. É um número desconhecido, mas a mensagem diz: "Caio, aqui é a Bianca. Eu preciso falar com você, sozinha, longe da agência. Tem um lugar tranquilo onde a gente possa se encontrar amanhã?"
+126. KAIO: Deixa eu ver. É um número desconhecido, mas a mensagem diz: "Caio, aqui é a Bianca. Eu preciso falar com você, sozinha, longe da agência. Tem um lugar tranquilo onde a gente possa se encontrar amanhã?"
      카이우: 볼게요. 모르는 번호인데 메시지는 "카이우, 비앙카예요. 에이전시에서 먼 곳에서 혼자 얘기해야 해요. 내일 만날 수 있는 조용한 장소가 있을까요?"
 
-113. TADEU: Ela achou o seu número de cobertura. Isso quer dizer que alguém da Aurora ou da Brilho Norte passou o contato pra ela, ou que a Bianca está investigando o Caio Nogueira por conta própria.
+127. TADEU: Ela achou o seu número de cobertura. Isso quer dizer que alguém da Aurora ou da Brilho Norte passou o contato pra ela, ou que a Bianca está investigando o Caio Nogueira por conta própria.
      타데우: 그녀가 네 위장 번호를 찾았어. 아우로라나 브리유 노르치 누가 연락처를 줬거나 비앙카가 카이우 노게이라를 자기 방식으로 조사하는 거야.
 
-114. HELENA: Ou as duas coisas. Não responda hoje, e não deixe o telefone no quarto sem sinal. Amanhã cedo a gente decide o que fazer, e eu vou pedir uma avaliação da Bianca ao nosso analista de perfil.
+128. HELENA: Ou as duas coisas. Não responda hoje, e não deixe o telefone no quarto sem sinal. Amanhã cedo a gente decide o que fazer, e eu vou pedir uma avaliação da Bianca ao nosso analista de perfil.
      엘레나: 둘 다일 수도 있어. 오늘은 답하지 말고, 휴대폰을 신호 없는 방에 두지 마. 내일 아침 대응을 정하고 분석 요원에게 비앙카 평가를 요청할게.
 
-115. KAIO: Entendido. Mas eu pergunto sem rodeios, chefe: se ela quer me encontrar sozinha, pode ser uma armadilha do Rodrigo ou um pedido de socorro. A diferença é o que a gente faz depois.
+129. KAIO: Entendido. Mas eu pergunto sem rodeios, chefe: se ela quer me encontrar sozinha, pode ser uma armadilha do Rodrigo ou um pedido de socorro. A diferença é o que a gente faz depois.
      카이우: 알겠습니다. 하지만 돌려 말하지 않고 여쭐게요, 팀장님. 혼자 만나자는 게 호드리구의 함정일 수도 구조 요청일 수도 있어요. 차이는 그 뒤의 대응이에요.
 
-116. HELENA: Exatamente. E eu não vou te mandar a esse encontro sem rede, sem escuta e sem plano de saída. Agora vai dormir, que amanhã o Brasil precisa de um homem de cabeça fria.
+130. HELENA: Exatamente. E eu não vou te mandar a esse encontro sem rede, sem escuta e sem plano de saída. Agora vai dormir, que amanhã o Brasil precisa de um homem de cabeça fria.
      엘레나: 바로 그거야. 그리고 안전망, 감청, 탈출 계획 없이는 자네를 그 만남에 보내지 않을 거야. 이제 자, 내일 브라질은 냉정한 사람이 필요해.
 
 
