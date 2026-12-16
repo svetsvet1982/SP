@@ -1,4 +1,4 @@
-# 2부 A–Z 색인 (핵심 표현 201개)
+# 2부 A–Z 색인 (핵심 표현 206개)
 
 
 ## A
@@ -47,7 +47,8 @@
 
 - **dar a cara a tapa** — 위험을 무릅쓰고 정면으로 나서다 · 12화, 15화
 - **dar a volta por cima** — 역경을 딛고 일어서다 · 1화, 14화, 18화
-- **dar bandeira** — 티를 내다, 정체를 들키다 · 3화
+- **dar bandeira** — 티를 내다, 정체를 들키다 · 3화, 9화
+- **dar cara de** — ~처럼 보이게 하다 · 7화
 - **dar de cara com** — 맞닥뜨리다, 우연히 마주치다 · 11화
 - **dar no pé** — 도망치다, 줄행랑치다 · 17화
 - **dar o primeiro passo** — 첫걸음을 떼다 · 6화
@@ -74,6 +75,7 @@
 - **Deus escreve certo por linhas tortas.** — 하느님은 굽은 줄로도 바르게 쓰신다(속담) · 12화
 - **dígito verificador** — 검증 숫자 (번호가 맞는지 확인하는 마지막 숫자) · 3화
 - **dinheiro vivo** — 현금 · 6화, 10화, 13화
+- **duro de roer** — 다루기 만만치 않은 · 7화
 
 ## E
 
@@ -85,6 +87,7 @@
 - **estar com o pé atrás** — 의심하며 경계하다 · 16화
 - **estar de olho aberto** — 정신 바짝 차리고 경계하다 · 5화
 - **estar na cara** — 뻔히 드러나 있다 · 11화
+- **estar na mira** — 표적이 되어 있다, 주시당하다 · 9화
 - **estar por dentro** — 내막을 잘 알고 있다 · 7화
 
 ## F
@@ -115,6 +118,7 @@
 
 ## G
 
+- **ganhar tempo** — 시간을 벌다 · 9화
 - **garimpo** — 금 채굴(장), 채굴 현장 · 3화
 - **gestão de fonte** — 정보원 관리 · 13화
 - **graças a Deus** — 하느님 덕분에, 다행히 · 12화
@@ -169,6 +173,7 @@
 - **não é à toa** — 괜히 그런 게 아니다 · 2화
 - **não esquentar a cabeça** — 너무 걱정하지 않다 · 5화
 - **não existe almoço grátis** — 공짜 점심은 없다 · 6화
+- **não nascer ontem** — 어제 태어난 게 아니다, 만만치 않다 · 9화
 - **Não tem almoço grátis.** — 공짜 점심은 없다(속담) · 10화
 - **não ter nada a esconder** — 숨길 게 아무것도 없다 · 3화
 - **não ter nada a ver** — 아무 관련이 없다 · 14화
