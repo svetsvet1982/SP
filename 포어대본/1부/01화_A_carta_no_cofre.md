@@ -210,7 +210,7 @@
      카이우: 직원도 세금도 사무실도 없는 광업 회사라. 급하게 만든 껍데기 회사 같네.
 
 059. TADEU: Foi o que eu pensei. E tem o servidor, o nome dele está no papel: Sebastião Furtado, chamado de Tião. Cinquenta e sete anos, vinte e oito de casa.
-     타데우: 나도 그렇게 생각했어. 그리고 담당 직원, 서류에 이름이 있어, 세바스치앙 푸르타두, 티앙이라고 불러. 57세에 근속 28년.
+     타데우: 나도 그렇게 생각했어. 그리고 담당 직원, 서류에 이름이 있어, 세바스티앙 푸르타두, 티앙이라고 불러. 57세에 근속 28년.
 
 060. KAIO: Vinte e oito anos de serviço e, de repente, assina uma licença estranha. Ou ele é cúmplice, ou ele tem medo de alguém.
      카이우: 28년을 일하다가 갑자기 이상한 허가서에 서명한다. 공범이거나 누군가가 무섭거나 둘 중 하나겠지.
@@ -416,7 +416,7 @@
      카이우: 반갑습니다, 박사님. 말씀하세요, 주의 깊게 듣고 있습니다. 탑승 전에 알아야 할 게 뭔가요?
 
 125. MARLENE: O servidor Sebastião Furtado é o único homem que pode me dizer como esse papel nasceu. Só que ele está com medo, e medo faz gente calar.
-     마를레니: 세바스치앙 푸르타두 직원이 이 서류가 어떻게 생겼는지 말해 줄 수 있는 유일한 사람이에요. 그런데 겁먹고 있고, 두려움은 사람을 입 다물게 하죠.
+     마를레니: 세바스티앙 푸르타두 직원이 이 서류가 어떻게 생겼는지 말해 줄 수 있는 유일한 사람이에요. 그런데 겁먹고 있고, 두려움은 사람을 입 다물게 하죠.
 
 126. KAIO: A senhora já falou com ele?
      카이우: 그분과 이미 얘기해 보셨나요?

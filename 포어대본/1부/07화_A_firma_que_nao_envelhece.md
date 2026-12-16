@@ -30,8 +30,8 @@
 001. HELENA: Bom dia, pessoal. Antes de começar, Kaio, me lembra rapidinho onde a gente parou na semana passada, com o alvará da mineradora de Manaus.
      엘레나: 좋은 아침이에요, 여러분. 시작하기 전에 카이우, 지난주에 마나우스 광산 허가서 건으로 우리가 어디까지 했는지 간단히 다시 말해 줘요.
 
-002. KAIO: Bom dia, Helena. A gente tem o alvará da Mineração Boa Esperança, emitido pelo IFAN em Manaus, e no rodapé tem uma assinatura que não parece ser do fiscal de campo.
-     카이우: 좋은 아침입니다, 엘레나. 우리에게는 마나우스 IFAN이 발급한 보아 에스페란사 광산 허가서가 있는데, 아래쪽 서명이 현장 감독관의 것 같지 않습니다.
+002. KAIO: Bom dia, Helena. A gente tem o alvará da mineradora Serra Dourada, emitido pelo IFAN em Manaus, e no rodapé tem uma assinatura que não parece ser do fiscal de campo.
+     카이우: 좋은 아침입니다, 엘레나. 우리에게는 마나우스 IFAN이 발급한 세하 도우라다 광업사 허가서가 있는데, 아래쪽 서명이 현장 감독관의 것 같지 않습니다.
 
 003. HELENA: Uai, e de quem é a assinatura, então? Você já sabe ou ainda está só desconfiando?
      엘레나: 어머, 그럼 누구 서명이라는 거죠? 이미 알아냈나요, 아니면 아직 의심만 하는 건가요?
@@ -271,8 +271,8 @@
 078. TIÃO: Obrigado. Eu faço esse trabalho há trinta anos e sempre fui um homem certinho. Nunca peguei nem um clipe da repartição.
      티앙: 고맙습니다. 저는 이 일을 삼십 년 했고 늘 반듯한 사람이었습니다. 관청에서 클립 하나 가져간 적 없어요.
 
-079. KAIO: Eu sei, e é por isso que estou aqui. Eu preciso entender como o alvará da Boa Esperança chegou à sua mesa.
-     카이우: 압니다, 그래서 제가 여기 있는 겁니다. 보아 에스페란사 허가서가 어떻게 당신 책상에 왔는지 이해해야 해요.
+079. KAIO: Eu sei, e é por isso que estou aqui. Eu preciso entender como o alvará da Serra Dourada chegou à sua mesa.
+     카이우: 압니다, 그래서 제가 여기 있는 겁니다. 세하 도우라다 허가서가 어떻게 당신 책상에 왔는지 이해해야 해요.
 
 080. TIÃO: O processo normal passa por três mesas: a minha, a do fiscal e a da diretoria. Mas esse alvará chegou pronto, num envelope fechado.
      티앙: 정상적인 절차는 책상 세 개를 거칩니다. 제 책상, 감독관 책상, 그리고 국장실이요. 그런데 이 허가서는 봉투에 담겨 이미 완성돼서 왔어요.
@@ -359,8 +359,8 @@
 106. ZÉ: Fala, Kaio, tudo bem, rapaz? Aqui em Manaus tá um calor de rachar, nem a sombra do mamoeiro aguenta.
      제: 여, 카이우, 잘 지내나, 젊은이? 여기 마나우스는 갈라질 만큼 더워서 파파야 나무 그늘도 못 견뎌.
 
-107. KAIO: Boa noite, Zé. Aqui também tá quente, mas é calor seco. Você conseguiu o que eu te pedi sobre a Boa Esperança?
-     카이우: 안녕하세요, 제. 여기도 덥지만 건조한 더위예요. 부탁한 보아 에스페란사 건은 알아봤어요?
+107. KAIO: Boa noite, Zé. Aqui também tá quente, mas é calor seco. Você conseguiu o que eu te pedi sobre a Serra Dourada?
+     카이우: 안녕하세요, 제. 여기도 덥지만 건조한 더위예요. 부탁한 세하 도우라다 건은 알아봤어요?
 
 108. ZÉ: Conseguir eu consegui, mas deu trabalho, viu? Fui conversar com um cunhado meu que trabalha no porto e ele conhece o povo da mina.
      제: 알아내긴 했지, 그런데 쉽지 않았어. 항구에서 일하는 매형을 만나 이야기했는데 그 사람이 광산 사람들을 알아.
@@ -368,8 +368,8 @@
 109. KAIO: Ótimo. E o que o seu cunhado falou? Pode contar sem pressa, eu estou anotando.
      카이우: 좋아요. 매형이 뭐라고 했나요? 서두르지 말고 말해요, 적고 있어요.
 
-110. ZÉ: Ele disse que a Boa Esperança não tem escritório em Manaus, só uma caixa postal e um endereço que é um prédio abandonado.
-     제: 매형 말로는 보아 에스페란사는 마나우스에 사무실이 없고 우편 사서함 하나랑 버려진 건물 주소뿐이래.
+110. ZÉ: Ele disse que a Serra Dourada não tem escritório em Manaus, só uma caixa postal e um endereço que é um prédio abandonado.
+     제: 매형 말로는 세하 도우라다는 마나우스에 사무실이 없고 우편 사서함 하나랑 버려진 건물 주소뿐이래.
 
 111. KAIO: Um prédio abandonado? Então a empresa existe só no papel. Isso é um sinal bem típico de empresa de fachada.
      카이우: 버려진 건물이요? 그럼 회사는 서류에만 있는 거네요. 전형적인 유령 회사 신호예요.
@@ -446,7 +446,7 @@
      타데우: 고이아니아 좋습니다, 상관님. 제가 가짜 회사 명함과 웹페이지를 준비할게요.
 
 135. HELENA: Então está decidido. Kaio, você viaja domingo. Eu aviso o Nilson, o piloto, que vai levar você até a região da mina.
-     엘레나: 그럼 결정됐어요. 카이우, 일요일에 출발해요. 조종사 닐송에게 연락해서 광산 지역까지 데려가게 할게요.
+     엘레나: 그럼 결정됐어요. 카이우, 일요일에 출발해요. 조종사 니우송에게 연락해서 광산 지역까지 데려가게 할게요.
 
 
 ### 장면 10 — 브라질리아, ABIN 복도, 금요일 저녁 (한 주를 마무리하며 다음 화로 이어진다)
@@ -495,4 +495,4 @@
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 가짜 서명(인쇄된 토너 서명, 취소된 양식 4398번), 광산 땅이 죽은 사람 명의, "브라질리아 박사"라는 정체불명의 배후(제 두 히우가 전해 들음), 티앙의 떨리는 목소리의 전화 메시지.
-- 다음 화로 이어지는 끈: 카이우가 위장 신분(고이아니아 물류 컨설턴트)으로 일요일에 마나우스행, 닐송이 경비행기로 광산 지역까지 수송, 티앙에게 보안 전화 확인.
+- 다음 화로 이어지는 끈: 카이우가 위장 신분(고이아니아 물류 컨설턴트)으로 일요일에 마나우스행, 니우송이 경비행기로 광산 지역까지 수송, 티앙에게 보안 전화 확인.

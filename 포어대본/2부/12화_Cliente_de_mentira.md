@@ -40,7 +40,7 @@
      카이우: 그리고 거짓은 아무도 확인 안 하는 세부에 있지. 회사 이름, 사업자 번호, 그리고 앨리스 토레스와 두 친구가 확인해 주기로 한 고객 목록.
 
 005. TADEU: Agora vem o teste duro. Eu vou ser o Rodrigo e vou te fazer perguntas rápidas, sem aviso. Qual é o último comercial que você fez, e pra quem?
-     타데우: 이제 어려운 시험이야. 내가 호드리구가 되어 예고 없이 빠른 질문을 할게. 마지막으로 만든 광고는 뭐고 누구를 위한 거였어?
+     타데우: 이제 어려운 시험이야. 내가 로드리구가 되어 예고 없이 빠른 질문을 할게. 마지막으로 만든 광고는 뭐고 누구를 위한 거였어?
 
 006. KAIO: Foi um comercial de quinze segundos pra uma rede de farmácias de Goiânia, filmado em dois dias numa fazenda perto de Pirenópolis. O diretor de arte era o Wagner, e a chuva atrasou a segunda diária.
      카이우: 고이아니아 약국 체인용 십오 초짜리 광고로, 피레노폴리스 근처 농장에서 이틀 동안 찍었어요. 아트 디렉터는 와그네르였고 비가 와서 둘째 날 촬영이 지연됐죠.
@@ -52,7 +52,7 @@
      카이우: 좋아요, 비는 뺄게요. 장비 문제였어요. 렌즈가 결함 있게 도착해서 대여점이 다른 걸 보내 줄 때까지 못 찍었죠. 흔한 일이고 제작자라면 다 겪어 봤어요.
 
 009. TADEU: Perfeito, equipamento é desculpa honesta. Agora a pergunta traiçoeira: se o Rodrigo perguntar "mas por que você veio buscar agência em São Paulo, e não em Brasília?", o que você responde?
-     타데우: 완벽해, 장비는 정직한 변명이야. 이제 함정 질문. 호드리구가 "왜 브라질리아가 아니라 상파울루에서 에이전시를 찾아요?"라고 하면 뭐라고 답해?
+     타데우: 완벽해, 장비는 정직한 변명이야. 이제 함정 질문. 로드리구가 "왜 브라질리아가 아니라 상파울루에서 에이전시를 찾아요?"라고 하면 뭐라고 답해?
 
 010. KAIO: Eu respondo sem rodeios: em Brasília tem pouca modelo e pouca estrutura, e o cliente quer uma cara paulistana. E a minha fonte é de boca em boca, um amigo me falou bem da Aurora.
      카이우: 돌리지 않고 답하죠. 브라질리아엔 모델도 설비도 적고 고객이 상파울루 느낌의 얼굴을 원한다고요. 출처는 입소문, 친구가 아우로라 칭찬을 했다고 하고요.
@@ -142,13 +142,13 @@
 ### 장면 4 — 브리유 노르치 사무실, 오전 11시 (광고 대행사 재무 담당 아드리아나와 첫 만남)
 
 037. ADRIANA: Bom dia, senhor Nogueira! Eu sou a Adriana, gerente financeira da Brilho Norte. O Rodrigo falou muito bem do senhor ontem, e eu fiquei curiosa pra conhecer o homem da Janela Aberta.
-     아드리아나: 안녕하세요, 노게이라 씨! 브리유 노르치 재무 책임자 아드리아나입니다. 호드리구가 어제 당신 칭찬을 많이 해서 자넬라 아베르타 대표를 만나 보고 싶었어요.
+     아드리아나: 안녕하세요, 노게이라 씨! 브리유 노르치 재무 책임자 아드리아나입니다. 로드리구가 어제 당신 칭찬을 많이 해서 자넬라 아베르타 대표를 만나 보고 싶었어요.
 
 038. KAIO: Bom dia, Adriana, o prazer é meu. E me chama de Caio, por favor, que "senhor Nogueira" é o nome do meu pai, e ele ainda está vivo e brigando com o síndico do prédio dele.
      카이우: 안녕하세요, 아드리아나, 영광입니다. 그냥 카이우라고 부르세요, "노게이라 씨"는 우리 아버지 이름이고 아직 살아 계셔서 건물 관리인과 싸우고 계세요.
 
 039. ADRIANA: Ha, ha, então vou te chamar de Caio. O Rodrigo vai chegar em dez minutos, e eu aproveito pra apresentar a nossa estrutura. Somos pequenos, mas fazemos campanha em vários estados.
-     아드리아나: 하하, 그럼 카이우라고 부를게요. 호드리구는 십 분 뒤 오니 그 사이 저희 구조를 소개할게요. 작지만 여러 주에서 캠페인을 해요.
+     아드리아나: 하하, 그럼 카이우라고 부를게요. 로드리구는 십 분 뒤 오니 그 사이 저희 구조를 소개할게요. 작지만 여러 주에서 캠페인을 해요.
 
 040. KAIO: Vários estados é uma coisa que me interessa. A minha empresa quer filmar um comercial de roupa de verão, com quatro modelos, uma equipe de dez pessoas e uns cinco dias de gravação em São Paulo.
      카이우: 여러 주라는 게 흥미롭네요. 우리 회사는 여름옷 광고를 찍고 싶어요, 모델 넷, 스태프 열 명, 상파울루에서 닷새 촬영이고요.
@@ -178,56 +178,56 @@
      카이우: 현금이요? 일부는 현금으로 내고 계산서는 전액 발행할 수 있다는 뜻인가요? 돌리지 않고 묻는 건 우리 회계사가 이상한 일이면 두통을 앓아서예요.
 
 049. ADRIANA: Calma, calma, nada de estranho. A nota sai certinha, com imposto e tudo. O dinheiro é só uma facilidade pro cliente que não gosta de burocracia bancária. Mas isso o Rodrigo explica melhor.
-     아드리아나: 진정하세요, 이상한 건 없어요. 계산서는 세금까지 정확히 나가요. 현금은 은행 절차를 싫어하는 고객을 위한 편의일 뿐이고요. 하지만 호드리구가 더 잘 설명해요.
+     아드리아나: 진정하세요, 이상한 건 없어요. 계산서는 세금까지 정확히 나가요. 현금은 은행 절차를 싫어하는 고객을 위한 편의일 뿐이고요. 하지만 로드리구가 더 잘 설명해요.
 
-### 장면 5 — 브리유 노르치 회의실, 오전 11시 30분 (호드리구가 합류하고 카이우가 떠보기)
+### 장면 5 — 브리유 노르치 회의실, 오전 11시 30분 (로드리구가 합류하고 카이우가 떠보기)
 
 050. RODRIGO: Caio, meu amigo, desculpa o atraso! O trânsito de São Paulo é uma sociedade secreta contra os pontuais. Já viu a proposta que a Adriana preparou?
-     호드리구: 카이우, 늦어서 미안해요! 상파울루 교통은 시간 지키는 사람에 맞선 비밀결사 같아요. 아드리아나가 준비한 제안서는 보셨어요?
+     로드리구: 카이우, 늦어서 미안해요! 상파울루 교통은 시간 지키는 사람에 맞선 비밀결사 같아요. 아드리아나가 준비한 제안서는 보셨어요?
 
 051. KAIO: Vi, sim. Eu estava dizendo pra Adriana que o valor me assustou. Eu tenho uma agência de Belo Horizonte me oferecendo quase um terço, e não parece ser menos profissional.
      카이우: 네. 아드리아나에게 금액이 놀랍다고 말하던 참이에요. 벨루오리존치 에이전시가 거의 삼 분의 일에 제안했는데 덜 전문적이진 않아 보이거든요.
 
 052. RODRIGO: Ah, Belo Horizonte, terra de gente simpática e de queijo bom, mas lá ninguém entrega o que promete no prazo. Quando eu faço uma promessa, eu cumpro até as vírgulas, e o senhor vai ver.
-     호드리구: 아, 벨루오리존치, 친절한 사람과 좋은 치즈의 땅이지만 거긴 약속을 기한 내에 지키는 사람이 없죠. 전 약속하면 쉼표까지 지키는데 직접 보시게 될 거예요.
+     로드리구: 아, 벨루오리존치, 친절한 사람과 좋은 치즈의 땅이지만 거긴 약속을 기한 내에 지키는 사람이 없죠. 전 약속하면 쉼표까지 지키는데 직접 보시게 될 거예요.
 
 053. KAIO: Gosto de quem cumpre vírgula. Mas eu preciso entender uma coisa: por que o preço de vocês inclui "relacionamento"? Que relacionamento é esse, com quem, e por que eu pagaria por ele?
      카이우: 쉼표까지 지키는 사람이 좋아요. 하지만 이해해야 할 게 있어요. 왜 가격에 "관계"가 포함되죠? 누구와의 관계이고 제가 왜 값을 내야 하죠?
 
 054. RODRIGO: Boa pergunta. O relacionamento é o que protege o seu comercial: autorização de locação, liberação de local público, apoio na prefeitura e, quando precisa, um aval político. Eu tenho amigos em lugares bons.
-     호드리구: 좋은 질문이에요. 관계는 광고를 보호하는 겁니다. 촬영 허가, 공공장소 사용 승인, 시청 지원, 필요하면 정치적 보증까지요. 좋은 자리에 친구들이 있죠.
+     로드리구: 좋은 질문이에요. 관계는 광고를 보호하는 겁니다. 촬영 허가, 공공장소 사용 승인, 시청 지원, 필요하면 정치적 보증까지요. 좋은 자리에 친구들이 있죠.
 
 055. KAIO: Aval político? Eu estou pisando em ovos aqui, Rodrigo, porque faço comerciais de roupa, e não pretendo mexer com política. Se eu tiver que pedir favor a deputado, eu prefiro que o meu cliente fique em outra cidade.
      카이우: 정치적 보증이요? 전 옷 광고를 만들 뿐이고 정치를 건드릴 생각이 없어요. 의원에게 부탁해야 한다면 고객은 다른 도시에 있는 게 낫겠어요.
 
 056. RODRIGO: Hahaha, o senhor fala como quem já levou susto. Eu só dei um exemplo. Mas, por exemplo, no mês passado, um deputado estadual, o Aurélio Bastos, passou um fim de semana na nossa casa de campo e se divertiu bastante.
-     호드리구: 하하, 놀란 적 있는 분처럼 말하시네요. 그냥 예를 든 거예요. 하지만 예컨대 지난달에 주 의원 아우렐리우 바스투스가 우리 별장에서 주말을 보내고 아주 즐겼어요.
+     로드리구: 하하, 놀란 적 있는 분처럼 말하시네요. 그냥 예를 든 거예요. 하지만 예컨대 지난달에 주 의원 아우렐리우 바스투스가 우리 별장에서 주말을 보내고 아주 즐겼어요.
 
 057. KAIO: Um deputado estadual passando fim de semana numa casa de campo de agência de modelos. Eu faço cara de paisagem, Rodrigo, mas confesso que isso me chama a atenção, porque é gente bem alta pra uma conversa de comercial.
      카이우: 주 의원이 모델 에이전시 별장에서 주말을 보냈다니요. 무표정하게 있지만 솔직히 눈에 띄네요, 광고 얘기치곤 꽤 높은 사람이니까요.
 
 058. RODRIGO: Alta, mas simples. O Aurélio é um homem que sabe agradecer. Depois daquele fim de semana, ele assinou uma carta de apoio ao nosso projeto de lei de incentivo à moda, e agora ele está muito colaborativo.
-     호드리구: 높지만 소박한 사람이에요. 아우렐리우는 고마움을 아는 사람이죠. 그 주말 뒤로 우리 패션 장려 법안 지지 서한에 서명했고 이제 아주 협조적이에요.
+     로드리구: 높지만 소박한 사람이에요. 아우렐리우는 고마움을 아는 사람이죠. 그 주말 뒤로 우리 패션 장려 법안 지지 서한에 서명했고 이제 아주 협조적이에요.
 
 059. KAIO: Muito colaborativo mesmo. Eu juro que não caio na conversa fácil, mas isso tem cara de contrato. E ele nunca se arrependeu de ter assinado? Eu conheço político, e político adora assinar quando está feliz e esquecer quando acorda no dia seguinte.
      카이우: 정말 협조적이네요. 서명한 걸 후회한 적은 없나요? 전 정치인을 아는데, 기분 좋을 땐 서명하다가 다음 날 깨어나면 잊어버려요.
 
 060. RODRIGO: Esquecer não é o forte dele, porque a gente guarda um pouquinho de memória, tipo uma foto, uma nota, uma promessa por escrito. É um seguro, Caio, e todo bom negócio precisa de um seguro.
-     호드리구: 잊는 건 그의 장기가 못 돼요, 저희가 기억을 조금 보관하거든요, 사진이나 메모, 서면 약속 같은. 보험이에요, 카이우, 좋은 사업엔 보험이 필요해요.
+     로드리구: 잊는 건 그의 장기가 못 돼요, 저희가 기억을 조금 보관하거든요, 사진이나 메모, 서면 약속 같은. 보험이에요, 카이우, 좋은 사업엔 보험이 필요해요.
 
 061. KAIO: Entendi perfeitamente. Um seguro de memória é o melhor tipo de seguro, porque ninguém consegue cancelar. Eu só vou querer ficar fora desse tipo de apólice, se o senhor não se importar.
      카이우: 완벽히 이해했어요. 기억 보험은 최고예요, 아무도 해지 못 하니까. 선생님이 괜찮다면 그런 보험엔 저는 빠지고 싶어요.
 
 062. RODRIGO: Claro, claro, você é um cliente, não um parceiro. Agora vamos voltar ao que importa: o pacote. Você aceita o valor se a Adriana der um desconto de quinze por cento e aceitar metade em dinheiro?
-     호드리구: 물론이죠, 당신은 고객이지 파트너가 아니에요. 이제 중요한 데로 돌아가요, 패키지. 아드리아나가 십오 퍼센트 할인하고 절반을 현금으로 받으면 그 금액을 수락하시겠어요?
+     로드리구: 물론이죠, 당신은 고객이지 파트너가 아니에요. 이제 중요한 데로 돌아가요, 패키지. 아드리아나가 십오 퍼센트 할인하고 절반을 현금으로 받으면 그 금액을 수락하시겠어요?
 
 ### 장면 6 — 회의실, 정오 직전 (카이우가 가짜 광고판을 확인하려 시간을 번다)
 
 063. KAIO: Antes de eu responder, Rodrigo, uma curiosidade profissional. Eu vi no site de vocês que a campanha de uma cerveja foi filmada em Belém, com outdoor na avenida principal. Eu adoraria ver o resultado.
-     카이우: 대답 전에 직업적 호기심이 하나 있어요, 호드리구. 사이트에서 맥주 캠페인을 벨렝에서 찍어 큰 대로에 옥외광고를 걸었다고 봤어요. 결과물을 꼭 보고 싶어요.
+     카이우: 대답 전에 직업적 호기심이 하나 있어요, 로드리구. 사이트에서 맥주 캠페인을 벨렝에서 찍어 큰 대로에 옥외광고를 걸었다고 봤어요. 결과물을 꼭 보고 싶어요.
 
 064. RODRIGO: A campanha da cerveja? Ah, foi um sucesso, mas o cliente é muito reservado, e eu não posso mostrar o material sem autorização. Tem a política de confidencialidade, sabe?
-     호드리구: 맥주 캠페인이요? 아, 성공했는데 고객이 아주 신중해서 허락 없이 자료를 보여 줄 순 없어요. 기밀 유지 방침이 있거든요.
+     로드리구: 맥주 캠페인이요? 아, 성공했는데 고객이 아주 신중해서 허락 없이 자료를 보여 줄 순 없어요. 기밀 유지 방침이 있거든요.
 
 065. KAIO: Sem problema, eu respeito. Mas uma foto do outdoor, que é público e está na rua, qualquer um poderia tirar. Eu só quero ver como ficou a arte, o enquadramento e a luz.
      카이우: 괜찮아요, 존중합니다. 하지만 길에 있는 공개 옥외광고 사진은 누구나 찍을 수 있죠. 디자인, 구도, 빛이 어떻게 나왔는지만 보고 싶어요.
@@ -239,13 +239,13 @@
      카이우: 그렇군요. 아쉽네요, 예쁜 옥외광고 사진을 모았거든요. 그럼 대로 주소가 어디였는지 알려 주세요. 제가 거길 지나가서 뭔가 기억날지도요.
 
 068. RODRIGO: Foi na Avenida Almirante Barroso, perto do shopping. Mas eu estou falando de memória e posso estar errado, porque a gente faz tanta campanha que eu me confundo.
-     호드리구: 알미란치 바호주 대로, 쇼핑몰 근처였어요. 하지만 기억에 의존해 말하는 거라 틀릴 수 있어요, 캠페인이 너무 많아 헷갈려요.
+     로드리구: 알미란치 바호주 대로, 쇼핑몰 근처였어요. 하지만 기억에 의존해 말하는 거라 틀릴 수 있어요, 캠페인이 너무 많아 헷갈려요.
 
 069. KAIO: Almirante Barroso, anotado. Ah, eu tenho uma ligação rápida pra fazer pro meu sócio, que está em Brasília esperando a confirmação do orçamento. Posso usar a sala ao lado cinco minutos?
      카이우: 알미란치 바호주, 적었어요. 아, 브라질리아에서 견적 확인을 기다리는 동업자에게 빨리 전화할 게 있어요. 옆방을 오 분 써도 될까요?
 
 070. RODRIGO: Claro, fica à vontade. A Adriana prepara o contrato rascunho enquanto isso, só pra você ver o formato. Mas me promete que não vai demorar, que eu detesto fazer hora.
-     호드리구: 그럼요, 편히 쓰세요. 그동안 아드리아나가 형식 보시라고 계약서 초안을 준비할게요. 대신 오래 안 걸린다고 약속해요, 전 시간 끄는 걸 질색해요.
+     로드리구: 그럼요, 편히 쓰세요. 그동안 아드리아나가 형식 보시라고 계약서 초안을 준비할게요. 대신 오래 안 걸린다고 약속해요, 전 시간 끄는 걸 질색해요.
 
 071. KAIO: Prometo. Cinco minutos, no máximo. E se o meu sócio perguntar, eu já falo que a recepção foi a melhor do mercado, e que o café aqui é digno de prêmio.
      카이우: 약속해요. 길어야 오 분이에요. 동업자가 물으면 접객이 시장 최고였고 여기 커피는 상 받을 만하다고 말할게요.
@@ -266,7 +266,7 @@
      타데우: 바로 그거야. 이제 동업자와 얘기해서 만족한 얼굴로 돌아가. 오늘 계약은 받아들이지 말고 초안을 가져가 검토한다고 하는 게 이상적이야.
 
 077. KAIO: Pode deixar. E o telefone da Alice Torres, ela já avisou que o assistente do Rodrigo ligou? Eu quero que ela seja a próxima a confirmar a minha história.
-     카이우: 맡겨. 앨리스 토레스 전화는, 호드리구 비서가 걸었다고 이미 알려 줬어? 다음에 내 이야기를 확인해 줄 사람이 그녀이길 바라.
+     카이우: 맡겨. 앨리스 토레스 전화는, 로드리구 비서가 걸었다고 이미 알려 줬어? 다음에 내 이야기를 확인해 줄 사람이 그녀이길 바라.
 
 078. TADEU: Ainda não, mas eu vou ficar de olho no telefone dela com a secretária eletrônica. Se ele ligar durante a reunião, a gente sabe em tempo real.
      타데우: 아직인데, 자동응답기로 그녀 전화를 주시할게. 회의 중에 그가 걸면 실시간으로 알 수 있어.
@@ -277,7 +277,7 @@
      카이우: 앨리스, 목소리 들으니 좋네요. 회의에서 나오는 중이고 마침 당신 생각을 하던 참이에요, 에이전시 사람이 몇 시간 안에 전화할 것 같아서요.
 
 080. ALICE: Querido, ele já ligou! Um rapaz muito educado, que se apresentou como assistente do senhor Rodrigo, perguntou se eu conheço o Caio Nogueira, da Janela Aberta, e por quanto tempo.
-     앨리스: 자기, 이미 걸었어요! 아주 예의 바른 청년이 호드리구 씨 비서라며 카이우 노게이라, 자넬라 아베르타를 아는지, 얼마나 됐는지 묻더군요.
+     앨리스: 자기, 이미 걸었어요! 아주 예의 바른 청년이 로드리구 씨 비서라며 카이우 노게이라, 자넬라 아베르타를 아는지, 얼마나 됐는지 묻더군요.
 
 081. KAIO: E o que você respondeu? Eu quero ter certeza de que a nossa história está igual, porque uma diferença pequena vira uma rachadura grande.
      카이우: 뭐라고 답했어요? 우리 이야기가 같은지 확인하고 싶어요, 작은 차이가 큰 금으로 번지니까요.
@@ -330,16 +330,16 @@
      타데우: 나도 느꼈어. "이상한 건 없어요"를 두 번 말했는데, 그걸 반복하는 사람은 보통 자신을 설득하는 중이야. 신규 고객용으로 연습한 연설 같았어.
 
 097. KAIO: E o Rodrigo, que fala de deputado como quem fala de futebol. Ele realmente acha que é um gênio. E o seu time, o Sport, jogaria melhor que o Azulão se a gente comparasse o ego dele com o do goleiro?
-     카이우: 그리고 의원을 축구처럼 말하는 호드리구는 자신이 천재라고 진짜 믿어. 네 팀 스포르치가 그의 자존심과 우리 골키퍼의 자존심을 비교했을 때 아줄랑보다 잘할까?
+     카이우: 그리고 의원을 축구처럼 말하는 로드리구는 자신이 천재라고 진짜 믿어. 네 팀 스포르치가 그의 자존심과 우리 골키퍼의 자존심을 비교했을 때 아줄랑보다 잘할까?
 
 098. TADEU: Hahaha, o ego do Rodrigo ia ser o artilheiro e o goleiro ao mesmo tempo. O Sport ia perder de goleada, e o árbitro ia ficar do lado dele, porque ele conhece até o apitador.
-     타데우: 하하하, 호드리구의 자존심이 득점왕이자 골키퍼가 될 거야. 스포르치는 대패하고 심판은 그 편일 거야, 심판까지 아는 사람이니까.
+     타데우: 하하하, 로드리구의 자존심이 득점왕이자 골키퍼가 될 거야. 스포르치는 대패하고 심판은 그 편일 거야, 심판까지 아는 사람이니까.
 
 099. KAIO: Brincadeira à parte, a conversa do deputado me deixou com um peso. Tem coisa que a gente descobre e queria não ter descoberto, e isso é uma delas.
      카이우: 농담은 그만하고 의원 얘기가 마음에 무겁게 남았어. 알게 됐지만 모르고 싶었던 일이 있는데 이게 그런 거야.
 
 100. TADEU: A gente não escolhe o que descobre, Kaio, escolhe o que faz depois. O Rodrigo coleciona vergonha de político, mas a gente coleciona prova de verdade, e prova de verdade pesa mais.
-     타데우: 뭘 알게 될지는 선택 못 해, 카이우, 그 뒤에 뭘 할지만 선택해. 호드리구는 정치인의 수치를 모으지만 우린 진짜 증거를 모아, 진짜 증거가 더 무거워.
+     타데우: 뭘 알게 될지는 선택 못 해, 카이우, 그 뒤에 뭘 할지만 선택해. 로드리구는 정치인의 수치를 모으지만 우린 진짜 증거를 모아, 진짜 증거가 더 무거워.
 
 101. KAIO: Boa frase. Vou roubar e usar com o meu pai quando ele reclamar do síndico de novo. Anda, termina o prato que a gente tem que voltar pro hotel e escrever o relatório.
      카이우: 좋은 말이네. 훔쳐서 아버지가 또 관리인 불평하실 때 써야겠다. 어서 접시 비워, 호텔로 돌아가 보고서를 써야 해.
@@ -356,13 +356,13 @@
      시모니: 좋은 저녁이에요. 타데우가 회의 녹음을 보냈는데 아우렐리우 바스투스 의원 부분에서 속이 꼬였어요. 이건 심각해요.
 
 105. KAIO: Eu também fiquei assim. O Rodrigo disse, com o maior orgulho, que "guarda uma memória": uma foto, uma nota e uma promessa por escrito. É chantagem descrita como seguro.
-     카이우: 저도 그랬어요. 호드리구가 아주 자랑스럽게 사진, 메모, 서면 약속이라는 "기억"을 보관한다고 했죠. 보험으로 포장한 협박이에요.
+     카이우: 저도 그랬어요. 로드리구가 아주 자랑스럽게 사진, 메모, 서면 약속이라는 "기억"을 보관한다고 했죠. 보험으로 포장한 협박이에요.
 
 106. TADEU: E o padrão bate com o que eu li nos registros. O deputado votou duas vezes a favor de um projeto de incentivo que deu isenção de imposto pra empresas ligadas à Aurora. Votou um mês depois do fim de semana na casa de campo.
      타데우: 그리고 패턴이 제가 읽은 기록과 맞아요. 의원은 아우로라 연관 회사들에 세금 면제를 준 장려 법안에 두 번 찬성했어요. 별장 주말 한 달 뒤에 투표했고요.
 
 107. SIMONE: Pra ser justa, a gente não pode ligar o voto à festa sem prova. O Rodrigo pode dizer que só foram amigos e que o deputado votou por convicção. Preciso do que ele chama de "memória".
-     시모니: 공정하게 말해 증거 없이 표결과 파티를 연결할 순 없어요. 호드리구는 친구였을 뿐이고 의원은 소신으로 찍었다고 할 수 있죠. 그가 "기억"이라 부르는 게 필요해요.
+     시모니: 공정하게 말해 증거 없이 표결과 파티를 연결할 순 없어요. 로드리구는 친구였을 뿐이고 의원은 소신으로 찍었다고 할 수 있죠. 그가 "기억"이라 부르는 게 필요해요.
 
 108. KAIO: A Leilani estava na festa naquele fim de semana, segundo a dona Fátima. Se ela viu alguma coisa, ela pode ser a testemunha que a gente precisa, mas eu não quero expor a menina.
      카이우: 파치마 부인 말로는 레일라니가 그 주말 파티에 있었어요. 뭔가 봤다면 우리에게 필요한 증인일 수 있지만 그 아이를 노출시키고 싶지 않아요.
@@ -380,13 +380,13 @@
      카이우: 믿어 줘서 고마워요. 확실한 것만 말해요. 아무것도 지어내거나 추측하지 마요. 뭘 봤고, 누구와 있었고, 어느 방이었죠?
 
 113. LEILANI: Ele estava na sala de jogos, com um copo na mão, e o Rodrigo o chamou pra "ver uma coisa". Eu vi um fotógrafo que eu conhecia, o Beto Zonta, com uma câmera, e ele me pediu pra sair do corredor.
-     레일라니: 그는 오락실에서 손에 잔을 들고 있었는데 호드리구가 "뭘 좀 보라"며 불렀어요. 제가 아는 사진가 베투 존타가 카메라를 들고 있었고 복도에서 나가라고 했어요.
+     레일라니: 그는 오락실에서 손에 잔을 들고 있었는데 로드리구가 "뭘 좀 보라"며 불렀어요. 제가 아는 사진가 베투 존타가 카메라를 들고 있었고 복도에서 나가라고 했어요.
 
 114. SIMONE: Leilani, aqui é a delegada Simone. Você tem alguma ideia de onde ele guarda essas fotos? Num computador, num cofre ou num armário?
      시모니: 레일라니, 연방경찰 시모니 서장입니다. 그 사진을 어디 보관하는지 아세요? 컴퓨터, 금고, 아니면 장롱?
 
 115. LEILANI: Eu ouvi o Rodrigo dizer pro Beto Zonta que tudo vai pro "cofre azul" da casa de campo, o mesmo onde ficam os envelopes de dinheiro. Foi só isso, eu juro que não sei de mais nada.
-     레일라니: 호드리구가 베투 존타에게 전부 별장 "파란 금고"로 간다고 하는 걸 들었어요, 현금 봉투가 있는 그 금고요. 그게 다예요, 더는 정말 몰라요.
+     레일라니: 로드리구가 베투 존타에게 전부 별장 "파란 금고"로 간다고 하는 걸 들었어요, 현금 봉투가 있는 그 금고요. 그게 다예요, 더는 정말 몰라요.
 
 116. KAIO: Você foi ótima, Leilani. Agora fecha a torneira, volta pro quarto e faz de conta que nada aconteceu. Se algum dia sentir perigo, manda de novo a palavra "mãe", e a gente chega.
      카이우: 아주 잘했어요, 레일라니. 이제 수도를 잠그고 방으로 돌아가 아무 일 없던 척해요. 위험하면 "엄마"라고 다시 보내요, 우리가 가요.
@@ -400,7 +400,7 @@
      엘레나: 채널로 다 들었고 정리할 시간이 좀 필요해. 의원, 파란 금고, 사진가, 용기가 넘치는 스물세 살 아가씨. 이건 다른 종류의 작전이 됐어.
 
 119. KAIO: Eu concordo, chefe. Agora temos a perna do cachê, a do aluguel e a da publicidade, e mais uma peça: a coleção de provas contra políticos, que protege o esquema e dá poder ao Rodrigo.
-     카이우: 동의합니다, 팀장님. 출연료, 임대, 광고 다리에 더해 하나가 더 있어요. 정치인 약점 모음이 구조를 보호하고 호드리구에게 힘을 줍니다.
+     카이우: 동의합니다, 팀장님. 출연료, 임대, 광고 다리에 더해 하나가 더 있어요. 정치인 약점 모음이 구조를 보호하고 로드리구에게 힘을 줍니다.
 
 120. HELENA: Isso significa que, se a gente chegar perto demais, ele não vai só fugir, vai reagir com chantagem. E você, Kaio, tem mulher, família e uma mãe que reza por você. Eu penso nisso toda noite.
      엘레나: 그건 우리가 너무 가까이 가면 그가 도망만 치지 않고 협박으로 반응한다는 뜻이야. 그리고 카이우, 자네는 아내와 가족과 기도하는 어머니가 있어. 난 매일 밤 그걸 생각해.
@@ -430,7 +430,7 @@
      엘레나: 둘 다일 수도 있어. 오늘은 답하지 말고, 휴대폰을 신호 없는 방에 두지 마. 내일 아침 대응을 정하고 분석 요원에게 비앙카 평가를 요청할게.
 
 129. KAIO: Entendido. Mas eu pergunto sem rodeios, chefe: se ela quer me encontrar sozinha, pode ser uma armadilha do Rodrigo ou um pedido de socorro. A diferença é o que a gente faz depois.
-     카이우: 알겠습니다. 하지만 돌려 말하지 않고 여쭐게요, 팀장님. 혼자 만나자는 게 호드리구의 함정일 수도 구조 요청일 수도 있어요. 차이는 그 뒤의 대응이에요.
+     카이우: 알겠습니다. 하지만 돌려 말하지 않고 여쭐게요, 팀장님. 혼자 만나자는 게 로드리구의 함정일 수도 구조 요청일 수도 있어요. 차이는 그 뒤의 대응이에요.
 
 130. HELENA: Exatamente. E eu não vou te mandar a esse encontro sem rede, sem escuta e sem plano de saída. Agora vai dormir, que amanhã o Brasil precisa de um homem de cabeça fria.
      엘레나: 바로 그거야. 그리고 안전망, 감청, 탈출 계획 없이는 자네를 그 만남에 보내지 않을 거야. 이제 자, 내일 브라질은 냉정한 사람이 필요해.

@@ -2,7 +2,7 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 상파울루 호텔·시립 시장·ABIN 브라질리아 회의실·안전 가옥 · 시점/날짜: 14화 다음 날 월요일 아침부터 수요일 밤까지
-> - 등장인물: KAIO(카이우), HELENA(엘레나), TADEU(타데우), NEIDE(네이지 부인, 전화), BIANCA ROCHA(비앙카), SIMONE PRADO(시모니), RODRIGO SALGADO(호드리구, 전화), 시장 상인(VENDEDOR)
+> - 등장인물: KAIO(카이우), HELENA(엘레나), TADEU(타데우), NEIDE(네이지 부인, 전화), BIANCA ROCHA(비앙카), SIMONE PRADO(시모니), RODRIGO SALGADO(로드리구, 전화), 시장 상인(VENDEDOR)
 > - 난이도: A2+ · 첩보 기술: 브러시 패스(troca de sacolas) — 인파 속에서 똑같은 가방을 맞바꿔 손이 닿지 않게 물건을 전달하는 방법 · 일상 대화 장면: 장면 2 (어머니와 전화, 종교 일화·음식), 장면 9 (바에서 정치 농담·축구)
 > - 말투·방언 포인트: 카이우 caraca, pô. 타데우 oxente, visse. 엘레나 uai, trem, nó. 비앙카는 상파울루식 tipo, meu, né. 상인은 시장 장사꾼 말투(freguês, moço). 시모니는 표준어.
 
@@ -199,7 +199,7 @@
      카이우: 이 대화가 어색하지만 이미 알아챈 걸 숨기는 것보다 낫습니다. 어머니는 너무 늦게 말한 진실은 변명이 된다고 하셨어요.
 
 056. BIANCA: Eu desconfio um pouco, e é por isso que eu confio. Quem se preocupa em ser honesto geralmente é honesto. Quem faz discurso bonito sobre honestidade é o Rodrigo, e olha onde isso me levou.
-     비앙카: 조금 의심해요, 그래서 믿어요. 정직하려고 애쓰는 사람은 보통 정직해요. 정직에 대해 멋진 연설을 하는 사람이 호드리구고, 그게 날 어디로 데려갔는지 봐요.
+     비앙카: 조금 의심해요, 그래서 믿어요. 정직하려고 애쓰는 사람은 보통 정직해요. 정직에 대해 멋진 연설을 하는 사람이 로드리구고, 그게 날 어디로 데려갔는지 봐요.
 
 057. KAIO: Então vamos pôr as cartas na mesa: eu pertenço a um órgão do governo federal, e nós estamos investigando o dinheiro que passa pela agência. A parte que me cabe é pedir a sua ajuda, mas sem prometer o que eu não controlo.
      카이우: 그럼 패를 다 보여 드리죠. 저는 연방 정부 기관 소속이고 에이전시를 거치는 돈을 조사하고 있어요. 제 몫은 당신의 도움을 청하는 것이고, 제가 통제 못 하는 건 약속하지 않아요.
@@ -211,7 +211,7 @@
      카이우: 할머니는 현명하셨네요. 들어요, 가방으로 준 목록은 타데우가 오늘 오후 볼 거예요. 우리 짐작을 확인해 주면 증인이 될지 결정해야 하고, 그 선택은 오롯이 당신 몫이에요.
 
 060. BIANCA: Eu já decidi pela metade. A outra metade tem medo. O que me pesa é a Leilani. Se eu for depor e o Rodrigo descobrir antes, ela paga o pato, e eu não consigo carregar essa culpa.
-     비앙카: 이미 절반은 결정했어요. 나머지 절반은 두려워해요. 마음을 누르는 건 레일라니예요. 내가 증언하려는데 호드리구가 먼저 알면 그녀가 대신 당하고, 그 죄책감은 못 견뎌요.
+     비앙카: 이미 절반은 결정했어요. 나머지 절반은 두려워해요. 마음을 누르는 건 레일라니예요. 내가 증언하려는데 로드리구가 먼저 알면 그녀가 대신 당하고, 그 죄책감은 못 견뎌요.
 
 061. KAIO: A gente vai achar a Leilani primeiro. É a prioridade antes de qualquer depoimento, e eu falei isso para a minha chefe. Ninguém vai colocar o carro na frente dos bois: primeiro ela, depois você, depois o caso.
      카이우: 레일라니를 먼저 찾을 거예요. 어떤 증언보다 우선이고 상관에게 그렇게 말했어요. 아무도 순서를 뒤집지 않아요. 먼저 그녀, 그다음 당신, 그다음 사건이에요.
@@ -225,13 +225,13 @@
      카이우: 아주 좋네요, 팀장님. 비앙카가 자유의사로 준 증거예요. 보고서에 그 점을 분명히 써 주길 바라요, 그녀는 인정받을 자격이 있어요.
 
 064. HELENA: Vai escrever. Agora eu tenho uma proposta, e peço que você escute até o fim antes de reagir. O Rodrigo marcou o almoço com o Wanderlei para quinta, e ele quer que você vá. Se a Bianca fosse com você, fingindo ser sua namorada, a gente tinha uma cobertura perfeita.
-     엘레나: 쓸 거예요. 이제 제안이 있는데 반응하기 전에 끝까지 들어요. 호드리구가 목요일에 반덜레이와 점심을 잡았고 당신이 오길 원해요. 비앙카가 당신 여자친구인 척 동행하면 완벽한 위장이 돼요.
+     엘레나: 쓸 거예요. 이제 제안이 있는데 반응하기 전에 끝까지 들어요. 로드리구가 목요일에 완데를레이와 점심을 잡았고 당신이 오길 원해요. 비앙카가 당신 여자친구인 척 동행하면 완벽한 위장이 돼요.
 
 065. KAIO: Não. Desculpa a franqueza, mas não. Fingir que a Bianca é minha namorada é colocar o carro na frente dos bois: ela ainda não decidiu depor, não tem proteção, e a Leilani continua desaparecida.
      카이우: 안 돼요. 직설적이라 죄송하지만 안 됩니다. 비앙카를 제 여자친구인 척 시키는 건 순서를 뒤집는 거예요. 그녀는 아직 증언을 결정 안 했고 보호도 없고 레일라니는 여전히 실종이에요.
 
 066. HELENA: Eu sei, e é por isso que eu quis te contar antes de tomar qualquer decisão. Mas pense do ponto de vista da operação: o Wanderlei raramente aparece em público, e uma oportunidade dessas não surge duas vezes.
-     엘레나: 알아요, 그래서 결정 전에 말하고 싶었어요. 하지만 작전 관점에서 생각해요. 반덜레이는 공개 석상에 거의 안 나타나고 이런 기회는 두 번 오지 않아요.
+     엘레나: 알아요, 그래서 결정 전에 말하고 싶었어요. 하지만 작전 관점에서 생각해요. 완데를레이는 공개 석상에 거의 안 나타나고 이런 기회는 두 번 오지 않아요.
 
 067. KAIO: Com todo o respeito, a oportunidade vale menos que uma pessoa. Se ela for e alguma coisa der errado, eu não sei se consigo me olhar no espelho. E eu falei para ela que ia jogar limpo.
      카이우: 존경하지만 기회는 한 사람보다 가치가 적어요. 그녀가 갔다 잘못되면 거울을 볼 수 있을지 모르겠어요. 그리고 정직하게 하겠다고 약속했어요.
@@ -266,10 +266,10 @@
      엘레나: 그리고 최종 수익자는요? 두세 겹 뒤에 있더라도 싱쿠 히우스가 누구에게 응답하는지 알고 싶어요. 그게 없으면 종이 카드 한 장과 겁먹은 증인뿐이에요.
 
 077. TADEU: Eu achei um pagamento de cento e vinte mil reais, feito há três meses, que sai da conta da imobiliária para a conta de uma casa de câmbio no Pará. O nome dela é Câmbio Gomes e Filhos, e o titular é o Wanderlei Gomes.
-     타데우: 3개월 전, 임대 회사 계좌에서 파라의 환전소 계좌로 나간 12만 헤알 지급을 찾았어요. 이름은 고메스 이 필류스 환전소이고 명의자는 반덜레이 고미스예요.
+     타데우: 3개월 전, 임대 회사 계좌에서 파라의 환전소 계좌로 나간 12만 헤알 지급을 찾았어요. 이름은 고메스 이 필류스 환전소이고 명의자는 완데를레이 고메스예요.
 
 078. KAIO: Aí está o fio. Ele recebe dinheiro sujo, passa por casa de câmbio, vira ouro ou aluguel, e volta como cachê de modelo ou campanha de publicidade. É o ciclo completo e o Rodrigo é só a ponta visível.
-     카이우: 바로 그 실이네요. 더러운 돈을 받아 환전소를 거쳐 금이나 임대료가 되고 모델 출연료나 광고비로 돌아와요. 완전한 순환이고 호드리구는 보이는 끝일 뿐이에요.
+     카이우: 바로 그 실이네요. 더러운 돈을 받아 환전소를 거쳐 금이나 임대료가 되고 모델 출연료나 광고비로 돌아와요. 완전한 순환이고 로드리구는 보이는 끝일 뿐이에요.
 
 079. KAIO: Se a Cinco Rios não tem funcionário, quem assina o contrato de aluguel das casas de festa? Alguém tem que aparecer num cartório, nem que seja um laranja.
      카이우: 싱쿠 히우스에 직원이 없으면 파티 건물 임대 계약은 누가 서명하나요? 바지 사장이라도 공증소엔 나타나야 해요.
@@ -310,7 +310,7 @@
      시모니: 옳은 태도예요. 증인이 되기로 하면 주소 이전, 극단적인 경우 개명, 심리 상담이 포함된 보호 프로그램에 들어가요. 어머니도 동의하면 포함될 수 있어요.
 
 091. BIANCA: E a minha dívida com a agência? Eu assinei um contrato de adiantamento que vale quase cem mil, e o Rodrigo sempre disse que eu não ia conseguir pagar em dez anos. Isso some, ou eu continuo devendo?
-     비앙카: 그리고 에이전시 빚은요? 거의 10만의 선급금 계약에 서명했고 호드리구는 10년 안에 못 갚을 거라고 했어요. 그게 사라지나요, 아니면 계속 빚지나요?
+     비앙카: 그리고 에이전시 빚은요? 거의 10만의 선급금 계약에 서명했고 로드리구는 10년 안에 못 갚을 거라고 했어요. 그게 사라지나요, 아니면 계속 빚지나요?
 
 092. HENRIQUE: Doutor Henrique falando: essa dívida, pelo que eu vi nas cláusulas, tem juros abusivos e pode ser declarada nula, porque o contrato não tem a assinatura de testemunhas e cobra multa por rescisão em valor desproporcional. Eu posso entrar com a ação e a senhorita não paga nada.
      엔히키: 엔히키 박사입니다. 조항으로 보건대 그 빚은 이자가 부당하고 증인 서명이 없으며 해지 위약금이 불균형해서 무효 선언이 가능해요. 제가 소송을 내고 양은 아무것도 안 냅니다.
@@ -319,7 +319,7 @@
      비앙카: 무효라고요? 세상에, 빚진 채 죽는 줄 알았어요. 울고 웃고 싶어요. 박사님, 이건 제게 모든 걸 바꿔요, 믿기지 않을 정도예요.
 
 094. SIMONE: Mas eu preciso ser honesta sobre o risco. O Rodrigo e as pessoas por trás dele têm recursos, e a senhorita pode sofrer ameaças. Eu não vou prometer que não vai acontecer, porque eu não tenho esse poder, mas eu prometo que a senhorita não vai estar sozinha.
-     시모니: 하지만 위험은 솔직히 말해야 해요. 호드리구와 뒤의 사람들에겐 자원이 있고 협박당할 수 있어요. 그런 일이 없을 거라고는 못 하지만, 혼자는 아닐 거라고 약속해요.
+     시모니: 하지만 위험은 솔직히 말해야 해요. 로드리구와 뒤의 사람들에겐 자원이 있고 협박당할 수 있어요. 그런 일이 없을 거라고는 못 하지만, 혼자는 아닐 거라고 약속해요.
 
 095. SIMONE: Mais uma coisa que eu quero deixar registrada: a senhorita não está sendo pressionada pelo Kaio, nem por mim. Se a senhorita quiser dar meia-volta, a porta está aberta, e eu não vou guardar rancor nem abrir inquérito contra a senhorita.
      시모니: 하나 더 기록해 두고 싶어요. 양은 카이우에게도 저에게도 압박받고 있지 않아요. 돌아서고 싶으면 문은 열려 있고 원망하지도 양을 조사하지도 않을 거예요.
@@ -334,7 +334,7 @@
      시모니: 위험하니 평가해야 해요. 얼굴을 내밀어 나서는 셈이고 실수 하나가 두 사람 목숨을 앗을 수 있어요. 벨렝 팀과 안전 구조를 생각해 보고 다시 얘기해요.
 
 099. BIANCA: Eu aceito esperar, mas eu não vou aceitar ficar parada. Se o Rodrigo me chamar para ir ao Pará, eu vou, e eu quero que alguém esteja no meu pé. Eu já disse que sou esperta quando tenho medo.
-     비앙카: 기다리는 건 받아들이지만 가만히 있는 건 안 돼요. 호드리구가 파라로 부르면 갈 거고 누군가 내 뒤를 따라 줬으면 해요. 겁나면 영리해진다고 이미 말했잖아요.
+     비앙카: 기다리는 건 받아들이지만 가만히 있는 건 안 돼요. 로드리구가 파라로 부르면 갈 거고 누군가 내 뒤를 따라 줬으면 해요. 겁나면 영리해진다고 이미 말했잖아요.
 
 100. HENRIQUE: Eu vou preparar o termo de colaboração e o pedido de proteção provisória hoje. A senhorita assina amanhã, na presença do promotor. Até lá, evite qualquer contato com a agência, a não ser que seja absolutamente necessário.
      엔히키: 오늘 협조 합의서와 임시 보호 신청서를 준비하겠습니다. 내일 검사 입회하에 서명하세요. 그때까지 절대 필요한 경우가 아니면 에이전시와 연락을 피하세요.
@@ -378,7 +378,7 @@
      카이우: 좋아요, 그리고 가짜 할머니 네이지 여사를 소개할게요, 세상에서 가장 맛있는 타피오카 쿠스쿠스를 해 주세요. 먹어 보면 페르남부쿠 사람 하기를 포기할 거예요.
 
 113. KAIO: E o que você vai fazer depois que tudo isso acabar? Eu falo do dia em que a gente fechar a pasta do caso e o Rodrigo estiver respondendo na Justiça. Você já pensou em tirar umas férias de verdade?
-     카이우: 이 모든 게 끝나면 뭘 할 건가요? 사건 서류를 덮고 호드리구가 법정에 서는 날 말이에요. 진짜 휴가를 낼 생각은 해 봤어요?
+     카이우: 이 모든 게 끝나면 뭘 할 건가요? 사건 서류를 덮고 로드리구가 법정에 서는 날 말이에요. 진짜 휴가를 낼 생각은 해 봤어요?
 
 114. TADEU: Eu vou para Caruaru ver a minha mãe, sentar na calçada e não olhar nenhuma tela por uma semana. Se o meu celular tocar, eu jogo no tanque de lavar roupa. Faz um bom tempo que eu planejo isso.
      타데우: 카루아루에 어머니를 뵈러 가서 보도에 앉아 일주일 동안 화면을 안 볼 거예요. 휴대폰이 울리면 빨래통에 던질 거예요. 꽤 오래 계획한 일이죠.
@@ -386,10 +386,10 @@
 115. TADEU: Eita, isso é uma declaração de guerra gastronômica. Eu aceito, mas eu avisando que o meu orgulho nordestino não é pouca coisa. A gente resolve com um duelo de cuscuz, e o árbitro é a sua mãe.
      타데우: 아이고, 미식 전쟁 선포네요. 받아들이지만 노르데스치 자존심은 작지 않다고 미리 말해요. 쿠스쿠스 대결로 해결하고 심판은 어머니예요.
 
-### 장면 10 — 브라질리아 집 앞 길과 전화, 수요일 밤 (호드리구의 호출)
+### 장면 10 — 브라질리아 집 앞 길과 전화, 수요일 밤 (로드리구의 호출)
 
 116. BIANCA: Kaio, é a Bianca. Eu não devia ligar, mas é uma emergência. O Rodrigo acabou de me chamar e disse que eu preciso viajar amanhã de manhã para o Pará, num voo de oito horas, com a Leilani no fim da linha.
-     비앙카: 카이우, 비앙카예요. 전화하면 안 되지만 비상이에요. 호드리구가 방금 날 불러서 내일 아침 8시 비행기로 파라에 가라고 했어요, 끝에 레일라니가 있다고.
+     비앙카: 카이우, 비앙카예요. 전화하면 안 되지만 비상이에요. 로드리구가 방금 날 불러서 내일 아침 8시 비행기로 파라에 가라고 했어요, 끝에 레일라니가 있다고.
 
 117. KAIO: Calma, respira. Ele falou que a Leilani está lá? Ele deu o nome de alguém, de um lugar, de um barco? Preciso de cada detalhe, mesmo os que parecem bobos.
      카이우: 침착하고 숨 쉬어요. 그가 레일라니가 거기 있다고 했어요? 사람 이름, 장소, 배 이름이라도 줬나요? 사소해 보이는 것까지 모든 세부 사항이 필요해요.
@@ -401,7 +401,7 @@
      카이우: 함정이에요, 비앙카. 시모니와 우리에게서 멀리, 아무도 당신을 보호하지 못하는 곳으로 데려가려는 거예요. 하지만 부분적 진실일 수도 있고 레일라니가 정말 그 배에 있을 수도 있어요.
 
 120. BIANCA: E tem um detalhe que me deixou ainda mais desconfiada: o Rodrigo falou de um jeito carinhoso, como se estivesse me oferecendo um presente. Quando ele é doce demais, é porque já decidiu alguma coisa contra mim.
-     비앙카: 그리고 더 의심스러웠던 건 호드리구가 선물을 주는 것처럼 다정하게 말했다는 거예요. 지나치게 다정할 땐 이미 나에게 불리하게 뭔가를 결정한 거예요.
+     비앙카: 그리고 더 의심스러웠던 건 로드리구가 선물을 주는 것처럼 다정하게 말했다는 거예요. 지나치게 다정할 땐 이미 나에게 불리하게 뭔가를 결정한 거예요.
 
 121. BIANCA: Foi o que eu pensei. E eu estou dividida: se eu não for, a Leilani pode pagar o pato, e se eu for, eu posso não voltar. Eu sei que a delegada falou em estrutura de segurança, mas não há tempo.
      비앙카: 저도 그렇게 생각했어요. 마음이 갈라져요. 안 가면 레일라니가 대신 당할 수 있고 가면 못 돌아올 수도 있어요. 경감님이 안전 구조를 말했지만 시간이 없어요.
@@ -413,7 +413,7 @@
      비앙카: 작은 가방만 가져오고 거기엔 신호가 없으니 휴대폰은 집에 두라고 했어요. 이상했지만 의심을 사지 않으려고 동의했어요. 이제 실수였다는 걸 알아요.
 
 124. KAIO: Eu vou ligar para a delegada agora, e para a minha chefe. Você não responde ao Rodrigo ainda: diz que vai pensar e dá uma resposta em uma hora. Eu preciso desse tempo para organizar uma equipe e um plano.
-     카이우: 지금 경감님과 상관에게 전화할게요. 아직 호드리구에게 답하지 말고, 생각해 보겠다고 하고 한 시간 뒤 답한다고 해요. 팀과 계획을 짤 시간이 필요해요.
+     카이우: 지금 경감님과 상관에게 전화할게요. 아직 로드리구에게 답하지 말고, 생각해 보겠다고 하고 한 시간 뒤 답한다고 해요. 팀과 계획을 짤 시간이 필요해요.
 
 125. BIANCA: Uma hora. Tá bom. Eu vou fazer um chá e ficar olhando para a janela, porque se eu pensar demais eu mudo de ideia. Kaio, se eu for, você vai estar lá, não vai? Você vai atrás de mim?
      비앙카: 한 시간. 알겠어요. 차를 끓이고 창밖을 볼게요, 너무 생각하면 마음이 바뀌어서요. 카이우, 내가 가면 당신도 거기 있을 거죠? 날 따라올 거죠?
@@ -422,10 +422,10 @@
      카이우: 갈게요, 비앙카. 매 순간 곁에 있다고 보장은 못 하지만 같은 강에, 같은 배나 옆 배에 있을 거예요. 이건 약속하고 약속은 지켜요.
 
 127. BIANCA: Eu acredito em você. Se a conversa com o Rodrigo ficar esquisita, eu mando a palavra bolo, e você já sabe o que fazer. Agora vai, liga para a delegada, que o tempo está passando e o meu chá já esfriou.
-     비앙카: 당신을 믿어요. 호드리구와 대화가 이상해지면 케이크라는 단어를 보낼게요, 어떻게 할지 알죠. 이제 가서 경감님께 전화해요, 시간이 가고 있고 제 차가 벌써 식었어요.
+     비앙카: 당신을 믿어요. 로드리구와 대화가 이상해지면 케이크라는 단어를 보낼게요, 어떻게 할지 알죠. 이제 가서 경감님께 전화해요, 시간이 가고 있고 제 차가 벌써 식었어요.
 
 128. HELENA: Kaio, eu ouvi tudo pelo canal do Tadeu. A Simone já liga para o Capitão Beto, em Santarém, e ele diz que conhece o Estrela do Tapajós e o dono dele. Parece que o barco existe, e a história do Rodrigo é pelo menos meio verdadeira.
-     엘레나: 카이우, 타데우 채널로 다 들었어요. 시모니가 산타렝의 베투 선장에게 전화하고 있고 그는 에스트렐라 두 타파조스와 그 주인을 안대요. 배는 존재하는 것 같고 호드리구 말이 적어도 반은 사실이에요.
+     엘레나: 카이우, 타데우 채널로 다 들었어요. 시모니가 산타렝의 베투 선장에게 전화하고 있고 그는 에스트렐라 두 타파조스와 그 주인을 안대요. 배는 존재하는 것 같고 로드리구 말이 적어도 반은 사실이에요.
 
 129. KAIO: Então amanhã a gente embarca para o Pará, a Bianca no voo oficial e eu no voo da PF, e quando chegar em Santarém o Capitão Beto assume. Se tudo correr bem, a gente tira a Leilani antes que ele perceba que perdeu o controle.
      카이우: 그럼 내일 파라로 출발해요, 비앙카는 정규 항공편, 저는 연방경찰 항공편으로, 산타렝에 도착하면 베투 선장이 맡고요. 잘되면 그가 통제를 잃은 걸 알아채기 전에 레일라니를 빼내요.
@@ -434,5 +434,5 @@
      카이우: 실수가 아니라 직감이었어요. 이제 그 직감을 계획으로 바꿔요. 작은 가방으로 가고 타데우가 손잡이 솔기에 추적기를 숨기고, 우리가 근처에 있다는 걸 아무도 알 필요가 없어요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 시장에서 확보한 지급 목록(임모빌리아리아 싱쿠 히우스, 고메스 이 필류스 환전소, 반덜레이), 레일라니의 마지막 신호(산타렝), 에스트렐라 두 타파조스 호와 베투 선장, 호드리구가 비앙카를 파라로 부름(함정 가능성), 비앙카의 증인 서명 예정.
+- 복선: 시장에서 확보한 지급 목록(임모빌리아리아 싱쿠 히우스, 고메스 이 필류스 환전소, 완데를레이), 레일라니의 마지막 신호(산타렝), 에스트렐라 두 타파조스 호와 베투 선장, 로드리구가 비앙카를 파라로 부름(함정 가능성), 비앙카의 증인 서명 예정.
 - 다음 화로 이어지는 끈: 16화 레일라니 보호·증인 확보 작전, 비앙카가 파라행 비행기에 오르고 카이우와 시모니, 베투가 뒤를 쫓는다.

@@ -252,39 +252,39 @@
      베투: 그게 항해하는 사람의 첫째 규칙입니다, 박사님. 서두르는 사람이 늦게 도착하고, 늦게 도착하는 사람은 때로 도착조차 못 하죠. 제대로 하겠습니다.
 
 
-### 장면 6 — 포구 근처 환전소 사무실, 오후 1시 (로드리구와 반데를레이가 레일라니를 두고 이야기한다)
+### 장면 6 — 포구 근처 환전소 사무실, 오후 1시 (로드리구와 완데를레이가 레일라니를 두고 이야기한다)
 073. WANDERLEI: Rodrigo, meu amigo, senta aí, que eu mandei buscar um café fresco. Você está com uma cara de quem não dormiu, e eu não gosto de ver amigo meu cansado. Fica à vontade, a casa é sua.
-     반데를레이: 로드리구, 친구, 앉게. 신선한 커피를 시켜 놨네. 잠을 못 잔 얼굴이군, 난 친구가 피곤한 모습을 보기 싫어. 편하게 있게, 여긴 자네 집이나 마찬가지야.
+     완데를레이: 로드리구, 친구, 앉게. 신선한 커피를 시켜 놨네. 잠을 못 잔 얼굴이군, 난 친구가 피곤한 모습을 보기 싫어. 편하게 있게, 여긴 자네 집이나 마찬가지야.
 
 074. RODRIGO: Obrigado, seu Wanderlei. Eu não dormi mesmo, e a culpa é da Leilani. Ela anda quieta demais, e moça quieta me deixa nervoso. Eu tenho a impressão de que alguém andou falando com ela.
-     로드리구: 고맙습니다, 반데를레이 씨. 정말 못 잤고 레일라니 탓입니다. 너무 조용해졌어요, 그런데 조용한 아가씨는 저를 불안하게 합니다. 누가 그 애와 얘기한 것 같은 느낌이 듭니다.
+     로드리구: 고맙습니다, 완데를레이 씨. 정말 못 잤고 레일라니 탓입니다. 너무 조용해졌어요, 그런데 조용한 아가씨는 저를 불안하게 합니다. 누가 그 애와 얘기한 것 같은 느낌이 듭니다.
 
 075. WANDERLEI: Calma, calma. Eu sempre digo que quem entra em pânico perde dinheiro. A casa tem a dona Cleide, que é de total confiança, e ninguém entra ali sem eu saber. Mas me diga: o que você quer fazer com a menina?
-     반데를레이: 진정하게, 진정해. 늘 말하지만 당황하는 사람은 돈을 잃지. 그 집엔 완전히 믿을 만한 클레이지 부인이 있고, 내가 모르게 들어가는 사람은 없네. 그런데 말해 보게, 그 아이를 어떻게 할 생각인가?
+     완데를레이: 진정하게, 진정해. 늘 말하지만 당황하는 사람은 돈을 잃지. 그 집엔 완전히 믿을 만한 클레이지 부인이 있고, 내가 모르게 들어가는 사람은 없네. 그런데 말해 보게, 그 아이를 어떻게 할 생각인가?
 
 076. RODRIGO: Eu pensei em levar ela para o garimpo na sexta, com a desculpa de uma sessão de fotos. Lá ela fica longe de telefone, longe de curiosos, e quando a gente voltar, ela já aprendeu que o melhor para ela é ficar calada.
      로드리구: 금요일에 화보 촬영이라는 핑계로 채굴장에 데려갈 생각입니다. 거기선 전화기에서도 호기심 많은 사람들에게서도 멀고, 돌아올 때쯤이면 입을 다무는 게 최선이라는 걸 배우겠지요.
 
 077. WANDERLEI: Hum. Eu não gosto de ouvir a palavra aprender nesse tom, Rodrigo. Eu sou um homem tranquilo, você sabe, e eu não quero problema com ninguém. Eu quero só que o dinheiro continue girando sem barulho.
-     반데를레이: 흠. 그런 어조로 배운다는 말을 듣는 건 싫네, 로드리구. 나는 평화로운 사람이고 자네도 알지, 누구와도 문제를 원하지 않아. 돈이 소리 없이 계속 돌기만을 바라네.
+     완데를레이: 흠. 그런 어조로 배운다는 말을 듣는 건 싫네, 로드리구. 나는 평화로운 사람이고 자네도 알지, 누구와도 문제를 원하지 않아. 돈이 소리 없이 계속 돌기만을 바라네.
 
 078. RODRIGO: Eu entendo, seu Wanderlei, e eu também quero isso. A Leilani viu, sem querer, coisas que não devia ver, tipo os sacos de dinheiro que chegam do seu câmbio. Se ela falar com a pessoa errada, o seu nome aparece, e o meu também.
-     로드리구: 이해합니다, 반데를레이 씨, 저도 그걸 원합니다. 레일라니는 본의 아니게 보지 말아야 할 것들을 봤어요, 당신 환전소에서 오는 돈 자루 같은 것들요. 엉뚱한 사람에게 말하면 당신 이름도 제 이름도 나옵니다.
+     로드리구: 이해합니다, 완데를레이 씨, 저도 그걸 원합니다. 레일라니는 본의 아니게 보지 말아야 할 것들을 봤어요, 당신 환전소에서 오는 돈 자루 같은 것들요. 엉뚱한 사람에게 말하면 당신 이름도 제 이름도 나옵니다.
 
 079. WANDERLEI: Pois então a gente vai fazer o seguinte: você leva a menina na sexta, como planejou, mas eu mando dois rapazes meus no barco, para ajudar com a bagagem. Dois rapazes de confiança, que sabem ficar quietos.
-     반데를레이: 그렇다면 이렇게 하세. 계획대로 금요일에 아이를 데려가되, 짐 나르는 걸 돕도록 내 젊은이 둘을 배에 보내겠네. 입이 무겁고 믿을 만한 젊은이 둘이지.
+     완데를레이: 그렇다면 이렇게 하세. 계획대로 금요일에 아이를 데려가되, 짐 나르는 걸 돕도록 내 젊은이 둘을 배에 보내겠네. 입이 무겁고 믿을 만한 젊은이 둘이지.
 
 080. RODRIGO: Eu agradeço, seu Wanderlei, mas eu não quero violência. Eu sou empresário, eu trabalho com imagem, com sorriso, com contrato. Eu não sou homem de brutalidade.
-     로드리구: 감사합니다, 반데를레이 씨. 하지만 폭력은 원치 않습니다. 저는 사업가이고 이미지와 미소와 계약으로 일합니다. 난폭한 사람이 아닙니다.
+     로드리구: 감사합니다, 완데를레이 씨. 하지만 폭력은 원치 않습니다. 저는 사업가이고 이미지와 미소와 계약으로 일합니다. 난폭한 사람이 아닙니다.
 
 081. WANDERLEI: Claro que não, ninguém falou em violência. Eu só quero que a menina fique em segurança, longe de maus conselhos. Você sabe que eu tenho carinho por esses jovens, e eu ajudo muita gente aqui em Santarém, até a igreja da praça eu ajudo.
-     반데를레이: 물론 아니지, 폭력 얘기는 아무도 안 했네. 난 그저 아이가 나쁜 조언에서 멀리 안전하게 있길 바랄 뿐이야. 내가 이 젊은이들에게 애정이 있다는 건 알지, 난 산타렝의 많은 사람을 돕고 광장 성당도 돕네.
+     완데를레이: 물론 아니지, 폭력 얘기는 아무도 안 했네. 난 그저 아이가 나쁜 조언에서 멀리 안전하게 있길 바랄 뿐이야. 내가 이 젊은이들에게 애정이 있다는 건 알지, 난 산타렝의 많은 사람을 돕고 광장 성당도 돕네.
 
 082. RODRIGO: Eu sei, o senhor é muito generoso. Só não me peça para fazer de conta que está tudo bem, porque a Bianca também anda esquisita, e eu não confio mais em nenhuma das duas.
      로드리구: 알고 있습니다, 정말 관대하시지요. 다만 모든 게 괜찮은 척하라고는 말씀하지 마세요. 비앙카도 이상하게 굴고, 이제 둘 중 누구도 믿지 못하겠습니다.
 
 083. WANDERLEI: A Bianca é a mais bonita e a mais esperta, e por isso é a mais perigosa. Fica de olho nela também, mas com jeitinho. Se a gente perde a Bianca, a gente perde o rosto da agência, e sem rosto ninguém compra a imagem.
-     반데를레이: 비앙카는 가장 예쁘고 가장 영리해서 가장 위험하지. 그 애도 지켜보되 조심스럽게 하게. 비앙카를 잃으면 에이전시의 얼굴을 잃는 거고, 얼굴이 없으면 아무도 이미지를 사지 않아.
+     완데를레이: 비앙카는 가장 예쁘고 가장 영리해서 가장 위험하지. 그 애도 지켜보되 조심스럽게 하게. 비앙카를 잃으면 에이전시의 얼굴을 잃는 거고, 얼굴이 없으면 아무도 이미지를 사지 않아.
 
 
 ### 장면 7 — 시장 옆 빈 벤치, 오후 2시 30분 (상파울루에 있는 비앙카가 전화로 위험 신호를 전한다)
@@ -371,7 +371,7 @@
      카이우: 좋은 생각이야, 타데우. 타피오카는 의심 없이 말하기 쉽고, 남자가 메시지로 음식 얘기하는 건 아무도 이상하게 안 여기지. 외울게. 타피오카는 평온, 쿠푸아수는 위험.
 
 110. HELENA: Aprovado. Agora, o Tadeu, me diga uma coisa sobre o Wanderlei Gomes. A gente tem algum documento que ligue o câmbio dele a uma empresa maior, ou ainda é só cheiro de fumaça?
-     엘레나: 승인. 그럼 타데우, 반데를레이 고메스에 대해 말해 봐. 그의 환전소를 더 큰 회사와 잇는 문서가 있어, 아니면 아직 연기 냄새뿐이야?
+     엘레나: 승인. 그럼 타데우, 완데를레이 고메스에 대해 말해 봐. 그의 환전소를 더 큰 회사와 잇는 문서가 있어, 아니면 아직 연기 냄새뿐이야?
 
 111. TADEU: Ainda é cheiro de fumaça, chefe, mas é fumaça forte. O câmbio dele tem um sócio que é uma empresa registrada em outro estado, e essa empresa tem um endereço que se repete em três outros cadastros. Eu preciso de mais tempo para puxar a cadeia inteira.
      타데우: 아직은 연기 냄새지만 짙은 연기예요, 팀장님. 그의 환전소에는 다른 주에 등록된 회사가 동업자로 있고, 그 회사 주소가 다른 세 개의 등록부에 반복돼요. 전체 사슬을 끌어내려면 시간이 더 필요합니다.
@@ -446,5 +446,5 @@
 
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 로드리구가 금요일에 레일라니를 채굴장으로 데려가려 했고, 반데를레이가 자기 "젊은이 둘"을 붙이려 했다. 지역 지역 경찰 쪽에 로드리구의 정보원이 있다. 검은 픽업트럭과 강변 기지국 신호. 레일라니의 여권은 로드리구 사무실 금고(해변 그림 뒤). 반데를레이의 환전소 동업 회사 주소가 다른 등기 세 곳과 겹침(타데우가 사슬 추적 중).
+- 복선: 로드리구가 금요일에 레일라니를 채굴장으로 데려가려 했고, 완데를레이가 자기 "젊은이 둘"을 붙이려 했다. 지역 지역 경찰 쪽에 로드리구의 정보원이 있다. 검은 픽업트럭과 강변 기지국 신호. 레일라니의 여권은 로드리구 사무실 금고(해변 그림 뒤). 완데를레이의 환전소 동업 회사 주소가 다른 등기 세 곳과 겹침(타데우가 사슬 추적 중).
 - 다음 화로 이어지는 끈: 17화는 야간 강 항해, 검문 같은 민병대의 개입, 연방경찰 도착, 레일라니 진술. 암호(타피오카=평온, 쿠푸아수=위험)와 알테르 두 샹 집결 계획.

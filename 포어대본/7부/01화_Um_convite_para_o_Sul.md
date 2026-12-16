@@ -3,20 +3,20 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아(ABIN 사무실·카이우의 집·공항), 비행기 안, 보고타 공항 근처 카페  · 시점/날짜: 3월 둘째 주 금요일~월요일 (6부 사건 3주 뒤)
 > - 등장인물: 카이우, 엘레나, 타데우, 네이지 부인(전화), 루이자, 이카루, 오레스치스, 마르타(콜롬비아 승객), 카밀라 레스트레포
-> - 난이도: B1~B2 · 첩보 기술: 커버스토리(lenda) 설계 — 진실에 가깝게 짜고, 말·서류·온라인 흔적의 세 겹을 맞춰 외우기 · 일상 대화 장면: 장면 3(축구), 장면 4(구어체·종교·정치 수다), 장면 5(가족 식탁 유머)
+> - 난이도: B1~B2 · 첩보 기술: 접선 신호(sinal de reconhecimento) — 처음 보는 두 사람이 눈에 띄는 물건, 짧은 소개 문장, 취소 신호 세 겹으로 서로를 알아보고, 이상하면 말 없이 접선을 취소하는 절차 · 일상 대화 장면: 장면 3(축구), 장면 4(구어체·종교·정치 수다), 장면 5(가족 식탁 유머)
 > - 말투·방언 포인트: 엘레나(미나스: uai, trem, nó), 타데우(페르남부쿠: oxente, visse?, arretado), 카이우(카리오카: caraca, pô, tá ligado). 마르타와 카밀라는 콜롬비아 사람이지만 브라질에서 살았거나 공부해서 대사는 PT-BR 기본, 스페인어 대사는 [em espanhol] 표기. 보고타에서는 친한 사이에도 usted를 쓰는 점이 대사로 설명됨.
 
 ## 핵심 표현
 - **ficar com o pé atrás** — 미심쩍어 경계하다, 믿지 못하고 조심하다
-- **dar um jeito** — 어떻게든 방법을 찾아내다
+- **sinal queimado** — (첩보) 한 번 쓰여 노출돼 다시 쓸 수 없게 된 신호
 - **virar a página** — 지난 일을 접고 다음으로 넘어가다
 - **cair a ficha** — 뒤늦게 상황을 깨닫다
-- **na ponta da língua** — 바로 답할 수 있게 입에 붙어 있는 상태
+- **sinal de cancelamento** — (첩보) 이상이 있을 때 접선을 말없이 취소하겠다는 신호
 - **jogo de cintura** — 상황에 맞게 유연하게 대처하는 요령
 - **sem tirar nem pôr** — 하나도 보태거나 빼지 않고 그대로
 - **pisar em ovos** — 조심조심 살얼음판을 걷듯 행동하다
 - **no escuro** — 영문도 모른 채 정보에서 소외된 상태로
-- **puxar o fio da meada** — 실마리를 잡고 사건을 풀어 가기 시작하다
+- **sinal de reconhecimento** — (첩보) 처음 만나는 상대를 알아보게 하는 약속된 신호
 - **bora** — 가자, 하자(vamos embora의 구어체 줄임)
 - **tá ligado** — 알지, 무슨 말인지 알지(카리오카 말버릇)
 - **de olho vivo** — 눈을 부릅뜨고 경계하며
@@ -92,64 +92,63 @@
      엘레나: 그리고 카이우, 굳이 말 안 해도 되지만 그래도 할게. 뭔가 이상하면 나한테 전화해. 쓸데없는 전화가 장례식보다 낫거든.
 
 
-### 장면 2 — ABIN 기술실, 같은 날 오전 10시 30분 (타데우가 커버스토리를 짜 주고 예행연습을 시킨다)
-023. TADEU: Pronto, a sua lenda se chama Caio Moreira Dantas. Perceba que eu mantive o primeiro nome quase igual ao seu, porque quando alguém grita "Kaio!" no meio da rua, o seu corpo ainda vai virar a cabeça.
-     타데우: 자, 당신의 가짜 신분은 '카이우 모레이라 단타스'예요. 이름을 일부러 거의 비슷하게 했어요. 길 한복판에서 누가 "카이우!" 하고 부르면 몸이 저절로 돌아볼 테니까요.
+### 장면 2 — ABIN 기술실, 같은 날 오전 10시 30분 (타데우가 카밀라와 처음 만날 때 쓸 접선 신호를 짜 주고 예행연습을 시킨다)
+023. TADEU: Pronto, a sua identidade de viagem é Caio Moreira Dantas, e a gente guardou o primeiro nome quase igual ao seu pra você virar a cabeça quando alguém chamar. Mas hoje o assunto é outro: como é que dois desconhecidos se reconhecem num café cheio sem dizer "oi, eu sou o espião"?
+     타데우: 자, 당신의 여행용 신분은 카이우 모레이라 단타스예요. 부르면 고개가 돌아가도록 이름을 일부러 거의 비슷하게 남겨 놨고요. 하지만 오늘 주제는 따로 있어요. 서로 모르는 두 사람이 사람 많은 카페에서 "안녕, 나 스파이야"라고 말하지 않고 어떻게 서로를 알아볼까요?
 
-024. KAIO: Faz sentido, porque a primeira regra de quem vive de mentira é não esquecer o próprio nome. E a profissão? Eu entendo de logística mais ou menos como entendo de balé.
-     카이우: 말이 되네요. 거짓으로 사는 사람의 첫 규칙은 자기 이름을 잊지 않는 거니까. 직업은요? 저는 물류를 발레만큼이나 모르는데요.
+024. KAIO: Boa pergunta, porque eu nunca vi a Camila na vida e ela nunca me viu. Se eu acenar pra mulher errada, ou eu ganho um cafezinho ou ganho um problema, e aposto que a segunda opção é a mais provável.
+     카이우: 좋은 질문이에요. 저는 카밀라를 본 적이 없고 그녀도 저를 본 적이 없으니까요. 엉뚱한 여자한테 손을 흔들면 커피 한 잔을 얻거나 문제를 얻을 텐데, 아마 후자일 가능성이 크죠.
 
-025. TADEU: Calma, que a melhor lenda é a que tem oitenta por cento de verdade. Você já trabalhou com comércio exterior, já foi a porto, já viu container sendo aberto, e tudo isso você sabe contar sem inventar nada.
-     타데우: 진정해요. 제일 좋은 가짜 신분은 80퍼센트가 진짜인 거예요. 당신은 무역 쪽에서 일해 봤고 항구에도 가 봤고 컨테이너 열리는 것도 봤잖아요. 그건 하나도 안 지어내고 말할 수 있어요.
+025. TADEU: Por isso existe o sinal de reconhecimento, e ele tem três regras. Primeira: tem que ser fácil de ver de longe. Segunda: tem que ser natural, algo que um turista faria sem ninguém estranhar. Terceira: tem que ser difícil de acontecer por acaso, senão o café inteiro vira o seu contato.
+     타데우: 그래서 인식 신호가 있는 거예요. 규칙은 세 가지예요. 첫째, 멀리서도 눈에 띄어야 해요. 둘째, 관광객이 해도 아무도 이상하게 안 볼 만큼 자연스러워야 해요. 셋째, 우연히 일어나기 어려워야 해요. 안 그러면 카페 사람 전부가 당신 접선 상대가 되니까요.
 
-026. KAIO: Então eu só preciso mentir sobre vinte por cento. É o que a minha mãe pensa do meu trabalho até hoje, que eu sou funcionário público de comércio.
-     카이우: 그럼 20퍼센트만 거짓말하면 되네요. 우리 엄마가 지금도 제 일을 그렇게 생각하세요. 통상 쪽 공무원이라고.
+026. KAIO: Entendi. Então "camisa do Azulão da Tijuca" está fora, porque tem torcedor em todo canto e, pior, eu seria preso por vergonha alheia.
+     카이우: 알겠어요. 그럼 "아줄랑 다 치주카 셔츠"는 탈락이네요. 응원하는 사람이 어디에나 있고, 무엇보다 남사스러워서 제가 체포당할 테니까요.
 
-027. TADEU: Viu só? Você já treina há anos com a melhor plateia do Brasil. Agora presta atenção, que a lenda tem três camadas: o que você diz, o que está no papel e o que alguém consegue conferir na internet.
-     타데우: 보세요, 벌써 수년째 브라질 최고의 관객 앞에서 연습해 왔잖아요. 이제 집중하세요. 가짜 신분에는 세 겹이 있어요. 당신이 하는 말, 서류에 적힌 것, 그리고 누가 인터넷에서 확인할 수 있는 것.
+027. TADEU: Está fora, sim, apesar de eu respeitar a sua dor. O sinal que a Camila escolheu é um jornal local dobrado em três, deitado ao lado da xícara, com a página de classificados virada pra cima. Quase ninguém mais lê jornal de papel, então o gesto é raro, mas qualquer tio faz isso.
+     타데우: 탈락 맞아요, 당신의 아픔은 존중하지만요. 카밀라가 고른 신호는 현지 신문을 세 번 접어 컵 옆에 눕혀 두고 안내 광고면이 위로 오게 하는 거예요. 종이 신문을 읽는 사람이 거의 없어서 드문 동작이지만, 동네 아저씨라면 누구나 할 만한 일이기도 하죠.
 
-028. KAIO: E as três precisam bater, senão qualquer pessoa curiosa puxa o fio da meada e desmonta tudo em cinco minutos.
-     카이우: 그리고 세 겹이 서로 맞아야죠. 안 그러면 호기심 많은 사람이 실마리를 잡아당겨 5분 만에 다 풀어 버리니까요.
+028. KAIO: Então eu vou parecer um tio de trinta e quatro anos com um jornal de classificados. Ótimo, finalmente uma identidade que eu consigo sustentar sem esforço.
+     카이우: 그러니까 저는 안내 광고 신문을 든 서른네 살 아저씨처럼 보이겠네요. 좋아요, 드디어 힘 안 들이고 유지할 수 있는 신분이군요.
 
-029. TADEU: Isso! Eu criei um site simples da sua consultoria, um perfil profissional com dois anos de histórico e até uma avaliação de cliente, escrita por uma colega minha que adora exagerar nos elogios.
-     타데우: 맞아요! 컨설팅 회사 간단한 홈페이지를 만들었고, 2년 치 이력이 있는 프로필에, 칭찬을 과하게 쓰는 제 동료가 쓴 고객 후기까지 달아 놨어요.
+029. TADEU: Agora a segunda camada, a de palavras. O sinal visual só diz "talvez seja ele". Quem confirma é a frase. A Camila vai chegar e perguntar "o senhor deve ser o Caio?", e você responde com a referência que a gente combinou, nem uma palavra a mais.
+     타데우: 이제 두 번째 층, 말이에요. 눈에 보이는 신호는 "아마 이 사람일 것"이라고만 말해 줘요. 확인은 문장이 해요. 카밀라가 와서 "카이우 씨죠?" 하고 물으면, 우리가 정한 소개 문장으로 한 단어도 더하지 말고 대답하세요.
 
-030. KAIO: Eu espero que ela não tenha escrito que eu sou "um profissional incansável e de sorriso fácil", porque o meu sorriso é bem difícil de conseguir de manhã.
-     카이우: "지치지 않는 프로에 웃음이 헤픈 분"이라고 쓰진 않았길 바라요. 제 미소는 아침엔 얻기가 꽤 어렵거든요.
+030. KAIO: A associação de exportadores de Brasília. "Uma colega de lá me passou o seu contato." Eu repito até dormir, mas se eu errar a ordem das palavras, ela vai embora?
+     카이우: 브라질리아 수출업자 협회. "그곳 동료가 연락처를 줬어요." 잘 때까지 외울 건데, 단어 순서를 틀리면 그녀는 가 버리나요?
 
-031. TADEU: Ela escreveu exatamente isso, sem tirar nem pôr, e eu achei lindo. Agora vamos ao treino: eu sou a colombiana desconfiada, você é o Caio, e eu quero respostas na ponta da língua.
-     타데우: 정확히 그렇게 썼어요, 한 글자도 안 빼고. 전 아주 멋있다고 생각했고요. 이제 연습해요. 제가 의심 많은 콜롬비아 여자고 당신이 카이우 모레이라예요. 대답은 입에서 바로 나와야 해요.
+031. TADEU: Ela fica sentada, mas vai ficar com o pé atrás, que é o objetivo da frase. A resposta certa vira uma senha de verdade, e uma resposta torta é um alarme. Vamos treinar: eu sou a Camila, e você chega na mesa com o jornal. Pode começar.
+     타데우: 앉아 있기는 하겠지만 경계할 거예요. 그게 이 문장의 목적이니까요. 맞는 대답은 진짜 암호가 되고, 어긋난 대답은 경보가 돼요. 연습해 봐요. 제가 카밀라고, 당신은 신문을 들고 테이블에 도착하는 거예요. 시작해요.
 
-032. KAIO: Pode começar, mas eu aviso que você tem a cara de quem nunca desconfiou de ninguém na vida, então vai ser difícil acreditar.
-     카이우: 시작해요. 다만 당신 얼굴은 평생 누구도 의심해 본 적 없는 사람 같아서 믿기가 좀 어려울 거예요.
+032. KAIO: Boa tarde, tem lugar? Eu li que este café é bom e que as mesas ficam longe da janela. Peço desculpa, eu vim de longe e deixei o jornal cair nesta mesa, pode deixar aí do lado da xícara.
+     카이우: 안녕하세요, 자리 있나요? 이 카페가 맛있고 테이블이 창가에서 멀다고 읽었어요. 죄송해요, 먼 데서 와서 이 테이블에 신문을 떨어뜨렸네요. 컵 옆에 그냥 두세요.
 
-033. TADEU: Boa tarde, senhor Moreira. Por que um brasileiro que vende logística vem a Bogotá procurar uma pessoa que não aparece em nenhum catálogo de fornecedores?
-     타데우: 안녕하세요, 모레이라 씨. 물류를 파는 브라질 사람이 왜 보고타까지 와서 어떤 공급업체 목록에도 안 나오는 사람을 찾는 거죠?
+033. TADEU: Nota três de dez. Você explicou demais, e quem explica demais parece que ensaiou. Na vida real o sinal fica no lugar antes de você chegar, você senta e espera, e a pessoa vem até você. Quem se aproxima primeiro é sempre quem já te reconheceu.
+     타데우: 10점 만점에 3점이에요. 너무 설명했어요, 과하게 설명하는 사람은 연습한 티가 나거든요. 실제로는 신호가 당신이 도착하기 전에 자리에 놓여 있고, 당신은 앉아서 기다리고, 상대가 다가와요. 먼저 다가오는 쪽이 이미 당신을 알아본 사람이에요.
 
-034. KAIO: Porque os melhores fornecedores de flores não ficam em catálogo, ficam na boca de quem trabalha no campo há vinte anos. Eu prefiro ouvir a mesma pessoa duas vezes a ler cem folhetos.
-     카이우: 제일 좋은 꽃 공급자는 카탈로그에 없고 20년 넘게 현장에서 일한 사람들 입에 있으니까요. 저는 광고 책자 백 장 읽는 것보다 같은 사람 말을 두 번 듣는 쪽을 택해요.
+034. KAIO: Então eu sento, ponho o jornal dobrado em três, peço um tinto e fico de olho vivo na porta. Se ela entrar, vem até mim, e eu só respondo. Mais simples assim.
+     카이우: 그럼 저는 앉아서 신문을 세 번 접어 놓고 틴토를 시키고 문 쪽을 눈 부릅뜨고 보는 거네요. 그녀가 들어오면 제게 오고, 저는 대답만 하고요. 그게 훨씬 간단하네요.
 
-035. TADEU: Gostei da resposta, porque ela é verdade e é útil ao mesmo tempo. Agora vou pisar mais forte: quem te indicou o meu nome, e por que eu deveria confiar em quem eu nunca vi?
-     타데우: 대답이 마음에 들어요. 진짜이면서 쓸모도 있거든요. 이제 좀 더 세게 갈게요. 누가 내 이름을 알려 줬죠, 그리고 한 번도 본 적 없는 사람을 내가 왜 믿어야 하죠?
+035. TADEU: Isso. Agora a terceira camada, a que as pessoas esquecem: o sinal de cancelamento. Se você vir alguma coisa estranha antes de ela chegar, você desfaz o sinal, tira o jornal da mesa e guarda na mochila. E ela, se vir algo estranho, pede um café pra viagem e não senta.
+     타데우: 이제 사람들이 잊어버리는 세 번째 층, 취소 신호예요. 그녀가 오기 전에 이상한 걸 보면 신호를 풀어요. 신문을 테이블에서 치우고 배낭에 넣는 거죠. 그녀도 뭔가 수상하면 테이크아웃 커피를 시키고 앉지 않아요.
 
-036. KAIO: Uma colega de uma associação de exportadores de Brasília me deu o seu contato. Se a senhora quiser, eu mostro a mensagem agora, mas prefiro que a gente confirme isso tomando um café, não num interrogatório.
-     카이우: 브라질리아 수출업자 협회의 동료가 연락처를 줬어요. 원하시면 메시지를 지금 보여 드릴 수 있지만, 심문보다는 커피 마시면서 확인하는 쪽이 낫겠어요.
+036. KAIO: Então ninguém precisa dizer "tem alguém atrás de mim". O jornal na mesa significa "pode vir", e o jornal na mochila significa "hoje não". É quase elegante.
+     카이우: 그럼 아무도 "내 뒤에 누가 있어"라고 말할 필요가 없네요. 테이블 위 신문은 "와도 돼", 배낭 속 신문은 "오늘은 아니야"군요. 거의 우아하네요.
 
-037. TADEU: Ótimo jogo de cintura, Kaio. Você devolveu a pressão com educação e ainda empurrou a conversa pra um lugar público, que é onde a gente quer que ela aconteça.
-     타데우: 아주 좋은 임기응변이에요, 카이우. 예의 바르게 압박을 되돌려 주면서 대화를 공개된 장소로 끌고 갔어요. 우리가 원하는 게 바로 그거죠.
+037. TADEU: E lembra de uma coisa: sinal usado uma vez, sinal queimado. Se der certo, amanhã a Camila escolhe outro, e a gente nunca repete. Jornal dobrado em três hoje, flor na lapela amanhã, e assim por diante, até acabar a criatividade ou o dinheiro.
+     타데우: 그리고 하나만 기억해요. 한 번 쓴 신호는 타 버린 신호예요. 잘 되면 내일은 카밀라가 다른 걸 정하고, 우리는 절대 반복하지 않아요. 오늘은 세 번 접은 신문, 내일은 옷깃의 꽃, 그렇게 창의력이나 돈이 떨어질 때까지요.
 
-038. KAIO: Só uma pergunta: se eu errar um detalhe, tipo o nome da empresa de transporte, o que eu faço, nego ou concerto?
-     카이우: 질문 하나만요. 만약 운송 회사 이름 같은 세부 사항을 틀리면 부인할까요, 고칠까요?
+038. KAIO: Flor na lapela eu recuso, que eu não tenho coragem de aparecer em Bogotá parecendo noivo. Mas jornal eu levo, e juro que vou ler o horóscopo, que a minha mãe sempre disse que sou de peixes e que isso explica tudo.
+     카이우: 옷깃의 꽃은 거절할래요. 보고타에서 신랑처럼 보일 용기가 없거든요. 하지만 신문은 들고 갈게요. 별자리 운세도 읽을 거예요. 어머니가 늘 저는 물고기자리고 그게 다 설명해 준다고 하셨거든요.
 
-039. TADEU: Nem um nem outro. Você ri, diz "me embananei com o nome" e segue em frente, porque gente de verdade erra nome de empresa toda hora, e gente de mentira é a que nunca erra nada.
-     타데우: 둘 다 아니에요. 웃으면서 "이름이 헷갈렸네요" 하고 넘어가세요. 진짜 사람들은 회사 이름 틀리는 일이 툭하면 있고, 거짓말하는 사람이야말로 아무것도 안 틀리거든요.
+039. TADEU: Rá! Anote no seu caderno mental: o sinal tem que sobreviver a você, Kaio. Mesmo que você esqueça o nome da pessoa, esqueça o horário e esqueça a si mesmo, o jornal dobrado em três tem que estar na sua mão. Esse é o mandamento número um do reconhecimento.
+     타데우: 하하! 머릿속 수첩에 적어요. 신호는 당신보다 오래 살아남아야 해요, 카이우. 상대 이름도, 시간도, 자기 자신까지 잊어버려도 세 번 접은 신문은 손에 들려 있어야 해요. 그게 인식 신호의 제1계명이에요.
 
-040. KAIO: Que ironia bonita: pra parecer verdadeiro, eu preciso errar um pouquinho de propósito.
-     카이우: 아름다운 아이러니네요. 진짜처럼 보이려면 일부러 조금 틀려야 하다니.
+040. KAIO: Anotado, e vou ensaiar no avião sem ninguém reparar. Falta só uma coisa: se ela chegar com o jornal dela e o meu estiver na mochila, a gente cancela ao mesmo tempo, e nenhum dos dois fala nada?
+     카이우: 적었어요. 비행기에서 아무도 모르게 연습할게요. 하나만 남았어요. 그녀가 자기 신문을 들고 오는데 제 신문이 배낭 속에 있으면, 우리 둘이 동시에 취소하고 아무도 아무 말도 안 하는 건가요?
 
-041. TADEU: Nunca decore o que você não consegue repetir amanhã de ressaca, Kaio. Esse é o mandamento número um da lenda, e eu quero que você escreva ele na palma da mão.
-     타데우: 내일 숙취 상태로도 못 반복할 건 절대 외우지 마세요, 카이우. 그게 가짜 신분 제1계명이에요. 손바닥에 적어 두세요.
-
+041. TADEU: Exato, e depois cada um volta pra casa por um caminho diferente. Cancelamento é o único sinal que não tem vergonha de ser covarde. Agora vamos almoçar, que eu preciso te explicar por que o time da minha terra é melhor que o seu.
+     타데우: 맞아요, 그러고 나서 각자 다른 길로 집에 가요. 취소는 겁쟁이가 돼도 부끄럽지 않은 유일한 신호예요. 자, 점심 먹으러 가요. 우리 동네 팀이 왜 당신 팀보다 낫다는 건지 설명해 드려야 하니까요.
 
 ### 장면 3 — 연방 구역의 작은 식당, 같은 날 13시 (타데우와 점심, 축구 논쟁)
 042. TADEU: Eu pedi o prato do dia por nós dois, que hoje é carne de panela com farofa. E antes que você reclame, sim, eu sei que você prefere a feijoada do seu Rio de Janeiro.
@@ -386,8 +385,8 @@
 
 
 ### 장면 9 — 보고타 엘도라도 공항 근처 카페, 같은 날 오후 2시 (카밀라와의 첫 접선)
-116. CAMILA: Boa tarde, o senhor deve ser o Caio. Eu sou a Camila, e a gente combinou de se ver aqui porque o café é bom e as mesas estão longe das janelas, o que por si só já é uma razão de profissão.
-     카밀라: 안녕하세요, 카이우 씨죠. 카밀라예요. 여기서 보기로 한 건 커피가 맛있고 테이블이 창문에서 떨어져 있기 때문이에요. 그 자체가 직업적 이유죠.
+116. CAMILA: Boa tarde, o senhor deve ser o Caio. Eu vi o jornal dobrado em três ao lado da xícara, então eu sou a Camila, e a gente combinou de se ver aqui porque o café é bom e as mesas estão longe das janelas, o que por si só já é uma razão de profissão.
+     카밀라: 안녕하세요, 카이우 씨죠. 컵 옆에 세 번 접은 신문이 보이네요, 그럼 제가 카밀라예요. 여기서 보기로 한 건 커피가 맛있고 테이블이 창문에서 떨어져 있기 때문이에요. 그 자체가 직업적 이유죠.
 
 117. KAIO: Muito prazer, Camila. A associação de exportadores de Brasília me falou muito bem da senhora, e eu trouxe um cartão, mas eu prefiro conversar antes de trocar papel.
      카이우: 반갑습니다, 카밀라. 브라질리아 수출업자 협회에서 당신 칭찬을 많이 하더군요. 명함은 가져왔지만 서류를 주고받기 전에 얘기부터 하고 싶어요.

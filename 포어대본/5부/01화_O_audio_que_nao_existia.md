@@ -3,7 +3,7 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아 ABIN 사무실, 어느 카페, 카이우의 아파트, 상파울루 선거 캠프 사무실, 전화 · 시점/날짜: 선거 캠페인이 시작되고 약 2주 뒤, 8월 둘째 주 월요일부터 목요일까지
 > - 등장인물: KAIO(카이우), HELENA(엘레나), TADEU(타데우), NEIDE(네이지 부인), LUÍZA(루이자), ROSANA MEIRELES(호자나 메이렐리스), DUDU PAIVA(두두 파이바)
-> - 난이도: B1+ · 첩보 기술: 커버스토리(위장 신분) — 실제 경력과 가까운 거짓 이력을 만들어 질문 앞에서 흔들리지 않게 준비하는 기술 · 일상 대화 장면: 장면 3(카이우와 어머니의 전화, 정치 수다·종교·구어체), 장면 4(동료와의 점심, 유머)
+> - 난이도: B1+ · 첩보 기술: 서류 위조 판별 — 서류의 형식(서체·인장·여백), 연대기, 일련번호, 주소, 출처의 나이를 맞춰 보고 독립된 경로로 확인하며, 결함 하나는 부주의·둘은 의심·셋은 조작으로 읽는 기술 · 일상 대화 장면: 장면 3(카이우와 어머니의 전화, 정치 수다·종교·구어체), 장면 4(동료와의 점심, 유머)
 > - 말투·방언 포인트: 엘레나는 미나스식("uai", "trem", "nó"), 타데우는 페르남부쿠식("oxente", "visse?", "arretado"), 카이우는 카리오카식("caraca", "pô", "tá ligado"), 호자나와 두두는 상파울루 도시 말투("meu", "mano", "tipo assim")
 
 ## 핵심 표현
@@ -16,11 +16,12 @@
 - **pôr as cartas na mesa** — 숨김없이 사실을 밝히다
 - **deixar pra lá** — 그냥 넘기다, 신경 끄다
 - **pegar no pé** — 자꾸 잔소리하거나 괴롭히다
-- **por dentro** — 안쪽에서, 내부 사정을 알고 ("conheço a estrutura por dentro")
+- **cenário de teatro** — 겉만 그럴듯한 가짜 무대 장치(오래된 척하지만 흔적이 어제 생긴 것)
 - **jurar de pé junto** — 굳게 맹세하다
 - **bater o martelo** — 최종 결정을 내리다
 - **de olho fechado** — 눈 감고도, 아주 쉽게
 - **pisar em ovos** — 조심조심 말하거나 행동하다
+- **à primeira vista** — 언뜻 보기에, 첫눈에
 - **boato** — 근거 없는 소문 (선거철에는 fake news와 함께 쓰임)
 
 ## 대본
@@ -246,212 +247,230 @@
 072. ÍCARO: Contratou um goleiro de vinte e dois anos que defende com o pé, com a mão e, às vezes, com a cara. Dizem que é arretado, como o seu amigo Tadeu diria. Veremos domingo, mas eu prometo que não vou chorar antes do segundo tempo.
      이카루: 스물두 살짜리 골키퍼를 데려왔는데 발로도, 손으로도, 때로는 얼굴로도 막아. 당신 친구 타데우 식으로 말하면 대단하대. 일요일에 보자. 후반 전엔 안 울겠다고 약속할게.
 
-### 장면 6 — ABIN 훈련실, 수요일 (엘레나가 카이우에게 위장 신분 심문 연습을 시킨다)
-073. HELENA: Vamos começar. Você está sentado numa sala de reunião, na zona oeste de São Paulo. Eu sou a diretora de operações do comitê digital do Heitor Azevedo. Fale o seu nome completo e o que você faz.
-     엘레나: 시작하죠. 당신은 상파울루 서부 지역 회의실에 앉아 있어요. 나는 에이토르 아제베두 캠프의 디지털 위원회 운영 책임자예요. 이름 전체와 하는 일을 말해 보세요.
+### 장면 6 — ABIN 훈련실, 수요일 (엘레나가 카이우에게 서류 위조 판별을 훈련시킨다)
+073. HELENA: Hoje a gente não treina a sua história, treina os seus olhos. Na mesa tem três pastas, e cada uma guarda um documento que parece legítimo e tem um defeito escondido. São casos antigos, adaptados. Você tem quinze minutos e uma lupa. Quero o defeito antes de saber de quem é o papel.
+     엘레나: 오늘은 당신의 이야기가 아니라 당신의 눈을 훈련해요. 책상에 폴더 세 개가 있고, 각각 합법처럼 보이지만 숨은 결함이 있는 서류가 하나씩 들어 있어요. 오래된 사건을 고쳐 만든 거예요. 15분과 돋보기 하나를 줄게요. 누구 서류인지 알기 전에 결함부터 찾아내요.
 
-074. KAIO: Meu nome é Caio Medeiros, trinta e seis anos, carioca radicado em Brasília. Eu trabalho com comunicação e posicionamento institucional, e a minha especialidade é transformar relatório chato em apresentação que alguém consegue ler até o fim.
-     카이우: 제 이름은 카이우 메데이루스, 서른여섯 살이고 브라질리아에 사는 카리오카입니다. 커뮤니케이션과 기관 포지셔닝 일을 하며, 전문 분야는 지루한 보고서를 끝까지 읽을 수 있는 발표 자료로 바꾸는 거예요.
+074. KAIO: Quinze minutos para três documentos, doutora? Eu demoro mais escolhendo a sobremesa. Pego a primeira pasta. É um certificado de registro de pesquisa eleitoral, com carimbo azul e uma assinatura meio apressada no rodapé.
+     카이우: 서류 세 개에 15분이요, 박사님? 저는 디저트 고르는 데 더 오래 걸리는데요. 첫 번째 폴더를 집을게요. 선거 여론조사 등록 증명서고, 파란 도장이 찍혀 있고 아래쪽에 서둘러 한 듯한 서명이 있네요.
 
-075. HELENA: Muito bem. Agora a primeira pergunta difícil: por que um consultor de Brasília veio até aqui, se já temos agências em São Paulo que conhecem a cidade melhor do que você?
-     엘레나: 아주 좋아요. 이제 첫 번째 어려운 질문이에요. 우리에겐 이 도시를 더 잘 아는 상파울루 에이전시들이 이미 있는데, 왜 브라질리아 컨설턴트가 여기까지 왔죠?
+075. HELENA: Antes de ler uma linha do texto, olhe a forma: margem, fonte, espaçamento, alinhamento do carimbo. Quem falsifica costuma acertar o conteúdo e errar a aparência, porque copia de um modelo velho que ele achou na internet.
+     엘레나: 본문을 한 줄도 읽기 전에 형식부터 봐요. 여백, 서체, 간격, 도장의 정렬. 위조범은 내용은 맞히고 겉모습을 틀리는 경우가 많아요. 인터넷에서 찾은 낡은 견본을 베끼니까요.
 
-076. KAIO: Porque conheço a estrutura de governo por dentro, e uma campanha que quer ganhar precisa pensar no dia seguinte da eleição. Eu não vendo post bonito, eu vendo previsibilidade: como a mensagem de campanha vira política pública sem perder a credibilidade.
-     카이우: 정부 구조를 안에서 알고, 이기려는 캠프는 선거 다음 날을 생각해야 하기 때문입니다. 저는 예쁜 게시물을 파는 게 아니라 예측 가능성을 팝니다. 캠페인 메시지가 신뢰를 잃지 않고 공공 정책이 되는 방법이죠.
+076. KAIO: Então vamos à forma. O título está em uma fonte, mas o número do registro, lá embaixo, está em outra, um pouquinho mais grossa. E o carimbo está torto uns dois graus, como se alguém tivesse colado depois, por cima da assinatura.
+     카이우: 그럼 형식부터 보죠. 제목은 한 서체인데 아래의 등록 번호는 조금 더 굵은 다른 서체예요. 그리고 도장이 2도쯤 기울어 있어요, 누군가 나중에 서명 위에 붙인 것처럼요.
 
-077. HELENA: Resposta redonda demais. Cuidado, porque resposta que parece decorada soa como cartilha. Gente normal tropeça, se corrige e usa palavra simples. Tenta de novo, mas deixa o Caio ser um pouco menos perfeito.
-     엘레나: 너무 매끈한 대답이에요. 조심해요, 외운 것 같은 대답은 교본처럼 들리니까요. 보통 사람은 말이 걸리고, 스스로 고치고, 쉬운 단어를 써요. 다시 해 봐요, 카이우 메데이루스가 조금 덜 완벽하게요.
+077. HELENA: Dois defeitos, ótimo. Agora o conteúdo. Leia a data de emissão e me diga se existe alguma coisa que não bate com o resto da pasta.
+     엘레나: 결함이 두 개네요, 좋아요. 이제 내용이에요. 발급일을 읽고, 폴더의 나머지와 맞지 않는 게 있는지 말해 봐요.
 
-078. KAIO: Então tá. Eu vim porque um amigo me falou que vocês estavam precisando de gente que enxerga o que vem depois da campanha. Eu, tipo, não sou o melhor em rede social, mas sei explicar pra um ministro o que o povo está sentindo.
-     카이우: 그럼 다시요. 친구가 그러는데 여러분이 캠페인 이후를 보는 사람이 필요하다고 해서 왔어요. 그러니까, 저는 소셜 미디어를 제일 잘하진 않지만 국민이 뭘 느끼는지 장관에게 설명할 줄은 알아요.
+078. KAIO: Emitido em março, mas a empresa que pediu o registro só aparece na ficha de constituição em junho. Ou seja, o papel garante a existência de uma firma três meses antes de ela nascer. Isso não é erro de digitação, isso é viagem no tempo.
+     카이우: 3월에 발급됐는데, 등록을 신청한 회사는 설립 서류에 6월에야 나와요. 그러니까 이 서류는 회사가 태어나기 석 달 전에 그 회사가 존재한다고 보증하는 거예요. 오타가 아니라 시간 여행이죠.
 
-079. HELENA: Melhor. Agora uma pergunta de armadilha: quem foi o último político para quem você trabalhou? Eu quero um nome, um cargo e um motivo pelo qual você saiu.
-     엘레나: 훨씬 낫네요. 이제 함정 질문이에요. 마지막으로 같이 일한 정치인이 누구였죠? 이름, 직책, 그리고 그만둔 이유를 알고 싶어요.
+079. HELENA: Por isso a regra número um: um documento falso pode ter tudo perfeito, menos a cronologia. Falsário esquece que a vida de uma empresa tem sequência. Segunda pasta.
+     엘레나: 그래서 첫 번째 규칙이에요. 가짜 서류는 모든 게 완벽해도 연대기만은 틀려요. 위조범은 회사의 삶에 순서가 있다는 걸 잊거든요. 두 번째 폴더예요.
 
-080. KAIO: Eu trabalhei para um secretário de uma pasta técnica, o Dr. Aurélio Pacheco, que na verdade é uma pessoa que a gente criou, certo? Se eu disser esse nome lá e alguém procurar, o que vai aparecer?
-     카이우: 기술 부처 차관 아우렐리우 파셰쿠 박사 밑에서 일했는데, 사실 그분은 우리가 만든 사람이잖아요. 맞죠? 거기서 그 이름을 말하고 누가 찾아보면 무엇이 나옵니까?
+080. KAIO: A segunda é um contrato de prestação de serviços com firma reconhecida em cartório. Papel bom, pesado, e um selo em relevo que dá para sentir com o dedo. À primeira vista, parece impecável.
+     카이우: 두 번째는 공증인 인증이 붙은 용역 계약서예요. 종이가 좋고 묵직하고, 손가락으로 만져지는 양각 인장이 있어요. 언뜻 보면 흠잡을 데가 없네요.
 
-081. HELENA: Para, para, para. Você acabou de quebrar a cena. Nunca diga em voz alta que a pessoa foi criada, nem aqui no treino, a não ser que eu mande. Hábito vira reflexo, e reflexo vaza no pior momento. Pisa em ovos com a sua própria cabeça.
-     엘레나: 잠깐, 잠깐, 잠깐. 방금 상황극을 깼어요. 내가 시키지 않는 한 훈련에서조차 그 사람이 만들어진 인물이라고 소리 내어 말하지 마요. 습관은 반사가 되고 반사는 최악의 순간에 새요. 자기 머리 안에서도 조심조심 해요.
+081. HELENA: Passe o dedo e depois incline a lupa contra a luz. O selo verdadeiro afunda no papel e deixa uma sombra regular. O falso, quase sempre, é só tinta por cima. Que mais você vê?
+     엘레나: 손가락으로 만져 보고, 돋보기를 빛 쪽으로 기울여 봐요. 진짜 인장은 종이에 눌려 들어가서 고른 그림자를 남겨요. 가짜는 거의 항상 위에 얹은 잉크일 뿐이에요. 또 뭐가 보이죠?
 
-082. KAIO: Entendi, a falha foi minha. Eu estava tão preocupado em cobrir o buraco técnico que esqueci do princípio. Vou refazer a resposta como se eu estivesse falando de alguém que eu conheci, com sotaque e tudo.
-     카이우: 알겠습니다, 제 실수예요. 기술적인 구멍을 메우는 데 정신이 팔려 원칙을 잊었어요. 제가 실제로 알던 사람 얘기를 하는 것처럼 말투까지 넣어서 다시 대답할게요.
+082. KAIO: O selo está em relevo, então passou na primeira prova. Mas o número do selo tem sete dígitos, e os outros contratos da pasta, do mesmo cartório e do mesmo mês, têm oito. Alguém copiou o selo de um modelo mais antigo.
+     카이우: 인장은 양각이라 첫 번째 시험은 통과했어요. 그런데 인장 번호가 일곱 자리인데, 같은 공증소에서 같은 달에 만든 폴더 속 다른 계약서들은 여덟 자리예요. 누군가 더 오래된 견본에서 인장을 베낀 겁니다.
 
-083. HELENA: Faz isso. E repara numa coisa: se um dia você achar que a sua cobertura vai desmoronar, não tente salvá-la com mais mentira. Mentira em cima de mentira cai mais rápido. Prefira dizer "não lembro" e mudar de assunto com naturalidade.
-     엘레나: 그렇게 해요. 그리고 하나 기억해요. 위장이 무너질 것 같다 싶어도 거짓말을 더해 살리려 하지 마요. 거짓 위에 거짓은 더 빨리 무너져요. "기억 안 나요"라고 하고 자연스럽게 화제를 돌리는 쪽이 낫습니다.
+083. HELENA: Excelente. Dado que se repete tem que ter formato igual. E agora o endereço do cartório no rodapé. Confira no mapa que eu deixei na terceira gaveta.
+     엘레나: 훌륭해요. 반복되는 정보는 형식이 같아야 해요. 이제 하단에 적힌 공증소 주소를 확인해요. 세 번째 서랍에 지도를 넣어 뒀어요.
 
-084. KAIO: "Não lembro" funciona porque qualquer pessoa esquece detalhes. E ninguém desconfia de quem admite que esqueceu, desconfia de quem lembra tudo na ponta da língua. Isso eu entendi.
-     카이우: "기억 안 나요"는 누구든 세부 사항을 잊으니까 통하죠. 그리고 잊었다고 인정하는 사람은 의심받지 않고, 모든 걸 입에 달고 줄줄 외우는 사람이 의심받아요. 그건 이해했습니다.
+084. KAIO: O endereço existe, mas o número do prédio é o de uma garagem, e a rua mudou de nome há cinco anos, antes da data do contrato. Quem forjou usou um mapa velho. Dá vontade de ligar para o cartório e perguntar, mas eu sei que não posso usar o telefone que está no próprio papel.
+     카이우: 주소는 존재하지만 건물 번호는 주차장 것이고, 그 거리는 계약서 날짜보다 5년 전에 이름이 바뀌었어요. 위조한 사람이 오래된 지도를 쓴 거죠. 공증소에 전화해서 묻고 싶지만, 서류에 적힌 전화번호는 쓰면 안 된다는 걸 알아요.
 
-085. HELENA: Muito bem. Última camada: a cobertura precisa ter uma saída. Se você precisar desaparecer de São Paulo em uma hora, qual é a desculpa natural? Eu quero que o Caio Medeiros tenha uma emergência familiar plausível.
-     엘레나: 아주 좋아요. 마지막 층위예요. 위장에는 퇴로가 있어야 해요. 한 시간 안에 상파울루에서 사라져야 한다면 자연스러운 핑계가 뭐죠? 카이우 메데이루스에게 그럴듯한 가족 비상사태가 있어야 해요.
+085. HELENA: Certo. O telefone que está no documento pode ser do falsário. A gente confirma por um canal que nós mesmos achamos, de forma independente. Agora a terceira pasta, a mais traiçoeira: uma página impressa de um site de instituto de pesquisa.
+     엘레나: 맞아요. 서류에 적힌 전화번호는 위조범의 것일 수 있어요. 우리는 우리가 직접 찾은 독립된 경로로 확인해요. 이제 가장 교활한 세 번째 폴더예요. 여론조사 기관 사이트를 출력한 한 장이에요.
 
-086. KAIO: A mãe dele é idosa, mora no Rio, e tem pressão alta. Ninguém questiona um filho que sai correndo por causa da mãe. Aliás, essa parte é fácil porque é quase verdade, só que a minha mãe ia me matar se eu dissesse que ela está doente.
-     카이우: 그의 어머니는 고령이고 리우에 살며 혈압이 높아요. 어머니 때문에 달려가는 아들을 의심하는 사람은 없죠. 사실 이 부분은 거의 진실이라 쉬워요. 우리 엄마는 내가 아프다고 하면 날 죽이려 들겠지만요.
+086. KAIO: Papel impresso é só imagem, então eu preciso do arquivo original para ver os metadados. Mas já dá para ver que o endereço da página tem uma letra trocada, e o rodapé diz que o domínio foi registrado na semana passada, embora a página jure que o instituto existe há vinte anos.
+     카이우: 출력물은 이미지일 뿐이라 메타데이터를 보려면 원본 파일이 필요해요. 하지만 페이지 주소에 글자 하나가 바뀌어 있고, 하단에는 도메인이 지난주에 등록됐다고 나오는데 페이지는 기관이 20년 전부터 있었다고 우기는 게 이미 보여요.
 
-087. HELENA: Hahaha, a Dona Neide vai ficar sabendo e você vai ter que explicar. Mas está bom. Amanhã você pega o voo cedo, e quero que o primeiro contato seja com a Rosana Meireles. Ela é a estrategista, e é a pessoa que decide quem entra na campanha e quem fica de fora.
-     엘레나: 하하하, 네이지 여사님이 알게 되면 당신이 설명해야겠네요. 하지만 괜찮아요. 내일 아침 일찍 비행기를 타고, 첫 접촉은 호자나 메이렐리스와 해요. 그 사람은 전략가고 누가 캠프에 들어오고 누가 밖에 남는지 결정하는 사람이에요.
+087. HELENA: Domínio novo é sempre sinal de alerta, principalmente quando o discurso é de tradição. Instituição antiga deixa rastro antigo: notícias, citações, gente que trabalhou lá. Rastro só de ontem é cenário de teatro.
+     엘레나: 새 도메인은 항상 경고 신호예요. 특히 전통을 내세울 때는 더 그렇죠. 오래된 기관은 오래된 흔적을 남겨요. 기사, 인용, 거기서 일한 사람들. 어제 생긴 흔적뿐이라면 연극 무대 장치예요.
 
-088. KAIO: Rosana Meireles. Pelo que eu li, quarenta e três anos, uma carreira de campanhas ganhas e brigas com a imprensa. Ela não vai gostar de ninguém que chegue com cara de relatório.
+088. KAIO: Cenário de teatro, gostei. Então a técnica não é achar um defeito só, é montar um conjunto: forma, cronologia, número de série, endereço e idade do rastro. Quando três coisas não batem, a coincidência perde a graça.
+     카이우: 연극 무대 장치라, 마음에 들어요. 그러면 기술은 결함 하나를 찾는 게 아니라 묶음을 짜는 거네요. 형식, 연대기, 일련번호, 주소, 흔적의 나이. 세 가지가 안 맞으면 우연이라고 하기 어려워지죠.
+
+089. HELENA: Eu uso a regra dos três: um defeito é descuido, dois são suspeita, três são fabricação. E o contrário também vale: nunca declare um documento falso por causa de um defeito só, porque aí você acusa um inocente por culpa de uma impressora ruim. Pise em ovos com a sua conclusão.
+     엘레나: 저는 3의 규칙을 써요. 결함 하나는 부주의, 둘은 의심, 셋은 조작이에요. 반대도 마찬가지예요. 결함 하나만으로 서류를 가짜라고 선언하면 안 돼요. 나쁜 프린터 때문에 무고한 사람을 고발하게 되니까요. 결론을 내릴 땐 조심조심 해요.
+
+090. KAIO: Entendido. E se o documento for verdadeiro, mas usado de forma falsa? Tipo um certificado autêntico que alguém reaproveita para uma pesquisa que nunca foi feita.
+     카이우: 알겠습니다. 그런데 서류는 진짜인데 쓰임이 거짓이라면요? 예를 들어 진짜 증명서를 가져다가 한 번도 실시된 적 없는 조사에 재활용하는 경우요.
+
+091. HELENA: Boa pergunta, e é o caso que nos espera em São Paulo. O papel pode ser autêntico e a história, falsa. Por isso, depois do papel, você sempre pergunta: quem emitiu, quando, para quem, e quem ganha se eu acreditar nisso. O Tadeu me disse hoje cedo que o domínio do tal instituto que aparece nos áudios está reservado, mas ainda nem tem site no ar.
+     엘레나: 좋은 질문이에요. 그리고 상파울루에서 우리를 기다리는 경우예요. 종이는 진짜여도 이야기는 가짜일 수 있어요. 그래서 종이를 본 다음에는 항상 물어요. 누가 발급했고, 언제, 누구에게, 그리고 내가 이걸 믿으면 누가 이득을 보는가. 타데우가 오늘 아침에 말하길, 음성에 나오는 그 기관의 도메인은 예약만 돼 있고 아직 사이트가 열려 있지도 않대요.
+
+092. KAIO: Então um instituto que ainda não existe já está sendo citado como fonte. Eu anoto: forma, cronologia, fonte independente. E eu também vou revisar os papéis do Caio Medeiros com esses mesmos olhos, porque, se a Rosana mandar alguém conferir, o defeito tem que estar do lado dela, não do meu.
+     카이우: 그러니까 아직 존재하지 않는 기관이 벌써 출처로 인용되고 있군요. 메모할게요. 형식, 연대기, 독립된 출처. 그리고 카이우 메데이루스의 서류도 같은 눈으로 검토할게요. 호자나가 누군가를 시켜 확인하더라도 결함은 제 쪽이 아니라 그쪽에 있어야 하니까요.
+
+093. HELENA: Faça isso. Amanhã você pega o voo cedo, e quero que o primeiro contato seja com a Rosana Meireles. Ela é a estrategista, e é a pessoa que decide quem entra na campanha e quem fica de fora.
+     엘레나: 그렇게 해요. 내일 아침 일찍 비행기를 타고, 첫 접촉은 호자나 메이렐리스와 해요. 그 사람은 전략가고 누가 캠프에 들어오고 누가 밖에 남는지 결정하는 사람이에요.
+
+094. KAIO: Rosana Meireles. Pelo que eu li, quarenta e três anos, uma carreira de campanhas ganhas e brigas com a imprensa. Ela não vai gostar de ninguém que chegue com cara de relatório.
      카이우: 호자나 메이렐리스. 읽은 바로는 마흔셋이고 승리한 캠페인과 언론과의 싸움으로 이어진 경력이죠. 보고서 같은 얼굴로 오는 사람은 안 좋아할 겁니다.
 
-089. HELENA: Exatamente. Então chega com humildade e com uma pergunta. Quem pergunta bem, na política, ganha mais amigos do que quem responde bem. E lembra: ela pode ser a vilã, pode ser uma pessoa íntegra, ou pode estar sendo usada. Não decida nada antes de ver.
+095. HELENA: Exatamente. Então chega com humildade e com uma pergunta. Quem pergunta bem, na política, ganha mais amigos do que quem responde bem. E lembra: ela pode ser a vilã, pode ser uma pessoa íntegra, ou pode estar sendo usada. Não decida nada antes de ver.
      엘레나: 정확해요. 그러니 겸손과 질문 하나를 들고 가요. 정치에서는 잘 묻는 사람이 잘 대답하는 사람보다 친구를 더 얻어요. 그리고 기억해요. 그 사람은 악당일 수도, 정직한 사람일 수도, 이용당하는 중일 수도 있어요. 보기 전에는 아무것도 결정하지 마요.
 
 ### 장면 7 — 상파울루, 에이토르 캠프 본부, 목요일 오전 (호자나와의 첫 만남)
-090. ROSANA: Você é o Caio, né? Prazer, Rosana. Pode entrar, mas eu aviso logo: eu tenho vinte minutos, um café frio e três crises acontecendo ao mesmo tempo. Se a sua conversa for boa, ela vira meia hora.
+096. ROSANA: Você é o Caio, né? Prazer, Rosana. Pode entrar, mas eu aviso logo: eu tenho vinte minutos, um café frio e três crises acontecendo ao mesmo tempo. Se a sua conversa for boa, ela vira meia hora.
      호자나: 카이우 맞죠? 반가워요, 호자나예요. 들어와요, 하지만 미리 말해 두는데 나는 20분이 있고, 식은 커피 한 잔이 있고, 동시에 터진 위기가 세 개예요. 얘기가 좋으면 30분이 되겠죠.
 
-091. KAIO: Obrigado por me receber, Rosana. Eu vou direto: o que eu vi lá fora é uma campanha com muita energia e pouca organização. Todo mundo corre, mas ninguém sabe exatamente para onde.
+097. KAIO: Obrigado por me receber, Rosana. Eu vou direto: o que eu vi lá fora é uma campanha com muita energia e pouca organização. Todo mundo corre, mas ninguém sabe exatamente para onde.
      카이우: 만나 주셔서 감사합니다, 호자나. 바로 말씀드릴게요. 밖에서 본 건 에너지는 많고 조직은 부족한 캠페인이에요. 모두가 뛰는데 정확히 어디로 가는지는 아무도 몰라요.
 
-092. ROSANA: Nossa, você começou pisando em ovos e terminou pisando no meu pé. Mas, olha, está certo. A campanha é isso mesmo: uma maratona onde metade dos corredores é voluntário e a outra metade acha que é o treinador.
+098. ROSANA: Nossa, você começou pisando em ovos e terminou pisando no meu pé. Mas, olha, está certo. A campanha é isso mesmo: uma maratona onde metade dos corredores é voluntário e a outra metade acha que é o treinador.
      호자나: 와, 조심조심 시작하더니 내 발을 밟으며 끝내네요. 그런데 맞는 말이에요. 캠페인이 딱 그래요. 마라톤인데 주자의 절반은 자원봉사자고 나머지 절반은 자기가 코치라고 생각해요.
 
-093. KAIO: E, com o perdão da franqueza, o episódio do áudio mostrou isso. Eu li que a resposta oficial demorou quase dois dias, e dois dias na internet equivalem a uma semana de campanha de rua.
+099. KAIO: E, com o perdão da franqueza, o episódio do áudio mostrou isso. Eu li que a resposta oficial demorou quase dois dias, e dois dias na internet equivalem a uma semana de campanha de rua.
      카이우: 솔직히 말씀드려 죄송하지만, 음성 사건이 그걸 보여 줬어요. 공식 대응이 거의 이틀 걸렸다고 읽었는데, 인터넷에서 이틀은 거리 유세 일주일과 맞먹습니다.
 
-094. ROSANA: Eu sei, eu sei. A gente queria ter certeza de que o áudio era falso antes de dizer qualquer coisa. Se a gente nega e depois descobre que é verdade, o estrago é pior. Mas o Heitor jura que nunca falou aquilo, e eu acredito nele.
+100. ROSANA: Eu sei, eu sei. A gente queria ter certeza de que o áudio era falso antes de dizer qualquer coisa. Se a gente nega e depois descobre que é verdade, o estrago é pior. Mas o Heitor jura que nunca falou aquilo, e eu acredito nele.
      호자나: 알아요, 알아요. 뭐라고 하기 전에 그 음성이 가짜라는 확신이 필요했어요. 부정했다가 나중에 진짜로 밝혀지면 타격이 더 크거든요. 하지만 에이토르는 한 번도 그런 말을 안 했다고 맹세하고, 난 그를 믿어요.
 
-095. KAIO: Faz sentido. E, se me permite perguntar, vocês já tentaram descobrir quem fez? Quando uma campanha ataca o autor e não só a mensagem, o assunto muda de "o candidato disse" para "quem está por trás".
+101. KAIO: Faz sentido. E, se me permite perguntar, vocês já tentaram descobrir quem fez? Quando uma campanha ataca o autor e não só a mensagem, o assunto muda de "o candidato disse" para "quem está por trás".
      카이우: 일리가 있네요. 그리고 여쭤봐도 될까요, 누가 만들었는지 밝히려는 시도는 하셨나요? 캠페인이 메시지만이 아니라 제작자를 공격하면 주제가 "후보가 말했다"에서 "누가 뒤에 있나"로 바뀌거든요.
 
-096. ROSANA: Olha, eu tenho uma equipe que investiga isso, mas é uma equipe pequena. E eu desconfio de todo mundo, inclusive de quem chega oferecendo ajuda. Você é bem-vindo, mas eu vou ficar de olho em você, tá?
+102. ROSANA: Olha, eu tenho uma equipe que investiga isso, mas é uma equipe pequena. E eu desconfio de todo mundo, inclusive de quem chega oferecendo ajuda. Você é bem-vindo, mas eu vou ficar de olho em você, tá?
      호자나: 이 일을 조사하는 팀이 있긴 한데 작아요. 그리고 나는 모든 사람을 의심해요, 도와주겠다고 오는 사람까지도요. 환영이지만 당신을 계속 지켜볼 거예요, 알겠죠?
 
-097. KAIO: Faz muito bem. Se eu estivesse no seu lugar, ficaria de olho em mim também. Mas eu proponho uma coisa simples: eu fico três dias olhando os fluxos de mensagem, e no fim te entrego um mapa de quem está empurrando o quê.
+103. KAIO: Faz muito bem. Se eu estivesse no seu lugar, ficaria de olho em mim também. Mas eu proponho uma coisa simples: eu fico três dias olhando os fluxos de mensagem, e no fim te entrego um mapa de quem está empurrando o quê.
      카이우: 아주 잘하시는 거예요. 제가 같은 입장이어도 저를 지켜볼 겁니다. 하지만 간단한 제안이 있어요. 사흘간 메시지 흐름을 보고 끝에 누가 무엇을 밀고 있는지 지도를 드리겠습니다.
 
-098. ROSANA: Um mapa. Você sabe que isso me interessa, mas eu não vou mentir: a última pessoa que me prometeu um mapa me entregou um relatório de cinquenta páginas que ninguém leu. O que faz o seu mapa ser diferente?
+104. ROSANA: Um mapa. Você sabe que isso me interessa, mas eu não vou mentir: a última pessoa que me prometeu um mapa me entregou um relatório de cinquenta páginas que ninguém leu. O que faz o seu mapa ser diferente?
      호자나: 지도라. 관심 가는 건 사실인데 거짓말은 안 할게요. 나한테 지도를 약속한 마지막 사람은 아무도 안 읽은 50쪽짜리 보고서를 줬어요. 당신 지도는 뭐가 다르죠?
 
-099. KAIO: Uma página só, com três colunas: quem fala, quem repete, quem paga. Se alguém precisar de mais de uma página para entender de onde vem o ataque, o problema não é o ataque, é o relatório.
+105. KAIO: Uma página só, com três colunas: quem fala, quem repete, quem paga. Se alguém precisar de mais de uma página para entender de onde vem o ataque, o problema não é o ataque, é o relatório.
      카이우: 한 장에 세 칸입니다. 누가 말하고, 누가 되풀이하고, 누가 돈을 대는가. 공격이 어디서 오는지 이해하는 데 한 장 이상이 필요하다면 문제는 공격이 아니라 보고서입니다.
 
-100. ROSANA: Quem fala, quem repete, quem paga. Gostei. Vou te dar um crachá provisório, uma mesa ao lado da área de dados e a senha do wi-fi. Mas não toca nos sistemas internos sem o Dudu autorizar.
+106. ROSANA: Quem fala, quem repete, quem paga. Gostei. Vou te dar um crachá provisório, uma mesa ao lado da área de dados e a senha do wi-fi. Mas não toca nos sistemas internos sem o Dudu autorizar.
      호자나: 누가 말하고, 누가 되풀이하고, 누가 돈을 대는가. 마음에 들어요. 임시 출입증과 데이터 팀 옆 책상, 와이파이 비밀번호를 줄게요. 하지만 두두가 허락하기 전엔 내부 시스템에 손대지 마요.
 
-101. KAIO: Perfeito. Aliás, falando em Dudu, eu sou fã dele há tempos. Meu sobrinho, que tem uns catorze anos, repete as piadas do canal dele quando a gente vai almoçar. Ele realmente trabalha na campanha, ou só empresta a imagem?
+107. KAIO: Perfeito. Aliás, falando em Dudu, eu sou fã dele há tempos. Meu sobrinho, que tem uns catorze anos, repete as piadas do canal dele quando a gente vai almoçar. Ele realmente trabalha na campanha, ou só empresta a imagem?
      카이우: 완벽하네요. 두두 얘기가 나왔는데, 저는 오래전부터 팬이에요. 열네 살쯤 된 조카가 점심 먹으러 갈 때마다 그 채널 농담을 따라 해요. 두두는 정말 캠프에서 일하나요, 아니면 이미지만 빌려주나요?
 
-102. ROSANA: Trabalha de verdade, só que do jeito dele. O Dudu acorda às duas da tarde, grava às oito da noite e posta às três da manhã. Eu desisti de brigar com isso, porque é nesse horário que a juventude dele está acordada.
+108. ROSANA: Trabalha de verdade, só que do jeito dele. O Dudu acorda às duas da tarde, grava às oito da noite e posta às três da manhã. Eu desisti de brigar com isso, porque é nesse horário que a juventude dele está acordada.
      호자나: 진짜로 일해요, 자기 방식대로요. 두두는 오후 2시에 일어나서 저녁 8시에 녹화하고 새벽 3시에 올려요. 그 시간에 그의 팬인 젊은이들이 깨어 있으니 싸우는 건 포기했어요.
 
-103. KAIO: Três da manhã. Curioso, porque essa hora aparece muito nesse mundo. Eu estava lendo um estudo sobre horários de pico nas redes e a madrugada tem uma fração enorme de conteúdo que ninguém assina.
+109. KAIO: Três da manhã. Curioso, porque essa hora aparece muito nesse mundo. Eu estava lendo um estudo sobre horários de pico nas redes e a madrugada tem uma fração enorme de conteúdo que ninguém assina.
      카이우: 새벽 3시라. 흥미롭네요, 이 세계에서 그 시간이 자주 나오거든요. 소셜 미디어 피크 시간에 관한 연구를 읽었는데 새벽에는 아무도 서명하지 않은 콘텐츠가 엄청난 비율을 차지해요.
 
-104. ROSANA: É, a madrugada é terra de ninguém. Olha, Caio, vou ser sincera, porque eu gosto de pôr as cartas na mesa: eu já não consigo distinguir o que é ataque dos adversários, o que é entusiasmo de voluntário e o que é coisa de fora que quer bagunçar.
+110. ROSANA: É, a madrugada é terra de ninguém. Olha, Caio, vou ser sincera, porque eu gosto de pôr as cartas na mesa: eu já não consigo distinguir o que é ataque dos adversários, o que é entusiasmo de voluntário e o que é coisa de fora que quer bagunçar.
      호자나: 새벽은 무주공산이죠. 있잖아요, 카이우, 솔직히 말할게요. 나는 카드를 탁자에 놓는 걸 좋아하거든요. 이제 뭐가 경쟁자들의 공격이고 뭐가 자원봉사자의 열정이며 뭐가 판을 흐리려는 외부의 일인지 구별을 못 하겠어요.
 
-105. KAIO: É exatamente aí que um olhar de fora pode ajudar. Eu não vou prometer milagre, mas posso prometer que, no fim da semana, você sabe pelo menos o que não é ataque.
+111. KAIO: É exatamente aí que um olhar de fora pode ajudar. Eu não vou prometer milagre, mas posso prometer que, no fim da semana, você sabe pelo menos o que não é ataque.
      카이우: 바로 그럴 때 외부의 시선이 도움이 됩니다. 기적은 약속 못 하지만, 주말쯤엔 최소한 무엇이 공격이 아닌지는 아시게 될 거라고 약속드릴 수 있어요.
 
-106. ROSANA: Está bom. A sua semana começa agora. O Dudu está na sala ao lado ensaiando um vídeo, e eu quero que você se apresente a ele antes que ele fique sabendo de você por fofoca. Aqui, quem fala primeiro conta a história.
+112. ROSANA: Está bom. A sua semana começa agora. O Dudu está na sala ao lado ensaiando um vídeo, e eu quero que você se apresente a ele antes que ele fique sabendo de você por fofoca. Aqui, quem fala primeiro conta a história.
      호자나: 좋아요. 당신의 한 주는 지금 시작이에요. 두두가 옆방에서 영상을 리허설 중인데, 소문으로 먼저 듣기 전에 직접 인사해 두세요. 여기선 먼저 말하는 사람이 이야기를 정해요.
 
 ### 장면 8 — 두두의 녹화 스튜디오, 같은 날 정오 (두두 파이바와의 첫 만남)
-107. DUDU: Fala, galera! Hoje o assunto é sério, mas eu vou fazer piada mesmo assim, porque a vida já é difícil o bastante para ser séria o tempo todo. Corta, corta, não, não, a piada ficou ruim. Quem é você, mano?
+113. DUDU: Fala, galera! Hoje o assunto é sério, mas eu vou fazer piada mesmo assim, porque a vida já é difícil o bastante para ser séria o tempo todo. Corta, corta, não, não, a piada ficou ruim. Quem é você, mano?
      두두: 안녕, 여러분! 오늘 주제는 진지하지만 그래도 농담할 거예요, 인생은 늘 진지하기엔 이미 충분히 힘드니까요. 컷, 컷, 아냐, 농담이 별로네. 넌 누구야, 친구?
 
-108. KAIO: Caio Medeiros. Sou consultor, a Rosana me pediu para passar uns dias com a equipe de dados. Desculpa interromper, eu só queria me apresentar antes que você pensasse que eu era entregador.
+114. KAIO: Caio Medeiros. Sou consultor, a Rosana me pediu para passar uns dias com a equipe de dados. Desculpa interromper, eu só queria me apresentar antes que você pensasse que eu era entregador.
      카이우: 카이우 메데이루스예요. 컨설턴트고, 호자나가 데이터 팀과 며칠 보내라고 했어요. 방해해서 미안해요, 배달원으로 오해하시기 전에 인사만 하려던 거예요.
 
-109. DUDU: Haha, entregador seria mais útil, o pessoal aqui só come pizza fria. Prazer, eu sou o Dudu. Pode me chamar de Dudu ou de "ei, você aí", que também funciona. O que um consultor faz num lugar onde todo mundo grita?
+115. DUDU: Haha, entregador seria mais útil, o pessoal aqui só come pizza fria. Prazer, eu sou o Dudu. Pode me chamar de Dudu ou de "ei, você aí", que também funciona. O que um consultor faz num lugar onde todo mundo grita?
      두두: 하하, 배달원이 더 쓸모 있겠네요, 여기 사람들은 식은 피자만 먹거든요. 나는 두두예요. 두두라고 부르든 "저기요"라고 부르든 다 돼요. 다들 소리 지르는 곳에서 컨설턴트는 뭘 해요?
 
-110. KAIO: A gente tenta fazer o grito virar frase. Quando eu entrei, vi que sua equipe publica dezenas de vídeos por dia, mas ninguém sabe qual deles realmente mexe com o eleitor. Eu quero ajudar a medir isso.
+116. KAIO: A gente tenta fazer o grito virar frase. Quando eu entrei, vi que sua equipe publica dezenas de vídeos por dia, mas ninguém sabe qual deles realmente mexe com o eleitor. Eu quero ajudar a medir isso.
      카이우: 외침을 문장으로 바꾸는 일을 합니다. 들어올 때 보니 팀이 하루에 수십 개의 영상을 올리는데 어느 영상이 정말 유권자를 움직이는지는 아무도 몰라요. 그걸 측정하는 걸 돕고 싶어요.
 
-111. DUDU: Medir, hm. Eu não gosto muito de medir, porque quando você mede demais, a criatividade morre. Mas eu entendo que o povo da campanha precisa de número. Eu só preciso que ninguém me diga o que falar, tá ligado?
+117. DUDU: Medir, hm. Eu não gosto muito de medir, porque quando você mede demais, a criatividade morre. Mas eu entendo que o povo da campanha precisa de número. Eu só preciso que ninguém me diga o que falar, tá ligado?
      두두: 측정이라, 음. 난 측정을 별로 안 좋아해요, 너무 재면 창의성이 죽거든요. 하지만 캠프 사람들에게 숫자가 필요한 건 이해해요. 다만 누가 나한테 뭐라고 말하라고 지시하는 건 싫어요, 알죠?
 
-112. KAIO: Ninguém vai te dizer o que falar. Eu só quero entender de onde vem o que as pessoas respondem. Por exemplo, aquele áudio falso do Heitor: você chegou a ver quem postou primeiro?
+118. KAIO: Ninguém vai te dizer o que falar. Eu só quero entender de onde vem o que as pessoas respondem. Por exemplo, aquele áudio falso do Heitor: você chegou a ver quem postou primeiro?
      카이우: 아무도 뭐라고 말하라고 안 할 거예요. 사람들이 반응하는 게 어디서 오는지만 이해하고 싶어요. 예를 들어 에이토르의 가짜 음성은 누가 처음 올렸는지 보셨어요?
 
-113. DUDU: Eu vi um pessoal que eu nem conheço postando, mas o que me pegou foi o horário. Esse áudio começou a aparecer em tudo que é canto na madrugada, e na manhã seguinte o povo já estava brigando por causa dele. Foi rápido demais.
+119. DUDU: Eu vi um pessoal que eu nem conheço postando, mas o que me pegou foi o horário. Esse áudio começou a aparecer em tudo que é canto na madrugada, e na manhã seguinte o povo já estava brigando por causa dele. Foi rápido demais.
      두두: 내가 모르는 사람들이 올리는 건 봤는데, 날 놀라게 한 건 시간이었어요. 그 음성이 새벽에 온갖 곳에서 나오기 시작했고 다음 날 아침엔 사람들이 벌써 그걸로 싸우고 있었어요. 너무 빨랐어요.
 
-114. KAIO: Rápido demais é a palavra certa. Boato espontâneo costuma ter um pico, uma queda, outro pico. O que eu vi nos primeiros números foi uma linha reta subindo, o que me faz pensar em alguém apertando um botão.
+120. KAIO: Rápido demais é a palavra certa. Boato espontâneo costuma ter um pico, uma queda, outro pico. O que eu vi nos primeiros números foi uma linha reta subindo, o que me faz pensar em alguém apertando um botão.
      카이우: 너무 빠르다는 표현이 정확해요. 자연스러운 소문은 보통 정점, 하락, 또 다른 정점이 있어요. 처음 수치에서 본 건 곧게 올라가는 선이었는데, 누군가 버튼을 누르고 있다는 생각이 들어요.
 
-115. DUDU: Mano, que arrepio. Você está falando que alguém planejou isso tudo? Eu pensei que era só gente brava com a internet. Tipo, minha mãe também recebeu, e ela chorou, e minha mãe nem gosta de política.
+121. DUDU: Mano, que arrepio. Você está falando que alguém planejou isso tudo? Eu pensei que era só gente brava com a internet. Tipo, minha mãe também recebeu, e ela chorou, e minha mãe nem gosta de política.
      두두: 와, 소름 돋네요. 누가 이 모든 걸 계획했다는 말이에요? 난 인터넷에 화난 사람들이 한 일인 줄 알았어요. 우리 엄마도 받았는데 울었어요. 엄마는 정치를 좋아하지도 않거든요.
 
-116. KAIO: Eu também ouvi isso da minha mãe, aliás. É por isso que o assunto me incomoda. Quando alguém usa a emoção das mães pra mexer com voto, a gente deixa de falar de política e passa a falar de manipulação.
+122. KAIO: Eu também ouvi isso da minha mãe, aliás. É por isso que o assunto me incomoda. Quando alguém usa a emoção das mães pra mexer com voto, a gente deixa de falar de política e passa a falar de manipulação.
      카이우: 사실 저도 제 어머니한테 같은 얘길 들었어요. 그래서 이 주제가 불편해요. 누군가 어머니들의 감정을 이용해 표를 움직이려 하면, 정치가 아니라 조작을 얘기하게 되죠.
 
-117. DUDU: Manipulação... Olha, eu não sou bobo. Eu sei que tem gente que usa a minha audiência. Já recebi mensagem de gente pedindo pra eu "dar uma força" falando mal de um cara, e o pagamento era alto demais pra um favor.
+123. DUDU: Manipulação... Olha, eu não sou bobo. Eu sei que tem gente que usa a minha audiência. Já recebi mensagem de gente pedindo pra eu "dar uma força" falando mal de um cara, e o pagamento era alto demais pra um favor.
      두두: 조작이라... 나 바보 아니에요. 내 시청자를 이용하는 사람들이 있는 건 알아요. 어떤 사람을 욕하며 "힘 좀 보태 달라"는 메시지도 받았는데, 보수가 호의치고는 너무 높았어요.
 
-118. KAIO: Interessante. E você guardou essa mensagem? Eu não estou pedindo para você me mostrar agora, só quero saber se existe, porque muitas vezes o rastro está na caixa de entrada de quem disse não.
+124. KAIO: Interessante. E você guardou essa mensagem? Eu não estou pedindo para você me mostrar agora, só quero saber se existe, porque muitas vezes o rastro está na caixa de entrada de quem disse não.
      카이우: 흥미롭네요. 그 메시지는 보관했어요? 지금 보여 달라는 게 아니라 존재하는지만 알고 싶어요. 종종 흔적은 거절한 사람의 받은 편지함에 있거든요.
 
-119. DUDU: Guardei sim, porque eu guardo tudo, até as mensagens do meu ex. Depois eu te mostro, mas só se a Rosana deixar, porque o contrato aqui é rígido. Eu não quero perder o meu lugar por causa de curiosidade de consultor.
+125. DUDU: Guardei sim, porque eu guardo tudo, até as mensagens do meu ex. Depois eu te mostro, mas só se a Rosana deixar, porque o contrato aqui é rígido. Eu não quero perder o meu lugar por causa de curiosidade de consultor.
      두두: 보관했죠, 전부 보관하니까요, 전 애인 메시지까지도요. 나중에 보여 줄게요, 단 호자나가 허락하면요. 여기 계약이 엄격하거든요. 컨설턴트의 호기심 때문에 자리를 잃고 싶진 않아요.
 
-120. KAIO: Justo. Eu não quero que você se arrisque por mim. Quando a Rosana liberar, a gente senta e olha com calma. Enquanto isso, deixa eu te fazer uma pergunta mais leve: qual é o seu time?
+126. KAIO: Justo. Eu não quero que você se arrisque por mim. Quando a Rosana liberar, a gente senta e olha com calma. Enquanto isso, deixa eu te fazer uma pergunta mais leve: qual é o seu time?
      카이우: 공정해요. 저 때문에 위험을 감수하길 바라지 않아요. 호자나가 허락하면 같이 앉아서 차분히 보죠. 그동안 더 가벼운 질문 하나 할게요. 응원하는 팀이 어디예요?
 
-121. DUDU: Meu time é o Palmeirense... não, brincadeira, não posso dizer nome de time real, eu sou criador de conteúdo, não louco. Eu torço pelo time que paga as minhas contas. Hoje é a campanha, amanhã, quem sabe, uma marca de refrigerante.
+127. DUDU: Meu time é o Palmeirense... não, brincadeira, não posso dizer nome de time real, eu sou criador de conteúdo, não louco. Eu torço pelo time que paga as minhas contas. Hoje é a campanha, amanhã, quem sabe, uma marca de refrigerante.
      두두: 내 팀은 파우메이렌스... 아니, 농담이에요, 실제 팀 이름은 말하면 안 돼요, 난 크리에이터지 미친 사람이 아니거든요. 내 생활비를 대 주는 팀을 응원해요. 오늘은 캠페인, 내일은 어쩌면 음료수 브랜드죠.
 
-122. KAIO: Haha, uma torcida profissional. Eu sou do Azulão da Tijuca, que paga as minhas contas com sofrimento. Bom, obrigado pela conversa. A gente se vê amanhã na sala de dados, e eu levo café, que o de vocês está frio.
+128. KAIO: Haha, uma torcida profissional. Eu sou do Azulão da Tijuca, que paga as minhas contas com sofrimento. Bom, obrigado pela conversa. A gente se vê amanhã na sala de dados, e eu levo café, que o de vocês está frio.
      카이우: 하하, 프로 응원단이네요. 전 투카의 아줄랑 팬인데, 그 팀은 고통으로 제 청구서를 갚게 하죠. 얘기해 줘서 고마워요. 내일 데이터실에서 봐요, 커피는 제가 가져올게요. 여긴 식었으니까요.
 
 ### 장면 9 — 상파울루 호텔 방, 목요일 밤 (첫 보고와 다음 화로 이어지는 훅)
-123. HELENA: Estou ouvindo, Kaio. Estou no carro, então pode falar em código leve, sem nomes. Como foi o primeiro dia da sua vida como o homem mais chato de São Paulo?
+129. HELENA: Estou ouvindo, Kaio. Estou no carro, então pode falar em código leve, sem nomes. Como foi o primeiro dia da sua vida como o homem mais chato de São Paulo?
      엘레나: 듣고 있어요, 카이우. 차 안이니까 이름 없이 가벼운 암호로 말해도 돼요. 상파울루에서 가장 지루한 남자로 사는 인생 첫날은 어땠어요?
 
-124. KAIO: Foi melhor do que eu esperava. A Rosana me aceitou com ressalvas, e eu ganhei uma mesa perto da equipe de dados. O garoto que faz os vídeos é ingênuo, mas não é burro, e ele já suspeita de que alguém usou a imagem dele.
+130. KAIO: Foi melhor do que eu esperava. A Rosana me aceitou com ressalvas, e eu ganhei uma mesa perto da equipe de dados. O garoto que faz os vídeos é ingênuo, mas não é burro, e ele já suspeita de que alguém usou a imagem dele.
      카이우: 기대보다 좋았어요. 호자나는 조건부로 받아들였고 데이터 팀 옆 자리를 얻었어요. 영상을 만드는 청년은 순진하지만 바보는 아니고, 누가 자기 이미지를 썼다고 이미 의심해요.
 
-125. HELENA: Ótimo. E a cobertura, segurou? Você escorregou em algum momento? Eu quero a verdade, porque se você escondeu um erro, eu prefiro saber agora do que na hora em que ele virar problema.
+131. HELENA: Ótimo. E a cobertura, segurou? Você escorregou em algum momento? Eu quero a verdade, porque se você escondeu um erro, eu prefiro saber agora do que na hora em que ele virar problema.
      엘레나: 좋아요. 위장은 버텼어요? 어디서 미끄러졌어요? 사실을 말해요. 실수를 숨겼다면 그게 문제가 되는 순간보다 지금 아는 편이 낫거든요.
 
-126. KAIO: Escorreguei uma vez, quando a Rosana falou do horário das três da manhã e eu repeti a hora com um jeito muito interessado. Foi pequeno e acho que ninguém notou, mas eu tô avisando porque a senhora me ensinou a não esconder.
+132. KAIO: Escorreguei uma vez, quando a Rosana falou do horário das três da manhã e eu repeti a hora com um jeito muito interessado. Foi pequeno e acho que ninguém notou, mas eu tô avisando porque a senhora me ensinou a não esconder.
      카이우: 한 번 미끄러졌어요. 호자나가 새벽 3시 얘기를 했을 때 너무 관심 있는 투로 시간을 되풀이했어요. 작았고 아무도 못 알아챘을 거지만, 숨기지 말라고 가르치셨기에 말씀드립니다.
 
-127. HELENA: Boa. É assim que a gente cresce. Anota no caderno: três da manhã é gatilho para você, então da próxima vez você deixa a hora passar sem reagir. Agora, o Tadeu mandou uma informação nova há uma hora. Está sentado?
+133. HELENA: Boa. É assim que a gente cresce. Anota no caderno: três da manhã é gatilho para você, então da próxima vez você deixa a hora passar sem reagir. Agora, o Tadeu mandou uma informação nova há uma hora. Está sentado?
      엘레나: 좋아요, 그렇게 성장하는 거예요. 수첩에 적어요. 새벽 3시는 당신에게 방아쇠니까 다음엔 반응 없이 지나가요. 그리고 한 시간 전에 타데우가 새 정보를 보냈어요. 앉아 있어요?
 
-128. KAIO: Estou sentado na cama de um hotel que cobra o preço de um carro por noite. Pode falar, Helena. O que ele achou?
+134. KAIO: Estou sentado na cama de um hotel que cobra o preço de um carro por noite. Pode falar, Helena. O que ele achou?
      카이우: 하룻밤에 자동차 값을 받는 호텔 침대에 앉아 있어요. 말씀하세요, 엘레나. 뭘 찾았대요?
 
-129. HELENA: A empresa de Luanda que paga a hospedagem das contas falsas não paga só isso. O Tadeu encontrou o mesmo pagamento em outra conta, uma que registrou um domínio de internet com o nome de um instituto de pesquisa de opinião, ainda sem site no ar.
+135. HELENA: A empresa de Luanda que paga a hospedagem das contas falsas não paga só isso. O Tadeu encontrou o mesmo pagamento em outra conta, uma que registrou um domínio de internet com o nome de um instituto de pesquisa de opinião, ainda sem site no ar.
      엘레나: 가짜 계정의 호스팅 비용을 내는 루안다 회사는 그것만 내는 게 아니에요. 타데우가 같은 결제를 다른 계정에서도 찾았어요. 아직 웹사이트가 열리지 않은 여론조사 기관 이름으로 인터넷 도메인을 등록한 계정이에요.
 
-130. KAIO: Um instituto de pesquisa de opinião que ainda não existe. Isso significa que alguém está preparando um número falso para divulgar mais perto da eleição, tipo uma pesquisa que mostra o Heitor despencando.
+136. KAIO: Um instituto de pesquisa de opinião que ainda não existe. Isso significa que alguém está preparando um número falso para divulgar mais perto da eleição, tipo uma pesquisa que mostra o Heitor despencando.
      카이우: 아직 존재하지 않는 여론조사 기관이라. 선거에 더 가까워졌을 때 공개할 가짜 수치를 누군가 준비하고 있다는 뜻이네요. 에이토르가 곤두박질치는 걸 보여 주는 조사 같은 거요.
 
-131. HELENA: É a nossa hipótese. E tem mais: o Tadeu viu que o domínio foi registrado com a mesma frase de segurança que aparece em outro cadastro, de um serviço usado por empresas de comunicação de crise. Alguém que entende de mídia montou essa estrutura.
+137. HELENA: É a nossa hipótese. E tem mais: o Tadeu viu que o domínio foi registrado com a mesma frase de segurança que aparece em outro cadastro, de um serviço usado por empresas de comunicação de crise. Alguém que entende de mídia montou essa estrutura.
      엘레나: 우리 가설이에요. 더 있어요. 타데우가 보니 그 도메인은 위기 커뮤니케이션 회사들이 쓰는 서비스의 다른 등록 정보에 나오는 것과 같은 보안 문구로 등록됐어요. 미디어를 아는 누군가가 이 구조를 짠 거예요.
 
-132. KAIO: Alguém que entende de mídia e tem dinheiro de fora. Isso não descreve nenhum amador. Eu volto amanhã para a campanha, entro na sala de dados e tento descobrir quem tem acesso aos servidores de publicação.
+138. KAIO: Alguém que entende de mídia e tem dinheiro de fora. Isso não descreve nenhum amador. Eu volto amanhã para a campanha, entro na sala de dados e tento descobrir quem tem acesso aos servidores de publicação.
      카이우: 미디어를 알고 외국 돈이 있는 사람이라. 그건 아마추어가 아니에요. 내일 캠프로 돌아가 데이터실에 들어가서 게시 서버에 접근하는 사람이 누군지 알아내 볼게요.
 
-133. HELENA: Faça isso com paciência. Mas tem outro detalhe, e eu quero que você escute com atenção. O Tadeu achou, no meio dos registros, um apelido que se repete em três mensagens de configuração: "o Relojoeiro".
+139. HELENA: Faça isso com paciência. Mas tem outro detalhe, e eu quero que você escute com atenção. O Tadeu achou, no meio dos registros, um apelido que se repete em três mensagens de configuração: "o Relojoeiro".
      엘레나: 인내심을 갖고 해요. 그런데 다른 세부 사항이 있고, 주의 깊게 들었으면 해요. 타데우가 기록 중에서 설정 메시지 세 곳에 반복되는 별명을 하나 찾았어요. "시계공"이에요.
 
-134. KAIO: O Relojoeiro. Alguém que cuida do horário. Combina com as três da manhã, com a precisão do pagamento, com a linha reta subindo. A gente está procurando uma pessoa ou um grupo?
+140. KAIO: O Relojoeiro. Alguém que cuida do horário. Combina com as três da manhã, com a precisão do pagamento, com a linha reta subindo. A gente está procurando uma pessoa ou um grupo?
      카이우: 시계공이라. 시간을 관리하는 사람이네요. 새벽 3시, 결제의 정확성, 곧게 올라가는 선과 맞아떨어져요. 우리가 찾는 건 한 사람이에요, 집단이에요?
 
-135. HELENA: Ainda não sei, e é cedo para bater o martelo. Pode ser uma pessoa só, pode ser um apelido coletivo. Mas preste atenção a cada vez que alguém na campanha falar em "relógio", "horário" ou "hora certa". Gente descuidada fala demais.
+141. HELENA: Ainda não sei, e é cedo para bater o martelo. Pode ser uma pessoa só, pode ser um apelido coletivo. Mas preste atenção a cada vez que alguém na campanha falar em "relógio", "horário" ou "hora certa". Gente descuidada fala demais.
      엘레나: 아직 모르고, 단정 짓기엔 일러요. 한 사람일 수도 집단의 별명일 수도 있어요. 하지만 캠프에서 누가 "시계", "시간", "정확한 때"를 얘기할 때마다 주의해요. 부주의한 사람은 말을 너무 많이 하거든요.
 
-136. KAIO: Anotado. Eu vou continuar de olho na Rosana, no Dudu e em qualquer pessoa que chegue à sala de dados depois da meia-noite. Se o Relojoeiro tiver um cúmplice dentro, vai aparecer em algum horário estranho.
+142. KAIO: Anotado. Eu vou continuar de olho na Rosana, no Dudu e em qualquer pessoa que chegue à sala de dados depois da meia-noite. Se o Relojoeiro tiver um cúmplice dentro, vai aparecer em algum horário estranho.
      카이우: 적었습니다. 호자나, 두두, 자정 이후 데이터실에 오는 누구든 계속 지켜볼게요. 시계공에게 내부 공범이 있다면 이상한 시간에 나타날 겁니다.
 
-137. HELENA: Muito bem. Mas atenção ao seguinte: você disse que a Rosana desconfia de todo mundo. Pessoas desconfiadas fazem duas coisas, protegem o que é importante ou escondem o que é errado. Descubra qual das duas ela está fazendo.
+143. HELENA: Muito bem. Mas atenção ao seguinte: você disse que a Rosana desconfia de todo mundo. Pessoas desconfiadas fazem duas coisas, protegem o que é importante ou escondem o que é errado. Descubra qual das duas ela está fazendo.
      엘레나: 아주 좋아요. 하지만 이 점에 주의해요. 호자나가 모든 사람을 의심한다고 했죠. 의심 많은 사람은 둘 중 하나를 해요. 중요한 걸 지키거나 잘못된 걸 숨기거나. 그 사람이 어느 쪽인지 알아내요.
 
-138. KAIO: Eu descubro. E, Helena, antes de desligar: a Luíza me pediu que eu avisasse quando pudesse. Se a senhora puder passar um recado para ela pelo canal da família, diz só que eu estou bem e que vou demorar.
+144. KAIO: Eu descubro. E, Helena, antes de desligar: a Luíza me pediu que eu avisasse quando pudesse. Se a senhora puder passar um recado para ela pelo canal da família, diz só que eu estou bem e que vou demorar.
      카이우: 알아내겠습니다. 그리고 엘레나, 끊기 전에요. 루이자가 가능할 때 알려 달라고 했어요. 가족 연락 채널로 전할 수 있다면, 잘 있고 늦어질 거라고만 전해 주세요.
 
-139. HELENA: Eu mesma ligo, não se preocupe. E Kaio: o primeiro dia é o mais perigoso, porque você ainda não conhece os hábitos de ninguém, mas todo mundo já está conhecendo os seus. Durma bem e feche a porta com a corrente.
+145. HELENA: Eu mesma ligo, não se preocupe. E Kaio: o primeiro dia é o mais perigoso, porque você ainda não conhece os hábitos de ninguém, mas todo mundo já está conhecendo os seus. Durma bem e feche a porta com a corrente.
      엘레나: 내가 직접 전화할게요, 걱정 마요. 그리고 카이우, 첫날이 가장 위험해요. 당신은 아무의 습관도 모르는데 모두가 이미 당신의 습관을 알아 가는 중이니까요. 잘 자고 문은 체인까지 걸어요.
 
-140. KAIO: Pode deixar. Boa noite, Helena. Quem diria que um áudio que nunca existiu ia me levar de uma sala em Brasília até um quarto de hotel em São Paulo, com um relojoeiro que ainda nem conheço me esperando.
+146. KAIO: Pode deixar. Boa noite, Helena. Quem diria que um áudio que nunca existiu ia me levar de uma sala em Brasília até um quarto de hotel em São Paulo, com um relojoeiro que ainda nem conheço me esperando.
      카이우: 알겠습니다. 안녕히 주무세요, 엘레나. 존재한 적 없는 음성 하나가 저를 브라질리아의 방에서 상파울루의 호텔 방까지 데려오고, 아직 만나 보지도 못한 시계공이 저를 기다리게 될 줄 누가 알았겠어요.
 
 ## 이번 화 메모 (낭독하지 않음)

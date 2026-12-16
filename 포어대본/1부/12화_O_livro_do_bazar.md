@@ -118,49 +118,49 @@
 
 ### 장면 3 — 브라질리아, ABIN 사무실, 오전 11시 (티앙과 통화: 책을 이용한 요청)
 030. KAIO: Rita, boa tarde, aqui é o Kaio Barreto, da Horizonte Sul. Eu preciso retornar a ligação do senhor Sebastião Furtado. A senhora pode me transferir para a linha de teste?
-     카이우: 히타, 안녕하세요, 호리존치 술의 카이우 바헤투입니다. 세바스치앙 푸르타두 씨 전화에 회신해야 해요. 시험 회선으로 연결해 줄 수 있나요?
+     카이우: 히타, 안녕하세요, 호리존치 술의 카이우 바헤투입니다. 세바스티앙 푸르타두 씨 전화에 회신해야 해요. 시험 회선으로 연결해 줄 수 있나요?
 
 031. TIÃO: Alô? Seu Kaio? É o Tião. Desculpe incomodar de novo, eu sei que o senhor está ocupado. É que desde ontem eu não consigo dormir direito, e a minha esposa já notou que eu estou estranho.
-     치앙: 여보세요? 카이우 씨? 치앙입니다. 또 귀찮게 해서 죄송해요, 바쁘신 걸 알아요. 어제부터 잠을 제대로 못 자고 아내도 제가 이상하다는 걸 알아챘어요.
+     티앙: 여보세요? 카이우 씨? 티앙입니다. 또 귀찮게 해서 죄송해요, 바쁘신 걸 알아요. 어제부터 잠을 제대로 못 자고 아내도 제가 이상하다는 걸 알아챘어요.
 
 032. KAIO: Seu Tião, o senhor não incomoda, e eu agradeço a sua mensagem. Fique tranquilo, vamos com calma. Primeiro: o senhor está falando de um telefone seguro, num lugar onde ninguém escuta?
-     카이우: 치앙 씨, 귀찮게 하는 게 아니고 메시지 감사드려요. 걱정 마세요, 천천히 가죠. 첫째, 지금 안전한 전화로 아무도 안 듣는 곳에서 말씀하시는 건가요?
+     카이우: 티앙 씨, 귀찮게 하는 게 아니고 메시지 감사드려요. 걱정 마세요, 천천히 가죠. 첫째, 지금 안전한 전화로 아무도 안 듣는 곳에서 말씀하시는 건가요?
 
 033. TIÃO: Estou no corredor do fundo do prédio, perto da escada, onde ninguém passa. Eu trouxe o celular novo que a minha filha me deu, porque o do trabalho eu não uso para nada importante.
-     치앙: 건물 뒤쪽 복도 계단 근처, 아무도 안 지나가는 곳에 있어요. 딸이 준 새 휴대폰을 가져왔어요. 회사 폰은 중요한 일에 안 쓰거든요.
+     티앙: 건물 뒤쪽 복도 계단 근처, 아무도 안 지나가는 곳에 있어요. 딸이 준 새 휴대폰을 가져왔어요. 회사 폰은 중요한 일에 안 쓰거든요.
 
 034. KAIO: O senhor pensou muito bem. E sobre o encontro, eu preciso ser sincero: eu acho que a gente não deve se ver nos próximos dias, por um motivo simples. Eu estou com uma pessoa curiosa me acompanhando, e eu não quero que ela chegue até o senhor.
      카이우: 아주 잘 생각하셨어요. 그리고 만남에 대해 솔직히 말씀드리면 앞으로 며칠은 만나지 않는 게 좋겠어요, 이유는 간단해요. 호기심 많은 사람이 저를 따라다녀서 그 사람이 선생님께 닿는 걸 원치 않아요.
 
 035. TIÃO: Meu Deus. Então eu estava certo em ter medo. Eu fiz uma besteira, seu Kaio? Falei demais naquele almoço? Eu fico repassando cada frase na cabeça.
-     치앙: 맙소사. 그러니 제가 무서워한 게 맞았네요. 제가 어리석은 짓을 했나요, 카이우 씨? 그 점심에서 말이 너무 많았나요? 한 문장 한 문장 머릿속으로 돌려 보고 있어요.
+     티앙: 맙소사. 그러니 제가 무서워한 게 맞았네요. 제가 어리석은 짓을 했나요, 카이우 씨? 그 점심에서 말이 너무 많았나요? 한 문장 한 문장 머릿속으로 돌려 보고 있어요.
 
 036. KAIO: Não, seu Tião, o senhor foi perfeito. O problema não é o senhor, é a situação. Eu tenho uma proposta: o senhor frequenta o bazar da paróquia no sábado, não é? A sua esposa vende geleia lá.
-     카이우: 아니요, 치앙 씨, 완벽하셨어요. 문제는 선생님이 아니라 상황이에요. 제안이 하나 있어요. 선생님은 토요일에 성당 바자회에 가시죠? 아내분이 거기서 잼을 팔고요.
+     카이우: 아니요, 티앙 씨, 완벽하셨어요. 문제는 선생님이 아니라 상황이에요. 제안이 하나 있어요. 선생님은 토요일에 성당 바자회에 가시죠? 아내분이 거기서 잼을 팔고요.
 
 037. TIÃO: Todo sábado, desde o ano passado. Como o senhor sabe disso? Ah, eu comentei no almoço, é verdade. Pois é, a paróquia Nossa Senhora das Graças. A gente monta as barracas às oito da manhã.
-     치앙: 매주 토요일, 작년부터요. 그걸 어떻게 아세요? 아, 점심 때 말했군요, 맞아요. 네, 은총의 성모 성당이에요. 우리는 아침 여덟 시에 천막을 세워요.
+     티앙: 매주 토요일, 작년부터요. 그걸 어떻게 아세요? 아, 점심 때 말했군요, 맞아요. 네, 은총의 성모 성당이에요. 우리는 아침 여덟 시에 천막을 세워요.
 
 038. KAIO: Perfeito. Esse bazar tem uma mesa de livros usados, e eu adoro livro velho. Eu vou passar por lá, sábado de manhã, para comprar um livro de jardinagem, e quero que o senhor me indique um bom.
      카이우: 좋아요. 그 바자회에는 헌책 탁자가 있고 저는 낡은 책을 좋아해요. 토요일 아침 정원 가꾸기 책을 사러 들를 건데, 좋은 책을 추천해 주셨으면 해요.
 
 039. TIÃO: Livro de jardinagem... ah, eu entendi o que o senhor quer dizer. Tem uma enciclopédia de jardinagem grande, azul, no canto direito da mesa. Ninguém compra, e a dona Dalva já quis jogar fora três vezes.
-     치앙: 정원 가꾸기 책이라... 아, 무슨 뜻인지 알겠어요. 탁자 오른쪽 구석에 크고 파란 정원 백과사전이 있어요. 아무도 안 사고 다우바 아주머니가 벌써 세 번 버리려고 했어요.
+     티앙: 정원 가꾸기 책이라... 아, 무슨 뜻인지 알겠어요. 탁자 오른쪽 구석에 크고 파란 정원 백과사전이 있어요. 아무도 안 사고 다우바 아주머니가 벌써 세 번 버리려고 했어요.
 
 040. KAIO: Esse livro parece ideal. O que eu quero propor é: sexta à noite, o senhor coloca dentro dele uma coisa que acha importante, com o cuidado de quem manda uma carta para um amigo. Se estiver lá, o senhor prende uma fita amarela no portão de dentro da igreja.
      카이우: 그 책이 이상적이네요. 제안은 이래요. 금요일 밤, 선생님이 중요하다고 생각하는 걸 친구에게 편지 보내듯 조심해서 그 안에 넣으세요. 넣었다면 성당 안쪽 대문에 노란 리본을 매 주세요.
 
 041. TIÃO: Uma fita amarela no portão. Eu tenho uma de presente de aniversário da minha filha, ela guardou na gaveta do ateliê. E o senhor volta, pega, e deixa uma resposta lá?
-     치앙: 대문에 노란 리본이요. 딸이 선물한 게 있어요, 공방 서랍에 보관했던 거예요. 그리고 선생님이 와서 가져가고 거기에 답을 남기시는 건가요?
+     티앙: 대문에 노란 리본이요. 딸이 선물한 게 있어요, 공방 서랍에 보관했던 거예요. 그리고 선생님이 와서 가져가고 거기에 답을 남기시는 건가요?
 
 042. KAIO: Isso. E, seu Tião, uma última coisa: o senhor só coloca o que se sentir confortável de colocar. Se na hora o senhor ficar com medo, deixa para lá. Não custa nada esperar um dia.
-     카이우: 맞아요. 그리고 치앙 씨, 마지막으로 편하게 넣을 수 있는 것만 넣으세요. 그 순간 무서우면 그냥 넘기세요. 하루 기다린다고 손해 없어요.
+     카이우: 맞아요. 그리고 티앙 씨, 마지막으로 편하게 넣을 수 있는 것만 넣으세요. 그 순간 무서우면 그냥 넘기세요. 하루 기다린다고 손해 없어요.
 
 043. TIÃO: O senhor é um homem decente, seu Kaio. Eu fico mais calmo ouvindo a sua voz. Está bem, sexta à noite eu faço isso. Se eu desistir, não coloco a fita, e o senhor entende que é um "ainda não".
-     치앙: 선생님은 점잖은 분이에요, 카이우 씨. 목소리를 들으니 마음이 한결 편해져요. 좋아요, 금요일 밤에 그렇게 할게요. 포기하면 리본을 안 달 테니 '아직은 아니다'라고 이해해 주세요.
+     티앙: 선생님은 점잖은 분이에요, 카이우 씨. 목소리를 들으니 마음이 한결 편해져요. 좋아요, 금요일 밤에 그렇게 할게요. 포기하면 리본을 안 달 테니 '아직은 아니다'라고 이해해 주세요.
 
 044. KAIO: Entendido, "ainda não" é uma resposta respeitável. Boa tarde, seu Tião, e obrigado pela confiança. Um abraço para a dona Zilda e uma geleia para mim.
-     카이우: 알겠습니다, '아직은 아니다'도 존중받을 답이에요. 안녕히 계세요, 치앙 씨, 믿어 주셔서 감사합니다. 지우다 여사님께 안부 전하고 저한테는 잼 하나 남겨 주세요.
+     카이우: 알겠습니다, '아직은 아니다'도 존중받을 답이에요. 안녕히 계세요, 티앙 씨, 믿어 주셔서 감사합니다. 지우다 여사님께 안부 전하고 저한테는 잼 하나 남겨 주세요.
 
 
 ### 장면 4 — 브라질리아, 카이우의 차 안, 낮 1시 (어머니와 전화: 일상 대화, 종교 일화)
@@ -432,16 +432,16 @@
      엘레나: 어머나, 심각해요. 가족이 없는 동안 집에 누가 다녀갔어요. 카이우, 지금 전화해서 연방경찰이 오늘 밤 감식반을 보낼 거라고 말해요. 그리고 다시 전화해요, 전달을 앞당길 거예요.
 
 130. KAIO: Já estou ligando, chefe. Alô, seu Tião? É o Kaio. Fique calmo, a gente vai mandar uma equipe de perícia hoje à noite, e eu quero que o senhor e a família durmam fora de casa, na casa de um parente, só por esta noite.
-     카이우: 지금 걸고 있어요, 팀장님. 여보세요, 치앙 씨? 카이우예요. 침착하세요, 오늘 밤 감식반을 보낼 거고, 가족과 함께 오늘 밤만 친척 집에서 자 주세요.
+     카이우: 지금 걸고 있어요, 팀장님. 여보세요, 티앙 씨? 카이우예요. 침착하세요, 오늘 밤 감식반을 보낼 거고, 가족과 함께 오늘 밤만 친척 집에서 자 주세요.
 
 131. TIÃO: Meu Deus, seu Kaio, eu tenho uma irmã em Ceilândia, e a Zilda vai querer levar a panela de pressão. Eu falo que é uma visita de última hora. Mas o senhor acha que eles queriam o quê na gaveta?
-     치앙: 맙소사, 카이우 씨, 제게 세일란지아에 누나가 있는데 지우다는 압력솥을 들고 가자고 할 거예요. 갑자기 방문한다고 말할게요. 그런데 그들이 서랍에서 뭘 원했다고 보세요?
+     티앙: 맙소사, 카이우 씨, 제게 세일란지아에 누나가 있는데 지우다는 압력솥을 들고 가자고 할 거예요. 갑자기 방문한다고 말할게요. 그런데 그들이 서랍에서 뭘 원했다고 보세요?
 
 132. KAIO: Eu acho que eles procuraram o que o senhor pode ter guardado, e não acharam, porque o senhor foi cuidadoso. Isso é uma boa notícia, seu Tião. O senhor fez tudo certo até agora.
-     카이우: 그들은 선생님이 보관했을 만한 걸 찾았고, 선생님이 조심하셔서 못 찾은 거예요. 그건 좋은 소식이에요, 치앙 씨. 지금까지 모든 걸 잘하셨어요.
+     카이우: 그들은 선생님이 보관했을 만한 걸 찾았고, 선생님이 조심하셔서 못 찾은 거예요. 그건 좋은 소식이에요, 티앙 씨. 지금까지 모든 걸 잘하셨어요.
 
 133. TIÃO: Graças a Deus. Eu vou fazer o que o senhor pediu. E, seu Kaio, na quarta-feira eu levo o original, custe o que custar. Eu prometi, e promessa de gente de bem não se quebra.
-     치앙: 하느님 감사합니다. 말씀하신 대로 할게요. 그리고 카이우 씨, 수요일에 무슨 일이 있어도 원본을 가져갈게요. 약속했고 선량한 사람의 약속은 깨지지 않아요.
+     티앙: 하느님 감사합니다. 말씀하신 대로 할게요. 그리고 카이우 씨, 수요일에 무슨 일이 있어도 원본을 가져갈게요. 약속했고 선량한 사람의 약속은 깨지지 않아요.
 
 
 ## 이번 화 메모 (낭독하지 않음)

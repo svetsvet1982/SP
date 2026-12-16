@@ -1,7 +1,7 @@
 # 1부 6화 — O dono da assinatura (서명의 주인)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 마나우스(호텔, 택시, 중앙시장 뒤 식당, 경비행기 위, 티아웅의 집 앞) · 시점/날짜: 마나우스 체류 나흘째, 목요일 아침부터 밤까지 (2막 진입: 서명의 소유자 추적 시작)
+> - 무대: 마나우스(호텔, 택시, 중앙시장 뒤 식당, 경비행기 위, 티앙의 집 앞) · 시점/날짜: 마나우스 체류 나흘째, 목요일 아침부터 밤까지 (2막 진입: 서명의 소유자 추적 시작)
 > - 등장인물: KAIO(가명 "Caio Almeida"), HELENA, TADEU, DONA NEIDE(전화), ORESTES(전화), JOSUÉ "ZÉ DO RIO", NILSON, TIÃO FURTADO, 택시 기사
 > - 난이도: A2 · 첩보 기술: 서류 위조 판별(verificação de documento falso) — 종이 무게·잉크·도장 위치·글자 간격·접수 번호의 순서를 원본과 비교해 변조를 찾는 기술 · 일상 대화 장면: 장면 2(택시 안 라디오 축구 중계 논쟁), 장면 6(어머니 전화: 정치 수다와 성당 일화)
 > - 말투·방언 포인트: 카이우는 리우식(caraca, pô), 엘레나는 미나스식(uai, trem, nó), 타데우는 페르남부쿠식(oxente, visse?, arretado), 제 두 히우는 마나우스식 느긋한 억양(égua), 오레스치스는 온화하고 격언을 즐기는 말투
@@ -40,7 +40,7 @@
      엘레나: 쉬운 포르투갈어로 무슨 뜻이죠? 저는 '아홉 살짜리에게 설명하듯 말해 줘' 학파라서요, 국장님이 정확히 그걸 물으실 테니까요.
 
 005. TADEU: Quer dizer, ao pé da letra, que alguém assinou a folha primeiro, e só depois de meses o IFAN carimbou. Ou seja, a assinatura veio antes do pedido, o que bate com o número de protocolo reservado, que o seu Tião mencionou.
-     타데우: 글자 그대로 누군가 먼저 서류에 서명하고 몇 달이 지난 뒤에야 IFAN이 도장을 찍었다는 뜻이야. 그러니까 서명이 신청보다 먼저였고, 티아웅 씨가 말한 예약된 접수 번호와 맞아떨어져.
+     타데우: 글자 그대로 누군가 먼저 서류에 서명하고 몇 달이 지난 뒤에야 IFAN이 도장을 찍었다는 뜻이야. 그러니까 서명이 신청보다 먼저였고, 티앙 씨가 말한 예약된 접수 번호와 맞아떨어져.
 
 006. KAIO: Caiu a ficha. Então o alvará foi pré-assinado e deixado numa gaveta, esperando uma empresa que precisasse dele. A mina do Rio Preto nem pediu a licença, ela recebeu uma licença pronta.
      카이우: 이제 이해가 되네. 허가서는 미리 서명돼서 서랍에 보관되어 있다가 필요한 회사를 기다린 거야. 리우 프레투 광산은 허가를 신청한 게 아니라 이미 만들어진 허가를 받은 거야.
@@ -58,10 +58,10 @@
      타데우: 눈이 좋네. 글자체는 같은데 자간이 약간 더 넓어, 누군가 한 프로그램에서 다른 프로그램으로 텍스트를 복사할 때 흔히 생기는 일이야. 작지만 나란히 비교하면 한눈에 보여.
 
 011. HELENA: Muito bem. Kaio, o seu dia hoje é cheio: o voo com o Nilson, a casa do Tião e um encontro com o Zé. Qual é a ordem que você pensou? Eu não gosto de agenda apertada.
-     엘레나: 아주 좋아요. 카이우, 오늘 일정이 빡빡해요: 닐송과의 비행, 티아웅의 집, 제와의 약속. 어떤 순서로 생각했어요? 빡빡한 일정은 싫어요.
+     엘레나: 아주 좋아요. 카이우, 오늘 일정이 빡빡해요: 니우송과의 비행, 티앙의 집, 제와의 약속. 어떤 순서로 생각했어요? 빡빡한 일정은 싫어요.
 
 012. KAIO: Primeiro o Zé, de manhã, porque o primo dele já deve ter lembrado do nome da transportadora. Depois o voo, às três, e por último o Tião, na hora do jornal, quando todo mundo está na televisão.
-     카이우: 먼저 아침에 제를 만나요, 사촌이 이미 운송회사 이름을 기억했을 테니까요. 그다음 세 시에 비행하고 마지막으로 뉴스 시간에 티아웅을 만나요, 다들 텔레비전 앞에 있을 때요.
+     카이우: 먼저 아침에 제를 만나요, 사촌이 이미 운송회사 이름을 기억했을 테니까요. 그다음 세 시에 비행하고 마지막으로 뉴스 시간에 티앙을 만나요, 다들 텔레비전 앞에 있을 때요.
 
 013. HELENA: Faz sentido. E pelo amor de Deus, Kaio, coma alguma coisa. Eu não quero ouvir a sua mãe dizendo que eu deixei o filho dela passar fome no meio do mato.
      엘레나: 말이 되네요. 그리고 제발 카이우, 뭐라도 먹어요. 당신 어머니가 제가 아들을 밀림 한복판에서 굶겼다고 하는 소리는 듣고 싶지 않아요.
@@ -169,19 +169,19 @@
 
 ### 장면 4 — 경비행기 안, 마나우스 상공, 오후 3시 (강 위 정찰)
 046. NILSON: Atenção, seu Caio, apertem os cintos que a gente vai decolar. Se o senhor ficar com enjoo, o saquinho está no bolso do banco, e eu não conto pra ninguém. Sorriso no rosto, que isso é um passeio.
-     닐송: 주의하세요, 카이우 씨, 안전벨트 매세요, 이륙합니다. 멀미가 나면 의자 주머니에 봉지가 있고 아무에게도 말 안 할게요. 얼굴에 미소를, 이건 유람이니까요.
+     니우송: 주의하세요, 카이우 씨, 안전벨트 매세요, 이륙합니다. 멀미가 나면 의자 주머니에 봉지가 있고 아무에게도 말 안 할게요. 얼굴에 미소를, 이건 유람이니까요.
 
 047. KAIO: Estou pronto, seu Nilson. Eu já olhei pela janela e dá pra ver a cidade inteira daqui. O rio parece uma cobra enorme, e as ilhas são os ovos dela. Que vista bonita.
-     카이우: 준비됐어요, 닐송 씨. 창밖을 봤는데 여기서 도시 전체가 보여요. 강은 엄청 큰 뱀 같고 섬들은 그 알이에요. 아름다운 경치네요.
+     카이우: 준비됐어요, 니우송 씨. 창밖을 봤는데 여기서 도시 전체가 보여요. 강은 엄청 큰 뱀 같고 섬들은 그 알이에요. 아름다운 경치네요.
 
 048. NILSON: Esse é o rio Negro, e aquela parte mais clara é o Solimões. Daqui a pouco a gente passa pelo encontro das águas, e depois pega o rumo do Rio Preto. Tem uns quarenta minutos de voo até lá.
-     닐송: 이게 네그루 강이고 더 밝은 부분은 솔리모이스예요. 곧 두 강이 만나는 곳을 지나고 리우 프레투 쪽으로 가요. 거기까지 사십 분쯤 걸려요.
+     니우송: 이게 네그루 강이고 더 밝은 부분은 솔리모이스예요. 곧 두 강이 만나는 곳을 지나고 리우 프레투 쪽으로 가요. 거기까지 사십 분쯤 걸려요.
 
 049. KAIO: Boa. Enquanto a gente voa, eu vou tirar umas fotos com o celular, só do rio e dos barcos, pra minha planilha. Se alguém perguntar, eu estou estudando as rotas de balsa pra um cliente.
      카이우: 좋아요. 비행하는 동안 휴대폰으로 강과 배 사진만 찍을게요, 제 표를 위해서요. 누가 물으면 고객을 위해 바지선 경로를 연구한다고 할게요.
 
 050. NILSON: Fotografa à vontade, seu Caio. Mas olha, atrás de nós tem um outro avião pequeno, vermelho e branco, que decolou uns cinco minutos depois do meu. Pode ser coincidência, mas eu não gosto.
-     닐송: 마음껏 찍으세요, 카이우 씨. 근데 보세요, 우리 뒤에 빨갛고 하얀 작은 비행기가 있는데 제 비행기보다 오 분쯤 늦게 이륙했어요. 우연일 수 있지만 마음에 안 들어요.
+     니우송: 마음껏 찍으세요, 카이우 씨. 근데 보세요, 우리 뒤에 빨갛고 하얀 작은 비행기가 있는데 제 비행기보다 오 분쯤 늦게 이륙했어요. 우연일 수 있지만 마음에 안 들어요.
 
 051. KAIO: Um avião atrás de nós? Isso me preocupa, mas não vamos mudar o rumo, pra não mostrar que percebemos. Fica no mesmo plano de voo e me avisa se o avião chegar mais perto.
      카이우: 우리 뒤에 비행기라니요? 걱정되지만 알아챘다는 걸 보이지 않기 위해 방향은 바꾸지 말아요. 같은 비행 계획을 유지하고 비행기가 더 가까이 오면 알려 주세요.
@@ -190,93 +190,93 @@
      타데우: 카이우, 타데우야, 이어폰으로 듣고 있어. 공개 항공 레이더가 보이는데 빨갛고 하얀 비행기는 응답기가 꺼져 있어. 좀 이상해, 알지?
 
 053. NILSON: Nossa, o rapaz está certo, o transponder desligado é coisa de quem não quer ser visto. Seu Caio, eu posso fazer uma curva fechada e ver se ele me acompanha. É um truque velho, mas funciona.
-     닐송: 세상에, 맞는 말이네요, 응답기를 끈 건 눈에 띄고 싶지 않은 사람이 하는 짓이에요. 카이우 씨, 급커브를 해서 따라오는지 볼 수 있어요. 오래된 수법이지만 먹혀요.
+     니우송: 세상에, 맞는 말이네요, 응답기를 끈 건 눈에 띄고 싶지 않은 사람이 하는 짓이에요. 카이우 씨, 급커브를 해서 따라오는지 볼 수 있어요. 오래된 수법이지만 먹혀요.
 
 054. KAIO: Faça a curva, mas devagar, e fingindo que o senhor está procurando o Rio Preto. Se ele nos acompanhar, ele é amador, e eu fico mais tranquilo. Se ele seguir reto, aí a gente tem outro problema.
      카이우: 커브를 돌되 천천히, 리우 프레투를 찾는 척하면서요. 따라오면 아마추어고 저는 더 편해질 거예요. 직진하면 다른 문제가 생겨요.
 
 055. NILSON: Curva feita... o avião vermelho e branco virou também, mas pro lado oposto, e agora está se afastando. Quer dizer que eles só querem saber pra onde a gente vai, e já viram que é o Rio Preto.
-     닐송: 커브 했어요... 빨갛고 하얀 비행기도 반대쪽으로 돌았고 이제 멀어져요. 우리가 어디로 가는지만 알고 싶었고 이미 리우 프레투인 걸 본 거예요.
+     니우송: 커브 했어요... 빨갛고 하얀 비행기도 반대쪽으로 돌았고 이제 멀어져요. 우리가 어디로 가는지만 알고 싶었고 이미 리우 프레투인 걸 본 거예요.
 
 056. KAIO: Então não adianta mais disfarçar o rumo. Melhor aproveitar: vamos sobrevoar a mina, e eu tiro as fotos que eu preciso, pra mostrar aos meus colegas em Brasília. Quanto tempo falta?
      카이우: 그럼 방향을 위장해도 소용없네요. 이용하죠: 광산 위를 날고 필요한 사진을 찍어서 브라질리아 동료들에게 보여 줄게요. 얼마나 남았어요?
 
 057. NILSON: Uns quinze minutos. Olha lá embaixo, seu Caio, aquela clareira marrom no meio do verde, aquilo é a mina. Dá pra ver os caminhões estacionados em fila e as lonas pretas, igualzinho o Zé contou.
-     닐송: 십오 분쯤요. 저 아래 보세요, 카이우 씨, 초록 한가운데 갈색 공터가 광산이에요. 줄지어 선 트럭과 검은 방수천이 제가 들은 그대로 보여요.
+     니우송: 십오 분쯤요. 저 아래 보세요, 카이우 씨, 초록 한가운데 갈색 공터가 광산이에요. 줄지어 선 트럭과 검은 방수천이 제가 들은 그대로 보여요.
 
 058. KAIO: Estou vendo. Uma, duas, três, quatro lonas pretas. E uma pista de pouso curta, do outro lado, que não aparece em nenhum mapa oficial. Isso é um achado enorme, seu Nilson.
-     카이우: 보여요. 하나, 둘, 셋, 넷 검은 방수천. 그리고 반대편에 공식 지도에 안 나오는 짧은 활주로도요. 엄청난 발견이에요, 닐송 씨.
+     카이우: 보여요. 하나, 둘, 셋, 넷 검은 방수천. 그리고 반대편에 공식 지도에 안 나오는 짧은 활주로도요. 엄청난 발견이에요, 니우송 씨.
 
 059. NILSON: Eu sei dessa pista, e eu nunca pousei lá. Mas já ouvi falar. Dizem que só pousa quem tem autorização do dono, e o dono, ninguém sabe quem é. Eu prefiro ficar longe, tá?
-     닐송: 그 활주로는 알지만 한 번도 착륙한 적 없어요. 소문은 들었어요. 주인의 허가가 있는 사람만 착륙하고 주인이 누군지는 아무도 몰라요. 멀리 있는 게 좋아요, 아시겠어요?
+     니우송: 그 활주로는 알지만 한 번도 착륙한 적 없어요. 소문은 들었어요. 주인의 허가가 있는 사람만 착륙하고 주인이 누군지는 아무도 몰라요. 멀리 있는 게 좋아요, 아시겠어요?
 
 060. KAIO: Respeito. Vamos tirar as fotos e voltar. Eu pago a hora extra e o combustível do retorno. Ah, e, seu Nilson, hoje, mais tarde, se alguém te perguntar, o senhor só me levou pra ver o rio.
-     카이우: 존중해요. 사진만 찍고 돌아가요. 추가 시간과 복귀 연료는 제가 낼게요. 아, 그리고 닐송 씨, 오늘 나중에 누가 물으면 저를 강 보여 주러 데려갔을 뿐이라고 하세요.
+     카이우: 존중해요. 사진만 찍고 돌아가요. 추가 시간과 복귀 연료는 제가 낼게요. 아, 그리고 니우송 씨, 오늘 나중에 누가 물으면 저를 강 보여 주러 데려갔을 뿐이라고 하세요.
 
 061. NILSON: Fazer de conta que eu só levo turista, esse é o meu trabalho de sempre. Pode ficar sossegado, que eu fico de boca fechada, mas, olha, eu sinto que o senhor vai me meter em encrenca, e eu até gosto.
-     닐송: 관광객만 태우는 척하는 건 제 평소 일이에요. 안심하세요, 입 다물고 있을게요, 하지만 저를 곤란하게 만들 것 같은데 그게 은근히 좋아요.
+     니우송: 관광객만 태우는 척하는 건 제 평소 일이에요. 안심하세요, 입 다물고 있을게요, 하지만 저를 곤란하게 만들 것 같은데 그게 은근히 좋아요.
 
 
-### 장면 5 — 마나우스 티아웅의 집 앞, 저녁 7시 30분 (원본과 변조본의 대조)
+### 장면 5 — 마나우스 티앙의 집 앞, 저녁 7시 30분 (원본과 변조본의 대조)
 062. KAIO: Boa noite, seu Tião. Sou eu, o Caio, de novo, agora com uma mochila de técnico de internet. A sua vizinha está olhando, então eu falo alto: "O senhor chamou o técnico pra ver o roteador?"
-     카이우: 안녕하세요, 티아웅 씨. 저예요, 카이우, 이번엔 인터넷 기사 배낭을 메고요. 이웃이 보고 있으니 크게 말할게요: '라우터 보라고 기사를 부르셨죠?'
+     카이우: 안녕하세요, 티앙 씨. 저예요, 카이우, 이번엔 인터넷 기사 배낭을 메고요. 이웃이 보고 있으니 크게 말할게요: '라우터 보라고 기사를 부르셨죠?'
 
 063. TIÃO: Ah, sim, o roteador, o técnico! Entre, entre, mas deixe a porta meio aberta, pra parecer que é coisa rápida. A caixa de sapato está em cima da mesa da cozinha, e a luz está boa lá.
-     티아웅: 아, 그래요, 라우터, 기사님! 들어오세요, 들어오세요, 하지만 금방 끝나는 일처럼 보이게 문을 반쯤 열어 두세요. 구두 상자는 부엌 식탁 위에 있고 거기 불이 밝아요.
+     티앙: 아, 그래요, 라우터, 기사님! 들어오세요, 들어오세요, 하지만 금방 끝나는 일처럼 보이게 문을 반쯤 열어 두세요. 구두 상자는 부엌 식탁 위에 있고 거기 불이 밝아요.
 
 064. KAIO: Obrigado. A doutora Marlene pediu uma foto da caixa, com a data, e o jornal de hoje do lado. Eu não vou tocar em nada, só vou fotografar e comparar os documentos com os olhos.
-     카이우: 감사합니다. 말레니 검사님이 상자와 날짜, 옆에 오늘 신문이 있는 사진을 요청했어요. 아무것도 만지지 않고 촬영하고 문서를 눈으로만 비교할게요.
+     카이우: 감사합니다. 마를레니 검사님이 상자와 날짜, 옆에 오늘 신문이 있는 사진을 요청했어요. 아무것도 만지지 않고 촬영하고 문서를 눈으로만 비교할게요.
 
 065. TIÃO: Aqui está o meu parecer original, de duas páginas, com a minha assinatura de tinta azul. E aqui a cópia do processo final, de quatro páginas, que um colega me deixou ver, escondido. Veja a diferença.
-     티아웅: 여기 제 원본 의견서, 두 쪽이고 파란 잉크 서명이 있어요. 여기는 최종 서류 사본, 네 쪽, 동료가 몰래 보여 준 거예요. 차이를 보세요.
+     티앙: 여기 제 원본 의견서, 두 쪽이고 파란 잉크 서명이 있어요. 여기는 최종 서류 사본, 네 쪽, 동료가 몰래 보여 준 거예요. 차이를 보세요.
 
 066. KAIO: Pois bem, vamos por partes. Primeiro, o papel: o seu original é um papel mais fino, de setenta e cinco gramas, e a cópia do processo final parece mais grossa. Dá pra ver pela sombra da luz do outro lado.
      카이우: 자, 하나씩 해 봅시다. 먼저 종이: 원본은 얇은 칠십오 그램이고 최종 서류 사본은 더 두꺼워 보여요. 반대쪽 불빛에 비친 그림자로 알 수 있어요.
 
 067. TIÃO: O senhor tem bom olho. O instituto só compra papel de setenta e cinco. Eu sei, porque eu mesmo assino o pedido de compra do material de escritório, todo semestre.
-     티아웅: 눈이 좋으시네요. 연구소는 칠십오 그램만 사요. 제가 직접 반기마다 사무용품 구매 신청서에 서명하니까 알아요.
+     티앙: 눈이 좋으시네요. 연구소는 칠십오 그램만 사요. 제가 직접 반기마다 사무용품 구매 신청서에 서명하니까 알아요.
 
 068. KAIO: Segundo, o carimbo. No seu original, o carimbo "recebido" está torto, inclinado pra direita, porque o carimbo é manual, e o seu colega sempre bate com pressa. No processo final, o carimbo está perfeito, reto.
      카이우: 둘째, 도장. 원본에서는 '접수' 도장이 오른쪽으로 기울어져 있는데 도장이 수동이고 동료가 늘 급히 찍기 때문이죠. 최종 서류에서는 도장이 완벽하게 반듯해요.
 
 069. TIÃO: Verdade! Eu nunca tinha reparado. O Marcelo, que bate o carimbo de recebimento, é famoso por carimbar torto. Se o carimbo está reto, quem carimbou não foi ele.
-     티아웅: 맞아요! 알아채지 못했어요. 접수 도장을 찍는 마르셀루는 도장을 삐뚤게 찍기로 유명해요. 도장이 반듯하면 그가 찍은 게 아니에요.
+     티앙: 맞아요! 알아채지 못했어요. 접수 도장을 찍는 마르셀루는 도장을 삐뚤게 찍기로 유명해요. 도장이 반듯하면 그가 찍은 게 아니에요.
 
 070. KAIO: Terceiro, o parágrafo novo. A frase "a análise ambiental foi considerada satisfatória" não existe no seu original. No texto novo, tem o espaço entre palavras um pouco maior, e o fim de linha quebra diferente.
      카이우: 셋째, 새 단락. '환경 분석은 만족스러운 것으로 간주되었다'라는 문장은 원본에 없어요. 새 텍스트는 단어 간격이 약간 크고 줄 끝 끊기가 달라요.
 
 071. TIÃO: Eu não escreveria assim, nunca. Eu uso "foi considerada adequada", nunca "satisfatória", porque "satisfatória" é palavra de gente que quer agradar. Quem escreveu aquilo não conhece o meu jeito.
-     티아웅: 저는 그렇게 안 써요, 절대로요. 저는 '적절한 것으로 간주되었다'를 쓰지 '만족스러운'은 안 써요, '만족스러운'은 기쁘게 하려는 사람의 단어거든요. 그걸 쓴 사람은 제 스타일을 몰라요.
+     티앙: 저는 그렇게 안 써요, 절대로요. 저는 '적절한 것으로 간주되었다'를 쓰지 '만족스러운'은 안 써요, '만족스러운'은 기쁘게 하려는 사람의 단어거든요. 그걸 쓴 사람은 제 스타일을 몰라요.
 
 072. KAIO: Isso é ouro, seu Tião. Estilo de escrita também é impressão digital. Quarto, a assinatura: no processo final, a assinatura no fim do alvará, que não é do senhor, está com a tinta mais escura e mais nova que o resto.
-     카이우: 이건 금이에요, 티아웅 씨. 글쓰기 스타일도 지문이에요. 넷째, 서명: 최종 서류에서 당신 것이 아닌 허가서 끝의 서명은 나머지보다 잉크가 더 진하고 새것이에요.
+     카이우: 이건 금이에요, 티앙 씨. 글쓰기 스타일도 지문이에요. 넷째, 서명: 최종 서류에서 당신 것이 아닌 허가서 끝의 서명은 나머지보다 잉크가 더 진하고 새것이에요.
 
 073. TIÃO: Quer dizer que a assinatura foi posta depois, quando o resto já estava pronto? Eu pensei que o alvará tinha sido feito todo de uma vez, mas agora entendo: o texto veio primeiro, e o general assinou depois.
-     티아웅: 서명이 나머지가 다 준비된 뒤에 놓였다는 뜻인가요? 허가서가 한 번에 다 만들어진 줄 알았는데 이제 이해해요: 본문이 먼저고 장군이 나중에 서명한 거예요.
+     티앙: 서명이 나머지가 다 준비된 뒤에 놓였다는 뜻인가요? 허가서가 한 번에 다 만들어진 줄 알았는데 이제 이해해요: 본문이 먼저고 장군이 나중에 서명한 거예요.
 
 074. KAIO: Cuidado com a palavra "general", seu Tião, porque a gente ainda não sabe se é ou não é general. Pelo menos agora a gente sabe que a assinatura foi posta numa data diferente da data do papel.
-     카이우: '장군'이란 말은 조심하세요, 티아웅 씨, 장군인지 아닌지 아직 모르니까요. 적어도 이제 서명이 서류 날짜와 다른 시점에 놓였다는 건 알아요.
+     카이우: '장군'이란 말은 조심하세요, 티앙 씨, 장군인지 아닌지 아직 모르니까요. 적어도 이제 서명이 서류 날짜와 다른 시점에 놓였다는 건 알아요.
 
 075. TIÃO: Desculpe, é que eu ouvi no corredor do instituto, uma vez, sem querer, "o general está esperando o processo". Eu pensei que era piada, e agora, olhando aqui, parece que não era.
-     티아웅: 죄송해요, 복도에서 한 번 무심코 '장군님이 서류를 기다리신다'는 걸 들었어요. 농담인 줄 알았는데 이제 이걸 보니 아닌 것 같아요.
+     티앙: 죄송해요, 복도에서 한 번 무심코 '장군님이 서류를 기다리신다'는 걸 들었어요. 농담인 줄 알았는데 이제 이걸 보니 아닌 것 같아요.
 
 076. KAIO: Quem disse isso? Foi o chefe do senhor, ou alguém do jurídico? Qualquer detalhe, mesmo pequeno, tipo a voz, o tom, se estava com pressa. Eu preciso dessa informação.
      카이우: 누가 그 말을 했어요? 상사였나요, 법무팀 사람이었나요? 목소리, 어조, 서두르는 말투 같은 작은 디테일이라도요. 그 정보가 필요해요.
 
 077. TIÃO: Foi o doutor Fábio, do jurídico, conversando com outra pessoa no telefone, ali perto da copa. Ele disse "sim, general, o processo vai sair na quarta", e desligou. Eu fingi que estava tomando café.
-     티아웅: 법무팀 파비우 박사님이 탕비실 근처에서 통화하며 한 말이에요. '네, 장군님, 서류는 수요일에 나옵니다' 하고 끊었어요. 저는 커피 마시는 척했어요.
+     티앙: 법무팀 파비우 박사님이 탕비실 근처에서 통화하며 한 말이에요. '네, 장군님, 서류는 수요일에 나옵니다' 하고 끊었어요. 저는 커피 마시는 척했어요.
 
 078. KAIO: Doutor Fábio. O mesmo homem que me abordou na cafeteria. Então a curiosidade dele não era à toa. Seu Tião, a partir de agora, trate o Fábio com a maior cordialidade, e não deixe passar nada.
-     카이우: 파비우 박사. 카페에서 나에게 다가온 그 사람이에요. 그럼 그의 호기심은 이유가 있었네요. 티아웅 씨, 이제부터 파비우를 아주 정중히 대하고 아무것도 놓치지 마세요.
+     카이우: 파비우 박사. 카페에서 나에게 다가온 그 사람이에요. 그럼 그의 호기심은 이유가 있었네요. 티앙 씨, 이제부터 파비우를 아주 정중히 대하고 아무것도 놓치지 마세요.
 
 079. TIÃO: Pode deixar, moço. Eu sou um bom ator quando a vida pede. Agora tire a sua foto, antes que a vizinha apareça com um bolo e queira conversar a noite inteira.
-     티아웅: 맡겨 두세요, 젊은이. 인생이 요구할 땐 저도 좋은 배우예요. 이제 사진 찍으세요, 이웃이 케이크를 들고 와서 밤새 수다 떨자고 하기 전에요.
+     티앙: 맡겨 두세요, 젊은이. 인생이 요구할 땐 저도 좋은 배우예요. 이제 사진 찍으세요, 이웃이 케이크를 들고 와서 밤새 수다 떨자고 하기 전에요.
 
 080. TIÃO: Ah, e uma coisa que eu esqueci de contar: o Marcelo, do carimbo, me disse que o doutor Fábio andou perguntando do senhor, aquele "consultor de Goiânia". Ele quer saber onde o senhor está hospedado.
-     티아웅: 아, 말씀드리는 걸 깜빡했는데: 도장 담당 마르셀루가 파비우 박사가 그 '고이아니아 컨설턴트'에 대해 물었다고 했어요. 숙소가 어딘지 알고 싶어 해요.
+     티앙: 아, 말씀드리는 걸 깜빡했는데: 도장 담당 마르셀루가 파비우 박사가 그 '고이아니아 컨설턴트'에 대해 물었다고 했어요. 숙소가 어딘지 알고 싶어 해요.
 
 081. KAIO: Obrigado por avisar. Eu mudei de hotel, e o Fábio não vai achar o novo tão fácil. Mas, seu Tião, daqui pra frente, se alguém perguntar do senhor, diga que eu sou só um consultor chato.
-     카이우: 알려 주셔서 감사해요. 호텔을 옮겼으니 파비우가 새 호텔을 쉽게 찾진 못할 거예요. 하지만 티아웅 씨, 앞으로 누가 당신에 대해 물으면 저는 그저 지루한 컨설턴트라고 하세요.
+     카이우: 알려 주셔서 감사해요. 호텔을 옮겼으니 파비우가 새 호텔을 쉽게 찾진 못할 거예요. 하지만 티앙 씨, 앞으로 누가 당신에 대해 물으면 저는 그저 지루한 컨설턴트라고 하세요.
 
 
 ### 장면 6 — 마나우스 호텔 방, 밤 9시 (어머니의 전화와 오레스치스의 안부)
@@ -352,7 +352,7 @@
      카이우: 맞는 말씀이에요, 팀장님. 허가서 서명과 비교하려면 아무도 의심하지 않는 문서에서 나온 그의 서명 샘플이 필요해요. 계약서나 위임장, 공증된 어떤 것이든요.
 
 105. TADEU: A doutora Marlene pode pedir isso em sigilo ao cartório, sem avisar ninguém. Ela já me disse, mais cedo, que consegue em dois dias. Dois dias, e a gente tem um confronto de assinaturas.
-     타데우: 말레니 검사님이 비밀리에 공증소에 요청할 수 있어, 아무에게도 알리지 않고. 아까 이틀이면 된다고 하셨어. 이틀이면 서명 대조를 할 수 있어.
+     타데우: 마를레니 검사님이 비밀리에 공증소에 요청할 수 있어, 아무에게도 알리지 않고. 아까 이틀이면 된다고 하셨어. 이틀이면 서명 대조를 할 수 있어.
 
 106. HELENA: Muito bem. Kaio, enquanto isso, nada de fotografar a casa do general, nada de ir atrás do carro preto. O que você fez hoje já foi muito, e eu quero que você viva pra ver o resultado.
      엘레나: 아주 좋아요. 카이우, 그동안 장군의 집을 촬영하거나 검은 차를 쫓지는 마요. 오늘 한 일만으로도 많고 당신이 결과를 볼 때까지 살아 있길 바라요.
@@ -381,22 +381,22 @@
      타데우: 흰 십자가? 연료 저장소 표시거나 하늘에서 보이면 안 되는 뭔가의 저장소일까? 작년 날짜의 위성 이미지 데이터베이스에서 찾아볼게.
 
 114. KAIO: Faça isso. E, Tadeu, o seu Tião mandou uma mensagem pelo celular que você preparou pra ele. Veja: "Marcelo, o do carimbo, me disse que hoje o doutor Fábio mexeu na minha gaveta".
-     카이우: 그렇게 해. 그리고 타데우, 티아웅 씨가 네가 준비해 준 휴대폰으로 메시지를 보냈어. 봐: '도장 찍는 마르셀루가 오늘 파비우 박사가 내 서랍을 뒤졌다고 말해 줬어요'.
+     카이우: 그렇게 해. 그리고 타데우, 티앙 씨가 네가 준비해 준 휴대폰으로 메시지를 보냈어. 봐: '도장 찍는 마르셀루가 오늘 파비우 박사가 내 서랍을 뒤졌다고 말해 줬어요'.
 
 115. TADEU: Eita, isso é grave. Se o Fábio está mexendo na gaveta do Tião, ele está procurando justamente aquele parecer original. Mas o original está na casa do Tião, numa caixa de sapato, certo?
-     타데우: 아이고, 심각해. 파비우가 티아웅 서랍을 뒤진다면 바로 그 원본 의견서를 찾는 거야. 하지만 원본은 티아웅 집 구두 상자에 있지, 맞아?
+     타데우: 아이고, 심각해. 파비우가 티앙 서랍을 뒤진다면 바로 그 원본 의견서를 찾는 거야. 하지만 원본은 티앙 집 구두 상자에 있지, 맞아?
 
 116. KAIO: Certo, e o seu Tião é mais esperto do que parece. Ele deixou uma cópia falsa na gaveta, com um rascunho inútil, só pra enganar quem procurasse. Ele me contou isso agora à noite, orgulhoso.
-     카이우: 맞아, 그리고 티아웅 씨는 보기보다 영리해. 찾아보는 사람을 속이려고 서랍에 쓸모없는 초안이 든 가짜 사본을 뒀어. 오늘 밤 자랑스럽게 얘기해 줬어.
+     카이우: 맞아, 그리고 티앙 씨는 보기보다 영리해. 찾아보는 사람을 속이려고 서랍에 쓸모없는 초안이 든 가짜 사본을 뒀어. 오늘 밤 자랑스럽게 얘기해 줬어.
 
 117. TADEU: Arretado, o velhinho! Mas olha, o Fábio saber que tem um parecer original é um problema. Eu acho que a gente precisa colocar alguém pra proteger o seu Tião, de verdade, não só no papel.
-     타데우: 대단한 노인이야! 근데 봐, 파비우가 원본 의견서가 있다는 걸 아는 건 문제야. 티아웅 씨를 서류상이 아니라 진짜로 보호할 사람을 붙여야 할 것 같아.
+     타데우: 대단한 노인이야! 근데 봐, 파비우가 원본 의견서가 있다는 걸 아는 건 문제야. 티앙 씨를 서류상이 아니라 진짜로 보호할 사람을 붙여야 할 것 같아.
 
 118. KAIO: Eu penso o mesmo. Vou falar com a dona Helena amanhã cedo, e pedir uma proteção discreta. O problema é que o seu Tião não quer, ele acha que isso chama atenção e piora tudo.
-     카이우: 저도 같은 생각이야. 내일 아침 일찍 엘레나 팀장님께 말하고 눈에 띄지 않는 보호를 요청할 거야. 문제는 티아웅 씨가 원치 않는다는 거야, 눈길만 끌고 상황이 더 나빠진다고 생각해.
+     카이우: 저도 같은 생각이야. 내일 아침 일찍 엘레나 팀장님께 말하고 눈에 띄지 않는 보호를 요청할 거야. 문제는 티앙 씨가 원치 않는다는 거야, 눈길만 끌고 상황이 더 나빠진다고 생각해.
 
 119. TADEU: Eu entendo o medo dele, mas a gente não pode deixar passar esse risco. Uma ideia: a doutora Marlene pode convocar o seu Tião como testemunha protegida, e ele passa a ter uma escolta legal.
-     타데우: 그의 두려움은 이해하지만 이 위험을 그냥 넘길 순 없어. 아이디어 하나: 말레니 검사님이 티아웅 씨를 보호 증인으로 소환하면 합법적인 경호를 받게 돼.
+     타데우: 그의 두려움은 이해하지만 이 위험을 그냥 넘길 순 없어. 아이디어 하나: 마를레니 검사님이 티앙 씨를 보호 증인으로 소환하면 합법적인 경호를 받게 돼.
 
 120. KAIO: Boa. Mas isso só funciona se ele aceitar depor, e ele ainda não disse sim. Eu volto a falar com ele na sexta, e prometo: não vou forçar, só mostrar que a alternativa é pior.
      카이우: 좋아. 하지만 그가 증언을 받아들여야만 가능한데 아직 그렇게 한다고 하지 않았어. 금요일에 다시 얘기할게, 약속해, 강요하지 않고 대안이 더 나쁘다는 걸 보여 줄 뿐이야.
@@ -414,22 +414,22 @@
      카이우: 잠갔고 머리카락을 다시 붙였어. 이번엔 더 밝은 걸로 골라서 더 잘 보여. 찾을 줄 모르는 사람은 못 보고, 아는 사람은 내가 경험을 쌓았다고 생각할 거야.
 
 125. TADEU: Boa. E fica de olho no celular, tá? A Marlene falou que pode ligar de madrugada com notícia do cartório. Se ela ligar às três, atende, mesmo meio dormindo.
-     타데우: 좋아. 휴대폰 잘 봐, 알았지? 말레니 검사님이 새벽에 공증소 소식으로 전화할 수 있다고 했어. 세 시에 전화하면 반쯤 자고 있어도 받아.
+     타데우: 좋아. 휴대폰 잘 봐, 알았지? 마를레니 검사님이 새벽에 공증소 소식으로 전화할 수 있다고 했어. 세 시에 전화하면 반쯤 자고 있어도 받아.
 
 126. MARLENE: Kaio, é a Marlene. Desculpe pelo horário, eu sei que é tarde. O cartório respondeu mais rápido do que eu esperava: o general assinou uma procuração em dois mil e dezenove, e a assinatura está arquivada com firma reconhecida.
-     말레니: 카이우, 말레니예요. 늦은 시간 죄송해요. 공증소가 예상보다 빨리 답했어요: 장군이 이천십구 년에 위임장에 서명했고 서명은 공증 확인과 함께 보관되어 있어요.
+     마를레니: 카이우, 마를레니예요. 늦은 시간 죄송해요. 공증소가 예상보다 빨리 답했어요: 장군이 이천십구 년에 위임장에 서명했고 서명은 공증 확인과 함께 보관되어 있어요.
 
 127. KAIO: Doutora, isso é rápido demais, mas eu agradeço. Pode me mandar a imagem da assinatura da procuração agora, por um canal seguro? Eu quero comparar com a do alvará antes de dormir.
      카이우: 검사님, 너무 빠르지만 감사해요. 위임장 서명 이미지를 지금 보안 채널로 보내 주실 수 있나요? 자기 전에 허가서 서명과 비교하고 싶어요.
 
 128. MARLENE: Estou enviando agora. Mas, Kaio, um aviso: se as duas assinaturas baterem, a gente deixa de falar de irregularidade e passa a falar de corrupção ativa. E o general não é um homem que aceita ser investigado calado.
-     말레니: 지금 보내요. 하지만 카이우, 경고: 두 서명이 일치하면 우리는 불법에서 능동적 부패로 얘기가 넘어가요. 그리고 장군은 조용히 조사받는 걸 받아들일 사람이 아니에요.
+     마를레니: 지금 보내요. 하지만 카이우, 경고: 두 서명이 일치하면 우리는 불법에서 능동적 부패로 얘기가 넘어가요. 그리고 장군은 조용히 조사받는 걸 받아들일 사람이 아니에요.
 
 129. KAIO: Recebi, doutora. Estou abrindo a imagem agora, e vou colocar as duas assinaturas lado a lado na tela, com a mesma ampliação. A inclinação, o laço do "A" e o traço final do "L" vão dizer tudo.
      카이우: 받았어요, 검사님. 지금 이미지를 열고 두 서명을 같은 배율로 화면에 나란히 놓을게요. 기울기, 'A'의 고리, 'L'의 마지막 획이 모든 걸 말해 줄 거예요.
 
 130. MARLENE: Faça isso com calma, e não mostre pra ninguém, nem pra mim por enquanto, só pra Helena e o Tadeu. Eu preciso que a conclusão seja de um perito, não de uma impressão sua. Boa noite, Kaio.
-     말레니: 차분히 하고 아무에게도 보이지 마세요, 당분간 저에게도요, 엘레나와 타데우에게만요. 결론은 당신의 인상이 아니라 감정인의 것이어야 해요. 잘 자요, 카이우.
+     마를레니: 차분히 하고 아무에게도 보이지 마세요, 당분간 저에게도요, 엘레나와 타데우에게만요. 결론은 당신의 인상이 아니라 감정인의 것이어야 해요. 잘 자요, 카이우.
 
 131. KAIO: Boa noite, doutora. E obrigado pela confiança, eu sei o que isso custa. Daqui a pouco eu mando um resumo, e amanhã a gente vê o que o perito diz. Até lá, eu fico de olho na porta.
      카이우: 안녕히 주무세요, 검사님. 믿어 주셔서 감사해요, 그 무게를 알아요. 곧 요약을 보내고 내일 감정인의 말을 들어 봐요. 그때까지 문을 지켜볼게요.
@@ -438,4 +438,4 @@
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 서명이 신청보다 먼저, 도장 잉크는 서명보다 약 8개월 더 새것(허가서 사전 서명 가설). 종이 85g(IFAN은 75g), 자간 차이, 새 단락의 문체('satisfatória'), 도장이 반듯해 접수 담당 마르셀루가 찍지 않음. 법무팀 파비우가 전화로 "sim, general" 보고. 광산의 비공식 활주로, 지붕에 흰 십자가가 그려진 창고. 응답기를 끈 빨강·흰색 비행기. 오레스치스의 걱정 어린 전화(1~8부에서는 신뢰할 선배).
-- 다음 화로 이어지는 끈: 장군 후보(예비역 장군 A.C.V. Lima)는 가설 단계이고, 위임장 서명 이미지와 허가서 서명의 대조 결과가 7화의 핵심. 파비우의 계좌 점검, 티아웅의 보호 증인 설득(금요일), 창고 십자가의 위성 이미지 조회.
+- 다음 화로 이어지는 끈: 장군 후보(예비역 장군 A.C.V. Lima)는 가설 단계이고, 위임장 서명 이미지와 허가서 서명의 대조 결과가 7화의 핵심. 파비우의 계좌 점검, 티앙의 보호 증인 설득(금요일), 창고 십자가의 위성 이미지 조회.

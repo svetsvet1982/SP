@@ -36,8 +36,8 @@
 004. KAIO: Boa. Então me explica de novo quem eu sou, porque ontem à noite eu fiquei repetindo na frente do espelho e, em vez de um consultor, o que apareceu foi um carioca com sono.
      카이우: 좋아. 그럼 내가 누군지 다시 설명해 줘. 어젯밤에 거울 앞에서 계속 외웠더니 컨설턴트는 안 나오고 졸린 리우 사람만 나왔어.
 
-005. TADEU: Você é Rafael Tavares, quarenta anos, nascido em Niterói, consultor de logística de exportação. Sócio de uma empresa pequena, a Tavares & Pontes Consultoria, que ajuda produtor de café especial a achar rota mais barata pra mandar carga pro exterior.
-     타데우: 넌 라파엘 타바리스, 마흔 살, 니테로이 출생, 수출 물류 컨설턴트야. 작은 회사 타바리스 & 폰치스 컨설팅의 공동 대표고, 스페셜티 커피 생산자들이 해외로 화물을 보낼 더 싼 경로를 찾도록 돕지.
+005. TADEU: Você é Caio Moreira, quarenta anos, nascido em Niterói, consultor de logística de exportação. Sócio de uma empresa pequena, a Moreira & Pontes Consultoria, que ajuda produtor de café especial a achar rota mais barata pra mandar carga pro exterior.
+     타데우: 넌 카이우 모레이라, 마흔 살, 니테로이 출생, 수출 물류 컨설턴트야. 작은 회사 모레이라 & 폰치스 컨설팅의 공동 대표고, 스페셜티 커피 생산자들이 해외로 화물을 보낼 더 싼 경로를 찾도록 돕지.
 
 006. KAIO: Niterói é perto o suficiente de onde eu nasci pra eu não me confundir quando alguém perguntar do trânsito da ponte. Isso foi ideia sua, né?
      카이우: 니테로이는 내가 태어난 곳과 충분히 가까워서, 누가 다리 교통 얘기를 물어도 헷갈릴 일이 없겠네. 네 아이디어지?
@@ -162,14 +162,14 @@
 045. HELENA: Isso. Eu já pedi pra Tadeu inserir um registro de entrada em Rotterdã de dois anos atrás. Nada de coisa nova demais, uai. Passaporte novo com muito carimbo é tão suspeito quanto passaporte vazio.
      엘레나: 맞아. 이미 타데우한테 2년 전 로테르담 입국 기록을 넣으라고 했어. 너무 새로운 건 안 돼, 우아이. 도장이 많은 새 여권은 텅 빈 여권만큼 수상하니까.
 
-046. KAIO: O segundo ponto é a empresa. Se alguém procurar a Tavares & Pontes num cadastro, vai achar um endereço, um telefone e um site. Mas faltam clientes. Uma consultoria pequena sempre tem, no mínimo, um cliente que reclama no Google.
-     카이우: 둘째는 회사입니다. 누가 타바리스 & 폰치스를 등록부에서 찾으면 주소, 전화, 웹사이트는 나오지만 고객이 없어요. 작은 컨설팅 회사라면 구글에 불평하는 고객이 최소 한 명은 있죠.
+046. KAIO: O segundo ponto é a empresa. Se alguém procurar a Moreira & Pontes num cadastro, vai achar um endereço, um telefone e um site. Mas faltam clientes. Uma consultoria pequena sempre tem, no mínimo, um cliente que reclama no Google.
+     카이우: 둘째는 회사입니다. 누가 모레이라 & 폰치스를 등록부에서 찾으면 주소, 전화, 웹사이트는 나오지만 고객이 없어요. 작은 컨설팅 회사라면 구글에 불평하는 고객이 최소 한 명은 있죠.
 
 047. HELENA: Bem observado. Eu tenho um produtor de café de Minas, o seu Geraldo, que aceitou aparecer como cliente de verdade. Ele nem sabe o motivo, só sabe que é um favor pra um conhecido meu. Lá em Minas, favor é moeda mais forte que o dólar.
      엘레나: 잘 짚었어. 미나스의 커피 농부 제랄두 씨가 실제 고객으로 나와 주기로 했어. 이유는 모르고 내 지인을 위한 부탁이라고만 알아. 미나스에서는 부탁이 달러보다 센 화폐야.
 
-048. KAIO: Isso me tranquiliza. E o terceiro ponto, que eu não sei se a senhora viu, é a minha cara. Em Bogotá tem muito brasileiro, mas "Rafael Tavares" não tem nenhuma foto na internet, e hoje todo mundo tem foto, nem que seja de um churrasco.
-     카이우: 마음이 놓이네요. 셋째는, 보셨는지 모르겠지만 제 얼굴입니다. 보고타에는 브라질 사람이 많지만 "라파엘 타바리스"는 인터넷에 사진이 한 장도 없어요. 요즘은 바비큐 사진이라도 다 있잖아요.
+048. KAIO: Isso me tranquiliza. E o terceiro ponto, que eu não sei se a senhora viu, é a minha cara. Em Bogotá tem muito brasileiro, mas "Caio Moreira" não tem nenhuma foto na internet, e hoje todo mundo tem foto, nem que seja de um churrasco.
+     카이우: 마음이 놓이네요. 셋째는, 보셨는지 모르겠지만 제 얼굴입니다. 보고타에는 브라질 사람이 많지만 "카이우 모레이라"는 인터넷에 사진이 한 장도 없어요. 요즘은 바비큐 사진이라도 다 있잖아요.
 
 049. HELENA: Esse eu vi, e é o que mais me preocupa. O Tadeu criou um perfil com foto antiga, mas eu quero que você mesmo treine uma frase de efeito pra quando perguntarem. Qual a resposta de quem não gosta de rede social?
      엘레나: 그건 봤고 제일 걱정되는 부분이야. 타데우가 오래된 사진으로 계정을 만들었지만, 누가 물으면 쓸 한마디는 네가 직접 연습했으면 해. SNS를 싫어하는 사람의 대답은 뭐지?
@@ -180,8 +180,8 @@
 051. HELENA: Ótimo. Isso é um detalhe emocional, e detalhe emocional gruda na memória do interlocutor. Mas olha, Kaio, eu preciso te avisar: cobertura boa não é aquela que você decora, é aquela que você vive. Se você acordar às três da manhã e disser quem é, tem que sair o nome certo.
      엘레나: 훌륭해. 그건 감정적인 세부 사항이고, 감정적인 세부는 상대의 기억에 달라붙어. 하지만 카이우, 경고해야겠어. 좋은 커버는 외우는 게 아니라 사는 거야. 새벽 3시에 깨서 네가 누구냐고 물으면 정확한 이름이 나와야 해.
 
-052. KAIO: Eu já estou sonhando com a Niterói falsa, doutora. Ontem sonhei que a minha mãe me chamava de Rafael e eu respondia.
-     카이우: 벌써 가짜 니테로이 꿈을 꾸고 있어요, 박사님. 어제는 어머니가 저를 라파엘이라고 부르시고 제가 대답하는 꿈을 꿨습니다.
+052. KAIO: Eu já estou sonhando com a Niterói falsa, doutora. Ontem sonhei que a minha mãe me chamava de Caio e eu respondia.
+     카이우: 벌써 가짜 니테로이 꿈을 꾸고 있어요, 박사님. 어제는 어머니가 저를 카이우라고 부르시고 제가 대답하는 꿈을 꿨습니다.
 
 053. HELENA: Então está funcionando. Agora, a regra da cebola: cada camada de pergunta tem que ter uma resposta que bata com a anterior. Quem pergunta primeiro a profissão, depois a empresa, depois a cidade onde você mora, depois o nome do seu pai. Você aguenta até a quarta camada?
      엘레나: 그럼 효과가 있는 거네. 이제 양파 규칙이야. 질문의 각 층마다 앞 층과 들어맞는 대답이 있어야 해. 먼저 직업, 그다음 회사, 사는 도시, 그다음 아버지 이름까지 묻는 사람이 있지. 네 번째 층까지 버티겠어?
@@ -245,11 +245,11 @@
      카밀라: 거의 맞아요. 시계는 일본제지만 기억력은 정말 코끼리예요. 10년 전 트럭 운임 가격도 기억하고 누가 자기를 속였는지도 기억해요.
 
 ### 장면 6 — 보고타, 운송회사 사무실, 오후 1시 반 (돈 에르난 앞에서 커버를 쓰며 첫 시험을 받는다)
-073. HERNÁN: [em espanhol] Seja bem-vindo, senhor Tavares. Meu nome é Hernán Ospina, e esta empresa move carga entre a Colômbia e o mundo há trinta e oito anos. A Camila falou bem do senhor, e ela quase nunca fala bem de ninguém.
-     에르난: [스페인어] 어서 오세요, 타바리스 씨. 제 이름은 에르난 오스피나고, 이 회사는 38년 동안 콜롬비아와 세계 사이로 화물을 옮겨 왔습니다. 카밀라가 당신 이야기를 좋게 했는데, 그녀는 누구 얘기도 좋게 하는 일이 거의 없어요.
+073. HERNÁN: [em espanhol] Seja bem-vindo, senhor Moreira. Meu nome é Hernán Ospina, e esta empresa move carga entre a Colômbia e o mundo há trinta e oito anos. A Camila falou bem do senhor, e ela quase nunca fala bem de ninguém.
+     에르난: [스페인어] 어서 오세요, 모레이라 씨. 제 이름은 에르난 오스피나고, 이 회사는 38년 동안 콜롬비아와 세계 사이로 화물을 옮겨 왔습니다. 카밀라가 당신 이야기를 좋게 했는데, 그녀는 누구 얘기도 좋게 하는 일이 거의 없어요.
 
-074. KAIO: [em espanhol] Muito prazer, dom Hernán. É uma honra estar no seu escritório. Sou Rafael Tavares, de uma consultoria pequena de Niterói, no Brasil. Trabalhamos com logística para produtores de café especial.
-     카이우: [스페인어] 반갑습니다, 돈 에르난. 사무실에 오게 되어 영광입니다. 저는 브라질 니테로이의 작은 컨설팅 회사에서 일하는 라파엘 타바리스입니다. 스페셜티 커피 생산자를 위한 물류를 다룹니다.
+074. KAIO: [em espanhol] Muito prazer, dom Hernán. É uma honra estar no seu escritório. Sou Caio Moreira, de uma consultoria pequena de Niterói, no Brasil. Trabalhamos com logística para produtores de café especial.
+     카이우: [스페인어] 반갑습니다, 돈 에르난. 사무실에 오게 되어 영광입니다. 저는 브라질 니테로이의 작은 컨설팅 회사에서 일하는 카이우 모레이라입니다. 스페셜티 커피 생산자를 위한 물류를 다룹니다.
 
 075. HERNÁN: [em espanhol] Niterói. Eu conheço Niterói, estive lá em noventa e sete. Diga-me uma coisa: o museu, aquele prédio que parece um disco voador, ainda está em frente à baía?
      에르난: [스페인어] 니테로이요. 저는 니테로이를 알아요, 97년에 갔었죠. 하나 말씀해 보세요. 그 박물관, 비행접시처럼 생긴 건물은 아직도 만 앞에 있습니까?
@@ -263,8 +263,8 @@
 078. KAIO: [em espanhol] Quero entender como a carga se move da fronteira sul até os portos do Caribe, quanto custa, quanto demora e quem acompanha. Meus clientes sofrem com os preços dos portos tradicionais, e buscamos rotas alternativas mais baratas.
      카이우: [스페인어] 남쪽 국경에서 카리브 항구까지 화물이 어떻게 이동하는지, 비용과 시간이 얼마나 들고 누가 동행하는지 이해하고 싶습니다. 고객들이 전통 항구의 가격 때문에 힘들어해서 더 싼 대안 경로를 찾고 있어요.
 
-079. HERNÁN: [em espanhol] Entendo. Mas há um detalhe, senhor Tavares. Um consultor de café normalmente me pergunta por contêineres refrigerados, por umidade, por tempo de espera. O senhor me perguntou primeiro quem acompanha a carga. Por quê?
-     에르난: [스페인어] 알겠습니다. 하지만 한 가지 세부가 있어요, 타바리스 씨. 보통 커피 컨설턴트는 냉장 컨테이너, 습도, 대기 시간부터 묻습니다. 당신은 먼저 누가 화물을 동행하는지 물었어요. 왜죠?
+079. HERNÁN: [em espanhol] Entendo. Mas há um detalhe, senhor Moreira. Um consultor de café normalmente me pergunta por contêineres refrigerados, por umidade, por tempo de espera. O senhor me perguntou primeiro quem acompanha a carga. Por quê?
+     에르난: [스페인어] 알겠습니다. 하지만 한 가지 세부가 있어요, 모레이라 씨. 보통 커피 컨설턴트는 냉장 컨테이너, 습도, 대기 시간부터 묻습니다. 당신은 먼저 누가 화물을 동행하는지 물었어요. 왜죠?
 
 080. KAIO: [em espanhol] O senhor tem razão, dom Hernán, e peço desculpas. É que, na minha experiência, o problema do café não é o contêiner, é o caminho. Há dois anos perdemos um lote inteiro por uma parada longa numa barreira, e desde então pergunto pelas pessoas antes de perguntar pela caixa.
      카이우: [스페인어] 맞습니다, 돈 에르난, 사과드립니다. 제 경험상 커피의 문제는 컨테이너가 아니라 길이거든요. 2년 전에 검문소에서 오래 정차하는 바람에 한 로트를 통째로 잃었고, 그 후로는 상자보다 사람을 먼저 묻습니다.
@@ -272,11 +272,11 @@
 081. HERNÁN: [em espanhol] Ah, isso sim é resposta de quem já sofreu. Gosto disso. Então vou ser sincero: eu sei quem acompanha a carga, mas não vou dizer hoje. Primeiro preciso saber se o senhor é de confiança.
      에르난: [스페인어] 아, 그건 고생해 본 사람의 대답이군요. 마음에 듭니다. 그럼 솔직히 말하겠습니다. 누가 화물을 동행하는지 저는 알지만 오늘은 말하지 않겠습니다. 먼저 당신이 믿을 만한 사람인지 알아야 하니까요.
 
-082. CAMILA: [em espanhol] Dom Hernán, o senhor Tavares é um profissional sério, e eu respondo por ele. Minha família fez negócios com a sua durante anos, e o senhor sabe que eu não ponho meu nome em qualquer papel.
-     카밀라: [스페인어] 돈 에르난, 타바리스 씨는 진지한 전문가이고 제가 보증합니다. 우리 가족이 몇 년 동안 당신 가족과 거래했고, 제가 아무 서류에나 제 이름을 올리지 않는다는 걸 아시잖아요.
+082. CAMILA: [em espanhol] Dom Hernán, o senhor Moreira é um profissional sério, e eu respondo por ele. Minha família fez negócios com a sua durante anos, e o senhor sabe que eu não ponho meu nome em qualquer papel.
+     카밀라: [스페인어] 돈 에르난, 모레이라 씨는 진지한 전문가이고 제가 보증합니다. 우리 가족이 몇 년 동안 당신 가족과 거래했고, 제가 아무 서류에나 제 이름을 올리지 않는다는 걸 아시잖아요.
 
-083. HERNÁN: [em espanhol] Eu sei, Camila, eu sei. Mas a confiança tem que ser de dois, não é? Senhor Tavares, uma última pergunta, e por favor não se ofenda. Há quanto tempo existe a sua empresa, e quem são os seus principais clientes no Brasil?
-     에르난: [스페인어] 압니다, 카밀라, 알아요. 하지만 신뢰는 둘이서 쌓는 거 아닙니까? 타바리스 씨, 마지막 질문입니다. 기분 상하지 마세요. 당신 회사는 얼마나 됐고 브라질의 주요 고객은 누구입니까?
+083. HERNÁN: [em espanhol] Eu sei, Camila, eu sei. Mas a confiança tem que ser de dois, não é? Senhor Moreira, uma última pergunta, e por favor não se ofenda. Há quanto tempo existe a sua empresa, e quem são os seus principais clientes no Brasil?
+     에르난: [스페인어] 압니다, 카밀라, 알아요. 하지만 신뢰는 둘이서 쌓는 거 아닙니까? 모레이라 씨, 마지막 질문입니다. 기분 상하지 마세요. 당신 회사는 얼마나 됐고 브라질의 주요 고객은 누구입니까?
 
 084. KAIO: [em espanhol] Seis anos, dom Hernán. Meu cliente mais antigo é dom Geraldo, um produtor de Minas Gerais. Se o senhor quiser, passo o telefone dele, e ele confirmará que trabalhamos juntos desde o início.
      카이우: [스페인어] 6년입니다, 돈 에르난. 가장 오래된 고객은 미나스제라이스의 생산자 돈 제랄두예요. 원하시면 전화번호를 드리겠습니다. 처음부터 같이 일해 왔다고 확인해 주실 겁니다.
@@ -327,8 +327,8 @@
 099. KAIO: A gente muda de assunto, não de pessoa. Em vez de eu insistir na história, você diz que ele está certo em desconfiar e propõe uma pequena prova de boa-fé, tipo um negócio pequeno de verdade, com contrato e tudo.
      카이우: 사람이 아니라 주제를 바꿔요. 제가 이야기를 고집하는 대신, 당신이 그가 의심하는 게 옳다고 인정하고 작은 선의의 증거를 제안하는 거예요. 계약까지 갖춘 진짜 소규모 거래 같은 거요.
 
-100. CAMILA: Isso é uma ideia boa, mas só funciona se a gente tiver uma carga de verdade. Eu posso arranjar um carregamento pequeno de café do interior, que viaja de qualquer jeito. Você vai ter que assinar como Rafael Tavares, e isso muda tudo.
-     카밀라: 좋은 생각이지만 진짜 화물이 있어야만 통해요. 어차피 이동하는 내륙의 작은 커피 선적을 마련할 수 있어요. 당신이 라파엘 타바리스로 서명해야 하는데, 그러면 모든 게 달라져요.
+100. CAMILA: Isso é uma ideia boa, mas só funciona se a gente tiver uma carga de verdade. Eu posso arranjar um carregamento pequeno de café do interior, que viaja de qualquer jeito. Você vai ter que assinar como Caio Moreira, e isso muda tudo.
+     카밀라: 좋은 생각이지만 진짜 화물이 있어야만 통해요. 어차피 이동하는 내륙의 작은 커피 선적을 마련할 수 있어요. 당신이 카이우 모레이라로 서명해야 하는데, 그러면 모든 게 달라져요.
 
 101. KAIO: Então a cobertura deixa de ser só uma história e vira um documento. Isso me assusta um pouco, porque documento não esquece.
      카이우: 그러면 커버가 이야기에 그치지 않고 문서가 되는군요. 문서는 잊지 않으니 조금 무서워요.

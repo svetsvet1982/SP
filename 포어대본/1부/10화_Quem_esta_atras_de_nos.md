@@ -24,48 +24,48 @@
 
 ## 대본
 
-### 장면 1 — 마나우스, 호텔 식당, 오전 5시 40분 (새벽 커피를 마시며 닐송과 비행 계획을 다시 확인한다)
+### 장면 1 — 마나우스, 호텔 식당, 오전 5시 40분 (새벽 커피를 마시며 니우송과 비행 계획을 다시 확인한다)
 001. NILSON: Bom dia, doutor Kaio! O tempo hoje está lindo, não tem nuvem nenhuma, e o avião já está abastecido. Só falta o senhor terminar o café.
-     닐송: 좋은 아침입니다, 카이우 박사님! 오늘 날씨가 아주 좋아요, 구름 한 점 없고 비행기엔 이미 연료도 채웠습니다. 박사님이 커피만 마저 드시면 됩니다.
+     니우송: 좋은 아침입니다, 카이우 박사님! 오늘 날씨가 아주 좋아요, 구름 한 점 없고 비행기엔 이미 연료도 채웠습니다. 박사님이 커피만 마저 드시면 됩니다.
 
 002. KAIO: Bom dia, Nilson. Pode me chamar só de Kaio, tá? Esse "doutor" me deixa nervoso, porque eu não sou médico nem advogado, sou só um funcionário que viaja demais.
-     카이우: 좋은 아침이에요, 닐송. 그냥 카이우라고 불러요, 알겠죠? '박사'라는 말을 들으면 긴장돼요. 나는 의사도 변호사도 아니고 그냥 너무 많이 돌아다니는 공무원이니까요.
+     카이우: 좋은 아침이에요, 니우송. 그냥 카이우라고 불러요, 알겠죠? '박사'라는 말을 들으면 긴장돼요. 나는 의사도 변호사도 아니고 그냥 너무 많이 돌아다니는 공무원이니까요.
 
 003. NILSON: Funcionário que paga a gasolina sem reclamar do preço é o meu tipo favorito de cliente. Mas me diga uma coisa: nós vamos mesmo ver a mina hoje?
-     닐송: 연료비를 값 불평 없이 내는 공무원이 제가 제일 좋아하는 손님이죠. 그런데 하나 말씀해 주세요. 정말로 오늘 그 광산을 보러 가는 겁니까?
+     니우송: 연료비를 값 불평 없이 내는 공무원이 제가 제일 좋아하는 손님이죠. 그런데 하나 말씀해 주세요. 정말로 오늘 그 광산을 보러 가는 겁니까?
 
 004. KAIO: Vamos ver de longe. O Zé do Rio disse que o lugar fica perto de um igarapé, uns quarenta minutos de voo daqui, e que dá para passar por cima sem pousar.
      카이우: 멀리서 볼 겁니다. 제 두 히우 말로는 그곳이 작은 물줄기 근처에 있고, 여기서 비행으로 사십 분쯤 걸리며, 착륙하지 않고 위로 지나갈 수 있대요.
 
 005. NILSON: Passar por cima eu faço de olhos fechados, mas pode ficar tranquilo que não vou fechar. Só aviso desde já: se alguém aparecer com cara de bravo, eu volto para Manaus e não discuto.
-     닐송: 위로 지나가는 건 눈 감고도 하지만, 걱정 마세요, 눈은 안 감을 겁니다. 다만 미리 말해 두는데, 누가 화난 얼굴로 나타나면 저는 논쟁 없이 마나우스로 돌아옵니다.
+     니우송: 위로 지나가는 건 눈 감고도 하지만, 걱정 마세요, 눈은 안 감을 겁니다. 다만 미리 말해 두는데, 누가 화난 얼굴로 나타나면 저는 논쟁 없이 마나우스로 돌아옵니다.
 
 006. KAIO: Ninguém vai ficar bravo com ninguém. A gente é turista de avião, lembra? Estamos olhando a floresta, tirando foto bonita e mais nada.
      카이우: 아무도 아무한테 화내지 않을 거예요. 우리는 비행기 관광객이잖아요, 기억나죠? 숲을 보고 예쁜 사진을 찍는 것뿐이에요.
 
 007. NILSON: Entendi, turista. Então eu falo como guia: "À esquerda, senhoras e senhores, vemos uma enorme cicatriz marrom no meio do verde". Que tal?
-     닐송: 알겠습니다, 관광객 님. 그럼 가이드처럼 말하죠. "왼쪽을 보시면 여러분, 초록색 한가운데 거대한 갈색 흉터가 보입니다." 어떻습니까?
+     니우송: 알겠습니다, 관광객 님. 그럼 가이드처럼 말하죠. "왼쪽을 보시면 여러분, 초록색 한가운데 거대한 갈색 흉터가 보입니다." 어떻습니까?
 
 008. KAIO: Boa, mas não diz isso alto demais, que o café aqui tem ouvido. Ontem à noite o rapaz da recepção me perguntou três vezes quanto tempo eu ia ficar na cidade.
      카이우: 좋네요, 하지만 너무 크게 말하진 말아요. 이 식당은 귀가 있거든요. 어젯밤에 프런트 직원이 내가 이 도시에 얼마나 있을 거냐고 세 번이나 물었어요.
 
 009. NILSON: Três vezes? Isso não é curiosidade, não. Em Manaus, recepcionista pergunta uma vez, anota e esquece o seu nome. Quem pergunta três vezes está trabalhando para alguém.
-     닐송: 세 번이요? 그건 호기심이 아니에요. 마나우스에서 프런트 직원은 한 번 묻고, 적고, 손님 이름을 잊어버립니다. 세 번 묻는 사람은 누군가를 위해 일하고 있는 거죠.
+     니우송: 세 번이요? 그건 호기심이 아니에요. 마나우스에서 프런트 직원은 한 번 묻고, 적고, 손님 이름을 잊어버립니다. 세 번 묻는 사람은 누군가를 위해 일하고 있는 거죠.
 
 010. KAIO: Foi o que eu pensei, e não é à toa que eu acordei às quatro. Hoje eu vou ficar de olho no aeroporto e no caminho. Se você vir o mesmo carro duas vezes, me avisa.
      카이우: 제 생각도 그래요. 그래서 새벽 네 시에 일어난 거고요. 오늘은 공항과 가는 길을 잘 지켜볼 겁니다. 같은 차를 두 번 보면 저한테 알려 주세요.
 
 011. NILSON: Pode deixar. Eu tenho olho de piloto: noto até um passarinho que muda de galho, imagine um carro que não sai da minha rua.
-     닐송: 맡겨 주세요. 저는 조종사의 눈이 있어서 가지를 바꾸는 작은 새까지 알아봅니다. 제 길을 떠나지 않는 차라면 더 말할 것도 없죠.
+     니우송: 맡겨 주세요. 저는 조종사의 눈이 있어서 가지를 바꾸는 작은 새까지 알아봅니다. 제 길을 떠나지 않는 차라면 더 말할 것도 없죠.
 
 012. KAIO: Ótimo. A Helena lembrou ontem o resumo da missão: existe uma autorização de mineração com uma assinatura estranha, e o funcionário que cuidou desse papel se chama Tião.
-     카이우: 좋아요. 어제 엘레나가 임무 요약을 다시 짚어 줬어요. 이상한 서명이 들어간 채굴 허가서가 하나 있고, 그 서류를 맡았던 공무원 이름이 치앙이라고요.
+     카이우: 좋아요. 어제 엘레나가 임무 요약을 다시 짚어 줬어요. 이상한 서명이 들어간 채굴 허가서가 하나 있고, 그 서류를 맡았던 공무원 이름이 티앙이라고요.
 
 013. NILSON: E hoje a gente procura a mina que existe no papel ou a que existe na floresta? Porque, pelo que eu sei, nem sempre as duas são a mesma coisa.
-     닐송: 그럼 오늘 우리는 서류에 있는 광산을 찾는 겁니까, 숲에 있는 광산을 찾는 겁니까? 제가 아는 바로는 그 둘이 항상 같은 건 아니거든요.
+     니우송: 그럼 오늘 우리는 서류에 있는 광산을 찾는 겁니까, 숲에 있는 광산을 찾는 겁니까? 제가 아는 바로는 그 둘이 항상 같은 건 아니거든요.
 
 014. KAIO: Exatamente a pergunta certa, Nilson. Bora, que o sol não espera a gente terminar o café. Primeiro eu preciso encontrar o Zé na cidade, e depois seguimos para o aeroporto.
-     카이우: 딱 맞는 질문이에요, 닐송. 갑시다, 해는 우리가 커피 다 마실 때까지 안 기다려 줘요. 먼저 시내에서 제를 만나고, 그다음 공항으로 가죠.
+     카이우: 딱 맞는 질문이에요, 니우송. 갑시다, 해는 우리가 커피 다 마실 때까지 안 기다려 줘요. 먼저 시내에서 제를 만나고, 그다음 공항으로 가죠.
 
 
 ### 장면 2 — 마나우스, 시장 근처 골목, 오전 7시 30분 (제 두 히우에게 감시탐지 경로를 가르치며 걷는다)
@@ -179,25 +179,25 @@
      카이우: 고맙습니다, 정말 친절하시네요. 저는 그냥 피곤하고 좀 의심이 많을 뿐이에요, 여행자 습성이죠. 공항 정문 앞에 내려 주세요.
 
 050. NILSON: Kaio, é o Nilson. Estou ligando só para avisar que o avião já está na pista. Falta pouco para a janela de voo fechar, e depois da hora do almoço vem nuvem.
-     닐송: 카이우, 닐송이에요. 비행기가 이미 활주로에 있다고 알리려고 전화했어요. 비행 가능 시간대가 곧 닫히고, 점심시간 지나면 구름이 끼거든요.
+     니우송: 카이우, 니우송이에요. 비행기가 이미 활주로에 있다고 알리려고 전화했어요. 비행 가능 시간대가 곧 닫히고, 점심시간 지나면 구름이 끼거든요.
 
 051. KAIO: Chego em cinco minutos, Nilson. Aliás, você viu alguém suspeito no portão do aeroporto? Eu perdi uma moto na ponte, mas quem faz esse tipo de trabalho nunca usa só uma pessoa.
-     카이우: 오 분 뒤에 도착해요, 닐송. 그런데 공항 정문에서 수상한 사람 봤어요? 다리에서 오토바이 하나는 놓쳤지만, 이런 일을 하는 사람들은 한 명만 쓰는 법이 없거든요.
+     카이우: 오 분 뒤에 도착해요, 니우송. 그런데 공항 정문에서 수상한 사람 봤어요? 다리에서 오토바이 하나는 놓쳤지만, 이런 일을 하는 사람들은 한 명만 쓰는 법이 없거든요.
 
 052. NILSON: Vi um rapaz de moto parado no portão, mas, sem querer, eu olhei para a placa e a letra era diferente da que você descreveu. Então deve ser outra pessoa, ou outro grupo.
-     닐송: 정문에 오토바이 탄 청년이 서 있는 걸 봤는데, 무심코 번호판을 봤더니 글자가 당신이 설명한 것과 달랐어요. 그러니 다른 사람이거나 다른 일행이겠죠.
+     니우송: 정문에 오토바이 탄 청년이 서 있는 걸 봤는데, 무심코 번호판을 봤더니 글자가 당신이 설명한 것과 달랐어요. 그러니 다른 사람이거나 다른 일행이겠죠.
 
 053. KAIO: Entendi. Fica de olho no portão e conta quantos você vê. Se tiver mais de três, a gente muda o plano e sai pelo hangar dos fundos, tá bom?
      카이우: 알겠어요. 정문을 지켜보고 몇 명인지 세어 봐요. 세 명 넘으면 계획을 바꿔서 뒤쪽 격납고로 나가는 거예요, 알겠죠?
 
 054. NILSON: Combinado. Motor ligado e café na garrafa. Tem pão de queijo também, que a esposa do dono do hangar mandou para o turista simpático do Rio. Pelo visto você é famoso por aqui.
-     닐송: 좋아요. 엔진도 켜 두고 커피도 보온병에 담아 뒀어요. 치즈빵도 있어요, 격납고 주인 부인이 리우에서 온 친절한 관광객한테 보내 줬어요. 보아하니 이곳에서 유명하시네요.
+     니우송: 좋아요. 엔진도 켜 두고 커피도 보온병에 담아 뒀어요. 치즈빵도 있어요, 격납고 주인 부인이 리우에서 온 친절한 관광객한테 보내 줬어요. 보아하니 이곳에서 유명하시네요.
 
 055. KAIO: Famoso por causa do pão de queijo, que é a melhor fama do mundo. Se o rapaz da moto aparecer, finge que conhece e pergunta se ele quer carona no avião.
      카이우: 치즈빵 덕분에 유명한 거라면 세상에서 제일 좋은 명성이죠. 오토바이 청년이 나타나면 아는 사람인 척하고 비행기 태워 줄까 물어보세요.
 
 056. NILSON: Eu pergunto com o maior prazer, mas aviso que o avião tem só quatro lugares e três deles são para o combustível, a máquina fotográfica e o meu lanche.
-     닐송: 기꺼이 물어볼게요. 하지만 이 비행기는 자리가 네 개뿐이고 그중 셋은 연료, 카메라, 제 간식 자리라고 말해 줄 거예요.
+     니우송: 기꺼이 물어볼게요. 하지만 이 비행기는 자리가 네 개뿐이고 그중 셋은 연료, 카메라, 제 간식 자리라고 말해 줄 거예요.
 
 
 ### 장면 5 — 마나우스, 공항 대기실, 오전 10시 (카이우가 어머니의 전화를 받는다: 일상 대화, 축구)
@@ -246,43 +246,43 @@
 
 ### 장면 6 — 경비행기 안, 아마존 상공, 오전 11시 30분 (불법 광산을 위에서 확인)
 071. NILSON: Atenção, passageiro: estamos a mil e quinhentos pés, e daqui a pouco, à esquerda, o senhor vai ver a cicatriz marrom que eu prometi. Pega a câmera, que eu vou fazer uma curva suave.
-     닐송: 승객께 알립니다. 지금 고도 천오백 피트이고, 잠시 후 왼쪽에 제가 약속한 갈색 흉터가 보일 겁니다. 카메라를 잡으세요, 완만하게 선회할게요.
+     니우송: 승객께 알립니다. 지금 고도 천오백 피트이고, 잠시 후 왼쪽에 제가 약속한 갈색 흉터가 보일 겁니다. 카메라를 잡으세요, 완만하게 선회할게요.
 
 072. KAIO: Câmera na mão. Caraca, olha aquilo. A floresta está inteira, e de repente tem um buraco enorme, cheio de água cor de barro, com máquina, barraca e uma pista de pouso.
      카이우: 카메라 잡았어요. 맙소사, 저것 좀 봐요. 숲이 온전하다가 갑자기 흙탕물로 가득한 커다란 구멍이 있고, 기계와 천막과 활주로까지 있네요.
 
 073. NILSON: A pista de pouso é o que me preocupa. Pista pequena, mas bem cuidada, com a terra batida e uma biruta nova. Gente que faz pista assim não está brincando de garimpar.
-     닐송: 저를 걱정시키는 건 활주로예요. 작지만 잘 관리됐고, 다져진 흙에 새 바람자루까지 있어요. 이렇게 활주로를 만든 사람들은 장난으로 채굴하는 게 아니에요.
+     니우송: 저를 걱정시키는 건 활주로예요. 작지만 잘 관리됐고, 다져진 흙에 새 바람자루까지 있어요. 이렇게 활주로를 만든 사람들은 장난으로 채굴하는 게 아니에요.
 
 074. KAIO: Concordo. Eu conto seis tendas, quatro caminhões e uma escavadeira grande. Tem também um barracão azul com uma placa branca na porta. Dá para chegar mais perto?
      카이우: 동의해요. 천막이 여섯 개, 트럭이 네 대, 큰 굴착기가 하나 보여요. 문에 흰 간판이 달린 파란 창고도 있어요. 조금 더 가까이 갈 수 있어요?
 
 075. NILSON: De jeito nenhum. Se eu descer mais, eles escutam o motor e a gente vira assunto no rádio deles. Eu faço mais uma volta larga, e você tira todas as fotos que quiser daqui.
-     닐송: 절대 안 돼요. 더 내려가면 엔진 소리가 들려서 우리가 저 사람들 무전 화제가 돼요. 큰 원을 한 번 더 돌 테니 여기서 원하는 만큼 찍으세요.
+     니우송: 절대 안 돼요. 더 내려가면 엔진 소리가 들려서 우리가 저 사람들 무전 화제가 돼요. 큰 원을 한 번 더 돌 테니 여기서 원하는 만큼 찍으세요.
 
 076. KAIO: Tudo bem. Eu uso o zoom e fotografo a placa do barracão. Hum, é difícil ler, mas parece um número de processo, e embaixo tem o logotipo de uma empresa de mineração.
      카이우: 좋아요. 줌을 써서 창고 간판을 찍을게요. 음, 읽기 어렵지만 사건 번호 같고 그 아래 광산 회사 로고가 있어요.
 
 077. NILSON: Isso é bom, porque garimpo ilegal normalmente não pendura número de processo na parede. Se pendurou, ou é legal ou quer parecer legal.
-     닐송: 좋은 신호예요. 불법 채굴장은 보통 벽에 허가 번호를 안 걸거든요. 걸었다면 합법이거나 합법처럼 보이고 싶은 거죠.
+     니우송: 좋은 신호예요. 불법 채굴장은 보통 벽에 허가 번호를 안 걸거든요. 걸었다면 합법이거나 합법처럼 보이고 싶은 거죠.
 
 078. KAIO: Ou os dois ao mesmo tempo, que é o problema que a gente veio ver. Você notou que os caminhões estão todos com a mesma cor e o mesmo emblema na porta?
      카이우: 아니면 둘 다일 수도 있어요, 그게 우리가 보러 온 문제죠. 트럭이 전부 같은 색에 문짝 엠블럼도 같은 걸 눈치챘어요?
 
 079. NILSON: Notei, sim. Eu já levei carga para mina legal, e lá cada empreiteira tem uma cor. Aqui é tudo uniforme, como se fosse uma empresa só dando ordem para todo mundo.
-     닐송: 네, 알았어요. 제가 합법 광산에 짐을 날라 본 적이 있는데, 거기선 하청업체마다 색이 달라요. 여기는 전부 같은 색이라, 회사 하나가 모두에게 지시하는 것 같아요.
+     니우송: 네, 알았어요. 제가 합법 광산에 짐을 날라 본 적이 있는데, 거기선 하청업체마다 색이 달라요. 여기는 전부 같은 색이라, 회사 하나가 모두에게 지시하는 것 같아요.
 
 080. KAIO: Isso explica muita coisa, e o Tadeu vai gostar de saber. Guardei sessenta fotos no cartão, e agora o único problema é descer sem ninguém notar.
      카이우: 많은 게 설명되고, 타데우도 알면 좋아하겠네요. 카드에 사진 육십 장을 저장했으니, 이제 문제는 아무도 모르게 내려가는 것뿐이에요.
 
 081. NILSON: Nisso eu sou especialista. Sobe um pouco, afasta do rio, e a gente volta pelo lado do sol, que cega quem olha para cima. Piloto de mato aprende essas coisas.
-     닐송: 그건 제 전문입니다. 조금 올라가서 강에서 멀어지고, 해 쪽으로 돌아올게요, 위를 보는 사람 눈을 부시게 하거든요. 정글 조종사가 배우는 요령이죠.
+     니우송: 그건 제 전문입니다. 조금 올라가서 강에서 멀어지고, 해 쪽으로 돌아올게요, 위를 보는 사람 눈을 부시게 하거든요. 정글 조종사가 배우는 요령이죠.
 
 082. KAIO: Boa, Nilson. Eu fico quieto e olho para trás pelo vidro. Não vejo avião nenhum, e não tem rádio nenhum chamando a gente. Por enquanto, tudo bem.
-     카이우: 좋아요, 닐송. 저는 조용히 뒤 유리를 볼게요. 비행기도 안 보이고 우리를 부르는 무전도 없어요. 지금까지는 괜찮아요.
+     카이우: 좋아요, 니우송. 저는 조용히 뒤 유리를 볼게요. 비행기도 안 보이고 우리를 부르는 무전도 없어요. 지금까지는 괜찮아요.
 
 083. NILSON: Então vamos para o pouso técnico no rio, que o Zé disse que é o ponto seguro. Dá para esticar as pernas, tomar um café e pensar no que vem depois.
-     닐송: 그럼 강변 임시 착륙지로 가죠, 제 말로는 거기가 안전한 지점이래요. 다리도 펴고 커피도 마시고 다음 일을 생각할 수 있어요.
+     니우송: 그럼 강변 임시 착륙지로 가죠, 제 말로는 거기가 안전한 지점이래요. 다리도 펴고 커피도 마시고 다음 일을 생각할 수 있어요.
 
 
 ### 장면 7 — 강가 선착장, 오후 1시 (정보원 제와 위협적인 낯선 사람)
@@ -320,7 +320,7 @@
      카이우: 그는 저를 보고 웃기만 했어요. 그리고 "강을 조심하세요, 박사님, 강은 기분이 바뀝니다"라고 하고는 천천히 갔어요. 제, 그가 한 말 잘 들었어요?
 
 095. ZÉ: Ouvi. E ele disse "doutor", patrão. Ninguém aqui chamou o senhor de doutor, a não ser o Nilson, e o Nilson não fala com gente assim. Eles sabem quem o senhor é.
-     제: 들었어요. 그리고 그가 '박사님'이라고 했어요, 사장님. 닐송 말고는 여기서 아무도 그렇게 부르지 않았고, 닐송은 저런 사람과 얘기하지 않아요. 그들은 사장님이 누군지 알아요.
+     제: 들었어요. 그리고 그가 '박사님'이라고 했어요, 사장님. 니우송 말고는 여기서 아무도 그렇게 부르지 않았고, 니우송은 저런 사람과 얘기하지 않아요. 그들은 사장님이 누군지 알아요.
 
 096. KAIO: Provavelmente sabem o nome falso do hotel, o que já é um começo de problema. Mas não é o fim do mundo. Fazer o quê? A gente vai ter que mudar de rotina e de hotel hoje mesmo.
      카이우: 아마 호텔에 쓴 가명을 아는 거고, 그건 이미 문제의 시작이에요. 하지만 세상의 끝은 아니에요. 어쩌겠어요? 오늘 당장 일과도 호텔도 바꿔야 해요.
@@ -399,22 +399,22 @@
      카이우: 계산서가 접은 쪽지와 함께 왔고, 아가씨는 그 청년을 본 적 없다고만 했어요. 쪽지에는 "뒷문으로 나가세요"라고 적혀 있네요. 고맙습니다, 아주머니, 다 알겠어요.
 
 120. NILSON: Kaio, sou eu, estou ligando do hangar. Passou uma caminhonete branca aqui agora, devagar, e o motorista olhou para o meu avião durante um minuto inteiro. Depois seguiu em frente.
-     닐송: 카이우, 저예요, 격납고에서 전화해요. 방금 흰 픽업트럭이 천천히 지나갔고 운전자가 일 분 내내 제 비행기를 쳐다봤어요. 그러곤 계속 갔어요.
+     니우송: 카이우, 저예요, 격납고에서 전화해요. 방금 흰 픽업트럭이 천천히 지나갔고 운전자가 일 분 내내 제 비행기를 쳐다봤어요. 그러곤 계속 갔어요.
 
 121. KAIO: Entendi. Não dorme aí, Nilson. Leva o avião para outro aeroporto de manhã cedo e fala que foi manutenção. Eu pago o combustível, mas quero o avião longe das pessoas curiosas.
-     카이우: 알겠어요. 거기서 자지 마요, 닐송. 내일 아침 일찍 비행기를 다른 공항으로 옮기고 정비라고 말해요. 연료비는 내가 낼 테니 호기심 많은 사람들한테서 비행기를 멀리 두고 싶어요.
+     카이우: 알겠어요. 거기서 자지 마요, 니우송. 내일 아침 일찍 비행기를 다른 공항으로 옮기고 정비라고 말해요. 연료비는 내가 낼 테니 호기심 많은 사람들한테서 비행기를 멀리 두고 싶어요.
 
 122. NILSON: Combinado, chefe. E olha, quando eu passei por baixo da asa, vi um pedaço de fita colada no trem de pouso, que não era minha. Eu tirei, mas fiquei com medo.
-     닐송: 알겠어요, 사장님. 그런데 보세요, 제가 날개 밑으로 지나갈 때 착륙 장치에 제 것이 아닌 테이프 조각이 붙어 있었어요. 떼어 냈지만 무서웠어요.
+     니우송: 알겠어요, 사장님. 그런데 보세요, 제가 날개 밑으로 지나갈 때 착륙 장치에 제 것이 아닌 테이프 조각이 붙어 있었어요. 떼어 냈지만 무서웠어요.
 
 123. KAIO: Fita colada? Guarda num saquinho e não mexe mais. Isso pode ser marca de quem quer saber se o avião saiu do lugar. Me manda foto, e depois você vai dormir na casa da sua mãe.
      카이우: 붙은 테이프요? 작은 봉지에 넣어 두고 더 만지지 말아요. 비행기가 자리에서 움직였는지 알려고 한 표시일 수 있어요. 사진 보내고, 그다음엔 어머니 댁에서 자요.
 
 124. NILSON: Vou fazer isso. Olha, eu ando no mato há vinte anos e nunca fiquei com tanto medo. Mas também nunca tive um passageiro tão calmo, e isso, em parte, me dá confiança.
-     닐송: 그렇게 할게요. 저는 정글을 이십 년 다녔는데 이렇게 무서웠던 적은 없어요. 하지만 이렇게 침착한 승객도 없었고, 그게 어느 정도는 믿음을 줘요.
+     니우송: 그렇게 할게요. 저는 정글을 이십 년 다녔는데 이렇게 무서웠던 적은 없어요. 하지만 이렇게 침착한 승객도 없었고, 그게 어느 정도는 믿음을 줘요.
 
 125. KAIO: Eu não estou calmo, Nilson, eu só treinei. Boa noite. Amanhã eu te ligo cedo. E obrigado por hoje, de verdade.
-     카이우: 저는 침착한 게 아니라 훈련을 받았을 뿐이에요, 닐송. 잘 자요. 내일 일찍 전화할게요. 그리고 오늘 정말 고마웠어요.
+     카이우: 저는 침착한 게 아니라 훈련을 받았을 뿐이에요, 니우송. 잘 자요. 내일 일찍 전화할게요. 그리고 오늘 정말 고마웠어요.
 
 126. HELENA: Kaio, é a Helena, e eu estou ligando de novo porque o assunto não pode esperar até amanhã. A recepção do seu hotel antigo recebeu uma ligação de Brasília, às onze da noite de ontem, perguntando por você.
      엘레나: 카이우, 엘레나예요, 내일까지 기다릴 수 없는 일이라 다시 전화했어요. 당신의 옛 호텔 프런트가 어젯밤 열한 시에 브라질리아에서 온 전화를 받았는데, 당신을 찾았대요.
@@ -452,5 +452,5 @@
 
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 회사 이름이 매달 바뀌지만 같은 남부 억양의 우두머리, 금빛 직인이 찍힌 검은 서류철, 모든 트럭이 한 회사처럼 통일, 브라질리아에서 온 전화로 카이우의 위장 이름이 새어 나갔다는 점(내부 누설 또는 외부 감청 가능성), 닐송 비행기 착륙 장치에 붙은 낯선 테이프
+- 복선: 회사 이름이 매달 바뀌지만 같은 남부 억양의 우두머리, 금빛 직인이 찍힌 검은 서류철, 모든 트럭이 한 회사처럼 통일, 브라질리아에서 온 전화로 카이우의 위장 이름이 새어 나갔다는 점(내부 누설 또는 외부 감청 가능성), 니우송 비행기 착륙 장치에 붙은 낯선 테이프
 - 다음 화로 이어지는 끈: 엘레나가 카이우를 브라질리아로 불러들임, 허가서 담당 공무원 티앙과 접촉할 방법을 새로 설계해야 함, 서명이 장군의 것과 "맞는다"는 1차 판단(2차 실험실 분석 대기)

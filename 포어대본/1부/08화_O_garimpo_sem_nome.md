@@ -2,9 +2,9 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 마나우스 공항·호텔·아침 시장·소형 비행장, 아마존 상공, 광산 현장 · 시점/날짜: 1부 2막 중반, 일요일부터 화요일까지 사흘
-> - 등장인물: 카이우, 타데우(전화), 제 두 히우, 닐송(조종사), 엘레나(전화), 네이지 부인(전화), 광산 감독 베네(단역)
-> - 난이도: A2 · 첩보 기술: 커버스토리(história de cobertura) — 진실에 가깝고 단순하며 확인 가능한 가짜 신분을 만들어 외우고, 질문을 받아도 흔들리지 않게 연습한다 · 일상 대화 장면: 장면 4(닐송과 축구·유머 논쟁, 지역 사투리 놀림), 장면 5(어머니와 전화, 종교·음식)
-> - 말투·방언 포인트: 제 두 히우와 닐송의 마나우스 억양("égua", "mano"), 타데우의 "oxente", 엘레나의 "uai", 카이우의 "caraca", "tá ligado"
+> - 등장인물: 카이우, 타데우(전화), 제 두 히우, 니우송(조종사), 엘레나(전화), 네이지 부인(전화), 광산 감독 베네(단역)
+> - 난이도: A2 · 첩보 기술: 커버스토리(história de cobertura) — 진실에 가깝고 단순하며 확인 가능한 가짜 신분을 만들어 외우고, 질문을 받아도 흔들리지 않게 연습한다 · 일상 대화 장면: 장면 4(니우송과 축구·유머 논쟁, 지역 사투리 놀림), 장면 5(어머니와 전화, 종교·음식)
+> - 말투·방언 포인트: 제 두 히우와 니우송의 마나우스 억양("égua", "mano"), 타데우의 "oxente", 엘레나의 "uai", 카이우의 "caraca", "tá ligado"
 > - 참고: 이름 없는 광산 이야기는 허구이며, 장소와 인물은 모두 가상이다.
 
 ## 핵심 표현
@@ -137,10 +137,10 @@
      카이우: 세상에, 엄청나게 큰 놈이네요. 하지만 본론으로 가요. 티 안 나게 광산까지 가려면 어떻게 하죠?
 
 037. ZÉ: A estrada está fechada com uma cancela, então só dá para ir de avião pequeno, num campo de pouso no meio do mato. O Nilson conhece o lugar.
-     제: 길은 차단기로 막혀 있어서 작은 비행기로 숲 속 활주로에 내려야만 가. 닐송이 그 자리를 알아.
+     제: 길은 차단기로 막혀 있어서 작은 비행기로 숲 속 활주로에 내려야만 가. 니우송이 그 자리를 알아.
 
 038. KAIO: Eu já falei com o Nilson, ele disse que pode sair amanhã cedo. Mas eu preciso de uma razão para descer lá.
-     카이우: 닐송과 이미 얘기했어요. 내일 아침 일찍 출발할 수 있대요. 하지만 거기 내릴 이유가 필요해요.
+     카이우: 니우송과 이미 얘기했어요. 내일 아침 일찍 출발할 수 있대요. 하지만 거기 내릴 이유가 필요해요.
 
 039. ZÉ: A razão é a água. Quem trabalha com barco precisa saber como está o rio perto da mina. Um capataz chamado Bené vai te receber.
      제: 이유는 물이야. 배를 다루는 사람은 광산 근처 강 상태를 알아야 하거든. 베네라는 감독이 자네를 맞을 거야.
@@ -157,8 +157,8 @@
 043. ZÉ: Faz assim: fala pouco, sorri, e pergunta mais do que responde. Quem pergunta tem sempre a mão de cima.
      제: 이렇게 해. 말은 적게 하고 웃고, 대답보다 질문을 더 해. 질문하는 사람이 늘 우위에 있어.
 
-044. KAIO: Isso é bom conselho. Mais uma pergunta: quem paga o Bené? É a empresa Boa Esperança mesmo?
-     카이우: 좋은 조언이에요. 하나 더. 베네에게 월급을 주는 건 누구죠? 정말 보아 에스페란사 회사인가요?
+044. KAIO: Isso é bom conselho. Mais uma pergunta: quem paga o Bené? É a empresa Serra Dourada mesmo?
+     카이우: 좋은 조언이에요. 하나 더. 베네에게 월급을 주는 건 누구죠? 정말 세하 도우라다 회사인가요?
 
 045. ZÉ: Ele recebe em dinheiro vivo, num envelope, de um homem que vem uma vez por mês de lancha. Ninguém sabe o nome. Por isso a mina "não tem nome".
      제: 그는 한 달에 한 번 쾌속정을 타고 오는 사람에게서 봉투에 든 현금으로 받아. 아무도 이름을 몰라. 그래서 광산에 "이름이 없는" 거지.
@@ -170,51 +170,51 @@
      제: 별말씀을. 하느님과 함께 가고 투쿠마는 주머니에 넣어 가. 숲속 허기는 미리 알려 주지 않으니까.
 
 
-### 장면 4 — 마나우스, 소형 비행장 격납고, 월요일 오후 (닐송과 축구 입씨름, 비행 준비)
+### 장면 4 — 마나우스, 소형 비행장 격납고, 월요일 오후 (니우송과 축구 입씨름, 비행 준비)
 048. NILSON: Bom dia, doutor Rafael! Ou boa tarde, porque já passou do meio-dia. Eu sou o Nilson, o piloto mais bonito do norte do país.
-     닐송: 안녕하세요, 하파에우 박사님! 아니, 벌써 정오가 지났으니 안녕하세요. 저는 닐송, 북부에서 제일 잘생긴 조종사입니다.
+     니우송: 안녕하세요, 하파에우 박사님! 아니, 벌써 정오가 지났으니 안녕하세요. 저는 니우송, 북부에서 제일 잘생긴 조종사입니다.
 
 049. KAIO: Boa tarde, Nilson. Eu ouvi dizer que você também é o mais humilde, né?
-     카이우: 안녕하세요, 닐송. 가장 겸손하기도 하다고 들었어요, 맞죠?
+     카이우: 안녕하세요, 니우송. 가장 겸손하기도 하다고 들었어요, 맞죠?
 
 050. NILSON: Ha, ha! Gostei. Carioca é rápido na língua. De que time você é, aliás? Eu preciso saber antes de decolar.
-     닐송: 하하! 마음에 들어요. 리우 사람은 말이 빠르네요. 그런데 어느 팀 팬이에요? 이륙하기 전에 알아야겠어요.
+     니우송: 하하! 마음에 들어요. 리우 사람은 말이 빠르네요. 그런데 어느 팀 팬이에요? 이륙하기 전에 알아야겠어요.
 
 051. KAIO: Do Tijuca Atlético, o Azulão. Sofro desde criança, e já aprendi que torcer pra ele é um exercício de paciência.
      카이우: 치주카 아틀레치쿠, 아줄랑이에요. 어릴 때부터 고생했고, 그 팀 응원하는 건 인내심 훈련이라는 걸 배웠어요.
 
 052. NILSON: Eu sou do time da minha cidade, aquele de camisa vermelha, que perde quase todo domingo, mas a gente canta mais alto que todo mundo.
-     닐송: 저는 우리 동네 팀이에요, 빨간 셔츠 입는 팀이요. 거의 일요일마다 지지만 우리가 누구보다 크게 노래해요.
+     니우송: 저는 우리 동네 팀이에요, 빨간 셔츠 입는 팀이요. 거의 일요일마다 지지만 우리가 누구보다 크게 노래해요.
 
 053. KAIO: Então somos irmãos de sofrimento. Qual foi o último jogo que vocês ganharam?
      카이우: 그럼 우리는 고생하는 형제네요. 마지막으로 이긴 경기가 언제였어요?
 
 054. NILSON: Égua, deixa eu pensar. Foi quando o meu filho nasceu, e ele já tem seis anos. Quer dizer, eu tenho um bom motivo para ser pessimista.
-     닐송: 아이고, 생각 좀 해 볼게요. 아들이 태어났을 때였는데 걔가 벌써 여섯 살이에요. 비관적이어야 할 이유가 충분하죠.
+     니우송: 아이고, 생각 좀 해 볼게요. 아들이 태어났을 때였는데 걔가 벌써 여섯 살이에요. 비관적이어야 할 이유가 충분하죠.
 
 055. KAIO: Seis anos! Aí, sim, eu me sinto melhor. O meu time só ficou quatro anos sem ganhar nada.
      카이우: 육 년이라니! 그러니 마음이 좀 놓이네요. 우리 팀은 사 년밖에 못 이겼거든요.
 
 056. NILSON: A diferença é que vocês cariocas reclamam em voz alta e nós, os do norte, reclamamos com sorriso. É questão de educação.
-     닐송: 차이는 리우 사람들은 큰 소리로 불평하고 우리 북부 사람은 웃으면서 불평한다는 거예요. 예의의 문제죠.
+     니우송: 차이는 리우 사람들은 큰 소리로 불평하고 우리 북부 사람은 웃으면서 불평한다는 거예요. 예의의 문제죠.
 
 057. KAIO: Boa, vou usar isso com a minha mãe, que reclama sempre do goleiro. Mas voltando ao voo, o avião está pronto?
      카이우: 좋네요, 어머니께 써먹어야겠어요. 골키퍼 얘기를 늘 불평하시거든요. 하지만 비행 얘기로 돌아가서, 비행기는 준비됐어요?
 
 058. NILSON: Pronto e limpinho. Só uma pergunta: o senhor tem medo de avião pequeno? Esse aqui balança um pouco, tipo uma canoa no ar.
-     닐송: 준비됐고 깨끗해요. 한 가지만 물어볼게요. 작은 비행기 무서워하세요? 이건 조금 흔들려요, 하늘을 나는 카누 같아요.
+     니우송: 준비됐고 깨끗해요. 한 가지만 물어볼게요. 작은 비행기 무서워하세요? 이건 조금 흔들려요, 하늘을 나는 카누 같아요.
 
 059. KAIO: Um pouquinho, mas eu vou fazer de conta que estou num ônibus bem macio.
      카이우: 조금요. 하지만 아주 푹신한 버스에 탄 척할게요.
 
 060. NILSON: Assim que se fala! Põe o cinto, que a gente vai passar por cima do rio Negro, e o rio é um espetáculo.
-     닐송: 그렇게 말해야죠! 안전벨트 매요. 네그루 강 위를 지나갈 건데 강이 장관이에요.
+     니우송: 그렇게 말해야죠! 안전벨트 매요. 네그루 강 위를 지나갈 건데 강이 장관이에요.
 
 061. KAIO: Eu vou querer tirar fotos, mas não posso, né? Quando a gente tá na cobertura, foto é problema.
      카이우: 사진을 찍고 싶겠지만 안 되겠죠? 위장 신분일 때는 사진이 문제가 돼요.
 
 062. NILSON: Pode tirar da janela, como turista. O que não pode é fotografar a mina, que o capataz tem olho de gavião.
-     닐송: 창문으로 관광객처럼 찍어도 돼요. 광산만 찍으면 안 돼요. 감독은 매 눈을 가졌거든요.
+     니우송: 창문으로 관광객처럼 찍어도 돼요. 광산만 찍으면 안 돼요. 감독은 매 눈을 가졌거든요.
 
 
 ### 장면 5 — 마나우스, 호텔 앞 벤치, 월요일 밤 (어머니와 전화, 미사와 음식)
@@ -258,53 +258,53 @@
      네이지: 자야지, 묵주기도 하고 나서. 잘 먹고 몸조심해라, 아들. 크게 뽀뽀하마.
 
 
-### 장면 6 — 아마존 상공, 화요일 아침 (닐송의 비행기에서 숲의 상처를 내려다본다)
+### 장면 6 — 아마존 상공, 화요일 아침 (니우송의 비행기에서 숲의 상처를 내려다본다)
 076. NILSON: Olha para baixo, doutor Rafael. Esse rio marrom aí é o Negro? Não, o marrom é o Solimões, a gente está vendo o encontro das águas.
-     닐송: 아래를 보세요, 하파에우 박사님. 저 갈색 강이 네그루냐고요? 아니, 갈색은 솔리모이스고 지금 물이 만나는 곳을 보고 있는 거예요.
+     니우송: 아래를 보세요, 하파에우 박사님. 저 갈색 강이 네그루냐고요? 아니, 갈색은 솔리모이스고 지금 물이 만나는 곳을 보고 있는 거예요.
 
 077. KAIO: Caraca, que bonito. Uma metade escura e outra metade clara, e elas ficam lado a lado sem se misturar.
      카이우: 세상에, 아름답네요. 한쪽은 어둡고 한쪽은 밝은데 섞이지 않고 나란히 흘러요.
 
 078. NILSON: Por uns seis quilômetros, tem gente que vem de longe só para ver isso. Mas daqui a pouco eu vou te mostrar uma coisa menos bonita.
-     닐송: 육 킬로미터쯤 그래요. 이걸 보려고 멀리서 오는 사람도 있어요. 하지만 곧 덜 아름다운 걸 보여 드릴게요.
+     니우송: 육 킬로미터쯤 그래요. 이걸 보려고 멀리서 오는 사람도 있어요. 하지만 곧 덜 아름다운 걸 보여 드릴게요.
 
 079. KAIO: Você está falando do garimpo? Eu estou ouvindo o motor mudar, a gente está descendo?
      카이우: 광산 말씀이죠? 엔진 소리가 바뀌는 게 들려요. 내려가는 건가요?
 
 080. NILSON: Só um pouco, para você olhar. Está vendo aquelas manchas marrons no meio do verde? São buracos feitos por máquina, de dois ou três campos de futebol cada um.
-     닐송: 조금만 내려가요, 보시라고요. 초록 사이 갈색 얼룩 보이죠? 기계로 판 구덩이이고, 하나가 축구장 두세 개 크기예요.
+     니우송: 조금만 내려가요, 보시라고요. 초록 사이 갈색 얼룩 보이죠? 기계로 판 구덩이이고, 하나가 축구장 두세 개 크기예요.
 
 081. KAIO: Égua, parece uma ferida aberta. E a água ali embaixo, por que tem aquela cor de leite?
      카이우: 아이고, 열린 상처 같아요. 아래 물은 왜 우유 색이에요?
 
 082. NILSON: É a lama que sai do trabalho. Eles lavam a terra com água para separar o ouro, e a lama desce para o rio e mata os peixes.
-     닐송: 작업에서 나오는 진흙이에요. 금을 가르려고 흙을 물로 씻고, 진흙이 강으로 내려가 물고기를 죽여요.
+     니우송: 작업에서 나오는 진흙이에요. 금을 가르려고 흙을 물로 씻고, 진흙이 강으로 내려가 물고기를 죽여요.
 
 083. KAIO: E o mercúrio? Eu li que eles usam mercúrio para juntar as partículas de ouro.
      카이우: 수은은요? 금 입자를 모으려고 수은을 쓴다고 읽었어요.
 
 084. NILSON: Usam, sim, e isso é o pior. O mercúrio vai para o peixe, o peixe vai para o prato, e o prato é da família ribeirinha.
-     닐송: 써요, 그게 가장 나빠요. 수은이 물고기로 가고, 물고기는 접시로 가고, 접시는 강가 가족의 것이에요.
+     니우송: 써요, 그게 가장 나빠요. 수은이 물고기로 가고, 물고기는 접시로 가고, 접시는 강가 가족의 것이에요.
 
 085. KAIO: Isso é muito triste. A gente fala de papel e assinatura, mas por trás de cada alvará tem um rio doente.
      카이우: 정말 슬프네요. 우리는 서류와 서명 얘기를 하지만 허가서마다 뒤에는 병든 강이 있어요.
 
 086. NILSON: É por isso que eu gosto de ajudar vocês. Meu avô era pescador, e ele chorava quando via o rio mudar de cor.
-     닐송: 그래서 제가 당신들을 돕는 게 좋아요. 할아버지가 어부였고 강 색이 변하는 걸 보면 우셨어요.
+     니우송: 그래서 제가 당신들을 돕는 게 좋아요. 할아버지가 어부였고 강 색이 변하는 걸 보면 우셨어요.
 
 087. KAIO: Seu avô tinha razão. Quanto tempo falta para o campo de pouso?
      카이우: 할아버지 말씀이 맞아요. 활주로까지 얼마나 남았어요?
 
 088. NILSON: Uns quinze minutos. Aperta o cinto, porque o pouso lá é de terra batida e o avião pula um bocado.
-     닐송: 십오 분쯤이요. 안전벨트 꽉 매세요. 거기 착륙은 다진 흙이라 비행기가 꽤 튀어요.
+     니우송: 십오 분쯤이요. 안전벨트 꽉 매세요. 거기 착륙은 다진 흙이라 비행기가 꽤 튀어요.
 
 
 ### 장면 7 — 광산 활주로, 화요일 오전 (감독 베네와 마주해 커버스토리를 시험받는다)
 089. BENÉ: Quem é esse homem de camisa limpa? Nilson, você não me avisou que ia trazer visita. Eu não gosto de surpresa.
-     베네: 이 깨끗한 셔츠 입은 사람은 누구야? 닐송, 손님 데려온다고 말 안 했잖아. 난 깜짝 방문 싫어해.
+     베네: 이 깨끗한 셔츠 입은 사람은 누구야? 니우송, 손님 데려온다고 말 안 했잖아. 난 깜짝 방문 싫어해.
 
 090. NILSON: Calma, Bené. É o doutor Rafael, consultor de transporte de rio. Ele quer ver como está o nível da água, só isso.
-     닐송: 진정해, 베네. 하파에우 박사야, 하천 수송 컨설턴트. 수위가 어떤지 보고 싶대, 그게 다야.
+     니우송: 진정해, 베네. 하파에우 박사야, 하천 수송 컨설턴트. 수위가 어떤지 보고 싶대, 그게 다야.
 
 091. KAIO: Muito prazer, seu Bené. Eu sou o Rafael Nunes, da Logística Rio Verde, de Goiânia. Não vou atrapalhar o trabalho de ninguém.
      카이우: 반갑습니다, 베네 씨. 고이아니아 하천 물류 히우 베르지의 하파에우 누니스입니다. 누구의 작업도 방해하지 않겠습니다.
@@ -313,7 +313,7 @@
      베네: 고이아니아? 엄청 멀리서 왔네. 그런데 누가 자네를 여기 보냈지? 여기선 부름 없이는 아무도 안 와.
 
 093. KAIO: Ninguém me mandou, seu Bené. Eu estou pesquisando rotas por conta própria, e o Nilson disse que aqui o rio é fundo no inverno.
-     카이우: 아무도 안 보냈습니다, 베네 씨. 제 힘으로 경로를 조사 중인데, 닐송이 여기 강이 겨울에 깊다고 하더군요.
+     카이우: 아무도 안 보냈습니다, 베네 씨. 제 힘으로 경로를 조사 중인데, 니우송이 여기 강이 겨울에 깊다고 하더군요.
 
 094. BENÉ: Fundo é, fundo é. Mas pra quê uma empresa de Goiânia quer saber do nosso rio? Isso me cheira a coisa de governo.
      베네: 깊긴 해, 깊지. 그런데 고이아니아 회사가 우리 강을 왜 알고 싶어 해? 정부 일 냄새가 나는데.
@@ -337,10 +337,10 @@
      베네: 그럼 나를 따라와. 내 곁에 붙어 있어, 여긴 바닥에 구덩이가 있고 외지인을 싫어하는 사람도 있어.
 
 101. NILSON: Eu espero no avião, Bené. Preciso mexer no motor, que ele está fazendo um barulhinho esquisito.
-     닐송: 저는 비행기에서 기다릴게, 베네. 엔진 만져야 해, 이상한 소리가 나거든.
+     니우송: 저는 비행기에서 기다릴게, 베네. 엔진 만져야 해, 이상한 소리가 나거든.
 
 102. BENÉ: Fica à vontade, Nilson. Mas não esquece do meu pacote de café, que você prometeu da última vez.
-     베네: 편하게 있어, 닐송. 그런데 지난번에 약속한 내 커피 한 봉지 잊지 마.
+     베네: 편하게 있어, 니우송. 그런데 지난번에 약속한 내 커피 한 봉지 잊지 마.
 
 
 ### 장면 8 — 광산 현장, 화요일 정오 (이름 없는 광산에서 눈으로 증거를 모은다)
@@ -381,7 +381,7 @@
      카이우: 인내심에 감사합니다, 베네 씨. 고객이 승인하면 더 차분히 이야기하러 다시 오겠습니다.
 
 115. BENÉ: Volta, mas avisa antes pelo Nilson, que eu não gosto de visita de surpresa. E leva isso aqui: um pedaço de pirarucu seco.
-     베네: 와, 하지만 전에 닐송을 통해 알려. 깜짝 방문은 싫어. 그리고 이거 가져가, 말린 피라루쿠 한 토막이야.
+     베네: 와, 하지만 전에 니우송을 통해 알려. 깜짝 방문은 싫어. 그리고 이거 가져가, 말린 피라루쿠 한 토막이야.
 
 116. KAIO: Ah, que gentileza! Agradeço de coração. Vou comer no hotel, com farinha.
      카이우: 아, 친절하시네요! 진심으로 감사합니다. 호텔에서 파리냐와 먹을게요.
@@ -389,49 +389,49 @@
 
 ### 장면 9 — 소형 비행기 안, 화요일 오후 (비행 중 카이우가 기억한 증거를 정리한다)
 117. NILSON: E aí, doutor Rafael? O Bené te tratou bem? Eu fiquei olhando de longe e o cara sorriu duas vezes, o que é um recorde.
-     닐송: 어때요, 하파에우 박사님? 베네가 잘해 줬어요? 멀리서 보니 두 번이나 웃던데, 신기록이에요.
+     니우송: 어때요, 하파에우 박사님? 베네가 잘해 줬어요? 멀리서 보니 두 번이나 웃던데, 신기록이에요.
 
 118. KAIO: Tratou bem demais, até me deu peixe seco. Mas agora preciso escrever o que vi, antes de esquecer, enquanto o avião ainda não decolou.
      카이우: 너무 잘해 줬어요, 말린 생선까지 줬어요. 하지만 잊기 전에, 비행기가 이륙하기 전에 본 걸 적어야 해요.
 
 119. NILSON: Escreve à vontade. Eu me concentro no motor, que o barulho esquisito já passou, mas eu não confio nele.
-     닐송: 편하게 써요. 저는 엔진에 집중할게요. 이상한 소리는 지나갔지만 못 믿겠어요.
+     니우송: 편하게 써요. 저는 엔진에 집중할게요. 이상한 소리는 지나갔지만 못 믿겠어요.
 
 120. KAIO: Primeiro: trinta e dois caminhões amarelos, sem placa. Segundo: um barracão de rádio com antena de satélite, instalada num dia só.
      카이우: 첫째, 번호판 없는 노란 트럭 서른두 대. 둘째, 위성 안테나가 달린 무전기 막사, 하루 만에 설치됨.
 
 121. NILSON: Você contou os caminhões de cabeça? Égua, isso é treino de militar, hein.
-     닐송: 트럭을 머릿속으로 셌어요? 세상에, 군인 훈련 같은데요.
+     니우송: 트럭을 머릿속으로 셌어요? 세상에, 군인 훈련 같은데요.
 
 122. KAIO: Não é militar, é costume de quem está com a cabeça no lugar. Eu conto de cinco em cinco, o olho aprende rápido.
      카이우: 군인이 아니라 정신을 차리고 있는 사람의 습관이에요. 다섯씩 세요, 눈이 빨리 배워요.
 
 123. NILSON: Bacana. E o que mais você anotou? Se eu puder ajudar com alguma coisa, é só pedir.
-     닐송: 멋지네요. 또 뭘 적었어요? 제가 도울 게 있으면 말만 해요.
+     니우송: 멋지네요. 또 뭘 적었어요? 제가 도울 게 있으면 말만 해요.
 
 124. KAIO: Terceiro: o homem da lancha vem uma vez por mês, paga em dinheiro vivo, e ninguém sabe o nome. Você já cruzou com essa lancha no rio?
      카이우: 셋째, 쾌속정 남자는 한 달에 한 번 와서 현금으로 지급하고 아무도 이름을 모릅니다. 강에서 그 쾌속정을 본 적 있어요?
 
 125. NILSON: Já, uma lancha preta, sem nome no casco, só com um número pintado. Eu vi duas vezes, perto do porto de Itacoatiara.
-     닐송: 있어요. 선체에 이름 없는 검은 쾌속정인데 번호만 칠해져 있었어요. 이타코아치아라 항구 근처에서 두 번 봤어요.
+     니우송: 있어요. 선체에 이름 없는 검은 쾌속정인데 번호만 칠해져 있었어요. 이타코아치아라 항구 근처에서 두 번 봤어요.
 
 126. KAIO: Você lembra do número? Qualquer coisa ajuda, mesmo uma parte.
      카이우: 번호를 기억해요? 일부라도 도움이 돼요.
 
 127. NILSON: Lembro do começo: "AM, 07" e depois um oito. O resto estava sujo de lodo, não consegui ler.
-     닐송: 앞부분은 기억해요. "AM, 07" 그리고 팔이었어요. 나머지는 진흙으로 더러워서 못 읽었어요.
+     니우송: 앞부분은 기억해요. "AM, 07" 그리고 팔이었어요. 나머지는 진흙으로 더러워서 못 읽었어요.
 
 128. KAIO: Já ajudou muito. Eu vou passar essa pista ao Tadeu, que ele acha dono de barco até no fundo do mar.
      카이우: 이미 큰 도움이에요. 이 단서를 타데우에게 넘길게요. 그 친구는 바다 밑에 있는 배 주인도 찾아내요.
 
 129. NILSON: Esse Tadeu é pernambucano, né? Eles falam "oxente" e "visse" o tempo todo, é muito engraçado.
-     닐송: 그 타데우는 페르남부쿠 사람이죠? 계속 "oxente"와 "visse"라고 하던데, 정말 웃겨요.
+     니우송: 그 타데우는 페르남부쿠 사람이죠? 계속 "oxente"와 "visse"라고 하던데, 정말 웃겨요.
 
 130. KAIO: É ele mesmo. Mas não conta pra ninguém que eu estou rindo do sotaque dele, que eu preciso dele de bom humor.
      카이우: 맞아요. 하지만 제가 그 사람 억양을 놀린다고 아무한테도 말하지 마요. 기분 좋게 있어야 하거든요.
 
 131. NILSON: Segredo de piloto é igual segredo de padre, não sai da cabine. Bora decolar?
-     닐송: 조종사의 비밀은 신부의 비밀과 같아서 조종석 밖으로 안 나가요. 이륙할까요?
+     니우송: 조종사의 비밀은 신부의 비밀과 같아서 조종석 밖으로 안 나가요. 이륙할까요?
 
 
 ### 장면 10 — 마나우스, 호텔 방, 화요일 밤 (엘레나에게 보고하고 티앙 소식에 불안해진다)
@@ -457,7 +457,7 @@
      엘레나: 현금과 위성 안테나. 현금으로 지급하고 위성으로 통신하는 사람은 흔적을 전혀 남기고 싶지 않은 거예요.
 
 139. KAIO: Foi o que eu pensei. E tem mais: o Nilson viu a lancha duas vezes perto de Itacoatiara, com um número parcial no casco: "AM, 07, 8".
-     카이우: 저도 그렇게 생각했어요. 더 있어요. 닐송이 이타코아치아라 근처에서 쾌속정을 두 번 봤는데 선체에 일부 번호가 있었어요. "AM, 07, 8"이요.
+     카이우: 저도 그렇게 생각했어요. 더 있어요. 니우송이 이타코아치아라 근처에서 쾌속정을 두 번 봤는데 선체에 일부 번호가 있었어요. "AM, 07, 8"이요.
 
 140. HELENA: Mande isso pro Tadeu agora. Se tiver registro naval, ele acha o dono em duas horas.
      엘레나: 지금 타데우에게 보내요. 선박 등록이 있으면 두 시간 안에 주인을 찾을 거예요.

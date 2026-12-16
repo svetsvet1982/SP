@@ -79,8 +79,8 @@
 018. TERESA: Boa pergunta. Entra muito dinheiro vivo em notas pequenas, que vem de fora, em malas de mão de pessoas que parecem turistas. Sai por transferências para fornecedores de café, de azeite, de mármore, de uma dúzia de empresas que na prática não existem.
      테레자: 좋은 질문이에요. 외국에서 오는 소액권 현금이 많이 들어오는데, 관광객처럼 보이는 사람들의 손가방에 담겨 와요. 나가는 돈은 커피, 올리브유, 대리석 공급업체로 가는 송금인데, 사실상 존재하지 않는 회사 열두 곳 정도예요.
 
-019. KAIO: Café. Isso me interessa, porque a minha cobertura é de consultor de logística de café. Aquele nome, Tavares & Pontes, no sistema do Tadeu, me faz pensar: alguém aqui usa a mesma fachada, só que de verdade.
-     카이우: 커피요. 제 커버가 커피 물류 컨설턴트라서 흥미롭네요. 타데우의 시스템에 있는 타바리스 & 폰치스라는 이름을 생각하면, 여기서 누군가 같은 겉모습을 진짜로 쓰고 있다는 생각이 들어요.
+019. KAIO: Café. Isso me interessa, porque a minha cobertura é de consultor de logística de café. Aquele nome, Moreira & Pontes, no sistema do Tadeu, me faz pensar: alguém aqui usa a mesma fachada, só que de verdade.
+     카이우: 커피요. 제 커버가 커피 물류 컨설턴트라서 흥미롭네요. 타데우의 시스템에 있는 모레이라 & 폰치스라는 이름을 생각하면, 여기서 누군가 같은 겉모습을 진짜로 쓰고 있다는 생각이 들어요.
 
 020. TERESA: Há uma empresa chamada Pontes & Rocha Comércio de Cafés, registada em Setúbal, que recebe duas transferências por semana. Fiquei com a pulga atrás da orelha quando a Helena falou na sua cobertura, porque o nome é parecido demais. Não é coincidência, é gozo.
      테레자: 세투발에 등록된 폰치스 & 호샤 커피 무역이라는 회사가 있고 매주 두 번 송금을 받아요. 엘레나가 당신의 커버를 말했을 때 이름이 너무 비슷해서 찜찜했어요. 우연이 아니라 놀리는 거예요.
@@ -346,8 +346,8 @@
 105. TERESA: As ordens vinham de um número português, ligado à Casa de Câmbios Tejo Dourado. Cada mensagem tinha o horário, a descrição, e uma frase repetida: "o brasileiro de Niterói". Não dizia o nome Kaio. Dizia "o brasileiro de Niterói, consultor de café".
      테레자: 지시는 테주 도우라두 환전소와 연결된 포르투갈 번호에서 왔어요. 메시지마다 시간, 인상착의, 반복되는 문장이 있었어요. "니테로이의 브라질 사람". 카이우라는 이름은 없었고 "니테로이의 브라질 사람, 커피 컨설턴트"라고 했어요.
 
-106. KAIO: Niterói, consultor de café. Isso é a minha cobertura, inteira, até o detalhe da cidade. Só tem quatro pessoas no mundo que sabem que eu sou o Rafael Tavares de Niterói: a Helena, o Tadeu, a Camila e o Don Hernán.
-     카이우: 니테로이, 커피 컨설턴트. 그건 제 커버예요, 도시 세부까지 통째로요. 제가 니테로이의 라파엘 타바리스라는 걸 아는 사람은 세상에 넷뿐이에요. 엘레나, 타데우, 카밀라, 돈 에르난.
+106. KAIO: Niterói, consultor de café. Isso é a minha cobertura, inteira, até o detalhe da cidade. Só tem quatro pessoas no mundo que sabem que eu sou o Caio Moreira de Niterói: a Helena, o Tadeu, a Camila e o Don Hernán.
+     카이우: 니테로이, 커피 컨설턴트. 그건 제 커버예요, 도시 세부까지 통째로요. 제가 니테로이의 카이우 모레이라라는 걸 아는 사람은 세상에 넷뿐이에요. 엘레나, 타데우, 카밀라, 돈 에르난.
 
 107. TERESA: E a quinta pessoa sou eu, desde que a Helena me contou. Mas isso não me torna suspeita, e eu espero que não me tornes suspeita por ter sido informada. Eu fui informada ontem, e o Gilberto foi contratado há quatro dias.
      테레자: 그리고 다섯 번째 사람은 저예요, 엘레나가 말해 준 뒤로요. 하지만 그게 저를 용의자로 만들진 않고, 제가 알게 됐다는 이유로 저를 의심하지 않길 바라요. 저는 어제 들었고 질베르투는 나흘 전에 고용됐어요.
@@ -355,8 +355,8 @@
 108. KAIO: Quatro dias atrás, eu estava em Santa Cruz, falando com o piloto. Isso significa que a informação saiu antes de eu sair da Bolívia. E ela saiu de alguém que sabia do meu nome falso e do meu itinerário previsto.
      카이우: 나흘 전에 저는 산타크루스에서 조종사와 얘기하고 있었어요. 제가 볼리비아를 떠나기 전에 정보가 나갔다는 뜻이에요. 그리고 제 가짜 이름과 예정 일정을 아는 사람에게서 나갔어요.
 
-109. TERESA: Concordo. Quem sabia? Pensa devagar, sem pressa. Quem te viu a assinar um papel como Rafael Tavares? Quem recebeu o teu bilhete de avião para Lisboa, e quando?
-     테레자: 동의해요. 누가 알았나요? 천천히 생각해요, 서두르지 말고요. 라파엘 타바리스로 서명하는 걸 누가 봤나요? 리스본행 비행기 표를 누가 받았고 언제였나요?
+109. TERESA: Concordo. Quem sabia? Pensa devagar, sem pressa. Quem te viu a assinar um papel como Caio Moreira? Quem recebeu o teu bilhete de avião para Lisboa, e quando?
+     테레자: 동의해요. 누가 알았나요? 천천히 생각해요, 서두르지 말고요. 카이우 모레이라로 서명하는 걸 누가 봤나요? 리스본행 비행기 표를 누가 받았고 언제였나요?
 
 110. KAIO: O bilhete foi emitido ontem pela Helena, por um sistema do governo. O Don Hernán sabia da cobertura, mas não do bilhete. A Camila sabia da cobertura, e por ela saber do Wilmer, ela sabia do meu movimento no sul. Mas ela não sabia de Lisboa.
      카이우: 표는 어제 엘레나 박사님이 정부 시스템으로 발급했어요. 돈 에르난은 커버는 알았지만 표는 몰랐고요. 카밀라는 커버를 알았고 윌메르를 알아서 남쪽에서의 제 움직임을 알았지만 리스본은 몰랐어요.

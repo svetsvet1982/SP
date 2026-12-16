@@ -3,7 +3,7 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 파라 주 산타렝 항구, 강 위의 배, 선착장 근처 식당 · 시점/날짜: 2부 4화, 이른 아침부터 새벽까지 이어지는 하루(벨렝에서 베투 선장을 처음 만난 뒤 며칠 후)
 > - 등장인물: KAIO, SIMONE PRADO(연방경찰 연락관, 40세), CAPITÃO BETO(배 선장, 52세), HELENA, TADEU, DONA NEIDE, 단역 DEUSDETE(항만 서류 담당, 63세), GILSON(상자를 가지러 오는 중개인, 단역)
-> - 난이도: A2+ · 첩보 기술: 서류 위조 판별 — 선적 서류의 숫자·날짜·도장·무게가 서로 맞는지 대조해 가짜를 찾아내는 기본 점검법 · 일상 대화 장면: 장면 3(카이우와 어머니의 전화, 축구·종교·음식), 장면 7(식당 저녁, 구어체 리듬과 지역 음식 놀림)
+> - 난이도: A2+ · 첩보 기술: 증거 보관 기록(cadeia de custódia) — 서류·사진을 발견 상태 그대로 찍고 라벨·서명·인계 시각을 적어 누가 언제 만졌는지 끊김 없이 남기는 방법 ·날짜·도장·무게가 서로 맞는지 대조해 가짜를 찾아내는 기본 점검법 · 일상 대화 장면: 장면 3(카이우와 어머니의 전화, 축구·종교·음식), 장면 7(식당 저녁, 구어체 리듬과 지역 음식 놀림)
 > - 말투·방언 포인트: 카이우는 리우식(caraca, pô, tá ligado), 엘레나는 미나스식(uai, trem), 타데우는 페르남부쿠식(oxente, visse?), 베투 선장은 파라 강변 사람의 느긋한 말투(égua 정도의 약한 지역색, 대사는 표준 PT-BR)
 
 ## 핵심 표현
@@ -14,10 +14,10 @@
 - **peso declarado** — 서류에 적힌 무게
 - **calado** — 배가 물에 잠기는 깊이(흘수)
 - **a olho nu** — 도구 없이 맨눈으로
-- **estar na cara** — 뻔히 보이다, 너무 분명하다
-- **por baixo do pano** — 몰래, 뒷거래로
+- **cadeia de custódia** — 증거 보관 사슬(누가 언제 만졌는지의 기록)
+- **passagem de mão** — 증거를 넘겨주는 인계
 - **fazer vista grossa** — 알면서 모른 척 눈감아 주다
-- **de última hora** — 마지막 순간에, 갑자기
+- **lacrar** — 봉인하다
 - **puxar assunto** — 말을 걸어 대화를 시작하다
 - **dar um jeito** — 어떻게든 방법을 찾다
 - **tá ligado** — (구어) 알지? 알겠지?
@@ -139,7 +139,7 @@
      카이우: 뽀뽀요, 엄마. 먹을게요, 약속해요. 안녕히 계세요.
 
 
-### 장면 4 — 선착장 옆 사무실, 오후 (엘레나와 타데우가 화상으로 합류하고 서류를 함께 본다)
+### 장면 4 — 선착장 옆 사무실, 오후 (엘레나와 타데우가 화상으로 합류해 증거를 어떻게 다룰지 정한다)
 037. HELENA: Kaio, boa tarde. Estou com o Tadeu aqui na tela. Uai, a imagem está cortando um pouco, mas eu consigo ouvir você. Pode começar.
      엘레나: 카이우, 안녕하세요. 타데우도 화면에 같이 있어요. 아이고, 화면이 조금 끊기지만 당신 소리는 들려요. 시작해요.
 
@@ -149,295 +149,302 @@
 039. KAIO: Fica à vontade, Tadeu. Eu tenho uma pilha de papéis aqui: a nota fiscal da carga, o conhecimento de embarque e uma lista de volumes. Tudo no nome de uma empresa chamada Agrícola Três Rios.
      카이우: 편하게 해요, 타데우. 여기 서류 더미가 있어요. 짐의 세금계산서, 선적 증서, 그리고 화물 목록이에요. 전부 아그리콜라 트레스 히우스라는 회사 이름으로 돼 있고요.
 
-040. HELENA: Essa empresa existe? Eu pedi pro Tadeu procurar o registro dela hoje de manhã, mas eu quero ouvir primeiro a sua impressão do papel, Kaio. Antes dos dados, o olho.
-     엘레나: 그 회사가 실제로 있나요? 오늘 아침 타데우한테 등록 정보를 찾아보라고 했지만, 먼저 서류에 대한 카이우의 인상을 듣고 싶어요. 데이터 전에 눈이 먼저예요.
+040. HELENA: Antes de qualquer análise, Kaio, eu quero falar de uma coisa chata e muito importante: como esses papéis vão ser guardados. Um papel bom que foi mal guardado não serve de prova na frente de um juiz.
+     엘레나: 분석에 앞서, 카이우, 지루하지만 아주 중요한 얘기를 할게요. 이 서류들을 어떻게 보관하느냐예요. 잘 못 보관한 좋은 서류는 판사 앞에서 증거가 못 돼요.
 
-041. KAIO: Primeira impressão: o papel parece verdadeiro. Timbre, assinatura, carimbo, tudo no lugar. Se eu fosse um fiscal com pressa, eu assinava embaixo e ia tomar café.
-     카이우: 첫인상은 서류가 진짜처럼 보인다는 거예요. 상단 로고, 서명, 도장, 전부 제자리에 있어요. 제가 바쁜 검사관이라면 서명하고 커피나 마시러 갔을 거예요.
+041. KAIO: Entendi. Então não adianta eu achar o papel esquisito se depois alguém disser que eu rabisquei, troquei ou perdi uma folha. É isso que a senhora chama de cadeia de custódia?
+     카이우: 알겠어요. 그러니까 서류가 이상하다고 제가 생각해도, 나중에 누가 제가 낙서했거나 바꿨거나 한 장을 잃어버렸다고 하면 소용없다는 거죠. 그걸 보관 이력, 즉 증거 보관 사슬이라고 하나요?
 
-042. HELENA: Pois é, trem bem-feito engana mesmo. Por isso a gente não confia só no que parece certo. Eu quero que você faça a conferência em ordem: primeiro os números, depois as datas, depois o carimbo. Pode ser?
-     엘레나: 그렇죠, 잘 만든 건 속이니까요. 그래서 맞아 보이는 것만 믿지 않아요. 순서대로 대조하세요. 먼저 숫자, 다음 날짜, 그다음 도장. 괜찮죠?
+042. HELENA: Isso mesmo. A regra é simples: cada vez que um papel muda de mão, alguém escreve quem entregou, quem recebeu, que dia, que hora e em que lugar. Se tiver um buraco nessa história, o advogado de defesa entra por ele.
+     엘레나: 맞아요. 규칙은 간단해요. 서류가 손을 옮길 때마다 누가 줬고 누가 받았고 며칠 몇 시에 어디서였는지 적는 거예요. 그 기록에 구멍이 있으면 피고 측 변호사가 거기로 들어와요.
 
-043. KAIO: Pode ser. Vou ler em voz alta pra vocês me ajudarem. Nota fiscal número zero zero quatro dois um sete, emitida dia doze, peso declarado de duas mil e quinhentas toneladas.
-     카이우: 좋아요. 소리 내어 읽을 테니 도와주세요. 세금계산서 번호 004217, 발행일 십이 일, 신고된 무게는 이천오백 톤이에요.
+043. TADEU: E tem uma ordem, visse? Primeiro a gente fotografa o papel do jeito que ele foi achado, com a data e a hora aparecendo na foto. Depois eu gero um código de cada imagem, e o código nunca mais pode mudar.
+     타데우: 그리고 순서가 있어요, 알죠? 먼저 서류를 발견된 그대로 날짜와 시간이 보이게 사진으로 찍어요. 그다음 제가 사진마다 코드를 만드는데, 그 코드는 다시는 바뀌면 안 돼요.
 
-044. TADEU: Duas mil e quinhentas toneladas? Kaio, isso é um navio inteiro. Deve ser quilos, né? Oxente, alguém digitou errado, ou então a pessoa que fez o papel não entende nada de carga.
-     타데우: 이천오백 톤이요? 카이우, 그건 배 한 척 전체잖아요. 킬로일 거예요, 맞죠? 이런, 누가 잘못 쳤거나, 서류 만든 사람이 화물을 전혀 모르는 거네요.
+044. KAIO: Então eu fotografo sem mexer em nada. Eu li a nota fiscal número zero zero quatro dois um sete, emitida no dia doze, com peso declarado de duas mil e quinhentas toneladas. Eu só descrevo o que está escrito, sem opinar?
+     카이우: 그럼 아무것도 건드리지 않고 찍는 거군요. 세금계산서 번호는 004217, 발행일은 십이 일, 신고된 무게는 이천오백 톤이에요. 제 의견 없이 적힌 그대로만 설명하면 되나요?
 
-045. KAIO: Foi o que eu pensei. Mas repare: o resto do papel usa quilos, só esse campo usa toneladas. Quem copia de um modelo verdadeiro erra assim, porque troca uma parte e esquece da outra.
-     카이우: 저도 그렇게 생각했어요. 그런데 보세요, 나머지 서류는 킬로를 쓰는데 이 칸만 톤을 써요. 진짜 양식에서 베끼는 사람이 이렇게 틀려요. 한 부분만 바꾸고 다른 걸 잊는 거죠.
+045. HELENA: Exatamente. Anote o que você vê, e deixe a interpretação para o relatório. Se você escrever "isso é falso" no meio da lista, a defesa diz que você já chegou com a ideia pronta.
+     엘레나: 정확해요. 보이는 걸 적고 해석은 보고서로 미루세요. 목록 한가운데에 "이건 가짜다"라고 쓰면 변호인이 당신이 결론을 정해 놓고 왔다고 말할 거예요.
 
-046. HELENA: Anota isso como primeiro indício, mas só indício. Um erro de digitação também pode ser inocente. O que eu quero é um conjunto de pequenas coisas que não batem, entendeu?
-     엘레나: 첫 번째 징후로 적어 두되 징후일 뿐이에요. 오타도 순진한 실수일 수 있으니까요. 제가 원하는 건 서로 맞지 않는 작은 것들의 묶음이에요, 이해했죠?
+046. TADEU: Outra coisa: nada de grampo, clipe ou caneta em cima do original. Eu quero cada folha num saco plástico transparente, com uma etiqueta numerada, e a etiqueta tem que bater com a sua lista.
+     타데우: 또 하나, 원본에 스테이플러, 클립, 펜 자국은 절대 안 돼요. 서류마다 투명 비닐봉투에 넣고 번호 라벨을 붙이는데 라벨이 목록과 맞아야 해요.
 
-047. TADEU: E o papel em si, Kaio? Se a nota é de uma empresa grande, ela devia vir em papel de gráfica, e não em papel de impressora de escritório.
-     타데우: 그리고 종이 자체는요, 카이우? 큰 회사의 영수증이라면 사무실 프린터 용지가 아니라 인쇄소 용지로 나와야 해요.
+047. KAIO: Perfeito. Aqui eu só tenho cópias coloridas que o Capitão trouxe, os originais estão com o escritório da empresa. Cópia também precisa de registro, ou só o original?
+     카이우: 알겠어요. 여기엔 선장이 가져온 컬러 사본밖에 없고 원본은 회사 사무실에 있어요. 사본도 기록이 필요한가요, 아니면 원본만요?
 
-048. KAIO: Boa pergunta. O papel é fino e brilhante demais, parece papel comum. E o timbre está borrado nas bordas, como se alguém tivesse fotografado a nota verdadeira e impresso de novo.
-     카이우: 좋은 질문이에요. 종이가 너무 얇고 번들거려서 평범한 용지 같아요. 로고도 가장자리가 번졌고요, 누가 진짜 영수증을 사진 찍어 다시 인쇄한 것처럼요.
+048. HELENA: A cópia também. Escreva de onde ela veio, quem a trouxe e em que condições. Se a gente não explica de onde o papel saiu, ele vira só um pedaço de papel bonito, e o Beto pode ter problemas sem merecer.
+     엘레나: 사본도요. 어디서 왔고 누가 가져왔고 어떤 상태였는지 적어요. 서류가 어디서 나왔는지 설명하지 못하면 예쁜 종잇조각이 될 뿐이고, 베투는 억울하게 곤란해질 수 있어요.
 
-049. KAIO: Entendi, chefe. Vou procurar mais. Vou ficar com esses papéis até o fim da tarde, e quando eu terminar, eu mando uma lista com tudo que não bate.
-     카이우: 알겠습니다, 상관님. 더 찾아볼게요. 오후 끝까지 이 서류들을 붙들고 있다가, 끝나면 맞지 않는 모든 것의 목록을 보낼게요.
+049. KAIO: Entendi, chefe. Vou preparar a primeira folha de registro agora e, quando terminar, eu mando uma foto dela. Hoje à tarde a delegada vai me apresentar o homem dos papéis do porto.
+     카이우: 알겠습니다, 상관님. 지금 첫 기록지를 만들고 끝나면 사진을 보낼게요. 오늘 오후에 경감님이 항구 서류 담당자를 소개해 주기로 했어요.
 
-
-### 장면 5 — 항만 사무소, 오후 (서류 담당자 제우지치의 도움으로 위조 점검을 실제로 해 본다)
+### 장면 5 — 항만 사무소, 오후 (서류 담당자 제우지치와 시모니 앞에서 증거 보관 기록지를 쓴다)
 050. SIMONE: Kaio, este é o senhor Deusdete, que cuida dos papéis de embarque aqui no porto há trinta anos. Ele concordou em olhar a nota com a gente, sem fazer perguntas.
      시모니: 카이우, 이분은 이곳 항구에서 삼십 년째 선적 서류를 맡고 계신 제우지치 씨예요. 질문 없이 우리와 함께 이 서류를 봐 주기로 하셨어요.
 
-051. DEUSDETE: Boa tarde, rapaz. Eu faço vista grossa pra muita coisa pequena, mas pra papel falso eu tenho olho de águia. Me dá essa nota aí e uma lupa, que eu mostro como se faz.
-     제우지치: 안녕하시오, 젊은이. 작은 일엔 눈감아 주는 편이지만 가짜 서류에는 매의 눈이라오. 그 서류하고 돋보기를 주시오, 어떻게 하는지 보여 주지.
+051. DEUSDETE: Boa tarde, rapaz. Eu faço vista grossa pra muita coisa pequena, mas pra papel de porto eu tenho olho de águia. Já dei uma olhada nessa nota hoje cedo, e posso dizer que tem coisa que não bate.
+     제우지치: 안녕하시오, 젊은이. 작은 일엔 눈감아 주는 편이지만 항구 서류에는 매의 눈이라오. 오늘 아침 이 영수증을 한번 봤는데 안 맞는 게 있다고 말할 수 있소.
 
-052. KAIO: Aqui está, seu Deusdete. A primeira coisa que eu notei foi a unidade de peso errada, mas o senhor deve ter um método mais antigo e mais esperto que o meu.
-     카이우: 여기 있습니다, 제우지치 씨. 제가 처음 눈치챈 건 무게 단위가 틀렸다는 건데, 선생님은 더 오래되고 더 영리한 방법이 있으실 것 같네요.
+052. KAIO: O senhor me conta o que viu, seu Deusdete, mas devagar, que a delegada vai anotar na folha de registro. O que o senhor achou não vale nada se ninguém escrever quem falou, onde e quando.
+     카이우: 뭘 보셨는지 말씀해 주세요, 제우지치 씨, 다만 천천히요. 경감님이 기록지에 적을 거예요. 누가 어디서 언제 말했는지 적지 않으면 찾아내신 것도 소용이 없어요.
 
-053. DEUSDETE: Método esperto é só paciência. Primeiro: a numeração. Nota verdadeira sai em sequência. Se hoje é a número quatro dois um sete, a de ontem tem que ser quatro dois um seis ou perto disso, e a firma emite umas cinco por dia, não mil.
-     제우지치: 영리한 방법이란 건 인내일 뿐이오. 첫째, 번호. 진짜 영수증은 순서대로 나오지. 오늘이 4217번이면 어제는 4216번이나 그 근처여야 하고, 회사가 하루에 오 장 정도 내지 천 장은 안 내거든.
+053. DEUSDETE: Ora, que burocracia! Mas tá bom. A data da nota é doze, e o conhecimento de embarque diz que a carga foi recebida no porto dia dez. A nota nasceu depois da carga. Isso não bate, e o selo parece liso, impresso.
+     제우지치: 허, 무슨 관료주의람! 하지만 좋소. 영수증 날짜는 십이 일인데 선적 증서에는 짐이 십 일에 항구에서 접수됐다고 되어 있소. 영수증이 짐보다 나중에 생긴 거요. 안 맞고, 도장도 매끈해서 인쇄한 것 같소.
 
-054. SIMONE: Eu posso pedir pra Receita estadual confirmar a sequência dessa empresa, é só uma ligação. Se o número 4217 for de outro cliente, a gente já tem a prova.
-     시모니: 주 세무서에 그 회사의 번호 순서를 확인해 달라고 할 수 있어요, 전화 한 통이면 돼요. 4217번이 다른 고객 것이면 곧바로 증거가 되죠.
+054. SIMONE: Anotado: "Declaração verbal do senhor Deusdete, no escritório do porto, hoje, às quinze horas e dez minutos." Seu Deusdete, o senhor prefere que o seu nome conste ou que a gente escreva "funcionário do porto"?
+     시모니: 기록했어요. "제우지치 씨의 구두 진술, 오늘 항구 사무소, 15시 10분." 제우지치 씨, 성함이 기록에 들어가는 게 좋으세요, 아니면 "항구 직원"이라고 쓸까요?
 
-055. DEUSDETE: Segundo: a data. Veja aqui, a nota diz doze, mas o conhecimento de embarque diz que a carga foi recebida no porto dia dez. Como uma carga chega no porto antes de a nota existir? Isso não bate.
-     제우지치: 둘째, 날짜. 여기 보시오, 영수증은 십이 일인데 선적 증서에는 짐이 십 일에 항구에서 접수됐다고 나와 있소. 서류가 생기기도 전에 짐이 어떻게 항구에 도착한단 말이오? 이건 맞지 않아요.
+055. DEUSDETE: Escreve "funcionário do porto", pelo amor de Deus, que eu quero me aposentar em paz. Mas eu assino embaixo que isso foi dito, desde que a folha fique trancada e só a senhora abra.
+     제우지치: "항구 직원"이라고 쓰시오, 제발. 평화롭게 은퇴하고 싶으니. 하지만 이 말을 했다는 것엔 서명하겠소, 단 이 기록지는 잠가 두고 경감님만 열어야 하오.
 
-056. KAIO: Caraca, eu li as duas datas e nem reparei na diferença. O senhor tem razão, o papel de embarque é anterior à nota que supostamente descreve a carga.
-     카이우: 세상에, 두 날짜를 다 읽고도 차이를 못 봤네요. 맞는 말씀이세요. 선적 서류가 그 짐을 설명한다는 영수증보다 먼저예요.
+056. SIMONE: Combinado. Eu guardo no cofre da delegacia, e o livro de entrada e saída registra todo mundo que abrir. Kaio, agora a nota: você coloca a cópia no saco, escreve a etiqueta e eu confiro.
+     시모니: 좋아요. 경찰서 금고에 보관하고 출입 장부에 여는 사람을 전부 적을 거예요. 카이우, 이제 영수증이에요. 사본을 봉투에 넣고 라벨을 쓰면 제가 확인할게요.
 
-057. DEUSDETE: Terceiro: o carimbo. Passa o dedo de leve. O carimbo de borracha de verdade deixa um relevo bem pequeno no papel, dá pra sentir. Esse aqui está liso, foi impresso junto com o texto, é só um desenho.
-     제우지치: 셋째, 도장. 손가락으로 살짝 쓸어 보시오. 진짜 고무도장은 종이에 아주 작은 요철을 남기니까 느낄 수 있지. 이건 매끈해, 글자랑 같이 인쇄됐고 그냥 그림일 뿐이오.
+057. KAIO: Etiqueta número um: nota fiscal zero zero quatro dois um sete, cópia colorida, recebida do Capitão Beto, no porto de Santarém, às quinze e vinte. Estado: dobrada ao meio, mancha de café no canto, sem rasuras.
+     카이우: 라벨 1번. 세금계산서 004217, 컬러 사본, 산타렝 항구에서 베투 선장에게 받음, 15시 20분. 상태는 반으로 접힘, 모서리에 커피 얼룩, 지운 자국 없음.
 
-058. KAIO: É verdade, eu não sinto nada. Parece que alguém copiou o carimbo de outra nota e colou. A olho nu, é perfeito, mas debaixo da lupa dá pra ver os pontinhos da impressora.
-     카이우: 정말이네요, 아무 느낌이 없어요. 누가 다른 영수증의 도장을 복사해서 붙인 것 같아요. 맨눈으로는 완벽한데 돋보기로 보면 프린터의 작은 점들이 보여요.
+058. SIMONE: Bom. Agora a fotografia: papel em cima da mesa branca, régua do lado para mostrar o tamanho, e a data do celular aparecendo no canto. Eu fico olhando para garantir que ninguém mexa em nada.
+     시모니: 좋아요. 이제 사진이에요. 흰 탁자 위에 서류를 놓고 크기를 보이게 옆에 자를 두고 모서리에 휴대전화 날짜가 보이게 해요. 아무도 손대지 않게 제가 지켜볼게요.
 
-059. DEUSDETE: Quarto, e o mais importante: o peso. Papel aceita qualquer número, mas a água não mente. Se a nota diz duas mil e quinhentas toneladas, ou melhor, quilos, o barco tem que afundar na água exatamente aquilo.
-     제우지치: 넷째, 그리고 가장 중요한 것, 무게. 종이는 아무 숫자나 받아 주지만 물은 거짓말을 못 하오. 영수증이 이천오백 톤, 아니 킬로라고 하면 배는 정확히 그만큼 물에 가라앉아야 하지.
+059. KAIO: Foto um, dois, três, frente e verso. Pronto, vou mandar para o Tadeu pelo canal seguro. Tadeu, você recebeu? Confere se o código da imagem bate com o que eu vou escrever na folha.
+     카이우: 사진 1, 2, 3, 앞면과 뒷면입니다. 이제 안전 채널로 타데우에게 보낼게요. 타데우, 받았어요? 이미지 코드가 제가 기록지에 쓸 것과 맞는지 확인해 줘요.
 
-060. SIMONE: O calado do barco. O Beto comentou isso comigo. Ele disse que a carga está muito mais pesada do que o papel diz, porque o barco está baixo demais na água.
-     시모니: 배의 흘수 말이군요. 베투가 저한테 그 얘길 했어요. 짐이 서류보다 훨씬 무겁다고요. 배가 물에 너무 낮게 앉아 있대요.
+060. TADEU: Recebi as três, visse? O código está aqui na tela, e eu escrevi no meu registro a hora em que cheguei. Quando a Simone assinar a folha, a gente tem três cópias do mesmo caminho: a sua, a dela e a minha.
+     타데우: 세 장 다 받았어요, 알죠? 코드가 화면에 있고 제 기록에는 받은 시간을 적었어요. 시모니가 기록지에 서명하면 같은 경로의 기록이 세 부가 돼요. 당신 것, 시모니 것, 제 것이요.
 
-061. KAIO: Então a nota diz duas mil e quinhentas unidades de quilo, e o barco diz muito mais. Já são quatro coisas que não batem, seu Deusdete. Eu agradeço muito pela aula.
-     카이우: 그러니까 영수증은 이천오백 킬로라는데 배는 훨씬 더 많다고 말하는 거네요. 벌써 맞지 않는 게 네 가지예요, 제우지치 씨. 수업 정말 감사합니다.
+061. SIMONE: Agora o último ponto, o mais importante: a passagem de mão. Kaio, você me entrega a cópia no saco lacrado, eu assino que recebi, e a partir daqui ela é minha responsabilidade, não mais sua.
+     시모니: 이제 마지막이자 가장 중요한 점, 인계예요. 카이우, 봉인된 봉투에 든 사본을 제게 주면 제가 받았다고 서명하고, 이 순간부터 책임은 당신이 아닌 제게 있어요.
 
-062. DEUSDETE: Não foi nada. Só não me cita pra ninguém, que eu quero me aposentar em paz. Mas se um dia o senhor encontrar o sujeito que fez esse papel, diz pra ele que a minha lupa mandou lembranças.
-     제우지치: 별것 아니오. 다만 아무한테도 내 이름은 대지 마시오, 평화롭게 은퇴하고 싶으니. 하지만 언젠가 이 서류 만든 작자를 만나거든 내 돋보기가 안부를 전한다고 해 주시오.
+062. KAIO: Entregue, delegada. Dia, hora e lugar escritos, a minha assinatura e a sua lado a lado. Se um dia um juiz perguntar quem tocou nesse papel, a resposta cabe numa linha, e eu durmo tranquilo.
+     카이우: 인계했어요, 경감님. 날짜, 시간, 장소를 적고 제 서명과 경감님 서명이 나란히 있어요. 언젠가 판사가 이 서류를 누가 만졌느냐고 물으면 답이 한 줄에 들어가고, 저는 마음 편히 자요.
 
+063. DEUSDETE: Se o senhor me deixar dar um palpite, rapaz: o barco do Beto está baixo demais na água para o peso que o papel diz. Papel aceita qualquer número, mas a água não mente. Fala com ele sobre isso.
+     제우지치: 한마디 해도 된다면, 젊은이. 베투의 배가 서류가 말하는 무게에 비해 물에 너무 낮게 앉아 있소. 종이는 아무 숫자나 받지만 물은 거짓말을 못 하지. 그 얘길 그에게 해 보시오.
+
+064. SIMONE: O Beto já me falou do calado, e é por isso que eu quero fotografar a linha d'água amanhã, com data e hora, também anotada. Quatro coisas não batem, e a gente vai guardar cada uma do jeito certo.
+     시모니: 베투가 흘수 얘기를 이미 했어요, 그래서 내일 수면선도 날짜와 시간을 넣어 찍고 기록해 둘 거예요. 안 맞는 게 네 가지고 우리는 하나하나 제대로 보관할 거예요.
+
+065. KAIO: Obrigado, seu Deusdete. Só não vou citar o senhor pra ninguém, esse é o nosso trato. E se um dia eu encontrar quem fez esse papel, eu digo que a sua lupa mandou lembranças.
+     카이우: 감사합니다, 제우지치 씨. 아무에게도 성함은 대지 않겠습니다, 그게 우리 약속이에요. 언젠가 이 서류를 만든 사람을 만나면 선생님의 돋보기가 안부를 전한다고 말할게요.
 
 ### 장면 6 — 도나 카실다 호 갑판, 늦은 오후 (베투가 배의 물 깊이로 화물 무게를 보여 준다)
-063. CAPITÃO BETO: Olha aqui, rapaz. Está vendo essa linha pintada de branco no casco? É a linha de carga. Quando o barco está vazio, a água fica lá embaixo. Quando está cheio, a água sobe até aqui.
+066. CAPITÃO BETO: Olha aqui, rapaz. Está vendo essa linha pintada de branco no casco? É a linha de carga. Quando o barco está vazio, a água fica lá embaixo. Quando está cheio, a água sobe até aqui.
      베투 선장: 여기 보게, 젊은이. 선체에 하얗게 칠한 이 선이 보이지? 적재선이야. 배가 비었을 땐 물이 저 아래에 있고, 가득 차면 여기까지 올라와.
 
-064. KAIO: Estou vendo, Capitão. E hoje a água está quase passando da linha. Isso quer dizer que a carga está pesando perto do limite do barco.
+067. KAIO: Estou vendo, Capitão. E hoje a água está quase passando da linha. Isso quer dizer que a carga está pesando perto do limite do barco.
      카이우: 보여요, 선장님. 오늘은 물이 선을 거의 넘고 있네요. 짐이 배의 한계에 가깝게 무겁다는 뜻이죠.
 
-065. CAPITÃO BETO: Exatamente. Eu carreguei vinte caixas ontem. Pelo papel, elas pesariam umas quatro toneladas todas juntas. Mas esse barco está carregando mais de vinte. Cada caixa tem mais de uma tonelada, e isso não é peça de trator.
+068. CAPITÃO BETO: Exatamente. Eu carreguei vinte caixas ontem. Pelo papel, elas pesariam umas quatro toneladas todas juntas. Mas esse barco está carregando mais de vinte. Cada caixa tem mais de uma tonelada, e isso não é peça de trator.
      베투 선장: 정확해. 어제 상자 스무 개를 실었지. 서류대로면 전부 합쳐서 사 톤쯤일 텐데, 이 배는 이십 톤이 넘게 싣고 있어. 한 상자가 일 톤이 넘는다는 거고, 그건 트랙터 부품이 아니야.
 
-066. KAIO: Mais de uma tonelada por caixa. O que pesa tanto e ainda faz zumbido? Aparelho de grande porte, bateria, transformador? Ou talvez metal bruto pra guardar o ouro que vai descer.
+069. KAIO: Mais de uma tonelada por caixa. O que pesa tanto e ainda faz zumbido? Aparelho de grande porte, bateria, transformador? Ou talvez metal bruto pra guardar o ouro que vai descer.
      카이우: 상자당 일 톤이 넘는다고요. 그렇게 무거우면서 윙윙거리는 건 뭘까요? 대형 기계, 배터리, 변압기? 아니면 내려갈 금을 담을 금속 재료일지도 모르죠.
 
-067. CAPITÃO BETO: Eu já pensei nisso. Mas olha: as caixas têm uma tomada de cobre na lateral, coberta com tinta. Quando eu raspei um pedacinho, vi um fio grosso. Aquilo é pra ligar em gerador, e gerador só liga em lugar sem energia.
+070. CAPITÃO BETO: Eu já pensei nisso. Mas olha: as caixas têm uma tomada de cobre na lateral, coberta com tinta. Quando eu raspei um pedacinho, vi um fio grosso. Aquilo é pra ligar em gerador, e gerador só liga em lugar sem energia.
      베투 선장: 나도 그 생각을 했어. 근데 보게, 상자 옆면에 페인트로 덮은 구리 콘센트가 있어. 조금 긁어 보니 굵은 전선이 보이더군. 발전기에 연결하는 용도인데, 발전기는 전기 없는 곳에서만 쓰지.
 
-068. KAIO: Ou seja, essas caixas vão pra um lugar sem eletricidade, ou seja, pra dentro da mata. Equipamento pesado, ligado a gerador, escondido em caixa de peça agrícola. Está na cara que não é trator.
+071. KAIO: Ou seja, essas caixas vão pra um lugar sem eletricidade, ou seja, pra dentro da mata. Equipamento pesado, ligado a gerador, escondido em caixa de peça agrícola. Está na cara que não é trator.
      카이우: 그러니까 그 상자들은 전기 없는 곳, 숲속으로 가는 거예요. 발전기에 연결된 무거운 장비를 농기계 부품 상자에 숨긴 거죠. 트랙터가 아니라는 게 뻔히 보여요.
 
-069. CAPITÃO BETO: E tem mais. O cliente me deu uma instrução esquisita: pra eu desligar o rastreador do barco entre a curva do Igarapé Fundo e a ilha Grande. Eu perguntei por quê, e ele disse que o sinal lá é ruim e dá alarme falso.
+072. CAPITÃO BETO: E tem mais. O cliente me deu uma instrução esquisita: pra eu desligar o rastreador do barco entre a curva do Igarapé Fundo e a ilha Grande. Eu perguntei por quê, e ele disse que o sinal lá é ruim e dá alarme falso.
      베투 선장: 더 있어. 고객이 이상한 지시를 했어. 이가라페 푼두 굽이와 일랴 그란지 사이에서는 배의 추적기를 꺼 달라는 거야. 이유를 물었더니 거기는 신호가 나빠서 가짜 경보가 난다더군.
 
-070. KAIO: E o senhor acredita nele? Porque o sinal que eu consegui no celular ontem, na ilha Grande, estava ótimo.
+073. KAIO: E o senhor acredita nele? Porque o sinal que eu consegui no celular ontem, na ilha Grande, estava ótimo.
      카이우: 선장님은 그 말을 믿으세요? 어제 일랴 그란지에서 제 휴대폰 신호는 아주 좋았거든요.
 
-071. CAPITÃO BETO: Eu não acredito em nada que alguém me diz com um sorriso demais. O homem sorria o tempo todo, mostrava os dentes de ouro e me chamava de amigo. Quem me chama de amigo na primeira conversa quer alguma coisa.
+074. CAPITÃO BETO: Eu não acredito em nada que alguém me diz com um sorriso demais. O homem sorria o tempo todo, mostrava os dentes de ouro e me chamava de amigo. Quem me chama de amigo na primeira conversa quer alguma coisa.
      베투 선장: 난 너무 많이 웃으면서 하는 말은 아무것도 안 믿어. 그 남자는 내내 웃으면서 금니를 보이고 나를 친구라고 불렀지. 첫 대화에서 친구라 부르는 사람은 뭔가 원하는 게 있어.
 
-072. KAIO: Boa regra. Eu vou anotar essa também. Capitão, o senhor pode ser meu professor de desconfiança depois dessa viagem.
+075. KAIO: Boa regra. Eu vou anotar essa também. Capitão, o senhor pode ser meu professor de desconfiança depois dessa viagem.
      카이우: 좋은 원칙이네요. 그것도 적어 두겠습니다. 선장님, 이 여행이 끝나면 불신학 교수님이 되어 주세요.
 
-073. CAPITÃO BETO: Só se você me ensinar a ganhar do Azulão no futebol. Sabe, eu torço pro time da capital, e o seu Azulão nunca me enganou no campo, mas também nunca me deu alegria.
+076. CAPITÃO BETO: Só se você me ensinar a ganhar do Azulão no futebol. Sabe, eu torço pro time da capital, e o seu Azulão nunca me enganou no campo, mas também nunca me deu alegria.
      베투 선장: 그럼 자네는 내게 아줄랑을 이기는 법을 가르쳐 주게. 난 주도(州都) 팀 팬인데, 자네 아줄랑은 경기장에서 날 속인 적은 없지만 기쁨을 준 적도 없거든.
 
-074. KAIO: Aí o senhor me ofendeu, Capitão! Mas eu aceito a provocação, porque quem ri de time dos outros normalmente está com o próprio time na lanterna.
+077. KAIO: Aí o senhor me ofendeu, Capitão! Mas eu aceito a provocação, porque quem ri de time dos outros normalmente está com o próprio time na lanterna.
      카이우: 이런, 선장님이 저를 모욕하셨네요! 그래도 도발은 받아들이죠. 남의 팀을 비웃는 사람은 보통 자기 팀이 꼴찌거든요.
 
-075. CAPITÃO BETO: Rapaz, antes do pôr do sol, tira uma foto da linha d'água com uma régua do lado. Eu sempre faço isso quando desconfio de carga, porque depois ninguém discute com foto.
+078. CAPITÃO BETO: Rapaz, antes do pôr do sol, tira uma foto da linha d'água com uma régua do lado. Eu sempre faço isso quando desconfio de carga, porque depois ninguém discute com foto.
      베투 선장: 젊은이, 해 지기 전에 수면선 옆에 자를 대고 사진을 찍어 두게. 짐이 의심스러울 때 난 항상 그렇게 해, 나중에 사진 앞에선 아무도 따지지 못하거든.
 
-076. KAIO: Boa ideia. Uma foto com régua e com hora aparecendo prova mais que dez explicações. Eu vou tirar agora, e depois mando pro Tadeu guardar junto com os documentos.
+079. KAIO: Boa ideia. Uma foto com régua e com hora aparecendo prova mais que dez explicações. Eu vou tirar agora, e depois mando pro Tadeu guardar junto com os documentos.
      카이우: 좋은 생각이에요. 자와 시간이 보이는 사진 한 장이 열 마디 설명보다 낫죠. 지금 찍고 나중에 타데우에게 보내 서류와 같이 보관하게 할게요.
 
 
 ### 장면 7 — 선착장 앞 식당, 저녁 (식사하며 음식과 말투를 두고 농담하고, 시모니가 상황을 정리한다)
-077. SIMONE: Pediu o quê, Kaio? Aqui no Pará a gente come tacacá, pato no tucupi, e peixe com farinha. Se você pedir só um sanduíche, o garçom vai achar que você está doente.
+080. SIMONE: Pediu o quê, Kaio? Aqui no Pará a gente come tacacá, pato no tucupi, e peixe com farinha. Se você pedir só um sanduíche, o garçom vai achar que você está doente.
      시모니: 뭐 시켰어요, 카이우? 여기 파라에서는 타카카, 투쿠피 오리, 생선에 파리냐를 먹어요. 샌드위치만 시키면 종업원이 당신이 아픈 줄 알 거예요.
 
-078. KAIO: Eu pedi o peixe, pra agradar a minha mãe, que disse que peixe faz bem pra cabeça. E o tacacá também, mas o garçom falou que é uma sopa quente, e eu estou suando só de olhar.
+081. KAIO: Eu pedi o peixe, pra agradar a minha mãe, que disse que peixe faz bem pra cabeça. E o tacacá também, mas o garçom falou que é uma sopa quente, e eu estou suando só de olhar.
      카이우: 생선을 시켰어요, 어머니가 생선이 머리에 좋다고 하셔서요. 타카카도 시켰는데 종업원이 뜨거운 수프라고 해서 보기만 해도 땀이 나요.
 
-079. CAPITÃO BETO: Sopa quente com calor de trinta e cinco graus é a lógica do norte, rapaz. Suar faz bem. Quem não sua, não sente o gosto. Aqui o carioca fica vermelho e a gente diz: égua, o rapaz está cozinhando!
+082. CAPITÃO BETO: Sopa quente com calor de trinta e cinco graus é a lógica do norte, rapaz. Suar faz bem. Quem não sua, não sente o gosto. Aqui o carioca fica vermelho e a gente diz: égua, o rapaz está cozinhando!
      베투 선장: 삼십오 도 더위에 뜨거운 수프를 먹는 게 북부의 논리야. 땀 흘리는 게 좋아. 안 흘리면 맛을 못 느끼거든. 여기선 카리오카가 빨개지면 이렇게 말하지. 에구, 저 청년 삶아지고 있네!
 
-080. KAIO: Eu sou da Tijuca, Capitão, calor eu conheço. A diferença é que no Rio o calor tem praia perto, e aqui o calor tem só rio com jacaré.
+083. KAIO: Eu sou da Tijuca, Capitão, calor eu conheço. A diferença é que no Rio o calor tem praia perto, e aqui o calor tem só rio com jacaré.
      카이우: 저는 치주카 출신이에요, 선장님, 더위는 압니다. 다른 점은 리우의 더위엔 가까운 바닷가가 있고, 여기 더위엔 악어 사는 강뿐이라는 거죠.
 
-081. SIMONE: Jacaré não incomoda quem respeita o rio. Mas já que você falou de sotaque, eu preciso dizer: você fala "s" tão chiado que, no começo da semana, a atendente do hotel achou que você era argentino.
+084. SIMONE: Jacaré não incomoda quem respeita o rio. Mas já que você falou de sotaque, eu preciso dizer: você fala "s" tão chiado que, no começo da semana, a atendente do hotel achou que você era argentino.
      시모니: 악어는 강을 존중하는 사람을 괴롭히지 않아요. 그런데 억양 얘기가 나왔으니 말하자면, 당신은 "s"를 너무 쉭쉭거려서 이번 주 초에 호텔 직원이 아르헨티나 사람인 줄 알았대요.
 
-082. KAIO: Argentino? Pô, isso é uma ofensa pro meu futebol e pro meu passaporte! Eu falei "obrigado" e ela respondeu "de nada, señor".
+085. KAIO: Argentino? Pô, isso é uma ofensa pro meu futebol e pro meu passaporte! Eu falei "obrigado" e ela respondeu "de nada, señor".
      카이우: 아르헨티나인이라니요? 이거 제 축구와 제 여권에 대한 모욕이에요! 제가 "고맙습니다" 했더니 그분이 "별말씀을요, 세뇨르" 하더라고요.
 
-083. CAPITÃO BETO: Hoje o jantar é por minha conta, pra agradecer a gentileza de vocês. E enquanto a gente come, o Kaio me explica como é que um cara do comércio exterior sabe tanto de papel falso.
+086. CAPITÃO BETO: Hoje o jantar é por minha conta, pra agradecer a gentileza de vocês. E enquanto a gente come, o Kaio me explica como é que um cara do comércio exterior sabe tanto de papel falso.
      베투 선장: 오늘 저녁은 내가 사지, 두 분 친절에 대한 감사로. 먹는 동안 카이우는 무역 쪽 사람이 어떻게 가짜 서류를 그렇게 잘 아는지 설명해 주게.
 
-084. KAIO: Boa pergunta, Capitão. Eu li muita nota fiscal na vida, e a gente aprende com o tempo que o papel conta a verdade mesmo quando quer mentir. É só saber o que perguntar a ele.
+087. KAIO: Boa pergunta, Capitão. Eu li muita nota fiscal na vida, e a gente aprende com o tempo que o papel conta a verdade mesmo quando quer mentir. É só saber o que perguntar a ele.
      카이우: 좋은 질문이세요, 선장님. 살면서 영수증을 많이 읽다 보니, 서류는 거짓말을 하려 할 때조차 진실을 말한다는 걸 배웠어요. 뭘 물어야 하는지만 알면 되죠.
 
-085. SIMONE: O Kaio acertou a resposta de político: respondeu sem responder. Mas deixa pra lá. Agora a parte séria: eu falei com o juiz de plantão e consegui uma autorização para olhar uma única caixa, amanhã cedo.
+088. SIMONE: O Kaio acertou a resposta de político: respondeu sem responder. Mas deixa pra lá. Agora a parte séria: eu falei com o juiz de plantão e consegui uma autorização para olhar uma única caixa, amanhã cedo.
      시모니: 카이우가 정치인식 대답을 했네요, 답하지 않으면서 답하기. 뭐 됐어요. 이제 진지한 부분이에요. 당직 판사와 얘기해서 내일 아침에 상자 딱 하나를 살펴볼 허가를 받았어요.
 
-086. KAIO: Ótimo. Só uma caixa, então precisa ser a certa. Capitão, qual delas faz mais barulho de noite?
+089. KAIO: Ótimo. Só uma caixa, então precisa ser a certa. Capitão, qual delas faz mais barulho de noite?
      카이우: 좋아요. 한 개뿐이니 맞는 걸 골라야겠네요. 선장님, 밤에 어느 상자가 소리가 제일 큰가요?
 
-087. CAPITÃO BETO: A terceira da fila de trás, perto da escotilha. Ela zumbe mais forte e fica um pouco quente. Eu botei a mão ontem, e a tampa estava morna, como pão recém-saído do forno.
+090. CAPITÃO BETO: A terceira da fila de trás, perto da escotilha. Ela zumbe mais forte e fica um pouco quente. Eu botei a mão ontem, e a tampa estava morna, como pão recém-saído do forno.
      베투 선장: 뒷줄 세 번째, 해치 근처 거야. 소리가 더 크고 약간 따뜻해. 어제 손을 대 보니 뚜껑이 갓 구운 빵처럼 미지근하더군.
 
-088. SIMONE: Então vai ser essa. Mas ninguém pode saber disso, nem o pessoal do cais. Tem muita gente aqui que fala demais, e o pior é que alguns falam por dinheiro.
+091. SIMONE: Então vai ser essa. Mas ninguém pode saber disso, nem o pessoal do cais. Tem muita gente aqui que fala demais, e o pior é que alguns falam por dinheiro.
      시모니: 그럼 그걸로 하죠. 하지만 아무도 알면 안 돼요, 부두 사람들도요. 여기엔 말 많은 사람이 많고, 더 나쁜 건 돈 받고 말하는 사람도 있다는 거예요.
 
-089. KAIO: Então a gente come, paga e vai embora sem falar nada importante. Se alguém perguntar, a gente só reclama do calor e do preço do combustível, que é assunto que todo mundo acha normal.
+092. KAIO: Então a gente come, paga e vai embora sem falar nada importante. Se alguém perguntar, a gente só reclama do calor e do preço do combustível, que é assunto que todo mundo acha normal.
      카이우: 그럼 먹고 계산하고 중요한 얘기는 안 하고 나가요. 누가 물으면 더위와 기름값 불평만 해요, 다들 평범하다고 여기는 얘기니까요.
 
-090. CAPITÃO BETO: Combustível é o único assunto em que todo mundo no rio concorda. Se você reclamar do diesel, vira amigo de qualquer um. Se você reclamar do governo, vira amigo de metade e inimigo da outra metade.
+093. CAPITÃO BETO: Combustível é o único assunto em que todo mundo no rio concorda. Se você reclamar do diesel, vira amigo de qualquer um. Se você reclamar do governo, vira amigo de metade e inimigo da outra metade.
      베투 선장: 연료는 강에서 모두가 동의하는 유일한 주제지. 경유 값을 불평하면 누구와도 친구가 되고, 정부를 불평하면 절반과 친구가 되고 나머지 절반과는 원수가 돼.
 
 
 ### 장면 8 — 도나 카실다 호, 한밤 (카이우와 베투가 어둠 속에서 상자를 찾으러 오는 사람을 지켜본다)
-091. CAPITÃO BETO: Fala baixo, rapaz. Escuta o rio. Quando o rio está quieto, até um passo na madeira parece um tiro de canhão.
+094. CAPITÃO BETO: Fala baixo, rapaz. Escuta o rio. Quando o rio está quieto, até um passo na madeira parece um tiro de canhão.
      베투 선장: 조용히 말하게, 젊은이. 강소리를 들어 봐. 강이 잠잠하면 나무 위 발소리조차 대포 소리 같거든.
 
-092. KAIO: Entendi, Capitão. Estou de olho na rampa desde as onze. Já passaram dois pescadores e um cachorro, e nenhum deles parecia interessado em caixa de ferro.
+095. KAIO: Entendi, Capitão. Estou de olho na rampa desde as onze. Já passaram dois pescadores e um cachorro, e nenhum deles parecia interessado em caixa de ferro.
      카이우: 알겠습니다, 선장님. 열한 시부터 경사로를 지켜보고 있어요. 어부 둘과 개 한 마리가 지나갔는데, 아무도 쇠 상자에 관심이 없어 보였어요.
 
-093. CAPITÃO BETO: Paciência. O homem do sorriso falou que viria pegar uma das caixas "de madrugada". Aqui madrugada é depois da meia-noite, mas antes do galo. Falta pouco.
+096. CAPITÃO BETO: Paciência. O homem do sorriso falou que viria pegar uma das caixas "de madrugada". Aqui madrugada é depois da meia-noite, mas antes do galo. Falta pouco.
      베투 선장: 인내하게. 웃는 남자가 "새벽에" 상자 하나를 가지러 온다고 했어. 여기서 새벽은 자정 지나서 닭 울기 전이지. 얼마 안 남았어.
 
-094. KAIO: Eu coloquei meu celular em modo avião e a câmera da lanterna no peito, só pra gravar. Se ele subir a rampa, eu consigo pegar o rosto dele, o carro e a placa.
+097. KAIO: Eu coloquei meu celular em modo avião e a câmera da lanterna no peito, só pra gravar. Se ele subir a rampa, eu consigo pegar o rosto dele, o carro e a placa.
      카이우: 휴대폰은 비행기 모드로 두고 손전등 카메라를 가슴에 달아 녹화 준비를 해 놨어요. 그가 경사로를 올라오면 얼굴, 차, 번호판을 찍을 수 있어요.
 
-095. CAPITÃO BETO: Chegou gente. Lá, perto do poste. Um carro de farol apagado, e dois homens descendo. Um é o sorridente, o outro eu nunca vi.
+098. CAPITÃO BETO: Chegou gente. Lá, perto do poste. Um carro de farol apagado, e dois homens descendo. Um é o sorridente, o outro eu nunca vi.
      베투 선장: 사람이 왔어. 저기 가로등 근처야. 헤드라이트 끈 차 한 대에 남자 둘이 내리고 있어. 하나는 웃는 남자고 다른 하나는 처음 보네.
 
-096. KAIO: Estou vendo. O sorridente está com um envelope grosso e o outro carrega uma lanterna. Capitão, o senhor sabe o que fazer: receba-os como se fosse um dia normal.
+099. KAIO: Estou vendo. O sorridente está com um envelope grosso e o outro carrega uma lanterna. Capitão, o senhor sabe o que fazer: receba-os como se fosse um dia normal.
      카이우: 보여요. 웃는 남자는 두툼한 봉투를 들었고 다른 사람은 손전등을 들었어요. 선장님, 아시죠, 평소처럼 맞이해 주세요.
 
-097. CAPITÃO BETO: Boa noite, meus amigos! Chegaram cedo. Eu estava aqui pensando que o senhor tinha desistido da carga, já que o rio está baixo e o tempo mudando.
+100. CAPITÃO BETO: Boa noite, meus amigos! Chegaram cedo. Eu estava aqui pensando que o senhor tinha desistido da carga, já que o rio está baixo e o tempo mudando.
      베투 선장: 안녕들 하시오, 친구들! 일찍 왔구려. 강이 얕고 날씨도 변하니 당신이 짐을 포기한 줄 알았소.
 
-098. GILSON: Capitão, eu nunca desisto de um negócio. Vim só pegar a caixa que combinamos, a terceira da fila de trás. O resto segue viagem com o senhor, como no contrato. E aqui está o seu pagamento extra, pelo incômodo da hora.
+101. GILSON: Capitão, eu nunca desisto de um negócio. Vim só pegar a caixa que combinamos, a terceira da fila de trás. O resto segue viagem com o senhor, como no contrato. E aqui está o seu pagamento extra, pelo incômodo da hora.
      지우송: 선장님, 나는 사업을 포기하는 법이 없소. 약속한 상자, 뒷줄 세 번째만 가져가려고 왔소. 나머지는 계약대로 선장님과 함께 가고. 그리고 시간이 불편했으니 추가 사례를 드리리다.
 
-099. CAPITÃO BETO: Pagamento extra por baixo do pano é o que me deixa mais preocupado, meu senhor. Eu prefiro nota e recibo, como qualquer homem de bem.
+102. CAPITÃO BETO: Pagamento extra por baixo do pano é o que me deixa mais preocupado, meu senhor. Eu prefiro nota e recibo, como qualquer homem de bem.
      베투 선장: 몰래 주는 추가 사례가 나를 가장 불안하게 한다오, 선생. 나는 정직한 사람처럼 영수증과 서류를 선호하지.
 
-100. GILSON: Ah, Capitão, vocês do rio são todos tão sérios! Fique com o envelope, a gente resolve o papel depois. A caixa precisa sair antes de o dia clarear, e o meu amigo aqui vai carregar.
+103. GILSON: Ah, Capitão, vocês do rio são todos tão sérios! Fique com o envelope, a gente resolve o papel depois. A caixa precisa sair antes de o dia clarear, e o meu amigo aqui vai carregar.
      지우송: 아, 선장님, 강 사람들은 다들 너무 진지하시군! 봉투는 받으시오, 서류는 나중에 해결하면 되니. 날이 밝기 전에 상자가 나가야 하고, 여기 내 친구가 옮길 거요.
 
-101. KAIO: Já tenho o rosto dos dois. A placa também. Mas a caixa vai sair do barco, e se ela sai, a gente perde o rastro. Capitão, dá pra atrasar o homem uns dez minutos?
+104. KAIO: Já tenho o rosto dos dois. A placa também. Mas a caixa vai sair do barco, e se ela sai, a gente perde o rastro. Capitão, dá pra atrasar o homem uns dez minutos?
      카이우: 두 사람 얼굴은 찍었어요. 번호판도요. 하지만 상자가 배에서 나가면 흔적을 잃어요. 선장님, 십 분만 이 사람을 붙잡아 둘 수 있나요?
 
-102. CAPITÃO BETO: Eu dou um jeito. Meu senhor, o motor de carga está com defeito, e eu preciso de uns minutos pra ligar o guincho. Quer um cafezinho enquanto espera? Tem na térmica.
+105. CAPITÃO BETO: Eu dou um jeito. Meu senhor, o motor de carga está com defeito, e eu preciso de uns minutos pra ligar o guincho. Quer um cafezinho enquanto espera? Tem na térmica.
      베투 선장: 내가 방법을 찾지. 선생, 화물 엔진이 고장이라 윈치를 켜려면 몇 분 필요하오. 기다리는 동안 커피 한잔 하겠소? 보온병에 있소.
 
-103. GILSON: Aceito o café, capitão, mas não me demore muito. Tenho um patrão que não gosta de esperar, e quando ele espera, eu é que pago o preço.
+106. GILSON: Aceito o café, capitão, mas não me demore muito. Tenho um patrão que não gosta de esperar, e quando ele espera, eu é que pago o preço.
      지우송: 커피는 받겠소, 선장님, 하지만 너무 오래 끌진 마시오. 기다리기 싫어하는 사장님이 있고, 그분이 기다리면 값을 치르는 건 나거든.
 
-104. CAPITÃO BETO: Então o seu patrão é um homem apressado. Eu conheço muita gente apressada, e todos acabam chegando ao mesmo lugar, que é o fim do rio. Sente aqui, ao lado da lanterna, e conta pra mim como está o movimento da cidade.
+107. CAPITÃO BETO: Então o seu patrão é um homem apressado. Eu conheço muita gente apressada, e todos acabam chegando ao mesmo lugar, que é o fim do rio. Sente aqui, ao lado da lanterna, e conta pra mim como está o movimento da cidade.
      베투 선장: 그럼 당신 사장은 급한 사람이군. 급한 사람 많이 아는데 다들 결국 같은 곳, 강의 끝에 닿지. 여기 등불 옆에 앉아서 시내 사정이 어떤지 얘기해 보시오.
 
 
 ### 장면 9 — 도나 카실다 호와 부두, 새벽 (상자의 표식을 확인하고 시모니와 엘레나에게 보고한다)
-105. KAIO: Simone, é o Kaio. Ele pegou a caixa e foi embora, mas o Beto segurou o homem tempo suficiente pra eu ver a etiqueta que estava debaixo da tinta, na lateral. Tem um código com letra e número.
+108. KAIO: Simone, é o Kaio. Ele pegou a caixa e foi embora, mas o Beto segurou o homem tempo suficiente pra eu ver a etiqueta que estava debaixo da tinta, na lateral. Tem um código com letra e número.
      카이우: 시모니, 카이우예요. 그가 상자를 가져갔지만 베투가 시간을 끌어 준 덕에 옆면 페인트 밑 라벨을 볼 수 있었어요. 글자와 숫자로 된 코드가 있어요.
 
-106. SIMONE: Anota aí e manda pro Tadeu. Eu estou com duas viaturas a três quilômetros daqui. Vou segurar o carro dele numa blitz de rotina, só pra olhar documentos, sem levantar suspeita.
+109. SIMONE: Anota aí e manda pro Tadeu. Eu estou com duas viaturas a três quilômetros daqui. Vou segurar o carro dele numa blitz de rotina, só pra olhar documentos, sem levantar suspeita.
      시모니: 적어서 타데우에게 보내요. 여기서 삼 킬로미터 지점에 순찰차 두 대가 있어요. 의심을 사지 않게 그냥 일상적인 검문으로 차를 세우고 서류만 볼게요.
 
-107. TADEU: Recebi o código, Kaio. Letra "M", dois zeros, e sete números. Oxente, isso parece número de série de fabricante. Vou comparar com a base de importação de Belém, mas só vou saber de manhã.
+110. TADEU: Recebi o código, Kaio. Letra "M", dois zeros, e sete números. Oxente, isso parece número de série de fabricante. Vou comparar com a base de importação de Belém, mas só vou saber de manhã.
      타데우: 코드 받았어요, 카이우. 글자 "M", 영 둘, 숫자 일곱 개예요. 이런, 제조사 일련번호 같네요. 벨렝 수입 기록과 대조해 볼게요, 하지만 아침에야 알 수 있어요.
 
-108. HELENA: Boa noite, ou bom dia, tanto faz. Kaio, ficou claro pra mim que o papel da carga é falso e que a carga tem origem estrangeira. Mas eu preciso ligar essa caixa a alguém que tenha nome e sobrenome.
+111. HELENA: Boa noite, ou bom dia, tanto faz. Kaio, ficou claro pra mim que o papel da carga é falso e que a carga tem origem estrangeira. Mas eu preciso ligar essa caixa a alguém que tenha nome e sobrenome.
      엘레나: 좋은 밤, 아니 좋은 아침, 아무튼. 카이우, 짐 서류가 가짜이고 짐의 출처가 외국이라는 건 분명해졌어요. 하지만 이 상자를 이름과 성이 있는 누군가와 연결해야 해요.
 
-109. KAIO: Entendi. O homem sorridente se chama, pelo que o Beto ouviu, Gilson. Mas ele é só um intermediário, um mensageiro. Quem paga o envelope é outra pessoa, e essa pessoa ainda não aparece.
+112. KAIO: Entendi. O homem sorridente se chama, pelo que o Beto ouviu, Gilson. Mas ele é só um intermediário, um mensageiro. Quem paga o envelope é outra pessoa, e essa pessoa ainda não aparece.
      카이우: 알겠습니다. 베투에게 들은 바로는 웃는 남자 이름은 지우송이에요. 하지만 그는 중개인, 심부름꾼일 뿐이에요. 봉투값을 내는 건 다른 사람이고, 그 사람은 아직 나타나지 않았어요.
 
-110. HELENA: Exato. E o mensageiro nunca tem o nome do patrão, mas sempre tem o telefone. Se a delegada conseguir parar o carro, eu quero o telefone dele. Mas só se for legal, com ordem do juiz.
+113. HELENA: Exato. E o mensageiro nunca tem o nome do patrão, mas sempre tem o telefone. Se a delegada conseguir parar o carro, eu quero o telefone dele. Mas só se for legal, com ordem do juiz.
      엘레나: 맞아요. 그리고 심부름꾼은 주인의 이름은 몰라도 전화번호는 항상 갖고 있죠. 형사님이 차를 세울 수 있다면 그의 전화번호를 원해요. 단, 합법적으로, 판사 명령이 있을 때만요.
 
-111. SIMONE: Eu já tenho a ordem da caixa, mas o telefone é outra coisa. Se ele se recusar, só posso reter o aparelho por seis horas, e a Justiça demora mais que isso pra abrir o conteúdo.
+114. SIMONE: Eu já tenho a ordem da caixa, mas o telefone é outra coisa. Se ele se recusar, só posso reter o aparelho por seis horas, e a Justiça demora mais que isso pra abrir o conteúdo.
      시모니: 상자에 대한 명령은 있지만 전화는 별개예요. 그가 거부하면 기기를 여섯 시간만 보관할 수 있고, 내용을 열람하는 데는 법원이 그보다 오래 걸려요.
 
-112. KAIO: Então a gente precisa de outro jeito. Tadeu, o telefone do sorridente deve ter conectado numa antena aqui perto do cais. Dá pra saber quais números estavam por perto às duas da manhã?
+115. KAIO: Então a gente precisa de outro jeito. Tadeu, o telefone do sorridente deve ter conectado numa antena aqui perto do cais. Dá pra saber quais números estavam por perto às duas da manhã?
      카이우: 그럼 다른 방법이 필요해요. 타데우, 웃는 남자의 전화가 이 부두 근처 안테나에 연결됐을 거예요. 새벽 두 시에 근처에 어떤 번호들이 있었는지 알 수 있나요?
 
-113. TADEU: Isso só com pedido formal à operadora, e a Dra. Marlene teria que ajudar, mas ela está em Brasília. Eu preparo o pedido hoje e a delegada assina de lá. Amanhã de tarde a gente tem a lista, arretado!
+116. TADEU: Isso só com pedido formal à operadora, e a Dra. Marlene teria que ajudar, mas ela está em Brasília. Eu preparo o pedido hoje e a delegada assina de lá. Amanhã de tarde a gente tem a lista, arretado!
      타데우: 그건 통신사에 정식 요청을 해야 하고 마를레니 박사가 도와야 하는데 브라질리아에 있어요. 오늘 요청서를 준비하고 형사님이 거기서 서명하면 돼요. 내일 오후엔 목록이 나올 거예요, 끝내주죠!
 
-114. HELENA: Faz certinho, Tadeu. Eu quero tudo dentro da lei, sem atalho, porque amanhã isso vai pra uma audiência e nenhum advogado de defesa pode achar um furo no nosso papel.
+117. HELENA: Faz certinho, Tadeu. Eu quero tudo dentro da lei, sem atalho, porque amanhã isso vai pra uma audiência e nenhum advogado de defesa pode achar um furo no nosso papel.
      엘레나: 정확하게 해요, 타데우. 모든 걸 법대로, 지름길 없이요. 내일 청문회에 올라갈 거고 어떤 피고 측 변호사도 우리 서류에서 허점을 못 찾아야 하니까요.
 
-115. KAIO: Pode deixar, chefe. Falando em papel, a nota dessa carga veio com o selo de uma casa de câmbio no verso: "Câmbio Gomes e Filhos". Eu achei estranho, porque pagar frete de equipamento não é coisa de casa de câmbio.
+118. KAIO: Pode deixar, chefe. Falando em papel, a nota dessa carga veio com o selo de uma casa de câmbio no verso: "Câmbio Gomes e Filhos". Eu achei estranho, porque pagar frete de equipamento não é coisa de casa de câmbio.
      카이우: 맡겨 주세요, 상관님. 서류 얘기가 나왔으니, 이 짐 영수증 뒷면에 환전소 도장이 있었어요. "깜비우 고메스 이 필류스". 장비 운임을 환전소가 낸다는 건 이상해 보였어요.
 
-116. HELENA: Câmbio Gomes e Filhos. Guarda esse nome, Kaio, eu vou pedir pro Tadeu pesquisar o dono da casa, mas sem fazer barulho. Se for quem eu estou pensando, a investigação ganha outro tamanho.
+119. HELENA: Câmbio Gomes e Filhos. Guarda esse nome, Kaio, eu vou pedir pro Tadeu pesquisar o dono da casa, mas sem fazer barulho. Se for quem eu estou pensando, a investigação ganha outro tamanho.
      엘레나: 깜비우 고메스 이 필류스. 그 이름을 기억해 두세요, 카이우. 타데우에게 그 환전소 주인을 조용히 조사하라고 시킬게요. 제가 생각하는 사람이라면 수사의 크기가 달라져요.
 
-117. SIMONE: O carro do Gilson acabou de passar pela minha blitz. Eu conferi o documento da caixa, e ela tem o mesmo papel falso que o do Kaio. Eu liberei o carro, de propósito, pra ele levar a caixa até o destino.
+120. SIMONE: O carro do Gilson acabou de passar pela minha blitz. Eu conferi o documento da caixa, e ela tem o mesmo papel falso que o do Kaio. Eu liberei o carro, de propósito, pra ele levar a caixa até o destino.
      시모니: 지우송의 차가 방금 제 검문을 지나갔어요. 상자 서류를 확인했는데 카이우 것과 같은 가짜 서류예요. 일부러 차를 보내 줬어요, 그가 목적지까지 상자를 가져가게요.
 
-118. HELENA: Boa decisão, delegada. Um carro solto leva a gente mais longe que um carro parado. Tadeu, você consegue colocar um rastreador discreto no veículo sem violar a lei?
+121. HELENA: Boa decisão, delegada. Um carro solto leva a gente mais longe que um carro parado. Tadeu, você consegue colocar um rastreador discreto no veículo sem violar a lei?
      엘레나: 좋은 판단이에요, 형사님. 풀어 준 차가 세운 차보다 우리를 더 멀리 데려가죠. 타데우, 법을 어기지 않고 차량에 눈에 띄지 않는 추적기를 달 수 있나요?
 
 
 ### 장면 10 — 도나 카실다 호 갑판, 해 뜰 무렵 (베투와 카이우가 밤을 정리하고 다음 날을 준비한다)
-119. CAPITÃO BETO: Quase fiquei sem fala, rapaz. Eu tentei segurar o homem e ele pegou um dos meus rádios, a pretexto de ligar pro motorista. Se eu não estivesse atento, ele ia ouvir a nossa conversa.
+122. CAPITÃO BETO: Quase fiquei sem fala, rapaz. Eu tentei segurar o homem e ele pegou um dos meus rádios, a pretexto de ligar pro motorista. Se eu não estivesse atento, ele ia ouvir a nossa conversa.
      베투 선장: 말문이 막힐 뻔했어, 젊은이. 내가 그 남자를 붙잡으려는데 그가 기사에게 연락한다며 내 무전기를 집었어. 내가 조심하지 않았으면 우리 대화를 들었을 거야.
 
-120. KAIO: Mas o senhor segurou ele com o café e a conversa. Eu estava vendo daqui e quase aplaudi. O senhor tem talento pra isso, Capitão. Se a vida no rio acabar, o senhor tem futuro na minha profissão.
+123. KAIO: Mas o senhor segurou ele com o café e a conversa. Eu estava vendo daqui e quase aplaudi. O senhor tem talento pra isso, Capitão. Se a vida no rio acabar, o senhor tem futuro na minha profissão.
      카이우: 하지만 선장님이 커피와 대화로 붙잡으셨죠. 여기서 보다가 박수칠 뻔했어요. 재능이 있으세요, 선장님. 강 생활이 끝나면 제 직업에서 미래가 있으세요.
 
-121. CAPITÃO BETO: Deus me livre, trabalhar de noite o tempo todo! Eu gosto é de dormir cedo e acordar com cheiro de café. Mas se o meu barco ajudar a pegar quem anda enchendo o rio de coisa suja, eu faço o que for preciso.
+124. CAPITÃO BETO: Deus me livre, trabalhar de noite o tempo todo! Eu gosto é de dormir cedo e acordar com cheiro de café. Mas se o meu barco ajudar a pegar quem anda enchendo o rio de coisa suja, eu faço o que for preciso.
      베투 선장: 세상에, 밤새 일하다니 질색이야! 난 일찍 자고 커피 냄새에 깨는 게 좋아. 하지만 내 배가 강을 더러운 것으로 채우는 놈들을 잡는 데 도움이 된다면 뭐든 하겠어.
 
-122. KAIO: Obrigado, Capitão. A propósito, o senhor acha que o homem desconfiou de alguma coisa? Porque ele olhou pra mim duas vezes enquanto falava com o senhor.
+125. KAIO: Obrigado, Capitão. A propósito, o senhor acha que o homem desconfiou de alguma coisa? Porque ele olhou pra mim duas vezes enquanto falava com o senhor.
      카이우: 감사합니다, 선장님. 그나저나 그 남자가 뭔가 눈치챘다고 보세요? 선장님과 말하는 동안 저를 두 번 쳐다봤거든요.
 
-123. CAPITÃO BETO: Olhou, sim. Eu falei que você é o comprador que quer ver a carga antes de pagar. Ele aceitou, mas me perguntou o seu nome inteiro. Eu falei só "Kaio", e ele anotou num caderninho.
+126. CAPITÃO BETO: Olhou, sim. Eu falei que você é o comprador que quer ver a carga antes de pagar. Ele aceitou, mas me perguntou o seu nome inteiro. Eu falei só "Kaio", e ele anotou num caderninho.
      베투 선장: 쳐다봤지, 그래. 난 자네가 돈 내기 전에 짐을 보고 싶은 구매자라고 했어. 그는 받아들였지만 자네 이름 전체를 물었어. 나는 "카이우"라고만 했고 그가 수첩에 적더군.
 
-124. KAIO: Ele anotou o meu nome. Isso muda o plano. Eu preciso falar com a Helena sobre a minha história de cobertura antes de subir o rio. Se o homem vai pesquisar, a história precisa aguentar uma pesquisa.
+127. KAIO: Ele anotou o meu nome. Isso muda o plano. Eu preciso falar com a Helena sobre a minha história de cobertura antes de subir o rio. Se o homem vai pesquisar, a história precisa aguentar uma pesquisa.
      카이우: 제 이름을 적었군요. 계획이 바뀝니다. 강을 올라가기 전에 위장 신분 이야기에 대해 엘레나와 얘기해야 해요. 그가 조사한다면 이야기가 조사를 견뎌야 하니까요.
 
-125. CAPITÃO BETO: Eu aguento a minha parte da história até o fim. E sabe o que eu vou fazer hoje de manhã? Vou pedir pro dono do estaleiro uma coisa que ele vai achar estranha: uma câmera escondida na casa de máquinas.
+128. CAPITÃO BETO: Eu aguento a minha parte da história até o fim. E sabe o que eu vou fazer hoje de manhã? Vou pedir pro dono do estaleiro uma coisa que ele vai achar estranha: uma câmera escondida na casa de máquinas.
      베투 선장: 내 몫의 이야기는 끝까지 버티지. 그리고 오늘 아침에 내가 뭘 할지 아나? 조선소 주인에게 이상하게 여길 부탁을 할 거야. 기관실에 숨겨진 카메라를 달아 달라고.
 
-126. KAIO: Com a autorização da delegada, a gente instala a câmera e um rastreador que só a Polícia Federal sabe que existe. O senhor concorda, Capitão?
+129. KAIO: Com a autorização da delegada, a gente instala a câmera e um rastreador que só a Polícia Federal sabe que existe. O senhor concorda, Capitão?
      카이우: 형사님 허가가 있으면 카메라와 연방경찰만 아는 추적기를 설치할 수 있어요. 동의하세요, 선장님?
 
-127. CAPITÃO BETO: Concordo, mas com uma condição: se o rio ficar perigoso, você me avisa e eu viro o barco de volta. Eu cuido da minha gente, mas gente minha inclui você agora.
+130. CAPITÃO BETO: Concordo, mas com uma condição: se o rio ficar perigoso, você me avisa e eu viro o barco de volta. Eu cuido da minha gente, mas gente minha inclui você agora.
      베투 선장: 동의하지만 조건이 하나 있어. 강이 위험해지면 자네가 알려 주고 나는 배를 돌려 돌아오는 거야. 난 내 사람들을 챙기는데, 이제 자네도 내 사람이야.
 
-128. KAIO: Combinado, Capitão. A palavra do senhor vale mais que papel carimbado. Falando nisso, eu preciso responder uma mensagem da minha mãe. Ela perguntou se eu comi peixe, e eu preciso falar a verdade.
+131. KAIO: Combinado, Capitão. A palavra do senhor vale mais que papel carimbado. Falando nisso, eu preciso responder uma mensagem da minha mãe. Ela perguntou se eu comi peixe, e eu preciso falar a verdade.
      카이우: 약속이에요, 선장님. 선장님의 말씀이 도장 찍힌 서류보다 낫습니다. 그러고 보니 어머니 문자에 답해야 해요. 생선을 먹었냐고 물으셨는데 사실대로 말해야죠.
 
-129. CAPITÃO BETO: Come peixe, rapaz. Minha mulher faz uma moqueca que a Dona Neide ia aprovar com as duas mãos. Hoje de tarde você vai almoçar lá em casa, e eu aviso que é pra valer, nada de sanduíche.
+132. CAPITÃO BETO: Come peixe, rapaz. Minha mulher faz uma moqueca que a Dona Neide ia aprovar com as duas mãos. Hoje de tarde você vai almoçar lá em casa, e eu aviso que é pra valer, nada de sanduíche.
      베투 선장: 생선을 먹게, 젊은이. 우리 집사람이 모케카를 하는데 네이지 부인이 두 손으로 인정할 맛이야. 오늘 오후엔 우리 집에서 점심을 하게, 진짜로 먹어야 해, 샌드위치는 안 돼.
 
-130. KAIO: Pode deixar que eu vou, e vou levar uma torta pra sua mulher. Aí a gente combina os detalhes da subida do rio. Estou ansioso pra ver o resto do caminho até o garimpo, mesmo que eu esteja com um pouco de medo.
+133. KAIO: Pode deixar que eu vou, e vou levar uma torta pra sua mulher. Aí a gente combina os detalhes da subida do rio. Estou ansioso pra ver o resto do caminho até o garimpo, mesmo que eu esteja com um pouco de medo.
      카이우: 꼭 갈게요, 부인께 드릴 파이도 가져갈게요. 그때 강을 거슬러 가는 세부 계획을 정해요. 조금 무섭긴 해도 채굴장까지 가는 나머지 길이 궁금해요.
 
-131. CAPITÃO BETO: Medo é bom, rapaz. O medo faz o homem olhar duas vezes antes de pisar. Só desconfie do sujeito que diz que não tem medo de nada, porque ele está mentindo ou é perigoso demais.
+134. CAPITÃO BETO: Medo é bom, rapaz. O medo faz o homem olhar duas vezes antes de pisar. Só desconfie do sujeito que diz que não tem medo de nada, porque ele está mentindo ou é perigoso demais.
      베투 선장: 두려움은 좋은 거야, 젊은이. 두려움이 있으면 밟기 전에 두 번 보게 되거든. 아무것도 안 무섭다는 사람만 경계하게, 거짓말을 하거나 너무 위험한 사람이니까.
 
-132. KAIO: Vou guardar essa. E o homem do sorriso, quando ele voltar, eu quero estar a três passos de distância, não a três metros. Porque quem sorri demais, às vezes, já sabe o que vem depois.
+135. KAIO: Vou guardar essa. E o homem do sorriso, quando ele voltar, eu quero estar a três passos de distância, não a três metros. Porque quem sorri demais, às vezes, já sabe o que vem depois.
      카이우: 기억해 둘게요. 웃는 남자가 돌아오면 삼 미터가 아니라 세 걸음 거리에 있고 싶어요. 너무 많이 웃는 사람은 가끔 다음에 올 일을 이미 알고 있으니까요.
 
 

@@ -3,24 +3,24 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아 ABIN 청사 4층 "작은 방", 구내 카페, 카이우의 아파트 · 시점/날짜: 3월 첫째 주 월요일~목요일, 현재
 > - 등장인물: KAIO, HELENA, TADEU, JÚLIA ANTUNES(신입, 26세), BRUNO CARVALHO(신입, 29세, 전 경찰), DONA NEIDE(전화), LUÍZA, ÍCARO
-> - 난이도: B1~B2 · 첩보 기술: 커버스토리(lenda) 만들기 — 진짜에 가깝게, 단순하게, 확인 가능하게, 반복 연습으로 몸에 붙이는 위장 신분 · 일상 대화 장면: 장면 4(구어체 리듬·음식·축구, 어머니와 전화), 장면 8(정치 농담·가족 식사)
+> - 난이도: B1~B2 · 첩보 기술: 접선 신호(sinais de contato) — 처음 만나는 상대를 알아보고, 안전 여부를 알리고, 위험하면 취소하는 인식·안전·취소 신호를 짜는 기술 · 일상 대화 장면: 장면 4(구어체 리듬·음식·축구, 어머니와 전화), 장면 8(정치 농담·가족 식사)
 > - 말투·방언 포인트: 카이우는 리우식(caraca, pô, tá ligado), 엘레나는 미나스식(uai, trem, nó), 타데우는 페르남부쿠식(oxente, visse?), 브루누는 고이아스 억양의 경찰 어투(조금 딱딱함), 줄리아는 정확하고 학구적인 표준어
 
 ## 핵심 표현
-- **cobertura** — 위장, 커버(첩보 용어, 위장 신분이나 직업)
-- **contar a lenda** — 위장 신분 이야기를 (연습해서) 말하다
-- **ficar o mais perto possível da verdade** — 가능한 한 진실에 가깝게 하다
+- **sinal de reconhecimento** — 인식 신호(처음 만나는 접촉 상대를 알아보는 약속된 표시)
+- **sinal de segurança** — 안전 신호("와도 된다"를 알리는 표시)
+- **sinal de cancelamento** — 취소 신호(접선을 그만둘 때 쓰는 표시)
+- **falso positivo** — 오탐(우연한 행동을 신호로 착각하는 것)
+- **passar batido** — 눈에 안 띄고 지나가다
+- **de cabeça** — 외워서, 머릿속으로(종이 없이)
 - **dar o braço a torcer** — 자기 잘못이나 패배를 인정하다
 - **bater o olho** — 슬쩍 보고 알아채다(예: bati o olho = 한눈에 봤다)
 - **segurar a onda** — 침착하게 버티다
 - **sem rodeios** — 돌려 말하지 않고
 - **trem** — (미나스) 물건, 일, 것(만능 단어)
-- **entregar de bandeja** — 쟁반에 담아 주듯 쉽게 넘겨주다
 - **ao pé da letra** — 글자 그대로, 곧이곧대로
-- **de olhos fechados** — 눈 감고도, 완전히 익숙하게
 - **de cara fechada** — 뚱한 표정으로
-- **não ter jeito** — 어쩔 수 없다, 못 말린다
-- **tá ligado(a)** — 알지, 무슨 말인지 알겠지(리우 구어체)
+- **mão levantada** — 손을 든 채(연습을 멈추라는 신호)
 
 ## 대본
 
@@ -260,58 +260,45 @@
      카이우: 할게요, 엄마. 뽀뽀 보내요, 시다 부인께 안부 전해 주세요, 사위 얘기는 하지 말고요, 아셨죠? 그건 위험한 일이에요.
 
 
-### 장면 5 — 작은 방, 오후 (카이우가 커버스토리를 가르치는 첫 수업)
-059. KAIO: Vamos ao primeiro exercício. Cada um de vocês vai criar uma cobertura, ou seja, uma história sobre quem é e o que faz, que dure cinco minutos de conversa com um estranho. Júlia, começa você.
-     카이우: 첫 연습을 하죠. 각자 커버, 즉 자신이 누구고 뭘 하는지에 대한 이야기를 만들어요, 낯선 사람과 5분간 대화가 이어질 정도로요. 줄리아, 네가 먼저 해요.
+### 장면 5 — 작은 방, 오후 (카이우가 접선 신호를 가르치는 첫 수업)
+059. KAIO: Vamos ao primeiro exercício, e ele parece bobo: como dois desconhecidos se reconhecem num lugar cheio de gente sem dizer "oi, eu sou da ABIN"? A resposta se chama sinal de reconhecimento, e hoje a gente vai montar um do zero.
+     카이우: 첫 연습을 하죠. 시시해 보이지만요. 사람 많은 곳에서 "안녕, 나 ABIN인데요"라고 말하지 않고 서로 모르는 두 사람이 어떻게 알아볼까요? 답은 인식 신호이고, 오늘 그걸 처음부터 만들어 봐요.
 
+060. JÚLIA: Eu pensei num livro embaixo do braço, tipo um romance de capa vermelha. É fácil de ver de longe e ninguém estranha quem carrega um livro.
+     줄리아: 빨간 표지 소설책을 팔 밑에 끼는 걸 생각했어요. 멀리서도 잘 보이고 책 들고 있는 사람을 이상하게 보진 않잖아요.
 
-060. JÚLIA: Eu pensei em ser uma pesquisadora de turismo na Amazônia, doutora, trabalhando com um instituto na Suíça. Acho que isso explicaria as viagens e o fato de eu ficar fazendo perguntas.
-     줄리아: 아마존 관광을 연구하는 박사, 스위스 연구소와 일하는 사람이 되려고 생각했어요. 출장도 설명되고, 질문을 계속하는 것도 설명될 것 같아서요.
+061. KAIO: Bonito, só tem dois problemas. Um: capa vermelha tem em toda banca de jornal, e você teria dez pessoas "reconhecendo" você no mesmo dia. Dois: se alguém vigia o ponto, ele também vê o livro e já sabe quem é o seu contato.
+     카이우: 멋지네요, 근데 문제가 두 개예요. 하나, 빨간 표지는 가판대마다 있어서 같은 날 열 명이 당신을 "알아볼" 수 있어요. 둘, 누가 그 장소를 감시하면 그 사람도 책을 보고 당신 접선 상대가 누군지 알게 돼요.
 
+062. JÚLIA: Então o sinal precisa ser raro e natural ao mesmo tempo. Isso me parece contraditório, porque o que é raro costuma chamar atenção.
+     줄리아: 그러면 신호는 드물면서 자연스러워야 하네요. 모순 같아요, 드문 건 보통 눈에 띄니까요.
 
-061. KAIO: Bonito, só tem três problemas. Um, você tem vinte e seis anos e não tem cara de doutora há muito tempo. Dois, instituto na Suíça tem site, e site tem funcionário, e alguém pode ligar pra lá.
-     카이우: 멋지네요, 근데 문제가 세 개 있어요. 하나, 스물여섯에 박사 된 지 오래된 얼굴은 아니에요. 둘, 스위스 연구소엔 웹사이트가 있고, 사이트엔 직원이 있고, 누가 거기 전화해 볼 수 있어요.
+063. KAIO: Esse é o truque: raro pra quem procura, normal pra quem passa. Um jornal dobrado ao meio na página de esportes passa batido. Um guarda-chuva aberto num dia seco já é raro demais. A regra de ouro é objeto comum num arranjo combinado.
+     카이우: 그게 요령이에요. 찾는 사람에게는 드물고 지나가는 사람에게는 평범해야 해요. 스포츠면이 보이게 반으로 접은 신문은 눈에 안 띄죠. 맑은 날 펴 든 우산은 너무 드물고요. 황금률은 평범한 물건을 약속한 방식으로 두는 거예요.
 
+064. BRUNO: Na polícia, a gente combinava com informante um palito de dente na boca. Dois dias depois, o bairro inteiro sabia quem era o informante, e eu fiquei sem fonte e sem palito.
+     브루누: 경찰 시절에 정보원과 이쑤시개를 입에 물기로 정했습니다. 이틀 뒤엔 동네 사람 전부가 누가 정보원인지 알았고, 저는 정보원도 이쑤시개도 잃었죠.
 
-062. JÚLIA: E o terceiro problema? Eu sou muito boa em inglês, então pensei que seria um ponto a favor.
-     줄리아: 세 번째 문제는요? 저는 영어를 아주 잘해서 장점이라고 생각했거든요.
+065. KAIO: Por isso o sinal vale uma vez só. Sinal repetido vira assinatura. E todo encontro precisa de três sinais, não de um: o de reconhecimento, o de segurança e o de cancelamento.
+     카이우: 그래서 신호는 한 번만 써요. 반복된 신호는 서명이 되거든요. 그리고 접선 하나에 신호는 하나가 아니라 셋이에요. 인식 신호, 안전 신호, 취소 신호요.
 
+066. JÚLIA: Explica o de segurança, por favor. O de reconhecimento eu entendo, mas o que a pessoa diz com um sinal de segurança?
+     줄리아: 안전 신호를 설명해 주세요. 인식 신호는 알겠는데, 안전 신호로는 뭐라고 말하는 건가요?
 
-063. KAIO: O terceiro é o mais importante: quanto mais longe da sua vida real, mais difícil de sustentar. A regra de ouro é ficar o mais perto possível da verdade, mudando só o que realmente precisa mudar.
-     카이우: 세 번째가 가장 중요해요. 실제 삶에서 멀수록 유지하기 어려워요. 황금률은 가능한 한 진실에 가깝게 하고 꼭 필요한 것만 바꾸는 거예요.
+067. KAIO: Diz "pode vir, estou limpo e ninguém me acompanha". Por exemplo, o contato fica na mesa de sempre com a mochila na cadeira da esquerda. Se a mochila estiver na cadeira da direita, ou no chão, ele está dizendo "tem coisa errada, não se aproxime".
+     카이우: "와도 돼, 난 깨끗하고 아무도 안 따라왔어"라는 뜻이에요. 예를 들어 접촉 상대가 늘 앉는 테이블에서 배낭을 왼쪽 의자에 둬요. 오른쪽 의자나 바닥에 있으면 "뭔가 이상해, 다가오지 마"라는 말이에요.
 
+068. BRUNO: E o de cancelamento serve pra quando a gente é que desconfia. Eu não posso simplesmente dar meia-volta, né, porque isso também vira um sinal pra quem está olhando.
+     브루누: 취소 신호는 우리 쪽이 의심스러울 때 쓰는 거고요. 그냥 홱 돌아서면 안 되겠죠, 그것도 보는 사람에게는 신호가 되니까요.
 
-064. BRUNO: Então, na prática, se eu sou ex-policial, eu continuo sendo alguém que trabalhou com segurança, só que sem dizer onde nem pra quem?
-     브루누: 그러니까 실제로는 제가 전직 경찰이면 보안 일을 했던 사람으로 남되, 어디서 누구를 위해 했는지만 말하지 않는다는 건가요?
+069. KAIO: Exatamente. Quem vira de repente chama mais atenção do que quem segue andando. O cancelamento precisa de uma desculpa pronta: olhar o celular como quem recebeu mensagem, parar na banca pra comprar uma água, amarrar o sapato.
+     카이우: 맞아요. 갑자기 돌아서는 사람이 계속 걷는 사람보다 눈에 띄어요. 취소 신호에는 준비된 핑계가 있어야 해요. 문자를 받은 듯 휴대전화를 보거나, 가판대에서 물을 사거나, 신발 끈을 묶는 식으로요.
 
+070. JÚLIA: E tem que ser simples, imagino. Se eu tiver que lembrar seis gestos com a voz tremendo, vou esquecer os seis.
+     줄리아: 그리고 단순해야겠죠. 목소리가 떨리는데 동작 여섯 개를 기억해야 하면 여섯 개를 다 잊을 거예요.
 
-065. KAIO: Isso. Uma boa lenda é parecida com um bom jogo de dominó: poucas peças, todas encaixando. Se você inventa demais, na quinta pergunta a história desmonta e você não lembra mais o que disse.
-     카이우: 맞아요. 좋은 커버는 좋은 도미노 게임 같아요. 조각은 적고 전부 맞물려요. 너무 많이 지어내면 다섯 번째 질문에서 이야기가 무너지고, 뭘 말했는지 기억도 안 나요.
-
-
-066. JÚLIA: Então a minha cobertura seria algo como: trabalho com consultoria, estudei relações internacionais, gosto de viajar. Tudo isso é verdade, e só escondo o cliente.
-     줄리아: 그럼 제 커버는 이런 거겠네요. 컨설팅 일을 하고, 국제관계를 공부했고, 여행을 좋아한다. 전부 사실이고 고객만 숨기는 거죠.
-
-
-067. KAIO: Perfeito, é aí que eu queria chegar. E agora a segunda regra: a história tem que ser fácil de contar e difícil de checar. Ninguém desconfia de quem fala pouco e sem pressa.
-     카이우: 완벽해요, 제가 원한 게 그거예요. 이제 두 번째 규칙, 이야기는 말하기 쉽고 확인하기는 어려워야 해요. 말이 적고 서두르지 않는 사람은 아무도 의심하지 않아요.
-
-
-068. BRUNO: E se alguém insistir com perguntas? Eu já vi muito suspeito se enrolar justamente quando tentava parecer natural demais.
-     브루누: 누가 질문을 계속하면요? 너무 자연스러워 보이려다 꼬이는 용의자를 많이 봤습니다.
-
-
-069. KAIO: Aí você não tenta ganhar a discussão, você devolve a pergunta. "E você, trabalha com quê?" As pessoas adoram falar de si mesmas, e quem fala muito de si mesmo esquece de perguntar sobre você.
-     카이우: 그땐 논쟁에서 이기려 하지 말고 질문을 돌려줘요. "그쪽은 무슨 일 하세요?" 사람들은 자기 얘기를 좋아하고, 자기 얘기를 많이 하는 사람은 당신에 대해 묻는 걸 잊어요.
-
-
-070. JÚLIA: E tem alguma maneira de treinar isso antes de usar no mundo real? Porque no papel parece simples, mas eu acho que a minha voz vai tremer na hora H.
-     줄리아: 실전에서 쓰기 전에 연습할 방법이 있나요? 종이 위에선 간단해 보이지만 정작 그 순간엔 목소리가 떨릴 것 같아요.
-
-
-071. KAIO: A voz treme, sim, com todo mundo, inclusive comigo. A gente treina até a história virar rotina, como escovar os dentes. Amanhã vocês vão me contar a lenda de olhos fechados, três vezes seguidas.
-     카이우: 목소리는 떨려요, 모두가 그래요, 저도요. 이야기가 양치질처럼 일상이 될 때까지 연습해요. 내일은 눈을 감고 세 번 연속으로 커버를 말해 봐요.
-
+071. KAIO: Era exatamente isso que eu ia dizer. Sinal bom é o que a mão faz sozinha. Amanhã vocês vão me mostrar os três sinais, sem papel, pra um encontro imaginário na Rodoviária, e quarta-feira a gente ensaia com gente de verdade.
+     카이우: 제가 하려던 말이 바로 그거예요. 좋은 신호는 손이 알아서 하는 거예요. 내일은 종이 없이 세 신호를 보여 주세요, 터미널에서의 가상 접선으로요. 수요일에는 진짜 사람을 두고 연습해요.
 
 ### 장면 6 — 작은 방, 같은 날 늦은 오후 (엘레나가 건설사 계약 자료를 풀어 놓는다)
 072. HELENA: Vamos ver o que a gente tem. Esta pasta contém os extratos de contrato público da Alvorada nos últimos cinco anos. Reparem: são mais de quarenta aditivos, e quase todos aumentam o valor entre dez e vinte por cento.
@@ -386,58 +373,45 @@
      카이우: 브루누, 그 문장 잘 간직해요, 교재의 첫 문장이 될 거예요. 미리 말해 두는데 내일 아침 7시 로비, 많이 걸을 사람 복장으로요. 새 신발은 안 돼요.
 
 
-### 장면 7 — 작은 방, 수요일 오후 (신입의 첫 커버스토리 시연과 카이우의 지적)
-090. KAIO: Bruno, é a sua vez. Eu vou ser um desconhecido no ponto de ônibus, e você vai puxar conversa. Tem cinco minutos. Quando eu levantar a mão, a história acabou.
-     카이우: 브루누, 네 차례예요. 저는 버스 정류장의 낯선 사람이고 브루누가 말을 걸어요. 5분 줄게요. 제가 손을 들면 이야기는 끝이에요.
+### 장면 7 — 작은 방, 수요일 오후 (신입의 첫 접선 신호 시연과 카이우의 지적)
+090. KAIO: Bruno, é a sua vez. A Júlia faz o papel do contato esperando no café, e você chega de fora. Mostra pra mim os três sinais, na ordem, sem papel. Quando eu levantar a mão, o ensaio acabou.
+     카이우: 브루누, 네 차례예요. 줄리아가 카페에서 기다리는 접촉 상대 역을 하고, 브루누가 밖에서 들어가요. 세 신호를 순서대로 종이 없이 보여 줘요. 제가 손을 들면 연습 끝이에요.
 
+091. BRUNO: Certo. O de reconhecimento é um jornal dobrado ao meio embaixo do braço direito, com a página de esportes pra fora. O de segurança é a chave do carro em cima da mesa, e o de cancelamento é eu atender uma ligação falsa.
+     브루누: 알겠습니다. 인식 신호는 오른팔 밑에 스포츠면이 밖으로 나오게 반으로 접은 신문입니다. 안전 신호는 탁자 위의 자동차 키, 취소 신호는 가짜 전화를 받는 겁니다.
 
-091. BRUNO: Bom dia, tudo bem? Esse ônibus demora sempre assim? Eu trabalho com segurança de condomínio, sou novo aqui em Brasília, vim de Goiânia, e ainda estou me acostumando com os horários.
-     브루누: 안녕하세요, 잘 지내세요? 이 버스는 항상 이렇게 늦나요? 저는 아파트 단지 경비 일을 하고, 브라질리아엔 처음이에요, 고이아니아에서 왔고 아직 시간표에 적응하는 중이에요.
+092. KAIO: E o que a Júlia devolve? Você descreveu o seu lado, mas sinal é conversa, não monólogo. Como ela responde?
+     카이우: 줄리아는 뭘 돌려주죠? 자기 쪽만 설명했는데 신호는 대화지 독백이 아니에요. 그녀가 어떻게 응답하죠?
 
+093. BRUNO: Ela... hã... mexe o café, e eu entendo que... não, calma. Ela mexe o café, eu acho, e eu entendo que está tudo bem.
+     브루누: 그녀는... 어... 커피를 젓고, 저는 그걸 이해하고... 아니, 잠깐만요. 그녀가 커피를 젓는다고 생각하고, 저는 괜찮다는 뜻으로 알아들어요.
 
-092. KAIO: Tem demorado, sim. Você disse segurança de condomínio? Qual condomínio? Eu moro na Asa Norte e conheço quase todos os porteiros de lá.
-     카이우: 늦긴 하죠. 단지 경비라고 하셨나요? 어느 단지요? 저는 아사 노르치에 살아서 거기 수위분들은 거의 다 알아요.
+094. KAIO: Para aí. Mão levantada. Você percebeu o que aconteceu? Em três momentos você travou: no "hã", no "não, calma" e no "eu acho". Eu bati o olho e já senti que o sinal estava mal decorado.
+     카이우: 잠깐요. 손 올렸어요. 무슨 일이 있었는지 알겠어요? 세 번 막혔어요. "어", "아니 잠깐만요", "그렇게 생각해요"에서요. 한눈에 신호가 제대로 외워지지 않았다는 걸 알았어요.
 
+095. BRUNO: Poxa, eu estava indo bem até a resposta. Eu sempre fui bom em campana, mas decorar o gesto do outro é diferente. Admito, é mais difícil do que parece.
+     브루누: 이런, 응답 전까진 잘 가고 있었는데요. 잠복은 늘 잘했는데 상대 동작을 외우는 건 다르네요. 인정합니다, 보기보다 어렵습니다.
 
-093. BRUNO: É um condomínio novo, lá pro lado de... hã... é, perto de um mercado grande. Ainda não decorei o nome do lugar, porque eu fico na parte da administração.
-     브루누: 새 단지인데, 어느 쪽이냐면... 어... 큰 마트 근처예요. 아직 이름을 못 외웠어요, 관리 쪽에 있다 보니까요.
+096. KAIO: Dar o braço a torcer é o primeiro passo pra melhorar, então já ganhou um ponto. O problema é que mexer o café é um gesto que a Júlia faz o tempo todo. Se ele acontecer por hábito, você vai achar que é resposta, e isso se chama falso positivo.
+     카이우: 잘못을 인정하는 게 개선의 첫걸음이니 벌써 한 점 땄어요. 문제는 커피를 젓는 건 줄리아가 늘 하는 동작이라는 거예요. 습관적으로 해도 응답으로 착각하게 되는데, 그걸 오탐이라고 해요.
 
+097. JÚLIA: Então o gesto de resposta precisa ser algo que eu nunca faria sem querer. Tipo virar o celular com a tela pra baixo, no canto direito da mesa. Eu nunca faço isso, nem sozinha.
+     줄리아: 그럼 응답 동작은 제가 무심코는 절대 안 할 동작이어야겠네요. 휴대전화를 화면이 아래로 가게 탁자 오른쪽 모서리에 뒤집어 놓는 거요. 저는 혼자 있을 때도 그러지 않아요.
 
-094. KAIO: Para aí. Mão levantada. Você percebeu o que aconteceu? Você parou de falar em três momentos: no "lá pro lado de", no "hã" e no "ainda não decorei o nome". Eu bati o olho e já senti o cheiro de mentira.
-     카이우: 잠깐요. 손 올렸어요. 무슨 일이 있었는지 알겠어요? 세 번 말이 멈췄어요. "어느 쪽이냐면", "어", "아직 이름을 못 외웠어요"에서요. 한눈에 거짓말 냄새가 났어요.
+098. KAIO: Boa, e cabe numa mão só, com desculpa pronta. Repara que eu não te dei uma nota, eu te dei uma pergunta. Isso é o que o mundo real vai fazer o tempo todo.
+     카이우: 좋아요, 한 손으로 되고 핑계도 준비돼 있네요. 점수를 준 게 아니라 질문을 줬다는 걸 봐요. 현실 세계가 늘 하는 일이 그거예요.
 
+099. BRUNO: Então eu mostro o jornal de longe, e só deixo a chave em cima da mesa depois de sentar, pra o sinal de segurança aparecer só pra quem já está perto.
+     브루누: 그러니까 신문은 멀리서 보여 주고, 안전 신호인 키는 앉은 뒤에야 탁자에 놓아서 가까이 있는 사람에게만 보이게 하면 되겠네요.
 
-095. BRUNO: Poxa, eu estava indo bem até a pergunta do condomínio. Eu sempre fui bom em interrogar, mas ser interrogado é outra coisa. Eu admito, é mais difícil do que parece.
-     브루누: 이런, 단지 질문 전까진 잘 가고 있었는데요. 심문은 늘 잘했는데 심문받는 건 다른 문제네요. 인정합니다, 보기보다 어렵네요.
+100. KAIO: Isso, sinal de longe e sinal de perto, em dois tempos. Quem está vigiando só vê metade da conversa, e a gente quer que ele nunca consiga juntar as duas metades.
+     카이우: 맞아요, 먼 신호와 가까운 신호를 두 단계로요. 감시하는 사람은 대화의 절반만 보고, 우리는 그가 두 절반을 절대 못 맞추게 하고 싶어요.
 
-
-096. KAIO: Dar o braço a torcer é o primeiro passo pra melhorar, então já ganhou um ponto. Agora pensa: se o seu detalhe fosse real, você ia hesitar? Claro que não. A pessoa sabe onde mora e onde trabalha.
-     카이우: 잘못을 인정하는 게 개선의 첫걸음이니 벌써 한 점 땄어요. 이제 생각해 봐요, 세부 사항이 진짜라면 망설였을까요? 당연히 아니죠. 사람은 자기가 사는 곳과 일하는 곳을 알아요.
-
-
-097. BRUNO: Então o ideal é usar um lugar que eu conheça de verdade, como a rua onde eu morei em Goiânia, e só transportar pra Brasília a versão resumida.
-     브루누: 그러니까 제가 진짜로 아는 장소를, 예를 들어 고이아니아에서 살았던 길을 쓰고, 요약한 버전만 브라질리아로 옮기면 된다는 거네요.
-
-
-098. KAIO: Exatamente. Mentira boa é verdade com outra etiqueta. E repara que eu não te dei uma nota, eu te dei uma pergunta. Isso é o que o mundo real vai fazer o tempo todo.
-     카이우: 정확해요. 좋은 거짓말은 다른 라벨이 붙은 진실이에요. 그리고 점수를 준 게 아니라 질문을 줬다는 걸 봐요. 현실 세계가 늘 하는 일이 그거예요.
-
-
-099. JÚLIA: Eu posso tentar também? Eu estava observando e anotando mentalmente os pontos em que a pessoa trava, pra evitar os mesmos erros.
+101. JÚLIA: Eu posso tentar também? Eu estava anotando de cabeça os pontos em que a pessoa trava, pra evitar os mesmos erros.
      줄리아: 저도 해 봐도 될까요? 지켜보면서 사람이 막히는 지점을 머릿속으로 기록해서 같은 실수를 피하려고 했어요.
 
-
-100. KAIO: Pode, e já é um bom hábito você estudar o erro do outro, que sai mais barato que o seu. Mas hoje chega. Eu quero que vocês dois dormam com a lenda na cabeça.
-     카이우: 해도 돼요, 남의 실수를 공부하는 건 좋은 습관이에요, 내 실수보다 싸게 먹히니까요. 하지만 오늘은 여기까지. 둘 다 커버를 머리에 두고 자요.
-
-
-101. BRUNO: Eu vou dormir, mas sonhar com condomínio sem nome vai ser um pesadelo. Amanhã eu levo o endereço decorado, com o nome do porteiro e tudo.
-     브루누: 자겠지만 이름 없는 단지 꿈은 악몽일 겁니다. 내일은 수위 이름까지 포함해서 주소를 외워 오겠습니다.
-
-
-102. KAIO: Não precisa do porteiro, só precisa não travar. Se você inventar um porteiro, o próximo desconhecido vai querer saber como ele é, e você vai ter que inventar o rosto, a família e o time dele.
-     카이우: 수위까진 필요 없고 안 막히기만 하면 돼요. 수위를 지어내면 다음 낯선 사람이 그가 어떤 사람인지 물을 거고, 얼굴이랑 가족이랑 응원 팀까지 지어내야 해요.
-
+102. KAIO: Pode, e estudar o erro do outro é um bom hábito, sai mais barato que o seu. Mas hoje chega. Quero que vocês dois durmam com os três sinais na cabeça e me contem amanhã de manhã sem olhar o caderno.
+     카이우: 해도 돼요, 남의 실수를 공부하는 건 좋은 습관이에요, 내 실수보다 싸게 먹히니까요. 하지만 오늘은 여기까지. 둘 다 세 신호를 머리에 넣고 자고, 내일 아침 공책 안 보고 말해 줘요.
 
 ### 장면 8 — 카이우와 루이자의 아파트, 수요일 밤 (가족 저녁 식사와 정치 농담)
 103. LUÍZA: Chegou o herói das planilhas. Senta, a lasanha está esquentando e o meu irmão já abriu o vinho sem pedir licença, como sempre.

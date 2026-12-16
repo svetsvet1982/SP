@@ -2,10 +2,10 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 마나우스(호텔 방, 강변 성당, 도로·다리 앞, 병원 복도, 하숙집 골목 바, 검찰 사무실)  · 시점/날짜: 시즌말, 금요일 새벽 5시부터 밤까지
-> - 등장인물: 카이우(KAIO), 엘레나(HELENA), 타데우(TADEU), 네이지 부인(NEIDE), 치앙 푸르타두(TIÃO), 루시아(LÚCIA), 마를레니 킨탕(MARLENE), 제 두 히우(ZÉ), 닐송(NILSON), 성당지기 곤살루 씨(SACRISTÃO), 도로 경찰관(POLICIAL)
+> - 등장인물: 카이우(KAIO), 엘레나(HELENA), 타데우(TADEU), 네이지 부인(NEIDE), 티앙 푸르타두(TIÃO), 루시아(LÚCIA), 마를레니 킨탕(MARLENE), 제 두 히우(ZÉ), 니우송(NILSON), 성당지기 곤살루 씨(SACRISTÃO), 도로 경찰관(POLICIAL)
 > - 난이도: A2 · 첩보 기술: 비상 접선 규칙(encontro de emergência) — 약속 장소에 못 오면 몇 분까지 기다리고, 다음엔 어디서 무엇으로 신호를 보낼지 미리 정해 두는 방법(20분 대기 창, 대체 장소, 암호 단어) · 일상 대화 장면: 장면 7(어머니 전화, 음식·축구·종교), 장면 1(새벽 호텔 방, 구어체 유머)
-> - 말투·방언 포인트: 카이우는 리우식(caraca, pô, tá ligado), 엘레나는 미나스식(uai, trem, nó), 타데우는 페르남부쿠식(oxente, visse?), 닐송과 제는 아마존 억양, 성당지기는 느리고 조용한 말투, 시즌말이라 어휘는 쉽게, 감정은 짧은 문장으로
-> - 시즌말 반전: 허가서 담당 공무원 치앙 푸르타두가 교통사고로 숨진다(사고 장면은 직접 묘사하지 않고 결과와 대화로만).
+> - 말투·방언 포인트: 카이우는 리우식(caraca, pô, tá ligado), 엘레나는 미나스식(uai, trem, nó), 타데우는 페르남부쿠식(oxente, visse?), 니우송과 제는 아마존 억양, 성당지기는 느리고 조용한 말투, 시즌말이라 어휘는 쉽게, 감정은 짧은 문장으로
+> - 시즌말 반전: 허가서 담당 공무원 티앙 푸르타두가 교통사고로 숨진다(사고 장면은 직접 묘사하지 않고 결과와 대화로만).
 
 ## 핵심 표현
 - **ainda bem que** — 다행히도 ~해서
@@ -39,7 +39,7 @@
      엘레나: 좋은 꿈은 좋은 징조야, 팀이 나빠도. 이제 집중해. 계획을 처음부터 끝까지, 한 조각도 빼먹지 않고 다시 짚어 볼게.
 
 005. KAIO: Pode falar. O Tião sai de casa às cinco e quarenta, pega o livro na repartição e chega à igreja às seis e quarenta, na porta lateral. Eu espero ali.
-     카이우: 말씀하세요. 치앙 씨는 5시 40분에 집을 나서 사무실에서 장부를 꺼내 6시 40분에 성당 옆문에 도착해요. 저는 거기서 기다리고요.
+     카이우: 말씀하세요. 티앙 씨는 5시 40분에 집을 나서 사무실에서 장부를 꺼내 6시 40분에 성당 옆문에 도착해요. 저는 거기서 기다리고요.
 
 006. HELENA: E a regra de espera? Se ele atrasar, quanto tempo você espera, e o que você faz depois? Eu quero ouvir você dizer cada número, porque número decorado salva vida.
      엘레나: 대기 규칙은? 그가 늦으면 얼마나 기다리고 그다음엔 뭘 해? 숫자를 하나씩 말해 봐, 외운 숫자가 목숨을 살리니까.
@@ -48,7 +48,7 @@
      카이우: 20분, 7시까지 기다립니다. 안 나타나면 선불 휴대폰으로 딱 한 번 전화해요. 안 받으면 B안으로 바꿔 강 건너 성당 예비 접선 장소에서 8시에 봅니다.
 
 008. HELENA: Muito bem. E se um dos carros da vigilância seguir o Tião até a igreja, o que você faz com o livro?
-     엘레나: 아주 좋아. 그리고 감시 차량 중 하나가 치앙 씨를 성당까지 따라오면 장부는 어떻게 해?
+     엘레나: 아주 좋아. 그리고 감시 차량 중 하나가 티앙 씨를 성당까지 따라오면 장부는 어떻게 해?
 
 009. KAIO: Eu não pego o livro naquele momento. Eu faço uma volta, fingindo que sou um fiel que chegou para rezar, e passo o livro depois, dentro de um saco de pão, pela porta dos fundos.
      카이우: 그때는 장부를 받지 않아요. 기도하러 온 신자인 척 한 바퀴 돌고 나중에 뒷문으로 빵 봉지에 담아 건네받습니다.
@@ -115,10 +115,10 @@
 ### 장면 3 — 마나우스, 강변 성당 옆문, 금요일 아침 6시 55분 (응답 없는 전화)
 
 029. KAIO: Alô, seu Tião? Aqui é o Kaio, o livro está comigo, muito bem guardado. O senhor já devolveu a chave? Eu só quero ouvir o senhor dizer "guaraná" e respirar mais tranquilo.
-     카이우: 여보세요, 치앙 씨? 카이우예요. 장부는 제게 안전하게 있어요. 열쇠는 돌려놓으셨나요? "과라나"라는 말만 들으면 마음이 놓일 것 같아요.
+     카이우: 여보세요, 티앙 씨? 카이우예요. 장부는 제게 안전하게 있어요. 열쇠는 돌려놓으셨나요? "과라나"라는 말만 들으면 마음이 놓일 것 같아요.
 
 030. TADEU: Kaio, é o Tadeu. Eu vi a ligação que você fez. O telefone do Tião não está conectado a nenhuma antena desde as seis e vinte e três. Está desligado ou está sem sinal.
-     타데우: 카이우, 타데우야. 네가 건 전화 기록을 봤어. 치앙 씨 휴대폰은 6시 23분부터 어떤 안테나에도 연결돼 있지 않아. 꺼졌거나 신호가 없어.
+     타데우: 카이우, 타데우야. 네가 건 전화 기록을 봤어. 티앙 씨 휴대폰은 6시 23분부터 어떤 안테나에도 연결돼 있지 않아. 꺼졌거나 신호가 없어.
 
 031. KAIO: Seis e vinte e três. Foi quando ele saiu da igreja, mais ou menos. Será que ele desligou de propósito, para devolver a chave sem ninguém ouvir a conversa?
      카이우: 6시 23분. 그가 성당을 나선 시각쯤이야. 열쇠를 돌려놓으면서 아무도 대화를 못 듣게 일부러 껐을까?
@@ -127,31 +127,31 @@
      타데우: 가능해. 규칙은 꺼 두고 저녁 7시에만 켜는 거였잖아. 그냥 따르는 중일 수도 있고, 난 커피 과다로 의심이 많아진 걸 수도 있어.
 
 033. KAIO: Eu queria acreditar nisso. Mas ele disse ao seu Gonçalo que não demoraria dez minutos. Já passou mais de meia hora, e o carro de apoio, onde está? Ele devia estar atrás do Tião.
-     카이우: 그러길 바라. 하지만 그는 곤살루 씨에게 10분도 안 걸린다고 했어. 벌써 30분이 지났고, 지원 차량은 어디 있지? 치앙 씨 뒤를 따라야 하는데.
+     카이우: 그러길 바라. 하지만 그는 곤살루 씨에게 10분도 안 걸린다고 했어. 벌써 30분이 지났고, 지원 차량은 어디 있지? 티앙 씨 뒤를 따라야 하는데.
 
 034. TADEU: Esse é o problema. O motorista ficou parado na rua de cima, esperando o carro do Tião passar, e ele não passou. O Tião saiu pelo outro lado, por uma rua que a gente não tinha previsto.
-     타데우: 그게 문제야. 운전사가 윗길에서 치앙 씨 차가 지나가길 기다렸는데 안 지나갔어. 그는 우리가 예상 못 한 다른 길로 나갔어.
+     타데우: 그게 문제야. 운전사가 윗길에서 티앙 씨 차가 지나가길 기다렸는데 안 지나갔어. 그는 우리가 예상 못 한 다른 길로 나갔어.
 
 035. KAIO: Então ninguém viu o caminho dele de casa até a igreja, e da igreja até a repartição. É um buraco enorme na nossa cadeia de segurança, e foi uma falha do plano, e não do Tião.
-     카이우: 그럼 집에서 성당, 성당에서 관청까지 그의 경로를 아무도 못 봤다는 거네. 우리 안전 사슬의 큰 구멍이고 치앙 씨가 아니라 계획의 결함이야.
+     카이우: 그럼 집에서 성당, 성당에서 관청까지 그의 경로를 아무도 못 봤다는 거네. 우리 안전 사슬의 큰 구멍이고 티앙 씨가 아니라 계획의 결함이야.
 
 036. TADEU: Eu não vou discutir de quem é a culpa agora. Vou ligar para o motorista e mandar ele circular pela avenida da ponte, que é o caminho mais curto entre a igreja e a repartição.
      타데우: 지금은 누구 잘못인지 따지지 않을게. 운전사에게 전화해서 성당과 관청 사이 가장 짧은 길인 다리 쪽 대로를 돌게 할게.
 
 037. KAIO: Faz isso agora. E eu vou ligar para o Nilson e dizer a palavra. Se a gente precisar tirar o Tião e a família daqui, não pode ter nem um minuto de demora.
-     카이우: 지금 해. 난 닐송에게 전화해서 그 단어를 말할게. 치앙 씨와 가족을 빼내야 한다면 1분도 지체해선 안 돼.
+     카이우: 지금 해. 난 니우송에게 전화해서 그 단어를 말할게. 티앙 씨와 가족을 빼내야 한다면 1분도 지체해선 안 돼.
 
 038. KAIO: Nilson, é o Kaio. Está chovendo. Eu repito: está chovendo. Liga o motor e espera por mim, mas ainda não decola. Pode ser alarme falso, só que eu não quero arriscar.
-     카이우: 닐송, 카이우예요. 비가 오고 있어요. 다시 말해요, 비가 와요. 시동을 걸고 기다려 주세요, 아직 이륙은 하지 말고요. 오경보일 수도 있지만 위험을 감수하고 싶지 않아요.
+     카이우: 니우송, 카이우예요. 비가 오고 있어요. 다시 말해요, 비가 와요. 시동을 걸고 기다려 주세요, 아직 이륙은 하지 말고요. 오경보일 수도 있지만 위험을 감수하고 싶지 않아요.
 
 039. NILSON: Entendido, seu Kaio. O motor já está esquentando e a medalhinha está no lugar. Eu espero até o senhor falar. Que Nossa Senhora ajude o seu amigo.
-     닐송: 알겠어요, 카이우 씨. 엔진이 데워지고 있고 메달도 제자리에 있어요. 말씀하실 때까지 기다릴게요. 성모님께서 친구분을 도우시길.
+     니우송: 알겠어요, 카이우 씨. 엔진이 데워지고 있고 메달도 제자리에 있어요. 말씀하실 때까지 기다릴게요. 성모님께서 친구분을 도우시길.
 
 040. TADEU: Kaio, o motorista de apoio acabou de me ligar, e a voz dele está estranha. Ele está na avenida da ponte e disse que tem uma fila enorme de carros parados, com policiais e uma ambulância.
      타데우: 카이우, 지원 운전사가 방금 전화했는데 목소리가 이상해. 다리 쪽 대로에 있는데 경찰과 구급차가 있고 차가 엄청 길게 서 있대.
 
 041. KAIO: Uma ambulância? Eu não... Tadeu, pergunta a ele se dá para ver os carros do acidente. Pergunta a cor, a marca, e se é um carro pequeno e branco, como o do Tião.
-     카이우: 구급차? 난... 타데우, 사고 차량이 보이는지 물어봐. 색깔과 차종, 치앙 씨처럼 작은 흰 차인지도.
+     카이우: 구급차? 난... 타데우, 사고 차량이 보이는지 물어봐. 색깔과 차종, 티앙 씨처럼 작은 흰 차인지도.
 
 042. TADEU: Ele disse que é um carro pequeno e branco, Kaio. Bateu na proteção da ponte, na curva antes de chegar à repartição. Eu sinto muito, mas eu acho que é ele.
      타데우: 작은 흰색 차래, 카이우. 관청 앞 다리 커브 방호벽에 부딪혔대. 미안하지만 그 사람인 것 같아.
@@ -174,7 +174,7 @@
      경찰관: 유감입니다, 선생님. 운전자는 숨졌습니다. 구조대가 8분 만에 왔지만 할 수 있는 게 없었어요. 차가 커브에서 빠른 속도로 방호벽을 들이받았습니다.
 
 048. KAIO: Alta velocidade? Seu Tião nunca passava de quarenta por hora. Ele tinha medo de dirigir rápido, era um homem prudente em tudo na vida. Isso não bate com o que eu sei dele.
-     카이우: 고속이라고요? 치앙 씨는 시속 40을 넘긴 적이 없어요. 빠른 운전이 무서운 신중한 사람이었죠. 제가 아는 그와 맞지 않아요.
+     카이우: 고속이라고요? 티앙 씨는 시속 40을 넘긴 적이 없어요. 빠른 운전이 무서운 신중한 사람이었죠. 제가 아는 그와 맞지 않아요.
 
 049. POLICIAL: Pode ser que ele tenha passado mal, ou que o freio tenha falhado. A perícia vai dizer. Mas não tinha marca de freada no asfalto, senhor, e isso é estranho. Eu não deveria comentar isso.
      경찰관: 몸이 안 좋았거나 브레이크가 고장 났을 수 있죠. 감식이 말해 줄 겁니다. 하지만 도로에 제동 흔적이 없었어요, 선생님. 이상한 일입니다. 제가 이런 말씀을 드리면 안 되는데요.
@@ -209,19 +209,19 @@
      마를레니: 알아요. 동료가 이미 알려 줬어요. 팀에게 병원에서 가족과 기다리라고 했지만 제가 직접 가야 해요. 같이 가겠어요? 그를 진짜 아는 사람이 필요할 거예요.
 
 059. KAIO: Eu vou, sim. Mas, doutora, antes de ir, eu preciso dizer uma coisa que está me queimando por dentro: isso não foi acidente. O Tião nunca dirigia rápido, não tinha marca de freada, e o celular sumiu.
-     카이우: 가겠습니다. 하지만 검사님, 가기 전에 속을 태우는 말을 해야겠어요. 이건 사고가 아니에요. 치앙 씨는 빠르게 운전한 적이 없고 제동 흔적도 없고 휴대폰은 사라졌어요.
+     카이우: 가겠습니다. 하지만 검사님, 가기 전에 속을 태우는 말을 해야겠어요. 이건 사고가 아니에요. 티앙 씨는 빠르게 운전한 적이 없고 제동 흔적도 없고 휴대폰은 사라졌어요.
 
 060. MARLENE: Eu também penso assim, mas eu tenho que ser cuidadosa. Sem prova, a minha opinião não vale nada na frente de um juiz. Eu vou pedir a perícia federal e a análise do carro, com cadeia de custódia completa.
      마를레니: 저도 그렇게 생각하지만 신중해야 해요. 증거 없이는 제 의견이 판사 앞에서 아무 가치가 없어요. 완전한 보관 사슬과 함께 연방 감식과 차량 분석을 요청할 겁니다.
 
 061. KAIO: E o livro? Ele está no cofre da igreja, com o seu Gonçalo e uma fita assinada. Foi a última coisa que o Tião fez. Se o livro sumisse também, eu não aguentava, doutora.
-     카이우: 그리고 장부는요? 성당 금고에 곤살루 씨와 서명한 테이프와 함께 있어요. 치앙 씨가 마지막으로 한 일이에요. 장부까지 사라졌다면 견디지 못했을 거예요.
+     카이우: 그리고 장부는요? 성당 금고에 곤살루 씨와 서명한 테이프와 함께 있어요. 티앙 씨가 마지막으로 한 일이에요. 장부까지 사라졌다면 견디지 못했을 거예요.
 
 062. MARLENE: Eu mando agora uma equipe de dois agentes federais para buscar o livro e levar ao cofre número quatro. O senhor assina a entrega, e eu assino o recebimento. O caminho dele tem que ficar perfeito.
      마를레니: 지금 연방 요원 두 명을 보내 장부를 가져와 4번 금고에 넣겠습니다. 당신이 인도에 서명하고 제가 인수에 서명하죠. 장부의 경로는 완벽해야 해요.
 
 063. KAIO: Faça isso. Eu vou ficar com ele na igreja até a equipe chegar, porque eu prometi ao Tião que cuidava do livro. Quero cumprir a palavra, pelo menos nisso.
-     카이우: 그렇게 하세요. 팀이 올 때까지 성당에서 장부와 함께 있겠어요. 치앙 씨에게 장부를 돌보겠다고 약속했거든요. 적어도 그것만은 약속을 지키고 싶어요.
+     카이우: 그렇게 하세요. 팀이 올 때까지 성당에서 장부와 함께 있겠어요. 티앙 씨에게 장부를 돌보겠다고 약속했거든요. 적어도 그것만은 약속을 지키고 싶어요.
 
 064. MARLENE: Eu entendo o senhor, mas não se culpe, Kaio. Eu também me pergunto o que eu poderia ter feito diferente, e a resposta é sempre a mesma: nada. A gente fez tudo certo, e mesmo assim eles chegaram primeiro.
      마를레니: 이해해요, 하지만 자책하지 말아요, 카이우. 저도 뭘 다르게 할 수 있었나 자문하는데 답은 늘 같아요. 아무것도 없다는 것. 우린 다 올바르게 했는데도 그들이 먼저 왔어요.
@@ -302,10 +302,10 @@
 088. NEIDE: Isso! E, domingo, o Tijuca joga e a gente vai rezar, xingar e comer pastel, tudo junto. Dá tudo certo, meu filho. A gente se fala à noite, tá bom? Eu te amo.
      네이지 부인: 그렇지! 일요일에 치주카가 뛰면 같이 기도하고 욕하고 파스텔도 먹자꾸나. 다 잘될 거야, 아들아. 밤에 다시 얘기하자, 알았지? 사랑한다.
 
-### 장면 8 — 마나우스, 길모퉁이 바, 금요일 오후 3시 (제와 닐송, 조용한 추도)
+### 장면 8 — 마나우스, 길모퉁이 바, 금요일 오후 3시 (제와 니우송, 조용한 추도)
 
 089. ZÉ: Seu Kaio, eu soube agora há pouco, quando a dona Cida chegou chorando na minha porta. Ela disse que o carro preto passou rápido pela rua do seu Tião às cinco e meia, e voltou vazio, dez minutos depois.
-     제: 카이우 씨, 방금 시다 부인이 울면서 문 앞에 와서 알았어요. 검은 차가 5시 반에 치앙 씨 거리를 빠르게 지나 10분 뒤 빈 채로 돌아왔다고 해요.
+     제: 카이우 씨, 방금 시다 부인이 울면서 문 앞에 와서 알았어요. 검은 차가 5시 반에 티앙 씨 거리를 빠르게 지나 10분 뒤 빈 채로 돌아왔다고 해요.
 
 090. KAIO: Cinco e meia, dez minutos depois. Isso quer dizer que alguém foi à casa dele antes de ele sair, ou ficou esperando no começo da avenida da ponte. Zé, você pode escrever isso, com o nome da dona Cida?
      카이우: 5시 반, 10분 뒤. 그가 나오기 전에 누가 집에 갔거나 다리 대로 초입에서 기다렸다는 뜻이에요. 제, 시다 부인 이름과 함께 적어 줄 수 있어요?
@@ -314,45 +314,45 @@
      제: 쓸 수 있지만 그분은 경찰과 얘기하길 무서워해요. 당신은 다르다, 귀 기울이고 아무도 고통받게 두지 않는다고 말했죠. 그분께 일부러 거짓말한 건 처음이에요.
 
 092. KAIO: Não foi mentira, Zé. Eu vou tentar ser isso, mesmo que eu falhe hoje. Eu devia ter tirado o Tião de casa na noite de quinta, quando a Helena queria. Eu dei o braço a torcer para o plano mais calmo.
-     카이우: 거짓말이 아니에요, 제. 오늘 실패해도 그렇게 되도록 노력할게요. 목요일 밤에 엘레나 팀장님이 원했을 때 치앙 씨를 집에서 빼냈어야 했어요. 저는 더 차분한 계획에 양보했어요.
+     카이우: 거짓말이 아니에요, 제. 오늘 실패해도 그렇게 되도록 노력할게요. 목요일 밤에 엘레나 팀장님이 원했을 때 티앙 씨를 집에서 빼냈어야 했어요. 저는 더 차분한 계획에 양보했어요.
 
 093. NILSON: Seu Kaio, eu desliguei o avião e voltei para o bar, porque eu não conseguia ficar sozinho no hangar. Me desculpe se eu falo errado, mas ninguém sabia o que ia acontecer. A decisão foi de todos.
-     닐송: 카이우 씨, 비행기를 끄고 바로 돌아왔어요. 격납고에 혼자 있을 수가 없었거든요. 잘못 말해도 이해해 주세요, 하지만 아무도 무슨 일이 생길지 몰랐어요. 결정은 모두의 것이었어요.
+     니우송: 카이우 씨, 비행기를 끄고 바로 돌아왔어요. 격납고에 혼자 있을 수가 없었거든요. 잘못 말해도 이해해 주세요, 하지만 아무도 무슨 일이 생길지 몰랐어요. 결정은 모두의 것이었어요.
 
 094. KAIO: Obrigado, Nilson. Eu sei que vocês dois só queriam ajudar. Hoje eu não tenho palavras, mas eu quero fazer um brinde silencioso, com um guaraná, em homenagem ao Tião.
-     카이우: 고마워요, 닐송. 두 분이 돕고 싶어 한 것만 알아요. 오늘은 할 말이 없지만 치앙 씨를 위해 과라나로 조용히 건배하고 싶어요.
+     카이우: 고마워요, 니우송. 두 분이 돕고 싶어 한 것만 알아요. 오늘은 할 말이 없지만 티앙 씨를 위해 과라나로 조용히 건배하고 싶어요.
 
 095. ZÉ: Então bora, seu Kaio. Garçom, três guaranás bem gelados! Esse é pelo seu Tião, que era um homem direito, e que merecia um fim muito melhor do que um poste de ponte.
-     제: 그럼 해요, 카이우 씨. 웨이터, 아주 차가운 과라나 세 잔이요! 정직한 사람이었고 다리 기둥보다 훨씬 나은 끝을 맞았어야 할 치앙 씨를 위해서요.
+     제: 그럼 해요, 카이우 씨. 웨이터, 아주 차가운 과라나 세 잔이요! 정직한 사람이었고 다리 기둥보다 훨씬 나은 끝을 맞았어야 할 티앙 씨를 위해서요.
 
 096. NILSON: Que a gente nunca esqueça o nome dele, nem a cara dele. Ele passou a vida carimbando papel dos outros, e na hora que importava ele assinou o próprio nome.
-     닐송: 우리가 그의 이름과 얼굴을 영원히 잊지 않기를. 평생 남의 서류에 도장만 찍다가 중요한 순간에 자기 이름으로 서명했어요.
+     니우송: 우리가 그의 이름과 얼굴을 영원히 잊지 않기를. 평생 남의 서류에 도장만 찍다가 중요한 순간에 자기 이름으로 서명했어요.
 
 097. KAIO: É isso mesmo, Nilson. Ele assinou o próprio nome, e esse é um tipo de coragem que a maioria das pessoas nunca vai ter. À memória do seu Tião. Saúde.
-     카이우: 바로 그거예요, 닐송. 그는 자기 이름으로 서명했고, 그건 대부분의 사람들이 평생 못 가질 용기죠. 치앙 씨를 기리며. 건배.
+     카이우: 바로 그거예요, 니우송. 그는 자기 이름으로 서명했고, 그건 대부분의 사람들이 평생 못 가질 용기죠. 티앙 씨를 기리며. 건배.
 
-### 장면 9 — 마나우스 외곽 소형 비행장 격납고 앞, 금요일 오후 5시 (닐송이 본 검은 차)
+### 장면 9 — 마나우스 외곽 소형 비행장 격납고 앞, 금요일 오후 5시 (니우송이 본 검은 차)
 
 098. NILSON: Seu Kaio, eu preciso contar uma coisa que eu lembrei agora. Hoje de madrugada, às quatro e meia, um carro preto parou na estrada do hangar, apagou o farol e ficou lá uns dez minutos. Eu achei que era namorado perdido.
-     닐송: 카이우 씨, 방금 생각난 게 있어요. 오늘 새벽 4시 반에 검은 차가 격납고 길에 서서 전조등을 끄고 10분쯤 있었어요. 길 잃은 연인이겠거니 했죠.
+     니우송: 카이우 씨, 방금 생각난 게 있어요. 오늘 새벽 4시 반에 검은 차가 격납고 길에 서서 전조등을 끄고 10분쯤 있었어요. 길 잃은 연인이겠거니 했죠.
 
 099. KAIO: Um carro preto, às quatro e meia, perto do seu hangar? Então eles sabiam que você era o piloto de reserva. Alguém contou, ou alguém seguiu a gente desde o almoço de terça.
      카이우: 검은 차가 새벽 4시 반에 격납고 근처에? 그럼 당신이 예비 조종사라는 걸 알았군요. 누가 말했거나 화요일 점심부터 우릴 따라온 거예요.
 
 100. NILSON: Eu não falei com ninguém, seu Kaio, eu juro pela medalhinha. Mas lá no aeroporto todo mundo fala demais, e o mecânico, o Valmir, me perguntou semana passada para quem eu ia voar na sexta.
-     닐송: 아무에게도 말 안 했어요, 메달에 걸고 맹세해요. 하지만 공항에선 다들 말이 많고 정비사 발미르가 지난주에 금요일에 누구를 태우냐고 물었어요.
+     니우송: 아무에게도 말 안 했어요, 메달에 걸고 맹세해요. 하지만 공항에선 다들 말이 많고 정비사 발미르가 지난주에 금요일에 누구를 태우냐고 물었어요.
 
 101. KAIO: E o que você respondeu a ele? Pense com calma, porque cada palavra agora pode fazer a diferença para a investigação.
      카이우: 뭐라고 답했어요? 차분히 생각해 봐요. 이제 한 마디 한 마디가 수사에 큰 차이를 만들 수 있어요.
 
 102. NILSON: Eu disse que ia levar um turista que gosta de peixe para ver o rio, nada mais. Mas ele riu e falou: "Turista de terno, né?". Eu não dei importância, e agora eu estou com a cabeça pesada.
-     닐송: 물고기 좋아하는 관광객을 강 구경에 모신다고만 했어요. 그런데 웃으면서 "양복 입은 관광객이죠?"라고 했어요. 대수롭지 않게 넘겼는데 이제 머리가 무겁네요.
+     니우송: 물고기 좋아하는 관광객을 강 구경에 모신다고만 했어요. 그런데 웃으면서 "양복 입은 관광객이죠?"라고 했어요. 대수롭지 않게 넘겼는데 이제 머리가 무겁네요.
 
 103. KAIO: Não se culpe, Nilson. Tudo isso ainda é só uma pista, mas eu vou passar o nome do Valmir à doutora. A gente pergunta com educação, com testemunha, e com o caderno aberto.
-     카이우: 자책하지 마요, 닐송. 이건 아직 단서일 뿐이지만 발미르 이름을 검사님께 전할게요. 예의 바르게, 증인을 두고 노트를 펴 놓고 물을 겁니다.
+     카이우: 자책하지 마요, 니우송. 이건 아직 단서일 뿐이지만 발미르 이름을 검사님께 전할게요. 예의 바르게, 증인을 두고 노트를 펴 놓고 물을 겁니다.
 
 104. NILSON: E se ele for um dos homens deles? Eu conheço o Valmir há dez anos. Ele sempre foi um bom homem, que tem filho para criar. Eu não quero acreditar nisso.
-     닐송: 그가 그들 편이라면요? 발미르를 10년 알았어요. 늘 좋은 사람이었고 키울 아이도 있어요. 믿고 싶지 않아요.
+     니우송: 그가 그들 편이라면요? 발미르를 10년 알았어요. 늘 좋은 사람이었고 키울 아이도 있어요. 믿고 싶지 않아요.
 
 105. KAIO: Eu também não quero, mas a gente descobre aos poucos, sem pressa. Por hoje, vá para casa, tome um banho e janta com a sua família. Amanhã a gente recomeça com a cabeça mais fria.
      카이우: 저도 믿기 싫지만 서두르지 않고 차차 알아낼 거예요. 오늘은 집에 가서 씻고 가족과 저녁 드세요. 내일 더 차가운 머리로 다시 시작해요.
@@ -363,22 +363,22 @@
      엘레나: 공군 편으로 오후 4시에 마나우스에 도착해서 검사님 방에 와 있어. 민낯에 마음이 무거워. 카이우, 괜찮니? 다시 묻진 않을게.
 
 107. KAIO: Eu estou de pé, chefe. É o que eu posso dizer. Eu estou aqui para fazer o que precisar. Eu li o bilhete do Tião umas dez vezes, e eu sei de cor cada palavra.
-     카이우: 서 있어요, 팀장님. 그게 제가 할 수 있는 말이에요. 필요한 건 뭐든 하러 왔고요. 치앙 씨 쪽지를 열 번쯤 읽어서 한 줄 한 줄 외워요.
+     카이우: 서 있어요, 팀장님. 그게 제가 할 수 있는 말이에요. 필요한 건 뭐든 하러 왔고요. 티앙 씨 쪽지를 열 번쯤 읽어서 한 줄 한 줄 외워요.
 
 108. TADEU: Eu tenho notícias, e não são boas, mas ajudam. A perícia federal olhou o carro do Tião por quatro horas. O sistema de freio foi aberto, quer dizer, alguém cortou o tubo do fluido, e não foi um corte de acidente.
-     타데우: 소식이 있는데 좋진 않지만 도움은 돼요. 연방 감식이 치앙 씨 차를 네 시간 살폈어요. 브레이크 시스템이 열려 있었어요. 누가 유압 튜브를 잘랐고 사고로 생긴 절단이 아니에요.
+     타데우: 소식이 있는데 좋진 않지만 도움은 돼요. 연방 감식이 티앙 씨 차를 네 시간 살폈어요. 브레이크 시스템이 열려 있었어요. 누가 유압 튜브를 잘랐고 사고로 생긴 절단이 아니에요.
 
 109. KAIO: Então foi como eu pensei. Não foi acidente. Eles mexeram no carro durante a noite, talvez enquanto o Tião estava na igreja com a esposa, rezando. Que gente sem alma.
-     카이우: 그럼 제 생각이 맞았네요. 사고가 아니었어요. 밤사이, 어쩌면 치앙 씨가 아내와 성당에서 기도하던 동안 차를 건드렸군요. 영혼 없는 놈들.
+     카이우: 그럼 제 생각이 맞았네요. 사고가 아니었어요. 밤사이, 어쩌면 티앙 씨가 아내와 성당에서 기도하던 동안 차를 건드렸군요. 영혼 없는 놈들.
 
 110. HELENA: A doutora Marlene vai abrir um inquérito de homicídio hoje à noite. Agora é um caso de morte, e não só de corrupção. E isso muda tudo, porque a Polícia Federal entra de verdade, com delegado e tudo.
      엘레나: 마를레니 검사님이 오늘 밤 살인 수사를 열 거야. 이제 부패뿐 아니라 사망 사건이고, 그건 모든 걸 바꿔. 연방경찰이 수사관까지 데리고 진짜로 들어와.
 
 111. KAIO: Isso, ao menos, é uma coisa boa. Mas eu me pergunto, chefe: quem avisou os homens da antena de que o Tião ia sair mais cedo? Só nós quatro sabíamos o plano, e o Zé, e o Nilson.
-     카이우: 그건 적어도 좋은 일이죠. 하지만 팀장님, 치앙 씨가 일찍 나올 거라고 안테나 놈들에게 누가 알렸을까요? 계획을 아는 건 우리 넷, 그리고 제와 닐송뿐이었어요.
+     카이우: 그건 적어도 좋은 일이죠. 하지만 팀장님, 티앙 씨가 일찍 나올 거라고 안테나 놈들에게 누가 알렸을까요? 계획을 아는 건 우리 넷, 그리고 제와 니우송뿐이었어요.
 
 112. HELENA: Eu pensei nisso o dia inteiro, e não quero acusar ninguém sem prova. Mas existe outra explicação: eles não sabiam a hora, só sabiam que o Tião ia falar. Para esse tipo de gente, isso é o bastante.
-     엘레나: 하루 종일 그 생각을 했고 증거 없이 누구도 의심하고 싶지 않아. 하지만 다른 설명이 있어. 그들은 시간은 몰랐고 치앙 씨가 말하려 한다는 것만 알았어. 그런 사람들한텐 그걸로 충분해.
+     엘레나: 하루 종일 그 생각을 했고 증거 없이 누구도 의심하고 싶지 않아. 하지만 다른 설명이 있어. 그들은 시간은 몰랐고 티앙 씨가 말하려 한다는 것만 알았어. 그런 사람들한텐 그걸로 충분해.
 
 113. TADEU: Eu concordo. E olha o que eu achei no livro, junto com a doutora. As últimas páginas têm uma coluna que não aparece nos outros livros do IFAN. Chama-se "destino da remessa", e a maioria das linhas diz "Pará".
      타데우: 동의해요. 그리고 검사님과 함께 장부에서 찾은 걸 보세요. 마지막 페이지들에 IFAN의 다른 장부에는 없는 열이 있어요. "송금 목적지"인데 대부분 줄에 "파라"라고 쓰여 있어요.
@@ -387,7 +387,7 @@
      카이우: 파라. 그럼 금과 돈은 마나우스에 머물지 않는군요. 이동해요. 돈의 모든 여정에는 다른 것으로 변하는 곳이 있고 우리가 그곳을 찾아야 하죠.
 
 115. HELENA: Exatamente. É por isso que, depois do enterro do Tião, eu quero você em São Paulo e no Pará, com o Tadeu seguindo os números. Mas antes disso, a gente cuida da família dele, e a gente cumpre o que prometeu.
-     엘레나: 맞아. 그래서 치앙 씨 장례 뒤 너를 상파울루와 파라로 보내고 타데우가 숫자를 따라갈 거야. 그 전에 그의 가족을 돌보고 약속한 걸 지켜야 해.
+     엘레나: 맞아. 그래서 티앙 씨 장례 뒤 너를 상파울루와 파라로 보내고 타데우가 숫자를 따라갈 거야. 그 전에 그의 가족을 돌보고 약속한 걸 지켜야 해.
 
 116. KAIO: Eu cumpro. E eu quero estar no enterro, chefe, na primeira fila, com a camisa mais bonita que eu tiver. Ele merece ouvir o nome dele dito em voz alta por gente que o respeitou.
      카이우: 지킬게요. 그리고 장례식에도 팀장님, 맨 앞줄에서 가장 좋은 셔츠로 참석하고 싶어요. 그는 자신을 존경한 사람들이 이름을 크게 부르는 걸 들을 자격이 있어요.
@@ -398,13 +398,13 @@
 ### 장면 11 — 마나우스, 병원 복도, 금요일 밤 10시 (루시아와의 대화, 시즌말 반전의 끝)
 
 118. LÚCIA: Seu Kaio, eu queria agradecer ao senhor. Ontem à noite o Tião voltou para casa dizendo que tinha feito a coisa certa pela primeira vez na vida. Ele dormiu em paz, acredite, e acordou às cinco e meia sorrindo.
-     루시아: 카이우 씨, 감사하고 싶었어요. 어젯밤 치앙은 평생 처음 옳은 일을 했다며 집에 돌아왔어요. 믿으세요, 평안히 잤고 5시 반에 웃으며 일어났어요.
+     루시아: 카이우 씨, 감사하고 싶었어요. 어젯밤 티앙은 평생 처음 옳은 일을 했다며 집에 돌아왔어요. 믿으세요, 평안히 잤고 5시 반에 웃으며 일어났어요.
 
 119. KAIO: Dona Lúcia, eu é que preciso pedir perdão. Eu falei que ia cuidar da família, e hoje de manhã eu não estava na rua certa, na hora certa. Eu vou carregar isso pelo resto da vida.
      카이우: 루시아 부인, 용서를 구해야 하는 건 저예요. 가족을 돌보겠다고 했는데 오늘 아침 저는 제때 제 길에 없었어요. 평생 이 짐을 지고 갈 거예요.
 
 120. LÚCIA: Não, meu filho. O Tião escolheu o caminho dele. Eu o conheço há trinta anos, e quando ele decide, nem eu faço ele mudar. Ele deixou essa carta para mim também, junto da sua. Quer ouvir?
-     루시아: 아니에요, 젊은이. 치앙은 자기 길을 택했어요. 30년을 알았지만 마음먹으면 저도 못 바꿔요. 당신 것과 함께 제게도 이 편지를 남겼어요. 들어 보실래요?
+     루시아: 아니에요, 젊은이. 티앙은 자기 길을 택했어요. 30년을 알았지만 마음먹으면 저도 못 바꿔요. 당신 것과 함께 제게도 이 편지를 남겼어요. 들어 보실래요?
 
 121. KAIO: Se a senhora quiser ler, eu fico aqui ouvindo, no tempo que for preciso. Eu não vou a lugar nenhum.
      카이우: 읽고 싶으시면 필요한 만큼 여기서 듣겠습니다. 아무 데도 안 가요.
@@ -422,7 +422,7 @@
      카이우: 하하, 우리 어머니는 장군 둘을 합친 것보다 무서워요. 안녕히 계세요, 루시아 부인. 인생 최악의 날에도 들어 주셔서 감사합니다.
 
 126. MARLENE: Kaio, a Helena me contou o que o Tião escreveu sobre os outros papéis. Eu mandei uma equipe ao armário da sala dele agora há pouco. Era tarde demais: a gaveta de baixo estava vazia, e a pasta "Material de Escritório" tinha sumido.
-     마를레니: 카이우, 엘레나가 치앙 씨가 다른 서류에 관해 쓴 걸 알려 줬어요. 방금 팀을 그의 사무실 캐비닛에 보냈는데 너무 늦었어요. 아래 서랍은 비었고 "사무용품" 폴더는 사라졌어요.
+     마를레니: 카이우, 엘레나가 티앙 씨가 다른 서류에 관해 쓴 걸 알려 줬어요. 방금 팀을 그의 사무실 캐비닛에 보냈는데 너무 늦었어요. 아래 서랍은 비었고 "사무용품" 폴더는 사라졌어요.
 
 127. KAIO: Eles chegaram primeiro de novo. Quem entrou na sala dele, doutora? O vigia da manhã chegou às seis e meia, e a segunda chave estava no lugar, segundo o bilhete. Isso significa que alguém com chave abriu o armário depois.
      카이우: 또 그들이 먼저 왔군요. 누가 그의 사무실에 들어갔죠, 검사님? 아침 경비는 6시 반에 왔고 쪽지에 따르면 두 번째 열쇠는 제자리에 있었어요. 열쇠를 가진 누군가가 그 뒤 캐비닛을 열었다는 뜻이에요.
@@ -431,7 +431,7 @@
      마를레니: 바로 그래요. 두 번째 열쇠를 가진 사람은 둘뿐이에요. 내일 제가 조사할 과장과 아직 이름 없는 한 사람. 복도 카메라는 6시 42분에 꺼졌어요.
 
 129. HELENA: Kaio, ouve bem, porque eu vou dizer uma vez só. O Tião morreu, mas a assinatura do general não morreu com ele. Ela vai aparecer em outro lugar, em outros papéis, e é aí que a gente vai pegar essa gente.
-     엘레나: 카이우, 잘 들어, 한 번만 말할게. 치앙 씨는 죽었지만 장군의 서명은 그와 함께 죽지 않았어. 다른 곳, 다른 서류에 나타날 거고 그때 우리가 이들을 잡을 거야.
+     엘레나: 카이우, 잘 들어, 한 번만 말할게. 티앙 씨는 죽었지만 장군의 서명은 그와 함께 죽지 않았어. 다른 곳, 다른 서류에 나타날 거고 그때 우리가 이들을 잡을 거야.
 
 130. KAIO: Eu sei, chefe. Não tem volta, a partir de agora. Eles mataram um servidor público por causa de um livro e de uma coragem pequena. Isso me deixa sem medo, de um jeito estranho.
      카이우: 알아요, 팀장님. 이제부터는 되돌릴 수 없어요. 그들은 장부 하나와 작은 용기 때문에 공무원 한 명을 죽였어요. 그게 이상하게도 저에게서 두려움을 없애 줘요.
@@ -449,9 +449,9 @@
      엘레나: 그래서 멈출 수 없어. 짐을 싸, 카이우. 장례 뒤 사건은 강도, 주도, 규모도 바뀌어. 그리고 이번엔 아무도 도중에 혼자 남겨지지 않을 거야.
 
 135. KAIO: Combinado, chefe. Eu vou dormir uma hora e voltar para a igreja. Quero ficar com o seu Gonçalo e a vela do Tião um pouco, antes de o dia acabar. A gente se fala amanhã cedo.
-     카이우: 알겠습니다, 팀장님. 한 시간 자고 성당에 돌아갈게요. 하루가 끝나기 전에 곤살루 씨와 치앙 씨의 초 곁에 잠깐 있고 싶어요. 내일 아침 일찍 얘기해요.
+     카이우: 알겠습니다, 팀장님. 한 시간 자고 성당에 돌아갈게요. 하루가 끝나기 전에 곤살루 씨와 티앙 씨의 초 곁에 잠깐 있고 싶어요. 내일 아침 일찍 얘기해요.
 
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 장부 마지막 페이지의 "송금 목적지" 열(대부분 "파라")과 반복되는 약어+번호 로트 코드(장비 밀수 암시, 2부로 연결), 사라진 "사무용품" 폴더와 6시 42분에 꺼진 복도 카메라, 과장의 두 번째 열쇠, 장군의 서명이 다른 서류에도 있다는 치앙의 쪽지.
-- 다음 화로 이어지는 끈: 치앙의 장례와 가족 보호, 마를레니의 살인 수사 개시, 카이우·타데우의 상파울루·파라 출장(2부 "칩과 금")으로의 전환.
+- 복선: 장부 마지막 페이지의 "송금 목적지" 열(대부분 "파라")과 반복되는 약어+번호 로트 코드(장비 밀수 암시, 2부로 연결), 사라진 "사무용품" 폴더와 6시 42분에 꺼진 복도 카메라, 과장의 두 번째 열쇠, 장군의 서명이 다른 서류에도 있다는 티앙의 쪽지.
+- 다음 화로 이어지는 끈: 티앙의 장례와 가족 보호, 마를레니의 살인 수사 개시, 카이우·타데우의 상파울루·파라 출장(2부 "칩과 금")으로의 전환.

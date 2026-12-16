@@ -119,7 +119,7 @@
      타데우: 안녕하세요, 레일라니, 반가워요. 걱정 마요, 무서운 사람 아니에요. 안전한 통신의 첫째 규칙은 누군가 엿들을 수 있는 채널에서는 사람이나 장소 이름을 말하지 않는다는 거예요. 그래서 로드리구라고 안 하고 제작자라고 해요.
 
 031. LEILANI: Entendi. Então eu falo produtor, e o Wanderlei é o quê? O tio do câmbio? Eu sempre chamava ele de seu Wanderlei, porque ele me deu balinha uma vez e disse que eu era uma moça muito educada.
-     레일라니: 알겠어요. 그럼 제작자라고 하고, 반데를레이는 뭐라고 하죠? 환전소 삼촌? 저는 늘 반데를레이 씨라고 불렀어요, 한 번 사탕을 주면서 제가 아주 예의 바른 아가씨라고 했거든요.
+     레일라니: 알겠어요. 그럼 제작자라고 하고, 완데를레이는 뭐라고 하죠? 환전소 삼촌? 저는 늘 완데를레이 씨라고 불렀어요, 한 번 사탕을 주면서 제가 아주 예의 바른 아가씨라고 했거든요.
 
 032. TADEU: Aí eu fico com a pulga atrás da orelha, porque quem dá balinha para moça nova em esquema de dinheiro está construindo confiança. A gente chama ele de tio, sim, e tudo o que ele disser você me conta depois. Segunda regra: o telefone novo que a delegada vai te dar só serve para falar com a gente.
      타데우: 그러니 의심이 생기네요, 돈 되는 판에서 어린 아가씨에게 사탕을 주는 사람은 신뢰를 쌓는 중이니까요. 네, 삼촌이라고 부르고 그 사람이 한 말은 전부 나중에 알려 줘요. 둘째 규칙, 경감님이 줄 새 전화기는 우리와 통화할 때만 써요.
@@ -233,19 +233,19 @@
 
 ### 장면 6 — 같은 곳, 새벽 2시 50분 (하울이 누구에게서 연락을 받았는지 드러난다)
 067. RAUL: Chega de conversa fiada! Eu estou perdendo a paciência, e eu tenho um telefone para atender. Alô, seu Wanderlei? Sim, estou aqui, com o barco do Beto. Ainda não abri a cabine, o consultor está enrolando.
-     하울: 쓸데없는 말은 그만! 인내심이 바닥났고 받아야 할 전화가 있소. 여보세요, 반데를레이 씨? 네, 베투의 배와 함께 있습니다. 아직 선실은 안 열었고 컨설턴트가 시간을 끌고 있어요.
+     하울: 쓸데없는 말은 그만! 인내심이 바닥났고 받아야 할 전화가 있소. 여보세요, 완데를레이 씨? 네, 베투의 배와 함께 있습니다. 아직 선실은 안 열었고 컨설턴트가 시간을 끌고 있어요.
 
 068. KAIO: Capitão, o senhor ouviu? Ele disse o nome do dono do câmbio em voz alta. Isso é uma prova que a gente vai guardar na memória para contar à delegada, porque liga diretamente a Guarda do Rio ao Wanderlei.
-     카이우: 선장님, 들으셨죠? 환전소 주인의 이름을 큰 소리로 말했어요. 경감님께 전할 증거로 기억해 둘 겁니다. 강 경비대와 반데를레이를 직접 잇는 증거니까요.
+     카이우: 선장님, 들으셨죠? 환전소 주인의 이름을 큰 소리로 말했어요. 경감님께 전할 증거로 기억해 둘 겁니다. 강 경비대와 완데를레이를 직접 잇는 증거니까요.
 
 069. BETO: Ouvi, doutor, e agora caiu a ficha de uma coisa: faz tempo que o seu Wanderlei empresta dinheiro aos barcos da região e depois cobra em favores. Eu sempre achei que era só bondade de homem rico, mas era isca.
-     베투: 들었습니다, 박사님, 이제야 깨달은 게 있어요. 반데를레이 씨가 오래전부터 이 지역 배들에게 돈을 빌려주고 호의로 갚게 했습니다. 부자의 호의로만 생각했는데 미끼였어요.
+     베투: 들었습니다, 박사님, 이제야 깨달은 게 있어요. 완데를레이 씨가 오래전부터 이 지역 배들에게 돈을 빌려주고 호의로 갚게 했습니다. 부자의 호의로만 생각했는데 미끼였어요.
 
 070. RAUL: Sim, seu Wanderlei, eu entendo. O senhor quer que eu mande o consultor de volta e fique com a moça aqui, até o senhor mandar buscar? Eu não gosto muito disso, mas o senhor manda, e eu obedeço. Ele manda lembranças para o senhor, doutor.
-     하울: 네, 반데를레이 씨, 알겠습니다. 컨설턴트는 돌려보내고 아가씨는 여기 데리고 있다가 부르실 때까지 두라는 말씀이시죠? 마음에 들진 않지만 시키시니 따르겠습니다. 박사, 그분이 안부를 전하시오.
+     하울: 네, 완데를레이 씨, 알겠습니다. 컨설턴트는 돌려보내고 아가씨는 여기 데리고 있다가 부르실 때까지 두라는 말씀이시죠? 마음에 들진 않지만 시키시니 따르겠습니다. 박사, 그분이 안부를 전하시오.
 
 071. KAIO: Diga ao seu Wanderlei que eu agradeço as lembranças, mas que eu não sou um homem que deixa uma moça para trás. Eu não conheço esse senhor pessoalmente, e já acho estranho ele saber o meu nome em plena madrugada.
-     카이우: 반데를레이 씨께 안부는 고맙지만 저는 아가씨를 두고 가는 사람이 아니라고 전하세요. 그분을 개인적으로 모르는데 한밤중에 제 이름을 안다는 게 이미 이상합니다.
+     카이우: 완데를레이 씨께 안부는 고맙지만 저는 아가씨를 두고 가는 사람이 아니라고 전하세요. 그분을 개인적으로 모르는데 한밤중에 제 이름을 안다는 게 이미 이상합니다.
 
 072. RAUL: Hahaha, o senhor é corajoso ou é burro, ainda não decidi. Estêvão, sobe agora e abre a porta! O doutor aí vai ficar quieto e o capitão também, senão eu dou um tiro para o alto, só para lembrar quem manda no rio.
      하울: 하하, 용감한 건지 바보인지 아직 결정 못 했소. 에스테방, 지금 올라가서 문을 열어! 박사는 조용히 있고 선장도 그래, 아니면 누가 강을 지배하는지 상기시키려고 하늘에 한 발 쏘겠소.
@@ -298,7 +298,7 @@
      시모니: 울어도 돼요, 레일라니, 여기서 아무도 판단하지 않아요. 저는 시모니이고 이제 안전해요. 이 순간부터 제가 당신을 책임지고 저를 거치지 않고는 아무도 다가오지 못해요. 담요와 따뜻한 차가 있는 제 보트로 가요.
 
 088. KAIO: Delegada, antes de a senhora levar a Leilani, um detalhe: o Raul disse que recebeu um aviso pelo rádio, e depois falou com o Wanderlei pelo nome. Eu escutei isso com clareza, e o capitão também escutou, então a gente pode testemunhar.
-     카이우: 경감님, 레일라니를 데려가시기 전에 한 가지입니다. 하울은 무전으로 연락받았다고 했고 이후 반데를레이와 이름으로 통화했습니다. 저와 선장님이 분명히 들었으니 증언할 수 있습니다.
+     카이우: 경감님, 레일라니를 데려가시기 전에 한 가지입니다. 하울은 무전으로 연락받았다고 했고 이후 완데를레이와 이름으로 통화했습니다. 저와 선장님이 분명히 들었으니 증언할 수 있습니다.
 
 089. SIMONE: Excelente. Eu peço que o senhor e o capitão assinem uma declaração curta sobre isso, ainda hoje. Uma ligação ouvida por duas pessoas independentes tem peso, e o advogado do Raul não vai gostar nada.
      시모니: 훌륭합니다. 오늘 안에 두 분이 그 내용으로 짧은 진술서에 서명해 주세요. 독립된 두 사람이 들은 통화는 무게가 있고 하울의 변호사는 전혀 좋아하지 않을 겁니다.
@@ -336,7 +336,7 @@
      레일라니: 매주 목요일 밝은 셔츠를 입은 남자가 오토바이로 배낭을 가져와 뒷방에 두었어요. 배낭에 '환전소 고메스 이 필류스'라고 적힌 이름표가 있었어요. 한 번 로드리구가 여는 걸 봤는데 평생 본 중 가장 많은 돈이 있었어요.
 
 100. SIMONE: Esse nome, Câmbio Gomes e Filhos, está no registro do seu Wanderlei Gomes? Eu preciso que você confirme olhando a foto que eu vou te mostrar. Veja com calma, sem pressa, e diga apenas o que você tem certeza.
-     시모니: 그 이름, 환전소 고메스 이 필류스가 반데를레이 고메스 씨의 등록 상호 맞나요? 보여 드릴 사진을 보고 확인해 줘요. 서두르지 말고 확실한 것만 말해요.
+     시모니: 그 이름, 환전소 고메스 이 필류스가 완데를레이 고메스 씨의 등록 상호 맞나요? 보여 드릴 사진을 보고 확인해 줘요. 서두르지 말고 확실한 것만 말해요.
 
 101. LEILANI: É essa a etiqueta, delegada, com a letra verde e a folha de ouro desenhada. E o homem da moto, eu reconheço, ele aparece nessa outra foto, de colete, na porta do câmbio. Não tenho dúvida.
      레일라니: 이 이름표예요, 경감님, 초록 글씨와 금빛 잎 그림이 있어요. 그리고 오토바이 남자도 알아봐요, 다른 사진에서 조끼를 입고 환전소 문 앞에 있어요. 의심 없어요.
@@ -362,7 +362,7 @@
      엘레나: 카이우, 경감님이 보낸 예비 보고서를 읽었고 먼저 말할 게 있어. 당신과 선장은 어설픈 영웅심 없이 잘 행동했어. 어머나, 안도했고 이런 말은 잘 안 하는 사람인데.
 
 108. KAIO: Obrigado, chefe. Eu fiquei com o coração na boca, mas deu tudo certo, graças ao capitão e à delegada. Só tem uma coisa que me incomoda: o Raul mencionou o seu Wanderlei pelo nome, como se fosse seu chefe.
-     카이우: 감사합니다, 팀장님. 가슴이 철렁했지만 선장님과 경감님 덕에 잘 끝났습니다. 걸리는 건 하나, 하울이 반데를레이 씨를 사장처럼 이름으로 말했다는 겁니다.
+     카이우: 감사합니다, 팀장님. 가슴이 철렁했지만 선장님과 경감님 덕에 잘 끝났습니다. 걸리는 건 하나, 하울이 완데를레이 씨를 사장처럼 이름으로 말했다는 겁니다.
 
 109. TADEU: Isso encaixa, visse? Eu passei a noite cruzando os dados. O Câmbio Gomes e Filhos aparece como sócio de uma empresa chamada Rio Sombrio Participações, e essa empresa tem um endereço em Belém que se repete em duas outras firmas fantasmas. É a cadeia que eu estava procurando.
      타데우: 맞아떨어져요, 알죠? 밤새 자료를 교차했어요. 환전소 고메스 이 필류스는 히우 솜브리우 지분회사의 동업자로 나오고, 그 회사의 벨렝 주소가 다른 두 유령 회사와 겹쳐요. 제가 찾던 사슬이에요.
@@ -434,5 +434,5 @@
 
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: "강 경비대(Guarda do Rio)" 우두머리 하울 "코르부"가 반데를레이와 직접 통화 — 반데를레이가 민병대성 무장 집단을 통제함. 레일라니가 본 검은 나무·큰 뿌리 상징 서류철("Terra Nova" 글씨). 환전소 "Câmbio Gomes e Filhos" 배낭 목요일마다 에이전시로. 히우 솜브리우 지분회사(벨렝 주소가 유령 회사 두 곳과 겹침)가 환전소 동업자. 법원 명령으로 상업등기소·공증소 서류 대기. 로드리구가 비앙카의 배신을 의심, 비앙카가 목요일 전 구출 요청.
+- 복선: "강 경비대(Guarda do Rio)" 우두머리 하울 "코르부"가 완데를레이와 직접 통화 — 완데를레이가 민병대성 무장 집단을 통제함. 레일라니가 본 검은 나무·큰 뿌리 상징 서류철("Terra Nova" 글씨). 환전소 "Câmbio Gomes e Filhos" 배낭 목요일마다 에이전시로. 히우 솜브리우 지분회사(벨렝 주소가 유령 회사 두 곳과 겹침)가 환전소 동업자. 법원 명령으로 상업등기소·공증소 서류 대기. 로드리구가 비앙카의 배신을 의심, 비앙카가 목요일 전 구출 요청.
 - 다음 화로 이어지는 끈: 18화에서 등기 사슬이 테라 노바 소유로 확정되고 비앙카가 증인 쪽으로 돌아선다. 카이우가 상파울루(또는 벨렝)에서 비앙카와 만난다.

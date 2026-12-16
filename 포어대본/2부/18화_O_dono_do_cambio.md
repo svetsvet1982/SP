@@ -4,7 +4,7 @@
 > - 무대: 브라질리아 ABIN 분석실 · 상파울루 구도심의 작은 성당과 카페 · 파라 주 산타렝 환전소 · 시점/날짜: 2부 마지막 날, 17화 이틀 뒤(목요일 전날)부터 다음 날 아침까지
 > - 등장인물: KAIO, HELENA, TADEU, DONA NEIDE(전화), BIANCA ROCHA, LEILANI SOUZA, RODRIGO SALGADO(전화), WANDERLEI GOMES, DELEGADA SIMONE PRADO
 > - 난이도: A2+ (시즌 후반이라 법·자금 어휘 비중↑, 인물이 쉬운 말로 풀어 줌) · 첩보 기술: 서류 위조 판별과 소유 사슬 추적 — 등기·공증 서류를 원본과 대조하고, 겹치는 주소·대리인·서명으로 껍데기 회사 뒤의 실제 주인을 확정하는 방법 · 일상 대화 장면: 장면 3 (카이우와 어머니의 전화: 축구·종교·음식)
-> - 말투·방언 포인트: 엘레나는 미나스("uai", "nó", "trem"), 타데우는 "oxente", "visse?", "arretado". 비앙카는 상파울루 도시 말투("tipo", "meu"). 반데를레이는 인자하고 느린 말투로 위협을 숨김.
+> - 말투·방언 포인트: 엘레나는 미나스("uai", "nó", "trem"), 타데우는 "oxente", "visse?", "arretado". 비앙카는 상파울루 도시 말투("tipo", "meu"). 완데를레이는 인자하고 느린 말투로 위협을 숨김.
 
 ## 핵심 표현
 - **jogar limpo** — 정정당당하게 하다
@@ -35,10 +35,10 @@
      카이우: 상파울루에서 보안 채널로 연결돼 화면 보고 있어. 타데우, 처음부터 천천히 시작해 줘. 아직 강에서의 졸음이 남아 있어서 다섯 살 아이에게 설명하듯 해 줘야 해.
 
 004. TADEU: Hahaha, combinado. Imagina um bolo de três andares. No andar de baixo está o Câmbio Gomes e Filhos, a casa de câmbio do seu Wanderlei Gomes. No andar do meio está uma empresa que se chama Rio Sombrio Participações, que é dona de noventa por cento do câmbio.
-     타데우: 하하, 좋아. 삼층 케이크를 상상해 봐. 맨 아래층은 반데를레이 고메스 씨의 환전소 고메스 이 필류스야. 가운데 층은 히우 솜브리우 지분회사이고 환전소의 구십 퍼센트를 갖고 있어.
+     타데우: 하하, 좋아. 삼층 케이크를 상상해 봐. 맨 아래층은 완데를레이 고메스 씨의 환전소 고메스 이 필류스야. 가운데 층은 히우 솜브리우 지분회사이고 환전소의 구십 퍼센트를 갖고 있어.
 
 005. KAIO: Então o seu Wanderlei não é o dono, é só dono de dez por cento? Eu achava que ele era o grande patrão, aquele que manda nos rapazes do rio e fala com voz de vovô.
-     카이우: 그럼 반데를레이 씨는 주인이 아니고 십 퍼센트만 가진 거야? 강의 젊은이들에게 명령하고 할아버지 목소리로 말하는 대단한 사장인 줄 알았는데.
+     카이우: 그럼 완데를레이 씨는 주인이 아니고 십 퍼센트만 가진 거야? 강의 젊은이들에게 명령하고 할아버지 목소리로 말하는 대단한 사장인 줄 알았는데.
 
 006. TADEU: Exatamente, e é aí que o negócio fica interessante. No papel, ele é sócio minoritário e gerente. Ele é o rosto do câmbio, o que sorri para o cliente. Mas a decisão de verdade fica no andar do meio, e é lá que a gente precisa entrar.
      타데우: 맞아, 그래서 재미있어져. 서류상 그는 소수 지분 파트너이자 매니저야. 고객에게 웃어 주는 환전소의 얼굴이지. 하지만 진짜 결정은 가운데 층에서 나오고 우리가 들어가야 할 곳이 거기야.
@@ -59,7 +59,7 @@
      엘레나: 이런, 카이우의 첫 임무 첫날부터 우리가 당긴 실이네. 같은 대리인이 두 끝에 나타나면 패턴이 있다는 거고, 판사는 패턴을 보고 싶어 하지.
 
 012. KAIO: E o Wanderlei sabe disso, ou ele também é uma peça que não conhece o tabuleiro inteiro? Eu preciso entender se ele é um chefe ou um funcionário de luxo, porque isso muda a minha conversa com a delegada.
-     카이우: 그럼 반데를레이는 이걸 알아, 아니면 전체 판을 모르는 말 하나일 뿐이야? 우두머리인지 고급 직원인지 이해해야 해, 경감님과의 대화가 달라지니까.
+     카이우: 그럼 완데를레이는 이걸 알아, 아니면 전체 판을 모르는 말 하나일 뿐이야? 우두머리인지 고급 직원인지 이해해야 해, 경감님과의 대화가 달라지니까.
 
 013. TADEU: Eu acho que ele sabe, mas não manda. Ele é o que a gente chama de laranja de luxo: aparece nos documentos, assina, atende cliente, mas quem decide a estratégia está longe. A Terra Nova é a dona de verdade.
      타데우: 알긴 하지만 명령하진 않는다고 봐. 고급 '오렌지'라고 하는 존재야. 서류에 나오고 서명하고 손님을 맞지만 전략을 정하는 사람은 멀리 있어. 테라 노바가 진짜 주인이야.
@@ -70,7 +70,7 @@
 
 ### 장면 2 — 같은 분석실, 오전 8시 반 (서류 위조를 가려내는 법)
 015. HELENA: Antes de a gente bater o martelo, eu quero uma coisa. O Tadeu me mostrou duas certidões da Rio Sombrio: uma que chegou do cartório de Belém por ordem judicial, e outra que o Wanderlei apresentou ao banco há seis meses. Eu quero comparar as duas na frente do Kaio.
-     엘레나: 우리가 결론을 내리기 전에 원하는 게 있어. 타데우가 히우 솜브리우 증명서 두 개를 보여 줬어. 하나는 법원 명령으로 벨렝 공증소에서 온 것이고, 다른 하나는 반데를레이가 육 개월 전 은행에 낸 것. 카이우 앞에서 비교하고 싶어.
+     엘레나: 우리가 결론을 내리기 전에 원하는 게 있어. 타데우가 히우 솜브리우 증명서 두 개를 보여 줬어. 하나는 법원 명령으로 벨렝 공증소에서 온 것이고, 다른 하나는 완데를레이가 육 개월 전 은행에 낸 것. 카이우 앞에서 비교하고 싶어.
 
 016. KAIO: Boa ideia, chefe. Eu aprendo mais olhando do que ouvindo. Mas o que a gente procura exatamente numa certidão falsa? Eu sei ver uma nota de cinquenta reais falsa, mas papel de cartório é outro mundo.
      카이우: 좋은 생각입니다, 팀장님. 저는 듣는 것보다 보는 게 더 잘 배웁니다. 그런데 가짜 증명서에서 정확히 뭘 찾아야 하나요? 오십 헤알 위조지폐는 알아보는데 공증 서류는 다른 세계예요.
@@ -94,7 +94,7 @@
      타데우: 여기서 위조범이 크게 미끄러졌어요. 위조 도장의 'Belém'은 악센트가 반대로 기울었고 E에 다리가 하나 더 있어요. 공식 공증소는 절대 놓치지 않아요, 도장은 주문 제작한 금속 물건이니까요.
 
 023. KAIO: Eu confesso que eu jamais teria visto isso sem a explicação. É um detalhe tão pequeno, mas diz muito: quem falsificou não tinha acesso ao original, só a uma cópia ruim. Isso quer dizer que o Wanderlei mentiu para o banco.
-     카이우: 설명 없이는 절대 못 봤을 거예요. 아주 작은 세부인데 많은 걸 말해요. 위조한 사람은 원본이 없고 나쁜 복사본만 있었던 거네요. 반데를레이가 은행에 거짓말을 했다는 뜻이죠.
+     카이우: 설명 없이는 절대 못 봤을 거예요. 아주 작은 세부인데 많은 걸 말해요. 위조한 사람은 원본이 없고 나쁜 복사본만 있었던 거네요. 완데를레이가 은행에 거짓말을 했다는 뜻이죠.
 
 024. HELENA: Mentiu, ou aceitou um documento que alguém deu a ele sem perguntar. É por isso que eu digo: passar a limpo é um trabalho de formiga. A gente confere cada papel, compara cada número, e só depois afirma. Cada macaco no seu galho: eu cuido do papel, você cuida das pessoas.
      엘레나: 거짓말했거나 누가 준 서류를 묻지 않고 받았겠지. 그래서 정리해서 바로잡는 건 개미의 일이라고 말해. 모든 서류를 확인하고 번호를 비교한 뒤에야 단언해. 각자 자기 일을 하자, 나는 서류를, 당신은 사람을 맡아.
@@ -106,7 +106,7 @@
      엘레나: 있어, 황금률이야. 종이만 믿지 않아. 종이는 항상 출처와 대조해. 즉 공증소에 전화해 전자 등록부를 요청하고 도착한 것과 비교하는 거야. 공증소가 그 접수 번호는 없다고 하면 이야기는 끝이야.
 
 027. TADEU: E foi o que eu fiz, visse? Eu pedi à delegada que oficiasse o cartório de Belém, e a resposta voltou em duas horas: o protocolo da certidão que o Wanderlei apresentou ao banco simplesmente não existe nos livros deles. É uma certidão inventada de ponta a ponta.
-     타데우: 제가 한 게 그거예요, 아시죠? 경감님이 벨렝 공증소에 공식 문의하게 했고 두 시간 만에 답이 왔어요. 반데를레이가 은행에 낸 증명서의 접수 번호는 그들 장부에 아예 없어요. 처음부터 끝까지 지어낸 증명서입니다.
+     타데우: 제가 한 게 그거예요, 아시죠? 경감님이 벨렝 공증소에 공식 문의하게 했고 두 시간 만에 답이 왔어요. 완데를레이가 은행에 낸 증명서의 접수 번호는 그들 장부에 아예 없어요. 처음부터 끝까지 지어낸 증명서입니다.
 
 028. KAIO: Então tem um crime de falsidade documental, além de lavagem. Isso já dá para prender, mesmo sem testemunha. Eu entendi a lição: papel é pista, mas só a fonte decide. Vou escrever isso num cartão e colar no espelho do banheiro.
      카이우: 그럼 자금 세탁 외에 문서 위조 범죄도 있네요. 증인 없이도 체포할 수 있고요. 교훈을 이해했습니다. 종이는 단서일 뿐 출처만이 결정해요. 카드에 적어 욕실 거울에 붙여 둘게요.
@@ -267,39 +267,39 @@
      카이우: 오늘 밤은 요원이 문 앞에 있는 연방경찰 집에서 주무세요. 지금 시모니 경감님께 전화할게요, 레일라니의 진술을 벨렝으로 옮기도록 이미 요청했어요. 그러면 두 사람이 함께 있고 목요일 전에 포위망을 좁힐 수 있어요.
 
 
-### 장면 7 — 산타렝 환전소 사무실, 오후 2시 (로드리구와 반데를레이의 마지막 통화, 영장 집행 한 시간 전)
+### 장면 7 — 산타렝 환전소 사무실, 오후 2시 (로드리구와 완데를레이의 마지막 통화, 영장 집행 한 시간 전)
 078. RODRIGO: Seu Wanderlei, o senhor precisa me ouvir. A Bianca não atendeu uma segunda ligação, e a Leilani continua desaparecida. Eu estou sentindo o chão sumir debaixo dos meus pés, e eu preciso saber o que o senhor pretende fazer.
-     로드리구: 반데를레이 씨, 제 말을 들으셔야 합니다. 비앙카는 두 번째 전화를 받지 않았고 레일라니는 여전히 사라졌습니다. 발밑의 땅이 사라지는 느낌인데 어떻게 하실 생각인지 알아야겠습니다.
+     로드리구: 완데를레이 씨, 제 말을 들으셔야 합니다. 비앙카는 두 번째 전화를 받지 않았고 레일라니는 여전히 사라졌습니다. 발밑의 땅이 사라지는 느낌인데 어떻게 하실 생각인지 알아야겠습니다.
 
 079. WANDERLEI: Calma, Rodrigo, calma. O senhor fala como quem já viu o fim do filme. Eu tenho um advogado a postos, e o dono do negócio, que o senhor conhece só de nome, já foi avisado de que pode haver um incômodo. Ele disse que não é para entrar em pânico.
-     반데를레이: 진정하게, 로드리구. 영화의 결말을 본 사람처럼 말하는군. 변호사를 대기시켰고 자네가 이름만 아는 사업의 주인도 불편한 일이 있을 수 있다고 이미 알렸네. 당황하지 말라고 하셨어.
+     완데를레이: 진정하게, 로드리구. 영화의 결말을 본 사람처럼 말하는군. 변호사를 대기시켰고 자네가 이름만 아는 사업의 주인도 불편한 일이 있을 수 있다고 이미 알렸네. 당황하지 말라고 하셨어.
 
 080. RODRIGO: Dono do negócio? Eu pensei que o dono era o senhor. O senhor sempre falou como se mandasse em tudo, e eu passei dois anos obedecendo ao que o senhor mandava, sem saber que havia alguém acima.
      로드리구: 사업의 주인요? 주인은 어르신인 줄 알았습니다. 어르신은 늘 모든 걸 지휘하는 것처럼 말했고, 저는 위에 누가 있는지도 모른 채 이 년 동안 시키는 대로 했습니다.
 
 081. WANDERLEI: Todo mundo tem alguém acima, meu amigo. Até o rio tem a nascente. Eu sou um homem de confiança, e a minha função é cuidar para que o dinheiro corra limpo. Mas, escuta: se alguma coisa acontecer, o senhor não fala nome nenhum, entendeu?
-     반데를레이: 누구에게나 위에 누군가 있지, 친구. 강에도 발원지가 있네. 나는 신뢰받는 사람이고 내 임무는 돈이 깨끗하게 흐르도록 하는 거야. 하지만 들어 보게, 무슨 일이 생기면 자네는 아무 이름도 말하지 않네, 알겠나?
+     완데를레이: 누구에게나 위에 누군가 있지, 친구. 강에도 발원지가 있네. 나는 신뢰받는 사람이고 내 임무는 돈이 깨끗하게 흐르도록 하는 거야. 하지만 들어 보게, 무슨 일이 생기면 자네는 아무 이름도 말하지 않네, 알겠나?
 
 082. RODRIGO: E se a polícia me pressionar? Eu não sou homem de cela, seu Wanderlei. Eu sou homem de bar fino, de camisa de linho, de conversa de salão. Eu não aguento um mês trancado.
-     로드리구: 경찰이 압박하면요? 저는 감방에 어울리는 사람이 아닙니다, 반데를레이 씨. 고급 바와 린넨 셔츠와 살롱 대화의 사람입니다. 한 달도 갇혀 있지 못합니다.
+     로드리구: 경찰이 압박하면요? 저는 감방에 어울리는 사람이 아닙니다, 완데를레이 씨. 고급 바와 린넨 셔츠와 살롱 대화의 사람입니다. 한 달도 갇혀 있지 못합니다.
 
 083. WANDERLEI: Então o senhor devia ter pensado nisso antes de guardar fotografias de políticos na gaveta. Eu avisei: negócio limpo não tem foto na gaveta. O senhor se achou esperto, e agora esperteza não vai ajudar.
-     반데를레이: 그럼 서랍에 정치인 사진을 보관하기 전에 생각했어야지. 내가 경고했네, 깨끗한 사업에는 서랍 속 사진이 없다고. 자네는 영리하다고 생각했지만 이제 영리함은 도움이 안 되네.
+     완데를레이: 그럼 서랍에 정치인 사진을 보관하기 전에 생각했어야지. 내가 경고했네, 깨끗한 사업에는 서랍 속 사진이 없다고. 자네는 영리하다고 생각했지만 이제 영리함은 도움이 안 되네.
 
 084. RODRIGO: O senhor está me abandonando, é isso? Depois de tudo o que eu fiz? Eu movimentei o dinheiro de ponta a ponta, eu arrumei as meninas, eu fechei os contratos. Sem mim, o seu esquema não existiria.
      로드리구: 저를 버리시는 겁니까? 제가 한 모든 일 뒤에? 돈을 처음부터 끝까지 굴렸고 아가씨들을 구했고 계약을 맺었습니다. 저 없이는 어르신의 계획이 존재하지 못했을 겁니다.
 
 085. WANDERLEI: Rodrigo, eu nunca abandono um amigo. Mas eu também não vou afundar junto com um amigo. Cada macaco no seu galho. Se o galho quebrar, o macaco precisa saber nadar. Eu espero que o senhor saiba.
-     반데를레이: 로드리구, 나는 친구를 버리지 않네. 하지만 친구와 함께 가라앉지도 않아. 각자 자기 가지에. 가지가 부러지면 원숭이는 헤엄칠 줄 알아야 하네. 자네가 알길 바라.
+     완데를레이: 로드리구, 나는 친구를 버리지 않네. 하지만 친구와 함께 가라앉지도 않아. 각자 자기 가지에. 가지가 부러지면 원숭이는 헤엄칠 줄 알아야 하네. 자네가 알길 바라.
 
 086. RODRIGO: Isso é uma ameaça ou um conselho? Porque eu não consigo mais distinguir um do outro com o senhor. Vou desligar agora, e vou fazer o que eu achar melhor para mim, já que o senhor decidiu fazer o melhor para o senhor.
      로드리구: 협박입니까, 충고입니까? 이제 어르신에게서는 둘을 구분 못 하겠습니다. 끊겠습니다, 어르신이 자신에게 최선을 택하셨으니 저도 저에게 최선인 걸 하겠습니다.
 
 087. WANDERLEI: Faça isso, meu jovem. E desculpe a franqueza, mas eu notei que ultimamente o senhor anda mais nervoso do que deveria. Descanse um pouco. A vida é longa quando a gente sabe não fazer barulho.
-     반데를레이: 그렇게 하게, 젊은이. 솔직해서 미안하지만 요즘 자네가 필요 이상으로 불안해 보여. 좀 쉬게. 소리를 내지 않을 줄 알면 인생은 길다네.
+     완데를레이: 그렇게 하게, 젊은이. 솔직해서 미안하지만 요즘 자네가 필요 이상으로 불안해 보여. 좀 쉬게. 소리를 내지 않을 줄 알면 인생은 길다네.
 
 
-### 장면 8 — 산타렝 연방경찰 사무실과 환전소 앞, 오후 3시 (수색 영장 집행 준비와 반데를레이의 대응)
+### 장면 8 — 산타렝 연방경찰 사무실과 환전소 앞, 오후 3시 (수색 영장 집행 준비와 완데를레이의 대응)
 088. SIMONE: Pessoal, atenção. Eu tenho em mãos o mandado de busca e apreensão assinado pelo juiz federal, contra o Câmbio Gomes e Filhos, no endereço da rua do Porto, e contra a sede da Rio Sombrio em Belém. A Polícia Federal entra às quinze e trinta, simultaneamente, nos dois lugares.
      시모니: 여러분, 주목. 연방 판사가 서명한 수색 압수 영장을 갖고 있습니다. 대상은 포르투 거리의 환전소 고메스 이 필류스와 벨렝의 히우 솜브리우 본사입니다. 연방경찰은 열다섯 시 삼십 분에 두 곳에 동시에 진입합니다.
 
@@ -307,25 +307,25 @@
      시모니: 규칙은 분명합니다. 촬영 전에는 아무도 손대지 않습니다. 모든 서류는 시간, 수거자 이름, 증인 서명과 함께 봉인 봉투에 넣습니다. 보관 사슬 오류는 용납하지 않습니다, 영리한 변호사는 그보다 작은 이유로 증거를 버리게 하니까요.
 
 090. WANDERLEI: Boa tarde, delegada, boa tarde, senhores. Eu sou Wanderlei Gomes, o dono desta casa. Pode entrar, fique à vontade, que eu não tenho nada a esconder. Eu sempre trabalhei de forma honesta e já ajudei muita gente aqui em Santarém. O senhor Kaio, eu presumo?
-     반데를레이: 안녕하세요, 경감님, 여러분. 이 집 주인 반데를레이 고메스입니다. 들어오세요, 편하게 계세요, 숨길 게 없습니다. 항상 정직하게 일했고 산타렝에서 많은 사람을 도왔습니다. 카이우 씨 맞지요?
+     완데를레이: 안녕하세요, 경감님, 여러분. 이 집 주인 완데를레이 고메스입니다. 들어오세요, 편하게 계세요, 숨길 게 없습니다. 항상 정직하게 일했고 산타렝에서 많은 사람을 도왔습니다. 카이우 씨 맞지요?
 
 091. KAIO: Boa tarde, seu Wanderlei. Eu não esperava ser reconhecido, mas já que o senhor sabe quem eu sou, eu respeito a sua cordialidade. Eu só estou aqui como observador da ABIN, e quem conduz a diligência é a delegada.
-     카이우: 안녕하세요, 반데를레이 씨. 알아보실 줄 몰랐지만 제가 누군지 아시니 정중함은 존중합니다. 저는 ABIN 참관인으로 와 있을 뿐이고 집행은 경감님이 지휘합니다.
+     카이우: 안녕하세요, 완데를레이 씨. 알아보실 줄 몰랐지만 제가 누군지 아시니 정중함은 존중합니다. 저는 ABIN 참관인으로 와 있을 뿐이고 집행은 경감님이 지휘합니다.
 
 092. WANDERLEI: Claro, claro, a senhora delegada é quem manda. Mas eu devo lembrar a todos que este escritório tem quarenta anos de tradição, e que muitos clientes confiam em nós. Quando a notícia correr, muita gente vai ficar assustada. Eu sinto pelos meus funcionários.
-     반데를레이: 물론이죠, 경감님이 지휘하십니다. 하지만 이 사무실에 사십 년 전통이 있고 많은 고객이 우리를 믿는다는 걸 모두에게 상기시키고 싶군요. 소식이 퍼지면 많은 사람이 놀랄 겁니다. 직원들이 안타깝습니다.
+     완데를레이: 물론이죠, 경감님이 지휘하십니다. 하지만 이 사무실에 사십 년 전통이 있고 많은 고객이 우리를 믿는다는 걸 모두에게 상기시키고 싶군요. 소식이 퍼지면 많은 사람이 놀랄 겁니다. 직원들이 안타깝습니다.
 
 093. SIMONE: Senhor Wanderlei, os seus funcionários vão receber cópia do mandado e orientação jurídica. O senhor também tem direito a um advogado, e eu recomendo que ligue para o seu agora. Agente, abra o cofre da sala dos fundos e filme o procedimento.
-     시모니: 반데를레이 씨, 직원들은 영장 사본과 법률 안내를 받습니다. 변호사의 도움을 받을 권리가 있으니 지금 전화하실 걸 권합니다. 요원, 뒷방 금고를 열고 과정을 촬영하세요.
+     시모니: 완데를레이 씨, 직원들은 영장 사본과 법률 안내를 받습니다. 변호사의 도움을 받을 권리가 있으니 지금 전화하실 걸 권합니다. 요원, 뒷방 금고를 열고 과정을 촬영하세요.
 
 094. WANDERLEI: Delegada, eu vou ser sincero com a senhora, por respeito: eu sou só o rosto desta casa. Quem decide as coisas importantes mora longe, e nunca vem aqui. Eu assino, eu atendo, eu sorrio, mas o dinheiro tem outro dono.
-     반데를레이: 경감님, 존중하는 뜻에서 솔직히 말씀드리죠. 저는 이 집의 얼굴일 뿐입니다. 중요한 결정을 하는 사람들은 멀리 살고 여기 오지도 않습니다. 저는 서명하고 응대하고 웃지만 돈의 주인은 따로 있습니다.
+     완데를레이: 경감님, 존중하는 뜻에서 솔직히 말씀드리죠. 저는 이 집의 얼굴일 뿐입니다. 중요한 결정을 하는 사람들은 멀리 살고 여기 오지도 않습니다. 저는 서명하고 응대하고 웃지만 돈의 주인은 따로 있습니다.
 
 095. SIMONE: Isso eu já sabia, seu Wanderlei, e agora o senhor está abrindo o jogo na frente de testemunhas. Se quiser contar quem é esse dono, a gente pode conversar sobre colaboração premiada, que reduz pena. Se preferir ficar calado, é um direito seu.
-     시모니: 그건 이미 알았습니다, 반데를레이 씨, 지금 증인들 앞에서 털어놓으시는 거네요. 그 주인이 누군지 말하고 싶으면 형량을 줄이는 감형 협력 합의를 논의할 수 있습니다. 침묵하는 쪽을 택하는 것도 권리입니다.
+     시모니: 그건 이미 알았습니다, 완데를레이 씨, 지금 증인들 앞에서 털어놓으시는 거네요. 그 주인이 누군지 말하고 싶으면 형량을 줄이는 감형 협력 합의를 논의할 수 있습니다. 침묵하는 쪽을 택하는 것도 권리입니다.
 
 096. WANDERLEI: Eu vou conversar com o meu advogado primeiro, delegada. Mas a senhora vai encontrar, no cofre do fundo, uma pasta preta com uma árvore desenhada. Se eu fosse a senhora, eu a levaria para um lugar muito seguro, porque existe gente que não gosta que essa pasta saia do lugar.
-     반데를레이: 먼저 변호사와 얘기하겠습니다, 경감님. 하지만 뒷방 금고에서 나무가 그려진 검은 서류철을 발견하실 겁니다. 제가 경감님이라면 아주 안전한 곳으로 가져갈 겁니다, 그 서류철이 움직이는 걸 싫어하는 사람들이 있으니까요.
+     완데를레이: 먼저 변호사와 얘기하겠습니다, 경감님. 하지만 뒷방 금고에서 나무가 그려진 검은 서류철을 발견하실 겁니다. 제가 경감님이라면 아주 안전한 곳으로 가져갈 겁니다, 그 서류철이 움직이는 걸 싫어하는 사람들이 있으니까요.
 
 097. KAIO: Delegada, a pasta é exatamente o que a Leilani descreveu. Árvore preta, tronco grosso, raízes como um mapa, e o nome Terra Nova embaixo. Eu peço que ela seja a primeira prova a ser lacrada, e que dois agentes acompanhem até Brasília.
      카이우: 경감님, 그 서류철은 레일라니가 묘사한 그대로입니다. 검은 나무, 굵은 줄기, 지도 같은 뿌리, 아래의 테라 노바. 가장 먼저 봉인할 증거로 하고 요원 두 명이 브라질리아까지 동행하길 요청합니다.
@@ -377,10 +377,10 @@
      시모니: 맞히셨습니다. 변호사를 요구했고 십오 분 만에 정치인 명단을 넘기는 대가로 합의를 제안했어요. 명단은 비앙카 덕에 이미 있고, 환전소 이후에 돈을 받는 사람의 이름 같은 다른 걸 제안할 수 있다고 했습니다.
 
 112. KAIO: E ele aceitou? Porque se ele abrir o jogo, a gente pode chegar ao dono de verdade, ao que o seu Wanderlei chamou de dono do negócio. Eu ouvi essa expressão do próprio Wanderlei, e ela não me saiu da cabeça.
-     카이우: 수락했나요? 그가 털어놓으면 반데를레이 씨가 사업 주인이라고 부른 진짜 주인에게 닿을 수 있습니다. 그 표현을 반데를레이에게서 직접 들었고 머리에서 떠나지 않았어요.
+     카이우: 수락했나요? 그가 털어놓으면 완데를레이 씨가 사업 주인이라고 부른 진짜 주인에게 닿을 수 있습니다. 그 표현을 완데를레이에게서 직접 들었고 머리에서 떠나지 않았어요.
 
 113. SIMONE: Ainda não aceitou, mas ele está pensando, e quando um homem como o Rodrigo pensa na cela, geralmente chega à conclusão certa. O senhor Wanderlei, por sua vez, contratou três advogados, e eu aposto que ele vai ficar calado até alguém lhe dar uma razão para falar.
-     시모니: 아직 수락하지 않았지만 생각 중이고, 로드리구 같은 사람이 감방에서 생각하면 보통 올바른 결론에 닿습니다. 반데를레이 씨는 변호사 세 명을 선임했고 말할 이유를 누가 주기 전까지 입을 다물 겁니다.
+     시모니: 아직 수락하지 않았지만 생각 중이고, 로드리구 같은 사람이 감방에서 생각하면 보통 올바른 결론에 닿습니다. 완데를레이 씨는 변호사 세 명을 선임했고 말할 이유를 누가 주기 전까지 입을 다물 겁니다.
 
 114. KAIO: E o deputado estadual, delegada? As fotos e as ameaças de extorsão que a Bianca documentou. A senhora acha que a Procuradoria vai autorizar a investigação sem demora?
      카이우: 주 의원은요, 경감님? 비앙카가 기록한 사진과 갈취 협박이요. 검찰이 지체 없이 수사를 승인할 것 같습니까?
@@ -440,5 +440,5 @@
 
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 환전소 고메스 이 필류스 ← 히우 솜브리우 지분회사 ← 파나마 라이스 네그라 펀드 ← 벨렝 등록 테라 노바 투자 S.A.(소유 확정, 서류·도장 대조로 위조 증명서 판별). 대리인 에레누 파셰쿠가 1부 광산 회사 위임장에도 서명(1부 연결). 반데를레이는 "얼굴"일 뿐이라고 인정하고 협력 가능성 시사. 검은 서류철 뒷면의 계좌 목록 중 마라냥 석유 회사(3부 "Siga o dinheiro" 연결). 서류철 도장 그림의 오른쪽 뿌리 차이는 "그린 사람의 서명"(최종 배후 단서, 구체 정체는 확정하지 않음). 비앙카가 증인 쪽으로 돌아섬, 레일라니와 재회. 주 의원 협박 사진은 수사 자료로 확보.
+- 복선: 환전소 고메스 이 필류스 ← 히우 솜브리우 지분회사 ← 파나마 라이스 네그라 펀드 ← 벨렝 등록 테라 노바 투자 S.A.(소유 확정, 서류·도장 대조로 위조 증명서 판별). 대리인 에레누 파셰쿠가 1부 광산 회사 위임장에도 서명(1부 연결). 완데를레이는 "얼굴"일 뿐이라고 인정하고 협력 가능성 시사. 검은 서류철 뒷면의 계좌 목록 중 마라냥 석유 회사(3부 "Siga o dinheiro" 연결). 서류철 도장 그림의 오른쪽 뿌리 차이는 "그린 사람의 서명"(최종 배후 단서, 구체 정체는 확정하지 않음). 비앙카가 증인 쪽으로 돌아섬, 레일라니와 재회. 주 의원 협박 사진은 수사 자료로 확보.
 - 다음 화(3부 1화)로 이어지는 끈: "돈이 어디로 가는지"를 묻는 새 질문, 마라냥 석유 회사, 포렌식 회계사 접촉.

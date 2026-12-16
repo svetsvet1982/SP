@@ -101,7 +101,7 @@
      엘레나: 집세를 제때 내는 남자처럼 들려요. 이제 제가 티앙이라고 생각하고 일 분 안에 이야기를 처음부터 끝까지 말해 봐요. 귀찮은 질문으로 끊을 거예요.
 
 025. KAIO: Boa tarde, senhor Sebastião. Meu nome é Kaio Barreto, sou consultor de comércio exterior e preparo um estudo sobre licenças de mineração para investidores estrangeiros. Posso fazer três perguntas rápidas sobre como funciona o processo?
-     카이우: 안녕하세요, 세바스치앙 씨. 제 이름은 카이우 바헤투이고 통상 컨설턴트로, 외국 투자자들을 위한 광산 허가 연구를 준비하고 있습니다. 허가 절차가 어떻게 돌아가는지 간단히 세 가지를 여쭤봐도 될까요?
+     카이우: 안녕하세요, 세바스티앙 씨. 제 이름은 카이우 바헤투이고 통상 컨설턴트로, 외국 투자자들을 위한 광산 허가 연구를 준비하고 있습니다. 허가 절차가 어떻게 돌아가는지 간단히 세 가지를 여쭤봐도 될까요?
 
 026. HELENA: Primeiro buraco: de onde o senhor tirou o meu nome e o meu horário? Se eu estou ocupado, por que deveria falar com um desconhecido?
      엘레나: 첫 번째 구멍이에요. 제 이름과 일정은 어디서 알았나요? 제가 바쁘면 왜 모르는 사람과 얘기해야 하죠?
@@ -119,7 +119,7 @@
      엘레나: 좋아요. 세 번째 구멍은 최악이에요. 저, 티앙은 광산 허가를 말하는 낯선 사람을 의심해요, 요즘 너무 궁금해하는 사람이 많으니까요. 어떻게 저를 안심시키죠?
 
 031. KAIO: Eu não escondo que sou curioso, mas mostro que o meu interesse é prático. Se ele disser que existe gente curiosa demais, eu respondo: "Imagino, senhor Sebastião. Por isso eu venho com o cartão e o site abertos, sem pressa".
-     카이우: 제가 호기심이 많다는 걸 숨기지는 않지만, 제 관심이 실무적이라는 걸 보여 줍니다. 그가 궁금해하는 사람이 너무 많다고 하면 이렇게 답해요. "그러시겠죠, 세바스치앙 씨. 그래서 명함과 웹사이트를 열어 두고 서두르지 않고 찾아왔습니다."
+     카이우: 제가 호기심이 많다는 걸 숨기지는 않지만, 제 관심이 실무적이라는 걸 보여 줍니다. 그가 궁금해하는 사람이 너무 많다고 하면 이렇게 답해요. "그러시겠죠, 세바스티앙 씨. 그래서 명함과 웹사이트를 열어 두고 서두르지 않고 찾아왔습니다."
 
 032. HELENA: Ótimo, esse buraco está fechado também. Você passou, mas lembra: história de cobertura não é peça de teatro. Ela vive no sapato, no jeito de andar e no que você pede no restaurante.
      엘레나: 좋아요, 그 구멍도 닫혔네요. 통과했지만 기억해요. 위장 이야기는 연극이 아니에요. 신발에서, 걸음걸이에서, 식당에서 주문하는 음식에서 살아요.
@@ -247,55 +247,55 @@
 
 ### 장면 6 — 브라질리아, 에스플라나다 근처 식당, 다음 날 낮 12시 50분 (티앙과의 첫 만남)
 071. TIÃO: Boa tarde. O senhor deve ser o senhor Kaio Barreto, da Consultoria Horizonte Sul? Eu sou o Sebastião Furtado, mas todo mundo me chama de Tião. Desculpe a demora, a fila do caixa estava grande.
-     치앙: 안녕하세요. 호리존치 술 컨설팅의 카이우 바헤투 씨이신가요? 저는 세바스치앙 푸르타두인데 모두 저를 치앙이라고 불러요. 늦어서 죄송합니다, 계산대 줄이 길었어요.
+     티앙: 안녕하세요. 호리존치 술 컨설팅의 카이우 바헤투 씨이신가요? 저는 세바스티앙 푸르타두인데 모두 저를 티앙이라고 불러요. 늦어서 죄송합니다, 계산대 줄이 길었어요.
 
 072. KAIO: Boa tarde, seu Tião, é um prazer. Fica tranquilo, eu cheguei cedo e já pedi uma água. Obrigado por aceitar o meu e-mail, sei que o senhor tem muito trabalho e pouca paciência para consultor.
-     카이우: 안녕하세요, 치앙 씨, 만나서 반갑습니다. 편하게 하세요, 일찍 와서 이미 물을 시켰어요. 제 메일을 받아 주셔서 감사해요, 일이 많고 컨설턴트에게 쓸 인내심은 적으실 텐데요.
+     카이우: 안녕하세요, 티앙 씨, 만나서 반갑습니다. 편하게 하세요, 일찍 와서 이미 물을 시켰어요. 제 메일을 받아 주셔서 감사해요, 일이 많고 컨설턴트에게 쓸 인내심은 적으실 텐데요.
 
 073. TIÃO: Ora, paciência eu tenho de sobra, é o que mais se aprende em trinta anos de serviço público. E a Dona Cláudia me falou muito bem do senhor. Fez o curso com o senhor, não foi?
-     치앙: 아이고, 인내심은 넘치게 있어요, 공직 삼십 년 동안 제일 많이 배운 게 그거죠. 그리고 클라우디아 여사가 선생님 칭찬을 많이 했어요. 선생님과 같이 과정을 들었죠?
+     티앙: 아이고, 인내심은 넘치게 있어요, 공직 삼십 년 동안 제일 많이 배운 게 그거죠. 그리고 클라우디아 여사가 선생님 칭찬을 많이 했어요. 선생님과 같이 과정을 들었죠?
 
 074. KAIO: Isso, fizemos o curso de comércio exterior no ano passado. Ela sentava na frente e fazia todas as perguntas difíceis. Eu sentava atrás e copiava as respostas dela. Para quebrar o gelo, eu confesso: eu era o aluno que não sabia nada de licença.
      카이우: 맞아요, 작년에 통상 과정을 같이 들었어요. 그분은 앞에 앉아 어려운 질문을 다 했고, 저는 뒤에 앉아 그분 답을 베꼈죠. 어색함을 풀 겸 고백하자면, 저는 허가에 대해 아는 게 없던 학생이었어요.
 
 075. TIÃO: Ha, ha, ha, que sinceridade. Isso me agrada. Muita gente chega aqui dizendo que sabe tudo, e na terceira pergunta a gente descobre que não sabe nem onde fica o protocolo. Em que posso ajudar, seu Kaio?
-     치앙: 하하하, 정직하시네요. 마음에 들어요. 많은 사람이 다 안다고 하면서 오지만 세 번째 질문에서 접수처가 어디 있는지도 모른다는 걸 알게 되거든요. 무엇을 도와드릴까요, 카이우 씨?
+     티앙: 하하하, 정직하시네요. 마음에 들어요. 많은 사람이 다 안다고 하면서 오지만 세 번째 질문에서 접수처가 어디 있는지도 모른다는 걸 알게 되거든요. 무엇을 도와드릴까요, 카이우 씨?
 
 076. KAIO: Eu estou preparando um estudo para uns investidores estrangeiros que querem entender como funciona uma licença de mineração no Brasil. Eles perguntam: quanto tempo leva, quem assina, e quem confere se o documento é verdadeiro?
      카이우: 외국 투자자들이 브라질의 광산 허가가 어떻게 돌아가는지 알고 싶어 해서 연구를 준비하고 있어요. 그들이 묻기를, 시간이 얼마나 걸리는지, 누가 서명하는지, 서류가 진짜인지 누가 확인하는지요.
 
 077. TIÃO: Boas perguntas. Primeiro, o processo leva de oito a catorze meses, se estiver tudo certo. Segundo, quem assina é o diretor da área, depois de um parecer técnico. E terceiro, quem confere... bom, esse é o ponto delicado.
-     치앙: 좋은 질문들이에요. 첫째, 모든 게 맞으면 절차는 팔 개월에서 십사 개월 걸려요. 둘째, 기술 의견서가 나온 뒤 부서 책임자가 서명해요. 셋째, 누가 확인하느냐인데... 글쎄, 그게 미묘한 부분이에요.
+     티앙: 좋은 질문들이에요. 첫째, 모든 게 맞으면 절차는 팔 개월에서 십사 개월 걸려요. 둘째, 기술 의견서가 나온 뒤 부서 책임자가 서명해요. 셋째, 누가 확인하느냐인데... 글쎄, 그게 미묘한 부분이에요.
 
 078. KAIO: Delicado como? Eu sou novo na área, então me perdoe se a pergunta for ingênua. Se o investidor pergunta como ele confirma a autenticidade, eu quero ter uma resposta que não me deixe mentir.
      카이우: 어떻게 미묘한가요? 저는 이 분야에 새 사람이니 질문이 순진하면 용서하세요. 투자자가 진위를 어떻게 확인하느냐고 물으면, 제가 거짓말하지 않아도 되는 답을 갖고 싶어서요.
 
 079. TIÃO: Sabe, seu Kaio, em tese o sistema se confere sozinho, com um número e um código. Na prática, eu sempre digo: papel é papel. Quem tem a caneta certa pode fazer o papel andar mais rápido do que a conferência.
-     치앙: 있잖아요, 카이우 씨, 이론상 시스템은 번호와 코드로 스스로 확인돼요. 실제로는 제가 늘 말하죠. 종이는 종이일 뿐이라고요. 맞는 펜을 가진 사람은 종이를 확인보다 빠르게 움직일 수 있어요.
+     티앙: 있잖아요, 카이우 씨, 이론상 시스템은 번호와 코드로 스스로 확인돼요. 실제로는 제가 늘 말하죠. 종이는 종이일 뿐이라고요. 맞는 펜을 가진 사람은 종이를 확인보다 빠르게 움직일 수 있어요.
 
 080. KAIO: Entendi. Então "a caneta certa" é uma pessoa, não um carimbo. Isso é um ponto importante para o investidor. Mas eu não quero que o senhor se comprometa com nada que não possa dizer.
      카이우: 알겠어요. 그러니 '맞는 펜'은 도장이 아니라 사람이군요. 투자자에게 중요한 점이에요. 하지만 말씀하실 수 없는 건 어느 것도 약속하지 않으셨으면 해요.
 
 081. TIÃO: O senhor é um homem cuidadoso, eu gosto. Não, eu não vou falar de ninguém. Mas eu digo uma coisa, ao pé da letra: nos últimos meses, eu aprendi a conferir duas vezes o que pedem para eu assinar.
-     치앙: 조심스러운 분이시네요, 마음에 들어요. 아니요, 누구 얘기도 안 할 거예요. 하지만 글자 그대로 한 가지는 말씀드리죠. 최근 몇 달간 저는 서명하라고 하는 걸 두 번 확인하는 법을 배웠어요.
+     티앙: 조심스러운 분이시네요, 마음에 들어요. 아니요, 누구 얘기도 안 할 거예요. 하지만 글자 그대로 한 가지는 말씀드리죠. 최근 몇 달간 저는 서명하라고 하는 걸 두 번 확인하는 법을 배웠어요.
 
 082. KAIO: Duas vezes, é uma boa prática. O senhor puxou essa regra de algum curso, ou de alguma experiência?
      카이우: 두 번이라, 좋은 습관이네요. 그 규칙은 어떤 교육에서 얻으셨나요, 아니면 어떤 경험에서요?
 
 083. TIÃO: De experiência, seu Kaio. De experiência. Mas hoje eu não quero falar disso, não. Quero tomar o meu café, comer o meu arroz e saber como foi a viagem do senhor. O senhor viajou muito para fazer esse estudo?
-     치앙: 경험에서요, 카이우 씨. 경험에서. 하지만 오늘은 그 얘기는 하고 싶지 않아요. 커피를 마시고 밥을 먹고 선생님 여행이 어땠는지 알고 싶어요. 이 연구를 하려고 많이 다니셨나요?
+     티앙: 경험에서요, 카이우 씨. 경험에서. 하지만 오늘은 그 얘기는 하고 싶지 않아요. 커피를 마시고 밥을 먹고 선생님 여행이 어땠는지 알고 싶어요. 이 연구를 하려고 많이 다니셨나요?
 
 084. KAIO: Um pouco. Estive em Manaus na semana passada, fiz uma visita rápida, e voltei com mosquito, calor e saudade da comida do Rio. E o senhor, tem família aqui em Brasília?
      카이우: 조금요. 지난주에 마나우스에 있었고 짧게 방문했다가 모기와 더위와 리우 음식 그리움을 안고 돌아왔어요. 선생님은 브라질리아에 가족이 있으세요?
 
 085. TIÃO: Tenho minha esposa, a Zilda, e uma filha que estuda enfermagem. Moro numa casinha em Taguatinga, tenho um quintal pequeno e dois jabuticabeiros que dão fruta de três em três anos. Minha vida é simples, seu Kaio, e eu prefiro assim.
-     치앙: 아내 지우다와 간호학을 공부하는 딸이 있어요. 타구아칭가의 작은 집에 살고, 작은 뒷마당에 삼 년에 한 번 열매를 맺는 자보치카바 나무가 두 그루 있어요. 제 삶은 단순해요, 카이우 씨, 그리고 저는 그게 좋아요.
+     티앙: 아내 지우다와 간호학을 공부하는 딸이 있어요. 타구아칭가의 작은 집에 살고, 작은 뒷마당에 삼 년에 한 번 열매를 맺는 자보치카바 나무가 두 그루 있어요. 제 삶은 단순해요, 카이우 씨, 그리고 저는 그게 좋아요.
 
 086. KAIO: Sorte a sua. Eu moro num apartamento sem quintal, e minha mulher reclama que eu mal tenho tempo para regar um vaso. Quem sabe um dia o senhor me ensina a cuidar de jabuticabeira.
      카이우: 복 받으셨네요. 저는 마당 없는 아파트에 살아서 아내가 화분 하나 물 줄 시간도 없다고 불평해요. 언젠가 자보치카바 나무 돌보는 법을 가르쳐 주세요.
 
 087. TIÃO: Com todo prazer. A jabuticabeira ensina paciência, e paciência é o que falta ao mundo. Aliás, o senhor pode me ligar de novo, se tiver mais perguntas sobre licença. Eu gosto de explicar quando o assunto é sério.
-     치앙: 기꺼이요. 자보치카바 나무는 인내를 가르쳐 주고, 인내는 세상에 부족한 거죠. 그건 그렇고 허가에 대해 질문이 더 있으면 또 전화하세요. 주제가 진지할 땐 설명하는 걸 좋아해요.
+     티앙: 기꺼이요. 자보치카바 나무는 인내를 가르쳐 주고, 인내는 세상에 부족한 거죠. 그건 그렇고 허가에 대해 질문이 더 있으면 또 전화하세요. 주제가 진지할 땐 설명하는 걸 좋아해요.
 
 
 ### 장면 7 — 브라질리아, ABIN 사무실, 오후 4시 (점심 후 보고와 평가)
@@ -356,7 +356,7 @@
      히타: 알겠어요. 그런데 카이우가 뭘 연구하는지 묻고, 예를 들어 "어느 주의 광산과 관련 있어요?"라고 하면요? 저는 그 주제를 잘 몰라서 제가 엉뚱한 말을 할 위험이 있어요.
 
 106. TADEU: Boa pergunta. Aí você dá um toque diferente: "Eu não sou da área técnica, senhor Tião, mas o senhor Kaio vai gostar de explicar tudo pessoalmente". Honestidade pouca, mas suficiente.
-     타데우: 좋은 질문이에요. 그땐 방식을 달리해서 말해요. "저는 기술 쪽이 아니라서요, 치앙 씨, 하지만 카이우 씨가 직접 설명하는 걸 좋아하실 거예요." 정직함은 적지만 충분해요.
+     타데우: 좋은 질문이에요. 그땐 방식을 달리해서 말해요. "저는 기술 쪽이 아니라서요, 티앙 씨, 하지만 카이우 씨가 직접 설명하는 걸 좋아하실 거예요." 정직함은 적지만 충분해요.
 
 107. RITA: Agora entendi o truque: eu nunca minto sobre o que eu sei, só não digo o que eu não sei. Sabe que no meu casamento isso dá muito certo? Meu marido ainda não sabe quanto eu gastei no cabelo.
      히타: 이제 요령을 알겠어요. 제가 아는 건 절대 거짓말하지 않고, 모르는 건 말하지 않는 거죠. 우리 결혼 생활에서도 이게 아주 잘 통해요. 남편은 제가 머리에 얼마 썼는지 아직 몰라요.
@@ -368,7 +368,7 @@
      히타: 왜요? 그가 자기 이름을 말하는데 제가 되풀이하는 게 예의 아닌가요?
 
 110. TADEU: Na verdade, é educado. Mas quem repete o nome com muita frequência mostra que já sabe quem é a pessoa. Ele diz "Tião", você diz "o senhor". Simples, e ninguém desconfia.
-     타데우: 사실 예의 바른 거죠. 하지만 이름을 너무 자주 되풀이하는 사람은 상대가 누군지 이미 안다는 걸 드러내요. 그가 "치앙"이라고 하면 당신은 "선생님"이라고 해요. 간단하고 아무도 의심 안 해요.
+     타데우: 사실 예의 바른 거죠. 하지만 이름을 너무 자주 되풀이하는 사람은 상대가 누군지 이미 안다는 걸 드러내요. 그가 "티앙"이라고 하면 당신은 "선생님"이라고 해요. 간단하고 아무도 의심 안 해요.
 
 111. RITA: Tá bom, "o senhor". Eu anoto na palma da mão, que meu caderno some. E, se der tudo certo, o Kaio me paga um café.
      히타: 알겠어요, '선생님'. 손바닥에 적어 둘게요, 제 공책은 자꾸 사라지거든요. 그리고 다 잘되면 카이우가 커피 한 잔 사 줘야 해요.
@@ -441,7 +441,7 @@
      카이우: 좋아요. '마스 키 나다'로 해요. 이 노래를 받으면 당황하지 않고 침착하게 집을 나서라는 뜻이에요. 이제 자요, 내일 아침이 길 거예요.
 
 133. TIÃO: Boa noite, seu Kaio. Desculpe a hora, mas eu fiquei pensando na nossa conversa. Se o senhor puder, eu gostaria de ver o senhor de novo, num lugar mais reservado. Eu tenho uma coisa para mostrar, e estou com medo.
-     치앙: 안녕하세요, 카이우 씨. 늦은 시간에 죄송하지만 우리 대화를 계속 생각했어요. 괜찮으시다면 더 조용한 곳에서 다시 뵙고 싶어요. 보여 드릴 게 있는데 무서워요.
+     티앙: 안녕하세요, 카이우 씨. 늦은 시간에 죄송하지만 우리 대화를 계속 생각했어요. 괜찮으시다면 더 조용한 곳에서 다시 뵙고 싶어요. 보여 드릴 게 있는데 무서워요.
 
 
 ## 이번 화 메모 (낭독하지 않음)

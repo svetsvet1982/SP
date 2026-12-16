@@ -71,36 +71,36 @@
 015. VERA: Eu vi um trem que não fecha. Termine o café, e a gente sobe pro quarto. Hoje eu vou te ensinar a conferir três papéis ao mesmo tempo.
      베라: 안 맞아떨어지는 게 하나 보였어요. 커피를 마저 마시고 방으로 올라가요. 오늘은 서류 세 장을 한꺼번에 대조하는 법을 가르쳐 줄게요.
 
-### 장면 2 — 하숙집 2층 방, 오전 (베라가 3단 대조의 원리를 설명한다)
-016. VERA: Olha só. Em cima da mesa eu botei três pilhas. A primeira é dos pedidos de compra, a segunda é das notas fiscais, e a terceira é dos comprovantes de entrega.
-     베라: 보세요. 탁자 위에 서류 더미를 세 개 놓았어요. 첫 번째는 구매 주문서, 두 번째는 세금계산서, 세 번째는 납품 확인서예요.
+### 장면 2 — 하숙집 2층 방, 오전 (베라가 증거 보관 기록 쓰는 법을 보여 준다)
+016. VERA: Olha só. Em cima da mesa eu botei três pilhas de papel e uma folha em branco. Essa folha é a mais importante de todas: a ficha de custódia. Todo papel que passa pela minha mão entra nela, com dia, hora, quem entregou e quem recebeu.
+     베라: 보세요. 탁자 위에 서류 더미 셋과 빈 종이 한 장을 놓았어요. 이 종이가 가장 중요해요, 보관 기록 카드예요. 제 손을 거치는 모든 서류가 날짜, 시간, 넘긴 사람, 받은 사람과 함께 여기에 올라가요.
 
-017. KAIO: Entendi. Então primeiro alguém pede a mercadoria, depois a empresa manda a nota, e no fim alguém assina que recebeu. Isso é o caminho normal, né?
-     카이우: 알겠어요. 먼저 누가 물건을 주문하고, 그다음 회사가 송장을 보내고, 마지막에 누가 받았다고 서명한다는 거죠. 그게 정상적인 길이죠?
+017. KAIO: Parece burocracia demais pra quem está correndo atrás de bandido. A gente não pode só guardar as notas na pasta e confiar na memória?
+     카이우: 악당을 쫓는 사람한테는 너무 관료적인데요. 그냥 송장을 폴더에 넣어 두고 기억을 믿으면 안 되나요?
 
-018. VERA: Exatamente. Quando o negócio é de verdade, os três papéis têm que bater. O mesmo produto, a mesma quantidade, o mesmo valor, e datas que fazem sentido.
-     베라: 정확해요. 거래가 진짜라면 세 서류가 서로 맞아야 해요. 같은 상품, 같은 수량, 같은 금액, 그리고 말이 되는 날짜요.
+018. VERA: Pode, e o advogado do Anselmo agradece. Prova sem registro de quem pegou, quando e em que estado vira conversa de bar no tribunal. A cadeia de custódia é o que transforma um papel em prova.
+     베라: 되죠, 그러면 안셀무의 변호사가 고마워할 거예요. 누가 언제 어떤 상태로 집었는지 기록 없는 증거는 법정에서 술자리 수다가 돼요. 보관 기록의 연속이 종이 한 장을 증거로 바꿔요.
 
-019. KAIO: E quando o negócio é de mentira?
-     카이우: 그럼 거래가 가짜면요?
+019. KAIO: Então a regra é: nunca existir um buraco entre quem tinha o papel e quem tem agora.
+     카이우: 그러니까 규칙은 종이를 갖고 있던 사람과 지금 가진 사람 사이에 빈틈이 있으면 안 된다는 거네요.
 
-020. VERA: Aí um dos três papéis sempre tem um problema. A gente chama isso de conciliação tripla. É um trabalho chato, mas é a melhor ferramenta que um contador tem.
-     베라: 그러면 세 장 중 하나에는 꼭 문제가 생겨요. 이걸 3단 대조라고 불러요. 지루한 작업이지만 회계사가 가진 최고의 도구예요.
+020. VERA: Exatamente. Primeiro, eu fotografo cada folha antes de tocar, com a data do celular aparecendo na imagem. Segundo, cada documento vai pra um envelope próprio, com número e a minha rubrica na aba. Terceiro, eu anoto na ficha o estado do papel: dobra, mancha, grampo.
+     베라: 맞아요. 첫째, 만지기 전에 장마다 사진을 찍어요, 휴대폰 날짜가 보이게요. 둘째, 서류마다 번호를 붙인 봉투에 넣고 봉인 부분에 제 약식 서명을 해요. 셋째, 종이 상태를 카드에 적어요. 접힌 자국, 얼룩, 스테이플러 자국이요.
 
-021. KAIO: Eu confesso que, na minha área, a gente usa mais outras ferramentas. Mas eu adoro aprender, então me mostra o primeiro exemplo.
-     카이우: 솔직히 제 분야에서는 다른 도구를 더 많이 써요. 그래도 배우는 걸 좋아하니까 첫 번째 예를 보여 주세요.
+021. KAIO: Estado do papel? Eu nunca ia pensar nisso. Pra mim, papel é papel.
+     카이우: 종이 상태요? 저는 생각도 못 했을 거예요. 제게 종이는 그냥 종이인데요.
 
-022. VERA: Pega esta nota. Ela é da Norte Óleo Serviços para uma empresa chamada Transmar Apoio Logístico. O valor é de cento e noventa e oito mil reais, por "transporte especial de equipamentos".
-     베라: 이 송장을 보세요. 노르치 오레우 서비스가 트란스마르 물류 지원이라는 회사에 발행한 거예요. 금액은 19만 8천 헤알, 사유는 "장비 특수 운송"이에요.
+022. VERA: Se amanhã alguém disser que a gente rasgou ou trocou uma folha, a foto de hoje responde. Agora pega esta nota. É da Norte Óleo Serviços para uma empresa chamada Transmar Apoio Logístico, cento e noventa e oito mil reais, por "transporte especial de equipamentos".
+     베라: 내일 누가 우리가 한 장을 찢었거나 바꿨다고 하면 오늘 사진이 답해요. 이 송장을 집어 보세요. 노르치 오레우 서비스가 트란스마르 물류 지원이라는 회사에 발행한 거예요, 19만 8천 헤알, 사유는 "장비 특수 운송"이에요.
 
-023. KAIO: Transporte especial. Isso parece bom e vago ao mesmo tempo. Quem escreve "especial" normalmente está escondendo alguma coisa.
+023. KAIO: Transporte especial. Parece bom e vago ao mesmo tempo. Quem escreve "especial" normalmente está escondendo alguma coisa.
      카이우: 특수 운송이라. 그럴듯하면서도 모호하네요. "특수"라고 쓰는 사람은 보통 뭔가를 감추고 있죠.
 
-024. VERA: Boa percepção. Agora vamos ao pedido de compra correspondente. Ele existe, tem número, tem assinatura, e o valor é o mesmo. Até aqui, tudo certo.
-     베라: 좋은 감각이에요. 이제 대응하는 주문서를 봐요. 존재하고, 번호도 있고, 서명도 있고, 금액도 같아요. 여기까지는 다 정상이죠.
+024. VERA: Boa percepção. Eu registro na ficha: nota número um, recebida do Cássio na terça, sem rasuras, sem grampo. Agora o pedido de compra e o comprovante de entrega correspondentes. Os três eu fotografo em ordem e coloco no envelope um, dois e três.
+     베라: 좋은 감각이에요. 카드에 적어요. 송장 1번, 화요일에 카시우에게서 수령, 지운 흔적 없음, 스테이플러 자국 없음. 이제 대응하는 주문서와 납품 확인서도 순서대로 사진을 찍어 1, 2, 3번 봉투에 넣어요.
 
-025. KAIO: E o comprovante de entrega?
-     카이우: 납품 확인서는요?
+025. KAIO: E quando a gente lê os três juntos, o que aparece?
+     카이우: 그리고 셋을 함께 읽으면 뭐가 나오나요?
 
 026. VERA: Aí está o problema. O comprovante diz que o equipamento chegou ao cais de Itaqui no dia doze. Só que a nota fiscal é do dia dez, e o pedido de compra é do dia quatorze.
      베라: 바로 거기가 문제예요. 확인서에는 장비가 12일에 이타키 부두에 도착했다고 돼 있어요. 그런데 송장은 10일 자고, 주문서는 14일 자예요.
@@ -108,14 +108,14 @@
 027. KAIO: Peraí, então o pedido veio depois da entrega? Isso não tem pé nem cabeça. Primeiro chegou o equipamento, depois alguém pediu, e a nota saiu antes de tudo?
      카이우: 잠깐만요, 그럼 주문이 납품 뒤에 왔다는 거예요? 앞뒤가 안 맞잖아요. 장비가 먼저 도착하고, 나중에 누가 주문하고, 송장은 그 전에 나왔다고요?
 
-028. VERA: Isso mesmo. Uma operação real nunca seria assim. Quando as datas ficam fora de ordem, eu penso logo numa nota fria: um papel feito depois, só para justificar uma saída de dinheiro.
-     베라: 바로 그거예요. 진짜 거래는 절대 그럴 수 없어요. 날짜 순서가 뒤틀리면 저는 곧바로 가짜 송장을 떠올려요. 돈이 나간 걸 정당화하려고 나중에 만든 종이요.
+028. VERA: Isso mesmo. Uma operação real nunca seria assim. Quando as datas ficam fora de ordem, eu penso logo numa nota fria: um papel feito depois, só para justificar uma saída de dinheiro. E por isso a ficha importa: eu posso provar que o papel já chegou assim, e não fui eu que mexi.
+     베라: 바로 그거예요. 진짜 거래는 절대 그럴 수 없어요. 날짜 순서가 뒤틀리면 저는 곧바로 가짜 송장을 떠올려요. 돈이 나간 걸 정당화하려고 나중에 만든 종이요. 그래서 카드가 중요해요. 이 종이가 처음부터 이렇게 도착했다는 걸, 제가 건드리지 않았다는 걸 증명할 수 있으니까요.
 
-029. KAIO: Então a gente marca esse ponto como um checkpoint. O primeiro lugar onde a história não bate.
-     카이우: 그럼 이 지점을 체크포인트로 표시하죠. 이야기가 처음으로 안 맞는 곳으로요.
+029. KAIO: Então eu marco esse ponto como um checkpoint, o primeiro lugar onde a história não bate, e anoto na ficha a hora em que eu vi.
+     카이우: 그럼 이 지점을 체크포인트로 표시하고, 제가 본 시각을 카드에 적을게요. 이야기가 처음으로 안 맞는 곳이니까요.
 
-030. VERA: Pode marcar com o lápis vermelho. Mas atenção: uma nota estranha pode ser só desorganização. Eu só fico tranquila quando acho um padrão, ou seja, o mesmo erro repetido.
-     베라: 빨간 연필로 표시하세요. 하지만 주의해요. 이상한 송장 하나는 그냥 정리가 엉망인 걸 수도 있어요. 저는 패턴, 즉 같은 오류의 반복을 찾아야 안심해요.
+030. VERA: Pode marcar com o lápis vermelho, mas só na cópia, nunca no original. E atenção: uma nota estranha pode ser só desorganização. Eu só fico tranquila quando acho um padrão, ou seja, o mesmo erro repetido.
+     베라: 빨간 연필로 표시하세요, 다만 복사본에만요, 원본에는 절대 안 돼요. 그리고 주의해요. 이상한 송장 하나는 그냥 정리가 엉망인 걸 수도 있어요. 저는 패턴, 즉 같은 오류의 반복을 찾아야 안심해요.
 
 031. KAIO: A senhora falou que uma nota esquisita pode ser só bagunça. Qual é a diferença, na prática, entre bagunça e fraude? Eu quero aprender a distinguir isso rápido.
      카이우: 이상한 송장 하나는 그냥 엉망일 수도 있다고 하셨죠. 실제로 엉망과 사기의 차이가 뭐예요? 그걸 빨리 구별하는 법을 배우고 싶어요.
@@ -126,8 +126,8 @@
 033. KAIO: Então o erro tem direção. Quando todos os erros apontam pra mesma saída de dinheiro, aí não é descuido, é desenho.
      카이우: 그러니까 오류에도 방향이 있군요. 모든 오류가 같은 자금 유출을 가리키면 그건 부주의가 아니라 설계고요.
 
-034. VERA: Isso mesmo, você aprende rápido. Agora vamos guardar as três pilhas em ordem, porque daqui a pouco o Tadeu liga, e eu não quero que a Dona Raimunda entre e encontre o quarto parecendo uma repartição.
-     베라: 바로 그거예요, 빨리 배우네요. 이제 서류 더미 셋을 순서대로 정리해요. 곧 타데우가 전화할 텐데 라이문다 부인이 들어와서 방이 관공서처럼 보이는 건 싫어요.
+034. VERA: Isso mesmo, você aprende rápido. Agora eu fecho os três envelopes, passo a fita, assino a aba e guardo a ficha junto. Daqui a pouco o Tadeu liga, e eu não quero que a Dona Raimunda entre e encontre o quarto parecendo uma repartição.
+     베라: 바로 그거예요, 빨리 배우네요. 이제 봉투 셋을 닫고 테이프를 붙이고 봉인 부분에 서명하고 카드를 함께 보관해요. 곧 타데우가 전화할 텐데 라이문다 부인이 들어와서 방이 관공서처럼 보이는 건 싫어요.
 
 035. KAIO: Boa ideia. Eu coloco tudo dentro da mochila e deixo só a garrafa de água em cima da mesa. Pra todo mundo que entrar, somos dois turistas sem imaginação.
      카이우: 좋은 생각이에요. 전부 배낭에 넣고 물병만 탁자에 둘게요. 들어오는 누구에게나 우린 상상력 없는 관광객 둘이죠.

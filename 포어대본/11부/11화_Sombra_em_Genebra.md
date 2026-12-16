@@ -3,7 +3,7 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아 ABIN 안전가옥 · 제네바 호텔·구시가·호숫가·바·레스토랑  · 시점/날짜: 11부 3막 진입, 금요일 아침~토요일 밤
 > - 등장인물: KAIO, HELENA, TADEU, DRA. MARLENE QUINTÃO(화상), DR. MATTHIAS KELLER, WALDIR(제네바의 브라질인 바텐더, 단역), DONA NEIDE(전화)
-> - 난이도: B1~B2 · 첩보 기술: 감시탐지 경로(SDR, rota de detecção de vigilância) — 자연스러운 정지점·되돌아가기·병목 지점·교통수단 환승을 이어 붙여 미행 여부를 확인하고 필요하면 떨쳐 낸다 · 일상 대화 장면: 장면 4(점심, 구어체 리듬·유머), 장면 8(바에서 축구 중계 논쟁과 정치 농담)
+> - 난이도: B1~B2 · 첩보 기술: 브러시 패스(passagem relâmpago) — 두 사람이 걸으며 스치는 1~2초 사이에 말도 눈맞춤도 없이 물건을 맞바꾸는 기술(붐비는 좁은 곳, 똑같은 쇼핑백, 인식 신호, 취소 규칙) · 일상 대화 장면: 장면 4(점심, 구어체 리듬·유머), 장면 8(바에서 축구 중계 논쟁과 정치 농담)
 > - 말투·방언 포인트: 카이우=리우, 엘레나=미나스(uai, trem), 타데우=페르남부쿠(oxente, visse?), 켈러=스위스 독일어권 은행가, 정중한 브라질식 포르투갈어를 쓰되 중요한 대목은 [em inglês]로 말함, 왈지르=고이아스 출신 이민자(uai, sô)
 
 ## 핵심 표현
@@ -21,6 +21,8 @@
 - **com os pés no chão** — 현실적으로, 침착하게
 - **o pulo do gato** — 핵심 비법, 결정적인 요령
 - **a gente se vê** — (구어) 또 봐요
+- **passagem relâmpago** — 브러시 패스(스치며 물건을 맞바꾸기)
+- **sinal de reconhecimento** — 서로를 알아보는 사전 약속 표시
 
 ## 대본
 
@@ -52,11 +54,11 @@
 009. TADEU: E eu vou como técnico de som da mesma feira, com uma mala cheia de cabos que na verdade são o meu equipamento. A aduana suíça é gentil, mas minuciosa, então eu fiz uma lista com notas fiscais de cada cabo.
      타데우: 저는 같은 박람회의 음향 기사로 가요. 케이블이 잔뜩 든 가방은 사실 제 장비예요. 스위스 세관은 친절하지만 꼼꼼해서 케이블마다 영수증을 정리한 목록을 만들었어요.
 
-010. HELENA: Ótimo. Agora, a parte que mais me preocupa. Quando vocês chegarem, a primeira coisa que eu quero é uma rota de detecção de vigilância antes de qualquer contato com o Keller. Se tem gente de olho em vocês, eu preciso saber antes do jantar.
-     엘레나: 좋아요. 이제 가장 걱정되는 부분이에요. 도착하면 켈러와 어떤 접촉을 하기 전에 감시탐지 경로부터 돌았으면 해요. 누군가 두 사람을 지켜본다면 저녁 식사 전에 알아야 해요.
+010. HELENA: Ótimo. Agora, a parte que mais me preocupa. Quando vocês chegarem, a primeira coisa que eu quero é um equipamento limpo na sua mão antes de qualquer contato com o Keller, e passado na rua, em uma passagem relâmpago. Se tem gente de olho em vocês, ninguém pode ver de onde ele vem.
+     엘레나: 좋아요. 이제 가장 걱정되는 부분이에요. 도착하면 켈러와 어떤 접촉을 하기 전에 깨끗한 장비를 길에서 건네받는 브러시 패스부터 했으면 해요. 누군가 두 사람을 지켜본다면 그 장비가 어디서 왔는지 아무도 보게 하면 안 돼요.
 
-011. KAIO: Eu faço a rota no sábado à tarde, com seis horas de folga antes do encontro. Mas me responde uma coisa: se a gente detectar um rabo, eu tiro o time de campo ou sigo mesmo assim?
-     카이우: 토요일 오후, 만남 6시간 전에 경로를 돌겠습니다. 그런데 하나만 답해 주세요. 미행을 발견하면 제가 발을 빼나요, 아니면 그래도 진행하나요?
+011. KAIO: Eu faço a passagem no sábado à tarde, com seis horas de folga antes do encontro. Mas me responde uma coisa: se a gente detectar um rabo, eu tiro o time de campo ou sigo mesmo assim?
+     카이우: 토요일 오후, 만남 6시간 전에 넘겨받겠습니다. 그런데 하나만 답해 주세요. 미행을 발견하면 제가 발을 빼나요, 아니면 그래도 진행하나요?
 
 012. HELENA: Depende de quem for. Se for um amador, a gente segue e usa isso a nosso favor. Se for profissional, você cancela e volta pro hotel, e eu pessoalmente ligo pro Keller. Não vale a pena entrar numa fria por pressa.
      엘레나: 누구냐에 달렸어요. 아마추어면 계속 가면서 그걸 우리에게 유리하게 쓰고, 프로라면 취소하고 호텔로 돌아와요. 제가 직접 켈러에게 전화할게요. 서두르다가 곤란한 상황에 빠질 가치는 없어요.
@@ -89,8 +91,8 @@
 021. KAIO: Reclamação de estrangeiro é a coisa mais natural do mundo, e é por isso que ela serve de disfarce. Bora pegar a mala. Aliás, repara naquela mulher de cachecol vermelho perto da esteira: eu só quero guardar o rosto dela.
      카이우: 외국인의 불평은 세상에서 제일 자연스러운 일이라서 위장이 되는 거야. 짐 찾으러 가자. 그런데 컨베이어 옆에 빨간 목도리 한 여자를 눈여겨봐. 얼굴만 기억해 두려는 거야.
 
-022. TADEU: Guardei também. Se a gente voltar a ver essa mesma mulher amanhã na rota, aí já deixa de ser coincidência. Eu te adianto que, por enquanto, ela só parece estar esperando uma mala rosa enorme.
-     타데우: 나도 기억했어. 내일 경로에서 그 여자를 다시 보면 더는 우연이 아니지. 미리 말해 두는데, 지금은 커다란 분홍색 가방을 기다리는 것처럼만 보여.
+022. TADEU: Guardei também. Se a gente voltar a ver essa mesma mulher amanhã na rua, aí já deixa de ser coincidência. Eu te adianto que, por enquanto, ela só parece estar esperando uma mala rosa enorme.
+     타데우: 나도 기억했어. 내일 길에서 그 여자를 다시 보면 더는 우연이 아니지. 미리 말해 두는데, 지금은 커다란 분홍색 가방을 기다리는 것처럼만 보여.
 
 ### 장면 3 — 제네바 호텔 스위트룸, 금요일 밤 (마를레니와 화상 회의, 법적 한계)
 023. MARLENE: Boa noite, Kaio. Boa noite, Tadeu. Aqui em Manaus ainda é fim de tarde. Eu liguei porque preciso que vocês entendam o que a Justiça brasileira pode e não pode fazer na Suíça antes de o senhor Keller abrir a boca.
@@ -160,143 +162,146 @@
 044. KAIO: Vou dizer, mãe. A Helena tem um coração bem maior do que a cara dela deixa transparecer. Agora preciso desligar, que a comida chegou. Eu prometo que como tudo, inclusive o pão, e depois mando uma foto.
      카이우: 전할게요, 엄마. 엘레나는 얼굴이 보여 주는 것보다 훨씬 큰 마음을 가졌어요. 이제 끊어야 해요, 음식이 왔어요. 빵까지 다 먹겠다고 약속하고 나중에 사진 보낼게요.
 
-### 장면 5 — 제네바 호텔 방, 토요일 오후 1시 (엘레나가 화상으로 SDR의 원리를 가르친다)
-045. HELENA: Antes de vocês saírem, uma aula rápida, porque eu não quero que ninguém decore a rota sem entender o princípio. Uma rota de detecção de vigilância não serve pra fugir. Serve pra obrigar quem te segue a mostrar o rosto.
-     엘레나: 나가기 전에 짧은 수업을 할게요. 원리를 이해하지 못한 채 경로를 외우는 건 원치 않아요. 감시탐지 경로는 도망치기 위한 게 아니에요. 미행자가 얼굴을 드러내게 만드는 거예요.
+### 장면 5 — 제네바 호텔 방, 토요일 오후 1시 (엘레나가 화상으로 브러시 패스의 원리를 가르친다)
 
-046. KAIO: Isso eu lembro do curso, chefe. A ideia é criar situações em que um inocente faria uma coisa e um perseguidor faria outra. Por exemplo, eu viro numa rua sem saída, e quem me acompanha tem que decidir entre me seguir e se denunciar ou passar direto e me perder.
-     카이우: 그건 교육에서 기억해요, 팀장님. 무고한 사람은 한 가지를, 미행자는 다른 걸 하게 되는 상황을 만드는 거죠. 예를 들어 막다른 골목으로 돌면 따라온 사람은 따라가 정체를 들키거나 지나쳐서 저를 놓쳐야 해요.
+045. HELENA: Antes de vocês saírem, uma aula rápida, porque eu não quero que ninguém decore o percurso sem entender o princípio. O Keller pediu que você chegue sem papel, mas eu quero que você entre com um gravador pequeno. Só que ele não pode sair do hotel na sua mala.
+     엘레나: 나가기 전에 짧은 수업이에요. 동선만 외우고 원리를 모르는 건 싫으니까요. 켈러는 종이 없이 오라고 했지만 나는 당신이 작은 녹음기를 갖고 들어가길 바라요. 다만 그게 호텔에서 당신 가방에 실려 나가면 안 돼요.
 
-047. HELENA: Isso, e é o que chamam de ponto de estrangulamento, um lugar onde só se passa de um jeito. Pode ser uma ponte, uma escada rolante, uma passagem estreita. Se uma mesma pessoa passa pelo mesmo gargalo atrás de você duas vezes, não é coincidência.
-     엘레나: 맞아요, 그걸 병목 지점이라고 해요, 지나가는 방법이 하나뿐인 곳이죠. 다리, 에스컬레이터, 좁은 통로 같은 곳이에요. 같은 사람이 같은 병목을 당신 뒤로 두 번 지나가면 우연이 아니에요.
+046. KAIO: Entendi, chefe. Então o gravador vem de fora, e passa pra mim na rua, de um jeito que quem estiver olhando o hotel não veja nada. É o que o pessoal chama de passagem relâmpago, certo?
+     카이우: 알겠어요, 팀장님. 그러니까 녹음기가 밖에서 오고, 호텔을 지켜보는 누가 있어도 아무것도 못 보게 길에서 제게 건네진다는 거죠. 흔히 말하는 브러시 패스, 스치듯 넘기기 맞죠?
 
-048. TADEU: E eu faço o papel da câmera. Eu vou estar sentado num banco, longe do alvo, com uma planilha das pessoas que eu vi em cada ponto. Se um rosto aparece em dois lugares diferentes, eu marco em vermelho.
-     타데우: 저는 카메라 역할을 해요. 대상에서 먼 벤치에 앉아 각 지점에서 본 사람들의 표를 갖고 있을 거예요. 같은 얼굴이 두 군데서 나오면 빨간색으로 표시해요.
+047. HELENA: Isso, o brush pass, em português a gente diz passagem relâmpago. Duas pessoas se cruzam andando, trocam um objeto em um ou dois segundos, e ninguém para, ninguém fala, ninguém se olha. Pra quem vê de fora, são dois desconhecidos esbarrando num lugar apertado.
+     엘레나: 맞아요, 브러시 패스, 포르투갈어로는 passagem relâmpago라고 해요. 두 사람이 걸으며 스쳐 지나가는 1~2초 사이에 물건을 바꾸고, 아무도 멈추지 않고 말하지 않고 눈을 마주치지 않아요. 밖에서 보면 좁은 곳에서 부딪친 두 낯선 사람일 뿐이죠.
 
-049. HELENA: Muito bom. Agora a regra de ouro: nunca faça nada que um turista comum não faria. Se você parar, que seja pra olhar vitrine. Se você voltar, que seja pra pegar algo que "esqueceu". O pulo do gato é parecer chato e distraído, nunca esperto.
-     엘레나: 아주 좋아요. 이제 황금률입니다. 평범한 관광객이 하지 않을 일은 절대 하지 말아요. 멈춘다면 쇼윈도를 보려고, 되돌아간다면 "잊은" 물건을 찾으려고. 결정적 요령은 똑똑해 보이지 않고 지루하고 산만해 보이는 거예요.
+048. TADEU: E o pulo do gato é o lugar, visse? Tem que ser um ponto onde todo mundo já anda devagar e junto: escada estreita, porta de loja, cais cheio de turista. Ninguém estranha um esbarrão ali, e ninguém repara em duas sacolas iguais.
+     타데우: 그리고 핵심 요령은 장소예요, 아시죠? 다들 이미 천천히 모여서 걷는 곳이어야 해요. 좁은 계단, 가게 문, 관광객으로 붐비는 부두요. 거기서는 부딪쳐도 이상하지 않고 똑같은 쇼핑백 두 개도 눈에 안 띄어요.
 
-050. KAIO: Eu tenho talento natural para parecer distraído, a Luíza vive me dizendo isso. Posso usar a minha fraqueza como técnica?
-     카이우: 저는 산만해 보이는 데는 타고난 재능이 있어요, 루이자가 늘 말하죠. 제 약점을 기술로 써도 될까요?
+049. HELENA: O Tadeu comprou duas sacolas iguais, da loja de chocolate perto da catedral. Você leva uma com uma caixa de chocolates de verdade, pra Luíza. A outra está com a Adriana, da segurança do consulado, e dentro tem uma caixa idêntica, só que com o gravador no fundo falso.
+     엘레나: 타데우가 대성당 근처 초콜릿 가게에서 똑같은 쇼핑백 두 개를 샀어요. 당신 것에는 루이자에게 줄 진짜 초콜릿 상자가 들어 있고, 영사관 보안 담당 아드리아나가 가진 다른 하나에는 똑같은 상자가 있지만 바닥 아래 가짜 바닥에 녹음기가 들어 있어요.
 
-051. HELENA: Pode, mas com disciplina. Desenha comigo: sai do hotel e anda cinco minutos até a rua principal, sem pressa. Primeira parada: a loja de chocolate, perto da catedral. Fica lá cinco minutos, compra uma caixa pra Luíza.
-     엘레나: 되죠, 단 규율을 지키면서요. 같이 그려 봐요. 호텔에서 나가 큰길까지 5분 걸어요, 서두르지 말고요. 첫 번째 정지점은 대성당 근처 초콜릿 가게예요. 거기서 5분 머물고 루이자 줄 한 상자를 사요.
+050. KAIO: Então a gente só troca as sacolas. Se alguém abrir a minha, acha chocolate. E como eu reconheço a Adriana no meio de uma escada cheia? Eu nunca vi a moça na vida.
+     카이우: 그러니까 쇼핑백만 바꾸는 거네요. 누가 제 걸 열어도 초콜릿만 나오고요. 그런데 사람 많은 계단에서 아드리아나를 어떻게 알아봐요? 저는 그분을 본 적도 없는데요.
 
-052. KAIO: Perfeito, e eu vou deixar a mulher do cachecol vermelho no meu campo de visão pelo reflexo da vitrine. Segunda parada?
-     카이우: 완벽하네요. 쇼윈도 반사로 빨간 목도리 여자를 시야에 두겠습니다. 두 번째 정지점은요?
+051. HELENA: Pelo sinal de reconhecimento, e nada de falar. Ela vem descendo a escada coberta com um impermeável lilás e a sacola na mão esquerda. Você sobe pela direita, com a sacola na mão direita. Vocês se cruzam no segundo patamar, e a troca é de mão pra mão, na altura do quadril.
+     엘레나: 인식 신호로요, 말은 하지 않고요. 그녀는 연보라색 우비를 입고 왼손에 쇼핑백을 든 채 지붕 덮인 계단을 내려와요. 당신은 오른손에 쇼핑백을 들고 오른쪽으로 올라가고요. 두 번째 층계참에서 스치며 엉덩이 높이에서 손에서 손으로 바꿔요.
 
-053. HELENA: A escada coberta que desce para a margem. É um gargalo bom: só uma pessoa por vez, e dá pra ver quem desce depois. Lá embaixo você pega o barco-ônibus, mas só desce na segunda parada, e volta de bonde. O trajeto de volta é onde o perseguidor mais erra.
-     엘레나: 강가로 내려가는 지붕 있는 계단이에요. 좋은 병목이에요, 한 번에 한 명만 지나가고 뒤에 누가 내려오는지 볼 수 있죠. 아래에서 수상버스를 타되 두 번째 정류장에서 내리고 트램으로 돌아와요. 돌아오는 길에서 미행자가 가장 많이 실수해요.
+052. KAIO: Hmm, o patamar é estreito, e eu sou um cara de um metro e oitenta, com mochila e cara de turista perdido. Se eu trombar mesmo, o que eu digo? "Desculpa" em português ou em francês?
+     카이우: 음, 층계참은 좁고 저는 키 180에 배낭을 멘 길 잃은 관광객 얼굴인데요. 진짜로 부딪히면 뭐라고 하죠? 포르투갈어로 "미안해요"인가요, 프랑스어인가요?
 
-054. TADEU: Trem, quer dizer, bonde. Eu me confundo com o trem de Minas da dona Helena. Eu fico na ponte principal e te vejo passar duas vezes, uma na ida e outra na volta, pra comparar quem acompanha o seu passo.
-     타데우: 트렌, 아니 트램. 엘레나 님의 미나스 말 "trem"이랑 헷갈리네요. 저는 중앙 다리에 있다가 가는 길과 오는 길에 두 번 지나가는 걸 보고, 누가 당신 걸음에 맞춰 오는지 비교할게요.
+053. HELENA: Em nada. Quem fala chama atenção, quem pede desculpa olha pro outro. Você segue em frente, no mesmo ritmo, como se nada tivesse acontecido. O pior erro de uma passagem relâmpago é agradecer com o olhar. Trate o rosto dela como parte da paisagem.
+     엘레나: 아무 말도 하지 말아요. 말하면 주목을 끌고, 사과하면 상대를 쳐다보게 돼요. 같은 속도로 계속 가고 아무 일도 없었던 척하세요. 브러시 패스에서 가장 큰 실수는 눈빛으로 고마움을 표하는 거예요. 그녀의 얼굴은 풍경의 일부로 취급해요.
 
-055. HELENA: Uai, "trem" é tudo, Tadeu, até o bonde. Ótimo. Último ponto: antes de voltar ao hotel, você entra num café, senta, e fica quinze minutos sem olhar o celular. Se alguém ficar mais de dez minutos do lado de fora te esperando, aí a gente tem a confirmação.
-     엘레나: 어머, "trem"은 뭐든 다 되지, 타데우, 트램까지도요. 훌륭해요. 마지막 지점입니다. 호텔로 돌아가기 전에 카페에 들어가 앉아 15분간 휴대폰을 보지 마요. 누군가 10분 넘게 바깥에서 기다린다면 그걸로 확인이에요.
+054. TADEU: E se um dos dois perceber que tem gente na cola, cancela. Ninguém insiste. A sacola vira só uma sacola, e a gente tenta de novo por outro caminho. Eu fico na ponte principal, de boné azul, de olho nos dois lados da escada.
+     타데우: 그리고 둘 중 하나라도 누가 따라붙은 걸 눈치채면 취소해요. 아무도 고집하지 않아요. 쇼핑백은 그냥 쇼핑백이 되고 다른 길로 다시 시도하죠. 저는 중앙 다리에서 파란 모자를 쓰고 계단 양쪽을 주시할게요.
 
-056. KAIO: Beleza. Mas se o cara for bom, ele vai esperar no carro, a duas ruas, e a gente nunca vai ver. O que fazemos?
-     카이우: 알겠습니다. 하지만 상대가 고수라면 차 안에서 두 블록 떨어져 기다릴 테니 우린 절대 못 볼 텐데, 그땐 어떻게 하죠?
+055. HELENA: Ensaio: vocês dois vão passar três vezes pelo corredor do hotel, com duas sacolas vazias, até a troca sair sem pensar. Um segundo e meio. Se passar de dois segundos, é amador. Se o objeto cair, vocês não se abaixam juntos, só um pega, e o outro continua.
+     엘레나: 리허설이에요. 두 사람이 빈 쇼핑백 두 개를 들고 호텔 복도를 세 번 지나가며, 생각 없이도 교환이 되도록 하세요. 1.5초예요. 2초를 넘기면 아마추어고요. 물건이 떨어지면 둘이 같이 몸을 숙이지 말고 한 사람만 줍고 다른 사람은 계속 가요.
 
-057. HELENA: Se o cara for bom, o jeito é admitir que ele é bom e jogar no nosso campo. Você vai pro encontro como se estivesse sendo seguido de qualquer maneira, e não diz nada que não possa ser dito em público. Com os pés no chão, Kaio.
-     엘레나: 상대가 고수라면 그가 고수임을 인정하고 우리 홈에서 경기를 해야 해요. 어차피 미행당하는 사람처럼 만남에 가고, 공개적으로 말 못 할 건 하나도 말하지 않아요. 침착하게, 카이우.
+056. KAIO: Beleza. E se o cara for bom e estiver me seguindo desde o hotel, a gente nunca vai saber? Quem é bom espera no carro, a duas ruas, e a gente nunca vê.
+     카이우: 좋아요. 그런데 상대가 뛰어나서 호텔부터 저를 따라온다면 우리는 영영 모르는 거 아닌가요? 잘하는 사람은 두 블록 떨어진 차에서 기다리니까 눈에 안 띄잖아요.
 
-058. KAIO: Uma dúvida prática, chefe. Se eu perceber o perseguidor mas ele também perceber que eu percebi, a rota acaba ali ou eu continuo o percurso normalmente?
-     카이우: 실무적인 질문이 있습니다, 팀장님. 제가 미행자를 알아챘는데 그도 제가 알아챈 걸 알아채면 경로는 거기서 끝나나요, 아니면 정상적으로 계속 가나요?
+057. HELENA: Se o cara for bom, a gente admite que ele é bom e joga no nosso campo. Por isso a sacola do chocolate é de verdade: se alguém mexer, achará um presente de marido distraído. Com os pés no chão, Kaio: o objeto só vale se ninguém souber que ele mudou de mão.
+     엘레나: 상대가 뛰어나다면 인정하고 우리 쪽 경기장에서 놀아요. 그래서 초콜릿 쇼핑백은 진짜예요. 누가 뒤져도 정신없는 남편의 선물일 뿐이죠. 현실적으로 생각해요, 카이우. 그 물건은 손이 바뀌었다는 걸 아무도 모를 때만 가치가 있어요.
 
-059. HELENA: Continua, sem mudar o ritmo. O pior erro de quem faz rota de checagem é "agradecer" ao perseguidor com um olhar. Você tem que tratar o rosto dele como parte da paisagem, memorizar, e só reagir depois, na segurança do hotel.
-     엘레나: 계속 가요, 리듬을 바꾸지 말고요. 점검 경로를 도는 사람의 최악의 실수는 시선으로 미행자에게 "감사 인사"를 하는 거예요. 그 얼굴을 풍경의 일부로 취급하고 기억해 뒀다가 호텔의 안전한 곳에서만 반응해요.
+058. KAIO: Entendido. Uma dúvida prática: se a Adriana errar o lado e a gente se cruzar sem trocar, eu continuo o trajeto normalmente ou volto?
+     카이우: 알겠어요. 현실적인 질문 하나요. 아드리아나가 쪽을 잘못 잡아서 교환 없이 지나치면, 저는 원래 경로를 계속 가나요, 되돌아가나요?
 
-### 장면 6 — 제네바 구시가와 호숫가, 토요일 오후 3시 (카이우가 감시탐지 경로를 수행한다)
-060. TADEU: Teste, teste. Kaio, me escuta bem no ouvido? Eu tô na ponte principal, de boné azul, comendo um sorvete que custou o preço de um almoço. Pode começar a andar quando quiser.
-     타데우: 테스트, 테스트. 카이우, 이어폰으로 잘 들려? 나는 중앙 다리에서 파란 모자 쓰고 한 끼 값짜리 아이스크림을 먹고 있어. 원할 때 걷기 시작해.
+059. HELENA: Continua, sem mudar o ritmo, e depois do cais você volta pela escada, como um turista que esqueceu alguma coisa. Se a segunda passada também falhar, a gente cancela o gravador e você entra com a memória, que é o seu melhor equipamento.
+     엘레나: 속도를 바꾸지 말고 계속 가세요. 부두를 지나면 뭔가 두고 온 관광객처럼 계단으로 돌아오고요. 두 번째에도 실패하면 녹음기는 취소하고 기억력만 갖고 들어가요. 당신의 가장 좋은 장비니까요.
 
-061. KAIO: Estou te ouvindo, alto e claro. Saí do hotel agora, e a rua está tranquila, com um senhor passeando com um cachorro e duas mulheres conversando em francês. Vou na direção da catedral, em passo de turista.
-     카이우: 크고 또렷하게 들려. 방금 호텔에서 나왔는데 거리는 조용해. 개를 산책시키는 노신사와 프랑스어로 대화하는 두 여자가 있어. 관광객 걸음으로 대성당 쪽으로 간다.
+### 장면 6 — 제네바 구시가 지붕 덮인 계단과 호숫가, 토요일 오후 3시 (카이우가 브러시 패스를 수행한다)
 
-062. TADEU: Anotei. Dois pedestres atrás de você a mais de trinta metros, mas os dois pararam numa padaria. Sem sinal por enquanto. Agora entra na loja de chocolate, que eu vejo a porta daqui, pela câmera do posto da esquina.
-     타데우: 적었어. 30미터 넘게 뒤에 행인 둘, 둘 다 빵집에 멈췄어. 지금은 신호 없음. 이제 초콜릿 가게로 들어가, 모퉁이 가게 카메라로 입구가 보여.
+060. TADEU: Teste, teste. Kaio, me escuta bem no ouvido? Eu tô na ponte principal, de boné azul, comendo um sorvete que custou o preço de um almoço. A Adriana avisou que já saiu do consulado de impermeável lilás.
+     타데우: 테스트, 테스트. 카이우, 이어폰으로 잘 들려요? 저는 중앙 다리에서 파란 모자를 쓰고 점심 한 끼 값짜리 아이스크림을 먹는 중이에요. 아드리아나가 연보라 우비 차림으로 영사관에서 나왔다고 알려 왔어요.
 
-063. KAIO: Estou dentro. Olha, a vitrine reflete a rua inteira, e eu consegui ver o outro lado sem virar o pescoço. Tem um homem de casaco cinza que acabou de parar na calçada da frente, bem na hora em que eu parei.
-     카이우: 들어왔어. 쇼윈도에 거리 전체가 비쳐서 목을 돌리지 않고 반대편을 볼 수 있었어. 내가 멈춘 바로 그 순간에 회색 코트의 남자가 맞은편 보도에 멈췄어.
+061. KAIO: Estou te ouvindo, alto e claro. Saí do hotel agora com a sacola da loja de chocolate na mão direita. A rua está tranquila, com um senhor passeando com um cachorro e duas mulheres conversando em francês. Vou em direção à catedral, em passo de turista.
+     카이우: 또렷하게 들려요. 지금 호텔에서 나왔고 오른손에 초콜릿 가게 쇼핑백을 들었어요. 거리는 한적하고, 개와 산책하는 할아버지와 프랑스어로 얘기하는 여자 둘이 있어요. 관광객 걸음으로 대성당 쪽으로 가요.
 
-064. TADEU: Eu o vejo. Casaco cinza, uns cinquenta anos, sapatos pretos, e com um celular na mão, mas olhando pra cima, pra janela da loja, e não pra tela. Ele não está lendo mensagem nenhuma. Marquei como suspeito número um.
-     타데우: 보여. 회색 코트, 50세쯤, 검은 구두에 휴대폰을 들었는데 화면 대신 가게 창 쪽 위를 보고 있어. 문자 읽는 게 아니야. 첫 번째 용의자로 표시했어.
+062. TADEU: Anotei. Dois pedestres atrás de você, a mais de trinta metros, mas os dois pararam numa padaria. Sem sinal por enquanto. Agora a escada coberta: eu vejo o patamar daqui. A Adriana entrou lá em cima, de impermeável lilás, sacola na mão esquerda.
+     타데우: 기록했어요. 당신 뒤 30미터 넘게 떨어진 보행자 둘이 있었는데 둘 다 빵집에 들어갔어요. 아직 이상 신호 없어요. 이제 지붕 덮인 계단인데, 여기서 층계참이 보여요. 아드리아나가 위쪽으로 들어갔어요. 연보라 우비에 왼손에 쇼핑백이에요.
 
-065. KAIO: Não vou dar como certo ainda. Vou comprar a caixa, demorar um pouco no caixa, e sair em direção à escada coberta. Se o casaco cinza me seguir, aí já são dois pontos, a loja e a escada.
-     카이우: 아직 확정하진 않을게. 상자를 사고 계산대에서 조금 지체한 뒤 지붕 계단 쪽으로 나갈게. 회색 코트가 따라오면 가게와 계단, 두 지점이 되는 거야.
+063. KAIO: Estou na base da escada. Tem uma família de turistas descendo com carrinho de bebê, um senhor com uma bengala e... aí vem ela, no ritmo certo. Impermeável lilás, sacola na esquerda. Não vou olhar no rosto dela, vou olhar pro degrau.
+     카이우: 계단 아래에 있어요. 유모차를 끈 관광객 가족이 내려오고 지팡이 짚은 할아버지가 있고... 저기 그녀가 와요, 딱 맞는 속도로요. 연보라 우비, 왼손에 쇼핑백. 얼굴은 보지 않고 계단만 볼게요.
 
-066. TADEU: Sinal verde, Kaio. Ele atravessou a rua atrás de você, mas manteve a distância e fingiu olhar um mapa. Mapa de cabeça pra baixo, cara. Um amador deixaria o mapa na posição certa, mas esse faz de propósito pra parecer tonto.
-     타데우: 초록불이야, 카이우. 널 따라 길을 건넜지만 거리를 유지하고 지도를 보는 척했어. 지도를 거꾸로 들고 있어, 친구. 아마추어는 지도를 바르게 들겠지만 얘는 바보처럼 보이려고 일부러 그래.
+064. TADEU: Atenção, no segundo patamar tem um homem de casaco cinza, uns cinquenta anos, parado olhando pro celular, mas olhando pra janela da loja de chocolate, e não pra tela. Eu já tinha visto esse cara na calçada da frente do hotel.
+     타데우: 주의하세요. 두 번째 층계참에 회색 코트를 입은 50쯤 된 남자가 휴대폰을 보며 서 있는데, 화면이 아니라 초콜릿 가게 창을 보고 있어요. 호텔 앞 맞은편 보도에서 이미 본 사람이에요.
 
-067. KAIO: Isso é um profissional se fazendo de amador, e esse é o mais perigoso. Estou entrando na escada coberta. Vou descer devagar, parar no segundo patamar pra amarrar o sapato, e olhar quem desce depois de mim.
-     카이우: 프로가 아마추어인 척하는 거네, 그게 제일 위험해. 지붕 계단에 들어간다. 천천히 내려가 두 번째 층계참에서 신발 끈을 묶는 척하며 내 뒤로 누가 내려오는지 볼게.
+065. KAIO: Então é um segundo olho sobre o mesmo ponto. Vou manter o plano, porque ele está olhando a loja e não a escada. Se eu parar, ele repara. Se eu passar, ele vê só um turista com chocolate. Subindo agora, no mesmo ritmo.
+     카이우: 그럼 같은 지점을 보는 두 번째 눈이네요. 계획은 유지할게요. 그는 계단이 아니라 가게를 보고 있어요. 제가 멈추면 눈치채고, 지나가면 초콜릿 든 관광객만 보겠죠. 같은 속도로 올라가요.
 
-068. TADEU: Eu tô com a imagem do portão de cima. Quem desceu depois de você: uma família de turistas, um senhor com uma bengala, e o casaco cinza, que parou no último degrau e fez um telefonema. Vinte segundos de telefonema, e depois voltou a subir.
-     타데우: 위쪽 입구 영상이 있어. 네 뒤에 내려온 사람은 관광객 가족, 지팡이 짚은 노신사, 그리고 마지막 계단에서 멈춰 전화를 건 회색 코트야. 20초 통화하고 다시 올라갔어.
+066. TADEU: Vocês estão a três degraus. Dois. Um. A família do carrinho tá entre vocês e o homem de cinza, tapando a visão dele. É agora.
+     타데우: 세 계단 남았어요. 둘. 하나. 유모차 가족이 당신들과 회색 코트 남자 사이를 가려 주고 있어요. 지금이에요.
 
-069. KAIO: Ele passou o bastão. Quando um perseguidor sai de cena de repente, é porque outro assumiu o turno, e eu ainda não sei quem é. Vou pegar o barco-ônibus agora e ficar do lado de fora do convés, observando quem sobe comigo.
-     카이우: 인계했네. 미행자가 갑자기 사라지면 다른 사람이 교대한 거고, 난 그게 누군지 아직 몰라. 지금 수상버스를 타고 갑판 바깥쪽에서 나와 함께 타는 사람을 관찰할게.
+067. KAIO: Troquei. Mão direita, altura do quadril, a alça passou lisa e a outra já estava na minha mão, sem tropeço e sem olhar. A sacola dela é leve, mas a caixa tem peso de gravador. Continuo subindo no mesmo passo.
+     카이우: 바꿨어요. 오른손, 엉덩이 높이에서 손잡이가 매끄럽게 넘어왔고, 다른 쪽이 이미 제 손에 있었어요. 걸려 넘어지지도 쳐다보지도 않았죠. 그녀의 쇼핑백은 가볍지만 상자에는 녹음기 무게가 있어요. 같은 속도로 계속 올라가요.
 
-070. TADEU: Atenção ao cais. Subiu um casal jovem, uma mulher de moletom verde, e, olha só, a mulher do cachecol vermelho do aeroporto. Ela está sentada atrás, perto do motor, com o rosto virado pro lago, mas o cachecol não passa despercebido a olho nu.
-     타데우: 선착장 주의. 젊은 커플, 녹색 후드티 여자, 그리고 공항의 빨간 목도리 여자가 탔어. 엔진 근처 뒤쪽에 앉아 호수 쪽을 보고 있는데 그 목도리는 맨눈으로도 눈에 띄어.
+068. TADEU: Limpo! Ela passou direto pelo homem de cinza, que nem se mexeu. Mas olha só: ele fez um telefonema curto assim que ela passou. Vinte segundos, e depois desceu atrás da família do carrinho, bem devagar.
+     타데우: 깨끗해요! 그녀는 회색 코트 남자 옆을 그대로 지나갔고 그는 꿈쩍도 안 했어요. 그런데 보세요, 그녀가 지나가자마자 짧게 전화를 했어요. 20초 하고는 유모차 가족 뒤로 아주 천천히 내려갔어요.
 
-071. KAIO: Então a gente tem o homem do casaco cinza em terra e a mulher do cachecol na água. Eles estão trabalhando em equipe, mas eu vou testar com a descida na segunda parada, deixando a porta fechar quase na minha cara.
-     카이우: 그럼 육지에는 회색 코트의 남자가, 물 위에는 목도리 여자가 있네. 팀으로 일하는 거야. 두 번째 정류장에서 문이 거의 코앞에서 닫히도록 내리는 걸로 시험해 볼게.
+069. KAIO: Ele passou o bastão pra alguém. Quando um observador sai de cena de repente, é porque outro assumiu o turno. Não adianta eu virar a cabeça agora. Vou até o cais e entro no barco-ônibus, só pra ver quem sobe comigo.
+     카이우: 누군가에게 바통을 넘긴 거예요. 관찰자가 갑자기 사라지면 다른 사람이 교대한 거죠. 지금 고개를 돌려 봐야 소용없어요. 부두까지 가서 수상 버스를 타고 누가 같이 타는지만 볼게요.
 
-072. TADEU: Isso, na última hora, desce. Desceu! E a mulher ficou! Ela olhou pro seu lado, mexeu os lábios como se falasse com alguém, mas não se levantou. Aí o barco partiu e ela perdeu a oportunidade. Boa, Kaio, você acabou de cortar um fio da corda.
-     타데우: 그래, 마지막 순간에 내려. 내렸다! 그리고 여자는 그대로야! 네 쪽을 보고 누군가에게 말하듯 입술을 움직였지만 일어나지 않았어. 배가 출발해서 기회를 놓쳤지. 잘했어, 카이우, 밧줄 한 가닥을 끊었어.
+070. TADEU: Atenção ao cais. Subiu um casal jovem, uma mulher de moletom verde e, olha só, a mulher do cachecol vermelho do aeroporto. Ela está sentada atrás, perto do motor, com o rosto virado pro lago, mas o cachecol não passa despercebido a olho nu.
+     타데우: 부두 주의하세요. 젊은 커플, 초록 후드를 입은 여자, 그리고 보세요, 공항에서 본 빨간 목도리 여자가 탔어요. 뒤쪽 엔진 옆에 호수 쪽으로 얼굴을 돌리고 앉았는데, 목도리는 맨눈으로도 안 보일 수가 없네요.
 
-073. KAIO: Agora, o bonde de volta. Eu vou entrar no vagão da frente e sair no último segundo, pela porta de trás. Se alguém sair comigo, não vai ter dúvida pra ninguém, nem pra mim nem pra você.
-     카이우: 이제 돌아가는 트램이야. 앞 칸에 탔다가 마지막 순간에 뒷문으로 내릴게. 누가 같이 내리면 나도 너도 의심할 여지가 없어.
+071. KAIO: Então a gente tem o casaco cinza em terra e a mulher do cachecol na água. Estão trabalhando em equipe, mas nenhum dos dois viu a troca. Vou descer na segunda parada, no último segundo, e voltar de bonde com a sacola do gravador junto do peito.
+     카이우: 그러니까 회색 코트는 육지에, 목도리 여자는 물 위에 있네요. 팀으로 움직이고 있지만 둘 다 교환은 못 봤어요. 두 번째 정거장에서 마지막 순간에 내려 녹음기 쇼핑백을 가슴에 붙이고 트램으로 돌아갈게요.
 
-074. TADEU: Eu tô na ponte e te vejo no ponto. Entrou, a porta tá fechando, e... saiu! Você saiu e ninguém saiu atrás. Respira, mermão. Você acabou de passar a perna em dois perseguidores, um profissional e uma outra com cachecol demais.
-     타데우: 다리에서 정류장의 널 보고 있어. 탔고, 문이 닫히는 중이고... 내렸어! 네가 내렸는데 뒤따라 내린 사람 없어. 숨 쉬어, 친구. 방금 프로 한 명과 목도리가 너무 튀는 다른 한 명, 두 미행자를 따돌렸어.
+072. TADEU: Desceu! E a mulher ficou! Ela olhou pro seu lado, mexeu os lábios como se falasse com alguém, mas não se levantou. Aí o barco partiu e ela perdeu a oportunidade. Boa, Kaio, você acabou de cortar um fio da corda.
+     타데우: 내렸어요! 그리고 여자는 남았어요! 당신 쪽을 보며 누구에게 말하듯 입술을 움직였지만 일어나지 않았어요. 배가 떠났고 기회를 놓쳤죠. 잘했어요, 카이우, 방금 밧줄 한 가닥을 끊었어요.
+
+073. KAIO: Agora o bonde de volta. Vou entrar no vagão da frente e sair no último segundo, pela porta de trás, pra garantir. Depois, a caixa vai pro fundo da mala e a sacola do chocolate vai no meu braço até o Keller, como um presente de visitante.
+     카이우: 이제 돌아가는 트램이에요. 앞 칸에 탔다가 마지막 순간에 뒷문으로 내려서 확실히 할게요. 그다음 상자는 가방 깊숙이 넣고, 초콜릿 쇼핑백은 방문객 선물처럼 팔에 걸고 켈러에게 갈게요.
+
+074. TADEU: Eu tô na ponte e te vejo no ponto. Entrou, a porta tá fechando, e... saiu! Você saiu e ninguém saiu atrás. Respira, mermão. Você acabou de passar a perna em dois observadores, um profissional e uma outra com cachecol demais.
+     타데우: 다리에서 정류장에 있는 당신이 보여요. 탔고, 문이 닫히고, 그리고... 내렸어요! 당신이 내렸는데 아무도 따라 내리지 않았어요. 숨 쉬어요, 친구. 방금 관찰자 둘을 따돌렸어요, 하나는 프로고 하나는 목도리가 너무 튀는 사람이요.
 
 ### 장면 7 — 제네바 호텔 방, 토요일 오후 5시 (결과를 분석하고 엘레나와 결정한다)
-075. TADEU: Kaio, te mostro a planilha. Eu marquei seis rostos que apareceram duas ou mais vezes. Quatro eram inocentes: turistas que fizeram o mesmo percurso por acaso. Os dois restantes são o casaco cinza e a mulher do cachecol.
-     타데우: 카이우, 표를 보여 줄게. 두 번 이상 나타난 얼굴 여섯 명을 표시했어. 넷은 우연히 같은 경로를 걸은 무고한 관광객이었고, 나머지 둘이 회색 코트와 목도리 여자야.
 
-076. KAIO: E o que a gente sabe sobre eles? Eu estive pensando que o cachecol é o tipo de erro que um profissional jamais cometeria. Alguém quis que eu notasse a mulher pra eu não notar o homem.
-     카이우: 그들에 대해 우리가 아는 게 뭐야? 목도리는 프로라면 절대 안 할 실수라고 생각하고 있었어. 누군가 내가 남자를 못 보도록 여자를 알아채게 한 거야.
+075. TADEU: Kaio, te mostro a planilha. Eu marquei seis rostos que apareceram duas ou mais vezes. Quatro eram inocentes: turistas que fizeram o mesmo percurso por acaso. Os dois restantes são o casaco cinza e a mulher do cachecol.
+     타데우: 카이우, 표를 보여 줄게요. 두 번 이상 나타난 얼굴 여섯을 표시했어요. 넷은 우연히 같은 길을 간 관광객이라 무고했고, 나머지 둘이 회색 코트와 목도리 여자예요.
+
+076. KAIO: A passagem foi limpa, a Adriana já voltou pro consulado, e o gravador tá aqui no fundo falso. Mas o cachecol é o tipo de erro que um profissional jamais cometeria. Alguém quis que eu notasse a mulher pra eu não notar o homem.
+     카이우: 교환은 깨끗했고 아드리아나는 영사관으로 돌아갔으며 녹음기는 여기 가짜 바닥에 있어요. 하지만 목도리는 프로가 절대 하지 않을 실수예요. 누군가 내가 여자를 보게 해서 남자를 못 보게 하려 한 거예요.
 
 077. TADEU: Isso mesmo, e olha o outro detalhe. Eu cruzei a foto do casaco cinza com as imagens de câmera do aeroporto: ele chegou a Genebra de um voo de Frankfurt na quinta-feira, antes da gente. Ele foi mandado pra cá.
-     타데우: 맞아, 다른 디테일도 있어. 회색 코트 사진을 공항 카메라 영상과 대조했는데, 목요일에 우리보다 먼저 프랑크푸르트발 비행기로 제네바에 도착했어. 여기로 파견된 거야.
+     타데우: 맞아요, 그리고 다른 세부도 있어요. 회색 코트 사진을 공항 카메라 영상과 대조했는데, 그는 목요일에 프랑크푸르트발 비행기로 제네바에 도착했어요. 우리보다 먼저요. 여기로 보내진 거예요.
 
 078. HELENA: Chegou antes de vocês porque alguém soube da viagem antes de vocês. Isso me preocupa mais do que o cachecol. A informação vazou ou foi deduzida, e as duas hipóteses são ruins por razões diferentes.
-     엘레나: 두 사람보다 먼저 왔다는 건 누군가 두 사람보다 먼저 출장을 알았다는 거예요. 목도리보다 그게 더 걱정이에요. 정보가 샜거나 추론된 건데, 두 가지 모두 다른 이유로 나빠요.
+     엘레나: 당신들보다 먼저 왔다는 건 누군가 여행을 먼저 알았다는 뜻이에요. 목도리보다 그게 더 걱정돼요. 정보가 샜거나 추론된 건데, 둘 다 서로 다른 이유로 나빠요.
 
 079. KAIO: Chefe, o Keller marcou o encontro duas vezes e o horário mudou na última hora. Será que ele nos avisou que ia mudar pra ganhar tempo, e a gente pagou o pato por isso, com um dia a mais sendo vigiado?
-     카이우: 팀장님, 켈러는 만남을 두 번 잡았고 시간도 막판에 바뀌었어요. 그가 시간을 벌려고 변경을 알렸고 그 대가로 우리가 하루 더 감시당한 걸까요?
+     카이우: 팀장님, 켈러가 만남을 두 번 잡았고 시간이 막판에 바뀌었어요. 시간을 벌려고 바뀐다고 알려 준 거고 우리는 그 때문에 하루 더 감시당하며 덤터기를 쓴 건 아닐까요?
 
 080. HELENA: É uma possibilidade. Outra é que o Keller esteja sendo vigiado por quem o ameaça, e vocês, ao se aproximarem dele, herdaram os vigias. Nesse caso ele não está nos enganando: está tão preso quanto vocês.
-     엘레나: 가능성 중 하나예요. 다른 하나는 켈러가 그를 위협하는 쪽에게 감시당하고 있고, 두 사람이 그에게 접근하면서 감시자들을 물려받은 거예요. 그 경우 그는 우리를 속이는 게 아니라 두 사람만큼 갇혀 있는 거죠.
+     엘레나: 가능성 하나예요. 다른 하나는 켈러가 자기를 위협하는 쪽에 감시당하고 있고, 당신들이 그에게 다가가면서 그 감시자들을 물려받은 경우예요. 그렇다면 그는 우릴 속이는 게 아니라 당신들만큼 갇혀 있는 거죠.
 
 081. TADEU: Isso eu acho mais provável, dona Helena. Um homem que escreve "desde que o interlocutor chegue sem papel" é um homem que acha que as paredes escutam. Eu desconfio que ele tá com o telefone grampeado.
-     타데우: 그게 더 가능성 높다고 봐요, 엘레나 님. "상대가 서류 없이 오면"이라고 쓴 사람은 벽이 듣는다고 믿는 사람이에요. 전화가 도청당하고 있는 것 같아요.
+     타데우: 그쪽이 더 그럴듯해요, 엘레나 팀장님. "상대가 종이 없이 오는 조건"이라고 쓰는 사람은 벽이 듣는다고 생각하는 사람이에요. 전화가 도청되고 있는 것 같아요.
 
 082. HELENA: Então vamos jogar com cuidado. Kaio, você vai ao encontro, mas por um caminho diferente do que planejamos, sem o hotel como origem. Tadeu vai te deixar numa estação, você pega um táxi aleatório, e entra pela porta dos fundos da casa.
-     엘레나: 그럼 조심스럽게 가요. 카이우, 만남에는 가되 계획한 것과 다른 길로, 호텔을 출발점으로 삼지 않고 가요. 타데우가 역에서 내려 주면 아무 택시나 타고 건물 뒷문으로 들어가요.
+     엘레나: 그럼 조심스럽게 해요. 카이우, 만남에는 가되 계획과 다른 길로, 호텔을 출발지로 삼지 말고 가요. 타데우가 역에 내려 주고, 아무 택시나 잡아서, 집 뒷문으로 들어가요.
 
 083. KAIO: E se a porta dos fundos for a armadilha? Eu preciso decidir, mas confesso que tô na mira e não sei de quem. Prefiro entrar pela frente, onde há luz e vizinhos, do que pelos fundos, onde só há eco.
-     카이우: 뒷문이 함정이면요? 결정해야 하는데, 솔직히 표적이 됐는데 누구의 표적인지 모르겠어요. 메아리만 있는 뒷문보다 불빛과 이웃이 있는 정문으로 들어가는 편이 낫습니다.
+     카이우: 뒷문이 함정이면요? 제가 결정해야 하지만 솔직히 누구의 표적인지도 모른 채 표적이 된 상태예요. 메아리뿐인 뒷문보다 불빛과 이웃이 있는 정문으로 들어가는 게 낫겠어요.
 
-084. HELENA: Discordo, mas eu admito que o seu argumento tem força. Você é quem vai estar lá, e eu confio no seu faro. Se eu mandar por trás e algo acontecer, eu nunca me perdoo. Vai pela frente, mas com o Tadeu a cinquenta metros.
-     엘레나: 동의하진 않지만 당신 주장에 힘이 있다는 건 인정해요. 현장에 있는 건 당신이고, 저는 당신의 감각을 믿어요. 제가 뒷문으로 보냈다가 무슨 일이 생기면 저 자신을 용서 못 해요. 정문으로 가되 타데우가 50미터 거리에 있도록 해요.
+084. HELENA: Discordo, mas admito que o seu argumento tem força. Você é quem vai estar lá, e eu confio no seu faro. Se eu mandar por trás e algo acontecer, eu nunca me perdoo. Vai pela frente, mas com o Tadeu a cinquenta metros.
+     엘레나: 동의하진 않지만 당신 논리에 힘이 있다는 건 인정해요. 거기 있을 사람은 당신이고 나는 당신의 직감을 믿어요. 내가 뒷문으로 보냈다가 무슨 일이 생기면 평생 용서 못 해요. 정문으로 가되 타데우가 50미터 거리에 있어야 해요.
 
 085. TADEU: Cinquenta metros eu cumpro, dona Helena. Vou estar numa van de entregas alugada, com cara de quem trabalha e uma pizza fria no painel pra dar um ar mais realista à cena.
-     타데우: 50미터는 지킬게요, 엘레나 님. 장면이 더 현실적으로 보이게 일하는 사람 얼굴로 대시보드에 식은 피자를 놓고 렌트한 배달 밴 안에 있을게요.
+     타데우: 50미터는 지킬게요, 엘레나 팀장님. 일하는 사람 같은 얼굴로 빌린 배달 밴에 있고, 장면이 더 그럴듯하도록 계기판에 식은 피자를 올려 둘게요.
 
 086. KAIO: Mais uma coisa antes de a gente sair do assunto: eu quero um código de emergência. Se eu disser "o chocolate acabou" no ouvido, significa que eu estou em perigo e que o Tadeu tem que entrar na casa, mesmo sem a minha ordem.
-     카이우: 이야기를 끝내기 전에 하나 더요. 비상 암호를 원해요. 제가 귀에 대고 "초콜릿이 떨어졌다"고 말하면 위험하다는 뜻이고, 제 명령이 없어도 타데우가 건물로 들어와야 해요.
+     카이우: 이 얘기를 끝내기 전에 하나 더요. 비상 암호를 원해요. 제가 이어폰에 "초콜릿이 다 떨어졌어요"라고 하면 위험하다는 뜻이고, 타데우는 제 지시가 없어도 집에 들어가야 해요.
 
 087. HELENA: Aprovado. E a senha de volta: se o Tadeu disser "a pizza esfriou", significa que ele detectou algo fora do plano e você tem que sair em no máximo dois minutos. Repitam as duas frases até virar reflexo.
-     엘레나: 승인해요. 그리고 돌아오는 암호도요. 타데우가 "피자가 식었다"고 하면 계획 밖의 무언가를 감지했다는 뜻이고, 당신은 늦어도 2분 안에 나와야 해요. 두 문장을 반사적으로 나올 때까지 반복하세요.
+     엘레나: 승인해요. 그리고 돌아오는 암호도요. 타데우가 "피자가 식었어요"라고 하면 계획 밖의 무언가를 감지했다는 뜻이고 당신은 늦어도 2분 안에 나와야 해요. 반사가 될 때까지 두 문장을 반복하세요.
 
 088. TADEU: "O chocolate acabou" e "a pizza esfriou". Fácil de lembrar, porque são as duas coisas que a gente mais gosta nessa viagem, visse? Até o Kaio, que tem memória de peixe, vai guardar.
-     타데우: "초콜릿이 떨어졌다"와 "피자가 식었다". 이번 출장에서 가장 좋아하는 두 가지라 외우기 쉬워, 알겠지? 금붕어 기억력의 카이우도 기억할 거야.
+     타데우: "초콜릿이 다 떨어졌어요"와 "피자가 식었어요". 이번 출장에서 우리가 제일 좋아하는 두 가지라 외우기 쉬워요, 아시죠? 금붕어 기억력인 카이우도 기억할 거예요.
 
 089. KAIO: Memória de peixe é a sua, que esqueceu o carregador no avião ontem. Mas eu guardo, sim. Se o Keller falar demais ou de menos, eu aviso por essa linha, e a gente decide em tempo real o que fazer.
-     카이우: 금붕어 기억력은 어제 비행기에 충전기를 두고 온 네 쪽이지. 하지만 난 기억해. 켈러가 말을 너무 많이 하거나 너무 적게 하면 이 선으로 알리고 그때그때 대응을 정하자.
+     카이우: 금붕어 기억력은 어제 비행기에 충전기를 두고 온 당신이죠. 하지만 저는 기억할 거예요. 켈러가 너무 많이 또는 너무 적게 말하면 그 선으로 알리고, 그때그때 어떻게 할지 정하죠.
 
 ### 장면 8 — 제네바 브라질 바, 토요일 저녁 6시 (축구 중계와 정치 농담)
 090. WALDIR: Uai, sô, brasileiro em Genebra! Eu sei quando vejo, é só pelo jeito de olhar o cardápio com a cara de quem fez a conta. Entra, entra, que o jogo do campeonato já tá começando e o meu som é o melhor da cidade.

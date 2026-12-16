@@ -158,8 +158,8 @@
 044. WILMER: [em espanhol] O senhor é o brasileiro. Chegou pontual, e nesta cidade isso já é motivo de suspeita. Fique onde está, por favor. Quero ver o seu rosto com a luz do hangar antes que diga qualquer coisa.
      윌메르: [스페인어] 당신이 그 브라질 사람이군요. 정시에 왔는데 이 도시에서는 그것만으로도 의심스럽죠. 그 자리에 계세요. 무슨 말을 하기 전에 격납고 불빛 아래서 얼굴을 보고 싶습니다.
 
-045. KAIO: [em espanhol] Como o senhor quiser, senhor Choque. Me chamo Rafael Tavares, sou consultor de logística, e venho da parte de uma amiga em comum, a Camila. Ela disse que o senhor sabe mais de caminhos que qualquer mapa.
-     카이우: [스페인어] 원하시는 대로 하세요, 초케 씨. 저는 라파엘 타바리스, 물류 컨설턴트이고 공통의 친구 카밀라의 소개로 왔습니다. 그녀가 당신은 어떤 지도보다 길을 잘 안다고 하더군요.
+045. KAIO: [em espanhol] Como o senhor quiser, senhor Choque. Me chamo Caio Moreira, sou consultor de logística, e venho da parte de uma amiga em comum, a Camila. Ela disse que o senhor sabe mais de caminhos que qualquer mapa.
+     카이우: [스페인어] 원하시는 대로 하세요, 초케 씨. 저는 카이우 모레이라, 물류 컨설턴트이고 공통의 친구 카밀라의 소개로 왔습니다. 그녀가 당신은 어떤 지도보다 길을 잘 안다고 하더군요.
 
 046. WILMER: [em espanhol] A Camila diz muitas coisas. Algumas são verdade, outras são pra gente se sentir elogiado. Mas já que veio até aqui, sente-se. Aquele banco de madeira está limpo, e o café da garrafa térmica não está tão ruim.
      윌메르: [스페인어] 카밀라는 말이 많아요. 일부는 진실이고 일부는 사람을 우쭐하게 만들려는 말이죠. 하지만 여기까지 오셨으니 앉으세요. 저 나무 벤치는 깨끗하고 보온병 커피도 그렇게 나쁘지 않아요.
@@ -167,14 +167,14 @@
 047. KAIO: [em espanhol] Muito obrigado. E peço desculpas se o meu espanhol sair misturado com português. Eu falo melhor quando estou com medo, e hoje estou um pouco.
      카이우: [스페인어] 정말 감사합니다. 제 스페인어에 포르투갈어가 섞여 나오더라도 양해해 주세요. 저는 무서울 때 더 잘 말하는데 오늘은 조금 무섭네요.
 
-048. WILMER: [em espanhol] Ha, isso é honesto. O senhor me cai bem por dizer isso. Nesta cidade todo mundo me diz que não tem medo, e eu sei que mentem. Então me diga, Tavares, o que quer de um piloto velho, com um avião mais velho ainda?
-     윌메르: [스페인어] 하, 정직하군요. 그 말을 해서 당신이 마음에 듭니다. 이 도시 사람들은 다 두렵지 않다고 말하는데 거짓말인 걸 알아요. 말해 보세요, 타바리스, 늙은 조종사와 더 늙은 비행기에게서 뭘 원하십니까?
+048. WILMER: [em espanhol] Ha, isso é honesto. O senhor me cai bem por dizer isso. Nesta cidade todo mundo me diz que não tem medo, e eu sei que mentem. Então me diga, Moreira, o que quer de um piloto velho, com um avião mais velho ainda?
+     윌메르: [스페인어] 하, 정직하군요. 그 말을 해서 당신이 마음에 듭니다. 이 도시 사람들은 다 두렵지 않다고 말하는데 거짓말인 걸 알아요. 말해 보세요, 모레이라, 늙은 조종사와 더 늙은 비행기에게서 뭘 원하십니까?
 
 049. KAIO: [em espanhol] Quero entender como a carga se move no sul, sem os papéis bonitos. Meus clientes sofrem com preços e atrasos, e ouvi dizer que o senhor conhece as rotas que não aparecem nos manuais.
      카이우: [스페인어] 남쪽에서 예쁜 서류 없이 화물이 어떻게 움직이는지 알고 싶습니다. 고객들이 가격과 지연 때문에 힘들어하는데, 당신이 매뉴얼에 안 나오는 경로를 안다고 들었어요.
 
-050. WILMER: [em espanhol] Rotas que não aparecem nos manuais, claro. O senhor fala de um território onde cada metro de pista tem dono. Tavares, há três anos eu era um piloto de pulverização que ganhava um salário digno e dormia tranquilo. Hoje tenho dívidas que não são minhas.
-     윌메르: [스페인어] 매뉴얼에 안 나오는 경로라, 그렇군요. 당신은 활주로 1미터마다 주인이 있는 영역 얘기를 하고 있어요, 타바리스. 3년 전 저는 존엄한 월급을 받고 편히 자던 농약 살포 조종사였습니다. 오늘은 제 것이 아닌 빚이 있어요.
+050. WILMER: [em espanhol] Rotas que não aparecem nos manuais, claro. O senhor fala de um território onde cada metro de pista tem dono. Moreira, há três anos eu era um piloto de pulverização que ganhava um salário digno e dormia tranquilo. Hoje tenho dívidas que não são minhas.
+     윌메르: [스페인어] 매뉴얼에 안 나오는 경로라, 그렇군요. 당신은 활주로 1미터마다 주인이 있는 영역 얘기를 하고 있어요, 모레이라. 3년 전 저는 존엄한 월급을 받고 편히 자던 농약 살포 조종사였습니다. 오늘은 제 것이 아닌 빚이 있어요.
 
 051. KAIO: [em espanhol] Lamento muito ouvir isso. Se não for indiscrição, o que aconteceu para as dívidas virarem suas?
      카이우: [스페인어] 그 말을 들으니 정말 유감입니다. 실례가 아니라면, 어떻게 해서 빚이 당신 것이 됐습니까?
@@ -185,8 +185,8 @@
 053. KAIO: [em espanhol] É justo. Não peço que me conte nada hoje. Só quero que saiba que não estou aqui pra pressioná-lo, e que, se um dia quiser sair dessa dívida, há gente que pode ajudar.
      카이우: [스페인어] 공정합니다. 오늘은 아무것도 말해 달라고 하지 않아요. 당신을 압박하러 온 게 아니고, 언젠가 그 빚에서 벗어나고 싶으면 도울 사람이 있다는 것만 알아 주세요.
 
-054. WILMER: [em espanhol] Gente que pode ajudar. Sabe quantas vezes ouvi isso, Tavares? Essa frase é a que usam tanto os que me emprestam quanto os que me ameaçam. A diferença é o tom, e o seu eu ainda não conheço.
-     윌메르: [스페인어] 도울 사람이라. 그 말을 몇 번이나 들었는지 아세요, 타바리스? 돈을 빌려주는 사람도 협박하는 사람도 쓰는 문장이에요. 차이는 말투인데, 당신 말투는 아직 모릅니다.
+054. WILMER: [em espanhol] Gente que pode ajudar. Sabe quantas vezes ouvi isso, Moreira? Essa frase é a que usam tanto os que me emprestam quanto os que me ameaçam. A diferença é o tom, e o seu eu ainda não conheço.
+     윌메르: [스페인어] 도울 사람이라. 그 말을 몇 번이나 들었는지 아세요, 모레이라? 돈을 빌려주는 사람도 협박하는 사람도 쓰는 문장이에요. 차이는 말투인데, 당신 말투는 아직 모릅니다.
 
 055. KAIO: [em espanhol] Então deixemos que o tom vá sendo conhecido. Não quero apressá-lo. Se preferir, podemos falar de outra coisa: da montanha, do tempo, do futebol.
      카이우: [스페인어] 그럼 말투는 차차 알아 가게 두죠. 서두르게 하고 싶지 않아요. 원하시면 산이나 날씨, 축구 같은 다른 얘기를 해도 됩니다.
@@ -213,8 +213,8 @@
 062. KAIO: [em espanhol] Claro que não me incomodo. Então eu também falo em vos com você, mesmo que escape um tú de vez em quando. No Brasil, essa mistura se chama carinho e falta de gramática.
      카이우: [스페인어] 물론 괜찮아요. 그럼 저도 vos로 말할게요, 가끔 tú가 새어 나오더라도요. 브라질에서는 그 혼합을 애정과 문법 부족이라고 부릅니다.
 
-063. WILMER: [em espanhol] Ha, ha, está permitido. Olha, Tavares, vou abrir o jogo um pouco, porque ontem fiquei pensando. Eu voo três rotas. Uma oficial, que sai daqui pra Trinidad com os papéis em ordem. Outra que sai de noite, sem plano de voo, e pousa numa pista que não existe em nenhum mapa.
-     윌메르: [스페인어] 하하, 허용됩니다. 보세요, 타바리스, 어제 생각이 많아서 카드를 조금 열어 보이겠습니다. 저는 세 경로를 날아요. 하나는 공식, 여기서 트리니다드로 서류를 갖추고 가는 거죠. 다른 하나는 밤에 비행 계획 없이 가서 어떤 지도에도 없는 활주로에 착륙하는 겁니다.
+063. WILMER: [em espanhol] Ha, ha, está permitido. Olha, Moreira, vou abrir o jogo um pouco, porque ontem fiquei pensando. Eu voo três rotas. Uma oficial, que sai daqui pra Trinidad com os papéis em ordem. Outra que sai de noite, sem plano de voo, e pousa numa pista que não existe em nenhum mapa.
+     윌메르: [스페인어] 하하, 허용됩니다. 보세요, 모레이라, 어제 생각이 많아서 카드를 조금 열어 보이겠습니다. 저는 세 경로를 날아요. 하나는 공식, 여기서 트리니다드로 서류를 갖추고 가는 거죠. 다른 하나는 밤에 비행 계획 없이 가서 어떤 지도에도 없는 활주로에 착륙하는 겁니다.
 
 064. KAIO: [em espanhol] E a terceira?
      카이우: [스페인어] 세 번째는요?
@@ -249,8 +249,8 @@
 074. KAIO: [em espanhol] Eu não peço a vida toda, peço uma coisa pequena. Que quando receber a próxima mensagem, você nos conte. Não precisa vir me ver. Vamos organizar um lugar pra deixar o material, sem que ninguém nos veja juntos.
      카이우: [스페인어] 인생 전부를 달라는 게 아니야, 작은 걸 부탁해. 다음 메시지를 받으면 우리에게 알려 줘. 나를 보러 올 필요는 없어. 아무도 우리를 같이 보지 못하게 물건을 놓을 장소를 마련할 거야.
 
-075. WILMER: [em espanhol] Um lugar pra deixar, como nos filmes. Já imagino a cena. Está bem, Tavares, está bem. Me dê três dias pra pensar, e se eu decidir que sim, eu mesmo digo onde.
-     윌메르: [스페인어] 영화처럼 물건을 놓는 장소라. 장면이 벌써 떠오르네요. 좋아요, 타바리스, 좋습니다. 생각할 시간을 사흘 줘요. 하겠다고 하면 장소는 제가 직접 알려 줄게요.
+075. WILMER: [em espanhol] Um lugar pra deixar, como nos filmes. Já imagino a cena. Está bem, Moreira, está bem. Me dê três dias pra pensar, e se eu decidir que sim, eu mesmo digo onde.
+     윌메르: [스페인어] 영화처럼 물건을 놓는 장소라. 장면이 벌써 떠오르네요. 좋아요, 모레이라, 좋습니다. 생각할 시간을 사흘 줘요. 하겠다고 하면 장소는 제가 직접 알려 줄게요.
 
 076. KAIO: [em espanhol] Três dias. Está bem. Mas se me permite uma sugestão: o lugar tem que ser público, com muito movimento, e fácil de esquecer. Eu já tenho uma ideia, uma banca de livros usados perto da catedral.
      카이우: [스페인어] 사흘. 좋아. 그런데 제안 하나 해도 될까? 장소는 공개적이고 사람이 많고 쉽게 잊혀야 해. 나는 이미 생각이 있어, 대성당 근처의 헌책 노점이야.
@@ -369,8 +369,8 @@
 113. TADEU: Lê primeiro o papel, em voz alta. Eu tô gravando e vou transcrever depois, pra ter registro de que foi lido sem alteração.
      타데우: 먼저 종이를 소리 내서 읽어. 녹음하고 나중에 문자로 옮길게, 바꾸지 않고 읽었다는 기록을 남기려고.
 
-114. KAIO: Está escrito em espanhol, com letra de quem escreve rápido: "Tavares, aceito. As mensagens chegam por uma linha de mensageiro que muda todo mês. Anexo os registros dos últimos três voos noturnos, com datas e coordenadas. Não volte a me procurar no hangar. W."
-     카이우: 스페인어로, 급히 쓴 글씨야. "타바리스, 수락합니다. 메시지는 매달 바뀌는 메신저 회선으로 옵니다. 최근 세 번의 야간 비행의 기록을 날짜와 좌표와 함께 첨부합니다. 격납고로 다시 저를 찾지 마세요. W."
+114. KAIO: Está escrito em espanhol, com letra de quem escreve rápido: "Moreira, aceito. As mensagens chegam por uma linha de mensageiro que muda todo mês. Anexo os registros dos últimos três voos noturnos, com datas e coordenadas. Não volte a me procurar no hangar. W."
+     카이우: 스페인어로, 급히 쓴 글씨야. "모레이라, 수락합니다. 메시지는 매달 바뀌는 메신저 회선으로 옵니다. 최근 세 번의 야간 비행의 기록을 날짜와 좌표와 함께 첨부합니다. 격납고로 다시 저를 찾지 마세요. W."
 
 115. TADEU: Ele aceitou, e a gente não precisou de três dias. Isso me diz que ele tá com medo de verdade, ou que alguém forçou a decisão dele. Vou ver o cartão de memória, mas num computador isolado, sem rede, pra evitar surpresa.
      타데우: 수락했고 사흘이 필요 없었네. 진짜로 겁먹었거나 누가 결정을 강요했다는 뜻이야. 메모리 카드는 놀라지 않게 네트워크 없는 격리된 컴퓨터에서 볼게.

@@ -43,13 +43,13 @@
      엘레나: 타데우, 연구실이 조용히 일하게 둬요. 카이우, 지금까지 아는 걸 다시 설명해 줘요. 국장님께 요약을 반복해야 하는데 세부 사항을 틀리는 건 싫어요.
 
 006. KAIO: Claro. Uma empresa pequena recebeu uma licença de lavra numa área perto do rio, e o processo passou rápido demais pelo IFAN. O responsável pelos papéis é o seu Tião Furtado, que ontem quase falou comigo e depois fugiu.
-     카이우: 물론이죠. 작은 회사가 강 근처 지역의 채굴 허가를 받았는데 IFAN에서 절차가 너무 빨리 통과됐어요. 서류 담당자는 티아웅 푸르타두 씨인데, 어제 저한테 말을 걸 뻔하다가 도망쳤어요.
+     카이우: 물론이죠. 작은 회사가 강 근처 지역의 채굴 허가를 받았는데 IFAN에서 절차가 너무 빨리 통과됐어요. 서류 담당자는 티앙 푸르타두 씨인데, 어제 저한테 말을 걸 뻔하다가 도망쳤어요.
 
 007. HELENA: E hoje você pretende procurar o homem de novo? Eu não gosto de pressa nesse tipo de caso. Um funcionário assustado é como uma panela de pressão: se você mexe demais, ela explode.
      엘레나: 그래서 오늘 그 사람을 다시 찾으려고요? 이런 사건에서 서두르는 건 싫어요. 겁먹은 공무원은 압력솥 같아서 너무 건드리면 터져요.
 
 008. KAIO: Não, hoje eu vou sem pressa. Primeiro encontro o meu informante, o Zé, que conhece as minas da região. Depois, se tudo estiver tranquilo, marco um café com o seu Tião em algum lugar discreto.
-     카이우: 아니요, 오늘은 서두르지 않을 겁니다. 먼저 이 지역 광산을 아는 제보자 제를 만나요. 그다음에 문제없으면 티아웅 씨와 조용한 곳에서 커피를 약속할게요.
+     카이우: 아니요, 오늘은 서두르지 않을 겁니다. 먼저 이 지역 광산을 아는 제보자 제를 만나요. 그다음에 문제없으면 티앙 씨와 조용한 곳에서 커피를 약속할게요.
 
 009. TADEU: E o caminho até o Zé? Lembra que ontem à tarde eu vi um rapaz de boné amarelo na câmera da portaria do hotel. Pode ser coincidência, mas eu prefiro desconfiar de coincidência.
      타데우: 그럼 제를 만나러 가는 길은요? 어제 오후에 호텔 현관 카메라에서 노란 모자를 쓴 청년을 봤던 거 기억하죠. 우연일 수도 있지만 저는 우연을 의심하는 편이 좋아요.
@@ -225,10 +225,10 @@
      타데우: 그럼 확인됐네, 카이우. 시장에도 광장에도 이제 배에도 있었으니 절대 우연이 아니야. 누가 널 따라붙게 돈을 줬다는 거고, 네 이름이 이미 돌고 있다는 뜻이야.
 
 064. KAIO: E o pior é que eu não sei quem contou. Ontem só falei com três pessoas: o motorista do hotel, a recepcionista e o seu Tião, que fugiu de mim. Alguma dessas pessoas abriu a boca.
-     카이우: 그리고 최악은 누가 말했는지 모른다는 거야. 어제 세 사람하고만 얘기했어: 호텔 기사, 접수 직원, 그리고 나한테서 도망친 티아웅 씨. 이 중 누군가 입을 열었어.
+     카이우: 그리고 최악은 누가 말했는지 모른다는 거야. 어제 세 사람하고만 얘기했어: 호텔 기사, 접수 직원, 그리고 나한테서 도망친 티앙 씨. 이 중 누군가 입을 열었어.
 
 065. TADEU: Não tire conclusão agora. Ele pode ter sido seguido pelos mesmos caras, porque o crachá do IFAN no seu bolso ontem chamou atenção. Vamos olhar os registros do hotel quando você voltar.
-     타데우: 지금 결론 내리지 마. 티아웅 씨도 같은 사람들이 따라붙었을 수 있어, 어제 네 주머니에 있던 IFAN 출입증이 눈에 띄었잖아. 돌아오면 호텔 기록을 보자.
+     타데우: 지금 결론 내리지 마. 티앙 씨도 같은 사람들이 따라붙었을 수 있어, 어제 네 주머니에 있던 IFAN 출입증이 눈에 띄었잖아. 돌아오면 호텔 기록을 보자.
 
 066. KAIO: Tá. Barco encostando no outro lado. Vou descer devagar, esperar o rapaz descer primeiro e então entrar num táxi que estiver parado. Se ele não achar táxi, o problema agora é dele.
      카이우: 알았어. 배가 반대편에 닿고 있어. 천천히 내려서 그 청년이 먼저 내리게 둔 다음 서 있는 택시를 탈게. 그가 택시를 못 잡으면 이제 그 사람 문제야.
@@ -328,33 +328,33 @@
      카이우: 아직 몰라요, 일에 달렸어요. 하지만 남아 있으면 꼭 올게요, 호텔에만 있지 않고 종교 축제에 갔다는 걸 알면 우리 엄마가 아주 기뻐하실 거예요.
 
 
-### 장면 8 — 마나우스 구시가 작은 성당, 오후 6시 (티아웅 푸르타두와의 조용한 만남)
+### 장면 8 — 마나우스 구시가 작은 성당, 오후 6시 (티앙 푸르타두와의 조용한 만남)
 097. TIÃO: Boa tarde. O senhor... o senhor é o rapaz que me procurou ontem no corredor do IFAN, não é? Eu pedi desculpa ao telefone, mas tive medo. Um homem na minha idade aprende a ter medo.
-     티아웅: 안녕하세요. 당신이... 어제 IFAN 복도에서 저를 찾던 그 청년 맞죠? 전화로 사과했지만 겁이 났어요. 제 나이가 되면 두려움을 배우게 되거든요.
+     티앙: 안녕하세요. 당신이... 어제 IFAN 복도에서 저를 찾던 그 청년 맞죠? 전화로 사과했지만 겁이 났어요. 제 나이가 되면 두려움을 배우게 되거든요.
 
 098. KAIO: Boa tarde, seu Tião. Obrigado por vir. Não precisa se desculpar, o senhor está com a razão de ter medo. Eu escolhi a igreja porque aqui ninguém levanta a voz, e o senhor pode falar baixo.
-     카이우: 안녕하세요, 티아웅 씨. 와 주셔서 고맙습니다. 사과하실 필요 없어요, 두려움을 느끼시는 게 당연해요. 여기 성당은 아무도 큰 소리를 내지 않아서 조용히 말씀하실 수 있어서 골랐어요.
+     카이우: 안녕하세요, 티앙 씨. 와 주셔서 고맙습니다. 사과하실 필요 없어요, 두려움을 느끼시는 게 당연해요. 여기 성당은 아무도 큰 소리를 내지 않아서 조용히 말씀하실 수 있어서 골랐어요.
 
 099. TIÃO: A minha esposa vinha rezar aqui toda quinta-feira, antes de falecer. Eu continuo vindo, sabe? É o único lugar onde eu penso direito. Mas, moço, eu preciso saber, o senhor trabalha pra quem?
-     티아웅: 제 아내가 돌아가시기 전에는 목요일마다 여기 기도하러 왔어요. 저는 계속 와요, 아시죠? 제대로 생각할 수 있는 유일한 곳이거든요. 그런데 젊은이, 알고 싶어요, 누구 밑에서 일하세요?
+     티앙: 제 아내가 돌아가시기 전에는 목요일마다 여기 기도하러 왔어요. 저는 계속 와요, 아시죠? 제대로 생각할 수 있는 유일한 곳이거든요. 그런데 젊은이, 알고 싶어요, 누구 밑에서 일하세요?
 
 100. KAIO: Eu sou funcionário público, seu Tião, do governo federal, assim como o senhor. Trabalho com a conferência de documentos e de licenças, e o alvará da mina do Rio Preto me chamou atenção.
-     카이우: 저는 공무원이에요, 티아웅 씨, 연방정부 소속이고요, 당신과 같죠. 서류와 허가 확인 일을 하는데 리우 프레투 광산 허가서가 눈에 띄었어요.
+     카이우: 저는 공무원이에요, 티앙 씨, 연방정부 소속이고요, 당신과 같죠. 서류와 허가 확인 일을 하는데 리우 프레투 광산 허가서가 눈에 띄었어요.
 
 101. TIÃO: Chamou atenção... Eu sabia que um dia alguém ia perguntar. Aquele processo, moço, eu nunca quis assinar. Eu fiz o parecer técnico, mas a decisão final já veio pronta, com um nome que eu nem conheço.
-     티아웅: 눈에 띄었다... 언젠가 누군가 물어볼 줄 알았어요. 그 서류는 제가 서명하고 싶지 않았어요. 기술 의견서는 제가 썼지만 최종 결정은 이미 완성되어 왔고 제가 모르는 이름이 적혀 있었어요.
+     티앙: 눈에 띄었다... 언젠가 누군가 물어볼 줄 알았어요. 그 서류는 제가 서명하고 싶지 않았어요. 기술 의견서는 제가 썼지만 최종 결정은 이미 완성되어 왔고 제가 모르는 이름이 적혀 있었어요.
 
 102. KAIO: Um nome que o senhor não conhece? Isso é importante. Consegue lembrar as letras da assinatura, ainda que só as iniciais? Qualquer pedacinho já nos ajuda a descobrir quem é.
      카이우: 모르는 이름이라고요? 중요한 얘기네요. 서명의 글자를, 머리글자만이라도 기억하세요? 작은 조각이라도 누구인지 알아내는 데 도움이 돼요.
 
 103. TIÃO: Eu lembro de um "A" grande e de um "L" no fim, tudo muito inclinado, de caneta azul-escura. Mas o senhor me desculpe, eu estou com medo de falar mais. Se eu falar tudo hoje, eles me encontram amanhã.
-     티아웅: '에이'가 크게, 끝에는 '엘'이 있고 전부 많이 기울어진 짙은 파란색 펜 글씨였어요. 하지만 죄송해요, 더 말하는 게 무서워요. 오늘 전부 말하면 내일 그들이 저를 찾아낼 거예요.
+     티앙: '에이'가 크게, 끝에는 '엘'이 있고 전부 많이 기울어진 짙은 파란색 펜 글씨였어요. 하지만 죄송해요, 더 말하는 게 무서워요. 오늘 전부 말하면 내일 그들이 저를 찾아낼 거예요.
 
 104. KAIO: Não se preocupe, o senhor não precisa contar tudo agora. A gente vai devagar, no seu tempo. Só me promete uma coisa: se alguém fizer pressão, ligue pra este número, a qualquer hora.
      카이우: 걱정 마세요, 지금 전부 말하실 필요 없어요. 천천히, 당신 속도에 맞춰 갈게요. 하나만 약속해 주세요: 누가 압박하면 언제든 이 번호로 전화하세요.
 
 105. TIÃO: Eu prometo. Mas, moço, eu quero que o senhor saiba: eu não sou herói. Eu sou só um funcionário que gosta de pasta organizada e carimbo no lugar. Se um dia eu virar problema, não me deixem sozinho.
-     티아웅: 약속해요. 그런데 젊은이, 알아 두세요, 저는 영웅이 아니에요. 서류철이 정리되어 있고 도장이 제자리에 있는 걸 좋아하는 직원일 뿐이에요. 언젠가 제가 문제가 되면 저를 혼자 두지 마세요.
+     티앙: 약속해요. 그런데 젊은이, 알아 두세요, 저는 영웅이 아니에요. 서류철이 정리되어 있고 도장이 제자리에 있는 걸 좋아하는 직원일 뿐이에요. 언젠가 제가 문제가 되면 저를 혼자 두지 마세요.
 
 106. KAIO: Eu não vou deixar. Agora saia primeiro, pela porta lateral, e vá pra casa de ônibus, não de carro. A gente se vê quinta-feira, no mesmo horário, e eu chego antes do senhor.
      카이우: 혼자 두지 않아요. 이제 먼저 옆문으로 나가서 차 말고 버스로 집에 가세요. 목요일 같은 시간에 만나요, 제가 먼저 와 있을게요.
@@ -374,13 +374,13 @@
      엘레나: 제가 두려워하던 게 확인됐네요. 그럼 내일부터 같은 이름으로 호텔 묵지 말고 일반 전화도 쓰지 말아요. 타데우가 오후에 방을 바꿀 거고 당신은 아무에게도 알리지 않고 호텔을 옮겨요.
 
 111. KAIO: Entendido. A boa é que o seu Tião apareceu na igreja e confirmou que a assinatura do alvará não é de ninguém do IFAN. Ele lembra de um "A" grande no começo e de um "L" no fim.
-     카이우: 알겠습니다. 좋은 소식은 티아웅 씨가 성당에 나타나서 허가서 서명이 IFAN 사람 것이 아니라고 확인해 줬다는 거예요. 처음에 큰 'A', 끝에 'L'이 있었다고 기억해요.
+     카이우: 알겠습니다. 좋은 소식은 티앙 씨가 성당에 나타나서 허가서 서명이 IFAN 사람 것이 아니라고 확인해 줬다는 거예요. 처음에 큰 'A', 끝에 'L'이 있었다고 기억해요.
 
 112. TADEU: Opa, "A" e "L"! Deixa eu cruzar com a lista de oficiais da reserva que eu tenho aqui, e com os nomes de empresas de transporte tipo "Boa Norte". Uma hora as pontas se encontram, visse?
      타데우: 오, 'A'랑 'L'! 여기 있는 예비역 장교 명단이랑 '보아 노르치' 같은 운송회사 이름들을 교차해 볼게. 언젠가는 끝이 만나게 돼, 알지?
 
 113. HELENA: Faça isso, Tadeu, mas com calma. Letras não bastam, a gente precisa de um nome inteiro, um documento e uma testemunha. Kaio, o Tião tem medo, e medo é uma coisa que a gente respeita.
-     엘레나: 그렇게 해요, 타데우, 하지만 차분히요. 글자만으로는 부족해요, 이름 전체와 문서 하나와 증인이 필요해요. 카이우, 티아웅은 두려워하고 있고 두려움은 존중해 줘야 하는 거예요.
+     엘레나: 그렇게 해요, 타데우, 하지만 차분히요. 글자만으로는 부족해요, 이름 전체와 문서 하나와 증인이 필요해요. 카이우, 티앙은 두려워하고 있고 두려움은 존중해 줘야 하는 거예요.
 
 114. KAIO: Eu sei. Combinei de encontrar com ele de novo na quinta, e vou ficar uma hora antes pra garantir que ninguém está de olho no lugar. Vou usar outra rota, uma que ninguém conhece.
      카이우: 알아요. 목요일에 그를 다시 만나기로 했고, 그곳에 아무도 눈여겨보고 있지 않은지 확인하려고 한 시간 전에 가 있을 거예요. 아무도 모르는 다른 경로를 쓸게요.
@@ -437,5 +437,5 @@
 
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 서명의 머리글자 'A'와 끝 글자 'L', 짙은 파란 펜의 기울어진 글씨. 제가 본 회색 도장 봉투와 "Boa Norte" 비슷한 운송회사 이름. 노란 모자 감시조가 호텔 방 앞까지 접근. 누가 카이우의 존재를 알렸는지 미확정(운전기사·접수 직원·티아웅 중 하나).
-- 다음 화로 이어지는 끈: 방이 수색당한 사실을 바탕으로 5화에서 호텔을 옮기고 물류 컨설턴트 신분으로 커버스토리를 정비해 IFAN에 정식 접근. 목요일에 제 두 히우·티아웅 재접촉 약속.
+- 복선: 서명의 머리글자 'A'와 끝 글자 'L', 짙은 파란 펜의 기울어진 글씨. 제가 본 회색 도장 봉투와 "Boa Norte" 비슷한 운송회사 이름. 노란 모자 감시조가 호텔 방 앞까지 접근. 누가 카이우의 존재를 알렸는지 미확정(운전기사·접수 직원·티앙 중 하나).
+- 다음 화로 이어지는 끈: 방이 수색당한 사실을 바탕으로 5화에서 호텔을 옮기고 물류 컨설턴트 신분으로 커버스토리를 정비해 IFAN에 정식 접근. 목요일에 제 두 히우·티앙 재접촉 약속.

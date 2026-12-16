@@ -36,8 +36,8 @@
 003. TADEU: Silêncio também é resposta. Eu troquei o seu chip e o meu, e agora você usa um número novo que só a Helena, a delegada Simone e eu conhecemos.
      타데우: 침묵도 답이야. 네 칩이랑 내 칩을 바꿨고, 이제 넌 엘레나, 시모니 서장, 나만 아는 새 번호를 써.
 
-004. KAIO: Perfeito. E o consultor Damasceno? Se a Aurora procurar a empresa dele, o que vão achar? Eu não quero dar de cara com uma página em branco.
-     카이우: 좋아. 컨설턴트 다마세누는? 아우로라가 그의 회사를 찾아보면 뭐가 나오지? 텅 빈 페이지를 마주치긴 싫은데.
+004. KAIO: Perfeito. E o consultor Andrade? Se a Aurora procurar a Serra Azul, o que vão achar? Eu não quero dar de cara com uma página em branco.
+     카이우: 좋아. 컨설턴트 안드라지는? 아우로라가 세하 아줄을 찾아보면 뭐가 나오지? 텅 빈 페이지를 마주치긴 싫은데.
 
 005. TADEU: Eu coloquei um site simples, com telefone, foto de um armazém e três clientes inventados. É feio, mas é um feio crível, que é o melhor tipo de feio pra cobertura.
      타데우: 간단한 사이트를 올렸어, 전화번호랑 창고 사진이랑 지어낸 고객 셋. 못생겼지만 믿을 만하게 못생겼고, 위장에는 그게 최고야.
@@ -200,8 +200,8 @@
 055. FÁTIMA: Pois não, moço? Se for entrega, deixa na portaria. Se for visita, tem que interfonar, que aqui o prédio tem regra, mano, e a regra sou eu.
      파치마: 네, 무슨 일이세요? 배달이면 수위실에 두고, 방문이면 인터폰 해요. 여기 건물엔 규칙이 있거든요, 이봐요, 그 규칙이 나예요.
 
-056. KAIO: Boa tarde, dona Fátima. Eu sou o Carlos, trabalho com consultoria de logística, e a minha empresa está procurando apartamentos pra hospedar funcionários que vêm de fora.
-     카이우: 안녕하세요, 파치마 부인. 전 카를루스고 물류 컨설팅 일을 하는데, 우리 회사가 외지 직원들 숙소로 쓸 아파트를 찾고 있어요.
+056. KAIO: Boa tarde, dona Fátima. Eu sou o Carlos, trabalho com consultoria de marcas, e a empresa de bebidas que eu represento está procurando apartamentos pra hospedar funcionários que vêm de fora.
+     카이우: 안녕하세요, 파치마 부인. 전 카를루스고 브랜드 컨설팅 일을 하는데, 제가 대리하는 음료 회사가 외지 직원들 숙소로 쓸 아파트를 찾고 있어요.
 
 057. FÁTIMA: Ah, aluguel! Aqui é complicado, sabe? Quase todos os apartamentos têm contrato com uma empresa só, e quem cuida de tudo é um moço da administradora que aparece no dia cinco.
      파치마: 아, 임대요! 여기는 복잡해요, 아시죠? 거의 모든 아파트가 한 회사와 계약돼 있고 오 일마다 관리 회사 청년이 와서 다 처리해요.
@@ -275,7 +275,7 @@
      타데우: 보세요, 첫째, 이 계약서는 번호가 0042예요. 파치마 부인이 보여 준 옆 아파트 건 0045인데 날짜는 한 달 더 이르고요.
 
 080. LEILANI: Isso quer dizer o quê, que alguém escreveu a data errada? Eu sou péssima de papel, sempre fui, e o Rodrigo dizia que não precisava ler, que era só assinar.
-     레일라니: 그게 무슨 뜻이에요, 누가 날짜를 잘못 쓴 건가요? 전 서류에 약해서, 호드리구는 읽을 필요 없고 서명만 하면 된다고 했어요.
+     레일라니: 그게 무슨 뜻이에요, 누가 날짜를 잘못 쓴 건가요? 전 서류에 약해서, 로드리구는 읽을 필요 없고 서명만 하면 된다고 했어요.
 
 081. TADEU: Quer dizer que os números foram colocados depois. Segunda coisa: a assinatura do proprietário. Eu vou comparar com uma foto que a Simone me mandou de outro contrato, e olha só, é a mesma, pixel por pixel.
      타데우: 번호를 나중에 매겼다는 뜻이에요. 둘째는 집주인 서명이에요. 시모니가 보내 준 다른 계약서 사진과 비교하는데, 보세요, 픽셀 하나까지 똑같아요.
@@ -397,8 +397,8 @@
 118. KAIO: Chefe, eu tenho uma ideia pra amanhã. A gente já olhou o aluguel e o cachê, e a perna da publicidade é a que falta. Eu quero me aproximar da Brilho Norte como se fosse cliente.
      카이우: 팀장님, 내일 아이디어가 있습니다. 임대와 출연료는 봤고 광고 다리가 남았어요. 고객인 척 브리유 노르치에 접근하고 싶습니다.
 
-119. HELENA: Como cliente de quê? Se for outra vez o consultor Damasceno, a Aurora já tem o seu número, o seu rosto e o seu nome. Eu não vou deixar você entrar de novo com a mesma cara.
-     엘레나: 무슨 고객으로? 다시 컨설턴트 다마세누라면 아우로라는 이미 자네 번호, 얼굴, 이름을 갖고 있어. 같은 얼굴로 또 들어가게 두진 않을 거야.
+119. HELENA: Como cliente de quê? Se for outra vez o consultor Andrade, a Aurora já tem o seu número, o seu rosto e o seu nome. Eu não vou deixar você entrar de novo com a mesma cara.
+     엘레나: 무슨 고객으로? 다시 컨설턴트 안드라지라면 아우로라는 이미 자네 번호, 얼굴, 이름을 갖고 있어. 같은 얼굴로 또 들어가게 두진 않을 거야.
 
 120. KAIO: Eu estou pensando numa cobertura nova: dono de uma pequena produtora de vídeo de Brasília, que quer fazer um comercial e precisa de modelos, de apartamento pra equipe e de agência. Tudo o que eles vendem.
      카이우: 새 위장 신분을 생각 중입니다. 브라질리아의 작은 영상 제작사 대표로, 광고를 찍으려고 모델, 스태프 숙소, 대행사가 필요한 사람이요. 저들이 파는 전부죠.
@@ -413,7 +413,7 @@
      타데우: 제작사 사이트, 전문 프로필, 최근 작업처럼 편집할 수 있는 옛 영상 두 개, 자동응답기가 있는 전화요. 첫 번째 확인은 통과할 수 있어요.
 
 124. HELENA: Primeira checagem passa, mas e a segunda? Se o Rodrigo ligar pra um cliente seu de verdade e ele disser que nunca ouviu falar de você, a história cai e você fica na mão.
-     엘레나: 첫 확인은 통과해도 두 번째는? 호드리구가 자네의 실제 고객에게 전화했는데 들어 본 적 없다고 하면 이야기는 무너지고 자네는 곤경에 빠져.
+     엘레나: 첫 확인은 통과해도 두 번째는? 로드리구가 자네의 실제 고객에게 전화했는데 들어 본 적 없다고 하면 이야기는 무너지고 자네는 곤경에 빠져.
 
 125. KAIO: Então a gente usa clientes reais, amigos de confiança que aceitem dizer "sim, conheço o Kaio". Eu conheço uma diretora de cinema em Brasília que me deve um favor, e ela já fez isso uma vez.
      카이우: 그럼 실제 고객을 쓰죠, "네, 카이우 압니다"라고 말해 줄 믿을 만한 친구요. 브라질리아에 제게 신세 진 영화감독이 있고 전에도 한 번 해 줬어요.
