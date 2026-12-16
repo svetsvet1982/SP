@@ -332,11 +332,11 @@
 098. SIMONE: E depois? Você viu de onde vinha esse dinheiro? Eu preciso de detalhes, mesmo que pareçam pequenos: quem trazia, em que dia da semana, que tipo de saco ou de caixa, e se havia algum nome escrito.
      시모니: 그다음은요? 그 돈이 어디서 오는지 봤나요? 사소해 보여도 세부가 필요해요. 누가 가져왔는지, 무슨 요일인지, 어떤 자루나 상자인지, 이름이 적혀 있었는지.
 
-099. LEILANI: Toda quinta-feira, um homem de camisa clara chegava de moto com uma mochila, e deixava na sala dos fundos. A mochila tinha uma etiqueta com o nome Câmbio Ouro Verde. Uma vez eu vi o Rodrigo abrir, e tinha mais dinheiro do que eu já tinha visto na vida.
-     레일라니: 매주 목요일 밝은 셔츠를 입은 남자가 오토바이로 배낭을 가져와 뒷방에 두었어요. 배낭에 '환전소 오루 베르지'라고 적힌 이름표가 있었어요. 한 번 로드리구가 여는 걸 봤는데 평생 본 중 가장 많은 돈이 있었어요.
+099. LEILANI: Toda quinta-feira, um homem de camisa clara chegava de moto com uma mochila, e deixava na sala dos fundos. A mochila tinha uma etiqueta com o nome Câmbio Gomes e Filhos. Uma vez eu vi o Rodrigo abrir, e tinha mais dinheiro do que eu já tinha visto na vida.
+     레일라니: 매주 목요일 밝은 셔츠를 입은 남자가 오토바이로 배낭을 가져와 뒷방에 두었어요. 배낭에 '환전소 고메스 이 필류스'라고 적힌 이름표가 있었어요. 한 번 로드리구가 여는 걸 봤는데 평생 본 중 가장 많은 돈이 있었어요.
 
-100. SIMONE: Esse nome, Câmbio Ouro Verde, está no registro do seu Wanderlei Gomes? Eu preciso que você confirme olhando a foto que eu vou te mostrar. Veja com calma, sem pressa, e diga apenas o que você tem certeza.
-     시모니: 그 이름, 환전소 오루 베르지가 반데를레이 고메스 씨의 등록 상호 맞나요? 보여 드릴 사진을 보고 확인해 줘요. 서두르지 말고 확실한 것만 말해요.
+100. SIMONE: Esse nome, Câmbio Gomes e Filhos, está no registro do seu Wanderlei Gomes? Eu preciso que você confirme olhando a foto que eu vou te mostrar. Veja com calma, sem pressa, e diga apenas o que você tem certeza.
+     시모니: 그 이름, 환전소 고메스 이 필류스가 반데를레이 고메스 씨의 등록 상호 맞나요? 보여 드릴 사진을 보고 확인해 줘요. 서두르지 말고 확실한 것만 말해요.
 
 101. LEILANI: É essa a etiqueta, delegada, com a letra verde e a folha de ouro desenhada. E o homem da moto, eu reconheço, ele aparece nessa outra foto, de colete, na porta do câmbio. Não tenho dúvida.
      레일라니: 이 이름표예요, 경감님, 초록 글씨와 금빛 잎 그림이 있어요. 그리고 오토바이 남자도 알아봐요, 다른 사진에서 조끼를 입고 환전소 문 앞에 있어요. 의심 없어요.
@@ -364,8 +364,8 @@
 108. KAIO: Obrigado, chefe. Eu fiquei com o coração na boca, mas deu tudo certo, graças ao capitão e à delegada. Só tem uma coisa que me incomoda: o Raul mencionou o seu Wanderlei pelo nome, como se fosse seu chefe.
      카이우: 감사합니다, 팀장님. 가슴이 철렁했지만 선장님과 경감님 덕에 잘 끝났습니다. 걸리는 건 하나, 하울이 반데를레이 씨를 사장처럼 이름으로 말했다는 겁니다.
 
-109. TADEU: Isso encaixa, visse? Eu passei a noite cruzando os dados. O Câmbio Ouro Verde aparece como sócio de uma empresa chamada Rio Sombrio Participações, e essa empresa tem um endereço em Belém que se repete em duas outras firmas fantasmas. É a cadeia que eu estava procurando.
-     타데우: 맞아떨어져요, 알죠? 밤새 자료를 교차했어요. 환전소 오루 베르지는 히우 솜브리우 지분회사의 동업자로 나오고, 그 회사의 벨렝 주소가 다른 두 유령 회사와 겹쳐요. 제가 찾던 사슬이에요.
+109. TADEU: Isso encaixa, visse? Eu passei a noite cruzando os dados. O Câmbio Gomes e Filhos aparece como sócio de uma empresa chamada Rio Sombrio Participações, e essa empresa tem um endereço em Belém que se repete em duas outras firmas fantasmas. É a cadeia que eu estava procurando.
+     타데우: 맞아떨어져요, 알죠? 밤새 자료를 교차했어요. 환전소 고메스 이 필류스는 히우 솜브리우 지분회사의 동업자로 나오고, 그 회사의 벨렝 주소가 다른 두 유령 회사와 겹쳐요. 제가 찾던 사슬이에요.
 
 110. HELENA: E quem é o dono dessa Rio Sombrio? Eu não quero um nome de laranja, eu quero a pessoa ou o grupo por trás, com documento que o juiz aceite. Sem isso, a gente só tem um desenho bonito de rede.
      엘레나: 그 히우 솜브리우의 주인은 누구야? 바지 사장 이름은 싫고 판사가 받아들일 서류가 있는 배후 인물이나 집단을 원해. 그게 없으면 예쁜 관계도만 있는 거야.
@@ -434,5 +434,5 @@
 
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: "강 경비대(Guarda do Rio)" 우두머리 하울 "코르부"가 반데를레이와 직접 통화 — 반데를레이가 민병대성 무장 집단을 통제함. 레일라니가 본 검은 나무·큰 뿌리 상징 서류철("Terra Nova" 글씨). 환전소 "Câmbio Ouro Verde" 배낭 목요일마다 에이전시로. 히우 솜브리우 지분회사(벨렝 주소가 유령 회사 두 곳과 겹침)가 환전소 동업자. 법원 명령으로 상업등기소·공증소 서류 대기. 로드리구가 비앙카의 배신을 의심, 비앙카가 목요일 전 구출 요청.
+- 복선: "강 경비대(Guarda do Rio)" 우두머리 하울 "코르부"가 반데를레이와 직접 통화 — 반데를레이가 민병대성 무장 집단을 통제함. 레일라니가 본 검은 나무·큰 뿌리 상징 서류철("Terra Nova" 글씨). 환전소 "Câmbio Gomes e Filhos" 배낭 목요일마다 에이전시로. 히우 솜브리우 지분회사(벨렝 주소가 유령 회사 두 곳과 겹침)가 환전소 동업자. 법원 명령으로 상업등기소·공증소 서류 대기. 로드리구가 비앙카의 배신을 의심, 비앙카가 목요일 전 구출 요청.
 - 다음 화로 이어지는 끈: 18화에서 등기 사슬이 테라 노바 소유로 확정되고 비앙카가 증인 쪽으로 돌아선다. 카이우가 상파울루(또는 벨렝)에서 비앙카와 만난다.

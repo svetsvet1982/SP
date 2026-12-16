@@ -136,8 +136,8 @@
 035. TADEU: Onze meses. Isso bate com o aumento de pagamentos da Aurora que a delegada mostrou. Seu Marcelo, o senhor pode me dar os nomes dos sócios dessa empresa?
      타데우: 열한 달. 서장이 보여 준 아우로라 지급 증가와 맞아떨어지네요. 마르셀루 씨, 그 회사 사원 이름을 알려 주시겠어요?
 
-036. MARCELO: Vou imprimir a certidão. Os sócios são dois: uma pessoa jurídica chamada "Rio Claro Investimentos" e um senhor chamado Jurandir Pacheco, que mora em Belém.
-     마르셀루: 증명서를 출력하겠습니다. 사원은 두 곳이에요, "히우 클라루 투자"라는 법인과 벨렝에 사는 주란지르 파셰쿠 씨입니다.
+036. MARCELO: Vou imprimir a certidão. Os sócios são dois: uma pessoa jurídica chamada "Rio Sombrio Participações" e um senhor chamado Jurandir Pacheco, que mora em Belém.
+     마르셀루: 증명서를 출력하겠습니다. 사원은 두 곳이에요, "히우 솜브리우 지분회사"라는 법인과 벨렝에 사는 주란지르 파셰쿠 씨입니다.
 
 037. KAIO: Belém, de novo. Cada vez que eu abro uma porta nesse caso, eu dou de cara com o Pará, como se o país inteiro fosse um corredor que acaba na floresta.
      카이우: 또 벨렝이네요. 이 사건에서 문을 열 때마다 파라와 마주쳐요, 나라 전체가 숲으로 끝나는 복도 같아요.
@@ -306,8 +306,8 @@
 089. HELENA: Boa noite. Rapazes, eu li o relatório do Tadeu duas vezes, e a conclusão é clara: o contrato é falso, o selo é falso e o dono do prédio é uma empresa que nasceu em onze meses.
      엘레나: 좋은 저녁이야. 타데우 보고서를 두 번 읽었는데 결론은 분명해. 계약서는 가짜, 도장도 가짜, 건물 주인은 열한 달 전에 생긴 회사야.
 
-090. SIMONE: E eu tenho mais uma peça. Eu pesquisei a "Rio Claro Investimentos", a outra sócia. O endereço dela em Belém é o mesmo da casa de câmbio do senhor Wanderlei Gomes.
-     시모니: 제게도 조각이 하나 더 있어요. 다른 사원인 "히우 클라루 투자"를 조사했는데, 벨렝 주소가 완데를레이 고메스 씨의 환전소와 같아요.
+090. SIMONE: E eu tenho mais uma peça. Eu pesquisei a "Rio Sombrio Participações", a outra sócia. O endereço dela em Belém é o mesmo da casa de câmbio do senhor Wanderlei Gomes.
+     시모니: 제게도 조각이 하나 더 있어요. 다른 사원인 "히우 솜브리우 지분회사"를 조사했는데, 벨렝 주소가 완데를레이 고메스 씨의 환전소와 같아요.
 
 091. KAIO: O mesmo endereço, delegada? Então o prédio onde as modelos moram pertence, de um jeito torto, ao dono do câmbio que compra o ouro. Agora a ficha caiu.
      카이우: 같은 주소요, 서장님? 그럼 모델들이 사는 건물이 어딘가 구부러진 길로 금을 사는 환전소 주인 것이라는 거네요. 이제야 퍼뜩 이해가 돼요.
@@ -447,5 +447,5 @@
 
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 이타임 건물 소유주 "Sol Nascente Participações" = 사원 "Rio Claro Investimentos"(벨렝, 환전소와 같은 주소) + 주란지르 파셰쿠; 가짜 임대 계약서와 존재하지 않는 인증 도장; "Brilho Norte Comunicação"(둥근 금액의 계산서 40장, 82세 명의 대여자); 등기소 내부 협조자 가능성; 레일라니의 비상 채널("mãe").
+- 복선: 이타임 건물 소유주 "Sol Nascente Participações" = 사원 "Rio Sombrio Participações"(벨렝, 환전소와 같은 주소) + 주란지르 파셰쿠; 가짜 임대 계약서와 존재하지 않는 인증 도장; "Brilho Norte Comunicação"(둥근 금액의 계산서 40장, 82세 명의 대여자); 등기소 내부 협조자 가능성; 레일라니의 비상 채널("mãe").
 - 다음 화로 이어지는 끈: 카이우의 새 위장 신분 "카이우 노게이라"(브라질리아 영상 제작사 대표)로 광고 대행 쪽 접근, 8시 보고 전화, 마르셀루에게 가짜 도장 문의.

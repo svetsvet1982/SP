@@ -25,58 +25,58 @@
 
 ## 대본
 
-### 장면 1 — 타피라이 선착장, 아침 (카이우가 작은 배에서 내려 비라를 만난다)
-001. BIRA: Você deve ser o Kaio. Eu sou o Bira, neto da Dona Iracema, e vou ser seu tradutor aqui, mas só quando alguém falar na nossa língua.
-     비라: 카이우 씨죠? 저는 이라세마 할머니 손자 비라예요. 여기서 통역을 맡을 건데, 우리말로 얘기할 때만 해당돼요.
+### 장면 1 — 타피라이 선착장, 아침 (타바팅가에서 돌아온 카이우가 비라와 다시 만난다)
+001. BIRA: Kaio, o seu Odilon encostou mais cedo do que a minha avó previu. Ela disse que o rio traria você antes do meio-dia, e olha só, o sol ainda nem passou da copa do cajueiro.
+     비라: 카이우, 오딜롱 씨 배가 할머니 예상보다 일찍 닿았네요. 강이 정오 전에 데려올 거라고 하셨는데, 보세요, 해가 아직 캐슈나무 꼭대기도 못 넘었어요.
 
-002. KAIO: Prazer, Bira. Pode me chamar de você mesmo, nada de senhor. Eu vim de Brasília num voo, depois num barco, e ainda sinto que o chão está balançando.
-     카이우: 반가워요, 비라. 그냥 편하게 불러요, 선생님 같은 말 말고요. 브라질리아에서 비행기 타고 배까지 탔더니 아직도 땅이 흔들리는 느낌이네요.
+002. KAIO: Bom dia, Bira. A pulseira funcionou: voltei inteiro, e ainda com o papel que fui buscar. Dormi numa pensão em Tabatinga e peguei o primeiro barco, mas o chão ainda balança, como sempre.
+     카이우: 좋은 아침, 비라. 팔찌가 효과 있었네요. 멀쩡히 돌아왔고, 찾으러 간 서류도 가져왔어요. 타바팅가 여관에서 자고 첫 배를 탔는데, 땅이 아직도 흔들리는 것 같아요.
 
-003. BIRA: Isso passa em um dia. A gente aqui tem o contrário, quando vai pra cidade parece que o chão fica parado demais e dá tontura.
-     비라: 하루면 가라앉아요. 우린 반대예요, 도시에 가면 땅이 너무 가만히 있어서 어지럽거든요.
+003. BIRA: Isso passa em um dia, e depois a gente sente falta. E o papel? O tabelião de verdade assinou? Eu passei a noite pensando nisso, e se ele tivesse medo?
+     비라: 하루면 가라앉고, 그다음엔 그리워져요. 서류는요? 진짜 공증인이 서명했어요? 밤새 그 생각을 했어요, 그 사람이 겁먹었으면 어쩌나 하고요.
 
-004. KAIO: Boa essa, vou anotar. Mas me diz uma coisa antes da gente subir: o barqueiro que me trouxe é daqui mesmo ou é gente de fora?
-     카이우: 좋은 말이네요, 적어 둬야겠어요. 올라가기 전에 하나만 물을게요. 나를 태워 준 뱃사공은 이 동네 사람이에요, 외지인이에요?
+004. KAIO: Teve medo, sim, mas assinou. Ele declarou por escrito que o cartório dele nunca carimbou o termo do major, e que o selo daquele papel é de um cartório que está fechado. Agora a gente tem a prova de que o documento é falso.
+     카이우: 겁은 먹었지만 서명했어요. 자기 공증소는 소령의 동의서에 도장을 찍은 적이 없고, 그 서류의 도장은 문을 닫은 공증소 것이라고 서면으로 밝혔어요. 이제 그 서류가 가짜라는 증거가 생겼어요.
 
-005. BIRA: É de fora, de Tabatinga. Ele costuma trazer mercadoria pra cá, mas faz uns dez dias que está perguntando demais sobre quem chega e quem sai.
-     비라: 외지인이에요, 타바팅가 사람. 보통 물건을 실어 오는데, 열흘쯤 전부터 누가 오고 가는지 너무 많이 묻고 다녀요.
+005. BIRA: Que alívio. Só que eu ainda fico com o pé atrás, porque quem fez um papel falso tão bonito não vai desistir só porque a gente descobriu os erros.
+     비라: 다행이네요. 그래도 저는 여전히 경계가 돼요. 그렇게 번듯한 가짜 서류를 만든 사람이 우리가 오류를 찾아냈다고 포기하진 않을 테니까요.
 
-006. KAIO: Então a gente continua sendo educado com ele e não fala nada de importante perto dele. Combinado?
+006. KAIO: Pensei igual, e por isso quero te perguntar uma coisa antes de a gente subir: o barqueiro de Tabatinga que costuma vir aqui apareceu de novo enquanto eu estive fora?
+     카이우: 나도 같은 생각이에요. 그래서 올라가기 전에 하나 물을게요. 자주 오던 타바팅가 뱃사공이 내가 없는 동안 또 나타났어요?
+
+007. BIRA: Apareceu ontem à tarde. Ficou na ponta do cais fazendo hora, perguntando a quem chegava de onde vinha e pra onde ia. Faz dez dias que ele pergunta demais.
+     비라: 어제 오후에 나타났어요. 선착장 끝에서 어슬렁대며 오는 사람마다 어디서 왔고 어디로 가느냐고 물었어요. 열흘째 너무 많이 물어요.
+
+008. KAIO: Então a gente continua sendo educado com ele e não fala nada de importante perto dele. Combinado?
      카이우: 그럼 계속 예의 바르게 대하되 그 사람 앞에선 중요한 얘긴 하지 말죠. 그렇게 해요?
 
-007. BIRA: Combinado. Minha avó já tinha dito isso ontem à noite, antes mesmo de eu contar da pergunta dele. Ela repara em tudo, você vai ver.
-     비라: 그렇게 해요. 할머니가 어젯밤에 이미 같은 말씀을 하셨어요, 제가 그 사람 얘길 꺼내기도 전에요. 할머니는 모든 걸 눈여겨보세요, 곧 아실 거예요.
+009. BIRA: Combinado. Minha avó já tinha dito a mesma coisa antes de eu falar dele. Ela repara em tudo, e o que ela vê no escuro eu só vejo de manhã.
+     비라: 그렇게 해요. 제가 그 사람 얘기를 꺼내기도 전에 할머니가 같은 말씀을 하셨어요. 할머니는 모든 걸 눈여겨보세요. 할머니가 어둠 속에서 보는 걸 저는 아침에야 봐요.
 
-008. KAIO: Ótimo. E a situação lá em cima, como ficou depois do ataque ao posto de fronteira? Eu li o relatório do Exército, mas relatório é uma coisa, vila é outra.
-     카이우: 좋아요. 그럼 국경 초소 공격 이후 위쪽 상황은 어때요? 군 보고서는 읽었지만 보고서와 마을은 다르니까요.
+010. KAIO: Ótimo. E a vila, como passou a noite depois da visita do major? Eu li o relatório do Exército, mas relatório é uma coisa, vila é outra.
+     카이우: 좋아요. 그럼 소령이 다녀간 뒤 마을은 밤을 어떻게 보냈어요? 군 보고서는 읽었지만 보고서와 마을은 다르니까요.
 
-009. BIRA: A vila está com medo, mas não do jeito que a televisão mostra. O medo daqui é de soldado chegando e fechando o rio, não de guerrilheiro atravessando.
-     비라: 마을은 겁을 먹었지만 텔레비전이 보여 주는 식은 아니에요. 여기 두려움은 군인이 와서 강을 막는 것이지, 게릴라가 건너오는 게 아니에요.
+011. BIRA: A vila está com medo, mas não do jeito que a televisão mostra. O medo daqui é de soldado chegando e fechando o rio, não de guerrilheiro atravessando. E muita coisa não fecha, né, e quando a coisa não fecha a vila inteira fica com o pé atrás.
+     비라: 마을은 겁을 먹었지만 텔레비전이 보여 주는 식은 아니에요. 여기 두려움은 군인이 와서 강을 막는 것이지, 게릴라가 건너오는 게 아니에요. 그리고 앞뒤가 안 맞는 게 많잖아요, 맞지 않으면 마을 전체가 의심해요.
 
-010. KAIO: Entendi. Quer dizer que o povo daqui não acredita muito na história oficial.
-     카이우: 알겠어요. 그러니까 여기 사람들은 공식 설명을 별로 믿지 않는다는 거군요.
+012. KAIO: Então eu estou no lugar certo, porque é exatamente isso que eu preciso: gente com o pé atrás e com memória boa. Me conta o resto no caminho.
+     카이우: 그럼 제대로 온 거네요. 제게 필요한 게 딱 그거예요, 의심 많고 기억력 좋은 사람들. 나머지는 가면서 얘기해 줘요.
 
-011. BIRA: Não é que não acredite. É que muita coisa não fecha, e quando a coisa não fecha, minha avó fica com o pé atrás e a vila inteira também.
-     비라: 안 믿는다기보다, 맞지 않는 게 많다는 거예요. 앞뒤가 안 맞으면 할머니가 의심하시고, 그럼 마을 전체가 의심해요.
-
-012. KAIO: Então eu vim ao lugar certo, porque é exatamente isso que eu preciso: gente com o pé atrás e com memória boa.
-     카이우: 그럼 제대로 찾아왔네요. 제게 필요한 게 딱 그거예요, 의심 많고 기억력 좋은 사람들.
-
-013. BIRA: Memória boa a gente tem de sobra. Vem, a trilha até a casa dela é curta, mas o barro está escorregadio por causa da chuva da madrugada.
-     비라: 기억력은 넘치도록 있죠. 가요, 할머니 댁까지 길은 짧은데 새벽 비 때문에 흙이 미끄러워요.
+013. BIRA: Memória boa a gente tem de sobra. Vem, a trilha até a casa dela é curta, mas o barro continua escorregadio por causa da chuva da madrugada.
+     비라: 기억력은 넘치도록 있죠. 가요, 할머니 댁까지 길은 짧은데 새벽 비 때문에 흙이 아직 미끄러워요.
 
 014. KAIO: Vou atrás de você, pisando onde você pisar. Se eu cair, finge que não viu, por favor, que a minha reputação já não está lá essas coisas.
      카이우: 비라가 밟는 데만 밟고 따라갈게요. 내가 넘어지면 못 본 척해 줘요, 내 평판은 안 그래도 별로거든요.
 
 ### 장면 2 — 이라세마의 집, 오전 (어른이 사건 당일 밤에 들은 소리를 이야기한다)
-015. IRACEMA: Entra, meu filho, senta aqui perto do fogo. O Bira disse que você vem de longe e que não gosta de fazer barulho. Isso é bom.
-     이라세마: 들어와요, 젊은이, 여기 불 곁에 앉아요. 비라가 그러는데 먼 데서 왔고 시끄러운 걸 안 좋아한다고 하더군요. 그거 좋아요.
+015. IRACEMA: Entra, meu filho, senta aqui perto do fogo. O Bira disse que você voltou inteiro, e eu não vou dizer que foi mérito da pulseira, mas fico contente do mesmo jeito.
+     이라세마: 들어와요, 젊은이, 여기 불 곁에 앉아요. 비라가 그러는데 멀쩡히 돌아왔다고 하더군요. 팔찌 덕이라고 말하진 않겠지만 그래도 기뻐요.
 
-016. KAIO: Obrigado por me receber, Dona Iracema. Eu sei que a senhora não precisava abrir a casa pra um desconhecido, ainda mais agora.
-     카이우: 맞아 주셔서 감사합니다, 이라세마 어르신. 낯선 사람에게 집을 열어 주실 필요가 없었다는 걸 압니다, 지금 같은 때에는 더더욱요.
+016. KAIO: Obrigado por me receber de novo, Dona Iracema. Eu sei que a senhora já me deu muito nesses dias, e hoje eu volto com um papel falso na mão e preciso das suas lembranças certas.
+     카이우: 다시 맞아 주셔서 감사합니다, 이라세마 어르신. 그동안 이미 많은 걸 주셨다는 걸 압니다. 오늘은 가짜 서류를 손에 들고 와서 어르신의 정확한 기억이 필요합니다.
 
-017. IRACEMA: Desconhecido é quem entra sem pedir licença. Você mandou avisar pelo barco com três dias de antecedência. Isso conta pra mim.
-     이라세마: 낯선 사람이란 허락 없이 들어오는 사람이지요. 당신은 사흘 전에 배편으로 미리 알렸어요. 그건 나한테 점수가 돼요.
+017. IRACEMA: Você já não é desconhecido, filho. Quem avisa que vai voltar e volta, a gente aprende a respeitar. Isso conta pra mim.
+     이라세마: 이제 낯선 사람이 아니에요, 젊은이. 돌아오겠다고 하고 정말 돌아오는 사람은 존중하게 되지요. 그건 나한테 점수가 돼요.
 
 018. KAIO: Então eu vou direto ao ponto, com respeito. Na noite do ataque ao posto, a senhora estava aqui. O que a senhora ouviu?
      카이우: 그럼 예의를 갖춰 곧장 본론으로 가겠습니다. 초소 공격이 있던 밤에 어르신은 여기 계셨죠. 무엇을 들으셨습니까?
@@ -213,14 +213,14 @@
 061. BIRA: Sair pra onde? Se eu levar alguém atrás de mim até a casa da minha avó, eu nunca me perdoo.
      비라: 어디로 나가요? 제가 누굴 달고 할머니 댁까지 오게 만들면 평생 용서 못 해요.
 
-062. KAIO: Por isso mesmo a gente vai fazer o contrário: sai antes, faz um caminho de teste, e só volta pra casa quando tiver certeza de que não tem ninguém no nosso pé. Isso se chama rota de detecção de vigilância.
-     카이우: 그래서 반대로 할 거예요. 먼저 나가서 시험용 경로를 돌고, 아무도 우리 뒤를 안 밟는다고 확신할 때만 집에 돌아오는 거죠. 이걸 감시탐지 경로라고 해요.
+062. KAIO: Por isso mesmo a gente vai fazer o contrário: sai antes, faz um caminho de teste, e só volta pra casa quando tiver certeza de que não tem ninguém no nosso pé. Lembra do que eu te expliquei da rota de detecção de vigilância? Hoje é a prova de verdade.
+     카이우: 그래서 반대로 할 거예요. 먼저 나가서 시험용 경로를 돌고, 아무도 우리 뒤를 안 밟는다고 확신할 때만 집에 돌아오는 거죠. 내가 설명해 준 감시탐지 경로 기억하죠? 오늘이 진짜 시험이에요.
 
-063. BIRA: Parece nome de filme. Como é que funciona na prática? Eu só sei andar do jeito que eu ando todo dia.
-     비라: 영화 제목 같네요. 실제로는 어떻게 하는 거예요? 저는 매일 걷던 방식으로만 걸을 줄 알아요.
+063. BIRA: Lembro das seis regras, escrevi todas no caderno. Mas no caderno é fácil. Como é que funciona na prática? Eu só sei andar do jeito que eu ando todo dia.
+     비라: 여섯 규칙은 기억해요, 수첩에 다 적었어요. 하지만 수첩에서는 쉽죠. 실제로는 어떻게 하는 거예요? 저는 매일 걷던 방식으로만 걸을 줄 알아요.
 
-064. KAIO: A ideia é simples. Você escolhe um caminho que faça sentido pra uma pessoa normal, como ir ao mercado, e coloca nele três ou quatro momentos em que quem te segue é obrigado a se mostrar.
-     카이우: 원리는 간단해요. 평범한 사람이 걸을 법한 길, 예를 들어 시장에 가는 길을 고르고, 그 안에 미행자가 어쩔 수 없이 모습을 드러내야 하는 지점을 서너 개 넣는 거예요.
+064. KAIO: Então vou repassar o essencial. Você escolhe um caminho que faça sentido pra uma pessoa normal, como ir ao mercado, e coloca nele três ou quatro momentos em que quem te segue é obrigado a se mostrar.
+     카이우: 그럼 핵심만 다시 짚을게요. 평범한 사람이 걸을 법한 길, 예를 들어 시장에 가는 길을 고르고, 그 안에 미행자가 어쩔 수 없이 모습을 드러내야 하는 지점을 서너 개 넣는 거예요.
 
 065. BIRA: Tipo o quê? Eu preciso de exemplo, senão eu me atrapalho.
      비라: 예를 들면요? 예시가 있어야 해요, 아니면 헷갈려요.
@@ -243,8 +243,8 @@
 071. BIRA: Isso é bem mais difícil do que parece. Mas eu quero aprender, porque se alguém está de olho em nós, é na minha vila que isso cai.
      비라: 보기보다 훨씬 어렵겠네요. 그래도 배우고 싶어요, 누가 우리를 주시한다면 그 여파는 우리 마을에 떨어지니까요.
 
-072. KAIO: Boa atitude. Amanhã cedo a gente vai a Tabatinga de lancha, vai fingir que compra material de pesca, e eu te mostro cada passo antes de começar. Sem pressa e sem herói, tá certo?
-     카이우: 좋은 자세예요. 내일 이른 아침에 모터보트로 타바팅가에 가서 낚시 용품을 사는 척할게요, 시작 전에 단계마다 보여 줄게요. 서두르지도 영웅이 되려 하지도 말고요, 알았죠?
+072. KAIO: Amanhã cedo a gente vai a Tabatinga de lancha, vai fingir que compra material de pesca, e eu te mostro cada passo antes de começar. Sem pressa e sem herói, tá certo?
+     카이우: 내일 이른 아침에 모터보트로 타바팅가에 가요. 낚시 도구를 사는 척하고, 시작하기 전에 단계마다 보여 줄게요. 서두르지 말고 영웅 흉내도 내지 말고요, 알겠죠?
 
 073. BIRA: Combinado. Eu falo com a minha avó e arrumo uma desculpa boa pra gente sair da vila sem levantar suspeita.
      비라: 그러죠. 할머니께 말씀드리고 마을을 벗어나도 의심받지 않을 그럴듯한 핑계를 마련할게요.

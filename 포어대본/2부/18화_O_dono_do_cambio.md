@@ -34,8 +34,8 @@
 003. KAIO: Eu estou conectado de São Paulo pelo canal seguro, e estou vendo a tela. Tadeu, começa pelo começo, devagar, porque eu ainda estou com sono do rio e preciso que alguém me explique como se eu tivesse cinco anos.
      카이우: 상파울루에서 보안 채널로 연결돼 화면 보고 있어. 타데우, 처음부터 천천히 시작해 줘. 아직 강에서의 졸음이 남아 있어서 다섯 살 아이에게 설명하듯 해 줘야 해.
 
-004. TADEU: Hahaha, combinado. Imagina um bolo de três andares. No andar de baixo está o Câmbio Ouro Verde, a casa de câmbio do seu Wanderlei Gomes. No andar do meio está uma empresa que se chama Rio Sombrio Participações, que é dona de noventa por cento do câmbio.
-     타데우: 하하, 좋아. 삼층 케이크를 상상해 봐. 맨 아래층은 반데를레이 고메스 씨의 환전소 오루 베르지야. 가운데 층은 히우 솜브리우 지분회사이고 환전소의 구십 퍼센트를 갖고 있어.
+004. TADEU: Hahaha, combinado. Imagina um bolo de três andares. No andar de baixo está o Câmbio Gomes e Filhos, a casa de câmbio do seu Wanderlei Gomes. No andar do meio está uma empresa que se chama Rio Sombrio Participações, que é dona de noventa por cento do câmbio.
+     타데우: 하하, 좋아. 삼층 케이크를 상상해 봐. 맨 아래층은 반데를레이 고메스 씨의 환전소 고메스 이 필류스야. 가운데 층은 히우 솜브리우 지분회사이고 환전소의 구십 퍼센트를 갖고 있어.
 
 005. KAIO: Então o seu Wanderlei não é o dono, é só dono de dez por cento? Eu achava que ele era o grande patrão, aquele que manda nos rapazes do rio e fala com voz de vovô.
      카이우: 그럼 반데를레이 씨는 주인이 아니고 십 퍼센트만 가진 거야? 강의 젊은이들에게 명령하고 할아버지 목소리로 말하는 대단한 사장인 줄 알았는데.
@@ -117,8 +117,8 @@
 030. TADEU: E uma dica de quem vive de dado: sempre salve a imagem original em alta resolução antes de qualquer comparação, porque a cópia de uma cópia perde exatamente os detalhes pequenos que denunciam o falsário. Eu sempre guardo três versões, em três lugares diferentes.
      타데우: 데이터로 먹고사는 사람의 팁이에요. 비교 전에 항상 원본 이미지를 고해상도로 저장하세요, 복사본의 복사본은 위조범을 드러내는 작은 세부를 정확히 잃거든요. 저는 항상 세 가지 버전을 세 군데 다른 곳에 보관해요.
 
-031. TADEU: Fechou. E com essa comparação, o juiz federal já pode bater o martelo na ordem de busca contra o Câmbio Ouro Verde, e a PF de Santarém pode entrar hoje à tarde, assim que a delegada Simone confirmar o horário.
-     타데우: 좋아요. 이 비교로 연방 판사가 환전소 오루 베르지에 대한 수색 영장에 결정을 내릴 수 있고, 시모니 경감님이 시간을 확인하면 산타렝 연방경찰이 오늘 오후에 들어갈 수 있어요.
+031. TADEU: Fechou. E com essa comparação, o juiz federal já pode bater o martelo na ordem de busca contra o Câmbio Gomes e Filhos, e a PF de Santarém pode entrar hoje à tarde, assim que a delegada Simone confirmar o horário.
+     타데우: 좋아요. 이 비교로 연방 판사가 환전소 고메스 이 필류스에 대한 수색 영장에 결정을 내릴 수 있고, 시모니 경감님이 시간을 확인하면 산타렝 연방경찰이 오늘 오후에 들어갈 수 있어요.
 
 032. HELENA: Então ligue para a delegada agora e diga que eu autorizo a ABIN a ceder todo o material de análise, sem restrição. Eu quero que ela tenha cada papel de ponta a ponta antes de entrar naquele escritório, para ninguém dizer depois que a gente escondeu nada.
      엘레나: 그럼 지금 경감님께 전화해서 내가 ABIN의 모든 분석 자료를 제한 없이 넘기도록 승인한다고 전해. 사무실에 들어가기 전에 모든 서류를 처음부터 끝까지 갖게 해서, 나중에 우리가 아무것도 숨겼다고 말하지 못하게 하고 싶어.
@@ -300,8 +300,8 @@
 
 
 ### 장면 8 — 산타렝 연방경찰 사무실과 환전소 앞, 오후 3시 (수색 영장 집행 준비와 반데를레이의 대응)
-088. SIMONE: Pessoal, atenção. Eu tenho em mãos o mandado de busca e apreensão assinado pelo juiz federal, contra o Câmbio Ouro Verde, no endereço da rua do Porto, e contra a sede da Rio Sombrio em Belém. A Polícia Federal entra às quinze e trinta, simultaneamente, nos dois lugares.
-     시모니: 여러분, 주목. 연방 판사가 서명한 수색 압수 영장을 갖고 있습니다. 대상은 포르투 거리의 환전소 오루 베르지와 벨렝의 히우 솜브리우 본사입니다. 연방경찰은 열다섯 시 삼십 분에 두 곳에 동시에 진입합니다.
+088. SIMONE: Pessoal, atenção. Eu tenho em mãos o mandado de busca e apreensão assinado pelo juiz federal, contra o Câmbio Gomes e Filhos, no endereço da rua do Porto, e contra a sede da Rio Sombrio em Belém. A Polícia Federal entra às quinze e trinta, simultaneamente, nos dois lugares.
+     시모니: 여러분, 주목. 연방 판사가 서명한 수색 압수 영장을 갖고 있습니다. 대상은 포르투 거리의 환전소 고메스 이 필류스와 벨렝의 히우 솜브리우 본사입니다. 연방경찰은 열다섯 시 삼십 분에 두 곳에 동시에 진입합니다.
 
 089. SIMONE: Regras claras: ninguém toca em nada antes de ser fotografado. Todo documento entra em saco lacrado com a hora, o nome de quem pegou e a assinatura de uma testemunha. Eu não aceito erro de cadeia de custódia, porque um advogado esperto joga fora uma prova por menos do que isso.
      시모니: 규칙은 분명합니다. 촬영 전에는 아무도 손대지 않습니다. 모든 서류는 시간, 수거자 이름, 증인 서명과 함께 봉인 봉투에 넣습니다. 보관 사슬 오류는 용납하지 않습니다, 영리한 변호사는 그보다 작은 이유로 증거를 버리게 하니까요.
@@ -440,5 +440,5 @@
 
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 환전소 오루 베르지 ← 히우 솜브리우 지분회사 ← 파나마 라이스 네그라 펀드 ← 벨렝 등록 테라 노바 투자 S.A.(소유 확정, 서류·도장 대조로 위조 증명서 판별). 대리인 에레누 파셰쿠가 1부 광산 회사 위임장에도 서명(1부 연결). 반데를레이는 "얼굴"일 뿐이라고 인정하고 협력 가능성 시사. 검은 서류철 뒷면의 계좌 목록 중 마라냥 석유 회사(3부 "Siga o dinheiro" 연결). 서류철 도장 그림의 오른쪽 뿌리 차이는 "그린 사람의 서명"(최종 배후 단서, 구체 정체는 확정하지 않음). 비앙카가 증인 쪽으로 돌아섬, 레일라니와 재회. 주 의원 협박 사진은 수사 자료로 확보.
+- 복선: 환전소 고메스 이 필류스 ← 히우 솜브리우 지분회사 ← 파나마 라이스 네그라 펀드 ← 벨렝 등록 테라 노바 투자 S.A.(소유 확정, 서류·도장 대조로 위조 증명서 판별). 대리인 에레누 파셰쿠가 1부 광산 회사 위임장에도 서명(1부 연결). 반데를레이는 "얼굴"일 뿐이라고 인정하고 협력 가능성 시사. 검은 서류철 뒷면의 계좌 목록 중 마라냥 석유 회사(3부 "Siga o dinheiro" 연결). 서류철 도장 그림의 오른쪽 뿌리 차이는 "그린 사람의 서명"(최종 배후 단서, 구체 정체는 확정하지 않음). 비앙카가 증인 쪽으로 돌아섬, 레일라니와 재회. 주 의원 협박 사진은 수사 자료로 확보.
 - 다음 화(3부 1화)로 이어지는 끈: "돈이 어디로 가는지"를 묻는 새 질문, 마라냥 석유 회사, 포렌식 회계사 접촉.

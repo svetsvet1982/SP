@@ -1,13 +1,13 @@
 # 10부 12화 — A caixa morta no cais (선착장의 데드드롭)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 강 위 배, 브라질리아 ABIN 접견실, 타피라이 공동체 기록 보관소, 타바팅가 바, 레티시아 선착장, 호텔 방, 타피라이 선착장 · 시점/날짜: 11화로부터 하루 뒤, 아라가웅이 지목한 날의 전날
+> - 무대: 강 위 배, 브라질리아 ABIN 접견실, 타피라이 공동체 기록 보관소, 타바팅가 바, 레티시아 보행로, 호텔 방, 타피라이 선착장 · 시점/날짜: 11화로부터 하루 뒤, 아라가웅이 지목한 날의 전날
 > - 등장인물: KAIO, BIRA, DONA IRACEMA, HELENA, TADEU, GENERAL RUBENS ARAGÃO, DONA NEIDE (짧은 전화)
-> - 난이도: B1~B2 · 첩보 기술: 데드드롭(caixa morta) — 만나지 않고 정해진 은닉 장소에 물건을 두고 다른 사람이 나중에 가져가는 전달법. 장소 선정, 표시 신호(점검 표식), 전후 감시탐지가 핵심 · 일상 대화 장면: 장면 4 (바에서 동료와 축구 중계 논쟁과 방언 놀림, 구어체 리듬/유머)
+> - 난이도: B1~B2 · 첩보 기술: 브러시 패스(passe de relance) — 사람 많은 길에서 걸음을 멈추지 않고 스쳐 지나는 순간 손에서 손으로 물건을 건네는 방법. 장소 선정, 식별 신호, 2초 안의 동작, 이상 시 취소가 핵심 · 일상 대화 장면: 장면 4 (바에서 동료와 축구 중계 논쟁과 방언 놀림, 구어체 리듬/유머)
 > - 말투·방언 포인트: 엘레나 미나스(uai, trem, nó), 타데우 페르남부쿠(oxente, visse?, arretado), 카이우 리우(caraca, mermão, tá ligado), 아라가웅 장군은 격식 있는 군인 말투와 부드러운 설득조, 이라세마 어른은 느리고 단정한 문장. 허구 마을이며 실존 민족명은 쓰지 않음.
 
 ## 핵심 표현
-- **caixa morta** — 데드드롭, 접선 없이 물건을 두고 가는 은닉 장소
+- **passe de relance** — 브러시 패스, 걸음을 멈추지 않고 스쳐 지나며 물건을 건네는 방법
 - **pôr as cartas na mesa** — 패를 다 보이고 솔직히 말하다
 - **jogar limpo** — 정정당당하게, 속임수 없이 행동하다
 - **ter o rabo preso** — 약점이 잡혀 있어 마음대로 하지 못하다
@@ -50,8 +50,8 @@
 009. BIRA: Sem telefone nem rádio, como? Pombo-correio?
      비라: 전화도 무전도 없이 어떻게요? 전서구라도 써요?
 
-010. KAIO: Quase, só que o meu pombo se chama caixa morta. É um lugar combinado, onde alguém deixa um objeto e outra pessoa pega depois, sem nunca se encontrarem. Eu vou te explicar melhor mais tarde, quando o Tadeu chegar em Tabatinga.
-     카이우: 거의 맞아요, 다만 제 비둘기 이름은 데드드롭이에요. 약속된 장소에 누가 물건을 두고, 다른 사람이 나중에 가져가는 방식이고 둘은 만나지 않아요. 타데우가 타바팅가에 도착하면 더 자세히 설명할게요.
+010. KAIO: Quase, só que o meu pombo se chama passe de relance. É um cruzamento combinado, onde duas pessoas passam lado a lado numa calçada cheia e uma entrega um objeto pra outra sem parar de andar. Eu vou te explicar melhor mais tarde, quando o Tadeu chegar em Tabatinga.
+     카이우: 거의 맞아요, 다만 제 비둘기 이름은 브러시 패스예요. 약속한 지점에서 두 사람이 붐비는 길을 나란히 스쳐 지나며 한쪽이 걷던 속도 그대로 다른 쪽에게 물건을 건네는 방식이에요. 타데우가 타바팅가에 도착하면 더 자세히 설명할게요.
 
 011. BIRA: O Tadeu vem pra cá em pessoa? Pensei que ele só mexesse em computador, lá de Brasília.
      비라: 타데우 씨가 직접 오세요? 브라질리아에서 컴퓨터만 만지는 줄 알았어요.
@@ -221,230 +221,236 @@
 065. KAIO: É o mesmo. Eu juro que se esse sujeito aparecer mais uma vez, eu pago um jantar pra ele só pra ele me contar o nome do patrão.
      카이우: 같은 사람이야. 이 남자가 한 번만 더 나타나면 저녁을 사 주겠어, 윗사람 이름을 말해 달라고.
 
-### 장면 5 — 호텔 방, 저녁 (카이우가 타데우와 비라에게 데드드롭의 원칙을 가르친다)
-066. TADEU: Bom, esse negócio de caixa morta eu conheço de manual, mas na prática eu só fiz em treinamento, com uma lata e um banco de praça. Você tem um lugar em mente?
-     타데우: 음, 데드드롭은 매뉴얼로만 알고 실제로는 교육 때 깡통과 공원 벤치로만 해 봤어. 생각해 둔 장소 있어?
+### 장면 5 — 호텔 방, 저녁 (카이우가 타데우와 비라에게 스쳐 지나가며 건네는 브러시 패스의 원칙을 가르친다)
+066. TADEU: Bom, esse negócio de passe de relance eu conheço de manual, mas na prática eu só fiz em treinamento, com um jornal e um corredor de escritório. Você já tem um lugar em mente?
+     타데우: 음, 스쳐 지나가며 건네기는 매뉴얼로만 알고 실제로는 교육 때 신문 한 장과 사무실 복도에서만 해 봤어. 생각해 둔 장소 있어?
 
-067. KAIO: Tenho três, mas vou escolher um só com vocês dois. Primeiro, o que faz um lugar bom pra caixa morta, Bira? Tenta adivinhar, sem pressa.
-     카이우: 세 곳 있지만 두 사람과 함께 하나만 고를 거야. 첫째, 데드드롭 장소로 좋은 곳은 어떤 곳일까, 비라? 서두르지 말고 맞혀 봐요.
+067. KAIO: Tenho, mas vou escolher com vocês dois. Primeiro, o que faz um lugar bom pra um passe de relance, Bira? Tenta adivinhar, sem pressa.
+     카이우: 있는데, 두 사람과 같이 고를 거야. 먼저, 스쳐 지나가며 건네기에 좋은 장소는 어떤 곳일까, 비라? 서두르지 말고 맞혀 봐.
 
-068. BIRA: Um lugar que todo mundo vê, mas ninguém repara? Tipo, uma pedra solta, um buraco numa árvore, um vaso em frente a uma casa?
-     비라: 모두가 보지만 아무도 눈여겨보지 않는 곳이요? 돌멩이 하나, 나무 구멍, 집 앞 화분 같은 거요?
+068. BIRA: Um lugar cheio de gente, onde todo mundo esbarra em todo mundo? Tipo uma feira, uma passarela, uma porta de barco na hora que o povo desce?
+     비라: 사람이 많아서 다들 서로 부딪히는 곳이요? 시장이나 육교나 사람들이 내리는 시간의 배 승강구 같은 데요?
 
-069. KAIO: Quase isso. O ponto precisa ser natural, onde uma pessoa qualquer pode parar sem causar estranheza. Não pode ficar numa rua deserta, nem num lugar onde só quem vai fazer coisa suspeita entra.
-     카이우: 거의 맞아요. 장소는 자연스러워야 하고 아무나 서 있어도 이상하지 않아야 해요. 인적 없는 길이나 수상한 짓 하는 사람만 가는 곳이면 안 돼요.
+069. KAIO: Quase isso. O ponto precisa ter fluxo, mas não pode ser apertado a ponto de alguém reparar na sua mão. A gente quer um corredor de gente andando, onde ninguém para pra olhar o outro.
+     카이우: 거의 맞아. 사람 흐름은 있어야 하지만 손을 누가 눈여겨볼 만큼 빽빽하면 안 돼. 아무도 서서 남을 쳐다보지 않는, 걷는 사람들의 통로가 좋아.
 
-070. TADEU: E um segundo critério que a gente aprende logo: precisa ter duas formas de acesso, uma pra quem deixa e outra pra quem pega, pra os dois nunca se cruzarem na entrada.
-     타데우: 그리고 바로 배우는 두 번째 기준이 있어, 두 가지 접근 경로가 있어야 해, 하나는 두는 사람, 하나는 가져가는 사람이 쓰고 입구에서 마주치지 않게.
+070. TADEU: E um segundo critério que a gente aprende logo: os dois andam em sentidos contrários e se cruzam sem diminuir o passo. Parar, nem pensar, porque quem para vira testemunha.
+     타데우: 그리고 곧바로 배우는 두 번째 기준이 있어. 두 사람은 반대 방향으로 걸으며 속도를 줄이지 않고 스쳐 지나가. 멈추는 건 절대 안 돼, 멈추는 사람이 목격자가 되니까.
 
-071. KAIO: Isso. E um terceiro: o objeto tem que ser pequeno, sem cheiro, resistente à umidade e embalado de um jeito que, se alguém achar, pareça lixo. Uma lata de graxa vazia, uma meia suja, um pacote de chiclete.
-     카이우: 맞아. 셋째, 물건은 작고 냄새가 없고 습기에 강해야 하며, 누가 발견해도 쓰레기처럼 보이게 포장해야 해. 빈 구리스 통, 더러운 양말, 껌 한 통 같은 거지.
+071. KAIO: Isso. Terceiro: o objeto tem que ser pequeno, liso e que caiba na palma da mão, sem fazer barulho e sem cair. Hoje é um cartão de memória dentro de um pacote de chiclete, com a cópia dos cadernos azuis.
+     카이우: 맞아. 셋째, 물건은 작고 매끈해서 손바닥에 들어가고 소리가 나지도 떨어지지도 않아야 해. 오늘은 껌 포장 안에 넣은 메모리 카드야, 파란 공책 사본이 들어 있어.
 
-072. BIRA: E como a pessoa que vai pegar sabe que já tem alguma coisa lá dentro? Se ela ficar procurando, vai chamar atenção.
-     비라: 가져갈 사람은 안에 뭔가 들어 있다는 걸 어떻게 알아요? 찾아다니면 눈에 띌 텐데요.
+072. BIRA: E como vocês dois sabem que é a pessoa certa, no meio de tanta gente? Se eu entregar pra pessoa errada, vira desastre.
+     비라: 그런데 두 분은 그 많은 사람 속에서 상대가 맞는지 어떻게 알아요? 엉뚱한 사람에게 건네면 큰일이잖아요.
 
-073. KAIO: Boa pergunta. Pra isso existe o sinal de carga. É um sinal que a pessoa que deixou faz, em outro lugar, depois do depósito. Pode ser um risco de giz num poste, uma garrafa virada num certo ângulo.
-     카이우: 좋은 질문이에요. 그걸 위해 적재 신호가 있어요. 물건을 둔 사람이 둔 뒤에 다른 곳에 남기는 신호예요, 전봇대에 분필 줄을 긋거나 병을 일정 각도로 세워 두는 식으로요.
+073. KAIO: Boa pergunta. Pra isso existe o sinal de reconhecimento, combinado antes. Tadeu leva um jornal dobrado debaixo do braço esquerdo, e eu levo um saco de pastel na mão direita. Quem não tem o sinal, não recebe nada.
+     카이우: 좋은 질문이야. 그래서 미리 정해 둔 식별 신호가 있어. 타데우는 왼팔 밑에 접은 신문을 끼고, 나는 오른손에 파스텔 봉지를 들어. 신호가 없는 사람은 아무것도 못 받아.
 
-074. TADEU: Aí quem vai pegar passa, vê o sinal, vai ao ponto, retira, e faz o sinal de descarga: um risco de giz apagado, ou a garrafa em pé de novo. Assim o outro sabe que o objeto foi retirado.
-     타데우: 그러면 가져갈 사람이 지나가다 신호를 보고 장소에 가서 꺼낸 다음 회수 신호를 해, 분필 줄을 지우거나 병을 다시 세우는 거지. 그렇게 상대가 물건이 수거됐다는 걸 알아.
+074. TADEU: E o gesto em si é rápido, menos de dois segundos. A mão de quem entrega fica por baixo, a de quem recebe fica por cima, e o cartão desliza pra dentro do jornal sem ninguém abaixar a cabeça.
+     타데우: 그리고 동작 자체는 빨라, 이 초도 안 걸려. 건네는 쪽 손이 아래, 받는 쪽 손이 위에 오고, 아무도 고개를 숙이지 않은 채 카드가 신문 속으로 미끄러져 들어가.
 
-075. BIRA: Isso é bonito. Parece uma conversa em que ninguém fala, mas todo mundo entende.
-     비라: 아름답네요. 아무도 말하지 않지만 모두가 이해하는 대화 같아요.
+075. BIRA: Isso é bonito. Parece uma dança em que os dois fingem que não estão dançando.
+     비라: 멋지네요. 두 사람이 춤추지 않는 척하며 춤추는 것 같아요.
 
-076. KAIO: É um bom jeito de pensar nisso. E agora o mais importante, o que eu mais enfatizo: antes e depois da operação, a gente faz uma rota de detecção de vigilância. Se alguém estiver atrás, a gente cancela, e o objeto fica onde está.
-     카이우: 좋은 생각이에요. 그리고 이제 가장 중요한 것, 제가 가장 강조하는 것은 작전 전후에 감시탐지 경로를 도는 거예요. 누가 뒤따르면 취소하고 물건은 그대로 둬요.
+076. KAIO: É um bom jeito de pensar nisso. E agora o que eu mais enfatizo: se algo parecer errado, a gente cancela, e cancelar é só continuar andando com o objeto no bolso. Ninguém insiste, e ninguém se vira pra olhar.
+     카이우: 좋은 비유야. 그리고 내가 가장 강조하는 것: 뭔가 이상하면 취소하고, 취소는 그냥 물건을 주머니에 둔 채 계속 걷는 거야. 아무도 고집하지 않고 아무도 돌아보지 않아.
 
 077. TADEU: Cancelar é a parte mais difícil, porque dá aquela vontade de insistir, de achar que o cara não viu. Mas quem insiste é quem acaba sendo pego no pulo, e dali pra cadeia é um pulinho.
-     타데우: 취소가 가장 어려워, 그 사람이 못 봤을 거라며 고집하고 싶어지니까. 하지만 고집부리는 사람이 결국 현장에서 걸리고, 거기서 감옥까지는 한 걸음이야.
+     타데우: 취소가 제일 어려워, 고집하고 싶고 상대가 못 봤을 거라고 믿고 싶거든. 하지만 고집하는 사람이 현장에서 딱 걸리고, 거기서 감옥까지는 한 걸음이야.
 
-078. KAIO: E eu quero que a gente decida onde fica a caixa morta hoje à noite. Minha proposta: o cais flutuante de Leticia, do lado colombiano, perto de uma árvore velha onde os barqueiros penduram rede pra dormir.
-     카이우: 오늘 밤 데드드롭 장소를 정하고 싶어. 제 제안은 콜롬비아 쪽 레티시아의 부유식 선착장이에요, 뱃사공들이 해먹을 걸어 놓고 자는 늙은 나무 근처요.
+078. KAIO: E eu quero decidir o lugar hoje à noite. Minha proposta: a passarela da orla de Letícia, do lado colombiano, no fim da tarde, quando os barqueiros e as vendedoras voltam pra casa e a calçada enche.
+     카이우: 그리고 오늘 밤 장소를 정하고 싶어. 내 제안은 콜롬비아 쪽 레티시아 강변 보행로야. 저녁 무렵 뱃사공과 상인들이 집으로 돌아가며 길이 가득 차는 시간이지.
 
-079. TADEU: Gostei. É perto o bastante pra gente chegar a pé e longe o bastante pra o pessoal do Exército não ter jurisdição. Mas a gente atravessa a fronteira como turista, né? Sem armas, sem equipamento.
-     타데우: 마음에 들어. 걸어서 갈 만큼 가깝고 군이 관할권을 갖지 못할 만큼 멀지. 그런데 우린 관광객으로 국경을 건너는 거지? 무기도 장비도 없이.
+079. TADEU: Gostei. É perto o bastante pra gente chegar a pé e longe o bastante pra o pessoal do Exército não ter jurisdição. A gente atravessa a fronteira como turista, né? Sem arma e sem equipamento.
+     타데우: 마음에 들어. 걸어서 갈 만큼 가깝고 군 사람들이 관할권을 못 쓸 만큼 멀어. 국경은 관광객처럼 건너는 거지? 무기도 장비도 없이.
 
-080. KAIO: Exatamente, só o celular de cada um e a lata de graxa vazia, que eu comprei de manhã numa oficina. Dentro, a cópia dos cadernos azuis, escaneada num cartão minúsculo.
-     카이우: 정확해, 각자 휴대폰과 아침에 정비소에서 산 빈 구리스 통만 가져가. 안에는 파란 공책 복사본을 아주 작은 카드에 스캔해 넣었어.
+080. KAIO: Exatamente. Só o celular de cada um, o pacote de chiclete com o cartão e o saco de pastel que eu compro na esquina. Antes, eu dou uma volta de checagem, pra garantir que ninguém vem atrás.
+     카이우: 맞아. 각자 휴대폰, 카드가 든 껌 포장, 그리고 모퉁이에서 사는 파스텔 봉지만 가져가. 그 전에 아무도 따라오지 않는지 확인하려고 한 바퀴 돌아볼 거야.
 
-081. BIRA: Se eu precisar ajudar, eu fico de olho na margem, enquanto você deixa a lata. Mas você disse que ninguém pode saber que a gente se conhece, então eu não posso olhar pra você.
-     비라: 도움이 필요하면 카이우 씨가 통을 두는 동안 제가 물가를 지켜볼게요. 하지만 우리가 아는 사이라는 걸 아무도 몰라야 한다고 하셨으니 카이우 씨를 쳐다봐선 안 돼요.
+081. BIRA: Se eu precisar ajudar, eu fico de olho na margem, enquanto vocês se cruzam. Mas você disse que ninguém pode saber que a gente se conhece, então eu não posso olhar pra você.
+     비라: 도와야 한다면 두 분이 스쳐 지나가는 동안 제가 가장자리를 지켜볼게요. 하지만 우리가 아는 사이라는 걸 아무도 몰라야 한다고 하셨으니 카이우 씨는 쳐다보면 안 되죠.
 
-082. TADEU: Aprendeu depressa, menino. Você olha pra tudo menos pra ele, tipo quem espera o barco. E se alguém tentar chegar perto da árvore, você deixa cair uma moeda no chão e tosse duas vezes.
-     타데우: 빨리 배우네, 얘야. 카이우 말고 모든 걸 봐, 배를 기다리는 사람처럼. 누가 나무 쪽으로 다가가면 동전을 떨어뜨리고 두 번 기침하는 거야.
+082. TADEU: Aprendeu depressa, menino. Você olha pra tudo menos pra ele, tipo quem espera o barco. E se alguém tentar chegar perto de nós dois, você deixa cair uma moeda no chão e tosse duas vezes.
+     타데우: 빨리 배우네, 꼬마. 카이우만 빼고 다 쳐다봐, 배를 기다리는 사람처럼. 그리고 누가 우리 둘에게 다가오려 하면 동전을 바닥에 떨어뜨리고 두 번 기침해.
 
-### 장면 6 — 레티시아 선착장, 해 질 녘 (카이우가 감시탐지 후 데드드롭에 물건을 둔다)
-083. BIRA: Estou perto do banco de madeira, tomando um suco que eu não pedi, e o vendedor insistiu pra eu levar. A margem tá cheia de crianças pulando na água. Tudo normal por enquanto.
-     비라: 나무 벤치 근처에서 시키지도 않은 주스를 마시고 있어요, 상인이 하도 권해서요. 물가엔 물에 뛰어드는 아이들이 가득해요. 지금은 다 정상이에요.
+### 장면 6 — 레티시아 보행로, 해 질 녘 (카이우가 사람들 사이에서 브러시 패스로 카드를 건넨다)
+083. BIRA: Estou perto do banco de madeira, tomando um suco que eu não pedi, e o vendedor insistiu pra eu levar. A calçada tá cheia de gente voltando do trabalho. Tudo normal por enquanto.
+     비라: 나무 벤치 근처에서 시키지도 않은 주스를 마시고 있어요, 상인이 하도 권해서요. 보행로는 퇴근하는 사람들로 가득해요. 지금은 다 정상이에요.
 
-084. KAIO: Tô a uns cinquenta metros do ponto. Já mudei de rota duas vezes na rua principal, e entrei e saí de uma sorveteria com duas portas. O homem de boné não apareceu de novo, o que é um ótimo sinal.
-     카이우: 장소에서 오십 미터쯤 떨어져 있어. 큰길에서 두 번 길을 바꿨고 문이 둘 달린 아이스크림 가게도 들락거렸어. 모자 쓴 남자는 다시 안 나타났는데 아주 좋은 신호야.
+084. KAIO: Tô a uns cinquenta metros do ponto, com o saco de pastel na mão direita. Já mudei de rota duas vezes na rua principal, e entrei e saí de uma sorveteria com duas portas. O homem de boné não apareceu de novo, o que é um ótimo sinal.
+     카이우: 지점에서 오십 미터쯤 떨어져 있고 오른손엔 파스텔 봉지를 들었어. 큰길에서 두 번 경로를 바꿨고 문이 두 개인 아이스크림 가게에도 들어갔다 나왔어. 모자 쓴 남자는 다시 안 나타났어, 아주 좋은 신호야.
 
-085. TADEU: Eu estou no bar do outro lado da rua, com uma cerveja e olho na janela. Vi duas mulheres passando com sacola de feira, e um senhor de bengala. Nenhuma cara repetida, nenhum sinal de atenção.
-     타데우: 나는 길 건너 바에서 맥주 한 잔과 창을 보고 있어. 시장 바구니 든 여자 둘과 지팡이 짚은 어르신이 지나갔어. 반복되는 얼굴도 없고 주목하는 기색도 없어.
+085. TADEU: Eu estou vindo do outro lado, com o jornal dobrado debaixo do braço esquerdo. Vi duas mulheres com sacola de feira e um senhor de bengala. Nenhuma cara repetida, nenhum sinal de atenção.
+     타데우: 나는 반대편에서 왼팔 밑에 접은 신문을 끼고 가는 중이야. 장바구니 든 여자 둘이랑 지팡이 짚은 할아버지를 봤어. 반복되는 얼굴도, 주목하는 기색도 없어.
 
-086. KAIO: Entendido. Eu vou abaixar pra amarrar o tênis perto da árvore, e é nesse segundo que a lata entra no vão do tronco. Se algum de vocês vir qualquer coisa, a palavra é "chuva".
-     카이우: 알겠어. 나무 근처에서 운동화 끈을 묶으려고 몸을 굽힐 건데, 그 순간 통이 줄기 틈으로 들어가. 누가 뭔가 보이면 암구호는 "비"야.
+086. KAIO: Entendido. Eu vou te ver daqui a trinta passos, e a gente se cruza ao lado do poste azul. Se algum de vocês vir qualquer coisa, a palavra é "chuva".
+     카이우: 알겠어. 삼십 걸음 뒤에 보일 거고 파란 기둥 옆에서 스쳐 지나갈 거야. 누구든 뭔가 보이면 암호는 "비"야.
 
-087. BIRA: Ninguém olhando. Pode ir, Kaio. Eu estou de olho em você, quer dizer, nos barcos. Não olho pra você.
-     비라: 아무도 안 봐요. 가세요, 카이우 씨. 지켜보고 있어요, 아니, 배들을 보고 있어요. 카이우 씨는 안 봐요.
+087. BIRA: Ninguém olhando. Pode ir, Kaio. Eu estou de olho na margem, quer dizer, nos barcos. Não olho pra você.
+     비라: 아무도 안 봐요. 가세요, 카이우 씨. 저는 가장자리를, 아니, 배들을 지켜보는 중이에요. 카이우 씨는 안 봐요.
 
-088. KAIO: Feito. A lata está dentro, e eu já estou me levantando. Agora eu deixo o sinal de carga: viro a garrafa de refrigerante que estava no banco, com o bico pra esquerda, exatamente como combinado.
-     카이우: 끝났어. 통이 들어갔고 일어나는 중이야. 이제 적재 신호를 남길게, 벤치에 있던 음료수 병을 주둥이가 왼쪽으로 가게 돌려, 약속한 대로.
+088. KAIO: Estou vendo o jornal. Ritmo normal, sem encarar. Mão por baixo, agora. Pronto, o pacote já saiu da minha mão e eu estou seguindo em frente, sem olhar pra trás.
+     카이우: 신문이 보여. 평소 속도, 눈은 마주치지 않고. 손은 아래로, 지금. 됐어, 꾸러미가 내 손에서 떠났고 나는 뒤돌아보지 않고 계속 가고 있어.
 
-089. TADEU: Vi a garrafa virando. Perfeito. Sinal de carga confirmado. Agora você sai pelo lado oposto do cais, e eu espero dez minutos antes de pegar a lata. Ninguém pode ver a gente indo juntos.
-     타데우: 병이 돌아가는 걸 봤어. 완벽해. 적재 신호 확인됐어. 이제 선착장 반대편으로 나가, 나는 십 분 기다렸다가 통을 가져올게. 우리가 같이 가는 걸 누구도 봐선 안 돼.
+089. TADEU: Peguei. O cartão entrou no jornal sem nenhum ruído, e eu continuo andando no mesmo ritmo. Vi você de relance, mas ninguém viu a gente. Só falta eu sair da orla por uma rua lateral.
+     타데우: 받았어. 카드가 소리 없이 신문 속으로 들어갔고 나는 같은 속도로 계속 걷는 중이야. 널 슬쩍 봤지만 아무도 우리를 못 봤어. 이제 옆길로 강변을 빠져나가기만 하면 돼.
 
-090. BIRA: Atenção. Um homem se aproximou da árvore agora, de camisa clara. Ele ficou parado olhando pra água. Tossi duas vezes e deixei cair a moeda. Você viu, Tadeu?
-     비라: 주의하세요. 방금 밝은 셔츠 입은 남자가 나무 쪽으로 다가왔어요. 물을 보며 서 있어요. 기침을 두 번 하고 동전을 떨어뜨렸어요. 보셨어요, 타데우 씨?
+090. BIRA: Atenção. Um homem de camisa clara se aproximou do poste agora, bem atrás do Tadeu. Ele diminuiu o passo quando o Tadeu diminuiu. Tossi duas vezes e deixei cair a moeda. Vocês viram?
+     비라: 주의하세요. 밝은 셔츠 입은 남자가 지금 타데우 씨 바로 뒤 기둥 쪽으로 다가왔어요. 타데우 씨가 느려지자 그 사람도 느려졌어요. 기침 두 번 하고 동전을 떨어뜨렸어요. 보셨어요?
 
-091. TADEU: Vi sim. É o mesmo sujeito da ponte, aquele da camisa clara. Ele está sozinho, parece não ter visto nada, mas não vai embora. Chuva, pessoal, chuva. Cancelem a retirada.
-     타데우: 봤어. 다리 위의 그 사람이야, 밝은 셔츠 남자. 혼자고 아무것도 못 본 것 같지만 떠나질 않네. 비야, 여러분, 비. 회수를 취소해.
+091. TADEU: Vi sim. É o mesmo sujeito da ponte, aquele da camisa clara. Chuva, pessoal, chuva. Eu paro a minha saída e viro pro lado da feira, e a gente cancela a retirada do jornal.
+     타데우: 봤어. 다리에서 본 그 밝은 셔츠 남자야. 비, 다들 비. 난 빠져나가는 걸 멈추고 시장 쪽으로 틀 테니 신문 인수는 취소하자.
 
-092. KAIO: Cancelado, e eu continuo andando sem acelerar. A lata fica na árvore. É o ponto de segurança, é pra isso que a gente tem plano B. Vou comer um pastel como se não tivesse nada a ver com isso.
-     카이우: 취소했고 속도를 내지 않고 계속 걷고 있어. 통은 나무에 남아 있어. 안전 지점이야, 이럴 때 쓰려고 B 계획이 있는 거지. 아무 상관 없는 사람처럼 파스텔이나 먹을게.
+092. KAIO: Cancelado, e eu continuo andando sem acelerar. Tadeu, você não tira o cartão do jornal, só segue como quem foi comprar fruta. Vou comer um pastel como se não tivesse nada a ver com isso.
+     카이우: 취소야, 나는 속도 안 내고 계속 걸어. 타데우, 카드는 신문에서 꺼내지 말고 과일 사러 온 사람처럼 가기만 해. 나는 아무 상관 없는 사람처럼 파스텔을 먹을게.
 
-093. TADEU: Quem sabe o homem de camisa clara é só um pescador de fim de tarde. A gente nunca sabe, visse? Mas eu também não confio em pescador sem vara.
-     타데우: 어쩌면 밝은 셔츠 남자는 해 질 녘 낚시꾼일 뿐일지도 몰라. 알 수 없지, 알지? 하지만 낚싯대 없는 낚시꾼도 믿지 않아.
+093. BIRA: Ele está olhando pro jornal do Tadeu agora. Meu Deus, será que ele sabe? Eu estou com o coração na boca, e a moeda ainda está no chão, e eu não posso nem pegar.
+     비라: 그 사람이 이제 타데우 씨 신문을 쳐다봐요. 세상에, 알고 있는 걸까요? 심장이 입으로 튀어나올 것 같고 동전은 아직 바닥에 있는데 줍지도 못해요.
 
-094. BIRA: Ele está olhando pra tronco da árvore agora. Meu Deus, será que ele sabe? Eu estou com o coração na boca, e a moeda ainda está no chão, e eu não posso nem pegar.
-     비라: 이제 나무줄기를 보고 있어요. 맙소사, 알고 있는 걸까요? 심장이 입으로 튀어나올 것 같고 동전은 아직 바닥에 있는데 줍지도 못해요.
+094. KAIO: Fica quieto, Bira, e não faz nada. Se ele tomar o jornal, leva só um cartão de memória dentro de um pacote de chiclete, e sem a senha ele não abre. A gente perdeu a passagem, não perdeu o conteúdo.
+     카이우: 가만히 있어, 비라, 아무것도 하지 마. 그 사람이 신문을 가져가도 껌 포장 속 메모리 카드뿐이고 비밀번호 없이는 안 열려. 우리는 전달 기회를 잃었을 뿐 내용은 안 잃었어.
 
-095. KAIO: Fica quieto, Bira, e não faz nada. Se ele pegar a lata, ele leva só uma lata vazia de graxa com um cartão que sem a senha não abre. A gente perdeu a rota, não perdeu o conteúdo.
-     카이우: 가만히 있어요, 비라, 아무것도 하지 마요. 그가 통을 가져가도 빈 구리스 통과 암호 없이는 열리지 않는 카드뿐이에요. 경로는 잃었어도 내용은 잃지 않았어요.
+095. TADEU: Cartão com senha, aprovado. Ele tá saindo. Foi embora pela rua de trás, sem encostar em ninguém. Ou é muito bom, ou muito burro.
+     타데우: 비밀번호 걸린 카드, 합격이네. 그 사람 가고 있어. 아무도 건드리지 않고 뒷길로 갔어. 아주 능숙하거나 아주 멍청하거나 둘 중 하나야.
 
-096. TADEU: Cartão com senha, aprovado. Ele tá saindo. Foi embora pela rua de trás, sem a lata. Não olhou pra ninguém. Ou é muito bom, ou muito burro.
-     타데우: 암호 걸린 카드, 합격. 그가 나가고 있어. 통 없이 뒷길로 갔어. 아무도 쳐다보지 않았어. 아주 능숙하거나 아주 멍청하거나지.
+096. KAIO: Na dúvida, a gente trata como bom. Tadeu, aguenta mais quinze minutos dando volta na feira, e depois me encontra no hotel por um caminho diferente do da ida. Cartão e jornal ficam com você.
+     카이우: 의심스러울 땐 능숙하다고 보자. 타데우, 시장을 십오 분 더 돌다가 올 때와 다른 길로 호텔에서 만나. 카드와 신문은 네가 갖고 있어.
 
-097. KAIO: Na dúvida, a gente trata como bom. Espera mais quinze minutos, só pra garantir, e depois você pega a lata, Tadeu. Eu vou voltar ao hotel por um caminho diferente do da ida.
-     카이우: 의심스러울 땐 능숙하다고 보자. 확실히 하려고 십오 분 더 기다렸다가 타데우가 통을 가져가. 나는 올 때와 다른 길로 호텔에 돌아갈게.
+097. TADEU: Combinado, chefe. E olha, ele pode ter visto o jornal, mas não viu o pacote, e isso a gente aprende aqui hoje: o passe de relance só funciona enquanto ninguém repara que aconteceu.
+     타데우: 알겠어, 대장. 그리고 그 사람이 신문은 봤어도 꾸러미는 못 봤을 수 있어. 오늘 배운 거야, 스쳐 건네기는 일이 일어났다는 걸 아무도 눈치채지 못하는 동안에만 통해.
+
+098. BIRA: Então a gente não perdeu nada de verdade. Eu só queria que o meu coração parasse de correr, porque ele ainda acha que a gente foi pego.
+     비라: 그럼 우린 정말로 잃은 게 없네요. 제 심장만 그만 뛰었으면 좋겠어요, 아직도 우리가 잡힌 줄 알아요.
+
+099. KAIO: Isso passa, Bira. Respira fundo e pega a moeda, devagar, como quem acabou de achar. Hoje foi o ensaio da vida real, e o ensaio foi bom.
+     카이우: 그건 가라앉아, 비라. 숨 깊게 쉬고 방금 주운 사람처럼 천천히 동전을 집어. 오늘은 실전 같은 리허설이었고 리허설은 훌륭했어.
 
 ### 장면 7 — 호텔 방, 밤 (엘레나의 보고와 타데우의 복호화 결과)
-098. HELENA: Estou de volta ao escritório. Foi uma conversa longa, e eu passei a tarde inteira escrevendo o relatório, porque a gente nunca sabe se vai ter que provar, mais tarde, o que ele me disse.
+100. HELENA: Estou de volta ao escritório. Foi uma conversa longa, e eu passei a tarde inteira escrevendo o relatório, porque a gente nunca sabe se vai ter que provar, mais tarde, o que ele me disse.
      엘레나: 사무실로 돌아왔어요. 긴 대화였고, 나중에 그가 한 말을 입증해야 할지 모르니 오후 내내 보고서를 썼어요.
 
-099. KAIO: A senhora acha que ele abriu o jogo? Ou só tentou assustar?
+101. KAIO: A senhora acha que ele abriu o jogo? Ou só tentou assustar?
      카이우: 장군이 속내를 털어놓았다고 보십니까? 아니면 겁만 주려고 한 건가요?
 
-100. HELENA: Um pouco dos dois, e por isso eu quebrei a cabeça o caminho todo de volta. Ele ofereceu me poupar da perseguição se eu tirasse você de lá em quarenta e oito horas. Ele deu o prazo antes de eu perguntar.
+102. HELENA: Um pouco dos dois, e por isso eu quebrei a cabeça o caminho todo de volta. Ele ofereceu me poupar da perseguição se eu tirasse você de lá em quarenta e oito horas. Ele deu o prazo antes de eu perguntar.
      엘레나: 둘 다 조금씩이었어요, 그래서 돌아오는 내내 머리를 싸맸죠. 제가 사십팔 시간 안에 당신을 철수시키면 박해를 면하게 해 주겠다고 했어요. 제가 묻기도 전에 기한을 말했고요.
 
-101. TADEU: Quarenta e oito horas é o tempo entre o dia que a gente quebrou o código e o dia do segundo ataque. Ele não está oferecendo um acordo, ele está medindo até quando a gente pode mexer na peça.
+103. TADEU: Quarenta e oito horas é o tempo entre o dia que a gente quebrou o código e o dia do segundo ataque. Ele não está oferecendo um acordo, ele está medindo até quando a gente pode mexer na peça.
      타데우: 사십팔 시간은 우리가 암호를 푼 날과 두 번째 공격일 사이 시간이야. 합의를 제안하는 게 아니라 우리가 말을 움직일 수 있는 한도를 재는 거지.
 
-102. HELENA: Foi o que eu percebi. E tem mais. Ele me avisou, com uma precisão ridícula, que haveria patrulhas militares atirando em barcos desconhecidos no entardecer de amanhã, naquele trecho do rio. Falou como quem já tinha dado a ordem.
+104. HELENA: Foi o que eu percebi. E tem mais. Ele me avisou, com uma precisão ridícula, que haveria patrulhas militares atirando em barcos desconhecidos no entardecer de amanhã, naquele trecho do rio. Falou como quem já tinha dado a ordem.
      엘레나: 저도 그렇게 느꼈어요. 그리고 더 있어요. 터무니없이 정확하게, 내일 해 질 녘 그 강 구간에서 순찰대가 정체불명의 배에 발포한다고 알려 줬죠. 이미 명령을 내린 사람처럼 말했어요.
 
-103. KAIO: Então a gente tem dois planos que se cruzam. O deles, que é pôr um barco com falsos guerrilheiros no rio pra provocar a resposta militar. E o nosso, que é registrar tudo sem que a vila fique no meio do tiroteio.
+105. KAIO: Então a gente tem dois planos que se cruzam. O deles, que é pôr um barco com falsos guerrilheiros no rio pra provocar a resposta militar. E o nosso, que é registrar tudo sem que a vila fique no meio do tiroteio.
      카이우: 그럼 교차하는 두 계획이 있습니다. 하나는 가짜 게릴라를 태운 배를 강에 띄워 군 대응을 유발하려는 그들의 것이고, 다른 하나는 마을이 총격 한가운데 놓이지 않게 모든 걸 기록하려는 우리 계획이에요.
 
-104. HELENA: E eu preciso saber o que você quer que eu faça em Brasília. Posso acionar a PF, mas o general tem amigos lá. Posso acionar o diretor, mas ele pode fazer vista grossa pra não entrar em atrito com o Exército.
+106. HELENA: E eu preciso saber o que você quer que eu faça em Brasília. Posso acionar a PF, mas o general tem amigos lá. Posso acionar o diretor, mas ele pode fazer vista grossa pra não entrar em atrito com o Exército.
      엘레나: 그리고 제가 브라질리아에서 무엇을 하길 바라는지 알아야 해요. 연방경찰을 움직일 수 있지만 장군에게 거기 친구가 있어요. 국장을 움직일 수도 있지만 군과 마찰을 피하려고 눈감아 줄지도 몰라요.
 
-105. KAIO: Eu pediria uma terceira via. Acionar a Procuradoria, a doutora Marlene Quintão, aquela da primeira missão. Ela é a única que eu conheço que não tem o rabo preso com ninguém na área militar.
+107. KAIO: Eu pediria uma terceira via. Acionar a Procuradoria, a doutora Marlene Quintão, aquela da primeira missão. Ela é a única que eu conheço que não tem o rabo preso com ninguém na área militar.
      카이우: 저는 세 번째 길을 권합니다. 검찰, 첫 임무의 그 마를레니 킨탕 검사님을 움직이는 거예요. 군 쪽에서 누구에게도 약점이 잡히지 않은 분은 제가 아는 한 그분뿐입니다.
 
-106. HELENA: A doutora Marlene. Faz sentido, e ela me deve um favor. Eu ligo pra ela hoje à noite, mas não vou contar tudo, só o suficiente pra ela preparar uma ordem judicial pra amanhã, caso a gente precise.
+108. HELENA: A doutora Marlene. Faz sentido, e ela me deve um favor. Eu ligo pra ela hoje à noite, mas não vou contar tudo, só o suficiente pra ela preparar uma ordem judicial pra amanhã, caso a gente precise.
      엘레나: 마를레니 검사님. 일리 있어요, 그리고 제게 빚이 하나 있죠. 오늘 밤 전화하겠지만 전부는 말하지 않고 필요할 경우 내일 쓸 법원 명령을 준비할 만큼만 말할게요.
 
-107. TADEU: Enquanto isso, eu consegui quebrar o código da última página, a que o Ortiz falou. Tem três linhas. A primeira é a data e a hora do ataque. A segunda é uma coordenada. A terceira é uma palavra: "Maré".
+109. TADEU: Enquanto isso, eu consegui quebrar o código da última página, a que o Ortiz falou. Tem três linhas. A primeira é a data e a hora do ataque. A segunda é uma coordenada. A terceira é uma palavra: "Maré".
      타데우: 그동안 오르티스가 말한 마지막 장 암호를 풀었어. 세 줄이야. 첫 줄은 공격 날짜와 시각, 둘째 줄은 좌표, 셋째 줄은 한 단어, "마레"야.
 
-108. KAIO: Maré. Pode ser o nome da operação, ou uma senha pra liberar o ataque. Qual é a hora?
+110. KAIO: Maré. Pode ser o nome da operação, ou uma senha pra liberar o ataque. Qual é a hora?
      카이우: 마레. 작전명일 수도 있고 공격을 개시하는 암호일 수도 있어. 시각은 몇 시야?
 
-109. TADEU: Dezoito e quarenta de amanhã. A coordenada fica a duzentos metros rio acima da curva do baixio, exatamente na linha que a Dona Iracema chama de vermelha. Eu superpus no mapa dela, que o Kaio fotografou, e bate.
+111. TADEU: Dezoito e quarenta de amanhã. A coordenada fica a duzentos metros rio acima da curva do baixio, exatamente na linha que a Dona Iracema chama de vermelha. Eu superpus no mapa dela, que o Kaio fotografou, e bate.
      타데우: 내일 십팔 시 사십 분이야. 좌표는 여울 굽이에서 강 상류로 이백 미터, 정확히 이라세마 어르신이 붉다고 부르는 선 위야. 카이우가 찍은 어르신의 지도에 겹쳐 봤는데 맞아.
 
-110. HELENA: Então eles escolheram a linha da comunidade de propósito. Querem que o conflito pareça uma invasão ao território da vila, pra dar legitimidade a uma intervenção, mesmo que seja uma mentira. Isso é muito sujo.
+112. HELENA: Então eles escolheram a linha da comunidade de propósito. Querem que o conflito pareça uma invasão ao território da vila, pra dar legitimidade a uma intervenção, mesmo que seja uma mentira. Isso é muito sujo.
      엘레나: 그럼 일부러 공동체의 선을 골랐군요. 갈등이 마을 영토 침범처럼 보이게 해서, 거짓이라도 개입에 정당성을 주려는 거예요. 아주 더럽네요.
 
-111. KAIO: E se for isso, o registro dos cadernos azuis fica ainda mais importante, porque ele mostra que aquela linha existe desde antes de qualquer farda. É a mentira que os cadernos podem desmontar.
+113. KAIO: E se for isso, o registro dos cadernos azuis fica ainda mais importante, porque ele mostra que aquela linha existe desde antes de qualquer farda. É a mentira que os cadernos podem desmontar.
      카이우: 그렇다면 파란 공책의 기록이 더욱 중요해집니다, 그 선이 어떤 군복보다 먼저 있었다는 걸 보여 주니까요. 공책들이 무너뜨릴 수 있는 거짓이 바로 그거예요.
 
-112. HELENA: Concordo. Mas escuta, Kaio. Eu preciso que você caia na real sobre uma coisa: amanhã, se der tudo errado, tem gente que pode morrer. Eu não aceito que o plano dependa de uma criança de vinte e cinco anos num barco de pesca.
+114. HELENA: Concordo. Mas escuta, Kaio. Eu preciso que você caia na real sobre uma coisa: amanhã, se der tudo errado, tem gente que pode morrer. Eu não aceito que o plano dependa de uma criança de vinte e cinco anos num barco de pesca.
      엘레나: 동의해요. 하지만 들어요, 카이우. 한 가지 현실을 직시해야 해요. 내일 모든 게 틀어지면 사람이 죽을 수 있어요. 스물다섯 살 청년이 낚싯배에 타는 데 계획이 의존하는 건 받아들일 수 없어요.
 
-113. KAIO: A gente não vai colocar ninguém no barco, chefe. O Bira vai ficar na margem, com os outros onze voluntários, a distância segura, com binóculo e caderno. Eu estarei em outro ponto, com a câmera do Tadeu.
+115. KAIO: A gente não vai colocar ninguém no barco, chefe. O Bira vai ficar na margem, com os outros onze voluntários, a distância segura, com binóculo e caderno. Eu estarei em outro ponto, com a câmera do Tadeu.
      카이우: 아무도 배에 태우지 않을 겁니다, 팀장님. 비라는 다른 열한 명의 지원자와 안전한 거리의 물가에서 쌍안경과 공책을 들고 있을 거예요. 저는 다른 지점에서 타데우의 카메라와 함께 있을 겁니다.
 
-114. HELENA: Combinado. Mas eu quero um canal aberto o tempo todo. Se qualquer coisa se mover antes das dezoito e quarenta, me chamam, e eu autorizo a retirada imediata, sem discutir.
+116. HELENA: Combinado. Mas eu quero um canal aberto o tempo todo. Se qualquer coisa se mover antes das dezoito e quarenta, me chamam, e eu autorizo a retirada imediata, sem discutir.
      엘레나: 좋아요. 하지만 항상 열려 있는 채널을 원해요. 18시 40분 전에 뭐라도 움직이면 저를 부르세요, 그럼 논의 없이 즉시 철수를 승인하겠습니다.
 
-115. TADEU: Combinado, chefe. A gente começa a montar o equipamento hoje à noite, na surdina, longe da vista da vila. Eu tenho uma câmera térmica e um microfone direcional, e vou precisar de dois bons braços.
+117. TADEU: Combinado, chefe. A gente começa a montar o equipamento hoje à noite, na surdina, longe da vista da vila. Eu tenho uma câmera térmica e um microfone direcional, e vou precisar de dois bons braços.
      타데우: 알겠어요, 대장. 오늘 밤부터 마을 눈에 안 띄게 몰래 장비를 설치할게요. 열화상 카메라와 지향성 마이크가 있는데 튼튼한 팔 두 개가 필요해요.
 
-116. KAIO: Os dois braços estão aqui, e cansados, mas disponíveis. Chefe, a senhora está bem? A voz tá meio rouca.
+118. KAIO: Os dois braços estão aqui, e cansados, mas disponíveis. Chefe, a senhora está bem? A voz tá meio rouca.
      카이우: 팔 두 개는 여기 있습니다, 피곤하지만 쓸 수 있어요. 팀장님, 괜찮으십니까? 목소리가 좀 쉬었어요.
 
-117. HELENA: Estou bem, é o café do general que ainda não saiu do estômago. Nó, o homem tem bom gosto pra café e pouco gosto pra verdade. Boa noite, e cuidado com o sol, que o do norte engana.
+119. HELENA: Estou bem, é o café do general que ainda não saiu do estômago. Nó, o homem tem bom gosto pra café e pouco gosto pra verdade. Boa noite, e cuidado com o sol, que o do norte engana.
      엘레나: 괜찮아요, 장군의 커피가 아직 위에서 안 내려갔어요. 어머, 그 남자는 커피 취향은 좋은데 진실에 대한 취향은 별로네요. 잘 자요, 햇볕 조심하고요, 북쪽 해는 사람을 속여요.
 
 ### 장면 8 — 호텔 복도, 밤 (어머니의 전화가 짧게 긴장을 풀어 준다)
-118. NEIDE: Meu filho, você comeu? Eu sei que é tarde, mas a Dona Cleuza me disse que o noticiário falou de gente se mexendo no Norte, e eu não consegui dormir.
+120. NEIDE: Meu filho, você comeu? Eu sei que é tarde, mas a Dona Cleuza me disse que o noticiário falou de gente se mexendo no Norte, e eu não consegui dormir.
      네이지: 아들아, 밥 먹었니? 늦은 건 알지만 클레우자 부인이 뉴스에서 북쪽에 사람들이 움직이고 있다고 했다더구나, 잠이 안 왔다.
 
-119. KAIO: Comi, mãe, comi sim, um caldo de peixe que uma senhora daqui fez e que não me deixou sair sem provar. Foi a melhor sopa da minha vida, eu juro.
+121. KAIO: Comi, mãe, comi sim, um caldo de peixe que uma senhora daqui fez e que não me deixou sair sem provar. Foi a melhor sopa da minha vida, eu juro.
      카이우: 먹었어요, 엄마, 먹었어요, 여기 한 어르신이 끓여 주신 생선 국이에요, 맛보기 전엔 못 나가게 하셨어요. 평생 최고의 수프였어요, 맹세해요.
 
-120. NEIDE: Que bom. Quem cozinha pra quem chega de fora tem coração grande, tem que agradecer. E amanhã eu vou ao terço com as minhas amigas, e a Dona Lourdes da outra igreja vai cantar um louvor que ela compôs. Eu não tinha ouvido, mas dizem que é lindo.
+122. NEIDE: Que bom. Quem cozinha pra quem chega de fora tem coração grande, tem que agradecer. E amanhã eu vou ao terço com as minhas amigas, e a Dona Lourdes da outra igreja vai cantar um louvor que ela compôs. Eu não tinha ouvido, mas dizem que é lindo.
      네이지: 잘됐구나. 외지에서 온 이에게 밥을 해 주는 사람은 마음이 넓어서 감사해야 한다. 그리고 내일은 친구들과 묵주기도에 가고 다른 교회의 로우르지스 부인이 직접 지은 찬양을 부를 거란다. 못 들어 봤지만 아름답다더구나.
 
-121. KAIO: Que beleza, mãe. Queria poder estar aí, ouvindo as duas rezando, cada uma com a sua melodia. Se pudesse, eu levava um bolo de laranja pra todas.
+123. KAIO: Que beleza, mãe. Queria poder estar aí, ouvindo as duas rezando, cada uma com a sua melodia. Se pudesse, eu levava um bolo de laranja pra todas.
      카이우: 정말 좋네요, 엄마. 거기서 두 분이 각자의 선율로 기도하시는 걸 듣고 싶어요. 가능하면 오렌지 케이크를 모두에게 가져다 드릴 텐데요.
 
-122. NEIDE: Você não precisa levar bolo, só precisa voltar inteiro. E o Azulão perdeu de novo, você viu? Um a zero, aos quarenta e cinco do segundo tempo. Esse time me mata, eu acho que vou ter que fazer uma promessa.
+124. NEIDE: Você não precisa levar bolo, só precisa voltar inteiro. E o Azulão perdeu de novo, você viu? Um a zero, aos quarenta e cinco do segundo tempo. Esse time me mata, eu acho que vou ter que fazer uma promessa.
      네이지: 케이크는 필요 없고 온전히 돌아오기만 하면 된다. 아줄랑이 또 졌는데 봤니? 후반 45분에 1대 0이야. 이 팀 때문에 내가 죽겠다, 서원이라도 해야겠어.
 
-123. KAIO: Mãe, a senhora quer fazer promessa por causa de time? Prometa uma coisa melhor, prometa que vai dormir cedo. Eu ligo amanhã, se Deus quiser, e a senhora me conta a música da Dona Lourdes.
+125. KAIO: Mãe, a senhora quer fazer promessa por causa de time? Prometa uma coisa melhor, prometa que vai dormir cedo. Eu ligo amanhã, se Deus quiser, e a senhora me conta a música da Dona Lourdes.
      카이우: 엄마, 팀 때문에 서원을 하신다고요? 더 좋은 걸 서원하세요, 일찍 주무시겠다고요. 내일 하느님이 허락하시면 전화드릴게요, 로우르지스 부인의 노래를 들려주세요.
 
-124. NEIDE: Tá bom, eu durmo. Mas me promete que não vai ficar na linha de frente de nada. Eu sou velha, mas não sou boba, filho. Sei que o seu trabalho tem mais do que comércio.
+126. NEIDE: Tá bom, eu durmo. Mas me promete que não vai ficar na linha de frente de nada. Eu sou velha, mas não sou boba, filho. Sei que o seu trabalho tem mais do que comércio.
      네이지: 알았다, 자마. 하지만 아무 일에서도 최전선에 서지 않겠다고 약속해라. 나는 늙었지만 바보는 아니란다, 아들아. 네 일이 무역 이상이라는 걸 안다.
 
-125. KAIO: Mãe... eu prometo que faço o possível pra voltar e pra comer o seu feijão no domingo. E sobre o resto, eu te explico um dia, com calma, na sua cozinha, com café.
+127. KAIO: Mãe... eu prometo que faço o possível pra voltar e pra comer o seu feijão no domingo. E sobre o resto, eu te explico um dia, com calma, na sua cozinha, com café.
      카이우: 엄마... 돌아가서 일요일에 엄마의 콩 요리를 먹도록 최선을 다하겠다고 약속해요. 나머지는 언젠가 엄마 부엌에서 커피와 함께 차근차근 설명드릴게요.
 
-126. NEIDE: Fechado. Agora vai dormir, que você está com a voz de quem não dorme faz dias. Te amo, meu filho, e deus te proteja, e proteja também esse povo aí que está te dando comida.
+128. NEIDE: Fechado. Agora vai dormir, que você está com a voz de quem não dorme faz dias. Te amo, meu filho, e deus te proteja, e proteja também esse povo aí que está te dando comida.
      네이지: 좋다. 이제 자라, 며칠째 못 잔 사람 목소리구나. 사랑한다, 아들아, 하느님이 너를, 그리고 네게 밥을 주는 그곳 사람들도 지켜 주시길.
 
 ### 장면 9 — 타피라이 선착장, 이른 아침 (예정보다 이른 군 헬리콥터 도착)
-127. BIRA: Kaio, acorda, pelo amor de Deus. Tem um barulho no céu que eu nunca ouvi daqui. É de helicóptero, e está descendo na clareira do campo de futebol da vila, a menos de duzentos metros.
+129. BIRA: Kaio, acorda, pelo amor de Deus. Tem um barulho no céu que eu nunca ouvi daqui. É de helicóptero, e está descendo na clareira do campo de futebol da vila, a menos de duzentos metros.
      비라: 카이우 씨, 일어나요, 제발요. 이 마을에서 한 번도 들어 본 적 없는 하늘 소리가 나요. 헬리콥터인데 마을 축구장 공터에 내려오고 있어요, 이백 미터도 안 돼요.
 
-128. KAIO: Já? Era pra ser só amanhã no fim do dia. Eles anteciparam a chegada, ou vieram preparar o terreno. Quantas pessoas estão descendo?
+130. KAIO: Já? Era pra ser só amanhã no fim do dia. Eles anteciparam a chegada, ou vieram preparar o terreno. Quantas pessoas estão descendo?
      카이우: 벌써요? 내일 해 질 녘이어야 했는데. 도착을 앞당겼거나 지형을 준비하러 온 거예요. 몇 명이 내리고 있어요?
 
-129. BIRA: Quatro, de farda verde, e um quinto de roupa civil que eu não vi direito, mas parece o homem do boné de Ciudad del Este. Ele está apontando pra casa da minha avó.
+131. BIRA: Quatro, de farda verde, e um quinto de roupa civil que eu não vi direito, mas parece o homem do boné de Ciudad del Este. Ele está apontando pra casa da minha avó.
      비라: 네 명, 초록 군복이고 다섯 번째는 사복인데 제대로 못 봤지만 시우다드 델 에스테의 모자 쓴 남자 같아요. 할머니 집을 가리키고 있어요.
 
-130. TADEU: [pelo rádio] Kaio, aqui é o Tadeu. Eu estou na posição, a trezentos metros, com a câmera ligada. Eu vejo os cinco. Um deles está carregando uma caixa grande e metálica. Não parece comida.
+132. TADEU: [pelo rádio] Kaio, aqui é o Tadeu. Eu estou na posição, a trezentos metros, com a câmera ligada. Eu vejo os cinco. Um deles está carregando uma caixa grande e metálica. Não parece comida.
      타데우: [무전으로] 카이우, 타데우야. 삼백 미터 거리 위치에서 카메라를 켜고 있어. 다섯 명 보여. 한 명이 크고 금속으로 된 상자를 들었어. 음식은 아닌 것 같아.
 
-131. KAIO: Grava tudo, Tadeu, rosto, farda, número de série, o que der. Bira, a sua avó já sabe? A gente não pode deixar que ela fique sozinha com eles.
+133. KAIO: Grava tudo, Tadeu, rosto, farda, número de série, o que der. Bira, a sua avó já sabe? A gente não pode deixar que ela fique sozinha com eles.
      카이우: 전부 녹화해, 타데우, 얼굴, 군복, 일련번호, 가능한 건 다. 비라, 할머니는 이미 아세요? 할머니가 저들과 단둘이 있게 둘 순 없어요.
 
-132. BIRA: Ela já saiu pro terreiro, de pé, com o bastão de comando que ela só usa nos dias importantes. Ela está esperando os homens com as costas retas, como quando ela fala com o povo.
+134. BIRA: Ela já saiu pro terreiro, de pé, com o bastão de comando que ela só usa nos dias importantes. Ela está esperando os homens com as costas retas, como quando ela fala com o povo.
      비라: 벌써 마당에 나가셨어요, 서서, 중요한 날에만 쓰시는 지휘봉을 들고요. 사람들에게 말할 때처럼 등을 곧게 펴고 그들을 기다리고 계세요.
 
-133. KAIO: Então a gente vai até lá agora, com calma, sem correr, e a gente se apresenta como parte da comunidade, não como visitante. Se alguém perguntar, eu sou um consultor de comércio. Fica do meu lado.
+135. KAIO: Então a gente vai até lá agora, com calma, sem correr, e a gente se apresenta como parte da comunidade, não como visitante. Se alguém perguntar, eu sou um consultor de comércio. Fica do meu lado.
      카이우: 그럼 지금 침착하게 뛰지 않고 그리로 가요, 방문객이 아니라 공동체의 일원으로 소개해요. 누가 물으면 저는 무역 컨설턴트예요. 제 옆에 있어요.
 
-134. HELENA: [pelo rádio] Kaio, aqui é a Helena, eu estou ouvindo tudo. Não se identifica como ABIN em nenhuma hipótese. Se pedirem documento, mostra o passaporte de consultor que o Tadeu te deu, e fala o mínimo possível.
+136. HELENA: [pelo rádio] Kaio, aqui é a Helena, eu estou ouvindo tudo. Não se identifica como ABIN em nenhuma hipótese. Se pedirem documento, mostra o passaporte de consultor que o Tadeu te deu, e fala o mínimo possível.
      엘레나: [무전으로] 카이우, 엘레나예요, 다 듣고 있어요. 어떤 경우에도 ABIN이라고 밝히지 마요. 서류를 요구하면 타데우가 준 컨설턴트 여권을 보이고 말은 최소한만 해요.
 
-135. KAIO: Entendido, chefe. A senhora também fica ligada, porque eu tenho a sensação de que a conversa com a Dona Iracema vai ser o capítulo mais importante dessa história até agora.
+137. KAIO: Entendido, chefe. A senhora também fica ligada, porque eu tenho a sensação de que a conversa com a Dona Iracema vai ser o capítulo mais importante dessa história até agora.
      카이우: 알겠습니다, 팀장님. 팀장님도 계속 연결해 두세요, 이라세마 어르신과의 대화가 지금까지 이 이야기에서 가장 중요한 장이 될 것 같은 느낌이 들어요.
 
-136. IRACEMA: Bom dia, senhores. Vocês chegaram cedo, e sem avisar, o que na minha casa é falta de educação. Mas eu sou uma anfitriã, e a anfitriã escuta antes de julgar. Digam o que vieram fazer.
+138. IRACEMA: Bom dia, senhores. Vocês chegaram cedo, e sem avisar, o que na minha casa é falta de educação. Mas eu sou uma anfitriã, e a anfitriã escuta antes de julgar. Digam o que vieram fazer.
      이라세마: 안녕하세요, 여러분. 일찍, 그것도 알리지 않고 오셨군요, 우리 집에서는 무례한 일이에요. 하지만 나는 안주인이고 안주인은 판단하기 전에 먼저 들어요. 무슨 일로 왔는지 말해 보세요.
 
-137. BIRA: Eu estou aqui, vó, e o Kaio também. A gente vai ficar do seu lado até o fim da conversa. Seja o que for que eles disserem, a gente já guardou cada palavra.
+139. BIRA: Eu estou aqui, vó, e o Kaio também. A gente vai ficar do seu lado até o fim da conversa. Seja o que for que eles disserem, a gente já guardou cada palavra.
      비라: 저 여기 있어요, 할머니, 카이우 씨도요. 대화가 끝날 때까지 곁에 있을게요. 저들이 뭐라고 하든 우리는 한 마디도 빠짐없이 기록해 두었어요.
 
-138. KAIO: E a linha vermelha de vocês, Dona Iracema, é mais velha do que qualquer ordem que eles trouxerem hoje. Eu acho que o dia de amanhã começou um dia antes, mas o fim dessa história ainda não foi escrito.
+140. KAIO: E a linha vermelha de vocês, Dona Iracema, é mais velha do que qualquer ordem que eles trouxerem hoje. Eu acho que o dia de amanhã começou um dia antes, mas o fim dessa história ainda não foi escrito.
      카이우: 그리고 어르신들의 붉은 선은 저들이 오늘 가져온 어떤 명령보다 오래됐습니다. 내일의 일이 하루 일찍 시작됐다고 생각하지만 이 이야기의 끝은 아직 쓰이지 않았습니다.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 아라가웅이 엘레나에게 48시간 내 철수 제안과 "내일 해 질 녘 순찰대가 미확인 선박에 발포"를 미리 말함. 암호 해독 결과 공격 시각 내일 18시 40분, 좌표는 굽이 여울 상류 200미터, 공동체 붉은 선 위, 암호어 "Maré". 이라세마의 천 지도(우쿠룸·제니파푸로 그린 붉은 선)와 파란 공책(25년분 통행 기록)·녹음 테이프 보관소. 파란 공책 최근분 복사본을 카드에 담아 레티시아 선착장 나무 틈에 데드드롭(경찰 개입으로 회수는 취소, 통은 그대로 남음). 밝은 셔츠 남자의 반복 출현. 마를레니 검사 가동 준비.
-- 다음 화로 이어지는 끈: 예정보다 하루 일찍 군 헬리콥터(군인 4명 + 사복 1명, 금속 상자)가 타피라이에 착륙, 이라세마와 대면. 레티시아 나무 속 통 회수 문제. 비라와 지원자 열두 명의 기록 임무. 엘레나는 마를레니 검사에게 법원 명령 준비 요청 예정.
+- 복선: 아라가웅이 엘레나에게 48시간 내 철수 제안과 "내일 해 질 녘 순찰대가 미확인 선박에 발포"를 미리 말함. 암호 해독 결과 공격 시각 내일 18시 40분, 좌표는 굽이 여울 상류 200미터, 공동체 붉은 선 위, 암호어 "Maré". 이라세마의 천 지도(우쿠룸·제니파푸로 그린 붉은 선)와 파란 공책(25년분 통행 기록)·녹음 테이프 보관소. 파란 공책 최근분 복사본을 담은 메모리 카드를 레티시아 보행로에서 카이우가 타데우에게 브러시 패스로 건네려 했으나 밝은 셔츠 남자 때문에 인수 취소, 카드는 타데우가 계속 보관. 밝은 셔츠 남자의 반복 출현. 마를레니 검사 가동 준비.
+- 다음 화로 이어지는 끈: 예정보다 하루 일찍 군 헬리콥터(군인 4명 + 사복 1명, 금속 상자)가 타피라이에 착륙, 이라세마와 대면. 카드를 지닌 타데우의 보안 문제. 비라와 지원자 열두 명의 기록 임무. 엘레나는 마를레니 검사에게 법원 명령 준비 요청 예정.

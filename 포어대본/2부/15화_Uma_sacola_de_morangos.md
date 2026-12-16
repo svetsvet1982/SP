@@ -265,8 +265,8 @@
 076. HELENA: E o beneficiário final? Eu quero saber se a Imobiliária Cinco Rios responde para alguém, mesmo que por trás de duas ou três camadas. Sem isso, a gente só tem um cartão de papel e uma testemunha com medo.
      엘레나: 그리고 최종 수익자는요? 두세 겹 뒤에 있더라도 싱쿠 히우스가 누구에게 응답하는지 알고 싶어요. 그게 없으면 종이 카드 한 장과 겁먹은 증인뿐이에요.
 
-077. TADEU: Eu achei um pagamento de cento e vinte mil reais, feito há três meses, que sai da conta da imobiliária para a conta de uma casa de câmbio no Pará. O nome dela é Câmbio Rio Dourado, e o titular é o Wanderlei Gomes.
-     타데우: 3개월 전, 임대 회사 계좌에서 파라의 환전소 계좌로 나간 12만 헤알 지급을 찾았어요. 이름은 캉비우 히우 도우라두고 명의자는 반덜레이 고미스예요.
+077. TADEU: Eu achei um pagamento de cento e vinte mil reais, feito há três meses, que sai da conta da imobiliária para a conta de uma casa de câmbio no Pará. O nome dela é Câmbio Gomes e Filhos, e o titular é o Wanderlei Gomes.
+     타데우: 3개월 전, 임대 회사 계좌에서 파라의 환전소 계좌로 나간 12만 헤알 지급을 찾았어요. 이름은 고메스 이 필류스 환전소이고 명의자는 반덜레이 고미스예요.
 
 078. KAIO: Aí está o fio. Ele recebe dinheiro sujo, passa por casa de câmbio, vira ouro ou aluguel, e volta como cachê de modelo ou campanha de publicidade. É o ciclo completo e o Rodrigo é só a ponta visível.
      카이우: 바로 그 실이네요. 더러운 돈을 받아 환전소를 거쳐 금이나 임대료가 되고 모델 출연료나 광고비로 돌아와요. 완전한 순환이고 호드리구는 보이는 끝일 뿐이에요.
@@ -277,8 +277,8 @@
 080. TADEU: Um aposentado de Osasco, setenta e quatro anos, que aparece como sócio de seis imobiliárias e provavelmente não sabe nem onde fica nenhuma delas. Eu já pedi o endereço da casa dele para a Simone mandar alguém conversar.
      타데우: 오사스쿠의 74세 은퇴자인데 부동산 회사 여섯 곳의 공동 사업주로 나오고 아마 어디 있는지도 모를 거예요. 시모니에게 집 주소를 달라고 해서 누굴 보내 얘기하게 할게요.
 
-081. HELENA: Não vamos tapar o sol com a peneira: ainda é indício, e não prova. Mas é um indício forte o suficiente para a Simone pedir ao juiz a quebra de sigilo da Imobiliária Cinco Rios e da Câmbio Rio Dourado.
-     엘레나: 뻔한 걸 가리지는 말죠. 아직 정황이지 증거는 아니에요. 하지만 시모니가 판사에게 싱쿠 히우스와 캉비우 히우 도우라두의 비밀 해제를 청구하기엔 충분히 강한 정황이에요.
+081. HELENA: Não vamos tapar o sol com a peneira: ainda é indício, e não prova. Mas é um indício forte o suficiente para a Simone pedir ao juiz a quebra de sigilo da Imobiliária Cinco Rios e da Câmbio Gomes e Filhos.
+     엘레나: 뻔한 걸 가리지는 말죠. 아직 정황이지 증거는 아니에요. 하지만 시모니가 판사에게 싱쿠 히우스와 고메스 이 필류스 환전소의 비밀 해제를 청구하기엔 충분히 강한 정황이에요.
 
 082. TADEU: Falando em juiz, eu tenho uma piada pronta: o que a imobiliária fantasma e um político têm em comum? Os dois aparecem no papel, cobram pelo aluguel e nunca moram de verdade no lugar onde dizem morar.
      타데우: 판사 얘기가 나왔으니 준비된 농담이 있어요. 유령 임대 회사와 정치인의 공통점은? 둘 다 서류엔 나타나고 임대료를 받고 자기가 산다는 곳에 실제로는 안 살아요.
@@ -434,5 +434,5 @@
      카이우: 실수가 아니라 직감이었어요. 이제 그 직감을 계획으로 바꿔요. 작은 가방으로 가고 타데우가 손잡이 솔기에 추적기를 숨기고, 우리가 근처에 있다는 걸 아무도 알 필요가 없어요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 시장에서 확보한 지급 목록(임모빌리아리아 싱쿠 히우스, 캉비우 히우 도우라두, 반덜레이), 레일라니의 마지막 신호(산타렝), 에스트렐라 두 타파조스 호와 베투 선장, 호드리구가 비앙카를 파라로 부름(함정 가능성), 비앙카의 증인 서명 예정.
+- 복선: 시장에서 확보한 지급 목록(임모빌리아리아 싱쿠 히우스, 고메스 이 필류스 환전소, 반덜레이), 레일라니의 마지막 신호(산타렝), 에스트렐라 두 타파조스 호와 베투 선장, 호드리구가 비앙카를 파라로 부름(함정 가능성), 비앙카의 증인 서명 예정.
 - 다음 화로 이어지는 끈: 16화 레일라니 보호·증인 확보 작전, 비앙카가 파라행 비행기에 오르고 카이우와 시모니, 베투가 뒤를 쫓는다.
