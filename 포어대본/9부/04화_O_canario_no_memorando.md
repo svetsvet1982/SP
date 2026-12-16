@@ -1,7 +1,7 @@
 # 9부 4화 — O canário no memorando (메모 속의 카나리아)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아 ABIN 본부 4층 회의실·기술실·구내식당·1층 카페, 카이우의 아파트, 전화 속 리우 · 시점/날짜: 현재, 가을, 화요일 아침부터 금요일 밤까지
+> - 무대: 브라질리아 ABIN 본부 4층 회의실·기술실·구내식당·1층 카페, 카이우의 아파트, 전화 속 리우 · 시점/날짜: 1화 다음 주 화요일(거점 붕괴 8일째) 아침부터 금요일 밤까지
 > - 등장인물: KAIO, HELENA, TADEU, JÚLIA(신입, 6부), ORESTES, MARISA(엘레나의 비서, 단역), NEIDE(전화), LUÍZA, FAUSTO(마지막 장면)
 > - 난이도: B1~B2 · 첩보 기술: 디지털 흔적 지우기(limpeza de rastros digitais) — 문서의 메타데이터·수정 이력·임시 파일·프린터 기록을 지우되 지운 기록은 남겨, 우리 쪽 흔적이 새 단서가 되지 않게 하는 방법 · 일상 대화 장면: 장면 3(구내식당 점심, 정치 농담·구어체 리듬), 장면 6(네이지 부인 전화, 축구·종교)
 > - 말투·방언 포인트: 타데우는 페르남부쿠("oxente", "visse?", "arretado"), 엘레나는 미나스("uai", "trem", "nó"), 카이우와 네이지는 리우(chiado 약하게, "caraca", "pô"). 줄리아는 표준 PT-BR.
@@ -28,8 +28,8 @@
 ## 대본
 
 ### 장면 1 — 브라질리아, ABIN 본부 4층 회의실, 화요일 아침 (엘레나가 유출 사건을 정리하고 조용한 함정 작전을 허락한다)
-001. HELENA: Bom dia. Antes de qualquer coisa, quero lembrar onde a gente está: faz nove dias que a casa segura caiu, e até agora ninguém soube me explicar como a notícia chegou aos ouvidos errados.
-     엘레나: 좋은 아침. 무엇보다 먼저 우리가 어디쯤 와 있는지 짚겠어. 안가가 무너진 지 아흐레인데, 그 소식이 어떻게 엉뚱한 귀에 들어갔는지 아직 아무도 나한테 설명을 못 했어.
+001. HELENA: Bom dia. Antes de qualquer coisa, quero lembrar onde a gente está: faz oito dias que a casa segura caiu, e até agora ninguém soube me explicar como a notícia chegou aos ouvidos errados.
+     엘레나: 좋은 아침. 무엇보다 먼저 우리가 어디쯤 와 있는지 짚겠어. 안가가 무너진 지 여드레인데, 그 소식이 어떻게 엉뚱한 귀에 들어갔는지 아직 아무도 나한테 설명을 못 했어.
 
 002. KAIO: Bom dia, chefe. A gente sabe só que pouca gente conhecia o endereço, e todo mundo que conhecia trabalha neste andar, então a pergunta que não quer calar é quem foi capaz de dar com a língua nos dentes.
      카이우: 좋은 아침입니다, 팀장님. 주소를 아는 사람이 몇 안 됐고 그 사람들이 전부 이 층에서 일한다는 것까지만 압니다. 그러니 풀리지 않는 질문은 누가 입을 나불댔느냐죠.
@@ -37,11 +37,11 @@
 003. HELENA: Exatamente, e é por isso que eu não quero ninguém tendo que pisar em ovos. Nó, quando a equipe fica com medo de conversar, o trabalho inteiro vira um trem devagar e desconfiado.
      엘레나: 바로 그거야. 그래서 아무도 눈치만 보고 있게 하고 싶지 않아. 아이고, 팀이 대화하는 걸 무서워하기 시작하면 일 전체가 느리고 의심 많은 기차가 돼 버려.
 
-004. TADEU: Oxente, chefe, mas a Corregedoria vai chegar na semana que vem e vai fazer todo mundo pisar em ovos mesmo, visse? O doutor Fausto tem fama de entrar numa sala e deixar todo mundo com a boca seca.
-     타데우: 아이고, 팀장님, 그래도 감찰부는 다음 주에 오고, 그럼 다들 정말 조심조심할 거예요, 아시죠? 파우스투 박사는 방에 들어서면 모두의 입을 바짝 마르게 만든다고 소문났잖아요.
+004. TADEU: Oxente, chefe, mas a Corregedoria já está de olho na gente desde a semana passada e vai fazer todo mundo pisar em ovos mesmo, visse? O doutor Fausto tem fama de entrar numa sala e deixar todo mundo com a boca seca.
+     타데우: 아이고, 팀장님, 그래도 감찰부는 벌써 지난주부터 지켜보고 있고, 그럼 다들 정말 조심조심할 거예요, 아시죠? 파우스투 박사는 방에 들어서면 모두의 입을 바짝 마르게 만든다고 소문났잖아요.
 
-005. HELENA: Por isso mesmo eu chamei vocês dois antes dele. Se existe um jeito de limpar o nosso próprio quintal sem acusar ninguém de cara, eu quero tentar antes que a Corregedoria transforme este andar num tribunal.
-     엘레나: 그래서 그 사람보다 먼저 둘을 부른 거야. 아무도 대놓고 의심하지 않고 우리 마당을 우리 손으로 치울 방법이 있다면, 감찰부가 이 층을 법정으로 만들기 전에 시도해 보고 싶어.
+005. HELENA: Por isso mesmo eu chamei vocês dois antes dele. Se existe um jeito de limpar o nosso próprio quintal sem acusar ninguém de cara, eu quero tentar antes que a Corregedoria transforme este andar num tribunal. E isso é um teste diferente: o da semana passada, com quatro versões, A a D, para os quatro nomes da lista, foi a primeira prova individual. Este agora é um teste por grupos, Alfa, Beta e Gama, montado a partir do que aquele primeiro nos mostrou.
+     엘레나: 그래서 그 사람보다 먼저 둘을 부른 거야. 아무도 대놓고 의심하지 않고 우리 마당을 우리 손으로 치울 방법이 있다면, 감찰부가 이 층을 법정으로 만들기 전에 시도해 보고 싶어. 그리고 이건 다른 시험이야. 지난주의 A~D 네 버전으로 명단의 네 사람에게 한 건 1차 개인 시험이었고, 이번은 그 결과를 토대로 알파·베타·감마 세 그룹으로 하는 그룹 시험이야.
 
 006. KAIO: O Tadeu e eu pensamos numa coisa antiga, mas que funciona bem quando ninguém desconfia: escrever um memorando falso e entregar versões levemente diferentes pra grupos diferentes.
      카이우: 타데우하고 제가 오래된 방식이지만 아무도 의심하지 않을 때는 잘 먹히는 걸 생각했습니다. 가짜 메모를 쓰고, 살짝씩 다른 버전을 서로 다른 그룹에 나눠 주는 겁니다.
@@ -176,8 +176,8 @@
 048. ORESTES: Meu filho, você está com uma cara de quem dormiu em cima de um dossiê. Senta aqui, que o café de hoje está quase decente.
      오레스치스: 얘야, 서류철 위에서 잔 사람 얼굴이다. 여기 앉아라. 오늘 커피는 그럭저럭 괜찮다.
 
-049. KAIO: Obrigado, Orestes. Faz nove dias que eu durmo mal, e ontem sonhei que a casa segura tinha janelas de vidro e todo mundo na rua podia ver o que a gente fazia lá dentro.
-     카이우: 고맙습니다, 오레스치스. 아흐레째 잠을 설치는데, 어젯밤엔 안가가 유리창투성이라서 길 가던 사람들이 안에서 우리가 하는 일을 다 보는 꿈을 꿨어요.
+049. KAIO: Obrigado, Orestes. Faz oito dias que eu durmo mal, e ontem sonhei que a casa segura tinha janelas de vidro e todo mundo na rua podia ver o que a gente fazia lá dentro.
+     카이우: 고맙습니다, 오레스치스. 여드레째 잠을 설치는데, 어젯밤엔 안가가 유리창투성이라서 길 가던 사람들이 안에서 우리가 하는 일을 다 보는 꿈을 꿨어요.
 
 050. ORESTES: Um sonho honesto. Nesta casa, todo mundo acha que está escondido, e o segredo mais bem guardado costuma ser aquele que ninguém lembra de ter contado.
      오레스치스: 정직한 꿈이구나. 이 기관에서는 모두 자기가 숨어 있다고 생각하는데, 제일 잘 지켜진 비밀은 보통 아무도 말한 기억이 없는 비밀이지.

@@ -1,6 +1,6 @@
 # 9부 7화 — A casa rachou (집에 금이 갔다)
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아(아사 노르치의 안전가옥, ABIN 사무실, 카이우의 집), 리우(전화)  · 시점/날짜: 9부 2막 중반, 우기가 시작되는 10월 어느 주
+> - 무대: 브라질리아(아사 노르치의 안전가옥, ABIN 사무실, 카이우의 집), 리우(전화)  · 시점/날짜: 9부 2막 중반, 우기가 시작되는 10월, 런던 첫 출장 뒤의 월요일(1화 거점 붕괴 후 정리 점검 주간)
 > - 등장인물: KAIO, HELENA, TADEU, JÚLIA, ORESTES, FAUSTO, NEIDE(전화), LUÍZA
 > - 난이도: B1~B2 · 첩보 기술: 안전가옥 운용(operação de casa segura) — 출입자·열쇠·주소를 아는 사람의 명단을 나누고, 코드를 주기적으로 바꾸고, 위장 설정과 사고 후 격리 기간을 정해 집을 관리하는 방법 · 일상 대화 장면: 4번(네이지와의 전화, 구어체 리듬/축구), 8번(루이자와 저녁, 유머/정치)
 > - 말투·방언 포인트: 카이우=리우 말투(caraca, pô, tá ligado), 엘레나=미나스(uai, trem, nó), 타데우=페르남부쿠(oxente, visse?, arretado), 네이지=리우 어머니 말투, 파우스투=차갑고 정확한 표준어
@@ -28,8 +28,8 @@
 
 ### 장면 1 — 아사 노르치, 안전가옥 앞 — 이른 아침 (카이우와 줄리아가 가옥 문에 남은 흔적을 발견한다)
 
-001. KAIO: Júlia, antes de entrar, para um segundo e olha o batente da porta. Tá vendo esse arranhão novinho em volta da fechadura? Ontem à noite ele não estava aí, tá ligado?
-     카이우: 줄리아, 들어가기 전에 잠깐 멈추고 문틀을 봐. 자물쇠 주변에 새로 난 이 긁힌 자국 보여? 어젯밤엔 없었어, 알겠지?
+001. KAIO: Júlia, a gente volta à Casa de Vidro para o levantamento de pós-queda, que é só a continuação do que a gente começou naquela segunda em que a casa ficou calada. Antes de entrar, para um segundo e olha o batente da porta. Tá vendo esse arranhão novinho em volta da fechadura? Ontem à noite ele não estava aí, tá ligado?
+     카이우: 줄리아, 우리는 사후 점검을 하러 유리 집에 돌아온 거야. 집이 입을 닫았던 그 월요일에 시작한 일의 후속 정리지. 들어가기 전에 잠깐 멈추고 문틀을 봐. 자물쇠 주변에 새로 난 이 긁힌 자국 보여? 어젯밤엔 없었어, 알겠지?
 
 002. JÚLIA: Estou vendo, sim. Parece que alguém usou uma chave de plástico, dessas que imitam a original, só que a pessoa deve ter feito isso com pressa.
      줄리아: 보여요. 누가 플라스틱 모조 열쇠를 쓴 것 같은데, 서두른 모양이에요.
@@ -152,8 +152,8 @@
 040. KAIO: Outra pessoa quem? A corregedoria já foi acionada? Porque se foi, eu preferia saber agora, e não pelo corredor.
      카이우: 다른 사람이라니 누구요? 감찰이 이미 가동됐나요? 그렇다면 복도에서가 아니라 지금 알고 싶습니다.
 
-041. HELENA: Foi acionada pelo gabinete, não por mim. Vai chegar um doutor Fausto Brandão amanhã de manhã, e eu já aviso: ele tem fama de ser educado e implacável ao mesmo tempo.
-     엘레나: 청에서 가동시켰지, 내가 아니야. 내일 아침에 파우스투 브란당 박사가 올 거야. 미리 말해 두는데, 정중하면서도 가차 없다는 평판이야.
+041. HELENA: Foi acionada pelo gabinete, não por mim. O doutor Fausto Brandão volta amanhã de manhã para uma nova rodada, e eu já aviso: ele tem fama de ser educado e implacável ao mesmo tempo.
+     엘레나: 청에서 가동시켰지, 내가 아니야. 내일 아침에 파우스투 브란당 박사가 새 면담 라운드를 하러 돌아와. 미리 말해 두는데, 정중하면서도 가차 없다는 평판이야.
 
 042. TADEU: Nó, então a gente vai ser investigado dentro da própria casa. Eu não sei você, Kaio, mas isso me dá uma coceira no estômago.
      타데우: 맙소사, 그럼 우리 집안에서 우리가 조사받는 거네. 카이우는 어떤지 몰라도 난 속이 근질거려.

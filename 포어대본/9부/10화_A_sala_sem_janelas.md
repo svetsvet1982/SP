@@ -1,7 +1,7 @@
 # 9부 10화 — A sala sem janelas (창문 없는 방)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아, ABIN 별관 3층 사무실과 내부 감찰 면담실 · 시점/날짜: 런던에서 돌아온 이튿날 새벽부터 밤까지
+> - 무대: 브라질리아, ABIN 별관 3층 사무실과 내부 감찰 면담실 · 시점/날짜: 런던에서 돌아온 이튿날(월요일) 새벽부터 밤까지
 > - 등장인물: 카이우, 엘레나, 타데우, 줄리아, 파우스투 브랑당(내부 감찰·심문관), 오레스치스, 네이지(전화), 루이자(전화)
 > - 난이도: B1~B2 · 첩보 기술: 정보원 관리(manejo de fonte) — 관계를 식히지 않고, 필요한 만큼만 알려 주고, 암호명으로만 기록하고, 받은 정보를 시간 안에 보고하는 방법 · 일상 대화 장면: 장면 2, 어머니와의 전화(축구·종교·음식)
 > - 말투·방언 포인트: 파우스투는 격식 있고 느린 표준어, 엘레나는 미나스 억양("uai", "trem"), 타데우는 페르남부쿠("oxente", "visse?"), 카이우는 카리오카 구어체. 심문은 대사와 심리로만 진행된다.
@@ -82,8 +82,8 @@
 018. KAIO: Eu aprendi isso com o Orestes. Ele sempre dizia que fonte é gente, não planilha. Mas eu confesso que a minha cabeça está lá na casa, olhando aquela porta aberta e aquele silêncio, e a sala sem janela me dá um aperto no peito.
      카이우: 그건 오레스치스 선배에게 배웠어요. 정보원은 표가 아니라 사람이라고 늘 말씀하셨죠. 하지만 솔직히 제 머리는 아직 그 집에서 열려 있던 문과 적막을 보고 있고, 창 없는 방 생각에 가슴이 조여요.
 
-019. HELENA: Eu sei, e por isso a porta fica destrancada e você pode pedir água e uma pausa. Agora acaba o café, repete comigo a linha do tempo, do meio-dia de terça até a madrugada, e depois a gente fala de novo do Seu Raimundo.
-     엘레나: 알아, 그래서 문은 잠기지 않고 물과 휴식을 요청할 수 있어. 이제 커피를 마시고 나와 함께 화요일 정오부터 새벽까지 시간표를 되짚어, 그다음 하이문두 씨 얘기를 다시 하자.
+019. HELENA: Eu sei, e por isso a porta fica destrancada e você pode pedir água e uma pausa. Agora acaba o café, repete comigo a linha do tempo, do meio-dia de domingo até a madrugada, e depois a gente fala de novo do Seu Raimundo.
+     엘레나: 알아, 그래서 문은 잠기지 않고 물과 휴식을 요청할 수 있어. 이제 커피를 마시고 나와 함께 일요일 정오부터 새벽까지 시간표를 되짚어, 그다음 하이문두 씨 얘기를 다시 하자.
 
 ### 장면 2 — ABIN 별관 복도, 오전 7시 (카이우가 어머니의 전화를 받는다)
 
@@ -140,8 +140,8 @@
 036. KAIO: O senhor tem o dia todo, eu entendo. Eu também não tenho nenhum compromisso mais importante do que esclarecer o que aconteceu na casa.
      카이우: 하루 종일 있으시겠죠, 이해합니다. 저도 그 집에서 일어난 일을 해명하는 것보다 중요한 일정은 없습니다.
 
-037. FAUSTO: Ótimo. Vamos pôr as cartas na mesa desde o começo: a casa segura de vocês, que na sua equipe chamam de "casa de vidro", foi violada na madrugada de quarta-feira. Dois computadores sumiram e um cofre foi aberto sem arrombamento.
-     파우스투: 좋습니다. 처음부터 카드를 테이블에 올리죠. 당신 팀이 "유리 집"이라 부르는 거점이 수요일 새벽에 침입당했습니다. 컴퓨터 두 대가 사라졌고 금고는 부수지 않고 열렸어요.
+037. FAUSTO: Ótimo. Vamos pôr as cartas na mesa desde o começo: a casa segura de vocês, que na sua equipe chamam de "casa de vidro", foi violada na madrugada de segunda-feira. Dois computadores sumiram e um cofre foi aberto sem arrombamento.
+     파우스투: 좋습니다. 처음부터 카드를 테이블에 올리죠. 당신 팀이 "유리 집"이라 부르는 거점이 월요일 새벽에 침입당했습니다. 컴퓨터 두 대가 사라졌고 금고는 부수지 않고 열렸어요.
 
 038. KAIO: Sem arrombamento, é isso que me deixa mais preocupado. Quem abriu o cofre tinha a combinação, ou então a chave e o código do alarme.
      카이우: 부수지 않았다는 점이 제일 걱정입니다. 금고를 연 사람은 조합을 알았거나, 아니면 열쇠와 경보 코드를 알았다는 뜻이죠.
@@ -154,8 +154,8 @@
 
 ### 장면 4 — 감찰 면담실, 오전 10시 반 (시간표를 하나씩 따라가며 모순을 찾는다)
 
-041. FAUSTO: Então comecemos pela terça-feira. Onde o senhor estava ao meio-dia, e com quem?
-     파우스투: 그럼 화요일부터 시작합시다. 정오에 어디에 계셨고 누구와 함께였습니까?
+041. FAUSTO: Então comecemos pelo domingo. Onde o senhor estava ao meio-dia, e com quem?
+     파우스투: 그럼 일요일부터 시작합시다. 정오에 어디에 계셨고 누구와 함께였습니까?
 
 042. KAIO: Eu estava saindo do hotel, perto da Asa Sul, depois do almoço com o Tadeu Barros. Pagamos no cartão, então existe recibo, e o garçom me conhece.
      카이우: 아사 술 근처 호텔을 나서던 참이었고, 타데우 바호스와 점심을 먹은 뒤였습니다. 카드로 계산해서 영수증이 있고, 종업원이 저를 압니다.
@@ -339,8 +339,8 @@
 
 ### 장면 8 — 감찰 면담실, 오후 6시 (명단이 제시된다)
 
-100. FAUSTO: Retomando. Eu fiz uma lista simples. Na terça-feira, apenas cinco pessoas conheciam o endereço exato da casa de vidro e a combinação do alarme. O senhor sabe quem são?
-     파우스투: 재개하겠습니다. 간단한 명단을 만들었습니다. 화요일에 유리 집의 정확한 주소와 경보 조합을 아는 사람은 다섯 명뿐이었습니다. 누구인지 아십니까?
+100. FAUSTO: Retomando. Eu fiz uma lista simples. No domingo, apenas cinco pessoas conheciam o endereço exato da casa de vidro e a combinação do alarme. O senhor sabe quem são?
+     파우스투: 재개하겠습니다. 간단한 명단을 만들었습니다. 일요일에 유리 집의 정확한 주소와 경보 조합을 아는 사람은 다섯 명뿐이었습니다. 누구인지 아십니까?
 
 101. KAIO: Eu imagino. A dona Helena, o Tadeu, eu, a Júlia desde a semana passada e mais uma pessoa que aprovou o aluguel. Isso dá cinco, se a conta for essa.
      카이우: 짐작합니다. 엘레나 상관님, 타데우, 저, 지난주부터 줄리아, 그리고 임대를 승인한 사람 한 명. 그 계산이 맞다면 다섯입니다.

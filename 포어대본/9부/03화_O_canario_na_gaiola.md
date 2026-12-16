@@ -246,8 +246,8 @@
 068. NEIDE: Meu filho, você comeu? O bolo de fubá chegou aí em Brasília ou a Luíza me avisou que o correio ainda tem ele? Eu mandei na segunda e a atendente jurou que chegava na quinta, mas eu não confio nos Correios desde o Natal passado.
      네이지: 아들, 밥 먹었니? 옥수수 케이크가 브라질리아에 도착했니, 아니면 루이자 말로는 우체국이 아직 갖고 있다는 거니? 월요일에 보냈는데 직원이 목요일에 도착한다고 맹세했지만, 지난 크리스마스 이후로 우체국을 못 믿겠어.
 
-069. KAIO: Mãe, a senhora mandou na segunda e hoje é terça, o bolo ainda está em trânsito. A Luíza disse que se o bolo chegar duro, ela vai usar de peso de porta, mas eu defendi a senhora e falei que o seu bolo é macio, mesmo depois de uma semana.
-     카이우: 엄마, 월요일에 보내셨고 오늘이 화요일이라 케이크는 아직 운송 중이에요. 루이자가 케이크가 딱딱하게 오면 문 받침으로 쓰겠다고 했지만 제가 엄마를 변호해서, 엄마 케이크는 일주일 뒤에도 부드럽다고 했어요.
+069. KAIO: Mãe, a senhora mandou na segunda e hoje é quarta, o bolo ainda está em trânsito. A Luíza disse que se o bolo chegar duro, ela vai usar de peso de porta, mas eu defendi a senhora e falei que o seu bolo é macio, mesmo depois de uma semana.
+     카이우: 엄마, 월요일에 보내셨고 오늘이 수요일이라 케이크는 아직 운송 중이에요. 루이자가 케이크가 딱딱하게 오면 문 받침으로 쓰겠다고 했지만 제가 엄마를 변호해서, 엄마 케이크는 일주일 뒤에도 부드럽다고 했어요.
 
 070. NEIDE: Nada de peso de porta! Eu ponho calda de laranja pra manter a umidade, e uma folha de papel manteiga em volta, igual a minha avó fazia. Se o correio não amassar a caixa, o bolo chega melhor do que saiu daqui.
      네이지: 문 받침이라니! 나는 습기를 유지하려고 오렌지 시럽을 넣고 유산지로 싸, 할머니가 그러시던 대로. 우체국이 상자만 안 찌그러뜨리면 케이크는 여기서 나갈 때보다 더 좋게 도착해.
