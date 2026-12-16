@@ -90,7 +90,7 @@
 020. VERA: Passo um: o papel e a impressão. Documento de verdade, impresso por um agente marítimo, tem um tom de papel e uma nitidez de fonte constantes, e a cópia fraudada às vezes tem borda borrada.
      베라: 1단계, 종이와 인쇄예요. 해운 대리점이 찍은 진짜 서류는 종이 색조와 글씨 선명도가 일정한데, 위조 복사본은 가장자리가 번질 때가 있어요.
 
-021. KAIO: Aqui a margem direita está um pouco mais clara que a esquerda, isso não tem nada a ver com um documento original, né?
+021. KAIO: Aqui a margem direita está um pouco mais clara que a esquerda, isso pode não ter nada a ver com um documento original, né?
      카이우: 여기 오른쪽 여백이 왼쪽보다 약간 밝은데, 그건 원본과 전혀 맞지 않죠, 그렇지 않나요?
 
 022. VERA: Pode ser só a copiadora, não vamos meter os pés pelas mãos, é só um indício, que a gente anota e segue. Passo dois: números e datas.
@@ -111,7 +111,7 @@
 027. KAIO: Ligar pro agente parece óbvio demais, doutora, a senhora acha mesmo que um fraudador deixa o telefone certo no papel?
      카이우: 대리점에 전화하는 게 너무 뻔한데요, 박사님. 정말 사기꾼이 서류에 맞는 전화번호를 남긴다고 보세요?
 
-028. VERA: Não, mas a gente liga pro número que está no site oficial do agente, e não pro número do papel, e é aí que a gente tira a prova dos nove.
+028. VERA: Não, mas a gente liga pro número que está no site oficial do agente, e não pro número do papel, e é aí que a gente vai tirar a prova dos nove.
      베라: 아니요. 하지만 서류에 있는 번호가 아니라 대리점 공식 사이트의 번호로 걸어요. 그때 최종 검증이 되죠.
 
 029. KAIO: Genial. Então eu pego o IMO do Estrela Boreal no papel do Leandro e peço pro Tadeu comparar com o registro público do navio, e a gente descobre se ele existe mesmo.
@@ -140,7 +140,7 @@
 036. KAIO: Isso é uma bola fora clássica, Zeca, o rapaz tinha três opções e escolheu a quarta, que nem estava no cardápio.
      카이우: 전형적인 헛발질이에요, 제카. 선택지가 세 개였는데 메뉴에 없던 네 번째를 골랐어요.
 
-037. RAIMUNDA: O comentarista disse agora mesmo que o jogo está por um fio, e eu perguntei ao Zeca o que é isso, e ele disse que é quando o time está pior do que parece.
+037. RAIMUNDA: O comentarista disse agora mesmo que o Azulão pode estar por um fio, e eu perguntei ao Zeca o que é isso, e ele disse que é quando o time está pior do que parece.
      하이문다: 해설자가 방금 경기가 실낱같다고 했는데 제카에게 뭐냐고 물으니 팀이 보이는 것보다 더 나쁜 상태라고 하더라고요.
 
 038. ZECA: Mãe, o comentarista exagera, mas hoje ele tem razão, porque o time do seu Kaio está jogando com onze jogadores e uma novena.
@@ -249,7 +249,7 @@
 071. ROQUE: Humm, isso é erro de digitação do despachante, seu Cássio, ele errou o número, e eu já pedi pra ele corrigir, mas ainda não corrigiu, é uma bola fora, mas sem importância.
      호키: 음, 통관 대행인의 오타예요, 카시우 씨. 번호를 틀렸고 고치라고 했는데 아직 안 고쳤어요. 헛발질이지만 중요하진 않아요.
 
-072. KAIO: Ele respondeu rápido demais, doutora, e quem responde rápido a uma pergunta que não esperava, quase sempre já ensaiou a resposta, então o Cássio acabou de jogar verde pra colher maduro.
+072. KAIO: Ele respondeu rápido demais, doutora, e quem responde rápido a uma pergunta que não esperava, quase sempre já ensaiou a resposta, então o Cássio acabou de jogar verde para colher maduro.
      카이우: 너무 빨리 답했어요, 박사님. 예상 못 한 질문에 빨리 답하는 사람은 대개 답을 연습해 놓은 거죠. 카시우가 방금 떠보기로 진짜 정보를 끌어냈어요.
 
 073. CÁSSIO: Entendi, comandante, erro de despachante acontece, então eu anoto os dois números aqui na ficha e peço que o senhor leve a correção na próxima vez, pode ser?
@@ -305,121 +305,133 @@
 089. KAIO: Agora volta, e se alguém perguntar, você foi tomar café com um amigo de infância que está de passagem, e que quase não vê desde o colégio.
      카이우: 이제 돌아가요. 누가 물으면 지나가는 길인 초등학교 친구와 커피를 마셨다고 해요. 학교 이후 거의 못 본 친구요.
 
+090. CÁSSIO: E se alguém me pegar com a boca na botija, com o celular debaixo da pasta, no meio de uma conversa que eu não devia estar tendo? O que eu respondo nesse caso?
+     카시우: 그런데 누가 폴더 밑에 휴대폰을 숨기고 하면 안 되는 대화를 하는 현장을 딱 잡으면요? 그땐 뭐라고 답하죠?
+
+091. VERA: Você diz que está conferindo um dado do cliente, que é verdade, e que o aparelho serve pra anotar o número IMO, que também é verdade, e a gente mantém a mentira bem pequena.
+     베라: 고객 정보를 확인 중이고, 그건 사실이며, 휴대폰은 IMO 번호를 적는 데 쓴다고 하세요. 그것도 사실이에요. 거짓말은 아주 작게 유지해요.
+
+092. KAIO: Cássio, quando o comandante perguntou do Anselmo, dá pra ler nas entrelinhas que alguém ainda não assinou o que precisava assinar, e que essa pessoa é a mais importante.
+     카이우: 카시우, 선장이 안세우무를 묻는 건 행간으로 읽으면 누군가 서명해야 할 걸 아직 서명하지 않았고 그 사람이 가장 중요하다는 뜻이에요.
+
+093. VERA: Exatamente, e foi você quem soube dar o pontapé inicial disso quando perguntou do IMO, e agora a gente tem que correr atrás da assinatura sem meter os pés pelas mãos, está bem?
+     베라: 맞아요. IMO를 물어서 시작을 끊은 건 당신이고, 이제 우리는 서두르다 일을 망치지 않으면서 서명을 쫓아야 해요, 알겠죠?
+
 ### 장면 7 — 상루이스 항구 근처 식당 테라스, 목요일 오후 (안세우무가 베라 앞에 나타나 은근한 압박을 가한다)
 
-090. ANSELMO: Doutora Vera, que surpresa agradável, eu estava almoçando aqui sozinho e vi a senhora entrar, e não resisti à tentação de vir cumprimentá-la pessoalmente.
+094. ANSELMO: Doutora Vera, que surpresa agradável, eu estava almoçando aqui sozinho e vi a senhora entrar, e não resisti à tentação de vir cumprimentá-la pessoalmente.
      안세우무: 베라 박사님, 반가운 놀람이네요. 여기서 혼자 점심을 먹다가 들어오시는 걸 보고 직접 인사하고 싶은 유혹을 이기지 못했습니다.
 
-091. VERA: Senhor Anselmo, que coincidência, o mundo é pequeno e a cidade ainda menor, e eu agradeço o cumprimento, mas estou esperando um colega e preciso me concentrar no cardápio.
+095. VERA: Senhor Anselmo, que coincidência, o mundo é pequeno e a cidade ainda menor, e eu agradeço o cumprimento, mas estou esperando um colega e preciso me concentrar no cardápio.
      베라: 안세우무 씨, 우연이네요. 세상은 작고 도시는 더 작죠. 인사는 감사하지만 동료를 기다리는 중이고 메뉴에 집중해야 해요.
 
-092. ANSELMO: Claro, claro, eu não quero atrapalhar, só queria dizer que os documentos que a senhora pediu já estão no meu escritório, e que a minha equipe separou até a fatura de março que faltava.
+096. ANSELMO: Claro, claro, eu não quero atrapalhar, só queria dizer que os documentos que a senhora pediu já estão no meu escritório, e que a minha equipe separou até a fatura de março que faltava.
      안세우무: 물론이죠, 방해하고 싶지 않아요. 요청하신 서류가 제 사무실에 있고 우리 팀이 빠졌던 3월 송장까지 골라 놨다는 말씀만 드리려고요.
 
-093. VERA: Que ótimo, senhor Anselmo, eu agradeço a diligência, e peço que mande tudo por e-mail pro endereço oficial da revisão, com cópia pro conselho do terminal.
+097. VERA: Que ótimo, senhor Anselmo, eu agradeço a diligência, e peço que mande tudo por e-mail pro endereço oficial da revisão, com cópia pro conselho do terminal.
      베라: 좋네요, 안세우무 씨. 신속함에 감사하고, 모든 걸 검토 공식 주소로 이메일로 보내 주세요. 터미널 이사회에 사본을 포함해서요.
 
-094. ANSELMO: Com cópia pro conselho, a senhora é muito formal, doutora, e eu respeito a formalidade, mas na minha cidade a gente resolve melhor as coisas sentado, em torno de uma mesa e de um peixe frito.
+098. ANSELMO: Com cópia pro conselho, a senhora é muito formal, doutora, e eu respeito a formalidade, mas na minha cidade a gente resolve melhor as coisas sentado, em torno de uma mesa e de um peixe frito.
      안세우무: 이사회 사본까지라니 정말 격식을 차리시네요, 박사님. 격식은 존중하지만 제 도시에서는 식탁과 튀긴 생선 앞에 앉아서 일을 더 잘 해결해요.
 
-095. VERA: Eu entendo a cultura local e valorizo, mas na minha profissão, o que se resolve numa mesa de peixe frito depois vira o que se explica numa sala de audiência.
+099. VERA: Eu entendo a cultura local e valorizo, mas na minha profissão, o que se resolve numa mesa de peixe frito depois vira o que se explica numa sala de audiência.
      베라: 지역 문화를 이해하고 존중해요. 하지만 제 직업에서는 생선 튀김 식탁에서 해결한 일이 나중엔 심리 법정에서 설명해야 하는 일이 돼요.
 
-096. ANSELMO: A senhora é uma mulher inteligente, e eu gosto de mulheres inteligentes, mas eu soube de uma coisa curiosa: a senhora e o seu assistente visitaram a madeireira em Manaus esta semana.
+100. ANSELMO: A senhora é uma mulher inteligente, e eu gosto de mulheres inteligentes, mas eu soube de uma coisa curiosa: a senhora e o seu assistente visitaram a madeireira em Manaus esta semana.
      안세우무: 영리하신 분이네요. 전 영리한 여성을 좋아합니다. 그런데 흥미로운 소문을 들었어요. 박사님과 보조원이 이번 주 마나우스 목재 회사를 방문했다고요.
 
-097. VERA: Eu não sei do que o senhor está falando, senhor Anselmo, mas se há alguma pergunta formal sobre os deslocamentos da minha equipe, pode enviá-la por escrito ao conselho.
+101. VERA: Eu não sei do que o senhor está falando, senhor Anselmo, mas se há alguma pergunta formal sobre os deslocamentos da minha equipe, pode enviá-la por escrito ao conselho.
      베라: 무슨 말씀인지 모르겠어요, 안세우무 씨. 하지만 제 팀의 이동에 대한 공식 질문이 있으시면 서면으로 이사회에 보내세요.
 
-098. ANSELMO: Eu só quero ajudar, doutora, e é por isso que dou um conselho de amigo: tem investigação que a gente começa, mas não termina, porque o rio é mais forte que o remador.
+102. ANSELMO: Eu só quero ajudar, doutora, e é por isso que dou um conselho de amigo: tem investigação que a gente começa, mas não termina, porque o rio é mais forte que o remador.
      안세우무: 돕고 싶을 뿐입니다, 박사님. 그래서 친구로서 조언드려요. 시작은 하지만 끝낼 수 없는 조사도 있어요. 강이 노 젓는 사람보다 세니까요.
 
-099. VERA: Eu fui criada em São Luís, senhor Anselmo, e aprendi com a minha avó que o rio é forte, sim, mas a maré sempre volta, e quem entende de maré chega ao porto.
+103. VERA: Eu fui criada em São Luís, senhor Anselmo, e aprendi com a minha avó que o rio é forte, sim, mas a maré sempre volta, e quem entende de maré chega ao porto.
      베라: 저는 상루이스에서 자랐어요, 안세우무 씨. 할머니께 강이 센 건 맞지만 밀물은 언제나 돌아오고 밀물을 아는 사람이 항구에 닿는다고 배웠어요.
 
-100. ANSELMO: Bonito, muito bonito, a senhora devia escrever poesia em vez de relatório, e eu lhe desejo uma ótima tarde, e uma ótima viagem, quando a senhora decidir voltar pra casa.
+104. ANSELMO: Bonito, muito bonito, a senhora devia escrever poesia em vez de relatório, e eu lhe desejo uma ótima tarde, e uma ótima viagem, quando a senhora decidir voltar pra casa.
      안세우무: 아름답네요, 정말 아름다워요. 보고서 대신 시를 쓰셔야겠습니다. 좋은 오후 보내시고, 집으로 돌아가기로 하실 때 즐거운 여행이 되길 바랍니다.
 
-101. KAIO: Doutora, desculpa o atraso, o trânsito aqui está pior que o do Rio na sexta-feira, e... ah, seu Anselmo, que prazer, nós já estamos de saída.
+105. KAIO: Doutora, desculpa o atraso, o trânsito aqui está pior que o do Rio na sexta-feira, e... ah, seu Anselmo, que prazer, nós já estamos de saída.
      카이우: 박사님, 늦어서 죄송해요. 여기 교통이 금요일 리우보다 심해요. 그리고... 아, 안세우무 씨, 반갑습니다. 저희는 막 나가려던 참이에요.
 
-102. ANSELMO: Prazer é todo meu, seu Kaio, ou seria seu Caio, dependendo do dia da semana, não? Que tenham uma boa tarde, e que ninguém fique de molho por causa de tanto sol.
+106. ANSELMO: Prazer é todo meu, seu Kaio, ou seria seu Caio, dependendo do dia da semana, não? Que tenham uma boa tarde, e que ninguém precise ficar de molho por causa de tanto sol.
      안세우무: 천만에요, 카이우 씨. 아니면 요일에 따라 카이우 씨겠죠? 좋은 오후 보내시고, 햇볕이 강하다고 아무도 앓아눕지 않으시길 바랍니다.
 
-103. VERA: Respira, Kaio, o homem acabou de nos mostrar que sabe o seu nome verdadeiro e o seu nome de cobertura, e isso quer dizer que a nossa vantagem acabou.
+107. VERA: Respira, Kaio, o homem acabou de nos mostrar que sabe o seu nome verdadeiro e o seu nome de cobertura, e isso quer dizer que a nossa vantagem acabou.
      베라: 숨 쉬어요, 카이우. 그가 방금 당신의 진짜 이름과 커버 이름을 안다는 걸 보여 줬고, 이건 우리 우위가 끝났다는 뜻이에요.
 
 ### 장면 8 — 상루이스 포우자다 안뜰, 목요일 밤 (엘레나가 메리디아나 참가의 실체를 전하고 다음 이동을 지시한다)
 
-104. HELENA: Kaio, Vera, eu quero a atenção de vocês: o Anselmo sabe o seu nome de verdade, então a cobertura Caio Mendes está oficialmente encerrada, e o Tadeu já desativou o site da Serra Azul.
+108. HELENA: Kaio, Vera, eu quero a atenção de vocês: o Anselmo sabe o seu nome de verdade, então a cobertura Caio Mendes está oficialmente encerrada, e o Tadeu já desativou o site da Serra Azul.
      엘레나: 카이우, 베라, 집중해 주세요. 안세우무가 당신 본명을 아니까 카이우 멘지스 커버는 공식 종료예요. 타데우가 세하 아줄 사이트도 이미 내렸어요.
 
-105. KAIO: Ele sabia os dois nomes, dona Helena, e eu não quero acusar ninguém, mas alguém avisou, e a lista de pessoas que sabiam do Caio Mendes é muito curta.
+109. KAIO: Ele sabia os dois nomes, dona Helena, e eu não quero acusar ninguém, mas alguém avisou, e a lista de pessoas que sabiam do Caio Mendes é muito curta.
      카이우: 두 이름을 다 알았어요, 엘레나 팀장님. 누구를 고발하려는 건 아니지만 누군가 알렸고, 카이우 멘지스를 알던 사람 명단은 아주 짧아요.
 
-106. HELENA: Eu sei, e a minha primeira providência amanhã vai ser revisar a lista, porque se houve vazamento, ele veio de dentro, ou de um dispositivo que a gente não protegeu direito.
+110. HELENA: Eu sei, e a minha primeira providência amanhã vai ser revisar a lista, porque se houve vazamento, ele veio de dentro, ou de um dispositivo que a gente não protegeu direito.
      엘레나: 알아요. 내일 제일 먼저 할 일이 명단 점검이에요. 유출이 있었다면 안에서 왔거나 우리가 제대로 보호하지 못한 기기에서 왔겠죠.
 
-107. TADEU: Eu estou olhando os registros agora, dona Helena, e por enquanto não vejo nenhum acesso estranho, mas vou ficar a noite inteira nisso, e eu garanto que não deixo trem passar.
+111. TADEU: Eu estou olhando os registros agora, dona Helena, e por enquanto não vejo nenhum acesso estranho, mas vou ficar a noite inteira nisso, e eu garanto que não deixo trem passar.
      타데우: 지금 로그를 보고 있어요, 엘레나 팀장님. 지금은 이상한 접속이 안 보이지만 밤새 이걸 볼 거고, 아무것도 지나가지 못하게 보장해요.
 
-108. VERA: Enquanto isso, Helena, eu pergunto: a Meridiana Participações, a empresa do terceiro salto, já tem sócios identificados, ou ainda é só um nome sem rosto?
+112. VERA: Enquanto isso, Helena, eu pergunto: a Meridiana Participações, a empresa do terceiro salto, já tem sócios identificados, ou ainda é só um nome sem rosto?
      베라: 그동안 엘레나, 묻고 싶어요. 세 번째 구간의 메리디아나 참가 회사에 동업자가 확인됐나요, 아니면 아직 얼굴 없는 이름뿐인가요?
 
-109. HELENA: Tem um sócio administrador, um procurador de nome quase invisível, morando num apartamento em Botafogo, no Rio de Janeiro, e eu pedi pro Tadeu levantar tudo sobre ele.
+113. HELENA: Tem um sócio administrador, um procurador de nome quase invisível, morando num apartamento em Botafogo, no Rio de Janeiro, e eu pedi pro Tadeu levantar tudo sobre ele.
      엘레나: 사회적 대표 동업자가 하나 있어요. 이름이 거의 보이지 않는 대리인이고 리우 보타포구 아파트에 살아요. 타데우에게 그에 관한 모든 걸 조사하라고 했어요.
 
-110. KAIO: Rio de Janeiro? Quer dizer que o dinheiro que sai do Maranhão e passa por Manaus acaba voltando pra casa, e eu estou há três dias longe da minha cidade pra descobrir que o caminho vai pra lá.
+114. KAIO: Rio de Janeiro? Quer dizer que o dinheiro que sai do Maranhão e passa por Manaus acaba voltando pra casa, e eu estou há três dias longe da minha cidade pra descobrir que o caminho vai pra lá.
      카이우: 리우요? 마라냥에서 나와 마나우스를 지나는 돈이 결국 집으로 돌아온다는 뜻이네요. 사흘간 제 도시에서 떨어져 있었는데 길이 그쪽으로 향하다니요.
 
-111. HELENA: O mundo é pequeno, Kaio, e o dinheiro sempre acha o caminho mais curto até onde está a conta que ele quer, e a gente tem que achar esse caminho antes de ele sumir.
+115. HELENA: O mundo é pequeno, Kaio, e o dinheiro sempre acha o caminho mais curto até onde está a conta que ele quer, e a gente tem que achar esse caminho antes de ele sumir.
      엘레나: 세상은 좁아요, 카이우. 돈은 늘 원하는 계좌까지 가장 짧은 길을 찾고, 우리는 돈이 사라지기 전에 그 길을 찾아야 해요.
 
-112. KAIO: Então eu volto pro Rio, e a doutora Vera continua aqui com o Cássio, pra cuidar dos documentos da Petroserv e do conhecimento falso do navio?
+116. KAIO: Então eu volto pro Rio, e a doutora Vera continua aqui com o Cássio, pra cuidar dos documentos da Petroserv e do conhecimento falso do navio?
      카이우: 그럼 저는 리우로 돌아가고 베라 박사님은 카시우와 함께 여기서 페트로세르브 서류와 배의 가짜 선적 서류를 맡는 건가요?
 
-113. HELENA: É o que eu tinha em mente, mas antes quero uma coisa: a doutora Vera vai ficar mais um dia em São Luís pra fechar o relatório das faturas, e você viaja amanhã à noite.
+117. HELENA: É o que eu tinha em mente, mas antes quero uma coisa: a doutora Vera vai ficar mais um dia em São Luís pra fechar o relatório das faturas, e você viaja amanhã à noite.
      엘레나: 제가 생각한 건 그거예요. 하지만 먼저, 베라 박사가 하루 더 상루이스에서 송장 보고서를 마무리하고 당신은 내일 밤에 이동해요.
 
-114. VERA: Eu concordo, e eu quero deixar claro que o Cássio precisa de um plano de proteção formal, porque se ele foi mencionado ao Anselmo de algum jeito, ele está em risco real.
+118. VERA: Eu concordo, e eu quero deixar claro que o Cássio precisa de um plano de proteção formal, porque se ele foi mencionado ao Anselmo de algum jeito, ele está em risco real.
      베라: 동의해요. 그리고 카시우에게 공식 보호 계획이 필요하다는 걸 분명히 하고 싶어요. 어떤 식으로든 안세우무에게 언급됐다면 실제 위험에 처해 있으니까요.
 
-115. HELENA: Já estou cuidando disso com a procuradoria, Vera, e eu vou te passar o nome de quem vai conversar com ele, que é uma pessoa de confiança, e que não tem nada a ver com a minha casa.
+119. HELENA: Já estou cuidando disso com a procuradoria, Vera, e eu vou te passar o nome de quem vai conversar com ele, que é uma pessoa de confiança, e que não tem nada a ver com a minha casa.
      엘레나: 그건 검찰과 이미 처리 중이에요, 베라. 그와 대화할 사람 이름을 알려 줄게요. 믿을 만한 사람이고 제 쪽 사람은 아니에요.
 
 ### 장면 9 — 상루이스 포우자다 현관, 금요일 새벽 (제카가 급보를 전하고 이어지는 이동이 열린다)
 
-116. ZECA: Seu Kaio, seu Kaio, acorda, é urgente, eu corri do cais até aqui, e a minha mãe me mandou bater na sua porta antes de o sol nascer, que eu nem sei como ela soube.
+120. ZECA: Seu Kaio, seu Kaio, acorda, é urgente, eu corri do cais até aqui, e a minha mãe me mandou bater na sua porta antes de o sol nascer, que eu nem sei como ela soube.
      제카: 카이우 씨, 카이우 씨, 일어나요, 급해요. 부두에서 여기까지 뛰어왔고, 엄마가 해 뜨기 전에 문을 두드리라고 했는데 어떻게 아셨는지 모르겠어요.
 
-117. KAIO: Calma, Zeca, respira, e me diz o que aconteceu, pelo menos o começo da história, que eu ainda estou procurando o chinelo.
+121. KAIO: Calma, Zeca, respira, e me diz o que aconteceu, pelo menos o começo da história, que eu ainda estou procurando o chinelo.
      카이우: 진정해요, 제카, 숨 쉬고 무슨 일인지 말해 줘요. 적어도 이야기의 시작은요. 전 아직 슬리퍼를 찾고 있어요.
 
-118. ZECA: O Estrela Boreal zarpou às quatro da manhã, um dia antes do previsto, com as luzes de navegação apagadas e sem avisar a capitania, eu vi da guarita com o binóculo.
+122. ZECA: O Estrela Boreal zarpou às quatro da manhã, um dia antes do previsto, com as luzes de navegação apagadas e sem avisar a capitania, eu vi da guarita com o binóculo.
      제카: 에스트렐라 보레알이 예정보다 하루 일찍 새벽 4시에 출항했어요. 항해등을 끄고 항만청에 알리지도 않았고, 경비 초소에서 쌍안경으로 봤어요.
 
-119. KAIO: Sem avisar a capitania? Isso é grave, Zeca, um navio não pode sair assim sem plano de navegação, e o que mais você viu enquanto ele saía?
+123. KAIO: Sem avisar a capitania? Isso é grave, Zeca, um navio não pode sair assim sem plano de navegação, e o que mais você viu enquanto ele saía?
      카이우: 항만청에 알리지 않았다고요? 심각해요, 제카. 항해 계획 없이 그렇게 나갈 수 없어요. 출항할 때 또 뭘 봤어요?
 
-120. ZECA: Eu vi dois caminhões encostados no cais, um com tambor azul e outro com caixa de madeira, e vi um homem de camisa social e óculos escuros ajudando a carregar, igual o que apareceu na pousada.
+124. ZECA: Eu vi dois caminhões encostados no cais, um com tambor azul e outro com caixa de madeira, e vi um homem de camisa social e óculos escuros ajudando a carregar, igual o que apareceu na pousada.
      제카: 부두에 트럭 두 대가 붙어 있었어요. 하나는 파란 드럼통, 하나는 나무 상자였고, 포우자다에 나타났던 것과 같은 와이셔츠에 선글라스 낀 남자가 싣는 걸 도왔어요.
 
-121. RAIMUNDA: Eu falei, eu falei, aquele homem tinha cara de quem não aceita nem água, e agora cada um dos meus nervos está dizendo que o navio foi embora com alguma coisa que não era pra ir.
+125. RAIMUNDA: Eu falei, eu falei, aquele homem tinha cara de quem não aceita nem água, e agora cada um dos meus nervos está dizendo que o navio foi embora com alguma coisa que não era pra ir.
      하이문다: 내가 말했죠, 내가 말했죠. 그 남자는 물도 안 받는 얼굴이었어요. 이제 제 신경 하나하나가 배가 가면 안 되는 걸 싣고 떠났다고 말하네요.
 
-122. KAIO: Dona Raimunda, a senhora pode ter razão, e a hora de agir é agora, então eu preciso falar com a doutora Vera e com a dona Helena antes de a gente perder o rastro do navio.
+126. KAIO: Dona Raimunda, a senhora pode ter razão, e a hora de agir é agora, então eu preciso falar com a doutora Vera e com a dona Helena antes de a gente perder o rastro do navio.
      카이우: 하이문다 부인, 부인 말이 맞을지도 몰라요. 지금이 행동할 때이니 배의 흔적을 놓치기 전에 베라 박사님과 엘레나 팀장님과 얘기해야 해요.
 
-123. ZECA: O navio vai pro norte, seu Kaio, na direção de Belém, e se vocês quiserem, eu conheço um barqueiro que sai do porto de Cujupe ainda hoje e pode nos aproximar sem chamar atenção.
+127. ZECA: O navio vai pro norte, seu Kaio, na direção de Belém, e se vocês quiserem, eu conheço um barqueiro que sai do porto de Cujupe ainda hoje e pode nos aproximar sem chamar atenção.
      제카: 배는 북쪽 벨렝 방향으로 가고 있어요, 카이우 씨. 원하시면 오늘 쿠주페 항구에서 출발하는 뱃사공을 알아서, 주목 안 끌고 가까이 갈 수 있어요.
 
-124. KAIO: Zeca, você já ajudou demais, e eu não quero que você ou a sua mãe corram nenhum risco, mas eu agradeço, e vou levar essa informação adiante.
+128. KAIO: Zeca, você já ajudou demais, e eu não quero que você ou a sua mãe corram nenhum risco, mas eu agradeço, e vou levar essa informação adiante.
      카이우: 제카, 이미 너무 많이 도와줬어요. 당신이나 어머니가 어떤 위험도 지지 않길 바라요. 하지만 감사하고, 이 정보는 가져가겠습니다.
 
-125. VERA: Kaio, já estou de pé, ouvi a conversa do corredor, e a nossa vantagem pode ter acabado mesmo, mas o navio ainda tem que parar em algum porto, e todo porto tem um registro.
+129. VERA: Kaio, já estou de pé, ouvi a conversa do corredor, e a nossa vantagem pode ter acabado mesmo, mas o navio ainda tem que parar em algum porto, e todo porto tem um registro.
      베라: 카이우, 이미 일어나 있었고 복도에서 대화를 들었어요. 우리 우위가 끝났을지 몰라도 배는 어느 항구엔 서야 하고 모든 항구엔 기록이 있어요.
 
-126. KAIO: É isso, doutora, o navio pode fugir de nós, mas não do papel, e eu aposto que o próximo papel que a gente achar vai ter uma assinatura que muda tudo.
+130. KAIO: É isso, doutora, o navio pode fugir de nós, mas não do papel, e eu aposto que o próximo papel que a gente achar vai ter uma assinatura que muda tudo.
      카이우: 그렇죠, 박사님. 배는 우리에게서 도망칠 수 있어도 서류에서는 못 도망쳐요. 다음에 찾을 서류에 모든 걸 바꿀 서명이 있을 거라고 장담해요.
 
 ## 이번 화 메모 (낭독하지 않음)
