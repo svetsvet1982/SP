@@ -22,7 +22,7 @@
 - **não existe almoço grátis** — 공짜 점심은 없다
 - **sangue frio** — 침착함, 냉정함
 - **dar o primeiro passo** — 첫걸음을 떼다
-- **no flagra** — 현장에서 들키게
+- **cabeça fria** — 냉정한 머리, 침착함
 
 ## 대본
 
@@ -139,270 +139,306 @@
 036. SIMONE: Perfeito. Boa sorte, e lembra: não existe almoço grátis. Se o homem for muito simpático, desconfie do dobro.
      시모니: 완벽해요. 행운을 빌어요, 그리고 기억해요, 공짜 점심은 없어요. 그 남자가 너무 친절하면 두 배로 의심하세요.
 
+037. KAIO: Simone, uma dúvida prática: se o garçom do café perguntar por que você está lendo jornal velho, o que você responde?
+     카이우: 시모니, 실용적인 질문이에요. 카페 종업원이 왜 묵은 신문을 읽냐고 물으면 뭐라고 답하죠?
+
+038. SIMONE: Eu respondo que gosto de notícia que já terminou, porque a notícia nova nunca tem final. Funciona com garçom, com ladrão e com sogra.
+     시모니: 이미 끝난 소식이 좋다고 해요, 새 소식은 결말이 없으니까요. 종업원, 도둑, 시어머니한테 다 통해요.
+
 
 ### 장면 4 — 환전소 객장, 오후 (완데를레이가 카이우를 반갑게 맞이하고 사무실로 안내한다)
-037. WANDERLEI: Seja bem-vindo, meu amigo! Você deve ser o senhor Mendonça, o comprador do Rio. O Celso me ligou ontem falando maravilhas de você. Entre, entre, o café acabou de ficar pronto.
+039. WANDERLEI: Seja bem-vindo, meu amigo! Você deve ser o senhor Mendonça, o comprador do Rio. O Celso me ligou ontem falando maravilhas de você. Entre, entre, o café acabou de ficar pronto.
      완데를레이: 어서 오세요, 친구! 멘돈사 씨, 리우에서 온 구매자시죠. 세우수가 어제 전화로 당신 칭찬을 하더군요. 들어오세요, 커피가 막 나왔어요.
 
-038. KAIO: Muito prazer, seu Wanderlei. O senhor tem uma casa muito bonita. Eu vim de longe e confesso que estava com receio, porque nunca fiz negócio em Santarém.
+040. KAIO: Muito prazer, seu Wanderlei. O senhor tem uma casa muito bonita. Eu vim de longe e confesso que estava com receio, porque nunca fiz negócio em Santarém.
      카이우: 만나서 반갑습니다, 완데를레이 씨. 가게가 정말 멋지네요. 먼 길을 왔고 산타렝에서 거래해 본 적이 없어서 솔직히 걱정했어요.
 
-039. WANDERLEI: Receio nenhum! Aqui todo mundo é de casa. Veja, a minha loja se chama Gomes e Filhos porque o meu pai começou, depois eu continuei, e agora os meus dois filhos trabalham comigo. Aquela foto na parede é do meu pai, nos anos oitenta.
+041. WANDERLEI: Receio nenhum! Aqui todo mundo é de casa. Veja, a minha loja se chama Gomes e Filhos porque o meu pai começou, depois eu continuei, e agora os meus dois filhos trabalham comigo. Aquela foto na parede é do meu pai, nos anos oitenta.
      완데를레이: 걱정 마세요! 여기선 모두가 한 식구죠. 보세요, 가게 이름이 고메스 이 필류스인 건 아버지가 시작하고 내가 이었고 지금은 두 아들이 같이 일해서예요. 벽의 사진은 팔십 년대의 아버지고요.
 
-040. KAIO: Que bonito, uma empresa de família. Na minha família, o meu pai tinha uma loja de ferragens no subúrbio do Rio, e eu aprendi com ele que o nome da firma é a palavra do dono.
+042. KAIO: Que bonito, uma empresa de família. Na minha família, o meu pai tinha uma loja de ferragens no subúrbio do Rio, e eu aprendi com ele que o nome da firma é a palavra do dono.
      카이우: 멋지네요, 가족 기업이라니. 우리 아버지는 리우 변두리에 철물점이 있었고 거기서 상호가 곧 주인의 약속이라는 걸 배웠어요.
 
-041. WANDERLEI: Pois é, a palavra do dono! Quem fala assim entende de negócio. Sente aqui, meu filho. Dona Fátima, traz o café e o pão de queijo. O senhor Mendonça veio de longe e precisa se sentir em casa.
+043. WANDERLEI: Pois é, a palavra do dono! Quem fala assim entende de negócio. Sente aqui, meu filho. Dona Fátima, traz o café e o pão de queijo. O senhor Mendonça veio de longe e precisa se sentir em casa.
      완데를레이: 그렇죠, 주인의 약속! 그렇게 말하는 사람은 장사를 압니다. 여기 앉아요, 젊은이. 파치마 부인, 커피랑 치즈빵을 가져와요. 멘돈사 씨가 먼 길을 왔으니 편해야죠.
 
-042. FÁTIMA: Pois não, seu Wanderlei. Bom dia, senhor Mendonça. O café está quente, e o pão de queijo é de ontem, mas eu esquentei no forno. Qualquer coisa, é só chamar.
+044. FÁTIMA: Pois não, seu Wanderlei. Bom dia, senhor Mendonça. O café está quente, e o pão de queijo é de ontem, mas eu esquentei no forno. Qualquer coisa, é só chamar.
      파치마: 네, 완데를레이 씨. 안녕하세요, 멘돈사 씨. 커피는 뜨겁고 치즈빵은 어제 건데 오븐에 데웠어요. 필요하면 부르세요.
 
-043. WANDERLEI: Dona Fátima é a minha mão direita. Trinta anos de casa, nunca errou uma conta. Se ela diz que o saldo é esse, é esse. Mas vamos jogar conversa fora um pouquinho antes do negócio, que negócio de estômago vazio dá azar.
+045. WANDERLEI: Dona Fátima é a minha mão direita. Trinta anos de casa, nunca errou uma conta. Se ela diz que o saldo é esse, é esse. Mas vamos jogar conversa fora um pouquinho antes do negócio, que negócio de estômago vazio dá azar.
      완데를레이: 파치마 부인은 제 오른팔이에요. 삼십 년 근속에 계산을 틀린 적이 없죠. 잔액이 이렇다고 하면 그런 거예요. 하지만 장사 전에 수다 좀 떨죠, 빈속 장사는 불운하거든요.
 
-044. KAIO: Com muito prazer. Eu estou curioso sobre a cidade. Eu vi na rua tanta gente entrando e saindo da sua loja, que cheguei a pensar que o senhor distribuía dinheiro de graça.
+046. KAIO: Com muito prazer. Eu estou curioso sobre a cidade. Eu vi na rua tanta gente entrando e saindo da sua loja, que cheguei a pensar que o senhor distribuía dinheiro de graça.
      카이우: 기꺼이요. 이 도시가 궁금해요. 길에서 가게에 드나드는 사람이 너무 많아서 돈을 공짜로 나눠 주시는 줄 알았어요.
 
-045. WANDERLEI: Ha, ha, ha! Dinheiro de graça seria uma péssima ideia, meu amigo. Mas eu tenho uma clientela fiel: pescador, comerciante, garimpeiro de pequeno porte. Todo mundo precisa trocar dinheiro e ninguém confia em banco aqui.
+047. WANDERLEI: Ha, ha, ha! Dinheiro de graça seria uma péssima ideia, meu amigo. Mas eu tenho uma clientela fiel: pescador, comerciante, garimpeiro de pequeno porte. Todo mundo precisa trocar dinheiro e ninguém confia em banco aqui.
      완데를레이: 하하하! 공짜 돈은 아주 나쁜 생각이죠, 친구. 하지만 충실한 고객이 있어요. 어부, 상인, 소규모 채굴꾼. 모두 환전이 필요하고 여기선 아무도 은행을 안 믿거든요.
 
-046. KAIO: Entendi. E o ouro, o senhor também compra? Foi o Celso que me falou, e eu fiquei curioso, porque pra mim ouro é joia e anel de casamento, nunca pensei em ouro como moeda.
+048. KAIO: Entendi. E o ouro, o senhor também compra? Foi o Celso que me falou, e eu fiquei curioso, porque pra mim ouro é joia e anel de casamento, nunca pensei em ouro como moeda.
      카이우: 알겠어요. 금도 사시나요? 세우수가 말해서 궁금했어요, 저한테 금은 보석과 결혼반지였지 화폐 개념은 아니었거든요.
 
-047. WANDERLEI: Compro, sim, mas com muito cuidado, só de quem tem papel e licença. Eu sou um homem honesto, meu filho. O ouro entra pela porta da frente, pesa na balança, e sai pela porta de trás com nota fiscal.
+049. WANDERLEI: Compro, sim, mas com muito cuidado, só de quem tem papel e licença. Eu sou um homem honesto, meu filho. O ouro entra pela porta da frente, pesa na balança, e sai pela porta de trás com nota fiscal.
      완데를레이: 삽니다, 하지만 아주 조심해서 서류와 허가가 있는 사람 것만요. 전 정직한 사람이에요, 젊은이. 금은 앞문으로 들어와 저울에 달리고 영수증과 함께 뒷문으로 나가죠.
+
+050. KAIO: O senhor atende muita gente por dia, imagino. Como consegue lembrar o nome de todo mundo?
+     카이우: 하루에 많은 사람을 상대하실 텐데요. 어떻게 모두의 이름을 기억하세요?
+
+051. WANDERLEI: Eu não lembro o nome, lembro a história de cada um: quem perdeu um barco, quem casou a filha, quem ficou doente. Nome a gente esquece, história nunca.
+     완데를레이: 이름이 아니라 각자의 이야기를 기억해요. 배를 잃은 사람, 딸을 시집보낸 사람, 아팠던 사람. 이름은 잊어도 이야기는 안 잊죠.
 
 
 ### 장면 5 — 환전소 사무실, 오후 (금 가격과 현금 거래를 두고 카이우가 조심스럽게 질문한다)
-048. KAIO: Seu Wanderlei, eu vou colocar as cartas na mesa, porque eu gosto de conversa clara. Eu vim comprar equipamento pra um garimpo, mas eu também quero entender como funciona o pagamento por aqui. O Celso falou que tudo é em dinheiro vivo.
+052. KAIO: Seu Wanderlei, eu vou colocar as cartas na mesa, porque eu gosto de conversa clara. Eu vim comprar equipamento pra um garimpo, mas eu também quero entender como funciona o pagamento por aqui. O Celso falou que tudo é em dinheiro vivo.
      카이우: 완데를레이 씨, 저는 명확한 대화가 좋아서 패를 다 보여 드리겠습니다. 채굴장 장비를 사러 왔지만 여기서 지불이 어떻게 이뤄지는지도 이해하고 싶어요. 세우수가 모든 게 현금이라고 하더군요.
 
-049. WANDERLEI: O Celso fala demais, mas está certo. Aqui no norte o dinheiro vivo é rei. Banco demora, banco pergunta, banco pede papel. Eu resolvo em dez minutos, com um aperto de mão e uma contagem na máquina.
+053. WANDERLEI: O Celso fala demais, mas está certo. Aqui no norte o dinheiro vivo é rei. Banco demora, banco pergunta, banco pede papel. Eu resolvo em dez minutos, com um aperto de mão e uma contagem na máquina.
      완데를레이: 세우수는 말이 많지만 맞아요. 여기 북부에선 현금이 왕이죠. 은행은 느리고 묻고 서류를 요구하죠. 전 악수 한 번과 기계 계수로 십 분 만에 해결해요.
 
-050. KAIO: Isso me agrada, porque a minha empresa no Rio está cheia de burocracia. Mas eu preciso fazer as contas direito: se eu pagar em dinheiro vivo, eu consigo desconto? Ou eu pago mais caro pela conveniência?
+054. KAIO: Isso me agrada, porque a minha empresa no Rio está cheia de burocracia. Mas eu preciso fazer as contas direito: se eu pagar em dinheiro vivo, eu consigo desconto? Ou eu pago mais caro pela conveniência?
      카이우: 마음에 들어요, 리우 제 회사는 관료주의로 가득하거든요. 하지만 계산을 제대로 해야 해요. 현금으로 내면 할인이 되나요, 아니면 편의 때문에 더 비싸게 내나요?
 
-051. WANDERLEI: Depende, meu amigo. O ouro hoje está a trezentos e quarenta reais o grama na cotação do dia. Eu pago trezentos e cinquenta ao garimpeiro, que é bem acima do mercado, porque eu sou amigo da região.
+055. WANDERLEI: Depende, meu amigo. O ouro hoje está a trezentos e quarenta reais o grama na cotação do dia. Eu pago trezentos e cinquenta ao garimpeiro, que é bem acima do mercado, porque eu sou amigo da região.
      완데를레이: 상황에 따라 다르죠, 친구. 오늘 금은 시세로 그램당 삼백사십 헤알입니다. 저는 채굴꾼에게 삼백오십을 쳐 주는데, 이 지역 친구라서 시세보다 높게 쳐 주는 겁니다.
 
-052. KAIO: Dez reais acima por grama? Pra mim isso é um prejuízo grande na ponta da conta. Se o senhor compra mil gramas por mês, são dez mil reais que saem do seu bolso só pra ser simpático.
+056. KAIO: Dez reais acima por grama? Pra mim isso é um prejuízo grande na ponta da conta. Se o senhor compra mil gramas por mês, são dez mil reais que saem do seu bolso só pra ser simpático.
      카이우: 그램당 십 헤알 높게요? 계산 끝에는 큰 손해 같은데요. 한 달에 천 그램을 사면 친절하려고 만 헤알이 주머니에서 나가는 거예요.
 
-053. WANDERLEI: Ah, o senhor faz conta rápido! Eu gosto disso. Mas ouça: eu não perco, eu apenas reparto o lucro com o povo daqui. O que eu dou de um lado, eu recupero do outro, com a venda do ouro refinado pra quem paga bem.
+057. WANDERLEI: Ah, o senhor faz conta rápido! Eu gosto disso. Mas ouça: eu não perco, eu apenas reparto o lucro com o povo daqui. O que eu dou de um lado, eu recupero do outro, com a venda do ouro refinado pra quem paga bem.
      완데를레이: 아, 계산이 빠르시군요! 마음에 듭니다. 하지만 들어 보세요. 전 손해 보지 않고 이곳 사람들과 이익을 나눌 뿐이에요. 한쪽에서 준 건 정제 금을 잘 쳐 주는 쪽에 팔아 다른 쪽에서 되찾죠.
 
-054. KAIO: Entendi. E esse comprador do ouro refinado, ele paga também em dinheiro vivo? Ou ele manda transferência, pra casa, pra sua conta?
+058. KAIO: Entendi. E esse comprador do ouro refinado, ele paga também em dinheiro vivo? Ou ele manda transferência, pra casa, pra sua conta?
      카이우: 알겠어요. 그 정제 금 구매자도 현금으로 내나요? 아니면 가게나 선생님 계좌로 이체하나요?
 
-055. WANDERLEI: Meu amigo, que pergunta de contador! Eu vou te responder com franqueza: parte em dinheiro, parte em depósito. Mas eu não gosto de falar de quem me paga, porque cada um tem a sua privacidade, e privacidade é um valor que a gente cultiva aqui na casa.
+059. WANDERLEI: Meu amigo, que pergunta de contador! Eu vou te responder com franqueza: parte em dinheiro, parte em depósito. Mas eu não gosto de falar de quem me paga, porque cada um tem a sua privacidade, e privacidade é um valor que a gente cultiva aqui na casa.
      완데를레이: 친구, 회계사 같은 질문이군요! 솔직히 답하죠. 일부는 현금, 일부는 입금입니다. 하지만 지불하는 쪽 얘기는 안 합니다, 각자의 사생활이 있고 이 가게는 사생활을 소중히 여기거든요.
 
-056. KAIO: Claro, claro, e eu respeito. Eu só pergunto porque eu quero entender a que ponto eu estaria me expondo. Se eu vou comprar máquina de um fornecedor que o senhor conhece, eu preciso saber se o dinheiro é limpo.
+060. KAIO: Claro, claro, e eu respeito. Eu só pergunto porque eu quero entender a que ponto eu estaria me expondo. Se eu vou comprar máquina de um fornecedor que o senhor conhece, eu preciso saber se o dinheiro é limpo.
      카이우: 물론이죠, 존중합니다. 제가 어느 정도로 노출될지 알고 싶어서 묻는 거예요. 선생님이 아는 공급업체의 기계를 사려면 돈이 깨끗한지 알아야 하거든요.
 
-057. WANDERLEI: Limpo como água de nascente! O senhor Mendonça vai pagar e eu vou emitir um recibo bonito, com carimbo e tudo. A gente trabalha com as melhores empresas do país, e também com alguns sócios do exterior que preferem ficar na sombra.
+061. WANDERLEI: Limpo como água de nascente! O senhor Mendonça vai pagar e eu vou emitir um recibo bonito, com carimbo e tudo. A gente trabalha com as melhores empresas do país, e também com alguns sócios do exterior que preferem ficar na sombra.
      완데를레이: 샘물처럼 깨끗해요! 멘돈사 씨가 내시면 도장 찍힌 예쁜 영수증을 발행해 드립니다. 우리는 이 나라 최고 회사들과, 그림자에 머물기를 선호하는 몇몇 해외 파트너와 일해요.
 
-058. KAIO: Sócios do exterior que preferem ficar na sombra. Interessante. Pra mim isso soa como um negócio grande, seu Wanderlei, e eu gosto de gente que pensa grande.
+062. KAIO: Sócios do exterior que preferem ficar na sombra. Interessante. Pra mim isso soa como um negócio grande, seu Wanderlei, e eu gosto de gente que pensa grande.
      카이우: 그림자에 머물기를 선호하는 해외 파트너라. 흥미롭네요. 제겐 큰 사업처럼 들려요, 완데를레이 씨, 저는 크게 생각하는 사람이 좋습니다.
 
-059. WANDERLEI: Eu penso grande, mas com os pés no chão. Aliás, pra mostrar a minha boa-fé, eu vou te mostrar como a gente conta o dinheiro. Dona Fátima, traz a máquina de contagem pra cá, por favor.
+063. WANDERLEI: Eu penso grande, mas com os pés no chão. Aliás, pra mostrar a minha boa-fé, eu vou te mostrar como a gente conta o dinheiro. Dona Fátima, traz a máquina de contagem pra cá, por favor.
      완데를레이: 저는 크게 생각하되 발은 땅에 붙이고 있죠. 그런데 제 선의를 보여 드리려고 우리가 돈을 어떻게 세는지 보여 드리겠습니다. 파치마 부인, 계수기를 이쪽으로 가져와요.
+
+064. KAIO: E se a polícia aparecesse aqui amanhã pedindo os seus livros, o senhor ficaria tranquilo? Eu pergunto porque o meu sócio tem pavor de fiscalização.
+     카이우: 만약 내일 경찰이 와서 장부를 요구하면 태연하실 수 있나요? 제 동업자가 감독을 몹시 무서워해서 묻습니다.
+
+065. WANDERLEI: Meu filho, a minha contabilidade é um livro aberto. A polícia é sempre bem-vinda, desde que traga mandado e café. Quem não deve não treme, e eu durmo como um bebê.
+     완데를레이: 젊은이, 내 회계는 펼쳐진 책이에요. 영장과 커피를 가져온다면 경찰은 언제나 환영이죠. 빚이 없으면 떨지 않고 난 아기처럼 잡니다.
 
 
 ### 장면 6 — 환전소 사무실, 이어서 (카이우가 돈다발의 띠지를 눈여겨보고 지구본 모양 표식을 발견한다)
-060. FÁTIMA: Aqui está, seu Wanderlei. A máquina nova, que conta mil notas por minuto. Posso começar com o maço do senhor Mendonça, ou o senhor prefere que eu comece pelo maço do depósito?
+066. FÁTIMA: Aqui está, seu Wanderlei. A máquina nova, que conta mil notas por minuto. Posso começar com o maço do senhor Mendonça, ou o senhor prefere que eu comece pelo maço do depósito?
      파치마: 여기 있어요, 완데를레이 씨. 분당 천 장을 세는 새 기계예요. 멘돈사 씨 다발부터 시작할까요, 아니면 입금 다발부터 할까요?
 
-061. WANDERLEI: Comece pelo do depósito, que é de um cliente impaciente. Senhor Mendonça, olhe a velocidade. Isso aqui é a modernidade chegando no norte, e eu sou um homem que investe em tecnologia.
+067. WANDERLEI: Comece pelo do depósito, que é de um cliente impaciente. Senhor Mendonça, olhe a velocidade. Isso aqui é a modernidade chegando no norte, e eu sou um homem que investe em tecnologia.
      완데를레이: 입금 다발부터 하세요, 성급한 고객 거예요. 멘돈사 씨, 속도를 보세요. 북부에 오는 현대화예요, 저는 기술에 투자하는 사람이거든요.
 
-062. KAIO: Impressionante. A máquina parece uma metralhadora de papel. Dona Fátima, a senhora tem boa mão, nem olhou pra tela. Eu confesso que fico hipnotizado com isso.
+068. KAIO: Impressionante. A máquina parece uma metralhadora de papel. Dona Fátima, a senhora tem boa mão, nem olhou pra tela. Eu confesso que fico hipnotizado com isso.
      카이우: 인상적이네요. 기계가 종이 기관총 같아요. 파치마 부인, 솜씨가 좋으세요, 화면도 안 보셨네요. 이런 건 보고 있으면 최면에 걸려요.
 
-063. FÁTIMA: É questão de prática, senhor. Eu conto dinheiro desde os dezoito anos, e a minha mão já sabe sozinha. Pronto, acabou. São vinte mil exatos, e a cinta está intacta.
+069. FÁTIMA: É questão de prática, senhor. Eu conto dinheiro desde os dezoito anos, e a minha mão já sabe sozinha. Pronto, acabou. São vinte mil exatos, e a cinta está intacta.
      파치마: 연습의 문제죠, 선생님. 열여덟 살부터 돈을 세어서 손이 알아서 압니다. 끝났어요. 정확히 이만 헤알이고 띠지도 온전해요.
 
-064. KAIO: Posso olhar essa cinta? É que a minha empresa usa uma cinta parecida e eu fiquei curioso. A senhora não se importa de me emprestar por um segundo?
+070. KAIO: Posso olhar essa cinta? É que a minha empresa usa uma cinta parecida e eu fiquei curioso. A senhora não se importa de me emprestar por um segundo?
      카이우: 그 띠지를 봐도 될까요? 우리 회사에서도 비슷한 띠지를 써서 궁금해서요. 잠깐 빌려주셔도 될까요?
 
-065. FÁTIMA: Pode olhar, senhor. É papel comum, com o carimbo do banco e o número do caixa. Aqui no cantinho tem esse desenho redondo, um globo com duas letras. Eu nunca perguntei o que é, porque já vem assim.
+071. FÁTIMA: Pode olhar, senhor. É papel comum, com o carimbo do banco e o número do caixa. Aqui no cantinho tem esse desenho redondo, um globo com duas letras. Eu nunca perguntei o que é, porque já vem assim.
      파치마: 보셔도 돼요. 은행 도장과 출납원 번호가 있는 평범한 종이예요. 여기 모서리에 이 둥근 그림, 글자 두 개가 든 지구본이 있어요. 원래 그렇게 와서 한 번도 뭔지 물어보지 않았어요.
 
-066. KAIO: Um globo com duas letras. Um T e um N, bem pequenininhos. Engraçado, o desenho parece de uma marca de papel, mas eu nunca vi igual em nenhum banco. Esse carimbo é de algum banco da região?
+072. KAIO: Um globo com duas letras. Um T e um N, bem pequenininhos. Engraçado, o desenho parece de uma marca de papel, mas eu nunca vi igual em nenhum banco. Esse carimbo é de algum banco da região?
      카이우: 글자 두 개가 든 지구본이요. T와 N이 아주 작게 있네요. 재미있게도 종이 상표 같은데 어떤 은행에서도 이런 건 못 봤어요. 이 도장은 이 지역 은행 건가요?
 
-067. WANDERLEI: Ah, isso é um detalhe antigo. A cinta vem de um fornecedor de São Paulo, e o desenho foi escolha dele. Eu nem presto atenção, senhor Mendonça. Dona Fátima, guarde essa cinta com os outros maços, por favor.
+073. WANDERLEI: Ah, isso é um detalhe antigo. A cinta vem de um fornecedor de São Paulo, e o desenho foi escolha dele. Eu nem presto atenção, senhor Mendonça. Dona Fátima, guarde essa cinta com os outros maços, por favor.
      완데를레이: 아, 그건 오래된 세부예요. 띠지는 상파울루 공급업체에서 오는데 그림은 그쪽 선택이죠. 저는 신경도 안 써요, 멘돈사 씨. 파치마 부인, 그 띠지를 다른 다발과 함께 보관해 주세요.
 
-068. KAIO: Claro, claro. Foi só curiosidade de comprador, eu olho tudo, tenho essa mania. Minha mulher diz que eu leio até rótulo de xampu no banho.
+074. KAIO: Claro, claro. Foi só curiosidade de comprador, eu olho tudo, tenho essa mania. Minha mulher diz que eu leio até rótulo de xampu no banho.
      카이우: 물론이죠. 구매자의 호기심일 뿐이에요, 뭐든 보는 버릇이 있어서요. 아내는 제가 샤워하면서 샴푸 라벨까지 읽는다고 해요.
 
-069. WANDERLEI: Ha, ha, ha! Uma mania excelente pra quem negocia. Mas, entre nós, tem coisas que é melhor não ler muito, senão a gente perde a paz. Nessa vida, quem lê demais, perde o sono.
+075. WANDERLEI: Ha, ha, ha! Uma mania excelente pra quem negocia. Mas, entre nós, tem coisas que é melhor não ler muito, senão a gente perde a paz. Nessa vida, quem lê demais, perde o sono.
      완데를레이: 하하하! 협상하는 사람에겐 훌륭한 버릇이죠. 하지만 우리끼리 말인데, 너무 읽지 않는 게 나은 것도 있어요, 안 그러면 평화를 잃죠. 이 삶에서는 너무 읽는 사람이 잠을 잃어요.
 
-070. KAIO: Entendido, seu Wanderlei. Nesse caso, eu vou ler só o contrato, que é o que me interessa. Quanto o senhor pode me oferecer pela intermediação do equipamento?
+076. KAIO: Entendido, seu Wanderlei. Nesse caso, eu vou ler só o contrato, que é o que me interessa. Quanto o senhor pode me oferecer pela intermediação do equipamento?
      카이우: 알겠습니다, 완데를레이 씨. 그럼 저는 관심 있는 계약서만 읽겠습니다. 장비 중개에 대해 얼마를 제안하실 수 있나요?
 
-071. WANDERLEI: Meu filho, vou te dizer a verdade: eu não vendo equipamento, eu só facilito o pagamento. O equipamento vem do Contrato catorze, e quem cuida disso é um grupo de São Paulo. Eu só recebo o dinheiro, faço a troca e deixo tudo organizado.
+077. WANDERLEI: Meu filho, vou te dizer a verdade: eu não vendo equipamento, eu só facilito o pagamento. O equipamento vem do Contrato catorze, e quem cuida disso é um grupo de São Paulo. Eu só recebo o dinheiro, faço a troca e deixo tudo organizado.
      완데를레이: 젊은이, 사실을 말하죠. 저는 장비를 팔지 않고 지불만 돕습니다. 장비는 계약 14에서 오고 그건 상파울루 그룹이 관리해요. 저는 돈을 받아 바꾸고 모든 걸 정리해 둘 뿐이에요.
 
-072. KAIO: Contrato catorze, entendi. E o grupo de São Paulo tem nome, ou é só "o grupo"? Eu preciso de um nome pra mandar a minha proposta, senão eu vou ficar escrevendo pro vento.
+078. KAIO: Contrato catorze, entendi. E o grupo de São Paulo tem nome, ou é só "o grupo"? Eu preciso de um nome pra mandar a minha proposta, senão eu vou ficar escrevendo pro vento.
      카이우: 계약 14, 알겠어요. 상파울루 그룹에 이름이 있나요, 아니면 그냥 "그룹"인가요? 제안서를 보낼 이름이 필요해요, 안 그러면 바람에게 쓰는 셈이에요.
 
 
 ### 장면 7 — 환전소 사무실, 조금 뒤 (완데를레이가 이름을 피하고, 카이우가 시계 신호를 보내려는 순간 전화가 걸려 온다)
-073. WANDERLEI: Meu filho, eu não gosto de dar nome por telefone nem por conversa. Dou o endereço de e-mail do contato, e o senhor se apresenta. Se eles gostarem de você, respondem. Se não gostarem, o senhor fica sabendo na hora, porque eles não respondem nada.
+079. WANDERLEI: Meu filho, eu não gosto de dar nome por telefone nem por conversa. Dou o endereço de e-mail do contato, e o senhor se apresenta. Se eles gostarem de você, respondem. Se não gostarem, o senhor fica sabendo na hora, porque eles não respondem nada.
      완데를레이: 젊은이, 나는 전화로도 대화로도 이름을 주는 걸 싫어합니다. 연락처 이메일 주소를 줄 테니 직접 소개하세요. 마음에 들면 답하고 안 들면 아무 답이 없으니 바로 알게 될 거요.
 
-074. KAIO: Justo. Eu vou preparar uma apresentação curta, com a minha experiência e as minhas necessidades. O senhor sabe se eles preferem em português, ou em inglês?
+080. KAIO: Justo. Eu vou preparar uma apresentação curta, com a minha experiência e as minhas necessidades. O senhor sabe se eles preferem em português, ou em inglês?
      카이우: 공정하네요. 제 경력과 필요를 담은 짧은 소개서를 준비하겠습니다. 포르투갈어를 선호하는지 영어를 선호하는지 아세요?
 
-075. WANDERLEI: Tanto faz. O que eles querem é cabeça fria, nome limpo e dinheiro à vista. Ah, com licença, é o meu telefone. Eu preciso atender, é uma pessoa que não gosta de esperar.
+081. WANDERLEI: Tanto faz. O que eles querem é cabeça fria, nome limpo e dinheiro à vista. Ah, com licença, é o meu telefone. Eu preciso atender, é uma pessoa que não gosta de esperar.
      완데를레이: 상관없어요. 그들이 원하는 건 냉정한 머리, 깨끗한 이름, 즉시 지불할 돈이에요. 아, 실례합니다, 제 전화예요. 받아야 해요, 기다리는 걸 싫어하는 분이거든요.
 
-076. WANDERLEI: Alô, boa tarde. Sim, eu estou com ele aqui. Sim, ele parece um bom rapaz. Não, não tem problema nenhum. Eu cuido do assunto como combinamos. Pode deixar, eu faço hoje mesmo.
+082. WANDERLEI: Alô, boa tarde. Sim, eu estou com ele aqui. Sim, ele parece um bom rapaz. Não, não tem problema nenhum. Eu cuido do assunto como combinamos. Pode deixar, eu faço hoje mesmo.
      완데를레이: 여보세요, 안녕하세요. 네, 지금 같이 있습니다. 네, 좋은 청년 같습니다. 아뇨, 아무 문제 없습니다. 합의한 대로 제가 처리하겠습니다. 걱정 마세요, 오늘 안에 하겠습니다.
 
-077. KAIO: Seu Wanderlei, o senhor quer que eu saia da sala pra atender com mais privacidade? Eu posso esperar na porta, sem problema nenhum, e aproveito pra tomar mais um café.
+083. KAIO: Seu Wanderlei, o senhor quer que eu saia da sala pra atender com mais privacidade? Eu posso esperar na porta, sem problema nenhum, e aproveito pra tomar mais um café.
      카이우: 완데를레이 씨, 더 편하게 통화하시도록 제가 방 밖으로 나갈까요? 문 앞에서 기다려도 괜찮고 그 사이 커피 한 잔 더 하겠습니다.
 
-078. WANDERLEI: Não precisa, meu filho. Era um amigo de São Paulo, perguntando se o senhor é de confiança. Eu falei que sim. Agora, mudando de assunto, eu preciso que o senhor me mostre o dinheiro que trouxe, pra eu avaliar a seriedade da sua proposta.
+084. WANDERLEI: Não precisa, meu filho. Era um amigo de São Paulo, perguntando se o senhor é de confiança. Eu falei que sim. Agora, mudando de assunto, eu preciso que o senhor me mostre o dinheiro que trouxe, pra eu avaliar a seriedade da sua proposta.
      완데를레이: 괜찮아요, 젊은이. 상파울루 친구가 당신이 믿을 만한지 묻는 전화였어요. 그렇다고 했죠. 그럼 화제를 돌려서 제안의 진지함을 가늠하게 가져온 돈을 보여 주세요.
 
-079. KAIO: Claro. Aqui está a mala. Cem mil reais em notas de cem, com a cinta do banco, como o senhor pediu. Eu só peço que o senhor confirme na máquina na minha frente, pra evitar mal-entendido depois.
+085. KAIO: Claro. Aqui está a mala. Cem mil reais em notas de cem, com a cinta do banco, como o senhor pediu. Eu só peço que o senhor confirme na máquina na minha frente, pra evitar mal-entendido depois.
      카이우: 물론이죠. 여기 가방입니다. 요청하신 대로 은행 띠지가 둘린 백 헤알권 십만 헤알이에요. 나중에 오해가 없게 제 앞에서 기계로 확인해 주시길 부탁해요.
 
-080. WANDERLEI: Excelente cuidado. Dona Fátima, conte o dinheiro do senhor Mendonça na frente dele. E depois, o senhor me assina esta ficha de cadastro, só pra a casa ficar em ordem. Tem nome, CPF e endereço.
+086. WANDERLEI: Excelente cuidado. Dona Fátima, conte o dinheiro do senhor Mendonça na frente dele. E depois, o senhor me assina esta ficha de cadastro, só pra a casa ficar em ordem. Tem nome, CPF e endereço.
      완데를레이: 훌륭한 신중함이에요. 파치마 부인, 멘돈사 씨 돈을 그분 앞에서 세어 주세요. 그리고 이 가입 카드에 서명해 주세요, 가게가 질서를 갖추도록요. 이름, CPF, 주소가 있어요.
 
-081. KAIO: Sem problema, mas o meu endereço no Rio é de escritório, porque eu moro de aluguel e mudo muito. Pode ser o do meu sócio, que é fixo?
+087. KAIO: Sem problema, mas o meu endereço no Rio é de escritório, porque eu moro de aluguel e mudo muito. Pode ser o do meu sócio, que é fixo?
      카이우: 문제없어요, 하지만 리우 주소는 사무실 거예요, 세 들어 살아서 자주 옮기거든요. 고정된 동업자 주소를 써도 될까요?
 
-082. WANDERLEI: Pode ser qualquer um que o senhor consiga comprovar. A gente é flexível, mas não é bobo. Se o endereço for falso, a gente fica sabendo em cinco minutos, e não gosta de gente que mente na ficha.
+088. WANDERLEI: Pode ser qualquer um que o senhor consiga comprovar. A gente é flexível, mas não é bobo. Se o endereço for falso, a gente fica sabendo em cinco minutos, e não gosta de gente que mente na ficha.
      완데를레이: 증명할 수 있는 주소면 뭐든 괜찮아요. 우린 융통성이 있지만 바보는 아닙니다. 주소가 거짓이면 오 분 안에 알게 되고, 가입 카드에 거짓말하는 사람은 싫어하죠.
 
-083. KAIO: Entendi bem. Eu não tenho nada a esconder. Vou colocar o endereço do meu sócio, e depois mando a conta de luz pelo e-mail. Aliás, eu estou sentindo um calor danado aqui, e o senhor?
+089. KAIO: Entendi bem. Eu não tenho nada a esconder. Vou colocar o endereço do meu sócio, e depois mando a conta de luz pelo e-mail. Aliás, eu estou sentindo um calor danado aqui, e o senhor?
      카이우: 잘 알겠습니다. 숨길 게 없어요. 동업자 주소를 적고 나중에 전기요금 고지서를 이메일로 보내겠습니다. 그런데 여기가 엄청 더운데 선생님은 어떠세요?
+
+090. FÁTIMA: Seu Wanderlei, desculpe interromper, mas o senhor Quirino está na linha dois e pergunta se o carro vai buscar a encomenda hoje à noite.
+     파치마: 완데를레이 씨, 말씀 중에 죄송하지만 키리누 씨가 2번 선에 있고 오늘 밤 차가 주문품을 가지러 가는지 묻습니다.
+
+091. WANDERLEI: Diga que sim, que o carro passa às nove, e que ele não ligue de novo, porque eu não gosto de repetir o que já combinei.
+     완데를레이: 그렇다고 하고 차가 아홉 시에 간다고 해요, 그리고 다시 전화하지 말라고 해요, 이미 정한 걸 반복하는 건 싫으니까요.
 
 
 ### 장면 8 — 환전소 문 앞과 카페, 오후 늦게 (면담을 마친 카이우가 시모니와 만나 관찰한 것을 정리한다)
-084. WANDERLEI: Foi um prazer, senhor Mendonça. Volte na quinta, com a proposta pronta, e eu te apresento a um amigo que entende muito de equipamento. Leve um pãozinho pra viagem, que o pão de queijo daqui é o melhor da cidade.
+092. WANDERLEI: Foi um prazer, senhor Mendonça. Volte na quinta, com a proposta pronta, e eu te apresento a um amigo que entende muito de equipamento. Leve um pãozinho pra viagem, que o pão de queijo daqui é o melhor da cidade.
      완데를레이: 즐거웠습니다, 멘돈사 씨. 목요일에 제안서를 준비해서 다시 오세요, 장비를 잘 아는 친구를 소개해 드리죠. 여행 가시면서 먹을 빵을 가져가세요, 이 집 치즈빵이 시에서 제일 맛있어요.
 
-085. KAIO: Muito obrigado, seu Wanderlei. Eu volto na quinta. Fica com Deus, e dá um abraço na Dona Fátima por mim.
+093. KAIO: Muito obrigado, seu Wanderlei. Eu volto na quinta. Fica com Deus, e dá um abraço na Dona Fátima por mim.
      카이우: 정말 감사합니다, 완데를레이 씨. 목요일에 다시 올게요. 하느님과 함께하시고, 파치마 부인께 제 안부 전해 주세요.
 
-086. SIMONE: Você saiu com uma xícara de café na mão, então deu tudo certo. Eu vi o homem de maleta que entrou logo depois de você e saiu com uma sacola preta. A mesma sacola de couro com um desenho de globo na lateral.
+094. SIMONE: Você saiu com uma xícara de café na mão, então deu tudo certo. Eu vi o homem de maleta que entrou logo depois de você e saiu com uma sacola preta. A mesma sacola de couro com um desenho de globo na lateral.
      시모니: 손에 커피잔을 들고 나왔으니 다 잘됐네요. 당신 바로 뒤에 들어간 가방 든 남자가 검은 자루를 들고 나왔어요. 옆면에 지구본 그림이 있는 같은 가죽 자루였어요.
 
-087. KAIO: Um globo, igualzinho ao da cinta. Simone, o desenho está no ponto um e no ponto três da cadeia: na cinta do dinheiro que entra e na sacola do dinheiro que sai. Isso é uma assinatura.
+095. KAIO: Um globo, igualzinho ao da cinta. Simone, o desenho está no ponto um e no ponto três da cadeia: na cinta do dinheiro que entra e na sacola do dinheiro que sai. Isso é uma assinatura.
      카이우: 띠지와 똑같은 지구본이에요. 시모니, 그 그림이 돈 사슬의 첫째와 셋째 지점에 있어요. 들어오는 돈의 띠지와 나가는 돈의 자루에요. 이건 서명이에요.
 
-088. SIMONE: Eu fotografei o homem de maleta e a placa do carro dele, um sedã cinza com placa de São Paulo. Dois agentes meus já estão atrás dele, a pé e de moto, sem chamar atenção.
+096. SIMONE: Eu fotografei o homem de maleta e a placa do carro dele, um sedã cinza com placa de São Paulo. Dois agentes meus já estão atrás dele, a pé e de moto, sem chamar atenção.
      시모니: 가방 든 남자와 그의 차 번호판을 찍었어요, 상파울루 번호판의 회색 세단이에요. 제 요원 둘이 걸어서, 오토바이로 눈에 띄지 않게 이미 뒤쫓고 있어요.
 
-089. KAIO: Ótimo. O que eu percebi lá dentro, e vou resumir pra gente não esquecer: primeiro, o preço do ouro é dez reais acima do mercado, o que é prejuízo proposital. Segundo, o dinheiro entra por uma porta e sai por outra, sem passar pelo banco. Terceiro, o Wanderlei falou em "sócios do exterior" e "grupo de São Paulo".
+097. KAIO: Ótimo. O que eu percebi lá dentro, e vou resumir pra gente não esquecer: primeiro, o preço do ouro é dez reais acima do mercado, o que é prejuízo proposital. Segundo, o dinheiro entra por uma porta e sai por outra, sem passar pelo banco. Terceiro, o Wanderlei falou em "sócios do exterior" e "grupo de São Paulo".
      카이우: 안에서 알아챈 걸 잊지 않게 요약할게요. 첫째, 금값이 시세보다 십 헤알 높은데 이건 의도된 손해예요. 둘째, 돈은 한 문으로 들어와 다른 문으로 나가고 은행을 거치지 않아요. 셋째, 완데를레이가 "해외 파트너"와 "상파울루 그룹"을 말했어요.
 
-090. SIMONE: Isso é bastante pra abrir uma frente nova. Mas me diz uma coisa: você teve medo, em algum momento? Eu fiquei olhando a sua mão, e ela estava firme.
+098. SIMONE: Isso é bastante pra abrir uma frente nova. Mas me diz uma coisa: você teve medo, em algum momento? Eu fiquei olhando a sua mão, e ela estava firme.
      시모니: 새 수사선을 열기에 충분해요. 그런데 말해 줘요, 어느 순간 무서웠나요? 당신 손을 보고 있었는데 안정적이었어요.
 
-091. KAIO: Tive medo quando ele atendeu o telefone e disse "ele parece um bom rapaz". Eu pensei: se a voz do outro lado não gostar de mim, a sala fica pequena. Mas a Dona Marisa me ensinou a pensar numa comida gostosa, e eu pensei em bolo de fubá.
+099. KAIO: Tive medo quando ele atendeu o telefone e disse "ele parece um bom rapaz". Eu pensei: se a voz do outro lado não gostar de mim, a sala fica pequena. Mas a Dona Marisa me ensinou a pensar numa comida gostosa, e eu pensei em bolo de fubá.
      카이우: 그가 전화를 받고 "좋은 청년 같다"고 했을 때 무서웠어요. 반대편 목소리가 저를 마음에 안 들어 하면 방이 좁아질 거라고 생각했죠. 하지만 마리자 부인이 맛있는 음식을 떠올리라고 가르쳐 줬고 저는 옥수수 케이크를 떠올렸어요.
 
-092. SIMONE: Bolo de fubá salvou a investigação, vou anotar no relatório. Falando sério: você foi bem. O Wanderlei é um homem esperto, e quem passa um quarto de hora com ele sem se entregar já merece medalha.
+100. SIMONE: Bolo de fubá salvou a investigação, vou anotar no relatório. Falando sério: você foi bem. O Wanderlei é um homem esperto, e quem passa um quarto de hora com ele sem se entregar já merece medalha.
      시모니: 옥수수 케이크가 수사를 살렸네요, 보고서에 적어 둘게요. 진지하게, 잘했어요. 완데를레이는 영리한 사람이고 십오 분을 같이 보내고도 들키지 않은 사람은 메달을 받을 만해요.
 
-093. KAIO: Medalha eu dispenso, mas aceito uma água gelada. Eu estou com a camisa colada nas costas, e a minha boca está seca como o rio no mês de setembro.
+101. KAIO: Medalha eu dispenso, mas aceito uma água gelada. Eu estou com a camisa colada nas costas, e a minha boca está seca como o rio no mês de setembro.
      카이우: 메달은 사양하지만 차가운 물은 받겠어요. 셔츠가 등에 붙었고 입은 구월의 강처럼 말랐어요.
+
+102. KAIO: Outra coisa que eu notei: a Dona Fátima olhou três vezes pro relógio de parede enquanto o Wanderlei falava ao telefone. Parecia que ela estava marcando o tempo da ligação.
+     카이우: 또 하나 눈치챈 게 있어요. 완데를레이가 통화하는 동안 파치마 부인이 벽시계를 세 번 봤어요. 통화 시간을 재는 것 같았어요.
+
+103. SIMONE: Boa observação. Uma funcionária que cronometra o chefe é uma funcionária que já viu muita coisa. Quando a hora chegar, ela pode ser a pessoa mais valiosa da casa.
+     시모니: 좋은 관찰이에요. 상사를 시간 재는 직원은 이미 많은 걸 본 직원이에요. 때가 오면 그 집에서 가장 가치 있는 사람일 수도 있어요.
 
 
 ### 장면 9 — 산타렝 호텔 방, 밤 (타데우가 띠지와 서류의 표식을 대조해 지구본의 의미를 확인한다)
-094. TADEU: Kaio, eu tenho notícia boa e notícia que vai te dar um frio na barriga. Mandei a foto da cinta pro laboratório e pedi uma comparação com os quatro papéis de transporte que a gente pegou em Belém, visse?
+104. TADEU: Kaio, eu tenho notícia boa e notícia que vai te dar um frio na barriga. Mandei a foto da cinta pro laboratório e pedi uma comparação com os quatro papéis de transporte que a gente pegou em Belém, visse?
      타데우: 카이우, 좋은 소식과 배가 서늘해질 소식이 있어요. 띠지 사진을 연구소에 보내 벨렝에서 확보한 네 장의 운송 서류와 비교해 달라고 했어요, 알죠?
 
-095. KAIO: Pode falar a parte do frio na barriga primeiro, que a boa eu guardo pra sobremesa.
+105. KAIO: Pode falar a parte do frio na barriga primeiro, que a boa eu guardo pra sobremesa.
      카이우: 배가 서늘해지는 쪽부터 말해요, 좋은 소식은 후식으로 남겨 둘게요.
 
-096. TADEU: O globo com T e N da cinta é igualzinho ao carimbo redondo dos quatro papéis de Belém. Mesmo desenho, mesma espessura de linha, mesma letra inclinada. Quem fez um fez o outro. Não é coincidência, é assinatura.
+106. TADEU: O globo com T e N da cinta é igualzinho ao carimbo redondo dos quatro papéis de Belém. Mesmo desenho, mesma espessura de linha, mesma letra inclinada. Quem fez um fez o outro. Não é coincidência, é assinatura.
      타데우: 띠지의 T와 N이 든 지구본은 벨렝 네 서류의 둥근 도장과 똑같아요. 같은 그림, 같은 선 굵기, 같은 기울어진 글자. 하나를 만든 쪽이 다른 걸 만들었어요. 우연이 아니라 서명이에요.
 
-097. HELENA: Então o câmbio do seu Wanderlei não é só uma casa que troca dinheiro. Ele faz parte da rede que a gente persegue desde o Amazonas, e talvez seja mais que um funcionário: ele está num cargo de confiança, ou é dono só no nome.
+107. HELENA: Então o câmbio do seu Wanderlei não é só uma casa que troca dinheiro. Ele faz parte da rede que a gente persegue desde o Amazonas, e talvez seja mais que um funcionário: ele está num cargo de confiança, ou é dono só no nome.
      엘레나: 그럼 완데를레이 씨의 환전소는 돈을 바꾸는 가게만이 아니에요. 아마존 이래로 우리가 쫓는 조직의 일부이고, 어쩌면 직원 이상이에요, 신임받는 자리에 있거나 이름만 주인이죠.
 
-098. KAIO: É o que eu penso. Ele falou em "sócios do exterior que preferem ficar na sombra", e o telefonema foi com alguém que decide. Na cabeça dele, ele é dono, mas na prática, alguém lá em cima mexe os fios.
+108. KAIO: É o que eu penso. Ele falou em "sócios do exterior que preferem ficar na sombra", e o telefonema foi com alguém que decide. Na cabeça dele, ele é dono, mas na prática, alguém lá em cima mexe os fios.
      카이우: 저도 그렇게 생각해요. "그림자에 머물기를 선호하는 해외 파트너"를 말했고 전화는 결정권자와 한 거였어요. 그의 머릿속에선 자기가 주인이지만 실제로는 위의 누군가가 줄을 당겨요.
 
-099. TADEU: E a boa notícia: o homem do carro cinza de São Paulo foi seguido pela equipe da delegada até um prédio comercial perto da Paulista. Ele ficou vinte minutos e saiu sem a sacola. Só deixei de te contar o nome do prédio, que é um segredo da bandeja.
+109. TADEU: E a boa notícia: o homem do carro cinza de São Paulo foi seguido pela equipe da delegada até um prédio comercial perto da Paulista. Ele ficou vinte minutos e saiu sem a sacola. Só deixei de te contar o nome do prédio, que é um segredo da bandeja.
      타데우: 그리고 좋은 소식이에요. 회색 차 남자를 형사님 팀이 파울리스타 근처 상업 건물까지 따라갔어요. 이십 분 있다가 자루 없이 나왔고요. 건물 이름은 안 알려 드렸는데 그건 쟁반 위의 비밀이에요.
 
-100. HELENA: Não precisa dar o nome do prédio agora, Tadeu. A gente vai segurar essa informação até ter certeza do que tem lá dentro. Mas me fala: o que mais o laboratório achou?
+110. HELENA: Não precisa dar o nome do prédio agora, Tadeu. A gente vai segurar essa informação até ter certeza do que tem lá dentro. Mas me fala: o que mais o laboratório achou?
      엘레나: 건물 이름은 지금 안 줘도 돼요, 타데우. 안에 뭐가 있는지 확실해질 때까지 그 정보를 잡고 있을 거예요. 그런데 말해요, 연구소가 또 뭘 찾았죠?
 
-101. TADEU: Achou impressão digital em duas notas do maço. Uma é da Dona Fátima, e a outra é de uma pessoa que ainda não está no cadastro. Eu vou cruzar com a base nacional amanhã cedo.
+111. TADEU: Achou impressão digital em duas notas do maço. Uma é da Dona Fátima, e a outra é de uma pessoa que ainda não está no cadastro. Eu vou cruzar com a base nacional amanhã cedo.
      타데우: 다발 속 지폐 두 장에서 지문을 찾았어요. 하나는 파치마 부인 것이고 다른 하나는 아직 등록 안 된 사람이에요. 내일 아침 전국 데이터와 대조할게요.
 
-102. KAIO: Eu preciso confessar uma coisa: ele me chamou de volta na quinta-feira, com a proposta pronta, e vai me apresentar a um amigo. Esse amigo, eu aposto, é o primeiro passo pra gente chegar ao grupo de São Paulo.
+112. KAIO: Eu preciso confessar uma coisa: ele me chamou de volta na quinta-feira, com a proposta pronta, e vai me apresentar a um amigo. Esse amigo, eu aposto, é o primeiro passo pra gente chegar ao grupo de São Paulo.
      카이우: 고백할 게 있어요. 목요일에 제안서를 준비해서 다시 오라고 했고 친구를 소개해 준대요. 그 친구가 상파울루 그룹에 닿는 첫걸음일 거라고 장담해요.
 
-103. HELENA: Eu aposto com você. Mas a gente vai puxar o fio da meada pelo outro lado também, o do dinheiro que sai. Tadeu, eu quero a lista de todas as transferências que o câmbio fez nos últimos seis meses pra empresas de São Paulo.
+113. HELENA: Eu aposto com você. Mas a gente vai puxar o fio da meada pelo outro lado também, o do dinheiro que sai. Tadeu, eu quero a lista de todas as transferências que o câmbio fez nos últimos seis meses pra empresas de São Paulo.
      엘레나: 저도 같은 쪽에 걸게요. 하지만 반대쪽, 나가는 돈의 방향에서도 실마리를 당길 거예요. 타데우, 환전소가 지난 육 개월간 상파울루 회사들에 보낸 이체 전부의 목록을 원해요.
 
-104. TADEU: Já estou com ela, chefe. São duzentas e doze transferências. A maioria é pequena, mas tem uma que se repete todo mês, no mesmo dia, do mesmo valor, pra uma empresa com a descrição "serviços de publicidade".
+114. TADEU: Já estou com ela, chefe. São duzentas e doze transferências. A maioria é pequena, mas tem uma que se repete todo mês, no mesmo dia, do mesmo valor, pra uma empresa com a descrição "serviços de publicidade".
      타데우: 이미 갖고 있어요, 상관님. 이체는 이백열두 건이에요. 대부분 소액인데 매달 같은 날 같은 금액이 한 회사로 나가는 게 있고 내역은 "광고 서비스"예요.
 
-105. KAIO: Publicidade? Um câmbio no meio do Pará pagando publicidade todo mês em São Paulo? Isso não bate com o tamanho da loja, e muito menos com o tipo de cliente que eu vi lá.
+115. KAIO: Publicidade? Um câmbio no meio do Pará pagando publicidade todo mês em São Paulo? Isso não bate com o tamanho da loja, e muito menos com o tipo de cliente que eu vi lá.
      카이우: 광고요? 파라 한복판의 환전소가 매달 상파울루에 광고비를 낸다고요? 가게 규모와 안 맞고 거기서 본 고객 유형과는 더더욱 안 맞아요.
 
-106. HELENA: Exatamente o que eu pensei. Qual é o nome da empresa, Tadeu? Eu quero ouvir primeiro, antes de olhar o papel, porque o nome conta uma história.
+116. HELENA: Exatamente o que eu pensei. Qual é o nome da empresa, Tadeu? Eu quero ouvir primeiro, antes de olhar o papel, porque o nome conta uma história.
      엘레나: 제가 생각한 바로 그거예요. 회사 이름이 뭐죠, 타데우? 서류를 보기 전에 먼저 듣고 싶어요, 이름이 이야기를 들려주니까요.
 
-107. TADEU: O nome é "Agência Aurora Produções e Eventos". A conta de destino fica num banco de São Paulo, e o responsável legal se chama Rodrigo Salgado. Eu já mandei a ficha dele pro seu e-mail, chefe.
+117. TADEU: O nome é "Agência Aurora Produções e Eventos". A conta de destino fica num banco de São Paulo, e o responsável legal se chama Rodrigo Salgado. Eu já mandei a ficha dele pro seu e-mail, chefe.
      타데우: 이름은 "아젠시아 아우로라 프로두송이스 이 에벤투스"예요. 수취 계좌는 상파울루의 한 은행에 있고 법적 대표는 로드리구 살가두예요. 상관님 이메일로 이미 그의 정보를 보냈어요.
+
+118. KAIO: Chefe, e a Dona Fátima? Ela contou o dinheiro sem hesitar, mas pareceu nervosa quando eu perguntei da cinta. Eu acho que ela sabe mais do que diz.
+     카이우: 상관님, 파치마 부인은요? 망설임 없이 돈을 셌지만 제가 띠지를 물었을 때 긴장해 보였어요. 말하는 것보다 더 많이 아는 것 같아요.
+
+119. HELENA: Pode ser, mas a gente não pressiona ninguém sem prova. Um funcionário assustado é alguém que a gente pode proteger, se for o caso. Guarda essa impressão no relatório.
+     엘레나: 그럴 수 있지만 증거 없이 누구도 압박하지 않아요. 겁먹은 직원은 필요하면 우리가 보호할 수 있는 사람이에요. 그 인상을 보고서에 적어 두세요.
 
 
 ### 장면 10 — 산타렝 호텔 방과 선착장, 이튿날 이른 아침 (다음 행선지를 정하고 베투 선장과 작별한다)
-108. HELENA: Kaio, eu li a ficha do Rodrigo Salgado durante a noite. Quarenta e cinco anos, um homem de palavra bonita, dono de uma agência de modelos e de eventos que cresceu muito rápido nos últimos quatro anos. É o tipo de empresa que ninguém questiona.
+120. HELENA: Kaio, eu li a ficha do Rodrigo Salgado durante a noite. Quarenta e cinco anos, um homem de palavra bonita, dono de uma agência de modelos e de eventos que cresceu muito rápido nos últimos quatro anos. É o tipo de empresa que ninguém questiona.
      엘레나: 카이우, 밤새 로드리구 살가두의 정보를 읽었어요. 마흔다섯 살, 말솜씨가 좋고 최근 사 년 사이 아주 빠르게 성장한 모델·행사 에이전시 대표예요. 아무도 의심하지 않는 종류의 회사죠.
 
-109. KAIO: Uma agência de modelos recebendo dinheiro de um câmbio do Pará. Eu confesso que não consigo imaginar a ligação, mas eu consigo imaginar um jeito de descobrir: chegar perto, como cliente, com uma história boa.
+121. KAIO: Uma agência de modelos recebendo dinheiro de um câmbio do Pará. Eu confesso que não consigo imaginar a ligação, mas eu consigo imaginar um jeito de descobrir: chegar perto, como cliente, com uma história boa.
      카이우: 파라 환전소에서 돈을 받는 모델 에이전시라니. 어떤 연결인지 상상이 안 되지만 알아낼 방법은 상상돼요. 구미가 당기는 이야기를 가진 고객으로 가까이 가는 거죠.
 
-110. HELENA: A gente vai chegar perto, mas com outro nome. Hoje você viaja pra São Paulo, e o Tadeu monta a sua história de cobertura enquanto você voa. Você não entra lá como Mendonça, e nem como funcionário de ninguém.
+122. HELENA: A gente vai chegar perto, mas com outro nome. Hoje você viaja pra São Paulo, e o Tadeu monta a sua história de cobertura enquanto você voa. Você não entra lá como Mendonça, e nem como funcionário de ninguém.
      엘레나: 가까이 갈 거예요, 하지만 다른 이름으로요. 오늘 상파울루로 가고, 비행 중에 타데우가 당신의 위장 이야기를 만들 거예요. 멘돈사로도, 누구의 직원으로도 들어가지 않아요.
 
-111. KAIO: Entendido. E a quinta-feira, com o Wanderlei? A gente cancela? Eu prometi que voltaria com a proposta, e ele é um homem que não esquece promessa.
+123. KAIO: Entendido. E a quinta-feira, com o Wanderlei? A gente cancela? Eu prometi que voltaria com a proposta, e ele é um homem que não esquece promessa.
      카이우: 알겠습니다. 완데를레이와의 목요일은요? 취소하나요? 제안서를 들고 다시 오겠다고 약속했고 그는 약속을 잊지 않는 사람이에요.
 
-112. HELENA: Não cancela, mas quem vai é a delegada Simone, com um agente à paisana, se passando por assistente do senhor Mendonça. Você precisa sair de cena antes de ele fazer perguntas demais sobre o seu passado.
+124. HELENA: Não cancela, mas quem vai é a delegada Simone, com um agente à paisana, se passando por assistente do senhor Mendonça. Você precisa sair de cena antes de ele fazer perguntas demais sobre o seu passado.
      엘레나: 취소하지 않지만 시모니 형사님이 사복 요원과 함께 멘돈사 씨의 비서 역할로 가요. 그가 당신의 과거에 대해 질문을 너무 많이 하기 전에 당신은 무대에서 빠져야 해요.
 
-113. KAIO: Faz sentido. Eu me despeço do Capitão Beto agora, e vou pro aeroporto, rumo a São Paulo, com a mala vazia e a cabeça cheia. Ele me deu uma bota de presente, e eu quero devolver com um bilhete.
+125. KAIO: Faz sentido. Eu me despeço do Capitão Beto agora, e vou pro aeroporto, rumo a São Paulo, com a mala vazia e a cabeça cheia. Ele me deu uma bota de presente, e eu quero devolver com um bilhete.
      카이우: 말이 되네요. 지금 베투 선장님께 작별 인사를 하고 가방은 비고 머릿속은 가득 찬 채로 상파울루행 공항으로 갈게요. 장화를 선물로 받았는데 쪽지를 써서 돌려드리고 싶어요.
 
-114. CAPITÃO BETO: Rapaz, você não vai devolver bota nenhuma. Bota de presente a gente não devolve. Fica com ela, e quando você voltar ao Pará, calça de novo e vem me visitar. A minha comadre já mandou um pote de tacacá pra você levar pro Rio.
+126. CAPITÃO BETO: Rapaz, você não vai devolver bota nenhuma. Bota de presente a gente não devolve. Fica com ela, e quando você voltar ao Pará, calça de novo e vem me visitar. A minha comadre já mandou um pote de tacacá pra você levar pro Rio.
      베투 선장: 젊은이, 장화는 돌려주는 거 아니야. 선물한 장화는 되돌리지 않아. 간직하고 파라에 다시 오면 신고 나를 찾아오게. 대모가 리우로 가져갈 타카카 한 통을 벌써 보냈어.
 
-115. KAIO: Capitão, o senhor é o melhor barqueiro que eu já conheci. Eu aprendi muita coisa nesses dias: sobre papel, sobre rádio, sobre desconfiança, e sobre moqueca. Se eu tiver uma chance de voltar, eu volto de braços abertos.
+127. KAIO: Capitão, o senhor é o melhor barqueiro que eu já conheci. Eu aprendi muita coisa nesses dias: sobre papel, sobre rádio, sobre desconfiança, e sobre moqueca. Se eu tiver uma chance de voltar, eu volto de braços abertos.
      카이우: 선장님, 제가 만난 최고의 뱃사공이세요. 이 며칠간 서류, 무전, 의심, 모케카까지 많은 걸 배웠어요. 다시 올 기회가 있으면 두 팔 벌려 오겠습니다.
 
-116. CAPITÃO BETO: Eu estarei aqui, rapaz, com o rio, o barco e o café quente. E quando você falar com a sua mãe, diz que o Capitão Beto mandou lembranças e que você comeu peixe de verdade.
+128. CAPITÃO BETO: Eu estarei aqui, rapaz, com o rio, o barco e o café quente. E quando você falar com a sua mãe, diz que o Capitão Beto mandou lembranças e que você comeu peixe de verdade.
      베투 선장: 나는 여기 있겠네, 젊은이, 강과 배와 따뜻한 커피와 함께. 어머니와 통화할 때 베투 선장이 안부를 전했고 자네가 진짜 생선을 먹었다고 전하게.
 
-117. KAIO: Eu falo. E também falo que o senhor fez as perguntas certas, e o seu Raimundo deixou a pedra branca no lugar certo. O Pará me ensinou uma coisa: o rio sempre sabe mais do que o homem.
+129. KAIO: Eu falo. E também falo que o senhor fez as perguntas certas, e o seu Raimundo deixou a pedra branca no lugar certo. O Pará me ensinou uma coisa: o rio sempre sabe mais do que o homem.
      카이우: 그렇게 전할게요. 선장님이 알맞은 질문을 했고 하이문두 씨가 흰 돌을 알맞은 곳에 놓았다고도요. 파라가 가르쳐 준 게 하나 있어요. 강은 사람보다 항상 더 많이 안다는 거예요.
 
-118. CAPITÃO BETO: E o homem do rio precisa ouvir o que o rio diz. Vai, rapaz, o avião não espera. Quando a gente se encontrar de novo, quero te ver com os dois pés dentro da lama, sem medo.
+130. CAPITÃO BETO: E o homem do rio precisa ouvir o que o rio diz. Vai, rapaz, o avião não espera. Quando a gente se encontrar de novo, quero te ver com os dois pés dentro da lama, sem medo.
      베투 선장: 그리고 강 사람은 강이 하는 말을 들어야 하지. 가게, 젊은이, 비행기는 기다려 주지 않아. 다시 만나면 두 발을 진흙에 담근 채 겁 없이 선 자네를 보고 싶군.
 
-119. KAIO: Combinado, Capitão. Até a próxima. E se o Azulão ganhar domingo, eu mando uma mensagem em letras garrafais, só pra irritar o seu time da capital.
+131. KAIO: Combinado, Capitão. Até a próxima. E se o Azulão ganhar domingo, eu mando uma mensagem em letras garrafais, só pra irritar o seu time da capital.
      카이우: 약속이에요, 선장님. 다음에 또 뵙죠. 그리고 일요일에 아줄랑이 이기면 선장님 주도 팀을 약 올리려고 큰 글씨로 문자 보낼게요.
 
-120. CAPITÃO BETO: Manda. Eu respondo com uma foto de peixe, que é a minha arma secreta. Boa viagem, meu filho, e que Deus abençoe o seu caminho.
+132. CAPITÃO BETO: Manda. Eu respondo com uma foto de peixe, que é a minha arma secreta. Boa viagem, meu filho, e que Deus abençoe o seu caminho.
      베투 선장: 보내게. 나는 생선 사진으로 답하겠네, 그게 내 비밀 병기야. 잘 가게, 아들, 하느님이 자네 길을 축복하시길.
 
 

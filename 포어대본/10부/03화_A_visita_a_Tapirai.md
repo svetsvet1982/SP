@@ -58,7 +58,7 @@
 010. KAIO: Você falou "mesmo que seja desconfortável". Isso quer dizer que eu devo me preparar para comer algo que eu nunca comi?
      카이우: "불편해도"라고 하셨죠. 제가 한 번도 안 먹어 본 걸 먹을 각오를 해야 한다는 뜻인가요?
 
-011. BIRA: Com certeza. Lagarta, formiga, peixe com pimenta que faz o senhor chorar. Mas a minha avó faz questão de que o visitante prove, porque diz que a comida mostra se o homem sabe receber.
+011. BIRA: Com certeza. Lagarta, formiga, peixe com pimenta que faz o senhor chorar. Mas a minha avó costuma fazer questão de que o visitante prove, porque diz que a comida mostra se o homem sabe receber.
      비라: 물론이죠. 애벌레, 개미, 눈물이 나게 하는 고추를 넣은 생선요. 하지만 할머니는 손님이 꼭 맛보라고 하세요, 음식이 그 사람이 받을 줄 아는지 보여 준다고요.
 
 012. KAIO: Eu sou carioca, Bira. Eu já comi churrasquinho de gato, ou melhor, de "gato", em barraca na Central do Brasil, e sobrevivi. Pode contar comigo.
@@ -157,7 +157,7 @@
 042. BIRA: [em português, traduzindo] Ele diz que o nome verdadeiro dele é Kaio, e que a mãe dele o chama de "meu filho" cinquenta vezes por dia. Ele fez uma brincadeira, vovó, e eu acho que foi para o senhor rir.
      비라: [포르투갈어로 통역하며] 진짜 이름은 카이우이고 어머니가 하루에 쉰 번 "내 아들"이라고 부른다고 합니다. 할머니, 농담을 한 건데 웃으시라고 한 것 같아요.
 
-043. IRACEMA: [na língua da comunidade] Ha. Uma mãe que fala cinquenta vezes por dia tem o coração no lugar certo. Ele pôs as cartas na mesa logo no começo, o que é mais do que o governo fez em cem anos. Diga a ele para continuar.
+043. IRACEMA: [na língua da comunidade] Ha. Uma mãe que fala cinquenta vezes por dia tem o coração no lugar certo. Ele soube pôr as cartas na mesa logo no começo, o que é mais do que o governo fez em cem anos. Diga a ele para continuar.
      이라세마: [공동체 언어로] 하. 하루에 쉰 번 말하는 어머니는 마음이 제자리에 있구나. 처음부터 카드를 테이블에 올렸으니 정부가 백 년 동안 한 것보다 낫다. 계속하라고 일러 주렴.
 
 044. BIRA: Ela disse que uma mãe que fala cinquenta vezes por dia tem o coração no lugar. E que o senhor pôs as cartas na mesa logo de cara, o que o governo nunca fez com ela. Ela quer que o senhor continue.
@@ -316,93 +316,114 @@
 094. KAIO: Eu volto, Dona Iracema, quantas vezes forem precisas. Eu não pedi que a senhora me mostrasse nada, mas, se existe alguma coisa que prove o que a senhora ouviu, eu aguardo o dia em que sentir confiança, sem pressa.
      카이우: 다시 오겠습니다, 이라세마 어르신, 필요하면 몇 번이든요. 아무것도 보여 달라고 요청하진 않았지만 어르신이 들은 걸 증명할 무언가가 있다면 신뢰하실 때까지 서두르지 않고 기다리겠습니다.
 
+095. KAIO: Bira, uma coisa me ocorreu agora, e eu preciso dizer. Se os soldados voltarem para pressionar a sua avó, ela e a aldeia estão em risco por minha causa. Eu devia ter pensado nisso antes de pedir a conversa.
+     카이우: 비라, 지금 생각난 게 하나 있는데 말해야겠어요. 군인들이 돌아와 할머님을 압박하면 저 때문에 할머님과 마을이 위험해져요. 대화를 청하기 전에 생각했어야 했는데.
+
+096. BIRA: Eu pensei nisso antes do senhor, e conversei com ela. A minha avó disse que o risco já existia antes de o senhor chegar, e que o senhor, ao menos, chegou de mãos abertas. O fato de ela ver com bons olhos a sua visita já é uma proteção, porque os anciãos respeitam a decisão dela.
+     비라: 선생님보다 먼저 생각했고 할머니와 얘기했어요. 위험은 선생님이 오기 전에도 있었고 적어도 선생님은 빈손으로 오셨다고 하셨어요. 할머니가 방문을 좋게 보시는 것만으로도 보호가 돼요, 어른들이 할머니의 결정을 존중하니까요.
+
+097. KAIO: Mesmo assim, eu quero deixar um canal para você me avisar se alguma coisa mudar. Uma palavra simples, que não chame atenção: "chuva" se houver soldado na aldeia, "sol" se estiver tudo calmo.
+     카이우: 그래도 뭔가 바뀌면 알려 줄 수 있는 연락 수단을 남기고 싶어요. 눈에 띄지 않는 단순한 단어로요. 마을에 군인이 있으면 "비", 모두 조용하면 "해".
+
+098. BIRA: Combinado. Eu mando pelo rádio da canoa do Seu Odair, que sempre passa por aqui, e ele repassa para a vila. É mais lento que o celular, mas ninguém intercepta o que não é eletrônico.
+     비라: 합의됐어요. 항상 여기를 지나는 오다이르 선장님 카누 무전으로 보내면 선장님이 마을로 전해 줘요. 휴대폰보다 느리지만 전자 방식이 아니면 아무도 가로챌 수 없어요.
+
 ### 장면 8 — 강 하류로 돌아가는 카누 안, 금요일 17시 (비라와의 후속 대화, 교차 확인)
-095. KAIO: Bira, eu preciso te agradecer, e também te pedir uma coisa. Você traduziu cada frase com uma precisão que eu raramente vejo em intérprete profissional, e ainda manteve o tom dela. Como você faz isso?
+099. KAIO: Bira, eu preciso te agradecer, e também te pedir uma coisa. Você traduziu cada frase com uma precisão que eu raramente vejo em intérprete profissional, e ainda manteve o tom dela. Como você faz isso?
      카이우: 비라, 감사해야 하고 부탁도 하나 있어요. 당신은 전문 통역사에게서도 보기 드문 정확성으로 모든 문장을 통역했고 할머님의 어조도 유지했어요. 어떻게 하는 거죠?
 
-096. BIRA: Eu aprendi com ela, ao pé da letra, e depois com os livros. A minha avó diz que traduzir é carregar água com as mãos: se apertar demais, perde a água, e se afrouxar demais, também. É um equilíbrio.
+100. BIRA: Eu aprendi com ela, ao pé da letra, e depois com os livros. A minha avó diz que traduzir é carregar água com as mãos: se apertar demais, perde a água, e se afrouxar demais, também. É um equilíbrio.
      비라: 할머니에게서 글자 그대로 배웠고 그다음에 책에서 배웠어요. 할머니는 통역이 손으로 물을 나르는 거라고 하세요. 너무 쥐면 물이 새고 너무 풀어도 샌다고요. 균형이에요.
 
-097. KAIO: Uma ótima imagem. Então, vou te pedir o seguinte: de agora em diante, a gente faz uma verificação cruzada. Eu escrevo o que entendi, você lê, e só o que você confirmar vira informação. O que você não confirmar fica como dúvida.
+101. KAIO: Uma ótima imagem. Então, vou te pedir o seguinte: de agora em diante, a gente faz uma verificação cruzada. Eu escrevo o que entendi, você lê, e só o que você confirmar vira informação. O que você não confirmar fica como dúvida.
      카이우: 훌륭한 비유네요. 그럼 이렇게 부탁할게요. 이제부터 교차 확인을 해요. 제가 이해한 걸 쓰고 당신이 읽고, 당신이 확인한 것만 정보가 돼요. 확인 안 한 건 의문으로 남고요.
 
-098. BIRA: Combinado, e eu faço questão de ler tudo em voz alta, porque o que está no papel e o que foi dito nem sempre são a mesma coisa. Por via das dúvidas, eu leio duas vezes, uma em português e outra no pensamento dela.
+102. BIRA: Combinado, e eu faço questão de ler tudo em voz alta, porque o que está no papel e o que foi dito nem sempre são a mesma coisa. Por via das dúvidas, eu leio duas vezes, uma em português e outra no pensamento dela.
      비라: 합의했어요, 꼭 전부 소리 내어 읽겠습니다, 종이에 있는 것과 말한 것은 늘 같지 않으니까요. 혹시 몰라서 두 번 읽어요, 한 번은 포르투갈어로, 한 번은 할머니의 생각으로요.
 
-099. KAIO: Perfeito. Vou escrever aqui no caderno: três motores na noite sem lua, dois pesados e um rápido, o rápido voltou. Estouros curtos como rojão no dia do suposto ataque, repetidos cinco vezes, e risada de homens. Recusa de assinar.
+103. KAIO: Perfeito. Vou escrever aqui no caderno: três motores na noite sem lua, dois pesados e um rápido, o rápido voltou. Estouros curtos como rojão no dia do suposto ataque, repetidos cinco vezes, e risada de homens. Recusa de assinar.
      카이우: 완벽해요. 여기 공책에 쓸게요. 달 없는 밤 엔진 세 개, 무거운 둘과 빠른 하나, 빠른 건 돌아옴. 공격이라는 날 폭죽 같은 짧은 폭발음이 다섯 번 반복, 남자들의 웃음소리. 서명 거부.
 
-100. BIRA: Falta uma coisa: a minha avó disse "uma hora depois", e o senhor escreveu "o rápido voltou" sem a hora. O tempo é a parte mais importante da história dela, porque ela mede a noite com o ritmo do fogo e da respiração.
+104. BIRA: Falta uma coisa: a minha avó disse "uma hora depois", e o senhor escreveu "o rápido voltou" sem a hora. O tempo é a parte mais importante da história dela, porque ela mede a noite com o ritmo do fogo e da respiração.
      비라: 하나 빠졌어요. 할머니는 "한 시간 뒤"라고 하셨는데 선생님은 시간 없이 "빠른 건 돌아옴"이라고 쓰셨네요. 시간이 할머니 이야기의 가장 중요한 부분이에요, 불과 숨의 리듬으로 밤을 재시니까요.
 
-101. KAIO: Você tem razão, vou corrigir. "Voltou uma hora depois, medida pelo ritmo do fogo." É um detalhe pequeno, mas, em relato de testemunha, o pequeno é que sustenta o grande.
+105. KAIO: Você tem razão, vou corrigir. "Voltou uma hora depois, medida pelo ritmo do fogo." É um detalhe pequeno, mas, em relato de testemunha, o pequeno é que sustenta o grande.
      카이우: 맞아요, 고칠게요. "불의 리듬으로 잰 한 시간 뒤 돌아옴." 작은 세부지만 증인 진술에서는 작은 것이 큰 것을 받쳐요.
 
-102. BIRA: Carlos, eu queria perguntar uma coisa, e o senhor pode não responder. A minha avó disse que o senhor tem que voltar. O que o senhor acha que ela tem, que prove o que ela viu?
+106. BIRA: Carlos, eu queria perguntar uma coisa, e o senhor pode não responder. A minha avó disse que o senhor tem que voltar. O que o senhor acha que ela tem, que prove o que ela viu?
      비라: 카를로스, 하나 묻고 싶은데 대답 안 하셔도 돼요. 할머니가 다시 오셔야 한다고 하셨죠. 할머니가 본 걸 증명할 무엇이 있다고 생각하세요?
 
-103. KAIO: Eu não sei, e não quero adivinhar. Mas uma mulher que conta motores como conta luas deve ter algum jeito de guardar essa conta. Talvez eu esteja errado, e talvez ela não queira mostrar para ninguém.
+107. KAIO: Eu não sei, e não quero adivinhar. Mas uma mulher que conta motores como conta luas deve ter algum jeito de guardar essa conta. Talvez eu esteja errado, e talvez ela não queira mostrar para ninguém.
      카이우: 모르고 추측하고 싶지도 않아요. 하지만 엔진을 달처럼 세는 분이라면 그 셈을 보관하는 방법이 있을 거예요. 제가 틀렸을 수도 있고, 아무에게도 보여 주고 싶지 않으실 수도 있고요.
 
-104. BIRA: Eu também não sei, e é a verdade. A minha avó guarda muita coisa que não me conta, e eu aprendi a não perguntar. Mas, se existir alguma coisa, quando ela decidir mostrar, vai ser a seu tempo, e não ao tempo do general.
+108. BIRA: Eu também não sei, e é a verdade. A minha avó guarda muita coisa que não me conta, e eu aprendi a não perguntar. Mas, se existir alguma coisa, quando ela decidir mostrar, vai ser a seu tempo, e não ao tempo do general.
      비라: 저도 몰라요, 사실입니다. 할머니는 제게도 말하지 않는 걸 많이 간직하세요, 저는 묻지 않는 법을 배웠어요. 하지만 뭔가 있다면 보여 주기로 결정할 때는 장군의 시간이 아니라 할머니의 시간이 될 거예요.
 
+109. KAIO: Bira, estou olhando as páginas que escrevi hoje. Uma pergunta de procedimento: onde eu guardo esse caderno? Se alguém o encontrar, vai ler o nome da Dona Iracema e saber que a conversa aconteceu.
+     카이우: 비라, 오늘 쓴 페이지를 보고 있어요. 절차 질문이에요. 이 공책은 어디에 보관하죠? 누가 찾으면 이라세마 어르신의 이름을 읽고 대화가 있었다는 걸 알게 될 텐데요.
+
+110. BIRA: O senhor não escreveu nenhum nome, só "a senhora da aldeia", e eu não deixaria nem isso. Rasgue as páginas hoje à noite, queime no fogão da cozinha da minha casa, e guarde na cabeça o que importa. É assim que a minha avó faz.
+     비라: 이름은 하나도 안 쓰셨고 "마을의 어르신"이라고만 쓰셨는데, 저라면 그것도 안 남겨요. 오늘 밤 페이지를 찢어 우리 집 부엌 화덕에 태우고 중요한 건 머릿속에 간직하세요. 할머니가 그렇게 하세요.
+
+111. KAIO: Faz sentido, e é uma lição que eu devia ter aprendido na primeira semana de ABIN: o melhor arquivo, às vezes, é o que não existe. Mas, antes de queimar, eu vou copiar o essencial em código, no meu caderno de cobertura, que parece uma lista de medidas de filtro.
+     카이우: 맞는 말이고 ABIN에서 첫 주에 배웠어야 할 교훈이에요. 때론 최고의 문서는 존재하지 않는 문서죠. 하지만 태우기 전에 핵심을 암호로 위장 공책에 옮길게요, 필터 치수 목록처럼 보이게요.
+
 ### 장면 9 — 보아 에스페란사 부두, 금요일 20시 (엘레나의 전화와 아니발의 메시지)
-105. HELENA: Sou eu, Kaio. Fale primeiro o código, depois o relatório. Eu estou ansiosa, e a ansiedade não ajuda ninguém a pensar.
+112. HELENA: Sou eu, Kaio. Fale primeiro o código, depois o relatório. Eu estou ansiosa, e a ansiedade não ajuda ninguém a pensar.
      엘레나: 접니다, 카이우. 먼저 암호를 말하고 그다음에 보고해요. 저는 초조한데 초조함은 아무에게도 생각하는 데 도움이 안 돼요.
 
-106. KAIO: Café, sem açúcar, lua nova. Segunda parte: o sapato está molhado. Estou sozinho, no fim do cais, com o celular na mão e o rio atrás de mim. Helena, a visita foi melhor do que eu esperava.
+113. KAIO: Café, sem açúcar, lua nova. Segunda parte: o sapato está molhado. Estou sozinho, no fim do cais, com o celular na mão e o rio atrás de mim. Helena, a visita foi melhor do que eu esperava.
      카이우: 커피, 설탕 없이, 신월. 두 번째 부분은 신발이 젖었다. 저는 혼자 부두 끝에서 휴대폰을 들고 강을 등지고 있어요. 엘레나, 방문은 기대 이상이었습니다.
 
-107. HELENA: Então relate, por favor, com a estrutura de sempre: o que viu, o que ouviu, o que concluiu e o que ainda não sabe. Eu escrevo à mão, para não deixar rastro digital.
+114. HELENA: Então relate, por favor, com a estrutura de sempre: o que viu, o que ouviu, o que concluiu e o que ainda não sabe. Eu escrevo à mão, para não deixar rastro digital.
      엘레나: 그럼 평소 구조로 보고해요. 본 것, 들은 것, 결론, 아직 모르는 것. 저는 디지털 흔적을 안 남기려고 손으로 써요.
 
-108. KAIO: Ouvi: três motores numa noite sem lua, dois pesados e um rápido, descendo ao posto; no dia do suposto ataque, estouros curtos repetidos cinco vezes e risada de homens; recusa da comunidade em assinar um texto preparado pelos militares. Concluí: o vídeo foi encenado, e a comunidade foi alvo de pressão.
+115. KAIO: Ouvi: três motores numa noite sem lua, dois pesados e um rápido, descendo ao posto; no dia do suposto ataque, estouros curtos repetidos cinco vezes e risada de homens; recusa da comunidade em assinar um texto preparado pelos militares. Concluí: o vídeo foi encenado, e a comunidade foi alvo de pressão.
      카이우: 들은 것: 달 없는 밤 초소로 내려간 무거운 엔진 둘과 빠른 엔진 하나, 공격이라는 날 다섯 번 반복된 짧은 폭발음과 남자들의 웃음, 군이 준비한 글에 서명하길 거부한 공동체. 결론: 영상은 연출이었고 공동체는 압박의 표적이 됐습니다.
 
-109. HELENA: Excelente relato. Mas você não pode usá-lo como prova. É testemunho oral, sem objeto físico, e um general experiente o ridiculariza em dez minutos. A gente precisa de um segundo caminho, independente, que confirme o primeiro.
+116. HELENA: Excelente relato. Mas você não pode usá-lo como prova. É testemunho oral, sem objeto físico, e um general experiente o ridiculariza em dez minutos. A gente precisa de um segundo caminho, independente, que confirme o primeiro.
      엘레나: 훌륭한 보고예요. 하지만 증거로 쓸 수는 없어요. 물증 없는 구술 증언이라 노련한 장군은 10분 만에 비웃을 거예요. 첫 번째를 확인해 줄 독립된 두 번째 경로가 필요해요.
 
-110. KAIO: Concordo, e eu já pensei nisso. A dona da aldeia me deu uma pista indireta: ela falou de "dar tempo ao tempo" e pediu que eu voltasse. Eu acho que ela tem alguma coisa que quer me mostrar, mas só quando confiar de verdade.
+117. KAIO: Concordo, e eu já pensei nisso. A dona da aldeia me deu uma pista indireta: ela falou de "dar tempo ao tempo" e pediu que eu voltasse. Eu acho que ela tem alguma coisa que quer me mostrar, mas só quando confiar de verdade.
      카이우: 동의하고, 이미 생각해 봤어요. 마을 어른이 간접적인 단서를 주셨어요. "시간에 맡기라"고 하시며 다시 오라고 하셨죠. 보여 주고 싶은 무언가가 있는데 진짜 신뢰할 때만 보이실 것 같아요.
 
-111. HELENA: Não force. Se ela tem alguma coisa, vai mostrar quando quiser, e o único modo de estragar isso é a gente ficar de braços cruzados esperando, ou, pior, aparecer lá todo dia com pressa. Equilibre.
+118. HELENA: Não force. Se ela tem alguma coisa, vai mostrar quando quiser, e o único modo de estragar isso é a gente ficar de braços cruzados esperando, ou, pior, aparecer lá todo dia com pressa. Equilibre.
      엘레나: 강요하지 마요. 뭔가 있다면 원할 때 보여 줄 거고, 그걸 망치는 유일한 방법은 우리가 손 놓고 기다리거나 더 나쁘게는 매일 서두르며 찾아가는 거예요. 균형을 잡아요.
 
-112. KAIO: Entendido. E, enquanto isso, a gente aproveita para fechar o outro caminho. Você me disse que o seu contato no Paraguai tem informação sobre as pessoas que financiaram a montagem. Já tem notícia dele?
+119. KAIO: Entendido. E, enquanto isso, a gente aproveita para fechar o outro caminho. Você me disse que o seu contato no Paraguai tem informação sobre as pessoas que financiaram a montagem. Já tem notícia dele?
      카이우: 알겠습니다. 그동안 다른 길을 닫아 두죠. 파라과이 연락책이 영상 연출에 자금을 댄 사람들에 대한 정보를 갖고 있다고 하셨죠. 그에게서 소식이 있습니까?
 
-113. HELENA: Tem. Chegou uma mensagem de voz, e eu vou te encaminhar agora, por canal seguro. Ele é o Don Aníbal Ortiz, cinquenta e seis anos, paraguaio, fala um português misturado. É confiável, mas gosta de dramatizar. Ouça com atenção.
+120. HELENA: Tem. Chegou uma mensagem de voz, e eu vou te encaminhar agora, por canal seguro. Ele é o Don Aníbal Ortiz, cinquenta e seis anos, paraguaio, fala um português misturado. É confiável, mas gosta de dramatizar. Ouça com atenção.
      엘레나: 있어요. 음성 메시지가 왔고 지금 보안 채널로 전달할게요. 돈 아니바우 오르치스, 쉰여섯 살, 파라과이 사람이고 포르투갈어가 섞여 있어요. 믿을 만하지만 극적으로 말하길 좋아해요. 주의해서 들으세요.
 
-114. ANÍBAL: [em portunhol] Che, amigo brasileiro, aqui es Aníbal Ortiz. Me dijeron que usted anda preguntando por esa "asociación de empresas" que mandó el video a la televisión. Yo sé el nombre de quien paga la cuenta, ¿viste? Pero no lo digo por teléfono.
+121. ANÍBAL: [em portunhol] Che, amigo brasileiro, aqui es Aníbal Ortiz. Me dijeron que usted anda preguntando por esa "asociación de empresas" que mandó el video a la televisión. Yo sé el nombre de quien paga la cuenta, ¿viste? Pero no lo digo por teléfono.
      아니바우: [포르투뇰로] 이봐, 브라질 친구, 아니바우 오르치스요. 텔레비전에 영상을 보낸 그 "기업 협회"를 알아보고 다닌다고 들었소. 계산서를 내는 사람의 이름을 나는 알아요, 알겠소? 하지만 전화로는 말하지 않소.
 
-115. ANÍBAL: [em portunhol] Venga a Ciudad del Este el lunes, a las nueve, al café que tiene un papagaio pintado en la fachada. Pida un café con leche sin azúcar, y diga "el río no miente". Si alguien más pregunta por mí, usted nunca me conoció.
+122. ANÍBAL: [em portunhol] Venga a Ciudad del Este el lunes, a las nueve, al café que tiene un papagaio pintado en la fachada. Pida un café con leche sin azúcar, y diga "el río no miente". Si alguien más pregunta por mí, usted nunca me conoció.
      아니바우: [포르투뇰로] 월요일 아홉 시에 시우다드 델 에스테로 오시오, 정면에 앵무새 그림이 있는 카페로. 설탕 없는 카페 콘 레체를 시키고 "강은 거짓말하지 않는다"고 말하시오. 누가 나에 대해 묻거든 나를 전혀 모른다고 하시오.
 
-116. KAIO: Ele escolheu como frase de reconhecimento justamente "o rio não mente". Dona Iracema aprovaria. Helena, eu vou. Mas, por via das dúvidas, vou levar um plano de saída, porque Ciudad del Este, na fronteira tríplice, é um lugar onde todo mundo conhece todo mundo, e eu não conheço ninguém.
+123. KAIO: Ele escolheu como frase de reconhecimento justamente "o rio não mente". Dona Iracema aprovaria. Helena, eu vou. Mas, por via das dúvidas, vou levar um plano de saída, porque Ciudad del Este, na fronteira tríplice, é um lugar onde todo mundo conhece todo mundo, e eu não conheço ninguém.
      카이우: 인식 문구로 하필 "강은 거짓말하지 않는다"를 골랐네요. 이라세마 어르신이 인정하셨을 거예요. 엘레나, 가겠습니다. 하지만 혹시 몰라서 탈출 계획을 가져갈게요, 3국 국경 시우다드 델 에스테는 모두가 모두를 아는 곳인데 저는 아무도 모르니까요.
 
-117. HELENA: Faça isso, e eu vou organizar a ponte com o Tadeu. Mas pense: se o Aníbal sabe o nome de quem paga, então outras pessoas também sabem que ele sabe. A primeira coisa que ele precisa é sair de lá vivo, e não necessariamente falar.
+124. HELENA: Faça isso, e eu vou organizar a ponte com o Tadeu. Mas pense: se o Aníbal sabe o nome de quem paga, então outras pessoas também sabem que ele sabe. A primeira coisa que ele precisa é sair de lá vivo, e não necessariamente falar.
      엘레나: 그렇게 하고, 저는 타데우와 연결 통로를 마련할게요. 하지만 생각해 봐요. 아니바우가 돈 내는 사람 이름을 안다면 다른 사람들도 그가 안다는 걸 알아요. 그에게 가장 먼저 필요한 건 말하는 것이 아니라 살아서 거기서 빠져나오는 거예요.
 
-118. KAIO: É um ponto que eu não tinha considerado. Então eu vou pedir ao Bira que me ajude a sair daqui amanhã cedo, e vou para Manaus e depois para o Sul. A viagem até o Paraguai vai ter que ser planejada com cuidado.
+125. KAIO: É um ponto que eu não tinha considerado. Então eu vou pedir ao Bira que me ajude a sair daqui amanhã cedo, e vou para Manaus e depois para o Sul. A viagem até o Paraguai vai ter que ser planejada com cuidado.
      카이우: 제가 생각 못 한 점이에요. 그럼 비라에게 내일 아침 일찍 여기서 나가는 걸 도와 달라고 하고 마나우스를 거쳐 남쪽으로 가겠습니다. 파라과이까지 여정은 조심스럽게 짜야겠어요.
 
-119. HELENA: E, Kaio, uma última coisa pessoal. Eu liguei para a sua mãe hoje, como combinado. Ela disse que a vizinha viu você na televisão, de costas, ao fundo de uma reportagem, e que ela já sabe que você anda por aí viajando. Eu preferi não confirmar nada.
+126. HELENA: E, Kaio, uma última coisa pessoal. Eu liguei para a sua mãe hoje, como combinado. Ela disse que a vizinha viu você na televisão, de costas, ao fundo de uma reportagem, e que ela já sabe que você anda por aí viajando. Eu preferi não confirmar nada.
      엘레나: 카이우, 마지막으로 개인적인 말을 하나 해요. 오늘 합의한 대로 어머니께 전화했어요. 이웃이 TV에서 어떤 기사 뒤편에 있는 뒷모습의 당신을 봤고 당신이 어딘가를 돌아다니며 출장 다닌다는 걸 이미 아신다고 하세요. 저는 아무것도 확인해 드리지 않았어요.
 
-120. KAIO: Ela é um radar com batina de renda, a minha mãe. Obrigado por ligar, Helena. Se ela perguntar de novo, diz que eu estou comendo legume e que mandei um beijo.
+127. KAIO: Ela é um radar com batina de renda, a minha mãe. Obrigado por ligar, Helena. Se ela perguntar de novo, diz que eu estou comendo legume e que mandei um beijo.
      카이우: 제 어머니는 레이스 법의를 입은 레이더예요. 전화해 줘서 고마워요, 엘레나. 또 물으시면 제가 채소를 먹고 있고 뽀뽀를 보냈다고 전해 주세요.
 
-121. HELENA: Direi. Descanse, Kaio. Amanhã a viagem começa a passos largos, e eu quero você inteiro, com o corpo e com a cabeça. Boa noite.
+128. HELENA: Direi. Descanse, Kaio. Amanhã a viagem começa a passos largos, e eu quero você inteiro, com o corpo e com a cabeça. Boa noite.
      엘레나: 전하죠. 쉬어요, 카이우. 내일 여행은 성큼성큼 시작될 거고 몸도 머리도 온전한 당신이 필요해요. 잘 자요.
 
-122. BIRA: Carlos, eu escutei sem querer o fim da conversa, e me perdoa. Mas queria dizer que a minha avó deixou um recado para o senhor, depois que o senhor saiu da casa grande: "Diga ao homem que, quando ele voltar, eu vou ter algo para mostrar".
+129. BIRA: Carlos, eu escutei sem querer o fim da conversa, e me perdoa. Mas queria dizer que a minha avó deixou um recado para o senhor, depois que o senhor saiu da casa grande: "Diga ao homem que, quando ele voltar, eu vou ter algo para mostrar".
      비라: 카를로스, 통화 끝부분을 의도치 않게 들었어요, 용서하세요. 하지만 선생님이 큰 집을 나가신 뒤 할머니가 전언을 남기셨어요. "그 사람에게 전하거라. 돌아오면 보여 줄 게 있을 거라고."
 
-123. KAIO: Então a porta ficou entreaberta. Diga a ela que eu volto, e que levo mais café, e, se ela deixar, trago a minha mãe em fotografia, para a dona Iracema ver o rosto de quem fala cinquenta vezes por dia.
+130. KAIO: Então a porta ficou entreaberta. Diga a ela que eu volto, e que levo mais café, e, se ela deixar, trago a minha mãe em fotografia, para a dona Iracema ver o rosto de quem fala cinquenta vezes por dia.
      카이우: 그럼 문이 반쯤 열린 거네요. 돌아오겠다고, 커피를 더 가져오겠다고 전해 주세요. 허락하시면 어머니 사진도 가져와 이라세마 어르신께 하루 쉰 번 말하는 분의 얼굴을 보여 드리겠다고요.
 
 ## 이번 화 메모 (낭독하지 않음)

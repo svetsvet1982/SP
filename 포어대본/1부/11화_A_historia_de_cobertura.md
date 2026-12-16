@@ -144,8 +144,8 @@
 038. KAIO: Nem me fala, a minha mãe me ligou às sete da manhã só para xingar o técnico. Ela disse que, se tivesse um terço na mão e uma chuteira no pé, jogava melhor que o time inteiro.
      카이우: 말도 마요, 엄마가 아침 일곱 시에 감독 욕하려고 전화했어요. 묵주를 손에 들고 축구화를 신으면 팀 전체보다 잘할 거라고 하셨어요.
 
-039. TADEU: Dona Neide tem razão, a senhora é mais técnica que muito treinador. Lá em casa, minha avó reza para o Sport todo domingo, e quando o time perde, ela diz que São Longuinho não quis ajudar.
-     타데우: 네이지 여사님이 맞아요, 웬만한 감독보다 더 전문적이세요. 우리 집에서는 할머니가 매주 일요일 스포르트 팀을 위해 기도하고, 팀이 지면 성 롱기누스가 안 도와줬다고 말해요.
+039. TADEU: Dona Neide tem razão, a senhora é mais técnica que muito treinador. Lá em casa, minha avó reza pelo time dela todo domingo, e quando o time perde, ela diz que São Longuinho não quis ajudar.
+     타데우: 네이지 여사님이 맞아요, 웬만한 감독보다 더 전문적이세요. 우리 집에서는 할머니가 매주 일요일 자기 팀을 위해 기도하고, 팀이 지면 성 롱기누스가 안 도와줬다고 말해요.
 
 040. KAIO: Cada família tem seu santo do futebol. A gente aqui não pode reclamar muito, porque o nosso time sofre mais do que o do governo. Aliás, você acha que o Tião vai almoçar sozinho?
      카이우: 가족마다 축구의 성인이 있죠. 우리는 불평하기 어려워요, 우리 팀이 정부 팀보다 더 고생하니까요. 그건 그렇고, 티앙이 혼자 점심 먹을 것 같아요?
@@ -437,8 +437,8 @@
 131. LUÍZA: Então escolhe você uma música de emergência que não seja triste. Eu aceito qualquer samba, menos o hino do seu time. Aquele me dá taquicardia.
      루이자: 그럼 슬프지 않은 비상용 노래는 당신이 골라요. 삼바라면 뭐든 받을게요, 당신 팀 응원가만 빼고요. 그건 나한테 빈맥을 일으켜요.
 
-132. KAIO: Combinado: "Mas que nada", do Jorge Ben. Quem recebe essa música já sabe que é para sair de casa com calma, sem pânico. E agora vamos dormir, que a manhã vai ser longa.
-     카이우: 좋아요. 조르지 벤의 '마스 키 나다'로 해요. 이 노래를 받으면 당황하지 않고 침착하게 집을 나서라는 뜻이에요. 이제 자요, 내일 아침이 길 거예요.
+132. KAIO: Combinado: "Mas que nada". Quem recebe essa música já sabe que é para sair de casa com calma, sem pânico. E agora vamos dormir, que a manhã vai ser longa.
+     카이우: 좋아요. '마스 키 나다'로 해요. 이 노래를 받으면 당황하지 않고 침착하게 집을 나서라는 뜻이에요. 이제 자요, 내일 아침이 길 거예요.
 
 133. TIÃO: Boa noite, seu Kaio. Desculpe a hora, mas eu fiquei pensando na nossa conversa. Se o senhor puder, eu gostaria de ver o senhor de novo, num lugar mais reservado. Eu tenho uma coisa para mostrar, e estou com medo.
      치앙: 안녕하세요, 카이우 씨. 늦은 시간에 죄송하지만 우리 대화를 계속 생각했어요. 괜찮으시다면 더 조용한 곳에서 다시 뵙고 싶어요. 보여 드릴 게 있는데 무서워요.

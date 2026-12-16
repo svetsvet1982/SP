@@ -358,7 +358,7 @@
      카이우: 브라질 출신 퇴역 대령이라. 장군이 연루됐다는 증거는 아니지만, 이걸 조직한 사람이 군의 일상과 언어를 아주 잘 안다는 건 보여 주네요.
 
 107. ANÍBAL: Eu não digo nomes que não vi com meus olhos. Mas, olha, o Wálter vai estar amanhã numa feira de gado e barcos em Letícia. Eu soube porque um primo meu vende gelo pra ele.
-     아니발: 내 눈으로 안 본 이름은 말하지 않아요. 하지만 월터는 내일 레티시아의 가축·선박 박람회에 있을 거예요. 내 사촌이 그에게 얼음을 팔아서 알게 됐죠.
+     아니발: 내 눈으로 안 본 이름은 말하지 않아요. 하지만 왈테르는 내일 레티시아의 가축·선박 박람회에 있을 거예요. 내 사촌이 그에게 얼음을 팔아서 알게 됐죠.
 
 108. KAIO: Amanhã, em Letícia. Então eu preciso sair daqui hoje, ainda de manhã, antes que o colombiano de moto descubra o novo hotel. Existe um jeito de atravessar sem passar na alfândega?
      카이우: 내일 레티시아. 그럼 오늘 아침 오토바이 탄 콜롬비아 사람이 새 호텔을 알아내기 전에 여기를 떠나야 해요. 세관을 거치지 않고 건너가는 방법이 있어요?
@@ -384,7 +384,7 @@
      엘레나: 과르지앙 두 노르치는 열한 달 전에 자본금 오천 헤알과 사서함 주소로 설립됐어. 서명자는 바지사장인데 위임장은 마나우스의 한 사무소에서 와.
 
 115. TADEU: E eu achei um padrão: toda vez que a firma recebe dinheiro, três dias depois sai um pagamento pra uma conta em Letícia. Quem tem a conta em Letícia, Kaio? O tal Wálter, não é?
-     타데우: 그리고 패턴도 찾았어. 회사가 돈을 받을 때마다 사흘 뒤에 레티시아의 계좌로 지불이 나가. 레티시아 계좌 주인이 누구게, 카이우? 그 월터 맞지?
+     타데우: 그리고 패턴도 찾았어. 회사가 돈을 받을 때마다 사흘 뒤에 레티시아의 계좌로 지불이 나가. 레티시아 계좌 주인이 누구게, 카이우? 그 왈테르 맞지?
 
 116. KAIO: É o mesmo nome que o Aníbal me deu. Dois caminhos independentes chegando no mesmo homem fortalece a hipótese. Eu vou direto pra Letícia, e amanhã ele vai estar numa feira de gado.
      카이우: 아니발 씨가 알려 준 이름과 같네요. 서로 독립된 두 경로가 같은 사람에게 닿으면 가설이 강해져요. 저는 곧장 레티시아로 가고, 내일 그는 가축 박람회에 있을 거예요.
@@ -443,7 +443,7 @@
      엘레나: 카이우, 막판 소식이야. 방금 타데우에게서 왔어. 번호판 없는 오토바이 남자가 자네가 내린 공항에서 목격됐어. 자네보다 앞선 편으로 레티시아로 갔어.
 
 134. KAIO: Então ele vai chegar antes e preparar o terreno pro Wálter. Chefe, essa viagem já virou corrida. Se eu atrasar uma hora, o homem pode apagar todo o caminho.
-     카이우: 그럼 그가 먼저 도착해서 월터를 위해 땅을 닦겠네요. 팀장님, 이 출장은 이미 달리기가 됐어요. 제가 한 시간 늦으면 그가 길 전체를 지울 수 있어요.
+     카이우: 그럼 그가 먼저 도착해서 왈테르를 위해 땅을 닦겠네요. 팀장님, 이 출장은 이미 달리기가 됐어요. 제가 한 시간 늦으면 그가 길 전체를 지울 수 있어요.
 
 135. HELENA: Então embarque agora, e boa sorte. Na chegada, a sargento Jimena vai te encontrar, e me avise quando o rádio estiver funcionando. Esse jogo está ficando perigoso, mas ainda é nosso.
      엘레나: 그럼 지금 탑승해, 행운을 빌어. 도착하면 히메나 상사가 만날 거야. 무전기가 작동하면 알려 줘. 이 게임은 위험해지고 있지만 아직 우리 거야.
