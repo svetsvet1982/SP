@@ -331,98 +331,124 @@
 097. KAIO: É isso mesmo, Nilson. Ele assinou o próprio nome, e esse é um tipo de coragem que a maioria das pessoas nunca vai ter. À memória do seu Tião. Saúde.
      카이우: 바로 그거예요, 닐송. 그는 자기 이름으로 서명했고, 그건 대부분의 사람들이 평생 못 가질 용기죠. 치앙 씨를 기리며. 건배.
 
-### 장면 9 — 마나우스, 검찰 사무실 지하 회의실, 금요일 저녁 6시 (엘레나·타데우와의 영상 회의, 시즌말 정리)
+### 장면 9 — 마나우스 외곽 소형 비행장 격납고 앞, 금요일 오후 5시 (닐송이 본 검은 차)
 
-098. HELENA: Eu cheguei a Manaus por uma carona da Força Aérea às quatro da tarde, e estou aqui na sala da doutora, de cara lavada e com o coração pesado. Kaio, você está bem? Eu não vou perguntar de novo.
+098. NILSON: Seu Kaio, eu preciso contar uma coisa que eu lembrei agora. Hoje de madrugada, às quatro e meia, um carro preto parou na estrada do hangar, apagou o farol e ficou lá uns dez minutos. Eu achei que era namorado perdido.
+     닐송: 카이우 씨, 방금 생각난 게 있어요. 오늘 새벽 4시 반에 검은 차가 격납고 길에 서서 전조등을 끄고 10분쯤 있었어요. 길 잃은 연인이겠거니 했죠.
+
+099. KAIO: Um carro preto, às quatro e meia, perto do seu hangar? Então eles sabiam que você era o piloto de reserva. Alguém contou, ou alguém seguiu a gente desde o almoço de terça.
+     카이우: 검은 차가 새벽 4시 반에 격납고 근처에? 그럼 당신이 예비 조종사라는 걸 알았군요. 누가 말했거나 화요일 점심부터 우릴 따라온 거예요.
+
+100. NILSON: Eu não falei com ninguém, seu Kaio, eu juro pela medalhinha. Mas lá no aeroporto todo mundo fala demais, e o mecânico, o Valmir, me perguntou semana passada para quem eu ia voar na sexta.
+     닐송: 아무에게도 말 안 했어요, 메달에 걸고 맹세해요. 하지만 공항에선 다들 말이 많고 정비사 발미르가 지난주에 금요일에 누구를 태우냐고 물었어요.
+
+101. KAIO: E o que você respondeu a ele? Pense com calma, porque cada palavra agora pode fazer a diferença para a investigação.
+     카이우: 뭐라고 답했어요? 차분히 생각해 봐요. 이제 한 마디 한 마디가 수사에 큰 차이를 만들 수 있어요.
+
+102. NILSON: Eu disse que ia levar um turista que gosta de peixe para ver o rio, nada mais. Mas ele riu e falou: "Turista de terno, né?". Eu não dei importância, e agora eu estou com a cabeça pesada.
+     닐송: 물고기 좋아하는 관광객을 강 구경에 모신다고만 했어요. 그런데 웃으면서 "양복 입은 관광객이죠?"라고 했어요. 대수롭지 않게 넘겼는데 이제 머리가 무겁네요.
+
+103. KAIO: Não se culpe, Nilson. Tudo isso ainda é só uma pista, mas eu vou passar o nome do Valmir à doutora. A gente pergunta com educação, com testemunha, e com o caderno aberto.
+     카이우: 자책하지 마요, 닐송. 이건 아직 단서일 뿐이지만 발미르 이름을 검사님께 전할게요. 예의 바르게, 증인을 두고 노트를 펴 놓고 물을 겁니다.
+
+104. NILSON: E se ele for um dos homens deles? Eu conheço o Valmir há dez anos. Ele sempre foi um bom homem, que tem filho para criar. Eu não quero acreditar nisso.
+     닐송: 그가 그들 편이라면요? 발미르를 10년 알았어요. 늘 좋은 사람이었고 키울 아이도 있어요. 믿고 싶지 않아요.
+
+105. KAIO: Eu também não quero, mas a gente descobre aos poucos, sem pressa. Por hoje, vá para casa, tome um banho e janta com a sua família. Amanhã a gente recomeça com a cabeça mais fria.
+     카이우: 저도 믿기 싫지만 서두르지 않고 차차 알아낼 거예요. 오늘은 집에 가서 씻고 가족과 저녁 드세요. 내일 더 차가운 머리로 다시 시작해요.
+
+### 장면 10 — 마나우스, 검찰 사무실 지하 회의실, 금요일 저녁 6시 (엘레나·타데우와의 영상 회의, 시즌말 정리)
+
+106. HELENA: Eu cheguei a Manaus por uma carona da Força Aérea às quatro da tarde, e estou aqui na sala da doutora, de cara lavada e com o coração pesado. Kaio, você está bem? Eu não vou perguntar de novo.
      엘레나: 공군 편으로 오후 4시에 마나우스에 도착해서 검사님 방에 와 있어. 민낯에 마음이 무거워. 카이우, 괜찮니? 다시 묻진 않을게.
 
-099. KAIO: Eu estou de pé, chefe. É o que eu posso dizer. Eu estou aqui para fazer o que precisar. Eu li o bilhete do Tião umas dez vezes, e eu sei de cor cada palavra.
+107. KAIO: Eu estou de pé, chefe. É o que eu posso dizer. Eu estou aqui para fazer o que precisar. Eu li o bilhete do Tião umas dez vezes, e eu sei de cor cada palavra.
      카이우: 서 있어요, 팀장님. 그게 제가 할 수 있는 말이에요. 필요한 건 뭐든 하러 왔고요. 치앙 씨 쪽지를 열 번쯤 읽어서 한 줄 한 줄 외워요.
 
-100. TADEU: Eu tenho notícias, e não são boas, mas ajudam. A perícia federal olhou o carro do Tião por quatro horas. O sistema de freio foi aberto, quer dizer, alguém cortou o tubo do fluido, e não foi um corte de acidente.
+108. TADEU: Eu tenho notícias, e não são boas, mas ajudam. A perícia federal olhou o carro do Tião por quatro horas. O sistema de freio foi aberto, quer dizer, alguém cortou o tubo do fluido, e não foi um corte de acidente.
      타데우: 소식이 있는데 좋진 않지만 도움은 돼요. 연방 감식이 치앙 씨 차를 네 시간 살폈어요. 브레이크 시스템이 열려 있었어요. 누가 유압 튜브를 잘랐고 사고로 생긴 절단이 아니에요.
 
-101. KAIO: Então foi como eu pensei. Não foi acidente. Eles mexeram no carro durante a noite, talvez enquanto o Tião estava na igreja com a esposa, rezando. Que gente sem alma.
+109. KAIO: Então foi como eu pensei. Não foi acidente. Eles mexeram no carro durante a noite, talvez enquanto o Tião estava na igreja com a esposa, rezando. Que gente sem alma.
      카이우: 그럼 제 생각이 맞았네요. 사고가 아니었어요. 밤사이, 어쩌면 치앙 씨가 아내와 성당에서 기도하던 동안 차를 건드렸군요. 영혼 없는 놈들.
 
-102. HELENA: A doutora Marlene vai abrir um inquérito de homicídio hoje à noite. Agora é um caso de morte, e não só de corrupção. E isso muda tudo, porque a Polícia Federal entra de verdade, com delegado e tudo.
+110. HELENA: A doutora Marlene vai abrir um inquérito de homicídio hoje à noite. Agora é um caso de morte, e não só de corrupção. E isso muda tudo, porque a Polícia Federal entra de verdade, com delegado e tudo.
      엘레나: 마를레니 검사님이 오늘 밤 살인 수사를 열 거야. 이제 부패뿐 아니라 사망 사건이고, 그건 모든 걸 바꿔. 연방경찰이 수사관까지 데리고 진짜로 들어와.
 
-103. KAIO: Isso, ao menos, é uma coisa boa. Mas eu me pergunto, chefe: quem avisou os homens da antena de que o Tião ia sair mais cedo? Só nós quatro sabíamos o plano, e o Zé, e o Nilson.
+111. KAIO: Isso, ao menos, é uma coisa boa. Mas eu me pergunto, chefe: quem avisou os homens da antena de que o Tião ia sair mais cedo? Só nós quatro sabíamos o plano, e o Zé, e o Nilson.
      카이우: 그건 적어도 좋은 일이죠. 하지만 팀장님, 치앙 씨가 일찍 나올 거라고 안테나 놈들에게 누가 알렸을까요? 계획을 아는 건 우리 넷, 그리고 제와 닐송뿐이었어요.
 
-104. HELENA: Eu pensei nisso o dia inteiro, e não quero acusar ninguém sem prova. Mas existe outra explicação: eles não sabiam a hora, só sabiam que o Tião ia falar. Para esse tipo de gente, isso é o bastante.
+112. HELENA: Eu pensei nisso o dia inteiro, e não quero acusar ninguém sem prova. Mas existe outra explicação: eles não sabiam a hora, só sabiam que o Tião ia falar. Para esse tipo de gente, isso é o bastante.
      엘레나: 하루 종일 그 생각을 했고 증거 없이 누구도 의심하고 싶지 않아. 하지만 다른 설명이 있어. 그들은 시간은 몰랐고 치앙 씨가 말하려 한다는 것만 알았어. 그런 사람들한텐 그걸로 충분해.
 
-105. TADEU: Eu concordo. E olha o que eu achei no livro, junto com a doutora. As últimas páginas têm uma coluna que não aparece nos outros livros do IFAN. Chama-se "destino da remessa", e a maioria das linhas diz "Pará".
+113. TADEU: Eu concordo. E olha o que eu achei no livro, junto com a doutora. As últimas páginas têm uma coluna que não aparece nos outros livros do IFAN. Chama-se "destino da remessa", e a maioria das linhas diz "Pará".
      타데우: 동의해요. 그리고 검사님과 함께 장부에서 찾은 걸 보세요. 마지막 페이지들에 IFAN의 다른 장부에는 없는 열이 있어요. "송금 목적지"인데 대부분 줄에 "파라"라고 쓰여 있어요.
 
-106. KAIO: Pará. O ouro e o dinheiro não ficam em Manaus, então. Eles viajam. E a senhora sabe que em toda viagem de dinheiro tem um lugar onde ele vira outra coisa, e a gente precisa achar esse lugar.
+114. KAIO: Pará. O ouro e o dinheiro não ficam em Manaus, então. Eles viajam. E a senhora sabe que em toda viagem de dinheiro tem um lugar onde ele vira outra coisa, e a gente precisa achar esse lugar.
      카이우: 파라. 그럼 금과 돈은 마나우스에 머물지 않는군요. 이동해요. 돈의 모든 여정에는 다른 것으로 변하는 곳이 있고 우리가 그곳을 찾아야 하죠.
 
-107. HELENA: Exatamente. É por isso que, depois do enterro do Tião, eu quero você em São Paulo e no Pará, com o Tadeu seguindo os números. Mas antes disso, a gente cuida da família dele, e a gente cumpre o que prometeu.
+115. HELENA: Exatamente. É por isso que, depois do enterro do Tião, eu quero você em São Paulo e no Pará, com o Tadeu seguindo os números. Mas antes disso, a gente cuida da família dele, e a gente cumpre o que prometeu.
      엘레나: 맞아. 그래서 치앙 씨 장례 뒤 너를 상파울루와 파라로 보내고 타데우가 숫자를 따라갈 거야. 그 전에 그의 가족을 돌보고 약속한 걸 지켜야 해.
 
-108. KAIO: Eu cumpro. E eu quero estar no enterro, chefe, na primeira fila, com a camisa mais bonita que eu tiver. Ele merece ouvir o nome dele dito em voz alta por gente que o respeitou.
+116. KAIO: Eu cumpro. E eu quero estar no enterro, chefe, na primeira fila, com a camisa mais bonita que eu tiver. Ele merece ouvir o nome dele dito em voz alta por gente que o respeitou.
      카이우: 지킬게요. 그리고 장례식에도 팀장님, 맨 앞줄에서 가장 좋은 셔츠로 참석하고 싶어요. 그는 자신을 존경한 사람들이 이름을 크게 부르는 걸 들을 자격이 있어요.
 
-109. HELENA: Você vai, e eu vou do seu lado. Agora vai descansar duas horas, que a doutora ainda quer te ouvir mais tarde. Eu preciso conversar com ela sobre uma coisa que não é para o seu ouvido.
+117. HELENA: Você vai, e eu vou do seu lado. Agora vai descansar duas horas, que a doutora ainda quer te ouvir mais tarde. Eu preciso conversar com ela sobre uma coisa que não é para o seu ouvido.
      엘레나: 가라, 나도 곁에 있을게. 이제 두 시간 쉬어, 검사님이 나중에 네 얘기를 더 듣고 싶어 하셔. 네가 들으면 안 되는 걸 검사님과 얘기해야 해.
 
-### 장면 10 — 마나우스, 병원 복도, 금요일 밤 10시 (루시아와의 대화, 시즌말 반전의 끝)
+### 장면 11 — 마나우스, 병원 복도, 금요일 밤 10시 (루시아와의 대화, 시즌말 반전의 끝)
 
-110. LÚCIA: Seu Kaio, eu queria agradecer ao senhor. Ontem à noite o Tião voltou para casa dizendo que tinha feito a coisa certa pela primeira vez na vida. Ele dormiu em paz, acredite, e acordou às cinco e meia sorrindo.
+118. LÚCIA: Seu Kaio, eu queria agradecer ao senhor. Ontem à noite o Tião voltou para casa dizendo que tinha feito a coisa certa pela primeira vez na vida. Ele dormiu em paz, acredite, e acordou às cinco e meia sorrindo.
      루시아: 카이우 씨, 감사하고 싶었어요. 어젯밤 치앙은 평생 처음 옳은 일을 했다며 집에 돌아왔어요. 믿으세요, 평안히 잤고 5시 반에 웃으며 일어났어요.
 
-111. KAIO: Dona Lúcia, eu é que preciso pedir perdão. Eu falei que ia cuidar da família, e hoje de manhã eu não estava na rua certa, na hora certa. Eu vou carregar isso pelo resto da vida.
+119. KAIO: Dona Lúcia, eu é que preciso pedir perdão. Eu falei que ia cuidar da família, e hoje de manhã eu não estava na rua certa, na hora certa. Eu vou carregar isso pelo resto da vida.
      카이우: 루시아 부인, 용서를 구해야 하는 건 저예요. 가족을 돌보겠다고 했는데 오늘 아침 저는 제때 제 길에 없었어요. 평생 이 짐을 지고 갈 거예요.
 
-112. LÚCIA: Não, meu filho. O Tião escolheu o caminho dele. Eu o conheço há trinta anos, e quando ele decide, nem eu faço ele mudar. Ele deixou essa carta para mim também, junto da sua. Quer ouvir?
+120. LÚCIA: Não, meu filho. O Tião escolheu o caminho dele. Eu o conheço há trinta anos, e quando ele decide, nem eu faço ele mudar. Ele deixou essa carta para mim também, junto da sua. Quer ouvir?
      루시아: 아니에요, 젊은이. 치앙은 자기 길을 택했어요. 30년을 알았지만 마음먹으면 저도 못 바꿔요. 당신 것과 함께 제게도 이 편지를 남겼어요. 들어 보실래요?
 
-113. KAIO: Se a senhora quiser ler, eu fico aqui ouvindo, no tempo que for preciso. Eu não vou a lugar nenhum.
+121. KAIO: Se a senhora quiser ler, eu fico aqui ouvindo, no tempo que for preciso. Eu não vou a lugar nenhum.
      카이우: 읽고 싶으시면 필요한 만큼 여기서 듣겠습니다. 아무 데도 안 가요.
 
-114. LÚCIA: Ele escreveu: "Lúcia, se você ler isto, eu não consegui voltar. Mas eu assinei o meu nome, e não o nome que me mandaram assinar. Fala para a nossa filha que o pai dela, uma vez, não teve medo."
+122. LÚCIA: Ele escreveu: "Lúcia, se você ler isto, eu não consegui voltar. Mas eu assinei o meu nome, e não o nome que me mandaram assinar. Fala para a nossa filha que o pai dela, uma vez, não teve medo."
      루시아: 그는 이렇게 썼어요. "루시아, 이걸 읽는다면 내가 돌아오지 못한 거야. 하지만 시키는 이름이 아니라 내 이름으로 서명했어. 우리 딸에게 아버지가 한 번은 두려워하지 않았다고 전해 줘."
 
-115. KAIO: Isso é a coisa mais bonita que eu já ouvi neste trabalho. Eu vou garantir que a filha dele ouça isso, quando ela puder, e que o nome do pai dela apareça no tribunal, inteiro, sem erro.
+123. KAIO: Isso é a coisa mais bonita que eu já ouvi neste trabalho. Eu vou garantir que a filha dele ouça isso, quando ela puder, e que o nome do pai dela apareça no tribunal, inteiro, sem erro.
      카이우: 이 일을 하며 들은 가장 아름다운 말이에요. 따님이 들을 수 있을 때 듣도록, 그리고 아버지 이름이 법정에 한 글자도 틀림없이 나오도록 하겠습니다.
 
-116. LÚCIA: Eu acredito no senhor. Agora vá descansar, e coma alguma coisa. A sua mãe deve estar preocupada, e uma mãe preocupada é pior do que um general.
+124. LÚCIA: Eu acredito no senhor. Agora vá descansar, e coma alguma coisa. A sua mãe deve estar preocupada, e uma mãe preocupada é pior do que um general.
      루시아: 믿어요. 이제 가서 쉬고 뭐라도 드세요. 어머님이 걱정하실 텐데 걱정하는 어머니는 장군보다 무서워요.
 
-117. KAIO: Hahaha, a minha é pior do que dois generais juntos. Boa noite, dona Lúcia, e obrigado por ter me ouvido, mesmo no pior dia da sua vida.
+125. KAIO: Hahaha, a minha é pior do que dois generais juntos. Boa noite, dona Lúcia, e obrigado por ter me ouvido, mesmo no pior dia da sua vida.
      카이우: 하하, 우리 어머니는 장군 둘을 합친 것보다 무서워요. 안녕히 계세요, 루시아 부인. 인생 최악의 날에도 들어 주셔서 감사합니다.
 
-118. MARLENE: Kaio, a Helena me contou o que o Tião escreveu sobre os outros papéis. Eu mandei uma equipe ao armário da sala dele agora há pouco. Era tarde demais: a gaveta de baixo estava vazia, e a pasta "Material de Escritório" tinha sumido.
+126. MARLENE: Kaio, a Helena me contou o que o Tião escreveu sobre os outros papéis. Eu mandei uma equipe ao armário da sala dele agora há pouco. Era tarde demais: a gaveta de baixo estava vazia, e a pasta "Material de Escritório" tinha sumido.
      마를레니: 카이우, 엘레나가 치앙 씨가 다른 서류에 관해 쓴 걸 알려 줬어요. 방금 팀을 그의 사무실 캐비닛에 보냈는데 너무 늦었어요. 아래 서랍은 비었고 "사무용품" 폴더는 사라졌어요.
 
-119. KAIO: Eles chegaram primeiro de novo. Quem entrou na sala dele, doutora? O vigia da manhã chegou às seis e meia, e a segunda chave estava no lugar, segundo o bilhete. Isso significa que alguém com chave abriu o armário depois.
+127. KAIO: Eles chegaram primeiro de novo. Quem entrou na sala dele, doutora? O vigia da manhã chegou às seis e meia, e a segunda chave estava no lugar, segundo o bilhete. Isso significa que alguém com chave abriu o armário depois.
      카이우: 또 그들이 먼저 왔군요. 누가 그의 사무실에 들어갔죠, 검사님? 아침 경비는 6시 반에 왔고 쪽지에 따르면 두 번째 열쇠는 제자리에 있었어요. 열쇠를 가진 누군가가 그 뒤 캐비닛을 열었다는 뜻이에요.
 
-120. MARLENE: Exatamente, e só duas pessoas têm essa segunda chave: o chefe da seção, que eu vou interrogar amanhã, e uma pessoa que ainda não tem nome. A câmera do corredor foi desligada às seis e quarenta e dois.
+128. MARLENE: Exatamente, e só duas pessoas têm essa segunda chave: o chefe da seção, que eu vou interrogar amanhã, e uma pessoa que ainda não tem nome. A câmera do corredor foi desligada às seis e quarenta e dois.
      마를레니: 바로 그래요. 두 번째 열쇠를 가진 사람은 둘뿐이에요. 내일 제가 조사할 과장과 아직 이름 없는 한 사람. 복도 카메라는 6시 42분에 꺼졌어요.
 
-121. HELENA: Kaio, ouve bem, porque eu vou dizer uma vez só. O Tião morreu, mas a assinatura do general não morreu com ele. Ela vai aparecer em outro lugar, em outros papéis, e é aí que a gente vai pegar essa gente.
+129. HELENA: Kaio, ouve bem, porque eu vou dizer uma vez só. O Tião morreu, mas a assinatura do general não morreu com ele. Ela vai aparecer em outro lugar, em outros papéis, e é aí que a gente vai pegar essa gente.
      엘레나: 카이우, 잘 들어, 한 번만 말할게. 치앙 씨는 죽었지만 장군의 서명은 그와 함께 죽지 않았어. 다른 곳, 다른 서류에 나타날 거고 그때 우리가 이들을 잡을 거야.
 
-122. KAIO: Eu sei, chefe. Não tem volta, a partir de agora. Eles mataram um servidor público por causa de um livro e de uma coragem pequena. Isso me deixa sem medo, de um jeito estranho.
+130. KAIO: Eu sei, chefe. Não tem volta, a partir de agora. Eles mataram um servidor público por causa de um livro e de uma coragem pequena. Isso me deixa sem medo, de um jeito estranho.
      카이우: 알아요, 팀장님. 이제부터는 되돌릴 수 없어요. 그들은 장부 하나와 작은 용기 때문에 공무원 한 명을 죽였어요. 그게 이상하게도 저에게서 두려움을 없애 줘요.
 
-123. HELENA: Cuidado com essa falta de medo, que ela é perigosa. Mas eu gosto de ouvir. O Tadeu vai preparar os papéis da viagem. O Pará é longe, e o dinheiro anda mais rápido do que a gente.
+131. HELENA: Cuidado com essa falta de medo, que ela é perigosa. Mas eu gosto de ouvir. O Tadeu vai preparar os papéis da viagem. O Pará é longe, e o dinheiro anda mais rápido do que a gente.
      엘레나: 그 두려움 없음은 위험하니 조심해. 하지만 듣기 좋네. 타데우가 출장 서류를 준비할 거야. 파라는 멀고 돈은 우리보다 빨라.
 
-124. TADEU: Chefe, o Kaio, uma última informação antes de a gente encerrar. Eu olhei a coluna "destino da remessa" de novo e achei uma sigla que se repete: três letras e um número. Ainda não sei o que significa, mas parece um código de lote de equipamentos.
+132. TADEU: Chefe, o Kaio, uma última informação antes de a gente encerrar. Eu olhei a coluna "destino da remessa" de novo e achei uma sigla que se repete: três letras e um número. Ainda não sei o que significa, mas parece um código de lote de equipamentos.
      타데우: 팀장님, 카이우, 마치기 전 마지막 정보예요. "송금 목적지" 열을 다시 보니 반복되는 약어가 있어요. 세 글자와 숫자요. 뭔지 아직 모르지만 장비 로트 코드 같아요.
 
-125. KAIO: Equipamentos? Então não é só ouro. Tem tecnologia no meio, chips, peças, alguma coisa que anda junto com o metal. Isso começa a ficar muito maior do que um simples carimbo de licença.
+133. KAIO: Equipamentos? Então não é só ouro. Tem tecnologia no meio, chips, peças, alguma coisa que anda junto com o metal. Isso começa a ficar muito maior do que um simples carimbo de licença.
      카이우: 장비요? 그럼 금만이 아니네요. 중간에 기술, 칩, 부품 같은, 금속과 함께 이동하는 뭔가가 있어요. 단순한 허가 도장보다 훨씬 커지기 시작하네요.
 
-126. HELENA: É por isso que a gente não pode parar. Prepare as malas, Kaio. Depois do enterro, o caso muda de rio, de estado, e de tamanho. E dessa vez, ninguém vai ficar sozinho no meio do caminho.
+134. HELENA: É por isso que a gente não pode parar. Prepare as malas, Kaio. Depois do enterro, o caso muda de rio, de estado, e de tamanho. E dessa vez, ninguém vai ficar sozinho no meio do caminho.
      엘레나: 그래서 멈출 수 없어. 짐을 싸, 카이우. 장례 뒤 사건은 강도, 주도, 규모도 바뀌어. 그리고 이번엔 아무도 도중에 혼자 남겨지지 않을 거야.
 
-127. KAIO: Combinado, chefe. Eu vou dormir uma hora e voltar para a igreja. Quero ficar com o seu Gonçalo e a vela do Tião um pouco, antes de o dia acabar. A gente se fala amanhã cedo.
+135. KAIO: Combinado, chefe. Eu vou dormir uma hora e voltar para a igreja. Quero ficar com o seu Gonçalo e a vela do Tião um pouco, antes de o dia acabar. A gente se fala amanhã cedo.
      카이우: 알겠습니다, 팀장님. 한 시간 자고 성당에 돌아갈게요. 하루가 끝나기 전에 곤살루 씨와 치앙 씨의 초 곁에 잠깐 있고 싶어요. 내일 아침 일찍 얘기해요.
 
 

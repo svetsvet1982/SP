@@ -361,10 +361,10 @@
      카이우: 엄마, 성모님은 수비수까지 돌볼 만큼 한가하지 않으실 거예요. 더 큰 문제가 있으시잖아요.
 
 110. NEIDE: Não fale assim, menino! Ela cuida de tudo, até de zagueiro ruim. A dona Zilda, minha vizinha da igreja evangélica, falou que vai rezar também pelo time. Imagina, duas religiões juntas pelo Azulão.
-     네이지: 그렇게 말하지 마, 이 녀석아! 성모님은 모든 걸 돌보셔, 못하는 수비수까지도. 개신교 교회 다니는 이웃 지우다 부인도 팀을 위해 기도해 주겠대. 상상해 봐, 아줄랑을 위해 두 종교가 힘을 합치는 거야.
+     네이지: 그렇게 말하지 마, 이 녀석아! 성모님은 모든 걸 돌보셔, 못하는 수비수까지도. 개신교 교회 다니는 이웃 질다 부인도 팀을 위해 기도해 주겠대. 상상해 봐, 아줄랑을 위해 두 종교가 힘을 합치는 거야.
 
 111. KAIO: Isso é lindo, mãe. Se o time perder de novo, pelo menos ele perde com muito apoio espiritual. A dona Zilda ainda faz aquele bolo de laranja?
-     카이우: 멋지네요, 엄마. 팀이 또 져도 영적인 응원은 넘치게 받고 지는 거네요. 지우다 부인은 아직도 그 오렌지 케이크 만들어요?
+     카이우: 멋지네요, 엄마. 팀이 또 져도 영적인 응원은 넘치게 받고 지는 거네요. 질다 부인은 아직도 그 오렌지 케이크 만들어요?
 
 112. NEIDE: Faz, e me trouxe um pedaço ontem. A gente se dá muito bem, né? Ela fala da Bíblia dela, eu falo do meu terço, e no fim todo mundo come bolo. Deus deve achar graça.
      네이지: 하지, 어제도 한 조각 가져왔어. 우린 정말 잘 지내, 그치? 그분은 자기 성경 얘기를 하고 난 내 묵주 얘기를 하고, 결국엔 다 같이 케이크를 먹어. 하느님도 재미있어하실 거야.

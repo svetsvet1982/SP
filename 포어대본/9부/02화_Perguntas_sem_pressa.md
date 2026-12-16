@@ -409,6 +409,47 @@
      카이우: 뒀어. 아니, 거의. 탁자에 두지만 벨소리는 켜 둘게. 매기가 오늘 밤 안면 인식 결과를 보내겠다고 약속했고 내가 제일 먼저 보고 싶거든.
 
 
+### 장면 11 — 카이우의 집 거실, 밤 11시 50분 (타데우의 늦은 전화)
+122. TADEU: Kaio, desculpa ligar a essa hora, mas eu sabia que você ia estar acordado esperando. O reconhecimento facial terminou, e eu tenho uma notícia boa e uma ruim, e vou começar pela boa pra você não desligar.
+     타데우: 카이우, 이 시간에 전화해서 미안한데 네가 깨어서 기다릴 줄 알았어. 안면 인식이 끝났고 좋은 소식과 나쁜 소식이 있어. 네가 끊지 않게 좋은 것부터 말할게.
+
+123. KAIO: Pode falar, e eu prometo que não desligo. Eu estou sentado na sala com o celular na mão há uma hora, olhando pra parede, então qualquer notícia, mesmo ruim, vai ser um alívio.
+     카이우: 말해 봐, 안 끊을 거야. 한 시간째 거실에 앉아 휴대폰을 쥔 채 벽만 보고 있어서, 나쁜 소식이라도 위안이 될 거야.
+
+124. TADEU: A boa é que o rosto de Gatwick, mesmo com boné e óculos, deu uma correspondência parcial de sessenta e dois por cento com uma foto antiga dos nossos arquivos. Não é prova, mas é um começo sólido pra gente puxar.
+     타데우: 좋은 건 개트윅의 얼굴이 모자와 안경에도 불구하고 우리 문서의 오래된 사진과 62퍼센트 부분 일치가 나왔다는 거야. 증거는 아니지만 끌어 갈 만한 탄탄한 시작이야.
+
+125. KAIO: Sessenta e dois por cento já é mais do que eu esperava. De que arquivo é essa foto? Se for de uma operação antiga, talvez o nome da operação ajude a gente a entender por que ele escolheu esse momento pra aparecer.
+     카이우: 62퍼센트면 기대보다 높네. 그 사진은 어느 문서야? 오래된 작전의 것이라면 작전 이름이 그가 왜 이 시점에 나타났는지 이해하는 데 도움이 될지도 몰라.
+
+126. TADEU: É aí que vem a notícia ruim, visse? A foto está numa caixa de documentos de uma operação antiga, e o código da caixa é o mesmo número a lápis que estava no cartão que você achou na mesa da Casa de Vidro.
+     타데우: 거기서 나쁜 소식이 나와, 알지? 사진은 오래된 작전의 문서 상자에 있고, 그 상자 코드가 네가 유리의 집 책상에서 찾은 명함의 연필 숫자와 같아.
+
+127. KAIO: Então o cartão não era recado de qualquer um. Quem deixou aquele cartão estava apontando pra essa caixa, e quem usou o passaporte em Londres quis que a gente olhasse pro mesmo lugar. As duas coisas são o mesmo gesto.
+     카이우: 그럼 그 명함은 아무나 남긴 메시지가 아니었네. 명함을 남긴 사람이 그 상자를 가리켰고, 런던에서 여권을 쓴 사람은 우리가 같은 곳을 보길 원했어. 두 가지는 같은 몸짓이야.
+
+128. TADEU: É o que eu penso. E tem mais, que eu ainda não passei pra Helena nem pro Fausto: pra abrir aquela caixa fisicamente no arquivo central, é preciso a assinatura de dois chefes de seção, e a última retirada foi há três anos.
+     타데우: 내 생각도 그래. 그리고 아직 엘레나와 파우스투에게도 전하지 않은 게 있어. 중앙 문서고에서 그 상자를 실물로 열려면 두 과장의 서명이 필요한데, 마지막 반출은 3년 전이야.
+
+129. KAIO: Três anos. E quem assinou a última retirada? Eu sei que você olhou, Tadeu, porque você não ia me ligar às onze e cinquenta sem ter olhado o nome na folha de saída.
+     카이우: 3년 전. 그리고 마지막 반출에 누가 서명했어? 네가 확인한 거 알아, 타데우. 반출 서류의 이름을 안 봤으면 11시 50분에 전화하지 않았을 테니까.
+
+130. TADEU: Eu olhei, e vou te falar amanhã, na frente da Helena, com o papel na mão. Se eu falar agora por telefone, você vai passar a noite ruminando o nome, e eu prefiro que você durma e chegue de manhã com a cabeça limpa.
+     타데우: 봤어, 그리고 내일 엘레나 앞에서 서류를 들고 말할게. 지금 전화로 말하면 넌 밤새 그 이름을 곱씹을 거고, 난 네가 자고 아침에 맑은 머리로 오는 쪽이 좋아.
+
+131. KAIO: Você sabe que eu não vou dormir sabendo que existe um nome, não sabe? Mas eu aceito o seu argumento, porque se o nome for de alguém que eu respeito, eu vou precisar dessa noite pra me preparar.
+     카이우: 이름이 있다는 걸 알고선 내가 못 잔다는 거 알지? 하지만 네 논리를 받아들일게. 이름이 내가 존경하는 사람이라면 마음의 준비를 위한 밤이 필요할 테니까.
+
+132. TADEU: Foi exatamente por isso que eu falei "de alguém", e não "de um fulano". Você é inteligente demais pra eu fingir que a coisa é simples. Mas olha, respira e dorme, que de manhã eu estou aí cedo com café e com a verdade, nessa ordem.
+     타데우: 바로 그래서 '아무개'가 아니라 '누군가'라고 한 거야. 넌 너무 똑똑해서 일이 단순한 척할 수가 없어. 그래도 숨 쉬고 자, 아침에 일찍 커피랑 진실을 들고 갈게, 그 순서로.
+
+133. KAIO: Combinado, café primeiro, verdade depois. E, Tadeu, obrigado por não ter guardado isso até estar tudo pronto. Muita gente teria esperado a conclusão pra chegar com a glória, e você me avisou no meio do caminho.
+     카이우: 좋아, 커피 먼저, 진실은 나중에. 그리고 타데우, 모든 게 준비될 때까지 숨기지 않아 줘서 고마워. 많은 사람은 영광을 안고 결론 때 나타났을 텐데 넌 도중에 알려 줬잖아.
+
+134. TADEU: A gente é equipe, e equipe não se esconde coisa, nem quando a coisa dói. Boa noite, Kaio, e manda um abraço pra Luíza. Se o carteiro não comer o bolo da sua mãe, me guarda um pedaço.
+     타데우: 우린 팀이고 팀은 아픈 일이라도 서로 숨기지 않아. 잘 자, 카이우, 루이자에게도 안부 전해. 집배원이 어머니 케이크를 안 먹으면 한 조각 남겨 줘.
+
+
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 도난당한 위장 여권 중 하나가 도난 36시간 안에 개트윅 공항에서 사용됨 — 런던이 일부러 보도록 유도하는 듯한 정황. 매기는 일련번호가 런던에 들어가기 전에는 아무도 몰랐다고 하며 유출이 브라질 쪽이라고 시사. 파우스투는 처남 이카루를 "해외 출장 접근성" 때문에 형식상 거론했을 뿐이라고 밝힘(시즌 후반 반전과 무관하게 일상적 질문으로만). 카드 시스템 접근자와 거점 주소 인지자의 교집합이 다섯 명 미만이라는 타데우의 중간 결과.
-- 다음 화로 이어지는 끈: 타데우가 오늘 밤 매기의 영상으로 안면 인식 결과를 낼 예정, 내일 파우스투가 팀 전체를 면담하고 카드 접근 공식 명단을 요청한다.
+- 다음 화로 이어지는 끈: 개트윅 남자의 얼굴이 문서 상자의 오래된 사진과 62% 일치하고, 그 상자 코드가 명함의 숫자와 같다. 마지막 반출 서류에 적힌 서명자의 이름을 타데우가 내일 엘레나 앞에서 공개한다(이름은 아직 밝히지 않음). 내일 파우스투가 팀 전체를 면담하고 카드 접근 공식 명단을 요청한다.

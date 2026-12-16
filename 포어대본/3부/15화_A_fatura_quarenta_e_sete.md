@@ -17,7 +17,7 @@
 - **a ficha caiu** — (뒤늦게) 깨닫다
 - **tirar a prova dos nove** — 확실하게 검증하다
 - **ponta do iceberg** — 빙산의 일각이다
-- **deixar a desejar** — 부족하다, 아쉽다
+- **deixou a desejar** — 부족하다, 아쉽다
 - **o dedo do general** — 누군가의 손길이 닿아 있다
 - **tudo em pratos limpos** — 전부 투명하게
 - **de vento em popa** — 순풍에 돛 단 듯, 순조롭게
@@ -313,118 +313,130 @@
 091. CLEUSA: Aqui, só quatro, que eu me lembre. Mas se a procuradora pedir, eu tiro o livro de protocolo dos últimos dez anos, e a gente vê se é um caso isolado ou apenas a ponta do iceberg.
      클레우자: 여기선 제가 기억하기론 네 번뿐이에요. 하지만 검사님이 요청하시면 지난 10년의 접수 대장을 꺼내서 단발 사건인지 빙산의 일각인지 봅시다.
 
+092. KAIO: Então eu peço a sua ajuda de novo, dona Cleusa: guarde o livro de protocolo longe de qualquer pessoa, até a procuradora mandar buscar. Eu não quero que ninguém tenha tempo de arrancar uma página.
+     카이우: 그럼 클레우자 부인께 다시 부탁드려요. 검사가 가져가라고 할 때까지 접수 대장을 누구에게서도 멀리 보관해 주세요. 아무도 한 쪽을 뜯어낼 시간이 없게요.
+
+093. CLEUSA: Vou levar para casa na minha bolsa, doutor, e dormir com ela ao lado da cama. Trinta e um anos de balcão me ensinaram que papel importante não dorme em gaveta de repartição.
+     클레우자: 가방에 넣어 집에 가져가서 침대 옆에서 자겠어요, 박사님. 31년 카운터 일로 중요한 종이는 관청 서랍에서 자지 않는다는 걸 배웠어요.
+
+094. KAIO: Fico muito agradecido, e a doutora Marlene vai mandar um oficial de justiça buscar com todas as formalidades. A senhora acaba de prestar um serviço enorme ao país.
+     카이우: 정말 감사하고 마를레니 검사가 모든 절차를 갖춰 집행관을 보낼 거예요. 부인은 방금 나라에 큰 일을 하셨습니다.
+
+095. CLEUSA: Eu só fiz o meu trabalho, doutor. Mas se alguém ainda tiver dúvida, pode dizer que a dona Cleusa do Quinto Ofício, quando põe um carimbo, põe com a consciência limpa.
+     클레우자: 제 일을 했을 뿐이에요, 박사님. 의심하는 분이 있으면 제5공증소의 클레우자는 도장을 찍을 때 양심이 깨끗하다고 전해 주세요.
+
 ### 장면 8 — 공증소 앞 광장 벤치 (통화로 정리)
 
-092. HELENA: Kaio, eu li o relatório do Tadeu três vezes e ainda estou tentando acreditar. Uma fatura de doze milhões, com o dedo do general em tudo. Eu pedi silêncio total ao Ministério e à doutora Marlene.
+096. HELENA: Kaio, eu li o relatório do Tadeu três vezes e ainda estou tentando acreditar. Uma fatura de doze milhões, com o dedo do general em tudo. Eu pedi silêncio total ao Ministério e à doutora Marlene.
      엘레나: 카이우, 타데우의 보고서를 세 번 읽었는데 아직도 믿으려고 애쓰는 중이에요. 1200만 송장, 모든 곳에 장군의 손길이 있어요. 부처와 마를레니 검사에게 완전한 침묵을 요청했어요.
 
-093. MARLENE: Eu estou na linha, Helena. Com o laudo da doutora Vera e as imagens do Kaio, já tenho elementos para pedir a quebra de sigilo dos contratos reservados. Mas preciso saber se o general é só o assinante, ou se ele é o dono do dinheiro.
+097. MARLENE: Eu estou na linha, Helena. Com o laudo da doutora Vera e as imagens do Kaio, já tenho elementos para pedir a quebra de sigilo dos contratos reservados. Mas preciso saber se o general é só o assinante, ou se ele é o dono do dinheiro.
      마를레니: 연결돼 있어요, 엘레나. 베라 박사님의 감정서와 카이우의 영상으로 기밀 계약 비밀 해제를 요청할 근거가 이미 있어요. 하지만 장군이 서명자일 뿐인지 돈의 주인인지 알아야 해요.
 
-094. MARLENE: Eu quero tudo em pratos limpos, Helena. Se o general só emprestou a assinatura, ele fala; se foi ele quem mandou, ele cala e contrata advogado. Em qualquer caso, a gente precisa saber de quem foi a ideia.
+098. MARLENE: Eu quero tudo em pratos limpos, Helena. Se o general só emprestou a assinatura, ele fala; se foi ele quem mandou, ele cala e contrata advogado. Em qualquer caso, a gente precisa saber de quem foi a ideia.
      마를레니: 저는 모든 걸 투명하게 하고 싶어요, 엘레나. 장군이 서명만 빌려줬다면 말할 것이고 지시했다면 입을 닫고 변호사를 쓸 거예요. 어느 쪽이든 누구 생각인지 알아야 해요.
 
-095. VERA: E eu aviso: a assinatura é a ponta do iceberg. Quando a gente começou, achava que o caso era um navio de papel, e agora eu vejo que é uma frota inteira, com bandeiras de vários países.
+099. VERA: E eu aviso: a assinatura é a ponta do iceberg. Quando a gente começou, achava que o caso era um navio de papel, e agora eu vejo que é uma frota inteira, com bandeiras de vários países.
      베라: 그리고 말해 두는데 서명은 빙산의 일각이에요. 처음엔 종이 배 한 척 사건이라 생각했는데 이제 여러 나라 깃발을 단 함대 전체로 보여요.
 
-096. HELENA: Eu sei, e é por isso que o Ministério vai ficar com um nó na garganta. O dedo do general está em tudo isso, e quando a gente ouvir "forças armadas", não é a nós que eles vão perguntar.
+100. HELENA: Eu sei, e é por isso que o Ministério vai ficar com um nó na garganta. O dedo do general está em tudo isso, e quando a gente ouvir "forças armadas", não é a nós que eles vão perguntar.
      엘레나: 알아요, 그래서 부처는 목이 막힐 거예요. 이 모든 일에 장군의 손길이 있고 "군"이란 말이 나오면 그들이 묻는 건 우리가 아니에요.
 
-097. KAIO: Doutora, eu acho que a gente não sabe ainda. Quem paga doze milhões a uma sociedade sem nome costuma ser um intermediário, e o general parece mais um sócio-fundador do que um chefe.
+101. KAIO: Doutora, eu acho que a gente não sabe ainda. Quem paga doze milhões a uma sociedade sem nome costuma ser um intermediário, e o general parece mais um sócio-fundador do que um chefe.
      카이우: 검사님, 아직은 모른다고 생각해요. 이름 없는 법인에 1200만을 내는 사람은 보통 중개인이고 장군은 두목이라기보다 창립 파트너 같아요.
 
-098. HELENA: Também acho. Agora, o que me aflige é o seguinte: se o general assina uma fatura para segurança internacional com destino no exterior, é porque alguém está contratando serviço armado, e não contrata sozinho.
+102. HELENA: Também acho. Agora, o que me aflige é o seguinte: se o general assina uma fatura para segurança internacional com destino no exterior, é porque alguém está contratando serviço armado, e não contrata sozinho.
      엘레나: 저도 그래요. 지금 저를 괴롭히는 건 이거예요. 장군이 해외 지급 국제 보안 송장에 서명한다면 누군가 무장 서비스를 구매하는 것이고 혼자 구매하지는 않아요.
 
-099. VERA: E a conta no exterior pode ser a ponta da meada de tudo. Eu posso passar uns dias montando o mapa dos fluxos, mas vou precisar do Tadeu para cruzar com as contas de Luanda e de Buenos Aires que a gente viu antes.
+103. VERA: E a conta no exterior pode ser a ponta da meada de tudo. Eu posso passar uns dias montando o mapa dos fluxos, mas vou precisar do Tadeu para cruzar com as contas de Luanda e de Buenos Aires que a gente viu antes.
      베라: 해외 계좌가 모든 것의 실마리일 수 있어요. 며칠 걸려 자금 흐름 지도를 만들 수 있지만 전에 본 루안다와 부에노스아이레스 계좌와 교차하려면 타데우가 필요해요.
 
-100. TADEU: Oxente, dona Vera, eu amo uma planilha de Luanda. Se a senhora me der três dias e um café forte, eu entrego um mapa com setas coloridas, até com legenda em português claro.
+104. TADEU: Oxente, dona Vera, eu amo uma planilha de Luanda. Se a senhora me der três dias e um café forte, eu entrego um mapa com setas coloridas, até com legenda em português claro.
      타데우: 세상에, 베라 박사님, 저는 루안다 표를 좋아해요. 사흘과 진한 커피를 주시면 컬러 화살표에 쉬운 포르투갈어 범례까지 있는 지도를 드릴게요.
 
-101. MARLENE: Vamos devagar, que o general é um nome que assusta. Não vai ter vazamento, e eu só falo com juiz de quem eu confio de olhos fechados. Quanto tempo, Helena, até a gente ter a ordem de quebra de sigilo?
+105. MARLENE: Vamos devagar, que o general é um nome que assusta. Não vai ter vazamento, e eu só falo com juiz de quem eu confio de olhos fechados. Quanto tempo, Helena, até a gente ter a ordem de quebra de sigilo?
      마를레니: 천천히 가죠, 장군은 겁나는 이름이에요. 유출은 없을 것이고 눈 감고도 믿는 판사에게만 말할 겁니다. 엘레나, 비밀 해제 명령까지 얼마나 걸릴까요?
 
-102. HELENA: Quarenta e oito horas, se tudo correr de vento em popa. Mas o general tem amigos em lugares onde a minha voz não chega, então eu prefiro contar com cinco dias, e que sejam cinco dias discretos.
+106. HELENA: Quarenta e oito horas, se tudo correr de vento em popa. Mas o general tem amigos em lugares onde a minha voz não chega, então eu prefiro contar com cinco dias, e que sejam cinco dias discretos.
      엘레나: 모든 게 순조로우면 48시간이에요. 하지만 장군은 제 목소리가 닿지 않는 곳에 친구가 있어서 닷새로 잡고 신중한 닷새가 되길 바라요.
 
-103. KAIO: Chefe, antes de desligar, uma pergunta: o Cássio e a família dele? Eu fiquei pensando nisso a manhã toda, com o telefone que o assustou ontem.
+107. KAIO: Chefe, antes de desligar, uma pergunta: o Cássio e a família dele? Eu fiquei pensando nisso a manhã toda, com o telefone que o assustou ontem.
      카이우: 팀장님, 끊기 전에 질문 하나만요. 카시우와 가족은요? 어제 그를 놀라게 한 전화 때문에 아침 내내 생각했어요.
 
-104. HELENA: Estão em um lugar seguro, com dois agentes e uma psicóloga. Ele pediu para falar com você, e eu disse que você ligava hoje à noite. Fala com ele com calma, e agradece. A coragem dele mudou o caso.
+108. HELENA: Estão em um lugar seguro, com dois agentes e uma psicóloga. Ele pediu para falar com você, e eu disse que você ligava hoje à noite. Fala com ele com calma, e agradece. A coragem dele mudou o caso.
      엘레나: 안전한 곳에서 요원 둘과 심리상담가와 함께 있어요. 그가 당신과 얘기하고 싶다고 했고 오늘 밤 전화할 거라고 했어요. 차분히 얘기하고 감사를 전해요. 그의 용기가 사건을 바꿨어요.
 
-105. KAIO: Eu falo, sim. Eu devo isso a ele, e também a todo mundo que apoiou a gente desde São Luís. Mas, chefe, antes do general ficar sabendo que esta folha foi aberta, eu quero ir até o fim.
+109. KAIO: Eu falo, sim. Eu devo isso a ele, e também a todo mundo que apoiou a gente desde São Luís. Mas, chefe, antes do general ficar sabendo que esta folha foi aberta, eu quero ir até o fim.
      카이우: 통화할게요. 그에게 빚졌고 상루이스부터 우리를 도운 모두에게도요. 하지만 팀장님, 장군이 이 장이 열렸다는 걸 알기 전에 끝까지 가고 싶어요.
 
-106. HELENA: Você vai até as últimas consequências, mas ao lado da lei e do time, Kaio, e não por conta própria. Eu confio em você, e justamente por isso eu vou segurar você pela gola quando for preciso.
+110. HELENA: Você vai até as últimas consequências, mas ao lado da lei e do time, Kaio, e não por conta própria. Eu confio em você, e justamente por isso eu vou segurar você pela gola quando for preciso.
      엘레나: 당신은 끝까지 가요, 카이우, 하지만 법과 팀과 함께이지 혼자서가 아니에요. 믿으니까 필요하면 멱살을 잡아 말릴 거예요.
 
-107. KAIO: Segura, chefe, que eu deixo. Eu aprendi com a doutora Vera que quem pula etapa acaba pagando o pato, e eu já paguei o suficiente nessa história.
+111. KAIO: Segura, chefe, que eu deixo. Eu aprendi com a doutora Vera que quem pula etapa acaba pagando o pato, e eu já paguei o suficiente nessa história.
      카이우: 잡으세요, 팀장님, 가만있을게요. 베라 박사님께 단계를 건너뛰는 사람이 결국 대가를 치른다고 배웠고 이 이야기에서 충분히 치렀어요.
 
 ### 장면 9 — 치주카 어머니 집 (저녁 식사)
 
-108. DONA NEIDE: Meu filho, você chegou! Eu já ia ligar. A feijoada está na mesa, e eu chamei a dona Odete para jantar, porque ela ia ficar sozinha. Você não se importa, não é?
+112. DONA NEIDE: Meu filho, você chegou! Eu já ia ligar. A feijoada está na mesa, e eu chamei a dona Odete para jantar, porque ela ia ficar sozinha. Você não se importa, não é?
      네이지 부인: 아들, 왔구나! 막 전화하려던 참이야. 페이조아다가 식탁에 있고 오데치 부인이 혼자 있을 것 같아서 저녁에 불렀어. 괜찮지?
 
-109. KAIO: Claro que não, mãe. A dona Odete é sempre bem-vinda. Boa noite, dona Odete, a senhora está linda, e cheirosa de bolo de fubá também, deve ter ajudado a minha mãe na cozinha.
+113. KAIO: Claro que não, mãe. A dona Odete é sempre bem-vinda. Boa noite, dona Odete, a senhora está linda, e cheirosa de bolo de fubá também, deve ter ajudado a minha mãe na cozinha.
      카이우: 물론 괜찮아요, 엄마. 오데치 부인은 언제나 환영이죠. 안녕하세요, 오데치 부인, 아름다우시고 옥수수 케이크 냄새도 나는 걸 보니 어머니 부엌을 도우셨나 봐요.
 
-110. DONA NEIDE: Ela só provou a feijoada e disse que está salgada. Eu respondi que sal é gosto de quem sabe viver, e ela me abençoou. É assim que a gente conversa, com amor e implicância, tudo ao mesmo tempo.
+114. DONA NEIDE: Ela só provou a feijoada e disse que está salgada. Eu respondi que sal é gosto de quem sabe viver, e ela me abençoou. É assim que a gente conversa, com amor e implicância, tudo ao mesmo tempo.
      네이지 부인: 그분은 페이조아다를 맛보고 짜다고만 했어. 소금은 삶을 아는 사람의 맛이라고 답했더니 나를 축복했지. 우린 그렇게 사랑과 시비를 동시에 섞어 말해.
 
-111. KAIO: Eu juro que a feijoada está perfeita, mãe. Está de vento em popa, a melhor da Tijuca. Posso repetir o prato e depois falar uma coisa sério com a senhora?
+115. KAIO: Eu juro que a feijoada está perfeita, mãe. Está de vento em popa, a melhor da Tijuca. Posso repetir o prato e depois falar uma coisa sério com a senhora?
      카이우: 맹세코 페이조아다 완벽해요, 엄마. 순풍에 돛 단 듯, 치주카 최고예요. 한 접시 더 먹고 나서 진지한 얘기 하나 해도 돼요?
 
-112. DONA NEIDE: Come e fala. Mas se for conversa de despedida, eu já aviso que fico triste. Você sempre chega comendo e vai embora com a mala na mão, e o meu coração fica aqui sentado.
+116. DONA NEIDE: Come e fala. Mas se for conversa de despedida, eu já aviso que fico triste. Você sempre chega comendo e vai embora com a mala na mão, e o meu coração fica aqui sentado.
      네이지 부인: 먹고 말해. 하지만 작별 얘기라면 슬프다고 미리 말해 둘게. 넌 늘 먹으며 오고 가방을 들고 떠나서 내 마음은 여기 앉아 있어.
 
-113. KAIO: Mãe, eu vou voltar para Brasília hoje à noite. Mas eu queria dizer que o meu trabalho é mais sério do que eu conto, e que, às vezes, eu tenho medo. Não por mim, mas por quem eu amo.
+117. KAIO: Mãe, eu vou voltar para Brasília hoje à noite. Mas eu queria dizer que o meu trabalho é mais sério do que eu conto, e que, às vezes, eu tenho medo. Não por mim, mas por quem eu amo.
      카이우: 엄마, 오늘 밤 브라질리아로 돌아가요. 하지만 제 일이 말하는 것보다 진지하고 때로는 두렵다고 말하고 싶었어요. 저 때문이 아니라 사랑하는 사람들 때문에요.
 
-114. DONA NEIDE: Eu sei, filho. Mãe sabe quando o filho mente, e sabe também quando o filho quer contar e não pode. Eu não pergunto mais nada, eu só peço que você tenha cuidado, e que você me ligue todo dia.
+118. DONA NEIDE: Eu sei, filho. Mãe sabe quando o filho mente, e sabe também quando o filho quer contar e não pode. Eu não pergunto mais nada, eu só peço que você tenha cuidado, e que você me ligue todo dia.
      네이지 부인: 알아, 아들. 엄마는 아들이 거짓말할 때를 알고 말하고 싶은데 못 할 때도 알아. 더 묻지 않고 조심하고 매일 전화하라고만 할게.
 
-115. KAIO: Todo dia, mãe. Prometo. E obrigado por nunca me perguntar mais do que eu posso responder. Isso, para mim, é a melhor forma de carinho que existe.
+119. KAIO: Todo dia, mãe. Prometo. E obrigado por nunca me perguntar mais do que eu posso responder. Isso, para mim, é a melhor forma de carinho que existe.
      카이우: 매일 할게요, 엄마. 약속해요. 그리고 제가 답할 수 있는 이상은 한 번도 묻지 않으신 데 감사해요. 제게 그건 가장 좋은 형태의 애정이에요.
 
-116. DONA NEIDE: Agora, come, que o prato está esfriando. E leva esse bolo, o último pedaço, para o seu amigo pernambucano, que disse que gostou. Ele é boa gente, eu sinto. Ninguém que gosta de bolo é mau.
+120. DONA NEIDE: Agora, come, que o prato está esfriando. E leva esse bolo, o último pedaço, para o seu amigo pernambucano, que disse que gostou. Ele é boa gente, eu sinto. Ninguém que gosta de bolo é mau.
      네이지 부인: 이제 먹어, 접시 식겠다. 그리고 마지막 조각은 맘에 든다고 한 페르남부쿠 친구에게 갖다줘. 좋은 사람 같아. 케이크 좋아하는 사람 중 나쁜 사람은 없어.
 
 ### 장면 10 — 리우 공항 가는 길 밤 도로변 (카이우의 마지막 통화)
 
-117. KAIO: Chefe, eu estou saindo do Rio agora, e antes de pegar o voo noturno, eu preciso dizer uma coisa em voz alta, só para organizar o que eu sinto. Posso?
+121. KAIO: Chefe, eu estou saindo do Rio agora, e antes de pegar o voo noturno, eu preciso dizer uma coisa em voz alta, só para organizar o que eu sinto. Posso?
      카이우: 팀장님, 지금 리우를 떠나는 중이고 야간 비행기 전에 느끼는 걸 정리하려고 소리 내어 말해야겠어요. 괜찮을까요?
 
-118. HELENA: Pode, Kaio. Eu estou na minha sala, com a porta fechada, e o Tadeu já foi dormir. Fala, e eu escuto.
+122. HELENA: Pode, Kaio. Eu estou na minha sala, com a porta fechada, e o Tadeu já foi dormir. Fala, e eu escuto.
      엘레나: 돼요, 카이우. 문을 닫은 제 방에 있고 타데우는 이미 자러 갔어요. 말해요, 들을게요.
 
-119. KAIO: Eu comecei esse caso numa mesa de Manaus, olhando um alvará de mina com uma assinatura bonita. O funcionário que ia me explicar a assinatura morreu num acidente, e eu aceitei a explicação oficial.
+123. KAIO: Eu comecei esse caso numa mesa de Manaus, olhando um alvará de mina com uma assinatura bonita. O funcionário que ia me explicar a assinatura morreu num acidente, e eu aceitei a explicação oficial.
      카이우: 이 사건은 마나우스 책상에서 예쁜 서명이 있는 광산 허가서를 보며 시작했어요. 서명을 설명해 주려던 직원이 사고로 숨졌고 저는 공식 설명을 받아들였어요.
 
-120. HELENA: Todos nós aceitamos, Kaio. Foi o que o laudo da época dizia: freada em pista molhada, nenhum outro carro envolvido. Eu assinei aquele relatório, e eu carrego isso comigo desde então.
+124. HELENA: Todos nós aceitamos, Kaio. Foi o que o laudo da época dizia: freada em pista molhada, nenhum outro carro envolvido. Eu assinei aquele relatório, e eu carrego isso comigo desde então.
      엘레나: 우리 모두 받아들였어요, 카이우. 당시 감정서는 젖은 도로에서의 제동이고 다른 차량은 없다고 했죠. 제가 그 보고서에 서명했고 그 뒤로 짊어지고 있어요.
 
-121. KAIO: Mas agora a assinatura do general aparece numa fatura de doze milhões para "segurança internacional". E eu não consigo parar de pensar numa coisa: o Tião ia nos dar essa assinatura. Será que foi acidente?
+125. KAIO: Mas agora a assinatura do general aparece numa fatura de doze milhões para "segurança internacional". E eu não consigo parar de pensar numa coisa: o Tião ia nos dar essa assinatura. Será que foi acidente?
      카이우: 하지만 이제 장군의 서명이 "국제 보안" 1200만 송장에 나타나요. 그리고 한 가지가 계속 머리를 떠나지 않아요. 티앙이 우리에게 이 서명을 주려 했어요. 정말 사고였을까요?
 
-122. HELENA: Eu não vou responder com certeza, Kaio. Eu vou responder com um pedido: amanhã às oito, eu reabro o dossiê do Tião, o relatório original, a perícia da pista, tudo. E vou chamar uma perita que não conhece ninguém.
+126. HELENA: Eu não vou responder com certeza, Kaio. Eu vou responder com um pedido: amanhã às oito, eu reabro o dossiê do Tião, o relatório original, a perícia da pista, tudo. E vou chamar uma perita que não conhece ninguém.
      엘레나: 확답은 안 할게요, 카이우. 부탁으로 답할게요. 내일 8시에 티앙의 사건 기록, 원본 보고서, 도로 감정, 전부 다시 열 거예요. 그리고 아무도 모르는 감정인을 부를 겁니다.
 
-123. KAIO: Bom. Tem mais uma coisa. O dinheiro da fatura vai para uma sociedade no exterior que ninguém nomeia, e o general não tem fama de investir em empresa de consultoria. Então ele está pagando alguém, e esse alguém tem arma.
+127. KAIO: Bom. Tem mais uma coisa. O dinheiro da fatura vai para uma sociedade no exterior que ninguém nomeia, e o general não tem fama de investir em empresa de consultoria. Então ele está pagando alguém, e esse alguém tem arma.
      카이우: 좋아요. 하나 더 있어요. 송장의 돈은 아무도 이름 붙이지 않는 해외 법인으로 가고 장군은 컨설팅 회사에 투자하는 걸로 유명하지 않아요. 그러니 그는 누군가에게 지불하고 있고 그 누군가는 무기를 들었어요.
 
-124. HELENA: É a minha preocupação também. A gente achou o fim do rio, e descobriu que o rio continua, só que agora é outro rio. Siga o dinheiro, Kaio, e dessa vez, o dinheiro vai atravessar o oceano.
+128. HELENA: É a minha preocupação também. A gente achou o fim do rio, e descobriu que o rio continua, só que agora é outro rio. Siga o dinheiro, Kaio, e dessa vez, o dinheiro vai atravessar o oceano.
      엘레나: 저도 같은 걱정이에요. 강의 끝을 찾았더니 강은 계속되고 다른 강이었어요. 돈을 따라가요, 카이우, 이번엔 돈이 대양을 건널 거예요.
 
-125. KAIO: Então amanhã eu volto à mesa, com o café ruim da repartição, e a doutora Vera vai me ensinar a ler mais um mapa. Eu entrei nesse caso para descobrir uma assinatura, e saio dele com uma pergunta maior.
+129. KAIO: Então amanhã eu volto à mesa, com o café ruim da repartição, e a doutora Vera vai me ensinar a ler mais um mapa. Eu entrei nesse caso para descobrir uma assinatura, e saio dele com uma pergunta maior.
      카이우: 그럼 내일은 관청의 형편없는 커피와 함께 책상으로 돌아가고 베라 박사님이 지도를 읽는 법을 하나 더 가르쳐 주실 거예요. 서명 하나를 알아내려고 이 사건에 들어왔는데 더 큰 질문을 안고 나오네요.
 
-126. HELENA: É assim que a gente reconhece uma investigação séria. Boa viagem, Kaio, e come alguma coisa no avião, porque eu conheço a sua mãe, e ela vai me ligar para perguntar.
+130. HELENA: É assim que a gente reconhece uma investigação séria. Boa viagem, Kaio, e come alguma coisa no avião, porque eu conheço a sua mãe, e ela vai me ligar para perguntar.
      엘레나: 진지한 수사는 그렇게 알아봐요. 좋은 여행 되세요, 카이우, 비행기에서 뭐라도 먹어요, 어머니를 알아서 저한테 전화해 물으실 테니까요.
 
-127. KAIO: Ha, ela já ligou, chefe, duas vezes. Boa noite. Amanhã a gente começa a ler o que o general escreveu com a própria mão, e eu quero ver até onde essa letra bonita nos leva.
+131. KAIO: Ha, ela já ligou, chefe, duas vezes. Boa noite. Amanhã a gente começa a ler o que o general escreveu com a própria mão, e eu quero ver até onde essa letra bonita nos leva.
      카이우: 하, 벌써 두 번 전화하셨어요, 팀장님. 안녕히 주무세요. 내일 장군이 직접 쓴 것을 읽기 시작하고 저는 이 예쁜 글씨가 우리를 어디까지 데려가는지 보고 싶어요.
 
 ## 이번 화 메모 (낭독하지 않음)

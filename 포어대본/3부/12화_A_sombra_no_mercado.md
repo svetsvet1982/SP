@@ -404,6 +404,40 @@
 123. KAIO: Fechado. Ah, antes de embarcar, eu vou ligar pra minha mãe pra avisar que não vou estar no Rio no fim de semana, e ela vai fazer cara de bolo solado. Mas eu prometo que na próxima eu levo o cuxá da dona Raimunda de presente.
      카이우: 알겠어요. 아, 탑승 전에 어머니께 전화해서 주말에 리우에 못 간다고 말해야 해요. 케이크가 가라앉은 듯한 표정을 지으실 거예요. 하지만 다음엔 하이문다 부인의 쿠샤를 선물로 가져가겠다고 약속할게요.
 
+### 장면 10 — 같은 날 오후 4시 40분, 공항 탑승구 앞 (어머니와의 전화, 가벼운 마무리)
+124. KAIO: Mãe, é o Kaio. A senhora está sentada? Eu preciso dar uma notícia, e é ruim só pela metade.
+     카이우: 엄마, 카이우예요. 앉아 계세요? 소식이 하나 있는데 반만 나빠요.
+
+125. NEIDE: Meu filho, eu estou sentada, de pé, deitada, do jeito que você quiser. Você não vem no fim de semana, né? Eu já fiz a conta: quando você começa com "é ruim só pela metade", é porque não vem.
+     네이지: 아들, 앉아 있고 서 있고 누워 있어, 네가 원하는 대로야. 주말에 못 오는 거지? 이미 계산했어. "반만 나쁜 소식"이라고 시작하면 못 온다는 거야.
+
+126. KAIO: A senhora é mais esperta que o Tadeu. Eu não consigo ir, mãe, a reunião foi prorrogada. Mas eu prometo que no mês que vem eu passo uma semana inteira aí, e a gente faz aquele feijão de domingo.
+     카이우: 엄마는 타데우보다 똑똑하세요. 못 가요, 엄마, 회의가 연장됐어요. 하지만 다음 달에 일주일 내내 갈게요. 그 일요일 콩 요리를 같이 해요.
+
+127. NEIDE: Hum, eu escuto essa promessa desde a época da faculdade. Mas eu perdoo, porque a dona Zuleide me convidou pro culto da quinta e eu vou estar ocupada de qualquer maneira. Fui até comprar uma blusa nova.
+     네이지: 흠, 대학 때부터 그 약속을 들었어. 하지만 용서해 줄게. 줄레이지 부인이 목요일 예배에 초대했고 어차피 바쁠 테니까. 새 블라우스도 샀단다.
+
+128. KAIO: A senhora vai mesmo ao culto? Mãe, e a missa de domingo, a senhora não vai trocar, né?
+     카이우: 정말 예배에 가세요? 엄마, 일요일 미사는 바꾸지 않으시죠?
+
+129. NEIDE: Que ideia! Eu vou ao culto pra ouvir a música e conhecer as irmãs, e depois vou à missa de domingo e conto pro padre Anselmo que a dona Zuleide canta melhor que o nosso coro. Ele ri de tudo, é um santo.
+     네이지: 무슨 소리! 음악을 듣고 자매들을 만나러 예배에 가고, 일요일엔 미사에 가서 안셀무 신부님께 줄레이지 부인이 우리 성가대보다 노래를 잘한다고 말할 거야. 그분은 뭐든 웃으셔, 성인이야.
+
+130. KAIO: Padre Anselmo? Que coincidência, o nome do homem que eu estou investigando também é Anselmo. Mas o do senhor padre é muito mais simpático, imagino.
+     카이우: 안셀무 신부님이요? 우연이네요, 제가 조사 중인 사람 이름도 안셀무예요. 신부님은 훨씬 호감 가는 분이겠죠.
+
+131. NEIDE: Investigando? Você não disse que era trabalho de comércio exterior, de papel? Meu filho, está me escondendo alguma coisa?
+     네이지: 조사 중이라고? 무역 일이고 서류 일이라고 하지 않았니? 아들, 나한테 뭘 숨기고 있니?
+
+132. KAIO: Investigando no sentido de pesquisar mesmo, mãe, de olhar currículo de empresa. Eu falei errado, foi o cansaço. Deixa pra lá, volta a falar do culto da dona Zuleide.
+     카이우: 회사 이력을 보는, 그러니까 조사한다는 뜻이에요, 엄마. 피곤해서 잘못 말했어요. 그건 넘기고 줄레이지 부인의 예배 이야기를 계속해요.
+
+133. NEIDE: Hum, tá bom, mas eu tenho olho de mãe. Come direito, dorme, e me liga amanhã. Se o Azulão ganhar domingo, eu faço pudim. Se perder, eu faço dois, e você vem provar nos dois.
+     네이지: 흠, 알겠다. 하지만 엄마 눈은 속일 수 없어. 잘 먹고 자고 내일 전화해. 일요일에 아줄랑이 이기면 푸딩 하나, 지면 두 개 만들 거고 둘 다 먹으러 와야 해.
+
+134. KAIO: Fechado, mãe. Um beijo, e boa sorte com as irmãs do culto. Estão chamando meu voo, preciso ir.
+     카이우: 알겠어요, 엄마. 뽀뽀 보내요, 예배 자매들과 잘 지내세요. 제 비행기 탑승 안내가 나와서 가 봐야 해요.
+
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 감시탐지 경로에서 포착된 흰 모자 남자와 빨간 헬멧 오토바이, 파란 셔츠 남자가 시장에 와서 "알고 있다"고 보여 주고 떠남. 카시우 누나(세실리아)의 금고에서 "얼굴 없는 송장"(번호가 칼로 뜯긴 220만 헤알 송장, 에스트렐라 보리알 관련), 지역본부 메일 "상부 지침에 따라 지급", 바랜 스캔 페이지에 원형 도장과 "Gen" 글자 윤곽(이름은 확정하지 않음). 오레스치스의 따뜻한 안부 전화("어디 있니"), 카이우의 가족 바비큐 약속은 취소.
 - 다음 화로 이어지는 끈: 카시우가 지역본부장 호출로 상루이스로 간다(변호인 동행·녹음). 카이우와 베라가 상루이스로 돌아가 거래 내역서와 송장 대조(체크포인트)를 이어 간다. 판독 중인 스캔 페이지 결과는 후속 화에서 다룬다.

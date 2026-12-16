@@ -280,85 +280,150 @@
 084. MARLENE: Então a minha missão nas próximas quarenta e oito horas é conseguir um mandado de busca para o escritório do IFAN e a casa do Álvaro. Pelo andar da carruagem, o juiz vai precisar de uma prova sólida, e vocês vão me dar o original da planta de noventa e oito.
      마를레니: 그럼 앞으로 48시간 내 내 임무는 IFAN 사무실과 아우바루의 집에 대한 수색 영장을 받는 거예요. 돌아가는 꼴을 보면 판사는 확실한 증거가 필요할 테고 너희는 98년 도면 원본을 줄 거예요.
 
-### 장면 7 — 마나우스, 호텔 작전방, 같은 날 19시 (최종 허가서의 초안과 영어판)
-085. TADEU: Gente, a minha amiga do IFAN mandou uma foto da minuta da licença final, escondida na bandeja de papéis do diretor. Tem vinte e três páginas, e a última tem duas versões, em português e em inglês, uma ao lado da outra.
+### 장면 7 — 마나우스, 호텔 앞 인도, 같은 날 17시 30분 (루이자·이카루와의 통화)
+085. KAIO: Luíza, sou eu, de um número emprestado. Preciso te contar uma coisa antes que alguém te conte do jeito errado. Hoje um homem me citou o nome do Ícaro numa conversa, e eu quero que você saiba que o seu irmão não está em perigo, mas está na mira de pressão.
+     카이우: 루이자, 나야, 빌린 번호로 걸었어. 누가 틀리게 전하기 전에 말해 줄 게 있어. 오늘 어떤 남자가 대화 중에 이카루 이름을 입에 올렸는데, 네 동생이 위험에 처한 건 아니지만 압박의 표적이 됐다는 걸 알아 둬.
+
+086. LUÍZA: Pressão de quem, Kaio? Eu sou professora de História, não sou ingênua. Quando alguém cita o meu irmão numa conversa de trabalho, é porque alguém quer que eu e você fiquemos com medo. Eu quero a verdade inteira, agora, sem açúcar.
+     루이자: 누구의 압박이야, 카이우? 난 역사 교사지 순진하지 않아. 누가 업무 대화에서 내 동생을 거론한다면 나와 당신이 겁먹기를 원하는 거야. 지금 전부 진실을 듣고 싶어, 설탕 없이.
+
+087. KAIO: Um empresário muito poderoso que eu estou investigando ofereceu apagar um arquivo antigo do Ícaro, em troca de eu encerrar o caso do jeito que ele quer. Eu disse que não vou responder hoje, e a Helena já falou com o Ícaro. Ele está de acordo em ajudar.
+     카이우: 내가 조사하는 아주 영향력 있는 사업가가 내가 자기가 원하는 방식으로 사건을 끝내면 이카루의 오래된 서류철을 지워 주겠다고 했어. 오늘 답하지 않겠다고 했고 엘레나 반장님이 이카루와 이미 얘기했어. 돕는 데 동의했대.
+
+088. LUÍZA: Então o meu irmão sabia, e não me contou. Que lindo, uma família inteira de gente que protege os outros escondendo as coisas. Vou conversar com ele agora, que ele está aqui do meu lado, mexendo na geladeira como se nada tivesse acontecido.
+     루이자: 그럼 내 동생은 알았고 나한테 말 안 했구나. 멋지네, 서로 숨기면서 지켜 주는 사람들로 가득한 가족이라니. 지금 얘기할게, 바로 내 옆에서 아무 일도 없었다는 듯이 냉장고를 뒤지고 있거든.
+
+089. ÍCARO: Oi, cunhado! Escuta, eu sei que a Luíza está de cara feia, mas deixa eu explicar. A Helena me procurou hoje cedo e disse pra eu não falar pra ninguém até você voltar. Eu obedeci, e agora levo bronca da minha irmã. Isso é injustiça com jeito de família.
+     이카루: 안녕, 매형! 들어 봐, 루이자가 인상 쓰고 있는 거 알지만 설명할게. 엘레나 반장님이 오늘 아침 찾아와서 매형이 돌아올 때까지 아무에게도 말하지 말라고 했어. 난 따랐는데 이제 누나에게 혼나고 있어. 가족 모양을 한 불공평이야.
+
+090. KAIO: Ícaro, eu não estou bravo com você. Eu só preciso que você me escute com atenção: não importa o que esse homem prometa, nenhum arquivo apagado vale a minha assinatura numa mentira. Quero que você saiba que eu vou fazer o que for certo, mesmo que custe caro.
+     카이우: 이카루, 난 화나지 않았어. 주의 깊게 들어 줘, 그 남자가 뭘 약속하든 지워진 서류철 하나가 거짓에 내 서명을 하는 값어치는 없어. 비싼 대가를 치르더라도 옳은 일을 하겠다는 걸 알아 줘.
+
+091. ÍCARO: Cara, eu não quero que você proteja o meu passado às custas do futuro de vocês. O que eu fiz no sul, eu fiz, e vou responder por isso, se tiver que responder. Não decide por mim, mano. Eu aguento o tranco, e a Luíza aguenta mais ainda.
+     이카루: 형, 난 형이 내 과거를 지키려고 형 부부의 미래를 대가로 치르는 걸 원치 않아. 내가 남쪽에서 한 일은 한 일이고 책임져야 하면 질 거야. 나 대신 결정하지 마, 형. 난 충격을 견디고 누나는 더 잘 견뎌.
+
+092. LUÍZA: Ele tem razão, amor. Eu pedi pra você fazer o que é certo, e eu pedi sabendo que o certo às vezes dói. Mas me promete uma coisa: se a coisa apertar, você liga primeiro pra mim, antes de ligar pra qualquer chefe. Eu sou a sua primeira instância.
+     루이자: 그가 맞아, 자기야. 옳은 일을 하라고 했고 옳은 일이 가끔 아프다는 걸 알고 말했어. 하지만 약속해 줘, 상황이 조여 오면 어떤 상사보다 먼저 나한테 전화해. 나는 당신의 1심이야.
+
+093. KAIO: Prometo, juíza. Você é a primeira instância e a corte suprema. Amanhã eu volto a Brasília, e depois a gente conversa pessoalmente, com calma, com café e sem descartável. Preciso desligar, que o sinal aqui é fraco e o meu crédito é menor ainda.
+     카이우: 약속해, 판사님. 당신은 1심이자 대법원이야. 내일 브라질리아로 돌아가고 그 뒤에 차분히 커피 마시며 일회용 단말 없이 직접 얘기하자. 끊어야겠어, 여기 신호가 약하고 잔액은 더 약해.
+
+094. ÍCARO: Ô cunhado, só uma coisa antes de desligar: me traz um guaraná de lá, desses que vêm em garrafa de vidro. E se der, uma camiseta de Manaus pro meu sobrinho que ainda nem existe, mas que a Luíza já escolheu o nome.
+     이카루: 매형, 끊기 전에 하나만요, 거기서 유리병 과라나 하나 사다 줘요. 가능하면 아직 존재하지도 않는데 누나가 이미 이름을 정한 내 조카를 위해 마나우스 티셔츠도요.
+
+095. LUÍZA: Ícaro, cala a boca! Eu não escolhi nome nenhum, é só uma lista que eu estava guardando pra uma ocasião futura. Kaio, ignora o meu irmão, e volta inteiro, tá? Eu te amo, mesmo quando você mente pelo bem da família.
+     루이자: 이카루, 입 다물어! 난 이름 정한 적 없어, 미래의 어떤 경우를 위해 보관하던 목록일 뿐이야. 카이우, 내 동생은 무시하고 온전히 돌아와, 알았지? 사랑해, 당신이 가족을 위해 거짓말할 때조차도.
+
+096. KAIO: Eu também te amo, e agora eu fiquei com a cabeça cheia de lista de nome. Obrigado, vocês dois. Eu volto com guaraná, com camiseta e com as respostas que a gente precisa. Beijo, e fala pro Ícaro fechar a geladeira.
+     카이우: 나도 사랑해, 이제 머릿속이 이름 목록으로 가득해졌어. 두 사람 고마워. 과라나와 티셔츠와 우리에게 필요한 답을 가지고 돌아갈게. 뽀뽀, 그리고 이카루한테 냉장고 문 닫으라고 해.
+
+### 장면 8 — 마나우스, 호텔 작전방, 같은 날 19시 (최종 허가서의 초안과 영어판)
+097. TADEU: Gente, a minha amiga do IFAN mandou uma foto da minuta da licença final, escondida na bandeja de papéis do diretor. Tem vinte e três páginas, e a última tem duas versões, em português e em inglês, uma ao lado da outra.
      타데우: 여러분, IFAN의 친구가 본부장 서류함에 숨겨진 최종 허가서 초안 사진을 보냈어요. 23쪽이고 마지막 장에 포르투갈어판과 영어판이 나란히 있어요.
 
-086. BIRA: Em inglês? Eu pensei que o papel fosse só pro Brasil. Mas isso quer dizer que alguém lá fora vai ler, e quem lê em inglês é gente que paga, né? Meu avô dizia que o que muda de idioma é sempre o que muda de dono.
+098. BIRA: Em inglês? Eu pensei que o papel fosse só pro Brasil. Mas isso quer dizer que alguém lá fora vai ler, e quem lê em inglês é gente que paga, né? Meu avô dizia que o que muda de idioma é sempre o que muda de dono.
      비라: 영어로요? 브라질용 종이일 줄 알았어요. 하지만 바깥의 누군가가 읽는다는 뜻이고 영어로 읽는 사람은 돈을 내는 사람이죠? 할아버지는 언어가 바뀌는 건 늘 주인이 바뀌는 거라고 하셨어요.
 
-087. KAIO: Seu avô era sábio. Tadeu, projeta a imagem no quadro, e vamos ler devagar. Quero ver a área concedida, o nome do beneficiário, as datas, e principalmente os carimbos, porque o papel mostra o caminho de quem manda no assunto.
+099. KAIO: Seu avô era sábio. Tadeu, projeta a imagem no quadro, e vamos ler devagar. Quero ver a área concedida, o nome do beneficiário, as datas, e principalmente os carimbos, porque o papel mostra o caminho de quem manda no assunto.
      카이우: 할아버지는 현명하셨어. 타데우, 이미지를 화이트보드에 띄우고 천천히 읽자. 양허 지역, 수혜자 이름, 날짜, 특히 도장을 보고 싶어, 종이는 누가 이 일을 지휘하는지의 길을 보여 주니까.
 
-088. TADEU: Aqui está. A área é de quarenta e dois mil hectares, na região do Alto Tapiraí, e o beneficiário é uma empresa chamada Consórcio Aurora Verde. O consórcio foi aberto há dois meses, e o capital social é de mil reais, imagina!
+100. TADEU: Aqui está. A área é de quarenta e dois mil hectares, na região do Alto Tapiraí, e o beneficiário é uma empresa chamada Consórcio Aurora Verde. O consórcio foi aberto há dois meses, e o capital social é de mil reais, imagina!
      타데우: 여기요. 면적은 타피라이 상류 지역 4만 2천 헥타르이고 수혜자는 콘소르시우 아우로라 베르지라는 회사예요. 그 컨소시엄은 두 달 전에 설립됐고 자본금이 1천 헤알이에요, 상상이 가세요!
 
-089. BIRA: Tapiraí! É a terra da minha avó, a terra onde eu nasci. Eles querem dar a terra de uma comunidade pra uma empresa de mil reais, e o nome é "Aurora Verde", como se fosse proteger a floresta. Isso me deixa com o sangue fervendo.
+101. BIRA: Tapiraí! É a terra da minha avó, a terra onde eu nasci. Eles querem dar a terra de uma comunidade pra uma empresa de mil reais, e o nome é "Aurora Verde", como se fosse proteger a floresta. Isso me deixa com o sangue fervendo.
      비라: 타피라이! 우리 할머니의 땅이자 제가 태어난 땅이에요. 공동체의 땅을 1천 헤알짜리 회사에 주려는 건데 이름이 "아우로라 베르지"라니, 마치 숲을 보호할 것처럼요. 피가 끓어요.
 
-090. KAIO: Calma, Bira, a gente vai fazer o que for possível, e o que é possível é bem mais do que eles imaginam. Tadeu, me mostra a última página, a das duas versões. O carimbo da versão em português é o de sempre, o do IFAN?
+102. KAIO: Calma, Bira, a gente vai fazer o que for possível, e o que é possível é bem mais do que eles imaginam. Tadeu, me mostra a última página, a das duas versões. O carimbo da versão em português é o de sempre, o do IFAN?
      카이우: 진정해, 비라, 우리는 가능한 건 다 할 거야, 그리고 가능한 건 그들이 상상하는 것보다 훨씬 많아. 타데우, 두 버전이 있는 마지막 장을 보여 줘. 포르투갈어판 도장은 평소와 같은 IFAN 도장이야?
 
-091. TADEU: O carimbo em português tem um brasão do IFAN e embaixo, bem pequenininho, a mesma bússola dentro de um círculo que você viu em Genebra. Só que aqui, a palavra no meio da bússola está completa: é "Terra Nova", em letra gótica.
+103. TADEU: O carimbo em português tem um brasão do IFAN e embaixo, bem pequenininho, a mesma bússola dentro de um círculo que você viu em Genebra. Só que aqui, a palavra no meio da bússola está completa: é "Terra Nova", em letra gótica.
      타데우: 포르투갈어판 도장에는 IFAN 문장이 있고 그 아래에 아주 작게 제네바에서 본 것과 같은 원 안의 나침반이 있어요. 다만 여기서는 나침반 가운데 글자가 온전해요, 고딕체로 "테라 노바"예요.
 
-092. KAIO: E a versão em inglês? Aquela que, em Genebra, tinha as letras M, E, R apagadas? Eu quero ver se a bússola é a mesma, e se o texto do centro continua um mistério. Amplia só aquele pedaço, por favor.
+104. KAIO: E a versão em inglês? Aquela que, em Genebra, tinha as letras M, E, R apagadas? Eu quero ver se a bússola é a mesma, e se o texto do centro continua um mistério. Amplia só aquele pedaço, por favor.
      카이우: 그리고 영어판은? 제네바에서 M, E, R 글자가 지워져 있던 거 말이야. 나침반이 같은지, 가운데 문구가 아직 수수께끼인지 보고 싶어. 그 부분만 확대해 줘.
 
-093. TADEU: Ampliando. Hum, o selo está legível, mas a fotografia ficou desfocada bem no centro, de propósito ou não, não sei. Tem uma letra M, depois uma E, uma R, e a quarta letra parece um I. Mas eu preciso de uma foto melhor, de perto, com luz rasante.
+105. TADEU: Ampliando. Hum, o selo está legível, mas a fotografia ficou desfocada bem no centro, de propósito ou não, não sei. Tem uma letra M, depois uma E, uma R, e a quarta letra parece um I. Mas eu preciso de uma foto melhor, de perto, com luz rasante.
      타데우: 확대 중이에요. 음, 인장은 읽히는데 사진이 정확히 가운데에서 흐려졌어요, 일부러인지는 모르겠고요. M, E, R, 그리고 네 번째 글자는 I처럼 보여요. 하지만 가까이서 비스듬한 빛으로 찍은 더 좋은 사진이 필요해요.
 
-094. HELENA: Então o nosso próximo passo é conseguir essa foto, ou melhor, o documento original. Quem tem acesso ao original, Tadeu? Se for a funcionária do IFAN, a gente precisa protegê-la, e ela não pode correr o risco de ser pega por nossa causa.
+106. HELENA: Então o nosso próximo passo é conseguir essa foto, ou melhor, o documento original. Quem tem acesso ao original, Tadeu? Se for a funcionária do IFAN, a gente precisa protegê-la, e ela não pode correr o risco de ser pega por nossa causa.
      엘레나: 그럼 다음 단계는 그 사진, 아니 원본 문서를 확보하는 거야. 원본에 접근할 수 있는 사람이 누구지, 타데우? IFAN 직원이면 보호해야 하고 우리 때문에 걸릴 위험을 지게 해선 안 돼.
 
-095. TADEU: Ela só consegue fotografar o que está na bandeja do diretor, e já correu um risco enorme hoje. Eu sugiro não pedir mais nada pra ela, e usar a via formal: o mandado da doutora Marlene vai pegar o original no cartório do IFAN.
+107. TADEU: Ela só consegue fotografar o que está na bandeja do diretor, e já correu um risco enorme hoje. Eu sugiro não pedir mais nada pra ela, e usar a via formal: o mandado da doutora Marlene vai pegar o original no cartório do IFAN.
      타데우: 그분은 본부장 서류함에 있는 것만 찍을 수 있고 오늘 이미 엄청난 위험을 감수했어요. 더 이상 부탁하지 않고 정식 경로를 쓰자고 제안해요, 마를레니 검사님 영장이 IFAN 공증 사무소에서 원본을 가져올 거예요.
 
-096. KAIO: Concordo. Marlene, o mandado sai a tempo? Se a assinatura é às oito de quarta, a gente precisa chegar antes, e eu não quero que a única chance seja um sargento educado batendo na porta às sete e meia da manhã.
+108. KAIO: Concordo. Marlene, o mandado sai a tempo? Se a assinatura é às oito de quarta, a gente precisa chegar antes, e eu não quero que a única chance seja um sargento educado batendo na porta às sete e meia da manhã.
      카이우: 동의해. 마를레니, 영장이 제시간에 나와요? 서명이 수요일 8시라면 그 전에 도착해야 하고, 유일한 기회가 오전 7시 반에 문을 두드리는 정중한 중사가 되는 건 싫어요.
 
-### 장면 8 — 마나우스, 호텔 옥상 테라스와 네그루 강, 같은 날 22시 (비라와의 대화, 헬레나의 전화)
-097. BIRA: Posso falar uma coisa, Kaio? Hoje eu vi o homem que quer a terra da minha avó, e ele era gentil. Ele tinha uma voz de professor, e eu percebi que, se eu não soubesse da história, teria gostado dele. Isso me assusta mais que um bandido de cara feia.
+### 장면 9 — 마나우스, 호텔 옥상 테라스와 네그루 강, 같은 날 22시 (비라와의 대화, 헬레나의 전화)
+109. BIRA: Posso falar uma coisa, Kaio? Hoje eu vi o homem que quer a terra da minha avó, e ele era gentil. Ele tinha uma voz de professor, e eu percebi que, se eu não soubesse da história, teria gostado dele. Isso me assusta mais que um bandido de cara feia.
      비라: 한 가지 말해도 돼요, 카이우? 오늘 할머니의 땅을 원하는 남자를 봤는데 친절했어요. 교수 같은 목소리였고 사연을 몰랐다면 좋아했을 거란 걸 깨달았어요. 인상 험한 악당보다 그게 더 무서워요.
 
-098. KAIO: Esse é o maior perigo, Bira. O mal que sabe ser simpático convence a gente de que nada está acontecendo. Meu mentor me dizia uma coisa parecida, só que com mais provérbios: "Meu filho, cuidado com o lobo de gravata, que ele pede licença antes de entrar".
+110. KAIO: Esse é o maior perigo, Bira. O mal que sabe ser simpático convence a gente de que nada está acontecendo. Meu mentor me dizia uma coisa parecida, só que com mais provérbios: "Meu filho, cuidado com o lobo de gravata, que ele pede licença antes de entrar".
      카이우: 그게 가장 큰 위험이야, 비라. 상냥할 줄 아는 악은 아무 일도 일어나지 않는다고 우리를 설득해. 내 멘토도 비슷한 말을 했는데 속담이 더 많았지, "얘야, 넥타이 맨 늑대를 조심해라, 들어가기 전에 양해를 구하니까".
 
-099. BIRA: Seu mentor parece com a minha avó, só que em português do Rio. Eu estou com medo de que ela fique decepcionada comigo se eu não conseguir proteger Tapiraí. Eu sou o único neto que saiu da aldeia e aprendeu a língua dos juízes.
+111. BIRA: Seu mentor parece com a minha avó, só que em português do Rio. Eu estou com medo de que ela fique decepcionada comigo se eu não conseguir proteger Tapiraí. Eu sou o único neto que saiu da aldeia e aprendeu a língua dos juízes.
      비라: 당신 멘토는 우리 할머니 같네요, 리우 포르투갈어로 말하는 점만 빼고요. 제가 타피라이를 지키지 못하면 할머니가 실망하실까 봐 두려워요. 마을을 떠나 판사들의 말을 배운 유일한 손자가 저니까요.
 
-100. KAIO: Escuta, a sua avó não vai ficar decepcionada, porque ela já fez a parte mais difícil: guardar o papel por vinte e oito anos, sem saber se alguém ia aparecer. Você só está terminando uma conversa que ela começou em noventa e oito.
+112. KAIO: Escuta, a sua avó não vai ficar decepcionada, porque ela já fez a parte mais difícil: guardar o papel por vinte e oito anos, sem saber se alguém ia aparecer. Você só está terminando uma conversa que ela começou em noventa e oito.
      카이우: 들어 봐, 할머니는 실망하지 않으실 거야, 가장 어려운 부분을 이미 하셨으니까, 누가 나타날지 모르는 채 28년 동안 종이를 보관하는 일 말이야. 넌 할머니가 98년에 시작한 대화를 마무리하고 있을 뿐이야.
 
-101. BIRA: Fala assim e eu choro de novo, mano. Olha, aquela luz lá no meio do rio é um barco de pescador, e ele deve estar pescando tucunaré. Daqui de cima, a floresta parece uma coisa só, mas a gente sabe que tem milhões de histórias dentro.
+113. BIRA: Fala assim e eu choro de novo, mano. Olha, aquela luz lá no meio do rio é um barco de pescador, e ele deve estar pescando tucunaré. Daqui de cima, a floresta parece uma coisa só, mas a gente sabe que tem milhões de histórias dentro.
      비라: 그렇게 말하면 또 울어요, 형. 봐요, 강 한가운데의 저 불빛은 어부의 배인데 투쿠나레를 낚고 있을 거예요. 여기 위에서는 숲이 하나처럼 보이지만 그 안에 수백만 가지 이야기가 있다는 걸 알잖아요.
 
-102. KAIO: Bonito isso. Nunca pensei assim, porque, no Rio, a gente olha pro mar e vê o horizonte, e a floresta aqui é horizonte e é gente ao mesmo tempo. Preciso aprender mais com você. Mas agora, deixa eu atender, que o descartável está tocando.
+114. KAIO: Bonito isso. Nunca pensei assim, porque, no Rio, a gente olha pro mar e vê o horizonte, e a floresta aqui é horizonte e é gente ao mesmo tempo. Preciso aprender mais com você. Mas agora, deixa eu atender, que o descartável está tocando.
      카이우: 멋진 말이야. 그렇게 생각해 본 적 없어, 리우에서는 바다를 보면 수평선이 보이는데 여기 숲은 수평선이자 사람이니까. 너한테 더 배워야겠어. 하지만 지금은 전화 받을게, 일회용 단말이 울려.
 
-103. HELENA: Kaio, desculpa ligar tão tarde. O diretor-geral da ABIN falou comigo agora há pouco, e ele já sabe do seu encontro com o Álvaro. Ele não gostou de você ter ido sem autorização expressa, e quer uma reunião amanhã cedo, em Brasília.
+115. HELENA: Kaio, desculpa ligar tão tarde. O diretor-geral da ABIN falou comigo agora há pouco, e ele já sabe do seu encontro com o Álvaro. Ele não gostou de você ter ido sem autorização expressa, e quer uma reunião amanhã cedo, em Brasília.
      엘레나: 카이우, 이렇게 늦게 전화해서 미안해. 방금 ABIN 청장님과 통화했는데 네가 아우바루를 만난 걸 이미 알아. 명시적 승인 없이 간 걸 좋아하지 않았고 내일 아침 일찍 브라질리아에서 회의를 원해.
 
-104. KAIO: Eu entendo, chefa. Mas eu fui com a sua aprovação verbal, e a gravação está salva, com cadeia de custódia certinha. O diretor-geral tem medo do quê, exatamente? De a gente ganhar, ou de a gente atrapalhar alguém lá em cima?
+116. KAIO: Eu entendo, chefa. Mas eu fui com a sua aprovação verbal, e a gravação está salva, com cadeia de custódia certinha. O diretor-geral tem medo do quê, exatamente? De a gente ganhar, ou de a gente atrapalhar alguém lá em cima?
      카이우: 이해합니다, 반장님. 하지만 반장님의 구두 승인을 받고 갔고 녹음은 증거 보관 기록이 정확히 맞게 저장돼 있습니다. 청장님은 정확히 무엇이 두려운 겁니까, 우리가 이기는 거예요, 아니면 위의 누군가를 방해하는 거예요?
 
-105. HELENA: Sem papas na língua: ele tem medo de que o general seja o único culpado que a política aguenta, e que o Álvaro, com tantos amigos, vire problema grande. Ele sugeriu que a proposta de troca seja avaliada com seriedade, antes de qualquer mandado.
+117. HELENA: Sem papas na língua: ele tem medo de que o general seja o único culpado que a política aguenta, e que o Álvaro, com tantos amigos, vire problema grande. Ele sugeriu que a proposta de troca seja avaliada com seriedade, antes de qualquer mandado.
      엘레나: 돌려 말하지 않으면, 정치가 견딜 수 있는 유일한 범인이 장군이고 친구가 많은 아우바루가 큰 문제가 될까 봐 두려워하는 거야. 어떤 영장보다 먼저 거래 제안을 진지하게 검토하자고 제안했어.
 
-106. KAIO: Então o diretor-geral pode querer tirar o time de campo, e deixar a Terra Nova inteira de pé. Chefa, a senhora sabe qual é a minha opinião, e eu sei qual é a sua. Eu volto a Brasília amanhã cedo, e a gente conversa de frente.
+118. KAIO: Então o diretor-geral pode querer tirar o time de campo, e deixar a Terra Nova inteira de pé. Chefa, a senhora sabe qual é a minha opinião, e eu sei qual é a sua. Eu volto a Brasília amanhã cedo, e a gente conversa de frente.
      카이우: 그럼 청장님이 팀을 경기장에서 빼고 테라 노바를 통째로 살려 두려 할 수도 있다는 거군요. 반장님은 제 의견을 알고 저도 반장님 의견을 압니다. 내일 아침 브라질리아로 돌아가서 정면으로 얘기하겠습니다.
 
-107. HELENA: Eu vou estar do seu lado, mas preciso que você saiba que a minha posição é limitada. Eu sou funcionária pública, e se o diretor mandar, eu cumpro. O que eu posso fazer é criar condições pra você decidir com todas as informações na mão.
+119. HELENA: Eu vou estar do seu lado, mas preciso que você saiba que a minha posição é limitada. Eu sou funcionária pública, e se o diretor mandar, eu cumpro. O que eu posso fazer é criar condições pra você decidir com todas as informações na mão.
      엘레나: 난 네 편이지만 내 입장이 제한적이라는 건 알아야 해. 나는 공무원이고 청장이 지시하면 따라. 내가 할 수 있는 건 네가 모든 정보를 손에 쥐고 결정할 수 있는 조건을 만드는 거야.
 
-108. KAIO: Isso já é muito, chefa. Eu sei que a senhora nunca me deixou sozinho, e não vai ser agora. Amanhã eu levo o original da planta, o áudio da conversa e a minha decisão, que ainda não está completa, mas está se formando rápido.
+120. KAIO: Isso já é muito, chefa. Eu sei que a senhora nunca me deixou sozinho, e não vai ser agora. Amanhã eu levo o original da planta, o áudio da conversa e a minha decisão, que ainda não está completa, mas está se formando rápido.
      카이우: 그것만으로도 큰 거예요, 반장님. 반장님이 저를 혼자 둔 적이 없고 지금도 그렇지 않을 걸 압니다. 내일 도면 원본, 대화 녹음, 그리고 아직 완성되진 않았지만 빠르게 형성되고 있는 제 결정을 가져가겠습니다.
 
-109. HELENA: Boa noite, Kaio. E, pelo amor de Deus, come alguma coisa que não seja mortadela. Eu sei que você vai falar que a sua mãe aprovaria, mas a Luíza me ligou mais cedo e disse que está preocupada com a sua alimentação.
+121. HELENA: Boa noite, Kaio. E, pelo amor de Deus, come alguma coisa que não seja mortadela. Eu sei que você vai falar que a sua mãe aprovaria, mas a Luíza me ligou mais cedo e disse que está preocupada com a sua alimentação.
      엘레나: 잘 자, 카이우. 그리고 제발 모르타델라 말고 뭔가를 먹어. 어머니가 승인하셨을 거라고 할 걸 알지만 루이자가 아까 전화해서 네 식사를 걱정한다고 했어.
 
-110. KAIO: A Luíza ligou pra senhora? Essa mulher é uma força da natureza. Pode deixar, chefa, eu como um prato de peixe antes de dormir. Boa noite, e obrigado por estar do outro lado da linha, mesmo quando é tarde e a situação é complicada.
+122. KAIO: A Luíza ligou pra senhora? Essa mulher é uma força da natureza. Pode deixar, chefa, eu como um prato de peixe antes de dormir. Boa noite, e obrigado por estar do outro lado da linha, mesmo quando é tarde e a situação é complicada.
      카이우: 루이자가 반장님께 전화했어요? 그 사람은 자연의 힘이에요. 걱정 마세요, 반장님, 자기 전에 생선 요리 한 접시 먹을게요. 안녕히 주무세요, 늦은 시간에 상황이 복잡해도 선 반대편에 계셔 주셔서 감사합니다.
+
+### 장면 10 — 마나우스, 에두아르두 고메스 공항 출발 홀, 화요일 05시 30분 (원본 인계와 출발)
+123. MARLENE: Bom dia, Kaio. Eu estou aqui no saguão, com o oficial de justiça que vai receber a planta de noventa e oito. Preciso que você descreva o estado do papel, quem tocou nele e em que horários, pra gente fechar a cadeia de custódia antes do embarque.
+     마를레니: 좋은 아침, 카이우. 98년 도면을 받을 집행관과 함께 홀에 와 있어요. 탑승 전에 증거 보관 기록을 닫도록 종이 상태, 누가 만졌는지, 몇 시였는지 설명해 줘요.
+
+124. KAIO: Doutora, o papel passou pelas mãos da dona Iracema, do Bira, e as minhas, com luvas, ontem às seis e dez da manhã. Fotografei antes de abrir o pano de algodão. Tem duas dobras, uma mancha de umidade no canto esquerdo e nenhum rasgo.
+     카이우: 검사님, 종이는 이라세마 할머니, 비라, 그리고 어제 아침 6시 10분에 장갑을 낀 제 손을 거쳤습니다. 면 천을 열기 전에 사진을 찍었고요. 접힌 자국 두 개, 왼쪽 모서리에 습기 얼룩이 있고 찢어진 곳은 없습니다.
+
+125. MARLENE: Perfeito. Eu preparei o termo de recebimento, e o oficial vai assinar aqui, comigo como testemunha. Bira, o senhor precisa assinar também, como representante da comunidade, pra constar que a doação foi voluntária e que sua avó autorizou a entrega.
+     마를레니: 완벽해요. 수령 확인서를 준비했고 집행관이 여기에 서명하고 제가 증인이에요. 비라, 당신도 공동체 대표로 서명해야 해요, 기증이 자발적이었고 할머니가 인도를 허락했다는 걸 기록하려고요.
+
+126. BIRA: Eu assino com gosto, doutora. E eu pedi à minha avó que me deixasse acrescentar uma frase no termo, em português e na nossa língua: "Esse papel volta pra Tapiraí quando a justiça terminar". Ela disse que eu podia escrever, desde que a letra fosse bonita.
+     비라: 기꺼이 서명하겠습니다, 검사님. 그리고 할머니께 확인서에 한 문장을 포르투갈어와 우리 말로 덧붙이게 해 달라고 부탁드렸어요, "이 종이는 재판이 끝나면 타피라이로 돌아온다". 글씨만 예쁘면 써도 된다고 하셨어요.
+
+127. MARLENE: Aceito a frase, é um direito legítimo, e eu garanto pessoalmente. Agora, a notícia ruim: o juiz só vai despachar o mandado de busca depois do meio-dia de hoje, porque a defesa do Álvaro pediu vista. Mas a notícia boa é que a resposta tende a ser favorável.
+     마를레니: 그 문장을 받아들일게요, 정당한 권리이고 제가 개인적으로 보증해요. 이제 나쁜 소식, 판사는 오늘 정오 이후에야 수색 영장을 처리할 거예요, 아우바루 변호인단이 기록 열람을 요청했거든요. 좋은 소식은 답이 호의적일 가능성이 높다는 거예요.
+
+128. TADEU: Chefe, o embarque começou. Eu já despachei as malas, e a mochila do notebook vai comigo na cabine, com a criptografia ativa. Se a gente correr, dá pra pegar um café no portão, antes de a Helena nos esperar no hangar com aquela cara de segunda-feira.
+     타데우: 형, 탑승이 시작됐어요. 짐은 부쳤고 노트북 배낭은 암호화를 켠 채로 기내에 들고 가요. 뛰면 엘레나 반장님이 월요일 같은 얼굴로 격납고에서 기다리기 전에 게이트에서 커피 한 잔 할 수 있어요.
+
+129. KAIO: Bora, então. Bira, cuida da sua avó e não saia do esconderijo até a Marlene mandar o recado. Você é a pessoa mais importante dessa história agora, e eu preciso de você inteiro, de cabelo pra cima, com a cabeça no lugar.
+     카이우: 그럼 가자. 비라, 할머니를 돌보고 마를레니 검사님이 전갈을 보낼 때까지 은신처를 떠나지 마. 지금 이 이야기에서 네가 가장 중요한 사람이고 난 네가 머리를 똑바로 쓴 온전한 모습이길 바라.
+
+130. BIRA: Pode deixar, Kaio, e obrigado por ouvir a minha avó. Quando tudo acabar, eu quero te levar a Tapiraí pra você comer beiju com tucupi. Prometo que o ar-condicionado de lá é o vento do rio, e a conta é de graça.
+     비라: 걱정 마요, 카이우, 그리고 할머니 말씀을 들어 줘서 고마워요. 모든 게 끝나면 타피라이로 데려가서 투쿠피를 곁들인 베이주를 먹게 하고 싶어요. 약속해요, 거긴 에어컨이 강바람이고 계산은 공짜예요.
+
+131. KAIO: Fechado, e eu levo mortadela, pra gente fazer o primeiro sanduíche carioca do Alto Tapiraí. Se a sua avó gostar, vira patrimônio cultural da aldeia. Boa sorte, Bira. A gente se vê em breve, com a terra no lugar.
+     카이우: 좋아, 난 모르타델라를 가져가서 알투 타피라이의 첫 리우식 샌드위치를 만들자. 할머니가 좋아하시면 마을의 문화유산이 될 거야. 행운을 빌어, 비라. 곧 땅이 제자리에 있는 모습으로 보자.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 1998년 측량 도면(Cartografia Norte, A. T. de Menezes)과 이라세마의 "지도를 보관하는 사람은 도난 시각도 보관한다" 전언, 아우바루의 "5시 12분" 말실수(녹음됨), "경찰서 친구", 이카루의 서류철 제안(매수 시도), 수요일 오전 8시 IFAN 지역 본부장의 "통합 허가서" 서명, 영어판 인장의 M-E-R-I... 판독, 콘소르시우 아우로라 베르지(자본금 1천 헤알).
