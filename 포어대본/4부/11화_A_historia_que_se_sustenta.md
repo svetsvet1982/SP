@@ -31,8 +31,8 @@
 001. TADEU: Bom dia, Kaio. A viagem foi tranquila? Eu sei que Joanesburgo é um aeroporto que cansa só de olhar, mas agora você está em Buenos Aires, e eu mandei pelo canal seguro o pacote completo da sua nova vida. Abre o arquivo e confere comigo.
      타데우: 좋은 아침이에요, 카이우. 여행은 무난했나요? 요하네스버그 공항은 보기만 해도 지치죠. 이제 부에노스아이레스에 왔고 보안 채널로 새 삶의 전체 꾸러미를 보냈어요. 파일을 열고 같이 확인해요.
 
-002. KAIO: Aberto. Estou lendo o nome: Caio Matos, trinta e seis anos, consultor de logística portuária, sócio de uma microempresa em Santos. Eu mudei só uma letra do meu nome, Tadeu? Isso não é perigoso demais se alguém me chamar de Kaio no susto?
-     카이우: 열었어요. 이름이 보여요. 카이우 마토스, 서른여섯 살, 항만 물류 컨설턴트, 산투스 소기업 공동 대표. 제 이름에서 글자 하나만 바꿨네요, 타데우? 누가 갑자기 카이우라고 부르면 너무 위험하지 않아요?
+002. KAIO: Aberto. Estou lendo o nome: Caio Matos, trinta e seis anos, consultor de logística de cargas, mineração e porto, sócio de uma microempresa em Santos. Eu mudei só uma letra do meu nome, Tadeu? Isso não é perigoso demais se alguém me chamar de Kaio no susto?
+     카이우: 열었어요. 이름이 보여요. 카이우 마토스, 서른여섯 살, 광산·항만 화물 물류 컨설턴트, 산투스 소기업 공동 대표. 제 이름에서 글자 하나만 바꿨네요, 타데우? 누가 갑자기 카이우라고 부르면 너무 위험하지 않아요?
 
 003. TADEU: É de propósito: quem inventa um nome totalmente diferente demora meio segundo para reagir quando é chamado, e meio segundo é uma eternidade. Mas hoje o assunto não é o nome, é o que o Caio deixa no mundo digital, porque nome combina com tudo e o rastro é que entrega.
      타데우: 일부러 그랬어요. 완전히 다른 이름을 지어내면 불렸을 때 반 박자 늦게 반응하고 그 반 박자가 영원이거든요. 하지만 오늘 주제는 이름이 아니라 카이우가 디지털 세계에 남기는 것이에요. 이름은 뭐든 어울리지만 흔적이 정체를 불어요.
@@ -64,8 +64,8 @@
 012. KAIO: E se o Gringo, como bom desconfiado, procurar o Caio na internet? Eu vou ser um fantasma ou um homem de verdade?
      카이우: 의심 많은 그링구가 인터넷에서 카이우를 검색하면요? 유령이 될까요, 진짜 사람이 될까요?
 
-013. TADEU: Um homem de verdade, e aí entra a parte que eu mais gosto. Registrei a empresa em Santos, a "Matos & Lacerda Consultoria Portuária", com site, telefone fixo que toca de verdade e CNPJ ativo há quatro anos. É uma empresa que a Agência mantém dormindo, com contadora de verdade e imposto em dia.
-     타데우: 진짜 사람이 돼요. 제가 제일 좋아하는 부분이에요. 산투스에 "마토스 & 라세르다 항만 컨설팅"을 등록했고 홈페이지, 실제로 울리는 유선 전화, 4년째 활성인 사업자 번호가 있어요. 정보국이 잠재워 둔 회사고 진짜 회계사와 납세 기록도 있어요.
+013. TADEU: Um homem de verdade, e aí entra a parte que eu mais gosto. Registrei a empresa em Santos, a "Matos & Lacerda Logística de Cargas", com site, telefone fixo que toca de verdade e CNPJ ativo há quatro anos. É uma empresa que a Agência mantém dormindo, com contadora de verdade e imposto em dia.
+     타데우: 진짜 사람이 돼요. 제가 제일 좋아하는 부분이에요. 산투스에 "마토스 & 라세르다 화물 물류"을 등록했고 홈페이지, 실제로 울리는 유선 전화, 4년째 활성인 사업자 번호가 있어요. 정보국이 잠재워 둔 회사고 진짜 회계사와 납세 기록도 있어요.
 
 014. KAIO: Então a conta de e-mail nova aponta pro site, o site aponta pra Santos e o telefone fixo toca de verdade. Tudo bate sem eu inventar nada.
      카이우: 그러니까 새 이메일은 사이트를 가리키고 사이트는 산투스를 가리키고 유선 전화는 진짜로 울리죠. 제가 지어내지 않아도 다 맞아떨어지네요.
@@ -187,8 +187,8 @@
 052. GRINGO: [em portuñol] Você é engraçado, Caio. Faz anos que eu não rio assim. Agora me conta: o que um carioca está fazendo em Palermo numa quarta-feira à tarde? Turismo ou trabalho?
      그링고: [포르투뇰] 재미있는 사람이네, 카이우. 이렇게 웃어 본 지 몇 년 됐어. 이제 말해 봐. 수요일 오후에 리우 사람이 팔레르모에서 뭐 하는 거야? 관광이야, 일이야?
 
-053. KAIO: Um pouco dos dois, para ser sincero. Eu trabalho com logística de porto, em Santos, e vim estudar o frete refrigerado de carne e de vinho que sai daqui para o Brasil. O resto do tempo eu procuro um lugar decente para ver futebol.
-     카이우: 솔직히 둘 다 조금씩요. 산투스에서 항만 물류 일을 하고, 여기서 브라질로 가는 고기와 와인의 냉장 운송을 연구하러 왔어요. 나머지 시간엔 축구 보기 좋은 곳을 찾고요.
+053. KAIO: Um pouco dos dois, para ser sincero. Eu trabalho com logística de cargas de mineração e também de porto, em Santos, e vim estudar o frete refrigerado de carne e de vinho que sai daqui para o Brasil. O resto do tempo eu procuro um lugar decente para ver futebol.
+     카이우: 솔직히 둘 다 조금씩요. 광산 화물 물류를 하고 산투스 항만 쪽 일도 하면서, 여기서 브라질로 가는 고기와 와인의 냉장 운송을 연구하러 왔어요. 나머지 시간엔 축구 보기 좋은 곳을 찾고요.
 
 054. GRINGO: [em portuñol] Logística, ah! Isso eu entendo melhor que qualquer outro assunto. Eu trabalhei com transporte de carga muitos anos, mais pesada do que carne e vinho. E me diz uma coisa: quem te indicou este bar, exatamente?
      그링고: [포르투뇰] 물류라, 아! 그건 어떤 주제보다 잘 알아. 나는 고기나 와인보다 훨씬 무거운 화물 수송을 오래 했어. 하나 말해 줘. 이 바를 정확히 누가 추천했어?

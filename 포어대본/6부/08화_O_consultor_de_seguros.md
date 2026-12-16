@@ -1,7 +1,7 @@
 # 6부 8화 — O consultor de seguros (보험 컨설턴트)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아 아사 술 차고, 브라질리아 공항, 리우 산투스두몽 공항·포르투 지구의 알보라다 건설사 사무실, 리우 시내 카페  · 시점/날짜: 7화로부터 일주일 뒤, 금요일 하루
+> - 무대: 브라질리아 아사 술 차고, 브라질리아 공항, 리우 산투스두몽 공항·포르투 지구의 알보라다 건설사 사무실, 리우 시내 카페  · 시점/날짜: 7화로부터 일주일 뒤, 금요일 하루(6화 센트로 본사 회의 이후 두 번째 방문)
 > - 등장인물: KAIO(위장 신분 "호제리우 메데이루스"), JÚLIA(위장 신분 "비올레타 → 비비아니"), HELENA, TADEU, BRUNO, MARCOS VELOSO, GILBERTO SANTANA(알보라다 계약 담당 이사, 56세), ADRIANO LOPES(필라르 엔지니어링 사주, 48세), 접수 직원(PATRÍCIA), DONA NEIDE
 > - 난이도: B1~B2 · 첩보 기술: 디지털 흔적 지우기(limpeza de rastro digital) — 위치 기록·사진 메타데이터·검색 기록·와이파이 등 기기에 남은 개인 흔적을 정리하고 위장용 기기로 분리하는 기술 ·말투·소지품을 일관되게 만들고, 녹음 없이 눈과 귀로 본 것을 순서대로 외워 두는 기법 · 일상 대화 장면: 장면 3(카이우와 어머니, 종교·미사 이야기), 장면 4(공항에서 동료와 리우·미나스 사투리 놀림)
 > - 말투·방언 포인트: 카이우는 현장에서 표준어로 격식 있게, 사석에선 리우 말투. 질베르투는 번지르르한 사업가 말투. 엘레나는 미나스("uai", "nó"), 타데우는 페르남부쿠("oxente", "visse")
@@ -39,8 +39,8 @@
 005. BRUNO: Eu vou fazer o papel de investigador chato hoje. Vou apertar vocês com perguntas até um de vocês errar, e o meu trabalho é provar que a cobertura de vocês não aguenta nem o primeiro interrogatório de elevador.
      브루누: 오늘은 제가 까다로운 조사관 역을 할게요. 둘 중 하나가 틀릴 때까지 질문으로 몰아붙일 거고, 제 일은 두 사람의 위장이 엘리베이터 첫 심문도 못 버틴다는 걸 증명하는 거예요.
 
-006. HELENA: Antes disso, uma lembrança pra quem chegou agora: o Marcos Veloso, o engenheiro, confirmou que a reunião é nesta sexta, às duas da tarde, no escritório da Alvorada, na zona portuária do Rio.
-     엘레나: 그 전에 방금 온 사람들을 위해 상기시킬게요. 엔지니어 마르쿠스 벨로주가 확인해 줬어요. 회의는 이번 주 금요일 오후 두 시, 리우 항구 지구의 알보라다 사무실이에요.
+006. HELENA: Antes disso, uma lembrança pra quem chegou agora: o Marcos Veloso, o engenheiro, confirmou que a reunião é nesta sexta, às duas da tarde, no escritório da Alvorada, na zona portuária do Rio. Será a nossa segunda visita à empresa, depois da sede no Centro em maio, e por isso o prédio é outro e os nomes são outros.
+     엘레나: 그 전에 방금 온 사람들을 위해 상기시킬게요. 엔지니어 마르쿠스 벨로주가 확인해 줬어요. 회의는 이번 주 금요일 오후 두 시, 리우 항구 지구의 알보라다 사무실이에요. 오 월 센트로 본사 다음으로 이번이 두 번째 방문이라 건물도 이름도 달라요.
 
 007. KAIO: E, na quinta passada, ele explicou o esquema em quatro passos: licitação baixa, aditivo pesado, subcontratação na Pilar e consultoria fantasma pra devolver o dinheiro pra quem aprovou. Hoje a gente vai tentar ver o terceiro e o quarto passos na prática.
      카이우: 그리고 지난 목요일에 그가 구조를 네 단계로 설명했죠. 낮은 입찰, 무거운 증액, 필라르 하청, 그리고 승인한 사람에게 돈을 돌려주는 유령 컨설팅. 오늘은 셋째와 넷째를 실제로 보려는 거예요.

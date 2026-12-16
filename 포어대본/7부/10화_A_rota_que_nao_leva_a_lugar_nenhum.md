@@ -1,7 +1,7 @@
 # 7부 10화 — A rota que não leva a lugar nenhum (아무 데도 가지 않는 경로)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 볼리비아 산타크루스 데 라 시에라(호텔, 시내 거리, 택시, 공항 인근 카페·격납고), 브라질리아(통화로만)  · 시점/날짜: 7부 2막 후반, 목요일 아침부터 밤까지
+> - 무대: 볼리비아 산타크루스 데 라 시에라(호텔, 시내 거리, 택시, 공항 인근 카페·격납고), 브라질리아(통화로만)  · 시점/날짜: 7부 2막 후반, 8화 접촉 일주일 뒤 목요일(리스본 일정 뒤 산타크루스로 돌아온 날) 아침부터 밤까지
 > - 등장인물: KAIO MENDONÇA, HELENA DUARTE(통화), TADEU BARROS(통화), DONA NEIDE(전화), ÍCARO LEMOS(통화·화물 자료 지원), WILMER CHOQUE(볼리비아 조종사, 45세), DON CHICO(택시 기사, 단역), LUPE(카페 주인, 단역)
 > - 난이도: B2 · 첩보 기술: 정보원 관리(handling) — 동기(돈·두려움·자존심·사랑)를 파악하고 지킬 수 있는 작은 약속만 하며, 짧고 예측 가능한 접촉 리듬과 구체적인 보상으로 정보원을 사람으로 대하는 기술 · 일상 대화 장면: 장면 2(어머니와 전화, 종교·음식), 장면 5(택시 기사와 축구·호칭 vos/usted 수다)
 > - 말투·방언 포인트: 볼리비아 동부(cruceño) 화자 WILMER와 택시 기사는 대사는 PT-BR로 쓰되 가끔 스페인어 호칭(vos/usted)과 "nomás", "chuta" 같은 어휘를 섞는다. 스페인어 대사는 [em espanhol]로 표기. 학습 포인트: 보고타의 chévere, 마드리드식 guay, 볼리비아의 "¿vos?" 호칭 차이를 인물이 설명한다.
@@ -33,8 +33,8 @@
 002. HELENA: Bom dia, Kaio. Uai, que ventoinha é essa? Você está num hotel ou numa serraria? Quero ouvir o relatório inteiro, sem pressa e sem enfeite.
      엘레나: 좋은 아침이에요, 카이우. 어머, 무슨 선풍기가 그래요? 호텔이에요, 제재소예요? 보고는 서두르지 말고 꾸밈 없이 전부 듣고 싶어요.
 
-003. KAIO: Vamos por partes. Na semana passada a Camila, em Bogotá, me levou até o Wilmer Choque, o piloto boliviano que eu já vi uma vez no mercado e que faz o trecho entre Santa Cruz e a fronteira com carga que não consta em nenhum manifesto oficial.
-     카이우: 차근차근 말씀드리죠. 지난주에 보고타의 카밀라가 볼리비아 조종사 윌메르 초케에게 저를 연결해 줬고, 시장에서 한 번 만났습니다. 그는 산타크루스와 국경 사이를 나르는데, 짐이 어떤 공식 적하목록에도 없습니다.
+003. KAIO: Vamos por partes. Na semana passada a Camila, em Bogotá, me levou até o Wilmer Choque, o piloto boliviano que eu vi no mercado e, na quinta passada, numa sala alugada, e que faz o trecho entre Santa Cruz e a fronteira com carga que não consta em nenhum manifesto oficial.
+     카이우: 차근차근 말씀드리죠. 지난주에 보고타의 카밀라가 볼리비아 조종사 윌메르 초케에게 저를 연결해 줬고, 시장에서 한 번, 지난 목요일 임대 사무실에서 한 번 만났습니다. 그는 산타크루스와 국경 사이를 나르는데, 짐이 어떤 공식 적하목록에도 없습니다.
 
 004. HELENA: Eu li o resumo. O que me preocupa é que o Wilmer aceitou conversar rápido demais. Piloto que aceita de primeira ou está desesperado, ou está sendo usado como isca.
      엘레나: 요약은 읽었어요. 걸리는 건 윌메르가 너무 빨리 만나기로 했다는 거예요. 첫 요청에 응하는 조종사는 절박하거나 미끼로 쓰이는 중이죠.
@@ -230,8 +230,8 @@
      치쿠: [스페인어] 치쿠입니다, 도와드릴 일 있으면요. 그리고 "vos"라고 불러 주면 젊어진 기분이에요. 사업 잘 되길 바라요, 형제.
 
 ### 장면 6 — 구 공항 옆 카페, 오후 네 시 (윌메르와 카페에서 다시 마주 앉다)
-067. WILMER: Então o senhor é o Mendonça, o comprador de Goiás? No mercado eu conheci outro nome, mas aqui todo mundo tem dois, então não reclamo. Continue me chamando de Choque, como todo mundo desde os tempos da escola de aviação.
-     윌메르: 그러니까 고이아스에서 온 구매자 멘돈사 씨군요? 시장에서는 다른 이름을 들었지만 여기선 다들 이름이 둘이니 불평은 안 해요. 계속 초케라고 부르세요, 항공 학교 시절부터 다들 그렇게 불러요.
+067. WILMER: Então o senhor é o Mendonça, o comprador de Goiás? No mercado e na sala alugada eu conheci outro nome, mas aqui todo mundo tem dois, então não reclamo. Continue me chamando de Choque, como todo mundo desde os tempos da escola de aviação.
+     윌메르: 그러니까 고이아스에서 온 구매자 멘돈사 씨군요? 시장과 임대 사무실에서는 다른 이름을 들었지만 여기선 다들 이름이 둘이니 불평은 안 해요. 계속 초케라고 부르세요, 항공 학교 시절부터 다들 그렇게 불러요.
 
 068. KAIO: Bom te rever, Choque. Pode me chamar de Kaio daqui pra frente, e se for mais confortável, eu uso "vos" e você usa "tu" ou "você", do jeito que a língua sair mais natural pra nós dois.
      카이우: 다시 봬서 반가워요, 초케. 이제부터는 카이우라고 불러요. 더 편하면 제가 "vos"를 쓰고 당신은 "tu"나 "você"를 써도 돼요. 둘 다 말이 자연스러운 쪽으로 해요.

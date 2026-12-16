@@ -391,11 +391,11 @@
 119. VAMPIRO: Boa tarde. Eu não quero interromper. Gustavo, trouxe uma coisa para você, e é rápido. Mas vi um rosto novo na mesa, e eu gosto de saber com quem estou dividindo ar.
      뱀파이어: 안녕하십니까. 방해하고 싶지 않습니다. 구스타보, 자네에게 줄 게 있고 금방입니다. 그런데 식탁에 새 얼굴이 보이는데, 누구와 공기를 나누는지 아는 걸 좋아합니다.
 
-120. GRINGO: [em portuñol] Valdemar! Chegou na hora do ponto. Este é o Caio Matos, um carioca que mora em Santos e trabalha com logística de porto. Um sujeito de confiança, tomou duas cervejas comigo e ainda não me pediu dinheiro emprestado.
-     그링고: [포르투뇰] 발데마르! 딱 시간 맞춰 왔네. 이쪽은 산투스에 살며 항만 물류 일을 하는 리우 사람 카이우 마토스야. 믿을 만한 사람이고 나와 맥주 두 잔을 마셨는데 아직 돈을 빌려 달라지 않았어.
+120. GRINGO: [em portuñol] Valdemar! Chegou na hora do ponto. Este é o Caio Matos, um carioca que mora em Santos e trabalha com logística de carga de mineração e também de porto. Um sujeito de confiança, tomou duas cervejas comigo e ainda não me pediu dinheiro emprestado.
+     그링고: [포르투뇰] 발데마르! 딱 시간 맞춰 왔네. 이쪽은 산투스에 살며 광산 화물 물류와 항만 쪽 일도 하는 리우 사람 카이우 마토스야. 믿을 만한 사람이고 나와 맥주 두 잔을 마셨는데 아직 돈을 빌려 달라지 않았어.
 
-121. VAMPIRO: Logística de porto. Curioso. A gente nunca sabe quando precisa de um amigo que entenda de contêiner. Muito prazer, Caio. Eu sou o Valdemar. O senhor me desculpe a pergunta direta, mas quem foi que o indicou ao Gustavo?
-     뱀파이어: 항만 물류라. 흥미롭군요. 컨테이너를 아는 친구가 언제 필요할지 모릅니다. 반갑습니다, 카이우. 저는 발데마르입니다. 직설적인 질문을 용서하세요, 누가 구스타보에게 당신을 소개했습니까?
+121. VAMPIRO: Logística de carga e de porto. Curioso. A gente nunca sabe quando precisa de um amigo que entenda de contêiner. Muito prazer, Caio. Eu sou o Valdemar. O senhor me desculpe a pergunta direta, mas quem foi que o indicou ao Gustavo?
+     뱀파이어: 화물과 항만 물류라. 흥미롭군요. 컨테이너를 아는 친구가 언제 필요할지 모릅니다. 반갑습니다, 카이우. 저는 발데마르입니다. 직설적인 질문을 용서하세요, 누가 구스타보에게 당신을 소개했습니까?
 
 122. KAIO: Ninguém, seu Valdemar. A gente se conheceu num bar de Palermo, por causa de futebol. O Gustavo ouviu eu falar de Azulão e puxou assunto. Eu diria que foi a coincidência mais barata da minha vida, custou duas cervejas.
      카이우: 아무도 없습니다, 발데마르 씨. 팔레르모 바에서 축구 때문에 알게 됐어요. 구스타보가 제가 아주랑 얘기하는 걸 듣고 말을 걸었어요. 제 인생에서 가장 싼 우연이었다고 할 수 있죠, 맥주 두 잔 값이었으니까요.

@@ -1,7 +1,7 @@
 # 6부 7화 — A garagem e o caminho de volta (차고 교실과 돌아오는 길)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아 아사 술(임대 차고 겸 비공식 교육장, 카페, 서점 카페), 카이우의 집  · 시점/날짜: 6부 2막 중반, 화요일 아침부터 밤까지
+> - 무대: 브라질리아 아사 술(임대 차고 겸 비공식 교육장, 카페, 서점 카페), 카이우의 집  · 시점/날짜: 6화 본사 회의로부터 약 3개월 뒤, 2차 국면(재접근), 화요일 아침부터 밤까지
 > - 등장인물: KAIO, HELENA, TADEU, JÚLIA(신입, 26세), BRUNO(신입, 29세, 전 경찰), MARCOS VELOSO(내부고발 엔지니어, 41세), DONA NEIDE, LUÍZA, 서점 점원(LÚCIA)
 > - 난이도: B1~B2 · 첩보 기술: 안전가옥 운용(casa segura) — 평범한 구실, 두 개의 출구, 이웃 관리, 출입 장부로 거점이 주변 눈에 들키지 않게 유지하는 기술 ·행동을 걸러 내는 기법 · 일상 대화 장면: 장면 3(카이우와 어머니 전화, 축구·음식), 장면 5(동료와 점심, 정치 농담)
 > - 말투·방언 포인트: 카이우(리우, caraca/pô/tá ligado), 엘레나(미나스, uai/trem), 타데우(페르남부쿠, oxente/visse), 네이지 부인(리우 어머니, "Meu filho, você comeu?"), 마르쿠스는 차분한 표준 브라질 포르투갈어
@@ -24,8 +24,8 @@
 ## 대본
 
 ### 장면 1 — 브라질리아 아사 술, 임대 차고, 화요일 아침 (엘레나가 신입들 앞에서 지난 일을 정리하고 오늘의 훈련을 소개한다)
-001. HELENA: Bom dia, gente. Antes de começar, vamos recapitular, porque quem chegou há três meses ainda acha que isto aqui é um curso de curiosidades, e não é.
-     엘레나: 좋은 아침이에요, 여러분. 시작하기 전에 정리부터 하죠. 삼 주 전에 온 사람들은 아직 이게 교양 강좌인 줄 아는데, 아니거든요.
+001. HELENA: Bom dia, gente. Antes de começar, vamos recapitular, porque quem chegou há seis meses ainda acha que isto aqui é um curso de curiosidades, e não é.
+     엘레나: 좋은 아침이에요, 여러분. 시작하기 전에 정리부터 하죠. 여섯 달 전에 온 사람들은 아직 이게 교양 강좌인 줄 아는데, 아니거든요.
 
 002. JÚLIA: Eu não acho que seja um curso de curiosidades, dona Helena, mas confesso que ainda me surpreendo quando vejo que o nosso quartel-general é uma garagem com cheiro de óleo e um bebedouro quebrado.
      줄리아: 저는 교양 강좌라고 생각하지 않아요, 엘레나 팀장님. 다만 우리 본부가 기름 냄새 나는 차고에 고장 난 정수기뿐이라는 게 아직도 놀랍긴 해요.
@@ -42,11 +42,11 @@
 006. HELENA: Eu já descobri, Tadeu, uai. Trem que quebra nessa casa eu sei antes de quebrar, então conserta hoje, que a gente tem visita importante nesta semana.
      엘레나: 벌써 알았어요, 타데우. 이 집에서 망가지는 건 망가지기도 전에 제가 알아요. 오늘 고쳐 놔요. 이번 주에 중요한 손님이 오니까.
 
-007. KAIO: Pra quem chegou no meio da história, a gente está acompanhando um engenheiro da Construtora Alvorada que quer abrir o jogo sobre aditivos de contrato, e a primeira conversa pessoalmente com ele é na quinta.
-     카이우: 중간에 합류한 사람들을 위해 말하자면, 우리는 알보라다 건설사의 엔지니어 한 명을 만나고 있어요. 계약 증액 건을 털어놓고 싶어 하는 사람이고, 직접 만나는 건 목요일이에요.
+007. KAIO: Pra quem chegou no meio da história: faz três meses da reunião de segunda-feira na sede da Alvorada, em maio, quando o engenheiro nos deu o aditivo sete e a carta de fiança, e o caso foi esfriando. Agora ele voltou a escrever, e a gente vai reaproximar com nomes e cartões novos, porque a Alvorada já viu a nossa cara uma vez.
+     카이우: 중간에 합류한 사람들을 위해 말하자면, 오 월 알보라다 본사 월요일 회의에서 엔지니어가 추가 합의서 7호와 보증서를 건넨 지 석 달이 지났고 사건은 식어 갔어요. 이제 그가 다시 연락해 왔고, 알보라다가 우리 얼굴을 한 번 봤으니 새 이름과 명함으로 재접근할 거예요.
 
-008. JÚLIA: O Marcos Veloso, o que mandou aquela mensagem estranha pelo canal do Tadeu, falando de uma planilha que não bate com a obra do viaduto, certo?
-     줄리아: 마르쿠스 벨로주 씨죠? 타데우 씨 채널로 이상한 메시지를 보냈던 사람이요. 고가도로 공사랑 안 맞는 엑셀 표 얘기를 했던.
+008. JÚLIA: O Marcos Veloso, que mandou ontem pelo canal do Tadeu uma planilha nova que não bate com a obra do viaduto, certo? Ele já nos conhece, mas pra Alvorada a gente vai ser gente nova.
+     줄리아: 마르쿠스 벨로주 씨죠? 어제 타데우 씨 채널로 고가도로 공사랑 안 맞는 새 엑셀 표를 보낸 사람이요. 그는 우리를 이미 알지만 알보라다에는 우리가 새 얼굴이 되겠죠.
 
 009. TADEU: Esse mesmo, arretado de nervoso na mensagem. Ele escreveu três vezes pedindo desculpa por incomodar, e quem pede desculpa três vezes normalmente tem muito mais pra contar do que admite.
      타데우: 맞아요, 메시지에서 엄청 떨고 있었어요. 방해해서 미안하다고 세 번이나 썼는데, 세 번 사과하는 사람은 대개 털어놓는 것보다 말할 게 훨씬 많아요.

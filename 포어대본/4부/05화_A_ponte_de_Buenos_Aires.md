@@ -51,8 +51,8 @@
 009. TADEU: Eu entendo, e a Helena também. Por isso o plano é jogar limpo no que for possível: a gente não mente sobre o negócio, só sobre quem somos. E a gente vai cuidar da segurança dela durante e depois.
      타데우: 이해해요, 엘레나도 그렇고요. 그래서 가능한 한 정직하게 가는 게 계획이에요. 거래에 대해선 거짓말 안 하고 우리 정체에 대해서만 숨겨요. 그리고 진행 중에도 이후에도 그분 안전을 지킬 거예요.
 
-010. KAIO: Então o meu documento de cobertura é de consultor de logística de projetos de mineração, certo? Caio Matos, com "C" e não com "K", pra ninguém confundir com o meu nome de verdade.
-     카이우: 그럼 내 커버 신분은 광업 프로젝트 물류 컨설턴트죠? "카이우 마토스", K가 아니라 C로요, 내 진짜 이름과 헷갈리지 않게.
+010. KAIO: Então o meu documento de cobertura é de consultor de logística de cargas, de mineração e de porto, certo? Caio Matos, com "C" e não com "K", pra ninguém confundir com o meu nome de verdade.
+     카이우: 그럼 내 커버 신분은 광산·항만 화물 물류 컨설턴트죠? "카이우 마토스", K가 아니라 C로요, 내 진짜 이름과 헷갈리지 않게.
 
 011. TADEU: Certinho. E você tem cartão de visita, e-mail comercial, uma empresa de fachada em Belo Horizonte com site de verdade. Tudo foi montado pela equipe da Helena em dois dias, e a história é boa.
      타데우: 정확해요. 명함도 있고 업무용 이메일도 있고, 벨루오리존치의 실제 홈페이지가 있는 위장 회사도 있어요. 엘레나 팀이 이틀 만에 만들었는데 이야기가 괜찮아요.
@@ -122,8 +122,8 @@
 032. HELENA: Fico feliz que a tecnologia da Argentina esteja tão amistosa. Agora vamos à parte séria. Kaio, repita pra mim a sua história de cobertura, do começo ao fim, como se eu fosse a Marta.
      엘레나: 아르헨티나 기술이 그렇게 우호적이라니 기뻐요. 이제 진지한 부분이에요. 카이우, 내가 마르타라고 생각하고 커버 스토리를 처음부터 끝까지 말해 봐요.
 
-033. KAIO: Boa tarde, dona Marta. Eu sou Caio Matos, consultor de logística de projetos de mineração. Estou procurando um fornecedor de peças pra embarcações de apoio que vão operar no litoral africano.
-     카이우: 안녕하세요, 마르타 사장님. 저는 카이우 마토스, 광업 프로젝트 물류 컨설턴트입니다. 아프리카 해안에서 운영될 지원선용 부품 납품업체를 찾고 있어요.
+033. KAIO: Boa tarde, dona Marta. Eu sou Caio Matos, consultor de logística de cargas de mineração, e também de porto. Estou procurando um fornecedor de peças pra embarcações de apoio que vão operar no litoral africano.
+     카이우: 안녕하세요, 마르타 사장님. 저는 카이우 마토스, 광산 화물과 항만 쪽 물류 컨설턴트입니다. 아프리카 해안에서 운영될 지원선용 부품 납품업체를 찾고 있어요.
 
 034. HELENA: Interessante, e quem lhe recomendou a minha loja? Essa é a pergunta mais perigosa, porque se você disser um nome errado, a minha curiosidade vira desconfiança.
      엘레나: 흥미롭네요, 그런데 누가 제 가게를 추천했나요? 가장 위험한 질문이에요. 틀린 이름을 말하면 제 호기심이 의심으로 바뀌니까요.

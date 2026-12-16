@@ -38,8 +38,8 @@
 005. HELENA: Medo é uma boa porta, mas também é uma porta que bate depressa. Se a gente chegar do jeito errado, ele corre para o cliente errado e conta tudo ao contrário.
      엘레나: 두려움은 좋은 문이지만 금방 쾅 닫히기도 하는 문이에요. 접근법이 틀리면 엉뚱한 고객에게 달려가 거꾸로 다 불어 버릴 수 있어요.
 
-006. KAIO: Por isso eu pretendo me apresentar como o consultor de risco que já usei em outra ocasião. Um perfil comum, de alguém que verifica fornecedores para uma empresa grande.
-     카이우: 그래서 전에 썼던 리스크 컨설턴트로 소개할 생각입니다. 큰 회사를 위해 거래처를 검증하는, 흔한 유형의 사람이죠.
+006. KAIO: Por isso eu pretendo me apresentar como o consultor de logística de cargas que já usei em outra ocasião, de mineração e de porto. Um perfil comum, de alguém que verifica fornecedores para uma empresa grande.
+     카이우: 그래서 전에 썼던 물류 컨설턴트(광산·항만 화물 전문)로 소개할 생각입니다. 큰 회사를 위해 거래처를 검증하는, 흔한 유형의 사람이죠.
 
 007. HELENA: Aprovado. Mas antes de qualquer encontro, quero uma rota de detecção de vigilância, e eu digo duas horas, não vinte minutos. Ninguém conversa com testemunha sem saber quem está atrás.
      엘레나: 승인합니다. 하지만 어떤 만남이든 먼저 감시 탐지 경로를 돌아 주세요, 이십 분이 아니라 두 시간요. 뒤에 누가 있는지 모르는 채 증인과 얘기하는 법은 없어요.
@@ -314,8 +314,8 @@
 093. EDMILSON: Bom dia. O senhor é o rapaz que me ligou ontem à noite? Eu quase não atendi, porque ando recebendo ligação de número desconhecido.
      이지미우송: 안녕하세요. 어제 저녁에 전화하신 분이죠? 모르는 번호로 전화가 계속 와서 거의 안 받을 뻔했어요.
 
-094. KAIO: Sou eu, sim, seu Edmilson. Caio Matos, consultor de risco. Obrigado por aceitar me ver. Posso sentar? Pedi um café com leite e pão na chapa.
-     카이우: 접니다, 이지미우송 씨. 카이우 마토스, 리스크 컨설턴트예요. 만나 주셔서 감사합니다. 앉아도 될까요? 카페라테와 구운 빵을 주문했어요.
+094. KAIO: Sou eu, sim, seu Edmilson. Caio Matos, consultor de logística de cargas, mineração e porto. Obrigado por aceitar me ver. Posso sentar? Pedi um café com leite e pão na chapa.
+     카이우: 접니다, 이지미우송 씨. 카이우 마토스, 광산·항만 화물 물류 컨설턴트예요. 만나 주셔서 감사합니다. 앉아도 될까요? 카페라테와 구운 빵을 주문했어요.
 
 095. EDMILSON: Pode sentar. Mas já aviso que eu não vim aqui para falar mal de cliente nenhum. Eu sou contador há trinta e cinco anos e nunca vazei informação.
      이지미우송: 앉으세요. 하지만 미리 말하는데 전 고객 험담하러 온 게 아닙니다. 삼십오 년 회계사로 일했고 정보를 유출한 적 없어요.

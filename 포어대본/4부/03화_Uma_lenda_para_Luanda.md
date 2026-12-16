@@ -46,7 +46,7 @@
 007. HELENA: Quero. Mas com uma regra de ouro: nada de improviso. Vamos construir uma lenda de cobertura inteira, com passado, hábitos, referências e uma razão plausível para você querer entrar no negócio.
      엘레나: 맞아요. 단 황금률이 있어요. 즉흥은 없어요. 과거, 습관, 추천인, 그리고 사업에 끼려는 그럴듯한 이유까지 갖춘 커버스토리를 통째로 만들 거예요.
 
-008. KAIO: Eu uso o Caio Matos, consultor de risco, desde a conversa com o contador. Dá para reaproveitar, ou o contador já pode ter comentado com alguém?
+008. KAIO: Eu uso o Caio Matos, consultor de logística de cargas, desde a conversa com o contador. Dá para reaproveitar, ou o contador já pode ter comentado com alguém?
      카이우: 회계사와 대화할 때부터 컨설턴트 카이우 마토스를 썼어요. 재활용해도 될까요, 회계사가 누구에게 말했을 수도 있잖아요?
 
 009. HELENA: O contador está sob proteção discreta, e ele não vai dizer nada. Pode reaproveitar o Caio, mas vamos dar a ele um perfil mais profundo, como se existisse há dez anos.
@@ -72,8 +72,8 @@
 
 
 ### 장면 2 — 타데우의 분석실, 화요일 오후 (가짜 신분의 디지털 뼈대와 암기)
-016. TADEU: Bom dia, rapaz, ou boa tarde, que já passou do meio-dia. Sente aí e veja o seu novo site: "RM Consultoria em Risco Logístico", com logo azul e tudo.
-     타데우: 좋은 아침이야, 아니 좋은 오후지, 정오가 지났으니까. 앉아서 네 새 홈페이지를 봐. 'RM 물류 리스크 컨설팅', 파란 로고까지 있어.
+016. TADEU: Bom dia, rapaz, ou boa tarde, que já passou do meio-dia. Sente aí e veja o seu novo site: "CM Consultoria em Logística de Cargas", com logo azul e tudo.
+     타데우: 좋은 아침이야, 아니 좋은 오후지, 정오가 지났으니까. 앉아서 네 새 홈페이지를 봐. 'CM 화물 물류 컨설팅', 파란 로고까지 있어.
 
 017. KAIO: Ficou bonito. Mas azul de novo? Parece que todo mundo em Brasília, até o Tijuca Atlético, resolveu ser azul.
      카이우: 예쁘네. 그런데 또 파란색이야? 브라질리아 사람은 치주카 아틀레치쿠까지 전부 파란색으로 하기로 했나 봐.
@@ -187,8 +187,8 @@
 052. ORESTES: Claro. Se alguém te acordar às três da manhã, você tem que conseguir contar quem você é em três frases. Se precisar de uma folha de papel, a história já está pesada demais.
      오레스치스: 물론이지. 누가 새벽 세 시에 깨우면 네가 누군지 세 문장으로 말할 수 있어야 해. 종이 한 장이 필요하면 이야기가 이미 너무 무거운 거야.
 
-053. KAIO: Três frases. Eu sou Caio, trabalho com risco logístico, e estou em Brasília por causa de um contrato novo. Tá bom?
-     카이우: 세 문장이라. 저는 카이우이고, 물류 리스크 일을 하고, 새 계약 때문에 브라질리아에 있어요. 괜찮나요?
+053. KAIO: Três frases. Eu sou Caio, trabalho com logística de cargas de mineração e de porto, e estou em Brasília por causa de um contrato novo. Tá bom?
+     카이우: 세 문장이라. 저는 카이우이고, 광산·항만 화물 물류 일을 하고, 새 계약 때문에 브라질리아에 있어요. 괜찮나요?
 
 054. ORESTES: Está muito bom. E agora a parte que quase ninguém faz: pensa nas perguntas chatas. Onde você almoçou ontem, que time você torce, com quem você mora.
      오레스치스: 아주 좋다. 이제 거의 아무도 안 하는 부분이야. 귀찮은 질문을 생각해 봐. 어제 어디서 점심 먹었나, 어느 팀을 응원하나, 누구와 사나.

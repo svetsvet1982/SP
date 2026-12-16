@@ -438,14 +438,14 @@
 134. KAIO: Eu sei. Prometo olhar as duas possibilidades, e se for verdade, eu vou tratar o Wilmer com o respeito que um pai merece.
      카이우: 알아요. 두 가능성을 다 보겠다고 약속하고, 사실이라면 아버지가 받아야 할 존중으로 윌메르를 대하겠습니다.
 
-135. TADEU: Chefe, chegou uma mensagem da Camila no canal dela agora mesmo. Ela escreveu em portunhol: "Wilmer quer encontrar-te, pero só quinta-feira, e só se o brasileiro trouxer uma coisa de prova."
-     타데우: 팀장님, 방금 카밀라 채널로 메시지가 왔어요. 포르투뇰로 썼어요. "윌메르가 당신을 만나길 원해요, 하지만 목요일에만, 그리고 브라질 사람이 증거가 될 뭔가를 가져와야만 해요."
+135. TADEU: Chefe, chegou uma mensagem da Camila no canal dela agora mesmo. Ela escreveu em portunhol: "Wilmer quer encontrar-te de novo, pero só quinta-feira, e só se o brasileiro trouxer uma coisa de prova. Depois do mercado, un hombre preguntó por él en el taller, y por eso cambió las condiciones."
+     타데우: 팀장님, 방금 카밀라 채널로 메시지가 왔어요. 포르투뇰로 썼어요. "윌메르가 당신을 다시 만나길 원해요, 하지만 목요일에만, 그리고 브라질 사람이 증거가 될 뭔가를 가져와야만 해요. 시장에서 만난 뒤 어떤 남자가 정비소에 와서 그를 찾았고, 그래서 조건이 바뀌었어요."
 
 136. KAIO: Uma prova de quê? A gente não tem ainda nada pra mostrar pra ele, e eu não quero chegar de mãos vazias na frente de um homem desconfiado.
      카이우: 무슨 증거요? 우리는 아직 그에게 보여 줄 게 없고, 의심 많은 남자 앞에 빈손으로 가고 싶지 않은데요.
 
-137. HELENA: Ele quer saber se vocês são quem dizem ser. Vamos pensar numa prova que não comprometa ninguém. E Kaio, o Tadeu verifica o telefone do seu cunhado por rotina, só pra eliminar a dúvida.
-     엘레나: 두 사람이 말한 사람들이 맞는지 알고 싶은 거예요. 아무도 곤란하게 하지 않는 증거를 생각해 보죠. 그리고 카이우, 타데우가 처남분 번호를 일상 점검으로 확인할 거예요, 의문을 없애려고요.
+137. HELENA: Depois do mercado alguém foi atrás dele na oficina, então a desconfiança é nova e faz sentido: ele quer saber se vocês são quem dizem ser. Vamos pensar numa prova que não comprometa ninguém. E Kaio, o Tadeu verifica o telefone do seu cunhado por rotina, só pra eliminar a dúvida.
+     엘레나: 시장 이후 누가 정비소로 그를 찾아왔으니 새로 생긴 불신이고 당연해요. 두 사람이 말한 사람들이 맞는지 알고 싶은 거예요. 아무도 곤란하게 하지 않는 증거를 생각해 보죠. 그리고 카이우, 타데우가 처남분 번호를 일상 점검으로 확인할 거예요, 의문을 없애려고요.
 
 138. KAIO: Faça isso, chefe, e que a dúvida morra rápido, porque eu detestaria ter que explicar pra Luíza por que o irmão dela entrou numa lista.
      카이우: 그렇게 하세요, 팀장님. 의문이 빨리 사라졌으면 좋겠어요. 루이자에게 동생이 왜 명단에 올랐는지 설명하는 건 정말 싫을 테니까요.

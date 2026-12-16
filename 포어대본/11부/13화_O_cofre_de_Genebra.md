@@ -1,7 +1,7 @@
 # 11부 13화 — O cofre de Genebra (제네바의 금고)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아 ABIN 작전실 → 취리히 공항 → 제네바(사설 은행, 호텔, 호숫가 카페)  · 시점/날짜: 3막, 12화 일요일의 일주일 뒤, 목요일 새벽부터 다음 주 월요일 전날 밤까지
+> - 무대: 브라질리아 ABIN 작전실 → 취리히 공항 → 제네바(사설 은행, 호텔, 호숫가 카페)  · 시점/날짜: 3막, 12화 일요일의 일주일 뒤, 목요일 새벽부터 일요일 밤까지(월요일 아침 마나우스 도착은 14화)
 > - 등장인물: KAIO, HELENA, TADEU, DR. MATTHIAS KELLER(제네바 은행가, 57세), HELGA WEBER(은행 보안금고 담당 직원, 신규 단역), DRA. MARLENE QUINTÃO(검사), DONA NEIDE, LUÍZA
 > - 난이도: B2 · 첩보 기술: 컷아웃(cutout) — 지시자와 실행자 사이에 중개인을 끼워 서로의 정체를 모르게 하는 사슬 구조와, 양쪽을 아는 고리를 찾아 접근하는 방법 · 일상 대화 장면: 장면 5 (카이우와 어머니의 전화: 음식·종교·정치 농담)
 > - 말투·방언 포인트: 엘레나 "uai/nó", 타데우 "oxente/visse?/arretado", 카이우 "pô/caraca/tá ligado", 네이지 "meu filho, você comeu?". 켈러는 상파울루에서 9년 산 스위스 은행가라 포르투갈어가 유창하지만 약간 격식체이며 영어를 섞는다.
@@ -27,8 +27,8 @@
 ## 대본
 
 ### 장면 1 — 브라질리아, ABIN 작전실, 목요일 06시 40분 (엘레나의 출발 전 브리핑)
-001. HELENA: Bom dia, rapazes. Antes de qualquer coisa, deixa eu repassar onde a gente parou, porque, nó, eu mal dormi e preciso ouvir os fatos em voz alta. Faz uma semana que o Álvaro deu o prazo da terça que vem, e dessa vez a gente chega a Genebra antes dele. A conta de Manaus termina numa holding em Zug, e quem administra essa holding é o doutor Matthias Keller, de Genebra.
-     엘레나: 좋은 아침이야, 다들. 무엇보다 우리가 어디까지 왔는지 다시 정리할게. 어휴, 잠을 거의 못 자서 사실관계를 소리 내서 들어야 하거든. 아우바루가 다음 주 화요일 기한을 준 지 일주일이 됐고, 이번엔 우리가 그보다 먼저 제네바에 도착해. 마나우스 계좌는 추크의 지주회사로 끝나고, 그 회사를 관리하는 사람이 제네바의 마티아스 켈러 박사야.
+001. HELENA: Bom dia, rapazes. Antes de qualquer coisa, deixa eu repassar onde a gente parou, porque, nó, eu mal dormi e preciso ouvir os fatos em voz alta. Faz uma semana que o Álvaro deu o prazo da terça que vem, e dessa vez a gente chega a Genebra antes do prazo dele. A conta de Manaus termina numa holding em Zug, e quem administra essa holding é o doutor Matthias Keller, de Genebra.
+     엘레나: 좋은 아침이야, 다들. 무엇보다 우리가 어디까지 왔는지 다시 정리할게. 어휴, 잠을 거의 못 자서 사실관계를 소리 내서 들어야 하거든. 아우바루가 다음 주 화요일 기한을 준 지 일주일이 됐고, 이번엔 그 기한 전에 우리가 제네바에 도착해. 마나우스 계좌는 추크의 지주회사로 끝나고, 그 회사를 관리하는 사람이 제네바의 마티아스 켈러 박사야.
 
 002. TADEU: Foi o que eu consegui fechar na terça, chefa. Cada transferência passa por três empresas de fachada antes de chegar lá, e o rastro do dinheiro só ficou limpo porque um funcionário digitou o mesmo número de conta duas vezes, visse? Erro humano, o melhor amigo de quem investiga.
      타데우: 제가 화요일에 마무리한 게 그거예요, 반장님. 송금마다 유령회사 세 곳을 거쳐서 거기 도착하는데, 돈의 흔적이 깨끗이 드러난 건 어떤 직원이 같은 계좌번호를 두 번 입력했기 때문이에요, 아시겠어요? 사람의 실수는 수사하는 사람의 가장 좋은 친구죠.
@@ -110,8 +110,8 @@
 027. KELLER: Senhor Mendonça, muito obrigado por vir. Peço desculpas pelo frio, mas o lago Léman é assim em dezembro. Eu morei nove anos em São Paulo, e confesso que sinto mais saudade do pão de queijo do que da minha própria família.
      켈러: 멘돈사 씨, 와 주셔서 정말 고맙습니다. 추위는 죄송합니다만, 12월의 레만 호수는 이래요. 저는 상파울루에서 5년을 살았는데, 솔직히 제 가족보다 빵 지 케이주가 더 그립습니다.
 
-028. KAIO: O senhor fala português melhor do que muito carioca que eu conheço. Mas vamos direto ao assunto, doutor Keller. O senhor me escreveu dizendo que tem documentos. O que ganha com isso, e por que agora, depois de tantos anos administrando essa holding?
-     카이우: 켈러 박사님은 제가 아는 리우 사람들보다 포르투갈어를 더 잘하시네요. 그래도 곧바로 본론으로 들어가죠. 서류가 있다고 편지에 쓰셨습니다. 그걸로 얻는 게 뭐고, 그 지주회사를 그렇게 오래 관리하시다가 왜 하필 지금입니까?
+028. KAIO: O senhor fala português melhor do que muito carioca que eu conheço. Mas vamos direto ao assunto, doutor Keller. Depois do extrato que o senhor me entregou na capela, o senhor me escreveu dizendo que tem ainda mais documentos. O que ganha com isso, e por que agora, depois de tantos anos administrando essa holding?
+     카이우: 켈러 박사님은 제가 아는 리우 사람들보다 포르투갈어를 더 잘하시네요. 그래도 곧바로 본론으로 들어가죠. 예배당에서 명세서를 건네주신 뒤 서류가 더 있다고 편지에 쓰셨습니다. 그걸로 얻는 게 뭐고, 그 지주회사를 그렇게 오래 관리하시다가 왜 하필 지금입니까?
 
 029. KELLER: Pergunta justa. Eu vou pôr as cartas na mesa, porque não tenho mais tempo para outra coisa. Há três semanas, o doutor Álvaro mandou fechar uma conta sem me avisar, e depois pediu que eu destruísse os registros de dezembro do ano passado.
      켈러: 정당한 질문입니다. 저는 카드를 다 테이블에 올리겠습니다, 이제 다른 걸 할 시간이 없으니까요. 3주 전에 아우바루 박사가 저한테 알리지도 않고 계좌 하나를 닫게 했고, 그다음엔 작년 12월 기록을 파기하라고 요구했습니다.
@@ -268,8 +268,8 @@
      마를레니: 완벽해. 내일 아주 이른 시간에 내가 정식 요청서를 내고 엘레나가 ABIN 명의로 서명할 거야. 이제 둘 다 쉬어. 내 감으로는 내일 켈러가 또 다른 걸 제안할 텐데, 제안이 올 때 너희가 푹 쉰 상태이길 바라.
 
 ### 장면 7 — 제네바, 호숫가 카페, 토요일 아침 (켈러가 전한 아우바루의 제안)
-079. KELLER: Bom dia, senhor Mendonça. Eu não dormi, confesso. Ontem à noite recebi uma mensagem curta, de um número que eu não conheço. Dizia só uma frase: o doutor Álvaro quer conversar pessoalmente com o agente brasileiro, em Manaus, sem advogados.
-     켈러: 안녕하세요, 멘돈사 씨. 솔직히 한숨도 못 잤습니다. 어젯밤에 모르는 번호로 짧은 메시지를 받았어요. 한 문장뿐이었습니다, 아우바루 박사님이 브라질 요원과 변호사 없이 마나우스에서 직접 얘기하고 싶어 한다고요.
+079. KELLER: Bom dia, senhor Mendonça. Eu não dormi, confesso. Ontem à noite recebi uma mensagem curta, de um número que eu não conheço. Dizia só uma frase: o doutor Álvaro quer retomar a conversa com o agente brasileiro, desta vez em Manaus, sem advogados.
+     켈러: 안녕하세요, 멘돈사 씨. 솔직히 한숨도 못 잤습니다. 어젯밤에 모르는 번호로 짧은 메시지를 받았어요. 한 문장뿐이었습니다, 아우바루 박사님이 브라질 요원과 이번에는 변호사 없이 마나우스에서 대화를 이어 가고 싶어 한다고요.
 
 080. KAIO: Interessante. Ou seja, ele sabe que eu estive no banco, e sabe em que dia. Isso significa que alguém aqui dentro deu com a língua nos dentes, e eu só espero que não tenha sido a senhorita Weber, nem o doutor.
      카이우: 흥미롭군요. 그러니까 제가 은행에 왔다는 것과 날짜를 그가 안다는 거죠. 이 안의 누군가가 입을 놀렸다는 뜻인데, 베버 씨도 박사님도 아니길 바랍니다.
@@ -292,8 +292,8 @@
 086. KAIO: Então somos dois que não dormem. Pelo que o senhor me conta, o Álvaro não está desesperado, está organizado. Ele quer encontrar o agente em território dele, na casa dele, com a mesa servida e um acordo escrito esperando só uma assinatura.
      카이우: 그럼 잠 못 자는 사람이 둘이군요. 말씀을 들으면 아우바루는 절박한 게 아니라 조직적입니다. 자기 영역, 자기 집에서 상을 차려 놓고 서명만 기다리는 합의서를 두고 요원을 만나고 싶어 해요.
 
-087. KELLER: Exatamente. E existe um detalhe que me incomoda, senhor Mendonça. O recado falava de uma última licença, que ele chama de selo final, e que ele dizia que ia ser assinada na segunda-feira, no Brasil, por alguém que ele ainda não nomeou.
-     켈러: 정확합니다. 그리고 거슬리는 세부 사항이 하나 있어요, 멘돈사 씨. 전언에 마지막 허가서, 그가 최종 인장이라 부르는 것이 월요일에 브라질에서 아직 지명하지 않은 누군가의 서명으로 나온다는 말이 있었습니다.
+087. KELLER: Exatamente. E existe um detalhe que me incomoda, senhor Mendonça. O recado falava de uma última licença, que ele chama de selo final, e que ele dizia que ia ser assinada na quarta-feira, no Brasil, por alguém que ele ainda não nomeou.
+     켈러: 정확합니다. 그리고 거슬리는 세부 사항이 하나 있어요, 멘돈사 씨. 전언에 마지막 허가서, 그가 최종 인장이라 부르는 것이 수요일에 브라질에서 아직 지명하지 않은 누군가의 서명으로 나온다는 말이 있었습니다.
 
 088. KAIO: Uma última licença. Isso eu anoto com dois círculos. Se ela existe, é o documento que fecha a operação inteira, e quem assina vira cúmplice ou vira vítima. Doutor Keller, o senhor sabe de que se trata essa licença?
      카이우: 마지막 허가서요. 이건 동그라미 두 개를 쳐서 적어 두겠습니다. 그게 존재한다면 작전 전체를 마무리하는 서류이고, 서명하는 사람은 공범이 되거나 피해자가 되겠죠. 박사님, 그 허가서가 무엇에 관한 것인지 아십니까?
@@ -366,8 +366,8 @@
 110. KELLER: Posso fazer isso em vinte minutos. Mas deixe-me contar uma coisa que não vai na declaração. O doutor Álvaro me disse certa vez, jantando em Zurique, que o Brasil é um mapa mal desenhado e que ele nasceu para corrigir as fronteiras.
      켈러: 20분이면 됩니다. 하지만 진술서에 들어가지 않을 이야기를 하나 하겠습니다. 아우바루 박사가 한번 취리히에서 저녁을 먹으며, 브라질은 잘못 그려진 지도라서 자기는 국경을 바로잡으려고 태어났다고 말했어요.
 
-111. HELENA: Interessante, e muito revelador. Um homem que se vê como cartógrafo da própria história não aceita ser um personagem secundário no processo de ninguém. É por isso que ele quer conversar com o Kaio pessoalmente, e não com o advogado.
-     엘레나: 흥미롭고 아주 많은 걸 드러내는 말이에요. 자기 역사의 지도 제작자로 자신을 보는 사람은 누구의 재판에서도 조연이 되길 받아들이지 않죠. 그래서 변호사가 아니라 카이우와 직접 얘기하고 싶어 하는 거예요.
+111. HELENA: Interessante, e muito revelador. Um homem que se vê como cartógrafo da própria história não aceita ser um personagem secundário no processo de ninguém. É por isso que ele quer conversar de novo com o Kaio pessoalmente, e não com o advogado.
+     엘레나: 흥미롭고 아주 많은 걸 드러내는 말이에요. 자기 역사의 지도 제작자로 자신을 보는 사람은 누구의 재판에서도 조연이 되길 받아들이지 않죠. 그래서 변호사가 아니라 카이우와 다시 직접 얘기하고 싶어 하는 거예요.
 
 112. KAIO: Chefa, eu não vou aceitar nenhuma oferta. Mas eu quero ouvir a dele inteira, até o último detalhe, porque o que ele diz quando acha que está ganhando costuma ser o que ele esconde quando acha que está perdendo.
      카이우: 반장님, 어떤 제안도 받아들이지 않겠습니다. 하지만 그 사람의 제안을 마지막 세부까지 전부 듣고 싶어요. 이기고 있다고 생각할 때 하는 말이 지고 있다고 생각할 때 숨기는 것일 때가 많으니까요.
@@ -387,8 +387,8 @@
 117. KELLER: Obrigado, senhor Mendonça. Eu não me sinto corajoso, sinto-me atrasado. Gostaria de ter feito isso antes que um homem morresse numa estrada, mas, como dizem no Brasil, antes tarde do que nunca. Vá, e que a sua viagem seja tranquila.
      켈러: 고맙습니다, 멘돈사 씨. 저는 용감하다기보다 늦었다고 느낍니다. 한 사람이 길에서 죽기 전에 이렇게 했어야 했지만, 브라질에서 말하듯 늦더라도 안 하는 것보단 낫지요. 가세요, 여행이 평안하길 바랍니다.
 
-118. HELENA: Boa viagem, Kaio. E pare de olhar por cima do ombro, que a sua cara de tenso me chega até aqui em Brasília. Respire, tome água, e chega inteiro. A gente se vê na segunda de manhã, no hangar.
-     엘레나: 잘 다녀와, 카이우. 그리고 어깨 너머로 그만 돌아봐, 네 긴장한 얼굴이 여기 브라질리아까지 전해져. 숨 쉬고, 물 마시고, 온전하게 도착해. 월요일 아침 격납고에서 보자.
+118. HELENA: Boa viagem, Kaio. E pare de olhar por cima do ombro, que a sua cara de tenso me chega até aqui em Brasília. Respire, tome água, e chega inteiro. A gente se vê na terça de manhã, no hangar.
+     엘레나: 잘 다녀와, 카이우. 그리고 어깨 너머로 그만 돌아봐, 네 긴장한 얼굴이 여기 브라질리아까지 전해져. 숨 쉬고, 물 마시고, 온전하게 도착해. 화요일 아침 격납고에서 보자.
 
 ### 장면 10 — 제네바, 취리히행 기차 안과 승강장, 일요일 밤 (인장 확대와 마나우스행 훅)
 119. TADEU: Kaio, eu ampliei a foto do envelope onze, aquela folha escondida atrás do balanço. Olha o selo: um círculo com uma bússola no meio e uma frase em volta que eu consegui ler com a lupa digital. Está em inglês, em letra de cartório.
@@ -434,5 +434,5 @@
      카이우: 그럼 비상 계획을 쓰자. 기차를 탔다가 다음 역에서 내려 다음 기차로 돌아오고 그 남자가 같은 동작을 하는지 보자. 따라 하면 우연이 아니라 아우바루가 마나우스에서의 대화가 이미 시작됐다고 알리는 거야.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 12번 봉투의 위조 장(마나우스에서 새벽에 생성, 가짜 제3자 "Nunes"), 11번 봉투 결산서 뒤의 영어 문서 인장(원 안의 나침반, 'M-E-R'까지만 판독), 아우바루의 "마지막 허가서(selo final)" 월요일 서명 예고, 1998년 서류(비라 할머니 보관), 회색 코트 남자.
+- 복선: 12번 봉투의 위조 장(마나우스에서 새벽에 생성, 가짜 제3자 "Nunes"), 11번 봉투 결산서 뒤의 영어 문서 인장(원 안의 나침반, 'M-E-R'까지만 판독), 아우바루의 "마지막 허가서(selo final)" 수요일 서명 예고, 1998년 서류(비라 할머니 보관), 회색 코트 남자.
 - 다음 화로 이어지는 끈: 마나우스에서 비라가 가져온 1998년 서류와 아우바루와의 단독 대면(14화), 켈러의 안전가옥 보호와 서면 진술, 마를레니의 영장 준비.
