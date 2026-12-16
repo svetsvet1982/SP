@@ -12,17 +12,14 @@
 - **furo** — 구멍, 허점, 빈틈(이야기의 앞뒤가 안 맞는 부분)
 - **de cabo a rabo** — 처음부터 끝까지, 빠짐없이
 - **tirar de letra** — 어려움 없이 거뜬히 해내다
-- **dar o braço a torcer** — 자기 고집을 꺾고 인정하다
-- **cair a ficha** — (뒤늦게) 깨닫다, 감이 오다
 - **estar com a pulga atrás da orelha** — 의심스러운 낌새를 느끼다
-- **ficar de olho** — 주시하다, 지켜보다
+- **estar de olho** — 주시하다, 지켜보다
 - **pisar na bola** — 실수하다, 일을 그르치다
 - **jogar conversa fora** — 수다를 떨다, 잡담하다
 - **dar uma força** — 도와주다, 힘이 되어 주다
 - **pra valer** — 진짜로, 제대로
 - **não é à toa** — 괜히 그런 게 아니다, 다 이유가 있다
 - **mandar bem** — 잘 해내다
-- **ficar na minha** — 나서지 않고 조용히 있다
 
 ## 대본
 
@@ -211,7 +208,7 @@
 060. CAMILA: Fala pro garçom: [em espanhol] "Buenas tardes, me regala un ajiaco, por favor." O "me regala" é um jeito educado de pedir, literalmente "me presenteia", e em Bogotá ele soa simpático. Se disser "dame", parece uma ordem.
      카밀라: 웨이터한테 이렇게 말해요. [스페인어] "안녕하세요, 아히아코 하나 주세요." "me regala"는 정중하게 부탁하는 말로 글자 그대로는 "저에게 선물해 주세요"인데, 보고타에서는 다정하게 들려요. "dame"라고 하면 명령처럼 들려요.
 
-061. KAIO: [em espanhol] Buenas tardes, me regala un ajiaco, por favor. E o que me traes pra beber? Opa, errei: "qué me trae", né?
+061. KAIO: Vou tentar. [em espanhol] "Buenas tardes, me regala un ajiaco, por favor." E pra beber? "Qué me trae", né? Opa, errei: eu tinha falado "qué me traes", com tu.
      카이우: [스페인어] 안녕하세요, 아히아코 하나 주세요. 마실 건 뭘 가져다주시나요? 아차, 틀렸네요. "qué me trae"가 맞죠?
 
 062. CAMILA: Viu? Aí está o tú escapando. Se você falar assim com o garçom, ele nem repara, mas com Don Hernán ele repara e anota. Por isso eu te treino na mesa, enquanto a sopa ainda está quente.
@@ -220,10 +217,10 @@
 063. KAIO: Tá, vou prestar atenção. Agora me diz como se pede café, porque eu pedi "um cafezinho" ontem e a mulher me trouxe um copo de leite com um pingo de café, tipo uma ofensa pessoal.
      카이우: 알았어요, 집중할게요. 이제 커피는 어떻게 주문하는지 알려 줘요. 어제 "작은 커피"를 시켰더니 우유 한 컵에 커피 한 방울을 가져왔어요. 개인적인 모욕 같았죠.
 
-064. CAMILA: Aqui, café preto pequeno é "tinto", e "perico" é café com leite. Se você pedir "un tinto", todo mundo entende. Por isso o café daqui não é motivo de orgulho só pra turista, é motivo de orgulho pra nós. Café ruim é crime cultural.
+064. CAMILA: Aqui, café preto pequeno é "tinto", e "perico" é café com leite. Se você pedir "un tinto", todo mundo entende. Por isso o café daqui não é motivo de orgulho só pra turista, é motivo de orgulho pra nós. Não é à toa que café ruim é crime cultural.
      카밀라: 여기서 작은 블랙커피는 "tinto"고, 우유 탄 커피는 "perico"예요. "un tinto"라고 하면 다들 알아들어요. 그래서 여기 커피는 관광객만이 아니라 우리의 자부심이에요. 나쁜 커피는 문화적 범죄죠.
 
-065. KAIO: Concordo pra valer. No Brasil, cafezinho ruim a gente aceita calado e depois reclama no grupo da família. Mas me conta, Camila, e você? Quem é você quando não está sendo contato de ninguém?
+065. KAIO: Concordo pra valer. No Brasil, cafezinho ruim a gente aceita calado e depois reclama no grupo da família. Mas, já que a gente está aqui jogando conversa fora, me conta, Camila: e você? Quem é você quando não está sendo contato de ninguém?
      카이우: 진심으로 동의해요. 브라질에서는 나쁜 커피를 말없이 받아들이고 나중에 가족 단톡방에서 불평하죠. 근데 말해 줘요, 카밀라. 누구의 연락책도 아닐 때 당신은 누구예요?
 
 066. CAMILA: Eu sou a que acorda cedo, cuida da mãe, que tem oitenta e dois anos e acha que eu trabalho em banco, e briga com o vizinho por causa do barulho do cachorro. Parece pouco, mas é a minha cobertura e também a minha vida.
@@ -248,56 +245,56 @@
      카밀라: 거의 맞아요. 시계는 일본제지만 기억력은 정말 코끼리예요. 10년 전 트럭 운임 가격도 기억하고 누가 자기를 속였는지도 기억해요.
 
 ### 장면 6 — 보고타, 운송회사 사무실, 오후 1시 반 (돈 에르난 앞에서 커버를 쓰며 첫 시험을 받는다)
-073. HERNÁN: [em espanhol] Bienvenido, señor Tavares. Mi nombre es Hernán Ospina, y esta empresa lleva treinta y ocho años moviendo carga entre Colombia y el mundo. Camila me habló bien de usted, y ella casi nunca habla bien de nadie.
+073. HERNÁN: [em espanhol] Seja bem-vindo, senhor Tavares. Meu nome é Hernán Ospina, e esta empresa move carga entre a Colômbia e o mundo há trinta e oito anos. A Camila falou bem do senhor, e ela quase nunca fala bem de ninguém.
      에르난: [스페인어] 어서 오세요, 타바리스 씨. 제 이름은 에르난 오스피나고, 이 회사는 38년 동안 콜롬비아와 세계 사이로 화물을 옮겨 왔습니다. 카밀라가 당신 이야기를 좋게 했는데, 그녀는 누구 얘기도 좋게 하는 일이 거의 없어요.
 
-074. KAIO: [em espanhol] Mucho gusto, don Hernán. Es un honor estar en su oficina. Soy Rafael Tavares, de una consultoría pequeña de Niterói, en Brasil. Trabajamos con logística para productores de café especial.
+074. KAIO: [em espanhol] Muito prazer, dom Hernán. É uma honra estar no seu escritório. Sou Rafael Tavares, de uma consultoria pequena de Niterói, no Brasil. Trabalhamos com logística para produtores de café especial.
      카이우: [스페인어] 반갑습니다, 돈 에르난. 사무실에 오게 되어 영광입니다. 저는 브라질 니테로이의 작은 컨설팅 회사에서 일하는 라파엘 타바리스입니다. 스페셜티 커피 생산자를 위한 물류를 다룹니다.
 
-075. HERNÁN: Niterói. Yo conozco Niterói, estuve en el año noventa y siete. Dígame una cosa, ¿el museo, ese edificio que parece un platillo volador, todavía está frente a la bahía?
-     에르난: 니테로이요. 저는 니테로이를 알아요, 97년에 갔었죠. 하나 말씀해 보세요. 그 박물관, 비행접시처럼 생긴 건물은 아직도 만 앞에 있습니까?
+075. HERNÁN: [em espanhol] Niterói. Eu conheço Niterói, estive lá em noventa e sete. Diga-me uma coisa: o museu, aquele prédio que parece um disco voador, ainda está em frente à baía?
+     에르난: [스페인어] 니테로이요. 저는 니테로이를 알아요, 97년에 갔었죠. 하나 말씀해 보세요. 그 박물관, 비행접시처럼 생긴 건물은 아직도 만 앞에 있습니까?
 
-076. KAIO: [em espanhol] Sí, señor, sigue ahí, y cada vez más lleno de turistas. Cuando era niño, mi papá me llevaba a mirar el atardecer desde el muelle, y el edificio me parecía una nave espacial.
+076. KAIO: [em espanhol] Sim, senhor, continua lá, e cada vez mais cheio de turistas. Quando eu era criança, meu pai me levava pra ver o pôr do sol no cais, e o prédio me parecia uma nave espacial.
      카이우: [스페인어] 네, 선생님, 여전히 있고 갈수록 관광객이 가득합니다. 어릴 때 아버지가 저를 부두에 데려가 노을을 보게 하셨는데, 그 건물이 우주선 같았습니다.
 
-077. HERNÁN: Qué bonito recuerdo. Bueno, vamos a lo que importa. Camila dice que usted busca una ruta para llevar café brasileño hacia Europa sin pasar por los puertos de siempre, y que tal vez yo pueda ayudarle con la carga que viene de más al sur. ¿Qué es lo que quiere exactamente?
-     에르난: 아름다운 기억이군요. 그럼 중요한 얘기로 가죠. 카밀라 말로는 당신이 늘 쓰던 항구를 거치지 않고 브라질 커피를 유럽으로 보낼 경로를 찾고, 더 남쪽에서 오는 화물은 제가 도울 수 있을지도 모른다던데요. 정확히 무엇을 원하십니까?
+077. HERNÁN: [em espanhol] Que lembrança bonita. Bom, vamos ao que importa. A Camila diz que o senhor procura uma rota pra levar café brasileiro à Europa sem passar pelos portos de sempre, e que talvez eu possa ajudar com a carga que vem mais do sul. O que o senhor quer exatamente?
+     에르난: [스페인어] 아름다운 기억이군요. 그럼 중요한 얘기로 가죠. 카밀라 말로는 당신이 늘 쓰던 항구를 거치지 않고 브라질 커피를 유럽으로 보낼 경로를 찾고, 더 남쪽에서 오는 화물은 제가 도울 수 있을지도 모른다던데요. 정확히 무엇을 원하십니까?
 
-078. KAIO: [em espanhol] Quiero entender cómo se mueve la carga desde la frontera sur hasta los puertos del Caribe, cuánto cuesta, cuánto tarda y quién la acompaña. Mis clientes sufren con los precios de los puertos tradicionales, y buscamos rutas alternativas más baratas.
+078. KAIO: [em espanhol] Quero entender como a carga se move da fronteira sul até os portos do Caribe, quanto custa, quanto demora e quem acompanha. Meus clientes sofrem com os preços dos portos tradicionais, e buscamos rotas alternativas mais baratas.
      카이우: [스페인어] 남쪽 국경에서 카리브 항구까지 화물이 어떻게 이동하는지, 비용과 시간이 얼마나 들고 누가 동행하는지 이해하고 싶습니다. 고객들이 전통 항구의 가격 때문에 힘들어해서 더 싼 대안 경로를 찾고 있어요.
 
-079. HERNÁN: Entiendo. Pero hay un detalle, señor Tavares. Un consultor de café normalmente me pregunta por los contenedores refrigerados, por la humedad, por el tiempo de espera. Usted me preguntó primero por quién acompaña la carga. ¿Por qué?
-     에르난: 알겠습니다. 하지만 한 가지 세부가 있어요, 타바리스 씨. 보통 커피 컨설턴트는 냉장 컨테이너, 습도, 대기 시간부터 묻습니다. 당신은 먼저 누가 화물을 동행하는지 물었어요. 왜죠?
+079. HERNÁN: [em espanhol] Entendo. Mas há um detalhe, senhor Tavares. Um consultor de café normalmente me pergunta por contêineres refrigerados, por umidade, por tempo de espera. O senhor me perguntou primeiro quem acompanha a carga. Por quê?
+     에르난: [스페인어] 알겠습니다. 하지만 한 가지 세부가 있어요, 타바리스 씨. 보통 커피 컨설턴트는 냉장 컨테이너, 습도, 대기 시간부터 묻습니다. 당신은 먼저 누가 화물을 동행하는지 물었어요. 왜죠?
 
-080. KAIO: [em espanhol] Tiene razón, don Hernán, y le pido disculpas. Es que, en mi experiencia, el problema del café no es el contenedor, sino el camino. Hace dos años perdimos un lote entero por una parada larga en un retén, y desde entonces pregunto por la gente antes de preguntar por la caja.
+080. KAIO: [em espanhol] O senhor tem razão, dom Hernán, e peço desculpas. É que, na minha experiência, o problema do café não é o contêiner, é o caminho. Há dois anos perdemos um lote inteiro por uma parada longa numa barreira, e desde então pergunto pelas pessoas antes de perguntar pela caixa.
      카이우: [스페인어] 맞습니다, 돈 에르난, 사과드립니다. 제 경험상 커피의 문제는 컨테이너가 아니라 길이거든요. 2년 전에 검문소에서 오래 정차하는 바람에 한 로트를 통째로 잃었고, 그 후로는 상자보다 사람을 먼저 묻습니다.
 
-081. HERNÁN: Ah, eso sí es una respuesta de alguien que ha sufrido. Me gusta. Entonces le voy a ser sincero: yo sé quién acompaña la carga, pero no se lo voy a decir hoy. Primero necesito saber si usted es de confianza.
-     에르난: 아, 그건 고생해 본 사람의 대답이군요. 마음에 듭니다. 그럼 솔직히 말하겠습니다. 누가 화물을 동행하는지 저는 알지만 오늘은 말하지 않겠습니다. 먼저 당신이 믿을 만한 사람인지 알아야 하니까요.
+081. HERNÁN: [em espanhol] Ah, isso sim é resposta de quem já sofreu. Gosto disso. Então vou ser sincero: eu sei quem acompanha a carga, mas não vou dizer hoje. Primeiro preciso saber se o senhor é de confiança.
+     에르난: [스페인어] 아, 그건 고생해 본 사람의 대답이군요. 마음에 듭니다. 그럼 솔직히 말하겠습니다. 누가 화물을 동행하는지 저는 알지만 오늘은 말하지 않겠습니다. 먼저 당신이 믿을 만한 사람인지 알아야 하니까요.
 
-082. CAMILA: Don Hernán, el señor Tavares es un profesional serio, y yo respondo por él. Mi familia lo hizo con su familia durante años, y usted sabe que yo no pongo mi nombre en cualquier papel.
-     카밀라: 돈 에르난, 타바리스 씨는 진지한 전문가이고 제가 보증합니다. 우리 가족이 몇 년 동안 당신 가족과 거래했고, 제가 아무 서류에나 제 이름을 올리지 않는다는 걸 아시잖아요.
+082. CAMILA: [em espanhol] Dom Hernán, o senhor Tavares é um profissional sério, e eu respondo por ele. Minha família fez negócios com a sua durante anos, e o senhor sabe que eu não ponho meu nome em qualquer papel.
+     카밀라: [스페인어] 돈 에르난, 타바리스 씨는 진지한 전문가이고 제가 보증합니다. 우리 가족이 몇 년 동안 당신 가족과 거래했고, 제가 아무 서류에나 제 이름을 올리지 않는다는 걸 아시잖아요.
 
-083. HERNÁN: Lo sé, Camila, lo sé. Pero la confianza tiene que ser de dos, ¿no? Señor Tavares, una última pregunta, y por favor no se ofenda. ¿Cuánto tiempo lleva su empresa, y quiénes son sus clientes principales en Brasil?
-     에르난: 압니다, 카밀라, 알아요. 하지만 신뢰는 둘이서 쌓는 거 아닙니까? 타바리스 씨, 마지막 질문입니다. 기분 상하지 마세요. 당신 회사는 얼마나 됐고 브라질의 주요 고객은 누구입니까?
+083. HERNÁN: [em espanhol] Eu sei, Camila, eu sei. Mas a confiança tem que ser de dois, não é? Senhor Tavares, uma última pergunta, e por favor não se ofenda. Há quanto tempo existe a sua empresa, e quem são os seus principais clientes no Brasil?
+     에르난: [스페인어] 압니다, 카밀라, 알아요. 하지만 신뢰는 둘이서 쌓는 거 아닙니까? 타바리스 씨, 마지막 질문입니다. 기분 상하지 마세요. 당신 회사는 얼마나 됐고 브라질의 주요 고객은 누구입니까?
 
-084. KAIO: [em espanhol] Seis años, don Hernán. Mi cliente más antiguo es don Geraldo, un productor de Minas Gerais. Si usted lo desea, le puedo dar su teléfono, y él le confirmará que trabajamos juntos desde el principio.
+084. KAIO: [em espanhol] Seis anos, dom Hernán. Meu cliente mais antigo é dom Geraldo, um produtor de Minas Gerais. Se o senhor quiser, passo o telefone dele, e ele confirmará que trabalhamos juntos desde o início.
      카이우: [스페인어] 6년입니다, 돈 에르난. 가장 오래된 고객은 미나스제라이스의 생산자 돈 제랄두예요. 원하시면 전화번호를 드리겠습니다. 처음부터 같이 일해 왔다고 확인해 주실 겁니다.
 
-085. HERNÁN: [em espanhol] Eso me gusta, que ofrezca el teléfono antes de que yo lo pida. Quien tiene algo que esconder no ofrece. Voy a llamarlo hoy mismo, y mañana le contesto.
+085. HERNÁN: [em espanhol] Isso me agrada, que o senhor ofereça o telefone antes de eu pedir. Quem tem algo a esconder não oferece. Vou ligar pra ele hoje mesmo e amanhã lhe respondo.
      에르난: [스페인어] 그거 마음에 듭니다, 제가 요청하기 전에 전화번호를 내놓다니. 숨길 게 있는 사람은 내놓지 않아요. 오늘 바로 전화해 보고 내일 답을 드리겠습니다.
 
-086. KAIO: [em espanhol] Perfecto. Muchas gracias por su tiempo, don Hernán. Y perdone mi español, todavía me confundo entre el tú y el usted, porque en Rio de Janeiro hablamos distinto.
+086. KAIO: [em espanhol] Perfeito. Muito obrigado pelo seu tempo, dom Hernán. E me perdoe pelo meu espanhol, ainda me confundo entre o tú e o usted, porque no Rio de Janeiro a gente fala diferente.
      카이우: [스페인어] 좋습니다. 시간 내 주셔서 감사합니다, 돈 에르난. 그리고 제 스페인어는 용서해 주세요, 리우데자네이루에서는 말이 달라서 tú와 usted가 아직 헷갈립니다.
 
-087. HERNÁN: [em espanhol] No se preocupe. Hasta mi nieto se confunde entre el usted y el vos, y él nació aquí. Camila, acompáñelo hasta la puerta y dígale que el café del primer piso es el mejor del barrio.
+087. HERNÁN: [em espanhol] Não se preocupe. Até o meu neto se confunde entre o usted e o vos, e ele nasceu aqui. Camila, acompanhe o senhor até a porta e diga que o café do primeiro andar é o melhor do bairro.
      에르난: [스페인어] 걱정 마세요. 여기서 태어난 제 손자도 usted와 vos를 헷갈려요. 카밀라, 문까지 모셔다 드리고 1층 카페가 이 동네 최고라고 알려 주세요.
 
 088. CAMILA: Obrigada, Don Hernán. Foi um prazer ver o senhor outra vez, e mande lembranças à Dona Aura.
      카밀라: 감사합니다, 돈 에르난. 다시 뵙게 되어 기뻤고 아우라 부인께 안부 전해 주세요.
 
-089. HERNÁN: Se las doy. Hasta mañana, y que Dios los acompañe.
-     에르난: 전해 드리죠. 내일 뵙겠습니다. 하느님이 두 분과 함께하시길.
+089. HERNÁN: [em espanhol] Eu transmito. Até amanhã, e que Deus os acompanhe.
+     에르난: [스페인어] 전해 드리죠. 내일 뵙겠습니다. 하느님이 두 분과 함께하시길.
 
 ### 장면 7 — 보고타, 사무실 건물 1층 카페, 오후 3시 (카밀라와 디브리핑, 허점과 의심)
 090. CAMILA: Respira. Você foi muito bem, mas eu preciso te dizer uma coisa: eu estou com a pulga atrás da orelha. Don Hernán nunca faz tantas perguntas na primeira reunião, e ele olhou pra você de um jeito que eu não gostei.
