@@ -267,7 +267,7 @@
 077. KAIO: Pois não, doutor. O que o senhor quer dizer, em frente à dona Helena, e em frente a ele? Eu espero que seja breve, porque eu estou com as pernas bambas.
      카이우: 말씀하세요, 박사님. 엘레나 팀장님과 그분 앞에서 무슨 말을 하시려고요? 짧았으면 해요, 다리가 후들거려서요.
 
-078. FAUSTO: Eu duvidei do senhor durante três semanas, usei contra o senhor a pressão que a diretoria me deu, e fui duro além do necessário. Preciso dar a mão à palmatória e admitir que fui eu quem pisou na bola, e peço desculpa, em público e com testemunha.
+078. FAUSTO: Eu duvidei do senhor durante três semanas, usei contra o senhor a pressão que a diretoria me deu, e fui duro além do necessário. Preciso dar a mão à palmatória e admitir que errei feio, porque pisar na bola com um colega inocente é imperdoável, e peço desculpa, em público e com testemunha.
      파우스투: 저는 삼 주 동안 당신을 의심했고, 국장단이 준 압박을 당신에게 썼으며, 필요 이상으로 가혹했습니다. 잘못을 인정합니다, 크게 실수했고, 공개적으로 증인 앞에서 사과합니다.
 
 079. KAIO: Doutor, eu aceito, e agradeço. O senhor fez o seu trabalho, e eu faria igual. Só peço uma coisa: da próxima vez que o senhor tiver que interrogar um colega, comece pela pergunta mais simples, "como você está?". Muita gente abre o jogo só com isso.
@@ -280,7 +280,7 @@
 081. HELENA: Respira, Kaio. Você está com a mão tremendo desde que o doutor Fausto pediu desculpa. Senta nesse degrau, que a calçada da Tijuca aguenta mais peso do que a gente pensa. E eu estou aqui, uai, não vou sair do seu lado.
      엘레나: 숨 쉬어요, 카이우. 파우스투 박사가 사과한 뒤로 손이 떨리고 있어요. 이 계단에 앉아요, 투카 인도는 생각보다 더 많은 무게를 견뎌요. 그리고 나 여기 있어요, 우아이, 옆을 안 떠날 거예요.
 
-082. KAIO: Obrigado, dona Helena. Eu fiz das tripas coração pra manter a voz firme lá dentro, mas agora que acabou, as pernas viraram gelatina. Eu nunca achei que ia ter tanto medo de acertar.
+082. KAIO: Obrigado, dona Helena. Eu tive que fazer das tripas coração pra manter a voz firme lá dentro, mas agora que acabou, as pernas viraram gelatina. Eu nunca achei que ia ter tanto medo de acertar.
      카이우: 고맙습니다, 팀장님. 안에서 목소리를 지키려고 있는 힘을 다 짜냈는데 끝나니까 다리가 젤리가 됐어요. 맞히는 게 이렇게 무서울 줄은 몰랐어요.
 
 083. TADEU: Eu desci da van com o fone ainda no ouvido, e ouvi tudo, e confesso que chorei um pouquinho no volante. Não conta pra ninguém, que eu tenho fama de durão, visse? Mas aquele homem falou com tanto carinho que doeu.
@@ -295,7 +295,7 @@
 086. KAIO: Eu concordo, e eu não quero que a gente vire uma equipe que odeia, porque esse é o presente que a Terra Nova quer nos dar. Se a gente começar a pagar na mesma moeda, com frieza e vingança, eles vencem sem disparar um tiro.
      카이우: 동의하고, 우리가 증오하는 팀이 되길 원치 않아요, 그게 테라 노바가 주고 싶은 선물이니까요. 우리가 냉정과 복수로 똑같이 되갚기 시작하면 그들은 한 발도 안 쏘고 이겨요.
 
-087. HELENA: Falou como o melhor aluno que ele teve, e eu digo isso sem ironia. Mas escute, eu preciso confessar um temor: esta armadilha poderia ter saído pela culatra. Se o seu Orestes tivesse percebido antes, ele teria virado o jogo, e a gente ficaria a ver navios.
+087. HELENA: Falou como o melhor aluno que ele teve, e eu digo isso sem ironia. Mas escute, eu preciso confessar um temor: esta armadilha poderia sair pela culatra a qualquer minuto. Se o seu Orestes tivesse percebido antes, ele teria virado o jogo, e a gente ia ficar a ver navios.
      엘레나: 그분의 최고 제자답게 말했네요, 비꼬는 거 아니에요. 그런데 고백할 두려움이 있어요, 이 함정이 역효과를 낼 수도 있었어요. 오레스치스 씨가 먼저 눈치챘다면 판을 뒤집었을 테고 우리는 허탕을 쳤겠죠.
 
 088. KAIO: Eu sei, e foi por isso que eu rezei a noite toda, mesmo sem saber pra quem. O que me salvou foi o orgulho dele de ensinar, e é isso que me deixa com o estômago embrulhado. Eu usei a melhor qualidade do homem contra ele.
@@ -421,7 +421,19 @@
 127. TADEU: Oxente, e eu que ia ficar vendo a gravação mais uma vez, e analisando o carimbo. Mas tá bom, a gente dorme. E, Kaio, só um negócio: eu te admiro, viu? Você fez uma coisa que eu nunca teria coragem de fazer, e fez com respeito.
      타데우: 아이고, 녹음을 한 번 더 보고 도장을 분석하려 했는데. 좋아요, 자죠. 그리고 카이우, 한 가지만, 널 존경해, 알지? 나라면 절대 못 했을 일을 했고, 존중하면서 했어.
 
-128. KAIO: Obrigado, mermão. Agora vamos, que o sol está nascendo sobre a Tijuca e o primeiro ônibus já está passando. Seu Orestes dizia que toda casa de vidro tem uma vantagem: de dentro, a gente vê tudo que está chegando. Eu só queria ter olhado mais pra dentro.
+128. FAUSTO: [chega à porta do escritório] Com licença. Passei pelo corredor e ouvi o fim da conversa. A diretoria pediu cópia da gravação até meio-dia, e eu disse que só entrego depois de a senhora, dona Helena, revisar cada minuto. Não vou deixar ninguém editar o que o senhor Orestes disse.
+     파우스투: [사무실 문가에 도착한다] 실례합니다. 복도를 지나다 대화 끝부분을 들었습니다. 국장단이 정오까지 녹음 사본을 요구했는데 엘레나 팀장님이 매 분을 검토하신 뒤에만 넘기겠다고 했습니다. 오레스치스 씨의 말이 편집되도록 놔두지 않겠습니다.
+
+129. HELENA: Eu agradeço, doutor. É o primeiro gesto de aliado que o senhor faz desde o começo da investigação, e eu aceito. Entre, tome um café com a gente, e traga a sua caderneta, porque o relatório vai precisar das suas anotações.
+     엘레나: 감사합니다, 박사님. 조사 시작 이래 처음으로 하신 동지적 행동이고 받아들이겠습니다. 들어와서 커피 한잔 하시고 수첩도 가져오세요, 보고서에 박사님 기록이 필요하니까요.
+
+130. FAUSTO: Aceito o café, mas aviso que sou péssimo em conversa fiada. Se alguém quiser falar de futebol, eu vou olhar pro teto, e se falarem de política, vou olhar pro chão. Só sei dizer "sim", "não" e "pode repetir a pergunta".
+     파우스투: 커피는 받겠지만 잡담에는 형편없다고 미리 말씀드립니다. 누가 축구 얘기를 하면 천장을 볼 테고, 정치 얘기면 바닥을 볼 겁니다. 할 줄 아는 말은 "네", "아니오", "질문을 반복해 주세요"뿐입니다.
+
+131. TADEU: Oxente, doutor, a gente vai te ensinar a falar de futebol em duas semanas. Basta escolher um time, odiar o juiz e culpar o técnico. É o mesmo método de interrogatório, só que ao contrário, visse?
+     타데우: 아이고, 박사님, 이 주 안에 축구 얘기하는 법 가르쳐 드릴게요. 팀을 하나 고르고, 심판을 미워하고, 감독을 탓하면 돼요. 심문 방법이랑 같은데 거꾸로예요, 알겠죠?
+
+132. KAIO: Obrigado, mermão. Agora vamos, que o sol está nascendo sobre a Tijuca e o primeiro ônibus já está passando. Seu Orestes dizia que toda casa de vidro tem uma vantagem: de dentro, a gente vê tudo que está chegando. Eu só queria ter olhado mais pra dentro.
      카이우: 고마워, 친구야. 이제 가자, 투카 위로 해가 뜨고 첫 버스가 지나가네. 오레스치스 선배님은 모든 유리집에 장점이 있다고 하셨어, 안에서 다가오는 모든 게 보인다고. 나는 안쪽을 더 들여다봤어야 했는데.
 
 ## 이번 화 메모 (낭독하지 않음)
