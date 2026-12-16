@@ -397,7 +397,7 @@
 122. KAIO: A Luíza ligou pra senhora? Essa mulher é uma força da natureza. Pode deixar, chefa, eu como um prato de peixe antes de dormir. Boa noite, e obrigado por estar do outro lado da linha, mesmo quando é tarde e a situação é complicada.
      카이우: 루이자가 반장님께 전화했어요? 그 사람은 자연의 힘이에요. 걱정 마세요, 반장님, 자기 전에 생선 요리 한 접시 먹을게요. 안녕히 주무세요, 늦은 시간에 상황이 복잡해도 선 반대편에 계셔 주셔서 감사합니다.
 
-### 장면 10 — 마나우스, 에두아르두 고메스 공항 출발 홀, 화요일 05시 30분 (원본 인계와 출발)
+### 장면 10 — 마나우스, 국제공항 출발 홀, 화요일 05시 30분 (원본 인계와 출발)
 123. MARLENE: Bom dia, Kaio. Eu estou aqui no saguão, com o oficial de justiça que vai receber a planta de noventa e oito. Preciso que você descreva o estado do papel, quem tocou nele e em que horários, pra gente fechar a cadeia de custódia antes do embarque.
      마를레니: 좋은 아침, 카이우. 98년 도면을 받을 집행관과 함께 홀에 와 있어요. 탑승 전에 증거 보관 기록을 닫도록 종이 상태, 누가 만졌는지, 몇 시였는지 설명해 줘요.
 

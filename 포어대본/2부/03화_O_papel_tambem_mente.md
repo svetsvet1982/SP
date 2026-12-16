@@ -306,92 +306,136 @@
 089. BETO: Passo sim, seu Wanderlei, passo sim. Pode ficar tranquilo. Foi um prazer, e que Deus abençoe a sua missa de amanhã.
      베투: 들르죠, 완데를레이 씨, 들르겠습니다. 안심하세요. 반가웠고, 내일 미사에 하느님의 축복이 있길 빕니다.
 
-### 장면 7 — 산타렝 안전가옥 근처 카페, 저녁 (시모니와 대면 보고)
+### 장면 7 — 산타렝 시장 근처 식당, 해 질 녘 (베투와 마르셀루와 간단한 저녁)
 
-090. SIMONE: Boa noite, Caio. Eu cheguei quinze minutos antes, para observar a rua, e está tranquila. Esse café é de uma prima minha, que não faz perguntas e prepara um suco de graviola que eu recomendo.
+090. MARCELO: Seu Caio, aqui o peixe frito é o melhor de Santarém, e a dona Rosário faz a pimenta na casa, sem química. Eu sempre peço tucunaré com baião de dois, e a conta, quem paga é o capitão.
+     마르셀루: 카이우 씨, 여기 튀김 생선이 산타렝 최고고 호자리우 아주머니가 직접 고추 소스를 만들어요, 화학 첨가 없이요. 전 늘 투쿠나레와 바이앙 지 도이스를 시키고, 계산은 선장님이 하세요.
+
+091. BETO: Quem falou que eu pago? Eu pago o meu e o do seu Caio, mas o seu eu desconto do salário, e ainda cobro juros. Hahaha. Senta, rapaz, e pede o que quiser, que hoje o dia foi cheio.
+     베투: 누가 내가 낸다고 했어? 내 것과 카이우 씨 것은 내고 네 것은 월급에서 빼고 이자까지 받을 거다. 하하하. 앉게, 젊은이, 뭐든 시켜, 오늘은 하루가 길었으니.
+
+092. KAIO: Eu aceito o tucunaré, e um guaraná. Capitão, posso fazer uma pergunta sobre o seu Wanderlei, sem querer meter o bedelho? Percebi que o senhor ficou mais quieto depois da conversa com ele.
+     카이우: 투쿠나레와 과라나로 할게요. 선장님, 참견하려는 건 아니지만 완데를레이 씨에 대해 하나 물어봐도 될까요? 그분과 이야기한 뒤 더 조용해지신 걸 봤어요.
+
+093. BETO: Você é bom de observar, rapaz. É verdade, fiquei quieto. O seu Wanderlei é uma pessoa muito educada, e eu gosto disso. Mas, quando um homem tão educado fala de peixe da Semana Santa depois de eu ter falado do galpão, eu sinto frio na nuca.
+     베투: 관찰을 잘하는군, 젊은이. 맞아, 조용해졌지. 완데를레이 씨는 아주 예의 바른 사람이고 난 그게 좋아. 하지만 내가 창고 얘기를 한 직후에 그렇게 예의 바른 사람이 성주간 생선 얘기를 하면 목덜미가 서늘해지네.
+
+094. KAIO: Eu senti a mesma coisa, mas não quis dizer. Se o senhor concorda, amanhã eu converso com a delegada Simone sobre isso, e a gente combina um jeito de o senhor ficar protegido, sem chamar atenção.
+     카이우: 저도 같은 걸 느꼈지만 말하지 않았어요. 동의하시면 내일 시모니 경감님과 이 일을 얘기하고, 눈에 띄지 않게 선장님이 보호받을 방법을 정할게요.
+
+095. BETO: Eu agradeço, mas não quero dar trabalho. Eu estou neste rio desde antes de você nascer, e já passei por coisa pior. Só não quero que o Marcelo se meta em problema, porque ele é menino, e tem a mãe doente em casa.
+     베투: 고맙지만 폐 끼치고 싶지 않아. 난 자네가 태어나기 전부터 이 강에 있었고 더한 일도 겪었어. 다만 마르셀루가 문제에 휘말리는 건 싫네, 아직 어린애고 집에 아픈 어머니가 계시거든.
+
+096. MARCELO: Capitão, eu não sou mais menino, eu tenho dezenove anos! E a minha mãe está melhor, a gente rezou muito, e o médico falou que ela responde bem ao remédio. Mas eu agradeço a preocupação, seu Caio, e a do senhor, capitão.
+     마르셀루: 선장님, 전 더 이상 애가 아니에요, 열아홉 살이라고요! 그리고 어머니는 나아지셨어요, 기도를 많이 했고 의사가 약에 잘 반응한다고 했어요. 그래도 걱정해 주셔서 감사합니다, 카이우 씨, 그리고 선장님도요.
+
+097. KAIO: Isso é uma ótima notícia, Marcelo. A fé e o remédio, os dois juntos, costumam funcionar bem. A minha mãe diz que Deus ajuda quem cedo madruga, e que o médico ajuda quem cedo vai ao consultório.
+     카이우: 아주 좋은 소식이야, 마르셀루. 믿음과 약, 둘이 함께하면 보통 잘 듣지. 우리 엄마는 하느님이 일찍 일어나는 사람을 돕고 의사는 일찍 진찰실에 가는 사람을 돕는다고 하셔.
+
+098. BETO: Sua mãe é sábia. Escuta, no sábado de manhã, às sete, passa aqui neste restaurante, que eu te entrego o envelope com a cópia. Se eu não estiver, a dona Rosário entrega, ela é de confiança, e eu já combinei com ela.
+     베투: 자네 어머니는 현명하시군. 들어 보게, 토요일 아침 일곱 시에 이 식당에 들르게, 사본이 든 봉투를 줄 거야. 내가 없으면 호자리우 아주머니가 줘, 믿을 만한 분이고 이미 얘기해 뒀어.
+
+099. KAIO: Combinado, às sete, no sábado. Capitão, eu quero agradecer, de coração. Eu sei que o senhor está se arriscando, e eu não esqueço isso. Quando tudo acabar, eu vou voltar aqui para pagar a conta de verdade, e eu levo a minha esposa.
+     카이우: 알겠습니다, 토요일 7시. 선장님, 진심으로 감사드려요. 위험을 감수하고 계신 걸 알고 잊지 않겠습니다. 모든 게 끝나면 이곳에 돌아와 제대로 계산하고 아내도 데려올게요.
+
+100. BETO: Aí eu aceito, mas só se for com tucunaré e baião de dois. E a sua esposa, vai gostar de rio? Eu só pergunto porque mulher que gosta de rio é mulher que sabe esperar.
+     베투: 그럼 받아들이지, 투쿠나레와 바이앙 지 도이스일 때만. 그리고 부인은 강을 좋아하나? 강을 좋아하는 여자는 기다릴 줄 아는 여자라서 묻는 거야.
+
+101. KAIO: Minha esposa é professora de história, e ela adora lugar com história. Rio, então, ela vai chorar de emoção e depois pedir para ver o mapa, a data de fundação e o nome do primeiro barco que passou aqui.
+     카이우: 아내는 역사 교사라서 역사가 있는 곳을 좋아해요. 강이라면 감동해서 울고 나서 지도와 설립 연도, 여기를 처음 지나간 배 이름을 보여 달라고 할 거예요.
+
+102. MARCELO: Então a gente vai ter que estudar, capitão! O primeiro barco foi o "Esperança", certo? Ou será que foi uma canoa? Eu nunca prestei atenção na aula de história, e agora me arrependo.
+     마르셀루: 그럼 공부해야겠네요, 선장님! 첫 배는 "에스페란사호"였죠? 아니면 카누였나요? 역사 시간에 집중한 적이 없는데 지금 후회돼요.
+
+103. BETO: Primeiro foi canoa, menino, que o povo daqui já remava antes de qualquer barco com nome de santo. Come o seu peixe, que está esfriando, e deixa o seu Caio descansar, que amanhã ele tem trabalho.
+     베투: 처음엔 카누였어, 이 지역 사람들은 성인 이름을 단 어떤 배보다 먼저 노를 저었지. 생선 먹어, 식고 있고 카이우 씨는 쉬게 둬, 내일 일이 있으니까.
+
+### 장면 8 — 산타렝 안전가옥 근처 카페, 저녁 (시모니와 대면 보고)
+
+104. SIMONE: Boa noite, Caio. Eu cheguei quinze minutos antes, para observar a rua, e está tranquila. Esse café é de uma prima minha, que não faz perguntas e prepara um suco de graviola que eu recomendo.
      시모니: 좋은 저녁이에요, 카이우. 15분 먼저 도착해 거리를 살폈는데 조용해요. 이 카페는 제 사촌 가게이고 질문을 안 하며 제가 추천하는 그라비올라 주스를 만들어요.
 
-091. KAIO: Boa noite, delegada. Foi um dia comprido, mas produtivo. Eu tenho três fotos de uma balsa no relógio, a cópia de uma nota fiscal com cinco sinais de falsidade e uma conversa com o seu Wanderlei Gomes.
+105. KAIO: Boa noite, delegada. Foi um dia comprido, mas produtivo. Eu tenho três fotos de uma balsa no relógio, a cópia de uma nota fiscal com cinco sinais de falsidade e uma conversa com o seu Wanderlei Gomes.
      카이우: 좋은 저녁입니다, 경감님. 긴 하루였지만 생산적이었어요. 시계에 바지선 사진 세 장, 위조 신호 다섯 개가 있는 세금계산서 사본, 그리고 완데를레이 고메스 씨와의 대화가 있어요.
 
-092. SIMONE: Quero ouvir tudo, mas na ordem. Primeiro, a nota. Cinco sinais, quais são? Eu vou anotar, porque essa informação vale muito, e eu preciso explicar para o perito.
+106. SIMONE: Quero ouvir tudo, mas na ordem. Primeiro, a nota. Cinco sinais, quais são? Eu vou anotar, porque essa informação vale muito, e eu preciso explicar para o perito.
      시모니: 전부 듣고 싶지만 순서대로요. 먼저 계산서. 다섯 신호가 뭐예요? 적을게요, 이 정보는 가치가 크고 감정관에게 설명해야 하니까요.
 
-093. KAIO: Um, data em sábado. Dois, número de série fora da sequência, com apenas duas notas em dois meses. Três, o dígito verificador do CNPJ não bate. Quatro, tinta e pressão do carimbo, forte no centro, e borrada na borda. Cinco, fontes diferentes no nome e no valor.
+107. KAIO: Um, data em sábado. Dois, número de série fora da sequência, com apenas duas notas em dois meses. Três, o dígito verificador do CNPJ não bate. Quatro, tinta e pressão do carimbo, forte no centro, e borrada na borda. Cinco, fontes diferentes no nome e no valor.
      카이우: 하나, 토요일 날짜. 둘, 두 달에 두 장뿐인 순서 어긋난 일련번호. 셋, CNPJ 검증 숫자 불일치. 넷, 도장 잉크와 압력, 가운데는 진하고 가장자리는 번짐. 다섯, 이름과 금액의 서로 다른 글꼴.
 
-094. SIMONE: Excelente, Caio. É um método bom. Eu acrescento um sexto, que é o papel. Quando o papel é novo demais para uma nota de dois meses atrás, o perito percebe pela textura. Eu mando o original para o laboratório, quando a cópia chegar.
+108. SIMONE: Excelente, Caio. É um método bom. Eu acrescento um sexto, que é o papel. Quando o papel é novo demais para uma nota de dois meses atrás, o perito percebe pela textura. Eu mando o original para o laboratório, quando a cópia chegar.
      시모니: 훌륭해요, 카이우. 좋은 방법이에요. 여섯 번째로 종이를 더할게요. 두 달 전 서류인데 종이가 너무 새것이면 감정관은 질감으로 알아요. 사본이 오면 원본은 연구소로 보낼게요.
 
-095. KAIO: O Capitão Beto vai entregar a cópia amanhã, em terra, num envelope sem nada. Delegada, uma coisa me deixou incomodado. O seu Wanderlei me convidou para ir à casa de câmbio na segunda, às nove, e disse que vai deixar o meu nome com a secretária.
+109. KAIO: O Capitão Beto vai entregar a cópia amanhã, em terra, num envelope sem nada. Delegada, uma coisa me deixou incomodado. O seu Wanderlei me convidou para ir à casa de câmbio na segunda, às nove, e disse que vai deixar o meu nome com a secretária.
      카이우: 베투 선장이 내일 육지에서 아무 표시 없는 봉투로 사본을 줄 거예요. 경감님, 한 가지가 마음에 걸려요. 완데를레이 씨가 월요일 9시에 환전소로 초대하며 비서에게 제 이름을 남겨 둔다고 했어요.
 
-096. SIMONE: Isso, em si, é normal. Um homem educado, que quer vender o serviço. Qual é o problema que você viu?
+110. SIMONE: Isso, em si, é normal. Um homem educado, que quer vender o serviço. Qual é o problema que você viu?
      시모니: 그 자체는 정상이에요. 서비스를 팔고 싶은 정중한 사람이죠. 당신이 본 문제가 뭐죠?
 
-097. KAIO: O Capitão Beto apresentou como "seu Caio, consultor". O seu Wanderlei disse "o senhor só diz que é o consultor de Brasília". Ele já sabia que eu sou de Brasília, e o Capitão não falou isso. Eu falei só do Rio.
+111. KAIO: O Capitão Beto apresentou como "seu Caio, consultor". O seu Wanderlei disse "o senhor só diz que é o consultor de Brasília". Ele já sabia que eu sou de Brasília, e o Capitão não falou isso. Eu falei só do Rio.
      카이우: 베투 선장은 "카이우 씨, 컨설턴트"라고만 소개했어요. 완데를레이 씨는 "브라질리아에서 온 컨설턴트라고만 말하세요"라고 했고요. 브라질리아라는 걸 이미 알고 있었는데 선장님은 그 얘기를 안 했어요. 저는 리우 얘기만 했거든요.
 
-098. SIMONE: Ele pode ter deduzido pelo sotaque, como disse. Mas eu concordo que a coincidência merece atenção. Eu vou mandar pesquisar o histórico de contatos dele, sem fazer barulho. Você não muda nada, a visita de segunda continua.
+112. SIMONE: Ele pode ter deduzido pelo sotaque, como disse. Mas eu concordo que a coincidência merece atenção. Eu vou mandar pesquisar o histórico de contatos dele, sem fazer barulho. Você não muda nada, a visita de segunda continua.
      시모니: 말투로 추측했을 수도 있어요, 본인이 그렇게 말했듯이. 하지만 그 우연은 주의할 만하다는 데 동의해요. 조용히 그의 연락 이력을 조사하게 할게요. 당신은 아무것도 바꾸지 말고 월요일 방문은 그대로 갑니다.
 
-099. KAIO: Entendido. Mais uma coisa. O Capitão Beto me contou do galpão azul, e hoje eu vi, de longe, um caminhão entrando lá com um contêiner pequeno. Eu anotei a placa de cabeça, mas só consegui letras e dois números, o resto ficou escondido.
+113. KAIO: Entendido. Mais uma coisa. O Capitão Beto me contou do galpão azul, e hoje eu vi, de longe, um caminhão entrando lá com um contêiner pequeno. Eu anotei a placa de cabeça, mas só consegui letras e dois números, o resto ficou escondido.
      카이우: 알겠습니다. 하나 더요. 베투 선장이 파란 창고 얘기를 했고 오늘 멀리서 작은 컨테이너를 실은 트럭이 들어가는 걸 봤어요. 번호판은 머릿속에 적었지만 글자와 숫자 두 개뿐이고 나머지는 가려졌어요.
 
-100. SIMONE: Letras e dois números já ajudam, em cidade pequena. Me diga, e eu cruzo com a lista de caminhões de transportadora local. Eu sou paciente, Caio, e conheço todas as placas daqui, porque passei seis anos olhando para elas.
+114. SIMONE: Letras e dois números já ajudam, em cidade pequena. Me diga, e eu cruzo com a lista de caminhões de transportadora local. Eu sou paciente, Caio, e conheço todas as placas daqui, porque passei seis anos olhando para elas.
      시모니: 작은 도시에서는 글자와 숫자 둘로도 도움이 돼요. 말해 줘요, 지역 운송사 트럭 목록과 대조할게요. 전 인내심이 있고 여기 번호판을 다 알아요, 6년 동안 봤으니까요.
 
-101. KAIO: As letras eram P, R e T, e os números, quatro e sete. O caminhão era azul-escuro, com a lona verde e uma frase pintada na porta, "Deus é fiel". Muito caminhão aqui tem essa frase.
+115. KAIO: As letras eram P, R e T, e os números, quatro e sete. O caminhão era azul-escuro, com a lona verde e uma frase pintada na porta, "Deus é fiel". Muito caminhão aqui tem essa frase.
      카이우: 글자는 P, R, T이고 숫자는 4와 7이었어요. 짙은 파랑 트럭에 녹색 덮개, 문에 "하느님은 신실하시다"라는 문구가 있었어요. 여기 트럭은 많이 그 문구가 있더군요.
 
-102. SIMONE: Verdade, é frase comum, e eu respeito a fé de quem escreve. Não é pista, mas ajuda a eliminar. Eu pesquiso hoje à noite. Agora vá descansar, que amanhã você recebe o envelope, e no domingo a gente fala de novo, em segurança.
+116. SIMONE: Verdade, é frase comum, e eu respeito a fé de quem escreve. Não é pista, mas ajuda a eliminar. Eu pesquiso hoje à noite. Agora vá descansar, que amanhã você recebe o envelope, e no domingo a gente fala de novo, em segurança.
      시모니: 사실이에요, 흔한 문구고 쓰는 분의 믿음은 존중해요. 단서는 아니지만 배제에 도움이 되죠. 오늘 밤 조사할게요. 이제 쉬어요, 내일 봉투를 받고 일요일에 안전하게 다시 이야기해요.
 
-### 장면 8 — 호텔 방, 같은 날 밤 (네이지 부인의 전화와 타데우의 소식)
+### 장면 9 — 호텔 방, 같은 날 밤 (네이지 부인의 전화와 타데우의 소식)
 
-103. DONA NEIDE: Meu filho, você comeu? A Dona Zélia disse que viu no jornal uma reportagem sobre o rio no Pará e sobre os garimpeiros, e eu fiquei com o coração apertado. Você está longe disso, não é? Me fala que você está num hotel.
+117. DONA NEIDE: Meu filho, você comeu? A Dona Zélia disse que viu no jornal uma reportagem sobre o rio no Pará e sobre os garimpeiros, e eu fiquei com o coração apertado. Você está longe disso, não é? Me fala que você está num hotel.
      네이지 부인: 얘야, 밥은 먹었니? 조엘리아 아주머니가 신문에서 파라 강과 채굴꾼 기사를 봤다고 해서 가슴이 철렁했어. 거기서 멀리 있는 거지? 호텔에 있다고 말해 줘.
 
-104. KAIO: Estou num hotel, mãe, de banho tomado, cabelo molhado e pijama. Comi peixe com farinha, que estava uma delícia, e tomei um suco de graviola. Pode ficar tranquila, que a única aventura de hoje foi uma ida ao mercado.
+118. KAIO: Estou num hotel, mãe, de banho tomado, cabelo molhado e pijama. Comi peixe com farinha, que estava uma delícia, e tomei um suco de graviola. Pode ficar tranquila, que a única aventura de hoje foi uma ida ao mercado.
      카이우: 호텔이에요, 엄마, 샤워했고 머리가 젖었고 잠옷을 입었어요. 생선과 파리냐를 먹었는데 아주 맛있었고 그라비올라 주스도 마셨어요. 걱정 마세요, 오늘의 유일한 모험은 시장 구경이었어요.
 
-105. DONA NEIDE: Ainda bem. E o jogo do Azulão, no domingo? Seu tio Jorge ligou aqui dizendo que vai ser transmitido na televisão aberta, e eu já preparei o pano de prato. Eu torço melhor com um pano de prato na mão.
+119. DONA NEIDE: Ainda bem. E o jogo do Azulão, no domingo? Seu tio Jorge ligou aqui dizendo que vai ser transmitido na televisão aberta, e eu já preparei o pano de prato. Eu torço melhor com um pano de prato na mão.
      네이지 부인: 다행이다. 일요일 아주랑 경기는? 조르지 삼촌이 전화해서 공중파로 중계한다고 했고 나는 행주를 준비해 놨어. 행주를 손에 들면 응원이 더 잘돼.
 
-106. KAIO: Eu não sei se vou conseguir ver, mãe, mas vou pedir ao Tadeu que me mande o placar por mensagem. E a senhora fica com o pano de prato, que traz sorte. A gente vai ganhar, vai ver.
+120. KAIO: Eu não sei se vou conseguir ver, mãe, mas vou pedir ao Tadeu que me mande o placar por mensagem. E a senhora fica com o pano de prato, que traz sorte. A gente vai ganhar, vai ver.
      카이우: 볼 수 있을지 모르겠어요, 엄마, 하지만 타데우에게 점수를 메시지로 보내 달라고 할게요. 엄마는 행주를 들고 계세요, 행운이 오니까요. 우리가 이길 거예요.
 
-107. DONA NEIDE: Se Deus quiser, e se o técnico não inventar. Meu filho, eu rezei por você hoje na missa das seis. O padre falou sobre a viagem que a gente faz na vida, que cada um tem a sua estrada. Eu pensei em você, nas suas viagens.
+121. DONA NEIDE: Se Deus quiser, e se o técnico não inventar. Meu filho, eu rezei por você hoje na missa das seis. O padre falou sobre a viagem que a gente faz na vida, que cada um tem a sua estrada. Eu pensei em você, nas suas viagens.
      네이지 부인: 하느님이 원하시고 감독이 장난치지 않는다면. 얘야, 오늘 새벽 6시 미사에서 널 위해 기도했단다. 신부님이 인생에서 하는 여행, 각자의 길에 대해 말씀하셨어. 네 출장들이 생각났단다.
 
-108. KAIO: Obrigado, mãe. Eu sinto essa reza, de verdade, até de longe. Agora vá dormir, que já é tarde, e não fique vendo televisão até meia-noite. Eu ligo amanhã, sem falta, e conto como foi o dia.
+122. KAIO: Obrigado, mãe. Eu sinto essa reza, de verdade, até de longe. Agora vá dormir, que já é tarde, e não fique vendo televisão até meia-noite. Eu ligo amanhã, sem falta, e conto como foi o dia.
      카이우: 고마워요, 엄마. 멀리서도 그 기도가 느껴져요, 정말로요. 이제 주무세요, 늦었고 자정까지 텔레비전 보지 마세요. 내일 꼭 전화해서 하루가 어땠는지 얘기할게요.
 
-109. DONA NEIDE: Tá bom, meu filho. Dorme bem, come direito, e não se esquece de que a sua mãe te ama. Beijo, e diz um oi para o Tadeu, que eu gosto daquele menino. Ele sempre fala comigo com muita educação.
+123. DONA NEIDE: Tá bom, meu filho. Dorme bem, come direito, e não se esquece de que a sua mãe te ama. Beijo, e diz um oi para o Tadeu, que eu gosto daquele menino. Ele sempre fala comigo com muita educação.
      네이지 부인: 알았다, 얘야. 잘 자고 잘 먹고 엄마가 널 사랑한다는 걸 잊지 마라. 뽀뽀, 타데우에게도 안부 전해라, 난 그 애가 좋아. 늘 예의 바르게 말하거든.
 
-110. TADEU: Caio, tá acordado? Eu consegui uma coisa e não aguento esperar até amanhã. Eu comparei as cinco notas, de cinco empresas diferentes, que a gente tem. O papel é o mesmo, a gráfica é a mesma, e a letra do carimbo vem da mesma máquina.
+124. TADEU: Caio, tá acordado? Eu consegui uma coisa e não aguento esperar até amanhã. Eu comparei as cinco notas, de cinco empresas diferentes, que a gente tem. O papel é o mesmo, a gráfica é a mesma, e a letra do carimbo vem da mesma máquina.
      타데우: 카이우, 깨어 있어? 하나 알아내서 내일까지 못 기다리겠어. 우리가 가진 서로 다른 다섯 회사의 서류 다섯 장을 비교했어. 종이도 같고 인쇄소도 같고 도장 글자도 같은 기계에서 나왔어.
 
-111. KAIO: Cinco empresas diferentes, e uma gráfica só. Isso quer dizer que alguém imprime os papéis de todas elas num único lugar. E quem imprime, conhece o dono de tudo. Tadeu, você consegue achar a gráfica?
+125. KAIO: Cinco empresas diferentes, e uma gráfica só. Isso quer dizer que alguém imprime os papéis de todas elas num único lugar. E quem imprime, conhece o dono de tudo. Tadeu, você consegue achar a gráfica?
      카이우: 서로 다른 다섯 회사에 인쇄소는 하나. 누군가 이 모든 서류를 한곳에서 인쇄한다는 뜻이네. 인쇄하는 사람은 모든 걸 가진 주인을 알아. 타데우, 인쇄소를 찾을 수 있어?
 
-112. TADEU: Estou perto, mas não é simples. Hoje cedo eu comparei a tinta com os papéis do porto, e o padrão de pontos da impressão é igual. A gráfica fica no Sudeste, eu acho, e imprime em lotes.
+126. TADEU: Estou perto, mas não é simples. Hoje cedo eu comparei a tinta com os papéis do porto, e o padrão de pontos da impressão é igual. A gráfica fica no Sudeste, eu acho, e imprime em lotes.
      타데우: 가까워졌지만 간단하지 않아. 오늘 아침 항구 서류와 잉크를 비교했는데 인쇄 점 패턴이 같아. 인쇄소는 남동부에 있을 것 같고 묶음으로 찍어.
 
-113. KAIO: Eu preciso dormir, mas fiquei acordado por causa disso. Ouve, tem uma coisa que eu quero te contar. O seu Wanderlei chamou o barco do Capitão de "barco tão bonito", e mencionou a "entrega de peixe da Semana Santa" na frente de mim. Para mim, soou como um recado ao Capitão.
+127. KAIO: Eu preciso dormir, mas fiquei acordado por causa disso. Ouve, tem uma coisa que eu quero te contar. O seu Wanderlei chamou o barco do Capitão de "barco tão bonito", e mencionou a "entrega de peixe da Semana Santa" na frente de mim. Para mim, soou como um recado ao Capitão.
      카이우: 자야 하지만 이것 때문에 깨어 있었어. 하나 말해 줄게. 완데를레이 씨가 선장님 배를 "참 예쁜 배"라 부르고 내 앞에서 "성주간 생선 배달"을 언급했어. 내겐 선장님에게 보내는 메시지처럼 들렸어.
 
-114. TADEU: Eu acho que você tem razão. Se for um recado, o Capitão Beto está mais exposto do que a gente imaginava. A delegada sabe?
+128. TADEU: Eu acho que você tem razão. Se for um recado, o Capitão Beto está mais exposto do que a gente imaginava. A delegada sabe?
      타데우: 맞는 것 같아. 메시지라면 베투 선장은 우리가 생각한 것보다 더 노출됐어. 경감님은 알아?
 
-115. KAIO: Eu contei só da diferença de "Brasília", mas não do recado. Eu vou ligar para a delegada amanhã cedo, antes de encontrar o Capitão. E, Tadeu, eu quero que a gente trate o Capitão como se ele já estivesse em risco.
+129. KAIO: Eu contei só da diferença de "Brasília", mas não do recado. Eu vou ligar para a delegada amanhã cedo, antes de encontrar o Capitão. E, Tadeu, eu quero que a gente trate o Capitão como se ele já estivesse em risco.
      카이우: "브라질리아" 차이만 말했고 메시지 얘기는 안 했어. 내일 아침 일찍 선장님을 만나기 전에 경감님께 전화할게. 그리고 타데우, 선장님을 이미 위험에 놓인 사람처럼 대하고 싶어.
 
-116. TADEU: Concordo, e a Helena também, quando eu contar. Vai dormir, Caio, que amanhã o dia começa cedo outra vez. E, olha, hoje você foi muito bem, e olhou o papel como poucos olham. Vou te dizer isso uma vez só, depois nego.
+130. TADEU: Concordo, e a Helena também, quando eu contar. Vai dormir, Caio, que amanhã o dia começa cedo outra vez. E, olha, hoje você foi muito bem, e olhou o papel como poucos olham. Vou te dizer isso uma vez só, depois nego.
      타데우: 동의하고 말하면 팀장님도 그러실 거야. 자, 카이우, 내일도 일찍 시작해. 그리고 오늘 아주 잘했어, 서류를 보통 사람들은 못 보게 봤어. 이 말은 한 번만 할게, 그다음엔 부인할 거야.
 
-117. KAIO: Eu vou guardar o elogio na gaveta, junto com as três fotos da balsa. Boa noite, Tadeu. Se o Capitão ligar de madrugada, eu atendo. Em outra hora eu desligo o telefone, mas hoje não.
+131. KAIO: Eu vou guardar o elogio na gaveta, junto com as três fotos da balsa. Boa noite, Tadeu. Se o Capitão ligar de madrugada, eu atendo. Em outra hora eu desligo o telefone, mas hoje não.
      카이우: 칭찬은 바지선 사진 세 장과 함께 서랍에 넣어 둘게. 잘 자, 타데우. 선장님이 새벽에 전화하면 받을 거야. 다른 때는 전화를 끄지만 오늘은 아니야.
 
 ## 이번 화 메모 (낭독하지 않음)
