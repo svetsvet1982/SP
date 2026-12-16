@@ -1,38 +1,40 @@
-# 5부 A–Z 색인 (핵심 표현 168개)
+# 5부 A–Z 색인 (핵심 표현 178개)
 
 
 ## A
 
+- **a casa segura** — 안전가옥(작전용으로 빌린 은신처) · 11화
 - **a conta não fecha** — 계산이 안 맞다, 앞뒤가 안 맞는다 · 2화, 11화
 - **a gente** — 우리(구어체 1인칭 복수) · 7화, 8화, 9화
 - **a gota d'água** — 참을 수 없게 만든 마지막 한 가지 · 15화
+- **à primeira vista** — 언뜻 보기에, 첫눈에 · 1화
 - **ao pé da letra** — 글자 그대로 · 15화
 - **ao ponto** — 요점으로 (대화를 본론으로 돌릴 때) · 4화
-- **aparelho limpo** — (첩보 용어) 개인 정보가 전혀 없는 깨끗한 기기 · 2화
 
 ## B
 
 - **bater na mesma tecla** — 같은 얘기를 계속 반복하다 · 14화
 - **bater o martelo** — 최종 결정을 내리다 · 1화, 5화, 12화, 15화
 - **boato** — 근거 없는 소문 (선거철에는 fake news와 함께 쓰임) · 1화, 7화
-- **botar a mão no fogo** — 장담하다, 보증하다 · 13화
+- **bolo de fubá** — 옥수수가루 케이크(브라질 가정식 간식) · 14화
 - **botar a mão no fogo por alguém** — 누군가를 전적으로 보증하다 · 10화
+- **brush pass** — 스치는 순간의 물건 교환(2초) · 14화
 - **bué** — 아주 많이(앙골라식 구어체) · 8화
 
 ## C
 
-- **cada macaco no seu galho** — 각자 자기 일이나 하자 · 14화
 - **cadeia de custódia** — 증거보관 연속성(증거가 훼손되지 않았음을 입증하는 기록 체계) · 12화
-- **cair a ficha** — 뒤늦게 상황을 깨닫다("드디어 이해가 됐다") · 10화, 13화
+- **cair a ficha** — 뒤늦게 상황을 깨닫다("드디어 이해가 됐다") · 10화
 - **cair nessa** — (거짓말·사기에) 속아 넘어가다 · 4화
 - **caixa de sapato** — (구두 상자 회사) 서류상으로만 있는 유령 회사를 가리키는 은어 · 8화
 - **caixa morta** — (첩보) 데드드롭, 접촉 없이 물건을 주고받는 은닉 장소 · 3화
 - **cara a cara** — 얼굴을 맞대고, 직접 · 9화
 - **caraca** — 와, 세상에(리우식 감탄사) · 8화
+- **cenário de teatro** — 겉만 그럴듯한 가짜 무대 장치(오래된 척하지만 흔적이 어제 생긴 것) · 1화
 - **chegar a ficha** — (구어) 감이 오다, 뒤늦게 깨닫다 ("Chegou a ficha?") · 1화
 - **chutar o balde** — 모든 걸 내팽개치다 · 11화
-- **cobertura** — (첩보) 위장 신분, 커버스토리 · 7화
 - **colocar um ponto final** — 마침표를 찍다, 끝내다 · 12화
+- **com jeito** — 요령 있게, 조심스럽게 · 13화
 - **com todas as letras** — 분명하게, 딱 잘라서 · 5화
 - **cortar o mal pela raiz** — 화근을 뿌리부터 자르다 — 화근을 뿌리부터 자르다 · 12화
 
@@ -48,6 +50,7 @@
 - **dar o troco** — 앙갚음하다, 되갚다 · 15화
 - **dar um branco** — 머리가 하얘지다, 아무 생각도 안 나다 · 11화
 - **dar um jeito** — 어떻게든 방법을 찾다 · 7화, 14화
+- **dar um toque** — 슬쩍 알려 주다, 짚어 주다 · 13화
 - **dar uma força** — 도와주다, 힘을 보태 주다 · 1화, 9화
 - **dar uma mão** — 도와주다 · 13화
 - **dar uma volta** — 한 바퀴 돌다, 일부러 돌아가다 · 9화
@@ -59,10 +62,10 @@
 - **de mão beijada** — 거저, 손쉽게 (남이 대가 없이 넘겨줌) · 6화, 15화
 - **de olho** — 주시하여, 감시하며 · 9화
 - **de olho fechado** — 눈 감고도, 아주 쉽게 · 1화
-- **de ponta a ponta** — 처음부터 끝까지 · 1화
+- **de ponta a ponta** — 처음부터 끝까지 · 1화, 7화
 - **de propósito** — 일부러 · 4화
+- **de relance** — 스치듯, 언뜻 (힐끗 보다) · 2화
 - **de última hora** — 막판에, 마지막 순간에 · 13화
-- **deixar a bola rolar** — 일이 되어 가는 대로 두다 (축구 비유) · 13화
 - **deixar na dúvida** — 의심이 들게 하다, 확신을 흔들다(ficar na dúvida: 망설이다) — 확신하지 못하고 망설이다 · 12화
 - **deixar na mão** — 곤경에 빠뜨리고 저버리다 · 7화, 11화
 - **deixar pra lá** — 그냥 넘기다, 신경 끄다 · 1화
@@ -90,6 +93,7 @@
 ## F
 
 - **falar pelos cotovelos** — 쉴 새 없이 수다를 떨다 · 5화, 11화
+- **falso alarme** — 오경보, 헛소동 · 2화
 - **fazer a cabeça de alguém** — 누구의 생각을 (몰래) 바꿔 놓다, 설득해 세뇌하다 · 14화
 - **fazer vista grossa** — 알면서도 모르는 척하다 · 11화
 - **fechar com chave de ouro** — 멋지게 마무리하다 · 15화
@@ -100,9 +104,11 @@
 - **ficar de mãos atadas** — 아무것도 할 수 없는 처지가 되다 · 15화
 - **ficar de olho** — 주의 깊게 지켜보다 · 1화, 5화, 7화, 8화, 10화, 11화, 13화
 - **ficar de queixo caído** — 놀라서 입이 벌어지다 · 9화
+- **ficar fora disso** — 이 일에서 빠지다, 관여하지 않다 · 13화
 - **ficar na bronca** — 곤란한 일에 얽히다, 책임을 뒤집어쓰다(리우 구어체) · 9화
 - **ficar sem chão** — 발 디딜 곳을 잃다, 크게 당황하다 · 5화, 11화
 - **fio da meada** — 실마리(puxar o fio da meada: 실마리를 잡아 풀다) · 7화
+- **fonte** — 정보원(출처) · 13화
 - **fugir pela esquerda** — 질문을 슬쩍 피하다(축구 비유) · 8화
 
 ## G
@@ -116,7 +122,6 @@
 
 ## J
 
-- **janela de contato** — 연락 가능한 정해진 시간대(복수: janelas de contato) · 8화
 - **jogar a toalha** — 포기하다, 두 손 들다 · 3화, 6화
 - **jogar para a torcida** — 대중(관중)의 환심을 사려고 행동하다 · 2화, 13화
 - **jogar verde para colher maduro** — 떠보는 말을 던져 속마음을 끌어내다 · 5화
@@ -126,6 +131,11 @@
 ## K
 
 - **kota** — 어르신, 연장자(앙골라식 호칭) · 8화
+
+## L
+
+- **limpar rastro** — 흔적을 지우다(디지털 기록·위치 정보 삭제) · 8화
+- **linha do tempo** — 타임라인(기록이 남기는 시간 순서) · 8화
 
 ## M
 
@@ -144,7 +154,6 @@
 - **na moral** — 진심으로, 솔직히(구어체) · 8화
 - **na ponta da língua** — 입끝에, 바로 말할 수 있게 외운 상태로 · 5화
 - **nadar contra a corrente** — 흐름을 거슬러 가다 · 15화
-- **não colocar todos os ovos na mesma cesta** — 위험을 분산하다(직역: 달걀을 한 바구니에 담지 않다) · 8화
 - **não dar ponto sem nó** — 계산 없이는 행동하지 않다 · 15화
 - **não é à toa** — 괜히 그런 게 아니다, 다 이유가 있다 · 13화
 - **não ter pé nem cabeça** — 앞뒤가 맞지 않다, 말이 안 된다 · 10화, 13화
@@ -160,8 +169,8 @@
 ## P
 
 - **pagar o pato** — 남의 잘못 때문에 대신 벌을 받다 · 2화, 11화, 13화
-- **palavra-código** — 암호 문구, 신호어(복수: palavras-código) · 8화
 - **passar a limpo** — 사실을 깨끗이 정리하다, 바로잡다 · 15화
+- **passar batido** — 눈에 띄지 않고 지나가다 · 9화
 - **passar um pente-fino** — 샅샅이 훑어 검토하다 · 3화
 - **pé no chão** — 현실적인 태도, 침착함 · 6화
 - **pegar alguém** — (거짓말 등을) 들키게 하다, 덜미를 잡다 · 4화
@@ -173,11 +182,13 @@
 - **pelo visto** — 보아하니 · 11화
 - **perder o rastro** — 흔적을 놓치다, 미행을 따돌리다 · 9화
 - **pisar em ovos** — 조심조심 말하거나 행동하다 · 1화, 5화, 7화, 10화, 14화
+- **placa parcial** — 번호판 일부 · 9화
+- **plano de abandono** — 철수 계획(발각될 때 떠나는 절차) · 11화
 - **ponto cego** — 시야가 닿지 않는 곳, 맹점 · 3화, 6화
+- **ponto de controle** — (자금 추적) 돈이 이름·계좌를 바꾸는 확인 지점 · 7화
 - **ponto de estrangulamento** — 병목 지점, 모두가 반드시 지나가야 하는 좁은 지점 · 6화
 - **pôr a mão no fogo por alguém** — 누군가를 전적으로 보증하다 · 3화
-- **pôr as cartas na mesa** — 숨김없이 사실을 밝히다 · 1화, 6화, 9화, 14화
-- **por dentro** — 안쪽에서, 내부 사정을 알고 ("conheço a estrutura por dentro") · 1화
+- **pôr as cartas na mesa** — 숨김없이 사실을 밝히다 · 1화, 6화
 - **pôr lenha na fogueira** — 불난 집에 부채질하다 · 12화
 - **pôr os pingos nos is** — 분명히 짚고 넘어가다 · 15화
 - **presumir** — 가정하다, 그렇다고 전제하다 · 4화
@@ -196,7 +207,7 @@
 
 - **registro de acesso** — 접속 기록(서버 로그) · 8화
 - **repassar** — (메시지 등을) 전달하다, 퍼 나르다 · 4화
-- **rota de detecção** — 감시탐지 경로(미행 여부를 확인하려고 짜는 이동 경로) · 9화
+- **restaurar de fábrica** — 공장 초기화하다 · 8화
 
 ## S
 
@@ -206,7 +217,9 @@
 - **sem pé nem cabeça** — 앞뒤가 안 맞는, 터무니없는 · 2화
 - **sem querer dar palpite** — 참견하려는 건 아니지만(완곡한 서두) · 10화
 - **sem rodeios** — 돌려 말하지 않고 · 9화
+- **ser a ponte** — 다리 역할을 하다, 중간에서 이어 주다 · 14화
 - **sinal de chamada** — (첩보) 전달물이 놓였음을 알리는 신호 · 3화
+- **sombra da sua sombra** — 감시자의 뒤를 밟다(그림자의 그림자) · 9화
 
 ## T
 
@@ -226,5 +239,5 @@
 
 ## V
 
-- **vestir a camisa** — 열성적으로 한 편이 되다 · 11화
+- **valor redondo** — 딱 떨어지는 금액(실제 용역 대금으로는 의심 신호) · 7화
 - **vitrine** — 진열창 (여기서는 내세운 얼굴이라는 비유) · 5화

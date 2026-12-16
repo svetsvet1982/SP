@@ -11,17 +11,15 @@
 - **sem dar na vista** — 눈에 띄지 않게
 - **pôr a mão na massa** — 직접 일에 착수하다
 - **de boa** — 괜찮아, 편하게 (구어)
-- **deixar para lá** — 잊어버리다, 그냥 넘기다
-- **fazer questão** — 꼭 ~하겠다고 고집하다
 - **graças a Deus** — 하느님 덕분에, 다행히
-- **ir com calma** — 천천히 하다, 서두르지 않다
-- **tirar o chapéu** — 경의를 표하다, 감탄하다
 - **não custa nada** — 밑져야 본전이다, 해 봐도 손해 없다
 - **vai que** — 혹시 ~라면 어떡해
-- **segurar a onda** — 침착하게 버티다
 - **bater o martelo** — 최종 결정을 내리다
 - **na surdina** — 몰래, 은밀하게
 - **meu filho, você comeu?** — 아들아, 밥은 먹었니? (네이지 부인의 입버릇)
+- **ponto de entrega morto** — 데드드롭(직접 만나지 않고 물건을 숨겨 주고받는 장소)
+- **fita amarela** — 노란 리본(신호)
+- **bazar** — 바자회
 
 ## 대본
 
@@ -47,8 +45,8 @@
 007. HELENA: Isso. E o ponto precisa ser um lugar onde o Tião vá sem dar na vista, e onde você também vá sem dar na vista. Se ele nunca vai à praia, a gente não escolhe a praia, uai. Ele precisa de uma desculpa natural.
      엘레나: 맞아요. 그리고 그 지점은 티앙이 눈에 띄지 않게 가는 곳이어야 하고 당신도 눈에 띄지 않게 갈 수 있어야 해요. 그가 해변에 안 가는 사람이면 해변을 고르지 않아요. 자연스러운 이유가 필요해요.
 
-008. KAIO: Ele me falou da casa em Taguatinga e do quintal. E eu me lembro de uma coisa: ele disse que a esposa faz geleia de jabuticaba para vender no bazar da paróquia, no fim de semana. Isso é um lugar frequentado e simpático.
-     카이우: 그는 타구아칭가의 집과 마당 얘기를 했어요. 그리고 기억나는 게 하나 있어요. 아내가 주말에 성당 바자회에서 팔 자보치카바 잼을 만든다고 했어요. 사람이 많이 오고 부담 없는 장소예요.
+008. KAIO: Ele escreveu no bilhete sobre a casa de Taguatinga que a doutora arranjou, e sobre o quintal. E eu me lembro de uma coisa que ele contou antes: a esposa faz geleia de jabuticaba para vender no bazar da paróquia, no fim de semana. Isso é um lugar frequentado e simpático.
+     카이우: 그는 쪽지에 검사님이 마련한 타구아칭가의 집과 마당 얘기를 썼어요. 그리고 전에 들은 게 하나 기억나요. 아내가 주말에 성당 바자회에서 팔 자보치카바 잼을 만든다고 했어요. 사람이 많이 오고 부담 없는 장소예요.
 
 009. HELENA: Um bazar de paróquia. Eu adoro, porque ninguém desconfia de livro usado e de bolo de fubá. Mas eu não decido de cabeça: o Tadeu vai olhar câmera, entrada, saída e ponto cego. A gente se encontra às nove no escritório.
      엘레나: 성당 바자회라. 아주 좋아요, 헌책과 옥수수 케이크를 의심하는 사람은 없으니까요. 하지만 머릿속으로 결정하진 않아요. 타데우가 카메라, 입구, 출구, 사각지대를 볼 거예요. 아홉 시에 사무실에서 만나요.
@@ -159,8 +157,8 @@
 043. TIÃO: O senhor é um homem decente, seu Kaio. Eu fico mais calmo ouvindo a sua voz. Está bem, sexta à noite eu faço isso. Se eu desistir, não coloco a fita, e o senhor entende que é um "ainda não".
      티앙: 선생님은 점잖은 분이에요, 카이우 씨. 목소리를 들으니 마음이 한결 편해져요. 좋아요, 금요일 밤에 그렇게 할게요. 포기하면 리본을 안 달 테니 '아직은 아니다'라고 이해해 주세요.
 
-044. KAIO: Entendido, "ainda não" é uma resposta respeitável. Boa tarde, seu Tião, e obrigado pela confiança. Um abraço para a dona Zilda e uma geleia para mim.
-     카이우: 알겠습니다, '아직은 아니다'도 존중받을 답이에요. 안녕히 계세요, 티앙 씨, 믿어 주셔서 감사합니다. 지우다 여사님께 안부 전하고 저한테는 잼 하나 남겨 주세요.
+044. KAIO: Entendido, "ainda não" é uma resposta respeitável. Boa tarde, seu Tião, e obrigado pela confiança. Um abraço para a dona Lúcia e uma geleia para mim.
+     카이우: 알겠습니다, '아직은 아니다'도 존중받을 답이에요. 안녕히 계세요, 티앙 씨, 믿어 주셔서 감사합니다. 루시아 여사님께 안부 전하고 저한테는 잼 하나 남겨 주세요.
 
 
 ### 장면 4 — 브라질리아, 카이우의 차 안, 낮 1시 (어머니와 전화: 일상 대화, 종교 일화)
@@ -223,8 +221,8 @@
 063. TADEU: Entendi, você está seguro e eu estou escutando. Fica à vontade, e não olha para o teto. Quem olha para o teto de um salão de igreja parece que está procurando câmera.
      타데우: 알겠어요, 당신은 안전하고 저는 듣고 있어요. 편하게 하고 천장은 보지 마세요. 성당 홀 천장을 보는 사람은 카메라를 찾는 것처럼 보여요.
 
-064. DALVA: Boa tarde, meu filho, pode entrar. Está procurando alguma coisa? Estamos arrumando o bazar para amanhã, mas se você quiser ver as mesas, pode ver. Só não mexe nas garrafas de geleia, que a dona Zilda me mata.
-     다우바: 안녕하세요, 젊은이, 들어와요. 찾는 게 있어요? 내일 바자회를 준비하는 중이지만 탁자를 보고 싶으면 봐도 돼요. 잼 병만 건드리지 마요, 지우다 여사가 저를 죽일 거예요.
+064. DALVA: Boa tarde, meu filho, pode entrar. Está procurando alguma coisa? Estamos arrumando o bazar para amanhã, mas se você quiser ver as mesas, pode ver. Só não mexe nas garrafas de geleia, que a dona Lúcia me mata.
+     다우바: 안녕하세요, 젊은이, 들어와요. 찾는 게 있어요? 내일 바자회를 준비하는 중이지만 탁자를 보고 싶으면 봐도 돼요. 잼 병만 건드리지 마요, 루시아 여사가 저를 죽일 거예요.
 
 065. KAIO: Boa tarde, dona. Meu nome é Kaio, e eu soube do bazar por um amigo. Eu gosto muito de livro usado. A senhora se importa se eu der uma olhada na mesa de livros, rapidinho?
      카이우: 안녕하세요, 아주머니. 카이우라고 하고 친구한테 바자회 얘기를 들었어요. 저는 헌책을 아주 좋아해요. 책 탁자를 잠깐 구경해도 될까요?
@@ -278,8 +276,8 @@
 
 
 ### 장면 7 — 타구아칭가, 성당 바자회 홀, 토요일 오전 9시 50분 (책을 사는 척하며 봉투를 회수)
-081. DALVA: Bom dia, meu filho! Você veio mesmo! Eu falei para a Zilda que tinha um rapaz simpático interessado nos livros, e ela disse que o senhor Kaio devia levar um pote de geleia de brinde.
-     다우바: 좋은 아침이에요, 젊은이! 정말 오셨네요! 질다한테 책에 관심 있는 호감 가는 청년이 있다고 했더니, 카이우 씨에게 잼 한 병을 덤으로 드려야 한다고 하더라고요.
+081. DALVA: Bom dia, meu filho! Você veio mesmo! Eu falei para a Lúcia que tinha um rapaz simpático interessado nos livros, e ela disse que o senhor Kaio devia levar um pote de geleia de brinde.
+     다우바: 좋은 아침이에요, 젊은이! 정말 오셨네요! 루시아한테 책에 관심 있는 호감 가는 청년이 있다고 했더니, 카이우 씨에게 잼 한 병을 덤으로 드려야 한다고 하더라고요.
 
 082. KAIO: Bom dia, dona Dalva! A senhora é muito generosa. Eu prefiro pagar a geleia e a enciclopédia, que o dinheiro é para a paróquia. Eu vou olhar os livros primeiro, com calma, e depois eu volto aqui no balcão.
      카이우: 좋은 아침이에요, 다우바 아주머니! 정말 너그러우시네요. 잼도 백과사전도 값을 내겠어요, 돈은 성당에 가는 거니까요. 먼저 책을 천천히 보고 나서 계산대로 돌아올게요.
@@ -434,8 +432,8 @@
 130. KAIO: Já estou ligando, chefe. Alô, seu Tião? É o Kaio. Fique calmo, a gente vai mandar uma equipe de perícia hoje à noite, e eu quero que o senhor e a família durmam fora de casa, na casa de um parente, só por esta noite.
      카이우: 지금 걸고 있어요, 팀장님. 여보세요, 티앙 씨? 카이우예요. 침착하세요, 오늘 밤 감식반을 보낼 거고, 가족과 함께 오늘 밤만 친척 집에서 자 주세요.
 
-131. TIÃO: Meu Deus, seu Kaio, eu tenho uma irmã em Ceilândia, e a Zilda vai querer levar a panela de pressão. Eu falo que é uma visita de última hora. Mas o senhor acha que eles queriam o quê na gaveta?
-     티앙: 맙소사, 카이우 씨, 제게 세일란지아에 누나가 있는데 지우다는 압력솥을 들고 가자고 할 거예요. 갑자기 방문한다고 말할게요. 그런데 그들이 서랍에서 뭘 원했다고 보세요?
+131. TIÃO: Meu Deus, seu Kaio, eu tenho uma irmã em Ceilândia, e a Lúcia vai querer levar a panela de pressão. Eu falo que é uma visita de última hora. Mas o senhor acha que eles queriam o quê na gaveta?
+     티앙: 맙소사, 카이우 씨, 제게 세일란지아에 누나가 있는데 루시아는 압력솥을 들고 가자고 할 거예요. 갑자기 방문한다고 말할게요. 그런데 그들이 서랍에서 뭘 원했다고 보세요?
 
 132. KAIO: Eu acho que eles procuraram o que o senhor pode ter guardado, e não acharam, porque o senhor foi cuidadoso. Isso é uma boa notícia, seu Tião. O senhor fez tudo certo até agora.
      카이우: 그들은 선생님이 보관했을 만한 걸 찾았고, 선생님이 조심하셔서 못 찾은 거예요. 그건 좋은 소식이에요, 티앙 씨. 지금까지 모든 걸 잘하셨어요.

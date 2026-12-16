@@ -1,4 +1,4 @@
-# 9부 A–Z 색인 (핵심 표현 162개)
+# 9부 A–Z 색인 (핵심 표현 178개)
 
 
 ## A
@@ -6,6 +6,7 @@
 - **a casa caiu** — 일이 터졌다, 들통났다 · 7화, 15화
 - **a conta-gotas** — 아주 조금씩, 찔끔찔끔 · 14화
 - **a gente** — 우리(구어체 주어) · 1화, 7화
+- **a olho nu** — 육안으로 · 3화
 - **à queima-roupa** — 정면에서 느닷없이, 노골적으로 · 14화
 - **a verdade é a melhor defesa** — 진실이 최고의 방어다 (격언식 표현) · 10화
 - **abrir o jogo** — 속내를 터놓다, 솔직히 밝히다 · 12화, 15화
@@ -24,6 +25,7 @@
 
 ## C
 
+- **cadeia de custódia** — 증거 보관 연쇄 · 11화
 - **cair a ficha** — 뒤늦게 사태를 깨닫다 · 4화, 7화, 10화, 13화
 - **cair do céu** — 하늘에서 떨어진 듯 뜻밖에 생기다 · 11화
 - **cair feito um pato** — 어리석게 덫에 걸리다 · 3화
@@ -32,11 +34,14 @@
 - **cheirar a armadilha** — 함정 냄새가 나다 · 1화
 - **chorar pitangas** — 푸념하다, 신세 한탄하다 · 15화
 - **chover no molhado** — 이미 아는 얘기를 되풀이하다 · 5화, 8화, 12화, 14화
+- **cobrar o troco** — 나중에 대가를 치르게 하다 · 2화
 - **colocar a mão no fogo** — (누구를) 전적으로 보증하다 · 13화
 - **colocar as cartas na mesa** — 숨김없이 패를 다 내놓고 말하다 · 5화
 - **colocar na balança** — 득실을 저울질하다 · 3화
 - **com a corda no pescoço** — 궁지에 몰려 · 15화
 - **com a pulga atrás da orelha** — 의심이 들어 찜찜한 상태로 · 14화
+- **contra a luz** — 빛에 비춰 · 3화
+- **cutout** — 컷아웃, 중간 매개인 · 12화
 - **cutucar onça com vara curta** — 위험한 상대를 겁 없이 건드리다 · 12화
 
 ## D
@@ -54,7 +59,7 @@
 - **dar um nó na garganta** — 목이 메다, 가슴이 먹먹하다 · 5화
 - **dar um passo em falso** — 발을 헛디디다, 실수하다 · 15화
 - **dar um toque** — 슬쩍 알려 주다, 귀띔하다 · 9화, 12화
-- **dar uma força** — 도와주다, 힘을 보태다 · 11화
+- **dar uma força** — 도와주다, 힘을 보태다 · 11화, 11화
 - **dar uma mão** — 도와주다 · 9화
 - **de bandeja** — 손쉽게 갖다 바치듯이 · 1화
 - **de cabeça erguida** — 당당하게 · 2화, 5화
@@ -72,6 +77,8 @@
 - **em cima da hora** — 임박해서, 아슬아슬하게 · 13화
 - **engolir sapo** — 억지로 참고 넘어가다 · 7화
 - **entrar numa fria** — 곤경에 빠지다 · 3화, 5화
+- **escrever na testa** — 잊지 않게 새겨 두다 · 2화, 9화
+- **esparadrapo** — (비유) 임시방편 · 7화
 - **estar com a corda no pescoço** — 궁지에 몰리다 · 8화, 10화
 - **estar com a faca e o queijo na mão** — 모든 걸 할 수 있는 유리한 위치에 있다 · 6화, 14화
 - **estar com a pulga atrás da orelha** — 어딘가 수상해 마음이 찜찜하다 · 4화
@@ -115,7 +122,7 @@
 - **jogar a toalha** — 포기하다, 두 손 들다 · 14화
 - **jogar conversa fora** — 가볍게 수다를 떨다 · 6화
 - **jogar para a torcida** — 인기를 노리고 행동하다, 관중에게 잘 보이려 하다 · 11화
-- **jogar verde para colher maduro** — 미끼를 던져 속마음을 끌어내다 · 3화, 4화, 15화
+- **jogar verde para colher maduro** — 미끼를 던져 속마음을 끌어내다 · 3화, 4화, 8화, 15화
 - **jogar verde pra colher maduro** — 슬쩍 떠보아 상대의 속내를 알아내다 · 8화
 
 ## L
@@ -127,6 +134,7 @@
 
 - **mandar a real** — 솔직하게 말하다 · 13화
 - **mandar bem** — 아주 잘하다 · 4화
+- **manejo de fonte** — 정보원 관리 · 10화
 - **matar a charada** — 수수께끼를 풀다 · 9화
 - **mau pressentimento** — 불길한 예감 · 1화
 - **meter o bedelho** — 남의 일에 끼어들다 · 2화, 8화, 11화, 14화
@@ -142,6 +150,7 @@
 - **não tem erro** — 틀림없다, 확실하다 · 7화
 - **né** — 그렇지? (não é의 축약) · 9화
 - **nem que a vaca tussa** — 절대로 안 된다(아무리 해도) · 2화, 15화
+- **nome de código** — 암호명 · 10화
 
 ## O
 
@@ -157,14 +166,18 @@
 - **pano de fundo** — (사건의) 배경 · 15화
 - **passar a limpo** — 정리해 다시 쓰다, 사실을 정리하다 · 3화
 - **passar batido** — 눈에 띄지 않고 지나가다 · 9화
+- **passar o pente-fino** — 샅샅이 훑어보다 · 3화
 - **passar um pente-fino** — 샅샅이 훑다(가는 빗으로 빗다) · 3화
+- **passe de relance** — 브러시 패스, 스치며 물건을 넘기는 기법 · 9화
 - **pé no chão** — 현실적으로, 침착하게 · 1화
 - **pé-frio** — 가는 곳마다 운이 나쁜 사람 · 12화, 14화
 - **pegar no pulo** — 현장에서 딱 잡다 · 4화, 15화
 - **pelo andar da carruagem** — 되어 가는 꼴로 보아 · 3화
 - **pelo sim, pelo não** — 만약을 대비해서 · 7화
+- **pisar em falso** — 헛발을 디디다 · 4화
 - **pisar em ovos** — 조심조심 말하다(달걀 위를 걷다) · 2화, 4화, 8화, 13화
 - **pisar na bola** — 실수하다, 기대를 저버리다 · 9화, 11화, 15화
+- **ponto de controle** — 검문 지점, 대조 지점 · 8화
 - **pôr a mão na massa** — 직접 팔 걷고 나서다 · 15화
 - **pôr a mão no fogo por alguém** — 누군가를 전적으로 보증하다 · 5화
 - **pôr as barbas de molho** — 조심하며 대비하다 · 6화
@@ -183,13 +196,16 @@
 - **quebrar a cabeça** — 골머리를 앓다 · 14화
 - **quebrar o galho** — 급한 문제를 임시로 해결해 주다, 도와주다 · 11화
 - **quebrar o gelo** — 서먹한 분위기를 풀다 · 6화
+- **queimar a corrente** — 연쇄를 노출시켜 못 쓰게 만들다 · 12화
 
 ## S
 
 - **sair da toca** — 숨어 있다가 모습을 드러내다 · 6화
 - **sair pela culatra** — 역효과가 나다 · 5화, 15화
 - **seguir à risca** — 규칙을 한 치도 어기지 않고 그대로 따르다 · 6화
+- **seguir o dinheiro** — 돈의 흐름을 쫓다 · 8화
 - **segurar a onda** — 참고 버티다, 진정하다 · 2화
+- **sem deixar rastro** — 흔적을 남기지 않고 · 4화
 - **sem papas na língua** — 거침없이, 솔직하게 · 11화, 15화
 - **sem pé nem cabeça** — 앞뒤가 안 맞는, 말도 안 되는 · 6화, 8화, 10화, 14화
 - **sem pressa** — 서두르지 않고 · 2화

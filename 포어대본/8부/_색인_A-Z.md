@@ -1,4 +1,4 @@
-# 8부 A–Z 색인 (핵심 표현 180개)
+# 8부 A–Z 색인 (핵심 표현 187개)
 
 
 ## A
@@ -23,11 +23,13 @@
 - **beneficiário final** — 최종 수익자 · 3화, 5화
 - **bica** — (포르투갈식) 리스본의 에스프레소 커피 · 3화, 8화
 - **botar as cartas na mesa** — 패를 다 까고 말하다 · 15화
+- **brush pass** — 스치듯 전달(붐비는 곳에서 몸이 스치는 순간 물건을 건네는 방법) · 13화
 - **bué** — (앙골라 구어) 많이, 엄청 · 1화, 4화
 
 ## C
 
 - **cada macaco no seu galho** — 각자 자기 몫을 하라 · 14화
+- **cadeia de custódia** — 증거 보관 기록(증거가 누구 손을 거쳤는지 이어 적은 이력) · 10화
 - **caí na real** — (cair na real)  현실을 깨닫다 · 8화
 - **cair a ficha** — (뒤늦게) 깨닫다, 감이 오다 · 4화, 13화
 - **cair do céu** — 하늘에서 떨어지듯 뜻밖에 생기다 · 10화
@@ -37,9 +39,11 @@
 - **caixa morta** — 데드드롭(직접 접촉 없이 물건을 주고받는 은닉 장소) · 6화
 - **carta marcada** — 짜고 치는 일, 이미 정해진 결과 · 11화, 12화
 - **cartão SIM** — 유심 카드(통신 가입자 식별 카드) · 9화
+- **casa segura** — 안가(은신처로 운용하는 집) · 12화
 - **chapa** — 모잠비크의 소형 승합 대중교통(미니버스) · 6화
 - **chover no molhado** — 이미 아는 말을 괜히 되풀이하다 · 3화
 - **cobertura** — (첩보) 위장 신분, 커버 · 1화
+- **código de acesso** — (등기 증명서의) 접속 코드, 온라인으로 진위를 조회하는 번호 · 5화
 - **com todas as letras** — 분명하고 명시적으로 · 12화
 - **como manda o figurino** — 격식·규정대로 · 13화
 - **conta-clientes** — 법무법인이 고객 돈을 맡아 두는 예치 계좌 · 8화
@@ -70,7 +74,6 @@
 - **deixar na mão** — 곤경에 버려두다, 배신하다 · 13화
 - **deixar pra lá** — 그냥 넘어가다, 신경 쓰지 않다 · 10화
 - **despachante aduaneiro** — 통관 대행인 · 6화
-- **detecção de vigilância** — 감시탐지(누가 나를 따라오는지 확인하는 일) · 4화
 - **deu com a língua nos dentes** — (dar)  비밀을 입 밖에 내다 · 8화
 - **disco riscado** — 고장 난 레코드처럼 같은 말을 반복하는 것 · 12화
 - **dono da bola** — 판을 쥔 사람(주도권을 가진 사람) · 15화
@@ -148,10 +151,11 @@
 - **matapa** — 카사바 잎과 땅콩·코코넛 밀크로 만드는 모잠비크 요리 · 6화, 9화
 - **meia-verdade** — 반쪽 진실, 일부만 사실인 말 · 14화
 - **meta o bedelho** — (meter o bedelho)  남의 일에 참견하다 · 7화
-- **metadados** — 메타데이터(통화·메시지의 시간, 위치, 상대 같은 부가 기록) · 9화
+- **metadados** — 메타데이터(통화·메시지의 시간, 위치, 상대 같은 부가 기록) · 9화, 11화
 - **meter a mão na massa** — 직접 팔 걷고 일에 뛰어들다 · 3화
 - **meter o bedelho** — 남의 일에 참견하다 · 2화, 4화
 - **mexer em vespeiro** — 말벌집을 건드리다(위험한 일을 건드리다) · 6화
+- **motivação** — 동기(정보원이 말하는 이유: 돈·두려움·복수·죄책감·이상) · 7화
 
 ## N
 
@@ -178,15 +182,16 @@
 - **pá** — (포르투갈어권 구어) 이봐, 야, 자…(친근한 호칭·감탄) · 6화
 - **pagar o pato** — 남의 잘못을 대신 뒤집어쓰다 · 8화, 11화
 - **pé-frio** — 재수 없는 사람, 응원하면 팀이 지게 만드는 사람 · 4화, 7화
+- **pegada digital** — 디지털 발자국(온라인과 기기에 남는 흔적) · 11화
 - **pegar no pulo** — 현행범으로 잡다, 딱 걸리다 · 14화
 - **pelo sim, pelo não** — 혹시 모르니, 만일을 위해 · 8화, 10화
 - **pequeno-almoço** — 아침 식사(포르투갈어, 브라질은 "café da manhã") · 5화
 - **perder o fio à meada** — 이야기의 맥락을 놓치다 · 6화
 - **pisando em ovos** — (pisar em ovos)  조심조심 행동하다 · 9화
 - **pisar em ovos** — 매우 조심스럽게 행동하다 · 1화, 11화, 13화
+- **plano de saída** — 탈출 계획 · 12화
 - **pois** — 그렇죠, 맞아요(포르투갈 구어의 맞장구) · 5화
 - **ponto cego** — 사각지대 · 2화
-- **ponto de estrangulamento** — 병목 지점(미행자가 지나갈 수밖에 없는 좁은 길목) · 4화
 - **ponto de verificação** — 확인 지점, 체크포인트 · 3화
 - **ponto fraco** — 약점 · 12화
 - **pôr a mão no fogo** — 보증하다, 장담하다(직역: 불에 손을 넣다) · 11화
@@ -195,6 +200,7 @@
 - **por baixo do pano** — 뒷거래로, 몰래 · 3화
 - **por um fio** — 간신히, 위태롭게 · 8화
 - **pôs a mão no fogo por** — (pôr)  ~를 두고 장담하다, 보증하다 · 8화
+- **posse contínua** — 연속 점유(증거가 소지자 몸에서 떨어지지 않았음) · 10화
 - **proteger a fonte** — 취재원을 보호하다 · 9화
 - **pulga atrás da orelha** — (ficar com a)  수상쩍어 마음에 걸리다 · 7화
 - **puxar assunto** — 말문을 트다, 대화를 시작하다 · 15화
@@ -208,7 +214,6 @@
 
 ## R
 
-- **rota de detecção de vigilância** — 감시탐지 경로(미행 여부를 확인하려고 짜는 이동 경로) · 7화
 - **rota de verificação** — (첩보) 감시탐지 경로, 미행 확인용 이동 경로 · 2화
 
 ## S
@@ -222,7 +227,9 @@
 - **sem papas na língua** — 거침없이 직설적으로 · 2화, 9화
 - **sem pé nem cabeça** — 앞뒤가 안 맞는, 말도 안 되는 · 8화, 10화
 - **sem rodeios** — 돌려 말하지 않고 · 11화, 12화
+- **sinal combinado** — 사전에 약속한 신호(만나지 않고 뜻을 전하는 표식) · 4화
 - **sinal de chamada** — 물건이 놓였음을 알리는 신호 · 6화
+- **sinal negativo** — 부정 신호(경고가 없다는 사실 자체가 전하는 메시지) · 4화
 - **sobrefaturamento** — 송장 금액 부풀리기(무역을 이용한 자금세탁 수법) · 6화
 - **sociedade de fachada** — 위장 회사, 페이퍼 컴퍼니 · 5화
 
