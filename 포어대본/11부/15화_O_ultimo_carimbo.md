@@ -309,108 +309,133 @@
 092. KAIO: Dona Iracema, eu agradeço de coração. A senhora guardou o mapa e a hora em que ele foi roubado. Hoje a hora virou prova, e a senhora virou a testemunha mais importante desta história. Eu prometo cuidar do seu papel até o último dia.
      카이우: 이라세마 할머니, 진심으로 감사드립니다. 할머니는 지도와 그것이 도난당한 시간을 보관하셨습니다. 오늘 그 시간이 증거가 되었고 할머니는 이 이야기에서 가장 중요한 증인이 되셨습니다. 마지막 날까지 할머니의 종이를 돌보겠다고 약속드립니다.
 
-### 장면 8 — 브라질리아, 연방법원 로비와 기자회견장, 수요일 16시 (공개와 켈러의 화상 진술)
-093. MARLENE: Boa tarde a todos. Eu sou a procuradora Marlene Quintão, e antes de passar a palavra aos meus colegas, quero ler uma frase curta: "Hoje foram suspensos os efeitos de uma licença de quarenta e dois mil hectares, obtida mediante documentos falsificados e pressão sobre servidores públicos".
+### 장면 8 — 브라질리아, ABIN 청장실 앞 복도, 수요일 12시 30분 (청장의 뒤늦은 말과 아우바루 소식)
+093. OSMAR: Mendonça, um minuto. Eu acabei de receber a notícia de que a Polícia Federal cumpriu um mandado na casa do senhor Menezes, em Manaus, sem nenhum incidente. Ele foi levado para prestar depoimento, acompanhado de três advogados, e o rosto dele estava calmo, segundo me disseram.
+     오스마르: 멘돈사, 잠깐. 방금 연방경찰이 마나우스의 메네자스 씨 집에서 아무 사고 없이 영장을 집행했다는 소식을 받았네. 변호사 세 명과 함께 진술하러 연행됐고 얼굴은 평온했다고 하더군.
+
+094. KAIO: Calmo, diretor? Isso me parece mais um aviso do que um alívio. Um homem que perde o mapa e continua calmo costuma ter outro mapa guardado numa gaveta que a gente ainda não abriu. O senhor concorda, ou eu estou vendo fantasma?
+     카이우: 평온했다고요, 청장님? 안심보다는 경고처럼 들립니다. 지도를 잃고도 평온한 사람은 우리가 아직 열지 않은 서랍에 다른 지도를 갖고 있는 경우가 많습니다. 동의하십니까, 아니면 제가 유령을 보는 겁니까?
+
+095. OSMAR: Eu concordo, e foi por isso que eu vim até aqui, em vez de mandar um memorando. Mendonça, eu errei esta manhã. Eu tentei proteger a instituição fugindo da briga, e a instituição só se protege quando entra nela. Eu não costumo dar o braço a torcer, mas aqui estou.
+     오스마르: 동의하네, 그래서 메모를 보내지 않고 직접 왔네. 멘돈사, 오늘 아침 내가 틀렸네. 싸움에서 도망쳐 기관을 지키려 했는데 기관은 싸움에 들어갈 때만 스스로를 지키네. 나는 잘 인정하지 않는 사람이지만 이렇게 와 있네.
+
+096. KAIO: Diretor, eu agradeço a coragem de dizer isso na frente do corredor inteiro. Eu não quero um pedido de desculpas, eu quero apoio para o que vem depois, porque a defesa do Menezes vai atacar a gravação, a cadeia de custódia e o meu nome em todos os jornais.
+     카이우: 청장님, 복도 전체 앞에서 그렇게 말씀하는 용기에 감사드립니다. 사과를 원하는 게 아니라 다음에 오는 일에 대한 지원을 원합니다, 메네자스 측 변호인단이 녹음, 증거 보관 기록, 제 이름을 모든 신문에서 공격할 테니까요.
+
+097. OSMAR: Terá o meu apoio por escrito, com a minha assinatura, que eu mesmo vou levar ao Judiciário hoje à tarde. E mais: estou autorizando a criação de uma força-tarefa, comandada pela Helena, para investigar a ponta externa que o senhor mencionou ontem à noite no relatório.
+     오스마르: 내 서명이 담긴 서면 지원을 받을 것이고 오늘 오후에 내가 직접 사법부에 가져가겠네. 그리고 어제 밤 보고서에서 자네가 언급한 대외 연결 고리를 조사하도록 엘레나가 지휘하는 태스크포스 창설을 승인하네.
+
+098. KAIO: A ponta externa? Eu mencionei só o selo em inglês de Genebra, diretor, e ainda nem sabemos o que ele significa. O senhor já tem alguma informação que a gente não tem, ou isso é só a sua intuição de velho funcionário?
+     카이우: 대외 연결 고리요? 저는 제네바의 영어 인장만 언급했고 그게 무슨 뜻인지도 아직 모릅니다. 저희가 모르는 정보를 이미 가지고 계십니까, 아니면 노련한 공무원의 직감입니까?
+
+099. OSMAR: É intuição, Mendonça, e uma conversa telefônica que eu tive ontem com um colega de outro serviço, num outro país, que me perguntou, sem que eu tocasse no assunto, se o Brasil tinha visto a bússola. Eu não respondi, e ele desligou. Vale a pena pensar nisso.
+     오스마르: 직감이고 어제 다른 나라 다른 기관의 동료와 나눈 통화 때문이네, 내가 그 얘기를 꺼내지 않았는데도 브라질이 나침반을 봤느냐고 묻더군. 나는 답하지 않았고 그는 끊었네. 생각해 볼 만한 일이야.
+
+100. KAIO: Vou pensar, diretor, e vou levar essa informação à Helena ainda hoje. Obrigado por ter dito. Pode ser que a bússola seja a pista que a gente procura, e que aponte pra algum lugar bem além do Amazonas.
+     카이우: 생각해 보겠습니다, 청장님, 오늘 중으로 엘레나 반장님께 전하겠습니다. 말씀해 주셔서 감사합니다. 그 나침반이 우리가 찾는 단서이고 아마존 훨씬 너머 어딘가를 가리킬 수도 있겠네요.
+
+### 장면 9 — 브라질리아, 연방법원 로비와 기자회견장, 수요일 16시 (공개와 켈러의 화상 진술)
+101. MARLENE: Boa tarde a todos. Eu sou a procuradora Marlene Quintão, e antes de passar a palavra aos meus colegas, quero ler uma frase curta: "Hoje foram suspensos os efeitos de uma licença de quarenta e dois mil hectares, obtida mediante documentos falsificados e pressão sobre servidores públicos".
      마를레니: 안녕하십니까. 검사 마를레니 킨탕입니다. 동료들에게 말을 넘기기 전에 짧은 문장 하나를 읽겠습니다. "오늘 위조 서류와 공무원에 대한 압력으로 얻은 4만 2천 헥타르 허가서의 효력이 정지되었습니다."
 
-094. KELLER: [em inglês] Bom dia de Genebra. Meu nome é Matthias Keller, e falo de forma voluntária, com uma escolta da polícia suíça por perto. Administrei uma holding em Zug ligada à rede Terra Nova, e decidi cooperar plenamente com as autoridades brasileiras.
+102. KELLER: [em inglês] Bom dia de Genebra. Meu nome é Matthias Keller, e falo de forma voluntária, com uma escolta da polícia suíça por perto. Administrei uma holding em Zug ligada à rede Terra Nova, e decidi cooperar plenamente com as autoridades brasileiras.
      켈러: [영어] 제네바에서 좋은 아침입니다. 마티아스 켈러이며 인근에 스위스 경찰 호위를 두고 자발적으로 말씀드립니다. 저는 테라 노바 네트워크와 연결된 추크 지주회사를 관리했고 브라질 당국에 전적으로 협조하기로 결정했습니다.
 
-095. JORNALISTA: Doutor Keller, uma pergunta em português, se o senhor me permite. O senhor teme represálias, e por que o senhor decidiu falar só agora, depois de seis anos de silêncio, quando já havia no mínimo uma morte ligada a essa rede?
+103. JORNALISTA: Doutor Keller, uma pergunta em português, se o senhor me permite. O senhor teme represálias, e por que o senhor decidiu falar só agora, depois de seis anos de silêncio, quando já havia no mínimo uma morte ligada a essa rede?
      기자: 켈러 박사님, 허락하신다면 포르투갈어로 질문드리겠습니다. 보복이 두려우십니까, 그리고 6년의 침묵 뒤 이 조직과 연결된 죽음이 적어도 하나 있었는데 왜 이제야 말씀하기로 하셨습니까?
 
-096. KELLER: Temo, sim, e não tenho vergonha de dizer. Falo agora porque a consciência é uma credora paciente, mas implacável. Um servidor público morreu, e eu poderia ter feito alguma coisa antes. Se há dívida, prefiro pagá-la em voz alta.
+104. KELLER: Temo, sim, e não tenho vergonha de dizer. Falo agora porque a consciência é uma credora paciente, mas implacável. Um servidor público morreu, e eu poderia ter feito alguma coisa antes. Se há dívida, prefiro pagá-la em voz alta.
      켈러: 두렵습니다, 그렇다고 말하는 게 부끄럽지 않습니다. 양심은 인내심 있지만 가차 없는 채권자라서 지금 말합니다. 공무원 한 명이 죽었고 저는 그 전에 뭔가 할 수 있었습니다. 빚이 있다면 큰 소리로 갚고 싶습니다.
 
-097. JORNALISTA: Senhor Mendonça, o senhor é o agente que conduziu esta investigação. Houve uma proposta de acordo, segundo fontes da própria ABIN. O senhor pode confirmar? E por que o senhor recusou?
+105. JORNALISTA: Senhor Mendonça, o senhor é o agente que conduziu esta investigação. Houve uma proposta de acordo, segundo fontes da própria ABIN. O senhor pode confirmar? E por que o senhor recusou?
      기자: 멘돈사 씨, 이 수사를 이끈 요원이시죠. ABIN 내부 소식통에 따르면 합의 제안이 있었습니다. 확인해 주실 수 있습니까? 그리고 왜 거절하셨습니까?
 
-098. KAIO: Eu confirmo, sim. Houve uma proposta de acordo, feita por escrito e oralmente por pessoas diferentes, e a resposta foi não. Eu recusei porque o acordo trocava a verdade por conveniência, e porque a conveniência nunca tem rosto, mas a verdade tem muitos.
+106. KAIO: Eu confirmo, sim. Houve uma proposta de acordo, feita por escrito e oralmente por pessoas diferentes, e a resposta foi não. Eu recusei porque o acordo trocava a verdade por conveniência, e porque a conveniência nunca tem rosto, mas a verdade tem muitos.
      카이우: 확인합니다. 서로 다른 사람들이 서면과 구두로 합의 제안을 했고 답은 아니오였습니다. 거절한 이유는 그 합의가 진실을 편의와 맞바꾸는 것이었고 편의에는 얼굴이 없지만 진실에는 여러 얼굴이 있기 때문입니다.
 
-099. JORNALISTA: Mas o senhor não teme que isso termine com a sua carreira? O senhor está dando a cara a tapa diante de um aparato muito poderoso, e a instituição, até onde sabemos, não o apoia oficialmente.
+107. JORNALISTA: Mas o senhor não teme que isso termine com a sua carreira? O senhor está dando a cara a tapa diante de um aparato muito poderoso, e a instituição, até onde sabemos, não o apoia oficialmente.
      기자: 그래도 이게 경력의 끝이 될까 두렵지 않으십니까? 아주 강력한 조직 앞에서 위험을 무릅쓰고 계시고 우리가 아는 한 기관은 공식적으로 지지하지 않습니다.
 
-100. KAIO: Eu tenho medo, como qualquer pessoa. Mas há uma diferença entre o medo que paralisa e o medo que informa. O meu me informa que, se eu ficar em cima do muro agora, vou passar o resto da vida tentando explicar por que eu não desci.
+108. KAIO: Eu tenho medo, como qualquer pessoa. Mas há uma diferença entre o medo que paralisa e o medo que informa. O meu me informa que, se eu ficar em cima do muro agora, vou passar o resto da vida tentando explicar por que eu não desci.
      카이우: 누구나처럼 두렵습니다. 하지만 마비시키는 두려움과 알려 주는 두려움은 다릅니다. 제 두려움은 제가 지금 담벼락 위에 있으면 평생 왜 내려오지 않았는지 설명하려 애쓰게 될 거라고 알려 줍니다.
 
-101. MARLENE: Quero acrescentar, para o registro, que o agente Mendonça agiu dentro da lei, com autorização verbal da sua chefia imediata, e que todas as provas obedeceram à cadeia de custódia. Se alguém questionar, o Judiciário responderá nos autos, e não pelas colunas de jornal.
+109. MARLENE: Quero acrescentar, para o registro, que o agente Mendonça agiu dentro da lei, com autorização verbal da sua chefia imediata, e que todas as provas obedeceram à cadeia de custódia. Se alguém questionar, o Judiciário responderá nos autos, e não pelas colunas de jornal.
      마를레니: 기록을 위해 덧붙입니다, 멘돈사 요원은 직속 상관의 구두 승인을 받아 법의 테두리 안에서 행동했고 모든 증거는 증거 보관 기록을 따랐습니다. 누가 이의를 제기하면 사법부는 신문 칼럼이 아니라 소송 기록으로 답할 것입니다.
 
-102. JORNALISTA: Uma última pergunta, doutora. Há outras pessoas por trás do senhor Menezes? A senhora acredita que a Terra Nova é um fenômeno apenas brasileiro, ou existe uma estrutura internacional que vai além das fronteiras?
+110. JORNALISTA: Uma última pergunta, doutora. Há outras pessoas por trás do senhor Menezes? A senhora acredita que a Terra Nova é um fenômeno apenas brasileiro, ou existe uma estrutura internacional que vai além das fronteiras?
      기자: 마지막 질문입니다, 검사님. 메네자스 씨 뒤에 다른 사람들이 있습니까? 테라 노바가 브라질만의 현상이라고 보십니까, 아니면 국경을 넘는 국제 구조가 있습니까?
 
-103. MARLENE: Eu não vou especular, porque o processo ainda está no começo. O que eu posso dizer é que as provas já apontam para conexões fora do país, e que a cooperação internacional vai continuar. Cada documento novo que chegar, nós analisaremos, e informaremos à sociedade com transparência.
+111. MARLENE: Eu não vou especular, porque o processo ainda está no começo. O que eu posso dizer é que as provas já apontam para conexões fora do país, e que a cooperação internacional vai continuar. Cada documento novo que chegar, nós analisaremos, e informaremos à sociedade com transparência.
      마를레니: 소송이 아직 시작 단계라 추측하지 않겠습니다. 말씀드릴 수 있는 건 증거가 이미 국외 연결을 가리키고 국제 공조가 계속된다는 것입니다. 새 문서가 오는 대로 분석하고 투명하게 사회에 알리겠습니다.
 
-### 장면 9 — 브라질리아, 시내 술집 "Bar do Zé Mineiro", 수요일 21시 (마지막 허가서와 영어판 도장)
-104. TADEU: Gente, atenção, atenção! A cerveja sem álcool da chefe chegou, o chope do Kaio está tirando colarinho, e a minha porção de pastel de feira está vindo. Peço que, antes de comer, a gente faça um minuto de silêncio pelos meus antigos pés, que andaram dezessete horas.
+### 장면 10 — 브라질리아, 시내 술집 "Bar do Zé Mineiro", 수요일 21시 (마지막 허가서와 영어판 도장)
+112. TADEU: Gente, atenção, atenção! A cerveja sem álcool da chefe chegou, o chope do Kaio está tirando colarinho, e a minha porção de pastel de feira está vindo. Peço que, antes de comer, a gente faça um minuto de silêncio pelos meus antigos pés, que andaram dezessete horas.
      타데우: 여러분, 주목해 주세요! 반장님의 무알코올 맥주가 왔고 카이우의 생맥주는 거품이 올라오고 제 시장표 파스텔이 나오고 있어요. 먹기 전에 열일곱 시간을 걸은 제 옛 발을 위해 1분 묵념을 부탁드려요.
 
-105. HELENA: Eu aprovo o minuto de silêncio, desde que seja de verdade, e não "Tadeu fingindo que está calado". Aliás, o diretor Osmar me ligou às seis. Ele disse que o dossiê chegou às oito e meia da manhã, com dois minutos de atraso, e que ele ia perdoar por causa do resultado.
+113. HELENA: Eu aprovo o minuto de silêncio, desde que seja de verdade, e não "Tadeu fingindo que está calado". Aliás, o diretor Osmar me ligou às seis. Ele disse que o dossiê chegou às oito e meia da manhã, com dois minutos de atraso, e que ele ia perdoar por causa do resultado.
      엘레나: 묵념은 찬성이야, 진짜여야지 "침묵하는 척하는 타데우"가 아니라. 그런데 오스마르 청장이 6시에 전화했어. 자료가 아침 8시 반에 2분 늦게 도착했지만 결과를 봐서 용서한다고 했어.
 
-106. KAIO: Dois minutos de atraso foi o tempo que o Tadeu levou pra encontrar o pen drive no fundo da mochila. Mas o diretor me ligou também, e disse uma coisa que eu não esperava: "Mendonça, às vezes é necessário que alguém corte na carne da instituição pra ela não apodrecer".
+114. KAIO: Dois minutos de atraso foi o tempo que o Tadeu levou pra encontrar o pen drive no fundo da mochila. Mas o diretor me ligou também, e disse uma coisa que eu não esperava: "Mendonça, às vezes é necessário que alguém corte na carne da instituição pra ela não apodrecer".
      카이우: 2분 지각은 타데우가 배낭 바닥에서 USB를 찾는 데 걸린 시간이에요. 그런데 청장님이 저한테도 전화해서 뜻밖의 말을 했어요, "멘돈사, 때로는 기관이 썩지 않도록 누군가 기관의 살을 베어야 하네".
 
-107. HELENA: O Osmar fala bem, mas só depois que o placar está definido. Conheço bem esse tipo. Mesmo assim, ele abriu a porta pro Judiciário, e isso é mais do que muita gente teria feito. Brindemos, então, a uma instituição que tem os seus defeitos, mas aprende devagar.
+115. HELENA: O Osmar fala bem, mas só depois que o placar está definido. Conheço bem esse tipo. Mesmo assim, ele abriu a porta pro Judiciário, e isso é mais do que muita gente teria feito. Brindemos, então, a uma instituição que tem os seus defeitos, mas aprende devagar.
      엘레나: 오스마르는 말을 잘하지만 점수가 정해진 뒤에야 해. 그런 유형을 잘 알아. 그래도 사법부에 문을 열어 줬고 많은 사람이 하지 않았을 일이야. 그러니 결함은 있지만 천천히 배우는 기관을 위해 건배하자.
 
-108. TADEU: Aos defeitos e ao aprendizado lento! Também brindo ao Seu Zé Mineiro, que prometeu não cobrar a conta do chope se a gente falar baixo. Agora, chefe, me conta como foi a conversa com a dona Iracema. Eu escutei tudo na linha e fiquei de olhos molhados, oxente.
+116. TADEU: Aos defeitos e ao aprendizado lento! Também brindo ao Seu Zé Mineiro, que prometeu não cobrar a conta do chope se a gente falar baixo. Agora, chefe, me conta como foi a conversa com a dona Iracema. Eu escutei tudo na linha e fiquei de olhos molhados, oxente.
      타데우: 결함과 느린 배움을 위하여! 우리가 조용히 말하면 생맥주 값을 안 받겠다고 약속한 제 미네이루 씨를 위해서도 건배해요. 이제 형, 이라세마 할머니와의 대화가 어땠는지 말해 줘요. 전부 회선으로 듣고 눈물이 났어요, 아이고.
 
-109. KAIO: Foi simples, e por isso foi bonito. Ela disse uma frase só, em português, devagar: "O rio agora pode voltar a ser rio." Eu fiquei sem palavras. A gente passa meses atrás de documento e, no fim, quem resume a coisa toda é uma senhora de setenta anos.
+117. KAIO: Foi simples, e por isso foi bonito. Ela disse uma frase só, em português, devagar: "O rio agora pode voltar a ser rio." Eu fiquei sem palavras. A gente passa meses atrás de documento e, no fim, quem resume a coisa toda é uma senhora de setenta anos.
      카이우: 간단했고 그래서 아름다웠어. 포르투갈어로 천천히 한 문장만 하셨어, "이제 강이 다시 강이 될 수 있겠구나." 말을 잃었어. 몇 달 동안 서류를 쫓는데 끝에 전체를 요약하는 사람은 일흔 살 할머니야.
 
-110. HELENA: Kaio, eu preciso te dar uma notícia, e quero dar com calma. A doutora Marlene me mandou, há duas horas, as fotos da minuta original da licença final, a que estava na gaveta de baixo do diretor regional. Tadeu, abre aquele arquivo no seu notebook.
+118. HELENA: Kaio, eu preciso te dar uma notícia, e quero dar com calma. A doutora Marlene me mandou, há duas horas, as fotos da minuta original da licença final, a que estava na gaveta de baixo do diretor regional. Tadeu, abre aquele arquivo no seu notebook.
      엘레나: 카이우, 소식 하나를 전해야 하는데 차분히 말하고 싶어. 마를레니 검사님이 두 시간 전에 지역 본부장 아래 서랍에 있던 최종 허가서 초안 원본 사진을 보냈어. 타데우, 노트북에서 그 파일을 열어.
 
-111. TADEU: Aberto, chefa. Foi a primeira vez que a gente vê as duas versões com a luz certa, em alta resolução, sem a sombra da foto de ontem. Aqui a versão em português, com o selo da Terra Nova, bússola e gótico. Aqui a versão em inglês, ao lado.
+119. TADEU: Aberto, chefa. Foi a primeira vez que a gente vê as duas versões com a luz certa, em alta resolução, sem a sombra da foto de ontem. Aqui a versão em português, com o selo da Terra Nova, bússola e gótico. Aqui a versão em inglês, ao lado.
      타데우: 열었어요, 반장님. 어제 사진의 그림자 없이 올바른 빛과 고해상도로 두 버전을 처음 보는 거예요. 여기 테라 노바 인장, 나침반과 고딕체가 있는 포르투갈어판이고 옆에 영어판이에요.
 
-112. KAIO: Dá um zoom no selo da versão em inglês, Tadeu. Eu quero ver a palavra do centro, que em Genebra estava apagada, e que ontem estava só na metade. Se a foto está boa, a gente tem a resposta inteira, de uma vez só.
+120. KAIO: Dá um zoom no selo da versão em inglês, Tadeu. Eu quero ver a palavra do centro, que em Genebra estava apagada, e que ontem estava só na metade. Se a foto está boa, a gente tem a resposta inteira, de uma vez só.
      카이우: 영어판 인장을 확대해 줘, 타데우. 가운데 단어를 보고 싶어, 제네바에서는 지워져 있었고 어제는 반만 있던 거. 사진이 좋으면 한꺼번에 완전한 답을 얻을 거야.
 
-113. TADEU: Zoom feito. Pronto. M, E, R, I, D, I, A, N. A palavra é "Meridian". Está em letra maiúscula, em volta da bússola, com uma data e uma assinatura de tabelião, que parece de um cartório em outro país. É o mesmo desenho do selo da Terra Nova.
+121. TADEU: Zoom feito. Pronto. M, E, R, I, D, I, A, N. A palavra é "Meridian". Está em letra maiúscula, em volta da bússola, com uma data e uma assinatura de tabelião, que parece de um cartório em outro país. É o mesmo desenho do selo da Terra Nova.
      타데우: 확대했어요. 됐어요. M, E, R, I, D, I, A, N. 단어는 "메리디안"이에요. 나침반 둘레에 대문자로 쓰였고 날짜와 공증인 서명이 있는데 다른 나라의 공증소 같아요. 테라 노바 인장과 같은 도안이에요.
 
-114. HELENA: Olha o rodapé, Tadeu, o carimbo menor, o do tabelião. É um código de jurisdição, e a data é de quatro meses atrás. Isso quer dizer que alguém, fora do Brasil, já reconheceu esta licença, antes de ela ser assinada aqui. Eles planejaram tudo com meses de antecedência.
+122. HELENA: Olha o rodapé, Tadeu, o carimbo menor, o do tabelião. É um código de jurisdição, e a data é de quatro meses atrás. Isso quer dizer que alguém, fora do Brasil, já reconheceu esta licença, antes de ela ser assinada aqui. Eles planejaram tudo com meses de antecedência.
      엘레나: 아래쪽을 봐, 타데우, 더 작은 공증인 도장 말이야. 관할 코드이고 날짜는 4개월 전이야. 브라질 밖의 누군가가 이 허가서가 여기서 서명되기도 전에 이미 인정했다는 뜻이야. 몇 달 전부터 모든 걸 계획했어.
 
-115. KAIO: Então a Terra Nova não era o fim da linha, era só uma filial. Chefa, eu me lembro do que a senhora disse na terça de manhã: que o selo contaria uma história maior do que Manaus, do que o Brasil, do que o Álvaro. A senhora estava certa.
+123. KAIO: Então a Terra Nova não era o fim da linha, era só uma filial. Chefa, eu me lembro do que a senhora disse na terça de manhã: que o selo contaria uma história maior do que Manaus, do que o Brasil, do que o Álvaro. A senhora estava certa.
      카이우: 그러니까 테라 노바는 종착점이 아니라 지점에 불과했군요. 반장님, 화요일 아침에 반장님이 하신 말이 기억나요, 인장이 마나우스보다, 브라질보다, 아우바루보다 더 큰 이야기를 들려줄 거라고요. 반장님이 맞았어요.
 
-116. HELENA: Eu odeio estar certa nessas horas, Kaio. E, olha, preciso te dizer, em voz baixa, para que só os três ouçam: em outra língua, num outro continente, alguém carimbou o mesmo selo: MERIDIAN. O que a gente derrubou hoje foi o braço brasileiro de uma coisa que nem sabemos o tamanho.
+124. HELENA: Eu odeio estar certa nessas horas, Kaio. E, olha, preciso te dizer, em voz baixa, para que só os três ouçam: em outra língua, num outro continente, alguém carimbou o mesmo selo: MERIDIAN. O que a gente derrubou hoje foi o braço brasileiro de uma coisa que nem sabemos o tamanho.
      엘레나: 이럴 때 맞는 게 싫어, 카이우. 그리고 세 사람만 들리도록 낮은 목소리로 말해야겠어, 다른 언어로, 다른 대륙에서, 누군가 같은 인장에 도장을 찍었어, MERIDIAN. 오늘 우리가 무너뜨린 건 크기도 모르는 어떤 것의 브라질 지부였어.
 
-117. TADEU: Meridian. É um nome bonito pra uma coisa tão feia. Chefa, eu posso começar a rastrear já amanhã. Eu tenho o código do tabelião, a data, e o formato do selo, e eu aposto que existe outro cofre em outra Genebra, esperando alguém abrir.
+125. TADEU: Meridian. É um nome bonito pra uma coisa tão feia. Chefa, eu posso começar a rastrear já amanhã. Eu tenho o código do tabelião, a data, e o formato do selo, e eu aposto que existe outro cofre em outra Genebra, esperando alguém abrir.
      타데우: 메리디안. 이렇게 추한 것에 어울리는 아름다운 이름이네요. 반장님, 당장 내일부터 추적을 시작할 수 있어요. 공증인 코드, 날짜, 인장 형식이 있고 다른 제네바에 열어 줄 사람을 기다리는 또 다른 금고가 있을 거라고 장담해요.
 
-118. KAIO: Então a gente vai atrás. Mas hoje não, Tadeu. Hoje eu quero fechar com chave de ouro: cerveja, pastel, e um telefonema pra minha mãe, que deve estar rezando o terço no sofá, esperando eu dizer que comi. Chefa, a senhora aguenta me ver chorar?
+126. KAIO: Então a gente vai atrás. Mas hoje não, Tadeu. Hoje eu quero fechar com chave de ouro: cerveja, pastel, e um telefonema pra minha mãe, que deve estar rezando o terço no sofá, esperando eu dizer que comi. Chefa, a senhora aguenta me ver chorar?
      카이우: 그럼 쫓아가자. 하지만 오늘은 아니야, 타데우. 오늘은 맥주, 파스텔, 그리고 소파에서 묵주기도를 하며 내가 먹었다고 말해 주길 기다리실 엄마에게 전화로 멋지게 마무리하고 싶어. 반장님, 제가 우는 걸 보셔도 괜찮으세요?
 
-119. HELENA: Eu aguento, e eu mesma estou segurando a onda com a ponta dos dedos. Faz a ligação, e depois a gente vê o que o futuro nos reserva. Mas, Kaio, uma última coisa antes que você ligue. Eu fico orgulhosa de ter você na minha equipe.
+127. HELENA: Eu aguento, e eu mesma estou segurando a onda com a ponta dos dedos. Faz a ligação, e depois a gente vê o que o futuro nos reserva. Mas, Kaio, uma última coisa antes que você ligue. Eu fico orgulhosa de ter você na minha equipe.
      엘레나: 견딜 수 있어, 나도 손끝으로 간신히 버티고 있어. 전화해, 그 뒤에 미래가 우리에게 뭘 마련했는지 보자. 하지만 카이우, 전화하기 전에 마지막으로, 너를 우리 팀에 둔 게 자랑스러워.
 
-120. KAIO: Obrigado, chefa. A senhora me ensinou que heroísmo não tem cadeia de custódia, mas a gente fez a coisa certa com todos os papéis em ordem, e eu acho que isso é mais bonito. Agora, vou ligar. Alô, mãe? É o seu filho, e eu comi.
+128. KAIO: Obrigado, chefa. A senhora me ensinou que heroísmo não tem cadeia de custódia, mas a gente fez a coisa certa com todos os papéis em ordem, e eu acho que isso é mais bonito. Agora, vou ligar. Alô, mãe? É o seu filho, e eu comi.
      카이우: 감사합니다, 반장님. 영웅심에는 증거 보관 기록이 없다고 가르쳐 주셨지만 우리는 모든 서류를 순서대로 갖추고 옳은 일을 했고 그게 더 아름답다고 생각해요. 이제 전화할게요. 여보세요, 엄마? 아들이에요, 밥 먹었어요.
 
-121. NEIDE: Graças a Deus, meu filho! Eu estava com o terço na mão, e já ia pro sétimo mistério. Vi o noticiário, e quase não acreditei, mas vi você passando atrás da doutora, de óculos escuros, igualzinho a você disse. Eu chorei na frente da vizinha inteira!
+129. NEIDE: Graças a Deus, meu filho! Eu estava com o terço na mão, e já ia pro sétimo mistério. Vi o noticiário, e quase não acreditei, mas vi você passando atrás da doutora, de óculos escuros, igualzinho a você disse. Eu chorei na frente da vizinha inteira!
      네이지: 하느님 감사합니다, 얘야! 손에 묵주를 쥐고 있었고 벌써 일곱 번째 신비로 가던 참이었어. 뉴스를 봤는데 믿기 어려웠지만 네 말대로 선글라스를 쓴 네가 검사님 뒤로 지나가는 걸 봤어. 이웃 전체 앞에서 울었단다!
 
-122. KAIO: Ai, mãe, eu estou rindo e chorando junto. A senhora viu direitinho. No domingo eu levo a Luíza, o Ícaro, a dona Zuleide, e eu vou comer três pratos de feijoada, pra compensar essa semana inteira de mortadela e pastel.
+130. KAIO: Ai, mãe, eu estou rindo e chorando junto. A senhora viu direitinho. No domingo eu levo a Luíza, o Ícaro, a dona Zuleide, e eu vou comer três pratos de feijoada, pra compensar essa semana inteira de mortadela e pastel.
      카이우: 아이고, 엄마, 웃으면서 울고 있어요. 정확히 보셨네요. 일요일에 루이자, 이카루, 줄레이지 부인을 모시고 가서 이번 한 주 모르타델라와 파스텔을 보상하려고 페이조아다 세 접시를 먹을 거예요.
 
-123. HELENA: Boa noite, Dona Neide, aqui é a Helena, a chefe do seu filho. A senhora pode se orgulhar, porque ele fez, nesta semana, algo que muita gente grande não faria em dez anos. E o tempero da feijoada dele, imagino, vem da sua casa.
+131. HELENA: Boa noite, Dona Neide, aqui é a Helena, a chefe do seu filho. A senhora pode se orgulhar, porque ele fez, nesta semana, algo que muita gente grande não faria em dez anos. E o tempero da feijoada dele, imagino, vem da sua casa.
      엘레나: 안녕하세요, 네이지 부인, 아드님의 상사 엘레나입니다. 이번 주에 아드님은 많은 높은 사람들이 10년 동안 못 했을 일을 했으니 자랑스러워하셔도 됩니다. 그리고 아드님 페이조아다의 양념은 어머님 댁에서 온 것일 겁니다.
 
-124. NEIDE: Ai, que moça educada! Eu rezo todo dia por vocês. Dona Helena, a senhora está comendo direito? Porque o meu filho me disse que a senhora trabalha demais. Na minha casa, domingo, tem lugar pra todo mundo, inclusive pra esse rapaz que estou ouvindo rindo ao fundo.
+132. NEIDE: Ai, que moça educada! Eu rezo todo dia por vocês. Dona Helena, a senhora está comendo direito? Porque o meu filho me disse que a senhora trabalha demais. Na minha casa, domingo, tem lugar pra todo mundo, inclusive pra esse rapaz que estou ouvindo rindo ao fundo.
      네이지: 어머, 예의 바른 분이네! 매일 여러분을 위해 기도해요. 엘레나 씨, 제대로 드시고 계세요? 아들 말이 일을 너무 많이 하신다더군요. 우리 집엔 일요일에 모두 앉을 자리가 있어요, 뒤에서 웃는 소리가 들리는 저 청년도 포함해서요.
 
-125. TADEU: Dona Neide, é o Tadeu! A senhora acendeu a vela pra mim, e olha, deu certo. Domingo eu levo um bolo de rolo de Pernambuco, e a gente faz uma troca justa: o seu feijão e a minha sobremesa, que é o melhor acordo diplomático do país.
+133. TADEU: Dona Neide, é o Tadeu! A senhora acendeu a vela pra mim, e olha, deu certo. Domingo eu levo um bolo de rolo de Pernambuco, e a gente faz uma troca justa: o seu feijão e a minha sobremesa, que é o melhor acordo diplomático do país.
      타데우: 네이지 부인, 타데우예요! 저를 위해 초를 켜 주셨는데 효과가 있었어요. 일요일에 페르남부쿠 볼루 지 롤루를 가져가서 공정한 교환을 해요, 부인의 콩 요리와 제 디저트, 나라에서 가장 훌륭한 외교 합의죠.
 
-126. KAIO: Mãe, a gente se fala amanhã, que agora eu vou levantar o meu chope. À verdade, à dona Iracema, à Luíza, ao Tijuca Atlético, e à minha mãe, que, sem saber, foi a melhor agente da minha vida. Bora, galera, saúde, e que amanhã a gente comece de novo.
+134. KAIO: Mãe, a gente se fala amanhã, que agora eu vou levantar o meu chope. À verdade, à dona Iracema, à Luíza, ao Tijuca Atlético, e à minha mãe, que, sem saber, foi a melhor agente da minha vida. Bora, galera, saúde, e que amanhã a gente comece de novo.
      카이우: 엄마, 내일 또 얘기해요, 이제 맥주잔을 들게요. 진실을 위하여, 이라세마 할머니를 위하여, 루이자를 위하여, 치주카 아틀레치쿠를 위하여, 그리고 모르는 채 내 인생 최고의 요원이었던 엄마를 위하여. 가자, 여러분, 건배, 내일 다시 시작하자.
 
 ## 이번 화 메모 (낭독하지 않음)
