@@ -31,8 +31,8 @@
 001. TADEU: Bom dia, Kaio. A viagem foi tranquila? Eu sei que Joanesburgo é um aeroporto que cansa só de olhar, mas agora você está em Buenos Aires, e eu mandei pelo canal seguro o pacote completo da sua nova vida. Abre o arquivo e confere comigo.
      타데우: 좋은 아침이에요, 카이우. 여행은 무난했나요? 요하네스버그 공항은 보기만 해도 지치죠. 이제 부에노스아이레스에 왔고 보안 채널로 새 삶의 전체 꾸러미를 보냈어요. 파일을 열고 같이 확인해요.
 
-002. KAIO: Aberto. Estou lendo o nome: Caio Medeiros, trinta e seis anos, consultor de logística portuária, sócio de uma microempresa em Santos. Eu mudei só uma letra do meu nome, Tadeu? Isso não é perigoso demais se alguém me chamar de Kaio no susto?
-     카이우: 열었어요. 이름이 보여요. 카이우 메데이루스, 서른여섯 살, 항만 물류 컨설턴트, 산투스 소기업 공동 대표. 제 이름에서 글자 하나만 바꿨네요, 타데우? 누가 갑자기 카이우라고 부르면 너무 위험하지 않아요?
+002. KAIO: Aberto. Estou lendo o nome: Caio Matos, trinta e seis anos, consultor de logística portuária, sócio de uma microempresa em Santos. Eu mudei só uma letra do meu nome, Tadeu? Isso não é perigoso demais se alguém me chamar de Kaio no susto?
+     카이우: 열었어요. 이름이 보여요. 카이우 마토스, 서른여섯 살, 항만 물류 컨설턴트, 산투스 소기업 공동 대표. 제 이름에서 글자 하나만 바꿨네요, 타데우? 누가 갑자기 카이우라고 부르면 너무 위험하지 않아요?
 
 003. TADEU: É de propósito: quem inventa um nome totalmente diferente demora meio segundo para reagir quando é chamado, e meio segundo é uma eternidade. Mas hoje o assunto não é o nome, é o que o Caio deixa no mundo digital, porque nome combina com tudo e o rastro é que entrega.
      타데우: 일부러 그랬어요. 완전히 다른 이름을 지어내면 불렸을 때 반 박자 늦게 반응하고 그 반 박자가 영원이거든요. 하지만 오늘 주제는 이름이 아니라 카이우가 디지털 세계에 남기는 것이에요. 이름은 뭐든 어울리지만 흔적이 정체를 불어요.
@@ -64,8 +64,8 @@
 012. KAIO: E se o Gringo, como bom desconfiado, procurar o Caio na internet? Eu vou ser um fantasma ou um homem de verdade?
      카이우: 의심 많은 그링구가 인터넷에서 카이우를 검색하면요? 유령이 될까요, 진짜 사람이 될까요?
 
-013. TADEU: Um homem de verdade, e aí entra a parte que eu mais gosto. Registrei a empresa em Santos, a "Medeiros & Lacerda Consultoria Portuária", com site, telefone fixo que toca de verdade e CNPJ ativo há quatro anos. É uma empresa que a Agência mantém dormindo, com contadora de verdade e imposto em dia.
-     타데우: 진짜 사람이 돼요. 제가 제일 좋아하는 부분이에요. 산투스에 "메데이루스 & 라세르다 항만 컨설팅"을 등록했고 홈페이지, 실제로 울리는 유선 전화, 4년째 활성인 사업자 번호가 있어요. 정보국이 잠재워 둔 회사고 진짜 회계사와 납세 기록도 있어요.
+013. TADEU: Um homem de verdade, e aí entra a parte que eu mais gosto. Registrei a empresa em Santos, a "Matos & Lacerda Consultoria Portuária", com site, telefone fixo que toca de verdade e CNPJ ativo há quatro anos. É uma empresa que a Agência mantém dormindo, com contadora de verdade e imposto em dia.
+     타데우: 진짜 사람이 돼요. 제가 제일 좋아하는 부분이에요. 산투스에 "마토스 & 라세르다 항만 컨설팅"을 등록했고 홈페이지, 실제로 울리는 유선 전화, 4년째 활성인 사업자 번호가 있어요. 정보국이 잠재워 둔 회사고 진짜 회계사와 납세 기록도 있어요.
 
 014. KAIO: Então a conta de e-mail nova aponta pro site, o site aponta pra Santos e o telefone fixo toca de verdade. Tudo bate sem eu inventar nada.
      카이우: 그러니까 새 이메일은 사이트를 가리키고 사이트는 산투스를 가리키고 유선 전화는 진짜로 울리죠. 제가 지어내지 않아도 다 맞아떨어지네요.
@@ -74,8 +74,8 @@
      타데우: 맞아요. 그리고 그링구의 바에 우연히 가는 게 아니에요. 호텔 주인 마르셀루 씨가 "브라질 경기를 틀어 주고 스테이크가 맛있는 곳"을 추천했어요. 그는 우리 친구고 이미 말을 맞춰 놨어요. 두 버전이 일치해요.
 
 ### 장면 2 — 부에노스아이레스, 호텔 방, 오전 (엘레나가 기기를 점검하며 남은 흔적을 찾아낸다)
-016. HELENA: Bom dia, Kaio, ou melhor, Caio. A partir deste momento, eu só falo com o Caio Medeiros. Passa o aparelho novo pra mim, que eu vou fazer a inspeção de rastros igual a gente treinou na Escola, lembra?
-     엘레나: 좋은 아침이에요, 카이우, 아니 카이우 메데이루스. 지금부터 나는 카이우 메데이루스하고만 말해요. 새 기기를 줘요, 학교에서 훈련한 대로 흔적 점검을 할 거예요, 기억하죠?
+016. HELENA: Bom dia, Kaio, ou melhor, Caio. A partir deste momento, eu só falo com o Caio Matos. Passa o aparelho novo pra mim, que eu vou fazer a inspeção de rastros igual a gente treinou na Escola, lembra?
+     엘레나: 좋은 아침이에요, 카이우, 아니 카이우 마토스. 지금부터 나는 카이우 마토스하고만 말해요. 새 기기를 줘요, 학교에서 훈련한 대로 흔적 점검을 할 거예요, 기억하죠?
 
 017. KAIO: Estou pronto, chefa. Quer dizer, senhora Helena, que é como o Caio trataria uma cliente. Aqui está o aparelho, desbloqueado.
      카이우: 준비됐어요, 팀장님. 아니, 엘레나 부인이라고 해야겠죠, 카이우가 고객을 부르는 방식으로요. 기기 여기 있어요, 잠금은 풀었어요.
@@ -93,7 +93,7 @@
      카이우: 알겠습니다. 클라우드, 휴지통, 메타데이터, 세 서랍이네요. 세 번째 확인은 뭐예요, 벌써 긴장돼요.
 
 022. HELENA: Os contatos. Tem um número salvo como "Mãe". O Tadeu deixou ali um redirecionamento: se a dona Neide ligar pro seu número de verdade, a chamada cai neste aparelho, sem que o número dela fique registrado em nenhum servidor daqui. Pra quem olhar, a mãe do Caio liga todo dia.
-     엘레나: 연락처예요. "엄마"로 저장된 번호가 하나 있어요. 타데우가 착신 전환을 걸어 놨어요. 네이지 여사가 당신 진짜 번호로 전화하면 이 기기로 넘어오지만 그분의 번호는 이곳 어떤 서버에도 기록되지 않아요. 보는 사람에겐 카이우 메데이루스의 어머니가 매일 전화하는 거죠.
+     엘레나: 연락처예요. "엄마"로 저장된 번호가 하나 있어요. 타데우가 착신 전환을 걸어 놨어요. 네이지 여사가 당신 진짜 번호로 전화하면 이 기기로 넘어오지만 그분의 번호는 이곳 어떤 서버에도 기록되지 않아요. 보는 사람에겐 카이우 마토스의 어머니가 매일 전화하는 거죠.
 
 023. KAIO: Então a minha mãe vai fazer parte da cobertura sem saber. Isso é bonito e é assustador ao mesmo tempo, chefa.
      카이우: 그럼 어머니가 모르는 채로 위장의 일부가 되는 거네요. 아름답고 동시에 무섭네요, 팀장님.
@@ -101,8 +101,8 @@
 024. HELENA: É bonito porque é verdade, e é por isso que funciona. Última verificação: o histórico de buscas e de localização. Limpo, mas tem uma busca por "Azulão Tijuca placar" feita às seis da manhã. Quem fez?
      엘레나: 진짜라서 아름답고 그래서 효과가 있는 거예요. 마지막 확인은 검색과 위치 기록이에요. 깨끗한데 아침 여섯 시에 "아줄랑 치주카 스코어" 검색이 하나 있어요. 누가 했어요?
 
-025. KAIO: Fui eu. Mas o Caio Medeiros também torce pelo Tijuca, né? É parte da verdade que a gente combinou.
-     카이우: 저예요. 그런데 카이우 메데이루스도 치주카 팬이잖아요? 우리가 정한 진실의 일부예요.
+025. KAIO: Fui eu. Mas o Caio Matos também torce pelo Tijuca, né? É parte da verdade que a gente combinou.
+     카이우: 저예요. 그런데 카이우 마토스도 치주카 팬이잖아요? 우리가 정한 진실의 일부예요.
 
 026. HELENA: Pode ficar, justamente porque combina com ele. O que eu não aceito é rastro que combina só com o Kaio. Se um dia o Gringo mandar alguém abrir esse aparelho, ele precisa encontrar um homem comum, com manias bobas e nada mais.
      엘레나: 그에게 어울리니까 남겨도 돼요. 내가 받아들이지 못하는 건 카이우에게만 어울리는 흔적이에요. 언젠가 그링구가 누군가를 시켜 이 기기를 열게 하면 사소한 버릇이 있는 평범한 남자 말고는 아무것도 나오면 안 돼요.
@@ -113,8 +113,8 @@
 028. HELENA: E qual foi a resposta que vocês combinaram?
      엘레나: 그래서 둘이 정한 대답은 뭐였어요?
 
-029. KAIO: Que o Caio Medeiros ainda não tem filhos, mas está pensando no assunto, e que a mãe dele cobra um neto toda semana. Isso é verdade na vida real, então eu consigo dizer sem tremer.
-     카이우: 카이우 메데이루스는 아직 자식이 없지만 생각 중이고 어머니가 매주 손주를 재촉한다고요. 현실에서도 사실이라 떨지 않고 말할 수 있어요.
+029. KAIO: Que o Caio Matos ainda não tem filhos, mas está pensando no assunto, e que a mãe dele cobra um neto toda semana. Isso é verdade na vida real, então eu consigo dizer sem tremer.
+     카이우: 카이우 마토스는 아직 자식이 없지만 생각 중이고 어머니가 매주 손주를 재촉한다고요. 현실에서도 사실이라 떨지 않고 말할 수 있어요.
 
 ### 장면 3 — 부에노스아이레스, 팔레르모의 바 "Bar da Esquina", 오후 (카이우가 처음 들어가 주인 오라시우와 축구 얘기를 한다)
 030. HORACIO: [em espanhol] Boa tarde, amigo! Mesa para um? Se quiser ver o jogo, a gente tem a televisão grande no fundo. Só aviso que hoje o canal está uma porcaria, a imagem trava mais que carro em avenida.
@@ -322,14 +322,14 @@
      엘레나: 카이우 의견에 동의해요. 깨끗하게 들어가고, 기억하고, 나온 뒤 두 시간 안에 보고해요. 기억이 세부를 지우기 전에요. 승인합니다.
 
 ### 장면 7 — 브라질리아, ABIN 분석실, 밤 (타데우가 위장 신분이 조회당한 흔적을 발견한다)
-097. TADEU: Chefa, chegou um alerta no sistema de monitoramento da cobertura. Alguém pesquisou o nome "Caio Medeiros" e a empresa de Santos faz uma hora. Duas buscas, de origem diferente, uma delas veio de um provedor de Luanda.
-     타데우: 팀장님, 위장 신분 모니터링 시스템에 경보가 떴어요. 한 시간 전에 누가 "카이우 메데이루스"와 산투스 회사를 조회했어요. 출처가 다른 두 건의 검색이고, 하나는 루안다 통신사에서 왔어요.
+097. TADEU: Chefa, chegou um alerta no sistema de monitoramento da cobertura. Alguém pesquisou o nome "Caio Matos" e a empresa de Santos faz uma hora. Duas buscas, de origem diferente, uma delas veio de um provedor de Luanda.
+     타데우: 팀장님, 위장 신분 모니터링 시스템에 경보가 떴어요. 한 시간 전에 누가 "카이우 마토스"와 산투스 회사를 조회했어요. 출처가 다른 두 건의 검색이고, 하나는 루안다 통신사에서 왔어요.
 
 098. HELENA: Luanda. Isso quer dizer que o Gringo mencionou o novo amigo para alguém imediatamente, ou que o Kiala tem um olho sobre qualquer pessoa que se aproxima do grupo. O que a pesquisa encontrou?
      엘레나: 루안다. 그링고가 새 친구 얘기를 즉시 누군가에게 했거나, 키알라가 그룹에 접근하는 누구든 감시하고 있다는 뜻이군요. 검색은 뭘 찾았나요?
 
-099. TADEU: Tudo o que a gente plantou: o site, o telefone fixo, o registro do CNPJ, a página da contadora, um post antigo da empresa no LinkedIn, e uma foto do Caio Medeiros num congresso de portos em Santos, em dois mil e vinte e três. A foto é montagem minha, mas a luz é perfeita.
-     타데우: 우리가 심어 둔 전부요. 웹사이트, 일반 전화, 사업자 등록, 회계사 페이지, 링크드인의 오래된 회사 게시물, 그리고 2023년 산투스 항만 학회에서 찍은 카이우 메데이루스 사진이요. 사진은 제가 합성했지만 조명은 완벽해요.
+099. TADEU: Tudo o que a gente plantou: o site, o telefone fixo, o registro do CNPJ, a página da contadora, um post antigo da empresa no LinkedIn, e uma foto do Caio Matos num congresso de portos em Santos, em dois mil e vinte e três. A foto é montagem minha, mas a luz é perfeita.
+     타데우: 우리가 심어 둔 전부요. 웹사이트, 일반 전화, 사업자 등록, 회계사 페이지, 링크드인의 오래된 회사 게시물, 그리고 2023년 산투스 항만 학회에서 찍은 카이우 마토스 사진이요. 사진은 제가 합성했지만 조명은 완벽해요.
 
 100. HELENA: Boa. E a segunda pesquisa, a que não é de Luanda?
      엘레나: 좋아요. 그리고 루안다가 아닌 두 번째 검색은요?
@@ -451,5 +451,5 @@
      카이우: 저도 느꼈어요, 팀장님. 그래서 일요일에 눈은 뜨고 입은 닫고 가고 싶어요. 누군가 그링고에게 의심하는 법을 가르치고 있고, 수업이 끝나기 전에 그 선생이 누군지 알아내야 해요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 위장 신분 "Caio Medeiros"가 한 시간 만에 두 곳(루안다·부에노스아이레스)에서 조회됨. 누군가 그링고에게 의심하는 법을 가르친다는 암시(정체는 확정하지 않음). 일요일 아사도(비야 우르키사)에 이레니가 참석하고 그링고가 카이우를 소개할 예정. 카이우가 팔레르모 중고 서점을 데드드롭 후보지로 점찍음.
+- 복선: 위장 신분 "Caio Matos"가 한 시간 만에 두 곳(루안다·부에노스아이레스)에서 조회됨. 누군가 그링고에게 의심하는 법을 가르친다는 암시(정체는 확정하지 않음). 일요일 아사도(비야 우르키사)에 이레니가 참석하고 그링고가 카이우를 소개할 예정. 카이우가 팔레르모 중고 서점을 데드드롭 후보지로 점찍음.
 - 다음 화로 이어지는 끈: 카이우가 서점을 정찰하고 이레니와의 비접촉 전달(데드드롭) 자료를 설계한다. 아사도 전 이레니의 도착과 질문 쪽지 준비.

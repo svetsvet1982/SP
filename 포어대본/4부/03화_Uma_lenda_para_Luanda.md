@@ -46,11 +46,11 @@
 007. HELENA: Quero. Mas com uma regra de ouro: nada de improviso. Vamos construir uma lenda de cobertura inteira, com passado, hábitos, referências e uma razão plausível para você querer entrar no negócio.
      엘레나: 맞아요. 단 황금률이 있어요. 즉흥은 없어요. 과거, 습관, 추천인, 그리고 사업에 끼려는 그럴듯한 이유까지 갖춘 커버스토리를 통째로 만들 거예요.
 
-008. KAIO: Eu uso o Rafael Moreira, consultor de risco, desde a conversa com o contador. Dá para reaproveitar, ou o contador já pode ter comentado com alguém?
-     카이우: 회계사와 대화할 때부터 컨설턴트 하파에우 모레이라를 썼어요. 재활용해도 될까요, 회계사가 누구에게 말했을 수도 있잖아요?
+008. KAIO: Eu uso o Caio Matos, consultor de risco, desde a conversa com o contador. Dá para reaproveitar, ou o contador já pode ter comentado com alguém?
+     카이우: 회계사와 대화할 때부터 컨설턴트 카이우 마토스를 썼어요. 재활용해도 될까요, 회계사가 누구에게 말했을 수도 있잖아요?
 
-009. HELENA: O contador está sob proteção discreta, e ele não vai dizer nada. Pode reaproveitar o Rafael, mas vamos dar a ele um perfil mais profundo, como se existisse há dez anos.
-     엘레나: 회계사는 은밀히 보호받고 있고 아무 말도 안 할 거예요. 하파에우를 써도 되지만 십 년 전부터 존재한 것처럼 더 깊은 프로필을 줄 거예요.
+009. HELENA: O contador está sob proteção discreta, e ele não vai dizer nada. Pode reaproveitar o Caio, mas vamos dar a ele um perfil mais profundo, como se existisse há dez anos.
+     엘레나: 회계사는 은밀히 보호받고 있고 아무 말도 안 할 거예요. 카이우를 써도 되지만 십 년 전부터 존재한 것처럼 더 깊은 프로필을 줄 거예요.
 
 010. KAIO: Perfeito. E o meu papel, qual vai ser? Consultor de segurança patrimonial, especialista em transporte de carga, ou algo mais vago?
      카이우: 좋습니다. 제 역할은 뭐가 될까요? 자산 보안 컨설턴트, 화물 운송 전문가, 아니면 더 모호한 거요?
@@ -67,8 +67,8 @@
 014. KAIO: Entendi. E o Tadeu vai criar a parte digital, né? Site, perfil profissional, telefone, essas coisas que um consultor de verdade teria?
      카이우: 알겠습니다. 타데우가 디지털 부분을 만들 거죠? 홈페이지, 직업 프로필, 전화번호, 진짜 컨설턴트가 갖는 것들이요.
 
-015. HELENA: Ele já começou, e eu quero que você passe a tarde com ele revisando cada linha. Se o Kiala pesquisar o Rafael às três da manhã, o Rafael precisa existir.
-     엘레나: 이미 시작했고, 오후에 당신이 그와 함께 한 줄씩 검토하길 바라요. 키알라가 새벽 세 시에 하파에우를 검색해도 하파에우는 존재해야 해요.
+015. HELENA: Ele já começou, e eu quero que você passe a tarde com ele revisando cada linha. Se o Kiala pesquisar o Caio às três da manhã, o Caio precisa existir.
+     엘레나: 이미 시작했고, 오후에 당신이 그와 함께 한 줄씩 검토하길 바라요. 키알라가 새벽 세 시에 카이우를 검색해도 카이우는 존재해야 해요.
 
 
 ### 장면 2 — 타데우의 분석실, 화요일 오후 (가짜 신분의 디지털 뼈대와 암기)
@@ -117,8 +117,8 @@
 030. TADEU: Isso, e canta em voz alta no chuveiro, que quem tem casa com mulher esperta não consegue treinar mentira em silêncio, visse?
      타데우: 그렇지, 샤워하면서 소리 내어 불러. 똑똑한 아내가 있는 집에서는 조용히 거짓말을 연습할 수 없거든, 알겠지?
 
-031. KAIO: Já tô vendo a cara da Luíza perguntando por que o marido canta "Rafael Moreira, transportadora de Goiânia" debaixo d'água. Mas bora, eu aguento a piada.
-     카이우: 루이자가 남편이 물속에서 '하파에우 모레이라, 고이아니아 운송 회사'를 노래하는 이유를 묻는 얼굴이 벌써 보여. 그래도 가자, 놀림은 견딜게.
+031. KAIO: Já tô vendo a cara da Luíza perguntando por que o marido canta "Caio Matos, transportadora de Goiânia" debaixo d'água. Mas bora, eu aguento a piada.
+     카이우: 루이자가 남편이 물속에서 '카이우 마토스, 고이아니아 운송 회사'를 노래하는 이유를 묻는 얼굴이 벌써 보여. 그래도 가자, 놀림은 견딜게.
 
 
 ### 장면 3 — 식당, 수요일 점심 (이카루에게 물류 감각을 얻는다)
@@ -187,8 +187,8 @@
 052. ORESTES: Claro. Se alguém te acordar às três da manhã, você tem que conseguir contar quem você é em três frases. Se precisar de uma folha de papel, a história já está pesada demais.
      오레스치스: 물론이지. 누가 새벽 세 시에 깨우면 네가 누군지 세 문장으로 말할 수 있어야 해. 종이 한 장이 필요하면 이야기가 이미 너무 무거운 거야.
 
-053. KAIO: Três frases. Eu sou Rafael, trabalho com risco logístico, e estou em Brasília por causa de um contrato novo. Tá bom?
-     카이우: 세 문장이라. 저는 하파에우이고, 물류 리스크 일을 하고, 새 계약 때문에 브라질리아에 있어요. 괜찮나요?
+053. KAIO: Três frases. Eu sou Caio, trabalho com risco logístico, e estou em Brasília por causa de um contrato novo. Tá bom?
+     카이우: 세 문장이라. 저는 카이우이고, 물류 리스크 일을 하고, 새 계약 때문에 브라질리아에 있어요. 괜찮나요?
 
 054. ORESTES: Está muito bom. E agora a parte que quase ninguém faz: pensa nas perguntas chatas. Onde você almoçou ontem, que time você torce, com quem você mora.
      오레스치스: 아주 좋다. 이제 거의 아무도 안 하는 부분이야. 귀찮은 질문을 생각해 봐. 어제 어디서 점심 먹었나, 어느 팀을 응원하나, 누구와 사나.
@@ -214,16 +214,16 @@
 061. KAIO: Isso vale para a vida em geral, não só para espionagem. Vou pagar um café para o senhor depois, que hoje a minha cabeça está longe.
      카이우: 그건 첩보뿐 아니라 인생 전반에 해당하네요. 나중에 선배님께 커피 한 잔 살게요, 오늘은 머리가 딴 데 가 있어서요.
 
-062. ORESTES: Aceito e cobro. Vai com Deus, meu filho. E, quando se sentir sozinho, lembra que a lenda é do Rafael, mas a consciência continua sendo sua.
-     오레스치스: 받아들이고 받아 낼게. 하느님과 함께 가거라, 얘야. 그리고 외로울 땐 신분은 하파에우의 것이지만 양심은 여전히 네 것임을 기억해.
+062. ORESTES: Aceito e cobro. Vai com Deus, meu filho. E, quando se sentir sozinho, lembra que a lenda é do Caio, mas a consciência continua sendo sua.
+     오레스치스: 받아들이고 받아 낼게. 하느님과 함께 가거라, 얘야. 그리고 외로울 땐 신분은 카이우의 것이지만 양심은 여전히 네 것임을 기억해.
 
 
 ### 장면 5 — ABIN 회의실, 수요일 늦은 오후 (엘레나의 모의 심문 리허설)
-063. HELENA: Vamos ao ensaio. Eu sou o gerente de segurança do Kiala, chamado Osmar, e você é o Rafael Moreira. Osmar não gosta de você, desconfia de todo mundo, e fala pouco. Começa.
-     엘레나: 리허설을 해요. 나는 키알라의 보안 담당 오지마르이고 당신은 하파에우 모레이라예요. 오지마르는 당신이 싫고 모두를 의심하며 말이 적어요. 시작해요.
+063. HELENA: Vamos ao ensaio. Eu sou o gerente de segurança do Kiala, chamado Osmar, e você é o Caio Matos. Osmar não gosta de você, desconfia de todo mundo, e fala pouco. Começa.
+     엘레나: 리허설을 해요. 나는 키알라의 보안 담당 오지마르이고 당신은 카이우 마토스예요. 오지마르는 당신이 싫고 모두를 의심하며 말이 적어요. 시작해요.
 
-064. KAIO: Boa tarde, Osmar. Rafael Moreira, muito prazer. Fiquei sabendo que o senhor é quem cuida da segurança das operações do seu Kiala, e eu gostaria de conhecer o seu trabalho.
-     카이우: 안녕하세요, 오지마르 씨. 하파에우 모레이라입니다, 반갑습니다. 키알라 씨 작전의 보안을 맡고 계신다고 들었고 하시는 일을 알고 싶어요.
+064. KAIO: Boa tarde, Osmar. Caio Matos, muito prazer. Fiquei sabendo que o senhor é quem cuida da segurança das operações do seu Kiala, e eu gostaria de conhecer o seu trabalho.
+     카이우: 안녕하세요, 오지마르 씨. 카이우 마토스입니다, 반갑습니다. 키알라 씨 작전의 보안을 맡고 계신다고 들었고 하시는 일을 알고 싶어요.
 
 065. HELENA: Quem lhe falou de mim? Ninguém deveria saber o meu nome. Quero saber exatamente quem foi, e também por que o senhor está aqui.
      엘레나: 누가 내 얘기를 했죠? 아무도 내 이름을 알면 안 돼요. 정확히 누구인지, 그리고 당신이 왜 여기 있는지 알고 싶군요.
@@ -302,8 +302,8 @@
 089. TADEU: Ou seja, a fábrica de empresa de fachada trabalha em dois países. Isso nos diz que existe uma organização por trás que não é amadora e gosta de ter cópia de tudo.
      타데우: 즉 위장 회사 공장이 두 나라에서 일한다는 거야. 뒤에 아마추어가 아닌 조직이 있고 뭐든 복사본을 두기 좋아한다는 뜻이지.
 
-090. KAIO: Com isso eu posso fazer a minha abordagem. Digo ao Kiala que o Rafael conhece a "Escuela Sur" de nome e que ouviu falar bem, mas não digo que sei nada.
-     카이우: 그걸로 접근할 수 있겠어. 키알라에게 하파에우가 '에스쿠엘라 수르'를 이름으로 알고 평이 좋다고 들었다고 하되, 아무것도 안다고는 말하지 않을게.
+090. KAIO: Com isso eu posso fazer a minha abordagem. Digo ao Kiala que o Caio conhece a "Escuela Sur" de nome e que ouviu falar bem, mas não digo que sei nada.
+     카이우: 그걸로 접근할 수 있겠어. 키알라에게 카이우가 '에스쿠엘라 수르'를 이름으로 알고 평이 좋다고 들었다고 하되, 아무것도 안다고는 말하지 않을게.
 
 091. TADEU: Cuidado. Se você falar um nome que ele acha que ninguém deveria saber, ele vai ficar com o pé atrás de você. Vai devagar, e deixa ele soltar o nome primeiro.
      타데우: 조심해. 아무도 몰라야 한다고 생각하는 이름을 네가 말하면 널 의심할 거야. 천천히 가고 그가 먼저 이름을 꺼내게 해.
@@ -363,8 +363,8 @@
 
 
 ### 장면 8 — 메시지와 통화, 목요일 밤 여덟 시 (마테우스 키알라와의 첫 접촉)
-109. MATEUS: Boa noite, Senhor Moreira. Aqui é o Mateus Kiala, de Luanda. Recebi a sua mensagem e confesso que fiquei curioso, porque pouca gente me escreve com tanta objetividade.
-     마테우스: 안녕하세요, 모레이라 씨. 루안다의 마테우스 키알라입니다. 메시지를 받았는데, 이렇게 명료하게 쓰는 사람이 드물어서 궁금했다고 고백해요.
+109. MATEUS: Boa noite, Senhor Matos. Aqui é o Mateus Kiala, de Luanda. Recebi a sua mensagem e confesso que fiquei curioso, porque pouca gente me escreve com tanta objetividade.
+     마테우스: 안녕하세요, 마토스 씨. 루안다의 마테우스 키알라입니다. 메시지를 받았는데, 이렇게 명료하게 쓰는 사람이 드물어서 궁금했다고 고백해요.
 
 110. KAIO: Boa noite, Senhor Kiala. Obrigado por responder rápido. Eu gosto de ir direto ao ponto, que é o que um cliente ocupado como o senhor normalmente prefere.
      카이우: 안녕하세요, 키알라 씨. 빨리 답해 주셔서 감사합니다. 저는 곧장 본론으로 들어가는 걸 좋아하는데, 바쁜 고객은 보통 그걸 선호하죠.
@@ -381,8 +381,8 @@
 114. KAIO: Bué parecido, é verdade, eu consigo entender tudo. Eu cresci ouvindo gente de vários lugares, então me adapto fácil.
      카이우: 아주 비슷하죠, 맞아요. 다 알아들어요. 여러 지역 사람 말을 들으며 자라서 쉽게 적응해요.
 
-115. MATEUS: Então vamos colocar as cartas na mesa, Senhor Moreira. Quem lhe passou o meu nome, e o que o senhor acha que eu posso fazer pelo senhor?
-     마테우스: 그럼 패를 터놓죠, 모레이라 씨. 누가 제 이름을 알려 줬고, 제가 당신을 위해 뭘 할 수 있다고 보세요?
+115. MATEUS: Então vamos colocar as cartas na mesa, Senhor Matos. Quem lhe passou o meu nome, e o que o senhor acha que eu posso fazer pelo senhor?
+     마테우스: 그럼 패를 터놓죠, 마토스 씨. 누가 제 이름을 알려 줬고, 제가 당신을 위해 뭘 할 수 있다고 보세요?
 
 116. KAIO: Foi um despachante de Santos, o seu Valter, depois de um problema com uma carga de equipamento de proteção. Ele disse que o senhor resolve o que os outros não resolvem.
      카이우: 산투스의 통관 대행인 바우테르 씨가 보호 장비 화물 문제 뒤에 알려 줬어요. 선생님이 다른 사람들이 못 푸는 걸 푼다고 했습니다.
@@ -437,8 +437,8 @@
 132. TADEU: Cinco meses é curto para montar equipe, comprar equipamento, abrir rota e treinar gente. Se for verdade, eles têm pressa, e isso significa que vão aceitar riscos.
      타데우: 팀 꾸리고 장비 사고 경로 열고 훈련하기엔 오 개월이 짧아요. 사실이면 서두르는 거고 위험을 감수한다는 뜻이죠.
 
-133. KAIO: Quem tem pressa aceita mais gente de fora, e é nessa janela que o Rafael entra. Mas também é nessa janela que a ameaça cresce, né?
-     카이우: 서두르는 쪽은 외부인을 더 받아들이고, 하파에우가 들어갈 틈이 거기예요. 하지만 그 틈에서 위협도 커지죠, 그렇죠?
+133. KAIO: Quem tem pressa aceita mais gente de fora, e é nessa janela que o Caio entra. Mas também é nessa janela que a ameaça cresce, né?
+     카이우: 서두르는 쪽은 외부인을 더 받아들이고, 카이우가 들어갈 틈이 거기예요. 하지만 그 틈에서 위협도 커지죠, 그렇죠?
 
 134. HELENA: Sim, e é por isso que eu quero um plano de saída completo: um código para aborto, um local de encontro alternativo e um telefone que só eu atendo. Você não vai dormir com o telefone no silencioso.
      엘레나: 맞아요, 그래서 완전한 탈출 계획을 원해요. 중단용 암호, 대체 접선 장소, 나만 받는 전화번호. 전화를 무음으로 놓고 자면 안 돼요.
@@ -458,4 +458,4 @@
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 키알라 물류가 11개월 동안 매달 고정 금액 42,000달러를 받음(월급형 지급), 부에노스아이레스의 위장 훈련 회사 '에스쿠엘라 수르'(고인 명의), 키알라가 카이우의 '산투스의 바우테르'를 시험했으나 카이우가 인정하고 만회, 쿠데타 시점은 오~육 개월 뒤라는 파트너 정보.
-- 다음 화로 이어지는 끈: 내일 구스타부 페레이라가 카이우(하파에우)에게 연락하고, 부에노스아이레스 초대 가능성이 있다. 엘레나는 서면 초대 확인 후 최종 승인(bater o martelo)하겠다고 했고, 탈출 계획(중단 암호, 대체 접선지, 전용 전화)이 필요하다.
+- 다음 화로 이어지는 끈: 내일 구스타부 페레이라가 카이우(카이우)에게 연락하고, 부에노스아이레스 초대 가능성이 있다. 엘레나는 서면 초대 확인 후 최종 승인(bater o martelo)하겠다고 했고, 탈출 계획(중단 암호, 대체 접선지, 전용 전화)이 필요하다.

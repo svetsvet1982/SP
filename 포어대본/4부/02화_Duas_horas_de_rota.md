@@ -314,8 +314,8 @@
 093. EDMILSON: Bom dia. O senhor é o rapaz que me ligou ontem à noite? Eu quase não atendi, porque ando recebendo ligação de número desconhecido.
      이지미우송: 안녕하세요. 어제 저녁에 전화하신 분이죠? 모르는 번호로 전화가 계속 와서 거의 안 받을 뻔했어요.
 
-094. KAIO: Sou eu, sim, seu Edmilson. Rafael Moreira, consultor de risco. Obrigado por aceitar me ver. Posso sentar? Pedi um café com leite e pão na chapa.
-     카이우: 접니다, 이지미우송 씨. 하파에우 모레이라, 리스크 컨설턴트예요. 만나 주셔서 감사합니다. 앉아도 될까요? 카페라테와 구운 빵을 주문했어요.
+094. KAIO: Sou eu, sim, seu Edmilson. Caio Matos, consultor de risco. Obrigado por aceitar me ver. Posso sentar? Pedi um café com leite e pão na chapa.
+     카이우: 접니다, 이지미우송 씨. 카이우 마토스, 리스크 컨설턴트예요. 만나 주셔서 감사합니다. 앉아도 될까요? 카페라테와 구운 빵을 주문했어요.
 
 095. EDMILSON: Pode sentar. Mas já aviso que eu não vim aqui para falar mal de cliente nenhum. Eu sou contador há trinta e cinco anos e nunca vazei informação.
      이지미우송: 앉으세요. 하지만 미리 말하는데 전 고객 험담하러 온 게 아닙니다. 삼십오 년 회계사로 일했고 정보를 유출한 적 없어요.

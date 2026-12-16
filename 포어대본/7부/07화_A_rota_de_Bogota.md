@@ -51,8 +51,8 @@
 008. HELENA: Exatamente. E eu aprendi essa regra do jeito mais caro, numa cidade que eu prefiro não nomear, então não me façam repetir o aprendizado por vocês.
      엘레나: 정확해요. 그리고 저는 그 규칙을 가장 비싼 방식으로 배웠어요. 이름을 말하고 싶지 않은 도시에서요. 그러니 두 사람 때문에 제가 그걸 다시 배우게 하지 마세요.
 
-009. KAIO: Anotado. Mais uma coisa, chefe: depois do que a gente levantou em Brasília, a operação Jardim do Sul já está andando, e a Camila é o primeiro rosto de verdade que a gente vai ver nela.
-     카이우: 적어 뒀습니다. 하나 더요, 팀장님. 브라질리아에서 우리가 파악한 것 이후로 '남쪽 정원' 작전은 이미 굴러가고 있고, 카밀라는 그 작전에서 우리가 보게 될 첫 번째 진짜 얼굴이에요.
+009. KAIO: Anotado. Mais uma coisa, chefe: depois do que a gente levantou em Brasília, a operação Jardim do Sul já está andando, e a Camila é o rosto em quem a gente mais precisa confiar nela.
+     카이우: 적어 뒀습니다. 하나 더요, 팀장님. 브라질리아에서 우리가 파악한 것 이후로 '남쪽 정원' 작전은 이미 굴러가고 있고, 카밀라는 그 작전에서 우리가 가장 믿어야 할 얼굴이에요.
 
 010. HELENA: Por isso mesmo eu estou com o pé atrás. Ela chegou até nós por uma indicação, e indicação é bonita, mas indicação também pode ser isca, então trate tudo como se fosse a primeira vez.
      엘레나: 그래서 더 경계하는 거예요. 그 사람은 소개를 통해 우리에게 왔는데, 소개는 좋아 보이지만 미끼일 수도 있어요. 그러니 모든 걸 처음 겪는 일처럼 다루세요.
@@ -177,8 +177,8 @@
 049. TADEU: Isso mesmo, o "usted" aqui é quase um carinho, não é frieza. Na Espanha o povo troca por "tú" rapidinho, e no sul do continente tem o "vos", mas em Bogotá o "usted" vale até pra mãe e pra namorado.
      타데우: 맞아, 여기서 '우스테드'는 차갑다기보다 거의 애정 표현이야. 스페인에서는 금방 '뚜'로 바꾸고 남쪽 대륙에는 '보스'가 있지만, 보고타에서는 '우스테드'를 엄마한테도 애인한테도 써.
 
-050. KAIO: Interessante, e a Camila vai me tratar assim também, então eu preciso responder no mesmo tom, sem ficar íntimo demais cedo demais.
-     카이우: 흥미롭네. 카밀라도 날 그렇게 대할 테니까 나도 같은 톤으로 답해야겠어. 너무 일찍 너무 친한 척하지 말고.
+050. KAIO: Interessante, e a Camila já me trata assim também, então eu preciso responder no mesmo tom, sem ficar íntimo demais cedo demais.
+     카이우: 흥미롭네. 카밀라도 날 그렇게 대하니까 나도 같은 톤으로 답해야겠어. 너무 일찍 너무 친한 척하지 말고.
 
 051. TADEU: Isso. Agora, ponto de verificação um: farmácia às dez e quarenta e dois. Eu tô vendo você pela câmera do lojista da frente, que o dono deixou virada pra rua.
      타데우: 그래. 이제 체크포인트 1번, 약국 10시 42분. 맞은편 가게 카메라로 너를 보고 있어. 주인이 길 쪽으로 돌려놨더라고.
@@ -276,14 +276,14 @@
      카이우: 들어갈 거고 진짜로 기도할 거야, 상황이 그럴 만하니까. 자, 요금 내고 택시에서 내린다.
 
 ### 장면 7 — 라 칸델라리아의 작은 카페, 오후 3시 50분 (카밀라와의 재회)
-082. CAMILA: Boa tarde, senhor Kaio. Eu sou a Camila. Obrigada por vir até aqui, e desculpe se o café é meio escondido, mas nesta cidade é melhor um lugar pequeno que um lugar famoso.
-     카밀라: 안녕하세요, 카이우 씨. 카밀라예요. 여기까지 와 주셔서 고맙고, 카페가 좀 숨어 있어서 미안해요. 하지만 이 도시에서는 유명한 곳보다 작은 곳이 낫거든요.
+082. CAMILA: Boa tarde, senhor Kaio. Obrigada por vir de novo, e desculpe se o café é meio escondido, mas nesta cidade é melhor um lugar pequeno que um lugar famoso.
+     카밀라: 안녕하세요, 카이우 씨. 다시 와 주셔서 고맙고, 카페가 좀 숨어 있어서 미안해요. 하지만 이 도시에서는 유명한 곳보다 작은 곳이 낫거든요.
 
-083. KAIO: Boa tarde, dona Camila, o prazer é meu. Pode me chamar só de Kaio, que eu fico menos nervoso, e eu falo "a senhora" ou "você"? Eu ainda tô aprendendo o jeito de vocês.
-     카이우: 안녕하세요, 카밀라 씨, 반갑습니다. 그냥 카이우라고 부르세요. 그러면 덜 긴장돼요. 그리고 저는 '세뇨라'라고 해야 할까요, '보세'라고 해야 할까요? 아직 여기 방식을 배우는 중이라서요.
+083. KAIO: Boa tarde, dona Camila, bom rever a senhora. Pode continuar me chamando só de Kaio, que eu fico menos nervoso, e eu falo "a senhora" ou "você"? Eu ainda tô aprendendo o jeito de vocês.
+     카이우: 안녕하세요, 카밀라 씨, 다시 뵈어 반갑습니다. 계속 카이우라고 부르세요. 그러면 덜 긴장돼요. 그리고 저는 '세뇨라'라고 해야 할까요, '보세'라고 해야 할까요? 아직 여기 방식을 배우는 중이라서요.
 
-084. CAMILA: Ah, que gentil. Aqui em Bogotá, entre pessoas que acabaram de se conhecer, eu usaria "usted" sem pensar duas vezes, mas se o senhor preferir o "você" brasileiro, eu entendo e não me ofendo.
-     카밀라: 아, 친절하시네요. 보고타에서는 방금 만난 사이에 저라면 고민 없이 '우스테드'를 쓰겠지만, 브라질식 '보세'가 편하시면 이해하고 기분 나빠하지 않아요.
+084. CAMILA: Ah, que gentil. Aqui em Bogotá, entre pessoas que ainda estão se conhecendo, eu usaria "usted" sem pensar duas vezes, mas se o senhor preferir o "você" brasileiro, eu entendo e não me ofendo.
+     카밀라: 아, 친절하시네요. 보고타에서는 아직 알아 가는 사이에 저라면 고민 없이 '우스테드'를 쓰겠지만, 브라질식 '보세'가 편하시면 이해하고 기분 나빠하지 않아요.
 
 085. KAIO: Então vamos combinar assim: eu falo "você" porque é o meu normal, e a senhora fala "usted" porque é o seu normal, e a gente se entende no meio do caminho.
      카이우: 그럼 이렇게 하죠. 저는 제 평소대로 '보세'를 쓰고, 카밀라 씨는 평소대로 '우스테드'를 쓰고, 우리는 중간 어디쯤에서 서로 이해하는 걸로요.
@@ -291,8 +291,8 @@
 086. CAMILA: Que ideia chévere. Chévere é "legal", "bacana", e a gente diz pra tudo: um filme chévere, um carro chévere, um dia chévere. No Peru e no Chile usam coisas parecidas, mas cada país tem a sua palavra favorita.
      카밀라: 정말 체베레한 생각이네요. '체베레'는 '레갈', '바카나'란 뜻이고, 우리는 모든 데 써요. 멋진 영화, 멋진 차, 멋진 하루요. 페루와 칠레에서도 비슷한 말을 쓰지만 나라마다 좋아하는 단어가 달라요.
 
-087. KAIO: Eu aprendi que na Espanha dizem "guay" pra isso, e na Bolívia, o piloto que a gente quer encontrar fala "nomás" no fim das frases como se fosse um tempero. Estou certo?
-     카이우: 스페인에서는 그럴 때 '구아이'라고 하고, 우리가 만나려는 볼리비아 조종사는 문장 끝에 '노마스'를 양념처럼 붙인다고 배웠어요. 맞나요?
+087. KAIO: Eu aprendi que na Espanha dizem "guay" pra isso, e na Bolívia, o piloto que eu já encontrei uma vez e quero reencontrar fala "nomás" no fim das frases como se fosse um tempero. Estou certo?
+     카이우: 스페인에서는 그럴 때 '구아이'라고 하고, 제가 한 번 만났고 다시 만나려는 볼리비아 조종사는 문장 끝에 '노마스'를 양념처럼 붙인다고 배웠어요. 맞나요?
 
 088. CAMILA: Está certíssimo, e eu me impressiono. O Wilmer fala "vos" com todo mundo, o "vos" do sul, e quando ele diz "sentate nomás" ele quer dizer "senta aí, fica à vontade". Mas isso a gente conversa quando chegar a hora dele.
      카밀라: 완전히 맞아요, 인상적이네요. 윌메르는 모두에게 남부식 '보스'를 쓰고, "센타테 노마스"라고 하면 "그냥 편히 앉아요"란 뜻이에요. 하지만 그건 그 사람 차례가 되면 얘기하죠.

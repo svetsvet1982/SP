@@ -76,8 +76,8 @@
 
 
 ### 장면 2 — 브라질리아, ABIN 작은 방, 월요일 오후 (엘레나가 유도 대화 요령으로 카이우를 연습시킨다)
-017. HELENA: Vamos ensaiar. Eu sou a Irene e você é o Rodrigo Tavares, quarenta anos, engenheiro civil, com dor no ombro direito há três meses, indicado pelo doutor Heraldo Pinto. Primeiro truque: interesse comum. Pode começar.
-     엘레나: 연습해 봐요. 내가 이레니이고 당신은 로드리구 타바리스, 마흔 살 토목 기사, 석 달째 오른쪽 어깨가 아프고 에랄두 핀투 박사가 소개한 사람이에요. 첫 번째 요령은 공통 관심사예요. 시작해요.
+017. HELENA: Vamos ensaiar. Eu sou a Irene e você é o Rodrigo Tavares, um nome só pra ela, que não tem nada a ver com o Caio Matos que os outros conhecem. Quarenta anos, engenheiro civil, com dor no ombro direito há três meses, indicado pelo doutor Heraldo Pinto. Primeiro truque: interesse comum. Pode começar.
+     엘레나: 연습해 봐요. 내가 이레니이고 당신은 로드리구 타바리스예요. 이레니에게만 쓰는 이름이고 다른 사람들이 아는 카이우 마토스와는 아무 상관이 없어요. 마흔 살 토목 기사, 석 달째 오른쪽 어깨가 아프고 에랄두 핀투 박사가 소개한 사람이에요. 첫 번째 요령은 공통 관심사예요. 시작해요.
 
 018. KAIO: Bom dia, doutora. O doutor Heraldo disse que a senhora já trabalhou em hospital grande, e eu fiquei curioso, porque eu sou de obra e gosto de gente que trabalha em lugar onde o erro custa caro.
      카이우: 안녕하세요, 선생님. 에랄두 박사님이 큰 병원에서 일하셨다고 해서 궁금했어요. 저는 공사장 사람이라 실수가 큰 대가가 되는 곳에서 일하는 분들이 좋거든요.

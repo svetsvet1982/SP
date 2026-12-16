@@ -281,8 +281,8 @@
 083. KAIO: Entendido. E como eu devo me comportar no asado, caso a Irene tenha pego o livro? Fingir que não sei nada, ou deixar uma pista de que eu sou o homem da pergunta?
      카이우: 알겠습니다. 이레니가 책을 가져갔다면 아사도에서 어떻게 행동해야 하죠? 아무것도 모르는 척하나요, 아니면 제가 질문을 쓴 사람이라는 단서를 흘리나요?
 
-084. HELENA: Nenhuma das duas. Você é o Caio Medeiros e ponto. Se ela for a pessoa certa, vai reconhecer por conta própria que você é a única pessoa naquela mesa que não tem motivo para estar ali e, ainda assim, está. A gente nunca cobra reconhecimento.
-     엘레나: 둘 다 아니에요. 당신은 카이우 메데이루스일 뿐이에요. 그녀가 맞는 사람이라면 그 식탁에서 거기 있을 이유가 없는데도 있는 사람이 당신뿐이라는 걸 스스로 알아볼 거예요. 우리는 알아봐 달라고 요구하지 않아요.
+084. HELENA: Nenhuma das duas. Você é o Caio Matos e ponto. Se ela for a pessoa certa, vai reconhecer por conta própria que você é a única pessoa naquela mesa que não tem motivo para estar ali e, ainda assim, está. A gente nunca cobra reconhecimento.
+     엘레나: 둘 다 아니에요. 당신은 카이우 마토스일 뿐이에요. 그녀가 맞는 사람이라면 그 식탁에서 거기 있을 이유가 없는데도 있는 사람이 당신뿐이라는 걸 스스로 알아볼 거예요. 우리는 알아봐 달라고 요구하지 않아요.
 
 ### 장면 7 — 비야 우르키사, 주택 마당, 일요일 오후 (아사도에서 카이우가 이레니를 처음 만난다)
 085. GRINGO: [em portuñol] Caio! Bem-vindo, bem-vindo! Chegou pontual, olha só, um brasileiro pontual, é um milagre. Esta é a minha casa, esta é a churrasqueira, e esta aqui é a pessoa de quem eu te falei. Irene, este é o Caio, o carioca do Azulão.
@@ -391,8 +391,8 @@
 119. VAMPIRO: Boa tarde. Eu não quero interromper. Gustavo, trouxe uma coisa para você, e é rápido. Mas vi um rosto novo na mesa, e eu gosto de saber com quem estou dividindo ar.
      뱀파이어: 안녕하십니까. 방해하고 싶지 않습니다. 구스타보, 자네에게 줄 게 있고 금방입니다. 그런데 식탁에 새 얼굴이 보이는데, 누구와 공기를 나누는지 아는 걸 좋아합니다.
 
-120. GRINGO: [em portuñol] Valdemar! Chegou na hora do ponto. Este é o Caio Medeiros, um carioca que mora em Santos e trabalha com logística de porto. Um sujeito de confiança, tomou duas cervejas comigo e ainda não me pediu dinheiro emprestado.
-     그링고: [포르투뇰] 발데마르! 딱 시간 맞춰 왔네. 이쪽은 산투스에 살며 항만 물류 일을 하는 리우 사람 카이우 메데이루스야. 믿을 만한 사람이고 나와 맥주 두 잔을 마셨는데 아직 돈을 빌려 달라지 않았어.
+120. GRINGO: [em portuñol] Valdemar! Chegou na hora do ponto. Este é o Caio Matos, um carioca que mora em Santos e trabalha com logística de porto. Um sujeito de confiança, tomou duas cervejas comigo e ainda não me pediu dinheiro emprestado.
+     그링고: [포르투뇰] 발데마르! 딱 시간 맞춰 왔네. 이쪽은 산투스에 살며 항만 물류 일을 하는 리우 사람 카이우 마토스야. 믿을 만한 사람이고 나와 맥주 두 잔을 마셨는데 아직 돈을 빌려 달라지 않았어.
 
 121. VAMPIRO: Logística de porto. Curioso. A gente nunca sabe quando precisa de um amigo que entenda de contêiner. Muito prazer, Caio. Eu sou o Valdemar. O senhor me desculpe a pergunta direta, mas quem foi que o indicou ao Gustavo?
      뱀파이어: 항만 물류라. 흥미롭군요. 컨테이너를 아는 친구가 언제 필요할지 모릅니다. 반갑습니다, 카이우. 저는 발데마르입니다. 직설적인 질문을 용서하세요, 누가 구스타보에게 당신을 소개했습니까?

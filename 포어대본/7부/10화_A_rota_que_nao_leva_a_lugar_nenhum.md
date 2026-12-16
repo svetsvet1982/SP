@@ -33,8 +33,8 @@
 002. HELENA: Bom dia, Kaio. Uai, que ventoinha é essa? Você está num hotel ou numa serraria? Quero ouvir o relatório inteiro, sem pressa e sem enfeite.
      엘레나: 좋은 아침이에요, 카이우. 어머, 무슨 선풍기가 그래요? 호텔이에요, 제재소예요? 보고는 서두르지 말고 꾸밈 없이 전부 듣고 싶어요.
 
-003. KAIO: Vamos por partes. Na semana passada a Camila, em Bogotá, me levou até o Wilmer Choque, o piloto boliviano que eu já vi uma vez no mercado, que faz o trecho entre Santa Cruz e a fronteira com carga que não consta em nenhum manifesto oficial.
-     카이우: 차근차근 말씀드리죠. 지난주에 보고타의 카밀라가 볼리비아 조종사 윌메르 초케의 이름을 넘겼습니다. 산타크루스와 국경 사이를 나르는데, 짐이 어떤 공식 적하목록에도 없습니다.
+003. KAIO: Vamos por partes. Na semana passada a Camila, em Bogotá, me levou até o Wilmer Choque, o piloto boliviano que eu já vi uma vez no mercado e que faz o trecho entre Santa Cruz e a fronteira com carga que não consta em nenhum manifesto oficial.
+     카이우: 차근차근 말씀드리죠. 지난주에 보고타의 카밀라가 볼리비아 조종사 윌메르 초케에게 저를 연결해 줬고, 시장에서 한 번 만났습니다. 그는 산타크루스와 국경 사이를 나르는데, 짐이 어떤 공식 적하목록에도 없습니다.
 
 004. HELENA: Eu li o resumo. O que me preocupa é que o Wilmer aceitou conversar rápido demais. Piloto que aceita de primeira ou está desesperado, ou está sendo usado como isca.
      엘레나: 요약은 읽었어요. 걸리는 건 윌메르가 너무 빨리 만나기로 했다는 거예요. 첫 요청에 응하는 조종사는 절박하거나 미끼로 쓰이는 중이죠.

@@ -31,7 +31,7 @@
      엘레나: 좋은 아침이에요. 곧장 본론으로 갈게요. 두 사람 비행기가 11시에 떠나니까요. 켈러 박사가 다시 연락했어요. 만남은 이제 금요일 밤이 아니라 토요일 밤 10시, 호숫가 재단 건물이에요.
 
 002. KAIO: Sábado me dá um dia de folga pra respirar, e eu aceito, porque o papel falso de Manaus ainda está na minha cabeça. Chefe, a fundação tem o nome do Álvaro no conselho, e eu quero entender se o Keller está nos convidando ou nos armando uma cilada.
-     카이우: 토요일이면 숨 돌릴 하루가 생기니 받아들입니다. 마나우스의 가짜 서류가 아직 머릿속에 남아 있거든요. 팀장님, 재단 이사회에 알바루 이름이 있으니 켈러가 우릴 초대하는 건지 함정을 파는 건지 알아야겠습니다.
+     카이우: 토요일이면 숨 돌릴 하루가 생기니 받아들입니다. 마나우스의 가짜 서류가 아직 머릿속에 남아 있거든요. 팀장님, 재단 이사회에 아우바루 이름이 있으니 켈러가 우릴 초대하는 건지 함정을 파는 건지 알아야겠습니다.
 
 003. HELENA: As duas hipóteses estão abertas, e é por isso que a gente vai pisar em ovos. O Keller tem sessenta anos de banco na família. Ele não é bandido de filme, é um homem treinado a nunca dizer sim nem não. Se ele escreveu, é porque tem algo a perder.
      엘레나: 두 가능성 모두 열려 있고, 그래서 우리는 살얼음판을 걷듯 조심해야 해요. 켈러는 집안 대대로 60년 은행가예요. 영화 속 악당이 아니라 예스도 노도 절대 안 하도록 훈련된 사람이죠. 연락했다면 잃을 게 있다는 뜻이에요.
