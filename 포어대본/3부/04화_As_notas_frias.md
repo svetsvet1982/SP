@@ -3,7 +3,7 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 상루이스(마라냥)의 하숙집, 변두리 상가, 빵집, 카페 · 시점/날짜: 3부 1막 후반, 화요일 아침부터 밤까지
 > - 등장인물: KAIO, VERA LÚCIA, DONA RAIMUNDA, TADEU(화상), HELENA(전화), CÁSSIO RANGEL, DONA NEIDE(전화), SEU JACINTO(상가 관리인, 단역)
-> - 난이도: B1- · 첩보 기술: 3단 대조(conciliação tripla) — 주문서·송장·입고 증빙 세 서류를 겹쳐 보고 안 맞는 지점(체크포인트)을 찾는 자금 추적 기초 · 일상 대화 장면: 장면 5(점심, 구어체 리듬·정치 농담), 장면 8(어머니 전화, 축구·종교·음식)
+> - 난이도: B1- · 첩보 기술: 증거 보관 기록(cadeia de custódia) — 받은 서류마다 날짜·시간·인수인계·상태를 적고 사진과 봉인으로 남겨, 나중에 법정에서 증거로 인정받게 하는 방법 · 일상 대화 장면: 장면 5(점심, 구어체 리듬·정치 농담), 장면 8(어머니 전화, 축구·종교·음식)
 > - 말투·방언 포인트: 라이문다는 마라냥 억양("égua" 정도의 가벼운 북동부 느낌), 엘레나는 미나스("uai", "trem"), 타데우는 페르남부쿠("oxente", "visse?"), 카이우는 리우("caraca", "pô", "tá ligado")
 
 ## 핵심 표현
@@ -11,7 +11,7 @@
 - **bater (com)** — 서로 맞아떨어지다. "Não bate." = 안 맞아요
 - **empresa de fachada** — 간판만 있는 위장 회사
 - **laranja** — 바지사장, 이름만 빌려준 명의자
-- **conciliação** — 서류·금액을 서로 대조해 맞춰 보는 일
+- **cadeia de custódia** — 증거 보관 기록(증거를 누가 언제 어떤 상태로 다뤘는지 끊김 없이 남기는 것)
 - **passar batido** — 눈에 안 띄고 그냥 지나가다
 - **tá na cara** — 뻔하다, 누가 봐도 분명하다
 - **cair a ficha** — 퍼뜩 깨닫다
@@ -68,8 +68,8 @@
 014. KAIO: Já? Eu achei que a gente ia passar a manhã inteira só conferindo carimbo. O que a senhora viu, doutora?
      카이우: 벌써요? 전 오전 내내 도장만 확인하게 될 줄 알았는데요. 뭘 보셨어요, 박사님?
 
-015. VERA: Eu vi um trem que não fecha. Termine o café, e a gente sobe pro quarto. Hoje eu vou te ensinar a conferir três papéis ao mesmo tempo.
-     베라: 안 맞아떨어지는 게 하나 보였어요. 커피를 마저 마시고 방으로 올라가요. 오늘은 서류 세 장을 한꺼번에 대조하는 법을 가르쳐 줄게요.
+015. VERA: Eu vi um trem que não fecha. Termine o café, e a gente sobe pro quarto. Hoje eu vou te ensinar a guardar prova do jeito que a Justiça aceita.
+     베라: 안 맞아떨어지는 게 하나 보였어요. 커피를 마저 마시고 방으로 올라가요. 오늘은 증거를 법원이 인정하는 방식으로 보관하는 법을 가르쳐 줄게요.
 
 ### 장면 2 — 하숙집 2층 방, 오전 (베라가 증거 보관 기록 쓰는 법을 보여 준다)
 016. VERA: Olha só. Em cima da mesa eu botei três pilhas de papel e uma folha em branco. Essa folha é a mais importante de todas: a ficha de custódia. Todo papel que passa pela minha mão entra nela, com dia, hora, quem entregou e quem recebeu.
@@ -96,8 +96,8 @@
 023. KAIO: Transporte especial. Parece bom e vago ao mesmo tempo. Quem escreve "especial" normalmente está escondendo alguma coisa.
      카이우: 특수 운송이라. 그럴듯하면서도 모호하네요. "특수"라고 쓰는 사람은 보통 뭔가를 감추고 있죠.
 
-024. VERA: Boa percepção. Eu registro na ficha: nota número um, recebida do Cássio na terça, sem rasuras, sem grampo. Agora o pedido de compra e o comprovante de entrega correspondentes. Os três eu fotografo em ordem e coloco no envelope um, dois e três.
-     베라: 좋은 감각이에요. 카드에 적어요. 송장 1번, 화요일에 카시우에게서 수령, 지운 흔적 없음, 스테이플러 자국 없음. 이제 대응하는 주문서와 납품 확인서도 순서대로 사진을 찍어 1, 2, 3번 봉투에 넣어요.
+024. VERA: Boa percepção. Eu registro na ficha: nota número um, recebida no pacote da quebra de sigilo, sem rasuras, sem grampo. Agora o pedido de compra e o comprovante de entrega correspondentes. Os três eu fotografo em ordem e coloco no envelope um, dois e três.
+     베라: 좋은 감각이에요. 카드에 적어요. 송장 1번, 법원 비밀 해제 자료 묶음에서 수령, 지운 흔적 없음, 스테이플러 자국 없음. 이제 대응하는 주문서와 납품 확인서도 순서대로 사진을 찍어 1, 2, 3번 봉투에 넣어요.
 
 025. KAIO: E quando a gente lê os três juntos, o que aparece?
      카이우: 그리고 셋을 함께 읽으면 뭐가 나오나요?
@@ -160,8 +160,8 @@
 044. KAIO: Três empresas e um telefone só. Quem dirige três empresas de fachada com o mesmo celular está com pressa, ou então não acredita que alguém vai olhar.
      카이우: 회사 셋에 전화 하나라. 위장 회사 셋을 같은 휴대폰으로 운영하는 사람은 급하거나, 아니면 아무도 안 볼 거라고 믿는 거야.
 
-045. VERA: Ou acha que a fiscalização é lenta. Tadeu, você consegue me mandar as três notas dessas empresas? Eu quero fazer a conciliação com o mesmo método.
-     베라: 아니면 감독이 느리다고 생각하는 거겠죠. 타데우, 그 세 회사의 송장들을 저한테 보내 줄 수 있어요? 같은 방법으로 대조해 보고 싶어요.
+045. VERA: Ou acha que a fiscalização é lenta. Tadeu, você consegue me mandar as três notas dessas empresas? Eu quero registrar cada uma na ficha de custódia, com o mesmo método.
+     베라: 아니면 감독이 느리다고 생각하는 거겠죠. 타데우, 그 세 회사의 송장들을 저한테 보내 줄 수 있어요? 같은 방법으로 보관 기록 카드에 올리고 싶어요.
 
 046. TADEU: Mando agora. Mas me dá uma ajuda, Vera: o que eu devo procurar pra não ficar só olhando número? Eu fico perdido quando é muita nota.
      타데우: 지금 보낼게요. 그런데 도와줘요, 베라. 숫자만 쳐다보지 않으려면 뭘 찾아야 하나요? 송장이 많으면 전 헤매거든요.
@@ -271,14 +271,14 @@
 080. VERA: Calma, Cássio. Respira. Aqui é só uma padaria, e eu estou tomando um suco. Para as pessoas, somos dois conhecidos conversando sobre a vida. Senta aqui, e fala baixo.
      베라: 진정해요, 카시우. 숨 쉬세요. 여긴 그냥 빵집이고 전 주스를 마시고 있어요. 사람들 눈에 우린 인생 얘기하는 지인 둘이에요. 여기 앉아서 조용히 말하세요.
 
-081. CÁSSIO: Obrigado. Eu tenho o coração acelerado desde ontem. Dormi duas horas, e minha esposa já perguntou se eu estava doente. Eu disse que era só a pressão do trabalho.
-     카시우: 고맙습니다. 어제부터 심장이 빨리 뛰어요. 두 시간밖에 못 잤고 아내가 어디 아프냐고 물었어요. 일 스트레스일 뿐이라고 답했습니다.
+081. CÁSSIO: Obrigado. Eu tenho o coração acelerado desde aquela quinta, desde a conversa na confeitaria. Dormi duas horas, e minha esposa já perguntou se eu estava doente, mesmo com aquele carro da PF parado na nossa rua. Eu disse que era só a pressão do trabalho.
+     카시우: 고맙습니다. 그 목요일 제과점에서 대화한 뒤로 계속 심장이 빨리 뛰어요. 두 시간밖에 못 잤고 아내가 어디 아프냐고 물었어요, 우리 동네 길에 연방경찰 차가 서 있는데도요. 일 스트레스일 뿐이라고 답했습니다.
 
 082. VERA: Você fez bem. Agora me conta o que você viu. Eu não quero que você traga papel nenhum hoje. Só quero ouvir.
      베라: 잘했어요. 이제 본 걸 얘기해 줘요. 오늘은 서류는 하나도 가져오지 말길 바랐어요. 듣기만 할게요.
 
-083. CÁSSIO: No meu banco, entram transferências da Norte Óleo Serviços toda semana. Elas vão para empresas pequenas, e os valores são sempre muito parecidos. Eu nunca tinha reparado, mas na semana passada o sistema mostrou os números lado a lado.
-     카시우: 우리 은행에는 노르치 오레우 서비스에서 매주 송금이 들어옵니다. 작은 회사들로 가고, 금액은 항상 아주 비슷해요. 전엔 몰랐는데 지난주에 시스템이 숫자를 나란히 보여 주었어요.
+083. CÁSSIO: No meu banco, entram transferências da Norte Óleo Serviços toda semana. Elas vão para empresas pequenas, e os valores são sempre muito parecidos. Eu nunca tinha reparado, porque as ordens chegam por telefone, uma de cada vez, mas depois da nossa conversa eu pedi pro sistema mostrar os números lado a lado.
+     카시우: 우리 은행에는 노르치 오레우 서비스에서 매주 송금이 들어옵니다. 작은 회사들로 가고, 금액은 항상 아주 비슷해요. 전엔 몰랐어요, 지시가 전화로 한 건씩 오니까요. 그런데 우리 대화 뒤에 시스템에 숫자를 나란히 보여 달라고 했어요.
 
 084. VERA: Valores parecidos quanto? Dá um exemplo, sem dizer nome de cliente.
      베라: 얼마나 비슷한데요? 고객 이름은 말하지 말고 예를 들어 봐요.
@@ -289,8 +289,8 @@
 086. VERA: Fracionamento clássico. Eles quebram um pagamento grande em vários menores pra passar batido. E quem aprova essas transferências lá dentro?
      베라: 전형적인 쪼개기네요. 큰 결제를 여러 개 작은 걸로 깨서 눈에 안 띄게 하는 거죠. 그리고 그 안에서 이 송금을 승인하는 사람은 누구예요?
 
-087. CÁSSIO: Aí é que está o meu problema, doutora. Eu aprovei algumas. O sistema deixou passar, a ordem veio de cima, e eu achei que era rotina. Se alguém olhar isso, o meu nome aparece em todo canto.
-     카시우: 바로 그게 제 문제입니다, 박사님. 제가 몇 건을 승인했어요. 시스템이 통과시켰고 지시는 위에서 왔으며, 전 일상 업무인 줄 알았어요. 누가 이걸 보면 제 이름이 곳곳에 나옵니다.
+087. CÁSSIO: Aí é que está o meu problema, doutora. Eu aprovei algumas, como o senhor Carlos já sabe. O sistema deixou passar, a ordem veio por telefone, de cima, e no começo eu achei que era rotina. Se alguém olhar isso, o meu nome aparece em todo canto.
+     카시우: 바로 그게 제 문제입니다, 박사님. 카를루스 씨가 이미 아시듯 제가 몇 건을 승인했어요. 시스템이 통과시켰고 지시는 위에서 전화로 왔으며, 처음엔 일상 업무인 줄 알았어요. 누가 이걸 보면 제 이름이 곳곳에 나옵니다.
 
 088. VERA: Eu entendo o seu medo, Cássio. Mas ouve bem: quem entende de banco sabe distinguir quem fez de propósito de quem foi enganado. E você está aqui falando comigo, e isso conta muito.
      베라: 두려움은 이해해요, 카시우. 하지만 잘 들어요. 은행을 아는 사람은 고의로 한 사람과 속은 사람을 구별할 줄 알아요. 그리고 당신은 지금 여기서 저와 얘기하고 있고, 그건 아주 중요해요.
@@ -326,8 +326,8 @@
 098. HELENA: Um homem com medo pode ser um bom informante, ou pode ser um problema. Mantenha a distância dele por enquanto. Quem deve conduzir esse contato é a Vera, e você fica de olho de longe.
      엘레나: 겁먹은 사람은 좋은 정보원이 될 수도, 문제가 될 수도 있어. 일단 거리를 둬. 이 접촉은 베라가 이끌고, 너는 멀리서 지켜봐.
 
-099. KAIO: Perfeito. Outra coisa, chefe: a Vera quer reforçar a conciliação das notas das três empresas de fachada, e o Tadeu está montando a planilha. A gente deve ter um quadro mais completo amanhã.
-     카이우: 알겠습니다. 팀장님, 또 하나 있어요. 베라 박사님이 위장 회사 세 곳의 송장 대조를 보강하고 싶어 하고, 타데우가 표를 만들고 있어요. 내일이면 더 완전한 그림이 나올 거예요.
+099. KAIO: Perfeito. Outra coisa, chefe: a Vera quer reforçar a ficha de custódia das notas das três empresas de fachada, e o Tadeu está montando a planilha. A gente deve ter um quadro mais completo amanhã.
+     카이우: 알겠습니다. 팀장님, 또 하나 있어요. 베라 박사님이 위장 회사 세 곳의 송장 보관 기록 카드를 보강하고 싶어 하고, 타데우가 표를 만들고 있어요. 내일이면 더 완전한 그림이 나올 거예요.
 
 100. HELENA: Ótimo. Quero também que vocês anotem tudo que o Anselmo Pires fez nesse período. Datas, viagens, reuniões. Se tem dinheiro saindo, tem um homem decidindo por trás.
      엘레나: 좋아. 안셀무 피리스가 이 기간 동안 한 일도 전부 기록해 줘. 날짜, 출장, 회의. 돈이 나간다면 뒤에서 결정하는 사람이 있는 거니까.

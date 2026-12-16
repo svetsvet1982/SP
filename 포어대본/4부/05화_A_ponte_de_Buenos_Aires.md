@@ -24,8 +24,8 @@
 ## 대본
 
 ### 장면 1 — 에세이사 공항 입국장, 월요일 오전 9시 (컷아웃 계획)
-001. TADEU: Chegamos, Kaio. Respira esse ar de fim de inverno portenho, porque nos próximos quatro dias a gente vai viver de empanada, café e muita conversa com cara de paisagem.
-     타데우: 도착했어요, 카이우. 이 부에노스아이레스 겨울 끝자락 공기를 들이마셔요. 앞으로 나흘은 엠파나다, 커피, 그리고 시치미 뗀 얼굴로 하는 대화로 살 거니까요.
+001. TADEU: Chegamos, Kaio. Respira esse ar de começo de inverno portenho, porque nos próximos quatro dias a gente vai viver de empanada, café e muita conversa com cara de paisagem.
+     타데우: 도착했어요, 카이우. 이 부에노스아이레스 겨울 초입 공기를 들이마셔요. 앞으로 나흘은 엠파나다, 커피, 그리고 시치미 뗀 얼굴로 하는 대화로 살 거니까요.
 
 002. KAIO: Eu respiro, mas o frio já entrou no meu casaco carioca e tá fazendo greve. Caraca, eu achei que fosse só um friozinho, e aqui tá mais perto de congelador de sorveteria.
      카이우: 숨은 쉬는데 추위가 이미 내 카리오카 코트 안으로 들어와 파업 중이에요. 아이고, 그냥 쌀쌀한 줄 알았는데 여긴 아이스크림 가게 냉동고에 가깝네요.

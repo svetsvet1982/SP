@@ -3,22 +3,23 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아(ABIN 안전가옥, 메트로, 버스, 쇼핑센터, 카이우의 아파트) · 시점/날짜: 4부 1막 후반, 금요일 하루
 > - 등장인물: KAIO, HELENA, TADEU, DONA NEIDE(전화), ARNALDO PEIXOTO(의료용품 유통업자, 61세, 겁 많은 정보원, 전화 목소리), LUÍZA, ÍCARO
-> - 난이도: B1 · 첩보 기술: 감시탐지 경로(SDR) — 미행이 붙었는지 확인하려고 일부러 길을 꼬아 걷고, 같은 얼굴이 두 번 나타나는지 확인하는 기술 · 일상 대화 장면: 장면 2(어머니와 전화: 축구·성당·음식), 장면 3(정치 농담), 장면 8(가족 저녁: 축구·유머)
+> - 난이도: B1 · 첩보 기술: 접선 신호(sinais de contato) — 정보원과 미리 약속한 인식 신호·안전 신호·경고 신호를 두 개 이상 겹쳐 확인하고, 하나라도 어긋나면 만남을 중단하는 방법 · 일상 대화 장면: 장면 2(어머니와 전화: 축구·성당·음식), 장면 3(정치 농담), 장면 8(가족 저녁: 축구·유머)
 > - 말투·방언 포인트: 카이우=리우(caraca, pô, tá ligado), 엘레나=미나스(uai, trem, nó), 타데우=페르남부쿠(oxente, visse?, arretado)
 
 ## 핵심 표현
-- **tirar o time de campo** — (관용구) 슬그머니 빠지다, 작전에서 철수하다
-- **estar na cola de alguém** — 누군가를 바짝 뒤쫓다, 미행하다
-- **cara conhecida** — 낯익은 얼굴(같은 사람이 두 번 보일 때 쓰는 말)
+- **tirando o time de campo** — (관용구) 슬그머니 빠지다, 작전에서 철수하다
+- **na sua cola** — 바짝 뒤쫓다, 미행하다
 - **coincidência demais** — 우연이라기엔 너무 잦음
-- **dar uma volta** — 한 바퀴 돌다, 일부러 돌아가다
+- **sinal de segurança** — 안전 신호(괜찮다는 약속된 표시)
+- **sinal certo, cena errada** — 신호는 맞는데 상황이 틀림
 - **fazer hora** — 시간을 때우다
 - **sem dar bandeira** — 티 내지 않고
-- **ficar de olho** — 지켜보다, 주시하다
-- **nota fiscal** — 세금계산서, 거래 명세서
+- **café frio** — (작전 암호) 즉시 철수하라는 뜻
+- **notas fiscais** — 세금계산서, 거래 명세서
 - **pé no chão** — 현실적인 태도(신중함)
-- **dar com a língua nos dentes** — 비밀을 입 밖에 내다
+- **dei com a língua nos dentes** — 비밀을 입 밖에 내다
 - **de cabo a rabo** — 처음부터 끝까지
+- **banco de reservas** — 후보 벤치
 - **você comeu?** — (네이지 부인의 입버릇) 밥은 먹었니?
 
 ## 대본
@@ -422,8 +423,8 @@
 130. KAIO: Então o Gringo está ligado à parte logística da equipe, e Luanda não é só um ponto de chegada. É onde o dinheiro e os equipamentos passam por um intermediário local.
      카이우: 그러니까 그링구는 팀의 물류 파트와 연결돼 있고, 루안다는 단순 도착지가 아니라 돈과 장비가 현지 중개인을 거쳐 가는 곳이네요.
 
-131. HELENA: O corretor que opera em Luanda aparece na papelada como "M. Kiala", e é o mesmo Mateus Kiala que você já contatou como Rafael: quarenta e quatro anos, intermediário de contratos de segurança.
-     엘레나: 루안다에서 활동하는 중개인은 서류에 "M. 키알라"로 나오는데, 당신이 라파엘로 이미 접촉한 바로 그 마테우스 키알라예요. 44세, 보안 계약 중개인이고요.
+131. HELENA: O corretor que opera em Luanda aparece na papelada como "M. Kiala", e é o mesmo Mateus Kiala que você já contatou na semana passada: quarenta e quatro anos, intermediário de contratos de segurança.
+     엘레나: 루안다에서 활동하는 중개인은 서류에 "M. 키알라"로 나오는데, 당신이 지난주에 이미 접촉한 바로 그 마테우스 키알라예요. 44세, 보안 계약 중개인이고요.
 
 132. TADEU: Mas pra chegar nele, eu acho que a gente precisa passar pelo Gringo primeiro, que tá em Buenos Aires. Segundo os dados, ele recebe peças e ferramenta por um fornecedor de lá.
      타데우: 하지만 그에게 가려면 먼저 부에노스아이레스에 있는 그링구를 거쳐야 할 것 같아요. 자료에 따르면 거기 납품업자를 통해 부품과 공구를 받아요.

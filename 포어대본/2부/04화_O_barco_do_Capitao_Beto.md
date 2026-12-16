@@ -13,13 +13,11 @@
 - **conhecimento de embarque** — 선적 증서(화물이 배에 실렸다는 서류)
 - **peso declarado** — 서류에 적힌 무게
 - **calado** — 배가 물에 잠기는 깊이(흘수)
-- **a olho nu** — 도구 없이 맨눈으로
 - **cadeia de custódia** — 증거 보관 사슬(누가 언제 만졌는지의 기록)
 - **passagem de mão** — 증거를 넘겨주는 인계
 - **fazer vista grossa** — 알면서 모른 척 눈감아 주다
-- **lacrar** — 봉인하다
+- **lacrado** — 봉인된
 - **puxar assunto** — 말을 걸어 대화를 시작하다
-- **dar um jeito** — 어떻게든 방법을 찾다
 - **tá ligado** — (구어) 알지? 알겠지?
 - **pra valer** — 진짜로, 제대로
 
