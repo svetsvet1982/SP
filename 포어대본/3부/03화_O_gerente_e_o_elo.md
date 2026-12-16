@@ -122,8 +122,8 @@
 031. KAIO: Isso é o que eu chamo de cutout, uma pessoa no meio, que leva o convite sem saber o motivo verdadeiro. Funciona, mas só se essa pessoa estiver protegida. A senhora tem alguém assim em mente?
      카이우: 제가 컷아웃이라고 부르는 거죠, 가운데 있는 사람이 진짜 이유를 모른 채 초대를 전달하는 거예요. 통하지만 그 사람이 보호받아야만 가능하고요. 염두에 둔 사람이 있나요?
 
-032. VERA: Tenho o meu sobrinho Davi, vinte e oito anos, contador, que joga futsal com o Cássio toda quinta-feira. Ele é de confiança, mas é meu sangue, e eu não aceito pôr ele em perigo. Se tiver risco, eu digo não agora.
-     베라: 조카 다비가 있어요, 스물여덟 살 회계사이고 매주 목요일 카시우와 풋살을 해요. 믿을 만하지만 제 피붙이라서 위험에 빠뜨리는 건 안 돼요. 위험이 있으면 지금 거절할게요.
+032. VERA: Tenho o meu sobrinho Davi, vinte e oito anos, contador, que joga futsal com o Cássio toda quarta-feira. Ele é de confiança, mas é meu sangue, e eu não aceito pôr ele em perigo. Se tiver risco, eu digo não agora.
+     베라: 조카 다비가 있어요, 스물여덟 살 회계사이고 매주 수요일 카시우와 풋살을 해요. 믿을 만하지만 제 피붙이라서 위험에 빠뜨리는 건 안 돼요. 위험이 있으면 지금 거절할게요.
 
 033. KAIO: Doutora, eu também não aceito. A regra é simples: ele leva um convite pra um café, sem nome meu e sem tema de trabalho. Ele não sabe de nada, e se alguém perguntar, ele só passou um recado de um conhecido da tia.
      카이우: 박사님, 저도 안 받아들입니다. 규칙은 간단해요. 그는 제 이름도 업무 주제도 없이 커피 초대만 전하고, 아무것도 모르며, 누가 물으면 이모 지인의 메시지를 전했을 뿐이라고 하는 겁니다.
@@ -360,8 +360,8 @@
 108. KAIO: Santarém, a mesma cidade da filial da Madeireira Rio Claro. Isso fecha mais um lado do triângulo, e não é coincidência. Quer dizer que as pessoas que me seguem trabalham pra mesma estrutura que recebe o dinheiro.
      카이우: 산타렝, 마데이레이라 히우 클라루 지사와 같은 도시네요. 삼각형의 변 하나가 더 닫혔고 우연이 아니에요. 저를 따라다니는 사람들이 돈을 받는 같은 구조를 위해 일한다는 뜻입니다.
 
-109. HELENA: É o que parece, mas não confirma. Eu ainda quero olhar a empresa Ferrovia Verde, e quero entender se tem laço com Anselmo Pires. Agora, outra coisa: o Tadeu viu uma movimentação estranha no sistema de monitoramento marítimo. O MV Estrela Boreal está com o transponder desligado desde ontem.
-     엘레나: 그렇게 보이지만 확정은 아니에요. 훼호비아 베르지 회사를 더 들여다보고 안셀무 피르스와 관련이 있는지 알고 싶어요. 그리고 다른 것, 타데우가 해상 감시 시스템에서 이상한 움직임을 봤어요. MV 에스트렐라 보레알의 위치 송신기가 어제부터 꺼져 있어요.
+109. HELENA: É o que parece, mas não confirma. Eu ainda quero olhar a empresa Ferrovia Verde, e quero entender se tem laço com Anselmo Pires. Agora, outra coisa: o Tadeu viu uma movimentação estranha no sistema de monitoramento marítimo. O MV Estrela Boreal está com o transponder desligado desde terça-feira.
+     엘레나: 그렇게 보이지만 확정은 아니에요. 훼호비아 베르지 회사를 더 들여다보고 안셀무 피르스와 관련이 있는지 알고 싶어요. 그리고 다른 것, 타데우가 해상 감시 시스템에서 이상한 움직임을 봤어요. MV 에스트렐라 보레알의 위치 송신기가 화요일부터 꺼져 있어요.
 
 110. KAIO: O navio apagou a luz. Isso é novo, e isso me preocupa. Um navio que desliga o transponder quer não ser visto, e navio não faz isso à toa. Será que alguém descobriu que a gente estava olhando a nota fiscal dele?
      카이우: 배가 불을 껐군요. 새로운 일이고 걱정됩니다. 위치 송신기를 끄는 배는 보이고 싶지 않은 거고, 이유 없이 그러지 않죠. 우리가 그 배의 송장을 보고 있다는 걸 누군가 알아챈 걸까요?
@@ -452,8 +452,8 @@
 138. KAIO: Pode falar, dona Helena, estou ouvindo, e tô seguro. O Nando está comigo, a moto está pronta. O que o Tadeu achou?
      카이우: 말씀하세요, 팀장님, 듣고 있고 안전합니다. 난두와 함께 있고 오토바이도 준비됐어요. 타데우가 뭘 찾았나요?
 
-139. HELENA: Uma mensagem apagada, mas recuperada, enviada de um número de Belém para o rapaz de camisa clara, dois dias atrás. Diz só isto: "O consultor está conversando com o banco. Resolve antes da quinta." E hoje é sábado, Kaio. Quinta já passou, e vocês dois estavam no café.
-     엘레나: 삭제됐다가 복구된 메시지로, 이틀 전 벨렝 번호에서 밝은 셔츠 청년에게 보낸 거예요. 이렇게만 적혀 있어요. "컨설턴트가 은행과 이야기하고 있다. 목요일 전에 해결해라." 그런데 오늘은 토요일이에요, 카이우. 목요일은 지났고 두 사람은 카페에 있었죠.
+139. HELENA: Uma mensagem apagada, mas recuperada, enviada de um número de Belém para o rapaz de camisa clara, na terça-feira. Diz só isto: "O consultor está conversando com o banco. Resolve antes de quinta." E hoje é sábado, Kaio. Quinta já passou, e vocês dois estavam no café.
+     엘레나: 삭제됐다가 복구된 메시지로, 화요일에 벨렝 번호에서 밝은 셔츠 청년에게 보낸 거예요. 이렇게만 적혀 있어요. "컨설턴트가 은행과 이야기하고 있다. 목요일 전에 해결해라." 그런데 오늘은 토요일이에요, 카이우. 목요일은 지났고 두 사람은 카페에 있었죠.
 
 140. KAIO: Então eles sabiam da quinta. Isso quer dizer que alguém contou do encontro, ou que alguém estava de olho no Cássio, ou no Davi, ou na própria Vera. Dona Helena, eu preciso voltar pra pensão agora, e a doutora precisa ser avisada ainda hoje.
      카이우: 그럼 목요일을 알고 있었다는 거네요. 누군가 만남을 알렸거나 카시우나 다비나 베라 박사님 본인을 감시했다는 뜻이에요. 팀장님, 지금 하숙집에 돌아가야 하고 박사님께 오늘 안에 알려야 합니다.

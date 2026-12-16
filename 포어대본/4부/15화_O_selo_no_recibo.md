@@ -9,16 +9,14 @@
 ## 핵심 표현
 - **tirar a limpo** — 진상을 낱낱이 밝히다, 확실히 해 두다
 - **pôr os pingos nos is** — 모든 것을 분명히 짚어 정리하다
-- **bater o martelo** — 최종 결정을 내리다
 - **ficar sem chão** — 충격으로 발 디딜 곳을 잃은 기분이 되다
 - **fazer vista grossa** — 알면서 모른 척하다, 눈감아 주다
 - **abrir o jogo** — 사실을 솔직히 털어놓다
 - **ficar a ver navios** — 허탕 치다, 아무것도 얻지 못하다
 - **ir até o fim** — 끝까지 가다
 - **jogar a toalha** — 포기하다
-- **dar a volta por cima** — 역경을 딛고 일어서다
+- **dar sinal de vida** — 연락하다, 살아 있다는 기척을 보이다
 - **chover no molhado** — 이미 아는 말을 되풀이하다
-- **ser a gota d'água** — 참을 한계를 넘는 마지막 계기가 되다
 - **estar por um fio** — 간신히 버티는 상태이다
 - **a ponta do iceberg** — 빙산의 일각
 

@@ -189,8 +189,8 @@
 054. KAIO: Ótimo, isso me ajuda. Se eu conseguir ver um exemplo de mensagem original, posso medir o tamanho das frases e propor um padrão que renda mais. Você me manda alguma?
      카이우: 좋아요, 도움이 되네요. 원본 메시지 예시를 볼 수 있다면 문장 길이를 재서 더 잘 먹히는 패턴을 제안할 수 있어요. 하나 보내 주실래요?
 
-055. DUDU: Mando agora, ó. Mas só essas três, que o resto tem coisa pessoal e eu não gosto de mostrar. E não espalha, hein, que a Rosana pega no meu pé por qualquer vazamento.
-     두두: 지금 보내지, 자. 하지만 이 세 개만이야, 나머지엔 개인적인 내용이 있어서 보여 주기 싫어. 그리고 퍼뜨리지 마, 호자나는 유출이라면 사사건건 내게 잔소리하니까.
+055. DUDU: Mando agora, ó. Mas só essas três, que o resto tem coisa pessoal e eu não gosto de mostrar. E não espalha, hein, que a Rosana adora pegar no pé por qualquer vazamento.
+     두두: 지금 보내지, 자. 하지만 이 세 개만이야, 나머지엔 개인적인 내용이 있어서 보여 주기 싫어. 그리고 퍼뜨리지 마, 호자나는 유출이라면 사사건건 잔소리하길 좋아하니까.
 
 056. KAIO: Fica tranquilo, eu sou um túmulo. Cliente que fala demais perde cliente, e o Renato Medeiros ainda quer pagar o aluguel de Niterói até o fim do ano.
      카이우: 안심하세요, 저는 무덤이에요. 말이 많은 컨설턴트는 고객을 잃고, 레나투 메데이루스는 올해 말까지 니테로이 월세를 내야 하거든요.
@@ -349,7 +349,7 @@
 106. KAIO: Ótimo. Outra coisa: ela mencionou a Farol Criativo e disse que o meu nome apareceu num e-mail onde a empresa é citada. Eu nunca estive nesse e-mail, então alguém colocou o Renato lá de propósito.
      카이우: 좋아요. 또 하나, 그녀가 파롤 크리아치부를 언급하면서 그 회사가 나온 이메일에 제 이름이 있었다고 했어요. 저는 그 이메일에 없었으니, 누군가 일부러 레나투를 거기에 넣은 거예요.
 
-107. TADEU: Isso é estranho. Ou ela mentiu para te testar, jogou verde para colher maduro, ou alguém dentro do estúdio já sabe que o Renato foi criado e quer ver como você reage.
+107. TADEU: Isso é estranho. Ou ela mentiu para te testar, tentou jogar verde para colher maduro, ou alguém dentro do estúdio já sabe que o Renato foi criado e quer ver como você reage.
      타데우: 이상하네요. 그녀가 당신을 시험하려고 거짓말을 해서 떠본 것이거나, 스튜디오 안의 누군가가 이미 레나투가 만들어진 인물이라는 걸 알고 당신의 반응을 보려는 거예요.
 
 108. KAIO: Prefiro a primeira hipótese, porque é a menos assustadora. Mas se for a segunda, a nossa cobertura tem um vazamento, e eu preciso saber de onde veio antes que alguém junte as peças.

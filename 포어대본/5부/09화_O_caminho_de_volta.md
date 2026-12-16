@@ -10,19 +10,15 @@
 - **rota de detecção** — 감시탐지 경로(미행 여부를 확인하려고 짜는 이동 경로)
 - **perder o rastro** — 흔적을 놓치다, 미행을 따돌리다
 - **dar uma volta** — 한 바퀴 돌다, 일부러 돌아가다
-- **no mesmo barco** — 같은 처지에 있는, 한배를 탄
 - **cara a cara** — 얼굴을 맞대고, 직접
 - **ficar na bronca** — 곤란한 일에 얽히다, 책임을 뒤집어쓰다(리우 구어체)
 - **matar a saudade** — 그리움을 달래다
 - **dar uma força** — 도와주다(구어체)
 - **encher o saco** — 지겹게 하다, 귀찮게 하다(구어체)
 - **ficar de queixo caído** — 놀라서 입이 벌어지다
-- **não é a minha praia** — 내 취향/분야가 아니다
 - **sem rodeios** — 돌려 말하지 않고
 - **pôr as cartas na mesa** — 속내를 다 밝히다
-- **puxar o saco** — 아첨하다
 - **meter o bedelho** — 남의 일에 참견하다
-- **tá ligado** — 알지, 무슨 말인지 알지(구어체 추임새)
 - **a gente** — 우리(구어체 1인칭 복수)
 - **de olho** — 주시하여, 감시하며
 

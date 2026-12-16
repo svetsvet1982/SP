@@ -79,8 +79,8 @@
 017. BRUNO: E quem foi o contato do cliente nessa obra? Eu quero um nome, porque um consultor de verdade lembra do nome de quem pagou o honorário dele.
      브루누: 그 공사에서 고객 쪽 담당은 누구였죠? 이름을 원해요, 진짜 컨설턴트는 자기 수수료를 낸 사람의 이름을 기억하니까요.
 
-018. KAIO: Foi o engenheiro Sérgio Pacheco, da empresa logística. Um sujeito simpático, que só falava de futebol. Era torcedor do Fluminense e vivia dizendo que o Rogério era "azarado" porque torcia pro time errado.
-     카이우: 물류 회사의 엔지니어 세르지우 파셰쿠였습니다. 축구 얘기만 하는 상냥한 사람이었고, 플루미넨시 팬이라 제가 응원하는 팀이 틀려서 "운이 없다"고 늘 말했죠.
+018. KAIO: Foi o engenheiro Sérgio Pacheco, da empresa logística. Um sujeito simpático, que só falava de futebol. Era torcedor do Vila Rubra e vivia dizendo que o Rogério era "azarado" porque torcia pro time errado.
+     카이우: 물류 회사의 엔지니어 세르지우 파셰쿠였습니다. 축구 얘기만 하는 상냥한 사람이었고, 빌라 후브라 팬이라 제가 응원하는 팀이 틀려서 "운이 없다"고 늘 말했죠.
 
 019. TADEU: Ah, esse detalhe do futebol eu vou botar na ficha dele! Cobertura boa não é gato por lebre, tem um comentário humano que ninguém pediu, e esse "azarado" é ouro puro.
      타데우: 아, 그 축구 디테일은 신상 기록에 넣을게요! 좋은 위장은 아무도 안 시킨 인간적인 코멘트가 있는데, 그 "운이 없다"는 말이 순금이에요.
