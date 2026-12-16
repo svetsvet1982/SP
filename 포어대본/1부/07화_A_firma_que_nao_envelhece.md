@@ -75,8 +75,8 @@
 
 ### 장면 2 — ABIN, sala de casos, segunda-feira de manhã (엘레나와 카이우가 티앙이라는 정보원의 관리 카드를 만든다)
 
-016. TADEU: Antes de a dona Helena entrar, o resultado do laboratório, em dez segundos. A assinatura do alvará é impressa a toner, o papel é mais novo que a data do documento e o carimbo é verdadeiro. Igualzinha a uma cópia colada num documento oficial.
-     타데우: 엘레나 팀장님 들어오시기 전에 연구소 결과를 10초로 말할게. 허가서 서명은 토너로 인쇄된 거고, 종이는 문서 날짜보다 새것이고, 도장은 진짜야. 공식 문서에 붙인 복사본이랑 똑같아.
+016. TADEU: Antes de a dona Helena entrar, o resultado do laboratório, em dez segundos. A assinatura do alvará é impressa a toner, com um retoque de caneta por cima só pra dar relevo, o papel é mais novo que a data do documento e o carimbo é verdadeiro. Igualzinha a uma cópia colada num documento oficial.
+     타데우: 엘레나 팀장님 들어오시기 전에 연구소 결과를 10초로 말할게. 허가서 서명은 토너로 인쇄된 거고 위에 펜으로 살짝 덧쓴 흔적이 있어서 필적 대조는 가능해, 종이는 문서 날짜보다 새것이고, 도장은 진짜야. 공식 문서에 붙인 복사본이랑 똑같아.
 
 017. KAIO: Então a gente precisa de alguém de dentro que explique como esse papel entrou no instituto. E o único que fala comigo é o seu Tião, que está com medo de tudo, até do próprio celular.
      카이우: 그럼 그 서류가 어떻게 연구소에 들어왔는지 설명해 줄 내부 사람이 필요해. 그런데 나랑 말하는 사람은 티앙 씨뿐이고, 그분은 휴대폰까지 포함해서 모든 걸 무서워하잖아.

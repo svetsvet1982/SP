@@ -42,8 +42,8 @@
 005. HELENA: Tadeu, deixe o laboratório trabalhar em paz. Kaio, me explique de novo o que a gente já sabe, porque eu preciso repetir o resumo pro diretor e não gosto de errar nenhum detalhe.
      엘레나: 타데우, 연구실이 조용히 일하게 둬요. 카이우, 지금까지 아는 걸 다시 설명해 줘요. 국장님께 요약을 반복해야 하는데 세부 사항을 틀리는 건 싫어요.
 
-006. KAIO: Claro. Uma empresa pequena recebeu uma licença de lavra numa área perto do rio, e o processo passou rápido demais pelo IFAN. O responsável pelos papéis é o seu Tião Furtado, que me mostrou o original na sexta e prometeu dizer de quem é a assinatura, mas desde então só atende pela metade.
-     카이우: 물론이죠. 작은 회사가 강 근처 지역의 채굴 허가를 받았는데 IFAN에서 절차가 너무 빨리 통과됐어요. 서류 담당자는 티앙 푸르타두 씨인데, 금요일에 원본을 보여 주며 서명의 주인을 말해 주겠다고 했지만 그 뒤로는 연락이 반쪽짜리예요.
+006. KAIO: Claro. Uma empresa pequena, a Serra Dourada, recebeu uma licença de lavra na mina do Rio Preto, perto do rio, e o processo passou rápido demais pelo IFAN. O responsável pelos papéis é o seu Tião Furtado, que me mostrou o original na sexta e prometeu dizer de quem é a assinatura, mas desde então só atende pela metade.
+     카이우: 물론이죠. 작은 회사 세하 도우라다가 강 근처 리우 프레투 광산의 채굴 허가를 받았는데 IFAN에서 절차가 너무 빨리 통과됐어요. 서류 담당자는 티앙 푸르타두 씨인데, 금요일에 원본을 보여 주며 서명의 주인을 말해 주겠다고 했지만 그 뒤로는 연락이 반쪽짜리예요.
 
 007. HELENA: E hoje você pretende procurar o homem de novo? Eu não gosto de pressa nesse tipo de caso. Um funcionário assustado é como uma panela de pressão: se você mexe demais, ela explode.
      엘레나: 그래서 오늘 그 사람을 다시 찾으려고요? 이런 사건에서 서두르는 건 싫어요. 겁먹은 공무원은 압력솥 같아서 너무 건드리면 터져요.
