@@ -1,8 +1,8 @@
 # 9부 7화 — A casa rachou (집에 금이 갔다)
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아(아사 노르치의 안전가옥, ABIN 사무실, 카이우의 집), 리우(전화)  · 시점/날짜: 9부 2막 중반, 우기가 시작되는 10월 어느 주
-> - 등장인물: KAIO, HELENA, TADEU, JÚLIA, ORESTES, FAUSTO(첫 등장), NEIDE(전화), LUÍZA
-> - 난이도: B1~B2 · 첩보 기술: 카나리아 함정(armadilha do canário) — 같은 문서를 수신자마다 미세하게 다른 버전으로 만들어 어느 버전이 새어 나가는지 보고 누출자를 좁히는 기법 · 일상 대화 장면: 4번(네이지와의 전화, 구어체 리듬/축구), 8번(루이자와 저녁, 유머/정치)
+> - 등장인물: KAIO, HELENA, TADEU, JÚLIA, ORESTES, FAUSTO, NEIDE(전화), LUÍZA
+> - 난이도: B1~B2 · 첩보 기술: 안전가옥 운용(operação de casa segura) — 출입자·열쇠·주소를 아는 사람의 명단을 나누고, 코드를 주기적으로 바꾸고, 위장 설정과 사고 후 격리 기간을 정해 집을 관리하는 방법 · 일상 대화 장면: 4번(네이지와의 전화, 구어체 리듬/축구), 8번(루이자와 저녁, 유머/정치)
 > - 말투·방언 포인트: 카이우=리우 말투(caraca, pô, tá ligado), 엘레나=미나스(uai, trem, nó), 타데우=페르남부쿠(oxente, visse?, arretado), 네이지=리우 어머니 말투, 파우스투=차갑고 정확한 표준어
 
 ## 핵심 표현
@@ -22,6 +22,7 @@
 - **sem querer querendo** — 일부러가 아닌 척하면서 사실은(말장난 표현)
 - **ficar na bronca** — 곤란한 처지에 놓이다, 책임을 뒤집어쓰다
 - **meu filho, você comeu?** — 아들아, 밥 먹었니? (네이지의 입버릇)
+- **esparadrapo** — (비유) 임시방편
 
 ## 대본
 
@@ -281,177 +282,183 @@
 082. ORESTES: É isso mesmo. A verdade é cansativa, mas é a única que a gente consegue repetir em qualquer ordem sem errar, e é por isso que ela ganha no final.
      오레스치스: 그래. 진실은 고되지만 어떤 순서로 반복해도 틀리지 않는 유일한 것이고, 그래서 결국 이기는 거야.
 
-### 장면 6 — ABIN, laboratório de documentos — noite (타데우와 줄리아가 카나리아 버전을 제작한다)
+### 장면 6 — ABIN, laboratório de documentos — noite (타데우와 줄리아가 안전가옥을 다시 닫고 운용 규칙을 새로 짠다)
 
-083. TADEU: Bora trabalhar, Júlia, que o canário não se faz sozinho. Primeiro a gente precisa de um texto que pareça real, mas que não leve ninguém a lugar nenhum.
-     타데우: 일하자, 줄리아, 카나리아는 저절로 안 만들어져. 먼저 진짜 같지만 아무도 어디로도 이끌지 않는 글이 필요해.
+083. TADEU: Bora trabalhar, Júlia, que casa segura rachada não se conserta com esparadrapo. Primeiro a gente trata a Casa de Vidro como se fosse nova, com regras novas, lista nova e código novo, e só depois alguém volta a dormir lá.
+     타데우: 일하자, 줄리아, 금 간 안전가옥은 반창고로 못 고쳐요. 먼저 유리 집을 새 집처럼 다뤄요. 새 규칙, 새 명단, 새 코드를 만들고, 그 뒤에야 누가 거기서 다시 자요.
 
-084. JÚLIA: Então eu escrevo um aviso de mudança de ponto de encontro, com data, rua e horário, e no final uma frase solta sobre o tipo de pão que a pessoa deve levar.
-     줄리아: 그럼 만남 장소 변경 안내를 쓸게요. 날짜, 거리, 시각을 넣고 끝에 가져갈 빵 종류에 대한 문장을 하나 덧붙이고요.
+084. JÚLIA: Eu pensei que a gente só trocava a fechadura. Tem tanta coisa a mais? Eu sou a nova, então me explica como se eu nunca tivesse visto uma casa segura na vida.
+     줄리아: 저는 자물쇠만 바꾸는 줄 알았어요. 그렇게 할 게 많아요? 제가 신입이니까 안전가옥을 한 번도 본 적 없다고 생각하고 설명해 주세요.
 
-085. TADEU: Oxente, pão! Gostei, ninguém imagina que um pão pode entregar um traidor. Mas lembra: cada versão muda uma única coisa, só uma, e a gente anota num caderno de papel.
-     타데우: 어머, 빵이라니! 마음에 들어, 빵이 배신자를 알려 줄 거라곤 아무도 상상 못 하지. 하지만 기억해, 버전마다 딱 하나만 바꾸고 종이 노트에 적는 거야.
+085. TADEU: Tem muita coisa, oxente. A casa segura vive de três listas: quem pode entrar, quem tem a chave e quem sabe o endereço. As três nunca podem ser iguais, porque se forem, um furo derruba tudo de uma vez.
+     타데우: 많아요, 오센트. 안전가옥은 세 가지 명단으로 살아요. 들어올 수 있는 사람, 열쇠를 가진 사람, 주소를 아는 사람이요. 셋이 같으면 안 돼요, 같으면 구멍 하나에 전부 무너지니까요.
 
-086. JÚLIA: Por que papel e não no computador? Eu pensei que o computador fosse mais seguro, já que tem senha.
-     줄리아: 왜 컴퓨터가 아니라 종이예요? 비밀번호가 있으니 컴퓨터가 더 안전한 줄 알았어요.
+086. JÚLIA: Então quem sabe o endereço não necessariamente tem a chave, e quem tem a chave não necessariamente pode entrar sozinho. Isso é o que a dona Helena chama de conhecer só o que precisa conhecer?
+     줄리아: 그럼 주소를 아는 사람이 꼭 열쇠를 갖는 건 아니고, 열쇠를 가진 사람이 혼자 들어갈 수 있는 것도 아니네요. 엘레나 상관님이 필요한 만큼만 안다고 하는 게 이거죠?
 
-087. TADEU: Porque o computador a gente já sabe que alguém andou olhando, visse? Papel só se perde se alguém colocar a mão nele, e eu fico de olho na gaveta.
-     타데우: 컴퓨터는 누가 들여다본 걸 이미 아니까, 알지? 종이는 누가 손을 대야만 없어지는데 서랍은 내가 지켜볼 거야.
+087. TADEU: Isso. Segunda coisa: o código de manutenção muda a cada trinta dias, e quem recebe o código novo assina um caderno de papel. A gente só conta o código em voz baixa, e nunca no mesmo dia em que ele passa a valer.
+     타데우: 맞아요. 두 번째는 유지보수 코드가 30일마다 바뀌고, 새 코드를 받는 사람이 종이 장부에 서명한다는 거예요. 코드는 낮은 목소리로만 말하고, 유효해지는 날과 같은 날에는 절대 알려 주지 않아요.
 
-088. JÚLIA: Fiz três versões. A versão A fala da padaria da Rua Cinco, a B fala da padaria do Largo Verde, e a C fala da padaria da Quadra Dois.
-     줄리아: 세 가지 버전을 만들었어요. A는 5번가 빵집, B는 라르구 베르지 빵집, C는 2번 구역 빵집이에요.
+088. JÚLIA: Por que no papel? Eu pensei que o computador fosse mais seguro, já que tem senha.
+     줄리아: 왜 종이예요? 컴퓨터는 비밀번호가 있으니 더 안전하다고 생각했는데요.
 
-089. TADEU: Perfeito, e eu coloquei uma diferença de horário também, só pra garantir. A versão A diz sete e meia, a B diz oito, a C diz oito e quinze.
-     타데우: 완벽해. 나는 시각도 다르게 넣었어, 확실히 하려고. A는 일곱 시 반, B는 여덟 시, C는 여덟 시 십오 분이야.
+089. TADEU: Porque o computador a gente já sabe que alguém andou olhando, visse? Papel só se perde se alguém colocar a mão nele, e eu fico de olho na gaveta. Terceira coisa: ninguém dorme duas noites seguidas na mesma casa, e ninguém chega sempre pelo mesmo caminho.
+     타데우: 컴퓨터는 누군가 들여다본 걸 이미 아니까요, 아시겠어요? 종이는 누가 손을 대야만 사라지고, 서랍은 제가 지켜봐요. 세 번째는 같은 집에서 이틀 연속 자는 사람이 없고 항상 같은 길로 오는 사람도 없다는 거예요.
 
-090. JÚLIA: Quem vai receber cada versão? A Helena decidiu em pares pra que a gente não aponte o dedo pra uma pessoa só no começo?
-     줄리아: 각 버전은 누가 받아요? 엘레나 국장님이 처음부터 한 사람만 지목하지 않게 둘씩 묶기로 하셨나요?
+090. JÚLIA: E os vizinhos? Quem mora ali ao lado vê a gente entrando e saindo, e eu li que o vizinho curioso é o pior alarme de uma casa segura, porque ele vê tudo e comenta com todo mundo.
+     줄리아: 이웃은요? 옆집 사람이 우리 드나드는 걸 보잖아요, 궁금한 이웃이 안전가옥의 최악의 경보라고 읽었어요, 다 보고 모두에게 얘기하니까요.
 
-091. TADEU: Decidiu. A versão A vai pra ela e pra mim, a B vai pro Kaio e pro Orestes, e a C vai pra você e pro Bruno. Não tem erro, eu repeti três vezes pra mim mesmo.
-     타데우: 정했어. A는 국장님과 나, B는 카이우와 오레스치스, C는 너와 브루누야. 틀림없어, 나 자신에게 세 번 반복했거든.
+091. TADEU: Por isso a casa tem uma história de cobertura: dois funcionários de uma empresa de consultoria que alugam o imóvel para reuniões. Conta de luz paga em dia, lixo posto na hora certa, e um bilhete de feliz Natal para a síndica.
+     타데우: 그래서 집에는 위장 설정이 있어요. 회의용으로 집을 빌린 컨설팅 회사 직원 두 명이죠. 전기 요금은 제때 내고, 쓰레기는 정해진 시간에 내놓고, 관리인에게는 성탄 카드까지 보내요.
 
-092. JÚLIA: Espera, eu estou no grupo da versão C? Então a Helena não só confia em mim como também me colocou na lista dos que podem vazar.
-     줄리아: 잠깐만요, 제가 C 그룹이에요? 그럼 국장님은 저를 믿으면서도 누출할 수 있는 사람 명단에 넣으신 거네요.
+092. JÚLIA: Aí eu me lembro de ter visto o lixo arrumadinho no dia do arranhão. Um detalhe bem pequeno, mas se alguém quisesse esconder que o imóvel estava vazio, ia deixar o lixo exatamente assim, né?
+     줄리아: 그러고 보니 긁힌 자국이 있던 날 쓰레기가 말끔했던 게 기억나요. 아주 작은 디테일인데, 집이 비었다는 걸 숨기려는 사람이라면 딱 그렇게 두겠죠?
 
-093. TADEU: Isso mesmo, e é o certo, porque confiança não exclui ninguém de um teste justo. Se o teste excluísse a pessoa em quem a gente mais confia, ele seria inútil.
-     타데우: 맞아, 그리고 그게 옳아. 신뢰한다고 공정한 시험에서 빠지는 건 아니니까. 가장 믿는 사람을 빼면 시험은 쓸모없어.
+093. TADEU: Boa, anota isso para a Helena. Quarta coisa, e é a que mais dói: depois de um incidente, a casa entra em quarentena. Ninguém entra por quinze dias, a gente troca tudo e só abre de novo depois de uma vistoria de fora.
+     타데우: 좋아요, 그건 엘레나 상관님께 적어 두세요. 네 번째, 가장 아픈 건데, 사고 뒤에는 집이 격리에 들어가요. 15일간 아무도 들어가지 않고, 전부 교체하고, 외부 점검 뒤에야 다시 열어요.
 
-094. JÚLIA: Entendi, e agora caiu a ficha: o canário só funciona se ninguém souber como ele foi dividido, nem quem recebe o quê. Nem os próprios receptores.
-     줄리아: 이해했어요, 이제야 감이 오네요. 카나리아는 아무도 어떻게 나뉘었는지, 누가 뭘 받는지 모를 때만 작동하는 거네요. 수신자 본인들조차요.
+094. JÚLIA: E a gente já avisou a quem usava a casa? Eu fico pensando que alguém pode aparecer lá achando que está tudo normal, e eu não queria que o Kaio ou a dona Helena entrassem de surpresa.
+     줄리아: 그리고 집을 쓰던 사람들에게 알렸어요? 누군가 아무 일 없는 줄 알고 거기 나타날 수 있어서, 카이우 선배나 엘레나 상관님이 아무것도 모르고 들어가시는 건 싫어요.
 
-095. TADEU: Isso aí. E tem um cuidado final: eu imprimo cada versão numa impressora diferente da sala, porque cada impressora tem uma marca quase invisível no papel.
-     타데우: 바로 그거야. 마지막 주의점이 있어. 버전마다 방의 다른 프린터로 출력하는데, 프린터마다 종이에 거의 안 보이는 표식이 남거든.
+095. TADEU: Avisei pelo caminho antigo: um bilhete dobrado na caixa de correio do prédio da Helena, com uma palavra só, "chuva". Mas o aviso do novo código vai de outra forma, e eu vou fazer em pares, para ninguém ficar com a coisa inteira sozinho.
+     타데우: 옛 방식으로 알렸어요. 엘레나 상관님 건물 우편함에 접은 쪽지로, 단어 하나 "비"만 적어서요. 하지만 새 코드 안내는 다른 방식으로, 그리고 둘씩 짝지어서 할 거예요, 아무도 전체를 혼자 쥐지 않게요.
 
-096. JÚLIA: Isso eu não sabia. Então, mesmo que alguém copie o texto à mão, o formato do papel original também pode contar a história.
-     줄리아: 그건 몰랐어요. 그럼 누가 손으로 베껴 써도 원본 종이의 형태가 이야기를 해 줄 수 있네요.
+096. JÚLIA: Pares? Então a gente combina quem fica com quem, e cada par recebe o aviso de um jeito. A Helena decidiu isso, ou você?
+     줄리아: 짝이요? 그럼 누가 누구와 짝인지 정하고 짝마다 다른 방식으로 안내를 받는 거네요. 엘레나 상관님이 정했어요, 아니면 당신이에요?
 
-097. TADEU: Sem querer querendo, você acabou de entender mais de contrainteligência do que muito chefe de seção. Agora guarda tudo no envelope e vai descansar.
-     타데우: 의도 없는 척하면서 방금 너는 웬만한 과장보다 방첩을 더 이해했어. 이제 봉투에 넣고 가서 쉬어.
+097. TADEU: A Helena decidiu. Ela fica comigo, o Kaio fica com o Orestes, e você fica com o Bruno. Eu repeti três vezes para mim mesmo, para não errar na hora de entregar, e o aviso de cada par fala de uma padaria diferente, para a pessoa saber que é dela.
+     타데우: 엘레나 상관님이 정했어요. 상관님은 저와, 카이우는 오레스치스와, 줄리아는 브루누와 짝이에요. 전달할 때 틀리지 않으려고 저한테 세 번 되뇌었고, 짝마다 안내문에 다른 빵집 얘기가 나와서 본인 것임을 알게 돼요.
 
-098. JÚLIA: Antes de eu ir embora, só queria dizer uma coisa: tem versão C no meu envelope e eu não vou abrir a boca pra ninguém, nem pro Bruno, que é meu amigo.
-     줄리아: 가기 전에 한마디만요. 제 봉투에 C 버전이 있고 저는 누구에게도, 제 친구 브루누에게도 입도 벙긋 안 할 거예요.
+098. JÚLIA: Eu estou no par do Bruno? Então a Helena não só confia em mim como também me colocou na lista de quem pode falar demais. Confesso que primeiro me deu um frio, e depois me deu respeito.
+     줄리아: 제가 브루누 짝이에요? 그럼 엘레나 상관님은 저를 믿을 뿐 아니라 말이 샐 수 있는 사람 명단에도 넣으신 거네요. 처음엔 소름이 돋았고 그다음엔 존경심이 들었어요.
 
-099. TADEU: Gostei da postura. E olha, se o Bruno perguntar o que tem no seu envelope, diz que é uma bobagem administrativa e muda de assunto, que ele é policial, desconfia de tudo.
-     타데우: 태도가 마음에 드네. 브루누가 봉투에 뭐 있냐고 물으면 행정적 잡일이라고 하고 화제를 바꿔, 걔는 경찰 출신이라 뭐든 의심해.
+099. TADEU: É o certo, porque confiança não exclui ninguém de um controle justo. Se o controle deixasse de fora a pessoa em quem a gente mais confia, ele seria inútil. Agora guarda o seu aviso no envelope e vai descansar.
+     타데우: 그게 맞아요, 신뢰가 공정한 통제에서 누구도 빼 주지는 않으니까요. 가장 믿는 사람을 빼 주는 통제는 쓸모없죠. 이제 안내문을 봉투에 넣고 쉬러 가요.
+
+100. JÚLIA: Vou guardar, e eu não vou abrir a boca para ninguém, nem para o Bruno, que é meu amigo. Mas me responde uma coisa: se a gente faz tudo isso e a casa mesmo assim vaza, de que adiantou?
+     줄리아: 보관할게요, 아무에게도 입을 열지 않을 거예요, 친구인 브루누에게도요. 하나만 답해 주세요. 이렇게 다 하는데도 집이 새면 무슨 소용이에요?
+
+101. TADEU: Adianta porque a gente sabe onde o furo não está, e isso já fecha a lista. Se o Bruno perguntar o que tem no seu envelope, diz que é bobagem administrativa e muda de assunto, que ele é policial e desconfia de tudo.
+     타데우: 소용 있어요, 구멍이 어디 없는지 알게 되고 그게 명단을 좁히니까요. 브루누가 봉투에 뭐가 들었냐고 물으면 행정 잡무라고 하고 화제를 돌려요, 그는 경찰 출신이라 모든 걸 의심하거든요.
 
 ### 장면 7 — ABIN, corredor da diretoria — manhã seguinte (파우스투가 도착하고 엘레나가 메모를 배포한다)
 
-100. FAUSTO: Bom dia. Fausto Brandão, corregedoria interna. A senhora deve ser a diretora Duarte, e imagino que ninguém aqui esteja feliz em me ver.
+102. FAUSTO: Bom dia. Fausto Brandão, corregedoria interna. A senhora deve ser a diretora Duarte, e imagino que ninguém aqui esteja feliz em me ver.
      파우스투: 안녕하십니까. 파우스투 브란당, 내부 감찰입니다. 두아르치 국장님이시겠군요. 여기서 저를 보고 반가워할 사람은 없겠죠.
 
-101. HELENA: Feliz não, doutor Fausto, mas educada sim. Esta é a minha equipe, e eu peço que o senhor trate cada um deles com o respeito que merece quem ainda não foi acusado de nada.
+103. HELENA: Feliz não, doutor Fausto, mas educada sim. Esta é a minha equipe, e eu peço que o senhor trate cada um deles com o respeito que merece quem ainda não foi acusado de nada.
      엘레나: 반갑지는 않지만 예의는 지킵니다, 파우스투 박사님. 이쪽이 제 팀이고, 아직 아무 혐의도 받지 않은 사람에게 마땅한 존중으로 대해 주시길 부탁합니다.
 
-102. FAUSTO: Terei o respeito que o procedimento exige, e nada além disso. Preciso das listas de acesso, dos registros de ligação e de uma sala sem janela pra ouvir as pessoas.
+104. FAUSTO: Terei o respeito que o procedimento exige, e nada além disso. Preciso das listas de acesso, dos registros de ligação e de uma sala sem janela pra ouvir as pessoas.
      파우스투: 절차가 요구하는 존중은 하겠습니다, 그 이상은 아닙니다. 출입 명단, 통화 기록, 그리고 사람들 이야기를 들을 창 없는 방이 필요합니다.
 
-103. KAIO: Doutor Fausto, eu sou o Kaio Mendonça, fui eu quem encontrou a casa na Asa Norte. Fico à disposição, e se o senhor quiser eu repito agora tudo o que eu fiz.
+105. KAIO: Doutor Fausto, eu sou o Kaio Mendonça, fui eu quem encontrou a casa na Asa Norte. Fico à disposição, e se o senhor quiser eu repito agora tudo o que eu fiz.
      카이우: 파우스투 박사님, 저는 카이우 멘돈사이고 아사 노르치 가옥을 발견한 사람입니다. 필요하시면 지금 제가 한 모든 걸 다시 말씀드리겠습니다.
 
-104. FAUSTO: Senhor Mendonça, quem encontra o problema é, por definição, o primeiro a ser ouvido, e não é um elogio nem uma suspeita. Conversaremos amanhã às nove.
+106. FAUSTO: Senhor Mendonça, quem encontra o problema é, por definição, o primeiro a ser ouvido, e não é um elogio nem uma suspeita. Conversaremos amanhã às nove.
      파우스투: 멘돈사 씨, 문제를 발견한 사람은 정의상 가장 먼저 들어야 하는 사람이고, 칭찬도 의심도 아닙니다. 내일 아홉 시에 얘기하죠.
 
-105. HELENA: Antes disso, eu preciso entregar a cada um dos senhores um memorando sobre a mudança do ponto de encontro. É trivial, mas eu quero que todo mundo leia hoje.
+107. HELENA: Antes disso, eu preciso entregar a cada um dos senhores um memorando sobre a mudança do ponto de encontro. É trivial, mas eu quero que todo mundo leia hoje.
      엘레나: 그 전에 여러분 각자에게 만남 장소 변경 메모를 전달해야 합니다. 사소하지만 오늘 모두 읽어 주기를 바랍니다.
 
-106. KAIO: Um memorando de mudança de ponto de encontro, agora, no meio dessa confusão? A senhora quer que a gente leia e queime depois?
+108. KAIO: Um memorando de mudança de ponto de encontro, agora, no meio dessa confusão? A senhora quer que a gente leia e queime depois?
      카이우: 지금 이 혼란 중에 만남 장소 변경 메모라고요? 읽고 나서 태우라는 말씀이세요?
 
-107. HELENA: Não, Kaio, quero que leia e guarde na gaveta como qualquer papel de rotina. E que ninguém comente o conteúdo, nem com a mãe, nem com o gato.
+109. HELENA: Não, Kaio, quero que leia e guarde na gaveta como qualquer papel de rotina. E que ninguém comente o conteúdo, nem com a mãe, nem com o gato.
      엘레나: 아니야, 카이우, 읽고 평범한 서류처럼 서랍에 넣어. 그리고 어머니에게도 고양이에게도 내용을 얘기하지 마.
 
-108. FAUSTO: Percebo que a senhora dirige a sua equipe com firmeza. Uma pergunta: esse memorando tem alguma relação com o que me trouxe aqui?
+110. FAUSTO: Percebo que a senhora dirige a sua equipe com firmeza. Uma pergunta: esse memorando tem alguma relação com o que me trouxe aqui?
      파우스투: 팀을 단호하게 이끄신다는 게 느껴집니다. 질문 하나, 이 메모가 제가 온 이유와 관련이 있습니까?
 
-109. HELENA: Nenhuma, doutor, é só um trâmite administrativo. Se o senhor quiser uma cópia, peço autorização por escrito, que é o procedimento.
+111. HELENA: Nenhuma, doutor, é só um trâmite administrativo. Se o senhor quiser uma cópia, peço autorização por escrito, que é o procedimento.
      엘레나: 전혀요, 박사님, 단순한 행정 절차입니다. 사본을 원하시면 서면 허가를 요청하겠습니다, 그게 절차니까요.
 
-110. FAUSTO: Não será necessário por enquanto. Mas tome nota: a minha experiência diz que o vazamento quase nunca vem de quem a gente imagina, e quase sempre vem de quem se acha acima da suspeita.
+112. FAUSTO: Não será necessário por enquanto. Mas tome nota: a minha experiência diz que o vazamento quase nunca vem de quem a gente imagina, e quase sempre vem de quem se acha acima da suspeita.
      파우스투: 당분간은 필요 없습니다. 하지만 기억하십시오, 제 경험상 누출은 우리가 상상하는 사람에게서 거의 안 나오고, 의심받을 일 없다고 여기는 사람에게서 나옵니다.
 
-111. JÚLIA: Doutor, o senhor fala como se já tivesse alguém na cabeça. Eu só queria saber se a gente deve se preparar pra responder sobre os nossos hábitos fora do trabalho.
+113. JÚLIA: Doutor, o senhor fala como se já tivesse alguém na cabeça. Eu só queria saber se a gente deve se preparar pra responder sobre os nossos hábitos fora do trabalho.
      줄리아: 박사님은 이미 누군가를 염두에 두신 것처럼 말씀하세요. 업무 외 습관에 대해서도 대답할 준비를 해야 하는지 알고 싶어요.
 
-112. FAUSTO: A senhorita deve estar pronta para responder sobre qualquer coisa que o procedimento permita perguntar, e eu sempre aviso antes de perguntar.
+114. FAUSTO: A senhorita deve estar pronta para responder sobre qualquer coisa que o procedimento permita perguntar, e eu sempre aviso antes de perguntar.
      파우스투: 아가씨는 절차가 허용하는 어떤 질문에도 답할 준비가 되어 있어야 하고, 저는 항상 묻기 전에 알립니다.
 
 ### 장면 8 — Casa de Kaio e Luíza, Brasília — noite (루이자와 저녁, 정치 농담과 걱정)
 
-113. LUÍZA: Chegou tarde de novo. Eu esquentei o seu prato duas vezes, então se estiver com gosto de feijão requentado a culpa é do horário, não minha.
+115. LUÍZA: Chegou tarde de novo. Eu esquentei o seu prato duas vezes, então se estiver com gosto de feijão requentado a culpa é do horário, não minha.
      루이자: 또 늦게 왔네. 네 접시를 두 번 데웠으니 재탕 콩 맛이 나면 시간 탓이지 내 탓은 아니야.
 
-114. KAIO: Pode ter gosto de qualquer coisa, amor, eu estou com tanta fome que comeria o prato junto. Como foi a escola hoje, os meninos continuam fingindo que estudam?
+116. KAIO: Pode ter gosto de qualquer coisa, amor, eu estou com tanta fome que comeria o prato junto. Como foi a escola hoje, os meninos continuam fingindo que estudam?
      카이우: 어떤 맛이든 괜찮아, 여보, 너무 배고파서 접시째 먹을 수도 있어. 오늘 학교는 어땠어, 애들은 여전히 공부하는 척해?
 
-115. LUÍZA: Hoje eu expliquei a Constituinte e um aluno perguntou se o deputado de antigamente também fazia live pedindo voto. Eu disse que fazia comício, só que sem filtro de beleza.
+117. LUÍZA: Hoje eu expliquei a Constituinte e um aluno perguntou se o deputado de antigamente também fazia live pedindo voto. Eu disse que fazia comício, só que sem filtro de beleza.
      루이자: 오늘 제헌의회를 설명했는데 한 애가 옛날 의원도 투표를 부탁하는 라이브를 했냐고 묻더라. 집회를 했다고, 단 보정 필터 없이 했다고 답했지.
 
-116. KAIO: Boa resposta, é a mesma coisa de sempre, só que mudou a embalagem. Sabe a piada do político que prometeu ponte onde não tinha rio?
+118. KAIO: Boa resposta, é a mesma coisa de sempre, só que mudou a embalagem. Sabe a piada do político que prometeu ponte onde não tinha rio?
      카이우: 좋은 답이야, 늘 같은 거고 포장만 바뀐 거지. 강도 없는 곳에 다리를 약속한 정치인 농담 알아?
 
-117. LUÍZA: Já ouvi, é velha. Mas conta, que eu preciso rir pelo menos uma vez hoje, depois de passar a tarde corrigindo prova.
+119. LUÍZA: Já ouvi, é velha. Mas conta, que eu preciso rir pelo menos uma vez hoje, depois de passar a tarde corrigindo prova.
      루이자: 들어 봤어, 낡은 건데. 그래도 해 봐, 오후 내내 시험지 채점하고 나서 오늘 한 번은 웃어야겠어.
 
-118. KAIO: Quando o povo reclamou que não tinha rio, o prefeito respondeu: sem problema, a gente constrói o rio também, só preciso de mais um aditivo no contrato.
+120. KAIO: Quando o povo reclamou que não tinha rio, o prefeito respondeu: sem problema, a gente constrói o rio também, só preciso de mais um aditivo no contrato.
      카이우: 사람들이 강이 없다고 불평하자 시장이 답했지. 문제없어요, 강도 짓죠, 계약 추가 조항만 하나 더 필요해요.
 
-119. LUÍZA: Essa eu não conhecia. Rio de aditivo, adorei, vou contar na sala dos professores amanhã, mas sem dizer que veio de um funcionário de comércio exterior.
+121. LUÍZA: Essa eu não conhecia. Rio de aditivo, adorei, vou contar na sala dos professores amanhã, mas sem dizer que veio de um funcionário de comércio exterior.
      루이자: 그건 몰랐네. 추가 조항의 강이라, 마음에 들어, 내일 교무실에서 얘기할게, 통상 담당 공무원한테서 들었다는 말은 빼고.
 
-120. KAIO: Esperta. Luíza, eu preciso te falar uma coisa séria, e por favor não faz cara de aula de história: vai chegar alguém do órgão pra conversar comigo, tipo uma auditoria interna.
+122. KAIO: Esperta. Luíza, eu preciso te falar uma coisa séria, e por favor não faz cara de aula de história: vai chegar alguém do órgão pra conversar comigo, tipo uma auditoria interna.
      카이우: 똑똑하네. 루이자, 진지하게 할 말이 있어. 역사 수업 같은 표정은 짓지 마. 기관에서 누가 나와 면담하러 올 거야, 내부 감사 같은 거.
 
-121. LUÍZA: Eu fiz a cara do jeito que eu sempre faço, não dá pra controlar. Mas me diz: é uma coisa que você causou, ou uma coisa que fizeram com você?
+123. LUÍZA: Eu fiz a cara do jeito que eu sempre faço, não dá pra controlar. Mas me diz: é uma coisa que você causou, ou uma coisa que fizeram com você?
      루이자: 늘 짓는 표정을 지은 건데, 조절이 안 돼. 그런데 말해 줘, 네가 일으킨 일이야, 아니면 누가 너한테 한 일이야?
 
-122. KAIO: Eu não causei, juro. Mas na hora em que alguém precisa de um culpado, ficar na bronca é fácil, principalmente pra quem estava no lugar errado na hora errada.
+124. KAIO: Eu não causei, juro. Mas na hora em que alguém precisa de um culpado, ficar na bronca é fácil, principalmente pra quem estava no lugar errado na hora errada.
      카이우: 내가 일으킨 건 아니야, 맹세해. 하지만 누군가 죄인이 필요해지면 책임을 뒤집어쓰기 쉽고, 특히 잘못된 곳에 잘못된 시간에 있던 사람은 더해.
 
-123. LUÍZA: Então eu vou fazer o que sempre faço: acreditar em você, e ficar de olho em qualquer sinal estranho aqui em casa. Telefone, carteiro, vizinho novo.
+125. LUÍZA: Então eu vou fazer o que sempre faço: acreditar em você, e ficar de olho em qualquer sinal estranho aqui em casa. Telefone, carteiro, vizinho novo.
      루이자: 그럼 늘 하던 걸 할게. 널 믿고 집에서 이상한 낌새가 있는지 지켜볼게. 전화, 집배원, 새 이웃.
 
-124. KAIO: Não precisa chegar a esse ponto, mas agradeço. Só me promete uma coisa: se alguém ligar perguntando de mim, você não dá detalhe nenhum, nem do meu horário.
+126. KAIO: Não precisa chegar a esse ponto, mas agradeço. Só me promete uma coisa: se alguém ligar perguntando de mim, você não dá detalhe nenhum, nem do meu horário.
      카이우: 거기까지 할 필요는 없지만 고마워. 하나만 약속해 줘. 누가 전화해서 내 얘길 물으면 내 근무 시간도 포함해 세부 사항은 말하지 마.
 
-125. LUÍZA: Prometo. E o Ícaro, posso contar pra ele? Ele me mandou mensagem hoje perguntando se estava tudo bem, parece que ele sente quando tem coisa errada.
+127. LUÍZA: Prometo. E o Ícaro, posso contar pra ele? Ele me mandou mensagem hoje perguntando se estava tudo bem, parece que ele sente quando tem coisa errada.
      루이자: 약속할게. 이카루한테는 말해도 돼? 오늘 괜찮냐고 메시지가 왔는데, 뭔가 잘못되면 걔가 느끼는 것 같아.
 
-126. KAIO: Não conta nada ainda. Diz que o trabalho está puxado e que eu te agradeço o tempo todo, e isso, amor, é a verdade mais completa que eu posso te dar agora.
+128. KAIO: Não conta nada ainda. Diz que o trabalho está puxado e que eu te agradeço o tempo todo, e isso, amor, é a verdade mais completa que eu posso te dar agora.
      카이우: 아직 아무것도 말하지 마. 일이 빡세고 내가 늘 고마워한다고만 전해. 여보, 그게 지금 내가 줄 수 있는 가장 완전한 진실이야.
 
 ### 장면 9 — Sala de análise técnica — madrugada seguinte (타데우가 첫 신호를 발견한다)
 
-127. TADEU: Kaio, acorda, é o Tadeu. Eu sei que são cinco da manhã, mas você precisa vir agora pra sala, e vem sozinho, sem avisar ninguém no caminho.
+129. TADEU: Kaio, acorda, é o Tadeu. Eu sei que são cinco da manhã, mas você precisa vir agora pra sala, e vem sozinho, sem avisar ninguém no caminho.
      타데우: 카이우, 일어나, 타데우야. 새벽 다섯 시인 건 알지만 지금 사무실로 와야 해, 혼자서, 오는 길에 아무에게도 알리지 말고.
 
-128. KAIO: Tadeu, são cinco da manhã mesmo, e eu estou de pijama. Você descobriu alguma coisa ou só quer companhia pra tomar café?
+130. KAIO: Tadeu, são cinco da manhã mesmo, e eu estou de pijama. Você descobriu alguma coisa ou só quer companhia pra tomar café?
      카이우: 타데우, 정말 새벽 다섯 시고 난 잠옷 차림이야. 뭘 발견한 거야, 아니면 커피 마실 동료가 필요한 거야?
 
-129. TADEU: Descobri, e é arretado, mas é ruim também. Eu monitoro um canal de mensagens que a gente suspeitava que estivesse comprometido, e uma frase passou por lá faz meia hora.
+131. TADEU: Descobri, e é arretado, mas é ruim também. Eu monitoro um canal de mensagens que a gente suspeitava que estivesse comprometido, e uma frase passou por lá faz meia hora.
      타데우: 알아냈어, 대단하면서도 나쁜 소식이야. 뚫렸다고 의심하던 메시지 채널을 감시하는데 삼십 분 전에 한 문장이 지나갔어.
 
-130. KAIO: Que frase? E, antes que você responda, me diz só se era um trecho do memorando do pão, porque eu não quero ficar adivinhando.
+132. KAIO: Que frase? E, antes que você responda, me diz só se era um trecho do memorando do pão, porque eu não quero ficar adivinhando.
      카이우: 무슨 문장인데? 그리고 대답하기 전에 빵 메모의 일부였는지만 말해 줘, 추측하기 싫어서.
 
-131. TADEU: Era. "Encontro na padaria do Largo Verde, às oito, traga o pão integral." Palavra por palavra, sem uma vírgula fora do lugar, e o horário bate com a versão B.
+133. TADEU: Era. "Encontro na padaria do Largo Verde, às oito, traga o pão integral." Palavra por palavra, sem uma vírgula fora do lugar, e o horário bate com a versão B.
      타데우: 맞아. "라르구 베르지 빵집에서 여덟 시에 만나, 통밀빵 가져와." 한 글자도 안 틀리고 쉼표도 그대로야, 시각도 B 버전과 일치해.
 
-132. KAIO: A versão B é a que foi entregue a mim e ao Orestes. Quer dizer que o trecho saiu de um de nós dois, ou de alguém que viu a mesa de um de nós dois.
+134. KAIO: A versão B é a que foi entregue a mim e ao Orestes. Quer dizer que o trecho saiu de um de nós dois, ou de alguém que viu a mesa de um de nós dois.
      카이우: B 버전은 나와 오레스치스에게 갔잖아. 그러니까 우리 둘 중 하나에게서 나왔거나, 우리 둘 중 한 사람 책상을 본 누군가가 있다는 거네.
 
-133. TADEU: Calma, não é pra tirar conclusão. A gente combinou que a ferramenta não é sentença, e a Helena ia dar um tapa em mim se eu falasse que é o Orestes.
+135. TADEU: Calma, não é pra tirar conclusão. A gente combinou que a ferramenta não é sentença, e a Helena ia dar um tapa em mim se eu falasse que é o Orestes.
      타데우: 진정해, 결론 내리면 안 돼. 도구는 판결이 아니라고 합의했고, 내가 오레스치스라고 하면 국장님이 날 후려칠 거야.
 
-134. KAIO: Eu não estou acusando o Orestes, só estou dizendo que, se o Fausto descobrir que a versão B vazou, vai olhar pra mim primeiro. E eu vou ter que explicar um trem que eu nem entendo.
+136. KAIO: Eu não estou acusando o Orestes, só estou dizendo que, se o Fausto descobrir que a versão B vazou, vai olhar pra mim primeiro. E eu vou ter que explicar um trem que eu nem entendo.
      카이우: 오레스치스를 의심하는 게 아니야. 파우스투가 B가 새어 나간 걸 알면 나부터 볼 거라는 거지. 난 이해도 못 하는 일을 해명해야 할 거야.
 
-135. TADEU: Verdade, e tem mais: o canal que recebeu a frase tem endereço de destino em outro continente. Não consegui ver o endereço completo, mas o prefixo é de Londres.
+137. TADEU: Verdade, e tem mais: o canal que recebeu a frase tem endereço de destino em outro continente. Não consegui ver o endereço completo, mas o prefixo é de Londres.
      타데우: 맞아, 게다가 문장을 받은 채널의 도착지 주소가 다른 대륙이야. 전체 주소는 못 봤지만 접두가 런던 거야.
 
-136. KAIO: Londres. Então a gente vai precisar da Maggie Holloway. Eu vou falar com a Helena antes que o doutor Fausto chegue, e você apaga qualquer rastro dessa conversa.
+138. KAIO: Londres. Então a gente vai precisar da Maggie Holloway. Eu vou falar com a Helena antes que o doutor Fausto chegue, e você apaga qualquer rastro dessa conversa.
      카이우: 런던이라. 그럼 매기 홀러웨이가 필요하겠네. 파우스투 박사가 오기 전에 엘레나 국장님과 얘기할 테니 이 대화의 흔적은 네가 지워.
 
-137. TADEU: Apago, sim, mas eu guardo uma cópia no cofre de papel, pelo sim, pelo não. E, Kaio, seja o que for, eu confio em você, visse? Isso eu quero que fique claro.
+139. TADEU: Apago, sim, mas eu guardo uma cópia no cofre de papel, pelo sim, pelo não. E, Kaio, seja o que for, eu confio em você, visse? Isso eu quero que fique claro.
      타데우: 지울게, 하지만 만약을 대비해서 종이 금고에 사본 하나는 보관할게. 그리고 카이우, 무슨 일이든 난 널 믿어, 알지? 그건 분명히 하고 싶어.
 
 ## 이번 화 메모 (낭독하지 않음)

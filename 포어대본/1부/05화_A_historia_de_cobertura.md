@@ -1,7 +1,7 @@
 # 1부 5화 — A história de cobertura (커버스토리)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 마나우스(작은 호텔, IFAN 사무실, 비행장 카페, 구시가 식당) · 시점/날짜: 마나우스 체류 사흘째, 수요일 아침부터 밤까지
+> - 무대: 마나우스(작은 호텔, IFAN 사무실, 비행장 카페, 구시가 식당) · 시점/날짜: 4화 다음 날(마나우스 체류 둘째 주 수요일), 아침부터 밤까지
 > - 등장인물: KAIO(가명 "Caio Almeida"), HELENA(화상 통화), TADEU(화상 통화), LUÍZA·ÍCARO(영상통화), TIÃO FURTADO, NILSON(조종사), 단역(IFAN 접수 직원), 법무팀 FÁBIO
 > - 난이도: A2 · 첩보 기술: 커버스토리(história de cobertura) — 가짜 신분을 진실에 가깝게 만들고 뒷받침 자료(명함, 웹사이트, 전화번호)와 예상 질문 답변까지 준비하는 기술 · 일상 대화 장면: 장면 2(가족 영상통화: 정치 농담과 축구), 장면 5(조종사 니우송의 종교 일화: 비행 전 어머니의 기도, 존중하는 톤)
 > - 말투·방언 포인트: 카이우는 리우식, 엘레나는 미나스식(uai, trem), 타데우는 페르남부쿠식(oxente, visse?), 니우송은 마나우스 억양에 농담이 많음, 루이자는 표준 브라질리아 말투, 이카루는 가볍고 장난기 많은 말투
@@ -356,8 +356,8 @@
 
 
 ### 장면 8 — 마나우스 구시가 식당, 오후 8시 (티앙의 비공식 저녁)
-105. TIÃO: Obrigado por me convidar, seu... seu Caio. Eu pedi pra minha vizinha ficar com o gato, e vim de ônibus, como o senhor pediu. Aqui a comida é boa e é barata, e eu venho com a minha esposa, quer dizer, vinha.
-     티앙: 초대해 주셔서 고맙습니다, 카이우 씨. 이웃에게 고양이를 맡기고 말씀하신 대로 버스로 왔어요. 여기는 음식이 좋고 싸서 아내와 오곤 했어요, 그러니까 오곤 했었죠.
+105. TIÃO: Obrigado por me convidar, seu... seu Caio. Eu pedi pra minha vizinha ficar com o gato, e vim de ônibus, como o senhor pediu. Aqui a comida é boa e é barata, e eu venho aqui às vezes com a minha Lúcia.
+     티앙: 초대해 주셔서 고맙습니다, 카이우 씨. 이웃에게 고양이를 맡기고 말씀하신 대로 버스로 왔어요. 여기는 음식이 좋고 싸서 가끔 아내 루시아와 와요.
 
 106. KAIO: Seu Tião, aqui eu sou só um consultor que quer jantar com o homem que lhe explicou o procedimento do instituto. Eu pedi um peixe pra mim e um pra você, e uma jarra de suco de cajá.
      카이우: 티앙 씨, 여기서 저는 연구소 절차를 설명해 준 분과 저녁을 먹고 싶은 컨설턴트일 뿐이에요. 제 몫과 당신 몫으로 생선을 시켰고 카자 주스 한 병도요.

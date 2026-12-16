@@ -3,12 +3,12 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 마나우스 — 호텔 방, 시내 거리, 카페, 중앙 시장, 은행 지점 금고실, 공항  · 시점/날짜: 3부 3막 진입, 11화 다음 날 낮부터 그다음 날 오후까지
 > - 등장인물: KAIO MENDONÇA, DRA. VERA LÚCIA AMORIM, TADEU BARROS, CÁSSIO RANGEL, HELENA DUARTE(화상), ORESTES VILLELA(전화), DRA. MARLENE QUINTÃO, CECÍLIA RANGEL(카시우의 누나, 단역), SEU MANOEL(시장 생선 장수, 단역)
-> - 난이도: B1- · 첩보 기술: 감시탐지 경로(rota de detecção de vigilância) — 자연스러운 이유가 있는 정차·방향 전환을 이어 붙여 미행자를 가려내고, 의심이 풀릴 때까지 접선을 미루는 걷기 절차 · 일상 대화 장면: 장면 3(오레스치스 선배 전화: 격언·축구), 장면 4(시장 생선 장수와의 수다·유머)
+> - 난이도: B1- · 첩보 기술: 접선 신호(sinais de contato) — 알아보는 신호, 안전 신호, 중단 신호를 평범한 물건(신문)으로 미리 정해 겁먹은 내부자와 말 없이 접선하고, 위험하면 대안 장소로 옮기는 방법 · 일상 대화 장면: 장면 3(오레스치스 선배 전화: 격언·축구), 장면 4(시장 생선 장수와의 수다·유머)
 > - 말투·방언 포인트: 오레스치스는 "meu filho"와 격언을 즐기는 온화한 어투. 시장 장수 마누엘은 마나우스식 "mano", "égua"를 약하게. 엘레나 "uai", "trem", 타데우 "oxente", "visse?".
 
 ## 핵심 표현
-- **despistar** — 미행을 따돌리다
-- **rota de detecção de vigilância** — 감시탐지 경로
+- **sinal de aborto** — 중단 신호(위험하면 접선을 접는 약속된 동작)
+- **sinal de reconhecimento** — 알아보는 신호(서로를 확인하는 약속된 표시)
 - **dar com a língua nos dentes** — 비밀을 무심코 털어놓다
 - **pisar na bola** — 실수하다, 약속을 어기다
 - **estar por um fio** — 간신히 버티고 있다, 아슬아슬하다
@@ -26,42 +26,42 @@
 
 ## 대본
 
-### 장면 1 — 마나우스 호텔 방, 오후 2시 (타데우의 감시탐지 경로 수업)
-001. TADEU: Kaio, às seis você encontra o Cássio no mercado, mas antes disso a gente precisa responder uma pergunta simples: tem alguém atrás de nós? Se tiver, a gente não leva a sombra até o banco de madeira.
-     타데우: 카이우, 6시에 시장에서 카시우를 만나지만 그 전에 단순한 질문 하나에 답해야 해요. 우리 뒤에 누가 있나? 있다면 그림자를 나무 의자까지 데려가선 안 돼요.
+### 장면 1 — 마나우스 호텔 방, 오후 2시 (타데우의 접선 신호 수업)
+001. TADEU: Kaio, às seis você encontra o Cássio no mercado, mas ele é um homem assustado que nunca fez isso. Se a gente não combinar sinais, ele vai ficar parado no meio da praça com cara de culpado, e todo mundo vai perceber.
+     타데우: 카이우, 6시에 시장에서 카시우를 만나지만 그는 이런 일을 해 본 적 없는 겁먹은 사람이에요. 신호를 안 정해 두면 광장 한복판에 죄지은 얼굴로 서 있을 테고 모두가 알아챌 거예요.
 
-002. KAIO: Eu faço uma rota de detecção de vigilância, e vocês acompanham de longe, certo? Só que eu quero que a doutora Vera entenda a lógica, porque ela vai ficar no carro e vai ver coisas que a gente não vê.
-     카이우: 제가 감시탐지 경로를 걷고 두 분은 멀리서 따라오는 거죠? 다만 베라 박사님이 논리를 이해하면 좋겠어요. 차에서 우리가 못 보는 것을 보실 테니까요.
+002. KAIO: Então é isso: três sinais. Um pra reconhecer, um pra dizer que está tudo bem, e um pra abortar. Eu quero que a doutora Vera entenda a lógica, porque ela vai ficar no carro e vai ver coisas que a gente não vê.
+     카이우: 그러니까 신호 세 개요. 서로 알아보는 신호, 이상 없다는 신호, 중단하는 신호요. 베라 박사님이 논리를 이해하면 좋겠어요, 차에서 우리가 못 보는 걸 보실 테니까요.
 
-003. VERA: Eu agradeço. Até ontem eu achava que perseguição era coisa de filme, e hoje eu estou com um rastreador na mala. Me expliquem como se eu tivesse doze anos.
-     베라: 고마워요. 어제까지는 미행이 영화 속 얘기라고 생각했는데 오늘은 가방에 추적기가 있어요. 열두 살짜리에게 말하듯 설명해 주세요.
+003. VERA: Eu agradeço. Até ontem eu achava que sinal de espião era coisa de filme, e hoje eu estou com um rastreador na mala. Me expliquem como se eu tivesse doze anos.
+     베라: 고마워요. 어제까지는 첩보원 신호가 영화 속 얘기라고 생각했는데 오늘은 가방에 추적기가 있어요. 열두 살짜리에게 말하듯 설명해 주세요.
 
-004. TADEU: Combinado. A regra de ouro é: cada parada precisa ter um motivo natural. Se o Kaio entra numa farmácia pra comprar remédio, é natural. Se ele entra numa farmácia, sai e entra de novo sem comprar nada, é estranho, e é o jeito que o pessoal da vigilância percebe que ele está testando.
-     타데우: 좋아요. 황금률은 모든 정차에 자연스러운 이유가 있어야 한다는 거예요. 카이우가 약을 사려고 약국에 들어가면 자연스러워요. 약국에 들어갔다 나오고 아무것도 안 사고 다시 들어가면 이상하고, 그게 감시팀이 시험당하는 걸 알아채는 방식이에요.
+004. TADEU: Combinado. O primeiro é o sinal de reconhecimento: o Cássio chega ao banco de madeira do mercado com um jornal dobrado debaixo do braço e senta no lado esquerdo. O Kaio já está lá, lendo um jornal igual, mas na mão direita. Ninguém precisa falar nada pra se identificar.
+     타데우: 좋아요. 첫째는 알아보는 신호예요. 카시우는 신문을 접어 겨드랑이에 끼고 시장 나무 의자 왼쪽에 앉아요. 카이우는 이미 거기서 똑같은 신문을 오른손에 들고 읽고 있어요. 서로 알아보려고 말을 할 필요가 없어요.
 
-005. VERA: Então ele precisa de um roteiro de coisas banais: comprar água, olhar uma vitrine, tomar um café, pedir informação.
-     베라: 그럼 평범한 일의 대본이 필요하겠네요. 물 사기, 진열창 구경, 커피 마시기, 길 묻기요.
+005. VERA: E se o Cássio sentar do lado errado? Ele é bancário, e bancário erra o lado quando está nervoso.
+     베라: 카시우가 반대편에 앉으면요? 은행원이고, 은행원은 긴장하면 방향을 틀리잖아요.
 
-006. KAIO: Isso. E o segundo princípio é o ângulo: eu preciso de momentos em que eu posso ver pra trás sem parecer que estou olhando. Um espelho de loja, a janela de um ônibus, o reflexo de um carro estacionado. E uma curva fechada, onde quem vem atrás precisa se mostrar.
-     카이우: 맞아요. 두 번째 원칙은 각도예요. 뒤를 보고 있는 것처럼 보이지 않으면서 뒤를 볼 순간이 필요해요. 가게 거울, 버스 창, 주차된 차의 반사요. 그리고 뒤따르는 사람이 모습을 드러낼 수밖에 없는 급한 모퉁이도요.
+006. KAIO: Aí o Tadeu corrige com o segundo sinal, o de segurança. Se tudo estiver limpo, eu dobro o jornal em quatro e coloco no colo. Se o Cássio vir o jornal em quatro, ele sabe que pode falar. Se o jornal ficar aberto, ele só cumprimenta e vai embora.
+     카이우: 그럼 타데우가 두 번째 신호, 안전 신호로 바로잡아요. 모든 게 깨끗하면 제가 신문을 네 겹으로 접어 무릎에 놓아요. 카시우가 네 겹 신문을 보면 말해도 된다는 걸 알고, 신문이 펼쳐져 있으면 인사만 하고 가요.
 
-007. TADEU: A terceira regra é a mais importante: uma pessoa que aparece uma vez é coincidência, duas vezes é possibilidade, três vezes é vigilância. Eu anoto quem eu vejo, em lugares diferentes, a distâncias diferentes.
-     타데우: 세 번째 규칙이 가장 중요해요. 한 번 나타나면 우연, 두 번이면 가능성, 세 번이면 감시예요. 저는 다른 장소, 다른 거리에서 보이는 사람을 적어요.
+007. TADEU: O terceiro é o sinal de aborto, o mais importante. Se eu ver alguém suspeito, eu falo no seu ouvido, e o Kaio dobra o jornal em dois e se levanta. Quando o Cássio vir isso, ele não pergunta nada, vai até a barraca de peixe e finge que está comprando.
+     타데우: 세 번째는 중단 신호이고 가장 중요해요. 제가 수상한 사람을 보면 귀에 대고 말하고 카이우가 신문을 반으로 접고 일어나요. 카시우는 그걸 보면 아무것도 묻지 않고 생선 가판대로 가서 사는 척해요.
 
-008. VERA: Entendi. E se o Kaio perceber que tem alguém atrás dele, ele vai direto pro Cássio, ou cancela?
-     베라: 알겠어요. 그리고 카이우가 뒤에 누군가 있다고 느끼면 곧장 카시우에게 가나요, 취소하나요?
+008. VERA: Então o sinal tem que ser banal, e quem sabe ver, vê. Quem não sabe, só enxerga um homem com jornal. Entendi.
+     베라: 그러니까 신호는 평범해야 하고 볼 줄 아는 사람만 본다는 거네요. 모르는 사람 눈에는 신문 든 남자 하나일 뿐이고요. 이해했어요.
 
-009. KAIO: Cancela. Esse é o ponto que mais dói. Se eu estiver sendo seguido, eu não vou ao encontro, eu volto pro hotel e a gente tenta outro dia. É melhor perder uma conversa do que perder o Cássio.
-     카이우: 취소해요. 그게 제일 아픈 부분이죠. 미행당하고 있다면 접선에 가지 않고 호텔로 돌아오고 다른 날 시도해요. 대화 하나를 잃는 편이 카시우를 잃는 것보다 나아요.
+009. KAIO: E tem uma regra que não negocia: sinal sempre tem um plano B. Se o jornal sumir ou o banco estiver ocupado, a gente muda pra segunda opção, a barraca de frutas, dez minutos depois, sem ninguém ligar pra ninguém.
+     카이우: 그리고 협상 불가한 규칙이 있어요. 신호에는 늘 대안이 있다는 거요. 신문이 없거나 의자가 차 있으면 두 번째 선택인 과일 가판대로 10분 뒤에 옮기고, 아무도 아무에게 전화하지 않아요.
 
-010. TADEU: Esse é o princípio da paciência. Eu aprendi com um instrutor que dizia: "O agente que tem pressa é o agente que vai preso." Eu nunca esqueci, e olha que eu esqueço o aniversário da minha tia.
+010. TADEU: Isso é o princípio da paciência. Eu aprendi com um instrutor que dizia: "O agente que tem pressa é o agente que vai preso." Eu nunca esqueci, e olha que eu esqueço o aniversário da minha tia.
      타데우: 인내의 원칙이에요. 한 교관이 "서두르는 요원이 잡혀 가는 요원"이라고 가르쳤어요. 이모 생일은 잊어도 그건 못 잊어요.
 
 011. KAIO: Vou usar o fone de ouvido bem pequeno, e vocês falam comigo só quando for necessário. Se eu disser "estou com sede", significa que tem alguém atrás. Se eu disser "vou comprar um sorvete", significa que está tudo limpo.
      카이우: 아주 작은 이어폰을 쓸게요. 꼭 필요할 때만 말해 주세요. 제가 "목마르다"고 하면 누가 뒤에 있다는 뜻이고 "아이스크림 사러 간다"고 하면 깨끗하다는 뜻이에요.
 
-012. TADEU: Eu proponho três pontos de verificação: a praça do teatro, a avenida do porto e o lado de trás do mercado. Em cada um, você faz uma coisa banal e olha em volta. Se nos três lugares ninguém repetir, a rota está limpa.
-     타데우: 점검 지점 세 곳을 제안해요. 극장 광장, 항구 대로, 시장 뒤편이에요. 각 지점에서 평범한 행동을 하고 주변을 봐요. 세 곳에서 반복되는 사람이 없으면 경로는 깨끗해요.
+012. TADEU: Eu proponho três pontos de checagem antes do banco: a praça do teatro, a avenida do porto e o lado de trás do mercado. Em cada um, o Kaio confere se o lugar do sinal está livre e olha em volta. Se nos três lugares ninguém repetir, a gente segue.
+     타데우: 의자에 가기 전 점검 지점 세 곳을 제안해요. 극장 광장, 항구 대로, 시장 뒤편이에요. 각 지점에서 카이우는 신호 자리가 비어 있는지 확인하고 주변을 봐요. 세 곳에서 반복되는 사람이 없으면 진행해요.
 
 013. VERA: Que bonito: é como conferir três vezes uma planilha, só que com pernas. Eu aprovo.
      베라: 아름답네요. 엑셀을 세 번 대조하는 것과 같은데 다리가 달렸어요. 저는 찬성이에요.
@@ -69,51 +69,51 @@
 014. KAIO: Então bora. Saio do hotel às quatro, passo no teatro às quatro e vinte, no porto às cinco e chego no mercado às cinco e cinquenta, dez minutos antes do Cássio. A sorte está lançada.
      카이우: 그럼 갑시다. 4시에 호텔을 나서고 4시 20분에 극장, 5시에 항구, 5시 50분에 시장에 도착해서 카시우보다 10분 일찍 가요. 주사위는 던져졌어요.
 
-### 장면 2 — 시내 거리, 오후 4시 (감시탐지 경로 걷기)
-015. KAIO: Teste, um, dois. Estou saindo do hotel e vou na direção do teatro. Tem uma padaria na esquina, vou entrar e comprar uma água, pra ter motivo de olhar pra rua.
-     카이우: 테스트, 하나, 둘. 호텔을 나서서 극장 쪽으로 가요. 모퉁이에 빵집이 있어서 들어가 물을 사고, 길을 볼 구실을 만들게요.
+### 장면 2 — 시내 거리, 오후 4시 (신호 자리를 점검하며 시장으로 간다)
+015. KAIO: Teste, um, dois. Estou saindo do hotel e vou na direção do teatro. Tem uma padaria na esquina, vou entrar e comprar uma água, pra ter motivo de olhar pra rua e conferir se o jornal certo está na banca.
+     카이우: 테스트, 하나, 둘. 호텔을 나서서 극장 쪽으로 가요. 모퉁이에 빵집이 있어서 물을 사려고 들어가요, 거리를 볼 이유도 되고 맞는 신문이 가판대에 있는지 확인도 하려고요.
 
-016. TADEU: Recebido, aqui é o Tadeu. Eu estou do outro lado da rua, de chapéu de palha, olhando uma banca de frutas. Daqui eu vejo a porta da padaria e dois homens parados no ponto de ônibus. Nenhum deles te olhou.
-     타데우: 수신했어요, 타데우예요. 길 건너편에서 밀짚모자를 쓰고 과일 좌판을 보고 있어요. 여기서 빵집 문과 버스 정류장에 서 있는 두 남자가 보여요. 아무도 형을 쳐다보지 않았어요.
+016. TADEU: Recebido, aqui é o Tadeu. Eu estou do outro lado da rua, de chapéu de palha, olhando uma banca de frutas. Daqui eu vejo a porta da padaria e dois homens parados no ponto de ônibus. Nenhum deles te olhou. A banca de jornal tem o exemplar de hoje.
+     타데우: 수신했어요, 타데우예요. 저는 길 건너에서 밀짚모자를 쓰고 과일 가판대를 보고 있어요. 여기서 빵집 문과 버스 정류장에 서 있는 남자 둘이 보여요. 둘 다 당신을 안 봤어요. 신문 가판대에 오늘 자 신문이 있어요.
 
-017. KAIO: Comprei a água. Agora vou caminhar devagar, como turista, olhando as fachadas dos prédios. Uma mulher de vestido amarelo está vindo na minha direção, mas está com duas crianças, então não parece ser o tipo de vigilância que a gente procura.
-     카이우: 물 샀어요. 이제 관광객처럼 건물 정면을 보며 천천히 걸을게요. 노란 원피스 여자가 아이 둘과 이쪽으로 오지만 우리가 찾는 감시 유형은 아닌 것 같아요.
+017. KAIO: Comprei a água e o jornal. Agora vou caminhar devagar, como turista, olhando as fachadas. Uma mulher de vestido amarelo vem na minha direção com duas crianças, então não parece ser o tipo de gente que a gente procura.
+     카이우: 물과 신문을 샀어요. 이제 관광객처럼 건물 정면을 보며 천천히 걸을게요. 노란 원피스 여자가 아이 둘과 이쪽으로 오는데 우리가 찾는 부류 같지는 않아요.
 
 018. VERA: Aqui é a Vera, no carro, a duas quadras. Eu estou vendo você de longe, na rua de pedra. Tem um motoqueiro de capacete vermelho que passou duas vezes na mesma quadra. Pode ser entregador.
-     베라: 베라예요, 두 블록 떨어진 차 안이에요. 돌길에서 멀리 보여요. 빨간 헬멧의 오토바이 운전자가 같은 블록을 두 번 지나갔어요. 배달원일 수도 있어요.
+     베라: 베라예요, 두 블록 떨어진 차 안이에요. 돌길에서 멀리 당신이 보여요. 빨간 헬멧 오토바이 운전자가 같은 블록을 두 번 지나갔어요. 배달원일 수도 있어요.
 
-019. KAIO: Anotado. Eu estou chegando na praça do teatro. Vou sentar num banco, fingir que estou mexendo no celular e tirar uma foto do teatro, que é bonito de verdade, aquela cúpula colorida.
-     카이우: 메모했어요. 극장 광장에 가까워졌어요. 벤치에 앉아 휴대폰을 보는 척하고 극장 사진을 찍을게요. 정말 예쁘거든요, 그 색색의 돔이요.
+019. KAIO: Anotado. Chego na praça do teatro. Primeiro ponto de checagem: o banco do lado da fonte está livre, que seria o plano B do sinal. Vou sentar um instante, fingir que mexo no celular e fotografar a cúpula colorida, que é bonita de verdade.
+     카이우: 적었어요. 극장 광장에 도착했어요. 첫 점검 지점이에요. 분수 옆 의자가 비어 있어서 신호의 대안 자리로 쓸 수 있어요. 잠시 앉아 휴대폰을 만지는 척하며 알록달록한 돔을 찍을게요, 정말 예쁘니까요.
 
 020. TADEU: Eu cheguei no outro lado da praça. Repara, tem um homem de boné branco e camiseta cinza, sentado na sombra, perto da fonte. Ele não te olhou, mas também não tirou os olhos do celular desde que você chegou.
-     타데우: 광장 반대편에 왔어요. 분수 근처 그늘에 흰 모자와 회색 티셔츠를 입은 남자가 앉아 있어요. 형을 보지 않지만 형이 도착한 뒤로 휴대폰에서 눈을 안 떼요.
+     타데우: 광장 반대편에 도착했어요. 보세요, 흰 모자에 회색 티셔츠를 입은 남자가 분수 근처 그늘에 앉아 있어요. 당신을 보진 않았지만 당신이 온 뒤로 휴대폰에서 눈을 안 뗐어요.
 
-021. KAIO: Eu vi. Boné branco, camiseta cinza, sapato de couro, o que é esquisito pra um dia de quarenta graus. Primeiro ponto: um candidato. Vou levantar e seguir pra avenida do porto, só pra ver se ele me acompanha.
-     카이우: 봤어요. 흰 모자, 회색 티셔츠, 가죽 구두, 40도에 이상하죠. 첫 번째 지점에서 후보 하나예요. 일어나 항구 대로로 가서 그가 따라오는지 볼게요.
+021. KAIO: Eu vi. Boné branco, camiseta cinza, sapato de couro, o que é esquisito pra um dia de quarenta graus. Primeiro candidato. Vou levantar e seguir pra avenida do porto, o segundo ponto, só pra ver se ele me acompanha.
+     카이우: 봤어요. 흰 모자, 회색 티셔츠, 가죽 구두인데 40도 날씨에는 이상하죠. 첫 번째 후보예요. 일어나서 두 번째 지점인 항구 대로로 가서 그가 따라오는지 볼게요.
 
 022. VERA: Kaio, atenção: o motoqueiro de capacete vermelho passou de novo, agora no sentido contrário, e diminuiu a velocidade perto do homem de boné branco. Pode ser coincidência.
-     베라: 카이우, 주의해요. 빨간 헬멧 오토바이가 이번엔 반대 방향으로 다시 지나갔고 흰 모자 남자 근처에서 속도를 줄였어요. 우연일 수도 있어요.
+     베라: 카이우, 주의해요. 빨간 헬멧 오토바이가 다시 반대 방향으로 지나가면서 흰 모자 남자 근처에서 속도를 줄였어요. 우연일 수도 있어요.
 
 023. TADEU: Coincidência com cheiro de dois. Kaio, na avenida do porto, entra na loja de souvenir e fica uns três minutos. Eu fico do lado de fora e conto quem passa pela porta.
-     타데우: 두 번 냄새가 나는 우연이에요. 카이우, 항구 대로에서 기념품 가게에 들어가 3분쯤 있어요. 저는 밖에서 지나가는 사람들을 셀게요.
+     타데우: 둘이라는 냄새가 나는 우연이네요. 카이우, 항구 대로에서 기념품 가게에 들어가 3분쯤 있어요. 저는 밖에서 문 앞을 지나는 사람을 셀게요.
 
 024. KAIO: Estou na loja, olhando uma rede de dormir. A vendedora diz que a de algodão é mais fresca que a de nylon, e eu acho que vou comprar uma pra levar pra minha mãe, só pra ver ela reclamar do preço.
-     카이우: 가게 안이에요, 해먹을 보고 있어요. 점원이 면이 나일론보다 시원하다는데 어머니께 사 드릴까 해요. 가격에 투덜대는 걸 보려고요.
+     카이우: 가게에서 해먹을 보고 있어요. 점원이 면이 나일론보다 시원하다고 해서 어머니께 한 장 사 드릴까 해요, 가격 투덜대시는 걸 보고 싶어서요.
 
 025. TADEU: Três minutos. Passaram dezoito pessoas pela porta, dezessete eu nunca tinha visto. O homem de boné branco passou também, olhando a vitrine do outro lado da rua, e continuou pra frente.
-     타데우: 3분 지났어요. 문 앞을 열여덟 명이 지나갔는데 열일곱은 처음 보는 사람이에요. 흰 모자 남자도 길 건너 진열창을 보며 지나가 계속 갔어요.
+     타데우: 3분이요. 문 앞을 18명이 지나갔고 17명은 처음 보는 사람이에요. 흰 모자 남자도 길 건너 쇼윈도를 보며 지나가서 계속 앞으로 갔어요.
 
-026. KAIO: Ele passou de novo na minha frente. Isso é a segunda vez. Eu vou sair da loja e virar à esquerda numa rua estreita, onde não tem cobertura de vista, e a pessoa que me segue precisa mostrar a cara.
-     카이우: 또 제 앞을 지나갔어요. 두 번째예요. 가게를 나와 시야가 막힌 좁은 골목에서 좌회전하겠어요. 따라오는 사람은 얼굴을 드러내야 해요.
+026. KAIO: Ele passou de novo na minha frente, a segunda vez. Terceiro ponto: a rua estreita atrás do mercado. Se o boné branco aparecer lá, a gente aborta e eu uso o sinal de dobrar o jornal em dois.
+     카이우: 그가 제 앞을 또 지나갔어요, 두 번째예요. 세 번째 지점은 시장 뒤편 좁은 길이에요. 흰 모자가 거기 나타나면 중단하고 신문을 반으로 접는 신호를 쓸게요.
 
 027. VERA: Cuidado, Kaio, essa rua tem pouca gente. Se alguém quiser fazer alguma coisa com você, é ali. Eu vou aproximar o carro uma quadra.
-     베라: 조심해요, 카이우, 그 길은 사람이 적어요. 누가 뭔가 하려면 거기예요. 차를 한 블록 가까이 댈게요.
+     베라: 조심해요, 카이우. 그 길은 사람이 적어요. 누가 당신에게 뭘 하려 한다면 거기예요. 차를 한 블록 가까이 댈게요.
 
 028. KAIO: Estou na rua estreita. Contei até dez, parei, abaixei pra amarrar o sapato e olhei pra trás por entre as pernas, como quem verifica o cadarço. Ninguém virou a esquina. Nem o boné branco, nem o motoqueiro.
-     카이우: 좁은 골목이에요. 열까지 세고 멈추고 구두끈을 묶는 척 몸을 숙여 다리 사이로 뒤를 봤어요. 아무도 모퉁이를 돌지 않았어요. 흰 모자도 오토바이도요.
+     카이우: 좁은 길에 있어요. 열까지 세고 멈춰서 신발끈 매는 척 몸을 숙이고 다리 사이로 뒤를 봤어요. 아무도 모퉁이를 돌지 않았어요. 흰 모자도 오토바이도요.
 
-029. TADEU: Então eles não te seguiram a pé, o que significa que ou foi coincidência, ou o pessoal está esperando em outro ponto. Eu fico com o pé atrás. Segue pro porto e a gente decide depois.
-     타데우: 그럼 걸어서 따라오진 않았어요. 우연이거나 다른 지점에서 기다리고 있다는 뜻이죠. 저는 의심이 가요. 항구로 가고 나중에 결정해요.
+029. TADEU: Então eles não te seguiram a pé, o que significa que ou foi coincidência, ou o pessoal está esperando em outro ponto. Eu fico com o pé atrás. Segue pro mercado, senta no banco de madeira com o jornal na mão direita, e a gente decide ali.
+     타데우: 그럼 걸어서 따라오진 않았다는 거고, 우연이거나 다른 지점에서 기다린다는 뜻이에요. 저는 의심이 가요. 시장으로 가서 신문을 오른손에 들고 나무 의자에 앉아요, 거기서 판단해요.
 
 ### 장면 3 — 항구 앞 카페, 오후 5시 (오레스치스 선배의 전화)
 030. ORESTES: Meu filho, que alegria te achar atendendo! Eu liguei no número do trabalho, e a dona Helena me passou esse. Espero não estar atrapalhando, é só um minuto de velho saudoso.

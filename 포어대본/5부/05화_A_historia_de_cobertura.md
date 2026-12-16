@@ -97,7 +97,7 @@
 023. BÁRBARA: E o senhor é quem mesmo? Ninguém me avisou que a Rosana vinha acompanhada, e hoje o estúdio está cheio de gente de fora.
      바르바라: 그런데 선생님은 누구시죠? 호자나가 일행과 온다고 아무도 말해 주지 않았고, 오늘은 스튜디오에 외부 사람이 가득해요.
 
-024. KAIO: Kaio Medeiros, de uma consultoria pequena. Eu vim como amigo da Rosana, só para observar. Não pretendo atrapalhar, juro. Se quiser, fico sentado quieto num canto, como um vaso de planta.
+024. KAIO: Caio Medeiros, de uma consultoria pequena. Eu vim como amigo da Rosana, só para observar. Não pretendo atrapalhar, juro. Se quiser, fico sentado quieto num canto, como um vaso de planta.
      카이우: 카이우 메데이루스, 작은 컨설팅 회사 소속입니다. 호자나의 친구로 그냥 관찰하러 왔어요. 방해할 생각은 없습니다, 맹세해요. 원하시면 화분처럼 구석에 조용히 앉아 있을게요.
 
 025. BÁRBARA: Um vaso de planta que faz perguntas. Olha, o Dudu só recebe o material de uma coordenação. Eu não sei o nome das pessoas, só recebo o pacote no aplicativo, com o roteiro e um prazo.

@@ -1,13 +1,13 @@
 # 3부 13화 — O extrato que falta (빠진 거래 내역서)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 마라냥 상루이스(하숙집, 은행 지점 근처 빵집, 항구 창고 앞), 브라질리아(화상 통화)  · 시점/날짜: 3부 3막 초입, 12화 직후. 상루이스 우기의 목요일부터 금요일 밤까지
+> - 무대: 마라냥 상루이스(하숙집, 은행 지점 근처 빵집, 항구 창고 앞), 브라질리아(화상 통화)  · 시점/날짜: 3부 3막 초입, 12화 직후. 마나우스에서 돌아온 다음 날 새벽부터 그다음 날 밤까지(상루이스, 우기)
 > - 등장인물: KAIO, VERA(포렌식 회계사 베라 루시아 아모링), CÁSSIO(은행 지점장 카시우 항겔), RAIMUNDA(하숙집 주인 하이문다 부인), HELENA, TADEU, DONA NEIDE
-> - 난이도: B1- · 첩보 기술: 자금 추적 체크포인트(ponto de conferência) — 송장·입금·실물 화물, 세 곳을 대조해 가짜 거래를 가려내는 방법 · 일상 대화 장면: 장면 2(하숙집 아침 식탁: 구어체 수다, 축구 중계 논쟁), 장면 8(네이지 부인 전화: 먹었니, 축구, 성당)
+> - 난이도: B1- · 첩보 기술: 브러시 패스(passagem rápida) — 멈추지 않고 스쳐 지나가는 2초 사이에 똑같은 봉지·서류철을 맞바꿔 서류를 넘기고, 감시 차량이 있는 곳을 피해 동선을 짜는 방법 · 일상 대화 장면: 장면 2(하숙집 아침 식탁: 구어체 수다, 축구 중계 논쟁), 장면 8(네이지 부인 전화: 먹었니, 축구, 성당)
 > - 말투·방언 포인트: 카이우는 리우식(caraca, pô, tá ligado), 엘레나는 미나스식(uai, trem, nó), 타데우는 페르남부쿠식(oxente, visse?), 하이문다 부인과 베라는 마라냥식 억양(ói, rapaz, égua는 약하게), 네이지 부인은 리우식 수다.
 
 ## 핵심 표현
-- **pontos de conferência** — 대조 지점(체크포인트)
+- **passagem** — (스쳐 지나며 하는) 물건 전달, 브러시 패스
 - **nota fiscal** — 세금계산서, 송장
 - **extrato** — (은행) 거래 내역서
 - **bater com** — ~와 일치하다, 맞아떨어지다
@@ -17,16 +17,16 @@
 - **tá ligado** — 알겠지? 알지?(리우식 구어)
 - **cheira a** — ~의 냄새가 나다, 수상쩍다
 - **não é à toa** — 괜히 그런 게 아니다
-- **fio da meada** — 실마리를 잡아당기다
+- **puxar esse fio** — 실마리를 잡아당기다(puxar o fio da meada)
 - **sem rodeios** — 돌려 말하지 않고, 솔직히
 - **dar um jeito** — 어떻게든 방법을 찾다
 - **de olho** — 주시하다, 눈여겨보다
-- **fechar a conta** — 계산을 마무리하다
+- **sacola de pão** — 빵 봉지(전달용으로 쓴 평범한 가방)
 - **bota a mão na massa** — 직접 팔을 걷어붙이다
 
 ## 대본
 
-### 장면 1 — 상루이스 하숙집, 목요일 새벽 (전날 밤샘 후 정리하는 카이우와 베라)
+### 장면 1 — 상루이스 하숙집, 이튿날 새벽 (마나우스에서 돌아온 밤 이후 정리하는 카이우와 베라)
 
 001. KAIO: Bom dia, doutora. A senhora nem dormiu, né? Eu acordei às cinco e a luz do seu quarto ainda estava acesa, com a mesa cheia de papel.
      카이우: 좋은 아침입니다, 박사님. 한숨도 안 주무셨죠? 제가 다섯 시에 일어났는데 방 불이 아직 켜져 있었고 책상엔 서류가 가득했어요.
@@ -37,8 +37,8 @@
 003. KAIO: Pode falar. Já aviso que, antes do café, meu cérebro funciona em modo economia de energia, tipo celular com dois por cento de bateria.
      카이우: 말씀하세요. 미리 말해 두는데 커피 전에는 제 두뇌가 절전 모드예요, 배터리 2퍼센트 남은 휴대폰처럼요.
 
-004. VERA: Então vou falar devagar. Nas últimas semanas, a gente seguiu o dinheiro por três empresas de fachada. Mas ontem à noite eu percebi que ainda estava olhando só para um lado da história.
-     베라: 그럼 천천히 말할게요. 지난 몇 주 동안 우리는 위장 회사 세 곳을 거쳐 돈을 따라갔어요. 그런데 어젯밤에 아직도 이야기의 한쪽만 보고 있다는 걸 깨달았어요.
+004. VERA: Então vou falar devagar. Nas últimas semanas, a gente seguiu o dinheiro por três empresas de fachada. Mas ontem à noite, no voo de volta de Manaus, eu percebi que ainda estava olhando só para um lado da história.
+     베라: 그럼 천천히 말할게요. 지난 몇 주 동안 우리는 위장 회사 세 곳을 거쳐 돈을 따라갔어요. 그런데 어젯밤 마나우스에서 돌아오는 비행기 안에서 아직도 이야기의 한쪽만 보고 있다는 걸 깨달았어요.
 
 005. KAIO: Como assim, um lado só? A gente tem as notas fiscais, tem os pagamentos, tem o nome das empresas. Parecia um quebra-cabeça quase completo.
      카이우: 무슨 말씀이세요, 한쪽만이라뇨? 송장도 있고 지불 내역도 있고 회사 이름도 있잖아요. 거의 완성된 퍼즐 같았는데요.
@@ -52,11 +52,11 @@
 008. VERA: Exatamente. Até agora nós só conferimos os dois primeiros. Ninguém foi ver se o óleo e a madeira que aparecem nas notas realmente existiram, e é isso que eu quero fazer hoje.
      베라: 정확해요. 지금까지는 앞의 둘만 대조했어요. 송장에 나온 기름과 목재가 정말로 있었는지 보러 간 사람은 없었죠. 오늘 그걸 하고 싶어요.
 
-009. KAIO: Perfeito. E o Cássio? Ele ligou ontem de madrugada dizendo que talvez desse sinal verde para a gente ver o extrato original, mas eu não sei se ele aguenta a pressão.
-     카이우: 좋아요. 그런데 카시우는요? 어제 새벽에 전화해서 원본 내역서를 우리가 봐도 된다고 승인할지 모른다고 했는데, 그 압박을 견딜지 모르겠어요.
+009. KAIO: Perfeito. E o Cássio? Hoje de manhã ele se apresenta ao diretor regional, com o advogado da doutora Marlene e o telefone gravando, e depois disse que talvez desse sinal verde para a gente ver o extrato original. Eu não sei se ele aguenta a pressão.
+     카이우: 좋아요. 그런데 카시우는요? 오늘 아침 마를레니 검사가 붙여 준 변호사와 함께, 녹음을 켠 채 지역 본부장에게 출석하고, 그 뒤에 원본 내역서를 우리가 봐도 된다고 승인할지 모른다고 했는데, 그 압박을 견딜지 모르겠어요.
 
-010. VERA: Ele está com a corda no pescoço, Kaio. A diretoria mandou um auditor da matriz na semana que vem, e o Cássio sabe que, se o auditor achar o que a gente achou, ele cai junto com todo mundo.
-     베라: 그는 궁지에 몰렸어요, 카이우. 다음 주에 본점 감사관이 오는데, 우리가 찾은 걸 감사관이 찾으면 카시우도 다 같이 무너진다는 걸 알아요.
+010. VERA: Ele está com a corda no pescoço, Kaio. A matriz já mandou um auditor, e o Cássio sabe que, se o auditor achar o que a gente achou, ele cai junto com todo mundo.
+     베라: 그는 궁지에 몰렸어요, 카이우. 본점 감사관이 이미 왔는데, 우리가 찾은 걸 감사관이 찾으면 카시우도 다 같이 무너진다는 걸 알아요.
 
 011. KAIO: Então o medo dele joga a nosso favor, mas é um medo perigoso. Gente com medo faz besteira, ou liga para o chefe errado.
      카이우: 그럼 그의 두려움이 우리에게 유리하긴 한데 위험한 두려움이네요. 겁먹은 사람은 바보짓을 하거나 엉뚱한 상사에게 전화를 하니까요.
@@ -178,8 +178,8 @@
 048. KAIO: Então não é coincidência. Doutora, o carro é da turma do Anselmo, e eles estão esperando o Cássio sair para ver com quem ele fala.
      카이우: 그럼 우연이 아니네요. 박사님, 그 차는 안셀무 쪽 사람들이고 카시우가 나오면 누구와 말하는지 보려고 기다려요.
 
-049. VERA: Então o encontro dentro da padaria é um risco, e ele não pode nos ver juntos. Kaio, você vai interceptar o Cássio na calçada e trazer pelos fundos, passando pela cozinha.
-     베라: 그럼 빵집 안 만남은 위험하고 그가 우리와 함께 있는 걸 보여선 안 돼요. 카이우, 당신이 보도에서 카시우를 가로채 주방을 지나 뒷문으로 데려와요.
+049. VERA: Então o encontro dentro da padaria é um risco, e ele não pode nos ver juntos. Kaio, você vai cruzar com o Cássio na calçada do mercado e fazer a passagem da pasta sem parar, e ele entra na padaria pela lateral.
+     베라: 그럼 빵집 안 만남은 위험하고 그가 우리와 함께 있는 걸 보여선 안 돼요. 카이우, 당신이 시장 보도에서 카시우와 멈추지 않고 스치며 서류철을 넘겨받고 그는 옆문으로 빵집에 들어가요.
 
 050. KAIO: Fechado. Olha ele ali, de terno marrom com a pasta debaixo do braço. Tá andando rápido, mas olhando para o chão, como quem está carregando uma bomba.
      카이우: 알겠어요. 저기 오네요, 갈색 양복에 서류 가방을 겨드랑이에 꼈어요. 빠르게 걷지만 바닥만 봐요, 폭탄을 든 사람처럼요.
@@ -187,64 +187,63 @@
 051. CÁSSIO: Doutor Kaio? Meu Deus, que susto. Tem um carro me seguindo desde a minha casa e eu não sei mais o que fazer. Ele ficou parado na frente do banco inteiro.
      카시우: 카이우 씨? 맙소사, 놀랐어요. 집에서부터 차 한 대가 저를 따라와요, 이제 어떻게 해야 할지 모르겠어요. 은행 앞에도 내내 서 있었어요.
 
-052. KAIO: Respira, Cássio. Eu sei do carro, a gente também viu. Agora faz exatamente o que eu falar: entra na padaria pela porta lateral, passa pela cozinha e sai no beco. Eu estou do seu lado.
-     카이우: 숨 쉬세요, 카시우. 차는 알고 있고 우리도 봤어요. 이제 내가 말하는 대로만 하세요. 옆문으로 빵집에 들어가 주방을 지나 골목으로 나가요. 곁에 있을게요.
+052. KAIO: Respira, Cássio. Eu sei do carro, a gente também viu. Agora faz exatamente o que eu falar: anda até a esquina do mercado, sem parar, e quando a gente se cruzar eu pego a sua pasta. Depois você entra na padaria pela porta lateral. Eu estou do seu lado.
+     카이우: 숨 쉬세요, 카시우. 차는 알고 있고 우리도 봤어요. 이제 내가 말하는 대로만 하세요. 멈추지 말고 시장 모퉁이까지 걸어와요, 스칠 때 제가 서류철을 받을게요. 그다음 옆문으로 빵집에 들어가요. 곁에 있을게요.
 
-### 장면 5 — 시장 골목 안쪽 창고 사무실 (원본 내역서 인수와 점검)
+### 장면 5 — 시장 골목과 창고 사무실 (스쳐 지나가며 원본 내역서를 넘기고 안에서 확인한다)
+053. CÁSSIO: Doutor Kaio, eu estou tremendo, e a minha mão não sabe se segura ou se solta. Faz vinte e dois anos que eu trabalho no banco e nunca tirei um papel de dentro da agência sem carimbo. Hoje eu tirei dezessete.
+     카시우: 카이우 박사님, 떨려서 제 손이 쥘지 놓을지 모르겠어요. 은행에서 22년 일하며 도장 없이 서류를 지점 밖으로 내간 적이 없는데 오늘은 열일곱 장을 가져왔어요.
 
-053. CÁSSIO: Desculpem a bagunça, doutora, eu estou tremendo. Faz vinte e dois anos que eu trabalho no banco e nunca tirei um papel de dentro da agência sem carimbo. Hoje eu tirei dezessete.
-     카시우: 엉망이라 죄송해요, 박사님, 떨리네요. 은행에서 22년을 일했는데 도장 없이 서류를 지점 밖으로 가져간 적이 한 번도 없어요. 오늘은 열일곱 장을 가져왔어요.
+054. KAIO: Calma, Cássio. A gente não vai parar, não vai sentar e não vai trocar nem uma palavra a mais do que o combinado. Você caminha na minha direção pela calçada do mercado, e quando a gente se cruzar, a pasta troca de mão. Dois segundos, sem olhar.
+     카이우: 진정해요, 카시우. 우린 멈추지 않고 앉지도 않고 약속한 것 이상 한마디도 안 나눌 거예요. 당신이 시장 보도에서 내 쪽으로 걸어오고 스칠 때 서류철이 손을 바꿔요. 2초, 쳐다보지 말고요.
 
-054. VERA: Eu entendo, Cássio, e eu agradeço. Agora me deixa ver. Esse é o extrato original da conta de passagem, aquele que nunca foi para o sistema da matriz, certo?
-     베라: 이해해요, 카시우, 고마워요. 이제 볼게요. 이게 본점 시스템에 한 번도 올라가지 않았던 경유 계좌의 원본 내역서 맞죠?
+055. CÁSSIO: Eu levo a pasta marrom no braço esquerdo, e o senhor traz uma sacola de pão igual, no direito. Quando a gente se cruzar, o senhor me dá a sacola de pão e eu fico com a sua. Eu fiz o ensaio em casa com a minha filha, de brincadeira.
+     카시우: 저는 갈색 서류철을 왼팔에 끼고, 박사님은 똑같은 빵 봉지를 오른손에 들어요. 스칠 때 박사님이 빵 봉지를 저한테 주고 제가 박사님 것을 받아요. 집에서 딸과 장난처럼 연습했어요.
 
-055. CÁSSIO: Isso mesmo. Cada transferência grande passava por essa conta por menos de vinte e quatro horas e depois sumia. O gerente regional dizia que era conta técnica, mas técnica de quê, eu nunca soube.
-     카시우: 맞아요. 큰 이체는 모두 이 계좌를 24시간도 안 거치고 사라졌어요. 지역 본부장은 기술 계좌라고 했는데, 무슨 기술인지는 저도 몰랐어요.
+056. VERA: Eu estou na porta do beco e vou ver a troca. Lembra, Cássio: não acelera o passo, não olha pra trás, e entra na padaria pela porta lateral. O carro cinza está olhando a frente do banco, e não a lateral.
+     베라: 저는 골목 입구에서 교환을 지켜볼게요. 기억해요, 카시우. 걸음을 서두르지 말고 뒤돌아보지 말고 빵집 옆문으로 들어가요. 회색 차는 은행 정면을 보고 있지 옆쪽은 안 봐요.
 
-056. VERA: Vamos usar o método dos três pontos. Primeiro ponto: a nota fiscal. Kaio, me passa a pasta azul. Aqui, a nota número trinta e um fala em duzentos mil litros de combustível de embarcação.
-     베라: 세 지점 방식으로 갑시다. 첫째, 송장. 카이우, 파란 폴더 줘요. 여기 31번 송장은 선박용 연료 20만 리터라고 해요.
+057. KAIO: Aí vem ele. Um, dois, passou. Recebi a pasta, e eu estou com o seu pão, Cássio. Vai, entra na padaria e pede um suco, como se nada tivesse acontecido.
+     카이우: 오네요. 하나, 둘, 지나갔어요. 서류철 받았고 당신 빵 봉지는 제가 가졌어요, 카시우. 가요, 빵집에 들어가 아무 일 없던 듯 주스를 시키세요.
 
-057. KAIO: Entendi, e o segundo ponto é o dinheiro. Se a nota trinta e um fala duzentos mil litros, o pagamento tem que bater com o preço do litro, com imposto e tudo.
-     카이우: 알겠어요, 두 번째는 돈이네요. 31번 송장이 20만 리터라면 지불액이 리터당 가격과 세금까지 맞아떨어져야 해요.
+058. VERA: Muito bem feito, os dois. Agora a gente entra no armazém ao lado, que o Tadeu alugou por uma hora, e eu quero ver o que veio dentro dessa pasta antes que alguém pense em perguntar o que tem no pão.
+     베라: 두 분 다 아주 잘했어요. 이제 타데우가 한 시간 빌린 옆 창고로 들어가요. 누가 빵 속에 뭐가 있냐고 묻기 전에 이 서류철 안에 뭐가 들었는지 보고 싶어요.
 
-058. VERA: Isso. E bate, no centavo. Só que repara na data: o dinheiro entrou na conta de passagem às nove da noite de um domingo, e o banco não compensa nada no domingo à noite.
-     베라: 그래요. 그리고 1센트까지 맞아요. 하지만 날짜를 봐요. 일요일 밤 9시에 돈이 경유 계좌로 들어왔는데 은행은 일요일 밤엔 아무것도 정산하지 않아요.
+059. VERA: Aqui está o extrato original da conta de passagem, aquele que nunca foi para o sistema da matriz. Cada transferência grande passava por essa conta por menos de vinte e quatro horas e depois sumia. O gerente regional dizia que era conta técnica, mas técnica de quê, ninguém sabia.
+     베라: 여기 경유 계좌의 원본 거래 내역서가 있어요, 본사 시스템에 한 번도 올라가지 않은 거요. 큰 이체마다 24시간도 안 거쳐 가고 사라졌어요. 지역 본부장은 기술 계좌라고 했지만 무슨 기술인지는 아무도 몰랐죠.
 
-059. CÁSSIO: É verdade! Eu nunca tinha parado para pensar nisso. O lançamento foi feito à mão, com uma senha de supervisor que não era a minha. Alguém lançou fora do horário.
-     카시우: 맞아요! 한 번도 생각해 보지 못했어요. 입력이 수작업으로, 제 것이 아닌 감독자 비밀번호로 이루어졌어요. 누가 업무 시간 밖에 입력한 거예요.
+060. KAIO: E o que chama a atenção primeiro? Eu só vejo número em cima de número.
+     카이우: 그리고 제일 먼저 눈에 띄는 게 뭐예요? 저는 숫자 위에 숫자만 보여요.
 
-060. VERA: Aí está o fio da meada. Quando eu puxo esse fio, ele leva a uma pessoa com poder de supervisor, e eu aposto que a mesma pessoa autorizou as outras onze notas.
-     베라: 바로 실마리예요. 이 실을 당기면 감독자 권한을 가진 사람에게 닿고, 나머지 열한 장의 송장도 같은 사람이 승인했다고 장담해요.
+061. VERA: Olha a nota trinta e um: duzentos mil litros de combustível de embarcação, pagos no centavo. Só que o dinheiro entrou na conta de passagem às nove da noite de um domingo, e o banco não compensa nada no domingo à noite.
+     베라: 31번 송장을 보세요. 선박 연료 20만 리터, 센타부 단위까지 정확히 지급됐어요. 그런데 돈이 일요일 밤 9시에 경유 계좌로 들어왔고, 은행은 일요일 밤에 아무것도 정산하지 않아요.
 
-061. KAIO: E o terceiro ponto, a mercadoria? Se os duzentos mil litros entraram num navio, tem que ter registro de abastecimento no porto, com horário, bomba e assinatura do operador.
-     카이우: 세 번째 지점, 실물 화물은요? 20만 리터가 배에 들어갔다면 항구에 급유 기록이 있어야 하고 시간, 펌프, 작업자 서명이 있을 거예요.
+062. KAIO: Então alguém lançou à mão, fora do horário. E com a senha de quem?
+     카이우: 그럼 누가 시간 외에 손으로 입력했다는 거네요. 누구 비밀번호로요?
 
-062. VERA: Exatamente, e é aí que eu preciso ir hoje à tarde. Eu pedi para o Tadeu conseguir o livro de abastecimento do terminal, e se esse livro não tiver a linha da nota trinta e um, a operação inteira é de papel.
-     베라: 맞아요, 그래서 오늘 오후에 가야 해요. 타데우에게 터미널 급유 장부를 구해 달라고 했고, 그 장부에 31번 송장 줄이 없다면 거래 전체가 종이뿐인 거예요.
+063. VERA: Com uma senha de supervisor que não era a do Cássio. Quando eu puxo esse fio, ele leva a uma pessoa com poder de supervisor, e eu aposto que a mesma pessoa autorizou as outras onze notas.
+     베라: 카시우 것이 아닌 감독자 비밀번호로요. 이 실마리를 당기면 감독 권한을 가진 사람 하나에게 닿고, 나머지 열한 장도 같은 사람이 승인했다고 장담해요.
 
-063. CÁSSIO: Doutora, tem mais uma coisa, e eu quase não tive coragem de trazer. Olhem a nota quarenta e sete. O número do pagamento está lá, mas o campo do assinante está em branco no meu extrato.
-     카시우: 박사님, 한 가지 더 있는데 가져올 용기가 거의 없었어요. 47번 송장을 보세요. 지불 번호는 있는데 제 내역서에는 서명자 칸이 비어 있어요.
+064. KAIO: E a mercadoria? Se os duzentos mil litros entraram num navio, tem que ter registro de abastecimento no porto, com horário, bomba e assinatura do operador.
+     카이우: 그럼 물건은요? 20만 리터가 배에 실렸다면 항구에 시간, 주유 펌프, 담당자 서명이 있는 주입 기록이 있어야 해요.
 
-064. VERA: Em branco? Todas as outras onze têm assinatura de autorização. Por que essa não tem, e quem retirou a folha original?
-     베라: 비어 있다고요? 나머지 열한 장은 모두 승인 서명이 있어요. 왜 이것만 없고, 누가 원본 장을 빼 갔죠?
+065. VERA: Exatamente, e é aí que eu preciso ir hoje à tarde. Eu pedi para o Tadeu conseguir o livro de abastecimento do terminal, e se ele não tiver a linha da nota trinta e um, a operação inteira é de papel.
+     베라: 정확해요, 그래서 오늘 오후에 거기 가야 해요. 타데우에게 터미널 주입 대장을 구해 달라고 했고, 31번 송장 줄이 없다면 거래 전체가 종이뿐이에요.
 
-065. CÁSSIO: Eu não sei, juro. A folha original ficava no cofre da diretoria regional, e naquele dia, o cofre foi aberto pelo próprio gerente-geral, que depois mandou uma cópia sem o campo do assinante.
-     카시우: 저도 몰라요, 맹세해요. 원본은 지역 본부 금고에 있었는데 그날은 총지배인이 직접 금고를 열었고, 나중에 서명자 칸이 없는 사본을 보냈어요.
+066. KAIO: Vera, olha aqui, a última folha. A nota quarenta e sete tem o número do pagamento, mas o campo do assinante está em branco no extrato do Cássio. Todas as outras onze têm assinatura de autorização.
+     카이우: 베라, 여기 마지막 장을 보세요. 47번 송장에는 지급 번호가 있는데 카시우의 내역서에서 서명자 칸이 비어 있어요. 나머지 열한 장은 전부 승인 서명이 있고요.
 
-066. KAIO: Quarenta e sete. Anota isso, doutora. Se alguém tirou a assinatura dessa nota, é porque ela era mais importante do que as outras onze juntas.
-     카이우: 47번이요. 적어 두세요, 박사님. 누가 이 송장에서 서명을 지웠다면 나머지 열한 장을 합친 것보다 중요하다는 뜻이에요.
+067. VERA: Em branco. Eu vou botar uma estrela do lado. Se alguém tirou a assinatura dessa nota, é porque ela era mais importante do que as outras onze juntas.
+     베라: 비어 있네요. 옆에 별표를 하겠어요. 누가 이 송장의 서명을 뺐다면 나머지 열한 장을 합친 것보다 중요하기 때문일 거예요.
 
-067. VERA: Já anotei, e vou botar uma estrela do lado. Cássio, você consegue descobrir onde está a folha original, a de verdade?
-     베라: 이미 적었고 옆에 별표를 달게요. 카시우, 진짜 원본 장이 어디 있는지 알아낼 수 있어요?
+068. CÁSSIO: Eu entrei pela porta dos fundos, como o senhor pediu, e eu soube pela moça do balcão que a folha original ficava no cofre da diretoria regional. Naquele dia o cofre foi aberto pelo próprio gerente-geral, que mandou depois uma cópia sem o campo do assinante.
+     카시우: 말씀하신 대로 뒷문으로 들어왔고, 카운터 직원에게서 원본 장이 지역 본부 금고에 있었다고 들었어요. 그날 금고는 총지배인이 직접 열었고, 나중에 서명자 칸 없는 사본을 보냈대요.
 
-068. CÁSSIO: Posso tentar, mas isso me coloca num risco que eu não sei se aguento. Minha esposa acha que eu estou com problema de coluna, e eu nunca contei nada a ela.
-     카시우: 해 볼 수는 있지만 감당할 수 있을지 모르는 위험이에요. 아내는 제가 허리가 안 좋은 줄 알고, 한 번도 아무 말도 안 했어요.
+069. KAIO: Cássio, eu falo sem rodeios: se você ajudar a achar a folha original, a gente consegue te proteger como testemunha. Se não ajudar, quando o auditor chegar, quem vai estar na frente do espelho é você.
+     카이우: 카시우, 돌려 말하지 않을게요. 원본 장을 찾는 걸 도와주면 증인으로 보호할 수 있어요. 안 도우면 감사관이 왔을 때 거울 앞에 서 있는 사람은 당신이에요.
 
-069. KAIO: Cássio, eu falo sem rodeios: se você ajudar, a gente consegue te proteger como testemunha. Se não ajudar, quando o auditor chegar, quem vai estar na frente do espelho é você.
-     카이우: 카시우, 돌려 말하지 않을게요. 도우면 증인으로 보호할 수 있어요. 안 도우면 감사관이 왔을 때 거울 앞에 서 있을 사람은 당신이에요.
-
-070. CÁSSIO: Eu sei, Kaio. Eu sei. Me dá até segunda-feira, que eu vejo com o rapaz do arquivo. Mas por favor, a minha família não pode entrar nessa história de jeito nenhum.
-     카시우: 알아요, 카이우 씨. 알아요. 월요일까지 시간을 주세요, 문서보관소 직원에게 알아볼게요. 하지만 제 가족은 절대 이 일에 얽히면 안 돼요.
+070. CÁSSIO: Eu sei, Kaio. Eu sei. Me dá até segunda-feira, que eu vejo com o rapaz do arquivo. Minha esposa acha que eu estou com problema de coluna, e a minha família não pode entrar nessa história de jeito nenhum.
+     카시우: 알아요, 카이우. 알아요. 월요일까지 시간을 주세요, 서류 보관실 직원과 알아볼게요. 아내는 제가 허리 문제가 있는 줄 알아요, 우리 가족은 절대 이 일에 끼면 안 돼요.
 
 ### 장면 6 — 하숙집 부엌 (사진 촬영과 요리책 은닉)
 

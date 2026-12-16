@@ -1,14 +1,15 @@
 # 5부 9화 — O caminho de volta (돌아가는 길)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아(ABIN 사무실, 카이우의 집) → 리우데자네이루(투카 동네의 어머니 집, 시내 감시탐지 경로, 센트루의 카페, 시네랑지아 유세 현장, 동네 바) · 시점/날짜: 8화 다음 날 금요일부터 토요일 밤까지
+> - 무대: 브라질리아(ABIN 사무실, 카이우의 집) → 리우데자네이루(투카 동네의 어머니 집, 시내 미행 추적, 센트루의 카페, 시네랑지아 유세 현장, 동네 바) · 시점/날짜: 8화 다음 날 금요일부터 토요일 밤까지
 > - 등장인물: KAIO, HELENA, TADEU, LUÍZA, ÍCARO LEMOS, DONA NEIDE, ROSANA MEIRELES, DUDU PAIVA, HEITOR AZEVEDO, SEU BETO(바 주인, 단역)
-> - 난이도: B1+ · 첩보 기술: 감시탐지 경로(rota de detecção de vigilância) — 일부러 정해 둔 길을 걸으며 같은 얼굴·같은 차가 반복해서 나타나는지 확인하는 기술 · 일상 대화 장면: 장면 2(가족 식사와 축구 농담), 장면 4(어머니와 식탁, 종교와 정치 수다), 장면 9(바에서의 축구·정치 농담)
+> - 난이도: B1+ · 첩보 기술: 미행 추적 — 감시자를 거꾸로 따라가는 기술. 거리 유지, 쇼윈도 반사 활용, 교대 방식 파악, 시간·번호판 기록, 들켰다고 느끼게 하지 않기 ·같은 차가 반복해서 나타나는지 확인하는 기술 · 일상 대화 장면: 장면 2(가족 식사와 축구 농담), 장면 4(어머니와 식탁, 종교와 정치 수다), 장면 9(바에서의 축구·정치 농담)
 > - 말투·방언 포인트: 카이우와 네이지는 리우 억양("caraca", "pô", "mermão", "tá ligado", "s" 발음이 "시"처럼), 루이자는 브라질리아 표준에 가까운 말투, 이카루는 농담 섞인 말투, 엘레나는 "uai", 타데우는 "oxente/visse".
 
 ## 핵심 표현
-- **rota de detecção** — 감시탐지 경로(미행 여부를 확인하려고 짜는 이동 경로)
+- **sombra da sua sombra** — 감시자의 뒤를 밟다(그림자의 그림자)
 - **perder o rastro** — 흔적을 놓치다, 미행을 따돌리다
+- **placa parcial** — 번호판 일부
 - **dar uma volta** — 한 바퀴 돌다, 일부러 돌아가다
 - **cara a cara** — 얼굴을 맞대고, 직접
 - **ficar na bronca** — 곤란한 일에 얽히다, 책임을 뒤집어쓰다(리우 구어체)
@@ -17,7 +18,7 @@
 - **encher o saco** — 지겹게 하다, 귀찮게 하다(구어체)
 - **ficar de queixo caído** — 놀라서 입이 벌어지다
 - **sem rodeios** — 돌려 말하지 않고
-- **pôr as cartas na mesa** — 속내를 다 밝히다
+- **passar batido** — 눈에 띄지 않고 지나가다
 - **meter o bedelho** — 남의 일에 참견하다
 - **a gente** — 우리(구어체 1인칭 복수)
 - **de olho** — 주시하여, 감시하며
@@ -64,8 +65,8 @@
 013. KAIO: E a segunda regra, doutora? Eu já aprendi a esperar dois pontos depois de "primeiro".
      카이우: 그럼 둘째 규칙은요, 박사님? "첫째" 뒤에는 둘째가 온다는 걸 이미 배웠어요.
 
-014. HELENA: Segunda: antes de encontrar a Rosana, você faz uma rota de detecção. Eu quero saber se você está sendo seguido desde o aeroporto, e quem está seguindo, e quantas pessoas. Sem isso, você não senta na mesa dela.
-     엘레나: 둘째, 호자나를 만나기 전에 감시탐지 경로를 돌아요. 공항에서부터 미행당하는지, 누가 따라오는지, 몇 명인지 알고 싶어요. 그게 없으면 그녀의 테이블에 앉지 않아요.
+014. HELENA: Segunda: antes de encontrar a Rosana, você anda um trajeto normal e o Tadeu cobre as suas costas. Eu quero saber se você está sendo seguido desde o aeroporto, e quem está seguindo, e quantas pessoas. Sem isso, você não senta na mesa dela.
+     엘레나: 둘째, 호자나를 만나기 전에 평범한 길로 걷고 타데우가 당신 뒤를 엄호해요. 공항에서부터 미행당하는지, 누가 따라오는지, 몇 명인지 알고 싶어요. 그게 없으면 그녀의 테이블에 앉지 않아요.
 
 ### 장면 2 — 브라질리아, 카이우의 집, 금요일 저녁 (루이자와 이카루와의 가족 식사)
 015. LUÍZA: Você chegou e nem me avisou! Eu estava corrigindo prova de história, e quase derrubei o café quando ouvi a porta. Vem cá, deixa eu olhar para você, que eu quero saber se ainda é o mesmo homem que saiu daqui.
@@ -110,48 +111,48 @@
 028. KAIO: Eu fico na casa dela, porque preciso mesmo matar a saudade da cama de solteiro com a bandeira do Azulão no teto. Mas amanhã tenho compromisso de trabalho, então peço que ninguém ligue para mim depois das cinco da tarde.
      카이우: 어머니 집에 묵을 거야, 천장에 아주랑 깃발이 붙은 싱글 침대가 정말 그립거든. 하지만 내일 업무 약속이 있으니 오후 다섯 시 이후에는 아무도 전화하지 말아 줘.
 
-### 장면 3 — 리우 갈레앙 공항에서 투카까지, 토요일 오전 (감시탐지 경로의 실제 시행)
-029. TADEU: Kaio, estou no meu carro, no estacionamento do aeroporto, e vou acompanhar você à distância por mensagem. Se você sentir qualquer coisa estranha, você usa o código, tá? Não precisa dizer mais nada.
-     타데우: 카이우, 공항 주차장의 제 차 안에 있고 메시지로 멀리서 따라갈게요. 이상한 느낌이 들면 암호를 쓰고요, 알았죠? 더 말할 필요 없어요.
+### 장면 3 — 리우 갈레앙 공항에서 투카까지, 토요일 오전 (타데우가 카이우를 따라붙는 사람들을 거꾸로 미행한다)
+029. TADEU: Kaio, estou no meu carro, no estacionamento do aeroporto, e quando você sair do terminal eu passo a seguir quem seguir você. Hoje não é você que corre, é você que anda normal. O meu trabalho é a sombra da sua sombra, e a regra é não ser visto nem por um segundo. Entendeu?
+     타데우: 카이우, 저는 공항 주차장 제 차 안에 있어요. 당신이 터미널을 나서면 당신을 따라붙는 사람을 제가 따라갈게요. 오늘 뛰는 건 당신이 아니라, 당신은 평범하게 걷기만 해요. 제 일은 당신 그림자의 그림자고, 규칙은 단 1초도 들키지 않는 거예요. 이해했죠?
 
-030. KAIO: Entendido. A minha rota é esta: sair do terminal, pegar o ônibus executivo até a Praça Saens Peña, dar uma volta pelo shopping, entrar na estação do metrô, descer duas paradas depois e voltar a pé. Se alguém repetir, eu reconheço.
-     카이우: 알았어요. 제 경로는 이래요. 터미널을 나와서 급행버스로 사엔스 페냐 광장까지 가고, 쇼핑몰을 한 바퀴 돌고, 지하철역에 들어가 두 정거장 뒤에 내려 걸어서 돌아와요. 누가 반복하면 알아볼 거예요.
+030. KAIO: Entendi. A minha rota é a mais boba do mundo: ônibus executivo até a Praça Saens Peña, uma volta pelo shopping, e depois o metrô. Eu ando devagar, como turista na própria cidade, e você faz o resto.
+     카이우: 알겠어요. 제 경로는 세상에서 제일 단순해요. 사엥스 페냐 광장까지 고속버스, 쇼핑몰 한 바퀴, 그다음 지하철이에요. 저는 제 도시의 관광객처럼 천천히 걷고, 나머지는 당신이 하는 거죠.
 
-031. TADEU: Perfeito. A lógica da rota de detecção é essa: a gente cria pontos em que ninguém seguiria por acaso. Se a mesma pessoa aparece no ônibus, no shopping e no metrô, deixa de ser coincidência e vira presença.
-     타데우: 완벽해요. 감시탐지 경로의 논리는 이거예요. 우연히 따라올 리 없는 지점을 만드는 거예요. 같은 사람이 버스, 쇼핑몰, 지하철에 나타나면 우연이 아니라 존재가 되죠.
+031. TADEU: Isso. O princípio do rastreio é a distância: nunca na mesma calçada, nunca no mesmo vagão que o alvo, e o rosto nunca vira para ele. Quem segue bem olha o reflexo da vitrine, e não a pessoa. Quando eu achar um dos seguidores, eu passo a seguir só ele, e você nem me vê.
+     타데우: 맞아요. 미행 추적의 원칙은 거리예요. 같은 인도에도, 같은 객차에도 있으면 안 되고 얼굴은 절대 대상 쪽으로 돌리지 않아요. 잘 따라붙는 사람은 사람이 아니라 쇼윈도 반사를 봐요. 따라붙는 사람 중 하나를 찾으면 그 사람만 따라가고 당신은 저를 못 보는 거예요.
 
-032. KAIO: Estou no ponto do ônibus. Tem uma mulher de camiseta branca com uma mochila azul, um rapaz de boné preto que está vendo vídeo no celular e um senhor de jornal na mão. Vou guardar as três imagens, e depois confiro.
-     카이우: 버스 정류장에 있어요. 흰 티셔츠에 파란 배낭을 멘 여성, 휴대폰으로 영상을 보는 검은 모자 청년, 신문을 든 어르신이 있어요. 세 모습을 저장해 두고 나중에 확인할게요.
+032. KAIO: Estou no ponto do ônibus. Tem uma mulher de camiseta branca com uma mochila azul, um rapaz de boné preto vendo vídeo no celular e um senhor de jornal na mão. Guardei as três imagens.
+     카이우: 버스 정류장에 있어요. 흰 티셔츠에 파란 배낭을 멘 여자, 휴대폰으로 영상을 보는 검은 모자 청년, 신문을 든 아저씨가 있어요. 세 장면을 기억해 뒀어요.
 
-033. TADEU: Boa, e olha o detalhe dos sapatos, que as pessoas trocam de camisa, mas dificilmente trocam de sapato. Eu aprendi isso com a doutora, que olha para tênis desde antes de eu entrar na agência.
-     타데우: 좋아요, 신발 디테일도 보세요. 사람들은 셔츠는 바꿔도 신발은 거의 안 바꿔요. 박사님께 배웠는데, 제가 기관에 들어오기 전부터 운동화를 보셨대요.
+033. TADEU: Eu também. Olha o detalhe dos sapatos, que as pessoas trocam de camisa, mas dificilmente trocam de sapato. Eu aprendi isso com a doutora, que olha para tênis desde antes de eu entrar na agência. Agora entra no ônibus e deixa comigo.
+     타데우: 저도 봤어요. 신발을 보세요, 사람들은 셔츠는 바꿔도 신발은 거의 안 바꾸니까요. 박사님한테 배웠는데, 제가 기관에 들어오기 전부터 운동화를 보셨대요. 이제 버스에 타요, 나머지는 제게 맡기고요.
 
-034. KAIO: Entrei no ônibus. O rapaz de boné subiu comigo e sentou no fundo, a mulher da mochila ficou no ponto, e o senhor do jornal entrou em outro ônibus. Por enquanto, só o rapaz me preocupa.
-     카이우: 버스에 탔어요. 모자 청년이 같이 타서 뒤에 앉았고, 배낭 여성은 정류장에 남았고, 신문 어르신은 다른 버스를 탔어요. 지금은 청년만 신경 쓰여요.
+034. KAIO: Entrei. O rapaz de boné subiu comigo e sentou no fundo, a mulher da mochila ficou no ponto, e o senhor do jornal pegou outro ônibus. Por enquanto, só o rapaz me preocupa.
+     카이우: 탔어요. 모자 청년이 같이 타서 뒷자리에 앉았고, 배낭 여자는 정류장에 남았고, 신문 아저씨는 다른 버스를 탔어요. 지금은 청년만 신경 쓰이네요.
 
-035. TADEU: Anota a hora, e no ponto seguinte, desce e sobe de novo, sem pressa, como quem esqueceu a carteira. Se ele descer junto, a gente já tem uma amostra.
-     타데우: 시간을 적고 다음 정류장에서 내렸다 다시 타세요, 지갑을 잊은 사람처럼 천천히요. 그가 함께 내리면 표본이 하나 생겨요.
+035. TADEU: A mulher da mochila acabou de entrar numa moto, atrás de um motociclista de capacete cinza, e a moto está seguindo o ônibus a duas quadras. Anotei a hora e a placa parcial. Seguir de moto é típico de quem tem equipe, porque ninguém combina moto e ônibus sozinho.
+     타데우: 배낭 여자가 방금 회색 헬멧 오토바이 운전자 뒤에 올라탔고, 오토바이가 두 블록 뒤에서 버스를 따라가요. 시간과 번호판 일부를 적었어요. 오토바이로 따라붙는 건 팀이 있는 사람들의 방식이에요. 혼자서 오토바이와 버스를 조합하지는 않으니까요.
 
-036. KAIO: Desci, e ele continuou no ônibus, olhando para o celular, sem nem levantar a cabeça. Pode ser só um passageiro normal. Eu não vou me precipitar, porque nem todo rapaz de boné é espião.
-     카이우: 내렸는데 그는 버스에 남아 고개도 들지 않고 휴대폰만 봤어요. 평범한 승객일 수 있어요. 서두르지 않을 거예요, 모자 쓴 청년이 다 스파이는 아니니까요.
+036. KAIO: Cheguei à Saens Peña. Estou entrando no shopping, pegando a escada rolante, e olha só: no andar de cima, na frente da loja de óculos, está a mulher da camiseta branca, com a mesma mochila azul e os mesmos tênis cinza.
+     카이우: 사엥스 페냐에 도착했어요. 쇼핑몰에 들어가 에스컬레이터를 타는데, 위층 안경점 앞에 흰 티셔츠 여자가 있어요. 같은 파란 배낭에 같은 회색 운동화예요.
 
-037. TADEU: Sábio. A paranoia é tão perigosa quanto a distração, porque quem vê perseguidor em tudo acaba errando para o lado errado. O segredo é registrar, comparar e só decidir quando o padrão repete três vezes.
-     타데우: 현명해요. 편집증은 부주의만큼 위험해요, 모든 곳에서 추적자를 보는 사람은 결국 엉뚱한 쪽으로 틀리거든요. 비결은 기록하고 비교하고 패턴이 세 번 반복될 때만 결정하는 거예요.
+037. TADEU: Eu estou no térreo, atrás de uma pilastra, e vi a moto estacionada na saída lateral com o capacete pendurado no retrovisor. Agora a gente tem um padrão: ônibus, moto, shopping, e o ritmo entre eles é de gente que se reveza. Eles têm pelo menos três pessoas.
+     타데우: 저는 1층 기둥 뒤에 있고, 옆 출입구에 주차된 오토바이를 봤어요. 헬멧이 백미러에 걸려 있어요. 이제 패턴이 생겼어요. 버스, 오토바이, 쇼핑몰, 그리고 그 사이의 리듬은 교대하는 사람들의 리듬이에요. 최소 세 명이에요.
 
-038. KAIO: Já cheguei na Saens Peña. Estou entrando no shopping, pegando a escada rolante, e olha só: no andar de cima, na frente da loja de óculos, a mulher da camiseta branca. A mesma mochila azul, os mesmos tênis cinza.
-     카이우: 사엔스 페냐에 도착했어요. 쇼핑몰에 들어가 에스컬레이터를 탔는데 보세요, 위층 안경점 앞에 흰 티셔츠 여성이 있어요. 같은 파란 배낭, 같은 회색 운동화예요.
+038. KAIO: Então tem mais de uma pessoa, e elas se revezam. Que bom que eu avisei a minha mãe que ia chegar de tarde, porque se eu fosse direto para a casa, teria levado o grupo até a porta dela. Isso eu não permito.
+     카이우: 그러면 한 명이 아니라 교대하는 팀이군요. 어머니께 오후에 간다고 말해 둬서 다행이에요. 곧장 집에 갔다면 그 무리를 현관까지 데려갔을 테니까요. 그건 허락 못 해요.
 
-039. TADEU: Agora a gente tem um padrão duplo: ela no ponto de ônibus e ela no shopping, e só passou meia hora. Para chegar no shopping antes de você, ela precisou de outro meio de transporte, provavelmente um carro ou uma moto.
-     타데우: 이제 이중 패턴이에요. 버스 정류장과 쇼핑몰에 그녀가 있고 삼십 분밖에 안 지났어요. 당신보다 먼저 쇼핑몰에 오려면 다른 교통수단이 필요했고, 아마 차나 오토바이였겠죠.
+039. TADEU: Faz assim: entra no metrô, desce duas paradas depois e volta a pé. Eu sigo a mulher da mochila, que vai ser a primeira a se mexer. Ela não pode saber que está sendo vista, porque quem se sente vista troca de equipe e a gente perde o fio.
+     타데우: 이렇게 해요. 지하철을 타고 두 정거장 뒤에 내려서 걸어서 돌아와요. 저는 가장 먼저 움직일 배낭 여자를 따라갈게요. 그녀가 자기가 보이고 있다는 걸 알면 안 돼요. 들켰다고 느낀 사람은 팀을 바꾸고 우리는 실마리를 잃으니까요.
 
-040. KAIO: Então tem mais de uma pessoa, e elas se revezam. Que bom que eu avisei a minha mãe que ia chegar de tarde, porque se eu fosse direto para a casa, teria levado o grupo até a porta dela. Isso eu não permito.
-     카이우: 그럼 한 명이 아니고 교대하는군요. 어머니께 오후에 도착한다고 알려서 다행이에요, 곧장 집으로 갔다면 그 무리를 어머니 문 앞까지 데려갔을 테니까요. 그건 허락하지 않아요.
+040. KAIO: Beleza, tô indo. E só para constar: a camiseta branca entrou no metrô, mas ficou em outro vagão. A gente já sabe o que isso significa. Vou fazer uma pausa para um cafezinho, só para ver se ela passa batido.
+     카이우: 좋아요, 갈게요. 그리고 알려 두는데 흰 티셔츠는 지하철에 탔지만 다른 칸에 있어요. 그게 무슨 뜻인지는 우리 다 알죠. 커피 한 잔 하면서 그녀가 그냥 지나가는지 볼게요.
 
-041. TADEU: Faz assim: entra no metrô, vai até a estação do final da linha, volta, e vê se alguém repete. Depois disso, sai pela saída menos movimentada e anda uns quinze minutos num bairro residencial.
-     타데우: 이렇게 해요. 지하철에 들어가 종점까지 갔다 돌아오며 누가 반복하는지 보세요. 그다음 가장 한산한 출구로 나와 주택가에서 십오 분쯤 걸으세요.
+041. TADEU: Faz isso. Eu estou no vagão de trás, de óculos escuros, com um jornal aberto na mesma página há cinco minutos. E, para a anotação: a placa da moto termina em 41, e o capacete cinza combina com o de um dos nossos fotografados em São Paulo. Pode ser coincidência.
+     타데우: 그렇게 해요. 저는 뒤 칸에 선글라스를 쓰고 5분째 같은 쪽을 펼친 신문을 들고 있어요. 그리고 기록용으로, 오토바이 번호판은 41로 끝나고 회색 헬멧은 상파울루에서 찍힌 우리 사진 속 한 명과 비슷해요. 우연일 수도 있어요.
 
-042. KAIO: Beleza, tô indo. E só para constar: a camiseta branca entrou no metrô comigo, mas ficou em outro vagão. A gente já sabe o que isso significa. Vou fazer uma pausa para um cafezinho, só para ver se ela passa batido.
-     카이우: 알겠어요, 가고 있어요. 참고로 흰 티셔츠 여성은 저와 같이 지하철에 탔지만 다른 칸에 있어요. 이게 무슨 뜻인지 알죠. 커피 한잔하며 그녀가 그냥 지나치는지 볼게요.
+042. KAIO: Pode ser, mas eu não acredito em coincidência de capacete. Anotado, Tadeu. Agora vem comigo, mas sem vir comigo, que eu estou com saudade de você sem te ver.
+     카이우: 그럴 수도 있지만 헬멧 우연은 안 믿어요. 메모했어요, 타데우. 이제 저와 함께 와요, 하지만 같이 오지는 말고요. 못 보는 채로 당신이 그립네요.
 
 ### 장면 4 — 투카, 네이지 여사의 집, 토요일 점심 (어머니와의 식탁, 종교와 정치 수다)
 043. NEIDE: Meu filho, você comeu? Não responde, que eu já sei que não. Entra, entra, que a mesa está posta desde as onze, e eu cozinhei até o feijão ficar aquela cor que você gosta.
@@ -196,48 +197,48 @@
 056. KAIO: A senhora fez o quê, mãe? Eu paguei aquele vidro duas vezes, então? Eu fiquei de queixo caído! E eu achando que era um homem independente...
      카이우: 엄마가 뭘 하셨다고요? 그럼 제가 그 유리값을 두 번 낸 거예요? 입이 떡 벌어졌어요! 저는 독립적인 남자라고 믿었는데...
 
-### 장면 5 — 투카의 거리, 토요일 오후 (감시탐지 경로의 두 번째 구간)
-057. TADEU: Kaio, agora você já está na região da sua mãe, e a nossa preocupação é outra: ninguém pode saber onde ela mora. Você saiu da casa há dez minutos, e eu estou vendo você pelo rastreador.
-     타데우: 카이우, 이제 어머니 동네에 있고 우리의 걱정은 다르죠. 어머니 사는 곳을 아무도 알면 안 돼요. 십 분 전에 집을 나섰고 저는 추적기로 당신을 보고 있어요.
+### 장면 5 — 투카의 거리, 토요일 오후 (타데우가 감시자들의 뒤를 밟아 그들이 어디로 가는지 확인한다)
+057. TADEU: Kaio, você já está na região da sua mãe, e a nossa preocupação é outra: ninguém pode saber onde ela mora. Você saiu da casa há dez minutos e eu estou duas ruas atrás, fingindo olhar uma vitrine de material de construção.
+     타데우: 카이우, 이제 어머님 동네에 와 있고 우리의 걱정은 달라요. 어머님이 어디 사는지 아무도 알면 안 돼요. 당신은 집에서 나온 지 10분 됐고, 저는 건축자재 가게 진열창을 보는 척하며 두 길 뒤에 있어요.
 
 058. KAIO: Eu ia dar uma volta no quarteirão antes de ir à Cinelândia. A rua tem uma padaria, uma oficina, uma loja de materiais, e uma pracinha onde os velhos jogam dominó. É um lugar perfeito para ver quem não pertence.
-     카이우: 시네랑지아에 가기 전에 블록을 한 바퀴 돌 거예요. 거리에 빵집, 정비소, 건자재 가게, 노인들이 도미노를 하는 작은 광장이 있어요. 낯선 사람을 알아보기에 완벽한 곳이죠.
+     카이우: 시넬란지아에 가기 전에 블록을 한 바퀴 돌려고 했어요. 거리에 빵집, 정비소, 자재 가게, 노인들이 도미노를 두는 작은 광장이 있어요. 이 동네 사람이 아닌 사람을 보기엔 완벽한 곳이에요.
 
-059. TADEU: Eu concordo, e eu vou te falar uma coisa: se a pessoa que segue você vai se perder aí, isso confirma que ela não é do bairro. Gente do bairro conhece os atalhos, e quem é de fora sempre anda em linha reta.
-     타데우: 동의해요, 하나 말하죠. 거기서 따라오는 사람이 길을 잃는다면 동네 사람이 아니라는 걸 확인하는 거예요. 동네 사람은 지름길을 알고 외부인은 늘 직선으로만 걸어요.
+059. TADEU: Eu concordo, e quem segue de fora sempre anda em linha reta, porque não conhece os atalhos. Eu vou me posicionar na esquina da oficina, de onde enxergo a praça e a rua da sua mãe, sem aparecer nas duas.
+     타데우: 동의해요. 동네 밖에서 따라오는 사람은 지름길을 몰라서 항상 직선으로 걸어요. 저는 정비소 모퉁이에 서 있을게요. 거기서 광장과 어머님 집 거리가 보이고, 두 곳에서 모두 제가 보이지 않아요.
 
-060. KAIO: Entrei na pracinha. Cumprimentei o Seu Zeca, que me reconheceu e perguntou do Azulão, e estou sentado no banco ao lado dele, olhando em volta. Duas pessoas chegaram agora: um rapaz de camisa azul e um senhor de chapéu.
-     카이우: 작은 광장에 들어왔어요. 저를 알아본 제카 씨에게 인사했더니 아주랑 얘기를 물으셨고, 지금 그분 옆 벤치에 앉아 주위를 보고 있어요. 방금 두 사람이 왔어요, 파란 셔츠 청년과 모자 쓴 어르신이요.
+060. KAIO: Entrei na pracinha. Cumprimentei o Seu Zeca, que me reconheceu e perguntou do Azulão, e estou sentado no banco ao lado dele. Duas pessoas chegaram agora: um rapaz de camisa azul e um senhor de chapéu.
+     카이우: 광장에 들어왔어요. 저를 알아본 제카 씨에게 인사했고 아줄랑 팀 소식을 물으셨고, 지금 그분 옆 벤치에 앉아 있어요. 방금 두 사람이 왔어요. 파란 셔츠 청년과 모자 쓴 아저씨요.
 
-061. TADEU: Descreve os sapatos, a postura e o que eles fazem com as mãos. Quem está vigiando costuma segurar o celular como se fosse câmera, ou mexer no bolso toda hora, com o olho sempre numa direção.
-     타데우: 신발, 자세, 손으로 하는 행동을 묘사해 봐요. 감시하는 사람은 휴대폰을 카메라처럼 들거나 주머니를 자꾸 만지고, 눈은 늘 한 방향을 봐요.
+061. TADEU: Descreve os sapatos, a postura e o que eles fazem com as mãos. Quem vigia costuma segurar o celular como se fosse câmera, ou mexer no bolso toda hora, com o olho sempre numa direção.
+     타데우: 신발, 자세, 손으로 하는 동작을 말해 봐요. 감시하는 사람은 휴대폰을 카메라처럼 들거나 계속 주머니를 만지고 눈은 늘 한 방향을 봐요.
 
-062. KAIO: O rapaz de camisa azul segura o celular na altura do peito, apontado para a praça. O senhor de chapéu está sentando no banco da frente, mas não olha para o dominó, olha para o outro lado, para a rua da casa da minha mãe.
-     카이우: 파란 셔츠 청년은 가슴 높이에서 광장을 향해 휴대폰을 들고 있어요. 모자 쓴 어르신은 앞 벤치에 앉았지만 도미노가 아니라 어머니 집 쪽 길을 봐요.
+062. KAIO: O rapaz de camisa azul segura o celular na altura do peito, apontado para a praça. O senhor de chapéu está sentando no banco da frente, mas não olha para o dominó, olha para a rua da casa da minha mãe.
+     카이우: 파란 셔츠 청년은 휴대폰을 가슴 높이로 들고 광장을 향하게 하고 있어요. 모자 쓴 아저씨는 앞 벤치에 앉았는데 도미노가 아니라 어머니 집 거리를 보고 있어요.
 
-063. TADEU: Isso não é coincidência, e eu odeio dizer, mas parece que a equipe de Luanda tem gente no Rio. Ou, o que é mais preocupante, o Professor tem uma rede local que o Renato Medeiros nunca viu.
-     타데우: 우연이 아니에요, 말하기 싫지만 루안다 팀이 리우에도 사람이 있어 보여요. 아니면 더 걱정스럽게도, 교수에게 레나투 메데이루스가 본 적 없는 지역 조직이 있는 거예요.
+063. TADEU: Isso não é coincidência, e eu odeio dizer, mas parece que a equipe de Luanda tem gente no Rio. Ou, o que é mais preocupante, o Professor tem uma rede local que o Renato Medeiros nunca viu. Eu vou anotar o horário de cada movimento deles.
+     타데우: 우연이 아니에요. 이런 말은 싫지만 루안다 팀이 리우에도 사람을 둔 것 같아요. 더 걱정스럽게는, 교수에게 레나투 메데이루스가 한 번도 못 본 현지 조직이 있을 수도 있어요. 그들의 움직임마다 시간을 적어 둘게요.
 
 064. KAIO: Eu preciso tirar eles daqui, Tadeu. Eu não vou deixar a minha mãe ser vista por esses caras. Seu Zeca, me desculpa, mas eu preciso pegar um táxi, e o senhor pode me dar uma força dizendo que eu fui visitar o primo?
-     카이우: 저들을 여기서 떼어 내야 해요, 타데우. 어머니를 저 사람들에게 보이게 두지 않을 거예요. 제카 씨, 죄송하지만 택시를 타야 하는데 사촌을 보러 갔다고 말해서 저를 도와주실 수 있어요?
+     카이우: 저 사람들을 여기서 데리고 나가야 해요, 타데우. 어머니가 저들 눈에 띄게 둘 순 없어요. 제카 씨, 죄송하지만 택시를 타야 하는데, 사촌 만나러 갔다고 말씀해 주셔서 좀 도와주실 수 있을까요?
 
-065. TADEU: Eu chamo um carro por outro nome e te encontro na esquina da Rua Conde de Bonfim. Você sai pela padaria, entra pela cozinha, e atravessa o beco que dá na rua de trás. Vai perder o rastro deles em dois minutos.
-     타데우: 다른 이름으로 차를 부르고 콘지 지 봉핑 거리 모퉁이에서 만나요. 빵집으로 나가 주방으로 들어가서 뒷길로 이어지는 골목을 건너요. 이 분 안에 그들의 시야에서 벗어날 거예요.
+065. TADEU: Você sai pela padaria, entra pela cozinha e atravessa o beco que dá na rua de trás. Eu fico onde estou e, quando eles se mexerem atrás de você, eu sigo o rapaz de camisa azul, a quatro lojas de distância, olhando só o reflexo das vitrines.
+     타데우: 빵집으로 나가서 주방으로 들어가 뒷길로 이어지는 골목을 건너요. 저는 있던 자리에 있다가 저들이 당신을 따라 움직이면 파란 셔츠 청년을 가게 네 칸 거리에서, 쇼윈도 반사만 보며 따라갈게요.
 
 066. KAIO: Entendido. Eu conheço o dono da padaria desde criança, o Seu Armando, e ele sempre me deixa passar pelos fundos quando eu fujo da fila do pão. Hoje eu fujo de outra coisa, mas a técnica é a mesma.
-     카이우: 알겠어요. 빵집 주인 아르만두 씨는 어릴 때부터 알고, 제가 빵 줄을 피할 때 늘 뒷문으로 지나가게 해 줬어요. 오늘은 다른 걸 피하지만 기술은 같아요.
+     카이우: 알겠어요. 빵집 주인 아르만두 씨를 어릴 때부터 알아서, 제가 빵 줄을 피할 때마다 뒷문으로 보내 주셨어요. 오늘은 다른 걸 피하지만 기술은 같아요.
 
 067. SEU ZECA: Vai tranquilo, Kaio, que eu falo que você foi ver o primo, e ainda invento que você ficou com saudade da feijoada do tio. Esse povo de chapéu aí tem cara de quem nunca comeu feijoada de verdade.
-     제카 씨: 안심하고 가, 카이우. 사촌을 보러 갔다고 하고, 삼촌 페이조아다가 그리워서 갔다고까지 지어낼게. 저 모자 쓴 사람들은 진짜 페이조아다를 먹어 본 적 없는 얼굴이야.
+     제카 씨: 걱정 말고 가, 카이우. 사촌 만나러 갔다고 하고, 삼촌 페이조아다가 그리워졌다고 지어내 주마. 저 모자 쓴 사람들은 진짜 페이조아다를 한 번도 못 먹어 본 얼굴이야.
 
 068. KAIO: Obrigado, Seu Zeca, o senhor é um patrimônio da Tijuca. Quando acabar essa confusão, eu pago o café e o dominó, com direito a revanche.
-     카이우: 고맙습니다, 제카 씨, 어르신은 치주카의 보물이에요. 이 소동이 끝나면 커피와 도미노를 낼게요, 재대결 권리도 드리고요.
+     카이우: 고마워요, 제카 씨, 투카의 보물이세요. 이 소동이 끝나면 커피 사고 도미노도 하고 설욕전도 할게요.
 
-069. TADEU: Kaio, você saiu pela padaria? Eu estou te vendo no mapa, e o ponto está se movendo rápido pela rua de trás. O rapaz de camisa azul levantou do banco e está olhando para os lados, confuso.
-     타데우: 카이우, 빵집으로 나갔어요? 지도에서 보이는데 점이 뒷길로 빨리 움직여요. 파란 셔츠 청년이 벤치에서 일어나 혼란스러운 듯 두리번거려요.
+069. TADEU: Kaio, você saiu pela padaria? O rapaz de camisa azul levantou do banco e está olhando para os lados, confuso. Eu estou atrás dele. O senhor de chapéu foi para um carro cinza, e eu li parte da placa: termina em 41, igual à da moto.
+     타데우: 카이우, 빵집으로 나갔어요? 파란 셔츠 청년이 벤치에서 일어나 어리둥절하게 사방을 보고 있어요. 저는 그 뒤에 있어요. 모자 쓴 아저씨는 회색 차로 갔고, 번호판 일부를 읽었는데 오토바이와 같이 41로 끝나요.
 
-070. KAIO: Perfeito. Eu estou atravessando o beco, e já avisto o carro. A gente perdeu o rastro deles, pelo menos por agora. Que Deus abençoe a padaria do Seu Armando.
-     카이우: 완벽해요. 골목을 건너고 있고 이미 차가 보여요. 적어도 지금은 그들의 시야에서 벗어났어요. 아르만두 씨 빵집에 하느님의 축복이 있기를.
+070. KAIO: Perfeito. Eu estou atravessando o beco, e já avisto o táxi. A gente perdeu o rastro deles, mas você ficou com o deles, e isso é muito melhor. Que Deus abençoe a padaria do Seu Armando.
+     카이우: 완벽해요. 골목을 건너고 있고 택시가 보여요. 우리는 그들의 흔적을 놓쳤지만 당신은 그들의 흔적을 잡았으니 훨씬 낫죠. 아르만두 씨 빵집에 하느님의 축복이 있기를.
 
 ### 장면 6 — 센트루, 카페, 토요일 오후 (호자나와의 만남)
 071. ROSANA: Renato, que bom que você veio. Pelo seu rosto, a viagem foi cansativa. Eu fiz questão de escolher um café afastado do centro de comício, porque hoje o Heitor atrai gente demais, e eu queria uma conversa sem plateia.

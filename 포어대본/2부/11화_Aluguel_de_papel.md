@@ -3,15 +3,15 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 상파울루 호텔 방(저녁 가족 영상통화 포함)·빵집 식당·부동산 등기소(cartório)·이타임 아파트 건물 로비와 근처 카페·택시 안  · 시점/날짜: 10화 다음 날, 아침부터 저녁까지
 > - 등장인물: KAIO MENDONÇA, TADEU BARROS, HELENA DUARTE, DELEGADA SIMONE PRADO, MARCELO(등기소 직원, 36세), DONA FÁTIMA(건물 관리인, 58세), LEILANI SOUZA(23세 모델), LUÍZA·ÍCARO(영상통화)
-> - 난이도: A2+ · 첩보 기술: 서류 위조 판별 — 계약서·계산서의 번호 순서, 서명 복사 여부, 인증 도장(selo), 날짜와 영업일, 회사 설립일을 차례로 대조해 가짜 종이를 가려내는 방법 · 일상 대화 장면: 장면 2, 정치 농담과 지역 말투 놀림(구어체 리듬/유머/정치)
+> - 난이도: A2+ · 첩보 기술: 고정 감시(campana) — 건물 입구가 보이는 곳에 그럴듯한 이유로 자리 잡고 시간·사람·물건·차량을 표로 기록해 패턴을 찾는 방법 · 일상 대화 장면: 장면 2, 정치 농담과 지역 말투 놀림(구어체 리듬/유머/정치)
 > - 말투·방언 포인트: 타데우는 "oxente", "visse?"(페르남부쿠); 파치마 부인은 상파울루 서민 동네 말투("mano", "ó", "tá ligado"); 레일라니는 고이아니아 출신이라 "uai" 한 번, 말끝을 올리며 긴장한 말투. 마르셀루는 격식 있는 공무원 말투.
 
 ## 핵심 표현
-- **gato por lebre** — 속여서 가짜를 진짜처럼 팔다(dar gato por lebre)
+- **campana** — 고정 감시, 잠복
 - **puxar o fio da meada** — 실마리를 잡아 끝까지 따라가다
 - **cair a ficha** — 뒤늦게 깨닫다, 퍼뜩 이해되다
 - **firma reconhecida** — 공증된(인증된) 서명
-- **papel passado** — 정식으로 작성·등기된 서류, 법적 효력이 있는 문서
+- **de propósito** — 일부러
 - **ler nas entrelinhas** — 행간을 읽다, 숨은 뜻을 짐작하다
 - **fechar o cerco** — 포위망을 좁히다
 - **matar a charada** — 수수께끼를 풀다
@@ -148,52 +148,51 @@
 039. TADEU: Muito obrigado, seu Marcelo. O senhor nos poupou três semanas de burocracia, e eu vou falar bem do seu atendimento pra quem mandar na repartição.
      타데우: 정말 감사합니다, 마르셀루 씨. 삼 주치 관료 절차를 줄여 주셨어요, 상부에 응대가 훌륭했다고 말씀드리겠습니다.
 
-### 장면 4 — 택시 안, 낮 12시 30분 (타데우가 서류 위조 판별법을 가르친다)
-
+### 장면 4 — 택시 안, 낮 12시 30분 (타데우가 건물 앞에서 기다리며 관찰하는 고정 감시를 가르친다)
 040. KAIO: Tadeu, o endereço de Belém me deixou com uma coisa na cabeça. Eu conheço aquela região do Ver-o-Peso por foto, e a casa de câmbio do ouro fica a dois quarteirões de lá.
-     카이우: 타데우, 벨렝 주소가 머릿속에 걸려. 베루오페주 일대는 사진으로 아는데, 금 환전소가 거기서 두 블록 거리야.
+     카이우: 타데우, 벨렝 주소가 계속 머리에 남아요. 베루 우 페주 일대는 사진으로 아는데 금 환전소가 거기서 두 블록 거리예요.
 
 041. TADEU: Ou seja, o sócio da empresa dona do prédio mora a dois quarteirões do câmbio. Eu ainda não sei se isso é coincidência, mas já vou puxar o fio da meada hoje à noite.
-     타데우: 그러니까 건물 소유 회사의 사원이 환전소에서 두 블록 거리에 산다는 거네. 우연인지 아직 모르지만 오늘 밤 당장 실마리를 잡아 보겠어.
+     타데우: 그러니까 건물 소유 회사의 사원이 환전소에서 두 블록 거리에 산다는 거죠. 우연인지 아직 모르지만 오늘 밤 실마리를 잡아 끝까지 따라가 볼게요.
 
-042. KAIO: Agora me ensina uma coisa. O cartório mostrou que a data de um papel diz muito, mas na hora de olhar um contrato de aluguel, o que eu devo conferir?
-     카이우: 이제 하나 가르쳐 줘. 등기소가 날짜가 많은 걸 말해 준다는 걸 보여 줬는데, 임대 계약서를 볼 땐 뭘 확인해야 해?
+042. KAIO: Antes de entrar no prédio, me ensina uma coisa. Você disse que vai ficar no café da esquina olhando a porta. Como alguém fica horas olhando uma porta sem parecer um policial desocupado?
+     카이우: 건물에 들어가기 전에 하나만 가르쳐 줘요. 모퉁이 카페에서 문을 보고 있겠다고 했죠. 어떻게 경찰 같은 한가한 사람처럼 안 보이면서 몇 시간씩 문을 지켜봐요?
 
-043. TADEU: Vou te dar uma lista de cinco pontos, que eu chamo de "os cinco olhares". Primeiro, o número. Contrato e nota fiscal têm numeração em sequência, e quem falsifica quase sempre erra a ordem.
-     타데우: 다섯 가지 목록을 줄게, 난 "다섯 가지 시선"이라고 불러. 첫째, 번호. 계약서와 계산서는 번호가 순서대로 매겨지는데 위조하는 사람은 대개 순서를 틀려.
+043. TADEU: Isso se chama vigilância fixa, ou campana, visse? A primeira regra é ter um motivo para estar ali. Eu vou de notebook, pedir um café e um pão de queijo, e ficar trabalhando. Quem trabalha no computador numa cafeteria é parte da paisagem.
+     타데우: 이걸 고정 감시, 캄파나라고 해요, 알죠? 첫째 규칙은 거기 있을 이유가 있어야 한다는 거예요. 저는 노트북을 들고 커피와 치즈빵을 시켜 일하는 척해요. 카페에서 컴퓨터로 일하는 사람은 풍경의 일부거든요.
 
-044. KAIO: Tipo, se eu tenho a nota número cem de março e a nota número cento e dois de janeiro, tem alguma coisa errada.
-     카이우: 그러니까 삼월 계산서가 백 번이고 일월 계산서가 백이 번이면 뭔가 잘못된 거네.
+044. KAIO: E o que você anota? Eu imagino uma planilha enorme, com tudo escrito em letra pequena.
+     카이우: 뭘 적어요? 작은 글씨로 다 적은 거대한 표를 상상하는데요.
 
-045. TADEU: Isso. Segundo, a data e o dia da semana, como o seu Marcelo explicou. Terceiro, a assinatura. Se a mesma assinatura aparece idêntica em três contratos, sem nenhuma diferença, é carimbo digital, não é caneta.
-     타데우: 맞아. 둘째, 마르셀루 씨가 설명한 날짜와 요일. 셋째, 서명. 같은 서명이 계약서 세 장에 조금도 다르지 않게 나온다면 펜이 아니라 디지털 복사야.
+045. TADEU: Uma tabela simples, com cinco colunas: hora, quem entrou ou saiu, o que carregava, em que veículo, e quanto tempo ficou. Se a mesma van passa toda terça às dez e sai vazia, depois de dez minutos, isso já é um padrão.
+     타데우: 단순한 표예요. 시간, 들어가거나 나온 사람, 든 물건, 탄 차량, 머문 시간의 다섯 칸이에요. 같은 밴이 매주 화요일 열 시에 와서 십 분 뒤 빈손으로 나가면 그게 이미 패턴이에요.
 
-046. KAIO: Faz sentido. Ninguém assina igual duas vezes, nem o mesmo homem com a mesma caneta. A mão sempre varia um pouquinho, na pressão, na inclinação, no tamanho.
-     카이우: 말이 되네. 같은 사람이 같은 펜으로도 두 번 똑같이 서명하진 못해. 손은 압력, 기울기, 크기에서 늘 조금씩 달라지지.
+046. KAIO: Como a van branca com o adesivo de um A dentro do sol, que a gente viu ontem na festa da Aurora. Se ela aparecer aqui, eu lembro da cara do motorista.
+     카이우: 어제 아우로라 파티에서 본, 해 안에 A가 들어간 스티커의 흰 밴처럼요. 여기 나타나면 운전사 얼굴을 기억할게요.
 
-047. TADEU: Quarto olhar: firma reconhecida. O contrato de verdade, o tal papel passado, tem a firma reconhecida em cartório, com selo e número que a gente consulta pela internet. Contrato falso copia o selo pra dar gato por lebre, mas o número não existe.
-     타데우: 넷째, 공증된 서명. 진짜 계약서는 등기소에서 인증한 서명이 있고, 인터넷으로 조회할 수 있는 도장과 번호가 있어. 가짜는 도장은 베끼지만 번호는 없어.
+047. TADEU: Perfeito, esse é o exemplo. Segunda regra: nunca sentar no mesmo lugar duas vezes seguidas e nunca olhar direto. Eu uso o reflexo da vitrine e o espelho do banheiro, e de hora em hora eu levanto, vou ao balcão e mudo de mesa.
+     타데우: 딱 그 예예요. 둘째 규칙은 같은 자리에 두 번 연속 앉지 않고 정면으로 보지 않는 거예요. 진열창 반사와 화장실 거울을 쓰고 한 시간마다 일어나 카운터에 갔다가 자리를 바꿔요.
 
-048. KAIO: E o quinto? Já estou com a caneta na mão pra anotar, porque isso aqui vale mais que muita aula que eu tive na vida.
-     카이우: 다섯째는? 펜 들고 적을 준비 됐어, 이건 내가 들은 어떤 수업보다 값져.
+048. KAIO: E se a pessoa que eu espero nunca aparecer? Eu tenho pouca paciência, Tadeu. Meu time perdeu ontem e eu ainda estou irritado.
+     카이우: 기다리는 사람이 영영 안 나타나면요? 전 참을성이 부족해요, 타데우. 어제 우리 팀이 져서 아직도 짜증이 나 있고요.
 
-049. TADEU: O quinto é a empresa. Quando foi aberta? Quem são os sócios? Se uma empresa abriu há dois meses e já tem dez contratos de aluguel, ou ela é um prodígio, ou é de fachada.
-     타데우: 다섯째는 회사야. 언제 열렸고 사원이 누구인가. 두 달 전에 생긴 회사가 벌써 임대 계약 열 건을 갖고 있다면 천재거나 위장 회사지.
+049. TADEU: Aí entra a terceira regra: a campana é chata de propósito. Noventa por cento é espera, dez por cento é ação, e a ação só dá certo para quem não dormiu na espera. Pode contar os cinco carros vermelhos que passam, que ajuda a ficar acordado.
+     타데우: 그래서 셋째 규칙이 있어요. 고정 감시는 일부러 지루해요. 구십 퍼센트가 기다림이고 십 퍼센트가 행동인데 행동은 기다리면서 졸지 않은 사람에게만 성공해요. 지나가는 빨간 차 다섯 대를 세 보세요, 깨어 있는 데 도움이 돼요.
 
-050. KAIO: Ou os dois, porque uma empresa de fachada também pode ser muito talentosa em esconder coisa. Mas me diz, você aprendeu isso onde, na academia da ABIN ou na vida?
-     카이우: 아니면 둘 다겠지, 위장 회사도 뭘 숨기는 덴 재능이 있으니까. 근데 넌 이걸 어디서 배웠어, ABIN 교육원이야 인생이야?
+050. KAIO: Entendi. E a regra de saída? Se eu estiver lá dentro com a dona Fátima e você vir alguém suspeito entrando, como você me avisa sem ligar?
+     카이우: 알겠어요. 그럼 철수 규칙은요? 제가 안에서 파치마 부인과 있는데 수상한 사람이 들어가는 걸 보면 전화 없이 어떻게 알려요?
 
-051. TADEU: Meu pai era contador em Caruaru. Ele dizia: "Meu filho, papel aceita tudo, mas o número nunca mente." Eu cresci com essa frase na parede da sala.
-     타데우: 우리 아버지가 카루아루에서 회계사셨어. "아들아, 종이는 뭐든 받아 주지만 숫자는 절대 거짓말 안 한다"고 하셨지. 난 그 말이 거실 벽에 걸린 집에서 자랐어.
+051. TADEU: Uma mensagem com a palavra "entrega". Se chegar "entrega", você sai em dois minutos, com qualquer desculpa. E eu fotografo a pessoa com o celular na altura do peito, sem levantar o aparelho.
+     타데우: "배달"이라는 단어가 든 메시지요. "배달"이 오면 이 분 안에 아무 핑계로 나와요. 그리고 저는 휴대전화를 가슴 높이에 두고 들어 올리지 않은 채 그 사람을 찍어요.
 
-052. KAIO: Um contador e um motorista de ônibus resolvendo caso de ouro. Se a minha mãe soubesse, ia dizer que a gente herdou a vocação dos nossos pais, e ia fazer uma promessa pra Nossa Senhora.
-     카이우: 회계사 아들과 버스 기사 아들이 금 사건을 푸는 거네. 엄마가 아시면 우리가 아버지들의 소명을 물려받았다고 하시며 성모님께 서원을 올리실 거야.
+052. KAIO: Meu pai era motorista de ônibus, e a frase dele era "nunca ultrapassa na curva, filho". Eu acho que a campana é o contrário da pressa, então ele ia gostar de você.
+     카이우: 아버지는 버스 기사였는데 "커브에서 추월하지 마라, 아들아"라는 말씀을 하셨어요. 감시는 서두름의 반대니까 아버지도 당신을 좋아하셨을 거예요.
 
-053. KAIO: Bonito. O meu pai era motorista de ônibus, e a frase dele era "Nunca ultrapassa na curva, filho." Não ajuda muito em investigação, mas já me salvou numa estrada.
-     카이우: 멋있다. 우리 아버지는 버스 기사셨는데 말씀은 "아들, 커브에서 절대 추월하지 마"였어. 수사엔 별 도움 안 되지만 도로에선 날 구했지.
+053. TADEU: O meu pai era contador em Caruaru, e dizia: "Meu filho, papel aceita tudo, mas o número nunca mente." Quem vigia uma porta aprende que a tabela também não mente. Chegamos, é aqui o prédio do Itaim.
+     타데우: 우리 아버지는 카루아루의 회계사셨고 "아들아, 종이는 뭐든 받아 주지만 숫자는 거짓말을 안 한다"고 하셨어요. 문을 지켜보는 사람은 표도 거짓말을 안 한다는 걸 배워요. 도착했어요, 여기가 이타임 건물이에요.
 
-054. TADEU: Mas serve também. Quem ultrapassa na curva ou assina um contrato falso, no fim acaba na mesma pista: com um acidente. Chegamos, é aqui o prédio do Itaim.
-     타데우: 그것도 통해. 커브에서 추월하든 가짜 계약서에 서명하든 결국 같은 길, 사고로 끝나. 도착했어, 여기가 이타임 건물이야.
+054. KAIO: Então eu entro, fico dez minutos, e você começa a tabela. Se a dona Fátima for uma boa fonte, a gente descobre quem passa pela portaria sem precisar fazer pergunta nenhuma.
+     카이우: 그럼 제가 들어가 십 분 있고 당신은 표를 시작하세요. 파치마 부인이 좋은 정보원이면 질문 없이도 누가 로비를 지나는지 알게 될 거예요.
 
 ### 장면 5 — 이타임 아파트 로비, 오후 2시 (관리인 파치마가 월세 이야기를 한다)
 

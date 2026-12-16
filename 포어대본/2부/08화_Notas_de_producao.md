@@ -3,24 +3,21 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 상파울루 호텔 방·지역 식당·시립 시장(메르카두 무니시파우)·임시 작업실  · 시점/날짜: 7화 다음 날 낮~밤(파티 이틀 전)
 > - 등장인물: KAIO, HELENA, TADEU, DELEGADA SIMONE PRADO, BIANCA ROCHA, RODRIGO SALGADO, LUÍZA(전화), 식당 주인 SEU AMADEU(단역)
-> - 난이도: A2+ · 첩보 기술: 자금 추적 체크포인트 — 송장(청구서)을 시장 단가·공급자 정보·날짜·결제 경로 네 지점에서 대조해 부풀린 금액과 껍데기 회사를 찾아내는 기술 · 일상 대화 장면: 장면 2, 종교(할머니의 약속)와 지역 사투리 놀림 유머
+> - 난이도: A2+ · 첩보 기술: 정보 평가(avaliação de fonte e informação) — 출처 신뢰도(A~F)와 정보 확인도(1~6)를 따로 매겨 서로 다른 출처의 이야기가 맞는지 대조하는 방법 ·공급자 정보·날짜·결제 경로 네 지점에서 대조해 부풀린 금액과 껍데기 회사를 찾아내는 기술 · 일상 대화 장면: 장면 2, 종교(할머니의 약속)와 지역 사투리 놀림 유머
 > - 말투·방언 포인트: 타데우 페르남부쿠식(oxente, visse?, arretado), 카이우 리우식(pô, mermão), 엘레나 미나스식(uai, trem), 비앙카는 상파울루 도시 말씨, 시모니는 직설적
 
 ## 핵심 표현
 - **bater com** — ~와 맞아떨어지다
 - **fazer as contas** — 계산해 보다
-- **pagar o pato** — 남의 잘못 값을 치르다
 - **pôr as cartas na mesa** — 숨김없이 털어놓다
 - **mexer os pauzinhos** — 뒤에서 손을 쓰다
-- **dar com a língua nos dentes** — 비밀을 입 밖에 내다
 - **estar com a corda no pescoço** — 궁지에 몰리다
-- **tirar o time de campo** — 발을 빼다, 철수하다
-- **cheirar mal** — 수상쩍다(직역: 냄새가 나쁘다)
 - **de fachada** — 껍데기뿐인, 위장용의
 - **no escuro** — 아무것도 모르는 상태로
 - **a conta não fecha** — 계산이 안 맞다
-- **dar o braço a torcer** — 인정하고 물러서다
-- **comprar gato por lebre** — 속아서 가짜를 사다
+- **de propósito** — 일부러
+- **laranja** — 명의만 빌려주는 바지사장
+- **uma volta completa** — 한 바퀴를 다 돎
 - **ir ao fundo** — 깊이 파고들다
 
 ## 대본
@@ -188,51 +185,51 @@
 053. KAIO: Perfeito. Cuide-se, Bianca. E tome cuidado com o caminho de volta: vá pelo lado oposto ao que veio, e entre em outra loja antes de pegar o ônibus.
      카이우: 좋아요. 몸조심해요, 비앙카. 돌아가는 길도 조심해요. 온 길의 반대편으로 가고, 버스 타기 전에 다른 가게에 한 번 들러요.
 
-### 장면 5 — 호텔 방 임시 작업실, 오후 (타데우의 체크포인트 분석)
-054. TADEU: Kaio, chegou na hora! Eu estou com o orçamento do Rodrigo aberto em cima da mesa e, olha só, já achei umas coisas arretadas. Senta aí que eu te mostro.
-     타데우: 카이우, 딱 맞게 왔어요! 로드리구의 견적서를 책상에 펴 놨는데 벌써 대단한 걸 찾았어요. 앉아요, 보여 줄게요.
+### 장면 5 — 호텔 방 임시 작업실, 오후 (타데우가 정보의 출처와 신뢰도를 평가한다)
+054. TADEU: Kaio, chegou na hora! Eu estou com o orçamento do Rodrigo aberto em cima da mesa e, olha só, já achei umas coisas arretadas. Mas antes de qualquer número, senta aí que eu te ensino a avaliar o que a gente recebe.
+     타데우: 카이우, 시간 맞춰 왔네요! 로드리구의 견적서를 책상에 펴 놨는데 대단한 걸 몇 개 찾았어요. 하지만 숫자 전에 앉아 봐요, 받은 정보를 평가하는 법부터 가르쳐 줄게요.
 
-055. KAIO: Eu trouxe o que a Bianca me contou. Ela tem fotos de dez notas fiscais da Luz e Cena e da Brisa Alta, e vai mandar hoje à noite. Mas eu quero ouvir primeiro o que você achou.
-     카이우: 비앙카가 말해 준 걸 가져왔어요. 루스 이 세나와 브리자 아우타의 계산서 열 장 사진이 있고 오늘 밤 보낸대요. 하지만 먼저 당신이 찾은 걸 듣고 싶어요.
+055. KAIO: Eu trouxe o que a Bianca me contou. Ela tem fotos de dez notas fiscais da Luz e Cena e da Brisa Alta, e vai mandar hoje à noite. Mas eu quero ouvir primeiro o que você quer dizer com avaliar.
+     카이우: 비앙카가 해 준 얘기를 가져왔어요. 루스 이 세나와 브리자 아우타의 계산서 열 장을 찍은 사진이 있고 오늘 밤 보낸다고 했어요. 하지만 먼저 평가한다는 게 뭔지 듣고 싶어요.
 
-056. TADEU: Então escuta, que eu vou explicar o método. A gente chama de checkpoints, quer dizer, pontos de controle. São quatro: o preço, o fornecedor, a data e o pagamento. Se uma nota falha em dois deles, ela já cheira mal.
-     타데우: 그럼 들어요, 방법을 설명할게요. 체크포인트, 즉 점검 지점이라고 해요. 네 가지예요. 가격, 공급자, 날짜, 결제. 계산서가 둘에서 걸리면 이미 수상해요.
+056. TADEU: A gente dá duas notas. A primeira é para a fonte: quem contou, e quão confiável essa pessoa é, de A até F. A segunda é para a informação em si: dá para confirmar por outro lado, de um a seis. Fonte boa pode trazer informação errada, e fonte ruim pode trazer informação certa.
+     타데우: 점수를 두 개 줘요. 첫째는 출처예요. 누가 말했고 그 사람이 얼마나 믿을 만한지 A부터 F까지요. 둘째는 정보 자체예요. 다른 쪽에서 확인되는지 1부터 6까지요. 좋은 출처도 틀린 정보를 줄 수 있고 나쁜 출처도 맞는 정보를 줄 수 있어요.
 
-057. KAIO: Primeiro, o preço. Como você sabe qual é o preço certo de uma locação ou de uma diária de equipe?
-     카이우: 첫째, 가격이요. 대여나 팀 일당의 정확한 가격은 어떻게 알아요?
+057. KAIO: Então a Bianca é qual letra? Ela comprou um chip pré-pago só para falar comigo, e eu não sei se ela está do nosso lado ou do lado do Rodrigo.
+     카이우: 그럼 비앙카는 무슨 등급이에요? 저랑만 얘기하려고 선불 유심까지 샀는데, 우리 편인지 로드리구 편인지 몰라요.
 
-058. TADEU: Eu pego tabelas de sindicato, pesquisas de mercado e orçamentos públicos de eventos parecidos. Aí eu faço as contas. Uma locação de chácara com piscina custa de oito a doze mil por dia. A nota deles diz cento e dez. Isso é dez vezes mais.
-     타데우: 노조 단가표, 시장 조사, 비슷한 행사의 공공 견적서를 가져와요. 그다음 계산해요. 수영장 딸린 농장 대여는 하루 8천~1만 2천이에요. 그들의 계산서는 11만이에요. 열 배예요.
+058. TADEU: Por enquanto, C: nunca testada, mas com bons motivos para falar, porque ela mesma tem medo. E as fotos das notas ficam com nota três, possível, mas sem outra fonte. Hoje a gente vai tentar subir essa nota com papel e número.
+     타데우: 지금은 C예요. 검증된 적은 없지만 본인이 두려워한다는 점에서 말할 이유는 충분하죠. 계산서 사진은 3점, 가능하지만 다른 출처가 없어요. 오늘 서류와 숫자로 이 점수를 올려 볼 거예요.
 
-059. KAIO: Dez vezes. Isso nem é erro, isso é de propósito. Segundo ponto, o fornecedor. O que você descobriu das duas empresas?
-     카이우: 열 배라니. 실수가 아니라 고의네요. 두 번째 지점, 공급자요. 두 회사에 대해 뭘 알아냈어요?
+059. KAIO: Certo. Então primeiro o preço. Como você sabe qual é o preço certo de uma locação ou de uma diária de equipe?
+     카이우: 알겠어요. 그럼 먼저 가격이요. 장소 대여나 팀 일당의 적정 가격을 어떻게 알아요?
 
-060. TADEU: Aí fica melhor. As duas foram abertas no mesmo mês, há catorze meses, usam o mesmo contador e têm o mesmo endereço, uma sala comercial em Guarulhos. Eu mandei uma pessoa passar na frente: é uma sala vazia, com a porta fechada e um tapete na entrada.
-     타데우: 여기서 더 좋아져요. 두 회사 다 14개월 전 같은 달에 설립됐고 같은 회계사를 쓰고 같은 주소, 과룰류스의 상가 사무실이에요. 사람을 보내 앞을 지나가게 했는데 문이 닫힌 빈 방에 입구에 매트 하나만 있어요.
+060. TADEU: Eu pego tabelas de sindicato, pesquisas de mercado e orçamentos públicos de eventos parecidos. Aí eu faço as contas. Uma locação de chácara com piscina custa de oito a doze mil por dia. A nota deles diz cento e dez. Isso é dez vezes mais, e bate com o que a Bianca falou.
+     타데우: 노조 단가표, 시장 조사, 비슷한 행사의 공공 견적서를 가져와서 계산해요. 수영장 있는 농장 대여는 하루 팔천에서 만이천이에요. 그 계산서에는 십일만이라고 적혀 있어요. 열 배고 비앙카가 한 말과 맞아요.
 
-061. KAIO: Empresa de fachada. Uma sala vazia, uma assinatura e um carimbo. E não tem funcionário?
-     카이우: 껍데기 회사네요. 빈 방, 서명 하나, 도장 하나. 직원은 없고요?
+061. KAIO: Dez vezes. Isso nem é erro, é de propósito. E uma segunda fonte que concorda sobe a nota dela, certo? E as duas empresas? O que você descobriu?
+     카이우: 열 배요. 실수가 아니라 일부러네요. 그리고 두 번째 출처가 일치하면 점수가 오르는 거죠? 두 회사는요? 뭘 알아냈어요?
 
-062. TADEU: Zero funcionário registrado. A Simone me mandou o cadastro hoje de manhã. Os sócios são dois nomes que aparecem em outras três empresas, todas fechadas no ano passado. Isso é padrão de laranja, visse?
-     타데우: 등록된 직원 제로예요. 시모니가 오늘 아침 등기부를 보냈어요. 사원 두 명 이름이 작년에 닫은 다른 회사 세 곳에도 나와요. 명의 대여 패턴이에요, 아시겠죠?
+062. TADEU: Aí fica melhor. As duas foram abertas no mesmo mês, há catorze meses, usam o mesmo contador e têm o mesmo endereço, uma sala comercial em Guarulhos. Eu mandei uma pessoa passar na frente: é uma sala vazia, com a porta fechada e um tapete na entrada.
+     타데우: 여기서부터 더 재밌어요. 두 회사는 같은 달, 십사 개월 전에 열렸고 같은 회계사와 같은 주소를 써요. 과룰류스의 상가 사무실이에요. 사람을 보내 앞을 지나가게 했더니 문이 닫힌 빈 사무실에 현관 매트만 있어요.
 
-063. KAIO: E o terceiro ponto, a data? As notas chegam em dias esquisitos?
-     카이우: 세 번째 지점, 날짜는요? 계산서가 이상한 날에 오나요?
+063. KAIO: Empresa de fachada. Uma sala vazia, uma assinatura e um carimbo. E não tem funcionário?
+     카이우: 껍데기 회사네요. 빈 사무실, 서명 하나, 도장 하나. 직원도 없고요?
 
-064. TADEU: Chegam sempre na segunda-feira, nos dias em que o Wanderlei Gomes faz um grande depósito na conta da casa de câmbio. Eu cruzei com os dados que a delegada tinha: quatro depósitos em quatro segundas seguidas, e quatro notas logo depois. A conta não fecha como coincidência.
-     타데우: 항상 월요일에 와요, 완데를레이 고메스가 환전소 계좌에 큰 입금을 하는 날이요. 형사반장의 자료와 대조했어요. 4주 연속 월요일에 입금 네 건, 곧이어 계산서 네 장. 우연이라고 하면 계산이 안 맞아요.
+064. TADEU: Zero funcionário registrado. A Simone me mandou o cadastro hoje de manhã, e a fonte dela é o registro oficial, nota A. Os sócios são dois nomes que aparecem em outras três empresas, todas fechadas no ano passado. Isso é padrão de laranja, visse?
+     타데우: 등록된 직원은 0명이에요. 시모니가 오늘 아침 등기부를 보내 줬는데 공식 기록이라 출처 A예요. 사원은 이름 두 개인데 작년에 문 닫은 다른 세 회사에도 나와요. 바지사장 패턴이에요, 알죠?
 
-065. KAIO: Então o dinheiro do ouro entra no câmbio, vira cash ou transferência, vai para as duas empresas de fachada, e volta para a Aurora como pagamento de serviço. Uma volta completa. Quem paga o imposto?
-     카이우: 그러니까 금 돈이 환전소로 들어가 현금이나 이체가 되고, 두 껍데기 회사로 가서, 서비스 대금으로 오로라에 돌아오는 거네요. 한 바퀴 완성이에요. 세금은 누가 내요?
+065. KAIO: E a data? As notas chegam em dias esquisitos? Eu quero ver se a história da Bianca, o cadastro da Simone e o seu cálculo contam a mesma coisa.
+     카이우: 날짜는요? 계산서가 이상한 날에 오나요? 비앙카의 이야기, 시모니의 등기부, 당신의 계산이 같은 말을 하는지 보고 싶어요.
 
-066. TADEU: Ninguém paga o que é devido, e a agência ainda leva a fama de pagar em dia. Está tudo legal no papel. Esse é o truque, mermão: dinheiro sujo entra, nota limpa sai.
-     타데우: 내야 할 만큼은 아무도 안 내고, 에이전시는 제때 낸다는 평판까지 얻어요. 서류상으로는 전부 합법이에요. 그게 속임수예요. 더러운 돈이 들어가 깨끗한 계산서가 나와요.
+066. TADEU: Chegam sempre na segunda-feira, nos dias em que o Wanderlei Gomes faz um grande depósito na conta da casa de câmbio. Quatro depósitos em quatro segundas seguidas, e quatro notas logo depois. A conta não fecha como coincidência, então a nota da informação sobe para um.
+     타데우: 항상 월요일에 와요, 완데를레이 고메스가 환전소 계좌에 큰 입금을 하는 날이죠. 연속 네 번의 월요일에 입금 네 건, 곧이어 계산서 네 장이에요. 우연으로는 계산이 안 맞으니 정보 점수는 1로 올라가요.
 
-067. KAIO: E o último ponto, o pagamento. A agência paga por transferência ou em dinheiro vivo?
-     카이우: 마지막 지점, 결제요. 에이전시는 이체로 내요, 현금으로 내요?
+067. KAIO: Então o dinheiro do ouro entra no câmbio, vira cash ou transferência, vai para as duas empresas de fachada, e volta para a Aurora como pagamento de serviço. Uma volta completa. Mas e o caminho de volta do pagamento?
+     카이우: 그러니까 금 돈이 환전소로 들어와 현금이나 이체가 되고 두 껍데기 회사로 갔다가 서비스 대금으로 아우로라로 돌아온다는 거네요. 한 바퀴 완성이에요. 근데 대금이 돌아오는 길은요?
 
-068. TADEU: Transferência. E isso é o que me deixa mais curioso, porque a Aurora recebe o dinheiro de volta por outro caminho, e eu ainda não achei qual. Pode ser em dinheiro vivo, pode ser pelos tais eventos. Aí você entra, na festa de amanhã.
-     타데우: 이체예요. 그게 가장 궁금해요. 오로라가 다른 경로로 돈을 돌려받는데 아직 경로를 못 찾았어요. 현금일 수도, 그 행사들 때문일 수도 있죠. 거기서 당신이 내일 파티로 들어가는 거예요.
+068. TADEU: Transferência. E é o que me deixa mais curioso, porque a Aurora recebe o dinheiro de volta por outro caminho, e eu ainda não achei qual. Esse buraco fica com nota seis, não dá para julgar. Pode ser dinheiro vivo, pode ser pelos tais eventos, e é aí que você entra, na festa de amanhã.
+     타데우: 이체예요. 그게 제일 궁금해요. 아우로라가 돈을 다른 경로로 돌려받는데 아직 못 찾았거든요. 그 구멍은 6점, 판단 불가예요. 현금일 수도 있고 그 행사들일 수도 있는데, 거기서 당신이 파티에 들어가는 거예요.
 
 ### 장면 6 — 호텔 로비 라운지, 늦은 오후 (시모니가 법인 서류를 가져온다)
 069. SIMONE: Boa tarde. Trouxe o que o Tadeu pediu: os contratos sociais das duas empresas, os registros bancários e uma lista de procurações. Está tudo nessa pasta, em papel, porque eu prefiro assim em reunião.

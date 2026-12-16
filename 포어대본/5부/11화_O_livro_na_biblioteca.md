@@ -3,10 +3,11 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 상파울루(두두의 스튜디오, 호텔 식당, 구립 도서관, 교회 사무실, 스포츠 바, 캠프 사무실, 호텔) · 시점/날짜: 선거 6주 전 목요일 자정 무렵부터 일요일 밤까지
 > - 등장인물: KAIO, HELENA, TADEU, DUDU, PASTOR ELIAS, ZILDA, CLÁUDIO ARRUDA(교회 협의회 위원, 49세, 새 단역), OTÁVIO(회색 정장 청년, 31세, 새 단역), ROSANA, HEITOR, LUÍZA
-> - 난이도: B1+ · 첩보 기술: 데드드롭(dead drop) — 두 사람이 만나지 않고 정해진 장소에 물건을 숨겨 주고받는 방식(장소 선정, 신호, 시간 창, 한 번 쓰면 폐기) · 일상 대화 장면: 장면 5(축구 중계 논쟁, 구어체·유머)와 장면 10(루이자와의 통화, 역사 교사의 가짜 뉴스 농담)
+> - 난이도: B1+ · 첩보 기술: 안전가옥 운용 — 가옥 선정(출구 둘, 시야, 카메라 없음), 한 번에 한 명·다른 길·다른 시간 출입, 준비된 구실, 개인 물건 금지, 열쇠 분산, 60초 철수 계획 · 일상 대화 장면: 장면 5(축구 중계 논쟁, 구어체·유머)와 장면 10(루이자와의 통화, 역사 교사의 가짜 뉴스 농담)
 > - 말투·방언 포인트: 타데우(페르남부쿠: "oxente", "visse?", "arretado"), 카이우(리우: "caraca", "pô", "mermão", "tá ligado"), 엘레나(미나스: "uai", "trem", "nó"), 질다는 차분한 교사 말투, 두두는 인플루언서식 빠른 슬랭
 
 ## 핵심 표현
+- **a casa segura** — 안전가옥(작전용으로 빌린 은신처)
 - **dar um branco** — 머리가 하얘지다, 아무 생각도 안 나다
 - **ficar de olho** — 주시하다, 지켜보다
 - **falar pelos cotovelos** — 쉴 새 없이 떠들다
@@ -18,7 +19,7 @@
 - **a conta não fecha** — 계산이 맞지 않는다, 앞뒤가 안 맞는다
 - **pelo visto** — 보아하니
 - **fazer vista grossa** — 알면서도 모르는 척하다
-- **vestir a camisa** — 열성적으로 한 편이 되다
+- **plano de abandono** — 철수 계획(발각될 때 떠나는 절차)
 - **no apagar das luzes** — 마지막 순간에, 끝날 무렵에
 
 ## 대본
@@ -66,88 +67,88 @@
 014. DUDU: O Bolinha é o meu seguro de vida! Agora vai, Kaio, antes que eu fique emocionado. E obrigado por ter vindo correndo, ninguém nunca tinha me deixado na mão tão pouco quanto você.
      두두: 볼리냐는 내 생명 보험이야! 이제 가, 카이우, 내가 울컥하기 전에. 그리고 달려와 줘서 고마워. 너만큼 나를 저버리지 않은 사람은 처음이야.
 
-### 장면 2 — 상파울루, 호텔 식당과 보안 통화, 금요일 아침 (엘레나가 목사 보호 방안과 데드드롭 계획을 설명한다)
+### 장면 2 — 상파울루, 호텔 식당과 보안 통화, 금요일 아침 (엘레나가 목사 보호 방안과 안전가옥 운용 원칙을 설명한다)
 015. HELENA: Bom dia, Kaio. O Tadeu me passou o resumo da noite e eu gostei de você ter ficado na esquina até a equipe chegar. A parte da corajosa vigilância eu aprovo, a parte de entrar sozinho eu pedi ao céu que você não tentasse.
-     엘레나: 좋은 아침이에요, 카이우. 타데우에게 밤 요약을 받았는데, 지원팀이 올 때까지 모퉁이에 남은 건 잘했어요. 용감한 감시는 승인하고, 혼자 들어가는 건 하늘에 제발 하지 말라고 빌었어요.
+     엘레나: 좋은 아침이에요, 카이우. 타데우가 밤 상황을 요약해 줬고, 팀이 올 때까지 모퉁이에 있어 준 건 마음에 들어요. 용감한 감시는 인정하지만 혼자 들어가는 건 하늘에 빌었어요, 제발 시도하지 않기를.
 
 016. KAIO: Bom dia, dona Helena. Eu fiquei na esquina, como combinei com o Tadeu. O Otávio saiu sem pressa, entrou num carro cinza sem placa legível e foi embora. A equipe anotou o modelo e as câmeras da rua vão ajudar.
-     카이우: 좋은 아침입니다, 엘레나 팀장님. 타데우와 약속한 대로 모퉁이에 있었습니다. 오타비우는 서두르지 않고 나와 번호판이 안 보이는 회색 차를 타고 갔습니다. 팀이 차종을 적었고 거리 카메라가 도움이 될 겁니다.
+     카이우: 안녕하세요, 엘레나 박사님. 타데우와 약속한 대로 모퉁이에 있었어요. 오타비우는 서두르지 않고 나와서 번호판이 안 보이는 회색 차를 타고 갔어요. 팀이 차종을 적어 뒀고 거리 카메라가 도움이 될 거예요.
 
 017. HELENA: Ótimo. Agora o assunto que me tira o sono: o Pastor Elias. Se o Otávio visitou o Dudu, a próxima visita é a ele. Eu quero o pastor com uma rotina nova, uma desculpa boa para sair do bairro por alguns dias.
-     엘레나: 좋아요. 이제 나를 잠 못 들게 하는 문제, 엘리아스 목사예요. 오타비우가 두두를 찾아갔다면 다음 방문은 그입니다. 목사에게 새로운 일정, 며칠간 동네를 떠날 좋은 구실을 주고 싶어요.
+     엘레나: 좋아요. 이제 제 잠을 앗아 가는 문제, 엘리아스 목사예요. 오타비우가 두두를 방문했다면 다음 방문은 그에게예요. 목사님이 새로운 일과를 갖고, 며칠 동네를 떠날 좋은 구실이 있었으면 해요.
 
 018. KAIO: Eu pensei nisso também, mas o pastor tem culto no sábado à noite e no domingo de manhã. Se ele sumir, a congregação estranha e os homens do terno cinza também. Eu acho melhor ele ficar e a gente cercar a igreja por fora.
-     카이우: 저도 그 생각을 했지만, 목사님은 토요일 밤과 일요일 아침에 예배가 있어요. 사라지면 신도들도 회색 정장 사람들도 이상하게 여길 겁니다. 그분은 남고 우리가 교회 바깥을 둘러싸는 게 낫다고 봅니다.
+     카이우: 저도 생각했는데 목사님은 토요일 밤과 일요일 아침 예배가 있어요. 사라지면 신도들도 이상하게 여기고 회색 정장 남자들도 그럴 거예요. 목사님은 머물고 우리가 교회 바깥을 에워싸는 게 낫다고 봐요.
 
-019. HELENA: Faz sentido, nó. Então a gente fica de olho sem aparecer. Mas tem outro ponto: o pastor guarda o histórico dessas mensagens no celular dele. Aquilo vale ouro, porque mostra horário, remetente e conteúdo de cada disparo.
-     엘레나: 일리가 있어요. 그럼 드러나지 않게 주시합시다. 하지만 다른 점이 있어요. 목사는 그 메시지 기록을 휴대폰에 갖고 있어요. 발송마다 시간, 보낸 사람, 내용이 남으니 금덩이 같은 거예요.
+019. HELENA: Faz sentido, nó. Então a gente fica de olho sem aparecer. Mas o pastor, a Zilda e o Dudu precisam de um lugar onde conversar com você sem passar pela porta da igreja nem pelo estúdio. Eu autorizei uma casa segura na zona leste, e eu quero que você a conheça hoje.
+     엘레나: 일리가 있어요, 어이. 그러면 우리는 드러나지 않게 지켜봐요. 하지만 목사님, 질다, 두두에게는 교회 문이나 스튜디오를 거치지 않고 당신과 대화할 장소가 필요해요. 제가 동부 지역에 안전가옥 한 곳을 승인했고, 오늘 당신이 그곳을 알아 두었으면 해요.
 
-020. KAIO: Concordo, e eu não quero que ele me entregue o celular, porque senão fica sem comunicação com a igreja e vira suspeito. O ideal é uma cópia do histórico, entregue sem que a gente se encontre.
-     카이우: 동감이고, 휴대폰을 통째로 받고 싶진 않아요. 그러면 교회와 연락이 끊겨서 의심받으니까요. 이상적인 건 우리가 만나지 않고 전달받는 기록 사본입니다.
+020. KAIO: Casa segura de verdade, ou aquele apartamento emprestado com cheiro de naftalina que a gente já conhece? Eu pergunto porque, da última vez, o sofá era mais perigoso do que o inimigo.
+     카이우: 진짜 안전가옥인가요, 아니면 우리가 아는 그 장뇌 냄새 나는 빌린 아파트인가요? 지난번엔 소파가 적보다 더 위험했거든요.
 
-021. HELENA: É aí que entra o dead drop, o que no seu Rio de Janeiro vocês chamariam de "deixar o pacote no esconderijo". Duas pessoas trocam um objeto sem nunca estarem no mesmo lugar ao mesmo tempo, e quem passa por perto não percebe nada.
-     엘레나: 거기서 데드드롭이 나옵니다. 자네의 리우식으로 말하면 "은닉처에 꾸러미를 두고 가기"죠. 두 사람이 같은 시간에 같은 곳에 있지 않으면서 물건을 주고받고, 지나가는 사람은 아무것도 모릅니다.
+021. HELENA: Um apartamento, sim, mas escolhido com critério. As regras de uma casa segura são poucas e duras. Primeira: ninguém chega duas vezes pelo mesmo caminho nem na mesma hora. Segunda: no máximo uma pessoa de fora por vez, e quem sai espera dez minutos antes de o próximo entrar.
+     엘레나: 아파트 맞아요, 하지만 기준을 갖고 골랐어요. 안전가옥의 규칙은 적고 엄격해요. 첫째, 같은 길로도 같은 시간에도 두 번 오지 않는다. 둘째, 외부인은 한 번에 한 명만 들어오고, 나간 사람은 다음 사람이 들어오기 전 10분을 기다린다.
 
-022. KAIO: Eu conheço a teoria, mas na prática a parte difícil é escolher o lugar. Tem que ser público, tem que ter movimento, e tem que ter uma razão natural para a pessoa ir até lá todo dia sem levantar suspeita.
-     카이우: 이론은 알지만 실제로 어려운 건 장소 고르기죠. 공공장소여야 하고, 사람이 많아야 하고, 매일 가도 의심받지 않을 자연스러운 이유가 있어야 합니다.
+022. KAIO: Parece o regulamento de uma barbearia chique. E a vizinhança? Prédio com porteiro curioso e vizinha que conta tudo para o síndico acaba com qualquer operação.
+     카이우: 고급 이발소 규칙 같네요. 이웃은요? 호기심 많은 경비원이 있고 모든 걸 관리인에게 일러바치는 이웃이 있는 건물은 어떤 작전도 망쳐요.
 
-023. HELENA: E tem mais duas regras: um sinal para avisar que o pacote está lá, e uma janela de tempo curta. Ninguém pode ficar esperando perto do esconderijo. O pacote entra, o sinal sobe, e o outro pega no prazo, que no seu caso será de duas horas.
-     엘레나: 규칙이 둘 더 있어요. 꾸러미가 있다고 알리는 신호, 그리고 짧은 시간 창. 은닉처 근처에서 기다리는 사람이 없어야 해요. 꾸러미가 들어가고 신호가 올라가면 상대는 기한 안에 가져가는데, 이번에는 두 시간입니다.
+023. HELENA: Terceira regra: a casa precisa de uma história pronta. Ela está alugada em nome de um professor de música aposentado, e quem for visto entrando é aluno de violão. Quarta: nada pessoal lá dentro, nem foto, nem agenda, nem remédio com o seu nome. E quinta, a mais importante: um plano de abandono. Se a casa for descoberta, vocês saem em sessenta segundos, e eu já deixei uma mochila de saída atrás da porta.
+     엘레나: 셋째 규칙, 집에는 준비된 이야기가 필요해요. 은퇴한 음악 교사 명의로 빌렸고, 드나드는 사람은 기타 학생이에요. 넷째, 안에는 개인 물건이 없어요. 사진도, 수첩도, 이름이 적힌 약도요. 그리고 가장 중요한 다섯째는 철수 계획이에요. 집이 발각되면 60초 안에 나가고, 비상용 가방은 이미 문 뒤에 놓았어요.
 
-024. KAIO: Entendido. A Zilda sugeriu a biblioteca municipal da zona leste, porque o pastor vai lá toda sexta ler jornal e ninguém estranha. Eu vou olhar o lugar ainda hoje, com o Tadeu, e mando a avaliação.
-     카이우: 알겠습니다. 질다 부인이 동부 구립 도서관을 제안했어요. 목사님이 금요일마다 신문을 읽으러 가니까 아무도 이상하게 여기지 않죠. 오늘 타데우와 장소를 살피고 평가를 보내겠습니다.
+024. KAIO: Entendido: caminho diferente, um de cada vez, história pronta, nada pessoal e saída em um minuto. A Zilda sugeriu usar a biblioteca municipal da zona leste para o pastor entregar o histórico das mensagens, porque ele vai lá toda sexta ler jornal e ninguém estranha. A casa segura fica perto dela?
+     카이우: 알겠어요. 매번 다른 길, 한 번에 한 명, 준비된 이야기, 개인 물건 없음, 1분 안 철수. 질다는 목사님이 메시지 기록을 전달하도록 동부 구립 도서관을 쓰자고 했어요. 목사님이 매주 금요일 신문을 읽으러 가서 아무도 이상하게 여기지 않으니까요. 안전가옥은 거기서 가깝나요?
 
-025. HELENA: Mande antes das três da tarde. E, Kaio, a conta ainda não fecha para mim: por que um grupo capaz de pagar rádio, produtora e figurino manda um moço de terno cinza à casa de um influenciador pequeno?
-     엘레나: 오후 세 시 전에 보내요. 그리고 카이우, 나는 아직 계산이 안 맞아요. 라디오와 제작사와 의상까지 댈 수 있는 조직이 왜 작은 인플루언서 집에 회색 정장 청년을 보낼까요?
+025. HELENA: Fica a duas quadras, no segundo andar, com janela para a rua da biblioteca. Vá olhar com o Tadeu esta tarde, e mande a avaliação antes das três. E, Kaio, a conta ainda não fecha para mim: por que um grupo capaz de pagar rádio, produtora e figurino manda um moço de terno cinza à casa de um influenciador pequeno?
+     엘레나: 두 블록 거리, 2층이고 도서관 거리가 내려다보이는 창이 있어요. 오늘 오후에 타데우와 가서 살펴보고 3시 전에 평가를 보내요. 그리고 카이우, 제겐 아직 계산이 안 맞아요. 라디오, 제작사, 의상까지 댈 수 있는 조직이 왜 작은 인플루언서의 집에 회색 정장 청년을 보낼까요?
 
 026. KAIO: Porque ele é a engrenagem mais barata, dona Helena. Se o Dudu falhar, perdem pouco. Mas ele também é o único que fala, publica e chora na frente da câmera, então quando funciona, funciona muito bem.
-     카이우: 그가 제일 싼 톱니바퀴라서요, 팀장님. 두두가 실패해도 잃는 게 적죠. 하지만 두두는 말하고, 올리고, 카메라 앞에서 우는 유일한 사람이라서 효과가 날 땐 아주 잘 먹힙니다.
+     카이우: 그가 가장 싼 톱니바퀴이기 때문입니다, 엘레나 박사님. 두두가 실패해도 잃는 게 적어요. 하지만 그는 말하고, 올리고, 카메라 앞에서 울 수 있는 유일한 사람이라서, 통할 때는 아주 잘 통해요.
 
 027. HELENA: Boa leitura. Vá ao seu trabalho, e coma alguma coisa decente antes. Aquele café com pão de queijo do hotel não conta como refeição, e eu estou falando sério.
-     엘레나: 좋은 판단이에요. 가서 일하세요. 그리고 전에 제대로 된 걸 먹어요. 호텔 커피랑 치즈빵은 식사로 안 쳐요, 진심으로 하는 말입니다.
+     엘레나: 좋은 해석이에요. 일하러 가요, 그 전에 제대로 된 걸 먹고요. 호텔의 커피와 치즈빵은 식사로 안 쳐요, 진심이에요.
 
-### 장면 3 — 상파울루 동부, 구립 도서관 열람실과 반납함, 금요일 오후 (카이우와 타데우가 데드드롭 장소를 점검한다)
-028. TADEU: Oxente, Kaio, olha a minha cara de leitor! Eu entrei aqui com um livro de culinária na mão e a bibliotecária me chamou de "senhor professor". Se ela soubesse que eu só vim ver câmera e estante, eu seria preso.
-     타데우: 어머, 카이우, 내 독서가 얼굴 좀 봐! 요리책 들고 들어왔더니 사서가 날 "교수님"이라고 부르더라. 내가 카메라랑 서가만 보러 왔다는 걸 알면 잡혀갈걸.
+### 장면 3 — 상파울루 동부, 도서관 맞은편 건물 2층의 안전가옥, 금요일 오후 (카이우와 타데우가 안전가옥을 점검하고 규칙을 시험한다)
+028. TADEU: Oxente, Kaio, olha a minha cara de aluno de violão! Eu entrei com o estojo nas costas e a vizinha do primeiro andar me perguntou se eu tocava samba ou sertanejo. Eu disse que tocava os dois mal, e ela adorou.
+     타데우: 어이쿠, 카이우, 내 기타 학생 얼굴 좀 봐요! 케이스를 메고 들어왔더니 1층 이웃이 삼바를 치냐 세르타네주를 치냐고 묻더라고요. 둘 다 못 친다고 했더니 좋아했어요.
 
-029. KAIO: Fica quieto e anda devagar. Eu estou na seção de história do Brasil, que fica a uns vinte metros das câmeras. Procura uma estante onde ninguém passa por dia inteiro, mas onde qualquer pessoa pode ter motivo para estar.
-     카이우: 조용히 하고 천천히 걸어. 난 브라질 역사 코너에 있는데 카메라에서 이십 미터쯤 떨어져 있어. 하루 종일 아무도 안 지나가지만 누구든 있을 이유가 있는 서가를 찾아봐.
+029. KAIO: Fica quieto e anda devagar. Eu entrei pela padaria dos fundos, quinze minutos depois de você, como combinado. Primeira avaliação: a escada tem duas saídas, e uma delas dá para o pátio de uma oficina. Isso é ótimo para um plano de abandono.
+     카이우: 조용히 하고 천천히 걸어요. 저는 약속대로 당신보다 15분 뒤에 뒷문 빵집으로 들어왔어요. 첫 평가는, 계단에 출구가 두 개 있고 하나는 정비소 마당으로 이어져요. 철수 계획에는 아주 좋아요.
 
-030. TADEU: Achei uma candidata: a estante de matemática antiga, quarta prateleira, perto de um livro enorme chamado "Tabuada para a vida". Ninguém pega aquilo desde o governo passado. A lombada é grossa e tem um vão por trás.
-     타데우: 후보 하나 찾았어. 오래된 수학 서가 네 번째 칸에 "인생을 위한 구구단"이라는 커다란 책 옆이야. 지난 정부 이후로 아무도 안 빌렸어. 책등이 두껍고 뒤에 틈이 있어.
+030. TADEU: Achei uma segunda vantagem: a janela da sala enxerga a porta da biblioteca e a calçada inteira, e as cortinas são daquele tecido grosso que não deixa ver de fora. Eu fiquei de olho na rua por dez minutos e não vi nenhuma câmera apontada para este prédio.
+     타데우: 두 번째 장점도 찾았어요. 거실 창에서 도서관 문과 인도 전체가 보이고, 커튼은 밖에서 안이 안 보이는 두꺼운 천이에요. 10분간 거리를 지켜봤는데 이 건물을 향한 카메라는 없었어요.
 
-031. KAIO: Matemática é perfeita, porque a Zilda deu aula disso e pode ir lá com qualquer desculpa. Mas me explica o vão: tem câmera apontada para ele? E o bibliotecário passa por ali para arrumar os livros?
-     카이우: 수학이면 완벽해. 질다 부인이 가르친 과목이라 어떤 핑계로든 갈 수 있어. 틈 설명해 줘. 그쪽으로 향한 카메라가 있어? 사서가 정리하러 지나다녀?
+031. KAIO: Agora o ponto fraco: o porteiro. Eu cruzei com ele na portaria e ele olhou duas vezes para a minha sacola de pão. Se ele é do tipo que conta tudo para a vizinhança, a nossa história de aluno de violão tem que ser contada com a mesma cara por todo mundo.
+     카이우: 이제 약점이에요. 경비원이요. 로비에서 마주쳤는데 제 빵 봉지를 두 번 쳐다봤어요. 동네에 다 떠벌리는 부류라면, 기타 학생이라는 이야기를 모두가 같은 얼굴로 해야 해요.
 
-032. TADEU: A câmera do corredor pega só até a terceira estante, e a quarta fica na sombra do pilar. O bibliotecário arruma os livros às nove da manhã, não à tarde. Então o pacote pode ficar lá de tarde sem risco.
-     타데우: 복도 카메라는 세 번째 서가까지만 잡고, 네 번째는 기둥 그림자에 가려져. 사서는 오전 아홉 시에 책을 정리하지 오후엔 안 해. 그러니 오후에는 꾸러미를 둬도 위험이 없어.
+032. TADEU: Eu resolvo: deixei uma caixa de bombons para ele, com um cartão do "professor Almir". Ele agora acha que somos três alunos tímidos e a única pergunta dele foi se o professor vai dar aula de ritmo. Gente que ganha bombom é gente que não faz pergunta.
+     타데우: 제가 해결했어요. "알미르 선생님"의 카드를 붙인 봉봉 상자를 놓고 왔거든요. 이제 경비원은 우리를 수줍은 학생 셋이라고 생각하고 유일한 질문은 선생님이 리듬 수업도 하냐는 거였어요. 봉봉을 받은 사람은 질문을 안 해요.
 
-033. KAIO: Então a gente tem o lugar. Agora o sinal. Um giz na quina do bebedouro, perto da entrada, é discreto demais. Eu prefiro algo que o pastor possa fazer sem parecer estranho: dobrar a ponta do jornal da sexta.
-     카이우: 그럼 장소는 있네. 이제 신호. 입구 근처 정수기 모서리의 분필은 너무 눈에 안 띄어. 목사님이 어색하지 않게 할 수 있는 걸 원해. 금요일 신문 모서리를 접는 거야.
+033. KAIO: Boa. Agora a regra do telefone: aqui dentro ninguém liga o aparelho de uso pessoal, e quem precisa ligar usa o aparelho do apartamento, que a Helena deixou na gaveta da cozinha. Está carregado?
+     카이우: 좋아요. 전화 규칙은 이래요. 여기 안에서는 개인 기기를 켜지 않고, 통화가 필요한 사람은 엘레나가 부엌 서랍에 둔 집 전용 기기를 써요. 충전돼 있어요?
 
-034. TADEU: O jornal é bom, só que o pastor precisa dobrar a ponta direita, e eu preciso conseguir ver pela janela do café do outro lado da rua. Eu testo isso agora mesmo, já estou saindo da biblioteca.
-     타데우: 신문은 좋아. 다만 목사님이 오른쪽 모서리를 접어야 하고, 난 길 건너 카페 창가에서 그게 보여야 해. 지금 바로 시험해 볼게. 도서관에서 나가는 중이야.
+034. TADEU: Carregado, e com um único contato: o meu. Só que eu mudei o plano de chegada do pastor. Em vez de ele entrar pela portaria, a Zilda traz o histórico das mensagens num envelope de cartão de visita, sem nome, até a mesa de leitura da biblioteca, no domingo. A gente pega por lá, e o pastor nunca pisa neste prédio.
+     타데우: 충전됐고 연락처는 제 번호 하나뿐이에요. 다만 목사님의 도착 계획은 바꿨어요. 목사님이 로비로 들어오는 대신, 질다가 이름 없는 명함 봉투에 메시지 기록을 담아 일요일에 도서관 열람석까지 가져와요. 우린 거기서 받고, 목사님은 이 건물에 발을 들이지 않아요.
 
-035. KAIO: Faça isso. E um detalhe que a dona Helena pediu: o pacote não pode ser o pendrive solto. Põe dentro de um envelope de cartão de visita, sem nome, com um número de série falso, e depois a gente joga o envelope fora.
-     카이우: 그렇게 해. 그리고 엘레나 팀장님이 부탁한 사항이 있어. 꾸러미는 USB 낱개면 안 돼. 이름 없는 명함 봉투에 가짜 일련번호를 붙여 넣고, 끝나면 봉투는 버리자.
+035. KAIO: Isso protege o pastor e protege a casa. O recado de que o pacote está pronto é o jornal da sexta com a ponta direita dobrada, e você vê pela janela deste apartamento. O pendrive vai com um sermão em áudio na frente e o histórico verdadeiro protegido por senha.
+     카이우: 목사님도 지키고 이 집도 지키네요. 꾸러미가 준비됐다는 신호는 오른쪽 모서리가 접힌 금요일 신문이고, 그걸 이 아파트 창에서 보게 되죠. USB에는 앞에 설교 음성이 있고 진짜 기록은 비밀번호로 보호돼요.
 
-036. TADEU: Arretado, você pensa em tudo. E eu queria adicionar um tempero meu: o pendrive vai ter um arquivo falso na frente, tipo um sermão em áudio, e só o segundo arquivo, protegido por senha, tem o histórico verdadeiro.
-     타데우: 멋져, 모든 걸 생각하네. 내 양념도 하나 얹고 싶어. USB 앞에는 설교 음성 같은 가짜 파일을 두고, 비밀번호로 보호된 두 번째 파일에만 진짜 기록을 넣는 거야.
+036. TADEU: Arretado, um sermão para esconder outro. E o passo a passo para a Zilda vai em formato de receita de bolo, que é o único tipo de instrução que toda igreja do Brasil sabe seguir. "Misture, aguarde dois minutos, leve ao forno." Ninguém desconfia de receita.
+     타데우: 대단해요, 설교로 설교를 숨기네요. 질다에게 줄 단계별 안내는 케이크 레시피 형식으로 해요. 브라질의 모든 교회가 따라 할 줄 아는 유일한 안내서니까요. "섞고, 2분 기다리고, 오븐에 넣으세요." 레시피를 의심하는 사람은 없어요.
 
-037. KAIO: Perfeito, um sermão para esconder outro. Eu só fico preocupado em ter que ensinar o pastor a fazer isso por mensagem, sem que ninguém desconfie, porque ele é um homem de fé e não de informática.
-     카이우: 완벽해, 설교로 다른 설교를 감추는 거네. 걱정되는 건 아무도 의심하지 않게 그걸 메시지로 가르쳐야 한다는 거야. 그분은 믿음의 사람이지 정보기술 사람이 아니니까.
+037. KAIO: Isso vai entrar para o manual, a "Escola do Bolo". Agora a última regra da casa: ninguém dorme aqui duas noites seguidas, e a chave nunca fica com a mesma pessoa. Quem chega antes abre, quem sai por último confere a janela.
+     카이우: 그건 교본에 들어가겠네요, "케이크 학교". 이제 집의 마지막 규칙이에요. 아무도 이틀 연속 여기서 자지 않고, 열쇠는 같은 사람이 계속 갖지 않아요. 먼저 온 사람이 열고 마지막에 나가는 사람이 창문을 확인해요.
 
-038. TADEU: Eu escrevo o passo a passo em formato de receita de bolo, que é o único tipo de instrução que toda igreja do Brasil sabe seguir. "Misture, aguarde dois minutos, leve ao forno." Pronto, ninguém desconfia de receita.
-     타데우: 단계별 안내를 케이크 레시피 형식으로 쓸게. 브라질 교회라면 누구나 따를 줄 아는 유일한 지침이야. "섞고, 이 분 기다리고, 오븐에 넣으세요." 레시피를 의심하는 사람은 없어.
+038. TADEU: Anotado. E um teste prático: se eu tocar a campainha duas vezes e uma vez depois de um minuto, você abre. Se for só uma vez, você não abre e sai pelo pátio. Eu vou descer e tentar as duas.
+     타데우: 적어 둘게요. 그리고 실전 시험이에요. 제가 벨을 두 번 누르고 1분 뒤에 한 번 더 누르면 열어요. 한 번만 누르면 열지 말고 마당으로 나가요. 내려가서 둘 다 해 볼게요.
 
-039. KAIO: Isso vai entrar para o manual. A "Escola do Bolo", ensinada a futuros agentes. Agora vai, atravessa a rua e vê se o jornal dobrado aparece na janela, que eu fico aqui contando as câmeras.
-     카이우: 그건 교범에 들어가겠다. 예비 요원들에게 가르칠 "케이크 학교". 이제 길 건너가서 접힌 신문이 창에서 보이는지 봐. 난 여기서 카메라를 세고 있을게.
+039. KAIO: Pronto, eu espero. Se a campainha tocar uma vez só, eu vou pelo pátio, e você me encontra na oficina. E, Tadeu, bota o estojo de violão do lado esquerdo, que o direito já está com cara de violão de milionário.
+     카이우: 좋아요, 기다릴게요. 벨이 한 번만 울리면 마당으로 가고 정비소에서 만나요. 그리고 타데우, 기타 케이스는 왼쪽에 둬요. 오른쪽은 이미 백만장자 기타 얼굴이거든요.
 
-040. TADEU: Cheguei ao café. Estou vendo a mesa do jornal. A moça da mesa dobrou a ponta direita sem querer, e dá para ver de longe. Então o sinal funciona, até acidentalmente. Vou pedir um pingado e fingir que sou poeta.
-     타데우: 카페에 도착했어. 신문 있는 탁자가 보여. 거기 아가씨가 실수로 오른쪽 모서리를 접었는데 멀리서도 보여. 그러니 신호는 통하네, 우연으로도. 커피 한 잔 시키고 시인인 척할게.
+040. TADEU: Descendo. E para a anotação da Helena: a casa passa na avaliação, com um ponto de atenção, o porteiro. Eu mando agora, antes das três.
+     타데우: 내려가요. 엘레나 박사님께 올릴 기록으로는, 집은 평가를 통과하고 주의 사항은 경비원 한 가지예요. 지금 3시 전에 보낼게요.
 
-041. KAIO: Anota o horário e o ângulo, e manda para a Helena antes das três. Eu fico mais dez minutos na biblioteca para ver quem circula, e qualquer rosto que se repetir eu aviso.
-     카이우: 시간이랑 각도를 적어서 세 시 전에 엘레나 팀장님께 보내. 나는 십 분 더 도서관에 남아서 누가 돌아다니는지 볼게. 같은 얼굴이 반복되면 알려 줄게.
+041. KAIO: Manda. Eu fico mais dez minutos olhando quem circula na calçada da biblioteca, e qualquer rosto que se repetir eu aviso. Amanhã, alguém entra aqui como aluno de violão, e ninguém vai saber que a gente existiu.
+     카이우: 보내요. 저는 10분 더 도서관 인도에 누가 다니는지 보고, 반복되는 얼굴이 있으면 알릴게요. 내일 누군가 기타 학생으로 여기 들어오지만 우리가 있었다는 걸 아무도 모를 거예요.
 
 ### 장면 4 — 상파울루 동부, 교회 협의회실, 금요일 저녁 (엘리아스 목사가 클라우지우 위원에게 "민중의 목소리"를 캐묻는다)
 042. ELIAS: Irmão Cláudio, obrigado por ter vindo tão cedo. Eu preparei um café e deixei a sala só para nós dois, porque preciso lhe fazer uma pergunta que não é de conselho nem de culto, é de amizade.
@@ -318,9 +319,9 @@
 096. KAIO: Eu tomo o café, e ainda pago o seu bolo. Agora vai dormir cedo, tranca a porta e não abre para ninguém depois das nove. Se o Otávio voltar na segunda, você me manda a foto do Bolinha antes de abrir.
      카이우: 커피 마시고 케이크도 내가 살게. 이제 일찍 자고 문 잠그고 아홉 시 이후엔 아무에게도 열어 주지 마. 월요일에 오타비우가 오면 열기 전에 볼리냐 사진을 보내.
 
-### 장면 8 — 상파울루 동부, 구립 도서관, 일요일 오후 (데드드롭이 실행되고 예상 밖의 변수가 생긴다)
-097. TADEU: Kaio, estou no café em frente, na mesa da janela. O jornal da sexta está com a ponta direita dobrada, o sinal subiu às catorze e quarenta. A janela de duas horas começa agora, e eu estou vendo a biblioteca inteira.
-     타데우: 카이우, 길 건너 카페 창가 테이블이야. 금요일 신문 오른쪽 모서리가 접혀 있어, 신호가 14시 40분에 올라왔어. 두 시간 창이 지금 시작되고, 도서관 전체가 내 눈에 보여.
+### 장면 8 — 상파울루 동부, 구립 도서관, 일요일 오후 (목사의 전달이 이뤄지고 예상 밖의 변수가 생긴다)
+097. TADEU: Kaio, estou na janela do apartamento em frente, atrás da cortina grossa. O jornal da sexta está com a ponta direita dobrada, o sinal subiu às catorze e quarenta. A janela de duas horas começa agora, e eu estou vendo a biblioteca inteira.
+     타데우: 카이우, 길 건너 안전가옥 창가, 두꺼운 커튼 뒤야. 금요일 신문 오른쪽 모서리가 접혀 있어, 신호가 14시 40분에 올라왔어. 두 시간 창이 지금 시작되고, 도서관 전체가 내 눈에 보여.
 
 098. KAIO: Entendi. Eu estou a duas quadras, caminhando devagar, com uma sacola de pão. Antes de entrar, vou passar por duas ruas diferentes e olhar o reflexo das vitrines. Quero ter certeza de que ninguém me acompanha.
      카이우: 알겠어. 두 블록 떨어진 곳에서 빵 봉지를 들고 천천히 걷는 중이야. 들어가기 전에 다른 두 길을 지나며 진열창에 비친 걸 볼게. 아무도 날 따라오지 않는지 확인하고 싶어.

@@ -3,11 +3,11 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 마나우스 목재 수출사·호텔 → 상루이스(바, 호텔 방, 은행 창구 맞은편 카페, 포우자다)  · 시점/날짜: 3부 2막 중반, 화요일 마나우스 → 수·목요일 상루이스
 > - 등장인물: KAIO, VERA LÚCIA AMORIM, TADEU, HELENA, CÁSSIO RANGEL, CAPITÃO ROQUE(MV Estrela Boreal 선장, 54세), LEANDRO MOTA, ANSELMO PIRES, DONA RAIMUNDA, ZECA
-> - 난이도: B1- · 첩보 기술: 선적 서류(conhecimento de embarque) 위조 판별 — 종이·도장·번호 체계·날짜 논리를 대조해 가짜 문서를 가려내는 서류 위조 판별 · 일상 대화 장면: 장면 3(축구 중계 논쟁: 티주카 아틀레치쿠 경기를 보며 하이문다·제카와 입씨름)
+> - 난이도: B1- · 첩보 기술: 미행 추적(acompanhamento) — 표적을 혼자 따라붙지 않고 교대로 관찰하며 시각·동선을 수첩에 적고, 두 번 눈에 띄면 빠지는 감시 방법 · 일상 대화 장면: 장면 3(축구 중계 논쟁: 티주카 아틀레치쿠 경기를 보며 하이문다·제카와 입씨름)
 > - 말투·방언 포인트: 호키 선장은 해안 사람 억양(“mermão” 대신 “companheiro”), 하이문다·제카는 마라냥(“pois é”, “rapaz”), 타데우는 “oxente”, “visse?”, 엘레나는 “uai”, “trem”, 카이우는 “pô”, “caraca”, “tá ligado”
 
 ## 핵심 표현
-- **tirar a prova dos nove** — 결과를 다시 검산해 확인하다
+- **passa o bastão** — 바통을 넘기다(교대하다, passar o bastão)
 - **ler nas entrelinhas** — 행간을 읽다, 숨은 뜻을 파악하다
 - **colocar a mão no fogo** — (누구·무엇을) 확신하고 보증하다
 - **meter os pés pelas mãos** — 서두르다 일을 망치다, 실수를 연발하다
@@ -20,7 +20,7 @@
 - **dar o pontapé inicial** — 시작을 끊다, 첫 발을 떼다
 - **estar por um fio** — 실낱같은 상태에 있다
 - **ficar de molho** — 쉬며 몸을 사리다, 잠시 물러나 있다
-- **não ter nada a ver** — 전혀 상관없다, 맞지 않다
+- **na cola** — 바짝 따라붙어(ficar na cola)
 - **pelo menos** — 적어도
 - **cara a cara** — 마주 보고, 대면하여
 
@@ -73,52 +73,51 @@
 015. LEANDRO: Sem pressa, seu Caio, a madeira fica aqui, o rio fica aí fora, e o único que corre é o relógio do banco, que fecha às quinze horas.
      레안드루: 서두르지 않아도 돼요, 카이우 씨. 나무는 여기 있고 강은 밖에 있어요. 뛰는 건 오후 3시에 닫는 은행 시계뿐이죠.
 
-### 장면 2 — 마나우스 호텔 방, 같은 날 오후 (베라가 서류 위조를 가려내는 체크리스트를 알려 준다)
+### 장면 2 — 마나우스 호텔 방, 같은 날 오후 (베라와 카이우가 목요일 선장의 은행 방문을 어떻게 지켜볼지 미행 추적 계획을 짠다)
+016. VERA: Deixa eu ver esse conhecimento de embarque, Kaio. Eu devolvo ele já, já. O Tadeu vai comparar o número do navio com o registro público, mas o papel não anda sozinho. Quem anda é o comandante, e é ele que a gente vai seguir na quinta.
+     베라: 그 선적 서류 좀 봐요, 카이우. 금방 돌려줄게요. 타데우가 선박 번호를 공개 등록과 비교하겠지만 서류는 혼자 걷지 않아요. 걷는 건 선장이고 우리가 목요일에 따라붙을 사람도 그예요.
 
-016. VERA: Deixa eu ver esse conhecimento de embarque, Kaio. Eu sempre digo que o papel fala antes da pessoa, só que a gente precisa saber escutar a voz dele.
-     베라: 그 선적 서류 좀 봐요, 카이우. 서류는 사람보다 먼저 말한다고 늘 말해요. 단지 그 목소리를 듣는 법을 알아야 하죠.
+017. KAIO: Seguir o comandante, doutora? Eu sou analista de papel de mentira, não sou detetive de novela. A última vez que eu segui alguém a pé, a pessoa pegou um ônibus e eu fiquei na calçada com cara de bobo.
+     카이우: 선장을 따라간다고요, 박사님? 저는 가짜 서류 분석가지 드라마 탐정이 아니에요. 마지막으로 누군가를 걸어서 따라갔을 땐 그 사람이 버스를 타서 저는 보도에 바보 같은 얼굴로 남았어요.
 
-017. KAIO: A senhora fala como se o papel fosse uma testemunha, e eu confesso que na primeira leitura eu só vi um monte de carimbo e assinatura.
-     카이우: 박사님은 서류가 증인인 것처럼 말하시네요. 솔직히 처음 읽었을 땐 도장과 서명 더미밖에 안 보였어요.
+018. VERA: Por isso eu quero um método, e a Helena me mandou o resumo do que o serviço chama de acompanhamento. A primeira regra: ninguém segue sozinho. Com um só par de olhos, o alvo vira a esquina e some.
+     베라: 그래서 방법이 필요하고 엘레나가 정보기관이 말하는 미행 추적 요약본을 보내 줬어요. 첫째 규칙은 혼자 따라가지 않는다는 거예요. 눈이 한 쌍이면 목표가 모퉁이를 돌자마자 사라져요.
 
-018. VERA: É exatamente assim que o falsificador gosta: um monte de carimbo, porque ele sabe que as pessoas contam os carimbos, mas quase ninguém confere se eles combinam entre si.
-     베라: 바로 위조범이 원하는 거예요. 도장이 한 무더기 있는 것. 사람들은 도장 수를 세지만 서로 맞는지는 거의 확인하지 않는다는 걸 알거든요.
+019. KAIO: Então a gente reveza. Eu fico na frente do banco, a senhora no café do outro lado da rua, e o Zeca, que conhece todo mundo, na esquina da praça pra ver pra onde o comandante vai depois.
+     카이우: 그럼 교대하는 거네요. 저는 은행 앞, 박사님은 길 건너 카페, 모두를 아는 제카는 광장 모퉁이에서 선장이 그다음에 어디로 가는지 보는 거고요.
 
-019. KAIO: Beleza, então me ensina o roteiro, passo a passo, que eu vou anotando no caderno do Caio Mendes, que tem mais caligrafia que eu.
-     카이우: 좋아요, 그럼 단계별 순서를 가르쳐 주세요. 저보다 글씨가 나은 카이우 멘지스의 수첩에 적을게요.
+020. VERA: Quase. O Zeca não entra, porque ele é conhecido e o comandante pode já ter visto a cara dele no porto. A segunda regra é usar gente que o alvo não reconhece, e a terceira é nunca olhar direto.
+     베라: 거의요. 제카는 안 돼요, 얼굴이 알려져 있고 선장이 부두에서 봤을 수도 있으니까요. 둘째 규칙은 목표가 알아보지 못하는 사람을 쓰는 거고, 셋째는 절대 정면으로 쳐다보지 않는 거예요.
 
-020. VERA: Passo um: o papel e a impressão. Documento de verdade, impresso por um agente marítimo, tem um tom de papel e uma nitidez de fonte constantes, e a cópia fraudada às vezes tem borda borrada.
-     베라: 1단계, 종이와 인쇄예요. 해운 대리점이 찍은 진짜 서류는 종이 색조와 글씨 선명도가 일정한데, 위조 복사본은 가장자리가 번질 때가 있어요.
+021. KAIO: Olhar pelo reflexo da vitrine, pela tela do celular, pelo cardápio. Eu aprendi a ler o cardápio de cabeça pra baixo, doutora, e ainda não consegui pedir nada que preste.
+     카이우: 쇼윈도 반사로, 휴대폰 화면으로, 메뉴판 너머로 보는 거죠. 메뉴판을 거꾸로 읽는 법은 배웠는데 아직 제대로 된 걸 시킨 적이 없어요.
 
-021. KAIO: Aqui a margem direita está um pouco mais clara que a esquerda, isso pode não ter nada a ver com um documento original, né?
-     카이우: 여기 오른쪽 여백이 왼쪽보다 약간 밝은데, 그건 원본과 전혀 맞지 않죠, 그렇지 않나요?
+022. VERA: Hahaha, e a quarta regra é a que mais pega gente: anotar. Hora, lugar, quem entrou, quem saiu, com que roupa, com qual bolsa. Memória mente, caderno não. Cada observação com horário, tipo quatorze e dez, comandante entra no banco, camisa branca, pasta preta.
+     베라: 하하하, 넷째 규칙은 가장 많이 걸리는 건데 기록하는 거예요. 시간, 장소, 들어간 사람, 나온 사람, 옷차림, 가방까지요. 기억은 거짓말하고 수첩은 안 해요. 14시 10분, 선장 은행 입장, 흰 셔츠, 검은 서류가방처럼 관찰마다 시각을 적어요.
 
-022. VERA: Pode ser só a copiadora, não vamos meter os pés pelas mãos, é só um indício, que a gente anota e segue. Passo dois: números e datas.
-     베라: 복사기 때문일 수도 있어요. 서두르다 망치지 말고 단서일 뿐이니 적고 계속 가요. 2단계, 숫자와 날짜예요.
+023. KAIO: E quando ele sair do banco e andar? A gente passa o bastão. Quem estava na frente larga, e quem estava atrás assume, pra ninguém ficar mais de dois quarteirões na cola dele.
+     카이우: 그가 은행에서 나와 걷기 시작하면요? 바통을 넘기죠. 앞에 있던 사람이 빠지고 뒤에 있던 사람이 이어받아서 아무도 그를 두 블록 넘게 쫓지 않게요.
 
-023. KAIO: Número do conhecimento, data de embarque, data de emissão, e a data de chegada prevista, tudo precisa seguir uma ordem lógica, tipo uma fila de banco.
-     카이우: 선적 서류 번호, 선적일, 발행일, 도착 예정일. 전부 은행 줄처럼 논리적 순서를 따라야 하죠.
+024. VERA: Isso, e se ele entrar num táxi, a gente não corre atrás. Anota a placa e o sentido, e depois o Tadeu cruza a placa com a cooperativa de táxi. Correr atrás de carro é coisa de filme, e filme acaba em acidente.
+     베라: 맞아요, 그가 택시를 타면 쫓아 달리지 않아요. 번호판과 방향을 적고 나중에 타데우가 택시 조합 기록과 대조해요. 차를 쫓아 달리는 건 영화에서나 하는 일이고 영화는 사고로 끝나요.
 
-024. VERA: Isso. E o passo três é o mais traiçoeiro: o número IMO do navio, que é uma identidade de sete dígitos, como um CPF de embarcação, e que não muda nem se o navio mudar de nome.
-     베라: 그래요. 3단계가 가장 까다로워요. 선박의 IMO 번호, 7자리 신분증 같은 번호인데 배가 이름을 바꿔도 안 바뀌어요. 선박용 주민번호 같은 거죠.
+025. KAIO: E se ele olhar pra mim duas vezes? Eu paro, tomo um café, e saio da operação. Quem é notado duas vezes está queimado, e quem insiste acaba queimando todo mundo.
+     카이우: 그가 저를 두 번 쳐다보면요? 멈춰서 커피를 마시고 작전에서 빠질게요. 두 번 눈에 띈 사람은 노출된 거고, 고집하는 사람은 모두를 태워 버리니까요.
 
-025. KAIO: Então se alguém inventa um navio ou copia um nome, o número IMO denuncia, porque ou ele não existe, ou pertence a outro barco.
-     카이우: 그러니 누가 배를 지어내거나 이름을 베끼면 IMO 번호가 폭로하겠네요. 존재하지 않거나 다른 배의 번호일 테니까요.
+026. VERA: Certo. Mas lembra que o objetivo não é descobrir onde ele mora, é descobrir com quem ele fala depois de falar com o Cássio. Quem encontra o comandante, e quem recebe uma ligação dele, é o fio que a gente quer.
+     베라: 맞아요. 하지만 목적은 그가 어디 사는지 알아내는 게 아니라 카시우와 얘기한 뒤 누구와 말하는지 알아내는 거예요. 선장을 만나는 사람, 그에게서 전화를 받는 사람이 우리가 원하는 실마리예요.
 
-026. VERA: Perfeito. O passo quatro é a assinatura e o carimbo do comandante e do agente, com a data de emissão batendo com a data de embarque, e o passo cinco é o mais simples: ligar pro agente.
-     베라: 좋아요. 4단계는 선장과 대리점의 서명과 도장으로, 발행일이 선적일과 맞아야 해요. 5단계는 제일 간단한데 대리점에 전화하는 거예요.
+027. KAIO: Entendi, eu vou lembrar do roteiro: dois olhos, rodízio, ninguém conhecido, caderno e paciência. Então, quanto ao conhecimento de embarque, o que eu levo pro Tadeu?
+     카이우: 알겠어요, 순서를 기억할게요. 눈 두 쌍, 교대, 아는 얼굴 금지, 수첩과 인내심이요. 그럼 선적 서류는 타데우에게 뭘 가져가면 되죠?
 
-027. KAIO: Ligar pro agente parece óbvio demais, doutora, a senhora acha mesmo que um fraudador deixa o telefone certo no papel?
-     카이우: 대리점에 전화하는 게 너무 뻔한데요, 박사님. 정말 사기꾼이 서류에 맞는 전화번호를 남긴다고 보세요?
+028. VERA: Dois números: o IMO que está impresso e a data do carimbo de embarque. Pede pra ele comparar o IMO com o registro público do navio e a data com o histórico de posição, porque papel e navio precisam contar a mesma história.
+     베라: 숫자 두 개예요. 찍혀 있는 IMO 번호와 선적 도장 날짜요. IMO는 선박 공개 등록과, 날짜는 위치 기록과 비교해 달라고 해요. 서류와 배는 같은 이야기를 해야 하니까요.
 
-028. VERA: Não, mas a gente liga pro número que está no site oficial do agente, e não pro número do papel, e é aí que a gente vai tirar a prova dos nove.
-     베라: 아니요. 하지만 서류에 있는 번호가 아니라 대리점 공식 사이트의 번호로 걸어요. 그때 최종 검증이 되죠.
+029. KAIO: Faço isso agora. Eu pego o IMO do Estrela Boreal no papel do Leandro e peço pro Tadeu comparar, e a gente descobre se o navio existe mesmo.
+     카이우: 지금 할게요. 레안드루 서류의 에스트렐라 보레알 IMO를 타데우에게 보내 비교해 달라고 해서 배가 정말 존재하는지 알아내요.
 
-029. KAIO: Genial. Então eu pego o IMO do Estrela Boreal no papel do Leandro e peço pro Tadeu comparar com o registro público do navio, e a gente descobre se ele existe mesmo.
-     카이우: 기발하네요. 그럼 레안드루 서류의 에스트렐라 보레알 IMO를 타데우에게 공개 선박 등록과 비교해 달라고 해서 정말 존재하는지 알아내요.
-
-030. VERA: Faz isso agora, e pede também a data da última escala do navio, porque eu tenho a leve impressão de que essa nota pode estar descrevendo uma viagem que nunca aconteceu.
-     베라: 지금 해요. 그리고 배의 마지막 기항 날짜도 요청하세요. 이 서류가 일어나지 않은 항해를 설명하고 있을지 모른다는 가벼운 느낌이 들어요.
+030. VERA: Faz isso, e pede também a data da última escala do navio, porque eu tenho a leve impressão de que essa nota pode estar descrevendo uma viagem que nunca aconteceu.
+     베라: 그래요. 그리고 배의 마지막 기항 날짜도 요청하세요. 이 서류가 일어나지 않은 항해를 설명하고 있을지 모른다는 가벼운 느낌이 들어요.
 
 ### 장면 3 — 상루이스 구시가지 바, 수요일 저녁 (하이문다·제카와 함께 티주카 아틀레치쿠 경기 중계를 보며 입씨름한다)
 

@@ -1,17 +1,16 @@
 # 8부 7화 — A rota que ninguém vê (아무도 보지 못하는 길)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 루안다(앙골라) — 호텔, 시내 거리, 해안 식당, 호텔 방  · 시점/날짜: 3월 둘째 주 화요일 오전부터 밤까지(6화에서 카이우가 루안다에 도착해 회계사 음발라와 접촉 약속을 잡은 직후)
+> - 무대: 루안다(앙골라) — 호텔, 시내 거리, 해안 식당, 호텔 방  · 시점/날짜: 3월 둘째 주 화요일 오전부터 밤까지(마푸투 일정 뒤 루안다로 돌아온 카이우가 4화에서 신호가 노출된 뒤 성물실 채널로 음발라와 약속을 잡은 직후, 새 위장 이름 "Rafael Couto" 사용)
 > - 등장인물: KAIO(커버 이름 "Rafael Couto", 통상 컨설턴트), HELENA, TADEU, NEIDE, JOAQUIM MBALA, SEU BENTO(택시 기사, 단역)
-> - 난이도: B1 · 첩보 기술: 감시탐지 경로(SDR) — 일상적인 이유가 있는 정차·방향 전환을 이어 붙여, 서로 다른 장소와 시간에 같은 얼굴이 반복되는지 확인하는 이동 경로 · 일상 대화 장면: 장면 4(어머니 전화: 구어체 리듬·축구·종교 일화)
+> - 난이도: B1 · 첩보 기술: 정보원 관리(gestão de fonte) — 정보원의 동기를 파악하고 연락 리듬과 채널을 정하며, 지킬 수 있는 약속만 하고, 검증과 기록을 남겨 사람으로서 보호하는 기법 · 일상 대화 장면: 장면 4(어머니 전화: 구어체 리듬·축구·종교 일화)
 > - 말투·방언 포인트: 앙골라 인물(음발라, 벤투)은 기본 PT-BR 대사에 "pá", "bué", "kota" 정도의 약한 지역색만 섞는다. 엘레나는 "uai/trem", 타데우는 "oxente/visse", 카이우는 "caraca/pô/bora".
 
 ## 핵심 표현
-- **rota de detecção de vigilância** — 감시탐지 경로(미행 여부를 확인하려고 짜는 이동 경로)
+- **pulga atrás da orelha** — (ficar com a)  수상쩍어 마음에 걸리다
 - **dei de cara com** — ~와 딱 마주쳤다(dar de cara com의 과거형)
 - **na cola de** — (estar)  ~를 바짝 따라붙다, 미행하다
 - **fazendo hora** — (fazer hora)  시간을 때우다, 일부러 지체하다
-- **pulga atrás da orelha** — (ficar com a)  수상쩍어 마음에 걸리다
 - **abro o jogo** — (abrir o jogo)  속내를 솔직히 털어놓다
 - **nada a ver com** — (não ter)  ~와 무관하다
 - **cortar o mal pela raiz** — 화근을 뿌리부터 자르다
@@ -23,97 +22,98 @@
 - **meta o bedelho** — (meter o bedelho)  남의 일에 참견하다
 - **dou o fora** — (dar o fora)  도망치다, 자리를 뜨다
 - **sem dar na vista** — 눈에 띄지 않게
+- **motivação** — 동기(정보원이 말하는 이유: 돈·두려움·복수·죄책감·이상)
 
 ## 대본
 
-### 장면 1 — 루안다 호텔 식당, 화요일 아침 (카이우와 엘레나가 어제까지의 일을 정리하고 오늘 일정을 확인한다)
-001. KAIO: Bom dia, chefe. Consegui falar com o senhor Mbala ontem à noite, e ele aceitou me encontrar hoje às quatro da tarde, num restaurante perto do mar.
-     카이우: 좋은 아침입니다, 팀장님. 어젯밤에 음발라 씨와 통화했고, 오늘 오후 네 시에 바닷가 근처 식당에서 만나기로 했습니다.
+### 장면 1 — 루안다 호텔 식당, 화요일 아침 (카이우와 엘레나가 정보원을 어떻게 대할지 정리하고 오늘 일정을 확인한다)
+001. KAIO: Bom dia, chefe. Avisei o senhor Mbala pelo canal da sacristia, como o Tadeu combinou depois que o primeiro sinal queimou, e ele aceitou me encontrar hoje às quatro da tarde, num restaurante perto do mar.
+     카이우: 좋은 아침이에요, 팀장님. 첫 신호가 타 버린 뒤 타데우가 정한 대로 성물실 채널로 음발라 씨에게 알렸고, 오늘 오후 네 시에 바닷가 식당에서 만나자고 수락했어요.
 
 002. HELENA: Uai, que bom. Mas me explica uma coisa, Kaio: por que ele escolheu o horário e o lugar, e não você? Isso me deixou com a pulga atrás da orelha.
-     엘레나: 어머, 잘됐네. 그런데 하나만 설명해 줘, 카이우. 왜 시간과 장소를 네가 아니라 그 사람이 골랐지? 그 점이 좀 마음에 걸려.
+     엘레나: 어머, 잘됐네. 그런데 하나 설명해 봐, 카이우. 왜 네가 아니라 그가 시간과 장소를 골랐지? 그게 마음에 걸려.
 
 003. KAIO: Também achei estranho, mas ele me disse que só confia em lugar cheio de gente, e que o livro negro nunca sai do cofre dele sem uma razão muito boa.
-     카이우: 저도 이상했는데, 그분 말로는 사람이 많은 곳에서만 믿을 수 있고, 검은 책은 아주 좋은 이유가 없으면 금고에서 절대 안 나온다고 합니다.
+     카이우: 저도 이상했지만 그는 사람이 많은 곳만 믿고, 검은 책은 아주 좋은 이유 없이는 금고에서 나오지 않는다고 했어요.
 
 004. HELENA: Então o livro existe mesmo. Isso já é mais do que a gente tinha na semana passada, quando só havia boato de corredor e uma foto desfocada.
-     엘레나: 그럼 그 책이 정말 있긴 있다는 거네. 지난주에 우리한테 있던 건 복도 소문과 초점 나간 사진 한 장뿐이었으니, 그것만 해도 큰 진전이야.
+     엘레나: 그럼 책은 정말 있는 거네. 지난주엔 복도 소문과 흐릿한 사진뿐이었는데 그것만 해도 큰 진전이야.
 
 005. KAIO: Exatamente. E o contador não é bobo: o nome dele aparece como assinatura em três empresas de fachada, então ele sabe que, se o esquema cair, ele cai junto.
-     카이우: 맞습니다. 그리고 그 회계사는 바보가 아니에요. 세 군데 페이퍼 컴퍼니에 서명자로 이름이 올라가 있어서, 판이 무너지면 자기도 같이 무너진다는 걸 압니다.
+     카이우: 맞아요. 그리고 회계사는 바보가 아니에요. 이름이 위장 회사 세 곳의 서명에 나오니까 구조가 무너지면 자기도 무너진다는 걸 알아요.
 
-006. HELENA: É por isso que eu quero que você chegue lá limpo. Se alguém estiver na cola de você, o Mbala vira alvo antes de abrir a boca, e a gente perde a única testemunha viva.
-     엘레나: 그래서 네가 깨끗한 상태로 도착했으면 하는 거야. 누가 너를 바짝 따라붙으면 음발라는 입을 열기도 전에 표적이 되고, 우리는 유일한 산 증인을 잃어.
+006. HELENA: É por isso que eu quero falar de como você vai tratar esse homem. Ele não é um documento, é uma pessoa com medo. Cuidar de uma fonte é combinar ritmo, segurança e promessas pequenas que você consegue cumprir.
+     엘레나: 그래서 이 사람을 어떻게 대할지 이야기하고 싶어. 그는 서류가 아니라 겁먹은 사람이야. 정보원을 관리한다는 건 속도, 안전, 지킬 수 있는 작은 약속을 맞추는 일이야.
 
-007. KAIO: Entendido. Vou montar uma rota de detecção de vigilância desde o hotel até o restaurante, com paradas que pareçam normais para um consultor de comércio exterior.
-     카이우: 알겠습니다. 호텔에서 식당까지 감시탐지 경로를 짜겠습니다. 통상 컨설턴트가 들를 법한 정차 지점들로요.
+007. KAIO: Entendido. O nome de cobertura agora é Rafael Couto, mas com ele eu sou eu, só que sem sigla. E, pelo que ele mostrou até aqui, a fonte quer segurança antes de dinheiro.
+     카이우: 알겠어요. 이제 위장 이름은 하파에우 쿠투지만 그와는 저 자신으로 대하되 소속 약칭만 빼겠어요. 지금까지 보인 걸로는 정보원이 돈보다 안전을 원하고요.
 
-008. HELENA: Ótimo. Lembra que o seu nome de cobertura aqui é Rafael Couto, e que o Rafael Couto não conhece ninguém nesta cidade, nem fala de política com taxista.
-     엘레나: 좋아. 여기서 네 커버 이름은 라파엘 코우투고, 라파엘 코우투는 이 도시에 아는 사람이 없고 택시 기사랑 정치 얘기도 안 한다는 걸 기억해.
+008. HELENA: Isso. E nunca prometa o que não depende de você, como proteção formal ou visto. Promessa que não se cumpre é dívida com juros, e fonte que se sente enganada fala com a pessoa errada.
+     엘레나: 맞아. 네 소관이 아닌 건 절대 약속하지 마, 공식 보호나 비자 같은 거. 못 지킨 약속은 이자 붙은 빚이고, 속았다고 느낀 정보원은 엉뚱한 사람에게 말해.
 
-009. KAIO: Pode deixar. O Rafael Couto é chato, quase não sorri e só pergunta sobre prazo de desembaraço no porto. Ninguém vai querer conversar com ele por mais de dois minutos.
-     카이우: 걱정 마세요. 라파엘 코우투는 재미없고, 웃지도 않고, 항구 통관 기한만 묻는 사람이에요. 아무도 그 사람과 이 분 넘게 얘기하고 싶어 하지 않을 겁니다.
+009. KAIO: Vou prometer só o que eu consigo entregar: ouvir, avisar e levar o pedido dele adiante. E o Tadeu vai me passar os pontos da ficha daqui a pouco.
+     카이우: 제가 지킬 수 있는 것만 약속할게요. 듣기, 알리기, 그의 요청을 위에 전하기. 곧 타데우가 서류 정리해서 요점을 알려 줄 거예요.
 
-010. HELENA: Esse é o espírito. E mais uma coisa: se em qualquer ponto da rota você ficar com dúvida, aborta. Não existe encontro importante o bastante para valer o seu pescoço.
-     엘레나: 바로 그 정신이야. 하나 더. 경로 어디에서든 의심이 들면 중단해. 네 목숨을 걸 만큼 중요한 만남은 없어.
+010. HELENA: Combine também o próximo contato antes de se despedir. Fonte que não sabe quando vai te ver começa a imaginar o pior. E depois, o relatório: data, hora, o que ele disse, o que você sentiu.
+     엘레나: 헤어지기 전에 다음 연락도 정해 둬. 언제 볼지 모르는 정보원은 최악을 상상하기 시작해. 그리고 보고서는 날짜, 시간, 그가 한 말, 네가 느낀 점을 써.
 
-011. KAIO: Eu sei, chefe. Se eu abortar, eu ligo do número descartável e uso a frase combinada: "o contêiner ficou retido na alfândega".
-     카이우: 압니다, 팀장님. 중단하면 일회용 번호로 전화해서 약속한 문장, "컨테이너가 세관에 묶였다"고 말하겠습니다.
+011. KAIO: Certo. E se alguma coisa der errado, eu ligo do número descartável e uso a frase combinada: "o contêiner ficou retido na alfândega".
+     카이우: 알겠어요. 뭔가 잘못되면 일회용 번호로 전화해서 약속한 문장을 말할게요. "컨테이너가 세관에 묶였다."
 
-012. HELENA: Perfeito. Agora vai tomar o seu café da manhã, que eu não admito agente de estômago vazio nem em país estrangeiro.
-     엘레나: 완벽해. 이제 아침 먹으러 가. 나는 위가 빈 요원은 외국에서도 용납 못 해.
+012. HELENA: Perfeito. Se em qualquer ponto você ficar com dúvida, aborta. Não existe encontro importante o bastante para valer o seu pescoço. Agora vai tomar o seu café da manhã, que eu não admito agente de estômago vazio.
+     엘레나: 완벽해. 어느 순간이든 의심이 들면 중단해. 네 목숨만큼 중요한 만남은 없어. 이제 아침 먹어, 빈속인 요원은 용납 못 해.
 
 013. KAIO: A senhora fala igualzinho à minha mãe. Daqui a pouco vai me perguntar se eu comi direito.
-     카이우: 팀장님은 우리 어머니랑 똑같이 말씀하세요. 곧 제대로 먹었냐고 물으실 것 같네요.
+     카이우: 팀장님은 우리 어머니랑 똑같이 말씀하세요. 곧 제대로 먹었냐고 물으시겠네요.
 
 014. HELENA: Nó, não me compara com a Dona Neide, que ela é mais brava que eu. Vai, trem de índole boa não perde tempo.
-     엘레나: 어머, 네이지 여사님이랑 비교하지 마. 그분이 나보다 더 무서워. 어서 가, 착한 아이는 꾸물대지 않아.
+     엘레나: 아이고, 네이지 여사랑 비교하지 마. 그분이 나보다 더 무서워. 가, 성격 좋은 사람은 시간 낭비 안 해.
 
-### 장면 2 — 호텔 로비 근처 벤치, 같은 날 오전 (타데우가 통화로 경로 설계를 도와준다)
-015. TADEU: Bom dia, Kaio, aqui é o Tadeu. Estou com o mapa de Luanda aberto na tela e já marquei seis pontos candidatos para a sua rota, visse?
-     타데우: 좋은 아침이야, 카이우. 타데우야. 루안다 지도를 화면에 띄워 놨고 네 경로 후보 지점을 여섯 군데 표시해 놨어, 알겠지?
+### 장면 2 — 호텔 로비 근처 벤치, 같은 날 오전 (타데우가 통화로 정보원 관리의 네 가지 원칙을 정리해 준다)
+015. TADEU: Bom dia, Kaio, aqui é o Tadeu. Fiz uma ficha do Mbala com o que a gente sabe e quero repassar com você os quatro pontos de como se conduz uma fonte, visse?
+     타데우: 좋은 아침, 카이우, 타데우야. 우리가 아는 걸로 음발라 파일을 만들었는데, 정보원을 다루는 네 가지 요점을 같이 짚고 싶어, 알지?
 
-016. KAIO: Bom dia, Tadeu. Antes de tudo, me lembra a lógica: eu quero ver a mesma pessoa em lugares diferentes, em horários diferentes, e sem que ela perceba que eu percebi.
-     카이우: 좋은 아침, 타데우. 먼저 원리를 다시 짚어 줘. 같은 사람을 다른 장소, 다른 시간에 보되, 상대가 내가 알아챘다는 걸 모르게 하는 거잖아.
+016. KAIO: Bom dia, Tadeu. Manda ver. Pra mim fonte sempre foi "gente que sabe e fala", e eu desconfio que isso é simplista demais.
+     카이우: 좋은 아침, 타데우. 말해 봐. 나한텐 정보원이 늘 "알고 말해 주는 사람"이었는데 너무 단순하단 생각이 들어.
 
-017. TADEU: Isso mesmo. Uma pessoa pode estar por acaso numa esquina, duas pessoas também, mas a mesma cara em três lugares sem ligação nenhuma já é estatística, não coincidência.
-     타데우: 맞아. 한 사람이 우연히 어느 모퉁이에 있을 수는 있고 두 번도 가능하지만, 아무 연관 없는 세 장소에 같은 얼굴이면 우연이 아니라 통계야.
+017. TADEU: É mesmo. Ponto um: motivação. Ninguém fala de graça. É dinheiro, medo, vingança, culpa ou ideal. O Mbala parece misturar medo e vergonha, então o que ele quer é sair limpo.
+     타데우: 맞아, 단순해. 첫째는 동기야. 공짜로 말하는 사람은 없어. 돈, 두려움, 복수, 죄책감, 이상 중 하나지. 음발라는 두려움과 수치심이 섞여 있어서 깨끗하게 빠져나가고 싶은 거야.
 
-018. KAIO: E cada parada precisa ter um motivo de verdade. Se eu parar à toa, quem está atrás de mim também para, e o plano inteiro vira teatro.
-     카이우: 그리고 각 정차에는 진짜 이유가 있어야 해. 괜히 서 있으면 뒤따르는 사람도 서고, 계획 전체가 연극이 되니까.
+018. KAIO: E a filha é o ponto de pressão que os outros usam, então é também o ponto que eu preciso proteger. Só não posso usar como alavanca.
+     카이우: 딸은 상대가 압박에 쓰는 지점이니까 내가 지켜야 할 지점이기도 해. 다만 내가 지렛대로 써선 안 되고.
 
-019. TADEU: Arretado, você pegou o espírito. Então, ponto um: a farmácia da avenida principal, onde você compra água e um remédio para dor de cabeça. Motivo simples e curto.
-     타데우: 대단한데, 요령을 알고 있네. 그럼 첫 번째 지점은 큰 대로변 약국이야. 물과 두통약을 사는 거지. 이유가 단순하고 짧아.
+019. TADEU: Arretado, você pegou o espírito. Ponto dois: ritmo. Combine frequência e canal e respeite. Contato demais assusta, contato de menos faz a fonte achar que foi abandonada.
+     타데우: 대단해, 핵심을 잡았어. 둘째는 리듬이야. 빈도와 채널을 정하고 지켜. 연락이 너무 잦으면 겁먹고 너무 뜸하면 버려졌다고 생각해.
 
-020. KAIO: Tá bom. Ponto dois eu já sei: uma loja de cartão de telefone, porque o Rafael Couto precisa de um chip local para falar com a empresa dele.
-     카이우: 좋아. 두 번째는 알겠어. 통신 카드 가게. 라파엘 코우투는 회사랑 통화하려면 현지 유심이 필요하니까.
+020. KAIO: Então o canal da sacristia fica só para emergência, e pra rotina a gente precisa de outro, mais discreto e mais barato.
+     카이우: 그럼 성물실 채널은 비상용으로만 두고 일상 연락엔 더 은밀하고 부담 적은 다른 채널이 필요하겠네.
 
-021. TADEU: Exato. Ponto três é o mercado coberto, que tem duas saídas e corredores estreitos. Lá você faz hora olhando tecido e perguntando preço de uma capulana.
-     타데우: 정확해. 세 번째는 지붕 있는 시장인데, 출구가 둘이고 통로가 좁아. 거기서 천 구경을 하고 카풀라나 가격을 물으며 시간을 끄는 거야.
+021. TADEU: Isso. Ponto três: verificação. Fonte nunca é só confiável ou só mentirosa, é um pouco dos dois. Tudo o que ele disser, a gente confirma por outra via, por exemplo cruzando com os registros de empresas.
+     타데우: 맞아. 셋째는 검증이야. 정보원은 온전히 믿을 만하거나 온전히 거짓말쟁이가 아니라 둘이 섞여 있어. 그가 하는 말은 전부 다른 경로로, 예컨대 법인 등기와 대조해서 확인해.
 
-022. KAIO: Boa. E de dentro do mercado eu consigo ver quem entra depois de mim e quem fica parado do lado de fora sem comprar nada.
-     카이우: 좋네. 그리고 시장 안에서는 내 뒤에 들어오는 사람과, 아무것도 안 사면서 밖에 서 있는 사람을 볼 수 있지.
+022. KAIO: Boa. Eu confio no Mbala, mas confiar não dispensa conferir. O livro pode ser verdadeiro e ele pode estar omitindo uma parte.
+     카이우: 좋아. 음발라를 믿지만 믿는다고 확인을 안 해도 되는 건 아니야. 책은 진짜여도 일부는 빼놓았을 수 있어.
 
-023. TADEU: Isso. Depois, ponto quatro, um café de esquina com vista para a rua. Você senta virado para a porta e deixa a vigilância se mostrar, caso exista.
-     타데우: 그렇지. 그다음 네 번째는 길이 내다보이는 모퉁이 카페야. 문을 마주 보고 앉아서, 감시가 있다면 스스로 드러나게 두는 거야.
+023. TADEU: Ponto quatro: o registro. Depois de cada contato você escreve um relatório curto, com data, hora, o que foi dito e o que você sentiu, separando fato de impressão. Daqui a um mês é isso que vai te salvar.
+     타데우: 넷째는 기록이야. 매 접촉 뒤에 날짜, 시간, 오간 말, 네가 느낀 점을 사실과 인상으로 나눠 짧은 보고서로 써. 한 달 뒤엔 그게 널 구해 줄 거야.
 
-024. KAIO: E se eu pegar um táxi no meio do caminho, a mudança de ritmo ajuda a desmascarar um carro que esteja me seguindo?
-     카이우: 중간에 택시를 타면, 리듬이 바뀌어서 따라오는 차를 가려내는 데 도움이 될까?
+024. KAIO: Então são motivação, ritmo, verificação e registro. Quatro pontos e um café, e eu estou pronto.
+     카이우: 그러니까 동기, 리듬, 검증, 기록. 네 가지랑 커피 한 잔이면 준비 끝이야.
 
-025. TADEU: Ajuda bastante. Um carro que acelera quando o seu táxi acelera e some quando você muda de rua é quase confissão. Anota a placa, mas sem tirar o celular na cara de ninguém.
-     타데우: 많이 돼. 네 택시가 속도를 내면 같이 내고 네가 길을 바꾸면 사라지는 차는 거의 자백이나 다름없어. 번호판은 적되, 누구 앞에서 휴대폰을 들이대면 안 돼.
+025. TADEU: Falta um bônus: a fonte também precisa sentir que você é humano. Pergunte do dia dele, da filha, do almoço. Só não finja amizade, porque fonte percebe.
+     타데우: 보너스가 하나 있어. 정보원도 네가 사람이라는 걸 느껴야 해. 그의 하루, 딸, 점심을 물어봐. 다만 우정을 꾸미진 마, 정보원은 알아채니까.
 
-026. KAIO: Vou memorizar placa, cor e uma marca qualquer, tipo um amassado ou um adesivo. Cabeça é o único caderno que ninguém revista.
-     카이우: 번호판, 색깔, 그리고 찌그러진 곳이나 스티커 같은 특징을 외울게. 머리는 아무도 검사 못 하는 유일한 수첩이니까.
+026. KAIO: Vou perguntar da filha com cuidado, sem que pareça interrogatório. Cabeça é o único caderno que ninguém revista.
+     카이우: 딸 이야기는 심문처럼 들리지 않게 조심해서 물을게. 머리는 아무도 검사하지 않는 유일한 공책이니까.
 
-027. TADEU: Bonito isso. Vou usar na minha próxima palestra. Última dica: olhe para as mãos e para os sapatos das pessoas, que roupa a gente troca em dois minutos, mas sapato quase ninguém troca.
-     타데우: 멋진 말이네. 다음 강연에 써먹을게. 마지막 요령은 사람들의 손과 신발을 보라는 거야. 옷은 이 분이면 갈아입어도 신발은 거의 아무도 안 바꾸거든.
+027. TADEU: Bonito isso. Vou usar na minha próxima palestra. Última dica: o que você prometer, anote. Promessa esquecida é a pior forma de traição.
+     타데우: 멋진 말이네. 다음 강연에 써먹을게. 마지막 조언은 약속한 건 적어 두라는 거야. 잊힌 약속이 가장 나쁜 배신이거든.
 
-028. KAIO: Anotado. Se eu der de cara com o mesmo par de tênis brancos três vezes, eu já sei o que fazer.
-     카이우: 적어 뒀어. 같은 흰 운동화를 세 번 마주치면 어떻게 해야 할지 알아.
+028. KAIO: Anotado. Se eu der de cara com um pedido que não posso cumprir, eu falo com a chefe antes de dizer sim.
+     카이우: 적었어. 지킬 수 없는 부탁과 딱 마주치면 대답하기 전에 팀장님과 먼저 이야기할게.
 
 029. TADEU: Perfeito. Eu fico on-line a manhã toda. Se precisar, é só mandar a mensagem de código e eu respondo na hora.
-     타데우: 완벽해. 나는 오전 내내 온라인에 있을 거야. 필요하면 암호 메시지만 보내, 바로 답할게.
+     타데우: 완벽해. 나는 오전 내내 온라인이야. 필요하면 암호 메시지만 보내, 바로 답할게.
 
 ### 장면 3 — 루안다 시내 거리와 택시, 정오 무렵 (카이우가 경로를 걷다가 같은 모자를 쓴 남자를 본다)
 030. BENTO: Bom dia, patrão. Para onde vamos? O trânsito hoje está bué complicado, mas eu conheço os atalhos todos, pá.
@@ -146,14 +146,14 @@
 039. KAIO: Obrigado, seu Bento. O senhor também se cuide. Aqui está o pagamento, e pode ficar com o troco.
      카이우: 고맙습니다, 벤투 씨. 선생님도 몸조심하세요. 요금 여기 있고, 거스름돈은 가지세요.
 
-040. KAIO: Farmácia, ponto um. Comprei a água e o remédio, e na porta de vidro vejo o reflexo de um homem de boné azul, camisa clara, parado do outro lado da avenida.
-     카이우: 약국, 첫 번째 지점. 물과 약을 샀고, 유리문에 길 건너편에 서 있는 파란 모자에 밝은 셔츠 차림 남자가 비친다.
+040. KAIO: Farmácia da avenida. Comprei a água e o remédio, e na porta de vidro vejo o reflexo de um homem de boné azul, camisa clara, parado do outro lado da avenida.
+     카이우: 약국. 물과 약을 샀고, 유리문에 길 건너편에 서 있는 파란 모자에 밝은 셔츠 차림 남자가 비친다.
 
-041. KAIO: Loja de cartão, ponto dois. Eu estou na fila e, pela vitrine, vejo de novo um boné azul, só que agora a camisa é escura. Pode ser coincidência, pode ser outro homem.
-     카이우: 통신 카드 가게, 두 번째 지점. 줄을 서 있는데 진열창으로 또 파란 모자가 보인다, 다만 이번엔 셔츠가 어둡다. 우연일 수도, 다른 사람일 수도 있다.
+041. KAIO: Loja de cartão. Eu estou na fila e, pela vitrine, vejo de novo um boné azul, só que agora a camisa é escura. Pode ser coincidência, pode ser outro homem.
+     카이우: 통신 카드 가게. 줄을 서 있는데 진열창으로 또 파란 모자가 보인다, 다만 이번엔 셔츠가 어둡다. 우연일 수도, 다른 사람일 수도 있다.
 
-042. KAIO: Mercado coberto, ponto três. Entrei por uma porta e saí pela outra, e do lado de fora o boné azul está encostado num poste, fingindo mexer no celular. Agora eu dei de cara com ele, e isso já não é acaso.
-     카이우: 지붕 시장, 세 번째 지점. 한쪽 문으로 들어가 다른 문으로 나왔는데, 밖에서 파란 모자가 전봇대에 기대 휴대폰을 만지는 척한다. 이제 정면으로 마주쳤고, 이건 더 이상 우연이 아니다.
+042. KAIO: Mercado coberto. Entrei por uma porta e saí pela outra, e do lado de fora o boné azul está encostado num poste, fingindo mexer no celular. Agora eu dei de cara com ele, e isso já não é acaso.
+     카이우: 지붕 시장. 한쪽 문으로 들어가 다른 문으로 나왔는데, 밖에서 파란 모자가 전봇대에 기대 휴대폰을 만지는 척한다. 이제 정면으로 마주쳤고, 이건 더 이상 우연이 아니다.
 
 043. KAIO: Os sapatos dele são marrons, de couro, e os sapatos não mentem. É o mesmo homem que trocou de camisa no caminho, e tudo indica que ele está na cola de mim desde o hotel.
      카이우: 그의 신발은 갈색 가죽인데, 신발은 거짓말을 하지 않는다. 같은 남자가 가는 길에 셔츠만 갈아입은 것이고, 호텔에서부터 나를 따라붙은 게 거의 확실하다.
@@ -297,8 +297,8 @@
 088. MBALA: Eu suspeitava. Tem um carro sem placa da frente que passa três vezes por dia na minha rua. Mas eu não contei a ninguém sobre o senhor, eu juro pela minha filha.
      음발라: 짐작은 했습니다. 앞 번호판이 없는 차가 하루에 세 번 우리 동네를 지나가요. 하지만 선생님에 대해 아무에게도 말하지 않았습니다, 제 딸을 걸고 맹세합니다.
 
-089. KAIO: Eu acredito. Mas agora que estamos os dois na mesma mesa, vamos pôr as cartas na mesa: o que é o livro negro, e por que o senhor aceitou conversar com um estrangeiro?
-     카이우: 믿습니다. 하지만 이제 같은 식탁에 있으니 카드를 다 내놓읍시다. 검은 책이 무엇이고, 왜 외국인과 대화하기로 하셨습니까?
+089. KAIO: Eu acredito. Mas agora que estamos os dois na mesma mesa, vamos pôr as cartas na mesa: o que há exatamente na parte do livro negro que está com o senhor, e por que aceitou me ver de novo sob outro nome?
+     카이우: 믿습니다. 하지만 이제 같은 식탁에 있으니 카드를 다 내놓읍시다. 선생님이 가지고 계신 검은 책 부분에 정확히 무엇이 있고, 왜 다른 이름으로 온 저를 다시 만나기로 하셨습니까?
 
 090. MBALA: Eu abro o jogo, então. O livro negro é um caderno de capa preta, de duzentas páginas, onde eu anotei durante nove anos todo pagamento que passou pelas contas que eu administro.
      음발라: 그럼 솔직히 말씀드리죠. 검은 책은 검은 표지의 이백 쪽짜리 공책이고, 구 년 동안 제가 관리한 계좌를 지나간 모든 지급을 적어 놓았습니다.
@@ -324,8 +324,8 @@
 097. KAIO: Isso eu consigo prometer em parte. A proteção depende de um processo formal, mas eu posso falar com a minha chefe e levar o seu pedido adiante, sem demora.
      카이우: 그건 일부는 약속드릴 수 있습니다. 보호는 정식 절차가 필요하지만 상사에게 말해 요청을 지체 없이 올리겠습니다.
 
-098. MBALA: Então eu lhe mostro uma página, só uma, para o senhor saber que eu não sou de araque. Veja: a coluna da esquerda é a data, a do meio é o código, e a da direita é a ordem com a letra.
-     음발라: 그럼 한 쪽만 보여 드리죠, 제가 가짜가 아니라는 걸 아시도록요. 보세요. 왼쪽 열은 날짜, 가운데는 코드, 오른쪽은 글자가 붙은 지시입니다.
+098. MBALA: Então eu lhe mostro mais uma página, desta vez da parte que está comigo, para o senhor saber que eu não sou de araque. Veja: a coluna da esquerda é a data, a do meio é o código, e a da direita é a ordem com a letra.
+     음발라: 그럼 한 쪽 더, 이번엔 제가 가진 부분에서 보여 드리죠. 제가 가짜가 아니라는 걸 아시도록요. 보세요. 왼쪽 열은 날짜, 가운데는 코드, 오른쪽은 글자가 붙은 지시입니다.
 
 099. KAIO: Eu vejo o padrão. Cada entrada de quinta-feira passa por uma empresa com o mesmo endereço em Lisboa, e todas terminam em "honorários jurídicos". Essa é a ponte para Portugal, não é?
      카이우: 패턴이 보입니다. 목요일 기입마다 리스본의 같은 주소를 쓰는 회사를 거치고, 모두 "법률 보수"로 끝나네요. 이게 포르투갈로 가는 다리죠?

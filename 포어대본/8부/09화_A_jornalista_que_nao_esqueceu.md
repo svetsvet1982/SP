@@ -1,7 +1,7 @@
 # 8부 9화 — A jornalista que não esqueceu (마푸투의 기자)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 마푸투(모잠비크) — 호텔 방, 시장, 카페, 식당, 신문사 편집국 뒷방, 거리  · 시점/날짜: 8화로부터 나흘 뒤, 목요일 아침부터 밤까지(카이우가 요하네스버그 경유로 마푸투에 도착한 이튿날)
+> - 무대: 마푸투(모잠비크) — 호텔 방, 시장, 카페, 식당, 신문사 편집국 뒷방, 거리  · 시점/날짜: 8화로부터 한 주 뒤, 목요일 아침부터 밤까지(카이우가 요하네스버그 경유로 마푸투에 도착한 이튿날)
 > - 등장인물: KAIO(새 커버 이름 "Leandro Ferraz", 항만 물류 컨설턴트), HELENA, TADEU, AMÉLIA NHANTUMBO, LUÍZA, CORONEL ZACARIAS
 > - 난이도: B1~B2 · 첩보 기술: 통신 보안 — 일회용 전화, 암호화 메신저, 메타데이터(누구와 언제 어디서 연락했는지 기록) 최소화로 연락 흔적을 줄이는 방법 · 일상 대화 장면: 장면 4(식당에서 아멜리아와 음식·종교 일화), 장면 5(아내 루이자와 통화: 구어체 리듬·유머)
 > - 말투·방언 포인트: 모잠비크 인물(아멜리아)은 PT-BR 문법 기본에 "pá", "então", "meu" 정도의 약한 지역색만. 루이자는 "né/tá/pra" 구어체, 타데우는 "oxente/visse", 엘레나는 "uai/nó", 자카리아스는 격식 있고 느린 말투.
@@ -121,48 +121,48 @@
 031. KAIO: Eu desligo, tiro o cartão SIM, quebro ao meio e nunca digo meu nome nem confirmo nenhum dado. Operadora de verdade manda mensagem, e não liga de madrugada pedindo senha.
      카이우: 끊고 유심을 빼서 반으로 꺾고, 이름도 어떤 정보도 확인해 주지 않아. 진짜 통신사는 문자를 보내지 새벽에 전화해 비밀번호를 묻지 않으니까.
 
-### 장면 3 — 바이샤 지역 카페, 같은 날 오전 열한 시 (카이우가 기자 아멜리아와 첫 대면한다)
-032. AMÉLIA: O senhor é o consultor de logística portuária que o meu amigo da Bahia recomendou? Eu esperava alguém mais velho, mais careca e mais barrigudo. Não me leve a mal, é só o estereótipo.
-     아멜리아: 바이아의 제 친구가 추천한 항만 물류 컨설턴트가 당신인가요? 더 나이 들고, 더 대머리에, 더 배 나온 사람을 기대했어요. 오해는 마세요, 그냥 고정관념이에요.
+### 장면 3 — 바이샤 지역 카페, 같은 날 오전 열한 시 (카이우가 사라졌다 돌아온 기자 아멜리아와 재회한다)
+032. AMÉLIA: Então o senhor voltou. Passaram-se dez dias e eu já tinha decidido que nunca mais o veria, porque quem some no meio de um combinado costuma ser dado como morto ou como traidor.
+     아멜리아: 그러니까 돌아오셨군요. 열흘이 지났고 저는 다시는 못 볼 거라 결론 내렸어요. 약속 도중에 사라진 사람은 보통 죽었거나 배신자로 여겨지니까요.
 
-033. KAIO: Não me levo a mal, não. Eu sou mais velho do que pareço, mais careca do que gostaria, e a barriga ainda vem. Meu nome, para este encontro, é Leandro Ferraz. A senhora é a doutora Amélia Nhantumbo?
-     카이우: 오해 안 해요. 저는 보기보다 늙었고, 원하는 것보다 대머리고, 배는 아직 오는 중이죠. 이번 만남에서 제 이름은 레안드루 페라스입니다. 아멜리아 냔툼부 선생님이시죠?
+033. KAIO: Voltei, e fico aliviado de ver a senhora inteira. Para quem está de fora, Amélia, hoje eu sou Leandro Ferraz, consultor de logística portuária. Para a senhora continuo a ser o Kaio. Por onde andou desde aquela manhã no jardim?
+     카이우: 돌아왔고, 무사하신 걸 보니 안심입니다. 바깥사람들에게 오늘의 저는 항만 물류 컨설턴트 레안드루 페하스지만 아멜리아 씨에게는 계속 카이우예요. 그 아침 정원 이후로 어디 계셨습니까?
 
-034. AMÉLIA: Sou eu, mas sem o "doutora", que eu não sou médica nem advogada. Sou jornalista, e jornalista que dá a cara a tapa todos os dias não precisa de título para ser xingada por alguém poderoso.
-     아멜리아: 저예요, 그런데 "박사"는 빼 주세요. 의사도 변호사도 아니거든요. 저는 기자이고, 매일 얼굴을 걸고 나서는 기자는 힘 있는 사람에게 욕먹는 데 직함이 필요 없어요.
+034. AMÉLIA: Escondida em casa de uma tia, na Matola, sem telefone, sem redação, de luz apagada. Um rapaz de camisa clara esteve a perguntar por mim na recepção do jornal, e eu não sou corajosa, sou prudente.
+     아멜리아: 마톨라의 이모 집에 숨어 있었어요. 전화도, 편집국도 없이 불을 끄고요. 밝은 셔츠를 입은 청년이 신문사 접수대에서 저를 찾았고, 저는 용감한 게 아니라 신중한 사람이에요.
 
-035. KAIO: Entendido. Então, Amélia, eu vou direto ao ponto, porque a senhora tem fama de ser sem papas na língua e eu detesto perder tempo. Eu estou atrás do mesmo dinheiro que a senhora está.
-     카이우: 알겠습니다. 그럼 아멜리아, 바로 본론으로 가죠. 거침없이 말하는 분이라고 알려졌고 저도 시간 낭비를 싫어하니까요. 저는 당신이 쫓는 것과 같은 돈을 쫓고 있습니다.
+035. KAIO: Prudência é uma forma de coragem. Eu fiquei pensando no pior quando a senhora faltou ao ponto, e me culpei por ter deixado aquela mureta ficar tão exposta.
+     카이우: 신중함도 용기의 한 형태죠. 아멜리아 씨가 접선 지점에 안 나왔을 때 최악을 생각했고, 그 담을 그렇게 노출된 채로 둔 저를 탓했어요.
 
-036. AMÉLIA: Que dinheiro, senhor Ferraz? Existe muito dinheiro em Maputo e quase todo tem dono, e quase todo dono tem advogado, e quase todo advogado tem um primo no ministério.
-     아멜리아: 무슨 돈이죠, 페라스 씨? 마푸투에는 돈이 많고 거의 다 주인이 있고, 주인은 대개 변호사가 있고, 변호사는 대개 부처에 사촌이 있죠.
+036. AMÉLIA: Faltei porque vi o mesmo rapaz de camisa clara perto do jardim na véspera e abortei, sem poder avisar. A regra era sua: sem sinal, sem material. Mas não esqueci nada, senhor Kaio. Tenho a letra Z, as datas e uns nomes de empresas na ponta da língua.
+     아멜리아: 전날 정원 근처에서 같은 밝은 셔츠 청년을 보고 중단했는데 알릴 방법이 없었어요. 규칙은 당신 거였죠. 신호가 없으면 물건도 없다고요. 하지만 저는 아무것도 잊지 않았어요, 카이우 씨. Z라는 글자와 날짜, 회사 이름 몇 개가 입에 붙어 있어요.
 
-037. KAIO: O dinheiro que passa por Luanda, por Lisboa e chega a Maputo com a etiqueta de "honorários". Um caderno de capa preta, nove anos de registros, duas cidades onde ele já foi fotografado, e uma letra que aparece nas ordens de pagamento.
-     카이우: 루안다와 리스본을 거쳐 "보수"라는 꼬리표를 달고 마푸투에 닿는 돈입니다. 검은 표지 공책, 구 년 치 기록, 이미 사진이 찍힌 두 도시, 그리고 지급 지시에 나타나는 글자 하나요.
+037. KAIO: Eu sabia que não tinha esquecido, e foi por isso que eu voltei. Em Lisboa, nesses dias, a gente seguiu o dinheiro por três pontos, e agora preciso saber onde ele pousa aqui, no fim da linha.
+     카이우: 잊지 않았을 거라 알았고 그래서 돌아왔습니다. 그동안 리스본에서 우리는 돈을 세 지점으로 따라갔고, 이제 이곳, 종착점에서 돈이 어디에 내려앉는지 알아야 합니다.
 
-038. AMÉLIA: Que letra?
-     아멜리아: 무슨 글자요?
+038. AMÉLIA: Eu posso mostrar, com a mesma condição de sempre: se o senhor for publicar ou entregar, o meu nome e o da minha fonte ficam fora. Proteger a fonte é o único voto que eu fiz na vida, além do de falar a verdade.
+     아멜리아: 보여 드릴 수 있어요, 늘 같은 조건으로요. 공개하거나 넘기실 때 제 이름과 제보자 이름은 빠져야 합니다. 제보자를 지키는 건 진실을 말하겠다는 서약 외에 제가 평생 한 유일한 서약이에요.
 
-039. KAIO: A senhora diga primeiro. Eu não posso falar uma letra que a senhora talvez não tenha visto, porque eu estaria lhe dando um mapa em troca de um favor. Isso é amizade ou chantagem?
-     카이우: 먼저 말씀하세요. 당신이 보지 못했을 수도 있는 글자를 제가 말할 수는 없습니다. 지도를 주고 호의를 받는 셈이니까요. 그게 우정입니까, 협박입니까?
+039. KAIO: Aceito de novo, e repito a cláusula de mão dupla: se a senhora souber que alguém está me seguindo ou me vendendo, me avisa, sem rodeios, por qualquer canal.
+     카이우: 다시 받아들이고 쌍방 조항도 반복하겠습니다. 누가 저를 미행하거나 팔아넘기려는 걸 아시면 돌려 말하지 말고 어떤 채널로든 알려 주세요.
 
-040. AMÉLIA: Vejo que o senhor aprendeu com os melhores. A letra é Z. E eu a vi em seis páginas de um caderno que alguém me mostrou por quarenta segundos, num porto, de madrugada, sem eu poder tocar em nada.
-     아멜리아: 최고들에게 배우셨군요. 글자는 Z예요. 그리고 누가 새벽 항구에서 제게 사십 초 동안 보여 준 공책 여섯 쪽에서 봤고, 아무것도 만질 수는 없었어요.
+040. AMÉLIA: Aviso, mas com regras novas: nada de telefone antigo e nada de chamada longa. Se alguém ligar do meu número velho, não sou eu.
+     아멜리아: 알릴게요, 새 규칙으로요. 옛 전화도, 긴 통화도 안 됩니다. 제 옛 번호로 전화가 오면 저 아닌 거예요.
 
-041. KAIO: Quarenta segundos para seis páginas. Então a senhora fotografou com o olho, e anotou de memória. Isso é raro. Muita gente esquece o que viu antes de chegar em casa.
-     카이우: 사십 초에 여섯 쪽이라, 눈으로 찍고 기억으로 적으셨군요. 드문 일입니다. 많은 사람이 집에 닿기 전에 본 것을 잊으니까요.
+041. KAIO: É exatamente o que a nossa gente quer combinar: número novo e canal novo. Hoje de manhã comprei um chip em dinheiro vivo no mercado, e a gente troca os números aqui, escritos à mão.
+     카이우: 우리 쪽도 딱 그걸 정하려던 참이에요. 새 번호와 새 채널요. 오늘 아침 시장에서 현금으로 유심을 샀고, 번호는 손으로 써서 여기서 교환하죠.
 
-042. AMÉLIA: Eu treino a memória desde os doze anos, com poemas da minha avó. Ela dizia que o que se aprende de cor é o que ninguém pode confiscar. Eu tenho a letra Z, as datas e uns nomes de empresas na ponta da língua.
-     아멜리아: 열두 살 때부터 할머니의 시로 기억을 훈련했어요. 외운 건 아무도 압수 못 한다고 하셨죠. 글자 Z, 날짜들, 몇몇 회사 이름은 입에서 바로 나와요.
+042. AMÉLIA: Combinado. Mas há mais uma coisa que lhe devo dizer, e não é bonita: o rapaz de camisa clara perguntou na recepção por um brasileiro que fala de barcos e de castanha de caju.
+     아멜리아: 좋아요. 그런데 드릴 말씀이 하나 더 있는데 좋은 소식은 아니에요. 밝은 셔츠 청년이 접수대에서 배와 캐슈넛 이야기를 하는 브라질 사람을 찾았어요.
 
-043. KAIO: Então a senhora e eu temos metades de uma mesma foto. A minha metade são as ordens e a ponte por Lisboa. A sua deve ser o fim da linha, em Maputo. Eu preciso saber onde o dinheiro pousa.
-     카이우: 그럼 당신과 저는 같은 사진의 반쪽씩을 갖고 있군요. 제 반쪽은 지시와 리스본을 거치는 다리이고, 당신 건 마푸투의 종착점일 겁니다. 돈이 어디에 내려앉는지 알아야 합니다.
+043. KAIO: Então ligaram a senhora a mim pela conversa que tivemos aqui, antes do jardim. A ponta de Lisboa e a de Maputo se encontram numa mesma pessoa, e eu devo ser essa pessoa.
+     카이우: 그럼 정원 이전에 우리가 여기서 나눈 대화로 아멜리아 씨와 저를 연결한 거군요. 리스본 쪽과 마푸투 쪽이 한 사람에게서 만나는데 그게 저인 모양입니다.
 
-044. AMÉLIA: Eu posso lhe mostrar, mas com uma condição: se o senhor for publicar ou entregar, o meu nome e o da minha fonte ficam fora. Proteger a fonte é o único voto que eu fiz na vida, além do de falar a verdade.
-     아멜리아: 보여 드릴 수 있지만 조건이 있어요. 공개하거나 넘길 때 제 이름과 제 취재원 이름은 빠져야 합니다. 취재원 보호는 제가 평생 한 서약이고, 진실을 말하겠다는 서약 말고는 그것뿐이에요.
+044. AMÉLIA: Pode ser. Por isso hoje não ficamos no mesmo lugar mais de uma hora. Almoçamos primeiro, e amanhã o senhor vai ao jornal pela porta dos fundos, onde eu mostro as páginas.
+     아멜리아: 그럴 수 있죠. 그래서 오늘은 한곳에 한 시간 넘게 머물지 않아요. 먼저 점심을 먹고, 내일 뒷문으로 신문사에 오세요. 거기서 페이지들을 보여 드리죠.
 
-045. KAIO: Aceito. E acrescento uma cláusula de mão dupla: se a senhora souber que alguém está me seguindo ou me vendendo, me avisa, sem rodeios, por qualquer canal.
-     카이우: 받아들입니다. 쌍방향 조항도 추가하죠. 누가 저를 따라다니거나 팔아넘기는 걸 아시면 돌려 말하지 말고 아무 채널로든 알려 주세요.
+045. KAIO: Combinado, hora marcada e rota combinada. Quando a senhora quiser, a gente almoça.
+     카이우: 알겠습니다, 시간도 동선도 정해졌네요. 원하실 때 점심 먹죠.
 
 ### 장면 4 — 해안 근처 식당, 같은 날 오후 한 시 (두 사람이 점심을 먹으며 음식과 종교 이야기를 나눈다. 일상 대화)
 046. AMÉLIA: Eu proponho uma trégua, senhor Ferraz. Chega de política por uma hora, que o estômago manda mais do que o ministro. Vamos comer matapa com camarão, que é o prato que eu levo todo estrangeiro para provar.

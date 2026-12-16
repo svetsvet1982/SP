@@ -105,14 +105,14 @@
      셀레스트: 그럼 비교해 보세요, 손님. 지면 아무것도 안 내셔도 돼요. 큰 소리로 "모잠비크 캐슈가 더 크다"고만 말하면 됩니다. 약속?
 
 ### 장면 3 — 바이샤의 서점 카페, 일요일 오전 10시 (아멜리아와의 첫 만남)
-027. AMÉLIA: O senhor é o brasileiro. Eu sou a Amélia. Não se levante, não me estenda a mão, e fale baixo. Quero que pareça que somos dois conhecidos a falar de livros, porque aqui as paredes, às vezes, têm ouvidos.
-     아멜리아: 브라질 분이시죠. 아멜리아예요. 일어나지 마시고 악수도 청하지 마시고 낮게 말하세요. 책 얘기를 나누는 지인 둘처럼 보이면 좋겠어요, 여기선 벽에 귀가 달린 경우가 있거든요.
+027. AMÉLIA: Então é o senhor, em carne e osso. Aquela chamada de vídeo de Lisboa mostrou-me um rosto cansado, e ao vivo é pior. Não se levante, não me estenda a mão, e fale baixo. Quero que pareça que somos dois conhecidos a falar de livros, porque aqui as paredes, às vezes, têm ouvidos.
+     아멜리아: 그러니까 실물이 이분이군요. 리스본에서 한 화상 통화에서는 피곤한 얼굴이더니 직접 보니 더하네요. 일어나지 말고 악수도 청하지 마세요, 낮게 말하시고요. 책 이야기를 하는 지인 두 사람처럼 보이길 바라요. 여기선 벽에도 귀가 있을 때가 있으니까요.
 
-028. KAIO: Bom dia, Amélia. Prazer. Eu sou o Kaio. Combinado, vou fingir que estou dizendo coisas inteligentes sobre literatura, o que, aliás, não é tão distante da minha realidade.
-     카이우: 안녕하세요, 아멜리아. 반갑습니다. 카이우예요. 알겠습니다, 문학에 대해 똑똑한 말을 하는 척할게요, 사실 제 현실과 그리 멀지도 않아요.
+028. KAIO: Bom dia, Amélia. Agora com som e sem atraso de conexão, prazer. Combinado, vou fingir que estou dizendo coisas inteligentes sobre literatura, o que, aliás, não é tão distante da minha realidade.
+     카이우: 안녕하세요, 아멜리아. 이번엔 소리도 끊김 없이 만나 반갑습니다. 알겠어요, 문학에 대해 똑똑한 말을 하는 척하죠. 사실 제 현실과 그리 멀지도 않아요.
 
-029. AMÉLIA: Gosto do seu humor, mas hoje não tenho paciência para ele. Antes de falarmos, preciso saber três coisas. Quem é o senhor, quem o enviou, e o que quer de mim. Em ordem, por favor, e sem poesia.
-     아멜리아: 유머는 마음에 들지만 오늘은 참을성이 없어요. 얘기하기 전에 세 가지를 알아야 해요. 누구신지, 누가 보냈는지, 저에게 뭘 원하시는지요. 순서대로, 시 같은 건 빼고요.
+029. AMÉLIA: Gosto do seu humor, mas hoje não tenho paciência para ele. Pelo ecrã qualquer um parece honesto, por isso quero ouvir de novo, olhando para si: quem é o senhor, quem o enviou, e o que quer de mim. Em ordem, por favor, e sem poesia.
+     아멜리아: 유머는 마음에 들지만 오늘은 참을성이 없어요. 화면으로는 누구나 정직해 보이니 눈을 보고 다시 듣고 싶어요. 당신은 누구고, 누가 보냈고, 저에게 뭘 원하죠? 순서대로, 시 같은 말은 빼고요.
 
 030. KAIO: Sou brasileiro, trabalho para o Estado brasileiro, numa função que acompanha o dinheiro que circula entre países de língua portuguesa. Fui enviado por uma equipe que investiga uma rede de lavagem de dinheiro entre Luanda, Lisboa e Maputo. E quero a sua ajuda pra entender a terceira ponta.
      카이우: 저는 브라질 사람이고 브라질 정부를 위해 일하며, 포르투갈어권 국가 간 오가는 돈을 추적하는 일을 합니다. 루안다, 리스본, 마푸투를 잇는 자금세탁 조직을 조사하는 팀이 저를 보냈어요. 세 번째 꼭짓점을 이해하도록 도와주시길 바랍니다.

@@ -203,8 +203,8 @@
 057. KAIO: Estou vendo, e a letra é miúda, com um sete cortado no meio, igual a um que eu conheço. Dois caracteres e um traço, depois quatro números. "JS menos zero quatro dois um".
      카이우: 보입니다, 글자가 작고 가운데를 가로지른 7이 제가 아는 것과 같아요. 문자 두 개와 줄표, 그다음 숫자 네 개. "JS 마이너스 0421"입니다.
 
-058. TERESA: Reconheceste o formato. Eu também, porque o relatório que a vossa chefia partilhou connosco usa o mesmo código para cada carga seguida. "JS" é de "Jardim do Sul", a vossa operação, e o número é a ordem da carga.
-     테레자: 형식을 알아봤군요. 저도 그랬어요, 귀 기관이 공유한 보고서가 추적 화물마다 같은 코드를 쓰니까요. "JS"는 귀 측 작전 "남쪽 정원"이고 숫자는 화물 순서예요.
+058. TERESA: Reconheceste o formato. Eu também, porque o relatório que a vossa chefia partilhou connosco usa o mesmo código para cada carga seguida. "JS" é de "Jardim do Sul", o nome que consta no vosso relatório e que já constava no meu dossiê, e o número é a ordem da carga.
+     테레자: 형식을 알아봤군요. 저도 그랬어요, 귀 기관이 공유한 보고서가 추적 화물마다 같은 코드를 쓰니까요. "JS"는 귀 측 보고서에도, 제 사건 서류에도 이미 있던 이름 "남쪽 정원"이고 숫자는 화물 순서예요.
 
 059. KAIO: E esse número, 0421, não é uma carga que a gente tenha apreendido. É uma carga que ainda estava sendo seguida, que o Wilmer carregou na quarta-feira passada, e que ninguém fora da operação poderia conhecer por esse número.
      카이우: 그리고 0421은 우리가 압수한 화물이 아니에요. 아직 추적 중이던, 윌메르가 지난 수요일 실은 화물이고 작전 밖 누구도 그 번호를 알 수 없었어요.

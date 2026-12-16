@@ -3,11 +3,11 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 마나우스 공항·호텔 카페·리우 네그루 강변 부두와 창고·강변 식당·검찰 사무실  · 시점/날짜: 11부 2막 중반, 우기 끝 무렵의 마나우스, 하루 동안(아침~밤)
 > - 등장인물: KAIO MENDONÇA, BIRA(이라세마의 손자·통역), DRA. MARLENE QUINTÃO(검사), TADEU BARROS(통화), DONA NEIDE(통화), 단역: SEU AMADEU(부두 창고 관리인), SILVANA(선적 대행사 직원)
-> - 난이도: B1~B2 · 첩보 기술: 커버스토리(cobertura) — 진짜와 가깝고, 단순하고, 확인 가능한 신분 이야기를 만들어 현장 질문을 견딘다 · 일상 대화 장면: 장면 2(어머니 전화: 축구·종교·음식), 장면 5(강변 점심: 음식·구어체 유머·사투리 놀림)
+> - 난이도: B1~B2 · 첩보 기술: 자금 추적 체크포인트(pontos de controle do dinheiro) — 창고·대행사·계량·은행 네 지점에서 날짜·금액·무게·지불자만 적어 서로 대조해 어긋남을 찾는 추적법 · 일상 대화 장면: 장면 2(어머니 전화: 축구·종교·음식), 장면 5(강변 점심: 음식·구어체 유머·사투리 놀림)
 > - 말투·방언 포인트: 카이우는 리우 억양(caraca, pô, tá ligado), 비라는 아마존 표현(égua, mano), 타데우는 페르남부쿠(oxente, visse?), 마나우스 창고 관리인은 느린 현지 말투(maninho, pois é).
 
 ## 핵심 표현
-- **cobertura** — (첩보) 커버, 위장 신분 이야기
+- **ponto de controle** — 체크포인트(돈·화물이 반드시 지나는 확인 지점)
 - **bater com** — 일치하다, 맞아떨어지다 (예: os números não batem)
 - **dar bola pra** — 신경 쓰다, 관심을 두다
 - **estar com a corda no pescoço** — 코너에 몰리다, 시간에 쫓기다
@@ -18,53 +18,53 @@
 - **ficar de olho** — 지켜보다, 주시하다
 - **dar pra** — ...할 수 있다 (구어, "dá pra conferir")
 - **cair a ficha** — 퍼뜩 깨닫다
+- **valor por tonelada** — 톤당 금액
 - **passar batido** — 눈에 띄지 않고 지나가다
 - **vai por mim** — 내 말 믿어
 - **pra lá de** — ...을 훨씬 넘는, 매우
 
 ## 대본
 
-### 장면 1 — 마나우스 아이도 공항 도착 홀, 이른 아침 (카이우와 비라가 커버스토리를 맞춘다)
+### 장면 1 — 마나우스 아이도 공항 도착 홀, 이른 아침 (카이우와 비라가 돈과 화물을 따라가는 네 체크포인트를 맞춘다)
 
-001. KAIO: Bira, antes de a gente sair daqui, eu quero repassar a nossa cobertura mais uma vez. Lá fora ninguém vai perguntar com educação, vão perguntar com curiosidade.
-     카이우: 비라, 우리가 여기서 나가기 전에 커버를 한 번 더 점검하고 싶어. 밖에서는 아무도 정중하게 묻지 않고, 호기심으로 물을 거야.
+001. KAIO: Bira, antes de a gente sair daqui, eu quero repassar o mapa de hoje. Lá fora a gente não vai atrás de gente, vai atrás de dinheiro e de peso, porque os dois mentem bem menos que as pessoas.
+     카이우: 비라, 여기서 나가기 전에 오늘의 지도를 다시 짚어 보고 싶어요. 밖에서 우린 사람을 쫓는 게 아니라 돈과 무게를 쫓을 거예요. 둘은 사람보다 훨씬 덜 거짓말하니까요.
 
-002. BIRA: Tá bom. Você é Caio Mendes, consultor de compras de uma rede de supermercados do Sudeste, e eu sou o seu guia e intérprete aqui na região.
-     비라: 좋아요. 당신은 카이우 멘데스, 남동부 슈퍼마켓 체인의 구매 컨설턴트이고, 저는 이 지역의 가이드 겸 통역사예요.
+002. BIRA: Tá bom. A doutora Marlene quer saber por onde passa o dinheiro de uma carga que sai daqui pra Roterdã. Você é Caio Mendes, comprador de uma rede de supermercados, e eu sou o seu guia. A história de ontem continua, mas o trabalho de hoje é outro.
+     비라: 좋아요. 마를레니 검사님은 여기서 로테르담으로 나가는 화물의 돈이 어디를 지나는지 알고 싶어 해요. 당신은 슈퍼마켓 체인 구매 담당 카이우 멘데스고 저는 가이드죠. 어제의 설정은 그대로고 오늘 일은 다르네요.
 
-003. KAIO: Isso. E o que a gente procura de verdade, em uma frase, sem enfeite?
-     카이우: 맞아. 그리고 우리가 진짜로 찾는 게 뭔지, 꾸밈없이 한 문장으로 말하면?
+003. KAIO: Isso. Chama-se rastreamento por pontos de controle, os checkpoints: quatro lugares por onde toda carga e todo pagamento têm que passar. O primeiro é o galpão, onde a gente vê o que entra, quanto pesa e como é guardado.
+     카이우: 맞아요. 체크포인트 추적이라고 해요. 모든 화물과 지불이 반드시 지나야 하는 네 곳이죠. 첫째는 창고예요. 뭐가 들어오고 무게가 얼마고 어떻게 보관되는지 봐요.
 
-004. BIRA: Tem mais uma coisa. Se alguém me perguntar de onde eu sou, eu falo a verdade: da região do Alto Rio, filho de gente que sempre viveu do rio. Isso eu não preciso decorar.
-     비라: 한 가지 더요. 누가 어디 출신이냐고 물으면 사실대로 말할게요. 알투 히우 지역, 평생 강으로 먹고산 사람들의 자식이라고요. 그건 외울 필요가 없죠.
+004. BIRA: O segundo é a agência de despacho, que registra o embarque e recebe a ordem de pagamento. O terceiro é a pesagem oficial do porto, e o quarto é o banco de onde o dinheiro sai. Quatro pontos, quatro papéis.
+     비라: 둘째는 선적 대행사로, 선적을 기록하고 지급 지시를 받아요. 셋째는 항구의 공식 계량이고, 넷째는 돈이 나오는 은행이에요. 네 지점, 네 서류죠.
 
-005. KAIO: Ótimo, é exatamente isso. Detalhe verdadeiro é o melhor tijolo pra construir uma história falsa, porque a sua voz não treme quando você fala dele.
-     카이우: 좋아, 바로 그거야. 진실한 디테일은 거짓 이야기를 짓는 최고의 벽돌이야. 그걸 말할 때는 목소리가 떨리지 않으니까.
+005. KAIO: Exato. Em cada ponto a gente anota só números: data, valor, peso, nome de quem paga. Depois compara um ponto com o outro. Quem mente costuma contar uma versão diferente em cada porta.
+     카이우: 정확해요. 각 지점에서는 숫자만 적어요. 날짜, 금액, 무게, 지불자 이름이요. 그리고 지점끼리 비교하죠. 거짓말하는 사람은 문마다 다른 버전을 말하곤 해요.
 
-006. BIRA: Pirarucu de manejo, com selo legal, em quantidade grande. É um negócio que existe, é legal e qualquer pessoa do porto conhece.
-     비라: 관리 어업으로 잡은, 합법 인증이 붙은 피라루쿠를 대량으로요. 실제로 있는 합법적인 거래라서 부두 사람이면 누구나 알아요.
+006. BIRA: Minha avó diria que quem conta o peixe e o dinheiro com a mesma régua nunca se engana. Só que ela falaria isso olhando pro rio, não pra um aeroporto.
+     비라: 할머니라면 물고기와 돈을 같은 자로 재는 사람은 절대 속지 않는다고 하실 거예요. 공항이 아니라 강을 보면서요.
 
-007. KAIO: Perfeito. A melhor cobertura é a que fica perto da verdade: eu realmente sei comprar, e você realmente sabe a língua daqui. Só a intenção é que muda.
-     카이우: 완벽해. 최고의 커버는 진실에 가까운 거야. 나는 정말 살 줄 알고, 너는 정말 이곳 말을 알지. 바뀌는 건 의도뿐이야.
+007. KAIO: Ela é sábia. Segunda regra: ninguém pergunta "isso é lavagem de dinheiro?". A gente pergunta "quanto, quando, quem pagou e quem recebeu". Pergunta chata ninguém estranha, e pergunta chata rende resposta.
+     카이우: 현명하세요. 둘째 규칙은 아무도 "이거 돈세탁이에요?"라고 묻지 않는 거예요. "얼마, 언제, 누가 냈고 누가 받았나"를 묻죠. 지루한 질문은 아무도 이상해하지 않고, 지루한 질문이 대답을 끌어내요.
 
-008. BIRA: Minha avó diria que mentira boa é aquela que quase não é mentira. Só que ela falaria isso olhando pro rio, não pra um aeroporto.
-     비라: 우리 할머니라면 좋은 거짓말은 거의 거짓말이 아닌 거라고 하실 거예요. 다만 공항이 아니라 강을 보면서 말씀하시겠죠.
+008. BIRA: E se um número não bater, a gente reclama na hora? Eu não quero ficar parado, com cara de quem encontrou ouro e esqueceu de avisar.
+     비라: 숫자가 안 맞으면 그 자리에서 따지나요? 금을 찾고도 알리는 걸 깜빡한 표정으로 서 있고 싶진 않아요.
 
-009. KAIO: Ela é uma mulher sábia. Agora, regra número um: ninguém inventa detalhe demais. Quanto mais detalhe, mais coisa pra esquecer e mais ponta solta pra alguém puxar.
-     카이우: 지혜로운 분이지. 자, 첫째 규칙: 세부사항을 너무 지어내지 마. 디테일이 많을수록 잊을 게 늘고, 누가 잡아당길 끈도 늘어나니까.
+009. KAIO: Não. Quando um número não bate, a gente fica quieto e anota. Diferença é pista, e quem avisa que viu a diferença vira alvo. A reclamação vem depois, pela doutora, com papel e juiz.
+     카이우: 아니요. 숫자가 안 맞으면 조용히 적어 둬요. 차이는 단서고, 차이를 봤다고 알리는 사람은 표적이 돼요. 항의는 나중에 검사님이 서류와 판사를 통해 하죠.
 
-010. BIRA: E se alguém perguntar o nome da rede de supermercados? Eu não quero ficar parado, com cara de quem esqueceu a própria mãe.
-     비라: 누가 슈퍼마켓 체인 이름을 물으면요? 제 어머니 이름이라도 잊은 사람처럼 멍하니 서 있고 싶지 않아요.
+010. BIRA: E o que eu faço com um número que eu não entendo, tipo código de banco, que parece sopa de letrinhas?
+     비라: 이해 못 하는 숫자, 예를 들어 글자 수프처럼 보이는 은행 코드는 어떻게 하죠?
 
-011. KAIO: Aí a gente tem uma resposta pronta e curta: "Rede Ponte Alta, mas a decisão final é da diretoria em São Paulo." Existe de verdade no papel, e a Helena já deixou um site e um telefone ativos.
-     카이우: 그럴 땐 짧은 답이 준비돼 있어. "폰치 아우타 체인인데, 최종 결정은 상파울루 이사회가 해요." 서류상으론 실존하고, 엘레나가 사이트와 전화번호도 열어 놨어.
+011. KAIO: Anota exatamente como está escrito, com os zeros e as letras. Quem copia um código errado acabou de apagar a pista. O Tadeu decifra depois, e a gente cruza com o resto.
+     카이우: 쓰인 그대로 0과 글자까지 정확히 적어요. 코드를 틀리게 베끼면 단서를 지워 버린 거예요. 타데우가 나중에 풀고 나머지와 대조해요.
 
-012. BIRA: Entendi. Então a regra é: pouca história, fácil de repetir e fácil de conferir. Se eu estiver nervoso, eu respiro e falo o básico.
-     비라: 알겠어요. 그러니까 규칙은 이야기는 적게, 반복하기 쉽게, 확인하기 쉽게. 긴장되면 숨을 쉬고 기본만 말하는 거죠.
+012. BIRA: Entendi: pouca pergunta, muito número e nenhuma opinião no papel. Se eu ficar nervoso, eu respiro e olho a data.
+     비라: 알겠어요. 질문은 적게, 숫자는 많이, 종이에는 의견 없이요. 긴장하면 숨을 쉬고 날짜를 보고요.
 
 013. KAIO: Exatamente. E se der branco, a resposta universal é: "Isso eu prefiro confirmar com o escritório." Ninguém desconfia de quem quer confirmar antes de fechar negócio.
-     카이우: 정확해. 그리고 머리가 하얘지면 만능 답변은 이거야. "그건 사무실에 확인하고 말씀드릴게요." 계약 전에 확인하겠다는 사람을 의심하는 이는 없거든.
-
+     카이우: 맞아요. 그리고 머리가 하얘지면 만능 답변은 "그건 사무실에 확인해 보겠습니다"예요. 계약 전에 확인하겠다는 사람을 의심하는 사람은 없어요.
 
 ### 장면 2 — 호텔 앞 택시 승차장, 이른 아침 (네이지 부인의 안부 전화)
 
@@ -243,50 +243,49 @@
      카이우: 하하하, 밥 먹었냐고 묻는 국가 부서군. 그리고 내 말 믿어, 그분들은 웬만한 비밀 정보기관보다 조사 능력이 뛰어나.
 
 
-### 장면 6 — 선적 대행사 사무실, 오후 (커버가 흔들리는 순간)
+### 장면 6 — 선적 대행사 사무실, 오후 (세 번째 체크포인트: 지급 기록과 화주 재단)
 
-069. SILVANA: Seu Caio, o senhor falou que o supermercado é a Ponte Alta, certo? Eu tentei ligar pro número do site e ninguém atendeu. Deve ser horário de almoço em São Paulo, imagino.
-     시우바나: 카이우 씨, 슈퍼마켓이 폰치 아우타라고 하셨죠? 사이트에 있는 번호로 걸어 봤는데 아무도 안 받더군요. 상파울루가 점심시간이겠죠.
+069. SILVANA: Seu Caio, o senhor disse que quer conferir os embarques pra Roterdã. Eu posso mostrar a lista dos últimos três meses, mas é só pra ler, tá? Não pode levar nem fotografar, que o meu chefe é rigoroso com isso.
+     시우바나: 카이우 씨, 로테르담행 선적을 확인하고 싶다고 하셨죠. 최근 석 달 목록을 보여 드릴 수 있지만 읽기만 하세요, 아시겠죠? 가져가거나 촬영하면 안 돼요, 사장님이 그 문제엔 엄격하세요.
 
-070. KAIO: É possível, dona Silvana. Eles têm um call center terceirizado que fecha das doze às catorze, e eu mesmo já me irritei com isso, mas é por isso que eu tô aqui pessoalmente.
-     카이우: 그럴 수 있어요, 시우바나 씨. 12시부터 14시까지 닫는 외주 콜센터가 있는데, 저도 짜증 난 적이 있죠. 그래서 제가 직접 여기 온 거고요.
+070. KAIO: Sem problema, dona Silvana. Eu só quero entender o fluxo: data do embarque, data do pagamento e valor por contêiner. É o que a minha diretoria cobra de qualquer terminal, e eu prefiro chegar com número do que com opinião.
+     카이우: 문제없어요, 시우바나 씨. 흐름만 이해하고 싶어요. 선적일, 지급일, 컨테이너당 금액이요. 우리 이사진이 모든 터미널에 요구하는 거고 저는 의견보다 숫자를 들고 가는 게 낫거든요.
 
-071. SILVANA: Entendo. E uma pergunta curiosa: o senhor falou "pirarucu de manejo", mas o senhor sabe me dizer qual é o período de defeso, em que não se pode pescar?
-     시우바나: 이해합니다. 그리고 궁금한 질문이 하나 있는데, "관리 어업 피라루쿠"라고 하셨잖아요. 잡으면 안 되는 금어기가 언제인지 말씀해 주실 수 있나요?
+071. SILVANA: Pois olhe, aqui está: embarque, ordem de pagamento, valor. Eu digito o que me mandam, e a ordem chega sempre antes do contêiner, nunca depois. Em doze anos eu nunca vi isso acontecer com outro cliente.
+     시우바나: 보세요, 여기 있어요. 선적, 지급 지시, 금액이요. 저는 시키는 대로 입력하는데 지급 지시는 항상 컨테이너보다 먼저 와요, 절대 나중이 아니에요. 12년 동안 다른 고객은 그런 적이 없어요.
 
-072. KAIO: De cara, dezembro a maio, né? A pesca do manejo só é aberta em alguns meses do ano e com cota por comunidade. É por isso que eu preciso de nota fiscal de origem em tudo.
-     카이우: 단번에 말하자면 12월부터 5월까지죠? 관리 어업은 연중 몇 달만 열리고 공동체별 할당량이 있어요. 그래서 모든 물량에 원산지 세금계산서가 필요한 거고요.
+072. KAIO: Antes? Quantos dias antes, em média? Eu pergunto porque pagamento adiantado é bom pro terminal, mas pra quem compra é sinal de que o exportador tem pressa de se livrar do dinheiro.
+     카이우: 먼저요? 평균 며칠 전이죠? 선불은 터미널에는 좋지만 구매자에게는 수출업자가 돈을 서둘러 처분하려 한다는 신호라서 묻는 거예요.
 
-073. SILVANA: Muito bem, o senhor sabe do assunto. Eu pergunto porque já veio gente aqui fingindo que entendia e não entendia nada. Esses a gente percebe de longe, sabe?
-     시우바나: 좋아요, 이 분야를 아시네요. 아는 척하면서 하나도 모르는 사람들이 전에 여기 온 적이 있어서 묻는 거예요. 그런 사람들은 멀리서도 알아보거든요.
+073. SILVANA: Uns quinze dias, sempre por transferência internacional, e sempre o mesmo valor por tonelada. Eu nunca vi cliente com valor tão redondo, nem na época em que o pescado subiu de preço.
+     시우바나: 보름쯤이에요, 항상 국제 송금이고 톤당 금액도 늘 똑같아요. 생선값이 올랐을 때도 그렇게 딱 떨어지는 금액을 내는 고객은 본 적이 없어요.
 
-074. KAIO: Pelo que eu vi, a documentação tá em ordem. Pra um comprador, esse é o melhor cenário: eu não consigo pedir mais do que isso, nem que eu quisesse inventar problema.
-     카이우: 제가 본 바로는 서류가 정리돼 있네요. 구매자 입장에선 최고의 시나리오예요. 문제를 일부러 만들려 해도 더 요구할 게 없습니다.
+074. BIRA: Valor por tonelada sempre igual? O peixe sobe e desce de preço, dona Silvana, até na feira da esquina de casa. Isso é estranho, não é?
+     비라: 톤당 금액이 항상 같다고요? 생선값은 오르내리잖아요, 시우바나 씨, 집 앞 시장에서도요. 이상하지 않나요?
 
-075. BIRA: A gente fez o dever de casa, dona Silvana. O supermercado tem meta de rastreabilidade, e se um lote vier sem origem clara, o comprador perde o emprego.
-     비라: 저희는 준비를 해 왔어요, 시우바나 씨. 슈퍼마켓엔 추적성 목표가 있어서, 원산지가 불분명한 물량이 오면 구매 담당자가 일자리를 잃어요.
+075. SILVANA: Pois é, mas esse cliente não negocia. Paga o mesmo valor, no mesmo dia da semana, e nunca pede desconto. Pra mim, que só digito, é um sonho. Pra quem entende de mercado, talvez seja um pesadelo.
+     시우바나: 그러게요, 하지만 이 고객은 협상을 안 해요. 같은 금액을 같은 요일에 내고 할인도 절대 요구하지 않아요. 입력만 하는 저한테는 꿈이죠. 시장을 아는 사람한텐 악몽일 수도 있고요.
 
-076. SILVANA: Ah, entendi, é pressão de cima. Então vou ser prática: tenho aqui a lista dos embarques dos últimos três meses para Roterdã. O senhor pode ver, mas não pode levar nem fotografar.
-     시우바나: 아, 알겠어요, 위쪽의 압박이군요. 그럼 실용적으로 갑시다. 지난 석 달간 로테르담행 선적 목록이 여기 있어요. 보실 수는 있지만 가져가거나 촬영할 순 없어요.
+076. KAIO: Eu posso anotar o número de dois ou três contêineres de exemplo, e quem aparece como pagador, só pra mostrar à diretoria como o fluxo é organizado? Só números, nada de fotografia.
+     카이우: 이사진에게 흐름이 얼마나 체계적인지 보여 주려고 컨테이너 두세 개의 번호와 지불자로 나온 이름을 적어도 될까요? 숫자만이고 사진은 안 찍어요.
 
-077. KAIO: Sem problema, eu só quero confirmar os prazos. Posso anotar o número de dois ou três contêineres de exemplo, só pra mostrar à diretoria como o fluxo é organizado?
-     카이우: 문제없습니다, 저는 기한만 확인하고 싶어요. 이사회에 흐름이 얼마나 체계적인지 보여 주려고 컨테이너 번호 두세 개만 예시로 적어도 될까요?
+077. SILVANA: Pode, mas rápido, que meu chefe chega em dez minutos. Olha, esse aqui sai amanhã de madrugada, e esse outro também, com o mesmo exportador, que é a Fundação Rio Claro.
+     시우바나: 되지만 빨리요, 사장님이 10분 뒤에 오세요. 보세요, 이건 내일 새벽에 나가고 이것도 같은 수출업자예요. 히우 클라루 재단이에요.
 
-078. SILVANA: Pode, mas rápido, que meu chefe chega em dez minutos. Olha, esse aqui sai amanhã de madrugada, e esse outro também, com o mesmo exportador, que é a Fundação Rio Claro.
-     시우바나: 네, 하지만 빨리요. 상사가 십 분 후에 오거든요. 보세요, 이건 내일 새벽에 나가고, 이것도 같은 수출업자인 히우 클라루 재단 거예요.
+078. KAIO: Fundação Rio Claro. E o banco que paga, aparece aqui? Eu anoto o código exatamente como está escrito, com as letras e os zeros, porque o meu colega do financeiro é do tipo que confere vírgula.
+     카이우: 히우 클라루 재단이군요. 그럼 돈을 내는 은행도 여기 나오나요? 재무팀 동료가 쉼표까지 확인하는 사람이라 글자와 0까지 쓰인 그대로 적을게요.
 
-079. KAIO: Dona Silvana, esse exportador paga adiantado ou depois do embarque? Eu pergunto porque a minha diretoria quer entender o risco de cada fornecedor no porto.
-     카이우: 시우바나 씨, 이 수출업자는 선불인가요, 선적 후 지불인가요? 저희 이사회가 항구의 각 공급자 위험을 파악하고 싶어 해서요.
+079. SILVANA: Aparece só o código do banco pagador, com um prefixo estrangeiro. Eu nem sei de que país é, o sistema só aceita e eu só digito. Mas se o senhor fechar contrato com a gente, eu mando a lista completa por escrito.
+     시우바나: 지불 은행 코드만 나오고 외국 접두어가 붙어 있어요. 어느 나라인지도 몰라요, 시스템이 받아 주면 저는 입력할 뿐이에요. 하지만 저희와 계약하시면 전체 목록을 서면으로 보내 드릴게요.
 
-080. SILVANA: Adiantado, sempre, por transferência internacional. A gente nunca viu um atraso, e olha que eu trabalho aqui há doze anos. Esse é o tipo de cliente que todo despachante sonha ter.
-     시우바나: 항상 선불이고 국제 송금으로 와요. 지연된 걸 본 적이 없어요, 저는 여기서 12년째 일하는데도요. 모든 통관사가 꿈꾸는 고객이죠.
+080. BIRA: Fundação? Eu pensei que exportador de peixe fosse empresa, não fundação. Isso é comum por aqui, dona Silvana?
+     비라: 재단이요? 생선 수출업자는 회사지 재단은 아닌 줄 알았어요. 여기선 흔한 일인가요, 시우바나 씨?
 
-081. BIRA: Fundação? Eu pensei que exportador de peixe fosse empresa, não fundação. Isso é comum por aqui, dona Silvana?
-     비라: 재단이요? 생선 수출업자는 기업인 줄 알았는데요. 여기선 흔한 일인가요, 시우바나 씨?
+081. SILVANA: Não é comum, não, mas o pagamento sempre chega em dia, então ninguém dá bola pra isso. Eu só digito o que me mandam, é assim que a gente sobrevive.
+     시우바나: 흔하진 않지만 지급은 항상 제때 와서 아무도 신경 안 써요. 저는 시키는 대로만 입력해요, 그렇게 살아남는 거죠.
 
-082. SILVANA: Não é comum, não, mas o pagamento sempre chega em dia, então ninguém dá bola pra isso. Eu só digito o que me mandam, é assim que a gente sobrevive.
-     시우바나: 흔하진 않지만 대금이 항상 제때 들어와서 아무도 신경 쓰지 않아요. 저는 시키는 대로 입력만 해요. 그렇게 살아남는 거죠.
-
+082. KAIO: Entendi, dona Silvana, muito obrigado. Eu levo essa visão geral pra diretoria, e o meu escritório volta a falar com a senhora sobre o contrato. A senhora ajudou mais do que imagina.
+     카이우: 알겠습니다, 시우바나 씨, 정말 감사해요. 이 개요를 이사진에게 전하고 계약 건으로 저희 사무실이 다시 연락드릴게요. 생각하신 것보다 훨씬 큰 도움이 됐어요.
 
 ### 장면 7 — 부두 바깥 공원 벤치, 늦은 오후 (타데우의 확인 전화)
 

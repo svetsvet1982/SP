@@ -2,7 +2,7 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 런던(히스로 공항, 지하철, 소호의 카페, 템스강 남안 산책로, 워털루 역, 사우스워크의 펍, 호텔 방)  · 시점/날짜: 9부 2막 중반, 8화 이틀 뒤 목요일부터 토요일까지, 가을 안개 낀 런던
 > - 등장인물: KAIO, JÚLIA, MAGGIE(런던 연락관, 영어 사용·포르투갈어 서툼), WELLINGTON(런던 거주 브라질 바텐더), TADEU(보안 화상 통화), NEIDE(전화), HELENA(문자·통화)
-> - 난이도: B1~B2 · 첩보 기술: 브러시 패스(passe de relance) — 걸으며 스치는 순간 물건을 주고받아 대화 없이 접촉을 끝내는 기법, 그 전에 하는 감시탐지 경로(rota de detecção de vigilância) · 일상 대화 장면: 2번(네이지와의 전화, 종교 일화/존중하는 톤), 6번(펍에서 축구 중계 논쟁/유머)
+> - 난이도: B1~B2 · 첩보 기술: 브러시 패스(passe de relance) — 걸으며 스치는 순간 물건을 주고받아 대화 없이 접촉을 끝내는 기법, 지점 답사·신호·취소 기준까지 포함 · 일상 대화 장면: 2번(네이지와의 전화, 종교 일화/존중하는 톤), 6번(펍에서 축구 중계 논쟁/유머)
 > - 말투·방언 포인트: 매기는 영국식 영어와 서투른 포르투갈어(전치사와 성 일치 실수, 대사는 읽기 쉽게 단순화)를 섞음. 영어 대사는 [em inglês]로 표기. 웰링톤은 리우 출신 바텐더의 구어체. 카이우=카리오카, 타데우=페르남부쿠.
 
 ## 핵심 표현
@@ -21,6 +21,8 @@
 - **bora** — 가자 (vamos의 구어체)
 - **né** — 그렇지? (não é의 축약)
 - **fazer média** — 비위를 맞추다, 점수를 따려고 하다
+- **passe de relance** — 브러시 패스, 스치며 물건을 넘기는 기법
+- **escrever na testa** — 잊지 않게 새겨 두다
 
 ## 대본
 
@@ -124,60 +126,60 @@
 032. NEIDE: Rezo, rezo, sempre. Vai com Deus, vai com os santos, e vai com o seu pai, que lá de cima vai te guiar. Eu te amo, meu filho, e come direito.
      네이지: 기도하지, 항상. 하느님과 함께, 성인들과 함께, 하늘에서 인도할 네 아버지와 함께 가라. 사랑한다, 아들, 제대로 먹고.
 
-### 장면 3 — Ruas de Londres, Paddington até Soho — noite (감시탐지 경로를 걷는다)
+### 장면 3 — Ruas de Londres, Paddington até Soho — noite (브러시 패스를 할 지점을 미리 답사한다)
 
-033. KAIO: Júlia, agora vem a parte que parece passeio mas não é. A gente vai fazer uma rota de detecção de vigilância, que serve pra descobrir se alguém está seguindo a gente.
-     카이우: 줄리아, 이제 산책 같지만 아닌 부분이야. 감시탐지 경로를 걸을 거고, 누가 우리를 따라오는지 알아내기 위한 거야.
+033. KAIO: Júlia, agora vem a parte que parece passeio mas não é. A gente vai escolher o lugar do passe de relance de amanhã, e um bom ponto se escolhe a pé, de noite, com o mesmo fluxo de gente que vai existir no horário real.
+     카이우: 줄리아, 이제부터는 산책 같지만 산책이 아니에요. 내일 브러시 패스 할 장소를 고를 건데, 좋은 지점은 실제 시간대와 같은 인파 속에서 밤에 걸어 보며 골라요.
 
-034. JÚLIA: Como é que isso funciona na prática? Eu li no manual, mas ouvir de quem faz é outra coisa, e eu não quero pisar na bola no meu primeiro trabalho no exterior.
-     줄리아: 실제로 어떻게 하는 거예요? 매뉴얼은 읽었지만 하는 사람에게 듣는 건 달라요, 첫 해외 임무에서 실수하고 싶지 않아요.
+034. JÚLIA: Eu li no manual que o ponto precisa ser movimentado, mas movimentado demais atrapalha, né? Eu fico em dúvida onde fica o meio-termo, porque Londres inteira me parece movimentada.
+     줄리아: 매뉴얼에서 지점은 붐벼야 한다고 읽었는데, 너무 붐비면 방해가 되잖아요? 중간이 어디인지 모르겠어요, 런던 전체가 붐벼 보여서요.
 
-035. KAIO: A ideia é fazer o caminho ter pontos onde uma pessoa que nos segue tem que escolher: ou se denunciar, ou nos perder. Por exemplo, entrar numa loja com duas portas.
-     카이우: 아이디어는 우리를 따라오는 사람이 선택해야 하는 지점을 경로에 두는 거야. 정체를 드러내거나 우리를 놓치거나. 예를 들어 문이 두 개인 가게에 들어가는 거.
+035. KAIO: O meio-termo é o lugar onde duas pessoas podem se cruzar a menos de um palmo sem ninguém estranhar. Ponte de pedestres, escada de estação, corredor de livraria. Se der para esbarrar sem pedir desculpa, é bom; se tiver que pedir três vezes, é ruim.
+     카이우: 중간이란 두 사람이 한 뼘 안에서 스쳐도 아무도 이상하게 보지 않는 곳이에요. 보행자 다리, 역 계단, 서점 통로요. 사과하지 않고 부딪칠 수 있으면 좋고, 세 번 사과해야 하면 나빠요.
 
-036. JÚLIA: E a gente sai pela outra porta e olha quem entra depois. Entendi. Mas eu preciso lembrar da cara de gente que eu nunca vi antes, né?
-     줄리아: 그리고 다른 문으로 나와서 뒤따라 들어오는 사람을 보는 거죠. 이해했어요. 근데 처음 보는 사람 얼굴을 기억해야 하죠, 맞죠?
+036. JÚLIA: E câmeras? Eu vi pelo menos quatro só nessa rua. Se o passe for filmado, a gente não queima o contato inteiro, mesmo sem ninguém ver o conteúdo?
+     줄리아: 카메라는요? 이 거리에만 적어도 네 대는 봤어요. 패스가 촬영되면 내용은 아무도 못 봐도 접촉이 통째로 노출되는 거 아닌가요?
 
-037. KAIO: Não só da cara. Da roupa que muda, da mochila, do jeito de andar. Quem segue o dia inteiro tira o casaco, troca o chapéu, mas o andar não se troca.
-     카이우: 얼굴만이 아니라 바뀌는 옷, 가방, 걸음걸이도. 하루 종일 따라오는 사람은 코트를 벗고 모자를 바꾸지만 걸음걸이는 못 바꿔.
+037. KAIO: Por isso o ponto é escolhido pelo ângulo, não pela ausência. A câmera sempre existe, o que a gente evita é o plano em que a mão da troca aparece. Debaixo de um toldo, atrás de uma pessoa alta, na sombra de um ônibus parado, a mão some.
+     카이우: 그래서 지점은 카메라가 없는 곳이 아니라 각도로 고르는 거예요. 카메라는 늘 있고, 우리가 피하는 건 교환하는 손이 보이는 화면이에요. 차양 아래, 키 큰 사람 뒤, 정차한 버스 그림자 속에서는 손이 사라지죠.
 
 038. JÚLIA: Aquele homem de casaco cinza, na esquina da farmácia, eu já vi ele na estação de Paddington. Será que é coincidência ou ele está atrás da gente?
-     줄리아: 약국 모퉁이의 회색 코트 남자, 패딩턴 역에서 본 사람이에요. 우연일까요, 아니면 우리를 따라오는 걸까요?
+     줄리아: 약국 모퉁이에 있는 회색 코트 남자요, 패딩턴 역에서 본 사람이에요. 우연일까요, 아니면 우리를 따라오는 걸까요?
 
-039. KAIO: Boa observação. Não vira a cabeça, olha pelo reflexo da vitrine, e conta devagar: se ele aparecer três vezes em três lugares diferentes, deixa de ser coincidência.
-     카이우: 좋은 관찰이야. 고개 돌리지 말고 진열창 반사로 보고 천천히 세어. 세 번, 세 곳에서 나타나면 우연이 아니야.
+039. KAIO: Boa observação. Não vira a cabeça, usa o reflexo da vitrine, e anota: roupa, mochila, jeito de andar. Ele aparecer duas vezes ainda é coincidência. Hoje a gente só escolhe o ponto, e anotar a cara dele é o suficiente.
+     카이우: 좋은 관찰이에요. 고개 돌리지 말고 진열창 반사를 써서 옷, 가방, 걸음걸이를 적어 두세요. 두 번 나타난 건 아직 우연이에요. 오늘은 지점만 고르니까 얼굴만 적어 두면 충분해요.
 
-040. JÚLIA: Entramos agora na livraria de dois andares. Eu pego um livro de poesia pra disfarçar, e o senhor fica ali na escada, olhando pra rua, né?
-     줄리아: 이제 이층 서점에 들어가요. 저는 위장으로 시집을 집고 선배는 계단에서 거리를 보시는 거죠?
+040. JÚLIA: Entendido. Eu anoto o casaco e o andar de pato, que ele tem um pouquinho. Agora a pergunta que me deixa ansiosa: e o horário? O passe tem que acontecer em um minuto exato, ou dá para ter margem?
+     줄리아: 알겠어요. 코트랑 약간 오리 같은 걸음걸이를 적어 둘게요. 이제 불안한 질문인데, 시간은요? 패스는 정확히 한 분에 일어나야 하나요, 아니면 여유가 있나요?
 
-041. KAIO: Isso. E eu vou comprar uma bobagem no caixa, como um marcador de página, pra ter um motivo pra demorar. Quem tem motivo não parece estar fugindo.
-     카이우: 맞아. 난 계산대에서 책갈피 같은 잡동사니를 사서 시간을 끌 이유를 만들 거야. 이유가 있는 사람은 도망치는 것처럼 안 보여.
+041. KAIO: Tem janela, e a janela é de uns noventa segundos. A gente chega no ponto com a Maggie vindo no sentido contrário, e o que marca o instante é o sinal combinado: ela troca o jornal de braço. Eu só passo quando vejo o jornal mudar de lado.
+     카이우: 창이 있는데 90초쯤이에요. 매기가 반대 방향으로 오는 지점에 우리가 도착하고, 순간을 알리는 건 약속한 신호예요. 그녀가 신문을 다른 팔로 옮겨요. 신문이 쪽을 바꾸는 걸 봐야만 지나가요.
 
-042. JÚLIA: O homem de casaco cinza entrou na loja, mas passou direto pela seção de culinária e foi pro café do fundo. Ele nem olhou pra gente, né?
-     줄리아: 회색 코트 남자가 가게에 들어왔지만 요리 코너를 지나 안쪽 카페로 갔어요. 우리를 쳐다보지도 않았죠?
+042. JÚLIA: E se o jornal não mudar de lado? Se ela chegar e continuar com o jornal no mesmo braço?
+     줄리아: 신문이 쪽을 안 바꾸면요? 그녀가 와서 같은 팔에 신문을 든 채 계속 가면요?
 
-043. KAIO: Nem olhou, e isso pode significar duas coisas: ele é só um cara querendo um café, ou ele é bom demais. A gente vai continuar, mas sem concluir nada ainda.
-     카이우: 쳐다보지도 않았고 그건 두 가지일 수 있어. 커피 마시려는 평범한 남자거나, 너무 잘하는 사람이거나. 계속 가되 아직 결론은 내리지 말자.
+043. KAIO: Aí é um passe cancelado, e cancelar é uma resposta perfeitamente boa. Eu passo reto, tomo um chá, e a gente tenta de novo em outro horário. Brush pass bom é o que acontece sem nenhuma pressão, e o ruim é o que se força.
+     카이우: 그럼 취소된 패스고, 취소는 아주 좋은 대답이에요. 그냥 지나가 차를 마시고 다른 시간에 다시 시도해요. 좋은 브러시 패스는 압박 없이 일어나는 것이고, 나쁜 건 억지로 하는 거예요.
 
-044. JÚLIA: Agora a gente vai pelo metrô, né? Linha Bakerloo até Piccadilly, e depois a pé até o Soho. Eu decorei o mapa, mas o sotaque dos anúncios me confunde.
-     줄리아: 이제 지하철로 가죠? 베이커루 선으로 피카딜리까지 가고 소호까지 걸어서요. 지도는 외웠지만 안내 방송 억양이 헷갈려요.
+044. JÚLIA: Faz sentido. E qual é o lugar que o senhor está pensando? Eu prefiro saber agora, para treinar o olho e não descobrir tudo amanhã de manhã, com o coração na boca.
+     줄리아: 이해돼요. 그럼 어떤 장소를 생각하세요? 내일 아침 가슴이 두근거릴 때 알게 되기보다 지금 알아서 눈을 훈련하고 싶어요.
 
-045. KAIO: Os anúncios confundem todo mundo, até os ingleses, tenho certeza. O truque no metrô é entrar no vagão e, no último segundo antes de fechar a porta, descer de novo.
-     카이우: 안내 방송은 영국인들도 헷갈릴 거야. 지하철의 요령은 칸에 탔다가 문이 닫히기 직전 마지막 순간에 다시 내리는 거야.
+045. KAIO: A passarela da margem sul, perto da ponte do Millennium. Tem fluxo de turistas ao meio-dia, uma coluna de pedra que tampa a visão das câmeras, e dois caminhos de saída: um para a catedral e outro para o metrô de Waterloo.
+     카이우: 남안의 보행로, 밀레니엄 다리 근처예요. 정오에 관광객 흐름이 있고, 카메라 시야를 가리는 돌기둥이 있고, 성당 쪽과 워털루 지하철 쪽 두 개의 탈출로가 있어요.
 
-046. JÚLIA: E se alguém desce atrás da gente, a gente sabe. Mas que loucura, eu nunca imaginei que andar de metrô podia ser tão cheio de teatro.
-     줄리아: 누가 우리 뒤에 내리면 알게 되죠. 그런데 이게 뭐예요, 지하철 타는 게 이렇게 연극 같을 줄은 몰랐어요.
+046. JÚLIA: Eu acho que dá para passar uma coisa ali sem ninguém perceber. Mas, Kaio, e a chuva? Se chover, todo mundo abre guarda-chuva, e a mão some melhor ainda, ou o guarda-chuva atrapalha a troca?
+     줄리아: 거기서는 아무도 모르게 뭔가 넘길 수 있을 것 같아요. 그런데 카이우 선배, 비가 오면요? 다들 우산을 펴서 손이 더 잘 가려질까요, 아니면 우산이 교환을 방해할까요?
 
-047. KAIO: Tudo é teatro, Júlia, só que com plateia que não paga ingresso. E a regra é: se aparecer o mesmo rosto duas vezes depois do metrô, a gente cancela o encontro.
-     카이우: 모든 게 연극이야, 줄리아, 다만 입장료 안 내는 관객이 있을 뿐. 규칙은 지하철 뒤에도 같은 얼굴이 두 번 나타나면 만남을 취소하는 거야.
+047. KAIO: Nos dois sentidos. Guarda-chuva esconde a mão, mas também prende o braço. Por isso eu treino com o jornal dobrado e o guarda-chuva na outra mão, até a minha mão parar de pensar. Quando a mão pensa, ela hesita, e hesitar é o que denuncia.
+     카이우: 양쪽 다예요. 우산은 손을 가리지만 팔도 묶어요. 그래서 한 손엔 접은 신문, 다른 손엔 우산을 들고 제 손이 생각을 멈출 때까지 연습해요. 손이 생각하면 주저하고, 주저가 들키는 지점이에요.
 
-048. JÚLIA: Desceu um moço de capuz mas foi pra outra saída. A plataforma está limpa, eu acho. O senhor concorda, ou eu estou cedo demais pra relaxar?
-     줄리아: 후드 입은 청년이 내렸는데 다른 출구로 갔어요. 승강장은 깨끗한 것 같아요. 동의하세요, 아니면 긴장 풀기엔 너무 이른가요?
+048. JÚLIA: A mão pensar é uma ótima frase para eu escrever na testa. Vou treinar com um jornal velho no quarto do hotel, e se a camareira aparecer eu digo que estou ensaiando uma peça de teatro.
+     줄리아: 손이 생각한다는 건 이마에 적어 둘 만한 문장이네요. 호텔 방에서 헌 신문으로 연습하고 청소하는 분이 오면 연극 연습 중이라고 할게요.
 
-049. KAIO: Ainda é cedo. A gente só relaxa depois que passa pela porta do lugar combinado e confirma que ninguém entrou atrás. Até lá, cabeça fria e passo normal.
-     카이우: 아직 일러. 약속한 장소의 문을 통과하고 뒤에 아무도 안 들어온 걸 확인한 뒤에야 긴장을 풀어. 그때까지는 차가운 머리와 평범한 걸음이야.
+049. KAIO: Boa desculpa. Agora o último cuidado do reconhecimento: a gente sai por onde vai sair amanhã. Vamos caminhar até a passarela inteira, contar os passos entre a coluna e a escada, e só então voltar para o hotel. O corpo precisa saber o caminho antes da cabeça.
+     카이우: 좋은 핑계네요. 답사의 마지막 조심은 내일 나갈 길로 직접 나가 보는 거예요. 보행로를 끝까지 걸으며 기둥과 계단 사이 걸음 수를 세고 그다음에 호텔로 돌아가요. 몸이 머리보다 먼저 길을 알아야 해요.
 
-### 장면 4 — Café em Soho — noite (매기 홀러웨이와 첫 접선)
+### 장면 4 — Café em Soho — noite (매기 홀러웨이와 접선)
 
 050. MAGGIE: [em inglês] Kaio, you made it. And this must be Júlia. You both look exhausted, but I will not say that out loud. Sit down, please, I have ordered tea.
      매기: [영어로] 카이우, 왔군요. 그리고 이쪽이 줄리아. 둘 다 지쳐 보이지만 소리 내어 말하진 않을게요. 앉으세요, 차를 시켜 놨어요.

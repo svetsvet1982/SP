@@ -1,26 +1,23 @@
 # 6부 8화 — O consultor de seguros (보험 컨설턴트)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아 아사 술 차고, 브라질리아 공항, 리우 산투스두몽 공항·포르투 지구의 알바라다 건설사 사무실, 리우 시내 카페  · 시점/날짜: 7화로부터 일주일 뒤, 금요일 하루
-> - 등장인물: KAIO(위장 신분 "호제리우 메데이루스"), JÚLIA(위장 신분 "비올레타 → 비비아니"), HELENA, TADEU, BRUNO, MARCOS VELOSO, GILBERTO SANTANA(알바라다 계약 담당 이사, 56세), ADRIANO LOPES(필라르 엔지니어링 사주, 48세), 접수 직원(PATRÍCIA), DONA NEIDE
-> - 난이도: B1~B2 · 첩보 기술: 커버스토리(위장 신분) 구축과 현장 관찰 기억 — 가짜 신분의 약력·말투·소지품을 일관되게 만들고, 녹음 없이 눈과 귀로 본 것을 순서대로 외워 두는 기법 · 일상 대화 장면: 장면 3(카이우와 어머니, 종교·미사 이야기), 장면 4(공항에서 동료와 리우·미나스 사투리 놀림)
+> - 무대: 브라질리아 아사 술 차고, 브라질리아 공항, 리우 산투스두몽 공항·포르투 지구의 알보라다 건설사 사무실, 리우 시내 카페  · 시점/날짜: 7화로부터 일주일 뒤, 금요일 하루
+> - 등장인물: KAIO(위장 신분 "호제리우 메데이루스"), JÚLIA(위장 신분 "비올레타 → 비비아니"), HELENA, TADEU, BRUNO, MARCOS VELOSO, GILBERTO SANTANA(알보라다 계약 담당 이사, 56세), ADRIANO LOPES(필라르 엔지니어링 사주, 48세), 접수 직원(PATRÍCIA), DONA NEIDE
+> - 난이도: B1~B2 · 첩보 기술: 디지털 흔적 지우기(limpeza de rastro digital) — 위치 기록·사진 메타데이터·검색 기록·와이파이 등 기기에 남은 개인 흔적을 정리하고 위장용 기기로 분리하는 기술 ·말투·소지품을 일관되게 만들고, 녹음 없이 눈과 귀로 본 것을 순서대로 외워 두는 기법 · 일상 대화 장면: 장면 3(카이우와 어머니, 종교·미사 이야기), 장면 4(공항에서 동료와 리우·미나스 사투리 놀림)
 > - 말투·방언 포인트: 카이우는 현장에서 표준어로 격식 있게, 사석에선 리우 말투. 질베르투는 번지르르한 사업가 말투. 엘레나는 미나스("uai", "nó"), 타데우는 페르남부쿠("oxente", "visse")
 
 ## 핵심 표현
 - **cobertura** — 위장 신분, 커버스토리
-- **bater o martelo** — 최종 결정을 내리다
 - **por baixo dos panos** — 몰래, 뒷거래로
-- **fechar negócio** — 계약을 성사시키다
 - **de fachada** — 껍데기뿐인, 위장용의
-- **dar o braço a torcer** — 자기 주장을 굽히다
 - **botar a mão na massa** — 직접 팔을 걷어붙이고 일하다
-- **dourar a pílula** — 나쁜 것을 좋게 포장하다
 - **ficar com a pulga atrás da orelha** — 의심이 들어 찜찜하다
 - **sem rodeios** — 돌려 말하지 않고
 - **a gente se fala** — 나중에 연락합시다
-- **é pra já** — 지금 바로 해 줄게요
 - **dar com a língua nos dentes** — 비밀을 입 밖에 내다
-- **gato por lebre** — 속임수, 가짜를 진짜로 속여 팔기
+- **rastro digital** — 디지털 흔적(기기·계정에 남는 위치·검색·접속 기록)
+- **metadado** — 메타데이터(사진·파일에 숨어 있는 시간·위치·기기 꼬리표)
+- **aparelho da cobertura** — 위장용 기기(위장 신분에 맞는 내용만 든 휴대폰)
 - **uai** — 어머나, 그래요 (미나스식 감탄사)
 - **meu filho, você comeu?** — 아들아, 밥은 먹었니?
 
@@ -43,7 +40,7 @@
      브루누: 오늘은 제가 까다로운 조사관 역을 할게요. 둘 중 하나가 틀릴 때까지 질문으로 몰아붙일 거고, 제 일은 두 사람의 위장이 엘리베이터 첫 심문도 못 버틴다는 걸 증명하는 거예요.
 
 006. HELENA: Antes disso, uma lembrança pra quem chegou agora: o Marcos Veloso, o engenheiro, confirmou que a reunião é nesta sexta, às duas da tarde, no escritório da Alvorada, na zona portuária do Rio.
-     엘레나: 그 전에 방금 온 사람들을 위해 상기시킬게요. 엔지니어 마르쿠스 벨로주가 확인해 줬어요. 회의는 이번 주 금요일 오후 두 시, 리우 항구 지구의 알바라다 사무실이에요.
+     엘레나: 그 전에 방금 온 사람들을 위해 상기시킬게요. 엔지니어 마르쿠스 벨로주가 확인해 줬어요. 회의는 이번 주 금요일 오후 두 시, 리우 항구 지구의 알보라다 사무실이에요.
 
 007. KAIO: E, na quinta passada, ele explicou o esquema em quatro passos: licitação baixa, aditivo pesado, subcontratação na Pilar e consultoria fantasma pra devolver o dinheiro pra quem aprovou. Hoje a gente vai tentar ver o terceiro e o quarto passos na prática.
      카이우: 그리고 지난 목요일에 그가 구조를 네 단계로 설명했죠. 낮은 입찰, 무거운 증액, 필라르 하청, 그리고 승인한 사람에게 돈을 돌려주는 유령 컨설팅. 오늘은 셋째와 넷째를 실제로 보려는 거예요.
@@ -69,63 +66,63 @@
 014. KAIO: Tá, tirei. Vou de relógio de pulso de mostrador pequeno, daqueles que a gente ganha de aniversário do sogro. E levo uma pasta de couro sintético, que cheira a plástico de papelaria.
      카이우: 알았어요, 뺐어요. 장인어른이 생일에 주는 작은 문자판 손목시계를 찰게요. 그리고 문구점 플라스틱 냄새가 나는 합성 가죽 서류 가방을 들고 가고요.
 
-### 장면 2 — 같은 차고, 이어서 (브루누가 가짜 질문 공세로 위장 신분을 시험한다)
-015. BRUNO: Pronto, começa a simulação. Senhor Rogério, há quanto tempo o senhor trabalha com seguro de obra, e qual foi a última obra de grande porte em que o seu escritório prestou consultoria?
-     브루누: 좋아요, 시뮬레이션 시작합니다. 호제리우 씨, 공사 보험 일을 하신 지 얼마나 되셨고, 사무소가 마지막으로 컨설팅한 대형 공사는 무엇인가요?
+### 장면 2 — 같은 차고, 이어서 (타데우가 디지털 흔적을 지우는 법을 가르친다)
+015. TADEU: Agora a parte que ninguém vê e que mais derruba cobertura: o rastro digital. Todo mundo põe o celular em cima da mesa, desligado, e eu vou ver o que ele sabe sobre vocês antes que um estranho descubra.
+     타데우: 이제 아무도 못 보지만 위장을 가장 많이 무너뜨리는 부분, 디지털 흔적이에요. 다들 휴대폰을 끈 채 탁자에 올려요, 낯선 사람이 알아내기 전에 제가 먼저 휴대폰이 여러분에 대해 뭘 아는지 볼게요.
 
-016. KAIO: Faz onze anos que eu trabalho no ramo. Comecei numa seguradora grande, em Niterói mesmo, depois me desliguei pra abrir o meu escritório. A última obra grande foi a ampliação de um galpão logístico em Itaboraí, com cobertura de risco de engenharia.
-     카이우: 이 업계에서 십일 년 일했습니다. 니테로이의 큰 보험사에서 시작했고 이후 퇴사해 제 사무소를 열었어요. 마지막 큰 공사는 이타보라이의 물류 창고 확장이었고 공학 위험 보험을 맡았습니다.
+016. KAIO: O meu está limpo, juro. Só tem a foto do pastel da minha mãe e uns trezentos áudios de grupo de futebol.
+     카이우: 제 건 깨끗해요, 맹세해요. 엄마가 만든 파스텔 사진이랑 축구 단톡방 음성 삼백 개쯤밖에 없어요.
 
-017. BRUNO: E quem foi o contato do cliente nessa obra? Eu quero um nome, porque um consultor de verdade lembra do nome de quem pagou o honorário dele.
-     브루누: 그 공사에서 고객 쪽 담당은 누구였죠? 이름을 원해요, 진짜 컨설턴트는 자기 수수료를 낸 사람의 이름을 기억하니까요.
+017. TADEU: Limpo? Kaio, o seu histórico de localização mostra a Tijuca em quarenta e dois fins de semana, a casa da dona Neide e o estádio do Azulão. O Rogério Medeiros de Niterói não tem nada disso.
+     타데우: 깨끗하다고요? 카이우, 당신 위치 기록에는 주말 마흔두 번의 치주카, 네이지 부인 집, 아주랑 경기장이 나와요. 니테로이의 호제리우 메데이루스에게는 그런 게 하나도 없어요.
 
-018. KAIO: Foi o engenheiro Sérgio Pacheco, da empresa logística. Um sujeito simpático, que só falava de futebol. Era torcedor do Vila Rubra e vivia dizendo que o Rogério era "azarado" porque torcia pro time errado.
-     카이우: 물류 회사의 엔지니어 세르지우 파셰쿠였습니다. 축구 얘기만 하는 상냥한 사람이었고, 빌라 후브라 팬이라 제가 응원하는 팀이 틀려서 "운이 없다"고 늘 말했죠.
+018. KAIO: Caraca, o aparelho me conhece melhor do que o meu terapeuta. Tá bom, então o que eu faço, apago tudo e fico sem nada?
+     카이우: 세상에, 기계가 제 상담사보다 저를 더 잘 아네요. 좋아요, 그럼 어떻게 하죠, 전부 지우고 아무것도 안 남기나요?
 
-019. TADEU: Ah, esse detalhe do futebol eu vou botar na ficha dele! Cobertura boa não é gato por lebre, tem um comentário humano que ninguém pediu, e esse "azarado" é ouro puro.
-     타데우: 아, 그 축구 디테일은 신상 기록에 넣을게요! 좋은 위장은 아무도 안 시킨 인간적인 코멘트가 있는데, 그 "운이 없다"는 말이 순금이에요.
+019. TADEU: Primeira regra: não apague tudo. Um telefone vazio é suspeito, tão suspeito quanto uma sala sem poeira. A gente limpa o que denuncia e deixa o que combina com a cobertura.
+     타데우: 첫째 규칙, 전부 지우지 마요. 텅 빈 휴대폰은 먼지 없는 방만큼이나 수상해요. 들통나게 하는 건 정리하고 위장에 어울리는 건 남겨 둬요.
 
-020. BRUNO: Vamos pra pergunta chata. Senhor Rogério, o senhor sabe me dizer qual é a diferença entre apólice de risco de engenharia e apólice de responsabilidade civil de obra? Porque eu confundi as duas na vida real.
-     브루누: 까다로운 질문으로 가죠. 호제리우 씨, 공학 위험 보험증서와 공사 배상책임 보험증서의 차이를 말씀해 주시겠어요? 현실에서 저는 둘을 헷갈렸거든요.
+020. JÚLIA: Então o que eu tiro? Eu tenho redes sociais, fotos de viagem e a minha conta do banco no mesmo aparelho.
+     줄리아: 그럼 뭘 빼요? 저는 소셜 미디어, 여행 사진, 은행 계정이 같은 기기에 있어요.
 
-021. KAIO: A de risco de engenharia cobre os danos materiais à própria obra, tipo desabamento, incêndio ou chuva forte que leva o material embora. Já a de responsabilidade civil cobre o que a obra causa a terceiros, como um tijolo que cai na cabeça de um pedestre.
-     카이우: 공학 위험 보험은 붕괴, 화재, 자재를 쓸어가는 폭우 같은 공사 자체의 물적 손해를 보장합니다. 배상책임 보험은 보행자 머리에 벽돌이 떨어지는 것처럼 공사가 제삼자에게 끼친 피해를 보장하고요.
+021. TADEU: Pra missão você nem leva o seu aparelho. Leva o aparelho da cobertura, que tem só o que a Viviane teria. A sua vida real fica no cofre, desligada, e só volta pra você quando a missão acabar.
+     타데우: 임무에는 아예 본인 기기를 안 가져가요. 비비아니가 가졌을 것만 든 위장용 기기를 가져가요. 실제 생활은 꺼진 채 금고에 있다가 임무가 끝나야 돌아와요.
 
-022. JÚLIA: Eu complementaria dizendo que a franquia é diferente em cada uma, e que a seguradora costuma cobrar um prêmio maior quando a obra tem prazo apertado, porque o risco de acidente aumenta com a pressa.
-     줄리아: 덧붙이자면 각각 면책금이 달라서, 공사 기한이 빠듯하면 사고 위험이 급할수록 올라가니까 보험사가 보통 더 높은 보험료를 받아요.
+022. BRUNO: E a foto que eu tirei ontem do prédio da Alvorada? Ela tem hora, localização e modelo do celular dentro dela.
+     브루누: 어제 알보라다 건물을 찍은 사진은요? 거기에는 시간, 위치, 휴대폰 기종이 들어 있어요.
 
-023. BRUNO: Ótima resposta, Viviane, mas agora eu quero saber uma coisa que não está no manual. Qual é o café que vocês tomam no escritório? Porque o detalhe cotidiano é o que entrega o impostor.
-     브루누: 좋은 답이에요, 비비아니. 근데 이제 교범에 없는 걸 알고 싶네요. 사무소에서 마시는 커피는 뭐예요? 일상의 디테일이 사기꾼을 들통내거든요.
+023. TADEU: Isso se chama metadado, Bruno, a etiqueta escondida que toda foto carrega. Antes de qualquer imagem sair do aparelho, a gente tira os metadados. Melhor ainda: a foto nem sai do aparelho da missão.
+     타데우: 그걸 메타데이터라고 해요, 브루누, 모든 사진이 달고 다니는 숨은 꼬리표요. 어떤 이미지든 기기를 떠나기 전에 메타데이터를 지워요. 더 좋은 건 사진이 임무용 기기를 아예 떠나지 않는 거고요.
 
-024. JÚLIA: A gente compra o pó de uma torrefação pequena em Icaraí, em pacote de meio quilo, e coa no coador de pano, que o Rogério diz que melhora o gosto. Só que o coador é tão velho que parece mais uma meia.
-     줄리아: 이카라이의 작은 로스터리에서 오백 그램 포장 가루를 사서 천 필터로 내려요. 호제리우 씨는 맛이 좋아진다지만 필터가 너무 낡아 양말처럼 보여요.
+024. JÚLIA: E o histórico de pesquisa? Ontem à noite eu pesquisei "Alvorada Construtora corrupção". Isso fica registrado?
+     줄리아: 검색 기록은요? 어젯밤에 "알보라다 건설사 부패"를 검색했는데 그게 기록에 남나요?
 
-025. KAIO: Opa, esse coador de pano é meu, então a gente tem que combinar a história. Eu juro que é um coador de pano limpo, e que a Viviane exagera, como sempre.
-     카이우: 어이쿠, 그 천 필터는 내 거니까 이야기를 맞춰야죠. 깨끗한 천 필터라고 맹세해요, 그리고 비비아니가 늘 그렇듯 과장하는 거예요.
+025. TADEU: Fica no navegador, na conta e no provedor. Por isso a regra: pesquisa de trabalho só no navegador da cobertura, e o Rogério pesquisa coisa de seguro de obra, nunca de corrupção.
+     타데우: 브라우저, 계정, 통신사에 남아요. 그래서 규칙이 있어요. 업무 검색은 위장용 브라우저에서만 하고, 호제리우는 공사 보험을 검색하지 부패는 절대 검색하지 않아요.
 
-026. HELENA: Eu gostei da graça, porque é isso que torna a cobertura viva. Mas fiquem atentos: nunca coloquem uma piada que o outro não saiba continuar. Se ele não responde com a mesma naturalidade, o jogo desmorona.
-     엘레나: 그 재치가 마음에 들어요, 위장을 살아 있게 만드니까요. 하지만 조심해요. 상대가 이어 갈 수 없는 농담은 절대 넣지 말아요. 같은 자연스러움으로 받지 못하면 판이 무너져요.
+026. KAIO: E o Wi-Fi. O meu telefone guarda a senha de todo café onde eu já tomei café, e isso conta por onde eu andei.
+     카이우: 와이파이도 있어요. 제 휴대폰은 제가 커피 마신 카페마다 비밀번호를 저장해서 제가 어디를 다녔는지 말해 줘요.
 
-027. BRUNO: Última pergunta de aquecimento, e essa é a mais traiçoeira. Senhor Rogério, o que o senhor faz se alguém na reunião perguntar se o senhor conhece a Pilar Engenharia?
-     브루누: 마지막 예열 질문이고 가장 교활해요. 호제리우 씨, 회의에서 누가 필라르 엔지니어링을 아느냐고 물으면 어떻게 하시겠어요?
+027. TADEU: Certo, a gente apaga as redes salvas. Também desliga a sincronização com a nuvem, o backup automático e o reconhecimento de rosto. Tem foto sua escondida em nuvem que eu nem queria ter visto.
+     타데우: 맞아요, 저장된 네트워크를 지워요. 클라우드 동기화, 자동 백업, 얼굴 인식도 꺼요. 클라우드에 숨은 당신 사진 중에는 보고 싶지 않았던 것도 있었어요.
 
-028. KAIO: Eu respondo sem rodeios: "Conheço de nome, pelo mercado. Nunca tive negócio direto com eles." Mentira simples é a mais segura, porque a que tem enfeite é a que alguém pede pra eu explicar depois.
-     카이우: 돌려 말하지 않고 답해요. "업계에서 이름만 압니다. 직접 거래한 적은 없어요." 단순한 거짓말이 가장 안전해요, 장식 붙은 건 나중에 설명해 달라는 요구를 받으니까.
+028. BRUNO: E depois da missão? Aí a gente relaxa?
+     브루누: 임무 후에는요? 그땐 긴장을 풀어도 되나요?
 
-029. HELENA: Muito bem. É exatamente isso que eu queria ouvir: mentir o mínimo, nunca dar o braço a torcer quando a história está certa, e só mentir quando for necessário. O resto, sempre que possível, é verdade parcial. Ninguém gosta de decorar uma novela inteira.
-     엘레나: 아주 좋아요. 바로 제가 듣고 싶던 말이에요. 거짓말은 최소로, 필요할 때만 하는 거죠. 나머지는 가능한 한 부분적 진실로요. 아무도 소설 한 편을 통째로 외우기 싫어하니까요.
+029. HELENA: Aí é que a gente mais limpa. Voltou pra base, o aparelho da cobertura vai pro cofre, a conta é desativada, e quem tiver feito alguma pesquisa fora do roteiro me conta antes de eu descobrir sozinha.
+     엘레나: 그때가 가장 많이 정리하는 때예요. 기지로 돌아오면 위장용 기기는 금고에 들어가고 계정은 비활성화되고, 각본 밖에서 검색한 사람은 제가 직접 알아내기 전에 말해야 해요.
 
-030. JÚLIA: Eu tenho uma dúvida prática, dona Helena. Se a pessoa descobrir que a empresa em Niterói não tem escritório físico, o que eu faço? Eu não sou boa de inventar na hora.
-     줄리아: 실무적인 의문이 있어요, 엘레나 팀장님. 니테로이 회사에 실제 사무실이 없다는 걸 누가 알아내면 어떻게 하죠? 저는 즉석에서 지어내는 데 약해요.
+030. JÚLIA: E se eu esquecer de apagar alguma coisa e alguém na Alvorada pesquisar o meu nome falso? Eu não quero ser a pessoa que derruba a equipe.
+     줄리아: 제가 뭔가 지우는 걸 잊었는데 알보라다의 누가 제 가짜 이름을 검색하면요? 저는 팀을 무너뜨린 사람이 되고 싶지 않아요.
 
-031. TADEU: Calma, Júlia, que tem escritório sim. Eu aluguei uma sala de coworking por dois meses, no nome da firma. Tem placa na porta, recepcionista simpática e até uma planta que eu coloquei pra dar credibilidade.
-     타데우: 진정해요, 줄리아, 사무실 있어요. 회사 이름으로 코워킹 공간을 두 달 빌렸어요. 문에 간판, 상냥한 접수 직원, 그리고 신뢰성을 주려고 제가 둔 화분까지 있어요.
+031. TADEU: Por isso o site e as referências já existem desde a semana passada. Se pesquisarem Viviane Castro, acham uma assistente com seis anos de escritório, um perfil profissional comum e nenhuma foto de praia. Quem olha pouco, acredita.
+     타데우: 그래서 사이트와 추천인이 지난주부터 이미 있는 거예요. 비비아니 카스트루를 검색하면 육 년 경력 사무 보조, 평범한 업무용 프로필, 해변 사진 한 장 없는 모습이 나와요. 조금 보는 사람은 믿어요.
 
-032. BRUNO: Uma planta é o item mais subestimado da espionagem moderna. Eu li, e nem vou dourar a pílula, que um agente russo passou três anos fingindo ser um comerciante de fertilizante só por causa de um vaso de samambaia.
-     브루누: 화분은 현대 첩보에서 가장 저평가된 아이템이에요. 러시아 요원이 고사리 화분 하나 덕에 비료 상인인 척하며 삼 년을 보냈다는 글을 읽었어요.
+032. KAIO: Ótimo, Tadeu. Resumindo: apagar o que denuncia, manter o que combina e nunca misturar a vida real com a da cobertura. Combinado?
+     카이우: 좋아요, 타데우. 요약하면 들통나는 건 지우고, 어울리는 건 남기고, 실제 생활과 위장 생활을 절대 섞지 않는 거예요. 됐죠?
 
-033. KAIO: Esse eu duvido que seja verdade, Bruno, mas a moral é boa. Chega de teoria, agora a gente bota a mão na massa. Vamos fechar o simulado, e na sexta a gente acorda cedo pra pegar o voo das seis. Hoje, descanso e nada de ensaiar a noite inteira.
-     카이우: 그건 사실일지 의심스럽지만 교훈은 좋네요, 브루누. 모의 훈련은 여기까지 하고, 금요일에 여섯 시 비행기를 타러 일찍 일어나야 해요. 오늘은 쉬고 밤새 연습하지 말아요.
+033. HELENA: Combinado. Chega de teoria, agora a gente bota a mão na massa. Entreguem os aparelhos pessoais ao Tadeu, descansem hoje, e na sexta a gente acorda cedo pra pegar o voo das seis.
+     엘레나: 정해졌어요. 이론은 그만하고 이제 직접 팔을 걷어붙여요. 개인 기기는 타데우에게 맡기고 오늘은 쉬어요, 금요일엔 일찍 일어나 여섯 시 비행기를 타요.
 
 ### 장면 3 — 리우 네이지 부인의 아파트에서 아침 전화, 목요일 (네이지 부인이 성당과 이웃 교회 자매 이야기를 하며 아들을 챙긴다)
 034. NEIDE: Meu filho, bom dia! Você comeu? Eu tô ligando antes da missa das sete, porque depois eu vou ficar com o padre João conversando e a manhã vai embora.
@@ -192,9 +189,9 @@
 054. KAIO: Vou contar isso pra ela, só que sem dizer a parte do "o resto do país está errado". Vamos embarcar? A comissária já chamou o nosso grupo, e a gente tem que ser os primeiros pra pegar espaço no compartimento.
      카이우: 엘레나에게 전할게요, "나머지 나라가 틀렸다"는 부분만 빼고요. 탑승할까요? 승무원이 우리 그룹을 불렀고 짐칸 자리를 잡으려면 먼저 타야 해요.
 
-### 장면 5 — 리우, 포르투 지구 알바라다 사옥 로비, 정오 직전 (카이우와 줄리아가 로비에서 마르쿠스와 접선하고 입장 절차를 밟는다)
+### 장면 5 — 리우, 포르투 지구 알보라다 사옥 로비, 정오 직전 (카이우와 줄리아가 로비에서 마르쿠스와 접선하고 입장 절차를 밟는다)
 055. PATRÍCIA: Boa tarde, bem-vindos à Construtora Alvorada. Vocês têm agendamento? Preciso do nome completo e de um documento com foto, e o crachá de visitante vai ser impresso na hora.
-     파트리시아: 안녕하세요, 알바라다 건설사에 오신 걸 환영합니다. 예약하셨나요? 성함 전체와 사진이 있는 신분증이 필요하고 방문증은 바로 출력됩니다.
+     파트리시아: 안녕하세요, 알보라다 건설사에 오신 걸 환영합니다. 예약하셨나요? 성함 전체와 사진이 있는 신분증이 필요하고 방문증은 바로 출력됩니다.
 
 056. KAIO: Boa tarde. Rogério Medeiros, da Medeiros Consultoria, e esta é a Viviane Castro, minha assistente. Temos reunião às duas com o doutor Gilberto Santana, a convite do engenheiro Marcos Veloso.
      카이우: 안녕하세요. 메데이루스 컨설팅의 호제리우 메데이루스이고 이쪽은 제 조수 비비아니 카스트루입니다. 엔지니어 마르쿠스 벨로주 씨의 초대로 질베르투 산타나 박사님과 두 시에 회의가 있어요.
@@ -226,7 +223,7 @@
 065. MARCOS: Boa postura. Vamos subir, que o elevador é lento e a sala fica no décimo segundo andar. E um conselho de amigo: sorriam pouco, porque quem sorri demais nessa sala parece que está pedindo alguma coisa.
      마르쿠스: 좋은 태도예요. 올라가요, 엘리베이터가 느리고 회의실은 십이 층이에요. 친구로서 충고하는데 적게 웃으세요, 이 방에서 너무 웃으면 뭔가 구걸하는 것처럼 보여요.
 
-### 장면 6 — 알바라다 12층 복도와 회의실 앞 휴게 공간, 오후 한 시 오십 분 (카이우와 줄리아가 질베르투와 사전 대화를 나누며 위장을 시험받는다)
+### 장면 6 — 알보라다 12층 복도와 회의실 앞 휴게 공간, 오후 한 시 오십 분 (카이우와 줄리아가 질베르투와 사전 대화를 나누며 위장을 시험받는다)
 066. GILBERTO: Ora, ora, o nosso consultor de seguros! Rogério, o Marcos só fala bem de você. Chegou na hora, o que já mostra respeito. Aceita um café? É pra já, que eu mesmo vou buscar.
      질베르투: 오호, 우리의 보험 컨설턴트로군요! 호제리우, 마르쿠스가 칭찬만 해요. 정시에 오셨으니 존중이 느껴지네요. 커피 드시겠어요? 지금 바로, 제가 직접 가져올게요.
 
@@ -257,7 +254,7 @@
 075. KAIO: Entendido, doutor. Eu levo caderno e caneta, e a Viviane fica com a pasta de documentos. Estamos às ordens, como se diz.
      카이우: 알겠습니다, 박사님. 저는 공책과 펜을 챙기고 비비아니가 서류 가방을 맡습니다. 말하자면 명령만 기다립니다.
 
-### 장면 7 — 알바라다 12층 회의실, 오후 두 시 (카이우가 증액 서명과 뒷거래 신호를 눈으로 보고 외운다)
+### 장면 7 — 알보라다 12층 회의실, 오후 두 시 (카이우가 증액 서명과 뒷거래 신호를 눈으로 보고 외운다)
 076. GILBERTO: Senhores, boa tarde. Vamos aos negócios sem rodeios. Estamos aqui para formalizar o aditivo número quatro do contrato do viaduto, no valor de duzentos e três milhões, quatrocentos mil reais.
      질베르투: 신사 여러분, 안녕하세요. 돌려 말하지 않고 본론으로 가죠. 고가도로 계약의 네 번째 증액 서류를 확정하려고 모였고 금액은 이억 삼백사십만 헤알입니다.
 
@@ -322,7 +319,7 @@
      에이토르: 질베르투 씨와 아드리아누 씨에게 드리세요, 비비아니 양. 나머지는 이미 문서가 있습니다. 성실함에 감사합니다.
 
 097. GILBERTO: Pois bem, todos de acordo? Então, canetas na mão. Adriano, o primeiro a assinar é o senhor, pela Pilar. Depois eu assino, pela Alvorada, e o doutor Karim coloca a rubrica eletrônica dele.
-     질베르투: 자, 모두 동의하시나요? 그럼 펜을 잡으세요. 아드리아누, 필라르 대표로 먼저 서명해요. 그다음 제가 알바라다 대표로 서명하고 카림 박사가 전자 약식 서명을 넣습니다.
+     질베르투: 자, 모두 동의하시나요? 그럼 펜을 잡으세요. 아드리아누, 필라르 대표로 먼저 서명해요. 그다음 제가 알보라다 대표로 서명하고 카림 박사가 전자 약식 서명을 넣습니다.
 
 098. ADRIANO: Assinado. E já deixo aqui, com o seu licenciamento, o envelope com os documentos de adiantamento que o senhor pediu. Fica com o doutor Otávio, pra arquivo.
      아드리아누: 서명했습니다. 그리고 요청하신 선지급 서류가 든 봉투를 인가 문서와 함께 여기 두겠습니다. 보관을 위해 에이토르 박사님이 맡으세요.
@@ -339,7 +336,7 @@
 102. GILBERTO: O senhor é gentil. Fique tranquilo que, se o seu relatório me agradar, tem muito trabalho vindo por aí. Obra grande precisa de gente que enxergue o risco sem fazer barulho.
      질베르투: 친절하시네요. 보고서가 마음에 들면 앞으로 일이 많을 겁니다. 큰 공사엔 소란 없이 위험을 보는 사람이 필요해요.
 
-### 장면 8 — 알바라다 1층 로비 화장실 앞과 엘리베이터, 오후 세 시 십오 분 (회의를 마친 카이우와 줄리아가 아드리아누의 의심을 피해 건물을 나선다)
+### 장면 8 — 알보라다 1층 로비 화장실 앞과 엘리베이터, 오후 세 시 십오 분 (회의를 마친 카이우와 줄리아가 아드리아누의 의심을 피해 건물을 나선다)
 103. ADRIANO: Rogério, uma palavrinha antes de vocês irem. Eu fiquei com uma impressão estranha, e prefiro tirar a dúvida agora. Eu já vi o senhor em algum lugar, ou é só parecença?
      아드리아누: 호제리우, 가시기 전에 한마디만요. 이상한 인상이 남았는데 지금 의문을 풀고 싶네요. 제가 어디선가 뵌 적이 있나요, 아니면 닮은 걸까요?
 
@@ -399,7 +396,7 @@
      카이우: 쉬운 말로 하면, 카림은 공사가 정부로부터 받을 돈의 일부를 미래에 받아요. 오늘 더 싼 값에 내일 청구할 권리를 사는 셈이고, 그게 공사에 대한 엄청난 영향력을 줘요.
 
 122. JÚLIA: Ou seja, quem recebe o dinheiro lá de cima não é a Alvorada, é alguém que está no meio, e ninguém no Brasil quer ou consegue saber quem é de verdade. Parece um truque de mágico.
-     줄리아: 그러니까 위에서 돈을 받는 건 알바라다가 아니라 중간에 있는 누군가고, 브라질에선 아무도 그가 진짜 누구인지 알고 싶어 하지도 알 수도 없네요. 마술 같아요.
+     줄리아: 그러니까 위에서 돈을 받는 건 알보라다가 아니라 중간에 있는 누군가고, 브라질에선 아무도 그가 진짜 누구인지 알고 싶어 하지도 알 수도 없네요. 마술 같아요.
 
 123. KAIO: Truque de mágico é a melhor definição, Júlia. E a gente vai precisar de um contador pra desmontar o truque. Mas, primeiro, vamos juntar tudo e ligar pra chefe.
      카이우: 마술이 최고의 정의예요, 줄리아. 그리고 그 속임수를 풀 회계사가 필요해요. 하지만 먼저 모두 정리해서 팀장님께 전화해요.

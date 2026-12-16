@@ -3,22 +3,22 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 볼리비아 산타크루스 데 라 시에라(공항, 택시, 호텔, 격납고, 중앙 광장 주변 헌책 노점) · 시점/날짜: 작전 "Jardim do Sul" 1막 후반, 보고타 체류 직후 며칠 뒤
 > - 등장인물: KAIO MENDONÇA, WILMER CHOQUE(볼리비아 조종사, 45세), CAMILA RESTREPO, HELENA DUARTE, TADEU BARROS, 택시기사 RAMIRO, 노점상 DONA FILOMENA
-> - 난이도: B2(방언 대비) · 첩보 기술: 데드드롭(ponto morto) — 직접 만나지 않고 정해 둔 장소에 물건을 두고 신호로 알리는 비접촉 전달 · 일상 대화 장면: 장면 1(택시 안: 축구와 종교, 구어체 리듬과 유머), 장면 3(점심: 먹거리와 농담)
+> - 난이도: B2(방언 대비) · 첩보 기술: 브러시 패스(passagem de mão) — 같은 가방을 든 두 사람이 군중 속에서 걸으며 2초 안에 말 없이 물건을 바꾸고, 망설이거나 이상하면 교환 없이 각자 갈라지는 비접촉 전달 · 일상 대화 장면: 장면 1(택시 안: 축구와 종교, 구어체 리듬과 유머), 장면 3(점심: 먹거리와 농담)
 > - 말투·방언 포인트: 산타크루스 동부 사람(cambas)은 가까운 사이에 vos를 쓰고 고원 사람(collas)은 usted를 더 쓴다. 윌메르는 짧고 조심스러운 말투, 라미루는 수다쟁이 택시기사. 타데우는 북동부 말투, 카이우는 리우식. 스페인어는 [em espanhol] 표기, 대사는 기본 PT-BR.
 
 ## 핵심 표현
-- **ponto morto** — (첩보) 데드드롭 장소, 직접 만나지 않고 물건을 두고 가져가는 은닉 지점
+- **passagem de mão** — (첩보) 브러시 패스, 스치며 물건을 바꾸는 전달
 - **levantar suspeita** — 의심을 사다
 - **abrir o jogo** — 솔직하게 털어놓다, 카드를 공개하다
 - **ficar com o pé atrás** — 경계하다, 의심하며 조심하다
-- **dar com a língua nos dentes** — 비밀을 누설하다, 입을 잘못 놀리다
+- **ficar no escuro** — 정보 없이 깜깜한 상태로 남다
 - **sem dar bandeira** — 티 내지 않고, 눈에 띄지 않게
-- **trocar figurinha** — 정보나 의견을 주고받다
+- **rosto entediado** — (첩보) 일부러 지루한 표정을 짓는 위장 얼굴
 - **a toque de caixa** — 서둘러, 다급하게
 - **estar no mesmo barco** — 같은 처지에 있다
 - **não dar ponto sem nó** — 계산 없이는 움직이지 않다, 빈틈이 없다
 - **meter o bedelho** — 남의 일에 참견하다
-- **puxar o fio da meada** — 실마리를 잡아 풀어 나가다
+- **a pressa é a mãe do vacilo** — 서두르면 실수한다(속담식 표현)
 
 ## 대본
 
@@ -68,91 +68,91 @@
 015. RAMIRO: Com muito gosto, amigo. Me chame neste número, e eu chego em dez minutos. Táxi bom não é o que corre, é o que aparece na hora certa.
      라미루: 기꺼이요, 친구. 이 번호로 부르세요, 10분 안에 올게요. 좋은 택시는 빨리 달리는 게 아니라 제때 나타나는 거예요.
 
-### 장면 2 — 산타크루스, 호텔 객실, 오전 11시 (엘레나가 데드드롭의 규칙과 돈 에르난의 답을 전한다)
+### 장면 2 — 산타크루스, 호텔 객실, 오전 11시 (엘레나가 브러시 패스의 규칙과 돈 에르난의 답을 전한다)
 016. HELENA: Kaio, bom dia. Chegou bem? Primeiro, uma boa notícia: o Don Hernán ligou pro seu Geraldo e a conversa bateu com a nossa história de cabo a rabo. Ele aceitou fazer o pequeno negócio de teste, e o contrato está sendo preparado.
-     엘레나: 카이우, 좋은 아침. 잘 도착했어? 먼저 좋은 소식이야. 돈 에르난이 제랄두 씨에게 전화했고 대화가 우리 이야기와 처음부터 끝까지 들어맞았어. 작은 시험 거래를 하기로 했고 계약서가 준비되고 있어.
+     엘레나: 카이우, 좋은 아침. 잘 도착했어? 먼저 좋은 소식이야. 돈 에르난이 제랄두 씨에게 전화했고 우리 이야기와 처음부터 끝까지 들어맞았어. 작은 시험 거래를 하기로 했고 계약서를 준비 중이야.
 
 017. KAIO: Isso me tira um peso, doutora. Aquela consulta no registro do hotel, em Bogotá, ainda me preocupa, mas pelo menos o Don Hernán está do nosso lado. Eu espero.
-     카이우: 마음의 짐이 덜어지네요, 박사님. 보고타 호텔 기록 조회는 여전히 걱정이지만 적어도 돈 에르난은 우리 편이에요. 그러길 바라요.
+     카이우: 마음이 한결 가볍네요, 박사님. 보고타 호텔 기록 조회는 아직 걸리지만 적어도 돈 에르난은 우리 편이에요. 그러길 바랍니다.
 
 018. HELENA: Esperar não é estratégia, Kaio. O Tadeu continua monitorando. Agora, o piloto. Wilmer Choque é o homem que a Camila indicou, e a única maneira de chegar a ele sem levantar suspeita é ele escolher o lugar e a hora. Ele não vai te dar nada na primeira conversa.
-     엘레나: 기대는 전략이 아니야, 카이우. 타데우가 계속 감시 중이야. 이제 조종사 얘기야. 윌메르 초케는 카밀라가 알려 준 사람이고, 의심을 사지 않고 그에게 가는 유일한 방법은 그가 장소와 시간을 고르게 하는 거야. 첫 대화에서는 아무것도 안 줄 거야.
+     엘레나: 기다리는 건 전략이 아니야, 카이우. 타데우가 계속 감시 중이고. 이제 조종사 얘기야. 윌메르 초케는 카밀라가 소개한 사람이고, 의심을 사지 않고 접근하는 유일한 방법은 그가 장소와 시간을 고르는 거야. 첫 대화에서는 아무것도 안 줄 거야.
 
 019. KAIO: Faz sentido. Quem vive de voar carga sem perguntar o que tem dentro fica com o pé atrás de qualquer um que faça perguntas. Eu vou deixar ele falar e só escutar.
-     카이우: 이해가 돼요. 안에 뭐가 들었는지 묻지 않고 화물을 나르며 사는 사람은 질문하는 누구에게든 경계심을 갖죠. 그가 말하게 두고 듣기만 하겠습니다.
+     카이우: 일리 있어요. 안에 뭐가 든지 묻지 않고 화물을 나르며 사는 사람은 질문하는 사람은 누구든 경계하죠. 그가 말하게 두고 듣기만 할게요.
 
-020. HELENA: Bom. E se ele topar colaborar, não vai querer encontro marcado toda semana. Ninguém aguenta isso, nem ele, nem nós. Por isso eu quero que você use um ponto morto, e que você aprenda a regra do ponto morto antes de usar. Sabe me dizer o que é?
-     엘레나: 좋아. 그리고 협조에 동의하더라도 매주 약속 잡힌 만남은 원하지 않을 거야. 그건 누구도 못 견뎌, 그도 우리도. 그래서 데드드롭을 쓰게 하고, 쓰기 전에 규칙부터 배우게 하려는 거야. 그게 뭔지 말해 볼래?
+020. HELENA: Bom. E se ele topar colaborar, ele não vai querer encontro marcado toda semana, e nós também não. Por isso eu quero que você aprenda o brush pass, a passagem de mão: duas pessoas se cruzam andando e trocam um objeto em dois segundos, sem parar, sem conversar e sem nem olhar uma pra outra.
+     엘레나: 좋아. 그리고 그가 협조하겠다고 하면 매주 약속을 잡고 만나는 걸 원치 않을 거고 우리도 마찬가지야. 그래서 브러시 패스, 스치는 전달을 배워 둬. 두 사람이 걸으며 스쳐 지나가다 2초 안에 물건을 바꾸고, 멈추지도 말하지도 서로 쳐다보지도 않는 거야.
 
-021. KAIO: Um lugar combinado onde uma pessoa deixa um material, e a outra pega depois, sem que as duas se encontrem. Evita foto, evita testemunha, evita aquela cena de gente trocando maleta debaixo do poste.
-     카이우: 합의한 장소에 한 사람이 물건을 두고, 다른 사람이 나중에 가져가는 거예요. 둘이 만나지 않고요. 사진이나 목격자를 피하고, 전봇대 밑에서 가방을 바꾸는 장면도 피하죠.
+021. KAIO: Parece truque de mágico. Como é que ninguém repara em duas pessoas que trocam um pacote no meio da praça?
+     카이우: 마술사 속임수 같네요. 광장 한복판에서 두 사람이 꾸러미를 바꾸는데 왜 아무도 눈치를 못 채죠?
 
-022. HELENA: Isso. Mas a parte que o povo esquece é o sinal. Sem sinal, quem deixa o material não sabe se foi pego, e quem pega não sabe se tem algo lá. Você precisa de três coisas: o lugar, o sinal de carga e o sinal de coleta. Entendeu?
-     엘레나: 맞아. 하지만 사람들이 잊는 부분이 신호야. 신호가 없으면 물건을 둔 사람은 가져갔는지 모르고, 가져가는 사람은 뭐가 있는지 몰라. 세 가지가 필요해. 장소, 적재 신호, 수거 신호. 이해했어?
+022. HELENA: Porque não há nada pra reparar. Os dois levam sacolas iguais, passam em sentidos opostos, e a troca acontece quando a multidão tapa a cena, tipo uma porta de loja ou uma banca. É o corpo que faz a coreografia, e o rosto fica entediado.
+     엘레나: 눈치챌 게 없으니까. 둘 다 똑같은 가방을 들고 반대 방향으로 지나가고, 가게 문이나 노점처럼 군중이 장면을 가려 주는 곳에서 교환이 일어나. 몸이 안무를 하고 얼굴은 지루한 표정을 짓는 거야.
 
-023. KAIO: Entendi. O sinal de carga diz "tem coisa aqui", o de coleta diz "já peguei, pode ficar tranquilo". E os dois sinais não podem parecer nada de espionagem. Uma marca de giz num poste, por exemplo, mas só se o poste estiver num lugar onde giz é normal.
-     카이우: 알겠습니다. 적재 신호는 "여기 물건이 있다", 수거 신호는 "가져갔으니 안심해도 된다"예요. 그리고 두 신호는 스파이 짓처럼 보이면 안 되고요. 예를 들어 전봇대의 분필 표시는 분필이 흔한 장소에 있을 때만 가능하죠.
+023. KAIO: E se um dos dois errar o tempo? Eu já derrubei café em cima de gente por menos.
+     카이우: 둘 중 하나가 타이밍을 놓치면요? 저는 그보다 작은 일로도 사람한테 커피를 쏟은 적이 있어요.
 
-024. HELENA: Bom raciocínio. E nunca, em hipótese nenhuma, o mesmo ponto duas vezes seguidas. Quem usa o mesmo canto repetidamente cria um hábito, e hábito é o que o inimigo estuda. Você vai ter pelo menos quatro lugares alternativos, e o Tadeu cuida da lista.
-     엘레나: 좋은 추론이야. 그리고 어떤 경우에도 같은 장소를 연속으로 쓰면 안 돼. 같은 곳을 반복해서 쓰면 습관이 생기고, 습관은 적이 연구하는 거니까. 대체 장소가 최소 네 곳 있어야 하고 목록은 타데우가 맡아.
+024. HELENA: Então vocês não trocam e cada um segue o caminho, sem olhar pra trás. Regra de ouro: se a passagem falhar, ela falha em silêncio, e a gente marca outra data. Insistir é o que transforma um erro pequeno em prova.
+     엘레나: 그럼 교환하지 않고 각자 제 길로 가는 거야, 뒤돌아보지 않고. 황금률은 이거야. 패스가 실패하면 조용히 실패하고 다른 날짜를 잡는 것. 고집을 부리면 작은 실수가 증거가 돼.
 
-025. KAIO: Perfeito. E se alguém aparecer no ponto na hora errada, eu me afasto, e não volto ali por uma semana.
-     카이우: 좋아요. 그리고 누가 잘못된 시간에 장소에 나타나면 저는 물러나고 일주일은 거기에 돌아가지 않겠습니다.
+025. KAIO: Entendi. E o Tadeu vai ouvir tudo no meu ouvido, imagino, pra avisar se aparecer cara estranha.
+     카이우: 알겠어요. 이상한 사람이 나타나면 알려 주려고 타데우가 제 귀로 다 듣겠죠.
 
-026. HELENA: Isso. E, Kaio, uma coisa sobre o Wilmer: tudo que a Camila disse dele indica que o homem não dá ponto sem nó. Ele vai testar você com perguntas pequenas, e vai olhar o que você faz com as mãos. Fica na sua e deixa o silêncio trabalhar.
-     엘레나: 맞아. 그리고 카이우, 윌메르에 대해 카밀라가 한 말을 보면 그는 계산 없이 움직이는 사람이 아니야. 작은 질문으로 시험하고 네 손의 움직임까지 볼 거야. 가만히 있으면서 침묵이 일하게 둬.
+026. HELENA: Vai. E uma coisa sobre o Wilmer: tudo que a Camila disse dele indica que o homem não dá ponto sem nó. Ele vai testar você com perguntas pequenas e vai olhar o que você faz com as mãos. Fica na sua e deixa o silêncio trabalhar.
+     엘레나: 그래. 그리고 윌메르에 대해서, 카밀라 말로는 빈틈이 없는 사람이야. 작은 질문으로 널 시험하고 네 손이 뭘 하는지 볼 거야. 가만히 있고 침묵이 일하게 둬.
 
 027. KAIO: Vou deixar o silêncio trabalhar, doutora. É o único colega que nunca reclama de salário.
-     카이우: 침묵이 일하게 두겠습니다, 박사님. 월급 불평 안 하는 유일한 동료거든요.
+     카이우: 침묵이 일하게 두겠습니다, 박사님. 월급 불평을 안 하는 유일한 동료니까요.
 
 028. HELENA: Não faça piadas com o silêncio, que ele cobra caro. Vai. Quando acabar a reunião, me liga por canal seguro, e só depois de se afastar do local pelo menos quarenta minutos.
-     엘레나: 침묵으로 농담하지 마, 대가가 비싸니까. 가. 회의가 끝나면 현장에서 최소 40분 떨어진 뒤에 보안 채널로 전화해.
+     엘레나: 침묵을 놀리지 마, 비싼 값을 치르게 하니까. 가. 회의가 끝나면 현장에서 최소 40분 떨어진 뒤에 보안 채널로 전화해.
 
-### 장면 3 — 산타크루스, 중앙 광장 근처 식당, 낮 12시 반 (점심 중 타데우와 통화, 장소 후보를 고른다)
+### 장면 3 — 산타크루스, 중앙 광장 근처 식당, 낮 12시 반 (점심 중 타데우와 통화, 스치는 전달의 장소 후보를 고른다)
 029. TADEU: Aí, pessoal da pimenta! Tô vendo você num prato de pique macho, e olha, parece uma obra de arte, mas é uma obra de arte que vai te dar azia. Quer que eu mande o nome do remédio?
-     타데우: 어이, 고추 팀! 삐께 마초 접시 앞에 있는 네가 보여. 예술 작품 같긴 한데 속쓰림을 줄 작품이야. 약 이름 보내 줄까?
+     타데우: 어이, 고추 팀! 피케 마초 접시 앞에 있는 게 보이는데, 예술 작품 같지만 속쓰림을 줄 작품이야. 약 이름 보내 줄까?
 
-030. KAIO: Já tomei, Tadeu, eu sou um profissional. A carne está uma delícia, e a pimenta, pelo que eu entendi, é um tipo de carinho com ameaça. Mas vamos ao que importa: os locais do ponto morto.
-     카이우: 이미 먹었어, 타데우, 나는 프로야. 고기는 맛있고, 내가 이해한 바로는 고추는 협박이 섞인 애정 같아. 하지만 중요한 얘기로 가자. 데드드롭 장소들.
+030. KAIO: Já tomei, Tadeu, eu sou um profissional. A carne está uma delícia, e a pimenta, pelo que eu entendi, é um tipo de carinho com ameaça. Mas vamos ao que importa: os locais pra passagem de mão.
+     카이우: 벌써 먹었어, 타데우, 나는 프로야. 고기는 맛있고 고추는 내가 이해하기로 위협이 섞인 애정이야. 그보다 중요한 얘기로 가자. 스치는 전달 장소 말이야.
 
-031. TADEU: Eu fiz um mapa da região da praça, e escolhi cinco candidatos. O primeiro é a banca de livros usados que fica na lateral da catedral, que tem movimento o dia inteiro, e ninguém repara em quem mexe nos livros. Segundo, um banco de praça com uma ripa solta.
-     타데우: 광장 지역 지도를 만들어서 후보 다섯 곳을 골랐어. 첫째는 대성당 옆의 헌책 노점인데 하루 종일 사람이 많고 책을 만지는 사람은 아무도 신경 안 써. 둘째는 널빤지가 헐거운 광장 벤치.
+031. TADEU: Eu fiz um mapa da praça e escolhi três candidatos. O primeiro é a banca de livros usados na lateral da catedral, que tem fluxo de gente o dia inteiro e um corredor estreito entre as caixas. Dois corpos passam ali ombro com ombro e ninguém acha estranho.
+     타데우: 광장 지도를 만들어서 후보 세 곳을 골랐어. 첫째는 대성당 옆 헌책 노점인데 하루 종일 사람이 많고 상자 사이 통로가 좁아. 두 사람이 어깨를 맞대고 지나가도 아무도 이상하게 안 봐.
 
-032. KAIO: Banco de praça é meio clichê, né? Se existe um filme com um banco de praça e uma ripa solta, alguém já pensou nisso.
-     카이우: 광장 벤치는 좀 클리셰잖아? 벤치 널빤지가 헐거운 영화가 있다면 누군가 이미 생각한 거야.
+032. KAIO: Corredor estreito me agrada. E os outros dois?
+     카이우: 좁은 통로는 마음에 들어. 나머지 둘은?
 
-033. TADEU: Sim, mas clichê funciona quando é invisível pra quem não procura. O problema não é ser conhecido, é ser vigiado. Eu fiz uma varredura de câmeras: a praça tem poucas, e as que existem apontam pra entrada do banco, não pro banco.
-     타데우: 맞아, 근데 클리셰는 찾지 않는 사람에게 보이지 않을 때 통해. 문제는 알려졌다는 게 아니라 감시당한다는 거야. 카메라를 훑어봤는데 광장에는 몇 대 안 되고, 있는 것도 벤치가 아니라 은행 입구를 향해.
+033. TADEU: A porta giratória do banco da esquina e a escada rolante do shopping, mas a escada tem câmera apontada pros degraus. Eu descartei. Na banca, as câmeras pegam a entrada da praça, e não o balcão.
+     타데우: 모퉁이 은행의 회전문이랑 쇼핑몰 에스컬레이터인데, 에스컬레이터는 계단 쪽으로 카메라가 향해 있어서 뺐어. 노점은 카메라가 광장 입구만 찍고 판매대는 안 찍어.
 
-034. KAIO: Faz sentido. E a banca de livros? Eu gosto mais dessa, porque eu posso comprar um livro e ninguém estranha um cara com um livro na mão. Mas e a dona da banca? Ela pode ver o material.
-     카이우: 이해가 돼. 그럼 책 노점은? 나는 이게 더 마음에 들어, 책을 사면 아무도 책 든 남자를 이상하게 여기지 않으니까. 근데 노점 주인은? 물건을 볼 수 있잖아.
+034. KAIO: E a dona da banca? Ela vai ver duas sacolas iguais se cruzando em frente ao balcão dela.
+     카이우: 노점 주인은? 자기 판매대 앞에서 똑같은 가방 두 개가 스치는 걸 볼 텐데.
 
-035. TADEU: Aí é que tá. A dona Filomena trabalha ali há trinta anos, e ela não olha pra nada. Eu fiz uma checagem de fundo: nenhum antecedente, nenhuma ligação com polícia. Ela é só uma senhora que gosta de romance e de sossego.
-     타데우: 거기가 문제야. 필로메나 부인은 거기서 30년 일했고 아무것도 안 봐. 배경 확인을 했는데 전과도 경찰과의 연결도 없어. 그냥 소설과 평온을 좋아하는 아주머니야.
+035. TADEU: A dona Filomena trabalha ali há trinta anos e não olha pra nada. Eu fiz checagem de fundo: nenhum antecedente, nenhuma ligação com polícia. Pra ela, vocês são dois fregueses folheando poesia, e a sacola é só uma sacola.
+     타데우: 필로메나 부인은 거기서 30년 일했고 아무것도 안 봐. 신원 조회도 했어. 전과도 경찰 연줄도 없어. 그분에게 두 사람은 시집을 넘기는 손님이고 가방은 그냥 가방이야.
 
-036. KAIO: Então o plano é: o Wilmer deixa um envelope dentro de um livro específico, e eu pego esse livro como um cliente normal, pagando e saindo. E o sinal?
-     카이우: 그럼 계획은 윌메르가 특정 책 안에 봉투를 넣고 내가 평범한 손님처럼 그 책을 사서 나오는 거네. 신호는?
+036. KAIO: Então o objeto é uma antologia grossa de poesia, embrulhada em papel pardo. Eu levo uma igual e troco por aquela que ele estiver carregando.
+     카이우: 그럼 물건은 갈색 종이로 싼 두꺼운 시 선집이야. 나도 똑같은 걸 들고 가서 그가 든 것과 바꾸는 거고.
 
-037. TADEU: O sinal de carga é uma marca de giz azul no poste do lado da farmácia, que fica a duas quadras e que ele passa todo dia de manhã. O sinal de coleta é um elástico azul de cabelo no corrimão da escada da catedral. Parece coisa de criança, e é isso mesmo que eu quero.
-     타데우: 적재 신호는 약국 옆 전봇대의 파란 분필 표시인데, 두 블록 떨어져 있고 그는 매일 아침 지나가. 수거 신호는 대성당 계단 난간의 파란 머리끈이야. 어린애 같지만 내가 원하는 게 바로 그거야.
+037. TADEU: Isso. Duas antologias iguais, ambas de lombada azul, que eu já comprei. A troca é um gesto só: a mão esquerda solta o seu livro e a direita fecha no dele, enquanto vocês dois olham pro mesmo caixote de poemas.
+     타데우: 맞아. 파란 책등의 똑같은 선집 두 권을 내가 이미 샀어. 교환은 동작 하나야. 왼손이 네 책을 놓고 오른손이 그의 책을 잡는 동안 둘이 같은 시집 상자를 보는 거지.
 
-038. KAIO: E se um garoto apagar o giz sem querer, ou alguém levar o elástico? Eu já vi criança mexendo em tudo.
-     카이우: 그리고 애가 모르고 분필을 지우거나 누가 머리끈을 가져가면? 애들이 뭐든 만지는 걸 봤어.
+038. KAIO: E como é que eu sei, de longe, que é ele, e que o dia é o certo?
+     카이우: 멀리서 그 사람이 맞고 그날이 맞는다는 걸 어떻게 알지?
 
-039. TADEU: Por isso eu combinei dois sinais por etapa, um principal e um reserva. Se o giz sumir, ele usa um adesivo de fruta na lixeira. E eu tô falando de adesivo de banana, porque só gente do mercado entende banana como sinal.
-     타데우: 그래서 단계마다 주 신호와 예비 신호 두 개를 정했어. 분필이 없어지면 쓰레기통에 과일 스티커를 붙여. 바나나 스티커 얘기야, 시장 사람만 바나나를 신호로 이해하거든.
+039. TADEU: Pelo sinal de roupa: boné cinza e jaqueta jeans, e uma fita azul de cabelo amarrada na alça da sacola dele. Sem a fita, você não troca, e eu te aviso no ouvido. É o mesmo princípio de sempre, Kaio: quem se aproxima primeiro é quem já reconheceu o outro.
+     타데우: 옷 신호로 알아. 회색 모자에 청재킷, 가방 손잡이에 묶은 파란 머리끈. 끈이 없으면 교환하지 말고, 내가 귀에 알려 줄게. 늘 같은 원리야, 카이우. 먼저 다가가는 쪽이 이미 상대를 알아본 사람이지.
 
-040. KAIO: Adesivo de banana. Eu amo esse nível de planejamento. Só que o Wilmer ainda nem aceitou, Tadeu. A gente está desenhando uma casa pra um cara que nem sabe que vai se mudar.
-     카이우: 바나나 스티커라니. 이런 수준의 계획이 좋아. 다만 윌메르는 아직 수락도 안 했어, 타데우. 이사 갈 줄도 모르는 사람을 위한 집을 설계하는 거야.
+040. KAIO: Perfeito. Só que o Wilmer ainda nem aceitou, Tadeu. A gente está desenhando uma casa pra um cara que nem sabe que vai se mudar.
+     카이우: 좋아. 근데 윌메르는 아직 받아들이지도 않았어, 타데우. 이사 갈 줄도 모르는 사람 집을 설계하는 거네.
 
-041. TADEU: É isso que a gente faz, uai. Prepara o terreno e espera o cara dizer sim. Se ele disser não, a gente já tem o plano de reserva. Eu gosto de trocar figurinha com você porque você pergunta o que eu esqueci.
-     타데우: 우리가 하는 일이 그거지, 우아이. 땅을 닦아 놓고 상대가 예스라고 말하길 기다려. 아니라고 하면 예비 계획이 이미 있어. 나는 너랑 의견을 주고받는 게 좋아, 내가 잊은 걸 물어보니까.
+041. TADEU: É isso que a gente faz, uai. Prepara o terreno e espera o cara dizer sim. Se ele disser não, a gente guarda o desenho na gaveta. Eu gosto de trocar figurinha com você porque você pergunta o que eu esqueci.
+     타데우: 그게 우리 일이잖아. 땅을 닦아 놓고 그 사람이 좋다고 하길 기다리는 거지. 싫다고 하면 설계도는 서랍에 넣고. 네가 내가 놓친 걸 물어서 너랑 의견을 나누는 게 좋아.
 
-042. KAIO: Então vou perguntar mais uma: o que acontece se o Wilmer for o tipo de cara que entrega o nosso material pra quem pagar mais?
-     카이우: 그럼 하나 더 묻겠어. 윌메르가 더 많이 주는 사람에게 우리 물건을 넘기는 부류라면 어떻게 돼?
+042. KAIO: Então vou perguntar mais uma: e se o Wilmer for o tipo de cara que entrega o nosso material pra quem pagar mais?
+     카이우: 그럼 하나 더 물을게. 윌메르가 더 많이 주는 사람에게 우리 자료를 넘기는 타입이면?
 
-043. TADEU: A gente passa só material de teste nas primeiras vezes, coisa que não machuca ninguém. Se o material de teste vazar, a gente sabe quem vazou, e vê o caminho. Isso é rastreamento básico, Kaio, é como colocar uma gota de tinta num rio.
-     타데우: 처음 몇 번은 시험용 자료만 줘, 누구도 다치지 않는 것으로. 시험 자료가 새면 누가 샜는지 알고 경로를 봐. 이건 기초 추적이야, 카이우, 강에 잉크 한 방울을 떨어뜨리는 거나 마찬가지지.
+043. TADEU: A gente passa só material de teste nas primeiras vezes, coisa que não machuca ninguém. Se vazar, a gente sabe por onde. É como pôr uma gota de tinta num rio, Kaio.
+     타데우: 처음 몇 번은 시험용 자료만 넘겨서 아무도 다치지 않게 해. 새면 어디로 샜는지 알 수 있어. 강에 잉크 한 방울 떨어뜨리는 것과 같아, 카이우.
 
 ### 장면 4 — 산타크루스, 소형 비행장 격납고, 오후 4시 (윌메르 초케와 첫 만남)
 044. WILMER: [em espanhol] O senhor é o brasileiro. Chegou pontual, e nesta cidade isso já é motivo de suspeita. Fique onde está, por favor. Quero ver o seu rosto com a luz do hangar antes que diga qualquer coisa.
@@ -246,121 +246,121 @@
 073. WILMER: [em espanhol] Então estamos no mesmo barco, embora em lados diferentes do convés. Mas não quero que você ponha a sua vida na minha mão. Um homem que não sabe se lhe restam dois meses não é bom sócio.
      윌메르: [스페인어] 그럼 같은 배에 있는 거네요, 갑판 반대편에 있을 뿐. 하지만 당신이, 아니 자네가 목숨을 내 손에 맡기는 건 원치 않아요. 두 달이 남았는지도 모르는 사람은 좋은 파트너가 아닙니다.
 
-074. KAIO: [em espanhol] Eu não peço a vida toda, peço uma coisa pequena. Que quando receber a próxima mensagem, você nos conte. Não precisa vir me ver. Vamos organizar um lugar pra deixar o material, sem que ninguém nos veja juntos.
+074. KAIO: [em espanhol] Eu não peço a vida toda, peço uma coisa pequena. Que quando receber a próxima mensagem, você nos conte. Não precisa vir me ver. Vamos organizar uma passagem rápida do material, sem que ninguém nos veja juntos.
      카이우: [스페인어] 인생 전부를 달라는 게 아니야, 작은 걸 부탁해. 다음 메시지를 받으면 우리에게 알려 줘. 나를 보러 올 필요는 없어. 아무도 우리를 같이 보지 못하게 물건을 놓을 장소를 마련할 거야.
 
-075. WILMER: [em espanhol] Um lugar pra deixar, como nos filmes. Já imagino a cena. Está bem, Moreira, está bem. Me dê três dias pra pensar, e se eu decidir que sim, eu mesmo digo onde.
-     윌메르: [스페인어] 영화처럼 물건을 놓는 장소라. 장면이 벌써 떠오르네요. 좋아요, 모레이라, 좋습니다. 생각할 시간을 사흘 줘요. 하겠다고 하면 장소는 제가 직접 알려 줄게요.
+075. WILMER: [em espanhol] Uma passagem de mão, como nos filmes. Já imagino a cena. Está bem, Moreira, está bem. Me dê três dias pra pensar, e se eu decidir que sim, eu mesmo digo onde e quando.
+     윌메르: [스페인어] 영화처럼 스치며 건네는 거라. 장면이 벌써 떠오르네요. 좋아요, 모레이라, 좋습니다. 생각할 시간을 사흘 줘요. 하겠다고 하면 장소는 제가 직접 알려 줄게요.
 
-076. KAIO: [em espanhol] Três dias. Está bem. Mas se me permite uma sugestão: o lugar tem que ser público, com muito movimento, e fácil de esquecer. Eu já tenho uma ideia, uma banca de livros usados perto da catedral.
+076. KAIO: [em espanhol] Três dias. Está bem. Mas se me permite uma sugestão: o lugar tem que ser público, com muito movimento, e fácil de esquecer. Eu já tenho uma ideia, a banca de livros usados perto da catedral, onde duas pessoas podem se cruzar sem ninguém notar.
      카이우: [스페인어] 사흘. 좋아. 그런데 제안 하나 해도 될까? 장소는 공개적이고 사람이 많고 쉽게 잊혀야 해. 나는 이미 생각이 있어, 대성당 근처의 헌책 노점이야.
 
 077. WILMER: [em espanhol] A dona Filomena? Que ironia, compro romances dela há dez anos. Se tem algo de que estou certo, é que ela não olha pra ninguém. Bom, falaremos disso a toque de caixa, que o tempo está curto. Agora vá, que vem meu mecânico.
      윌메르: [스페인어] 필로메나 부인요? 아이러니하군요, 저는 10년째 그분께 소설을 사요. 확신하는 건 그분이 누구도 쳐다보지 않는다는 거예요. 좋아요, 곧 얘기하죠, 서두르지 말고요. 이제 가세요, 정비사가 오네요.
 
-### 장면 6 — 산타크루스, 호텔 방, 밤 9시 (엘레나, 타데우, 카밀라와 통화하며 데드드롭 세부를 확정한다)
+### 장면 6 — 산타크루스, 호텔 방, 밤 9시 (엘레나, 타데우, 카밀라와 통화하며 스치는 전달의 세부를 확정한다)
 078. CAMILA: Kaio, o Tadeu me contou que o piloto aceitou pensar. É mais do que consegui em seis meses. Me conte tudo, sem guardar nada, que eu preciso explicar aos meus chefes por que dei o nome dele.
-     카밀라: [스페인어] 카이우, 타데우가 조종사가 생각해 보기로 했다고 알려 줬어요. 제가 6개월 동안 못 한 것보다 많은 거예요. 전부 말해 줘요, 숨기지 말고요. 제 상사들에게 왜 그의 이름을 줬는지 설명해야 하니까요.
+     카밀라: 카이우, 타데우가 조종사가 생각해 보겠다고 했다고 알려 줬어요. 제가 6개월 동안 얻은 것보다 많아요. 하나도 빼지 말고 다 말해 줘요, 제 윗사람들에게 왜 그의 이름을 줬는지 설명해야 하니까요.
 
 079. KAIO: Eu conto, Camila. Primeiro, ele usa vos, e passamos ao vos no meio da conversa, o que me deu a sensação de que ganhamos um pouco de confiança. Segundo, ele mencionou uma palavra: "o Jardim". Alguém diz a ele que "o Jardim precisa da carga a tempo".
-     카이우: [스페인어] 얘기할게요, 카밀라. 첫째, 그는 vos를 쓰고 대화 중간에 우리도 vos로 넘어가서 약간의 신뢰를 얻은 느낌이 들었어요. 둘째, "정원"이라는 단어를 언급했어요. 누군가 그에게 "정원은 제때 화물이 필요하다"고 한대요.
+     카이우: 말할게요, 카밀라. 첫째, 그는 vos를 쓰고 대화 중간에 우리도 vos로 넘어갔어요. 신뢰가 조금 생긴 느낌이었죠. 둘째, 그가 한 단어를 언급했어요. "정원"이요. 누가 그에게 "정원은 화물이 제때 와야 한다"고 말한대요.
 
 080. CAMILA: Essa palavra me soa familiar, mas não sei de onde. Deixa eu revisar minhas anotações. Mas há algo que me preocupa mais: ele disse que mudaram uma rota na véspera da saída. Quem conhece a agenda de um piloto é gente de dentro.
-     카밀라: [스페인어] 그 단어는 낯익은데 어디서인지 모르겠어요. 메모를 확인해 볼게요. 하지만 더 걱정되는 게 있어요. 출발 전날 밤 경로를 바꿨다고 했죠. 조종사의 일정을 아는 사람은 내부 사람이에요.
+     카밀라: 그 단어가 귀에 익은데 어디서 들었는지 모르겠어요. 메모를 다시 볼게요. 하지만 더 걱정되는 게 있어요. 출발 전날 경로가 바뀌었다고 했죠. 조종사의 일정을 아는 건 내부 사람이에요.
 
-081. TADEU: Isso não é detalhe pequeno, Camila. Vazamento de calendário é o que me faz perder o sono. Eu quero que o Kaio use só dados de teste por duas semanas, pra eu mapear se a informação sai daqui, do Wilmer ou da gente.
-     타데우: 작은 세부가 아니야, 카밀라. 일정 유출은 내가 잠을 못 자게 만드는 거야. 카이우는 2주 동안 시험 데이터만 쓰면 좋겠어. 정보가 여기서, 윌메르에게서, 아니면 우리에게서 새는지 지도를 그리게.
+081. TADEU: Isso não é detalhe pequeno, Camila. Vazamento de calendário é o que me faz perder o sono. Eu quero que o Kaio passe só dados de teste por duas semanas, pra eu mapear se a informação sai daqui, do Wilmer ou da gente.
+     타데우: 작은 문제가 아니에요, 카밀라. 일정 유출은 제가 잠을 못 자는 이유예요. 카이우가 2주 동안 시험 자료만 넘기게 해서, 정보가 여기서 새는지 윌메르 쪽인지 우리 쪽인지 지도를 그리고 싶어요.
 
 082. KAIO: Da gente? Tadeu, você tá achando que o vazamento pode ser nosso?
-     카이우: 우리에게서? 타데우, 유출이 우리 쪽일 수 있다고 생각해?
+     카이우: 우리 쪽? 타데우, 유출이 우리 쪽일 수도 있다고 생각해?
 
-083. TADEU: Eu não tô achando nada, tô eliminando. É assim que a gente trabalha. Se o problema é o Wilmer, o material de teste vaza e eu sei. Se o problema é a Camila, vaza por outro canal. E se for nosso, vaza por um terceiro caminho. Sem teste, a gente fica no escuro.
-     타데우: 나는 아무것도 단정하지 않고 지워 나가는 거야. 우리 일하는 방식이 그래. 문제가 윌메르면 시험 자료가 새고 나는 알아. 카밀라라면 다른 채널로 새고. 우리 쪽이면 세 번째 경로로 새. 시험이 없으면 어둠 속에 있는 거야.
+083. TADEU: Eu não tô achando nada, tô eliminando. É assim que a gente trabalha. Sem teste, a gente fica no escuro.
+     타데우: 아무것도 생각 안 해, 소거하는 중이야. 우리가 일하는 방식이잖아. 시험 없이는 깜깜한 채로 있게 돼.
 
-084. CAMILA: Eu não me ofendo. Eu mesma faria o mesmo, e já fiz com outros. Meu histórico não está limpo, e não me ofende que alguém queira checar. Só peço uma coisa: quando eu estiver limpa, me avisem, que eu quero dormir.
-     카밀라: 기분 나쁘지 않아요. 저라도 똑같이 했을 거고 다른 사람들에게 해 봤어요. 제 이력도 깨끗하지 않고 누가 확인하는 게 불쾌하지 않아요. 하나만 부탁해요. 제가 결백하면 알려 줘요, 자고 싶으니까요.
+084. CAMILA: Eu não me ofendo. Eu mesma faria o mesmo, e já fiz com outros. Só peço uma coisa: quando eu estiver limpa, me avisem, que eu quero dormir.
+     카밀라: 기분 안 나빠요. 저라도 그랬을 거고 다른 사람들에게 해 보기도 했어요. 하나만 부탁해요. 제가 깨끗하다고 나오면 알려 줘요, 저도 좀 자고 싶으니까.
 
-085. KAIO: Aviso com prazer. Agora, o ponto morto. A banca da dona Filomena, o giz azul na lateral da farmácia, o elástico azul na escada da catedral. Camila, você já conhece essa banca?
-     카이우: 기꺼이 알려요. 이제 데드드롭이에요. 필로메나 부인의 노점, 약국 옆면의 파란 분필, 대성당 계단의 파란 머리끈. 카밀라, 이 노점을 알아요?
+085. KAIO: Aviso com prazer. Agora, a passagem de mão. A banca da dona Filomena, a antologia de lombada azul, a fita azul na alça. Camila, você conhece essa banca?
+     카이우: 기쁘게 알려 줄게요. 이제 스치는 전달이요. 필로메나 부인의 노점, 파란 책등의 선집, 손잡이의 파란 끈. 카밀라, 그 노점 알아요?
 
-086. CAMILA: Eu conheço pelo nome. Já comprei um livro ali quando era estudante, e a dona me vendeu um romance de amor que eu detestei. Ela tem memória de elefante pra título, mas não pra rosto, e isso é um dom.
-     카밀라: 이름은 알아요. 학생 때 거기서 책을 샀는데 부인이 제가 싫어한 연애 소설을 팔았죠. 제목은 코끼리 기억력인데 얼굴은 못 외우고, 그건 재능이에요.
+086. CAMILA: Conheço pelo nome. Comprei um livro ali quando era estudante, e a dona me vendeu um romance de amor que eu detestei. Ela tem memória de elefante pra título, mas não pra rosto, e isso é um dom.
+     카밀라: 이름만 알아요. 학생 때 거기서 책을 샀는데 제가 싫어하는 연애소설을 팔았죠. 제목은 코끼리처럼 기억하지만 얼굴은 못 외우는데, 그건 재능이에요.
 
-087. KAIO: Ótimo. E qual livro a gente usa? Tem que ser um que ninguém compre, mas que não pareça esquecido.
-     카이우: 좋아요. 어떤 책을 쓸까요? 아무도 안 사지만 잊힌 것처럼 보이지는 않는 책이어야 해요.
+087. TADEU: E o ensaio vem agora: Kaio, cinco passadas até o caixote, mão esquerda solta, direita pega, e você segue andando por mais dez passos sem virar a cabeça. Eu cronometrei: a troca inteira dura dois segundos.
+     타데우: 이제 연습이야. 카이우, 상자까지 다섯 걸음, 왼손은 놓고 오른손은 잡고, 고개를 돌리지 않고 열 걸음 더 걸어. 내가 재 봤는데 교환 전체가 2초야.
 
-088. TADEU: Um livro de poesia de um poeta médio. O Wilmer escolhe, mas eu sugeri uma antologia grossa, com a lombada gasta. Se alguém pegar, abre na primeira página, vê versos e devolve. Ninguém lê antologia de poesia no meio da praça.
-     타데우: 평범한 시인의 시집이야. 윌메르가 고르지만 나는 책등이 닳은 두꺼운 선집을 제안했어. 누가 집으면 첫 페이지를 열어 시구를 보고 돌려놓지. 광장 한복판에서 시 선집을 읽는 사람은 없어.
+088. HELENA: Eu estava ouvindo em silêncio, mas quero meter o bedelho num detalhe. O envelope tem que ficar no meio do livro, página oitenta e tal, sem volume. E se qualquer um dos dois hesitar, não troca. Hesitação é o que a câmera enxerga.
+     엘레나: 조용히 듣고 있었지만 한 가지 참견할게. 봉투는 책 한가운데, 80쪽 언저리에 부피 없이 있어야 해. 그리고 둘 중 하나라도 망설이면 교환하지 마. 카메라가 보는 건 망설임이야.
 
-089. HELENA: Eu estava ouvindo em silêncio, mas quero meter o bedelho num detalhe. O envelope tem que ser fino, sem volume, e a página escolhida tem que ser no meio do livro. Nada de começo ou fim, que é onde a gente costuma procurar.
-     엘레나: 조용히 듣고 있었지만 세부 하나에 참견하겠어. 봉투는 얇고 두께가 없어야 하고 선택한 페이지는 책 중간이어야 해. 처음이나 끝은 안 돼, 사람들이 보통 거기서 찾으니까.
+089. KAIO: Anotado, doutora. Antes da passagem, eu ainda vou fazer um percurso de checagem de quarenta minutos. Se aparecer alguém, eu nem chego perto da banca.
+     카이우: 적었습니다, 박사님. 전달 전에 40분짜리 확인 경로도 걸을 거예요. 누가 나타나면 노점 근처에도 안 갈 겁니다.
 
-090. KAIO: Anotado, doutora. E uma coisa que eu quero propor: antes de eu buscar o envelope, eu vou fazer um percurso de checagem de quarenta minutos, só pra ter certeza de que ninguém me segue. Se tiver alguém, eu não vou ao ponto.
-     카이우: 적어 두겠습니다, 박사님. 제안 하나 드리면, 봉투를 가져오기 전에 40분짜리 점검 경로를 돌아서 아무도 따라오지 않는지 확인하겠습니다. 누가 있으면 장소에 가지 않겠습니다.
+090. HELENA: É assim que se faz. E repara na ordem: primeiro o rosto entediado, depois a mão. Quem começa pela mão, entrega o que está fazendo.
+     엘레나: 그렇게 하는 거야. 순서도 기억해. 먼저 지루한 얼굴, 그다음이 손이야. 손부터 시작하는 사람은 자기가 무슨 짓을 하는지 광고하는 거지.
 
-091. HELENA: É assim que se faz. E se alguém aparecer, você não abandona o material, só adia. O ponto morto tem paciência.
-     엘레나: 그렇게 하는 거야. 그리고 누가 나타나도 자료를 포기하지 말고 미루기만 해. 데드드롭에는 인내심이 있으니까.
+091. KAIO: Rosto entediado eu tenho de nascença, doutora. A minha mãe diz que é herança do meu pai, e do Azulão da Tijuca nas segundas-feiras.
+     카이우: 지루한 얼굴은 타고났어요, 박사님. 어머니는 아버지한테서 물려받은 거고, 월요일의 아줄랑 다 치주카 탓도 있다고 하세요.
 
-### 장면 7 — 산타크루스, 중앙 광장과 대성당 주변, 사흘 뒤 오전 10시 (카이우가 신호를 확인하고 봉투를 수거한다)
-092. TADEU: Kaio, tô com você no ouvido. Sinal de carga confirmado: o giz azul apareceu no poste da farmácia hoje às sete e dez, câmera da farmácia pegou um homem de boné e jaqueta, mais ou menos um e setenta, que bate com o Wilmer.
-     타데우: 카이우, 귀로 연결돼 있어. 적재 신호 확인됐어. 오늘 7시 10분에 약국 전봇대에 파란 분필이 나타났고 약국 카메라에 모자와 재킷 차림 키 170쯤 남자가 찍혔는데 윌메르와 맞아.
+### 장면 7 — 산타크루스, 중앙 광장과 대성당 주변, 사흘 뒤 오전 10시 (카이우가 노점 앞에서 윌메르와 스치는 전달을 한다)
+092. TADEU: Kaio, tô com você no ouvido. Chegou uma mensagem do Wilmer pelo mensageiro: "Dez horas, banca da catedral". Câmera da farmácia pegou um homem de boné cinza e jaqueta jeans, mais ou menos um e setenta, que bate com ele, e a fita azul está na alça.
+     타데우: 카이우, 귀로 같이 있어. 윌메르가 메신저로 "10시, 대성당 노점"이라고 보냈어. 약국 카메라에 회색 모자와 청재킷, 키 170쯤 되는 남자가 잡혔는데 그와 맞고, 손잡이에 파란 끈이 있어.
 
 093. KAIO: Boa. Eu estou a duas quadras da praça, caminhando como turista perdido, o que não é difícil porque eu realmente estou meio perdido. Vou entrar na sorveteria pra ver o reflexo da vitrine.
-     카이우: 좋아. 광장에서 두 블록 떨어져 길 잃은 관광객처럼 걷고 있어, 실제로 좀 헤매고 있어서 어렵지 않아. 쇼윈도 반사를 보려고 아이스크림 가게에 들어갈게.
+     카이우: 좋아. 광장에서 두 블록 떨어진 곳에서 길 잃은 관광객처럼 걷고 있어. 진짜로 좀 길을 잃어서 어렵지 않아. 진열창 반사를 보려고 아이스크림 가게에 들어갈게.
 
-094. TADEU: Entra, mas não demora. Quem entra numa sorveteria e não compra sorvete levanta suspeita. Pede alguma coisa de sabor local, tipo cupuaçu, que lá tem.
-     타데우: 들어가, 하지만 오래 있지 마. 아이스크림 가게에 들어가 놓고 안 사면 의심을 사. 지역 맛으로 하나 시켜, 쿠푸아수 같은 거, 거기 있잖아.
+094. TADEU: Entra, mas não demora. Quem entra numa sorveteria e não compra sorvete levanta suspeita. Pede alguma coisa de sabor local, tipo cupuaçu.
+     타데우: 들어가, 하지만 오래 있지 마. 아이스크림 가게에 들어가 놓고 안 사면 의심을 사. 쿠푸아수 같은 현지 맛으로 시켜.
 
 095. KAIO: Vou pedir de cupuaçu, e vou lamber esse sorvete como se fosse a coisa mais importante da minha vida. Nada de olhar pra trás, só pra frente, e de vez em quando pro vidro.
-     카이우: 쿠푸아수로 시킬게. 그리고 인생에서 제일 중요한 일인 것처럼 핥아 먹을게. 뒤는 안 보고 앞만, 가끔 유리만 볼 거야.
+     카이우: 쿠푸아수로 시킬게. 인생에서 제일 중요한 일인 것처럼 핥을 거야. 뒤는 안 보고 앞만, 가끔 유리만 볼게.
 
 096. TADEU: Beleza, sem dar bandeira. Eu tô olhando a câmera da esquina. Tem uma mulher com um carrinho de bebê e um rapaz de moto parado, mas nenhum dos dois te acompanhou nas últimas quatro quadras. Por enquanto, limpo.
-     타데우: 좋아, 티 내지 말고. 모퉁이 카메라를 보고 있어. 유모차 끄는 여자와 멈춰 있는 오토바이 청년이 있는데 둘 다 최근 네 블록 동안 널 따라오지 않았어. 지금까지는 깨끗해.
+     타데우: 좋아, 티 내지 말고. 모퉁이 카메라를 보고 있어. 유모차 끄는 여자와 멈춰 선 오토바이 청년이 있는데 둘 다 최근 네 블록 동안 널 따라오지 않았어. 일단 깨끗해.
 
-097. KAIO: Sorvete na mão, vou sair pela porta lateral. Estou virando à esquerda e entrando na rua da catedral. O banco da praça está livre, e a banca da dona Filomena está montada, com os livros em caixote.
-     카이우: 아이스크림을 들고 옆문으로 나갈게. 왼쪽으로 돌아 대성당 거리로 들어가. 광장 벤치는 비었고 필로메나 부인의 노점은 책 상자를 펼쳐 놨어.
+097. KAIO: Sorvete na mão, saindo pela porta lateral. A banca da dona Filomena está montada, com os livros em caixote, e eu estou com a minha antologia de lombada azul debaixo do braço.
+     카이우: 아이스크림을 들고 옆문으로 나가는 중이야. 필로메나 부인의 노점이 펼쳐져 있고 책은 상자에 있어. 나는 파란 책등 선집을 팔 아래 끼고 있어.
 
-098. TADEU: Confirma o sinal de coleta antes. O elástico azul vai no corrimão, mas só depois que você pegar o envelope. Se você colocar o elástico antes, o Wilmer vai achar que já pegou, e se der errado, ele fica no escuro.
-     타데우: 수거 신호는 먼저 확인해. 파란 머리끈은 봉투를 가져온 뒤에만 난간에 달아. 먼저 달면 윌메르가 이미 가져갔다고 생각하고, 틀어지면 그가 어둠 속에 남아.
+098. TADEU: Atenção: o Wilmer entrou na praça pelo lado da farmácia, sacola com fita azul na mão direita. Ele está a quarenta metros e vem na sua direção. Você chega no caixote de poemas, finge que lê, e deixa ele chegar.
+     타데우: 주의해. 윌메르가 약국 쪽으로 광장에 들어왔고 오른손에 파란 끈 달린 가방을 들었어. 40미터 거리에서 네 쪽으로 오고 있어. 시 상자 앞에 가서 읽는 척하고 그가 오게 둬.
 
-099. KAIO: Entendi, a ordem é pegar, depois sinalizar. Estou na banca. [em espanhol] Bom dia, senhora. A senhora tem alguma antologia de poesia? Estou procurando um presente pra minha mãe.
-     카이우: 알겠어, 순서는 가져오고 신호하는 거야. 노점에 도착했어. [스페인어] 안녕하세요, 부인, 시 선집 있나요? 어머니께 드릴 선물을 찾고 있어요.
+099. KAIO: Estou no caixote. [em espanhol] Bom dia, senhora. Esta antologia de poemas de rio é boa? Estou procurando um presente pra minha mãe.
+     카이우: 상자 앞이야. [스페인어] 안녕하세요, 부인. 이 강에 관한 시 선집이 좋은가요? 어머니께 드릴 선물을 찾고 있어요.
 
-100. FILOMENA: [em espanhol] Bom dia, jovem. Poesia eu tenho, mas hoje pouca gente a quer. Aquela antologia gorda ali, a azul, ninguém toca há meses. Se quiser, deixo por um bom preço, porque já pesa na caixa.
-     필로메나: [스페인어] 안녕하세요, 젊은이. 시는 있지만 오늘날 원하는 사람이 적어요. 저기 두꺼운 파란 선집은 몇 달째 아무도 안 만졌어요. 원하면 좋은 값에 드릴게요, 이미 상자에서 무겁거든요.
+100. FILOMENA: [em espanhol] Bom dia, jovem. Poesia eu tenho, mas hoje pouca gente a quer. Pode folhear à vontade, e se não gostar, é só colocar de volta no caixote.
+     필로메나: [스페인어] 안녕하세요, 젊은이. 시집은 있지만 요즘은 찾는 사람이 적어요. 마음껏 넘겨 보고 마음에 안 들면 상자에 도로 두세요.
 
-101. KAIO: [em espanhol] É justamente o que procuro. Minha mãe ama poemas, embora nunca leia. Vai gostar do peso. Quanto é, senhora?
-     카이우: [스페인어] 제가 찾던 거예요. 어머니는 시를 사랑하지만 읽지는 않으세요. 무게가 마음에 드실 거예요. 얼마예요, 부인?
+101. TADEU: Dez metros. Ele já olhou pra banca, e agora olha pro chão, rosto entediado. Cinco metros. Mão esquerda solta, direita pega, agora.
+     타데우: 10미터. 그가 노점을 봤다가 이제 바닥을 보고 있어, 지루한 얼굴. 5미터. 왼손 놓고 오른손 잡아, 지금.
 
-102. FILOMENA: [em espanhol] Quinze bolivianos, jovem, e levo embrulhado em papel. É pouco, mas é um livro que merece uma casa nova.
-     필로메나: [스페인어] 15볼리비아노예요, 젊은이. 종이에 싸 드릴게요. 적은 돈이지만 새집을 받을 만한 책이에요.
+102. KAIO: [em espanhol] Obrigado, senhora, vou levar esta. Eu estou andando, dez passos, onze, e não virei a cabeça. A sacola dele está na minha mão, e a minha está na dele.
+     카이우: [스페인어] 감사합니다, 부인, 이걸로 할게요. 걷는 중이야, 열 걸음, 열한 걸음, 고개는 안 돌려. 그의 가방이 내 손에 있고 내 가방이 그의 손에 있어.
 
-103. KAIO: Tadeu, estou com o livro nas mãos. A dona embrulhou, e eu não abri ainda. Vou sentar no banco da praça, como quem descansa, e abrir só quando tiver certeza de que ninguém olha.
-     카이우: 타데우, 책이 내 손에 있어. 부인이 포장했고 아직 안 열었어. 쉬는 사람처럼 광장 벤치에 앉아서 아무도 안 본다는 확신이 들 때만 열게.
+103. TADEU: Foi perfeito, dois segundos e meio. O Wilmer saiu pela rua da catedral sem olhar pra trás. Uma coisa me incomoda: um homem de camisa cinza parou na esquina da farmácia faz cinco minutos, e não mexe a mão no celular.
+     타데우: 완벽했어, 2.5초. 윌메르는 뒤돌아보지 않고 대성당 길로 나갔어. 한 가지 걸려. 회색 셔츠 남자가 5분 전부터 약국 모퉁이에 서서 휴대폰에서 손을 안 움직여.
 
-104. TADEU: Boa. Tá limpo. O rapaz da moto foi embora, e a mulher do carrinho entrou na padaria. Uma coisa me incomoda, sim: um homem de camisa cinza parou na esquina da farmácia faz cinco minutos. Ele tá olhando o celular, mas não mexe com a mão.
-     타데우: 좋아. 깨끗해. 오토바이 청년은 갔고 유모차 여자는 빵집에 들어갔어. 하나 신경 쓰이는 건 5분 전부터 약국 모퉁이에 서 있는 회색 셔츠 남자야. 휴대폰을 보는데 손을 안 움직여.
+104. KAIO: Cara de camisa cinza olhando celular sem mexer. Isso eu já vi num treinamento. Eu vou sentar num banco e esperar cinco minutos, e se ele não sair, eu volto pelo outro lado.
+     카이우: 손도 안 움직이고 휴대폰만 보는 회색 셔츠 남자라. 훈련에서 본 적 있어. 벤치에 앉아서 5분 기다리고, 안 떠나면 반대쪽으로 돌아갈게.
 
-105. KAIO: Um cara de camisa cinza olhando o celular sem mexer. Isso eu já vi num treinamento. Eu vou esperar mais cinco minutos aqui, e se ele não sair, eu volto pelo outro lado.
-     카이우: 손도 안 움직이며 휴대폰만 보는 회색 셔츠 남자라. 훈련에서 본 적 있어. 여기서 5분 더 기다리고, 안 떠나면 반대쪽으로 돌아갈게.
+105. TADEU: Isso. Com calma, que a pressa é a mãe do vacilo. Cinco minutos, e eu te digo.
+     타데우: 그래. 침착하게, 서두름은 실수의 어머니야. 5분 뒤에 알려 줄게.
 
-106. TADEU: Isso. Com calma, que a pressa é a mãe do vacilo. Cinco minutos, e eu te digo.
-     타데우: 그래. 차분하게, 서두름은 실수의 어머니야. 5분 뒤에 말해 줄게.
+106. KAIO: Passou o tempo, Tadeu. E agora?
+     카이우: 시간 지났어, 타데우. 이제 어쩌지?
 
-107. KAIO: Passou o tempo, Tadeu. E agora?
-     카이우: 시간 지났어, 타데우. 이제 어때?
+107. TADEU: O de camisa cinza entrou numa lotérica e saiu com um bilhete na mão. Era só um cara apostando, eu chequei o rosto dele nas câmeras. Falso alarme. Pode ir pro hotel.
+     타데우: 회색 셔츠는 복권 가게에 들어가서 표를 들고 나왔어. 그냥 내기하는 사람이었고 카메라로 얼굴도 확인했어. 오경보야. 호텔로 가도 돼.
 
-108. TADEU: O de camisa cinza entrou numa lotérica e saiu com um bilhete na mão. Era só um cara apostando, eu chequei o rosto dele nas câmeras e ele aparece em três fotos de família. Falso alarme. Pode abrir.
-     타데우: 회색 셔츠는 복권방에 들어갔다가 표를 들고 나왔어. 그냥 내기 하는 남자였어, 카메라로 얼굴을 확인했는데 가족 사진 세 장에 나와. 오경보야. 열어도 돼.
+108. KAIO: Indo pro hotel por outro caminho. A antologia que eu recebi tem peso certo, e o livro novo ficou com o Wilmer. Rezando pra que alguém leve a que sobrou no caixote, que a dona Filomena merece vender.
+     카이우: 다른 길로 호텔에 가는 중이야. 받은 선집은 무게가 맞고, 새 책은 윌메르가 가져갔어. 노점 상자에 남은 책은 누가 사 가길 기도할게, 필로메나 부인은 팔 자격이 있어.
 
-109. KAIO: Abrindo. A página oitenta e dois tem um envelope fino, colado de leve, como a Helena queria. Está dentro de um poema sobre o rio. Nada mais, só o envelope.
-     카이우: 여는 중이야. 82쪽에 얇고 살짝 붙은 봉투가 있어, 엘레나 님이 원한 대로. 강에 관한 시 안에 있어. 다른 건 없고 봉투뿐이야.
+109. TADEU: Quando chegar, tranca a porta e só abre o livro na página oitenta e dois, com luva. Eu quero a primeira leitura no seu quarto, e ninguém mais.
+     타데우: 도착하면 문을 잠그고 장갑을 끼고 82쪽만 펴 봐. 첫 확인은 네 방에서 하고 다른 사람은 없었으면 해.
 
-110. TADEU: Guarda o envelope no bolso interno da jaqueta, e deixa o livro no banco, como quem esqueceu. Depois põe o elástico azul no corrimão e vai embora pelo lado oposto. Nada de olhar pra trás.
-     타데우: 봉투는 재킷 안주머니에 넣고 책은 잊은 사람처럼 벤치에 두고 가. 그다음 난간에 파란 머리끈을 달고 반대쪽으로 가. 뒤돌아보지 마.
+110. KAIO: Entendido. Brush pass feito, e a gente nem trocou uma palavra. É o encontro mais silencioso da minha carreira, e o mais romântico, no sentido de que ninguém pagou o almoço.
+     카이우: 알겠어. 브러시 패스 끝났고 우리는 한마디도 안 나눴어. 내 경력에서 가장 조용한 만남이고, 점심값을 아무도 안 냈다는 의미에서 가장 로맨틱해.
 
-111. KAIO: Elástico no corrimão, livro no banco, e eu indo embora devagar. Rezando pra que alguém leve a antologia gorda, que a dona Filomena merece vender.
-     카이우: 난간에 머리끈, 벤치에 책, 나는 천천히 떠나. 누군가 두꺼운 선집을 가져가길 기도하면서. 필로메나 부인이 팔 자격이 있잖아.
+111. TADEU: Ha! Descansa a cabeça, Kaio. Amanhã você olha de novo a mensagem do mensageiro, e a gente vê o que a antologia tem dentro.
+     타데우: 하하! 머리 좀 식혀, 카이우. 내일 메신저 메시지를 다시 보고 선집 안에 뭐가 있는지 보자.
 
 ### 장면 8 — 산타크루스, 호텔 객실, 오후 2시 (봉투 안의 내용을 타데우와 함께 분석한다)
 112. KAIO: Estou no quarto, porta trancada, cortina fechada. Abro o envelope agora. Tem uma folha dobrada em quatro, um cartão de memória pequeno e uma foto antiga, com a borda queimada.

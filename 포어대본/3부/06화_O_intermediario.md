@@ -387,14 +387,14 @@
 117. KAIO: Concordo, chefe. Se a gente ficar aqui, vai olhar só o começo do fio. A ponta do fio, a gente só acha em Manaus, quando o navio descarregar.
      카이우: 동의합니다, 팀장님. 여기 남으면 실의 시작만 보게 돼요. 실의 끝은 배가 하역하는 마나우스에서만 찾을 수 있어요.
 
-118. HELENA: Então, aqui vai o plano. A Vera continua em São Luís por mais dois dias, pra manter o canal com o Cássio por meio da Eliane, e pra analisar as contas que ainda faltam. O Kaio pega o primeiro voo da manhã pra Manaus.
-     엘레나: 그럼 계획은 이래. 베라는 엘리아니를 통해 카시우와의 통로를 유지하고 아직 남은 계정을 분석하러 이틀 더 상루이스에 있어. 카이우는 아침 첫 비행기로 마나우스로 가.
+118. HELENA: Então, aqui vai o plano. Vocês dois ficam em São Luís amanhã, porque sexta-feira é dia de transferência e eu quero olhos no dinheiro. A Vera mantém o canal com o Cássio por meio da Eliane e analisa as contas que ainda faltam. O Kaio só vai pra Manaus no sábado.
+     엘레나: 그럼 계획은 이래. 두 사람은 내일 상루이스에 남아. 금요일은 이체가 나가는 날이라 돈에 눈을 붙여 두고 싶어. 베라는 엘리아니를 통해 카시우와의 통로를 유지하고 남은 계정을 분석해. 카이우는 토요일에야 마나우스로 가.
 
-119. VERA: Chefe, eu preferia ir também, mas eu entendo que não dá pra pôr todos os ovos na mesma cesta. Uma de nós fica aqui, e o outro vai, e a gente se fala por mensagens seguras.
-     베라: 팀장님, 저도 같이 가고 싶지만 모든 달걀을 한 바구니에 담을 순 없다는 걸 이해해요. 한 명은 여기 남고 한 명이 가고, 안전한 메시지로 연락하죠.
+119. VERA: Chefe, eu fico contente de ficar na sexta, porque quero ver o dinheiro se mexer com os meus próprios olhos. E depois, quando o Kaio for, não dá pra pôr todos os ovos na mesma cesta. Uma fica aqui, o outro vai, e a gente se fala por mensagens seguras.
+     베라: 팀장님, 금요일에 남는 게 반가워요. 돈이 움직이는 걸 제 눈으로 보고 싶거든요. 그리고 카이우가 갈 때는 모든 달걀을 한 바구니에 담을 수 없죠. 한 명은 여기 남고 한 명이 가고, 안전한 메시지로 연락하죠.
 
-120. HELENA: Isso mesmo, Vera. E o Kaio vai se encontrar com o Zé do Rio em Manaus, que já trabalhou com a gente antes, e que conhece o rio e o porto como a palma da mão. Eu falo com ele ainda hoje.
-     엘레나: 맞아, 베라. 그리고 카이우는 마나우스에서 전에 함께 일한 적 있고 강과 항구를 손바닥처럼 아는 제 두 히우를 만나. 오늘 안에 내가 그와 이야기할게.
+120. HELENA: Isso mesmo, Vera. E quando o Kaio for, ele vai se encontrar com o Zé do Rio em Manaus, que já trabalhou com a gente antes, e que conhece o rio e o porto como a palma da mão. Eu falo com ele ainda hoje.
+     엘레나: 맞아, 베라. 그리고 카이우는 갈 때 마나우스에서 전에 함께 일한 적 있고 강과 항구를 손바닥처럼 아는 제 두 히우를 만나. 오늘 안에 내가 그와 이야기할게.
 
 121. KAIO: Fico feliz de reencontrar o Zé. Ele é o homem com quem eu aprendi a olhar um rio e ver o que está debaixo dele. Chefe, mais uma pergunta: e o Anselmo? Ele já sabe que a gente está nessa?
      카이우: 제를 다시 만나서 기뻐요. 강을 보고 그 밑에 있는 걸 보는 법을 배운 분이죠. 팀장님, 하나 더요. 안셀무는요? 우리가 이 일을 하는 걸 이미 알고 있나요?
@@ -408,26 +408,26 @@
 124. HELENA: Eu apoio, Vera. Quem ajuda a gente precisa saber que não está sozinho. Mas ninguém faz promessa a ele agora, até o Tadeu verificar os canais legais. Ir com calma é a regra até o fim da semana.
      엘레나: 지지해, 베라. 우리를 돕는 사람은 혼자가 아님을 알아야 해. 하지만 타데우가 법적 경로를 확인할 때까지 지금은 누구도 그에게 약속하지 마. 이번 주 끝까지 서두르지 않는 게 규칙이야.
 
-125. TADEU: Vou olhar isso amanhã cedo, chefe. E, Kaio, eu já reservei o seu voo. Sai às sete e dez da manhã, com conexão curta. Eu mandei a passagem pro seu e-mail seguro, junto com o endereço do hotel que o Zé escolheu.
-     타데우: 내일 아침 일찍 확인할게요, 팀장님. 그리고 카이우, 항공편 예약했어. 오전 7시 10분에 출발하고 환승 시간이 짧아. 전자 항공권을 네 보안 메일로 보냈고, 제가 고른 호텔 주소도 함께야.
+125. TADEU: Vou olhar isso amanhã cedo, chefe. E, Kaio, eu já estou olhando o seu voo de sábado de manhã, com conexão curta. Quando fechar a passagem, mando pro seu e-mail seguro, junto com o endereço do hotel que o Zé escolheu.
+     타데우: 내일 아침 일찍 확인할게요, 팀장님. 그리고 카이우, 토요일 아침 항공편을 보고 있어, 환승 시간이 짧은 걸로. 예약이 끝나면 제 두 히우가 고른 호텔 주소와 함께 네 보안 메일로 보낼게.
 
 126. KAIO: Valeu, Tadeu. Eu me viro. Chefe, doutora, a gente fecha por aqui. E, doutora, obrigado por ter me ensinado a ler uma nota que mente. Hoje foi um dia de aprendizado dobrado.
      카이우: 고마워, 타데우. 알아서 할게. 팀장님, 박사님, 이쯤에서 마칠게요. 그리고 박사님, 거짓말하는 송장 읽는 법을 가르쳐 주셔서 감사해요. 오늘은 배움이 두 배였어요.
 
-127. VERA: Eu que agradeço, Kaio. Você é um bom aluno, e um bom parceiro. Cuide-se em Manaus. Aquele rio é grande, e o que está embaixo é maior ainda.
-     베라: 제가 고마워요, 카이우. 당신은 좋은 학생이고 좋은 파트너예요. 마나우스에서 몸조심해요. 그 강은 크고 그 밑에 있는 건 더 커요.
+127. VERA: Eu que agradeço, Kaio. Você é um bom aluno, e um bom parceiro. Cuide-se quando for a Manaus. Aquele rio é grande, e o que está embaixo é maior ainda.
+     베라: 제가 고마워요, 카이우. 당신은 좋은 학생이고 좋은 파트너예요. 마나우스에 갈 때 몸조심해요. 그 강은 크고 그 밑에 있는 건 더 커요.
 128. KAIO: Chefe, eu preciso dizer uma coisa antes de dormir. Eu gostei muito de trabalhar com a Vera, e com a Eliane, e com a Dona Raimunda. Essa equipe improvisada é uma das melhores que eu já tive.
      카이우: 팀장님, 자기 전에 말씀드릴 게 있어요. 베라, 엘리아니, 라이문다 부인과 일하는 게 정말 좋았어요. 이 즉석 팀은 제가 가져 본 최고의 팀 중 하나예요.
 
 129. HELENA: Eu sei, Kaio. Eu vejo isso no seu relatório, que está mais humano a cada dia. Só não esqueça que quanto mais a gente gosta das pessoas, mais a gente tem que proteger elas. Isso é parte do trabalho.
      엘레나: 알아, 카이우. 네 보고서가 날마다 더 인간적으로 변하는 걸 봐. 다만 사람들을 좋아할수록 더 지켜야 한다는 걸 잊지 마. 그게 일의 일부야.
 
-130. KAIO: Vou lembrar, chefe. E vou dormir um pouco, que amanhã o voo é cedo. Boa noite a todos, e que o navio não tenha nenhuma surpresa pra gente antes de a gente chegar.
-     카이우: 기억할게요, 팀장님. 그리고 내일 비행기가 이르니 조금 잘게요. 모두 안녕히 주무세요, 우리가 도착하기 전에 배가 놀라운 일을 만들지 않기를요.
+130. KAIO: Vou lembrar, chefe. E vou dormir um pouco, que amanhã a sexta vai ser comprida. Boa noite a todos, e que o navio não tenha nenhuma surpresa pra gente antes de a gente chegar.
+     카이우: 기억할게요, 팀장님. 그리고 내일 금요일이 길 테니 조금 잘게요. 모두 안녕히 주무세요, 우리가 도착하기 전에 배가 놀라운 일을 만들지 않기를요.
 
 131. HELENA: Boa noite, Kaio. Se o navio tiver uma surpresa, que ela venha pra nós antes, e não depois. Descansem.
      엘레나: 잘 자, 카이우. 배에 뜻밖의 일이 있다면 나중이 아니라 우리에게 먼저 오길. 쉬어.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 카시우가 냅킨으로 남긴 목록(열 건의 송금, 작은 회사 네 곳, 같은 트럭의 새벽 반출)은 타데우의 조사와 일치하고 위장 회사 한 곳이 추가됐다. 밀봉된 나무 상자와 외지 남자 여덟 명이 MV Estrela Boreal에 승선, 자정에 마나우스로 출항한다. 검사원은 새집과 새 오토바이가 생겼다. 베라는 카시우의 공식 보호를 약속하려 하지만 엘레나가 "법적 경로 확인 전엔 약속 금지"로 제동을 걸었다.
-- 다음 화로 이어지는 끈: 카이우가 첫 비행기로 마나우스에 가서 정보원 제 두 히우와 만나 배의 하역을 지켜본다. 베라는 상루이스에 남아 엘리아니를 통해 카시우와 사흘마다 접촉한다.
+- 다음 화로 이어지는 끈: 금요일 밤 이체(48만 헤알)를 따라가는 작업이 다음 화다. 카이우는 토요일에 마나우스로 가서 정보원 제 두 히우를 만난다. 베라는 엘리아니를 통해 카시우와 접촉을 유지한다.

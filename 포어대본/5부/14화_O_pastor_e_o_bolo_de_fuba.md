@@ -1,13 +1,13 @@
 # 5부 14화 — O pastor e o bolo de fubá (목사와 옥수수 케이크)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 리우데자네이루(투카 동네 카이우 어머니 집, 메이에르의 개신교 교회 "Caminho de Luz", 교회 바자회), 브라질리아(화상 통화)  · 시점/날짜: 결선투표 6~7일 전, 금요일~토요일
+> - 무대: 리우데자네이루(투카 동네 카이우 어머니 집, 메이에르의 개신교 교회 "Caminho de Luz", 교회 바자회), 브라질리아(화상 통화)  · 시점/날짜: 결선투표 9~8일 전, 금요일~토요일
 > - 등장인물: KAIO, DONA NEIDE, DONA JUSSARA(이웃, 개신교 신자), PASTOR ELIAS MONTENEGRO, DUDU PAIVA, ROSANA MEIRELES, HELENA, TADEU, HEITOR AZEVEDO
-> - 난이도: B1+ · 첩보 기술: 컷아웃(cutout, 중간 전달자) + 브러시 패스 — 정보원과 요원이 직접 만나지 않고, 서로를 모르는 중간 사람(목사)을 거쳐 물건을 넘기며, 정해진 공간에서 스치는 순간 교환한다 · 일상 대화 장면: 장면 1(어머니 집 점심: 종교·정치·축구 수다, 카톨릭과 개신교 이웃의 유머), 장면 6(교회 바자회)
+> - 난이도: B1+ · 첩보 기술: 브러시 패스 — 두 사람이 스치는 2초 동안 평범한 동작(케이크 값 치르기) 안에서 물건을 넘기고, 인식 질문과 중단 신호를 미리 정하며 멈추거나 대화하거나 눈을 맞추지 않는 기술 · 일상 대화 장면: 장면 1(어머니 집 점심: 종교·정치·축구 수다, 카톨릭과 개신교 이웃의 유머), 장면 6(교회 바자회)
 > - 말투·방언 포인트: 카이우·네이지(리우: "né", "tá", "meu filho", 샤이싱 S), 엘리아스 목사(차분한 설교체, "irmão"), 호자나(상파울루 전략가의 빠른 말투)
 
 ## 핵심 표현
-- **pôr as cartas na mesa** — 숨기지 않고 사정을 다 털어놓다
+- **bolo de fubá** — 옥수수가루 케이크(브라질 가정식 간식)
 - **ficar com o pé atrás** — 의심하며 경계하다
 - **dar com a língua nos dentes** — 비밀을 무심코 말해 버리다
 - **pisar em ovos** — 매우 조심스럽게 행동하다
@@ -21,7 +21,8 @@
 - **engolir sapo** — 억울해도 참다
 - **dar um jeito** — 어떻게든 방법을 찾다
 - **bater na mesma tecla** — 같은 얘기를 계속 반복하다
-- **cada macaco no seu galho** — 각자 자기 일이나 하자
+- **brush pass** — 스치는 순간의 물건 교환(2초)
+- **ser a ponte** — 다리 역할을 하다, 중간에서 이어 주다
 
 ## 대본
 
@@ -74,7 +75,7 @@
 016. KAIO: Isso é uma vantagem competitiva, Dona Jussara. A senhora nunca engole sapo de torcedor. Eu, que sou do Azulão, engulo sapo desde o primeiro jogo que eu vi, e o prato está sempre cheio.
      카이우: 그건 경쟁 우위예요, 주사라 부인. 부인은 응원하는 사람이 삼키는 억울함을 삼킨 적이 없잖아요. 아줄랑 팬인 저는 처음 본 경기부터 억울함을 삼켜 왔고 접시는 늘 가득해요.
 
-### 장면 2 — 메이에르, 교회 카미뉴 지 루스, 성구실, 금요일 오후 (카이우와 엘리아스, 목사가 컷아웃이 되겠다고 한다)
+### 장면 2 — 메이에르, 교회 카미뉴 지 루스, 성구실, 금요일 오후 (카이우와 엘리아스, 목사가 전달 고리가 되겠다고 한다)
 017. ELIAS: Entre, senhor Kaio, e perdoe a desordem. Aqui é a sala onde eu preparo os sermões, e onde eu guardo as cadeiras que sobram das festas. Sente-se, por favor. A minha esposa deixou uma garrafa de café e uns pães de queijo.
      엘리아스: 들어오세요, 카이우 씨, 어수선한 것은 용서하세요. 여기는 제가 설교를 준비하는 방이고 잔치에서 남은 의자를 보관하는 곳입니다. 앉으세요. 아내가 커피 한 병과 치즈빵을 놓고 갔습니다.
 
@@ -136,14 +137,14 @@
 036. KAIO: Estou num apartamento emprestado, em Vila Isabel, sem sinal de vizinho. O aparelho limpo está na cozinha, e este outro, que eu uso pra falar com vocês, não entrou em nenhuma bolsa com o outro. Pode falar, Helena.
      카이우: 빌려 쓴 비라 이자벨 아파트고 이웃 기척은 없어요. 깨끗한 기기는 주방에 있고, 지금 말씀드리는 이 기기는 다른 것과 같은 가방에 들어간 적 없습니다. 말씀하세요, 엘레나.
 
-037. HELENA: Vamos repassar a mecânica do cutout, porque amanhã tem um bazar cheio de gente boa e eu não quero que um detalhe bobo derrube a operação. Tadeu, explique pro Kaio como se fosse a primeira vez.
-     엘레나: 컷아웃의 구조를 복습하죠. 내일 좋은 사람들로 가득한 바자회가 있는데 사소한 디테일 하나가 작전을 무너뜨리는 건 원치 않아요. 타데우, 카이우에게 처음인 것처럼 설명해 줘요.
+037. HELENA: Vamos repassar a mecânica do brush pass, porque amanhã tem um bazar cheio de gente boa e eu não quero que um detalhe bobo derrube a operação. Tadeu, explique pro Kaio como se fosse a primeira vez.
+     엘레나: 브러시 패스의 구조를 복습하죠. 내일 좋은 사람들로 가득한 바자회가 있는데 사소한 디테일 하나가 작전을 무너뜨리는 건 원치 않아요. 타데우, 카이우에게 처음인 것처럼 설명해 줘요.
 
-038. TADEU: Oxente, vamos lá. Cutout é um intermediário que não sabe o que carrega. A fonte entrega pra pessoa A, a pessoa A entrega pra pessoa B, e B entrega pro oficial. Se A cair, ela só conhece a fonte. Se B cair, só conhece o oficial. Ninguém conhece a cadeia inteira.
-     타데우: 그래, 가 보자. 컷아웃은 자기가 뭘 나르는지 모르는 중간자야. 정보원이 A에게 주고, A가 B에게 주고, B가 담당관에게 줘. A가 잡혀도 정보원밖에 모르고, B가 잡혀도 담당관밖에 몰라. 사슬 전체를 아는 사람은 없어.
+038. TADEU: Oxente, vamos lá. Brush pass é a troca de um objeto em movimento, no instante em que duas pessoas se cruzam. Ninguém para, ninguém conversa, ninguém olha o outro nos olhos. A mão que entrega e a mão que recebe se encontram por dois segundos dentro de um gesto normal, como pagar um bolo. Se alguém filmar, vai ver só uma compra.
+     타데우: 그래, 가 보자. 브러시 패스는 두 사람이 스치는 순간 움직이면서 물건을 주고받는 거야. 아무도 멈추지 않고, 말하지 않고, 서로 눈을 보지도 않아. 주는 손과 받는 손이 케이크 값을 내는 것 같은 평범한 동작 안에서 2초 만나. 누가 찍어도 그냥 물건 사는 장면만 보여.
 
-039. KAIO: Aqui a cadeia é curta. A Rosana, a mãe dela, o pastor e eu. São só quatro, mas a Dona Lourdes não sabe nem que existe um "eu", e o pastor não sabe o que tem dentro do objeto.
-     카이우: 여기선 사슬이 짧아. 호자나, 어머니, 목사님, 그리고 나. 넷뿐이지만 로우르지스 부인은 "나"가 있다는 것조차 모르고, 목사님은 물건 안에 뭐가 있는지 모르지.
+039. KAIO: Aqui o cruzamento é simples: eu na fila do bolo e o pastor atrás do balcão. A Dona Lourdes não sabe nem que existe um "eu", e o pastor não sabe o que tem dentro do objeto, então o único gesto que importa é o dos dois segundos.
+     카이우: 여기선 교차가 단순해. 케이크 줄에 선 나와 판매대 뒤의 목사님이야. 로우르지스 부인은 "나"가 있다는 것조차 모르고, 목사님은 물건 안에 뭐가 있는지 모르니까 중요한 건 2초의 동작 하나야.
 
 040. TADEU: Perfeito. E o objeto não pode ser um envelope de papel, porque envelope amassa e rasga. Eu sugeri que a Rosana coloque o cartão de memória dentro de uma caixinha de bolo, e a caixinha embrulhada num pano de prato, dentro do bolo de fubá, no fundo da forma.
      타데우: 완벽해. 그리고 물건은 종이봉투면 안 돼, 봉투는 구겨지고 찢어지니까. 호자나가 메모리 카드를 작은 케이크 상자에 넣고, 그 상자를 행주로 싸서 옥수수 케이크 속 틀 바닥에 넣게 하라고 제안했어.

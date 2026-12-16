@@ -197,8 +197,8 @@
 054. KAIO: Eu entendo. O senhor tem família, seu Tião? Quando a gente tem medo, o primeiro pensamento é quem mora na nossa casa.
      카이우: 이해해요. 가족이 있으세요, 티앙 씨? 겁이 나면 첫 번째로 우리 집에 사는 사람이 떠오르죠.
 
-055. TIÃO: Tenho a minha mulher, a Rosa, professora, e uma filha que estuda em Belém. Eu não quero que elas sofram por causa de um papel que eu assinei sem querer.
-     티앙: 아내 로자가 있고 교사이며 벨렝에서 공부하는 딸이 있어요. 제가 본의 아니게 서명한 서류 때문에 그들이 괴로워지는 건 원치 않아요.
+055. TIÃO: Tenho a minha mulher, a Lúcia, professora, e uma filha que estuda em Belém. Eu não quero que elas sofram por causa de um papel que eu assinei sem querer.
+     티앙: 아내 루시아가 있고 교사이며 벨렝에서 공부하는 딸이 있어요. 제가 본의 아니게 서명한 서류 때문에 그들이 괴로워지는 건 원치 않아요.
 
 056. KAIO: Um papel que o senhor assinou sem querer, é isso mesmo? Eu escutei bem, ou o cansaço me enganou?
      카이우: 본의 아니게 서명한 서류라고요, 그 말 맞아요? 제가 잘 들은 건가요, 아니면 피곤해서 착각했나요?
@@ -440,4 +440,4 @@
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 허가서의 번호 413이 412(2월 2일자)보다 앞선 1월 20일자 — 소급 삽입된 허가서(다섯 번째 점검 실패). 종이, 워터마크, 건식 직인은 진짜이고 서명은 만년필 잉크로, 주인이 몇 달 전 직접 IFAN을 방문한 적이 있음(티앙이 목격). 서명 유사도 40퍼센트에서 62퍼센트로 상승, 이름은 아직 비공개. 금고 속 티앙의 자필 편지가 사라지고 빈 봉투만 남음. 금고 비밀번호를 아는 사람은 티앙, 과장 로우르지스 박사, 열쇠를 가진 야간 경비 베투. 군화를 신은 정체불명의 남자가 사무실에 나타남(경비 베투와 다름).
-- 다음 화로 이어지는 끈: 토요일 아침 카이우가 티앙에게 전화하기로 되어 있고, 티앙은 서명의 주인을 알려 주겠다고 약속했다. 티앙의 가족(아내 로자, 벨렝의 딸) 보호 문제, 연방경찰 차량 제안. 군화 신은 남자와 회색 모자 감시자의 연관 가능성.
+- 다음 화로 이어지는 끈: 토요일 아침 카이우가 티앙에게 전화하기로 되어 있고, 티앙은 서명의 주인을 알려 주겠다고 약속했다. 티앙의 가족(아내 루시아, 벨렝의 딸) 보호 문제, 연방경찰 차량 제안. 군화 신은 남자와 회색 모자 감시자의 연관 가능성.

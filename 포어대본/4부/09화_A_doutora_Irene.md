@@ -3,26 +3,25 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아(ABIN 회의실, 기술 작업실, 시내 식당, 이레니 소아리스의 작은 진료소)  · 시점/날짜: 4부 2막 중반, 8화 직후 월~목
 > - 등장인물: KAIO(가명 "RODRIGO TAVARES"), HELENA, TADEU, LUÍZA, IRENE SOARES, 접수 직원 SÔNIA
-> - 난이도: B1 · 첩보 기술: 커버 스토리(história de cobertura) — 진짜 세부를 최대한 섞고, 확인 가능한 기록(백스톱)을 미리 심어 두고, 예상 질문을 반복 연습하는 위장 신분 만들기 · 일상 대화 장면: 장면 4(카이우와 아내 루이자의 점심, 역사 수업·정치 농담·유머)
+> - 난이도: B1 · 첩보 기술: 유도 대화(elicitação) — 직접 묻지 않고 공통 관심사, 일부러 틀리게 말하기, 침묵, 거울 반응으로 상대가 스스로 정보를 말하게 만드는 대화 기술 · 일상 대화 장면: 장면 4(카이우와 아내 루이자의 점심, 역사 수업·정치 농담·유머)
 > - 말투·방언 포인트: 카이우 리우식(caraca, pô, tá ligado), 타데우 페르남부쿠식(oxente, visse?), 엘레나 미나스식(uai, trem, nó). 이레니는 차분한 표준 구어체, 의학 용어를 쉬운 말로 풀어 설명함.
 
 ## 핵심 표현
 - **história de cobertura** — 위장 신분 이야기, 커버 스토리
-- **cair na armadilha** — 함정에 빠지다
-- **dar com a língua nos dentes** — 비밀을 불쑥 말해 버리다
-- **ficar com a pulga atrás da orelha** — 의심이 생기다
-- **a verdade é que** — 사실은
-- **ao pé da letra** — 글자 그대로, 정확하게
+- **elicitação** — 유도 대화(질문하지 않고 말하게 만드는 기술)
+- **erro de propósito** — 일부러 틀리게 말하기(상대가 고치게 만듦)
+- **mapa de gatilhos** — 상대가 반응하는 화제를 정리한 표
+- **interesse comum** — 공통 관심사
+- **conte até cinco** — 속으로 다섯까지 세다(침묵 유지)
+- **pergunta direta** — 직접 질문
 - **sem querer** — 의도치 않게
-- **ter sangue frio** — 침착함을 유지하다
-- **estar na ponta da língua** — 말이 입에서 맴돌다, 바로 대답할 수 있다
+- **sangue frio** — 침착함
 - **de cabo a rabo** — 처음부터 끝까지
-- **meter o bedelho** — 남의 일에 끼어들다
-- **tudo bem** — 괜찮다, 알겠다
-- **fazer questão** — 꼭 ~하겠다고 고집하다, 중요시하다
-- **puxar assunto** — 대화를 시작하다
-- **ter jogo de cintura** — 융통성이 있다, 유연하게 대처하다
-- **não é à toa** — 괜히 그런 게 아니다
+- **pelo amor de Deus** — 세상에, 제발
+- **de graça** — 공짜로
+- **muda de assunto** — 화제를 돌리다
+- **na ponta da língua** — 바로 대답할 수 있는
+- **piada demais** — 지나친 농담
 
 ## 대본
 
@@ -54,17 +53,17 @@
 009. KAIO: Chefe, eu preciso dizer uma coisa antes: o Gringo me viu em Buenos Aires, e é provável que tenha descrito o meu rosto para o grupo. A Irene pode já ter ouvido falar de mim.
      카이우: 팀장님, 먼저 말씀드릴 게 있습니다. 그링구가 부에노스아이레스에서 저를 봤고, 일당에게 제 얼굴을 설명했을 가능성이 높습니다. 이레니가 이미 저에 대해 들었을 수 있어요.
 
-010. HELENA: Eu pensei nisso, e é por isso que eu tenho um plano em duas partes. A primeira é mudar o seu visual e a sua profissão. A segunda é você falar o máximo de verdade possível.
-     엘레나: 저도 그 생각을 했고, 그래서 두 부분으로 된 계획이 있어요. 첫째는 외모와 직업을 바꾸는 거예요. 둘째는 가능한 한 많은 진실을 말하는 거고요.
+010. HELENA: Eu pensei nisso, e por isso o plano tem duas partes. A primeira é mudar o seu visual e a sua profissão. A segunda é a mais importante: você não vai fazer perguntas à Irene. Você vai fazer a Irene falar.
+     엘레나: 나도 그 생각을 했고 그래서 계획은 두 부분이에요. 첫째는 외모와 직업을 바꾸는 것. 둘째가 더 중요해요. 당신은 이레니에게 질문하지 않을 거예요. 이레니가 스스로 말하게 만들 거예요.
 
-011. KAIO: Falar o máximo de verdade possível? Chefe, eu achei que mentir fosse o nosso trabalho, e que a verdade fosse só um acessório de luxo.
-     카이우: 가능한 한 많은 진실이요? 팀장님, 거짓말이 우리 일이고 진실은 사치스러운 액세서리인 줄 알았는데요.
+011. KAIO: Chefe, eu achei que o meu trabalho fosse perguntar. Se eu não perguntar, como é que eu descubro o que ela sabe?
+     카이우: 팀장님, 제 일은 질문하는 거라고 생각했어요. 질문을 안 하면 그녀가 뭘 아는지 어떻게 알아내요?
 
-012. HELENA: Hahaha, bonito isso, vou usar na formação dos novatos. Mas a regra é essa mesmo: quem inventa tudo esquece tudo, e quem mistura verdade com mentira lembra fácil.
-     엘레나: 하하하, 좋네요, 신입 교육에 써야겠어요. 하지만 규칙은 그거예요. 다 지어내는 사람은 다 잊어버리고, 진실과 거짓을 섞는 사람은 쉽게 기억하죠.
+012. HELENA: Pergunta direta acende alarme, principalmente numa médica que viveu em quartel. A técnica se chama elicitação: você cria uma conversa em que ela sente vontade de falar sozinha, e ela entrega a informação como quem dá uma opinião.
+     엘레나: 직접 질문은 경보를 울려요, 특히 군대에서 살았던 의사에게는요. 이 기술을 유도 대화라고 해요. 그녀가 스스로 말하고 싶어지는 대화를 만들면 그녀는 의견을 말하듯 정보를 내놔요.
 
-013. TADEU: Eu chamo de "regra da casca de cebola": a camada de fora é inventada, mas por dentro tudo é verdadeiro, e quanto mais fundo ela perguntar, mais verdade você tem para dar.
-     타데우: 저는 "양파 껍질 규칙"이라고 불러요. 바깥층은 지어낸 거고 안쪽은 전부 진짜라서, 그녀가 깊이 물을수록 줄 진실이 많아지는 거죠.
+013. TADEU: Eu resumo em quatro truques, visse? Interesse comum, erro de propósito, silêncio e espelho. Em vez de perguntar, você diz uma coisa meio errada, e a pessoa corrige com prazer, porque ninguém resiste a corrigir.
+     타데우: 네 가지 요령으로 요약해요, 아시겠죠? 공통 관심사, 일부러 틀리게 말하기, 침묵, 거울 반응. 질문하는 대신 약간 틀린 말을 하면 상대가 기꺼이 고쳐 줘요, 아무도 고쳐 주고 싶은 마음을 못 참거든요.
 
 014. HELENA: Perfeito, e é isso que a gente vai treinar hoje e amanhã. Quarta de manhã você está no consultório. Tem alguma pergunta antes de a gente começar o trabalho de verdade?
      엘레나: 완벽해요, 오늘과 내일 그걸 훈련할 거예요. 수요일 아침에 진료소에 가는 거예요. 본격적으로 시작하기 전에 질문 있어요?
@@ -76,92 +75,92 @@
      엘레나: 침착하게 대화를 이어 가다가 알맞은 때에 서두르지 않고 나와요. 서두름이 스파이를 제일 먼저 드러내요, 새 구두와 지나치게 다린 셔츠 다음으로요.
 
 
-### 장면 2 — 브라질리아, ABIN 작은 방, 월요일 오후 (엘레나가 예상 질문으로 카이우를 연습시킨다)
-017. HELENA: Vamos começar. Seu nome é Rodrigo Tavares, quarenta anos, engenheiro civil, trabalha numa empreiteira pequena e mora no Sudoeste. Repete para mim, sem olhar o papel.
-     엘레나: 시작하죠. 당신 이름은 호드리구 타바리스, 마흔 살, 토목 기사, 작은 건설사에서 일하고 남서지구에 살아요. 종이 보지 말고 나한테 반복해요.
+### 장면 2 — 브라질리아, ABIN 작은 방, 월요일 오후 (엘레나가 유도 대화 요령으로 카이우를 연습시킨다)
+017. HELENA: Vamos ensaiar. Eu sou a Irene e você é o Rodrigo Tavares, quarenta anos, engenheiro civil, com dor no ombro direito há três meses, indicado pelo doutor Heraldo Pinto. Primeiro truque: interesse comum. Pode começar.
+     엘레나: 연습해 봐요. 내가 이레니이고 당신은 로드리구 타바리스, 마흔 살 토목 기사, 석 달째 오른쪽 어깨가 아프고 에랄두 핀투 박사가 소개한 사람이에요. 첫 번째 요령은 공통 관심사예요. 시작해요.
 
-018. KAIO: Rodrigo Tavares, quarenta anos, engenheiro civil de uma empreiteira pequena, moro no Sudoeste. Eu sou carioca, mas vim para Brasília há oito anos por causa do trabalho.
-     카이우: 호드리구 타바리스, 40세, 작은 건설사의 토목 기사, 남서지구 거주. 저는 카리오카지만 일 때문에 8년 전에 브라질리아로 왔습니다.
+018. KAIO: Bom dia, doutora. O doutor Heraldo disse que a senhora já trabalhou em hospital grande, e eu fiquei curioso, porque eu sou de obra e gosto de gente que trabalha em lugar onde o erro custa caro.
+     카이우: 안녕하세요, 선생님. 에랄두 박사님이 큰 병원에서 일하셨다고 해서 궁금했어요. 저는 공사장 사람이라 실수가 큰 대가가 되는 곳에서 일하는 분들이 좋거든요.
 
-019. HELENA: Boa, você manteve a parte do Rio, que é verdade. Agora o motivo da consulta: o que te leva até a doutora Irene, e quem indicou?
-     엘레나: 좋아요, 리우 부분을 유지했네요, 그건 진실이니까. 이제 진료 이유예요. 무엇 때문에 이레니 선생을 찾아가고, 누가 소개했죠?
+019. HELENA: Hum. Hospital grande, pode-se dizer. O senhor está tentando me fazer falar da minha carreira, seu Rodrigo? Aqui eu só cuido de ombros.
+     엘레나: 음. 큰 병원이라, 그렇게 말할 수도 있죠. 로드리구 씨, 제 경력 이야기를 하게 만들려는 건가요? 여기서 저는 어깨만 봐요.
 
-020. KAIO: Eu tenho uma dor no ombro direito há três meses, de carregar peso em obra. O doutor Heraldo Pinto, ortopedista que me atendeu, me indicou a doutora Irene para um segundo parecer.
-     카이우: 오른쪽 어깨에 석 달째 통증이 있어요. 공사장에서 무거운 걸 들어서요. 저를 진료한 정형외과 의사 에랄두 핀투 선생이 2차 소견을 위해 이레니 선생을 소개했습니다.
+020. KAIO: Fui direto demais, né?
+     카이우: 너무 직접적이었죠?
 
-021. HELENA: Ótimo. E o doutor Heraldo, como você o conheceu, e o que ele disse sobre ela? Esse tipo de pergunta é a que mais derruba gente.
-     엘레나: 좋아요. 에랄두 선생은 어떻게 알게 됐고, 그녀에 대해 뭐라고 했나요? 이런 질문이 제일 사람을 쓰러뜨려요.
+021. HELENA: Foi, e a Irene fecharia a porta. Pergunta sobre carreira é pergunta direta. Tenta o segundo truque, o erro de propósito: diga uma coisa errada sobre o assunto e deixe ela corrigir.
+     엘레나: 맞아요, 이레니라면 문을 닫았을 거예요. 경력 질문은 직접 질문이에요. 두 번째 요령인 일부러 틀리게 말하기를 해 봐요. 주제에 대해 틀린 말을 하고 그녀가 고치게 두는 거예요.
 
-022. KAIO: Ele atendeu um colega de obra que tinha o mesmo problema. Disse que a doutora Irene é discreta, cobra pouco e tem muita experiência com trauma, por causa da carreira dela.
-     카이우: 같은 문제가 있던 현장 동료를 그분이 진료했어요. 이레니 선생은 신중하고 싸게 받고 경력 덕에 외상에 경험이 많다고 했어요.
+022. KAIO: Entendi. "Doutora, eu imaginei que médico de hospital de campanha só cuidasse de queimadura, e que fratura ficasse com outro setor." Assim?
+     카이우: 알겠어요. "선생님, 야전병원 의사는 화상만 돌보고 골절은 다른 부서 몫인 줄 알았어요." 이렇게요?
 
-023. HELENA: Muito bem, mas repara: você disse "por causa da carreira dela". Se a doutora perguntar "que carreira?", o que você responde sem entregar que sabe demais?
-     엘레나: 아주 좋아요, 하지만 주의해요. "그녀의 경력 때문에"라고 했죠. 선생이 "무슨 경력이요?"라고 물으면 너무 많이 안다는 걸 드러내지 않고 뭐라고 답하죠?
+023. HELENA: Não, pelo amor de Deus, em campanha a gente cuida de tudo: hemorragia, fratura, queimadura e, o pior, o medo dos rapazes. Quem pensa que é só queimadura nunca esteve numa tenda às três da manhã.
+     엘레나: 아니에요, 세상에, 야전에선 다 봐요. 출혈, 골절, 화상, 그리고 최악은 청년들의 두려움이에요. 화상뿐이라고 생각하는 사람은 새벽 세 시에 천막에 있어 본 적이 없는 거예요.
 
-024. KAIO: Eu digo que o doutor Heraldo falou que ela já trabalhou em hospital grande, e que não entrou em detalhes. Eu não fui eu quem pesquisou sobre ela, foi o médico quem falou.
-     카이우: 에랄두 선생이 큰 병원에서 일한 적이 있다고만 했고 자세히는 말 안 했다고 해요. 제가 그녀를 조사한 게 아니라 의사가 말해 줬다고요.
+024. HELENA: Viu? Ela corrigiu, e ainda deu um pedaço da vida dela de graça. Terceiro truque: o silêncio. Depois de uma resposta assim, você não faz outra pergunta. Você espera, olhando o ombro.
+     엘레나: 봤죠? 그녀가 고쳐 줬고 자기 인생 한 조각까지 공짜로 줬어요. 세 번째 요령은 침묵이에요. 그런 대답 뒤에 또 질문하지 마요. 어깨를 보면서 기다려요.
 
-025. HELENA: Bom jogo de cintura, Kaio. Agora a pergunta traiçoeira: "o senhor tem filhos?". Qual é a sua resposta, e por que essa pergunta é perigosa?
-     엘레나: 융통성이 좋네요, 카이우. 이제 함정 질문이에요. "자녀가 있으세요?" 대답은 뭐고, 왜 이 질문이 위험하죠?
+025. KAIO: Esperar é difícil, chefe. Carioca aguenta silêncio por dois segundos e meio. Mas eu tento. Quanto tempo eu espero?
+     카이우: 기다리기가 어려워요, 팀장님. 카리오카는 침묵을 2초 반 견뎌요. 그래도 해 볼게요. 얼마나 기다려요?
 
-026. KAIO: Eu digo que sou casado, mas não tenho filhos ainda. É perigosa porque a pessoa pode voltar a perguntar daqui a um mês e esperar que eu lembre o que respondi hoje.
-     카이우: 결혼했지만 아직 자녀는 없다고 해요. 위험한 이유는 상대가 한 달 뒤에 다시 물으면서 제가 오늘 한 대답을 기억하길 기대할 수 있어서죠.
+026. HELENA: Conte até cinco por dentro. A maioria das pessoas preenche o vazio com a informação que estava segurando. E o quarto truque é o espelho: repita as últimas palavras dela, em tom de interesse, sem pergunta. "O medo dos rapazes."
+     엘레나: 속으로 다섯까지 세요. 대부분은 빈 곳을 붙들고 있던 정보로 채워요. 네 번째 요령은 거울이에요. 그녀의 마지막 말을 질문 없이 관심 있는 어조로 반복해요. "청년들의 두려움."
 
-027. HELENA: Exato. Por isso, tudo o que você falar tem que ser verdade ou fácil de lembrar. Se a sua esposa é professora de história na vida real, você diz que ela é professora.
-     엘레나: 정확해요. 그래서 하는 말은 전부 진실이거나 기억하기 쉬워야 해요. 실제 아내가 역사 교사라면, 교사라고 말하는 거죠.
+027. KAIO: "O medo dos rapazes." Parece bobo repetir assim, mas imagino que a pessoa continue, porque acha que eu entendi.
+     카이우: "청년들의 두려움." 이렇게 따라 하는 게 바보 같지만 상대는 제가 이해했다고 생각해서 계속 말하겠네요.
 
-028. KAIO: Tudo bem, mas aí a doutora pode dizer "em que escola?", e eu não posso falar o nome de verdade, porque a Luíza é a minha família e eu não vou colocar ela no meio disso.
-     카이우: 알겠어요, 그런데 그러면 선생이 "어느 학교요?"라고 물을 수 있고, 진짜 이름은 말 못 해요. 루이자는 제 가족이고 이 일에 끌어들이지 않을 테니까요.
+028. HELENA: Continua, sim, e ainda gosta de você por isso. Agora o cuidado: não use os quatro truques seguidos, que vira interrogatório disfarçado. Um truque por assunto, e entre um e outro você fala de você, de verdade.
+     엘레나: 계속해요, 게다가 그 때문에 당신을 좋아하게 돼요. 이제 주의점인데 네 가지를 연달아 쓰지 마요, 위장한 심문이 돼요. 주제마다 하나씩, 그 사이에는 진짜 당신 이야기를 해요.
 
-029. HELENA: Muito bem pensado. A regra é: a família verdadeira nunca entra na cobertura em detalhe. Você diz "professora" e muda o assunto, ou você diz que ela trabalha com educação e para por aí.
-     엘레나: 아주 잘 생각했어요. 규칙은 실제 가족은 절대 세부까지 위장에 들어가지 않는다는 거예요. "교사"라고 하고 화제를 돌리거나, 교육 쪽에서 일한다고만 하고 거기서 멈춰요.
+029. KAIO: Falar de mim de verdade: obra, trânsito de Brasília, Rio, Tijuca. E a família verdadeira não entra em detalhe, nem a Luíza, nem o Ícaro.
+     카이우: 제 진짜 이야기요. 공사, 브라질리아 교통, 리우, 치주카. 그리고 진짜 가족은 세부를 말하지 않아요, 루이자도 이카루도요.
 
-030. KAIO: Entendi. Eu vou mudar de assunto com humor, que é o que eu sei fazer melhor. Algo como "ela corrige prova de manhã e me corrige de noite".
-     카이우: 알겠어요. 제가 제일 잘하는 유머로 화제를 바꿀게요. "아내는 아침엔 시험지를 고치고 밤엔 저를 고쳐요" 같은 식으로요.
+030. HELENA: Isso. Você diz "professora" e muda de assunto com humor, que é o que você faz melhor. Mas piada demais parece nervosismo, e a Irene é uma mulher séria.
+     엘레나: 맞아요. "교사"라고만 하고 유머로 화제를 돌려요, 그게 당신이 제일 잘하는 거죠. 하지만 농담이 너무 많으면 긴장으로 보이고 이레니는 진지한 사람이에요.
 
-031. HELENA: Hahaha, essa funciona. Mas cuidado para não exagerar na piada, que a Irene é uma mulher séria, e piada demais parece nervosismo.
-     엘레나: 하하하, 그건 먹히겠네요. 하지만 농담은 과하지 않게요, 이레니는 진지한 사람이고 농담이 지나치면 긴장한 것처럼 보여요.
+031. KAIO: Entendi: pouca piada, muito silêncio e o erro certo na hora certa. Só espero não acabar corrigindo a doutora em vez de deixar que ela me corrija.
+     카이우: 알겠어요. 농담은 적게, 침묵은 많이, 올바른 때에 올바른 틀린 말. 선생님이 저를 고치게 두지 않고 제가 선생님을 고치는 일만 없길 바라요.
 
 
-### 장면 3 — 브라질리아, 기술 작업실, 화요일 오전 (타데우가 위장 신분의 기록을 만든다)
-032. TADEU: Kaio, senta aqui e olha a tela. Eu montei o que a gente chama de apoio documental. Tem uma ficha do doutor Heraldo Pinto com o seu nome, uma ressonância e um encaminhamento.
-     타데우: 카이우, 여기 앉아서 화면 봐. 우리가 서류 뒷받침이라고 부르는 걸 만들었어. 에랄두 핀투 선생 진료 기록에 네 이름, MRI, 의뢰서까지 있어.
+### 장면 3 — 브라질리아, 기술 작업실, 화요일 오전 (타데우가 이레니의 화제 지도와 서류 보강을 준비한다)
+032. TADEU: Kaio, senta aqui e olha a tela. Eu montei o apoio documental: uma ficha do doutor Heraldo Pinto com o seu nome, uma ressonância e um encaminhamento. E montei uma coisa mais interessante, o mapa de gatilhos da Irene.
+     타데우: 카이우, 여기 앉아서 화면 봐요. 서류 지원을 만들었어요. 당신 이름으로 된 에랄두 핀투 박사의 진료 기록, MRI, 소견서요. 그리고 더 흥미로운 걸 만들었어요, 이레니의 화제 지도예요.
 
-033. KAIO: O doutor Heraldo existe de verdade, ou é um personagem nosso? Porque se a Irene ligar para o consultório dele, eu preciso que alguém atenda e confirme.
-     카이우: 에랄두 선생은 실존해, 아니면 우리가 만든 인물이야? 이레니가 그 사람 진료실에 전화하면 누가 받아서 확인해 줘야 하잖아.
+033. KAIO: O doutor Heraldo existe de verdade? Porque se a Irene ligar pro consultório dele, eu preciso que alguém atenda e confirme. E o que é mapa de gatilhos?
+     카이우: 에랄두 박사는 실존해요? 이레니가 진료실로 전화하면 누가 받아서 확인해 줘야 하잖아요. 그리고 화제 지도가 뭐예요?
 
-034. TADEU: Existe de verdade, é um médico aposentado que colabora com a gente e já concordou em confirmar. Ele atende o telefone de uma sala alugada, e a secretária é a minha prima, a Rosário.
-     타데우: 실존해, 우리와 협력하는 은퇴한 의사고 확인해 주기로 동의했어. 임대한 사무실 전화를 받는데, 비서는 내 사촌 호자리우야.
+034. TADEU: O doutor é de verdade, um médico aposentado que colabora com a gente e atende numa sala alugada, com a minha prima Rosário de secretária. E o mapa são os assuntos em que a Irene reage: hospital de campanha, o motivo de ter saído do exército, o cansaço das tropas.
+     타데우: 실존해요, 우리와 협조하는 은퇴 의사이고 임대한 방에서 받는데 제 사촌 로자리우가 비서예요. 화제 지도는 이레니가 반응하는 주제들이에요. 야전병원, 군을 떠난 이유, 병사들의 피로.
 
-035. KAIO: A sua prima é secretária de um médico falso? Eu juro que essa operação cada dia fica mais com cara de novela das nove.
-     카이우: 네 사촌이 가짜 의사 비서라고? 맹세컨대 이 작전은 날마다 저녁 9시 드라마 같아져.
+035. KAIO: Isso parece mais difícil do que carregar planta de obra. Me dá um exemplo de como eu abro o assunto "saída do exército" sem perguntar?
+     카이우: 공사 도면을 나르는 것보다 어려워 보이네요. 묻지 않고 "군을 떠난 이유"를 여는 예를 하나 줘 봐요.
 
-036. TADEU: Nada de falso, mermão. O médico é de verdade, a prima é de verdade, só a história do seu ombro que é inventada. E a gente fez a ressonância num laboratório amigo, com o seu ombro mesmo.
-     타데우: 가짜 아니야, 친구야. 의사도 진짜, 사촌도 진짜, 어깨 이야기만 지어낸 거야. 그리고 MRI는 아는 연구소에서 네 어깨로 진짜 찍었어.
+036. TADEU: O erro de propósito é "dizem que médico militar se aposenta rico". Ela vai corrigir, e a correção é a história dela. Só não force, que ela repara em cada gesto, visse?
+     타데우: 일부러 틀리게 말하는 거예요, "군의관은 부자가 돼서 은퇴한대요" 같은 거. 그녀가 고칠 거고 그 정정이 그녀의 이야기예요. 다만 억지로 하지 마요, 그녀는 몸짓 하나하나를 보니까요, 아시겠죠?
 
-037. KAIO: Pois é, e o resultado mostrou uma tendinite leve de verdade. Eu não sabia que tinha isso, e agora vou ter que ficar com cara de quem sente dor.
-     카이우: 그러게, 결과에 진짜 가벼운 건염이 나왔더라. 몰랐는데 이제 아픈 표정을 지어야 하겠네.
+037. KAIO: E a ressonância? O que o exame mostrou, eu preciso decorar?
+     카이우: MRI는요? 검사 결과를 외워야 하나요?
 
-038. TADEU: É a melhor parte: o seu corpo ajuda a mentira. Quando a dor é real, o jeito de mexer o braço sai natural, e a doutora, que é médica, repara em cada movimento.
-     타데우: 그게 제일 좋은 점이야, 네 몸이 거짓을 돕잖아. 통증이 진짜면 팔 움직임이 자연스럽고, 의사인 선생은 모든 동작을 눈여겨보거든.
+038. TADEU: A ressonância mostrou uma tendinite leve de verdade, no seu ombro mesmo. É a melhor parte: quando a dor é real, o jeito de mexer o braço sai natural, e a doutora, que é médica, repara em cada movimento.
+     타데우: 당신 어깨에서 진짜 가벼운 건염이 나왔어요. 제일 좋은 점이에요. 통증이 진짜면 팔을 움직이는 방식이 자연스럽고, 의사인 그녀는 움직임 하나하나를 보거든요.
 
-039. KAIO: Isso me preocupa um pouco, porque ela vai me examinar com as mãos. Se eu fizer uma careta no lugar errado, ela vai perceber que eu estou exagerando.
-     카이우: 그건 좀 걱정돼, 손으로 진찰할 텐데. 엉뚱한 곳에서 인상을 쓰면 내가 과장한다는 걸 알아챌 거야.
+039. KAIO: Pelo menos o meu corpo ajuda a mentira. Mas se eu fizer careta no lugar errado ela vai perceber que estou exagerando.
+     카이우: 적어도 제 몸이 거짓말을 도와주네요. 하지만 엉뚱한 곳에서 인상을 쓰면 과장한다는 걸 알아챌 거예요.
 
-040. TADEU: Então a gente treina. Levanta o braço devagar até a altura do ombro. Aí, quando começar a doer de verdade, você solta o ar e para. Pronto, assim, nem mais, nem menos.
-     타데우: 그럼 연습하자. 팔을 어깨 높이까지 천천히 들어. 진짜 아프기 시작하면 숨을 내쉬고 멈춰. 됐어, 그렇게, 더도 덜도 말고.
+040. TADEU: Então treina. Levanta o braço devagar até a altura do ombro, e quando começar a doer de verdade, solta o ar e para. Assim, nem mais, nem menos.
+     타데우: 그럼 연습해요. 팔을 어깨 높이까지 천천히 올리다가 진짜 아프기 시작하면 숨을 내쉬고 멈춰요. 그렇게, 더도 덜도 말고요.
 
-041. KAIO: Arretado! Agora eu falo igual a você, é o calor de Brasília. Tem mais alguma coisa no meu apoio documental que eu preciso decorar?
-     카이우: 대단한데! 이제 나도 너처럼 말하네, 브라질리아 더위 탓이야. 외워야 할 서류 뒷받침이 더 있어?
+041. KAIO: Arretado! Agora eu falo igual a você, é o calor de Brasília. Tem mais alguma coisa que eu preciso decorar?
+     카이우: 아레타두! 이제 저도 당신처럼 말하네요, 브라질리아 더위 탓이에요. 더 외울 게 있어요?
 
 042. TADEU: Tem o cartão de visita da empreiteira, um e-mail funcionando com resposta automática e uma conta de rede social que a gente criou há seis meses, com fotos suas de óculos.
-     타데우: 건설사 명함, 자동 응답이 작동하는 이메일, 6개월 전에 만든 SNS 계정이 있고, 안경 쓴 네 사진도 올려 놨어.
+     타데우: 시공사 명함, 자동 응답이 나오는 이메일, 그리고 6개월 전에 만든 SNS 계정이 있어요. 안경 쓴 당신 사진이 있죠.
 
-043. KAIO: Seis meses? Então você me fez uma vida inteira antes de saber que eu ia precisar dela. Tadeu, você é assustador de tão bom.
-     카이우: 6개월이라고? 내가 필요할 줄 알기도 전에 내 인생을 통째로 만들어 놨네. 타데우, 너 무서울 만큼 대단해.
+043. KAIO: Seis meses? Você me fez uma vida inteira antes de saber que eu ia precisar. Tadeu, você é assustador de tão bom.
+     카이우: 6개월이요? 제가 필요할 줄 알기도 전에 인생 하나를 만들어 놨네요. 타데우, 너무 잘해서 무서워요.
 
 044. TADEU: É por isso que eles me pagam, e é por isso que eu mereço o seu almoço de hoje. A chefe falou que não tem almoço de graça, mas eu sou a exceção.
-     타데우: 그래서 날 고용한 거고, 그래서 오늘 네 점심을 받을 자격이 있어. 팀장님은 공짜 점심은 없다고 했지만 나는 예외야.
+     타데우: 그래서 월급을 받는 거고 그래서 오늘 당신 점심을 얻어먹을 자격이 있어요. 팀장님은 공짜 점심은 없다고 했지만 저는 예외예요.
 
 
 ### 장면 4 — 브라질리아, 아사 술 식당, 화요일 점심 (카이우가 아내 루이자와 점심을 먹는다 — 일상 대화: 역사 수업과 정치 농담)

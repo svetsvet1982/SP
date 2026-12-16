@@ -3,11 +3,13 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아 ABIN 사무실 → 상파울루(이타임, 제2 구역의 스튜디오, 동부 지역 교회) · 시점/날짜: 선거 캠페인 6주 전, 월요일부터 목요일 밤까지
 > - 등장인물: KAIO, HELENA, TADEU, DUDU PAIVA, ROSANA MEIRELES, PASTOR ELIAS MONTENEGRO, DONA NEIDE, 스튜디오 직원 BIA(단역)
-> - 난이도: B1+ · 첩보 기술: 커버스토리(cobertura) — 가짜 신분의 이력·말투·사소한 습관까지 미리 외워 두고, 확인 가능한 사실과 섞어 의심을 피하는 기술 · 일상 대화 장면: 장면 3(축구·구어체 리듬, 타데우와 빵집 수다), 장면 6(어머니 전화, 음식·종교), 장면 9(정치 농담)
+> - 난이도: B1+ · 첩보 기술: 자금 추적 체크포인트 — 돈이 이름·계좌를 바꾸는 지점(출처·중간·도착)을 하나씩 확인하고, 금액·날짜·명의의 불일치를 모아 독립된 자료로 교차 확인하는 기술 ·말투·사소한 습관까지 미리 외워 두고, 확인 가능한 사실과 섞어 의심을 피하는 기술 · 일상 대화 장면: 장면 3(축구·구어체 리듬, 타데우와 빵집 수다), 장면 6(어머니 전화, 음식·종교), 장면 9(정치 농담)
 > - 말투·방언 포인트: 타데우는 페르남부쿠("oxente", "visse?", "arretado"), 엘레나는 미나스("uai", "trem", "nó"), 카이우는 리우 억양("caraca", "pô", "tá ligado"), 상파울루 사람들은 "mano", "meu"를 쓴다.
 
 ## 핵심 표현
-- **cobertura** — (첩보) 위장 신분, 커버스토리
+- **ponto de controle** — (자금 추적) 돈이 이름·계좌를 바꾸는 확인 지점
+- **valor redondo** — 딱 떨어지는 금액(실제 용역 대금으로는 의심 신호)
+- **de ponta a ponta** — 처음부터 끝까지
 - **jogar verde pra colher maduro** — 떠보려고 슬쩍 던져 보다(직역: 풋것을 던져 익은 것을 거두다)
 - **pisar em ovos** — 조심조심 행동하다(직역: 달걀 위를 밟다)
 - **boato** — 소문, 근거 없는 말
@@ -66,48 +68,48 @@
 014. TADEU: E eu vou estar em São Paulo também, num carro estacionado perto do estúdio, comendo coxinha e fingindo que sou motorista de aplicativo. Alguém tem que sofrer pela pátria, né?
      타데우: 저도 상파울루에 가서 스튜디오 근처에 세운 차 안에서 코시냐를 먹으며 앱 기사인 척할 거예요. 조국을 위해 누군가는 고생해야 하잖아요, 안 그래요?
 
-### 장면 2 — 비행기와 콩고냐스 공항, 월요일 오후 (카이우가 가짜 신분의 세부를 외운다)
-015. KAIO: Tadeu, repete a ficha do Renato comigo, porque eu só decorei até a parte da faculdade e já estou me confundindo com a minha própria história.
-     카이우: 타데우, 레나투의 신상 자료를 같이 다시 읊어 줘요. 대학 부분까지만 외웠는데 벌써 제 진짜 이력이랑 헷갈리고 있어서요.
+### 장면 2 — 비행기와 콩고냐스 공항, 월요일 오후 (타데우가 파롤 크리아치부로 간 돈의 길을 체크포인트별로 짚어 준다)
+015. KAIO: Tadeu, antes de pousar, me explica de novo como você chegou na Farol Criativo. Eu entendi que a empresa não existe, mas não entendi como um dinheiro que não existe consegue pagar um estúdio de verdade.
+     카이우: 타데우, 착륙하기 전에 파롤 크리아치부까지 어떻게 닿았는지 다시 설명해 줘요. 회사가 실재하지 않는다는 건 알겠는데, 존재하지 않는 돈이 어떻게 진짜 스튜디오에 돈을 내는지는 이해를 못 했어요.
 
-016. TADEU: Calma, mermão, a gente faz o seguinte: eu pergunto rápido e você responde sem pensar, como se alguém estivesse te cutucando no bar. Onde você estudou?
-     타데우: 진정해요, 친구. 이렇게 하죠. 제가 빠르게 물으면 바에서 누가 쿡쿡 찌르는 것처럼 생각 없이 대답하세요. 어디서 공부했어요?
+016. TADEU: Calma, mermão, a gente faz por checkpoints. Dinheiro sempre passa por pontos onde muda de nome, de conta ou de forma, e cada ponto é uma porta que a gente pode abrir. Eu chamo de ponto de controle: origem, intermediário e destino. Qual é o destino aqui?
+     타데우: 진정해요, 친구. 체크포인트별로 해 봐요. 돈은 항상 이름, 계좌, 형태가 바뀌는 지점을 거치고, 그 지점 하나하나가 우리가 열 수 있는 문이에요. 저는 그걸 통제 지점이라고 불러요. 출처, 중간, 도착이죠. 여기서 도착은 어디예요?
 
-017. KAIO: Estatística na Universidade Federal Fluminense, formado há doze anos, com uma pós de dados em uma faculdade particular que eu nunca consegui lembrar o nome.
-     카이우: 플루미넨시 연방대에서 통계학을 전공했고 십이 년 전에 졸업했습니다. 사설 대학에서 데이터 대학원도 다녔는데, 이름은 한 번도 기억을 못 했어요.
+017. KAIO: O destino é o estúdio do Dudu. Três pagamentos, todos de valor redondo, e todos caíram em dias úteis, perto das cinco da tarde.
+     카이우: 도착은 두두의 스튜디오예요. 세 번 입금됐고 모두 딱 떨어지는 금액이며, 전부 평일 오후 다섯 시 무렵에 들어왔죠.
 
-018. TADEU: Essa dúvida é boa, aliás, porque gente de verdade esquece nome de faculdade mesmo. Agora, qual o último cliente?
-     타데우: 그 망설임은 오히려 좋아요, 진짜 사람들은 정말로 대학 이름을 잊어버리거든요. 이제, 마지막 고객은요?
+018. TADEU: Primeiro sinal: valor redondo. Serviço de verdade quase nunca custa cem mil certinho, porque tem imposto, desconto e centavo. Quem paga sem negociar é quem não precisa justificar. Agora o intermediário: a conta que enviou é da Farol, e a Farol tem um único sócio.
+     타데우: 첫 번째 신호는 딱 떨어지는 금액이에요. 진짜 용역은 세금, 할인, 푼돈 때문에 거의 정확히 10만이 되지 않아요. 협상 없이 내는 사람은 해명할 필요가 없는 사람이죠. 이제 중간 지점이에요. 송금한 계좌는 파롤 것인데 파롤의 사업주는 한 명뿐이에요.
 
-019. KAIO: Uma rede de padarias de Niterói chamada Pão Quente, para a qual eu medi quem abria os e-mails de promoção e a que horas. Descobri que o povo lê oferta de pão às seis da manhã.
-     카이우: 니테로이의 빵집 체인 팡 켄치였고, 홍보 이메일을 누가 몇 시에 열어 보는지 측정해 줬어요. 사람들이 아침 여섯 시에 빵 할인 소식을 읽는다는 걸 알아냈죠.
+019. KAIO: Deixa eu adivinhar: o sócio é uma pessoa que não sabe que é sócio. Um aposentado do interior com o nome emprestado, como nos casos que a doutora Helena já nos mostrou.
+     카이우: 맞혀 볼게요. 그 사업주는 자기가 사업주인 줄 모르는 사람이겠죠. 엘레나 박사님이 보여 준 사건들처럼 이름을 빌려 준 시골 퇴직자요.
 
-020. TADEU: Perfeito, até a curiosidade boba ajuda. Quando alguém contar uma história específica, o cérebro acredita mais rápido do que quando escuta uma resposta genérica.
-     타데우: 완벽해요, 시시한 호기심조차 도움이 돼요. 구체적인 이야기를 들으면 뇌는 두루뭉술한 대답을 들을 때보다 더 빨리 믿거든요.
+020. TADEU: Arretado, você aprende rápido. É um senhor de oitenta e um anos em Garanhuns, que, segundo a vizinha, nunca saiu do estado. Segundo ponto de controle: a pessoa por trás do nome não combina com o tamanho do dinheiro. Isso a gente anota como "laranja provável", e não como certeza.
+     타데우: 대단하네요, 빨리 배우시네요. 가라냥스에 사는 여든한 살 노인인데, 이웃 말로는 주를 벗어난 적이 없대요. 두 번째 통제 지점이에요. 이름 뒤의 사람이 돈의 크기와 어울리지 않아요. 이건 확신이 아니라 "명의 도용 가능성"으로 적어 둬요.
 
-021. KAIO: Faz sentido. Quanto mais detalhe verdadeiro eu inventar, menos eu preciso lembrar depois, porque a história se sustenta sozinha, mais ou menos como uma casa bem construída.
-     카이우: 일리 있네요. 그럴듯한 세부를 많이 만들어 둘수록 나중에 기억할 게 줄어요. 이야기가 잘 지은 집처럼 스스로 서 있게 되니까요.
+021. KAIO: Por que não certeza? Para mim a conta fecha: o senhor não tem estúdio, não tem cliente e não tem uma única nota fiscal emitida em vida.
+     카이우: 왜 확신이 아니죠? 저한테는 계산이 맞아요. 노인은 스튜디오도, 고객도, 평생 발행한 세금계산서도 없잖아요.
 
-022. TADEU: E guarda uma resposta pronta para a pergunta que todo mundo faz: por que você saiu de Niterói? Se hesitar nessa, o Dudu fareja.
-     타데우: 그리고 누구나 묻는 질문에 대한 답도 준비하세요. 왜 니테로이를 떠났죠? 거기서 머뭇거리면 두두가 냄새를 맡아요.
+022. TADEU: Porque quem acusa cedo demais queima a pista. A regra do dinheiro é a mesma do papel: um indício é pista, dois são suspeita, três com origem independente a gente leva à Helena. E tem o terceiro ponto, o mais importante: a origem. De onde veio o dinheiro antes de entrar na Farol?
+     타데우: 너무 일찍 단정하면 단서를 태워 버리니까요. 돈의 규칙은 서류와 같아요. 징후 하나는 단서, 둘은 의심, 독립된 출처에서 셋이 나오면 엘레나에게 가져가요. 그리고 세 번째 지점이 가장 중요한데, 출처예요. 파롤에 들어오기 전에 돈은 어디서 왔죠?
 
-023. KAIO: Eu falo a verdade com uma pequena mudança: a vida em Niterói ficou cara e o trabalho está em São Paulo. Ninguém desconfia de gente que reclama do aluguel, tá ligado?
-     카이우: 약간만 바꿔서 사실대로 말하죠. 니테로이 생활비가 비싸졌고 일은 상파울루에 있다고요. 월세 불평하는 사람을 의심하는 이는 없잖아요, 알죠?
+023. KAIO: Pelo extrato que você me mostrou, a Farol recebeu a quantia na véspera, de uma empresa de "consultoria em eventos" que, por sua vez, recebeu de uma fundação cultural. Uma corrente de três elos, cada um com nome mais bonito que o anterior.
+     카이우: 보여 준 입출금 내역으로는, 파롤이 전날 "행사 컨설팅" 회사에서 돈을 받았고 그 회사는 또 어느 문화 재단에서 받았죠. 고리 세 개짜리 사슬인데 갈수록 이름이 더 그럴듯해요.
 
-024. TADEU: Arretado! Agora, a parte chata: telefone. O seu aparelho de sempre fica trancado no cofre do hotel, e o do Renato só tem os contatos do Renato, nada de mãe, nada de esposa.
-     타데우: 대단해요! 이제 귀찮은 부분입니다, 전화기. 평소 쓰던 기기는 호텔 금고에 잠가 두고, 레나투의 폰에는 레나투의 연락처만 있어야 해요. 어머니도 아내도 안 돼요.
+024. TADEU: E o último elo, a fundação, só aparece aqui, uma vez, em dezembro do ano passado. Esse é o checkpoint em que a gente para hoje, porque dali para trás a trilha esfria. Quem vai continuar puxando é a equipe de Brasília, enquanto você puxa a ponta que está em São Paulo.
+     타데우: 그리고 마지막 고리인 재단은 작년 12월에 딱 한 번 여기서만 나와요. 우리가 오늘 멈추는 체크포인트가 거기예요. 그 뒤로는 흔적이 식으니까요. 브라질리아 팀이 계속 당기고, 당신은 상파울루에 있는 끝을 당겨요.
 
-025. KAIO: A Luíza já sabe que vou ficar quatro dias sem notícia nenhuma, mas a Dona Neide não sabe, e vai estranhar quando eu não atender às oito da noite.
-     카이우: 루이자는 제가 나흘 동안 소식이 없을 거라는 걸 알지만, 네이지 여사님은 모르시니 밤 여덟 시에 제가 전화를 안 받으면 이상하게 여기실 거예요.
+025. KAIO: Entendi o mapa: dinheiro redondo, dono de fachada, origem que esfria. Mas me diz uma coisa prática: como eu pergunto sobre dinheiro dentro do estúdio sem parecer um fiscal da receita?
+     카이우: 지도는 이해했어요. 딱 떨어지는 금액, 명의만 빌린 사업주, 식어 버리는 출처. 그런데 실제로는, 국세청 감사관처럼 보이지 않으면서 스튜디오 안에서 돈 얘기를 어떻게 묻죠?
 
-026. TADEU: Aí você liga do número do Renato para o telefone fixo dela e finge ser um colega do trabalho avisando que você está em reunião. Mulher de sessenta e seis anos adora recado de colega educado.
-     타데우: 그럼 레나투 번호로 어머니 집 유선전화에 걸어서, 당신이 회의 중이라고 알리는 직장 동료인 척하세요. 예순여섯 살 여성분들은 예의 바른 동료의 메시지를 좋아하세요.
+026. TADEU: Você não pergunta de dinheiro, você pergunta de data. "Quando o seu último cachê caiu?" é conversa de bar. A data você casa com o extrato aqui, e a gente confirma o ponto de controle sem tocar em ninguém.
+     타데우: 돈은 묻지 말고 날짜를 물어요. "마지막 출연료가 언제 들어왔어요?"는 술자리 대화죠. 날짜는 여기 내역과 맞춰 보면 되고, 아무도 건드리지 않고 통제 지점을 확인하는 거예요.
 
-027. KAIO: Ela vai reconhecer a minha voz em dois segundos, Tadeu. Eu mudo o sotaque? Posso falar com um carioca mais puxado, que ela jura que eu estou rouco.
-     카이우: 어머니는 이 초 만에 제 목소리를 알아보실 거예요, 타데우. 억양을 바꿀까요? 리우 억양을 더 세게 쓰면 목이 쉰 줄로 아실 텐데요.
+027. KAIO: Boa. Aliás, eu deixo o meu aparelho de sempre trancado no cofre do hotel e só levo o do Renato. A Luíza já sabe que vou ficar quatro dias sem notícia, mas a Dona Neide vai estranhar quando eu não atender às oito da noite.
+     카이우: 좋아요. 그런데 평소 쓰던 기기는 호텔 금고에 잠가 두고 레나투 기기만 가져가요. 루이자는 제가 나흘간 소식이 없을 거라는 걸 알지만, 네이지 여사님은 제가 저녁 여덟 시에 전화를 안 받으면 이상하게 여기실 거예요.
 
-028. TADEU: Oxente, melhor deixar a ligação para a noite da sua volta, e eu mando um recado simples do estilo "tudo bem, só viajando a trabalho". A verdade curta quase sempre vale mais do que uma mentira comprida.
-     타데우: 아이고, 통화는 귀국하는 밤으로 미루고 제가 "잘 지내요, 출장 중일 뿐이에요" 같은 간단한 메시지를 보낼게요. 짧은 진실이 긴 거짓보다 대개 낫습니다.
+028. TADEU: Oxente, então deixa o recado simples, "tudo bem, só viajando a trabalho", e liga na noite da volta. A verdade curta quase sempre vale mais do que uma mentira comprida. Agora aperta o cinto, que a gente vai pousar.
+     타데우: 그럼 "잘 있어요, 일 때문에 출장 중이에요" 정도로 간단히 남기고 돌아오는 날 밤에 전화해요. 짧은 진실은 거의 항상 긴 거짓말보다 나아요. 이제 벨트 매요, 착륙해요.
 
 ### 장면 3 — 상파울루, 빵집, 화요일 아침 (타데우와 카이우의 축구 수다와 구어체 대화)
 029. TADEU: Bora tomar um café, que eu não aguento mais esse pão de queijo de aeroporto. Esse povo daqui chama de "média" o que a gente chama de café com leite, e eu ainda me perco.
@@ -324,48 +326,48 @@
 098. KAIO: Fica entre nós, prometo. E, pastor, se aparecer outro áudio assustador, me manda antes de repassar, ou melhor, não repasse a ninguém. Pergunte ao senhor mesmo: quem ganha se eu acreditar nisso?
      카이우: 우리 둘만 아는 걸로 약속합니다. 그리고 목사님, 또 무서운 음성이 오면 전달하기 전에 제게 보내 주세요, 아니 아무에게도 전달하지 마세요. 스스로 물어보세요, 내가 이걸 믿으면 누가 이득을 보는가?
 
-### 장면 8 — 타데우의 차 안, 수요일 오후 (카이우가 커버스토리의 약점을 점검한다)
+### 장면 8 — 타데우의 차 안, 수요일 오후 (카이우와 타데우가 돈의 길을 다시 확인하고 목사가 말한 지붕 기부금을 추적 지점에 올린다)
 099. TADEU: Entra, entra rápido, que eu estou parado em fila dupla e o guarda já me olhou duas vezes. Como foi com o pastor? Ele abriu o coração?
      타데우: 어서 타요, 이중 주차 중인데 교통경찰이 벌써 두 번 쳐다봤어요. 목사님과는 어땠어요? 마음을 열었나요?
 
-100. KAIO: Abriu mais do que eu esperava. Alguém chamado Gilberto, que fala neutro como locutor de rádio, pagou o telhado da igreja e pediu silêncio em troca. É a mesma lógica do Dudu: favor primeiro, obediência depois.
-     카이우: 기대 이상으로 열었어요. 라디오 아나운서처럼 중립적으로 말하는 지우베르투라는 사람이 교회 지붕 값을 대고 대신 침묵을 요구했어요. 두두와 같은 논리예요, 먼저 호의, 그다음에 복종.
+100. KAIO: Abriu mais do que eu esperava. Alguém chamado Gilberto, que fala neutro como locutor de rádio, pagou o telhado da igreja e pediu silêncio em troca. A doação veio de uma "fundação cultural". É a mesma lógica do Dudu: favor primeiro, obediência depois.
+     카이우: 기대 이상으로 열었어요. 라디오 아나운서처럼 중립적으로 말하는 지우베르투라는 사람이 교회 지붕 값을 대 주고 대신 침묵을 요구했대요. 기부는 "문화 재단"에서 왔고요. 두두와 같은 논리예요. 호의가 먼저, 복종은 나중.
 
-101. TADEU: Gilberto... Pode ser nome falso, claro. Vou cruzar com o cadastro da Farol Criativo e com os telefones que ligaram para o estúdio. Se esse cara aparecer duas vezes em lugares diferentes, a gente tem um fio novo.
-     타데우: 지우베르투... 물론 가명일 수도 있죠. 파롤 크리아치부 등록 정보와 스튜디오에 전화한 번호들을 대조해 볼게요. 이 남자가 다른 곳에 두 번 나오면 새 실마리가 생겨요.
+101. TADEU: Fundação cultural? Então essa é a ponta nova do nosso checkpoint três. Lembra o último elo da cadeia da Farol, aquela fundação que aparece só em dezembro? Se o nome for o mesmo, a gente fecha o circuito: o dinheiro do estúdio e o dinheiro do telhado nascem na mesma fonte.
+     타데우: 문화 재단이요? 그렇다면 우리 세 번째 체크포인트의 새 끝이에요. 파롤 사슬의 마지막 고리, 12월에만 나오는 그 재단 기억나요? 이름이 같다면 회로가 닫혀요. 스튜디오 돈과 지붕 돈이 같은 샘에서 나온 거예요.
 
-102. KAIO: Faz isso, mas antes eu preciso te contar um problema. A Rosana fez uma pergunta que quase me deixou sem resposta: por que não há fotos minhas em comícios. Eu improvisei, e se ela checar, vai achar buracos.
-     카이우: 그렇게 해요, 하지만 그 전에 문제를 하나 알려야 해요. 호자나가 제 유세 사진이 없는 이유를 물었는데 거의 대답을 못 할 뻔했어요. 즉흥으로 답했는데, 그녀가 확인하면 구멍이 나올 거예요.
+102. KAIO: O pastor não lembrava o nome inteiro, só que tinha a palavra "futuro" no meio. Posso pedir a ele o comprovante da doação sem dizer por quê?
+     카이우: 목사님은 이름 전체를 기억 못 했고, 가운데에 "미래"라는 단어가 있었다는 것만 알아요. 이유를 말하지 않고 기부 영수증을 요청할 수 있을까요?
 
-103. TADEU: Eita, isso eu consigo consertar. Em duas horas eu posto uma foto antiga do Renato num evento em Maricá, de costas, com o crachá borrado. Vai parecer a lembrança de alguém que não gosta de aparecer.
-     타데우: 이런, 그건 고칠 수 있어요. 두 시간 뒤에 마리카 행사에서 찍은 레나투의 옛 사진을 올릴게요, 뒷모습에 명찰은 흐리게. 나서기 싫어하는 사람의 추억 사진처럼 보일 거예요.
+103. TADEU: Pode, e peça de forma natural: "pastor, para a prestação de contas da igreja". Comprovante de doação tem data, valor e conta de origem. Eu comparo com o extrato da Farol, e cada dado que bate é um ponto de controle confirmado.
+     타데우: 가능해요. 자연스럽게 요청해요. "목사님, 교회 회계 보고용으로요." 기부 영수증에는 날짜, 금액, 출금 계좌가 있어요. 제가 파롤 내역과 비교해서 맞는 자료마다 통제 지점 하나가 확인되는 거예요.
 
-104. KAIO: Sem exagero, por favor. Uma cobertura demais bem arrumada é suspeita, e a Rosana não é boba. Se ela vir tudo perfeito, vai achar que alguém passou a noite preparando a vida do Renato.
-     카이우: 과하지 않게요. 지나치게 잘 정돈된 위장은 의심스럽고, 호자나는 바보가 아니에요. 전부 완벽해 보이면 누군가 밤새 레나투의 삶을 준비했다고 생각할 거예요.
+104. KAIO: E o nome Gilberto? Pode ser nome falso, claro, mas o número que ele deixou não existe mais. Isso é um fim de linha ou um ponto de controle?
+     카이우: 지우베르투라는 이름은요? 가짜일 수도 있죠. 그리고 남긴 번호는 이제 없고요. 이건 끝난 선인가요, 통제 지점인가요?
 
-105. TADEU: Verdade. Então deixo uma coisa errada de propósito, tipo uma data de recomendação com um mês de diferença, e uma foto cortada. A vida de verdade vive cheia de erro mesmo.
-     타데우: 맞아요. 그럼 일부러 틀린 걸 하나 남기죠, 추천서 날짜가 한 달 어긋나게 하고 사진도 잘라 놓고요. 진짜 삶은 원래 오류투성이니까요.
+105. TADEU: Os dois. A linha telefônica acabou, mas o chip foi comprado em algum lugar, e quem compra chip em massa deixa rastro de pagamento. Eu cruzo com os telefones que ligaram para o estúdio. Se esse cara aparecer duas vezes, a gente ganha um fio novo.
+     타데우: 둘 다예요. 전화선은 끝났지만 유심은 어딘가에서 샀고, 대량으로 유심을 사는 사람은 결제 흔적을 남겨요. 스튜디오로 걸려 온 전화들과 대조할게요. 이 사람이 두 번 나오면 새 실마리가 생겨요.
 
-106. KAIO: Ótimo. Outra coisa: ela mencionou a Farol Criativo e disse que o meu nome apareceu num e-mail onde a empresa é citada. Eu nunca estive nesse e-mail, então alguém colocou o Renato lá de propósito.
-     카이우: 좋아요. 또 하나, 그녀가 파롤 크리아치부를 언급하면서 그 회사가 나온 이메일에 제 이름이 있었다고 했어요. 저는 그 이메일에 없었으니, 누군가 일부러 레나투를 거기에 넣은 거예요.
+106. KAIO: Outra coisa: a Rosana me perguntou da Farol Criativo e disse que o meu nome apareceu num e-mail onde ela é citada. Eu nunca estive nesse e-mail, então alguém colocou o Renato lá de propósito, ou ela jogou verde para colher maduro.
+     카이우: 또 하나 있어요. 호자나가 파롤 크리아치부에 대해 물으면서 제 이름이 그 회사가 언급된 이메일에 나왔다고 했어요. 저는 그 메일에 있었던 적이 없으니, 누군가 레나투를 일부러 넣었거나 그녀가 떠본 거예요.
 
-107. TADEU: Isso é estranho. Ou ela mentiu para te testar, tentou jogar verde para colher maduro, ou alguém dentro do estúdio já sabe que o Renato foi criado e quer ver como você reage.
-     타데우: 이상하네요. 그녀가 당신을 시험하려고 거짓말을 해서 떠본 것이거나, 스튜디오 안의 누군가가 이미 레나투가 만들어진 인물이라는 걸 알고 당신의 반응을 보려는 거예요.
+107. TADEU: Das duas, uma: ou ela mentiu para te testar, ou alguém dentro do estúdio já sabe que o Renato foi criado e quer ver como você reage. Eu vou olhar quem acessou o perfil do Renato nos últimos três dias. Se algum nome se repetir, eu te aviso com o código combinado.
+     타데우: 둘 중 하나예요. 당신을 시험하려고 거짓말했거나, 스튜디오 안의 누군가가 이미 레나투가 만들어진 인물임을 알고 당신 반응을 보려는 거죠. 최근 사흘간 레나투 프로필을 누가 열람했는지 볼게요. 이름이 반복되면 약속한 암호로 알려 줄게요.
 
-108. KAIO: Prefiro a primeira hipótese, porque é a menos assustadora. Mas se for a segunda, a nossa cobertura tem um vazamento, e eu preciso saber de onde veio antes que alguém junte as peças.
-     카이우: 첫 번째 가설이 덜 무서워서 더 좋아요. 하지만 두 번째라면 우리 위장에 누수가 있는 거고, 누군가 조각을 맞추기 전에 어디서 샜는지 알아야 해요.
+108. KAIO: Seja discreto. Se alguém perceber que a gente está checando visitante, vai entender que o perfil é isca. E a Bia, a moça do estúdio? Ela usa o mesmo wi-fi do Dudu e do estagiário.
+     카이우: 조용히 해요. 방문자를 확인한다는 걸 누가 알아채면 그 프로필이 미끼라는 걸 눈치챌 거예요. 스튜디오의 비아는요? 두두와 인턴과 같은 와이파이를 쓰잖아요.
 
-109. TADEU: Eu vou olhar quem acessou o perfil do Renato nos últimos três dias. A plataforma mostra visitas, e se algum nome repetir, eu te aviso por mensagem, com o código combinado.
-     타데우: 최근 사흘간 누가 레나투 프로필에 접속했는지 볼게요. 플랫폼이 방문 기록을 보여 주니, 이름이 반복되면 약속한 암호로 메시지를 보낼게요.
+109. TADEU: Exato, mas isso já é a fronteira da lei, e a doutora Helena não gosta de atalho que depois vira processo. Eu fico só nos dados que a operadora e o banco entregam por pedido formal. Dinheiro a gente segue pelo papel, nunca pelo bisbilhote.
+     타데우: 맞아요. 하지만 그건 법의 경계라서, 엘레나 박사님은 나중에 소송이 되는 지름길을 싫어해요. 저는 통신사와 은행이 공식 요청에 따라 내놓는 자료만 봐요. 돈은 서류로 따라가야 하지, 염탐으로 따라가면 안 돼요.
 
-110. KAIO: Seja discreto. Se alguém perceber que a gente está checando visitante, vai entender que o perfil é isca. E uma isca descoberta serve só para alertar o peixe.
-     카이우: 눈에 띄지 않게요. 우리가 방문자를 확인하는 걸 누가 알아채면 프로필이 미끼라는 걸 눈치챌 거예요. 들킨 미끼는 물고기에게 경고만 줄 뿐이죠.
+110. KAIO: Concordo. Registra cada passo, e se der dúvida a gente pergunta a ela antes. Me deixa na esquina do bar, que eu vou encontrar o Dudu e tentar pegar uma data de pagamento sem falar de dinheiro.
+     카이우: 동의해요. 모든 단계를 기록하고 의문이 들면 먼저 박사님께 물어요. 바 모퉁이에 내려 줘요. 두두를 만나서 돈 얘기 없이 입금 날짜 하나를 받아 볼게요.
 
-111. TADEU: Anotado. E uma coisa boa: a Bia, a moça do estúdio, é a única que usa o mesmo wi-fi do Dudu e do estagiário. Se ela mandar mensagem pra alguém de fora, a gente vê o horário, mesmo sem ler o conteúdo.
-     타데우: 알겠어요. 좋은 소식도 있어요. 스튜디오의 비아가 두두와 인턴과 같은 와이파이를 쓰는 유일한 사람이에요. 그녀가 외부로 메시지를 보내면 내용은 못 봐도 시간은 볼 수 있어요.
+111. TADEU: Perfeito. Pergunta do cachê, da data e de quem manda o texto. Se ele disser "às cinco", a gente confirma o checkpoint de ponta a ponta. E, mermão, bebe devagar.
+     타데우: 좋아요. 출연료, 날짜, 그리고 누가 글을 보내는지 물어요. "다섯 시"라고 하면 체크포인트를 처음부터 끝까지 확인하는 거예요. 그리고 친구, 천천히 마셔요.
 
-112. KAIO: Cuidado com isso, que já é fronteira da lei, e a doutora Helena não gosta de atalho que depois vira processo. Registra tudo certinho, e se der dúvida, a gente pergunta a ela antes.
-     카이우: 그건 조심해요, 이미 법의 경계에 가깝고 엘레나 박사님은 나중에 소송이 되는 지름길을 싫어하세요. 모든 걸 정확히 기록하고, 의심스러우면 먼저 박사님께 물어봅시다.
+112. KAIO: Só uma, que amanhã eu tenho que explicar um gráfico para a Rosana, e ela percebe ressaca igual cachorro percebe medo. Vai com Deus, e fecha esse vidro, que o guarda está olhando de novo.
+     카이우: 딱 한 잔만요. 내일 호자나에게 그래프를 설명해야 하는데, 그녀는 숙취를 개가 공포를 알아채듯 알아채거든요. 조심히 가요, 그리고 창문 닫아요, 경찰이 또 쳐다봐요.
 
 ### 장면 9 — 상파울루 바, 수요일 저녁 (두두와 카이우의 정치 농담과 허물없는 대화)
 113. DUDU: Bora, Renatão, a primeira cerveja é por minha conta. Hoje você mostrou que sabe o que faz, e eu estou aprendendo a gostar de gente que trabalha sem fazer drama.

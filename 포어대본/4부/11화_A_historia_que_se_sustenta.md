@@ -3,7 +3,7 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 부에노스아이레스 호텔 방·팔레르모 동네 바 "Bar da Esquina"·브라질리아 ABIN 분석실(통화 연결)  · 시점/날짜: 4부 3막 진입, 10화 다음 날(수요일)부터 이틀간
 > - 등장인물: KAIO(위장명 CAIO MEDEIROS), HELENA, TADEU, NEIDE(전화), GUSTAVO "GRINGO" FERREYRA, HORACIO(바 주인, 단역, 61세)
-> - 난이도: B1 · 첩보 기술: 커버스토리(위장 신분 설계 — 진짜 경력에 90퍼센트를 두고 확인 가능한 세부와 "세 번 연속 질문" 테스트를 견디게 만드는 기법) · 일상 대화 장면: 장면 3~5, 바에서의 축구 중계 논쟁과 정치 농담, 어머니 전화(구어체 리듬/유머/축구)
+> - 난이도: B1 · 첩보 기술: 디지털 흔적 지우기(higiene digital) — 위장 기기를 새로 쓰고 사진 위치·시각 정보(메타데이터), 클라우드 복사본, 저장된 네트워크, 연락처·검색 기록을 점검해 본명과 이어지는 흔적을 없애는 절차 · 일상 대화 장면: 장면 3~5, 바에서의 축구 중계 논쟁과 정치 농담, 어머니 전화(구어체 리듬/유머/축구)
 > - 말투·방언 포인트: 카이우는 리우식(caraca, mermão는 친구에게만, tá ligado), 엘레나는 미나스식(uai, trem), 타데우는 페르남부쿠식(oxente, visse?). 그링고는 아르헨티나 억양의 "포르투뇰"(대사는 쉬운 포르투갈어에 스페인어 단어가 섞임, [em portuñol] 표기). 오라시우는 부에노스아이레스 토박이로 [em espanhol] 표기, 대사는 포르투갈어로 적고 번역란에 언어 표기. 아르헨티나 사람들은 vos를 쓰고 "che"를 자주 붙인다.
 
 ## 핵심 표현
@@ -22,98 +22,99 @@
 - **pisar na bola** — 실수하다, 약속을 어기다
 - **cara de pau** — 뻔뻔한 사람
 - **não ter papas na língua** — 거리낌 없이 직설적으로 말하다
-- **tirar o time de campo** — 발을 빼다, 철수하다
+- **metadados** — (사진 파일에 숨은) 시각·위치 정보
+- **rastro digital** — 디지털 흔적
 
 ## 대본
 
-### 장면 1 — 부에노스아이레스, 호텔 방, 아침 (타데우가 위장 신분 자료를 화면으로 넘긴다)
+### 장면 1 — 부에노스아이레스, 호텔 방, 아침 (타데우가 위장 신분 기기와 디지털 흔적 정리를 점검한다)
 001. TADEU: Bom dia, Kaio. A viagem foi tranquila? Eu sei que Joanesburgo é um aeroporto que cansa só de olhar, mas agora você está em Buenos Aires, e eu mandei pelo canal seguro o pacote completo da sua nova vida. Abre o arquivo e confere comigo.
-     타데우: 좋은 아침, 카이우. 여행은 괜찮았어? 요하네스버그 공항은 보기만 해도 피곤하지만 이제 부에노스아이레스에 있고, 보안 채널로 네 새 삶의 전체 패키지를 보냈어. 파일을 열고 나랑 같이 확인해 봐.
+     타데우: 좋은 아침이에요, 카이우. 여행은 무난했나요? 요하네스버그 공항은 보기만 해도 지치죠. 이제 부에노스아이레스에 왔고 보안 채널로 새 삶의 전체 꾸러미를 보냈어요. 파일을 열고 같이 확인해요.
 
 002. KAIO: Aberto. Estou lendo o nome: Caio Medeiros, trinta e seis anos, consultor de logística portuária, sócio de uma microempresa em Santos. Eu mudei só uma letra do meu nome, Tadeu? Isso não é perigoso demais se alguém me chamar de Kaio no susto?
-     카이우: 열었어. 이름 읽는 중이야. 카이우 메데이루스, 서른여섯 살, 항만 물류 컨설턴트, 산투스의 소기업 공동 대표. 내 이름에서 글자 하나만 바꿨네, 타데우? 누가 갑자기 "카이우"라고 부르면 너무 위험하지 않아?
+     카이우: 열었어요. 이름이 보여요. 카이우 메데이루스, 서른여섯 살, 항만 물류 컨설턴트, 산투스 소기업 공동 대표. 제 이름에서 글자 하나만 바꿨네요, 타데우? 누가 갑자기 카이우라고 부르면 너무 위험하지 않아요?
 
-003. TADEU: É de propósito, e agora eu te explico a lógica. A primeira regra de uma cobertura boa é ficar perto da verdade, e perto de verdade inclui o nome. Quem inventa um nome totalmente diferente demora meio segundo para reagir quando é chamado, e meio segundo é uma eternidade.
-     타데우: 일부러 그랬어, 이유를 설명할게. 좋은 위장의 첫 번째 규칙은 진실에 가깝게 가는 거고, 거기엔 이름도 포함돼. 완전히 다른 이름을 지어내면 불렀을 때 반응이 0.5초 늦는데, 그 0.5초가 영원 같거든.
+003. TADEU: É de propósito: quem inventa um nome totalmente diferente demora meio segundo para reagir quando é chamado, e meio segundo é uma eternidade. Mas hoje o assunto não é o nome, é o que o Caio deixa no mundo digital, porque nome combina com tudo e o rastro é que entrega.
+     타데우: 일부러 그랬어요. 완전히 다른 이름을 지어내면 불렸을 때 반 박자 늦게 반응하고 그 반 박자가 영원이거든요. 하지만 오늘 주제는 이름이 아니라 카이우가 디지털 세계에 남기는 것이에요. 이름은 뭐든 어울리지만 흔적이 정체를 불어요.
 
-004. KAIO: Faz sentido. É tipo quando a gente tem apelido no futebol e, se chamam pelo nome de batismo, ninguém vira. Eu virava para "Kaiozinho" e ficava ofendido com "Carlos Eduardo", que nem é o meu nome.
-     카이우: 일리 있어. 축구 별명이 있으면 세례명으로 불러도 아무도 안 돌아보는 것과 비슷하네. 나는 "카이오지뉴"에는 돌아봤고 내 이름도 아닌 "카를로스 에두아르두"에는 기분이 상했을 거야.
+004. KAIO: Rastro digital, então. Eu tenho o celular de sempre, o do trabalho e agora esse aparelho novo na caixa. Qual dos três eu levo pro bar do Gringo?
+     카이우: 디지털 흔적이군요. 평소 쓰는 폰, 업무 폰, 그리고 이제 상자에 든 새 기기가 있어요. 그링구의 바에는 세 개 중 어느 걸 가져가요?
 
-005. TADEU: Hahaha, exatamente. Segunda regra: noventa por cento verdade. Você nasceu no Rio, torce pelo Tijuca Atlético, a sua mãe liga todo dia e pergunta se você comeu. Tudo isso é verdade, e tudo isso fica na cobertura, porque é o que você consegue contar sem gaguejar.
-     타데우: 하하하, 맞아. 두 번째 규칙은 90퍼센트 진실이야. 넌 리우에서 태어났고, 치주카 아틀레치쿠를 응원하고, 어머니가 매일 전화해서 밥 먹었냐고 물어. 전부 사실이고 전부 위장에 남겨. 말 더듬지 않고 얘기할 수 있는 것들이니까.
+005. TADEU: Só o novo. Os outros dois ficam desligados no cofre do hotel, dentro de um saco que bloqueia sinal. O aparelho novo nunca conectou em nenhuma rede sua, tem conta de e-mail nova do Caio e nenhum aplicativo seu instalado.
+     타데우: 새 기기만요. 나머지 둘은 호텔 금고 안, 신호 차단 파우치에 넣고 꺼 둬요. 새 기기는 당신 계정으로 어떤 네트워크에도 접속한 적이 없고 카이우의 새 이메일 계정만 있고 당신 앱은 하나도 깔려 있지 않아요.
 
-006. KAIO: E os dez por cento que sobram são o emprego e a cidade. Eu sei bem o que significa mentir pouco: quem mente muito se enrola, quem mente pouco só precisa lembrar de duas ou três coisas.
-     카이우: 남은 10퍼센트는 직업과 도시구나. 조금만 거짓말하는 게 무슨 뜻인지 잘 알아. 많이 거짓말하면 꼬이고, 조금 하면 두세 가지만 기억하면 되지.
+006. KAIO: E o que eu faço com o meu histórico? Eu sou torcedor de cinco aplicativos de futebol e tenho uns duzentos grupos de família no celular. Se alguém abrir o aparelho velho, descobre tudo.
+     카이우: 그럼 제 기록은요? 축구 앱 다섯 개를 쓰고 가족 단톡방이 이백 개쯤 있어요. 누가 옛 기기를 열면 다 알게 되잖아요.
 
-007. TADEU: Isso. E a terceira regra é a de que a mentira precisa ter prova que dá para checar. Eu registrei a empresa em Santos, a "Medeiros & Lacerda Consultoria Portuária", com site, telefone fixo que toca de verdade e um CNPJ ativo há quatro anos. Se alguém procurar, vai achar.
-     타데우: 세 번째 규칙은 거짓말에 확인 가능한 증거가 있어야 한다는 거야. 산투스에 "메데이루스 & 라세르다 항만 컨설팅" 회사를 등록해 놨어. 웹사이트, 실제로 울리는 일반 전화, 4년째 유효한 사업자 번호가 있어. 누가 조회하면 찾아낼 거야.
+007. TADEU: Por isso o aparelho velho não vai pro bar, e o novo só pode ter coisas que o Caio teria. Time de futebol pode, porque a cobertura é noventa por cento verdade: o Tijuca Atlético fica, só que numa conta nova, sem o seu e-mail antigo.
+     타데우: 그래서 옛 기기는 바에 안 가고 새 기기엔 카이우가 가질 만한 것만 있어요. 축구팀은 돼요, 위장은 90퍼센트가 진실이니까요. 치주카 아틀레치쿠는 남되 옛 이메일 없이 새 계정으로요.
 
-008. KAIO: Quatro anos ativo? Como você fez uma empresa nascer há quatro anos, Tadeu? Eu sei que você é bom, mas viagem no tempo ainda não é do seu catálogo.
-     카이우: 4년째 유효하다고? 어떻게 회사가 4년 전에 생기게 만들었어, 타데우? 네가 대단한 건 알지만 시간 여행은 아직 네 카탈로그에 없잖아.
+008. KAIO: Isso me tranquiliza. E as fotos? Eu tenho mania de fotografar prato de comida, e a minha mãe adora ver.
+     카이우: 마음이 놓이네요. 사진은요? 음식 사진 찍는 버릇이 있고 어머니가 보기를 좋아하세요.
 
-009. TADEU: Não foi viagem no tempo, foi paciência. Essa empresa é uma das que a Agência mantém dormindo há anos, com uma contadora de verdade e declaração de imposto entregue em dia. Ela só estava esperando alguém precisar. Agora precisou.
-     타데우: 시간 여행이 아니라 인내였지. 이건 기관이 몇 년 전부터 잠재워 둔 회사 중 하나야. 진짜 회계사가 있고 세금 신고도 제때 했어. 누가 필요할 때까지 기다리고 있었을 뿐이고, 이제 필요해진 거야.
+009. TADEU: Foto é o que mais entrega, visse? Cada imagem carrega dentro dela a hora, o aparelho e muitas vezes o ponto exato do GPS. Eu desliguei a localização, e antes de qualquer foto sair do aparelho você passa pelo limpador de metadados que eu instalei.
+     타데우: 사진이 제일 많이 털어놔요, 아시겠죠? 사진마다 안에 시각, 기기, 그리고 종종 정확한 GPS 위치가 들어 있어요. 위치 기능은 꺼 놨고 사진이 기기를 떠나기 전에 제가 깐 메타데이터 삭제기를 거쳐야 해요.
 
-010. KAIO: Impressionante. Então, resumindo o que eu estou entendendo: eu sou um carioca que se mudou para Santos, vim a Buenos Aires para estudar frete refrigerado de carne e vinho, e estou procurando um bar para ver o jogo no fim de semana.
-     카이우: 인상적이야. 내가 이해한 걸 정리하면 이래. 나는 산투스로 이사한 리우 사람이고, 냉장 화물 운송, 즉 고기와 와인을 연구하러 부에노스아이레스에 왔고, 주말 경기를 볼 바를 찾고 있어.
+010. KAIO: Metadados, entendi. E o hotel? A rede do Wi-Fi do hotel guarda os aparelhos que se conectam, certo?
+     카이우: 메타데이터, 알겠어요. 호텔은요? 호텔 와이파이는 접속한 기기를 기록하죠, 맞죠?
 
-011. TADEU: Perfeito. E aqui vai a parte de que eu mais gosto. Você não vai ao bar do Gringo por acaso, vai porque o dono do hotel te recomendou um lugar "onde passa jogo brasileiro e tem bife bom". O dono do hotel é amigo nosso e já está avisado.
-     타데우: 완벽해. 그리고 내가 제일 좋아하는 부분이야. 넌 우연히 그링고의 바에 가는 게 아니라, 호텔 주인이 "브라질 경기가 나오고 스테이크가 맛있는 곳"을 추천해서 가는 거야. 호텔 주인은 우리 쪽 사람이고 이미 알고 있어.
+011. TADEU: Guarda, e por isso nunca conecta. O aparelho usa o chip local que eu já deixei ativado, e quando você sair do país, o chip é destruído. Nada que sirva pra juntar a história do Caio com a do Kaio fica pra trás.
+     타데우: 기록하니까 절대 연결하지 마요. 기기는 제가 개통해 둔 현지 칩을 쓰고 출국할 때 칩은 폐기해요. 카이우의 이야기와 당신의 이야기를 이을 만한 건 아무것도 뒤에 남지 않아요.
 
-012. KAIO: Isso é elegante. Se o Gringo perguntar como eu cheguei ao bar, eu respondo sem tirar nem pôr o que o dono do hotel disser. As duas versões batem, e nenhuma está mentindo ao pé da letra.
-     카이우: 우아하네. 그링고가 내가 어떻게 바에 왔는지 물으면 호텔 주인이 말하는 걸 하나도 보태거나 빼지 않고 그대로 답하면 돼. 두 버전이 맞아떨어지고 어느 쪽도 글자 그대로는 거짓말이 아니니까.
+012. KAIO: E se o Gringo, como bom desconfiado, procurar o Caio na internet? Eu vou ser um fantasma ou um homem de verdade?
+     카이우: 의심 많은 그링구가 인터넷에서 카이우를 검색하면요? 유령이 될까요, 진짜 사람이 될까요?
 
-013. TADEU: É por isso que eu digo que você está mandando bem. Você pensa como cobertura, não como ator. Ator decora texto, e quem tem cobertura vive a história, com defeitos e tudo.
-     타데우: 그래서 네가 잘하고 있다고 하는 거야. 넌 배우가 아니라 위장 신분처럼 생각해. 배우는 대본을 외우고, 위장 신분을 가진 사람은 결함까지 포함해서 그 이야기를 살지.
+013. TADEU: Um homem de verdade, e aí entra a parte que eu mais gosto. Registrei a empresa em Santos, a "Medeiros & Lacerda Consultoria Portuária", com site, telefone fixo que toca de verdade e CNPJ ativo há quatro anos. É uma empresa que a Agência mantém dormindo, com contadora de verdade e imposto em dia.
+     타데우: 진짜 사람이 돼요. 제가 제일 좋아하는 부분이에요. 산투스에 "메데이루스 & 라세르다 항만 컨설팅"을 등록했고 홈페이지, 실제로 울리는 유선 전화, 4년째 활성인 사업자 번호가 있어요. 정보국이 잠재워 둔 회사고 진짜 회계사와 납세 기록도 있어요.
 
-014. KAIO: Defeitos? Que defeitos o Caio Medeiros tem? Eu quero conhecer o homem antes de interpretar.
-     카이우: 결함? 카이우 메데이루스에게 어떤 결함이 있어? 연기하기 전에 그 사람을 알고 싶어.
+014. KAIO: Então a conta de e-mail nova aponta pro site, o site aponta pra Santos e o telefone fixo toca de verdade. Tudo bate sem eu inventar nada.
+     카이우: 그러니까 새 이메일은 사이트를 가리키고 사이트는 산투스를 가리키고 유선 전화는 진짜로 울리죠. 제가 지어내지 않아도 다 맞아떨어지네요.
 
-015. TADEU: Três defeitos, e todos eu fiz de propósito. Ele conta piada ruim, ele nunca lembra o nome de garçom na primeira vez e ele sempre diz que "vai parar de beber café, mas só segunda-feira". Gente real tem manias bobas, e manias bobas passam confiança.
-     타데우: 결함 세 개, 전부 일부러 넣었어. 썰렁한 농담을 하고, 웨이터 이름을 처음엔 절대 못 외우고, 항상 "커피 끊을 건데 월요일부터"라고 말해. 진짜 사람은 사소한 버릇이 있고 사소한 버릇은 신뢰를 줘.
+015. TADEU: É isso. E você não vai ao bar do Gringo por acaso: o dono do hotel, o seu Marcelo, te recomendou um lugar "onde passa jogo brasileiro e tem bife bom". Ele é amigo nosso e já está avisado. As duas versões batem.
+     타데우: 맞아요. 그리고 그링구의 바에 우연히 가는 게 아니에요. 호텔 주인 마르셀루 씨가 "브라질 경기를 틀어 주고 스테이크가 맛있는 곳"을 추천했어요. 그는 우리 친구고 이미 말을 맞춰 놨어요. 두 버전이 일치해요.
 
-### 장면 2 — 부에노스아이레스, 호텔 방, 오전 (엘레나가 연속 질문 세 개로 위장을 시험한다)
-016. HELENA: Bom dia, Kaio, ou melhor, Caio. A partir deste momento, eu só falo com o Caio Medeiros. Prepare-se, que eu vou fazer o teste das três perguntas seguidas, igual a gente treinou na Escola, lembra?
-     엘레나: 좋은 아침, 카이우, 아니 카이우 메데이루스. 지금부터는 카이우 메데이루스하고만 얘기할게요. 준비해요, 교육 때 연습한 것처럼 연속 질문 세 개 시험을 할 거예요, 기억나죠?
+### 장면 2 — 부에노스아이레스, 호텔 방, 오전 (엘레나가 기기를 점검하며 남은 흔적을 찾아낸다)
+016. HELENA: Bom dia, Kaio, ou melhor, Caio. A partir deste momento, eu só falo com o Caio Medeiros. Passa o aparelho novo pra mim, que eu vou fazer a inspeção de rastros igual a gente treinou na Escola, lembra?
+     엘레나: 좋은 아침이에요, 카이우, 아니 카이우 메데이루스. 지금부터 나는 카이우 메데이루스하고만 말해요. 새 기기를 줘요, 학교에서 훈련한 대로 흔적 점검을 할 거예요, 기억하죠?
 
-017. KAIO: Estou pronto, chefa. Quer dizer, senhora Helena, que é como o Caio Medeiros trataria uma cliente que acabou de conhecer. Pode começar quando quiser.
-     카이우: 준비됐어요, 팀장님. 아니, 엘레나 부인이라고 해야겠네요. 방금 만난 고객을 카이우 메데이루스가 부를 호칭이니까요. 언제든 시작하세요.
+017. KAIO: Estou pronto, chefa. Quer dizer, senhora Helena, que é como o Caio trataria uma cliente. Aqui está o aparelho, desbloqueado.
+     카이우: 준비됐어요, 팀장님. 아니, 엘레나 부인이라고 해야겠죠, 카이우가 고객을 부르는 방식으로요. 기기 여기 있어요, 잠금은 풀었어요.
 
-018. HELENA: Primeira pergunta. O senhor trabalha com logística portuária em Santos. Qual foi o último navio que o senhor ajudou a descarregar, e quanto tempo demorou?
-     엘레나: 첫 번째 질문입니다. 산투스에서 항만 물류 일을 하시는군요. 마지막으로 하역을 도운 배는 어떤 배였고, 시간은 얼마나 걸렸습니까?
+018. HELENA: Primeira verificação: a lista de redes salvas. Está vazia, bom. Segunda: o álbum. Tem uma foto de um prato de comida, e o arquivo traz a coordenada do hotel e a hora exata. O limpador de metadados falhou ou você não passou por ele?
+     엘레나: 첫 번째 확인, 저장된 네트워크 목록은 비어 있네요, 좋아요. 두 번째, 앨범. 음식 사진 한 장이 있고 파일에 호텔 좌표와 정확한 시각이 들어 있어요. 삭제기가 실패했나요, 아니면 거치지 않았나요?
 
-019. KAIO: Foi um porta-contêineres que veio da Ásia, em março, carregado de peças de eletrodoméstico. Demorou três dias, mas a gente perdeu meio dia porque o guindaste quebrou, e o cliente ficou meio nervoso. Eu não tenho paciência para guindaste quebrado.
-     카이우: 3월에 아시아에서 가전 부품을 싣고 온 컨테이너선이었습니다. 사흘 걸렸는데 크레인이 고장 나서 반나절을 잃었고 고객이 좀 예민해졌어요. 저는 크레인 고장은 참을성이 없어요.
+019. KAIO: Eu não passei. Era o prato de ontem, e eu estava com tanta fome que esqueci de tudo. Foi mancada minha. Eu apago a foto agora.
+     카이우: 거치지 않았어요. 어제 접시였는데 너무 배고파서 다 잊었어요. 제 실수예요. 지금 지울게요.
 
-020. HELENA: Segunda pergunta, mais rápida. O senhor disse que é do Rio e mora em Santos. Quando foi que o senhor mudou, e por que o senhor deixou a cidade maravilhosa por um lugar cheio de contêiner?
-     엘레나: 두 번째 질문은 더 빠르게 갑니다. 리우 출신이고 산투스에 산다고 하셨죠. 언제 이사했고, 왜 멋진 도시를 떠나 컨테이너 가득한 곳으로 오셨습니까?
+020. HELENA: Apagar não basta. A foto fica na lixeira e na cópia automática da nuvem. Você desliga a sincronização, esvazia a lixeira, e reinstala o álbum limpo. E nunca fotografa comida com o Gringo na mesa, porque turista que fotografa prato é normal, mas turista que fotografa o rosto do vizinho não é.
+     엘레나: 지우는 걸로는 부족해요. 사진은 휴지통과 클라우드 자동 복사본에 남아요. 동기화를 끄고 휴지통을 비우고 앨범을 깨끗이 다시 설치해요. 그리고 그링구가 있는 자리에선 절대 음식 사진을 찍지 마요, 접시를 찍는 관광객은 정상이지만 옆 사람 얼굴을 찍는 관광객은 아니니까요.
 
-021. KAIO: Faz seis anos. Eu saí do Rio porque o aluguel ficou impossível e porque o porto de Santos tem mais emprego do que o Rio, que é lindo, mas não paga conta. A minha mãe até hoje diz que eu "abandonei o mar por um guindaste".
-     카이우: 6년 됐습니다. 리우에서 월세가 감당 불가가 됐고 산투스 항구에 일자리가 더 많아서 나왔어요. 리우는 아름답지만 청구서를 내 주지는 않죠. 어머니는 아직도 제가 "바다를 버리고 크레인을 택했다"고 하세요.
+021. KAIO: Entendido. Cloud, lixeira e metadado, as três gavetas. Qual é a terceira verificação, que eu já estou nervoso?
+     카이우: 알겠습니다. 클라우드, 휴지통, 메타데이터, 세 서랍이네요. 세 번째 확인은 뭐예요, 벌써 긴장돼요.
 
-022. HELENA: Terceira pergunta, e agora eu mudo o tom. O senhor me pareceu cansado quando chegou à reunião. Aconteceu alguma coisa? E que eu não queira saber de mais nada além do que o senhor quiser contar.
-     엘레나: 세 번째 질문인데 어조를 바꿀게요. 회의에 오셨을 때 피곤해 보이셨어요. 무슨 일 있으셨나요? 말씀하고 싶은 것 외에는 알고 싶지 않아요.
+022. HELENA: Os contatos. Tem um número salvo como "Mãe". O Tadeu deixou ali um redirecionamento: se a dona Neide ligar pro seu número de verdade, a chamada cai neste aparelho, sem que o número dela fique registrado em nenhum servidor daqui. Pra quem olhar, a mãe do Caio liga todo dia.
+     엘레나: 연락처예요. "엄마"로 저장된 번호가 하나 있어요. 타데우가 착신 전환을 걸어 놨어요. 네이지 여사가 당신 진짜 번호로 전화하면 이 기기로 넘어오지만 그분의 번호는 이곳 어떤 서버에도 기록되지 않아요. 보는 사람에겐 카이우 메데이루스의 어머니가 매일 전화하는 거죠.
 
-023. KAIO: Foi uma semana longa, só isso. Eu vim de um voo com escala em Joanesburgo, dormi mal, e a minha mãe ligou às seis da manhã para saber se eu tinha chegado. Desculpe, eu não queria desabafar com uma pessoa que acabei de conhecer.
-     카이우: 긴 한 주였을 뿐입니다. 요하네스버그 경유 비행기로 와서 잠을 설쳤고, 어머니가 아침 6시에 도착했는지 전화하셨어요. 죄송합니다, 방금 만난 분께 푸념하려던 건 아니었어요.
+023. KAIO: Então a minha mãe vai fazer parte da cobertura sem saber. Isso é bonito e é assustador ao mesmo tempo, chefa.
+     카이우: 그럼 어머니가 모르는 채로 위장의 일부가 되는 거네요. 아름답고 동시에 무섭네요, 팀장님.
 
-024. HELENA: Muito bom, e o seu defeito de gente real apareceu na hora certa: o desabafo com pedido de desculpa. Só um aviso. Na segunda pergunta você hesitou um segundo na palavra "seis". Se for pressionado, hesite na palavra "aluguel", que é onde o Caio Medeiros teria raiva de verdade.
-     엘레나: 아주 좋아요, 진짜 사람의 결함이 적절한 때 나왔어요. 푸념하고 사과하는 것. 한 가지만 지적할게요. 두 번째 질문에서 "6"이라는 단어에서 1초 망설였어요. 압박받으면 카이우 메데이루스가 진짜로 화낼 단어인 "월세"에서 망설여요.
+024. HELENA: É bonito porque é verdade, e é por isso que funciona. Última verificação: o histórico de buscas e de localização. Limpo, mas tem uma busca por "Azulão Tijuca placar" feita às seis da manhã. Quem fez?
+     엘레나: 진짜라서 아름답고 그래서 효과가 있는 거예요. 마지막 확인은 검색과 위치 기록이에요. 깨끗한데 아침 여섯 시에 "아줄랑 치주카 스코어" 검색이 하나 있어요. 누가 했어요?
 
-025. KAIO: Entendido. A hesitação tem que cair no ponto emocional, não no número. Número a gente decora, emoção a gente sente. Obrigado pela dica, que é de ouro.
-     카이우: 알겠습니다. 망설임은 숫자가 아니라 감정이 걸린 지점에 와야 한다는 거죠. 숫자는 외우고 감정은 느끼는 거니까요. 금쪽같은 조언 고맙습니다.
+025. KAIO: Fui eu. Mas o Caio Medeiros também torce pelo Tijuca, né? É parte da verdade que a gente combinou.
+     카이우: 저예요. 그런데 카이우 메데이루스도 치주카 팬이잖아요? 우리가 정한 진실의 일부예요.
 
-026. HELENA: Agora, uma coisa que eu preciso que você entenda como regra de ferro. O seu sobrenome real, o nome da sua esposa, o lugar onde você mora de fato e o seu trabalho verdadeiro não existem nesta viagem. Se eu perceber que você se aproximou do perigo de entrar numa fria, eu mando você embora.
-     엘레나: 이제 철칙으로 알아 둘 게 있어요. 당신의 실제 성, 아내의 이름, 실제 사는 곳, 진짜 직업은 이번 여행에 존재하지 않아요. 당신이 곤경에 빠질 위험에 다가선다고 느끼면 돌려보낼 거예요.
+026. HELENA: Pode ficar, justamente porque combina com ele. O que eu não aceito é rastro que combina só com o Kaio. Se um dia o Gringo mandar alguém abrir esse aparelho, ele precisa encontrar um homem comum, com manias bobas e nada mais.
+     엘레나: 그에게 어울리니까 남겨도 돼요. 내가 받아들이지 못하는 건 카이우에게만 어울리는 흔적이에요. 언젠가 그링구가 누군가를 시켜 이 기기를 열게 하면 사소한 버릇이 있는 평범한 남자 말고는 아무것도 나오면 안 돼요.
 
 027. KAIO: Entendi, e a Luíza já sabe que, nesta viagem, eu sou "o marido que está num congresso de logística". Eu ensaiei a história com ela ontem, e ela fez a pergunta mais difícil: "e se alguém te perguntar quantos filhos você tem?".
-     카이우: 알겠습니다. 루이자는 이번 여행에서 제가 "물류 학회에 간 남편"이라는 걸 알아요. 어제 같이 연습했는데 가장 어려운 질문을 했어요. "누가 자녀가 몇이냐고 물으면?"
+     카이우: 알겠어요. 루이자도 이번 여행에서 제가 "물류 학회에 간 남편"이라는 걸 알아요. 어제 같이 연습했는데 가장 어려운 질문을 했어요. "누가 자식이 몇이냐고 물으면?"
 
 028. HELENA: E qual foi a resposta que vocês combinaram?
-     엘레나: 그래서 두 사람이 정한 답은 뭐였죠?
+     엘레나: 그래서 둘이 정한 대답은 뭐였어요?
 
 029. KAIO: Que o Caio Medeiros ainda não tem filhos, mas está pensando no assunto, e que a mãe dele cobra um neto toda semana. Isso é verdade na vida real, então eu consigo dizer sem tremer.
-     카이우: 카이우 메데이루스는 아직 자녀가 없지만 생각 중이고, 어머니가 매주 손주를 조른다고요. 현실에서도 사실이라서 떨지 않고 말할 수 있어요.
+     카이우: 카이우 메데이루스는 아직 자식이 없지만 생각 중이고 어머니가 매주 손주를 재촉한다고요. 현실에서도 사실이라 떨지 않고 말할 수 있어요.
 
 ### 장면 3 — 부에노스아이레스, 팔레르모의 바 "Bar da Esquina", 오후 (카이우가 처음 들어가 주인 오라시우와 축구 얘기를 한다)
 030. HORACIO: [em espanhol] Boa tarde, amigo! Mesa para um? Se quiser ver o jogo, a gente tem a televisão grande no fundo. Só aviso que hoje o canal está uma porcaria, a imagem trava mais que carro em avenida.

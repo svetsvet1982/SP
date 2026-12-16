@@ -90,58 +90,57 @@
 020. KAIO: Boa, mermão. Agora termina esse tacacá, que a gente tem um passeio turístico para fazer, e o passeio vai ser mais comprido do que parece.
      카이우: 좋아, 친구. 이제 타카카 끝내, 관광 산책을 해야 하는데 보기보다 훨씬 길 거야.
 
-### 장면 3 — 마나우스 구시가지 (감시탐지 경로 걷기)
+### 장면 3 — 마나우스 구시가지 (카이우와 타데우가 걸으며 압박 면담에 대비한다)
+021. KAIO: Tadeu, vou te ensinar uma coisa que o manual inteiro nunca explica direito: como se preparar pra uma conversa em que o outro lado quer te arrancar informação. A gente chama de preparação de interrogatório, mesmo quando a conversa é num bar com suco de cupuaçu.
+     카이우: 타데우, 설명서 전체가 제대로 가르쳐 주지 않는 걸 알려 줄게. 상대가 정보를 캐내려는 대화에 어떻게 대비하느냐야. 컵수아수 주스 마시는 술집 대화여도 우린 심문 대비라고 불러.
 
-021. KAIO: Tadeu, vou te ensinar uma coisa que nem o manual inteiro explica direito. Chama-se rota de detecção de vigilância. A ideia não é fugir de quem nos segue, é descobrir se tem alguém seguindo.
-     카이우: 타데우, 매뉴얼 전체도 제대로 설명 못 하는 걸 가르쳐 줄게. 감시탐지 경로라고 해. 목적은 미행자에게서 도망치는 게 아니라 누가 따라오는지 알아내는 거야.
+022. TADEU: Hum, por que agora? A gente acabou de almoçar e eu estou com sono. E eu achei que o Anselmo só ia mandar flor pra gente.
+     타데우: 흠, 왜 지금이야? 방금 점심 먹었고 졸린데. 안셀무는 우리에게 꽃이나 보내는 줄 알았어.
 
-022. TADEU: Hum, então é tipo um teste de visão: eu caminho e vejo quem aparece duas vezes. Mas aí o perseguidor também não é bobo, ele muda de roupa, de posição, né?
-     타데우: 음, 시력 검사 같은 거네요. 걷다가 두 번 나타나는 사람을 보는 거죠. 하지만 미행자도 바보가 아니라서 옷을 바꾸고 위치를 바꾸죠, 맞죠?
+023. KAIO: Porque aquele rapaz de camisa cinza, que eu vi duas vezes na praça do relógio, já nos conhece, e um homem que manda seguir alguém sempre acaba querendo conversar. Eu prefiro chegar nessa conversa preparado.
+     카이우: 시계 광장에서 두 번 본 회색 셔츠 청년이 이미 우리를 알고, 누굴 따라붙게 하는 사람은 결국 대화하고 싶어 하니까. 난 준비하고 그 대화에 들어가고 싶어.
 
-023. KAIO: É por isso que a gente não olha para a roupa, olha para o comportamento. Primeiro, a gente planeja a rota antes, com quatro pontos de checagem: uma esquina, uma loja, uma praça e um beco sem saída.
-     카이우: 그래서 옷이 아니라 행동을 봐. 먼저 경로를 미리 짜는데 점검 지점이 네 개야. 모퉁이 하나, 가게 하나, 광장 하나, 막다른 골목 하나.
+024. TADEU: Cara conhecida, então. Uma vez é coincidência, duas é curiosidade e três é perseguição. Tá, eu entendi, mas o que eu faço quando o homem sentar na minha frente?
+     타데우: 낯익은 얼굴이라는 거네. 한 번은 우연, 두 번은 호기심, 세 번은 미행이지. 알겠어, 그런데 그 사람이 내 앞에 앉으면 난 뭘 해?
 
-024. TADEU: Beco sem saída? Isso não é perigoso? Se o cara me prende ali, eu fico encurralado e sem rota de fuga.
-     타데우: 막다른 골목이요? 위험하지 않아요? 거기서 그가 잡으면 도망갈 길 없이 갇히잖아요.
+025. KAIO: Regra um: antes de entrar, decida o que você pode dizer e o que você nunca vai dizer. Escreve na cabeça duas listas. Na primeira, tudo que está no seu cartão de visita. Na segunda, nome da doutora Vera, do Cássio e do navio.
+     카이우: 규칙 하나, 들어가기 전에 말해도 되는 것과 절대 안 말할 것을 정해. 머릿속에 목록 두 개를 써. 첫째는 명함에 있는 모든 것, 둘째는 베라 박사님과 카시우, 그리고 배 이름이야.
 
-025. KAIO: Por isso a gente escolhe um beco que tenha uma vitrine de espelho ou um comércio na frente, e entra como quem se perdeu. Quem nos segue tem que passar por ali, e aí cria uma cara conhecida.
-     카이우: 그래서 거울 진열창이나 가게가 앞에 있는 골목을 골라 길 잃은 사람처럼 들어가. 우리를 따르는 사람은 거기를 지나야 하고 그러면 낯익은 얼굴이 생겨.
+026. TADEU: Ok. E se ele perguntar de um jeito simpático? Ele é do tipo que pergunta com sorriso e vinho.
+     타데우: 알았어. 그리고 친절하게 물으면? 웃으면서 와인과 함께 묻는 부류잖아.
 
-026. TADEU: Ah, entendi! A cara conhecida é aquela que eu vi na loja de tecidos e depois na praça. Uma vez é coincidência, duas é curiosidade e três é perseguição. Aprendi isso num curso, mas só em tese.
-     타데우: 아, 알겠어요! 낯익은 얼굴은 직물 가게에서 보고 광장에서 또 본 사람이죠. 한 번은 우연, 두 번은 호기심, 세 번은 미행이에요. 강의에서 배웠지만 이론만이었어요.
+027. KAIO: Regra dois: quem pergunta com sorriso é o mais perigoso, porque a gente relaxa e dá a resposta de mais. Responde só o que foi perguntado, em frase curta, e depois fica em silêncio. O silêncio incomoda mais ele do que você.
+     카이우: 규칙 둘, 웃으며 묻는 사람이 제일 위험해. 긴장이 풀려서 필요 이상으로 답하게 되거든. 물은 것만 짧은 문장으로 답하고 입을 다물어. 침묵은 네가 아니라 그가 더 불편해해.
 
-027. KAIO: Perfeito. Agora, mãos à obra. Eu caminho na frente, você vem trinta metros atrás, e o fone fica aberto. Se aparecer alguém repetido, você fala só o número da cor da camisa, sem nome.
-     카이우: 좋아. 그럼 시작하자. 내가 앞에서 걷고 너는 30미터 뒤에서 오고 이어폰은 열어 둬. 누군가 반복되면 이름 없이 셔츠 색 번호만 말해.
+028. TADEU: Regra três, eu aposto: nunca mentir sobre o que ele pode conferir.
+     타데우: 규칙 셋은 내가 맞혀 볼게. 그가 확인할 수 있는 건 절대 거짓말하지 않는다.
 
-028. TADEU: Vermelho é um, azul é dois, cinza é três, visse? Já tô a postos, e eu gosto desse jogo, mesmo que o calor esteja me matando.
-     타데우: 빨강이 1, 파랑이 2, 회색이 3이죠, 아시겠죠? 준비됐어요, 더위가 죽일 것 같아도 이 게임은 좋아요.
+029. KAIO: Exatamente. Se ele pergunta onde você nasceu, você diz Recife. Se pergunta a empresa, você diz a verdade que a gente combinou, e a ficção só entra onde ele não tem como checar. E regra quatro: nunca assinar nem aceitar nada, nem cartão, nem convite, nem um cafezinho que ele pague.
+     카이우: 맞아. 어디서 태어났냐고 하면 헤시피라고 해. 회사를 물으면 우리가 합의한 사실만 말하고, 허구는 그가 확인할 수 없는 곳에만 넣어. 그리고 규칙 넷, 서명도 받지 말고 아무것도 받지 마. 명함도 초대도 그가 사는 커피 한 잔도.
 
-029. KAIO: Primeiro ponto de checagem: esquina da praça do relógio. Eu vou parar para amarrar o sapato, e você passa direto sem olhar para mim. Quero ver quem desacelera depois de mim.
-     카이우: 첫 번째 점검 지점은 시계 광장 모퉁이야. 나는 신발끈을 묶으려고 멈출 테니 넌 나를 보지 않고 그냥 지나가. 나 다음에 속도를 늦추는 사람을 보고 싶어.
+030. TADEU: Até o cafezinho? Isso eu acho cruel, ainda mais com este calor. Mas tá. E se ele me ameaçar com jeito de elogio, tipo "seria uma pena se alguma coisa acontecesse com a sua carreira"?
+     타데우: 커피도? 이 더위에 너무하다. 하지만 알았어. 그리고 칭찬처럼 위협하면? "당신 경력에 뭔가 생기면 아쉬울 텐데요" 같은 거.
 
-030. TADEU: Passei. Atrás de você tem uma moça de bolsa grande que parou na vitrine de sandália, e um senhor de boné que pegou o celular. Ambos pararam, mas por motivos diferentes.
-     타데우: 지나갔어요. 뒤에 큰 가방 든 아가씨가 샌들 진열장 앞에서 멈췄고 모자 쓴 아저씨가 휴대폰을 꺼냈어요. 둘 다 멈췄지만 이유가 달라요.
+031. KAIO: Você não rebate e não discute. Você diz: "Eu entendo, doutor, e vou passar sua mensagem pra minha chefe." Frase neutra, ele não ganha nada, e a Helena fica sabendo o que foi dito, palavra por palavra.
+     카이우: 반박도 토론도 하지 마. "이해합니다, 박사님, 제 상관에게 말씀 전하겠습니다"라고 해. 중립적인 문장이라 그는 얻을 게 없고, 엘레나는 오간 말을 한 마디도 안 빼고 알게 돼.
 
-031. KAIO: Anota esses dois, e agora entra na loja de tecidos. Eu vou pela rua do lado e a gente se encontra no meio do mercado. Vê quem entra na loja depois de você.
-     카이우: 그 둘을 적어 둬, 이제 직물 가게로 들어가. 나는 옆 거리로 가서 시장 한복판에서 만나자. 네 뒤에 누가 가게로 들어오는지 봐.
+032. TADEU: Agora um teste. Eu faço o Anselmo, você faz o Tadeu. "Doutor, o senhor veio ao Amazonas só pra passear, não é? Eu conheço um lugar ótimo pra pescar tucunaré, mas só pra gente que tem tempo."
+     타데우: 이제 시험이야. 내가 안셀무를 할 테니 넌 타데우를 해. "박사님은 아마존에 관광하러만 오신 거죠? 투쿠나레 낚시 좋은 데를 아는데 시간 있는 분들만 갈 수 있어요."
 
-032. TADEU: Entrei. Um, dois, três minutos... Ninguém entrou. A moça de bolsa grande foi para outro lado, e o senhor de boné sumiu. Mas, Kaio, tem um terceiro: um rapaz de camisa cinza, bem na esquina.
-     타데우: 들어왔어요. 1분, 2분, 3분... 아무도 안 들어왔어요. 큰 가방 아가씨는 다른 쪽으로 갔고 모자 아저씨는 사라졌어요. 하지만 카이우, 세 번째가 있어요. 모퉁이에 회색 셔츠 청년이요.
+033. KAIO: Boa, mas tá fácil demais. Eu respondo: "Eu adoro pescar, doutor, mas hoje só estou de passagem. Quem cuida da agenda é a minha chefe." Curto, simpático e sem nenhuma informação.
+     카이우: 좋아, 하지만 너무 쉬워. 난 이렇게 답할게. "낚시를 좋아하지만 오늘은 지나가는 길이에요, 박사님. 일정은 제 상관이 관리해요." 짧고 상냥하고 정보는 하나도 없어.
 
-033. KAIO: Cinza, número três. Eu também vi esse mesmo cara na praça do relógio, comendo um espetinho. Duas vezes, no mesmo caminho, e ele não olha para a vitrine, olha para a gente.
-     카이우: 회색, 3번. 나도 시계 광장에서 꼬치 먹던 그 사람을 봤어. 같은 길에서 두 번이고 진열창이 아니라 우리를 보고 있어.
+034. TADEU: Agora a pergunta sacana: "E a doutora Vera, ela também gosta de rio? Ouvi dizer que ela é de São Luís, uma mulher muito inteligente com números."
+     타데우: 이제 얄미운 질문이야. "베라 박사님도 강을 좋아하시나요? 상루이스 분이고 숫자에 아주 밝은 분이라고 들었어요."
 
-034. TADEU: E agora, a gente vai fazer o quê? Eu já tô sentindo a nuca gelar, e olha que aqui faz quarenta graus.
-     타데우: 이제 어떡해요? 40도인데도 목덜미가 벌써 차가워지는 게 느껴져요.
+035. KAIO: Aí a campainha toca na minha cabeça. Ele já sabe o nome dela, então eu não nego, mas também não confirmo nada. "Não conheço a vida pessoal dos meus colegas, doutor. Eu só sei que ela é muito boa no que faz." Verdade, curto, e a porta fecha.
+     카이우: 거기서 머릿속에 종이 울리지. 그는 이미 이름을 알아서 부정하진 않되 아무것도 확인해 주지 않아. "동료들의 사생활은 몰라요, 박사님. 일을 아주 잘한다는 것만 알아요." 사실이고 짧고, 문이 닫혀.
 
-035. KAIO: Calma, a gente vai dar mais um ponto de checagem, o do beco. Se ele continuar atrás, a gente tem certeza. Se ele sumir, foi azar de turista curioso, e a gente continua o passeio.
-     카이우: 진정해, 골목 점검 지점을 하나 더 해 보자. 계속 뒤에 있으면 확실하고 사라지면 호기심 많은 관광객의 불운이었고 산책을 계속하는 거야.
+036. TADEU: Gostei. É estranho, mas essa conversa me deu mais segurança do que o curso inteiro. E o rapaz de camisa cinza? A gente vai deixar ele andando atrás de nós?
+     타데우: 마음에 들어. 이상하지만 이 대화가 코스 전체보다 더 자신감을 줬어. 회색 셔츠 청년은? 우리 뒤를 걷게 그냥 둘 거야?
 
-036. TADEU: Entendi. Entrei no beco, finjo olhar um relógio de feira. Passou um minuto... passou dois. Kaio, o cinza entrou no beco e fez de conta que atendia o telefone. Ele não é turista.
-     타데우: 알겠어요. 골목에 들어가 장터 시계를 보는 척해요. 1분 지나고... 2분 지나고요. 카이우, 회색이 골목에 들어와 전화 받는 척했어요. 관광객이 아니에요.
-
-037. KAIO: Então a gente tem companhia. Muito bem, não vamos dar bola para ele e nem mostrar pressa. Voltamos ao hotel pelo caminho mais comprido, e eu quero saber quem encontra esse rapaz depois.
-     카이우: 그럼 동행이 있네. 좋아, 신경 쓰지 않는 척하고 서두르는 기색도 보이지 말자. 가장 긴 길로 호텔에 돌아가고 나는 그 청년을 나중에 누가 만나는지 알고 싶어.
+037. KAIO: Vamos. Não vou dar bola nem mostrar pressa, e voltamos pro hotel pelo caminho mais comprido. Eu quero saber quem encontra esse rapaz depois, e com a cabeça preparada, que o Anselmo, se vier, vem hoje.
+     카이우: 그래. 신경 쓰지도 서두르지도 않고 가장 먼 길로 호텔에 돌아가자. 이 청년을 나중에 누가 만나는지 알고 싶고, 머리는 준비해 두자. 안셀무가 온다면 오늘 올 거야.
 
 ### 장면 4 — 호텔 방 (베라 합류와 선박 서류 점검)
 

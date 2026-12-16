@@ -3,7 +3,7 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 리우데자네이루(갈레앙 공항, 보타포구 임대 아파트, 치주카 동네 어머니 집과 바, 전화로 브라질리아) · 시점/날짜: 심문 다음 날 아침부터 이틀째 아침까지
 > - 등장인물: 카이우, 타데우, 줄리아, 엘레나(전화), 파우스투(전화), 네이지, 자이르(바 주인), 루이자(전화)
-> - 난이도: B1~B2 · 첩보 기술: 카나리 함정(armadilha do canário) — 용의자마다 미세하게 다른 문서 버전을 배포해 어느 버전이 새어 나가는지로 누설자를 가려내는 기법 · 일상 대화 장면: 장면 4(어머니 집 점심, 축구·종교·정치 농담), 장면 5(동네 바, 구어체 유머)
+> - 난이도: B1~B2 · 첩보 기술: 증거 보관 기록(cadeia de custódia) — 문서가 손을 옮길 때마다 두 사람이 서명하고, 번호 봉인을 사진으로 남기고, 기록·열쇠·확인을 세 사람에게 나눠 연쇄가 끊기지 않게 하는 방법 · 일상 대화 장면: 장면 4(어머니 집 점심, 축구·종교·정치 농담), 장면 5(동네 바, 구어체 유머)
 > - 말투·방언 포인트: 카이우·네이지·자이르는 카리오카("s"를 쉬쉬 소리 내는 리우 억양, "mermão", "caraca"), 타데우는 페르남부쿠("oxente", "visse?"), 엘레나는 미나스("uai", "trem"). 파우스투는 전화에서도 격식체.
 
 ## 핵심 표현
@@ -22,98 +22,101 @@
 - **ficar na moita** — 조용히 숨죽이고 있다
 - **mexer os pauzinhos** — 뒤에서 힘을 써서 일이 되게 하다
 - **cair do céu** — 하늘에서 떨어진 듯 뜻밖에 생기다
+- **cadeia de custódia** — 증거 보관 연쇄
+- **dar uma força** — 거들다, 도와주다
 
 ## 대본
 
 ## 대본
 
-### 장면 1 — 갈레앙 공항에서 보타포구로 가는 택시, 오전 9시 (세 사람이 함정의 원리를 정리한다)
+### 장면 1 — 갈레앙 공항에서 보타포구로 가는 택시, 오전 9시 (세 사람이 증거 보관 기록의 원칙을 정리한다)
 
 001. KAIO: Caraca, que calor! Eu saio de Brasília de manhã com dois graus de ressaca emocional e chego ao Rio com trinta e oito de sol. Bem-vindos à minha cidade, gente, ela sempre recebe a gente com um tapa de calor.
-     카이우: 와, 덥다! 아침에 브라질리아를 정서적 숙취 상태로 떠났는데 리우에선 38도 햇빛이 맞네요. 내 도시에 온 걸 환영해요, 이곳은 늘 더위 따귀로 맞이해요.
+     카이우: 와, 덥다! 아침에 브라질리아에서 감정 숙취 2도로 출발했는데 리우에 오니 38도 햇볕이네요. 제 도시에 온 걸 환영해요, 여러분, 이 도시는 늘 더위로 한 대 치며 맞아 주죠.
 
 002. JÚLIA: Eu nunca tinha vindo para cá a trabalho. Estou achando bonito demais para uma missão de caça a traidor. Quem diria que a gente ia procurar um vazamento passando na frente do Pão de Açúcar.
-     줄리아: 일 때문에 여기 온 건 처음이에요. 배신자 사냥 임무치고 너무 예쁘네요. 설탕산 앞을 지나면서 누설자를 찾게 될 줄 누가 알았겠어요.
+     줄리아: 리우에 업무로 온 건 처음이에요. 배신자 추적 임무치고는 너무 예뻐요. 팬 지 아수카르 앞을 지나며 유출자를 찾게 될 줄 누가 알았겠어요.
 
-003. TADEU: Bonito, bonito, mas hoje ninguém olha a paisagem, visse? Hoje a gente vira costureiro. Quatro versões do mesmo documento, cada uma com um defeitinho invisível, e cada defeito é a impressão digital de um suspeito.
-     타데우: 예쁘긴 한데 오늘은 아무도 경치를 안 봐요, 알겠죠? 오늘 우리는 재단사예요. 같은 문서의 네 가지 버전에 눈에 안 띄는 결함을 하나씩 넣고, 각 결함이 한 용의자의 지문이 되는 거예요.
+003. TADEU: Bonito, bonito, mas hoje ninguém olha a paisagem, visse? Hoje a gente vira escrivão. Quatro versões do mesmo documento vão sair daqui, e a única coisa que vale mais do que o documento é o registro de quem tocou em cada folha.
+     타데우: 예쁘죠, 예쁘지만 오늘은 아무도 풍경을 안 봐요, 아시겠어요? 오늘 우리는 서기가 돼요. 같은 문서의 네 가지 버전이 여기서 나가는데, 문서보다 값진 건 각 장을 누가 만졌는지의 기록뿐이에요.
 
-004. JÚLIA: Eu li sobre isso na formação, mas só como história. Chamam de armadilha do canário, né? Por causa do passarinho que cantava na mina quando faltava ar?
-     줄리아: 교육 때 읽었지만 이야기로만요. 카나리 함정이라고 하죠? 공기가 모자라면 광산에서 노래하던 새 때문에요?
+004. JÚLIA: Eu li sobre cadeia de custódia, mas só como teoria. Na prática, é uma planilha onde a gente anota quem pegou o quê e a que horas? Parece tão simples que eu fico desconfiada.
+     줄리아: 보관 연쇄에 대해 읽었지만 이론으로만요. 실제로는 누가 무엇을 몇 시에 집었는지 적는 표인가요? 너무 단순해서 오히려 의심스러워요.
 
-005. KAIO: Parecido, só que aqui o canário é o documento. Se ele canta lá fora, a gente descobre o ar ruim. A ideia é simples: cada suspeito recebe um texto quase igual, só que com um detalhe diferente, um nome de cidade, uma data, uma vírgula.
-     카이우: 비슷해요, 여기선 카나리가 문서예요. 밖에서 노래하면 나쁜 공기를 알게 되죠. 아이디어는 단순해요. 용의자마다 거의 같은 글을 주되 도시 이름, 날짜, 쉼표처럼 디테일 하나만 다르게 하는 거예요.
+005. KAIO: É simples, e por isso é poderoso. A regra é: cada vez que o documento muda de mão, duas pessoas assinam, com data, hora e estado do lacre. Se a corrente tem um elo sem assinatura, qualquer advogado derruba a prova inteira.
+     카이우: 단순해서 강력해요. 규칙은 문서가 손을 옮길 때마다 날짜, 시각, 봉인 상태와 함께 두 사람이 서명하는 거예요. 서명 없는 고리가 하나라도 있으면 어떤 변호사든 증거 전체를 무너뜨려요.
 
-006. JÚLIA: E se o suspeito perceber que dois colegas receberam textos diferentes? Basta eles conversarem no cafezinho, e a gente já queimou a armadilha inteira antes de ela começar.
-     줄리아: 용의자가 동료 둘이 서로 다른 글을 받은 걸 알아채면요? 커피 마시며 이야기만 해도 함정 전체가 시작 전에 타 버리잖아요.
+006. TADEU: E o lacre não é qualquer fita. É um lacre numerado, de plástico, que não fecha de novo depois de aberto. Eu fotografo cada lacre com o número visível, antes e depois de qualquer abertura, e a foto vai para o registro.
+     타데우: 그리고 봉인은 아무 테이프가 아니에요. 번호가 찍힌 플라스틱 봉인으로 한 번 열면 다시 닫히지 않아요. 열기 전과 후에 번호가 보이게 봉인을 전부 사진 찍고 그 사진이 기록에 들어가요.
 
-007. KAIO: Esse é o risco, e por isso o documento vem marcado como estritamente pessoal. Cada um acredita que só ele recebeu aquela informação, e quem comparar notas já está violando uma regra de sigilo, o que também é um dado interessante.
-     카이우: 그게 위험이고, 그래서 문서에 엄격한 개인용 표시를 달아요. 각자 자기만 그 정보를 받았다고 믿고, 서로 비교하는 사람은 이미 비밀 규칙을 어기는 것이라 그것도 흥미로운 정보예요.
+007. JÚLIA: E se um lacre se rompe sem ninguém ter aberto, por acidente, no meio do transporte? Eu tenho medo de que um acidente bobo estrague uma prova importante e a gente seja culpada.
+     줄리아: 아무도 안 열었는데 운반 중 사고로 봉인이 끊어지면요? 사소한 사고가 중요한 증거를 망치고 우리가 책임지게 될까 봐 걱정돼요.
 
-008. TADEU: E o detalhe tem que ser verossímil. Se eu mudo "Niterói" para "Marte", o suspeito percebe o truque e avisa todo mundo. O erro tem que parecer escolha de redator, não pegadinha.
-     타데우: 그리고 그 디테일은 그럴듯해야 해요. "니테로이"를 "화성"으로 바꾸면 용의자가 속임수를 알아채고 다 알려 버려요. 오류는 함정이 아니라 작성자의 선택처럼 보여야 해요.
+008. KAIO: Aí a gente não esconde, a gente registra. "Lacre número tal rompido às tantas horas, motivo provável, testemunhas fulano e beltrano", e abre um lacre novo, com número novo. Quebra de corrente não é crime, esconder a quebra é.
+     카이우: 그럴 땐 숨기지 않고 기록해요. "몇 번 봉인이 몇 시에 끊어짐, 추정 사유, 증인 아무개", 그리고 새 번호의 새 봉인을 쓰죠. 연쇄가 끊기는 건 죄가 아니고 끊긴 걸 숨기는 게 죄예요.
 
-009. JÚLIA: Então quatro suspeitos, quatro versões. E se o vazamento aparecer lá fora, a gente olha qual cidade aparece e descobre quem foi. Parece até fácil demais, Kaio.
-     줄리아: 그러니 용의자 넷에 버전 넷이네요. 누설이 밖에서 나타나면 어느 도시가 나왔는지 보고 누구인지 알고요. 너무 쉬운 것 같아요, 카이우.
+009. TADEU: E uma coisa que eu aprendi na marra: a pessoa que escreve o registro não pode ser a mesma que guarda a chave. Um escreve, o outro guarda, e um terceiro confere. Sozinho, qualquer um de nós é o elo mais fraco da corrente.
+     타데우: 그리고 몸으로 배운 건데, 기록을 쓰는 사람과 열쇠를 보관하는 사람은 같으면 안 돼요. 한 사람이 쓰고, 다른 사람이 보관하고, 세 번째가 확인해요. 혼자서는 우리 누구나 연쇄에서 가장 약한 고리예요.
 
-010. KAIO: Parece, mas o difícil é o resto: ninguém pode saber qual versão foi para quem, nem a gente. Se eu soubesse, e fosse eu o traidor, eu mesmo estragaria o teste, e o Fausto jamais aceitaria isso.
-     카이우: 그렇게 보이지만 어려운 건 나머지예요. 누구에게 어느 버전이 갔는지 아무도, 우리도 알면 안 돼요. 제가 알고 제가 배신자라면 시험을 망칠 테고, 파우스투는 절대 그걸 인정하지 않을 거예요.
+010. JÚLIA: Então a gente é três, e cada um faz um papel diferente. E o documento que a gente vai preparar é o que eu entendi: um memorando falso sobre a transferência de uma fonte, em quatro versões, com um detalhe diferente em cada uma.
+     줄리아: 그럼 우리는 셋이고 각자 다른 역할을 하네요. 그리고 우리가 만들 문서는 제가 이해한 대로, 소식통 이전에 관한 가짜 메모를 네 버전으로 만들고 각각 다른 디테일을 넣는 거죠.
 
-011. TADEU: Por isso a Júlia vai sortear com um dado. Cada envelope recebe uma letra, A, B, C ou D, e o mapa entre letra e pessoa fica fechado em outro envelope, que vai direto para o Fausto, sem passar por nenhum de nós.
-     타데우: 그래서 줄리아가 주사위로 추첨해요. 각 봉투에 A, B, C, D 글자를 붙이고, 글자와 사람의 대응표는 다른 봉투에 넣어 우리 중 누구도 거치지 않고 파우스투에게 바로 가요.
+011. KAIO: Isso, e cada suspeito recebe a sua, sem saber das outras. O que importa agora não é o truque do texto, é provar depois, diante do doutor Fausto, que ninguém trocou um envelope no meio do caminho. Sem registro, a prova não existe.
+     카이우: 맞아요, 용의자마다 자기 것만 받고 다른 건 몰라요. 지금 중요한 건 글의 요령이 아니라 나중에 파우스투 박사 앞에서 아무도 도중에 봉투를 바꾸지 않았다는 걸 증명하는 거예요. 기록이 없으면 증거도 없어요.
 
-012. JÚLIA: Eu fico com a responsabilidade de sortear? Mas e se eu errar na hora de fechar um envelope? Eu sou nova nisso, tenho medo de pisar na bola.
-     줄리아: 제가 추첨 책임을 맡아요? 봉투를 닫다가 틀리면요? 이 일은 처음이라 실수할까 겁나요.
+012. TADEU: Por isso a Júlia vai sortear com um dado. Cada envelope recebe uma letra, A, B, C ou D, e o mapa entre letra e pessoa fica fechado em outro envelope, que vai direto para o Fausto, sem passar por nenhum de nós.
+     타데우: 그래서 줄리아가 주사위로 추첨해요. 봉투마다 A, B, C, D 중 한 글자를 받고, 글자와 사람의 대응표는 다른 봉투에 봉인되어 우리 중 누구도 거치지 않고 곧장 파우스투에게 가요.
 
-013. TADEU: Pode deixar que eu dou uma força, Júlia. Eu sou o chato da conferência, o que lê três vezes a mesma frase. Com nós três, a chance de erro cai para quase zero, visse?
-     타데우: 제가 도와줄게요, 줄리아. 저는 같은 문장을 세 번 읽는 확인 담당 짜증쟁이예요. 셋이 하면 오류 가능성은 거의 영이 돼요, 알겠죠?
+013. JÚLIA: Eu fico com a responsabilidade de sortear? Mas e se eu errar na hora de fechar um envelope? Eu sou nova nisso, tenho medo de pisar na bola.
+     줄리아: 제가 추첨 책임을 맡아요? 봉투를 닫을 때 제가 실수하면요? 저는 이 일에 신입이라 헛발 디딜까 봐 겁나요.
 
-014. KAIO: Você vai ter um roteiro passo a passo e duas testemunhas, que somos nós dois, de olhos fechados quando você anotar. Ninguém acerta tudo de primeira, Júlia, a gente só escreve a lista de conferência antes.
-     카이우: 단계별 절차서가 있고 증인이 둘, 즉 메모할 땐 눈을 감을 우리 둘이 있어요. 처음부터 다 맞히는 사람은 없어요, 줄리아, 그래서 점검표를 먼저 쓰는 거죠.
+014. TADEU: Pode deixar que eu dou uma força. Eu sou o chato da conferência, o que lê três vezes a mesma frase. Com nós três, a chance de erro cai para quase zero, visse? E o formulário de custódia está pronto no meu notebook.
+     타데우: 제가 도울게요. 저는 같은 문장을 세 번 읽는 확인 담당 귀찮은 사람이에요. 우리 셋이면 오류 확률이 거의 0이에요, 아시겠어요? 그리고 보관 양식은 제 노트북에 준비돼 있어요.
 
-### 장면 2 — 보타포구 임대 아파트, 오전 11시 (네 가지 버전을 작성한다)
 
-015. TADEU: Pronto, notebook ligado, impressora sem fio desligada da rede, que eu não confio em impressora desde dois mil e doze. Vou digitar tudo em um computador isolado, sem internet, e imprimir por cabo.
-     타데우: 준비됐어요. 노트북 켰고 무선 프린터는 네트워크에서 껐어요, 2012년부터 프린터를 안 믿거든요. 인터넷 없는 독립 컴퓨터에서 쓰고 케이블로 인쇄할 거예요.
+### 장면 2 — 보타포구 임대 아파트, 오전 11시 (네 부를 봉인하며 보관 기록을 쓴다)
 
-016. KAIO: Ótimo, e eu escrevo o texto-base à mão, em papel, para depois ninguém dizer que o original tinha metadados. A história do documento é: a fonte que a gente chama de "Cartola" será transferida para uma casa segura nova.
-     카이우: 좋아요, 저는 기본 텍스트를 손으로 종이에 써서 나중에 원본에 메타데이터가 있었다는 말이 안 나오게 할게요. 문서의 이야기는 우리가 "카르톨라"라고 부르는 정보원이 새 안전가옥으로 이동한다는 거예요.
+015. TADEU: Pronto, notebook ligado, impressora sem fio desligada da rede, que eu não confio em impressora desde dois mil e doze. Vou digitar tudo em um computador isolado, sem internet, e imprimir por cabo. O primeiro item do registro é o estado da sala.
+     타데우: 좋아요, 노트북 켰고 무선 프린터는 네트워크에서 껐어요, 2012년 이후로 프린터를 안 믿거든요. 인터넷 없는 격리된 컴퓨터에서 모두 입력하고 케이블로 인쇄해요. 기록의 첫 항목은 방의 상태예요.
 
-017. JÚLIA: "Cartola" é uma fonte de verdade ou inventada? Eu não quero que alguém corra perigo de verdade por causa do nosso teste.
-     줄리아: "카르톨라"는 실제 정보원이에요 아니면 지어낸 거예요? 우리 시험 때문에 누가 진짜 위험해지는 건 싫어요.
+016. KAIO: Estado da sala? Eu achava que o registro começava com o papel, não com o cômodo. Mas, pensando bem, quem entra aqui depois vai querer saber se a janela estava aberta e se a porta tinha sinal de arrombamento.
+     카이우: 방의 상태요? 기록은 방이 아니라 종이에서 시작한다고 생각했어요. 하지만 생각해 보니 나중에 들어올 사람은 창문이 열려 있었는지, 문에 침입 흔적이 있었는지 알고 싶겠네요.
 
-018. KAIO: Inventada, Júlia, e ainda bem que você perguntou. O primeiro mandamento do canário é não colocar ninguém real no meio. Se o vazamento vier, o prejuízo é do papel, nunca de uma pessoa.
-     카이우: 지어낸 거예요, 줄리아, 물어봐서 다행이에요. 카나리의 첫 계명은 실제 사람을 끼워 넣지 않는 거예요. 누설이 오면 손해는 종이의 몫이지 사람의 몫이 아니에요.
+017. TADEU: Exato. Eu fotografo a sala com a data no canto, porque uma prova que nasce em um lugar sujo perde valor. Segunda linha: o texto-base. O Kaio escreve à mão, em papel, para o original não ter metadados, e esse papel entra no registro como "item um".
+     타데우: 맞아요. 방을 구석에 날짜가 보이게 촬영해요, 더러운 곳에서 태어난 증거는 가치를 잃으니까요. 둘째 줄은 기본 문안이에요. 카이우가 종이에 손으로 써서 원본에 메타데이터가 없게 하고, 그 종이가 "1번 항목"으로 기록에 들어가요.
 
-019. TADEU: A versão A diz que a transferência acontece em Niterói, na sexta-feira, às vinte horas. A B diz Petrópolis, sexta, às vinte. A C diz Niterói, mas no sábado. A D diz Petrópolis e sábado, às dezenove horas.
-     타데우: 버전 A는 금요일 20시 니테로이에서 이동이라고 해요. B는 금요일 20시 페트로폴리스. C는 니테로이이지만 토요일. D는 페트로폴리스, 토요일 19시예요.
+018. KAIO: A história do documento é: a fonte que a gente chama de "Cartola" será transferida para uma casa segura nova. Eu escrevo em letra de forma, sem rasura, e assino no pé da folha com a hora, para registrar quem produziu o original.
+     카이우: 문서의 내용은 우리가 "실크해트"라 부르는 정보원이 새 안전가옥으로 옮겨진다는 거예요. 지운 데 없이 대문자 블록체로 쓰고, 원본 작성자를 기록하려고 종이 아래에 시각과 함께 서명해요.
 
-020. JÚLIA: Então são duas variáveis, cidade e dia, com combinação diferente para cada um, e a quarta tem até hora diferente. Se alguém aparecer em Niterói no sábado, eu já sei que foi a versão C.
-     줄리아: 그러니 변수 둘, 도시와 요일을 각자 다르게 조합했고 넷째는 시간도 달라요. 누가 토요일 니테로이에 나타나면 C 버전이라는 걸 알게 되고요.
+019. JÚLIA: "Cartola" é uma fonte de verdade ou inventada? Eu não quero que alguém corra perigo de verdade por causa do nosso teste.
+     줄리아: "실크해트"는 진짜 정보원이에요, 아니면 지어낸 거예요? 우리 시험 때문에 누가 진짜 위험해지는 건 싫어요.
 
-021. KAIO: Isso, e se alguém aparecer em Petrópolis na sexta, é o B, e assim por diante. O truque é a combinação única, porque uma variável sozinha poderia coincidir em dois suspeitos.
-     카이우: 맞아요, 금요일 페트로폴리스에 나타나면 B이고, 이런 식이에요. 요령은 조합이 유일해야 한다는 거예요, 변수 하나만 쓰면 두 용의자와 겹칠 수 있으니까요.
+020. KAIO: Inventada, Júlia, e ainda bem que você perguntou. O primeiro mandamento é não colocar ninguém real no meio. Se o vazamento vier, o prejuízo é do papel, nunca de uma pessoa. Isso também vai escrito no registro, como declaração de risco.
+     카이우: 지어낸 거예요, 줄리아, 물어봐 줘서 다행이에요. 첫 번째 계명은 실제 사람을 끼우지 않는 거예요. 유출이 생겨도 피해는 종이의 것이지 사람의 것이 아니에요. 이것도 위험 선언으로 기록에 적혀요.
 
-022. JÚLIA: Eu tive uma ideia: e se a gente acrescentar uma versão E, falsa, só para o caso de a gente querer testar o Fausto depois? Eu sei que ele não está na lista, mas fica a pergunta.
-     줄리아: 아이디어가 있어요, 나중에 파우스투를 시험해 볼 경우를 대비해 가짜 E 버전을 추가하면 어때요? 명단에 없는 건 알지만 질문이 남잖아요.
+021. TADEU: A versão A diz que a transferência acontece em Niterói, na sexta-feira, às vinte horas. A B diz Petrópolis, sexta, às vinte. A C diz Niterói, mas no sábado. A D diz Petrópolis e sábado, às dezenove horas. Cada versão ganha uma linha própria no livro.
+     타데우: A 버전은 이전이 니테로이에서 금요일 20시에 일어난다고 해요. B는 페트로폴리스 금요일 20시. C는 니테로이 토요일. D는 페트로폴리스 토요일 19시예요. 버전마다 장부에 각자의 줄이 생겨요.
 
-023. KAIO: Nem pensar, Júlia. Se a gente começar a testar o chefe da corregedoria, a gente vira o assunto da investigação. E cuidado para não meter o bedelho onde ninguém pediu, que isso custa carreira.
-     카이우: 말도 안 돼요, 줄리아. 감찰실 책임자를 시험하기 시작하면 우리가 수사 주제가 돼요. 그리고 아무도 청하지 않은 곳에 끼어들지 않게 조심해요, 경력이 깨져요.
+022. JÚLIA: Então são duas variáveis, cidade e dia, com combinação diferente para cada um. Se alguém aparecer em Niterói no sábado, eu já sei que foi a versão C. E o registro mostra de quem era essa versão?
+     줄리아: 그럼 변수가 도시와 요일 두 개고 조합이 각자 달라요. 누가 토요일에 니테로이에 나타나면 C 버전이라는 걸 알겠죠. 그리고 기록이 그 버전이 누구 것인지 보여 줘요?
 
-024. TADEU: Um detalhe de oficina: eu vou usar papel de duas gramaturas diferentes e uma marca de impressão quase invisível no rodapé, em cada folha. Se o vazamento for por foto, pelo menos o rodapé também vai falar.
-     타데우: 작업 요령 하나, 종이 평량을 두 가지로 쓰고 장마다 하단에 거의 안 보이는 인쇄 표식을 넣을 거예요. 누설이 사진으로 오더라도 하단이 말해 줄 거예요.
+023. KAIO: Não, e esse é o ponto delicado da custódia: o livro registra a letra e o lacre, nunca o nome. O mapa com o nome fica no envelope que vai para o Fausto. Quem conhece as duas pontas da corrente pode forjar o meio, então ninguém as conhece juntas.
+     카이우: 아니요, 그게 보관의 미묘한 점이에요. 장부에는 글자와 봉인만 적고 이름은 절대 안 적어요. 이름이 든 대응표는 파우스투에게 가는 봉투에 있어요. 연쇄의 양 끝을 아는 사람은 가운데를 위조할 수 있으니 아무도 둘을 함께 알면 안 돼요.
 
-025. KAIO: Boa. Agora a pergunta de ouro: como é que a gente entrega? Se cada um recebe em mãos, o fator humano estraga. Se for por e-mail, a trilha digital ajuda a gente, mas também deixa rastro nosso.
-     카이우: 좋아요. 이제 황금 질문, 어떻게 전달하죠? 직접 손에 주면 인간 변수가 망치고, 이메일이면 디지털 흔적이 도움이 되지만 우리 흔적도 남아요.
+024. TADEU: Um detalhe de oficina: eu uso papel de duas gramaturas e uma marca quase invisível no rodapé de cada folha, e anoto no livro o número do lacre de cada envelope. Se o vazamento for por foto, pelo menos o rodapé também vai falar.
+     타데우: 작업장 디테일 하나. 두 가지 평량의 종이를 쓰고 각 장 아래쪽에 거의 안 보이는 표시를 넣고, 봉투마다 봉인 번호를 장부에 적어요. 유출이 사진이라면 적어도 아래쪽 표시가 말해 주죠.
 
-026. JÚLIA: Que tal um envelope lacrado deixado na mesa de cada um, na mesma hora, por um funcionário neutro da portaria? Ninguém olha quem entregou, e o recibo da portaria vira prova de data.
-     줄리아: 각자 책상에 같은 시간에 중립적인 경비실 직원이 봉인 봉투를 놓으면 어때요? 누가 줬는지 아무도 안 보고 경비실 수령증이 날짜 증거가 돼요.
+025. JÚLIA: Eu tive uma ideia: e se a gente acrescentar uma versão E, falsa, só para o caso de a gente querer testar o Fausto depois? Eu sei que ele não está na lista, mas fica a pergunta.
+     줄리아: 아이디어가 있는데, 나중에 파우스투를 시험해 볼 수도 있으니 가짜 E 버전을 추가하면 어떨까요? 그가 명단에 없는 건 알지만 궁금해서요.
 
-027. TADEU: Arretado, Júlia! E o funcionário nem sabe o conteúdo. A gente pede para o Fausto, que não está na lista, autorizar a entrega e assumir a cadeia de custódia dos envelopes.
-     타데우: 멋져요, 줄리아! 직원은 내용도 몰라요. 명단에 없는 파우스투에게 배달을 허가하고 봉투 보관 연쇄를 맡아 달라고 하죠.
+026. KAIO: Nem pensar, Júlia. Se a gente começar a testar o chefe da corregedoria, a gente vira o assunto da investigação. E cuidado para não meter o bedelho onde ninguém pediu, que isso custa carreira.
+     카이우: 말도 안 돼요, 줄리아. 감찰 책임자를 시험하기 시작하면 우리가 수사 대상이 돼요. 그리고 아무도 안 시킨 데 끼어들지 않게 조심해요, 그게 경력을 망쳐요.
 
-028. KAIO: Perfeito. Eu vou ligar para a dona Helena e para o Fausto agora, porque sem o aval dos dois a gente não pode nem imprimir uma folha.
-     카이우: 완벽해요. 지금 엘레나 상관님과 파우스투에게 전화할게요, 두 분 승인 없이는 한 장도 인쇄할 수 없으니까요.
+027. TADEU: Agora a pergunta de ouro: como entregar sem quebrar a corrente? A Júlia sugeriu um envelope lacrado, deixado na mesa de cada um, na mesma hora, por um funcionário neutro da portaria, e o recibo da portaria vira prova de data.
+     타데우: 이제 핵심 질문, 연쇄를 끊지 않고 어떻게 전달하느냐예요. 줄리아가 같은 시각에 각자 책상에 중립적인 경비실 직원이 봉인된 봉투를 놓고 경비실 영수증이 날짜 증거가 되게 하자고 했어요.
+
+028. KAIO: Perfeito. O funcionário nem sabe o conteúdo, e o Fausto, que não está na lista, autoriza a entrega e assume a custódia dos envelopes e do mapa. Eu vou ligar para a dona Helena e para o Fausto agora, porque sem o aval dos dois a gente não pode nem imprimir uma folha.
+     카이우: 좋아요. 직원은 내용을 모르고, 명단에 없는 파우스투가 전달을 승인하고 봉투와 대응표의 보관 책임을 맡아요. 지금 엘레나 상관님과 파우스투에게 전화할게요, 두 분 승인이 없으면 한 장도 인쇄할 수 없으니까요.
 
 ### 장면 3 — 같은 아파트, 오후 1시 (엘레나와 파우스투에게 전화로 승인받는다)
 

@@ -28,46 +28,97 @@
 
 ## 대본
 
-### 장면 1 — 리스본 공항 환승 대기실, 새벽 1시 (기내 대기 중 감시탐지 경로를 미리 점검한다)
+### 장면 1 — 리스본 공항 환승 대기실, 새벽 1시 (기내 대기 중 컷아웃의 원리를 설명한다)
 
-001. KAIO: Júlia, a gente tem mais três horas de espera e um voo curto pela frente, então eu quero aproveitar para ensaiar a parte mais chata e mais importante do dia de amanhã. Você já ouviu falar de rota de detecção de vigilância?
-     카이우: 줄리아, 대기 세 시간에 짧은 비행이 남았으니 내일 가장 지루하고 가장 중요한 부분을 연습하고 싶어요. 감시탐지 경로라고 들어 본 적 있어요?
+000. KAIO: Júlia, a gente tem mais três horas de espera e um voo curto pela frente, então eu quero aproveitar para explicar a parte mais chata e mais importante do dia de amanhã. Você já ouviu falar de cutout?
+     카이우: 줄리아, 대기가 세 시간 더 남았고 비행도 짧으니 이 시간에 내일의 가장 지루하면서 가장 중요한 부분을 설명하고 싶어요. 컷아웃이라고 들어 봤어요?
 
-002. JÚLIA: Já li a sigla, SDR, mas nunca fiz de verdade. Pelo que eu entendi, a gente caminha de um jeito esquisito para ver se alguém está atrás da gente antes de encontrar a fonte, certo?
-     줄리아: 약어 SDR은 읽었지만 실제로 해 본 적은 없어요. 제가 이해한 건 이상하게 걸어서 접선 전에 누가 따라붙는지 확인하는 거죠?
+000. JÚLIA: Já li a palavra, mas nunca vi funcionar. Pelo que eu entendi, é uma pessoa no meio, que leva o recado de um lado para o outro, sem as duas pontas se conhecerem. É isso?
+     줄리아: 단어는 읽었지만 작동하는 건 본 적 없어요. 제가 이해한 건 양 끝이 서로 모르게 한가운데 있는 사람이 이쪽 말을 저쪽에 전하는 거예요. 맞아요?
 
-003. KAIO: Mais ou menos. O objetivo não é fingir que você é um espião de cinema, correndo e olhando para trás. É o contrário: o melhor SDR parece uma manhã banal de turista que não tem pressa nenhuma.
-     카이우: 대략 맞아요. 목적은 달리고 뒤돌아보는 영화 속 스파이 흉내가 아니에요. 정반대로, 최고의 SDR은 서두를 일 없는 관광객의 평범한 아침처럼 보여야 해요.
+000. KAIO: Quase. O cutout é o corta-fogo da comunicação. Se uma ponta cai, o fogo não passa para a outra, porque entre as duas existe alguém que só conhece uma das pontas, e às vezes nem conhece nenhuma direito.
+     카이우: 거의 맞아요. 컷아웃은 통신의 방화벽이에요. 한쪽 끝이 무너져도 불이 다른 쪽으로 번지지 않아요, 둘 사이에 한쪽 끝만 아는 사람이 있고 때로는 어느 쪽도 제대로 모르니까요.
 
-004. JÚLIA: Banal, então. E como é que eu descubro se alguém está me seguindo, se eu não posso nem olhar para trás?
-     줄리아: 평범하게 말이죠. 뒤를 못 보는데 누가 절 따라오는지는 어떻게 알아요?
+000. JÚLIA: E quem pode ser um cutout? Eu imagino um espião de filme, de chapéu e cachecol, mas aposto que na vida real é uma pessoa totalmente comum.
+     줄리아: 누가 컷아웃이 될 수 있어요? 영화 속 모자와 목도리를 한 스파이를 상상하지만 실제로는 완전히 평범한 사람일 것 같아요.
 
-005. KAIO: Você cria motivos naturais para mudar de direção ou de ritmo e observa quem muda junto. Entra numa loja, compra um cartão-postal, atravessa um parque, pega um trem e desce uma estação antes. Uma pessoa que repete o mesmo caminho três vezes deixa de ser coincidência.
-     카이우: 자연스러운 이유를 만들어 방향이나 속도를 바꾸고 누가 같이 바꾸는지 봐요. 가게에 들어가 엽서를 사고, 공원을 가로지르고, 기차를 타고 한 정거장 먼저 내리고요. 같은 길을 세 번 반복하는 사람은 우연이 아니에요.
+000. KAIO: Totalíssimo. Um barista, uma zeladora, um taxista, um livreiro. A melhor pessoa para ser cutout é a que tem um motivo natural para estar sempre no mesmo lugar, e que ninguém olharia duas vezes.
+     카이우: 완전히요. 바리스타, 관리인, 택시 기사, 서점 주인이요. 컷아웃으로 가장 좋은 사람은 늘 같은 자리에 있을 자연스러운 이유가 있고 아무도 두 번 쳐다보지 않을 사람이에요.
 
-006. JÚLIA: A regra dos três. E se eu achar que alguém está me seguindo, mas for só paranoia minha? Eu tenho medo de dar o fora e perder o encontro por causa de um senhor com guarda-chuva.
-     줄리아: 3의 법칙이네요. 누가 따라온다고 생각했는데 제 편집증이면요? 우산 든 아저씨 때문에 자리를 뜨고 접선을 놓칠까 무서워요.
+000. JÚLIA: E ele sabe que está sendo usado? Se eu fosse um barista e alguém me pedisse para entregar guardanapos com recados, eu ia estranhar, ou ia achar que é paquera.
+     줄리아: 그 사람은 자기가 이용당하는 걸 알아요? 제가 바리스타인데 누가 쪽지 적힌 냅킨을 전해 달라고 하면 이상하다고 하거나 작업 거는 줄 알겠어요.
 
-007. KAIO: Esse é o pior erro do iniciante, Júlia: transformar qualquer sombra em inimigo. Se der dúvida, a gente adia o encontro, é só ligar para o plano B, e não tem vergonha nenhuma em cancelar. Cancelar vivo é melhor que acertar morto.
-     카이우: 그게 초보의 가장 큰 실수예요, 줄리아. 모든 그림자를 적으로 만드는 것. 의심되면 접선을 미루면 돼요, 플랜 B로 전화하면 되고 취소는 전혀 부끄러운 게 아니에요. 살아서 취소하는 게 죽어서 맞히는 것보다 나아요.
+000. KAIO: Há dois tipos. O inocente, que acha que está fazendo um favor, e o consciente, que sabe e recebe por isso. O inocente é mais seguro de ouvir, mas é mais frágil, porque qualquer pergunta bem feita o faz contar tudo.
+     카이우: 두 종류가 있어요. 호의를 베푸는 줄 아는 순진한 사람, 그리고 알고서 대가를 받는 의식 있는 사람이요. 순진한 사람은 듣기엔 안전하지만 잘 짜인 질문 하나에 다 털어놓아서 더 약해요.
 
-008. JÚLIA: Boa frase. E a gente vai fazer o percurso junto ou separado? Eu fiquei com dúvida porque se eu estiver perto demais, eu viro uma bandeira vermelha para quem vigia você.
-     줄리아: 좋은 문장이네요. 경로는 함께 가요 따로 가요? 너무 가까우면 당신을 감시하는 사람에게 제가 빨간 깃발이 될까 봐 의문이 들어요.
+000. JÚLIA: E o consciente é mais firme, mas é pago, e quem é pago pode ser comprado por outro. Então nenhum dos dois é perfeito, e a gente tem que escolher o menos pior para cada situação.
+     줄리아: 그리고 의식 있는 사람은 더 단단하지만 돈을 받고, 돈 받는 사람은 다른 사람에게 사들여질 수 있어요. 그러니 어느 쪽도 완벽하지 않고 상황마다 덜 나쁜 쪽을 골라야 해요.
 
-009. KAIO: Separado. Eu faço a rota principal, e você cobre de longe, a uns cinquenta metros, com um fone de ouvido com a linha aberta. Se você vir alguém repetir comigo uma curva, uma estação, uma loja, você me dá um toque, com uma frase combinada.
-     카이우: 따로요. 제가 주 경로를 가고 당신은 50미터쯤 떨어져 이어폰 열린 회선으로 엄호해요. 누가 저와 같은 모퉁이, 역, 가게를 반복하는 걸 보면 약속한 문장으로 귀띔해 줘요.
+000. KAIO: Perfeito, você acabou de resumir um curso de uma semana. E tem uma regra de ouro: o cutout nunca encontra as duas pontas ao mesmo tempo. Se eu entrego o recado hoje, e a Maggie pega amanhã, nunca os dois no mesmo dia, na mesma hora.
+     카이우: 완벽해요, 일주일 과정을 방금 요약했어요. 그리고 황금률이 있는데, 컷아웃은 양 끝을 동시에 만나면 안 돼요. 제가 오늘 쪽지를 주고 매기가 내일 가져가야지, 같은 날 같은 시간은 안 돼요.
 
-010. JÚLIA: Qual é a frase? Algo como "está chovendo em São Paulo" para dizer que estou vendo alguém?
-     줄리아: 문장은 뭐죠? "상파울루엔 비가 오네요" 같은 걸로 누가 보인다고 알리는 건가요?
+000. JÚLIA: Por que a Maggie ia querer usar um cutout para falar com a gente? Eu achei que a ligação era direta, com chamada segura e tudo.
+     줄리아: 왜 매기는 우리와 말하는 데 컷아웃을 쓰려고 할까요? 보안 통화로 직접 연결되는 줄 알았어요.
 
-011. KAIO: Mais discreta: "Esqueci o carregador no hotel". Se você disser isso, eu mudo o rumo para a cafeteria mais próxima e a gente adia. Se disser "Está uma neblina bonita", o caminho está limpo e eu sigo.
-     카이우: 더 은밀하게요. "충전기를 호텔에 두고 왔어요." 이렇게 말하면 가장 가까운 카페로 방향을 바꾸고 접선을 미뤄요. "안개가 예쁘네요"라고 하면 길이 깨끗한 거고 계속 가요.
+000. KAIO: Porque ela pediu, na última mensagem, que a gente não fizesse nenhuma chamada em Londres. Quando uma oficial local manda ficar longe de telefone, a mensagem a gente pega por um caminho que não deixa linha de ligação entre ela e a gente.
+     카이우: 그녀가 마지막 메시지에서 런던에서는 어떤 통화도 하지 말라고 했기 때문이에요. 현지 요원이 전화를 멀리하라고 하면 메시지는 그녀와 우리 사이에 연결선이 남지 않는 길로 받아요.
 
-012. JÚLIA: Entendi. Neblina bonita, caminho limpo. Eu já estou torcendo para a neblina ser bonita o suficiente para eu não tropeçar nos meus próprios pés.
-     줄리아: 알겠어요. 예쁜 안개면 길이 깨끗. 제 발에 걸려 넘어지지 않을 만큼 안개가 예쁘길 벌써 빌고 있어요.
+000. JÚLIA: Então amanhã, quando a gente pousar, alguém vai deixar um recado para a gente? Eu preciso saber onde procurar, para não ficar de olho esbugalhado no aeroporto inteiro.
+     줄리아: 그럼 내일 착륙하면 누가 우리에게 쪽지를 남기나요? 공항 전체를 눈 동그랗게 뜨고 찾지 않으려면 어디서 찾을지 알아야 해요.
 
-013. KAIO: Vai dar certo, Júlia. E, olha, tem uma coisa mais: nunca bata na mesma tecla com você mesma. Se o seu cérebro repetir "e se eu errar, e se eu errar", troca o disco, pensa no pão de queijo da dona Helena.
-     카이우: 잘될 거예요, 줄리아. 그리고 하나 더, 스스로에게 같은 말을 반복하지 마요. 머릿속에서 "틀리면 어쩌지"가 반복되면 음반을 바꿔요, 엘레나 상관님의 치즈빵을 생각해요.
+000. KAIO: Tem um café brasileiro no terminal dois, com uma barista chamada Alice, que está lá todos os dias. A Maggie combinou com o Tadeu uma frase: eu peço um "café curto sem açúcar, para quem vem do Rio", e se tiver recado, a Alice entrega o troco com um guardanapo dobrado.
+     카이우: 2터미널에 브라질 카페가 있는데 앨리스라는 바리스타가 매일 있어요. 매기가 타데우와 문장을 정했어요. 제가 "리우에서 온 사람의 설탕 없는 진한 커피"를 주문하고, 쪽지가 있으면 앨리스가 접힌 냅킨과 함께 거스름돈을 줘요.
+
+000. JÚLIA: Que bonito, o troco como mensageiro. E se ela não estiver, ou se a barista for outra? Eu odeio ficar sem plano B quando o plano A depende de uma pessoa só.
+     줄리아: 거스름돈이 전령이라니 멋지네요. 그녀가 없거나 다른 바리스타라면요? 계획 A가 한 사람에게 달려 있을 땐 계획 B가 없는 게 싫어요.
+
+000. KAIO: Se a barista for outra, eu tomo o café, pago, e saio sem pedir nada. Cutout que não está no posto vira sinal de alerta, e a gente segue para o plano B: a banca de jornal da saída, onde a Maggie deixou o mesmo recado, com outra pessoa.
+     카이우: 바리스타가 다른 사람이면 커피 마시고 계산하고 아무것도 묻지 않고 나와요. 자리에 없는 컷아웃은 경보 신호예요. 그럼 계획 B로 가는데 출구 신문 가판대에 매기가 다른 사람을 통해 같은 쪽지를 남겨요.
+
+
+### 장면 3 — 런던 히스로 2터미널, 오전 10시 (카이우가 컷아웃을 통해 매기의 지시를 받는다)
+
+000. KAIO: Júlia, teste de som. Estou saindo da imigração e indo para o café brasileiro do terminal. Fica a uns quarenta metros atrás de mim, perto da banca de jornal, e só se aproxima se eu coçar a orelha esquerda.
+     카이우: 줄리아, 마이크 테스트. 입국 심사를 나와서 터미널의 브라질 카페로 가는 중이에요. 40미터쯤 뒤 가판대 근처에 있다가 제가 왼쪽 귀를 긁으면 그때 다가와요.
+
+000. JÚLIA: Recebido, Kaio. A neblina está tão densa que eu quase perdi você na escada rolante. Eu estou ao lado da banca e vejo o café, e tem uma moça de avental verde atrás do balcão. Será que é a Alice?
+     줄리아: 알겠어요, 카이우. 안개가 너무 짙어서 에스컬레이터에서 선배를 놓칠 뻔했어요. 가판대 옆에서 카페가 보이는데 녹색 앞치마를 한 여자가 카운터 뒤에 있어요. 앨리스일까요?
+
+000. KAIO: Vamos ver. Eu entro, sem pressa, e olho o cardápio como quem nunca viu um pão de queijo na vida. Nada de olhar para a barista antes de pedir, porque olhar demais já é um recado.
+     카이우: 보죠. 서두르지 않고 들어가서 평생 치즈빵을 본 적 없는 사람처럼 메뉴판을 봐요. 주문하기 전에 바리스타를 쳐다보지 않아요, 너무 쳐다보는 것도 이미 쪽지거든요.
+
+000. ALICE: Bom dia! O que vai ser? Hoje o pão de queijo saiu agorinha, e eu aviso que é o único do aeroporto inteiro que parece pão de queijo de verdade, porque o dono é mineiro.
+     앨리스: 좋은 아침이에요! 뭘 드릴까요? 오늘은 치즈빵이 방금 나왔고 공항 전체에서 진짜 치즈빵 같은 유일한 거예요, 주인이 미나스 사람이라서요.
+
+000. KAIO: Bom dia. Um café curto, sem açúcar, para quem vem do Rio. E esse pão de queijo mineiro eu levo também, que a minha chefe é de Minas e vai querer saber se é de verdade.
+     카이우: 좋은 아침이에요. 리우에서 온 사람을 위한 설탕 없는 진한 커피 한 잔 주세요. 그리고 그 미나스 치즈빵도 가져갈게요, 제 상관이 미나스 사람이라 진짜인지 알고 싶어 할 거예요.
+
+000. ALICE: Sem açúcar e do Rio, anotado. O troco do senhor são três libras e quarenta, e eu coloquei um guardanapo para o senhor limpar a mão, que o pão de queijo derrete mesmo. Boa viagem e bom trabalho.
+     앨리스: 설탕 없이 리우에서 왔다고, 적었어요. 거스름돈은 3파운드 40펜스이고 손 닦으시라고 냅킨 하나 넣었어요, 치즈빵은 정말 녹거든요. 좋은 여행, 좋은 일 되세요.
+
+000. KAIO: Obrigado, Alice. Júlia, o troco chegou, e tem guardanapo dobrado junto. Eu vou me sentar na mesa do canto, com o café, e abrir só quando tiver certeza de que ninguém está olhando para a minha mesa.
+     카이우: 고마워요, 앨리스. 줄리아, 거스름돈이 왔고 접힌 냅킨이 같이 있어요. 구석 자리에 커피와 앉아서 아무도 내 테이블을 안 본다고 확신할 때만 열어 볼게요.
+
+000. JÚLIA: A mesa está limpa. Só um casal de turistas discutindo o mapa e um homem de terno lendo o celular. Pode abrir, e fala baixo, que eu estou ouvindo pelo fone e não quero que o café inteiro escute.
+     줄리아: 테이블 주변은 깨끗해요. 지도를 보며 다투는 관광객 부부와 휴대전화를 보는 정장 남자뿐이에요. 열어도 되고 작게 말해요, 이어폰으로 듣고 있고 카페 전체가 듣는 건 싫으니까요.
+
+000. KAIO: Aberto. No guardanapo, escrito a lápis: "Soho, segunda rua depois do teatro, café pequeno de toldo verde, onze e meia. Peça bolo de cenoura. Se não houver, é bolo de limão. A senha é a neblina." Letra de mulher, e não tem assinatura.
+     카이우: 열었어요. 냅킨에 연필로 쓰여 있어요. "소호, 극장 지나 두 번째 길, 초록 차양의 작은 카페, 11시 반. 당근 케이크를 주문하세요. 없으면 레몬 케이크입니다. 암호는 안개." 여자 글씨고 서명은 없어요.
+
+000. JÚLIA: Então a Alice não sabe o que leva, nem a quem entrega. Ela só recebe o recado de um lado e passa para o outro, e o troco é o único elo visível. É o cutout inocente que o senhor me descreveu agora há pouco?
+     줄리아: 그럼 앨리스는 자기가 뭘 나르는지도 누구에게 주는지도 몰라요. 한쪽에서 쪽지를 받아 다른 쪽에 넘길 뿐이고 거스름돈이 유일한 눈에 보이는 고리예요. 방금 말씀하신 순진한 컷아웃이네요?
+
+000. KAIO: Pelo jeito, sim. E é por isso que a gente não volta aqui nem tenta interrogar a moça. Mexer com o cutout é a maneira mais rápida de queimar a corrente inteira, e a corrente é o que protege a Maggie e a gente.
+     카이우: 그런 것 같아요. 그래서 우리는 여기 다시 오지 않고 그녀를 추궁하지도 않아요. 컷아웃을 건드리는 건 연쇄 전체를 태워 버리는 가장 빠른 방법이고, 그 연쇄가 매기와 우리를 지켜요.
+
+000. JÚLIA: Entendido. E o guardanapo, a gente destrói? Eu não queria guardar um bilhete que pode denunciar a Maggie caso alguém revire a minha bolsa no hotel.
+     줄리아: 알겠어요. 그리고 냅킨은 없애나요? 호텔에서 누가 제 가방을 뒤지면 매기를 드러낼 수 있는 쪽지를 갖고 있고 싶지 않아요.
+
+000. KAIO: Eu decoro a mensagem, rasgo em pedacinhos e jogo em duas latas de lixo diferentes. Agora a gente vai pelo metrô até Green Park, e depois a pé até Soho. A neblina esconde a gente, mas também esconde quem nos olha.
+     카이우: 메시지를 외우고 잘게 찢어서 서로 다른 쓰레기통 두 곳에 버려요. 이제 지하철로 그린 파크까지 가고 그다음 걸어서 소호로 가요. 안개는 우리를 가리지만 우리를 보는 사람도 가려요.
+
+000. JÚLIA: Seguimos, então. Eu fico uns cinquenta metros atrás, e se vir qualquer coisa estranha, eu digo a frase combinada: "Esqueci o carregador no hotel". Se estiver tudo limpo, eu digo: "Está uma neblina bonita".
+     줄리아: 그럼 가요. 50미터쯤 뒤에서 가다가 이상한 걸 보면 약속한 문장 "호텔에 충전기를 두고 왔어요"를 말할게요. 이상 없으면 "안개가 예쁘네요"라고 하고요.
 
 ### 장면 2 — 리스본 공항 벤치, 아침 7시 (네이지의 새벽 전화)
 

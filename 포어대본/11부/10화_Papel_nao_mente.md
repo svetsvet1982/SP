@@ -3,11 +3,11 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아 ABIN 안전가옥 · 마나우스 검찰청 · 마나우스 시내 바 · 카이우의 아파트  · 시점/날짜: 11부 2막 후반, 11월 둘째 주 월~목
 > - 등장인물: KAIO, HELENA, TADEU, DRA. MARLENE QUINTÃO, BIRA, DONA NEIDE, LUÍZA
-> - 난이도: B1~B2 · 첩보 기술: 서류 위조 판별(verificação de documento) — 종이 투과광(filigrana), 인쇄·잉크의 층, 도장 압력, 날짜·서식의 모순을 차례로 대조해 진본 여부를 가린다 · 일상 대화 장면: 장면 2(네이지 부인과 전화, 구어체 리듬·음식·축구), 장면 6(바에서 축구 중계 논쟁과 정치 농담)
+> - 난이도: B1~B2 · 첩보 기술: 증거 보관 기록(cadeia de custódia) — 원본을 받는 순간부터 사진·번호 봉인·서명·시각을 빈틈없이 기록해 증거가 오염되지 않았음을 증명하는 절차 · 일상 대화 장면: 장면 2(네이지 부인과 전화, 구어체 리듬·음식·축구), 장면 6(바에서 축구 중계 논쟁과 정치 농담)
 > - 말투·방언 포인트: 카이우=리우(caraca, pô, tá ligado), 엘레나=미나스(uai, trem, nó), 타데우=페르남부쿠(oxente, visse?, arretado), 비라=공동체 출신이라 차분하고 정확한 문장, 마를레니=단호한 법조인 어투
 
 ## 핵심 표현
-- **jurar de pé junto** — 굳게 맹세하다(여기서는 "다 이해했다고 장담하다"는 뉘앙스로 쓰임)
+- **cadeia de custódia** — 증거 보관 사슬(증거를 다룬 모든 손의 기록)
 - **ficar a um passo de** — ~까지 한 걸음 남다, 거의 ~하게 되다
 - **bater com** — (내용이) 일치하다, 맞아떨어지다
 - **colocar as cartas na mesa** — 패를 다 보여 주다, 솔직히 털어놓다
@@ -15,7 +15,7 @@
 - **dar com a língua nos dentes** — 비밀을 불다
 - **fazer vista grossa** — 알면서 모른 척하다
 - **não nascer ontem** — 어제 태어난 게 아니다(만만치 않다)
-- **meter o bedelho** — 남의 일에 끼어들다
+- **lacre numerado** — 번호가 붙은 봉인
 - **na maior** — 아주 잘, 최고로(구어)
 - **cair a ficha** — 퍼뜩 깨닫다
 - **estar com a pulga atrás da orelha** — 의심이 들다
@@ -43,14 +43,14 @@
 006. HELENA: Pois então escuta a missão desta semana. A doutora Marlene Quintão recebeu, de uma fonte dela em Manaus, a cópia de uma licença nova, com data recente, ligada a uma das três fachadas. Ela quer saber se é verdadeira antes de levar o caso ao juiz.
      엘레나: 그럼 이번 주 임무를 들어요. 말레니 퀸탕 검사가 마나우스의 제보자에게서 최근 날짜의 새 허가서 사본을 받았어요. 세 페이퍼컴퍼니 중 하나와 연결된 거예요. 판사에게 가져가기 전에 진본인지 알고 싶어 해요.
 
-007. TADEU: Eu posso olhar a parte digital, mas papel de verdade é com o Kaio. Ele tem olho de perito, só não gosta que eu diga isso porque fica convencido, tá ligado?
-     타데우: 디지털 쪽은 제가 볼 수 있지만, 진짜 종이는 카이우 몫이에요. 눈이 감정인 같거든요. 우쭐댈까 봐 본인한테 말은 안 하지만요, 아시죠?
+007. TADEU: Eu posso olhar a parte digital, mas papel de verdade é com o Kaio. Ele tem mão de escrivão, só não gosta que eu diga isso porque fica convencido, tá ligado?
+     타데우: 디지털 쪽은 제가 볼 수 있지만, 진짜 종이는 카이우 몫이에요. 기록 담당 서기관의 손 같거든요. 우쭐댈까 봐 본인한테 말은 안 하지만요, 아시죠?
 
-008. KAIO: Eu fico convencido é com a sua comida, Tadeu, que é de graça. De perícia eu sei o básico: o que a Marlene me ensinou naquele caso antigo e o curso rápido que a gente fez no ano passado. Mas bora, eu pego o avião amanhã cedo.
-     카이우: 제가 우쭐해지는 건 공짜로 얻어먹는 네 음식 때문이야, 타데우. 감정은 기본만 알아. 오래전 사건에서 말레니가 가르쳐 준 것과 작년에 한 속성 과정 정도지. 아무튼 내일 아침 비행기 탈게.
+008. KAIO: Eu fico convencido é com a sua comida, Tadeu, que é de graça. De custódia eu sei o básico: o que a Marlene me ensinou naquele caso antigo e o curso rápido que a gente fez no ano passado. Mas bora, eu pego o avião amanhã cedo.
+     카이우: 제가 우쭐해지는 건 공짜로 얻어먹는 네 음식 때문이야, 타데우. 증거 보관은 기본만 알아. 오래전 사건에서 말레니가 가르쳐 준 것과 작년에 한 속성 과정 정도지. 아무튼 내일 아침 비행기 탈게.
 
-009. HELENA: Leva o kit de luz e a lupa. E Kaio, uma coisa: se a licença for falsa, isso não é motivo para comemorar. Falso demais pode significar que alguém quer que a gente ache o falso.
-     엘레나: 조명 키트와 확대경 가져가요. 그리고 카이우, 한 가지. 허가서가 가짜여도 좋아할 일이 아니에요. 너무 가짜 같다면 누군가 우리가 가짜를 찾길 바라는 걸 수도 있으니까요.
+009. HELENA: Leva o kit de custódia: sacos, lacres e formulários. E Kaio, uma coisa: se a licença for falsa, isso não é motivo para comemorar. Falso demais pode significar que alguém quer que a gente ache o falso.
+     엘레나: 증거 보관 키트, 그러니까 봉투와 봉인과 양식을 가져가요. 그리고 카이우, 한 가지. 허가서가 가짜여도 좋아할 일이 아니에요. 너무 가짜 같다면 누군가 우리가 가짜를 찾길 바라는 걸 수도 있으니까요.
 
 010. KAIO: Entendido. Um papel que quer ser descoberto é pior do que um papel bem falsificado. Vou ficar com a pulga atrás da orelha até ver a coisa com os meus próprios olhos.
      카이우: 알겠습니다. 발각되고 싶어 하는 서류가 잘 위조된 서류보다 더 나쁘죠. 제 눈으로 직접 볼 때까지 계속 의심을 품고 있겠습니다.
@@ -104,7 +104,8 @@
 026. NEIDE: Papéis, papéis, sempre papéis. Tá bom, meu filho. Leva um casaco leve e bebe muita água, que Manaus é úmida. E come direito, hein? Meu filho, você comeu? Ah, já perguntei. Beijo, cuida de você.
      네이지: 서류, 서류, 맨날 서류구나. 알았다, 얘야. 얇은 외투 챙기고 물 많이 마셔. 마나우스는 습하니까. 밥도 잘 챙겨 먹고, 알았지? 얘야, 밥은 먹었니? 아, 이미 물었구나. 뽀뽀, 몸 조심해라.
 
-### 장면 3 — 마나우스 검찰청 지하 회의실, 화요일 오전 (카이우가 마를레니에게서 문제의 허가서를 받는다)
+### 장면 3 — 마나우스 검찰청 지하 회의실, 화요일 오전 (카이우가 허가서 원본을 받으며 증거 보관 기록을 시작한다)
+
 027. MARLENE: Bom dia, Kaio. Entra e fecha a porta. Prefiro que ninguém do andar de cima me veja com um agente da ABIN, e menos ainda com esta pasta aqui debaixo do braço.
      마를레니: 안녕하세요, 카이우. 들어와서 문 닫아요. 위층 사람 누구도 ABIN 요원과 함께 있는 걸 보지 않았으면 해요. 하물며 이 서류철을 든 채라면 더더욱요.
 
@@ -114,90 +115,91 @@
 029. MARLENE: Deixa de enrolar. A licença chegou por uma fonte que eu só vi duas vezes. O número do processo existe no sistema, o nome do requerente existe também, mas eu não consigo achar o despacho original no arquivo do órgão.
      마를레니: 돌려 말하지 말아요. 허가서는 제가 두 번밖에 못 본 제보자를 통해 왔어요. 사건 번호는 시스템에 있고 신청인 이름도 있는데, 기관 보관소에서 원본 결정문을 찾을 수가 없어요.
 
-030. KAIO: Então vamos por partes. Primeiro, o suporte. Posso ver a folha original ou só tenho a cópia? A cópia me diz pouco, porque a cópia aplaina o relevo do carimbo e esconde a espessura da tinta.
-     카이우: 그럼 단계별로 가죠. 먼저 매체요. 원본 종이를 볼 수 있나요, 사본뿐인가요? 사본은 도장의 요철을 평평하게 만들고 잉크 두께를 숨겨서 별 도움이 안 돼요.
+030. KAIO: Então vamos por partes. Antes de olhar qualquer coisa, a gente abre o registro. Posso ver a folha original ou só tenho a cópia? Se for o original, cada mão que encostar nele precisa constar de uma lista, e a lista começa agora.
+     카이우: 그럼 단계별로 가죠. 뭘 보기 전에 먼저 기록부터 열어요. 원본 종이를 볼 수 있나요, 사본뿐인가요? 원본이라면 손이 닿는 사람마다 목록에 올라야 하고, 그 목록은 지금 시작해요.
 
-031. MARLENE: A fonte me deu a folha original, num envelope, sem dizer de onde veio. Está aqui. Eu a tratei como prova desde o minuto em que a recebi: luvas, saco plástico, e nenhuma digital minha.
-     마를레니: 제보자가 봉투에 원본을 줬어요, 출처는 말 안 하고요. 여기 있어요. 받은 순간부터 증거로 다뤘어요. 장갑, 비닐봉투, 제 지문은 하나도 없게요.
+031. MARLENE: A fonte me deu a folha original num envelope, sem dizer de onde veio. Eu a tratei como prova desde o minuto em que a recebi: luvas, saco plástico, nenhuma digital minha. Só que eu não tenho formulário nenhum, porque a fonte apareceu na sexta à noite.
+     마를레니: 제보자가 원본 종이를 봉투에 담아 어디서 났는지 말도 없이 줬어요. 받은 순간부터 증거로 다뤘어요. 장갑, 비닐 봉투, 제 지문은 하나도 없고요. 다만 금요일 밤에 제보자가 나타나서 양식은 하나도 없어요.
 
-032. KAIO: Perfeito, doutora. Vou fazer a conferência em quatro camadas. Papel, impressão, carimbo e conteúdo. Se uma camada não bate com a outra, a gente já sabe onde procurar a mentira.
-     카이우: 훌륭하네요, 검사님. 네 겹으로 대조하겠습니다. 종이, 인쇄, 도장, 내용이요. 한 겹이 다른 겹과 맞지 않으면 거짓말을 어디서 찾을지 알 수 있어요.
+032. KAIO: Então a gente faz o formulário agora. Eu trouxe o kit de custódia: saco com lacre numerado, etiqueta, formulário de cadeia de custódia e uma câmera. Primeira regra: fotografar o envelope fechado, o lacre e o envelope aberto, antes de qualquer pessoa tocar.
+     카이우: 그럼 지금 양식을 만들죠. 증거 보관 키트를 가져왔어요. 번호 붙은 봉인 봉투, 라벨, 증거 보관 기록 양식, 카메라요. 첫째 규칙은 누가 만지기 전에 닫힌 봉투, 봉인, 열린 봉투를 사진으로 찍는 거예요.
 
-033. MARLENE: Fala como se fosse uma aula. Pode dar, eu não nasci ontem, mas faz tempo que não olho papel com a calma que a pressa do tribunal não deixa.
-     마를레니: 수업하듯이 말하네요. 해 봐요. 제가 어제 태어난 건 아니지만, 법원 일에 쫓기느라 서류를 차분히 본 지 오래됐거든요.
+033. MARLENE: Fala como se fosse uma aula, mas pode dar. Eu não nasci ontem, só que faz tempo que não preencho um formulário desses com a calma que a pressa do tribunal não deixa.
+     마를레니: 수업처럼 말하지만 해 봐요. 제가 어제 태어난 건 아니지만, 법원의 서두름 때문에 이런 양식을 차분히 채운 지 오래됐어요.
 
-034. KAIO: Começo pela luz. Vou passar a lanterna por trás da folha. Papel oficial do órgão tem uma marca-d'água, a filigrana, que aparece quando a luz atravessa. Papel de copiadora não tem nada disso.
-     카이우: 빛부터 시작하죠. 종이 뒤에서 손전등을 비춰 볼게요. 기관 공식 용지에는 빛이 통과할 때 보이는 워터마크, 필리그라나가 있어요. 복사지에는 그런 게 전혀 없죠.
+034. KAIO: Começo pela identificação. Descrição do objeto: folha única, tamanho ofício, uma licença de lavra. Quem entregou, quando, onde e em que condição estava. A senhora diz, eu escrevo, e depois a gente troca os papéis pra conferir.
+     카이우: 식별부터 시작할게요. 물건 설명은 한 장, 공문서 크기, 채굴 허가서예요. 누가 언제 어디서 어떤 상태로 건넸는지요. 검사님이 말하고 제가 적고, 그다음 서로 역할을 바꿔 확인해요.
 
-035. MARLENE: E então? Eu estou vendo uma sombra no canto, mas pode ser a minha vista cansada.
-     마를레니: 그래서요? 구석에 그림자가 보이는데, 제 피로한 눈 탓일 수도 있어요.
+035. MARLENE: Recebi na sexta, às vinte e uma e dez, na portaria lateral, de um homem que eu só tinha visto duas vezes: envelope pardo sem lacre, e eu mesma fechei com fita da procuradoria.
+     마를레니: 금요일 21시 10분에 옆문 경비실에서 두 번밖에 못 본 남자에게 받았어요. 봉인 없는 갈색 봉투였고 제가 직접 검찰청 테이프로 닫았어요.
 
-036. KAIO: Não é a vista, é a filigrana mesmo. Está ali, com o desenho de uma folha de castanheira, igual ao papel que o órgão usa. Mas atenção: ter a marca-d'água não prova nada, porque o papel oficial é fácil de roubar ou de comprar no mercado paralelo.
-     카이우: 눈 때문이 아니라 정말 필리그라나예요. 거기 브라질너트 나뭇잎 모양이 있어요. 기관이 쓰는 용지와 같아요. 하지만 주의하세요. 워터마크가 있다고 뭘 증명하진 않아요. 공식 용지는 훔치거나 암시장에서 사기 쉬우니까요.
+036. KAIO: Anotado: "envelope pardo, sem lacre de origem, fechado pela doutora Marlene às vinte e uma e quinze com fita da procuradoria". Esse "sem lacre de origem" é uma fraqueza que a defesa vai explorar, mas é melhor registrar a fraqueza agora do que escondê-la.
+     카이우: 적었어요. "갈색 봉투, 원 봉인 없음, 마를레니 검사가 21시 15분 검찰청 테이프로 폐쇄". 이 "원 봉인 없음"은 변호인이 파고들 약점이지만 숨기는 것보다 지금 기록하는 게 나아요.
 
-037. MARLENE: Então a primeira camada diz que o papel é bom, mas não diz que a licença é verdadeira. Anota aí, é o tipo de coisa que a defesa vai explorar na audiência.
-     마를레니: 그럼 첫 번째 층은 종이가 진짜라고 말할 뿐, 허가서가 진짜라는 건 말해 주지 않네요. 적어 둬요. 변호인이 심리에서 파고들 만한 대목이에요.
+037. MARLENE: Então a primeira lição é registrar até o que me deixa mal. Pode anotar que fui eu mesma que pedi pra constar.
+     마를레니: 그럼 첫 교훈은 저를 곤란하게 하는 것까지 기록하라는 거네요. 제가 직접 기재해 달라고 했다고 적어 줘요.
 
-038. KAIO: Anotado. Segunda camada, a impressão. Com a lupa, eu olho as letras. Impressora a laser forma o texto com pontinhos de toner. Se o documento foi impresso depois, em outra máquina, os pontos vão ter outro padrão do que o cabeçalho original.
-     카이우: 적었습니다. 두 번째 층, 인쇄요. 확대경으로 글자를 봅니다. 레이저 프린터는 토너 점으로 글자를 만들어요. 나중에 다른 기계로 인쇄했다면 점의 패턴이 원래 머리글과 다를 거예요.
+038. KAIO: Anotado. Segunda regra: cada pessoa que pega o documento assina com nome, hora de entrada e hora de saída. Nada de "deixei na mesa um minutinho". Um minuto sem assinatura é um buraco na corrente, e a defesa passa um caminhão por ele.
+     카이우: 적었어요. 둘째 규칙은 서류를 만지는 사람마다 이름과 들어온 시각, 나간 시각을 서명하는 거예요. "탁자에 1분만 놔뒀어요" 같은 건 없어요. 서명 없는 1분은 사슬의 구멍이고 변호인은 거기로 트럭을 몰고 들어와요.
 
-039. MARLENE: E você já viu alguma coisa?
-     마를레니: 그래서 뭔가 봤어요?
+039. MARLENE: E o documento fica sempre dentro do saco lacrado quando ninguém está olhando. Quem abre, assina de novo, e quem fecha põe um lacre novo com número novo, e o número velho entra na lista.
+     마를레니: 그리고 아무도 안 볼 때는 서류가 항상 봉인된 봉투 안에 있어야죠. 연 사람은 다시 서명하고, 닫는 사람은 새 번호의 새 봉인을 붙이고, 옛 번호는 목록에 올리고요.
 
-040. KAIO: Vi, sim. O cabeçalho, com o brasão, foi impresso em offset, uma tinta lisa e uniforme. Já o corpo do texto e a data foram feitos a laser. Isso não é raro, porque o órgão usa formulário pré-impresso. O que é estranho é que a linha do número do processo está mais escura do que o resto.
-     카이우: 봤어요. 문장(紋章)이 있는 머리글은 균일하고 매끈한 오프셋 잉크예요. 본문과 날짜는 레이저고요. 기관이 인쇄된 서식을 쓰니 드문 일은 아니죠. 이상한 건 사건 번호 줄이 나머지보다 진하다는 거예요.
+040. KAIO: Exatamente. Cadeia de custódia é isso: uma lista sem buracos, do momento em que a folha chegou até o dia em que o juiz a vê. Se faltar um elo, o papel mais verdadeiro do mundo vira um papel duvidoso.
+     카이우: 정확해요. 증거 보관 사슬이란 그런 거예요. 종이가 도착한 순간부터 판사가 보는 날까지 구멍 없는 목록이죠. 고리 하나가 빠지면 세상에서 가장 진짜인 종이도 의심스러운 종이가 돼요.
 
-041. MARLENE: Ou seja, o número do processo foi acrescentado depois.
-     마를레니: 즉, 사건 번호는 나중에 덧붙였다는 거군요.
+041. MARLENE: Eu aprendi do jeito difícil: no meu primeiro inquérito, uma prova caiu porque um estagiário levou o envelope pra almoçar. O papel era perfeito. A corrente tinha um sanduíche no meio.
+     마를레니: 어렵게 배웠어요. 첫 수사에서 인턴이 봉투를 들고 점심 먹으러 가서 증거가 무효가 됐죠. 종이는 완벽했어요. 사슬 한가운데에 샌드위치가 있었을 뿐이에요.
 
-042. KAIO: É o que a minha lupa sugere, mas eu não vou dar como certo ainda. Pode ser que a impressora tenha falhado ou que o toner estivesse novo naquela linha. Eu só começo a acreditar quando duas camadas apontam para o mesmo lado.
-     카이우: 확대경으로는 그렇게 보이지만 아직 확정하진 않겠습니다. 프린터 불량이거나 그 줄만 토너가 새것이었을 수도 있어요. 두 층이 같은 방향을 가리킬 때에야 믿기 시작해요.
+042. KAIO: Hahaha, então o sanduíche está oficialmente proibido nesta sala. Agora eu abro o saco, com a doutora de testemunha, e fotografo a folha de frente e de verso, com uma régua ao lado pra mostrar a escala.
+     카이우: 하하하, 그럼 이 방에서 샌드위치는 공식 금지네요. 이제 검사님을 증인으로 두고 봉투를 열어, 크기를 보여 줄 자를 옆에 두고 종이 앞뒤를 촬영할게요.
 
-### 장면 4 — 같은 지하 회의실, 화요일 오후 (도장과 내용의 모순을 찾는다)
-043. KAIO: Terceira camada, o carimbo. Carimbo de borracha de verdade deixa a tinta mais forte nas bordas, porque a pressão da mão aperta ali. E o círculo do carimbo costuma pegar um pedacinho da assinatura, já que o funcionário carimba por cima ou muito perto.
-     카이우: 세 번째 층, 도장이에요. 진짜 고무도장은 손으로 누르는 압력 때문에 가장자리 잉크가 더 진해요. 그리고 직원이 서명 위나 아주 가까이에 찍기 때문에 도장 원이 서명 일부를 걸치는 경우가 많죠.
+### 장면 4 — 같은 지하 회의실, 화요일 오후 (예비 소견을 기록하고 원본을 봉인한다)
 
-044. MARLENE: E neste aqui?
-     마를레니: 그럼 이 서류에서는요?
+043. KAIO: Agora o termo de exame preliminar. Eu não faço perícia aqui, doutora. Eu registro o que se vê, e a perícia oficial confirma depois. O que eu escrever precisa ser descrição, nunca conclusão.
+     카이우: 이제 예비 검사 조서예요. 여기서 감정을 하는 게 아니에요, 검사님. 보이는 걸 기록하고 공식 감정이 나중에 확인해요. 제가 쓰는 건 묘사여야 하고 결론이면 안 돼요.
 
-045. KAIO: Neste aqui, a tinta está idêntica em todo o círculo, sem borda mais forte, e o carimbo não encosta na assinatura, nem de longe. Parece mais uma imagem colada e impressa do que um carimbo batido na hora. Tem a cara de um escaneamento aplicado depois.
-     카이우: 이건 원 전체의 잉크가 똑같고 가장자리가 더 진하지도 않으며, 도장이 서명에 닿지도 않아요. 그 자리에서 찍은 도장이라기보다 이미지를 붙여 인쇄한 것 같아요. 나중에 스캔한 도장을 얹은 모양이에요.
+044. MARLENE: Boa regra. Pode descrever, que eu confiro cada dado no meu notebook, com o sistema do órgão aberto.
+     마를레니: 좋은 규칙이에요. 묘사해요, 노트북에 기관 시스템을 띄워 놓고 하나하나 대조할게요.
 
-046. MARLENE: Duas camadas apontando pro mesmo lado, então. Mas eu tenho que ser honesta: no fórum, ninguém vai aceitar "parece" e "tem cara". Eu preciso de laudo, de número, de uma fala técnica que ninguém derrube.
-     마를레니: 그럼 두 층이 같은 방향을 가리키는군요. 하지만 솔직히 말해야 해요. 법정에서 "같다", "그래 보인다"는 아무도 받아 주지 않아요. 감정서와 숫자, 누구도 뒤집지 못할 전문적 진술이 필요해요.
+045. KAIO: "Licença de lavra número três, dois, nove, emitida em doze de março, em nome da Mineradora Rio Claro Ltda., com sede na rua das Palmeiras, número oitenta, Manaus." Primeira observação: doze de março foi um sábado.
+     카이우: "채굴 허가서 329호, 3월 12일 발급, 히우 클라루 광업 유한회사 명의, 본사 마나우스 팔메이라스 거리 80번지." 첫 번째 관찰은 3월 12일이 토요일이었다는 거예요.
 
-047. KAIO: A senhora tem razão, e é por isso que a quarta camada é a que mais me importa: o conteúdo. A mentira dá um jeito de se esconder no papel, mas quase sempre tropeça na data, no nome ou no endereço. Posso ler com a senhora?
-     카이우: 맞는 말씀이고, 그래서 네 번째 층인 내용이 제게 가장 중요해요. 거짓말은 종이 안에서는 어떻게든 숨어도 거의 항상 날짜나 이름, 주소에서 걸려 넘어지거든요. 같이 읽어 봐도 될까요?
+046. MARLENE: Sábado. Órgão público não emite licença de lavra em sábado, pelo menos não com protocolo normal. Anota como observação um.
+     마를레니: 토요일이라. 공공기관은 토요일에 채굴 허가서를 발급하지 않아요, 적어도 정상 절차로는요. 관찰 1로 적어요.
 
-048. MARLENE: Claro. Lê em voz alta, que eu confiro com o sistema no meu notebook.
-     마를레니: 물론이죠. 소리 내서 읽어요. 제 노트북으로 시스템과 대조할게요.
+047. KAIO: Segunda observação: a licença é assinada por um diretor chamado Hamilton Lessa, só que o nome aparece com acento no cabeçalho e sem acento na linha da assinatura. Quem escreve o próprio nome não erra assim.
+     카이우: 두 번째 관찰은 허가서가 해밀턴 레사라는 국장 이름으로 서명됐는데 머리글에는 악센트가 있고 서명란에는 없다는 거예요. 자기 이름을 쓰는 사람은 그렇게 틀리지 않죠.
 
-049. KAIO: "Licença de lavra número três, dois, nove, emitida em doze de março, em nome da Mineradora Rio Claro Ltda., com sede na rua das Palmeiras, número oitenta, Manaus." Até aqui parece normal.
-     카이우: "채굴 허가 329호, 3월 12일 발급, 히우 클라루 광업 유한회사 앞, 본사 마나우스 팔메이라스 거리 80번지." 여기까지는 정상으로 보이네요.
+048. MARLENE: Esse Hamilton existe. Foi diretor do órgão até o ano passado, e eu o conheci num inquérito. Um homem cuidadoso, quase chato, que conferia vírgula. Eu poria a mão no fogo por ele em questão de zelo com o papel.
+     마를레니: 그 해밀턴은 실제 인물이에요. 작년까지 기관 국장이었고 한 수사에서 만났어요. 쉼표까지 확인하던 조심스럽고 거의 까다로운 사람이었죠. 서류를 다루는 꼼꼼함만큼은 제가 보증해요.
 
-050. MARLENE: Espera. Rua das Palmeiras, oitenta. Eu conheço esse endereço, passei na frente umas mil vezes. É um prédio residencial que foi demolido há dois anos. Tem um estacionamento no lugar agora.
-     마를레니: 잠깐만요. 팔메이라스 거리 80번지. 저 그 주소 알아요, 수없이 앞을 지나갔거든요. 2년 전에 철거된 주거용 건물이에요. 지금은 주차장이 있어요.
+049. KAIO: Terceira: o círculo do carimbo tem a tinta idêntica em toda a volta, sem borda mais forte, e não encosta na assinatura. Parece mais uma imagem aplicada depois do que um carimbo batido na hora. No termo eu escrevo "parece", e a perícia diz se é.
+     카이우: 세 번째는 도장 원의 잉크가 전체에 똑같고 가장자리가 진하지 않으며 서명에 닿지도 않는다는 거예요. 그 자리에서 찍은 도장보다는 나중에 덧붙인 이미지처럼 보여요. 조서에는 "보임"이라고 쓰고 맞는지는 감정이 말해 줘요.
 
-051. KAIO: Opa. Então a licença diz que a empresa está num endereço que não existia na data em que ela teria sido emitida, em março. Isso bate com o que a lupa já tinha me contado: um documento montado depois.
-     카이우: 오. 그러면 허가서는 3월 발급 시점에 존재하지도 않던 주소에 회사가 있다고 하는 거네요. 확대경이 이미 알려 준 것과 맞아떨어져요. 나중에 짜 맞춘 문서라는 거죠.
+050. MARLENE: Quarta: a linha do número do processo está mais escura que o resto do texto. Pode ser toner novo, pode ser acréscimo posterior. Eu só quero a frase descritiva, não o palpite.
+     마를레니: 네 번째는 사건 번호 줄이 나머지 글보다 진하다는 거예요. 새 토너일 수도 있고 나중에 덧붙였을 수도 있죠. 저는 추측이 아니라 묘사하는 문장만 원해요.
 
-052. MARLENE: Calma, calma. Pode ser que o prédio tenha sido demolido depois de março, e aí o endereço existia na data. Eu preciso confirmar com a prefeitura. Não vou colocar as cartas na mesa antes de ter a certidão de demolição na mão.
-     마를레니: 진정해요. 3월 이후에 철거됐을 수도 있고, 그러면 그 날짜에 주소는 존재했어요. 시청에 확인해야 해요. 철거 증명서를 손에 쥐기 전에는 패를 보이지 않겠어요.
+051. KAIO: Quinta: o endereço da sede, rua das Palmeiras, oitenta. Doutora, a senhora conhece esse endereço? Eu vou escrever o que a senhora disser, e só o que a senhora disser.
+     카이우: 다섯 번째는 본사 주소 팔메이라스 거리 80번지예요. 이 주소를 아세요? 검사님이 말하는 것만, 말하는 그대로 적을게요.
 
-053. KAIO: Justíssimo. E tem mais uma coisa na assinatura. A licença é assinada por um diretor chamado Hamilton Lessa, só que o nome dele aparece com acento no cabeçalho e sem acento embaixo, na linha da assinatura. Quem escreve o próprio nome não erra assim.
-     카이우: 지당하세요. 그리고 서명에 하나 더 있어요. 허가서에는 하밀통 레사라는 국장이 서명했는데, 이름이 머리글에는 악센트가 있고 아래 서명란에는 없어요. 자기 이름을 쓰는 사람은 이렇게 틀리지 않죠.
+052. MARLENE: Conheço, passei na frente umas mil vezes. Era um prédio residencial que foi demolido, e hoje tem um estacionamento no lugar. Mas eu não vou afirmar a data da demolição sem a certidão da prefeitura. Não vou colocar as cartas na mesa antes disso.
+     마를레니: 알아요, 천 번은 앞을 지났어요. 주거용 건물이었는데 철거됐고 지금은 그 자리에 주차장이 있어요. 하지만 시청 증명서 없이 철거 날짜를 단언하진 않을래요. 그 전에는 패를 다 보여 주지 않겠어요.
 
-054. MARLENE: Esse Hamilton existe. Foi diretor do órgão até o ano passado, e eu o conheci num inquérito. Um homem cuidadoso, quase chato, que conferia vírgula. Eu poria a mão no fogo por ele em questão de zelo com o papel.
-     마를레니: 그 하밀통은 실존해요. 작년까지 기관의 국장이었고 제가 수사 건에서 만났어요. 신중하고 거의 깐깐한 사람이라 쉼표 하나까지 확인했죠. 서류에 신경 쓰는 문제라면 제가 그 사람은 보증하겠어요.
+053. KAIO: Então registro: "endereço aparentemente demolido; data a confirmar por certidão municipal". Cinco observações apontando pro mesmo lado, mas nenhuma é conclusão, e é por isso que o termo vale alguma coisa.
+     카이우: 그럼 이렇게 기록해요. "주소는 철거된 것으로 보임, 날짜는 시 증명서로 확인 예정". 다섯 관찰이 같은 쪽을 가리키지만 어느 것도 결론이 아니라서 이 조서가 가치를 가지죠.
 
-055. KAIO: Então ou o Hamilton mudou de hábito do dia pra noite, ou alguém escreveu o nome dele por ele. E tem a data: doze de março foi um sábado. Órgão público não emite licença de lavra em sábado, pelo menos não com protocolo normal.
-     카이우: 그렇다면 하밀통이 하루아침에 습관을 바꿨거나 누군가 그 사람 대신 이름을 쓴 거죠. 그리고 날짜도 있어요. 3월 12일은 토요일이었어요. 공공기관은 토요일에 채굴 허가를 발급하지 않아요. 적어도 정상 절차로는요.
+054. MARLENE: Cinco pontos, e eu confesso que a ficha caiu. Mas eu continuo cuidadosa: ninguém no fórum vai aceitar "parece" e "tem cara". Eu preciso de laudo, de número, de uma fala técnica que ninguém derrube.
+     마를레니: 다섯 가지고, 솔직히 감이 확 왔어요. 그래도 신중해야죠. 법정에서 "보임", "그럴듯함"은 아무도 안 받아 줘요. 저는 감정서, 번호, 아무도 뒤집지 못할 기술적 진술이 필요해요.
 
-056. MARLENE: Opa, aí a ficha caiu mesmo. Nome errado na assinatura, data em sábado, endereço duvidoso, carimbo digital e número de processo acrescentado depois. São cinco pontos, Kaio, e todos apontam pro mesmo lado.
-     마를레니: 어머, 이제야 확 와닿네요. 서명의 이름 오류, 토요일 날짜, 의심스러운 주소, 디지털 도장, 나중에 덧붙인 사건 번호. 다섯 가지예요, 카이우. 전부 같은 방향을 가리켜요.
+055. KAIO: E o laudo só vale se a folha chegar ao perito com a corrente intacta. Então: saco novo, lacre número zero-zero-quatro-sete-um-nove, hora, as nossas duas assinaturas, e a folha vai pro cofre do prédio, não pra gaveta da senhora.
+     카이우: 그리고 감정서는 종이가 사슬이 끊기지 않은 채 감정인에게 도착해야만 가치가 있어요. 그러니 새 봉투, 봉인 번호 004719, 시각, 우리 둘의 서명을 하고, 종이는 검사님 서랍이 아니라 건물 금고로 가요.
 
-057. KAIO: Cinco pontos, e é por isso que eu continuo desconfiado. Falsificador bom não erra cinco vezes. Alguém quis que a gente achasse esses erros, ou então quem fez isso estava com pressa e não ligou. Qual das duas coisas é pior, eu ainda não sei.
-     카이우: 다섯 가지고, 그래서 더 의심스러워요. 훌륭한 위조범은 다섯 번이나 틀리지 않아요. 누군가 우리가 이 오류를 찾아내길 바랐거나, 만든 사람이 서두르느라 신경 쓰지 않았거나. 둘 중 뭐가 더 나쁜지는 아직 모르겠어요.
+056. MARLENE: Assinado e lacrado. E, Kaio, anota também quem vai abrir o cofre amanhã, porque eu já me conheço: se eu tirar a folha pra "dar mais uma olhadinha", a corrente racha.
+     마를레니: 서명하고 봉인했어요. 그리고 카이우, 내일 누가 금고를 여는지도 적어 줘요. 제가 저를 알아서요, "한 번만 더 보자"며 종이를 꺼내면 사슬이 갈라져요.
+
+057. KAIO: Cinco pontos e eu continuo desconfiado, doutora. Falsificador bom não erra cinco vezes. Alguém quis que a gente achasse esses erros, ou quem fez isso estava com pressa e não ligou. Qual das duas coisas é pior, eu ainda não sei.
+     카이우: 다섯 가지인데도 저는 여전히 의심스러워요, 검사님. 좋은 위조범은 다섯 번이나 틀리지 않아요. 누군가 우리가 이 오류들을 찾길 바랐거나, 만든 사람이 서두르다 신경을 안 썼겠죠. 어느 쪽이 더 나쁜지는 아직 모르겠어요.
 
 ### 장면 5 — 마나우스, 검찰청 앞 식당, 수요일 점심 (타데우가 원격으로 합류해 점심을 함께한다)
 058. TADEU: Kaio, tô te vendo na tela e você tá com uma cara de quem comeu limão. Come esse tambaqui que a doutora pediu, que o peixe do Amazonas é arretado e eu daqui só tenho a minha marmita.
@@ -426,4 +428,4 @@
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 허가서의 다섯 가지 결함이 "너무 조잡한" 점(구매자에게 보내는 영수증이라는 엘레나의 가설); 컴퓨터 이름 "SECRETARIA-MINERA-04"가 내부자인지 위장인지 미확정; 비라 할머니 공책의 히우 클라루 광업 기록(5년 전 학교·보건소 약속); 켈러의 만남 장소 재단 이사회에 알바루 이름; 루이자에게 "제안이 되면 대답 전에 전화하겠다"는 약속(11부 말 카이우의 선택과 연결).
-- 다음 화로 이어지는 끈: 카이우가 제네바 출장을 준비하고 켈러와의 접촉 전 감시탐지 경로(SDR)를 수행하는 11화로 이어짐. 마를레니의 수색 청구는 일주일 보류 상태.
+- 다음 화로 이어지는 끈: 카이우가 제네바 출장을 준비하고 켈러와의 접촉 전 깨끗한 장비를 길에서 건네받는 브러시 패스를 준비하는 11화로 이어짐. 마를레니의 수색 청구는 일주일 보류 상태.

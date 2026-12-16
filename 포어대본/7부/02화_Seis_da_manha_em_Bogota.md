@@ -3,26 +3,25 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 보고타(호텔·칸델라리아 거리·버스·빵집·몬세라테 언덕·카밀라의 안가 아파트)  · 시점/날짜: 1화 다음 날, 화요일 새벽 5시 30분부터 밤까지
 > - 등장인물: 카이우(위장명 카이우 모레이라), 카밀라 레스트레포, 타데우(통화), 네이지 부인(전화), 엘레나(통화)
-> - 난이도: B1~B2 · 첩보 기술: 감시탐지 경로(SDR) — 걷는 속도·유리창 반사·일부러 멈추는 지점·이중 출입구로 미행 여부를 판별하고, 같은 얼굴이 서로 다른 장소에서 세 번 보이면 우연이 아니라고 본다 · 일상 대화 장면: 장면 5(구어체·방언·유머), 장면 6(종교), 장면 8(축구·엄마)
+> - 난이도: B1~B2 · 첩보 기술: 미행 추적(seguir o seguidor) — 거리 유지·두 사람 교대·눈 마주치지 않기·놓칠 계획을 갖추고, 따라붙은 망꾼을 역으로 뒤쫓아 누구에게 보고하는지 확인하는 기술 · 일상 대화 장면: 장면 5(구어체·방언·유머), 장면 6(종교), 장면 8(축구·엄마)
 > - 말투·방언 포인트: 카밀라는 보고타 사람이라 친한 사이에도 usted를 쓰며(대사로 설명), 브라질에서 공부해 포르투갈어가 유창함. 콜롬비아어 표현(chévere, parce, tinto, regálame, a la orden, ¿qué más?, listo)은 대사에서 뜻을 풀어 줌. 스페인어 대사는 [em espanhol] 표기.
 
 ## 핵심 표현
-- **estar na cola de alguém** — 누구를 바짝 따라붙다, 미행하다
-- **despistar** — 따돌리다, 추적을 흐리다
+- **seguir o seguidor** — (첩보) 미행자를 역으로 뒤쫓다
+- **olheiro** — 망꾼, 길목에서 지켜보는 사람
 - **de cabeça fria** — 침착하게, 흥분하지 않고
 - **sem dar na vista** — 눈에 띄지 않게
 - **ao pé da letra** — 글자 그대로, 한 치도 어김없이
 - **pôr as cartas na mesa** — 숨김없이 패를 공개하고 터놓다
 - **bater na mesma tecla** — 같은 말을 계속 되풀이하다
-- **pagar o pato** — 남의 잘못 때문에 대신 책임을 지다
-- **mudar de rumo** — 방향(계획)을 바꾸다
+- **revezamento** — (첩보) 미행 팀이 선두를 교대하는 방식
+- **cauda** — (첩보) 뒤따라붙은 미행자
 - **dar uma volta** — 한 바퀴 돌다, 산책하다
-- **não dar ponto sem nó** — 이득 없이는 움직이지 않다, 빈틈없이 계산하다
+- **perder o homem** — (첩보) 일부러 혹은 어쩔 수 없이 대상을 놓치다하다
 - **pegar no pé** — 귀찮게 잔소리하며 따라다니다
-- **fazer jus a** — ~에 걸맞다, 자격이 있다
+- **manter a distância** — 거리를 유지하다
 - **entrar numa fria** — 곤란한 처지에 빠지다
 - **a gente** — 우리(구어체 주어)
-- **tirar o corpo fora** — 책임이나 일에서 슬쩍 빠지다
 
 ## 대본
 
@@ -58,140 +57,137 @@
      카이우: 걱정 마요. 길을 잃으면 전화하고, 길을 찾아도 전화할게요. 당신이 카밀라한테 질투하지 않게요.
 
 
-### 장면 2 — 보고타 칸델라리아 거리의 작은 카페, 아침 6시 (카밀라가 감시탐지 경로 규칙을 설명)
+### 장면 2 — 보고타 칸델라리아 거리의 작은 카페, 아침 6시 (카밀라가 미행 추적의 규칙을 설명)
 011. CAMILA: Pontual como um relógio suíço. O senhor tem a cara de quem dormiu pouco e pensou muito, o que, no nosso ofício, é uma boa combinação. Sente, que eu pedi dois tintos.
-     카밀라: 스위스 시계처럼 정확하시네요. 잠은 적게 자고 생각은 많이 한 얼굴이에요. 우리 직업에선 좋은 조합이죠. 앉으세요, 틴토 두 잔 시켰어요.
+     카밀라: 스위스 시계처럼 정확하시네요. 잠은 적게 자고 생각은 많이 한 얼굴인데, 우리 일에서는 좋은 조합이에요. 앉으세요, 틴토 두 잔 시켰어요.
 
 012. KAIO: Bom dia, Camila. Obrigado pelo tinto. Eu confesso que, depois do aviso de ontem, minha cabeça está dando uma volta inteira em torno de quem poderia estar perguntando por mim.
-     카이우: 좋은 아침이에요, 카밀라. 틴토 고마워요. 어제 경고를 듣고 나서 누가 저를 물어보고 다니는지를 두고 머릿속이 한 바퀴 돌고 있어요.
+     카이우: 좋은 아침, 카밀라. 틴토 고마워요. 어제 경고를 들은 뒤로 누가 저를 찾고 있었을지 머릿속이 한 바퀴 돌고 있어요.
 
-013. CAMILA: Então vamos tirar essa dúvida da melhor forma possível, caminhando. Hoje eu vou te mostrar como a gente descobre se alguém está na nossa cola antes de levar essa pessoa até uma pessoa que não deve conhecê-la.
-     카밀라: 그럼 그 의문을 가장 좋은 방법으로 풀죠, 걷는 거예요. 오늘은 누가 우리를 바짝 따라오는지 아닌지 알아내는 법을 보여 드릴게요, 만나선 안 될 사람에게 그 미행자를 데려가기 전에요.
+013. CAMILA: Então vamos tirar essa dúvida da melhor forma possível, caminhando. Mas hoje a lição é ao contrário: o meu pessoal avisou que há um olheiro rondando esta rua desde as cinco, e em vez de fugir dele, a gente vai seguir o homem que veio seguir o senhor.
+     카밀라: 그럼 그 의문을 가장 좋은 방법으로, 걸으면서 풀어요. 하지만 오늘 수업은 반대예요. 제 사람들이 새벽 5시부터 이 길을 도는 망꾼이 있다고 알려 줬어요. 도망치는 대신 당신을 따라오려는 그 남자를 우리가 따라가는 거예요.
 
-014. KAIO: A famosa rota de detecção de vigilância. Eu já fiz isso em aula, mas aula é uma coisa, rua cheia de gente no meio da manhã é outra.
-     카이우: 그 유명한 감시탐지 경로군요. 수업에서는 해 봤지만 수업과 아침의 북적이는 거리는 다르죠.
+014. KAIO: Seguir o seguidor. Eu já fiz isso em aula, mas aula é uma coisa, rua cheia de gente no meio da manhã é outra.
+     카이우: 따라오는 사람을 따라가기. 수업에서 해 봤지만 수업과 사람 가득한 아침 거리는 다르죠.
 
-015. CAMILA: Exato. Regra número um: ninguém precisa saber que o senhor está procurando. Quem olha pra trás o tempo todo mostra que tem medo, e quem tem medo vale ouro pra quem está de olho. Então tudo tem que ser feito sem dar na vista.
-     카밀라: 맞아요. 첫째 규칙은 당신이 찾고 있다는 걸 아무도 알 필요가 없다는 거예요. 계속 뒤돌아보는 사람은 겁이 있다는 걸 보여 주고, 겁먹은 사람은 감시자에게 금 같은 존재거든요. 그러니 모든 걸 눈에 띄지 않게 해야 해요.
+015. CAMILA: Exato. Regra número um: a distância é o seu escudo. Quem segue de perto demais é visto, quem segue de longe demais perde o homem na primeira esquina. A gente fica entre vinte e trinta metros, e nunca, jamais, olha no olho do alvo.
+     카밀라: 맞아요. 규칙 첫째, 거리가 방패예요. 너무 가까이 따라가면 들키고 너무 멀면 첫 모퉁이에서 놓쳐요. 20~30미터를 유지하고 대상의 눈은 절대로 보지 않아요.
 
-016. KAIO: Então a gente usa a vitrine como espelho, olha o reflexo e finge que está ligado na promoção de sapato.
-     카이우: 그러니까 쇼윈도를 거울로 쓰고 반사된 모습을 보면서 구두 할인에 관심 있는 척하는 거네요.
+016. KAIO: Então eu olho pros sapatos e pra mochila dele, que as pessoas trocam menos que o casaco, e finjo que o meu interesse é um jornal de classificados.
+     카이우: 그럼 저는 그의 신발과 배낭을 봐요, 사람들은 겉옷보다 덜 바꾸니까요. 그리고 안내 광고 신문에 관심 있는 척하고요.
 
-017. CAMILA: Isso! E a regra número dois é a do três: uma vez é acaso, duas vezes é coincidência, três vezes, em lugares diferentes, é gente trabalhando. Eu não aceito mais de duas desculpas pro mesmo rosto.
-     카밀라: 맞아요! 둘째 규칙은 셋의 규칙이에요. 한 번은 우연, 두 번은 일치, 서로 다른 장소에서 세 번이면 일하는 사람이에요. 같은 얼굴에 변명을 두 번 이상 받아 주지 않아요.
+017. CAMILA: Isso. Regra número dois: a gente nunca é um só. Eu vou do outro lado da rua, um pouco à frente, e o senhor vem atrás. Quando ele dobrar uma esquina, o senhor não dobra atrás dele, atravessa, e eu assumo o primeiro lugar. Assim ele nunca vê o mesmo rosto duas vezes.
+     카밀라: 둘째 규칙은 우리는 절대 혼자가 아니라는 거예요. 저는 길 건너편 조금 앞에서 가고 당신은 뒤에서 와요. 그가 모퉁이를 돌면 당신은 따라 돌지 말고 길을 건너고, 제가 맨 앞자리를 맡아요. 그래야 그는 같은 얼굴을 두 번 못 봐요.
 
-018. KAIO: E o rosto engana, porque quem faz esse serviço bem muda de casaco e de boné. Eu olho pro sapato e pra bolsa, que as pessoas trocam menos.
-     카이우: 그리고 얼굴은 속이죠, 이 일을 잘하는 사람은 외투와 모자를 바꾸니까요. 저는 신발과 가방을 봐요, 그건 덜 바꾸거든요.
+018. KAIO: Um revezamento, como na corrida. E se ele sentar num café, a gente também senta?
+     카이우: 달리기 계주 같네요. 그가 카페에 앉으면 우리도 앉나요?
 
-019. CAMILA: Muito bem, alguém ensinou bem o senhor. Terceira regra: a gente cria momentos de parada natural, tipo comprar um jornal, tomar um suco, amarrar o sapato, pra ver quem passa direto e quem, de repente, também pára.
-     카밀라: 좋아요, 누가 잘 가르쳤네요. 셋째 규칙은 자연스러운 정지 순간을 만드는 거예요. 신문 사기, 주스 마시기, 구두끈 묶기, 그래서 누가 그냥 지나가고 누가 갑자기 같이 멈추는지 보는 거죠.
+019. CAMILA: Só se houver uma mesa que dê pra ele sem dar na vista. Terceira regra: tem sempre um plano pra perder o homem. Se ele entrar num lugar com saída pelos fundos, a gente deixa ir. Prefiro perder um olheiro a queimar a nossa cara.
+     카밀라: 눈에 띄지 않고 그가 보이는 테이블이 있을 때만요. 셋째 규칙, 대상을 놓칠 계획도 항상 있어야 해요. 그가 뒷문 있는 곳에 들어가면 보내 줘요. 망꾼 하나를 놓치는 게 우리 얼굴을 태우는 것보다 나아요.
 
-020. KAIO: E se aparecer um suspeito de verdade, a gente muda de rumo sem nenhuma pressa, como quem lembrou que esqueceu a carteira na padaria.
-     카이우: 그리고 진짜 의심스러운 사람이 나타나면 서두르지 않고, 빵집에 지갑을 두고 온 걸 기억해 낸 사람처럼 방향을 바꾸는 거고요.
+020. KAIO: E como a gente se fala sem se ouvir? Eu não quero conversar com a senhora do outro lado da avenida e levar um olhar de reprovação.
+     카이우: 서로 말하지 않고 어떻게 소통하죠? 큰길 건너편 부인에게 말을 걸었다가 비난하는 눈빛을 받고 싶지는 않아요.
 
-021. CAMILA: Perfeito. Aqui vão os sinais combinados: se eu coçar a orelha esquerda, o senhor pára e olha uma vitrine. Se eu atar o cachecol, a gente muda de calçada. Se eu disser "listo", é porque está tudo certo e a gente segue.
-     카밀라: 완벽해요. 약속 신호는 이래요. 제가 왼쪽 귀를 긁으면 멈춰서 쇼윈도를 보세요. 제가 목도리를 다시 매면 길 건너편으로 옮겨요. 제가 "listo"라고 하면 전부 괜찮으니 계속 가요.
+021. CAMILA: Sinais, e são três. Se eu coçar a orelha esquerda, o senhor para e olha uma vitrine. Se eu atar o cachecol, a gente troca de calçada e de posição. Se eu disser "listo", é porque o homem ficou preso e a gente segue.
+     카밀라: 신호가 세 가지예요. 제가 왼쪽 귀를 긁으면 당신은 멈춰서 진열창을 봐요. 제가 목도리를 묶으면 보도와 위치를 바꿔요. 제가 "listo"라고 하면 남자가 묶였다는 뜻이고 계속 가요.
 
 022. KAIO: "Listo", ou seja, "pronto", "tudo certo". Eu gosto dessa palavra, soa como um cavalheiro que te entrega as chaves sem perguntar o seu nome.
-     카이우: "listo", 그러니까 "됐다", "다 괜찮다"요. 이 단어 마음에 들어요. 이름도 안 묻고 열쇠를 건네주는 신사처럼 들려요.
+     카이우: "Listo", 즉 "준비됐다", "다 됐다"네요. 이 단어가 좋아요, 이름도 묻지 않고 열쇠를 건네주는 신사 같아요.
 
-023. CAMILA: Ha, a gente fala "listo" pra tudo, até pra "estou com fome, vamos?". Agora termine o seu tinto e guarde o papel do endereço no bolso, que eu vou pagar e a gente sai um de cada vez, com três minutos de diferença.
-     카밀라: 하, 우리는 "배고픈데 갈까요?"까지 포함해 뭐든 "listo"라고 해요. 이제 틴토를 마저 마시고 주소 종이는 주머니에 넣으세요. 제가 계산하고 한 사람씩, 3분 간격으로 나가요.
+023. CAMILA: Ha, a gente fala "listo" pra tudo, até pra "estou com fome, vamos?". Agora termine o seu tinto, que eu vou pagar e a gente sai um de cada vez, com três minutos de diferença.
+     카밀라: 하하, 우리는 모든 일에 "listo"를 써요, "배고픈데 갈까요?"에도요. 이제 틴토를 마저 마셔요, 제가 계산하고 3분 간격으로 한 명씩 나가요.
 
 024. KAIO: Entendido. Eu saio primeiro e a senhora me alcança. Não vou olhar pra trás nem uma vez, nem se aparecer a banda inteira do Tijuca Atlético tocando atrás de mim.
-     카이우: 알겠어요. 제가 먼저 나가고 당신이 따라오세요. 뒤는 한 번도 안 돌아볼게요, 치주카 아틀레치쿠 응원단 전원이 연주하며 따라와도요.
+     카이우: 알겠습니다. 제가 먼저 나가고 부인이 따라오세요. 치주카 아틀레치쿠 악단 전체가 제 뒤에서 연주해도 한 번도 뒤돌아보지 않을게요.
 
-
-### 장면 3 — 칸델라리아와 7번 대로, 아침 6시 20분 (감시탐지 걷기, 첫 구간)
+### 장면 3 — 칸델라리아와 7번 대로, 아침 6시 20분 (망꾼을 찾아내 뒤를 따라붙는 첫 구간)
 025. CAMILA: [em espanhol] Bom dia, parce, vamos por esta rua, que ela é estreita e tem pouca gente. Ande devagar, como turista, e olhe as casas coloniais, que são lindas e ainda servem de disfarce.
-     카밀라: (스페인어로) 좋은 아침이에요, 친구. 이 길로 가요, 좁고 사람이 적어요. 관광객처럼 천천히 걷고 식민지 시대 집들을 보세요, 예쁘기도 하고 위장도 돼 줘요.
+     카밀라: [스페인어] 좋은 아침이에요, 파르세. 이 길로 가요, 좁고 사람이 적어요. 관광객처럼 천천히 걷고 식민지풍 집들을 보세요, 아름답고 위장도 돼 줘요.
 
-026. KAIO: Eu já vi a primeira figura interessante: um homem de boné vermelho, jaqueta cinza, parado perto da porta da igreja. Ele está mexendo no celular, mas não está digitando nada.
-     카이우: 첫 번째 흥미로운 인물을 봤어요. 빨간 모자에 회색 점퍼를 입은 남자가 성당 문 근처에 서 있어요. 휴대폰을 만지는데 아무것도 입력하지 않아요.
+026. KAIO: Já vi o homem que a senhora descreveu: boné vermelho, jaqueta cinza, parado perto da porta da igreja. Ele está mexendo no celular, mas não está digitando nada.
+     카이우: 부인이 말한 남자를 봤어요. 빨간 모자에 회색 점퍼, 성당 문 근처에 서 있어요. 휴대폰을 만지는데 아무것도 안 치고 있어요.
 
-027. CAMILA: Boa observação, mas calma, ainda é uma vez só. Pode ser um estudante esperando carona. Vamos ver se a gente cruza com ele de novo, e só então eu começo a me preocupar.
-     카밀라: 좋은 관찰이에요, 하지만 아직 한 번뿐이에요. 차 태워 줄 사람을 기다리는 학생일 수도 있죠. 다시 마주치는지 보고 그때 걱정하기 시작하죠.
+027. CAMILA: Esse mesmo, e ele ainda não sabe que a gente sabe. Eu atravesso e fico na frente dele, uns trinta metros. O senhor vem atrás, devagar. Quando ele se mexer, a gente acompanha, sem pressa.
+     카밀라: 바로 그 사람이에요, 그리고 우리가 아는 걸 아직 몰라요. 저는 건너가서 그의 앞쪽 30미터쯤에 서요. 당신은 뒤에서 천천히 와요. 그가 움직이면 서두르지 않고 따라가요.
 
-028. KAIO: Combinado. Eu vou parar nessa banca de revistas aqui e fingir que estou escolhendo um jornal. Pelo reflexo do vidro eu consigo ver quase a rua inteira.
-     카이우: 좋아요. 이 가판대에 서서 신문을 고르는 척할게요. 유리에 비친 모습으로 거의 길 전체가 보이거든요.
+028. KAIO: Combinado. Eu vou parar nessa banca de revistas e fingir que escolho um jornal. Pelo reflexo do vidro eu vejo quase a rua inteira, e ele continua parado.
+     카이우: 알겠어요. 이 잡지 가판대에 서서 신문 고르는 척할게요. 유리 반사로 거의 거리 전체가 보이는데 그는 계속 서 있어요.
 
-029. CAMILA: [em espanhol] Regálame uns minutos e um jornal, por favor. Atenção, é assim que a gente pede aqui, "regálame", como quem pede de presente, mas é só um "me dê" educado.
-     카밀라: (스페인어로) 잠깐 시간과 신문 한 부 부탁드려요. 주목하세요, 여기선 이렇게 부탁해요, "regálame", 선물로 달라는 듯하지만 그냥 공손한 "주세요"예요.
+029. CAMILA: [em espanhol] Regálame um jornal, por favor. Atenção, é assim que a gente pede aqui, "regálame", como quem pede de presente, mas é só um "me dê" educado.
+     카밀라: [스페인어] 신문 한 부 주세요. 참고로 여기서는 이렇게 청해요, "regálame", 선물해 달라는 듯하지만 그냥 공손한 "주세요"예요.
 
 030. KAIO: Gostei, é gentil demais. No Rio, se eu pedisse "me presenteie um jornal", o jornaleiro ia achar que eu estou de gozação e me cobrar o dobro.
-     카이우: 마음에 들어요, 너무 정중하네요. 리우에서 "신문 한 부 선물해 주세요" 하면 가판대 아저씨가 놀리는 줄 알고 값을 두 배로 받을 거예요.
+     카이우: 마음에 들어요, 너무 다정해요. 리우에서 "신문을 선물해 주세요"라고 하면 가판대 주인은 놀리는 줄 알고 두 배를 받을 거예요.
 
-031. CAMILA: Vamos andar. Agora duas quadras ao norte, depois a gente atravessa a Carrera Séptima, que é a avenida grande, e eu quero ver se o homem do boné atravessa junto.
-     카밀라: 걸어요. 이제 북쪽으로 두 블록 가서 큰길인 7번 대로를 건널 거예요. 모자 쓴 남자가 같이 건너는지 보고 싶어요.
+031. KAIO: Ele se mexeu. Está indo pro norte pela Carrera Séptima, mão no bolso, passo curto. Eu estou a vinte e cinco metros, do lado esquerdo da calçada.
+     카이우: 그가 움직였어요. 카레라 세프티마를 따라 북쪽으로, 손은 주머니에 넣고 보폭이 짧아요. 저는 25미터 뒤 보도 왼쪽이에요.
 
-032. KAIO: Eu estou atravessando devagar, olhando o semáforo como quem tem todo o tempo do mundo. Do outro lado tem uma senhora com sacola verde que eu já tinha visto na padaria da esquina anterior.
-     카이우: 천천히 건너면서 시간이 많은 사람처럼 신호등을 보고 있어요. 건너편에 초록색 장바구니를 든 아주머니가 있는데 앞 모퉁이 빵집에서 본 적이 있어요.
+032. CAMILA: Estou vendo vocês dois. Ele olhou pra trás duas vezes, e quem olha pra trás duas vezes está procurando o senhor, não a mim. Quando ele atravessar a avenida, o senhor fica, e eu pego o primeiro lugar.
+     카밀라: 둘 다 보여요. 그가 두 번 뒤를 봤는데 두 번 돌아보는 사람은 저가 아니라 당신을 찾는 거예요. 그가 큰길을 건너면 당신은 남고 제가 맨 앞자리를 맡아요.
 
-033. CAMILA: Senhora com sacola, duas vezes. Ela pode morar por aqui, é normal. Mas anotei, e o senhor também, porque quem registra os rostos tem a cabeça mais calma do que quem tenta esquecê-los.
-     카밀라: 장바구니 아주머니, 두 번째네요. 이 근처에 사실 수도 있고 정상이에요. 하지만 적어 뒀고 당신도 그러세요. 얼굴을 기록하는 사람이 잊으려는 사람보다 머리가 더 평온하니까요.
+033. KAIO: Entendi. Ele atravessou, eu parei no semáforo. Uma senhora de sacola verde está do meu lado, e eu já a vi na padaria da esquina anterior.
+     카이우: 알겠어요. 그가 건넜고 저는 신호등에서 멈췄어요. 옆에 초록 가방 든 부인이 있는데 앞 모퉁이 빵집에서 본 사람이에요.
 
-034. KAIO: O meu mentor sempre dizia que a memória é um músculo e que a desconfiança é o halter. Eu tô treinando desde que entrei na agência.
-     카이우: 제 멘토는 기억은 근육이고 의심은 아령이라고 늘 말했어요. 전 조직에 들어온 뒤로 계속 운동 중이에요.
+034. CAMILA: Senhora de sacola, duas vezes. Pode morar por aqui, é normal. Mas anotei, e o senhor também, porque quem registra os rostos tem a cabeça mais calma do que quem tenta esquecê-los.
+     카밀라: 가방 든 부인, 두 번째네요. 이 동네 사람일 수 있어요, 흔한 일이죠. 하지만 적어 뒀고 당신도 적어 뒀겠죠. 얼굴을 기록하는 사람이 잊으려 애쓰는 사람보다 머리가 차분하니까요.
 
-035. CAMILA: Seu mentor parece um homem sábio. Agora vire à direita nessa escada, e suba devagar, e pare no meio pra amarrar o sapato. Quem estiver atrás de nós vai ter que decidir se passa ou se pára também.
-     카밀라: 멘토 분이 현명한 분 같네요. 이제 이 계단에서 오른쪽으로 돌아 천천히 올라가다 중간에 서서 구두끈을 묶으세요. 우리 뒤에 있는 사람은 지나칠지 같이 멈출지 결정해야 하죠.
+035. KAIO: O meu mentor sempre dizia que a memória é um músculo e que a desconfiança é o halter. Eu tô treinando desde que entrei na agência.
+     카이우: 제 멘토는 기억은 근육이고 의심은 아령이라고 하셨어요. 요원이 된 뒤로 계속 훈련 중이죠.
 
-036. KAIO: Estou amarrando. Passaram dois estudantes de mochila, um casal de idosos e um menino com cachorro. Ninguém parou, ninguém atrasou o passo, e o homem do boné não apareceu.
-     카이우: 묶는 중이에요. 배낭 멘 학생 둘, 노부부, 개를 데린 아이가 지나갔어요. 아무도 멈추지 않았고 걸음을 늦추지도 않았고 모자 쓴 남자는 안 나타났어요.
+036. CAMILA: Seu mentor parece um homem sábio. Agora ele vai pegar o ônibus azul, e a gente sobe em portas diferentes. Quem segue um alvo de ônibus nunca senta perto dele, e sempre fica perto da saída.
+     카밀라: 멘토분이 현명한 분 같네요. 이제 그가 파란 버스를 탈 거고 우리는 다른 문으로 올라타요. 버스로 대상을 따라갈 때는 절대 가까이 앉지 않고 항상 출구 가까이에 있어요.
 
-037. CAMILA: Então a primeira parte do percurso está limpa. Mas eu sou desconfiada por ofício, e aqui no centro a vigilância mais séria costuma esperar a segunda curva, quando a gente acha que passou do perigo.
-     카밀라: 그럼 경로의 첫 부분은 깨끗하네요. 하지만 전 직업상 의심이 많아요. 이곳 시내에서 제대로 된 감시는 위험이 지났다고 생각하는 두 번째 모퉁이에서 기다리는 편이거든요.
+037. KAIO: Entendido: porta de trás, lado direito, olhando o vidro. Eu sou o rapaz sonolento que perdeu o ponto de descer, e ninguém vai me achar interessante.
+     카이우: 알겠어요. 뒷문, 오른쪽, 유리를 보면서요. 저는 내릴 곳을 놓친 졸린 청년이라 아무도 저를 흥미롭게 보지 않을 거예요.
 
-038. KAIO: Então a gente não relaxa. Vou guardar a lição: o perigo gosta de esperar na segunda curva, igual ao amigo que só aparece quando o chope já esfriou.
-     카이우: 그럼 긴장 풀지 말아야죠. 교훈 챙길게요. 위험은 두 번째 모퉁이에서 기다리길 좋아한다, 맥주가 식은 다음에야 나타나는 친구처럼요.
+038. CAMILA: Então, bora. E lembre: perigo gosta de esperar na segunda curva, igual ao amigo que só aparece quando o chope já esfriou.
+     카밀라: 그럼 가요. 그리고 기억해요, 위험은 두 번째 커브에서 기다리길 좋아해요, 생맥주가 식고서야 나타나는 친구처럼요.
 
+### 장면 4 — 보고타 시내, 대중 버스 정류장과 빵집, 아침 7시 (망꾼의 뒤를 밟아 보고 장면을 확인)
+039. KAIO: Estou no ônibus azul, porta de trás. O homem da jaqueta cinza sentou lá na frente, e agora tirou o boné vermelho e guardou na mochila. Ele quer parecer outra pessoa, mas o sapato continua o mesmo.
+     카이우: 파란 버스 뒷문 쪽이에요. 회색 점퍼 남자는 앞쪽에 앉아서 빨간 모자를 벗어 배낭에 넣었어요. 다른 사람처럼 보이고 싶은 거지만 신발은 그대로예요.
 
-### 장면 4 — 보고타 시내, 대중 버스 정류장과 빵집, 아침 7시 (감시탐지 경로 후반, 미행자 식별)
-039. CAMILA: Vamos pegar aquele ônibus azul. Entre primeiro e sente do lado direito, perto da porta de trás. Eu entro na segunda porta e sento duas fileiras atrás, como se a gente não se conhecesse.
-     카밀라: 저 파란 버스를 타요. 먼저 올라가서 오른쪽 뒷문 근처에 앉으세요. 저는 두 번째 문으로 타서 두 줄 뒤에 앉을게요. 서로 모르는 사이처럼요.
+040. CAMILA: [em espanhol] Eu vi, parce, e é a segunda mudança de aparência em vinte minutos. Quem troca de aparência no meio da corrida é gente treinada pela metade, que sabe a regra e não sabe a medida.
+     카밀라: [스페인어] 저도 봤어요, 파르세. 20분 만에 두 번째 외모 변경이에요. 달리는 중에 모습을 바꾸는 건 반쯤만 훈련받은 사람, 규칙은 알아도 정도는 모르는 사람이에요.
 
-040. KAIO: Entrei. O ônibus está lotado, mas eu tenho uma boa visão do vidro traseiro. Alguém acabou de subir correndo com a mesma jaqueta cinza, mas agora está sem boné.
-     카이우: 탔어요. 버스는 붐비는데 뒷유리가 잘 보이는 자리예요. 방금 누가 같은 회색 점퍼를 입고 뛰어 올라탔는데 이번엔 모자가 없어요.
+041. KAIO: Ele levantou e está indo pra porta da frente. A próxima parada é a da praça. Eu desço pela porta de trás no último segundo, igual combinamos?
+     카이우: 그가 일어나서 앞문으로 가요. 다음 정류장은 광장 쪽이에요. 약속대로 마지막 순간에 뒷문으로 내릴까요?
 
-041. CAMILA: [em espanhol] Eu vi também, parce. É o mesmo homem, e agora são duas aparições em lugares diferentes. Não faça nada, não vire a cabeça, e saia comigo na próxima parada, mas no último segundo.
-     카밀라: (스페인어로) 저도 봤어요. 같은 남자고, 서로 다른 장소에서 두 번째 출현이에요. 아무것도 하지 말고 고개도 돌리지 말고, 다음 정류장에서 같이 내리되 마지막 순간에 내려요.
+042. CAMILA: Isso, no último segundo. Quem segue precisa descer depois do alvo, nunca junto, e entrar na primeira loja que apareça pra observar de dentro. Eu já estou na calçada oposta.
+     카밀라: 맞아요, 마지막 순간에. 따라가는 사람은 대상보다 뒤에 내려야지 같이 내리면 안 되고, 처음 보이는 가게에 들어가 안에서 관찰해요. 전 이미 반대편 보도에 있어요.
 
-042. KAIO: O truque do último segundo: quem está na nossa cola precisa decidir rápido, e a pressa denuncia. Estou pronto, e o meu coração está batendo mais alto do que o motor do ônibus.
-     카이우: 마지막 순간 기술이군요. 따라붙은 사람은 빨리 결정해야 하고 서두름이 들통나죠. 준비됐어요, 심장이 버스 엔진보다 크게 뛰어요.
+043. KAIO: Desci. Ele atravessou a rua e entrou na padaria de esquina. Eu entro na farmácia ao lado, que tem vitrine de vidro grande, e finjo que olho um xarope.
+     카이우: 내렸어요. 그가 길을 건너 모퉁이 빵집에 들어갔어요. 옆 약국에 들어가서 큰 유리 진열창 앞에서 시럽을 보는 척할게요.
 
-043. CAMILA: Agora! Desça, atravesse a rua e entre na padaria de esquina. Peça qualquer coisa e fique perto da vitrine de doces, que eu quero ver quem aparece na calçada do outro lado.
-     카밀라: 지금이에요! 내려서 길을 건너 모퉁이 빵집으로 들어가세요. 아무거나 주문하고 케이크 진열장 옆에 서 계세요. 길 건너편에 누가 나타나는지 보고 싶어요.
+044. CAMILA: Perfeito. Eu vou na frente da padaria, sem entrar. A padaria tem duas portas, uma pra rua e outra pros fundos, e se ele sair pelos fundos, é o senhor que o encontra na calçada do estacionamento, sem correr.
+     카밀라: 완벽해요. 저는 빵집 앞으로 가되 안 들어가요. 빵집은 문이 둘이에요, 거리 쪽과 뒤쪽. 그가 뒷문으로 나가면 당신이 주차장 쪽 보도에서 뛰지 말고 만나요.
 
-044. KAIO: Dentro da padaria. Estou pedindo um pão de queijo, que aqui se chama pandebono, se eu entendi direito. E o homem da jaqueta cinza acabou de descer do ônibus, parou na calçada e fingiu que atende uma ligação.
-     카이우: 빵집 안이에요. 치즈빵을 주문했는데 여기선 판데보노라고 하는 게 맞죠? 그리고 회색 점퍼 남자가 방금 버스에서 내려서 인도에 멈추더니 전화 받는 척하네요.
+045. KAIO: Ele saiu pela frente, parou e olhou o relógio, depois tirou o celular. Está fazendo uma ligação rápida, de cabeça baixa, e agora anda na direção contrária à nossa.
+     카이우: 앞문으로 나와서 멈추고 시계를 봤고, 이어 휴대폰을 꺼냈어요. 고개를 숙이고 짧게 통화하더니 우리 반대 방향으로 걸어가요.
 
-045. CAMILA: Isso é o terceiro sinal e a gente já pode chamar de vigilância. Mas atenção: ele está sozinho, e vigilância profissional trabalha em equipe de quatro ou cinco. Se for só um, ou é amador, ou é um dos olheiros da rua.
-     카밀라: 세 번째 신호네요, 이제 감시라고 불러도 돼요. 하지만 주의하세요. 혼자예요. 전문 감시는 네댓 명이 팀으로 움직여요. 한 명뿐이면 아마추어거나 거리의 망꾼이에요.
+046. CAMILA: Esse é o terceiro sinal e a gente já pode chamar de vigilância, mas ele está sozinho, e vigilância profissional trabalha em equipe de quatro ou cinco. Se for um só, é amador ou um olheiro de rua, e a gente mantém a distância até ele chegar em quem manda.
+     카밀라: 이게 세 번째 신호라서 이제 감시라고 부를 수 있어요. 하지만 혼자예요. 전문 감시는 네댓 명 팀으로 움직이거든요. 하나뿐이면 아마추어거나 거리 망꾼이니, 그가 지시하는 사람에게 닿을 때까지 거리를 유지해요.
 
-046. KAIO: Então a gente tem que despistar ele sem fazer escândalo, e de preferência sem pagar o pato por algum chefe dele que mandou mal. O que a senhora sugere?
-     카이우: 그럼 소란 없이 따돌려야겠네요. 그리고 가급적이면 그 사람 상관이 일을 엉망으로 한 탓에 우리가 대신 책임지는 일은 없게요. 어떻게 하자고 하시겠어요?
+047. KAIO: Estou a trinta metros. Ele entrou numa galeria comercial e subiu a escada rolante. Eu fico embaixo, olhando a vitrine de bolsas, e a senhora sobe pelo outro lado.
+     카이우: 30미터 뒤예요. 그가 상가 아케이드로 들어가 에스컬레이터를 탔어요. 저는 아래서 가방 진열창을 보고 있을게요, 부인은 반대쪽으로 올라가세요.
 
-047. CAMILA: A padaria tem duas portas, uma pra rua e outra pro estacionamento dos fundos. Peça o café, pague, e saia pela porta dos fundos com calma. Eu saio pela frente, andando bem devagar, e vou puxar ele pro meu lado.
-     카밀라: 빵집에는 문이 두 개 있어요, 하나는 길 쪽이고 하나는 뒤쪽 주차장 쪽이에요. 커피를 시키고 계산한 뒤 침착하게 뒷문으로 나가세요. 저는 앞문으로 아주 천천히 걸어 나가서 그 사람을 제 쪽으로 끌게요.
+048. CAMILA: Estou no segundo andar, atrás de uma coluna. Ele parou diante de um homem de terno que lia o jornal, trocaram duas frases e o de terno anotou algo. O olheiro virou e foi embora, sem olhar mais ninguém.
+     카밀라: 2층 기둥 뒤예요. 그가 신문 읽던 정장 남자 앞에 멈춰 두 마디를 나눴고 정장 남자는 뭔가를 적었어요. 망꾼은 돌아서서 아무도 안 쳐다보고 가 버렸어요.
 
-048. KAIO: Ok, eu pago o pandebono, e fico com troco e com a consciência tranquila. Saindo pelos fundos agora. E, Camila, se der errado, eu te devo um tinto e a senhora me deve uma explicação.
-     카이우: 좋아요, 판데보노 값을 내고 잔돈과 편안한 마음을 가질게요. 지금 뒷문으로 나가요. 그리고 카밀라, 잘못되면 제가 틴토 한 잔을 빚지고 당신은 제게 설명 하나를 빚지는 거예요.
+049. KAIO: Então o olheiro entrega o relatório pra um intermediário, e esse intermediário é quem manda. Eu consegui fotografar o homem de terno pelo reflexo da vitrine, de lado, mas dá pra reconhecer o cabelo.
+     카이우: 그러니까 망꾼이 중간 연락자에게 보고하고 그 사람이 윗선이군요. 진열창 반사로 정장 남자를 옆모습으로 찍었어요, 머리 모양은 알아볼 수 있어요.
 
-049. CAMILA: [em espanhol] Combinado, parce, e eu pago os dois se der certo. Estou saindo pela frente. O homem de jaqueta cinza vai atrás de mim com cinco passos de distância, porque ele não sabe que o senhor já saiu.
-     카밀라: (스페인어로) 좋아요, 친구. 잘되면 둘 다 제가 살게요. 앞문으로 나가는 중이에요. 회색 점퍼 남자가 다섯 걸음 거리로 저를 따라오네요, 당신이 이미 나간 걸 모르거든요.
+050. CAMILA: Ótimo, e agora a gente não vai atrás dele, porque ele pode ter a própria cauda. A gente desce por escadas diferentes, cada um de um lado, e se encontra na padaria, onde eu pago o pandebono.
+     카밀라: 좋아요, 이제 그를 따라가지 않아요, 그에게도 자기 꼬리가 있을지 모르니까요. 서로 다른 계단으로 내려가 빵집에서 만나고, 제가 판데보노를 살게요.
 
-050. KAIO: Perfeito. Eu estou na sombra do prédio da esquina, a trinta metros de vocês. Ele está andando atrás da senhora como quem leva um cachorro invisível, mas sem a menor habilidade de disfarce.
-     카이우: 완벽해요. 저는 모퉁이 건물 그늘 속에서 30미터 떨어져 있어요. 그 사람은 보이지 않는 개를 산책시키는 사람처럼 당신을 따라가는데 위장 솜씨는 전혀 없어요.
+051. KAIO: Pandebono, aquele pão de queijo daqui. Descendo, e eu juro que o meu coração bate mais alto do que o motor do ônibus.
+     카이우: 판데보노, 여기 치즈빵이죠. 내려가는 중이고, 제 심장이 버스 엔진보다 크게 뛰고 있다고 맹세해요.
 
-051. CAMILA: Ele vai ter que escolher entre mim e o senhor, e escolher errado é o fim da carreira dele. Vou entrar nessa loja de roupas e sair por um corredor interno que dá em outra rua. Dois minutos e eu apareço.
-     카밀라: 그는 저와 당신 중 하나를 골라야 하고, 잘못 고르면 그의 경력은 끝이에요. 이 옷가게에 들어가서 내부 복도로 다른 길로 나올게요. 2분 뒤에 나타날게요.
+052. CAMILA: Listo. Ele foi reportar, o que significa que o chefe dele quer saber o que a gente fez, não quem a gente é. Isso é uma boa e uma má notícia, e eu explico quando estivermos sentados.
+     카밀라: Listo. 그는 보고하러 갔어요. 윗사람은 우리가 누구인지가 아니라 뭘 했는지 알고 싶어 한다는 뜻이죠. 좋은 소식이자 나쁜 소식이고, 앉아서 설명할게요.
 
-052. KAIO: Esperando. O homem parou na frente da loja, olhando pra dentro como quem não sabe se entra. Agora ele tirou o celular, fez uma ligação rápida e foi embora na direção contrária, de cabeça baixa.
-     카이우: 기다리는 중이에요. 남자가 가게 앞에 멈춰 들어갈지 말지 모르겠다는 듯 안을 들여다봐요. 이제 전화를 꺼내 짧게 통화하더니 고개를 숙이고 반대 방향으로 가 버렸어요.
-
-053. CAMILA: Listo. Ele foi reportar, o que significa que o chefe dele quer saber o que a gente fez, não quem a gente é. Isso é uma boa e uma má notícia, e eu explico quando estivermos sentados.
-     카밀라: 좋아요. 보고하러 갔네요. 그의 상관은 우리가 누구냐가 아니라 무엇을 했는지 알고 싶다는 뜻이에요. 좋은 소식이자 나쁜 소식인데, 앉은 다음에 설명할게요.
-
+053. KAIO: Então a gente aprendeu mais seguindo o seguidor do que fugindo dele. Eu pago o café, que a senhora já pagou o pão e a minha confiança.
+     카이우: 그러니까 도망치는 것보다 따라오는 사람을 따라가면서 더 많이 배웠네요. 커피는 제가 낼게요, 부인은 빵과 제 신뢰를 이미 사셨으니까요.
 
 ### 장면 5 — 보고타 시내의 작은 식당, 아침 9시 (아침 식사와 방언·말투 수다)
 054. CAMILA: Aqui a gente pode relaxar um pouco, a dona do lugar é amiga da minha avó e ela não deixa ninguém sentar na mesa de trás sem eu autorizar. Pede uma changua, que é o café da manhã dos corajosos.
@@ -352,8 +348,8 @@
 103. HELENA: Boa noite, Kaio. Eu li o seu relatório três vezes e o meu café esfriou duas, o que é sinal de que o texto é bom ou de que eu estou ficando velha demais pra beber café quente.
      엘레나: 좋은 밤이야, 카이우. 네 보고서를 세 번 읽는 동안 커피가 두 번 식었어. 글이 좋다는 신호거나 내가 뜨거운 커피를 마시기엔 너무 늙었다는 신호지.
 
-104. KAIO: Boa noite, Helena. Eu escolho a primeira opção pra não ter que contrariar a senhora. Resumindo: rota limpa depois de um olheiro solitário, a Camila confiou, e eu tenho o próximo passo, que é Santa Cruz amanhã cedo.
-     카이우: 좋은 밤이에요, 엘레나. 상관님 말씀에 반박하지 않으려고 첫 번째를 택할게요. 요약하면 외로운 망꾼 하나 뒤에 경로는 깨끗했고, 카밀라가 신뢰했고, 다음 단계는 내일 아침 산타크루스예요.
+104. KAIO: Boa noite, Helena. Eu escolho a primeira opção pra não ter que contrariar a senhora. Resumindo: a gente seguiu o olheiro solitário até o intermediário dele, a Camila confiou, e eu tenho o próximo passo, que é Santa Cruz amanhã cedo.
+     카이우: 좋은 밤이에요, 엘레나. 상관님 말씀에 반박하지 않으려고 첫 번째를 택할게요. 요약하면 외로운 망꾼을 따라 그의 중간 연락자까지 확인했고, 카밀라가 신뢰했고, 다음 단계는 내일 아침 산타크루스예요.
 
 105. HELENA: Ótimo, mas eu não consigo tirar da cabeça o ponto principal: alguém consultou a sua lenda de madrugada, e alguém na Colômbia perguntou por um brasileiro. Nós éramos seis pessoas sabendo da sua viagem.
      엘레나: 좋아, 하지만 핵심이 머리에서 안 떠나. 누군가 새벽에 네 가짜 신분을 조회했고 콜롬비아의 누군가가 브라질 사람을 물어봤어. 네 출장을 안 사람은 우리 여섯이었는데.

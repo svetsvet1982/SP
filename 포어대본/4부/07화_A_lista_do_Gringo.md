@@ -3,7 +3,7 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아 ABIN 사무실 / 부에노스아이레스(산 텔모, 팔레르모, 항만 구역)  · 시점/날짜: 4부 2막 중반, 약 3일간(월~수)
 > - 등장인물: KAIO, HELENA, TADEU, DONA NEIDE(전화), GUSTAVO "GRINGO" FERREYRA, 단역(점원 LEANDRO, 화물 대행사 직원 BEATRIZ)
-> - 난이도: B1 · 첩보 기술: 감시탐지 경로(SDR) — 일부러 길을 꺾고 멈추며 뒤따르는 사람이 있는지 가려내는 기본 절차 · 일상 대화 장면: 장면 3(카이우와 어머니의 전화, 축구·음식), 장면 6(타데우와 점심, 축구·정치 농담)
+> - 난이도: B1 · 첩보 기술: 증거 보관 기록(registro de campo e cadeia de custódia) — 본 것(사실)과 생각(추측)을 나눠 시각·장소와 함께 적고, 원본 파일에 확인 코드를 붙여 두 곳에 보관하는 절차 · 일상 대화 장면: 장면 3(카이우와 어머니의 전화, 축구·음식), 장면 6(타데우와 점심, 축구·정치 농담)
 > - 말투·방언 포인트: 카이우는 리우식(caraca, pô, tá ligado), 타데우는 페르남부쿠식(oxente, visse?, arretado), 엘레나는 미나스식(uai, trem, nó). 구스타부는 아르헨티나 출신이라 "포르투뇰"(포르투갈어+스페인어 혼합)로 말하며 [em portunhol] 표기, 약한 지역색만.
 
 ## 핵심 표현
@@ -12,7 +12,7 @@
 - **ficar de olho** — 주의 깊게 지켜보다
 - **sem dar na vista** — 눈에 띄지 않게
 - **tomar cuidado** — 조심하다
-- **estar na cola de alguém** — 누군가를 바짝 뒤쫓다
+- **cadeia de custódia** — 증거 보관 사슬(누가 언제 다뤘는지의 기록)
 - **dar certo** — 잘 되다, 성공하다
 - **não ter nada a ver** — 아무 관련이 없다
 - **a gente** — 우리(구어체 1인칭 복수)
@@ -198,57 +198,57 @@
      타데우: 그러길 바라. 본 걸 적어 둬. 상자 열두 개를 가져갔고, 자기 펜으로 서명했고, 배송지는 항구의 통관 대행사야.
 
 
-### 장면 5 — 부에노스아이레스 시내, 화요일 낮 (카이우가 뒤따르는 사람을 알아채고 감시탐지 경로를 돈다)
-056. KAIO: Tadeu, tem um cara de jaqueta azul que eu vi na loja e de novo agora, na esquina da avenida. Pode ser coincidência, mas eu não gosto de coincidência.
-     카이우: 타데우, 가게에서 본 파란 재킷 남자를 지금 대로 모퉁이에서 또 봤어. 우연일 수도 있지만 나는 우연이 마음에 안 들어.
+### 장면 5 — 부에노스아이레스 시내, 화요일 낮 (카이우가 뒤따르는 남자를 기록하고 증거를 보관한다)
+056. KAIO: Tadeu, tem um cara de jaqueta azul que eu vi na loja e de novo agora, na esquina da avenida. Pode ser coincidência, mas eu não gosto de coincidência, então vou registrar tudo agora, enquanto a memória está fresca.
+     카이우: 타데우, 가게에서 봤던 파란 재킷 남자를 지금 대로 모퉁이에서 또 봤어요. 우연일 수도 있지만 우연은 마음에 안 들어서, 기억이 생생할 때 전부 지금 기록할게요.
 
-057. TADEU: Calma, vamos fazer direito. Primeira regra: uma vez é acaso, duas vezes é coincidência, três vezes é ação inimiga. Você viu ele quantas vezes?
-     타데우: 침착하자, 제대로 하자. 첫째 규칙, 한 번은 우연, 두 번은 일치, 세 번은 적의 행동이야. 몇 번 봤어?
+057. TADEU: Faz direito, então. Primeira regra do registro de campo: hora, lugar, o que você viu e o que você acha, nessa ordem e em colunas separadas. O que você viu é fato, o que você acha é palpite, e nunca se mistura os dois.
+     타데우: 그럼 제대로 해요. 현장 기록의 첫 규칙은 시각, 장소, 본 것, 생각한 것을 그 순서로 칸을 나눠 적는 거예요. 본 것은 사실이고 생각한 것은 추측이라서 절대 섞지 않아요.
 
-058. KAIO: Duas, então ainda estou na zona da coincidência. Vou fazer uma rota de detecção. Começo andando normal e depois paro numa vitrine, sem olhar para trás.
-     카이우: 두 번, 그러니까 아직 일치의 영역이야. 탐지 경로를 돌 거야. 평범하게 걷다가 쇼윈도 앞에 멈출게, 뒤는 돌아보지 않고.
+058. KAIO: Anotando por voz no celular de turista. Doze e dez, Casa Patagonia, homem de uns trinta anos, jaqueta azul-marinho, mochila preta, entrou depois de mim e saiu antes do Gustavo. Doze e quarenta, esquina da Santa Fe, mesma jaqueta.
+     카이우: 관광객 휴대폰에 음성으로 적고 있어요. 열두 시 십 분, 카사 파타고니아, 서른 살쯤 남자, 감색 재킷, 검은 배낭, 저보다 늦게 들어와서 구스타부보다 먼저 나갔어요. 열두 시 사십 분, 산타페 모퉁이, 같은 재킷.
 
-059. TADEU: Isso. Use o reflexo do vidro, que é o seu espelho retrovisor de graça. E escolha uma parada que tenha motivo, senão parece que você está testando.
-     타데우: 맞아. 유리 반사를 써, 공짜 백미러야. 그리고 이유가 있어 보이는 곳에 멈춰, 안 그러면 시험하는 것처럼 보여.
+059. TADEU: Bom. Agora uma foto, mas sem levantar o aparelho na cara dele. Tira como se estivesse fotografando a vitrine e depois corta a imagem. A foto sem hora e sem local vale menos que uma história contada num bar.
+     타데우: 좋아요. 이제 사진인데 그 사람 얼굴에 대고 폰을 들지는 마요. 진열창을 찍는 척하고 나중에 잘라 내요. 시각과 장소가 없는 사진은 술집에서 들은 이야기만도 못해요.
 
-060. KAIO: Estou numa livraria agora, olhando uma prateleira de mapas. Um cliente, mesma jaqueta azul, parou na calçada em frente e fingiu mexer no celular.
-     카이우: 지금 서점이야, 지도 진열대를 보는 중. 같은 파란 재킷 손님이 맞은편 인도에 멈춰서 휴대폰 만지는 척하고 있어.
+060. KAIO: Tirei, e o relógio da vitrine apareceu no fundo, marcando doze e quarenta e três. Isso ajuda a provar a hora, né? Agora estou numa livraria olhando um mapa e o mesmo homem parou na calçada em frente, fingindo mexer no celular.
+     카이우: 찍었어요, 배경에 진열창 시계가 열두 시 사십삼 분을 가리키며 찍혔어요. 시각 증명에 도움이 되죠? 지금 서점에서 지도를 보는데 같은 남자가 맞은편 인도에 서서 휴대폰 만지는 척해요.
 
-061. TADEU: Isso já é a terceira vez. Agora, cada passo importa. Compra algo e sai devagar para ele perceber que você não tem pressa, e depois vai para o metrô.
-     타데우: 이제 세 번째야. 지금부터는 한 걸음 한 걸음이 중요해. 뭔가 사서 천천히 나가, 서두르지 않는다는 걸 보이게. 그다음에 지하철로 가.
+061. TADEU: Essa é a terceira vez, e agora o registro vale mais que a sua impressão. Anota a terceira aparição com a mesma estrutura e compra o mapa, porque o recibo também é um carimbo de hora e de lugar.
+     타데우: 세 번째예요, 이제 기록이 당신 인상보다 가치 있어요. 같은 형식으로 세 번째 출현을 적고 지도를 사요, 영수증도 시각과 장소가 찍힌 도장이니까요.
 
-062. KAIO: Comprei um mapa de Buenos Aires, e vou descer para o metrô, que aqui chamam de Subte. Entro numa linha, saio na estação seguinte e volto para a mesma plataforma.
-     카이우: 부에노스아이레스 지도를 샀고, 지하철, 여기선 수브테라고 부르는데, 그걸로 내려갈 거야. 한 노선을 타고 다음 역에서 내려서 같은 승강장으로 되돌아올게.
+062. KAIO: Comprei o mapa. Recibo número quatro-sete-um-nove, doze e cinquenta e dois. Vou fotografar o recibo ao lado da primeira foto, pra provar que as duas imagens foram feitas pelo mesmo aparelho no mesmo dia.
+     카이우: 지도를 샀어요. 영수증 번호 4719, 열두 시 오십이 분. 같은 기기로 같은 날 찍었다는 걸 보이려고 첫 사진 옆에 영수증도 찍을게요.
 
-063. TADEU: Perfeito, essa volta é o teste. Quem entra no vagão atrás de você, desce atrás de você e sobe de novo atrás de você, essa pessoa não está viajando, está te caçando.
-     타데우: 완벽해, 그 되돌아가기가 시험이야. 네 뒤에서 타고, 네 뒤에서 내리고, 다시 네 뒤에서 올라타는 사람은 여행 중이 아니라 너를 쫓는 거야.
+063. TADEU: Perfeito. Agora a cadeia de custódia: você manda os arquivos originais pro canal seguro agora, sem editar, e eu devolvo o código de conferência de cada um. Se algum arquivo mudar um único bit, o código muda, e a prova vira conversa de bar.
+     타데우: 완벽해요. 이제 증거 보관 사슬이에요. 원본 파일을 편집하지 말고 지금 보안 채널로 보내면 제가 파일마다 확인 코드를 돌려줄게요. 파일이 1비트만 바뀌어도 코드가 달라져서 증거가 술자리 얘기가 돼요.
 
-064. KAIO: Entrei na linha D. O homem de jaqueta azul não entrou. Em compensação entrou uma senhora com sacolas, e ela olhou para mim duas vezes.
-     카이우: D선에 탔어. 파란 재킷 남자는 안 탔어. 대신 짐 든 아주머니가 탔는데, 나를 두 번 쳐다봤어.
+064. KAIO: Enviei as três fotos e o áudio. Pode confirmar o recebimento? E o recibo de papel eu guardo no bolso interno e não mostro pra ninguém, certo?
+     카이우: 사진 세 장과 음성을 보냈어요. 수신 확인 해 줄래요? 종이 영수증은 안주머니에 넣고 아무에게도 안 보여 주는 거죠?
 
-065. TADEU: Hum, e aí? Uma senhora com sacolas é o disfarce mais velho do mundo, mas também é só uma senhora com sacolas. Qual é a sua leitura?
-     타데우: 음, 그래서? 짐 든 아주머니는 세상에서 제일 오래된 위장이지만, 그냥 짐 든 아주머니일 수도 있어. 네 판단은?
+065. TADEU: Recebi tudo, códigos gerados, vou mandar por mensagem curta. O recibo você coloca num envelope e escreve a hora e o seu nome de cobertura na aba. Quem pegar a prova depois de você tem que assinar o mesmo envelope.
+     타데우: 전부 받았고 코드도 만들었어요, 짧은 메시지로 보낼게요. 영수증은 봉투에 넣고 겉에 시각과 당신 위장 이름을 적어요. 이후에 증거를 받는 사람은 같은 봉투에 서명해야 해요.
 
-066. KAIO: Ela olhou para o meu mapa. Acho que quer saber onde eu vou desembarcar, porque queria sentar no meu lugar. Ela só queria o assento, Tadeu, nada de espionagem.
-     카이우: 내 지도를 봤어. 내가 어디서 내리는지 궁금했던 것 같아, 내 자리에 앉고 싶어서. 그냥 자리였어, 타데우, 스파이 짓이 아니라.
+066. KAIO: Entendido. Agora o homem de jaqueta azul entrou numa farmácia e eu passei direto. Anotei: treze e cinco, farmácia na Santa Fe, ele não saiu até eu virar a esquina. Sem conclusão, só fato.
+     카이우: 알겠어요. 지금 파란 재킷 남자가 약국에 들어갔고 저는 그냥 지나쳤어요. 적었어요. 열세 시 오 분, 산타페 약국, 제가 모퉁이를 돌 때까지 나오지 않았음. 결론은 없이 사실만요.
 
-067. TADEU: Então tá, uma sombra a menos. Mas por via das dúvidas, desce na próxima, toma um café e espera quinze minutos antes de ir ao hotel.
-     타데우: 그럼 됐어, 그림자 하나 줄었네. 그래도 만일을 대비해 다음 역에서 내려서 커피 마시고 15분 기다렸다가 호텔로 가.
+067. TADEU: É assim que se faz. Pergunta importante, só pra o campo "o que eu acho": ele é do Gringo ou é de outra pessoa?
+     타데우: 이렇게 하는 거예요. '내 생각' 칸에 쓸 중요한 질문이에요. 그는 그링구 쪽인가요, 아니면 다른 사람 쪽인가요?
 
-068. KAIO: Desci, e o homem de jaqueta azul voltou a aparecer na escada rolante, vindo de outra direção. Ele sabe que eu mudei de caminho e está tentando me reencontrar.
-     카이우: 내렸는데, 파란 재킷 남자가 에스컬레이터에 다른 방향에서 다시 나타났어. 내가 길을 바꿨다는 걸 알고 나를 다시 찾으려는 거야.
+068. KAIO: Eu não sei. Ele chegou na loja antes do Gringo sair, então pode estar seguindo o próprio Gringo e eu entrei no meio da fila. Escrevo isso como hipótese, com ponto de interrogação.
+     카이우: 모르겠어요. 그링구가 나가기 전에 가게에 와 있었으니 그링구 본인을 쫓는데 제가 줄 중간에 낀 걸 수도 있어요. 가설로, 물음표를 붙여서 적을게요.
 
-069. TADEU: Então ele está na tua cola de verdade, e não é por acaso. Mas pergunta importante: ele é do Gringo ou é de outra pessoa?
-     타데우: 그럼 진짜 네 뒤를 쫓는 거야, 우연이 아니야. 하지만 중요한 질문이 있어. 그 사람은 그링구 쪽이야, 아니면 다른 사람이야?
+069. TADEU: Bom. De repente é a polícia argentina, ou outro serviço. O que a gente faz é guardar o que tem, sem agir em cima de palpite. Volta pro hotel, mas sem mudar de jeito de andar e sem se gabar pra ninguém.
+     타데우: 좋아요. 아르헨티나 경찰일 수도, 다른 기관일 수도 있어요. 우리는 가진 걸 보관하고 추측으로 움직이지 않아요. 호텔로 돌아가되 걸음걸이를 바꾸지 말고 아무에게도 자랑하지 마요.
 
-070. KAIO: Eu não sei. Ele me seguiu desde a loja, então quem sabe esteja seguindo o próprio Gringo e eu entrei no meio da fila. Isso pode ser até melhor.
-     카이우: 모르겠어. 가게에서부터 나를 따라왔으니, 어쩌면 그링구를 따라다니는 거고 내가 줄 중간에 끼어든 건지도 몰라. 그게 오히려 나을 수도 있고.
+070. KAIO: Estou no hotel. Última entrada do registro: treze e quarenta, chegada ao quarto, sem sinal do homem. Fechei o arquivo e mandei a versão final com o código no fim, como você pediu.
+     카이우: 호텔에 도착했어요. 기록의 마지막 항목, 열세 시 사십 분, 방 도착, 남자 흔적 없음. 요청한 대로 끝에 코드를 붙여 최종본을 보냈어요.
 
-071. TADEU: De repente é a polícia argentina. Ou outro serviço. Faz o seguinte: volta pelo caminho mais movimentado, entra num prédio comercial com duas saídas e some.
-     타데우: 어쩌면 아르헨티나 경찰일 수도 있어. 아니면 다른 기관이거나. 이렇게 해, 가장 붐비는 길로 돌아가서, 출구가 둘인 상업 건물에 들어가서 사라져.
+071. TADEU: Chegou, e eu guardei uma cópia no servidor da Agência e outra no cofre físico em Brasília. Duas cópias em dois lugares, e um registro de quem abriu cada uma. Se a Helena precisar levar isso a um juiz, a gente tem como provar.
+     타데우: 도착했어요. 한 부는 정보국 서버에, 한 부는 브라질리아 실물 금고에 보관했어요. 두 곳에 두 부, 그리고 누가 열었는지의 기록까지요. 엘레나 팀장님이 이걸 판사에게 가져가야 해도 증명할 수 있어요.
 
-072. KAIO: Estou no shopping da avenida Santa Fe. Subi pela escada, entrei numa loja de roupa, saí pelos fundos e peguei um táxi comum na outra rua. Perdeu a minha pista.
-     카이우: 산타페 대로 쇼핑몰이야. 계단으로 올라가서 옷가게에 들어갔다가 뒷문으로 나와 다른 거리에서 일반 택시를 탔어. 내 자취를 놓쳤을 거야.
+072. KAIO: Gostei. Eu, que sempre achei que espionagem era correr e esconder, estou aqui virando escrivão de cartório. Minha mãe ia achar ótimo, que lá em casa todo mundo respeita quem assina papel direito.
+     카이우: 마음에 들어요. 첩보는 뛰고 숨는 거라고만 생각했는데 공증소 서기가 되어 가네요. 어머니가 좋아하시겠어요, 우리 집에서는 서류에 제대로 서명하는 사람을 다들 존중하거든요.
 
 
 ### 장면 6 — 팔레르모, 파리야 식당, 화요일 점심 (카이우와 타데우가 합류해 점심을 먹는다 — 일상 대화: 축구와 정치 농담)
@@ -405,8 +405,8 @@
 121. HELENA: Luanda, então. E o recebedor? Você tem um nome, ou eu vou ter que esperar a análise do Tadeu para saber alguma coisa, uai?
      엘레나: 루안다군요. 수취인은요? 이름이 있어요, 아니면 타데우의 분석이 끝나길 기다려야 하나요?
 
-122. KAIO: Tenho um nome: Mateus Kiala, o intermediário angolano que a gente já conhecia de outras pistas. Ele confirma as cargas por telefone, então tem um número que podemos tentar rastrear.
-     카이우: 이름이 있어요. 마테우스 키알라, 우리가 다른 단서로 이미 알던 앙골라인 중개인입니다. 전화로 화물을 확인하니까 추적해 볼 번호가 있어요.
+122. KAIO: Tenho um nome: Mateus Kiala, o intermediário angolano que eu conheci em Luanda na viagem passada. Ele confirma as cargas por telefone, então tem um número que podemos tentar rastrear.
+     카이우: 이름이 있어요. 마테우스 키알라, 지난 출장에서 루안다에서 만난 앙골라인 중개인입니다. 전화로 화물을 확인하니까 추적해 볼 번호가 있어요.
 
 123. HELENA: Muito bem. E o dinheiro? O Tadeu me falou de uma conta em Montevidéu, e eu já acionei o contato do banco, mas ele só responde na sexta-feira.
      엘레나: 아주 좋아요. 돈은요? 타데우가 몬테비데오 계좌 얘기를 했고, 은행 연락책을 이미 움직였는데 금요일에야 답이 와요.
@@ -423,14 +423,14 @@
 127. HELENA: Eu agradeço a sinceridade. Eu não vou te dar bronca agora, mas da próxima vez a gente conversa antes, combinado? Você sabe que eu não gosto de surpresa.
      엘레나: 솔직하게 말해 줘서 고마워요. 지금은 꾸중하지 않겠지만, 다음엔 먼저 상의해요, 알겠죠? 내가 놀라는 걸 싫어하는 거 알잖아요.
 
-128. KAIO: Combinado, chefe. E tem um segundo ponto: um homem de jaqueta azul me seguiu ontem. Eu consegui despistar, mas não sei de quem ele é.
-     카이우: 알겠습니다, 팀장님. 두 번째로, 파란 재킷 남자가 어제 저를 따라왔습니다. 따돌리긴 했지만 누구 사람인지는 모릅니다.
+128. KAIO: Combinado, chefe. E tem um segundo ponto: um homem de jaqueta azul me seguiu ontem. Eu anotei três aparições com hora e lugar e guardei as fotos no canal seguro, mas não sei de quem ele é.
+     카이우: 알겠습니다, 팀장님. 두 번째로, 파란 재킷 남자가 어제 저를 따라왔습니다. 세 번 나타난 시각과 장소를 적고 사진을 보안 채널에 보관했지만 누구 사람인지는 모릅니다.
 
 129. HELENA: Isso me preocupa mais do que o Gringo. Se existe uma terceira parte olhando para a mesma gente, ou é a polícia local ou é alguém que quer o mesmo que a gente, ou o contrário.
      엘레나: 그게 그링구보다 더 걱정돼요. 같은 사람들을 보는 제3자가 있다면 현지 경찰이거나, 우리와 같은 걸 원하는 누군가, 아니면 그 반대 쪽이겠죠.
 
-130. TADEU: Eu posso olhar as câmeras do shopping, chefe. Talvez a gente consiga um rosto, e depois eu compare com o banco de dados do nosso pessoal.
-     타데우: 쇼핑몰 카메라를 볼 수 있어요, 팀장님. 얼굴을 건지면 우리 쪽 데이터베이스와 비교해 볼게요.
+130. TADEU: Eu posso olhar as câmeras da Santa Fe, chefe. Talvez a gente consiga um rosto, e depois eu compare com o banco de dados do nosso pessoal.
+     타데우: 산타페 거리 카메라를 볼 수 있어요, 팀장님. 얼굴을 건지면 우리 쪽 데이터베이스와 비교해 볼게요.
 
 131. HELENA: Faça isso, mas com discrição. Agora o importante: o Kaio vai para Luanda amanhã de manhã, e o Tadeu volta para Brasília para cruzar os dados com o Uruguai. Pegou?
      엘레나: 그렇게 하되 조용히요. 이제 중요한 건, 카이우는 내일 아침 루안다로 가고 타데우는 우루과이 자료와 교차 확인하러 브라질리아로 돌아와요. 알아들었죠?

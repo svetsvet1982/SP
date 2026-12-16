@@ -3,14 +3,14 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아 ABIN 사무실 → 루안다(공항, 호텔, 허구의 데이터센터 "Kwanza Dados", 시내 식당) · 시점/날짜: 7화 다음 주, 월요일부터 목요일 밤까지
 > - 등장인물: KAIO(위장 신분 RAFAEL NOGUEIRA, 디지털 보안 감사관), HELENA, TADEU, FÁTIMA KAMBUNDA(데이터센터 기술자, 34세, 단역), SEU DOMINGOS(택시 기사, 단역), PASTOR ELIAS MONTENEGRO, ROSANA MEIRELES, DONA NEIDE
-> - 난이도: B1+ · 첩보 기술: 통신 보안(comunicação segura) — 통화·메시지를 정해진 시간대와 암호 문구로만 주고받고, 평소 쓰던 기기와 네트워크를 절대 섞지 않는 규율 · 일상 대화 장면: 장면 6(축구 논쟁), 장면 7(종교, 목사와의 전화), 장면 5(음식과 구어체 유머)
+> - 난이도: B1+ · 첩보 기술: 디지털 흔적 지우기 — 출국 전 기기 초기화, 위치 정보·클라우드 동기화·저장된 네트워크 삭제, 현지에서 쓰는 동안 기록·사진·영수증·메모를 즉시 지우되 인물에 맞는 평범한 기록은 남기는 기술 ·메시지를 정해진 시간대와 암호 문구로만 주고받고, 평소 쓰던 기기와 네트워크를 절대 섞지 않는 규율 · 일상 대화 장면: 장면 6(축구 논쟁), 장면 7(종교, 목사와의 전화), 장면 5(음식과 구어체 유머)
 > - 말투·방언 포인트: 앙골라 인물(파치마, 도밍구스)은 PT-BR 학습자를 위해 약한 지역색만 사용한다("bué"=아주 많이, "kota"=연장자, "miúdo"=아이/젊은이 정도). 엘레나는 "uai", 타데우는 "oxente", 카이우는 "caraca/pô"를 쓴다.
 
 ## 핵심 표현
-- **janela de contato** — 연락 가능한 정해진 시간대(복수: janelas de contato)
-- **palavra-código** — 암호 문구, 신호어(복수: palavras-código)
+- **limpar rastro** — 흔적을 지우다(디지털 기록·위치 정보 삭제)
+- **restaurar de fábrica** — 공장 초기화하다
 - **registro de acesso** — 접속 기록(서버 로그)
-- **não colocar todos os ovos na mesma cesta** — 위험을 분산하다(직역: 달걀을 한 바구니에 담지 않다)
+- **linha do tempo** — 타임라인(기록이 남기는 시간 순서)
 - **dar o braço a torcer** — 자기 잘못이나 상대의 옳음을 인정하다
 - **na moral** — 진심으로, 솔직히(구어체)
 - **ficar de olho** — 주시하다, 지켜보다
@@ -63,42 +63,42 @@
 012. HELENA: Funciona se você insistir só até o ponto certo. Se ela hesitar, não puxa. A prioridade é a sua segurança e a de qualquer pessoa que ajude você, e eu prefiro um registro incompleto a uma pessoa em perigo.
      엘레나: 정확히 적당한 지점까지만 밀어붙이면 통해요. 그녀가 머뭇거리면 당기지 말아요. 우선순위는 당신과 당신을 돕는 사람의 안전이고, 불완전한 기록이 위험에 처한 사람보다 낫습니다.
 
-013. TADEU: Outra coisa: a comunicação lá é por minha conta. Eu monto o esquema, tem janela de contato, palavra-código e aparelho separado. Depois eu explico no aeroporto, que eu sou chato com protocolo.
-     타데우: 또 하나, 거기서 통신은 제 담당이에요. 제가 체계를 짤게요, 연락 시간대, 암호 문구, 별도 기기가 있어요. 공항에서 설명할게요, 저는 프로토콜에 깐깐하거든요.
+013. TADEU: Outra coisa: a comunicação lá é por minha conta. Eu monto o esquema, tem janela de contato, palavra-código e, principalmente, limpeza de rastro digital. Depois eu explico no aeroporto, que eu sou chato com protocolo.
+     타데우: 또 하나, 거기서 통신은 제 담당이에요. 제가 체계를 짤게요, 연락 시간대, 암호 문구, 그리고 무엇보다 디지털 흔적 삭제가 있어요. 공항에서 설명할게요, 저는 프로토콜에 깐깐하거든요.
 
 014. KAIO: Bora, então. Passagem, passaporte do Rafael e uma mala com cinco camisas sem estampa de time, que em Luanda é perigoso discutir futebol de peito aberto.
      카이우: 그럼 갑시다. 항공권, 하파엘의 여권, 그리고 팀 무늬가 없는 셔츠 다섯 장이 든 가방이요. 루안다에서는 가슴을 열고 축구를 논하는 게 위험하니까요.
 
-### 장면 2 — 상파울루 공항 라운지와 루안다 택시, 화요일 (통신 보안 설명과 도착)
-015. TADEU: Presta atenção, que esse esquema é o coração da viagem. Primeiro, o aparelho verde fica só para ligar para mim, e o azul só para ligar para a doutora Helena. Nunca, em hipótese nenhuma, um fala com o outro.
-     타데우: 잘 들어요, 이 체계가 여행의 핵심이에요. 첫째, 초록 기기는 저한테 거는 용도로만, 파란 기기는 엘레나 박사님한테만 써요. 어떤 경우에도 둘이 서로 통신하게 하면 안 돼요.
+### 장면 2 — 상파울루 공항 라운지와 루안다 택시, 화요일 (출국 전 디지털 흔적 지우기와 도착)
+015. TADEU: Presta atenção, que essa parte é o coração da viagem. Na fronteira de Luanda o celular pode ser pedido, aberto e copiado. Então o aparelho que você leva tem que ser o aparelho do Rafael Nogueira, e nada mais. Eu limpei tudo ontem, e agora vou te mostrar o que sobrou para você conferir.
+     타데우: 잘 들어요, 이 부분이 출장의 핵심이에요. 루안다 국경에서는 휴대폰을 요구해서 열고 복사할 수 있어요. 그러니 가져가는 기기는 라파엘 노게이라의 기기여야 하고 그 외엔 아무것도 없어야 해요. 어제 제가 다 지웠고, 이제 남은 게 뭔지 당신이 확인하도록 보여 줄게요.
 
-016. KAIO: Por que não usar um só? Eu já carrego dois telefones e uma lanterna, e ainda tenho que lembrar o nome do meu hotel. Isso tá virando mochila de escoteiro.
-     카이우: 왜 하나만 쓰면 안 되죠? 벌써 전화기 두 대와 손전등을 들고 다니고 호텔 이름도 기억해야 하는데요. 보이스카우트 배낭이 되고 있어요.
+016. KAIO: Limpou como? Eu apaguei umas fotos e achei que bastava. A minha esposa diz que o meu celular é uma gaveta de bagunça organizada, mas nunca disse que era um perigo.
+     카이우: 어떻게 지웠어요? 저는 사진 몇 장 지우면 충분한 줄 알았어요. 아내는 제 휴대폰이 정리된 서랍 같은 난장판이라고 하지만 위험하다고는 한 적이 없어요.
 
-017. TADEU: Porque, se alguém interceptar um aparelho, vai ver só metade da história. Eles descobrem que o Rafael fala com um técnico, mas não descobrem que o técnico fala com a chefe. É o princípio de não colocar todos os ovos na mesma cesta.
-     타데우: 누가 한 기기를 가로채더라도 이야기의 절반만 보이기 때문이에요. 하파엘이 기술자와 통화하는 건 알아도 그 기술자가 팀장과 통화한다는 건 몰라요. 달걀을 한 바구니에 담지 않는 원칙이죠.
+017. TADEU: Apagar foto é só o começo, mermão. Eu tirei os dados de localização de tudo, desliguei a sincronização com a nuvem e esvaziei a lixeira, que guarda arquivo por trinta dias. Depois, restaurei o aparelho de fábrica e instalei só o que o Rafael instalaria: mapa, banco, aplicativo de táxi e uma música ruim.
+     타데우: 사진을 지우는 건 시작일 뿐이에요, 친구. 모든 것에서 위치 정보를 빼고 클라우드 동기화를 끄고, 30일간 파일을 보관하는 휴지통도 비웠어요. 그다음 공장 초기화를 하고 라파엘이 깔 만한 것만 깔았죠. 지도, 은행, 택시 앱, 그리고 별로인 노래 하나요.
 
-018. KAIO: Entendi. E as janelas de contato? Se eu ligo fora do horário, o que acontece, o sistema explode ou o Tadeu me xinga em pernambucano?
-     카이우: 알겠어요. 연락 시간대는요? 시간 밖에 전화하면 어떻게 되죠, 시스템이 폭발해요, 아니면 타데우가 페르남부쿠 말로 욕해요?
+018. KAIO: Uma música ruim, por quê? Eu achei que o limpo era perfeito, sem nada.
+     카이우: 별로인 노래는 왜요? 저는 깨끗하다는 게 아무것도 없는 거라고 생각했는데요.
 
-019. TADEU: Os dois, visse? A janela é das sete às sete e dez da manhã, e das vinte às vinte e dez, hora de Luanda. Se você perder, só tenta de novo na próxima, sem ficar desesperado ligando de cinco em cinco minutos.
-     타데우: 둘 다예요, 아시죠? 시간대는 루안다 시간으로 오전 일곱 시부터 칠 분 십 분까지, 그리고 저녁 여덟 시부터 팔 시 십 분까지예요. 놓치면 다음 때 다시 시도하고, 오 분마다 절박하게 걸지 마요.
+019. TADEU: Porque aparelho vazio demais é suspeito. Quem confere na fronteira desconfia de celular que parece acabado de sair da caixa. A regra é limpar o que liga a você e deixar o que cabe ao personagem. Um histórico de navegação com receita de bolacha e previsão do tempo é mais convincente do que um histórico em branco.
+     타데우: 너무 텅 빈 기기는 수상하니까요. 국경에서 검사하는 사람은 상자에서 막 꺼낸 것 같은 휴대폰을 의심해요. 규칙은 당신과 이어지는 건 지우고 인물에 어울리는 건 남기는 거예요. 비어 있는 기록보다 과자 레시피와 일기예보가 있는 검색 기록이 더 설득력 있어요.
 
-020. KAIO: Ótimo. E as palavras-código? Eu só decoro bem coisa que rima ou coisa que tem a ver com comida, então se puder, usa pastel.
-     카이우: 좋아요. 암호 문구는요? 저는 운율이 있거나 음식과 관련된 건 잘 외우니까, 가능하면 파스텔로 해 줘요.
+020. KAIO: Faz sentido. E o meu notebook de verdade, fica onde? Eu não quero que a Kwanza Dados veja um arquivo meu com o nome de uma operação.
+     카이우: 이해가 돼요. 그럼 제 진짜 노트북은 어디 둬요? 콴자 다도스가 작전 이름이 적힌 제 파일을 보면 안 되니까요.
 
-021. TADEU: Eu já pensei nisso. Se tudo estiver tranquilo, você diz "o pastel está quente". Se estiver sendo seguido, você diz "o pastel esfriou". E se precisar sair do país na hora, você diz "faltou sal".
-     타데우: 이미 생각했어요. 모든 게 평온하면 "파스텔이 뜨거워"라고 해요. 미행당하면 "파스텔이 식었어"라고 하고요. 당장 나라를 떠나야 하면 "소금이 모자라"라고 해요.
+021. TADEU: Fica no cofre do escritório, em Brasília. Você leva só o notebook limpo, sem senha salva, sem rede conhecida, sem aquele "wi-fi da casa da Dona Neide" que o seu computador decorou. Eu tirei todas as redes salvas, e o navegador agora não lembra nenhuma senha.
+     타데우: 브라질리아 사무실 금고에 둬요. 비밀번호 저장 없고 아는 네트워크도 없는 깨끗한 노트북만 가져가요. 당신 컴퓨터가 외워 둔 "네이지 여사님 집 와이파이" 같은 것도 없어요. 저장된 네트워크는 전부 지웠고 브라우저는 이제 비밀번호를 하나도 기억 못 해요.
 
-022. KAIO: "Faltou sal" é meio dramático para um pastel, mas aceito. Eu gostei da regra de que cada frase tem que parecer conversa banal, assim quem escutar acha que eu estou pedindo comida e não pedindo socorro.
-     카이우: "소금이 모자라"는 파스텔치고 좀 극적이지만 받아들일게요. 각 문장이 평범한 대화처럼 들려야 한다는 규칙이 마음에 들어요, 듣는 사람이 구조 요청이 아니라 음식 주문이라고 생각할 테니까요.
+022. KAIO: Entendi: o que o Rafael não sabe, o aparelho dele também não sabe. Mas e a volta? Tudo que eu fizer lá vai deixar rastro no hotel e no táxi.
+     카이우: 알겠어요. 라파엘이 모르는 건 그의 기기도 몰라야 하는 거죠. 그런데 돌아올 때는요? 거기서 제가 하는 모든 일이 호텔과 택시에 흔적을 남길 텐데요.
 
-023. TADEU: Por fim, a regra mais chata: não use o wi-fi do hotel para nada que importe. Eu vou te dar um cartão de dados local, e você só liga o aparelho em lugar aberto, nunca no quarto, e nunca perto de câmera de segurança.
-     타데우: 마지막으로 가장 귀찮은 규칙입니다. 호텔 와이파이는 중요한 일에 절대 쓰지 마요. 현지 데이터 카드를 줄 테니 열린 장소에서만 기기를 켜고, 방 안이나 보안 카메라 근처에서는 켜지 마요.
+023. TADEU: Por isso a segunda metade da regra: limpar enquanto se usa. Pague pequenas coisas em dinheiro, peça o recibo em papel e queime ou rasgue em pedaços em lugares diferentes, apague a lista de redes ao sair do hotel e não deixe aparelho conectado no carregador do quarto. Cada gesto desses é um fio que você corta antes que alguém o puxe.
+     타데우: 그래서 규칙의 후반부가 있어요. 쓰는 동안 지우는 거예요. 작은 건 현금으로 내고, 종이 영수증은 받아서 서로 다른 곳에서 찢어 버리고, 호텔을 나설 때 네트워크 목록을 지우고, 객실 충전기에 기기를 연결해 두지 마요. 그런 동작마다 누군가 당기기 전에 당신이 잘라 놓는 실이에요.
 
 024. KAIO: Na moral, Tadeu, isso é mais regra do que eu tive no colégio. Mas eu respeito. Quando a gente trabalha com gente que mexe os pauzinhos escondida, o cuidado vale mais que a pressa.
-     카이우: 솔직히, 타데우, 학교 다닐 때보다 규칙이 많네요. 하지만 존중해요. 몰래 뒤에서 실을 당기는 사람들을 상대할 때는 조심이 서두름보다 값어치가 있으니까요.
+     카이우: 솔직히 타데우, 학교 다닐 때보다 규칙이 더 많네요. 그래도 존중해요. 뒤에서 몰래 힘을 쓰는 사람들과 일할 때는 서두름보다 조심이 더 값지니까요.
 
 025. SEU DOMINGOS: Boa tarde, senhor! Bem-vindo a Luanda. O senhor é brasileiro, não é? Dá para perceber logo pelo sorriso e por essa camisa que parece de praia, mesmo a gente estando longe do mar.
      도밍구스 씨: 안녕하세요, 손님! 루안다에 오신 걸 환영합니다. 브라질 분이시죠? 미소와 해변 셔츠 같은 옷으로 바로 알겠어요, 바다에서 먼데도요.
@@ -112,48 +112,48 @@
 028. KAIO: Então vou aproveitar. Seu Domingos, o senhor conhece a Kwanza Dados? Fica perto do bairro da Maianga, pelo que me disseram.
      카이우: 그럼 즐기죠. 도밍구스 씨, 콴자 다도스를 아세요? 들은 바로는 마이앙가 동네 근처라던데요.
 
-### 장면 3 — 루안다 호텔, 화요일 저녁 (카이우가 통신 규율을 실제로 연습한다)
-029. KAIO: Boa noite, Tadeu. O pastel está quente. Cheguei ao hotel, o quarto tem vista para um estacionamento e uma palmeira que parece cansada, mas está tudo calmo.
-     카이우: 안녕, 타데우. 파스텔이 뜨거워. 호텔에 도착했고 방은 주차장과 지친 듯한 야자수가 보이는데, 전부 평온해.
+### 장면 3 — 루안다 호텔, 화요일 저녁 (카이우가 도착 첫날의 디지털 흔적을 직접 지워 본다)
+029. KAIO: Boa noite, Tadeu. O pastel está quente. Cheguei ao hotel, o quarto tem vista para um estacionamento e uma palmeira que parece cansada, mas está tudo calmo. A janela de hoje é só essa ligação, certo?
+     카이우: 안녕, 타데우. 파스텔이 따뜻해요. 호텔에 도착했고 방에서는 주차장과 지친 듯한 야자수가 보이는데 다 조용해요. 오늘 연락 시간대는 이 통화 하나뿐이죠?
 
-030. TADEU: Anotado, está dentro da janela, e você disse a frase certinha. Só uma observação: você falou "boa noite" antes da senha, e isso é um hábito perigoso, porque o primeiro cumprimento deve ser sempre igual.
-     타데우: 기록했어요, 시간대 안이고 문구도 정확하네요. 한 가지만, 암호 앞에 "안녕"을 먼저 말했는데 위험한 습관이에요. 첫 인사는 항상 똑같아야 하거든요.
+030. TADEU: Certo, dentro do horário e com a frase certinha. "Pastel quente" é tudo tranquilo, "pastel esfriou" é seguido, "faltou sal" é sair do país. Agora me conta o que você fez no aparelho desde que pisou no hotel. Eu aposto que conectou no wi-fi do saguão.
+     타데우: 맞아요, 시간 안에 정확한 문장이에요. "파스텔이 따뜻하다"는 이상 없음, "식었다"는 미행당함, "소금이 부족하다"는 출국이에요. 이제 호텔에 발을 들인 뒤 기기로 뭘 했는지 말해 봐요. 로비 와이파이에 연결했을 게 분명한데요.
 
-031. KAIO: Entendi: cumprimento fixo, depois senha, depois mensagem curta. Eu sou o tipo que quer contar a viagem inteira, então vou treinar para falar menos que o Zé, o cobrador do ônibus que me cobrava o troco.
-     카이우: 이해했어요. 고정 인사, 암호, 짧은 메시지 순이죠. 저는 여행 전체를 들려주고 싶은 사람이라 버스 요금 징수원 제처럼 말수를 줄이는 연습을 해야겠네요.
+031. KAIO: Conectei só para olhar o mapa, tipo dois minutos. Mas depois eu lembrei da sua cartilha e apaguei a rede da lista, e fechei todos os aplicativos.
+     카이우: 지도를 보려고 딱 2분만 연결했어요. 그런데 나중에 당신 교본이 생각나서 목록에서 네트워크를 지우고 모든 앱을 닫았어요.
 
-032. TADEU: Perfeito. Quanto menos você fala, menos eles têm para analisar. Uma conversa de trinta segundos é muito mais difícil de ligar a uma pessoa do que uma conversa de dez minutos, e eu estou falando sério.
-     타데우: 완벽해요. 말을 적게 할수록 분석할 거리가 줄어요. 삼십 초 통화는 십 분 통화보다 특정인과 연결하기가 훨씬 어렵고, 진심으로 하는 말이에요.
+032. TADEU: Bom, mas fechar não é limpar. Entra nas configurações, apaga o histórico do navegador, os dados do mapa e a lista de lugares recentes. O mapa guarda o hotel, a rua do estacionamento e a hora em que você chegou, e isso é uma linha do tempo da sua viagem.
+     타데우: 좋아요, 하지만 닫는 것과 지우는 건 달라요. 설정에 들어가서 브라우저 기록, 지도 데이터, 최근 장소 목록을 지워요. 지도는 호텔, 주차장 거리, 도착 시간을 저장하는데, 그건 당신 여행의 타임라인이에요.
 
-033. KAIO: Você me convenceu. Agora o próximo passo: a reunião de amanhã na Kwanza Dados. Eu quero que você ouça a minha preparação, porque, se eu tropeçar numa palavra técnica, a Fátima vai perceber que eu não sou auditor.
-     카이우: 설득됐어요. 이제 다음 단계, 내일 콴자 다도스 회의예요. 제 준비를 들어 줘요, 전문 용어에서 걸려 넘어지면 파치마가 제가 감사관이 아니라는 걸 알아챌 테니까요.
+033. KAIO: Entendi. E quando eu tirar foto do data center, ou de alguma tela, como eu faço? A Fátima vai estranhar se eu ficar fotografando servidor igual a turista.
+     카이우: 알겠어요. 데이터센터나 화면을 사진으로 찍을 땐 어떻게 하죠? 서버를 관광객처럼 찍으면 파치마가 이상하게 볼 텐데요.
 
-034. TADEU: Manda ver. Mas só as palavras que importam: "registro de acesso", "controle de versão", "backup externo" e "autenticação em duas etapas". Com essas quatro, você já passa em qualquer reunião de empresa de tecnologia.
-     타데우: 해 봐요. 중요한 단어만요. "접속 기록", "버전 관리", "외부 백업", "이중 인증". 이 네 가지만 알면 어떤 IT 회사 회의든 통과해요.
+034. TADEU: Não tira foto. Anota à mão num caderno comum, em letra miúda, e rasga a folha antes de dormir. Se precisar de imagem, é uma foto sem localização, tirada com o aparelho do Rafael, e eu apago o arquivo original e o recorte assim que você me mandar.
+     타데우: 사진은 찍지 마요. 평범한 공책에 작은 글씨로 손으로 적고 자기 전에 그 장을 찢어요. 이미지가 꼭 필요하면 위치 정보 없이 라파엘의 기기로 찍고, 보내 주는 즉시 원본과 잘라 낸 파일을 지울게요.
 
-035. KAIO: Registro de acesso, controle de versão, backup externo, autenticação em duas etapas. Parece o nome de uma banda de rock bem triste, mas eu decorei.
-     카이우: 접속 기록, 버전 관리, 외부 백업, 이중 인증. 아주 슬픈 록 밴드 이름 같지만 외웠어요.
+035. KAIO: Beleza. Agora o próximo passo é a reunião de amanhã. Se eu tropeçar numa palavra técnica, a Fátima vai perceber que eu não sou auditor, e eu quero ensaiar com você.
+     카이우: 좋아요. 다음은 내일 회의예요. 기술 용어에서 걸리면 파치마가 제가 감사관이 아니라는 걸 알아챌 테니, 당신과 연습하고 싶어요.
 
-036. TADEU: E, quando ela te perguntar algo que você não sabe, você diz "isso eu preciso conferir com a minha equipe". É a frase mais honesta e mais útil que existe para quem está fingindo.
-     타데우: 그리고 모르는 걸 물으면 "그건 팀과 확인해야 합니다"라고 해요. 위장하는 사람에게 가장 정직하고 유용한 문장이에요.
+036. TADEU: Manda ver. Mas só as palavras que importam: "registro de acesso", "controle de versão", "backup externo" e "autenticação em duas etapas". Com essas quatro você passa em qualquer reunião de empresa de tecnologia. E quando ela te perguntar algo que você não sabe, diz "isso eu preciso conferir com a minha equipe".
+     타데우: 해 봐요. 하지만 중요한 단어만요. "접속 기록", "버전 관리", "외부 백업", "2단계 인증". 이 네 개면 어느 IT 회사 회의든 통과해요. 그리고 모르는 걸 물으면 "그건 제 팀에 확인해야 합니다"라고 해요.
 
-037. KAIO: Muito bom. E, para fechar, quem avisa a doutora que eu cheguei? Eu estou só no verde, e o azul está guardado na meia, como você mandou.
-     카이우: 아주 좋아요. 마지막으로, 도착했다는 건 누가 박사님께 알리죠? 저는 초록만 쓰고 있고 파란 건 말씀대로 양말 속에 있어요.
+037. KAIO: Registro de acesso, controle de versão, backup externo, autenticação em duas etapas. Parece o nome de uma banda de rock bem triste, mas eu decorei. E o caderno vai para o lixo do hotel?
+     카이우: 접속 기록, 버전 관리, 외부 백업, 2단계 인증. 아주 슬픈 록 밴드 이름 같지만 외웠어요. 그리고 공책은 호텔 쓰레기통에 버려요?
 
-038. TADEU: Eu aviso por canal próprio, e você, às oito e cinco amanhã, liga para ela com a frase combinada. Se ela atender e disser "o café está pronto", é sinal de que ela recebeu o nosso relatório.
-     타데우: 제가 별도 경로로 알릴게요. 당신은 내일 여덟 시 오 분에 약속한 문구로 박사님께 전화해요. 박사님이 "커피 준비됐어"라고 하면 우리 보고서를 받았다는 신호예요.
+038. TADEU: Nunca no lixo do quarto. Rasga em pedaços e joga em dois lugares diferentes da cidade, de preferência numa lixeira de rua. Quem limpa o quarto lê tudo, e o lixo é a primeira fonte de qualquer investigador.
+     타데우: 객실 쓰레기통에는 절대 안 돼요. 조각내서 도시의 서로 다른 두 곳, 가급적 길거리 쓰레기통에 버려요. 객실을 치우는 사람이 다 읽을 수 있고, 쓰레기는 수사관의 첫 번째 자료거든요.
 
-039. KAIO: "O café está pronto", gostei. Mineiro tem cara de quem fala de café mesmo. Agora vou dormir, que o Rafael Nogueira precisa parecer descansado e chato.
-     카이우: "커피 준비됐어", 마음에 드네요. 미나스 사람이 커피 얘기를 하면 정말 어울려요. 이제 잘게요, 하파엘 노게이라는 쉰 듯하고 지루해 보여야 하니까요.
+039. KAIO: Boa. Agora vou dormir, que o Rafael Nogueira precisa parecer descansado e chato.
+     카이우: 좋아요. 이제 잘게요, 라파엘 노게이라는 쉰 얼굴로 지루해 보여야 하니까요.
 
 040. TADEU: Descansa, mermão. E eu fico aqui acompanhando os robôs, que não dormem nunca. Eles me dão inveja, de verdade.
      타데우: 쉬어요, 친구. 저는 여기서 절대 안 자는 로봇들을 지켜볼게요. 진심으로 부러워요.
 
 041. KAIO: Se um dia você ficar igual a eles, eu te levo para tomar uma água de coco na praia do Arpoador, tá combinado? Boa noite, Tadeu.
-     카이우: 언젠가 당신이 그들처럼 되면 아르포아도르 해변에 코코넛 워터 마시러 데려갈게요, 약속이죠? 잘 자요, 타데우.
+     카이우: 언젠가 당신이 그들과 같아지면 아르포아도 해변에 코코넛 워터를 마시러 데려갈게요. 약속이죠? 잘 자요, 타데우.
 
 042. TADEU: Combinado. Boa noite, e que o pastel continue quente.
-     타데우: 약속이에요. 잘 자요, 파스텔이 계속 뜨겁길.
+     타데우: 약속해요. 잘 자요, 그리고 파스텔이 계속 따뜻하기를.
 
 ### 장면 4 — 콴자 다도스 데이터센터, 수요일 오전 (카이우가 하파엘로서 파치마를 만난다)
 043. FÁTIMA: Bom dia, senhor Nogueira. Eu sou a Fátima Kambunda, técnica responsável pelo ambiente do seu cliente. Já preparei a sala de reunião e o café, que aqui em Angola é forte e sem pressa.

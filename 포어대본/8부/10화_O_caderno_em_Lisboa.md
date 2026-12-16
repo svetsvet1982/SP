@@ -3,10 +3,12 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 리스본(바이샤 호텔, 알파마 골목, 카페, 이녜스의 사무실), 브라질리아(화상·전화 연결), 리우(전화) · 시점/날짜: 8부 2막 후반, 가을 목요일 오전~밤
 > - 등장인물: KAIO MENDONÇA(카이우), HELENA DUARTE(엘레나), TADEU BARROS(타데우), DRA. INÊS MARQUES(이녜스, 리스본 변호사, 48세), AMÉLIA NHANTUMBO(아멜리아, 마푸투 기자, 37세), DONA NEIDE(네이지 부인), JOAQUIM MBALA(음발라, 루안다 회계사, 55세, 문자로만)
-> - 난이도: B1 · 첩보 기술: 감시탐지 경로(SDR) — 일상적인 산책처럼 보이는 경로에 '확인 지점'을 심어 미행을 가려내는 기법 · 일상 대화 장면: 장면 6, 축구 중계 논쟁(어머니와 전화)
+> - 난이도: B1 · 첩보 기술: 증거 보관 기록(cadeia de custódia) — 원본 보존·해시, 봉인 봉투와 번호, 인수인계 기록지로 증거의 이동 이력을 끊김 없이 남기는 기법 · 일상 대화 장면: 장면 6, 축구 중계 논쟁(어머니와 전화)
 > - 말투·방언 포인트: 이녜스는 포르투갈 사람(약한 PT-PT 색: "pois", "fixe", "miúdo", 높임은 "o senhor/o Kaio"), 아멜리아는 모잠비크 억양을 약하게(차분하고 정확한 문장), 엘레나는 미나스("uai", "trem"), 타데우는 페르남부쿠("oxente", "visse?"), 카이우는 리우("caraca", "pô", "tá ligado"). 대사는 기본 PT-BR.
 
 ## 핵심 표현
+- **cadeia de custódia** — 증거 보관 기록(증거가 누구 손을 거쳤는지 이어 적은 이력)
+- **posse contínua** — 연속 점유(증거가 소지자 몸에서 떨어지지 않았음)
 - **fazer a ronda** — 한 바퀴 돌며 확인하다, 순찰하듯 돌다
 - **dar o braço a torcer** — 자기 주장을 꺾고 인정하다
 - **pôr as cartas na mesa** — 사실을 솔직히 다 털어놓다
@@ -49,14 +51,14 @@
 008. KAIO: Carlos Matos, entendido. Tenho cartão de visita, e-mail com histórico de seis meses e até uma história sobre exportação de café que o Tadeu me obrigou a decorar.
      카이우: 카를루스 마투스, 알겠습니다. 명함도 있고, 6개월 치 이력이 있는 이메일도 있고, 타데우가 억지로 외우게 한 커피 수출 이야기까지 준비했어요.
 
-009. HELENA: Ótimo. Agora presta atenção, que eu vou falar uma vez só. Lisboa é uma cidade pequena, e a rede tem gente aqui que conhece o rosto do Mbala e, quem sabe, o seu. Hoje você faz a ronda inteira antes de chegar perto da advogada.
-     엘레나: 좋아요. 이제 집중해요, 한 번만 말할 거예요. 리스본은 작은 도시고, 조직에는 음발라의 얼굴, 어쩌면 당신 얼굴을 아는 사람이 있어요. 오늘은 변호사 근처에 가기 전에 경로를 전부 돌아보세요.
+009. HELENA: Ótimo. Agora presta atenção, que eu vou falar uma vez só. Lisboa é uma cidade pequena, e a rede tem gente aqui que conhece o rosto do Mbala e, quem sabe, o seu. Hoje você faz a ronda inteira do material antes de chegar perto da advogada, com tudo registrado.
+     엘레나: 좋아요. 이제 집중해요, 한 번만 말할 거예요. 리스본은 작은 도시고, 조직에는 음발라의 얼굴, 어쩌면 당신 얼굴을 아는 사람이 있어요. 오늘은 변호사 근처에 가기 전에 자료 전체를 기록과 함께 한 바퀴 점검하세요.
 
-010. KAIO: Entendido, a ronda inteira. O Tadeu já me mandou o desenho do percurso, mas ainda não me explicou por que ele escolheu justamente essas ruas.
-     카이우: 알겠습니다, 전체 경로를요. 타데우가 코스 그림은 보냈는데, 왜 하필 그 길들을 골랐는지는 아직 설명을 안 했어요.
+010. KAIO: Entendido, a ronda inteira. O Tadeu já me mandou o desenho do percurso, mas ainda não me explicou por que ele quer tanta burocracia em volta de uns papéis.
+     카이우: 알겠습니다, 전체 점검요. 타데우가 코스는 보냈는데, 왜 종이 몇 장에 이렇게 서류 절차를 붙이려는지는 아직 설명을 안 했어요.
 
-011. HELENA: Porque ele é pernambucano e acha que sabe tudo de ladeira. Ele mesmo vai te explicar. Eu só quero dizer uma coisa: se alguém repetir três vezes no seu caminho, você cancela o encontro, mesmo que a doutora esteja esperando.
-     엘레나: 그 사람은 페르남부쿠 출신이라 언덕은 다 안다고 생각하니까요. 설명은 본인이 할 거예요. 저는 하나만 말할게요. 누가 경로에서 세 번 반복해 나타나면, 변호사가 기다리고 있어도 약속을 취소해요.
+011. HELENA: Porque ele é pernambucano e acha que sabe tudo de procedimento. Ele mesmo vai te explicar. Eu só quero dizer uma coisa: se alguém chegar perto do material, você entrega as cópias e cancela o encontro, mesmo que a doutora esteja esperando.
+     엘레나: 그 사람은 페르남부쿠 출신이라 절차는 다 안다고 생각하니까요. 설명은 본인이 할 거예요. 저는 하나만 말할게요. 누가 자료에 가까이 오면 사본을 넘기고, 변호사가 기다리고 있어도 약속을 취소해요.
 
 012. KAIO: Cancelo sem pensar duas vezes, pode deixar. Mas, chefe, uma coisa me incomoda desde ontem. O Mbala parou de responder no fim da noite, e ele nunca fica mais de duas horas sem dar sinal.
      카이우: 두 번 생각하지 않고 취소하겠습니다. 그런데 팀장님, 어제부터 마음에 걸리는 게 있어요. 음발라가 밤늦게부터 답이 없고, 그 사람은 두 시간 넘게 신호를 안 준 적이 없어요.
@@ -70,119 +72,119 @@
 015. HELENA: E, Kaio, coma alguma coisa antes de sair. Eu sei que o seu pai... quer dizer, que a sua mãe ia me cobrar isso. Boa sorte.
      엘레나: 그리고 카이우, 나가기 전에 뭐라도 먹어요. 아버님이... 아니, 어머님이 저한테 그걸 따질 테니까. 행운을 빌어요.
 
-### 장면 2 — 호텔 객실, 잠시 후 (타데우가 경로의 원리를 설명한다)
-016. TADEU: Oxente, bom dia, meu irmão! Já viu o desenho que eu mandei? Fiz o percurso em quarenta minutos, com seis pontos de verificação. Parece passeio de turista, mas cada esquina é uma pergunta pra quem tá atrás de você.
-     타데우: 아이고, 좋은 아침이야, 형! 내가 보낸 그림 봤어? 40분 코스에 확인 지점이 여섯 개야. 관광객 산책처럼 보이지만 모퉁이마다 뒤에서 따라오는 사람한테 던지는 질문이지.
+### 장면 2 — 호텔 객실, 잠시 후 (타데우가 증거 보관 기록, 곧 사본의 이동 이력을 남기는 원칙을 설명한다)
+016. TADEU: Oxente, bom dia, meu irmão! Já separei as quarenta páginas do Mbala. Antes de qualquer análise, a gente precisa de uma coisa chata e essencial: a cadeia de custódia. Cada página que sai desta mesa tem que ter um histórico.
+     타데우: 이런, 좋은 아침이야, 형제! 음발라가 보낸 마흔 장은 정리해 놨어. 분석에 앞서 지루하지만 꼭 필요한 게 있어. 증거 보관 기록, 즉 보관 연속성이야. 이 책상을 떠나는 모든 장에는 이력이 있어야 해.
 
-017. KAIO: Vi o desenho, mas me explica a lógica. Se eu entendo por que cada ponto existe, eu reajo melhor quando algo sair do script.
-     카이우: 그림은 봤는데 논리를 설명해 줘. 각 지점이 왜 있는지 알면 대본에서 벗어났을 때 더 잘 대응할 수 있어.
+017. KAIO: Cadeia de custódia, tipo série de tribunal. Me explica a lógica, que se eu entendo por que cada passo existe, eu reajo melhor quando algo sair do script.
+     카이우: 증거 보관 기록이라, 법정 드라마 같네. 논리를 설명해 줘. 각 단계가 왜 있는지 알면 대본에서 벗어날 때 더 잘 대응해.
 
-018. TADEU: Certíssimo. Regra número um: quem te segue precisa de duas coisas, tempo e visão. A gente tira uma ou outra. O primeiro ponto é a escadaria de Santa Justa, que força qualquer um a parar e olhar pro mesmo lado que você.
-     타데우: 맞아. 첫째 규칙, 널 따라오는 사람은 시간과 시야가 필요해. 우린 둘 중 하나를 빼앗는 거지. 첫 지점은 산타주스타의 계단인데, 누구든 멈춰서 너와 같은 방향을 보게 만들어.
+018. TADEU: Regra um: o arquivo original nunca se toca. Eu guardei as fotos que o Mbala mandou e calculei a impressão digital de cada uma, o hash, que é um código que muda se mudar um pixel. Você só trabalha com cópias.
+     타데우: 첫째, 원본 파일은 절대 건드리지 않아. 음발라가 보낸 사진을 보관하고 각각의 지문, 즉 해시를 계산했어. 픽셀 하나만 바뀌어도 변하는 코드야. 너는 사본으로만 일해.
 
-019. KAIO: Tipo um filtro. Quem sobe atrás de mim sem ter motivo pra subir já aparece pra mim, né?
-     카이우: 필터 같은 거네. 올라갈 이유가 없는데 내 뒤로 올라오는 사람은 바로 눈에 띄는 거지?
+019. KAIO: Então se alguém disser depois que a gente adulterou, a gente mostra o hash e prova que o original é o mesmo.
+     카이우: 그럼 나중에 누가 우리가 조작했다고 하면 해시를 보여 주고 원본이 같다는 걸 증명할 수 있네.
 
-020. TADEU: Isso! Segundo ponto, a loja de conservas com vitrine espelhada. Você para na vitrine, finge que tá escolhendo lata de sardinha e olha o reflexo da rua inteira. Dá pra ver quem parou quando você parou.
-     타데우: 맞아! 둘째 지점, 거울 유리 진열창이 있는 통조림 가게야. 진열창 앞에 서서 정어리 통조림 고르는 척하며 거리 전체의 반사를 보는 거야. 네가 멈췄을 때 같이 멈춘 사람이 보이지.
+020. TADEU: Isso! Regra dois: embalagem. As páginas impressas vão num envelope lacrado com um número, e você assina atravessando a aba. Se alguém abrir, a assinatura quebra.
+     타데우: 그렇지! 둘째는 포장이야. 인쇄한 장들은 번호 붙은 봉인 봉투에 넣고, 접는 부분을 가로질러 서명해. 누가 열면 서명이 끊어지니까.
 
-021. KAIO: E o terceiro? Vi que tem uma volta estranha na planta, parece um laço pequeno em volta de um quarteirão.
-     카이우: 셋째는? 지도에 이상한 우회가 보이던데, 한 블록을 도는 작은 고리처럼 생겼어.
+021. KAIO: E o número do envelope serve pra quê? Parece coisa de supermercado.
+     카이우: 봉투 번호는 뭐에 쓰는 거야? 슈퍼마켓 같은데.
 
-022. TADEU: É o laço mesmo. Uma volta completa em torno do quarteirão, devagar, como quem tá perdido. Quem não for do ramo vai passar reto ou vai ficar mais perceptível do que você imagina. Mas escuta, visse? Um laço só não prova nada. A prova vem da repetição.
-     타데우: 맞아, 고리야. 길 잃은 사람처럼 블록 하나를 천천히 한 바퀴 도는 거지. 이 바닥 사람이 아니면 그냥 지나가거나 네 생각보다 훨씬 티가 나. 근데 들어 봐, 알겠지? 고리 하나로는 아무것도 증명 못 해. 증거는 반복에서 나와.
+022. TADEU: É o que liga o envelope ao registro. Regra três: a folha de registro, com data, hora, quem entregou, quem recebeu, o estado do lacre e o motivo. Cada vez que o envelope muda de mãos, uma linha nova.
+     타데우: 봉투와 기록을 잇는 거야. 셋째는 기록지야. 날짜, 시간, 넘긴 사람, 받은 사람, 봉인 상태, 사유를 적어. 봉투 주인이 바뀔 때마다 한 줄씩 새로 써.
 
-023. KAIO: Quer dizer, uma vez é coincidência, duas vezes é pergunta e três vezes é resposta. Foi o que a Helena me falou agora há pouco.
-     카이우: 그러니까 한 번은 우연, 두 번은 질문, 세 번은 대답이라는 거지. 방금 엘레나 팀장님도 그렇게 말씀하셨어.
+023. KAIO: E se faltar uma linha?
+     카이우: 한 줄이 빠지면?
 
-024. TADEU: A chefa tá certíssima. Quarto ponto: o bonde amarelo, a linha antiga. Você sobe, desce duas paradas depois e volta a pé. Quem entra no bonde só porque você entrou também fica marcado.
-     타데우: 팀장님 말이 딱 맞아. 넷째 지점은 노란 전차, 오래된 노선이야. 타서 두 정거장 뒤에 내려 걸어서 돌아와. 네가 탔다는 이유만으로 탄 사람도 표시가 되는 거지.
+024. TADEU: Lacuna no registro é a porta por onde a defesa entra e derruba tudo. Regra quatro: nada de marcar a prova. Nada de grifar, nada de clipe, nada de post-it. Se precisar anotar, anota numa cópia.
+     타데우: 기록의 빈칸은 변호인이 들어와서 전부 무너뜨릴 문이야. 넷째, 증거에 표시하지 마. 밑줄도, 클립도, 포스트잇도 안 돼. 메모가 필요하면 사본에 해.
 
-025. KAIO: Esse é o que eu mais gosto. Ele obriga o outro a decidir rápido, e decisão rápida quase sempre vira erro.
-     카이우: 그게 제일 마음에 들어. 상대가 빠르게 결정하게 만드는데, 빠른 결정은 거의 항상 실수가 되니까.
+025. KAIO: Essa é a que eu mais ia errar, porque eu gosto de sublinhar tudo com caneta.
+     카이우: 그건 내가 제일 틀릴 것 같아. 난 뭐든 펜으로 밑줄 긋는 걸 좋아하거든.
 
-026. TADEU: Quinto ponto, a livraria usada em Alfama. Você entra, fica dez minutos olhando livro e sai pela porta dos fundos, que dá pra outra rua. Eu já olhei no mapa e nas fotos do satélite, mas confere com os olhos.
-     타데우: 다섯째 지점, 알파마의 헌책방이야. 들어가서 10분 동안 책을 구경하고 뒷문으로 나가는 거야, 다른 거리로 이어져. 지도와 위성사진으로 봤지만 눈으로도 확인해.
+026. TADEU: Regra cinco, a mais simples: o mínimo de mãos. Quanto menos gente tocar, menos linhas no registro. Por isso você leva o envelope até a doutora Inês, e ela assina o recebimento na sua frente.
+     타데우: 다섯째는 가장 단순해. 손을 최소로. 만지는 사람이 적을수록 기록 줄도 적어. 그러니 네가 봉투를 이네스 박사에게 직접 가져가고 그녀가 네 앞에서 수령 서명을 하게 해.
 
-027. KAIO: E o sexto?
-     카이우: 그리고 여섯째는?
+027. KAIO: E se ela se recusar a assinar? Advogada deve ter alergia a papel assinado.
+     카이우: 서명을 거부하면? 변호사는 서명한 종이 알레르기가 있을 것 같은데.
 
-028. TADEU: O sexto é o mais simples e o mais importante: um banco de praça com vista pro caminho por onde você veio. Você senta, abre o jornal e espera. Se alguém aparecer ali que você já viu antes, tá resolvido. Se ninguém aparecer, você tá limpo pra ir ao encontro.
-     타데우: 여섯째는 제일 단순하고 제일 중요해. 네가 온 길이 내려다보이는 광장 벤치야. 앉아서 신문을 펴고 기다려. 이전에 본 사람이 거기 나타나면 끝난 거고, 아무도 안 나타나면 약속에 가도 깨끗한 거야.
+028. TADEU: Aí a gente anota "recusou assinar", com hora e testemunha, que também é registro. Registro honesto vale mais do que registro bonito.
+     타데우: 그럼 "서명 거부"라고 시간과 증인과 함께 적어. 그것도 기록이야. 정직한 기록이 예쁜 기록보다 값져.
 
-029. KAIO: Tá limpo ou tá apenas bem treinado. Eu sei a diferença, e é isso que me preocupa. Mas vamos nessa. Fica comigo no fone o tempo todo?
-     카이우: 깨끗한 건지 잘 훈련된 건지는 구분 못 하잖아. 나도 그 차이를 아는데 그게 걱정이야. 하지만 가 보자. 내내 이어폰으로 같이 있어 줄 거지?
+029. KAIO: Tá. Fica comigo no fone o tempo todo?
+     카이우: 알았어. 내내 이어폰으로 같이 있어 줄 거지?
 
 030. TADEU: Fico, mas só falo se precisar. Conversa demais atrapalha a sua cabeça. Se eu disser "tá chovendo em Recife", você muda de calçada sem perguntar nada.
-     타데우: 같이 있을 건데, 필요할 때만 말할게. 말이 많으면 네 머리가 방해받아. 내가 "헤시피에 비 온다"고 하면 아무것도 묻지 말고 반대편 인도로 건너가.
+     타데우: 있을게. 하지만 필요할 때만 말할 거야. 말이 많으면 머리가 흐려져. 내가 "헤시피에 비 온다"고 하면 아무것도 묻지 말고 길 건너편으로 옮겨.
 
-### 장면 3 — 리스본 구시가, 오전 (카이우가 경로를 돌며 이어폰으로 타데우와 교신한다)
-031. KAIO: Estou na escadaria de Santa Justa, primeiro ponto. Subi devagar, parei no meio, olhei pra baixo como quem admira a vista. Tem um casal de turistas com mapa e um homem de jaqueta cinza amarrando o cadarço.
-     카이우: 산타주스타 계단, 첫 지점에 있어. 천천히 올라와서 중간에 멈추고 경치 보는 척 아래를 봤어. 지도를 든 관광객 부부와, 회색 점퍼로 신발끈을 매는 남자가 있어.
+### 장면 3 — 리스본 구시가, 오전 (카이우가 봉인한 인쇄본을 들고 알파마로 이동하며 기록을 남긴다)
+031. KAIO: Estou na papelaria da Rua Augusta, a que o Tadeu marcou. Imprimi as quarenta páginas a partir do arquivo que ele mandou, e o rapaz do balcão nem olhou pro conteúdo, só perguntou se eu queria frente e verso.
+     카이우: 타데우가 정한 아우구스타 거리 문구점이야. 그가 보낸 파일로 마흔 장을 인쇄했는데 카운터 청년은 내용은 쳐다보지도 않고 양면으로 할지만 물었어.
 
-032. TADEU: Anota o homem da jaqueta cinza, mas sem fazer força. Nesse horário tem muito trabalhador de manga curta e jaqueta. Segue pra loja de conservas.
-     타데우: 회색 점퍼 남자는 메모해 두되 무리하진 마. 이 시간엔 점퍼 입은 근로자가 많아. 통조림 가게로 이동해.
+032. TADEU: Ótimo. Antes de sair, conta as folhas em voz baixa e escreve o total na primeira linha do registro. Quarenta, não quarenta e uma.
+     타데우: 좋아. 나가기 전에 낮게 소리 내어 장수를 세고 기록지 첫 줄에 합계를 적어. 마흔 장이지 마흔한 장이 아니야.
 
-033. KAIO: Cheguei na vitrine. Que latas lindas, Tadeu. Parece joia. Se a Dona Neide me visse olhando sardinha desse jeito ela ia dizer que eu tô com saudade da feira de Madureira.
-     카이우: 진열창에 도착했어. 통조림이 참 예쁘네, 타데우. 보석 같아. 우리 어머니가 내가 정어리를 이렇게 보는 걸 보면 마두레이라 시장이 그립냐고 하실 거야.
+033. KAIO: Quarenta, conferido duas vezes. Coloquei no envelope, fechei, e assinei atravessando a aba, com o número sete, zero, quatro, dois no canto. Parece que estou despachando carta pro Papai Noel.
+     카이우: 마흔 장, 두 번 확인했어. 봉투에 넣고 닫고 접는 부분을 가로질러 서명했고 구석에 번호 7042를 적었어. 산타클로스에게 편지 부치는 기분이야.
 
-034. TADEU: Foco, mermão. O reflexo, o que mostra o reflexo? Eu tô sem câmera, só tenho a sua descrição.
-     타데우: 집중해, 친구. 반사에 뭐가 보여? 난 카메라가 없어서 네 설명밖에 없다고.
+034. TADEU: Foco, mermão. Anota no registro data, hora, lacre íntegro e a papelaria como local de embalagem. Fotografa o envelope dos dois lados, com a data do celular aparecendo.
+     타데우: 집중해, 친구. 기록에 날짜, 시간, 봉인 온전함, 포장 장소로 문구점을 적어. 봉투 양면을 사진 찍되 휴대폰 날짜가 보이게.
 
-035. KAIO: No reflexo, vejo a rua inteira. Uma senhora com sacola de pão, dois estudantes brigando por causa de um celular, e o homem da jaqueta cinza, que agora está do outro lado da rua, parado, olhando uma montra de sapatos.
-     카이우: 반사에 거리 전체가 보여. 빵 봉지를 든 아주머니, 휴대폰 때문에 다투는 학생 둘, 그리고 회색 점퍼 남자가 이제 길 건너에 서서 구두 진열창을 보고 있어.
+035. KAIO: Fotografei os dois lados. Saí da papelaria agora, e tem um homem de jaqueta cinza amarrando o cadarço do outro lado da rua. Nunca vi tanta gente amarrando sapato nesta cidade.
+     카이우: 양면 찍었어. 문구점에서 나왔는데 길 건너에서 회색 점퍼 남자가 신발 끈을 묶고 있어. 이 도시에서 이렇게 신발 끈 묶는 사람이 많은 건 처음 봐.
 
-036. TADEU: Dois. Esse é o segundo avistamento, mas ainda pode ser coincidência de quem mora ali. Faz o laço no quarteirão agora, devagar, e me conta se ele repete.
-     타데우: 둘이네. 두 번째로 본 건데, 그래도 거기 사는 사람의 우연일 수 있어. 이제 블록 고리를 천천히 돌고 그 사람이 또 나오는지 말해 줘.
+036. TADEU: Anota o homem da jaqueta cinza, sem fazer força. Mas agora o seu trabalho é o envelope: se alguém tentar tomar, a prova perde a cadeia. Segura junto ao corpo, nunca em bolsa aberta.
+     타데우: 회색 점퍼 남자는 무리하지 말고 적어 둬. 하지만 지금 네 일은 봉투야. 누가 빼앗으면 증거는 연속성을 잃어. 몸에 붙여서 들고 열린 가방엔 넣지 마.
 
-037. KAIO: Fazendo o laço. Passei pela padaria, pela farmácia, pela porta de um prédio com portão verde. Voltei à esquina. O homem de jaqueta cinza não está mais lá. Em compensação, apareceu uma mulher de casaco vermelho que eu também vi na saída do metrô ontem.
-     카이우: 고리를 도는 중이야. 빵집, 약국, 초록 대문 건물을 지났어. 모퉁이로 돌아왔어. 회색 점퍼 남자는 이제 없어. 대신 어제 지하철 출구에서도 본 빨간 코트 여자가 나타났어.
+037. KAIO: Debaixo do casaco, preso ao cinto. Estou subindo em direção a Alfama. No reflexo de uma vitrine de conservas vejo uma senhora com sacola de pão, dois estudantes e o jaqueta cinza do outro lado, olhando uma montra de sapatos.
+     카이우: 외투 안쪽 벨트에 고정했어. 알파마 쪽으로 올라가는 중이야. 통조림 가게 진열창 반사로 빵 봉지 든 아주머니, 학생 둘, 그리고 건너편에서 신발 진열대를 보는 회색 점퍼가 보여.
 
-038. TADEU: Eita. Agora pode ser que sejam duas pessoas se revezando, o que é comum em equipe de vigilância, ou pode ser azar nosso. Vai pro bonde amarelo e deixa ela decidir se sobe ou não.
-     타데우: 에이타. 이제 감시팀에서 흔한 교대 두 사람일 수도 있고, 그냥 우리 운이 나쁜 걸 수도 있어. 노란 전차로 가서 그 여자가 탈지 말지 결정하게 둬.
+038. TADEU: Segundo avistamento do jaqueta cinza, mas ainda pode ser coincidência de quem mora ali. Segue, e me avisa de qualquer um que fique perto do envelope.
+     타데우: 회색 점퍼를 두 번째로 본 거지만 아직은 그 동네 사람의 우연일 수 있어. 계속 가고 봉투 근처에 가까이 오는 사람이 있으면 알려 줘.
 
-039. KAIO: Cheguei na parada. O bonde vem vindo, cheio de gente. Vou subir pela porta de trás e fico no fundo.
-     카이우: 정류장에 도착했어. 전차가 오고 있는데 사람이 가득해. 뒷문으로 타서 맨 뒤에 있을게.
+039. KAIO: Cheguei ao ponto do bonde amarelo. Subiu uma mulher de casaco vermelho, de costas, com o celular na orelha. Eu acho que já tinha visto ela perto da papelaria.
+     카이우: 노란 전차 정류장에 도착했어. 빨간 코트를 입은 여자가 등을 보이고 휴대폰을 귀에 대고 탔어. 문구점 근처에서 본 것 같아.
 
-040. TADEU: Perfeito. Fica de olho na porta da frente também. Quem sobe pela porta da frente num bonde lotado, só pra entrar, tem um motivo, e geralmente não é pagar passagem.
-     타데우: 완벽해. 앞문도 계속 봐. 만원 전차에서 굳이 앞문으로 타는 사람은 이유가 있고, 보통 그건 요금을 내려는 게 아니거든.
+040. TADEU: Anota a hora e a parada. Dois rostos diferentes na mesma manhã já passam de coincidência, mas teu trabalho continua sendo o envelope. Se tentarem uma abordagem, você não resiste: entrega, porque o original está seguro no meu servidor, com hash.
+     타데우: 시간과 정류장을 적어. 같은 아침에 서로 다른 얼굴 둘이면 우연을 넘어서지만 네 일은 여전히 봉투야. 접근해 오면 저항하지 말고 넘겨. 원본은 해시와 함께 내 서버에 안전하니까.
 
-041. KAIO: Subiram seis pessoas na minha parada. Uma delas é a mulher do casaco vermelho. Ela ficou na frente, de costas pra mim, com a mão no corrimão e o celular na orelha.
-     카이우: 내 정류장에서 여섯 명이 탔어. 그중 하나가 빨간 코트 여자야. 앞쪽에서 나한테 등을 돌리고, 한 손은 손잡이, 다른 손엔 전화를 귀에 대고 있어.
+041. KAIO: Entendido: a cópia é descartável, a cadeia não. Desci duas paradas depois e voltei a pé. A mulher não desceu, mas virou a cabeça pro lado em que eu estava, e eu fingi que ajeitava o sapato.
+     카이우: 알겠어. 사본은 버려도 되지만 기록의 연속성은 아니야. 두 정거장 뒤에 내려 걸어서 돌아왔어. 여자는 내리지 않았지만 내가 있는 쪽으로 고개를 돌렸고 난 신발을 고치는 척했어.
 
-042. TADEU: Três avistamentos de uma mulher em menos de vinte e quatro horas, em cidades que não são pequenas assim. Isso já passa de coincidência. Mas eu quero ver a livraria antes de bater o martelo.
-     타데우: 24시간도 안 돼 한 여자를 세 번 봤어, 그렇게 작은 도시도 아닌데. 이건 이미 우연이 아니야. 하지만 결론 내리기 전에 헌책방을 보고 싶어.
+042. TADEU: Boa. Ela sabia de você, mas não quis arriscar. Agora a livraria usada: fica dez minutos folheando e sai pelos fundos. E lembra, o registro precisa dizer quanto tempo o envelope ficou fora do seu corpo.
+     타데우: 좋아. 그녀는 널 알았지만 위험을 감수하진 않았어. 이제 헌책방이야. 십 분쯤 책을 넘기다 뒷문으로 나와. 그리고 봉투가 몸에서 떨어져 있던 시간도 기록에 있어야 해.
 
-043. KAIO: Desci duas paradas depois, voltei a pé. A mulher não desceu comigo, ficou no bonde, mas virou a cabeça pro lado em que eu estava. Eu fingi que ajeitava o sapato.
-     카이우: 두 정거장 뒤에 내려 걸어서 돌아왔어. 여자는 나와 같이 안 내리고 전차에 남았지만 내가 있는 쪽으로 고개를 돌렸어. 나는 신발을 고쳐 신는 척했고.
+043. KAIO: Nunca saiu. Registrei: "em posse contínua do portador, das dez e dois às dez e cinquenta e oito". Acho que virei contabilista.
+     카이우: 한 번도 안 떨어졌어. "소지자의 연속 점유, 10시 2분부터 10시 58분까지"라고 적었어. 내가 회계사가 됐나 봐.
 
-044. TADEU: Boa. Isso mostra que ela sabia de você, mas não quis arriscar descer. Quem sabe é a vigilância mais cuidadosa, quem sabe é só gente curiosa. Livraria, rápido, antes que o ponto de encontro dela chegue.
-     타데우: 잘했어. 그건 그 여자가 널 알았지만 내려서 위험을 감수하진 않았다는 뜻이야. 아주 신중한 감시일 수도, 그냥 호기심 많은 사람일 수도 있지. 서점으로 빨리, 그 여자의 합류 지점이 오기 전에.
+044. TADEU: Bom sinal. "Posse contínua do portador" é a frase que um juiz quer ler. Entrou na livraria?
+     타데우: 좋은 신호야. "소지자의 연속 점유"는 판사가 읽고 싶어 하는 문장이거든. 헌책방엔 들어갔어?
 
-045. KAIO: Entrei na livraria. Cheiro de papel velho, um senhor de óculos fundo de garrafa no balcão. Vou ficar uns dez minutos folheando e depois sigo pelos fundos.
-     카이우: 서점에 들어왔어. 오래된 종이 냄새가 나고, 병 밑바닥 안경을 낀 노인이 카운터에 있어. 10분 정도 책을 넘겨 보다가 뒤쪽으로 나갈게.
+045. KAIO: Entrei. Cheiro de papel velho, um senhor de óculos fundo de garrafa no balcão que nem levantou a cabeça. Cheiro de papel velho faz bem pros nervos. Vou ficar uns dez minutos e sair pelos fundos.
+     카이우: 들어왔어. 오래된 종이 냄새에 두꺼운 안경을 쓴 노인이 카운터에서 고개도 안 들었어. 낡은 종이 냄새는 신경에 좋아. 십 분쯤 있다가 뒷문으로 나갈게.
 
-046. TADEU: Fecha o círculo. Lembra que o plano é sair pela porta dos fundos e chegar no banco da praça em quatro minutos. Se alguém chegar lá antes de você, é porque sabia pra onde você ia.
-     타데우: 원을 닫아. 계획은 뒷문으로 나가 4분 안에 광장 벤치에 도착하는 거야. 너보다 먼저 거기 누가 와 있으면 네가 어디로 갈지 알고 있었다는 뜻이지.
+046. TADEU: Fecha o círculo. Depois da porta dos fundos, o banco da praça é a quatro minutos.
+     타데우: 마무리해. 뒷문에서 광장 벤치까지는 사 분 거리야.
 
-### 장면 4 — 알파마의 광장과 카페, 정오 전 (경로를 마친 카이우가 이녜스를 만난다)
-047. KAIO: Cheguei ao banco da praça pelo caminho dos fundos. Abri o jornal. A vista dá pro quiosque, pra fonte e pra rua por onde eu vim. Estou esperando.
-     카이우: 뒷길로 광장 벤치에 왔어. 신문을 폈고, 시야에 가판대와 분수와 내가 온 길이 보여. 기다리는 중이야.
+### 장면 4 — 알파마의 광장과 카페, 정오 전 (봉투를 인계하러 카이우가 이녜스를 만난다)
+047. KAIO: Cheguei ao banco da praça pelo caminho dos fundos da livraria. Abri o jornal, e o envelope continua lacrado e comigo. Passaram uma criança de patins, um padeiro de bicicleta e uma turma de idosos de boné.
+     카이우: 헌책방 뒷길로 해서 광장 벤치에 도착했어. 신문을 펼쳤고 봉투는 봉인된 채 나와 함께 있어. 롤러스케이트 탄 아이, 자전거 탄 제빵사, 모자 쓴 노인 무리가 지나갔어.
 
-048. TADEU: Cinco minutos, visse? Se passar disso sem ninguém suspeito, a gente considera limpo, ao menos até a próxima volta.
-     타데우: 5분이야, 알겠지? 그 시간이 지나도 수상한 사람이 없으면 다음 라운드까지는 깨끗하다고 보자.
+048. TADEU: Nenhum jaqueta cinza, nenhum casaco vermelho? Cinco minutos de calma e a gente segue.
+     타데우: 회색 점퍼도 빨간 코트도 없어? 오 분만 조용하면 계속 가자.
 
-049. KAIO: Passaram uma criança de patins, um padeiro de bicicleta e uma turma de idosos de boné. Nenhum jaqueta cinza, nenhum casaco vermelho. Acho que perdi eles em algum ponto do bonde.
-     카이우: 롤러스케이트 탄 아이, 자전거 탄 제빵사, 모자 쓴 노인 무리가 지나갔어. 회색 점퍼도 빨간 코트도 없어. 전차 어디선가 따돌린 것 같아.
+049. KAIO: Nenhum dos dois. Acho que perdi eles em algum ponto do bonde.
+     카이우: 둘 다 없어. 전차 어딘가에서 따돌린 것 같아.
 
-050. TADEU: Acho, não. Quando "acho" aparece no relatório, eu aperto o cinto. Mas tá liberado. Segue pro café da doutora Inês, e pelo sim, pelo não, eu fico com os olhos na sua rota até você entrar.
-     타데우: '같아'라고 하지 마. 보고에 '같아'가 나오면 나는 안전벨트를 매. 하지만 허가야. 이녜스 박사의 카페로 가, 혹시 모르니 네가 들어갈 때까지 네 경로를 계속 지켜볼게.
+050. TADEU: Acho, não. Quando "acho" aparece no relatório, eu aperto o cinto. Mas tá liberado. Segue pro café da doutora Inês, pelo sim, pelo não, e assina a entrega na frente dela.
+     타데우: "같아"는 안 돼. 보고서에 "같아"가 나오면 난 안전벨트를 매. 하지만 통과야. 혹시 모르니 이네스 박사 카페로 가서 그녀 앞에서 인계 서명을 받아.
 
-051. INÊS: O senhor deve ser o Carlos Matos. Pois, chegou pontualíssimo, o que já é raro nesta cidade. Sente-se, por favor. Aqui o café é fraco, mas o pastel de nata é honesto.
-     이녜스: 카를루스 마투스 씨겠군요. 그래요, 시간을 정확히 지키셨네요, 이 도시에선 드문 일이에요. 앉으세요. 여기 커피는 약하지만 파스텔 지 나타는 정직해요.
+051. INÊS: Ora, o senhor Carlos Matos. Mais um nome na sua coleção, e eu começo a gostar dela. Chegou pontualíssimo, o que já é raro nesta cidade. Sente-se, por favor. Aqui o café é fraco, mas o pastel de nata é honesto.
+     이녜스: 아, 카를루스 마투스 씨. 수집품에 이름이 또 하나 늘었네요, 슬슬 마음에 들기 시작해요. 시간을 아주 정확히 지키셨네요, 이 도시에선 드문 일이에요. 앉으세요. 여기 커피는 약하지만 에그타르트는 정직해요.
 
-052. KAIO: Muito prazer, doutora. Obrigado por me receber com tão pouca antecedência. Me disseram que a senhora é a pessoa certa pra me ajudar a entender uns documentos que chegaram às minhas mãos.
-     카이우: 만나서 반갑습니다, 박사님. 이렇게 촉박하게 받아 주셔서 감사합니다. 제 손에 들어온 문서 몇 개를 이해하도록 도와줄 적임자라고 들었습니다.
+052. KAIO: Muito prazer de novo, doutora, e obrigado por me receber com tão pouca antecedência. A senhora é a pessoa certa pra me ajudar a entender uns documentos que chegaram às minhas mãos.
+     카이우: 다시 뵙게 되어 반갑습니다, 박사님. 이렇게 급하게 시간을 내 주셔서 감사합니다. 제 손에 들어온 문서 몇 개를 이해하는 데 박사님이 적임자시고요.
 
 053. INÊS: Documentos que "chegaram às suas mãos". Gosto da expressão, é bem diplomática. Eu vou ser direta, Dr. Matos: quem me procura com documentos assim normalmente quer um de dois favores. Ou que eu confirme que são verdadeiros, ou que eu garanta que são falsos.
      이녜스: 문서가 "손에 들어왔다". 그 표현 좋네요, 아주 외교적이에요. 직설적으로 말할게요, 마투스 박사님. 이런 문서를 들고 오는 분은 보통 둘 중 하나를 원해요. 진짜라고 확인해 주거나, 가짜라고 보증해 주거나.
@@ -193,8 +195,8 @@
 055. INÊS: Isso já é mais sensato. Quem pergunta pela forma entende que, nesse meio, a mentira bem feita tem a letra certa e o número errado. Mostre-me, então.
      이녜스: 그건 훨씬 합리적이네요. 형식을 묻는 분은 이 업계에서 잘 만든 거짓말은 글씨는 맞고 숫자가 틀린다는 걸 아는 거예요. 그럼 보여 주세요.
 
-056. KAIO: Tenho aqui algumas páginas impressas. Não trouxe o original, só reproduções. Quero que a senhora olhe a numeração das linhas, as abreviaturas e a forma de arredondar os valores.
-     카이우: 인쇄한 몇 쪽이 여기 있습니다. 원본은 안 가져왔고 복사본뿐입니다. 줄 번호, 약어, 금액을 반올림하는 방식을 봐 주셨으면 해요.
+056. KAIO: Tenho aqui algumas páginas impressas num envelope lacrado, número sete, zero, quatro, dois. Não trouxe o original, só reproduções, e preciso que a senhora assine o recebimento no registro. Quero que olhe a numeração das linhas, as abreviaturas e a forma de arredondar os valores.
+     카이우: 봉인된 봉투에 인쇄한 몇 장이 들어 있어요, 번호 7042입니다. 원본은 안 가져왔고 복사본뿐이며, 박사님이 기록지에 수령 서명을 해 주셨으면 합니다. 줄 번호, 약어, 금액 반올림 방식을 봐 주셨으면 해요.
 
 057. INÊS: Ora, ora. Dê cá. Pois, olhe só, isto é curioso. O traço do sete com a barrinha no meio é assim que o Mbala escreve, e eu conheço aquele homem há vinte anos. Se alguém falsificou isto, falsificou com muito cuidado.
      이녜스: 어머나. 이리 줘 봐요. 그래요, 이거 재미있네요. 가운데 가로획이 있는 7은 음발라가 쓰는 방식이고, 저는 그 사람을 20년 알았어요. 누가 이걸 위조했다면 아주 조심스럽게 했군요.
@@ -426,11 +428,11 @@
 131. KAIO: Faz isso. E me manda também o mapa das igrejas de colina, mesmo que seja só de fontes abertas. Eu prefiro saber onde estou pisando antes de pisar.
      카이우: 그렇게 해 줘. 그리고 공개 출처뿐이어도 언덕 교회 지도도 보내 줘. 밟기 전에 어디를 밟는지 알고 싶어.
 
-132. TADEU: Mando em uma hora. Kaio, uma coisa antes de desligar: lembra do que eu falei sobre aquele laço no quarteirão? Que um laço só não prova nada?
-     타데우: 한 시간 안에 보낼게. 카이우, 끊기 전에 하나만. 내가 블록 고리 얘기를 했던 거 기억나? 고리 하나로는 아무것도 증명 못 한다고.
+132. TADEU: Mando em uma hora. Kaio, uma coisa antes de desligar: lembra do que eu falei sobre aquele registro? Que lacuna é a porta da defesa?
+     타데우: 한 시간 안에 보낼게. 카이우, 끊기 전에 하나만. 내가 말한 기록 얘기 기억나? 빈칸은 변호인이 들어올 문이라고.
 
-133. KAIO: Lembro. E em Luanda eu vou precisar de mais do que um laço. Vou precisar de uma cidade inteira de perguntas.
-     카이우: 기억해. 그리고 루안다에서는 고리 하나로는 부족할 거야. 질문으로 이루어진 도시 하나 전체가 필요하겠지.
+133. KAIO: Lembro. E em Luanda eu vou precisar de mais do que um envelope lacrado. Vou precisar de uma cidade inteira de perguntas.
+     카이우: 기억해. 그리고 루안다에서는 봉인 봉투 하나로는 부족할 거야. 질문으로 이루어진 도시 하나 전체가 필요하겠지.
 
 134. TADEU: Então dorme, que amanhã eu te mando as perguntas. E leva um casaco, que o frio de Lisboa engana, mas o calor de Luanda, mermão, esse não perdoa ninguém.
      타데우: 그럼 자, 내일 내가 질문들을 보낼게. 그리고 외투 챙겨, 리스본 추위는 속이지만 루안다 더위는 친구야, 누구도 봐주지 않아.

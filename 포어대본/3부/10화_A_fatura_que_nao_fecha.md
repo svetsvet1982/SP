@@ -1,9 +1,9 @@
 # 3부 10화 — A fatura que não fecha (닫히지 않는 송장)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 상루이스(마라냥) — 하숙집 식당, 식탁, 전화, 화상 통화, 항구 부두, 식당  · 시점/날짜: 3부 2막 후반, 화요일 아침부터 밤까지
+> - 무대: 상루이스(마라냥) — 하숙집 식당, 식탁, 전화, 화상 통화, 항구 부두, 식당  · 시점/날짜: 3부 2막 후반, 9화 다음 주 화요일 아침부터 밤까지
 > - 등장인물: KAIO MENDONÇA, DRA. VERA LÚCIA AMORIM, DONA RAIMUNDA, DONA NEIDE(전화), HELENA DUARTE(화상), TADEU BARROS(화상), SEU BENEDITO(부두 경비, 단역), ANSELMO PIRES(전화 목소리로만)
-> - 난이도: B1- · 첩보 기술: 서류 위조 판별 — 송장의 번호 순서, 종이·인쇄 상태, 전자 인증 키(chave de acesso)를 대조해 가짜 송장을 가려내는 기본 절차 · 일상 대화 장면: 장면 1(구어체 리듬/종교·음식), 장면 3(어머니 전화/축구), 장면 6(정치 농담)
+> - 난이도: B1- · 첩보 기술: 안전가옥 운용(casa segura) — 하숙집을 거점으로 쓸 때 서류 보관 장소, 출입구 두 개, 창문 신호, 경고 단어, 탈출 배낭, 출입 시간 바꾸기 같은 규칙을 정해 운영하는 방법 · 일상 대화 장면: 장면 1(구어체 리듬/종교·음식), 장면 3(어머니 전화/축구), 장면 6(정치 농담)
 > - 말투·방언 포인트: 마라냥 사람 베라와 하이문다 부인은 "uai" 대신 "rapaz", "égua"를 가끔 쓴다(약하게). 타데우는 "oxente", "visse?", 엘레나는 "uai", "trem". 카이우는 "caraca", "pô", "tá ligado".
 
 ## 핵심 표현
@@ -11,7 +11,7 @@
 - **tirar a limpo** — 사실을 분명히 밝히다
 - **empresa de fachada** — 껍데기 회사, 위장 회사
 - **estar com a pulga atrás da orelha** — 의심이 들어 찜찜하다
-- **o diabo mora nos detalhes** — 문제는 세부에 있다
+- **casa segura** — 안전가옥(거점으로 쓰는 안전한 집)
 - **botar a mão no fogo** — 장담하다, 보증하다
 - **fazer vista grossa** — 알고도 모르는 척하다
 - **sem pé nem cabeça** — 앞뒤가 맞지 않는, 말도 안 되는
@@ -68,48 +68,48 @@
 014. RAIMUNDA: Contrato nenhum, é só prometer que vai voltar pra visitar uma velha. Agora come, que a doutora já está de olho no seu prato.
      하이문다: 계약서는 필요 없고, 이 늙은이를 보러 다시 오겠다고 약속만 하면 돼요. 자, 어서 먹어요. 박사님이 벌써 당신 접시를 노려보고 있어요.
 
-### 장면 2 — 같은 날 오전, 하숙집 식당 방 (베라가 송장을 가려내는 법을 가르친다)
-015. VERA: Olha só, Kaio. Eu espalhei aqui as vinte e três faturas que a Petrosul Serviços emitiu para o contrato do navio Estrela Boreal. Quem olha rápido, acha tudo normal. Mas o diabo mora nos detalhes.
-     베라: 보세요, 카이우. 여기 페트로술 서비스가 선박 에스트렐라 보리알 계약으로 발행한 송장 스물세 장을 펼쳐 놨어요. 대충 보면 다 정상으로 보이죠. 하지만 문제는 세부에 있어요.
+### 장면 2 — 같은 날 오전, 하숙집 식당 방 (베라와 카이우가 하숙집을 안전가옥처럼 운용하는 규칙을 정한다)
+015. VERA: Olha só, Kaio. Eu espalhei aqui as vinte e três faturas que a Petrosul Serviços emitiu para o contrato do navio Estrela Boreal, e já separei seis que me deixam com a pulga atrás da orelha, pelo número e pelo papel. Mas antes de qualquer fatura, a gente precisa falar da casa da dona Raimunda.
+     베라: 보세요, 카이우. 여기 페트로술 서비스가 선박 에스트렐라 보리알 계약으로 발행한 송장 스물세 장을 펼쳐 놨고, 번호와 종이 때문에 찜찜한 여섯 장은 이미 따로 뺐어요. 하지만 송장보다 먼저 라이문다 부인 집 얘기를 해야 해요.
 
-016. KAIO: Eu tô vendo vinte e três papéis bonitos, com logotipo, carimbo e tudo. Me explica como é que uma pessoa que não é contadora percebe que uma fatura é falsa.
-     카이우: 로고도 도장도 있는 멋진 종이 스물세 장이 보여요. 회계사가 아닌 사람이 송장이 가짜라는 걸 어떻게 알아채는지 설명해 주세요.
+016. KAIO: A pensão? Eu achei que era só um lugar bom pra dormir e comer cuxá. O que tem a casa da dona Raimunda?
+     카이우: 하숙집이요? 자고 쿠샤를 먹기 좋은 곳인 줄만 알았어요. 라이문다 부인 집이 왜요?
 
-017. VERA: Primeira regra: número. Toda empresa emite faturas numa sequência, um, dois, três, quatro, sem pular. Se de repente aparece a fatura quatrocentos e doze, depois a quatrocentos e vinte, e a quatrocentos e treze nunca existiu, eu fico com a pulga atrás da orelha.
-     베라: 첫 번째 규칙은 번호예요. 모든 회사는 하나, 둘, 셋, 넷, 건너뛰지 않고 순서대로 송장을 발행해요. 갑자기 412번 다음에 420번이 나오고 413번이 한 번도 존재한 적이 없다면, 저는 찜찜해져요.
+017. VERA: Desde que a gente chegou, é a nossa base. Quando uma casa vira base, ela passa a ser uma casa segura, e casa segura tem regra. Se a gente não escrever as regras hoje, o Anselmo escreve por nós, e do jeito dele.
+     베라: 우리가 온 뒤로 이 집이 우리 거점이에요. 집이 거점이 되면 안전가옥이 되고 안전가옥에는 규칙이 있어요. 오늘 규칙을 안 적으면 안셀무가 대신 적을 텐데, 그 사람 방식대로요.
 
-018. KAIO: Mas pode ser que a empresa tenha cancelado a 413. Isso acontece, né? Erro de digitação, cliente que desistiu.
-     카이우: 하지만 회사가 413번을 취소했을 수도 있잖아요. 그런 일은 있죠? 오타나 고객이 포기한 경우요.
+018. KAIO: Então eu começo. Primeira regra: ninguém leva papel pra quarto. As faturas dormem dentro da maleta com cadeado, e a maleta dorme no cofre da cozinha, que a dona Raimunda já me emprestou.
+     카이우: 그럼 제가 시작할게요. 첫째 규칙, 아무도 서류를 방에 가져가지 않는다. 송장은 자물쇠 달린 가방에서 자고, 가방은 라이문다 부인이 빌려주신 부엌 금고에서 자요.
 
-019. VERA: Pode, e por isso a segunda regra existe: toda fatura cancelada deixa rastro. Tem que ter um registro de cancelamento no sistema da Receita. Se o número some sem rastro, ou alguém apagou, ou nunca foi emitido do jeito certo.
-     베라: 그럴 수 있죠. 그래서 두 번째 규칙이 있어요. 취소된 송장은 흔적을 남겨야 해요. 세무 당국 시스템에 취소 기록이 있어야 하죠. 흔적 없이 번호가 사라지면 누가 지웠거나 제대로 발행된 적이 없는 거예요.
+019. VERA: Boa. Segunda: duas saídas. A porta da frente e a porta do quintal, e cada um de nós sabe qual usar se tiver visita estranha. E a terceira: um sinal pra quem chega, a cortina da janela da sala. Aberta quer dizer que está tudo bem, fechada pela metade quer dizer que tem gente que a gente não conhece lá dentro.
+     베라: 좋아요. 둘째, 출구는 둘이에요. 앞문과 마당 문이고, 수상한 방문객이 오면 각자 어느 문을 쓸지 알아야 해요. 셋째, 도착하는 사람을 위한 신호로 거실 창 커튼이에요. 활짝 열려 있으면 이상 없음, 반쯤 닫혀 있으면 모르는 사람이 안에 있다는 뜻이에요.
 
-020. KAIO: Entendi. E o papel? Você passou o dedo em duas delas agora há pouco, como quem acaricia gato.
-     카이우: 알겠어요. 그럼 종이는요? 방금 두 장을 손가락으로 쓰다듬으셨는데, 고양이를 쓰다듬듯이요.
+020. KAIO: Cortina meio fechada, entendido. E a dona Raimunda, a gente conta o quê pra ela? Ela é uma mulher esperta, e eu detesto mentir pra quem me serve café com carinho.
+     카이우: 반쯤 닫힌 커튼, 알겠어요. 그리고 라이문다 부인께는 뭐라고 말하죠? 영리한 분이고, 정성스럽게 커피를 주는 분께 거짓말하는 건 정말 싫어요.
 
-021. VERA: Rapaz, esse é o teste mais barato do mundo. Uma empresa que emite faturas todo mês usa a mesma impressora e o mesmo papel. Se três faturas do mesmo trimestre têm gramatura diferente, ou a tinta está mais escura, alguém reimprimiu depois.
-     베라: 젊은이, 그게 세상에서 제일 싼 검사예요. 매달 송장을 발행하는 회사는 같은 프린터와 같은 종이를 써요. 같은 분기의 송장 세 장이 종이 두께가 다르거나 잉크가 더 진하면 누군가 나중에 다시 찍은 거예요.
+021. VERA: A gente conta o mínimo necessário, e é a verdade: a gente trabalha com auditoria, e tem gente desagradável interessada nos nossos papéis. Ela pediu só uma coisa, que ninguém entre de sapato sujo no corredor. Em troca, ela anota quem pergunta por nós.
+     베라: 필요한 최소한을 말해요, 그리고 사실이에요. 우리는 감사 일을 하고 우리 서류에 관심 있는 불쾌한 사람들이 있다고요. 부인은 한 가지만 부탁했어요, 복도에 더러운 신발로 들어오지 말라고요. 대신 우리를 묻는 사람을 적어 두기로 했어요.
 
-022. KAIO: Então essas duas aqui, a 417 e a 419, foram impressas depois. Dá pra sentir mesmo, a 419 é mais grossa e a tinta tem um cheiro diferente.
-     카이우: 그럼 여기 417번과 419번은 나중에 인쇄된 거군요. 정말 느낌이 나네요. 419번은 더 두껍고 잉크 냄새도 달라요.
+022. KAIO: Isso é ouro. Uma dona de pousada que anota quem pergunta vale mais que qualquer câmera. E a quarta regra, doutora, é a mochila de fuga: documentos, dinheiro, carregador, uma muda de roupa, tudo pronto ao lado da porta.
+     카이우: 금이네요. 누가 묻는지 적어 주는 하숙집 주인은 어떤 카메라보다 값져요. 그리고 넷째 규칙은 탈출용 배낭이에요. 서류, 현금, 충전기, 갈아입을 옷을 문 옆에 준비해 두는 거죠.
 
-023. VERA: Muito bem, você tem faro. Mas faro não vale em juízo, então a gente confirma com a terceira regra: a chave de acesso. Toda nota fiscal eletrônica tem quarenta e quatro números, e cada bloco significa uma coisa.
-     베라: 아주 좋아요, 감각이 있네요. 하지만 감각은 법정에서 통하지 않으니 세 번째 규칙으로 확인해요. 바로 인증 키예요. 모든 전자 송장에는 44자리 숫자가 있고, 각 구간이 뜻을 가지고 있어요.
+023. VERA: Exatamente. E a quinta: horário. Ninguém chega nem sai sempre na mesma hora, porque quem vigia casa procura rotina. Hoje você sai às oito, amanhã eu saio às sete e meia, e a gente nunca usa o mesmo caminho dois dias seguidos.
+     베라: 정확해요. 그리고 다섯째는 시간이에요. 아무도 늘 같은 시간에 오가지 않아요, 집을 감시하는 사람은 일과를 찾으니까요. 오늘은 당신이 8시, 내일은 제가 7시 반에 나가고 이틀 연속 같은 길은 안 써요.
 
-024. KAIO: Quarenta e quatro? Isso é mais comprido que o telefone da minha mãe com DDD, DDI e o código da operadora juntos.
-     카이우: 마흔네 자리요? 우리 어머니 전화번호에 지역번호, 국가번호, 통신사 코드까지 합친 것보다 길네요.
+024. KAIO: A gente também decide uma palavra de aviso. Se eu ligar e disser "o cuxá esfriou", a senhora sai pelo quintal e vai direto pro café da praça, sem passar em casa.
+     카이우: 경고 단어도 정해요. 제가 전화해서 "쿠샤가 식었어요"라고 하면 박사님은 집에 들르지 말고 마당으로 나가서 곧장 광장 카페로 가는 거예요.
 
-025. VERA: Sim, mas olha como é simples. Nos primeiros dígitos tem o estado, depois o mês e o ano, depois o CNPJ de quem emitiu, depois o número da fatura. Se o CNPJ dentro da chave não é o da empresa que está escrita no papel, a fatura é falsificada, ponto.
-     베라: 네, 하지만 얼마나 간단한지 보세요. 앞자리에는 주, 다음에 연월, 그다음 발행자의 법인 등록번호, 그다음 송장 번호가 있어요. 키 안의 등록번호가 종이에 적힌 회사 것과 다르면 그 송장은 위조예요. 끝이에요.
+025. VERA: "O cuxá esfriou." Eu gostei, porque ninguém desconfia de uma conversa sobre comida nesta cidade. Agora a parte chata: as faturas. Eu separei seis pelo número e pelo papel, e o Tadeu precisa conferir as chaves de acesso das vinte e três.
+     베라: "쿠샤가 식었어요." 마음에 들어요, 이 도시에서 음식 얘기를 의심하는 사람은 없으니까요. 이제 지루한 부분이에요. 송장은 번호와 종이로 여섯 장을 뺐고 타데우가 스물세 장의 인증 키를 확인해야 해요.
 
-026. KAIO: E o código verificador, o último número? Eu aprendi uma vez que ele é uma espécie de resultado de conta feita com todos os outros.
-     카이우: 그럼 맨 끝의 검증 번호는요? 다른 모든 숫자로 계산한 결과 같은 거라고 한 번 배운 적이 있어요.
+026. KAIO: Eu mando as chaves pra ele agora pelo canal seguro, sem foto das faturas inteiras, só os números. Assim, mesmo que alguém pegue o meu celular, ninguém vê papel nenhum.
+     카이우: 지금 안전한 채널로 키를 보낼게요, 송장 전체 사진은 빼고 숫자만요. 그러면 누가 제 휴대폰을 가져가도 서류는 하나도 안 보여요.
 
-027. VERA: Exatamente. É o dígito verificador. Se alguém troca um número da fatura à mão, o último dígito deixa de bater com o resto. É como um cadeado que estala quando você mexe na porta.
-     베라: 정확해요. 검증 숫자예요. 누가 송장 번호를 손으로 바꾸면 마지막 자리가 나머지와 맞지 않게 돼요. 문을 건드리면 딸깍 소리가 나는 자물쇠 같은 거죠.
+027. VERA: Perfeito. Casa segura não é a casa que nunca é visitada, Kaio, é a casa onde a gente sabe, antes de abrir a porta, o que está do outro lado.
+     베라: 완벽해요. 안전가옥은 방문받지 않는 집이 아니라 문을 열기 전에 문 너머에 뭐가 있는지 아는 집이에요, 카이우.
 
-028. KAIO: Tá bom, então a gente pega as chaves das vinte e três faturas e pede pro Tadeu conferir tudo contra o sistema da Receita. Eu ligo pra ele já, já, e depois a gente separa as suspeitas numa pilha.
-     카이우: 좋아요. 그럼 스물세 장의 키를 뽑아서 타데우에게 세무 시스템과 대조해 달라고 하죠. 제가 곧 전화할게요. 그다음 의심스러운 건 한 더미로 나눠요.
+028. KAIO: Então, doutora, hoje a gente prega esse papel com as cinco regras dentro do armário da cozinha, e depois eu passo no cais conversar com o vigia do navio. A dona Raimunda que me desculpe, mas a cortina hoje fica aberta.
+     카이우: 그럼 박사님, 오늘 이 다섯 가지 규칙을 부엌 찬장 안쪽에 붙이고, 그다음 제가 부두에 가서 배 경비원과 얘기할게요. 라이문다 부인께는 죄송하지만 오늘 커튼은 열어 둘 거예요.
 
 ### 장면 3 — 같은 날 정오, 하숙집 마당 (어머니와의 전화, 축구 이야기)
 029. NEIDE: Alô, meu filho! Você comeu? Já são meio-dia e eu estou aqui com o telefone na mão desde as onze, esperando você ligar.
@@ -201,8 +201,8 @@
 057. KAIO: Seu Benedito, boa tarde. Eu sou consultor de uma empresa de comércio exterior e estou fazendo um levantamento de embarcações que operam aqui no porto. Esse navio branco, o Estrela Boreal, está parado há muito tempo?
      카이우: 베네지투 씨, 안녕하세요. 저는 무역 회사 컨설턴트인데 이 항구에서 운영되는 선박을 조사하고 있습니다. 저 흰 배, 에스트렐라 보리알은 오래 정박해 있나요?
 
-058. BENEDITO: Boa tarde, moço. Aquele ali chegou faz duas semanas e já devia ter saído. Trouxe um carregamento de tubo e peça, descarregaram em dois dias, e o navio ficou parado, só com o pessoal da manutenção.
-     베네지투: 안녕하세요, 젊은이. 저 배는 이 주 전에 도착했는데 벌써 떠났어야 했어요. 관과 부품을 싣고 와서 이틀 만에 내렸고, 배는 정비 인원만 남은 채 서 있어요.
+058. BENEDITO: Boa tarde, moço. Aquele ali saiu de madrugada na sexta passada, sem avisar ninguém, e voltou ontem à noite. Trouxe um carregamento de tubo e peça, descarregaram em um dia, e o navio ficou parado, só com o pessoal da manutenção.
+     베네지투: 안녕하세요, 젊은이. 저 배는 지난 금요일 새벽에 아무한테도 말 없이 떠났다가 어제 밤에 돌아왔어요. 관과 부품을 싣고 와서 하루 만에 내렸고, 배는 정비 인원만 남은 채 서 있어요.
 
 059. KAIO: Estranho. Navio parado custa uma fortuna por dia, não custa? O armador deve estar com o prejuízo na cabeça.
      카이우: 이상하네요. 배가 서 있으면 하루에 큰돈이 들잖아요. 선주가 손해를 걱정하고 있겠어요.
@@ -299,14 +299,14 @@
 089. KAIO: E quem recebe de verdade, no fim da linha? A Laguna tem conta em qual banco?
      카이우: 그럼 끝에서 실제로 받는 사람은 누구예요? 라구나는 어느 은행에 계좌가 있어요?
 
-090. VERA: Num banco com agência em Manaus. Eu ainda não sei o nome do gerente, mas o Tadeu disse que a conta foi aberta com um documento de identidade assinado por um tal de Cássio Rangel, gerente da agência, como testemunha.
-     베라: 마나우스에 지점이 있는 은행이에요. 지점장 이름은 아직 몰랐는데, 타데우 말로는 계좌가 지점장 카시우 항겔이 증인으로 서명한 신분증으로 개설됐대요.
+090. VERA: Num banco com agência em Manaus. O Tadeu disse que a conta foi aberta com um documento de identidade que tem, como testemunha, a assinatura do Cássio Rangel, de quando ele ainda era gerente da agência de Manaus, quatro anos atrás.
+     베라: 마나우스에 지점이 있는 은행이에요. 타데우 말로는 4년 전 카시우 항겔이 마나우스 지점장이던 때 그가 증인으로 서명한 신분증으로 계좌가 개설됐대요.
 
-091. KAIO: Cássio Rangel. Eu já ouvi esse nome em algum lugar, mas não consigo lembrar se foi num relatório ou numa conversa.
-     카이우: 카시우 항겔이라. 어디선가 들은 이름인데 보고서에서인지 대화에서인지 기억이 안 나요.
+091. KAIO: O nosso Cássio. Então a assinatura dele está no começo do fio, bem antes de ele ser pressionado, e é por isso que ele tem tanto medo de que alguém ligue os pontos. A auditoria da matriz mandou ele de volta pra Manaus esta semana, não foi?
+     카이우: 우리 카시우군요. 그럼 그의 서명이 실의 시작에 있는 거네요, 압박을 받기 훨씬 전에요. 그래서 누가 점을 이을까 그렇게 겁내는 거고요. 이번 주에 본사 감사 때문에 마나우스로 돌려보내졌죠?
 
-092. VERA: Foi no relatório da semana passada, página onze. A gente marcou o nome dele como "possível ponto de apoio", porque ele pediu uma conversa informal com a Marlene. Se ele assinou como testemunha, ou ele é cúmplice, ou é um homem que sabe demais.
-     베라: 지난주 보고서 11쪽이에요. 그의 이름을 "잠재적 협력 지점"으로 표시했어요. 마를레니 검사와 비공식 대화를 요청했으니까요. 증인으로 서명했다면 공범이거나 너무 많이 아는 사람이죠.
+092. VERA: Mandou, sim. E no relatório da semana passada, página onze, a gente marcou o nome dele como "possível ponto de apoio", porque ele pediu uma conversa informal com a Marlene. Se ele assinou como testemunha, ou ele é cúmplice, ou é um homem que sabe demais.
+     베라: 맞아요. 그리고 지난주 보고서 11쪽에서 그의 이름을 "잠재적 협력 지점"으로 표시했어요. 마를레니 검사와 비공식 대화를 요청했으니까요. 증인으로 서명했다면 공범이거나 너무 많이 아는 사람이죠.
 
 093. KAIO: Os dois casos são perigosos. Um cúmplice vai querer apagar vestígio, e um homem que sabe demais vai querer fugir. Qualquer um dos dois faz barulho.
      카이우: 두 경우 다 위험해요. 공범은 흔적을 지우려 할 거고, 너무 많이 아는 사람은 도망치려 할 거예요. 어느 쪽이든 소란이 나죠.
@@ -412,7 +412,7 @@
 126. VERA: Então hoje à noite a gente guarda tudo no cofre do meu quarto, e as cópias vão pro Tadeu por canal seguro. A conta não fecha, e se alguém sabe que a gente percebeu isso, o próximo passo é fechar a gente.
      베라: 그럼 오늘 밤에는 전부 제 방 금고에 넣고, 사본은 안전한 통로로 타데우에게 보내요. 계산이 안 맞고, 우리가 그걸 알아챘다는 걸 누가 알면 다음 수는 우리를 닫아 버리는 거예요.
 
-127. KAIO: Então a gente tira a limpo antes que eles fechem a porta. Amanhã cedo eu falo com a Helena, e amanhã à tarde a gente vai atrás desse Cássio Rangel em Manaus.
+127. KAIO: Então a gente tira a limpo antes que eles fechem a porta. Amanhã cedo eu falo com a Helena, e amanhã à tarde a gente vai atrás do Cássio em Manaus.
      카이우: 그럼 그들이 문을 닫기 전에 우리가 사실을 밝혀내요. 내일 아침 엘레나와 이야기하고, 내일 오후에는 마나우스에서 그 카시우 항겔을 찾아가요.
 
 128. HELENA: Kaio, o Tadeu acabou de me avisar que você ligou do pátio da pousada. Uai, o que aconteceu? Me conta tudo, sem enfeite, e na ordem certa.

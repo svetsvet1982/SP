@@ -3,7 +3,7 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 상파울루 호텔·시내 이동 경로·센터 노르치 쇼핑몰 주차장·검은 차 안·아치바이아 인근 농장(chácara)·임시 작전실  · 시점/날짜: 8화 다음 날, 토요일 오전부터 밤까지
 > - 등장인물: KAIO, HELENA, TADEU, DONA NEIDE(전화), DELEGADA SIMONE PRADO, RODRIGO SALGADO, BIANCA ROCHA, 기사 WALTER(단역), DEPUTADO ESTADUAL AUGUSTO PEIXOTO(주 의원, 허구), 사진사 LÉO(단역)
-> - 난이도: A2+ · 첩보 기술: 감시탐지 경로(SDR) — 목적지로 가기 전 일부러 우회·정지·반전을 섞어 미행 여부를 확인하는 기술, 그리고 차량 번호판·도로 카메라로 목적지를 복원하는 파티 장소 추적 · 일상 대화 장면: 장면 4, 축구 중계 논쟁과 정치 농담
+> - 난이도: A2+ · 첩보 기술: 미행 추적(seguir um alvo) — 차 여러 대가 계주하듯 위치를 바꿔 가며 간격을 두고 따라가고, 번호판·도로 카메라로 목적지를 복원하는 방법 · 일상 대화 장면: 장면 4, 축구 중계 논쟁과 정치 농담
 > - 말투·방언 포인트: 월테르는 상파울루 외곽 말씨(mano, meu), 카이우 리우식, 타데우 페르남부쿠식, 엘레나 미나스식, 의원은 점잖고 느린 정치인 말투
 > - 안내: 정치인 접대 장면은 금전·청탁·사진 협박만 다루며 성적 묘사는 없다. 모든 인물은 허구다.
 
@@ -61,42 +61,42 @@
 011. KAIO: Perfeito. Eu vou descer, tomar o café e começar o meu trajeto de saída do hotel. Segue o plano da Helena: uma volta bem comprida antes de chegar ao shopping.
      카이우: 완벽해요. 내려가서 아침 먹고 호텔 출발 경로를 시작할게요. 엘레나 팀장님의 계획대로, 쇼핑몰에 가기 전에 아주 긴 한 바퀴를 돌아요.
 
-### 장면 2 — 시내 이동 경로, 오후 2시 (감시탐지 경로)
-012. TADEU: Kaio, estou ouvindo na linha. Você saiu do hotel há três minutos. Explica para mim, em voz baixa, o que você está fazendo, para a gente deixar tudo registrado.
-     타데우: 카이우, 선로로 듣고 있어요. 호텔을 나온 지 3분이에요. 모든 걸 기록으로 남기게 낮은 목소리로 뭘 하는지 설명해 줘요.
+### 장면 2 — 시내 이동 경로와 임시 작전 차량, 오후 2시 (시모니의 팀이 검은 차를 따라가는 미행 추적을 준비한다)
+012. TADEU: Kaio, estou ouvindo na linha. Você saiu do hotel há três minutos. Hoje o seu trabalho é ser a isca, e o trabalho da equipe da Simone é seguir o carro que vai te buscar sem que ninguém perceba. Vou explicar como a gente faz.
+     타데우: 카이우, 통화선으로 들려요. 호텔을 나온 지 삼 분 됐죠. 오늘 당신 역할은 미끼고, 시모니 팀의 일은 당신을 태우러 오는 차를 아무도 눈치 못 채게 따라가는 거예요. 어떻게 하는지 설명할게요.
 
-013. KAIO: Estou na Paulista, andando devagar e olhando vitrine. Primeiro eu escolho um caminho com muita gente, depois eu vou mudar de direção sem motivo aparente. Quem me segue precisa mudar também, e é aí que eu percebo.
-     카이우: 파울리스타 대로에서 천천히 걸으며 진열창을 보고 있어요. 먼저 사람이 많은 길을 고르고, 눈에 띄는 이유 없이 방향을 바꿔요. 미행하는 사람도 바꿔야 하고 그때 알아차려요.
+013. KAIO: Estou na Paulista, andando devagar e olhando vitrine. Pode explicar, que eu tenho quarenta minutos de caminhada e nenhum compromisso. Quantos carros a delegada vai usar para seguir um só?
+     카이우: 파울리스타 대로에서 천천히 걸으며 쇼윈도를 보고 있어요. 설명해 줘요, 걸을 시간이 사십 분이고 약속은 없으니까요. 경감님은 차 한 대를 따라가는 데 차를 몇 대 쓰죠?
 
-014. TADEU: Isso se chama rota de detecção de vigilância, ou SDR. A ideia é simples: uma pessoa que passeia faz curvas ao acaso, e quem segue não pode copiar todas elas sem se denunciar. Você está fazendo certo.
-     타데우: 이걸 감시탐지 경로, SDR이라고 해요. 원리는 간단해요. 산책하는 사람은 아무 데로나 돌고, 따라오는 사람이 그걸 전부 따라 하면 들통나요. 잘하고 있어요.
+014. SIMONE: Três carros e uma moto, na linha. Quem segue com um carro só é visto na primeira curva. A gente troca de posição, como num revezamento: quem está na frente cai para trás, e quem estava atrás assume a frente.
+     시모니: 차 세 대와 오토바이 한 대가 통화선에 있어요. 차 한 대로 따라가면 첫 커브에서 들켜요. 계주처럼 위치를 바꿔요. 앞에 있던 차가 뒤로 빠지고 뒤에 있던 차가 앞을 맡아요.
 
-015. KAIO: Entrei na livraria da esquina. Vou ficar quatro minutos olhando a prateleira de romance policial, que é irônico, porque eu estou vivendo um. Do vidro eu consigo ver a calçada oposta.
-     카이우: 모퉁이 서점에 들어왔어요. 추리소설 서가를 4분 보고 있을 건데 제가 하나를 살고 있으니 아이러니하죠. 유리창으로 맞은편 보도가 보여요.
+015. KAIO: E se o motorista olhar pelo retrovisor e vir o mesmo carro branco duas vezes seguidas? Eu faria isso, se eu estivesse com medo.
+     카이우: 운전사가 백미러로 같은 흰 차를 두 번 연속 보면요? 제가 겁이 나면 그렇게 할 거예요.
 
-016. TADEU: Vigilante nenhum espera um homem parar numa livraria. Se tem alguém seguindo, ele vai ficar parado do outro lado, fingindo olhar o celular. Procura quem não tem pressa e também não tem destino.
-     타데우: 서점에 멈추는 남자를 예상하는 감시자는 없어요. 누가 따라왔다면 건너편에 서서 휴대전화를 보는 척할 거예요. 급하지도 목적지도 없는 사람을 찾아봐요.
+016. SIMONE: Por isso a regra é nunca ficar colado. A gente deixa dois carros de gente comum entre nós e o alvo, e muda de pista antes do semáforo, não depois. E ninguém liga o pisca-alerta nem faz curva brusca atrás dele.
+     시모니: 그래서 규칙은 절대 바싹 붙지 않는 거예요. 목표와 우리 사이에 일반 차 두 대를 두고 신호등 전에 차선을 바꿔요, 후가 아니라요. 그리고 뒤에서 비상등을 켜거나 급커브를 하지 않아요.
 
-017. KAIO: Vejo um rapaz de camiseta cinza com uma garrafa de água, mas ele já estava aí quando eu entrei. E tem uma senhora esperando o ônibus com uma sacola grande. Nada fora do normal.
-     카이우: 회색 티셔츠에 물병을 든 청년이 보이는데 제가 들어올 때부터 있었어요. 큰 봉지를 든 아주머니가 버스를 기다리고요. 특별히 이상한 건 없어요.
+017. TADEU: E tem o outro lado: o Walter também pode tentar despistar quem vem atrás, por rotina, não por desconfiança. Se ele fizer uma volta estranha ou parar sem motivo, a equipe não para junto, ela passa direto e outro carro assume.
+     타데우: 반대편도 있어요. 월테르도 습관적으로, 의심해서가 아니라 뒤따르는 차를 따돌리려 할 수 있어요. 이상하게 돌거나 이유 없이 서면 팀은 같이 서지 않고 그냥 지나가고 다른 차가 이어받아요.
 
-018. TADEU: Anotado. Agora sai pela porta lateral e pega o metrô na estação Trianon. Desce no segundo andar, finge que errou de plataforma e volta. Quem não conhece o seu truque vai ficar perdido.
-     타데우: 기록했어요. 이제 옆문으로 나가 트리아농 역에서 지하철을 타요. 지하 2층에서 승강장을 잘못 찾은 척하고 돌아와요. 당신의 수를 모르는 사람은 길을 잃을 거예요.
+018. KAIO: Entendi. E eu, dentro do carro preto, o que posso fazer para ajudar vocês sem dar bandeira? Eu não quero falar com o fone no ouvido durante uma hora e meia de viagem.
+     카이우: 알겠어요. 그럼 검은 차 안에서 저는 들키지 않고 어떻게 도울 수 있죠? 한 시간 반 동안 이어폰으로 말하고 싶진 않아요.
 
-019. KAIO: Estou na escada rolante. Subi e desci duas vezes, e uma moça me olhou torto, mas era só porque eu estava atrapalhando a passagem. Se alguém tivesse me seguido, ele já teria me ultrapassado ou parado de repente.
-     카이우: 에스컬레이터에 있어요. 두 번 올라갔다 내려갔는데 한 아가씨가 흘겨봤지만 제가 길을 막아서였어요. 미행이 있었다면 이미 저를 추월했거나 갑자기 멈췄을 거예요.
+019. TADEU: Você só ajuda se ele passar numa placa de quilômetro ou numa ponte, dizendo no tom normal, por exemplo, "olha que ponte bonita". Com a placa, a ponte e a hora, eu fecho a posição, e a equipe não precisa ficar colada.
+     타데우: 이정표나 다리를 지날 때만 도와요. 평소 말투로 "다리 참 예쁘네요" 하는 식이죠. 표지판, 다리, 시간이 있으면 제가 위치를 확정하니 팀이 바짝 붙을 필요가 없어요.
 
-020. TADEU: Muito bem, mermão. Entra no vagão agora, e na terceira estação você salta no último segundo, quando as portas já estão fechando. Isso eu chamo de despistar sem fazer escândalo.
-     타데우: 아주 좋아요, 친구. 이제 객차에 타고 세 번째 역에서 문이 닫히는 마지막 순간에 내려요. 소란 없이 따돌리는 방법이에요.
+020. SIMONE: E em cada ponto, eu quero a hora, a rodovia, o sentido e a cor do carro que está logo atrás. Mesmo que a gente perca o alvo por três minutos, a gente recupera pelo cruzamento dos dados e pela câmera de pedágio.
+     시모니: 매 지점에서 시간, 도로, 방향, 바로 뒤 차의 색을 알려 줘요. 목표를 삼 분쯤 놓쳐도 자료 교차와 톨게이트 카메라로 되찾아요.
 
-021. KAIO: Saltei na hora. Ninguém saiu junto comigo, e o vagão ficou com as mesmas pessoas que estavam lá. Estou limpo, Tadeu. Quarenta e dois minutos de caminho, e nenhum olho em cima de mim.
-     카이우: 정확한 시간에 내렸어요. 아무도 같이 내리지 않았고 객차엔 있던 사람들 그대로예요. 깨끗해요, 타데우. 42분 이동했고 저를 보는 눈은 하나도 없어요.
+021. KAIO: Anotado. Eu tenho a impressão de que perseguir é mais difícil que ser perseguido, porque quem segue precisa parecer parte da paisagem. Eu estou saindo da estação agora, e o táxi está logo ali.
+     카이우: 알겠어요. 쫓는 쪽이 쫓기는 쪽보다 더 어렵다는 생각이 들어요, 풍경의 일부처럼 보여야 하니까요. 지금 역에서 나왔고 택시가 바로 저기 있어요.
 
-022. TADEU: Confirmado pelos meus pontos de observação. Agora pega um táxi comum até o Shopping Center Norte, que fica na zona norte, e chega às cinco e meia. Se o Rodrigo tiver alguém de olho, ele vai achar que você é só um cliente pontual.
-     타데우: 제 관측 지점들도 확인했어요. 이제 일반 택시를 타고 북부의 센터 노르치 쇼핑몰로 가서 5시 반에 도착해요. 로드리구 쪽에서 지켜본다 해도 약속 잘 지키는 고객으로만 볼 거예요.
+022. TADEU: Pega o táxi comum até o Shopping Center Norte, na zona norte, e chega às cinco e meia. Se o Rodrigo tiver alguém de olho, ele vai achar que você é só um cliente pontual. A equipe já está posicionada no estacionamento.
+     타데우: 일반 택시로 노르치 쇼핑까지 가서 다섯 시 반에 도착해요. 로드리구가 누굴 붙였다면 그냥 시간 잘 지키는 고객이라고 생각할 거예요. 팀은 이미 주차장에 배치됐어요.
 
-023. KAIO: Beleza. Eu estou saindo da estação, o táxi está logo ali. Hoje à noite eu vou precisar de um banho de uma hora e de uma pizza inteira.
-     카이우: 좋아요. 역을 나서고 있고 택시가 바로 저기 있어요. 오늘 밤엔 한 시간 샤워와 피자 한 판이 필요할 거예요.
+023. KAIO: Beleza. Hoje à noite eu vou precisar de um banho de uma hora e de uma pizza inteira, depois de tanto olhar para trás sem olhar para trás.
+     카이우: 좋아요. 뒤를 보지 않으면서 계속 뒤를 살피느라 오늘 밤엔 한 시간 샤워와 피자 한 판이 필요할 거예요.
 
 ### 장면 3 — 센터 노르치 쇼핑 2층 주차장, 오후 6시 (집결지에서 기사 월테르를 만난다)
 024. WALTER: Boa tarde, doutor. O senhor é o Carlos, de Minas? Eu sou o Walter, o motorista da festa. O Rodrigo falou do senhor. Pode me dar o seu nome completo, por favor, que eu tenho que conferir na lista.

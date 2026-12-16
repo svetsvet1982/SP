@@ -1,15 +1,15 @@
 # 5부 13화 — Os grupos de zap (단톡방들)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아 ABIN 분석실·식당·카이우의 집, 상파울루 두두의 스튜디오  · 시점/날짜: 결선투표 9일 전, 화요일~목요일
+> - 무대: 브라질리아 ABIN 분석실·식당·카이우의 집, 상파울루 두두의 스튜디오  · 시점/날짜: 결선투표 12일 전, 화요일~목요일
 > - 등장인물: KAIO, HELENA, TADEU, DONA NEIDE(전화), LUÍZA, DUDU PAIVA, PASTOR ELIAS MONTENEGRO(전화)
-> - 난이도: B1+ · 첩보 기술: 통신 보안(higiene de comunicação) — 업무용 기기·번호를 일상용과 완전히 분리하고, 기기를 한 가방에 넣지 않으며, 민감한 대화 때 일상 기기를 다른 방에 두는 규율 · 일상 대화 장면: 장면 2(축구 중계 논쟁과 점심), 장면 4(어머니 전화: 교회 단톡방 가짜 소문, 종교·정치)
+> - 난이도: B1+ · 첩보 기술: 정보원 관리 — 정보원이 말하는 동기(두려움·죄책감·돈·허영·신념)를 파악하고, 지킬 수 있는 약속만 하며, 한 사람이 정기적으로 접촉하고, 들은 내용을 날짜와 함께 기록하는 기술 ·번호를 일상용과 완전히 분리하고, 기기를 한 가방에 넣지 않으며, 민감한 대화 때 일상 기기를 다른 방에 두는 규율 · 일상 대화 장면: 장면 2(축구 중계 논쟁과 점심), 장면 4(어머니 전화: 교회 단톡방 가짜 소문, 종교·정치)
 > - 말투·방언 포인트: 타데우(페르남부쿠: oxente, visse, arretado), 엘레나(미나스: uai, trem, nó), 카이우(카리오카: caraca, pô, tá ligado), 두두(상파울루 청년 말투: mano, tipo, sério)
 
 ## 핵심 표현
 - **não é à toa** — 괜히 그런 게 아니다, 다 이유가 있다
 - **puxar o fio da meada** — 실마리를 풀어 나가다
-- **cair a ficha** — (뒤늦게) 깨닫다, 감이 오다
+- **dar um toque** — 슬쩍 알려 주다, 짚어 주다
 - **ficar de olho** — 주의 깊게 지켜보다
 - **não ter pé nem cabeça** — 앞뒤가 안 맞다, 말이 안 되다
 - **pagar o pato** — 남의 잘못 때문에 대신 책임을 지다
@@ -17,9 +17,10 @@
 - **dar o braço a torcer** — 자기가 틀렸음을 인정하다, 한 발 물러서다
 - **jogar para a torcida** — 대중에게 잘 보이려고 행동하다
 - **quebrar a cabeça** — 머리를 싸매고 고민하다
-- **botar a mão no fogo** — 장담하다, 보증하다
+- **com jeito** — 요령 있게, 조심스럽게
+- **fonte** — 정보원(출처)
 - **tomar cuidado** — 조심하다
-- **deixar a bola rolar** — 일이 되어 가는 대로 두다 (축구 비유)
+- **ficar fora disso** — 이 일에서 빠지다, 관여하지 않다
 - **dar uma mão** — 도와주다
 - **de última hora** — 막판에, 마지막 순간에
 
@@ -105,23 +106,23 @@
 026. KAIO: Isso foi uma provocação regional e eu não vou responder, porque estou de dieta de brigas. Aliás, preciso te perguntar uma coisa séria: depois da conversa de hoje cedo, você está tranquilo com os nossos celulares?
      카이우: 그건 지역감정 도발이니까 대꾸 안 할래. 난 지금 싸움 다이어트 중이거든. 그건 그렇고, 진지한 걸 하나 물어봐야겠어. 오늘 아침 얘기 뒤로, 우리 휴대폰들은 안심해도 돼?
 
-027. TADEU: Aí você tocou no assunto certo. Eu estava esperando a hora de falar. Baixa a voz um pouco e guarda o celular de trabalho na bolsa de baixo, que a gente vai fazer uma higiene de comunicação, e eu vou explicar o porquê.
-     타데우: 이제야 제대로 된 주제를 건드렸네. 말할 때만 기다리고 있었어. 목소리 좀 낮추고 업무용 휴대폰은 아래쪽 가방에 넣어 둬. 우리 통신 위생 점검을 할 건데, 이유를 설명해 줄게.
+027. TADEU: Aí você tocou no assunto certo. Eu estava esperando a hora de falar. Baixa a voz um pouco, que é sobre o Dudu. Ele é a nossa melhor fonte e, ao mesmo tempo, o garoto mais assustado de São Paulo, e eu estou com medo de a gente tratá-lo como um arquivo em vez de uma pessoa.
+     타데우: 이제야 제대로 된 주제를 건드렸네. 말할 때만 기다리고 있었어. 목소리 좀 낮춰, 두두 얘기야. 그는 우리의 최고 정보원이면서 동시에 상파울루에서 가장 겁먹은 애인데, 우리가 그를 사람이 아니라 파일처럼 다룰까 봐 걱정돼.
 
-028. KAIO: Bora lá, professor. Mas explica com palavra de gente, porque se você falar "vetor de exfiltração" eu volto pra salada e peço sobremesa em silêncio.
-     카이우: 해 봐, 선생님. 근데 사람이 쓰는 말로 설명해 줘. "유출 경로" 이런 말 쓰면 난 샐러드로 돌아가서 말없이 디저트나 시킬 테니까.
+028. KAIO: Bora lá, professor. Mas explica com palavra de gente, porque se você falar "ativo informacional" eu volto pra salada e peço sobremesa em silêncio.
+     카이우: 해 봐, 선생님. 근데 사람이 쓰는 말로 설명해 줘. "정보 자산" 이런 말 쓰면 난 샐러드로 돌아가서 말없이 디저트나 시킬 테니까.
 
-029. TADEU: Regra número um: o telefone que você usa pra pedir pizza nunca é o telefone que você usa pra falar do trabalho. Dois aparelhos, dois chips, duas contas, e eles não se encontram nem dentro da mesma bolsa.
-     타데우: 규칙 1번. 피자 주문할 때 쓰는 폰은 절대 일 얘기할 때 쓰는 폰이 아니야. 기기 둘, 칩 둘, 계정 둘이고, 같은 가방 안에서도 서로 만나면 안 돼.
+029. TADEU: Regra número um de lidar com fonte: descobre por que ele fala com você. Medo, dinheiro, culpa, vaidade ou convicção. O Dudu fala por culpa e por medo, e quem fala por culpa precisa de alguém que não o julgue, senão ele para de falar no dia seguinte.
+     타데우: 정보원 관리 규칙 1번. 그가 왜 당신에게 말하는지 알아내는 거야. 두려움, 돈, 죄책감, 허영, 신념. 두두는 죄책감과 두려움 때문에 말하는데, 죄책감으로 말하는 사람에게는 판단하지 않는 사람이 필요해. 아니면 다음 날 입을 닫아.
 
-030. KAIO: Por que nem na mesma bolsa? Eu achei que desligar o aparelho já resolvia o problema.
-     카이우: 왜 같은 가방 안에서도 안 돼? 난 기기를 끄면 문제가 해결되는 줄 알았는데.
+030. KAIO: Então eu não posso prometer nada que eu não consiga cumprir, nem o "vai ficar tudo bem". Se eu disser que ele não vai ser processado e depois o promotor aparecer, eu perco o garoto para sempre.
+     카이우: 그러니까 지킬 수 없는 약속은 하면 안 되겠네. "다 잘될 거야"도 안 되고. 소송 안 당한다고 말했는데 검사가 나타나면 그 애를 영영 잃을 테니까.
 
-031. TADEU: Porque desligado e desligado de verdade são coisas diferentes. Se o aparelho tem bateria ligada, ele ainda conversa com a torre de vez em quando. E se os dois conversam com a mesma torre na mesma hora, quem estiver olhando sabe que eles andam juntos.
-     타데우: 꺼진 것과 진짜 꺼진 건 다르거든. 배터리가 연결돼 있으면 기기는 가끔 기지국과 대화해. 그리고 두 기기가 같은 시간에 같은 기지국과 대화하면, 보고 있는 사람은 둘이 같이 다닌다는 걸 알게 돼.
+031. TADEU: Isso. Regra dois: promete só o que está na sua mão. Eu posso prometer que você vai proteger o endereço dele, que não vai expor a mãe dele e que vai estar lá quando ele ligar. O resto é verdade amarga, dita com jeito, que é melhor do que mentira doce.
+     타데우: 맞아. 규칙 2, 네 손에 있는 것만 약속해. 주소를 보호하고, 어머니를 노출하지 않고, 그가 전화할 때 거기 있겠다는 건 약속할 수 있어. 나머지는 쓰더라도 조심스럽게 전하는 진실이 달콤한 거짓보다 나아.
 
-032. KAIO: Então quem olha não precisa saber o que eu falo. Basta saber com quem eu ando. Isso é uma lição desagradável, Tadeu, mas tem lógica, e eu agradeço por ela ter chegado antes de a gente cometer um erro.
-     카이우: 그러니까 보는 사람은 내가 무슨 말을 하는지 몰라도 되네. 내가 누구와 다니는지만 알면 되고. 불쾌한 교훈이지만 논리가 있고, 우리가 실수하기 전에 와 줘서 고마워.
+032. KAIO: Entendi. Contato regular, sem pressionar, e anotar tudo o que ele me der, porque a doutora Helena vai querer saber de onde veio cada informação. Eu agradeço o toque antes de a gente cometer um erro, e você pode dobrar a sobremesa.
+     카이우: 알겠어. 정기적으로 접촉하되 압박하지 않고, 그가 주는 건 전부 적어 두자. 엘레나 박사님이 각 정보의 출처를 알고 싶어 하실 테니까. 실수하기 전에 짚어 줘서 고마워, 디저트는 두 배로 시켜도 돼.
 
 033. TADEU: De nada. E essa lição já tem mais de vinte anos de idade, só que cada geração acha que descobriu a roda. Agora termina o seu filé, que a chefa disse que vai falar de uma coisa que a incomoda.
      타데우: 별말씀을. 그리고 이 교훈은 이미 20년도 더 됐는데 세대마다 자기가 바퀴를 발명한 줄 알지. 이제 닭고기나 마저 먹어. 팀장님이 신경 쓰이는 일을 말씀하신다고 했으니까.
@@ -316,48 +317,48 @@
 095. KAIO: Nem pensa nisso agora. Se você entrar de novo, quem vigia o painel vai ver o acesso na mesma hora. Eu preciso que você continue morto no mundo digital, só vivo dentro desta varanda.
      카이우: 지금은 생각도 하지 마. 다시 들어가면 대시보드를 감시하는 사람이 바로 접속을 볼 거야. 넌 디지털 세계에서는 계속 죽은 사람이고, 이 베란다 안에서만 살아 있어야 해.
 
-### 장면 7 — 상파울루, 같은 베란다, 이어서 (기기 규율을 두두에게 가르친다)
-096. DUDU: Então o que eu faço com o meu celular, tipo, na prática? Eu tenho mil seguidores novos por hora, três ameaças por dia, e uma tia que manda coração em tudo que eu posto.
-     두두: 그럼 내 폰은 실제로 어떻게 해? 매시간 새 팔로워 천 명, 하루 협박 세 건, 내가 올리는 족족 하트를 보내는 이모가 있는데.
+### 장면 7 — 상파울루, 같은 베란다, 이어서 (카이우가 두두를 정보원으로 다룬다)
+096. DUDU: Então o que eu faço agora, tipo, na prática? Eu tenho mil seguidores novos por hora, três ameaças por dia, e uma tia que manda coração em tudo que eu posto.
+     두두: 그래서 지금 나는 뭘 해야 해, 그러니까 실제로? 한 시간에 새 팔로워가 천 명씩 늘고, 하루에 협박이 세 건이고, 내가 올리는 건 뭐든 하트를 보내는 이모가 있는데.
 
-097. KAIO: Primeiro, você para de postar. Segundo, você não apaga nada, porque apagar parece fuga. Terceiro, você deixa esse aparelho na cozinha, sempre, e usa só este outro aqui, que o Tadeu preparou, sem nenhuma conta sua dentro.
-     카이우: 첫째, 게시를 멈춰. 둘째, 아무것도 지우지 마, 지우면 도망 같아 보이니까. 셋째, 그 기기는 계속 주방에 두고 타데우가 준비한 이 다른 기기만 써. 네 계정은 하나도 안 들어 있어.
+097. KAIO: Primeiro, antes de qualquer instrução, eu quero te dizer o que eu posso e o que eu não posso prometer. Posso prometer que o seu endereço e a sua mãe ficam fora disso, e que eu atendo quando você ligar. Não posso prometer que você não vai ter que depor um dia.
+     카이우: 먼저 어떤 지시보다 앞서, 내가 약속할 수 있는 것과 없는 것을 말해 줄게. 네 주소와 어머니는 이 일에서 빼 주겠다, 네가 전화하면 받겠다는 건 약속해. 하지만 네가 언젠가 증언하지 않아도 된다는 건 약속 못 해.
 
-098. DUDU: Um celular sem conta é só um tijolo, mano. Como eu falo com minha mãe? Ela fica louca se eu sumo, e ela mora em Campinas.
-     두두: 계정 없는 폰은 벽돌일 뿐이야, 형. 엄마랑은 어떻게 통화해? 내가 사라지면 엄마는 미쳐 버리실 텐데, 캄피나스에 사시거든.
+098. DUDU: Pô, você é o primeiro cara que me fala "não sei" em vez de "relaxa". Todo mundo que me procura promete que vai ficar tudo bem, e aí some quando começa a dar problema.
+     두두: 와, "진정해" 대신 "몰라"라고 말해 준 사람은 네가 처음이야. 나한테 오는 사람들은 다 잘될 거라고 약속하고 문제가 생기면 사라져.
 
-099. KAIO: Você liga pra ela de um orelhão ou da casa de alguém de confiança, uma vez por dia, no mesmo horário, e diz que está fazendo um retiro. Retiro é uma palavra de que mãe gosta, principalmente se tiver igreja no meio.
-     카이우: 공중전화나 믿을 만한 사람 집에서 하루에 한 번 같은 시간에 전화해서 수련회 중이라고 말해. 수련회는 엄마들이 좋아하는 말이야, 특히 교회가 끼어 있으면.
+099. KAIO: Eu fico, mas tem uma regra que eu preciso que você aceite: a gente combina horário de contato e você não procura outra pessoa do meu lado. Uma pessoa só, uma voz só. Quanto menos gente sabe que você fala comigo, menos gente consegue te achar.
+     카이우: 나는 남아. 하지만 받아들여야 할 규칙이 있어. 연락 시간을 정하고, 우리 쪽의 다른 사람을 찾지 않는 거야. 한 사람, 한 목소리. 네가 나와 말한다는 걸 아는 사람이 적을수록 너를 찾는 사람도 적어.
 
-100. DUDU: Isso eu sei fazer, minha mãe vai achar lindo. Agora, e esse seu aparelho na mochila? Se ele tá desligado, por que você me falou que tem que deixar longe?
-     두두: 그건 할 줄 알아, 우리 엄마는 아름답다고 하실 거야. 근데 형 배낭 속 기기는? 꺼져 있는데 왜 멀리 두라고 했어?
+100. DUDU: Combinado. E se eu lembrar de alguma coisa de madrugada? Eu tenho mania de lembrar das coisas importantes às três da manhã, igual aquele áudio que eu esqueci de te contar.
+     두두: 그래. 새벽에 뭐가 기억나면? 난 중요한 건 새벽 세 시에 기억나는 버릇이 있어. 너한테 얘기하는 걸 깜빡한 그 음성처럼.
 
-101. KAIO: Porque desligado, de verdade, só quando a bateria sai, e muito aparelho moderno nem deixa a gente tirar. Então eu trato todo celular como um colega curioso que ouve atrás da porta. Eu não brigo com ele, eu só mudo de sala.
-     카이우: 정말로 꺼진 건 배터리를 뺐을 때뿐인데 요즘 기기는 빼지도 못하게 많이 돼 있어. 그래서 난 모든 휴대폰을 문 뒤에서 엿듣는 호기심 많은 동료처럼 대해. 싸우지 않고 방을 옮길 뿐이야.
+101. KAIO: Você escreve num papel, com a data, sem nome de ninguém, e guarda no bolso da calça que não vai lavar. Quando a gente falar, você me conta o que escreveu, e eu anoto no meu caderno com a data em que você disse. Assim, nada vira lembrança dobrada por medo.
+     카이우: 종이에 날짜와 함께, 아무 이름도 없이 적어서 빨지 않을 바지 주머니에 넣어 둬. 우리가 이야기할 때 적은 걸 말해 주면 나는 네가 말한 날짜와 함께 수첩에 적을게. 그러면 어떤 것도 두려움 때문에 왜곡된 기억이 되지 않아.
 
-102. DUDU: Ai, isso é bom. Um colega curioso atrás da porta. Eu vou usar numa piada, depois que isso tudo acabar. Se acabar.
-     두두: 아, 그거 좋다. 문 뒤의 호기심 많은 동료. 이 모든 게 끝나고 나면 개그에 써야겠어. 끝나기만 한다면.
+102. DUDU: Ai, isso é bom. Memória dobrada por medo. Eu vou usar numa piada, depois que isso tudo acabar. Se acabar.
+     두두: 아, 그거 좋다. 두려움 때문에 접힌 기억. 이 모든 게 끝나면 개그에 쓸 거야. 끝난다면.
 
-103. KAIO: Vai acabar. Mas, até lá, vamos combinar um sinal. Se alguém aparecer na sua porta dizendo que é da empresa de gás, da prefeitura ou da PF, você não abre, e manda uma mensagem de uma palavra só pelo aparelho limpo: "chuva".
-     카이우: 끝날 거야. 하지만 그때까지 신호를 정하자. 누가 가스 회사나 시청이나 PF라며 네 집 앞에 나타나면 문을 열지 말고 깨끗한 기기로 한 단어만 보내. "비".
+103. KAIO: Vai acabar. Mas, até lá, vamos combinar um sinal. Se alguém aparecer na sua porta dizendo que é da empresa de gás, da prefeitura ou da PF, você não abre, e manda uma mensagem de uma palavra só: "chuva".
+     카이우: 끝날 거야. 하지만 그때까지 신호를 하나 정하자. 누가 가스 회사나 시청, 연방경찰이라며 네 문 앞에 나타나면 열지 말고 한 단어짜리 메시지를 보내. "비"라고.
 
 104. DUDU: Chuva. Tá. E se eu mandar "chuva" e ninguém responder?
-     두두: 비. 알았어. 그런데 "비"라고 보냈는데 아무도 답이 없으면?
+     두두: 비. 알겠어. 그런데 "비"라고 보냈는데 아무도 답이 없으면?
 
 105. KAIO: Aí você sai pela porta dos fundos do prédio, pega o carro do seu vizinho, aquele que você já conhece, e vai direto pra casa do pastor Elias. Eu vou te dar o endereço escrito, e você decora, rasga e joga no vaso.
-     카이우: 그러면 건물 뒷문으로 나가서, 네가 이미 아는 이웃의 차를 타고 엘리아스 목사님 댁으로 바로 가. 주소는 적어서 줄 테니 외우고 찢어서 변기에 버려.
+     카이우: 그럼 건물 뒷문으로 나가서 이미 알고 있는 이웃 차를 타고 곧장 엘리아스 목사님 집으로 가. 주소는 적어서 줄게, 외우고 찢어서 변기에 버려.
 
 106. DUDU: O pastor? Aquele do vídeo dos grupos de igreja? Ele sabe de tudo isso?
-     두두: 목사님? 교회 단톡방 영상에 나온 그분? 이 모든 걸 알고 계셔?
+     두두: 목사님이요? 교회 단톡방 영상 속 그분? 그분이 이 모든 걸 알고 있어?
 
 107. KAIO: Ele sabe o suficiente pra ter começado a duvidar do que o telefone dele mostra. Ele me ligou ontem à noite, preocupado, e eu acho que ele pode ser a pessoa certa pra te abrigar. Não porque seja santo, mas porque ele tem coragem de mudar de ideia.
-     카이우: 자기 폰에 뜨는 걸 의심하기 시작할 만큼은 알아. 어젯밤에 걱정하면서 전화했고, 널 숨겨 줄 적임자일 수 있다고 생각해. 성인이라서가 아니라 생각을 바꿀 용기가 있어서.
+     카이우: 자기 휴대폰이 보여 주는 걸 의심하기 시작할 만큼은 알아. 어젯밤에 걱정이 돼서 전화했고, 나는 그분이 너를 품어 줄 적임자일 수 있다고 봐. 성인이라서가 아니라 생각을 바꿀 용기가 있어서야.
 
-108. DUDU: Tá, então a minha vida agora depende de um pastor, um aparelho-tijolo e uma palavra. Se a minha mãe soubesse, ela acenderia uma vela por semana.
-     두두: 그럼 내 목숨은 이제 목사님 한 분, 벽돌 폰 하나, 단어 하나에 달렸네. 우리 엄마가 아시면 일주일에 초를 하나씩 켜시겠다.
+108. DUDU: Tá, então a minha vida agora depende de um pastor, de uma palavra e de um cara que me diz "não sei". Se a minha mãe soubesse, ela acenderia uma vela por semana.
+     두두: 좋아, 그러니까 내 인생은 이제 목사님, 한 단어, 그리고 "몰라"라고 말하는 남자에게 달렸구나. 우리 엄마가 알면 매주 초를 켤 거야.
 
-109. KAIO: Ela provavelmente vai acender duas, e eu vou ajudar a pagar a cera. Agora vamos entrar, pegar o pen drive que eu trouxe, e copiar aquele arquivo da pasta de "fotos de viagem", sem deixar nenhuma cópia no seu computador.
-     카이우: 아마 두 개를 켜실 테고, 양초 값은 내가 보태 줄게. 이제 들어가서 내가 가져온 USB를 꺼내 "여행 사진" 폴더의 그 파일을 복사하자, 네 컴퓨터에는 복사본을 남기지 않고.
+109. KAIO: Ela provavelmente vai acender duas, e eu vou ajudar a pagar a cera. Agora vamos entrar, pegar o pen drive que eu trouxe, e copiar aquele arquivo da pasta de "fotos de viagem", com você ao meu lado e anotando a hora, sem deixar nenhuma cópia no seu computador.
+     카이우: 아마 두 개를 켤 거고, 초 값은 내가 보태 줄게. 이제 들어가서 내가 가져온 USB로 "여행 사진" 폴더의 그 파일을 복사하자. 네가 내 옆에서 시간을 적고, 네 컴퓨터엔 사본을 남기지 않고.
 
 ### 장면 8 — 상파울루, 두두의 집 앞 길과 호텔 방, 수요일 밤 (엘리아스 목사의 전화)
 110. ELIAS: Senhor Kaio, boa noite. Aqui é o pastor Elias, e eu peço perdão pela hora. Eu liguei pra este número porque o senhor disse que era o único em que podia confiar. Eu estou com a voz tremendo, o senhor me desculpe.

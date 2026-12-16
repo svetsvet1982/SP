@@ -3,15 +3,13 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 리우 보타포구 호텔, 투카 동네 네이지 부인의 아파트, 알보라다 건설사 센트로 본사 회의실 · 시점/날짜: 5월 마지막 주 수요일 밤~월요일 오전
 > - 등장인물: KAIO, HELENA, ORESTES(전화), DONA NEIDE, TADEU, JÚLIA, BRUNO, MARCOS VELOSO, ROBERTO FALCÃO, DIEGO PINHEIRO, RENATA GOUVEIA(필라르 엔지니어링 대표, 48세, 새 단역), SAMIRA(아랍어 통역사, 새 단역, 대사표기는 INTÉRPRETE), KARIM AL-NASSER(화상 참석, 리야드)
-> - 난이도: B2 · 첩보 기술: 서류 위조 판별(detecção de documento falso) — 종이·인쇄·번호·날짜·도장의 불일치를 체크리스트로 훑어 가짜 보증서를 가려내는 절차 · 일상 대화 장면: 장면 3(어머니와 이웃 제파 부인의 점심 식탁: 축구·종교·정치 수다)
+> - 난이도: B2 · 첩보 기술: 정보원 관리(administração de fonte) — 정보원의 동기·위험·가족 사정을 헤아려 접촉 빈도와 약속의 한계를 정하고 안전을 먼저 지키는 운용 기술 ·인쇄·번호·날짜·도장의 불일치를 체크리스트로 훑어 가짜 보증서를 가려내는 절차 · 일상 대화 장면: 장면 3(어머니와 이웃 제파 부인의 점심 식탁: 축구·종교·정치 수다)
 > - 말투·방언 포인트: 카이우는 리우식 "caraca", "pô", "tá ligado". 엘레나는 미나스식 "uai", "trem", "nó". 타데우는 "oxente", "visse?". 카림은 [em árabe]로 말하고 통역사가 포르투갈어로 옮긴다(통역은 짧고 정중한 문장). 네이지 부인은 리우 서민 동네의 따뜻한 수다.
 
 ## 핵심 표현
 - **letra miúda** — 깨알 같은 조항(계약서에서 눈에 안 띄게 불리한 내용을 적어 둔 작은 글씨)
 - **assinar embaixo** — 전적으로 동의하다, 보증하다(문자 그대로는 아래에 서명하다)
 - **rodar a baiana** — 소란을 피우다, 크게 화를 내며 난리 치다
-- **colocar as cartas na mesa** — 패를 다 까놓다, 솔직히 털어놓다
-- **meter o bedelho** — 남의 일에 끼어들다, 참견하다
 - **dar com os burros n'água** — 실패로 끝나다, 헛수고하다
 - **ficar em cima do muro** — 중립을 지키며 입장을 정하지 않다
 - **pôr a mão no fogo** — 장담하다(불에 손을 넣을 만큼 확신하다)
@@ -20,6 +18,7 @@
 - **nem a pau** — 절대 안 돼, 어림도 없다
 - **à primeira vista** — 첫눈에, 얼핏 보기에
 - **dar um jeitinho** — 요령껏 융통성 있게 해결하다
+- **administração de fonte** — 정보원 관리(동기·위험·접촉 빈도를 살피며 정보원을 보호하는 운용)
 - **ter um pé atrás** — 의심을 품다, 경계하다
 
 ## 대본
@@ -147,56 +146,54 @@
      네이지: 하느님이 너를 지켜 주시길, 아들아, 그리고 네 서명이 깨끗한 서류에만 찍히길. 이제 가렴, 호텔 도착하면 전화하고. 몇 시가 되든 깨어 있을게.
 
 
-### 장면 4 — 보타포구 호텔 스위트룸, 금요일 오후 (서류 위조 판별 교육)
+### 장면 4 — 보타포구 호텔 스위트룸, 금요일 오후 (정보원 관리 교육: 마르쿠스를 어떻게 지킬 것인가)
+039. TADEU: Pessoal, antes da aula do Kaio, uma notícia curta do laboratório de hotel. A carta de fiança bancária que o Marcos mandou tem doze dígitos, o banco emissor usa catorze, o dígito verificador não bate e o texto cita o aditivo quatro, que só foi assinado em outubro. À primeira vista parece normal, mas o diabo mora nos detalhes.
+     타데우: 여러분, 카이우의 수업 전에 호텔 실험실에서 나온 짧은 소식이에요. 마르쿠스가 보낸 은행 보증서는 열두 자리인데 발행 은행은 열네 자리를 쓰고, 검증 숫자도 안 맞고, 본문은 시월에야 서명된 추가 합의서 4호를 인용해요. 얼핏 보면 멀쩡하지만 문제는 디테일에 있어요.
 
-039. TADEU: Pessoal, olha o que eu trouxe de Brasília na mala: uma lupa de joalheiro, uma lanterna de luz ultravioleta e uma régua transparente. Hoje é dia de aula, e a matéria é uma só: documento falso. Quem sabe me dizer qual é o erro número um dos falsificadores?
-     타데우: 여러분, 제가 브라질리아에서 가방에 챙겨 온 걸 보세요. 보석상용 돋보기, 자외선 손전등, 투명 자 하나요. 오늘은 수업일이고 과목은 하나, 위조 서류입니다. 위조범의 첫 번째 실수가 뭔지 아는 분?
+040. BRUNO: Então a fiança é falsa, ou foi alterada depois. Isso é grave, e quem nos entregou o papel foi um homem com medo. Como a gente cuida dele sem estragar a coragem que ele tem?
+     브루누: 그러면 보증서는 가짜거나 나중에 고친 거네요. 심각한 일이고, 그 서류를 건넨 사람은 겁먹은 사람이에요. 그가 가진 용기를 해치지 않고 어떻게 그를 보살피죠?
 
-040. BRUNO: Eu arrisco: a assinatura? Na polícia a gente via muito falsário que imitava a assinatura direitinho, só que copiava o desenho e esquecia a pressão da caneta.
-     브루누: 제가 맞춰 보죠. 서명? 경찰에서는 서명 모양은 똑같이 베끼면서 펜 압력을 잊는 위조범을 많이 봤어요.
+041. KAIO: É exatamente a aula de hoje: administração de fonte. A fonte não é um arquivo, é uma pessoa, e o Marcos tem três coisas na cabeça ao mesmo tempo: motivação, risco e família.
+     카이우: 오늘 수업이 바로 그거예요, 정보원 관리. 정보원은 파일이 아니라 사람이고, 마르쿠스는 머릿속에 세 가지를 동시에 갖고 있어요. 동기, 위험, 가족이요.
 
-041. TADEU: Excelente, seu Bruno, mas é o erro número dois. O número um é achar que um documento precisa ser perfeito. O falsificador capricha na assinatura e descuida do papel, da numeração, da data. À primeira vista, tudo parece bom, mas o diabo mora nos detalhes.
-     타데우: 훌륭해요, 브루누 씨, 하지만 그건 두 번째 실수예요. 첫 번째는 서류가 완벽해야 한다고 생각하는 거예요. 위조범은 서명엔 공들이고 종이, 번호, 날짜엔 소홀하죠. 얼핏 보면 다 그럴듯하지만 문제는 디테일에 있어요.
+042. JÚLIA: A motivação eu anotei: ele disse que tem mais vergonha do que medo. Mas por que isso importa pra nós?
+     줄리아: 동기는 적어 뒀어요. 두려움보다 수치심이 더 크다고 했죠. 그런데 그게 우리에게 왜 중요하죠?
 
-042. JÚLIA: Então a ideia é fazer uma lista de verificação, em vez de confiar no olho. Eu gosto de listas. Qual é a ordem que o senhor recomenda, Tadeu?
-     줄리아: 그러니까 눈을 믿는 대신 체크리스트를 만든다는 거네요. 저는 목록을 좋아해요. 어떤 순서를 추천하세요, 타데우?
+043. KAIO: Porque quem sabe por que a fonte fala sabe o que pode estragar a relação. O Marcos fala por culpa e por orgulho de engenheiro. Se a gente tratar ele como delator, perde ele. Se tratar como colega que tem razão, ele continua.
+     카이우: 정보원이 왜 말하는지 알면 무엇이 관계를 망치는지 알기 때문이에요. 마르쿠스는 죄책감과 엔지니어의 자부심으로 말해요. 밀고자 취급하면 잃고, 옳은 말을 하는 동료로 대하면 계속 가요.
 
-043. TADEU: Cinco passos, sempre na mesma ordem. Um, o papel: toque, peso, marca d'água contra a luz. Dois, a impressão: letra com falhas ou bordas serrilhadas sob a lupa. Três, os números: sequência, dígito verificador, QR code que leva a algum lugar. Quatro, as datas. Cinco, os carimbos e selos.
-     타데우: 다섯 단계, 항상 같은 순서로요. 하나, 종이. 촉감, 무게, 빛에 비춘 워터마크. 둘, 인쇄. 돋보기로 글자 결함이나 들쭉날쭉한 가장자리를 봐요. 셋, 번호. 순서, 검증 자릿수, 어딘가로 이어지는 QR 코드. 넷, 날짜. 다섯, 도장과 인장.
+044. BRUNO: Na polícia, informante era pago e pronto. Dinheiro resolvia metade dos casos e estragava a outra metade.
+     브루누: 경찰에서는 정보원에게 돈을 주면 끝이었습니다. 돈이 사건의 절반을 해결하고 나머지 절반을 망쳤죠.
 
-044. KAIO: E eu tenho um documento de verdade pra gente treinar. O Marcos mandou ontem uma carta de fiança bancária que a Alvorada apresentou ao órgão público no ano passado. Está aqui no meu telefone, e a gente imprimiu em preto e branco.
-     카이우: 연습할 진짜 서류가 있어요. 마르쿠스가 어제 작년에 알보라다가 공공 기관에 제출한 은행 보증서 사본을 보냈어요. 제 휴대폰에 있고 흑백으로 인쇄했습니다.
+045. KAIO: Aqui dinheiro está fora de questão, porque transforma uma testemunha em mercadoria e destrói o valor jurídico do que ele entrega. A recompensa do Marcos é ser ouvido, saber o que acontece com o que ele deu, e voltar pra casa em segurança.
+     카이우: 여기서 돈은 논외예요. 증인을 상품으로 만들고 그가 건넨 것의 법적 가치를 없애니까요. 마르쿠스의 보상은 말을 들어 주는 것, 자기가 준 것이 어떻게 되는지 아는 것, 안전하게 집에 돌아가는 거예요.
 
-045. TADEU: Beleza, vamos de passo um. Em preto e branco eu não vejo cor, mas dá pra ver o peso do papel e a marca d'água, se a gente levar contra a janela. Júlia, pega aí e me diz o que você vê.
-     타데우: 좋아요, 첫 단계로 가죠. 흑백이라 색은 못 보지만 창에 대면 종이 무게와 워터마크는 보여요. 줄리아, 받아서 뭐가 보이는지 말해 봐요.
+046. JÚLIA: E sobre o risco? A gente pode prometer que ele não vai ser descoberto?
+     줄리아: 위험은요? 그가 들키지 않을 거라고 약속할 수 있나요?
 
-046. JÚLIA: Papel normal, nada de marca d'água visível. Mas isso é uma cópia, então não dá pra concluir nada. No original, uma fiança bancária séria deveria ter papel de segurança, né?
-     줄리아: 보통 종이고 보이는 워터마크는 없어요. 하지만 사본이라 결론 낼 순 없어요. 원본이라면 진짜 은행 보증서는 보안 용지여야 하죠, 맞죠?
+047. KAIO: Nunca. Promessa que a gente não controla é a pior coisa que um oficial pode fazer. A gente promete só o que depende da gente: contato mínimo, canal seguro, aviso antes de qualquer passo e um jeito de sair se a coisa ficar ruim.
+     카이우: 절대 안 돼요. 우리가 통제하지 못하는 약속은 담당관이 할 수 있는 최악이에요. 우리 손에 달린 것만 약속해요. 최소한의 접촉, 안전한 채널, 모든 단계 전의 사전 통보, 상황이 나빠지면 빠져나갈 길이요.
 
-047. TADEU: Isso mesmo, só que o banco emite digital hoje em dia, e o papel vira detalhe. Então vamos pro passo três, que é mais útil: a numeração. Olha o número da fiança, e me diz se bate com o padrão do banco que assina.
-     타데우: 맞아요, 요즘 은행은 디지털로 발급해서 종이는 부차적이에요. 그럼 더 유용한 세 번째 단계로 갑시다. 번호요. 보증서 번호를 보고 서명한 은행의 규격과 맞는지 말해 봐요.
+048. TADEU: E regra de ouro do contato: ritmo previsível pro Marcos e imprevisível pra quem vigia. A gente fala quando combinou, e se ele precisar, tem um número de emergência que só toca na minha mesa.
+     타데우: 접촉의 황금률도 있어요. 마르쿠스에게는 예측 가능하고 감시자에게는 예측 불가능한 리듬이요. 약속한 때에만 얘기하고, 필요하면 내 책상에서만 울리는 비상 번호가 있어요.
 
-048. BRUNO: A numeração tem doze dígitos, mas eu notei que as fianças que eu já vi, em outros casos, tinham catorze. E o dígito verificador, aquele de depois do traço, não faz sentido pra mim.
-     브루누: 번호가 열두 자리인데, 제가 다른 사건에서 본 보증서는 열네 자리였어요. 그리고 대시 뒤의 검증 자릿수는 제게는 말이 안 돼 보입니다.
+049. BRUNO: E se ele quiser ligar toda hora pra desabafar? Eu já tive informante que me ligava às três da manhã só pra dizer que estava com medo.
+     브루누: 그가 수시로 전화해서 하소연하려 하면요? 새벽 세 시에 겁난다고만 말하려고 전화한 정보원도 있었어요.
 
-049. TADEU: Bingo! O Bruno viu o que eu estava esperando. Segundo o Marcos, o banco emissor usa catorze dígitos, e um dígito verificador calculado por uma fórmula. Eu vou rodar a fórmula no computador, e se o resultado não bater, a fiança é suspeita.
-     타데우: 맞혔어요! 브루누가 제가 기다리던 걸 봤네요. 마르쿠스에 따르면 발급 은행은 열네 자리에 공식으로 계산한 검증 자릿수를 써요. 컴퓨터로 공식을 돌려 결과가 안 맞으면 그 보증서는 의심스럽습니다.
+050. KAIO: Aí a gente conversa sobre isso com carinho. Medo também é informação, mas a frequência combinada protege os dois. Ligação demais deixa rastro, e rastro é exatamente o que ele não pode ter.
+     카이우: 그땐 따뜻하게 얘기해요. 두려움도 정보이지만 약속한 빈도가 둘을 지켜 줘요. 전화가 너무 많으면 흔적이 남고, 흔적은 그가 가장 가지면 안 되는 거예요.
 
-050. JÚLIA: Enquanto o senhor calcula, eu olhei as datas. A fiança foi emitida em março de dois mil e vinte e três, mas o texto fala do aditivo número quatro, que, segundo a cronologia do Marcos, foi assinado só em outubro. Uma fiança que cita um aditivo futuro?
-     줄리아: 계산하시는 동안 날짜를 봤어요. 보증서는 이천이십삼 년 삼월에 발급됐는데 본문은 사호 추가 합의서를 언급해요, 마르쿠스의 연표로는 사호는 시월에야 서명됐고요. 미래 합의서를 인용하는 보증서가 있나요?
+051. JÚLIA: Então o trabalho é parte técnica, parte cuidado. Eu fico com a pergunta que a gente faz toda vez que desliga: ele está mais seguro hoje do que estava ontem?
+     줄리아: 그러니까 일의 일부는 기술이고 일부는 배려네요. 전화를 끊을 때마다 던질 질문은 이거예요. 그는 어제보다 오늘 더 안전한가?
 
-051. KAIO: Caraca, boa, Júlia. Esse é o tipo de falha que a gente chama de anacronismo documental. Quando um papel conhece o futuro, ou foi feito depois, ou alguém voltou no tempo.
-     카이우: 와, 훌륭해요, 줄리아. 그런 결함을 서류 시대착오라고 불러요. 서류가 미래를 안다면 나중에 만들어졌거나 누가 시간을 거슬러 간 거죠.
+052. KAIO: Essa é a pergunta certa, Júlia, e eu quero que ela fique no fim de todo relatório. Se a resposta for não, o que a gente fez de bom não valeu.
+     카이우: 그게 맞는 질문이에요, 줄리아. 모든 보고서 끝에 그 질문을 두고 싶어요. 대답이 아니라면 우리가 잘한 일도 소용없어요.
 
-052. TADEU: E o resultado da fórmula chegou: não bate. O dígito verificador deveria ser sete e está escrito três. Gente, essa fiança é falsa. Ou, pelo menos, é uma fiança alterada depois de emitida. E eu aposto que o banco nunca viu isso.
-     타데우: 공식 결과가 나왔어요, 안 맞아요. 검증 자릿수는 칠이어야 하는데 삼이라고 적혀 있어요. 여러분, 이 보증서는 가짜예요. 아니면 최소한 발급 후에 변조된 보증서요. 은행은 이걸 본 적도 없을 거라는 데 걸게요.
-
-053. BRUNO: Se a Alvorada apresentou uma fiança falsa a um órgão público, então a nossa história de seguradora deixa de ser só cobertura e vira motivo verdadeiro. Alguém precisa conferir isso de verdade.
-     브루누: 알보라다가 공공 기관에 가짜 보증서를 제출했다면 우리의 보험사 이야기는 단순한 커버가 아니라 진짜 이유가 돼요. 누군가는 이걸 진짜로 확인해야 해요.
+053. BRUNO: Entendido. E a fiança falsa? A nossa história de seguradora deixa de ser só cobertura e vira motivo verdadeiro. Alguém precisa conferir isso de verdade.
+     브루누: 알겠습니다. 그럼 가짜 보증서는요? 우리 보험사 설정은 단지 위장이 아니라 진짜 명분이 돼요. 누군가 진짜로 확인해야 해요.
 
 054. KAIO: Exatamente. Por isso a carta de parecer técnico que vamos entregar na segunda-feira pede uma coisa simples: cópia autenticada da fiança vigente. Se eles entregarem a original, comparamos. Se resistirem, já ficou claro.
-     카이우: 바로 그래서 월요일에 전달할 기술 의견서는 간단한 걸 요구해요. 유효한 보증서의 인증 사본이요. 원본을 내면 비교하고, 저항하면 이미 분명해지는 거죠.
-
+     카이우: 맞아요. 그래서 월요일에 낼 기술 의견서는 간단한 걸 요구해요. 유효한 보증서의 인증 사본이요. 원본을 내면 비교하고, 버티면 이미 답이 나온 거예요.
 
 ### 장면 5 — 호텔 스위트룸, 토요일 오전 (월요일 회의 예행연습)
 

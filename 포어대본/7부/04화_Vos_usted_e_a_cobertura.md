@@ -419,8 +419,8 @@
 129. KAIO: Boa noite, Tadeu. E, olha, obrigado por não deixar eu dormir tranquilo. É uma ironia, mas é um favor.
      카이우: 잘 자, 타데우. 그리고 나를 편하게 못 자게 해 줘서 고마워. 아이러니지만 호의야.
 
-130. TADEU: Disponha, visse? Amanhã a gente fala sobre o piloto lá de Santa Cruz, que a Camila já mandou o nome. Chama-se Wilmer Choque, e pelo que eu vi, é gente fina, mas não confia em ninguém.
-     타데우: 천만에, 알지? 내일은 산타크루스의 조종사 얘기를 하자, 카밀라가 이름을 이미 보냈어. 윌메르 초케라고 하고, 내가 본 바로는 좋은 사람이지만 아무도 믿지 않아.
+130. TADEU: Disponha, visse? Amanhã a gente fala de novo do piloto de Santa Cruz, o Wilmer Choque, que a Camila acha que topa um segundo encontro num lugar mais seguro que o mercado. Pelo que eu vi, é gente fina, mas não confia em ninguém.
+     타데우: 천만에, 알지? 내일은 산타크루스의 조종사 윌메르 초케 얘기를 다시 하자. 카밀라는 시장보다 안전한 곳에서 두 번째로 만나는 데 응할 거라고 봐. 내가 본 바로는 좋은 사람인데 아무도 안 믿어.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 돈 에르난이 카이우가 말하기 전에 "남쪽"을 먼저 언급한 점(카밀라의 실수로 설명되지만 완전히 해소되지 않음). 호텔 투숙 기록을 2시 5분에 조회한 유령 여행사 계정. 카이우가 가족 통화에서 리스본 출장 가능성을 말한 것을 이카루가 기억한다.

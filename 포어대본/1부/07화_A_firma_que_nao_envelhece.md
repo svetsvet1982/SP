@@ -3,7 +3,7 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아 ABIN 사무실·감정 실험실·검찰청 근처 카페·빵집, 마나우스(전화 연결) · 시점/날짜: 1부 2막 시작부, 월요일부터 금요일까지 한 주
 > - 등장인물: 카이우, 엘레나, 타데우, 네이지 부인(전화), 티앙 푸르타두, 마를레니 킨탕 검사, 제 두 히우(전화)
-> - 난이도: A2 · 첩보 기술: 서류 위조 판별(documentoscopia) — 서명의 압력·잉크·인장·종이·일련번호를 비교해 복사·인쇄된 서명을 가려낸다 · 일상 대화 장면: 장면 4(어머니와 전화, 축구·음식), 장면 5(카페 점심, 정치 농담)
+> - 난이도: A2 · 첩보 기술: 정보원 관리(gestão de fonte) — 정보원의 동기·잃을 것·연락 규칙·경비 지급 한도를 카드로 정리하고, 이미 감수한 위험보다 큰 것을 요구하지 않는다 · 일상 대화 장면: 장면 4(어머니와 전화, 축구·음식), 장면 5(카페 점심, 정치 농담)
 > - 말투·방언 포인트: 엘레나의 "uai", "trem", "nó"(미나스), 타데우의 "oxente", "visse?"(페르남부쿠), 카이우의 "caraca", "pô", "bora"(리우), 제 두 히우는 마나우스 억양의 느긋한 말투
 
 ## 핵심 표현
@@ -11,10 +11,10 @@
 - **igualzinha** — 똑같은, 판박이로 (지소형, 구어)
 - **de próprio punho** — 직접 손으로 (서명·글씨를 직접 쓴다는 뜻)
 - **a gente** — 우리 (구어에서 nós 대신 씀)
-- **tirar a prova** — 확인해 보다, 검증하다
+- **ficha de fonte** — 정보원 관리 카드
 - **pelo visto** — 보아하니, 아무래도
 - **dá um jeito** — 방법을 찾다, 어떻게든 해결하다 (dar um jeito)
-- **não faz sentido** — 말이 안 된다
+- **ajuda de custo** — 경비 보조금
 - **estou de olho** — 주시하고 있다 (estar de olho)
 - **fico com medo** — 겁이 난다 (ficar com medo)
 - **cai a ficha** — (뒤늦게) 깨닫다 (cair a ficha)
@@ -73,99 +73,99 @@
      타데우: 맡겨 주세요. 가짜 서류는 인내심으로 잡는 건데, 제가 제일 많은 게 인내심이에요.
 
 
-### 장면 2 — ABIN 감정 실험실, 월요일 오전 (확대경 아래에서 서명의 인쇄 흔적을 찾는다)
-016. TADEU: Chegamos. Coloca as luvas, Kaio, e não encosta o dedo no papel, que a gordura da mão estraga a prova.
-     타데우: 도착했어요. 장갑 껴요, 카이우. 그리고 종이에 손가락 대지 마요. 손의 기름기가 증거를 망쳐요.
+### 장면 2 — ABIN, sala de casos, segunda-feira de manhã (엘레나와 카이우가 티앙이라는 정보원의 관리 카드를 만든다)
 
-017. KAIO: Tô com as luvas. Esse microscópio é novo? Parece daqueles de filme, com luzinha azul e tudo.
-     카이우: 장갑 꼈어요. 이 현미경 새거예요? 영화에 나오는 것처럼 파란 불까지 달렸네요.
+016. TADEU: Antes de a dona Helena entrar, o resultado do laboratório, em dez segundos. A assinatura do alvará é impressa a toner, o papel é mais novo que a data do documento e o carimbo é verdadeiro. Igualzinha a uma cópia colada num documento oficial.
+     타데우: 엘레나 팀장님 들어오시기 전에 연구소 결과를 10초로 말할게. 허가서 서명은 토너로 인쇄된 거고, 종이는 문서 날짜보다 새것이고, 도장은 진짜야. 공식 문서에 붙인 복사본이랑 똑같아.
 
-018. TADEU: Novinho em folha, arretado, né? Agora olha aqui: quando alguém assina de verdade, a caneta aperta o papel e deixa um sulco, uma espécie de caminho fundo.
-     타데우: 완전 새것이고 끝내주죠? 자, 여기 봐요. 사람이 진짜로 서명하면 펜이 종이를 눌러서 홈, 그러니까 깊은 길 같은 자국이 남아요.
+017. KAIO: Então a gente precisa de alguém de dentro que explique como esse papel entrou no instituto. E o único que fala comigo é o seu Tião, que está com medo de tudo, até do próprio celular.
+     카이우: 그럼 그 서류가 어떻게 연구소에 들어왔는지 설명해 줄 내부 사람이 필요해. 그런데 나랑 말하는 사람은 티앙 씨뿐이고, 그분은 휴대폰까지 포함해서 모든 걸 무서워하잖아.
 
-019. KAIO: Entendi. Então a tinta fica dentro do sulco, e o traço tem um fundo, tipo uma estradinha.
-     카이우: 알겠어요. 그럼 잉크가 홈 안에 고이고, 선에 깊이가 있는 거네요. 작은 길처럼요.
+018. HELENA: Bom dia. Eu ouvi o fim da conversa, e é exatamente por isso que a gente vai trabalhar o seu Tião como fonte, e não como alvo. Sente, Kaio, e abra um caderno. Hoje a gente faz a ficha dele.
+     엘레나: 좋은 아침이에요. 대화 끝부분을 들었는데, 그래서 우리가 티앙 씨를 표적이 아니라 정보원으로 관리하는 거예요. 앉아요, 카이우, 공책을 펴요. 오늘은 그의 카드를 만들 거예요.
 
-020. TADEU: Isso! Agora vê a assinatura do alvará. Não tem sulco nenhum, o traço está liso por cima, como se alguém tivesse pintado em cima do papel.
-     타데우: 맞아요! 이제 허가서의 서명을 봐요. 홈이 전혀 없고 선이 위에 매끈하게 놓여 있어요. 누가 종이 위에 그려 놓은 것처럼요.
+019. KAIO: Ficha de fonte, certo. Primeiro campo: quem é ele. Sebastião Furtado, cinquenta e sete anos, servidor do IFAN em Manaus há vinte e oito, casado com a Lúcia, uma filha que estuda em Belém.
+     카이우: 정보원 카드요, 알겠습니다. 첫 항목은 누구인가. 세바스치앙 푸르타두, 57세, 마나우스 IFAN 근무 28년, 아내 루시아, 벨렝에서 공부하는 딸 하나.
 
-021. KAIO: Então ninguém assinou de próprio punho. Isso foi impresso por uma impressora ou carimbado.
-     카이우: 그럼 직접 손으로 서명한 사람은 없다는 거네요. 프린터로 찍었거나 도장으로 찍은 거예요.
+020. HELENA: Bom. Segundo campo, e é o mais importante: por que ele fala com você? Uma fonte que a gente não entende é uma fonte que a gente perde. É dinheiro, é raiva, é medo ou é consciência?
+     엘레나: 좋아요. 두 번째 항목이자 가장 중요한 건, 왜 그가 당신과 말하는가예요. 이해하지 못하는 정보원은 놓치는 정보원이죠. 돈인가, 분노인가, 두려움인가, 양심인가요?
 
-022. TADEU: Impresso a laser. Olha os pontinhos pretos, bem pequenos, que formam o traço. É toner, não é tinta de caneta.
-     타데우: 레이저 인쇄예요. 선을 이루는 아주 작은 검은 점들 보이죠? 펜 잉크가 아니라 토너예요.
+021. KAIO: Dinheiro não é, ele recusou até o café que eu paguei. Raiva também não, ele é tímido demais. Eu acho que é consciência misturada com medo: ele deixou a data errada de propósito no livro, pra alguém um dia reparar.
+     카이우: 돈은 아니에요, 제가 산 커피도 거절했어요. 분노도 아니고요, 너무 소심하니까. 양심에 두려움이 섞인 거라고 생각해요. 누군가 알아채 주길 바라며 일부러 장부에 틀린 날짜를 남겼거든요.
 
-023. KAIO: E o carimbo redondo do IFAN? O carimbo também pode ser falso?
-     카이우: 그럼 IFAN의 동그란 인장은요? 인장도 가짜일 수 있나요?
+022. HELENA: Consciência com medo é a fonte mais valiosa e a mais frágil. Terceiro campo: o que ele tem a perder. O emprego, o plano de saúde e a segurança da família. Regra de ouro: nunca peça a uma fonte uma coisa maior do que o risco que ela já assumiu.
+     엘레나: 두려움이 섞인 양심은 가장 값진 동시에 가장 약한 정보원이에요. 세 번째 항목은 그가 잃을 것. 직장, 건강보험, 가족의 안전이죠. 황금률은 정보원이 이미 감수한 위험보다 큰 것을 요구하지 않는 거예요.
 
-024. TADEU: Pode. Mas esse parece verdadeiro. A borda está um pouco torta, com uma falhinha no "N", igual a todos os carimbos que o escritório de Manaus usa.
-     타데우: 그럴 수 있죠. 그런데 이건 진짜 같아요. 테두리가 조금 비뚤고 "N"에 작은 흠이 있는데, 마나우스 사무소가 쓰는 모든 인장이 그래요.
+023. TADEU: Oxente, e eu aprendi isso do jeito difícil. Uma vez pedi pra uma fonte tirar foto de um arquivo e ela chorou no telefone. Tirei a tarefa dela, e ela me deu um bolo de milho no mês seguinte, visse?
+     타데우: 아이고, 나는 그걸 어렵게 배웠어요. 한번은 정보원에게 파일 사진을 찍어 오라고 했다가 전화에서 울더라고요. 일을 거둬 줬더니 다음 달에 옥수수 케이크를 줬어요, 알겠죠?
 
-025. KAIO: Então o carimbo é verdadeiro e a assinatura foi colada depois. Parece que o documento tem duas histórias.
-     카이우: 그러니까 인장은 진짜고 서명은 나중에 붙여졌다는 거네요. 이 문서에 두 가지 이야기가 있는 셈이에요.
+024. KAIO: Quarto campo, então: como a gente fala com ele. Telefone só o descartável, só em horário combinado, sem mensagem de texto com nome. E o encontro nunca é no escritório dele.
+     카이우: 그럼 네 번째 항목은 어떻게 연락하는가. 전화는 일회용만, 약속한 시간에만, 이름이 들어간 문자는 안 돼요. 그리고 만남은 절대 그의 사무실에서 하지 않고요.
 
-026. TADEU: Duas histórias, exatamente. Agora a terceira prova: vou levantar a folha contra a luz para ver a marca-d'água.
-     타데우: 두 가지 이야기, 정확해요. 이제 세 번째 증거예요. 종이를 빛에 대고 워터마크를 볼게요.
+025. HELENA: E quando ele chega, você trata como a pessoa que ele é, não como um arquivo. Pergunta pela filha, paga a passagem de ônibus, agradece a cada vez. Fonte que se sente usada vai embora, ou pior, conta pra alguém.
+     엘레나: 그리고 그가 오면 파일이 아니라 한 사람으로 대해요. 딸 안부를 묻고, 버스비를 내 주고, 매번 고마워하고요. 이용당한다고 느끼는 정보원은 떠나거나 더 나쁘게는 누군가에게 말해 버려요.
 
-027. KAIO: O que você está vendo? Fala, que eu estou curioso.
-     카이우: 뭐가 보여요? 말해 봐요, 궁금해 죽겠어요.
+026. KAIO: Paga a passagem, entendi. Mas e se ele pedir dinheiro de verdade um dia? Eu não quero que a gente compre a consciência de ninguém.
+     카이우: 버스비를 내 준다, 알겠습니다. 그런데 언젠가 진짜 돈을 달라고 하면요? 누구의 양심도 사고 싶지 않아요.
 
-028. TADEU: A marca-d'água é de um papel que só começou a ser vendido há dois anos. Só que o alvará diz que foi emitido há seis. Não faz sentido.
-     타데우: 워터마크가 이 년 전부터 팔리기 시작한 종이 거예요. 그런데 허가서에는 육 년 전에 발급됐다고 적혀 있어요. 말이 안 되죠.
+027. HELENA: Pagamos despesa, nunca pagamos a verdade. Ajuda de custo com recibo e limite pequeno, e tudo escrito na ficha. Se um dia ele precisar de mais, é sinal de que o problema dele cresceu, e a gente trata o problema, não o preço.
+     엘레나: 우리는 경비를 지급하지 진실을 사지 않아요. 영수증이 있는 소액 경비를 지급하고 모든 건 카드에 적어요. 언젠가 더 필요하다면 그의 문제가 커졌다는 신호이니, 값이 아니라 문제를 다루는 거예요.
 
-029. KAIO: Caraca, então o alvará foi feito depois e a data foi voltada para trás. Isso muda tudo, mermão.
-     카이우: 세상에, 그럼 허가서는 나중에 만들어졌고 날짜만 거슬러 올려 놓은 거네요. 이러면 모든 게 달라지는데요, 친구.
+028. TADEU: Quinto campo é o meu: o risco. Eu pesquisei os últimos três meses das ligações da repartição, e o seu Tião é o único que não apagou nenhum registro. Quem apaga some, quem guarda vira alvo.
+     타데우: 다섯 번째 항목은 내 거야, 위험. 지난 3개월 동안 사무실 통화 내역을 조사했는데 티앙 씨는 기록을 하나도 지우지 않은 유일한 사람이야. 지우는 사람은 사라지고 보관하는 사람은 표적이 돼.
 
-030. TADEU: Muda mesmo. Vou escrever o laudo agora, com fotos de cada prova, e você assina como testemunha da perícia.
-     타데우: 정말 달라져요. 지금 감정서를 쓸게요. 증거마다 사진을 붙일 거고, 카이우가 감정 입회인으로 서명해요.
+029. HELENA: Então o risco dele é alto, e o nosso dever é proporcional. Kaio, eu quero uma frase pra você repetir antes de cada contato. "Eu não preciso do que ele sabe mais do que ele precisa de ficar em paz."
+     엘레나: 그럼 그의 위험은 높고 우리의 의무도 거기에 비례해요. 카이우, 매번 접촉 전에 되뇔 문장 하나를 원해요. "나는 그가 아는 것이 필요한 만큼, 그가 평안한 것이 필요하다."
 
+030. KAIO: Uma frase bonita e difícil. Eu vou escrever no começo do caderno, bem em cima, pra não esquecer nem quando estiver com pressa.
+     카이우: 아름답고 어려운 문장이네요. 서두를 때도 잊지 않게 공책 맨 위에 적어 둘게요.
 
-### 장면 3 — 브라질리아, 검찰청 앞 회의실, 월요일 오후 (마를레니 검사에게 감정 결과를 설명한다)
-031. MARLENE: Boa tarde, senhor Kaio. A minha agenda está bem apertada hoje, então me diga logo: o que o laudo mostra?
-     마흘레니: 안녕하세요, 카이우 씨. 오늘 제 일정이 아주 빡빡하니 바로 말씀해 주세요. 감정서에 뭐라고 나와 있나요?
+031. TADEU: Agora que a ficha está pronta, eu posso arquivar? Ela fica no cofre da sala, e só nós três temos a senha. Nem o diretor tem acesso.
+     타데우: 카드가 완성됐으니 보관할까요? 사무실 금고에 두고, 비밀번호는 우리 셋만 알아요. 국장님도 접근 못 해요.
 
-032. KAIO: Boa tarde, doutora Marlene. O laudo mostra três coisas: a assinatura foi impressa, o papel é mais novo que a data do documento e o carimbo é verdadeiro.
-     카이우: 안녕하세요, 마를레니 검사님. 감정서는 세 가지를 보여 줍니다. 서명은 인쇄된 것이고, 종이는 문서 날짜보다 새것이며, 인장은 진짜라는 것입니다.
+032. HELENA: Arquive. E agora vá se arrumar, Kaio, que o seu horário na doutora Marlene é às duas, e ela não gosta de gente que chega depois dela.
+     엘레나: 보관해요. 이제 준비하러 가요, 카이우, 마를레니 검사님과 2시 약속인데 그분은 자기보다 늦게 오는 사람을 싫어해요.
 
-033. MARLENE: Carimbo verdadeiro e assinatura impressa. Isso significa que alguém de dentro do IFAN, ou com acesso ao IFAN, preparou o documento.
-     마흘레니: 인장은 진짜고 서명은 인쇄됐다. 즉 IFAN 내부 사람이거나 IFAN에 접근할 수 있는 사람이 문서를 만들었다는 뜻이군요.
+### 장면 3 — 브라질리아, 검찰청 앞 회의실, 월요일 오후 (마를레니 검사에게 정보원과 증인의 차이를 설명한다)
 
-034. KAIO: É o que eu acho também, doutora. Só que ainda não sei quem fez, e não tenho como provar que o general sabia disso.
-     카이우: 저도 같은 생각입니다, 검사님. 다만 누가 만들었는지는 아직 모르고, 장군이 알고 있었다는 것도 증명할 수 없습니다.
+033. MARLENE: Boa tarde, senhor Kaio. A minha agenda está bem apertada hoje, então me diga logo: o que o laudo mostra, e o que o senhor Tião tem a ver com isso?
+     마를레니: 안녕하세요, 카이우 씨. 오늘 일정이 아주 빡빡하니 바로 말해 주세요. 감정서는 무엇을 보여 주고, 티앙 씨는 거기에 무슨 관련이 있나요?
 
-035. MARLENE: Pois é, essa é a diferença entre suspeita e acusação. Para abrir o processo eu preciso de um documento original assinado de verdade pelo general, para comparar.
-     마흘레니: 그래요, 그게 의심과 기소의 차이죠. 소송을 열려면 장군이 진짜로 서명한 원본 문서가 있어야 비교할 수 있어요.
+034. KAIO: Boa tarde, doutora Marlene. O laudo mostra três coisas: a assinatura foi impressa, o papel é mais novo que a data do documento e o carimbo é verdadeiro. O senhor Tião é quem registrou o documento no livro.
+     카이우: 안녕하세요, 마를레니 검사님. 감정서는 세 가지를 보여 줍니다. 서명은 인쇄됐고, 종이는 문서 날짜보다 새것이며, 도장은 진짜예요. 티앙 씨는 그 문서를 대장에 등록한 사람입니다.
 
-036. KAIO: A gente tem uma carta antiga dele, de quando era comandante. Foi escrita com caneta tinteiro, e dá para ver o sulco no papel.
-     카이우: 장군이 지휘관이던 시절의 옛 편지가 있습니다. 만년필로 쓴 것이고 종이에 홈이 보입니다.
+035. MARLENE: Carimbo verdadeiro e assinatura impressa. Isso significa que alguém de dentro do IFAN preparou o documento. E o senhor Tião, na minha opinião, é a testemunha mais importante que o caso pode ter.
+     마를레니: 진짜 도장에 인쇄된 서명이라면 IFAN 내부의 누군가가 서류를 준비했다는 뜻이죠. 그리고 제 생각에 티앙 씨는 이 사건이 가질 수 있는 가장 중요한 증인이에요.
 
-037. MARLENE: Ótimo. Mande a carta para a minha equipe com a cadeia de custódia completa: quem pegou, quando pegou e onde ficou guardada.
-     마흘레니: 좋아요. 그 편지를 보관 이력 전체와 함께 우리 팀에 보내세요. 누가 언제 가져갔고 어디에 보관됐는지요.
+036. KAIO: É aí que eu quero conversar com a senhora. Na nossa equipe, o seu Tião é fonte. Na sua mesa, ele pode virar testemunha. Mas fonte e testemunha não são a mesma coisa, e o caminho de uma pra outra assusta ele.
+     카이우: 그 부분을 검사님과 얘기하고 싶습니다. 저희 팀에서 티앙 씨는 정보원이에요. 검사님 책상에서는 증인이 될 수 있고요. 하지만 정보원과 증인은 같지 않고, 하나에서 다른 하나로 가는 길을 그는 무서워해요.
 
-038. KAIO: Já tenho essa lista pronta. Cada passo está anotado, com data, hora e assinatura de quem assinou.
-     카이우: 그 목록은 이미 준비돼 있습니다. 모든 단계가 날짜, 시간, 서명자 서명과 함께 기록돼 있어요.
+037. MARLENE: Eu entendo a diferença. Fonte fala em segredo, testemunha fala no processo, com nome, data e assinatura. Pra mim, o medo dele é razoável. Mas eu não posso prometer sigilo eterno, o juiz pode exigir o nome.
+     마를레니: 차이는 이해해요. 정보원은 비밀로 말하고 증인은 사건 안에서 이름과 날짜와 서명으로 말하죠. 그의 두려움은 합리적이에요. 하지만 영구 비밀을 약속할 수는 없고 판사가 이름을 요구할 수 있어요.
 
-039. MARLENE: Gostei do seu cuidado. Muita gente erra nisso e depois o juiz joga fora a prova inteira.
-     마흘레니: 꼼꼼함이 마음에 드네요. 많은 사람이 그 부분에서 실수하고, 그러면 판사가 증거를 통째로 버립니다.
+038. KAIO: Então eu peço uma coisa: que a senhora nunca o procure diretamente sem passar por mim. Se ele receber uma intimação de surpresa na repartição, vai se fechar, e a gente perde a única pessoa que fala.
+     카이우: 그럼 한 가지 부탁드립니다. 저를 거치지 않고는 그를 직접 찾지 말아 주세요. 사무실에서 갑자기 소환장을 받으면 입을 닫을 테고, 우리는 말하는 유일한 사람을 잃습니다.
 
-040. KAIO: A minha chefe, a Helena, é muito exigente com papelada. Se eu esquecesse uma linha, ela me fazia copiar o livro todo.
-     카이우: 제 상관 엘레나는 서류에 아주 엄격합니다. 제가 한 줄이라도 빼먹으면 장부 전체를 베껴 쓰게 했을 거예요.
+039. MARLENE: Combinado, mas com uma condição: o senhor me avisa antes de ele sair do que já disse. Eu não aceito fonte que muda de ideia e some sem aviso, porque isso derruba um processo inteiro.
+     마를레니: 좋아요, 단 조건이 있어요. 그가 말한 것에서 물러서기 전에 알려 주세요. 마음을 바꿔 연락 없이 사라지는 정보원은 받아들일 수 없어요, 사건 전체를 무너뜨리니까요.
 
-041. MARLENE: Gosto dela já. Agora, uma pergunta direta: o funcionário que assinou o alvará em Manaus fala com você?
-     마흘레니: 벌써 그분이 마음에 드네요. 이제 직접 묻겠습니다. 마나우스에서 허가서를 처리한 직원이 당신과 이야기합니까?
+040. KAIO: Aviso, sim. A minha chefe tem uma regra: nunca pedir a uma fonte mais do que o risco que ela já assumiu. Eu só vou pedir que ele conte o que viu, na hora dele, e que mostre o que guardou.
+     카이우: 알려 드리겠습니다. 제 상관에게는 정보원이 이미 감수한 위험보다 더 많이 요구하지 않는다는 규칙이 있어요. 저는 그가 본 것을 자기 시간에 말하고 보관한 것을 보여 달라고만 할 겁니다.
 
-042. KAIO: Fala pouco, doutora. Ele é o Tião Furtado, um homem tímido, que está com medo de perder o emprego.
-     카이우: 말을 아끼는 편입니다, 검사님. 티앙 푸르타두라는 소심한 사람인데 일자리를 잃을까 봐 겁을 내고 있어요.
+041. MARLENE: Gostei dela já. Agora o ponto técnico: para abrir o processo, eu preciso de um documento original, assinado de próprio punho pelo general, para comparar com a assinatura do alvará. O senhor tem alguma coisa dele?
+     마를레니: 벌써 그분이 마음에 드네요. 이제 기술적인 점이에요. 소송을 열려면 허가서 서명과 비교할 장군이 직접 손으로 서명한 원본 문서가 필요해요. 그의 것이 있나요?
 
-043. MARLENE: Medo é normal, mas o medo atrapalha o processo. Trate esse homem com muito cuidado e sem pressão, entendeu?
-     마흘레니: 두려움은 자연스럽지만 두려움은 수사를 방해해요. 그 사람을 아주 조심스럽게, 압박 없이 대하세요. 알겠죠?
+042. KAIO: Temos uma carta antiga dele, de quando era comandante, escrita com caneta tinteiro. Dá pra ver o sulco da caneta no papel, bem diferente do toner do alvará.
+     카이우: 사령관이던 시절의 오래된 편지가 있어요, 만년필로 쓴 거요. 종이에 펜 자국이 보이고 허가서의 토너와는 확실히 달라요.
 
-044. KAIO: Entendi, doutora. Eu vou conversar com ele com calma e sem gravador na frente, para ele se sentir seguro.
-     카이우: 알겠습니다, 검사님. 그가 안심하도록 녹음기도 앞에 두지 않고 차분하게 이야기해 보겠습니다.
+043. MARLENE: Ótimo. Mande a carta para a minha equipe, e depois a gente combina como guardar tudo direitinho. Esse é um assunto para uma conversa só dele, e eu quero o seu tempo inteiro.
+     마를레니: 좋아요. 편지를 제 팀에 보내 주시고, 나중에 모든 걸 제대로 보관하는 방법을 정해요. 그건 따로 얘기할 주제이고 저는 카이우 씨의 시간을 온전히 원해요.
 
-045. MARLENE: Perfeito. Me mande o laudo ainda hoje, por e-mail seguro, e eu preparo o pedido de acesso aos arquivos do IFAN.
-     마흘레니: 완벽해요. 오늘 안에 보안 이메일로 감정서를 보내 주세요. 저는 IFAN 기록 접근 요청서를 준비하겠습니다.
+044. KAIO: Perfeito, doutora. Eu mando o laudo hoje, e na quarta o seu Tião vem de Manaus até aqui. Vai ser a primeira vez que ele conta a história inteira, e eu quero que seja num lugar seguro.
+     카이우: 알겠습니다, 검사님. 오늘 감정서를 보내고 수요일에 티앙 씨가 마나우스에서 이곳으로 와요. 처음으로 이야기 전체를 하는 자리이니 안전한 곳이면 좋겠어요.
 
+045. MARLENE: Então escolha uma padaria longe do centro e leve um café a mais. Quem tem medo fala mais com a barriga cheia. Boa tarde, senhor Kaio, e boa sorte.
+     마를레니: 그럼 중심가에서 먼 빵집을 고르고 커피를 하나 더 가져가세요. 겁이 난 사람은 배가 차야 말을 더 해요. 안녕히 가세요, 카이우 씨, 행운을 빌어요.
 
 ### 장면 4 — 브라질리아, 카이우의 아파트, 월요일 밤 (어머니와 전화, 축구와 음식 이야기)
 046. NEIDE: Alô! Meu filho, você comeu? Você está com a voz de quem não almoçou direito.

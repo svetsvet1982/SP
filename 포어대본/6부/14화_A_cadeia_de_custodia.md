@@ -3,13 +3,13 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 리야드 호텔 1층 카페, 브라질리아의 ABIN 비공식 거점·보트코·헬레나의 사무실·차 안 · 시점/날짜: 13화 다음 날 아침부터 이틀간
 > - 등장인물: KAIO, JÚLIA, BRUNO, TADEU, HELENA, MARCOS VELOSO(내부고발 엔지니어, 41세), SAMIRA(통역사), LUÍZA(카이우의 아내), 새 단역 JANDIRA(마르쿠스의 아내, 39세)
-> - 난이도: B1~B2 · 첩보 기술: 증거 보전과 서류 진위 판별(cadeia de custódia) — 원본을 봉인 번호·해시값·서명 기록으로 이어 붙여 누구의 손을 거쳤는지 증명하는 절차, 그리고 가짜 송장 식별 · 일상 대화 장면: 장면 4, 동료와의 보테코 점심(축구 논쟁·정치 농담·북동부 사투리 놀림)과 장면 8, 루이자와의 통화
+> - 난이도: B1~B2 · 첩보 기술: 증거 보관 기록(cadeia de custódia) — 원본을 봉인 번호·해시값·서명 기록으로 이어 붙여 누구의 손을 거쳤는지 증명하는 절차 · 일상 대화 장면: 장면 4, 동료와의 보테코 점심(축구 논쟁·정치 농담·북동부 사투리 놀림)과 장면 8, 루이자와의 통화
 > - 말투·방언 포인트: 타데우는 페르남부쿠(oxente, visse, arretado), 엘레나는 미나스(uai, trem, nó), 브루누는 전직 경찰의 건조한 말투, 마르쿠스는 기술자답게 정확하지만 불안한 말투, 루이자는 교사다운 또박또박한 브라질리아 말투.
 
 ## 핵심 표현
 - **cadeia de custódia** — 증거의 보관·이전 경로 전체를 기록으로 입증하는 절차
 - **lacre** — 봉인 스티커·봉인 장치(뜯으면 흔적이 남음)
-- **nota fria** — 실제 거래 없이 발행된 가짜 송장(영수증)
+- **ficha de custódia** — 증거 보관 기록부(손을 거칠 때마다 서명·시간·상태를 적는 서식)
 - **botar a mão na massa** — 직접 팔을 걷어붙이고 일하다
 - **pisar em ovos** — 조심스럽게 행동하다, 살얼음을 걷다
 - **dar uma força** — 도와주다, 힘을 보태다
@@ -17,7 +17,6 @@
 - **tirar o cavalo da chuva** — 헛된 기대를 접다
 - **ficar com a pulga atrás da orelha** — 석연치 않아 의심이 들다
 - **bater um papo** — 수다를 떨다, 가볍게 이야기하다
-- **dar um jeito** — 방도를 찾아내다, 어떻게든 해결하다
 - **com os pés no chão** — 현실적으로, 들뜨지 않고
 - **no fio da navalha** — 아슬아슬한 위기 상황에
 - **de ponta a ponta** — 처음부터 끝까지, 전부
@@ -205,42 +204,42 @@
 059. KAIO: Honestamente? Estava arretado, como você diz, mas eu nunca admito isso diante de um pernambucano. Fica de segredo entre nós, ou meu apelido vira Kaio do Aipim.
      카이우: 솔직히요? 네 말처럼 끝내줬어, 하지만 페르남부쿠 사람 앞에서 절대 인정 안 해. 우리끼리 비밀이야, 아니면 내 별명이 카사바의 카이우가 될 거야.
 
-### 장면 5 — 거점 작업실, 오후 4시 (가짜 송장 판별: 보이지 않는 규칙을 찾는다)
-060. TADEU: Júlia, vem cá que eu quero te mostrar um truque que me ensinou o tio Valdo, contador do Recife. Aqui estão doze notas de consultoria da Pilar. Todas parecem de verdade, mas uma é nota fria.
-     타데우: 줄리아, 이리 와요, 헤시피의 회계사 발두 삼촌이 가르쳐 준 요령을 보여 줄게요. 필라르의 컨설팅 송장 열두 장이에요. 다 진짜처럼 보이지만 한 장은 가짜 송장이에요.
+### 장면 5 — 거점 작업실, 오후 4시 (증거 인수 기록부: 누구의 손을 거쳤는지 한 줄씩 남긴다)
+060. TADEU: Júlia, vem cá que eu quero te mostrar a ficha mais importante da casa, que o tio Valdo, contador do Recife, me ensinou a respeitar: a ficha de custódia. Cada papel do Marcos ganha uma folha onde cada mão que tocar nele assina.
+     타데우: 줄리아, 이리 와요. 이 집에서 가장 중요한 서식을 보여 줄게요. 레시피의 회계사 발두 삼촌이 존중하라고 가르쳐 준 증거 보관 기록부예요. 마르쿠스의 서류마다 한 장이 붙고, 그걸 만지는 손마다 서명해요.
 
-061. JÚLIA: Eu olhei de cabeça antes: numeração sequencial, carimbo digital, imposto calculado certinho. Tudo bonito demais, e talvez seja isso que me deixa desconfiada, igual casa muito arrumada.
-     줄리아: 저는 먼저 머릿속으로 봤어요. 연속 번호, 디지털 도장, 세금 계산 정확. 다 너무 예뻐서 의심스러워요, 너무 정돈된 집처럼요.
+061. JÚLIA: Eu já preenchi a primeira linha: item um, caderno de obra, trezentas e doze páginas, entregue pelo Marcos hoje às nove e quarenta. Parece tão burocrático que dá sono, mas imagino que seja exatamente esse o ponto.
+     줄리아: 첫 줄은 벌써 채웠어요. 품목 하나, 공사 일지, 삼백십이 쪽, 오늘 아홉 시 사십 분에 마르쿠스가 제출. 졸릴 만큼 관료적이지만 바로 그게 핵심이겠죠.
 
-062. TADEU: Boa intuição. Regra um: compare a data de emissão com o número. Se a nota número cento e dez foi emitida em março e a cento e onze em fevereiro, alguém preencheu o papel depois, de trás pra frente.
-     타데우: 좋은 직감이에요. 규칙 하나, 발행일과 번호를 비교하세요. 110번이 3월, 111번이 2월에 발행됐다면 누군가 나중에 거꾸로 채운 거예요.
+062. TADEU: Boa intuição. Regra um: cada linha tem quem entregou, quem recebeu, data, hora, estado do item e motivo. Se um dia o advogado deles perguntar quem teve o caderno na terça às três da tarde, a ficha responde sem a gente precisar lembrar.
+     타데우: 좋은 직감이에요. 첫째 규칙, 각 줄에는 제출자, 인수자, 날짜, 시간, 물건 상태, 사유가 있어요. 언젠가 상대 변호사가 화요일 오후 세 시에 누가 일지를 갖고 있었냐고 물으면 우리가 기억할 필요 없이 기록부가 답해요.
 
-063. JÚLIA: Achei! A nota de numeração cento e quatorze tem data de abril, mas o código de verificação dela é do mesmo lote da cento e dezoito, que é de junho. Isso quer dizer que foi gerada em junho e datada para trás.
-     줄리아: 찾았어요! 114번 송장은 4월 날짜인데 검증 코드가 6월인 118번과 같은 묶음이에요. 6월에 만들어서 날짜를 소급했다는 뜻이죠.
+063. JÚLIA: Achei uma falha na minha linha: escrevi "caderno em bom estado", mas a página cento e quarenta tem um canto dobrado. Se eu não anotar, alguém vai dizer que a gente dobrou.
+     줄리아: 제 줄에서 허점을 찾았어요. "일지 상태 양호"라고 썼는데 백사십 쪽 모서리가 접혀 있어요. 안 적으면 우리가 접었다고 누가 말할 거예요.
 
-064. TADEU: Arretada! Regra dois: olhe a descrição do serviço. Consultoria estratégica, assessoria técnica especializada, estudo de viabilidade. Todas com palavras bonitas e nenhum produto entregue. Quem faz serviço de verdade escreve: relatório de sondagem, trinta páginas.
-     타데우: 멋져요! 규칙 둘, 용역 설명을 보세요. 전략 컨설팅, 전문 기술 자문, 타당성 연구. 다 번지르르한 말인데 납품된 결과물이 없어요. 진짜 일하는 사람은 지질 조사 보고서 30쪽이라고 써요.
+064. TADEU: Arretada! Regra dois: descreva o estado como se você fosse acusada de ter estragado. Canto dobrado, mancha de café, anotação a lápis. O que está descrito na entrada não pode virar dúvida na saída.
+     타데우: 대단해요! 둘째 규칙, 망가뜨렸다고 고발당할 사람처럼 상태를 적어요. 접힌 모서리, 커피 얼룩, 연필 메모. 입고 때 적힌 것은 출고 때 의심거리가 될 수 없어요.
 
-065. JÚLIA: E regra três deve ser a mais antiga de todas: seguir o dinheiro. A nota fria paga imposto, o dinheiro sai, mas volta para alguém ligado a quem pagou. Eu achei isso na quarta, sete dias depois de cada pagamento.
-     줄리아: 규칙 셋은 가장 오래된 건가 봐요. 돈을 따라가라. 가짜 송장은 세금을 내고 돈이 나가지만 지급한 사람과 연결된 누군가에게 돌아와요. 매번 지급 7일 뒤에 수요일에 확인했어요.
+065. JÚLIA: E a regra três deve ser não deixar buraco no tempo. Se o caderno dormiu uma noite no cofre, tem que ter uma linha dizendo quem fechou o cofre e quem abriu de manhã.
+     줄리아: 그리고 셋째 규칙은 시간의 구멍을 남기지 않는 거겠죠. 일지가 하룻밤 금고에서 잤다면 누가 잠그고 누가 아침에 열었는지 한 줄이 있어야 해요.
 
-066. TADEU: Sete dias, essa é a janela que o contador deles usa para o dinheiro esfriar. Cada rastro é uma assinatura de hábito, e o hábito é a maior impressão digital que um criminoso deixa.
-     타데우: 7일, 그게 그쪽 회계사가 돈을 식히는 구간이에요. 모든 흔적은 습관의 서명이고, 습관이 범죄자가 남기는 가장 큰 지문이죠.
+066. TADEU: Exato. Buraco de uma noite é o lugar onde o advogado deles mora. A gente fecha todas as horas, mesmo que a linha diga só "no cofre, lacre intacto".
+     타데우: 맞아요. 하룻밤의 구멍이 상대 변호사가 사는 곳이에요. "금고 안, 봉인 온전"이라고만 적히더라도 모든 시간을 메워요.
 
-067. MARCOS: Posso contribuir com uma coisa que só um engenheiro nota? As notas falsas sempre citam medições que não existem. Se a nota diz que foram concretados dois mil metros cúbicos, o caderno de obra mostra o que foi realmente concretado.
-     마르쿠스: 엔지니어만 눈치챌 걸 하나 덧붙여도 될까요? 가짜 송장은 항상 존재하지 않는 측정을 인용해요. 송장이 콘크리트 2,000세제곱미터를 쳤다고 하면 공사 일지는 실제로 친 양을 보여 줘요.
+067. MARCOS: Posso contribuir com uma coisa que só um engenheiro nota? O caderno tem as medições reais de cada dia, e as notas da Pilar citam medições que não existem. Se a ficha prova que o caderno nunca saiu das mãos certas, o desvio fica evidente.
+     마르쿠스: 엔지니어만 알아채는 걸 하나 보탤게요. 일지에는 매일의 실제 측정이 있고 필라르 계산서는 존재하지 않는 측정을 인용해요. 기록부가 일지가 올바른 손을 벗어난 적이 없다고 증명하면 편차가 명백해져요.
 
-068. KAIO: Então o caderno do Marcos é o espelho da verdade, e as notas da Pilar são o espelho do que eles queriam que existisse. A diferença entre os dois é o tamanho do desvio, e a gente consegue calcular.
-     카이우: 그럼 마르쿠스 씨의 일지는 진실의 거울이고 필라르 송장은 그들이 있기를 바란 것의 거울이네요. 둘의 차이가 횡령의 크기이고 우리가 계산할 수 있어요.
+068. KAIO: Então o caderno do Marcos é o espelho da verdade, e as notas da Pilar são o espelho do que eles queriam que existisse. A diferença entre os dois é o tamanho do desvio, e a ficha garante que ninguém mexeu no espelho.
+     카이우: 그러니까 마르쿠스의 일지는 진실의 거울이고 필라르 계산서는 그들이 있기를 바란 것의 거울이군요. 둘의 차이가 편차의 크기이고, 기록부는 아무도 거울을 건드리지 않았음을 보장해요.
 
 069. MARCOS: Fiz uma estimativa hoje de manhã: a diferença passa dos quarenta milhões de reais só nesta obra, sem contar o contrato de Riad. Eu nunca imaginei que o meu caderno valesse tanto.
      마르쿠스: 오늘 아침 추정했는데, 이 공사 하나만으로 차액이 4천만 헤알을 넘어요, 리야드 계약은 빼고요. 제 일지가 이렇게 가치 있을 줄 상상도 못 했어요.
 
-070. JÚLIA: Então vamos transformar o caderno numa prova que ninguém consiga questionar. Digitalizamos cada página, calculamos o hash, e o Marcos assina cada folha com data e hora no verso.
-     줄리아: 그럼 일지를 아무도 의문을 못 제기할 증거로 만들죠. 쪽마다 스캔하고 해시를 계산하고 마르쿠스 씨가 뒷면에 날짜와 시각을 쓰고 서명하는 거예요.
+070. JÚLIA: Então vamos transformar o caderno numa prova que ninguém consiga questionar. Digitalizamos cada página, calculamos o hash, e o Marcos assina cada folha da ficha com data e hora.
+     줄리아: 그러면 일지를 아무도 의심할 수 없는 증거로 만들어요. 쪽마다 스캔하고 해시를 계산하고, 마르쿠스는 기록부 장마다 날짜와 시간을 적어 서명해요.
 
-071. TADEU: E eu faço uma coisa a mais: tiro o número da nota fria e crio uma tabela cruzada com os depósitos da empresa de fachada. Se os dois números baterem, a gente precisa dar um jeito de fazer um diagrama que o juiz entenda sem precisar de dicionário.
-     타데우: 그리고 저는 하나 더 해요. 가짜 송장 번호를 빼서 페이퍼컴퍼니 입금과 교차표를 만들어요. 두 숫자가 맞으면 판사가 사전 없이 이해할 도표를 어떻게든 만들죠.
+071. TADEU: E eu faço uma coisa a mais: crio a tabela cruzada com os depósitos da empresa de fachada, mas ela fica em arquivo separado, com ficha própria. Prova misturada com análise vira discussão no tribunal.
+     타데우: 그리고 하나 더 해요. 껍데기 회사 입금과 대조한 교차표를 만들되 별도 파일로 두고 자체 기록부를 붙여요. 증거와 분석이 섞이면 법정에서 논쟁거리가 돼요.
 
 072. KAIO: Sem dicionário e sem piada, Tadeu. O juiz não costuma rir de planilha, mas costuma se emocionar quando vê dois números iguais pagos em dias diferentes.
      카이우: 사전도 농담도 없이요, 타데우. 판사는 보통 표를 보고 웃지 않지만 서로 다른 날 지급된 같은 두 숫자를 보면 감동하곤 하죠.

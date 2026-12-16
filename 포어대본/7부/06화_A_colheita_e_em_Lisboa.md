@@ -3,19 +3,19 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 포르투갈 리스본(공항 카페, 사법경찰 사무실, 알파마 식당, 바이샤·시아두 거리, 안전가옥, 숙소) · 시점/날짜: 작전 "Jardim do Sul" 1막 끝~2막 진입, 산타크루스에서 이동한 뒤 목요일부터 밤까지
 > - 등장인물: KAIO MENDONÇA, INSPETORA TERESA SALGUEIRO(포르투갈 사법경찰, 44세), HELENA DUARTE, TADEU BARROS, CAMILA RESTREPO, LUÍZA, ÍCARO LEMOS, 미행자 GILBERTO SÁ(사설탐정, 48세), 사법경찰 팀원 SUBINSPETOR NUNO FARIA(35세)
-> - 난이도: B2(방언 대비) · 첩보 기술: 감시탐지 경로(rota de detecção de vigilância) — 미행이 있는지 확인하려고 일부러 방향을 바꾸고 멈추며 같은 얼굴·차량이 반복되는지 보는 이동 절차 · 일상 대화 장면: 장면 1(공항 카페: 브라질·포르투갈 어휘 놀림과 구어체), 장면 3(점심: 축구·종교·유머), 장면 9(가족 통화)
+> - 난이도: B2(방언 대비) · 첩보 기술: 자금 추적 체크포인트(pontos de controlo) — 돈이 멈추는 지점(환전 창구·은행 지점·수취 주소)마다 같은 항목(시각·금액·얼굴·서명)을 기록해 한 표로 합쳐 흐름을 재구성하는 절차 · 일상 대화 장면: 장면 1(공항 카페: 브라질·포르투갈 어휘 놀림과 구어체), 장면 3(점심: 축구·종교·유머), 장면 9(가족 통화)
 > - 말투·방언 포인트: 테레자는 PT-PT의 약한 지역색만(pá, fixe, miúdos, telemóvel, autocarro, bica 등)이며 설명을 곁들인다. 카이우는 리우식, 타데우는 북동부, 엘레나는 미나스 말투. 대사는 기본 PT-BR.
 
 ## 핵심 표현
-- **rota de detecção de vigilância** — (첩보) 미행 여부를 확인하려고 짜는 이동 경로
-- **perder o rasto** — 흔적을 잃다, 추적을 따돌리다(포르투갈 표현; 브라질은 perder o rastro)
+- **ponto de controlo** — (첩보) 돈이 멈춰 서서 금액·시각·사람을 관찰할 수 있는 체크포인트(PT-PT 표기)
+- **seguir o rasto** — 흔적을 뒤쫓다(포르투갈 표현; 브라질은 seguir o rastro)
 - **dar na vista** — 눈에 띄다(포르투갈에서는 dar nas vistas도 씀)
-- **pelo sim, pelo não** — 만약을 대비해서, 혹시 몰라서
+- **caixa postal** — 사서함, (첩보) 주소만 있고 실체 없는 수취 지점
 - **pôr a mão no fogo** — 확신하고 보증하다
 - **fazer vista grossa** — 알면서 못 본 척하다
-- **pagar o pato** — 남의 잘못 때문에 대가를 치르다
+- **ficha** — 지점마다 같은 항목으로 채우는 관찰 카드
 - **a conta-gotas** — 조금씩, 찔끔찔끔
-- **bater o pé** — 고집을 부리다, 양보하지 않다
+- **fazer a ronda** — 순회하다, 정해진 지점을 차례로 돌다
 - **andar na corda bamba** — 위태로운 줄타기를 하다, 아슬아슬한 처지에 있다
 - **ir direto ao ponto** — 곧바로 본론으로 들어가다
 - **ficar de sobreaviso** — 대비 태세로 대기하다, 경계 상태에 있다
@@ -158,51 +158,51 @@
 044. KAIO: Então eu sou o melhor turista da Europa neste momento. Só falta pedir um vinho verde pra provar que eu estou integrado.
      카이우: 그럼 저는 지금 유럽 최고의 관광객이네요. 적응했다는 걸 증명하려면 비뉴 베르드만 시키면 되겠어요.
 
-### 장면 4 — 리스본, 시아두 근처 안전가옥, 오후 3시 (테레자가 감시탐지 경로의 원리를 가르친다)
-045. TERESA: Chegámos. Este apartamento é da Judiciária, ninguém sabe que existe, e as janelas dão pra duas ruas diferentes. Sobe, e pousa a mala na cadeira. Agora, vamos falar do que interessa: eu quero que você percorra uma rota de detecção de vigilância, e quero explicar-te como pensamos aqui.
-     테레자: 도착했어요. 이 아파트는 사법경찰 소유고 존재를 아는 사람이 없고 창문은 서로 다른 두 거리를 향해요. 올라가서 가방은 의자에 둬요. 이제 중요한 얘기를 해요. 당신이 감시탐지 경로를 걸었으면 하고, 우리가 어떻게 생각하는지 설명하고 싶어요.
+### 장면 4 — 리스본, 시아두 근처 안전가옥, 오후 3시 (테레자가 자금 추적 체크포인트의 원리를 가르친다)
+045. TERESA: Chegámos. Este apartamento é da Judiciária, ninguém sabe que existe, e as janelas dão pra duas ruas diferentes. Sobe, e pousa a mala na cadeira. Agora, vamos falar do que interessa: o dinheiro da Casa não se segue com adivinhação, segue-se com pontos de controlo, e eu quero explicar-te como montamos isso.
+     테레자: 도착했어요. 이 아파트는 사법경찰 소유고 존재를 아는 사람이 없고 창은 서로 다른 두 거리로 나 있어요. 올라가서 가방은 의자에 놓아요. 이제 중요한 얘기를 해요. 카자의 돈은 짐작으로 쫓는 게 아니라 체크포인트로 쫓아요, 어떻게 세우는지 설명할게요.
 
-046. KAIO: Eu conheço a teoria básica, mas é bom ouvir como cada serviço faz. A teoria que eu aprendi diz que a rota tem que parecer natural, com pontos de parada em que o seguidor tem que decidir se continua ou desiste.
-     카이우: 기본 이론은 알지만 기관마다 어떻게 하는지 듣는 건 좋아요. 제가 배운 이론은 경로가 자연스러워 보여야 하고, 미행자가 계속할지 포기할지 결정해야 하는 정지 지점이 있어야 한다는 거예요.
+046. KAIO: Eu conheço a teoria de livro: origem, passagem e destino. Mas é bom ouvir como cada serviço faz, porque no papel o dinheiro sempre anda em linha reta, e na rua ele faz curva.
+     카이우: 교과서 이론은 알아요. 출발, 경유, 도착이죠. 하지만 각 기관이 어떻게 하는지 듣는 건 좋아요. 종이 위에서 돈은 늘 직선으로 가는데 현실에선 휘거든요.
 
-047. TERESA: Isso mesmo. A regra de ouro é: ninguém, em condições normais, repete o mesmo trajeto, a mesma cara, o mesmo carro. Você anda uma hora pela cidade, e eu quero que cada vez que alguém aparecer duas vezes, você anote. Dois é coincidência, três é seguimento.
-     테레자: 맞아요. 황금률은 정상적인 상황에서는 아무도 같은 경로, 같은 얼굴, 같은 차를 반복하지 않는다는 거예요. 한 시간 동안 도시를 걷고, 누가 두 번 나타나면 적어 둬요. 두 번은 우연이고 세 번은 미행이에요.
+047. TERESA: Pois é. Um ponto de controlo é um lugar onde o dinheiro tem de parar, ainda que por um minuto, e onde alguém consegue ver: quanto, quando, quem trouxe e quem assinou. Quando se juntam três pontos na mesma tabela, a linha aparece sozinha.
+     테레자: 그래요. 체크포인트는 돈이 1분이라도 멈춰야 하는 곳이고, 누군가 볼 수 있는 곳이에요. 얼마인지, 언제인지, 누가 가져왔고 누가 서명했는지요. 같은 표에 세 지점이 모이면 선이 저절로 나타나요.
 
-048. KAIO: Dois é coincidência, três é seguimento. Isso é bom. E o que é que eu faço se encontrar um? Eu não posso olhar pra trás como em filme.
-     카이우: 두 번은 우연, 세 번은 미행. 좋네요. 그럼 한 명을 발견하면 어떻게 하죠? 영화처럼 뒤를 돌아볼 수는 없잖아요.
+048. KAIO: E quais são os três da Casa Tejo Dourado? Eu apostaria no balcão de câmbio, na conta bancária e no endereço de quem recebe.
+     카이우: 그럼 카자 테주 도우라두의 세 곳은요? 환전 창구, 은행 계좌, 받는 사람의 주소에 걸겠어요.
 
-049. TERESA: Não podes, e é isso que o separa de um amador. Quando se quer saber se alguém está atrás, usa-se o ambiente: vitrines, retrovisores, o reflexo de uma janela de autocarro, o espelho de uma loja de sapatos. Aqui em Lisboa as calçadas são brancas e as vitrines são muitas, e isso ajuda.
-     테레자: 못 하죠, 그게 아마추어와 갈라요. 뒤에 누가 있는지 알고 싶으면 환경을 써요. 쇼윈도, 백미러, 버스 창의 반사, 신발 가게 거울. 리스본은 보도가 하얗고 쇼윈도가 많아서 도움이 돼요.
+049. TERESA: Acertaste à primeira. Ponto um: o balcão da Casa, na Rua Augusta, onde entram notas em dinheiro vivo. Ponto dois: a agência bancária da Rua do Comércio, onde os doze mil euros saíram para a Associação Jardim do Sul. Ponto três: a morada da associação, que é uma caixa postal numa papelaria da Rua do Ouro.
+     테레자: 첫 번에 맞혔네요. 1번 지점은 현금이 들어오는 아우구스타 거리의 카자 창구예요. 2번 지점은 1만 2천 유로가 자디 두 술 협회로 나간 코메르시우 거리의 은행 지점이고요. 3번 지점은 협회 주소인데 오루 거리 문구점의 사서함이에요.
 
-050. KAIO: E se eu entrar numa loja, quanto tempo posso ficar? Se eu ficar demais, a pessoa que me segue percebe, e se ficar de menos, ela não se compromete.
-     카이우: 그리고 가게에 들어가면 얼마나 있어야 하죠? 너무 오래 있으면 따라오는 사람이 눈치채고, 너무 짧으면 그가 움직이지 않아요.
+050. KAIO: Uma caixa postal. Então a associação é um nome sem casa, e o dinheiro é uma carta que alguém vem buscar. Quem vem buscar é o que me interessa.
+     카이우: 사서함이라. 그러니까 협회는 집 없는 이름이고 돈은 누군가 찾으러 오는 편지네요. 누가 찾으러 오는지가 제 관심사예요.
 
-051. TERESA: Entre três e cinco minutos, e compra qualquer coisa pequena, pelo sim, pelo não: uma caneta, um postal. Quem entra e não compra dá nas vistas. Outra regra: faz uma mudança de direção que só faz sentido se alguém te seguir. Atravessa uma rua de repente, volta a um sítio por onde já passaste, entra num elétrico e sai na paragem seguinte.
-     테레자: 3분에서 5분 있고, 혹시 모르니 작은 걸 하나 사요. 펜이나 엽서 같은 거요. 들어갔다 안 사면 눈에 띄어요. 또 다른 규칙은 누가 따라올 때만 말이 되는 방향 전환을 하는 거예요. 갑자기 길을 건너고, 이미 지난 곳으로 돌아가고, 전차를 탔다가 다음 정류장에서 내려요.
+051. TERESA: Exato. Em cada ponto escrevemos a mesma ficha: hora, valor, rosto de quem aparece, e a assinatura que ficou no papel. Se um dado falta, deixa em branco, e nunca inventes. Tabela com buraco é honesta, tabela com remendo é armadilha.
+     테레자: 맞아요. 각 지점마다 같은 카드를 써요. 시각, 금액, 나타난 사람의 얼굴, 서류에 남은 서명. 빠진 자료는 비워 두고 절대 지어내지 말아요. 구멍 난 표는 정직하고 기운 표는 함정이에요.
 
-052. KAIO: Elétrico, o bonde amarelo da foto de turista. Eu posso entrar no vinte e oito e sair no segundo ponto, e se alguém entrar atrás de mim, eu já sei que não é turista.
-     카이우: 엘레트리쿠, 관광 사진에 나오는 노란 전차요. 28번을 탔다가 두 번째 정거장에서 내리고, 누가 따라 타면 관광객이 아니라는 걸 알게 되겠네요.
+052. KAIO: Isso é bom. No Brasil a gente diz que quem emenda planilha cria processo. E o prazo? Se eu olhar um ponto só uma vez, eu não vejo ritmo.
+     카이우: 좋은 말이네요. 브라질에선 표를 덧대면 소송을 만든다고 해요. 그리고 기간은요? 한 지점을 한 번만 보면 리듬이 안 보이잖아요.
 
-053. TERESA: O vinte e oito é demasiado famoso, e está sempre cheio de turistas, o que é bom pra esconder e mau pra ver. Eu prefiro o elétrico quinze ou o vinte e quatro. E tens uma ferramenta que a gente nunca usa: o elevador de Santa Justa. Aquilo é um funil, quem te segue tem que entrar na fila ou perder o rasto.
-     테레자: 28번은 너무 유명하고 늘 관광객으로 가득해서 숨기엔 좋지만 보기엔 나빠요. 저는 15번이나 24번이 좋아요. 그리고 우리가 잘 안 쓰는 도구가 있어요. 산타 주스타 엘리베이터요. 그건 깔때기라서 따라오는 사람은 줄을 서거나 당신을 놓쳐야 해요.
+053. TERESA: Por isso a Casa tem um padrão: duas transferências por semana para a Pontes & Rocha, de Setúbal, e uma por mês para a associação. Amanhã de manhã é o dia da associação, e eu quero um par de olhos teus na papelaria quando o carteiro passar.
+     테레자: 그래서 카자에는 패턴이 있어요. 세투발의 폰치스 & 호샤로 주 2회, 협회로 월 1회 송금해요. 내일 아침이 협회의 날이니, 우편 배달부가 지나갈 때 문구점에 당신 눈이 있었으면 해요.
 
-054. KAIO: Isso é inteligente. E o que me preocupa é o oposto: se não tiver ninguém, eu fico com a sensação de que perdi tempo. O Tadeu diz que o resultado negativo também é resultado.
-     카이우: 영리하네요. 걱정되는 건 반대예요. 아무도 없으면 시간을 낭비한 기분이 들어요. 타데우는 음성 결과도 결과라고 해요.
+054. KAIO: E se aparecer alguém que me conheça? A minha cara ainda é nova em Lisboa, mas a minha lenda tem nome e sobrenome.
+     카이우: 저를 아는 사람이 나타나면요? 제 얼굴은 리스본에서 아직 새롭지만 제 신분에는 이름과 성이 있잖아요.
 
-055. TERESA: E tem razão. Uma rota limpa é uma informação. Quer dizer que podes ir ao encontro com segurança. Mas se a rota apanhar alguém, eu quero saber logo, porque os meus homens estão em sítios fixos e vão filmar tudo sem dar na vista.
-     테레자: 맞는 말이에요. 깨끗한 경로도 정보예요. 만남에 안전하게 갈 수 있다는 뜻이죠. 하지만 경로에서 누가 걸리면 바로 알고 싶어요, 제 팀원들이 고정 위치에서 눈에 띄지 않게 전부 촬영할 거예요.
+055. TERESA: Por isso não vais sozinho. O subinspetor Nuno fica no Rossio com um jornal, como um reformado, e a Marta, da equipa, fica no Chiado com um miúdo ao colo, que é o disfarce mais eficaz do mundo. Ninguém desconfia de uma mãe.
+     테레자: 그래서 혼자 안 가요. 누누 부경감은 로시우에서 신문을 들고 퇴직자처럼 있고, 팀의 마르타는 시아두에서 아이를 안고 있어요. 세상에서 가장 효과적인 위장이죠. 아무도 엄마를 의심하지 않아요.
 
-056. KAIO: Os seus homens e mulheres. Eu soube que a sua equipe tem uma subinspetora que faz a vigilância melhor que todo mundo.
-     카이우: 남자들과 여자들요. 경감님 팀에 누구보다 감시를 잘하는 여자 부경감이 있다고 들었어요.
+056. KAIO: Me manda o mapa com os pontos e os horários, e eu estudo no hotel hoje à noite. Amanhã eu faço a ronda, e depois eu falo com a Helena pra ela decidir o que vem a seguir.
+     카이우: 지점과 시각이 들어간 지도를 보내 줘요, 오늘 밤 호텔에서 공부할게요. 내일 순회를 하고 엘레나에게 다음 단계를 정해 달라고 할게요.
 
-057. TERESA: Tenho o subinspetor Nuno, que é rapaz, mas faz muito bem o que faz. Ele vai estar no Rossio, a ler jornal como um reformado, e a sua colega, a Marta, vai estar no Chiado, com um miúdo no colo, que é o disfarce mais eficaz do mundo. Ninguém desconfia de uma mãe.
-     테레자: 저한테는 누노 부경감이 있고 남자지만 맡은 일은 아주 잘해요. 호시우 광장에서 은퇴자처럼 신문을 읽고 있을 거고, 동료 마르타는 시아두에서 아이를 안고 있을 거예요, 세상에서 가장 효과적인 위장이죠. 엄마를 의심하는 사람은 없으니까요.
+057. TERESA: Faço melhor: fazemos já um ensaio, só tu e eu, até ao primeiro ponto. Quero ver como escreves a ficha, como olhas a nota que o caixa conta, como pões as mãos nos bolsos. É a única forma de eu confiar em ti.
+     테레자: 더 좋게 해요. 지금 당장 우리 둘이 1번 지점까지 연습해요. 당신이 카드를 어떻게 쓰고, 출납원이 세는 돈을 어떻게 보고, 손을 어떻게 주머니에 넣는지 보고 싶어요. 제가 당신을 믿는 유일한 방법이에요.
 
-058. KAIO: Me manda o mapa com os pontos e os horários, e eu estudo no hotel hoje à noite. Amanhã de manhã eu faço a rota, e depois eu falo com a Helena pra ela decidir o que vem a seguir.
-     카이우: 지점과 시간이 있는 지도를 보내 주세요, 오늘 밤 호텔에서 공부할게요. 내일 아침에 경로를 걷고, 그다음 엘레나 박사님과 얘기해서 다음 일을 정하게 할게요.
+058. KAIO: Então bora. Mas aviso já que eu escrevo numeral à brasileira, com o sete cortado ao meio, e a senhora vai achar que é o código de um espião.
+     카이우: 그럼 가요. 미리 말하는데 저는 브라질식으로 숫자 7에 가로줄을 긋는데, 부인은 스파이 암호라고 생각하실 거예요.
 
-059. TERESA: Eu faço melhor: fazemos já uma rota de ensaio, só tu e eu, até à praça. Eu quero ver como andas, como olhas, como pões as mãos nos bolsos. É a única forma de eu confiar em ti.
-     테레자: 더 좋은 방법이 있어요. 지금 연습 경로를 광장까지 둘이서 돌아요. 당신이 어떻게 걷고 보고 손을 주머니에 넣는지 보고 싶어요. 그게 제가 당신을 믿는 유일한 방법이에요.
+059. TERESA: Eu escrevo o sete cortado, pá, e a minha avó também. Um dia a gente descobre quem inventou aquele risco, e será mais uma pista pra caderno de crime.
+     테레자: 저도 7에 줄을 그어요, 우리 할머니도요. 언젠가 누가 그 줄을 발명했는지 알아내면 범죄 수첩의 또 다른 단서가 되겠죠.
 
 ### 장면 5 — 리스본, 안전가옥 안, 오후 6시 (엘레나, 타데우와 영상통화로 접근 목록과 일정 확인)
 060. HELENA: Kaio, boa tarde. Estou com o Tadeu aqui, e ele tem a lista que você pediu. Mas antes, eu queria conversar com a inspetora Salgueiro, se estiver por perto. Ela é mulher de poucas palavras, e eu gosto disso.
@@ -244,57 +244,57 @@
 072. HELENA: Eu também conheço o seu cunhado de vista, e nunca duvidei dele. Estou apenas fazendo o meu trabalho, que é duvidar de todos, inclusive de mim mesma. Não bata o pé por uma suposição, que eu também não bato.
      엘레나: 나도 네 처남을 얼굴로 알고 그를 의심한 적은 없어. 나는 모든 사람을, 나 자신까지 의심하는 내 일을 할 뿐이야. 추측 하나로 고집부리지 마, 나도 부리지 않을게.
 
-### 장면 6 — 리스본, 바이샤와 시아두, 다음 날 오전 9시 (감시탐지 경로 실행, 귀에 이어폰)
-073. TADEU: Bom dia, Kaio. Tô com você nos fones, e a Teresa, a Marta e o Nuno estão nos pontos. Primeira instrução: sai do hotel pela porta lateral, vira à esquerda e vai até a Rua Augusta, caminhando devagar como quem não tem pressa nenhuma.
-     타데우: 좋은 아침, 카이우. 이어폰으로 같이 있고 테레자, 마르타, 누노가 지점에 있어. 첫 번째 지시. 호텔 옆문으로 나가 왼쪽으로 돌아 아우구스타 거리까지 가는데, 급할 게 없는 사람처럼 천천히 걸어.
+### 장면 6 — 리스본, 바이샤와 시아두, 다음 날 오전 9시 (세 개의 체크포인트를 돌며 카드를 채우다, 귀에 이어폰)
+073. TADEU: Bom dia, Kaio. Tô com você nos fones, e a Teresa, a Marta e o Nuno estão nos pontos. Primeira instrução: sai do hotel pela porta lateral, vira à esquerda e vai até a Rua Augusta, ponto um, o balcão da Casa Tejo Dourado. Anda devagar, como quem não tem pressa nenhuma.
+     타데우: 좋은 아침, 카이우. 이어폰으로 같이 있고 테레자, 마르타, 누누도 각자 자리에 있어. 첫 지시야. 호텔 옆문으로 나와 왼쪽으로 돌아 아우구스타 거리로 가, 1번 지점 카자 테주 도우라두 창구야. 급할 것 없는 사람처럼 천천히 걸어.
 
-074. KAIO: Saí pela porta lateral, virei à esquerda. A manhã está fresca e o ar cheira a pão fresco e a maresia. Estou na Rua Augusta, com gente demais de camisa florida e de câmera no pescoço. Perfeito pra me misturar.
-     카이우: 옆문으로 나가 왼쪽으로 돌았어. 아침은 선선하고 갓 구운 빵과 바다 냄새가 나. 아우구스타 거리에 꽃무늬 셔츠에 카메라를 목에 건 사람이 너무 많아. 섞이기에 완벽해.
+074. KAIO: Saí pela porta lateral, virei à esquerda. A manhã está fresca e o ar cheira a pão fresco e a maresia. Estou na Rua Augusta, com gente demais de camisa florida e câmera no pescoço. Perfeito pra me misturar.
+     카이우: 옆문으로 나가서 왼쪽으로 돌았어. 아침 공기가 서늘하고 갓 구운 빵과 바다 냄새가 나. 아우구스타 거리인데 꽃무늬 셔츠에 목에 카메라를 건 사람이 너무 많아. 섞이기 딱 좋아.
 
-075. TADEU: Beleza, sem dar na vista. A Marta me avisa que viu um homem de boné cinza e jaqueta bege saindo de um café na esquina, três portas depois da sua saída. Ele parou, olhou o relógio, e começou a andar na mesma direção.
-     타데우: 좋아, 눈에 띄지 말고. 마르타가 회색 모자에 베이지 재킷을 입은 남자가 네 출구에서 세 집 뒤 모퉁이 카페에서 나오는 걸 봤다고 알려 왔어. 멈춰서 시계를 보더니 같은 방향으로 걷기 시작했대.
+075. TADEU: Beleza, sem dar na vista. Entra na Casa, pede uma cotação de euro pra real, e põe o olho na mão do caixa. Ficha do ponto um: hora, valor, rosto de quem estiver no balcão.
+     타데우: 좋아, 눈에 띄지 말고. 카자에 들어가서 유로·헤알 환율을 물어보고 출납원 손을 봐. 1번 지점 카드는 시각, 금액, 창구에 있는 사람 얼굴이야.
 
-076. KAIO: Boné cinza, jaqueta bege. Uma ocorrência. Não vou olhar pra trás. Vou entrar numa loja de souvenirs, comprar um postal, e olhar pelo reflexo da vitrine.
-     카이우: 회색 모자, 베이지 재킷. 한 번 나타났어. 뒤는 안 볼게. 기념품 가게에 들어가 엽서를 사고 쇼윈도 반사를 볼게.
+076. KAIO: Estou no balcão. Nove e doze. Entrou um senhor de pasta preta e deixou um maço de notas de cinquenta, o caixa contou duas vezes e não pediu documento. Rosto: sessenta anos, bigode, relógio grande. Valor: uns oito mil, a olho.
+     카이우: 창구야. 9시 12분. 검정 서류가방을 든 아저씨가 50유로 지폐 뭉치를 내려놨고 출납원은 두 번 세고 서류는 요구하지 않았어. 얼굴은 예순쯤에 콧수염, 큰 시계. 금액은 눈대중으로 8천쯤.
 
-077. TERESA: Boa decisão. Entra na loja do azulejo, a segunda à direita, que tem uma vitrine larga e espelhos no teto. Fica quatro minutos, e eu vejo se o homem para ou se passa.
-     테레자: 좋은 판단이에요. 두 번째 오른쪽 아줄레주 가게에 들어가요. 큰 쇼윈도와 천장 거울이 있어요. 4분 있어요, 그 남자가 멈추는지 지나가는지 볼게요.
+077. TERESA: Boa. É o oitavo depósito assim este mês, e nenhum com identificação. Sai agora e vai para a Rua do Comércio. Ponto dois é a agência do banco, e lá não entras: ficas no café em frente, e a Marta lê o movimento da porta.
+     테레자: 좋아요. 이번 달 이런 입금이 여덟 번째고 신원 확인은 한 번도 없었어요. 이제 코메르시우 거리로 가요. 2번 지점은 은행 지점인데 들어가지 않고 맞은편 카페에 있어요, 마르타가 문 움직임을 읽어요.
 
-078. KAIO: Entrei, estou olhando uns azulejos com desenho de sardinha. A atendente quer me vender um quadro de trinta euros, e eu estou fingindo hesitar. Pelo espelho do teto, vejo a rua. O homem de boné está do outro lado, olhando uma vitrine de joalheria.
-     카이우: 들어왔어, 정어리 무늬 타일을 보고 있어. 점원이 30유로짜리 액자를 팔려고 하고 나는 망설이는 척해. 천장 거울로 거리가 보여. 모자 쓴 남자는 맞은편에서 보석 가게 쇼윈도를 보고 있어.
+078. KAIO: Estou no café, com uma bica, que já peço sem errar. Pela vitrine vejo a agência. A Marta passou com o miúdo no colo e fez o sinal do chapéu, que é "movimento normal, sem rosto conhecido".
+     카이우: 카페에서 비카를 시켰어, 이제 틀리지 않고 주문해. 유리창으로 지점이 보여. 마르타가 아이를 안고 지나가며 모자 신호를 했는데 "정상 움직임, 아는 얼굴 없음"이라는 뜻이야.
 
-079. TERESA: Eu estou a vê-lo daqui. Ele não está a olhar para a joalheria, está a olhar para o reflexo da loja onde entraste. Ele sabe que estás lá dentro. Sai agora, e vira à direita em direção à Praça do Comércio. Quero ver se ele muda de lado.
-     테레자: 여기서 그를 보고 있어요. 보석 가게가 아니라 당신이 들어간 가게의 반사를 보고 있어요. 당신이 안에 있다는 걸 알아요. 지금 나와서 코메르시우 광장 쪽 오른쪽으로 돌아요. 그가 쪽을 바꾸는지 보고 싶어요.
+079. TADEU: Eu entrei no extrato que a Teresa conseguiu por mandado. A transferência de doze mil euros para a Associação Jardim do Sul saiu desta agência no dia dezoito, assinada por um procurador que o sistema chama de "Sr. Almeida" e que ninguém conhece.
+     타데우: 테레자가 영장으로 얻은 내역에 들어갔어. 자디 두 술 협회로 간 1만 2천 유로는 18일에 이 지점에서 나갔고, 시스템에 "알메이다 씨"로 적힌 대리인이 서명했는데 아무도 몰라.
 
-080. KAIO: Comprei o postal de sardinha, vou sair. Virando à direita. A praça é enorme, amarela, cheia de pombo. Eu caminho em linha reta, devagar, com o postal na mão como quem escreve pra mãe.
-     카이우: 정어리 엽서를 샀고 나가요. 오른쪽으로 돌아요. 광장은 거대하고 노랗고 비둘기로 가득해요. 엄마에게 쓰는 사람처럼 엽서를 들고 천천히 일직선으로 걸어요.
+080. KAIO: Sr. Almeida, o sobrenome mais comum de Portugal e o mais conveniente do mundo. Ficha do ponto dois: doze mil, dia dezoito, assinatura sem rosto. Sigo pra Rua do Ouro?
+     카이우: 알메이다 씨라, 포르투갈에서 가장 흔한 성이고 세상에서 가장 편리한 성이네요. 2번 지점 카드는 1만 2천, 18일, 얼굴 없는 서명이야. 오루 거리로 갈까?
 
-081. TADEU: O Nuno confirma: o homem do boné atravessou a rua, diminuiu a distância pra uns trinta metros. Ele não tem pressa nenhuma, mas também não te perde de vista. Segunda ocorrência. Falta uma pra virar seguimento, mas eu já tô com a pulga atrás da orelha.
-     타데우: 누노가 확인했어. 모자 쓴 남자가 길을 건너 거리를 30미터쯤으로 줄였어. 서두르지 않지만 널 놓치지도 않아. 두 번째 발생이야. 미행으로 확정되려면 하나 남았지만 이미 찜찜해.
+081. TERESA: Segue, e passa devagar pela papelaria. O nosso ponto três é a caixa postal número trinta e um. Não paras, não perguntas, só olhas a entrada e a fila do carteiro, pelo vidro.
+     테레자: 가요, 문구점 앞을 천천히 지나가요. 3번 지점은 31번 사서함이에요. 멈추지도 묻지도 말고 유리창 너머로 입구와 우편 배달부의 줄만 봐요.
 
-082. KAIO: Eu também. Vou fazer a mudança de direção que a Teresa ensinou: atravessar a praça por baixo do arco e voltar pela rua paralela, passando pelo mesmo café onde ele começou. Se ele me seguir de novo, é terceira.
-     카이우: 나도 그래. 테레자가 가르쳐 준 방향 전환을 할게. 아치 아래로 광장을 건너 평행한 거리로 돌아오면서 그가 시작한 같은 카페를 지나갈 거야. 또 따라오면 세 번째야.
+082. KAIO: Estou passando. A papelaria é pequena, com cadernos e canetas na vitrine. As caixas ficam no fundo, e uma mulher de lenço verde está mexendo na caixa trinta e um com uma chave, e depois põe um envelope na bolsa.
+     카이우: 지나가는 중이야. 문구점은 작고 진열창에 공책과 펜이 있어. 사서함은 안쪽에 있고 초록 스카프를 한 여자가 열쇠로 31번 함을 열고 봉투를 가방에 넣어.
 
-083. TERESA: Faz isso, mas devagar. Se acelerares, ele percebe. E atenção: a Marta viu mais alguém. Uma mulher de lenço verde, a fumar do outro lado do arco, que também está a olhar para ti sem olhar para ti. Pode ser uma segunda equipa.
-     테레자: 그렇게 하되 천천히 해요. 빨라지면 눈치채요. 그리고 주의해요. 마르타가 한 명 더 봤어요. 아치 건너편에서 담배 피우는 초록 스카프 여자가 당신을 보지 않으면서 보고 있어요. 두 번째 팀일 수 있어요.
+083. TERESA: Eu vejo-a pela câmara da rua. É a primeira vez que alguém aparece à caixa em três semanas. Nuno, segue o rasto dela com distância, sem ficar colado. Kaio, tu continuas a tua ronda, que a ficha ainda não está completa.
+     테레자: 길 카메라로 보여요. 3주 만에 처음으로 누군가 그 함에 나타났어요. 누누, 거리를 두고 그 여자를 따라가요, 붙지 말고. 카이우, 당신은 순회를 계속해요, 카드가 아직 안 끝났으니까요.
 
-084. KAIO: Duas pessoas. Isso muda a jogada. Dois seguidores significam que alguém investiu em mim, e eu não gosto de ser um investimento.
-     카이우: 두 사람이라. 판이 바뀌네요. 미행자가 둘이라는 건 누군가 나한테 투자했다는 뜻이고, 나는 투자 대상이 되는 게 싫어요.
+084. KAIO: Ficha do ponto três: nove e cinquenta e cinco, mulher de lenço verde, chave própria, um envelope. Tadeu, isso fecha a tabela: dinheiro entra no balcão, sai pelo banco e termina numa caixa que só uma pessoa abre.
+     카이우: 3번 지점 카드는 9시 55분, 초록 스카프 여자, 자기 열쇠, 봉투 하나야. 타데우, 이걸로 표가 닫혀. 돈이 창구로 들어와 은행을 거쳐 한 사람만 여는 함에서 끝나.
 
-085. TADEU: Eu também não. Segue o plano: arco, rua paralela, café. Depois sobe pro elevador de Santa Justa, que é o funil. Se alguém te seguir lá, eu preciso de uma foto do rosto. A Marta vai estar no mirante.
-     타데우: 나도 싫어. 계획대로 가. 아치, 평행 거리, 카페. 그다음 깔때기인 산타 주스타 엘리베이터로 올라가. 거기서 누가 따라오면 얼굴 사진이 필요해. 마르타가 전망대에 있을 거야.
+085. TADEU: Perfeito. Agora o Nuno me avisa que, na Rua do Ouro, um homem de boné cinza e jaqueta bege saiu de um café assim que você passou pela papelaria. A Marta também o viu. Não é coincidência de lugar, Kaio, é coincidência de hora.
+     타데우: 완벽해. 그런데 누누 말로는 네가 문구점을 지나자마자 오루 거리의 카페에서 회색 모자에 베이지 점퍼 차림의 남자가 나왔대. 마르타도 봤어. 장소의 우연이 아니라 시간의 우연이야, 카이우.
 
-086. KAIO: Estou passando de novo pelo café onde o homem estava. A mesma mesa, o mesmo garçom. Terceira ocorrência do lugar, e eu virei de costas pro espelho, só pra pegar o reflexo do vidro. Ele está vindo, a quarenta metros.
-     카이우: 남자가 있던 카페를 다시 지나가. 같은 테이블, 같은 종업원. 장소의 세 번째 등장이고 거울을 등지고 유리의 반사만 잡았어. 그가 오고 있어, 40미터 뒤야.
+086. KAIO: Boné cinza e jaqueta bege. Eu também notei um homem assim perto do banco, mas deixei passar. Duas vezes, Tadeu, e eu estou vendo o elevador de Santa Justa ao fundo da rua.
+     카이우: 회색 모자에 베이지 점퍼. 은행 근처에서도 비슷한 남자를 봤는데 넘겼어. 두 번이야, 타데우, 그리고 길 끝에 산타 주스타 엘리베이터가 보여.
 
-087. TERESA: Confirmado: seguimento. Agora, Kaio, não deixes que ele perceba que tu percebeste. Continua a andar, sobe a rua do Ouro, e entra na bilheteira do elevador. Compra um bilhete, pá, como um turista.
-     테레자: 확정이에요, 미행이에요. 이제 카이우, 당신이 눈치챘다는 걸 그가 알아채지 않게 해요. 계속 걸어서 오루 거리로 올라가 엘리베이터 매표소로 들어가요. 표를 사요, 어이, 관광객처럼.
+087. TERESA: Então aproveita: o elevador dá vista para a papelaria de cima, e é um funil, quem te segue tem de entrar na fila. Compra o bilhete como um turista e sobe, que eu quero ver quem sobe contigo.
+     테레자: 그럼 활용해요. 엘리베이터는 위에서 문구점이 보이고 병목이라 따라오는 사람도 줄을 서야 해요. 관광객처럼 표를 사서 올라가요, 누가 같이 올라오는지 보고 싶어요.
 
-088. KAIO: Estou na fila do elevador, com uns quarenta turistas à minha frente. A fila é longa, e o homem do boné parou atrás de um grupo de alemães, a cinco pessoas de mim. Ele olha o celular, e a mulher do lenço verde ficou na esquina.
-     카이우: 엘리베이터 줄에 있고 앞에 관광객이 마흔 명쯤 있어. 줄이 길고 모자 쓴 남자는 독일 단체 뒤, 나와 다섯 명 떨어져 멈췄어. 휴대폰을 보고 있고 초록 스카프 여자는 모퉁이에 남았어.
+088. KAIO: Estou na fila do elevador, com uns quarenta turistas à minha frente. O homem do boné parou atrás de um grupo de alemães, a cinco pessoas de mim. Ele olha o celular, e a mulher do lenço verde saiu da esquina.
+     카이우: 엘리베이터 줄에 있어, 앞에 관광객이 마흔 명쯤 있어. 모자 쓴 남자는 독일 단체 뒤, 나에게서 다섯 사람 뒤에 멈췄어. 휴대폰을 보고 있고 초록 스카프 여자는 모퉁이를 떠났어.
 
-089. TADEU: Perfeito. Funil funcionando. A fila é a tua ferramenta: ele não pode sair dela sem dar na vista. A Marta já fotografou o rosto dele de cima. Eu tô rodando reconhecimento facial, e leva uns dois minutos.
-     타데우: 완벽해. 깔때기가 작동 중이야. 줄이 네 도구야, 눈에 띄지 않고는 못 빠져나가. 마르타가 위에서 얼굴을 찍었어. 얼굴 인식을 돌리는 중이고 2분쯤 걸려.
+089. TADEU: Perfeito, funil funcionando. A Marta já fotografou o rosto dele de cima. Eu tô rodando reconhecimento facial, e leva uns dois minutos.
+     타데우: 완벽해, 병목이 작동해. 마르타가 위에서 그의 얼굴을 찍었어. 안면 인식을 돌리는 중인데 2분쯤 걸려.
 
 ### 장면 7 — 리스본, 산타 주스타 엘리베이터 전망대와 주변 골목, 오전 10시 반 (미행자를 따돌리고 신원을 확인한다)
 090. KAIO: Cheguei ao topo do elevador. A vista é linda, o rio ao longe, os telhados vermelhos. Eu queria uma foto com o postal, mas tenho coisa mais urgente. O homem do boné subiu no mesmo carro, e está a dez metros, no corredor do mirante.

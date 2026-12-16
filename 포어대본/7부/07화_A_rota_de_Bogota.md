@@ -36,8 +36,8 @@
 003. TADEU: Oxente, e foi trabalho arretado, viu? A internet do prédio é boa, mas eu não confio em roteador de proprietário que mora no andar de baixo.
      타데우: 아이고, 정말 고생했어요. 건물 인터넷은 괜찮지만, 아래층에 사는 집주인이 관리하는 공유기는 못 믿겠더라고요.
 
-004. HELENA: Ótimo. Então vamos direto ao ponto. Hoje, às quatro da tarde, a Camila Restrepo quer encontrar o Kaio pessoalmente pela primeira vez, e a regra da casa é simples: ninguém senta numa mesa antes de a gente ter certeza de que não veio ninguém atrás.
-     엘레나: 좋아요. 바로 본론으로 가죠. 오늘 오후 네 시에 카밀라 레스트레포가 카이우를 처음 직접 만나고 싶어 하는데, 우리 규칙은 간단해요. 뒤따라온 사람이 없다고 확신하기 전에는 아무도 테이블에 앉지 않는다는 거죠.
+004. HELENA: Ótimo. Então vamos direto ao ponto. Hoje, às quatro da tarde, a Camila Restrepo quer encontrar o Kaio de novo, pessoalmente, num café que ela mesma escolheu, e a regra da casa é simples: ninguém senta numa mesa antes de a gente ter certeza de que não veio ninguém atrás.
+     엘레나: 좋아요. 바로 본론으로 가죠. 오늘 오후 네 시에 카밀라 레스트레포가 카이우를 직접 다시 만나고 싶어 하는데, 자기가 고른 카페에서요. 우리 규칙은 간단해요. 뒤따라온 사람이 없다고 확신하기 전에는 아무도 테이블에 앉지 않는다는 거죠.
 
 005. KAIO: Entendido. Eu faço o percurso de detecção a pé durante umas três horas, com pontos de verificação marcados, e o Tadeu fica na escuta acompanhando cada passo pelo fone.
      카이우: 알겠습니다. 저는 세 시간쯤 걸으면서 감시탐지 경로를 돌고, 체크포인트를 표시해 두겠습니다. 타데우는 이어폰으로 제 모든 걸음을 따라가면서 듣고요.
@@ -275,7 +275,7 @@
 081. KAIO: Vou entrar sim, e rezar de verdade, que a situação merece. Pronto, tô pagando a corrida e descendo do táxi.
      카이우: 들어갈 거고 진짜로 기도할 거야, 상황이 그럴 만하니까. 자, 요금 내고 택시에서 내린다.
 
-### 장면 7 — 라 칸델라리아의 작은 카페, 오후 3시 50분 (카밀라와의 첫 만남)
+### 장면 7 — 라 칸델라리아의 작은 카페, 오후 3시 50분 (카밀라와의 재회)
 082. CAMILA: Boa tarde, senhor Kaio. Eu sou a Camila. Obrigada por vir até aqui, e desculpe se o café é meio escondido, mas nesta cidade é melhor um lugar pequeno que um lugar famoso.
      카밀라: 안녕하세요, 카이우 씨. 카밀라예요. 여기까지 와 주셔서 고맙고, 카페가 좀 숨어 있어서 미안해요. 하지만 이 도시에서는 유명한 곳보다 작은 곳이 낫거든요.
 
@@ -319,8 +319,8 @@
 095. CAMILA: Eu trabalho há onze anos numa empresa que exporta flores, rosas e cravos, principalmente pros Estados Unidos e pra Europa. Ninguém desconfia de um caminhão frigorífico cheio de rosas, porque todo mundo gosta de rosa.
      카밀라: 저는 11년째 장미와 카네이션을 주로 미국과 유럽에 수출하는 회사에서 일해요. 장미로 가득한 냉동 트럭을 의심하는 사람은 없어요. 다들 장미를 좋아하니까요.
 
-096. KAIO: E é por isso que a operação que a gente chama de Jardim do Sul tem esse nome, pelo que eu entendi. Uma parte da carga viaja escondida entre flores, e a outra parte sai por um caminho completamente diferente.
-     카이우: 그래서 우리가 '남쪽 정원'이라고 부르는 작전의 이름이 그렇게 붙은 거군요, 제가 이해하기로는. 화물의 한 부분은 꽃 사이에 숨어서 가고, 다른 부분은 완전히 다른 길로 나가고요.
+096. KAIO: E é por isso que a palavra "jardim" cai tão bem nessa história, pelo que eu entendi. Uma parte da carga viaja escondida entre flores, e a outra parte sai por um caminho completamente diferente.
+     카이우: 그래서 '정원'이라는 말이 이 이야기에 그렇게 잘 어울리는 거군요, 제가 이해하기로는. 화물의 한 부분은 꽃 사이에 숨어서 가고, 다른 부분은 완전히 다른 길로 나가고요.
 
 097. CAMILA: Exatamente. A parte das flores é fácil de explicar: caixas com fundo duplo, selos de fumigação falsos e um despachante que nunca faz perguntas. Mas a parte difícil é o caminho do sul, que passa por Santa Cruz de la Sierra e só funciona porque tem um piloto que sabe voar baixo.
      카밀라: 정확해요. 꽃 쪽은 설명하기 쉬워요. 이중 바닥 상자, 가짜 훈증 인증 도장, 질문 한 번 안 하는 통관 대리인. 어려운 건 남쪽 길인데, 산타크루스 데 라 시에라를 지나고, 낮게 날 줄 아는 조종사가 있어야만 돌아가요.

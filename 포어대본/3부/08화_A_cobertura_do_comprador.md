@@ -3,22 +3,22 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 상루이스 호텔 → 마나우스(공항, 택시, 호텔 방, 시장 식당, 목재 수출사 사무실)  · 시점/날짜: 3부 2막 중반, 금요일 밤부터 이어지는 다음 주 월·화
 > - 등장인물: KAIO, VERA LÚCIA AMORIM, TADEU, HELENA, CÁSSIO RANGEL(전화), ORESTES(전화), 택시 기사 JANAÍNA, 목재 수출사 매니저 LEANDRO MOTA, ANSELMO PIRES(언급)
-> - 난이도: B1- · 첩보 기술: 커버스토리(cobertura) 설계 — 진실에 가깝고 단순하며 확인 가능한 가짜 신분을 만들고 리허설하는 기법 · 일상 대화 장면: 장면 3(택시 기사와 정치 농담), 장면 5(점심 중 베라의 종교 일화: 성모 축일 행렬, 존중하는 톤)
+> - 난이도: B1- · 첩보 기술: 디지털 흔적 지우기(limpeza de rastros digitais) — 위치 기록·SNS·사진 숨은 데이터·공용 와이파이 같은 흔적을 정리하고, 가짜 신분에는 어울리는 흔적만 남기는 방법 · 일상 대화 장면: 장면 3(택시 기사와 정치 농담), 장면 5(점심 중 베라의 종교 일화: 성모 축일 행렬, 존중하는 톤)
 > - 말투·방언 포인트: 마나우스 택시 기사 자나이나는 아마조나스 억양(“égua”, “mano”), 타데우는 “oxente”, “arretado”, 엘레나는 “uai”, 오레스치스는 “meu filho”와 격언조, 카이우는 “caraca”, “pô”
 
 ## 핵심 표현
 - **pôr as cartas na mesa** — 속셈이나 사실을 솔직히 다 내놓다
 - **dar com a língua nos dentes** — 비밀을 무심코 털어놓다
-- **pisar em ovos** — 매우 조심스럽게 행동하다
+- **rastro** — 흔적, 자취
 - **tirar o time de campo** — 발을 빼다, 물러나다
 - **chover no molhado** — 뻔한 말을 되풀이하다
-- **sem pé nem cabeça** — 앞뒤가 안 맞는, 말이 안 되는
+- **limpeza** — (흔적) 정리, 청소
 - **de cabo a rabo** — 처음부터 끝까지
 - **ficar por dentro** — 내용을 잘 알고 있다, 사정에 밝다
 - **dar bola** — 신경 쓰다, 관심을 주다
 - **bater o martelo** — 결정을 확정하다
 - **com todo o respeito** — 실례가 되지 않는다면(존중을 표하며 반론할 때)
-- **na ponta da língua** — 바로 말할 수 있게 외워 둔
+- **fica de olho** — 주시해, 지켜봐(ficar de olho)
 
 ## 대본
 
@@ -72,55 +72,54 @@
 016. KAIO: Aquilo foi uma fase da minha carreira que eu preferia esquecer, Tadeu, e eu continuo achando que o queijo me olhava de lado.
      카이우: 그건 잊고 싶은 제 경력의 한 시기였어요, 타데우. 지금도 그 치즈가 절 곁눈질로 봤다고 생각해요.
 
-### 장면 2 — 상루이스 공항 대기실, 토요일 아침 (베라가 커버스토리의 세 가지 기본 원칙을 설명한다)
+### 장면 2 — 상루이스 공항 대기실, 토요일 아침 (베라와 카이우가 비행기 타기 전에 디지털 흔적을 정리한다)
+017. VERA: Enquanto a gente espera o embarque, Kaio, o Tadeu me mandou uma lista de tarefas que parece lição de casa. Antes de pisar em Manaus, a gente limpa os rastros digitais, e eu confesso que o meu celular tem mais pegadas do que a minha casa.
+     베라: 탑승을 기다리는 동안, 카이우, 타데우가 숙제 같은 할 일 목록을 보냈어요. 마나우스에 발을 딛기 전에 디지털 흔적을 정리하라는 거예요. 제 휴대폰에는 우리 집보다 발자국이 더 많다고 고백해요.
 
-017. VERA: Enquanto a gente espera o embarque, Kaio, eu quero te dizer o que aprendi com os colegas dos serviços de inteligência sobre histórias de cobertura, que é um assunto que me fascina.
-     베라: 탑승을 기다리는 동안, 카이우, 정보기관 동료들에게 배운 커버스토리 이야기를 해 줄게요. 저는 이 주제에 매료돼 있어요.
+018. KAIO: Boa, doutora. Eu sei que celular entrega a gente, mas nunca fiz uma faxina de verdade. Por onde a gente começa?
+     카이우: 좋아요, 박사님. 휴대폰이 우리를 불어 버린다는 건 알지만 제대로 청소해 본 적은 없어요. 어디서부터 시작하죠?
 
-018. KAIO: Boa, doutora, eu sei fazer cobertura de memória, mas nunca entendi por que algumas dão certo e outras desmoronam na primeira pergunta.
-     카이우: 좋아요, 박사님. 커버는 외워서 할 줄 아는데 왜 어떤 건 성공하고 어떤 건 첫 질문에 무너지는지 이해한 적이 없어요.
+019. VERA: Pela localização. O telefone guarda por onde você andou nas últimas semanas, e basta alguém abrir o histórico pra ver a pensão da dona Raimunda, o terminal e o escritório do Anselmo.
+     베라: 위치 기록부터요. 휴대폰은 지난 몇 주 동안 어디를 다녔는지 저장하고 있어서, 누가 기록을 열면 라이문다 부인 하숙집, 터미널, 안셀무의 사무실이 다 보여요.
 
-019. VERA: A primeira regra é que a história precisa ser parecida com a sua vida de verdade, porque quanto mais perto da verdade, melhor a memória aguenta a pressão.
-     베라: 첫 번째 규칙은 이야기가 당신의 실제 삶과 비슷해야 한다는 거예요. 진실에 가까울수록 기억이 압박을 더 잘 견디니까요.
+020. KAIO: Então eu desligo o histórico, apago o que já existe e, no avião, deixo o aparelho pessoal em modo avião dentro da mochila. Em Manaus eu uso só o celular de trabalho que o Tadeu preparou.
+     카이우: 그럼 기록 기능을 끄고 이미 있는 건 지우고, 비행기에서는 개인 휴대폰을 가방 안에서 비행기 모드로 둘게요. 마나우스에서는 타데우가 준비한 업무용 휴대폰만 쓰고요.
 
-020. KAIO: Quer dizer que se eu me apresentar como carioca morando em Niterói, eu não preciso inventar o sotaque, o gosto de futebol nem o jeito de reclamar do trânsito.
-     카이우: 그러니까 제가 니테로이에 사는 카리오카라고 소개하면 억양도, 축구 취향도, 교통 불평하는 방식도 지어낼 필요가 없다는 거네요.
+021. VERA: Isso. Segundo ponto: as redes sociais e o histórico de busca. Se o Leandro digitar o seu nome no buscador e achar uma foto sua de farda ou do seu time, a história acaba antes do café.
+     베라: 맞아요. 두 번째는 SNS와 검색 기록이에요. 레안드루가 당신 이름을 검색해서 군복 사진이나 응원하는 팀 사진을 찾으면 커피 나오기 전에 이야기가 끝나요.
 
-021. VERA: Exatamente, a mentira boa é a que ocupa o menor espaço possível, e a ficção só entra onde é indispensável, igual tempero.
-     베라: 맞아요. 좋은 거짓말은 차지하는 공간이 가장 작은 거고, 허구는 꼭 필요한 곳에만 들어가요. 양념처럼요.
+022. KAIO: Aí eu tenho um problema sério, porque eu tenho foto do Azulão no perfil desde sempre. O Tijuca Atlético é praticamente a minha impressão digital.
+     카이우: 그럼 큰 문제가 있어요. 제 프로필에는 처음부터 아주랑 사진이 있거든요. 치주카 아틀레치쿠는 사실상 제 지문이에요.
 
-022. KAIO: E a segunda regra? Eu aposto que é decorar o nome do cachorro do personagem, porque eu já vi gente cair por causa de cachorro.
-     카이우: 두 번째 규칙은요? 등장인물의 개 이름 외우는 거겠죠. 개 때문에 걸리는 사람 본 적 있어요.
+023. VERA: Por isso o Tadeu vai fechar o seu perfil e tirar as marcações de amigos. Torcer pro Azulão você pode, só que ninguém precisa ver. E a sua mãe, a dona Neide, não pode comentar nenhuma foto sua nesses dias, senão ela vira o rastro mais fácil de seguir.
+     베라: 그래서 타데우가 프로필을 비공개로 바꾸고 친구 태그를 뺄 거예요. 아주랑을 응원하는 건 괜찮지만 아무도 볼 필요는 없죠. 그리고 어머니 네이지 부인이 요 며칠 사진에 댓글을 달면 안 돼요, 안 그러면 제일 쉬운 추적 경로가 되니까요.
 
-023. VERA: Hahaha, cachorro entra na terceira. A segunda é que a história precisa ser simples, com poucos detalhes e todos na ponta da língua, porque quem inventa demais acaba contando uma história sem pé nem cabeça e tropeçando nos próprios enfeites.
-     베라: 하하하, 개는 세 번째에 들어가요. 두 번째는 이야기가 단순해야 한다는 거예요. 세부는 적고 전부 바로 말할 수 있게 외워 두죠. 너무 지어내면 자기 장식에 걸려 넘어지니까요.
+024. KAIO: Vou avisar minha mãe com jeito, falando que o filho está de dieta digital e que o culto, a missa e o pudim continuam liberados.
+     카이우: 어머니께 요령껏 말씀드릴게요. 아들이 디지털 다이어트 중이지만 미사와 푸딩은 계속 허용이라고요.
 
-024. KAIO: Faz sentido. Se eu disser que sou comprador de madeira e que meu cliente fabrica móveis, eu só preciso saber de duas coisas: preço do metro cúbico e tipo de madeira.
-     카이우: 이해돼요. 제가 목재 구매자고 고객이 가구를 만든다고 하면 두 가지만 알면 돼요. 입방미터 단가와 목재 종류요.
+025. VERA: Terceiro ponto, que muita gente esquece: o Wi-Fi do aeroporto e do hotel. Nada de entrar em e-mail pessoal, nem em banco, nem em mensagem com o nome verdadeiro, porque rede pública é como conversar no meio da feira.
+     베라: 많은 사람이 잊는 세 번째는 공항과 호텔 와이파이예요. 개인 이메일도, 은행도, 진짜 이름이 들어간 메시지도 안 돼요. 공용 네트워크는 시장 한복판에서 대화하는 것과 같으니까요.
 
-025. VERA: E mais um tipo de papel: um cartão de visita, um e-mail corporativo e uma página simples na internet, porque hoje ninguém confia em quem não aparece no buscador.
-     베라: 그리고 서류도 있어야 해요. 명함, 회사 이메일, 간단한 웹페이지요. 요즘은 검색에 안 나오는 사람은 아무도 안 믿으니까요.
+026. KAIO: E fotos? Eu tiro foto de tudo, e a foto guarda a hora e o lugar dentro do arquivo, né? O Tadeu me ensinou isso uma vez.
+     카이우: 사진은요? 저는 뭐든 찍는데, 사진 파일 안에 시간과 장소가 저장되잖아요, 맞죠? 타데우가 한번 알려 줬어요.
 
-026. KAIO: A terceira regra, então, é a que eu estou imaginando, a do cachorro, ou a gente também precisa pensar no que acontece se alguém verificar a história?
-     카이우: 그럼 세 번째 규칙은 제가 떠올리는 개 규칙이에요, 아니면 누가 이야기를 확인하면 어떻게 되는지도 생각해야 하나요?
+027. VERA: Certo. Antes de mandar qualquer imagem, o arquivo passa pela limpeza dos dados escondidos. E o que você fotografar na madeireira só vai pro canal seguro, nunca pra conversa de grupo.
+     베라: 맞아요. 이미지를 보내기 전에 숨은 데이터 삭제를 거쳐요. 그리고 목재 회사에서 찍은 건 안전한 채널로만 가고, 단체 대화방에는 절대 안 가요.
 
-027. VERA: A terceira é exatamente essa: a história precisa ser verificável, ou seja, se alguém ligar pra uma empresa que você citou, tem que atender alguém que confirme que te conhece.
-     베라: 세 번째가 바로 그거예요. 이야기가 확인 가능해야 해요. 누가 당신이 언급한 회사에 전화하면 당신을 안다고 확인해 줄 사람이 받아야 한다는 뜻이죠.
+028. KAIO: Então o resumo é: o personagem do Tadeu só pode deixar rastro que combine com ele, e o Kaio de verdade não pode deixar rastro nenhum.
+     카이우: 그러니까 요약하면 타데우가 만든 인물은 자기와 어울리는 흔적만 남겨야 하고, 진짜 카이우는 아무 흔적도 남기면 안 된다는 거네요.
 
-028. KAIO: Então o Tadeu não está só criando um nome, ele está criando um telefone que alguém atende, uma sala que existe e uma pessoa que diz: ah, o Caio, claro.
-     카이우: 그러니까 타데우는 이름만 만드는 게 아니라 누군가 받는 전화, 존재하는 사무실, 그리고 “아, 카이우, 그럼요”라고 말하는 사람을 만드는 거네요.
+029. VERA: Isso mesmo, e é um trabalho chato, mas é a faxina que decide se a gente volta pra casa. Um telefone esquecido ligado já derrubou operação melhor que a nossa.
+     베라: 바로 그거예요. 지루한 일이지만 우리가 집에 돌아가느냐를 가르는 청소예요. 켜져 있는 채 잊힌 휴대폰이 우리보다 나은 작전도 무너뜨렸어요.
 
-029. VERA: Isso mesmo, e é por isso que cobertura de verdade custa caro e demora, e a cobertura que a gente faz em uma noite só aguenta uma ou duas verificações simples.
-     베라: 바로 그거예요. 그래서 진짜 커버는 비싸고 오래 걸리고, 하룻밤에 만든 건 한두 번의 단순한 확인만 견뎌요.
+030. KAIO: Então eu vou apagar tudo agora, e depois a senhora confere se eu fiz certo. Eu ainda me lembro de uma vez em que eu deixei o Bluetooth ligado numa reunião, e o carro do chefe apareceu na lista de aparelhos.
+     카이우: 그럼 지금 다 지우고 박사님이 제대로 했는지 확인해 주세요. 회의 중에 블루투스를 켜 둬서 상관 차가 기기 목록에 뜬 적이 있어요.
 
-030. KAIO: Uma ou duas, então, é melhor eu não provocar uma terceira, e sair da sala antes que alguém pense em apertar mais.
-     카이우: 한두 번이니까 세 번째를 부르지 말고, 누가 더 조이려 하기 전에 방을 나서는 게 낫겠네요.
+031. VERA: Hahaha, mais um motivo pra gente conferir. Fala baixo, que a moça do balcão está olhando, e dá uma olhada no celular dela: eu aposto que ela tem mais rastro que a gente.
+     베라: 하하하, 확인할 이유가 하나 더 늘었네요. 작게 말해요, 카운터 아가씨가 쳐다보고 있어요. 그리고 그 사람 휴대폰을 봐요, 우리보다 흔적이 더 많을 거예요.
 
-031. VERA: Esse é o maior de todos os segredos, Kaio: o fim da conversa é parte da cobertura, e quem sabe sair na hora certa raramente precisa se defender.
-     베라: 그게 모든 비밀 중 가장 커요, 카이우. 대화를 끝내는 것도 커버의 일부이고, 제때 빠져나올 줄 아는 사람은 거의 방어할 필요가 없어요.
-
-032. KAIO: Anotado, doutora, e já que a gente está falando de sair na hora, o último chamado pro nosso voo acabou de tocar.
-     카이우: 적었어요, 박사님. 제때 빠져나온다는 얘기가 나왔으니, 마침 우리 비행기 마지막 탑승 안내가 울렸네요.
+032. KAIO: Anotado, doutora, e já que a gente está falando de sair sem deixar rastro, o último chamado pro nosso voo acabou de tocar.
+     카이우: 적었어요, 박사님. 흔적 없이 떠나는 얘기를 하던 참에, 마침 우리 비행기 마지막 탑승 안내가 울렸네요.
 
 ### 장면 3 — 마나우스 공항에서 호텔까지 택시 안, 오후 (택시 기사 자나이나가 정치 농담과 지역 얘기를 쏟아 낸다)
 
@@ -172,55 +171,54 @@
 048. KAIO: Tá vendo, doutora? O Brasil inteiro é um país de pontes prometidas, e a gente só está tentando descobrir quem recebeu o dinheiro pra construir.
      카이우: 보세요, 박사님? 브라질 전체가 약속된 다리의 나라고, 우리는 그 건설비를 받은 사람이 누구인지 알아내려는 것뿐이에요.
 
-### 장면 4 — 마나우스 호텔 방, 저녁 (타데우와 화상으로 가짜 신분을 최종 점검하고 리허설한다)
-
-049. TADEU: Beleza, Kaio, vou te apresentar o personagem: Caio Mendes, trinta e quatro anos, comprador da Móveis Serra Azul, de Niterói, que precisa de madeira certificada pra um contrato de escola.
-     타데우: 좋아요, 카이우. 인물을 소개할게요. 카이우 멘지스, 34세, 니테로이 모베이스 세하 아줄 구매 담당이고, 학교 납품 계약 때문에 인증 목재가 필요해요.
+### 장면 4 — 마나우스 호텔 방, 저녁 (타데우와 화상으로 가짜 신분의 디지털 발자국을 정리하고 점검한다)
+049. TADEU: Beleza, Kaio, vou te mostrar o que a internet sabe do seu personagem: Caio Mendes, trinta e quatro anos, comprador da Móveis Serra Azul, de Niterói, que precisa de madeira certificada pra um contrato de escola.
+     타데우: 좋아, 카이우, 인터넷이 네 인물에 대해 아는 걸 보여 줄게. 카이우 메지스, 34세, 니테로이의 모베이스 세하 아주우 구매 담당이고 학교 계약용 인증 목재가 필요해.
 
 050. KAIO: Caio com C, Mendes sem cedilha, eu gostei, é parecido o bastante pra eu não me atrapalhar, e diferente o bastante pra ninguém me achar no buscador.
-     카이우: 카이우를 C로, 멘지스, 마음에 들어요. 헷갈리지 않을 만큼 비슷하고, 검색에서 아무도 못 찾을 만큼 달라요.
+     카이우: Caio는 C로, Mendes는 세디유 없이. 마음에 들어, 내가 안 헷갈릴 만큼 비슷하고 아무도 검색으로 날 못 찾을 만큼 다르니까.
 
-051. TADEU: Foi proposital, visse? O site da Serra Azul já está no ar desde meia-noite de ontem, com cinco fotos de móveis, um telefone que toca numa sala em Niterói e um e-mail ativo.
-     타데우: 일부러 그랬어요, 알죠? 세하 아줄 사이트는 어제 자정부터 열려 있고, 가구 사진 다섯 장, 니테로이 사무실에서 울리는 전화, 활성 이메일이 있어요.
+051. TADEU: Foi proposital, visse? O site da Serra Azul está no ar desde meia-noite de ontem, com cinco fotos de móveis, um telefone que toca numa sala em Niterói e um e-mail ativo. Mas o mais importante foi o que eu tirei, não o que eu pus.
+     타데우: 일부러 그랬지, 알겠어? 세하 아주우 사이트는 어젯밤 자정부터 떠 있고 가구 사진 다섯 장, 니테로이 사무실에서 울리는 전화, 쓸 수 있는 이메일이 있어. 그런데 더 중요한 건 내가 올린 게 아니라 지운 거야.
 
-052. KAIO: E quem atende o telefone em Niterói? Se o Leandro ligar e cair na caixa postal, o personagem morre no primeiro dia.
-     카이우: 니테로이에서 전화는 누가 받아요? 레안드루가 전화했는데 음성사서함이면 인물은 첫날 죽어요.
+052. KAIO: Tirou o quê? Eu achei que a gente só inventava coisa nova.
+     카이우: 뭘 지웠다는 거야? 우린 새로운 걸 만들기만 하는 줄 알았는데.
 
-053. TADEU: Uma colega nossa do escritório do Rio, a Duda, que vai dizer: Móveis Serra Azul, bom dia, o senhor Caio está em reunião, mas já retorna.
-     타데우: 리우 사무소 동료 두다가 받을 거예요. “세하 아줄 가구입니다, 안녕하세요, 카이우 씨는 회의 중이시고 곧 연락드리겠습니다.”
+053. TADEU: Primeiro, o seu e-mail antigo da faculdade, que aparecia num fórum de torcedores do Azulão. Segundo, uma foto sua de 2019 num churrasco na laje da sua mãe, com o geotag da Tijuca. Terceiro, o seu número de telefone numa lista de condomínio que vazou.
+     타데우: 첫째, 아주랑 팬 포럼에 떠 있던 대학 시절 이메일. 둘째, 2019년에 어머니 옥상 바비큐에서 찍은 사진인데 치주카 위치 태그가 붙어 있었어. 셋째, 유출된 아파트 명단에 있던 네 전화번호.
 
-054. KAIO: Perfeito. Agora me testa, Tadeu, faz de conta que você é o Leandro e eu estou entrando na sala dele pela primeira vez.
-     카이우: 좋아요. 이제 저를 테스트해 줘요, 타데우. 당신이 레안드루고 제가 처음 그의 방에 들어가는 거라고 해 봐요.
+054. KAIO: O churrasco da laje! A minha mãe ia ficar ofendida de saber que a famosa laje virou prova de investigação.
+     카이우: 옥상 바비큐라니! 그 유명한 옥상이 수사 증거가 됐다는 걸 아시면 어머니가 기분 나빠하시겠다.
 
-055. TADEU: Senhor Caio, muito prazer, me conta, como o senhor chegou na Tucumã Export? Aqui a gente costuma trabalhar só com quem vem por indicação.
-     타데우: 카이우 씨, 반갑습니다. 우리 투쿠망 엑스포르트에는 어떻게 오셨어요? 우리는 보통 소개받고 온 분들하고만 일합니다.
+055. TADEU: Pedi pra remover o que dá, e o que não dá, eu enterrei embaixo de resultado novo. Quando o Leandro digitar o seu nome, vai aparecer primeiro a Serra Azul e um comprador chato de Niterói, e só na página dez a sua mãe na laje.
+     타데우: 지울 수 있는 건 삭제 요청을 했고 안 되는 건 새 검색 결과 밑에 묻었어. 레안드루가 네 이름을 검색하면 먼저 세하 아주우와 지루한 니테로이 구매자가 나오고, 열 번째 페이지에나 옥상의 어머니가 나와.
 
-056. KAIO: Cheguei por indicação de um fornecedor de ferragens lá do Rio, que prefere não ser citado, mas que disse que a Tucumã resolve documento melhor que ninguém.
-     카이우: 리우의 철물 공급업자 소개로 왔어요. 이름은 밝히고 싶지 않다는데, 투쿠망이 서류 처리는 누구보다 잘한다고 하더군요.
+056. KAIO: E se ele fizer o contrário, procurar o telefone que eu der? Eu vou dar o número do celular de trabalho.
+     카이우: 그가 반대로 내가 주는 번호를 검색하면? 업무용 휴대폰 번호를 줄 건데.
 
-057. TADEU: Resolve documento melhor que ninguém, hein? Essa frase é perigosa, porque o Leandro pode entender como elogio ou como cheiro de problema, então vai ter que pisar em ovos.
-     타데우: 서류 처리를 누구보다 잘한다고요? 그 문장은 위험해요. 레안드루가 칭찬으로 들을 수도 있고 문제 냄새로 들을 수도 있으니 조심조심해요.
+057. TADEU: Esse número está registrado em nome da Serra Azul, tem uma conta de mensageiro com a foto da logomarca, e tem três meses de conversas bobas com a Duda, a nossa colega do Rio. Quem fuçar vai achar uma empresa pequena e entediante.
+     타데우: 그 번호는 세하 아주우 명의로 등록돼 있고, 로고 사진이 있는 메신저 계정이 있고, 리우 동료 두다와 석 달 치 시시한 대화가 있어. 뒤지는 사람은 작고 지루한 회사를 발견할 거야.
 
-058. KAIO: Entendi, troco por: disseram que a Tucumã trabalha com muita seriedade, e eu preciso de gente séria porque o meu cliente é escola pública.
-     카이우: 알겠어요. 이렇게 바꿀게요. 투쿠망이 아주 진지하게 일한다고 들었고, 제 고객이 공립학교라서 신중한 사람이 필요하다고요.
+058. KAIO: Adorei, uma empresa entediante é a melhor proteção que existe. Ninguém quer investigar o que dá sono.
+     카이우: 마음에 들어, 지루한 회사가 가장 좋은 방패지. 졸음이 오는 걸 조사하고 싶은 사람은 없으니까.
 
-059. TADEU: Muito melhor. Agora a pergunta que importa: qual é o seu volume mensal, e por que um comprador de Niterói precisa de madeira que sai de Manaus?
-     타데우: 훨씬 좋아요. 이제 중요한 질문이에요. 월 물량은 얼마고, 니테로이 구매자가 왜 마나우스에서 나오는 목재가 필요하죠?
+059. TADEU: Agora o teste: eu vou procurar você como se fosse o Leandro, em três buscadores e na rede de contatos. Cada vez que aparecer algo seu de verdade, eu paro e a gente apaga. Combinado?
+     타데우: 이제 시험이야. 내가 레안드루인 척하고 검색 엔진 셋과 인맥 사이트에서 널 찾아볼게. 진짜 네 흔적이 나올 때마다 멈추고 같이 지울 거야. 좋지?
 
-060. KAIO: Uns cento e vinte metros cúbicos por mês de angelim e cumaru, e eu venho de Manaus porque o preço do fornecedor do Pará subiu depois da última fiscalização.
-     카이우: 월 120 입방미터쯤 앙줄링과 쿠마루이고, 파라 공급업자 가격이 지난번 단속 뒤에 올라서 마나우스까지 왔다고요.
+060. KAIO: Combinado. Pode começar, e se achar o Pelé, o cachorro da Duda que virou meu cachorro, vale como ponto bônus.
+     카이우: 좋아. 시작해, 두다의 개가 내 개가 된 펠레를 찾으면 보너스 점수야.
 
-061. TADEU: Excelente, essa é verdadeira, sai nos jornais, o que significa que o Leandro vai concordar com a cabeça sem ter que desconfiar, e eu adoro quando a mentira vem com notícia.
-     타데우: 훌륭해요. 그건 사실이라 신문에 나오고, 레안드루가 의심 없이 고개를 끄덕일 테죠. 거짓말이 뉴스를 업고 올 때가 제일 좋아요.
+061. TADEU: Hahaha, o Pelé tem perfil, visse? Já está tudo ajustado. Resultado da busca de agora: zero rastro do Kaio, dois rastros do Caio, e uma foto de vira-lata que ninguém vai estranhar.
+     타데우: 하하하, 펠레는 프로필까지 있어, 알겠어? 이미 다 맞춰 놨지. 방금 검색 결과는 카이우의 흔적 0개, 카이우 메지스의 흔적 2개, 그리고 아무도 이상하게 안 볼 잡종견 사진 한 장이야.
 
-062. KAIO: Falta o cachorro, Tadeu, a doutora disse que sempre falta o cachorro, e eu não quero que um cachorro me derrube na frente do Leandro.
-     카이우: 개가 빠졌어요, 타데우. 박사님이 항상 개가 빠진다고 했고, 레안드루 앞에서 개 때문에 무너지고 싶진 않아요.
+062. KAIO: Então eu posso dormir tranquilo. Mas me diz uma coisa: e a minha parte? Eu também posso errar e deixar um rastro novo amanhã.
+     카이우: 그럼 안심하고 잘 수 있겠네. 그런데 내 쪽은? 나도 내일 실수해서 새 흔적을 남길 수 있잖아.
 
-063. TADEU: O Caio tem um vira-lata chamado Pelé, adotado em Niterói, que gosta de uma bola e odeia o carteiro, e isso aí é verdade, porque é o cachorro da Duda.
-     타데우: 카이우 멘지스는 니테로이에서 입양한 펠레라는 잡종 개가 있고 공을 좋아하고 우편배달부를 싫어해요. 그건 사실이에요, 두다의 개니까요.
+063. TADEU: Regra de ouro: tudo que você fizer no aparelho de trabalho é como se estivesse escrito na parede do hotel. Não abre rede pessoal, não entra em e-mail seu, não clica em link de ninguém, e, se tiver dúvida, me liga.
+     타데우: 황금률이야. 업무용 기기에서 하는 건 전부 호텔 벽에 써 놓은 것과 같아. 개인 계정도, 네 이메일도 안 되고 누가 보낸 링크도 누르지 마. 의심되면 나한테 전화해.
 
-064. KAIO: Hahaha, o Pelé existe de verdade e vai me proteger de longe, é o primeiro cachorro agente da história do serviço.
-     카이우: 하하하, 펠레는 진짜 있고 멀리서 저를 지켜 줄 테니, 서비스 역사상 첫 개 요원이네요.
+064. KAIO: Entendido, vou tratar o celular como uma parede de vidro. Obrigado, Tadeu, e fica de olho no sinal do Leandro amanhã, que eu vou precisar de você.
+     카이우: 알겠어, 휴대폰을 유리 벽처럼 다룰게. 고마워, 타데우. 내일 레안드루 쪽 신호를 지켜봐 줘, 네가 필요할 거야.
 
 ### 장면 5 — 마나우스 시장 근처 식당, 다음 날 점심 (베라가 신앙 이야기와 할머니의 행렬 추억을 들려준다)
 

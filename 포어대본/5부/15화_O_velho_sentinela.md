@@ -1,7 +1,7 @@
 # 5부 15화 — O velho sentinela (늙은 보초)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 리우 메이에르의 교회·목사의 집, 카이우의 어머니와의 전화, 발렌사 인근 안전 가옥, 브라질리아 ABIN·카이우의 집·카페  · 시점/날짜: 결선투표 5일 전 일요일 ~ 전날 토요일
+> - 무대: 리우 메이에르의 교회·목사의 집, 카이우의 어머니와의 전화, 발렌사 인근 안전 가옥, 브라질리아 ABIN·카이우의 집·카페  · 시점/날짜: 결선투표 7일 전 일요일 ~ 전날 토요일
 > - 등장인물: KAIO, HELENA, TADEU, DONA NEIDE(전화), LUÍZA, ÍCARO LEMOS, PASTOR ELIAS MONTENEGRO, DUDU PAIVA, ROSANA MEIRELES, DONA LOURDES, DONA JUSSARA, HEITOR AZEVEDO(전화), CORONEL (R) GILMAR SEIXAS
 > - 난이도: B1+ · 첩보 기술: 심문 준비(preparação de entrevista) — 강압 없이 라포를 쌓고, 열린 질문부터 좁혀 가며, 침묵을 활용하고, 증거는 마지막 순서에 내놓는 면담 설계. 강압은 효과가 낮고 비윤리적이라는 비판적 시선 포함 · 일상 대화 장면: 장면 3(어머니 전화: 축구·종교·밥), 장면 7(가족 저녁: 정치 농담, 처남 이카루와 축구)
 > - 말투·방언 포인트: 세이샤스(차분하고 교수 같은 표준어, 느린 호흡), 엘레나(미나스: uai, trem), 타데우(페르남부쿠: oxente, visse), 카이우·네이지(리우: né, tá, pô)
