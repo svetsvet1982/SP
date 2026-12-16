@@ -144,7 +144,7 @@
      카이우: 유머 감각이 있으시군요, 그게 조금 걱정되네요. 엉뚱한 때 너무 웃는 사람은 대개 겁먹은 거거든요. 그럼 내려가죠, 커피가 식고 제 용기도 같이 식기 전에요.
 
 ### 장면 4 — 제네바, 은행 지하 보안금고실과 호텔 방, 같은 날 11시 (원본과 끼워 넣은 사본 가려내기)
-039. CLARA: [em inglês] Gentlemen, please step inside. The box is number 4471, and I will open it with my key first and then with Dr. Keller's key. Nobody touches anything until I say so, and everything stays on camera.
+039. CLARA: [em inglês] Senhores, entrem, por favor. A caixa é a de número 4471, e eu vou abri-la primeiro com a minha chave e depois com a chave do doutor Keller. Ninguém toca em nada até eu autorizar, e tudo fica registrado em câmera.
      클라라: [영어] 신사 여러분, 안으로 들어오세요. 상자는 4471번이고, 제 열쇠로 먼저 열고 그다음 켈러 박사님의 열쇠로 엽니다. 제가 말하기 전에는 아무도 아무것도 만지지 마시고, 모든 건 촬영됩니다.
 
 040. KAIO: Entendi, obrigado. Eu vou narrar para o registro, em português, e o doutor Keller confirma depois. Gaveta aberta às onze horas e quatro minutos, doze envelopes pardos numerados à mão, lacre rompido pela senhora Weber, sem nenhum papel solto.
@@ -159,7 +159,7 @@
 043. TADEU: Recebi, Kaio, e a foto veio nítida, graças a Deus. Primeiro teste: a marca d'água. Em papel legítimo de banco, a marca d'água aparece quando você coloca a folha contra a luz. Pede para a moça encostar a folha na lâmpada da mesa.
      타데우: 받았어, 카이우, 사진 선명하게 왔어, 다행이야. 첫 번째 검사는 워터마크야. 진짜 은행 용지는 종이를 빛에 대면 워터마크가 보여. 직원분께 종이를 책상 램프에 대 달라고 해.
 
-044. CLARA: [em inglês] I will hold it against the lamp. You can see the outline of the bank's crest and, right below it, a small cross. This paper is made by one supplier in Basel, and every sheet carries the same pattern.
+044. CLARA: [em inglês] Vou segurar a folha contra a lâmpada. O senhor vê o contorno do brasão do banco e, logo abaixo dele, uma pequena cruz. Este papel é feito por um único fornecedor em Basileia, e todas as folhas trazem o mesmo desenho.
      클라라: [영어] 램프에 대 보겠습니다. 은행 문장의 윤곽이 보이고 바로 아래에 작은 십자가가 있습니다. 이 종이는 바젤의 한 업체가 만드는데 모든 장에 같은 무늬가 들어갑니다.
 
 045. TADEU: Ótimo, passou no primeiro teste. Agora o carimbo a seco, aquele em relevo que não tem tinta. Pede para ela passar o dedo de leve e inclinar a folha com a luz rasante. Se o relevo for fundo e regular, foi feito com prensa de verdade.
