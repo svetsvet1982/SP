@@ -68,137 +68,143 @@
      카이우: 딱 맞는 질문이에요, 니우송. 갑시다, 해는 우리가 커피 다 마실 때까지 안 기다려 줘요. 먼저 시내에서 제를 만나고, 그다음 공항으로 가죠.
 
 
-### 장면 2 — 마나우스, 시장 근처 골목, 오전 7시 30분 (제 두 히우에게 감시탐지 경로를 가르치며 걷는다)
-015. ZÉ: Olha, eu cheguei antes de você e dei uma volta no quarteirão duas vezes, só para ver quem fica parado. Tem um rapaz de capacete na esquina que não saiu do lugar.
-     제: 저기요, 제가 먼저 와서 블록을 두 번 돌면서 누가 서 있는지 봤어요. 모퉁이에 헬멧 쓴 청년이 있는데 자리를 안 떠나요.
+### 장면 2 — 마나우스, 시장 근처 골목, 오전 7시 30분 (제 두 히우와 안전한 숙소의 조건을 정한다)
 
-016. KAIO: Bom trabalho, Zé. Agora não olha para ele, tá? Quem olha demais mostra que sabe. Vamos andar como dois amigos que vão tomar suco de cupuaçu.
-     카이우: 잘했어요, 제. 이제 그 사람 쳐다보지 마요, 알았죠? 너무 쳐다보는 사람은 안다는 걸 드러내거든요. 쿠푸아수 주스 마시러 가는 친구 둘처럼 걸읍시다.
+000. ZÉ: Patrão, eu cheguei antes do senhor e já tomei um café. Mas me diz uma coisa: o senhor me chamou pra procurar um quarto, e eu pensei que ia ser coisa de turista. Por que a pressa?
+     제: 사장님, 사장님보다 먼저 와서 커피 한 잔 마셨어요. 그런데 방을 구하자고 부르셨잖아요, 관광객 일인 줄 알았어요. 왜 이렇게 급해요?
 
-017. ZÉ: Suco de cupuaçu eu aceito. Mas me explica, por que a gente não vai direto para o aeroporto? Eu nunca fiz isso de andar pra lá e pra cá sem destino.
-     제: 쿠푸아수 주스는 좋죠. 그런데 설명해 주세요. 왜 곧장 공항에 안 가요? 저는 목적지 없이 이리저리 걷는 건 해 본 적이 없어요.
+000. KAIO: Porque o rapaz da recepção me perguntou três vezes quanto tempo eu fico no hotel. Hotel é lugar que tem registro, câmera e funcionário que conversa. A partir de hoje eu preciso de um lugar que não apareça em lista nenhuma.
+     카이우: 프런트 직원이 제게 호텔에 얼마나 머무는지 세 번이나 물었거든요. 호텔은 기록과 카메라와 수다스러운 직원이 있는 곳이에요. 오늘부터는 어떤 명단에도 안 나오는 장소가 필요해요.
 
-018. KAIO: Isso se chama rota de detecção. A ideia é simples: eu faço um caminho que só faz sentido para quem não quer ser seguido, e vejo se alguém repete o caminho comigo.
-     카이우: 이걸 감시탐지 경로라고 해요. 아이디어는 간단해요. 미행당하기 싫은 사람한테나 말이 되는 길을 걷고, 누가 나랑 같은 길을 되풀이하는지 보는 거예요.
+000. ZÉ: Entendi. Um esconderijo. Mas eu pensei que esconderijo era porão com porta de ferro, como nos filmes de bandido.
+     제: 알겠어요. 은신처네요. 난 은신처가 영화 속 악당처럼 철문 달린 지하실인 줄 알았어요.
 
-019. ZÉ: Então é uma armadilha de caminho. Quem anda atrás de você tem que dobrar a esquina quando você dobra, e aí aparece.
-     제: 그러니까 길로 놓는 덫이네요. 당신 뒤를 따르는 사람은 당신이 모퉁이를 돌 때 같이 돌아야 하니까 그때 드러나는 거고요.
+000. KAIO: É bem mais sem graça que isso, e é por isso que funciona. A gente chama de casa segura. A primeira regra é que a casa tem que parecer normal: uma casa de família, um quarto alugado, uma pensão onde ninguém olha duas vezes pro hóspede.
+     카이우: 그보다 훨씬 재미없고, 그래서 통해요. 우리는 안전가옥이라고 불러요. 첫 번째 규칙은 평범해 보여야 한다는 거예요, 가족의 집, 세 놓은 방, 하숙생을 두 번 쳐다보지 않는 하숙집 같은 곳이요.
 
-020. KAIO: Isso. Primeiro eu entro numa loja de roupa, compro uma camisa de que não preciso e olho pelo vidro quem passa. Depois saio por outra porta.
-     카이우: 맞아요. 먼저 옷 가게에 들어가 필요 없는 셔츠를 사고, 유리로 지나가는 사람들을 봐요. 그다음 다른 문으로 나오죠.
+000. ZÉ: Aí eu posso ajudar. A minha tia tem um quarto nos fundos da pensão da dona Cida, no mesmo beco onde eu moro. Ela aluga pra rapaz que trabalha com barco e que chega tarde.
+     제: 그럼 제가 도울 수 있어요. 우리 이모가 제가 사는 골목의 시다 부인 하숙집 뒤쪽에 방이 하나 있어요. 배 일하느라 늦게 들어오는 청년들에게 세를 놔요.
 
-021. ZÉ: Rapaz, e se o sujeito for esperto e trocar de roupa? Eu já vi gente tirar a camisa e virar outra pessoa em dois minutos.
-     제: 이봐요, 그 사람이 영리해서 옷을 갈아입으면요? 저는 셔츠 한 장 벗고 이 분 만에 딴사람이 되는 사람도 봤어요.
+000. KAIO: Parece perfeito, mas eu quero fazer três perguntas antes. Primeira: quantas portas tem a casa, e pra onde cada uma dá?
+     카이우: 완벽해 보이지만 먼저 세 가지를 묻고 싶어요. 첫째, 집에 문이 몇 개고 각각 어디로 나 있나요?
 
-022. KAIO: Por isso eu não olho a roupa, olho o jeito de andar e o rosto. Roupa troca, jeito não troca. Se eu vir a mesma pessoa três vezes em lugares diferentes, não é coincidência.
-     카이우: 그래서 저는 옷이 아니라 걸음걸이와 얼굴을 봐요. 옷은 바꿔도 걸음걸이는 못 바꾸거든요. 같은 사람을 서로 다른 장소에서 세 번 보면 우연이 아니에요.
+000. ZÉ: Duas. A da frente dá pro beco, e a da cozinha, nos fundos, dá pra uma escadinha que desce até um canal de esgoto, mas é só um canal pequeno, seco no verão.
+     제: 두 개요. 앞문은 골목으로, 뒤쪽 부엌문은 작은 하수로까지 내려가는 계단으로 나 있어요. 그냥 작은 수로이고 여름엔 말라요.
 
-023. ZÉ: Três vezes. Tá, entendi. Uma é acaso, duas é esquisito, três é problema. Só que eu pensei que isso era coisa de filme, não de gente que toma café na esquina.
-     제: 세 번이요. 네, 알겠어요. 한 번은 우연, 두 번은 이상함, 세 번은 문제. 그런데 전 이게 영화에나 나오는 줄 알았지, 길모퉁이에서 커피 마시는 사람들 얘기인 줄은 몰랐어요.
+000. KAIO: Duas saídas, ótimo, é a regra de ouro: nunca entrar num lugar que só tem uma porta. Segunda pergunta: quem sabe que eu vou ficar lá? A dona Cida, a sua tia e quem mais?
+     카이우: 출구가 둘이라니 좋네요, 황금률이죠, 문이 하나뿐인 곳에는 절대 들어가지 않는 거요. 둘째, 내가 거기 머문다는 걸 아는 사람은 누구예요? 시다 부인, 이모, 그리고 또 누구죠?
 
-024. KAIO: É bem mais chato que filme, acredita. Tem outra regra: nunca corra. Quem corre chama atenção, e quem segue ganha a prova que queria.
-     카이우: 영화보다 훨씬 지루해요, 믿어요. 다른 규칙도 있어요. 절대 뛰지 마요. 뛰는 사람은 눈에 띄고, 따라붙은 사람은 원하던 증거를 얻거든요.
+000. ZÉ: Só nós três. A minha tia não fala com ninguém, e a dona Cida só fala com o padre e com a vizinha de frente. Mas a vizinha de frente é fofoqueira, patrão. Eu aviso logo.
+     제: 우리 셋뿐이에요. 이모는 아무한테도 말을 안 하고 시다 부인은 신부님과 맞은편 이웃하고만 얘기해요. 그런데 맞은편 이웃이 수다쟁이예요, 사장님. 미리 말해 둬요.
 
-025. ZÉ: Pô, eu já ia correr, confesso. Meu coração está batendo que nem tambor de festa junina.
-     제: 아이고, 저는 이미 뛸 뻔했다고 고백해요. 심장이 유월 축제 북소리처럼 뛰어요.
+000. KAIO: Então a vizinha vai saber só que a dona Cida tem um sobrinho de Goiânia que vem trabalhar com barco. É verdade parcial e simples. Terceira pergunta: quanto custa, e como a gente paga?
+     카이우: 그럼 이웃은 시다 부인에게 배 일을 하러 온 고이아니아 조카가 있다는 것만 알겠네요. 부분적으로 사실이고 단순해요. 셋째, 얼마고 어떻게 내죠?
 
-026. KAIO: Respira fundo. Agora vamos atravessar devagar e parar na banca de jornal, fingindo que lemos a manchete do futebol.
-     카이우: 숨을 깊게 쉬어요. 이제 천천히 길을 건너서 신문 가판대에 서서 축구 헤드라인을 읽는 척해요.
+000. ZÉ: A minha tia cobra duzentos por semana, com café da manhã e a roupa lavada. Se o senhor pagar adiantado, em dinheiro, ela nem pergunta o nome verdadeiro.
+     제: 이모는 일주일에 200헤알, 아침 식사와 빨래 포함이에요. 선불로 현금을 내면 진짜 이름은 묻지도 않아요.
 
-027. ZÉ: Isso eu faço bem. Olha aqui, a manchete diz que o seu Azulão da Tijuca perdeu em casa de novo. Dá pena, viu?
-     제: 그건 잘해요. 여기 보세요, 헤드라인에 당신의 '투지카의 푸른 팀'이 홈에서 또 졌대요. 안됐네요.
+000. KAIO: Em dinheiro, sem recibo, sem cartão. Casa segura não aceita cartão, porque cartão deixa nome e hora. E eu vou pagar duas semanas, mesmo ficando só uma, pra ninguém achar que é estadia curta.
+     카이우: 현금으로, 영수증 없이, 카드 없이요. 안전가옥은 카드를 안 받아요, 카드는 이름과 시간을 남기니까요. 그리고 한 주만 있어도 이 주 치를 낼게요, 아무도 단기 숙박이라고 생각하지 않게요.
 
-028. KAIO: Não me lembra, que dói. Mas olha, o rapaz de capacete dobrou a esquina atrás da gente. Essa é a segunda vez que eu vejo a cara dele.
-     카이우: 상기시키지 마요, 아프니까. 그런데 보세요, 헬멧 청년이 우리 뒤로 모퉁이를 돌았어요. 그 얼굴을 보는 게 이번이 두 번째예요.
+000. ZÉ: O senhor é esperto, patrão. Pensa em tudo. Agora vamos que a minha tia acorda cedo e adora gente pontual. Se o senhor chegar às oito e dez, ela já acha que é folgado.
+     제: 사장님은 영리하세요, 모든 걸 생각하시네요. 이제 가요, 이모는 일찍 일어나고 시간 잘 지키는 사람을 좋아해요. 8시 10분에 가면 벌써 건방지다고 생각해요.
 
-029. ZÉ: Então falta só uma para ser problema. E agora, patrão? Eu continuo andando ou volto para casa e finjo que não conheço o senhor?
-     제: 그럼 문제가 되려면 한 번만 더 남았네요. 이제 어떡하죠, 사장님? 계속 걸을까요, 아니면 집에 돌아가서 당신을 모르는 척할까요?
+### 장면 3 — 마나우스, 시다 부인의 하숙집, 오전 8시 20분 (카이우가 방을 점검하고 안전가옥의 규칙을 정한다)
 
+000. CIDA: Bom dia, meu filho! Você deve ser o rapaz que o Josué falou, o consultor de Goiânia. Entra, entra, que eu acabei de fazer um bolo de macaxeira, e quem passa pela minha porta sem provar fica com a cara fechada o dia todo.
+     시다: 좋은 아침이야, 젊은이! 조수에가 말한 고이아니아 컨설턴트군요. 들어와요, 들어와, 방금 마니오카 케이크를 구웠는데 우리 집 문 앞을 지나며 안 먹으면 하루 종일 얼굴이 굳어요.
 
-### 장면 3 — 마나우스, 선착장 근처 상점과 부두, 오전 8시 20분 (세 번째 확인과 미행자 따돌리기)
-030. KAIO: Vamos entrar nessa loja de pescaria. Tem duas portas, uma de frente para a rua e outra para o porto. Você escolhe uma isca, e eu fico olhando a rua pelo espelho.
-     카이우: 이 낚시용품점으로 들어갑시다. 문이 두 개예요, 하나는 길 쪽, 하나는 항구 쪽. 당신은 미끼를 하나 고르고, 나는 거울로 길을 살필게요.
+000. KAIO: Bom dia, dona Cida. Prazer, e obrigado por aceitar um hóspede de última hora. Eu prometo ser quieto e pagar em dia, e se a senhora quiser, ainda lavo a minha louça.
+     카이우: 안녕하세요, 시다 부인. 반갑습니다, 갑자기 오는 손님을 받아 줘서 고맙습니다. 조용히 지내고 날짜 맞춰 낼게요, 원하시면 설거지도 제가 할게요.
 
-031. ZÉ: Escolhi esta isca vermelha. Dizem que o tucunaré não resiste. Mas, falando sério, eu estou ficando nervoso com essa coisa de espelho.
-     제: 이 빨간 미끼로 골랐어요. 투쿠나레 물고기가 못 참는대요. 그런데 진지하게 말하면, 이 거울 얘기 때문에 점점 불안해져요.
+000. CIDA: Louça deixa comigo, que eu não confio em louça de hóspede. O quarto é esse aqui, com cama, armário e uma janela que dá pro quintal. A porta da cozinha fica logo ali, mas eu tranco às dez da noite.
+     시다: 설거지는 나한테 맡겨요, 손님이 닦은 그릇은 못 믿거든요. 방은 여기, 침대와 장롱과 마당으로 난 창이 있어요. 부엌문은 바로 저기인데 밤 10시에 잠가요.
 
-032. KAIO: Normal. Eu também fico, sabe? A diferença é que eu já treinei para ficar nervoso com a cara tranquila. Olha, ele parou na frente da loja e está mexendo no celular.
-     카이우: 정상이에요. 저도 그래요, 알죠? 차이는 제가 침착한 얼굴로 불안해하는 훈련을 해 봤다는 거예요. 보세요, 그가 가게 앞에 멈춰서 휴대폰을 만지고 있어요.
+000. KAIO: A senhora me dá uma cópia dessa chave da cozinha? Eu volto tarde às vezes, e não quero acordar a casa. Também queria combinar uma coisa: se alguém perguntar por mim, a senhora diz que nunca ouviu esse nome.
+     카이우: 부엌 열쇠 복사본을 주실 수 있나요? 가끔 늦게 오는데 집안을 깨우고 싶지 않아서요. 하나 더 정하고 싶어요. 누가 저를 물으면 그런 이름은 들어 본 적 없다고 해 주세요.
 
-033. ZÉ: Caraca, é a terceira vez mesmo. Agora caiu a ficha: ele não está esperando ninguém, ele está na nossa cola desde o mercado.
-     제: 맙소사, 정말 세 번째네요. 이제야 퍼뜩 알겠어요. 그는 아무도 기다리는 게 아니라 시장 때부터 우리 뒤를 바짝 따라붙고 있었던 거예요.
+000. CIDA: Isso eu faço de olhos fechados. Meu falecido marido era pescador, e a gente nunca contava pra ninguém onde estava o peixe. Quem pergunta demais não ganha resposta, meu filho.
+     시다: 그건 눈 감고도 해요. 돌아가신 남편이 어부였는데 물고기가 어디 있는지 아무한테도 말 안 했어요. 너무 많이 묻는 사람은 대답을 못 얻어요, 젊은이.
 
-034. KAIO: Isso. Agora a gente não muda a cara e não muda o ritmo. Você paga a isca no balcão e sai pela porta do porto. Eu saio pela rua e vou na direção contrária.
-     카이우: 맞아요. 이제 표정도 속도도 바꾸지 말아요. 당신은 계산대에서 미끼 값을 내고 항구 쪽 문으로 나가요. 나는 길 쪽으로 나가서 반대 방향으로 갈게요.
+000. KAIO: A senhora é uma professora. Agora, dona Cida, preciso fazer umas regrinhas pra gente não esquecer nada. Primeira: eu nunca entro duas vezes pelo mesmo lado da rua e nunca na mesma hora. Segunda: eu não recebo visita aqui, nem o Zé.
+     카이우: 선생님 같으시네요. 이제 시다 부인, 우리가 아무것도 잊지 않도록 작은 규칙을 정하고 싶어요. 첫째, 같은 쪽 길로 같은 시간에 두 번 들어오지 않아요. 둘째, 여기서는 손님을 받지 않아요, 제도 마찬가지고요.
 
-035. ZÉ: E se ele seguir o senhor? E se ele resolver me seguir? Eu tenho filha pequena, sabe, e minha mulher já não gosta que eu converse com gente de Brasília.
-     제: 그가 당신을 따라가면요? 저를 따라오기로 하면요? 저는 어린 딸이 있고, 아내는 안 그래도 제가 브라질리아 사람들과 얘기하는 걸 싫어해요.
+000. CIDA: O Josué eu entendo, mas o padre vem aqui toda quarta-feira pra benzer a casa. É a única visita. Padre não conta, né?
+     시다: 조수에는 이해해요, 그런데 신부님이 수요일마다 집을 축복하러 와요. 유일한 방문객이죠. 신부님은 안 세죠, 그렇죠?
 
-036. KAIO: Zé, escuta. O objetivo não é ele seguir ninguém, é ele perder a gente. Você vai pelo cais, passa na barraca da dona Lourdes e compra tapioca. Ele não vai entrar numa barraca de tapioca.
-     카이우: 제, 잘 들어요. 목표는 그가 누군가를 따라가는 게 아니라 우리를 놓치게 하는 거예요. 부두를 따라가서 로우르지스 아주머니 가판대에서 타피오카를 사요. 그는 타피오카 가판대엔 안 들어갈 거예요.
+000. KAIO: Padre não conta, e eu fico até feliz, que a casa precisa de proteção. Terceira regra, e essa é pra mim: eu nunca deixo um papel no quarto, nem lixo com papel. Tudo o que eu escrever, eu levo comigo ou queimo no fogão da senhora.
+     카이우: 신부님은 안 세요, 집에 보호가 필요하니 오히려 기뻐요. 세 번째 규칙은 제 몫이에요. 방에 종이를 두지 않고 종이가 든 쓰레기도 안 버려요. 쓴 건 전부 가지고 가거나 부인 화덕에서 태워요.
 
-037. ZÉ: Isso é verdade, homem que segue gente não gosta de tapioca. Tá bom, eu vou. Mas me promete que depois você me conta tudo o que aconteceu.
-     제: 그건 맞아요, 사람 따라다니는 남자는 타피오카를 안 좋아하죠. 알았어요, 갈게요. 하지만 나중에 있었던 일을 전부 말해 주겠다고 약속해요.
+000. CIDA: Pode queimar no fogão, mas me avisa antes, que eu não quero chamar bombeiro por causa de cinza. E o que você vai deixar de bagagem? Eu preciso saber, pra não achar que é coisa de ladrão.
+     시다: 화덕에서 태워도 되는데 먼저 말해 줘요, 재 때문에 소방관을 부르고 싶진 않으니까요. 그리고 짐은 뭘 둘 거예요? 도둑 물건으로 오해하지 않게 알아야 해요.
 
-038. KAIO: Prometo contar o que eu puder contar. Pode ir. Se alguém perguntar, você estava comprando isca para pescar com o sobrinho. Essa história é boa porque é verdadeira.
-     카이우: 말할 수 있는 건 다 말해 줄게요. 가요. 누가 물으면 조카랑 낚시하려고 미끼를 샀다고 해요. 그 이야기가 좋은 건 사실이기 때문이에요.
+000. KAIO: Só uma mala pequena, pronta pra sair a qualquer hora, com roupa, um carregador e dinheiro. A gente chama de mala de fuga. Ela fica embaixo da cama, fechada, com a alça virada pra fora, pra eu pegar no escuro.
+     카이우: 작은 가방 하나만요, 언제든 나갈 수 있게 꾸려진 거요, 옷, 충전기, 현금이 들었어요. 우리는 탈출 가방이라고 불러요. 침대 밑에 닫힌 채로, 어둠 속에서도 잡을 수 있게 손잡이를 밖으로 해서 둬요.
 
-039. ZÉ: Entendi. Eu tenho mesmo um sobrinho, o Gabriel, que pesca pior do que eu. Até logo, patrão, e boa sorte com o rapaz do capacete.
-     제: 알겠어요. 저는 진짜 조카가 있어요, 가브리에우, 저보다 낚시를 못해요. 나중에 봐요, 사장님, 헬멧 청년 잘 상대하시길요.
+000. CIDA: Mala de fuga, que nome bonito. Eu tenho uma igualzinha no armário, desde que o rio encheu em dois mil e doze. Quem já perdeu casa uma vez nunca mais dorme sem a mala pronta.
+     시다: 탈출 가방이라, 이름 예쁘네. 2012년에 강이 범람한 뒤로 나도 똑같은 걸 장롱에 두고 있어요. 한 번 집을 잃은 사람은 가방을 싸 두지 않고는 다시 못 자요.
 
-040. KAIO: Eu vou caminhar até o ponto de táxi, entrar no primeiro carro e pedir para dar uma volta pelo centro. Se ele continuar atrás, o taxista vai me avisar que está sendo seguido.
-     카이우: 저는 택시 승강장까지 걸어가서 첫 택시를 타고 시내를 한 바퀴 돌아 달라고 할 거예요. 그가 계속 따라오면 기사님이 우리가 미행당한다고 알려 줄 거예요.
+000. KAIO: Então a senhora já é uma profissional de casa segura sem saber. Última regra, dona Cida: o sinal da casa. Se o pano vermelho estiver pendurado no varal da frente, é porque tem alguém estranho aqui, e eu não entro.
+     카이우: 그럼 부인은 모르는 새 이미 안전가옥 전문가시네요. 마지막 규칙이에요, 시다 부인, 집의 신호요. 앞쪽 빨랫줄에 빨간 천이 걸려 있으면 낯선 사람이 있다는 뜻이고 저는 들어오지 않아요.
 
-041. ZÉ: Taxista de Manaus é o melhor detector que existe, patrão. Ele nota até quando a moto está com a placa suja.
-     제: 마나우스 택시 기사는 세상에서 제일 좋은 탐지기예요, 사장님. 오토바이 번호판이 더러운 것까지 알아채거든요.
+000. CIDA: Pano vermelho no varal, anotado. Eu vou usar o pano de prato que o meu sobrinho me deu, aquele com a bandeira do Tijuca, que ele comprou pensando que é do Flamengo. Ninguém nunca vai olhar duas vezes pro pano.
+     시다: 빨랫줄의 빨간 천, 적었어요. 조카가 준 행주를 쓸게요, 플라멩구 건 줄 알고 산 치주카 깃발 행주요. 아무도 그 천을 두 번 쳐다보지 않을 거예요.
 
-042. KAIO: Então estou em boas mãos. Daqui a uma hora eu estou no aeroporto, e você me manda mensagem só com a palavra "tapioca" se tudo tiver corrido bem.
-     카이우: 그럼 든든하네요. 한 시간 뒤에 저는 공항에 있을 거고, 모든 게 잘 끝났으면 당신은 '타피오카'라는 단어만 문자로 보내요.
+### 장면 4 — 마나우스, 호텔 프런트와 택시 안, 오전 9시 40분 (옛 호텔을 미끼로 남기고 공항으로 간다)
 
+000. KAIO: Bom dia, vim fazer o pagamento de mais duas diárias. Eu vou ficar fora uns dias a trabalho, mas quero manter o quarto e deixar a mala grande lá dentro. Pode ser?
+     카이우: 안녕하세요, 이틀 치 숙박비를 더 내러 왔어요. 며칠 일 때문에 나가 있을 건데 방은 유지하고 큰 가방은 두고 싶어요. 가능한가요?
 
-### 장면 4 — 마나우스, 택시 안, 오전 9시 40분 (택시 기사와 대화하며 미행이 끊겼는지 확인)
-043. KAIO: Bom dia, seu motorista. Eu preciso ir ao aeroporto, mas antes dá para o senhor passar pelo centro e depois pela ponte? É que eu gosto de ver a cidade antes de viajar.
-     카이우: 안녕하세요, 기사님. 공항에 가야 하는데, 그 전에 시내를 지나 다리를 건너 줄 수 있나요? 여행 전에 도시를 보는 걸 좋아해서요.
+000. RECEPCIONISTA: Pode, sim, senhor. O senhor vai voltar quando? Se eu souber, posso avisar a camareira pra não mexer em nada. É a terceira vez que eu pergunto, desculpa, é que o gerente cobra isso.
+     프런트 직원: 가능합니다, 손님. 언제 돌아오시나요? 알면 객실 청소 직원에게 건드리지 말라고 전할 수 있어요. 세 번째 여쭙네요, 죄송해요, 지배인이 시켜서요.
 
-044. MOTORISTA: Pode ser, patrão. O senhor que paga o taxímetro manda no caminho. Só aviso que a ponte está cheia a essa hora, e vamos demorar uns quarenta minutos.
-     기사: 그러죠, 손님. 택시 요금을 내시는 분이 길을 정하는 거죠. 다만 이 시간에 다리가 붐벼서 사십 분쯤 걸릴 거라고는 말씀드려요.
+000. KAIO: Sem problema, eu volto na sexta, no fim da tarde. Se alguém perguntar por mim, o senhor diz que eu vou viajar pro interior, pra ver uma rota de balsa.
+     카이우: 괜찮아요, 금요일 늦은 오후에 돌아와요. 누가 저를 찾으면 내륙으로 바지선 항로를 보러 간다고 말해 주세요.
 
-045. KAIO: Sem problema. Eu estou dando uma volta de táxi pelo centro só para ver se alguém na estrada é meu fã. O senhor percebeu se alguma moto está seguindo a gente?
-     카이우: 문제없어요. 길에서 누가 내 팬인지 보려고 택시로 시내를 한 바퀴 도는 거예요. 혹시 우리를 따라오는 오토바이가 있는 걸 눈치채셨나요?
+000. TADEU: Kaio, eu estou ouvindo pelo fone. Muito bom, você deixou uma pista falsa de propósito: volta na sexta, pro interior. Quem quiser te seguir vai ficar esperando aqui, enquanto você dorme em outro lugar.
+     타데우: 카이우, 이어폰으로 듣고 있어. 아주 좋아, 일부러 가짜 단서를 남겼네. 금요일 복귀, 내륙행. 널 따라오려는 사람은 여기서 기다리고 너는 다른 곳에서 자는 거지.
 
-046. MOTORISTA: Eu notei, sim. Uma moto preta ficou atrás de nós desde a rua do mercado. Mas quando entramos na ponte, ela parou e não veio mais. Então o senhor se livrou dela.
-     기사: 네, 알아챘어요. 시장 거리부터 검은 오토바이가 우리 뒤에 있었어요. 그런데 다리에 들어서자 멈추고 더는 안 왔어요. 그러니 손님은 그걸 따돌린 거예요.
+000. KAIO: É a regra do isca: o hotel velho vira uma vitrine, e a casa nova vira um cofre. Quanto mais gente olhar pra vitrine, menos gente olha pro cofre.
+     카이우: 미끼 규칙이야, 옛 호텔은 진열창이 되고 새 집은 금고가 되는 거지. 진열창을 보는 사람이 많을수록 금고를 보는 사람은 적어져.
 
-047. KAIO: Uma moto que não atravessa a ponte é uma moto que não quer mostrar a cara. Mesmo assim, eu vou continuar de olho. O senhor pode virar à direita aqui, por favor?
-     카이우: 다리를 안 건너는 오토바이는 얼굴을 보여 주기 싫은 오토바이죠. 그래도 계속 주시할 겁니다. 여기서 우회전해 주시겠어요?
+000. TADEU: E a mala grande, o que tem dentro? Se alguém abrir, vai achar o quê?
+     타데우: 큰 가방 안에는 뭐가 있어? 누가 열면 뭘 발견해?
 
-048. MOTORISTA: Vou virar. Mas, doutor, eu trabalho nesta cidade há trinta anos e sei o que é gente que olha pelo retrovisor com medo. Se precisar de ajuda, é só falar.
-     기사: 돌게요. 그런데 손님, 저는 이 도시에서 삼십 년 일해서 겁먹고 백미러를 보는 사람이 어떤 건지 압니다. 도움이 필요하면 말씀만 하세요.
+000. KAIO: Roupa de consultor, um mapa de rotas fluviais com anotações bobas e uma pilha de cartões de visita da Pátio Sul. Nada que aponte pra casa da dona Cida. Eu já peguei o chip, o laptop e o que importa.
+     카이우: 컨설턴트 옷, 시시한 메모가 적힌 하천 항로 지도, 파치우 술 명함 한 묶음이야. 시다 부인 집을 가리키는 건 없어. 칩, 노트북, 중요한 건 이미 챙겼고.
 
-049. KAIO: Obrigado, o senhor é muito gentil. Eu só estou cansado e meio desconfiado, é coisa de viajante. Pode me deixar na entrada principal do aeroporto, por favor.
-     카이우: 고맙습니다, 정말 친절하시네요. 저는 그냥 피곤하고 좀 의심이 많을 뿐이에요, 여행자 습성이죠. 공항 정문 앞에 내려 주세요.
+000. KAIO: Seu motorista, bom dia. Eu preciso ir ao aeroporto, mas antes dá para o senhor passar pelo centro e depois pela ponte? É que eu gosto de ver a cidade antes de viajar.
+     카이우: 기사님, 안녕하세요. 공항으로 가야 하는데 먼저 시내를 지나고 다음에 다리를 건널 수 있나요? 여행 전에 도시를 보는 걸 좋아해서요.
 
-050. NILSON: Kaio, é o Nilson. Estou ligando só para avisar que o avião já está na pista. Falta pouco para a janela de voo fechar, e depois da hora do almoço vem nuvem.
-     니우송: 카이우, 니우송이에요. 비행기가 이미 활주로에 있다고 알리려고 전화했어요. 비행 가능 시간대가 곧 닫히고, 점심시간 지나면 구름이 끼거든요.
+000. MOTORISTA: Pode ser, patrão. O senhor que paga o taxímetro manda no caminho. Só aviso que a ponte está cheia a essa hora, e vamos demorar uns quarenta minutos.
+     기사: 그럼요, 사장님. 요금을 내시는 분이 길을 정하죠. 다만 이 시간엔 다리가 막히니 40분쯤 걸려요.
 
-051. KAIO: Chego em cinco minutos, Nilson. Aliás, você viu alguém suspeito no portão do aeroporto? Eu perdi uma moto na ponte, mas quem faz esse tipo de trabalho nunca usa só uma pessoa.
-     카이우: 오 분 뒤에 도착해요, 니우송. 그런데 공항 정문에서 수상한 사람 봤어요? 다리에서 오토바이 하나는 놓쳤지만, 이런 일을 하는 사람들은 한 명만 쓰는 법이 없거든요.
+000. KAIO: Sem problema. O senhor pode me deixar na entrada principal do aeroporto? E se um dia eu precisar de uma carona discreta, o senhor tem um cartão?
+     카이우: 괜찮아요. 공항 정문에 내려 주시겠어요? 그리고 언젠가 조용한 차편이 필요하면 쓸 명함이 있으세요?
 
-052. NILSON: Vi um rapaz de moto parado no portão, mas, sem querer, eu olhei para a placa e a letra era diferente da que você descreveu. Então deve ser outra pessoa, ou outro grupo.
-     니우송: 정문에 오토바이 탄 청년이 서 있는 걸 봤는데, 무심코 번호판을 봤더니 글자가 당신이 설명한 것과 달랐어요. 그러니 다른 사람이거나 다른 일행이겠죠.
+000. MOTORISTA: Tenho, sim, doutor, e o meu número está atrás. Eu trabalho nesta cidade há trinta anos, e sei o que é gente que olha pelo retrovisor com medo. Se precisar de ajuda, é só falar.
+     기사: 있죠, 박사님, 번호는 뒷면에 있어요. 이 도시에서 30년 일했고 겁먹고 백미러를 보는 사람이 어떤 건지 알아요. 도움이 필요하면 말만 하세요.
 
-053. KAIO: Entendi. Fica de olho no portão e conta quantos você vê. Se tiver mais de três, a gente muda o plano e sai pelo hangar dos fundos, tá bom?
-     카이우: 알겠어요. 정문을 지켜보고 몇 명인지 세어 봐요. 세 명 넘으면 계획을 바꿔서 뒤쪽 격납고로 나가는 거예요, 알겠죠?
+000. NILSON: Kaio, é o Nilson. Estou ligando só para avisar que o avião já está na pista. Falta pouco para a janela de voo fechar, e depois da hora do almoço vem nuvem.
+     니우송: 카이우, 니우송이에요. 비행기가 이미 활주로에 있다고 알리려고 전화했어요. 비행 가능 시간대가 곧 닫히고 점심 이후에는 구름이 와요.
 
-054. NILSON: Combinado. Motor ligado e café na garrafa. Tem pão de queijo também, que a esposa do dono do hangar mandou para o turista simpático do Rio. Pelo visto você é famoso por aqui.
-     니우송: 좋아요. 엔진도 켜 두고 커피도 보온병에 담아 뒀어요. 치즈빵도 있어요, 격납고 주인 부인이 리우에서 온 친절한 관광객한테 보내 줬어요. 보아하니 이곳에서 유명하시네요.
+000. KAIO: Chego em cinco minutos, Nilson. Aliás, você viu alguém suspeito no portão do aeroporto? Quem faz esse tipo de trabalho nunca usa só uma pessoa.
+     카이우: 5분 뒤에 도착해, 니우송. 그런데 공항 정문에서 수상한 사람 봤어? 이런 일 하는 사람들은 절대 한 명만 쓰지 않으니까.
 
-055. KAIO: Famoso por causa do pão de queijo, que é a melhor fama do mundo. Se o rapaz da moto aparecer, finge que conhece e pergunta se ele quer carona no avião.
-     카이우: 치즈빵 덕분에 유명한 거라면 세상에서 제일 좋은 명성이죠. 오토바이 청년이 나타나면 아는 사람인 척하고 비행기 태워 줄까 물어보세요.
+000. NILSON: Vi um rapaz de moto parado no portão, mas, sem querer, eu olhei pra placa e a letra era diferente da que você descreveu. Então deve ser outra pessoa, ou outro grupo.
+     니우송: 정문에 오토바이 탄 청년이 서 있었는데 무심코 번호판을 봤더니 문자가 당신이 설명한 것과 달랐어요. 그러니 다른 사람이거나 다른 조직이겠죠.
 
-056. NILSON: Eu pergunto com o maior prazer, mas aviso que o avião tem só quatro lugares e três deles são para o combustível, a máquina fotográfica e o meu lanche.
-     니우송: 기꺼이 물어볼게요. 하지만 이 비행기는 자리가 네 개뿐이고 그중 셋은 연료, 카메라, 제 간식 자리라고 말해 줄 거예요.
+000. KAIO: Entendi. Fica de olho no portão e conta quantos você vê. Se tiver mais de três, a gente muda o plano e sai pelo hangar dos fundos, tá bom?
+     카이우: 알겠어. 정문을 지켜보고 몇 명인지 세 줘. 셋이 넘으면 계획을 바꿔서 뒤쪽 격납고로 나가자, 알았지?
 
+000. NILSON: Combinado. Motor ligado e café na garrafa. Tem pão de queijo também, que a esposa do dono do hangar mandou pro turista simpático do Rio. Pelo visto você é famoso por aqui.
+     니우송: 좋아요. 시동 걸어 두고 보온병에 커피 넣어 뒀어요. 치즈빵도 있어요, 격납고 주인 부인이 리우에서 온 친절한 관광객에게 보냈어요. 보아하니 여기서 유명하시네요.
+
+000. KAIO: Famoso por causa do pão de queijo, que é a melhor fama do mundo. Se o rapaz da moto aparecer, finge que conhece e pergunta se ele quer carona no avião.
+     카이우: 치즈빵 덕에 유명하다니 세상에서 제일 좋은 명성이네. 오토바이 청년이 나타나면 아는 척하고 비행기 타고 싶은지 물어봐.
+
+000. NILSON: Eu pergunto com o maior prazer, mas aviso que o avião tem só quatro lugares e três deles são pro combustível, a máquina fotográfica e o meu lanche.
+     니우송: 기꺼이 물어보죠, 하지만 비행기는 4인승이고 세 자리는 연료, 카메라, 제 간식이 차지한다는 걸 알려 드려요.
 
 ### 장면 5 — 마나우스, 공항 대기실, 오전 10시 (카이우가 어머니의 전화를 받는다: 일상 대화, 축구)
 057. NEIDE: Alô, meu filho? Meu filho, você comeu? São dez horas da manhã e eu sei que você acordou cedo. Você acorda cedo e esquece de comer. Sempre foi assim desde pequeno.
