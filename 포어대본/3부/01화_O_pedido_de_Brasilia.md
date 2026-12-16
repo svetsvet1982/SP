@@ -4,7 +4,7 @@
 > - 무대: 브라질리아 ABIN 사무실·타데우의 분석실·카이우의 집·공항·상루이스(마라냥) 하숙집  · 시점/날짜: 3부 시작, 우기가 끝나갈 무렵의 월요일부터 수요일 밤까지
 > - 등장인물: KAIO MENDONÇA, HELENA DUARTE, TADEU BARROS, LUÍZA, ÍCARO LEMOS, DONA NEIDE, DONA RAIMUNDA, DRA. VERA LÚCIA AMORIM(전화 목소리), 기내 옆자리 승객 SEU DAMIÃO(단역)
 > - 난이도: B1- · 첩보 기술: 커버스토리(cobertura) — 가짜 신분은 진실에 가깝게, 단순하게, 확인 가능하게, 입에 붙을 때까지 연습한다 · 일상 대화 장면: 장면 4(카이우와 어머니 전화, 구어체 리듬·음식), 장면 6(하숙집 저녁 식사, 사투리 놀림·유머)
-> - 말투·방언 포인트: 엘레나는 미나스식("uai", "trem", "nó"), 타데우는 페르남부쿠식("oxente", "visse?", "arretado"), 카이우는 카리오카식("caraca", "pô", "bora"). 하숙집 주인 라이문다는 마라냥 억양의 다정한 말투, 비앙카 같은 이전 시즌 인물은 나오지 않음.
+> - 말투·방언 포인트: 엘레나는 미나스식("uai", "trem", "nó"), 타데우는 페르남부쿠식("oxente", "visse?", "arretado"), 카이우는 카리오카식("caraca", "pô", "bora"). 하숙집 주인 하이문다는 마라냥 억양의 다정한 말투, 비앙카 같은 이전 시즌 인물은 나오지 않음.
 
 ## 핵심 표현
 - **seguir o dinheiro** — 돈을 따라가다(자금 흐름을 추적하다)
@@ -265,45 +265,45 @@
 078. KAIO: Vou lembrar disso, seu Damião. Olha, o comandante já está falando, é melhor a gente apertar o cinto. Foi um prazer conversar.
      카이우: 기억해 둘게요, 다미앙 씨. 기장님이 방송을 시작하셨네요, 벨트를 매는 게 좋겠어요. 이야기 즐거웠습니다.
 
-### 장면 6 — 수요일 저녁, 상루이스 센트루 히스토리코의 하숙집 (도나 라이문다와 첫 저녁)
+### 장면 6 — 수요일 저녁, 상루이스 센트루 히스토리코의 하숙집 (도나 하이문다와 첫 저녁)
 079. RAIMUNDA: Boa noite, meu fi! Você deve ser o senhor Carlos, que reservou o quarto do fundo. Entra, entra, pode deixar a mala aí que o meu sobrinho leva. Você chegou na hora certa porque o jantar está saindo.
-     라이문다: 안녕하세요, 젊은이! 안쪽 방을 예약하신 카를루스 씨군요. 들어와요, 들어와, 가방은 두면 조카가 가져다 줄 거예요. 딱 맞게 오셨네, 저녁이 막 나오거든요.
+     하이문다: 안녕하세요, 젊은이! 안쪽 방을 예약하신 카를루스 씨군요. 들어와요, 들어와, 가방은 두면 조카가 가져다 줄 거예요. 딱 맞게 오셨네, 저녁이 막 나오거든요.
 
 080. KAIO: Boa noite, dona Raimunda. Que casa bonita, esses azulejos antigos são lindos. A senhora mora aqui há muito tempo?
-     카이우: 안녕하세요, 라이문다 부인. 집이 참 예쁘네요, 이 오래된 아줄레주 타일이 아름다워요. 여기 오래 사셨어요?
+     카이우: 안녕하세요, 하이문다 부인. 집이 참 예쁘네요, 이 오래된 아줄레주 타일이 아름다워요. 여기 오래 사셨어요?
 
 081. RAIMUNDA: Sessenta e três anos, nasci no quarto de cima. Meu pai comprava e vendia peixe seco, e eu aprendi a conhecer gente olhando como a pessoa pega o prato. Posso dizer que você é um homem educado.
-     라이문다: 63년이요, 위층 방에서 태어났어요. 아버지는 말린 생선을 사고파셨고, 난 사람이 접시를 어떻게 드는지 보고 사람을 알게 됐죠. 당신은 예의 바른 분이라고 말할 수 있겠네요.
+     하이문다: 63년이요, 위층 방에서 태어났어요. 아버지는 말린 생선을 사고파셨고, 난 사람이 접시를 어떻게 드는지 보고 사람을 알게 됐죠. 당신은 예의 바른 분이라고 말할 수 있겠네요.
 
 082. KAIO: Obrigado, a senhora tem um olho bom. Eu sou carioca, então já aviso que vou querer aprender tudo da comida de vocês e vou fazer muita pergunta.
      카이우: 감사합니다, 보는 눈이 좋으시네요. 저는 카리오카라서, 여기 음식을 전부 배우고 싶고 질문도 많이 할 거라고 미리 말씀드려요.
 
 083. RAIMUNDA: Carioca! Eu sabia que vinha chiado no seu falar. Vocês falam "s" como se tivessem uma chaleira no peito. Aqui a gente fala mais devagar, que a vida é longa.
-     라이문다: 카리오카! 말투에 쉭쉭거리는 소리가 있어서 알았지. 당신들은 가슴에 주전자라도 있는 것처럼 "스" 발음을 하더라고. 여긴 천천히 말해요, 인생은 기니까.
+     하이문다: 카리오카! 말투에 쉭쉭거리는 소리가 있어서 알았지. 당신들은 가슴에 주전자라도 있는 것처럼 "스" 발음을 하더라고. 여긴 천천히 말해요, 인생은 기니까.
 
 084. KAIO: Pô, a senhora me pegou. Cá pra nós, eu falo rápido porque no Rio, se você demora, o ônibus passa e ninguém espera.
      카이우: 와, 딱 걸렸네요. 우리끼리 얘긴데, 리우에서는 늦으면 버스가 지나가 버리고 아무도 안 기다려 줘서 빨리 말해요.
 
 085. RAIMUNDA: Ô, meu filho, aqui o ônibus também passa, só que ele passa depois que o motorista toma o café. Senta, senta, hoje tem arroz de cuxá com camarão seco. Já provou?
-     라이문다: 어이구, 젊은이, 여기도 버스는 지나가는데, 기사가 커피를 마시고 난 다음에 지나가요. 앉아요, 앉아, 오늘은 말린 새우를 넣은 쿠샤 밥이에요. 먹어 본 적 있어요?
+     하이문다: 어이구, 젊은이, 여기도 버스는 지나가는데, 기사가 커피를 마시고 난 다음에 지나가요. 앉아요, 앉아, 오늘은 말린 새우를 넣은 쿠샤 밥이에요. 먹어 본 적 있어요?
 
 086. KAIO: Nunca provei, dona Raimunda. Pelo cheiro, já estou apaixonado. O que tem dentro? Eu preciso conhecer o que vou comer, é uma regra pessoal.
-     카이우: 한 번도 못 먹어 봤어요, 라이문다 부인. 냄새만으로도 반했네요. 안에 뭐가 들었어요? 먹을 걸 알아야 하는 게 제 개인 규칙이에요.
+     카이우: 한 번도 못 먹어 봤어요, 하이문다 부인. 냄새만으로도 반했네요. 안에 뭐가 들었어요? 먹을 걸 알아야 하는 게 제 개인 규칙이에요.
 
 087. RAIMUNDA: Vinagreira, que é uma folha azedinha, gergelim, farinha de mandioca e o camarão. Tem gente de fora que franze a cara na primeira garfada e depois repete três vezes. Come devagar, que eu não gosto de ver nego engolindo sem sentir.
-     라이문다: 새콤한 잎채소 비나그레이라, 참깨, 만지오카 가루, 그리고 새우예요. 외지 사람들은 첫술에 인상을 쓰다가 세 번 더 먹는다니까. 천천히 먹어요, 맛도 안 보고 삼키는 건 보기 싫어서.
+     하이문다: 새콤한 잎채소 비나그레이라, 참깨, 만지오카 가루, 그리고 새우예요. 외지 사람들은 첫술에 인상을 쓰다가 세 번 더 먹는다니까. 천천히 먹어요, 맛도 안 보고 삼키는 건 보기 싫어서.
 
 088. KAIO: Hmm, é azedinho e salgado ao mesmo tempo. Eu nunca ia imaginar essa combinação. Como é que um carioca chegou aos trinta e quatro anos sem provar isso?
      카이우: 음, 새콤하면서 짭짤하네요. 이런 조합은 상상도 못 했어요. 카리오카가 어떻게 서른넷이 되도록 이걸 못 먹어 봤을까요?
 
-089. RAIMUNDA: Porque carioca só come feijoada e biscoito Globo, né? Brincadeira, meu fi, eu adoro o Rio de Janeiro. Mas hoje você é maranhense honorário, e quem entra na minha casa e elogia a minha comida vira da família.
-     라이문다: 카리오카는 페이조아다랑 과자만 먹으니까 그렇죠, 안 그래요? 농담이에요, 젊은이, 난 리우 데 자네이루가 좋아요. 하지만 오늘부터 당신은 명예 마라냥 사람이고, 내 집에 와서 음식을 칭찬하는 사람은 식구가 된답니다.
+089. RAIMUNDA: Porque carioca só come feijoada e biscoito de polvilho, né? Brincadeira, meu fi, eu adoro o Rio de Janeiro. Mas hoje você é maranhense honorário, e quem entra na minha casa e elogia a minha comida vira da família.
+     하이문다: 카리오카는 페이조아다랑 과자만 먹으니까 그렇죠, 안 그래요? 농담이에요, 젊은이, 난 리우 데 자네이루가 좋아요. 하지만 오늘부터 당신은 명예 마라냥 사람이고, 내 집에 와서 음식을 칭찬하는 사람은 식구가 된답니다.
 
 090. KAIO: Aceito o título com honra. E já que sou da família, a senhora poderia me dizer onde fica o melhor lugar pra tomar um café com tapioca de manhã? Um amigo me indicou.
      카이우: 영광으로 알고 받겠습니다. 식구가 됐으니, 아침에 타피오카와 커피를 먹기 가장 좋은 곳이 어딘지 알려 주시겠어요? 친구가 추천하더라고요.
 
 091. RAIMUNDA: Na esquina de baixo tem a barraca do seu Zeca, vende desde antes do meu casamento. E se você precisar de qualquer coisa, é só gritar o meu nome, que a vizinhança inteira escuta.
-     라이문다: 아랫길 모퉁이에 제카 씨 노점이 있어요, 내가 결혼하기 전부터 팔았죠. 필요한 게 있으면 내 이름만 외치세요, 동네 사람이 다 들으니까.
+     하이문다: 아랫길 모퉁이에 제카 씨 노점이 있어요, 내가 결혼하기 전부터 팔았죠. 필요한 게 있으면 내 이름만 외치세요, 동네 사람이 다 들으니까.
 
 ### 장면 7 — 같은 날 밤, 하숙집 방 (카이우가 엘레나에게 보고하고 베라에게 전화한다)
 092. KAIO: Dona Helena, boa noite, é o Kaio. Cheguei bem, a pensão é tranquila e a dona parece boa gente. Só tem uma coisa: eu tenho que ficar atento, porque ela conversa com todo mundo da rua.
@@ -345,33 +345,33 @@
 104. KAIO: A senhora tem toda razão, e eu respeito. Então fica combinado. Boa noite, doutora, e obrigado por me receber.
      카이우: 전적으로 옳으시고 존중합니다. 그럼 그렇게 하죠. 안녕히 주무세요, 박사님, 받아 주셔서 감사합니다.
 
-### 장면 8 — 목요일 새벽, 하숙집 부엌과 앞 골목 (잠 못 이룬 카이우와 라이문다의 새벽 대화)
+### 장면 8 — 목요일 새벽, 하숙집 부엌과 앞 골목 (잠 못 이룬 카이우와 하이문다의 새벽 대화)
 105. RAIMUNDA: Ué, meu fi, levantou cedo. Ainda nem cantou o galo do vizinho. Dormiu mal? Aqui o calor do primeiro dia faz isso com visitante, você acaba com a cabeça cheia de coisa.
-     라이문다: 어머, 젊은이, 일찍 일어났네. 이웃집 닭도 아직 안 울었는데. 잘 못 잤어요? 여기선 첫날 더위가 손님한테 그래요, 머릿속이 복잡해지거든.
+     하이문다: 어머, 젊은이, 일찍 일어났네. 이웃집 닭도 아직 안 울었는데. 잘 못 잤어요? 여기선 첫날 더위가 손님한테 그래요, 머릿속이 복잡해지거든.
 
 106. KAIO: Um pouco, dona Raimunda. É tanta novidade, e o ventilador faz um barulho que parece o motor de um avião pequeno. Mas eu me acostumo, não se preocupe.
-     카이우: 조금요, 라이문다 부인. 새로운 게 너무 많고, 선풍기 소리가 작은 비행기 엔진 같아서요. 곧 익숙해질 테니 걱정 마세요.
+     카이우: 조금요, 하이문다 부인. 새로운 게 너무 많고, 선풍기 소리가 작은 비행기 엔진 같아서요. 곧 익숙해질 테니 걱정 마세요.
 
 107. RAIMUNDA: Toma esse café, que eu passei agora. Coado no pano, do jeito antigo. E me diz, você vai passar o dia todo resolvendo trabalho, ou vai ter tempo de ver a cidade? Hoje tem festa de rua à noite.
-     라이문다: 이 커피 마셔요, 방금 내렸어요. 옛날 방식으로 천에 걸러서. 그리고 말해 봐요, 하루 종일 일만 해요, 아니면 도시 구경할 시간도 있어요? 오늘 밤 거리 축제가 있거든.
+     하이문다: 이 커피 마셔요, 방금 내렸어요. 옛날 방식으로 천에 걸러서. 그리고 말해 봐요, 하루 종일 일만 해요, 아니면 도시 구경할 시간도 있어요? 오늘 밤 거리 축제가 있거든.
 
 108. KAIO: Vou à tarde numa reunião, mas de noite estou livre. Que festa é essa? Se for de bumba meu boi, eu prometi para o meu cunhado que ia assistir.
      카이우: 오후에 회의가 있지만 밤은 비어요. 무슨 축제인가요? 부바 메우 보이라면, 처남한테 보겠다고 약속했거든요.
 
 109. RAIMUNDA: É sim, é o grupo do bairro ensaiando para o São João. Eu faço parte da turma que cuida das fantasias. Eu e minhas irmãs ficamos costurando fita até meia-noite, e depois a gente reza um terço para o boi não adoecer.
-     라이문다: 맞아요, 상 조앙 축제 준비로 동네 팀이 연습하는 거예요. 난 의상 담당 팀이에요. 언니 동생들이랑 자정까지 리본을 꿰매고, 그다음엔 소가 아프지 않게 묵주 기도를 하죠.
+     하이문다: 맞아요, 상 조앙 축제 준비로 동네 팀이 연습하는 거예요. 난 의상 담당 팀이에요. 언니 동생들이랑 자정까지 리본을 꿰매고, 그다음엔 소가 아프지 않게 묵주 기도를 하죠.
 
 110. KAIO: Rezar um terço pelo boi, que lindo. Quer dizer que a fé e a brincadeira andam juntas por aqui. No Rio a gente reza pro Azulão ganhar e geralmente não funciona.
      카이우: 소를 위해 묵주 기도를 하다니 아름답네요. 여기선 믿음과 놀이가 함께 간다는 말이군요. 리우에서는 아주랑이 이기게 해 달라고 기도하는데 보통 안 통해요.
 
 111. RAIMUNDA: Hahaha, que menino engraçado! Meu falecido marido era torcedor fanático e dizia que rezar não adianta, que time só ganha com trabalho e sorte. Mas eu ainda acendo vela pra ele, só por precaução.
-     라이문다: 하하하, 참 재미있는 청년이네! 돌아가신 남편이 광팬이었는데, 기도는 소용없고 팀은 노력과 운이 있어야 이긴다고 했죠. 그래도 난 만일을 위해 여전히 그 사람 몫으로 초를 켜요.
+     하이문다: 하하하, 참 재미있는 청년이네! 돌아가신 남편이 광팬이었는데, 기도는 소용없고 팀은 노력과 운이 있어야 이긴다고 했죠. 그래도 난 만일을 위해 여전히 그 사람 몫으로 초를 켜요.
 
 112. KAIO: A senhora é sábia. E falando em precaução, eu queria te pedir um favor pequeno, dona Raimunda. Se alguém vier perguntar por mim, qualquer pessoa, a senhora poderia só dizer que eu sou um consultor de São Paulo e que viajo muito?
-     카이우: 현명하세요. 조심 얘기가 나왔으니 작은 부탁이 있어요, 라이문다 부인. 누가 저에 대해 물으면 누구든 그냥 상파울루에서 온 컨설턴트이고 출장이 잦다고만 말해 주시겠어요?
+     카이우: 현명하세요. 조심 얘기가 나왔으니 작은 부탁이 있어요, 하이문다 부인. 누가 저에 대해 물으면 누구든 그냥 상파울루에서 온 컨설턴트이고 출장이 잦다고만 말해 주시겠어요?
 
 113. RAIMUNDA: Meu fi, eu não sei se isso é coisa de homem sério ou de homem que se mete em confusão, mas eu sei que ninguém chega na minha casa pedindo discrição à toa. Eu não pergunto, e também não conto.
-     라이문다: 젊은이, 그게 진지한 사람이 하는 일인지 말썽에 휘말린 사람이 하는 일인지는 모르겠지만, 아무 이유 없이 내 집에 와서 신중함을 부탁하는 사람은 없다는 건 알아요. 난 묻지 않고, 말하지도 않을게요.
+     하이문다: 젊은이, 그게 진지한 사람이 하는 일인지 말썽에 휘말린 사람이 하는 일인지는 모르겠지만, 아무 이유 없이 내 집에 와서 신중함을 부탁하는 사람은 없다는 건 알아요. 난 묻지 않고, 말하지도 않을게요.
 
 114. KAIO: Obrigado, a senhora é uma mulher de palavra. E eu juro que não vou trazer problema pra sua casa. Se um dia isso mudar, eu mesmo vou te avisar antes.
      카이우: 고맙습니다, 약속을 지키는 분이시네요. 그리고 댁에 문제를 가져오지 않겠다고 맹세합니다. 혹시 상황이 달라지면 제가 먼저 직접 말씀드릴게요.
@@ -463,5 +463,5 @@
      카이우: 하하하, 그럼 조심해서 걸을게요. 내일 뵙겠습니다, 박사님. 그리고 첫날부터 숨김없이 털어놓아 주셔서 감사해요, 흔치 않은 일이에요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 서명 승인자의 이름이 알아볼 수 없는 글자로 휘갈겨져 있음(3부 반전의 "장군의 서명" 암시와 직접 연결하지 말 것, 서명 주인 확정은 이후 화 몫). 같은 번호를 쓰는 두 회사(상루이스 번호 + 벨렝 지역 번호). 송장 하나가 선박 MV Estrela Boreal을 서비스 장소로 적어 둠. 기내에서 다미앙이 말한 "Pires". 라이문다는 질문하지 않고 말하지 않겠다고 약속했으나 이웃과 소문을 자주 나눔.
+- 복선: 서명 승인자의 이름이 알아볼 수 없는 글자로 휘갈겨져 있음(3부 반전의 "장군의 서명" 암시와 직접 연결하지 말 것, 서명 주인 확정은 이후 화 몫). 같은 번호를 쓰는 두 회사(상루이스 번호 + 벨렝 지역 번호). 송장 하나가 선박 MV Estrela Boreal을 서비스 장소로 적어 둠. 기내에서 다미앙이 말한 "Pires". 하이문다는 질문하지 않고 말하지 않겠다고 약속했으나 이웃과 소문을 자주 나눔.
 - 다음 화로 이어지는 끈: 베라가 두 회사의 계좌 비밀 해제를 신청해 4~5일이 걸림. 카이우는 "카를루스 메데이루스" 신분으로 안셀무 피르스의 터미널 방문을 준비하고, 지점장 카시우 항겔과의 접촉은 아직 보류. 엘레나에게 큰 결정 전 전화하기로 한 약속. 이카루에게 부바 메우 보이를 보겠다고 한 약속.

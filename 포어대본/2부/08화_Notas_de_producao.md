@@ -110,7 +110,7 @@
      카이우: 모르타델라 샌드위치 하나와 오렌지 주스 주세요. 서두르니 그냥 카운터에서 먹을게요.
 
 029. ATENDENTE: É pra já, chefe! O sanduíche aqui é do tamanho de um travesseiro, o senhor vai ver.
-     점원: 바로 나갑니다, 손님! 여기 샌드위치는 베개만 해요, 보시면 알아요.
+     직원: 바로 나갑니다, 손님! 여기 샌드위치는 베개만 해요, 보시면 알아요.
 
 030. BIANCA: Oi, Carlos. Eu não sabia se você vinha. Desculpa a mensagem estranha, eu fiquei com medo de ligar. Você entende?
      비앙카: 안녕, 카를루스. 올지 몰랐어요. 이상한 메시지 미안해요, 전화하기가 무서웠어요. 이해하죠?

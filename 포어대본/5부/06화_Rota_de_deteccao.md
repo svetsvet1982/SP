@@ -75,13 +75,13 @@
 
 ### 장면 2 — 서점 안, 오후 3시 20분 (책 코너에서 반사와 시선으로 관찰)
 016. ATENDENTE: Boa tarde! Posso ajudar? Se o senhor procura algum lançamento, a gente tem uma mesa inteira de livros de política, porque em ano de eleição todo mundo quer entender o país.
-     점원: 안녕하세요! 도와드릴까요? 신간을 찾으시면 정치 책이 가득한 탁자가 있어요. 선거가 있는 해에는 다들 나라를 이해하고 싶어 하니까요.
+     직원: 안녕하세요! 도와드릴까요? 신간을 찾으시면 정치 책이 가득한 탁자가 있어요. 선거가 있는 해에는 다들 나라를 이해하고 싶어 하니까요.
 
 017. KAIO: Boa tarde. Na verdade estou procurando um livro de história do futebol brasileiro, algo que fale de times pequenos, porque os grandes já têm biografia demais.
      카이우: 안녕하세요. 사실은 브라질 축구 역사 책을 찾고 있어요. 작은 팀들 이야기를 다룬 걸로요. 큰 팀들은 이미 전기가 너무 많거든요.
 
 018. ATENDENTE: Tem um ótimo, de um jornalista, sobre clubes de várzea que viraram profissionais. O senhor pode ver ali no fundo, na estante de esportes, ao lado da escada. Qualquer coisa me chama.
-     점원: 한 기자가 쓴, 동네 구장 클럽이 프로가 된 이야기를 다룬 아주 좋은 책이 있어요. 안쪽 스포츠 서가, 계단 옆에서 보실 수 있어요. 필요하면 부르세요.
+     직원: 한 기자가 쓴, 동네 구장 클럽이 프로가 된 이야기를 다룬 아주 좋은 책이 있어요. 안쪽 스포츠 서가, 계단 옆에서 보실 수 있어요. 필요하면 부르세요.
 
 019. TADEU: Kaio, a estante do fundo é boa, porque fica de costas para a parede e você enxerga a entrada inteira. Pega o livro e finge que está lendo a contracapa, mas olhe a porta por cima da página. Eu fico de butuca aqui no mapa do seu trajeto.
      타데우: 카이우, 안쪽 서가가 좋아, 벽을 등지고 입구 전체가 보이니까. 책을 집어서 뒤표지를 읽는 척하되 책장 너머로 문을 봐. 나는 여기서 자네 동선 지도를 눈 부릅뜨고 지켜볼게.
@@ -102,19 +102,19 @@
      카이우: 알겠어. 현금으로 계산할게, 흔적이 안 남으니까. 그나저나 이건 불법적인 일을 하는 기분 없이 현금으로 사는 유일한 축구 책이 될 거야.
 
 025. ATENDENTE: O senhor vai levar este? É uma ótima escolha. O autor passou cinco anos visitando campos de terra batida pelo interior de São Paulo. A parte sobre os times ferroviários é de chorar.
-     점원: 이 책으로 하시겠어요? 아주 좋은 선택이에요. 저자가 오 년 동안 상파울루 내륙의 맨땅 구장들을 찾아다녔어요. 철도 노동자 팀 이야기는 눈물이 나요.
+     직원: 이 책으로 하시겠어요? 아주 좋은 선택이에요. 저자가 오 년 동안 상파울루 내륙의 맨땅 구장들을 찾아다녔어요. 철도 노동자 팀 이야기는 눈물이 나요.
 
 026. KAIO: Por falar em chorar, o time que eu torço também faz a gente chorar toda semana. Pode embrulhar para presente? Eu pretendo dar este livro ao meu cunhado, que tem a mesma doença que eu.
      카이우: 눈물 얘기가 나왔으니 말인데, 제가 응원하는 팀도 매주 우리를 울려요. 선물 포장해 주실 수 있나요? 저와 같은 병을 앓는 처남에게 이 책을 주려고요.
 
 027. ATENDENTE: Claro! Papel azul ou vermelho? O azul combina com a capa, mas se for pra torcedor de time rival, o vermelho é mais seguro. A gente nunca sabe onde o cunhado vai guardar o presente.
-     점원: 물론이죠! 파란 포장지로 할까요, 빨간 걸로 할까요? 파랑이 표지와 어울리지만, 라이벌 팀 팬이라면 빨강이 더 안전해요. 처남이 선물을 어디에 둘지는 모르잖아요.
+     직원: 물론이죠! 파란 포장지로 할까요, 빨간 걸로 할까요? 파랑이 표지와 어울리지만, 라이벌 팀 팬이라면 빨강이 더 안전해요. 처남이 선물을 어디에 둘지는 모르잖아요.
 
 028. KAIO: Azul, por favor. O meu cunhado torce pelo mesmo time que eu, então não tem risco de guerra familiar. Quanto é? E por favor, a porta lateral está aberta? Quero tomar um pouco de ar, porque a loja está abafada.
      카이우: 파란색으로 부탁해요. 처남이 저와 같은 팀을 응원해서 집안 전쟁의 위험은 없어요. 얼마죠? 그리고 옆문은 열려 있나요? 가게가 답답해서 바람을 좀 쐬고 싶어요.
 
 029. ATENDENTE: A porta lateral dá para a rua de trás, onde tem uma padaria muito boa. É só descer três degraus. O senhor passa pelo corredor de livros infantis, que é bem colorido, e sai direto na calçada.
-     점원: 옆문은 뒷길로 나가는데, 거기 아주 괜찮은 빵집이 있어요. 계단 세 칸만 내려가시면 돼요. 아주 알록달록한 아동 도서 통로를 지나면 바로 인도로 나가요.
+     직원: 옆문은 뒷길로 나가는데, 거기 아주 괜찮은 빵집이 있어요. 계단 세 칸만 내려가시면 돼요. 아주 알록달록한 아동 도서 통로를 지나면 바로 인도로 나가요.
 
 030. MARISA: Perfeito, Kaio. Eu estou na esquina da rua lateral. Quando você sair, não olhe para trás. Eu vou anotar a hora exata de quem sair logo depois de você, e de quem ficar parado olhando o celular.
      마리자: 완벽해요, 카이우. 저는 옆길 모퉁이에 있어요. 나오실 때 뒤를 돌아보지 마세요. 당신 바로 뒤에 나오는 사람과 가만히 서서 휴대폰만 보는 사람의 정확한 시각을 적어 둘게요.

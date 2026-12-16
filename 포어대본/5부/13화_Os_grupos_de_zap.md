@@ -27,8 +27,8 @@
 ## 대본
 
 ### 장면 1 — ABIN 브라질리아, 분석실, 화요일 아침 (타데우가 단톡방 지도를 보여 준다)
-001. TADEU: Bom dia, Kaio. Senta aí, visse? Você vai querer ver isso sentado. Passei a madrugada cruzando os grupos de WhatsApp que a gente mapeou semana passada, e o resultado é, no mínimo, arretado.
-     타데우: 좋은 아침, 카이우. 앉아 봐, 알겠지? 이건 앉아서 보고 싶을 거야. 지난주에 우리가 지도로 만든 왓츠앱 단톡방들을 밤새 교차 분석했는데, 결과가 적어도 대단해.
+001. TADEU: Bom dia, Kaio. Senta aí, visse? Você vai querer ver isso sentado. Passei a madrugada cruzando os grupos de Zapzap que a gente mapeou semana passada, e o resultado é, no mínimo, arretado.
+     타데우: 좋은 아침, 카이우. 앉아 봐, 알겠지? 이건 앉아서 보고 싶을 거야. 지난주에 우리가 지도로 만든 잡잡 단톡방들을 밤새 교차 분석했는데, 결과가 적어도 대단해.
 
 002. KAIO: Bom dia. Pelo sorriso de gato que comeu o canário, imagino que seja boa notícia. Ou você dormiu duas horas e está delirando. Me conta logo, Tadeu, que eu ainda nem tomei café.
      카이우: 좋은 아침. 카나리아를 잡아먹은 고양이 같은 그 웃음을 보니 좋은 소식이겠네. 아니면 두 시간 자고 헛소리하는 거거나. 얼른 말해 봐, 타데우. 나 아직 커피도 안 마셨어.

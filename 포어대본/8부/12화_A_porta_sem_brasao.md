@@ -2,9 +2,9 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 루안다 외곽의 이름 없는 건물(독방, 면담실, 복도), 브라질리아 ABIN 사무동(구내식당, 회의실), 회상 속 브라질리아 안가 · 시점/날짜: 8부 3막, 일요일 아침~월요일 밤(구금 이틀째~사흘째)
-> - 등장인물: KAIO MENDONÇA(카이우), CORONEL ZACARIAS(자카리아스 대령, 60세), SARGENTO FILOMENO(필로메누 하사, 간수, 새 단역, 40대), DRA. INÊS MARQUES(이녜스), HELENA DUARTE(엘레나), TADEU BARROS(타데우), ORESTES VILLELA(오레스치스, 58세), LUÍZA(루이자, 33세), 회상 속 JÚLIA는 등장하지 않음(구금 대사·심리 수위는 낮게, 폭력 직접 묘사 없음)
+> - 등장인물: KAIO MENDONÇA(카이우), CORONEL ZACARIAS(자카리아스 대령, 60세), SARGENTO FILOMENO(필로메누 하사, 간수, 새 단역, 40대), DRA. INÊS MARQUES(이네스), HELENA DUARTE(엘레나), TADEU BARROS(타데우), ORESTES VILLELA(오레스치스, 58세), LUÍZA(루이자, 33세), 회상 속 JÚLIA는 등장하지 않음(구금 대사·심리 수위는 낮게, 폭력 직접 묘사 없음)
 > - 난이도: B1~B2 · 첩보 기술: 안전가옥 운용(operação de casa segura) — 출구 두 개와 창문 신호, 시간 앵커(날짜·시간 기억 고정), 최소 일과·최소 흔적, 수호자와 탈출 계획으로 은신처에서 버티는 방법(회상 장면) · 일상 대화 장면: 장면 1(간수와 축구 이야기), 장면 2(구내식당의 정치 농담)
-> - 말투·방언 포인트: 자카리아스와 필로메누는 약한 앙골라식 색(정중한 "o senhor", "pois", "mano"는 간수의 친근한 말투). 엘레나 "uai/trem", 타데우 "oxente/visse", 카이우 "caraca/pô", 오레스치스 "meu filho"와 격언. 이녜스는 약한 PT-PT("pois", "olhe"). 대사는 PT-BR 기반.
+> - 말투·방언 포인트: 자카리아스와 필로메누는 약한 앙골라식 색(정중한 "o senhor", "pois", "mano"는 간수의 친근한 말투). 엘레나 "uai/trem", 타데우 "oxente/visse", 카이우 "caraca/pô", 오레스치스 "meu filho"와 격언. 이네스는 약한 PT-PT("pois", "olhe"). 대사는 PT-BR 기반.
 
 ## 핵심 표현
 - **ler nas entrelinhas** — 행간을 읽다, 숨은 뜻을 알아채다
@@ -94,7 +94,7 @@
      오레스치스: 진정해, 엘레나. 젊을 때 교관이 가르쳐 줬어, 절망은 비싸고 성질 나쁜 조언자라고. 우리는 시간과 정면으로 부딪치지 않고 협상하는 거야. 그런데 카이우의 스위치는 작동하게 해 놨나?
 
 023. TADEU: Ligado e contando. A primeira camada vence na terça-feira, às oito da manhã de Brasília. Se o Kaio não cancelar até lá, uma cópia das fotografias vai pra doutora Inês e pro contato da chefa. Mas eu pensei bem, seu Orestes: acho que a chefa não deve deixar vazar.
-     타데우: 켜져 있고 카운트 중이에요. 첫 번째 층은 화요일 브라질리아 시간 아침 8시에 만료돼요. 카이우가 그때까지 취소하지 않으면 사진 사본이 이녜스 박사와 팀장님의 연락처에게 가요. 그런데 잘 생각해 봤어요, 선배님. 팀장님은 그걸 새게 놔두면 안 된다고 봐요.
+     타데우: 켜져 있고 카운트 중이에요. 첫 번째 층은 화요일 브라질리아 시간 아침 8시에 만료돼요. 카이우가 그때까지 취소하지 않으면 사진 사본이 이네스 박사와 팀장님의 연락처에게 가요. 그런데 잘 생각해 봤어요, 선배님. 팀장님은 그걸 새게 놔두면 안 된다고 봐요.
 
 024. HELENA: O interruptor só pode ser usado quando eu tiver certeza de que o Kaio não vai pagar por isso. Se eu liberar as fotografias com ele ainda nas mãos do coronel, eu entrego a prova de que ele sabia da rede, e isso piora a situação dele.
      엘레나: 스위치는 카이우가 그 대가를 치르지 않는다고 확신할 때만 쓸 수 있어요. 대령 손에 그가 있는 상태에서 사진을 공개하면 그가 조직을 알고 있었다는 증거를 넘기는 거라 상황이 더 나빠져요.
@@ -103,7 +103,7 @@
      오레스치스: 오류가 시간 낭비보다 더 두려운 사람의 논리군. 존중하지만 시간은 보충할 수 없는 유일한 자원이라는 걸 상기시키겠네. 하나 해 봐. 영사관 연락처에게 영사 면회가 아니라 법률 면회를 요청해. 변호사, 가능하면 브라질 밖 사람으로.
 
 026. TADEU: Eu já tava pensando na doutora Inês. Ela esteve com o Kaio em Lisboa, tem credencial de advogada na União Europeia e uma ligação antiga com o Mbala. Se alguém conseguir entrar por uma porta que se diz legal, é ela.
-     타데우: 저도 이녜스 박사를 생각하고 있었어요. 리스본에서 카이우를 만났고 유럽연합 변호사 자격이 있으며 음발라와 오랜 인연이 있어요. 합법이라고 주장하는 문으로 들어갈 사람이 있다면 그분이에요.
+     타데우: 저도 이네스 박사를 생각하고 있었어요. 리스본에서 카이우를 만났고 유럽연합 변호사 자격이 있으며 음발라와 오랜 인연이 있어요. 합법이라고 주장하는 문으로 들어갈 사람이 있다면 그분이에요.
 
 027. HELENA: Faça o contato com muito cuidado. Ela não é nossa funcionária, e se disser não, a gente aceita o não. Agora vamos comer alguma coisa, que eu mesma prefiro sofrer de barriga cheia. E, Orestes, me conta aquela piada do ministro do tempo que você ouviu na semana passada.
      엘레나: 아주 조심해서 연락해요. 그분은 우리 직원이 아니고 거절하면 거절을 받아들여요. 이제 뭐라도 먹죠, 저는 배부른 채로 고민하는 편이 나아요. 그리고 오레스치스, 지난주에 들은 '시간 장관' 농담을 해 줘요.
@@ -252,52 +252,52 @@
 074. KAIO: Ouvi só um arroz doce, sargento. Tenha um bom dia, e que o Estrela ganhe no próximo jogo, se isso não for pedir demais.
      카이우: 쌀푸딩 소리만 들었어요, 하사님. 좋은 하루 보내세요, 그리고 다음 경기에서 에스트렐라가 이기길, 너무 큰 부탁이 아니라면요.
 
-### 장면 6 — 건물의 면회실, 월요일 오후 (이녜스 변호사가 법률 면회를 온다)
+### 장면 6 — 건물의 면회실, 월요일 오후 (이네스 변호사가 법률 면회를 온다)
 075. INÊS: Boa tarde, senhor Ferraz. Chamo-me Inês Marques, sou advogada e fui contratada pela sua família para o assistir. Dispõe de dez minutos, que é o que o senhor coronel me concedeu, com a porta aberta e um sargento a escutar. Podemos começar?
-     이녜스: 안녕하세요, 페라스 씨. 이녜스 마르케스, 변호사이고 가족이 선생님을 돕도록 저를 고용했습니다. 대령이 허락한 건 10분이고 문은 열려 있으며 하사가 듣고 있어요. 시작해도 될까요?
+     이네스: 안녕하세요, 페라스 씨. 이네스 마르케스, 변호사이고 가족이 선생님을 돕도록 저를 고용했습니다. 대령이 허락한 건 10분이고 문은 열려 있으며 하사가 듣고 있어요. 시작해도 될까요?
 
 076. KAIO: Boa tarde, doutora. Eu agradeço muito a visita, e peço desculpa pelo desconforto. Eu estou bem, não me fizeram mal nenhum, só me privaram da liberdade e do telefone. Quem é a minha família que a contratou?
      카이우: 안녕하세요, 박사님. 방문에 깊이 감사하고 불편을 끼쳐 죄송합니다. 저는 괜찮습니다, 해를 입히진 않았고 자유와 전화만 빼앗겼어요. 박사님을 고용한 제 가족이 누구죠?
 
 077. INÊS: A sua esposa, senhor Ferraz. A senhora Luíza, que me ligou ontem à noite, muito serena e muito exata. Pediu que lhe dissesse que está tudo bem em casa e que a sua mãe lhe manda uma oração e uma panela de feijão, que vai ficar à sua espera.
-     이녜스: 부인이죠, 페라스 씨. 어젯밤 제게 전화한 루이자 부인은 매우 침착하고 정확하셨어요. 집은 다 괜찮고 어머님이 기도와 콩 요리 한 냄비를 보냈으니 그게 선생님을 기다릴 거라고 전해 달라고 하셨어요.
+     이네스: 부인이죠, 페라스 씨. 어젯밤 제게 전화한 루이자 부인은 매우 침착하고 정확하셨어요. 집은 다 괜찮고 어머님이 기도와 콩 요리 한 냄비를 보냈으니 그게 선생님을 기다릴 거라고 전해 달라고 하셨어요.
 
 078. KAIO: Diga à minha mulher que eu agradeço, e que eu volto antes de o feijão esfriar. E diga à minha mãe que eu estou comendo direitinho, que ela vai gostar de saber.
      카이우: 제 아내에게 감사하다고, 콩이 식기 전에 돌아간다고 전해 주세요. 그리고 어머니께는 제가 잘 먹고 있다고 해 주세요, 아시면 좋아하실 거예요.
 
 079. INÊS: Direi. Agora, a parte técnica. Pedi ao oficial à entrada o auto de detenção, o mandado e o nome da autoridade judiciária que o autorizou. Responderam-me que não há nenhum, porque "o senhor está em visita voluntária". Voluntária, com portão fechado e guarda armado.
-     이녜스: 전하겠습니다. 이제 기술적인 부분이에요. 입구의 장교에게 구금 조서, 영장, 허가한 사법기관 이름을 요청했어요. 선생님은 "자발적 방문 중"이라 아무것도 없다고 답하더군요. 자발적인데 문은 잠겨 있고 무장 경비가 있죠.
+     이네스: 전하겠습니다. 이제 기술적인 부분이에요. 입구의 장교에게 구금 조서, 영장, 허가한 사법기관 이름을 요청했어요. 선생님은 "자발적 방문 중"이라 아무것도 없다고 답하더군요. 자발적인데 문은 잠겨 있고 무장 경비가 있죠.
 
 080. KAIO: Isso é novidade pra mim, doutora, porque ninguém me perguntou se eu queria vir. Por favor, registre a minha reclamação por escrito, com a data e a hora desta visita, para o caso de eu precisar dela mais tarde.
      카이우: 저로서는 처음 듣는 얘기예요, 박사님. 아무도 제가 오고 싶은지 묻지 않았으니까요. 제 항의를 서면으로, 이 면회의 날짜와 시각과 함께 기록해 주세요, 나중에 필요할 수 있으니까요.
 
 081. INÊS: Já está registado. E mais uma coisa que reparei e que talvez lhe interesse: o endereço que me deram para a visita não consta de nenhuma lista prisional oficial que eu possa consultar, nem em Luanda, nem a nível nacional. Não vou tirar conclusões, mas o silêncio da lista diz muito.
-     이녜스: 이미 기록했어요. 그리고 제가 눈여겨본 것 하나가 선생님께 도움이 될 수 있어요. 면회를 위해 받은 주소가 제가 조회할 수 있는 어떤 공식 교정시설 목록에도, 루안다에도 전국 단위에도 없어요. 결론을 내리진 않지만 목록의 침묵이 많은 걸 말해 줍니다.
+     이네스: 이미 기록했어요. 그리고 제가 눈여겨본 것 하나가 선생님께 도움이 될 수 있어요. 면회를 위해 받은 주소가 제가 조회할 수 있는 어떤 공식 교정시설 목록에도, 루안다에도 전국 단위에도 없어요. 결론을 내리진 않지만 목록의 침묵이 많은 걸 말해 줍니다.
 
 082. KAIO: Isso é uma informação preciosa. Doutora, a senhora poderia pedir ao meu consulado que envie uma nota oficial perguntando exatamente por esse endereço? Uma pergunta formal com um número de protocolo costuma fazer muita gente acordar.
      카이우: 귀중한 정보예요. 박사님, 제 영사관에 바로 이 주소를 묻는 공식 서한을 보내 달라고 요청해 주실 수 있나요? 접수번호가 있는 공식 질의는 많은 사람을 깨우는 법이거든요.
 
 083. INÊS: Farei isso ainda hoje. E devo dizer-lhe uma coisa com franqueza: o senhor coronel pediu para me ver antes de eu entrar. Fez-me um discurso muito cortês, de dez minutos, a falar de justiça, de família e de como, segundo ele, "nesta casa todos são tratados com respeito".
-     이녜스: 오늘 안에 하겠습니다. 그리고 솔직히 말씀드려야 할 게 있어요. 대령이 제가 들어가기 전에 저를 보자고 했어요. 정의와 가족, 그리고 그의 말로는 "이 집에서는 모두가 존중받는다"는 것에 대해 10분짜리 아주 공손한 연설을 했습니다.
+     이네스: 오늘 안에 하겠습니다. 그리고 솔직히 말씀드려야 할 게 있어요. 대령이 제가 들어가기 전에 저를 보자고 했어요. 정의와 가족, 그리고 그의 말로는 "이 집에서는 모두가 존중받는다"는 것에 대해 10분짜리 아주 공손한 연설을 했습니다.
 
 084. KAIO: Ele é muito bom nisso. Doutora, uma pergunta delicada, que a senhora responde só se puder: o senhor Joaquim ainda está bem?
      카이우: 그 사람 그 방면엔 아주 능숙하죠. 박사님, 민감한 질문입니다, 가능하면 답해 주세요. 호아킹 씨는 아직 무사합니까?
 
 085. INÊS: Não sei, e é isso que me atormenta. Ninguém no escritório dele o vê desde sábado, a mulher está em casa com a sogra e diz que ele "foi à missa e não voltou". Eu não tenho prova, mas tenho medo.
-     이녜스: 몰라요, 그게 저를 괴롭혀요. 토요일부터 사무실에서 아무도 못 봤고, 부인은 시어머니와 집에 있는데 "미사에 가서 돌아오지 않았다"고 해요. 증거는 없지만 두려워요.
+     이네스: 몰라요, 그게 저를 괴롭혀요. 토요일부터 사무실에서 아무도 못 봤고, 부인은 시어머니와 집에 있는데 "미사에 가서 돌아오지 않았다"고 해요. 증거는 없지만 두려워요.
 
 086. KAIO: Entendo. Então peço à senhora uma coisa só: não deixe ninguém publicar nada em nome do senhor Joaquim, nem em nome do caderno, até a minha chefia falar com a senhora. A minha chefia, doutora, é uma mulher que já conhece o seu número.
      카이우: 알겠어요. 그럼 한 가지만 부탁드립니다. 제 상관이 박사님과 얘기하기 전까지 음발라 씨 이름으로도 장부 이름으로도 아무것도 공개하지 못하게 해 주세요. 제 상관은 박사님 번호를 이미 아는 여성입니다.
 
 087. INÊS: Entendido, senhor Ferraz. Tempo, por favor. O sargento está a olhar para o relógio. Eu volto amanhã, se me deixarem. E, olhe, não deixe que lhe façam dizer o que o senhor não disse. Isso eu vi acontecer mais de uma vez.
-     이녜스: 알겠습니다, 페라스 씨. 시간 됐어요, 하사가 시계를 보고 있네요. 허락하면 내일 다시 올게요. 그리고 하지도 않은 말을 하게 만들도록 두지 마세요. 그런 일을 한 번 이상 봤어요.
+     이네스: 알겠습니다, 페라스 씨. 시간 됐어요, 하사가 시계를 보고 있네요. 허락하면 내일 다시 올게요. 그리고 하지도 않은 말을 하게 만들도록 두지 마세요. 그런 일을 한 번 이상 봤어요.
 
 088. KAIO: Não vou deixar. Eu sou teimoso, doutora, e a minha mãe diz que a teimosia é o único dom que ela me passou sem querer. Obrigado por vir.
      카이우: 안 그럴 겁니다. 저는 고집이 세요, 박사님, 어머니는 고집이 의도치 않게 물려준 유일한 재능이라고 하세요. 와 주셔서 감사합니다.
 
 ### 장면 7 — 면담실, 월요일 저녁 (자카리아스의 두 번째 면담, 압박과 제안)
 089. ZACARIAS: Boa noite, senhor Mendonça. Desta vez deixo de lado o nome de cobertura, porque a doutora Inês, que é uma senhora de grande classe, já disse "Mendonça" duas vezes sem querer, quando lhe pediu para anotar a data. Não a culpe, é humano.
-     자카리아스: 안녕하세요, 멘돈사 씨. 이번엔 위장 이름은 접겠습니다. 이녜스 박사님은 품격 있는 분인데도 날짜를 적어 달라고 하며 무심코 "멘돈사"라고 두 번 말하셨거든요. 탓하지 마세요, 인간적인 일입니다.
+     자카리아스: 안녕하세요, 멘돈사 씨. 이번엔 위장 이름은 접겠습니다. 이네스 박사님은 품격 있는 분인데도 날짜를 적어 달라고 하며 무심코 "멘돈사"라고 두 번 말하셨거든요. 탓하지 마세요, 인간적인 일입니다.
 
 090. KAIO: Eu não ouvi esse nome da boca dela, coronel. O senhor está ouvindo o que quer ouvir, e isso é um problema de quem escuta, não de quem fala. Mas eu não vou discutir. Eu continuo sendo Leandro Ferraz, pra todos os efeitos.
      카이우: 그분 입에서 그 이름은 못 들었습니다, 대령님. 듣고 싶은 걸 들으시는 건데 그건 말하는 쪽이 아니라 듣는 쪽의 문제입니다. 논쟁하진 않겠습니다. 저는 모든 목적상 계속 레안드루 페라스입니다.
@@ -355,7 +355,7 @@
      엘레나: 루이자, 저한테 화낼 권리가 충분해요. 제가 말할 수 있는 건 말해 줄게요. 카이우는 업무로 루안다에 있고 토요일 밤부터 연락이 끊겼어요. 다친 증거는 없고, 오늘 오후에 그를 만난 변호사가 있어요.
 
 108. LUÍZA: Eu sei, a doutora Inês me ligou. Ela me disse que ele está bem, que mandou lembranças pra mim e pra mãe dele. Ele sempre acha que a gente se preocupa com a saúde dele, quando a gente se preocupa com a teimosia dele.
-     루이자: 알아요, 이녜스 박사님이 전화하셨어요. 그가 잘 있고 저와 어머님께 안부를 전했다고 했죠. 그이는 우리가 건강을 걱정한다고 늘 생각하는데, 우리는 그의 고집을 걱정해요.
+     루이자: 알아요, 이네스 박사님이 전화하셨어요. 그가 잘 있고 저와 어머님께 안부를 전했다고 했죠. 그이는 우리가 건강을 걱정한다고 늘 생각하는데, 우리는 그의 고집을 걱정해요.
 
 109. HELENA: Isso é verdade. Mas me escuta, Luíza, e eu vou ser muito direta: eu não posso te prometer data. O que eu posso prometer é que eu não vou parar, que o Tadeu não vai dormir, e que eu vou fazer pressão por todos os canais legais e por alguns menos legais, se for necessário.
      엘레나: 맞아요. 하지만 들어 봐요, 루이자, 아주 직접적으로 말할게요. 날짜는 약속 못 해요. 약속할 수 있는 건 제가 멈추지 않을 거고, 타데우가 자지 않을 거고, 필요하면 합법적인 모든 경로와 덜 합법적인 몇몇 경로로 압박을 넣겠다는 거예요.
@@ -389,7 +389,7 @@
 
 ### 장면 9 — 독방, 월요일 밤 (복도에서 들려오는 노래, 카이우의 다짐)
 119. KAIO: Segunda-feira, dezessete. Passam das onze da noite, pelo barulho do corredor. Hoje eu vi o coronel duas vezes, a doutora Inês uma vez e o sargento Filomeno quatro. O café vem de Malanje, o arroz doce é da cozinheira, a porta não tem brasão e o endereço não está na lista.
-     카이우: 월요일, 17일. 복도 소리로 보아 밤 11시가 넘었어. 오늘 대령을 두 번, 이녜스 박사를 한 번, 필로메누 하사를 네 번 봤다. 커피는 말랑제에서 오고, 쌀푸딩은 요리사가 만들고, 문에는 문장이 없고 주소는 목록에 없다.
+     카이우: 월요일, 17일. 복도 소리로 보아 밤 11시가 넘었어. 오늘 대령을 두 번, 이네스 박사를 한 번, 필로메누 하사를 네 번 봤다. 커피는 말랑제에서 오고, 쌀푸딩은 요리사가 만들고, 문에는 문장이 없고 주소는 목록에 없다.
 
 120. FILOMENO: Senhor Leandro, ainda acordado? O coronel mandou-me trazer-lhe uma manta, porque a noite arrefece. Não é gentileza, é regulamento. Mas aceite, que o frio não pergunta quem manda.
      필로메누: 레안드루 씨, 아직 깨어 계십니까? 대령님이 담요를 가져다드리라고 하셨어요, 밤이 차가워져서요. 호의가 아니라 규정입니다. 그래도 받으세요, 추위는 누가 지휘하는지 묻지 않으니까요.
@@ -428,7 +428,7 @@
      카이우: 넘기지 않을 겁니다, 음발라 씨. 한 발짝도 물러나지 않아요. 당신은 복도 한쪽에서 문을 지키고 저는 반대쪽에서 지킵니다. 그리고 대령님, 우리 둘 중 누구도 당신 일을 쉽게 해 주지 않을 겁니다.
 
 132. FILOMENO: [ao longe, em voz baixa] Eu não ouvi nada, senhor. Mas amanhã a doutora Inês volta às duas da tarde. E ela trará uma pessoa que o senhor conhece.
-     필로메누: [멀리서 낮은 목소리로] 저는 아무것도 못 들었습니다, 선생님. 하지만 내일 오후 2시에 이녜스 박사가 다시 옵니다. 그리고 선생님이 아시는 분을 데려올 겁니다.
+     필로메누: [멀리서 낮은 목소리로] 저는 아무것도 못 들었습니다, 선생님. 하지만 내일 오후 2시에 이네스 박사가 다시 옵니다. 그리고 선생님이 아시는 분을 데려올 겁니다.
 
 133. KAIO: Uma pessoa que eu conheço? Sargento, o senhor acabou de dizer uma coisa que não era pra dizer. Eu vou fingir que não ouvi, mas vou dormir pensando nisso.
      카이우: 제가 아는 사람이요? 하사님, 방금 하지 말아야 할 말을 하셨어요. 못 들은 척하겠지만 그 생각을 하며 잘 겁니다.
@@ -443,5 +443,5 @@
      카이우: 화요일, 18일이 다가온다. 스위치까지 10시간 남았다. 어머니는 기도하고 계시고, 루이자는 이카루와 역사 이야기를 하고, 대령은 내가 꺾이길 기다린다. 나는 꺾이지 않을 거야, 고집 때문이라도.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 간수 필로메누의 "문장 없는 제복, 4년 근속, 소속을 밝히지 않는 시설"과 이녜스가 확인한 "공식 교정시설 목록에 없는 주소"(시설의 소유 주체는 아직 확정하지 않음). 자카리아스가 이녜스의 말실수로 "멘돈사" 신원을 확정했다고 주장(진위 미확인)하고, 리스본 호텔 403호·헤나투 카마르구 예약·알파마 카페 만남을 서류로 안다는 점(누출 경로 미확정, 레안드루 페라스 신분 노출과 함께 조사 대상). 오레스치스가 엘레나와 비상계획을 함께 검토하는 위치, 이카루가 루이자 곁에 와 있는 점(가족 장면, 가벼운 언급). 필로메누의 "내일 이녜스가 카이우가 아는 사람을 데려온다"는 누설.
+- 복선: 간수 필로메누의 "문장 없는 제복, 4년 근속, 소속을 밝히지 않는 시설"과 이네스가 확인한 "공식 교정시설 목록에 없는 주소"(시설의 소유 주체는 아직 확정하지 않음). 자카리아스가 이네스의 말실수로 "멘돈사" 신원을 확정했다고 주장(진위 미확인)하고, 리스본 호텔 403호·헤나투 카마르구 예약·알파마 카페 만남을 서류로 안다는 점(누출 경로 미확정, 레안드루 페라스 신분 노출과 함께 조사 대상). 오레스치스가 엘레나와 비상계획을 함께 검토하는 위치, 이카루가 루이자 곁에 와 있는 점(가족 장면, 가벼운 언급). 필로메누의 "내일 이네스가 카이우가 아는 사람을 데려온다"는 누설.
 - 다음 화로 이어지는 끈: 데드맨 스위치 첫 층이 화요일 아침 8시 브라질리아 시간에 만료(엘레나가 "미끼" 패키지 준비만 지시, 공개는 엘레나 명령 시), 자카리아스의 제안은 수요일 만료. 음발라가 같은 건물에 있으며 장부가 타지 않았음을 알고 "넘기지 말라"는 메시지를 노래로 보냄. 장부 원본은 교회 성구실의 콘세이상에게 보관 중.

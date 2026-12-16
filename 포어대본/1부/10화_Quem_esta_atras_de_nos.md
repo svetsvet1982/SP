@@ -145,8 +145,8 @@
 039. KAIO: Então a senhora já é uma profissional de casa segura sem saber. Última regra, dona Cida: o sinal da casa. Se o pano vermelho estiver pendurado no varal da frente, é porque tem alguém estranho aqui, e eu não entro.
      카이우: 그럼 부인은 모르는 새 이미 안전가옥 전문가시네요. 마지막 규칙이에요, 시다 부인, 집의 신호요. 앞쪽 빨랫줄에 빨간 천이 걸려 있으면 낯선 사람이 있다는 뜻이고 저는 들어오지 않아요.
 
-040. CIDA: Pano vermelho no varal, anotado. Eu vou usar o pano de prato que o meu sobrinho me deu, aquele com a bandeira do Tijuca, que ele comprou pensando que é do Flamengo. Ninguém nunca vai olhar duas vezes pro pano.
-     시다: 빨랫줄의 빨간 천, 적었어요. 조카가 준 행주를 쓸게요, 플라멩구 건 줄 알고 산 치주카 깃발 행주요. 아무도 그 천을 두 번 쳐다보지 않을 거예요.
+040. CIDA: Pano vermelho no varal, anotado. Eu vou usar o pano de prato que o meu sobrinho me deu, aquele com a bandeira do Tijuca, que ele comprou pensando que é do Guanabara FC. Ninguém nunca vai olhar duas vezes pro pano.
+     시다: 빨랫줄의 빨간 천, 적었어요. 조카가 준 행주를 쓸게요, 과나바라 FC 건 줄 알고 산 치주카 깃발 행주요. 아무도 그 천을 두 번 쳐다보지 않을 거예요.
 
 ### 장면 4 — 마나우스, 호텔 프런트와 택시 안, 오전 9시 40분 (옛 호텔을 미끼로 남기고 공항으로 간다)
 

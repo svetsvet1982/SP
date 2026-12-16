@@ -61,10 +61,10 @@
      카이우: 옥상 바비큐겠지. 내가 아줄랑 다 치주카 셔츠 입은 사진이 있으면, 비밀 유지 계약은 날아간다고 미리 말해 둔다.
 
 013. TADEU: Não tem camisa de time, calma. A Helena disse que torcer pro mesmo time é o tipo de coisa que dá pra provar e dá pra confundir, então ela mandou tirar. Você agora é flamenguista de ocasião, tá bom?
-     타데우: 팀 셔츠는 없으니 진정해. 엘레나 님이 같은 팀을 응원하는 건 증명도 되고 헷갈리게도 하는 거라서 뺐대. 이제 넌 그때그때 플라멩구 팬이야, 알겠지?
+     타데우: 팀 셔츠는 없으니 진정해. 엘레나 님이 같은 팀을 응원하는 건 증명도 되고 헷갈리게도 하는 거라서 뺐대. 이제 넌 그때그때 과나바라 FC 팬이야, 알겠지?
 
 014. KAIO: Flamenguista de ocasião é a coisa mais triste que alguém já me falou, mas tá bom. Eu aguento por uma boa causa. Me manda o dossiê completo por esse canal, que eu vou ler de cabo a rabo antes das nove.
-     카이우: 그때그때 플라멩구 팬이라니 지금까지 들은 말 중에 제일 슬프지만, 좋아. 좋은 일이니 견딜게. 이 채널로 자료 전체를 보내 줘, 9시 전에 처음부터 끝까지 읽을 테니까.
+     카이우: 그때그때 과나바라 FC 팬이라니 지금까지 들은 말 중에 제일 슬프지만, 좋아. 좋은 일이니 견딜게. 이 채널로 자료 전체를 보내 줘, 9시 전에 처음부터 끝까지 읽을 테니까.
 
 ### 장면 2 — 보고타, 호텔 로비 구석, 오전 8시 반 (어머니 네이지 부인이 매일 거는 전화)
 015. NEIDE: Meu filho, você comeu? Eu acordei hoje com o coração apertado, sonhei que você estava passando fome num lugar frio, de montanha. Será que é verdade que esse lugar onde você tá é frio?
@@ -162,8 +162,8 @@
 045. HELENA: Isso. Eu já pedi pra Tadeu inserir um registro de entrada em Rotterdã de dois anos atrás. Nada de coisa nova demais, uai. Passaporte novo com muito carimbo é tão suspeito quanto passaporte vazio.
      엘레나: 맞아. 이미 타데우한테 2년 전 로테르담 입국 기록을 넣으라고 했어. 너무 새로운 건 안 돼, 우아이. 도장이 많은 새 여권은 텅 빈 여권만큼 수상하니까.
 
-046. KAIO: O segundo ponto é a empresa. Se alguém procurar a Moreira & Pontes num cadastro, vai achar um endereço, um telefone e um site. Mas faltam clientes. Uma consultoria pequena sempre tem, no mínimo, um cliente que reclama no Google.
-     카이우: 둘째는 회사입니다. 누가 모레이라 & 폰치스를 등록부에서 찾으면 주소, 전화, 웹사이트는 나오지만 고객이 없어요. 작은 컨설팅 회사라면 구글에 불평하는 고객이 최소 한 명은 있죠.
+046. KAIO: O segundo ponto é a empresa. Se alguém procurar a Moreira & Pontes num cadastro, vai achar um endereço, um telefone e um site. Mas faltam clientes. Uma consultoria pequena sempre tem, no mínimo, um cliente que reclama no o buscador.
+     카이우: 둘째는 회사입니다. 누가 모레이라 & 폰치스를 등록부에서 찾으면 주소, 전화, 웹사이트는 나오지만 고객이 없어요. 작은 컨설팅 회사라면 검색 사이트에 불평하는 고객이 최소 한 명은 있죠.
 
 047. HELENA: Bem observado. Eu tenho um produtor de café de Minas, o seu Geraldo, que aceitou aparecer como cliente de verdade. Ele nem sabe o motivo, só sabe que é um favor pra um conhecido meu. Lá em Minas, favor é moeda mais forte que o dólar.
      엘레나: 잘 짚었어. 미나스의 커피 농부 제랄두 씨가 실제 고객으로 나와 주기로 했어. 이유는 모르고 내 지인을 위한 부탁이라고만 알아. 미나스에서는 부탁이 달러보다 센 화폐야.

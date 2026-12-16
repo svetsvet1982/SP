@@ -55,7 +55,7 @@
      타데우: 공식 버전은 "민간 경비 계약 선금"이에요. 근데 서류의 계약에는 고객도, 이행 장소도, 기한도 없어요. 아무것도 계약하지 않는 계약이죠, 팀장님.
 
 010. KAIO: Não é à toa que o Vampiro prefere pagar tudo por essa conta e não por outra. Um contrato que não diz nada é perfeito para esconder o que ele realmente compra: homens, armas e um barco.
-     카이우: 뱀파이어가 이 계좌로만 다 치르려는 게 괜한 일이 아니야. 아무 말도 안 하는 계약은 실제로 사는 걸 숨기기에 딱 좋지. 사람, 무기, 그리고 배 한 척.
+     카이우: 밤피루가 이 계좌로만 다 치르려는 게 괜한 일이 아니야. 아무 말도 안 하는 계약은 실제로 사는 걸 숨기기에 딱 좋지. 사람, 무기, 그리고 배 한 척.
 
 011. TADEU: Segundo ponto de controle: a empresa de câmbio no centro de Luanda. Foi lá que a Cabo Norte converteu uma parte do adiantamento em dólar vivo e em moeda local, para pagar fornecedor sem deixar rastro em banco.
      타데우: 두 번째 체크포인트는 루안다 시내의 환전소예요. 거기서 카보 노르치가 선금 일부를 현금 달러와 현지 통화로 바꿔서, 은행에 흔적을 남기지 않고 공급업자에게 지불했어요.
@@ -190,13 +190,13 @@
      엘레나: 그럼 그 계좌의 금융 비밀 해제를 판사에게 요청하죠, 아주 조심해서요. 안에 뭐가 있는지 알기 전에 지점장이 우리 호기심을 아는 건 원치 않아요.
 
 054. TADEU: Combinado. Eu levo o pedido como investigação de lavagem, sem citar o Vampiro, sem citar a Cabo Norte, só o rastro da Planalto Estratégia. Menos nomes, menos risco de vazamento, né?
-     타데우: 알겠어요. 세탁 수사 건으로 올릴게요. 뱀파이어도 카보 노르치도 언급 없이 플라날투 에스트라테지아의 흔적만요. 이름이 적을수록 유출 위험도 적잖아요, 그쵸?
+     타데우: 알겠어요. 세탁 수사 건으로 올릴게요. 밤피루도 카보 노르치도 언급 없이 플라날투 에스트라테지아의 흔적만요. 이름이 적을수록 유출 위험도 적잖아요, 그쵸?
 
 055. HELENA: Exatamente. E o Evaldo? Quero uma conversa com ele em breve, mas só quando eu souber quanto ele sabe. Por enquanto, a gente fica de olho, sem se aproximar.
      엘레나: 맞아요. 그리고 에발두는요? 곧 대화하고 싶지만 그가 얼마나 아는지 알 때만요. 당분간은 접근하지 않고 지켜보기만 해요.
 
 056. KAIO: Faz sentido. Se a gente chega nele cedo demais, o Vampiro percebe que o fio foi puxado e muda todo o desenho antes de a gente fechar o cerco. Prefiro ser paciente e acertar.
-     카이우: 맞는 말이에요. 우리가 너무 일찍 접근하면 뱀파이어가 실이 당겨졌다는 걸 알아채고 우리가 포위하기 전에 도면을 전부 바꿀 거예요. 인내심 있게 정확히 가는 게 좋아요.
+     카이우: 맞는 말이에요. 우리가 너무 일찍 접근하면 밤피루가 실이 당겨졌다는 걸 알아채고 우리가 포위하기 전에 도면을 전부 바꿀 거예요. 인내심 있게 정확히 가는 게 좋아요.
 
 057. HELENA: Bem dito. Eu só peço uma coisa a vocês dois. Se alguém me trouxer uma teoria bonita sem documento embaixo, eu vou perguntar "cadê o papel?". Prepararam o papel?
      엘레나: 좋은 말이에요. 두 사람에게 하나만 부탁할게요. 누가 서류 근거 없는 멋진 이론을 가져오면 저는 "서류 어딨어요?"라고 물을 거예요. 서류 준비했나요?
@@ -206,34 +206,34 @@
 
 ### 장면 5 — 브라질리아, ABIN 회의실, 저녁 (가로챈 음성 기록을 듣고 팀 구성 의도를 읽는다)
 059. HELENA: Antes de a gente encerrar o dia, quero ouvir a gravação que chegou da parte de Luanda. É uma conversa entre o Vampiro e o Gringo, que foi captada por canal autorizado e que o Tadeu já transcreveu.
-     엘레나: 오늘 마무리하기 전에, 루안다 쪽에서 온 녹음을 듣고 싶어요. 뱀파이어와 그링고의 대화이고 허가된 경로로 수집됐으며 타데우가 이미 녹취했어요.
+     엘레나: 오늘 마무리하기 전에, 루안다 쪽에서 온 녹음을 듣고 싶어요. 밤피루와 그링고의 대화이고 허가된 경로로 수집됐으며 타데우가 이미 녹취했어요.
 
 060. TADEU: Vou tocar o trecho principal. O som está meio abafado porque eles estavam num carro, com o motor ligado, mas dá para entender tudo. Atenção que o Gringo mistura espanhol e português.
      타데우: 핵심 구간을 틀게요. 차 안에서 시동을 걸고 얘기해서 소리가 좀 먹먹하지만 다 알아들을 수 있어요. 그링고가 스페인어와 포르투갈어를 섞어 쓴다는 점 유의하세요.
 
 061. VAMPIRO: Gringo, eu preciso que você me diga a verdade, sem enrolar. Quando a gente fechar esse trabalho, quanto da grana vai estar na mão de cada um? Porque eu não quero pôr homem meu em campo sem saber o que ele vai levar.
-     뱀파이어: 그링고, 돌려 말하지 말고 사실대로 말해 줘. 이 일이 끝나면 각자 손에 얼마가 쥐어지는 거야? 얼마를 받을지 모르면 내 사람을 현장에 내보내고 싶지 않아.
+     밤피루: 그링고, 돌려 말하지 말고 사실대로 말해 줘. 이 일이 끝나면 각자 손에 얼마가 쥐어지는 거야? 얼마를 받을지 모르면 내 사람을 현장에 내보내고 싶지 않아.
 
 062. GRINGO: [em portuñol] Mirá, Valdemar, yo te digo la verdad. El primer pago ya está en la cuenta, la mitad llega cuando el barco salga, y el resto cuando el trabajo esté hecho. Eu confio no Kiala, mas não confio no cliente, che.
      그링고: [포르투뇰] 이봐, 발데마르, 사실대로 말하지. 첫 지급은 이미 계좌에 있고, 절반은 배가 출항할 때, 나머지는 일이 끝났을 때 들어와. 난 키알라는 믿지만 고객은 못 믿어, 이 친구야.
 
 063. VAMPIRO: Eu também não confio no cliente. Só que eu aprendi uma coisa em trinta anos de farda: cliente que paga adiantado é cliente que quer algo urgente. E urgência é o que faz o homem cometer erro.
-     뱀파이어: 나도 고객은 못 믿어. 하지만 30년 군복 입으며 배운 게 있어. 선금을 주는 고객은 급한 게 있는 고객이야. 그리고 급하면 사람은 실수를 하지.
+     밤피루: 나도 고객은 못 믿어. 하지만 30년 군복 입으며 배운 게 있어. 선금을 주는 고객은 급한 게 있는 고객이야. 그리고 급하면 사람은 실수를 하지.
 
 064. GRINGO: [em portuñol] Por eso quiero que la Irene revise el plan sanitario otra vez. Si alguien se herir, no podemos depender de hospital local. Ela é médica, sabe o que faz, pero está muito calada ultimamente.
      그링고: [포르투뇰] 그래서 이레니가 위생·의료 계획을 한 번 더 검토했으면 해. 누가 다치면 현지 병원에 의존할 수 없어. 그녀는 의사라 뭘 하는지 알지만 요즘 너무 조용해.
 
 065. VAMPIRO: A Irene é assim mesmo. Fala pouco, e quando fala, é para dizer o que ninguém quer ouvir. Eu a trouxe justamente por isso. Médico bom não é aquele que concorda comigo, é o que me diz que o plano está errado.
-     뱀파이어: 이레니는 원래 그래. 말이 적고, 말하면 아무도 듣기 싫은 걸 말하지. 그래서 데려온 거야. 좋은 의사는 나에게 동의하는 사람이 아니라 계획이 틀렸다고 말해 주는 사람이거든.
+     밤피루: 이레니는 원래 그래. 말이 적고, 말하면 아무도 듣기 싫은 걸 말하지. 그래서 데려온 거야. 좋은 의사는 나에게 동의하는 사람이 아니라 계획이 틀렸다고 말해 주는 사람이거든.
 
 066. GRINGO: [em portuñol] Bueno, bueno. Hay otra cosa, Vampiro. El hombre que financia, el que está detrás del Kiala, quiere una reunión pessoal antes de la partida. Dice que quiere mirarte a los ojos.
-     그링고: [포르투뇰] 좋아, 좋아. 하나 더 있어, 뱀파이어. 키알라 뒤에서 자금을 대는 사람이 출발 전에 개인 면담을 원해. 네 눈을 보고 싶다는군.
+     그링고: [포르투뇰] 좋아, 좋아. 하나 더 있어, 밤피루. 키알라 뒤에서 자금을 대는 사람이 출발 전에 개인 면담을 원해. 네 눈을 보고 싶다는군.
 
 067. VAMPIRO: Eu não vou mostrar o rosto para quem não mostra o dele. Diz ao Kiala que a reunião acontece onde eu escolher, na hora que eu escolher, e sem celular na sala. Quem quer contratar um serviço como o meu precisa aceitar as minhas regras.
-     뱀파이어: 자기 얼굴을 안 보이는 사람에게 내 얼굴을 보여 주진 않아. 키알라에게 말해, 면담은 내가 고른 곳에서 내가 고른 시간에, 방에 휴대폰은 없이 한다고. 나 같은 서비스를 쓰려는 사람은 내 규칙을 받아들여야 해.
+     밤피루: 자기 얼굴을 안 보이는 사람에게 내 얼굴을 보여 주진 않아. 키알라에게 말해, 면담은 내가 고른 곳에서 내가 고른 시간에, 방에 휴대폰은 없이 한다고. 나 같은 서비스를 쓰려는 사람은 내 규칙을 받아들여야 해.
 
 068. TADEU: É aqui que a gravação fica interessante. Reparem no tom do Vampiro. Ele está tentando passar segurança, mas a respiração acelerou um pouco, dá para ouvir. Ele tem medo de quem está pagando.
-     타데우: 여기서부터 녹음이 흥미로워져요. 뱀파이어의 어조를 보세요. 안정감을 주려 하지만 숨이 조금 빨라졌어요, 들려요. 돈을 대는 사람을 두려워하는 거예요.
+     타데우: 여기서부터 녹음이 흥미로워져요. 밤피루의 어조를 보세요. 안정감을 주려 하지만 숨이 조금 빨라졌어요, 들려요. 돈을 대는 사람을 두려워하는 거예요.
 
 069. HELENA: Esse medo é uma informação preciosa, Tadeu. Um chefe de mercenários que teme o financiador é um chefe que obedece, e quem obedece deixa documentos, recibos e e-mails. Isso vai nos ajudar a fechar a conta.
      엘레나: 그 두려움은 귀중한 정보예요, 타데우. 자금주를 두려워하는 용병 대장은 복종하는 대장이고, 복종하는 사람은 서류와 영수증과 이메일을 남겨요. 그게 우리가 셈을 맞추는 데 도움이 될 거예요.
@@ -264,10 +264,10 @@
      타데우: 이해해, 친구. 하지만 마음이 약해지는 건 조심해. 목표나 정보원에게 정이 들면 머리가 아니라 위장으로 결정하기 시작하거든. 우리를 살아 있게 하는 건 머리야.
 
 078. KAIO: Eu sei, Tadeu, eu sei. Só que eu sou filho de uma mulher que reza por todo mundo na vizinhança, até pelo Vampiro, se ela soubesse quem ele é. Isso deve ter deixado algum resíduo.
-     카이우: 알아, 타데우, 알아. 하지만 나는 동네 사람 전부를 위해 기도하는 여자의 아들이야. 뱀파이어가 누군지 안다면 그를 위해서도 기도했을 거야. 그게 뭔가 앙금을 남겼겠지.
+     카이우: 알아, 타데우, 알아. 하지만 나는 동네 사람 전부를 위해 기도하는 여자의 아들이야. 밤피루가 누군지 안다면 그를 위해서도 기도했을 거야. 그게 뭔가 앙금을 남겼겠지.
 
 079. TADEU: Hahaha, a Dona Neide ia rezar um terço pelo Vampiro e ainda mandar uma moqueca. Mas fala sério: o que mais te preocupa nessa fase do trabalho, a parte técnica ou a parte humana?
-     타데우: 하하하, 네이지 부인은 뱀파이어를 위해 묵주기도를 하고 모케카까지 보내셨겠다. 진지하게, 이 단계에서 제일 걱정되는 건 기술적인 부분이야, 인간적인 부분이야?
+     타데우: 하하하, 네이지 부인은 밤피루를 위해 묵주기도를 하고 모케카까지 보내셨겠다. 진지하게, 이 단계에서 제일 걱정되는 건 기술적인 부분이야, 인간적인 부분이야?
 
 080. KAIO: A humana, sem dúvida. A parte técnica é ponto de controle, planilha, câmera. Mas eu estou vendo um grupo de gente que tem vida, família, medo. A Irene, por exemplo, não tem cara de quem dorme tranquila.
      카이우: 인간적인 부분이야, 두말할 것 없이. 기술적인 건 체크포인트, 엑셀, 카메라지. 하지만 나는 삶과 가족과 두려움이 있는 사람들을 보고 있어. 예를 들어 이레니는 편히 자는 사람 얼굴이 아니야.
@@ -276,7 +276,7 @@
      타데우: 그건 조심해서 활용할 수 있어. 팀장님은 소리 내어 말하기 싫어하지만, 위험한 팀에는 항상 의심하는 사람이 있어. 그리고 의심하는 사람이 적절한 순간에 판을 뒤집을 수 있어.
 
 082. KAIO: Eu sei, mas é um jogo perigoso. Se a Irene perceber que a gente a está estudando, ela pode contar para o Vampiro, e aí o prejuízo é nosso. Eu preciso de mais informação antes de pensar em qualquer abordagem.
-     카이우: 알아, 하지만 위험한 게임이야. 이레니가 우리가 자기를 조사하는 걸 알아채면 뱀파이어에게 말할 수 있고, 그러면 손해는 우리 몫이야. 어떤 접근이든 생각하기 전에 정보가 더 필요해.
+     카이우: 알아, 하지만 위험한 게임이야. 이레니가 우리가 자기를 조사하는 걸 알아채면 밤피루에게 말할 수 있고, 그러면 손해는 우리 몫이야. 어떤 접근이든 생각하기 전에 정보가 더 필요해.
 
 083. TADEU: Concordo. Por isso eu estou montando uma pasta só dela: formação, onde serviu, quem a conhece, motivo de ter saído do hospital militar. Quando você precisar, a pasta já vai estar pronta.
      타데우: 동의해. 그래서 그녀만의 폴더를 만들고 있어. 학력, 복무지, 아는 사람들, 군 병원을 떠난 이유. 필요할 때 폴더는 이미 준비돼 있을 거야.
@@ -316,10 +316,10 @@
      카이우: 기록해 두고 싶은 게 하나 있어요. 오늘 타데우가 세 점을 말했죠. 루안다 은행, 환전소, 브라질리아 관리비. 하지만 제일 중요하다고 생각하는 점이 하나 빠졌어요, 돈의 최종 도착지요.
 
 095. HELENA: O destino final é onde a conta fecha de verdade. Você não pensa que o dinheiro termina na mão do Vampiro? Ele é só o executor, o dinheiro continua depois que o trabalho acaba.
-     엘레나: 최종 도착지가 셈이 진짜로 맞춰지는 곳이죠. 돈이 뱀파이어 손에서 끝난다고 생각하지 않는군요? 그는 집행자일 뿐이고, 돈은 일이 끝난 뒤에도 이어져요.
+     엘레나: 최종 도착지가 셈이 진짜로 맞춰지는 곳이죠. 돈이 밤피루 손에서 끝난다고 생각하지 않는군요? 그는 집행자일 뿐이고, 돈은 일이 끝난 뒤에도 이어져요.
 
 096. KAIO: Exatamente. O Vampiro paga homens, compra barco, aluga avião. O dinheiro que sobra, o lucro de quem encomendou, tem que ir para algum lugar. É ali que a gente vai descobrir quem ganha com a bagunça num país distante.
-     카이우: 정확해요. 뱀파이어는 사람에게 지불하고, 배를 사고, 비행기를 빌려요. 남는 돈, 주문한 쪽의 이익은 어딘가로 가야 해요. 거기서 먼 나라의 혼란으로 누가 이득을 보는지 알게 될 거예요.
+     카이우: 정확해요. 밤피루는 사람에게 지불하고, 배를 사고, 비행기를 빌려요. 남는 돈, 주문한 쪽의 이익은 어딘가로 가야 해요. 거기서 먼 나라의 혼란으로 누가 이득을 보는지 알게 될 거예요.
 
 097. HELENA: Não vamos pular etapa. A gente ainda está no meio do mapa. Mas eu quero registrar o seguinte, para o caso de alguém me perguntar no futuro: foi o Kaio quem insistiu em olhar para o fim do caminho.
      엘레나: 단계를 건너뛰지 마요. 우리는 아직 지도의 한가운데에 있어요. 하지만 나중에 누가 묻는 경우를 대비해 기록해 두죠. 길의 끝을 보자고 고집한 건 카이우였다고요.
@@ -362,7 +362,7 @@
      엘레나: 알바루 소브라우 네베스. 처음 듣는 이름이에요. 하지만 가죽 가방과 호텔 명찰을 단 역외 변호사가 루안다에 관광하러 오진 않죠. 구조를 돌아가게 만들러 온 거예요.
 
 110. KAIO: Exatamente. Ele pegou o envelope do Kiala, que provavelmente tinha as credenciais da conta e os poderes de assinatura. Dali ele vai montar a ponte entre o dinheiro do cliente e a conta que o Vampiro usa.
-     카이우: 맞아요. 키알라의 봉투를 받았는데, 아마 계좌 인증 정보와 서명 권한이 들어 있었을 거예요. 거기서 고객의 돈과 뱀파이어가 쓰는 계좌 사이의 다리를 놓겠죠.
+     카이우: 맞아요. 키알라의 봉투를 받았는데, 아마 계좌 인증 정보와 서명 권한이 들어 있었을 거예요. 거기서 고객의 돈과 밤피루가 쓰는 계좌 사이의 다리를 놓겠죠.
 
 111. TADEU: E o terceiro resultado, chefa, é o que eu queria que a senhora ouvisse sentada. O juiz liberou o sigilo da Planalto Estratégia. A conta que paga o condomínio recebe, todo mês, um depósito pequeno e regular, do mesmo remetente.
      타데우: 그리고 세 번째 결과는 앉아서 들으셨으면 하는 거예요, 팀장님. 판사가 플라날투 에스트라테지아의 비밀을 풀어 줬어요. 관리비를 내는 계좌에 매달 같은 송금인에게서 작고 규칙적인 입금이 있어요.
@@ -380,7 +380,7 @@
      타데우: 이미 요청했어요. 하지만 소름 돋는 세부가 하나 있어요. 재단 설립일이 루안다에서 카보 노르치가 등록되기 3주 전이에요. 우연이 아니라 일정표예요.
 
 116. KAIO: Então estamos olhando para a mesma mão que desenhou as duas pontas do fio. Uma ponta em Brasília, outra em Luanda. E o meio, o Vampiro, a Irene, o Gringo, é só a ponte.
-     카이우: 그러니까 실의 양 끝을 그린 건 같은 손이라는 거네요. 한쪽 끝은 브라질리아, 다른 쪽은 루안다. 그리고 가운데, 뱀파이어, 이레니, 그링고는 다리일 뿐이고요.
+     카이우: 그러니까 실의 양 끝을 그린 건 같은 손이라는 거네요. 한쪽 끝은 브라질리아, 다른 쪽은 루안다. 그리고 가운데, 밤피루, 이레니, 그링고는 다리일 뿐이고요.
 
 117. HELENA: Frase boa, Kaio, mas guarda para o relatório final. Agora vamos trabalhar. Tadeu, abre o livro de registro da fundação e quero a lista de doadores. Fundação com dinheiro de doador tem nome de doador.
      엘레나: 좋은 말이에요, 카이우, 하지만 최종 보고서용으로 아껴 둬요. 이제 일합시다. 타데우, 재단 등록부를 열고 기부자 명단을 원해요. 기부금을 받는 재단에는 기부자 이름이 있어요.
@@ -404,7 +404,7 @@
      엘레나: 업데이트가 늦어진다고 해요. 일상적인 검증을 마무리하는 중이라고요. 아무것도 지어내지 말고 서류를 대조하는 중이라고만 하세요. 할 말이 생기면 내가 직접 나중에 전화할게요.
 
 124. KAIO: Chefa, só mais um ponto antes de a senhora entrar na sala. O Vampiro quer a reunião pessoal com o financiador antes da partida. Se a gente descobrir onde e quando, a gente consegue chegar ao rosto do homem que paga.
-     카이우: 팀장님, 방에 들어가기 전에 한 가지만요. 뱀파이어는 출발 전에 자금주와 개인 면담을 원해요. 어디서 언제인지 알아내면 돈을 대는 사람의 얼굴에 닿을 수 있어요.
+     카이우: 팀장님, 방에 들어가기 전에 한 가지만요. 밤피루는 출발 전에 자금주와 개인 면담을 원해요. 어디서 언제인지 알아내면 돈을 대는 사람의 얼굴에 닿을 수 있어요.
 
 125. HELENA: Eu estava pensando exatamente nisso. E é aí que você entra, e o plano que o Tadeu está desenhando para o seu próximo passo. Mas isso eu só te conto no fim do dia, depois de ver o que o nome da lista me diz.
      엘레나: 정확히 그걸 생각하고 있었어요. 그리고 거기서 당신 차례가 오고, 타데우가 당신의 다음 단계로 그리고 있는 계획이 있어요. 하지만 명단의 이름이 뭘 말해 주는지 본 뒤 하루 끝에야 말해 줄게요.

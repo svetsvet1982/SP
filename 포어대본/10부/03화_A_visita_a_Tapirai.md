@@ -368,7 +368,7 @@
 111. KAIO: Faz sentido, e é uma lição que eu devia ter aprendido na primeira semana de ABIN: o melhor arquivo, às vezes, é o que não existe. Mas, antes de queimar, eu vou copiar o essencial em código, no meu caderno de cobertura, que parece uma lista de medidas de filtro.
      카이우: 맞는 말이고 ABIN에서 첫 주에 배웠어야 할 교훈이에요. 때론 최고의 문서는 존재하지 않는 문서죠. 하지만 태우기 전에 핵심을 암호로 위장 공책에 옮길게요, 필터 치수 목록처럼 보이게요.
 
-### 장면 9 — 보아 에스페란사 부두, 금요일 20시 (엘레나의 전화와 아니발의 메시지)
+### 장면 9 — 보아 에스페란사 부두, 금요일 20시 (엘레나의 전화와 아니바우의 메시지)
 112. HELENA: Sou eu, Kaio. Fale primeiro o código, depois o relatório. Eu estou ansiosa, e a ansiedade não ajuda ninguém a pensar.
      엘레나: 접니다, 카이우. 먼저 암호를 말하고 그다음에 보고해요. 저는 초조한데 초조함은 아무에게도 생각하는 데 도움이 안 돼요.
 

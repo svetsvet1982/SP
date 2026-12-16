@@ -324,7 +324,7 @@
      카이우: 아이고, 그건 좋네요. 웃음이 위기보다 오래가길 바랄 뿐이에요. 팀장님, 어려운 부탁을 해야겠어요. 여기서 며칠 더 머물고, 파라과이 쪽에 믿을 만한 사람 한 명이 필요합니다.
 
 098. HELENA: O Don Aníbal Ortiz, é isso? O Tadeu já me adiantou. Ele é útil, mas é um sujeito escorregadio, mistura portunhol com negócio, e eu não ponho a mão no fogo por ele.
-     엘레나: 아니발 오르티스 씨, 맞죠? 타데우가 미리 말해 줬어요. 쓸모는 있지만 미끈거리는 사람이고, 포르투뇰에 사업을 섞는 인물이라, 나는 그를 보증 못 해요.
+     엘레나: 아니바우 오르티스 씨, 맞죠? 타데우가 미리 말해 줬어요. 쓸모는 있지만 미끈거리는 사람이고, 포르투뇰에 사업을 섞는 인물이라, 나는 그를 보증 못 해요.
 
 099. KAIO: Nem eu, chefe, mas eu ponho a mão no fogo pela informação que ele pode ter, desde que a gente confira cada pedaço antes de usar. Eu vou tratar do jeito certo.
      카이우: 저도 못 해요, 팀장님. 하지만 그가 가진 정보는 보증합니다, 쓰기 전에 조각마다 확인한다는 조건으로요. 제대로 다루겠습니다.
@@ -378,9 +378,9 @@
 115. KAIO: Eu guardo como se fosse a minha própria carteira. E prometo, de coração, que vou usar com cuidado.
      카이우: 제 지갑처럼 보관하겠습니다. 그리고 진심으로 약속드리는데, 신중하게 사용하겠습니다.
 
-### 장면 9 — 타피라이 선착장, 아침 (아니발의 메시지가 도착하고 비라가 동행을 선언한다)
+### 장면 9 — 타피라이 선착장, 아침 (아니바우의 메시지가 도착하고 비라가 동행을 선언한다)
 116. TADEU: Kaio, acorda, que tem notícia. O Don Aníbal Ortiz mandou um recado pelo canal que a gente combinou, e está bem nervoso. Eu vou ler do jeito que veio, com o portunhol dele e tudo.
-     타데우: 카이우, 일어나, 소식이 있어. 아니발 오르티스가 우리가 정한 채널로 메시지를 보냈는데 아주 초조해 보여. 그 사람 포르투뇰 그대로 읽어 줄게.
+     타데우: 카이우, 일어나, 소식이 있어. 아니바우 오르티스가 우리가 정한 채널로 메시지를 보냈는데 아주 초조해 보여. 그 사람 포르투뇰 그대로 읽어 줄게.
 
 117. KAIO: Lê aí, e vai devagar. Se ele estiver nervoso, é porque tem alguma coisa pesada na mão.
      카이우: 읽어 줘, 천천히. 그 사람이 초조하다면 손에 뭔가 무거운 걸 쥐고 있어서야.
@@ -444,4 +444,4 @@
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 사진 메타데이터(1시 40분)와 그림자 방향이 공식 발표(새벽 2시)와 불일치. 이라세마가 들은 시각(1시)과 모터 충돌 소리(강을 모르는 외부인). 마을의 공책·녹음테이프·손그림 지도(공동체 기록)와 우쿠룸 붉은 선의 원래 의미. 폭음 날 밤 마을 배가 아닌 배의 통행 기록이 적힌 공책 한 장을 카이우가 받음. 타바팅가 뱃사공과 모자 쓴 남자·노란 조끼 여자의 감시.
-- 다음 화로 이어지는 끈: 아니발 오르티스의 메시지(운송비 지불자 명단), 이틀 뒤 시우다드 델 에스테, 중개인 조건, 비라 동행 결정.
+- 다음 화로 이어지는 끈: 아니바우 오르티스의 메시지(운송비 지불자 명단), 이틀 뒤 시우다드 델 에스테, 중개인 조건, 비라 동행 결정.

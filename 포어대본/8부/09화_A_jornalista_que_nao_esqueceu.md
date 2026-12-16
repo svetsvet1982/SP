@@ -223,8 +223,8 @@
 064. KAIO: Rainha eu dispenso, que já tenho uma em Brasília, que corrige meu português e fala dos romanos como se fossem vizinhos. Como foi a semana, amor? Os alunos te deram trabalho?
      카이우: 여왕은 사양할게, 브라질리아에 이미 한 명 있으니까. 내 포르투갈어를 고쳐 주고 로마인을 이웃처럼 말하는 사람. 한 주는 어땠어, 자기야? 학생들이 힘들게 했어?
 
-065. LUÍZA: Hoje um aluno me perguntou se Napoleão tinha celular. Eu respondi que não, mas que tinha secretário, e que o secretário era basicamente o WhatsApp da época. A turma riu, e o menino ficou orgulhoso.
-     루이자: 오늘 한 학생이 나폴레옹이 휴대폰이 있었냐고 물었어. 없지만 비서가 있었고 그 비서가 사실상 그 시대의 왓츠앱이었다고 답했지. 반 전체가 웃었고 그 애는 자랑스러워했어.
+065. LUÍZA: Hoje um aluno me perguntou se Napoleão tinha celular. Eu respondi que não, mas que tinha secretário, e que o secretário era basicamente o Zapzap da época. A turma riu, e o menino ficou orgulhoso.
+     루이자: 오늘 한 학생이 나폴레옹이 휴대폰이 있었냐고 물었어. 없지만 비서가 있었고 그 비서가 사실상 그 시대의 잡잡이었다고 답했지. 반 전체가 웃었고 그 애는 자랑스러워했어.
 
 066. KAIO: Ótima resposta. Agora, uma coisa séria: eu vou ficar mais uns dias fora, e vou ligar de números diferentes. Se você receber uma ligação de um número estranho, não se assusta. Pode ser eu.
      카이우: 훌륭한 대답이네. 이제 진지한 얘기야. 나는 며칠 더 밖에 있을 거고 다른 번호로 전화할 거야. 낯선 번호로 전화가 오면 놀라지 마. 나일 수 있어.

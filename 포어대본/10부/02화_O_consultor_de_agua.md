@@ -183,8 +183,8 @@
 051. KAIO: Eu sou do Rio, Seu Odair, e o meu time é o Tijuca Atlético, o Azulão da Tijuca. A gente não ganha título faz muito tempo, mas ganha em fé, em paciência e em sofrimento.
      카이우: 저는 리우 사람이고 제 팀은 치주카 아틀레치쿠, 치주카의 아주랑입니다. 우승한 지 오래됐지만 신앙, 인내, 고통에서는 우리가 이겨요.
 
-052. ODAIR: Tijuca? Nunca ouvi falar, cabra, deve ser time de bairro. Aqui o povo só conhece Flamengo, Corinthians e o time daqui, e todo mundo grita como se tivesse apostado a casa.
-     오다이르: 치주카? 들어 본 적 없네, 이 친구야, 동네 팀인가 보군. 여기 사람들은 플라멩구, 코린치앙스랑 우리 지역 팀만 알고, 다들 집이라도 걸고 내기한 것처럼 소리를 지르지.
+052. ODAIR: Tijuca? Nunca ouvi falar, cabra, deve ser time de bairro. Aqui o povo só conhece Guanabara FC, Bandeirantes e o time daqui, e todo mundo grita como se tivesse apostado a casa.
+     오다이르: 치주카? 들어 본 적 없네, 이 친구야, 동네 팀인가 보군. 여기 사람들은 과나바라 FC, 반데이란치스랑 우리 지역 팀만 알고, 다들 집이라도 걸고 내기한 것처럼 소리를 지르지.
 
 053. KAIO: Seu Odair, o senhor tá me ofendendo, tá ligado? Time de bairro é a base de tudo, é de onde saem os craques, depois aí vão jogar para outro clube e ganhar muito mais.
      카이우: 선장님, 저를 모욕하시는 거예요, 아시죠? 동네 팀이 모든 것의 기반이에요, 스타 선수들이 거기서 나오고 나중에 다른 클럽에서 훨씬 더 많이 벌어요.

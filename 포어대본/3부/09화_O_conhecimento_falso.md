@@ -255,16 +255,16 @@
      카시우: 알겠습니다, 선장님. 통관 대행인 실수는 생기죠. 두 번호를 카드에 적고 다음번에 정정본을 가져오시라고 하겠습니다. 괜찮으시죠?
 
 074. ROQUE: Pode, pode, e já que o senhor está com a caneta na mão, me diga: o Anselmo passou por aqui essa semana? Ele disse que ia conferir uma assinatura.
-     호키: 네, 네. 펜을 쥐고 계신 김에 말해 주세요. 안세우무가 이번 주에 여기 들렀나요? 서명을 확인하러 온다고 했거든요.
+     호키: 네, 네. 펜을 쥐고 계신 김에 말해 주세요. 안셀무가 이번 주에 여기 들렀나요? 서명을 확인하러 온다고 했거든요.
 
 075. CÁSSIO: Anselmo Pires? Não, comandante, não passou, mas se ele vier eu aviso que o senhor perguntou, e quem sabe ele traz a assinatura que o senhor procura.
-     카시우: 안세우무 피리스요? 아뇨, 선장님, 안 왔어요. 오면 선장님이 찾으셨다고 전하겠습니다. 어쩌면 찾으시는 서명을 가져올지도요.
+     카시우: 안셀무 피리스요? 아뇨, 선장님, 안 왔어요. 오면 선장님이 찾으셨다고 전하겠습니다. 어쩌면 찾으시는 서명을 가져올지도요.
 
 076. ROQUE: Muito obrigado, seu Cássio, o senhor é um profissional exemplar, e se o limite subir, a minha empresa vai querer recomendar o senhor pra gerência regional.
      호키: 감사합니다, 카시우 씨. 모범적인 직원이세요. 한도가 오르면 저희 회사가 지역 본부에 당신을 추천하고 싶을 거예요.
 
 077. VERA: Ele acaba de dizer que o Anselmo vai conferir uma assinatura, Kaio, e eu quero muito saber de quem é essa assinatura e em qual folha ela vai aparecer.
-     베라: 그가 방금 안세우무가 서명을 확인하러 간다고 했어요, 카이우. 그 서명이 누구 건지, 어느 장에 나타날지 정말 알고 싶네요.
+     베라: 그가 방금 안셀무가 서명을 확인하러 간다고 했어요, 카이우. 그 서명이 누구 건지, 어느 장에 나타날지 정말 알고 싶네요.
 
 ### 장면 6 — 상루이스 카페 구석, 목요일 정오 (카시우와 짧게 만나 서류 사진을 받고 위조의 흐름을 정리한다)
 
@@ -281,7 +281,7 @@
      베라: 정상이에요, 카시우. 몸은 놀람의 대가를 중간이 아니라 나중에 요구해요. 그래서 은행에 돌아가기 전에 설탕물을 마시고 깊게 숨 쉬었으면 해요.
 
 082. CÁSSIO: Eu bebo. Mas queria saber uma coisa: o comandante falou da assinatura que o Anselmo ia conferir, e eu fiquei com a pulga atrás da orelha, será que a gente está perto?
-     카시우: 마실게요. 하지만 하나 알고 싶어요. 선장이 안세우무가 확인할 서명 얘기를 했고 마음에 걸려요. 우리가 가까워진 걸까요?
+     카시우: 마실게요. 하지만 하나 알고 싶어요. 선장이 안셀무가 확인할 서명 얘기를 했고 마음에 걸려요. 우리가 가까워진 걸까요?
 
 083. KAIO: Perto de quê, exatamente, a gente ainda não sabe, mas a assinatura de que ele falou deve estar numa fatura ou num contrato que ainda não apareceu no nosso material.
      카이우: 정확히 무엇에 가까운지는 아직 몰라요. 하지만 그가 말한 서명은 우리 자료에 아직 안 나온 송장이나 계약서에 있을 거예요.
@@ -311,51 +311,51 @@
      베라: 고객 정보를 확인 중이고, 그건 사실이며, 휴대폰은 IMO 번호를 적는 데 쓴다고 하세요. 그것도 사실이에요. 거짓말은 아주 작게 유지해요.
 
 092. KAIO: Cássio, quando o comandante perguntou do Anselmo, dá pra ler nas entrelinhas que alguém ainda não assinou o que precisava assinar, e que essa pessoa é a mais importante.
-     카이우: 카시우, 선장이 안세우무를 묻는 건 행간으로 읽으면 누군가 서명해야 할 걸 아직 서명하지 않았고 그 사람이 가장 중요하다는 뜻이에요.
+     카이우: 카시우, 선장이 안셀무를 묻는 건 행간으로 읽으면 누군가 서명해야 할 걸 아직 서명하지 않았고 그 사람이 가장 중요하다는 뜻이에요.
 
 093. VERA: Exatamente, e foi você quem soube dar o pontapé inicial disso quando perguntou do IMO, e agora a gente tem que correr atrás da assinatura sem meter os pés pelas mãos, está bem?
      베라: 맞아요. IMO를 물어서 시작을 끊은 건 당신이고, 이제 우리는 서두르다 일을 망치지 않으면서 서명을 쫓아야 해요, 알겠죠?
 
-### 장면 7 — 상루이스 항구 근처 식당 테라스, 목요일 오후 (안세우무가 베라 앞에 나타나 은근한 압박을 가한다)
+### 장면 7 — 상루이스 항구 근처 식당 테라스, 목요일 오후 (안셀무가 베라 앞에 나타나 은근한 압박을 가한다)
 
 094. ANSELMO: Doutora Vera, que surpresa agradável, eu estava almoçando aqui sozinho e vi a senhora entrar, e não resisti à tentação de vir cumprimentá-la pessoalmente.
-     안세우무: 베라 박사님, 반가운 놀람이네요. 여기서 혼자 점심을 먹다가 들어오시는 걸 보고 직접 인사하고 싶은 유혹을 이기지 못했습니다.
+     안셀무: 베라 박사님, 반가운 놀람이네요. 여기서 혼자 점심을 먹다가 들어오시는 걸 보고 직접 인사하고 싶은 유혹을 이기지 못했습니다.
 
 095. VERA: Senhor Anselmo, que coincidência, o mundo é pequeno e a cidade ainda menor, e eu agradeço o cumprimento, mas estou esperando um colega e preciso me concentrar no cardápio.
-     베라: 안세우무 씨, 우연이네요. 세상은 작고 도시는 더 작죠. 인사는 감사하지만 동료를 기다리는 중이고 메뉴에 집중해야 해요.
+     베라: 안셀무 씨, 우연이네요. 세상은 작고 도시는 더 작죠. 인사는 감사하지만 동료를 기다리는 중이고 메뉴에 집중해야 해요.
 
 096. ANSELMO: Claro, claro, eu não quero atrapalhar, só queria dizer que os documentos que a senhora pediu já estão no meu escritório, e que a minha equipe separou até a fatura de março que faltava.
-     안세우무: 물론이죠, 방해하고 싶지 않아요. 요청하신 서류가 제 사무실에 있고 우리 팀이 빠졌던 3월 송장까지 골라 놨다는 말씀만 드리려고요.
+     안셀무: 물론이죠, 방해하고 싶지 않아요. 요청하신 서류가 제 사무실에 있고 우리 팀이 빠졌던 3월 송장까지 골라 놨다는 말씀만 드리려고요.
 
 097. VERA: Que ótimo, senhor Anselmo, eu agradeço a diligência, e peço que mande tudo por e-mail pro endereço oficial da revisão, com cópia pro conselho do terminal.
-     베라: 좋네요, 안세우무 씨. 신속함에 감사하고, 모든 걸 검토 공식 주소로 이메일로 보내 주세요. 터미널 이사회에 사본을 포함해서요.
+     베라: 좋네요, 안셀무 씨. 신속함에 감사하고, 모든 걸 검토 공식 주소로 이메일로 보내 주세요. 터미널 이사회에 사본을 포함해서요.
 
 098. ANSELMO: Com cópia pro conselho, a senhora é muito formal, doutora, e eu respeito a formalidade, mas na minha cidade a gente resolve melhor as coisas sentado, em torno de uma mesa e de um peixe frito.
-     안세우무: 이사회 사본까지라니 정말 격식을 차리시네요, 박사님. 격식은 존중하지만 제 도시에서는 식탁과 튀긴 생선 앞에 앉아서 일을 더 잘 해결해요.
+     안셀무: 이사회 사본까지라니 정말 격식을 차리시네요, 박사님. 격식은 존중하지만 제 도시에서는 식탁과 튀긴 생선 앞에 앉아서 일을 더 잘 해결해요.
 
 099. VERA: Eu entendo a cultura local e valorizo, mas na minha profissão, o que se resolve numa mesa de peixe frito depois vira o que se explica numa sala de audiência.
      베라: 지역 문화를 이해하고 존중해요. 하지만 제 직업에서는 생선 튀김 식탁에서 해결한 일이 나중엔 심리 법정에서 설명해야 하는 일이 돼요.
 
 100. ANSELMO: A senhora é uma mulher inteligente, e eu gosto de mulheres inteligentes, mas eu soube de uma coisa curiosa: a senhora e o seu assistente visitaram a madeireira em Manaus esta semana.
-     안세우무: 영리하신 분이네요. 전 영리한 여성을 좋아합니다. 그런데 흥미로운 소문을 들었어요. 박사님과 보조원이 이번 주 마나우스 목재 회사를 방문했다고요.
+     안셀무: 영리하신 분이네요. 전 영리한 여성을 좋아합니다. 그런데 흥미로운 소문을 들었어요. 박사님과 보조원이 이번 주 마나우스 목재 회사를 방문했다고요.
 
 101. VERA: Eu não sei do que o senhor está falando, senhor Anselmo, mas se há alguma pergunta formal sobre os deslocamentos da minha equipe, pode enviá-la por escrito ao conselho.
-     베라: 무슨 말씀인지 모르겠어요, 안세우무 씨. 하지만 제 팀의 이동에 대한 공식 질문이 있으시면 서면으로 이사회에 보내세요.
+     베라: 무슨 말씀인지 모르겠어요, 안셀무 씨. 하지만 제 팀의 이동에 대한 공식 질문이 있으시면 서면으로 이사회에 보내세요.
 
 102. ANSELMO: Eu só quero ajudar, doutora, e é por isso que dou um conselho de amigo: tem investigação que a gente começa, mas não termina, porque o rio é mais forte que o remador.
-     안세우무: 돕고 싶을 뿐입니다, 박사님. 그래서 친구로서 조언드려요. 시작은 하지만 끝낼 수 없는 조사도 있어요. 강이 노 젓는 사람보다 세니까요.
+     안셀무: 돕고 싶을 뿐입니다, 박사님. 그래서 친구로서 조언드려요. 시작은 하지만 끝낼 수 없는 조사도 있어요. 강이 노 젓는 사람보다 세니까요.
 
 103. VERA: Eu fui criada em São Luís, senhor Anselmo, e aprendi com a minha avó que o rio é forte, sim, mas a maré sempre volta, e quem entende de maré chega ao porto.
-     베라: 저는 상루이스에서 자랐어요, 안세우무 씨. 할머니께 강이 센 건 맞지만 밀물은 언제나 돌아오고 밀물을 아는 사람이 항구에 닿는다고 배웠어요.
+     베라: 저는 상루이스에서 자랐어요, 안셀무 씨. 할머니께 강이 센 건 맞지만 밀물은 언제나 돌아오고 밀물을 아는 사람이 항구에 닿는다고 배웠어요.
 
 104. ANSELMO: Bonito, muito bonito, a senhora devia escrever poesia em vez de relatório, e eu lhe desejo uma ótima tarde, e uma ótima viagem, quando a senhora decidir voltar pra casa.
-     안세우무: 아름답네요, 정말 아름다워요. 보고서 대신 시를 쓰셔야겠습니다. 좋은 오후 보내시고, 집으로 돌아가기로 하실 때 즐거운 여행이 되길 바랍니다.
+     안셀무: 아름답네요, 정말 아름다워요. 보고서 대신 시를 쓰셔야겠습니다. 좋은 오후 보내시고, 집으로 돌아가기로 하실 때 즐거운 여행이 되길 바랍니다.
 
 105. KAIO: Doutora, desculpa o atraso, o trânsito aqui está pior que o do Rio na sexta-feira, e... ah, seu Anselmo, que prazer, nós já estamos de saída.
-     카이우: 박사님, 늦어서 죄송해요. 여기 교통이 금요일 리우보다 심해요. 그리고... 아, 안세우무 씨, 반갑습니다. 저희는 막 나가려던 참이에요.
+     카이우: 박사님, 늦어서 죄송해요. 여기 교통이 금요일 리우보다 심해요. 그리고... 아, 안셀무 씨, 반갑습니다. 저희는 막 나가려던 참이에요.
 
 106. ANSELMO: Prazer é todo meu, seu Kaio, ou seria seu Caio, dependendo do dia da semana, não? Que tenham uma boa tarde, e que ninguém precise ficar de molho por causa de tanto sol.
-     안세우무: 천만에요, 카이우 씨. 아니면 요일에 따라 카이우 씨겠죠? 좋은 오후 보내시고, 햇볕이 강하다고 아무도 앓아눕지 않으시길 바랍니다.
+     안셀무: 천만에요, 카이우 씨. 아니면 요일에 따라 카이우 씨겠죠? 좋은 오후 보내시고, 햇볕이 강하다고 아무도 앓아눕지 않으시길 바랍니다.
 
 107. VERA: Respira, Kaio, o homem acabou de nos mostrar que sabe o seu nome verdadeiro e o seu nome de cobertura, e isso quer dizer que a nossa vantagem acabou.
      베라: 숨 쉬어요, 카이우. 그가 방금 당신의 진짜 이름과 커버 이름을 안다는 걸 보여 줬고, 이건 우리 우위가 끝났다는 뜻이에요.
@@ -363,7 +363,7 @@
 ### 장면 8 — 상루이스 포우자다 안뜰, 목요일 밤 (엘레나가 메리디아나 참가의 실체를 전하고 다음 이동을 지시한다)
 
 108. HELENA: Kaio, Vera, eu quero a atenção de vocês: o Anselmo sabe o seu nome de verdade, então a cobertura Caio Mendes está oficialmente encerrada, e o Tadeu já desativou o site da Serra Azul.
-     엘레나: 카이우, 베라, 집중해 주세요. 안세우무가 당신 본명을 아니까 카이우 멘지스 커버는 공식 종료예요. 타데우가 세하 아줄 사이트도 이미 내렸어요.
+     엘레나: 카이우, 베라, 집중해 주세요. 안셀무가 당신 본명을 아니까 카이우 멘지스 커버는 공식 종료예요. 타데우가 세하 아줄 사이트도 이미 내렸어요.
 
 109. KAIO: Ele sabia os dois nomes, dona Helena, e eu não quero acusar ninguém, mas alguém avisou, e a lista de pessoas que sabiam do Caio Mendes é muito curta.
      카이우: 두 이름을 다 알았어요, 엘레나 팀장님. 누구를 고발하려는 건 아니지만 누군가 알렸고, 카이우 멘지스를 알던 사람 명단은 아주 짧아요.
@@ -393,7 +393,7 @@
      엘레나: 제가 생각한 건 그거예요. 하지만 먼저, 베라 박사가 하루 더 상루이스에서 송장 보고서를 마무리하고 당신은 내일 밤에 이동해요.
 
 118. VERA: Eu concordo, e eu quero deixar claro que o Cássio precisa de um plano de proteção formal, porque se ele foi mencionado ao Anselmo de algum jeito, ele está em risco real.
-     베라: 동의해요. 그리고 카시우에게 공식 보호 계획이 필요하다는 걸 분명히 하고 싶어요. 어떤 식으로든 안세우무에게 언급됐다면 실제 위험에 처해 있으니까요.
+     베라: 동의해요. 그리고 카시우에게 공식 보호 계획이 필요하다는 걸 분명히 하고 싶어요. 어떤 식으로든 안셀무에게 언급됐다면 실제 위험에 처해 있으니까요.
 
 119. HELENA: Já estou cuidando disso com a procuradoria, Vera, e eu vou te passar o nome de quem vai conversar com ele, que é uma pessoa de confiança, e que não tem nada a ver com a minha casa.
      엘레나: 그건 검찰과 이미 처리 중이에요, 베라. 그와 대화할 사람 이름을 알려 줄게요. 믿을 만한 사람이고 제 쪽 사람은 아니에요.
@@ -434,5 +434,5 @@
      카이우: 그렇죠, 박사님. 배는 우리에게서 도망칠 수 있어도 서류에서는 못 도망쳐요. 다음에 찾을 서류에 모든 걸 바꿀 서명이 있을 거라고 장담해요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 선장이 말한 “안세우무가 확인할 서명”(누구의 서명인지 미공개), 가짜 IMO(…439)와 실제 IMO(…721) 불일치, 허위 용역(유령 운송비), 에스트렐라 보레알의 조기 출항, 메리디아나 참가의 대리인(리우 보타포구), 커버 유출 의심.
+- 복선: 선장이 말한 “안셀무가 확인할 서명”(누구의 서명인지 미공개), 가짜 IMO(…439)와 실제 IMO(…721) 불일치, 허위 용역(유령 운송비), 에스트렐라 보레알의 조기 출항, 메리디아나 참가의 대리인(리우 보타포구), 커버 유출 의심.
 - 다음 화로 이어지는 끈: 카이우의 리우 복귀와 메리디아나 대리인 추적, 카시우 보호 계획, 배의 다음 기항지 확인.

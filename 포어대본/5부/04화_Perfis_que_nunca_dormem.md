@@ -180,7 +180,7 @@
      타데우: 바로 그게 날 무섭게 해. 내 카루아루 이모랑 네 어머니가 걸려들었다면 나라 전체는 어떻겠어. 이 사기는 머리를 공격하는 게 아니라 신뢰를 공격해.
 
 051. KAIO: E a confiança vem do jeito de falar. Áudio de zap de parente tem cara de verdade, porque é bagunçado, tem tosse, tem cachorro latindo ao fundo.
-     카이우: 신뢰는 말하는 방식에서 나오지. 친척이 보낸 왓츠앱 음성은 진짜처럼 느껴져, 어수선하고 기침 소리도 있고 뒤에서 개가 짖으니까.
+     카이우: 신뢰는 말하는 방식에서 나오지. 친척이 보낸 잡잡 음성은 진짜처럼 느껴져, 어수선하고 기침 소리도 있고 뒤에서 개가 짖으니까.
 
 052. TADEU: Por isso a perícia achou o ruído repetido. O falsário colocou barulho de propósito, só que colocou do mesmo jeito toda hora, como quem tempera tudo com o mesmo sal.
      타데우: 그래서 감정 결과에 반복 소음이 나온 거야. 위조범이 일부러 소음을 넣었는데, 매번 똑같이 넣었어. 모든 음식에 같은 소금만 치는 사람처럼.

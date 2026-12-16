@@ -58,10 +58,10 @@
      카이우: 내일 아침이요? 엘레나 팀장님, 전 아직 쿠샤를 소화 중인데 이제 1,500킬로미터 비행도 소화해야 하네요.
 
 012. HELENA: O cuxá eu respeito, Kaio, mas a madeira não espera, e se o Leandro Mota souber que a gente está olhando o nome dele, as notas dele mudam de data igual as do Anselmo.
-     엘레나: 쿠샤는 존중하지만, 목재는 안 기다려요. 레안드루 모타가 우리가 자기 이름을 본다는 걸 알면 그의 송장도 안세우무 것처럼 날짜가 바뀔 거예요.
+     엘레나: 쿠샤는 존중하지만, 목재는 안 기다려요. 레안드루 모타가 우리가 자기 이름을 본다는 걸 알면 그의 송장도 안셀무 것처럼 날짜가 바뀔 거예요.
 
 013. VERA: E quem vai entrar na madeireira, Helena? Eu não posso aparecer como auditora outra vez, porque o Anselmo deve ter avisado todo mundo da rede.
-     베라: 그럼 누가 목재 회사에 들어가나요, 엘레나? 저는 또다시 감사인으로 나타날 수 없어요. 안세우무가 네트워크 전체에 알렸을 테니까요.
+     베라: 그럼 누가 목재 회사에 들어가나요, 엘레나? 저는 또다시 감사인으로 나타날 수 없어요. 안셀무가 네트워크 전체에 알렸을 테니까요.
 
 014. HELENA: Quem entra é o Kaio, mas com outra identidade e outra história, e é por isso que o Tadeu vai passar a noite montando a cobertura dele.
      엘레나: 들어가는 건 카이우지만 다른 신분과 다른 이야기를 가지고 가요. 그래서 타데우가 밤새 그의 커버를 만들 거예요.
@@ -80,7 +80,7 @@
      카이우: 좋아요, 박사님. 휴대폰이 우리를 불어 버린다는 건 알지만 제대로 청소해 본 적은 없어요. 어디서부터 시작하죠?
 
 019. VERA: Pela localização. O telefone guarda por onde você andou nas últimas semanas, e basta alguém abrir o histórico pra ver a pensão da dona Raimunda, o terminal e o escritório do Anselmo.
-     베라: 위치 기록부터요. 휴대폰은 지난 몇 주 동안 어디를 다녔는지 저장하고 있어서, 누가 기록을 열면 라이문다 부인 하숙집, 터미널, 안셀무의 사무실이 다 보여요.
+     베라: 위치 기록부터요. 휴대폰은 지난 몇 주 동안 어디를 다녔는지 저장하고 있어서, 누가 기록을 열면 하이문다 부인 하숙집, 터미널, 안셀무의 사무실이 다 보여요.
 
 020. KAIO: Então eu desligo o histórico, apago o que já existe e, no avião, deixo o aparelho pessoal em modo avião dentro da mochila. Em Manaus eu uso só o celular de trabalho que o Tadeu preparou.
      카이우: 그럼 기록 기능을 끄고 이미 있는 건 지우고, 비행기에서는 개인 휴대폰을 가방 안에서 비행기 모드로 둘게요. 마나우스에서는 타데우가 준비한 업무용 휴대폰만 쓰고요.
@@ -335,7 +335,7 @@
      카이우: 네 가지를 적었어요. 제휴사 얘기를 하고, 선금을 받고, 상루이스까지의 경로를 보여 줬고, 제가 묻지 않았는데 에스트렐라 보레알을 칭찬했어요.
 
 101. VERA: E repara que a fatura dele pode sair por uma empresa parceira, e isso, no fundo, é a mesma lógica do Anselmo, só que com madeira no lugar de óleo.
-     베라: 그리고 그의 송장이 제휴사에서 나올 수 있다는 걸 보세요. 근본적으로 안세우무와 같은 논리예요, 석유 대신 목재일 뿐이죠.
+     베라: 그리고 그의 송장이 제휴사에서 나올 수 있다는 걸 보세요. 근본적으로 안셀무와 같은 논리예요, 석유 대신 목재일 뿐이죠.
 
 102. KAIO: Ou seja, a gente já tem três pontas do mesmo novelo: Petroserv, Tucumã e Estrela Boreal, e falta descobrir quem segura o fio no meio.
      카이우: 그러니까 같은 실타래의 세 끝, 페트로세르브, 투쿠망, 에스트렐라 보레알을 이미 찾았고, 가운데에서 실을 쥔 사람만 찾으면 되네요.

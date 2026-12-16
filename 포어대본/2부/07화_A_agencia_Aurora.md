@@ -81,7 +81,7 @@
 018. NEIDE: Aquele goleiro novo não serve para nada, Kaio. Eu falei com a Dona Zuleide, aqui do prédio, e ela concorda comigo. Ele sai da área igual a quem está procurando o ônibus.
      네이지: 그 새 골키퍼는 아무 쓸모가 없어, 카이우. 우리 건물 줄레이지 부인한테도 말했는데 그 사람도 동의하더라. 버스 찾는 사람처럼 골문 밖으로 나온다니까.
 
-019. KAIO: Haha, mãe, a senhora devia ser comentarista. Sério, a Globo precisa de gente que fale assim, sem medo e com humor.
+019. KAIO: Haha, mãe, a senhora devia ser comentarista. Sério, a TV Nacional precisa de gente que fale assim, sem medo e com humor.
      카이우: 하하, 엄마는 해설위원을 하셔야 해요. 진짜로, 방송사에는 두려움 없이 유머 있게 말하는 사람이 필요해요.
 
 020. NEIDE: Eu já pensei nisso, filho. Mas eu tenho a missa no domingo e o grupo de oração na quarta, e não sobra tempo. Falando em domingo, você vem para o almoço quando voltar? Eu vou fazer a feijoada.

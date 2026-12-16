@@ -122,8 +122,8 @@
 032. KAIO: Ainda não, amor, cheguei agora. Mas se eu der uma sorte, tiro uma foto do canhão e mando pra você, com legenda "aposentado e feliz". Aliás, como está o seu dia a dia com os alunos?
      카이우: 아직이야, 여보, 방금 도착했는걸. 운이 좋으면 대포 사진을 찍어서 "은퇴하고 행복함"이라는 설명과 보낼게. 그런데 요즘 학생들이랑은 어떻게 지내?
 
-033. LUÍZA: Ah, hoje um aluno me perguntou se a Revolução Francesa foi antes ou depois do WhatsApp. Eu respondi que foi antes, mas que os franceses também espalhavam fofoca, só que mais devagar, de carruagem.
-     루이자: 아, 오늘 학생 하나가 프랑스 혁명이 왓츠앱 전이냐 후냐고 묻더라. 전이라고 했지만 프랑스인들도 소문은 퍼뜨렸다고, 마차로 더 느리게 했을 뿐이라고 말해 줬어.
+033. LUÍZA: Ah, hoje um aluno me perguntou se a Revolução Francesa foi antes ou depois do Zapzap. Eu respondi que foi antes, mas que os franceses também espalhavam fofoca, só que mais devagar, de carruagem.
+     루이자: 아, 오늘 학생 하나가 프랑스 혁명이 잡잡 전이냐 후냐고 묻더라. 전이라고 했지만 프랑스인들도 소문은 퍼뜨렸다고, 마차로 더 느리게 했을 뿐이라고 말해 줬어.
 
 034. KAIO: Hahaha, essa merece entrar no livro didático. Eu imagino a cena: o rei Luís e a rainha olhando o grupo da família, todo mundo no "visualizou e não respondeu".
      카이우: 하하하, 그건 교과서에 실려야 해. 장면이 그려지네. 루이 왕과 왕비가 가족 단톡방을 보고 있고 다들 "읽고 답 안 함"인 거야.

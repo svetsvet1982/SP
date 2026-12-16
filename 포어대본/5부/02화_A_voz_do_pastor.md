@@ -83,7 +83,7 @@
      레난: 카이우 맞죠? 난 레난이고 도달 보고서를 맡고 있어요. 호자나가 구석 창가 책상을 쓰게 될 거라고 했어요. 오후 햇빛이 화면에 곧바로 들어오니까 조심해요.
 
 020. KAIO: Valeu, Renan. Eu sou meio vampiro, então não me importo com o sol. Me explica uma coisa, só pra eu me situar: como vocês acompanham por onde uma mensagem viaja, quando ela passa de grupo em grupo?
-     카이우: 고마워요, 레난. 난 좀 뱀파이어라 햇빛은 신경 안 써요. 하나만 설명해 줘요, 감 잡으려고요. 메시지가 단체방에서 단체방으로 넘어갈 때 어떻게 경로를 따라가요?
+     카이우: 고마워요, 레난. 난 좀 밤피루라 햇빛은 신경 안 써요. 하나만 설명해 줘요, 감 잡으려고요. 메시지가 단체방에서 단체방으로 넘어갈 때 어떻게 경로를 따라가요?
 
 021. RENAN: A gente não acompanha tudo, porque as mensagens privadas são criptografadas. O que a gente faz é entrar em grupos abertos, desses que qualquer um entra com um link, e ver quando uma frase aparece pela primeira vez e quando ela explode.
      레난: 전부는 못 따라가요, 개인 메시지는 암호화돼 있으니까요. 우리는 링크만 있으면 누구나 들어올 수 있는 공개 단체방에 들어가서 어떤 문장이 처음 나타난 때와 폭발하는 때를 봐요.

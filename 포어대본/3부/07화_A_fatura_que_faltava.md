@@ -109,7 +109,7 @@
      카이우: 그럼 이 테이블 위 서류를 보면 그 실마리는 어디로 이어지는데요?
 
 027. VERA: Olha: a Petroserv Maranhão emitiu cento e oitenta faturas pra Anselmo Pires em doze meses, mas as datas estão bagunçadas, com notas de março saindo depois de notas de abril.
-     베라: 보세요. 페트로세르브 마라냥은 12개월간 안세우무 피리스 앞으로 송장 180장을 발행했는데, 날짜가 뒤죽박죽이에요. 3월 송장이 4월 송장보다 나중에 나왔어요.
+     베라: 보세요. 페트로세르브 마라냥은 12개월간 안셀무 피리스 앞으로 송장 180장을 발행했는데, 날짜가 뒤죽박죽이에요. 3월 송장이 4월 송장보다 나중에 나왔어요.
 
 028. KAIO: Quer dizer que alguém escreveu nota velha agora, tipo uma redação entregue fora do prazo?
      카이우: 누가 지금 와서 옛날 날짜로 송장을 썼다는 뜻이에요? 마감 지나서 낸 숙제처럼요?
@@ -179,52 +179,52 @@
 049. KAIO: Ligo sim, mãe, prometo, e dá um beijo na dona Zilda e no bolo de fubá por mim.
      카이우: 할게요, 엄마, 약속해요. 질다 부인이랑 옥수수 케이크한테 제 뽀뽀 전해 주세요.
 
-### 장면 4 — 상루이스 항만지구, 페트로세르브 마라냥 사무실, 오후 (일상적인 서류 검토 방문으로 위장하고 안세우무를 만난다)
+### 장면 4 — 상루이스 항만지구, 페트로세르브 마라냥 사무실, 오후 (일상적인 서류 검토 방문으로 위장하고 안셀무를 만난다)
 
 050. VERA: Senhor Anselmo, obrigada por nos receber sem hora marcada, é só uma revisão de rotina dos contratos de serviço da sua empresa com o terminal.
-     베라: 안세우무 씨, 약속 없이 맞아 주셔서 감사합니다. 회사와 터미널 간 서비스 계약을 일상적으로 검토하는 것뿐이에요.
+     베라: 안셀무 씨, 약속 없이 맞아 주셔서 감사합니다. 회사와 터미널 간 서비스 계약을 일상적으로 검토하는 것뿐이에요.
 
 051. ANSELMO: Rotina, claro, doutora, a gente está sempre à disposição, a porta da Petroserv é de vidro justamente pra ninguém achar que a gente esconde nada.
-     안세우무: 물론이죠, 박사님. 저희는 항상 협조합니다. 페트로세르브 문이 유리인 건 아무도 우리가 뭘 숨긴다고 생각하지 않게 하려는 거예요.
+     안셀무: 물론이죠, 박사님. 저희는 항상 협조합니다. 페트로세르브 문이 유리인 건 아무도 우리가 뭘 숨긴다고 생각하지 않게 하려는 거예요.
 
 052. KAIO: Bonito conceito, senhor Anselmo, no Rio todo mundo tem porta de vidro e grade por fora, é o que a gente chama de transparência segura.
-     카이우: 멋진 개념이네요, 안세우무 씨. 리우에서는 다들 유리문에 바깥에는 쇠창살을 달죠. 그걸 안전한 투명성이라고 하죠.
+     카이우: 멋진 개념이네요, 안셀무 씨. 리우에서는 다들 유리문에 바깥에는 쇠창살을 달죠. 그걸 안전한 투명성이라고 하죠.
 
 053. ANSELMO: Hahaha, o senhor tem humor, e eu gosto de quem tem humor, mas me diga, a que escritório o senhor pertence, mesmo?
-     안세우무: 하하하, 유머가 있으시네요, 저는 유머 있는 사람을 좋아합니다. 그런데 어느 사무소 소속이라고 하셨죠?
+     안셀무: 하하하, 유머가 있으시네요, 저는 유머 있는 사람을 좋아합니다. 그런데 어느 사무소 소속이라고 하셨죠?
 
 054. KAIO: Eu sou assistente técnico da doutora, trabalho com conferência de documentos, sou aquele que carrega a pasta e pergunta onde fica o banheiro.
      카이우: 전 박사님의 기술 보조고, 서류 대조를 합니다. 가방을 들고 화장실이 어디냐고 묻는 사람이죠.
 
 055. VERA: E o banheiro eu garanto que ele vai achar sozinho. Senhor Anselmo, pra começar, preciso das cópias das faturas emitidas entre março e junho do ano passado.
-     베라: 화장실은 혼자 찾을 거라고 보장해요. 안세우무 씨, 우선 작년 3월부터 6월까지 발행한 송장 사본이 필요해요.
+     베라: 화장실은 혼자 찾을 거라고 보장해요. 안셀무 씨, 우선 작년 3월부터 6월까지 발행한 송장 사본이 필요해요.
 
 056. ANSELMO: Março a junho? Isso está no arquivo morto, doutora, e o arquivo morto está num galpão onde nem eu entro sem lanterna e sem coragem.
-     안세우무: 3월에서 6월이요? 그건 폐기 문서 보관소에 있고, 그 창고는 저도 손전등과 용기 없이는 못 들어가요.
+     안셀무: 3월에서 6월이요? 그건 폐기 문서 보관소에 있고, 그 창고는 저도 손전등과 용기 없이는 못 들어가요.
 
 057. VERA: Eu levo lanterna e tenho muita coragem, mas o prazo da revisão não espera, então pode mandar buscar pro final do dia, por favor.
      베라: 손전등도 있고 용기도 많아요. 하지만 검토 기한이 기다려 주지 않으니 오늘 저녁까지 가져오게 해 주세요.
 
 058. ANSELMO: Vou ver o que consigo, mas já adianto que alguns documentos foram digitalizados às pressas na mudança de sistema, e nem tudo está completo.
-     안세우무: 알아보겠습니다. 다만 미리 말씀드리면, 시스템을 바꿀 때 서둘러 스캔한 문서도 있어서 전부 다 있지는 않아요.
+     안셀무: 알아보겠습니다. 다만 미리 말씀드리면, 시스템을 바꿀 때 서둘러 스캔한 문서도 있어서 전부 다 있지는 않아요.
 
 059. KAIO: Faz sentido, senhor, mudança de sistema é igual mudança de casa: some sempre justo a caixa que tem tudo que a gente precisa.
-     카이우: 이해해요, 안세우무 씨. 시스템 교체는 이사랑 같아요. 꼭 필요한 걸 다 넣은 상자가 제일 먼저 사라지죠.
+     카이우: 이해해요, 안셀무 씨. 시스템 교체는 이사랑 같아요. 꼭 필요한 걸 다 넣은 상자가 제일 먼저 사라지죠.
 
 060. ANSELMO: Perfeito, o senhor entendeu, e eu tenho certeza de que a doutora também entende que erro de arquivo não é fraude.
-     안세우무: 맞아요, 이해하시네요. 박사님도 서류 정리 실수가 사기는 아니라는 걸 아실 거라고 확신합니다.
+     안셀무: 맞아요, 이해하시네요. 박사님도 서류 정리 실수가 사기는 아니라는 걸 아실 거라고 확신합니다.
 
 061. VERA: Claro que entendo, senhor Anselmo, erro de arquivo é erro de arquivo, e por isso mesmo eu só peço os papéis, não estou pedindo nenhuma explicação.
-     베라: 물론 이해합니다, 안세우무 씨. 서류 정리 실수는 실수일 뿐이니, 저는 서류만 요청하고 설명은 요구하지 않습니다.
+     베라: 물론 이해합니다, 안셀무 씨. 서류 정리 실수는 실수일 뿐이니, 저는 서류만 요청하고 설명은 요구하지 않습니다.
 
 062. ANSELMO: Muito bem. Aliás, não é por nada, mas quem indicou a sua equipe pra essa revisão? Gosto de saber com quem estou lidando.
-     안세우무: 좋습니다. 그런데 별다른 뜻은 없지만, 이 검토에 박사님 팀을 추천한 분이 누굽니까? 누구와 상대하는지 알고 싶어서요.
+     안셀무: 좋습니다. 그런데 별다른 뜻은 없지만, 이 검토에 박사님 팀을 추천한 분이 누굽니까? 누구와 상대하는지 알고 싶어서요.
 
 063. VERA: Foi um pedido do conselho do terminal, que nem sempre assina embaixo, mas costuma pagar em dia, o que pra mim já é um bom sinal.
      베라: 터미널 이사회의 요청이었어요. 늘 서명을 하는 건 아니지만 보통 제때 지급하니, 제겐 그것만으로 좋은 신호예요.
 
 064. ANSELMO: O conselho, sei, o conselho tem boa memória, e eu também, doutora, então tomara que a gente se lembre bem um do outro depois dessa revisão.
-     안세우무: 이사회라, 알겠습니다. 이사회는 기억력이 좋고 저도 그렇지요. 이 검토가 끝난 뒤에도 서로 좋게 기억하길 바랍니다.
+     안셀무: 이사회라, 알겠습니다. 이사회는 기억력이 좋고 저도 그렇지요. 이 검토가 끝난 뒤에도 서로 좋게 기억하길 바랍니다.
 
 065. KAIO: Ficou claro que ele ficou incomodado, doutora, e não foi com a revisão, foi com a pergunta de quem pediu.
      카이우: 그가 불편해했다는 게 분명했어요, 박사님. 검토 때문이 아니라 누가 요청했느냐는 질문 때문에요.
@@ -347,7 +347,7 @@
      카시우: 터미널 이사회 요청이었고 저는 표준 절차를 따랐다고 했어요. 판사가 두 번 요청하기 전에 응하는 것처럼요.
 
 103. KAIO: Boa resposta, e é a mesma que a doutora deu hoje ao Anselmo, o que me tranquiliza, porque duas versões iguais não parecem combinadas, parecem verdade.
-     카이우: 좋은 대답이고, 박사님이 오늘 안세우무에게 한 말과 같아서 안심이 돼요. 같은 두 버전은 짜 맞춘 게 아니라 사실처럼 보이거든요.
+     카이우: 좋은 대답이고, 박사님이 오늘 안셀무에게 한 말과 같아서 안심이 돼요. 같은 두 버전은 짜 맞춘 게 아니라 사실처럼 보이거든요.
 
 104. CÁSSIO: Pode ser, mas eu preciso contar uma coisa que eu escondi: eu vi aquela sigla, A.P.L., nas aprovações, e eu sei de quem é, só tive medo de dizer.
      카시우: 그럴 수도 있죠. 하지만 숨겼던 걸 털어놔야겠어요. 승인란의 그 약자 A.P.L.을 봤고 누구 건지 알아요. 말하기 두려웠을 뿐이에요.
@@ -379,7 +379,7 @@
 ### 장면 8 — 포우자다 위층 방, 밤 (베라와 카이우가 사라진 송장 번호를 최종 대조하고 패턴을 확정한다)
 
 113. VERA: Kaio, acabei de comparar o arquivo digitalizado que o Anselmo mandou com a lista que eu montei, e olha só: dos seis números faltando, três voltaram, e três continuam sumidos.
-     베라: 카이우, 안세우무가 보낸 스캔 파일을 제가 만든 목록과 방금 비교했는데 보세요. 빠진 번호 여섯 중 셋은 돌아왔고 셋은 여전히 없어요.
+     베라: 카이우, 안셀무가 보낸 스캔 파일을 제가 만든 목록과 방금 비교했는데 보세요. 빠진 번호 여섯 중 셋은 돌아왔고 셋은 여전히 없어요.
 
 114. KAIO: Os que voltaram vieram com data de agora ou com data antiga? Isso me parece mais importante do que o número em si.
      카이우: 돌아온 건 지금 날짜예요, 옛 날짜예요? 번호 자체보다 그게 더 중요한 것 같아요.
@@ -412,7 +412,7 @@
      베라: 그래서 감사인이 있는 거예요, 카이우. 우린 아무도 알아채고 싶지 않은 걸 알아채고, 그럴 때 진실이 허락도 없이 나타나요.
 
 124. KAIO: Se o Anselmo está fabricando fatura em tempo real, é porque ele já sabe que a gente vai achar o buraco, e isso significa que alguém avisou antes de a gente chegar.
-     카이우: 안세우무가 송장을 실시간으로 만든다는 건, 우리가 구멍을 찾을 걸 이미 안다는 뜻이고, 그건 우리가 도착하기 전에 누가 알렸다는 뜻이에요.
+     카이우: 안셀무가 송장을 실시간으로 만든다는 건, 우리가 구멍을 찾을 걸 이미 안다는 뜻이고, 그건 우리가 도착하기 전에 누가 알렸다는 뜻이에요.
 
 125. VERA: Ou que ele simplesmente tem a cabeça treinada pra se proteger, e eu prefiro essa hipótese até ter outra prova, pra não acusar o Cássio injustamente.
      베라: 아니면 자기를 보호하도록 훈련된 머리일 수도 있어요. 다른 증거가 나올 때까지는 그 가설을 택할게요. 카시우를 부당하게 의심하지 않으려고요.
@@ -421,7 +421,7 @@
      카이우: 동의해요. 그래도 내일은 은행에서 돌아오는 경로를 바꿀 거예요. 우리를 지켜보는 사람을 지켜보는 건 비용이 안 드니까요.
 
 127. VERA: Combinado. Agora vai dormir, Kaio, porque amanhã tem o galpão do arquivo morto, e se o Anselmo tinha razão, eu vou precisar de coragem e de lanterna.
-     베라: 그렇게 해요. 이제 자요, 카이우. 내일은 폐기 문서 창고가 있고, 안세우무 말이 맞다면 용기와 손전등이 필요할 테니까요.
+     베라: 그렇게 해요. 이제 자요, 카이우. 내일은 폐기 문서 창고가 있고, 안셀무 말이 맞다면 용기와 손전등이 필요할 테니까요.
 
 ### 장면 9 — 포우자다 현관과 앞 골목, 자정 가까운 시각 (하이문다가 수상한 방문자와 차 얘기를 전한다)
 
@@ -469,4 +469,4 @@
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: A.P.L. 약자의 주인(정체는 아직 밝히지 않음), 에스트렐라 보레알 항해로 가는 금요일 야간 이체 7건과 이번 금요일 48만 헤알 예정 이체, 카시우의 40분 지연 약속, 소급 작성 송장(메타데이터 15:40), 새벽 부두 드럼통·나무 상자, 회색 세단 감시.
-- 다음 화로 이어지는 끈: 금요일 이체의 흐름을 따라가는 작전과 카시우를 지키는 방법(커버스토리), 폐기 문서 창고, 안세우무의 반응.
+- 다음 화로 이어지는 끈: 금요일 이체의 흐름을 따라가는 작전과 카시우를 지키는 방법(커버스토리), 폐기 문서 창고, 안셀무의 반응.

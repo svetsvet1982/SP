@@ -27,7 +27,7 @@
 
 ### 장면 1 — 브라질리아, ABIN 회의실, 월요일 아침 (엘레나가 상파울루 잠입 계획을 브리핑한다)
 001. HELENA: Bom dia, Kaio. Antes de qualquer coisa, lembra o que a gente deixou pendente na semana passada: a rede de perfis que repete as mesmas frases contra o candidato Heitor Azevedo.
-     엘레나: 좋은 아침이에요, 카이우. 무엇보다 지난주에 남겨 둔 숙제를 떠올려 봐요. 후보 헤이토르 아제베두를 겨냥해 같은 문장을 반복하는 계정망 말이에요.
+     엘레나: 좋은 아침이에요, 카이우. 무엇보다 지난주에 남겨 둔 숙제를 떠올려 봐요. 후보 에이토르 아제베두를 겨냥해 같은 문장을 반복하는 계정망 말이에요.
 
 002. KAIO: Lembro, sim, doutora. O Tadeu mostrou que trezentos perfis foram criados na mesma madrugada, e todos compartilham o mesmo vídeo, com a mesma legenda, no mesmo minuto.
      카이우: 기억합니다, 박사님. 타데우가 같은 새벽에 계정 삼백 개가 만들어졌고, 전부 같은 영상을 같은 설명과 같은 분 단위로 공유한다는 걸 보여 줬죠.
@@ -59,8 +59,8 @@
 011. HELENA: Isso. E decore os detalhes pequenos, porque é neles que o disfarce rasga: o time de coração do Renato, o bairro onde ele mora, o que ele pede no café. Quem mente sobre o grande acerta quase sempre, quem mente sobre o pequeno erra.
      엘레나: 맞아요. 그리고 사소한 세부를 외워요, 위장은 거기서 찢어지니까요. 레나투가 응원하는 팀, 사는 동네, 카페에서 시키는 것. 큰 것에 대한 거짓말은 대부분 성공하지만 작은 것에서 실수가 나요.
 
-012. KAIO: Ele torce pro Fluminense, imagino, para eu não precisar fingir que odeio o meu Azulão da Tijuca?
-     카이우: 그는 플루미넨시를 응원한다는 거죠, 제 아주랑 치주카 아틀레치쿠를 미워하는 척 안 해도 되게?
+012. KAIO: Ele torce pro Fluvial, imagino, para eu não precisar fingir que odeio o meu Azulão da Tijuca?
+     카이우: 그는 플루비아우를 응원한다는 거죠, 제 아주랑 치주카 아틀레치쿠를 미워하는 척 안 해도 되게?
 
 013. HELENA: Ele torce pelo Tijuca Atlético, como você. Eu não ia pedir que mentisse sobre uma coisa que o seu coração não aguenta. O resto você aprende no avião.
      엘레나: 그는 당신처럼 치주카 아틀레치쿠를 응원해요. 당신 마음이 못 견딜 거짓말까지 시키진 않을 거예요. 나머지는 비행기에서 익혀요.
@@ -140,7 +140,7 @@
      타데우: 열 시에요. 직원들이 하나둘 도착하고 두두는 보통 정오 이후에 마지막으로 나타나요, 구겨진 티셔츠에 휴대폰을 들고. 점심때까지 리허설 없이 촬영합니다.
 
 038. KAIO: Sem ensaio, sem roteiro, e mesmo assim os vídeos repetem a mesma frase contra o Heitor Azevedo. Isso me cheira a roteiro invisível, alguém que passa o texto por mensagem.
-     카이우: 리허설도 대본도 없는데 영상은 똑같은 문장으로 헤이토르 아제베두를 공격하죠. 보이지 않는 대본이 있는 냄새가 나요, 누군가 메시지로 문구를 넘기는 거예요.
+     카이우: 리허설도 대본도 없는데 영상은 똑같은 문장으로 에이토르 아제베두를 공격하죠. 보이지 않는 대본이 있는 냄새가 나요, 누군가 메시지로 문구를 넘기는 거예요.
 
 039. TADEU: Foi o que eu pensei. Se achar o aplicativo ou o contato que manda o texto, a gente descobre quem veste o boneco, e o Dudu vira só a boca.
      타데우: 저도 그렇게 생각했어요. 문구를 보내는 앱이나 연락처를 찾으면 누가 인형을 입고 있는지 알 수 있고, 두두는 그냥 입일 뿐이에요.
@@ -266,7 +266,7 @@
      카이우: 믿어요, 엄마. 퍼진 거짓말은 누구도 설명 못 할 방식으로 아파요. 그런데 교회 단체방에 도는 후보 관련 이상한 메시지 받으셨어요?
 
 079. NEIDE: Recebi, e quase repassei, porque dizia que o Heitor queria fechar as igrejas. Mas a vizinha evangélica, a Dona Cida, chegou aqui com a Bíblia na mão e disse que era mentira, que ele jamais faria isso.
-     네이지: 받았지, 거의 전달할 뻔했어. 헤이토르가 교회들을 문 닫게 하려 한다는 내용이었거든. 그런데 개신교 이웃 시다 아주머니가 성경을 들고 와서 거짓말이고, 그 사람은 절대 그럴 리 없다고 하더구나.
+     네이지: 받았지, 거의 전달할 뻔했어. 에이토르가 교회들을 문 닫게 하려 한다는 내용이었거든. 그런데 개신교 이웃 시다 아주머니가 성경을 들고 와서 거짓말이고, 그 사람은 절대 그럴 리 없다고 하더구나.
 
 080. KAIO: Que bom que a Dona Cida apareceu. Tem muita gente boa, de todas as religiões, que ajuda a desmontar boato, e a senhora é uma delas porque pergunta antes de repassar.
      카이우: 시다 아주머니가 오셔서 다행이네요. 모든 종교에 좋은 분들이 많아서 소문을 막는 데 도움을 주는데, 엄마도 그중 한 분이에요. 전달하기 전에 물어보시니까요.
@@ -389,7 +389,7 @@
      카이우: 리우에서 삼촌이 하던 농담이 떠오르네요. 좋은 정치인은 버스 같아서 사 년마다 한 번 만원으로 지나가는데 정류장에 설지 아무도 모른다는 거요.
 
 119. DUDU: Boa! Vou roubar essa pra um vídeo. Mas olha, Renato, tem um negócio que eu quero te falar, porque eu bebo e fico sincero: eu não gosto de falar mal do Heitor Azevedo.
-     두두: 좋은데! 영상에 훔쳐 써야겠다. 그런데 레나투, 하나 얘기하고 싶은 게 있어, 난 마시면 솔직해지거든. 난 헤이토르 아제베두를 욕하는 게 싫어.
+     두두: 좋은데! 영상에 훔쳐 써야겠다. 그런데 레나투, 하나 얘기하고 싶은 게 있어, 난 마시면 솔직해지거든. 난 에이토르 아제베두를 욕하는 게 싫어.
 
 120. KAIO: Sério? Mas os seus vídeos dos últimos dias estão cheios de crítica pesada contra ele. Eu pensei que você fosse o maior opositor da campanha.
      카이우: 정말요? 그런데 최근 며칠 영상은 그에 대한 심한 비판으로 가득하잖아요. 저는 당신이 캠페인의 가장 큰 반대자인 줄 알았어요.
@@ -441,7 +441,7 @@
      엘레나: 타데우가 알렸어요. 접속을 추적했는데 레나투 프로필 방문이 다른 곳에서도 나온 기기에서 이뤄졌고, 그건 봇 시스템을 호스팅하는 서버예요. 그 서버는 루안다에 있어요.
 
 136. KAIO: Luanda? Então a mesma pessoa que vigia o meu perfil comanda os robôs que atacam o Heitor. Isso fecha um círculo: o Professor sabe que o Renato existe, e talvez ainda não saiba que o Renato é o Kaio.
-     카이우: 루안다요? 그렇다면 제 프로필을 감시하는 사람이 헤이토르를 공격하는 로봇을 지휘하는 사람이네요. 원이 닫힙니다. 교수는 레나투가 존재한다는 건 알지만, 레나투가 카이우라는 건 아직 모를 수도 있어요.
+     카이우: 루안다요? 그렇다면 제 프로필을 감시하는 사람이 에이토르를 공격하는 로봇을 지휘하는 사람이네요. 원이 닫힙니다. 교수는 레나투가 존재한다는 건 알지만, 레나투가 카이우라는 건 아직 모를 수도 있어요.
 
 137. HELENA: O "ainda" me preocupa. Eu quero você fora de São Paulo na sexta, como combinado, mas amanhã, depois da reunião com a Rosana, você passa no hotel, pega as suas coisas e troca de quarto sem avisar ninguém.
      엘레나: 그 "아직"이 걱정스러워요. 금요일에 약속대로 상파울루를 떠나길 바라지만, 내일 호자나와 회의가 끝나면 호텔에 들러 짐을 챙기고 아무에게도 알리지 않고 방을 바꿔요.

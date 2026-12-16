@@ -100,7 +100,7 @@
      이카루: 좋아요, 매형. 다음 가족 정치 토론에서 써먹을게요. 세 번째 잔이 지나야 정치 얘기만 하는 삼촌 알죠? 그 삼촌한테 출처를 달라고 할 거예요.
 
 024. LUÍZA: E ele vai responder "a fonte é o meu primo, que ouviu de um amigo, que viu no zap". É sempre a mesma coisa, tem sempre um primo que viu no zap.
-     루이자: 그러면 삼촌은 '출처는 내 사촌인데 친구한테 들었고 그 친구는 왓츠앱에서 봤다'고 하겠지. 매번 똑같아, 늘 왓츠앱에서 본 사촌이 있어.
+     루이자: 그러면 삼촌은 '출처는 내 사촌인데 친구한테 들었고 그 친구는 잡잡에서 봤다'고 하겠지. 매번 똑같아, 늘 잡잡에서 본 사촌이 있어.
 
 025. KAIO: Falando em política, eu ouvi uma piada aqui: "Qual é a diferença entre um político e um jacaré? O jacaré, pelo menos, só abre a boca quando tem fome". Ele chorou de rir, o motorista do táxi.
      카이우: 정치 얘기가 나왔으니 여기서 들은 농담 하나: '정치인과 악어의 차이는? 악어는 적어도 배고플 때만 입을 벌린다'. 택시 기사가 웃다가 울었어.
@@ -131,8 +131,8 @@
 033. KAIO: Obrigado. A propósito, eu li que o instituto está com o sistema de protocolo novo. O processo de licença mudou muito nos últimos meses? Eu preciso orientar os meus clientes.
      카이우: 고맙습니다. 그런데 연구소가 새 접수 시스템을 쓴다고 읽었어요. 허가 절차가 최근 몇 달 사이 많이 바뀌었나요? 고객들에게 안내해야 해서요.
 
-034. ATENDENTE: Mudou, sim. Tem agora o número de protocolo eletrônico, mas, se o senhor quiser o processo na hora, é melhor falar com alguém de carne e osso. Aliás, olha o seu Tião vindo aí. | 바뀌었어요. 이제 전자 접수 번호가 있는데 바로 처리하고 싶으면 사람이랑 얘기하는 게 나아요. 아, 티앙 씨가 오시네요.ATENDENTE | O senhor quer deixar um recado pro seu Tião, caso ele demore? Eu anoto aqui no caderno, e ele lê assim que chega. Ele é meio lento com o computador, mas o caderno ele nunca perde.
-     직원: 티앙 씨가 늦으시면 메모를 남기시겠어요? 여기 공책에 적어 두면 오시자마자 읽으세요. 컴퓨터는 좀 느리신데 공책은 절대 안 잃어버리세요.
+034. ATENDENTE: Mudou, sim. Tem agora o número de protocolo eletrônico, mas, se o senhor quiser o processo na hora, é melhor falar com alguém de carne e osso. Aliás, olha o seu Tião vindo aí. O senhor quer deixar um recado pro seu Tião, caso ele demore? Eu anoto aqui no caderno, e ele lê assim que chega. Ele é meio lento com o computador, mas o caderno ele nunca perde.
+     직원: 바뀌었어요. 이제 전자 접수 번호가 있는데 바로 처리하고 싶으면 사람이랑 얘기하는 게 나아요. 아, 티앙 씨가 오시네요. 티앙 씨가 늦으시면 메모를 남기시겠어요? 여기 공책에 적어 두면 오시자마자 읽으세요. 컴퓨터는 좀 느리신데 공책은 절대 안 잃어버리세요.
 
 035. KAIO: Não precisa, ele já está vindo. Mas obrigado pela gentileza. Na minha empresa, a gente também usa caderno pra tudo, porque computador cai, e papel aguenta calor e pane de energia.
      카이우: 괜찮아요, 벌써 오세요. 하지만 친절 감사해요. 우리 회사에서도 뭐든 공책을 써요, 컴퓨터는 꺼지지만 종이는 더위와 정전을 견디니까요.
@@ -216,224 +216,227 @@
      파비우: 고마워요, 카이우 씨. 또 어디선가 만나겠죠.
 
 
-061. KAIO: Até logo, Fábio. Tadeu, você me ouviu? O homem do jurídico fez perguntas demais pra um simples cafezinho. Eu respondi tudo, mas ele quis saber exatamente com quem eu falei lá em cima. | 다음에 봐요, 파비우. 타데우, 들었어? 법무팀 남자가 단순한 커피 한 잔치고는 질문이 너무 많았어. 다 대답했지만 위에서 정확히 누구와 얘기했는지 알고 싶어 했어.TADEU | Ouvi tudo, e a sua cobertura aguentou, visse? Você falou "seis funcionários" e "Setor Bueno" sem nem piscar. Eu vou checar o Fábio do jurídico agora mesmo, pra saber se ele é só curioso ou se é gente de alguém.
-     카이우: 다 들었어, 네 커버가 버텼어, 알지? '직원 여섯 명'이랑 '세토르 부에누'를 눈 하나 깜빡 안 하고 말했어. 지금 바로 법무팀 파비우를 조회해 볼게, 그냥 호기심 많은 건지 누구 사람인지 알아보려고.
+061. KAIO: Até logo, Fábio. Tadeu, você me ouviu? O homem do jurídico fez perguntas demais pra um simples cafezinho. Eu respondi tudo, mas ele quis saber exatamente com quem eu falei lá em cima.
+     카이우: 다음에 봐요, 파비우. 타데우, 들었어? 법무팀 남자가 단순한 커피 한 잔치고는 질문이 너무 많았어. 다 대답했지만 위에서 정확히 누구와 얘기했는지 알고 싶어 했어.
+
+062. TADEU: Ouvi tudo, e a sua cobertura aguentou, visse? Você falou "seis funcionários" e "Setor Bueno" sem nem piscar. Eu vou checar o Fábio do jurídico agora mesmo, pra saber se ele é só curioso ou se é gente de alguém.
+     타데우: 다 들었어, 네 커버가 버텼어, 알지? '직원 여섯 명'이랑 '세토르 부에누'를 눈 하나 깜빡 안 하고 말했어. 지금 바로 법무팀 파비우를 조회해 볼게, 그냥 호기심 많은 건지 누구 사람인지 알아보려고.
 
 
 ### 장면 5 — 마나우스 근교 비행장 카페, 오후 2시 (조종사 니우송)
-062. NILSON: Você deve ser o consultor de logística que o Zé do Rio indicou. Eu sou o Nilson, piloto e dono deste avião velho que você está vendo aí na pista. Pode ficar tranquilo, ele voa melhor do que parece.
+063. NILSON: Você deve ser o consultor de logística que o Zé do Rio indicou. Eu sou o Nilson, piloto e dono deste avião velho que você está vendo aí na pista. Pode ficar tranquilo, ele voa melhor do que parece.
      니우송: 당신이 제 두 히우가 소개한 물류 컨설턴트군요. 저는 니우송, 조종사이고 저기 활주로에 보이는 낡은 비행기 주인이에요. 안심하세요, 보기보다 잘 날아요.
 
-063. KAIO: Prazer, seu Nilson. Eu sou o Caio. Eu queria contratar um voo de reconhecimento sobre o rio, na quinta-feira de manhã, pra avaliar os pontos de embarque de carga e as pistas pequenas da região.
+064. KAIO: Prazer, seu Nilson. Eu sou o Caio. Eu queria contratar um voo de reconhecimento sobre o rio, na quinta-feira de manhã, pra avaliar os pontos de embarque de carga e as pistas pequenas da região.
      카이우: 반갑습니다, 니우송 씨. 저는 카이우예요. 목요일 아침에 강 위를 정찰 비행하는 걸 계약하고 싶어요. 화물 선적 지점과 지역의 작은 활주로를 평가하려고요.
 
-064. NILSON: Combinado, mas eu faço questão de avisar: o avião é velho, e quem sobe nele tem que gostar de turbulência. Eu cobro por hora, e não cobro extra pelo susto, que já está incluído.
+065. NILSON: Combinado, mas eu faço questão de avisar: o avião é velho, e quem sobe nele tem que gostar de turbulência. Eu cobro por hora, e não cobro extra pelo susto, que já está incluído.
      니우송: 좋아요, 하지만 꼭 말씀드릴게요: 비행기는 오래됐고 타는 사람은 난기류를 좋아해야 해요. 시간당으로 받고 놀라는 값은 따로 안 받아요, 이미 포함돼 있거든요.
 
-065. KAIO: Gostei do senso de humor. E, na verdade, eu já voei em coisa pior. Quanto tempo você acha que dura o reconhecimento até a região do Rio Preto, ida e volta?
+066. KAIO: Gostei do senso de humor. E, na verdade, eu já voei em coisa pior. Quanto tempo você acha que dura o reconhecimento até a região do Rio Preto, ida e volta?
      카이우: 유머 감각 마음에 들어요. 사실 더 안 좋은 것도 타 봤어요. 리우 프레투 지역까지 왕복 정찰이 얼마나 걸릴 것 같아요?
 
-066. NILSON: Mais ou menos três horas, se o tempo ajudar. Rio Preto eu conheço bem, já levei muita gente pra lá, e também já trouxe gente de lá que não queria falar. Eu vou ser sincero: tem muito caminhão naquela região.
+067. NILSON: Mais ou menos três horas, se o tempo ajudar. Rio Preto eu conheço bem, já levei muita gente pra lá, e também já trouxe gente de lá que não queria falar. Eu vou ser sincero: tem muito caminhão naquela região.
      니우송: 날씨가 도와주면 대략 세 시간이요. 리우 프레투는 잘 알아요, 많은 사람을 데려갔고 말하기 싫어하는 사람도 데려왔어요. 솔직히 말씀드리면 그 지역엔 트럭이 아주 많아요.
 
-067. KAIO: Caminhão é o que eu preciso ver, então a gente se entende. Antes de assinar, uma pergunta de curiosidade: por que o senhor tem uma imagem de santo colada no painel do avião?
+068. KAIO: Caminhão é o que eu preciso ver, então a gente se entende. Antes de assinar, uma pergunta de curiosidade: por que o senhor tem uma imagem de santo colada no painel do avião?
      카이우: 제가 봐야 하는 게 트럭이니까 잘 맞네요. 계약 전에 궁금한 게 하나 있는데, 왜 비행기 계기판에 성인 그림이 붙어 있어요?
 
-068. NILSON: Ah, essa é a Nossa Senhora do Desterro, que a minha mãe colou ali no primeiro dia em que eu voei sozinho. Ela reza uma ave-maria toda vez antes de eu decolar. Se eu esqueço de ligar pra ela, ela liga primeiro.
+069. NILSON: Ah, essa é a Nossa Senhora do Desterro, que a minha mãe colou ali no primeiro dia em que eu voei sozinho. Ela reza uma ave-maria toda vez antes de eu decolar. Se eu esqueço de ligar pra ela, ela liga primeiro.
      니우송: 아, 그건 우리 어머니가 제가 처음 혼자 비행한 날 붙여 주신 데스테로의 성모님이에요. 제가 이륙하기 전에 어머니가 매번 성모송을 외우세요. 제가 전화하는 걸 깜빡하면 어머니가 먼저 전화하세요.
 
-069. KAIO: Minha mãe faz igual, só que com a comida: ela liga pra perguntar se eu comi. Eu acho que toda mãe tem um jeito de proteger o filho, e o dela é fé, o da minha é panela.
+070. KAIO: Minha mãe faz igual, só que com a comida: ela liga pra perguntar se eu comi. Eu acho que toda mãe tem um jeito de proteger o filho, e o dela é fé, o da minha é panela.
      카이우: 우리 엄마도 똑같은데 음식으로 해요: 전화해서 밥 먹었냐고 물어보세요. 어머니마다 아들을 지키는 방법이 있는 것 같아요, 니우송 씨 어머니는 믿음이고 우리 엄마는 냄비예요.
 
-070. NILSON: Ha, ha, essa é boa! E funciona. Quando o avião treme, eu olho pra santinha e lembro da voz da minha mãe, e tudo se acalma. Eu respeito quem acredita e quem não acredita, mas aqui em cima a gente aprende a ter humildade.
+071. NILSON: Ha, ha, essa é boa! E funciona. Quando o avião treme, eu olho pra santinha e lembro da voz da minha mãe, e tudo se acalma. Eu respeito quem acredita e quem não acredita, mas aqui em cima a gente aprende a ter humildade.
      니우송: 하하, 좋네요! 그리고 효과가 있어요. 비행기가 흔들리면 작은 성인상을 보고 어머니 목소리를 떠올리면 모든 게 진정돼요. 믿는 사람도 안 믿는 사람도 존중하지만 여기 위에서는 겸손해지는 법을 배워요.
 
-071. KAIO: Respeito total, seu Nilson. Então, quinta de manhã, às seis, aqui na pista. Eu pago metade agora, em dinheiro, e a outra metade depois do voo. Está bom assim pra você?
+072. KAIO: Respeito total, seu Nilson. Então, quinta de manhã, às seis, aqui na pista. Eu pago metade agora, em dinheiro, e a outra metade depois do voo. Está bom assim pra você?
      카이우: 전적으로 존중해요, 니우송 씨. 그럼 목요일 아침 여섯 시에 여기 활주로에서요. 반은 지금 현금으로 내고 나머지 반은 비행 후에 낼게요. 그렇게 괜찮아요?
 
-072. NILSON: Está ótimo. Valeu pela confiança, seu Caio. Só uma coisa: se alguém te perguntar sobre esse voo, é melhor ficar de boca fechada. Tem gente por aqui que não gosta de ver avião pequeno olhando muito pra baixo.
+073. NILSON: Está ótimo. Valeu pela confiança, seu Caio. Só uma coisa: se alguém te perguntar sobre esse voo, é melhor ficar de boca fechada. Tem gente por aqui que não gosta de ver avião pequeno olhando muito pra baixo.
      니우송: 아주 좋아요. 믿어 줘서 고맙습니다, 카이우 씨. 한 가지만요: 누가 이 비행에 대해 물으면 입을 다무는 게 나아요. 여기엔 작은 비행기가 아래를 너무 자세히 보는 걸 싫어하는 사람들이 있어요.
 
-073. KAIO: Entendi. Eu falo a verdade só pra quem precisa, e pra todo o resto eu sou só um consultor chato de logística. Alguém já te perguntou algo parecido?
+074. KAIO: Entendi. Eu falo a verdade só pra quem precisa, e pra todo o resto eu sou só um consultor chato de logística. Alguém já te perguntou algo parecido?
      카이우: 알겠어요. 필요한 사람에게만 사실대로 말하고 나머지에게는 그냥 지루한 물류 컨설턴트예요. 비슷한 걸 물어본 사람이 있었나요?
 
-074. NILSON: Duas semanas atrás, um rapaz de boné amarelo ficou rondando o hangar e perguntando que clientes eu tinha. Eu disse que só levo turista e pescador, e ele foi embora com cara de quem não acreditou.
+075. NILSON: Duas semanas atrás, um rapaz de boné amarelo ficou rondando o hangar e perguntando que clientes eu tinha. Eu disse que só levo turista e pescador, e ele foi embora com cara de quem não acreditou.
      니우송: 이 주 전에 노란 모자를 쓴 청년이 격납고 주변을 돌면서 어떤 손님이 있느냐고 물었어요. 관광객과 낚시꾼만 태운다고 했더니 믿지 않는 얼굴로 가 버렸어요.
 
-075. NILSON: Mais uma coisa que eu sempre digo pra quem voa comigo: o rio muda de cara toda estação. Na seca, aparecem bancos de areia, e na cheia, tudo vira mar. Quem não conhece, se perde fácil.
+076. NILSON: Mais uma coisa que eu sempre digo pra quem voa comigo: o rio muda de cara toda estação. Na seca, aparecem bancos de areia, e na cheia, tudo vira mar. Quem não conhece, se perde fácil.
      니우송: 비행하는 사람에게 늘 하는 말이 하나 더 있어요: 강은 계절마다 얼굴이 바뀌어요. 건기엔 모래톱이 나타나고 우기엔 모든 게 바다가 돼요. 모르는 사람은 쉽게 길을 잃어요.
 
-076. KAIO: Então eu preciso de um piloto que conheça cada curva, e que também saiba quando não olhar. Você me parece essa pessoa, seu Nilson, e é por isso que eu escolhi você.
+077. KAIO: Então eu preciso de um piloto que conheça cada curva, e que também saiba quando não olhar. Você me parece essa pessoa, seu Nilson, e é por isso que eu escolhi você.
      카이우: 그럼 모든 굽이를 알고 언제 보지 말아야 하는지도 아는 조종사가 필요해요. 당신이 그런 사람 같고 그래서 당신을 골랐어요, 니우송 씨.
 
-077. NILSON: Fico lisonjeado. Mas, olha, eu aviso: se alguém me perguntar, eu falo a verdade. Eu não minto pra ninguém, é uma regra que a minha mãe me ensinou. Só não conto tudo, e ninguém me pergunta tudo.
+078. NILSON: Fico lisonjeado. Mas, olha, eu aviso: se alguém me perguntar, eu falo a verdade. Eu não minto pra ninguém, é uma regra que a minha mãe me ensinou. Só não conto tudo, e ninguém me pergunta tudo.
      니우송: 영광이에요. 근데 말씀드릴게요: 누가 물으면 저는 사실대로 말해요. 누구에게도 거짓말 안 하는데 어머니가 가르쳐 주신 규칙이에요. 다만 전부 말하지는 않고 아무도 전부를 묻지 않아요.
 
-078. KAIO: Boa regra pra um piloto e pra um consultor. Falar só a verdade, e escolher bem qual parte dela. Eu volto na quinta, e desta vez eu trago o cartão de visita e um café, que o seu está horrível.
+079. KAIO: Boa regra pra um piloto e pra um consultor. Falar só a verdade, e escolher bem qual parte dela. Eu volto na quinta, e desta vez eu trago o cartão de visita e um café, que o seu está horrível.
      카이우: 조종사와 컨설턴트에게 좋은 규칙이네요. 사실만 말하고 그중 어느 부분을 말할지 잘 고르는 것. 목요일에 다시 올게요, 이번엔 명함이랑 커피를 가져올게요, 당신 커피는 끔찍하거든요.
 
 
 ### 장면 6 — 마나우스 호텔 방, 오후 5시 (엘레나의 평가)
-079. KAIO: Dona Helena, voltei pro hotel e posso reportar. A cobertura funcionou com o Tião, com a atendente, com o homem do jurídico e com o piloto. Mas teve um ponto que me preocupou.
+080. KAIO: Dona Helena, voltei pro hotel e posso reportar. A cobertura funcionou com o Tião, com a atendente, com o homem do jurídico e com o piloto. Mas teve um ponto que me preocupou.
      카이우: 엘레나 팀장님, 호텔로 돌아와서 보고드릴 수 있어요. 티앙, 접수 직원, 법무팀 남자, 조종사에게 커버가 통했어요. 하지만 마음에 걸리는 점이 하나 있었어요.
 
-080. HELENA: Diga, Kaio. Mas diga com calma, na ordem em que aconteceu. Eu quero saber o que foi dito, não o que você sentiu, e depois a gente conversa do sentimento.
+081. HELENA: Diga, Kaio. Mas diga com calma, na ordem em que aconteceu. Eu quero saber o que foi dito, não o que você sentiu, e depois a gente conversa do sentimento.
      엘레나: 말해요, 카이우. 하지만 일어난 순서대로 차분하게요. 느낀 게 아니라 말해진 걸 알고 싶고, 감정은 그다음에 얘기해요.
 
-081. KAIO: O Fábio, do jurídico, queria saber exatamente com quem eu tinha falado no andar de cima. Pra um cafezinho, ele foi curioso demais, e ele também mencionou que o Tião é "assustado demais". Como ele sabe?
+082. KAIO: O Fábio, do jurídico, queria saber exatamente com quem eu tinha falado no andar de cima. Pra um cafezinho, ele foi curioso demais, e ele também mencionou que o Tião é "assustado demais". Como ele sabe?
      카이우: 법무팀의 파비우가 위층에서 정확히 누구와 얘기했는지 알고 싶어 했어요. 커피 한 잔치고는 너무 궁금해했고 티앙이 '너무 겁이 많다'고도 말했어요. 그걸 어떻게 알죠?
 
-082. HELENA: Pode ser comentário de corredor, e pode ser alguém que observa o Tião. O Tadeu vai descobrir. Por enquanto, não faça nada que mostre que você ligou os pontos, e continue sendo o consultor chato de logística.
+083. HELENA: Pode ser comentário de corredor, e pode ser alguém que observa o Tião. O Tadeu vai descobrir. Por enquanto, não faça nada que mostre que você ligou os pontos, e continue sendo o consultor chato de logística.
      엘레나: 복도 얘기일 수도 있고 티앙을 관찰하는 사람일 수도 있어요. 타데우가 알아낼 거예요. 당장은 점을 연결했다는 걸 보여 주는 행동은 하지 말고 지루한 물류 컨설턴트로 계속 있어요.
 
-083. TADEU: Achei o Fábio. Fábio Siqueira Duarte, advogado do IFAN faz quatro anos, sem nada estranho no histórico. Mas, olha que trem: o sobrenome Duarte é o mesmo da dona Helena, e eu acho engraçado, só isso.
+084. TADEU: Achei o Fábio. Fábio Siqueira Duarte, advogado do IFAN faz quatro anos, sem nada estranho no histórico. Mas, olha que trem: o sobrenome Duarte é o mesmo da dona Helena, e eu acho engraçado, só isso.
      타데우: 파비우를 찾았어. 파비우 시케이라 두아르치, IFAN 변호사 사 년차이고 이력에 이상한 건 없어. 근데 이거 봐, 두아르치라는 성이 엘레나 팀장님이랑 같아서 재밌다고 생각해, 그뿐이야.
 
-084. HELENA: Duarte é sobrenome de meio Brasil, Tadeu, e eu não tenho primo no IFAN, nem em Manaus. Guarde a piada pro almoço e foque no que importa. Kaio, o que mais você precisa?
+085. HELENA: Duarte é sobrenome de meio Brasil, Tadeu, e eu não tenho primo no IFAN, nem em Manaus. Guarde a piada pro almoço e foque no que importa. Kaio, o que mais você precisa?
      엘레나: 두아르치는 브라질 절반이 쓰는 성이에요, 타데우, 저는 IFAN에도 마나우스에도 사촌이 없어요. 농담은 점심에 쓰고 중요한 일에 집중해요. 카이우, 또 뭐가 필요해요?
 
-085. KAIO: Preciso de uma segunda camada de cobertura pro voo de quinta. Se alguém me seguir até o hangar, eu quero que encontre um consultor que realmente faz o que diz que faz, com planilha e mapa de carga.
+086. KAIO: Preciso de uma segunda camada de cobertura pro voo de quinta. Se alguém me seguir até o hangar, eu quero que encontre um consultor que realmente faz o que diz que faz, com planilha e mapa de carga.
      카이우: 목요일 비행을 위한 두 번째 커버 층이 필요해요. 누가 격납고까지 따라오면 말하는 대로 실제로 일하는 컨설턴트, 즉 표와 화물 지도가 있는 사람을 만나게 하고 싶어요.
 
-086. TADEU: Eu monto a planilha hoje à noite, com três rotas de balsa, preço de frete e tudo. Pode ser que o seu trabalho de mentira acabe ficando melhor que o de verdade, e isso é uma ótima cobertura.
+087. TADEU: Eu monto a planilha hoje à noite, com três rotas de balsa, preço de frete e tudo. Pode ser que o seu trabalho de mentira acabe ficando melhor que o de verdade, e isso é uma ótima cobertura.
      타데우: 오늘 밤 세 개의 바지선 경로와 운임까지 표를 만들게. 네 가짜 일이 진짜 일보다 나아질 수도 있는데, 그게 최고의 커버야.
 
-087. HELENA: Uma observação, Kaio, e eu falo como quem já errou: a cobertura não é só papel. É o jeito de andar, o jeito de pedir café, a pressa que você tem ou não tem. Um consultor de logística olha o relógio mais do que você olha.
+088. HELENA: Uma observação, Kaio, e eu falo como quem já errou: a cobertura não é só papel. É o jeito de andar, o jeito de pedir café, a pressa que você tem ou não tem. Um consultor de logística olha o relógio mais do que você olha.
      엘레나: 한 가지 말할게요, 카이우, 이미 틀려 본 사람으로서요: 커버는 서류만이 아니에요. 걷는 방식, 커피를 주문하는 방식, 서두르는 정도예요. 물류 컨설턴트는 당신보다 시계를 더 자주 봐요.
 
-088. KAIO: Anotado. Eu vou olhar mais o relógio, reclamar mais do calor e perguntar mais sobre prazo de entrega. E vou ficar de olho em como as pessoas reagem à Pátio Sul, que é o meu novo sobrenome.
+089. KAIO: Anotado. Eu vou olhar mais o relógio, reclamar mais do calor e perguntar mais sobre prazo de entrega. E vou ficar de olho em como as pessoas reagem à Pátio Sul, que é o meu novo sobrenome.
      카이우: 알겠어요. 시계를 더 보고 더위에 더 불평하고 납기에 대해 더 물어볼게요. 그리고 새 성이 된 파치우 술에 사람들이 어떻게 반응하는지 주시할게요.
 
-089. HELENA: Antes de desligar, quero deixar uma regra escrita na cabeça de vocês dois: cobertura é como um casaco, serve numa estação e não em todas. Se a situação mudar, troquem de casaco, sem apego.
+090. HELENA: Antes de desligar, quero deixar uma regra escrita na cabeça de vocês dois: cobertura é como um casaco, serve numa estação e não em todas. Se a situação mudar, troquem de casaco, sem apego.
      엘레나: 끊기 전에 두 사람 머릿속에 규칙 하나를 새겨 두고 싶어요: 커버는 외투와 같아서 한 계절에는 맞고 모든 계절에는 안 맞아요. 상황이 바뀌면 미련 없이 외투를 바꿔요.
 
-090. TADEU: Anotado, dona Helena. Eu até coloquei um lembrete no meu celular: "trocar de casaco". Só espero que o casaco do Kaio não seja muito pesado pra esse calor de Manaus.
+091. TADEU: Anotado, dona Helena. Eu até coloquei um lembrete no meu celular: "trocar de casaco". Só espero que o casaco do Kaio não seja muito pesado pra esse calor de Manaus.
      타데우: 알겠습니다, 엘레나 팀장님. 휴대폰에 '외투 바꾸기' 알림까지 넣었어요. 카이우의 외투가 마나우스 더위에 너무 무겁지 않기만 바랄게요.
 
 
 ### 장면 7 — 마나우스 호텔 방, 오후 6시 30분 (검사 마를레니 킨탕과의 보안 통화)
-091. HELENA: Kaio, eu coloquei a doutora Marlene Quintão na linha. Ela é a procuradora que cuida de crimes ambientais e de documentos públicos, e eu confio nela. Doutora, este é o Kaio, o nosso homem em Manaus.
+092. HELENA: Kaio, eu coloquei a doutora Marlene Quintão na linha. Ela é a procuradora que cuida de crimes ambientais e de documentos públicos, e eu confio nela. Doutora, este é o Kaio, o nosso homem em Manaus.
      엘레나: 카이우, 마를레니 킨탕 검사님을 연결했어요. 환경 범죄와 공문서 사건을 맡은 검사이고 저는 신뢰해요. 검사님, 이쪽이 마나우스에 있는 우리 사람 카이우입니다.
 
-092. MARLENE: Boa tarde, Kaio. Eu li o resumo que a Helena mandou. Vou ser direta, porque tenho pouco tempo: se o parecer técnico do funcionário foi alterado depois de assinado, isso pode ser falsidade ideológica.
+093. MARLENE: Boa tarde, Kaio. Eu li o resumo que a Helena mandou. Vou ser direta, porque tenho pouco tempo: se o parecer técnico do funcionário foi alterado depois de assinado, isso pode ser falsidade ideológica.
      마를레니: 안녕하세요, 카이우. 엘레나가 보낸 요약을 읽었어요. 시간이 없으니 직설적으로 말할게요: 직원의 기술 의견서가 서명된 뒤에 바뀌었다면 이는 허위 공문서 작성일 수 있어요.
 
-093. KAIO: Boa tarde, doutora. É o que eu penso também. O funcionário guardou a cópia original em casa, e ele tem medo. Eu queria saber como a gente pega essa cópia sem expor o homem.
+094. KAIO: Boa tarde, doutora. É o que eu penso também. O funcionário guardou a cópia original em casa, e ele tem medo. Eu queria saber como a gente pega essa cópia sem expor o homem.
      카이우: 안녕하세요, 검사님. 저도 같은 생각이에요. 직원이 원본 사본을 집에 보관했고 겁을 먹고 있어요. 그 사람을 노출하지 않고 사본을 얻는 방법을 알고 싶어요.
 
-094. MARLENE: Tem um caminho: eu peço, em segredo, uma busca de documentos em nome do Ministério Público, mas só depois de ter um motivo mais forte. Por enquanto, a cópia tem de ficar guardada onde está, com a data comprovada.
+095. MARLENE: Tem um caminho: eu peço, em segredo, uma busca de documentos em nome do Ministério Público, mas só depois de ter um motivo mais forte. Por enquanto, a cópia tem de ficar guardada onde está, com a data comprovada.
      마를레니: 방법이 있어요: 검찰 명의로 비밀리에 문서 수색을 요청하는 건데 더 강한 이유가 생긴 뒤에만요. 지금은 사본이 있는 곳에 날짜가 입증된 채로 보관돼야 해요.
 
-095. HELENA: Doutora, o problema é o tempo. Já tem gente seguindo o Kaio, e já chegou mensagem ameaçadora. Eu tenho medo de que o funcionário seja o próximo alvo, e não o último.
+096. HELENA: Doutora, o problema é o tempo. Já tem gente seguindo o Kaio, e já chegou mensagem ameaçadora. Eu tenho medo de que o funcionário seja o próximo alvo, e não o último.
      엘레나: 검사님, 문제는 시간이에요. 이미 카이우를 따라붙는 사람들이 있고 위협 메시지도 왔어요. 그 직원이 마지막이 아니라 다음 표적이 될까 봐 두려워요.
 
-096. MARLENE: Eu entendo. Então vamos fazer assim: o Kaio tira uma foto da caixa sem tocar em nada, com a data e o jornal do dia ao lado, só pra provar que o documento existia hoje. E a gente protege o homem.
+097. MARLENE: Eu entendo. Então vamos fazer assim: o Kaio tira uma foto da caixa sem tocar em nada, com a data e o jornal do dia ao lado, só pra provar que o documento existia hoje. E a gente protege o homem.
      마를레니: 이해해요. 그럼 이렇게 하죠: 카이우가 아무것도 만지지 않고 그날 날짜와 신문이 옆에 있는 상자 사진을 찍어서 문서가 오늘 존재했음을 증명해요. 그리고 그 사람을 보호하죠.
 
-097. KAIO: Uma foto com jornal, tipo prova de vida de documento. Eu gosto da ideia, doutora. Só que a visita à casa dele precisa ser discreta, e o prédio pode ter olhos em volta.
+098. KAIO: Uma foto com jornal, tipo prova de vida de documento. Eu gosto da ideia, doutora. Só que a visita à casa dele precisa ser discreta, e o prédio pode ter olhos em volta.
      카이우: 신문과 같이 찍는 사진, 문서의 생존 증명 같은 거네요. 아이디어 마음에 들어요, 검사님. 다만 집 방문은 눈에 띄지 않아야 하고 건물 주위에 눈이 있을 수 있어요.
 
-098. MARLENE: Vá como técnico de internet, ou entregador de farmácia, qualquer coisa que o vizinho aceite sem pensar. E, por favor, me diga logo que tiver o número de protocolo completo, porque ele vai ser a chave.
+099. MARLENE: Vá como técnico de internet, ou entregador de farmácia, qualquer coisa que o vizinho aceite sem pensar. E, por favor, me diga logo que tiver o número de protocolo completo, porque ele vai ser a chave.
      마를레니: 인터넷 기사나 약국 배달원처럼 이웃이 별생각 없이 받아들일 신분으로 가세요. 그리고 전체 접수 번호를 확보하면 바로 말씀해 주세요, 그게 열쇠가 될 테니까요.
 
-099. HELENA: Eu preparo a roupa e a mochila com o logotipo da empresa de internet. O Tadeu faz o crachá, e o Kaio entra pelos fundos, na hora do jornal da noite, quando todo mundo está na frente da televisão.
+100. HELENA: Eu preparo a roupa e a mochila com o logotipo da empresa de internet. O Tadeu faz o crachá, e o Kaio entra pelos fundos, na hora do jornal da noite, quando todo mundo está na frente da televisão.
      엘레나: 제가 옷과 인터넷 회사 로고가 있는 가방을 준비할게요. 타데우가 출입증을 만들고, 카이우는 모두가 텔레비전 앞에 있는 저녁 뉴스 시간에 뒷문으로 들어가요.
 
-100. MARLENE: Ótimo. E um aviso, Kaio: eu não posso proteger ninguém que entre numa casa sem autorização. Se alguém reclamar, você é um técnico que bateu na porta errada, e eu nunca ouvi falar disso.
+101. MARLENE: Ótimo. E um aviso, Kaio: eu não posso proteger ninguém que entre numa casa sem autorização. Se alguém reclamar, você é um técnico que bateu na porta errada, e eu nunca ouvi falar disso.
      마를레니: 좋아요. 그리고 경고 하나, 카이우: 허가 없이 집에 들어간 사람은 보호할 수 없어요. 누가 항의하면 당신은 엉뚱한 집 문을 두드린 기사이고 저는 그런 얘기를 들은 적이 없어요.
 
-101. KAIO: Entendido, doutora. Eu não vou entrar sem ser convidado, eu só vou bater e pedir licença. O seu Tião vai abrir a porta pra mim, e eu fico do lado de fora, só olhando a caixa que ele me mostrar.
+102. KAIO: Entendido, doutora. Eu não vou entrar sem ser convidado, eu só vou bater e pedir licença. O seu Tião vai abrir a porta pra mim, e eu fico do lado de fora, só olhando a caixa que ele me mostrar.
      카이우: 알겠습니다, 검사님. 초대받지 않고는 들어가지 않고 두드리고 허락을 구할 겁니다. 티앙 씨가 문을 열어 줄 거고 저는 그가 보여 주는 상자만 바깥에서 볼게요.
 
-102. MARLENE: Perfeito, assim eu consigo defender o procedimento. Eu volto a ligar quando tiver notícia da corregedoria do instituto, porque eu quero saber quem do jurídico anda fazendo perguntas demais.
+103. MARLENE: Perfeito, assim eu consigo defender o procedimento. Eu volto a ligar quando tiver notícia da corregedoria do instituto, porque eu quero saber quem do jurídico anda fazendo perguntas demais.
      마를레니: 완벽해요, 그렇게 하면 절차를 변호할 수 있어요. 연구소 감사실 소식이 있으면 다시 연락할게요, 법무팀에서 질문을 너무 많이 하고 다니는 사람이 누군지 알고 싶어서요.
 
-103. KAIO: O Fábio, doutora. Fábio Siqueira Duarte. Pode ser só curiosidade, mas a gente prefere saber. Obrigado pela ajuda, e desculpe interromper a sua tarde.
+104. KAIO: O Fábio, doutora. Fábio Siqueira Duarte. Pode ser só curiosidade, mas a gente prefere saber. Obrigado pela ajuda, e desculpe interromper a sua tarde.
      카이우: 파비우예요, 검사님. 파비우 시케이라 두아르치. 그냥 호기심일 수도 있지만 알아 두는 게 좋아요. 도움 감사드리고 오후를 방해해 죄송해요.
 
-104. MARLENE: Não se desculpe, Kaio. Esse caso é o motivo pelo qual eu escolhi a profissão. Boa sorte, e lembrem: documento sozinho não condena ninguém, é preciso uma pessoa disposta a testemunhar.
+105. MARLENE: Não se desculpe, Kaio. Esse caso é o motivo pelo qual eu escolhi a profissão. Boa sorte, e lembrem: documento sozinho não condena ninguém, é preciso uma pessoa disposta a testemunhar.
      마를레니: 사과하지 마세요, 카이우. 이 사건이 제가 이 직업을 선택한 이유예요. 행운을 빌어요, 그리고 기억하세요: 문서 혼자서는 누구도 유죄로 만들지 못해요, 증언할 의지가 있는 사람이 필요해요.
 
 
 ### 장면 8 — 마나우스 구시가 식당, 오후 8시 (티앙의 비공식 저녁)
-105. TIÃO: Obrigado por me convidar, seu... seu Caio. Eu pedi pra minha vizinha ficar com o gato, e vim de ônibus, como o senhor pediu. Aqui a comida é boa e é barata, e eu venho aqui às vezes com a minha Lúcia.
+106. TIÃO: Obrigado por me convidar, seu... seu Caio. Eu pedi pra minha vizinha ficar com o gato, e vim de ônibus, como o senhor pediu. Aqui a comida é boa e é barata, e eu venho aqui às vezes com a minha Lúcia.
      티앙: 초대해 주셔서 고맙습니다, 카이우 씨. 이웃에게 고양이를 맡기고 말씀하신 대로 버스로 왔어요. 여기는 음식이 좋고 싸서 가끔 아내 루시아와 와요.
 
-106. KAIO: Seu Tião, aqui eu sou só um consultor que quer jantar com o homem que lhe explicou o procedimento do instituto. Eu pedi um peixe pra mim e um pra você, e uma jarra de suco de cajá.
+107. KAIO: Seu Tião, aqui eu sou só um consultor que quer jantar com o homem que lhe explicou o procedimento do instituto. Eu pedi um peixe pra mim e um pra você, e uma jarra de suco de cajá.
      카이우: 티앙 씨, 여기서 저는 연구소 절차를 설명해 준 분과 저녁을 먹고 싶은 컨설턴트일 뿐이에요. 제 몫과 당신 몫으로 생선을 시켰고 카자 주스 한 병도요.
 
-107. TIÃO: Obrigado. Eu fico mais à vontade assim. E, olhe, no escritório eu fiz de conta que não conhecia o senhor, e acho que deu certo, porque o Fábio do jurídico nem me olhou.
+108. TIÃO: Obrigado. Eu fico mais à vontade assim. E, olhe, no escritório eu fiz de conta que não conhecia o senhor, e acho que deu certo, porque o Fábio do jurídico nem me olhou.
      티앙: 감사합니다. 이렇게 하니 더 편해요. 그리고 사무실에서는 당신을 모르는 척했고, 잘된 것 같아요, 법무팀 파비우가 저를 쳐다보지도 않았거든요.
 
-108. KAIO: Você agiu muito bem. Mas me diga uma coisa, e fale só o que se sentir confortável: aquele processo do Rio Preto, o número de protocolo foi normal? Quando eu li o alvará, a data me pareceu estranha.
+109. KAIO: Você agiu muito bem. Mas me diga uma coisa, e fale só o que se sentir confortável: aquele processo do Rio Preto, o número de protocolo foi normal? Quando eu li o alvará, a data me pareceu estranha.
      카이우: 아주 잘하셨어요. 하나 말씀해 주세요, 편안한 만큼만요: 리우 프레투 건의 접수 번호는 정상이었나요? 허가서를 읽었을 때 날짜가 이상해 보였어요.
 
-109. TIÃO: Estranha é pouco, moço. O número de protocolo daquele processo foi reservado antes da data do pedido. Eu nunca tinha visto isso em trinta anos de serviço, e eu até perguntei pro meu chefe, que mandou eu ficar quieto.
+110. TIÃO: Estranha é pouco, moço. O número de protocolo daquele processo foi reservado antes da data do pedido. Eu nunca tinha visto isso em trinta anos de serviço, e eu até perguntei pro meu chefe, que mandou eu ficar quieto.
      티앙: 이상하다는 말로는 부족해요, 젊은이. 그 건의 접수 번호는 신청 날짜보다 먼저 예약돼 있었어요. 삼십 년 근무하면서 본 적이 없고 상사에게 물었더니 가만히 있으라고 했어요.
 
-110. KAIO: Quer dizer que alguém já tinha o número antes de o pedido existir. Isso significa que o processo foi montado de trás pra frente: primeiro a conclusão, depois a papelada.
+111. KAIO: Quer dizer que alguém já tinha o número antes de o pedido existir. Isso significa que o processo foi montado de trás pra frente: primeiro a conclusão, depois a papelada.
      카이우: 그러니까 신청이 존재하기도 전에 누군가 번호를 가지고 있었다는 거네요. 절차가 거꾸로 만들어졌다는 뜻이에요: 먼저 결론, 그다음에 서류.
 
-111. TIÃO: É isso aí. E tem mais: o parecer técnico que eu escrevi tinha duas páginas, mas no processo final aparece com quatro, e as duas páginas novas têm um parágrafo que eu nunca escrevi.
+112. TIÃO: É isso aí. E tem mais: o parecer técnico que eu escrevi tinha duas páginas, mas no processo final aparece com quatro, e as duas páginas novas têm um parágrafo que eu nunca escrevi.
      티앙: 바로 그거예요. 더 있어요: 제가 쓴 기술 의견서는 두 쪽이었는데 최종 서류에는 네 쪽이고, 새 두 쪽에는 제가 쓰지 않은 단락이 있어요.
 
-112. KAIO: Seu Tião, isso é muito sério. Alguém alterou o seu parecer e colocou o seu nome em cima. O senhor ainda tem a cópia original, aquela que o senhor entregou ao chefe?
+113. KAIO: Seu Tião, isso é muito sério. Alguém alterou o seu parecer e colocou o seu nome em cima. O senhor ainda tem a cópia original, aquela que o senhor entregou ao chefe?
      카이우: 티앙 씨, 이건 아주 심각해요. 누군가 의견서를 고치고 당신 이름을 위에 얹었어요. 상사에게 제출한 그 원본 사본을 아직 갖고 계세요?
 
-113. TIÃO: Tenho, num envelope dentro de uma caixa de sapato, debaixo da cama. A minha esposa sempre dizia que eu guardava papel demais, e agora, olha, o vício serviu pra alguma coisa.
+114. TIÃO: Tenho, num envelope dentro de uma caixa de sapato, debaixo da cama. A minha esposa sempre dizia que eu guardava papel demais, e agora, olha, o vício serviu pra alguma coisa.
      티앙: 있어요, 구두 상자 안 봉투에 침대 밑에요. 아내가 늘 서류를 너무 많이 모은다고 했는데 이제 그 버릇이 뭔가에 쓸모가 있네요.
 
-114. KAIO: Guarde essa caixa com a sua vida, e não conte a ninguém, nem pro vizinho. Daqui a pouco eu mando alguém de confiança pra copiar o documento sem tirar de casa. Combinado?
+115. KAIO: Guarde essa caixa com a sua vida, e não conte a ninguém, nem pro vizinho. Daqui a pouco eu mando alguém de confiança pra copiar o documento sem tirar de casa. Combinado?
      카이우: 그 상자를 목숨처럼 지키시고 아무에게도 말하지 마세요, 이웃에게도요. 곧 믿을 만한 사람을 보내 집에서 가져가지 않고 문서를 복사하게 할게요. 괜찮으시죠?
 
-115. TIÃO: Combinado. Mas eu quero falar a verdade pro senhor: eu estou com medo de ficar de boca fechada o tempo todo, porque sozinho em casa eu penso demais. Às vezes eu penso em largar tudo.
+116. TIÃO: Combinado. Mas eu quero falar a verdade pro senhor: eu estou com medo de ficar de boca fechada o tempo todo, porque sozinho em casa eu penso demais. Às vezes eu penso em largar tudo.
      티앙: 알겠어요. 하지만 사실대로 말하면, 계속 입을 다물고 있는 게 두려워요, 혼자 집에 있으면 생각이 너무 많아져요. 가끔은 모든 걸 놓아 버리고 싶어요.
 
-116. KAIO: Entendo, seu Tião. Mas largar tudo agora seria dar razão pra quem quer que o senhor desapareça. A sua cópia vale mais do que o senhor imagina. Eu volto aqui amanhã, e a gente come outro peixe.
+117. KAIO: Entendo, seu Tião. Mas largar tudo agora seria dar razão pra quem quer que o senhor desapareça. A sua cópia vale mais do que o senhor imagina. Eu volto aqui amanhã, e a gente come outro peixe.
      카이우: 이해해요, 티앙 씨. 하지만 지금 놓아 버리면 당신이 사라지기를 바라는 사람들 말이 맞다고 해 주는 거예요. 당신의 사본은 생각보다 가치가 있어요. 내일 다시 오고 또 생선을 먹어요.
 
 
 ### 장면 9 — 마나우스 호텔 방, 밤 11시 (낯선 메시지)
-117. KAIO: Tadeu, acabei de voltar do jantar, e o seu Tião tem uma cópia do parecer original, guardada numa caixa de sapato. Isso é uma prova de adulteração de documento público, e podemos usar.
+118. KAIO: Tadeu, acabei de voltar do jantar, e o seu Tião tem uma cópia do parecer original, guardada numa caixa de sapato. Isso é uma prova de adulteração de documento público, e podemos usar.
      카이우: 타데우, 저녁 식사에서 막 돌아왔는데 티앙 씨는 원본 의견서 사본을 구두 상자에 보관하고 있어. 공문서 변조 증거이고 우리가 쓸 수 있어.
 
-118. TADEU: Arretado! Mas escuta, eu tenho uma notícia ruim: depois que você saiu do IFAN, o celular da sua cobertura, aquele da Pátio Sul, recebeu uma mensagem de um número que eu não conheço.
+119. TADEU: Arretado! Mas escuta, eu tenho uma notícia ruim: depois que você saiu do IFAN, o celular da sua cobertura, aquele da Pátio Sul, recebeu uma mensagem de um número que eu não conheço.
      타데우: 대단해! 근데 들어 봐, 나쁜 소식이 있어: 네가 IFAN에서 나온 뒤 파치우 술 커버용 휴대폰이 모르는 번호로 메시지를 받았어.
 
-119. KAIO: Mensagem? Mas esse número só foi dado pra três pessoas: o Tião, o Nilson e a recepcionista do IFAN. O que diz a mensagem, Tadeu? Lê pra mim, palavra por palavra.
+120. KAIO: Mensagem? Mas esse número só foi dado pra três pessoas: o Tião, o Nilson e a recepcionista do IFAN. O que diz a mensagem, Tadeu? Lê pra mim, palavra por palavra.
      카이우: 메시지? 그 번호는 세 사람에게만 줬는데: 티앙, 니우송, IFAN 접수 직원이야. 메시지가 뭐라고 해, 타데우? 한 단어씩 읽어 줘.
 
-120. TADEU: Diz assim: "Bem-vindo a Manaus, seu Caio. Consultor de logística é uma profissão interessante. Cuidado com os voos de quinta". Não tem assinatura, e o número é de um chip pré-pago.
+121. TADEU: Diz assim: "Bem-vindo a Manaus, seu Caio. Consultor de logística é uma profissão interessante. Cuidado com os voos de quinta". Não tem assinatura, e o número é de um chip pré-pago.
      타데우: 이렇게 써 있어: '마나우스에 오신 걸 환영합니다, 카이우 씨. 물류 컨설턴트는 흥미로운 직업이죠. 목요일 비행 조심하세요'. 서명은 없고 번호는 선불 칩이야.
 
-121. HELENA: Como eles sabem do voo? Esse combinado foi feito hoje de tarde, num hangar pequeno, só com o piloto. Isso quer dizer que alguém ouviu, e o piloto, ou alguém perto dele, está na lista dos outros.
+122. HELENA: Como eles sabem do voo? Esse combinado foi feito hoje de tarde, num hangar pequeno, só com o piloto. Isso quer dizer que alguém ouviu, e o piloto, ou alguém perto dele, está na lista dos outros.
      엘레나: 어떻게 비행을 알죠? 그 약속은 오늘 오후 작은 격납고에서 조종사하고만 했어요. 누군가 들었다는 뜻이고 조종사나 가까운 사람이 그들 명단에 있다는 거예요.
 
-122. KAIO: Ou o hangar tem escuta, ou o Nilson contou sem querer pra alguém, e eu não quero acreditar que ele traiu. Ele me pareceu um homem honesto, desses que rezam antes de decolar.
+123. KAIO: Ou o hangar tem escuta, ou o Nilson contou sem querer pra alguém, e eu não quero acreditar que ele traiu. Ele me pareceu um homem honesto, desses que rezam antes de decolar.
      카이우: 격납고에 도청이 있거나 니우송이 무심코 누군가에게 말했을 수 있어요. 그가 배신했다고 믿고 싶지 않아요. 이륙 전에 기도하는 정직한 사람처럼 보였거든요.
 
-123. HELENA: Honestidade e pressão do outro lado são coisas diferentes, Kaio. Mas eu concordo, ainda não dá pra concluir. Cancele o voo da quinta, ou mude o horário sem avisar o piloto até a véspera.
+124. HELENA: Honestidade e pressão do outro lado são coisas diferentes, Kaio. Mas eu concordo, ainda não dá pra concluir. Cancele o voo da quinta, ou mude o horário sem avisar o piloto até a véspera.
      엘레나: 정직함과 반대쪽의 압박은 다른 거예요, 카이우. 하지만 동의해요, 아직 결론을 내릴 순 없어요. 목요일 비행을 취소하거나 전날까지 조종사에게 알리지 않고 시간을 바꿔요.
 
-124. KAIO: Eu prefiro não cancelar. Se eu desistir, eles vão saber que a mensagem funcionou, e eu perco a vantagem. Posso mudar o horário pra três da tarde e ficar de olho em quem aparece antes de mim.
+125. KAIO: Eu prefiro não cancelar. Se eu desistir, eles vão saber que a mensagem funcionou, e eu perco a vantagem. Posso mudar o horário pra três da tarde e ficar de olho em quem aparece antes de mim.
      카이우: 취소는 안 하고 싶어요. 포기하면 메시지가 먹혔다는 걸 알 테고 이점을 잃어요. 시간을 오후 세 시로 바꾸고 나보다 먼저 누가 나타나는지 지켜볼 수 있어요.
 
-125. HELENA: Isso pode dar certo, mas também pode dar errado, e se der errado eu não quero você sozinho no ar. Leve o Tadeu pelo telefone o tempo todo, e combine um sinal de emergência com o piloto, uma palavra comum.
+126. HELENA: Isso pode dar certo, mas também pode dar errado, e se der errado eu não quero você sozinho no ar. Leve o Tadeu pelo telefone o tempo todo, e combine um sinal de emergência com o piloto, uma palavra comum.
      엘레나: 잘될 수도 있지만 잘못될 수도 있고, 잘못되면 당신이 혼자 하늘에 있는 건 싫어요. 내내 타데우를 전화로 연결해 두고 조종사와 평범한 단어로 된 비상 신호를 정해요.
 
-126. TADEU: Eu sugiro "peixe frito". Se um de vocês disser "hoje tem peixe frito", é sinal de pouso imediato. Ninguém desconfia de uma conversa sobre almoço, ainda mais num hangar na hora do calor.
+127. TADEU: Eu sugiro "peixe frito". Se um de vocês disser "hoje tem peixe frito", é sinal de pouso imediato. Ninguém desconfia de uma conversa sobre almoço, ainda mais num hangar na hora do calor.
      타데우: 나는 '튀긴 생선'을 제안해. 둘 중 하나가 '오늘은 튀긴 생선이 있어'라고 하면 즉시 착륙 신호야. 점심 얘기는 아무도 의심하지 않아, 더운 시간 격납고에서는 더욱더.
 
-127. KAIO: Gostei do peixe frito. E eu não vou responder à mensagem, nem apagar, pra deixar o número guardado. Boa noite, dona Helena. Boa noite, Tadeu. Amanhã eu escrevo o relatório completo.
+128. KAIO: Gostei do peixe frito. E eu não vou responder à mensagem, nem apagar, pra deixar o número guardado. Boa noite, dona Helena. Boa noite, Tadeu. Amanhã eu escrevo o relatório completo.
      카이우: 튀긴 생선 마음에 들어. 그리고 메시지에 답하지도 지우지도 않고 번호를 보관해 둘게요. 안녕히 주무세요, 엘레나 팀장님. 잘 자, 타데우. 내일 완전한 보고서를 쓸게요.
 
-128. NEIDE: Alô, Kaio? Meu filho, você comeu? Eu sei que é tarde, mas eu sonhei contigo numa canoa, com um chapéu enorme, e acordei com o coração apertado. Me diz que você está bem, pelo amor de Deus.
+129. NEIDE: Alô, Kaio? Meu filho, você comeu? Eu sei que é tarde, mas eu sonhei contigo numa canoa, com um chapéu enorme, e acordei com o coração apertado. Me diz que você está bem, pelo amor de Deus.
      네이지: 여보세요, 카이우? 아들, 밥 먹었니? 늦은 거 아는데 네가 커다란 모자를 쓰고 카누에 있는 꿈을 꾸고 마음이 답답해서 깼어. 제발 괜찮다고 말해 줘.
 
-129. KAIO: Mãe, eu estou bem, eu jantei peixe com um colega e estou indo dormir. Foi só um sonho. Mas, agora que a senhora falou, amanhã eu compro um chapéu de palha pra me proteger do sol.
+130. KAIO: Mãe, eu estou bem, eu jantei peixe com um colega e estou indo dormir. Foi só um sonho. Mas, agora que a senhora falou, amanhã eu compro um chapéu de palha pra me proteger do sol.
      카이우: 엄마, 저 괜찮아요, 동료랑 생선 저녁 먹었고 자러 가요. 그냥 꿈이에요. 근데 엄마가 말씀하시니 내일 햇빛을 막을 밀짚모자를 하나 살게요.
 
-130. NEIDE: Compra, e passa protetor. Eu acendi uma vela pra Nossa Senhora hoje, pedindo pelo teu trabalho, e eu sei que você diz que é só comércio, mas mãe sente. Boa noite, meu filho, que Deus te proteja.
+131. NEIDE: Compra, e passa protetor. Eu acendi uma vela pra Nossa Senhora hoje, pedindo pelo teu trabalho, e eu sei que você diz que é só comércio, mas mãe sente. Boa noite, meu filho, que Deus te proteja.
      네이지: 사고 선크림도 발라. 오늘 성모님께 네 일을 위해 초를 켰어, 그냥 무역이라고 말하지만 엄마는 느낀단다. 잘 자, 아들, 하느님이 지켜 주시길.
 
 

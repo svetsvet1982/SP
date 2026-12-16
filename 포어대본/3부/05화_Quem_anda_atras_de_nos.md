@@ -4,7 +4,7 @@
 > - 무대: 상루이스(마라냥)의 항구 부두, 구시가지, 바, 석유 서비스사 사무실, 하숙집 · 시점/날짜: 3부 1막 후반, 수요일 아침부터 밤까지(4화 다음 날)
 > - 등장인물: KAIO, VERA LÚCIA, HELENA(전화), TADEU(전화), SEU BENEDITO(하역 노동자, 단역), ADEMIR(바 주인, 단역), ANSELMO PIRES, DONA RAIMUNDA, CÁSSIO(문자만)
 > - 난이도: B1- · 첩보 기술: 감시탐지 경로(rota de detecção de vigilância) — 일부러 동선을 꺾고 멈추고 되돌아가 같은 사람이 세 번 보이는지 확인하는 방법 · 일상 대화 장면: 장면 5(바에서 축구 중계 논쟁, 구어체 리듬·유머), 장면 8(하숙집 저녁, 종교 일화)
-> - 말투·방언 포인트: 마라냥 사람(아데미르, 라이문다)은 부드러운 북동부풍, 베라는 표준에 가깝고, 카이우는 리우("mermão", "pô", "caraca"), 엘레나는 미나스("uai", "trem"), 타데우는 페르남부쿠("oxente", "visse?")
+> - 말투·방언 포인트: 마라냥 사람(아데미르, 하이문다)은 부드러운 북동부풍, 베라는 표준에 가깝고, 카이우는 리우("mermão", "pô", "caraca"), 엘레나는 미나스("uai", "trem"), 타데우는 페르남부쿠("oxente", "visse?")
 
 ## 핵심 표현
 - **estar na cola de alguém** — 누구 뒤를 바짝 쫓아다니다
@@ -34,25 +34,25 @@
      베라: 가져왔고, 한 가족을 통째로 지킬 선크림도 챙겼어요. 저는 이곳 사람이니까 상루이스 햇볕이 자기가 세다고 생각하는 사람을 봐주지 않는다는 걸 알아요.
 
 003. RAIMUNDA: Bom dia de novo, meus filhos! Hoje eu fiz cuscuz com ovo, porque quem vai pra rua precisa de comida de verdade. Tem café, tem suco de cupuaçu e tem até um bolinho de arroz pra levar.
-     라이문다: 다시 좋은 아침이에요, 얘들아! 오늘은 달걀 곁들인 쿠스쿠스를 했어요, 거리로 나갈 사람은 제대로 된 음식을 먹어야 하니까요. 커피도, 쿠푸아수 주스도, 가져갈 쌀 과자도 있어요.
+     하이문다: 다시 좋은 아침이에요, 얘들아! 오늘은 달걀 곁들인 쿠스쿠스를 했어요, 거리로 나갈 사람은 제대로 된 음식을 먹어야 하니까요. 커피도, 쿠푸아수 주스도, 가져갈 쌀 과자도 있어요.
 
 004. KAIO: A senhora é um anjo, Dona Raimunda. Mas olha, hoje a gente volta tarde. Não precisa esperar a gente acordada pra abrir a porta.
-     카이우: 부인은 천사세요, 라이문다 부인. 그런데 오늘은 늦게 돌아와요. 문 열어 주려고 깨어 계시지 않아도 돼요.
+     카이우: 부인은 천사세요, 하이문다 부인. 그런데 오늘은 늦게 돌아와요. 문 열어 주려고 깨어 계시지 않아도 돼요.
 
 005. RAIMUNDA: Eu espero sim, porque eu não durmo bem quando tem hóspede na rua. É o costume de quem já criou filho. Vocês vão pra onde, se eu posso saber?
-     라이문다: 기다릴 거예요. 손님이 밖에 있으면 잠을 잘 못 자거든요, 자식 키운 사람의 버릇이에요. 어디 가시는데요, 여쭤봐도 된다면요?
+     하이문다: 기다릴 거예요. 손님이 밖에 있으면 잠을 잘 못 자거든요, 자식 키운 사람의 버릇이에요. 어디 가시는데요, 여쭤봐도 된다면요?
 
 006. VERA: Vamos passear um pouco pelo porto, depois pelo centro histórico. O Kaio nunca viu os azulejos das casas antigas, e eu prometi uma volta de guia turística.
      베라: 항구를 좀 산책하고 구시가지에 갈 거예요. 카이우가 오래된 집들의 아줄레주를 한 번도 못 봤다고 해서 가이드 투어를 약속했어요.
 
 007. RAIMUNDA: Ah, então prestem atenção, que o centro tem muito ladrão de celular. Vira e mexe sai no jornal um turista que perdeu o telefone na Rua Portugal. Olho vivo, viu?
-     라이문다: 아, 그럼 조심하세요, 시내엔 휴대폰 도둑이 많아요. 툭하면 포르투갈 거리에서 폰을 잃어버린 관광객이 신문에 나와요. 정신 바짝 차리세요, 아셨죠?
+     하이문다: 아, 그럼 조심하세요, 시내엔 휴대폰 도둑이 많아요. 툭하면 포르투갈 거리에서 폰을 잃어버린 관광객이 신문에 나와요. 정신 바짝 차리세요, 아셨죠?
 
 008. KAIO: Anotado, dona Raimunda. Eu sou carioca, a senhora sabe, e carioca nasce com um olho no celular e outro no ladrão. Eu já tenho treino.
-     카이우: 적어 뒀어요, 라이문다 부인. 저는 카리오카고, 카리오카는 한 눈은 휴대폰에, 한 눈은 도둑에 두고 태어나요. 훈련은 이미 돼 있어요.
+     카이우: 적어 뒀어요, 하이문다 부인. 저는 카리오카고, 카리오카는 한 눈은 휴대폰에, 한 눈은 도둑에 두고 태어나요. 훈련은 이미 돼 있어요.
 
 009. RAIMUNDA: Então vai com Deus, e quando voltar me conta se gostou do centro. Eu nasci lá, sabia? Naquelas ruas de pedra, eu aprendi a andar de chinelo.
-     라이문다: 그럼 하느님과 함께 가세요, 돌아오면 시내가 마음에 들었는지 말해 줘요. 제가 거기서 태어났거든요, 아세요? 그 돌길에서 슬리퍼를 신고 걷는 걸 배웠어요.
+     하이문다: 그럼 하느님과 함께 가세요, 돌아오면 시내가 마음에 들었는지 말해 줘요. 제가 거기서 태어났거든요, 아세요? 그 돌길에서 슬리퍼를 신고 걷는 걸 배웠어요.
 
 010. VERA: Combinado. Kaio, antes de a gente sair, repasse o plano comigo. Eu não gosto de sair com a cabeça cheia de dúvida.
      베라: 좋아요. 카이우, 나가기 전에 계획을 저와 같이 다시 훑어봐요. 머릿속에 의문이 가득한 채로 나가는 건 싫어요.
@@ -324,57 +324,57 @@
 097. VERA: Obrigada pelo seu tempo, senhor Anselmo. Foi um prazer conhecê-lo pessoalmente.
      베라: 시간 내 주셔서 감사합니다, 안셀무 이사님. 직접 뵙게 되어 즐거웠어요.
 
-### 장면 8 — 하숙집 식당, 저녁 (라이문다가 알려 주는 이야기, 그리고 신앙의 일화)
+### 장면 8 — 하숙집 식당, 저녁 (하이문다가 알려 주는 이야기, 그리고 신앙의 일화)
 098. RAIMUNDA: Graças a Deus vocês voltaram! Eu estava com o coração apertado, parecia que eu ia pegar fogo. Sentem aí, que a janta está pronta: peixe frito, arroz de cuxá e farofa.
-     라이문다: 하느님 감사하게도 돌아오셨네요! 마음이 조이고 불이 나는 것 같았어요. 앉으세요, 저녁이 준비됐어요. 생선튀김, 쿠샤 밥, 파로파예요.
+     하이문다: 하느님 감사하게도 돌아오셨네요! 마음이 조이고 불이 나는 것 같았어요. 앉으세요, 저녁이 준비됐어요. 생선튀김, 쿠샤 밥, 파로파예요.
 
 099. KAIO: A senhora não precisava ficar preocupada. A gente andou o dia todo, e por sorte voltamos inteiros. Mas esse peixe está com um cheiro tão bom que eu esqueço o cansaço.
      카이우: 걱정하지 않으셔도 됐어요. 하루 종일 걸었고 다행히 멀쩡히 돌아왔어요. 그런데 이 생선 냄새가 너무 좋아서 피로를 잊겠어요.
 
 100. RAIMUNDA: Então come, meu filho. Mas eu preciso contar uma coisa. Hoje à tarde veio um homem aqui na porta perguntando sobre os hóspedes. Perguntou quantos eram, de onde vinham, e se estavam sempre juntos.
-     라이문다: 그럼 드세요, 얘야. 그런데 말해 줄 게 있어요. 오늘 오후에 어떤 남자가 문 앞에 와서 손님들에 대해 물었어요. 몇 명인지, 어디서 왔는지, 항상 같이 다니는지 물었어요.
+     하이문다: 그럼 드세요, 얘야. 그런데 말해 줄 게 있어요. 오늘 오후에 어떤 남자가 문 앞에 와서 손님들에 대해 물었어요. 몇 명인지, 어디서 왔는지, 항상 같이 다니는지 물었어요.
 
 101. VERA: Que homem era esse, Dona Raimunda? A senhora lembra como ele era, o que ele vestia, se disse o nome?
-     베라: 어떤 남자였어요, 라이문다 부인? 어떻게 생겼고 뭘 입었는지, 이름을 말했는지 기억하세요?
+     베라: 어떤 남자였어요, 하이문다 부인? 어떻게 생겼고 뭘 입었는지, 이름을 말했는지 기억하세요?
 
 102. RAIMUNDA: Magro, moreno, de boné escuro. Disse que era de uma empresa de pesquisa de turismo, e que estava fazendo um levantamento. Mas eu fiquei com a pulga atrás da orelha, porque ele não tinha crachá nem papel nenhum.
-     라이문다: 마르고 거무스름한 피부에 어두운 모자를 썼어요. 관광 조사 회사 사람이고 설문 중이라고 했는데, 명찰도 서류도 없어서 의심이 갔어요.
+     하이문다: 마르고 거무스름한 피부에 어두운 모자를 썼어요. 관광 조사 회사 사람이고 설문 중이라고 했는데, 명찰도 서류도 없어서 의심이 갔어요.
 
 103. KAIO: A senhora fez bem em desconfiar. E o que a senhora respondeu pra ele?
      카이우: 의심하신 건 잘하셨어요. 그래서 그 남자에게 뭐라고 답하셨어요?
 
 104. RAIMUNDA: Eu disse que a pensão tinha uma família de Brasília e que eu não falo da vida de hóspede com ninguém. Ele insistiu, e eu disse que, se ele voltasse, eu chamaria o meu cunhado, que é policial aposentado e tem mau gênio.
-     라이문다: 브라질리아에서 온 가족이 묵고 있고 손님의 사생활은 누구에게도 말하지 않는다고 했어요. 계속 졸라서, 또 오면 성질 나쁜 퇴직 경찰인 제 시동생을 부르겠다고 했지요.
+     하이문다: 브라질리아에서 온 가족이 묵고 있고 손님의 사생활은 누구에게도 말하지 않는다고 했어요. 계속 졸라서, 또 오면 성질 나쁜 퇴직 경찰인 제 시동생을 부르겠다고 했지요.
 
 105. VERA: Que mulher corajosa! A senhora fez o certo, e a gente agradece muito. Mas, por favor, se ele voltar, não discuta com ele. É só dizer que não sabe de nada, e depois nos conta.
      베라: 용감하신 분이에요! 옳게 하셨고 정말 감사해요. 하지만 그가 또 오면 말다툼하지 마세요. 아무것도 모른다고만 하시고 나중에 저희한테 말씀해 주세요.
 
 106. RAIMUNDA: Pode deixar. Eu conheço bem esse tipo de homem. Quando eu era moça, trabalhei numa loja do centro, e vi todo tipo de gente que chega com muita pergunta e pouca educação.
-     라이문다: 걱정 마세요. 그런 부류의 남자는 잘 알아요. 젊을 때 시내 가게에서 일했는데, 질문은 많고 예의는 없는 사람들을 다 봤지요.
+     하이문다: 걱정 마세요. 그런 부류의 남자는 잘 알아요. 젊을 때 시내 가게에서 일했는데, 질문은 많고 예의는 없는 사람들을 다 봤지요.
 
 107. KAIO: A senhora é mais esperta do que muito agente por aí. Mas me conta uma coisa, que eu vi uma imagem de santo na sala, com uma vela acesa. A senhora reza todo dia?
      카이우: 부인은 그쪽의 웬만한 요원보다 영리하세요. 그런데 거실에서 촛불이 켜진 성인상을 봤어요. 매일 기도하세요?
 
 108. RAIMUNDA: Todo dia, meu filho, e agora tem uma razão a mais. Aquele é São Benedito, o santo preto, protetor da cozinha. Eu rezo pra ele cuidar da minha casa e de quem dorme aqui dentro.
-     라이문다: 매일이에요, 얘야, 이젠 이유가 하나 더 생겼어요. 저건 검은 성인 성 베네딕토, 부엌의 수호성인이죠. 우리 집과 여기서 자는 사람들을 돌봐 달라고 기도해요.
+     하이문다: 매일이에요, 얘야, 이젠 이유가 하나 더 생겼어요. 저건 검은 성인 성 베네딕토, 부엌의 수호성인이죠. 우리 집과 여기서 자는 사람들을 돌봐 달라고 기도해요.
 
 109. VERA: Na minha família, a gente é de igreja evangélica, mas eu respeito muito a devoção da senhora. No fim, todo mundo pede a mesma coisa, que é paz e comida na mesa.
      베라: 저희 집안은 개신교지만 부인의 신심을 무척 존중해요. 결국 다들 같은 걸 바라잖아요, 평화와 식탁의 음식을요.
 
 110. RAIMUNDA: Isso mesmo, doutora! Deus é um só, quem muda é o jeito de falar com ele. Agora comam, que o peixe esfria, e depois me ajudem a lavar a louça, que ninguém é de ferro.
-     라이문다: 맞아요, 박사님! 하느님은 한 분이고 달라지는 건 말을 거는 방식뿐이죠. 이제 드세요, 생선이 식어요. 그리고 설거지 좀 도와줘요, 누구도 쇠로 된 사람은 아니니까요.
+     하이문다: 맞아요, 박사님! 하느님은 한 분이고 달라지는 건 말을 거는 방식뿐이죠. 이제 드세요, 생선이 식어요. 그리고 설거지 좀 도와줘요, 누구도 쇠로 된 사람은 아니니까요.
 
 111. KAIO: Dona Raimunda, o peixe estava ótimo. Eu comi tanto que acho que o meu avião do quarto vai ter que pousar com mais peso hoje. Posso pedir um favor pequeno antes de subir?
-     카이우: 라이문다 부인, 생선이 훌륭했어요. 너무 많이 먹어서 오늘은 제 방 비행기가 더 무겁게 착륙해야 할 것 같아요. 올라가기 전에 작은 부탁 하나 해도 될까요?
+     카이우: 하이문다 부인, 생선이 훌륭했어요. 너무 많이 먹어서 오늘은 제 방 비행기가 더 무겁게 착륙해야 할 것 같아요. 올라가기 전에 작은 부탁 하나 해도 될까요?
 
 112. RAIMUNDA: Pode pedir, meu filho. Se for lavar louça no seu lugar, eu aceito, que eu sou velha mas não sou boba.
-     라이문다: 말해 봐요, 얘야. 설거지를 대신 해 달라는 거면 받아들일게요, 늙었지만 바보는 아니니까요.
+     하이문다: 말해 봐요, 얘야. 설거지를 대신 해 달라는 거면 받아들일게요, 늙었지만 바보는 아니니까요.
 
 113. KAIO: Ha, ha, a louça é minha mesmo. O favor é outro: se alguém voltar perguntando de nós, a senhora pode anotar a hora e a cor do carro, ou da moto? Sem perguntar nada, só olhando pela janela.
      카이우: 하하, 설거지는 원래 제 몫이에요. 부탁은 다른 거예요. 누가 우리에 대해 또 물으러 오면 시각과 차나 오토바이의 색을 적어 주실 수 있나요? 아무것도 묻지 말고 창문으로 보기만 하시고요.
 
 114. RAIMUNDA: Isso eu faço de olhos fechados. Quarenta anos olhando a rua pela janela me deram esse talento. Deixa comigo, que ninguém pega esta casa de surpresa.
-     라이문다: 그건 눈 감고도 해요. 40년 동안 창밖으로 거리를 본 덕에 그 재능이 생겼지요. 저한테 맡겨요, 이 집은 아무도 기습하지 못해요.
+     하이문다: 그건 눈 감고도 해요. 40년 동안 창밖으로 거리를 본 덕에 그 재능이 생겼지요. 저한테 맡겨요, 이 집은 아무도 기습하지 못해요.
 
 ### 장면 9 — 하숙집 방, 밤 (정리와 다음 날을 위한 훅)
 115. KAIO: Doutora, eu passei o resumo do dia pra chefe agora. Ela mandou duas ordens: primeiro, que a gente não saia sozinho a partir de amanhã. Segundo, que a gente mude as rotinas de horário.
@@ -413,7 +413,7 @@
      엘레나: 아주 좋아. 하나 배워 둬. 탐지 경로의 목적은 도망이 아니라 아는 거야. 따라붙는다는 걸 알게 된 후엔 행동을 바꾸는 거지 반대가 아니야. 그는 이미 너희 숙소를 알아?
 
 127. VERA: Acho que sim, chefe. Um homem veio perguntar na pensão de Dona Raimunda hoje à tarde. Pode ter sido ele, pode ter sido outro. Em ambos os casos, o endereço já não é segredo.
-     베라: 그런 것 같아요, 팀장님. 오늘 오후에 어떤 남자가 라이문다 부인의 하숙집에 와서 물었어요. 그 사람일 수도, 다른 사람일 수도 있어요. 어느 쪽이든 주소는 이미 비밀이 아니에요.
+     베라: 그런 것 같아요, 팀장님. 오늘 오후에 어떤 남자가 하이문다 부인의 하숙집에 와서 물었어요. 그 사람일 수도, 다른 사람일 수도 있어요. 어느 쪽이든 주소는 이미 비밀이 아니에요.
 
 128. HELENA: Então a gente reforça a segurança, sem sair daí. Kaio, você e a Vera trocam de quarto. O Tadeu vai reservar uma pensão de apoio, em outro bairro, caso a gente precise sair às pressas.
      엘레나: 그럼 거기서 나가지 않고 보안을 강화해. 카이우, 너와 베라는 방을 바꿔. 타데우가 급히 나가야 할 때를 대비해 다른 동네에 대체 숙소를 예약할 거야.

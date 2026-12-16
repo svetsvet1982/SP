@@ -159,8 +159,8 @@
 043. SAMIRA: O doutor Ricardo é carioca, senhor Gilberto, então imagino que ele prefira um mate gelado na praia. Aliás, eu notei que ele tem mais paciência pra negociação do que muita gente que eu conheço.
      사미라: 노게이라 박사님은 카리오카세요, 질베르투 씨. 그러니 해변에서 얼음 마테를 더 좋아하시겠죠. 그나저나 박사님은 제가 아는 많은 분보다 협상에 대한 인내심이 많으세요.
 
-044. GILBERTO: Carioca? Eu pensei que o doutor era paulista. Nesse caso, o senhor torce pra qual time? Se disser Flamengo, eu peço outra sobremesa, porque na minha mesa de gaúcho todo mundo é colorado ou gremista.
-     질베르투: 카리오카요? 박사님이 파울리스타인 줄 알았는데요. 그럼 어느 팀을 응원하세요? 플라멩구라고 하면 디저트를 하나 더 시키겠습니다, 제 가우슈 식탁에서는 다들 인테르나시오나우 아니면 그레미우니까요.
+044. GILBERTO: Carioca? Eu pensei que o doutor era paulista. Nesse caso, o senhor torce pra qual time? Se disser Guanabara FC, eu peço outra sobremesa, porque na minha mesa de gaúcho todo mundo é colorado ou gremista.
+     질베르투: 카리오카요? 박사님이 파울리스타인 줄 알았는데요. 그럼 어느 팀을 응원하세요? 과나바라 FC라고 하면 디저트를 하나 더 시키겠습니다, 제 가우슈 식탁에서는 다들 인테르나시오나우 아니면 그레미우니까요.
 
 045. KAIO: Nem um, nem outro. Eu sou de um time pequeno, de pouca glória e muito sofrimento. Meu pai me levou ao estádio quando eu tinha seis anos, e desde então eu pago essa promessa com juros.
      카이우: 둘 다 아니에요. 저는 영광은 적고 고난은 많은 작은 팀 팬이에요. 여섯 살 때 아버지가 경기장에 데려갔고, 그 뒤로 그 약속을 이자까지 쳐서 갚고 있죠.

@@ -28,7 +28,7 @@
      엘레나: 모두 좋은 아침. 카이우는 새벽에 장부 카드를 가방 맨 밑에 넣고 도착했어요. 커피와 용기가 식기 전에 지금 열어 보죠. 타데우, 카드에 뭐가 있어요?
 
 002. TADEU: Quarenta e sete fotos de páginas do livro-caixa do Gustavo, mais um arquivo de áudio da doutora Irene. A última página é a que interessa: três recibos presos com um clipe, cada um com assinatura e um selo seco no canto.
-     타데우: 구스타부 장부 사진 마흔일곱 장과 이레니 박사의 음성 파일이 있어요. 중요한 건 마지막 페이지예요. 클립으로 묶인 영수증 세 장, 각각 서명과 모서리의 돋을새김 인장이 있어요.
+     타데우: 그링고 장부 사진 마흔일곱 장과 이레니 박사의 음성 파일이 있어요. 중요한 건 마지막 페이지예요. 클립으로 묶인 영수증 세 장, 각각 서명과 모서리의 돋을새김 인장이 있어요.
 
 003. KAIO: Selo seco, daqueles que a gente aperta e fica o relevo no papel. O Valdemar falou do recibo selado e eu fiquei com a pulga atrás da orelha. Agora eu quero ver se a pulga tinha razão.
      카이우: 꾹 눌러 종이에 요철이 남는 돋을새김 인장이군요. 발데마르가 직인 찍힌 영수증을 말했을 때 계속 마음에 걸렸어요. 이제 그 의심이 맞았는지 보고 싶어요.
@@ -40,7 +40,7 @@
      타데우: 동의해요. 사진엔 요철도 잉크도 안 나오니 문서 감정의 클라라 박사에게 고해상도 사진을 먼저 보고, 언젠가 원본을 구하면 원본도 보게 해 달라고 부탁했어요.
 
 006. KAIO: E o original, onde está? Eu duvido que o Gustavo tenha entregado o recibo selado pra mim, nem pra ninguém. O caderno guarda cópia, mas o papel verdadeiro fica com quem paga.
-     카이우: 원본은 어디 있죠? 구스타부가 직인 찍힌 영수증을 저나 누구에게 줬을 리 없어요. 장부는 사본을 두고 진짜 종이는 돈 낸 사람이 가지니까요.
+     카이우: 원본은 어디 있죠? 그링고가 직인 찍힌 영수증을 저나 누구에게 줬을 리 없어요. 장부는 사본을 두고 진짜 종이는 돈 낸 사람이 가지니까요.
 
 007. HELENA: Por isso a perícia vai trabalhar com o que existe. Tadeu, me conte rápido: o que o seu olho enxergou na última página, antes de qualquer doutora entrar na história?
      엘레나: 그래서 감정은 있는 걸로 하는 거예요. 타데우, 클라라 박사가 끼기 전에 마지막 페이지에서 눈에 보인 걸 빨리 말해 봐요.
@@ -102,7 +102,7 @@
      클라라: 있습니다, 그래서 세 번째 단계가 마이크로텍스트예요. 진짜 인장 주위엔 모래알보다 작은 글자 줄이 있고 원래 기계로만 정확히 나옵니다. 화면에서 보세요, '업무'와 숫자 열이 읽혀요.
 
 026. TADEU: Uau, e dá pra ler isso numa foto de celular? O Gustavo tinha uma boa câmera, ou a doutora Irene tem um olho de lince?
-     타데우: 와, 휴대폰 사진으로 그게 읽히나요? 구스타부가 좋은 카메라가 있었거나 이레니 박사의 눈이 스라소니 같은 걸까요?
+     타데우: 와, 휴대폰 사진으로 그게 읽히나요? 그링고가 좋은 카메라가 있었거나 이레니 박사의 눈이 스라소니 같은 걸까요?
 
 027. CLARA: A doutora Irene é médica, e médica sabe focar com precisão. Voltando: o microtexto está nítido, sem emenda, sem traço quebrado. Em falsificação, a linha de letras minúsculas sempre aparece borrada ou com falha.
      클라라: 이레니 박사는 의사이고, 의사는 정확히 초점을 맞출 줄 알죠. 다시 돌아가면 마이크로텍스트가 또렷하고 이음이나 끊김이 없어요. 위조에선 작은 글자 줄이 항상 번지거나 빠집니다.
@@ -342,10 +342,10 @@
      마테우스: 둘은 뒷담으로 도망쳤고 경찰이 이미 차를 보냈어요. 나머지는 격납고 바닥에 손을 머리에 얹고 앉았죠. 술집 대화 때보다 덜 무서워 보였어요.
 
 102. KAIO: E o Gustavo, o argentino? Ele não estava no hangar. Eu preciso saber se ele sabe o que o caderno tem, porque se ele descobrir que a cópia saiu, ele pode apagar o resto.
-     카이우: 아르헨티나인 구스타부는요? 격납고에 없었죠. 장부에 뭐가 있는지 그가 알아요? 사본이 나간 걸 알면 나머지를 지울 수 있어요.
+     카이우: 아르헨티나인 그링고는요? 격납고에 없었죠. 장부에 뭐가 있는지 그가 알아요? 사본이 나간 걸 알면 나머지를 지울 수 있어요.
 
 103. MATEUS: O Gustavo pegou um voo noturno pra Montevidéu. Eu sei porque ele me mandou uma mensagem de despedida às onze da noite: "Perdão, amigo, eu não sou homem pra esse tipo de guerra". Ele jogou a toalha antes de todo mundo.
-     마테우스: 구스타부는 밤 비행기로 몬테비데오로 떠났어요. 밤 11시에 작별 메시지를 보냈거든요. '미안하네, 친구, 난 이런 전쟁에 맞는 사람이 아니야.' 누구보다 먼저 포기했죠.
+     마테우스: 그링고는 밤 비행기로 몬테비데오로 떠났어요. 밤 11시에 작별 메시지를 보냈거든요. '미안하네, 친구, 난 이런 전쟁에 맞는 사람이 아니야.' 누구보다 먼저 포기했죠.
 
 104. KAIO: Típico. E a doutora Irene? Ela está bem? Eu preciso ouvir que ela está segura, porque sem a coragem dela, a gente teria ficado a ver navios.
      카이우: 전형적이네요. 이레니 박사는요? 괜찮아요? 안전하다는 말을 들어야 해요, 그녀의 용기가 없었다면 우린 허탕이었을 테니까요.
@@ -436,5 +436,5 @@
      카이우: 긴 이야기야, 루이자, 진짜 일요일에 다 말해 주겠다고 약속했잖아. 하지만 한 가지만 말할게. 아프리카 패거리는 끝났고 이제 여기 패거리가 시작되는 것 같아.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선(시즌말 반전): 용병 팀의 자금이 브라질 군 인사로 이어진다. 영수증 0412~0414의 서명이 아달베르투 폰토우라 육군 중장(현역, 군수지원실장)과 98% 일치, 지급 재단 회계 담당이 그의 조카. 영수증 번호 0415가 다음 지급분. 소액이 '디지털 커뮤니케이션' 회사로 간 정황(후속 시즌의 가짜 뉴스·선거 개입 복선). 구스타부는 몬테비데오로 도주, 발데마르 구금, 이레니와 마테우스 보호 중.
+- 복선(시즌말 반전): 용병 팀의 자금이 브라질 군 인사로 이어진다. 영수증 0412~0414의 서명이 아달베르투 폰토우라 육군 중장(현역, 군수지원실장)과 98% 일치, 지급 재단 회계 담당이 그의 조카. 영수증 번호 0415가 다음 지급분. 소액이 '디지털 커뮤니케이션' 회사로 간 정황(후속 시즌의 가짜 뉴스·선거 개입 복선). 그링고는 몬테비데오로 도주, 발데마르 구금, 이레니와 마테우스 보호 중.
 - 다음 화로 이어지는 끈: PF와 법원 절차, 군 내부의 압력, 오레스치스의 지나친 관심(독자에게 미세한 불안 신호).

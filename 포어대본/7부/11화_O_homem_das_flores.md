@@ -206,7 +206,7 @@
 
 ### 장면 5 — 라 칸델라리아 근처 식당, 점심 (콜롬비아식 점심, 종교와 유머)
 059. MESEIRA: [em espanhol] Buenas tardes, ¿qué van a ordenar? El ajiaco de hoy está espectacular, con alcaparras, crema y aguacate, y lo servimos con arroz blanco aparte.
-     종업원: [스페인어] 안녕하세요, 무엇을 주문하시겠어요? 오늘 아히아코가 훌륭해요, 케이퍼, 크림, 아보카도를 곁들였고 흰쌀밥은 따로 나갑니다.
+     직원: [스페인어] 안녕하세요, 무엇을 주문하시겠어요? 오늘 아히아코가 훌륭해요, 케이퍼, 크림, 아푸에르투 수우도를 곁들였고 흰쌀밥은 따로 나갑니다.
 
 060. KAIO: Vou querer o ajiaco, e se a senhora me disser que dá para repetir, eu aceito já. Aqui no frio de Bogotá a gente tem que comer como se estivesse protegendo a vida de quem a gente ama.
      카이우: 아히아코로 할게요, 더 달라고 해도 된다면 지금 수락하죠. 보고타의 추위 속에서는 사랑하는 사람의 목숨을 지키듯 먹어야 하니까요.

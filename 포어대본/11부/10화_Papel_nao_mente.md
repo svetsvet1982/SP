@@ -163,7 +163,7 @@
      마를레니: 좋은 규칙이에요. 묘사해요, 노트북에 기관 시스템을 띄워 놓고 하나하나 대조할게요.
 
 045. KAIO: "Licença de lavra número três, dois, nove, emitida em doze de março, em nome da Mineradora Rio Claro Ltda., com sede na rua das Palmeiras, número oitenta, Manaus." Primeira observação: doze de março foi um sábado.
-     카이우: "채굴 허가서 329호, 3월 12일 발급, 히우 클라루 광업 유한회사 명의, 본사 마나우스 팔메이라스 거리 80번지." 첫 번째 관찰은 3월 12일이 토요일이었다는 거예요.
+     카이우: "채굴 허가서 329호, 3월 12일 발급, 히우 클라루 광업 유한회사 명의, 본사 마나우스 반데이란치스 거리 80번지." 첫 번째 관찰은 3월 12일이 토요일이었다는 거예요.
 
 046. MARLENE: Sábado. Órgão público não emite licença de lavra em sábado, pelo menos não com protocolo normal. Anota como observação um.
      마를레니: 토요일이라. 공공기관은 토요일에 채굴 허가서를 발급하지 않아요, 적어도 정상 절차로는요. 관찰 1로 적어요.
@@ -181,7 +181,7 @@
      마를레니: 네 번째는 사건 번호 줄이 나머지 글보다 진하다는 거예요. 새 토너일 수도 있고 나중에 덧붙였을 수도 있죠. 저는 추측이 아니라 묘사하는 문장만 원해요.
 
 051. KAIO: Quinta: o endereço da sede, rua das Palmeiras, oitenta. Doutora, a senhora conhece esse endereço? Eu vou escrever o que a senhora disser, e só o que a senhora disser.
-     카이우: 다섯 번째는 본사 주소 팔메이라스 거리 80번지예요. 이 주소를 아세요? 검사님이 말하는 것만, 말하는 그대로 적을게요.
+     카이우: 다섯 번째는 본사 주소 반데이란치스 거리 80번지예요. 이 주소를 아세요? 검사님이 말하는 것만, 말하는 그대로 적을게요.
 
 052. MARLENE: Conheço, passei na frente umas mil vezes. Era um prédio residencial que foi demolido, e hoje tem um estacionamento no lugar. Mas eu não vou afirmar a data da demolição sem a certidão da prefeitura. Não vou colocar as cartas na mesa antes disso.
      마를레니: 알아요, 천 번은 앞을 지났어요. 주거용 건물이었는데 철거됐고 지금은 그 자리에 주차장이 있어요. 하지만 시청 증명서 없이 철거 날짜를 단언하진 않을래요. 그 전에는 패를 다 보여 주지 않겠어요.
@@ -286,7 +286,7 @@
 
 ### 장면 7 — 마나우스, 검찰청 지하 회의실, 목요일 오전 (마를레니와 결과를 종합하고 결정한다)
 085. MARLENE: Kaio, a prefeitura respondeu rápido, o que já é um milagre. O prédio da rua das Palmeiras, oitenta, foi demolido em janeiro do ano passado. Ou seja, em março, quando a licença diz ter sido emitida, o endereço já não existia.
-     마를레니: 카이우, 시청이 빨리 답했어요, 그것만으로도 기적이에요. 팔메이라스 거리 80번지 건물은 작년 1월에 철거됐어요. 즉 허가서가 발급됐다는 3월에는 그 주소가 이미 없었다는 뜻이에요.
+     마를레니: 카이우, 시청이 빨리 답했어요, 그것만으로도 기적이에요. 반데이란치스 거리 80번지 건물은 작년 1월에 철거됐어요. 즉 허가서가 발급됐다는 3월에는 그 주소가 이미 없었다는 뜻이에요.
 
 086. KAIO: Então temos o endereço. E o Tadeu me mandou o comparativo do carimbo: é cópia da autorização da serraria, com o mesmo arranhão. Adicione o sábado, o acento no nome e o número de processo acrescentado.
      카이우: 그럼 주소는 확보됐네요. 타데우가 도장 비교 결과도 보냈어요. 제재소 허가서의 복사본이고 흠집까지 같아요. 토요일, 이름의 악센트, 나중에 덧붙인 번호까지 더하면요.

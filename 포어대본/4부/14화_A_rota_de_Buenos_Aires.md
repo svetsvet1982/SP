@@ -2,9 +2,9 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 부에노스아이레스(호텔, 카페, 서점, 피자집, 대성당, 파리야 식당, 임시 안전가옥, 강변 산책로) · 시점/날짜: 4부 3막, 지급분이 부에노스아이레스를 지나기 사흘 전
-> - 등장인물: 카이우, 엘레나, 타데우(통화), 구스타부 "그링고" 페레이라, 발데마르 "밤피루" 크루스, 이레니 소아리스, 네이지 부인(전화), 서점 주인 에르네스투, 피자집 웨이터 파울루, 다른 손님들
+> - 등장인물: 카이우, 엘레나, 타데우(통화), 그링고 "그링고" 페레이라, 발데마르 "밤피루" 크루스, 이레니 소아리스, 네이지 부인(전화), 서점 주인 에르네스투, 피자집 웨이터 파울루, 다른 손님들
 > - 난이도: B1 · 첩보 기술: 브러시 패스(passagem de relance, brush pass) — 같은 속도로 걷다 스치는 2초 사이에 똑같은 가방이나 물건을 건네는 비접촉에 가까운 전달법. 같은 가방, 평소 걸음, 몸 안쪽 동작, 무심한 시선, 위험하면 취소 ·대중교통을 이용해 미행 여부를 확인하는 걷기 루트 · 일상 대화 장면: 장면 4 (피자집에서 축구 논쟁), 장면 5 (대성당, 종교 일화), 장면 6 (어머니와의 전화)
-> - 말투·방언 포인트: 아르헨티나인 구스타부는 포르투갈어에 스페인어(che, vos, boludo 대신 순화된 표현)가 섞인다. 서점 주인과 웨이터는 느린 스페인어 섞인 포르투갈어를 쓰며 대사는 기본적으로 PT-BR로 표기한다. 엘레나는 "uai", 카이우는 "caraca/pô".
+> - 말투·방언 포인트: 아르헨티나인 그링고는 포르투갈어에 스페인어(che, vos, boludo 대신 순화된 표현)가 섞인다. 서점 주인과 웨이터는 느린 스페인어 섞인 포르투갈어를 쓰며 대사는 기본적으로 PT-BR로 표기한다. 엘레나는 "uai", 카이우는 "caraca/pô".
 
 ## 핵심 표현
 - **sair de fininho** — 슬그머니 빠져나가다
@@ -28,7 +28,7 @@
      타데우: 좋은 아침입니다, 카이우 박사님. 창고 쪽 사람들이 안부를 전했어요. 4분이라 바로 본론으로 갈게요. 잘 도착하셨고 공항에서 아무도 붙지 않았죠?
 
 002. KAIO: Bom dia, Tadeu. Pelo que eu vi, ninguém. Mas o Vampiro já provou que sabe o número dos meus telefones, então hoje eu vou andar pela cidade como se cada esquina tivesse um olho.
-     카이우: 좋은 아침이에요, 타데우. 제가 본 바로는 아무도요. 하지만 뱀파이어가 제 전화번호를 안다는 걸 이미 보여 줬으니 오늘은 모퉁이마다 눈이 있다고 생각하고 도시를 다닐게요.
+     카이우: 좋은 아침이에요, 타데우. 제가 본 바로는 아무도요. 하지만 밤피루가 제 전화번호를 안다는 걸 이미 보여 줬으니 오늘은 모퉁이마다 눈이 있다고 생각하고 도시를 다닐게요.
 
 003. TADEU: Ótimo raciocínio. A chefa já está na cidade, ela pousou de madrugada, e vai seguir o senhor a uns cinquenta metros. Ela vai ser o seu espelho: o que o senhor não vê atrás, ela vê.
      타데우: 좋은 판단이에요. 팀장님이 새벽에 도착해 이미 이 도시에 있고 50미터쯤 뒤에서 따라갈 거예요. 당신의 거울이 되어서, 당신이 뒤에서 못 보는 걸 팀장님이 봐요.
@@ -37,7 +37,7 @@
      카이우: 여기까지 왔다고요? 엘레나는 브라질리아에 남아 논쟁을 받아 주지 않는 미나스 억양으로 전화 지시나 할 줄 알았어요.
 
 005. TADEU: Ela falou que, depois da ligação do Vampiro, ela não deixa o Kaio sozinho nem pra comprar pão. Agora presta atenção no dia. Tem o passeio de turista, livraria, pizzaria e igreja, mas o ponto principal é outro: a Irene pode procurar o senhor hoje, e se ela quiser passar alguma coisa, o único jeito seguro é a passagem de relance.
-     타데우: 뱀파이어의 전화 뒤로는 카이우를 빵 사러 갈 때도 혼자 두지 않겠대요. 이제 오늘 일정을 들어요. 서점, 피자집, 성당 순서의 관광객 산책이 있는데 핵심은 따로 있어요. 이레니가 오늘 접촉할 수 있고 뭔가 건네려 하면 안전한 방법은 스치며 건네기뿐이에요.
+     타데우: 밤피루의 전화 뒤로는 카이우를 빵 사러 갈 때도 혼자 두지 않겠대요. 이제 오늘 일정을 들어요. 서점, 피자집, 성당 순서의 관광객 산책이 있는데 핵심은 따로 있어요. 이레니가 오늘 접촉할 수 있고 뭔가 건네려 하면 안전한 방법은 스치며 건네기뿐이에요.
 
 006. KAIO: Passagem de relance? Explica, Tadeu, que eu só conheço passagem de bola.
      카이우: 스치며 건네기요? 설명해 줘요, 타데우. 저는 공 패스밖에 몰라요.
@@ -225,7 +225,7 @@
      카이우: 박사님, 성당 안에서 압박하고 싶진 않아요. 하지만 물어야 해요. 무엇을 하실 생각이죠? 여기서 한 걸음만 잘못 디뎌도 많은 사람의 목숨이 걸려 있어요.
 
 065. IRENE: Eu tenho comigo a cópia do livro-caixa, o caderno onde o Gustavo anota quem pagou o quê. Eu fotografei páginas inteiras enquanto ele dormia. Não confio no Valdemar, mas confio na letra miúda do Gustavo.
-     이레니: 구스타부가 누가 무엇을 냈는지 적은 장부 사본을 갖고 있어요. 그가 자는 동안 페이지 전체를 촬영했죠. 발데마르는 못 믿지만 구스타부의 깨알 같은 글씨는 믿어요.
+     이레니: 그링고가 누가 무엇을 냈는지 적은 장부 사본을 갖고 있어요. 그가 자는 동안 페이지 전체를 촬영했죠. 발데마르는 못 믿지만 그링고의 깨알 같은 글씨는 믿어요.
 
 066. KAIO: Isso muda tudo. A senhora está arriscando muito, e eu preciso garantir que o material chegue em segurança. Quando e onde a gente pode passar esse caderno sem ninguém ver?
      카이우: 그건 모든 걸 바꿔요. 큰 위험을 지고 계시니 자료가 안전하게 도착하도록 해야 합니다. 언제 어디서 아무도 보지 않게 그 장부를 넘길 수 있을까요?
@@ -280,61 +280,61 @@
 082. KAIO: Sei, mãe, e é isso que me segura em pé. Eu ligo no domingo, prometo. Um beijo grande pra senhora e um abraço na dona Dalva.
      카이우: 알아요, 엄마, 그게 저를 서 있게 해요. 일요일에 전화할게요, 약속해요. 엄마께 큰 뽀뽀를, 달바 부인께 포옹을 전해 주세요.
 
-### 장면 7 — 부에노스아이레스, 파리야 식당 — 밤 (구스타부와 발데마르가 카이우와 자금 이야기를 한다)
+### 장면 7 — 부에노스아이레스, 파리야 식당 — 밤 (그링고와 발데마르가 카이우와 자금 이야기를 한다)
 
 083. GRINGO: Don Caio, que bueno verlo! Sente-se, sente-se. Este é o meu amigo Valdemar, que o senhor já viu no asado, mas só de longe. Agora pode conversar à mesa, olho no olho, que é mais honesto.
-     구스타부: 카이우 선생님, 반갑습니다! 앉으세요, 앉으세요. 이쪽은 제 친구 발데마르인데 아사도에서 멀리서 이미 보셨죠. 이제 식탁에서 눈을 마주 보고 이야기하시죠, 그게 더 정직합니다.
+     그링고: 카이우 선생님, 반갑습니다! 앉으세요, 앉으세요. 이쪽은 제 친구 발데마르인데 아사도에서 멀리서 이미 보셨죠. 이제 식탁에서 눈을 마주 보고 이야기하시죠, 그게 더 정직합니다.
 
 084. VAMPIRO: Boa noite, doutor. Antes de começar, eu quero que o senhor entenda uma coisa: aqui eu não sou o homem do telefone. Sou o homem que paga a conta se alguém errar, e a conta costuma ser cara.
-     발데마르: 안녕하세요, 박사님. 시작하기 전에 이해하셨으면 합니다. 여기서 저는 전화 속 사람이 아닙니다. 누가 실수하면 계산서를 내는 사람이고 그 계산서는 대개 비쌉니다.
+     밤피루: 안녕하세요, 박사님. 시작하기 전에 이해하셨으면 합니다. 여기서 저는 전화 속 사람이 아닙니다. 누가 실수하면 계산서를 내는 사람이고 그 계산서는 대개 비쌉니다.
 
 085. KAIO: Eu entendo, senhor Valdemar. O meu cliente também paga conta cara e gosta de saber quem recebe. Por isso eu vim, pra ver o dinheiro pelo olho, como o Gustavo disse.
-     카이우: 이해합니다, 발데마르 씨. 제 고객도 비싼 계산서를 내며 받는 사람을 알고 싶어 하죠. 그래서 구스타부 말대로 눈으로 돈을 보려고 왔습니다.
+     카이우: 이해합니다, 발데마르 씨. 제 고객도 비싼 계산서를 내며 받는 사람을 알고 싶어 하죠. 그래서 그링고 말대로 눈으로 돈을 보려고 왔습니다.
 
 086. GRINGO: Perfeito. Vou explicar o caminho do dinheiro: a segunda parcela sai de uma conta num banco em Montevidéu, passa por uma sociedade aqui em Buenos Aires e entra numa terceira conta em Luanda. Três saltos, e cada salto parece uma coisa banal.
-     구스타부: 좋아요. 돈의 경로를 설명하죠. 두 번째 지급분은 몬테비데오 은행 계좌에서 나가 여기 부에노스아이레스 법인을 거쳐 루안다의 세 번째 계좌로 들어갑니다. 세 번 도약하고 각 도약은 평범해 보여요.
+     그링고: 좋아요. 돈의 경로를 설명하죠. 두 번째 지급분은 몬테비데오 은행 계좌에서 나가 여기 부에노스아이레스 법인을 거쳐 루안다의 세 번째 계좌로 들어갑니다. 세 번 도약하고 각 도약은 평범해 보여요.
 
 087. KAIO: Banal como? Quem olha o extrato do primeiro banco vê o quê? Eu preciso saber se o meu cliente corre algum risco de aparecer num relatório de auditoria.
      카이우: 어떻게 평범하죠? 첫 은행 명세서를 보면 뭐가 보입니까? 제 고객이 감사 보고서에 나타날 위험이 있는지 알아야 합니다.
 
 088. GRINGO: O extrato diz "pagamento de consultoria de engenharia". O segundo mostra "reembolso de despesas de logística". O terceiro, "honorários de segurança privada". Tudo legal em papel, e nada fala em arma nem em guerra.
-     구스타부: 명세서에는 '엔지니어링 컨설팅 대금'이라고 나옵니다. 두 번째는 '물류 경비 환급', 세 번째는 '민간 경비 보수'. 서류상 전부 합법이고 무기도 전쟁도 언급이 없어요.
+     그링고: 명세서에는 '엔지니어링 컨설팅 대금'이라고 나옵니다. 두 번째는 '물류 경비 환급', 세 번째는 '민간 경비 보수'. 서류상 전부 합법이고 무기도 전쟁도 언급이 없어요.
 
 089. VAMPIRO: E quem decide quando o dinheiro sai é o nosso patrocinador, que exige um recibo assinado e selado antes de cada parcela. Sem o selo, ninguém mexe um centavo, e eu mesmo não confio nele sem papel.
-     발데마르: 돈이 언제 나가는지는 우리 후원자가 정하고, 각 지급분 전에 서명과 직인이 찍힌 영수증을 요구합니다. 직인이 없으면 한 푼도 안 움직이고 저도 서류 없이는 그를 못 믿습니다.
+     밤피루: 돈이 언제 나가는지는 우리 후원자가 정하고, 각 지급분 전에 서명과 직인이 찍힌 영수증을 요구합니다. 직인이 없으면 한 푼도 안 움직이고 저도 서류 없이는 그를 못 믿습니다.
 
 090. KAIO: Selado por quem, se eu posso perguntar? O meu cliente tem direito de saber quem assina o recibo, porque quem assina também responde se algo der errado.
      카이우: 누가 직인을 찍죠, 여쭤봐도 된다면요? 제 고객은 영수증에 누가 서명하는지 알 권리가 있어요, 서명한 사람은 일이 틀어지면 책임도 지니까요.
 
 091. VAMPIRO: O senhor tem pressa de saber demais, doutor. O nome do patrocinador não está à venda. O que eu posso dizer é que ele fala português, que ele mora longe do mar, e que ele já assinou tantos papéis que a mão dele nem treme.
-     발데마르: 너무 급하게 알고 싶어 하시는군요, 박사님. 후원자 이름은 팔지 않습니다. 말할 수 있는 건 포르투갈어를 쓰고, 바다에서 먼 곳에 살며, 서명한 서류가 많아 손도 떨지 않는다는 거죠.
+     밤피루: 너무 급하게 알고 싶어 하시는군요, 박사님. 후원자 이름은 팔지 않습니다. 말할 수 있는 건 포르투갈어를 쓰고, 바다에서 먼 곳에 살며, 서명한 서류가 많아 손도 떨지 않는다는 거죠.
 
 092. GRINGO: Valdemar, calma. Don Caio é um cliente honesto, e eu o convidei justamente pra que ele sinta confiança. Don Caio, o senhor aceita um vinho? A casa oferece um tinto que o dono guarda pra poucos.
-     구스타부: 발데마르, 진정해. 카이우 선생님은 정직한 고객이고 신뢰를 느끼시라고 제가 초대했어. 선생님, 와인 한잔 하시겠어요? 이 집은 주인이 소수에게만 내는 레드를 줍니다.
+     그링고: 발데마르, 진정해. 카이우 선생님은 정직한 고객이고 신뢰를 느끼시라고 제가 초대했어. 선생님, 와인 한잔 하시겠어요? 이 집은 주인이 소수에게만 내는 레드를 줍니다.
 
 093. KAIO: Aceito um copo pequeno, que amanhã eu tenho reunião cedo. Mas me diga, Gustavo: se o dinheiro passa por três contas e cada uma tem uma justificativa, quem vigia que as três fechem certo?
-     카이우: 작은 잔으로 받겠습니다, 내일 일찍 회의가 있어서요. 그런데 구스타부, 돈이 세 계좌를 지나고 각각 명분이 있다면 세 계좌가 맞게 맞물리는지 누가 감시하죠?
+     카이우: 작은 잔으로 받겠습니다, 내일 일찍 회의가 있어서요. 그런데 그링고, 돈이 세 계좌를 지나고 각각 명분이 있다면 세 계좌가 맞게 맞물리는지 누가 감시하죠?
 
 094. GRINGO: Eu mesmo, com um caderno de couro. O senhor vai achar antiquado, mas um caderno de papel não pega vírus e não se apaga por acidente. A minha avó dizia que o que está escrito à mão fica escrito na memória.
-     구스타부: 제가 직접, 가죽 노트로요. 구식이라 생각하시겠지만 종이 노트는 바이러스에 안 걸리고 실수로 지워지지 않아요. 할머니는 손으로 쓴 건 기억에도 쓰인다고 하셨죠.
+     그링고: 제가 직접, 가죽 노트로요. 구식이라 생각하시겠지만 종이 노트는 바이러스에 안 걸리고 실수로 지워지지 않아요. 할머니는 손으로 쓴 건 기억에도 쓰인다고 하셨죠.
 
 095. KAIO: A sua avó era uma mulher sábia. Eu, que dependo de sistema pra tudo, invejo quem confia em papel. Mas o senhor não tem medo de que alguém roube o caderno?
      카이우: 할머님은 현명하셨군요. 모든 걸 시스템에 의존하는 저는 종이를 믿는 사람이 부럽습니다. 하지만 누가 노트를 훔칠까 봐 걱정되지 않으세요?
 
 096. GRINGO: Ha ha, o caderno dorme no cofre do hotel, e o cofre só abre com duas chaves: a minha e a da doutora Irene. Eu confio nela como numa irmã, e por isso eu fico tranquilo.
-     구스타부: 하하, 노트는 호텔 금고에서 자고 그 금고는 두 열쇠로만 열려요. 제 것과 이레니 박사의 것이죠. 그녀를 누이처럼 믿어서 마음이 편합니다.
+     그링고: 하하, 노트는 호텔 금고에서 자고 그 금고는 두 열쇠로만 열려요. 제 것과 이레니 박사의 것이죠. 그녀를 누이처럼 믿어서 마음이 편합니다.
 
 097. VAMPIRO: Eu, ao contrário, não ponho a mão no fogo por ninguém, nem por irmã. A experiência me ensinou que quem dorme perto do cofre também sonha com ele. Mas não vamos estragar a carne. Garçom, mais pão.
-     발데마르: 저는 반대로 누구에게도, 누이에게도 보증하지 않습니다. 금고 곁에서 자는 사람은 금고를 꿈꾼다고 경험이 가르쳤죠. 하지만 고기를 망치지 맙시다. 웨이터, 빵 더 주세요.
+     밤피루: 저는 반대로 누구에게도, 누이에게도 보증하지 않습니다. 금고 곁에서 자는 사람은 금고를 꿈꾼다고 경험이 가르쳤죠. 하지만 고기를 망치지 맙시다. 웨이터, 빵 더 주세요.
 
 098. KAIO: Concordo com o senhor Valdemar em parte: confiança é bonita, mas só funciona com procedimento. Já que o dinheiro vai passar por aqui em três dias, eu posso acompanhar a transferência do banco da sociedade?
      카이우: 발데마르 씨와 일부 동의해요. 신뢰는 아름답지만 절차와 함께일 때만 작동하죠. 돈이 사흘 뒤 이곳을 지나니 법인 은행에서 이체를 지켜봐도 될까요?
 
 099. GRINGO: Isso, don Caio, eu preciso conversar com o Valdemar, mas acho que não vai ter problema. Nós mandamos a confirmação do horário amanhã de manhã, por um canal que o senhor já conhece.
-     구스타부: 선생님, 그건 발데마르와 상의해야 하지만 문제없을 것 같아요. 내일 아침 이미 아시는 채널로 시간 확인을 보내 드릴게요.
+     그링고: 선생님, 그건 발데마르와 상의해야 하지만 문제없을 것 같아요. 내일 아침 이미 아시는 채널로 시간 확인을 보내 드릴게요.
 
 100. VAMPIRO: Deixe a decisão comigo, Gustavo. Doutor Caio, enquanto o senhor aguarda a confirmação, eu o aconselho a não passear sozinho. A cidade tem gente curiosa, e curiosidade, nesse mundo, atrapalha a saúde.
-     발데마르: 결정은 제게 맡겨, 구스타부. 카이우 박사님, 확인을 기다리는 동안 혼자 산책하지 않으시길 권합니다. 이 도시엔 호기심 많은 사람들이 있고 이 세계에서 호기심은 건강에 해롭죠.
+     밤피루: 결정은 제게 맡겨, 그링고. 카이우 박사님, 확인을 기다리는 동안 혼자 산책하지 않으시길 권합니다. 이 도시엔 호기심 많은 사람들이 있고 이 세계에서 호기심은 건강에 해롭죠.
 
 101. KAIO: Anotado, senhor Valdemar. Eu volto pro hotel e fico no quarto, com um livro de história. Obrigado pela carne, que foi a melhor da viagem.
      카이우: 알겠습니다, 발데마르 씨. 호텔로 돌아가 방에서 역사책이나 읽겠어요. 고기 감사합니다, 이번 여행 중 최고였어요.
@@ -342,31 +342,31 @@
 ### 장면 8 — 부에노스아이레스, 식당 앞 인도 — 밤 (발데마르가 카이우를 배웅하며 슬쩍 시험한다)
 
 102. VAMPIRO: Doutor, eu o acompanho até a esquina. Um homem que anda sozinho à noite em cidade estrangeira merece companhia, ou pelo menos um aviso. Eu estou com a pulga atrás da orelha desde a hora do almoço.
-     발데마르: 박사님, 모퉁이까지 배웅하죠. 외국 도시에서 밤에 혼자 걷는 사람에겐 동행이 어울립니다, 아니면 경고라도요. 점심 때부터 마음이 찜찜합니다.
+     밤피루: 박사님, 모퉁이까지 배웅하죠. 외국 도시에서 밤에 혼자 걷는 사람에겐 동행이 어울립니다, 아니면 경고라도요. 점심 때부터 마음이 찜찜합니다.
 
 103. KAIO: Que pulga, senhor Valdemar? Se eu fiz algo que o ofendeu, prefiro saber agora. Eu tenho o hábito de resolver mal-entendido antes de dormir.
      카이우: 무슨 찜찜함이요, 발데마르 씨? 제가 불쾌하게 한 게 있으면 지금 알고 싶습니다. 오해는 자기 전에 푸는 버릇이 있어요.
 
 104. VAMPIRO: Hoje à tarde, um rapaz de jaqueta azul seguiu o senhor da livraria até a pizzaria. Eu pergunto com educação: o rapaz era seu, ou de alguém que o senhor não me apresentou?
-     발데마르: 오늘 오후 파란 점퍼 청년이 서점에서 피자집까지 박사님을 따라갔습니다. 정중히 묻죠. 그 청년은 박사님 쪽이었나요, 아니면 소개하지 않은 누군가의 사람인가요?
+     밤피루: 오늘 오후 파란 점퍼 청년이 서점에서 피자집까지 박사님을 따라갔습니다. 정중히 묻죠. 그 청년은 박사님 쪽이었나요, 아니면 소개하지 않은 누군가의 사람인가요?
 
 105. KAIO: Meu? Eu mal tenho um assistente em São Paulo, senhor Valdemar, quanto mais um rapaz de jaqueta em Buenos Aires. Eu tinha reparado nele e achei que fosse seu, pra me proteger ou pra me testar.
      카이우: 제 사람이요? 상파울루에도 조수가 겨우 하나인데 부에노스아이레스에서 점퍼 청년이라니요. 저도 봤고 당신이 보호하거나 시험하려고 보낸 줄 알았어요.
 
 106. VAMPIRO: Não era meu. E havia uma senhora de casaco cinza sentada ao lado do senhor na pizzaria. Ela também não é sua, imagino. Você fala sozinho nos restaurantes, doutor, ou fala com desconhecidas?
-     발데마르: 내 사람이 아니었습니다. 그리고 피자집엔 회색 코트 입은 부인이 옆에 앉아 있었죠. 그녀도 박사님 사람은 아니겠지요. 식당에서 혼잣말을 하십니까, 모르는 여자들과 하십니까?
+     밤피루: 내 사람이 아니었습니다. 그리고 피자집엔 회색 코트 입은 부인이 옆에 앉아 있었죠. 그녀도 박사님 사람은 아니겠지요. 식당에서 혼잣말을 하십니까, 모르는 여자들과 하십니까?
 
 107. KAIO: Eu só pedi licença pra ela sentar, porque a casa estava cheia. É uma senhora mineira, muito simpática, falou do voo e dos cafés. A gente brasileiro tem essa mania de fazer amizade com a fila do banco.
      카이우: 가게가 붐벼서 앉으라고 했을 뿐이에요. 미나스 출신 아주 친절한 부인이고 비행과 커피 얘기를 했어요. 브라질 사람들은 은행 줄과도 친구가 되는 버릇이 있어요.
 
 108. VAMPIRO: Hum. Mineira, simpática, de casaco cinza. Interessante, eu vou investigar essa senhora. Se ela for só turista, não há problema. Se não for, o senhor vai entender que eu tire o time de campo.
-     발데마르: 흠. 미나스 출신, 친절하고 회색 코트라. 흥미롭군요, 그 부인을 조사하겠습니다. 단순 관광객이면 문제없죠. 아니라면 제가 철수하는 걸 이해하실 겁니다.
+     밤피루: 흠. 미나스 출신, 친절하고 회색 코트라. 흥미롭군요, 그 부인을 조사하겠습니다. 단순 관광객이면 문제없죠. 아니라면 제가 철수하는 걸 이해하실 겁니다.
 
 109. KAIO: Eu entenderia, senhor Valdemar, e eu mesmo tiraria o time de campo se tivesse a menor dúvida. Mas eu tenho certeza de que ela é só uma turista cansada. Boa noite, e obrigado pela advertência.
      카이우: 이해하겠죠, 발데마르 씨, 저도 조금이라도 의심이 있으면 직접 철수하겠습니다. 하지만 지친 관광객일 뿐이라고 확신해요. 안녕히 주무세요, 경고 고맙습니다.
 
 110. VAMPIRO: Boa noite. E doutor: a próxima vez que alguém o seguir, avise-me antes de eu perceber sozinho. Isso, entre nós, faz toda a diferença entre sócio e suspeito.
-     발데마르: 안녕히 가세요. 그리고 박사님, 다음에 누가 따라붙으면 제가 혼자 눈치채기 전에 알려 주세요. 우리 사이에서 그게 동업자와 용의자를 가릅니다.
+     밤피루: 안녕히 가세요. 그리고 박사님, 다음에 누가 따라붙으면 제가 혼자 눈치채기 전에 알려 주세요. 우리 사이에서 그게 동업자와 용의자를 가릅니다.
 
 111. KAIO: Fica combinado. Eu aviso, e o senhor me avisa também quando mandar alguém atrás de mim, que é pra eu não correr atrás do sujeito errado. Boa noite.
      카이우: 그렇게 하죠. 제가 알리고 당신도 저를 따라 보낼 사람이 있으면 알려 주세요, 엉뚱한 사람을 쫓지 않게요. 안녕히 주무세요.
@@ -383,7 +383,7 @@
      엘레나: 알아요, 옳게 행동했어요. 이제 성당 대화를 천천히 말해 줘요. 이 장부가 한밤 강변 대로에서의 작전이라는 위험을 치를 가치가 있는지 판단해야 해요.
 
 115. KAIO: A Irene fotografou páginas do livro-caixa do Gustavo enquanto ele dormia. Ela quer entregar hoje à meia-noite, numa passagem de relance na Costanera, perto de um banco de pedra. Ela está com medo, mas decidida.
-     카이우: 이레니가 구스타부가 자는 동안 장부 페이지를 촬영했어요. 오늘 자정 코스타네라 돌 벤치 근처에서 스치며 건네고 싶대요. 두려워하지만 결심했어요.
+     카이우: 이레니가 그링고가 자는 동안 장부 페이지를 촬영했어요. 오늘 자정 코스타네라 돌 벤치 근처에서 스치며 건네고 싶대요. 두려워하지만 결심했어요.
 
 116. HELENA: E se for armadilha? Vampiro já desconfia de mim, de você e, pelo que você contou, da própria Irene. Uma passagem de relance à meia-noite numa avenida beira-rio é o lugar perfeito pra eu perder um agente.
      엘레나: 함정이면요? 밤피루는 이미 나, 당신, 그리고 당신 말대로 이레니 본인도 의심해요. 자정의 강변 대로에서 스치며 건네는 건 요원 하나를 잃기 딱 좋은 방식이에요.
@@ -436,7 +436,7 @@
      카이우: 받았어요. 2초였고 그녀는 저를 쳐다보지도 않았어요. 바뀐 가방이 조금 눅눅하지만 안의 신문은 온전해요. 안에 메모리 카드와 접힌 종이가 있는데 빽빽한 글씨라 어둠 속에선 못 읽겠어요.
 
 132. IRENE: Se o senhor está ouvindo esta mensagem, é porque eu não consegui falar de outro jeito. Anotei na última página uma coisa que o Gustavo nunca mostrou nem pro Valdemar. Veja o selo do recibo, e não confie em ninguém de farda.
-     이레니: 이 메시지를 들으신다면 다른 방법으로 말할 수 없었기 때문입니다. 구스타부가 발데마르에게도 보여 준 적 없는 걸 마지막 장에 적었어요. 영수증 직인을 보세요, 군복 입은 누구도 믿지 마세요.
+     이레니: 이 메시지를 들으신다면 다른 방법으로 말할 수 없었기 때문입니다. 그링고가 발데마르에게도 보여 준 적 없는 걸 마지막 장에 적었어요. 영수증 직인을 보세요, 군복 입은 누구도 믿지 마세요.
 
 133. KAIO: Irene deixou o recado num gravador minúsculo dentro do jornal. A última página fala de farda e de selo. Chefa, eu acho que a gente acabou de encontrar o nome que o Vampiro não quis dizer.
      카이우: 이레니가 신문 안 작은 녹음기에 말을 남겼어요. 마지막 페이지는 군복과 직인 이야기예요. 팀장님, 밤피루가 말하지 않으려던 이름을 방금 찾은 것 같아요.
@@ -451,5 +451,5 @@
      엘레나: 늘 하던 대로 하죠. 세 번 확인하고, 소수에게만 알리고, 위험한 사람을 지켜요. 이제 숨을 쉬어요, 카이우. 밤이 아름답고 방금 올해 가장 값진 장부를 얻었어요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 파란 점퍼 청년(발데마르의 사람이 아님, 정체 미상) · 발데마르가 회색 코트 부인(엘레나)을 조사하겠다고 함 · 후원자는 "바다에서 먼 곳에 살고 포르투갈어를 쓰며 서명에 익숙한 사람", 지급분마다 서명·직인이 찍힌 영수증 요구 · 이레니가 촬영한 구스타부의 장부 사본과 녹음 메시지("영수증 직인을 보라, 군복 입은 누구도 믿지 마라").
+- 복선: 파란 점퍼 청년(발데마르의 사람이 아님, 정체 미상) · 발데마르가 회색 코트 부인(엘레나)을 조사하겠다고 함 · 후원자는 "바다에서 먼 곳에 살고 포르투갈어를 쓰며 서명에 익숙한 사람", 지급분마다 서명·직인이 찍힌 영수증 요구 · 이레니가 촬영한 그링고의 장부 사본과 녹음 메시지("영수증 직인을 보라, 군복 입은 누구도 믿지 마라").
 - 다음 화로 이어지는 끈: 장부 마지막 페이지의 직인·서명 판독(서류 진위 확인)과 자금 최종 수취·승인자 확정, 이레니와 가족의 보호, 거사 직전 용병 팀의 움직임.

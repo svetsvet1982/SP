@@ -4,7 +4,7 @@
 > - 무대: 부에노스아이레스 팔레르모의 중고 서점·호텔 방·바 "Bar da Esquina"·비야 우르키사의 주택 마당(아사도)  · 시점/날짜: 4부 3막 진입, 11화 다음 날(금요일)부터 일요일 저녁까지
 > - 등장인물: KAIO(위장명 CAIO MEDEIROS), HELENA, TADEU, LUÍZA(전화), ÍCARO(전화), GUSTAVO "GRINGO" FERREYRA, IRENE SOARES, VALDEMAR "VAMPIRO" CRUZ, SEU ABEL(서점 주인, 단역, 72세), HORACIO(바 주인)
 > - 난이도: B1 · 첩보 기술: 데드드롭(caixa morta — 직접 만나지 않고 정해 둔 장소에 물건을 놓고 가져가는 비접촉 전달. 장소 선정, 신호, 포장, 감시탐지 후 투입이 핵심) · 일상 대화 장면: 장면 3, 루이자·이카루와의 가족 통화(종교 일화와 유머), 장면 5, 바의 축구 중계 논쟁
-> - 말투·방언 포인트: 카이우는 리우식, 루이자는 표준 브라질리아 말투, 이카루는 가볍고 장난기 있는 말투, 엘레나는 미나스식(uai, trem), 타데우는 페르남부쿠식(oxente, visse?). 그링고는 [em portuñol], 서점 주인 아벨과 오라시우는 부에노스아이레스 토박이로 [em espanhol] 표기(대사는 포르투갈어로 적고 번역란에 언어 표기). 이레니는 말수가 적고 건조한 의사 어조, 뱀파이어는 낮고 느린 군인 어조.
+> - 말투·방언 포인트: 카이우는 리우식, 루이자는 표준 브라질리아 말투, 이카루는 가볍고 장난기 있는 말투, 엘레나는 미나스식(uai, trem), 타데우는 페르남부쿠식(oxente, visse?). 그링고는 [em portuñol], 서점 주인 아벨과 오라시우는 부에노스아이레스 토박이로 [em espanhol] 표기(대사는 포르투갈어로 적고 번역란에 언어 표기). 이레니는 말수가 적고 건조한 의사 어조, 밤피루는 낮고 느린 군인 어조.
 
 ## 핵심 표현
 - **caixa morta** — 데드드롭, 직접 접촉 없이 물건을 놓고 가져가는 전달 지점
@@ -101,16 +101,16 @@
      타데우: 의대생이 쓴 것 같은 독서 메모야. "7장 112쪽, 의료 복종의 한계에 대하여". 이 장은 실제로 있고 군 윤리에 관한 건데, 쓴 사람이 그녀의 딜레마를 이해한다는 걸 이레니가 보도록 도와줘.
 
 025. KAIO: Isso é bonito, mas também é perigoso. Se o Vampiro achar o livro, ele vai ler a nota e ficar com a pulga atrás da orelha: por que alguém escreveria justamente sobre os limites da obediência? Pode sair pela culatra se a Irene mostrar para ele.
-     카이우: 아름답지만 위험하기도 해. 뱀파이어가 책을 찾으면 메모를 읽고 찜찜해할 거야. 왜 하필 복종의 한계에 대해 쓴 걸까? 이레니가 그에게 보여 주면 역효과가 날 수 있어.
+     카이우: 아름답지만 위험하기도 해. 밤피루가 책을 찾으면 메모를 읽고 찜찜해할 거야. 왜 하필 복종의 한계에 대해 쓴 걸까? 이레니가 그에게 보여 주면 역효과가 날 수 있어.
 
 026. HELENA: É um risco, e eu o aceito de olhos abertos. Mas repare no que a nota não diz: ela não menciona o Vampiro, a operação, o país nem a Agência. Quem ler vai pensar que é um estudante de medicina que encheu o livro de anotações. Nenhuma frase pode ser usada contra nós.
-     엘레나: 위험이고 저는 눈을 뜨고 감수해요. 하지만 메모가 말하지 않는 걸 보세요. 뱀파이어도, 작전도, 나라도, 기관도 언급하지 않아요. 읽는 사람은 의대생이 책에 필기를 가득 채웠다고 생각할 거예요. 어떤 문장도 우리를 겨냥해 쓸 수 없어요.
+     엘레나: 위험이고 저는 눈을 뜨고 감수해요. 하지만 메모가 말하지 않는 걸 보세요. 밤피루도, 작전도, 나라도, 기관도 언급하지 않아요. 읽는 사람은 의대생이 책에 필기를 가득 채웠다고 생각할 거예요. 어떤 문장도 우리를 겨냥해 쓸 수 없어요.
 
 027. TADEU: E a minha parte técnica: o número de telefone do marcador é de um chip que só aceita uma mensagem de texto. Depois que ela mandar, o chip se desativa. Ninguém consegue rastrear a origem, e nem eu consigo saber de onde veio, só que alguém mandou.
      타데우: 그리고 내 기술 파트야. 책갈피의 전화번호는 문자 한 통만 받는 칩이야. 그녀가 보내면 칩이 비활성화돼. 아무도 발신 위치를 추적할 수 없고 나조차도 어디서 왔는지는 몰라, 누군가 보냈다는 것만 알아.
 
 028. KAIO: Ótimo. Mas e se ela mandar uma mensagem ameaçadora? Se ela achar que é armadilha do Vampiro para testá-la, e responder com raiva, ou, pior, contar para ele e encerrar a conversa antes de começar?
-     카이우: 좋아. 하지만 그녀가 협박성 메시지를 보내면? 뱀파이어가 자신을 시험하려는 함정이라 여겨 화를 내며 답하거나, 더 나쁘게는 그에게 말해 시작도 전에 끝내 버리면?
+     카이우: 좋아. 하지만 그녀가 협박성 메시지를 보내면? 밤피루가 자신을 시험하려는 함정이라 여겨 화를 내며 답하거나, 더 나쁘게는 그에게 말해 시작도 전에 끝내 버리면?
 
 029. HELENA: Aí o plano morre limpo, e a gente tem um plano B. Quem avisa o plano B é o Tadeu, mas o princípio é: ninguém entra numa operação humana sem aceitar que ela pode dar errado. Eu não prometo sucesso, prometo cuidado.
      엘레나: 그럼 계획은 깨끗하게 죽고 우리에겐 B안이 있어요. B안은 타데우가 알려 주지만 원칙은 이거예요. 사람이 관여한 작전은 틀어질 수 있다는 걸 받아들이고 들어가야 해요. 성공을 약속하진 않고 신중함을 약속해요.
@@ -208,14 +208,14 @@
      카이우: 제목만 봤어요. 좋은 서점에는 한 번 이상 가야 한다고 배웠어요, 안 그러면 그 장소를 배신한 기분이 들죠. 내일 다시 들러서 한 권쯤 가져갈지도 몰라요.
 
 ### 장면 5 — 팔레르모, 바 "Bar da Esquina", 토요일 저녁 (축구 중계를 보며 카이우가 상황을 살핀다)
-060. HORACIO: [em espanhol] Chegou o torcedor do Azulão! Senta aí, Caio. Hoje o jogo do Boca está na tela grande, e o Gringo prometeu aparecer, mas está atrasado, o que é típico, já que ele adora uma entrada triunfal.
-     오라시우: [스페인어] 아주랑 팬이 오셨네요! 앉으세요, 카이우. 오늘 보카 경기가 큰 화면에 나오고 그링고가 온다고 했는데 늦네요. 화려한 등장을 좋아하니 그답죠.
+060. HORACIO: [em espanhol] Chegou o torcedor do Azulão! Senta aí, Caio. Hoje o jogo do Puerto Sur está na tela grande, e o Gringo prometeu aparecer, mas está atrasado, o que é típico, já que ele adora uma entrada triunfal.
+     오라시우: [스페인어] 아주랑 팬이 오셨네요! 앉으세요, 카이우. 오늘 푸에르투 수우 경기가 큰 화면에 나오고 그링고가 온다고 했는데 늦네요. 화려한 등장을 좋아하니 그답죠.
 
-061. KAIO: Boa noite, Horacio. Me vê uma cerveja bem gelada e uma porção do que for a especialidade do dia. E aí, como está o Boca? O senhor parece nervoso, e nervosismo de torcedor é pior do que o do técnico.
-     카이우: 안녕하세요, 오라시우. 아주 차가운 맥주와 오늘의 특선 한 접시 주세요. 그런데 보카는 어때요? 초조해 보이시네요, 팬의 초조함은 감독보다 심하죠.
+061. KAIO: Boa noite, Horacio. Me vê uma cerveja bem gelada e uma porção do que for a especialidade do dia. E aí, como está o Puerto Sur? O senhor parece nervoso, e nervosismo de torcedor é pior do que o do técnico.
+     카이우: 안녕하세요, 오라시우. 아주 차가운 맥주와 오늘의 특선 한 접시 주세요. 그런데 푸에르투 수우는 어때요? 초조해 보이시네요, 팬의 초조함은 감독보다 심하죠.
 
-062. HORACIO: [em espanhol] O Boca está jogando mal, e eu estou nervoso porque eu aposto uma garrafa de vinho com o meu cunhado, que torce para o River. Se o Boca perder, eu tenho que servir o vinho e ouvir ele cantar o hino.
-     오라시우: [스페인어] 보카가 못하고 있고, 리버 팬인 매형과 와인 한 병을 걸었어서 초조해요. 보카가 지면 제가 와인을 따르고 그 사람이 응원가 부르는 걸 들어야 해요.
+062. HORACIO: [em espanhol] O Puerto Sur está jogando mal, e eu estou nervoso porque eu aposto uma garrafa de vinho com o meu cunhado, que torce para o Ribera. Se o Puerto Sur perder, eu tenho que servir o vinho e ouvir ele cantar o hino.
+     오라시우: [스페인어] 푸에르투 수우가 못하고 있고, 히베라 팬인 매형과 와인 한 병을 걸었어서 초조해요. 푸에르투 수우가 지면 제가 와인을 따르고 그 사람이 응원가 부르는 걸 들어야 해요.
 
 063. KAIO: Hahaha, que castigo cruel! Eu aposto com o meu cunhado também, mas o nosso sofrimento é compartilhado: ele torce pelo time rival do Azulão, e a gente se consola quando ambos perdem. Já deu certo seis vezes seguidas.
      카이우: 하하하, 잔인한 벌이네요! 저도 처남과 내기를 하지만 우리 고통은 공유돼요. 처남은 아주랑의 라이벌 팀을 응원하고 둘 다 지면 서로 위로해요. 연속 여섯 번 그랬어요.
@@ -241,8 +241,8 @@
 070. HORACIO: [em espanhol] Para o lado da rua dos livros, aquela onde fica o Abel. Gente de livro sempre vai para lá, é um ímã. Por quê, o senhor quer fazer um passeio? Eu indico uma padaria que faz as melhores medialunas do bairro.
      오라시우: [스페인어] 책방 거리 쪽이었어요, 아벨이 있는 그 길이요. 책을 아는 사람은 늘 그리로 가요, 자석이죠. 왜요, 산책하시게요? 동네 최고의 메디알루나 빵집을 알려 드릴게요.
 
-071. KAIO: Fica para amanhã. Hoje eu quero ficar aqui, com a cerveja e o jogo. Olha só, o Boca marcou! Que gol, que pancada! O senhor vai ganhar a aposta, Horacio, eu sinto na pele.
-     카이우: 내일로 미뤄요. 오늘은 맥주와 경기와 여기 있고 싶어요. 보세요, 보카가 넣었어요! 대단한 골이에요! 내기에서 이기시겠어요, 오라시우, 피부로 느껴져요.
+071. KAIO: Fica para amanhã. Hoje eu quero ficar aqui, com a cerveja e o jogo. Olha só, o Puerto Sur marcou! Que gol, que pancada! O senhor vai ganhar a aposta, Horacio, eu sinto na pele.
+     카이우: 내일로 미뤄요. 오늘은 맥주와 경기와 여기 있고 싶어요. 보세요, 푸에르투 수우가 넣었어요! 대단한 골이에요! 내기에서 이기시겠어요, 오라시우, 피부로 느껴져요.
 
 072. HORACIO: [em espanhol] Gol, gol, gol! Santo Deus, que beleza! Hoje eu durmo tranquilo. Fique por aqui, que o Gringo vai chegar logo, e eu quero que você veja o tamanho do abraço que ele dá em quem ele considera amigo.
      오라시우: [스페인어] 골, 골, 골! 세상에, 멋져요! 오늘은 편히 자겠어요. 여기 계세요, 그링고가 곧 올 거고 친구로 여기는 사람을 얼마나 크게 안는지 보셨으면 해요.
@@ -377,10 +377,10 @@
      카이우: 언젠가 결심하시면 알려 주세요. 리우에 프라이냐라는 숨겨진 해변을 아는데 전화가 잘 안 터져요. 아무에게도 설명 안 하고 사라지고 싶은 사람들의 낙원이에요.
 
 115. GRINGO: [em portuñol] Anotado. Vai ser o meu plano de aposentadoria. Pero primeiro tenho uma coisa a fazer, e é por isso que o Vampiro chegou ontem à noite. Ele deve aparecer a qualquer momento, porque disse que passa para dar um oi, e ele nunca passa só para dar um oi.
-     그링고: [포르투뇰] 적어 뒀어. 내 은퇴 계획이 되겠네. 하지만 먼저 할 일이 있고, 그래서 뱀파이어가 어젯밤에 도착했어. 곧 나타날 거야, 인사만 하러 들른다고 했는데 인사만 하러 들른 적이 없거든.
+     그링고: [포르투뇰] 적어 뒀어. 내 은퇴 계획이 되겠네. 하지만 먼저 할 일이 있고, 그래서 밤피루가 어젯밤에 도착했어. 곧 나타날 거야, 인사만 하러 들른다고 했는데 인사만 하러 들른 적이 없거든.
 
 116. KAIO: Vampiro, o seu chefe? Que homem curioso, pelo que o senhor conta. Se ele aparecer, eu me comporto, juro. Aliás, melhor eu pegar mais salada, que isso demonstra equilíbrio de caráter.
-     카이우: 뱀파이어, 대장 말이죠? 말씀 들으니 궁금한 사람이네요. 나타나면 얌전히 있겠다고 맹세해요. 그나저나 샐러드를 더 먹는 게 좋겠어요, 그게 인격의 균형을 보여 주니까요.
+     카이우: 밤피루, 대장 말이죠? 말씀 들으니 궁금한 사람이네요. 나타나면 얌전히 있겠다고 맹세해요. 그나저나 샐러드를 더 먹는 게 좋겠어요, 그게 인격의 균형을 보여 주니까요.
 
 117. IRENE: Boa decisão. E, Caio, talvez seja melhor eu avisar uma coisa. O Valdemar não gosta de ser pego de surpresa, e também não gosta de pegar. Ele escolhe quem se senta à mesa, e quase nunca é por acaso.
      이레니: 좋은 결정이에요. 그리고 카이우, 하나 알려 두는 게 좋겠어요. 발데마르는 허를 찔리는 걸 싫어하고, 허를 찌르는 것도 안 좋아해요. 누가 식탁에 앉을지 그가 고르고 거의 우연이 아니에요.
@@ -389,29 +389,29 @@
      카이우: 메시지 알겠어요, 박사님. 예의 바른 손님으로 말은 적게 하고 구스타보가 이끌게 둘게요. 망신을 당해도 진지한 얘기가 아니라 썰렁한 농담으로만 당하겠어요.
 
 119. VAMPIRO: Boa tarde. Eu não quero interromper. Gustavo, trouxe uma coisa para você, e é rápido. Mas vi um rosto novo na mesa, e eu gosto de saber com quem estou dividindo ar.
-     뱀파이어: 안녕하십니까. 방해하고 싶지 않습니다. 구스타보, 자네에게 줄 게 있고 금방입니다. 그런데 식탁에 새 얼굴이 보이는데, 누구와 공기를 나누는지 아는 걸 좋아합니다.
+     밤피루: 안녕하십니까. 방해하고 싶지 않습니다. 구스타보, 자네에게 줄 게 있고 금방입니다. 그런데 식탁에 새 얼굴이 보이는데, 누구와 공기를 나누는지 아는 걸 좋아합니다.
 
 120. GRINGO: [em portuñol] Valdemar! Chegou na hora do ponto. Este é o Caio Matos, um carioca que mora em Santos e trabalha com logística de carga de mineração e também de porto. Um sujeito de confiança, tomou duas cervejas comigo e ainda não me pediu dinheiro emprestado.
      그링고: [포르투뇰] 발데마르! 딱 시간 맞춰 왔네. 이쪽은 산투스에 살며 광산 화물 물류와 항만 쪽 일도 하는 리우 사람 카이우 마토스야. 믿을 만한 사람이고 나와 맥주 두 잔을 마셨는데 아직 돈을 빌려 달라지 않았어.
 
 121. VAMPIRO: Logística de carga e de porto. Curioso. A gente nunca sabe quando precisa de um amigo que entenda de contêiner. Muito prazer, Caio. Eu sou o Valdemar. O senhor me desculpe a pergunta direta, mas quem foi que o indicou ao Gustavo?
-     뱀파이어: 화물과 항만 물류라. 흥미롭군요. 컨테이너를 아는 친구가 언제 필요할지 모릅니다. 반갑습니다, 카이우. 저는 발데마르입니다. 직설적인 질문을 용서하세요, 누가 구스타보에게 당신을 소개했습니까?
+     밤피루: 화물과 항만 물류라. 흥미롭군요. 컨테이너를 아는 친구가 언제 필요할지 모릅니다. 반갑습니다, 카이우. 저는 발데마르입니다. 직설적인 질문을 용서하세요, 누가 구스타보에게 당신을 소개했습니까?
 
 122. KAIO: Ninguém, seu Valdemar. A gente se conheceu num bar de Palermo, por causa de futebol. O Gustavo ouviu eu falar de Azulão e puxou assunto. Eu diria que foi a coincidência mais barata da minha vida, custou duas cervejas.
      카이우: 아무도 없습니다, 발데마르 씨. 팔레르모 바에서 축구 때문에 알게 됐어요. 구스타보가 제가 아주랑 얘기하는 걸 듣고 말을 걸었어요. 제 인생에서 가장 싼 우연이었다고 할 수 있죠, 맥주 두 잔 값이었으니까요.
 
 123. VAMPIRO: Uma coincidência barata é uma coisa rara. Costumo desconfiar das caras. Mas o senhor tem o rosto de quem fala a verdade, ou de quem foi muito bem treinado para falar a verdade. Eu ainda não decidi qual das duas.
-     뱀파이어: 싼 우연은 드뭅니다. 저는 비싼 우연을 의심하는 편입니다. 하지만 당신은 진실을 말하는 사람의 얼굴이거나 진실을 말하도록 아주 잘 훈련된 사람의 얼굴이군요. 아직 어느 쪽인지 결정하지 못했습니다.
+     밤피루: 싼 우연은 드뭅니다. 저는 비싼 우연을 의심하는 편입니다. 하지만 당신은 진실을 말하는 사람의 얼굴이거나 진실을 말하도록 아주 잘 훈련된 사람의 얼굴이군요. 아직 어느 쪽인지 결정하지 못했습니다.
 
 124. KAIO: Fico lisonjeado, e um pouco assustado. Se eu fui treinado para alguma coisa, foi para escutar a minha mãe, que fala por duas horas e pergunta se eu comi. Aí sim é um treinamento de campo.
      카이우: 영광이면서 조금 겁도 나네요. 제가 훈련받은 게 있다면 두 시간 동안 말하고 먹었냐고 묻는 어머니의 말을 듣는 거예요. 그게 진짜 야전 훈련이죠.
 
 125. VAMPIRO: Hahaha. Gostei. Raramente alguém me faz rir em dia de trabalho. Gustavo, quando terminar o almoço, passa na minha sala. Preciso falar do barco. E o senhor, Caio, fique à vontade. Pode ficar quanto quiser. Eu só peço que não saia sem se despedir.
-     뱀파이어: 하하하. 마음에 듭니다. 일하는 날 나를 웃기는 사람은 드뭅니다. 구스타보, 점심 끝나면 내 방으로 오게. 배 얘기를 해야 하네. 그리고 카이우, 편히 있으세요. 원하는 만큼 계세요. 다만 작별 인사 없이 떠나진 말아 주세요.
+     밤피루: 하하하. 마음에 듭니다. 일하는 날 나를 웃기는 사람은 드뭅니다. 구스타보, 점심 끝나면 내 방으로 오게. 배 얘기를 해야 하네. 그리고 카이우, 편히 있으세요. 원하는 만큼 계세요. 다만 작별 인사 없이 떠나진 말아 주세요.
 
 ### 장면 9 — 부에노스아이레스, 호텔 방, 일요일 밤 (카이우가 보고하고 엘레나가 경고한다)
 126. KAIO: Estou no canal. Fiz uma rota longa de volta, e acho que não fui seguido, mas o Vampiro me olhou o tempo todo como quem lê um livro difícil. Relatório em duas partes: primeiro a Irene, depois ele.
-     카이우: 채널에 들어왔어요. 돌아오는 길을 길게 돌았고 미행은 없었던 것 같지만 뱀파이어는 내내 어려운 책을 읽듯 저를 봤어요. 보고는 두 부분이에요. 먼저 이레니, 그다음 그.
+     카이우: 채널에 들어왔어요. 돌아오는 길을 길게 돌았고 미행은 없었던 것 같지만 밤피루는 내내 어려운 책을 읽듯 저를 봤어요. 보고는 두 부분이에요. 먼저 이레니, 그다음 그.
 
 127. HELENA: Fala. Mas primeiro uma pergunta que importa mais do que qualquer relatório: você está bem? A sua voz está tensa.
      엘레나: 말해요. 하지만 먼저 어떤 보고보다 중요한 질문이요. 괜찮아요? 목소리가 긴장돼 있어요.
@@ -429,7 +429,7 @@
      타데우: 좋은 신호야. 확신하고 화가 났다면 대화가 일찍 끝났을 거야. 웃으며 계속 시험하는 사람은 위험과 기회를 저울질하는 거지. 창이 아직 열려 있다는 뜻이야.
 
 132. HELENA: E o Vampiro?
-     엘레나: 그리고 뱀파이어는요?
+     엘레나: 그리고 밤피루는요?
 
 133. KAIO: Esse é o ponto que me preocupa. Ele apareceu sem ser esperado, perguntou quem me indicou ao Gustavo, e me disse para não sair sem me despedir. Pareceu uma cortesia, mas foi uma ordem. Quando eu fui embora, ele me estendeu a mão e disse: "Volte quando quiser. Eu gosto de gente que escuta".
      카이우: 그게 걱정되는 점이에요. 예상치 못하게 나타나서 누가 구스타보에게 저를 소개했는지 물었고, 작별 인사 없이 떠나지 말라고 했어요. 예의처럼 들렸지만 명령이었어요. 제가 나올 때 손을 내밀며 말했어요. "원할 때 또 오세요. 저는 들을 줄 아는 사람이 좋습니다."
@@ -438,16 +438,16 @@
      엘레나: 그 남자는 괜히 초대하지 않아요. 다시 가까이서 보고 싶은 거예요. 위장이 첫 필터를 통과했다는 뜻이지만 두 번째는 더 깊을 거고, 타데우가 혼자 예측할 수 없는 질문이 나올 거예요.
 
 135. TADEU: Eu posso reforçar a cobertura com mais camadas, mas existe um limite. Se o Vampiro mandar alguém a Santos, a Dona Marisa e a contadora seguram uma semana, talvez duas. Depois disso, a gente precisa de uma versão que sobreviva a um encontro presencial.
-     타데우: 위장을 더 겹겹이 보강할 수는 있지만 한계가 있어요. 뱀파이어가 산투스에 사람을 보내면 마리자 부인과 회계사는 한 주, 길면 두 주 버텨요. 그 뒤엔 직접 방문을 견디는 버전이 필요해요.
+     타데우: 위장을 더 겹겹이 보강할 수는 있지만 한계가 있어요. 밤피루가 산투스에 사람을 보내면 마리자 부인과 회계사는 한 주, 길면 두 주 버텨요. 그 뒤엔 직접 방문을 견디는 버전이 필요해요.
 
 136. KAIO: Chefa, tem mais uma coisa que eu não gostaria de omitir. Quando o Vampiro pediu para o Gustavo ir à sala dele para falar do "barco", a Irene mudou de cor, só um instante, e olhou para mim. Não foi medo. Foi alguma coisa mais parecida com vergonha.
-     카이우: 팀장님, 빼놓고 싶지 않은 게 하나 더 있어요. 뱀파이어가 구스타보에게 "배" 얘기를 하러 자기 방으로 오라고 했을 때 이레니가 순간 안색이 변했고 저를 쳐다봤어요. 두려움이 아니었어요. 수치심에 더 가까운 무언가였어요.
+     카이우: 팀장님, 빼놓고 싶지 않은 게 하나 더 있어요. 밤피루가 구스타보에게 "배" 얘기를 하러 자기 방으로 오라고 했을 때 이레니가 순간 안색이 변했고 저를 쳐다봤어요. 두려움이 아니었어요. 수치심에 더 가까운 무언가였어요.
 
 137. HELENA: Vergonha, bom. Isso é a ponta do fio que a gente procurava. Só que é um fio frágil, e ele só dura enquanto ninguém puxa o tapete dela. Kaio, não aborde a Irene de novo. Se ela quiser falar, ela vai mandar a mensagem, ou aparecer.
      엘레나: 수치심, 좋아요. 우리가 찾던 실마리 끝이에요. 하지만 약한 실이고, 아무도 그녀의 발밑 양탄자를 걷어내지 않는 동안만 유지돼요. 카이우, 이레니에게 다시 접근하지 마요. 말하고 싶으면 메시지를 보내거나 나타날 거예요.
 
 138. KAIO: Entendido, chefa. E se o Vampiro me convidar de novo, e a Irene mandar a mensagem em cima da hora, quando eu estiver sentado diante dele? A gente precisa de um plano para esse cruzamento, porque eu sei que vai acontecer.
-     카이우: 알겠습니다, 팀장님. 뱀파이어가 다시 초대하는데 이레니가 아슬아슬하게 제가 그 앞에 앉아 있을 때 메시지를 보내면요? 그 교차에 대한 계획이 필요해요, 틀림없이 일어날 일이니까요.
+     카이우: 알겠습니다, 팀장님. 밤피루가 다시 초대하는데 이레니가 아슬아슬하게 제가 그 앞에 앉아 있을 때 메시지를 보내면요? 그 교차에 대한 계획이 필요해요, 틀림없이 일어날 일이니까요.
 
 139. HELENA: Você tem razão. O Tadeu vai preparar um protocolo para isso, e eu quero revisar com você amanhã de manhã, às sete. Agora vai dormir, Kaio. Uma coisa antes: tire o chapéu para a doutora, ela é uma adversária e uma pessoa digna ao mesmo tempo.
      엘레나: 맞는 말이에요. 타데우가 그에 대한 절차를 준비하고 저는 내일 아침 7시에 당신과 검토하고 싶어요. 이제 자요, 카이우. 그 전에 하나, 박사님께 경의를 표하세요. 그녀는 적수이자 동시에 품위 있는 사람이에요.
@@ -456,8 +456,8 @@
      카이우: 이미 경의를 표했어요, 팀장님. 첫 순간부터요. 안녕히 주무세요. 그리고 이 일에서 제일 어려운 게 사람들을 좋아하면서도 해야 할 일을 하는 거라고 일깨워 줘서 고마워요. 어머니는 그게 양심의 값이라고 하실 거예요.
 
 141. HELENA: A sua mãe tem razão, e é por isso que eu gosto dela sem nunca a ter visto. Boa noite, Kaio. Amanhã, antes das sete, o Tadeu manda o novo canal. Nos próximos dias, a gente precisa ficar por dentro de cada passo do Vampiro, porque ele já está olhando para você.
-     엘레나: 어머니 말씀이 맞고, 그래서 한 번도 못 봤지만 그분이 좋아요. 잘 자요, 카이우. 내일 7시 전에 타데우가 새 채널을 보낼 거예요. 앞으로 며칠은 뱀파이어의 한 걸음 한 걸음을 꿰고 있어야 해요, 그가 이미 당신을 보고 있으니까요.
+     엘레나: 어머니 말씀이 맞고, 그래서 한 번도 못 봤지만 그분이 좋아요. 잘 자요, 카이우. 내일 7시 전에 타데우가 새 채널을 보낼 거예요. 앞으로 며칠은 밤피루의 한 걸음 한 걸음을 꿰고 있어야 해요, 그가 이미 당신을 보고 있으니까요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 이레니가 데드드롭의 책을 가져가 112쪽 메모("복종의 한계")를 읽었고 책갈피의 일회용 번호를 언급했으나 아직 연락하지 않음. 이레니는 뱀파이어의 "배" 얘기에 수치심 같은 반응. 뱀파이어가 카이우를 직접 관찰하고 재방문을 요구. 그링고는 지쳐 있고 은퇴를 꿈꿈. 위장 신분은 현장 방문 검증을 견딜 보강이 필요.
-- 다음 화로 이어지는 끈: 이레니가 문자를 보낼지 여부, 뱀파이어와의 두 번째 만남에 대비한 교차 절차(엘레나·타데우가 다음 날 아침 7시 검토), 배의 행방.
+- 복선: 이레니가 데드드롭의 책을 가져가 112쪽 메모("복종의 한계")를 읽었고 책갈피의 일회용 번호를 언급했으나 아직 연락하지 않음. 이레니는 밤피루의 "배" 얘기에 수치심 같은 반응. 밤피루가 카이우를 직접 관찰하고 재방문을 요구. 그링고는 지쳐 있고 은퇴를 꿈꿈. 위장 신분은 현장 방문 검증을 견딜 보강이 필요.
+- 다음 화로 이어지는 끈: 이레니가 문자를 보낼지 여부, 밤피루와의 두 번째 만남에 대비한 교차 절차(엘레나·타데우가 다음 날 아침 7시 검토), 배의 행방.

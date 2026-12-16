@@ -98,8 +98,8 @@
 
 ### 장면 3 — 시립 시장, 월요일 10시 (카이우가 현장을 살핀다)
 
-024. VENDEDOR: Bom dia, freguês! Mortadela fresquinha, o sanduíche mais famoso de São Paulo! Moço, quer experimentar? Dois reais de desconto se o senhor for torcedor do Palmeiras, e quatro se for do Santos.
-     상인: 좋은 아침, 손님! 갓 썬 모르타델라, 상파울루에서 가장 유명한 샌드위치요! 선생님, 드셔 보실래요? 팔메이라스 팬이면 2헤알, 산투스 팬이면 4헤알 할인이에요.
+024. VENDEDOR: Bom dia, freguês! Mortadela fresquinha, o sanduíche mais famoso de São Paulo! Moço, quer experimentar? Dois reais de desconto se o senhor for torcedor do Bandeirantes, e quatro se for do Litoral FC.
+     상인: 좋은 아침, 손님! 갓 썬 모르타델라, 상파울루에서 가장 유명한 샌드위치요! 선생님, 드셔 보실래요? 반데이란치스 팬이면 2헤알, 리토랄 FC 팬이면 4헤알 할인이에요.
 
 025. KAIO: Bom dia. Eu sou do Tijuca Atlético, um time que ninguém conhece. Tem desconto para quem torce para time que ninguém conhece, ou eu pago o preço inteiro?
      카이우: 좋은 아침. 전 치주카 아치레치쿠 팬이에요, 아무도 모르는 팀이요. 아무도 모르는 팀을 응원하면 할인이 있나요, 아니면 전액 내나요?

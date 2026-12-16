@@ -23,7 +23,7 @@
 
 ## 대본
 
-### 장면 1 — 브라질리아, ABIN 안전가옥 사무실, 화요일 아침 (엘레나가 카이우와 타데우에게 교회 왓츠앱 망 문제와 컷아웃 접촉 계획을 설명한다)
+### 장면 1 — 브라질리아, ABIN 안전가옥 사무실, 화요일 아침 (엘레나가 카이우와 타데우에게 교회 잡잡 망 문제와 컷아웃 접촉 계획을 설명한다)
 001. HELENA: Bom dia. Antes de qualquer coisa, vamos relembrar onde paramos na semana passada: o áudio falso que atribuíram ao Heitor Azevedo foi derrubado em dois dias, mas as cópias continuaram circulando em grupos de igreja.
      엘레나: 좋은 아침입니다. 먼저 지난주에 어디까지 했는지 짚고 갑시다. 에이토르 아제베두의 것이라며 퍼진 가짜 음성은 이틀 만에 내려갔지만, 복사본은 계속 교회 단체방을 돌고 있어요.
 

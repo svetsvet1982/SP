@@ -1,10 +1,10 @@
 # 8부 10화 — O caderno em Lisboa (리스본의 장부)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 리스본(바이샤 호텔, 알파마 골목, 카페, 이녜스의 사무실), 브라질리아(화상·전화 연결), 리우(전화) · 시점/날짜: 8부 2막 후반, 목요일 오전~밤
-> - 등장인물: KAIO MENDONÇA(카이우), HELENA DUARTE(엘레나), TADEU BARROS(타데우), DRA. INÊS MARQUES(이녜스, 리스본 변호사, 48세), AMÉLIA NHANTUMBO(아멜리아, 마푸투 기자, 37세), DONA NEIDE(네이지 부인), JOAQUIM MBALA(음발라, 루안다 회계사, 55세, 문자로만)
+> - 무대: 리스본(바이샤 호텔, 알파마 골목, 카페, 이네스의 사무실), 브라질리아(화상·전화 연결), 리우(전화) · 시점/날짜: 8부 2막 후반, 목요일 오전~밤
+> - 등장인물: KAIO MENDONÇA(카이우), HELENA DUARTE(엘레나), TADEU BARROS(타데우), DRA. INÊS MARQUES(이네스, 리스본 변호사, 48세), AMÉLIA NHANTUMBO(아멜리아, 마푸투 기자, 37세), DONA NEIDE(네이지 부인), JOAQUIM MBALA(음발라, 루안다 회계사, 55세, 문자로만)
 > - 난이도: B1 · 첩보 기술: 증거 보관 기록(cadeia de custódia) — 원본 보존·해시, 봉인 봉투와 번호, 인수인계 기록지로 증거의 이동 이력을 끊김 없이 남기는 기법 · 일상 대화 장면: 장면 6, 축구 중계 논쟁(어머니와 전화)
-> - 말투·방언 포인트: 이녜스는 포르투갈 사람(약한 PT-PT 색: "pois", "fixe", "miúdo", 높임은 "o senhor/o Kaio"), 아멜리아는 모잠비크 억양을 약하게(차분하고 정확한 문장), 엘레나는 미나스("uai", "trem"), 타데우는 페르남부쿠("oxente", "visse?"), 카이우는 리우("caraca", "pô", "tá ligado"). 대사는 기본 PT-BR.
+> - 말투·방언 포인트: 이네스는 포르투갈 사람(약한 PT-PT 색: "pois", "fixe", "miúdo", 높임은 "o senhor/o Kaio"), 아멜리아는 모잠비크 억양을 약하게(차분하고 정확한 문장), 엘레나는 미나스("uai", "trem"), 타데우는 페르남부쿠("oxente", "visse?"), 카이우는 리우("caraca", "pô", "tá ligado"). 대사는 기본 PT-BR.
 
 ## 핵심 표현
 - **cadeia de custódia** — 증거 보관 기록(증거가 누구 손을 거쳤는지 이어 적은 이력)
@@ -43,7 +43,7 @@
      엘레나: 그리고 우리가 모르는 건, 이 사진들이 진짜인지, 아니면 누가 우리가 믿길 바라서 만든 건지예요. 그게 제 잠을 뺏는 부분이에요, 카이우.
 
 006. KAIO: Por isso estou em Lisboa. A doutora Inês Marques, advogada que já representou duas das empresas que aparecem no caderno, aceitou me encontrar hoje. Ela conhece o estilo de escrita dos contabilistas da rede melhor do que qualquer perito nosso.
-     카이우: 그래서 제가 리스본에 있는 거죠. 장부에 나오는 회사 두 곳을 대리한 적 있는 이녜스 마르케스 변호사가 오늘 만나 주기로 했습니다. 그분은 우리 감정관 누구보다 이 조직 회계사들의 필체와 방식을 잘 압니다.
+     카이우: 그래서 제가 리스본에 있는 거죠. 장부에 나오는 회사 두 곳을 대리한 적 있는 이네스 마르케스 변호사가 오늘 만나 주기로 했습니다. 그분은 우리 감정관 누구보다 이 조직 회계사들의 필체와 방식을 잘 압니다.
 
 007. HELENA: Advogada de empresa que está no caderno. Não me agrada, mas é o que temos. Você não vai contar quem é de verdade, certo? Seu nome na reunião é Renato Camargo, consultor de comércio exterior.
      엘레나: 장부에 나오는 회사의 변호사라... 마음에 안 들지만 우리가 가진 건 그것뿐이죠. 당신 정체는 말하지 않을 거죠? 회의에서 이름은 헤나투 카마르구, 대외무역 컨설턴트예요.
@@ -167,7 +167,7 @@
 046. TADEU: Fecha o círculo. Depois da porta dos fundos, o banco da praça é a quatro minutos.
      타데우: 마무리해. 뒷문에서 광장 벤치까지는 사 분 거리야.
 
-### 장면 4 — 알파마의 광장과 카페, 정오 전 (봉투를 인계하러 카이우가 이녜스를 만난다)
+### 장면 4 — 알파마의 광장과 카페, 정오 전 (봉투를 인계하러 카이우가 이네스를 만난다)
 047. KAIO: Cheguei ao banco da praça pelo caminho dos fundos da livraria. Abri o jornal, e o envelope continua lacrado e comigo. Passaram uma criança de patins, um padeiro de bicicleta e uma turma de idosos de boné.
      카이우: 헌책방 뒷길로 해서 광장 벤치에 도착했어. 신문을 펼쳤고 봉투는 봉인된 채 나와 함께 있어. 롤러스케이트 탄 아이, 자전거 탄 제빵사, 모자 쓴 노인 무리가 지나갔어.
 
@@ -181,92 +181,92 @@
      타데우: "같아"는 안 돼. 보고서에 "같아"가 나오면 난 안전벨트를 매. 하지만 통과야. 혹시 모르니 이네스 박사 카페로 가서 그녀 앞에서 인계 서명을 받아.
 
 051. INÊS: Ora, o senhor Camargo outra vez. Já conheço o Couto e o Camargo, e começo a gostar da coleção. Chegou pontualíssimo, o que já é raro nesta cidade. Sente-se, por favor. Aqui o café é fraco, mas o pastel de nata é honesto.
-     이녜스: 아, 또 카마르구 씨군요. 쿠투 씨와 카마르구 씨를 알게 됐는데 이 수집품이 슬슬 마음에 들어요. 시간을 아주 정확히 지키셨네요, 이 도시에선 드문 일이에요. 앉으세요. 여기 커피는 약하지만 에그타르트는 정직해요.
+     이네스: 아, 또 카마르구 씨군요. 쿠투 씨와 카마르구 씨를 알게 됐는데 이 수집품이 슬슬 마음에 들어요. 시간을 아주 정확히 지키셨네요, 이 도시에선 드문 일이에요. 앉으세요. 여기 커피는 약하지만 에그타르트는 정직해요.
 
 052. KAIO: Muito prazer de novo, doutora, e obrigado por me receber com tão pouca antecedência. A senhora é a pessoa certa pra me ajudar a entender uns documentos que chegaram às minhas mãos.
      카이우: 다시 뵙게 되어 반갑습니다, 박사님. 이렇게 급하게 시간을 내 주셔서 감사합니다. 제 손에 들어온 문서 몇 개를 이해하는 데 박사님이 적임자시고요.
 
 053. INÊS: Documentos que "chegaram às suas mãos". Gosto da expressão, é bem diplomática. Eu vou ser direta, Dr. Camargo: quem me procura com documentos assim normalmente quer um de dois favores. Ou que eu confirme que são verdadeiros, ou que eu garanta que são falsos.
-     이녜스: 문서가 "손에 들어왔다". 그 표현 좋네요, 아주 외교적이에요. 직설적으로 말할게요, 카마르구 박사님. 이런 문서를 들고 오는 분은 보통 둘 중 하나를 원해요. 진짜라고 확인해 주거나, 가짜라고 보증해 주거나.
+     이네스: 문서가 "손에 들어왔다". 그 표현 좋네요, 아주 외교적이에요. 직설적으로 말할게요, 카마르구 박사님. 이런 문서를 들고 오는 분은 보통 둘 중 하나를 원해요. 진짜라고 확인해 주거나, 가짜라고 보증해 주거나.
 
 054. KAIO: Nenhum dos dois, doutora. Eu quero saber se a forma do documento é coerente com a forma como essas empresas escrevem. O conteúdo eu avalio depois, com outras fontes.
      카이우: 둘 다 아닙니다, 박사님. 저는 문서의 형식이 이 회사들이 글을 쓰는 방식과 일치하는지 알고 싶어요. 내용은 나중에 다른 출처로 따로 검증하겠습니다.
 
 055. INÊS: Isso já é mais sensato. Quem pergunta pela forma entende que, nesse meio, a mentira bem feita tem a letra certa e o número errado. Mostre-me, então.
-     이녜스: 그건 훨씬 합리적이네요. 형식을 묻는 분은 이 업계에서 잘 만든 거짓말은 글씨는 맞고 숫자가 틀린다는 걸 아는 거예요. 그럼 보여 주세요.
+     이네스: 그건 훨씬 합리적이네요. 형식을 묻는 분은 이 업계에서 잘 만든 거짓말은 글씨는 맞고 숫자가 틀린다는 걸 아는 거예요. 그럼 보여 주세요.
 
 056. KAIO: Tenho aqui algumas páginas impressas num envelope lacrado, número sete, zero, quatro, dois. Não trouxe o original, só reproduções, e preciso que a senhora assine o recebimento no registro. Quero que olhe a numeração das linhas, as abreviaturas e a forma de arredondar os valores.
      카이우: 봉인된 봉투에 인쇄한 몇 장이 들어 있어요, 번호 7042입니다. 원본은 안 가져왔고 복사본뿐이며, 박사님이 기록지에 수령 서명을 해 주셨으면 합니다. 줄 번호, 약어, 금액 반올림 방식을 봐 주셨으면 해요.
 
 057. INÊS: Ora, ora. Dê cá. Pois, olhe só, isto é curioso. O traço do sete com a barrinha no meio é assim que o Mbala escreve, e eu conheço aquele homem há vinte anos. Se alguém falsificou isto, falsificou com muito cuidado.
-     이녜스: 어머나. 이리 줘 봐요. 그래요, 이거 재미있네요. 가운데 가로획이 있는 7은 음발라가 쓰는 방식이고, 저는 그 사람을 20년 알았어요. 누가 이걸 위조했다면 아주 조심스럽게 했군요.
+     이네스: 어머나. 이리 줘 봐요. 그래요, 이거 재미있네요. 가운데 가로획이 있는 7은 음발라가 쓰는 방식이고, 저는 그 사람을 20년 알았어요. 누가 이걸 위조했다면 아주 조심스럽게 했군요.
 
 058. KAIO: A senhora reconheceu o nome sem eu ter dito. Isso é um problema pra mim, doutora, porque o nome do contabilista não estava em nenhuma folha que eu mostrei.
      카이우: 제가 말하지 않았는데 이름을 알아보셨네요. 저에게는 문제입니다, 박사님. 제가 보여 드린 어떤 쪽에도 그 회계사의 이름은 없었으니까요.
 
 059. INÊS: Pois não estava. Mas eu não nasci ontem, Dr. Camargo, nem o senhor, imagino. Quem escreve o sete assim e usa essa sigla, "R.C.", para "recebimento confirmado", é o Mbala. O senhor conheceu o homem, ou conheceu apenas os papéis?
-     이녜스: 맞아요, 없었죠. 하지만 저는 어제 태어난 사람이 아니고, 박사님도 아닐 테죠. 7을 그렇게 쓰고 "R.C."라는 약어를 "수령 확인"으로 쓰는 건 음발라예요. 그분을 직접 아세요, 아니면 서류만 아세요?
+     이네스: 맞아요, 없었죠. 하지만 저는 어제 태어난 사람이 아니고, 박사님도 아닐 테죠. 7을 그렇게 쓰고 "R.C."라는 약어를 "수령 확인"으로 쓰는 건 음발라예요. 그분을 직접 아세요, 아니면 서류만 아세요?
 
 060. KAIO: Conheci o homem, e é por isso que estou preocupado. Mas vou pôr as cartas na mesa: eu não sou consultor de comércio exterior, doutora. A senhora já desconfiava, e eu prefiro dizer a verdade a ser descoberto no meio da conversa.
      카이우: 사람을 알아요, 그래서 걱정이 됩니다. 하지만 솔직히 말씀드리죠. 저는 대외무역 컨설턴트가 아닙니다, 박사님. 이미 의심하셨을 테고, 대화 도중에 들키느니 사실대로 말하는 게 낫습니다.
 
 061. INÊS: Agradeço a franqueza. Não pergunto de que lado o senhor trabalha, porque as duas respostas possíveis me trariam problemas. Mas diga-me uma coisa: o Mbala está bem?
-     이녜스: 솔직함에 감사해요. 어느 쪽에서 일하시는지는 묻지 않겠어요, 가능한 두 대답 모두 저한테 문제를 일으킬 테니까요. 하지만 하나만 말해 줘요. 음발라는 무사한가요?
+     이네스: 솔직함에 감사해요. 어느 쪽에서 일하시는지는 묻지 않겠어요, 가능한 두 대답 모두 저한테 문제를 일으킬 테니까요. 하지만 하나만 말해 줘요. 음발라는 무사한가요?
 
 062. KAIO: Parou de responder ontem à noite. Não sei dizer mais do que isso, e por isso estou aqui com a senhora, e não em Luanda.
      카이우: 어젯밤부터 답이 끊겼어요. 그 이상은 말씀드릴 수 없고, 그래서 루안다가 아니라 여기 박사님 앞에 있는 겁니다.
 
-### 장면 5 — 이녜스의 사무실, 오후 (장부의 진위를 검증하고 자금 흐름의 체크포인트를 찾는다)
+### 장면 5 — 이네스의 사무실, 오후 (장부의 진위를 검증하고 자금 흐름의 체크포인트를 찾는다)
 063. INÊS: Entre, entre. Desculpe a desordem, é o preço de ter só uma secretária e mil processos. Ponha as páginas aqui, sobre a mesa grande. Vou buscar a lupa e a minha própria cópia de uns balanços antigos.
-     이녜스: 들어와요, 들어와요. 어수선해서 미안해요, 비서 한 명에 사건이 천 개인 값이죠. 페이지를 여기 큰 탁자에 놓아요. 확대경과 제가 가진 옛 재무제표 사본을 가져올게요.
+     이네스: 들어와요, 들어와요. 어수선해서 미안해요, 비서 한 명에 사건이 천 개인 값이죠. 페이지를 여기 큰 탁자에 놓아요. 확대경과 제가 가진 옛 재무제표 사본을 가져올게요.
 
 064. KAIO: Fique à vontade. Enquanto isso, deixa eu organizar as páginas por data. Vi que o caderno tem três tipos de linha: entradas em dólar, saídas em euro e umas anotações em kwanza com símbolos que eu não entendo.
      카이우: 편하게 하세요. 그동안 제가 날짜순으로 정리해 둘게요. 장부엔 세 종류의 줄이 있어요. 달러 입금, 유로 출금, 그리고 제가 이해 못 하는 기호가 붙은 콴자 메모예요.
 
 065. INÊS: Os símbolos são o coração do assunto. Veja: um círculo pequeno é "lavado", um triângulo é "em trânsito" e um quadrado é "assentado", isto é, já convertido em imóvel ou ação. Aprendi isso há anos, num processo que acabou mal para o meu cliente.
-     이녜스: 기호가 핵심이에요. 보세요, 작은 동그라미는 "세탁 완료", 삼각형은 "이동 중", 네모는 "정착", 즉 이미 부동산이나 지분으로 바뀐 거예요. 몇 년 전 의뢰인에게 안 좋게 끝난 사건에서 배웠죠.
+     이네스: 기호가 핵심이에요. 보세요, 작은 동그라미는 "세탁 완료", 삼각형은 "이동 중", 네모는 "정착", 즉 이미 부동산이나 지분으로 바뀐 거예요. 몇 년 전 의뢰인에게 안 좋게 끝난 사건에서 배웠죠.
 
 066. KAIO: Então cada linha conta a história de um dinheiro: onde nasceu, por onde passou e onde repousou. Isso é um mapa de ponta a ponta, doutora.
      카이우: 그러니까 각 줄이 한 돈의 이야기네요. 어디서 태어났고, 어디를 거쳤고, 어디에서 쉬었는지. 처음부터 끝까지의 지도입니다, 박사님.
 
 067. INÊS: Mapa que só serve se tiver pontos de controlo. Chamo-lhes "pontos de verificação": aquela transferência que obrigatoriamente passa por um banco regulado, aquele imóvel que obrigatoriamente é registado, aquela empresa que obrigatoriamente publica balanço. Se o caderno for verdadeiro, esses pontos têm de existir fora do caderno.
-     이녜스: 통제 지점이 있어야만 쓸모 있는 지도죠. 저는 그걸 "검증 지점"이라고 불러요. 규제 은행을 반드시 거치는 송금, 반드시 등기되는 부동산, 반드시 재무제표를 공시하는 회사. 장부가 진짜라면 이 지점들이 장부 밖에도 존재해야 해요.
+     이네스: 통제 지점이 있어야만 쓸모 있는 지도죠. 저는 그걸 "검증 지점"이라고 불러요. 규제 은행을 반드시 거치는 송금, 반드시 등기되는 부동산, 반드시 재무제표를 공시하는 회사. 장부가 진짜라면 이 지점들이 장부 밖에도 존재해야 해요.
 
 068. KAIO: É o que a gente chama de ponto de controle de rastreamento. A gente escolhe três ou quatro registros que ninguém consegue apagar e confere se batem com as linhas do caderno.
      카이우: 우리는 그걸 추적 체크포인트라고 불러요. 아무도 지울 수 없는 기록 서너 개를 골라서 장부의 줄과 맞는지 대조하는 거죠.
 
 069. INÊS: Perfeito, é a mesma ideia. Vamos escolher já. Olhe esta linha de quatro milhões de euros marcada com um triângulo e o código "Cunene". Um bom ponto: o código Cunene aparece em três páginas. Se houver uma sociedade com esse nome em Portugal, ela terá registo.
-     이녜스: 완벽해요, 같은 생각이에요. 지금 고르죠. 삼각형과 "쿠네네" 코드가 붙은 400만 유로 줄을 보세요. 좋은 지점이에요. 쿠네네 코드는 세 쪽에 나와요. 포르투갈에 그 이름의 회사가 있다면 등기가 있을 거예요.
+     이네스: 완벽해요, 같은 생각이에요. 지금 고르죠. 삼각형과 "쿠네네" 코드가 붙은 400만 유로 줄을 보세요. 좋은 지점이에요. 쿠네네 코드는 세 쪽에 나와요. 포르투갈에 그 이름의 회사가 있다면 등기가 있을 거예요.
 
 070. KAIO: Tenho meu colega em Brasília que pode consultar registros empresariais abertos. Peço pra ele procurar sociedades de nome parecido, com sede em Lisboa ou no Porto, nos últimos cinco anos?
      카이우: 브라질리아에 공개 기업 등기를 조회할 수 있는 동료가 있어요. 최근 5년간 리스본이나 포르투에 본사가 있고 이름이 비슷한 회사를 찾아봐 달라고 할까요?
 
 071. INÊS: Não é preciso. Eu própria já sei: a "Cunene Atlântico, Lda." tem sede num escritório da Avenida da Liberdade, e o gerente é um advogado que estudou comigo. Sei também que, há dois anos, essa sociedade comprou três andares de um prédio em Cascais.
-     이녜스: 그럴 필요 없어요. 제가 이미 알아요. "쿠네네 아틀란티쿠 유한회사"는 리베르다드 대로의 사무실에 본사가 있고, 대표는 저와 같이 공부한 변호사예요. 2년 전에 이 회사가 카스카이스 건물 세 층을 샀다는 것도 알죠.
+     이네스: 그럴 필요 없어요. 제가 이미 알아요. "쿠네네 아틀란티쿠 유한회사"는 리베르다드 대로의 사무실에 본사가 있고, 대표는 저와 같이 공부한 변호사예요. 2년 전에 이 회사가 카스카이스 건물 세 층을 샀다는 것도 알죠.
 
 072. KAIO: Três andares de um prédio em Cascais, bate com um quadrado, "assentado", no caderno, certo? Procura aí, página doze, linha quatro.
      카이우: 카스카이스 건물 세 층이면 장부의 네모, "정착"과 맞죠? 12쪽 네 번째 줄을 찾아봐 주세요.
 
 073. INÊS: Aqui está. Quadrado, quatro milhões e duzentos mil euros, data de março de há dois anos. O valor bate com a escritura que eu vi, dentro de uma margem de cem mil. Doutor, isso não cai do céu: ninguém inventa um número tão certo para enganar um estranho.
-     이녜스: 여기 있네요. 네모, 420만 유로, 2년 전 3월 날짜. 제가 본 증서와 금액이 10만 이내로 맞아요. 박사님, 이건 하늘에서 떨어지는 게 아니에요. 낯선 사람을 속이려고 이렇게 정확한 숫자를 지어내진 않아요.
+     이네스: 여기 있네요. 네모, 420만 유로, 2년 전 3월 날짜. 제가 본 증서와 금액이 10만 이내로 맞아요. 박사님, 이건 하늘에서 떨어지는 게 아니에요. 낯선 사람을 속이려고 이렇게 정확한 숫자를 지어내진 않아요.
 
 074. KAIO: Tá bem. Isso aumenta a chance de o caderno ser verdadeiro, mas não prova. Um adversário esperto poderia misturar dados reais com falsos pra nos conduzir a uma armadilha.
      카이우: 알겠어요. 장부가 진짜일 확률은 올라가지만 증명은 아니에요. 영리한 적이라면 진짜 데이터와 가짜를 섞어 우리를 함정으로 이끌 수도 있죠.
 
 075. INÊS: Pois, e há aqui uma coisa que me parece sem pé nem cabeça. Reparou nesta linha? Um pagamento de duzentos mil dólares a uma "associação de pescadores", marcado com um círculo, lavado. Mas repare na data: um domingo de Natal.
-     이녜스: 그래요, 그리고 여기 앞뒤가 안 맞는 게 하나 있어요. 이 줄 보셨어요? "어부 협회"에 20만 달러 지급, 동그라미로 세탁 완료. 그런데 날짜를 보세요. 성탄절 일요일이에요.
+     이네스: 그래요, 그리고 여기 앞뒤가 안 맞는 게 하나 있어요. 이 줄 보셨어요? "어부 협회"에 20만 달러 지급, 동그라미로 세탁 완료. 그런데 날짜를 보세요. 성탄절 일요일이에요.
 
 076. KAIO: Domingo de Natal, nenhum banco regulado funciona. Ou o lançamento é fictício, ou foi feito por um meio que não passa por banco, tipo dinheiro vivo ou pagamento em mercadoria.
      카이우: 성탄절 일요일이면 규제 은행은 영업을 안 해요. 그 기록은 허구이거나, 은행을 안 거치는 수단, 가령 현금이나 현물 지급으로 이뤄진 거예요.
 
 077. INÊS: A segunda hipótese é mais provável. E é a mais interessante, porque o dinheiro vivo precisa de um homem que o carregue. Quem lava com círculos, quase sempre conta com um mensageiro de confiança. O caderno, aqui, está a mostrar-nos uma pessoa.
-     이녜스: 두 번째 가설이 더 그럴듯해요. 그리고 더 흥미롭죠, 현금은 그걸 나를 사람이 필요하니까요. 동그라미로 세탁하는 쪽은 거의 항상 믿을 만한 운반책이 있어요. 이 장부가 지금 우리에게 한 사람을 보여 주고 있어요.
+     이네스: 두 번째 가설이 더 그럴듯해요. 그리고 더 흥미롭죠, 현금은 그걸 나를 사람이 필요하니까요. 동그라미로 세탁하는 쪽은 거의 항상 믿을 만한 운반책이 있어요. 이 장부가 지금 우리에게 한 사람을 보여 주고 있어요.
 
 078. KAIO: Isso vale ouro. Vou anotar a página e a linha, e peço ao Tadeu pra cruzar as datas de feriado com outros lançamentos parecidos. Se houver outros domingos, a gente tem um padrão.
      카이우: 금만큼 값져요. 쪽과 줄을 적어 두고, 타데우에게 공휴일 날짜를 비슷한 다른 기록과 교차 대조해 달라고 할게요. 일요일이 더 있으면 패턴이 생겨요.
 
 079. INÊS: Faça isso, mas deixe-me avisá-lo de uma coisa, Dr. Camargo. Eu estou a ajudar porque conheci o Mbala e porque me custa ver um homem honesto metido neste esquema. Mas, mais cedo ou mais tarde, alguém vai perguntar-me o que fiz hoje, e eu prefiro não mentir.
-     이녜스: 그렇게 하세요. 하지만 한 가지 알려 드릴게요, 카마르구 박사님. 제가 돕는 건 음발라를 알았고, 정직한 사람이 이 구조에 얽힌 걸 보기 괴롭기 때문이에요. 하지만 언젠가는 누가 오늘 제가 뭘 했는지 물을 거고, 저는 거짓말하고 싶지 않아요.
+     이네스: 그렇게 하세요. 하지만 한 가지 알려 드릴게요, 카마르구 박사님. 제가 돕는 건 음발라를 알았고, 정직한 사람이 이 구조에 얽힌 걸 보기 괴롭기 때문이에요. 하지만 언젠가는 누가 오늘 제가 뭘 했는지 물을 거고, 저는 거짓말하고 싶지 않아요.
 
 080. KAIO: Entendo e respeito. Se alguém perguntar, diga que um consultor trouxe páginas e a senhora olhou a caligrafia. É a verdade, e é o suficiente.
      카이우: 이해하고 존중합니다. 누가 물으면 컨설턴트가 쪽들을 가져왔고 필체를 봐 줬다고 하세요. 사실이고, 그걸로 충분해요.
@@ -383,7 +383,7 @@
      엘레나: 첫째, 새 신분, 깨끗한 여권과 위장 이력을 타데우가 내일 아침까지 준비해요. 둘째, 마푸투에서 쓴 이름이지만 아직 루안다에 돌지 않은 레안드루 페라스로 가되, 리스본과 연결되지 않는 환승편으로요.
 
 117. TADEU: Eu cuido da identidade e da ponte aérea, chefa. Só tem um porém: a gente ainda não sabe se o nome Camargo não vazou aqui em Lisboa, porque a doutora Inês escutou ele de viva voz.
-     타데우: 신분과 항공편은 제가 맡을게요, 팀장님. 하나 걸리는 건, 이녜스 박사가 그 이름을 직접 들었으니 카마르구가 리스본에서 새지 않았다고 확신 못 한다는 거예요.
+     타데우: 신분과 항공편은 제가 맡을게요, 팀장님. 하나 걸리는 건, 이네스 박사가 그 이름을 직접 들었으니 카마르구가 리스본에서 새지 않았다고 확신 못 한다는 거예요.
 
 118. HELENA: Bom ponto. Então o Camargo morre hoje à noite, e o seu nome em Luanda será o Ferraz. O Tadeu manda os documentos por canal criptografado antes das seis. E, Kaio, mais uma coisa.
      엘레나: 좋은 지적이에요. 그럼 카마르구는 오늘 밤 죽고, 루안다에서 당신 이름은 페라스예요. 타데우가 6시 전에 암호화 채널로 서류를 보내요. 그리고 카이우, 한 가지 더.
@@ -441,5 +441,5 @@
      카이우: 잘 자, 타데우. 음발라가 장부를 태우고 있다면 남은 걸 구할 시간이 별로 없어. 그리고 그가 스스로를 태우는 중이라면, 나는 불보다 먼저 도착하고 싶어.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 빨간 코트 여자와 회색 점퍼 남자(루안다에서 지시받는 감시조), 성탄절 일요일의 현금 지급 기록(운반책의 존재), "Cunene Atlântico, Lda."와 카스카이스 부동산, 이녜스가 카이우의 이름(헤나투 카마르구)을 직접 들은 점(신분 노출 경로), 아멜리아에게 온 "옳은 책은 닫혀 있어야 한다" 협박성 전화.
+- 복선: 빨간 코트 여자와 회색 점퍼 남자(루안다에서 지시받는 감시조), 성탄절 일요일의 현금 지급 기록(운반책의 존재), "Cunene Atlântico, Lda."와 카스카이스 부동산, 이네스가 카이우의 이름(헤나투 카마르구)을 직접 들은 점(신분 노출 경로), 아멜리아에게 온 "옳은 책은 닫혀 있어야 한다" 협박성 전화.
 - 다음 화로 이어지는 끈: 음발라의 마지막 문자 "O livro está a arder... igreja da colina, antes do meio-dia de sábado." 카이우가 새 신분으로 루안다행. 카이우-본부 하루 두 번 연락 창구(8시/20시)와 실패 시 철수 절차.

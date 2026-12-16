@@ -4,7 +4,7 @@
 > - 무대: 시우다드 델 에스테(파라과이)로 가는 육로 버스 안, 국경 다리, 상점가 안쪽 가게 뒷방, 간이식당, 호텔 방 · 시점/날짜: 10화로부터 이틀 뒤, 10월 하순
 > - 등장인물: KAIO, BIRA, DON ANÍBAL ORTIZ, SEU GENÉSIO(상점 주인, 61세, 새 단역, 타데우의 오랜 지인), HELENA, TADEU, 텔레비전 속 GENERAL RUBENS ARAGÃO(방송 발언)
 > - 난이도: B1~B2 · 첩보 기술: 컷아웃(cutout) — 접선자 사이에 중개인을 두어 두 당사자가 서로를 직접 모르게 하는 연락 방식 · 일상 대화 장면: 장면 4 (점심 식사, 종교·축구·정치 농담)
-> - 말투·방언 포인트: 아니발은 파라과이 출신 포르투뇰 화자(스페인어 단어가 섞임: pues, no sé, ¿entiende?, mire), 세우 제네지우는 상파울루 출신 이민 1세대 말투(né, sô). 대사는 기본 PT-BR이며 아니발의 지역색은 약하게만 표현. 타데우 페르남부쿠, 엘레나 미나스, 카이우 리우 말투 유지.
+> - 말투·방언 포인트: 아니바우은 파라과이 출신 포르투뇰 화자(스페인어 단어가 섞임: pues, no sé, ¿entiende?, mire), 세우 제네지우는 상파울루 출신 이민 1세대 말투(né, sô). 대사는 기본 PT-BR이며 아니바우의 지역색은 약하게만 표현. 타데우 페르남부쿠, 엘레나 미나스, 카이우 리우 말투 유지.
 
 ## 핵심 표현
 - **fazer o meio de campo** — 양쪽 사이에서 연결·중재하다 (축구 용어에서 온 표현)
@@ -191,24 +191,24 @@
 055. KAIO: Provavelmente. E por isso a gente não pode se dar ao luxo de perder tempo. Come mais um pedaço, e vamos voltar à loja com dez minutos de sobra, só pra garantir.
      카이우: 아마도요. 그래서 우리는 시간을 낭비할 여유가 없어요. 한 조각 더 먹고, 확실히 하려고 십 분 여유를 두고 가게로 돌아가요.
 
-### 장면 5 — 가게 뒷방, 오후 두 시 (아니발이 옆문으로 들어와 봉투를 두고 가려 한다)
+### 장면 5 — 가게 뒷방, 오후 두 시 (아니바우이 옆문으로 들어와 봉투를 두고 가려 한다)
 056. GENÉSIO: Ele chegou. Entrou pela porta lateral, de chapéu e óculos escuros, e está suando que nem sorvete no sol. Fiquem aqui atrás da cortina e não façam barulho.
      제네지우: 그 사람 왔어요. 모자에 선글라스 쓰고 옆문으로 들어왔는데, 햇볕 속 아이스크림처럼 땀을 흘리고 있어. 커튼 뒤에 있고 소리 내지 마요.
 
 057. ANÍBAL: Seu Genésio, no sé si fue buena idea, pues, hay un coche parado en la esquina desde la mañana. ¿Usted vio algo extraño? ¿Entiende lo que le digo?
-     아니발: 제네지우 씨, 잘한 일인지 모르겠어요, 아침부터 모퉁이에 차 한 대가 서 있었거든요. 이상한 걸 보셨나요? 제 말 이해하시죠?
+     아니바우: 제네지우 씨, 잘한 일인지 모르겠어요, 아침부터 모퉁이에 차 한 대가 서 있었거든요. 이상한 걸 보셨나요? 제 말 이해하시죠?
 
 058. GENÉSIO: Calma, Don Aníbal, que o senhor está falando espanhol com um paulista e eu só entendo metade. Aqui não tem nada de estranho, é só um dia de movimento normal.
-     제네지우: 진정하세요, 아니발 씨, 상파울루 사람에게 스페인어로 말씀하시니 절반밖에 못 알아들어요. 여기 이상한 건 없고 그냥 평소처럼 붐비는 날이에요.
+     제네지우: 진정하세요, 아니바우 씨, 상파울루 사람에게 스페인어로 말씀하시니 절반밖에 못 알아들어요. 여기 이상한 건 없고 그냥 평소처럼 붐비는 날이에요.
 
 059. ANÍBAL: Perdón, perdón, é que eu estoy nervioso. Tengo aqui o envelope, e quero deixar logo. O brasileiro vai passar para recolher, no es verdad?
-     아니발: 미안해요, 미안해요, 제가 초조해서요. 여기 봉투가 있고 얼른 두고 싶어요. 브라질 사람이 가지러 오는 거 맞죠?
+     아니바우: 미안해요, 미안해요, 제가 초조해서요. 여기 봉투가 있고 얼른 두고 싶어요. 브라질 사람이 가지러 오는 거 맞죠?
 
 060. GENÉSIO: É verdade, passa mais tarde, e eu só entrego a quem disser a frase certa. O senhor pode ficar tranquilo, o rapaz é sério e tem uma paciência de santo.
      제네지우: 맞아요, 나중에 와서 가져갈 거고, 정확한 문장을 말하는 사람에게만 내줘요. 안심하세요, 그 젊은이는 진지하고 성자 같은 인내심이 있어요.
 
 061. ANÍBAL: Mire, Seu Genésio, a lista tiene vinte e três nomes, e três deles são gente que usa uniforme. Si algo me passa, o senhor tem que entregar tudo ao brasileiro, mesmo que ele no venha mais.
-     아니발: 보세요, 제네지우 씨, 명단에는 스물세 명의 이름이 있고 그중 셋이 군복 입는 사람들이에요. 제게 무슨 일이 생기면 그 브라질 사람이 다시 안 오더라도 전부 그에게 전해 주세요.
+     아니바우: 보세요, 제네지우 씨, 명단에는 스물세 명의 이름이 있고 그중 셋이 군복 입는 사람들이에요. 제게 무슨 일이 생기면 그 브라질 사람이 다시 안 오더라도 전부 그에게 전해 주세요.
 
 062. KAIO: Seu Genésio, deixa eu falar uma frase só, bem baixinho, pra ele, sem ele me ver. Pode passar por cima da cortina?
      카이우: 제네지우 씨, 그가 저를 보지 못하게 한 문장만 아주 작게 전하게 해 주세요. 커튼 너머로 전달해 주실 수 있나요?
@@ -220,10 +220,10 @@
      카이우: 이렇게 전해 주세요. "브라질 사람이 감사하며, 명단을 자기 가족 것처럼 소중히 다루겠답니다. 다만 며칠간 그를 아는 곳에서 멀리 떨어져 몸을 사리라고 부탁합니다."
 
 065. GENÉSIO: Don Aníbal, o brasileiro agradece, vai cuidar da lista como se fosse da família dele, e pede que o senhor fique de molho uns dias, longe de gente que o conheça.
-     제네지우: 아니발 씨, 브라질 사람이 감사하며 명단을 자기 가족 것처럼 다루겠다고 하고, 며칠 동안 아는 사람들에게서 멀리 몸을 사리라고 부탁했어요.
+     제네지우: 아니바우 씨, 브라질 사람이 감사하며 명단을 자기 가족 것처럼 다루겠다고 하고, 며칠 동안 아는 사람들에게서 멀리 몸을 사리라고 부탁했어요.
 
 066. ANÍBAL: Muy bien, eu entendo. Pero diga a ele que a lista no es todo. Hay algo pior, una segunda operación, para dentro de poucos dias. E a data está na última página, em código.
-     아니발: 아주 좋아요, 이해해요. 하지만 그에게 명단이 전부가 아니라고 전해 주세요. 더 나쁜 게 있어요, 며칠 안에 있을 두 번째 작전요. 날짜는 마지막 장에 암호로 적혀 있어요.
+     아니바우: 아주 좋아요, 이해해요. 하지만 그에게 명단이 전부가 아니라고 전해 주세요. 더 나쁜 게 있어요, 며칠 안에 있을 두 번째 작전요. 날짜는 마지막 장에 암호로 적혀 있어요.
 
 067. GENÉSIO: Ele diz que a lista não é tudo. Que tem uma segunda operação, dentro de poucos dias, e que a data está na última página, em código.
      제네지우: 명단이 전부가 아니라는군요. 며칠 안에 두 번째 작전이 있고 날짜는 마지막 장에 암호로 적혀 있다고 합니다.
@@ -232,7 +232,7 @@
      카이우: 한 가지만 물어봐 주세요, 제네지우 씨. 어디서 일어나는지요. 장소를 안다면 지금 알고 싶습니다, 한 단어라도요.
 
 069. ANÍBAL: No sé el lugar exacto, pero sé a palavra: "Tapiraí". Es la palavra que dijeron os homens de uniforme na minha frente, quando pensaban que eu estava distraído.
-     아니발: 정확한 장소는 몰라도 단어는 알아요. "타피라이". 제가 한눈판 줄 알고 군복 입은 사람들이 제 앞에서 입에 올린 말입니다.
+     아니바우: 정확한 장소는 몰라도 단어는 알아요. "타피라이". 제가 한눈판 줄 알고 군복 입은 사람들이 제 앞에서 입에 올린 말입니다.
 
 070. BIRA: Tapiraí. A minha vila. Eles estão falando da minha vila. Kaio, a gente precisa voltar agora, eles vão fazer alguma coisa lá.
      비라: 타피라이. 우리 마을이에요. 우리 마을 얘기를 하고 있어요. 카이우 씨, 지금 돌아가야 해요, 거기서 뭔가 하려는 거예요.
@@ -437,5 +437,5 @@
      카이우: 그리고 이번엔 우리가 기다리고 있을 거예요. 배낭 챙겨요, 해 뜨기 전에 나가요. 가는 길에 엘레나에게 전화하고, 제네지우 씨에겐 그분만 이해할 통로로 감사 인사를 보낼게요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 컷아웃(제네지우)을 통한 아니발의 명단 인도, 블라인드 신호와 건전지 문답 암구호. 명단의 위장 회사 3곳(히우 클라루 운송, 트레스 마리아스 농축산, 플라날투 렌터카)과 고인 명의 공동 대표. "산타 아가타" 배 이름이 이라세마의 공책(10화)과 일치. 군 중개인 레사 소령, 텔리스 대위, 검은 줄로 지워진 이름(첫 글자 A, 둘째 R로 추정, 이름은 미확정). 두 번째 작전은 48시간 뒤 해 질 녘, 타피라이 근처 굽이 여울. 아라가웅의 "두 번째 공격을 기다리지 않겠다" 발언. 아라가웅이 엘레나에게 면담 요청.
+- 복선: 컷아웃(제네지우)을 통한 아니바우의 명단 인도, 블라인드 신호와 건전지 문답 암구호. 명단의 위장 회사 3곳(히우 클라루 운송, 트레스 마리아스 농축산, 플라날투 렌터카)과 고인 명의 공동 대표. "산타 아가타" 배 이름이 이라세마의 공책(10화)과 일치. 군 중개인 레사 소령, 텔리스 대위, 검은 줄로 지워진 이름(첫 글자 A, 둘째 R로 추정, 이름은 미확정). 두 번째 작전은 48시간 뒤 해 질 녘, 타피라이 근처 굽이 여울. 아라가웅의 "두 번째 공격을 기다리지 않겠다" 발언. 아라가웅이 엘레나에게 면담 요청.
 - 다음 화로 이어지는 끈: 새벽 출발, 엘레나의 아라가웅 면담(브라질리아), 이라세마와 마을의 대비, 연방경찰·군 중 누구에게 알릴지 미결, 타데우의 공증소 서명 조회.

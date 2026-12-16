@@ -28,7 +28,7 @@
 
 ### 장면 1 — 브라질리아, 정부 청사 복도, 아침 (엘레나와 아라가웅 장군의 짧은 마주침)
 001. PEIXOTO: Dona Helena Duarte, o general Aragão pediu dois minutos da senhora antes da reunião do gabinete. Ele disse que é uma conversa de corredor, sem papel e sem testemunha.
-     페이소투: 엘레나 두아르치 팀장님, 아라가웅 장군께서 내각 회의 전에 2분만 시간을 내 달라고 하십니다. 복도에서 하는 대화이고 서류도 증인도 없다고 하십니다.
+     페이슈투: 엘레나 두아르치 팀장님, 아라가웅 장군께서 내각 회의 전에 2분만 시간을 내 달라고 하십니다. 복도에서 하는 대화이고 서류도 증인도 없다고 하십니다.
 
 002. HELENA: Conversa sem papel e sem testemunha é a minha favorita, major. Mas eu aviso que a minha memória é boa, e que o que eu ouvir de manhã eu repito de tarde, na hora certa.
      엘레나: 서류도 증인도 없는 대화는 제가 제일 좋아하죠, 소령님. 다만 제 기억력은 좋고, 아침에 들은 건 오후에 적절한 때 되풀이한다는 걸 알려 드립니다.
@@ -55,7 +55,7 @@
      아라가웅: 곧이길 바랍니다, 엘레나 팀장. 지휘관의 인내심에도 기한이 있고 제 기한은 짧습니다. 소령, 갑시다.
 
 010. PEIXOTO: Às ordens, general. Dona Helena, com licença. Foi um prazer.
-     페이소투: 알겠습니다, 장군님. 엘레나 팀장님, 실례하겠습니다. 즐거웠습니다.
+     페이슈투: 알겠습니다, 장군님. 엘레나 팀장님, 실례하겠습니다. 즐거웠습니다.
 
 011. HELENA: O prazer foi todo meu, major. Todo meu, e bastante caro, diga-se de passagem. Nó, esse homem tem um olhar de quem já escolheu o final do filme.
      엘레나: 즐거움은 전적으로 제 쪽이었죠, 소령님. 전부 제 몫이고 값도 꽤 비쌌고요. 어휴, 저 사람은 영화 결말을 이미 고른 사람의 눈빛이에요.
@@ -365,11 +365,11 @@
 110. KAIO: Isso me lembra uma vizinha da minha mãe, uma senhora de uma igreja evangélica. Ela e a minha mãe discutem sobre futebol e sobre receita de bolo, mas rezam uma pela outra todo dia. Chamam de "oração cruzada".
      카이우: 어머니 이웃의 복음주의 교회 부인이 생각나요. 그분과 어머니는 축구와 케이크 레시피로 말다툼하지만 매일 서로를 위해 기도해요. '교차 기도'라고 부르죠.
 
-111. BIRA: Gostei, oração cruzada. Eu vou usar isso com a turma na escola. Pô, falando em escola, você sabia que o professor daqui é torcedor do Fluminense roxo? Ele já tentou me converter umas vinte vezes.
-     비라: 마음에 들어요, 교차 기도. 학교 애들에게 써먹을래요. 아, 학교 얘기가 나왔으니 말인데, 여기 선생님이 열혈 플루미넨시 팬인 거 알아요? 저를 스무 번쯤 개종시키려 했어요.
+111. BIRA: Gostei, oração cruzada. Eu vou usar isso com a turma na escola. Pô, falando em escola, você sabia que o professor daqui é torcedor do Fluvial roxo? Ele já tentou me converter umas vinte vezes.
+     비라: 마음에 들어요, 교차 기도. 학교 애들에게 써먹을래요. 아, 학교 얘기가 나왔으니 말인데, 여기 선생님이 열혈 플루비아우 팬인 거 알아요? 저를 스무 번쯤 개종시키려 했어요.
 
-112. KAIO: Fluminense? Sendo carioca, tenho que dizer que o Azulão da Tijuca é um time de verdade, e que torcer por ele é um exercício de fé. É coisa de santo.
-     카이우: 플루미넨시요? 카리오카로서 아줄랑 다 치주카가 진짜 팀이고 그 팀을 응원하는 건 신앙의 훈련이라고 말해야겠어요. 성인이나 하는 일이죠.
+112. KAIO: Fluvial? Sendo carioca, tenho que dizer que o Azulão da Tijuca é um time de verdade, e que torcer por ele é um exercício de fé. É coisa de santo.
+     카이우: 플루비아우요? 카리오카로서 아줄랑 다 치주카가 진짜 팀이고 그 팀을 응원하는 건 신앙의 훈련이라고 말해야겠어요. 성인이나 하는 일이죠.
 
 113. BIRA: Haha! Então a gente fala a mesma língua em matéria de sofrimento esportivo. Vai ver é por isso que eu fui com a sua cara desde o porto, apesar do relógio.
      비라: 하하! 그럼 스포츠 고통에선 우리 말이 통하는군요. 시계 때문에 처음엔 좀 그랬지만, 항구에서부터 형이 마음에 든 이유일지도 몰라요.

@@ -264,7 +264,7 @@
      타데우: 이제 지루하지만 중요한 부분이에요. 마르쿠스는 키패드 달린 단순한 기기를 받을 거예요. 카메라도 인터넷도 없고, 읽고 나면 지워지는 암호 메시지만 되는 거죠.
 
 079. BRUNO: E se ele quiser usar o celular dele, tipo, só pra mandar um "tudo bem" pra gente? Tem gente que não consegue resistir a mandar um zap.
-     브루누: 만약 자기 휴대폰을 쓰고 싶어 하면요? 그냥 "괜찮아요" 한마디 보내려고요. 왓츠앱을 참지 못하는 사람도 있잖아요.
+     브루누: 만약 자기 휴대폰을 쓰고 싶어 하면요? 그냥 "괜찮아요" 한마디 보내려고요. 잡잡을 참지 못하는 사람도 있잖아요.
 
 080. TADEU: Aí a regra é clara: o celular dele fica em casa, desligado e dentro de uma caixa de metal, que é pra ninguém usar o microfone dele sem ele saber. E eu vou perguntar a cada encontro se ele cumpriu.
      타데우: 그땐 규칙이 분명해요. 그의 휴대폰은 집에 꺼 둔 채 금속 상자 안에 두는 거예요, 본인 모르게 마이크를 못 쓰게요. 만날 때마다 지켰는지 제가 물어볼 거고요.

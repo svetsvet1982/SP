@@ -140,7 +140,7 @@
      카이우: 이런, 들켰네요. 리우에서 태어났지만 몇 년 전부터 미나스에 살고 전국에서 일해요. 팀은 금이나 약속을 줘도 안 바꾼 유일한 거예요.
 
 037. WALTER: Eu sou palmeirense roxo, desde menino. Meu pai me levava ao estádio, e a gente sempre levava um sanduíche de mortadela no bolso. Hoje o meu time está jogando uma bola horrível, mas eu não largo.
-     월테르: 저는 어릴 때부터 팔메이라스 열혈 팬이에요. 아버지가 경기장에 데려가면 늘 주머니에 모르타델라 샌드위치를 넣었죠. 지금은 팀이 형편없이 하지만 저는 안 놓아요.
+     월테르: 저는 어릴 때부터 반데이란치스 열혈 팬이에요. 아버지가 경기장에 데려가면 늘 주머니에 모르타델라 샌드위치를 넣었죠. 지금은 팀이 형편없이 하지만 저는 안 놓아요.
 
 038. KAIO: Torcedor de verdade é isso: sofre e não larga. O meu Azulão tem um goleiro novo que a minha mãe odeia. Ela diz que ele sai da área igual a quem está procurando o ônibus, e eu não tenho como discordar.
      카이우: 진짜 팬은 그런 거죠. 괴로워도 안 놓아요. 우리 아줄랑은 어머니가 싫어하는 새 골키퍼가 있어요. 버스 찾는 사람처럼 골문을 나온다고 하시는데 반박할 수가 없어요.

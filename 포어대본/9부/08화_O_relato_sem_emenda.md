@@ -352,14 +352,14 @@
 
 ### 장면 7 — Bar do Zé, Asa Sul — noite (동료들과 축구 중계 논쟁)
 
-104. BRUNO: Mano, o jogo do Flamengo tá passando e o cara da transmissão só fala bobagem. Esse narrador acha que escanteio é gol, e olha que ele ganha pra isso.
-     브루누: 이봐, 플라멩구 경기가 나오는데 중계하는 사람이 헛소리만 해. 저 해설자는 코너킥이 골인 줄 알아, 그걸로 돈 받는 사람인데.
+104. BRUNO: Mano, o jogo do Guanabara FC tá passando e o cara da transmissão só fala bobagem. Esse narrador acha que escanteio é gol, e olha que ele ganha pra isso.
+     브루누: 이봐, 과나바라 FC 경기가 나오는데 중계하는 사람이 헛소리만 해. 저 해설자는 코너킥이 골인 줄 알아, 그걸로 돈 받는 사람인데.
 
-105. TADEU: Oxente, Bruno, você é policial, não é comentarista. E o Flamengo ganhou três a zero, então deixa o narrador em paz que ele tá empolgado.
-     타데우: 어머, 브루누, 넌 경찰이지 해설자가 아니야. 그리고 플라멩구가 3 대 0으로 이기고 있으니 흥분한 캐스터 좀 내버려 둬.
+105. TADEU: Oxente, Bruno, você é policial, não é comentarista. E o Guanabara FC ganhou três a zero, então deixa o narrador em paz que ele tá empolgado.
+     타데우: 어머, 브루누, 넌 경찰이지 해설자가 아니야. 그리고 과나바라 FC가 3 대 0으로 이기고 있으니 흥분한 캐스터 좀 내버려 둬.
 
-106. KAIO: Eu não torço pra Flamengo, torço pro Tijuca Atlético, que perdeu no domingo com um gol contra no último minuto. Dá pra imaginar a minha tristeza?
-     카이우: 전 플라멩구 응원 안 하고 일요일에 마지막 순간 자책골로 진 치주카 아틀레치쿠를 응원해요. 제 슬픔이 상상돼요?
+106. KAIO: Eu não torço pra Guanabara FC, torço pro Tijuca Atlético, que perdeu no domingo com um gol contra no último minuto. Dá pra imaginar a minha tristeza?
+     카이우: 전 과나바라 FC 응원 안 하고 일요일에 마지막 순간 자책골로 진 치주카 아틀레치쿠를 응원해요. 제 슬픔이 상상돼요?
 
 107. JÚLIA: Eu nem sabia que o Tijuca tinha time profissional. Pensei que fosse um clube de bairro, tipo uma associação de aposentados jogando dominó.
      줄리아: 치주카에 프로 팀이 있는 줄도 몰랐어요. 동네 클럽인 줄 알았어요, 도미노 두는 은퇴자 모임 같은 거요.
@@ -385,8 +385,8 @@
 114. BRUNO: Cara, eu acho um absurdo esse método de cansar a pessoa até ela soltar o que sabe. A gente aprendeu na polícia que isso gera confissão falsa, e confissão falsa é veneno.
      브루누: 이런 방식은 말이 안 돼, 사람을 지치게 해서 아는 걸 털게 하는 거. 경찰에서 이게 허위 자백을 낳는다고 배웠고 허위 자백은 독이야.
 
-115. TADEU: Verdade, e uma confissão falsa deixa o verdadeiro culpado solto, rindo, de pijama, vendo o jogo do Flamengo. Eu sempre digo que tortura psicológica é sinal de preguiça de investigar.
-     타데우: 맞아, 그리고 허위 자백은 진짜 범인을 풀어 두고 파자마 입고 플라멩구 경기 보며 웃게 만들지. 심리적 고문은 수사하기 귀찮다는 신호라고 난 늘 말해.
+115. TADEU: Verdade, e uma confissão falsa deixa o verdadeiro culpado solto, rindo, de pijama, vendo o jogo do Guanabara FC. Eu sempre digo que tortura psicológica é sinal de preguiça de investigar.
+     타데우: 맞아, 그리고 허위 자백은 진짜 범인을 풀어 두고 파자마 입고 과나바라 FC 경기 보며 웃게 만들지. 심리적 고문은 수사하기 귀찮다는 신호라고 난 늘 말해.
 
 116. KAIO: Concordo, só que a gente trabalha pra uma instituição, e o Fausto cumpre procedimento. O que eu posso fazer é não dar o braço a torcer sem ter feito nada, e sair inteiro.
      카이우: 동의하지만 우리는 기관을 위해 일하고 파우스투는 절차를 이행해요. 제가 할 수 있는 건 아무 잘못도 없이 굴복하지 않고 온전히 나오는 것뿐이에요.
@@ -394,8 +394,8 @@
 117. JÚLIA: Eu acho que o senhor vai sair inteiro, sim. E se precisar de alguém pra lavar roupa suja, a gente tá aqui, mas só com cerveja gelada e sem fofoca.
      줄리아: 선배는 온전히 나오실 거예요. 그리고 속을 털어놓을 사람이 필요하면 저희가 여기 있어요, 차가운 맥주만 있고 험담은 없이요.
 
-118. BRUNO: Um brinde, então: ao Kaio, à Júlia, ao Tadeu, e ao Flamengo, que hoje não merece mas ganha mesmo assim. Saúde, galera!
-     브루누: 건배하자, 그럼. 카이우, 줄리아, 타데우, 그리고 오늘은 자격 없는데도 이기는 플라멩구를 위해. 건강을 위해, 다들!
+118. BRUNO: Um brinde, então: ao Kaio, à Júlia, ao Tadeu, e ao Guanabara FC, que hoje não merece mas ganha mesmo assim. Saúde, galera!
+     브루누: 건배하자, 그럼. 카이우, 줄리아, 타데우, 그리고 오늘은 자격 없는데도 이기는 과나바라 FC를 위해. 건강을 위해, 다들!
 
 119. TADEU: Gente, eu vou ao banheiro e já volto, mas antes uma dica de nordestino: nunca discuta política depois da terceira cerveja, porque a opinião fica forte e o argumento fica fraco.
      타데우: 여러분, 화장실 갔다 올게요, 그 전에 북동부 사람의 팁 하나. 세 번째 맥주 뒤에는 정치 얘기 하지 마요, 의견은 세지고 논거는 약해지니까요.

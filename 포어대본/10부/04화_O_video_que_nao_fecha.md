@@ -319,10 +319,10 @@
      카이우: 그 호텔이 어딘지 알아낼 방법은 있나요?
 
 096. TADEU: Eu só consigo chegar até o bairro. Para o hotel exato, precisa de gente em campo, alguém que conheça o terreno. Eu tenho uma sugestão, mas você não vai gostar: o Don Aníbal.
-     타데우: 동네까지만 갈 수 있어요. 정확한 호텔은 현장 사람이, 지형을 아는 사람이 필요해요. 제안이 하나 있는데 당신은 싫어할 거예요. 돈 아니발이에요.
+     타데우: 동네까지만 갈 수 있어요. 정확한 호텔은 현장 사람이, 지형을 아는 사람이 필요해요. 제안이 하나 있는데 당신은 싫어할 거예요. 돈 아니바우이에요.
 
 097. KAIO: O Aníbal Ortiz, o nosso contato paraguaio? Ele fala meio portunhol, meio espanhol, e meio mistério. Cada conversa com ele é um exercício de paciência.
-     카이우: 아니발 오르티스요, 우리 파라과이 연락책? 반은 포르투뇰, 반은 스페인어, 반은 수수께끼로 말하는 사람이죠. 그 사람과 대화할 때마다 인내심 시험이에요.
+     카이우: 아니바우 오르티스요, 우리 파라과이 연락책? 반은 포르투뇰, 반은 스페인어, 반은 수수께끼로 말하는 사람이죠. 그 사람과 대화할 때마다 인내심 시험이에요.
 
 098. TADEU: Mas ele conhece a região de cabo a rabo, e eu não conheço mais ninguém que tenha tanto acesso. A Helena já autorizou o contato, só falta você decidir como e onde.
      타데우: 하지만 그 지역을 샅샅이 알고, 그만큼 접근 권한 가진 사람은 달리 없어요. 엘레나 팀장님은 접촉을 이미 승인했고, 어떻게 어디서 할지만 당신이 정하면 돼요.
@@ -411,7 +411,7 @@
      카이우: 저도 그렇게 생각했습니다. 그리고 한 조각 더 있습니다. 타데우가 영상 첫 업로드를 파라과이 쪽 안테나까지 추적했습니다. 파일을 올린 호텔까지 가고 싶습니다.
 
 126. HELENA: Então o Don Aníbal entra na história. Eu autorizei, mas vou repetir: nada de encontro direto, nada de telefone pessoal e nada de pressa. Quem tem pressa nessa operação é o outro lado.
-     엘레나: 그럼 돈 아니발이 이야기에 들어오는군요. 승인했지만 반복해요. 직접 만남도, 개인 전화도, 서두름도 안 돼요. 이 작전에서 서두르는 건 상대편이에요.
+     엘레나: 그럼 돈 아니바우이 이야기에 들어오는군요. 승인했지만 반복해요. 직접 만남도, 개인 전화도, 서두름도 안 돼요. 이 작전에서 서두르는 건 상대편이에요.
 
 127. KAIO: Entendi. Amanhã eu recebo a instrução do Tadeu e saio do posto antes de o dia clarear. Alguém pode estar de olho no capitão, então eu quero que ele fique fora de qualquer registro meu.
      카이우: 알겠습니다. 내일 타데우의 지시를 받고 날이 밝기 전에 초소를 떠나겠습니다. 누가 대위를 지켜보고 있을 수 있으니, 그가 제 어떤 기록에도 나오지 않게 하겠습니다.
@@ -427,4 +427,4 @@
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: (1) 영상의 그림자·음향·계정 이력 불일치와 폭죽 소리 증언은 '연출된 사건'의 핵심 증거 후보. (2) 다마세누 대위의 보고서가 브라질리아에서 수정된 정황 — 내부에 손댄 사람이 있다는 암시. (3) 카누에서 촬영한 낯선 두 사람은 마을 사람이 아님. (4) 업로드 위치가 파라과이 쪽 안테나.
-- 다음 화로 이어지는 끈: 카이우가 돈 아니발 오르티스와 직접 만나지 않고 비밀 전달 방식(caixa morta)으로 접촉하기로 함. 호텔 위치와 업로드 인물 추적이 5화의 목표. 카이우와 다마세누는 '비가 일찍 왔다' 암구호를 약속함.
+- 다음 화로 이어지는 끈: 카이우가 돈 아니바우 오르티스와 직접 만나지 않고 비밀 전달 방식(caixa morta)으로 접촉하기로 함. 호텔 위치와 업로드 인물 추적이 5화의 목표. 카이우와 다마세누는 '비가 일찍 왔다' 암구호를 약속함.

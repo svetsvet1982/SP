@@ -349,8 +349,8 @@
 102. TADEU: Ôxe, finalmente achei você. Esse bar tem mais televisão que a loja de eletrônicos da minha tia em Caruaru, e todas passando um jogo diferente. Pede uma cerveja para mim também.
      타데우: 아이고, 드디어 찾았네요. 이 바는 우리 카루아루 이모의 전자제품점보다 TV가 많고 전부 다른 경기를 틀어요. 저한테도 맥주 하나 시켜 줘요.
 
-103. KAIO: Dois chopes, por favor. E fala baixo, tem um torcedor do Corinthians ali na ponta, e eu não quero que ele ouça o meu sotaque e resolva me ensinar a viver.
-     카이우: 생맥주 두 잔 부탁해요. 그리고 낮게 말해요, 저쪽 끝에 코린치앙스 팬이 있는데 내 억양을 듣고 사는 법을 가르치려 들면 곤란하니까.
+103. KAIO: Dois chopes, por favor. E fala baixo, tem um torcedor do Bandeirantes ali na ponta, e eu não quero que ele ouça o meu sotaque e resolva me ensinar a viver.
+     카이우: 생맥주 두 잔 부탁해요. 그리고 낮게 말해요, 저쪽 끝에 반데이란치스 팬이 있는데 내 억양을 듣고 사는 법을 가르치려 들면 곤란하니까.
 
 104. TADEU: Eu vim pessoalmente porque a Helena queria ouvir o que você descobriu sem passar por linha nenhuma. Ela está preocupada com a história da Bianca, e eu também, visse?
      타데우: 엘레나가 어떤 회선도 거치지 않고 당신이 알아낸 걸 듣고 싶어 해서 직접 왔어요. 비앙카 건으로 걱정하고 있고 저도 그래요, 알죠?

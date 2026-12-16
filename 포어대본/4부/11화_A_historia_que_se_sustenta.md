@@ -129,8 +129,8 @@
 033. KAIO: Hahaha, gostei da sinceridade. Então eu vou confiar no senhor e pedir o bife de chorizo, ao ponto, com batata e uma cerveja bem gelada. Aliás, que time o senhor torce?
      카이우: 하하하, 솔직해서 마음에 드네요. 그러면 믿고 초리소 스테이크를 미디엄으로, 감자와 아주 차가운 맥주를 시킬게요. 그나저나 어느 팀을 응원하세요?
 
-034. HORACIO: [em espanhol] Boca, evidentemente. Aqui em Palermo a gente é meio dividido, mas o meu coração é azul e amarelo desde que eu tinha seis anos. E o senhor? Deixa eu adivinhar: Flamengo, porque todo brasileiro de camisa vermelha e preta gosta de falar alto.
-     오라시우: [스페인어] 당연히 보카죠. 여기 팔레르모는 반으로 갈리지만 제 마음은 여섯 살 때부터 파랑과 노랑이에요. 손님은요? 맞혀 볼게요. 플라멩구, 빨강과 검정 셔츠를 입은 브라질 사람은 다들 큰 소리로 말하는 걸 좋아하니까.
+034. HORACIO: [em espanhol] Puerto Sur, evidentemente. Aqui em Palermo a gente é meio dividido, mas o meu coração é azul e amarelo desde que eu tinha seis anos. E o senhor? Deixa eu adivinhar: Guanabara FC, porque todo brasileiro de camisa vermelha e preta gosta de falar alto.
+     오라시우: [스페인어] 당연히 푸에르투 수우죠. 여기 팔레르모는 반으로 갈리지만 제 마음은 여섯 살 때부터 파랑과 노랑이에요. 손님은요? 맞혀 볼게요. 과나바라 FC, 빨강과 검정 셔츠를 입은 브라질 사람은 다들 큰 소리로 말하는 걸 좋아하니까.
 
 035. KAIO: Errou, e errou feio! Eu sou do Tijuca Atlético, o Azulão da Tijuca. É um time pequeno, mas de um sofrimento enorme. Eu aprendi a sofrer em campo antes de aprender a andar de bicicleta.
      카이우: 틀렸어요, 아주 크게요! 저는 치주카 아틀레치쿠, 치주카의 아주랑 팬이에요. 작은 팀이지만 고통은 엄청나죠. 자전거 타는 법보다 경기장에서 고생하는 법을 먼저 배웠어요.
@@ -142,7 +142,7 @@
      카이우: 좋아요. 그리고 말이죠, 구석 테이블 사람들 대화를 방해하고 싶진 않지만 줄무늬 셔츠 입은 저 어르신이 5분째 저를 보고 있어요. 제가 뭘 잘못했나요?
 
 038. HORACIO: [em espanhol] Ah, esse é o Gustavo, mas todo mundo chama de Gringo, ainda que ele seja argentino da cabeça aos pés. Ele olha para todo mundo assim, é o hábito de quem já foi soldado. Não se preocupe, ele late mais do que morde.
-     오라시우: [스페인어] 아, 구스타부예요, 다들 그링고라고 부르지만 머리끝부터 발끝까지 아르헨티나 사람이죠. 모든 사람을 저렇게 봐요. 군인이었던 사람의 습관이에요. 걱정 마세요, 짖는 건 많아도 안 물어요.
+     오라시우: [스페인어] 아, 그링고예요, 다들 그링고라고 부르지만 머리끝부터 발끝까지 아르헨티나 사람이죠. 모든 사람을 저렇게 봐요. 군인이었던 사람의 습관이에요. 걱정 마세요, 짖는 건 많아도 안 물어요.
 
 039. KAIO: Um ex-soldado que fala com sotaque misturado. Interessante. Eu gosto de gente com sotaque misturado, tem sempre uma história boa por trás.
      카이우: 억양이 뒤섞인 전직 군인이라. 흥미롭네요. 억양이 섞인 사람은 늘 뒤에 좋은 이야기가 있어서 좋아해요.
@@ -150,8 +150,8 @@
 040. HORACIO: [em espanhol] Ele tem muitas. Algumas verdadeiras e outras que ficam melhores a cada versão. Mas é boa gente. Se quiser bater um papo, é só puxar assunto com futebol, que ele nunca recusa uma discussão sobre a seleção.
      오라시우: [스페인어] 얘기가 많죠. 어떤 건 진짜고 어떤 건 들을 때마다 더 좋아져요. 하지만 좋은 사람이에요. 수다 떨고 싶으면 축구로 말을 걸어 보세요. 대표팀 논쟁은 절대 거절하지 않아요.
 
-041. KAIO: Boa dica, obrigado. Eu vou ver como a cerveja chega e, se der, eu levanto um brinde para o Boca e para o Azulão no mesmo copo.
-     카이우: 좋은 조언 고맙습니다. 맥주가 어떻게 오는지 보고 되면 보카와 아주랑을 위해 한 잔으로 건배할게요.
+041. KAIO: Boa dica, obrigado. Eu vou ver como a cerveja chega e, se der, eu levanto um brinde para o Puerto Sur e para o Azulão no mesmo copo.
+     카이우: 좋은 조언 고맙습니다. 맥주가 어떻게 오는지 보고 되면 푸에르투 수우와 아주랑을 위해 한 잔으로 건배할게요.
 
 042. HORACIO: [em espanhol] Só se você me deixar tirar uma foto desse brinde histórico para pôr na parede. Eu coleciono fotos de clientes de times pequenos e de jogadores que bateram na trave em final.
      오라시우: [스페인어] 그 역사적인 건배를 벽에 걸 사진으로 찍게 해 주신다면요. 저는 작은 팀 손님들과 결승전에서 골대를 맞힌 선수들의 사진을 모으거든요.
@@ -258,10 +258,10 @@
      카이우: 하하하, 좋네요. 저도 삼촌이 하던 걸로 응수할게요. 질문, 가장 정직한 브라질 정치인은? 답, 돈을 받고 거스름돈까지 돌려주는 사람. 죄송해요, 끔찍하지만 글자 그대로 우리의 국민 유머예요.
 
 076. GRINGO: [em portuñol] Hahaha, esse é bom! Vou contar para o pessoal da minha equipe, que eles amam piada de político. Principalmente o Vampiro... quer dizer, o meu chefe, que não ri nunca, mas aceita qualquer coisa que tenha o gosto de ironia.
-     그링고: [포르투뇰] 하하하, 그거 좋은데! 우리 팀원들한테 말해 줘야겠어, 정치인 농담을 좋아하거든. 특히 뱀파이어... 아니, 우리 대장은 절대 웃지 않지만 아이러니 맛이 나는 건 뭐든 받아들여.
+     그링고: [포르투뇰] 하하하, 그거 좋은데! 우리 팀원들한테 말해 줘야겠어, 정치인 농담을 좋아하거든. 특히 밤피루... 아니, 우리 대장은 절대 웃지 않지만 아이러니 맛이 나는 건 뭐든 받아들여.
 
 077. KAIO: Vampiro? Que apelido é esse? Espero que seja pelo fato de ele ficar acordado a noite toda e não por beber sangue de gente inocente.
-     카이우: 뱀파이어요? 별명이 왜 그래요? 밤새 깨어 있어서였으면 좋겠네요, 무고한 사람의 피를 마셔서가 아니라.
+     카이우: 밤피루요? 별명이 왜 그래요? 밤새 깨어 있어서였으면 좋겠네요, 무고한 사람의 피를 마셔서가 아니라.
 
 078. GRINGO: [em portuñol] Pisei na bola, desculpa. Foi uma escorregada. É apelido de caserna, de tempo de quartel. Nada demais. Eu não devia falar de trabalho num bar, e muito menos para um cliente novo de queijo assado.
      그링고: [포르투뇰] 실수했네, 미안해. 말이 미끄러졌어. 병영 시절 별명이야. 별거 아니야. 바에서 일 얘기를 하면 안 되는데, 구운 치즈 새 손님에게는 더더욱.
@@ -283,7 +283,7 @@
      엘레나: 아주 좋아요. 다 말하되 순서대로요. 먼저 사실, 그다음 해석. 둘을 섞지 마요, 섞인 보고서는 길을 잃으니까요.
 
 084. KAIO: Fatos. Um: o Gringo me perguntou quem me indicou o bar, e a minha resposta bateu com a versão do dono do hotel. Dois: ele me contou, sem eu perguntar, que serviu muito tempo e que hoje trabalha com "segurança e pessoas que dependem dele". Três: ele escorregou e disse "Vampiro" em voz alta.
-     카이우: 사실입니다. 하나, 그링고가 바를 누가 추천했는지 물었고 제 답이 호텔 주인 버전과 맞았어요. 둘, 제가 묻지 않았는데 오래 복무했고 지금은 "경비와 자신에게 의지하는 사람들" 일을 한다고 했어요. 셋, 말이 미끄러져서 "뱀파이어"를 입 밖에 냈어요.
+     카이우: 사실입니다. 하나, 그링고가 바를 누가 추천했는지 물었고 제 답이 호텔 주인 버전과 맞았어요. 둘, 제가 묻지 않았는데 오래 복무했고 지금은 "경비와 자신에게 의지하는 사람들" 일을 한다고 했어요. 셋, 말이 미끄러져서 "밤피루"를 입 밖에 냈어요.
 
 085. TADEU: Eita, que beleza! E você reagiu como? Perguntar demais é o erro clássico de quem acha que encontrou ouro. Eu torço para que você tenha segurado a empolgação.
      타데우: 와, 대단하다! 그래서 어떻게 반응했어? 너무 많이 묻는 건 금을 찾았다고 생각한 사람의 전형적 실수야. 흥분을 눌렀길 바라.
@@ -292,7 +292,7 @@
      카이우: 눌렀어. 조용히 숨죽이고 단순한 호기심인 척하다가 그가 직접 화제를 바꾸게 뒀어. 오레스치스의 규칙, 물고기가 물 때는 줄을 당기지 말고 달리게 두라. 별명에 대한 순진한 질문 하나만 떠보듯 던지고 더 캐지 않았어.
 
 087. HELENA: Boa. Agora o que me interessa é o que ele disse sobre o chefe. "Não ri nunca, mas aceita ironia." Isso é detalhe de perfil que o relatório oficial do Vampiro não tem. Grave isso, Tadeu, e junta com a gravação do carro.
-     엘레나: 좋아요. 이제 흥미로운 건 그가 대장에 대해 한 말이에요. "절대 웃지 않지만 아이러니는 받아들인다." 그건 뱀파이어의 공식 기록에 없는 인물 세부예요. 타데우, 기록하고 차 녹음과 합쳐요.
+     엘레나: 좋아요. 이제 흥미로운 건 그가 대장에 대해 한 말이에요. "절대 웃지 않지만 아이러니는 받아들인다." 그건 밤피루의 공식 기록에 없는 인물 세부예요. 타데우, 기록하고 차 녹음과 합쳐요.
 
 088. TADEU: Já anotei. E o Gringo te chamou para um asado no domingo. Isso é um avanço enorme, Kaio. Normalmente, esse tipo de convite leva semanas. Eu acho que ele está sozinho e precisando de um amigo.
      타데우: 이미 적었어. 그리고 그링고가 일요일 아사도에 초대했잖아. 엄청난 진전이야, 카이우. 보통 이런 초대는 몇 주가 걸려. 외롭고 친구가 필요한 것 같아.
@@ -307,16 +307,16 @@
      카이우: 알아요. 그게 저울이에요. 한쪽엔 외로운 남자의 호감, 다른 쪽엔 우리가 성공하면 막을 수 있는 시신들. 둘을 테이블에 올렸고 저울은 아직 올바른 쪽으로 기울어요.
 
 092. HELENA: Ótimo. E agora, mais uma coisa. Você vai ao asado no domingo, mas antes quero que me diga o que ele falou sobre a equipe. Ele mencionou quando o Vampiro chega, quando a Irene chega, ou quando eles partem?
-     엘레나: 좋아요. 이제 하나 더요. 일요일 아사도에 가되, 그 전에 팀에 대해 한 말을 알려 줘요. 뱀파이어가 언제 오는지, 이레니가 언제 오는지, 언제 떠나는지 언급했나요?
+     엘레나: 좋아요. 이제 하나 더요. 일요일 아사도에 가되, 그 전에 팀에 대해 한 말을 알려 줘요. 밤피루가 언제 오는지, 이레니가 언제 오는지, 언제 떠나는지 언급했나요?
 
 093. KAIO: Ainda não, mas ele disse que "a minha equipe depende de mim", e que no domingo vai ter "gente conhecida" no asado. Eu entendi como um sinal de que o Vampiro ou a Irene podem aparecer. Se eu estiver certo, o domingo é a minha chance de ver os dois de perto.
-     카이우: 아직은요. 하지만 "내 팀이 나에게 의존한다"고 했고 일요일 아사도에 "아는 사람들"이 올 거라고 했어요. 뱀파이어나 이레니가 나타날 수 있다는 신호로 이해했어요. 맞다면 일요일이 두 사람을 가까이서 볼 기회예요.
+     카이우: 아직은요. 하지만 "내 팀이 나에게 의존한다"고 했고 일요일 아사도에 "아는 사람들"이 올 거라고 했어요. 밤피루나 이레니가 나타날 수 있다는 신호로 이해했어요. 맞다면 일요일이 두 사람을 가까이서 볼 기회예요.
 
 094. TADEU: Domingo é arriscado, mas é onde mora a informação. Eu vou preparar um microfone de lapela dentro de uma caneta, para você gravar a conversa. Só que o equipamento é ainda mais perigoso do que a cobertura, então eu quero a sua opinião antes de decidir.
      타데우: 일요일은 위험하지만 정보가 있는 곳이야. 네가 대화를 녹음할 수 있게 펜 안에 소형 마이크를 준비할게. 하지만 장비는 위장보다 더 위험하니까 결정하기 전에 네 의견을 듣고 싶어.
 
 095. KAIO: Eu prefiro entrar limpo, Tadeu. Se o Vampiro tem fama de quem revista os convidados, uma caneta com microfone vai me custar a cobertura inteira. Melhor memorizar do que gravar. A minha memória é boa para quem fala devagar e bebe cerveja.
-     카이우: 난 깨끗하게 들어가는 게 좋아, 타데우. 뱀파이어가 손님을 몸수색한다는 소문이 있다면 마이크 펜은 위장 전체를 날릴 거야. 녹음보다 기억이 나아. 느리게 말하고 맥주 마시는 사람 얘기는 잘 기억하거든.
+     카이우: 난 깨끗하게 들어가는 게 좋아, 타데우. 밤피루가 손님을 몸수색한다는 소문이 있다면 마이크 펜은 위장 전체를 날릴 거야. 녹음보다 기억이 나아. 느리게 말하고 맥주 마시는 사람 얘기는 잘 기억하거든.
 
 096. HELENA: Concordo com o Kaio. Entrar limpo, memorizar, e relatar em até duas horas depois da saída, antes que a memória apague os detalhes. Aprovado.
      엘레나: 카이우 의견에 동의해요. 깨끗하게 들어가고, 기억하고, 나온 뒤 두 시간 안에 보고해요. 기억이 세부를 지우기 전에요. 승인합니다.
@@ -409,7 +409,7 @@
 
 ### 장면 9 — 부에노스아이레스, 호텔 방, 밤 (엘레나가 다음 단계를 지시하며 화가 끝난다)
 125. HELENA: Kaio, você me deu mais do que eu esperava hoje. A Irene chega no sábado, o Gringo vai te apresentar a ela no domingo, e o Vampiro, provavelmente, vai ficar de longe, vendo. O que você pretende fazer para aproveitar?
-     엘레나: 카이우, 오늘 기대 이상을 줬어요. 이레니가 토요일에 도착하고, 일요일에 그링고가 당신을 소개할 거고, 뱀파이어는 아마 멀리서 지켜볼 거예요. 이를 활용하려면 어떻게 할 생각이죠?
+     엘레나: 카이우, 오늘 기대 이상을 줬어요. 이레니가 토요일에 도착하고, 일요일에 그링고가 당신을 소개할 거고, 밤피루는 아마 멀리서 지켜볼 거예요. 이를 활용하려면 어떻게 할 생각이죠?
 
 126. KAIO: Eu pretendo não pretender nada, chefa. É contraditório, eu sei, mas é o que aprendi: se eu chegar com um plano para a Irene, ela percebe. Eu vou ser o Caio, o bobo, o carioca que conta piada ruim. Se ela abrir uma brecha, eu entro.
      카이우: 아무것도 의도하지 않을 생각이에요, 팀장님. 모순이지만 배운 게 이거예요. 이레니에게 계획을 들고 가면 그녀가 알아채요. 저는 서툰 농담을 하는 리우 사람 카이우, 바보가 될 거예요. 그녀가 틈을 열면 들어갈게요.
@@ -430,7 +430,7 @@
      엘레나: 좋아요. 내일 가서 아무것도 사지 말고 공간을 살피고, 어느 서가가 가장 높고 덜 찾는지 알려 줘요. 아직은 아무것도 만지지 말고요. 지형만 익혀요.
 
 132. KAIO: Entendi. Duas coisas me preocupam, chefa. A primeira, que o Vampiro reconheça a livraria como parte da rotina da Irene e coloque um olho lá. A segunda, que a Irene pegue o material e leve direto para ele, sem ler.
-     카이우: 알겠습니다. 걱정되는 게 두 가지예요, 팀장님. 첫째, 뱀파이어가 서점을 이레니의 일상 동선으로 알고 눈을 둘 수 있다는 것. 둘째, 이레니가 자료를 읽지도 않고 곧장 그에게 가져가는 것.
+     카이우: 알겠습니다. 걱정되는 게 두 가지예요, 팀장님. 첫째, 밤피루가 서점을 이레니의 일상 동선으로 알고 눈을 둘 수 있다는 것. 둘째, 이레니가 자료를 읽지도 않고 곧장 그에게 가져가는 것.
 
 133. HELENA: As duas são possíveis. Por isso o material tem que ser pensado de tal forma que, se cair na mão errada, não incrimine você nem a ela. Nada de nome, nada de promessa. Só uma pergunta que a deixe com vontade de responder.
      엘레나: 둘 다 가능해요. 그래서 자료는 엉뚱한 손에 들어가도 당신이나 그녀를 연루시키지 않게 설계해야 해요. 이름도, 약속도 없이. 그녀가 답하고 싶어지게 만드는 질문 하나만요.

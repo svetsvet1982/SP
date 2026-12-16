@@ -26,9 +26,9 @@
 
 ## 대본
 
-### 장면 1 — 마나우스 항구 선착장, 새벽 5시 (아니발의 안부와 시케이라의 도착 소식)
+### 장면 1 — 마나우스 항구 선착장, 새벽 5시 (아니바우의 안부와 시케이라의 도착 소식)
 001. HELENA: Bom dia, Kaio. Tenho duas notícias, uma boa e uma ruim, e como você é carioca eu começo pela boa. O Don Aníbal deu sinal pela rede indireta: está vivo, saiu de casa e está escondido na casa de uma prima, em outra cidade.
-     엘레나: 좋은 아침이에요, 카이우. 소식이 둘 있는데 하나는 좋고 하나는 나빠요. 당신이 리우 사람이니 좋은 것부터 말할게요. 돈 아니발이 간접망으로 신호를 보냈어요. 살아 있고, 집을 떠나 다른 도시 사촌 집에 숨어 있어요.
+     엘레나: 좋은 아침이에요, 카이우. 소식이 둘 있는데 하나는 좋고 하나는 나빠요. 당신이 리우 사람이니 좋은 것부터 말할게요. 돈 아니바우이 간접망으로 신호를 보냈어요. 살아 있고, 집을 떠나 다른 도시 사촌 집에 숨어 있어요.
 
 002. KAIO: Graças a Deus, Helena. Eu passei a noite inteira com aquele "o caminhão atrasou" na cabeça. Se ele estiver seguro, eu consigo trabalhar com a cabeça mais leve. E qual é a notícia ruim?
      카이우: 하느님 감사합니다, 엘레나. 밤새 "트럭이 늦었다"는 말이 머릿속에서 안 떠났어요. 그가 안전하면 한결 가벼운 마음으로 일할 수 있죠. 나쁜 소식은 뭔가요?

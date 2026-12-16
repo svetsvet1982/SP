@@ -4,7 +4,7 @@
 > - 무대: 브라질리아 ABIN 안전가옥, 점심 식당, 아순시온과의 보안 통화, 국방 자문 사무실 복도, 이동 중 차 안 · 시점/날짜: 가짜 공격 사건 후 나흘째, 안보 회의까지 72시간 남은 시점
 > - 등장인물: KAIO, HELENA, TADEU, DONA NEIDE(전화), DON ANÍBAL ORTIZ(파라과이 연락책), GENERAL RUBENS ARAGÃO, BIRA(전화), 단역 DR. HUMBERTO LACERDA(안보 자문관)
 > - 난이도: B1~B2 · 첩보 기술: 보안 채널과 강압 신호문(duress code) — 통화 도중 정해 둔 평범한 문장을 말하면 "지금 협박당하는 중"이라는 뜻이 되는 약속 · 일상 대화 장면: 장면 3(카이우와 어머니 전화, 축구·종교·음식), 장면 6(점심 식당, 축구 논쟁과 정치 농담)
-> - 말투·방언 포인트: 카이우는 리우식(caraca, pô, tá ligado), 엘레나는 미나스식(uai, trem, nó), 타데우는 페르남부쿠식(oxente, visse?, arretado). 돈 아니발은 파라과이 출신 포르투뇰 화자로, 포르투갈어에 스페인어가 약하게 섞임(대사는 PT-BR로 표기). 아라가웅 장군은 격식체.
+> - 말투·방언 포인트: 카이우는 리우식(caraca, pô, tá ligado), 엘레나는 미나스식(uai, trem, nó), 타데우는 페르남부쿠식(oxente, visse?, arretado). 돈 아니바우은 파라과이 출신 포르투뇰 화자로, 포르투갈어에 스페인어가 약하게 섞임(대사는 PT-BR로 표기). 아라가웅 장군은 격식체.
 
 ## 핵심 표현
 - **o relógio está contra a gente** — 시간이 우리 편이 아니다, 시간이 촉박하다
@@ -50,7 +50,7 @@
      카이우: 그럼 첫 질문은 이거예요. 우리 말을 아무도 못 듣는 상태에서 누구에게 물어볼 수 있느냐. 국경 건너편에서 진실을 말할 이유가 있는 사람이 누굽니까?
 
 009. HELENA: Don Aníbal Ortiz. Ele disse na semana passada que o sotaque da gravação não bate com o de nenhum oficial paraguaio que ele conhece, e que pode provar. Só que o nome dele já está sendo pronunciado em salas que não deviam.
-     엘레나: 돈 아니발 오르티스예요. 지난주에 그 녹음의 억양이 자기가 아는 어떤 파라과이 장교와도 맞지 않고, 증명할 수 있다고 했어요. 문제는 그의 이름이 들어가선 안 될 방에서 이미 오르내리고 있다는 거죠.
+     엘레나: 돈 아니바우 오르티스예요. 지난주에 그 녹음의 억양이 자기가 아는 어떤 파라과이 장교와도 맞지 않고, 증명할 수 있다고 했어요. 문제는 그의 이름이 들어가선 안 될 방에서 이미 오르내리고 있다는 거죠.
 
 010. TADEU: Então a conversa com ele não pode ser em telefone comum nem em aplicativo de mensagem. Eu montei um canal seguro novo ontem à noite, com chave que muda a cada ligação, e ninguém além de nós três conhece o endereço.
      타데우: 그러니 그와의 대화는 일반 전화나 메신저로 하면 안 돼요. 어젯밤에 통화할 때마다 키가 바뀌는 새 보안 채널을 만들었고, 주소는 우리 셋 말고는 아무도 몰라요.
@@ -161,7 +161,7 @@
 
 ### 장면 4 — 브라질리아에서 이동하는 차 안, 오전 10시 반 (통화 전 마지막 점검)
 045. TADEU: Antes de ligar pro Don Aníbal, vamos repassar o roteiro. Você abre falando do tereré, depois pergunta do tempo e só então chega no assunto. Se ele responder rápido demais, é sinal ruim.
-     타데우: 돈 아니발에게 전화하기 전에 순서를 복습해요. 테레레 얘기로 시작해서 날씨를 묻고, 그다음에야 본론에 들어가요. 그가 너무 빨리 대답하면 나쁜 신호예요.
+     타데우: 돈 아니바우에게 전화하기 전에 순서를 복습해요. 테레레 얘기로 시작해서 날씨를 묻고, 그다음에야 본론에 들어가요. 그가 너무 빨리 대답하면 나쁜 신호예요.
 
 046. KAIO: Entendi. E qual é o plano se ele disser a frase de coação logo no começo? Eu desligo e a gente não tenta de novo, ou eu ainda posso dizer uma coisa neutra, só pra ele não se assustar?
      카이우: 알겠어요. 시작하자마자 강압 신호문을 말하면 계획이 뭐죠? 끊고 다시 시도하지 않나요, 아니면 놀라지 않게 중립적인 말 하나쯤은 해도 되나요?
@@ -176,7 +176,7 @@
      타데우: 이해해요, 카이우. 지금 얘기할 필요는 없지만 필요하면 제가 잘 들어 드릴게요. 대신 대가는 계란 얹은 쿠스쿠스예요. 정말 공정하죠?
 
 050. KAIO: Fechado, eu pago um cuscuz quando isso acabar. Agora vou pensar na voz do Don Aníbal. Ele fala português com espanhol por cima, e eu preciso acompanhar sem me perder, porque ele muda de idioma no meio da frase.
-     카이우: 좋아요, 이 일 끝나면 쿠스쿠스를 살게요. 이제 돈 아니발의 목소리를 생각해 둘게요. 그는 포르투갈어 위에 스페인어를 얹어서 말하는데, 문장 중간에 언어가 바뀌니까 놓치지 않고 따라가야 해요.
+     카이우: 좋아요, 이 일 끝나면 쿠스쿠스를 살게요. 이제 돈 아니바우의 목소리를 생각해 둘게요. 그는 포르투갈어 위에 스페인어를 얹어서 말하는데, 문장 중간에 언어가 바뀌니까 놓치지 않고 따라가야 해요.
 
 051. TADEU: Isso se chama portuñol, e ele é craque. Se ele disser "pues" no meio da frase, relaxa, é só costume. Se disser "ya no puedo", aí eu quero que você preste atenção, porque pode ser o começo de um alerta.
      타데우: 그걸 포르투뇰이라고 하는데, 그는 달인이에요. 문장 중간에 "pues"라고 하면 안심해요, 그냥 버릇이니까. 그런데 "ya no puedo"라고 하면 집중하세요, 경보의 시작일 수도 있으니까요.
@@ -184,48 +184,48 @@
 052. KAIO: Anotado. Chegamos. A sala já está pronta, os vidros estão cobertos e o ruído branco está ligado. Respira fundo, Kaio, é só uma conversa de onze minutos com o homem mais importante da fronteira.
      카이우: 메모했어요. 도착했네요. 방은 준비됐고 유리는 가렸고 백색소음도 켜졌어요. 심호흡하자, 카이우. 국경에서 제일 중요한 사람과의 11분짜리 대화일 뿐이야.
 
-### 장면 5 — 안전가옥 통신실, 오전 11시 (돈 아니발과의 보안 통화)
+### 장면 5 — 안전가옥 통신실, 오전 11시 (돈 아니바우과의 보안 통화)
 053. ANÍBAL: Buenos días, amigo Kaio. Quer dizer, bom dia. Você me liga numa hora ruim, porque o caminhão da erva-mate já passou e eu estou tomando um tereré sozinho, olhando a rua cheia de gente.
-     아니발: 부에노스 디아스, 친구 카이우. 아니, 좋은 아침. 안 좋은 시간에 전화했네. 마테 트럭은 이미 지나갔고 난 사람 가득한 거리를 바라보며 혼자 테레레를 마시고 있어.
+     아니바우: 부에노스 디아스, 친구 카이우. 아니, 좋은 아침. 안 좋은 시간에 전화했네. 마테 트럭은 이미 지나갔고 난 사람 가득한 거리를 바라보며 혼자 테레레를 마시고 있어.
 
 054. KAIO: Bom dia, Don Aníbal. O senhor está sozinho de verdade, né? Aqui o sinal está bom, mas a rua dele deve estar um barulho só, pelo que eu ouço. O preço do tereré subiu de novo?
-     카이우: 좋은 아침이에요, 돈 아니발. 정말 혼자 계신 거 맞죠? 여기 신호는 좋은데 그쪽 거리는 소음투성이네요. 테레레 값이 또 올랐나요?
+     카이우: 좋은 아침이에요, 돈 아니바우. 정말 혼자 계신 거 맞죠? 여기 신호는 좋은데 그쪽 거리는 소음투성이네요. 테레레 값이 또 올랐나요?
 
 055. ANÍBAL: Subió, subió, mas sou paraguaio, eu aprendo a sofrer com o preço das coisas. Hoje o mundo é mais caro e o pior é que as pessoas vendem silêncio mais caro ainda. Mas conte, o que o senhor quer saber?
-     아니발: 올랐지, 올랐어, 하지만 난 파라과이 사람이야, 물가 때문에 고생하는 법을 배웠지. 요즘 세상은 더 비싸고, 최악은 사람들이 침묵을 더 비싸게 판다는 거야. 그런데 말해 봐, 뭘 알고 싶나?
+     아니바우: 올랐지, 올랐어, 하지만 난 파라과이 사람이야, 물가 때문에 고생하는 법을 배웠지. 요즘 세상은 더 비싸고, 최악은 사람들이 침묵을 더 비싸게 판다는 거야. 그런데 말해 봐, 뭘 알고 싶나?
 
 056. KAIO: Eu quero saber sobre a gravação de rádio que a televisão mostrou. A voz que diz que a coluna cruzou o rio. O senhor disse que o sotaque não bate com ninguém do exército de vocês, e eu preciso entender isso melhor.
      카이우: 텔레비전에 나온 무전 녹음에 대해 알고 싶어요. 종대가 강을 건넜다고 말하는 목소리요. 그쪽 군의 누구와도 억양이 맞지 않는다고 하셨는데, 그걸 더 잘 이해하고 싶어요.
 
 057. ANÍBAL: Pues, escute bem. Quem fala assim finge ser de Assunção, mas o erre é de teatro, e a palavra "cruzar" ninguém aqui diz desse jeito. Eu conheço o ator, ou melhor, eu conheço o estilo dele.
-     아니발: 자, 잘 들어. 저렇게 말하는 사람은 아순시온 사람인 척하지만 R은 연극식이고, 여기선 아무도 "건너다"를 저렇게 말하지 않아. 난 그 배우를 알아, 아니, 그 사람 스타일을 알아.
+     아니바우: 자, 잘 들어. 저렇게 말하는 사람은 아순시온 사람인 척하지만 R은 연극식이고, 여기선 아무도 "건너다"를 저렇게 말하지 않아. 난 그 배우를 알아, 아니, 그 사람 스타일을 알아.
 
 058. KAIO: O senhor conhece? Como assim? Esse ator teria trabalhado com quem? Se o senhor puder me dizer um nome, uma produtora, qualquer coisa que a gente possa verificar do lado de cá.
      카이우: 아시나요? 무슨 말씀이에요? 그 배우가 누구와 일했습니까? 이름이나 제작사, 뭐든 이쪽에서 확인할 수 있는 걸 알려 주실 수 있나요?
 
 059. ANÍBAL: Trabalhou numa novela de rádio de uma emissora de fronteira, uns três anos atrás. A dona dessa emissora vendeu o estúdio faz pouco, e quem comprou foi uma empresa de logística, o que é esquisito, porque logística não precisa de microfone.
-     아니발: 3년 전쯤 국경 방송국 라디오 드라마에서 일했어. 그 방송국 주인이 얼마 전 스튜디오를 팔았는데, 산 건 물류회사야. 이상하지, 물류에는 마이크가 필요 없으니까.
+     아니바우: 3년 전쯤 국경 방송국 라디오 드라마에서 일했어. 그 방송국 주인이 얼마 전 스튜디오를 팔았는데, 산 건 물류회사야. 이상하지, 물류에는 마이크가 필요 없으니까.
 
 060. KAIO: Isso é interessante. A empresa de logística tem nome? E o senhor sabe se ela tem alguma relação com algum contrato de transporte do lado brasileiro, tipo fornecimento pro Exército?
      카이우: 흥미롭네요. 그 물류회사 이름이 있나요? 그리고 브라질 쪽의 운송 계약, 예컨대 군 납품과 관련이 있는지 아십니까?
 
 061. ANÍBAL: Chama Transportes Pontal. Eu não boto a mão no fogo, mas ouvi dizer que o contrato é de um tenente-coronel que trabalha pro general. Aqui a gente sabe das coisas, pero fala baixinho, porque as paredes têm ouvido.
-     아니발: 트란스포르치스 폰탈이라고 해. 장담까진 못하지만, 장군 밑에서 일하는 중령의 계약이라고 들었어. 여기선 사정을 아는데 소곤소곤 말해, 벽에도 귀가 있으니까.
+     아니바우: 트란스포르치스 폰탈이라고 해. 장담까진 못하지만, 장군 밑에서 일하는 중령의 계약이라고 들었어. 여기선 사정을 아는데 소곤소곤 말해, 벽에도 귀가 있으니까.
 
 062. KAIO: Entendi, e agradeço muito. E sobre as munições que apareceram no posto? A televisão disse que as caixas têm marca paraguaia, e eu quero saber se o senhor vê alguma coisa estranha nisso.
      카이우: 알겠어요, 정말 감사합니다. 그리고 초소에서 나온 탄약은요? 텔레비전은 상자에 파라과이 표시가 있다고 했는데, 그게 이상해 보이는지 알고 싶어요.
 
 063. ANÍBAL: Aí é mais fácil: a caixa é de lote velho, que o nosso exército parou de usar há doze anos. Quem tem acesso a lote tão velho? Só colecionador ou quem compra sobra de depósito, e sobra de depósito se compra com papel carimbado.
-     아니발: 그건 더 쉬워. 상자는 우리 군이 12년 전에 쓰길 멈춘 옛 로트야. 그렇게 오래된 걸 누가 구하겠나? 수집가나 창고 잔여품을 사는 사람뿐이고, 창고 잔여품은 도장 찍힌 서류로 사는 거지.
+     아니바우: 그건 더 쉬워. 상자는 우리 군이 12년 전에 쓰길 멈춘 옛 로트야. 그렇게 오래된 걸 누가 구하겠나? 수집가나 창고 잔여품을 사는 사람뿐이고, 창고 잔여품은 도장 찍힌 서류로 사는 거지.
 
 064. KAIO: Então o senhor acha que alguém comprou as caixas de propósito pra deixar no posto como pista falsa. Se eu conseguir o número do lote, o senhor consegue me dizer pra quem foi vendido?
      카이우: 그러니까 누군가 일부러 상자를 사서 가짜 단서로 초소에 놔뒀다고 보시는 거죠. 로트 번호를 구하면 누구에게 팔렸는지 알려 주실 수 있나요?
 
 065. ANÍBAL: Posso tentar, mas o caminhão atrasou, amigo. Eu sinto muito, tem uma ligação aqui do outro lado, preciso atender, e depois eu falo contigo quando o tempo melhorar.
-     아니발: 해 볼 수 있어, 하지만 트럭이 늦었어, 친구. 미안해, 저쪽에서 전화가 와서 받아야 해, 날씨가 나아지면 그때 다시 얘기하세.
+     아니바우: 해 볼 수 있어, 하지만 트럭이 늦었어, 친구. 미안해, 저쪽에서 전화가 와서 받아야 해, 날씨가 나아지면 그때 다시 얘기하세.
 
 066. KAIO: Sem problema, Don Aníbal. A linha está ruim mesmo, e eu mal escuto o senhor. Cuide-se, tá bom? Um abraço pra família, e que o tempo melhore logo.
-     카이우: 괜찮아요, 돈 아니발. 선이 정말 안 좋아서 거의 안 들려요. 몸조심하세요, 알겠죠? 가족에게 안부 전해 주시고, 날씨가 곧 좋아지길 바랍니다.
+     카이우: 괜찮아요, 돈 아니바우. 선이 정말 안 좋아서 거의 안 들려요. 몸조심하세요, 알겠죠? 가족에게 안부 전해 주시고, 날씨가 곧 좋아지길 바랍니다.
 
 067. HELENA: Ele disse a segunda frase. "O caminhão atrasou". Alguém entrou na sala ou ele já estava sendo vigiado, e nós saímos do canal na hora certa, Kaio. Parabéns, você manteve a voz leve.
      엘레나: 두 번째 문장을 말했어요. "트럭이 늦었다"고요. 누가 방에 들어왔거나 이미 감시받고 있었던 건데, 우리는 정확한 때에 채널을 빠져나왔어요, 카이우. 잘했어요, 목소리를 가볍게 유지했네요.
@@ -265,7 +265,7 @@
      타데우: 봤는데 인상이 더 나빠졌어요. 데이터는 푼두 샛강의 자동 관측소에서 오는데, 그 관측소는 10월에 새것으로 교체됐고 계약 담당이 바로 그 물류회사 폰탈이에요.
 
 079. KAIO: Então o Don Aníbal acertou duas vezes. A mesma empresa grava a voz falsa e opera a estação que diz que o rio estava cheio. Isso parece coisa de quem planejou com meses de antecedência.
-     카이우: 그럼 돈 아니발이 두 번 맞혔네요. 같은 회사가 가짜 음성을 녹음하고 강이 불어났다고 말하는 관측소도 운영해요. 몇 달 전부터 계획한 사람의 솜씨 같아요.
+     카이우: 그럼 돈 아니바우이 두 번 맞혔네요. 같은 회사가 가짜 음성을 녹음하고 강이 불어났다고 말하는 관측소도 운영해요. 몇 달 전부터 계획한 사람의 솜씨 같아요.
 
 080. TADEU: Pois é, e o pior é que esse pessoal sabe que nós vamos olhar o digital. Então a única forma de desmontar a mentira é achar um registro que não passou pela mão dessa gente. E eu não sei onde procurar.
      타데우: 그래요, 최악은 이 사람들이 우리가 디지털을 볼 거란 걸 안다는 거예요. 그러니 거짓을 무너뜨릴 유일한 방법은 이들의 손을 거치지 않은 기록을 찾는 건데, 어디서 찾을지 모르겠어요.
@@ -453,4 +453,4 @@
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 가짜 음성(트란스포르치스 폰탈이 인수한 라디오 스튜디오), 구형 로트 탄약 상자, 푼두 샛강 관측소의 지나치게 규칙적인 수위 그래프, 시케이라 중령의 마나우스 출장. 이라세마의 말 "강이 잠든 밤", "강이 쓴 것은 남는다"가 공동체 기록의 존재를 암시함(정체는 14화에서 직접 확인).
-- 다음 화로 이어지는 끈: 카이우와 타데우가 밤 비행기로 마나우스로 이동, 바랑 항구에서 비라가 카누로 기다림. 아니발은 신호가 끊긴 상태(철수 절차 12시간). 회의는 자문관이 약 6시간 연기해 줄 수 있음.
+- 다음 화로 이어지는 끈: 카이우와 타데우가 밤 비행기로 마나우스로 이동, 바랑 항구에서 비라가 카누로 기다림. 아니바우은 신호가 끊긴 상태(철수 절차 12시간). 회의는 자문관이 약 6시간 연기해 줄 수 있음.

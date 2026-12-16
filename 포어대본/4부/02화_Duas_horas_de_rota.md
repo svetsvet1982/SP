@@ -133,7 +133,7 @@
      이카루: 우리 누나답네. 교사의 역사적 교양에 케이크 기억력. 맥주 뒤에 계신 분, 튀긴 만디오카 한 접시 더 갖다 주실래요?
 
 036. GARÇOM: Já trago, rapaz. Mas eu aviso que a cozinha está atrasada, porque o jogo encheu o bar e todo mundo pediu porção ao mesmo tempo.
-     종업원: 곧 갖다 드릴게요, 젊은이. 근데 경기 때문에 바가 가득 차서 모두 동시에 주문하는 바람에 주방이 늦다는 건 알려 드려요.
+     직원: 곧 갖다 드릴게요, 젊은이. 근데 경기 때문에 바가 가득 차서 모두 동시에 주문하는 바람에 주방이 늦다는 건 알려 드려요.
 
 037. KAIO: Sem pressa, a gente aproveita para discutir o impedimento que o juiz não marcou. Aquele lance foi claro, o atacante estava uns dois passos adiantado.
      카이우: 서두르지 않아요, 그동안 심판이 안 분 오프사이드를 논의할게요. 그 장면은 분명했어요, 공격수가 두 걸음쯤 앞서 있었어요.
@@ -354,7 +354,7 @@
      카이우: 키 큰 회색 머리 아르헨티나 사람이라고요. 이름을 말하거나 명함을 남겼나요?
 
 107. EDMILSON: Disse que se chamava Gustavo, mas pelo que eu vi nos papéis que ele assinou depois, o sobrenome era Ferreyra. Uma assinatura inclinada, de gente que escreve muito.
-     이지미우송: 구스타부라고 했고 나중에 서명한 서류를 보니 성은 페레이라였어요. 글을 많이 쓰는 사람 특유의 기울어진 서명이었죠.
+     이지미우송: 그링고라고 했고 나중에 서명한 서류를 보니 성은 페레이라였어요. 글을 많이 쓰는 사람 특유의 기울어진 서명이었죠.
 
 108. KAIO: Isso é uma ajuda enorme. Ele apareceu mais de uma vez, e mencionou alguém que mandava nele, ou mencionou outros nomes?
      카이우: 큰 도움이 됩니다. 그 사람이 여러 번 왔나요? 그를 부리는 사람이나 다른 이름을 말한 적은요?
@@ -363,7 +363,7 @@
      이지미우송: 두 번 '밤파이어'를 언급했어요. 장난 별명인 줄 알았는데, 팀 대장을 말하는 것처럼 이상한 존경심을 담아 말했어요.
 
 110. KAIO: Vampiro. Um apelido que combina com quem trabalha de noite. Eu queria pedir uma coisa, seu Edmilson: o senhor guarda cópia dos lançamentos de transferência para Luanda?
-     카이우: 뱀파이어라, 밤에 일하는 사람에게 어울리는 별명이네요. 부탁이 하나 있어요, 이지미우송 씨. 루안다로 가는 이체 기장 사본을 갖고 계신가요?
+     카이우: 밤피루라, 밤에 일하는 사람에게 어울리는 별명이네요. 부탁이 하나 있어요, 이지미우송 씨. 루안다로 가는 이체 기장 사본을 갖고 계신가요?
 
 111. EDMILSON: Tenho, em casa, num pen drive que eu nunca mostrei a ninguém. Mas eu só posso entregar se o senhor me prometer que meu nome não vai aparecer em lugar nenhum.
      이지미우송: 있어요, 집에 아무에게도 보여 준 적 없는 USB에요. 하지만 제 이름이 어디에도 안 나온다고 약속해 주셔야 드릴 수 있어요.
@@ -377,22 +377,22 @@
 
 ### 장면 8 — ABIN 회의실, 월요일 오후 (보고와 분석)
 114. KAIO: Chefe, o contador deu três informações importantes: o argentino se chama Gustavo Ferreyra, o grupo fala de um chefe chamado "Vampiro", e existe um pen drive com os lançamentos para Luanda.
-     카이우: 팀장님, 회계사가 중요한 정보 세 가지를 줬어요. 아르헨티나 사람 이름은 구스타부 페레이라, 그룹은 '뱀파이어'라는 대장을 말하고, 루안다 송금 기장이 든 USB가 있다는 거예요.
+     카이우: 팀장님, 회계사가 중요한 정보 세 가지를 줬어요. 아르헨티나 사람 이름은 그링고 페레이라, 그룹은 '밤피루'라는 대장을 말하고, 루안다 송금 기장이 든 USB가 있다는 거예요.
 
 115. HELENA: Gustavo Ferreyra. Tadeu, esse nome já aparece em algum banco de dados nosso, ou na lista que o parceiro estrangeiro mandou?
-     엘레나: 구스타부 페레이라. 타데우, 이 이름이 우리 데이터베이스나 외국 파트너가 보낸 명단에 이미 있어요?
+     엘레나: 그링고 페레이라. 타데우, 이 이름이 우리 데이터베이스나 외국 파트너가 보낸 명단에 이미 있어요?
 
 116. TADEU: Aparece, chefe, e é o tipo de nome que eu preferia não encontrar. Um instrutor argentino, ex-militar, que treinou segurança privada na Líbia e depois sumiu dos registros públicos.
      타데우: 있어요, 팀장님. 그리고 찾고 싶지 않던 종류의 이름이에요. 아르헨티나 출신 교관이고 전직 군인인데, 리비아에서 민간 경호를 훈련하다 공개 기록에서 사라졌어요.
 
 117. HELENA: "Vampiro" também é conhecido pelos nossos amigos de fora, mas só como apelido. Se for quem eu penso, estamos falando de um homem muito perigoso.
-     엘레나: '뱀파이어'는 외국 친구들도 알지만 별명으로만 알아요. 내가 생각하는 사람이라면 아주 위험한 남자예요.
+     엘레나: '밤피루'는 외국 친구들도 알지만 별명으로만 알아요. 내가 생각하는 사람이라면 아주 위험한 남자예요.
 
 118. KAIO: A senhora acha que é o mesmo Vampiro de quem comentaram naquele relatório de cinco anos atrás, o das operações no Sahel?
-     카이우: 오 년 전 사헬 작전 보고서에서 언급된 그 뱀파이어라고 보세요?
+     카이우: 오 년 전 사헬 작전 보고서에서 언급된 그 밤피루라고 보세요?
 
 119. HELENA: Não posso confirmar, e é por isso que eu não vou dizer o nome inteiro. Quando a gente tiver certeza, a gente fala. Por enquanto, ele é "o Vampiro" e ponto.
-     엘레나: 확인할 수 없어서 전체 이름은 말하지 않을 거예요. 확신이 서면 말하죠. 지금은 그냥 '뱀파이어'예요, 이상.
+     엘레나: 확인할 수 없어서 전체 이름은 말하지 않을 거예요. 확신이 서면 말하죠. 지금은 그냥 '밤피루'예요, 이상.
 
 120. TADEU: Chefe, falta ainda um pedaço, tipo o que a equipe vai fazer, para onde vai e quem paga. O pen drive do contador pode ajudar a fechar essa conta.
      타데우: 팀장님, 아직 조각이 빠졌어요. 팀이 뭘 할지, 어디로 갈지, 누가 돈을 내는지요. 회계사의 USB가 계산을 맞추는 데 도움이 될 수 있어요.
@@ -470,5 +470,5 @@
 
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 파란 코트 여자(회계사 말로는 빵집에 있었고 카이우는 지하철에서 한 번 봄), 구스타부 페레이라(아르헨티나 억양, 교관 출신), '밤파이어' 별명을 가진 대장, 루안다 송금 사본이 든 USB, 엘레나의 "한 지점마다 한 명" 우려.
+- 복선: 파란 코트 여자(회계사 말로는 빵집에 있었고 카이우는 지하철에서 한 번 봄), 그링고 페레이라(아르헨티나 억양, 교관 출신), '밤파이어' 별명을 가진 대장, 루안다 송금 사본이 든 USB, 엘레나의 "한 지점마다 한 명" 우려.
 - 다음 화로 이어지는 끈: 회계사와 다음 날 아침 다른 장소에서 USB 인수, 타데우의 역방향 확인 경로, 카이우가 루안다 중개인 쪽에 접근할 새 가짜 신분(커버)을 준비해야 한다.

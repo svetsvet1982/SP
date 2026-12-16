@@ -70,22 +70,22 @@
 
 ### 장면 2 — 같은 날 오전, 하숙집 식당 방 (베라와 카이우가 하숙집을 안전가옥처럼 운용하는 규칙을 정한다)
 015. VERA: Olha só, Kaio. Eu espalhei aqui as vinte e três faturas que a Petrosul Serviços emitiu para o contrato do navio Estrela Boreal, e já separei seis que me deixam com a pulga atrás da orelha, pelo número e pelo papel. Mas antes de qualquer fatura, a gente precisa falar da casa da dona Raimunda.
-     베라: 보세요, 카이우. 여기 페트로술 서비스가 선박 에스트렐라 보리알 계약으로 발행한 송장 스물세 장을 펼쳐 놨고, 번호와 종이 때문에 찜찜한 여섯 장은 이미 따로 뺐어요. 하지만 송장보다 먼저 라이문다 부인 집 얘기를 해야 해요.
+     베라: 보세요, 카이우. 여기 페트로술 서비스가 선박 에스트렐라 보리알 계약으로 발행한 송장 스물세 장을 펼쳐 놨고, 번호와 종이 때문에 찜찜한 여섯 장은 이미 따로 뺐어요. 하지만 송장보다 먼저 하이문다 부인 집 얘기를 해야 해요.
 
 016. KAIO: A pensão? Eu achei que era só um lugar bom pra dormir e comer cuxá. O que tem a casa da dona Raimunda?
-     카이우: 하숙집이요? 자고 쿠샤를 먹기 좋은 곳인 줄만 알았어요. 라이문다 부인 집이 왜요?
+     카이우: 하숙집이요? 자고 쿠샤를 먹기 좋은 곳인 줄만 알았어요. 하이문다 부인 집이 왜요?
 
 017. VERA: Desde que a gente chegou, é a nossa base. Quando uma casa vira base, ela passa a ser uma casa segura, e casa segura tem regra. Se a gente não escrever as regras hoje, o Anselmo escreve por nós, e do jeito dele.
      베라: 우리가 온 뒤로 이 집이 우리 거점이에요. 집이 거점이 되면 안전가옥이 되고 안전가옥에는 규칙이 있어요. 오늘 규칙을 안 적으면 안셀무가 대신 적을 텐데, 그 사람 방식대로요.
 
 018. KAIO: Então eu começo. Primeira regra: ninguém leva papel pra quarto. As faturas dormem dentro da maleta com cadeado, e a maleta dorme no cofre da cozinha, que a dona Raimunda já me emprestou.
-     카이우: 그럼 제가 시작할게요. 첫째 규칙, 아무도 서류를 방에 가져가지 않는다. 송장은 자물쇠 달린 가방에서 자고, 가방은 라이문다 부인이 빌려주신 부엌 금고에서 자요.
+     카이우: 그럼 제가 시작할게요. 첫째 규칙, 아무도 서류를 방에 가져가지 않는다. 송장은 자물쇠 달린 가방에서 자고, 가방은 하이문다 부인이 빌려주신 부엌 금고에서 자요.
 
 019. VERA: Boa. Segunda: duas saídas. A porta da frente e a porta do quintal, e cada um de nós sabe qual usar se tiver visita estranha. E a terceira: um sinal pra quem chega, a cortina da janela da sala. Aberta quer dizer que está tudo bem, fechada pela metade quer dizer que tem gente que a gente não conhece lá dentro.
      베라: 좋아요. 둘째, 출구는 둘이에요. 앞문과 마당 문이고, 수상한 방문객이 오면 각자 어느 문을 쓸지 알아야 해요. 셋째, 도착하는 사람을 위한 신호로 거실 창 커튼이에요. 활짝 열려 있으면 이상 없음, 반쯤 닫혀 있으면 모르는 사람이 안에 있다는 뜻이에요.
 
 020. KAIO: Cortina meio fechada, entendido. E a dona Raimunda, a gente conta o quê pra ela? Ela é uma mulher esperta, e eu detesto mentir pra quem me serve café com carinho.
-     카이우: 반쯤 닫힌 커튼, 알겠어요. 그리고 라이문다 부인께는 뭐라고 말하죠? 영리한 분이고, 정성스럽게 커피를 주는 분께 거짓말하는 건 정말 싫어요.
+     카이우: 반쯤 닫힌 커튼, 알겠어요. 그리고 하이문다 부인께는 뭐라고 말하죠? 영리한 분이고, 정성스럽게 커피를 주는 분께 거짓말하는 건 정말 싫어요.
 
 021. VERA: A gente conta o mínimo necessário, e é a verdade: a gente trabalha com auditoria, e tem gente desagradável interessada nos nossos papéis. Ela pediu só uma coisa, que ninguém entre de sapato sujo no corredor. Em troca, ela anota quem pergunta por nós.
      베라: 필요한 최소한을 말해요, 그리고 사실이에요. 우리는 감사 일을 하고 우리 서류에 관심 있는 불쾌한 사람들이 있다고요. 부인은 한 가지만 부탁했어요, 복도에 더러운 신발로 들어오지 말라고요. 대신 우리를 묻는 사람을 적어 두기로 했어요.
@@ -109,7 +109,7 @@
      베라: 완벽해요. 안전가옥은 방문받지 않는 집이 아니라 문을 열기 전에 문 너머에 뭐가 있는지 아는 집이에요, 카이우.
 
 028. KAIO: Então, doutora, hoje a gente prega esse papel com as cinco regras dentro do armário da cozinha, e depois eu passo no cais conversar com o vigia do navio. A dona Raimunda que me desculpe, mas a cortina hoje fica aberta.
-     카이우: 그럼 박사님, 오늘 이 다섯 가지 규칙을 부엌 찬장 안쪽에 붙이고, 그다음 제가 부두에 가서 배 경비원과 얘기할게요. 라이문다 부인께는 죄송하지만 오늘 커튼은 열어 둘 거예요.
+     카이우: 그럼 박사님, 오늘 이 다섯 가지 규칙을 부엌 찬장 안쪽에 붙이고, 그다음 제가 부두에 가서 배 경비원과 얘기할게요. 하이문다 부인께는 죄송하지만 오늘 커튼은 열어 둘 거예요.
 
 ### 장면 3 — 같은 날 정오, 하숙집 마당 (어머니와의 전화, 축구 이야기)
 029. NEIDE: Alô, meu filho! Você comeu? Já são meio-dia e eu estou aqui com o telefone na mão desde as onze, esperando você ligar.

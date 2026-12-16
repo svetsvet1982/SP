@@ -180,7 +180,7 @@
      카이우: 그게 최고의 삶의 방식이에요, 엄마. 사람들이 서로 알면 거짓말이 힘을 잃어요. 그런데 아직도 단체방에서 정치에 관한 이상한 메시지를 받으세요?
 
 051. NEIDE: Chegam, e chegam cada vez mais. Ontem recebi um áudio de um homem dizendo que o Heitor vai fechar o banco e confiscar a poupança de todo mundo. Eu entrei em pânico por dez minutos, mas depois lembrei que você me ensinou a duvidar.
-     네이지: 오고, 갈수록 더 많이 온단다. 어제는 헤이토르가 은행을 닫고 모두의 저축을 몰수할 거라는 남자의 음성을 받았어. 십 분 동안 패닉이었다가 네가 의심하는 법을 가르쳐 준 게 떠올랐지.
+     네이지: 오고, 갈수록 더 많이 온단다. 어제는 에이토르가 은행을 닫고 모두의 저축을 몰수할 거라는 남자의 음성을 받았어. 십 분 동안 패닉이었다가 네가 의심하는 법을 가르쳐 준 게 떠올랐지.
 
 052. KAIO: Fez bem. Quem espalha medo geralmente quer que a pessoa não pense, só repasse. A senhora pergunta "quem ganha com isso?" e logo percebe se a mensagem é verdadeira ou se é uma armadilha.
      카이우: 잘하셨어요. 두려움을 퍼뜨리는 사람은 보통 생각하지 말고 전달만 하길 원해요. "이걸로 누가 이득을 보나?"라고 물으면 그 메시지가 진짜인지 함정인지 금방 알게 돼요.
@@ -242,7 +242,7 @@
 
 ### 장면 6 — 센트루, 카페, 토요일 오후 (호자나와의 만남)
 071. ROSANA: Renato, que bom que você veio. Pelo seu rosto, a viagem foi cansativa. Eu fiz questão de escolher um café afastado do centro de comício, porque hoje o Heitor atrai gente demais, e eu queria uma conversa sem plateia.
-     호자나: 레나투, 와 줘서 기뻐요. 얼굴을 보니 여행이 고단했군요. 오늘은 헤이토르가 사람을 너무 끌어서 유세장에서 떨어진 카페를 일부러 골랐어요, 청중 없이 얘기하고 싶었거든요.
+     호자나: 레나투, 와 줘서 기뻐요. 얼굴을 보니 여행이 고단했군요. 오늘은 에이토르가 사람을 너무 끌어서 유세장에서 떨어진 카페를 일부러 골랐어요, 청중 없이 얘기하고 싶었거든요.
 
 072. KAIO: Foi cansativa mesmo, doutora, mas eu gosto de São Paulo e de Niterói em dias alternados. Aqui no Rio, eu estou na zona de conforto, e o seu convite foi uma desculpa perfeita para tomar um café de verdade.
      카이우: 정말 고단했어요, 박사님, 하지만 저는 상파울루와 니테로이를 번갈아 좋아해요. 리우에서는 안락 지대에 있고 초대가 진짜 커피를 마실 완벽한 핑계가 됐어요.
@@ -283,36 +283,36 @@
 084. KAIO: Aceito. E já que estamos de cartas na mesa, eu tenho uma pergunta que não tem a ver com a foto: o Professor, de quem o Dudu fala, a senhora o conhece?
      카이우: 받아들입니다. 카드를 다 내놓은 김에 사진과 관계없는 질문이 하나 있어요. 두두가 말하는 교수라는 사람을 알고 계신가요?
 
-### 장면 7 — 시네랑지아, 유세장, 토요일 오후 늦게 (헤이토르와 두두를 마주한다)
+### 장면 7 — 시네랑지아, 유세장, 토요일 오후 늦게 (에이토르와 두두를 마주한다)
 085. HEITOR: Boa tarde, Rosana. Quem é o cavalheiro que está com você? Desculpa a pressa, mas eu tenho que subir ao palanque em quinze minutos, e o meu paletó está com uma mancha de café, vê se pode?
-     헤이토르: 안녕, 호자나. 같이 있는 신사분은 누구시죠? 급해서 미안하지만 십오 분 뒤에 연단에 올라야 하는데 양복에 커피 얼룩이 있어요, 이게 말이 돼요?
+     에이토르: 안녕, 호자나. 같이 있는 신사분은 누구시죠? 급해서 미안하지만 십오 분 뒤에 연단에 올라야 하는데 양복에 커피 얼룩이 있어요, 이게 말이 돼요?
 
 086. ROSANA: Esse é o Renato Matos, analista de dados que está nos ajudando a entender a audiência. Renato, este é o Heitor Azevedo, o nosso candidato e o homem mais atrapalhado do estado.
-     호자나: 이쪽은 우리가 시청자를 이해하는 걸 돕는 데이터 분석가 레나투 마토스예요. 레나투, 이분이 우리 후보 헤이토르 아제베두, 주에서 가장 덤벙대는 남자죠.
+     호자나: 이쪽은 우리가 시청자를 이해하는 걸 돕는 데이터 분석가 레나투 마토스예요. 레나투, 이분이 우리 후보 에이토르 아제베두, 주에서 가장 덤벙대는 남자죠.
 
 087. KAIO: É um prazer, candidato. Eu vou ser sincero: a sua campanha tem uma qualidade que os dados mostram, que é a capacidade de ouvir. Eu li as respostas que o senhor deu em duas entrevistas, e senti que o senhor realmente pensava antes de falar.
      카이우: 반갑습니다, 후보님. 솔직히 말씀드리면 캠페인에는 데이터로 드러나는 장점이 있는데 경청하는 능력이에요. 두 인터뷰 답변을 읽었는데 말씀하시기 전에 정말 생각하시는 게 느껴졌어요.
 
 088. HEITOR: Obrigado, é um elogio raro neste meio, onde todo mundo pensa depois de falar. Mas eu estou cansado, sabe? Cada dia aparece uma mentira nova contra mim, e eu mal consigo dormir, tentando entender quem faz isso e por quê.
-     헤이토르: 고마워요, 이 바닥에선 다들 말한 뒤에 생각하니 드문 칭찬이네요. 하지만 피곤해요, 아시겠어요? 매일 새로운 거짓말이 나오고, 누가 왜 그러는지 이해하려다 잠도 못 자요.
+     에이토르: 고마워요, 이 바닥에선 다들 말한 뒤에 생각하니 드문 칭찬이네요. 하지만 피곤해요, 아시겠어요? 매일 새로운 거짓말이 나오고, 누가 왜 그러는지 이해하려다 잠도 못 자요.
 
 089. KAIO: Eu entendo, candidato. Do outro lado, tem gente que ganha dinheiro com a raiva, e quem ganha com a raiva não quer que ela acabe. O que o senhor pode fazer é ficar perto das pessoas e responder com calma, uma por uma.
      카이우: 이해합니다, 후보님. 반대쪽에는 분노로 돈을 버는 사람들이 있고 분노로 버는 사람은 그게 끝나길 원치 않아요. 후보님이 할 수 있는 건 사람들 곁에 머물고 한 명씩 차분히 대답하는 겁니다.
 
 090. HEITOR: É o que eu tento. A minha mãe, que tem oitenta e dois anos, me diz sempre: filho, a verdade chega devagar, mas chega inteira. Eu acredito nela, e eu preciso que essa verdade chegue antes da eleição.
-     헤이토르: 그게 제가 하려는 거예요. 여든두 살인 어머니가 늘 말씀하세요, 얘야, 진실은 천천히 오지만 온전하게 온다고요. 저는 어머니를 믿고 선거 전에 그 진실이 와야 해요.
+     에이토르: 그게 제가 하려는 거예요. 여든두 살인 어머니가 늘 말씀하세요, 얘야, 진실은 천천히 오지만 온전하게 온다고요. 저는 어머니를 믿고 선거 전에 그 진실이 와야 해요.
 
 091. DUDU: Eita, olha quem está aqui! Renato, meu irmão, eu estava te procurando no meio dessa multidão. Rosana, tudo bem? Candidato, desculpa a invasão, eu sou o Dudu Paiva, e eu vim fazer o meu vídeo daqui.
      두두: 어라, 누가 여기 있나! 레나투, 형제, 이 인파 속에서 널 찾고 있었어. 호자나, 잘 지내? 후보님, 갑자기 와서 죄송해요, 두두 파이바이고 여기서 영상을 찍으러 왔어요.
 
 092. HEITOR: Dudu Paiva? O rapaz dos vídeos? Eu confesso que vi alguns e fiquei chateado, porque eram duros comigo. Mas hoje você veio ao meu comício, e eu respeito quem aparece de peito aberto.
-     헤이토르: 두두 파이바? 영상 만드는 청년? 몇 개 보고 속상했다고 고백해요, 저에게 모질었거든요. 하지만 오늘 내 유세에 왔고 마음을 열고 나타나는 사람을 존중해요.
+     에이토르: 두두 파이바? 영상 만드는 청년? 몇 개 보고 속상했다고 고백해요, 저에게 모질었거든요. 하지만 오늘 내 유세에 왔고 마음을 열고 나타나는 사람을 존중해요.
 
 093. DUDU: Candidato, eu preciso falar uma coisa. Eu li muita coisa sobre o senhor que não era minha, e hoje eu vim ouvir o senhor com meus próprios ouvidos. Se isso fizer sentido, eu mudo o meu jeito de trabalhar.
      두두: 후보님, 할 말이 있어요. 저는 제 것이 아닌 후보님에 대한 글을 많이 읽었고, 오늘은 제 귀로 직접 들으러 왔어요. 그게 의미가 있다면 일하는 방식을 바꿀게요.
 
 094. ROSANA: Dudu, não é hora nem lugar. Tem gente demais, e o Heitor precisa subir. Renato, você me acompanha? Eu quero que você veja a estrutura do palanque, para a gente medir a audiência do evento em tempo real.
-     호자나: 두두, 때도 장소도 아니에요. 사람이 너무 많고 헤이토르는 올라가야 해요. 레나투, 같이 갈래요? 행사 시청자를 실시간으로 재도록 연단 구조를 봤으면 해요.
+     호자나: 두두, 때도 장소도 아니에요. 사람이 너무 많고 에이토르는 올라가야 해요. 레나투, 같이 갈래요? 행사 시청자를 실시간으로 재도록 연단 구조를 봤으면 해요.
 
 095. KAIO: Claro, doutora, mas antes disso, o Dudu quer falar comigo. Dudu, a gente se encontra depois do comício, naquele bar da Rua do Lavradio, às oito? Eu pago a cerveja, como combinamos.
      카이우: 물론이죠, 박사님, 하지만 그 전에 두두가 저와 얘기하고 싶어 해요. 두두, 유세 끝나고 라브라디우 거리의 그 바에서 여덟 시에 만날까요? 약속대로 맥주는 제가 낼게요.

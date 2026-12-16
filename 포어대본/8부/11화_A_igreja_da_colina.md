@@ -148,7 +148,7 @@
      카이우: 정확히 뭘 공개해? 나한테는 장부 사진 마흔 장과 내 메모뿐이야. 뭔가 잘못돼서 그게 잘못된 방식으로 새면 음발라가 위험해져.
 
 040. TADEU: Por isso a gente escolhe dois destinatários, e nenhum é a imprensa aberta. Um é a doutora Inês, que tem obrigação profissional de guardar sigilo, e o outro é o contato seguro da chefa em Brasília. Eles recebem, avaliam e decidem, e ninguém publica nada sem eles.
-     타데우: 그래서 수신자를 둘로 정해, 둘 다 공개 언론은 아니야. 하나는 직업상 비밀 유지 의무가 있는 이녜스 박사, 다른 하나는 팀장님의 브라질리아 안전 연락처야. 그들이 받고 평가하고 결정하고, 그들 없이는 아무도 아무것도 공개 못 해.
+     타데우: 그래서 수신자를 둘로 정해, 둘 다 공개 언론은 아니야. 하나는 직업상 비밀 유지 의무가 있는 이네스 박사, 다른 하나는 팀장님의 브라질리아 안전 연락처야. 그들이 받고 평가하고 결정하고, 그들 없이는 아무도 아무것도 공개 못 해.
 
 041. KAIO: E a jornalista de Maputo? Ela já tá com os nervos à flor da pele. Se ela receber isso sem aviso, vai querer publicar na hora.
      카이우: 마푸투 기자는? 이미 신경이 곤두서 있어. 경고 없이 이걸 받으면 바로 게재하려 할 거야.
@@ -484,5 +484,5 @@
      자카리아스: 완벽합니다. 바로 당신에게 기대한 말이고, 그래서 저에겐 세상 모든 시간이 있습니다. 좋은 밤 되세요, 멘돈사 씨. 문은 안쪽에 자물쇠가 없지만 걱정 마세요, 바깥쪽에는 두 개 있습니다.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 레안드루 페라스 신분이 12시간도 안 돼 노출(공항 또는 해외 쪽 누출 의심, 출처 미확정). 장부 원본은 교회 성구실 제의 장롱(콘세이상)에 보관, 암호 "o caminho está guardado". 데드맨 스위치(72시간/1주 두 겹, 취소 암호 "O Azulão joga melhor quando chove em Recife", 수신자 이녜스와 엘레나의 브라질리아 연락처). 자카리아스가 "브라질에서 누가 당신이 여기 있는 걸 아는지"를 묻겠다고 한 점.
+- 복선: 레안드루 페라스 신분이 12시간도 안 돼 노출(공항 또는 해외 쪽 누출 의심, 출처 미확정). 장부 원본은 교회 성구실 제의 장롱(콘세이상)에 보관, 암호 "o caminho está guardado". 데드맨 스위치(72시간/1주 두 겹, 취소 암호 "O Azulão joga melhor quando chove em Recife", 수신자 이네스와 엘레나의 브라질리아 연락처). 자카리아스가 "브라질에서 누가 당신이 여기 있는 걸 아는지"를 묻겠다고 한 점.
 - 다음 화로 이어지는 끈: 카이우가 이름(멘돈사)을 불린 채 구금됨, 시설은 표지·직인이 없는 낯선 건물(소유 주체는 미확정). 소지품 압수. 저녁 8시 연락 창구 두절 → 엘레나·타데우의 대응 시작. 음발라와 가족의 안위는 미확인.

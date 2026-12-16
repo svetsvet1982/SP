@@ -276,8 +276,8 @@
 079. KAIO: Oi, meu amor. Eu estou bem, cansado e suado, mas inteiro. O calor aqui é um personagem à parte, e eu estou aprendendo a conversar com ele. E por aí, como foi o dia?
      카이우: 안녕, 내 사랑. 지치고 땀에 젖었지만 멀쩡해. 여기 더위는 별개의 등장인물이라 대화하는 법을 배우고 있어. 거긴 하루 어땠어?
 
-080. LUÍZA: Longo. Os meus alunos estavam estudando a Guerra do Paraguai e um deles perguntou se o general tinha WhatsApp, o que me fez perder uns dez minutos explicando que em mil oitocentos e sessenta e cinco não havia nem eletricidade.
-     루이자: 길었어. 학생들이 파라과이 전쟁을 공부했는데 한 아이가 그 장군에게 왓츠앱이 있었느냐고 물어서 1865년엔 전기조차 없었다는 걸 10분 동안 설명했어.
+080. LUÍZA: Longo. Os meus alunos estavam estudando a Guerra do Paraguai e um deles perguntou se o general tinha Zapzap, o que me fez perder uns dez minutos explicando que em mil oitocentos e sessenta e cinco não havia nem eletricidade.
+     루이자: 길었어. 학생들이 파라과이 전쟁을 공부했는데 한 아이가 그 장군에게 잡잡이 있었느냐고 물어서 1865년엔 전기조차 없었다는 걸 10분 동안 설명했어.
 
 081. KAIO: Esse menino merece um futuro brilhante, porque a pergunta dele é mais criativa do que muita tese de doutorado. Mas me diz uma coisa, o Ícaro apareceu por aí?
      카이우: 그 아이는 빛나는 미래를 가질 자격이 있어. 질문이 웬만한 박사 논문보다 창의적이거든. 그런데 말해 봐, 이카루가 들렀어?

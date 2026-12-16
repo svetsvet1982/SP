@@ -304,8 +304,8 @@
 091. LUÍZA: Aquela guilhotina de papelão foi o ponto alto da minha carreira. Os alunos pararam de mexer no celular por quinze minutos, o que é um feito histórico. O diretor quase me deu um prêmio.
      루이자: 그 종이 단두대는 내 경력의 정점이었어. 학생들이 십오 분 동안 휴대폰을 만지지 않았어, 역사적 업적이지. 교장 선생님이 상을 줄 뻔했어.
 
-092. KAIO: Falando de revolução, o Brasil é o único país onde a revolução começa com um grupo de WhatsApp e termina com um churrasco. Se a gente tivesse a Bastilha aqui, ia ter filé e picanha no dia da tomada.
-     카이우: 혁명 얘기가 나왔으니, 브라질은 혁명이 왓츠앱 단톡방에서 시작해 바비큐로 끝나는 유일한 나라야. 여기에 바스티유가 있었다면 함락 당일에 안심과 피카냐가 나왔을 거야.
+092. KAIO: Falando de revolução, o Brasil é o único país onde a revolução começa com um grupo de Zapzap e termina com um churrasco. Se a gente tivesse a Bastilha aqui, ia ter filé e picanha no dia da tomada.
+     카이우: 혁명 얘기가 나왔으니, 브라질은 혁명이 잡잡 단톡방에서 시작해 바비큐로 끝나는 유일한 나라야. 여기에 바스티유가 있었다면 함락 당일에 안심과 피카냐가 나왔을 거야.
 
 093. ÍCARO: Genial, cunhado! E eu acho que o primeiro cidadão preso seria o que esqueceu de levar o carvão. Aí, sim, haveria um julgamento popular de verdade.
      이카루: 천재적이야, 매형! 첫 번째로 체포될 시민은 숯을 안 가져온 사람일 거고, 그때야말로 진짜 인민재판이 열리겠지.

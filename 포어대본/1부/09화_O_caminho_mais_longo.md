@@ -75,43 +75,43 @@
 
 ### 장면 2 — 브라질리아, ABIN 사무실, 수요일 오전 (마를레니 검사가 티앙에게 일어난 일을 알려 준다)
 016. MARLENE: Bom dia, senhor Kaio, doutora Helena. Desculpem ligar sem avisar, mas tenho uma notícia que não pode esperar.
-     마흘레니: 안녕하세요, 카이우 씨, 엘레나 박사님. 미리 알리지 않고 전화해 죄송하지만 기다릴 수 없는 소식이 있어요.
+     마를레니: 안녕하세요, 카이우 씨, 엘레나 박사님. 미리 알리지 않고 전화해 죄송하지만 기다릴 수 없는 소식이 있어요.
 
 017. HELENA: Bom dia, doutora. Estamos ouvindo, pode falar. Aconteceu alguma coisa com o Tião Furtado?
      엘레나: 안녕하세요, 검사님. 듣고 있어요, 말씀하세요. 티앙 푸르타두에게 무슨 일이 생겼나요?
 
 018. MARLENE: Ele está vivo e bem, fiquem tranquilos. Mas ontem à noite ele me ligou muito nervoso, porque achou uma carta debaixo da porta de casa.
-     마흘레니: 살아 있고 무사하니 안심하세요. 하지만 어젯밤 그가 몹시 불안해하며 전화했어요. 집 문 밑에서 편지를 발견했대요.
+     마를레니: 살아 있고 무사하니 안심하세요. 하지만 어젯밤 그가 몹시 불안해하며 전화했어요. 집 문 밑에서 편지를 발견했대요.
 
 019. KAIO: Uma carta? Escrita à mão ou impressa? E o que dizia, doutora?
      카이우: 편지요? 손으로 쓴 건가요, 인쇄된 건가요? 뭐라고 쓰여 있었죠?
 
 020. MARLENE: Impressa, sem assinatura, com uma frase só: "Quem fala demais perde o emprego, a casa e o sossego." Eu pedi para ele não mexer mais no papel.
-     마흘레니: 인쇄됐고 서명은 없고 문장 하나였어요. "너무 말이 많은 사람은 일자리와 집과 평온을 잃는다." 더 만지지 말라고 했습니다.
+     마를레니: 인쇄됐고 서명은 없고 문장 하나였어요. "너무 말이 많은 사람은 일자리와 집과 평온을 잃는다." 더 만지지 말라고 했습니다.
 
 021. HELENA: Que coisa horrível. É uma ameaça clara, mas não fala nada de violência, a pessoa tem o cuidado de não dar prova.
      엘레나: 끔찍하네요. 명백한 협박이지만 폭력은 언급하지 않았어요. 쓴 사람이 증거를 남기지 않으려고 조심한 거죠.
 
 022. MARLENE: Foi o que eu pensei. Isso mostra que quem escreveu conhece a lei e a rotina do Tião. Ele mora num prédio sem porteiro, o que não ajuda.
-     마흘레니: 저도 그렇게 생각했어요. 쓴 사람이 법과 티앙의 일상을 안다는 뜻이죠. 그는 경비 없는 건물에 살아서 더 안 좋아요.
+     마를레니: 저도 그렇게 생각했어요. 쓴 사람이 법과 티앙의 일상을 안다는 뜻이죠. 그는 경비 없는 건물에 살아서 더 안 좋아요.
 
 023. KAIO: Eu preciso falar com ele, doutora. Ele não atendeu o meu telefone ontem, e agora eu entendo o motivo.
      카이우: 그와 이야기해야 합니다, 검사님. 어제 제 전화를 안 받았는데 이제 이유를 알겠어요.
 
 024. MARLENE: Ele me contou que desligou o celular com medo de rastreamento. Eu disse que isso não funciona, mas ele estava com o coração na mão.
-     마흘레니: 추적이 무서워서 휴대폰을 꺼 놨다고 하더군요. 소용없다고 말했지만 그는 가슴이 조마조마한 상태였어요.
+     마를레니: 추적이 무서워서 휴대폰을 꺼 놨다고 하더군요. 소용없다고 말했지만 그는 가슴이 조마조마한 상태였어요.
 
 025. HELENA: A gente precisa tirar o homem de lá por uns dias, doutora. A senhora tem como arranjar um abrigo seguro em Manaus?
      엘레나: 며칠 동안 그를 거기서 빼내야 해요, 검사님. 마나우스에 안전한 쉼터를 마련해 주실 수 있나요?
 
 026. MARLENE: Tenho um contato na delegacia que me deve um favor, mas é preciso fazer isso sem alarde. Se o inimigo percebe, ele pisa mais forte.
-     마흘레니: 경찰서에 제게 빚진 사람이 있지만 소란 없이 해야 합니다. 상대가 눈치채면 더 세게 누를 테니까요.
+     마를레니: 경찰서에 제게 빚진 사람이 있지만 소란 없이 해야 합니다. 상대가 눈치채면 더 세게 누를 테니까요.
 
 027. KAIO: Concordo. E eu gostaria de falar com o Tião hoje, por um canal seguro, para ele sentir que não está sozinho.
      카이우: 동의합니다. 오늘 보안 채널로 티앙과 이야기해서 혼자가 아니라고 느끼게 해 주고 싶어요.
 
 028. MARLENE: Eu mando o novo número dele agora. Mas, senhor Kaio, cuidado: ele é uma pessoa assustada, e pessoa assustada às vezes muda de ideia.
-     마흘레니: 새 번호를 지금 보내겠습니다. 하지만 카이우 씨, 조심하세요. 겁먹은 사람은 때로 생각을 바꿉니다.
+     마를레니: 새 번호를 지금 보내겠습니다. 하지만 카이우 씨, 조심하세요. 겁먹은 사람은 때로 생각을 바꿉니다.
 
 029. KAIO: Eu sei, doutora. Vou pisar em ovos e não vou forçar nada. A primeira coisa é ouvir.
      카이우: 알아요, 검사님. 아주 조심하고 아무것도 강요하지 않겠습니다. 먼저 들어 주는 거예요.

@@ -2,9 +2,9 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아 ABIN 보안실, 루안다(호텔·옥상 바·창고형 사무실) · 시점/날짜: 4부 3막, 거사 예정일을 앞둔 마지막 주의 며칠
-> - 등장인물: 카이우, 엘레나, 타데우, 네이지 부인(전화), 마테우스 키알라, 이레니 소아리스, 구스타부 "그링고" 페레이라(전화), 발데마르 "밤피루" 크루스(전화), 오레스치스, 루이자(전화)
-> - 난이도: B1 · 첩보 기술: 통신 보안(comunicação segura) — 정해진 짧은 접속 시간창, 일회용 기기 교체, 평시 암구호와 강압 시 암구호(frase de coação)를 따로 두는 방법 · 일상 대화 장면: 장면 2 (어머니와의 전화, 구어체 리듬·축구·종교), 장면 7 (구스타부와의 전화, 포르투뇰 말장난)
-> - 말투·방언 포인트: 카이우는 리우식 구어(caraca, pô, tá ligado), 엘레나는 미나스식("uai", "nó"), 타데우는 페르남부쿠식("visse?", "oxente", "arretado"). 구스타부는 아르헨티나 억양의 포르투갈어로 가끔 스페인어 단어가 섞인다(포르투뇰).
+> - 등장인물: 카이우, 엘레나, 타데우, 네이지 부인(전화), 마테우스 키알라, 이레니 소아리스, 그링고 "그링고" 페레이라(전화), 발데마르 "밤피루" 크루스(전화), 오레스치스, 루이자(전화)
+> - 난이도: B1 · 첩보 기술: 통신 보안(comunicação segura) — 정해진 짧은 접속 시간창, 일회용 기기 교체, 평시 암구호와 강압 시 암구호(frase de coação)를 따로 두는 방법 · 일상 대화 장면: 장면 2 (어머니와의 전화, 구어체 리듬·축구·종교), 장면 7 (그링고와의 전화, 포르투뇰 말장난)
+> - 말투·방언 포인트: 카이우는 리우식 구어(caraca, pô, tá ligado), 엘레나는 미나스식("uai", "nó"), 타데우는 페르남부쿠식("visse?", "oxente", "arretado"). 그링고는 아르헨티나 억양의 포르투갈어로 가끔 스페인어 단어가 섞인다(포르투뇰).
 
 ## 핵심 표현
 - **cair a ficha** — (뒤늦게) 상황이 이해되다, 깨닫다
@@ -150,7 +150,7 @@
      카이우: 적어 두죠. 그리고 돈은 어디서 나가나요? 제 쪽에 계좌를 준비해 두라고 알려야 하는데, 안 그러면 송금이 중간에 걸립니다.
 
 041. MATEUS: Não vai sair de Luanda, isso eu garanto. O senhor Gustavo, o argentino, é quem organiza a passagem do dinheiro por Buenos Aires. O resto o senhor vai ter que ouvir dele.
-     마테우스: 루안다에서는 나가지 않아요, 그건 보장합니다. 아르헨티나 사람 구스타부 씨가 부에노스아이레스를 거치는 자금 이동을 조직해요. 나머지는 그에게서 들으셔야 합니다.
+     마테우스: 루안다에서는 나가지 않아요, 그건 보장합니다. 아르헨티나 사람 그링고 씨가 부에노스아이레스를 거치는 자금 이동을 조직해요. 나머지는 그에게서 들으셔야 합니다.
 
 042. KAIO: Perfeito, já ajudou bastante. E agora, só pra amenizar o clima, me conta uma coisa leve: em Luanda, qual é o prato que o senhor recomenda pra quem quer comer bem sem passar mal?
      카이우: 완벽해요, 많이 도움이 됐어요. 분위기도 풀 겸 가벼운 질문 하나 할게요. 루안다에서 탈 없이 맛있게 먹으려면 어떤 요리를 추천하세요?
@@ -284,40 +284,40 @@
 083. ORESTES: Que isso, minha filha. A gente existe pra isso: pra segurar a corda um do outro. Agora vá, e diga ao Kaio que o velho Orestes mandou um abraço e um provérbio atrasado.
      오레스치스: 별말을. 우린 그러려고 있는 거야, 서로의 밧줄을 잡아 주려고. 이제 가 보고, 카이우에게 늙은 오레스치스가 포옹과 한 박자 늦은 격언을 보냈다고 전해 줘.
 
-### 장면 7 — 루안다, 호텔 방 — 저녁 (부에노스아이레스의 구스타부가 전화로 카이우를 초대한다)
+### 장면 7 — 루안다, 호텔 방 — 저녁 (부에노스아이레스의 그링고가 전화로 카이우를 초대한다)
 
 084. GRINGO: Alô, don Caio, aqui é o Gustavo, o argentino do asado. Perdoe o telefone, que o meu português sai pior quando a linha é ruim, y cuando estoy nervioso me sale todo mezclado.
-     구스타부: 여보세요, 카이우 선생님, 아사도에서 만난 아르헨티나 사람 구스타부입니다. 전화로 해서 죄송해요, 선이 나쁠수록 제 포르투갈어가 더 엉망이 되고, 긴장하면 전부 뒤섞여서요.
+     그링고: 여보세요, 카이우 선생님, 아사도에서 만난 아르헨티나 사람 그링고입니다. 전화로 해서 죄송해요, 선이 나쁠수록 제 포르투갈어가 더 엉망이 되고, 긴장하면 전부 뒤섞여서요.
 
 085. KAIO: Fica à vontade, Gustavo, eu entendo o seu portunhol melhor do que o meu cunhado entende a tabela do campeonato. O Mateus disse que o senhor organiza a passagem do dinheiro, é verdade?
-     카이우: 편하게 하세요, 구스타부 씨. 제 처남이 리그 순위표를 이해하는 것보다 당신의 포르투뇰을 더 잘 이해하니까요. 마테우스 씨 말로는 자금 이동을 조직하신다던데 맞나요?
+     카이우: 편하게 하세요, 그링고 씨. 제 처남이 리그 순위표를 이해하는 것보다 당신의 포르투뇰을 더 잘 이해하니까요. 마테우스 씨 말로는 자금 이동을 조직하신다던데 맞나요?
 
 086. GRINGO: É verdade, pero eu não gosto de falar dessas cosas por telefone. Por isso eu quero convidar o senhor pra voltar a Buenos Aires, porque a parcela passa por aqui. Um café, uma carne boa, e eu mostro todos os papéis com calma.
-     구스타부: 맞아요, 하지만 이런 건 전화로 얘기하기 싫습니다. 그래서 부에노스아이레스로 다시 초대하고 싶어요, 지급분이 이쪽을 지나가거든요. 커피 한잔, 좋은 고기, 그리고 서류 전부를 차분히 보여 드리죠.
+     그링고: 맞아요, 하지만 이런 건 전화로 얘기하기 싫습니다. 그래서 부에노스아이레스로 다시 초대하고 싶어요, 지급분이 이쪽을 지나가거든요. 커피 한잔, 좋은 고기, 그리고 서류 전부를 차분히 보여 드리죠.
 
 087. KAIO: Carne boa me convence rápido. Mas eu preciso saber se a viagem é necessária, porque a minha agenda está apertada e a passagem não sai barata. O senhor não pode mandar tudo por um portador de confiança?
      카이우: 좋은 고기라면 금방 설득되죠. 하지만 일정이 빡빡하고 항공권도 싸지 않아서 출장이 꼭 필요한지 알아야 해요. 믿을 만한 인편으로 보내 주실 수는 없나요?
 
 088. GRINGO: Portador de confiança é uma contradição, don Caio, e eu aprendi isso com a vida. Se o dinheiro viaja, eu quero ver o rosto de quem recebe. Aqui nós trabalhamos olho no olho.
-     구스타부: 믿을 만한 인편이란 모순이에요, 카이우 선생님. 인생에서 배웠습니다. 돈이 이동하면 받는 사람의 얼굴을 보고 싶어요. 우린 눈을 마주 보고 일합니다.
+     그링고: 믿을 만한 인편이란 모순이에요, 카이우 선생님. 인생에서 배웠습니다. 돈이 이동하면 받는 사람의 얼굴을 보고 싶어요. 우린 눈을 마주 보고 일합니다.
 
 089. KAIO: Respeito o método. E o senhor Valdemar, vai estar presente nesse encontro? Eu prefiro saber de antemão com quem vou sentar à mesa, que nem eu nem o meu patrocinador gostamos de surpresas.
      카이우: 그 방식은 존중합니다. 발데마르 씨도 그 만남에 오나요? 누구와 한 식탁에 앉을지 미리 알고 싶어요. 저도 후원자도 깜짝 놀라는 걸 싫어하거든요.
 
 090. GRINGO: O Valdemar vai estar, sim, mas ele prefere que a conversa comece comigo. Ele tem fama de duro, mas é só um homem que não perdoa erro, e erro, nesse negócio, é tudo o que mata a gente.
-     구스타부: 발데마르도 올 겁니다만 대화는 제가 먼저 시작하길 원해요. 엄격하다고 소문났지만 실수를 용서하지 않는 사람일 뿐이고, 이 일에서 실수는 우리를 죽이는 전부죠.
+     그링고: 발데마르도 올 겁니다만 대화는 제가 먼저 시작하길 원해요. 엄격하다고 소문났지만 실수를 용서하지 않는 사람일 뿐이고, 이 일에서 실수는 우리를 죽이는 전부죠.
 
 091. KAIO: Concordo plenamente com ele nessa parte. Bom, então eu aceito o convite. Mas me diga, Gustavo: é verdade que em Buenos Aires o futebol é mais respeitado que o governo?
-     카이우: 그 점은 전적으로 동의해요. 좋아요, 초대를 받아들이겠습니다. 그런데 말해 봐요, 구스타부. 부에노스아이레스에선 축구가 정부보다 더 존중받는다는 게 사실이에요?
+     카이우: 그 점은 전적으로 동의해요. 좋아요, 초대를 받아들이겠습니다. 그런데 말해 봐요, 그링고. 부에노스아이레스에선 축구가 정부보다 더 존중받는다는 게 사실이에요?
 
 092. GRINGO: Ha ha, é a pura verdade! Lá o presidente muda a cada quatro anos, mas o time do coração a gente mantém até o fim da vida, mesmo quando perde. O seu Azulão ainda lhe dá desgosto?
-     구스타부: 하하, 순수한 진실입니다! 거기선 대통령은 사 년마다 바뀌어도 마음의 팀은 죽을 때까지 지켜요, 져도요. 선생님의 아줄랑은 여전히 속을 썩이나요?
+     그링고: 하하, 순수한 진실입니다! 거기선 대통령은 사 년마다 바뀌어도 마음의 팀은 죽을 때까지 지켜요, 져도요. 선생님의 아줄랑은 여전히 속을 썩이나요?
 
 093. KAIO: Tijuca Atlético, o Azulão. É um time que só me dá desgosto, mas desgosto fiel. Eu acho que é por isso que a gente se entende, Gustavo: nós dois torcemos por quem a gente não escolheu.
-     카이우: 티주카 아틀레치쿠, 아줄랑이에요. 속상한 일만 주는 팀이지만 충실하게 속상하죠. 그래서 우리가 말이 통하는 것 같아요, 구스타부. 둘 다 선택하지 않은 팀을 응원하니까요.
+     카이우: 티주카 아틀레치쿠, 아줄랑이에요. 속상한 일만 주는 팀이지만 충실하게 속상하죠. 그래서 우리가 말이 통하는 것 같아요, 그링고. 둘 다 선택하지 않은 팀을 응원하니까요.
 
 094. GRINGO: Qué frase linda, don Caio. Eu mando os detalhes do voo por um canal seguro amanhã. Hasta pronto, e não esqueça de levar apetite, que a parrilla aqui não perdoa quem come pouco.
-     구스타부: 멋진 말이네요, 카이우 선생님. 내일 안전한 경로로 비행 정보를 보내겠습니다. 곧 뵙죠, 식욕을 가져오세요, 여기 파리야는 적게 먹는 사람을 용서하지 않아요.
+     그링고: 멋진 말이네요, 카이우 선생님. 내일 안전한 경로로 비행 정보를 보내겠습니다. 곧 뵙죠, 식욕을 가져오세요, 여기 파리야는 적게 먹는 사람을 용서하지 않아요.
 
 ### 장면 8 — 루안다, 호텔 방 — 밤 8시 (두 번째 시간창에 예정에 없던 전화가 걸려 온다)
 
@@ -325,43 +325,43 @@
      카이우: 안녕하세요, 타데우 박사님. 창고 사람들이 안부를 전했고, 저녁이 좋았다는 말씀만 드리려 전화했어요, 새 일은 없습니다.
 
 096. VAMPIRO: Boa noite, doutor Caio. Quem fala aqui não é o doutor Tadeu, seja lá quem ele for. Aqui é o Valdemar Cruz, o do asado, e eu acho que o senhor discou o número errado.
-     발데마르: 안녕하세요, 카이우 박사님. 말씀하시는 쪽은 타데우 박사가 아니고, 그가 누구든 말이죠. 아사도에서 뵌 발데마르 크루스입니다, 번호를 잘못 거신 것 같군요.
+     밤피루: 안녕하세요, 카이우 박사님. 말씀하시는 쪽은 타데우 박사가 아니고, 그가 누구든 말이죠. 아사도에서 뵌 발데마르 크루스입니다, 번호를 잘못 거신 것 같군요.
 
 097. KAIO: Senhor Valdemar, que surpresa agradável. Eu devo ter confundido os números, esses aparelhos descartáveis parecem todos iguais. O senhor está bem? A voz está diferente.
      카이우: 발데마르 씨, 반가운 놀람이군요. 번호를 헷갈렸나 봐요, 이 일회용 기기들은 다 똑같아 보여서요. 괜찮으세요? 목소리가 달라 보입니다.
 
 098. VAMPIRO: Estou ótimo. Só estou curioso. O Mateus me contou que o senhor fez perguntas sobre os kits médicos, e eu fico pensando por que um homem de logística se interessa tanto por torniquete.
-     발데마르: 아주 좋습니다. 그냥 궁금해서요. 마테우스가 의료 키트에 대해 질문하셨다고 하던데, 물류 하는 분이 왜 지혈대에 그렇게 관심 있는지 생각 중이었어요.
+     밤피루: 아주 좋습니다. 그냥 궁금해서요. 마테우스가 의료 키트에 대해 질문하셨다고 하던데, 물류 하는 분이 왜 지혈대에 그렇게 관심 있는지 생각 중이었어요.
 
 099. KAIO: Curiosidade de comprador, senhor Valdemar. Se o material é de risco, o seguro sobe, e se o seguro sobe, o meu cliente reclama. O pessoal do depósito mandou lembranças, a propósito.
      카이우: 구매자의 호기심이죠, 발데마르 씨. 자재가 위험하면 보험료가 오르고 그러면 고객이 항의합니다. 참고로 창고 사람들이 안부를 전했어요.
 
 100. VAMPIRO: "Mandou lembranças", o senhor diz. Engraçado, é uma frase tão bem ensaiada. O senhor costuma ensaiar tanto assim as suas conversas de negócio? Isso é raro entre homens ocupados.
-     발데마르: '안부를 전했다'라, 하시는군요. 재밌네요, 참 잘 연습된 문장이에요. 사업 대화를 이렇게까지 연습하십니까? 바쁜 사람들 사이엔 드문 일인데요.
+     밤피루: '안부를 전했다'라, 하시는군요. 재밌네요, 참 잘 연습된 문장이에요. 사업 대화를 이렇게까지 연습하십니까? 바쁜 사람들 사이엔 드문 일인데요.
 
 101. KAIO: É mania de quem viaja muito e cansa de explicar a mesma coisa. Eu repito as frases porque o meu inglês e o meu português se misturam quando estou cansado. Pode perguntar o que quiser.
      카이우: 자주 다니면서 같은 설명을 하다 지친 사람의 버릇이에요. 피곤하면 영어와 포르투갈어가 섞여서 문장을 반복하게 됩니다. 뭐든 물어보세요.
 
 102. VAMPIRO: Pergunto uma só coisa: o senhor tem a mania de ligar pro seu próprio chefe, ou o senhor tem medo de que eu o escute? Porque um homem honesto não precisa de janelas de quatro minutos.
-     발데마르: 딱 하나만 묻죠. 당신은 자기 상사에게 전화하는 버릇이 있습니까, 아니면 제가 듣는 게 두렵습니까? 정직한 사람은 4분짜리 창이 필요 없으니까요.
+     밤피루: 딱 하나만 묻죠. 당신은 자기 상사에게 전화하는 버릇이 있습니까, 아니면 제가 듣는 게 두렵습니까? 정직한 사람은 4분짜리 창이 필요 없으니까요.
 
 103. KAIO: O meu chefe é um homem difícil, senhor Valdemar, e cada minuto que eu gasto no telefone com ele custa uma bronca. Quatro minutos é o que eu aguento. O senhor devia ter um assim.
      카이우: 제 상사는 까다로운 분이라 통화 일 분마다 꾸중을 듣습니다. 4분이 제가 견딜 한계예요. 당신도 그런 분이 계시면 좋을 텐데요.
 
 104. VAMPIRO: Eu tenho. E ele me paga pra desconfiar de gente simpática. Boa noite, doutor Caio. Nos vemos de novo em Buenos Aires. E se eu fosse o senhor, trocaria o aparelho antes do amanhecer.
-     발데마르: 있죠. 그리고 그는 친절한 사람을 의심하라고 제게 돈을 줍니다. 안녕히 주무세요, 카이우 박사님. 부에노스아이레스에서 다시 봅시다. 제가 당신이라면 동틀 전에 기기를 바꾸겠어요.
+     밤피루: 있죠. 그리고 그는 친절한 사람을 의심하라고 제게 돈을 줍니다. 안녕히 주무세요, 카이우 박사님. 부에노스아이레스에서 다시 봅시다. 제가 당신이라면 동틀 전에 기기를 바꾸겠어요.
 
 105. KAIO: Boa noite, senhor Valdemar. Eu troco sim, os aparelhos baratos quebram rápido. Desculpe a confusão, e o pessoal do depósito mandou lembranças pro senhor também.
      카이우: 안녕히 주무세요, 발데마르 씨. 바꾸죠, 싼 기기는 금방 망가지니까요. 혼선 죄송합니다, 창고 사람들이 당신께도 안부를 전했어요.
 
 106. VAMPIRO: Guarde as lembranças pra quem precisar delas, doutor. Eu estou bem servido de lembranças, e de memória também.
-     발데마르: 안부는 필요한 사람을 위해 아껴 두세요, 박사님. 저는 안부도 기억도 충분하니까요.
+     밤피루: 안부는 필요한 사람을 위해 아껴 두세요, 박사님. 저는 안부도 기억도 충분하니까요.
 
 107. KAIO: Entendido. Se o senhor me der licença, eu vou descansar, que amanhã o dia vai ser comprido. Até Buenos Aires.
      카이우: 알겠습니다. 실례하겠습니다, 내일 하루가 길 테니 쉬어야겠어요. 부에노스아이레스에서 뵙죠.
 
 108. VAMPIRO: Até lá. E, doutor, nunca ligue pro mesmo número duas vezes seguidas. Quem repete a rotina deixa um mapa pra quem sabe ler.
-     발데마르: 그때 뵙죠. 그리고 박사님, 같은 번호에 연달아 두 번 걸지 마세요. 일과를 반복하는 사람은 읽을 줄 아는 사람에게 지도를 남깁니다.
+     밤피루: 그때 뵙죠. 그리고 박사님, 같은 번호에 연달아 두 번 걸지 마세요. 일과를 반복하는 사람은 읽을 줄 아는 사람에게 지도를 남깁니다.
 
 109. KAIO: Obrigado pela dica, senhor Valdemar. É a melhor aula de logística que eu recebo nesta semana, e de graça.
      카이우: 조언 고맙습니다, 발데마르 씨. 이번 주에 받은 최고의 물류 수업이네요, 공짜로요.
@@ -431,8 +431,8 @@
      타데우: 비상 채널로 암호화 메시지 수신. '부에노스아이레스 출장 승인. 밤피루가 다시 직접 만나기를 원하고 지급분은 사흘 뒤 그곳을 지나감. 같은 번호에 두 번 걸지 말 것.'
 
 130. KAIO: Entendido, Tadeu. Acabei de escutar a mesma frase da boca do próprio Vampiro, só que ele disse com mais veneno. Embarco na primeira ligação com o Gustavo. Vou fechar o canal agora.
-     카이우: 알겠어요, 타데우. 방금 밤피루 본인 입에서 같은 문장을 들었는데, 그는 더 독하게 말했어요. 구스타부와 첫 연락이 되는 대로 출발합니다. 이제 채널을 닫을게요.
+     카이우: 알겠어요, 타데우. 방금 밤피루 본인 입에서 같은 문장을 들었는데, 그는 더 독하게 말했어요. 그링고와 첫 연락이 되는 대로 출발합니다. 이제 채널을 닫을게요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 발데마르가 일회용 기기의 번호를 알고 있었다 → 내부 유출 가능성(타데우의 조용한 감사). 이레니는 키트 50개의 용도와 '출발 지점'을 알고 불편해한다(전향 가능성). 오레스치스가 세부 사항을 유난히 자세히 묻는다. 구스타부가 부에노스아이레스 초대와 지급분 경유 3일 전 일정을 제시.
-- 다음 화로 이어지는 끈: 카이우의 부에노스아이레스 출장, 감시탐지 경로와 발데마르·구스타부와의 대면, 이레니의 결정.
+- 복선: 발데마르가 일회용 기기의 번호를 알고 있었다 → 내부 유출 가능성(타데우의 조용한 감사). 이레니는 키트 50개의 용도와 '출발 지점'을 알고 불편해한다(전향 가능성). 오레스치스가 세부 사항을 유난히 자세히 묻는다. 그링고가 부에노스아이레스 초대와 지급분 경유 3일 전 일정을 제시.
+- 다음 화로 이어지는 끈: 카이우의 부에노스아이레스 출장, 감시탐지 경로와 발데마르·그링고와의 대면, 이레니의 결정.

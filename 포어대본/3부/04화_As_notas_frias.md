@@ -4,7 +4,7 @@
 > - 무대: 상루이스(마라냥)의 하숙집, 변두리 상가, 빵집, 카페 · 시점/날짜: 3부 1막 후반, 화요일 아침부터 밤까지
 > - 등장인물: KAIO, VERA LÚCIA, DONA RAIMUNDA, TADEU(화상), HELENA(전화), CÁSSIO RANGEL, DONA NEIDE(전화), SEU JACINTO(상가 관리인, 단역)
 > - 난이도: B1- · 첩보 기술: 증거 보관 기록(cadeia de custódia) — 받은 서류마다 날짜·시간·인수인계·상태를 적고 사진과 봉인으로 남겨, 나중에 법정에서 증거로 인정받게 하는 방법 · 일상 대화 장면: 장면 5(점심, 구어체 리듬·정치 농담), 장면 8(어머니 전화, 축구·종교·음식)
-> - 말투·방언 포인트: 라이문다는 마라냥 억양("égua" 정도의 가벼운 북동부 느낌), 엘레나는 미나스("uai", "trem"), 타데우는 페르남부쿠("oxente", "visse?"), 카이우는 리우("caraca", "pô", "tá ligado")
+> - 말투·방언 포인트: 하이문다는 마라냥 억양("égua" 정도의 가벼운 북동부 느낌), 엘레나는 미나스("uai", "trem"), 타데우는 페르남부쿠("oxente", "visse?"), 카이우는 리우("caraca", "pô", "tá ligado")
 
 ## 핵심 표현
 - **nota fria** — 가짜(허위) 송장·세금계산서. 실제 거래 없이 서류만 만든 것
@@ -25,15 +25,15 @@
 
 ## 대본
 
-### 장면 1 — 상루이스, 라이문다 부인의 하숙집 식당, 아침 (아침상 앞에서 하루 계획을 이야기한다)
+### 장면 1 — 상루이스, 하이문다 부인의 하숙집 식당, 아침 (아침상 앞에서 하루 계획을 이야기한다)
 001. RAIMUNDA: Bom dia, gente! Hoje tem tapioca com coco, tem cuxá de ontem e tem café fresquinho. Quem dormiu mal pode falar agora, porque eu tenho remédio pra tudo: um cafezinho bem forte.
-     라이문다: 좋은 아침이에요, 여러분! 오늘은 코코넛 타피오카랑 어제 만든 쿠샤, 갓 내린 커피가 있어요. 잠을 설친 사람은 지금 말해요, 나한테 만병통치약이 있거든요. 아주 진한 커피 한 잔이요.
+     하이문다: 좋은 아침이에요, 여러분! 오늘은 코코넛 타피오카랑 어제 만든 쿠샤, 갓 내린 커피가 있어요. 잠을 설친 사람은 지금 말해요, 나한테 만병통치약이 있거든요. 아주 진한 커피 한 잔이요.
 
 002. KAIO: Dona Raimunda, eu dormi mal, sim. O ventilador do meu quarto faz um barulho que parece um avião pousando. Mas o café já está me deixando mais gente.
-     카이우: 라이문다 부인, 저 잘 못 잤어요. 제 방 선풍기가 비행기 착륙하는 소리를 내거든요. 그래도 커피 덕에 벌써 사람 꼴이 돼 가네요.
+     카이우: 하이문다 부인, 저 잘 못 잤어요. 제 방 선풍기가 비행기 착륙하는 소리를 내거든요. 그래도 커피 덕에 벌써 사람 꼴이 돼 가네요.
 
 003. RAIMUNDA: Ah, meu filho, esse ventilador é velho de guerra, mas ele nunca me abandonou. Eu mando o Zequinha olhar ele hoje. Você vai querer ovo mexido também?
-     라이문다: 아이고, 그 선풍기는 늙은 전우예요, 그래도 나를 한 번도 버린 적이 없지요. 오늘 제키뇨한테 봐 달라고 할게요. 달걀 스크램블도 드실래요?
+     하이문다: 아이고, 그 선풍기는 늙은 전우예요, 그래도 나를 한 번도 버린 적이 없지요. 오늘 제키뇨한테 봐 달라고 할게요. 달걀 스크램블도 드실래요?
 
 004. KAIO: Quero, sim, obrigado. Aqui no Maranhão a gente come muito melhor do que no Rio. Lá, eu como pão com manteiga em pé, no balcão, e ainda acho que é um café da manhã.
      카이우: 네, 주세요, 고맙습니다. 마라냥에서는 리우보다 훨씬 잘 먹네요. 리우에서는 서서 카운터에 기대어 버터 바른 빵을 먹고도 그걸 아침 식사라고 생각하거든요.
@@ -42,25 +42,25 @@
      베라: 좋은 아침. 서서 먹는 빵은 당신이나 가져요, 카이우. 이곳 출신인 저한테는 타피오카 없는 아침은 그냥 슬픈 간식일 뿐이에요.
 
 006. RAIMUNDA: Isso mesmo, doutora! Você fala como uma maranhense de verdade. E o carioca aqui, ó, tem cara de quem trabalha muito e come pouco. Isso não está certo.
-     라이문다: 맞아요, 박사님! 진짜 마라냥 사람처럼 말씀하시네요. 그리고 여기 이 카리오카는 일은 많이 하고 먹는 건 적은 얼굴이에요. 그건 옳지 않아요.
+     하이문다: 맞아요, 박사님! 진짜 마라냥 사람처럼 말씀하시네요. 그리고 여기 이 카리오카는 일은 많이 하고 먹는 건 적은 얼굴이에요. 그건 옳지 않아요.
 
 007. KAIO: A senhora está certa, mas hoje a gente vai trabalhar bastante. A doutora Vera trouxe uma pilha de papéis, e eu preciso de energia pra ler tudo isso.
      카이우: 부인 말씀이 맞아요, 그런데 오늘은 우리 일이 꽤 많아요. 베라 박사님이 서류를 산더미처럼 가져오셨고, 그걸 다 읽으려면 힘이 필요하거든요.
 
 008. RAIMUNDA: Papéis de quê, se não for indiscrição? Eu sempre pergunto, porque aqui na pensão tem hóspede que some e deixa uma conta enorme pra pagar.
-     라이문다: 무슨 서류인지 물어봐도 실례가 아니라면요? 전 항상 물어봐요, 이 하숙집에는 큰 숙박비를 남기고 사라지는 손님도 있었거든요.
+     하이문다: 무슨 서류인지 물어봐도 실례가 아니라면요? 전 항상 물어봐요, 이 하숙집에는 큰 숙박비를 남기고 사라지는 손님도 있었거든요.
 
 009. VERA: Não se preocupe, Dona Raimunda. Somos consultores. A gente está olhando as contas de uma empresa de serviços daqui, e vai ficar uns dias para terminar o trabalho.
-     베라: 걱정 마세요, 라이문다 부인. 우리는 컨설턴트예요. 이곳 서비스 회사의 장부를 살펴보는 중이고, 일을 끝내려면 며칠 더 있을 거예요.
+     베라: 걱정 마세요, 하이문다 부인. 우리는 컨설턴트예요. 이곳 서비스 회사의 장부를 살펴보는 중이고, 일을 끝내려면 며칠 더 있을 거예요.
 
 010. RAIMUNDA: Consultores... Meu falecido marido dizia que consultor é uma pessoa que pega o seu relógio e depois te diz que horas são. Mas vocês pagam em dia, então eu gosto.
-     라이문다: 컨설턴트라... 돌아가신 남편은 컨설턴트가 내 시계를 뺏어 가서는 몇 시인지 알려 주는 사람이라고 했어요. 하지만 두 분은 숙박비를 제때 내니까 좋아요.
+     하이문다: 컨설턴트라... 돌아가신 남편은 컨설턴트가 내 시계를 뺏어 가서는 몇 시인지 알려 주는 사람이라고 했어요. 하지만 두 분은 숙박비를 제때 내니까 좋아요.
 
 011. KAIO: Boa piada, a gente aceita. E a senhora pode ficar tranquila, que a nossa conta só aumenta com a tapioca, mais nada.
      카이우: 좋은 농담이네요, 받아들일게요. 그리고 안심하세요, 저희 숙박비는 타피오카 때문에만 늘어날 테니까요, 다른 건 없어요.
 
 012. RAIMUNDA: Então coma, meu filho, que eu vou lá dentro ver se o Zequinha já acordou. Aquele menino dorme mais que um gato de padaria.
-     라이문다: 그럼 드세요, 아드님, 난 안에 가서 제키뇨가 일어났는지 볼게요. 그 애는 빵집 고양이보다 더 많이 자요.
+     하이문다: 그럼 드세요, 아드님, 난 안에 가서 제키뇨가 일어났는지 볼게요. 그 애는 빵집 고양이보다 더 많이 자요.
 
 013. VERA: Ela é uma figura. Mas, falando sério, Kaio, ontem à noite eu fiquei acordada até tarde e acho que encontrei algo importante nas notas da Norte Óleo Serviços.
      베라: 대단한 분이에요. 그런데 진지하게 말하면, 카이우, 어젯밤 늦게까지 안 자고 있다가 노르치 오레우 서비스의 송장들에서 중요한 걸 찾은 것 같아요.
@@ -127,7 +127,7 @@
      카이우: 그러니까 오류에도 방향이 있군요. 모든 오류가 같은 자금 유출을 가리키면 그건 부주의가 아니라 설계고요.
 
 034. VERA: Isso mesmo, você aprende rápido. Agora eu fecho os três envelopes, passo a fita, assino a aba e guardo a ficha junto. Daqui a pouco o Tadeu liga, e eu não quero que a Dona Raimunda entre e encontre o quarto parecendo uma repartição.
-     베라: 바로 그거예요, 빨리 배우네요. 이제 봉투 셋을 닫고 테이프를 붙이고 봉인 부분에 서명하고 카드를 함께 보관해요. 곧 타데우가 전화할 텐데 라이문다 부인이 들어와서 방이 관공서처럼 보이는 건 싫어요.
+     베라: 바로 그거예요, 빨리 배우네요. 이제 봉투 셋을 닫고 테이프를 붙이고 봉인 부분에 서명하고 카드를 함께 보관해요. 곧 타데우가 전화할 텐데 하이문다 부인이 들어와서 방이 관공서처럼 보이는 건 싫어요.
 
 035. KAIO: Boa ideia. Eu coloco tudo dentro da mochila e deixo só a garrafa de água em cima da mesa. Pra todo mundo que entrar, somos dois turistas sem imaginação.
      카이우: 좋은 생각이에요. 전부 배낭에 넣고 물병만 탁자에 둘게요. 들어오는 누구에게나 우린 상상력 없는 관광객 둘이죠.

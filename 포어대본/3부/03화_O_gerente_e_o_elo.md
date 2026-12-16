@@ -2,7 +2,7 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 상루이스 시장·경제학부 빈 교실·화상 보안 통화·카페·대학 강당·마을 연습장·성당 앞 광장  · 시점/날짜: 2화 다음 화요일 새벽부터 토요일 저녁까지
-> - 등장인물: KAIO MENDONÇA(위장 이름 CARLOS MEDEIROS), DRA. VERA LÚCIA AMORIM, DAVI AMORIM(베라의 조카, 28세, 회계사, 단역), CÁSSIO RANGEL, HELENA DUARTE, TADEU BARROS, DONA RAIMUNDA, NANDO(라이문다의 조카, 오토바이 택시 기사, 단역), DONA ZEFA(시장 상인, 단역)
+> - 등장인물: KAIO MENDONÇA(위장 이름 CARLOS MEDEIROS), DRA. VERA LÚCIA AMORIM, DAVI AMORIM(베라의 조카, 28세, 회계사, 단역), CÁSSIO RANGEL, HELENA DUARTE, TADEU BARROS, DONA RAIMUNDA, NANDO(하이문다의 조카, 오토바이 택시 기사, 단역), DONA ZEFA(시장 상인, 단역)
 > - 난이도: B1- · 첩보 기술: 정보원 관리(gestão de fonte) — 겁먹은 내부자를 처음 대할 때 속도는 정보원이 정하게 하고, 지킬 수 있는 약속만 하며, 늘 빠져나갈 길을 열어 두는 방식 · 일상 대화 장면: 장면 5(마을 연습장에서 부바 메우 보이 준비와 신앙, 존중하는 톤), 장면 1(시장 상인과 구어체 수다)
 > - 말투·방언 포인트: 마라냥 사람들의 느긋한 억양과 "meu fi", 카시우는 신중하고 공손한 은행원 어투(말끝 흐림), 타데우는 페르남부쿠식("oxente", "visse?"), 엘레나는 미나스식("uai", "trem", "nó"), 카이우는 카리오카식("caraca", "pô", "bora").
 
@@ -29,10 +29,10 @@
 
 ### 장면 1 — 화요일 새벽 5시 40분, 하숙집 뒷문과 중앙 시장 (경로를 바꿔 미행을 가려낸다)
 001. RAIMUNDA: Meu fi, a porta dos fundos tá destrancada, e o meu sobrinho Nando já está na esquina com a moto. Ele não pergunta nada, é de confiança. Vai por dentro do mercado, que a essa hora só tem peixeiro e padeiro, e todo mundo conhece todo mundo.
-     라이문다: 젊은이, 뒷문은 열려 있고 조카 난두가 벌써 모퉁이에서 오토바이로 기다려요. 아무것도 묻지 않고 믿을 만하죠. 시장 안으로 가요, 이 시간엔 생선 장수와 빵집 사람뿐이고 다들 서로 아니까요.
+     하이문다: 젊은이, 뒷문은 열려 있고 조카 난두가 벌써 모퉁이에서 오토바이로 기다려요. 아무것도 묻지 않고 믿을 만하죠. 시장 안으로 가요, 이 시간엔 생선 장수와 빵집 사람뿐이고 다들 서로 아니까요.
 
 002. KAIO: Obrigado, dona Raimunda. Hoje eu vou fazer uma rota de verificação, quer dizer, um caminho em que eu pare, volte e mude de direção, pra ver se alguém está me acompanhando. Parece teatro, mas é a forma mais barata de ficar tranquilo.
-     카이우: 감사합니다, 라이문다 부인. 오늘은 검증 경로를 돌 거예요. 멈췄다가 돌아오고 방향을 바꾸면서 누가 따라오는지 확인하는 거죠. 연극 같지만 마음 편해지는 가장 싼 방법이에요.
+     카이우: 감사합니다, 하이문다 부인. 오늘은 검증 경로를 돌 거예요. 멈췄다가 돌아오고 방향을 바꾸면서 누가 따라오는지 확인하는 거죠. 연극 같지만 마음 편해지는 가장 싼 방법이에요.
 
 003. NANDO: Bom dia, doutor. Minha tia me disse pra te levar onde o senhor mandar. Só uma coisa, eu não gosto de carro branco, que ontem tinha um parado na rua de trás com o motor ligado, e ninguém dentro fumando.
      난두: 안녕하세요, 선생님. 이모가 가라는 데로 모시라고 했어요. 한 가지만요, 흰 차는 싫어요. 어제 뒷길에 엔진을 켠 채 서 있었는데 안에서 담배 피우는 사람도 없었거든요.
@@ -223,9 +223,9 @@
 064. VERA: Obrigada, Davi. Esse favor eu não esqueço. E, meu sobrinho, se alguém perguntar sobre isso, você nunca esteve aqui hoje. Foi pra pegar uma xerox de balanço, só isso.
      베라: 고마워, 다비. 이 부탁은 잊지 않을게. 그리고 조카야, 누가 이것에 대해 물으면 오늘 여기 온 적 없는 거야. 결산서 복사본을 가지러 왔을 뿐이야.
 
-### 장면 5 — 수요일 저녁 7시, 라이문다 동네의 마을 연습장 (부바 메우 보이 준비와 신앙 이야기)
+### 장면 5 — 수요일 저녁 7시, 하이문다 동네의 마을 연습장 (부바 메우 보이 준비와 신앙 이야기)
 065. RAIMUNDA: Entra, meu fi, entra, que o ensaio vai começar e o seu lugar tá guardado perto da fogueira. Olha, esse é o meu irmão Anastácio, que faz o Pai Francisco, e essa é a minha cunhada Lourdes, que cuida das fitas.
-     라이문다: 들어와요, 젊은이, 연습이 곧 시작하고 모닥불 옆에 자리를 맡아 뒀어요. 이쪽은 파이 프란시스쿠 역을 하는 내 오빠 아나스타시우, 이쪽은 리본을 맡은 올케 루르드예요.
+     하이문다: 들어와요, 젊은이, 연습이 곧 시작하고 모닥불 옆에 자리를 맡아 뒀어요. 이쪽은 파이 프란시스쿠 역을 하는 내 오빠 아나스타시우, 이쪽은 리본을 맡은 올케 루르드예요.
 
 066. KAIO: Boa noite a todos, é uma honra estar aqui. Eu prometi pro meu cunhado, lá em Brasília, que ia ver um bumba meu boi, e ele ia ficar com inveja de saber que eu estou na primeira fila.
      카이우: 모두 안녕하세요, 이 자리에 있는 게 영광이에요. 브라질리아의 처남에게 부바 메우 보이를 보겠다고 약속했는데, 제가 맨 앞줄에 있다는 걸 알면 부러워할 거예요.
@@ -252,16 +252,16 @@
      루르드: 예의 바른 청년이네! 구석의 스팽글 상자를 가져다 테이블에 놓아요. 그리고 바늘 뜨는 법을 가르쳐 줄게요, 아내에게 마라냥에서 새로 배운 걸 말해 줄 수 있게요.
 
 074. RAIMUNDA: Meu fi, antes que o ensaio comece, eu preciso te dizer uma coisa. A dona Odete, mãe do Cássio, veio aqui hoje de tarde me pedir um tecido azul pra roupa da neta, e me falou que o filho anda sem dormir faz uns meses, e que não quer comer nem na mesa de domingo.
-     라이문다: 젊은이, 연습이 시작하기 전에 할 말이 있어요. 카시우의 어머니 오데치 부인이 오늘 오후에 손녀 옷에 쓸 파란 천을 구하러 왔는데, 아들이 몇 달째 잠을 못 자고 일요일 식탁에서도 안 먹는다고 했어요.
+     하이문다: 젊은이, 연습이 시작하기 전에 할 말이 있어요. 카시우의 어머니 오데치 부인이 오늘 오후에 손녀 옷에 쓸 파란 천을 구하러 왔는데, 아들이 몇 달째 잠을 못 자고 일요일 식탁에서도 안 먹는다고 했어요.
 
 075. KAIO: Sem dormir há meses. Isso é um dado que eu preciso guardar. Mas dona Raimunda, eu preciso pedir uma coisa com muito respeito: a senhora não precisa me trazer informação sobre ele, nem sobre a dona Odete. Isso é com a minha equipe e eu não quero que a senhora fique no meio.
-     카이우: 몇 달째 잠을 못 잔다니, 기억해 둘 정보네요. 하지만 라이문다 부인, 정중히 부탁드릴게요. 그와 오데치 부인에 대한 정보를 가져다주실 필요 없어요. 제 팀의 일이고 부인이 중간에 끼는 걸 원치 않아요.
+     카이우: 몇 달째 잠을 못 잔다니, 기억해 둘 정보네요. 하지만 하이문다 부인, 정중히 부탁드릴게요. 그와 오데치 부인에 대한 정보를 가져다주실 필요 없어요. 제 팀의 일이고 부인이 중간에 끼는 걸 원치 않아요.
 
 076. RAIMUNDA: Eu sei, meu fi, e não me meto. Só contei porque foi a mãe quem me falou, como quem fala com a comadre. Mas eu sinto que o menino tem peso na consciência, e peso assim a gente carrega mal. Se você puder ajudar, ajuda, mas com cuidado.
-     라이문다: 알아요, 젊은이, 끼어들지 않아요. 어머니가 친구에게 말하듯 내게 하신 얘기라 전했을 뿐이에요. 하지만 그 아이는 양심에 짐이 있는 것 같고, 그런 짐은 지기 어려워요. 도울 수 있으면 돕되 조심해서요.
+     하이문다: 알아요, 젊은이, 끼어들지 않아요. 어머니가 친구에게 말하듯 내게 하신 얘기라 전했을 뿐이에요. 하지만 그 아이는 양심에 짐이 있는 것 같고, 그런 짐은 지기 어려워요. 도울 수 있으면 돕되 조심해서요.
 
 077. KAIO: Vou tentar ajudar, dona Raimunda, do jeito certo e com todo cuidado. A senhora tem um coração enorme, e é por isso que essa casa tem tanta gente querendo voltar.
-     카이우: 올바른 방식으로 조심조심 도우려고 노력할게요, 라이문다 부인. 마음이 정말 넓으셔서 이 집에 돌아오고 싶은 사람이 많은 거예요.
+     카이우: 올바른 방식으로 조심조심 도우려고 노력할게요, 하이문다 부인. 마음이 정말 넓으셔서 이 집에 돌아오고 싶은 사람이 많은 거예요.
 
 078. ANASTÁCIO: Pessoal, vai começar! Hoje a gente ensaia a parte da morte do boi e da ressurreição, que é a mais bonita. Moço, o senhor fica ali e bate palma no ritmo, que o tambor é pesado, mas o coração tem que acompanhar.
      아나스타시우: 여러분, 시작합니다! 오늘은 소의 죽음과 부활 대목을 연습해요, 가장 아름다운 부분이죠. 젊은이는 저기서 박자에 맞춰 박수 쳐 줘요, 북은 무겁지만 마음이 따라가야 하니까.
@@ -396,7 +396,7 @@
 120. KAIO: Entendi perfeitamente, dona Helena. Eu não esqueço da nossa conversa. E obrigado por apoiar o caminho do Cássio, ele é um homem que merece uma chance.
      카이우: 완벽히 알겠습니다, 팀장님. 우리 대화를 잊지 않아요. 그리고 카시우의 길을 지원해 주셔서 감사합니다, 그는 기회를 얻을 만한 사람이에요.
 
-### 장면 10 — 금요일 밤, 하숙집 부엌 (엄마의 전화와 라이문다의 위로)
+### 장면 10 — 금요일 밤, 하숙집 부엌 (엄마의 전화와 하이문다의 위로)
 121. NEIDE: Meu filho, você comeu? Eu estou ligando porque o Azulão ganhou ontem de três a um, e eu gritei tanto que a dona Cida veio bater na porta pra saber se eu estava passando mal. Ela é evangélica, mas pulou no sofá comigo quando saiu o terceiro gol.
      네이지: 아들아, 밥은 먹었니? 어제 아주랑이 3대 1로 이겨서 하도 소리를 질러서 시다 부인이 어디 아프냐고 문을 두드렸어. 복음주의 신자인데 세 번째 골이 나오자 나랑 소파에서 뛰었단다.
 
@@ -416,25 +416,25 @@
      카이우: 약속해요, 엄마. 내일 대성당에서 저를 위한 초 하나, 엄마를 위한 초 하나, 시다 부인을 위한 초 하나를 켤게요. 일요일에 전화드릴게요. 푹 주무시고 수요일에 심판에게 너무 소리 지르지 마세요.
 
 127. RAIMUNDA: Ô, meu fi, tá aí na cozinha no escuro? Acende a luz que eu esquento um pedaço de torta de camarão. Eu ouvi você falar com sua mãe, que voz boa de filho! Você tem uma mãe que reza, e isso protege mais que muita coisa.
-     라이문다: 어이구, 젊은이, 부엌에서 깜깜하게 있어요? 불 켜요, 새우 파이 한 조각 데워 줄게요. 어머니와 통화하는 걸 들었는데 아들 목소리가 참 좋아요! 기도하는 어머니가 있으니, 그건 많은 것보다 더 지켜 줘요.
+     하이문다: 어이구, 젊은이, 부엌에서 깜깜하게 있어요? 불 켜요, 새우 파이 한 조각 데워 줄게요. 어머니와 통화하는 걸 들었는데 아들 목소리가 참 좋아요! 기도하는 어머니가 있으니, 그건 많은 것보다 더 지켜 줘요.
 
 128. KAIO: Obrigado, dona Raimunda. A senhora me trata como filho, e eu tô aprendendo a aceitar isso. Eu vou aceitar a torta também, mas só um pedacinho, que já jantei.
-     카이우: 감사합니다, 라이문다 부인. 저를 아들처럼 대해 주시고 저는 그걸 받아들이는 법을 배우는 중이에요. 파이도 받을게요, 이미 저녁을 먹었으니 아주 조금만요.
+     카이우: 감사합니다, 하이문다 부인. 저를 아들처럼 대해 주시고 저는 그걸 받아들이는 법을 배우는 중이에요. 파이도 받을게요, 이미 저녁을 먹었으니 아주 조금만요.
 
 129. RAIMUNDA: Pedacinho nada, eu corto um do tamanho certo. Mas, meu fi, mais uma coisa, e é a última. Hoje, na saída da missa, eu vi o rapaz de camisa clara de novo, de longe, na porta da farmácia, conversando com um homem mais velho, de terno cinza e chapéu.
-     라이문다: 조금은 무슨, 알맞은 크기로 자를게요. 그런데 젊은이, 하나 더, 마지막이에요. 오늘 미사 끝나고 밝은 셔츠 청년을 멀리서 또 봤는데 약국 앞에서 회색 정장에 모자를 쓴 나이 든 남자와 얘기하고 있었어요.
+     하이문다: 조금은 무슨, 알맞은 크기로 자를게요. 그런데 젊은이, 하나 더, 마지막이에요. 오늘 미사 끝나고 밝은 셔츠 청년을 멀리서 또 봤는데 약국 앞에서 회색 정장에 모자를 쓴 나이 든 남자와 얘기하고 있었어요.
 
 130. KAIO: Um homem mais velho, de terno cinza e chapéu. A senhora consegue descrever o rosto, a altura, qualquer detalhe? Isso é importante, mas eu não quero que a senhora se arrisque, só me conta o que viu sem querer.
      카이우: 회색 정장에 모자 쓴 나이 든 남자라. 얼굴이나 키, 어떤 특징이라도 설명할 수 있나요? 중요하지만 위험을 감수하시길 원치 않고, 우연히 본 것만 말씀해 주세요.
 
 131. RAIMUNDA: Uns sessenta anos, alto, bigode branco, e um jeito de quem manda. O rapaz falava com a cabeça baixa, como quem recebe bronca. O homem mais velho tirou um papel do bolso, e o rapaz guardou. Eu não ouvi, mas o senhor me pediu pra contar, e é só isso.
-     라이문다: 예순 살쯤에 키가 크고 흰 콧수염에 명령하는 사람 같은 태도였어요. 청년은 야단맞는 사람처럼 고개를 숙이고 말했죠. 나이 든 남자가 주머니에서 종이를 꺼내자 청년이 챙겼어요. 듣지는 못했지만 말해 달라고 하셨고 그게 다예요.
+     하이문다: 예순 살쯤에 키가 크고 흰 콧수염에 명령하는 사람 같은 태도였어요. 청년은 야단맞는 사람처럼 고개를 숙이고 말했죠. 나이 든 남자가 주머니에서 종이를 꺼내자 청년이 챙겼어요. 듣지는 못했지만 말해 달라고 하셨고 그게 다예요.
 
 132. KAIO: Foi muito útil, dona Raimunda, e agora eu tenho que anotar no meu caderno e passar pro meu pessoal. Mas me promete uma coisa: se o senhor de bigode branco aparecer aqui, a senhora não abre a porta. Chama o seu sobrinho e me avisa.
-     카이우: 정말 유용했어요, 라이문다 부인, 이제 수첩에 적어 제 사람들에게 전해야 해요. 하지만 하나 약속해 주세요. 흰 콧수염 남자가 여기 나타나면 문을 열지 마시고 조카를 부르고 저한테 알려 주세요.
+     카이우: 정말 유용했어요, 하이문다 부인, 이제 수첩에 적어 제 사람들에게 전해야 해요. 하지만 하나 약속해 주세요. 흰 콧수염 남자가 여기 나타나면 문을 열지 마시고 조카를 부르고 저한테 알려 주세요.
 
 133. RAIMUNDA: Prometo, meu fi. Eu sei me cuidar, e tenho um facão de cozinha que corta osso de boi. Mas não faz essa cara de preocupado, que a torta tá quentinha e a vida é longa.
-     라이문다: 약속해요, 젊은이. 난 스스로를 지킬 줄 알고 소뼈도 자르는 식칼이 있어요. 하지만 걱정하는 표정 짓지 말아요, 파이는 따끈하고 인생은 기니까.
+     하이문다: 약속해요, 젊은이. 난 스스로를 지킬 줄 알고 소뼈도 자르는 식칼이 있어요. 하지만 걱정하는 표정 짓지 말아요, 파이는 따끈하고 인생은 기니까.
 
 ### 장면 11 — 토요일 오후 3시, 항구 방파제 근처 (멀리서 확인한 에스트렐라 보레알과 마지막 훅)
 134. NANDO: Doutor, é aqui, o senhor pode olhar por trás desse contêiner. Eu fico com a moto no final da rua, e se alguém aparecer, eu buzino duas vezes. Tem um guindaste enorme e uns oito navios, mas nenhum com o nome que o senhor quer.
@@ -484,4 +484,4 @@
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 카시우 코드가 61건 이체에 쓰였고(52건은 마데이레이라 히우 클라루로, 43건은 일요일 새벽) 가족 협박이 있었음. 흰 차를 빌린 회사는 산타렝의 "Ferrovia Verde Serviços". 흰 콧수염에 회색 정장·모자의 60세쯤 남자가 부두와 약국 앞에서 지시(정체 미확정, 장군과 직접 연결 금지). MV Estrela Boreal이 화요일 새벽에 위치 송신기를 끄고 출항. 삭제된 메시지로 보아 목요일 만남이 사전에 새어 나감(누출 경로 미확정).
-- 다음 화로 이어지는 끈: 연방경찰 팀이 일요일 아침 상루이스 도착, 카시우 가족의 임시 보호. 카이우의 위장 신분 "카를루스 메데이루스" 노출 가능성, 베라·다비·라이문다의 안전 점검. 카시우가 종이의 번호로 연락하기를 기다림. 안셀무의 배 소풍 초대는 보류 중. 이카루에게 부바 메우 보이를 본 이야기를 전할 약속.
+- 다음 화로 이어지는 끈: 연방경찰 팀이 일요일 아침 상루이스 도착, 카시우 가족의 임시 보호. 카이우의 위장 신분 "카를루스 메데이루스" 노출 가능성, 베라·다비·하이문다의 안전 점검. 카시우가 종이의 번호로 연락하기를 기다림. 안셀무의 배 소풍 초대는 보류 중. 이카루에게 부바 메우 보이를 본 이야기를 전할 약속.

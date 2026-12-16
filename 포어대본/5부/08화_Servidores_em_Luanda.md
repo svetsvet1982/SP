@@ -457,7 +457,7 @@
      엘레나: 그걸로 사람을 특정할 수 있으니 극도로 조심해서 다뤄야 해요. 어떤 경로로도 파일을 보내지 말아요. 타데우가 카드에 담아 물리적으로, 내일 아침 당신과 같은 비행기로 가져오게 해요.
 
 141. KAIO: Entendido, doutora. E tem um detalhe que me preocupa: a Rosana mandou uma mensagem para o telefone do Renato hoje cedo, que o Tadeu mantém ligado. Ela diz que precisa falar comigo, urgente, e que o Heitor Azevedo vai estar no Rio no sábado.
-     카이우: 알겠습니다, 박사님. 신경 쓰이는 점이 하나 있어요. 오늘 아침 호자나가 타데우가 켜 둔 레나투 전화기로 메시지를 보냈습니다. 급하게 얘기해야 하고 헤이토르 아제베두가 토요일에 리우에 온다고 해요.
+     카이우: 알겠습니다, 박사님. 신경 쓰이는 점이 하나 있어요. 오늘 아침 호자나가 타데우가 켜 둔 레나투 전화기로 메시지를 보냈습니다. 급하게 얘기해야 하고 에이토르 아제베두가 토요일에 리우에 온다고 해요.
 
 142. HELENA: O Rio, a sua casa. Isso tem cara de armadilha, ou de convite, e a diferença entre as duas coisas é pequena. Você volta amanhã, descansa uma noite com a Luíza, e depois a gente decide se o Renato aparece ou não.
      엘레나: 리우라니, 당신의 집이군요. 함정이나 초대처럼 보이는데 둘 사이의 차이는 작아요. 내일 돌아와서 하룻밤 루이자와 쉬고, 그다음에 레나투가 나타날지 우리가 결정하죠.
@@ -470,4 +470,4 @@
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 루안다 서버의 접속 기록(오타가 있는 수동 접속, 평소와 다른 시각), 마푸투 여행사 계좌(자금 경로), 파롤 크리아치부의 사흘짜리 등록, 서버 직원이 하파엘의 여권 사본을 요구함, 3인 미행팀.
-- 다음 화로 이어지는 끈: 호자나가 레나투에게 보낸 급한 메시지와 토요일 헤이토르의 리우 일정(9화), 타데우가 실물 카드로 가져오는 기록, 엘리아스 목사가 카이우의 정체가 정부 요원임을 알게 됨(실명은 모름).
+- 다음 화로 이어지는 끈: 호자나가 레나투에게 보낸 급한 메시지와 토요일 에이토르의 리우 일정(9화), 타데우가 실물 카드로 가져오는 기록, 엘리아스 목사가 카이우의 정체가 정부 요원임을 알게 됨(실명은 모름).

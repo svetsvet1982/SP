@@ -4,7 +4,7 @@
 > - 무대: 상루이스(마라냥)의 하숙집, 중앙시장, 빵집과 약국 거리, 부두 인근, 대체 숙소 · 시점/날짜: 3부 2막 진입, 목요일 아침부터 밤까지(5화 다음 날, MV Estrela Boreal이 정기 접안하는 요일)
 > - 등장인물: KAIO, VERA LÚCIA, HELENA(화상), TADEU(전화), ELIANE CUTRIM(ABIN 현지 행정 지원, 41세, 새 단역), CÁSSIO RANGEL, DONA RAIMUNDA, DONA NEIDE(전화), BENEDITO(단역)
 > - 난이도: B1- (전문 장면 비중 약간 증가) · 첩보 기술: 컷아웃(intermediário) — 내용을 모르는 중간 전달자를 세워 정보원과 직접 접촉하지 않고 메시지를 주고받는 방법(접선 문구·봉투·비상 계획 포함) · 일상 대화 장면: 장면 5(점심, 구어체 리듬·종교 일화·유머), 장면 9(어머니 전화, 축구·음식)
-> - 말투·방언 포인트: 엘리아니는 마라냥 억양에 수다스럽고 유머가 많고, 라이문다는 부드러운 북동부풍, 엘레나는 미나스("uai", "trem", "nó"), 타데우는 페르남부쿠("oxente", "visse?"), 카이우는 리우("caraca", "pô", "tá ligado")
+> - 말투·방언 포인트: 엘리아니는 마라냥 억양에 수다스럽고 유머가 많고, 하이문다는 부드러운 북동부풍, 엘레나는 미나스("uai", "trem", "nó"), 타데우는 페르남부쿠("oxente", "visse?"), 카이우는 리우("caraca", "pô", "tá ligado")
 
 ## 핵심 표현
 - **pisar em ovos** — 매우 조심스럽게 행동하다
@@ -31,7 +31,7 @@
      엘레나: 좋은 아침, 여러분. 화면으로 보니 잠을 거의 못 잔 것 같네. 하지만 시간을 낭비하지 말자, 오늘은 목요일이고 배는 늦은 오후에 다시 접안하니까.
 
 002. KAIO: Bom dia, chefe. A gente já trocou de quarto, como a senhora pediu, e a Dona Raimunda anotou duas motos que passaram devagar na frente da pensão ontem à noite. Nada de mais, mas ela é muito atenta.
-     카이우: 좋은 아침입니다, 팀장님. 말씀하신 대로 방을 바꿨고, 라이문다 부인이 어젯밤 하숙집 앞을 천천히 지나간 오토바이 두 대를 적어 뒀어요. 별일은 아니지만 부인은 아주 주의 깊으세요.
+     카이우: 좋은 아침입니다, 팀장님. 말씀하신 대로 방을 바꿨고, 하이문다 부인이 어젯밤 하숙집 앞을 천천히 지나간 오토바이 두 대를 적어 뒀어요. 별일은 아니지만 부인은 아주 주의 깊으세요.
 
 003. HELENA: Ótimo. Vamos ao assunto de hoje, que é a mensagem do Cássio. Vocês dois lembram que eu proibi qualquer contato direto com ele. Eu continuo achando que ele está sendo observado, ou que vai ser logo.
      엘레나: 좋아. 오늘의 주제는 카시우의 메시지야. 두 사람 다 내가 그와의 직접 접촉을 금지한 걸 기억하지. 나는 여전히 그가 감시당하고 있거나 곧 당할 거라고 생각해.
@@ -58,7 +58,7 @@
      카이우: 알수록 덜 보호받는 게 아니라 모를수록 더 보호받죠. 만나서 설명할게요, 팀장님. 그분께 아주 조심스럽게 대하겠다고 약속합니다.
 
 011. HELENA: Ótimo. Tadeu vai ajudar com a parte técnica da mensagem. E não esqueçam: ninguém dá com a língua nos dentes, nem pra Dona Raimunda, nem pra ninguém na rua. Boa sorte, e me avisem antes de cada passo.
-     엘레나: 좋아. 타데우가 메시지의 기술적인 부분을 도와줄 거야. 그리고 잊지 마, 누구도 입을 함부로 놀리지 마, 라이문다 부인에게도 길에서 만난 누구에게도. 행운을 빌어, 각 단계 전에 나한테 알려.
+     엘레나: 좋아. 타데우가 메시지의 기술적인 부분을 도와줄 거야. 그리고 잊지 마, 누구도 입을 함부로 놀리지 마, 하이문다 부인에게도 길에서 만난 누구에게도. 행운을 빌어, 각 단계 전에 나한테 알려.
 
 ### 장면 2 — 같은 방, 계획 점검 (카이우와 베라가 전달자 방식의 원칙을 정리한다)
 012. VERA: Kaio, eu quero entender direitinho como isso funciona. Eu sou contadora, e a minha cabeça gosta de regra. Quais são as regras de um intermediário?
@@ -417,7 +417,7 @@
 127. VERA: Eu que agradeço, Kaio. Você é um bom aluno, e um bom parceiro. Cuide-se quando for a Manaus. Aquele rio é grande, e o que está embaixo é maior ainda.
      베라: 제가 고마워요, 카이우. 당신은 좋은 학생이고 좋은 파트너예요. 마나우스에 갈 때 몸조심해요. 그 강은 크고 그 밑에 있는 건 더 커요.
 128. KAIO: Chefe, eu preciso dizer uma coisa antes de dormir. Eu gostei muito de trabalhar com a Vera, e com a Eliane, e com a Dona Raimunda. Essa equipe improvisada é uma das melhores que eu já tive.
-     카이우: 팀장님, 자기 전에 말씀드릴 게 있어요. 베라, 엘리아니, 라이문다 부인과 일하는 게 정말 좋았어요. 이 즉석 팀은 제가 가져 본 최고의 팀 중 하나예요.
+     카이우: 팀장님, 자기 전에 말씀드릴 게 있어요. 베라, 엘리아니, 하이문다 부인과 일하는 게 정말 좋았어요. 이 즉석 팀은 제가 가져 본 최고의 팀 중 하나예요.
 
 129. HELENA: Eu sei, Kaio. Eu vejo isso no seu relatório, que está mais humano a cada dia. Só não esqueça que quanto mais a gente gosta das pessoas, mais a gente tem que proteger elas. Isso é parte do trabalho.
      엘레나: 알아, 카이우. 네 보고서가 날마다 더 인간적으로 변하는 걸 봐. 다만 사람들을 좋아할수록 더 지켜야 한다는 걸 잊지 마. 그게 일의 일부야.

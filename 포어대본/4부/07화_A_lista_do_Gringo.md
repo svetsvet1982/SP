@@ -1,10 +1,10 @@
-# 4부 7화 — A lista do Gringo (구스타부의 쇼핑 목록)
+# 4부 7화 — A lista do Gringo (그링고의 쇼핑 목록)
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아 ABIN 사무실 / 부에노스아이레스(산 텔모, 팔레르모, 항만 구역)  · 시점/날짜: 4부 2막 중반, 약 3일간(월~수)
 > - 등장인물: KAIO, HELENA, TADEU, DONA NEIDE(전화), GUSTAVO "GRINGO" FERREYRA, 단역(점원 LEANDRO, 화물 대행사 직원 BEATRIZ)
 > - 난이도: B1 · 첩보 기술: 증거 보관 기록(registro de campo e cadeia de custódia) — 본 것(사실)과 생각(추측)을 나눠 시각·장소와 함께 적고, 원본 파일에 확인 코드를 붙여 두 곳에 보관하는 절차 · 일상 대화 장면: 장면 3(카이우와 어머니의 전화, 축구·음식), 장면 6(타데우와 점심, 축구·정치 농담)
-> - 말투·방언 포인트: 카이우는 리우식(caraca, pô, tá ligado), 타데우는 페르남부쿠식(oxente, visse?, arretado), 엘레나는 미나스식(uai, trem, nó). 구스타부는 아르헨티나 출신이라 "포르투뇰"(포르투갈어+스페인어 혼합)로 말하며 [em portunhol] 표기, 약한 지역색만.
+> - 말투·방언 포인트: 카이우는 리우식(caraca, pô, tá ligado), 타데우는 페르남부쿠식(oxente, visse?, arretado), 엘레나는 미나스식(uai, trem, nó). 그링고는 아르헨티나 출신이라 "포르투뇰"(포르투갈어+스페인어 혼합)로 말하며 [em portunhol] 표기, 약한 지역색만.
 
 ## 핵심 표현
 - **fazer uma lista** — 목록을 작성하다
@@ -39,7 +39,7 @@
      카이우: 잠깐만, 타데우. 이거 소시에다드 카부 노르치 거야? 지난주에 창고 임대 계약서에서 이 회사 이름을 봤던 기억이 나는데.
 
 005. HELENA: Exatamente. A Cabo Norte é a empresa de fachada do grupo do Vampiro. No papel, ela vende serviços de logística para expedições de turismo de aventura na África.
-     엘레나: 맞아요. 카부 노르치는 '뱀파이어' 일당의 위장 회사예요. 서류상으로는 아프리카 모험 관광 탐험대에 물류 서비스를 파는 곳이죠.
+     엘레나: 맞아요. 카부 노르치는 '밤피루' 일당의 위장 회사예요. 서류상으로는 아프리카 모험 관광 탐험대에 물류 서비스를 파는 곳이죠.
 
 006. TADEU: Chefe, o apelido do Valdemar combina com o negócio dele: ele suga o dinheiro dos outros e só trabalha de noite, quando ninguém está olhando.
      타데우: 팀장님, 발데마르의 별명이 사업과 잘 어울려요. 남의 돈을 빨아먹고, 아무도 안 볼 때인 밤에만 일하니까요.
@@ -54,7 +54,7 @@
      엘레나: 그러니까요. 수량을 봐요. 외상 응급 키트가 마흔 개인데, 눈에 띄지 않게 작은 묶음으로 나눠 주문했어요. 누군가 이 목록을 아주 신중하게 만들었죠.
 
 010. TADEU: Os pedidos saíram todos de um e-mail só, de um tal Gustavo Ferreyra. A gente conhece ele como Gringo, o argentino do time, o que fala portunhol.
-     타데우: 주문은 전부 한 이메일에서 나왔어요. 구스타부 페헤이라라는 사람이요. 우리가 아는 '그링구', 팀의 아르헨티나 사람이고 포르투뇰을 쓰죠.
+     타데우: 주문은 전부 한 이메일에서 나왔어요. 그링고 페헤이라라는 사람이요. 우리가 아는 '그링구', 팀의 아르헨티나 사람이고 포르투뇰을 쓰죠.
 
 011. KAIO: Então a ideia é eu ir a Buenos Aires ver o que o Gringo compra, onde compra e com quem fala. Sem encostar nele, certo?
      카이우: 그러니까 제가 부에노스아이레스에 가서 그링구가 뭘 사고, 어디서 사고, 누구와 말하는지 보라는 거죠. 접촉은 하지 말고요, 맞죠?
@@ -148,7 +148,7 @@
      네이지: 그럼 커피 다 마시고 일찍 자고, 자기 전에 기도해. 내일 또 전화하고. 그리고 그 팀 셔츠는 벗어라, 아르헨티나 땅에서 응원단 티를 내면 재수 없어.
 
 
-### 장면 4 — 팔레르모, 카사 파타고니아 매장, 화요일 아침 (카이우가 구스타부 페헤이라를 눈앞에서 관찰한다)
+### 장면 4 — 팔레르모, 카사 파타고니아 매장, 화요일 아침 (카이우가 그링고 페헤이라를 눈앞에서 관찰한다)
 040. KAIO: Bom dia. Eu estou procurando uma barraca para quatro pessoas, que aguente chuva forte e vento. É para uma excursão de amigos, no sul do Brasil.
      카이우: 안녕하세요. 4인용 텐트를 찾는데, 폭우와 강풍을 견디는 걸로요. 브라질 남부로 가는 친구들 여행용이에요.
 
@@ -159,13 +159,13 @@
      카이우: 천천히 하세요. 가격이랑 배낭도 둘러볼게요. 오늘 가게가 꽤 붐비는 모양이네요, 그렇죠?
 
 043. GUSTAVO: [em portunhol] Buenos días, Leandro. Vengo a buscar o pedido, o número quarenta y dois. Já está tudo pronto, ou falta ainda alguma coisa?
-     구스타부: [포르투뇰] 안녕, 레안드루. 주문 찾으러 왔어요, 42번. 다 준비됐나요, 아니면 아직 빠진 게 있나요?
+     그링고: [포르투뇰] 안녕, 레안드루. 주문 찾으러 왔어요, 42번. 다 준비됐나요, 아니면 아직 빠진 게 있나요?
 
 044. LEANDRO: Don Gustavo, buen día. Está tudo separado nas caixas. Só falta a assinatura aqui, e o senhor me confirma de novo o endereço para a entrega, por favor.
-     레안드루: 구스타부 님, 안녕하세요. 전부 상자에 분류해 뒀습니다. 여기 서명만 하시면 되고요, 배송 주소를 다시 한 번 확인해 주세요.
+     레안드루: 그링고 님, 안녕하세요. 전부 상자에 분류해 뒀습니다. 여기 서명만 하시면 되고요, 배송 주소를 다시 한 번 확인해 주세요.
 
 045. GUSTAVO: [em portunhol] Ya te lo dije, mas tá bien. O envio vai para o depósito de uma agência de despacho no porto, e de lá a carga sai por barco, sem pressa nenhuma.
-     구스타부: [포르투뇰] 이미 말했지만 좋아요. 배송은 항구의 통관 대행사 창고로 가고, 거기서 배로 나가요. 급할 것 없어요.
+     그링고: [포르투뇰] 이미 말했지만 좋아요. 배송은 항구의 통관 대행사 창고로 가고, 거기서 배로 나가요. 급할 것 없어요.
 
 046. KAIO: Eu estou ouvindo o homem falar um espanhol misturado com português. Isso quer dizer que ele deve ter morado no Brasil, ou conviveu com brasileiros durante muito tempo.
      카이우: 저 남자가 스페인어와 포르투갈어를 섞어서 말하는 게 들려요. 브라질에 살았거나 브라질 사람들과 오래 지냈다는 뜻이겠죠.
@@ -174,19 +174,19 @@
      타데우: 이어폰으로 들려, 카이우. 그래도 작게 말해, 친구야. 중얼거리고 있는데 옆 텐트는 마이크가 아니라고.
 
 048. GUSTAVO: [em portunhol] Oye, brasileiro, essa barraca de quatro pessoas é boa. Eu levei uma igual no ano passado e aguentou uma tormenta inteira.
-     구스타부: [포르투뇰] 이봐요, 브라질 분, 그 4인용 텐트 좋아요. 작년에 똑같은 걸 가져갔는데 폭풍 하나를 통째로 견뎠어요.
+     그링고: [포르투뇰] 이봐요, 브라질 분, 그 4인용 텐트 좋아요. 작년에 똑같은 걸 가져갔는데 폭풍 하나를 통째로 견뎠어요.
 
 049. KAIO: É mesmo? Que bom saber, porque eu sou meio sortudo, mas as barracas que eu compro sempre acabam voando. Você faz excursões com frequência?
      카이우: 정말요? 알아서 다행이네요. 저는 운이 좀 있는 편인데, 제가 산 텐트는 늘 날아가 버리거든요. 여행을 자주 다니세요?
 
 050. GUSTAVO: [em portunhol] Trabalho com logística de expedições, amigo. Muita gente, muito material, e pouca paciência. Mas gosto de comprar bem, porque o barato sai caro.
-     구스타부: [포르투뇰] 탐험 물류 일을 해요, 친구. 사람 많고, 물건 많고, 인내심은 적죠. 그래도 제대로 사는 게 좋아요, 싼 게 비지떡이니까.
+     그링고: [포르투뇰] 탐험 물류 일을 해요, 친구. 사람 많고, 물건 많고, 인내심은 적죠. 그래도 제대로 사는 게 좋아요, 싼 게 비지떡이니까.
 
 051. KAIO: Concordo cem por cento. Então a lição é comprar bem uma vez só, e não duas vezes mal. Obrigado pela dica, e boa viagem na sua expedição.
      카이우: 백 퍼센트 동감이에요. 그러니까 한 번만 제대로 사고, 두 번 허술하게 사지 말라는 거죠. 조언 고마워요, 탐험 잘 다녀오세요.
 
 052. GUSTAVO: [em portunhol] De nada, amigo. Cuide-se, que o vento do sul não perdoa ninguém. Até logo.
-     구스타부: [포르투뇰] 별말씀을요, 친구. 몸조심해요, 남쪽 바람은 아무도 봐주지 않으니까. 또 봐요.
+     그링고: [포르투뇰] 별말씀을요, 친구. 몸조심해요, 남쪽 바람은 아무도 봐주지 않으니까. 또 봐요.
 
 053. TADEU: Caramba, Kaio, você conversou com o alvo. Era para ficar sem dar na vista, e você fez uma amizade. A chefe vai me matar primeiro, por ter deixado.
      타데우: 세상에, 카이우, 목표랑 얘기했잖아. 눈에 띄지 않기로 했는데 친구까지 만들었네. 팀장님이 나를 먼저 죽이겠어, 내버려 뒀다고.
@@ -206,7 +206,7 @@
      타데우: 그럼 제대로 해요. 현장 기록의 첫 규칙은 시각, 장소, 본 것, 생각한 것을 그 순서로 칸을 나눠 적는 거예요. 본 것은 사실이고 생각한 것은 추측이라서 절대 섞지 않아요.
 
 058. KAIO: Anotando por voz no celular de turista. Doze e dez, Casa Patagonia, homem de uns trinta anos, jaqueta azul-marinho, mochila preta, entrou depois de mim e saiu antes do Gustavo. Doze e quarenta, esquina da Santa Fe, mesma jaqueta.
-     카이우: 관광객 휴대폰에 음성으로 적고 있어요. 열두 시 십 분, 카사 파타고니아, 서른 살쯤 남자, 감색 재킷, 검은 배낭, 저보다 늦게 들어와서 구스타부보다 먼저 나갔어요. 열두 시 사십 분, 산타페 모퉁이, 같은 재킷.
+     카이우: 관광객 휴대폰에 음성으로 적고 있어요. 열두 시 십 분, 카사 파타고니아, 서른 살쯤 남자, 감색 재킷, 검은 배낭, 저보다 늦게 들어와서 그링고보다 먼저 나갔어요. 열두 시 사십 분, 산타페 모퉁이, 같은 재킷.
 
 059. TADEU: Bom. Agora uma foto, mas sem levantar o aparelho na cara dele. Tira como se estivesse fotografando a vitrine e depois corta a imagem. A foto sem hora e sem local vale menos que uma história contada num bar.
      타데우: 좋아요. 이제 사진인데 그 사람 얼굴에 대고 폰을 들지는 마요. 진열창을 찍는 척하고 나중에 잘라 내요. 시각과 장소가 없는 사진은 술집에서 들은 이야기만도 못해요.
@@ -312,7 +312,7 @@
      타데우: 나는 군의관 출신 이레니 소아리스라고 봐. 전문 용어가 그 사람이 썼을 법한 것과 맞아. 보통 사람은 "전술 지혈대" 같은 걸 외워서 주문하지 않으니까.
 
 092. KAIO: Faz sentido. Então o Gringo compra, a Irene especifica e o Vampiro aprova. É uma divisão de trabalho que parece até empresa de verdade, só que o produto é guerra.
-     카이우: 말이 되네. 그링구가 사고, 이레니가 규격을 정하고, 뱀파이어가 승인하는 거지. 진짜 회사 같은 분업인데, 상품이 전쟁이라는 게 다르네.
+     카이우: 말이 되네. 그링구가 사고, 이레니가 규격을 정하고, 밤피루가 승인하는 거지. 진짜 회사 같은 분업인데, 상품이 전쟁이라는 게 다르네.
 
 093. TADEU: E tem a parte do dinheiro. Todos os pagamentos saíram de uma conta em um banco de Montevidéu, mas o titular é uma terceira empresa, que a gente ainda não identificou.
      타데우: 그리고 돈 문제가 있어. 모든 결제가 몬테비데오 은행 계좌에서 나갔는데, 명의자는 우리가 아직 확인 못 한 제3의 회사야.
@@ -448,7 +448,7 @@
      카이우: 좋아, 하지만 영수증은 챙겨 둬, 환급 신청할 거 다 아니까. 팀장님, 루안다에 내리면 연락드리고 보안 회선으로 소식 보내겠습니다.
 
 136. HELENA: Boa viagem, então. E lembra: o Vampiro e a turma dele não são amadores, e o Mateus Kiala conhece Luanda melhor do que você conhece a Tijuca. Anda com os olhos abertos.
-     엘레나: 그럼 잘 다녀와요. 그리고 기억해요, 뱀파이어와 그 일당은 아마추어가 아니고, 마테우스 키알라는 당신이 투카를 아는 것보다 루안다를 더 잘 알아요. 눈을 크게 뜨고 다녀요.
+     엘레나: 그럼 잘 다녀와요. 그리고 기억해요, 밤피루와 그 일당은 아마추어가 아니고, 마테우스 키알라는 당신이 투카를 아는 것보다 루안다를 더 잘 알아요. 눈을 크게 뜨고 다녀요.
 
 
 ## 이번 화 메모 (낭독하지 않음)

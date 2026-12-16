@@ -146,11 +146,11 @@
 039. NEIDE: Ganhou de um a zero, mas foi pênalti duvidoso, e eu fiquei com vergonha de comemorar. O Seu Geraldo do bar disse que o juiz tinha pena do goleiro deles. Eu disse que juiz com pena não é juiz.
      네이지: 일 대 영으로 이겼는데 애매한 페널티킥이라 기뻐하기 부끄러웠어. 술집의 제라우두 씨는 심판이 저쪽 골키퍼를 불쌍히 여긴 거라고 했고 나는 불쌍히 여기는 심판은 심판이 아니라고 했지.
 
-040. KAIO: Isso, mãe, pode escrever na parede da delegacia. Mas fica tranquila, que eu vou ver o jogo da próxima rodada com o professor da vila, que é torcedor do Fluminense e já me desafiou.
-     카이우: 맞아요, 엄마, 경찰서 벽에 써 놓으세요. 하지만 걱정 마세요. 다음 라운드 경기는 이 마을 선생님과 볼 건데 플루미넨시 팬이고 이미 저한테 도전장을 냈어요.
+040. KAIO: Isso, mãe, pode escrever na parede da delegacia. Mas fica tranquila, que eu vou ver o jogo da próxima rodada com o professor da vila, que é torcedor do Fluvial e já me desafiou.
+     카이우: 맞아요, 엄마, 경찰서 벽에 써 놓으세요. 하지만 걱정 마세요. 다음 라운드 경기는 이 마을 선생님과 볼 건데 플루비아우 팬이고 이미 저한테 도전장을 냈어요.
 
-041. NEIDE: Um torcedor do Fluminense no meio do mato? Esse país é pequeno. Dá um recado: diz que a Dona Neide, mãe do carioca, respeita o time dele, mas não respeita a camisa.
-     네이지: 숲 한가운데에 플루미넨시 팬이라니? 나라가 좁구나. 전해라, 카리오카의 어머니 네이지가 그 팀은 존중하지만 유니폼은 존중하지 않는다고.
+041. NEIDE: Um torcedor do Fluvial no meio do mato? Esse país é pequeno. Dá um recado: diz que a Dona Neide, mãe do carioca, respeita o time dele, mas não respeita a camisa.
+     네이지: 숲 한가운데에 플루비아우 팬이라니? 나라가 좁구나. 전해라, 카리오카의 어머니 네이지가 그 팀은 존중하지만 유니폼은 존중하지 않는다고.
 
 042. KAIO: Eu entrego o recado, e a senhora ainda faz pão de queijo pra ele quando ele visitar o Rio. Mãe, a bateria do telefone está no fim, então eu vou desligar já. Um beijo grande.
      카이우: 메시지는 전할게요, 그리고 그분이 리우에 오면 치즈빵도 구워 주세요. 엄마, 전화기 배터리가 거의 다 돼서 지금 끊어야 해요. 크게 뽀뽀해요.
@@ -321,14 +321,14 @@
 
 
 ### 장면 8 — 모닥불가, 밤 (축구를 두고 맞붙는 카이우와 교사)
-095. ADRIANO: Então você é o famoso torcedor do Azulão da Tijuca. A sua mãe mandou um recado, né? O Bira me contou que ela respeita o time do Fluminense, mas não respeita a camisa. Eu achei genial.
-     아드리아누: 그럼 당신이 그 유명한 치주카 아줄랑 팬이군요. 어머니가 메시지를 보내셨죠? 비라가 어머니는 플루미넨시 팀은 존중하지만 유니폼은 존중하지 않는다고 했다더군요. 천재적이라고 생각했어요.
+095. ADRIANO: Então você é o famoso torcedor do Azulão da Tijuca. A sua mãe mandou um recado, né? O Bira me contou que ela respeita o time do Fluvial, mas não respeita a camisa. Eu achei genial.
+     아드리아누: 그럼 당신이 그 유명한 치주카 아줄랑 팬이군요. 어머니가 메시지를 보내셨죠? 비라가 어머니는 플루비아우 팀은 존중하지만 유니폼은 존중하지 않는다고 했다더군요. 천재적이라고 생각했어요.
 
 096. KAIO: Ela é assim mesmo. Respeita o adversário e desrespeita a camisa dele, tudo no mesmo suspiro. Professor, eu preciso deixar claro: o Azulão não tem tanta taça, mas tem a alma de quem sofre bonito.
      카이우: 엄마는 원래 그래요. 상대는 존중하고 유니폼은 무시하는 걸 한숨 한 번에 해내요. 선생님, 분명히 해 둘게요. 아줄랑은 우승컵은 많지 않지만 아름답게 고통받는 영혼이 있어요.
 
-097. ADRIANO: Alma é uma coisa linda, mas em campeonato quem ganha é o artilheiro. O Fluminense tem história, tem nome e tem aquele gol de barriga que todo mundo lembra. Já o Azulão, tem o quê?
-     아드리아누: 영혼은 멋지지만 리그에서 이기는 건 득점왕이에요. 플루미넨시는 역사도 이름도 모두가 기억하는 배로 넣은 골도 있어요. 아줄랑은 뭐가 있죠?
+097. ADRIANO: Alma é uma coisa linda, mas em campeonato quem ganha é o artilheiro. O Fluvial tem história, tem nome e tem aquele gol de barriga que todo mundo lembra. Já o Azulão, tem o quê?
+     아드리아누: 영혼은 멋지지만 리그에서 이기는 건 득점왕이에요. 플루비아우는 역사도 이름도 모두가 기억하는 배로 넣은 골도 있어요. 아줄랑은 뭐가 있죠?
 
 098. KAIO: Tem quatro mil pessoas na arquibancada, todas sem camisa, todas cantando e todas convencidas de que o próximo jogo é o do título. Isso é um patrimônio imaterial, professor.
      카이우: 관중석에 사천 명이 있고 모두 셔츠를 벗고 노래하며 다음 경기가 우승 경기라고 확신해요. 그건 무형 문화유산이에요, 선생님.
@@ -348,8 +348,8 @@
 103. KAIO: Eu entrei por acaso, a convite de um homem mais velho que viu em mim alguma coisa. Eu queria ser jornalista esportivo e passei no concurso errado. Depois disso, a vida foi me convencendo de que o erro era o certo.
      카이우: 우연히 들어갔어요. 어떤 나이 든 분이 제게서 뭔가를 보고 초대했죠. 저는 스포츠 기자가 되고 싶었는데 엉뚱한 공채에 붙었어요. 그 뒤로 삶이 잘못된 선택이 옳은 선택이었다고 설득했어요.
 
-104. ADRIANO: Então somos dois de carreira errada que deu certo. Faz um brinde: ao rádio de caminhão, ao Azulão sofredor e ao Fluminense que ainda vai te dar um susto antes do fim do ano!
-     아드리아누: 그럼 우린 틀린 경력이 잘 풀린 두 사람이네요. 건배해요. 트럭 무전기에, 고통받는 아줄랑에, 올해가 끝나기 전에 당신을 놀라게 할 플루미넨시에!
+104. ADRIANO: Então somos dois de carreira errada que deu certo. Faz um brinde: ao rádio de caminhão, ao Azulão sofredor e ao Fluvial que ainda vai te dar um susto antes do fim do ano!
+     아드리아누: 그럼 우린 틀린 경력이 잘 풀린 두 사람이네요. 건배해요. 트럭 무전기에, 고통받는 아줄랑에, 올해가 끝나기 전에 당신을 놀라게 할 플루비아우에!
 
 105. KAIO: Brindo às duas últimas com muito respeito, e ao rádio com muita esperança. Amanhã de manhã a gente vai saber se a isca funcionou, e eu confesso que não vou conseguir dormir de ansiedade.
      카이우: 마지막 둘에는 큰 존중으로, 무전기에는 큰 희망으로 건배해요. 내일 아침이면 미끼가 통했는지 알게 되는데 솔직히 불안해서 잠을 못 이룰 것 같아요.

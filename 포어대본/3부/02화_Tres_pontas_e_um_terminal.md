@@ -29,7 +29,7 @@
 
 ### 장면 1 — 금요일 아침 7시 반, 제카 씨 노점 (타피오카와 커피, 축구 이야기)
 001. ZECA: Bom dia, doutor! Hoje o senhor vem com cara de quem dormiu melhor. A dona Raimunda me avisou que tinha um hóspede carioca, e eu já deixei a tapioca de coco reservada, que carioca gosta de coisa doce de manhã.
-     제카: 좋은 아침이에요, 선생님! 오늘은 더 잘 주무신 얼굴이시네요. 라이문다 부인이 카리오카 손님이 계시다고 알려 줬고, 코코넛 타피오카를 따로 빼 놨어요. 카리오카는 아침에 단 걸 좋아하니까.
+     제카: 좋은 아침이에요, 선생님! 오늘은 더 잘 주무신 얼굴이시네요. 하이문다 부인이 카리오카 손님이 계시다고 알려 줬고, 코코넛 타피오카를 따로 빼 놨어요. 카리오카는 아침에 단 걸 좋아하니까.
 
 002. KAIO: Bom dia, seu Zeca. Nossa, que cheiro bom. Dormi melhor sim, só que o ventilador ainda tentou decolar às quatro da manhã. Me vê um café bem forte e essa tapioca, por favor.
      카이우: 좋은 아침이에요, 제카 씨. 와, 냄새 좋네요. 더 잘 자긴 했는데 선풍기가 새벽 4시에 이륙하려고 했어요. 아주 진한 커피랑 그 타피오카 주세요.
@@ -293,48 +293,48 @@
 086. KAIO: Vou fazer isso. E se o carro aparecer outra vez, eu aviso na hora. Boa noite, dona Helena.
      카이우: 그렇게 하겠습니다. 그 차가 다시 나타나면 바로 알려 드릴게요. 안녕히 주무세요, 팀장님.
 
-### 장면 9 — 일요일 저녁, 하숙집 현관과 부엌 (라이문다의 귀띔)
+### 장면 9 — 일요일 저녁, 하숙집 현관과 부엌 (하이문다의 귀띔)
 087. RAIMUNDA: Meu fi, que bom que você chegou, eu estava aqui roendo as unhas e não era do meu feitio. Senta um instante, que eu tenho um negócio pra te contar, e não quero que você leve a mal que eu me meta onde não sou chamada.
-     라이문다: 젊은이, 마침 왔네요, 손톱을 물어뜯고 있었는데 내 성격엔 안 맞는 일이에요. 잠깐 앉아요, 할 얘기가 있는데 부르지도 않은 데 끼어든다고 언짢아하지 말아요.
+     하이문다: 젊은이, 마침 왔네요, 손톱을 물어뜯고 있었는데 내 성격엔 안 맞는 일이에요. 잠깐 앉아요, 할 얘기가 있는데 부르지도 않은 데 끼어든다고 언짢아하지 말아요.
 
 088. KAIO: Pode falar, dona Raimunda, a senhora nunca me incomodaria. Aconteceu alguma coisa? A senhora tá com um jeito preocupado.
-     카이우: 말씀하세요, 라이문다 부인, 절대 방해될 리 없어요. 무슨 일 있었나요? 걱정스러워 보이시는데요.
+     카이우: 말씀하세요, 하이문다 부인, 절대 방해될 리 없어요. 무슨 일 있었나요? 걱정스러워 보이시는데요.
 
 089. RAIMUNDA: Ontem à tarde, quando o senhor estava fora, apareceu aqui um moço de camisa clara, educado demais, perguntando se o hóspede do quarto do fundo era o senhor Carlos Medeiros e há quanto tempo estava aqui. Disse que era "amigo de um cliente" e que queria fazer uma surpresa.
-     라이문다: 어제 오후 당신이 나가 있을 때, 밝은 셔츠를 입은 지나치게 예의 바른 청년이 와서 안쪽 방 손님이 카를루스 메데이루스 씨인지, 얼마나 오래 있었는지 물었어요. "고객의 친구"이고 깜짝 선물을 하고 싶다고 했죠.
+     하이문다: 어제 오후 당신이 나가 있을 때, 밝은 셔츠를 입은 지나치게 예의 바른 청년이 와서 안쪽 방 손님이 카를루스 메데이루스 씨인지, 얼마나 오래 있었는지 물었어요. "고객의 친구"이고 깜짝 선물을 하고 싶다고 했죠.
 
 090. KAIO: E a senhora disse o quê? Preciso saber exatamente, dona Raimunda, não pra te cobrar, mas pra eu ajustar o que eu falo daqui pra frente.
      카이우: 부인은 뭐라고 하셨어요? 정확히 알아야 해요, 부인을 탓하려는 게 아니라 앞으로 제가 말할 내용을 맞추기 위해서요.
 
 091. RAIMUNDA: Eu fiz o que você pediu, meu fi. Disse que o senhor é consultor de São Paulo e que viaja muito, e mais nada. Mas ele insistiu, perguntou se você recebia visita, se saía à noite, e eu respondi que dono de pensão não é polícia. Ele sorriu e foi embora, mas eu não gostei do sorriso.
-     라이문다: 당신이 부탁한 대로 했어요, 젊은이. 상파울루에서 온 컨설턴트고 출장이 잦다고만 하고 더는 안 했죠. 그런데 그가 끈질기게 손님이 오는지, 밤에 나가는지 물어서, 하숙집 주인은 경찰이 아니라고 했어요. 웃고 갔는데 그 웃음이 마음에 들지 않았어요.
+     하이문다: 당신이 부탁한 대로 했어요, 젊은이. 상파울루에서 온 컨설턴트고 출장이 잦다고만 하고 더는 안 했죠. 그런데 그가 끈질기게 손님이 오는지, 밤에 나가는지 물어서, 하숙집 주인은 경찰이 아니라고 했어요. 웃고 갔는데 그 웃음이 마음에 들지 않았어요.
 
 092. KAIO: A senhora fez tudo certo, e eu agradeço de verdade. Como era o rapaz? Alto, baixo, jovem, de meia-idade? Tinha algum sotaque, ou usava algum acessório diferente, relógio, anel, boné?
      카이우: 전부 잘하셨고 진심으로 감사드려요. 그 청년은 어땠나요? 키가 크던가요, 작던가요, 젊은가요, 중년인가요? 억양이나 특이한 장신구, 시계, 반지, 모자 같은 건요?
 
 093. RAIMUNDA: Uns trinta e cinco anos, forte, cabelo curto, e falava com sotaque de gente do Pará, eu conheço bem, minha cunhada é de Belém. Tinha um relógio grande, dourado, e um carro branco estacionado na esquina, esperando, com outro homem dentro.
-     라이문다: 서른다섯쯤에 체격이 좋고 머리가 짧았고 파라 사람 억양이었어요, 시누이가 벨렝 사람이라 잘 알아요. 크고 금빛인 시계를 찼고, 모퉁이에 흰 차가 서 있었는데 다른 남자가 안에서 기다렸어요.
+     하이문다: 서른다섯쯤에 체격이 좋고 머리가 짧았고 파라 사람 억양이었어요, 시누이가 벨렝 사람이라 잘 알아요. 크고 금빛인 시계를 찼고, 모퉁이에 흰 차가 서 있었는데 다른 남자가 안에서 기다렸어요.
 
 094. KAIO: Um carro branco na esquina, e um homem de sotaque paraense. Dona Raimunda, a senhora tem um olho de ouro. Eu vou anotar isso, e a partir de agora vou ficar de olho também, e a senhora me avisa se ele voltar, combinado?
-     카이우: 모퉁이의 흰 차와 파라 억양의 남자라. 라이문다 부인, 정말 눈이 밝으시네요. 적어 두겠습니다, 이제부터 저도 주시할 테니 그가 다시 오면 알려 주세요, 알겠죠?
+     카이우: 모퉁이의 흰 차와 파라 억양의 남자라. 하이문다 부인, 정말 눈이 밝으시네요. 적어 두겠습니다, 이제부터 저도 주시할 테니 그가 다시 오면 알려 주세요, 알겠죠?
 
 095. RAIMUNDA: Combinado. E me diz uma coisa, meu fi, você está metido em alguma encrenca? Eu não pergunto pra fofocar, é que eu tenho um sobrinho que anda de moto e me deixa de cabelo em pé, e eu reconheço quando alguém carrega peso demais.
-     라이문다: 알겠어요. 그리고 말해 봐요, 젊은이, 무슨 문제에 얽혔어요? 소문내려고 묻는 게 아니라, 오토바이 타는 조카 때문에 머리가 곤두서는 일이 많아서 누가 너무 무거운 짐을 지고 있는지 알아봐요.
+     하이문다: 알겠어요. 그리고 말해 봐요, 젊은이, 무슨 문제에 얽혔어요? 소문내려고 묻는 게 아니라, 오토바이 타는 조카 때문에 머리가 곤두서는 일이 많아서 누가 너무 무거운 짐을 지고 있는지 알아봐요.
 
 096. KAIO: Dona Raimunda, eu não vou mentir pra senhora, mas também não posso abrir o jogo por inteiro. Posso dizer que o meu trabalho tem pessoas que preferem que eu não faça as perguntas que eu faço. Eu só quero que a casa da senhora continue segura.
-     카이우: 라이문다 부인, 거짓말은 안 하겠지만 전부 터놓을 수도 없어요. 제가 하는 질문을 제가 하지 않기를 바라는 사람들이 일에 있다고만 말씀드릴 수 있어요. 저는 이 집이 계속 안전하기만을 바랍니다.
+     카이우: 하이문다 부인, 거짓말은 안 하겠지만 전부 터놓을 수도 없어요. 제가 하는 질문을 제가 하지 않기를 바라는 사람들이 일에 있다고만 말씀드릴 수 있어요. 저는 이 집이 계속 안전하기만을 바랍니다.
 
 097. RAIMUNDA: Então fica sabendo que dessa casa ninguém entra sem passar por mim. Eu criei três filhos e enterrei um marido, não é um sorriso de camisa clara que vai me assustar. Mas vê se come direito, que quem carrega peso precisa de comida de verdade.
-     라이문다: 그럼 알아 둬요, 이 집에서는 나를 거치지 않고는 아무도 못 들어와요. 아이 셋을 키우고 남편을 보냈는데 밝은 셔츠의 웃음 따위에 겁먹진 않아요. 하지만 잘 먹어요, 짐을 진 사람은 진짜 음식이 필요하니까.
+     하이문다: 그럼 알아 둬요, 이 집에서는 나를 거치지 않고는 아무도 못 들어와요. 아이 셋을 키우고 남편을 보냈는데 밝은 셔츠의 웃음 따위에 겁먹진 않아요. 하지만 잘 먹어요, 짐을 진 사람은 진짜 음식이 필요하니까.
 
 098. KAIO: Prometo comer. E a senhora me fez prometer uma coisa que eu faço com gosto. Agora eu preciso ligar pra minha chefe e avisar do carro e do rapaz de relógio dourado, que isso muda o jogo.
      카이우: 먹겠다고 약속드려요. 그리고 기꺼이 지킬 약속을 하게 해 주셨네요. 이제 상관에게 전화해서 차와 금시계의 청년에 대해 알려야 해요, 판이 바뀌었거든요.
 
 099. RAIMUNDA: Vai lá, meu fi. Eu ponho uma vela pra Nossa Senhora dos Remédios por você e deixo um prato de arroz de cuxá no fogão pra quando você voltar. A gente é maranhense, mas aprende a rezar e a cozinhar ao mesmo tempo.
-     라이문다: 가요, 젊은이. 당신을 위해 레메디오스 성모님께 초를 올리고, 돌아올 때를 위해 쿠샤 밥 한 접시를 불 위에 둘게요. 우리는 마라냥 사람이라 기도와 요리를 동시에 배운답니다.
+     하이문다: 가요, 젊은이. 당신을 위해 레메디오스 성모님께 초를 올리고, 돌아올 때를 위해 쿠샤 밥 한 접시를 불 위에 둘게요. 우리는 마라냥 사람이라 기도와 요리를 동시에 배운답니다.
 
 100. KAIO: Que Deus abençoe a senhora, dona Raimunda. Eu volto em uma hora, e se o carro branco voltar antes, a senhora faz de conta que a pensão está cheia.
-     카이우: 하느님이 부인을 축복하시길, 라이문다 부인. 한 시간 뒤에 돌아올게요. 흰 차가 먼저 다시 오면 하숙집이 만원이라고 하세요.
+     카이우: 하느님이 부인을 축복하시길, 하이문다 부인. 한 시간 뒤에 돌아올게요. 흰 차가 먼저 다시 오면 하숙집이 만원이라고 하세요.
 
 ### 장면 10 — 일요일 밤, 베라의 아파트 앞 카페 (베라와 다음 단계 정리)
 101. VERA: Senhor Medeiros, o senhor me ligou às nove da noite de domingo, e eu estava no meio do jantar da minha irmã. Espero que seja um bom motivo, porque eu abandonei um pudim de leite condensado por isso.
@@ -400,34 +400,34 @@
 
 ### 장면 12 — 월요일 아침 6시 반, 하숙집 부엌 문턱 (다음 단계와 경로 변경)
 121. RAIMUNDA: Já de pé, meu fi? Seu café tá na mesa e o pão ainda tá quente. Você parece diferente hoje, mais firme, como quem tomou uma decisão.
-     라이문다: 벌써 일어났어요, 젊은이? 커피는 식탁에 있고 빵도 아직 따뜻해요. 오늘은 달라 보여요, 더 단단해 보이고, 결심한 사람 같아요.
+     하이문다: 벌써 일어났어요, 젊은이? 커피는 식탁에 있고 빵도 아직 따뜻해요. 오늘은 달라 보여요, 더 단단해 보이고, 결심한 사람 같아요.
 
 122. KAIO: Tomei, sim, dona Raimunda. Hoje eu vou sair por outro caminho, pela porta dos fundos, e depois pelo mercado. A senhora me faz o favor de dizer, se perguntarem, que eu saí pela frente às oito?
-     카이우: 했어요, 라이문다 부인. 오늘은 다른 길로, 뒷문으로 나가서 시장을 지나갈 거예요. 누가 물으면 제가 8시에 정문으로 나갔다고 말해 주시겠어요?
+     카이우: 했어요, 하이문다 부인. 오늘은 다른 길로, 뒷문으로 나가서 시장을 지나갈 거예요. 누가 물으면 제가 8시에 정문으로 나갔다고 말해 주시겠어요?
 
 123. RAIMUNDA: Pode deixar, eu minto muito bem, tenho prática de sessenta e três anos. Mas me conta, o que vai ser da sua semana? Tem alguém que você precisa encontrar?
-     라이문다: 맡겨 둬요, 거짓말 잘해요, 63년 연습했으니까. 그런데 이번 주는 어떻게 되나요? 만나야 할 사람이 있어요?
+     하이문다: 맡겨 둬요, 거짓말 잘해요, 63년 연습했으니까. 그런데 이번 주는 어떻게 되나요? 만나야 할 사람이 있어요?
 
 124. KAIO: Tenho uma reunião com a doutora Vera amanhã, e preciso antes entender uma pessoa da cidade que talvez me ajude, ou talvez me atrapalhe. A senhora conhece o gerente do banco da Beira-Mar, o doutor Cássio Rangel?
      카이우: 내일 베라 박사님과 회의가 있고, 그전에 저를 도울 수도 방해할 수도 있는 이 도시의 한 사람을 알아야 해요. 베이라마르 은행 지점장 카시우 항겔 박사를 아세요?
 
 125. RAIMUNDA: Cássio? Conheço sim, é filho de uma amiga da minha igreja, a dona Odete. Um menino bom, que cresceu aqui, ajudava a carregar sacola no mercado. Hoje ele é gerente e fez palestra na paróquia. O que é que tem ele, meu fi?
-     라이문다: 카시우요? 알죠, 우리 성당 친구 오데치 부인의 아들이에요. 착한 아이였고 여기서 자라 시장에서 장바구니를 들어 줬어요. 지금은 지점장이고 본당에서 강연도 했죠. 그 사람이 왜요, 젊은이?
+     하이문다: 카시우요? 알죠, 우리 성당 친구 오데치 부인의 아들이에요. 착한 아이였고 여기서 자라 시장에서 장바구니를 들어 줬어요. 지금은 지점장이고 본당에서 강연도 했죠. 그 사람이 왜요, 젊은이?
 
 126. KAIO: Por enquanto nada, é só um nome que apareceu numa conversa. Mas eu agradeço a informação, e a senhora acabou de me dar um detalhe que vale ouro: ele é uma pessoa que as outras confiam. Isso é bom e ruim ao mesmo tempo.
      카이우: 아직은 아무것도 아니고, 그냥 대화 중에 나온 이름이에요. 하지만 알려 주셔서 감사하고, 방금 값진 정보를 주셨어요. 다른 사람들이 신뢰하는 사람이라는 거요. 좋기도 하고 나쁘기도 하죠.
 
 127. RAIMUNDA: Ô, meu fi, confiança é igual a pão: se guarda mal, mofa. Não sei o que o Cássio fez, mas eu só espero que o menino tenha tido uma razão boa, se fez algum erro. E que você seja justo com ele.
-     라이문다: 아이고, 젊은이, 신뢰는 빵 같아서 잘 보관 안 하면 곰팡이가 펴요. 카시우가 뭘 했는지 모르겠지만, 잘못했다면 좋은 이유가 있었길 바라요. 그리고 당신이 그에게 공정하길요.
+     하이문다: 아이고, 젊은이, 신뢰는 빵 같아서 잘 보관 안 하면 곰팡이가 펴요. 카시우가 뭘 했는지 모르겠지만, 잘못했다면 좋은 이유가 있었길 바라요. 그리고 당신이 그에게 공정하길요.
 
 128. KAIO: Eu prometo que vou ser justo, dona Raimunda. É o único jeito de fazer esse trabalho sem perder o sono. Obrigado pelo café, e pelo conselho, que valeu mais que a torrada.
-     카이우: 공정하겠다고 약속드려요, 라이문다 부인. 잠을 잃지 않고 이 일을 하는 유일한 방법이니까요. 커피 감사하고, 토스트보다 값진 조언도 감사해요.
+     카이우: 공정하겠다고 약속드려요, 하이문다 부인. 잠을 잃지 않고 이 일을 하는 유일한 방법이니까요. 커피 감사하고, 토스트보다 값진 조언도 감사해요.
 
 129. RAIMUNDA: Vai com Deus, e leva essa fruta pro caminho, que cabeça vazia não pensa bem. Quando voltar, me conta como foi, ou finge que não aconteceu nada, o que for mais fácil.
-     라이문다: 하느님과 함께 가요, 이 과일 가져가요, 빈 머리는 생각을 잘 못 하니까. 돌아오면 어땠는지 말해 주거나, 아니면 아무 일 없었던 척해요, 편한 쪽으로.
+     하이문다: 하느님과 함께 가요, 이 과일 가져가요, 빈 머리는 생각을 잘 못 하니까. 돌아오면 어땠는지 말해 주거나, 아니면 아무 일 없었던 척해요, 편한 쪽으로.
 
 130. KAIO: Vou fazer o possível. Tchau, dona Raimunda, até a noite. Se alguém perguntar por mim, eu sou só um consultor chato de São Paulo que gosta de arroz de cuxá.
-     카이우: 최선을 다할게요. 안녕히 계세요, 라이문다 부인, 밤에 뵙겠습니다. 누가 저를 물으면 쿠샤 밥을 좋아하는 상파울루의 지루한 컨설턴트일 뿐이에요.
+     카이우: 최선을 다할게요. 안녕히 계세요, 하이문다 부인, 밤에 뵙겠습니다. 누가 저를 물으면 쿠샤 밥을 좋아하는 상파울루의 지루한 컨설턴트일 뿐이에요.
 
 131. KAIO: Antes de sair, uma última checagem. Dois passos pra esquerda, olho no beco, e não tem ninguém. A rua está limpa, o céu está nublado, e a minha cabeça já está na terça-feira. Hoje começa a segunda ponta do triângulo.
      카이우: 나가기 전 마지막 점검. 왼쪽으로 두 걸음, 골목을 보니 아무도 없다. 길은 깨끗하고 하늘은 흐리고 내 머리는 벌써 화요일에 가 있다. 오늘부터 삼각형의 두 번째 꼭짓점이 시작된다.
@@ -445,5 +445,5 @@
      카이우: 걱정 마. 이 꼭짓점들을 하나씩 닫을 거고, 삼각형이 닫히면 가운데에 이름이 하나 있을 거야. 그 이름이 내가 두려워하는 것만큼 크지 않기만 바라.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 에스트렐라 보레알 송장의 해운 대리인이 송장 날짜보다 사흘 뒤에 등록됨(사후 위조 의심). 벨렝에서 개설된 두 회사의 대리인은 노인 명의 대여 의심이며 연락이 끊김. 하숙집을 찾아온 파라 억양의 금시계 청년과 흰 차(정체 미확정). 안셀무가 배 소풍(다음 토요일)에 초대. 카시우는 지역 사회에서 신뢰받는 인물(라이문다 지인 오데치 부인의 아들).
+- 복선: 에스트렐라 보레알 송장의 해운 대리인이 송장 날짜보다 사흘 뒤에 등록됨(사후 위조 의심). 벨렝에서 개설된 두 회사의 대리인은 노인 명의 대여 의심이며 연락이 끊김. 하숙집을 찾아온 파라 억양의 금시계 청년과 흰 차(정체 미확정). 안셀무가 배 소풍(다음 토요일)에 초대. 카시우는 지역 사회에서 신뢰받는 인물(하이문다 지인 오데치 부인의 아들).
 - 다음 화로 이어지는 끈: 화요일 아침 경제학부 교실에서 베라와 계좌 내역 분석(법원 비밀 해제 내역 도착 예정). 카이우는 미행 여부를 의심하며 경로를 바꿈. 엘레나와의 약속(큰 결정 전 보고). 카시우에게 접근할 방법(간접 접촉)은 아직 미정.
