@@ -13,16 +13,13 @@
 - **ficar com o pé atrás** — 경계하다, 의심을 거두지 않다
 - **dar com a língua nos dentes** — 비밀을 입 밖에 내다
 - **botar a mão no fogo por alguém** — 누군가를 전적으로 보증하다
-- **tirar o cavalo da chuva** — 헛된 기대를 접다, 포기하다
 - **de boa-fé** — 선의로, 악의 없이
-- **bater na mesma tecla** — 같은 말만 되풀이하다
-- **estar com a faca e o queijo na mão** — 모든 조건을 쥐고 있다, 할 수 있는 처지에 있다
 - **não ter pé nem cabeça** — 앞뒤가 맞지 않다, 말이 안 된다
-- **dar o braço a torcer** — 자기 주장을 굽히고 인정하다
 - **de cabo a rabo** — 처음부터 끝까지
 - **sem querer dar palpite** — 참견하려는 건 아니지만(완곡한 서두)
-- **abrir o jogo** — 숨김없이 털어놓다
 - **meu filho, você comeu?** — 아들, 밥은 먹었니?(네이지 부인의 입버릇)
+- **ficar de olho** — 주시하다, 지켜보다
+- **pelo amor de Deus** — 제발(간청·놀람)
 
 ## 대본
 

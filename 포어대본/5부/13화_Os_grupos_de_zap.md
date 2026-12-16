@@ -171,7 +171,7 @@
      네이지: 아들, 밥은 먹었니? 세 번이나 전화했는데 안 받길래 무슨 일 난 줄 알았어. 주사라 부인이 정부가 브라질리아에서 일하는 사람들을 데려가고 있다고 하더라, 내 가슴이 철렁했단다.
 
 048. KAIO: Mãe, eu estou ótimo, comi frango com arroz e feijão, e ninguém levou ninguém. Eu só estava numa reunião e deixei o telefone no silencioso. Que história é essa de governo levando gente?
-     카이우: 엄마, 난 아주 좋아요. 닭고기에 밥이랑 콩 먹었고 아무도 아무도 안 데려갔어요. 회의 중이라 전화를 무음으로 해 놨을 뿐이에요. 정부가 사람을 데려간다니 무슨 이야기예요?
+     카이우: 엄마, 난 아주 좋아요. 닭고기에 밥이랑 콩 먹었고 아무도 안 데려갔어요. 회의 중이라 전화를 무음으로 해 놨을 뿐이에요. 정부가 사람을 데려간다니 무슨 이야기예요?
 
 049. NEIDE: Ah, é um áudio que caiu no grupo da igreja, de um homem falando que, se o Heitor ganhar, ele vai fechar todas as igrejas e prender os pastores. Uma moça chorou no grupo, o pastor teve que ir lá acalmar. É um absurdo, meu filho, será que é verdade?
      네이지: 아, 교회 단톡방에 음성 파일이 하나 떴는데, 어떤 남자가 에이토르가 이기면 교회를 전부 닫고 목사들을 잡아가겠다고 하는 거야. 어떤 아가씨는 단톡방에서 울었고, 목사님이 가서 달래야 했어. 말도 안 되는 일이야, 아들, 진짜일까?

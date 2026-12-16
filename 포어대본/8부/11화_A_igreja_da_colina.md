@@ -209,11 +209,11 @@
 060. KAIO: Então não me chame pelo nome, aqui dentro. O meu nome de hoje é Renato. Agora, o senhor precisa sair de Luanda. Eu tenho uma equipe que pode providenciar uma saída discreta, por terra ou por ar, ainda esta semana.
      카이우: 그럼 여기서는 제 이름을 부르지 마세요. 오늘 제 이름은 헤나투입니다. 이제 당신은 루안다를 떠나야 해요. 이번 주 안에 육로나 공로로 조용히 나갈 수 있게 해 줄 팀이 있습니다.
 
-061. MBALA: Sair e deixar a minha filha, a minha mulher, a minha mãe de oitenta anos? O senhor não faz ideia do que está a pedir. Se eu desapareço, quem fica com a família é quem eles apertam primeiro.
-     음발라: 딸과 아내, 여든 살 어머니를 두고 떠나라고요? 무엇을 요구하는지 모르시는군요. 제가 사라지면 가족이 남고, 그들이 제일 먼저 압박하는 건 가족입니다.
+061. MBALA: Sair e deixar a minha filha, a minha mulher, a minha mãe de oitenta anos? O senhor não faz ideia do que está a pedir. Se eu desapareço, quem fica com a família é quem eles apertam primeiro. Quem tem família tem o rabo preso, senhor.
+     음발라: 딸과 아내, 여든 살 어머니를 두고 떠나라고요? 무엇을 요구하는지 모르시는군요. 제가 사라지면 가족이 남고, 그들이 제일 먼저 압박하는 건 가족입니다. 가족이 있는 사람은 약점이 잡힌 거나 마찬가지예요.
 
-062. KAIO: Compreendo, e não quero que o senhor decida agora. Mas pense numa saída que leve a família junto. Eu não vou prometer o que não posso cumprir, mas posso prometer que a gente vai tentar dar um jeito.
-     카이우: 이해하고, 지금 결정하라는 게 아닙니다. 가족과 함께 나갈 방법을 생각해 보세요. 지킬 수 없는 걸 약속하진 않겠지만 어떻게든 방법을 찾아보겠다고는 약속할 수 있어요.
+062. KAIO: Compreendo, e não quero que o senhor decida agora. Mas pense numa saída que leve a família junto. Eu não vou prometer o que não posso cumprir, mas posso prometer que a gente vai tentar dar um jeito. Com a sua família, eu vou pisar em ovos.
+     카이우: 이해하고, 지금 결정하라는 게 아닙니다. 가족과 함께 나갈 방법을 생각해 보세요. 지킬 수 없는 걸 약속하진 않겠지만 어떻게든 방법을 찾아보겠다고는 약속할 수 있어요. 가족 문제는 조심조심 다루겠습니다.
 
 063. MBALA: Isso é o suficiente por enquanto. A missa vai começar, e o padre vai olhar para nós. Abra o livro de cânticos e leia a frase sublinhada com lápis na página trinta e dois.
      음발라: 지금은 그걸로 충분합니다. 미사가 시작되고 신부님이 우리를 볼 겁니다. 찬송가를 펴고 32쪽에 연필로 밑줄 친 문장을 읽으세요.
@@ -304,14 +304,14 @@
 091. TADEU: Chefa, tá me ouvindo? O nome do Renato Câmara vazou em menos de doze horas depois da chegada. Isso é muito rápido pra ser acaso. Eu apostaria que alguém avisou do aeroporto ou do outro lado do mundo.
      타데우: 팀장님, 들리세요? 헤나투 카마라 이름이 도착 12시간도 안 돼 새어 나갔어요. 우연이라기엔 너무 빨라요. 공항 쪽이나 지구 반대편에서 누가 알린 거라는 쪽에 걸겠어요.
 
-092. HELENA: Tô ouvindo, e tô decidindo. Kaio, o seu filme tá queimado em Luanda, não adianta fingir. Ordem: você abandona o hotel agora, sem a mala, e vai direto pro aeroporto pelo caminho mais aberto. O Tadeu bota você no primeiro voo pra qualquer lugar que não seja o Brasil.
-     엘레나: 듣고 있고 결정 중이에요. 카이우, 당신 위장은 루안다에서 들통났어요, 모른 척해도 소용없어요. 명령. 지금 짐 없이 호텔을 떠나서 가장 트인 길로 공항으로 직행해요. 타데우가 브라질이 아닌 곳으로 가는 첫 비행기에 태울 거예요.
+092. HELENA: Tô ouvindo, e tô decidindo. Kaio, o seu filme tá queimado em Luanda, não adianta fingir, e daqui pra frente não tem volta. Ordem: você abandona o hotel agora, sem a mala, e vai direto pro aeroporto pelo caminho mais aberto. O Tadeu bota você no primeiro voo pra qualquer lugar que não seja o Brasil.
+     엘레나: 듣고 있고 결정 중이에요. 카이우, 당신 위장은 루안다에서 들통났어요, 모른 척해도 소용없고 이제 되돌릴 수 없어요. 명령. 지금 짐 없이 호텔을 떠나서 가장 트인 길로 공항으로 직행해요. 타데우가 브라질이 아닌 곳으로 가는 첫 비행기에 태울 거예요.
 
 093. KAIO: Entendido, mas o livro tá comigo, chefe. Ele tá numa sacola de abacaxis e pesa quase dois quilos. Se eu passar com ele pela segurança do aeroporto, em Luanda ou em qualquer lugar, vai virar assunto de conversa.
      카이우: 알겠습니다, 하지만 장부는 저한테 있어요, 팀장님. 파인애플 봉지 속에 있고 거의 2킬로그램입니다. 공항 보안을 장부와 통과하면 루안다든 어디든 문제가 될 겁니다.
 
-094. HELENA: Então você não passa com ele. Esconde, entrega ou destrói, mas não deixa nas mãos deles. Prefiro perder uma prova a perder você, e o Tadeu te ajuda a fazer o resto.
-     엘레나: 그럼 장부를 갖고 통과하지 마요. 숨기거나 넘기거나 파기하되 그들 손에 넘기지 마요. 증거를 잃는 게 당신을 잃는 것보다 나아요. 나머지는 타데우가 도울 거예요.
+094. HELENA: Então você não passa com ele. Esconde, entrega ou destrói, mas não deixa nas mãos deles, senão a operação dá com os burros n'água. Prefiro perder uma prova a perder você, e o Tadeu te ajuda a fazer o resto.
+     엘레나: 그럼 장부를 갖고 통과하지 마요. 숨기거나 넘기거나 파기하되 그들 손에 넘기지 마요, 안 그러면 작전이 물거품이 돼요. 증거를 잃는 게 당신을 잃는 것보다 나아요. 나머지는 타데우가 도울 거예요.
 
 095. KAIO: Destruir não é opção. O Mbala arriscou a vida por isso. Eu vou dar um jeito, chefe. Existe uma pessoa em Luanda que pode guardar o livro por uns dias sem fazer perguntas, e eu já conheci ela hoje de manhã.
      카이우: 파기는 선택지가 아닙니다. 음발라가 목숨을 걸었어요. 제가 방법을 찾겠습니다, 팀장님. 루안다에 질문 없이 며칠 장부를 맡아 줄 사람이 있고, 오늘 아침에 만났습니다.
@@ -350,8 +350,8 @@
 106. KAIO: Tem um livro, minha senhora. Um caderno que pertence a um amigo comum, o senhor Joaquim, e que pode causar problemas a quem o tiver à vista. Eu não posso dizer mais, e não quero que a senhora corra riscos. Se preferir recusar, eu compreendo e procuro outro lugar.
      카이우: 책이 하나 있습니다, 아주머니. 공통 친구인 호아킹 씨의 공책인데, 눈에 띄게 가진 사람에게 문제를 일으킬 수 있어요. 더 말씀드릴 수 없고, 아주머니가 위험해지는 건 원치 않습니다. 거절하셔도 이해하고 다른 곳을 찾겠습니다.
 
-107. CONCEIÇÃO: O senhor Joaquim é um homem bom. Há vinte anos que ele paga o aluguel da viúva da esquina sem ninguém saber. Se é dele, e se é para o proteger, eu guardo. Ponho no armário dos paramentos, atrás do manto de Quaresma, que ninguém mexe fora do tempo certo.
-     콘세이상: 호아킹 씨는 좋은 사람이에요. 20년 동안 아무도 모르게 모퉁이 과부의 월세를 내 줬어요. 그분 것이고 그분을 지키기 위한 거라면 내가 보관해요. 사순절 망토 뒤 제의 장롱에 둘게요, 때가 아니면 아무도 안 건드리거든요.
+107. CONCEIÇÃO: O senhor Joaquim é um homem bom, e por ele eu ponho a mão no fogo. Há vinte anos que ele paga o aluguel da viúva da esquina sem ninguém saber. Se é dele, e se é para o proteger, eu guardo. Ponho no armário dos paramentos, atrás do manto de Quaresma, que ninguém mexe fora do tempo certo.
+     콘세이상: 호아킹 씨는 좋은 사람이라 제가 장담해요. 20년 동안 아무도 모르게 모퉁이 과부의 월세를 내 줬어요. 그분 것이고 그분을 지키기 위한 거라면 내가 보관해요. 사순절 망토 뒤 제의 장롱에 둘게요, 때가 아니면 아무도 안 건드리거든요.
 
 108. KAIO: A senhora é uma pessoa extraordinária. Quando tudo acalmar, eu ou alguém de confiança vem buscar, com a senha que o senhor Joaquim escolheu: "o caminho está guardado". Se vier outra pessoa sem a senha, a senhora não entrega nada.
      카이우: 아주머니는 대단한 분입니다. 모든 게 잠잠해지면 저나 믿을 만한 사람이 음발라 씨가 정한 암호 "길은 지켜지고 있다"를 말하며 찾으러 올 겁니다. 암호 없이 다른 사람이 오면 아무것도 건네지 마세요.
@@ -366,8 +366,8 @@
      콘세이상: 살아 있는 걸로 감사하세요. 교회가 영수증 없이 받는 유일한 보답이에요.
 
 ### 장면 8 — 루안다 공항 출국장과 검문, 저녁 (출국을 시도하고 막힌다)
-112. TADEU: Kaio, acabei de te reservar um assento no voo das oito e quarenta pra Adis Abeba, com conexão pra Lisboa. Nome: Renato Câmara, porque o bilhete anterior já tem o nome dele, e trocar agora levantaria uma bandeira maior.
-     타데우: 카이우, 8시 40분 아디스아바바행에 좌석을 잡았고 리스본으로 환승이야. 이름은 헤나투 카마라야, 앞의 표에 이미 그 이름이 있어서 지금 바꾸면 더 큰 경고가 될 테니까.
+112. TADEU: Kaio, acabei de te reservar um assento no voo das oito e quarenta pra Adis Abeba, com conexão pra Lisboa. Nome: Renato Câmara, porque o bilhete anterior já tem o nome dele, e trocar agora levantaria uma bandeira maior. Se a gente perder esse voo, fica a ver navios.
+     타데우: 카이우, 8시 40분 아디스아바바행에 좌석을 잡았고 리스본으로 환승이야. 이름은 헤나투 카마라야, 앞의 표에 이미 그 이름이 있어서 지금 바꾸면 더 큰 경고가 될 테니까. 이 비행기를 놓치면 허탕이야.
 
 113. KAIO: Aceito. Cheguei ao terminal, e a fila do check-in tá curta, mas vejo dois homens de terno em pé perto do balcão, falando baixo e olhando pra cada passageiro como quem confere uma lista.
      카이우: 알겠어. 터미널에 도착했는데 체크인 줄은 짧아. 그런데 카운터 근처에 정장 입은 남자 둘이 서서 낮게 말하며 승객 한 명 한 명을 명단 대조하듯 보고 있어.
@@ -375,8 +375,8 @@
 114. TADEU: Aguenta, e olha pra eles só uma vez, rápido. Pelo que a gente sabe, a rede usa gente de terno pra parecer oficial, mas quem comanda é o pessoal do moletom. Você tem tempo de dar meia-volta?
      타데우: 버텨, 그리고 딱 한 번만 빨리 쳐다봐. 우리가 알기로 조직은 공식 느낌을 내려고 정장 입은 사람을 쓰지만 지휘하는 건 후드 입은 쪽이야. 돌아설 시간이 있어?
 
-115. KAIO: Se eu der meia-volta agora, é um grito de culpa. Vou continuar andando, mostrar passaporte e fazer o check-in como qualquer cidadão que não tem nada a esconder. O melhor disfarce é a pressa que parece normal.
-     카이우: 지금 돌아서면 죄를 인정하는 외침이야. 계속 걸어서 여권을 보여 주고 숨길 것 없는 시민처럼 체크인할게. 최고의 위장은 정상으로 보이는 서두름이야.
+115. KAIO: Se eu der meia-volta agora, é um grito de culpa. Preciso ganhar tempo, então vou continuar andando, mostrar passaporte e fazer o check-in como qualquer cidadão que não tem nada a esconder. O melhor disfarce é a pressa que parece normal.
+     카이우: 지금 돌아서면 죄를 인정하는 외침이야. 시간을 벌어야 하니 계속 걸어서 여권을 보여 주고 숨길 것 없는 시민처럼 체크인할게. 최고의 위장은 정상으로 보이는 서두름이야.
 
 116. FUNCIONÁRIA: Passaporte, por favor. Senhor Câmara, o seu nome está numa lista de verificação adicional. Não é nada grave, é rotina. Pode acompanhar o colega que vai ali? É só uma conversa de cinco minutos.
      직원: 여권 주세요. 카마라 씨, 성함이 추가 확인 명단에 있습니다. 심각한 건 아니고 절차예요. 저기 오시는 동료와 함께 가 주시겠어요? 5분 면담일 뿐입니다.
@@ -445,8 +445,8 @@
 137. ZACARIAS: Vai constar, senhor Mendonça, vai constar tudo. Aqui, fazemos tudo com muita paciência e muito papel. Agora entre, por favor. Preparámos-lhe um quarto simples, mas limpo, e uma ceia. O sono ajuda a lembrar.
      자카리아스: 기록될 겁니다, 멘돈사 씨, 모두 기록됩니다. 여기서는 모든 걸 아주 인내심 있게, 서류도 많이 남기며 합니다. 이제 들어오시죠. 소박하지만 깨끗한 방과 저녁을 준비했습니다. 잠은 기억에 도움이 되죠.
 
-138. KAIO: Eu não vou lembrar de nada que eu não tenha vivido. E quero que fique claro que eu não assinei nada, não concordei com nada e não disse nada além do meu nome de hoje.
-     카이우: 겪지 않은 일은 기억하지 못할 겁니다. 그리고 분명히 해 두죠. 저는 아무것도 서명하지 않았고 동의하지 않았으며 오늘의 제 이름 외에 아무 말도 하지 않았습니다.
+138. KAIO: Eu não vou lembrar de nada que eu não tenha vivido. E quero que fique claro que eu não assinei nada, não concordei com nada e não disse nada além do meu nome de hoje. Isso aqui é carta marcada, e eu não entro nesse jogo.
+     카이우: 겪지 않은 일은 기억하지 못할 겁니다. 그리고 분명히 해 두죠. 저는 아무것도 서명하지 않았고 동의하지 않았으며 오늘의 제 이름 외에 아무 말도 하지 않았습니다. 이건 짜고 치는 판이고 저는 그 판에 끼지 않겠습니다.
 
 139. ZACARIAS: Perfeito. É exatamente isso que eu esperava ouvir de si, e é por isso que eu tenho todo o tempo do mundo. Boa noite, senhor Mendonça. A porta não tem tranca por dentro, mas não se preocupe: do lado de fora, tem duas.
      자카리아스: 완벽합니다. 바로 당신에게 기대한 말이고, 그래서 저에겐 세상 모든 시간이 있습니다. 좋은 밤 되세요, 멘돈사 씨. 문은 안쪽에 자물쇠가 없지만 걱정 마세요, 바깥쪽에는 두 개 있습니다.
