@@ -160,8 +160,8 @@
 
 
 ### 장면 4 — ABIN 기술실, 같은 날 오전 (타데우가 커버스토리를 점검한다)
-044. TADEU: Chegou o grande dia da sua nova vida, meu amigo. A partir de agora você é Kaio Mendonça de Souza, consultor da Atlântica Consultoria de Comércio, quarenta e dois clientes e nenhum deles existe de verdade.
-     타데우: 새 인생이 시작되는 큰 날이 왔네, 친구. 이제부터 넌 카이우 멘돈사 지 소자, 아틀란치카 무역 컨설팅 소속 컨설턴트야. 고객은 42곳인데 그중 실제로 존재하는 곳은 하나도 없어.
+044. TADEU: Chegou o grande dia da sua nova vida, meu amigo. A partir de agora você é Rafael Couto de Souza, consultor da Atlântica Consultoria de Comércio, quarenta e dois clientes e nenhum deles existe de verdade.
+     타데우: 새 인생이 시작되는 큰 날이 왔네, 친구. 이제부터 넌 하파에우 쿠투 지 소자, 아틀란치카 무역 컨설팅 소속 컨설턴트야. 고객은 42곳인데 그중 실제로 존재하는 곳은 하나도 없어.
 
 045. KAIO: Nenhum existe de verdade? Então a empresa é de fachada, e o meu cartão de visita é um pedaço de papel bonito com nome inventado. Eu só quero saber se o site abre.
      카이우: 하나도 없다고? 그럼 회사는 위장용이고 내 명함은 지어낸 이름이 박힌 예쁜 종이 조각이라는 거네. 사이트는 열리는지만 알려 줘.
@@ -243,8 +243,8 @@
 070. KAIO: Tenho esposa, que é professora, e uma mãe que me liga todo dia perguntando se eu comi. Se acontecer alguma coisa, o senhor avisa a segunda, mas se for a primeira, o senhor se prepara para uma conversa longa.
      카이우: 아내는 교사이고, 매일 전화해서 밥 먹었냐고 묻는 어머니가 계십니다. 무슨 일이 생기면 아내에게 알려 주세요. 하지만 어머니께 알리신다면 긴 대화를 각오하셔야 합니다.
 
-071. OFICIAL: Ha, a minha mãe também é assim, e olhe que ela mora a dois quarteirões de mim. Muito bem, senhor Mendonça, está liberado. Bem-vindo a Luanda, e tome cuidado com o trânsito, que aqui ninguém respeita a faixa.
-     입국 심사관: 하, 우리 어머니도 그러세요, 저와 두 블록 거리에 사시는데도요. 좋습니다, 멘돈사 씨, 통과입니다. 루안다에 오신 걸 환영합니다. 교통 조심하세요, 여기선 아무도 횡단보도를 안 지키니까요.
+071. OFICIAL: Ha, a minha mãe também é assim, e olhe que ela mora a dois quarteirões de mim. Muito bem, senhor Couto, está liberado. Bem-vindo a Luanda, e tome cuidado com o trânsito, que aqui ninguém respeita a faixa.
+     입국 심사관: 하, 우리 어머니도 그러세요, 저와 두 블록 거리에 사시는데도요. 좋습니다, 쿠투 씨, 통과입니다. 루안다에 오신 걸 환영합니다. 교통 조심하세요, 여기선 아무도 횡단보도를 안 지키니까요.
 
 072. KAIO: Obrigado, e não se preocupe, eu vim do Rio de Janeiro, então já tenho treino. Mas posso fazer uma última pergunta, só por curiosidade, antes de ir embora?
      카이우: 감사합니다. 걱정 마세요, 전 리우 출신이라 이미 훈련이 돼 있어요. 가기 전에 호기심으로 마지막 질문 하나 해도 될까요?
@@ -307,8 +307,8 @@
 
 
 ### 장면 7 — 루안다, 일랴 지구의 식당, 다음 날 저녁 (카이우가 조아킹 음발라와 처음 만난다)
-091. MBALA: O senhor é o Mendonça, da Atlântica? Eu sou o Joaquim Mbala. Sente-se, por favor, mas de costas para a parede, porque eu prefiro ver a porta e o senhor, pelo menos por agora, não tem preferência.
-     음발라: 아틀란치카의 멘돈사 씨 맞습니까? 조아킹 음발라입니다. 앉으세요, 다만 벽을 등지고요. 전 문이 보이는 쪽이 좋고, 적어도 지금은 선생님이 선호하는 자리가 없으니까요.
+091. MBALA: O senhor é o Couto, da Atlântica? Eu sou o Joaquim Mbala. Sente-se, por favor, mas de costas para a parede, porque eu prefiro ver a porta e o senhor, pelo menos por agora, não tem preferência.
+     음발라: 아틀란치카의 쿠투 씨 맞습니까? 조아킹 음발라입니다. 앉으세요, 다만 벽을 등지고요. 전 문이 보이는 쪽이 좋고, 적어도 지금은 선생님이 선호하는 자리가 없으니까요.
 
 092. KAIO: Muito prazer, senhor Mbala. A sua carta me chegou pelo correio de uma colega, e eu vim com a cabeça aberta. Mas antes de qualquer coisa, posso pedir um copo d'água? A viagem foi longa.
      카이우: 만나서 반갑습니다, 음발라 씨. 동료를 통해 선생님 편지를 받았고 열린 마음으로 왔습니다. 그런데 무엇보다 먼저 물 한 잔 부탁해도 될까요? 여정이 길었어서요.
@@ -325,8 +325,8 @@
 096. KAIO: Eu li o que me deixaram ler, que é pouco. O senhor tem uma reputação de ser um homem que escuta mais do que fala, e que sabe de tudo, e que nunca disse nada a ninguém.
      카이우: 읽을 수 있게 해 준 것만 읽었는데, 얼마 안 됩니다. 선생님은 말보다 듣는 걸 많이 하고, 모든 걸 알면서도 누구에게도 아무 말 안 한 분이라는 평판이 있더군요.
 
-097. MBALA: Reputação é uma coisa perigosa, senhor Mendonça. Eu aprendi que um bom balanço esconde mais do que mostra, e que um homem honesto num negócio desonesto vive com a faca no pescoço de qualquer jeito.
-     음발라: 평판은 위험한 겁니다, 멘돈사 씨. 좋은 결산서는 보여 주는 것보다 숨기는 게 많고, 부정직한 사업 속의 정직한 사람은 어차피 목에 칼을 대고 산다는 걸 배웠죠.
+097. MBALA: Reputação é uma coisa perigosa, senhor Couto. Eu aprendi que um bom balanço esconde mais do que mostra, e que um homem honesto num negócio desonesto vive com a faca no pescoço de qualquer jeito.
+     음발라: 평판은 위험한 겁니다, 쿠투 씨. 좋은 결산서는 보여 주는 것보다 숨기는 게 많고, 부정직한 사업 속의 정직한 사람은 어차피 목에 칼을 대고 산다는 걸 배웠죠.
 
 098. KAIO: Então vamos pôr as cartas na mesa, senhor Mbala. Eu não vim comprar nada e não vim ameaçar ninguém. Eu vim ouvir o que o senhor quer contar, e decidir depois se eu sou a pessoa certa para ajudar.
      카이우: 그럼 속을 터놓고 얘기하죠, 음발라 씨. 전 뭘 사러 온 것도, 누굴 협박하러 온 것도 아닙니다. 선생님이 하려는 이야기를 들으러 왔고, 그 뒤에 제가 도울 적임자인지 정하겠습니다.

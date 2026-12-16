@@ -122,8 +122,8 @@
      카이우: 끊고 유심을 빼서 반으로 꺾고, 이름도 어떤 정보도 확인해 주지 않아. 진짜 통신사는 문자를 보내지 새벽에 전화해 비밀번호를 묻지 않으니까.
 
 ### 장면 3 — 바이샤 지역 카페, 같은 날 오전 열한 시 (카이우가 사라졌다 돌아온 기자 아멜리아와 재회한다)
-032. AMÉLIA: Então o senhor voltou. Passaram-se dez dias e eu já tinha decidido que nunca mais o veria, porque quem some no meio de um combinado costuma ser dado como morto ou como traidor.
-     아멜리아: 그러니까 돌아오셨군요. 열흘이 지났고 저는 다시는 못 볼 거라 결론 내렸어요. 약속 도중에 사라진 사람은 보통 죽었거나 배신자로 여겨지니까요.
+032. AMÉLIA: Então o senhor voltou. Passaram-se mais de duas semanas e eu já tinha decidido que nunca mais o veria, porque quem some no meio de um combinado costuma ser dado como morto ou como traidor.
+     아멜리아: 그러니까 돌아오셨군요. 2주가 넘게 지났고 저는 다시는 못 볼 거라 결론 내렸어요. 약속 도중에 사라진 사람은 보통 죽었거나 배신자로 여겨지니까요.
 
 033. KAIO: Voltei, e fico aliviado de ver a senhora inteira. Para quem está de fora, Amélia, hoje eu sou Leandro Ferraz, consultor de logística portuária. Para a senhora continuo a ser o Kaio. Por onde andou desde aquela manhã no jardim?
      카이우: 돌아왔고, 무사하신 걸 보니 안심입니다. 바깥사람들에게 오늘의 저는 항만 물류 컨설턴트 레안드루 페하스지만 아멜리아 씨에게는 계속 카이우예요. 그 아침 정원 이후로 어디 계셨습니까?
@@ -413,14 +413,14 @@
 126. KAIO: Então não é você, e também não é só um acaso. Alguém lê o nosso canal, e essa pessoa conhece as nossas regras tão bem quanto a gente. Vou atender a ligação, porque se eu não atender, eles virão pessoalmente.
      카이우: 그럼 네가 아니고 우연만도 아니네. 누군가 우리 채널을 읽고 우리 규칙을 우리만큼 잘 알아. 전화를 받겠어. 안 받으면 그들이 직접 올 테니까.
 
-127. ZACARIAS: Boa noite, senhor Mendonça. Peço desculpas por incomodar a esta hora, mas me disseram que o senhor gosta de conversar com gente educada, e eu sou o coronel Zacarias, a quem o senhor tem perguntado tanto, em tantas cidades.
+127. ZACARIAS: Boa noite, senhor Ferraz. Peço desculpas por incomodar a esta hora, mas me disseram que o senhor gosta de conversar com gente educada, e eu sou o coronel Zacarias, a quem o senhor tem perguntado tanto, em tantas cidades.
      자카리아스: 좋은 밤입니다, 멘돈사 씨. 이 시간에 방해해서 미안합니다만, 예의 바른 사람과 대화하길 좋아하신다고 들었습니다. 저는 자카리아스 대령, 당신이 여러 도시에서 그렇게 많이 물어보고 다닌 사람입니다.
 
 128. KAIO: Boa noite, coronel. O senhor tem o número certo e o nome errado. Aqui só há um viajante cansado de nome Ferraz, que procurava um quarto barato.
      카이우: 안녕하십니까, 대령님. 번호는 맞게 거셨는데 이름은 틀렸습니다. 여기엔 싼 방을 찾던 페라스라는 지친 여행자뿐입니다.
 
-129. ZACARIAS: Senhor Mendonça, eu tenho sessenta anos de paciência, ou quase isso, dependendo da hora. Prefiro que não percamos tempo com Ferraz, Dantas ou Couto. Kaio Mendonça, trinta e sete anos, carioca, casado com uma professora de história. Eu li o seu dossiê.
-     자카리아스: 멘돈사 씨, 저는 육십 년의 인내심이 있습니다, 시간에 따라 거의 그렇다고 해 두죠. 페라스든 단타스든 코우투든 시간 낭비는 말죠. 카이우 멘돈사, 서른일곱, 카리오카, 역사 교사와 결혼했죠. 당신 신상 자료를 읽었습니다.
+129. ZACARIAS: Senhor Mendonça, eu tenho sessenta anos de paciência, ou quase isso, dependendo da hora. Prefiro que não percamos tempo com Ferraz, Camargo ou Couto, que são nomes de aluguel. Kaio Mendonça, trinta e sete anos, carioca, casado com uma professora de história. Eu li o seu dossiê.
+     자카리아스: 멘돈사 씨, 저는 육십 년의 인내심이 있습니다, 시간에 따라 거의 그렇다고 해 두죠. 페라스든 카마르구든 쿠투든 시간 낭비는 말죠, 다 빌린 이름이잖아요. 카이우 멘돈사, 서른일곱, 카리오카, 역사 교사와 결혼했죠. 당신 신상 자료를 읽었습니다.
 
 130. KAIO: O senhor tem uma imaginação generosa, coronel. Mas se o senhor está me ligando, deve ter uma proposta. Gente como o senhor não liga só para dizer boa noite.
      카이우: 상상력이 후하시군요, 대령님. 하지만 전화하셨다면 제안이 있겠죠. 대령님 같은 분은 안부 인사만 하려고 전화하지 않습니다.

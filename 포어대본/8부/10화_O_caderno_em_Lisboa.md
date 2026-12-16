@@ -1,7 +1,7 @@
 # 8부 10화 — O caderno em Lisboa (리스본의 장부)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 리스본(바이샤 호텔, 알파마 골목, 카페, 이녜스의 사무실), 브라질리아(화상·전화 연결), 리우(전화) · 시점/날짜: 8부 2막 후반, 가을 목요일 오전~밤
+> - 무대: 리스본(바이샤 호텔, 알파마 골목, 카페, 이녜스의 사무실), 브라질리아(화상·전화 연결), 리우(전화) · 시점/날짜: 8부 2막 후반, 목요일 오전~밤
 > - 등장인물: KAIO MENDONÇA(카이우), HELENA DUARTE(엘레나), TADEU BARROS(타데우), DRA. INÊS MARQUES(이녜스, 리스본 변호사, 48세), AMÉLIA NHANTUMBO(아멜리아, 마푸투 기자, 37세), DONA NEIDE(네이지 부인), JOAQUIM MBALA(음발라, 루안다 회계사, 55세, 문자로만)
 > - 난이도: B1 · 첩보 기술: 증거 보관 기록(cadeia de custódia) — 원본 보존·해시, 봉인 봉투와 번호, 인수인계 기록지로 증거의 이동 이력을 끊김 없이 남기는 기법 · 일상 대화 장면: 장면 6, 축구 중계 논쟁(어머니와 전화)
 > - 말투·방언 포인트: 이녜스는 포르투갈 사람(약한 PT-PT 색: "pois", "fixe", "miúdo", 높임은 "o senhor/o Kaio"), 아멜리아는 모잠비크 억양을 약하게(차분하고 정확한 문장), 엘레나는 미나스("uai", "trem"), 타데우는 페르남부쿠("oxente", "visse?"), 카이우는 리우("caraca", "pô", "tá ligado"). 대사는 기본 PT-BR.
@@ -45,11 +45,11 @@
 006. KAIO: Por isso estou em Lisboa. A doutora Inês Marques, advogada que já representou duas das empresas que aparecem no caderno, aceitou me encontrar hoje. Ela conhece o estilo de escrita dos contabilistas da rede melhor do que qualquer perito nosso.
      카이우: 그래서 제가 리스본에 있는 거죠. 장부에 나오는 회사 두 곳을 대리한 적 있는 이녜스 마르케스 변호사가 오늘 만나 주기로 했습니다. 그분은 우리 감정관 누구보다 이 조직 회계사들의 필체와 방식을 잘 압니다.
 
-007. HELENA: Advogada de empresa que está no caderno. Não me agrada, mas é o que temos. Você não vai contar quem é de verdade, certo? Seu nome na reunião é Carlos Matos, consultor de comércio exterior.
-     엘레나: 장부에 나오는 회사의 변호사라... 마음에 안 들지만 우리가 가진 건 그것뿐이죠. 당신 정체는 말하지 않을 거죠? 회의에서 이름은 카를루스 마투스, 대외무역 컨설턴트예요.
+007. HELENA: Advogada de empresa que está no caderno. Não me agrada, mas é o que temos. Você não vai contar quem é de verdade, certo? Seu nome na reunião é Renato Camargo, consultor de comércio exterior.
+     엘레나: 장부에 나오는 회사의 변호사라... 마음에 안 들지만 우리가 가진 건 그것뿐이죠. 당신 정체는 말하지 않을 거죠? 회의에서 이름은 헤나투 카마르구, 대외무역 컨설턴트예요.
 
-008. KAIO: Carlos Matos, entendido. Tenho cartão de visita, e-mail com histórico de seis meses e até uma história sobre exportação de café que o Tadeu me obrigou a decorar.
-     카이우: 카를루스 마투스, 알겠습니다. 명함도 있고, 6개월 치 이력이 있는 이메일도 있고, 타데우가 억지로 외우게 한 커피 수출 이야기까지 준비했어요.
+008. KAIO: Renato Camargo, entendido. Tenho cartão de visita, e-mail com histórico de seis meses e até uma história sobre exportação de café que o Tadeu me obrigou a decorar.
+     카이우: 헤나투 카마르구, 알겠습니다. 명함도 있고, 6개월 치 이력이 있는 이메일도 있고, 타데우가 억지로 외우게 한 커피 수출 이야기까지 준비했어요.
 
 009. HELENA: Ótimo. Agora presta atenção, que eu vou falar uma vez só. Lisboa é uma cidade pequena, e a rede tem gente aqui que conhece o rosto do Mbala e, quem sabe, o seu. Hoje você faz a ronda inteira do material antes de chegar perto da advogada, com tudo registrado.
      엘레나: 좋아요. 이제 집중해요, 한 번만 말할 거예요. 리스본은 작은 도시고, 조직에는 음발라의 얼굴, 어쩌면 당신 얼굴을 아는 사람이 있어요. 오늘은 변호사 근처에 가기 전에 자료 전체를 기록과 함께 한 바퀴 점검하세요.
@@ -180,14 +180,14 @@
 050. TADEU: Acho, não. Quando "acho" aparece no relatório, eu aperto o cinto. Mas tá liberado. Segue pro café da doutora Inês, pelo sim, pelo não, e assina a entrega na frente dela.
      타데우: "같아"는 안 돼. 보고서에 "같아"가 나오면 난 안전벨트를 매. 하지만 통과야. 혹시 모르니 이네스 박사 카페로 가서 그녀 앞에서 인계 서명을 받아.
 
-051. INÊS: Ora, o senhor Carlos Matos. Mais um nome na sua coleção, e eu começo a gostar dela. Chegou pontualíssimo, o que já é raro nesta cidade. Sente-se, por favor. Aqui o café é fraco, mas o pastel de nata é honesto.
-     이녜스: 아, 카를루스 마투스 씨. 수집품에 이름이 또 하나 늘었네요, 슬슬 마음에 들기 시작해요. 시간을 아주 정확히 지키셨네요, 이 도시에선 드문 일이에요. 앉으세요. 여기 커피는 약하지만 에그타르트는 정직해요.
+051. INÊS: Ora, o senhor Camargo outra vez. Já conheço o Couto e o Camargo, e começo a gostar da coleção. Chegou pontualíssimo, o que já é raro nesta cidade. Sente-se, por favor. Aqui o café é fraco, mas o pastel de nata é honesto.
+     이녜스: 아, 또 카마르구 씨군요. 쿠투 씨와 카마르구 씨를 알게 됐는데 이 수집품이 슬슬 마음에 들어요. 시간을 아주 정확히 지키셨네요, 이 도시에선 드문 일이에요. 앉으세요. 여기 커피는 약하지만 에그타르트는 정직해요.
 
 052. KAIO: Muito prazer de novo, doutora, e obrigado por me receber com tão pouca antecedência. A senhora é a pessoa certa pra me ajudar a entender uns documentos que chegaram às minhas mãos.
      카이우: 다시 뵙게 되어 반갑습니다, 박사님. 이렇게 급하게 시간을 내 주셔서 감사합니다. 제 손에 들어온 문서 몇 개를 이해하는 데 박사님이 적임자시고요.
 
-053. INÊS: Documentos que "chegaram às suas mãos". Gosto da expressão, é bem diplomática. Eu vou ser direta, Dr. Matos: quem me procura com documentos assim normalmente quer um de dois favores. Ou que eu confirme que são verdadeiros, ou que eu garanta que são falsos.
-     이녜스: 문서가 "손에 들어왔다". 그 표현 좋네요, 아주 외교적이에요. 직설적으로 말할게요, 마투스 박사님. 이런 문서를 들고 오는 분은 보통 둘 중 하나를 원해요. 진짜라고 확인해 주거나, 가짜라고 보증해 주거나.
+053. INÊS: Documentos que "chegaram às suas mãos". Gosto da expressão, é bem diplomática. Eu vou ser direta, Dr. Camargo: quem me procura com documentos assim normalmente quer um de dois favores. Ou que eu confirme que são verdadeiros, ou que eu garanta que são falsos.
+     이녜스: 문서가 "손에 들어왔다". 그 표현 좋네요, 아주 외교적이에요. 직설적으로 말할게요, 카마르구 박사님. 이런 문서를 들고 오는 분은 보통 둘 중 하나를 원해요. 진짜라고 확인해 주거나, 가짜라고 보증해 주거나.
 
 054. KAIO: Nenhum dos dois, doutora. Eu quero saber se a forma do documento é coerente com a forma como essas empresas escrevem. O conteúdo eu avalio depois, com outras fontes.
      카이우: 둘 다 아닙니다, 박사님. 저는 문서의 형식이 이 회사들이 글을 쓰는 방식과 일치하는지 알고 싶어요. 내용은 나중에 다른 출처로 따로 검증하겠습니다.
@@ -204,7 +204,7 @@
 058. KAIO: A senhora reconheceu o nome sem eu ter dito. Isso é um problema pra mim, doutora, porque o nome do contabilista não estava em nenhuma folha que eu mostrei.
      카이우: 제가 말하지 않았는데 이름을 알아보셨네요. 저에게는 문제입니다, 박사님. 제가 보여 드린 어떤 쪽에도 그 회계사의 이름은 없었으니까요.
 
-059. INÊS: Pois não estava. Mas eu não nasci ontem, Dr. Matos, nem o senhor, imagino. Quem escreve o sete assim e usa essa sigla, "R.C.", para "recebimento confirmado", é o Mbala. O senhor conheceu o homem, ou conheceu apenas os papéis?
+059. INÊS: Pois não estava. Mas eu não nasci ontem, Dr. Camargo, nem o senhor, imagino. Quem escreve o sete assim e usa essa sigla, "R.C.", para "recebimento confirmado", é o Mbala. O senhor conheceu o homem, ou conheceu apenas os papéis?
      이녜스: 맞아요, 없었죠. 하지만 저는 어제 태어난 사람이 아니고, 박사님도 아닐 테죠. 7을 그렇게 쓰고 "R.C."라는 약어를 "수령 확인"으로 쓰는 건 음발라예요. 그분을 직접 아세요, 아니면 서류만 아세요?
 
 060. KAIO: Conheci o homem, e é por isso que estou preocupado. Mas vou pôr as cartas na mesa: eu não sou consultor de comércio exterior, doutora. A senhora já desconfiava, e eu prefiro dizer a verdade a ser descoberto no meio da conversa.
@@ -265,8 +265,8 @@
 078. KAIO: Isso vale ouro. Vou anotar a página e a linha, e peço ao Tadeu pra cruzar as datas de feriado com outros lançamentos parecidos. Se houver outros domingos, a gente tem um padrão.
      카이우: 금만큼 값져요. 쪽과 줄을 적어 두고, 타데우에게 공휴일 날짜를 비슷한 다른 기록과 교차 대조해 달라고 할게요. 일요일이 더 있으면 패턴이 생겨요.
 
-079. INÊS: Faça isso, mas deixe-me avisá-lo de uma coisa, Dr. Matos. Eu estou a ajudar porque conheci o Mbala e porque me custa ver um homem honesto metido neste esquema. Mas, mais cedo ou mais tarde, alguém vai perguntar-me o que fiz hoje, e eu prefiro não mentir.
-     이녜스: 그렇게 하세요. 하지만 한 가지 알려 드릴게요, 마투스 박사님. 제가 돕는 건 음발라를 알았고, 정직한 사람이 이 구조에 얽힌 걸 보기 괴롭기 때문이에요. 하지만 언젠가는 누가 오늘 제가 뭘 했는지 물을 거고, 저는 거짓말하고 싶지 않아요.
+079. INÊS: Faça isso, mas deixe-me avisá-lo de uma coisa, Dr. Camargo. Eu estou a ajudar porque conheci o Mbala e porque me custa ver um homem honesto metido neste esquema. Mas, mais cedo ou mais tarde, alguém vai perguntar-me o que fiz hoje, e eu prefiro não mentir.
+     이녜스: 그렇게 하세요. 하지만 한 가지 알려 드릴게요, 카마르구 박사님. 제가 돕는 건 음발라를 알았고, 정직한 사람이 이 구조에 얽힌 걸 보기 괴롭기 때문이에요. 하지만 언젠가는 누가 오늘 제가 뭘 했는지 물을 거고, 저는 거짓말하고 싶지 않아요.
 
 080. KAIO: Entendo e respeito. Se alguém perguntar, diga que um consultor trouxe páginas e a senhora olhou a caligrafia. É a verdade, e é o suficiente.
      카이우: 이해하고 존중합니다. 누가 물으면 컨설턴트가 쪽들을 가져왔고 필체를 봐 줬다고 하세요. 사실이고, 그걸로 충분해요.
@@ -306,8 +306,8 @@
      네이지: 이제 제대로 저녁 먹어, 식은 음식은 몸에 나빠. 그리고 컴퓨터 앞에 늦게까지 있지 마. 뽀뽀, 내 사랑, 하느님이 널 지켜 주시기를.
 
 ### 장면 7 — 호텔 객실, 밤 (마푸투의 기자 아멜리아가 암호화 통화로 연락한다)
-092. AMÉLIA: Boa noite, senhor Mendonça. Aqui é Amélia Nhantumbo, de Maputo. O seu colega Tadeu deu-me este número e disse que a chamada é segura. Peço desculpa pela hora, mas não pude esperar.
-     아멜리아: 안녕하세요, 멘돈사 씨. 마푸투의 아멜리아 냔툼부입니다. 동료 타데우 씨가 이 번호를 주면서 통화가 안전하다고 했어요. 시간이 늦어 죄송하지만 기다릴 수 없었어요.
+092. AMÉLIA: Boa noite, senhor Kaio. Aqui é Amélia Nhantumbo, de Maputo. O seu colega Tadeu deu-me este número e disse que a chamada é segura. Peço desculpa pela hora, mas não pude esperar.
+     아멜리아: 안녕하세요, 카이우 씨. 마푸투의 아멜리아 냔툼부입니다. 동료 타데우 씨가 이 번호를 주면서 통화가 안전하다고 했어요. 시간이 늦어 죄송하지만 기다릴 수 없었어요.
 
 093. KAIO: Boa noite, senhora Amélia. Pode falar, a linha está protegida. Mas vou pedir que a senhora evite nomes de pessoas e lugares específicos até eu confirmar que ninguém mais está ouvindo.
      카이우: 안녕하세요, 아멜리아 씨. 말씀하세요, 회선은 보호돼 있어요. 다만 아무도 더 안 듣는다고 확인될 때까지 특정인 이름과 장소는 피해 주세요.
@@ -342,8 +342,8 @@
 103. KAIO: Eu agradeço e peço sim. Segure o texto por pelo menos quarenta e oito horas. Vou saber mais amanhã, e te aviso por esse mesmo canal. Se eu não ligar, pergunte pro Tadeu.
      카이우: 감사하고, 요청드립니다. 최소 48시간 게재를 미뤄 주세요. 내일 더 알게 될 테니 같은 채널로 알려 드릴게요. 제가 연락하지 않으면 타데우에게 물어보세요.
 
-104. AMÉLIA: Assim farei. Cuide-se, senhor Mendonça. Em Moçambique dizemos que o rio que não se vê é o que mais arrasta. Parece que estamos todos dentro de um rio assim.
-     아멜리아: 그렇게 할게요. 몸조심하세요, 멘돈사 씨. 모잠비크에서는 보이지 않는 강이 가장 많이 쓸어 간다고 해요. 우리 모두 그런 강 안에 있는 것 같네요.
+104. AMÉLIA: Assim farei. Cuide-se, senhor Kaio. Em Moçambique dizemos que o rio que não se vê é o que mais arrasta. Parece que estamos todos dentro de um rio assim.
+     아멜리아: 그렇게 할게요. 몸조심하세요, 카이우 씨. 모잠비크에서는 보이지 않는 강이 가장 많이 쓸어 간다고 해요. 우리 모두 그런 강 안에 있는 것 같네요.
 
 ### 장면 8 — 호텔 객실, 자정 무렵 (타데우의 경고, 엘레나의 결정)
 105. TADEU: Kaio, acorda o cérebro, que eu tenho coisa. Passei a tarde cruzando as imagens das câmeras públicas do caminho que você fez. A mulher do casaco vermelho entrou numa agência de câmbio quarenta minutos depois de te perder. E saca só quem ela encontrou lá dentro.
@@ -379,14 +379,14 @@
 115. KAIO: Estou ouvindo, chefe. Pode listar.
      카이우: 듣고 있습니다, 팀장님. 말씀하세요.
 
-116. HELENA: Primeiro: identidade nova, passaporte e história de cobertura limpos, que o Tadeu prepara até amanhã de manhã. Segundo: você chega a Luanda como Carlos Matos, com voo de conexão que ninguém associe a Lisboa. Terceiro: duas janelas de contato por dia, às oito da manhã e às oito da noite, e se uma falhar, a gente começa o protocolo de retirada.
-     엘레나: 첫째, 새 신분, 깨끗한 여권과 위장 이력을 타데우가 내일 아침까지 준비해요. 둘째, 카를루스 마투스로 루안다에 가되, 리스본과 연결되지 않는 환승편으로요. 셋째, 하루 두 번 연락 창구, 아침 8시와 저녁 8시. 하나라도 실패하면 철수 절차를 시작해요.
+116. HELENA: Primeiro: identidade nova, passaporte e história de cobertura limpos, que o Tadeu prepara até amanhã de manhã. Segundo: você chega a Luanda como Leandro Ferraz, o nome de Maputo que ainda não circulou em Luanda, com voo de conexão que ninguém associe a Lisboa.
+     엘레나: 첫째, 새 신분, 깨끗한 여권과 위장 이력을 타데우가 내일 아침까지 준비해요. 둘째, 마푸투에서 쓴 이름이지만 아직 루안다에 돌지 않은 레안드루 페라스로 가되, 리스본과 연결되지 않는 환승편으로요.
 
-117. TADEU: Eu cuido da identidade e da ponte aérea, chefa. Só tem um porém: a gente ainda não sabe se o nome Carlos Matos não vazou aqui em Lisboa, porque a doutora Inês escutou ele de viva voz.
-     타데우: 신분과 항공편은 제가 맡을게요, 팀장님. 하나 걸리는 건, 이녜스 박사가 그 이름을 직접 들었으니 카를루스 마투스가 리스본에서 새지 않았다고 확신 못 한다는 거예요.
+117. TADEU: Eu cuido da identidade e da ponte aérea, chefa. Só tem um porém: a gente ainda não sabe se o nome Camargo não vazou aqui em Lisboa, porque a doutora Inês escutou ele de viva voz.
+     타데우: 신분과 항공편은 제가 맡을게요, 팀장님. 하나 걸리는 건, 이녜스 박사가 그 이름을 직접 들었으니 카마르구가 리스본에서 새지 않았다고 확신 못 한다는 거예요.
 
-118. HELENA: Bom ponto. Então o Carlos Matos morre hoje à noite, e o seu nome em Luanda será outro. O Tadeu escolhe e te manda por canal criptografado antes das seis. E, Kaio, mais uma coisa.
-     엘레나: 좋은 지적이에요. 그럼 카를루스 마투스는 오늘 밤 죽고, 루안다에서 당신 이름은 다른 이름이에요. 타데우가 고르고 6시 전에 암호화 채널로 보내요. 그리고 카이우, 하나 더 있어요.
+118. HELENA: Bom ponto. Então o Camargo morre hoje à noite, e o seu nome em Luanda será o Ferraz. O Tadeu manda os documentos por canal criptografado antes das seis. E, Kaio, mais uma coisa.
+     엘레나: 좋은 지적이에요. 그럼 카마르구는 오늘 밤 죽고, 루안다에서 당신 이름은 페라스예요. 타데우가 6시 전에 암호화 채널로 서류를 보내요. 그리고 카이우, 한 가지 더.
 
 119. KAIO: Pode falar, chefe.
      카이우: 말씀하세요, 팀장님.
@@ -441,5 +441,5 @@
      카이우: 잘 자, 타데우. 음발라가 장부를 태우고 있다면 남은 걸 구할 시간이 별로 없어. 그리고 그가 스스로를 태우는 중이라면, 나는 불보다 먼저 도착하고 싶어.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 빨간 코트 여자와 회색 점퍼 남자(루안다에서 지시받는 감시조), 성탄절 일요일의 현금 지급 기록(운반책의 존재), "Cunene Atlântico, Lda."와 카스카이스 부동산, 이녜스가 카이우의 이름(카를루스 마투스)을 직접 들은 점(신분 노출 경로), 아멜리아에게 온 "옳은 책은 닫혀 있어야 한다" 협박성 전화.
+- 복선: 빨간 코트 여자와 회색 점퍼 남자(루안다에서 지시받는 감시조), 성탄절 일요일의 현금 지급 기록(운반책의 존재), "Cunene Atlântico, Lda."와 카스카이스 부동산, 이녜스가 카이우의 이름(헤나투 카마르구)을 직접 들은 점(신분 노출 경로), 아멜리아에게 온 "옳은 책은 닫혀 있어야 한다" 협박성 전화.
 - 다음 화로 이어지는 끈: 음발라의 마지막 문자 "O livro está a arder... igreja da colina, antes do meio-dia de sábado." 카이우가 새 신분으로 루안다행. 카이우-본부 하루 두 번 연락 창구(8시/20시)와 실패 시 철수 절차.

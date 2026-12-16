@@ -37,7 +37,7 @@
 004. TADEU: Comprei em nome do Renato, sim, mas por um cartão que não passa por nenhum sistema do escritório dela. E a conta de e-mail também é nova. Se tem vazamento, não veio de mim, visse? Eu verifiquei três vezes antes de dormir.
      타데우: 헤나투 이름으로 샀지만 그 사무소 어느 시스템도 지나지 않는 카드로 샀어요. 이메일 계정도 새것이고요. 유출이 있다면 제 쪽은 아니에요, 알겠죠? 자기 전에 세 번 확인했어요.
 
-005. HELENA: Ninguém está acusando ninguém, Tadeu. Mas a lição é clara: a lenda de Camargo está queimada. Kaio, a partir de agora você não usa mais o nome de Renato, nem a Verdemar, nem nada do que veio de Lisboa.
+005. HELENA: Ninguém está acusando ninguém, Tadeu. Mas a lição é clara: a lenda de Camargo está queimada para Maputo, porque a Inês sabia da viagem antes de você contar. Kaio, em Maputo você não usa o nome de Renato, nem a Verdemar, nem o Couto que já foi exposto em Luanda, nem nada do que veio de Lisboa.
      엘레나: 아무도 누구를 비난하지 않아, 타데우. 하지만 교훈은 명확해, 카마르구 위장은 타 버렸어. 카이우, 지금부터 헤나투 이름도, 베르데마르도, 리스본에서 온 건 아무것도 쓰지 않는다.
 
 006. KAIO: Entendido. Então vou como quem? Eu preciso de um nome pra apresentar à jornalista, e a senhora disse que eu não devo mentir pra ela.
@@ -108,7 +108,7 @@
 027. AMÉLIA: Então é o senhor, em carne e osso. Aquela chamada de vídeo de Lisboa mostrou-me um rosto cansado, e ao vivo é pior. Não se levante, não me estenda a mão, e fale baixo. Quero que pareça que somos dois conhecidos a falar de livros, porque aqui as paredes, às vezes, têm ouvidos.
      아멜리아: 그러니까 실물이 이분이군요. 리스본에서 한 화상 통화에서는 피곤한 얼굴이더니 직접 보니 더하네요. 일어나지 말고 악수도 청하지 마세요, 낮게 말하시고요. 책 이야기를 하는 지인 두 사람처럼 보이길 바라요. 여기선 벽에도 귀가 있을 때가 있으니까요.
 
-028. KAIO: Bom dia, Amélia. Agora com som e sem atraso de conexão, prazer. Combinado, vou fingir que estou dizendo coisas inteligentes sobre literatura, o que, aliás, não é tão distante da minha realidade.
+028. KAIO: Bom dia, Amélia. O Couto da chamada de vídeo era nome de trabalho, e hoje eu sou o Kaio mesmo. Agora com som e sem atraso de conexão, prazer. Combinado, vou fingir que estou dizendo coisas inteligentes sobre literatura, o que, aliás, não é tão distante da minha realidade.
      카이우: 안녕하세요, 아멜리아. 이번엔 소리도 끊김 없이 만나 반갑습니다. 알겠어요, 문학에 대해 똑똑한 말을 하는 척하죠. 사실 제 현실과 그리 멀지도 않아요.
 
 029. AMÉLIA: Gosto do seu humor, mas hoje não tenho paciência para ele. Pelo ecrã qualquer um parece honesto, por isso quero ouvir de novo, olhando para si: quem é o senhor, quem o enviou, e o que quer de mim. Em ordem, por favor, e sem poesia.

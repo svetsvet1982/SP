@@ -84,11 +84,11 @@
 019. ORESTES: Então o Kaio entrou numa cela, ou está perto disso. Ele é um bom rapaz. Eu o conheço desde que era um menino de trinta anos com mais coragem do que técnica. Hoje tem coragem e técnica, e isso me tranquiliza um pouco.
      오레스치스: 그럼 카이우는 감방에 들어갔거나 가까운 상태군. 좋은 청년이야. 용기는 많고 기술은 부족한 서른 살 소년이던 때부터 알았어. 오늘은 용기와 기술을 둘 다 갖췄으니 조금 안심이 되네.
 
-020. TADEU: Eu queria mesmo ouvir isso, seu Orestes, mas a gente tá com as mãos amarradas. Pelo consulado, a resposta é que não há registro de detenção de nenhum Renato Câmara em Luanda. E, se não há registro, ninguém quer abrir um processo.
-     타데우: 그 말을 꼭 듣고 싶었어요, 오레스치스 선배님, 하지만 우리는 손발이 묶였어요. 영사관 답변은 루안다에 헤나투 카마라 구금 기록이 없다는 거예요. 기록이 없으면 아무도 절차를 열려 하지 않죠.
+020. TADEU: Eu queria mesmo ouvir isso, seu Orestes, mas a gente tá com as mãos amarradas. Pelo consulado, a resposta é que não há registro de detenção de nenhum Leandro Ferraz em Luanda. E, se não há registro, ninguém quer abrir um processo.
+     타데우: 그 말을 꼭 듣고 싶었어요, 오레스치스 선배님, 하지만 우리는 손발이 묶였어요. 영사관 답변은 루안다에 레안드루 페라스 구금 기록이 없다는 거예요. 기록이 없으면 아무도 절차를 열려 하지 않죠.
 
-021. HELENA: E o pior é que, oficialmente, o Renato Câmara não é ninguém. Se a gente disser o nome verdadeiro, o Kaio vira alvo de outro tipo de pressão. Se a gente não disser, ele continua sumido. É um xeque-mate que eu não aprendi a evitar.
-     엘레나: 최악은 공식적으로 헤나투 카마라가 아무도 아니라는 거예요. 진짜 이름을 말하면 카이우는 다른 종류의 압박 대상이 되고, 안 말하면 계속 사라진 채죠. 제가 피하는 법을 못 배운 체크메이트예요.
+021. HELENA: E o pior é que, oficialmente, o Leandro Ferraz não é ninguém. Se a gente disser o nome verdadeiro, o Kaio vira alvo de outro tipo de pressão. Se a gente não disser, ele continua sumido. É um xeque-mate que eu não aprendi a evitar.
+     엘레나: 최악은 공식적으로 레안드루 페라스가 아무도 아니라는 거예요. 진짜 이름을 말하면 카이우는 다른 종류의 압박 대상이 되고, 안 말하면 계속 사라진 채죠. 제가 피하는 법을 못 배운 체크메이트예요.
 
 022. ORESTES: Calma, Helena. Quando eu era jovem, um instrutor me ensinou que o desespero é um conselheiro caro e mal-humorado. A gente não bate de frente com o tempo, a gente negocia com ele. Agora, vocês já fizeram o interruptor do Kaio funcionar?
      오레스치스: 진정해, 엘레나. 젊을 때 교관이 가르쳐 줬어, 절망은 비싸고 성질 나쁜 조언자라고. 우리는 시간과 정면으로 부딪치지 않고 협상하는 거야. 그런데 카이우의 스위치는 작동하게 해 놨나?
@@ -185,29 +185,29 @@
 052. ZACARIAS: Boa tarde, senhor Mendonça. Sente-se, por favor. Aceita um café? Pedi que o preparassem fresco. O senhor tem dormido mal, vê-se nos olhos, e eu não quero que se diga que o tratei sem a hospitalidade que a minha mãe me ensinou.
      자카리아스: 좋은 오후입니다, 멘돈사 씨. 앉으세요. 커피 드시겠습니까? 신선하게 준비시켰습니다. 잘 못 주무신 게 눈에 보이는군요, 어머니가 가르친 환대 없이 대했다는 말이 나오지 않았으면 합니다.
 
-053. KAIO: Aceito o café, obrigado. Mas o nome que o senhor usa não é o meu. Eu me chamo Renato Câmara, e continuo a pedir que me levem ao consulado do Brasil ou me deixem falar com um advogado.
-     카이우: 커피는 받겠습니다, 감사합니다. 하지만 쓰시는 이름은 제 이름이 아닙니다. 저는 헤나투 카마라이고, 계속 브라질 영사관에 데려가 달라고, 변호사와 통화하게 해 달라고 요청합니다.
+053. KAIO: Aceito o café, obrigado. Mas o nome que o senhor usa não é o meu. Eu me chamo Leandro Ferraz, e continuo a pedir que me levem ao consulado do Brasil ou me deixem falar com um advogado.
+     카이우: 커피는 받겠습니다, 감사합니다. 하지만 쓰시는 이름은 제 이름이 아닙니다. 저는 레안드루 페라스이고, 계속 브라질 영사관에 데려가 달라고, 변호사와 통화하게 해 달라고 요청합니다.
 
-054. ZACARIAS: Renato Câmara, certo. Eu respeito o seu trabalho, senhor Renato. É difícil sustentar um nome por dois dias seguidos sem se contradizer. Mas eu prefiro conversar com um homem que sabe de que lado está. Diga-me, como foi a viagem de Lisboa?
-     자카리아스: 헤나투 카마라, 맞습니다. 당신 일을 존중합니다, 헤나투 씨. 이틀 연속으로 모순 없이 이름 하나를 유지하는 건 어려운 일이죠. 하지만 저는 자기 편이 어딘지 아는 사람과 대화하는 걸 선호합니다. 말씀해 보세요, 리스본에서의 여정은 어땠습니까?
+054. ZACARIAS: Leandro Ferraz, certo. Eu respeito o seu trabalho, senhor Leandro. É difícil sustentar um nome por dois dias seguidos sem se contradizer. Mas eu prefiro conversar com um homem que sabe de que lado está. Diga-me, como foi a viagem de Lisboa?
+     자카리아스: 레안드루 페라스, 맞습니다. 당신 일을 존중합니다, 레안드루 씨. 이틀 연속으로 모순 없이 이름 하나를 유지하는 건 어려운 일이죠. 하지만 저는 자기 편이 어딘지 아는 사람과 대화하는 걸 선호합니다. 말씀해 보세요, 리스본에서의 여정은 어땠습니까?
 
 055. KAIO: Eu não venho de Lisboa. Cheguei a Luanda via Joanesburgo, em um voo de sexta-feira, e posso mostrar o bilhete. Se a pergunta é uma armadilha, o senhor perdeu tempo.
      카이우: 저는 리스본에서 오지 않았습니다. 금요일 비행으로 요하네스버그를 거쳐 루안다에 왔고 항공권을 보여 드릴 수 있어요. 그 질문이 함정이라면 시간을 낭비하셨습니다.
 
-056. ZACARIAS: Armadilha é palavra forte para um simples café. Mas repare, senhor Renato: eu perguntei de Lisboa, e o senhor respondeu logo que não vem de Lisboa. Quem não tem nada a ver com Lisboa costuma perguntar "por que Lisboa?". Mas deixemos isso, é só a minha mania de ler nas entrelinhas.
-     자카리아스: 단순한 커피에 함정은 센 단어군요. 하지만 보세요, 헤나투 씨. 제가 리스본을 물었는데 바로 리스본에서 오지 않았다고 답하셨어요. 리스본과 무관한 사람은 보통 "왜 리스본이죠?"라고 묻습니다. 하지만 놔두죠, 행간을 읽는 제 버릇일 뿐입니다.
+056. ZACARIAS: Armadilha é palavra forte para um simples café. Mas repare, senhor Leandro: eu perguntei de Lisboa, e o senhor respondeu logo que não vem de Lisboa. Quem não tem nada a ver com Lisboa costuma perguntar "por que Lisboa?". Mas deixemos isso, é só a minha mania de ler nas entrelinhas.
+     자카리아스: 단순한 커피에 함정은 센 단어군요. 하지만 보세요, 레안드루 씨. 제가 리스본을 물었는데 바로 리스본에서 오지 않았다고 답하셨어요. 리스본과 무관한 사람은 보통 "왜 리스본이죠?"라고 묻습니다. 하지만 놔두죠, 행간을 읽는 제 버릇일 뿐입니다.
 
 057. KAIO: O senhor lê o que quer ler, coronel. Eu respondi à pergunta que me fizeram. Se prefere que eu pergunte "por que Lisboa", eu pergunto: por que Lisboa?
      카이우: 읽고 싶은 걸 읽으시는군요, 대령님. 저는 받은 질문에 답했습니다. "왜 리스본?"이라고 묻길 원하시면 묻겠습니다. 왜 리스본입니까?
 
-058. ZACARIAS: Porque o senhor esteve lá. Isso eu sei, não pela adivinhação, mas por papel. Hotel na Baixa, quarto quatrocentos e três, reserva em nome de um tal Carlos Matos, e um café na Alfama com uma senhora advogada de nome conhecido. Quer que eu continue?
-     자카리아스: 거기 계셨으니까요. 짐작이 아니라 서류로 압니다. 바이샤의 호텔, 403호, 카를루스 마투스라는 이름의 예약, 그리고 알파마 카페에서 이름이 알려진 변호사 부인과 만난 것. 계속할까요?
+058. ZACARIAS: Porque o senhor esteve lá. Isso eu sei, não pela adivinhação, mas por papel. Hotel na Baixa, quarto quatrocentos e três, reserva em nome de um tal Renato Camargo, e um café na Alfama com uma senhora advogada de nome conhecido. Quer que eu continue?
+     자카리아스: 거기 계셨으니까요. 짐작이 아니라 서류로 압니다. 바이샤의 호텔, 403호, 헤나투 카마르구라는 이름의 예약, 그리고 알파마 카페에서 이름이 알려진 변호사 부인과 만난 것. 계속할까요?
 
-059. KAIO: Eu não conheço nenhum Carlos Matos nem nenhuma senhora advogada. Se o senhor tem papel, mostre o papel. Eu não posso responder a uma lista que eu não vi.
-     카이우: 카를루스 마투스도 여자 변호사도 모릅니다. 서류가 있다면 서류를 보여 주세요. 보지 못한 목록에는 대답할 수 없습니다.
+059. KAIO: Eu não conheço nenhum Renato Camargo nem nenhuma senhora advogada. Se o senhor tem papel, mostre o papel. Eu não posso responder a uma lista que eu não vi.
+     카이우: 헤나투 카마르구도 여자 변호사도 모릅니다. 서류가 있다면 서류를 보여 주세요. 보지 못한 목록에는 대답할 수 없습니다.
 
-060. ZACARIAS: O papel está no meu escritório, e o senhor vai vê-lo no momento certo. Por agora, deixe-me dizer uma coisa com todas as letras: eu não sou um homem violento, senhor Renato. Eu sou um homem paciente. Posso esperar uma semana, um mês, um ano.
-     자카리아스: 서류는 제 사무실에 있고 적절한 때에 보시게 될 겁니다. 지금은 분명하게 한 가지 말씀드리죠. 저는 폭력적인 사람이 아닙니다, 헤나투 씨. 인내심이 있는 사람입니다. 한 주, 한 달, 일 년도 기다릴 수 있어요.
+060. ZACARIAS: O papel está no meu escritório, e o senhor vai vê-lo no momento certo. Por agora, deixe-me dizer uma coisa com todas as letras: eu não sou um homem violento, senhor Leandro. Eu sou um homem paciente. Posso esperar uma semana, um mês, um ano.
+     자카리아스: 서류는 제 사무실에 있고 적절한 때에 보시게 될 겁니다. 지금은 분명하게 한 가지 말씀드리죠. 저는 폭력적인 사람이 아닙니다, 레안드루 씨. 인내심이 있는 사람입니다. 한 주, 한 달, 일 년도 기다릴 수 있어요.
 
 061. KAIO: Então espere o tempo que quiser, coronel. Eu também sou paciente. A diferença é que eu tenho um voo de volta, e o senhor tem um país inteiro vendo uma pessoa desaparecer.
      카이우: 그럼 원하는 만큼 기다리세요, 대령님. 저도 인내심이 있습니다. 차이는 저는 돌아갈 비행기가 있고, 대령님은 한 사람이 사라지는 걸 지켜보는 온 나라가 있다는 겁니다.
@@ -222,8 +222,8 @@
      자카리아스: 하. 유머가 있으시군요, 좋은 신호입니다. 아니면 아주 나쁜 신호일 수도 있고, 아직 모르겠네요. 울어야 할 때 웃는 사람을 높이 평가합니다, 그가 잃을 게 가장 많은 사람이란 걸 배웠으니까요. 다시 얘기하죠. 하사에게 데려다주라고 하겠습니다.
 
 ### 장면 5 — 독방, 월요일 아침 (간수와의 짧은 대화, 시설의 단서)
-065. FILOMENO: Bom dia, senhor Renato. Hoje o pequeno-almoço é arroz doce, que a cozinheira fez de propósito porque ouviu dizer que o senhor tem feitio de quem gosta de coisa doce. Não me pergunte quem disse, que eu não sei.
-     필로메누: 좋은 아침입니다, 헤나투 씨. 오늘 아침은 쌀푸딩입니다, 요리사가 일부러 만들었어요, 단것을 좋아할 사람 같다는 말을 들어서요. 누가 말했냐고는 묻지 마세요, 저는 몰라요.
+065. FILOMENO: Bom dia, senhor Leandro. Hoje o pequeno-almoço é arroz doce, que a cozinheira fez de propósito porque ouviu dizer que o senhor tem feitio de quem gosta de coisa doce. Não me pergunte quem disse, que eu não sei.
+     필로메누: 좋은 아침입니다, 레안드루 씨. 오늘 아침은 쌀푸딩입니다, 요리사가 일부러 만들었어요, 단것을 좋아할 사람 같다는 말을 들어서요. 누가 말했냐고는 묻지 마세요, 저는 몰라요.
 
 066. KAIO: Muito obrigado, sargento. Hoje é segunda-feira, dia dezassete, e são sete e quarenta, se o seu relógio não mentir. Eu estou contando as horas em voz alta pra não esquecer, não me leve a mal.
      카이우: 정말 고맙습니다, 하사님. 오늘은 월요일, 17일이고 시계가 거짓말을 하지 않는다면 7시 40분입니다. 잊지 않으려고 소리 내어 시간을 세는 거니 오해하지 마세요.
@@ -253,14 +253,14 @@
      카이우: 쌀푸딩 소리만 들었어요, 하사님. 좋은 하루 보내세요, 그리고 다음 경기에서 에스트렐라가 이기길, 너무 큰 부탁이 아니라면요.
 
 ### 장면 6 — 건물의 면회실, 월요일 오후 (이녜스 변호사가 법률 면회를 온다)
-075. INÊS: Boa tarde, senhor Câmara. Chamo-me Inês Marques, sou advogada e fui contratada pela sua família para o assistir. Dispõe de dez minutos, que é o que o senhor coronel me concedeu, com a porta aberta e um sargento a escutar. Podemos começar?
-     이녜스: 안녕하세요, 카마라 씨. 이녜스 마르케스, 변호사이고 가족이 선생님을 돕도록 저를 고용했습니다. 대령이 허락한 건 10분이고 문은 열려 있으며 하사가 듣고 있어요. 시작해도 될까요?
+075. INÊS: Boa tarde, senhor Ferraz. Chamo-me Inês Marques, sou advogada e fui contratada pela sua família para o assistir. Dispõe de dez minutos, que é o que o senhor coronel me concedeu, com a porta aberta e um sargento a escutar. Podemos começar?
+     이녜스: 안녕하세요, 페라스 씨. 이녜스 마르케스, 변호사이고 가족이 선생님을 돕도록 저를 고용했습니다. 대령이 허락한 건 10분이고 문은 열려 있으며 하사가 듣고 있어요. 시작해도 될까요?
 
 076. KAIO: Boa tarde, doutora. Eu agradeço muito a visita, e peço desculpa pelo desconforto. Eu estou bem, não me fizeram mal nenhum, só me privaram da liberdade e do telefone. Quem é a minha família que a contratou?
      카이우: 안녕하세요, 박사님. 방문에 깊이 감사하고 불편을 끼쳐 죄송합니다. 저는 괜찮습니다, 해를 입히진 않았고 자유와 전화만 빼앗겼어요. 박사님을 고용한 제 가족이 누구죠?
 
-077. INÊS: A sua esposa, senhor Câmara. A senhora Luíza, que me ligou ontem à noite, muito serena e muito exata. Pediu que lhe dissesse que está tudo bem em casa e que a sua mãe lhe manda uma oração e uma panela de feijão, que vai ficar à sua espera.
-     이녜스: 부인이죠, 카마라 씨. 어젯밤 제게 전화한 루이자 부인은 매우 침착하고 정확하셨어요. 집은 다 괜찮고 어머님이 기도와 콩 요리 한 냄비를 보냈으니 그게 선생님을 기다릴 거라고 전해 달라고 하셨어요.
+077. INÊS: A sua esposa, senhor Ferraz. A senhora Luíza, que me ligou ontem à noite, muito serena e muito exata. Pediu que lhe dissesse que está tudo bem em casa e que a sua mãe lhe manda uma oração e uma panela de feijão, que vai ficar à sua espera.
+     이녜스: 부인이죠, 페라스 씨. 어젯밤 제게 전화한 루이자 부인은 매우 침착하고 정확하셨어요. 집은 다 괜찮고 어머님이 기도와 콩 요리 한 냄비를 보냈으니 그게 선생님을 기다릴 거라고 전해 달라고 하셨어요.
 
 078. KAIO: Diga à minha mulher que eu agradeço, e que eu volto antes de o feijão esfriar. E diga à minha mãe que eu estou comendo direitinho, que ela vai gostar de saber.
      카이우: 제 아내에게 감사하다고, 콩이 식기 전에 돌아간다고 전해 주세요. 그리고 어머니께는 제가 잘 먹고 있다고 해 주세요, 아시면 좋아하실 거예요.
@@ -289,8 +289,8 @@
 086. KAIO: Entendo. Então peço à senhora uma coisa só: não deixe ninguém publicar nada em nome do senhor Joaquim, nem em nome do caderno, até a minha chefia falar com a senhora. A minha chefia, doutora, é uma mulher que já conhece o seu número.
      카이우: 알겠어요. 그럼 한 가지만 부탁드립니다. 제 상관이 박사님과 얘기하기 전까지 음발라 씨 이름으로도 장부 이름으로도 아무것도 공개하지 못하게 해 주세요. 제 상관은 박사님 번호를 이미 아는 여성입니다.
 
-087. INÊS: Entendido, senhor Câmara. Tempo, por favor. O sargento está a olhar para o relógio. Eu volto amanhã, se me deixarem. E, olhe, não deixe que lhe façam dizer o que o senhor não disse. Isso eu vi acontecer mais de uma vez.
-     이녜스: 알겠습니다, 카마라 씨. 시간 됐어요, 하사가 시계를 보고 있네요. 허락하면 내일 다시 올게요. 그리고 하지도 않은 말을 하게 만들도록 두지 마세요. 그런 일을 한 번 이상 봤어요.
+087. INÊS: Entendido, senhor Ferraz. Tempo, por favor. O sargento está a olhar para o relógio. Eu volto amanhã, se me deixarem. E, olhe, não deixe que lhe façam dizer o que o senhor não disse. Isso eu vi acontecer mais de uma vez.
+     이녜스: 알겠습니다, 페라스 씨. 시간 됐어요, 하사가 시계를 보고 있네요. 허락하면 내일 다시 올게요. 그리고 하지도 않은 말을 하게 만들도록 두지 마세요. 그런 일을 한 번 이상 봤어요.
 
 088. KAIO: Não vou deixar. Eu sou teimoso, doutora, e a minha mãe diz que a teimosia é o único dom que ela me passou sem querer. Obrigado por vir.
      카이우: 안 그럴 겁니다. 저는 고집이 세요, 박사님, 어머니는 고집이 의도치 않게 물려준 유일한 재능이라고 하세요. 와 주셔서 감사합니다.
@@ -299,11 +299,11 @@
 089. ZACARIAS: Boa noite, senhor Mendonça. Desta vez deixo de lado o nome de cobertura, porque a doutora Inês, que é uma senhora de grande classe, já disse "Mendonça" duas vezes sem querer, quando lhe pediu para anotar a data. Não a culpe, é humano.
      자카리아스: 안녕하세요, 멘돈사 씨. 이번엔 위장 이름은 접겠습니다. 이녜스 박사님은 품격 있는 분인데도 날짜를 적어 달라고 하며 무심코 "멘돈사"라고 두 번 말하셨거든요. 탓하지 마세요, 인간적인 일입니다.
 
-090. KAIO: Eu não ouvi esse nome da boca dela, coronel. O senhor está ouvindo o que quer ouvir, e isso é um problema de quem escuta, não de quem fala. Mas eu não vou discutir. Eu continuo sendo Renato Câmara, pra todos os efeitos.
-     카이우: 그분 입에서 그 이름은 못 들었습니다, 대령님. 듣고 싶은 걸 들으시는 건데 그건 말하는 쪽이 아니라 듣는 쪽의 문제입니다. 논쟁하진 않겠습니다. 저는 모든 목적상 계속 헤나투 카마라입니다.
+090. KAIO: Eu não ouvi esse nome da boca dela, coronel. O senhor está ouvindo o que quer ouvir, e isso é um problema de quem escuta, não de quem fala. Mas eu não vou discutir. Eu continuo sendo Leandro Ferraz, pra todos os efeitos.
+     카이우: 그분 입에서 그 이름은 못 들었습니다, 대령님. 듣고 싶은 걸 들으시는 건데 그건 말하는 쪽이 아니라 듣는 쪽의 문제입니다. 논쟁하진 않겠습니다. 저는 모든 목적상 계속 레안드루 페라스입니다.
 
-091. ZACARIAS: Pois muito bem, Renato, Renato Câmara. Eu aprecio a firmeza. Vou dar-lhe corda, então. Conte-me a sua vida, a sua mulher, os seus pais. Quero compreender o homem que atravessa um oceano para olhar um caderno que nunca foi seu.
-     자카리아스: 좋습니다, 헤나투, 헤나투 카마라. 단호함이 마음에 듭니다. 그럼 말할 기회를 드리죠. 당신의 삶, 아내, 부모에 대해 말해 보세요. 한 번도 당신 것이 아니었던 공책을 보러 대서양을 건너는 사람을 이해하고 싶습니다.
+091. ZACARIAS: Pois muito bem, Leandro, Leandro Ferraz. Eu aprecio a firmeza. Vou dar-lhe corda, então. Conte-me a sua vida, a sua mulher, os seus pais. Quero compreender o homem que atravessa um oceano para olhar um caderno que nunca foi seu.
+     자카리아스: 좋습니다, 레안드루, 레안드루 페라스. 단호함이 마음에 듭니다. 그럼 말할 기회를 드리죠. 당신의 삶, 아내, 부모에 대해 말해 보세요. 한 번도 당신 것이 아니었던 공책을 보러 대서양을 건너는 사람을 이해하고 싶습니다.
 
 092. KAIO: Eu sou casado, tenho trinta e cinco anos, trabalho com logística há dez e meu pai faleceu. É isso que eu posso contar sem aborrecer o senhor. Mais do que isso seria exibicionismo.
      카이우: 결혼했고 서른다섯 살이며 물류 일을 10년 했고 아버지는 돌아가셨습니다. 지루하시지 않게 말씀드릴 수 있는 건 이게 다예요. 더 말하면 과시가 됩니다.
@@ -391,8 +391,8 @@
 119. KAIO: Segunda-feira, dezessete. Passam das onze da noite, pelo barulho do corredor. Hoje eu vi o coronel duas vezes, a doutora Inês uma vez e o sargento Filomeno quatro. O café vem de Malanje, o arroz doce é da cozinheira, a porta não tem brasão e o endereço não está na lista.
      카이우: 월요일, 17일. 복도 소리로 보아 밤 11시가 넘었어. 오늘 대령을 두 번, 이녜스 박사를 한 번, 필로메누 하사를 네 번 봤다. 커피는 말랑제에서 오고, 쌀푸딩은 요리사가 만들고, 문에는 문장이 없고 주소는 목록에 없다.
 
-120. FILOMENO: Senhor Renato, ainda acordado? O coronel mandou-me trazer-lhe uma manta, porque a noite arrefece. Não é gentileza, é regulamento. Mas aceite, que o frio não pergunta quem manda.
-     필로메누: 헤나투 씨, 아직 깨어 계십니까? 대령님이 담요를 가져다드리라고 하셨어요, 밤이 차가워져서요. 호의가 아니라 규정입니다. 그래도 받으세요, 추위는 누가 지휘하는지 묻지 않으니까요.
+120. FILOMENO: Senhor Leandro, ainda acordado? O coronel mandou-me trazer-lhe uma manta, porque a noite arrefece. Não é gentileza, é regulamento. Mas aceite, que o frio não pergunta quem manda.
+     필로메누: 레안드루 씨, 아직 깨어 계십니까? 대령님이 담요를 가져다드리라고 하셨어요, 밤이 차가워져서요. 호의가 아니라 규정입니다. 그래도 받으세요, 추위는 누가 지휘하는지 묻지 않으니까요.
 
 121. KAIO: Aceito, sargento, e agradeço. Fiquei pensando numa coisa que o senhor disse ontem, sobre a surdez de conveniência. Há algo que o senhor ouve e não esquece?
      카이우: 받겠습니다, 하사님, 감사합니다. 어제 편의적 난청에 대해 하신 말씀을 생각했어요. 들으면 잊지 못하는 게 있습니까?
@@ -443,5 +443,5 @@
      카이우: 화요일, 18일이 다가온다. 스위치까지 10시간 남았다. 어머니는 기도하고 계시고, 루이자는 이카루와 역사 이야기를 하고, 대령은 내가 꺾이길 기다린다. 나는 꺾이지 않을 거야, 고집 때문이라도.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 간수 필로메누의 "문장 없는 제복, 4년 근속, 소속을 밝히지 않는 시설"과 이녜스가 확인한 "공식 교정시설 목록에 없는 주소"(시설의 소유 주체는 아직 확정하지 않음). 자카리아스가 이녜스의 말실수로 "멘돈사" 신원을 확정했다고 주장(진위 미확인)하고, 리스본 호텔 403호·카를루스 마투스 예약·알파마 카페 만남을 서류로 안다는 점(누출 경로 미확정, 헤나투 카마라 신분 노출과 함께 조사 대상). 오레스치스가 엘레나와 비상계획을 함께 검토하는 위치, 이카루가 루이자 곁에 와 있는 점(가족 장면, 가벼운 언급). 필로메누의 "내일 이녜스가 카이우가 아는 사람을 데려온다"는 누설.
+- 복선: 간수 필로메누의 "문장 없는 제복, 4년 근속, 소속을 밝히지 않는 시설"과 이녜스가 확인한 "공식 교정시설 목록에 없는 주소"(시설의 소유 주체는 아직 확정하지 않음). 자카리아스가 이녜스의 말실수로 "멘돈사" 신원을 확정했다고 주장(진위 미확인)하고, 리스본 호텔 403호·헤나투 카마르구 예약·알파마 카페 만남을 서류로 안다는 점(누출 경로 미확정, 레안드루 페라스 신분 노출과 함께 조사 대상). 오레스치스가 엘레나와 비상계획을 함께 검토하는 위치, 이카루가 루이자 곁에 와 있는 점(가족 장면, 가벼운 언급). 필로메누의 "내일 이녜스가 카이우가 아는 사람을 데려온다"는 누설.
 - 다음 화로 이어지는 끈: 데드맨 스위치 첫 층이 화요일 아침 8시 브라질리아 시간에 만료(엘레나가 "미끼" 패키지 준비만 지시, 공개는 엘레나 명령 시), 자카리아스의 제안은 수요일 만료. 음발라가 같은 건물에 있으며 장부가 타지 않았음을 알고 "넘기지 말라"는 메시지를 노래로 보냄. 장부 원본은 교회 성구실의 콘세이상에게 보관 중.

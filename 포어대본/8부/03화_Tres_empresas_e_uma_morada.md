@@ -186,8 +186,8 @@
 051. KAIO: Faz sentido, mas eu vou ser sincero: eu preciso confirmar. Uma advogada que defende o Mbala, e que recebe cartas dele, e que divide o endereço com empresas suspeitas, pode ser vítima, mas pode também ser parte do esquema.
      카이우: 일리는 있지만 솔직히 말씀드리자면 확인이 필요합니다. 음발라를 변호하고 그의 편지를 받으며 수상한 회사들과 주소를 나누는 변호사는 피해자일 수도, 수법의 일부일 수도 있으니까요.
 
-052. INÊS: Muito bem, senhor Mendonça. Se o senhor tivesse aceitado a minha palavra sem conferir, eu teria duvidado de si. Então, o que eu posso mostrar para o senhor acreditar? Contratos, extratos, a lista de clientes?
-     이네스: 좋습니다, 멘돈사 씨. 확인 없이 제 말을 받아들이셨다면 오히려 선생님을 의심했을 거예요. 그럼 무엇을 보여 드려야 믿으시겠어요? 계약서, 거래 내역, 고객 목록?
+052. INÊS: Muito bem, senhor Couto. Se o senhor tivesse aceitado a minha palavra sem conferir, eu teria duvidado de si. Então, o que eu posso mostrar para o senhor acreditar? Contratos, extratos, a lista de clientes?
+     이네스: 좋습니다, 쿠투 씨. 확인 없이 제 말을 받아들이셨다면 오히려 선생님을 의심했을 거예요. 그럼 무엇을 보여 드려야 믿으시겠어요? 계약서, 거래 내역, 고객 목록?
 
 053. KAIO: Eu preferia que a senhora me contasse como conheceu o Mbala, e por que ele confia na senhora. Confiança não está em papel, está em história, e história eu consigo verificar.
      카이우: 어떻게 음발라를 알게 되셨고 그가 왜 박사님을 믿는지 말씀해 주시면 좋겠습니다. 신뢰는 서류가 아니라 이야기에 있고, 이야기는 확인할 수 있으니까요.
@@ -210,8 +210,8 @@
 059. KAIO: Entendo perfeitamente. A senhora quer que eu prove que sou digno de confiança, e que o Mbala esteja vivo para confirmar. É uma exigência justa, e eu a aceito.
      카이우: 완전히 이해합니다. 제가 신뢰할 만하다는 걸 증명하고 음발라가 살아서 확인해 주길 바라시는 거죠. 정당한 요구이고, 받아들입니다.
 
-060. INÊS: Aceita, e isso me tranquiliza. Mas eu não vou ficar a ver navios, senhor Mendonça: se em duas semanas ninguém me trouxer o Joaquim, eu entrego o caderno a um jornalista. Eu tenho uma amiga em Maputo que sabe o que fazer com ele.
-     이네스: 받아들이시니 안심이 되네요. 하지만 저는 허탕 치고 가만히 있진 않을 겁니다, 멘돈사 씨. 2주 안에 아무도 조아킹을 데려오지 않으면 공책을 기자에게 넘기겠어요. 마푸투에 그걸 어떻게 쓸지 아는 친구가 있습니다.
+060. INÊS: Aceita, e isso me tranquiliza. Mas eu não vou ficar a ver navios, senhor Couto: se em duas semanas ninguém me trouxer o Joaquim, eu entrego o caderno a um jornalista. Eu tenho uma amiga em Maputo que sabe o que fazer com ele.
+     이네스: 받아들이시니 안심이 되네요. 하지만 저는 허탕 치고 가만히 있진 않을 겁니다, 쿠투 씨. 2주 안에 아무도 조아킹을 데려오지 않으면 공책을 기자에게 넘기겠어요. 마푸투에 그걸 어떻게 쓸지 아는 친구가 있습니다.
 
 061. KAIO: Uma amiga jornalista em Maputo, é? Isso complica e ajuda ao mesmo tempo. Jornalista é a melhor arma contra um esquema, e é também o primeiro alvo quando o esquema fica nervoso.
      카이우: 마푸투의 기자 친구라고요? 복잡해지면서 동시에 도움이 되네요. 기자는 수법에 맞서는 최고의 무기이지만, 수법이 초조해지면 첫 표적이기도 합니다.
@@ -315,8 +315,8 @@
 
 
 ### 장면 7 — 리스본 호텔 방, 토요일 오후 (마푸투의 기자 아멜리아와 영상 통화)
-093. AMÉLIA: Boa tarde, senhor Mendonça. Eu sou a Amélia Nhantumbo, repórter de investigação em Maputo. Desculpe a imagem, a internet aqui às vezes cai e a minha luz é uma lâmpada que a minha tia me emprestou.
-     아멜리아: 안녕하세요, 멘돈사 씨. 마푸투의 탐사 기자 아멜리아 냔툼보입니다. 화면이 안 좋아서 죄송해요, 여기 인터넷이 가끔 끊기고 조명은 이모가 빌려준 전구 하나예요.
+093. AMÉLIA: Boa tarde, senhor Couto. Eu sou a Amélia Nhantumbo, repórter de investigação em Maputo. Desculpe a imagem, a internet aqui às vezes cai e a minha luz é uma lâmpada que a minha tia me emprestou.
+     아멜리아: 안녕하세요, 쿠투 씨. 마푸투의 탐사 기자 아멜리아 냔툼보입니다. 화면이 안 좋아서 죄송해요, 여기 인터넷이 가끔 끊기고 조명은 이모가 빌려준 전구 하나예요.
 
 094. KAIO: Boa tarde, Amélia, a imagem está ótima, eu consigo ver a sua cara e o seu caderno, que é o que importa. A doutora Inês falou muito bem da senhora e, principalmente, que a senhora não confia em ninguém.
      카이우: 안녕하세요, 아멜리아, 화면 좋아요, 얼굴과 공책이 보이는데 그게 중요하죠. 이네스 박사님이 당신을 좋게 말했고, 특히 아무도 믿지 않는다고 하더군요.
@@ -357,8 +357,8 @@
 106. KAIO: Maputo, é? Entendo a regra, e eu gosto de gente que não dá o nome fácil. Eu levo o pedido à minha chefe, e se ela concordar, a gente combina um encontro seguro, com data, hora e senha.
      카이우: 마푸투라, 규칙은 이해하고 이름을 쉽게 안 주는 사람을 좋아합니다. 상관께 요청을 전하고 승낙하시면 날짜, 시간, 암구호를 정해 안전한 만남을 잡겠습니다.
 
-107. AMÉLIA: Perfeito. Mas, senhor Mendonça, uma coisa pessoal: eu tenho recebido mensagens estranhas, de números que não existem, a dizer que eu devia cuidar da minha mãe. É assim que eles começam, e eu já vi como terminam.
-     아멜리아: 좋습니다. 하지만 멘돈사 씨, 개인적인 얘기를 하나 하자면, 존재하지 않는 번호에서 제 어머니나 잘 챙기라는 이상한 문자를 받고 있어요. 그들은 이렇게 시작하고, 저는 어떻게 끝나는지 봤어요.
+107. AMÉLIA: Perfeito. Mas, senhor Couto, uma coisa pessoal: eu tenho recebido mensagens estranhas, de números que não existem, a dizer que eu devia cuidar da minha mãe. É assim que eles começam, e eu já vi como terminam.
+     아멜리아: 좋습니다. 하지만 쿠투 씨, 개인적인 얘기를 하나 하자면, 존재하지 않는 번호에서 제 어머니나 잘 챙기라는 이상한 문자를 받고 있어요. 그들은 이렇게 시작하고, 저는 어떻게 끝나는지 봤어요.
 
 108. KAIO: Eu sinto muito, Amélia, de verdade. Peça para a sua mãe ficar na casa de uma irmã por uns dias, e não use o telefone de casa para nada importante. A gente vai arranjar um canal mais seguro para falar.
      카이우: 정말 유감입니다, 아멜리아. 어머님께 며칠 언니나 여동생 댁에 계시라고 하고, 집 전화로는 중요한 얘기를 하지 마세요. 말할 더 안전한 채널을 마련하겠습니다.
@@ -409,8 +409,8 @@
 
 
 ### 장면 9 — 리스본 호텔 방, 토요일 밤 (이네스의 다급한 전화와 침묵하는 루안다)
-123. INÊS: Senhor Mendonça, desculpe a hora, mas eu preciso que o senhor ouça isto agora. Há vinte minutos, o meu telemóvel recebeu uma mensagem de um número que não existe, e eu tenho a mensagem aqui diante de mim.
-     이네스: 멘돈사 씨, 시간이 늦어 죄송하지만 지금 이걸 들으셔야 합니다. 20분 전 제 휴대폰에 존재하지 않는 번호로 문자가 왔고, 그 문자가 제 앞에 있어요.
+123. INÊS: Senhor Couto, desculpe a hora, mas eu preciso que o senhor ouça isto agora. Há vinte minutos, o meu telemóvel recebeu uma mensagem de um número que não existe, e eu tenho a mensagem aqui diante de mim.
+     이네스: 쿠투 씨, 시간이 늦어 죄송하지만 지금 이걸 들으셔야 합니다. 20분 전 제 휴대폰에 존재하지 않는 번호로 문자가 왔고, 그 문자가 제 앞에 있어요.
 
 124. KAIO: Pode ler para mim, doutora, devagar e com calma. E antes de ler, diga se a senhora está sozinha em casa, e se as portas e as janelas estão fechadas, porque eu quero ter certeza de que a senhora está segura.
      카이우: 읽어 주세요, 박사님, 천천히 침착하게요. 읽기 전에 집에 혼자 계신지, 문과 창문이 잠겨 있는지 말씀해 주세요, 안전하신지 확신하고 싶습니다.
@@ -433,8 +433,8 @@
 130. KAIO: Ótimo. E o caderno, no cofre do banco, fica lá, sem ninguém tocar, até eu falar com a minha chefe. Eu volto a ligar pela manhã, e se a senhora quiser, eu marco com o Tadeu uma linha segura.
      카이우: 좋습니다. 은행 금고의 공책은 제가 상관과 이야기할 때까지 아무도 건드리지 않고 거기 두세요. 아침에 다시 전화드리고, 원하시면 타데우와 보안 회선을 잡겠습니다.
 
-131. INÊS: Faça isso. Senhor Mendonça, uma última coisa: eu estou com medo, e eu não tenho vergonha de dizer. Quando alguém como o Joaquim desaparece, ninguém procura, e é esse silêncio que me assusta.
-     이네스: 그렇게 하세요. 멘돈사 씨, 마지막으로, 저는 무섭고 그걸 말하는 게 부끄럽지 않아요. 조아킹 같은 사람이 사라지면 아무도 찾지 않고, 저는 그 침묵이 두렵습니다.
+131. INÊS: Faça isso. Senhor Couto, uma última coisa: eu estou com medo, e eu não tenho vergonha de dizer. Quando alguém como o Joaquim desaparece, ninguém procura, e é esse silêncio que me assusta.
+     이네스: 그렇게 하세요. 쿠투 씨, 마지막으로, 저는 무섭고 그걸 말하는 게 부끄럽지 않아요. 조아킹 같은 사람이 사라지면 아무도 찾지 않고, 저는 그 침묵이 두렵습니다.
 
 132. KAIO: A senhora não está sozinha, doutora. Eu vou procurar, e eu não sou o único. O meu time inteiro está nisto, e a minha chefe é a pessoa mais teimosa que eu conheço.
      카이우: 박사님은 혼자가 아닙니다. 제가 찾을 거고 저만이 아닙니다. 우리 팀 전체가 이 일에 매달려 있고 제 상관은 제가 아는 가장 고집 센 사람입니다.

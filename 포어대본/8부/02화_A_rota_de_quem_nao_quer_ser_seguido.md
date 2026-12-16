@@ -340,8 +340,8 @@
 
 
 ### 장면 8 — 호텔 방, 해 질 무렵 (이네스 마르케스가 전화로 경고한다)
-101. INÊS: Senhor Mendonça? Fala a doutora Inês Marques, de Lisboa. Peço desculpa pelo atrevimento de ligar assim, mas o meu cliente, o senhor Mbala, não me atende desde ontem, e eu preciso que o senhor me ouça com atenção.
-     이네스: 멘돈사 씨? 리스본의 이네스 마르케스 박사입니다. 이렇게 갑자기 전화해서 죄송하지만 제 의뢰인 음발라 씨가 어제부터 제 전화를 받지 않아서, 주의 깊게 들어 주셨으면 합니다.
+101. INÊS: Senhor Couto? Fala a doutora Inês Marques, de Lisboa. Peço desculpa pelo atrevimento de ligar assim, mas o meu cliente, o senhor Mbala, não me atende desde ontem, e eu preciso que o senhor me ouça com atenção.
+     이네스: 쿠투 씨? 리스본의 이네스 마르케스 박사입니다. 이렇게 갑자기 전화해서 죄송하지만 제 의뢰인 음발라 씨가 어제부터 제 전화를 받지 않아서, 주의 깊게 들어 주셨으면 합니다.
 
 102. KAIO: Boa tarde, doutora, é um prazer. Eu sei da sua mensagem, e já me encontrei com ele ontem à noite, no restaurante da Ilha. Ele está bem, pelo que me pareceu, só desconfiado como todo mundo.
      카이우: 안녕하세요, 박사님, 반갑습니다. 전갈은 알고 있고 어젯밤 일랴 식당에서 이미 만났습니다. 제가 보기엔 잘 지내고 있었고 다들 그렇듯 의심이 많을 뿐이었어요.
@@ -393,8 +393,8 @@
 117. TADEU: Seu pulso está acelerado, pelo monitor do relógio, uns cem batimentos. Respire fundo, expire devagar, e não olhe para as janelas. Quem vem ao encontro de cabeça erguida chega em paz.
      타데우: 시계 모니터로 보니 맥박이 빨라, 한 100 정도야. 숨을 깊게 들이쉬고 천천히 내쉬어. 창문은 쳐다보지 마. 고개 들고 만나러 오는 사람이 편안히 도착하는 법이야.
 
-118. MBALA: Boa noite, senhor Mendonça. Pontual como um relógio suíço, o que me deixa mais tranquilo e mais nervoso ao mesmo tempo. Venha comigo, devagar, como dois amigos que se encontram por acaso depois do trabalho.
-     음발라: 안녕하세요, 멘돈사 씨. 스위스 시계처럼 정확하시네요, 마음이 놓이면서 동시에 더 불안해집니다. 퇴근 후 우연히 만난 두 친구처럼 천천히 저와 같이 가시죠.
+118. MBALA: Boa noite, senhor Couto. Pontual como um relógio suíço, o que me deixa mais tranquilo e mais nervoso ao mesmo tempo. Venha comigo, devagar, como dois amigos que se encontram por acaso depois do trabalho.
+     음발라: 안녕하세요, 쿠투 씨. 스위스 시계처럼 정확하시네요, 마음이 놓이면서 동시에 더 불안해집니다. 퇴근 후 우연히 만난 두 친구처럼 천천히 저와 같이 가시죠.
 
 119. KAIO: Boa noite, senhor Mbala. Eu vim sozinho, como o senhor pediu, e posso jurar. Se quiser, eu abro o casaco e o senhor confere os bolsos, que eu não tenho nada para esconder.
      카이우: 안녕하세요, 음발라 씨. 부탁대로 혼자 왔고 맹세합니다. 원하시면 외투를 열 테니 주머니를 확인하세요, 숨길 게 없습니다.

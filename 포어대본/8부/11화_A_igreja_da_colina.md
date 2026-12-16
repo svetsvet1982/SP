@@ -2,7 +2,7 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 루안다(공항, 택시, 호텔, 언덕 위 교회, 시장 골목, 공항 검문), 브라질리아·리스본(음성 연결) · 시점/날짜: 8부 3막 진입, 토요일 새벽~밤
-> - 등장인물: KAIO MENDONÇA(카이우, 가명 RENATO CÂMARA), HELENA DUARTE(엘레나), TADEU BARROS(타데우), JOAQUIM MBALA(음발라), SR. BENTO(택시 기사, 새 단역, 60대), DONA CONCEIÇÃO(교회 자매, 새 단역, 70대), SR. DOMINGOS(호텔 지배인, 새 단역), CORONEL ZACARIAS(자카리아스 대령, 민병대 지휘관, 60세), 입국 심사관(새 단역)
+> - 등장인물: KAIO MENDONÇA(카이우, 가명 LEANDRO FERRAZ), HELENA DUARTE(엘레나), TADEU BARROS(타데우), JOAQUIM MBALA(음발라), SR. BENTO(택시 기사, 새 단역, 60대), DONA CONCEIÇÃO(교회 자매, 새 단역, 70대), SR. DOMINGOS(호텔 지배인, 새 단역), CORONEL ZACARIAS(자카리아스 대령, 민병대 지휘관, 60세), 입국 심사관(새 단역)
 > - 난이도: B1~B2 · 첩보 기술: 디지털 흔적 지우기(limpeza de rastros digitais) — 위치·사진 메타데이터·클라우드 동기화·검색 기록·메시지를 정리해 이동과 연락의 흔적을 남기지 않는 기법(마지막 안전장치로 데드맨 스위치를 함께 설정) · 일상 대화 장면: 장면 2(택시 기사와 축구·정치 농담), 장면 4(언덕 교회, 종교 일화, 존중하는 톤)
 > - 말투·방언 포인트: 앙골라 인물(음발라, 벤투, 콘세이상)은 약한 앙골라식 색(예: "mano"/"mais-velho"는 친근한 호칭, "bué"는 '아주', 진행형에 "a + 동사원형" 일부, 높임 "o senhor"). 대사는 PT-BR 기반이며 어휘만 약하게 다르다. 카이우는 리우("caraca", "pô", "tá ligado"), 엘레나는 미나스("uai", "trem"), 타데우는 페르남부쿠("oxente", "visse?"). 자카리아스는 천천히, 정중하게 말하는 사람.
 
@@ -27,21 +27,21 @@
 
 ## 대본
 
-### 장면 1 — 루안다 공항 입국장, 토요일 새벽 (새 신분 "헤나투 카마라"로 입국 심사를 통과한다)
+### 장면 1 — 루안다 공항 입국장, 토요일 새벽 (새 신분 "레안드루 페라스"로 입국 심사를 통과한다)
 001. OFICIAL: Bom dia. Passaporte e bilhete de regresso, por favor. O senhor vem a Luanda a passeio ou a trabalho? E diga-me, antes de mais, quanto tempo pensa ficar no país.
      심사관: 좋은 아침입니다. 여권과 귀국 항공권 주세요. 루안다에는 관광이나 업무 중 무슨 일로 오셨습니까? 그리고 무엇보다, 이 나라에 얼마나 머물 예정이십니까?
 
 002. KAIO: Bom dia, senhor oficial. Venho a trabalho, sou consultor de logística e estou aqui para avaliar um armazém em Viana. Fico cinco dias, mas o bilhete de volta já está marcado para quinta-feira.
      카이우: 좋은 아침입니다, 심사관님. 업무입니다. 물류 컨설턴트이고 비아나의 창고를 평가하러 왔습니다. 닷새 머물고 귀국 항공권은 이미 목요일로 잡혀 있습니다.
 
-003. OFICIAL: Renato Câmara, brasileiro, residente em Brasília. Tem carta de convite da empresa que o recebe? Costumamos pedir, para evitar confusões com os consultores que chegam e depois não se sabe quem os recebeu.
-     심사관: 헤나투 카마라, 브라질 국적, 브라질리아 거주. 초청하는 회사의 초청장이 있나요? 컨설턴트가 와서 누가 맞았는지 모르는 혼란이 생기지 않도록 보통 요청합니다.
+003. OFICIAL: Leandro Ferraz, brasileiro, residente em Brasília. Tem carta de convite da empresa que o recebe? Costumamos pedir, para evitar confusões com os consultores que chegam e depois não se sabe quem os recebeu.
+     심사관: 레안드루 페라스, 브라질 국적, 브라질리아 거주. 초청하는 회사의 초청장이 있나요? 컨설턴트가 와서 누가 맞았는지 모르는 혼란이 생기지 않도록 보통 요청합니다.
 
 004. KAIO: Tenho sim, está impressa aqui na pasta. A empresa é a Distribuidora Kwanza Sul, e o contacto é o senhor Gaspar, que me espera amanhã às nove no escritório. Também tenho o número dele escrito atrás da carta.
      카이우: 네, 여기 서류철에 인쇄해 두었습니다. 회사는 콴자 술 유통이고, 담당자는 가스파르 씨로 내일 아침 9시에 사무실에서 저를 기다립니다. 번호도 편지 뒤에 적혀 있습니다.
 
-005. OFICIAL: Gaspar, hum. Conheço esse nome, é um senhor bem conhecido de Viana. Pronto, tudo em ordem, senhor Câmara. Bem-vindo a Luanda e aproveite, que o calor hoje vai ser forte.
-     심사관: 가스파르, 흠. 그 이름은 알아요, 비아나에서 꽤 알려진 분이죠. 좋습니다, 다 정상이에요, 카마라 씨. 루안다에 오신 걸 환영합니다. 오늘은 더위가 심할 거예요.
+005. OFICIAL: Gaspar, hum. Conheço esse nome, é um senhor bem conhecido de Viana. Pronto, tudo em ordem, senhor Ferraz. Bem-vindo a Luanda e aproveite, que o calor hoje vai ser forte.
+     심사관: 가스파르, 흠. 그 이름은 알아요, 비아나에서 꽤 알려진 분이죠. 좋습니다, 다 정상이에요, 페라스 씨. 루안다에 오신 걸 환영합니다. 오늘은 더위가 심할 거예요.
 
 006. KAIO: Muito obrigado, senhor oficial. Uma boa manhã para o senhor também, e força aí com o turno da madrugada.
      카이우: 정말 감사합니다, 심사관님. 좋은 아침 보내세요, 새벽 근무 힘내시고요.
@@ -52,8 +52,8 @@
 008. KAIO: Genial, mas a regra continua: cobertura boa é cobertura que eu não preciso testar. Se a gente tiver que ligar pro Gaspar, é porque alguma coisa já deu errado.
      카이우: 훌륭해, 하지만 규칙은 그대로야. 좋은 위장은 내가 시험할 필요가 없는 위장이야. 가스파르에게 전화해야 한다면 이미 뭔가 잘못된 거지.
 
-009. TADEU: Verdade. E repara no nome que a gente escolheu, Renato Câmara. É um nome que não chama atenção, e a gente deixou duas pequenas pegadas digitais pra ele existir antes de ontem. Se alguém procurar, acha rastro, mas rastro leve.
-     타데우: 맞아. 우리가 고른 이름 헤나투 카마라도 봐 봐. 눈에 안 띄는 이름이고, 그 이름이 그저께 이전부터 있었던 것처럼 디지털 흔적을 두 개 남겼어. 누가 찾으면 흔적이 나오지만 가벼운 흔적이야.
+009. TADEU: Verdade. E repara no nome que a gente escolheu, Leandro Ferraz. É o nome de Maputo, que ainda não circulou em Luanda, e a gente só acrescentou uma pegada digital nova pra ele existir aqui. Se alguém procurar, acha rastro, mas rastro leve.
+     타데우: 맞아. 우리가 고른 이름 레안드루 페라스도 봐 봐. 마푸투에서 쓴 이름인데 아직 루안다엔 돌지 않았고, 여기서 존재하도록 디지털 흔적을 새로 하나만 더했어. 누가 찾으면 흔적은 나오지만 가벼운 흔적이야.
 
 010. KAIO: Tá. Agora preciso de um táxi que não seja o primeiro da fila. Passo pelo balcão de câmbio, troco cem dólares e escolho um carro que esteja pelo menos três lugares atrás.
      카이우: 알았어. 이제 줄의 첫 번째가 아닌 택시가 필요해. 환전소에 들러 100달러를 바꾸고 최소 세 번째 뒤의 차를 고를게.
@@ -232,8 +232,8 @@
 067. MBALA: Pessoalmente, não. O coronel nunca sujou as mãos. Ele recebe relatórios, e é nos relatórios que a gente se torna um problema. Mas se ele souber o seu nome, senhor Kaio, ele quer conhecê-lo, e o convite dele não se recusa.
      음발라: 직접은 아니에요. 대령은 손을 더럽힌 적이 없습니다. 보고서를 받고, 사람이 문제가 되는 건 보고서 안에서죠. 하지만 카이우 씨 이름을 알면 직접 만나고 싶어 할 거고, 그의 초대는 거절 못 합니다.
 
-068. KAIO: Então não me chame pelo nome, aqui dentro. O meu nome de hoje é Renato. Agora, o senhor precisa sair de Luanda. Eu tenho uma equipe que pode providenciar uma saída discreta, por terra ou por ar, ainda esta semana.
-     카이우: 그럼 여기서는 제 이름을 부르지 마세요. 오늘 제 이름은 헤나투입니다. 이제 당신은 루안다를 떠나야 해요. 이번 주 안에 육로나 공로로 조용히 나갈 수 있게 해 줄 팀이 있습니다.
+068. KAIO: Então não me chame pelo nome, aqui dentro. O meu nome de hoje é Leandro. Agora, o senhor precisa sair de Luanda. Eu tenho uma equipe que pode providenciar uma saída discreta, por terra ou por ar, ainda esta semana.
+     카이우: 그럼 여기서는 제 이름을 부르지 마세요. 오늘 제 이름은 레안드루입니다. 이제 당신은 루안다를 떠나야 해요. 이번 주 안에 육로나 공로로 조용히 나갈 수 있게 해 줄 팀이 있습니다.
 
 069. MBALA: Sair e deixar a minha filha, a minha mulher, a minha mãe de oitenta anos? O senhor não faz ideia do que está a pedir. Se eu desapareço, quem fica com a família é quem eles apertam primeiro. Quem tem família tem o rabo preso, senhor.
      음발라: 딸과 아내, 여든 살 어머니를 두고 떠나라고요? 무엇을 요구하는지 모르시는군요. 제가 사라지면 가족이 남고, 그들이 제일 먼저 압박하는 건 가족입니다. 가족이 있는 사람은 약점이 잡힌 거나 마찬가지예요.
@@ -306,8 +306,8 @@
      카이우: 내 뒤로 15미터쯤 떨어져 나왔어. 이제 의심의 여지가 없어. 내가 가판대에서 멈추면 멈추고 걸으면 걸었어. 두 번이야. 세 번이면 대답이지.
 
 ### 장면 6 — 호텔 지배인실과 객실, 오후 (호텔 지배인의 경고와 엘레나의 철수 명령)
-092. DOMINGOS: Senhor Câmara, desculpe incomodar. Passaram por aqui duas pessoas à sua procura. Disseram que eram da fiscalização da imigração, mas não tinham distintivo à vista. Preferi dizer que o senhor tinha saído e que eu não sabia a que horas voltava.
-     도밍구스: 카마라 씨, 방해해서 죄송합니다. 두 사람이 선생님을 찾아왔습니다. 이민 감독 소속이라고 했지만 신분증은 보이지 않았어요. 외출하셨고 몇 시에 돌아오시는지 모른다고 말하는 게 낫겠다고 생각했습니다.
+092. DOMINGOS: Senhor Ferraz, desculpe incomodar. Passaram por aqui duas pessoas à sua procura. Disseram que eram da fiscalização da imigração, mas não tinham distintivo à vista. Preferi dizer que o senhor tinha saído e que eu não sabia a que horas voltava.
+     도밍구스: 페라스 씨, 방해해서 죄송합니다. 두 사람이 선생님을 찾아왔습니다. 이민 감독 소속이라고 했지만 신분증은 보이지 않았어요. 외출하셨고 몇 시에 돌아오시는지 모른다고 말하는 게 낫겠다고 생각했습니다.
 
 093. KAIO: Fez muito bem, senhor Domingos. Eu agradeço a discrição. Eles deixaram algum nome, algum telefone? Eu gosto de resolver mal-entendidos de documentos cedo, pra não estragar a estadia.
      카이우: 아주 잘하셨어요, 도밍구스 씨. 신중함에 감사합니다. 이름이나 전화번호를 남겼나요? 서류 오해는 일찍 풀어서 체류를 망치지 않으려고요.
@@ -318,17 +318,17 @@
 095. KAIO: Agradeço o conselho. Posso ficar com o cartão? Se for mesmo da imigração, eu ligo pra esclarecer, e se não for, a polícia vai querer saber.
      카이우: 조언 감사합니다. 명함을 제가 가져도 될까요? 정말 이민국이면 전화해 정리하고, 아니라면 경찰이 알고 싶어 할 겁니다.
 
-096. DOMINGOS: Aqui está. E, senhor Câmara, a sua conta está paga até quarta-feira, mas se precisar de sair mais cedo, não se preocupe com reembolso. Eu prefiro perder uma noite do que ver um hóspede em apuros.
-     도밍구스: 여기 있습니다. 그리고 카마라 씨, 숙박비는 수요일까지 지불돼 있지만 일찍 나가셔야 하면 환불 걱정은 마세요. 손님이 곤경에 빠지는 것보다 하룻밤을 잃는 게 낫습니다.
+096. DOMINGOS: Aqui está. E, senhor Ferraz, a sua conta está paga até quarta-feira, mas se precisar de sair mais cedo, não se preocupe com reembolso. Eu prefiro perder uma noite do que ver um hóspede em apuros.
+     도밍구스: 여기 있습니다. 그리고 페라스 씨, 숙박비는 수요일까지 지불돼 있지만 일찍 나가셔야 하면 환불 걱정은 마세요. 손님이 곤경에 빠지는 것보다 하룻밤을 잃는 게 낫습니다.
 
 097. KAIO: O senhor é um cavalheiro, senhor Domingos. Eu retribuo a gentileza se Luanda me der oportunidade. Com licença, vou subir.
      카이우: 신사시군요, 도밍구스 씨. 루안다가 기회를 주면 호의를 갚겠습니다. 실례하고 올라가겠습니다.
 
-098. KAIO: Tadeu, tô no quarto. Fecha o canal comigo agora, que as coisas mudaram. Dois homens sem identificação passaram no hotel perguntando pelo Renato Câmara. Deixaram um cartão sem nome, e o rapaz de moletom continua na calçada em frente.
-     카이우: 타데우, 방에 있어. 상황이 바뀌었으니 지금 채널을 열어. 신원 미상의 남자 둘이 헤나투 카마라를 찾아 호텔에 왔어. 이름 없는 명함을 남겼고, 후드 청년은 맞은편 인도에 아직 있어.
+098. KAIO: Tadeu, tô no quarto. Fecha o canal comigo agora, que as coisas mudaram. Dois homens sem identificação passaram no hotel perguntando pelo Leandro Ferraz. Deixaram um cartão sem nome, e o rapaz de moletom continua na calçada em frente.
+     카이우: 타데우, 방에 있어. 상황이 바뀌었으니 지금 채널을 열어. 신원 미상의 남자 둘이 레안드루 페라스를 찾아 호텔에 왔어. 이름 없는 명함을 남겼고, 후드 청년은 맞은편 인도에 아직 있어.
 
-099. TADEU: Chefa, tá me ouvindo? O nome do Renato Câmara vazou em menos de doze horas depois da chegada. Isso é muito rápido pra ser acaso. Eu apostaria que alguém avisou do aeroporto ou do outro lado do mundo.
-     타데우: 팀장님, 들리세요? 헤나투 카마라 이름이 도착 12시간도 안 돼 새어 나갔어요. 우연이라기엔 너무 빨라요. 공항 쪽이나 지구 반대편에서 누가 알린 거라는 쪽에 걸겠어요.
+099. TADEU: Chefa, tá me ouvindo? O nome do Leandro Ferraz vazou em menos de doze horas depois da chegada. Isso é muito rápido pra ser acaso. Eu apostaria que alguém avisou do aeroporto ou do outro lado do mundo.
+     타데우: 팀장님, 들리세요? 레안드루 페라스 이름이 도착 12시간도 안 돼 새어 나갔어요. 우연이라기엔 너무 빨라요. 공항 쪽이나 지구 반대편에서 누가 알린 거라는 쪽에 걸겠어요.
 
 100. HELENA: Tô ouvindo, e tô decidindo. Kaio, o seu filme tá queimado em Luanda, não adianta fingir, e daqui pra frente não tem volta. Ordem: você abandona o hotel agora, sem a mala, e vai direto pro aeroporto pelo caminho mais aberto. O Tadeu bota você no primeiro voo pra qualquer lugar que não seja o Brasil.
      엘레나: 듣고 있고 결정 중이에요. 카이우, 당신 위장은 루안다에서 들통났어요, 모른 척해도 소용없고 이제 되돌릴 수 없어요. 명령. 지금 짐 없이 호텔을 떠나서 가장 트인 길로 공항으로 직행해요. 타데우가 브라질이 아닌 곳으로 가는 첫 비행기에 태울 거예요.
@@ -398,8 +398,8 @@
      콘세이상: 살아 있는 걸로 감사하세요. 교회가 영수증 없이 받는 유일한 보답이에요.
 
 ### 장면 8 — 루안다 공항 출국장과 검문, 저녁 (출국을 시도하고 막힌다)
-122. TADEU: Kaio, acabei de te reservar um assento no voo das oito e quarenta pra Adis Abeba, com conexão pra Lisboa. Nome: Renato Câmara, porque o bilhete anterior já tem o nome dele, e trocar agora levantaria uma bandeira maior. Se a gente perder esse voo, fica a ver navios.
-     타데우: 카이우, 8시 40분 아디스아바바행에 좌석을 잡았고 리스본으로 환승이야. 이름은 헤나투 카마라야, 앞의 표에 이미 그 이름이 있어서 지금 바꾸면 더 큰 경고가 될 테니까. 이 비행기를 놓치면 허탕이야.
+122. TADEU: Kaio, acabei de te reservar um assento no voo das oito e quarenta pra Adis Abeba, com conexão pra Lisboa. Nome: Leandro Ferraz, porque o bilhete anterior já tem o nome dele, e trocar agora levantaria uma bandeira maior. Se a gente perder esse voo, fica a ver navios.
+     타데우: 카이우, 8시 40분 아디스아바바행에 좌석을 잡았고 리스본으로 환승이야. 이름은 레안드루 페라스야, 앞의 표에 이미 그 이름이 있어서 지금 바꾸면 더 큰 경고가 될 테니까. 이 비행기를 놓치면 허탕이야.
 
 123. KAIO: Aceito. Cheguei ao terminal, e a fila do check-in tá curta, mas vejo dois homens de terno em pé perto do balcão, falando baixo e olhando pra cada passageiro como quem confere uma lista.
      카이우: 알겠어. 터미널에 도착했는데 체크인 줄은 짧아. 그런데 카운터 근처에 정장 입은 남자 둘이 서서 낮게 말하며 승객 한 명 한 명을 명단 대조하듯 보고 있어.
@@ -410,8 +410,8 @@
 125. KAIO: Se eu der meia-volta agora, é um grito de culpa. Preciso ganhar tempo, então vou continuar andando, mostrar passaporte e fazer o check-in como qualquer cidadão que não tem nada a esconder. O melhor disfarce é a pressa que parece normal.
      카이우: 지금 돌아서면 죄를 인정하는 외침이야. 시간을 벌어야 하니 계속 걸어서 여권을 보여 주고 숨길 것 없는 시민처럼 체크인할게. 최고의 위장은 정상으로 보이는 서두름이야.
 
-126. FUNCIONÁRIA: Passaporte, por favor. Senhor Câmara, o seu nome está numa lista de verificação adicional. Não é nada grave, é rotina. Pode acompanhar o colega que vai ali? É só uma conversa de cinco minutos.
-     직원: 여권 주세요. 카마라 씨, 성함이 추가 확인 명단에 있습니다. 심각한 건 아니고 절차예요. 저기 오시는 동료와 함께 가 주시겠어요? 5분 면담일 뿐입니다.
+126. FUNCIONÁRIA: Passaporte, por favor. Senhor Ferraz, o seu nome está numa lista de verificação adicional. Não é nada grave, é rotina. Pode acompanhar o colega que vai ali? É só uma conversa de cinco minutos.
+     직원: 여권 주세요. 페라스 씨, 성함이 추가 확인 명단에 있습니다. 심각한 건 아니고 절차예요. 저기 오시는 동료와 함께 가 주시겠어요? 5분 면담일 뿐입니다.
 
 127. KAIO: Uma lista de verificação adicional? Por quê, se eu entrei no país ontem sem nenhum problema? Eu gostaria de saber qual é o motivo antes de acompanhar quem quer que seja.
      카이우: 추가 확인 명단이라고요? 어제 문제없이 입국했는데 왜죠? 누구든 따라가기 전에 이유를 알고 싶습니다.
@@ -422,8 +422,8 @@
 129. KAIO: Eu vou colaborar, mas gostaria de registrar que pedi o motivo e que liguei pro meu consulado. Dá pra anotar isso no sistema, por favor?
      카이우: 협조하겠지만 이유를 물었고 영사관에 전화했다는 걸 기록으로 남기고 싶습니다. 시스템에 적어 주실 수 있나요?
 
-130. HOMEM: Pode registrar tudo o que quiser, senhor Câmara, mas depois. Venha comigo, por favor. Por aqui. Não precisa levar a mala de mão, o meu colega leva.
-     남자: 원하시는 건 뭐든 기록하세요, 카마라 씨, 하지만 나중에요. 저와 같이 가시죠. 이쪽으로. 기내용 가방은 안 들어도 됩니다, 동료가 들어 드릴 겁니다.
+130. HOMEM: Pode registrar tudo o que quiser, senhor Ferraz, mas depois. Venha comigo, por favor. Por aqui. Não precisa levar a mala de mão, o meu colega leva.
+     남자: 원하시는 건 뭐든 기록하세요, 페라스 씨, 하지만 나중에요. 저와 같이 가시죠. 이쪽으로. 기내용 가방은 안 들어도 됩니다, 동료가 들어 드릴 겁니다.
 
 131. KAIO: Eu prefiro levar a minha própria mala, obrigado. Dentro dela tem remédios que preciso tomar com horário.
      카이우: 제 가방은 제가 들겠습니다, 고맙습니다. 안에 시간 맞춰 먹어야 하는 약이 있어요.
@@ -434,14 +434,14 @@
 133. KAIO: Se não é uma detenção, eu quero ouvir isso por escrito. Se é uma detenção, eu tenho direito a contactar o meu consulado e um advogado, e peço que o senhor registre a hora em que o disse.
      카이우: 구금이 아니라면 서면으로 듣고 싶습니다. 구금이라면 영사관과 변호사에게 연락할 권리가 있으니, 제가 그렇게 말한 시각을 기록해 주시기 바랍니다.
 
-134. HOMEM: Registramos, senhor Câmara. Dezanove horas e doze minutos. O senhor fala como alguém que já passou por isto, e isso me deixa curioso. O coronel ficará curioso também.
-     남자: 기록했습니다, 카마라 씨. 19시 12분. 이런 일을 겪어 본 사람처럼 말씀하시네요, 궁금해지는군요. 대령님도 궁금해하실 겁니다.
+134. HOMEM: Registramos, senhor Ferraz. Dezanove horas e doze minutos. O senhor fala como alguém que já passou por isto, e isso me deixa curioso. O coronel ficará curioso também.
+     남자: 기록했습니다, 페라스 씨. 19시 12분. 이런 일을 겪어 본 사람처럼 말씀하시네요, 궁금해지는군요. 대령님도 궁금해하실 겁니다.
 
 135. KAIO: Que coronel? Eu não conheço nenhum coronel em Luanda. Eu sou consultor de logística, e tenho um voo pra pegar.
      카이우: 어떤 대령이요? 루안다에 아는 대령은 없습니다. 저는 물류 컨설턴트이고 타야 할 비행기가 있어요.
 
-136. HOMEM: Todo mundo tem um voo, senhor Câmara. A maioria perde no mesmo lugar. Venha, o carro está à espera lá fora.
-     남자: 모두에게 비행기가 있죠, 카마라 씨. 대부분은 같은 곳에서 놓칩니다. 가시죠, 밖에 차가 기다립니다.
+136. HOMEM: Todo mundo tem um voo, senhor Ferraz. A maioria perde no mesmo lugar. Venha, o carro está à espera lá fora.
+     남자: 모두에게 비행기가 있죠, 페라스 씨. 대부분은 같은 곳에서 놓칩니다. 가시죠, 밖에 차가 기다립니다.
 
 ### 장면 9 — 도심을 벗어나는 차 안과 낯선 건물 앞, 밤 (자카리아스 대령의 첫 인사)
 137. KAIO: Eu pergunto de novo: pra onde estamos indo? O senhor disse cinco minutos, e já faz meia hora que a gente passou por todos os semáforos e agora está numa estrada sem iluminação.
@@ -459,11 +459,11 @@
 141. ZACARIAS: Senhor Mendonça. Boa noite. Peço desculpa pela hora e pela viagem, que sei que foi longa. Eu dispenso as apresentações, porque já nos conhecemos, de nome, há muito tempo. Chamo-me Zacarias, e esta noite o senhor é meu hóspede.
      자카리아스: 멘돈사 씨. 좋은 밤입니다. 늦은 시각과 먼 길에 대해 사과드립니다. 소개는 생략하죠, 우리는 이미 이름으로 오래전부터 알고 지냈으니까요. 자카리아스입니다, 오늘 밤 당신은 제 손님입니다.
 
-142. KAIO: O senhor está me confundindo com outra pessoa. O meu nome é Renato Câmara, sou brasileiro, consultor de logística, e quero falar com o meu consulado imediatamente.
-     카이우: 다른 사람과 착각하고 계십니다. 제 이름은 헤나투 카마라, 브라질 사람이고 물류 컨설턴트입니다. 즉시 영사관과 통화하고 싶습니다.
+142. KAIO: O senhor está me confundindo com outra pessoa. O meu nome é Leandro Ferraz, sou brasileiro, consultor de logística, e quero falar com o meu consulado imediatamente.
+     카이우: 다른 사람과 착각하고 계십니다. 제 이름은 레안드루 페라스, 브라질 사람이고 물류 컨설턴트입니다. 즉시 영사관과 통화하고 싶습니다.
 
-143. ZACARIAS: Renato Câmara, claro, claro. É um bom nome, tem boa música. Mas, entre nós, a Distribuidora Kwanza Sul tem um telefone que foi atendido por um homem que fala com sotaque de Brasília e que não conhece o Viana. Eu gosto de gente cuidadosa, senhor Mendonça, mas gosto mais de gente que sabe quando a partida acabou.
-     자카리아스: 헤나투 카마라, 물론이죠, 물론. 좋은 이름이고 음악적이에요. 하지만 우리끼리 말하면 콴자 술 유통의 전화는 브라질리아 억양에 비아나를 모르는 남자가 받더군요. 저는 신중한 사람을 좋아하지만, 경기가 끝난 걸 아는 사람을 더 좋아합니다.
+143. ZACARIAS: Leandro Ferraz, claro, claro. É um bom nome, tem boa música. Mas, entre nós, a Distribuidora Kwanza Sul tem um telefone que foi atendido por um homem que fala com sotaque de Brasília e que não conhece o Viana. Eu gosto de gente cuidadosa, senhor Mendonça, mas gosto mais de gente que sabe quando a partida acabou.
+     자카리아스: 레안드루 페라스, 물론이죠, 물론. 좋은 이름이고 음악적이에요. 하지만 우리끼리 말하면 콴자 술 유통의 전화는 브라질리아 억양에 비아나를 모르는 남자가 받더군요. 저는 신중한 사람을 좋아하지만, 경기가 끝난 걸 아는 사람을 더 좋아합니다.
 
 144. KAIO: Eu não tenho ideia do que o senhor está falando. Se há alguma acusação contra mim, quero saber qual é, e quero que me levem agora à delegacia ou ao consulado.
      카이우: 무슨 말씀인지 모르겠습니다. 저에 대한 혐의가 있다면 무엇인지 알고 싶고, 지금 당장 경찰서나 영사관으로 데려가 주세요.
@@ -484,5 +484,5 @@
      자카리아스: 완벽합니다. 바로 당신에게 기대한 말이고, 그래서 저에겐 세상 모든 시간이 있습니다. 좋은 밤 되세요, 멘돈사 씨. 문은 안쪽에 자물쇠가 없지만 걱정 마세요, 바깥쪽에는 두 개 있습니다.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 헤나투 카마라 신분이 12시간도 안 돼 노출(공항 또는 해외 쪽 누출 의심, 출처 미확정). 장부 원본은 교회 성구실 제의 장롱(콘세이상)에 보관, 암호 "o caminho está guardado". 데드맨 스위치(72시간/1주 두 겹, 취소 암호 "O Azulão joga melhor quando chove em Recife", 수신자 이녜스와 엘레나의 브라질리아 연락처). 자카리아스가 "브라질에서 누가 당신이 여기 있는 걸 아는지"를 묻겠다고 한 점.
+- 복선: 레안드루 페라스 신분이 12시간도 안 돼 노출(공항 또는 해외 쪽 누출 의심, 출처 미확정). 장부 원본은 교회 성구실 제의 장롱(콘세이상)에 보관, 암호 "o caminho está guardado". 데드맨 스위치(72시간/1주 두 겹, 취소 암호 "O Azulão joga melhor quando chove em Recife", 수신자 이녜스와 엘레나의 브라질리아 연락처). 자카리아스가 "브라질에서 누가 당신이 여기 있는 걸 아는지"를 묻겠다고 한 점.
 - 다음 화로 이어지는 끈: 카이우가 이름(멘돈사)을 불린 채 구금됨, 시설은 표지·직인이 없는 낯선 건물(소유 주체는 미확정). 소지품 압수. 저녁 8시 연락 창구 두절 → 엘레나·타데우의 대응 시작. 음발라와 가족의 안위는 미확인.

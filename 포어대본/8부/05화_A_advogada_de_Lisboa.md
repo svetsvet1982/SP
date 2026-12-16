@@ -32,11 +32,11 @@
 002. KAIO: Dormi três horas no avião e duas na cama do hotel. Estou funcionando, chefe, só um pouco mais devagar que o normal, o que pra mim já é um avanço.
      카이우: 비행기에서 세 시간, 호텔 침대에서 두 시간 잤어요. 팀장님, 작동은 해요. 평소보다 조금 느릴 뿐인데 저한테는 그게 이미 발전이에요.
 
-003. HELENA: Ótimo. Hoje você entra no escritório da doutora Inês com uma história de cobertura nova: Renato Camargo, quarenta e um anos, diretor financeiro da Verdemar, de Campinas. Ela já conhece o Mendonça, então vai perceber que é jogo, e a gente quer ver como ela joga.
-     엘레나: 좋아. 오늘 넌 새 위장 이야기를 들고 이네스 박사 사무실에 들어가. 르나투 카마르구, 41세, 캄피나스 베르데마르의 재무이사야. 박사는 멘돈사를 아니까 이게 연극이라는 걸 알아챌 거고, 우리는 그녀가 어떻게 응수하는지 보고 싶어.
+003. HELENA: Ótimo. Hoje você entra no escritório da doutora Inês com uma história de cobertura nova: Renato Camargo, quarenta e um anos, diretor financeiro da Verdemar, de Campinas. Ela já conhece o Couto, nome que foi exposto em Luanda e que a gente abandonou, então vai perceber que é jogo, e a gente quer ver como ela joga.
+     엘레나: 좋아. 오늘 넌 새 위장 이야기를 들고 이네스 박사 사무실에 들어가. 헤나투 카마르구, 41세, 캄피나스 베르데마르의 재무이사야. 박사는 루안다에서 노출돼 버린 쿠투를 아니까 이게 연극이라는 걸 알아챌 거고, 우리는 그녀가 어떻게 응수하는지 보고 싶어.
 
 004. KAIO: Renato Camargo, quarenta e um, finanças. Está na ponta da língua, chefe. Mas o foco de hoje não é a minha história, e sim os papéis dela, certo?
-     카이우: 르나투 카마르구, 41세, 재무. 입에 붙었어요, 팀장님. 하지만 오늘의 초점은 제 이야기가 아니라 그녀의 서류죠, 맞죠?
+     카이우: 헤나투 카마르구, 41세, 재무. 입에 붙었어요, 팀장님. 하지만 오늘의 초점은 제 이야기가 아니라 그녀의 서류죠, 맞죠?
 
 005. HELENA: Certo. Ela vai te mostrar sociedades, certidões e contratos para provar que o esquema é limpo. A pergunta é se os papéis são verdadeiros. Você não é perito, mas aprende a ver três coisas em dois minutos.
      엘레나: 맞아. 그녀는 이 구조가 깨끗하다는 걸 증명하려고 법인, 증명서, 계약서를 보여 줄 거야. 문제는 서류가 진짜냐는 거지. 넌 감정사가 아니지만 2분 안에 세 가지는 볼 수 있게 돼야 해.
@@ -116,7 +116,7 @@
 
 ### 장면 3 — 호텔 근처 카페, 오전 10시 (타데우가 가짜 서류와 진짜 서류를 나란히 놓고 연습시킨다)
 030. TADEU: Fala comigo, Renato Camargo. Eu imprimi dois documentos aqui: uma certidão permanente de empresa e uma procuração. Um é verdadeiro e o outro eu mesmo falsifiquei ontem à noite. Descubra qual.
-     타데우: 말해 봐, 르나투 카마르구. 여기 서류 두 장을 뽑아 왔어. 회사 상업등기 증명서와 위임장인데, 하나는 진짜고 하나는 내가 어젯밤에 직접 위조했어. 어느 쪽인지 맞혀 봐.
+     타데우: 말해 봐, 헤나투 카마르구. 여기 서류 두 장을 뽑아 왔어. 회사 상업등기 증명서와 위임장인데, 하나는 진짜고 하나는 내가 어젯밤에 직접 위조했어. 어느 쪽인지 맞혀 봐.
 
 031. KAIO: Posso pegar com as mãos? Primeiro eu passo o dedo na borda do selo, como a Helena ensinou. Esse aqui está liso demais, parece adesivo.
      카이우: 손으로 만져 봐도 돼? 먼저 엘레나가 가르쳐 준 대로 직인 가장자리를 손가락으로 훑어 볼게. 이건 너무 매끈해, 스티커 같아.
@@ -161,11 +161,11 @@
      타데우: 하느님과 서류와 함께 가. 문 열기 전에 숨 크게 쉬어. 몸이 위장보다 말을 더 많이 하니까.
 
 ### 장면 4 — 리베르다드 대로의 법률 사무소, 오전 11시 (이네스와의 두 번째 면담(서류 앞에서))
-045. INÊS: Bom dia, senhor Camargo. Faça favor de entrar. Eu sou a Inês Marques, e já conheço um senhor Mendonça que se parece muito consigo, mas hoje o senhor vem como cliente, e eu finjo que acredito. Aceita uma bica?
-     이네스: 안녕하세요, 카마르구 씨. 들어오세요. 이네스 마르케스입니다. 당신을 꼭 닮은 멘돈사 씨를 알지만 오늘은 고객으로 오셨으니 저는 믿는 척하겠습니다. 에스프레소 드시겠어요?
+045. INÊS: Bom dia, senhor Camargo. Faça favor de entrar. Eu sou a Inês Marques, e já conheço um senhor Couto que se parece muito consigo, mas hoje o senhor vem como cliente, e eu finjo que acredito. Aceita uma bica?
+     이네스: 안녕하세요, 카마르구 씨. 들어오세요. 이네스 마르케스입니다. 당신을 꼭 닮은 쿠투 씨를 알지만 오늘은 고객으로 오셨으니 저는 믿는 척하겠습니다. 에스프레소 드시겠어요?
 
-046. KAIO: Bom dia, doutora. O mundo é pequeno, e o senhor Mendonça manda lembranças. Aceito a bica, e vou fingir que não ouvi o comentário sobre o café do Brasil. A senhora tem um escritório bonito, dá pra ver o Marquês lá embaixo.
-     카이우: 안녕하세요, 박사님. 세상이 좁네요, 멘돈사 씨가 안부를 전하더군요. 에스프레소 마시겠고 브라질 커피 얘기는 못 들은 척하겠습니다. 사무실이 멋지네요, 아래로 마르케스 광장이 보여요.
+046. KAIO: Bom dia, doutora. O mundo é pequeno, e o senhor Couto manda lembranças. Aceito a bica, e vou fingir que não ouvi o comentário sobre o café do Brasil. A senhora tem um escritório bonito, dá pra ver o Marquês lá embaixo.
+     카이우: 안녕하세요, 박사님. 세상이 좁네요, 쿠투 씨가 안부를 전하더군요. 에스프레소 마시겠고 브라질 커피 얘기는 못 들은 척하겠습니다. 사무실이 멋지네요, 아래로 마르케스 광장이 보여요.
 
 047. INÊS: Obrigada. Os clientes gostam de olhar para o Marquês enquanto assinam, dá-lhes a sensação de que a história lhes pertence. Pois então, em que posso ajudar? O seu e-mail dizia que quer investir em imóveis, mas não dizia muito mais.
      이네스: 고맙습니다. 고객들은 서명하면서 마르케스 광장을 보는 걸 좋아해요, 역사가 자기 것이 된 기분이 드니까요. 그래서 무엇을 도와드릴까요? 이메일에는 부동산에 투자하고 싶다고만 있었고 그 이상은 없었어요.

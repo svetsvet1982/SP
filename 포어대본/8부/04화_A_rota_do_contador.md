@@ -243,8 +243,8 @@
      카이우: 엄마, 뽀뽀해요. 걱정 마세요, 온전히 돌아갈게요, 신이 허락하시면 아줄랑이 이길 때쯤요. 안녕히 계세요.
 
 ### 장면 6 — 성당 앞 광장과 옆 골목, 오후 4시 (음발라와의 재회, 신호 덕에 성사된 만남)
-072. MBALA: Boa tarde, senhor Mendonça. Peço desculpa pelo silêncio destes dias. Vi a fita e o elástico, e vim pelo caminho mais comprido que o meu joelho aguenta, só para ter certeza de que ninguém vinha atrás de mim.
-     음발라: 안녕하십니까, 멘돈사 씨. 요 며칠 연락이 없어 죄송합니다. 리본과 고무줄을 보고 제 무릎이 견디는 가장 먼 길로 돌아왔습니다. 누구도 뒤따르지 않는다는 걸 확인하려고요.
+072. MBALA: Boa tarde, senhor Couto. Peço desculpa pelo silêncio destes dias. Vi a fita e o elástico, e vim pelo caminho mais comprido que o meu joelho aguenta, só para ter certeza de que ninguém vinha atrás de mim.
+     음발라: 안녕하십니까, 쿠투 씨. 요 며칠 연락이 없어 죄송합니다. 리본과 고무줄을 보고 제 무릎이 견디는 가장 먼 길로 돌아왔습니다. 누구도 뒤따르지 않는다는 걸 확인하려고요.
 
 073. KAIO: Boa tarde, senhor Mbala. Não tem problema, eu também dei uma volta grande. Podemos conversar ali no banco, perto da sombra, como dois conhecidos que se encontram depois da missa.
      카이우: 안녕하세요, 음발라 씨. 괜찮습니다, 저도 크게 돌아서 왔어요. 저쪽 그늘 벤치에서 미사 끝나고 마주친 지인 두 사람처럼 이야기하죠.
@@ -303,8 +303,8 @@
 091. KAIO: Fita azul, um nó, entendido. Que Deus o proteja, senhor Mbala.
      카이우: 파란 리본, 매듭 하나, 알겠습니다. 하느님이 지켜 주시길, 음발라 씨.
 
-092. MBALA: Que Deus o proteja também, senhor Mendonça. Eu sei que o senhor não é só consultor, mas prefiro não saber mais do que o necessário. Boa tarde.
-     음발라: 선생님도 하느님이 지켜 주시길, 멘돈사 씨. 컨설턴트만은 아니라는 걸 알지만 필요 이상은 알고 싶지 않습니다. 안녕히 가십시오.
+092. MBALA: Que Deus o proteja também, senhor Couto. Eu sei que o senhor não é só consultor, mas prefiro não saber mais do que o necessário. Boa tarde.
+     음발라: 선생님도 하느님이 지켜 주시길, 쿠투 씨. 컨설턴트만은 아니라는 걸 알지만 필요 이상은 알고 싶지 않습니다. 안녕히 가십시오.
 
 ### 장면 7 — 구시가 골목과 해안도로, 저녁 6시 (신호가 노출되었음을 알고 귀로를 바꾼다)
 093. TADEU: Kaio, aqui é o Tadeu. Você saiu da praça faz oito minutos e quero que preste atenção: o homem do boné cinza voltou à passarela. Eu estou vendo daqui, ele acabou de tirar a fita verde e o elástico amarelo do corrimão e guardar tudo no bolso.
@@ -420,8 +420,8 @@
 129. TADEU: Estou acordado, estou com o café de ontem ainda na cabeça. Lê pra mim, devagar, palavra por palavra.
      타데우: 깨어 있어, 어제 마신 커피가 아직 머리에 남아 있거든. 천천히 한 단어씩 읽어 줘.
 
-130. KAIO: Diz assim: "Boa noite, senhor Mendonça. A igreja é bonita ao fim da tarde, mas o senhor devia ter escolhido o banco ao sol. A sombra esconde pouco." Sem assinatura nenhuma.
-     카이우: 이렇게 쓰여 있어. "안녕하십니까, 멘돈사 씨. 성당은 저녁 무렵에 아름답지만, 햇볕이 드는 벤치를 고르셨어야 합니다. 그늘은 숨겨 주는 게 별로 없어요." 서명은 없어.
+130. KAIO: Diz assim: "Boa noite, senhor Couto. A igreja é bonita ao fim da tarde, mas o senhor devia ter escolhido o banco ao sol. A sombra esconde pouco." Sem assinatura nenhuma.
+     카이우: 이렇게 쓰여 있어. "안녕하십니까, 쿠투 씨. 성당은 저녁 무렵에 아름답지만, 햇볕이 드는 벤치를 고르셨어야 합니다. 그늘은 숨겨 주는 게 별로 없어요." 서명은 없어.
 
 131. TADEU: Meu Deus do céu. Eles sabem o seu nome verdadeiro, ou pelo menos o sobrenome do passaporte falso que você mostrou no hotel. E sabem em qual banco você sentou. Isso não é acaso, Kaio.
      타데우: 맙소사. 네 진짜 이름이거나, 최소한 호텔에서 보여 준 위조 여권 성은 알고 있어. 그리고 어느 벤치에 앉았는지도 알아. 이건 우연이 아니야, 카이우.
