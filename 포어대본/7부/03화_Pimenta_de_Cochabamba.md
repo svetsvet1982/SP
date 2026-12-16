@@ -392,6 +392,70 @@
      카이우: 물어보면 미사에 갔다고 할게요. 거짓말도 아니에요, 초를 켜고 헌금을 냈으니까요. 이번엔 엄마도 이렇게 종교적으로 거짓말한 걸 용서해 주실 거예요.
 
 
+### 장면 10 — 산타크루스 시내, 에드가르의 택시 안, 토요일 아침 8시 30분 (정치 농담과 가벼운 수다)
+117. EDGAR: Olha só quem eu encontrei no meio da rua! Eu estava rodando de graça, só de saudade do senhor, e Deus me mandou o chefe brasileiro. Pra onde, pues? Mercado, hotel, ou a missa que o senhor mencionou ontem?
+     에드가르: 아니 이게 누구세요! 사장님이 보고 싶어서 공짜로 돌고 있었는데 하느님이 브라질 사장님을 보내 주셨네요. 어디로 모실까요? 시장, 호텔, 아니면 어제 말씀하신 미사요?
+
+118. KAIO: Hotel, por favor, seu Edgar, e se der, passa pela avenida grande, que eu quero ver a cidade em movimento. Eu fui na igrejinha atrás do mercado e fiquei impressionado com a calma que tem lá dentro.
+     카이우: 호텔로 부탁해요, 에드가르 씨. 되면 큰길로 가 주세요, 움직이는 도시를 보고 싶어요. 시장 뒤 작은 교회에 갔는데 안의 평온함에 감탄했어요.
+
+119. EDGAR: A igrejinha da dona Rosario, claro. Ela é uma santa viva. Aqui, aliás, a gente leva a sério duas coisas: Deus e o futebol. A terceira é a política, mas essa a gente leva a sério só na hora de reclamar.
+     에드가르: 로사리오 부인의 작은 교회군요. 살아 있는 성녀세요. 참, 여기선 두 가지를 진지하게 받아들여요, 하느님과 축구요. 세 번째는 정치인데 이건 불평할 때만 진지하죠.
+
+120. KAIO: No Brasil é igualzinho. A gente fala de política com a seriedade de um padre e a malandragem de um camelô. E como está a política aqui? Eu li que tem eleição no ano que vem.
+     카이우: 브라질도 똑같아요. 신부님의 진지함과 노점상의 능청으로 정치를 얘기하죠. 여긴 정치가 어때요? 내년에 선거가 있다고 읽었어요.
+
+121. EDGAR: Tem, e já tem político que é a bola da vez, prometendo estrada, hospital, aeroporto e até chuva na época certa. Eu disse a um deles no meu táxi: "Doutor, prometa só o que o senhor consegue entregar", e ele me deu um desconto na corrida!
+     에드가르: 있어요. 벌써 도로, 병원, 공항, 심지어 제철 비까지 약속하는 가장 유력한 정치인도 있어요. 제 택시에서 한 명에게 "박사님, 해 줄 수 있는 것만 약속하세요" 했더니 요금을 깎아 주더라고요!
+
+122. KAIO: Ha! No Brasil o político promete e a gente cobra, mas aí ele muda de partido e a promessa fica sem dono. A minha mãe tem uma teoria: promessa de político é que nem placa de obra, serve só pra enfeitar o buraco.
+     카이우: 하! 브라질에선 정치인이 약속하면 우리가 따지고, 그럼 정당을 바꿔서 약속이 주인을 잃죠. 우리 어머니 이론은 정치인의 약속은 공사 표지판 같아서 구멍을 장식하는 데만 쓰인다는 거예요.
+
+123. EDGAR: A sua mãe devia ser ministra, chefe. Aqui ainda tem uns bloqueios de rua que os sindicatos fazem toda semana, e é um quebra-cabeça sem pé nem cabeça: o cara bloqueia a rua pra protestar contra o trânsito!
+     에드가르: 어머님이 장관이 되셔야겠어요, 사장님. 여기는 노조가 매주 하는 도로 봉쇄도 있는데 앞뒤가 안 맞는 퍼즐이에요. 교통에 항의하려고 길을 막거든요!
+
+124. KAIO: Isso também tem no Rio. Eu já vi gente bloquear uma avenida pra pedir mais ônibus, e ficar três horas sem ônibus nenhum passar, porque a rua estava bloqueada por eles mesmos.
+     카이우: 리우에도 있어요. 버스를 더 달라고 대로를 막고 자기들이 막은 길이라 세 시간 동안 버스가 하나도 못 지나가는 걸 본 적 있어요.
+
+125. EDGAR: E a polícia, chefe, às vezes faz vista grossa, porque o policial também está chateado com o salário. Mas o serviço de estrada aqui deixa a desejar, eu perdi duas molas do carro só neste mês.
+     에드가르: 그리고 경찰은 가끔 눈감아 줘요, 경찰도 월급 때문에 속상하니까요. 그래도 여기 도로 관리는 기대에 못 미쳐요. 이번 달에만 차 스프링 두 개를 잃었어요.
+
+126. KAIO: Eu torço pra que o seu carro dure até a próxima eleição, e que o próximo político se lembre das molas. Chegamos. Obrigado pelo passeio, seu Edgar, e aqui tem um valor um pouquinho acima, pela piada do bloqueio.
+     카이우: 차가 다음 선거까지 버티고 다음 정치인이 스프링을 기억하길 빌어요. 도착했네요. 드라이브 고마워요, 에드가르 씨. 봉쇄 농담 값으로 조금 더 넣었어요.
+
+127. EDGAR: Que Deus lhe pague, chefe! Se precisar de mim, o cartão está no seu bolso. Mas tome cuidado com a sua cara de turista, que ela é quase boa demais pra ser de verdade, e aqui as pessoas notam.
+     에드가르: 하느님이 갚아 주실 거예요, 사장님! 필요하면 주머니에 명함이 있어요. 그런데 관광객 얼굴을 조심하세요, 너무 좋아서 진짜 같지 않고 여기 사람들은 알아채거든요.
+
+
+### 장면 11 — 산타크루스 호텔 방, 같은 날 정오 (엘레나와 짧은 보안 통화, 판단과 불안)
+128. HELENA: Recebi o resumo do Tadeu. Armazém catorze, onze dias, e um jardineiro com relógio caro. Você fez um bom trabalho, e eu não digo isso à toa. Mas eu quero que você mantenha o pé no chão, porque a gente ainda não tem quase nada.
+     엘레나: 타데우의 요약을 받았어. 14번 창고, 11일, 비싼 시계를 찬 정원사. 잘했어, 괜히 하는 말이 아니야. 하지만 발은 땅에 붙이고 있어, 우리는 아직 거의 아무것도 못 가졌으니까.
+
+129. KAIO: Eu sei, Helena. Eu estou feliz, mas desconfiado. O Wilmer foi pontual, a mensagem estava no lugar, e tudo correu como no manual, e isso me dá a sensação de que o manual também está sendo lido por alguém do outro lado.
+     카이우: 알아요, 엘레나. 기쁘지만 의심스러워요. 윌메르는 시간을 지켰고 메시지는 제자리에 있었고 모든 게 매뉴얼대로 흘러서 매뉴얼을 반대편 누군가도 읽고 있다는 느낌이에요.
+
+130. HELENA: É uma boa intuição, e eu não vou rir dela. Mas a inspetora Teresa já tem a lista dela do lado de Lisboa, e eu tenho a minha aqui. Nós duas decidimos não dar o braço a torcer enquanto não tivermos uma prova que seja nossa e de mais ninguém.
+     엘레나: 좋은 직감이고 웃지 않을게. 하지만 테레자 경감은 리스본 쪽 명단이 있고 나는 여기 명단이 있어. 우리 둘은 우리만의 증거가 생기기 전까진 양보하지 않기로 했어.
+
+131. KAIO: E o Wilmer, a senhora acha que dá pra confiar? Eu não colocaria a mão no fogo por ninguém nessa fase, mas eu tenho vontade de pôr por ele, porque a filha dele é o motivo mais sincero que eu vi nos últimos tempos.
+     카이우: 그리고 윌메르는 믿어도 될까요? 이 단계에선 누구를 위해서도 손을 불에 넣지 않겠지만, 그를 위해선 넣고 싶어요. 딸이 최근 제가 본 가장 진실한 동기였으니까요.
+
+132. HELENA: Eu também tenho essa vontade, e é por isso que eu desconfio de mim mesma. Vamos fazer assim: você segue o procedimento à risca, usa o drop só nas datas combinadas e eu acelero o pedido de proteção da menina.
+     엘레나: 나도 그런 마음이 들고 그래서 나 자신을 의심해. 이렇게 하자. 너는 절차를 철저히 따르고 정한 날짜에만 드롭을 쓰고, 나는 그 아이의 보호 요청을 서두를게.
+
+133. KAIO: Perfeito. E amanhã eu volto pra Bogotá pra falar com a Camila e combinar o próximo passo. Só um último pedido: eu queria que a senhora checasse de novo quem tinha acesso ao nome "Santa Cruz" antes de mim.
+     카이우: 좋아요. 내일 보고타로 돌아가 카밀라와 다음 단계를 정하고 싶어요. 마지막 부탁이에요. 저보다 먼저 "산타크루스"라는 이름에 접근할 수 있던 사람이 누군지 다시 확인해 주세요.
+
+134. HELENA: Santa Cruz? Por que você está perguntando especificamente isso? Alguém falou o nome da cidade pra você, ou você ouviu de alguém que não devia saber?
+     엘레나: 산타크루스? 왜 특별히 그걸 묻는 거야? 누가 그 도시 이름을 말했어, 아니면 알아선 안 될 사람에게서 들었어?
+
+135. KAIO: Uma coincidência pequena, provavelmente nada. Alguém da minha casa falou "Santa Cruz" de brincadeira, de chute. Eu quero pensar que é só isso, mas eu também quero que a senhora olhe, discretamente, sem fazer barulho.
+     카이우: 작은 우연이고 아마 아무것도 아닐 거예요. 우리 집의 누군가가 농담처럼 찍어서 "산타크루스"라고 말했어요. 그냥 그뿐이라고 생각하고 싶지만 소란 없이 조용히 살펴봐 주셨으면 해요.
+
+136. HELENA: Anotado, e eu vou fazer o jeito mineiro, de lado e calada. Descansa um pouco, Kaio. Amanhã a gente retoma, e eu quero você inteiro e descansado quando abrir a conversa com a Camila de novo.
+     엘레나: 메모했어, 미나스식으로 곁눈질에 말없이 할게. 좀 쉬어, 카이우. 내일 다시 이어 가고, 카밀라와 다시 대화를 열 땐 온전히 쉬어 있길 바라.
+
+
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 이카루가 카이우가 말하지 않은 도시 이름 "산타크루스"를 입에 올림(루이자가 전함, 카이우는 우연으로 치부하지만 루이자에게 함구 요청). 화물이 두 번 경로를 바꿨고 변경은 항상 검문 준비 하루 전이라는 테레자의 말(내부 정보 유출 시사). "정원사(o Jardineiro)"라 불리는 비싼 시계를 찬 손, 위장 회사 "아우로라 두 테주 창고", 14번 창고 영수증, 보고타 출발 11일 뒤 선적.
 - 다음 화로 이어지는 끈: 윌메르가 건넨 11일 뒤 선적 날짜를 테레자와 교차 확인. 윌메르의 딸 발렌티나 보호 요청을 8일 안에 처리해야 함. 데드드롭 3색 신호(노랑=있음, 파랑=받음, 빨강=들어오지 말 것)로 다음 교환 진행.
