@@ -3,7 +3,7 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 리스본(변호사 사무실, 식당, 호텔, 서점) · 루안다·마푸투(전화 연결)  · 시점/날짜: 8부 3막 시작, 카이우의 신분이 노출된 뒤 리스본 도착 사흘째
 > - 등장인물: KAIO, DRA. INÊS MARQUES, HELENA, TADEU, AMÉLIA NHANTUMBO, DIOGO(서점 점원·전달책), DONA NEIDE
-> - 난이도: B1~B2 · 첩보 기술: 컷아웃(cutout) — 두 사람이 직접 만나지 않도록 중간 전달자를 세워 접점을 끊는 방법 · 일상 대화 장면: 장면 2(점심·유머·축구), 장면 6(어머니 전화: 음식·미사·축구)
+> - 난이도: B1~B2 · 첩보 기술: 브러시 패스(brush pass, 스치듯 전달) — 붐비는 곳에서 평범한 부딪침 속에 2초 만에 물건을 건네고, 약속한 문장으로 확인한 뒤 서로 반대 방향으로 헤어지는 방법 · 일상 대화 장면: 장면 2(점심·유머·축구), 장면 6(어머니 전화: 음식·미사·축구)
 > - 말투·방언 포인트: 카이우는 리우식(caraca, pô, tá ligado), 엘레나는 미나스식(uai, trem, nó), 타데우는 페르남부쿠식(oxente, visse?). 이네스는 리스본 사람이지만 브라질 학습자를 위해 대사는 PT-BR 위주에 "pá", "fixe" 정도의 약한 PT-PT 색만 넣음. 아멜리아는 마푸투 억양, 표준에 가깝게.
 
 ## 핵심 표현
@@ -22,6 +22,7 @@
 - **encher a barriga** — 배를 채우다
 - **deixar na mão** — 곤경에 버려두다, 배신하다
 - **ir com calma** — 서두르지 않다
+- **brush pass** — 스치듯 전달(붐비는 곳에서 몸이 스치는 순간 물건을 건네는 방법)
 
 ## 대본
 
@@ -56,14 +57,14 @@
 010. INÊS: Pois é, e é justamente aí que eu entro, porque um advogado pode receber documentos em nome de um cliente sem que ninguém precise vê-lo falando com você.
      이네스: 그렇죠. 바로 거기서 제가 들어와요. 변호사는 의뢰인 이름으로 서류를 받을 수 있고, 아무도 당신이 그와 얘기하는 걸 볼 필요가 없으니까요.
 
-011. KAIO: Isso se chama cutout no meu mundo, uma pessoa no meio que corta o fio direto entre quem entrega e quem recebe.
-     카이우: 제 세계에서는 그걸 컷아웃이라고 불러요. 건네는 사람과 받는 사람 사이의 직접 연결을 끊어 주는 중간 사람이죠.
+011. KAIO: Isso, e no meu mundo o contato em si precisa ser rápido: um objeto que muda de mão em dois segundos, num esbarrão normal, o que a gente chama de brush pass, passagem rápida.
+     카이우: 네, 그리고 제 세계에서는 접촉 자체가 빨라야 해요. 물건이 평범한 부딪침 속에서 2초 만에 손을 바꾸는 것, 우리가 브러시 패스, 즉 스치듯 전달이라 부르는 거죠.
 
-012. INÊS: Em português a gente chama de intermediário, mas confesso que cutout soa mais interessante, quase nome de filme.
-     이네스: 포르투갈어로는 중개인이라고 하지만, 솔직히 컷아웃이 더 멋지게 들려요. 거의 영화 제목 같네요.
+012. INÊS: Em português a gente chama de passagem rápida, mas confesso que brush pass soa mais interessante, quase nome de filme.
+     이네스: 포르투갈어로는 스치는 전달이라 하지만 브러시 패스가 더 흥미롭게 들려요, 영화 제목 같네요.
 
-013. KAIO: Só que o intermediário também corre risco, então a regra número um é ele nunca saber o que está carregando.
-     카이우: 다만 중개인도 위험을 지니까 첫째 규칙은 자기가 뭘 나르는지 그가 절대 모르게 하는 겁니다.
+013. KAIO: Só que a passagem também corre risco, então a regra número um é quem passa nunca saber o que está carregando.
+     카이우: 다만 그 전달에도 위험이 따르니 첫째 규칙은 건네는 사람이 자기가 나르는 게 뭔지 모르는 겁니다.
 
 014. INÊS: Tá bom, mas eu quero que fique registrado que eu pisei em ovos a manhã inteira para falar com você e continuo sem entender por que o Mbala não vem pessoalmente.
      이네스: 알겠어요. 하지만 제가 오늘 아침 내내 조심조심 얘기해 왔다는 건 기록해 두세요. 그리고 음발라가 왜 직접 안 오는지는 여전히 이해가 안 돼요.
@@ -125,7 +126,7 @@
      이네스: 그럼 그분이 저랑 일하셔야겠네요. 저는 동업자가 서랍에 청구서를 숨겼는지조차 못 알아내는데요.
 
 
-### 장면 3 — 리스본, 카이우의 호텔 방, 오후 (엘레나·타데우와 보안 화상 통화: 컷아웃 규칙 정하기)
+### 장면 3 — 리스본, 카이우의 호텔 방, 오후 (엘레나·타데우와 보안 화상 통화: 스치듯 전달 규칙 정하기)
 033. HELENA: Kaio, antes de começar, confirma pra mim que você está usando o canal que o Tadeu configurou e não o wi-fi do hotel, uai.
      엘레나: 카이우, 시작 전에 확인해 줘. 호텔 와이파이가 아니라 타데우가 설정한 채널을 쓰고 있는 거 맞지?
 
@@ -150,29 +151,29 @@
 040. TADEU: Verifiquei três vezes, chefa, e não achei nenhum cliente em comum, mas eu não acredito em coincidência, por isso ainda não fechei a conta.
      타데우: 세 번 확인했어요, 팀장님. 공통 의뢰인은 못 찾았지만 저는 우연을 안 믿어서 아직 결론은 안 냈어요.
 
-041. HELENA: Ótimo, desconfiança saudável é o que mantém a gente vivo. Agora vamos à estrutura da cadeia, e eu quero que o Kaio explique com as palavras dele.
-     엘레나: 좋아, 건강한 불신이 우리를 살려 두지. 그럼 사슬 구조로 가자. 카이우가 자기 말로 설명해 봐.
+041. HELENA: Ótimo, desconfiança saudável é o que mantém a gente vivo. Agora vamos ao ato da entrega, porque a cadeia só vale se o objeto passar de uma mão pra outra sem ninguém ver. Eu quero que o Tadeu explique a passagem rápida, o brush pass.
+     엘레나: 좋아, 건강한 의심이 우리를 살려 줘. 이제 전달 행위로 가자. 물건이 아무에게도 안 보이고 손에서 손으로 넘어가야 연결이 의미 있어. 타데우가 스치듯 전달, 브러시 패스를 설명해 줘.
 
-042. KAIO: A cadeia tem quatro elos: o Mbala entrega a um portador, o portador deixa com um segundo intermediário, esse intermediário passa para a doutora Inês, e só então o material chega até mim.
-     카이우: 사슬은 네 고리예요. 음발라가 운반자에게 주고, 운반자가 두 번째 중개인에게 맡기고, 그가 이네스 박사에게 넘기고, 그다음에야 자료가 제게 옵니다.
+042. TADEU: É assim, visse? Duas pessoas se cruzam num lugar cheio, como corredor de livraria, e o objeto muda de mão em dois segundos, no meio de um esbarrão normal. Ninguém para, ninguém olha, ninguém fala mais do que uma frase combinada.
+     타데우: 이렇게 하는 거야, 알지? 두 사람이 서점 통로 같은 붐비는 곳에서 스치고 평범한 부딪침 속에 2초 만에 물건이 손을 바꿔. 아무도 멈추지 않고, 쳐다보지 않고, 약속한 한 문장 이상 말하지 않아.
 
-043. HELENA: E por que quatro e não dois? Eu quero que você me convença, porque cada elo a mais é um elo que pode quebrar.
-     엘레나: 왜 둘이 아니고 넷이야? 설득해 봐. 고리가 하나 늘 때마다 끊어질 수 있는 곳도 하나 느니까.
+043. KAIO: E o objeto tem que ser pequeno e fácil de largar, né? Um livro fino, um envelope pardo, nada que balance ou faça barulho.
+     카이우: 그럼 물건은 작고 놓기 쉬워야겠지? 얇은 책이나 갈색 봉투처럼 흔들리거나 소리 나지 않는 거.
 
-044. KAIO: Porque se alguém for pego, ele só conhece quem vem antes e quem vem depois, e ninguém na ponta consegue entregar a cadeia inteira.
-     카이우: 누가 잡혀도 자기 앞사람과 뒷사람만 알고, 어느 한쪽 끝도 사슬 전체를 넘길 수 없으니까요.
+044. TADEU: Isso, e já embrulhado, porque se a gente precisar abrir o embrulho no momento, já perdeu. Segunda regra: o local. Corredor estreito, com prateleira alta que tape a visão de quem está longe, mas sem canto escuro, que escuro chama atenção.
+     타데우: 맞아, 그리고 이미 포장된 상태여야 해. 그 자리에서 포장을 풀어야 하면 이미 진 거야. 둘째 규칙은 장소야. 먼 곳에서 시야를 가리는 높은 책장이 있는 좁은 통로가 좋지만 어두운 구석은 안 돼. 어두우면 시선을 끌거든.
 
-045. TADEU: É a lógica do elevador: ninguém sabe quem entrou no andar de cima, só quem tá do lado, e quando a luz apaga, cada um sai pelo seu andar.
-     타데우: 엘리베이터 논리지. 윗층에서 누가 탔는지는 모르고 옆 사람만 알아. 불이 꺼지면 각자 자기 층으로 나가는 거야.
+045. HELENA: E o gatilho? Como cada um sabe que é a hora e que é a pessoa certa?
+     엘레나: 그럼 신호는? 서로 지금이 그때고 상대가 맞다는 걸 어떻게 알지?
 
-046. HELENA: Gostei da imagem, mas eu quero um sinal de reconhecimento simples entre os elos, nada de senha comprida que alguém esqueça no momento errado.
-     엘레나: 비유는 마음에 들어. 하지만 고리 사이엔 간단한 인식 신호가 필요해. 중요한 순간에 까먹을 긴 암호는 안 돼.
+046. KAIO: Uma frase de livraria: pedir uma edição esgotada de um autor que ninguém lê. Soa natural, e quem entrega só solta o embrulho se ouvir a frase certa.
+     카이우: 서점 문장이죠. 아무도 안 읽는 작가의 절판본을 찾는 거예요. 자연스럽게 들리고, 건네는 사람은 맞는 문장을 들어야만 포장을 놓아요.
 
-047. KAIO: Que tal uma frase de livraria, tipo pedir uma edição esgotada de um autor que ninguém lê, porque soa natural e ninguém estranha?
-     카이우: 서점에 어울리는 문장은 어때요? 아무도 안 읽는 작가의 절판본을 찾는 식이면 자연스럽고 아무도 이상하게 안 보니까요.
+047. HELENA: Pode ser, desde que o portador nunca repita a mesma frase duas vezes, nó, porque padrão é o que entrega a gente. E se a pessoa errada pedir, ninguém entrega nada, e todo mundo vai embora com a desculpa de que está tudo esgotado.
+     엘레나: 좋아, 운반자가 같은 문장을 두 번 쓰지만 않는다면. 패턴이 우리를 넘기니까. 그리고 엉뚱한 사람이 부탁하면 아무도 안 건네고 다들 전부 품절이라는 핑계로 떠나는 거야.
 
-048. HELENA: Pode ser, desde que o portador nunca repita a mesma frase duas vezes, nó, porque padrão é o que entrega a gente.
-     엘레나: 좋아. 단, 운반자가 같은 문장을 두 번 쓰면 안 돼. 아이고, 패턴이 우리를 들키게 하는 법이거든.
+048. TADEU: Terceira regra: a saída. Cada um segue em direção oposta, sem olhar pra trás e sem conferir se o outro pegou. Quem para pra conferir é o que a câmera guarda.
+     타데우: 셋째 규칙은 퇴장이야. 각자 반대 방향으로 가고 뒤돌아보지 않고 상대가 받았는지 확인하지도 않아. 확인하려고 멈추는 사람이 카메라에 남는 사람이야.
 
 049. TADEU: Deixa que eu preparo três variações e mando por canal separado, e a doutora Inês escolhe a que ela achar mais natural.
      타데우: 제가 세 가지 변형을 만들어 따로 보내 둘게요. 이네스 박사가 제일 자연스럽다고 생각하는 걸 고르면 돼요.
@@ -225,7 +226,7 @@
      카이우: 약속할게요. 제가 말할 수 있는 건 첫 줄부터 당신 거예요. 제 위장이 깨졌을 때 저를 버리지 않은 유일한 사람이니까요.
 
 
-### 장면 5 — 리스본, 시아두의 서점, 다음 날 오전 (이네스·디오구와 컷아웃 리허설)
+### 장면 5 — 리스본, 시아두의 서점, 다음 날 오전 (이네스·디오구와 스치듯 전달 리허설)
 065. INÊS: Diogo, este é o senhor Kaio, um amigo do escritório, e eu preciso de um favor que vai parecer estranho agora, mas fica claro daqui a pouco.
      이네스: 디오구, 이분은 카이우 씨, 사무실 친구예요. 지금은 이상하게 들릴 부탁이 하나 있는데 곧 이해될 거예요.
 
@@ -250,23 +251,23 @@
 072. DIOGO: Isso eu faço, só não me peçam para mentir bem, porque eu fico vermelho e a minha orelha começa a tremer.
      디오구: 그건 하겠어요. 다만 거짓말을 잘하라고는 하지 마세요. 얼굴이 빨개지고 귀가 떨리거든요.
 
-073. INÊS: Então a gente treina agora: eu sou um cliente curioso e tu respondes sem tremer nem corar, vai.
-     이네스: 그럼 지금 연습하자. 내가 궁금한 손님이고 너는 떨지도 얼굴 붉히지도 않고 대답하는 거야, 시작.
+073. INÊS: Então a gente ensaia agora a passagem: eu sou o portador de Luanda, o Kaio fica na ponta do corredor vigiando, e tu pegas o embrulho no esbarrão, sem tremer nem corar, vai.
+     이네스: 그럼 지금 전달을 리허설하자. 내가 루안다에서 온 운반자, 카이우는 통로 끝에서 망을 보고, 너는 부딪치는 순간 포장을 받아. 떨지도 얼굴 붉히지도 말고, 시작.
 
-074. INÊS: Boa tarde, o que é esse pacote que está guardado ali atrás do balcão, se não for indiscrição minha?
-     이네스: 안녕하세요, 카운터 뒤에 있는 그 꾸러미는 뭔가요, 실례가 안 된다면요?
+074. INÊS: Boa tarde, vocês teriam uma edição esgotada de um poeta que quase ninguém leu, se não for indiscrição minha?
+     이네스: 안녕하세요, 아무도 안 읽는 시인의 절판본이 혹시 있나요? 실례가 아니라면요.
 
-075. DIOGO: É material de uma cliente, doutora, e eu não posso falar sobre isso por causa do sigilo profissional dela.
-     디오구: 한 고객분의 자료입니다, 박사님. 그분의 직무상 비밀 때문에 말씀드릴 수 없어요.
+075. DIOGO: Esgotada, doutora, mas deve haver um exemplar na terceira prateleira. Com licença, deixe que eu passo por trás da senhora, e desculpe o esbarrão.
+     디오구: 절판이지만 세 번째 칸에 한 권 있을 거예요, 박사님. 실례지만 뒤로 지나가겠습니다. 부딪쳐서 죄송해요.
 
-076. KAIO: Muito bom, só tira o sorriso de culpado, porque quem não tem nada a esconder responde com cara de tédio, não de quem acabou de ganhar na loteria.
-     카이우: 아주 좋아요. 죄지은 사람 같은 미소만 빼세요. 숨길 게 없는 사람은 복권 당첨된 얼굴이 아니라 지루한 얼굴로 대답하니까요.
+076. KAIO: Muito bom no esbarrão, só tira o sorriso de culpado, porque quem não tem nada a esconder passa com cara de tédio, não de quem acabou de ganhar na loteria.
+     카이우: 부딪치는 건 아주 좋았어요. 죄지은 미소만 빼요. 숨길 게 없는 사람은 복권에 당첨된 얼굴이 아니라 지루한 얼굴로 지나가니까요.
 
 077. DIOGO: Cara de tédio é a minha especialidade, trabalho em livraria desde os dezoito anos e há dias em que só entra turista perguntando onde fica o banheiro.
      디오구: 지루한 얼굴은 제 특기예요. 열여덟부터 서점에서 일했는데 관광객이 화장실 어디냐고만 묻는 날도 있거든요.
 
-078. INÊS: Perfeito. E lembra: na quinta, se ele repetir a mesma frase que alguém já usou, tu não entregas, e só vais embora com a desculpa de que está tudo esgotado.
-     이네스: 완벽해. 그리고 기억해. 목요일에 그가 이미 누가 쓴 문장을 반복하면 넘기지 말고 전부 품절이라고 둘러대고 돌려보내.
+078. INÊS: Perfeito. E lembra: na quinta, se ele repetir a mesma frase que alguém já usou, tu não soltas o embrulho, e só vais embora com a desculpa de que está tudo esgotado.
+     이네스: 완벽해. 그리고 기억해, 목요일에 그가 누가 이미 쓴 문장을 또 말하면 포장을 놓지 말고 전부 품절이라는 핑계만 대고 가.
 
 079. DIOGO: Entendido, doutora, esgotado, esgotado e esgotado de novo, e se ele insistir eu chamo o gerente, que é aposentado e adora uma discussão.
      디오구: 알겠습니다, 박사님. 품절, 품절, 또 품절이요. 그래도 우기면 지배인을 부를게요. 은퇴하신 분인데 말싸움을 아주 좋아하시거든요.

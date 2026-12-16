@@ -216,8 +216,8 @@
 062. KAIO: O rapaz de camisa azul segura o celular na altura do peito, apontado para a praça. O senhor de chapéu está sentando no banco da frente, mas não olha para o dominó, olha para a rua da casa da minha mãe.
      카이우: 파란 셔츠 청년은 휴대폰을 가슴 높이로 들고 광장을 향하게 하고 있어요. 모자 쓴 아저씨는 앞 벤치에 앉았는데 도미노가 아니라 어머니 집 거리를 보고 있어요.
 
-063. TADEU: Isso não é coincidência, e eu odeio dizer, mas parece que a equipe de Luanda tem gente no Rio. Ou, o que é mais preocupante, o Professor tem uma rede local que o Renato Medeiros nunca viu. Eu vou anotar o horário de cada movimento deles.
-     타데우: 우연이 아니에요. 이런 말은 싫지만 루안다 팀이 리우에도 사람을 둔 것 같아요. 더 걱정스럽게는, 교수에게 레나투 메데이루스가 한 번도 못 본 현지 조직이 있을 수도 있어요. 그들의 움직임마다 시간을 적어 둘게요.
+063. TADEU: Isso não é coincidência, e eu odeio dizer, mas parece que a equipe de Luanda tem gente no Rio. Ou, o que é mais preocupante, o Professor tem uma rede local que o Renato Matos nunca viu. Eu vou anotar o horário de cada movimento deles.
+     타데우: 우연이 아니에요. 이런 말은 싫지만 루안다 팀이 리우에도 사람을 둔 것 같아요. 더 걱정스럽게는, 교수에게 레나투 마토스가 한 번도 못 본 현지 조직이 있을 수도 있어요. 그들의 움직임마다 시간을 적어 둘게요.
 
 064. KAIO: Eu preciso tirar eles daqui, Tadeu. Eu não vou deixar a minha mãe ser vista por esses caras. Seu Zeca, me desculpa, mas eu preciso pegar um táxi, e o senhor pode me dar uma força dizendo que eu fui visitar o primo?
      카이우: 저 사람들을 여기서 데리고 나가야 해요, 타데우. 어머니가 저들 눈에 띄게 둘 순 없어요. 제카 씨, 죄송하지만 택시를 타야 하는데, 사촌 만나러 갔다고 말씀해 주셔서 좀 도와주실 수 있을까요?
@@ -287,8 +287,8 @@
 085. HEITOR: Boa tarde, Rosana. Quem é o cavalheiro que está com você? Desculpa a pressa, mas eu tenho que subir ao palanque em quinze minutos, e o meu paletó está com uma mancha de café, vê se pode?
      헤이토르: 안녕, 호자나. 같이 있는 신사분은 누구시죠? 급해서 미안하지만 십오 분 뒤에 연단에 올라야 하는데 양복에 커피 얼룩이 있어요, 이게 말이 돼요?
 
-086. ROSANA: Esse é o Renato Medeiros, analista de dados que está nos ajudando a entender a audiência. Renato, este é o Heitor Azevedo, o nosso candidato e o homem mais atrapalhado do estado.
-     호자나: 이쪽은 우리가 시청자를 이해하는 걸 돕는 데이터 분석가 레나투 메데이루스예요. 레나투, 이분이 우리 후보 헤이토르 아제베두, 주에서 가장 덤벙대는 남자죠.
+086. ROSANA: Esse é o Renato Matos, analista de dados que está nos ajudando a entender a audiência. Renato, este é o Heitor Azevedo, o nosso candidato e o homem mais atrapalhado do estado.
+     호자나: 이쪽은 우리가 시청자를 이해하는 걸 돕는 데이터 분석가 레나투 마토스예요. 레나투, 이분이 우리 후보 헤이토르 아제베두, 주에서 가장 덤벙대는 남자죠.
 
 087. KAIO: É um prazer, candidato. Eu vou ser sincero: a sua campanha tem uma qualidade que os dados mostram, que é a capacidade de ouvir. Eu li as respostas que o senhor deu em duas entrevistas, e senti que o senhor realmente pensava antes de falar.
      카이우: 반갑습니다, 후보님. 솔직히 말씀드리면 캠페인에는 데이터로 드러나는 장점이 있는데 경청하는 능력이에요. 두 인터뷰 답변을 읽었는데 말씀하시기 전에 정말 생각하시는 게 느껴졌어요.

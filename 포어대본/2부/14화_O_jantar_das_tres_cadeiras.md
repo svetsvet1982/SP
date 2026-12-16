@@ -8,8 +8,7 @@
 
 ## 핵심 표현
 - **sinal de perigo** — 위험 신호
-- **estar na cola** — 바짝 뒤따르다, 붙어 다니다
-- **perder o rastro** — 흔적을 놓치다
+- **sinal de reconhecimento** — 서로를 알아보게 하는 신호
 - **ir direto ao ponto** — 곧장 요점으로 가다
 - **ficar com a pulga atrás da orelha** — 뭔가 수상해 의심이 들다
 - **ter jogo de cintura** — 상황에 유연하게 대처하는 요령이 있다

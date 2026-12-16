@@ -27,8 +27,8 @@
 ## 대본
 
 ### 장면 1 — 브라질리아, ABIN 사무실, 월요일 아침 (7화의 결과를 정리하고 루안다 출장을 확정한다)
-001. HELENA: Bom dia, pessoal. Para quem acordou agora, a nossa semana passada em São Paulo deixou três fatos: um pastor pressionado, um influenciador pago por uma empresa de fachada e um servidor em Luanda que visitou o perfil do Renato Medeiros.
-     엘레나: 모두 좋은 아침이에요. 이제 막 깬 사람을 위해 정리하면, 지난주 상파울루에서 얻은 사실은 셋이에요. 압박받는 목사, 위장 회사에게 돈을 받는 인플루언서, 그리고 레나투 메데이루스 프로필을 방문한 루안다의 서버.
+001. HELENA: Bom dia, pessoal. Para quem acordou agora, a nossa semana passada em São Paulo deixou três fatos: um pastor pressionado, um influenciador pago por uma empresa de fachada e um servidor em Luanda que visitou o perfil do Renato Matos.
+     엘레나: 모두 좋은 아침이에요. 이제 막 깬 사람을 위해 정리하면, 지난주 상파울루에서 얻은 사실은 셋이에요. 압박받는 목사, 위장 회사에게 돈을 받는 인플루언서, 그리고 레나투 마토스 프로필을 방문한 루안다의 서버.
 
 002. KAIO: E um quarto fato, doutora: o Renato não pode mais ser o Renato. Se alguém no Dudu ou na Rosana já desconfia dele, eu prefiro queimar a identidade a esperar que ela estoure nas minhas mãos.
      카이우: 그리고 네 번째 사실이 있습니다, 박사님. 레나투는 더는 레나투일 수 없어요. 두두나 호자나 쪽에서 의심한다면 그 신분이 제 손에서 터지길 기다리기보다 먼저 태워 버리겠습니다.

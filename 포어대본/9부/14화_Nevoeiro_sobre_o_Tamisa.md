@@ -154,8 +154,8 @@
 041. KAIO: Eu conheço a teoria do outro lado. Eu fui seguido muitas vezes e aprendi a perceber. Mas seguir alguém eu fiz pouco, e sempre com uma equipe grande atrás, nunca com duas pessoas e um café.
      카이우: 반대편 이론은 알아요. 많이 미행당해 봐서 알아채는 법은 배웠어요. 하지만 누굴 따라가 본 건 적고, 늘 뒤에 큰 팀이 있었지 두 사람과 커피 한 잔은 아니었어요.
 
-042. MAGGIE: Por isso a nossa equipe é maior do que parece. O Simon e a Priya estão na rua desde as sete, e eu tenho dois carros na região. A regra número um é: ninguém segue sozinho. Quem segue sozinho acaba virando o seguido.
-     매기: 그래서 우리 팀은 보이는 것보다 커요. 사이먼과 프리야가 7시부터 거리에 있고 이 일대에 차 두 대가 있어요. 첫 번째 규칙은 아무도 혼자 따라가지 않는다는 거예요. 혼자 따라가는 사람은 결국 따라가진 사람이 돼요.
+042. MAGGIE: Por isso a nossa equipe é maior do que parece. O Simon está na rua desde as sete, a Priya sai do escritório agora com a câmera, e eu tenho dois carros na região. A regra número um é: ninguém segue sozinho. Quem segue sozinho acaba virando o seguido.
+     매기: 그래서 우리 팀은 보이는 것보다 커요. 사이먼은 7시부터 거리에 있고 프리야는 지금 카메라를 들고 사무실에서 나오고, 이 일대에 차 두 대가 있어요. 첫 번째 규칙은 아무도 혼자 따라가지 않는다는 거예요. 혼자 따라가는 사람은 결국 따라가진 사람이 돼요.
 
 043. KAIO: Eu me lembro de que a técnica clássica é revezar. O primeiro fica uns dez metros atrás, o segundo do outro lado da rua, o terceiro uma quadra à frente, e a cada esquina eles trocam de posição.
      카이우: 고전적인 기법이 교대인 건 기억나요. 첫 번째가 10미터 뒤, 두 번째가 길 건너편, 세 번째가 한 블록 앞에 있고 모퉁이마다 위치를 바꾸죠.
