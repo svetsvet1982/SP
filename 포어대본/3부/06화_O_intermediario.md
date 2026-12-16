@@ -334,86 +334,98 @@
 100. BENEDITO: Pode deixar, doutor. Eu fico quieto como uma pedra. Mas eu digo uma coisa: se o senhor quer saber do navio, vá pra Manaus. Lá a coisa pesada é descarregada, e lá tem gente que fala mais.
      베네지투: 걱정 마세요, 선생님. 돌처럼 조용히 있을게요. 하지만 한 마디만요. 배에 대해 알고 싶으시면 마나우스로 가세요. 거기서 무거운 걸 내리고, 거기엔 말이 더 많은 사람들이 있어요.
 
+101. BENEDITO: Antes de eu ir, doutor, um conselho de quem trabalha no cais há trinta anos. Em Manaus, o povo da beira do rio fala devagar e escuta rápido. Se o senhor falar muito, eles percebem que o senhor é de fora.
+     베네지투: 가기 전에 선생님, 부두에서 30년 일한 사람의 조언이에요. 마나우스의 강가 사람들은 천천히 말하고 빨리 들어요. 말을 많이 하면 외지인이라는 걸 금방 알아채요.
+
+102. KAIO: Boa dica, seu Benedito. Eu falo demais mesmo, é defeito de carioca. Vou tentar ficar mais quieto e deixar o rio falar por mim.
+     카이우: 좋은 조언이에요, 베네지투 씨. 정말 제가 말이 많아요, 카리오카의 결점이죠. 더 조용히 있으면서 강이 저 대신 말하게 해 볼게요.
+
+103. BENEDITO: Assim é que se faz. E, doutor, o café estava ótimo. Que Deus proteja o senhor e a doutora, que parece uma pessoa muito séria. Se um dia o senhor voltar, o pastel de camarão é por minha conta.
+     베네지투: 그렇게 하는 거예요. 그리고 선생님, 커피 맛있었어요. 하느님이 선생님과 아주 진지해 보이는 박사님을 지켜 주시길. 언젠가 돌아오시면 새우 파스텔은 제가 살게요.
+
+104. KAIO: Fechado, seu Benedito. A gente se vê, se Deus quiser. Bom trabalho hoje à noite, e cuidado com a coluna.
+     카이우: 약속이에요, 베네지투 씨. 하느님이 허락하시면 또 봬요. 오늘 밤 일 잘하시고 허리 조심하세요.
+
 ### 장면 9 — 대체 숙소, 밤, 어머니와 전화 (잠깐의 일상)
-101. NEIDE: Meu filho, você comeu? Eu liguei três vezes, e o seu telefone estava desligado. Eu estava com o coração na mão, rezando pra Nossa Senhora do Perpétuo Socorro.
+105. NEIDE: Meu filho, você comeu? Eu liguei três vezes, e o seu telefone estava desligado. Eu estava com o coração na mão, rezando pra Nossa Senhora do Perpétuo Socorro.
      네이지: 얘야, 밥은 먹었니? 세 번 전화했는데 휴대폰이 꺼져 있었어. 가슴이 조마조마해서 영원한 도움의 성모님께 기도했어.
 
-102. KAIO: Desculpa, mãe. Eu estava numa reunião longa e o sinal aqui é ruim. Mas eu comi, sim, e comi bem. A dona da pensão faz um peixe frito que nem a senhora faz melhor.
+106. KAIO: Desculpa, mãe. Eu estava numa reunião longa e o sinal aqui é ruim. Mas eu comi, sim, e comi bem. A dona da pensão faz um peixe frito que nem a senhora faz melhor.
      카이우: 죄송해요, 엄마. 긴 회의 중이었고 여기는 신호가 안 좋아요. 그래도 먹었어요, 잘 먹었어요. 하숙집 주인이 만드는 생선튀김은 엄마도 이길 수 없을 정도예요.
 
-103. NEIDE: Não fala isso nem de brincadeira. Meu peixe é o melhor da Tijuca, ganhou até elogio do padre. Mas tá bom, eu aceito, porque o que importa é você comer. E o time? Você viu o resultado de ontem?
+107. NEIDE: Não fala isso nem de brincadeira. Meu peixe é o melhor da Tijuca, ganhou até elogio do padre. Mas tá bom, eu aceito, porque o que importa é você comer. E o time? Você viu o resultado de ontem?
      네이지: 농담으로도 그런 말 하지 마. 내 생선은 치주카에서 최고라서 신부님 칭찬까지 받았어. 하지만 좋아, 받아들일게, 중요한 건 네가 먹는 거니까. 그리고 팀은? 어제 결과 봤니?
 
-104. KAIO: Eu vi, mãe. O Azulão empatou em um a um, e o gol de empate saiu aos quarenta e nove do segundo tempo. Eu fiquei num bar, e gritei tanto que o dono do bar pensou que eu era parente do jogador.
+108. KAIO: Eu vi, mãe. O Azulão empatou em um a um, e o gol de empate saiu aos quarenta e nove do segundo tempo. Eu fiquei num bar, e gritei tanto que o dono do bar pensou que eu era parente do jogador.
      카이우: 봤어요, 엄마. 아줄랑이 1대1로 비겼고 동점골이 후반 49분에 나왔어요. 바에서 너무 소리를 질러서 주인이 제가 선수 친척인 줄 알았어요.
 
-105. NEIDE: Aleluia! A dona Zilda tinha razão, as orações juntas funcionaram. Eu acendi uma vela, ela rezou o salmo, e o goleiro agarrou a bola. Isso aí foi coisa de Deus, não tem outra explicação.
+109. NEIDE: Aleluia! A dona Zilda tinha razão, as orações juntas funcionaram. Eu acendi uma vela, ela rezou o salmo, e o goleiro agarrou a bola. Isso aí foi coisa de Deus, não tem outra explicação.
      네이지: 할렐루야! 질다 부인 말이 맞았어, 함께한 기도가 통했어. 난 초를 켜고 그분은 시편을 기도했고 골키퍼가 공을 잡았어. 하느님의 일이야, 다른 설명은 없어.
 
-106. KAIO: Eu não duvido, mãe. Agora eu preciso dormir, que amanhã eu pego uma estrada longa. Eu vou fazer uma viagem de trabalho pra mais longe, uns dias no Norte.
+110. KAIO: Eu não duvido, mãe. Agora eu preciso dormir, que amanhã eu pego uma estrada longa. Eu vou fazer uma viagem de trabalho pra mais longe, uns dias no Norte.
      카이우: 의심 안 해요, 엄마. 이제 자야 해요, 내일은 먼 길을 가요. 더 먼 곳으로 출장을 가요, 북쪽에서 며칠 있어요.
 
-107. NEIDE: Mais longe? Meu Deus do céu, você vai de avião, pelo menos? Eu não gosto de saber que você anda de barco, de ônibus velho, sei lá.
+111. NEIDE: Mais longe? Meu Deus do céu, você vai de avião, pelo menos? Eu não gosto de saber que você anda de barco, de ônibus velho, sei lá.
      네이지: 더 멀리? 세상에, 적어도 비행기로 가는 거지? 네가 배나 낡은 버스를 타고 다니는 건 싫어.
 
-108. KAIO: Vou de avião, mãe, fica tranquila. E vou levar um casaco, porque no Norte, à noite, ventos fortes. A senhora sabe, né, eu sou carioca e fico com frio só de ouvir a palavra chuva.
+112. KAIO: Vou de avião, mãe, fica tranquila. E vou levar um casaco, porque no Norte, à noite, ventos fortes. A senhora sabe, né, eu sou carioca e fico com frio só de ouvir a palavra chuva.
      카이우: 비행기로 가요, 엄마, 안심하세요. 그리고 겉옷도 챙길게요, 북쪽은 밤에 바람이 세거든요. 엄마도 아시죠, 저는 카리오카라서 비라는 말만 들어도 추워요.
 
-109. NEIDE: Isso é verdade. Você pegou isso do seu pai, que usava até casaco no verão. Vai com Deus, meu filho, e não esquece de comer. Um beijo grande, e manda um abraço pra Luíza.
+113. NEIDE: Isso é verdade. Você pegou isso do seu pai, que usava até casaco no verão. Vai com Deus, meu filho, e não esquece de comer. Um beijo grande, e manda um abraço pra Luíza.
      네이지: 맞아. 여름에도 외투를 입던 네 아버지를 닮았어. 하느님과 함께 가거라, 얘야, 먹는 것 잊지 말고. 큰 뽀뽀를 보낸다, 루이자에게 안부 전하고.
 
 ### 장면 10 — 대체 숙소, 늦은 밤 (엘레나가 다음 단계를 결정한다)
-110. HELENA: Boa noite, Kaio e Vera. Eu li o relatório do Tadeu, e a lista do Cássio. Eu quero começar dizendo que o intermediário funcionou, e que a Eliane merece um agradecimento oficial, mesmo que seja só uma carta.
+114. HELENA: Boa noite, Kaio e Vera. Eu li o relatório do Tadeu, e a lista do Cássio. Eu quero começar dizendo que o intermediário funcionou, e que a Eliane merece um agradecimento oficial, mesmo que seja só uma carta.
      엘레나: 안녕, 카이우와 베라. 타데우의 보고서와 카시우의 목록을 읽었어. 먼저 중간 전달자가 잘 작동했고 엘리아니는 공식 감사를 받을 자격이 있다고 말하고 싶어. 편지 한 장이어도 말이야.
 
-111. VERA: Eu estou de acordo, chefe. E eu queria dizer que o Cássio, mesmo com medo, deu mais do que a gente esperava. A lista bate com o que o Tadeu achou nas três empresas de fachada, e acrescenta uma quarta empresa que a gente não conhecia.
+115. VERA: Eu estou de acordo, chefe. E eu queria dizer que o Cássio, mesmo com medo, deu mais do que a gente esperava. A lista bate com o que o Tadeu achou nas três empresas de fachada, e acrescenta uma quarta empresa que a gente não conhecia.
      베라: 동의해요, 팀장님. 그리고 카시우가 겁을 먹고도 우리가 기대한 것보다 더 줬다고 말하고 싶어요. 목록은 타데우가 위장 회사 세 곳에서 찾은 것과 맞고 우리가 몰랐던 네 번째 회사를 추가해요.
 
-112. HELENA: Muito bem. Agora a decisão. Pelas informações do Benedito e do Cássio, o navio parte hoje à meia-noite pra Manaus, com caixas lacradas e homens a bordo. Eu entendo que a história principal vai se mover pra lá.
+116. HELENA: Muito bem. Agora a decisão. Pelas informações do Benedito e do Cássio, o navio parte hoje à meia-noite pra Manaus, com caixas lacradas e homens a bordo. Eu entendo que a história principal vai se mover pra lá.
      엘레나: 아주 좋아. 이제 결정이야. 베네지투와 카시우의 정보에 따르면 배는 오늘 자정 밀봉 상자들과 승선자들을 싣고 마나우스로 떠나. 이야기의 중심이 그리로 옮겨 갈 거라고 판단해.
 
-113. KAIO: Concordo, chefe. Se a gente ficar aqui, vai olhar só o começo do fio. A ponta do fio, a gente só acha em Manaus, quando o navio descarregar.
+117. KAIO: Concordo, chefe. Se a gente ficar aqui, vai olhar só o começo do fio. A ponta do fio, a gente só acha em Manaus, quando o navio descarregar.
      카이우: 동의합니다, 팀장님. 여기 남으면 실의 시작만 보게 돼요. 실의 끝은 배가 하역하는 마나우스에서만 찾을 수 있어요.
 
-114. HELENA: Então, aqui vai o plano. A Vera continua em São Luís por mais dois dias, pra manter o canal com o Cássio por meio da Eliane, e pra analisar as contas que ainda faltam. O Kaio pega o primeiro voo da manhã pra Manaus.
+118. HELENA: Então, aqui vai o plano. A Vera continua em São Luís por mais dois dias, pra manter o canal com o Cássio por meio da Eliane, e pra analisar as contas que ainda faltam. O Kaio pega o primeiro voo da manhã pra Manaus.
      엘레나: 그럼 계획은 이래. 베라는 엘리아니를 통해 카시우와의 통로를 유지하고 아직 남은 계정을 분석하러 이틀 더 상루이스에 있어. 카이우는 아침 첫 비행기로 마나우스로 가.
 
-115. VERA: Chefe, eu preferia ir também, mas eu entendo que não dá pra pôr todos os ovos na mesma cesta. Uma de nós fica aqui, e o outro vai, e a gente se fala por mensagens seguras.
+119. VERA: Chefe, eu preferia ir também, mas eu entendo que não dá pra pôr todos os ovos na mesma cesta. Uma de nós fica aqui, e o outro vai, e a gente se fala por mensagens seguras.
      베라: 팀장님, 저도 같이 가고 싶지만 모든 달걀을 한 바구니에 담을 순 없다는 걸 이해해요. 한 명은 여기 남고 한 명이 가고, 안전한 메시지로 연락하죠.
 
-116. HELENA: Isso mesmo, Vera. E o Kaio vai se encontrar com o Zé do Rio em Manaus, que já trabalhou com a gente antes, e que conhece o rio e o porto como a palma da mão. Eu falo com ele ainda hoje.
+120. HELENA: Isso mesmo, Vera. E o Kaio vai se encontrar com o Zé do Rio em Manaus, que já trabalhou com a gente antes, e que conhece o rio e o porto como a palma da mão. Eu falo com ele ainda hoje.
      엘레나: 맞아, 베라. 그리고 카이우는 마나우스에서 전에 함께 일한 적 있고 강과 항구를 손바닥처럼 아는 제 두 히우를 만나. 오늘 안에 내가 그와 이야기할게.
 
-117. KAIO: Fico feliz de reencontrar o Zé. Ele é o homem com quem eu aprendi a olhar um rio e ver o que está debaixo dele. Chefe, mais uma pergunta: e o Anselmo? Ele já sabe que a gente está nessa?
+121. KAIO: Fico feliz de reencontrar o Zé. Ele é o homem com quem eu aprendi a olhar um rio e ver o que está debaixo dele. Chefe, mais uma pergunta: e o Anselmo? Ele já sabe que a gente está nessa?
      카이우: 제를 다시 만나서 기뻐요. 강을 보고 그 밑에 있는 걸 보는 법을 배운 분이죠. 팀장님, 하나 더요. 안셀무는요? 우리가 이 일을 하는 걸 이미 알고 있나요?
 
-118. HELENA: Eu acho que sim. O recado dele no escritório foi claro, e o rapaz de boné amarelo já fez o trabalho. A pergunta não é se ele sabe, é o que ele vai fazer. Por isso eu quero vocês dois muito atentos.
+122. HELENA: Eu acho que sim. O recado dele no escritório foi claro, e o rapaz de boné amarelo já fez o trabalho. A pergunta não é se ele sabe, é o que ele vai fazer. Por isso eu quero vocês dois muito atentos.
      엘레나: 그렇다고 생각해. 사무실에서 그의 전갈은 분명했고 노란 모자 청년은 이미 제 일을 했어. 문제는 그가 아느냐가 아니라 무엇을 하느냐야. 그래서 두 사람 모두 매우 주의하길 바라.
 
-119. VERA: Chefe, antes de a gente acabar. Eu queria fazer uma promessa pro Cássio, e quero que a senhora saiba. Eu vou pedir uma proteção formal pra ele, junto à autoridade competente, assim que o caso estiver maduro. Ele merece isso.
+123. VERA: Chefe, antes de a gente acabar. Eu queria fazer uma promessa pro Cássio, e quero que a senhora saiba. Eu vou pedir uma proteção formal pra ele, junto à autoridade competente, assim que o caso estiver maduro. Ele merece isso.
      베라: 팀장님, 끝내기 전에요. 카시우에게 약속을 하나 하고 싶고 팀장님이 아셨으면 해요. 사건이 무르익는 대로 관할 당국에 그의 공식 보호를 요청할 거예요. 그는 그럴 자격이 있어요.
 
-120. HELENA: Eu apoio, Vera. Quem ajuda a gente precisa saber que não está sozinho. Mas ninguém faz promessa a ele agora, até o Tadeu verificar os canais legais. Ir com calma é a regra até o fim da semana.
+124. HELENA: Eu apoio, Vera. Quem ajuda a gente precisa saber que não está sozinho. Mas ninguém faz promessa a ele agora, até o Tadeu verificar os canais legais. Ir com calma é a regra até o fim da semana.
      엘레나: 지지해, 베라. 우리를 돕는 사람은 혼자가 아님을 알아야 해. 하지만 타데우가 법적 경로를 확인할 때까지 지금은 누구도 그에게 약속하지 마. 이번 주 끝까지 서두르지 않는 게 규칙이야.
 
-121. TADEU: Vou olhar isso amanhã cedo, chefe. E, Kaio, eu já reservei o seu voo. Sai às sete e dez da manhã, com conexão curta. Eu mandei a passagem pro seu e-mail seguro, junto com o endereço do hotel que o Zé escolheu.
+125. TADEU: Vou olhar isso amanhã cedo, chefe. E, Kaio, eu já reservei o seu voo. Sai às sete e dez da manhã, com conexão curta. Eu mandei a passagem pro seu e-mail seguro, junto com o endereço do hotel que o Zé escolheu.
      타데우: 내일 아침 일찍 확인할게요, 팀장님. 그리고 카이우, 항공편 예약했어. 오전 7시 10분에 출발하고 환승 시간이 짧아. 전자 항공권을 네 보안 메일로 보냈고, 제가 고른 호텔 주소도 함께야.
 
-122. KAIO: Valeu, Tadeu. Eu me viro. Chefe, doutora, a gente fecha por aqui. E, doutora, obrigado por ter me ensinado a ler uma nota que mente. Hoje foi um dia de aprendizado dobrado.
+126. KAIO: Valeu, Tadeu. Eu me viro. Chefe, doutora, a gente fecha por aqui. E, doutora, obrigado por ter me ensinado a ler uma nota que mente. Hoje foi um dia de aprendizado dobrado.
      카이우: 고마워, 타데우. 알아서 할게. 팀장님, 박사님, 이쯤에서 마칠게요. 그리고 박사님, 거짓말하는 송장 읽는 법을 가르쳐 주셔서 감사해요. 오늘은 배움이 두 배였어요.
 
-123. VERA: Eu que agradeço, Kaio. Você é um bom aluno, e um bom parceiro. Cuide-se em Manaus. Aquele rio é grande, e o que está embaixo é maior ainda.
+127. VERA: Eu que agradeço, Kaio. Você é um bom aluno, e um bom parceiro. Cuide-se em Manaus. Aquele rio é grande, e o que está embaixo é maior ainda.
      베라: 제가 고마워요, 카이우. 당신은 좋은 학생이고 좋은 파트너예요. 마나우스에서 몸조심해요. 그 강은 크고 그 밑에 있는 건 더 커요.
-124. KAIO: Chefe, eu preciso dizer uma coisa antes de dormir. Eu gostei muito de trabalhar com a Vera, e com a Eliane, e com a Dona Raimunda. Essa equipe improvisada é uma das melhores que eu já tive.
+128. KAIO: Chefe, eu preciso dizer uma coisa antes de dormir. Eu gostei muito de trabalhar com a Vera, e com a Eliane, e com a Dona Raimunda. Essa equipe improvisada é uma das melhores que eu já tive.
      카이우: 팀장님, 자기 전에 말씀드릴 게 있어요. 베라, 엘리아니, 라이문다 부인과 일하는 게 정말 좋았어요. 이 즉석 팀은 제가 가져 본 최고의 팀 중 하나예요.
 
-125. HELENA: Eu sei, Kaio. Eu vejo isso no seu relatório, que está mais humano a cada dia. Só não esqueça que quanto mais a gente gosta das pessoas, mais a gente tem que proteger elas. Isso é parte do trabalho.
+129. HELENA: Eu sei, Kaio. Eu vejo isso no seu relatório, que está mais humano a cada dia. Só não esqueça que quanto mais a gente gosta das pessoas, mais a gente tem que proteger elas. Isso é parte do trabalho.
      엘레나: 알아, 카이우. 네 보고서가 날마다 더 인간적으로 변하는 걸 봐. 다만 사람들을 좋아할수록 더 지켜야 한다는 걸 잊지 마. 그게 일의 일부야.
 
-126. KAIO: Vou lembrar, chefe. E vou dormir um pouco, que amanhã o voo é cedo. Boa noite a todos, e que o navio não tenha nenhuma surpresa pra gente antes de a gente chegar.
+130. KAIO: Vou lembrar, chefe. E vou dormir um pouco, que amanhã o voo é cedo. Boa noite a todos, e que o navio não tenha nenhuma surpresa pra gente antes de a gente chegar.
      카이우: 기억할게요, 팀장님. 그리고 내일 비행기가 이르니 조금 잘게요. 모두 안녕히 주무세요, 우리가 도착하기 전에 배가 놀라운 일을 만들지 않기를요.
 
-127. HELENA: Boa noite, Kaio. Se o navio tiver uma surpresa, que ela venha pra nós antes, e não depois. Descansem.
+131. HELENA: Boa noite, Kaio. Se o navio tiver uma surpresa, que ela venha pra nós antes, e não depois. Descansem.
      엘레나: 잘 자, 카이우. 배에 뜻밖의 일이 있다면 나중이 아니라 우리에게 먼저 오길. 쉬어.
 
 ## 이번 화 메모 (낭독하지 않음)

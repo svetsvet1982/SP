@@ -7,18 +7,15 @@
 > - 말투·방언 포인트: 카이우=리우("caraca", "pô", "tá ligado"), 엘레나=미나스("uai", "trem"), 타데우=페르남부쿠("oxente", "visse?"), 비라=젊은 마나우스 억양, 마를레니=단호한 법조 어투, 네이지=리우 아줌마 말투
 
 ## 핵심 표현
-- **fazer um desvio** — 우회하다, 돌아서 가다
 - **perder a cauda** — 미행을 따돌리다(직역: 꼬리를 잃다)
 - **estar na sua cola** — 바짝 뒤쫓다, 미행하다
 - **tirar a prova dos nove** — 재차 확인하다, 최종 검증하다
 - **pé ante pé** — 살금살금, 조심조심
 - **dar com a língua nos dentes** — 비밀을 입 밖에 내다
 - **bora** — 가자(구어체 'vamos embora')
-- **não custa nada** — 밑져야 본전이다, 해서 손해 볼 것 없다
 - **ficar de olho** — 주의해서 지켜보다
 - **cair a ficha** — (뒤늦게) 깨닫다, 감이 오다
 - **ter o pé atrás** — 의심을 품다, 경계하다
-- **encher o saco** — 귀찮게 하다(구어, 속어에 가까움)
 - **quebrar o galho** — 급한 일을 도와주다, 임시로 해결해 주다
 - **de cabeça erguida** — 당당하게, 고개를 들고
 - **na maciota** — 느긋하게, 천천히(구어)

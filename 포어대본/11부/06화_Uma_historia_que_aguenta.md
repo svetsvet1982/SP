@@ -7,22 +7,18 @@
 > - 말투·방언 포인트: 호자리우=포르투갈(PT-PT) 억양 약하게("pá", "miúdo" 정도, 대사는 PT-BR에 가깝게), 켈러=스위스 사람이 상파울루에서 배운 포르투갈어(정중하고 느림, 가끔 [em alemão] 한마디), 카이우=위장 중이라 평소보다 정제된 말투, 엘레나=미나스("uai")
 
 ## 핵심 표현
-- **vender o peixe** — 자기 이야기를 설득력 있게 팔다(직역: 생선을 팔다)
 - **manter a calma** — 침착함을 유지하다
 - **ir direto ao ponto** — 곧바로 본론으로 들어가다
-- **quebrar o gelo** — 어색함을 깨다(직역: 얼음을 깨다)
-- **nem que a vaca tussa** — 무슨 일이 있어도(구어 관용구, 직역: 소가 기침해도)
 - **cheio de dedos** — 쭈뼛쭈뼛하는, 조심스러워 어색한
 - **estar com a pulga atrás da orelha** — 의심스러워하다
 - **por baixo dos panos** — 몰래, 비공식적으로
-- **abrir o jogo** — 속내를 털어놓다
 - **pagar o pato** — 남의 잘못 때문에 대가를 치르다
 - **a passos de tartaruga** — 거북이걸음으로, 아주 느리게
-- **é pra já** — 지금 당장 할게요(구어)
 - **fazer ouvido de mercador** — 못 들은 척하다
 - **sem papas na língua** — 거침없이 말하는
 - **cada macaco no seu galho** — 각자 자기 일에만 신경 쓰다
 - **pôr o carro na frente dos bois** — 순서를 뒤바꿔 서두르다
+- **dar com a língua nos dentes** — 비밀을 입 밖에 내다, 입을 놀리다
 
 ## 대본
 

@@ -8,7 +8,6 @@
 
 ## 핵심 표현
 - **a olho nu** — 맨눈으로
-- **de ponta a ponta** — 처음부터 끝까지, 샅샅이
 - **bater com** — (~와) 일치하다, 맞아떨어지다
 - **dar gato por lebre** — 가짜를 진짜처럼 속여 팔다(직역: 토끼 대신 고양이를 주다)
 - **a coisa tá feia** — 상황이 안 좋다, 심각하다
