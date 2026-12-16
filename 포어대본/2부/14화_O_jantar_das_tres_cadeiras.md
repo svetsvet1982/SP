@@ -3,11 +3,11 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 상파울루 호텔·파울리스타 거리·지하철·식당 · 시점/날짜: 13화 다음 날 일요일 오전부터 월요일 새벽까지
 > - 등장인물: KAIO(카이우), HELENA(엘레나), TADEU(타데우), LUÍZA(루이자, 전화), ÍCARO(이카루, 전화), SIMONE PRADO(시모니 프라두, 연방경찰 연락관), RODRIGO SALGADO(로드리구), BIANCA ROCHA(비앙카)
-> - 난이도: A2+ · 첩보 기술: 감시탐지 경로(rota de detecção de vigilância) — 일부러 우회·정차·방향 전환을 섞어 같은 얼굴이나 차량이 반복되는지 확인하는 이동 절차 · 일상 대화 장면: 장면 3 (아내 루이자와 통화, 처남 이카루의 축구 농담·구어체 리듬), 장면 5 (식당에서 정치 농담)
+> - 난이도: A2+ · 첩보 기술: 접선 신호(sinais de contato) — 인식·안전·위험·철수 신호를 미리 정해 말 없이 만남의 가부를 알리는 방법 · 일상 대화 장면: 장면 3 (아내 루이자와 통화, 처남 이카루의 축구 농담·구어체 리듬), 장면 5 (식당에서 정치 농담)
 > - 말투·방언 포인트: 카이우는 caraca, pô, 타데우는 oxente, visse, 엘레나는 uai, trem. 로드리구는 장사꾼답게 meu amigo, 비앙카는 tipo, né. 시모니는 정확하고 사무적인 표준어.
 
 ## 핵심 표현
-- **rota de detecção de vigilância** — 감시탐지 경로(SDR)
+- **sinal de perigo** — 위험 신호
 - **estar na cola** — 바짝 뒤따르다, 붙어 다니다
 - **perder o rastro** — 흔적을 놓치다
 - **ir direto ao ponto** — 곧장 요점으로 가다
@@ -24,84 +24,83 @@
 
 ## 대본
 
-### 장면 1 — 상파울루 호텔 객실, 일요일 오전 (감시탐지 경로 준비)
+### 장면 1 — 상파울루 호텔 객실, 일요일 오전 (타데우가 저녁 식사와 시모니 접선을 위한 신호 체계를 정한다)
+001. TADEU: Bom dia, dorminhoco. Eu já estou de pé desde as seis, tomei dois cafés e desenhei numa folha todos os sinais que a gente vai usar hoje, no encontro com a delegada e no jantar do Rodrigo. Tem sete sinais, e cada um tem um motivo.
+     타데우: 좋은 아침, 잠꾸러기. 저는 여섯 시부터 일어나 커피를 두 잔 마시고 오늘 서장님과의 만남과 로드리구의 저녁 식사에서 쓸 신호를 전부 종이에 그렸어요. 신호는 일곱 개고 각각 이유가 있어요.
 
-001. TADEU: Bom dia, dorminhoco. Eu já estou de pé desde as seis, tomei dois cafés e desenhei no mapa a sua rota de detecção de vigilância até o restaurante. Tem sete paradas, e cada uma tem um motivo.
-     타데우: 좋은 아침, 잠꾸러기. 저는 6시부터 일어나서 커피 두 잔 마시고 식당까지 가는 감시탐지 경로를 지도에 그렸어요. 정차 지점이 일곱 개고 각각 이유가 있어요.
+002. KAIO: Bom dia. Antes de a gente começar, eu quero lembrar que um sinal bom é aquele que ninguém repara. Eu tenho que parecer um turista que não decidiu o que fazer da vida, e não um agente que está mandando um código.
+     카이우: 좋은 아침. 시작하기 전에 말해 두는데, 좋은 신호는 아무도 알아채지 못하는 신호예요. 저는 인생을 어떻게 살지 못 정한 관광객처럼 보여야지, 암호를 보내는 요원처럼 보이면 안 돼요.
 
-002. KAIO: Bom dia. Antes de a gente começar, eu quero lembrar que a regra é nunca fazer o percurso parecer percurso. Eu tenho que andar como turista que não decidiu o que fazer da vida.
-     카이우: 좋은 아침. 시작 전에 규칙을 상기하죠, 경로가 경로처럼 보이면 안 돼요. 인생에서 뭘 할지 못 정한 관광객처럼 걸어야 해요.
+003. TADEU: Isso. O primeiro é o sinal de reconhecimento, para a delegada saber que é você e você saber que é ela. Você leva um jornal debaixo do braço esquerdo, e ela vai estar no banco da frente da igreja com um guarda-chuva amarelo, mesmo sem chuva.
+     타데우: 맞아요. 첫째는 인식 신호예요, 서장님은 당신인 줄 알고 당신은 그분인 줄 알게요. 당신은 왼팔 아래에 신문을 끼고 서장님은 비가 안 와도 성당 앞 벤치에 노란 우산을 들고 앉아 있을 거예요.
 
-003. TADEU: Isso. A primeira parada é a banca de jornal na esquina do hotel, onde você compra um jornal que ninguém mais lê. A ideia é parar sem motivo e olhar para trás com naturalidade, enquanto paga.
-     타데우: 맞아요. 첫 정차는 호텔 모퉁이 신문 가판대에서 아무도 안 읽는 신문을 사는 거예요. 계산하면서 자연스럽게 뒤를 보며 이유 없이 멈추는 게 핵심이죠.
+004. KAIO: Um guarda-chuva amarelo sem chuva chama atenção, mas em frente de uma igreja num domingo, todo mundo acha que é promessa de alguém. Qual é o sinal para eu saber que é seguro conversar?
+     카이우: 비도 없는 노란 우산은 눈에 띄지만 일요일 성당 앞이면 누구나 누군가의 서원이라고 생각하겠죠. 대화해도 안전하다는 건 어떤 신호로 알아요?
 
-004. KAIO: Segunda parada, a livraria da Avenida Paulista, onde eu entro por uma porta e saio por outra. Terceira, o metrô, em que eu desço, subo e desço outra vez, tipo um sujeito que não sabe qual linha pegar.
-     카이우: 두 번째는 파울리스타 대로 서점, 한 문으로 들어가 다른 문으로 나오죠. 세 번째는 지하철, 내렸다 올라갔다 또 내려가서 어느 노선을 탈지 모르는 사람처럼 굴고요.
+005. TADEU: Se o guarda-chuva está fechado e apoiado no banco, é seguro. Se ela abrir o guarda-chuva, tem alguém por perto e vocês fingem que não se conhecem, passando direto. Se ela estiver sem guarda-chuva, o encontro está cancelado.
+     타데우: 우산이 접힌 채 벤치에 기대 있으면 안전해요. 서장님이 우산을 펴면 근처에 누가 있다는 뜻이라 서로 모르는 척 그냥 지나가요. 우산이 아예 없으면 만남은 취소예요.
 
-005. TADEU: Exato. Se a mesma cara aparecer em três lugares diferentes, a gente chama de coincidência uma vez, de acaso duas vezes e de vigilância na terceira. Essa é a minha regra de bolso.
-     타데우: 정확해요. 같은 얼굴이 세 곳에서 나타나면, 한 번은 우연, 두 번은 요행, 세 번째는 감시라고 불러요. 이게 제 주머니 규칙이에요.
+006. KAIO: Entendi, e o sinal de perigo para você? Se eu perceber alguém na minha cola, como eu aviso sem parar e sem pegar o celular?
+     카이우: 알겠어요. 제 위험 신호는요? 누가 따라붙은 걸 알아챘을 때 멈추거나 휴대전화를 꺼내지 않고 어떻게 알려요?
 
-006. KAIO: Gostei da regra. E se eu perceber alguém na cola, eu faço o quê? Corro? Eu não corro desde aquele jogo de veteranos na Tijuca em que eu escorreguei na grama molhada.
-     카이우: 그 규칙 좋네요. 누가 바짝 붙은 걸 알아채면 어떻게 하죠? 뛰어요? 치주카 베테랑 경기에서 젖은 잔디에 미끄러진 뒤로는 뛴 적이 없는데.
+007. TADEU: Você escreve na caixa de mensagens: "a produtora ligou e o gerente está com problema na entrega". Se for só a frase, tudo normal. Mas se a frase tiver a palavra urgente, eu entendo que tem vigilância confirmada, e a delegada cancela.
+     타데우: 메시지에 "제작사에서 전화가 왔는데 매니저가 배송에 문제가 있대요"라고 써요. 그 문장만이면 평상시고, "긴급"이라는 단어가 들어가면 감시 확인으로 알고 서장님이 취소해요.
 
-007. TADEU: Oxente, você não corre nunca, visse? Se perceber, você continua o trajeto igualzinho, sem mudar o passo, e na quinta parada você manda a mensagem combinada para mim. Eu cuido do resto.
-     타데우: 아이고, 절대 뛰지 말아요, 알죠? 알아채도 걸음 하나 안 바꾸고 똑같이 경로를 이어 가다가 다섯 번째 정차 때 약속한 메시지를 보내요. 나머지는 제가 처리해요.
+008. KAIO: Simples e de bom gosto. E no jantar, onde o Rodrigo vai escolher a mesa e eu não vou poder mexer no celular? Eu preciso de sinais que funcionem na frente dele.
+     카이우: 단순하고 세련됐네요. 그럼 로드리구가 자리를 고를 저녁 식사에서 전화를 못 만지면요? 그 사람 앞에서도 통하는 신호가 필요해요.
 
-008. KAIO: Qual é a mensagem? Preciso saber qual é a frase que significa: tenho gente atrás de mim, mas vou fingir que estou olhando vitrine.
-     카이우: 메시지가 뭐죠? 뒤에 사람이 붙었지만 쇼윈도 보는 척한다는 뜻의 문장을 알아야 해요.
+009. TADEU: Aí entram os sinais de mesa. Se você pedir água sem gás, está tudo bem. Se pedir água com gás, a Bianca disse algo que precisa da nossa atenção. E se você derrubar o guardanapo, é a palavra de saída: eu ligo com uma emergência falsa em dois minutos.
+     타데우: 그래서 식탁 신호가 있어요. 탄산 없는 물을 시키면 괜찮다는 뜻이고, 탄산수를 시키면 비앙카가 우리가 신경 써야 할 말을 했다는 뜻이에요. 냅킨을 떨어뜨리면 철수 신호이고 제가 이 분 안에 가짜 비상 전화를 걸어요.
 
-009. TADEU: Você escreve: a loja de Goiânia ligou e o gerente está com problema na entrega. Se for só a frase, tudo normal, mas se a frase tiver a palavra urgente, eu entendo que é vigilância confirmada.
-     타데우: 이렇게 써요. 고이아니아 매장에서 전화가 왔는데 점장이 배송에 문제가 있다고. 문장만이면 정상이고, 문장에 급하다는 단어가 있으면 감시 확인으로 알아들어요.
+010. KAIO: Água com gás para atenção, guardanapo no chão para saída. Eu vou me lembrar, porque garçom sempre derruba guardanapo no meu colo e eu nunca sei o que fazer com ele. E a Bianca, como ela me avisa?
+     카이우: 탄산수는 주의, 냅킨은 철수요. 기억할게요, 웨이터는 늘 제 무릎에 냅킨을 떨어뜨리고 전 어쩔 줄 몰랐거든요. 비앙카는 어떻게 저에게 알려요?
 
-010. KAIO: Simples e de bom gosto. Então eu vou sair, comprar o jornal, e a gente se fala no ponto seis. E fica tranquilo, eu não vou dar nenhuma bandeira, nem de camisa nem de tênis.
-     카이우: 간단하고 세련됐네요. 그럼 나가서 신문 사고, 여섯 번째 지점에서 얘기해요. 걱정 마요, 셔츠로든 운동화로든 정체를 안 들킬게요.
+011. TADEU: Ela já tem a palavra "bolo", que combinou com você. Se ela mandar "bolo", é problema. E eu quero que você me prometa uma coisa: se um sinal vier errado ou não vier, você não improvisa. Sinal duvidoso é sinal de perigo.
+     타데우: 이미 당신과 정한 "케이크"라는 단어가 있어요. "케이크"를 보내면 문제예요. 그리고 약속 하나 해요. 신호가 이상하거나 안 오면 즉흥으로 하지 마요. 의심스러운 신호는 위험 신호예요.
 
-### 장면 2 — 파울리스타 거리와 지하철, 일요일 정오 (감시탐지 경로 실행)
+012. KAIO: Prometo, e não só pela carreira: eu tenho mulher e mãe que me ligam todo dia. Vou sair, comprar o jornal e passear pela Paulista. A gente se fala no ponto da igreja.
+     카이우: 약속해요, 경력 때문만이 아니라 매일 전화하는 아내와 어머니가 있으니까요. 나가서 신문을 사고 파울리스타를 거닐게요. 성당 앞에서 이야기해요.
 
-011. KAIO: Primeira parada feita. Comprei o jornal, olhei duas vezes para trás e vi um senhor de boné vermelho dobrando a esquina. Provavelmente é só um senhor de boné vermelho, mas eu anotei.
-     카이우: 첫 정차 완료. 신문을 사고 뒤를 두 번 봤는데 빨간 모자 쓴 노인이 모퉁이를 돌더군요. 아마 그냥 빨간 모자 노인이겠지만 적어 뒀어요.
 
-012. TADEU: Boné vermelho, anotado. Eu estou olhando a câmera da avenida pelo sistema do prédio da frente. Continua andando, e vai devagar, porque domingo de manhã na Paulista é cheio de gente passeando de bicicleta.
-     타데우: 빨간 모자, 적었어요. 맞은편 건물 시스템으로 대로 카메라를 보고 있어요. 계속 걸어요, 천천히요, 일요일 오전 파울리스타는 자전거 타는 사람이 가득하니까.
+### 장면 2 — 파울리스타 거리와 성당 앞 골목, 일요일 정오 (신호를 쓰며 시모니와의 만남 장소로 걷는다)
+013. KAIO: Primeira etapa feita. Comprei o jornal e coloquei debaixo do braço esquerdo, como combinado. Olhei duas vezes para trás e vi um senhor de boné vermelho dobrando a esquina. Provavelmente é só um senhor de boné vermelho, mas eu anotei.
+     카이우: 첫 단계 끝났어요. 신문을 사서 약속대로 왼팔 아래에 끼었어요. 두 번 뒤를 봤고 빨간 모자의 어르신이 모퉁이를 도는 걸 봤어요. 아마 그냥 빨간 모자 어르신이겠지만 적어 뒀어요.
 
-013. KAIO: Entrei na livraria. Fiquei olhando um livro de culinária mineira, que por acaso tem uma receita de pão de queijo que a Helena provavelmente ia criticar, e eu saí pela porta lateral.
-     카이우: 서점에 들어왔어요. 미나스 요리책을 보는 중인데, 엘레나가 분명 비판할 빵 데 케이쥬 레시피가 있네요, 그리고 옆문으로 나왔어요.
+014. TADEU: Boné vermelho, anotado. Eu estou olhando a câmera da avenida pelo sistema do prédio da frente. Continua andando devagar, porque domingo de manhã na Paulista é cheio de gente passeando de bicicleta.
+     타데우: 빨간 모자 적었어요. 맞은편 건물 시스템으로 대로 카메라를 보고 있어요. 계속 천천히 걸어요, 일요일 오전 파울리스타는 자전거 산책객이 많거든요.
 
-014. TADEU: Boa, essa é a parte mais importante. Quem entra na loja atrás de você precisa de dois segundos a mais para se decidir, e é nesse tempo que a gente enxerga a pessoa. Eu vi um cara de camisa verde parado na calçada oposta.
-     타데우: 좋아요, 가장 중요한 부분이죠. 가게 안으로 따라 들어오는 사람은 결정하는 데 2초가 더 필요하고 그때 얼굴이 보여요. 맞은편 보도에 초록 셔츠 남자가 서 있는 게 보였어요.
+015. KAIO: Parei numa livraria para olhar um livro de culinária mineira, que tem uma receita de pão de queijo que a Helena provavelmente ia criticar. Eu estou sem pressa, e o jornal continua no braço certo.
+     카이우: 서점에 들러 미나스 요리책을 봤는데 엘레나가 분명 흉볼 치즈빵 레시피가 있어요. 서두르지 않고 신문도 제 팔에 그대로 있어요.
 
-015. KAIO: Camisa verde, relógio grande? Aquele mesmo do café de ontem? Caraca, então a Bianca estava certa em falar baixo, o Rodrigo já colocou alguém para ficar de olho em mim.
-     카이우: 초록 셔츠에 큰 시계요? 어제 카페에 있던 그 사람요? 맙소사, 그럼 비앙카 말이 맞았네요, 로드리구가 이미 날 지켜볼 사람을 붙였어요.
+016. TADEU: Boa. Agora eu preciso te contar uma coisa: um cara de camisa verde está parado na calçada oposta, sem fazer nada, com cara de quem espera alguém que não vem. Ele estava na esquina do hotel hoje cedo também.
+     타데우: 좋아요. 이제 할 말이 있어요. 초록 셔츠 남자가 맞은편 인도에 아무것도 안 하고 서 있어요, 오지 않는 누군가를 기다리는 얼굴로요. 오늘 아침 호텔 모퉁이에도 있었어요.
 
-016. TADEU: Pode ser o mesmo, pode ser outro. Eu não coloco a mão no fogo ainda. Vai para o metrô e desce na estação Consolação, que lá tem uma escada em que quem segue você fica obrigado a mostrar o rosto.
-     타데우: 같은 사람일 수도 다른 사람일 수도 있어요. 아직 보증은 못 해요. 지하철로 가서 콘솔라상 역에서 내려요, 거기엔 따라오는 사람이 얼굴을 드러낼 수밖에 없는 계단이 있어요.
+017. KAIO: Camisa verde, relógio grande? Aquele mesmo do café de ontem? Caraca, então a Bianca estava certa em falar baixo, o Rodrigo já colocou alguém para ficar de olho em mim. Eu mando o sinal de perigo agora?
+     카이우: 초록 셔츠에 큰 시계요? 어제 카페에 있던 그 사람요? 세상에, 비앙카가 작게 말한 게 맞았네요. 로드리구가 벌써 저를 지켜볼 사람을 붙였어요. 지금 위험 신호를 보낼까요?
 
-017. KAIO: Estou na escada. Subi, parei para amarrar o tênis, e a mulher de casaco azul que vinha atrás de mim também parou para olhar a bolsa. Ela olhou três vezes para o mesmo ponto vazio da parede.
-     카이우: 계단에 있어요. 올라가서 운동화 끈을 묶는 척 멈췄는데 뒤따르던 파란 외투 여자도 가방을 보는 척 멈췄어요. 같은 빈 벽 지점을 세 번 쳐다봤어요.
+018. TADEU: Ainda não, porque pode ser outro. Eu não coloco a mão no fogo. Primeiro você manda a mensagem normal, sem a palavra urgente, para a delegada ver que você está a caminho. Se a palavra urgente aparecer, o encontro cai.
+     타데우: 아직요, 다른 사람일 수 있으니까요. 확신은 못 해요. 먼저 "긴급" 없이 평범한 메시지를 보내 서장님이 당신이 오는 중인 걸 알게 해요. "긴급"을 쓰면 만남이 취소돼요.
 
-018. TADEU: Casaco azul, anotada. Agora são dois: o camisa verde e a casaco azul. Vamos fazer o seguinte: desce de novo, entra no vagão, e sai antes de a porta fechar. Isso separa quem está treinado de quem só está acompanhando.
-     타데우: 파란 외투, 적었어요. 이제 둘이네요, 초록 셔츠와 파란 외투. 이렇게 해요. 다시 내려가서 객차에 탔다가 문이 닫히기 전에 나와요. 훈련된 사람과 그냥 따라오는 사람이 갈려요.
+019. KAIO: Mandei: "a produtora ligou, o gerente está com problema na entrega". Estou entrando na rua da igreja, e a mulher de casaco azul que eu vi na estação também está aqui. Ela olhou três vezes para o mesmo ponto vazio da parede.
+     카이우: 보냈어요. "제작사에서 전화가 왔는데 매니저가 배송 문제가 있대요". 성당 골목으로 들어가는데 역에서 본 파란 코트 여자도 여기 있어요. 같은 빈 벽 한 곳을 세 번이나 쳐다봤어요.
 
-019. KAIO: Feito. Entrei, contei até três e saí. A mulher de casaco azul ficou no vagão e olhou para mim pelo vidro com cara de quem esqueceu o remédio em casa. Eu perdi ela de vista, e ela me perdeu.
-     카이우: 했어요. 타서 셋까지 세고 나왔어요. 파란 외투 여자는 객차에 남아 약을 집에 두고 온 얼굴로 유리창 너머로 절 쳐다봤어요. 저도 그녀를 놓쳤고 그녀도 절 놓쳤죠.
+020. TADEU: Casaco azul, anotada. Agora são dois: o camisa verde e a casaco azul. Ela parece amadora, e ele parece profissional. A delegada já respondeu com uma letra "O", que na nossa lista quer dizer: estou no banco, o guarda-chuva está fechado, pode vir.
+     타데우: 파란 코트 적었어요. 이제 둘이에요. 초록 셔츠와 파란 코트. 여자는 아마추어 같고 남자는 프로 같아요. 서장님이 글자 "O"로 답했어요, 우리 목록에선 벤치에 있고 우산이 접혀 있으니 와도 된다는 뜻이에요.
 
-020. TADEU: Então ela era amadora e o camisa verde é o profissional. Isso é bom, porque amadores a gente descarta, e o profissional a gente conhece. Eu vou mandar a foto dele para a base e ver se aparece em algum cadastro.
-     타데우: 그럼 그녀는 아마추어고 초록 셔츠가 프로네요. 잘됐어요, 아마추어는 제외하고 프로는 파악하면 되니까. 사진을 본부에 보내서 어떤 명부에 나오는지 볼게요.
+021. KAIO: Vi o guarda-chuva amarelo, fechado, encostado no banco. Mas a mulher de casaco azul sentou do outro lado da praça, com uma revista de cabeça para baixo. Se isso não é sinal de principiante, eu sou o Papa.
+     카이우: 노란 우산을 봤어요, 접혀서 벤치에 기대 있어요. 그런데 파란 코트 여자가 광장 반대편에 앉아 거꾸로 든 잡지를 보고 있어요. 이게 초보의 신호가 아니면 제가 교황이에요.
 
-021. TADEU: O camisa verde não entrou no metrô. Ele ficou na plataforma de cima, falando com alguém no celular e olhando para o relógio. Isso me diz que ele não está sozinho e que tem alguém esperando a próxima estação.
-     타데우: 초록 셔츠는 지하철에 안 탔어요. 위층 승강장에서 누군가와 통화하며 시계를 보고 있어요. 혼자가 아니고 다음 역에서 기다리는 사람이 있다는 뜻이죠.
+022. TADEU: Revista de cabeça para baixo é clássico de amador, visse? Não muda o plano. Você senta no banco ao lado da delegada, e o guarda-chuva continua fechado até a conversa terminar. Se ela abrir, você levanta e vai embora sem olhar.
+     타데우: 거꾸로 든 잡지는 아마추어의 고전이에요, 알죠? 계획은 안 바뀌어요. 서장님 옆 벤치에 앉고 대화가 끝날 때까지 우산은 접혀 있어요. 서장님이 우산을 펴면 일어나 뒤도 안 보고 가요.
 
-022. KAIO: Então vou descer uma estação antes da combinada e subir pela escada de serviço. Quem está esperando na estação certa vai ficar com a cara de quem esperou um trem que nunca chegou.
-     카이우: 그럼 정해진 역 한 정거장 전에 내려서 비상 계단으로 올라갈게요. 맞는 역에서 기다리는 사람은 오지 않는 기차를 기다린 얼굴이 되겠죠.
+023. KAIO: Entendido. Eu sento, e se a conversa for boa eu pergunto da Bianca e do programa de proteção. Se ela abrir o guarda-chuva, eu viro turista outra vez e vou tomar um pastel de feira.
+     카이우: 알겠어요. 앉고 대화가 좋으면 비앙카와 보호 프로그램을 물을게요. 서장님이 우산을 펴면 다시 관광객이 되어 길거리 파스텔이나 먹으러 갈게요.
 
-023. TADEU: Isso. A regra de ouro de uma rota é nunca fazer o que quem te segue espera que você faça. E agora a gente tem duas pessoas identificadas e uma ainda escondida, o que já é um bom resultado para uma manhã de domingo.
-     타데우: 맞아요. 경로의 황금률은 따라오는 사람이 예상하는 대로 절대 안 하는 거예요. 이제 둘이 확인됐고 하나는 아직 숨어 있는데 일요일 아침치곤 좋은 결과예요.
+024. TADEU: Muito bem. A regra de ouro de um sinal é que os dois lados entendam a mesma coisa, sem precisar falar. E agora você já está a vinte passos da igreja. Respira e vai.
+     타데우: 아주 좋아요. 신호의 황금률은 양쪽이 말없이도 같은 걸 이해하는 거예요. 이제 성당까지 스무 걸음이에요. 숨 쉬고 가요.
 
-024. KAIO: Última pergunta antes do almoço: se ele está na minha cola desde ontem, ele sabe onde eu dormi. Isso muda o jantar? Porque eu não quero que a Bianca pague por uma coisa que eu não controlo.
-     카이우: 점심 전 마지막 질문이에요. 어제부터 날 따라다녔다면 내가 어디서 잤는지 알겠죠. 그게 저녁에 영향을 주나요? 제가 통제 못 하는 일로 비앙카가 대가를 치르는 건 싫어요.
-
-025. TADEU: Não muda, porque o Rodrigo quer exatamente que você saiba que está sendo seguido. É teste de nervo. Se você aparecer com cara de preocupado, ele marca um ponto. Se aparecer relaxado, ele fica com a pulga atrás da orelha.
-     타데우: 안 바뀌어요, 로드리구가 바로 당신이 미행당한다는 걸 알길 원하니까요. 신경 테스트죠. 걱정스런 얼굴로 나타나면 그가 점수를 얻고, 느긋하게 나타나면 그가 찜찜해 해요.
+025. KAIO: Estou indo. Se o Rodrigo quer que eu perceba que estão me seguindo, que perceba também que eu continuo com cara de turista. Amanhã eu conto se o pastel estava bom.
+     카이우: 가요. 로드리구가 제가 뒤따르는 사람을 알아채길 원한다면 제가 여전히 관광객 얼굴이라는 것도 알아보게 하죠. 파스텔이 맛있었는지는 내일 얘기할게요.
 
 ### 장면 3 — 상파울루 파울리스타 근처 벤치, 일요일 오후 (루이자와의 전화)
 
@@ -193,8 +192,8 @@
 053. RODRIGO: Ha, e o senhor de camisa verde que anda atrás de você também faz parte do espetáculo? Eu estou brincando, meu amigo. Eu só queria ver a sua cara, e você nem piscou. Isso eu admiro.
      로드리구: 하, 그리고 뒤따라 다니는 초록 셔츠 신사도 공연의 일부인가요? 농담입니다, 친구. 당신 표정이 보고 싶었는데 눈도 깜짝 안 하네요. 감탄했어요.
 
-054. KAIO: Eu acho que o senhor confundiu a pessoa. Em Goiânia a gente não tem muita vigilância, mas tem muito vizinho curioso. Se alguém andou atrás de mim, foi para vender cartão de crédito.
-     카이우: 사람을 착각하신 것 같아요. 고이아니아엔 감시가 많진 않아도 호기심 많은 이웃은 많죠. 누가 뒤따랐다면 신용카드를 팔려는 거였을 거예요.
+054. KAIO: Eu acho que o senhor confundiu a pessoa. Em Brasília a gente não tem muita vigilância, mas tem muito vizinho curioso. Se alguém andou atrás de mim, foi para vender cartão de crédito.
+     카이우: 사람을 착각하신 것 같아요. 브라질리아엔 감시가 많진 않아도 호기심 많은 이웃은 많죠. 누가 뒤따랐다면 신용카드를 팔려는 거였을 거예요.
 
 055. BIANCA: Eu avisei, Rodrigo, que ele era esperto. Pede o vinho, por favor, e deixa de interrogar o cliente. A gente veio jantar, e não fazer teste de polígrafo.
      비앙카: 내가 말했잖아, 로드리구, 이 사람 영리하다고. 와인 주문해, 그리고 고객 심문은 그만해. 우린 저녁 먹으러 왔지, 거짓말탐지기 하러 온 게 아니야.
@@ -205,8 +204,8 @@
 057. KAIO: Parceria? Eu confesso que fiquei curioso. Normalmente eu sou o cliente, e o cliente só tem o direito de pagar e reclamar. Qual seria o meu papel?
      카이우: 파트너십이요? 호기심이 생기네요. 보통 저는 고객이고 고객은 돈 내고 불평할 권리밖에 없는데, 제 역할은 뭔가요?
 
-058. RODRIGO: Você tem três lojas, e lojas de material de construção compram muito. Eu tenho um amigo no Pará que precisa de gente séria para comprar material de obra para um projeto grande, e a gente poderia dividir as comissões.
-     로드리구: 가게가 세 개 있고 건축자재점은 많이 사죠. 파라에 큰 프로젝트용 공사 자재를 살 진지한 사람이 필요한 친구가 있고, 우리가 수수료를 나눌 수 있어요.
+058. RODRIGO: Você tem uma produtora, e produtora compra muito: locação, equipamento, transporte. Eu tenho um amigo no Pará que precisa de gente séria para filmar e organizar a logística de um projeto grande, e a gente poderia dividir as comissões.
+     로드리구: 제작사가 있으시고 제작사는 많이 사죠. 장소 대여, 장비, 운송이요. 파라에 큰 프로젝트의 촬영과 물류를 맡길 진지한 사람이 필요한 친구가 있고, 우리가 수수료를 나눌 수 있어요.
 
 059. KAIO: Um amigo no Pará, que bonito. Quem é esse amigo? Eu não costumo fazer negócio com quem eu não vejo a cara, e a minha mãe sempre disse que dinheiro de desconhecido tem cheiro de problema.
      카이우: 파라에 친구라니, 멋지네요. 그 친구가 누굽니까? 얼굴을 못 본 사람과 거래하진 않고, 어머니는 늘 모르는 사람 돈엔 문제 냄새가 난다고 하셨어요.
@@ -308,43 +307,42 @@
 090. RODRIGO: Como queira, mas leve o meu cartão, e se mudar de ideia, me liga. Eu sempre digo que quem anda sozinho em São Paulo precisa ter jogo de cintura, e você parece ter bastante.
      로드리구: 원하는 대로요, 하지만 제 명함은 가져가요, 마음이 바뀌면 전화하고요. 상파울루에서 혼자 걷는 사람은 요령이 있어야 한다고 늘 말하는데, 당신은 충분히 있어 보이네요.
 
-### 장면 8 — 상파울루 거리와 지하철, 일요일 밤 (귀로의 감시탐지)
-
+### 장면 8 — 상파울루 거리와 호텔 앞, 일요일 밤 (귀로의 신호와 호텔 방 안전 확인)
 091. KAIO: Saí do restaurante. Contei dois carros parados na esquina, um preto com placa de Campinas e um cinza com o motorista dentro. O cinza ligou o farol quando eu comecei a andar.
-     카이우: 식당에서 나왔어요. 모퉁이에 정차한 차 둘을 셌어요, 캄피나스 번호판의 검은 차와 운전자가 탄 회색 차. 내가 걷기 시작하자 회색 차가 전조등을 켰어요.
+     카이우: 식당에서 나왔어요. 모퉁이에 차 두 대가 서 있는데 하나는 캄피나스 번호판의 검은 차고 하나는 운전사가 탄 회색 차예요. 제가 걷기 시작하자 회색 차가 헤드라이트를 켰어요.
 
-092. TADEU: Eu estou vendo daqui. O cinza é o Neto, o motorista, e o preto eu ainda não identifiquei. Anda mais um quarteirão e entra na farmácia vinte e quatro horas, que tem duas saídas e uma câmera na porta.
-     타데우: 여기서 보여요. 회색은 운전사 네투고 검은 차는 아직 파악 못 했어요. 한 블록 더 가서 24시간 약국에 들어가요, 출구 둘에 문에 카메라가 있어요.
+092. TADEU: Eu estou vendo daqui. O cinza é o Neto, o motorista, e o preto eu ainda não identifiquei. Pega um táxi comum na esquina, e no caminho a gente usa o sinal da volta: você só me manda uma foto de comida.
+     타데우: 여기서 보여요. 회색 차는 운전사 네투고 검은 차는 아직 확인 못 했어요. 모퉁이에서 일반 택시를 타고, 가는 길에 귀로 신호를 써요. 음식 사진만 보내요.
 
-093. KAIO: Entrei na farmácia. Estou fingindo que procuro remédio para dor de cabeça, e a funcionária me olhou torto, porque eu estou há dois minutos na frente da prateleira de xarope.
-     카이우: 약국에 들어왔어요. 두통약 찾는 척하는데 직원이 이상하게 봐요, 2분째 시럽 선반 앞에 서 있으니까.
+093. KAIO: Já estou no táxi. Mando agora a foto do pastel de nata que sobrou na bolsa. Se for só a foto, eu estou limpo e vou para o hotel. Se a foto vier com um emoji de pimenta, eu estou com problema.
+     카이우: 택시 탔어요. 가방에 남은 에그타르트 사진을 지금 보낼게요. 사진만 가면 안전하다는 뜻이고 호텔로 가요. 고추 이모티콘이 붙으면 문제가 있다는 뜻이고요.
 
-094. TADEU: Compra um xarope de verdade, visse? Dá uma desculpa para ficar mais um minuto e paga com dinheiro. Eu estou vendo o cinza estacionando e o Neto descendo com o celular no ouvido.
-     타데우: 진짜 시럽을 사요, 알죠? 1분 더 있을 구실을 만들고 현금으로 내요. 회색 차가 주차하고 네투가 휴대폰을 귀에 대고 내리는 게 보여요.
+094. TADEU: Recebi a foto sem pimenta. Eu vou te mandar de volta uma resposta com o código do hotel: se eu escrever "o quarto está arrumado", o corredor está limpo. Se eu escrever "o quarto está bagunçado", você não sobe, vai ao saguão e pede troca.
+     타데우: 고추 없는 사진 받았어요. 호텔 신호도 답으로 보낼게요. "방이 정돈돼 있어요"라고 쓰면 복도가 깨끗한 거고 "방이 어질러져 있어요"라고 쓰면 올라가지 말고 로비에서 방 교체를 요청해요.
 
-095. KAIO: Paguei. Vou sair pela porta dos fundos, que dá para uma rua estreita com uma padaria fechada. Se o Neto me seguir pela frente, ele perde o rastro, e se vier pelos fundos, a gente descobre o plano B do Rodrigo.
-     카이우: 계산했어요. 뒷문으로 나갈 건데 문 닫은 빵집이 있는 좁은 길이 나와요. 네투가 앞으로 따라오면 흔적을 놓치고, 뒤로 오면 로드리구의 플랜 B를 알게 되죠.
+095. KAIO: Chegando no hotel. O Neto parou do outro lado da rua com o carro cinza e ficou olhando a porta de entrada. Eu estou olhando a vitrine da farmácia vinte e quatro horas, esperando o código.
+     카이우: 호텔에 도착해요. 네투가 길 건너에 회색 차를 세우고 입구를 지켜봐요. 저는 24시간 약국 진열창을 보며 코드를 기다리고 있어요.
 
-096. TADEU: Boa, ele ficou na calçada olhando a porta da frente, e o preto de Campinas está dando a volta, pelo jeito vai tentar te interceptar na rua estreita. Você tem uns quarenta segundos. Segue em frente e dobra à direita.
-     타데우: 좋아요, 그는 앞문을 쳐다보며 보도에 서 있고 캄피나스 검은 차는 돌아가는데, 좁은 길에서 가로막으려는 모양이에요. 40초 정도 있어요. 직진하다 오른쪽으로 꺾어요.
+096. TADEU: "O quarto está arrumado." O corredor está limpo, e a câmera mostra o camisa verde indo embora de táxi. O preto de Campinas dobrou a esquina e não voltou. Sobe, mas pelo elevador de serviço, que fica perto do café.
+     타데우: "방이 정돈돼 있어요." 복도는 깨끗하고 카메라에 초록 셔츠가 택시로 떠나는 게 보여요. 캄피나스 검은 차는 모퉁이를 돌고 안 돌아왔어요. 올라가요, 단 카페 옆 화물 엘리베이터로요.
 
-097. KAIO: Dobrei. Tem um ponto de ônibus com um grupo de estudantes voltando de uma festa, e eu vou me misturar entre eles. Quem me vir vai achar que eu sou um professor chato e cansado.
-     카이우: 꺾었어요. 파티 갔다 돌아오는 학생들이 있는 버스 정류장이 있고 그들 사이에 섞일게요. 보는 사람은 피곤하고 따분한 선생으로 생각할 거예요.
+097. KAIO: Subi. Antes de entrar, eu verifiquei o fio de cabelo que deixei na porta: continua no lugar. Isso quer dizer que ninguém abriu o quarto, e eu respiro um pouquinho melhor.
+     카이우: 올라왔어요. 들어가기 전에 문에 붙여 둔 머리카락을 확인했는데 그대로예요. 아무도 방을 열지 않았다는 뜻이라 숨이 조금 나아졌어요.
 
-098. TADEU: Perfeito, esse é o melhor disfarce que existe. O preto passou devagar e não parou. Ele não te viu, ou viu e decidiu que não valia o risco. Entra no ônibus que vem aí, a linha cento e setenta e seis.
-     타데우: 완벽해요, 최고의 위장이죠. 검은 차는 천천히 지나쳤고 서지 않았어요. 못 봤거나 봤는데 위험을 감수할 가치가 없다고 판단했나 봐요. 오는 176번 버스를 타요.
+098. KAIO: Falando em sinais, eu só queria registrar que o Neto tem a pior técnica de seguir alguém que eu já vi. Ele pisou duas vezes numa poça só para mostrar que estava com pressa, e usava um perfume que dava para sentir a dez metros.
+     카이우: 신호 얘기가 나왔으니 하나 기록해 두고 싶어요. 네투는 제가 본 가장 서툰 미행자예요. 급하다는 걸 보이려고 물웅덩이를 두 번 밟았고 십 미터 밖에서도 향수 냄새가 났어요.
 
-099. KAIO: Subi. Estou no fundo, perto da janela. O Neto não apareceu, e o preto sumiu na esquina. Acho que a gente conseguiu, Tadeu. Eu estou suando igual a quando o Azulão foi para o pênalti.
-     카이우: 탔어요. 뒤쪽 창가예요. 네투는 안 나타났고 검은 차는 모퉁이에서 사라졌어요. 해낸 것 같아요, 타데우. 아줄이 승부차기에 갔을 때처럼 땀이 나요.
+099. TADEU: Perfume forte é erro de principiante, visse? Quem segue de verdade lava o cabelo sem cheiro e tira o relógio. E é por isso que o camisa verde é o que importa, porque ele é limpo demais para ser coincidência.
+     타데우: 진한 향수는 초보의 실수예요, 알죠? 진짜 미행자는 냄새 없이 머리를 감고 시계를 풀어요. 그래서 초록 셔츠가 중요한 거예요, 우연이라기엔 너무 깔끔하니까요.
 
-100. KAIO: Falando em pênalti, eu só queria registrar que o Neto tem a pior técnica de seguir alguém que eu já vi. Ele pisou duas vezes numa poça só para mostrar que estava com pressa, e usava um perfume que dava para sentir a dez metros.
-     카이우: 승부차기 얘기가 나와서 기록해 두는데, 네투는 내가 본 최악의 미행 기술을 가졌어요. 서두른다는 걸 보이려고 같은 웅덩이를 두 번 밟았고 10미터 밖에서도 향수 냄새가 났어요.
+100. TADEU: Hahaha, o Neto perdeu o pênalti e ganhou o respeito. Mas falando sério, hoje todos os sinais funcionaram. Dorme, que amanhã a Helena quer um relatório de cada um.
+     타데우: 하하하, 네투는 페널티는 놓치고 존경은 얻었네요. 진지하게, 오늘 신호는 전부 통했어요. 자요, 내일 엘레나가 신호마다 보고서를 원해요.
 
-101. TADEU: Perfume forte é erro de principiante, visse? Quem segue de verdade lava o cabelo sem cheiro e tira o relógio. E é por isso que o camisa verde é o que importa, porque ele é limpo demais para ser coincidência.
-     타데우: 강한 향수는 초보의 실수예요, 알죠? 진짜로 따라붙는 사람은 무향 샴푸를 쓰고 시계를 빼요. 그래서 초록 셔츠가 중요해요, 우연이라기엔 너무 깨끗하니까.
+101. KAIO: Anotado. Eu escrevo o relatório antes de dormir, assim que a minha cabeça parar de rodar. E se o Azulão ganhou hoje, eu aceito até um café com o camisa verde.
+     카이우: 알겠어요. 머리가 도는 게 멈추면 자기 전에 보고서를 쓸게요. 그리고 오늘 아줄랑이 이겼다면 초록 셔츠랑 커피도 마실 수 있어요.
 
-102. TADEU: Hahaha, e o resultado foi igual: perdeu o pênalti e ganhou o respeito. Mas falando sério, hoje você fez uma rota limpa. Desce três pontos adiante, pega um táxi comum, e vai para o hotel por outro caminho.
-     타데우: 하하하, 결과도 같네요. 승부차기는 졌지만 존경은 얻었어요. 진지하게, 오늘 깨끗한 경로를 했어요. 세 정거장 뒤에 내려 일반 택시로 다른 길로 호텔에 가요.
+102. TADEU: Hahaha, bora dormir, mermão. Amanhã o dia começa cedo, e eu quero você descansado para o que a Bianca vai trazer.
+     타데우: 하하하, 자요, 친구. 내일은 일찍 시작하고 비앙카가 가져올 것을 위해 쉬어 두길 바라요.
 
 ### 장면 9 — 상파울루 호텔 객실, 일요일 밤 (엘레나와 보고)
 

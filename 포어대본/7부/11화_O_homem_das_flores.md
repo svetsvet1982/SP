@@ -3,7 +3,7 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 콜롬비아 보고타(샤피네로 카페, 파로케마오 꽃 시장, 식당, 호텔), 브라질리아·산타크루스·리스본(통화로만)  · 시점/날짜: 7부 3막 진입, 10화 직후 월요일부터 밤까지
 > - 등장인물: KAIO MENDONÇA, CAMILA RESTREPO(콜롬비아 연락책, 38세), DON AURELIO(꽃 시장 상인, 컷아웃 후보, 63세), HELENA DUARTE(통화), TADEU BARROS(통화), LUÍZA·ÍCARO LEMOS(가족 통화), WILMER CHOQUE(메시지로만), INSPETORA TERESA SALGUEIRO(통화, 포르투갈 사법경찰, 44세), MESEIRA(식당 종업원, 단역)
-> - 난이도: B2 · 첩보 기술: 컷아웃(cutout) — 정보원과 작전 요원이 서로 직접 만나지 않도록 중간에 두는 연락 중개인과, 정해진 암호 주문서로 메시지를 오가게 하는 통신 보안 · 일상 대화 장면: 장면 5(콜롬비아식 점심, 종교·유머), 장면 6(루이자·이카루와 가족 통화, 축구·유머)
+> - 난이도: B2 · 첩보 기술: 컷아웃(cutout) — 정보원과 작전 요원이 서로 직접 만나지 않도록 중간에 두는 연락 중개인과, 정해진 암호 주문서로 메시지를 오가게 하는 간접 연락 구조 · 일상 대화 장면: 장면 5(콜롬비아식 점심, 종교·유머), 장면 6(루이자·이카루와 가족 통화, 축구·유머)
 > - 말투·방언 포인트: 콜롬비아 보고타 화자 CAMILA와 DON AURELIO는 대사를 PT-BR로 쓰되 격식 있는 "usted"(심지어 가족에게도), "su merced", "parce", "chévere", "qué chimba" 같은 어휘를 섞는다. 스페인어 대사는 [em espanhol]로 표기. 학습 포인트: 보고타의 usted 문화 vs 산타크루스의 vos, 마드리드의 guay, 콜롬비아의 chévere/chimba를 인물이 설명한다. 포르투갈 인물 TERESA는 약한 PT-PT 색(tu, "pois", "miúdo")만.
 
 ## 핵심 표현
@@ -158,7 +158,7 @@
 043. CAMILA: Don Aurelio, le prometo que ninguna flor suya va a cargar más peso del necesario. Si alguna vez huele a peligro, usted corta el canal y me lo dice por la puerta de atrás, sin esperar permiso de nadie.
      카밀라: [스페인어] 아우렐리오 씨, 당신 꽃이 필요 이상의 무게를 지지 않게 하겠다고 약속해요. 위험한 냄새가 나면 채널을 끊고 아무 허락도 기다리지 말고 뒷문으로 제게 알리세요.
 
-### 장면 4 — 시장 뒤편 사무실, 오후 (타데우와 통신 보안 설계, 꽃 암호표)
+### 장면 4 — 시장 뒤편 사무실, 오후 (타데우와 꽃 암호표 설계)
 044. TADEU: Oxente, finalmente o homem das flores entrou na minha vida! Estou aqui em Brasília com uma planilha de buquê aberta, e juro por Deus que é o trabalho mais bonito que eu já fiz num computador.
      타데우: 어이쿠, 드디어 꽃 남자가 내 인생에 들어왔네! 브라질리아에서 꽃다발 엑셀을 열어 놨는데 컴퓨터로 한 일 중 가장 아름다운 작업이야, 맹세해.
 

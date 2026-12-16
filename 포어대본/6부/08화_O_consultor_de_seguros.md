@@ -444,8 +444,8 @@
 137. KAIO: Entendido. Chefa, só mais uma coisa. O Karim, no final, disse uma frase em árabe que a intérprete não traduziu. Eu guardei o som, "ala hasab al-itifaq". Peço ao Tadeu pra checar com algum especialista?
      카이우: 알겠습니다. 팀장님, 하나만 더요. 카림이 마지막에 아랍어로 한 문장을 했는데 통역이 옮기지 않았어요. 소리를 기억해 뒀어요, "알라 하사브 알이티파크". 타데우가 전문가에게 확인하게 할까요?
 
-138. HELENA: Faça isso, mas com muito cuidado, e sem usar o nome do Karim no pedido. Mande só a frase, pelo canal seguro. Boa noite, e parabéns, vocês dois, pela primeira cobertura de verdade.
-     엘레나: 그렇게 하되 아주 조심하고, 요청에 카림 이름은 쓰지 말아요. 문장만 안전 채널로 보내요. 잘 자요, 그리고 두 사람 모두 첫 실전 위장에 축하해요.
+138. HELENA: Faça isso, mas com muito cuidado, e sem usar o nome do Karim no pedido. Mande só a frase, pelo canal seguro. Boa noite, e parabéns, vocês dois, pela cobertura de hoje.
+     엘레나: 그렇게 하되 아주 조심하고, 요청에 카림 이름은 쓰지 말아요. 문장만 안전 채널로 보내요. 잘 자요, 그리고 두 사람 모두 오늘의 위장에 축하해요.
 
 139. JÚLIA: Obrigada, dona Helena. Eu aprendi mais em uma tarde do que em um mês de aula. Só peço desculpas por ter suado tanto, aposto que dava pra ver a mancha na blusa.
      줄리아: 감사합니다, 엘레나 팀장님. 한 달 수업보다 오후 하나에 더 많이 배웠어요. 땀을 너무 흘려서 죄송해요, 블라우스 얼룩이 보였을 것 같아요.

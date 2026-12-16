@@ -44,14 +44,14 @@
 006. HELENA: É uma hipótese, e hipótese não é prova. Por isso eu quero você lá dentro, mas sem pisar em ovos demais: o Dudu é esperto e a Rosana Meireles, que cuida da estratégia da campanha, é ainda mais.
      엘레나: 가설일 뿐이고, 가설은 증거가 아니에요. 그래서 당신을 안으로 들여보내고 싶지만, 너무 조심스럽게 굴지는 말아요. 두두는 영리하고 캠페인 전략을 맡은 호자나 메이렐리스는 더 영리하니까.
 
-007. KAIO: E qual vai ser a minha cobertura? Eu não tenho cara de influenciador, e a minha mãe já reclama quando eu mexo no celular durante o almoço.
-     카이우: 제 위장 신분은 뭐죠? 저는 인플루언서 얼굴도 아니고, 점심 때 휴대폰을 만지기만 해도 어머니가 한소리 하시는데요.
+007. KAIO: E o Caio Medeiros, doutora? Eu achei que ele ainda fosse a minha porta de entrada no estúdio. A Rosana me ouviu na sexta como alvo da rede, foi gentil, mas disse que o Caio não devia aparecer perto do Dudu enquanto o boletim dezesseis estivesse circulando.
+     카이우: 카이우 메데이루스는 어떻게 되나요, 박사님? 저는 그가 여전히 스튜디오로 들어가는 문이라고 생각했어요. 호자나는 금요일에 저를 그물망의 표적으로서 들어 주고 친절했지만, 속보 16호가 도는 동안 카이우가 두두 근처에 나타나면 안 된다고 했어요.
 
-008. HELENA: Você vai ser Renato Medeiros, consultor independente de dados, trinta e cinco anos, nascido em Niterói. Ele vende análises de audiência para pequenos negócios e já trabalhou em duas campanhas municipais.
-     엘레나: 당신은 레나투 메데이루스, 서른다섯 살 독립 데이터 컨설턴트, 니테로이 출신이에요. 그는 소규모 사업체에 시청자 분석을 팔고 지방 선거 캠페인 두 곳에서 일한 적이 있어요.
+008. HELENA: O Caio Medeiros está encerrado, o nome e a foto dele já foram queimados. Mas a Rosana, o Dudu e o pastor continuam sendo a nossa porta, e eles só viram o Caio pouco tempo. Por isso você volta com uma segunda cobertura: Renato Matos, consultor independente de dados, trinta e cinco anos, nascido em Niterói, de óculos, barba por fazer e cabelo mais curto. Ele vende análises de audiência para pequenos negócios e já trabalhou em duas campanhas municipais.
+     엘레나: 카이우 메데이루스는 폐기됐어요. 이름과 사진이 이미 노출됐으니까요. 하지만 호자나, 두두, 목사님은 여전히 우리의 문이고 그들은 카이우를 잠깐밖에 보지 못했어요. 그래서 두 번째 위장으로 돌아가요. 레나투 마토스, 서른다섯 살 독립 데이터 컨설턴트, 니테로이 출신, 안경에 덥수룩한 수염과 더 짧은 머리예요. 그는 소규모 사업체에 시청자 분석을 팔고 지방 선거 캠페인 두 곳에서 일한 적이 있어요.
 
-009. TADEU: Eu montei o perfil profissional dele em uma semana. Tem uns oito anos de histórico em rede social, três recomendações de clientes de verdade e até uma foto horrível em um congresso, igualzinho a gente de carne e osso.
-     타데우: 제가 일주일 동안 그의 직업 프로필을 만들었어요. 소셜미디어 이력이 팔 년 치 있고, 진짜 고객의 추천서 세 개에, 살아 있는 사람처럼 학회에서 찍힌 끔찍한 사진도 있어요.
+009. TADEU: Eu montei o perfil profissional dele em três dias. Tem uns oito anos de histórico em rede social, três recomendações de clientes de verdade e até uma foto horrível em um congresso, igualzinho a gente de carne e osso.
+     타데우: 제가 사흘 동안 그의 직업 프로필을 만들었어요. 소셜미디어 이력이 팔 년 치 있고, 진짜 고객의 추천서 세 개에, 살아 있는 사람처럼 학회에서 찍힌 끔찍한 사진도 있어요.
 
 010. KAIO: Foto horrível eu dispenso, mas entendo a lógica. Uma cobertura boa mistura coisa verdadeira com coisa inventada, para ninguém conseguir puxar o fio e desmontar tudo de uma vez.
      카이우: 끔찍한 사진은 사양하지만 논리는 이해합니다. 좋은 위장 신분은 진짜와 가짜를 섞어서, 아무도 실을 당겨 한꺼번에 풀어 버리지 못하게 하는 거죠.
@@ -151,15 +151,15 @@
 041. TADEU: Tá certo. Eu fico na esquina, com o carro de aplicativo, e te mando um sinal por mensagem se alguém seguir você. Se eu escrever "chuva", é pra sair de lá com calma.
      타데우: 좋아요. 저는 모퉁이에서 앱 택시로 대기하다가 누가 따라붙으면 메시지로 신호를 보낼게요. "비"라고 쓰면 침착하게 거기서 나오세요.
 
-042. KAIO: Beleza. E, se eu escrever "pão quente", quer dizer que está tudo bem e que eu preciso de uma coxinha urgente. Bora lá, que o Renato Medeiros tem hora marcada.
-     카이우: 좋습니다. 제가 "팡 켄치"라고 쓰면 모든 게 괜찮고 코시냐가 급하게 필요하다는 뜻이에요. 가죠, 레나투 메데이루스는 약속 시간이 있으니까요.
+042. KAIO: Beleza. E, se eu escrever "pão quente", quer dizer que está tudo bem e que eu preciso de uma coxinha urgente. Bora lá, que o Renato Matos tem hora marcada.
+     카이우: 좋습니다. 제가 "팡 켄치"라고 쓰면 모든 게 괜찮고 코시냐가 급하게 필요하다는 뜻이에요. 가죠, 레나투 마토스는 약속 시간이 있으니까요.
 
 ### 장면 4 — 두두 파이바의 스튜디오, 화요일 오전 (카이우가 레나투로서 두두를 만난다)
 043. BIA: Bom dia! Você deve ser o consultor que a Rosana mandou. O Dudu chega em meia hora, mas pode esperar na sala dos monitores, que lá tem café e wi-fi bom.
      비아: 안녕하세요! 호자나가 보낸 컨설턴트시죠. 두두는 삼십 분 뒤에 도착하지만 모니터실에서 기다리셔도 돼요, 거기엔 커피와 좋은 와이파이가 있어요.
 
-044. KAIO: Obrigado, Bia. Meu nome é Renato, mas ninguém me chama assim, é Renatão, Renatinho, Medeiros, depende de quanto devo para a pessoa. Posso olhar os painéis de audiência enquanto espero?
-     카이우: 고마워요, 비아. 이름은 레나투인데 아무도 그렇게 안 불러요, 레나탕, 레나칭유, 메데이루스, 제가 얼마를 빚졌는지에 따라서요. 기다리는 동안 시청자 대시보드를 봐도 될까요?
+044. KAIO: Obrigado, Bia. Meu nome é Renato, mas ninguém me chama assim, é Renatão, Renatinho, Matos, depende de quanto devo para a pessoa. Posso olhar os painéis de audiência enquanto espero?
+     카이우: 고마워요, 비아. 이름은 레나투인데 아무도 그렇게 안 불러요, 레나탕, 레나칭유, 마토스, 제가 얼마를 빚졌는지에 따라서요. 기다리는 동안 시청자 대시보드를 봐도 될까요?
 
 045. BIA: Pode, só não mexe nos arquivos azuis, porque são os rascunhos do pessoal de edição. Ontem o estagiário apagou um vídeo inteiro e a gente quase pediu demissão coletiva.
      비아: 그럼요, 다만 파란 파일은 건드리지 마세요, 편집팀 초안이라서요. 어제 인턴이 영상 하나를 통째로 지워서 다 같이 사표를 낼 뻔했어요.
@@ -167,11 +167,11 @@
 046. KAIO: Fica tranquila, eu só vou olhar os números por cima. Sou o tipo de consultor que vê gráfico e faz careta, depois cobra caro pela careta.
      카이우: 걱정 말아요, 숫자만 대충 볼게요. 저는 그래프를 보고 인상을 쓰고 나서 그 인상 값을 비싸게 받는 부류의 컨설턴트거든요.
 
-047. DUDU: Eita, quem é esse que chegou antes de mim? Tô achando que o mundo está acabando, meu. Normalmente a primeira pessoa aqui sou eu, às duas da tarde, de óculos escuros.
-     두두: 어라, 나보다 먼저 온 사람이 누구야? 세상 끝나는 줄 알았네, 메우. 보통 첫 번째는 나고, 오후 두 시에 선글라스 쓰고 오는데.
+047. DUDU: Eita, quem é esse que chegou antes de mim? Tô achando que o mundo está acabando, meu. Peraí, a gente já se esbarrou? Você me lembra um consultor que a Rosana trouxe duas semanas atrás, só que ele não tinha barba.
+     두두: 어라, 나보다 먼저 온 사람이 누구야? 세상 끝나는 줄 알았네, 메우. 잠깐, 우리 전에 마주친 적 있어? 2주 전 호자나가 데려온 컨설턴트랑 닮았는데, 그 사람은 수염이 없었어.
 
-048. KAIO: Renato Medeiros, prazer. A Rosana disse que você queria entender melhor por que a audiência cai nas quartas, e eu cheguei cedo porque dado não espera ninguém acordar.
-     카이우: 레나투 메데이루스입니다, 반가워요. 호자나 말로는 수요일마다 시청률이 떨어지는 이유를 더 알고 싶어 하신다고 해서, 데이터는 사람이 깨기를 기다려 주지 않으니 일찍 왔어요.
+048. KAIO: Todo consultor de dados tem a mesma cara de quem dormiu mal, Dudu. Renato Matos, prazer. A Rosana disse que você queria entender melhor por que a audiência cai nas quartas, e eu cheguei cedo porque dado não espera ninguém acordar.
+     카이우: 데이터 컨설턴트는 다 잠 못 잔 얼굴이 똑같아, 두두. 레나투 마토스입니다, 반가워요. 호자나 말로는 수요일마다 시청률이 떨어지는 이유를 더 알고 싶어 하신다고 해서, 데이터는 사람이 깨기를 기다려 주지 않으니 일찍 왔어요.
 
 049. DUDU: Quarta é o dia do meu pior vídeo, cara, porque eu fico cansado de falar de política e quero postar gato fazendo careta. Só que a Rosana diz que gato não paga boleto.
      두두: 수요일은 내 최악의 영상이 나오는 날이야, 형. 정치 얘기에 지쳐서 얼굴 찌푸리는 고양이를 올리고 싶거든. 그런데 호자나는 고양이는 고지서를 안 내 준대.
@@ -194,15 +194,15 @@
 055. DUDU: Mando agora, ó. Mas só essas três, que o resto tem coisa pessoal e eu não gosto de mostrar. E não espalha, hein, que a Rosana adora pegar no pé por qualquer vazamento.
      두두: 지금 보내지, 자. 하지만 이 세 개만이야, 나머지엔 개인적인 내용이 있어서 보여 주기 싫어. 그리고 퍼뜨리지 마, 호자나는 유출이라면 사사건건 잔소리하길 좋아하니까.
 
-056. KAIO: Fica tranquilo, eu sou um túmulo. Cliente que fala demais perde cliente, e o Renato Medeiros ainda quer pagar o aluguel de Niterói até o fim do ano.
-     카이우: 안심하세요, 저는 무덤이에요. 말이 많은 컨설턴트는 고객을 잃고, 레나투 메데이루스는 올해 말까지 니테로이 월세를 내야 하거든요.
+056. KAIO: Fica tranquilo, eu sou um túmulo. Cliente que fala demais perde cliente, e o Renato Matos ainda quer pagar o aluguel de Niterói até o fim do ano.
+     카이우: 안심하세요, 저는 무덤이에요. 말이 많은 컨설턴트는 고객을 잃고, 레나투 마토스는 올해 말까지 니테로이 월세를 내야 하거든요.
 
 ### 장면 5 — 호자나 메이렐리스의 사무실, 화요일 오후 (호자나가 카이우의 위장 신분을 시험한다)
-057. ROSANA: Então você é o Renato. A Bia disse que você já está de olho nos números do Dudu, e eu confesso que isso me deixou curiosa, porque ninguém chega com tanta pressa sem querer alguma coisa.
-     호자나: 당신이 레나투군요. 비아가 당신이 벌써 두두의 수치를 살펴본다고 했는데, 솔직히 궁금해졌어요. 뭔가를 원하지 않고서야 이렇게 서둘러 오는 사람은 없으니까요.
+057. ROSANA: Então você é o Renato. A Bia disse que você já está de olho nos números do Dudu, e eu confesso que isso me deixou curiosa, porque ninguém chega com tanta pressa sem querer alguma coisa. E o seu jeito de falar me lembra alguém que passou por aqui antes do boletim dezesseis. Será que consultor de dados tem uma cara só?
+     호자나: 당신이 레나투군요. 비아가 당신이 벌써 두두의 수치를 살펴본다고 했는데, 솔직히 궁금해졌어요. 뭔가를 원하지 않고서야 이렇게 서둘러 오는 사람은 없으니까요. 그리고 말투가 속보 16호 이전에 여기 다녀간 누군가를 떠올리게 해요. 데이터 컨설턴트는 얼굴이 하나뿐인가요?
 
-058. KAIO: Quero o contrato, doutora, e um pouco de trabalho bom no currículo. Dado, para mim, é como pão: se não entrego na hora, esfria, e aí ninguém quer pagar.
-     카이우: 계약을 원하고, 이력서에 올릴 괜찮은 일도 하나 원합니다, 박사님. 저한테 데이터는 빵 같아서, 제때 안 내면 식고 그러면 아무도 돈을 안 내요.
+058. KAIO: Tem, sim, a cara de quem dormiu mal e ainda não tomou café. Quero o contrato, doutora, e um pouco de trabalho bom no currículo. Dado, para mim, é como pão: se não entrego na hora, esfria, e aí ninguém quer pagar.
+     카이우: 있죠, 잠을 설치고 아직 커피를 못 마신 얼굴이요. 계약을 원하고, 이력서에 올릴 괜찮은 일도 하나 원합니다, 박사님. 저한테 데이터는 빵 같아서, 제때 안 내면 식고 그러면 아무도 돈을 안 내요.
 
 059. ROSANA: Bonita metáfora. Eu vi o seu perfil, e uma coisa me chamou a atenção: você trabalhou em duas campanhas municipais e, mesmo assim, não aparece em nenhuma foto de comício. Por quê?
      호자나: 멋진 비유네요. 당신 프로필을 봤는데 하나 눈에 띄는 게 있어요. 지방 선거 캠페인 두 곳에서 일했는데 어떤 유세 사진에도 안 나와요. 왜죠?
@@ -284,11 +284,11 @@
      카이우: 기도할게요, 엄마. 뽀뽀 보내요, 시다 아주머니께도 안부 전해 주세요. 잘 자요.
 
 ### 장면 7 — 상파울루 동부, 오순절 교회 사무실, 수요일 오전 (카이우가 엘리아스 목사를 방문한다)
-085. ELIAS: Entra, entra, irmão. Eu não costumo receber consultor de dados na igreja, mas a Rosana avisou que você queria entender como a nossa comunidade usa as redes sociais, e eu respeito quem pergunta com educação.
-     엘리아스: 들어오세요, 형제님. 보통 교회에서 데이터 컨설턴트를 맞이하진 않지만, 호자나가 우리 공동체가 소셜미디어를 어떻게 쓰는지 알고 싶어 한다고 알려 줬고, 예의 바르게 묻는 분은 존중합니다.
+085. ELIAS: Entra, entra, irmão. Espera, eu conheço esse rosto: o senhor é o rapaz que me visitou antes, o da foto que circulou na porta da igreja. Com essa barba nova eu quase não percebi. A minha esposa vai querer saber por que o consultor mudou de cara.
+     엘리아스: 들어오세요, 형제님. 잠깐, 이 얼굴을 알아요. 전에 저를 찾아오셨던, 교회 문 앞 사진에 찍힌 청년이군요. 새 수염 때문에 거의 못 알아봤어요. 아내가 컨설턴트가 왜 얼굴을 바꿨는지 알고 싶어 할 거예요.
 
-086. KAIO: Obrigado, pastor. Eu sou o Renato, e o meu interesse é simples: quero saber que tipo de mensagem chega aos seus fiéis, de onde ela vem, e se a igreja escolhe repassar ou só recebe.
-     카이우: 감사합니다, 목사님. 저는 레나투이고 제 관심은 간단합니다. 신도분들에게 어떤 메시지가 오는지, 어디서 오는지, 교회가 직접 전달하기로 하는지 아니면 그냥 받기만 하는지 알고 싶어요.
+086. KAIO: Obrigado, pastor, e perdão pelo susto. O nome que eu usei antes foi exposto no boletim, e por segurança da sua igreja eu volto como Renato, e peço que o senhor me chame assim diante dos outros. O meu interesse continua simples: quero saber que tipo de mensagem chega aos seus fiéis, de onde ela vem, e se a igreja escolhe repassar ou só recebe.
+     카이우: 감사합니다, 목사님, 놀라게 해서 죄송합니다. 전에 쓰던 이름이 속보에 노출돼서 교회 안전을 위해 레나투로 돌아왔고, 다른 사람들 앞에서는 그렇게 불러 주시길 부탁드립니다. 제 관심은 여전히 간단합니다. 신도분들에게 어떤 메시지가 오는지, 어디서 오는지, 교회가 직접 전달하기로 하는지 아니면 그냥 받기만 하는지 알고 싶어요.
 
 087. ELIAS: Honestamente, a maior parte chega sem a gente pedir. Os grupos de oração têm trezentas pessoas cada um, e todo dia aparece um áudio novo, uma foto, um alerta sobre "perseguição". Eu não consigo acompanhar tudo.
      엘리아스: 솔직히 대부분은 부탁하지 않아도 옵니다. 기도 모임 단체방마다 삼백 명이 있고 매일 새 음성, 사진, "박해"에 대한 경고가 올라오지요. 저는 다 따라잡을 수가 없습니다.

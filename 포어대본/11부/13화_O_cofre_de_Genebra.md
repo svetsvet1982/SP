@@ -2,17 +2,17 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아 ABIN 작전실 → 취리히 공항 → 제네바(사설 은행, 호텔, 호숫가 카페)  · 시점/날짜: 3막 시작, 목요일 새벽부터 다음 주 월요일 전날 밤까지
-> - 등장인물: KAIO, HELENA, TADEU, DR. MATTHIAS KELLER(제네바 은행가, 57세), CLARA WEBER(은행 보안금고 담당 직원, 신규 단역), DRA. MARLENE QUINTÃO(검사), DONA NEIDE, LUÍZA
-> - 난이도: B2 · 첩보 기술: 서류 위조 판별 — 워터마크·양각 도장(carimbo a seco)·일련번호·서체·파일 메타데이터를 대조해 진짜 원본과 끼워 넣은 사본을 가려내는 기술 · 일상 대화 장면: 장면 5 (카이우와 어머니의 전화: 음식·종교·정치 농담)
-> - 말투·방언 포인트: 엘레나 "uai/nó", 타데우 "oxente/visse?/arretado", 카이우 "pô/caraca/tá ligado", 네이지 "meu filho, você comeu?". 켈러는 상파울루에서 5년 근무한 스위스 은행가라 포르투갈어가 유창하지만 약간 격식체이며 영어를 섞는다.
+> - 등장인물: KAIO, HELENA, TADEU, DR. MATTHIAS KELLER(제네바 은행가, 57세), HELGA WEBER(은행 보안금고 담당 직원, 신규 단역), DRA. MARLENE QUINTÃO(검사), DONA NEIDE, LUÍZA
+> - 난이도: B2 · 첩보 기술: 컷아웃(cutout) — 지시자와 실행자 사이에 중개인을 끼워 서로의 정체를 모르게 하는 사슬 구조와, 양쪽을 아는 고리를 찾아 접근하는 방법 · 일상 대화 장면: 장면 5 (카이우와 어머니의 전화: 음식·종교·정치 농담)
+> - 말투·방언 포인트: 엘레나 "uai/nó", 타데우 "oxente/visse?/arretado", 카이우 "pô/caraca/tá ligado", 네이지 "meu filho, você comeu?". 켈러는 상파울루에서 9년 산 스위스 은행가라 포르투갈어가 유창하지만 약간 격식체이며 영어를 섞는다.
 
 ## 핵심 표현
 - **cofre de segurança** — 은행의 보안 금고(대여금고)
 - **cadeia de custódia** — 증거물의 보관·이동 기록(법정 증거 능력의 조건)
 - **de livre e espontânea vontade** — 누가 시키지 않고 자발적으로
 - **estar comprando tempo** — 시간을 벌고 있다
-- **marca d'água** — 종이에 비치는 워터마크
-- **carimbo a seco** — 잉크 없이 눌러 찍는 양각 도장
+- **cutout** — 컷아웃, 양쪽을 연결하되 서로를 모르게 하는 중개인
+- **elo** — (사슬의) 고리, 조직의 연결 지점
 - **pra inglês ver** — 보여주기용으로, 시늉만 내려고
 - **sigilo bancário** — 은행 비밀보호 의무
 - **pôr as cartas na mesa** — 카드를 다 테이블에 올리다, 솔직히 털어놓다
@@ -106,8 +106,8 @@
 026. KAIO: Ótimo. E depois que a gente chegar em Genebra, nada de ir direto pro hotel. Eu vou andar por uma hora pela cidade velha, parar em duas vitrines e entrar numa livraria, só pra ver se a mesma sombra continua do meu lado.
      카이우: 좋아. 그리고 제네바에 도착하면 곧장 호텔로 가지 않을 거야. 구시가지를 한 시간 걸으면서 쇼윈도 두 군데에 멈추고 서점에 들어갈 거야, 같은 그림자가 계속 내 옆에 있는지 보려고.
 
-### 장면 3 — 제네바, 호숫가 카페와 사설 은행 응접실, 금요일 오전 (켈러와의 첫 만남)
-027. KELLER: Senhor Mendonça, muito obrigado por vir. Peço desculpas pelo frio, mas o lago Léman é assim em dezembro. Eu morei cinco anos em São Paulo, e confesso que sinto mais saudade do pão de queijo do que da minha própria família.
+### 장면 3 — 제네바, 호숫가 카페와 사설 은행 응접실, 금요일 오전 (켈러와의 만남)
+027. KELLER: Senhor Mendonça, muito obrigado por vir. Peço desculpas pelo frio, mas o lago Léman é assim em dezembro. Eu morei nove anos em São Paulo, e confesso que sinto mais saudade do pão de queijo do que da minha própria família.
      켈러: 멘돈사 씨, 와 주셔서 정말 고맙습니다. 추위는 죄송합니다만, 12월의 레만 호수는 이래요. 저는 상파울루에서 5년을 살았는데, 솔직히 제 가족보다 빵 지 케이주가 더 그립습니다.
 
 028. KAIO: O senhor fala português melhor do que muito carioca que eu conheço. Mas vamos direto ao assunto, doutor Keller. O senhor me escreveu dizendo que tem documentos. O que ganha com isso, e por que agora, depois de tantos anos administrando essa holding?
@@ -131,8 +131,8 @@
 034. KAIO: Antes de descer, eu tenho uma condição. Quero filmar a abertura da caixa do começo ao fim, com a câmera do meu aparelho, e o senhor assina um termo de que eu não retirei nem coloquei nenhum papel lá dentro.
      카이우: 내려가기 전에 조건이 하나 있습니다. 상자를 여는 순간부터 끝까지 제 기기로 촬영하겠고, 제가 그 안에서 서류를 꺼내지도 넣지도 않았다는 확인서에 박사님이 서명해 주셔야 합니다.
 
-035. KELLER: Concordo plenamente. A senhorita Clara Weber, da segurança do banco, vai acompanhar e assinar como testemunha. Ela trabalha aqui há vinte anos e nunca abriu a boca sobre nenhum cliente, o que, na Suíça, é um currículo de santa.
-     켈러: 전적으로 동의합니다. 은행 보안팀의 클라라 베버 양이 입회하고 증인으로 서명할 겁니다. 이곳에서 20년 일하면서 어떤 고객에 대해서도 입을 연 적이 없어요, 스위스에서는 그게 성녀 같은 이력서죠.
+035. KELLER: Concordo plenamente. A senhorita Helga Weber, da segurança do banco, vai acompanhar e assinar como testemunha. Ela trabalha aqui há vinte anos e nunca abriu a boca sobre nenhum cliente, o que, na Suíça, é um currículo de santa.
+     켈러: 전적으로 동의합니다. 은행 보안팀의 헬가 베버 양이 입회하고 증인으로 서명할 겁니다. 이곳에서 20년 일하면서 어떤 고객에 대해서도 입을 연 적이 없어요, 스위스에서는 그게 성녀 같은 이력서죠.
 
 036. KAIO: Então a gente tem um acordo. Só mais uma coisa, doutor. Se alguém perguntar, nós nos encontramos para tratar de um empréstimo imobiliário, e eu sou um funcionário público brasileiro que sonha em comprar um apartamento perto do lago.
      카이우: 그럼 합의된 거네요. 한 가지만 더요, 박사님. 누가 물으면 우리는 부동산 대출 때문에 만났고, 저는 호숫가 근처 아파트를 사는 게 꿈인 브라질 공무원입니다.
@@ -143,9 +143,10 @@
 038. KAIO: O senhor tem senso de humor, e isso me preocupa um pouco, porque gente que ri demais na hora errada costuma estar com medo. Vamos descer, então, antes que o meu café esfrie e a minha coragem esfrie junto.
      카이우: 유머 감각이 있으시군요, 그게 조금 걱정되네요. 엉뚱한 때 너무 웃는 사람은 대개 겁먹은 거거든요. 그럼 내려가죠, 커피가 식고 제 용기도 같이 식기 전에요.
 
-### 장면 4 — 제네바, 은행 지하 보안금고실과 호텔 방, 같은 날 11시 (원본과 끼워 넣은 사본 가려내기)
-039. CLARA: [em inglês] Senhores, entrem, por favor. A caixa é a de número 4471, e eu vou abri-la primeiro com a minha chave e depois com a chave do doutor Keller. Ninguém toca em nada até eu autorizar, e tudo fica registrado em câmera.
-     클라라: [영어] 신사 여러분, 안으로 들어오세요. 상자는 4471번이고, 제 열쇠로 먼저 열고 그다음 켈러 박사님의 열쇠로 엽니다. 제가 말하기 전에는 아무도 아무것도 만지지 마시고, 모든 건 촬영됩니다.
+### 장면 4 — 제네바, 은행 지하 보안금고실과 호텔 방, 같은 날 11시 (컷아웃 사슬과 바뀐 봉투)
+
+039. HELGA: [em inglês] Senhores, entrem, por favor. A caixa é a de número 4471, e eu vou abri-la primeiro com a minha chave e depois com a chave do doutor Keller. Ninguém toca em nada até eu autorizar, e tudo fica registrado em câmera.
+     헬가: [영어] 신사 여러분, 안으로 들어오세요. 상자는 4471번이고, 제 열쇠로 먼저 열고 그다음 켈러 박사님의 열쇠로 엽니다. 제가 말하기 전에는 아무도 아무것도 만지지 마시고, 모든 건 촬영됩니다.
 
 040. KAIO: Entendi, obrigado. Eu vou narrar para o registro, em português, e o doutor Keller confirma depois. Gaveta aberta às onze horas e quatro minutos, doze envelopes pardos numerados à mão, lacre rompido pela senhora Weber, sem nenhum papel solto.
      카이우: 알겠습니다, 감사합니다. 기록을 위해 포르투갈어로 말하겠고 켈러 박사님이 나중에 확인해 주세요. 11시 4분 서랍 개방, 손글씨로 번호가 매겨진 갈색 봉투 열두 개, 베버 씨가 봉인을 뗐고 낱장은 없음.
@@ -153,44 +154,44 @@
 041. KELLER: Confirmo tudo. Cada envelope corresponde a uma transferência entre a Terra Nova e a holding, de seis anos atrás até o mês passado. A assinatura em todos os documentos é a mesma, e a letra eu reconheço de longe, porque a vi todo mês.
      켈러: 모두 확인합니다. 봉투 하나하나가 6년 전부터 지난달까지 테라 노바와 지주회사 사이의 송금 하나에 해당합니다. 모든 서류의 서명이 같고, 저는 매달 봤기 때문에 그 필체를 멀리서도 알아봅니다.
 
-042. KAIO: Tadeu, você está me ouvindo no descartável? Vou mandar as fotos do primeiro envelope agora, em alta resolução, com a régua ao lado. Quero que você me diga se o papel e o carimbo falam a mesma língua.
-     카이우: 타데우, 일회용 단말로 내 말 들려? 첫 봉투 사진을 고해상도로 자 옆에 두고 지금 보낼게. 종이와 도장이 같은 말을 하는지 말해 줘.
+042. KAIO: Tadeu, você está me ouvindo no descartável? Doutor Keller, antes de abrir qualquer envelope, eu quero entender uma coisa: como essas folhas chegam até esta caixa? Quem traz, quem manda e quem o senhor realmente conhece nessa corrente?
+     카이우: 타데우, 일회용 기기로 들리나요? 켈러 박사님, 봉투를 열기 전에 이해하고 싶은 게 있어요. 이 서류들은 어떻게 이 상자까지 오죠? 누가 가져오고, 누가 보내고, 이 사슬에서 박사님이 실제로 아는 사람은 누구입니까?
 
-043. TADEU: Recebi, Kaio, e a foto veio nítida, graças a Deus. Primeiro teste: a marca d'água. Em papel legítimo de banco, a marca d'água aparece quando você coloca a folha contra a luz. Pede para a moça encostar a folha na lâmpada da mesa.
-     타데우: 받았어, 카이우, 사진 선명하게 왔어, 다행이야. 첫 번째 검사는 워터마크야. 진짜 은행 용지는 종이를 빛에 대면 워터마크가 보여. 직원분께 종이를 책상 램프에 대 달라고 해.
+043. KELLER: Nunca é o doutor Álvaro em pessoa. Os papéis chegam por um mensageiro que eu só conheço como "o rapaz da bicicleta azul". Ele recebe tudo do doutor Ferraz, o advogado do servidor em Malta, e o Ferraz jura que só fala com um assistente do Álvaro, cujo nome nunca me disseram.
+     켈러: 아우바루 박사가 직접 오는 일은 없습니다. 서류는 제가 "파란 자전거 청년"이라고만 아는 배달원이 가져와요. 그는 몰타 서버를 쓰는 변호사 페하스 박사에게서 받고, 페하스는 아우바루의 보좌역하고만 말한다고 맹세하는데 그 이름은 한 번도 못 들었습니다.
 
-044. CLARA: [em inglês] Vou segurar a folha contra a lâmpada. O senhor vê o contorno do brasão do banco e, logo abaixo dele, uma pequena cruz. Este papel é feito por um único fornecedor em Basileia, e todas as folhas trazem o mesmo desenho.
-     클라라: [영어] 램프에 대 보겠습니다. 은행 문장의 윤곽이 보이고 바로 아래에 작은 십자가가 있습니다. 이 종이는 바젤의 한 업체가 만드는데 모든 장에 같은 무늬가 들어갑니다.
+044. TADEU: Então são quatro elos: Álvaro, assistente, Ferraz e rapaz da bicicleta. Isso tem nome, Kaio, é um sistema de intermediários, o famoso cutout. Cada elo só conhece o vizinho, e se um cai, o resto da corrente nem sente o puxão.
+     타데우: 그러니까 네 고리예요. 아우바루, 보좌역, 페하스, 자전거 청년. 이건 이름이 있어요, 카이우. 중간 매개 체계, 유명한 컷아웃이죠. 각 고리는 이웃만 알고 하나가 떨어져도 나머지 사슬은 당김을 느끼지도 못해요.
 
-045. TADEU: Ótimo, passou no primeiro teste. Agora o carimbo a seco, aquele em relevo que não tem tinta. Pede para ela passar o dedo de leve e inclinar a folha com a luz rasante. Se o relevo for fundo e regular, foi feito com prensa de verdade.
-     타데우: 좋아, 첫 시험 통과야. 이제 양각 도장, 잉크 없이 튀어나온 그거. 손가락으로 살살 쓸고 빛을 비스듬히 쏘며 종이를 기울여 달라고 해. 요철이 깊고 고르면 진짜 압인기로 찍은 거야.
+045. KAIO: Cutout, o intermediário que protege os dois lados. Se o rapaz da bicicleta for preso, ele não sabe nem o nome do Álvaro. É por isso que a gente quase nunca chega no topo pelo caminho de baixo, e por isso o único elo que interessa é o que fala com os dois lados.
+     카이우: 컷아웃, 양쪽을 보호하는 중개인이군요. 자전거 청년이 잡혀도 그는 아우바루의 이름조차 몰라요. 그래서 아래 길로는 거의 꼭대기에 닿지 못하고, 그래서 관심 가는 고리는 양쪽과 말하는 고리 하나뿐이죠.
 
-046. KAIO: A luz rasante mostra um relevo bem fundo e um pouco irregular na borda, como acontece com prensa manual antiga. Se fosse falso, o relevo viria perfeito demais, tipo coisa de impressora moderna. Estou mandando mais cinco fotos de ângulos diferentes.
-     카이우: 비스듬한 빛에서 요철이 아주 깊고 가장자리가 약간 불규칙해, 오래된 수동 압인기가 그렇듯이. 가짜라면 현대식 프린터처럼 너무 완벽하게 나왔을 거야. 다른 각도에서 찍은 사진 다섯 장을 더 보낼게.
+046. KELLER: E esse elo sou eu, infelizmente. Só abrem esta caixa duas pessoas: eu e o titular, o doutor Álvaro, por procuração. Ele esteve aqui há dezoito dias. A senhorita Weber lembra que ele passou quase uma hora sozinho na sala, porque insistiu em conferir um documento pessoal.
+     켈러: 그리고 그 고리가 불행히도 저입니다. 이 상자는 두 사람만 엽니다. 저와 위임장을 가진 명의인 아우바루 박사요. 그는 18일 전에 여기 왔고, 개인 서류를 확인하겠다고 고집해서 거의 한 시간을 방에 혼자 있었다고 베버 양이 기억합니다.
 
-047. TADEU: Perfeito, esse é do bom. Agora eu cruzo o número de série impresso no canto com o livro de registro que o banco publica. Os documentos genuínos seguem uma sequência. Se um deles tiver o número fora da fila, é pista de substituição.
-     타데우: 완벽해, 이건 진짜야. 이제 모서리에 인쇄된 일련번호를 은행이 공개하는 등록대장과 대조할게. 진짜 서류는 번호가 순서대로 이어져. 순서를 벗어난 번호가 하나라도 있으면 바꿔치기의 단서야.
+047. HELGA: [em inglês] É verdade. A câmera da sala foi desligada a pedido do titular, como o regulamento permite, e a única coisa registrada foi a hora de entrada e a hora de saída, às dez e quarenta e às onze e trinta e cinco.
+     헬가: [영어] 사실입니다. 규정이 허용하는 대로 명의인의 요청으로 방 카메라가 꺼졌고, 기록된 건 들어온 시각과 나간 시각, 10시 40분과 11시 35분뿐입니다.
 
-048. KAIO: Anotei os números, do envelope um ao envelope onze. O doze está um pouco mais fino, e a cola do lacre é de outra cor. Doutor Keller, o senhor lembra se esse último envelope foi aberto alguma vez depois que o senhor o guardou?
-     카이우: 1번 봉투부터 11번 봉투까지 번호를 적어 뒀어. 12번은 조금 더 얇고 봉인 접착제 색이 달라. 켈러 박사님, 이 마지막 봉투를 보관하신 뒤에 한 번이라도 열린 적이 있는지 기억하십니까?
+048. KAIO: Anotei as duas horas. Pelo que vejo, o envelope doze está mais fino que os outros, e a cola do lacre é de outra cor. Vou abri-lo sob câmera, fotografar a folha de frente e de verso, e mandar o arquivo pro Tadeu.
+     카이우: 두 시각을 적었어요. 보니 12번 봉투가 다른 봉투보다 얇고 봉인 접착제 색도 달라요. 카메라 앞에서 열어 종이 앞뒤를 찍고 파일을 타데우에게 보낼게요.
 
-049. KELLER: Só abrem a caixa duas pessoas, eu e o titular, que é o doutor Álvaro por procuração. Ele esteve aqui há dezoito dias. A senhorita Weber lembra que ele passou quase uma hora sozinho na sala, porque insistiu em conferir um documento pessoal.
-     켈러: 이 상자는 두 사람만 열 수 있습니다, 저와 명의자인 아우바루 박사님이 위임장으로요. 그분이 18일 전에 여기 왔어요. 개인 서류를 확인하겠다고 고집해서 거의 한 시간을 혼자 방에 있었다고 베버 양이 기억합니다.
+049. TADEU: Chegou. Eu não vou dar aula agora, o laudo oficial vem depois, mas já dá pra dizer que a folha foi impressa depois: o carimbo a seco está liso no meio, quase apagado, e o número está em Arial, enquanto o resto usa a tipografia do banco. É uma troca, feita pra inglês ver.
+     타데우: 도착했어요. 지금 강의는 안 하겠고 공식 감정서는 나중에 나오지만, 종이가 나중에 인쇄된 건 이미 말할 수 있어요. 양각 도장은 가운데가 매끈해 거의 지워졌고 번호는 아리알 서체인데 나머지는 은행 서체예요. 보여 주기용으로 바꿔 치기한 거예요.
 
-050. TADEU: Aí cai a ficha, Kaio. O envelope doze é o que liga o Álvaro ao último pagamento, o grande, e ele teve uma hora sozinho com a caixa. Eu apostaria um mês de salário que a página dentro é uma troca, feita pra inglês ver.
-     타데우: 그럼 감이 오네, 카이우. 12번 봉투는 아우바루를 마지막 거액 지급과 연결하는 건데, 그 사람이 혼자 상자와 한 시간을 보냈잖아. 한 달 월급을 걸고 말하는데 안의 서류는 보여주기용으로 바꿔치기한 거야.
+050. KAIO: Então foi naquela hora sozinho, com a câmera desligada. O texto da página diz que a transferência final foi autorizada por um terceiro, e não pelo Álvaro. Doutor Keller, o senhor conhece esse terceiro?
+     카이우: 그럼 카메라가 꺼진 그 혼자 있던 시간이었군요. 그 장은 마지막 송금이 아우바루가 아니라 제3자의 승인이라고 쓰고 있어요. 켈러 박사님, 그 제3자를 아십니까?
 
-051. KAIO: Calma, deixa eu provar antes de apostar. Vou abrir o envelope doze, sob câmera, e fotografar a folha de frente e de verso, com a lupa da Clara. Tadeu, eu vou te mandar o arquivo, e você me diz o que o papel está contando.
-     카이우: 진정해, 내기하기 전에 증명부터 하자. 12번 봉투를 카메라 앞에서 열고, 클라라 씨의 돋보기로 앞뒤를 사진 찍을게. 타데우, 파일을 보낼 테니 종이가 뭐라고 하는지 말해 줘.
+051. KELLER: Isso não tem pé nem cabeça. Eu mesmo vi o original, e a ordem tinha a assinatura dele, de próprio punho. O tal terceiro, um certo Nunes, não existe em nenhum registro que eu conheça.
+     켈러: 그건 말이 안 됩니다. 제가 원본을 직접 봤고 명령서에는 그의 친필 서명이 있었어요. 누네스라는 그 제3자는 제가 아는 어떤 등록부에도 없습니다.
 
-052. TADEU: Chegou. Olha só: a marca d'água está no lugar certo, mas o carimbo a seco está liso no meio, quase apagado, como se alguém tivesse passado um ferro sobre ele. E a fonte do número é Arial, enquanto o resto usa a tipografia do banco.
-     타데우: 도착했어. 봐 봐, 워터마크는 제자리에 있는데 양각 도장이 가운데가 매끈하고 거의 지워졌어, 누가 다리미로 눌러 놓은 것처럼. 그리고 번호 글꼴이 아리얼인데 나머지는 은행 서체를 쓰고 있어.
+052. TADEU: Aí cai a ficha, Kaio. É a lógica do intermediário: o Álvaro nunca assina, o Nunes assina, o Nunes não existe, e se a gente perguntar ao assistente, ele diz que só recebia ordem pela bicicleta. Cada elo jura que obedeceu ao elo anterior.
+     타데우: 이제 감이 오네요, 카이우. 중개인 논리예요. 아우바루는 절대 서명하지 않고 누네스가 서명하는데 누네스는 존재하지 않고, 보좌역에게 물으면 자전거로만 명령을 받았다고 하겠죠. 고리마다 앞 고리에 복종했다고 맹세할 거예요.
 
-053. KAIO: Então a folha foi impressa depois, em papel de banco verdadeiro que ele já tinha, e o carimbo foi amassado para disfarçar. Doutor Keller, o texto dessa página diz que a transferência final foi autorizada por um terceiro, e não pelo Álvaro.
-     카이우: 그러니까 그 장은 나중에, 그 사람이 이미 갖고 있던 진짜 은행 용지에 인쇄했고, 양각 도장을 구겨서 숨긴 거네. 켈러 박사님, 이 장의 내용은 마지막 송금을 아우바루가 아니라 제3자가 승인했다고 되어 있습니다.
+053. KAIO: É o escudo perfeito, a não ser que a gente pegue o elo que conhece os dois lados. O doutor Keller é esse elo, e é por isso que ele está em perigo. Se o Álvaro quer falar com a gente, vai usar o mesmo caminho, e o caminho é o senhor.
+     카이우: 완벽한 방패죠, 양쪽을 아는 고리를 잡지 않는 한은요. 켈러 박사님이 그 고리이고, 그래서 위험한 겁니다. 아우바루가 우리와 말하고 싶다면 같은 길을 쓸 텐데, 그 길이 박사님이에요.
 
-054. KELLER: Isso não tem pé nem cabeça. Eu mesmo vi o original, e a ordem tinha a assinatura dele, de próprio punho. Alguém trocou a folha, porque o nome do tal terceiro, um certo Nunes, não existe em nenhum registro que eu conheça.
-     켈러: 그건 말이 안 됩니다. 제가 원본을 직접 봤고 그 지시서에는 그분의 친필 서명이 있었어요. 누군가 장을 바꿨습니다. 누누스라는 그 제3자의 이름은 제가 아는 어떤 기록에도 없으니까요.
+054. KELLER: Eu receio que o senhor tenha razão. O meu telefone tocou ontem à noite com um número desconhecido, e eu não atendi. Se o Álvaro quiser mandar um recado ao senhor, ele não vai mandar pelo rapaz da bicicleta. Vai mandar por mim.
+     켈러: 맞는 말씀 같아 걱정됩니다. 어젯밤 모르는 번호로 제 전화가 울렸고 받지 않았어요. 아우바루가 당신에게 전할 말이 있다면 자전거 청년 편으로 보내지 않을 겁니다. 저를 통해 보내겠죠.
 
 055. KAIO: Então o original está em outro lugar, e ele sabe que a gente vai procurar. A senhora Weber vai assinar o termo com a hora e o estado de cada envelope, e eu levo as cópias certificadas. O original verdadeiro eu busco em Manaus.
      카이우: 그럼 원본은 다른 곳에 있고, 그 사람은 우리가 찾을 걸 알고 있네요. 베버 씨가 각 봉투의 시간과 상태를 적은 확인서에 서명하시고, 저는 인증 사본을 가져가겠습니다. 진짜 원본은 마나우스에서 찾겠습니다.

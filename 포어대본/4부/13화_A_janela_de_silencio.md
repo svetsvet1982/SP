@@ -25,11 +25,11 @@
 
 ### 장면 1 — 브라질리아, ABIN 보안실 — 아침 (엘레나와 타데우가 루안다 현지 작전의 통신 규칙을 점검한다)
 
-001. HELENA: Bom dia, Tadeu. Antes de qualquer coisa, me resuma onde estamos: o Kaio chegou a Luanda e já se encontrou uma vez com o Mateus Kiala, certo?
-     엘레나: 좋은 아침, 타데우. 무엇보다 먼저 현황을 요약해 줘요. 카이우는 루안다에 도착했고 마테우스 키알라와 이미 한 번 만났죠?
+001. HELENA: Bom dia, Tadeu. Antes de qualquer coisa, me resuma onde estamos: o Kaio voltou de Buenos Aires pra Luanda e já retomou o contato com o Mateus Kiala, certo?
+     엘레나: 좋은 아침, 타데우. 무엇보다 먼저 현황을 요약해 줘요. 카이우는 부에노스아이레스에서 루안다로 돌아와 마테우스 키알라와 다시 접촉했죠?
 
-002. TADEU: Certo, chefa. Ele jantou com o Mateus anteontem e voltou pro hotel sem ninguém na cola. Só que o Mateus saiu do jantar suando mais que sorvete no sol, visse?
-     타데우: 맞습니다, 팀장님. 이틀 전 마테우스와 저녁을 먹고 미행 없이 호텔로 돌아갔어요. 다만 마테우스는 햇볕 아래 아이스크림보다 더 땀을 흘리며 나왔고요, 아시겠어요?
+002. TADEU: Certo, chefa. Ele voltou do asado de Buenos Aires anteontem, jantou com o Mateus ontem e foi pro hotel sem ninguém na cola. Só que o Mateus saiu do jantar suando mais que sorvete no sol, visse?
+     타데우: 맞습니다, 팀장님. 이틀 전 부에노스아이레스 아사도에서 돌아왔고 어제 마테우스와 저녁을 먹은 뒤 미행 없이 호텔로 갔어요. 다만 마테우스는 햇볕 아래 아이스크림보다 더 땀을 흘리며 나왔고요, 아시겠어요?
 
 003. HELENA: Uai, e isso é bom ou ruim? Eu preciso de fatos, não de poesia pernambucana.
      엘레나: 어머, 그게 좋은 거예요 나쁜 거예요? 나는 페르남부쿠식 시가 아니라 사실이 필요해요.
@@ -213,8 +213,8 @@
 
 ### 장면 5 — 루안다, 부둣가 창고형 사무실 — 늦은 오후 (군의관 출신 이레니가 카이우를 시험한다)
 
-061. IRENE: O senhor Caio, certo? O Mateus disse que o senhor queria ver o estoque de material, e eu aceitei mostrar, mas com uma condição: só pergunte o que um comprador pergunta.
-     이레니: 카이우 씨 맞죠? 마테우스가 재고를 보고 싶어 하신다고 해서 보여 드리기로 했어요. 조건이 있습니다. 구매자가 묻는 것만 물어보세요.
+061. IRENE: Senhor Caio, nos vimos no asado, mas hoje o senhor veio ao meu armazém. O Mateus disse que o senhor queria ver o estoque de material, e eu aceitei mostrar, mas com uma condição: só pergunte o que um comprador pergunta.
+     이레니: 카이우 씨, 아사도에서 뵙긴 했지만 오늘은 제 창고까지 오셨네요. 마테우스가 재고를 보고 싶어 하신다고 해서 보여 드리기로 했어요. 조건이 있습니다. 구매자가 묻는 것만 물어보세요.
 
 062. KAIO: Combinado, doutora. Eu só queria ter certeza de que o material está bem conservado, porque a gente entrega pro cliente final e eu respondo se algo vier vencido.
      카이우: 좋습니다, 박사님. 자재가 잘 보관되어 있는지만 확인하고 싶어요. 최종 고객에게 넘기니까 유통기한이 지난 게 오면 제가 책임을 지거든요.
@@ -286,14 +286,14 @@
 
 ### 장면 7 — 루안다, 호텔 방 — 저녁 (부에노스아이레스의 구스타부가 전화로 카이우를 초대한다)
 
-084. GRINGO: Alô, don Caio, aqui é o Gustavo, o argentino. Perdoe o telefone, que o meu português sai pior quando a linha é ruim, y cuando estoy nervioso me sale todo mezclado.
-     구스타부: 여보세요, 카이우 선생님, 아르헨티나 사람 구스타부입니다. 전화로 해서 죄송해요, 선이 나쁠수록 제 포르투갈어가 더 엉망이 되고, 긴장하면 전부 뒤섞여서요.
+084. GRINGO: Alô, don Caio, aqui é o Gustavo, o argentino do asado. Perdoe o telefone, que o meu português sai pior quando a linha é ruim, y cuando estoy nervioso me sale todo mezclado.
+     구스타부: 여보세요, 카이우 선생님, 아사도에서 만난 아르헨티나 사람 구스타부입니다. 전화로 해서 죄송해요, 선이 나쁠수록 제 포르투갈어가 더 엉망이 되고, 긴장하면 전부 뒤섞여서요.
 
 085. KAIO: Fica à vontade, Gustavo, eu entendo o seu portunhol melhor do que o meu cunhado entende a tabela do campeonato. O Mateus disse que o senhor organiza a passagem do dinheiro, é verdade?
      카이우: 편하게 하세요, 구스타부 씨. 제 처남이 리그 순위표를 이해하는 것보다 당신의 포르투뇰을 더 잘 이해하니까요. 마테우스 씨 말로는 자금 이동을 조직하신다던데 맞나요?
 
-086. GRINGO: É verdade, pero eu não gosto de falar dessas cosas por telefone. Por isso eu quero convidar o senhor pra Buenos Aires. Um café, uma carne boa, e eu mostro todos os papéis com calma.
-     구스타부: 맞아요, 하지만 이런 건 전화로 얘기하기 싫습니다. 그래서 부에노스아이레스로 초대하고 싶어요. 커피 한잔, 좋은 고기, 그리고 서류 전부를 차분히 보여 드리죠.
+086. GRINGO: É verdade, pero eu não gosto de falar dessas cosas por telefone. Por isso eu quero convidar o senhor pra voltar a Buenos Aires, porque a parcela passa por aqui. Um café, uma carne boa, e eu mostro todos os papéis com calma.
+     구스타부: 맞아요, 하지만 이런 건 전화로 얘기하기 싫습니다. 그래서 부에노스아이레스로 다시 초대하고 싶어요, 지급분이 이쪽을 지나가거든요. 커피 한잔, 좋은 고기, 그리고 서류 전부를 차분히 보여 드리죠.
 
 087. KAIO: Carne boa me convence rápido. Mas eu preciso saber se a viagem é necessária, porque a minha agenda está apertada e a passagem não sai barata. O senhor não pode mandar tudo por um portador de confiança?
      카이우: 좋은 고기라면 금방 설득되죠. 하지만 일정이 빡빡하고 항공권도 싸지 않아서 출장이 꼭 필요한지 알아야 해요. 믿을 만한 인편으로 보내 주실 수는 없나요?
@@ -310,8 +310,8 @@
 091. KAIO: Concordo plenamente com ele nessa parte. Bom, então eu aceito o convite. Mas me diga, Gustavo: é verdade que em Buenos Aires o futebol é mais respeitado que o governo?
      카이우: 그 점은 전적으로 동의해요. 좋아요, 초대를 받아들이겠습니다. 그런데 말해 봐요, 구스타부. 부에노스아이레스에선 축구가 정부보다 더 존중받는다는 게 사실이에요?
 
-092. GRINGO: Ha ha, é a pura verdade! Lá o presidente muda a cada quatro anos, mas o time do coração a gente mantém até o fim da vida, mesmo quando perde. O senhor é de qual time?
-     구스타부: 하하, 순수한 진실입니다! 거기선 대통령은 사 년마다 바뀌어도 마음의 팀은 죽을 때까지 지켜요, 져도요. 선생님은 어느 팀인가요?
+092. GRINGO: Ha ha, é a pura verdade! Lá o presidente muda a cada quatro anos, mas o time do coração a gente mantém até o fim da vida, mesmo quando perde. O seu Azulão ainda lhe dá desgosto?
+     구스타부: 하하, 순수한 진실입니다! 거기선 대통령은 사 년마다 바뀌어도 마음의 팀은 죽을 때까지 지켜요, 져도요. 선생님의 아줄랑은 여전히 속을 썩이나요?
 
 093. KAIO: Tijuca Atlético, o Azulão. É um time que só me dá desgosto, mas desgosto fiel. Eu acho que é por isso que a gente se entende, Gustavo: nós dois torcemos por quem a gente não escolheu.
      카이우: 티주카 아틀레치쿠, 아줄랑이에요. 속상한 일만 주는 팀이지만 충실하게 속상하죠. 그래서 우리가 말이 통하는 것 같아요, 구스타부. 둘 다 선택하지 않은 팀을 응원하니까요.
@@ -324,8 +324,8 @@
 095. KAIO: Boa noite, doutor Tadeu. O pessoal do depósito mandou lembranças, e eu só ligo pra dizer que o jantar foi bom, nada de novo.
      카이우: 안녕하세요, 타데우 박사님. 창고 사람들이 안부를 전했고, 저녁이 좋았다는 말씀만 드리려 전화했어요, 새 일은 없습니다.
 
-096. VAMPIRO: Boa noite, doutor Caio. Quem fala aqui não é o doutor Tadeu, seja lá quem ele for. Aqui é o Valdemar Cruz, e eu acho que o senhor discou o número errado.
-     발데마르: 안녕하세요, 카이우 박사님. 말씀하시는 쪽은 타데우 박사가 아니고, 그가 누구든 말이죠. 발데마르 크루스입니다, 번호를 잘못 거신 것 같군요.
+096. VAMPIRO: Boa noite, doutor Caio. Quem fala aqui não é o doutor Tadeu, seja lá quem ele for. Aqui é o Valdemar Cruz, o do asado, e eu acho que o senhor discou o número errado.
+     발데마르: 안녕하세요, 카이우 박사님. 말씀하시는 쪽은 타데우 박사가 아니고, 그가 누구든 말이죠. 아사도에서 뵌 발데마르 크루스입니다, 번호를 잘못 거신 것 같군요.
 
 097. KAIO: Senhor Valdemar, que surpresa agradável. Eu devo ter confundido os números, esses aparelhos descartáveis parecem todos iguais. O senhor está bem? A voz está diferente.
      카이우: 발데마르 씨, 반가운 놀람이군요. 번호를 헷갈렸나 봐요, 이 일회용 기기들은 다 똑같아 보여서요. 괜찮으세요? 목소리가 달라 보입니다.
@@ -348,8 +348,8 @@
 103. KAIO: O meu chefe é um homem difícil, senhor Valdemar, e cada minuto que eu gasto no telefone com ele custa uma bronca. Quatro minutos é o que eu aguento. O senhor devia ter um assim.
      카이우: 제 상사는 까다로운 분이라 통화 일 분마다 꾸중을 듣습니다. 4분이 제가 견딜 한계예요. 당신도 그런 분이 계시면 좋을 텐데요.
 
-104. VAMPIRO: Eu tenho. E ele me paga pra desconfiar de gente simpática. Boa noite, doutor Caio. Nos vemos em Buenos Aires. E se eu fosse o senhor, trocaria o aparelho antes do amanhecer.
-     발데마르: 있죠. 그리고 그는 친절한 사람을 의심하라고 제게 돈을 줍니다. 안녕히 주무세요, 카이우 박사님. 부에노스아이레스에서 봅시다. 제가 당신이라면 동틀 전에 기기를 바꾸겠어요.
+104. VAMPIRO: Eu tenho. E ele me paga pra desconfiar de gente simpática. Boa noite, doutor Caio. Nos vemos de novo em Buenos Aires. E se eu fosse o senhor, trocaria o aparelho antes do amanhecer.
+     발데마르: 있죠. 그리고 그는 친절한 사람을 의심하라고 제게 돈을 줍니다. 안녕히 주무세요, 카이우 박사님. 부에노스아이레스에서 다시 봅시다. 제가 당신이라면 동틀 전에 기기를 바꾸겠어요.
 
 105. KAIO: Boa noite, senhor Valdemar. Eu troco sim, os aparelhos baratos quebram rápido. Desculpe a confusão, e o pessoal do depósito mandou lembranças pro senhor também.
      카이우: 안녕히 주무세요, 발데마르 씨. 바꾸죠, 싼 기기는 금방 망가지니까요. 혼선 죄송합니다, 창고 사람들이 당신께도 안부를 전했어요.
@@ -427,8 +427,8 @@
 128. LUÍZA: Eu também te amo, bobo. Vai com cuidado. E se você encontrar um livro de história sobre esse lugar, traz pra mim, que eu quero entender por que você foi parar aí.
      루이자: 나도 사랑해, 바보. 조심해서 가. 그곳에 대한 역사책을 발견하면 가져다줘, 당신이 왜 거기 가게 됐는지 이해하고 싶어.
 
-129. TADEU: Mensagem cifrada recebida pelo canal de contingência: "Embarque para Buenos Aires autorizado. Vampiro quer te ver pessoalmente, e a parcela passa por lá em três dias. Não ligue pro mesmo número duas vezes."
-     타데우: 비상 채널로 암호화 메시지 수신. '부에노스아이레스 출장 승인. 밤피루가 직접 만나기를 원하고 지급분은 사흘 뒤 그곳을 지나감. 같은 번호에 두 번 걸지 말 것.'
+129. TADEU: Mensagem cifrada recebida pelo canal de contingência: "Embarque para Buenos Aires autorizado. Vampiro quer te ver de novo pessoalmente, e a parcela passa por lá em três dias. Não ligue pro mesmo número duas vezes."
+     타데우: 비상 채널로 암호화 메시지 수신. '부에노스아이레스 출장 승인. 밤피루가 다시 직접 만나기를 원하고 지급분은 사흘 뒤 그곳을 지나감. 같은 번호에 두 번 걸지 말 것.'
 
 130. KAIO: Entendido, Tadeu. Acabei de escutar a mesma frase da boca do próprio Vampiro, só que ele disse com mais veneno. Embarco na primeira ligação com o Gustavo. Vou fechar o canal agora.
      카이우: 알겠어요, 타데우. 방금 밤피루 본인 입에서 같은 문장을 들었는데, 그는 더 독하게 말했어요. 구스타부와 첫 연락이 되는 대로 출발합니다. 이제 채널을 닫을게요.

@@ -3,13 +3,13 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 리스본(공항 택시, 호텔, 사법경찰 사무실 인근 카페, 타스카 식당, 임시 작전실, 밤의 전화 통화) · 시점/날짜: 7부 2막 중반, 산타크루스에서 이틀 뒤 리스본 도착, 거리·날짜 단서의 "목요일" 이틀 전부터 전날 밤까지
 > - 등장인물: KAIO MENDONÇA, TADEU BARROS, HELENA DUARTE(보안 회선), INSPETORA TERESA SALGUEIRO, 카페 주인 SENHOR ARMANDO(단역), LUÍZA, ÍCARO LEMOS(영상통화), 언급: WILMER CHOQUE, CAMILA RESTREPO
-> - 난이도: B2(방언 대비 장면 포함) · 첩보 기술: 통신 보안 — 채널 분리, 일회용 단말, 같은 정보를 조금씩 다르게 흘려 새는 통로를 찾는 "카나리아 함정", 보안 확인은 반드시 다른 채널로 하는 원칙 · 일상 대화 장면: 장면 5, 타스카 점심에서의 정치 농담과 포르투갈-브라질 어휘 놀림(정치/유머/구어체 리듬)
+> - 난이도: B2(방언 대비 장면 포함) · 첩보 기술: 통신 보안 — 채널 분리, 일회용 단말, 채널마다 다른 전달 경로를 쓰고 보안 확인은 반드시 다른 채널로 하는 원칙 · 일상 대화 장면: 장면 5, 타스카 점심에서의 정치 농담과 포르투갈-브라질 어휘 놀림(정치/유머/구어체 리듬)
 > - 말투·방언 포인트: 포르투갈 화자 TERESA는 PT-PT를 약하게만 쓴다("pá", "fixe", "miúdos", "bica", "telemóvel", "autocarro", "pequeno-almoço", "comboio"). 브라질식 대응어(legal, cara, café, celular, ônibus, café da manhã, trem)와 서로 설명하며 웃는 장면이 있다. 카이우는 리우식, 타데우는 페르남부쿠식, 루이자는 브라질리아 표준에 가까운 말투, 이카루는 가볍고 다정한 구어체.
 
 ## 핵심 표현
 - **canal seguro** — 안전한 통신 채널
 - **telefone descartável** — 일회용 전화(번호를 쓰고 버리는 단말)
-- **armadilha do canário** — 카나리아 함정(정보를 조금씩 다르게 흘려 어디서 새는지 가려내는 방법)
+- **teste de canais** — 채널 시험(채널마다 조금씩 다른 정보를 흘려 어느 통로에서 새는지 가려내는 방법)
 - **confirmar por outro canal** — 다른 채널로 확인하다
 - **deixar pegadas** — 발자국을 남기다, 흔적을 남기다
 - **pôr as cartas na mesa** — 카드를 테이블에 올리다, 터놓고 말하다
@@ -101,8 +101,8 @@
 024. HELENA: Pode ser de nenhuma, e isso é o que me assusta. Pode ser que o vazamento esteja numa conversa que a gente acha que é segura, ou numa pessoa que a gente acha que está de fora.
      엘레나: 어느 것도 아닐 수 있고 그래서 무서워요. 우리가 안전하다고 여기는 대화 안에 있을 수도, 바깥이라고 여기는 사람에게 있을 수도 있어요.
 
-025. TADEU: Por isso eu proponho uma coisa, chefe, que a Teresa pode ajudar: a armadilha do canário. A gente envia a mesma informação em três versões levemente diferentes, cada uma por um canal, e depois olha qual versão aparece do outro lado.
-     타데우: 그래서 제안이 하나 있습니다, 팀장님. 테레자가 도와줄 수 있어요. 카나리아 함정이요. 같은 정보를 조금씩 다른 세 가지 버전으로 각각 다른 채널에 보내고, 어느 버전이 상대 쪽에 나타나는지 보는 거예요.
+025. TADEU: Por isso eu proponho uma coisa, chefe, que a Teresa pode ajudar: o teste de canais. A gente envia a mesma informação em três versões levemente diferentes, cada uma por um canal, e depois olha qual versão aparece do outro lado.
+     타데우: 그래서 제안이 하나 있습니다, 팀장님. 테레자가 도와줄 수 있어요. 채널 시험이요. 같은 정보를 조금씩 다른 세 가지 버전으로 각각 다른 채널에 보내고, 어느 버전이 상대 쪽에 나타나는지 보는 거예요.
 
 026. HELENA: Eu conheço o método, e gosto. A versão que aparecer, é a versão do canal que vazou. Mas exige disciplina, porque as três versões precisam parecer reais, e os seus três canais precisam ser isolados de verdade.
      엘레나: 그 방법 알고 좋아해요. 나타나는 버전이 샌 채널의 버전이죠. 하지만 규율이 필요해요. 세 버전이 모두 진짜처럼 보여야 하고 세 채널이 실제로 격리되어 있어야 하니까요.
@@ -187,8 +187,8 @@
 052. TERESA: Eu estou por dentro disso, a Helena me contou. E acho que a causa pode estar mais perto do que vocês querem admitir. Sem ofensa, mas a minha experiência diz que as fugas de informação costumam estar do lado de quem está mais confiante.
      테레자: 저도 알고 있어요, 엘레나가 얘기했거든요. 그리고 원인이 당신들이 인정하고 싶은 것보다 가까이 있을 수 있어요. 기분 나쁘게 듣지 마세요, 하지만 제 경험상 정보 유출은 가장 자신만만한 쪽에 있곤 해요.
 
-053. KAIO: Sem ofensa nenhuma. É assim que a gente aprende. Eu proponho uma coisa: antes de qualquer flagrante, a gente testa os canais com uma armadilha do canário, e a senhora nos dá um endereço falso pra cada um.
-     카이우: 기분 나쁠 것 없어요. 그렇게 배우는 거죠. 제안이 있어요. 현행 포착에 앞서 카나리아 함정으로 채널을 시험하고, 경감님이 채널마다 가짜 주소 하나씩을 주세요.
+053. KAIO: Sem ofensa nenhuma. É assim que a gente aprende. Eu proponho uma coisa: antes de qualquer flagrante, a gente testa os canais com umo teste de canais, e a senhora nos dá um endereço falso pra cada um.
+     카이우: 기분 나쁠 것 없어요. 그렇게 배우는 거죠. 제안이 있어요. 현행 포착에 앞서 채널 시험으로 채널을 시험하고, 경감님이 채널마다 가짜 주소 하나씩을 주세요.
 
 054. TERESA: Gosto da ideia, e dou-vos três moradas: o Cais da Pedra, o Cais do Sodré e uma travessa que nem existe, junto da Rua do Alecrim. Se aparecer gente numa delas, sabemos de onde vieram.
      테레자: 아이디어가 좋아요. 주소 세 개를 드릴게요. 카이스 다 페드라, 카이스 두 소드레, 그리고 알레크링 거리 옆 존재하지 않는 골목요. 그중 어느 곳에 사람이 나타나면 어디서 온 건지 알게 되죠.
@@ -242,7 +242,7 @@
 070. KAIO: Em Portugal e no Brasil a gente faz promessa pra santo e pro time ao mesmo tempo. Eu prometi subir uma escadaria de joelhos se o Azulão subisse de divisão, e o Azulão subiu, e minha mãe cobra até hoje.
      카이우: 포르투갈과 브라질에서는 성인과 팀에게 동시에 약속하죠. 아줄랑이 승격하면 무릎으로 계단을 오르겠다고 했는데 승격했고, 엄마가 지금까지 독촉하세요.
 
-### 장면 6 — 임시 작전실로 쓰는 호텔 방, 오후 6시 (카나리아 함정을 설계하다)
+### 장면 6 — 임시 작전실로 쓰는 호텔 방, 오후 6시 (채널 시험을 설계하다)
 071. TADEU: Vamos estruturar, que o relógio não espera. Eu preparo três mensagens com o mesmo conteúdo básico: "Reunião com o contato, quinta-feira às vinte e uma horas, no armazém", só mudando o endereço.
      타데우: 구조를 짜자, 시계는 안 기다려. 기본 내용은 같고 주소만 다른 메시지 세 개를 준비할게. '접촉자와 회의, 목요일 21시, 창고에서'로.
 
@@ -282,8 +282,8 @@
 083. TADEU: Gostei. Mando A agora, B às seis e dez, C às seis e vinte. Eu anoto tudo numa folha que depois eu queimo, ou melhor, eu tenho uma app que apaga sozinha em doze horas.
      타데우: 좋아. A는 지금, B는 6시 10분, C는 6시 20분에 보낼게. 전부 종이에 적어서 나중에 태우거나, 아니, 열두 시간 뒤 스스로 지워지는 앱이 있어.
 
-084. KAIO: Eu prefiro a app, porque o fogo no quarto de hotel é o tipo de história que não tem final feliz. Manda, e que o canário cante só pra quem precisa.
-     카이우: 난 앱이 좋아, 호텔 방에서 불을 피우면 해피엔딩이 안 되니까. 보내, 카나리아가 필요한 사람에게만 노래하기를.
+084. KAIO: Eu prefiro a app, porque o fogo no quarto de hotel é o tipo de história que não tem final feliz. Manda, e que o teste fale só com quem precisa.
+     카이우: 난 앱이 좋아, 호텔 방에서 불을 피우면 해피엔딩이 안 되니까. 보내, 시험이 필요한 사람에게만 말하기를.
 
 ### 장면 7 — 호텔 방, 밤 9시 반 (루이자와의 영상통화, 이카루의 합석)
 085. LUÍZA: Oi, amor! Que saudade! Tô te vendo meio cansado. Você comeu? Eu tô te perguntando igual à sua mãe, é inevitável, é contagioso.
@@ -347,8 +347,8 @@
 104. TADEU: Bica à noite não pode. Quem toma bica à noite fica a ver navios às três da manhã, olhando o teto. Toma uma água, e tenta ao menos fingir que vai dormir.
      타데우: 밤에 비카는 안 돼. 밤에 마시면 새벽 세 시에 천장 보며 헛물켜게 돼. 물 마셔, 그리고 적어도 자는 척이라도 해.
 
-105. KAIO: Você tem razão. Aliás, quando a gente voltar, eu quero conversar com a Helena sobre uma coisa: se o canário cantar de um jeito que eu não gosto, eu prefiro saber antes de ninguém.
-     카이우: 맞아. 그건 그렇고 돌아가면 엘레나 팀장님과 얘기하고 싶은 게 있어. 카나리아가 내가 싫어하는 식으로 울면 누구보다 먼저 알고 싶어.
+105. KAIO: Você tem razão. Aliás, quando a gente voltar, eu quero conversar com a Helena sobre uma coisa: se o teste responder de um jeito que eu não gosto, eu prefiro saber antes de ninguém.
+     카이우: 맞아. 그건 그렇고 돌아가면 엘레나 팀장님과 얘기하고 싶은 게 있어. 시험이 내가 싫어하는 식으로 답하면 누구보다 먼저 알고 싶어.
 
 106. TADEU: Eu te aviso na hora, mermão. Prometo, sem rodeios, nem com bigode, nem com sotaque. Agora dorme, que amanhã é dia de cidade.
      타데우: 바로 알려 줄게, 친구. 약속해, 돌려 말하지 않고, 콧수염도 억양도 없이. 이제 자, 내일은 시내 도는 날이야.
@@ -372,8 +372,8 @@
 112. TADEU: A gente fala em lealdade porque sem ela a gente nem entra no jogo, inspetora. Mas a senhora tem razão, a lealdade sozinha não prende ninguém, e a gente tem as provas pra mostrar na hora certa.
      타데우: 충성이 없으면 판에 들어오지도 못해서 말하는 거예요, 경감님. 하지만 맞아요, 충성만으로는 아무도 못 잡고, 우리에겐 적절한 때 보여 줄 증거가 있어요.
 
-113. TERESA: Bom. E o canário? A Helena disse que as três versões já foram enviadas ontem. Eu quero saber se há alguma notícia, porque amanhã é o dia da verdade.
-     테레자: 좋아요. 그럼 카나리아는요? 엘레나 말로는 세 버전이 어제 이미 발송됐다고 했어요. 내일이 진실의 날이니 소식이 있는지 알고 싶어요.
+113. TERESA: Bom. E o teste de canais? A Helena disse que as três versões já foram enviadas ontem. Eu quero saber se há alguma notícia, porque amanhã é o dia da verdade.
+     테레자: 좋아요. 그럼 채널 시험은요? 엘레나 말로는 세 버전이 어제 이미 발송됐다고 했어요. 내일이 진실의 날이니 소식이 있는지 알고 싶어요.
 
 114. KAIO: A Camila relatou hoje cedo que um senhor foi à floricultura onde ela trabalha, perguntar por um tal "Rogério", o nome da cobertura. Isso é da versão B, a do circuito de logística da cobertura.
      카이우: 카밀라가 오늘 아침 보고하길, 어떤 남자가 그녀 일하는 꽃가게에 와서 '호제리우'라는 사람을 물었어요. 위장 이름이죠. 그건 B 버전, 위장 물류 회선 거예요.
@@ -458,5 +458,5 @@
      엘레나: 보호되고 있어요. 카밀라가 우리 둘만 아는 채널로 확인해 줬어요. 하지만 물어 줘서 고마워요. 그게 당신을 믿게 하는 점이에요. 서류 건너편에 있는 사람을 절대 잊지 않는다는 것.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 카나리아 함정 결과가 갈림. B 버전(위장 물류 회선, 7명 접근)의 가짜 이름 "호제리우"가 보고타 꽃가게에 나타남. 진짜 주소(A 버전, 브라질리아 회선)가 적힌 카이스 다 페드라에는 브라질 억양의 남자가 서성임 → 한쪽이 확정되지 않은 채 두 갈래 의심. 이카루가 포르투갈 체류를 먼저 말하고 컨테이너 터미널 자료를 제안했으나 루이자가 가족에게 말했다고 해명(비중 없는 관찰로만 기록). 위장 파트너 회사 직원 2명이 명단에 있음.
+- 복선: 채널 시험 결과가 갈림. B 버전(위장 물류 회선, 7명 접근)의 가짜 이름 "호제리우"가 보고타 꽃가게에 나타남. 진짜 주소(A 버전, 브라질리아 회선)가 적힌 카이스 다 페드라에는 브라질 억양의 남자가 서성임 → 한쪽이 확정되지 않은 채 두 갈래 의심. 이카루가 포르투갈 체류를 먼저 말하고 컨테이너 터미널 자료를 제안했으나 루이자가 가족에게 말했다고 해명(비중 없는 관찰로만 기록). 위장 파트너 회사 직원 2명이 명단에 있음.
 - 다음 화로 이어지는 끈: 목요일 창고 현장(테레자의 관찰 작전), 새 채널로 전환, 카이우의 가족에게 출장 정보 차단 지시, 세 번째 출현 여부.

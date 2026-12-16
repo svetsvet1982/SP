@@ -177,8 +177,8 @@
 
 ### 장면 4 — 루안다, 창고형 사무실 건너편 공중전화 — 오후 (이레니가 시간창에 맞춰 결심을 알린다)
 
-050. IRENE: Senhor Caio, eu tenho quatro minutos, então não vou perder tempo. O Valdemar adiantou a data: o embarque dos homens é amanhã às cinco da manhã, num hangar particular, e eu fui avisada há uma hora.
-     이레니: 카이우 씨, 4분밖에 없어서 시간 낭비 안 할게요. 발데마르가 날짜를 앞당겼어요. 인원 탑승은 내일 새벽 5시 개인 격납고에서이고 한 시간 전에 통보받았어요.
+050. IRENE: Senhor Caio, eu voltei de Buenos Aires com o Valdemar ontem à noite e hoje tenho quatro minutos, então não vou perder tempo. Ele adiantou a data: o embarque dos homens é amanhã às cinco da manhã, num hangar particular, e eu fui avisada há uma hora.
+     이레니: 카이우 씨, 어제 밤 발데마르와 부에노스아이레스에서 돌아왔고 오늘은 4분밖에 없어서 시간 낭비 안 할게요. 그가 날짜를 앞당겼어요. 인원 탑승은 내일 새벽 5시 개인 격납고에서이고 한 시간 전에 통보받았어요.
 
 051. KAIO: Entendi, doutora. Quantos homens vão embarcar, e quantos kits médicos vão junto? Eu preciso desses números pra conferir contra o que o Tadeu tem de transferência.
      카이우: 알겠어요, 박사님. 몇 명이 타고 의료 키트는 몇 개가 가나요? 타데우가 가진 이체 자료와 대조하려면 숫자가 필요해요.
