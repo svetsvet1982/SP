@@ -264,178 +264,270 @@
      카이우: 오늘 밤은 요원이 문 앞에 있는 연방경찰 집에서 주무세요. 지금 시모니 경감님께 전화할게요, 레일라니의 진술을 벨렝으로 옮기도록 이미 요청했어요. 그러면 두 사람이 함께 있고 목요일 전에 포위망을 좁힐 수 있어요.
 
 
-### 장면 7 — 산타렝 환전소 사무실, 오후 2시 (로드리구와 완데를레이의 마지막 통화, 영장 집행 한 시간 전)
-078. RODRIGO: Seu Wanderlei, o senhor precisa me ouvir. A Bianca não atendeu uma segunda ligação, e a Leilani continua desaparecida. Eu estou sentindo o chão sumir debaixo dos meus pés, e eu preciso saber o que o senhor pretende fazer.
+### 장면 7 — 상파울루 공항 연방경찰 대기실, 오후 2시 (비앙카의 마지막 매달림과 카이우의 선, 정보원 보호와 사후 관리)
+078. KAIO: Bianca, a delegada Simone mandou um carro sem identificação com um motorista de confiança dela, então pode soltar os ombros. O voo é às três e dez, e a gente embarca pela entrada de serviço, sem passar pelo saguão. Enquanto esperamos, eu vou te explicar três coisas, porque a ordem das coisas ajuda a cabeça a ficar quieta.
+     카이우: 비앙카, 시모니 경감이 표시 없는 차와 믿을 만한 운전기사를 보냈으니 어깨 힘 빼도 돼요. 비행기는 세 시 십 분이고, 우리는 로비를 지나지 않고 직원 출입구로 탑승해요. 기다리는 동안 세 가지를 설명할게요, 순서가 있으면 머리가 조용해지거든요.
+
+079. BIANCA: Eu estou solta por fora e apertada por dentro, sabe? Eu passei a vida saindo de lugar com mala e sorriso, e hoje eu saio com uma bolsa e um enjoo. Antes das suas três coisas, deixa eu dizer uma, porque se eu não falar agora eu engulo. Obrigada, Kaio. Não pela igreja nem pelo plano, mas por ter me olhado como pessoa quando eu me comportava como personagem.
+     비앙카: 겉은 풀렸는데 속은 조여 있어요, 아세요? 평생 가방과 미소를 들고 장소를 떠났는데 오늘은 핸드백과 메스꺼움만 들고 떠나요. 당신의 세 가지 전에 하나만 말할게요, 지금 말 안 하면 삼켜 버릴 테니까요. 고마워요, 카이우. 성당이나 계획 때문이 아니라, 제가 배역처럼 굴 때도 사람으로 봐 줬다는 것 때문에요.
+
+080. KAIO: Eu recebo o agradecimento e divido com você, porque quem atravessou a porta da igreja foi você, e ninguém empurrou. Só tenho um pedido: não me transforme em herói na sua cabeça. Herói dá problema em casa segura, porque quem acredita que existe um herói esquece de seguir a regra da porta dos fundos.
+     카이우: 감사는 받되 당신과 나눌게요, 성당 문을 넘은 사람은 당신이고 아무도 떠밀지 않았으니까요. 부탁은 하나, 저를 머릿속에서 영웅으로 만들지 마세요. 영웅은 안전가옥에서 문제가 돼요, 영웅이 있다고 믿는 사람은 뒷문 규칙을 지키는 걸 잊거든요.
+
+081. BIANCA: Hahaha, a regra da porta dos fundos. Você transforma até elogio em manual de instruções. Mas me deixa te olhar um segundo, só um. Faz dois anos que eu aprendo a ler o rosto de quem paga a conta, e o seu rosto não está cobrando nada. Isso me deixa curiosa e um pouco ofendida, para ser sincera, porque eu não sei ser olhada assim sem ter que dar alguma coisa em troca.
+     비앙카: 하하하, 뒷문 규칙이라니. 칭찬까지 사용 설명서로 만드네요. 그래도 딱 일 초만 당신을 보게 해 줘요. 이 년 동안 계산하는 사람의 얼굴을 읽는 법을 배웠는데 당신 얼굴은 아무것도 청구하지 않아요. 솔직히 궁금하기도 하고 조금 서운하기도 해요, 대가를 내지 않고 이렇게 보이는 법을 몰라서요.
+
+082. KAIO: Olhar é de graça, e o meu está cansado e agradecido, que é o que dá para ver. Aqui vai a primeira coisa: o celular. Quando a gente embarcar, ele vai para um saco lacrado, com etiqueta, hora e a sua assinatura, e quem recebe é a delegada. Dentro dele estão as trezentas fotos e a pasta da calculadora, que são prova, e por isso ninguém abre além da perícia.
+     카이우: 보는 건 공짜고 제 눈은 지치고 고마운 눈이에요, 보이는 게 그게 다예요. 첫 번째는 휴대폰이에요. 탑승하면 라벨, 시각, 당신 서명이 붙은 봉인 봉투에 들어가고 경감이 받아요. 안에는 사진 삼백 장과 계산기 앱 폴더가 있는데 그건 증거라서 감식반 말고는 아무도 열지 않아요.
+
+083. BIANCA: Eu sei que é necessário, mas a minha vida inteira mora naquele aparelho: o contato da minha avó, as fotos da Camila pequena, o áudio da minha mãe cantando parabéns. Se eu entrego, eu fico sem nada para segurar, e eu confesso que a mão que eu queria segurar de verdade, agora, era a sua. Isso é jogada ou é cansaço? Eu mesma já não consigo separar.
+     비앙카: 필요하다는 건 알지만 제 인생 전체가 그 기계 안에 살아요. 할머니 연락처, 어릴 적 카밀라 사진, 엄마가 생일 노래를 부른 음성 메시지요. 그걸 내놓으면 잡을 게 아무것도 없고, 솔직히 지금 정말 잡고 싶은 손은 당신 손이에요. 이게 수작일까요, 피로일까요? 저도 이제 구분이 안 돼요.
+
+084. KAIO: Eu também acho difícil separar, e te digo com respeito: talvez seja os dois, e não tem problema nenhum. Uma coisa eu garanto: as fotos da Camila e o áudio da sua mãe não somem. O Tadeu faz uma cópia verificada de tudo que não é prova e entrega a você em dois dias, num aparelho novo, limpo, sem localização. Segurar mão é bonito, mas celular novo é útil, e eu fico com a parte útil.
+     카이우: 저도 구분이 어렵다고 생각하고, 존중하는 마음으로 말하면 둘 다일 수도 있고 그래도 괜찮아요. 하나는 보장해요, 카밀라 사진과 어머니 음성은 사라지지 않아요. 타데우가 증거가 아닌 것들을 검증해서 복사해 이틀 안에 깨끗하고 위치 기능 없는 새 기기로 넘겨줄 거예요. 손을 잡는 건 아름답지만 새 휴대폰은 쓸모가 있고, 저는 쓸모 있는 쪽을 맡을게요.
+
+085. BIANCA: Que resposta educada para uma pergunta que não era educada, ainda bem que você tem esse talento. Então vou direto, sem rodeio: hoje é a minha última noite como a Bianca Rocha de verdade, a da agência, da festa, do telefone. Amanhã eu sou uma moça numa casa com nome de mentira. Eu queria que alguém ficasse acordado do outro lado dessa noite. Fica comigo no telefone até eu dormir. Só uma noite, só essa.
+     비앙카: 무례한 질문에 참 예의 바른 대답이네요, 그 재주가 다행이에요. 그럼 돌려 말하지 않을게요. 오늘은 제가 진짜 비앙카 호샤로 보내는 마지막 밤이에요, 에이전시와 파티와 휴대폰의 비앙카요. 내일은 가짜 이름이 붙은 집에 사는 아가씨예요. 그 밤 반대편에서 누가 깨어 있어 줬으면 해요. 제가 잠들 때까지 전화로 같이 있어 줘요. 딱 하룻밤, 이번 한 번만요.
+
+086. KAIO: Eu entendo o pedido, e a resposta tem que ser não, mas um não com explicação. Se eu ligar, o meu número vira o único fio entre você e o resto do mundo, e fio único é o primeiro que o Rodrigo procura. E repara que recusar é ruim para mim também, mas eu recuso porque me importo mais com o seu futuro do que com o conforto da sua noite.
+     카이우: 부탁은 이해하고 대답은 안 된다예요, 단 설명이 있는 안 된다요. 제가 전화하면 제 번호가 당신과 바깥세상을 잇는 유일한 줄이 되고, 외줄은 로드리구가 제일 먼저 찾는 줄이에요. 거절하는 게 저도 편하지 않다는 것도 알아 두세요, 그래도 당신의 오늘 밤 편안함보다 앞날이 더 중요해서 거절하는 거예요.
+
+087. BIANCA: Eu odeio quando você tem razão e é gentil ao mesmo tempo, é uma combinação desleal. Tá, então me diz quem fica acordado. O Rodrigo sempre falava que a agência era uma família, e eu acreditei, e essa família era o pessoal que ficava acordado só para saber a que horas eu chegava e quanto eu tinha rendido. Eu não sei mais o que é alguém acordado por uma boa razão.
+     비앙카: 당신이 맞으면서 친절하기까지 하면 정말 싫어요, 불공평한 조합이에요. 좋아요, 그럼 누가 깨어 있는지 말해 줘요. 로드리구는 늘 에이전시가 가족이라고 했고 저는 믿었는데, 그 가족은 제가 몇 시에 들어오고 얼마를 벌었는지 알려고 깨어 있던 사람들이었어요. 이제 좋은 이유로 깨어 있는 사람이 뭔지 모르겠어요.
+
+088. KAIO: Esse é o ponto da segunda coisa: o seu apoio vai ter nome, horário e cara. A Simone escolheu uma inspetora de ligação, a Dalva, que já cuidou de umas vinte testemunhas e faz um café horrível. Fora isso, uma psicóloga do programa de proteção, duas vezes por semana. Acordado por boa razão é isso: gente com escala de trabalho, e não gente com carência.
+     카이우: 그게 두 번째의 핵심이에요, 당신의 지원에는 이름과 시간과 얼굴이 있을 거예요. 시모니가 연락 담당 수사관으로 달바를 골랐는데, 증인을 스무 명쯤 돌본 분이고 커피는 끔찍하게 타요. 그 밖에 보호 프로그램의 심리 상담사가 주 두 번 와요. 좋은 이유로 깨어 있다는 건 그런 거예요, 결핍이 아니라 근무 일정이 있는 사람들이요.
+
+089. BIANCA: Escala, não carência. Frase boa, e dói um pouquinho, porque eu passei anos sendo a carência de gente com escala. Mas já que estamos no modo verdade: quando eu chorei na igreja, eu não sei quanto era alívio e quanto era a minha cena favorita, a da moça que se entrega ao salvador. Eu tenho medo de que a minha gratidão seja só o meu talento de atriz trocando de papel.
+     비앙카: 결핍이 아니라 근무 일정. 좋은 문장이고 조금 아파요, 제가 몇 년 동안 일정 있는 사람들의 결핍 노릇을 했으니까요. 그래도 진실 모드니까 말할게요, 성당에서 울 때 얼마가 안도였고 얼마가 제가 좋아하는 장면, 구원자에게 몸을 맡기는 아가씨의 장면이었는지 모르겠어요. 제 감사가 배우 재능이 배역만 갈아 끼운 건 아닐까 겁나요.
+
+090. KAIO: Essa dúvida é saudável, e você é a primeira pessoa que eu vejo ter coragem de dizer isso em voz alta. O meu critério é velho no ofício: sentimento de verdade aguenta a luz do dia e a distância. Se daqui a três meses, com a rotina chata, o advogado e a psicóloga, você ainda achar que valeu a pena, era verdade. Se virar outra coisa, também não foi crime. Só não deixa a gratidão virar a cola da sua segurança.
+     카이우: 건강한 의심이고, 그걸 소리 내어 말할 용기를 가진 사람은 당신이 처음이에요. 제 기준은 이 일에서 오래된 건데, 진짜 감정은 대낮의 빛과 거리를 견딘다는 거예요. 석 달 뒤 지루한 일과, 변호사, 상담사와 함께 있어도 여전히 잘했다고 느끼면 진짜였던 거예요. 다른 것으로 변해도 죄는 아니고요. 다만 감사가 당신 안전의 접착제가 되게 두지는 마세요.
+
+091. BIANCA: Ai, Kaio, você me segura e me solta na mesma frase, e eu fico tonta. Deixa eu pagar com a moeda que eu tenho, que é uma verdade que eu guardei como seguro de vida. Tem uma menina na agência, a Mirela, vinte e um anos, no quarto andar do prédio. Eu guardei o nome dela porque, se tudo desse errado, eu pensei em trocar a informação por proteção. Era a minha última carta, e eu tenho vergonha dela.
+     비앙카: 아이, 카이우, 한 문장 안에서 잡았다 놓아서 어지러워요. 제가 가진 돈으로 갚을게요, 생명보험처럼 숨겨 둔 진실이에요. 에이전시에 어린 친구 미렐라가 있어요, 스물한 살이고 건물 사 층에 살아요. 이름을 숨긴 건 모든 게 잘못되면 이 정보를 보호와 맞바꿀 생각이었기 때문이에요. 제 마지막 카드였고 그게 부끄러워요.
+
+092. KAIO: Obrigado por contar, e isso é exatamente o que a segunda coisa pede: você não é a última carta de ninguém, nem a minha. A Mirela entra na lista da delegada hoje, com um aviso discreto, sem mexer em nada que acenda alarme antes de quinta. E repara no desenho: o Rodrigo ensinou você a guardar gente como seguro de vida, enquanto a gente faz o contrário, espalha a informação para ninguém ficar refém de um segredo só.
+     카이우: 말해 줘서 고마워요, 그리고 그게 두 번째가 요구하는 바로 그거예요, 당신은 누구의 마지막 카드도 아니고 제 카드도 아니에요. 미렐라는 오늘 경감의 명단에 들어가고 목요일 전에 경보가 울릴 일은 건드리지 않은 채 조용히 경고가 갈 거예요. 구조를 보세요, 로드리구는 당신에게 사람을 보험처럼 쥐고 있으라고 가르쳤지만 우리는 반대로 정보를 나눠서 아무도 비밀 하나의 인질이 되지 않게 해요.
+
+093. BIANCA: Eu repeti para a Mirela a frase do Rodrigo, sabia? Que no começo é assim mesmo e depois melhora. Eu disse com a minha boca, e agora ela me dá enjoo. Mas me diz uma coisa, e não se esconde atrás de regra desta vez: no dia do meu depoimento, você vai estar do meu lado? Nem que seja na sala ao lado, só para eu saber que a sua cadeira está ocupada.
+     비앙카: 미렐라에게 로드리구의 문장을 그대로 말해 줬어요, 아세요? 처음엔 원래 이렇고 나중엔 나아진다고요. 제 입으로 말했는데 이제 그 말이 구역질 나요. 그런데 이번엔 규칙 뒤에 숨지 말고 말해 줘요. 제 진술 날 옆에 있을 건가요? 옆방이라도 괜찮아요, 당신 의자가 차 있다는 것만 알게요.
+
+094. KAIO: Eu fico em Brasília, a uma ligação oficial de distância, e é de propósito. Essa é a terceira coisa, a chata. O advogado do Rodrigo vai procurar qualquer foto nossa rindo num terraço para dizer que a moça foi seduzida pela ABIN e repetiu o que mandaram. Por isso eu escrevi o relatório de cada contato, inclusive os terraços, com data e motivo. Transparência é a minha armadura e é a sua também.
+     카이우: 저는 브라질리아에 있고 공식 연락 한 통 거리에 있는데, 일부러 그래요. 그게 세 번째, 지루한 부분이에요. 로드리구의 변호사는 우리가 테라스에서 웃는 사진이라도 찾아서 이 아가씨가 ABIN에 홀려 시키는 대로 말했다고 주장할 거예요. 그래서 접촉마다 날짜와 이유를 적어 보고서를 썼고 테라스도 포함했어요. 투명성은 제 갑옷이면서 당신 갑옷이기도 해요.
+
+095. BIANCA: Então o meu salvador, se ficar perto, vira prova contra mim. Que jeito cruel de proteger alguém. Eu entendo a lógica, só que a parte de mim que cresceu em palco queria uma despedida com música, e você me dá uma ata de reunião. Pelo menos me diz que tem um pouco de custo para você também, só um pouco, para eu levar na mala.
+     비앙카: 그러니까 제 구원자가 가까이 있으면 저를 해치는 증거가 되는군요. 사람을 지키는 방식치고는 참 잔인해요. 논리는 이해하지만 무대에서 자란 제 일부는 음악이 있는 작별을 원했는데 당신은 회의록을 주네요. 최소한 당신에게도 약간의 대가가 있다고 말해 줘요, 아주 조금이라도, 가방에 넣어 가게요.
+
+096. KAIO: Custa, sim, e eu não vou fingir que não. Eu passei dias com você na cabeça, e a parte do ofício que ninguém conta é que a gente se despede de gente de quem começou a gostar sem ter direito de ficar. Só que gostar de alguém e cuidar dessa pessoa são dois verbos diferentes, e hoje eu só posso conjugar o segundo. É a forma mais honesta de afeto que eu tenho.
+     카이우: 대가가 있어요, 아닌 척하지 않을게요. 며칠 동안 당신이 머릿속에 있었고, 이 일에서 아무도 말해 주지 않는 부분은 좋아하게 된 사람과 머물 권리 없이 헤어진다는 거예요. 하지만 누군가를 좋아하는 것과 그 사람을 돌보는 건 서로 다른 동사이고, 오늘 저는 두 번째만 활용할 수 있어요. 제가 가진 가장 정직한 애정의 형태예요.
+
+097. BIANCA: Verbos diferentes. Vou guardar isso melhor que a caderneta. E a frase do bolo de milho, aquela que você me deu no terraço, ainda vale? Eu repeti no chuveiro quase todo dia, e é ridículo como uma frase boba me segurou em noites que eu achei que não passavam.
+     비앙카: 서로 다른 동사. 수첩보다 더 잘 간직할게요. 그리고 테라스에서 알려 준 옥수수 케이크 문장은 아직 유효한가요? 거의 매일 샤워하며 되뇌었는데, 바보 같은 문장 하나가 지나가지 않을 것 같던 밤들을 버티게 해 준 게 우스워요.
+
+098. KAIO: Vale, só que muda quem atende primeiro. A frase continua nossa, mas o telefone para onde você liga agora é o da inspetora Dalva, que atende vinte e quatro horas, e o número dela você decora hoje, no avião, comigo cobrando. O meu número você esquece de propósito, por mais cruel que pareça. Quando chegar a hora de falar comigo, a Dalva liga em meu nome.
+     카이우: 유효해요, 다만 먼저 받는 사람이 바뀌어요. 문장은 계속 우리 거지만 이제 거는 전화는 스물네 시간 받는 달바 수사관 번호이고, 그 번호는 오늘 비행기 안에서 제가 시험하면서 외우게 할 거예요. 제 번호는 잔인해 보여도 일부러 잊으세요. 저와 얘기할 때가 오면 달바가 제 이름으로 연락할 거예요.
+
+099. BIANCA: Esquecer o seu número de propósito... isso é crueldade com carinho, e você nem sorri quando faz. Tá bom. Me dá então uma tarefa, uma coisa que eu possa fazer com as mãos, porque eu sei o que acontece comigo quando eu fico parada numa casa com tempo demais: eu começo a ligar para o passado.
+     비앙카: 번호를 일부러 잊으라니, 애정 어린 잔인함이네요, 그러면서 웃지도 않고요. 알겠어요. 그럼 제가 손으로 할 수 있는 숙제를 줘요, 시간이 너무 많은 집에 가만히 있으면 제가 어떻게 되는지 아니까요, 과거에 전화를 걸기 시작해요.
+
+100. KAIO: Tarefa boa e simples: um caderno novo, e toda manhã você escreve uma coisa que escolheu sozinha. O café, a roupa, a música, o lado da cama. Parece bobagem, mas quem passou dois anos com a agenda decidida por outro precisa recuperar o músculo de escolher, e casa segura é o lugar ideal para treinar, porque lá as escolhas pequenas não custam caro.
+     카이우: 좋고 간단한 숙제예요. 새 공책을 마련하고 매일 아침 스스로 고른 것 하나를 적는 거예요. 커피, 옷, 음악, 침대 어느 쪽에서 잘지 같은 거요. 하찮아 보이지만 이 년 동안 남이 일정을 정해 준 사람은 선택하는 근육을 되찾아야 하고, 안전가옥은 그걸 훈련하기 좋은 곳이에요, 작은 선택은 비싸지 않으니까요.
+
+101. BIANCA: Escolher sozinha. Eu nem lembro qual é o meu café, é incrível, eu sei o café de cada cliente e não sei o meu. E se eu escolher errado e sentir falta de alguém para dizer que está certo? Eu estou com medo de ficar sem um chefe, de qualquer tipo, até de um chefe bom.
+     비앙카: 혼자 고르기. 제 커피가 뭔지도 기억 안 나요, 놀라워요, 손님마다 커피는 아는데 제 커피는 몰라요. 틀리게 골라서 맞다고 말해 줄 사람이 그리우면 어쩌죠? 상사 없이 지내는 게 겁나요, 어떤 상사든요, 좋은 상사라도요.
+
+102. KAIO: Esse medo é o resto do contrato do Rodrigo, e ele vai embora devagar, igual a dor de uma cicatriz. Na dúvida, escolhe a opção que você poderia explicar para a sua avó sem baixar os olhos. E a Dalva não é chefe, é apoio, e tem prazo, que é a última regra da casa: ninguém fica meses lá sem saída. Depois da audiência, o programa formal cuida de documento, trabalho e endereço, e você volta a escolher até o bairro.
+     카이우: 그 두려움은 로드리구 계약의 잔재고 흉터의 통증처럼 천천히 사라져요. 헷갈리면 할머니께 눈을 내리깔지 않고 설명할 수 있는 쪽을 고르세요. 그리고 달바는 상사가 아니라 지원이고 기한이 있어요, 그게 집의 마지막 규칙이에요, 출구 없이 몇 달을 머무는 사람은 없어요. 청문 뒤에는 정식 프로그램이 서류, 일, 주소를 맡고 당신은 동네까지 다시 고르게 돼요.
+
+103. BIANCA: Então eu não sei se eu quero ou não quero a última coisa que eu vou pedir, mas eu vou pedir. Finge um pouco que eu sou só uma amiga de aeroporto e me conta uma história sua, qualquer uma. Me dá a sua voz até chamarem o voo, sem regra e sem relatório. Eu juro que não é jogada, é só companhia, e eu preciso de uma voz que não esteja me pedindo nada.
+     비앙카: 그럼 마지막으로 부탁할지 말지 모르겠지만 부탁할게요. 제가 그냥 공항에서 만난 친구라고 잠깐 치고 당신 이야기를 하나 해 줘요, 아무거나요. 비행기 부를 때까지 당신 목소리를 줘요, 규칙도 보고서도 없이요. 맹세코 수작이 아니고 그냥 동행이에요, 아무것도 요구하지 않는 목소리가 필요해서요.
+
+104. KAIO: Essa eu concedo, porque companhia sem jogada é pedido legítimo. Hoje de manhã a minha mãe me ligou, aqui mesmo, e perguntou se eu tinha comido, duas vezes, e depois me deu um relatório de futebol mais longo que o meu. O time dela ganhou de virada aos quarenta e oito minutos, e ela jura que foi promessa para Nossa Senhora. Eu não tenho coragem de contar que o juiz só deu cinco minutos de acréscimo.
+     카이우: 그건 들어줄게요, 수작 없는 동행은 정당한 부탁이니까요. 오늘 아침 어머니가 여기서 전화하셔서 밥은 먹었냐고 두 번 물으시고, 그다음에 제 보고서보다 긴 축구 보고를 하셨어요. 어머니 팀이 후반 사십팔 분에 역전승했고 어머니는 성모님께 한 약속 덕이라고 확신하세요. 심판이 추가 시간을 오 분만 줬다는 건 차마 말씀드릴 용기가 없어요.
+
+105. BIANCA: Hahaha, a sua mãe parece uma mulher que eu queria ter tido para jantar no domingo. Você faz ela rir também? Eu fiquei imaginando você pequeno, com chuteira grande, todo sério, explicando para o time que o gol precisava de método. Eu acho que foi o melhor presente que você me deu hoje, essa imagem.
+     비앙카: 하하하, 어머님은 일요일 저녁에 같이 먹고 싶은 분 같아요. 당신이 어머님을 웃게 하기도 하나요? 큰 축구화를 신은 어린 당신이 아주 진지하게 팀에게 골에는 방법이 필요하다고 설명하는 모습을 떠올렸어요. 오늘 당신이 준 가장 좋은 선물이 이 장면인 것 같아요.
+
+106. KAIO: Fico feliz, e o método de verdade era pedir a bola e esperar o goleiro cochilar. Agora olha o painel: embarque do nosso voo, portão de serviço. Quando você sentar no avião, abre o caderno que a Dalva vai te dar e escreve a primeira escolha da sua vida nova. Pode ser só o lado da janela, e eu torço para você escolher a janela.
+     카이우: 기뻐요, 진짜 방법은 공을 달라고 해서 골키퍼가 졸 때까지 기다리는 거였어요. 이제 전광판을 봐요, 우리 비행기 탑승이 서비스 게이트에서 시작돼요. 비행기에 앉으면 달바가 줄 공책을 열고 새 삶의 첫 번째 선택을 적어요. 창가 자리도 괜찮고, 창가를 고르길 응원할게요.
+
+107. BIANCA: Eu escolho a janela, então, e escolho dizer isto sem plateia: eu não sei o que foi verdade e o que foi papel nesses dias, e eu aceito não saber, porque o que ficou de pé é que eu estou indo para uma casa segura por vontade própria. Antes de entregar o celular, me dá um abraço de aeroporto, desses curtos que qualquer convenção aceita, e depois a gente entra em silêncio, como duas pessoas que acabaram de fechar um trabalho bem feito.
+     비앙카: 그럼 창가를 고를게요, 그리고 관객 없이 이 말을 할게요. 이 며칠 중 무엇이 진짜였고 무엇이 연기였는지 저는 몰라요, 모르는 채로 받아들일게요, 확실한 건 제가 제 의지로 안전가옥에 간다는 것이니까요. 휴대폰을 내놓기 전에 공항식 포옹을 해 줘요, 어떤 관례에서도 허용되는 짧은 것으로요. 그다음엔 일을 잘 마친 두 사람처럼 조용히 들어가요.
+
+### 장면 8 — 산타렝 환전소 사무실, 오후 2시 (로드리구와 완데를레이의 마지막 통화, 영장 집행 한 시간 전)
+108. RODRIGO: Seu Wanderlei, o senhor precisa me ouvir. A Bianca não atendeu uma segunda ligação, e a Leilani continua desaparecida. Eu estou sentindo o chão sumir debaixo dos meus pés, e eu preciso saber o que o senhor pretende fazer.
      로드리구: 완데를레이 씨, 제 말을 들으셔야 합니다. 비앙카는 두 번째 전화를 받지 않았고 레일라니는 여전히 사라졌습니다. 발밑의 땅이 사라지는 느낌인데 어떻게 하실 생각인지 알아야겠습니다.
 
-079. WANDERLEI: Calma, Rodrigo, calma. O senhor fala como quem já viu o fim do filme. Eu tenho um advogado a postos, e o dono do negócio, que o senhor conhece só de nome, já foi avisado de que pode haver um incômodo. Ele disse que não é para entrar em pânico.
+109. WANDERLEI: Calma, Rodrigo, calma. O senhor fala como quem já viu o fim do filme. Eu tenho um advogado a postos, e o dono do negócio, que o senhor conhece só de nome, já foi avisado de que pode haver um incômodo. Ele disse que não é para entrar em pânico.
      완데를레이: 진정하게, 로드리구. 영화의 결말을 본 사람처럼 말하는군. 변호사를 대기시켰고 자네가 이름만 아는 사업의 주인도 불편한 일이 있을 수 있다고 이미 알렸네. 당황하지 말라고 하셨어.
 
-080. RODRIGO: Dono do negócio? Eu pensei que o dono era o senhor. O senhor sempre falou como se mandasse em tudo, e eu passei dois anos obedecendo ao que o senhor mandava, sem saber que havia alguém acima.
+110. RODRIGO: Dono do negócio? Eu pensei que o dono era o senhor. O senhor sempre falou como se mandasse em tudo, e eu passei dois anos obedecendo ao que o senhor mandava, sem saber que havia alguém acima.
      로드리구: 사업의 주인요? 주인은 어르신인 줄 알았습니다. 어르신은 늘 모든 걸 지휘하는 것처럼 말했고, 저는 위에 누가 있는지도 모른 채 이 년 동안 시키는 대로 했습니다.
 
-081. WANDERLEI: Todo mundo tem alguém acima, meu amigo. Até o rio tem a nascente. Eu sou um homem de confiança, e a minha função é cuidar para que o dinheiro corra limpo. Mas, escuta: se alguma coisa acontecer, o senhor não fala nome nenhum, entendeu?
+111. WANDERLEI: Todo mundo tem alguém acima, meu amigo. Até o rio tem a nascente. Eu sou um homem de confiança, e a minha função é cuidar para que o dinheiro corra limpo. Mas, escuta: se alguma coisa acontecer, o senhor não fala nome nenhum, entendeu?
      완데를레이: 누구에게나 위에 누군가 있지, 친구. 강에도 발원지가 있네. 나는 신뢰받는 사람이고 내 임무는 돈이 깨끗하게 흐르도록 하는 거야. 하지만 들어 보게, 무슨 일이 생기면 자네는 아무 이름도 말하지 않네, 알겠나?
 
-082. RODRIGO: E se a polícia me pressionar? Eu não sou homem de cela, seu Wanderlei. Eu sou homem de bar fino, de camisa de linho, de conversa de salão. Eu não aguento um mês trancado.
+112. RODRIGO: E se a polícia me pressionar? Eu não sou homem de cela, seu Wanderlei. Eu sou homem de bar fino, de camisa de linho, de conversa de salão. Eu não aguento um mês trancado.
      로드리구: 경찰이 압박하면요? 저는 감방에 어울리는 사람이 아닙니다, 완데를레이 씨. 고급 바와 린넨 셔츠와 살롱 대화의 사람입니다. 한 달도 갇혀 있지 못합니다.
 
-083. WANDERLEI: Então o senhor devia ter pensado nisso antes de guardar fotografias de políticos na gaveta. Eu avisei: negócio limpo não tem foto na gaveta. O senhor se achou esperto, e agora esperteza não vai ajudar.
+113. WANDERLEI: Então o senhor devia ter pensado nisso antes de guardar fotografias de políticos na gaveta. Eu avisei: negócio limpo não tem foto na gaveta. O senhor se achou esperto, e agora esperteza não vai ajudar.
      완데를레이: 그럼 서랍에 정치인 사진을 보관하기 전에 생각했어야지. 내가 경고했네, 깨끗한 사업에는 서랍 속 사진이 없다고. 자네는 영리하다고 생각했지만 이제 영리함은 도움이 안 되네.
 
-084. RODRIGO: O senhor está me abandonando, é isso? Depois de tudo o que eu fiz? Eu movimentei o dinheiro de ponta a ponta, eu arrumei as meninas, eu fechei os contratos. Sem mim, o seu esquema não existiria.
+114. RODRIGO: O senhor está me abandonando, é isso? Depois de tudo o que eu fiz? Eu movimentei o dinheiro de ponta a ponta, eu arrumei as meninas, eu fechei os contratos. Sem mim, o seu esquema não existiria.
      로드리구: 저를 버리시는 겁니까? 제가 한 모든 일 뒤에? 돈을 처음부터 끝까지 굴렸고 아가씨들을 구했고 계약을 맺었습니다. 저 없이는 어르신의 계획이 존재하지 못했을 겁니다.
 
-085. WANDERLEI: Rodrigo, eu nunca abandono um amigo. Mas eu também não vou afundar junto com um amigo. Cada macaco no seu galho. Se o galho quebrar, o macaco precisa saber nadar. Eu espero que o senhor saiba.
+115. WANDERLEI: Rodrigo, eu nunca abandono um amigo. Mas eu também não vou afundar junto com um amigo. Cada macaco no seu galho. Se o galho quebrar, o macaco precisa saber nadar. Eu espero que o senhor saiba.
      완데를레이: 로드리구, 나는 친구를 버리지 않네. 하지만 친구와 함께 가라앉지도 않아. 각자 자기 가지에. 가지가 부러지면 원숭이는 헤엄칠 줄 알아야 하네. 자네가 알길 바라.
 
-086. RODRIGO: Isso é uma ameaça ou um conselho? Porque eu não consigo mais distinguir um do outro com o senhor. Vou desligar agora, e vou fazer o que eu achar melhor para mim, já que o senhor decidiu fazer o melhor para o senhor.
+116. RODRIGO: Isso é uma ameaça ou um conselho? Porque eu não consigo mais distinguir um do outro com o senhor. Vou desligar agora, e vou fazer o que eu achar melhor para mim, já que o senhor decidiu fazer o melhor para o senhor.
      로드리구: 협박입니까, 충고입니까? 이제 어르신에게서는 둘을 구분 못 하겠습니다. 끊겠습니다, 어르신이 자신에게 최선을 택하셨으니 저도 저에게 최선인 걸 하겠습니다.
 
-087. WANDERLEI: Faça isso, meu jovem. E desculpe a franqueza, mas eu notei que ultimamente o senhor anda mais nervoso do que deveria. Descanse um pouco. A vida é longa quando a gente sabe não fazer barulho.
+117. WANDERLEI: Faça isso, meu jovem. E desculpe a franqueza, mas eu notei que ultimamente o senhor anda mais nervoso do que deveria. Descanse um pouco. A vida é longa quando a gente sabe não fazer barulho.
      완데를레이: 그렇게 하게, 젊은이. 솔직해서 미안하지만 요즘 자네가 필요 이상으로 불안해 보여. 좀 쉬게. 소리를 내지 않을 줄 알면 인생은 길다네.
 
 
-### 장면 8 — 산타렝 연방경찰 사무실과 환전소 앞, 오후 3시 (수색 영장 집행 준비와 완데를레이의 대응)
-088. SIMONE: Pessoal, atenção. Eu tenho em mãos o mandado de busca e apreensão assinado pelo juiz federal, contra o Câmbio Gomes e Filhos, no endereço da rua do Porto, e contra a sede da Rio Sombrio em Belém. A Polícia Federal entra às quinze e trinta, simultaneamente, nos dois lugares.
+### 장면 9 — 산타렝 연방경찰 사무실과 환전소 앞, 오후 3시 (수색 영장 집행 준비와 완데를레이의 대응)
+118. SIMONE: Pessoal, atenção. Eu tenho em mãos o mandado de busca e apreensão assinado pelo juiz federal, contra o Câmbio Gomes e Filhos, no endereço da rua do Porto, e contra a sede da Rio Sombrio em Belém. A Polícia Federal entra às quinze e trinta, simultaneamente, nos dois lugares.
      시모니: 여러분, 주목. 연방 판사가 서명한 수색 압수 영장을 갖고 있습니다. 대상은 포르투 거리의 환전소 고메스 이 필류스와 벨렝의 히우 솜브리우 본사입니다. 연방경찰은 열다섯 시 삼십 분에 두 곳에 동시에 진입합니다.
 
-089. SIMONE: Regras claras: ninguém toca em nada antes de ser fotografado. Todo documento entra em saco lacrado com a hora, o nome de quem pegou e a assinatura de uma testemunha. Eu não aceito erro de cadeia de custódia, porque um advogado esperto joga fora uma prova por menos do que isso.
+119. SIMONE: Regras claras: ninguém toca em nada antes de ser fotografado. Todo documento entra em saco lacrado com a hora, o nome de quem pegou e a assinatura de uma testemunha. Eu não aceito erro de cadeia de custódia, porque um advogado esperto joga fora uma prova por menos do que isso.
      시모니: 규칙은 분명합니다. 촬영 전에는 아무도 손대지 않습니다. 모든 서류는 시간, 수거자 이름, 증인 서명과 함께 봉인 봉투에 넣습니다. 보관 사슬 오류는 용납하지 않습니다, 영리한 변호사는 그보다 작은 이유로 증거를 버리게 하니까요.
 
-090. WANDERLEI: Boa tarde, delegada, boa tarde, senhores. Eu sou Wanderlei Gomes, o dono desta casa. Pode entrar, fique à vontade, que eu não tenho nada a esconder. Eu sempre trabalhei de forma honesta e já ajudei muita gente aqui em Santarém. O senhor Kaio, eu presumo?
+120. WANDERLEI: Boa tarde, delegada, boa tarde, senhores. Eu sou Wanderlei Gomes, o dono desta casa. Pode entrar, fique à vontade, que eu não tenho nada a esconder. Eu sempre trabalhei de forma honesta e já ajudei muita gente aqui em Santarém. O senhor Kaio, eu presumo?
      완데를레이: 안녕하세요, 경감님, 여러분. 이 집 주인 완데를레이 고메스입니다. 들어오세요, 편하게 계세요, 숨길 게 없습니다. 항상 정직하게 일했고 산타렝에서 많은 사람을 도왔습니다. 카이우 씨 맞지요?
 
-091. KAIO: Boa tarde, seu Wanderlei. Eu não esperava ser reconhecido, mas já que o senhor sabe quem eu sou, eu respeito a sua cordialidade. Eu só estou aqui como observador da ABIN, e quem conduz a diligência é a delegada.
+121. KAIO: Boa tarde, seu Wanderlei. Eu não esperava ser reconhecido, mas já que o senhor sabe quem eu sou, eu respeito a sua cordialidade. Eu só estou aqui como observador da ABIN, e quem conduz a diligência é a delegada.
      카이우: 안녕하세요, 완데를레이 씨. 알아보실 줄 몰랐지만 제가 누군지 아시니 정중함은 존중합니다. 저는 ABIN 참관인으로 와 있을 뿐이고 집행은 경감님이 지휘합니다.
 
-092. WANDERLEI: Claro, claro, a senhora delegada é quem manda. Mas eu devo lembrar a todos que este escritório tem quarenta anos de tradição, e que muitos clientes confiam em nós. Quando a notícia correr, muita gente vai ficar assustada. Eu sinto pelos meus funcionários.
+122. WANDERLEI: Claro, claro, a senhora delegada é quem manda. Mas eu devo lembrar a todos que este escritório tem quarenta anos de tradição, e que muitos clientes confiam em nós. Quando a notícia correr, muita gente vai ficar assustada. Eu sinto pelos meus funcionários.
      완데를레이: 물론이죠, 경감님이 지휘하십니다. 하지만 이 사무실에 사십 년 전통이 있고 많은 고객이 우리를 믿는다는 걸 모두에게 상기시키고 싶군요. 소식이 퍼지면 많은 사람이 놀랄 겁니다. 직원들이 안타깝습니다.
 
-093. SIMONE: Senhor Wanderlei, os seus funcionários vão receber cópia do mandado e orientação jurídica. O senhor também tem direito a um advogado, e eu recomendo que ligue para o seu agora. Agente, abra o cofre da sala dos fundos e filme o procedimento.
+123. SIMONE: Senhor Wanderlei, os seus funcionários vão receber cópia do mandado e orientação jurídica. O senhor também tem direito a um advogado, e eu recomendo que ligue para o seu agora. Agente, abra o cofre da sala dos fundos e filme o procedimento.
      시모니: 완데를레이 씨, 직원들은 영장 사본과 법률 안내를 받습니다. 변호사의 도움을 받을 권리가 있으니 지금 전화하실 걸 권합니다. 요원, 뒷방 금고를 열고 과정을 촬영하세요.
 
-094. WANDERLEI: Delegada, eu vou ser sincero com a senhora, por respeito: eu sou só o rosto desta casa. Quem decide as coisas importantes mora longe, e nunca vem aqui. Eu assino, eu atendo, eu sorrio, mas o dinheiro tem outro dono.
+124. WANDERLEI: Delegada, eu vou ser sincero com a senhora, por respeito: eu sou só o rosto desta casa. Quem decide as coisas importantes mora longe, e nunca vem aqui. Eu assino, eu atendo, eu sorrio, mas o dinheiro tem outro dono.
      완데를레이: 경감님, 존중하는 뜻에서 솔직히 말씀드리죠. 저는 이 집의 얼굴일 뿐입니다. 중요한 결정을 하는 사람들은 멀리 살고 여기 오지도 않습니다. 저는 서명하고 응대하고 웃지만 돈의 주인은 따로 있습니다.
 
-095. SIMONE: Isso eu já sabia, seu Wanderlei, e agora o senhor está abrindo o jogo na frente de testemunhas. Se quiser contar quem é esse dono, a gente pode conversar sobre colaboração premiada, que reduz pena. Se preferir ficar calado, é um direito seu.
+125. SIMONE: Isso eu já sabia, seu Wanderlei, e agora o senhor está abrindo o jogo na frente de testemunhas. Se quiser contar quem é esse dono, a gente pode conversar sobre colaboração premiada, que reduz pena. Se preferir ficar calado, é um direito seu.
      시모니: 그건 이미 알았습니다, 완데를레이 씨, 지금 증인들 앞에서 털어놓으시는 거네요. 그 주인이 누군지 말하고 싶으면 형량을 줄이는 감형 협력 합의를 논의할 수 있습니다. 침묵하는 쪽을 택하는 것도 권리입니다.
 
-096. WANDERLEI: Eu vou conversar com o meu advogado primeiro, delegada. Mas a senhora vai encontrar, no cofre do fundo, uma pasta preta com uma árvore desenhada. Se eu fosse a senhora, eu a levaria para um lugar muito seguro, porque existe gente que não gosta que essa pasta saia do lugar.
+126. WANDERLEI: Eu vou conversar com o meu advogado primeiro, delegada. Mas a senhora vai encontrar, no cofre do fundo, uma pasta preta com uma árvore desenhada. Se eu fosse a senhora, eu a levaria para um lugar muito seguro, porque existe gente que não gosta que essa pasta saia do lugar.
      완데를레이: 먼저 변호사와 얘기하겠습니다, 경감님. 하지만 뒷방 금고에서 나무가 그려진 검은 서류철을 발견하실 겁니다. 제가 경감님이라면 아주 안전한 곳으로 가져갈 겁니다, 그 서류철이 움직이는 걸 싫어하는 사람들이 있으니까요.
 
-097. KAIO: Delegada, a pasta é exatamente o que a Leilani descreveu. Árvore preta, tronco grosso, raízes como um mapa, e o nome Terra Nova embaixo. Eu peço que ela seja a primeira prova a ser lacrada, e que dois agentes acompanhem até Brasília.
+127. KAIO: Delegada, a pasta é exatamente o que a Leilani descreveu. Árvore preta, tronco grosso, raízes como um mapa, e o nome Terra Nova embaixo. Eu peço que ela seja a primeira prova a ser lacrada, e que dois agentes acompanhem até Brasília.
      카이우: 경감님, 그 서류철은 레일라니가 묘사한 그대로입니다. 검은 나무, 굵은 줄기, 지도 같은 뿌리, 아래의 테라 노바. 가장 먼저 봉인할 증거로 하고 요원 두 명이 브라질리아까지 동행하길 요청합니다.
 
-098. SIMONE: Já providenciei, senhor Kaio. A pasta, a caderneta da senhorita Bianca e o depoimento da senhorita Leilani estão no mesmo pacote, e vão no voo das dezoito horas, com a minha equipe de confiança. Ninguém mais toca nisso até a perícia.
+128. SIMONE: Já providenciei, senhor Kaio. A pasta, a caderneta da senhorita Bianca e o depoimento da senhorita Leilani estão no mesmo pacote, e vão no voo das dezoito horas, com a minha equipe de confiança. Ninguém mais toca nisso até a perícia.
      시모니: 이미 준비했습니다, 카이우 씨. 서류철, 비앙카 양의 수첩, 레일라니 양의 진술이 한 꾸러미로 열여덟 시 비행기에 제 신뢰하는 팀과 함께 갑니다. 감정 전까지 아무도 손대지 않습니다.
 
 
-### 장면 9 — 벨렝 연방경찰 안전 가옥, 저녁 7시 (두 증인이 다시 만난다)
-099. LEILANI: Bianca! Meu Deus, é você mesmo! Eu achei que ia demorar semanas para te ver. Vem cá, me dá um abraço, e não fala nada ainda, deixa só eu sentir que você está aqui.
+### 장면 10 — 벨렝 연방경찰 안전 가옥, 저녁 7시 (두 증인이 다시 만난다)
+129. LEILANI: Bianca! Meu Deus, é você mesmo! Eu achei que ia demorar semanas para te ver. Vem cá, me dá um abraço, e não fala nada ainda, deixa só eu sentir que você está aqui.
      레일라니: 비앙카! 세상에, 정말 너구나! 몇 주 걸려야 볼 줄 알았어. 이리 와, 안아 줘, 아직 아무 말 하지 말고 네가 여기 있다는 걸 느끼게 해 줘.
 
-100. BIANCA: Leilani, eu estou tão feliz que você esteja viva e inteira. Eu me senti culpada todos os dias, e eu preciso falar: me perdoa por ter te apresentado ao Rodrigo. Eu achei que ele era um bom homem, e eu estava tão errada.
+130. BIANCA: Leilani, eu estou tão feliz que você esteja viva e inteira. Eu me senti culpada todos os dias, e eu preciso falar: me perdoa por ter te apresentado ao Rodrigo. Eu achei que ele era um bom homem, e eu estava tão errada.
      비앙카: 레일라니, 네가 살아 있고 무사해서 너무 기뻐. 매일 죄책감을 느꼈고 말해야 해. 로드리구를 소개한 걸 용서해 줘. 좋은 사람이라고 생각했는데 너무 틀렸어.
 
-101. LEILANI: Eu já te perdoei, Bianca, desde a primeira vez que o Kaio me falou o seu nome. Você era uma menina como eu, com sonho e com medo. Agora a gente vai dar a volta por cima, juntas, e eu prometo que vai ser mais bonito do que qualquer capa de revista.
+131. LEILANI: Eu já te perdoei, Bianca, desde a primeira vez que o Kaio me falou o seu nome. Você era uma menina como eu, com sonho e com medo. Agora a gente vai dar a volta por cima, juntas, e eu prometo que vai ser mais bonito do que qualquer capa de revista.
      레일라니: 이미 용서했어, 비앙카, 카이우가 네 이름을 처음 말했을 때부터. 너도 나처럼 꿈과 두려움이 있는 소녀였잖아. 이제 같이 다시 일어설 거고, 어떤 잡지 표지보다 아름다울 거라고 약속해.
 
-102. BIANCA: Eu quero acreditar. A delegada disse que a gente vai testemunhar na mesma sala, com advogados, e que a Justiça vai poder usar o que a gente contar para ajudar muitas outras meninas. Eu tenho medo, mas eu estou decidida.
+132. BIANCA: Eu quero acreditar. A delegada disse que a gente vai testemunhar na mesma sala, com advogados, e que a Justiça vai poder usar o que a gente contar para ajudar muitas outras meninas. Eu tenho medo, mas eu estou decidida.
      비앙카: 믿고 싶어. 경감님이 우리가 같은 방에서 변호사와 함께 증언하고, 우리 말이 다른 많은 소녀를 돕는 데 쓰일 거라고 했어. 무섭지만 결심했어.
 
-103. LEILANI: Eu também. Sabe, eu liguei para a minha mãe hoje, com a delegada do lado. Ela chorou, eu chorei, a delegada chorou um pouquinho também, mas fingiu que era alergia. A minha mãe disse que vai rezar mais um terço por nós duas.
+133. LEILANI: Eu também. Sabe, eu liguei para a minha mãe hoje, com a delegada do lado. Ela chorou, eu chorei, a delegada chorou um pouquinho também, mas fingiu que era alergia. A minha mãe disse que vai rezar mais um terço por nós duas.
      레일라니: 나도 그래. 있잖아, 오늘 경감님이 옆에 있는 상태에서 엄마에게 전화했어. 엄마가 울고 나도 울고 경감님도 조금 우셨는데 알레르기인 척하셨어. 엄마가 우리 둘을 위해 묵주기도를 한 번 더 하겠대.
 
-104. BIANCA: Que lindo. A minha avó está internada, mas eu já pedi à delegada que a coloque sob proteção também, porque eu tenho medo de que o Rodrigo vá atrás dela. Eu sinto que, depois de tanto tempo, finalmente estou fazendo uma coisa certa.
+134. BIANCA: Que lindo. A minha avó está internada, mas eu já pedi à delegada que a coloque sob proteção também, porque eu tenho medo de que o Rodrigo vá atrás dela. Eu sinto que, depois de tanto tempo, finalmente estou fazendo uma coisa certa.
      비앙카: 아름다워. 할머니는 입원해 계시지만 경감님께 할머니도 보호해 달라고 부탁했어, 로드리구가 할머니를 찾아갈까 봐 무서워서. 오랜 시간이 지나 마침내 옳은 일을 하고 있다고 느껴.
 
-105. KAIO: Desculpem interromper o reencontro, mas eu preciso dizer uma coisa. Vocês duas foram mais corajosas do que muitos homens que eu conheço. E eu estou aqui para dizer que o caso de vocês, o de hoje, vai ser lembrado em Brasília como o momento em que as peças se encaixaram.
+135. KAIO: Desculpem interromper o reencontro, mas eu preciso dizer uma coisa. Vocês duas foram mais corajosas do que muitos homens que eu conheço. E eu estou aqui para dizer que o caso de vocês, o de hoje, vai ser lembrado em Brasília como o momento em que as peças se encaixaram.
      카이우: 재회를 방해해서 미안하지만 말할 게 있어요. 두 사람은 제가 아는 많은 남자보다 용감했어요. 그리고 오늘의 두 분 사건이 브라질리아에서 조각이 맞춰진 순간으로 기억될 거라고 말하러 왔어요.
 
-106. LEILANI: Você é muito gentil, Kaio. Mas a gente ainda tem o depoimento, a audiência e o julgamento pela frente. Eu me sinto como quem acabou de atravessar um rio e ainda tem a montanha para subir.
+136. LEILANI: Você é muito gentil, Kaio. Mas a gente ainda tem o depoimento, a audiência e o julgamento pela frente. Eu me sinto como quem acabou de atravessar um rio e ainda tem a montanha para subir.
      레일라니: 너무 친절해요, 카이우. 하지만 진술과 심문과 재판이 남았어요. 막 강을 건넜는데 아직 올라갈 산이 있는 기분이에요.
 
-107. BIANCA: Mas agora eu não estou sozinha. Eu tenho você, a Leilani, a delegada e o Kaio. Pela primeira vez em muito tempo, eu sinto que alguém vai me ouvir de verdade. Isso já vale tudo.
+137. BIANCA: Mas agora eu não estou sozinha. Eu tenho você, a Leilani, a delegada e o Kaio. Pela primeira vez em muito tempo, eu sinto que alguém vai me ouvir de verdade. Isso já vale tudo.
      비앙카: 하지만 이제 혼자가 아니에요. 당신, 레일라니, 경감님, 카이우가 있어요. 오랜만에 처음으로 누군가 진짜 제 말을 들을 거라고 느껴요. 그것만으로도 모든 가치가 있어요.
 
-108. KAIO: E eu vou estar presente em cada audiência, mesmo que de longe. Prometo que ninguém vai tentar assustar vocês sem eu saber. Agora descansem, que amanhã começa a parte mais longa, que é contar tudo, com paciência, do começo ao fim.
+138. KAIO: E eu vou estar presente em cada audiência, mesmo que de longe. Prometo que ninguém vai tentar assustar vocês sem eu saber. Agora descansem, que amanhã começa a parte mais longa, que é contar tudo, com paciência, do começo ao fim.
      카이우: 그리고 멀리서라도 모든 심문에 함께 있겠습니다. 제가 모르는 채로 두 분을 접주려는 사람은 없을 거라고 약속해요. 이제 쉬세요, 내일부터 가장 긴 부분, 처음부터 끝까지 참을성 있게 모두 이야기하는 일이 시작됩니다.
 
 
-### 장면 10 — 상파울루 에이전시 앞 거리와 벨렝, 다음 날 오전 10시 40분 (로드리구의 체포 소식)
-109. SIMONE: Senhor Kaio, boas notícias e uma observação. O senhor Rodrigo Salgado foi preso hoje às dez horas em ponto, na porta da Agência Aurora, quando aguardava a Bianca que não chegou. Ele estava com o celular na mão e com a minha equipe a quinze metros.
+### 장면 11 — 상파울루 에이전시 앞 거리와 벨렝, 다음 날 오전 10시 40분 (로드리구의 체포 소식)
+139. SIMONE: Senhor Kaio, boas notícias e uma observação. O senhor Rodrigo Salgado foi preso hoje às dez horas em ponto, na porta da Agência Aurora, quando aguardava a Bianca que não chegou. Ele estava com o celular na mão e com a minha equipe a quinze metros.
      시모니: 카이우 씨, 좋은 소식과 한 가지 소견입니다. 로드리구 살가두 씨가 오늘 열 시 정각 아우로라 에이전시 문 앞에서 체포됐습니다, 오지 않을 비앙카를 기다리다가요. 휴대폰을 든 채 우리 팀이 십오 미터 거리에 있었습니다.
 
-110. KAIO: Que alívio, delegada. E como ele reagiu? Eu conheço o Rodrigo: ele é um homem de muita fala, mas de pouca coragem, e eu imagino que ele começou a chorar ou a negociar em menos de um minuto.
+140. KAIO: Que alívio, delegada. E como ele reagiu? Eu conheço o Rodrigo: ele é um homem de muita fala, mas de pouca coragem, e eu imagino que ele começou a chorar ou a negociar em menos de um minuto.
      카이우: 다행입니다, 경감님. 반응은 어땠나요? 저는 로드리구를 압니다. 말은 많지만 용기는 적어서 일 분도 안 돼 울거나 협상을 시작했을 것 같습니다.
 
-111. SIMONE: O senhor acertou. Ele pediu um advogado, e em quinze minutos ofereceu entregar a lista de políticos em troca de um acordo. Eu disse que a lista a gente já tem, graças à Bianca, e que ele pode oferecer outra coisa: o nome de quem recebe o dinheiro depois do câmbio.
+141. SIMONE: O senhor acertou. Ele pediu um advogado, e em quinze minutos ofereceu entregar a lista de políticos em troca de um acordo. Eu disse que a lista a gente já tem, graças à Bianca, e que ele pode oferecer outra coisa: o nome de quem recebe o dinheiro depois do câmbio.
      시모니: 맞히셨습니다. 변호사를 요구했고 십오 분 만에 정치인 명단을 넘기는 대가로 합의를 제안했어요. 명단은 비앙카 덕에 이미 있고, 환전소 이후에 돈을 받는 사람의 이름 같은 다른 걸 제안할 수 있다고 했습니다.
 
-112. KAIO: E ele aceitou? Porque se ele abrir o jogo, a gente pode chegar ao dono de verdade, ao que o seu Wanderlei chamou de dono do negócio. Eu ouvi essa expressão do próprio Wanderlei, e ela não me saiu da cabeça.
+142. KAIO: E ele aceitou? Porque se ele abrir o jogo, a gente pode chegar ao dono de verdade, ao que o seu Wanderlei chamou de dono do negócio. Eu ouvi essa expressão do próprio Wanderlei, e ela não me saiu da cabeça.
      카이우: 수락했나요? 그가 털어놓으면 완데를레이 씨가 사업 주인이라고 부른 진짜 주인에게 닿을 수 있습니다. 그 표현을 완데를레이에게서 직접 들었고 머리에서 떠나지 않았어요.
 
-113. SIMONE: Ainda não aceitou, mas ele está pensando, e quando um homem como o Rodrigo pensa na cela, geralmente chega à conclusão certa. O senhor Wanderlei, por sua vez, contratou três advogados, e eu aposto que ele vai ficar calado até alguém lhe dar uma razão para falar.
+143. SIMONE: Ainda não aceitou, mas ele está pensando, e quando um homem como o Rodrigo pensa na cela, geralmente chega à conclusão certa. O senhor Wanderlei, por sua vez, contratou três advogados, e eu aposto que ele vai ficar calado até alguém lhe dar uma razão para falar.
      시모니: 아직 수락하지 않았지만 생각 중이고, 로드리구 같은 사람이 감방에서 생각하면 보통 올바른 결론에 닿습니다. 완데를레이 씨는 변호사 세 명을 선임했고 말할 이유를 누가 주기 전까지 입을 다물 겁니다.
 
-114. KAIO: E o deputado estadual, delegada? As fotos e as ameaças de extorsão que a Bianca documentou. A senhora acha que a Procuradoria vai autorizar a investigação sem demora?
+144. KAIO: E o deputado estadual, delegada? As fotos e as ameaças de extorsão que a Bianca documentou. A senhora acha que a Procuradoria vai autorizar a investigação sem demora?
      카이우: 주 의원은요, 경감님? 비앙카가 기록한 사진과 갈취 협박이요. 검찰이 지체 없이 수사를 승인할 것 같습니까?
 
-115. SIMONE: Vai, senhor Kaio, porque o material é forte e as duas testemunhas são muito consistentes. Mas eu tenho que ser realista: é um caso político, e os casos políticos são lentos. Eu acho que a gente vai precisar de paciência, e de mais algumas provas.
+145. SIMONE: Vai, senhor Kaio, porque o material é forte e as duas testemunhas são muito consistentes. Mas eu tenho que ser realista: é um caso político, e os casos políticos são lentos. Eu acho que a gente vai precisar de paciência, e de mais algumas provas.
      시모니: 그럴 겁니다, 카이우 씨, 자료가 강하고 두 증인이 아주 일관되니까요. 하지만 현실적이어야 합니다. 정치 사건이고 정치 사건은 느립니다. 인내와 몇 가지 증거가 더 필요할 겁니다.
 
-116. KAIO: Entendo, delegada. A gente também aprende a ter paciência nesse ofício, mesmo quando o coração quer correr. A senhora me avisa de qualquer novidade do Rodrigo, por favor? Eu tenho a sensação de que a próxima peça vem dele.
+146. KAIO: Entendo, delegada. A gente também aprende a ter paciência nesse ofício, mesmo quando o coração quer correr. A senhora me avisa de qualquer novidade do Rodrigo, por favor? Eu tenho a sensação de que a próxima peça vem dele.
      카이우: 이해합니다, 경감님. 마음이 달려가고 싶어도 이 직업에서는 인내를 배웁니다. 로드리구에 대한 새 소식은 꼭 알려 주시겠어요? 다음 조각이 그에게서 나올 것 같은 느낌입니다.
 
-117. SIMONE: Aviso, sim. E, senhor Kaio, um último ponto, de colega para colega: a Bianca e a Leilani só chegaram aqui porque alguém foi até elas. Esse alguém foi o senhor. Eu não vou esquecer isso, e elas também não.
+147. SIMONE: Aviso, sim. E, senhor Kaio, um último ponto, de colega para colega: a Bianca e a Leilani só chegaram aqui porque alguém foi até elas. Esse alguém foi o senhor. Eu não vou esquecer isso, e elas também não.
      시모니: 알려 드리겠습니다. 그리고 카이우 씨, 동료로서 마지막 말씀입니다. 비앙카와 레일라니가 여기까지 온 건 누군가 찾아갔기 때문이고 그 사람이 당신이었습니다. 저는 잊지 않을 것이고 두 사람도 그럴 겁니다.
 
-118. KAIO: Obrigado, delegada. Mas o crédito é de todo mundo: do capitão Beto, da dona Diva, do Tadeu, da chefe e, principalmente, das duas moças. Elas é que tiveram que dizer sim, e dizer sim foi a parte mais difícil.
+148. KAIO: Obrigado, delegada. Mas o crédito é de todo mundo: do capitão Beto, da dona Diva, do Tadeu, da chefe e, principalmente, das duas moças. Elas é que tiveram que dizer sim, e dizer sim foi a parte mais difícil.
      카이우: 감사합니다, 경감님. 하지만 공은 모두의 것입니다. 베투 선장님, 지바 아주머니, 타데우, 팀장님, 그리고 무엇보다 두 아가씨요. 예라고 말해야 했던 건 그들이었고 그게 가장 어려운 부분이었습니다.
 
 
-### 장면 11 — 벨렝 호텔 방과 화상 연결, 밤 10시 (시즌의 끝, 카이우와 엘레나, 타데우)
-119. HELENA: Kaio, eu li o auto de apreensão que a delegada mandou. A pasta preta está sob custódia, a caderneta da Bianca foi lacrada, e o depoimento das duas bate em todos os pontos. Parabéns, uai. Você fez o que eu pedi e ainda um pouco mais.
+### 장면 12 — 벨렝 호텔 방과 화상 연결, 밤 10시 (시즌의 끝, 카이우와 엘레나, 타데우)
+149. HELENA: Kaio, eu li o auto de apreensão que a delegada mandou. A pasta preta está sob custódia, a caderneta da Bianca foi lacrada, e o depoimento das duas bate em todos os pontos. Parabéns, uai. Você fez o que eu pedi e ainda um pouco mais.
      엘레나: 카이우, 경감님이 보낸 압수 조서를 읽었어. 검은 서류철은 보관 중이고 비앙카의 수첩은 봉인됐고 두 사람의 진술은 모든 점에서 맞아. 축하해. 내가 요청한 걸 해냈고 조금 더 했어.
 
-120. KAIO: Obrigado, chefe. Mas eu confesso que fico com o coração apertado. A Bianca e a Leilani sofreram por anos, e nós só chegamos agora. Se a gente tivesse chegado antes, talvez muita coisa fosse diferente.
+150. KAIO: Obrigado, chefe. Mas eu confesso que fico com o coração apertado. A Bianca e a Leilani sofreram por anos, e nós só chegamos agora. Se a gente tivesse chegado antes, talvez muita coisa fosse diferente.
      카이우: 감사합니다, 팀장님. 하지만 가슴이 먹먹하다는 걸 고백합니다. 비앙카와 레일라니는 몇 년을 고통받았는데 우리는 이제야 왔어요. 더 일찍 왔다면 많은 게 달랐을 겁니다.
 
-121. HELENA: Eu entendo, mas lembre: a gente chega quando consegue e faz o que dá. O que importa é que as duas estão seguras e que a rede foi exposta. Isso nunca vem à tona sozinho, alguém tem que puxar o fio, e foi você.
+151. HELENA: Eu entendo, mas lembre: a gente chega quando consegue e faz o que dá. O que importa é que as duas estão seguras e que a rede foi exposta. Isso nunca vem à tona sozinho, alguém tem que puxar o fio, e foi você.
      엘레나: 이해하지만 기억해, 우리는 할 수 있을 때 와서 할 수 있는 걸 해. 중요한 건 두 사람이 안전하고 망이 드러났다는 거야. 이런 건 저절로 수면 위로 오르지 않아, 누군가 실을 당겨야 하고 그게 당신이었어.
 
-122. TADEU: E tem mais, chefe, Kaio: eu acabei de receber uma coisa da perícia. A pasta preta tem, no verso, uma folha com uma lista de contas e de datas, e uma delas aponta para uma empresa de petróleo no Maranhão, que movimentou dinheiro com a Terra Nova nos últimos três anos.
+152. TADEU: E tem mais, chefe, Kaio: eu acabei de receber uma coisa da perícia. A pasta preta tem, no verso, uma folha com uma lista de contas e de datas, e uma delas aponta para uma empresa de petróleo no Maranhão, que movimentou dinheiro com a Terra Nova nos últimos três anos.
      타데우: 그리고 더 있어요, 팀장님, 카이우. 감정에서 방금 받았는데 검은 서류철 뒷면에 계좌와 날짜 목록이 있고, 그중 하나가 지난 삼 년간 테라 노바와 돈을 움직인 마라냥의 석유 회사를 가리켜요.
 
-123. KAIO: Maranhão? Então esse câmbio e essa agência eram só um dos braços. A rede é muito maior, e o dinheiro do ouro sai do Pará e vai parar em petróleo, em madeira e talvez em outra coisa que a gente ainda não imagina.
+153. KAIO: Maranhão? Então esse câmbio e essa agência eram só um dos braços. A rede é muito maior, e o dinheiro do ouro sai do Pará e vai parar em petróleo, em madeira e talvez em outra coisa que a gente ainda não imagina.
      카이우: 마라냥? 그럼 이 환전소와 에이전시는 팔 하나일 뿐이었네. 망은 훨씬 크고 금 돈이 파라에서 나가 석유와 목재, 아직 상상 못 한 다른 것으로 흘러가는구나.
 
-124. HELENA: Exatamente. É por isso que eu quero que, a partir de amanhã, a gente mude a pergunta. Em vez de perguntar quem sujou o ouro, a gente pergunta para onde o dinheiro vai. Esse vai ser o fio que a gente vai seguir.
+154. HELENA: Exatamente. É por isso que eu quero que, a partir de amanhã, a gente mude a pergunta. Em vez de perguntar quem sujou o ouro, a gente pergunta para onde o dinheiro vai. Esse vai ser o fio que a gente vai seguir.
      엘레나: 맞아. 그래서 내일부터 질문을 바꾸고 싶어. 누가 금을 더럽혔는지가 아니라 돈이 어디로 가는지 묻는 거야. 그게 우리가 따라갈 실이야.
 
-125. TADEU: Eu já tenho uma doutora de contabilidade forense em mente, chefe, uma mulher do Maranhão que trabalha com rastreio de fatura. A senhora quer que eu entre em contato?
+155. TADEU: Eu já tenho uma doutora de contabilidade forense em mente, chefe, uma mulher do Maranhão que trabalha com rastreio de fatura. A senhora quer que eu entre em contato?
      타데우: 이미 마음에 둔 포렌식 회계 박사가 있어요, 팀장님. 송장 추적을 하는 마라냥 출신 여성이에요. 연락할까요?
 
-126. HELENA: Entre em contato, mas com cautela. Eu não quero mais ninguém sabendo antes da hora. Kaio, você volta amanhã para Brasília com a pasta, e a gente conversa pessoalmente. Hoje você descansa e dorme.
+156. HELENA: Entre em contato, mas com cautela. Eu não quero mais ninguém sabendo antes da hora. Kaio, você volta amanhã para Brasília com a pasta, e a gente conversa pessoalmente. Hoje você descansa e dorme.
      엘레나: 조심스럽게 연락해. 때가 되기 전에는 아무도 알면 안 돼. 카이우, 내일 서류철과 함께 브라질리아로 돌아와서 직접 이야기하자. 오늘은 쉬고 자.
 
-127. KAIO: Entendido, chefe. Só uma última coisa: a Bianca me fez uma pergunta hoje, na igreja, e eu não soube responder. Ela perguntou se, depois de tudo, ela vai conseguir voltar a ter uma vida normal. Eu quis dizer que sim, mas eu não tenho certeza.
+157. KAIO: Entendido, chefe. Só uma última coisa: a Bianca me fez uma pergunta hoje, na igreja, e eu não soube responder. Ela perguntou se, depois de tudo, ela vai conseguir voltar a ter uma vida normal. Eu quis dizer que sim, mas eu não tenho certeza.
      카이우: 알겠습니다, 팀장님. 마지막 하나, 오늘 성당에서 비앙카가 질문했는데 대답을 못 했어요. 모든 일이 끝나면 평범한 삶으로 돌아갈 수 있겠냐고요. 그렇다고 말하고 싶었지만 확신이 없었어요.
 
-128. HELENA: Uma vida normal, talvez não, mas uma vida dela, sim. Isso a gente pode ajudar a construir, com proteção, trabalho e tempo. Você não fez a pergunta errada, você só ainda não tem toda a resposta, e ninguém tem.
+158. HELENA: Uma vida normal, talvez não, mas uma vida dela, sim. Isso a gente pode ajudar a construir, com proteção, trabalho e tempo. Você não fez a pergunta errada, você só ainda não tem toda a resposta, e ninguém tem.
      엘레나: 평범한 삶은 아닐지라도 자신의 삶은 가능해. 그건 보호와 일과 시간으로 함께 만들 수 있어. 질문을 잘못한 게 아니고 아직 답이 전부 없을 뿐이고 아무도 그렇지 않아.
 
-129. TADEU: Chefe, antes de desligar: o selo que está na capa da pasta, o desenho da árvore com as raízes, eu comparei com o selo de uma licença antiga do começo da carreira do Kaio. É parecido, mas o desenho tem uma pequena diferença na raiz do lado direito. Parece uma assinatura de quem desenhou.
+159. TADEU: Chefe, antes de desligar: o selo que está na capa da pasta, o desenho da árvore com as raízes, eu comparei com o selo de uma licença antiga do começo da carreira do Kaio. É parecido, mas o desenho tem uma pequena diferença na raiz do lado direito. Parece uma assinatura de quem desenhou.
      타데우: 팀장님, 끊기 전에요. 서류철 표지의 도장, 뿌리 달린 나무 그림을 카이우 경력 초기의 옛 허가서 도장과 비교했어요. 비슷하지만 오른쪽 뿌리에 작은 차이가 있어요. 그린 사람의 서명 같아요.
 
-130. HELENA: Então a gente tem um desenhista, e quem desenha o selo de uma rede dessas é quase sempre quem a criou. Isso é para a próxima temporada da nossa história, Tadeu. Por hoje, bom trabalho a todos.
+160. HELENA: Então a gente tem um desenhista, e quem desenha o selo de uma rede dessas é quase sempre quem a criou. Isso é para a próxima temporada da nossa história, Tadeu. Por hoje, bom trabalho a todos.
      엘레나: 그럼 그리는 사람이 있는 거고, 이런 망의 도장을 그린 사람은 거의 항상 그 망을 만든 사람이야. 그건 우리 이야기의 다음 시즌 몫이야, 타데우. 오늘은 모두 수고했어.
 
-131. KAIO: Boa noite, chefe. Boa noite, Tadeu. E obrigado por me aguentarem nesses dias. Amanhã eu levo a pasta e um pacote de tapioca para vocês dois, que a gente merece comemorar.
+161. KAIO: Boa noite, chefe. Boa noite, Tadeu. E obrigado por me aguentarem nesses dias. Amanhã eu levo a pasta e um pacote de tapioca para vocês dois, que a gente merece comemorar.
      카이우: 안녕히 주무세요, 팀장님. 잘 자, 타데우. 이 며칠 견뎌 줘서 고마워요. 내일 서류철과 두 분을 위한 타피오카 한 봉지를 가져갈게요, 축하할 자격이 있으니까요.
 
 
 ## 이번 화 메모 (낭독하지 않음)
+- 장면 7(공항 대기실): 비앙카의 휴대폰 봉인·증거 보관, 미렐라(에이전시 후배, 21세) 보호 명단 추가, 연락 담당 수사관 달바 지정, 구조 문장(옥수수 케이크)의 수신자 이전, 거리 두기(변호인의 신빙성 공격 대비)로 정보원 사후 관리를 보여 줌.
 - 복선: 환전소 고메스 이 필류스 ← 히우 솜브리우 지분회사 ← 파나마 라이스 네그라 펀드 ← 벨렝 등록 테라 노바 투자 S.A.(소유 확정, 서류·도장 대조로 위조 증명서 판별). 대리인 에레누 파셰쿠가 1부 광산 회사 위임장에도 서명(1부 연결). 완데를레이는 "얼굴"일 뿐이라고 인정하고 협력 가능성 시사. 검은 서류철 뒷면의 계좌 목록 중 마라냥 석유 회사(3부 "Siga o dinheiro" 연결). 서류철 도장 그림의 오른쪽 뿌리 차이는 "그린 사람의 서명"(최종 배후 단서, 구체 정체는 확정하지 않음). 비앙카가 증인 쪽으로 돌아섬, 레일라니와 재회. 주 의원 협박 사진은 수사 자료로 확보.
 - 다음 화(3부 1화)로 이어지는 끈: "돈이 어디로 가는지"를 묻는 새 질문, 마라냥 석유 회사, 포렌식 회계사 접촉.
