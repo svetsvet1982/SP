@@ -14,16 +14,11 @@
 - **a casa caiu** — 일이 들통나 끝장나다
 - **pôr a mão na massa** — 직접 팔 걷고 일하다
 - **dar a volta por cima** — 역경을 딛고 일어서다
-- **levar a melhor** — 이기다, 유리한 결과를 얻다
 - **bater de frente** — 정면으로 맞서다
 - **tirar o tapete** — 발판을 빼앗다, 기반을 무너뜨리다
-- **abrir o jogo** — 사실을 솔직히 털어놓다
 - **ficar de queixo caído** — 놀라 입이 떡 벌어지다
 - **ter a faca e o queijo na mão** — 모든 유리한 조건을 쥐고 있다
-- **cair no sono** — 잠들다
-- **ter o dedo em** — 관여하다(여기서는 "dedo de alguém" 개입)
-- **a ficha cair** — 비로소 깨닫다
-- **dar de ombros** — 어깨를 으쓱하며 무시하다
+- **cair a ficha** — 비로소 깨닫다
 
 ## 대본
 
