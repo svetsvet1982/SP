@@ -24,6 +24,10 @@
 - **trocar figurinhas** — 정보를 주고받다
 - **a olho nu** — 맨눈으로
 - **levar a sério** — 진지하게 받아들이다
+- **dar bandeira** — 티를 내다, 들키게 행동하다
+- **estar na mira** — 표적이 되어 있다, 주시당하다
+- **ganhar tempo** — 시간을 벌다
+- **não nascer ontem** — 어제 태어난 게 아니다, 만만치 않다
 
 ## 대본
 
@@ -348,100 +352,192 @@
 104. KAIO: Vai ficar, Bianca. Eu não posso prometer que vai ser fácil, mas prometo que você não está sozinha. E se alguém perguntar, nós só falamos de pimenta.
      카이우: 괜찮아질 거예요, 비앙카. 쉽다고 약속할 수는 없지만 혼자가 아니라고는 약속해요. 그리고 누가 물으면 우린 고추 얘기만 했어요.
 
-### 장면 10 — 농장 정원과 입구, 밤 8시 반 (신호와 철수, 다음 화 훅)
-105. TADEU: Kaio, atenção. Eu interceptei uma mensagem que o Rodrigo mandou há dois minutos para o Walter. Diz o seguinte: o homem de Belo Horizonte, confira de novo, a empresa não atende ao telefone.
+### 장면 10 — 농장 정원 호숫가와 나무 부두, 저녁 8시 넘어 (로드리구의 지시를 받은 비앙카의 끈질긴 접근과 카이우의 선, 그리고 미행 추적의 눈)
+105. BIANCA: Oi de novo, Carlos. Trouxe duas taças, porque o Rodrigo me disse que cliente de taça vazia é prejuízo para a casa. Olha para a varanda sem virar muito a cabeça: ele está no canto, perto da coluna, de braços cruzados, fingindo que conversa com o fotógrafo. Então sorri, por favor, que eu preciso parecer a mulher mais feliz do jardim.
+     비앙카: 또 만나네요, 카를루스. 로드리구가 빈 잔을 든 고객은 집의 손해라고 해서 잔을 두 개 가져왔어요. 고개를 많이 돌리지 말고 베란다를 봐요, 그가 기둥 옆 구석에서 팔짱을 끼고 사진사와 얘기하는 척하고 있어요. 그러니 웃어 줘요, 저는 정원에서 가장 행복한 여자처럼 보여야 하거든요.
+
+106. KAIO: Sorrindo, e com gosto, que é o jeito mais barato de enganar uma varanda inteira. Mas me diz uma coisa com a boca de quem comenta o vinho: ele te deu alguma instrução, ou só o olhar de dono? Eu pergunto porque o seu sorriso chegou uns dois segundos antes dos seus olhos, e isso me diz que você veio por ordem, não por vontade.
+     카이우: 웃고 있어요, 기꺼이요, 베란다 전체를 속이는 가장 싼 방법이니까요. 하지만 와인을 평하는 입으로 하나만 말해 줘요, 그가 지시를 했어요, 아니면 주인의 눈빛만 줬어요? 당신 미소가 눈보다 2초쯤 먼저 도착했으니 자발적이 아니라 명령으로 왔다는 얘기라서요.
+
+107. BIANCA: Você enxerga demais, e eu já não sei se isso me assusta ou me alivia. Ele me chamou num canto, a dois passos do bar, e disse: o Carlos é o cliente mais importante do mês, não larga dele até o brinde, e se ele for embora antes das nove, o desconto que eu te dei na dívida volta ao valor cheio. Eu ri e falei: claro, patrão, como se fosse um pedido de pão.
+     비앙카: 너무 잘 봐서 겁이 나는지 안심이 되는지 모르겠어요. 그가 바 두 걸음 옆 구석으로 불러서 말했어요, 카를루스는 이달 가장 중요한 고객이니 건배 때까지 떨어지지 말고, 9시 전에 그가 가면 네 빚의 할인을 원래 금액으로 되돌리겠다고요. 저는 빵 심부름이라도 되는 듯 웃으며 알겠다고, 사장님이라고 했어요.
+
+108. KAIO: Isso não é gentileza de anfitrião, Bianca, é coleira com laço de presente. Quem precisa ameaçar o preço de uma pessoa para ela ficar ao lado de um convidado não tem um negócio, tem uma jaula com música boa. Eu não vou te deixar pagar por isso, e a sua parte é fácil: finge que a minha companhia é um privilégio, e eu finjo que o privilégio é meu.
+     카이우: 그건 주인의 친절이 아니라 선물 리본 달린 목줄이에요, 비앙카. 사람의 몸값으로 협박해서 손님 곁에 두는 사람에겐 사업이 아니라 음악 좋은 우리가 있는 거예요. 당신이 대가를 치르게 두지 않을 거고, 당신 몫은 쉬워요, 제 곁이 특권인 척하면 제가 그 특권이 제 것인 척할게요.
+
+109. BIANCA: Então eu começo o espetáculo, e você me perdoa pelo exagero. Carlos, você está elegante hoje, de um jeito que não é de loja, é de pessoa que dorme tranquila, e eu nunca vi homem de reunião com os ombros assim, soltos. Todo mundo na varanda está de olho em você, e eu entendo por quê. Vem dançar comigo, que a banda tocou uma música lenta e o Rodrigo vai gostar de ver.
+     비앙카: 그럼 공연을 시작할게요, 과장해도 용서해요. 카를루스, 오늘 우아해요, 가게에서 산 우아함이 아니라 편히 자는 사람의 우아함이에요, 회의하는 남자가 이렇게 어깨가 풀린 건 처음 봤어요. 베란다의 모두가 당신을 보고 있고 이유를 알겠어요. 같이 춰요, 밴드가 느린 곡을 쳤고 로드리구가 보면 좋아할 거예요.
+
+110. KAIO: Eu aceito o elogio e recuso a dança, com todo o respeito, porque o meu pé esquerdo responde a processo em três estados e eu não quero ser processado também aqui. Proponho uma coisa melhor para o público da varanda: uma caminhada de negócios até o fim do píer, com taça na mão e testa franzida de quem fala de contrato. Quem olha de longe acha que a gente está fechando um acordo bonito.
+     카이우: 칭찬은 받고 춤은 정중히 사양할게요, 제 왼발이 세 개 주에서 소송 중인데 여기서까지 소송당하고 싶지 않거든요. 베란다 관객을 위해 더 좋은 걸 제안할게요, 잔을 들고 계약 얘기하는 사람처럼 이마를 찌푸린 채 부두 끝까지 업무 산책을 하는 거예요. 멀리서 보는 사람은 멋진 계약을 맺는 줄 알 거예요.
+
+111. BIANCA: Combinado, e vem pelo caminho do lago, que é o mais bonito e o mais iluminado, e olha só como o pôr do sol deixa a água cor de cobre. O Rodrigo adora quando um cliente vê a vista, ele diz que ninguém assina nada olhando para uma parede. Você se importa se eu pegar no seu braço? É só para a varanda ver que eu me sinto segura com você.
+     비앙카: 좋아요, 호수 길로 가요, 가장 예쁘고 가장 밝은 길이에요, 노을이 물을 구릿빛으로 물들이는 걸 보세요. 로드리구는 고객이 경치를 보는 걸 좋아해요, 벽을 보며 서명하는 사람은 없다고 하죠. 팔짱을 껴도 될까요? 베란다에서 제가 당신 곁에서 안전하게 느끼는 걸 보라는 것뿐이에요.
+
+112. KAIO: Pode, e o braço é emprestado só para o caminho, sem juros. Agora presta atenção, que eu vou te contar uma coisa da minha vida antiga de logística, enquanto a gente caminha de frente para o lago. Na fábrica, quando um caminhão leva carga cara, a transportadora não manda um carro atrás, manda três, e eles revezam: o primeiro vai à frente, o segundo atrás, o terceiro numa rua paralela, e quando o primeiro cansa de ser visto, ele sai e outro entra.
+     카이우: 되죠, 팔은 길에서만 빌려 드려요, 이자 없이요. 이제 집중해요, 호수를 보며 걷는 동안 제 옛 물류 시절 얘기를 해 줄게요. 공장에서 값비싼 화물을 실은 트럭이 가면 운송사는 차 한 대가 아니라 세 대를 붙여서 교대로 따라가요. 첫 번째는 앞, 두 번째는 뒤, 세 번째는 평행 도로에 있다가 첫 번째가 너무 눈에 띄면 빠지고 다른 차가 들어와요.
+
+113. BIANCA: Que história de caminhão romântica, Carlos, você sabe encantar uma mulher. Mas eu estou ouvindo, porque o seu tom mudou, ficou mais baixo. Você está me dizendo que alguém nos segue neste jardim, a trinta metros da casa, em plena festa? Eu sinto isso há dias, mas achei que era nervosismo de modelo, que olha o espelho demais.
+     비앙카: 아주 낭만적인 트럭 이야기네요, 카를루스, 여자를 홀리는 법을 아시네요. 하지만 듣고 있어요, 어조가 낮아졌으니까요. 이 정원에서, 집에서 30미터 떨어진 파티 한복판에서 누가 우리를 따라온다는 말이에요? 며칠째 그런 느낌이 있었는데 거울을 너무 보는 모델의 예민함인 줄 알았어요.
+
+114. KAIO: Não é nervosismo, é percepção, e a gente vai conferir sem virar o pescoço, usando o reflexo da sua taça, que é um espelhinho de graça. Regra um: quem segue bem mantém a distância e não olha direto. Regra dois: se você vê o mesmo rosto ou a mesma camisa em três lugares diferentes, não é coincidência. Olha: o homem de camisa cinza ao lado do cooler estava no bar quando a gente saiu, e agora mexe no gelo de um jeito que não esvazia nada.
+     카이우: 예민함이 아니라 감지예요, 고개를 돌리지 않고 확인할 거예요, 당신 잔의 반사를 쓰면 되죠, 공짜 작은 거울이에요. 1규칙, 잘 따라가는 사람은 거리를 두고 직접 보지 않아요. 2규칙, 같은 얼굴이나 같은 셔츠를 세 군데에서 보면 우연이 아니에요. 보세요, 쿨러 옆의 회색 셔츠 남자는 우리가 나올 때 바에 있었는데 이제 아무것도 비우지 않는 방식으로 얼음을 만지작거려요.
+
+115. BIANCA: O de camisa cinza é o Edinho, da segurança do Rodrigo, e eu juro que ele estava no bar. E a garçonete de colete preto que passou duas vezes com a mesma bandeja sem ninguém pegar nada? Meu Deus, Carlos, são dois, e eles trocam de lugar. Eu achava que o Rodrigo só me vigiava pelas câmeras da agência, e agora eu vejo que ele me tem na mira até no meio de uma música lenta.
+     비앙카: 회색 셔츠는 로드리구 경호팀의 에디뉴인데 바에 있었던 게 맞아요. 아무도 집어 가지 않는 같은 쟁반으로 두 번 지나간 검은 조끼 종업원은요? 세상에, 카를루스, 둘이고 자리를 바꿔요. 로드리구가 에이전시 카메라로만 날 감시하는 줄 알았는데 느린 곡 한가운데서도 날 표적으로 삼고 있네요.
+
+116. KAIO: E repara que eles não se escondem direito, e isso também é informação. Quem segue para descobrir o destino do alvo se esforça para não ser visto. Quem segue para intimidar quer ser visto, e quer que o alvo perceba que não está sozinho. O de camisa cinza e a garçonete não estão te investigando, Bianca, estão te lembrando de quem manda. Isso é pressão, não é vigilância, e quem confunde as duas cai na armadilha do medo.
+     카이우: 그리고 그들이 제대로 숨지 않는 점도 정보예요. 목적지를 알아내려고 따라가는 사람은 들키지 않으려 애써요. 겁주려고 따라가는 사람은 보이길 원하고 표적이 혼자가 아님을 알아채길 바라죠. 회색 셔츠와 종업원은 당신을 조사하는 게 아니라 누가 주인인지 상기시키는 거예요, 비앙카. 그건 감시가 아니라 압박이고 둘을 혼동하는 사람은 공포의 함정에 빠져요.
+
+117. BIANCA: Então eu passei meses com medo de uma sombra que queria exatamente isso, que eu tivesse medo. Que raiva, Carlos. Mas que alívio também, porque se é teatro, eu conheço o gênero. Dá para ler o roteiro, e eu sou boa de ler roteiro. Falando em roteiro, a minha segunda ordem é pior: o Rodrigo quer uma foto nossa, só nós dois, de pertinho, para o álbum da festa.
+     비앙카: 그러니까 저는 몇 달 동안 정확히 그걸 원하는 그림자, 제가 겁먹기를 원하는 그림자를 무서워했던 거네요. 화가 나요, 카를루스. 하지만 안심도 돼요, 연극이라면 그 장르를 아니까요. 대본을 읽을 수 있고 저는 대본을 잘 읽거든요. 대본 얘기가 나왔으니, 두 번째 명령이 더 나빠요, 로드리구가 우리 둘만 가까이 찍은 사진을 파티 앨범용으로 원해요.
+
+118. KAIO: Álbum de festa é um nome elegante para arquivo de pressão, e eu não nasci ontem. Foto a dois, só nós, de pertinho, eu não faço, e você me deve um riso por eu ter dito isso sem levantar a voz. A minha contraproposta é uma foto de grupo, com o lago ao fundo, com o Léo no clique e três ou quatro convidados do lado, porque foto de grupo conta uma história de negócio, e foto a dois conta uma história que não existe.
+     카이우: 파티 앨범은 압박 파일의 우아한 이름이고 저는 어제 태어난 사람이 아니에요. 우리 둘만 가까이 찍은 사진은 안 하고, 목소리를 높이지 않고 말한 걸 웃어 줘요. 제 역제안은 호수를 배경으로 레오가 찍고 손님 서넛이 곁에 있는 단체 사진이에요, 단체 사진은 사업 이야기를 하고 둘만의 사진은 존재하지 않는 이야기를 하니까요.
+
+119. BIANCA: Você fala como policial, sabia? Contraproposta, regras numeradas, camisa cinza, tudo com um jeito de quem já fez isso com alguém. Eu tenho uma tia que diz que homem demais organizado só pode ser militar, padre ou fiscal da prefeitura, e você, para mim, parece uma mistura dos três. Qual deles você é?
+     비앙카: 경찰처럼 말하는 거 알아요? 역제안, 번호 붙은 규칙, 회색 셔츠, 누군가와 이미 해 본 사람의 방식이에요. 이모가 말하길 너무 정리된 남자는 군인이거나 신부거나 시청 감독관뿐이라는데, 제게 당신은 셋의 혼합 같아요. 셋 중 누구예요?
+
+120. KAIO: Eu sou o quarto: gerente comercial de uma fábrica de bebidas em Minas, com onze anos de caminhão rastreado e um pesadelo de carga roubada que me ensinou o que eu sei. A minha sogra, essa sim, diz que eu pareço fiscal de supermercado, porque eu confiro até o troco de bala. Mas se um dia você decidir me chamar de policial, eu aceito, desde que seja um elogio.
+     카이우: 저는 네 번째예요, 미나스 음료 공장의 영업 매니저로 11년 동안 트럭을 추적했고 도난 화물의 악몽이 아는 걸 가르쳐 줬어요. 장모님이 오히려 저를 슈퍼마켓 감독관 같다고 하세요, 사탕 거스름돈까지 세거든요. 하지만 언젠가 경찰이라고 부르고 싶으면 칭찬일 때만 받아들일게요.
+
+121. BIANCA: Fica o elogio, então. Terceiro convite do dia, que é de ordem e de coração: depois da foto, você me leva até o fim do píer e a gente fica lá quando a música mudar, porque as pessoas da varanda gostam de ver duas silhuetas juntas contra a luz. Eu juro que é só uma silhueta, mas o Rodrigo conta silhuetas como outros contam dinheiro.
+     비앙카: 칭찬으로 남겨 두죠. 오늘 세 번째 초대예요, 명령이고 진심이기도 해요. 사진 뒤에 부두 끝까지 데려가 주고 음악이 바뀔 때 거기 머물러요, 베란다 사람들은 빛을 받은 두 실루엣이 함께 있는 걸 좋아하거든요. 단지 실루엣이라고 맹세하지만 로드리구는 다른 사람이 돈을 세듯 실루엣을 세요.
+
+122. KAIO: Então a gente vai ao fim do píer e fica o tempo de um assunto, sem encostar, com um metro de lago entre os dois, e eu entrego a silhueta mais profissional que o Rodrigo já viu. Só que eu escolho o assunto, e o assunto é o seguinte: se ele te mandar de novo, você usa a frase aqui, a conversa está difícil, o Carlos é muito exigente com contrato, e você sai ganhando tempo e ainda elogia o cliente.
+     카이우: 그럼 부두 끝으로 가서 한 주제만큼만 머물고, 몸이 닿지 않게 호수 1미터를 사이에 둘 거예요, 로드리구가 본 가장 전문적인 실루엣을 드릴게요. 다만 주제는 제가 고르고 그건 이거예요. 그가 또 보내면 여기 문구를 써요, 협상이 어렵고 카를루스가 계약에 아주 까다로워요라고요, 그러면 시간을 벌고 고객도 칭찬하는 셈이에요.
+
+123. BIANCA: Que frase boa, e que elegante você é para recusar sem ofender. Eu nunca tive um cliente que recusasse tão bem, e olha que eu tive muitos que recusavam mal. Posso confessar que eu me preparei para o pior hoje? Eu ensaiei no espelho três jeitos de insistir, e agora eu percebo que nenhum deles serve para você.
+     비앙카: 아주 좋은 문구고 기분 상하지 않게 거절하는 당신이 우아하네요. 이렇게 잘 거절하는 고객은 처음인데, 못 거절하는 사람은 많았어요. 오늘 최악을 대비했다고 고백해도 될까요? 거울 앞에서 끈질기게 구는 방법 세 가지를 연습했는데 지금 보니 당신에겐 하나도 안 통하네요.
+
+124. KAIO: Então a gente aproveita o ensaio, e você usa os três jeitos na varanda, com o público certo, que é o Edinho e a garçonete. Eles precisam ver a cena inteira, de preferência com um pouco de drama e uma gargalhada no meio, para levar ao Rodrigo o relatório que ele quer ouvir. Dar bandeira, aqui, é a nossa melhor ferramenta: a gente mostra o que ele espera e esconde o que ele não pode saber.
+     카이우: 그러면 연습을 활용해요, 세 방법을 베란다에서 정확한 관객인 에디뉴와 종업원 앞에서 써요. 그들이 장면 전체를 봐야 하고 가능하면 드라마와 중간의 폭소가 있어서 로드리구가 듣고 싶은 보고를 가져가게요. 여기서는 티를 내는 것이 우리의 최고 도구예요, 그가 기대하는 걸 보여 주고 알면 안 되는 걸 숨기는 거죠.
+
+125. BIANCA: Entendi, a cena vira escudo. Mas, Carlos, e se ele me mandar insistir mais? Se ele disser que eu devo ficar com você a noite inteira, que eu devo te acompanhar até o hotel, que a minha dívida depende disso? Eu fico sem saber o que fazer, porque do outro lado dessa dívida estão a minha mãe e a minha irmã.
+     비앙카: 알겠어요, 장면이 방패가 되는군요. 하지만 카를루스, 그가 더 끈질기게 하라고 하면요? 밤새 당신과 있으라고, 호텔까지 따라가라고, 내 빚이 거기에 달렸다고 하면요? 어찌할 바를 몰라요, 그 빚 반대편에 엄마와 여동생이 있으니까요.
+
+126. KAIO: Aí você responde que está cansada e que o cliente é de hotel com horário, e eu garanto que a minha agenda amanhã começa cedo, o que é verdade. Mas, mais importante, não dependa de uma resposta só. Se ele apertar, derruba a taça perto de mim, aqui no jardim, que é um barulho bonito e dá confusão boa: garçom corre, gente olha, e a gente tem desculpa para sair de cena sem precisar de explicação.
+     카이우: 그땐 피곤하고 고객은 시간표가 있는 호텔 사람이라고 답하세요, 제 내일 일정이 일찍 시작하는 것도 사실이에요. 하지만 더 중요한 건 한 가지 답에만 의존하지 말라는 거예요. 그가 압박하면 정원에서 내 옆에서 잔을 떨어뜨리세요, 소리도 예쁘고 좋은 소란이 생겨요. 종업원이 뛰어오고 사람들이 보고 설명 없이 장면을 빠져나갈 핑계가 생겨요.
+
+127. BIANCA: Derrubar taça eu sei fazer, derrubei uma num desfile em Milão e fui xingada em três idiomas. Se eu fizer isso, você me promete que não olha para o chão, olha para mim, e diz que não foi nada? Eu preciso de alguém que olhe para mim e não para o prejuízo.
+     비앙카: 잔 떨어뜨리는 건 할 줄 알아요, 밀라노 런웨이에서 하나 깨서 세 나라 말로 욕을 먹었거든요. 그러면 바닥을 보지 말고 저를 보며 괜찮다고 말해 줄 거라고 약속해요? 손해가 아니라 저를 보는 사람이 필요해요.
+
+128. KAIO: Prometo, e acrescento: depois do estrondo, eu pergunto se você se cortou, e eu pego a sua mão para ver, que é um gesto de educação, não de convite. A diferença entre os dois, Bianca, está na pergunta que vem junto: eu pergunto como você está, não o que você me deve. Agora a gente volta para a varanda, só que por outro lado do gramado, e olha o que acontece com os dois que nos seguem.
+     카이우: 약속하고 덧붙일게요, 쾅 소리가 나면 베였는지 묻고 손을 잡아 보겠어요, 예의지 초대가 아니에요. 둘의 차이는 함께 오는 질문에 있어요, 비앙카, 저는 당신이 어떤지 묻지 당신이 제게 뭘 빚졌는지 묻지 않아요. 이제 베란다로 돌아가는데 잔디 반대편으로 가요, 우리를 따르는 두 사람에게 무슨 일이 생기는지 보세요.
+
+129. BIANCA: Estamos mudando de lado, e... o Edinho largou o cooler e foi andando para a churrasqueira, bem na diagonal, sem olhar para a gente. A garçonete trocou de bandeja e subiu os degraus da varanda, e agora é um moço de colete que vem pela esquerda. É um revezamento perfeito, igual ao seu caminhão! Eu quase aplaudo, e ao mesmo tempo eu quero vomitar.
+     비앙카: 쪽을 바꾸고 있는데… 에디뉴가 쿨러를 놓고 우리를 보지 않은 채 대각선으로 바비큐장으로 가네요. 종업원은 쟁반을 바꾸고 베란다 계단을 올라갔고 이제 조끼 입은 청년이 왼쪽에서 와요. 완벽한 교대예요, 당신 트럭과 똑같아요! 박수 치고 싶고 동시에 토할 것 같아요.
+
+130. KAIO: Agora você viu como é, e quem sabe ver deixa de ter medo do invisível. O ponto fraco desse revezamento é o gargalo: o gramado aqui é aberto e só tem duas passagens, a do lago e a da churrasqueira, então qualquer pessoa que passe duas vezes por elas deixa um carimbo na sua memória. A cidade, e esta chácara, é feita de gargalos, e quem os conhece vence quem corre atrás.
+     카이우: 이제 어떤 건지 봤고, 볼 줄 아는 사람은 보이지 않는 것을 덜 무서워해요. 이 교대의 약점은 병목이에요, 여긴 잔디가 열려 있고 통로가 호수 쪽과 바비큐 쪽 둘뿐이라 거기를 두 번 지나는 사람은 모두 당신 기억에 도장을 남겨요. 도시도, 이 농장도 병목으로 이루어져 있고 그걸 아는 사람이 쫓아오는 사람을 이겨요.
+
+131. BIANCA: O Rodrigo mandou ainda uma terceira coisa, a última, e eu guardei para agora: que eu te convide para um jantar em São Paulo na semana que vem, um jantar para três, e que eu faça você dizer sim antes do brinde. Eu estou te pedindo isso por obrigação, mas eu também estou te pedindo porque, não sei, eu me sinto menos sozinha quando você responde.
+     비앙카: 로드리구가 세 번째, 마지막 지시를 더 했고 지금을 위해 아껴 뒀어요. 다음 주 상파울루에서 세 명이 하는 저녁 식사에 당신을 초대하고 건배 전에 승낙하게 만들라는 거예요. 의무라서 부탁하는 거지만 어쩐지 당신이 답해 주면 덜 외로워서도 부탁해요.
+
+132. KAIO: Então a resposta é sim, e o sim é para um jantar de três, com o Rodrigo sentado na mesa, porque ele adora ser o centro e é muito mais fácil vigiar quem se acha o centro. Você escolhe o restaurante, e eu escolho a cadeira, a que dá para a porta, como bom filho de carioca com mania de saída. E o sim vem com uma condição: você se alimenta direito antes, que eu não aceito jantar com ninguém de estômago vazio e coração apertado.
+     카이우: 그럼 답은 예스이고 로드리구가 테이블에 앉는 세 명의 저녁입니다, 그는 중심이 되길 좋아하고 자기를 중심이라 믿는 사람을 감시하는 게 훨씬 쉬워요. 식당은 당신이 고르고 의자는 제가 고르는데, 출구 집착이 있는 카리오카의 아들답게 문 쪽 자리예요. 그리고 조건이 하나 있어요, 그 전에 잘 먹어요, 빈속에 마음이 졸인 사람과는 식사 안 하거든요.
+
+133. BIANCA: Fechado, e eu vou rir alto quando a gente passar pela varanda, que é a parte do espetáculo que eu faço de olhos fechados. Eu encosto no seu braço duas vezes, dou um tapinha no seu ombro e digo para o Rodrigo que você é duro na negociação, mas gentil na mesa. Se eu estiver exagerando, você faz uma careta, que eu entendo o sinal.
+     비앙카: 확정이에요, 베란다를 지날 때 크게 웃을게요, 눈 감고도 하는 공연 부분이에요. 팔에 두 번 기대고 어깨를 툭 치고 로드리구에게 당신이 협상에선 단단하고 식탁에선 다정하다고 말할게요. 과장하면 찡그려 줘요, 신호로 알아들을게요.
+
+134. KAIO: Fechado também, e eu fico um minuto sozinho no jardim antes de entrar para o brinde, com a cara de quem pensa em vídeo de campanha. Você sobe e vai buscar aquele churrasco, e se alguém perguntar do Carlos, diz que ele foi olhar o lago, porque cliente que olha o lago é cliente que está gostando. E, Bianca, obrigado por me ter contado das ordens: hoje você foi a melhor testemunha que esse jardim podia ter.
+     카이우: 저도 확정이고 건배 전에 정원에서 1분 혼자 캠페인 영상을 생각하는 얼굴로 있을게요. 당신은 올라가서 그 바비큐를 가져와요, 카를루스를 묻는 사람이 있으면 호수를 보러 갔다고 해요, 호수를 보는 고객은 마음에 들어 하는 고객이니까요. 그리고 비앙카, 지시를 말해 줘서 고마워요, 오늘 당신은 이 정원이 가질 수 있는 최고의 증인이었어요.
+
+### 장면 11 — 농장 정원과 입구, 밤 8시 반 (신호와 철수, 다음 화 훅)
+135. TADEU: Kaio, atenção. Eu interceptei uma mensagem que o Rodrigo mandou há dois minutos para o Walter. Diz o seguinte: o homem de Belo Horizonte, confira de novo, a empresa não atende ao telefone.
      타데우: 카이우, 주의해요. 로드리구가 2분 전 월테르에게 보낸 메시지를 가로챘어요. 내용은 이래요. 벨루오리존치 사람, 다시 확인해, 회사가 전화를 안 받아.
 
-106. KAIO: A empresa não atende ao telefone? Mas a moça do número que você me deu devia atender. Tadeu, isso foi erro nosso, ou ele ligou no horário em que ela estava fora?
+136. KAIO: A empresa não atende ao telefone? Mas a moça do número que você me deu devia atender. Tadeu, isso foi erro nosso, ou ele ligou no horário em que ela estava fora?
      카이우: 회사가 전화를 안 받는다고요? 당신이 준 번호의 직원은 받아야 하는데요. 타데우, 우리 실수예요, 아니면 그녀가 자리를 비운 시간에 건 건가요?
 
-107. TADEU: Eu estou conferindo agora, mermão. Pode ter sido um problema de linha, mas pode ser que o Rodrigo queira mesmo te testar. Se ele ligar de novo e ninguém atender, ele vai achar que o Carlos Andrade não existe.
+137. TADEU: Eu estou conferindo agora, mermão. Pode ter sido um problema de linha, mas pode ser que o Rodrigo queira mesmo te testar. Se ele ligar de novo e ninguém atender, ele vai achar que o Carlos Andrade não existe.
      타데우: 지금 확인하고 있어요, 친구. 회선 문제일 수도, 로드리구가 정말 시험하는 걸 수도 있어요. 다시 걸어서 아무도 안 받으면 카를루스 안드라지가 존재하지 않는다고 생각할 거예요.
 
-108. HELENA: Kaio, aqui é a Helena. A decisão é sua, mas a minha recomendação é clara: saia agora, enquanto ainda parece natural. Você já tem o áudio do deputado e a localização da chácara. A casa de baixo nós investigamos depois, com apoio da polícia.
+138. HELENA: Kaio, aqui é a Helena. A decisão é sua, mas a minha recomendação é clara: saia agora, enquanto ainda parece natural. Você já tem o áudio do deputado e a localização da chácara. A casa de baixo nós investigamos depois, com apoio da polícia.
      엘레나: 카이우, 엘레나예요. 결정은 당신 몫이지만 제 권고는 분명해요. 아직 자연스러울 때 지금 나와요. 의원의 음성과 농장 위치는 확보했어요. 아래채는 나중에 경찰의 지원으로 조사해요.
 
-109. KAIO: Entendido, chefe. Mas se eu sair agora, a Bianca fica sozinha com o Rodrigo, e se ele perceber que eu era uma farsa, ela pode pagar por isso. Eu preciso de alguns minutos para tirá-la de lá de uma forma natural.
+139. KAIO: Entendido, chefe. Mas se eu sair agora, a Bianca fica sozinha com o Rodrigo, e se ele perceber que eu era uma farsa, ela pode pagar por isso. Eu preciso de alguns minutos para tirá-la de lá de uma forma natural.
      카이우: 알겠어요, 팀장님. 하지만 지금 나가면 비앙카가 로드리구와 단둘이 남고, 그가 제가 가짜였음을 알아채면 그녀가 대가를 치를 수 있어요. 자연스럽게 그녀를 빼낼 몇 분이 필요해요.
 
-110. HELENA: Você tem cinco minutos, e nem um a mais. Use a palavra de segurança no primeiro sinal de perigo, e a equipe vai buscá-lo em quinze minutos. Não tente ser herói.
+140. HELENA: Você tem cinco minutos, e nem um a mais. Use a palavra de segurança no primeiro sinal de perigo, e a equipe vai buscá-lo em quinze minutos. Não tente ser herói.
      엘레나: 5분이 있어요, 한 분도 더는 안 돼요. 위험의 첫 신호에 안전 단어를 쓰면 팀이 15분 안에 데리러 가요. 영웅이 되려 하지 마요.
 
-111. RODRIGO: Carlos, você está aí! Eu te procurei na varanda, e o Walter me disse que você tinha vindo ao jardim. Está tudo bem? Você parece pensativo.
+141. RODRIGO: Carlos, você está aí! Eu te procurei na varanda, e o Walter me disse que você tinha vindo ao jardim. Está tudo bem? Você parece pensativo.
      로드리구: 카를루스, 여기 있었네요! 베란다에서 찾았는데 월테르가 정원에 갔다고 해서요. 괜찮아요? 생각에 잠긴 것 같아요.
 
-112. KAIO: Tudo ótimo, Rodrigo. Eu estava admirando o lago e pensando na campanha. Eu tive uma ideia: um vídeo filmado aqui, ao pôr do sol, com os produtos na mesa. Seria lindo, e a minha diretoria ia adorar.
+142. KAIO: Tudo ótimo, Rodrigo. Eu estava admirando o lago e pensando na campanha. Eu tive uma ideia: um vídeo filmado aqui, ao pôr do sol, com os produtos na mesa. Seria lindo, e a minha diretoria ia adorar.
      카이우: 아주 좋아요, 로드리구. 호수를 감상하며 캠페인을 생각했어요. 아이디어가 떠올랐어요. 여기서 해 질 녘에 테이블 위에 제품을 놓고 찍는 영상이요. 아름다울 것이고 이사회가 좋아할 거예요.
 
-113. RODRIGO: Que bom ouvir isso! Eu gosto de cliente que pensa em imagem. Olha, eu preciso confirmar uma coisinha com você, rápido. Eu liguei para a sua empresa agora há pouco para dar os parabéns pela visita, e ninguém atendeu. Isso é normal?
+143. RODRIGO: Que bom ouvir isso! Eu gosto de cliente que pensa em imagem. Olha, eu preciso confirmar uma coisinha com você, rápido. Eu liguei para a sua empresa agora há pouco para dar os parabéns pela visita, e ninguém atendeu. Isso é normal?
      로드리구: 듣기 좋네요! 이미지를 생각하는 고객이 좋아요. 그런데 하나만 빨리 확인하고 싶어요. 방금 방문을 축하하려고 회사에 전화했는데 아무도 안 받았어요. 정상인가요?
 
-114. KAIO: Sábado à noite, Rodrigo? Claro que é normal. Quem trabalha numa fábrica de bebidas em Minas, a essa hora, está em casa vendo jogo e tomando a própria cerveja. Segunda-feira de manhã é só ligar e eles atendem.
+144. KAIO: Sábado à noite, Rodrigo? Claro que é normal. Quem trabalha numa fábrica de bebidas em Minas, a essa hora, está em casa vendo jogo e tomando a própria cerveja. Segunda-feira de manhã é só ligar e eles atendem.
      카이우: 토요일 밤이잖아요, 로드리구? 당연히 정상이죠. 미나스의 음료 공장에서 일하는 사람은 이 시간에 집에서 경기를 보며 자기 회사 맥주를 마셔요. 월요일 아침에 걸면 받아요.
 
-115. RODRIGO: Faz todo sentido. Eu sou muito desconfiado, é defeito de profissão. Perdoa. Agora, entra, que o deputado quer propor um brinde, e eu quero que você esteja do lado dele na foto.
+145. RODRIGO: Faz todo sentido. Eu sou muito desconfiado, é defeito de profissão. Perdoa. Agora, entra, que o deputado quer propor um brinde, e eu quero que você esteja do lado dele na foto.
      로드리구: 말이 되네요. 제가 의심이 많아요, 직업병이죠. 용서해요. 이제 들어와요, 의원님이 건배를 제안하고 싶어 하고 사진에서 당신이 그분 옆에 있었으면 해요.
 
-116. KAIO: Com prazer. Só um minuto, que a minha mãe está me ligando, e eu preciso avisar a ela que estou bem, que ela fica agoniada. Você sabe, mãe é mãe, e ela sempre pergunta se eu comi a feijoada que ela deixou na geladeira.
+146. KAIO: Com prazer. Só um minuto, que a minha mãe está me ligando, e eu preciso avisar a ela que estou bem, que ela fica agoniada. Você sabe, mãe é mãe, e ela sempre pergunta se eu comi a feijoada que ela deixou na geladeira.
      카이우: 기꺼이요. 잠깐만요, 어머니가 전화하셔서 제가 괜찮다고 알려 드려야 해요, 걱정이 많으셔서요. 아시죠, 엄마는 엄마라서 늘 냉장고에 둔 페이조아다를 먹었는지 물어요.
 
-117. TADEU: Palavra de segurança dita! Eu já avisei a Simone, e a equipe sai agora do posto de gasolina. Quinze minutos, mermão. Aguenta firme e continua sorrindo.
+147. TADEU: Palavra de segurança dita! Eu já avisei a Simone, e a equipe sai agora do posto de gasolina. Quinze minutos, mermão. Aguenta firme e continua sorrindo.
      타데우: 안전 단어를 말했어요! 시모니에게 이미 알렸고 팀이 지금 주유소에서 출발해요. 15분이에요, 친구. 버티고 계속 웃어요.
 
-118. RODRIGO: Mas você tem celular aqui, Carlos? Eu pensei que tinha deixado na caixinha. Qualquer um que atende ligação na festa já fica meio estranho para mim.
+148. RODRIGO: Mas você tem celular aqui, Carlos? Eu pensei que tinha deixado na caixinha. Qualquer um que atende ligação na festa já fica meio estranho para mim.
      로드리구: 하지만 여기 휴대전화가 있어요, 카를루스? 상자에 맡긴 줄 알았는데요. 파티에서 전화를 받는 사람은 내게 좀 이상해 보여요.
 
-119. KAIO: Foi um jeito de falar, Rodrigo. Eu quis dizer que a minha mãe sempre liga no fim do dia, e quando não atendo, eu fico mal. Vou sair um minuto, eu falo com ela do posto de segurança, e logo volto para o brinde.
+149. KAIO: Foi um jeito de falar, Rodrigo. Eu quis dizer que a minha mãe sempre liga no fim do dia, e quando não atendo, eu fico mal. Vou sair um minuto, eu falo com ela do posto de segurança, e logo volto para o brinde.
      카이우: 말투였어요, 로드리구. 어머니가 늘 하루 끝에 전화하셔서 안 받으면 마음이 안 좋다는 뜻이었어요. 잠깐 나가서 경비실에서 통화하고 곧 건배하러 돌아올게요.
 
-120. RODRIGO: Tá bom. Mas o Walter vai com você, que o terreno é grande e escuro. A gente cuida dos convidados, né? Walter, acompanha o doutor até a entrada, e depois me avisa.
+150. RODRIGO: Tá bom. Mas o Walter vai com você, que o terreno é grande e escuro. A gente cuida dos convidados, né? Walter, acompanha o doutor até a entrada, e depois me avisa.
      로드리구: 좋아요. 하지만 월테르가 같이 갈 거예요, 부지가 크고 어둡거든요. 우리는 손님을 챙기잖아요? 월테르, 박사님을 입구까지 안내하고 나중에 알려 줘.
 
-121. WALTER: Pode deixar, patrão. Vem, doutor, por aqui. A gente passa pelo jardim lateral, que é o caminho mais curto, mas tem uns degraus escuros, então toma cuidado.
+151. WALTER: Pode deixar, patrão. Vem, doutor, por aqui. A gente passa pelo jardim lateral, que é o caminho mais curto, mas tem uns degraus escuros, então toma cuidado.
      월테르: 맡겨 주세요, 사장님. 이쪽으로 오세요, 박사님. 측면 정원을 지나는 게 가장 짧은 길인데 어두운 계단이 있으니 조심하세요.
 
-122. KAIO: Obrigado, Walter. Aliás, antes de a gente chegar na portaria, você poderia me dizer onde fica essa casa de baixo que os convidados comentam? Eu fiquei curioso, porque dizem que a vista de lá é a melhor.
+152. KAIO: Obrigado, Walter. Aliás, antes de a gente chegar na portaria, você poderia me dizer onde fica essa casa de baixo que os convidados comentam? Eu fiquei curioso, porque dizem que a vista de lá é a melhor.
      카이우: 고마워요, 월테르. 그런데 경비실에 도착하기 전에 손님들이 말하는 그 아래채가 어디인지 알려 줄 수 있어요? 거기 전망이 최고라고들 해서 궁금해요.
 
-123. WALTER: A casa de baixo? Quem falou nisso, doutor? Essa casa é reservada, não tem visita para lá, e o patrão não gosta que ninguém pergunte. O senhor não ouviu nada de mim, tá bom?
+153. WALTER: A casa de baixo? Quem falou nisso, doutor? Essa casa é reservada, não tem visita para lá, e o patrão não gosta que ninguém pergunte. O senhor não ouviu nada de mim, tá bom?
      월테르: 아래채요? 누가 그 얘기를 했어요, 박사님? 거긴 출입 제한이고 방문객은 안 가요, 사장님은 아무도 묻는 걸 안 좋아해요. 저한테서 아무것도 못 들은 거예요, 아시겠죠?
 
-124. KAIO: Entendido, não ouvi nada. Mas eu sou curioso por natureza, Walter. Se tem uma casa com a melhor vista e ninguém pode visitar, deve ter um bom motivo, e eu adoro saber os motivos das coisas.
+154. KAIO: Entendido, não ouvi nada. Mas eu sou curioso por natureza, Walter. Se tem uma casa com a melhor vista e ninguém pode visitar, deve ter um bom motivo, e eu adoro saber os motivos das coisas.
      카이우: 알겠어요, 못 들었어요. 하지만 저는 천성이 호기심이 많아요, 월테르. 최고 전망의 집인데 아무도 못 간다면 좋은 이유가 있을 텐데 저는 일의 이유를 아는 걸 좋아해요.
 
-125. WALTER: Olha, doutor, eu sou só motorista, e eu tenho filho para criar. Eu levei uma moça lá faz duas semanas, e ela chorava no carro. Eu fiquei com a ficha caindo, mas eu me calei. Não pergunta mais, por favor.
+155. WALTER: Olha, doutor, eu sou só motorista, e eu tenho filho para criar. Eu levei uma moça lá faz duas semanas, e ela chorava no carro. Eu fiquei com a ficha caindo, mas eu me calei. Não pergunta mais, por favor.
      월테르: 박사님, 저는 그냥 기사이고 키워야 할 아이가 있어요. 2주 전에 한 아가씨를 거기 데려갔는데 차에서 울었어요. 그때 깨달았지만 입을 다물었죠. 더 묻지 말아 주세요, 제발.
 
-126. KAIO: Eu não vou perguntar mais, Walter. Mas eu quero que você saiba que eu entendo, e que a gente pode ter uma conversa mais para a frente, longe daqui, se você quiser tirar esse peso do peito.
+156. KAIO: Eu não vou perguntar mais, Walter. Mas eu quero que você saiba que eu entendo, e que a gente pode ter uma conversa mais para a frente, longe daqui, se você quiser tirar esse peso do peito.
      카이우: 더 묻지 않을게요, 월테르. 하지만 이해한다는 걸 알아 주세요, 가슴의 짐을 덜고 싶다면 나중에 여기서 멀리 떨어져 대화할 수 있어요.
 
-127. WALTER: Eu vou pensar, doutor. Mas é perigoso. Se o patrão descobre que eu conversei com o senhor, a minha família paga o preço. Olha ali, a portaria. Pode ficar com o senhor, que eu volto.
+157. WALTER: Eu vou pensar, doutor. Mas é perigoso. Se o patrão descobre que eu conversei com o senhor, a minha família paga o preço. Olha ali, a portaria. Pode ficar com o senhor, que eu volto.
      월테르: 생각해 볼게요, 박사님. 하지만 위험해요. 사장님이 박사님과 얘기한 걸 알면 우리 가족이 대가를 치러요. 저기 경비실이에요. 박사님은 거기 계세요, 저는 돌아갈게요.
 
-128. TADEU: Kaio, a viatura da Simone está a seis minutos da entrada de terra. Eu estou vendo o ponto azul no mapa. Fique perto da portaria, onde tem segurança e luz, que a equipe chega e finge que é um carro de aplicativo.
+158. TADEU: Kaio, a viatura da Simone está a seis minutos da entrada de terra. Eu estou vendo o ponto azul no mapa. Fique perto da portaria, onde tem segurança e luz, que a equipe chega e finge que é um carro de aplicativo.
      타데우: 카이우, 시모니의 차량이 비포장 입구에서 6분 거리예요. 지도에서 파란 점이 보여요. 경비와 조명이 있는 경비실 근처에 있어요, 팀이 도착해서 앱 택시인 척할 거예요.
 
-129. KAIO: Estou na portaria. O segurança do celular está aqui, e eu vou pedir o aparelho com a etiqueta quarenta e sete, como se nada tivesse acontecido. Se o Rodrigo vier atrás de mim, eu falo que a minha mãe está passando mal.
+159. KAIO: Estou na portaria. O segurança do celular está aqui, e eu vou pedir o aparelho com a etiqueta quarenta e sete, como se nada tivesse acontecido. Se o Rodrigo vier atrás de mim, eu falo que a minha mãe está passando mal.
      카이우: 경비실에 있어요. 휴대전화 보관 경비원이 있고 아무 일 없는 듯 47번 표로 기기를 달라고 할게요. 로드리구가 따라오면 어머니가 편찮으시다고 말할게요.
 
-130. SEGURANÇA: Boa noite, doutor. O senhor já vai embora? A festa mal começou, e o deputado vai fazer o brinde daqui a pouco.
+160. SEGURANÇA: Boa noite, doutor. O senhor já vai embora? A festa mal começou, e o deputado vai fazer o brinde daqui a pouco.
      경비원: 안녕하세요, 박사님. 벌써 가세요? 파티는 시작도 안 했고 의원님이 곧 건배를 하실 텐데요.
 
-131. KAIO: Preciso ligar para a minha mãe, e a rede lá dentro é péssima. Pode me dar o celular quarenta e sete? Eu falo aqui na porta e, se der, eu volto.
+161. KAIO: Preciso ligar para a minha mãe, e a rede lá dentro é péssima. Pode me dar o celular quarenta e sete? Eu falo aqui na porta e, se der, eu volto.
      카이우: 어머니께 전화해야 하는데 안쪽은 통신이 형편없어요. 47번 휴대전화 줄 수 있어요? 여기 문 앞에서 통화하고 가능하면 돌아올게요.
 
-132. SEGURANÇA: Aqui está. Fala rápido, que a regra é cinco minutos de ligação na portaria. Mas se o patrão perguntar, eu não vi nada, tá?
+162. SEGURANÇA: Aqui está. Fala rápido, que a regra é cinco minutos de ligação na portaria. Mas se o patrão perguntar, eu não vi nada, tá?
      경비원: 여기요. 빨리 말하세요, 규칙상 경비실 통화는 5분이에요. 하지만 사장님이 물으면 저는 아무것도 못 봤어요, 알겠죠?
 
-133. KAIO: Fechado, ninguém viu nada. Alô, mãe? Oi, sou eu. Sim, eu comi, sim, eu estou bem. Olha, o Azulão ganhou? Não, não precisa contar o resultado agora, depois eu vejo. A senhora fica com Deus, que eu ligo amanhã.
+163. KAIO: Fechado, ninguém viu nada. Alô, mãe? Oi, sou eu. Sim, eu comi, sim, eu estou bem. Olha, o Azulão ganhou? Não, não precisa contar o resultado agora, depois eu vejo. A senhora fica com Deus, que eu ligo amanhã.
      카이우: 좋아요, 아무도 못 봤어요. 여보세요, 엄마? 응, 저예요. 네, 먹었어요, 괜찮아요. 아줄랑이 이겼어요? 아니, 지금 결과 말 안 해도 돼요, 나중에 볼게요. 하느님과 함께 계세요, 내일 전화할게요.
 
-134. HELENA: Kaio, eu ouvi tudo. A equipe chega em dois minutos, e a delegada está com os faróis desligados. O Rodrigo ainda não percebeu nada. Respira fundo e espera o carro. Quando você entrar, a gente fala sobre a casa de baixo e sobre a Leilani.
+164. HELENA: Kaio, eu ouvi tudo. A equipe chega em dois minutos, e a delegada está com os faróis desligados. O Rodrigo ainda não percebeu nada. Respira fundo e espera o carro. Quando você entrar, a gente fala sobre a casa de baixo e sobre a Leilani.
      엘레나: 카이우, 다 들었어요. 팀은 2분 뒤 도착하고 형사반장은 전조등을 끈 상태예요. 로드리구는 아직 눈치채지 못했어요. 심호흡하고 차를 기다려요. 타면 아래채와 레일라니에 대해 얘기해요.
 
-135. KAIO: Entendido, chefe. Eu estou respirando. E, olha, se amanhã a gente tiver o mandado e a Leilani estiver naquela casa, eu quero estar lá. Eu prometi para a Bianca que ela não está sozinha, e eu cumpro o que prometo.
+165. KAIO: Entendido, chefe. Eu estou respirando. E, olha, se amanhã a gente tiver o mandado e a Leilani estiver naquela casa, eu quero estar lá. Eu prometi para a Bianca que ela não está sozinha, e eu cumpro o que prometo.
      카이우: 알겠어요, 팀장님. 숨 쉬고 있어요. 그리고 내일 영장이 나오고 레일라니가 그 집에 있다면 저도 그곳에 있고 싶어요. 비앙카에게 혼자가 아니라고 약속했고 약속은 지켜요.
 
 ## 이번 화 메모 (낭독하지 않음)
+- 장면 10 추가 복선: 로드리구가 비앙카에게 '건배 전까지 카이우 곁에 있고 9시 전에 가면 빚 할인이 취소된다'고 압박(강압), 경호원 에디뉴와 검은 조끼 종업원의 교대 감시(위협 목적의 노출형 미행), 둘만의 사진 요구를 단체 사진으로 대체, 비앙카의 '잔 떨어뜨리기' 비상 신호, 다음 주 상파울루 세 명 저녁 초대 수락(비앙카는 카이우를 아직 고객으로만 안다).
 - 복선: 브리자 아우타가 농장 부지 소유자이자 대여료 청구자(자기 임대료 세탁 구조), 아우구스투 페이쇼투 의원의 확약서·봉투·사진(환전소 면허 재검토 표결 연기, 감독·계약 위원회 위원장), 월테르가 2주 전 울던 아가씨를 '아래채'에 데려다줌, 8시 이후 '특별 손님', 로드리구가 카이우 회사에 전화했으나 무응답(커버스토리 균열 시작).
 - 다음 화로 이어지는 끈: 10화부터 세탁 구조(금 현금→출연료·숙소 임대·광고 대행)를 체계적으로 풀고, 아래채 수색과 레일라니 추적이 이어진다. 로드리구의 의심은 카이우의 커버스토리 보강 필요로 이어진다.
