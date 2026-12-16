@@ -385,7 +385,7 @@
 117. MAGGIE: [em inglês] Kaio, I'm using the hotel's landline, because Simon just sent me the photograph. The grey coat followed you from the station to your door, then stood across the street for twenty minutes. He is still there.
      매기: (영어) 카이우, 호텔 일반 전화로 걸어요. 사이먼이 방금 사진을 보냈거든요. 회색 외투가 역에서 당신 방 문까지 따라왔고 길 건너에서 20분 서 있었어요. 아직도 거기 있어요.
 
-118. KAIO: Maggie, uma última pergunta enquanto o Simon manda as fotos: o Simon sabe de tudo isso, ou ele só viu o homem do casaco?
+118. KAIO: Maggie, uma última pergunta enquanto ele manda as fotos: o Simon sabe de tudo isso, ou ele só viu o homem do casaco?
      카이우: 매기, 사이먼이 사진을 보내는 동안 질문이에요. 사이먼은 이 모든 걸 알고 있나요, 아니면 외투 남자만 봤나요?
 
 119. MAGGIE: [em inglês] He knows exactly what he needs: a face, a coat, and a time. The rest is mine. A good junior is a man who doesn't ask for more than he can carry, and that's why he's still alive.

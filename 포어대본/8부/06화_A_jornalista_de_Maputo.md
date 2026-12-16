@@ -18,7 +18,6 @@
 - **bater o martelo** — 최종 결정을 내리다
 - **queimar-se** — (정체가) 드러나 쓸 수 없게 되다
 - **cair na rede** — 그물에 걸리다, 연루되다
-- **nem vem que não tem** — 안 통해, 그런 수작 부리지 마(브라질 구어)
 - **perder o fio à meada** — 이야기의 맥락을 놓치다
 - **ficar a ver navios** — 기대하던 것을 놓치고 허탈하게 남다
 - **mexer em vespeiro** — 말벌집을 건드리다(위험한 일을 건드리다)
