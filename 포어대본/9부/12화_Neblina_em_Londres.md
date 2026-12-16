@@ -209,209 +209,233 @@
 057. KAIO: Então ele estava esperando a mensagem. Isso derruba a ideia de que ele é só um velho inocente. Um velho inocente não abre a loja às seis e quarenta e quatro por causa de um aviso do Brasil.
      카이우: 그렇다면 메시지를 기다리고 있었네요. 그가 순진한 노인일 뿐이라는 생각이 무너져요. 순진한 노인은 브라질의 통지 때문에 6시 44분에 가게를 열지 않아요.
 
-058. JÚLIA: E o que ele fez depois de abrir? Ligou para alguém, escreveu, entregou algo para alguém que entrou? Eu estou ansiosa para saber o próximo passo da cadeia.
+058. MAGGIE: [em inglês] Eu fico com o pé atrás com tudo que é perfeito demais. Um livreiro antigo, discreto, com horário fixo, que de repente muda a rotina por causa de uma mensagem de outro continente. Isso tem cara de um serviço prestado há anos.
+     매기: (영어) 저는 너무 완벽한 것엔 경계해요. 오래된 조용한 서점 주인, 고정된 시간표, 그런데 다른 대륙에서 온 메시지 하나에 갑자기 일과가 바뀌어요. 수년째 해 온 일처럼 보여요.
+
+059. DEREK: [em inglês] E o mais curioso é que as encomendas que ele recebe por correio vêm sempre de Lisboa, de uma caixa postal no Chiado. Eu fiz a lista de dezoito remessas em dois anos, e todas pesam entre cem e trezentos gramas.
+     데릭: (영어) 더 이상한 건 그가 우편으로 받는 소포가 늘 리스본 시아두 사서함에서 온다는 거예요. 2년간 열여덟 건 목록을 만들었는데 모두 100~300그램이에요.
+
+060. KAIO: Cem a trezentos gramas, o peso de uma pasta de papéis, ou de um pendrive e algumas cartas. Se a caixa postal de Lisboa também for um cutout, a cadeia tem pelo menos três elos entre o remetente e o destino.
+     카이우: 100에서 300그램이면 서류철이나 USB와 편지 몇 장 무게예요. 리스본 사서함도 컷아웃이라면 발신자와 목적지 사이에 최소 세 고리가 있어요.
+
+061. JÚLIA: E o que ele fez depois de abrir? Ligou para alguém, escreveu, entregou algo para alguém que entrou? Eu estou ansiosa para saber o próximo passo da cadeia.
      줄리아: 문을 연 뒤에는 뭘 했어요? 누구에게 전화하고 적고 들어온 사람에게 뭘 줬나요? 연쇄의 다음 단계가 알고 싶어 조급해요.
 
-059. MAGGIE: [em inglês] Ele fez cara de paisagem o dia inteiro. Atendeu clientes, vendeu três livros, tomou chá. À tarde, saiu e foi a uma agência dos correios, onde postou um envelope. O destino é a nossa grande pergunta, e ele só pode ser identificado pelo selo.
+062. MAGGIE: [em inglês] Ele fez cara de paisagem o dia inteiro. Atendeu clientes, vendeu três livros, tomou chá. À tarde, saiu e foi a uma agência dos correios, onde postou um envelope. O destino é a nossa grande pergunta, e ele só pode ser identificado pelo selo.
      매기: (영어) 온종일 무표정으로 있었어요. 손님을 받고 책 세 권을 팔고 차를 마셨어요. 오후엔 나가 우체국에서 봉투를 부쳤고요. 목적지가 우리의 큰 질문이고 우표로만 알아낼 수 있어요.
 
-060. KAIO: Um envelope postal em pleno ano de hoje. Eles usam papel para não deixar rastro digital, e isso mostra que a pessoa por trás conhece muito bem o jogo, ou é de uma geração que desconfia da tela.
+063. KAIO: Um envelope postal em pleno ano de hoje. Eles usam papel para não deixar rastro digital, e isso mostra que a pessoa por trás conhece muito bem o jogo, ou é de uma geração que desconfia da tela.
      카이우: 지금 같은 시대에 우편 봉투라니. 디지털 흔적을 안 남기려고 종이를 쓰는 거고, 뒤의 사람이 이 게임을 아주 잘 알거나 화면을 불신하는 세대라는 뜻이에요.
 
 ### 장면 6 — 런던의 브라질 식당, 오후 3시 (점심 겸 휴식, 일상 대화)
 
-061. DONO: [em inglês] Boa tarde, bem-vindos ao Sabor do Brasil! Vocês estão com sorte, a feijoada de hoje está saindo agora, e a caipirinha é a única coisa quente neste país, fora o chá. Quantas pessoas?
+064. DONO: [em inglês] Boa tarde, bem-vindos ao Sabor do Brasil! Vocês estão com sorte, a feijoada de hoje está saindo agora, e a caipirinha é a única coisa quente neste país, fora o chá. Quantas pessoas?
      식당 주인: (영어) 안녕하세요, 사보르 두 브라질에 오신 걸 환영해요! 운이 좋아요, 오늘의 페이조아다가 지금 나오고 카이피리냐는 이 나라에서 차를 빼면 유일하게 따뜻한 거예요. 몇 분이세요?
 
-062. KAIO: Quatro pessoas, por favor. E pode falar em português, que a gente é do Rio. Aliás, o senhor é de onde? Esse "boa tarde" tem sotaque de Madureira.
+065. KAIO: Quatro pessoas, por favor. E pode falar em português, que a gente é do Rio. Aliás, o senhor é de onde? Esse "boa tarde" tem sotaque de Madureira.
      카이우: 네 명이에요. 포르투갈어로 말씀하세요, 저희는 리우 사람이에요. 그런데 어디 출신이세요? 그 "안녕하세요"에 마두레이라 억양이 있네요.
 
-063. DONO: Madureira de nascença, doutor, e Londres de necessidade. Vim há doze anos para uma semana e fiquei, porque me apaixonei por uma inglesa e por uma moeda forte, nessa ordem. Sentem aí, mermão, que eu trago a feijoada.
+066. DONO: Madureira de nascença, doutor, e Londres de necessidade. Vim há doze anos para uma semana e fiquei, porque me apaixonei por uma inglesa e por uma moeda forte, nessa ordem. Sentem aí, mermão, que eu trago a feijoada.
      식당 주인: 태생은 마두레이라, 필요로는 런던이에요. 12년 전 일주일 오려다 남았어요, 영국 여자와 강한 화폐에 반해서, 그 순서로요. 앉아요, 친구, 페이조아다 가져올게요.
 
-064. MAGGIE: Eu adoro feijoada, mas o meu estômago inglês sofre. Em Londres, almoço é sanduíche triste na mesa do computador. Aqui eu me sinto no Brasil, e não consigo explicar para o Derek por que feijão com carne é felicidade.
+067. MAGGIE: Eu adoro feijoada, mas o meu estômago inglês sofre. Em Londres, almoço é sanduíche triste na mesa do computador. Aqui eu me sinto no Brasil, e não consigo explicar para o Derek por que feijão com carne é felicidade.
      매기: 페이조아다를 좋아하지만 영국 위장이 고생해요. 런던에서 점심은 컴퓨터 앞의 슬픈 샌드위치예요. 여기선 브라질에 있는 느낌인데, 콩과 고기가 왜 행복인지 데릭에게 설명 못 해요.
 
-065. DEREK: [em inglês] Eu entendo que o feijão é muito bom, mas na minha cabeça isso é um guisado de feijão-preto com carne de porco, e meu cérebro inglês diz que eu estou comendo "um ensopado de feriado".
+068. DEREK: [em inglês] Eu entendo que o feijão é muito bom, mas na minha cabeça isso é um guisado de feijão-preto com carne de porco, e meu cérebro inglês diz que eu estou comendo "um ensopado de feriado".
      데릭: (영어) 콩이 아주 좋은 건 이해하지만 내 머릿속에선 돼지고기 넣은 검은콩 스튜이고 영국인 뇌는 "휴일 스튜"를 먹고 있다고 해요.
 
-066. KAIO: Derek, a feijoada nasceu de gente pobre que aproveitava o que sobrava e transformou isso em festa. É quase uma lição de vida: a gente pega o resto e faz comida de sábado, e ninguém acha estranho.
+069. KAIO: Derek, a feijoada nasceu de gente pobre que aproveitava o que sobrava e transformou isso em festa. É quase uma lição de vida: a gente pega o resto e faz comida de sábado, e ninguém acha estranho.
      카이우: 데릭, 페이조아다는 남은 걸 활용해 잔치로 바꾼 가난한 사람들에게서 나왔어요. 거의 인생 교훈이죠, 남은 걸로 토요일 음식을 만들고 아무도 이상하게 여기지 않아요.
 
-067. JÚLIA: E ainda tem a laranja, a couve, a farofa. Só falta o futebol ao fundo. Ah, olha, tem uma TV ali passando Premier League. O Kaio, que é do Azulão da Tijuca, vai ficar nostálgico.
+070. JÚLIA: E ainda tem a laranja, a couve, a farofa. Só falta o futebol ao fundo. Ah, olha, tem uma TV ali passando Premier League. O Kaio, que é do Azulão da Tijuca, vai ficar nostálgico.
      줄리아: 오렌지에 케일에 파로파도 있고요. 배경에 축구만 없네요. 아, 저기 TV에서 프리미어리그를 틀어요. 투카의 아줄랑 팬 카이우는 향수에 젖을 거예요.
 
-068. KAIO: Eu estou nostálgico, mas não por esse jogo. O Tijuca Atlético perdeu no domingo e eu escutei a lamentação da minha mãe e do seu Almir por quarenta minutos. Futebol inglês tem estádio de cinquenta mil lugares, e o meu time tem estádio de cinquenta cadeiras.
+071. KAIO: Eu estou nostálgico, mas não por esse jogo. O Tijuca Atlético perdeu no domingo e eu escutei a lamentação da minha mãe e do seu Almir por quarenta minutos. Futebol inglês tem estádio de cinquenta mil lugares, e o meu time tem estádio de cinquenta cadeiras.
      카이우: 향수에 젖었지만 이 경기 때문은 아니에요. 티주카 아틀레치쿠가 일요일에 져서 어머니와 알미르 씨의 탄식을 40분 들었어요. 영국 축구장은 5만 석이고 제 팀 경기장은 50개 의자예요.
 
-069. MAGGIE: [em inglês] Eu sou do Arsenal, e meu pai me levava ao estádio desde os seis anos. Quando o time perde, em casa ninguém fala durante o jantar. É religião aqui também. Não zombem do goleiro, por favor.
+072. MAGGIE: [em inglês] Eu sou do Arsenal, e meu pai me levava ao estádio desde os seis anos. Quando o time perde, em casa ninguém fala durante o jantar. É religião aqui também. Não zombem do goleiro, por favor.
      매기: (영어) 저는 아스널 팬이고 아버지가 여섯 살 때부터 경기장에 데려가셨어요. 팀이 지면 집에선 저녁 식사 중 아무도 말을 안 해요. 여기서도 종교예요. 골키퍼를 놀리지 마세요.
 
-070. DONO: Aqui está a feijoada, com a laranja e a farofa. E uma dica de dono de restaurante: política, só depois da sobremesa. Se alguém falar de eleição durante a feijoada, vira briga.
+073. DONO: Aqui está a feijoada, com a laranja e a farofa. E uma dica de dono de restaurante: política, só depois da sobremesa. Se alguém falar de eleição durante a feijoada, vira briga.
      식당 주인: 페이조아다 나왔어요, 오렌지랑 파로파도 같이요. 식당 주인의 조언인데 정치는 디저트 뒤에만. 페이조아다 먹는 중에 선거 얘기를 하면 싸움이 돼요.
 
-071. KAIO: Boa regra, mestre. Eu conheço uma piada de política para a hora do café: "O político brasileiro é como bom feijão, demora a cozinhar, mas, quando fica pronto, ninguém quer dividir a panela".
+074. KAIO: Boa regra, mestre. Eu conheço uma piada de política para a hora do café: "O político brasileiro é como bom feijão, demora a cozinhar, mas, quando fica pronto, ninguém quer dividir a panela".
      카이우: 좋은 규칙이에요, 선생. 커피 시간용 정치 농담이 하나 있어요. "브라질 정치인은 좋은 콩과 같아서 익는 데 오래 걸리지만 다 익으면 아무도 냄비를 나누려 하지 않는다."
 
-072. MAGGIE: [em inglês] Essa eu entendo, porque na Inglaterra a gente tem uma parecida com chá. Só que o chá, ao contrário do político, ao menos fica quente por cinco minutos. Ha ha ha!
+075. MAGGIE: [em inglês] Essa eu entendo, porque na Inglaterra a gente tem uma parecida com chá. Só que o chá, ao contrário do político, ao menos fica quente por cinco minutos. Ha ha ha!
      매기: (영어) 그건 이해해요, 영국에도 차로 만든 비슷한 게 있어요. 하지만 차는 정치인과 달리 적어도 5분은 따뜻하죠. 하하하!
 
-073. JÚLIA: Eu vou propor um brinde: aos que trabalham sem dormir, aos que carregam envelope e aos que comem feijoada em Londres de casaco. Saúde, pessoal, e que a neblina nunca esconda a verdade para sempre.
+076. JÚLIA: Eu vou propor um brinde: aos que trabalham sem dormir, aos que carregam envelope e aos que comem feijoada em Londres de casaco. Saúde, pessoal, e que a neblina nunca esconda a verdade para sempre.
      줄리아: 건배를 제안해요. 잠 안 자고 일하는 사람들, 봉투를 나르는 사람들, 코트 입고 런던에서 페이조아다를 먹는 사람들을 위해. 건배, 안개가 진실을 영원히 숨기지 않기를.
 
 ### 장면 7 — 블룸즈버리 사무실, 오후 5시 (화상으로 봉투가 열린다)
 
-074. FAUSTO: Boa tarde a todos. Eu estou na minha sala, em Brasília, com o envelope na minha frente, lacrado, assinado pela senhora Júlia Antunes e fotografado por mim ontem à noite. Está tudo registrado.
+077. FAUSTO: Boa tarde a todos. Eu estou na minha sala, em Brasília, com o envelope na minha frente, lacrado, assinado pela senhora Júlia Antunes e fotografado por mim ontem à noite. Está tudo registrado.
      파우스투: 모두 안녕하세요. 저는 브라질리아 제 방에서 줄리아 안투네스 씨가 서명하고 어젯밤 제가 촬영한 봉인된 봉투를 앞에 두고 있습니다. 모두 기록돼 있습니다.
 
-075. KAIO: Boa tarde, doutor Fausto. Aqui estamos eu, a Júlia, a Maggie Holloway e o Derek, da equipe de Londres. A gente está pronto, e eu preciso dizer que o meu coração está batendo mais rápido que o normal.
+078. KAIO: Boa tarde, doutor Fausto. Aqui estamos eu, a Júlia, a Maggie Holloway e o Derek, da equipe de Londres. A gente está pronto, e eu preciso dizer que o meu coração está batendo mais rápido que o normal.
      카이우: 안녕하세요, 파우스투 박사님. 저, 줄리아, 매기 홀러웨이, 런던 팀 데릭이 함께 있습니다. 준비됐고, 제 심장이 평소보다 빠르게 뛴다는 걸 말씀드려야겠어요.
 
-076. FAUSTO: É natural, Mendonça. Eu abro agora. Estou cortando o lacre com uma tesoura, na frente da câmera. O papel dobrado está aqui, e eu vou desdobrar devagar para todos verem a tela.
+079. FAUSTO: É natural, Mendonça. Eu abro agora. Estou cortando o lacre com uma tesoura, na frente da câmera. O papel dobrado está aqui, e eu vou desdobrar devagar para todos verem a tela.
      파우스투: 자연스러운 겁니다, 멘돈사. 지금 엽니다. 카메라 앞에서 가위로 봉인을 자르고 있습니다. 접힌 종이가 여기 있고 모두가 화면을 볼 수 있게 천천히 펼치겠습니다.
 
-077. JÚLIA: Eu escrevi aquilo com a mão tremendo, e agora estou com medo de ter trocado alguma letra. Doutor, o senhor consegue ler o que está escrito?
+080. JÚLIA: Eu escrevi aquilo com a mão tremendo, e agora estou com medo de ter trocado alguma letra. Doutor, o senhor consegue ler o que está escrito?
      줄리아: 그걸 손 떨며 썼는데, 글자를 바꿔 썼을까 봐 겁나요. 박사님, 적힌 걸 읽을 수 있으세요?
 
-078. FAUSTO: Consigo, senhora Júlia. A caligrafia está perfeitamente legível. Está escrito: "Versão A, Orestes Villela. Versão B, Helena Duarte. Versão C, Tadeu Barros. Versão D, Júlia Antunes".
+081. MAGGIE: [em inglês] Senhores, uma pausa. Eu já vi muita gente ver o circo pegar fogo e sair rindo, e ninguém ri quando o circo é a própria casa. Respirem. Nenhuma decisão boa nasce de um estômago em chamas.
+     매기: (영어) 여러분, 잠깐 쉬어요. 서커스에 불이 붙는 걸 구경하고 웃으며 나가는 사람은 많이 봤지만 서커스가 자기 집이면 아무도 웃지 못해요. 숨 쉬어요. 속이 타는 위장에서 좋은 결정은 나오지 않아요.
+
+082. FAUSTO: Consigo, senhora Júlia. A caligrafia está perfeitamente legível. Está escrito: "Versão A, Orestes Villela. Versão B, Helena Duarte. Versão C, Tadeu Barros. Versão D, Júlia Antunes".
      파우스투: 읽을 수 있습니다, 줄리아 씨. 필체가 완벽히 읽힙니다. 이렇게 적혀 있어요. "A 버전 오레스치스 비레라. B 버전 엘레나 두아르치. C 버전 타데우 바호스. D 버전 줄리아 안투네스."
 
-079. KAIO: Versão B... Helena Duarte? Não, doutor, isso não pode estar certo. A dona Helena foi quem sugeriu que o envelope dela entrasse no sorteio, e ela é a pessoa que mais defende esta equipe.
+083. KAIO: Versão B... Helena Duarte? Não, doutor, isso não pode estar certo. A dona Helena foi quem sugeriu que o envelope dela entrasse no sorteio, e ela é a pessoa que mais defende esta equipe.
      카이우: B 버전... 엘레나 두아르치? 아니에요, 박사님, 그럴 리 없어요. 엘레나 상관님은 자기 봉투를 추첨에 넣자고 한 분이고 이 팀을 가장 옹호하는 사람이에요.
 
-080. FAUSTO: Eu entendo o seu choque, Mendonça, mas o mapa é claro, e o método foi seu. A versão que vazou, Petrópolis às sextas, às vinte horas, foi entregue na mesa da diretora Duarte. Eu preciso ser objetivo.
+084. FAUSTO: Eu entendo o seu choque, Mendonça, mas o mapa é claro, e o método foi seu. A versão que vazou, Petrópolis às sextas, às vinte horas, foi entregue na mesa da diretora Duarte. Eu preciso ser objetivo.
      파우스투: 충격은 이해합니다, 멘돈사, 하지만 대응표는 분명하고 방법도 당신 것이었습니다. 유출된 버전, 금요일 20시 페트로폴리스는 두아르치 국장의 책상에 전달됐습니다. 객관적이어야 합니다.
 
-081. JÚLIA: Mas isso não prova que foi ela quem mandou a mensagem! Outras pessoas entram na sala dela, a secretária, o próprio Orestes, que é amigo antigo. Um envelope sobre uma mesa é um envelope sobre uma mesa.
+085. JÚLIA: Mas isso não prova que foi ela quem mandou a mensagem! Outras pessoas entram na sala dela, a secretária, o próprio Orestes, que é amigo antigo. Um envelope sobre uma mesa é um envelope sobre uma mesa.
      줄리아: 하지만 그분이 메시지를 보냈다는 증거는 아니에요! 비서, 오랜 친구인 오레스치스 선생님 등 다른 사람도 그분 방에 들어가요. 책상 위의 봉투는 책상 위의 봉투일 뿐이에요.
 
-082. FAUSTO: É um bom argumento, e eu o registro. Contudo, o regulamento me obriga a afastar a diretora Duarte das funções até a conclusão da apuração. Eu já comuniquei o fato à direção, e ela está sendo informada neste exato momento.
+086. FAUSTO: É um bom argumento, e eu o registro. Contudo, o regulamento me obriga a afastar a diretora Duarte das funções até a conclusão da apuração. Eu já comuniquei o fato à direção, e ela está sendo informada neste exato momento.
      파우스투: 좋은 논거이고 기록하겠습니다. 다만 규정상 조사가 끝날 때까지 두아르치 국장을 직무에서 배제해야 합니다. 이미 지휘부에 통보했고 지금 이 순간 본인에게 알려지고 있습니다.
 
-083. KAIO: O senhor vai afastar a Helena justamente agora, com a equipe em Londres, sem comando, e com o vazamento em andamento? Isso é puxar o tapete de quem está correndo atrás do traidor!
+087. KAIO: O senhor vai afastar a Helena justamente agora, com a equipe em Londres, sem comando, e com o vazamento em andamento? Isso é puxar o tapete de quem está correndo atrás do traidor!
      카이우: 지금 이 순간 팀은 런던에 있고 지휘관도 없고 누설이 진행 중인데 엘레나를 배제하신다고요? 배신자를 쫓는 사람의 발밑 양탄자를 걷어 내는 겁니다!
 
-084. FAUSTO: Eu respeito a sua indignação, mas eu não vou vender gato por lebre. O seu método produziu um dado, e o dado aponta para uma pessoa. Se ela for inocente, a verdade a defenderá. Se eu ignorar o dado, serei cúmplice.
+088. FAUSTO: Eu respeito a sua indignação, mas eu não vou vender gato por lebre. O seu método produziu um dado, e o dado aponta para uma pessoa. Se ela for inocente, a verdade a defenderá. Se eu ignorar o dado, serei cúmplice.
      파우스투: 분노는 존중하지만 가짜를 진짜로 속여 팔지 않겠습니다. 당신의 방법이 데이터를 만들었고 그 데이터가 한 사람을 가리킵니다. 그분이 결백하면 진실이 지켜 줄 겁니다. 데이터를 무시하면 저는 공범이 됩니다.
 
-085. MAGGIE: [em inglês] Doutor Fausto, eu sou a ligação de Londres e posso dizer que, do ponto de vista do meu serviço, a diretora Duarte nunca foi vista na Inglaterra neste ano. Isso é um fato que eu preciso colocar na mesa.
+089. KAIO: O senhor tem razão em um ponto, doutor: eu criei o método e não posso reclamar do resultado. Mas fica registrado que eu acho que a mesa de uma diretora é um lugar onde qualquer pessoa pode ler um envelope em dois minutos.
+     카이우: 한 가지는 맞으십니다, 박사님. 제가 방법을 만들었으니 결과에 불평할 수 없죠. 하지만 국장의 책상은 누구든 2분 안에 봉투를 읽을 수 있는 곳이라 생각한다는 점은 기록해 주십시오.
+
+090. FAUSTO: Registrado, e eu concordo com a lógica. É por isso que a minha ordem é de afastamento, não de acusação formal. Há diferença jurídica entre as duas coisas, e eu pretendo preservar o nome da diretora na medida do possível.
+     파우스투: 기록했고 논리에 동의합니다. 그래서 제 명령은 공식 고발이 아니라 직무 배제입니다. 둘 사이엔 법적 차이가 있고 저는 가능한 한 국장의 이름을 지키려 합니다.
+
+091. MAGGIE: [em inglês] Doutor Fausto, eu sou a ligação de Londres e posso dizer que, do ponto de vista do meu serviço, a diretora Duarte nunca foi vista na Inglaterra neste ano. Isso é um fato que eu preciso colocar na mesa.
      매기: (영어) 파우스투 박사님, 런던 연락관으로서 제 기관 관점에서 말씀드리면 두아르치 국장은 올해 영국에서 목격된 적이 없습니다. 테이블에 올려야 할 사실이에요.
 
-086. FAUSTO: Anotado, senhora Holloway. Isso muda pouco, porque o vazamento pode ser feito de qualquer lugar, mas aumenta a necessidade de entender quem é o "amigo" que recebe a mensagem em Londres.
+092. FAUSTO: Anotado, senhora Holloway. Isso muda pouco, porque o vazamento pode ser feito de qualquer lugar, mas aumenta a necessidade de entender quem é o "amigo" que recebe a mensagem em Londres.
      파우스투: 기록했습니다, 홀러웨이 씨. 누설은 어디서든 가능하므로 크게 바뀌진 않지만 런던에서 메시지를 받는 "친구"가 누군지 이해할 필요를 높입니다.
 
-087. KAIO: Doutor, eu peço uma coisa: antes de a notícia chegar à direção em definitivo, deixe-me falar com a dona Helena. Eu preciso olhar nos olhos dela, ou melhor, ouvir a voz dela, e saber o que ela pensa disso.
+093. KAIO: Doutor, eu peço uma coisa: antes de a notícia chegar à direção em definitivo, deixe-me falar com a dona Helena. Eu preciso olhar nos olhos dela, ou melhor, ouvir a voz dela, e saber o que ela pensa disso.
      카이우: 박사님, 부탁이 있습니다. 지휘부에 소식이 확정되기 전에 엘레나 상관님과 말하게 해 주세요. 눈을 보거나 목소리를 듣고 그분이 어떻게 생각하는지 알아야 합니다.
 
-088. FAUSTO: Eu concedo cinco minutos, por linha segura, depois desta reunião. E, Mendonça, eu espero que o senhor não ponha lenha na fogueira. Se a dona Helena for inocente, ela vai precisar de gente calma ao lado.
+094. FAUSTO: Eu concedo cinco minutos, por linha segura, depois desta reunião. E, Mendonça, eu espero que o senhor não ponha lenha na fogueira. Se a dona Helena for inocente, ela vai precisar de gente calma ao lado.
      파우스투: 이 회의 뒤 보안 회선으로 5분을 허락합니다. 그리고 멘돈사, 불에 장작을 더하지 않길 바랍니다. 엘레나 상관님이 결백하다면 곁에 차분한 사람이 필요할 겁니다.
 
 ### 장면 8 — 블룸즈버리 사무실 보조실, 오후 6시 (엘레나와의 짧은 통화, 기록 대조)
 
-089. HELENA: Kaio, sou eu. Eu já sei de tudo, o Fausto me ligou antes de falar com a direção. Não precisa me consolar. Eu estou com o coração tranquilo, o que é raro em dia de afastamento.
+095. HELENA: Kaio, sou eu. Eu já sei de tudo, o Fausto me ligou antes de falar com a direção. Não precisa me consolar. Eu estou com o coração tranquilo, o que é raro em dia de afastamento.
      엘레나: 카이우, 나야. 이미 다 알아, 파우스투가 지휘부에 말하기 전에 전화했어. 위로할 필요 없어. 직무 정지 날치고는 드물게 마음이 평온해.
 
-090. KAIO: Dona Helena, a senhora tem alguma explicação sobre como a versão B chegou à mesa da senhora e saiu para o exterior? Eu não acredito em nenhuma acusação, mas eu preciso saber a sua versão dos fatos.
+096. KAIO: Dona Helena, a senhora tem alguma explicação sobre como a versão B chegou à mesa da senhora e saiu para o exterior? Eu não acredito em nenhuma acusação, mas eu preciso saber a sua versão dos fatos.
      카이우: 엘레나 상관님, B 버전이 상관님 책상에 와서 외부로 나간 경위에 대한 설명이 있으십니까? 어떤 고발도 믿지 않지만 상관님의 사실관계를 알아야 합니다.
 
-091. HELENA: Tenho um fato e uma suspeita. O fato: o envelope foi entregue às nove e meia, e eu saí da sala às nove e quarenta para uma reunião de duas horas, deixando o envelope fechado em cima da mesa, porque eu confio na minha equipe.
+097. HELENA: Tenho um fato e uma suspeita. O fato: o envelope foi entregue às nove e meia, e eu saí da sala às nove e quarenta para uma reunião de duas horas, deixando o envelope fechado em cima da mesa, porque eu confio na minha equipe.
      엘레나: 사실 하나와 의심 하나가 있어. 사실은, 봉투가 9시 반에 전달됐고 나는 9시 40분에 두 시간짜리 회의로 방을 나서며 팀을 믿어서 봉투를 닫힌 채 책상 위에 뒀다는 거야.
 
-092. KAIO: E durante essas duas horas, quem entrou na sala da senhora? Eu estou perguntando por causa do livro de visitas da portaria, que registra quem passou pelo corredor.
+098. KAIO: E durante essas duas horas, quem entrou na sala da senhora? Eu estou perguntando por causa do livro de visitas da portaria, que registra quem passou pelo corredor.
      카이우: 그 두 시간 동안 누가 상관님 방에 들어왔습니까? 복도를 지나간 사람을 기록하는 경비실 방문 장부 때문에 묻습니다.
 
-093. HELENA: Eu não vou falar nomes por telefone, nem a você. Eu vou pedir ao Tadeu que consulte o livro de visitas e as câmeras do corredor, e se a resposta for a que eu temo, a gente conversa pessoalmente.
+099. HELENA: Eu não vou falar nomes por telefone, nem a você. Eu vou pedir ao Tadeu que consulte o livro de visitas e as câmeras do corredor, e se a resposta for a que eu temo, a gente conversa pessoalmente.
      엘레나: 전화로는, 너에게도 이름을 말하지 않을 거야. 타데우에게 방문 장부와 복도 카메라를 확인해 달라고 하겠고, 내가 두려워하는 답이 나오면 직접 이야기하자.
 
-094. KAIO: Entendi. Eu confio na senhora, dona Helena, e quero que a senhora saiba disso antes de qualquer perícia. Se tiver que escolher entre o regulamento e a senhora, eu vou escolher a verdade, e a verdade me parece a senhora.
+100. KAIO: Entendi. Eu confio na senhora, dona Helena, e quero que a senhora saiba disso antes de qualquer perícia. Se tiver que escolher entre o regulamento e a senhora, eu vou escolher a verdade, e a verdade me parece a senhora.
      카이우: 알겠습니다. 상관님을 믿고 어떤 감정 전에 그걸 아셨으면 합니다. 규정과 상관님 중 하나를 골라야 한다면 저는 진실을 택할 텐데, 진실은 상관님 쪽 같습니다.
 
-095. HELENA: Obrigada, filho. Agora uma ordem, a última como diretora, antes de o Fausto me tirar a caneta: não deixe a Maggie agir sozinha, e não deixe ninguém em Brasília, ninguém, saber o que você descobrir em Londres.
+101. HELENA: Obrigada, filho. Agora uma ordem, a última como diretora, antes de o Fausto me tirar a caneta: não deixe a Maggie agir sozinha, e não deixe ninguém em Brasília, ninguém, saber o que você descobrir em Londres.
      엘레나: 고맙다, 아들. 이제 파우스투가 내 펜을 빼앗기 전 국장으로서의 마지막 명령이야. 매기가 혼자 움직이지 않게 하고, 브라질리아의 누구도, 정말 누구도 네가 런던에서 알아낸 걸 알지 못하게 해.
 
-096. KAIO: Entendido, dona Helena. Eu só tenho uma última pergunta, e é pessoal: a senhora comeu hoje? Porque a minha mãe me ensinou que ninguém enfrenta tempestade de barriga vazia.
+102. KAIO: Entendido, dona Helena. Eu só tenho uma última pergunta, e é pessoal: a senhora comeu hoje? Porque a minha mãe me ensinou que ninguém enfrenta tempestade de barriga vazia.
      카이우: 알겠습니다, 엘레나 상관님. 마지막 질문은 개인적인 겁니다. 오늘 드셨습니까? 어머니가 빈속으로는 아무도 폭풍을 견디지 못한다고 가르치셨거든요.
 
-097. HELENA: Ha, uai! A tua mãe está me contaminando. Comi um pão de queijo e tomei um café, e agora eu vou comer o que sobrou do bolo de fubá que eu levei para a Luíza. Cuida da Júlia, e cuida de você.
+103. HELENA: Ha, uai! A tua mãe está me contaminando. Comi um pão de queijo e tomei um café, e agora eu vou comer o que sobrou do bolo de fubá que eu levei para a Luíza. Cuida da Júlia, e cuida de você.
      엘레나: 하, 어머나! 네 어머니가 날 전염시키네. 치즈빵 먹고 커피 마셨고 이제 루이자에게 가져갔던 옥수수 케이크 남은 걸 먹을 거야. 줄리아와 너 자신을 돌봐.
 
 ### 장면 9 — 템스 강변, 밤 9시 (안개 속 산책과 내면의 의심)
 
-098. JÚLIA: Eu nunca vi uma neblina tão densa. Dá a sensação de que o rio inteiro é um segredo que a cidade guarda. Desculpa o lirismo, é que depois de um dia desses a minha cabeça só consegue falar em metáfora.
+104. JÚLIA: Eu nunca vi uma neblina tão densa. Dá a sensação de que o rio inteiro é um segredo que a cidade guarda. Desculpa o lirismo, é que depois de um dia desses a minha cabeça só consegue falar em metáfora.
      줄리아: 이렇게 짙은 안개는 처음 봐요. 강 전체가 도시가 지키는 비밀 같은 느낌이에요. 서정적이라 미안해요, 이런 하루를 보내면 머리가 비유로만 말해요.
 
-099. KAIO: É bonito, Júlia, e eu concordo com o lirismo. Eu cresci vendo a Baía de Guanabara e achava que nenhuma água podia me impressionar. Mas esse rio cinza tem algo de respeito, parece que escuta a gente.
+105. KAIO: É bonito, Júlia, e eu concordo com o lirismo. Eu cresci vendo a Baía de Guanabara e achava que nenhuma água podia me impressionar. Mas esse rio cinza tem algo de respeito, parece que escuta a gente.
      카이우: 아름다워요, 줄리아, 서정에 동의해요. 구아나바라 만을 보며 자라 어떤 물에도 감동하지 않을 줄 알았는데, 이 회색 강엔 존중 같은 게 있어서 우리 말을 듣는 것 같아요.
 
-100. JÚLIA: Você está pensando na dona Helena. Dá para ver no seu olhar, na forma como você não para de mexer no anel de casamento. Eu também estou pensando nela, e não consigo acreditar.
+106. JÚLIA: Você está pensando na dona Helena. Dá para ver no seu olhar, na forma como você não para de mexer no anel de casamento. Eu também estou pensando nela, e não consigo acreditar.
      줄리아: 당신, 엘레나 상관님 생각하고 있죠. 눈빛과 결혼반지를 계속 만지작거리는 모습에서 보여요. 저도 그분을 생각하는데 믿기지가 않아요.
 
-101. KAIO: Eu estou pensando na gente, Júlia, e no preço do silêncio. A cada hora que a gente fica calado, uma pessoa que a gente respeita é vista como traidora. E o verdadeiro traidor, quem quer que seja, ri no escuro.
+107. KAIO: Eu estou pensando na gente, Júlia, e no preço do silêncio. A cada hora que a gente fica calado, uma pessoa que a gente respeita é vista como traidora. E o verdadeiro traidor, quem quer que seja, ri no escuro.
      카이우: 우리를 생각해요, 줄리아, 그리고 침묵의 대가를요. 우리가 입을 닫은 매시간 존경하는 사람 하나가 배신자로 보여요. 진짜 배신자는 누구든 어둠 속에서 웃고 있고요.
 
-102. JÚLIA: E a lista era de cinco nomes, mas o Fausto só deu quatro nas versões: dona Helena, Orestes, Tadeu e eu. O quinto era você, e você não recebeu o canário. Será que ele tem razão em tudo, ou está nos conduzindo?
+108. JÚLIA: E a lista era de cinco nomes, mas o Fausto só deu quatro nas versões: dona Helena, Orestes, Tadeu e eu. O quinto era você, e você não recebeu o canário. Será que ele tem razão em tudo, ou está nos conduzindo?
      줄리아: 명단은 다섯 명이었는데 파우스투는 버전에 네 명만 줬어요. 엘레나 상관님, 오레스치스, 타데우, 저. 다섯째는 당신이었고 카나리는 안 받았죠. 그가 다 맞을까요, 아니면 우리를 이끄는 걸까요?
 
-103. KAIO: Pode ser as duas coisas. O Fausto é correto, mas é um funcionário da lógica dele, e a lógica dele só enxerga o que o papel mostra. O papel mostrou a Helena. Então a Helena é culpada, na lógica do papel.
+109. KAIO: Pode ser as duas coisas. O Fausto é correto, mas é um funcionário da lógica dele, e a lógica dele só enxerga o que o papel mostra. O papel mostrou a Helena. Então a Helena é culpada, na lógica do papel.
      카이우: 둘 다일 수 있어요. 파우스투는 올곧지만 자기 논리의 공무원이고 그의 논리는 종이가 보여 주는 것만 봐요. 종이가 엘레나를 보여 줬으니 종이의 논리상 엘레나가 유죄예요.
 
-104. JÚLIA: E na lógica do coração?
+110. JÚLIA: E na lógica do coração?
      줄리아: 그럼 마음의 논리로는요?
 
-105. KAIO: Na lógica do coração, ela é a pessoa que me chamou de filho quando eu estava na pior fase do meu casamento, e que dormiu no hospital quando a minha mãe fez cirurgia. O coração nunca é objetivo, e é por isso que a gente usa papel.
+111. KAIO: Na lógica do coração, ela é a pessoa que me chamou de filho quando eu estava na pior fase do meu casamento, e que dormiu no hospital quando a minha mãe fez cirurgia. O coração nunca é objetivo, e é por isso que a gente usa papel.
      카이우: 마음의 논리로는 제 결혼이 최악이던 때 저를 아들이라 불렀고 어머니가 수술받을 때 병원에서 잔 분이에요. 마음은 결코 객관적이지 않고 그래서 우리가 종이를 쓰는 거죠.
 
-106. JÚLIA: Então a gente precisa de mais papel. De outro papel, que diga o contrário ou confirme. O cutout, o senhor Pemberton, e o envelope postal que ele enviou.
+112. JÚLIA: Então a gente precisa de mais papel. De outro papel, que diga o contrário ou confirme. O cutout, o senhor Pemberton, e o envelope postal que ele enviou.
      줄리아: 그러니 더 많은 종이가 필요해요. 반대로 말하거나 확인해 줄 다른 종이요. 컷아웃인 펨버턴 씨와 그가 부친 우편 봉투예요.
 
-107. KAIO: Isso mesmo. E a mensagem da Luíza acabou de chegar no meu celular, olha: "Estou com a Helena. Ela está bem. Disse que você é teimoso, e que isso é uma qualidade". Eu fico de queixo caído com essa mulher.
+113. KAIO: Isso mesmo. E a mensagem da Luíza acabou de chegar no meu celular, olha: "Estou com a Helena. Ela está bem. Disse que você é teimoso, e que isso é uma qualidade". Eu fico de queixo caído com essa mulher.
      카이우: 그래요. 그리고 루이자의 메시지가 방금 휴대폰에 왔어요. "엘레나 씨랑 있어. 괜찮아. 당신이 고집 세고 그게 장점이라고 하셨어." 이 사람 때문에 입이 벌어져요.
 
-108. JÚLIA: A sua esposa é uma força da natureza. Eu quero ser como ela quando crescer, ou pelo menos aprender a escrever uma mensagem que resuma tudo em duas linhas.
+114. JÚLIA: A sua esposa é uma força da natureza. Eu quero ser como ela quando crescer, ou pelo menos aprender a escrever uma mensagem que resuma tudo em duas linhas.
      줄리아: 부인은 자연의 힘이에요. 크면 그분 같고 싶어요, 아니면 적어도 두 줄로 모든 걸 요약하는 메시지 쓰는 법을 배우고 싶어요.
 
-109. KAIO: Escuta, tem sino batendo ali, na catedral. Minha mãe diria que é um sinal, e eu, que sou ateu de domingo e católico de véspera de prova, vou aceitar o sinal. Quem sabe é um recado de que a gente não está sozinho.
+115. KAIO: Ela é, e também é a razão de eu não poder enlouquecer. Quando eu estiver tentado a desistir, eu lembro que a Luíza ensina história a adolescentes e consegue prender a atenção deles, e aí qualquer investigação parece fácil.
+     카이우: 맞아요, 그리고 제가 미치지 않는 이유이기도 해요. 포기하고 싶을 때 루이자가 청소년들에게 역사를 가르치며 집중을 붙잡는 걸 떠올리면 어떤 수사든 쉬워 보여요.
+
+116. JÚLIA: Então vamos dormir pelo menos cinco horas, comer um café da manhã decente e voltar ao trabalho. A neblina some, a verdade fica, ou pelo menos a gente vai achar o jeito de achar ela.
+     줄리아: 그럼 최소 다섯 시간 자고 제대로 된 아침 먹고 다시 일해요. 안개는 사라지고 진실은 남아요, 아니면 적어도 그걸 찾을 방법은 찾을 거예요.
+
+117. KAIO: Escuta, tem sino batendo ali, na catedral. Minha mãe diria que é um sinal, e eu, que sou ateu de domingo e católico de véspera de prova, vou aceitar o sinal. Quem sabe é um recado de que a gente não está sozinho.
      카이우: 저기 대성당에서 종이 울려요. 어머니는 신호라고 하실 텐데, 일요일엔 무신론자고 시험 전날엔 가톨릭인 저는 그 신호를 받아들일게요. 우리가 혼자가 아니라는 전언일지도 모르죠.
 
 ### 장면 10 — 템스 강변과 호텔 로비, 밤 11시 (매기의 마지막 전화와 훅)
 
-110. MAGGIE: [em inglês] Kaio, desculpe ligar tão tarde. O Derek acabou de me mandar uma coisa que eu preciso que você veja agora, e é por isso que eu estou mandando um carro para o seu hotel em dez minutos.
+118. MAGGIE: [em inglês] Kaio, desculpe ligar tão tarde. O Derek acabou de me mandar uma coisa que eu preciso que você veja agora, e é por isso que eu estou mandando um carro para o seu hotel em dez minutos.
      매기: (영어) 카이우, 늦게 전화해서 미안해요. 데릭이 방금 지금 당장 봐야 할 걸 보냈고, 그래서 10분 뒤에 호텔로 차를 보내요.
 
-111. KAIO: Maggie, o que foi? Aconteceu algum problema com a livraria, ou com o senhor Pemberton? Eu estou aqui com a Júlia, e a gente acabou de chegar ao saguão.
+119. KAIO: Maggie, o que foi? Aconteceu algum problema com a livraria, ou com o senhor Pemberton? Eu estou aqui com a Júlia, e a gente acabou de chegar ao saguão.
      카이우: 매기, 무슨 일이에요? 서점이나 펨버턴 씨에게 문제가 생겼나요? 줄리아와 방금 로비에 도착했어요.
 
-112. MAGGIE: [em inglês] Não é um problema, é uma fotografia. A câmera de segurança de uma loja em frente à livraria, na quinta-feira da semana passada, mostra um visitante brasileiro entrando às cinco da tarde, com um guarda-chuva grande aberto, escondendo o rosto.
+120. MAGGIE: [em inglês] Não é um problema, é uma fotografia. A câmera de segurança de uma loja em frente à livraria, na quinta-feira da semana passada, mostra um visitante brasileiro entrando às cinco da tarde, com um guarda-chuva grande aberto, escondendo o rosto.
      매기: (영어) 문제가 아니라 사진이에요. 서점 맞은편 가게 보안 카메라에 지난주 목요일 오후 5시 브라질 방문자가 큰 우산을 펴 얼굴을 가린 채 들어가는 게 찍혔어요.
 
-113. JÚLIA: Brasileiro, como a senhora sabe que ele é brasileiro, se ele escondeu o rosto? Não é uma dedução apressada?
+121. JÚLIA: Brasileiro, como a senhora sabe que ele é brasileiro, se ele escondeu o rosto? Não é uma dedução apressada?
      줄리아: 브라질 사람인지 얼굴을 가렸는데 어떻게 알아요? 성급한 추론 아닌가요?
 
-114. MAGGIE: [em inglês] Ele cumprimentou o livreiro dizendo "tudo bem?" em português, e o senhor Pemberton respondeu "tudo ótimo, meu amigo". A câmera tem microfone, e o Derek conseguiu a faixa. A voz é grave e a fala é calma e antiga.
+122. MAGGIE: [em inglês] Ele cumprimentou o livreiro dizendo "tudo bem?" em português, e o senhor Pemberton respondeu "tudo ótimo, meu amigo". A câmera tem microfone, e o Derek conseguiu a faixa. A voz é grave e a fala é calma e antiga.
      매기: (영어) 서점 주인에게 포르투갈어로 "잘 지내요?"라고 인사했고 펨버턴 씨가 "아주 좋아요, 내 친구"라고 답했어요. 카메라에 마이크가 있어 데릭이 음성을 확보했어요. 목소리는 낮고 말투는 차분하고 오래됐어요.
 
-115. KAIO: Você pode me mandar o áudio agora? Eu preciso escutar, mesmo que seja só um fragmento de segundo. Às vezes a voz diz mais do que o rosto.
+123. KAIO: Você pode me mandar o áudio agora? Eu preciso escutar, mesmo que seja só um fragmento de segundo. Às vezes a voz diz mais do que o rosto.
      카이우: 지금 음성 보내 줄 수 있어요? 단 1초 조각이라도 들어야 해요. 목소리가 얼굴보다 많은 걸 말할 때가 있어요.
 
-116. MAGGIE: [em inglês] Eu mandarei o áudio e a imagem no carro, porque eu quero que você os veja na minha frente, e não num celular. Se eu estiver errada, eu quero ver a sua cara, e se eu estiver certa, também.
+124. MAGGIE: [em inglês] Eu mandarei o áudio e a imagem no carro, porque eu quero que você os veja na minha frente, e não num celular. Se eu estiver errada, eu quero ver a sua cara, e se eu estiver certa, também.
      매기: (영어) 오디오와 이미지는 차에서 보내 줄게요, 휴대폰이 아니라 제 앞에서 보길 원해요. 제가 틀렸다면 당신 표정을 보고 싶고 맞더라도 마찬가지예요.
 
-117. JÚLIA: Kaio, você está pálido. Quer que eu fale com ela, ou prefere esperar o carro? Eu posso ir buscar um copo d'água, ou um chá com leite, se você preferir.
+125. JÚLIA: Kaio, você está pálido. Quer que eu fale com ela, ou prefere esperar o carro? Eu posso ir buscar um copo d'água, ou um chá com leite, se você preferir.
      줄리아: 카이우, 창백해요. 제가 대신 말할까요, 차를 기다릴래요? 물이나, 원하면 우유 차를 가져올 수 있어요.
 
-118. KAIO: Não precisa, Júlia. Eu só estou com uma sensação esquisita. Uma lembrança que não chega, tipo quando você sabe o nome de uma música mas não consegue cantar. Tem alguma coisa no jeito de andar naquele guarda-chuva.
+126. KAIO: Não precisa, Júlia. Eu só estou com uma sensação esquisita. Uma lembrança que não chega, tipo quando você sabe o nome de uma música mas não consegue cantar. Tem alguma coisa no jeito de andar naquele guarda-chuva.
      카이우: 괜찮아요, 줄리아. 이상한 느낌이 있을 뿐이에요. 곡 이름은 아는데 부르지 못할 때처럼 오지 않는 기억요. 그 우산 든 걸음걸이에 뭔가 있어요.
 
-119. MAGGIE: [em inglês] Isso é chover no molhado, Kaio, mas eu preciso dizer: não tire conclusões antes de ver o material. Ninguém é culpado pelo andar, nem pela voz. A memória às vezes prega peças em quem está cansado.
+127. MAGGIE: [em inglês] Isso é chover no molhado, Kaio, mas eu preciso dizer: não tire conclusões antes de ver o material. Ninguém é culpado pelo andar, nem pela voz. A memória às vezes prega peças em quem está cansado.
      매기: (영어) 뻔한 말이지만 말해야 해요, 자료를 보기 전엔 결론 내리지 마요. 걷는 모양이나 목소리로 유죄가 되는 사람은 없어요. 기억은 지친 사람에게 가끔 장난을 쳐요.
 
-120. KAIO: Eu sei, Maggie, e prometo. Mas eu vou te dizer uma coisa: anteontem, na Praça Saens Peña, eu pensei que a pior parte de uma investigação é descobrir que o que a gente amava já estava rachado.
+128. KAIO: Eu sei, Maggie, e prometo. Mas eu vou te dizer uma coisa: anteontem, na Praça Saens Peña, eu pensei que a pior parte de uma investigação é descobrir que o que a gente amava já estava rachado.
      카이우: 알아요, 매기, 약속해요. 하지만 하나 말할게요. 그저께 사엔스 페냐 광장에서, 수사에서 가장 나쁜 건 사랑하던 것이 이미 금이 가 있었음을 알게 되는 것이라고 생각했어요.
 
-121. MAGGIE: [em inglês] O carro chega em cinco minutos. Fiquem no saguão, longe da janela, e não falem português em voz alta. Eu estarei no carro com o Derek, e nós vamos olhar a imagem juntos, antes de qualquer decisão.
+129. MAGGIE: [em inglês] O carro chega em cinco minutos. Fiquem no saguão, longe da janela, e não falem português em voz alta. Eu estarei no carro com o Derek, e nós vamos olhar a imagem juntos, antes de qualquer decisão.
      매기: (영어) 차는 5분 뒤에 와요. 로비에서 창문을 피하고 포르투갈어를 크게 말하지 마세요. 저는 데릭과 차에 있고 어떤 결정 전에 함께 이미지를 볼 거예요.
 
-122. KAIO: Combinado, Maggie. Júlia, pega o casaco e a bolsa, e deixa o resto do quarto como está. Se a gente voltar, a gente volta, e se a gente não voltar, eu quero que o Tadeu já tenha a foto no cofre de Brasília.
+130. KAIO: Combinado, Maggie. Júlia, pega o casaco e a bolsa, e deixa o resto do quarto como está. Se a gente voltar, a gente volta, e se a gente não voltar, eu quero que o Tadeu já tenha a foto no cofre de Brasília.
      카이우: 알겠어요, 매기. 줄리아, 코트와 가방을 챙기고 나머지는 방에 그대로 둬요. 돌아오면 돌아오는 거고, 못 돌아오면 타데우가 이미 사진을 브라질리아 금고에 넣어 두길 바라요.
 
 ## 이번 화 메모 (낭독하지 않음)

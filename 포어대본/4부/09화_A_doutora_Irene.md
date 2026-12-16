@@ -413,6 +413,44 @@
      엘레나: 적어도 하나는 다정하게 하네요. 이제 가요, 화요일에 진료소 들어가기 전에 여기 들러요, 마지막 지침을 주고 싶어요.
 
 
+### 장면 10 — 브라질리아, 카이우의 집 발코니, 수요일 밤 (카이우가 어머니 네이지에게 전화한다 — 일상 대화)
+124. NEIDE: Meu filho! Até que enfim você liga. Eu liguei no seu trabalho três vezes e a moça disse que você estava em reunião. Reunião de quê, à tarde inteira, com a mãe esperando?
+     네이지: 아들! 드디어 전화했네. 직장에 세 번이나 전화했더니 아가씨가 회의 중이라더라. 오후 내내 무슨 회의야, 엄마가 기다리는데?
+
+125. KAIO: Desculpa, mãe, o dia foi corrido. A senhora sabe que eu trabalho com contratos, e contrato é igual a novela: ninguém entende nada até o último capítulo.
+     카이우: 죄송해요, 엄마, 바쁜 하루였어요. 제가 계약 일을 하는 거 아시잖아요, 계약은 드라마 같아서 마지막 회까지 아무도 이해를 못 해요.
+
+126. NEIDE: Hum, eu sei que você é tímido para falar do trabalho. Mas me responde uma coisa: você comeu? Eu sonhei que você estava magro igual vara de pescar.
+     네이지: 흠, 일 얘기 하는 게 쑥스러운 건 알아. 하지만 하나만 대답해, 밥은 먹었니? 네가 낚싯대처럼 마른 꿈을 꿨어.
+
+127. KAIO: Comi, mãe, comi arroz, feijão e um bife acebolado na casa da Luíza. Estou até mais gordinho, pode ficar tranquila. Sonho não vale, a senhora sabe disso.
+     카이우: 먹었어요, 엄마, 루이자 집에서 밥, 콩, 양파 스테이크 먹었어요. 오히려 살쪘어요, 안심하세요. 꿈은 믿을 게 못 되잖아요.
+
+128. NEIDE: Sonho vale, sim, que a minha avó sonhou com a morte do vizinho e no outro dia ele caiu da escada. Mas deixa pra lá. Você tem rezado? Eu acendi uma vela por você hoje.
+     네이지: 꿈은 믿을 만해, 우리 할머니는 이웃의 죽음을 꿈꿨는데 다음 날 계단에서 떨어졌어. 하지만 됐다. 기도는 하고 있니? 오늘 너를 위해 초를 켰어.
+
+129. KAIO: Rezo, mãe, e agradeço a vela. Se a vela fosse um jogador, o Azulão já tinha subido de divisão há três anos. Mas me conta: a senhora foi no culto da Marilda?
+     카이우: 기도해요, 엄마, 초 고마워요. 그 초가 선수였으면 아줄랑은 3년 전에 승격했을 거예요. 그런데 말해 주세요, 마릴다 아줌마 예배에 가셨어요?
+
+130. NEIDE: Fui, domingo passado. Foi bonito, a gente cantou, o pastor fez uma oração pelas mães, e eu chorei um pouquinho. Depois a Marilda me serviu bolo de fubá, e ficou tudo bem.
+     네이지: 갔지, 지난 일요일에. 아름다웠어, 같이 노래했고 목사님이 어머니들을 위한 기도를 하셨고 나는 조금 울었어. 그리고 마릴다가 옥수수 케이크를 줬고 다 괜찮았어.
+
+131. KAIO: Que bom, mãe. Quando eu for ao Rio, eu quero ir junto na missa e depois comer um pedaço do bolo da Marilda. O importante é que a senhora está feliz.
+     카이우: 잘됐네요, 엄마. 리우에 가면 같이 미사 가고 마릴다 아줌마 케이크도 한 조각 먹고 싶어요. 중요한 건 엄마가 행복하신 거예요.
+
+132. NEIDE: Então vem logo, que eu estou ficando velha. E quando vier, traz a Luíza e o Ícaro, que eu quero fazer uma feijoada para todo mundo, com a farofa que você gosta.
+     네이지: 그럼 빨리 와, 나 늙어 가고 있어. 올 때는 루이자랑 이카루도 데려와, 모두에게 페이조아다를 해 주고 싶고, 네가 좋아하는 파로파도 만들게.
+
+133. KAIO: Combinado, mãe. Assim que esse trabalho acalmar, eu levo todo mundo. Um beijo grande, e dorme bem, que eu vou deitar também. Amanhã eu ligo cedo.
+     카이우: 약속해요, 엄마. 이 일이 가라앉자마자 다 데리고 갈게요. 큰 입맞춤을 보내고 잘 주무세요, 저도 누울게요. 내일 일찍 전화할게요.
+
+134. NEIDE: Deus te abençoe, meu filho. E não esquece: quem mente demais acaba esquecendo qual foi a primeira mentira. Fala a verdade sempre que puder, tá bom?
+     네이지: 하느님이 널 축복하시길, 아들. 그리고 잊지 마, 거짓말을 너무 많이 하면 첫 거짓말이 뭐였는지 잊어버려. 할 수 있을 때는 늘 진실을 말해, 알았지?
+
+135. KAIO: Pode deixar, mãe. Eu ando exatamente com essa regra na cabeça, só que ela vai e volta, que nem time pequeno em campeonato grande. Boa noite.
+     카이우: 걱정 마세요, 엄마. 정확히 그 규칙을 머릿속에 두고 다녀요, 다만 큰 대회의 작은 팀처럼 오락가락하죠. 안녕히 주무세요.
+
+
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 이레니가 통화에서 "팔레르모의 브라질 사람" 보고를 언급(카이우의 위장 신분이 흔들릴 수 있음), 이레니 진료소 임대료가 Planalto Alto에서 나옴, 이레니의 "군복은 옷장에" 발언과 20년 군의관 경력, 타데우가 만든 가상의 어머니 "마리아 다스 도레스".
 - 다음 화로 이어지는 끈: 카이우가 다음 주 화요일 재진 때 이레니에게 두 번째 접근을 시도하며, 이레니가 의심을 키우는지, 자금 추적(Planalto Alto)과 어떻게 이어지는지 확인한다.
