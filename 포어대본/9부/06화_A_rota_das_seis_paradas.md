@@ -280,8 +280,8 @@
 083. KAIO: Um contador, ou um analista. Isso me lembra do Tadeu, que calcula até a gorjeta do cafezinho e depois reclama que o troco não bate.
      카이우: 회계사나 분석가겠네요. 커피 팁까지 계산하고 거스름돈이 안 맞는다고 불평하는 타데우가 생각나요.
 
-084. SIMON: [em inglês] Then I'll send the notes to Maggie in the usual way, sir. Enjoy your coffee. In this house, even the kettle works for the service.
-     사이먼: (영어) 그럼 평소 방식으로 매기에게 메모를 보내겠습니다. 커피 맛있게 드세요. 이 집에서는 주전자도 기관을 위해 일해요.
+084. SIMON: [em inglês] Then I'll send the notes to Maggie in the usual way, sir. Enjoy your coffee. In this café, even the teaspoons work for the service.
+     사이먼: (영어) 그럼 평소 방식으로 매기에게 메모를 보내겠습니다. 커피 맛있게 드세요. 이 카페에서는 찻숟가락도 기관을 위해 일해요.
 
 085. KAIO: Vou aproveitar, obrigado. E, Simon, fica de olho no guarda-chuva dele, que eu tenho a impressão de que ele é o único em Londres sem um.
      카이우: 즐길게요, 고마워요. 그리고 사이먼, 그의 우산을 잘 지켜봐요. 런던에서 우산이 없는 유일한 사람 같거든요.
@@ -385,47 +385,47 @@
 117. MAGGIE: [em inglês] Kaio, I'm using the hotel's landline, because Simon just sent me the photograph. The grey coat followed you from the station to your door, then stood across the street for twenty minutes. He is still there.
      매기: (영어) 카이우, 호텔 일반 전화로 걸어요. 사이먼이 방금 사진을 보냈거든요. 회색 외투가 역에서 당신 방 문까지 따라왔고 길 건너에서 20분 서 있었어요. 아직도 거기 있어요.
 
-118. KAIO: Eu estou de pé na janela, com a luz apagada, e eu vejo um homem de casaco cinza debaixo do poste. Ele acabou de acender um cigarro, o que mostra que não é profissional, ou que quer que eu ache isso.
+118. KAIO: Maggie, uma última pergunta enquanto o Simon manda as fotos: o Simon sabe de tudo isso, ou ele só viu o homem do casaco?
+     카이우: 매기, 사이먼이 사진을 보내는 동안 질문이에요. 사이먼은 이 모든 걸 알고 있나요, 아니면 외투 남자만 봤나요?
+
+119. MAGGIE: [em inglês] He knows exactly what he needs: a face, a coat, and a time. The rest is mine. A good junior is a man who doesn't ask for more than he can carry, and that's why he's still alive.
+     매기: (영어) 필요한 것만 정확히 알아요. 얼굴, 외투, 시각. 나머지는 내 몫이에요. 좋은 후배란 짊어질 수 있는 이상을 요구하지 않는 사람이고, 그래서 아직 살아 있죠.
+
+120. KAIO: Eu estou de pé na janela, com a luz apagada, e eu vejo um homem de casaco cinza debaixo do poste. Ele acabou de acender um cigarro, o que mostra que não é profissional, ou que quer que eu ache isso.
      카이우: 불을 끄고 창가에 서 있는데 가로등 아래 회색 외투 남자가 보여요. 방금 담배에 불을 붙였는데 전문가가 아니거나 내가 그렇게 생각하길 바라는 거죠.
 
-119. MAGGIE: [em inglês] I wouldn't draw conclusions from a cigarette. Now listen: Simon's photograph went through our system. The man has no record, but we found his entry in the passenger list of a flight from São Paulo that landed on the same morning as yours.
+121. MAGGIE: [em inglês] I wouldn't draw conclusions from a cigarette. Now listen: Simon's photograph went through our system. The man has no record, but we found his entry in the passenger list of a flight from São Paulo that landed on the same morning as yours.
      매기: (영어) 담배 하나로 결론을 내리진 말아요. 들어요. 사이먼의 사진이 우리 시스템을 거쳤어요. 기록은 없지만 당신과 같은 날 아침에 착륙한 상파울루발 비행기 승객 명단에서 그의 입국 기록을 찾았어요.
 
-120. KAIO: Um brasileiro, então. Num voo de São Paulo, o que significa que ele não saiu de Brasília no mesmo avião que eu, mas chegou a Londres pouco depois, como se tivesse recebido o aviso com algumas horas de atraso.
+122. KAIO: Um brasileiro, então. Num voo de São Paulo, o que significa que ele não saiu de Brasília no mesmo avião que eu, mas chegou a Londres pouco depois, como se tivesse recebido o aviso com algumas horas de atraso.
      카이우: 그럼 브라질 사람이군요. 상파울루발 비행기라는 건 나와 같은 비행기로 브라질리아에서 오지 않았지만 몇 시간 늦게 통보를 받은 것처럼 바로 뒤에 런던에 닿았다는 뜻이에요.
 
-121. MAGGIE: [em inglês] That's my reading too. Which brings me back to the important question: who in Brasília knew that you were coming to London? Think carefully, because your answer will be the shortest list you have ever made.
+123. MAGGIE: [em inglês] That's my reading too. Which brings me back to the important question: who in Brasília knew that you were coming to London? Think carefully, because your answer will be the shortest list you have ever made.
      매기: (영어) 제 해석도 같아요. 그래서 중요한 질문으로 돌아가요. 브라질리아에서 당신이 런던에 온다는 걸 누가 알았죠? 신중히 생각해요, 당신 답이 지금껏 만든 가장 짧은 목록이 될 테니까요.
 
-122. KAIO: Helena, que me mandou, o Tadeu, que ficou no log, e a Luíza, que sabia só "Londres, capacitação". E, pelo papel de missão técnica que a chefe assinou, qualquer pessoa que tenha acesso aos registros de viagem da casa.
+124. KAIO: Helena, que me mandou, o Tadeu, que ficou no log, e a Luíza, que sabia só "Londres, capacitação". E, pelo papel de missão técnica que a chefe assinou, qualquer pessoa que tenha acesso aos registros de viagem da casa.
      카이우: 저를 보낸 엘레나, 로그를 맡은 타데우, "런던, 교육"만 안 루이자예요. 그리고 팀장님이 서명한 기술 임무 서류 때문에 기관 출장 기록에 접근할 수 있는 누구든요.
 
-123. MAGGIE: [em inglês] The travel records. Who could read those?
+125. MAGGIE: [em inglês] The travel records. Who could read those?
      매기: (영어) 출장 기록이요. 누가 읽을 수 있죠?
 
-124. KAIO: A secretaria da chefe, a administração, a Corregedoria, e... qualquer pessoa com credencial de supervisão. Maggie, lá no Brasil, eu disse a todo mundo que estaria em Salvador, em capacitação, exatamente para que ninguém soubesse de Londres.
+126. KAIO: A secretaria da chefe, a administração, a Corregedoria, e... qualquer pessoa com credencial de supervisão. Maggie, lá no Brasil, eu disse a todo mundo que estaria em Salvador, em capacitação, exatamente para que ninguém soubesse de Londres.
      카이우: 팀장님 비서, 행정팀, 감찰부, 그리고... 감독 인증이 있는 누구든요. 매기, 브라질에선 모두에게 살바도르에서 교육 중이라고 했어요. 런던을 아무도 모르게 하려고요.
 
-125. MAGGIE: [em inglês] Then someone saw through your lie in less than twenty-four hours, which is more than a coincidence. Kaio, I'm going to say something unpleasant: the Glazier may not be a leak. He may be a mirror. He reflects what he sees in your house, and he does it faster than you can lie.
+127. MAGGIE: [em inglês] Then someone saw through your lie in less than twenty-four hours, which is more than a coincidence. Kaio, I'm going to say something unpleasant: the Glazier may not be a leak. He may be a mirror. He reflects what he sees in your house, and he does it faster than you can lie.
      매기: (영어) 그럼 누군가 24시간도 안 돼 당신 거짓말을 간파했다는 건데, 우연 이상이에요. 불쾌한 말을 할게요. 유리장이는 유출구가 아니라 거울일 수 있어요. 당신 집에서 보는 것을 반사하고 당신이 거짓말하는 것보다 빨라요.
 
-126. KAIO: Uma casa de vidro com um espelho dentro. Que imagem horrível para dormir com ela. Maggie, o que a gente faz com o homem do poste? Eu não quero ir na onda dele e acabar onde ele quiser.
+128. KAIO: Uma casa de vidro com um espelho dentro. Que imagem horrível para dormir com ela. Maggie, o que a gente faz com o homem do poste? Eu não quero ir na onda dele e acabar onde ele quiser.
      카이우: 안에 거울이 있는 유리 집이라니. 안고 자기엔 끔찍한 이미지네요. 매기, 가로등 아래 남자는 어떻게 하죠? 그의 장단에 맞춰 끌려가다 그가 원하는 곳에 닿고 싶진 않아요.
 
-127. MAGGIE: [em inglês] Nothing tonight. Tomorrow, you will walk out of the hotel with an umbrella, and let him follow you to a place of our choosing. Simon will be there. But, Kaio, don't call Brasília, don't send a message, and don't tell anyone, not even Helena, until we know who else is looking.
+129. MAGGIE: [em inglês] Nothing tonight. Tomorrow, you will walk out of the hotel with an umbrella, and let him follow you to a place of our choosing. Simon will be there. But, Kaio, don't call Brasília, don't send a message, and don't tell anyone, not even Helena, until we know who else is looking.
      매기: (영어) 오늘 밤엔 아무것도 안 해요. 내일 우산을 들고 호텔을 나서서 우리가 고른 곳까지 그가 따라오게 둬요. 사이먼이 거기 있을 거예요. 하지만 카이우, 브라질리아에 전화하지 말고 메시지도 보내지 말고 누구에게도, 엘레나에게도, 다른 누가 보고 있는지 알기 전까진 말하지 마요.
 
-128. KAIO: Entendido, e eu detesto, mas entendo. Vou dormir de sapato e de olho aberto, como o meu mentor me ensinaria. Aliás, Maggie, o nome de quem me ensinou tudo isso está na ponta da língua, mas eu preciso de mais do que um pressentimento.
+130. KAIO: Entendido, e eu detesto, mas entendo. Vou dormir de sapato e de olho aberto, como o meu mentor me ensinaria. Aliás, Maggie, o nome de quem me ensinou tudo isso está na ponta da língua, mas eu preciso de mais do que um pressentimento.
      카이우: 알겠습니다. 싫지만 이해해요. 신발 신고 눈을 뜬 채 자겠습니다, 스승님이 가르쳤을 법하게요. 그런데 매기, 이걸 전부 나한테 가르친 사람 이름이 혀끝에 맴돌지만 예감 이상의 게 필요해요.
 
-129. MAGGIE: [em inglês] Then think quietly, my friend. The best detectors don't shout. Good night, Kaio. And remember what I said at the café: whoever looks stands out, but whoever is looked at, in a house of glass, stands out even more.
+131. MAGGIE: [em inglês] Then think quietly, my friend. The best detectors don't shout. Good night, Kaio. And remember what I said at the café: whoever looks stands out, but whoever is looked at, in a house of glass, stands out even more.
      매기: (영어) 그럼 조용히 생각해요, 친구. 최고의 탐지자는 소리 지르지 않아요. 잘 자요, 카이우. 그리고 카페에서 한 말을 기억해요. 보는 사람이 눈에 띄지만, 유리 집에서 보이는 사람은 더 눈에 띄어요.
-
-130. KAIO: Maggie, uma última pergunta antes de desligar: o Simon sabe de tudo isso, ou ele só viu o homem do casaco?
-     카이우: 매기, 끊기 전에 마지막 질문이에요. 사이먼은 이 모든 걸 알고 있나요, 아니면 외투 남자만 봤나요?
-
-131. MAGGIE: [em inglês] He knows exactly what he needs: a face, a coat, and a time. The rest is mine. A good junior is a man who doesn't ask for more than he can carry, and that's why he's still alive.
-     매기: (영어) 필요한 것만 정확히 알아요. 얼굴, 외투, 시각. 나머지는 내 몫이에요. 좋은 후배란 짊어질 수 있는 이상을 요구하지 않는 사람이고, 그래서 아직 살아 있죠.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 가로챈 메시지에서 중개인이 발신자를 "o Vidraceiro"(유리장이)로 부름(2년 전부터 세 건 연관). 메시지가 베타 버전 내용과 일치하고 "Pardal은 보관소에 없음, 아마도 미끼"라고 적혀 있어 발신자가 함정을 간파했음. 상파울루발 승객 명단에 있는 회색 외투 남자가 런던에서 카이우를 미행. 카이우가 "살바도르 교육"이라고 둘러댔는데도 누군가 24시간 안에 런던행을 알아챔. 카이우가 "누가 이걸 가르쳤는지 생각해야 한다"고 말하며 오레스치스를 의심하기 시작함(명시하지 않음).

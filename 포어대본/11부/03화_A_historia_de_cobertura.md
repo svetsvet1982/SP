@@ -19,7 +19,6 @@
 - **pagar mico** — 창피를 당하다
 - **vestir a camisa** — 한 팀·한 역할에 몰입해 헌신하다
 - **sem tirar nem pôr** — 하나도 더하거나 빼지 않고, 있는 그대로
-- **jogar verde para colher maduro** — 슬쩍 떠보아 속내를 알아내다
 - **puxar assunto** — 말을 걸어 대화를 시작하다
 - **pôr as cartas na mesa** — 숨김없이 속내를 털어놓다
 
@@ -245,303 +244,331 @@
      네이지 부인: 손주라니! 손주라고 했어! 아이고 얘야, 그 말만으로도 오늘 초를 켜겠다. 하느님과 함께 가거라, 잘 먹고 따뜻하게 입어라, 알겠니?
 
 
+054. KAIO: A senhora gosta de puxar assunto de política só pra me ver rir, né, mãe? Mas confesso que é a melhor parte do meu domingo.
+     카이우: 엄마는 저를 웃기려고 정치 얘기를 꺼내시는 거죠, 그렇죠? 하지만 고백하자면 일요일 중 제일 좋은 부분이에요.
+
+
+055. NEIDE: É pra isso que serve mãe, meu filho: pra reclamar do governo, rezar pelo time e te lembrar de comer. Quem tem mãe, tem três empregos num só coração.
+     네이지 부인: 엄마가 그러라고 있는 거란다, 얘야. 정부에 불평하고, 팀을 위해 기도하고, 네가 밥 먹도록 일깨우는 것. 엄마가 있으면 한 마음에 직업이 세 개란다.
+
+
 ### 장면 5 — 엘레나의 사무실, 월요일 오전 9시 (함정 질문 리허설)
 
-054. HELENA: Muito bem, Eduardo Lacerda. A partir de agora, eu sou a Sofia, a assistente do doutor Keller, e você é um consultor que quer abrir conta. Qualquer erro, eu paro. Pronto?
+056. HELENA: Muito bem, Eduardo Lacerda. A partir de agora, eu sou a Sofia, a assistente do doutor Keller, e você é um consultor que quer abrir conta. Qualquer erro, eu paro. Pronto?
      엘레나: 좋아요, 에두아르두 라세르다. 지금부터 저는 켈러 박사의 비서 소피아이고, 당신은 계좌를 열고 싶은 컨설턴트예요. 실수하면 제가 멈춰요. 준비됐나요?
 
 
-055. KAIO: Pronto. Bom dia, aqui é Eduardo Lacerda, da Lacerda Comex, de Brasília. Estou ligando a respeito de uma consulta enviada por e-mail na semana passada.
+057. KAIO: Pronto. Bom dia, aqui é Eduardo Lacerda, da Lacerda Comex, de Brasília. Estou ligando a respeito de uma consulta enviada por e-mail na semana passada.
      카이우: 준비됐어요. 안녕하세요, 브라질리아 라세르다 코멕스의 에두아르두 라세르다입니다. 지난주 이메일로 보낸 문의 건으로 전화드립니다.
 
 
-056. HELENA: Pois não, senhor Lacerda. Há quanto tempo o senhor trabalha com licenciamento de mineração?
+058. HELENA: Pois não, senhor Lacerda. Há quanto tempo o senhor trabalha com licenciamento de mineração?
      엘레나: 네, 라세르다 씨. 채굴 인허가 일을 하신 지 얼마나 되었나요?
 
 
-057. KAIO: Há onze anos, os últimos três com a minha própria consultoria. Antes disso trabalhei em duas empresas de importação de equipamentos, uma em Niterói e outra em Brasília.
+059. KAIO: Há onze anos, os últimos três com a minha própria consultoria. Antes disso trabalhei em duas empresas de importação de equipamentos, uma em Niterói e outra em Brasília.
      카이우: 11년이고 최근 3년은 제 컨설팅 회사에서 했어요. 그전엔 장비 수입 회사 두 곳에서 일했고, 한 곳은 니테로이, 한 곳은 브라질리아였습니다.
 
 
-058. HELENA: Nome dessas duas empresas, por favor. Ah, e o nome do seu primeiro chefe.
+060. HELENA: Nome dessas duas empresas, por favor. Ah, e o nome do seu primeiro chefe.
      엘레나: 두 회사 이름을 알려 주세요. 아, 그리고 첫 상사 이름도요.
 
 
-059. KAIO: A primeira era a Fluxomar Equipamentos, e o chefe se chamava Alcides, seu Alcides... deixa eu lembrar o sobrenome... deu um branco. Desculpe, faz muito tempo.
+061. KAIO: A primeira era a Fluxomar Equipamentos, e o chefe se chamava Alcides, seu Alcides... deixa eu lembrar o sobrenome... deu um branco. Desculpe, faz muito tempo.
      카이우: 첫 회사는 플루쇼마르 장비였고 상사 이름은 알시지스, 알시지스 씨... 성이 뭐였더라... 머릿속이 하얘졌어요. 죄송해요, 오래전 일이라서요.
 
 
-060. HELENA: Pare. Primeiro erro. Branco, nunca. Quem inventa uma história precisa ter na ponta da língua os nomes da primeira empresa, do primeiro chefe e do primeiro salário. O sobrenome era Pimentel. Repete.
+062. HELENA: Pare. Primeiro erro. Branco, nunca. Quem inventa uma história precisa ter na ponta da língua os nomes da primeira empresa, do primeiro chefe e do primeiro salário. O sobrenome era Pimentel. Repete.
      엘레나: 멈춰요. 첫 번째 실수예요. 하얘지면 안 돼요. 이야기를 지어낸 사람은 첫 회사, 첫 상사, 첫 월급을 술술 말할 수 있어야 해요. 성은 피멘텔이에요. 반복해요.
 
 
-061. KAIO: Alcides Pimentel, Fluxomar Equipamentos, Niterói, primeiro salário quatro mil e duzentos reais. Pimentel, Pimentel, Pimentel. Pronto, já tá na ponta da língua.
+063. KAIO: Alcides Pimentel, Fluxomar Equipamentos, Niterói, primeiro salário quatro mil e duzentos reais. Pimentel, Pimentel, Pimentel. Pronto, já tá na ponta da língua.
      카이우: 알시지스 피멘텔, 플루쇼마르 장비, 니테로이, 첫 월급 4,200헤알. 피멘텔, 피멘텔, 피멘텔. 됐어요, 이제 입에 붙었어요.
 
 
-062. HELENA: Bom. Segunda pergunta, uma armadilha que o banco adora: o senhor mencionou clientes em Manaus. Qual foi o último café que o senhor tomou com um deles, e onde?
+064. HELENA: Bom. Segunda pergunta, uma armadilha que o banco adora: o senhor mencionou clientes em Manaus. Qual foi o último café que o senhor tomou com um deles, e onde?
      엘레나: 좋아요. 두 번째 질문은 은행이 좋아하는 함정이에요. 마나우스에 고객이 있다고 하셨죠. 그중 한 분과 마지막으로 마신 커피는 언제, 어디서였나요?
 
 
-063. KAIO: Foi mês passado, num café perto do porto, com o dono de uma empresa de dragas. A gente falou de prazo de licença e do calor, porque em Manaus todo mundo fala do calor antes de falar do negócio.
+065. KAIO: Foi mês passado, num café perto do porto, com o dono de uma empresa de dragas. A gente falou de prazo de licença e do calor, porque em Manaus todo mundo fala do calor antes de falar do negócio.
      카이우: 지난달 항구 근처 카페에서 준설선 회사 사장과 마셨어요. 허가 기한과 더위 얘기를 했는데, 마나우스에선 사업 얘기 전에 다들 더위 얘기를 하거든요.
 
 
-064. HELENA: Excelente. Você misturou um detalhe verdadeiro, o calor, com um detalhe fabricado, o cliente. Esse é o jeito. Mas a pergunta seguinte é pior: qual é o nome do seu pai?
+066. HELENA: Excelente. Você misturou um detalhe verdadeiro, o calor, com um detalhe fabricado, o cliente. Esse é o jeito. Mas a pergunta seguinte é pior: qual é o nome do seu pai?
      엘레나: 훌륭해요. 사실인 디테일(더위)과 만든 디테일(고객)을 섞었어요. 그 방식이에요. 하지만 다음 질문은 더 고약해요. 아버지 성함이 어떻게 되시죠?
 
 
-065. KAIO: Aqui eu falo a verdade, o mais perto possível: meu pai já faleceu, era carioca, trabalhava com transporte. Se eu mudar o nome dele, eu vou tropeçar. Posso manter?
+067. KAIO: Aqui eu falo a verdade, o mais perto possível: meu pai já faleceu, era carioca, trabalhava com transporte. Se eu mudar o nome dele, eu vou tropeçar. Posso manter?
      카이우: 여기선 가능한 한 진실에 가깝게 말해요. 아버지는 돌아가셨고 리우 사람이었으며 운송 일을 했어요. 이름을 바꾸면 걸려 넘어질 거예요. 그대로 둬도 될까요?
 
 
-066. HELENA: Nome do pai, nome da mãe e cidade de origem você mantém, mas muda o sobrenome do lado paterno, porque ele aparece no seu passaporte verdadeiro. Mantém tudo que a emoção protege.
+068. HELENA: Nome do pai, nome da mãe e cidade de origem você mantém, mas muda o sobrenome do lado paterno, porque ele aparece no seu passaporte verdadeiro. Mantém tudo que a emoção protege.
      엘레나: 아버지 이름, 어머니 이름, 출신 도시는 유지하되 아버지 쪽 성은 바꾸세요. 진짜 여권에 나오니까요. 감정이 지켜 주는 것은 전부 유지해요.
 
 
-067. KAIO: Anotado. Posso fazer uma pergunta fora do ensaio, chefe? Quanto tempo uma pessoa aguenta ser outra sem se perder?
+069. KAIO: Anotado. Posso fazer uma pergunta fora do ensaio, chefe? Quanto tempo uma pessoa aguenta ser outra sem se perder?
      카이우: 적어 뒀어요. 리허설 밖의 질문 하나 해도 돼요, 팀장님? 사람은 얼마 동안이나 다른 사람으로 살 수 있나요, 자기를 잃지 않고요?
 
 
-068. HELENA: Depende do quanto você veste a camisa e de quanto você lembra que é uma camisa. Quem esquece que é personagem se perde, e quem esquece que o personagem tem que ser crível, é pego. Próxima pergunta, Eduardo.
+070. HELENA: Depende do quanto você veste a camisa e de quanto você lembra que é uma camisa. Quem esquece que é personagem se perde, e quem esquece que o personagem tem que ser crível, é pego. Próxima pergunta, Eduardo.
      엘레나: 그 역할에 얼마나 몰입하는지, 그리고 그게 옷일 뿐임을 얼마나 기억하는지에 달렸어요. 인물임을 잊으면 길을 잃고, 인물이 그럴듯해야 한다는 걸 잊으면 들켜요. 다음 질문입니다, 에두아르두.
 
 
-069. HELENA: O senhor falou que está há três anos no negócio. A minha ficha mostra que a sua empresa tem só dois anos e dez meses de CNPJ. Como explica essa diferença?
+071. HELENA: O senhor falou que está há três anos no negócio. A minha ficha mostra que a sua empresa tem só dois anos e dez meses de CNPJ. Como explica essa diferença?
      엘레나: 3년째 사업 중이라고 하셨죠. 제 서류에는 귀사의 사업자 등록이 2년 10개월뿐이라고 나옵니다. 이 차이를 어떻게 설명하시겠습니까?
 
 
-070. KAIO: Ah, a senhora tem razão em perguntar. Eu comecei a atender clientes como autônomo antes de abrir a empresa; foram uns dois meses de preparação. Eu não escondi nada, só arredondei.
+072. KAIO: Ah, a senhora tem razão em perguntar. Eu comecei a atender clientes como autônomo antes de abrir a empresa; foram uns dois meses de preparação. Eu não escondi nada, só arredondei.
      카이우: 아, 물으실 만합니다. 회사를 열기 전에 개인으로 고객을 받기 시작했어요, 준비 기간이 두 달쯤이었죠. 숨긴 건 없고 반올림했을 뿐입니다.
 
 
-071. HELENA: Boa resposta, rápida mas não apressada. Isso foi um teste: eu tentei te pegar no pulo e você contornou sem mentir mais. Quando a pergunta é difícil, responda com uma verdade pequena.
+073. HELENA: Boa resposta, rápida mas não apressada. Isso foi um teste: eu tentei te pegar no pulo e você contornou sem mentir mais. Quando a pergunta é difícil, responda com uma verdade pequena.
      엘레나: 좋은 대답이에요, 빠르지만 서두르지 않았어요. 이건 시험이었어요. 제가 현장에서 잡으려 했는데 당신은 거짓을 더하지 않고 피했죠. 질문이 어려우면 작은 진실로 답하세요.
 
 
-072. KAIO: Gostei desse conselho. A mentira grande a gente conta uma vez; a verdade pequena a gente conta quantas vezes precisar.
+074. KAIO: Gostei desse conselho. A mentira grande a gente conta uma vez; a verdade pequena a gente conta quantas vezes precisar.
      카이우: 그 조언 마음에 들어요. 큰 거짓은 한 번만 말하면 되지만 작은 진실은 필요한 만큼 말할 수 있죠.
 
 
-073. HELENA: Última pergunta, a mais perigosa: por que o senhor veio ao nosso banco e não a outro? Responda olhando nos meus olhos, sem pensar.
+075. HELENA: Última pergunta, a mais perigosa: por que o senhor veio ao nosso banco e não a outro? Responda olhando nos meus olhos, sem pensar.
      엘레나: 마지막 질문이고 가장 위험해요. 왜 다른 은행이 아니라 저희 은행에 오셨나요? 제 눈을 보고 생각하지 말고 대답하세요.
 
 
-074. KAIO: Porque um cliente meu, que me pediu discrição, me disse que o doutor Keller é um homem que ouve antes de falar, e na minha profissão confiança vale mais que juros.
+076. KAIO: Porque um cliente meu, que me pediu discrição, me disse que o doutor Keller é um homem que ouve antes de falar, e na minha profissão confiança vale mais que juros.
      카이우: 의뢰인 한 분이, 신중을 요청하신 분인데, 켈러 박사님은 말하기 전에 듣는 분이라고 했고, 제 직업에서는 신뢰가 이자보다 값지니까요.
 
 
-075. HELENA: Perfeito. Ele vai gostar da palavra "discrição" e vai desconfiar de quem fala demais. Agora, vamos repetir a sessão de cabo a rabo, do "bom dia" ao "obrigado", três vezes seguidas.
+077. HELENA: Perfeito. Ele vai gostar da palavra "discrição" e vai desconfiar de quem fala demais. Agora, vamos repetir a sessão de cabo a rabo, do "bom dia" ao "obrigado", três vezes seguidas.
      엘레나: 완벽해요. 그는 "신중"이라는 단어를 좋아하고 말이 너무 많은 사람은 의심할 거예요. 이제 "안녕하세요"부터 "감사합니다"까지 처음부터 끝까지 세 번 연달아 반복해요.
 
 
 ### 장면 6 — ABIN 기술실, 월요일 오후 3시 (타데우의 "수상한 은행원" 모의 전화)
 
-076. TADEU: Pronto, Eduardo, eu vou ligar pro seu número da Lacerda Comex fingindo ser um analista suíço desconfiado. Fale pelos cotovelos se for preciso, mas não fale demais. Pode ser?
+078. TADEU: Pronto, Eduardo, eu vou ligar pro seu número da Lacerda Comex fingindo ser um analista suíço desconfiado. Fale pelos cotovelos se for preciso, mas não fale demais. Pode ser?
      타데우: 자, 에두아르두, 의심 많은 스위스 분석가인 척하고 라세르다 코멕스 번호로 전화할게요. 필요하면 쉴 새 없이 말해도 되지만 너무 많이 하지는 말아요. 괜찮죠?
 
 
-077. KAIO: Se eu falar pelos cotovelos, vão pensar que eu escondo algo; se eu calar, vão pensar que eu escondo ainda mais. Então eu respondo só o que for perguntado. Pode ligar.
+079. KAIO: Se eu falar pelos cotovelos, vão pensar que eu escondo algo; se eu calar, vão pensar que eu escondo ainda mais. Então eu respondo só o que for perguntado. Pode ligar.
      카이우: 쉴 새 없이 말하면 뭔가 숨긴다고 생각할 테고, 입을 다물면 더 숨긴다고 생각하겠죠. 그러니 물은 것만 대답할게요. 전화해요.
 
 
-078. TADEU: [em inglês] Good afternoon, Mister Lacerda. This is the compliance department at Keller and Company. We would like to verify a few details before our meeting. Is this a good moment?
+080. TADEU: [em inglês] Good afternoon, Mister Lacerda. This is the compliance department at Keller and Company. We would like to verify a few details before our meeting. Is this a good moment?
      타데우: (영어) 안녕하세요, 라세르다 씨. 켈러 앤 컴퍼니 컴플라이언스 부서입니다. 면담 전에 몇 가지를 확인하고 싶습니다. 지금 통화 괜찮으신가요?
 
 
-079. KAIO: [em inglês] Good afternoon. Yes, of course, I have a few minutes. Please go ahead, I am happy to clarify anything you need.
+081. KAIO: [em inglês] Good afternoon. Yes, of course, I have a few minutes. Please go ahead, I am happy to clarify anything you need.
      카이우: (영어) 안녕하세요. 네, 물론이죠, 몇 분 시간 있습니다. 말씀하세요, 필요한 건 뭐든 기꺼이 설명드리겠습니다.
 
 
-080. TADEU: [em inglês] Your company registration shows a business address in Brasília, but your website mentions an office in Manaus as well. Which one is your main office, please?
+082. TADEU: [em inglês] Your company registration shows a business address in Brasília, but your website mentions an office in Manaus as well. Which one is your main office, please?
      타데우: (영어) 귀사의 등록에는 브라질리아 주소가 있는데, 웹사이트에는 마나우스 사무실도 있다고 나옵니다. 어느 쪽이 본사인가요?
 
 
-081. KAIO: [em inglês] The main office is in Brasília. In Manaus we only rent a small desk, in a shared room, because most of my clients are there and the flights are long.
+083. KAIO: [em inglês] The main office is in Brasília. In Manaus we only rent a small desk, in a shared room, because most of my clients are there and the flights are long.
      카이우: (영어) 본사는 브라질리아입니다. 마나우스에서는 고객 대부분이 거기 있고 비행이 길어서 공유 사무실의 작은 책상 하나만 빌립니다.
 
 
-082. TADEU: [em inglês] And the funds you intend to deposit with us, where do they come from, in simple terms?
+084. TADEU: [em inglês] And the funds you intend to deposit with us, where do they come from, in simple terms?
      타데우: (영어) 그리고 저희에게 예치하려는 자금은 간단히 말해 어디에서 나오는 것입니까?
 
 
-083. KAIO: [em inglês] Consulting fees and commissions from foreign buyers of mining equipment. I can send contracts and invoices from the last two years, if that helps your department.
+085. KAIO: [em inglês] Consulting fees and commissions from foreign buyers of mining equipment. I can send contracts and invoices from the last two years, if that helps your department.
      카이우: (영어) 채굴 장비 외국 구매자들에게서 받는 컨설팅 수수료와 중개 수수료입니다. 도움이 된다면 지난 2년간의 계약서와 청구서를 보내 드릴 수 있습니다.
 
 
-084. TADEU: Pare, pare! Isso foi bom. Eu tô até com raiva, porque queria te pegar no erro e você não deu chance. Mas olha: você usou "I am happy to clarify" três vezes, e isso é um tique que um cara de banco repara.
+086. TADEU: Pare, pare! Isso foi bom. Eu tô até com raiva, porque queria te pegar no erro e você não deu chance. Mas olha: você usou "I am happy to clarify" três vezes, e isso é um tique que um cara de banco repara.
      타데우: 멈춰요, 멈춰! 좋았어요. 오히려 화가 나요, 실수를 잡고 싶었는데 틈을 안 줘서요. 근데 봐요, "기꺼이 설명드리겠다"를 세 번 썼는데 은행 사람은 그런 버릇을 알아채요.
 
 
-085. KAIO: Fui eu que pisei na bola de novo? Caraca, até o meu inglês tem sotaque de Tijuca quando eu fico nervoso.
+087. KAIO: Fui eu que pisei na bola de novo? Caraca, até o meu inglês tem sotaque de Tijuca quando eu fico nervoso.
      카이우: 또 제가 실수한 거예요? 아이고, 긴장하면 제 영어까지 치주카 억양이 나와요.
 
 
-086. TADEU: Sotaque é bom, sotaque é humano. O problema é o tique. Varia: "happy to help", "glad to explain", "no problem at all". Quem repete a mesma frase parece que decorou um roteiro.
+088. TADEU: Sotaque é bom, sotaque é humano. O problema é o tique. Varia: "happy to help", "glad to explain", "no problem at all". Quem repete a mesma frase parece que decorou um roteiro.
      타데우: 억양은 좋아요, 사람다우니까요. 문제는 버릇이에요. 바꿔 가며 쓰세요. "happy to help", "glad to explain", "no problem at all". 같은 문장을 반복하면 대본을 외운 것처럼 보여요.
 
 
 ### 장면 7 — 엘레나의 사무실, 화요일 오전 10시 (은행에 진짜 전화)
 
-087. HELENA: Chegou a hora. A linha está limpa, o gravador está ligado, o Tadeu está com os fones e eu estou com o caderno. Kaio, respira fundo e lembra: você é o Eduardo, e o Eduardo é um chato.
+089. HELENA: Chegou a hora. A linha está limpa, o gravador está ligado, o Tadeu está com os fones e eu estou com o caderno. Kaio, respira fundo e lembra: você é o Eduardo, e o Eduardo é um chato.
      엘레나: 때가 왔어요. 회선은 깨끗하고, 녹음기는 켜졌고, 타데우는 헤드폰을 썼고, 저는 수첩을 들었어요. 카이우, 숨을 깊게 쉬고 기억해요. 당신은 에두아르두고 에두아르두는 지루한 사람이에요.
 
 
-088. KAIO: Respirando. Eduardo, Eduardo, chato, chato, chato. Pode discar, Tadeu.
+090. KAIO: Respirando. Eduardo, Eduardo, chato, chato, chato. Pode discar, Tadeu.
      카이우: 숨 쉬는 중이에요. 에두아르두, 에두아르두, 지루한 사람, 지루한 사람. 걸어요, 타데우.
 
 
-089. SOFIA: [em inglês] Keller and Company, good morning. How may I direct your call?
+091. SOFIA: [em inglês] Keller and Company, good morning. How may I direct your call?
      소피아: (영어) 켈러 앤 컴퍼니입니다, 안녕하세요. 어디로 연결해 드릴까요?
 
 
-090. KAIO: [em inglês] Good morning. This is Eduardo Lacerda, from Lacerda Comex, in Brazil. I sent an inquiry last week to the private clients department, and I would like to follow up, if possible.
+092. KAIO: [em inglês] Good morning. This is Eduardo Lacerda, from Lacerda Comex, in Brazil. I sent an inquiry last week to the private clients department, and I would like to follow up, if possible.
      카이우: (영어) 안녕하세요. 브라질 라세르다 코멕스의 에두아르두 라세르다입니다. 지난주 프라이빗 클라이언트 부서에 문의를 보냈고, 가능하다면 후속 연락을 드리고 싶습니다.
 
 
-091. SOFIA: [em inglês] Of course, Mister Lacerda. I remember your message. Doctor Keller reads all inquiries personally, and he asked me to call you back, but I am glad you called first.
+093. SOFIA: [em inglês] Of course, Mister Lacerda. I remember your message. Doctor Keller reads all inquiries personally, and he asked me to call you back, but I am glad you called first.
      소피아: (영어) 물론이죠, 라세르다 씨. 보내 주신 메시지 기억합니다. 켈러 박사님은 모든 문의를 직접 읽으시고 제게 회신하라고 하셨는데, 먼저 전화 주셔서 반갑습니다.
 
 
-092. KAIO: [em inglês] That is very kind. I know your bank is selective, so I tried to keep my message short and to the point. Is there anything missing from my side?
+094. KAIO: [em inglês] That is very kind. I know your bank is selective, so I tried to keep my message short and to the point. Is there anything missing from my side?
      카이우: (영어) 친절하시네요. 은행이 까다롭게 고객을 받는다고 알고 있어서 메시지를 짧고 핵심만 쓰려 했습니다. 제 쪽에서 빠진 것이 있을까요?
 
 
-093. SOFIA: [em inglês] Doctor Keller can receive you in ten days, on a Thursday morning. Before that, we need your company registration, three client references, and proof of the address of your offices.
+095. SOFIA: [em inglês] Doctor Keller can receive you in ten days, on a Thursday morning. Before that, we need your company registration, three client references, and proof of the address of your offices.
      소피아: (영어) 켈러 박사님이 열흘 뒤 목요일 오전에 만나실 수 있습니다. 그 전에 회사 등록증, 고객 추천서 세 통, 사무실 주소 증빙이 필요합니다.
 
 
-094. KAIO: [em inglês] I can send all of that by tomorrow. Would you prefer a secure link or the usual encrypted e-mail? And may I ask whether the doctor has any specific interest in the sector I work with?
+096. KAIO: [em inglês] I can send all of that by tomorrow. Would you prefer a secure link or the usual encrypted e-mail? And may I ask whether the doctor has any specific interest in the sector I work with?
      카이우: (영어) 내일까지 전부 보내 드릴 수 있습니다. 보안 링크가 좋으신가요, 아니면 통상의 암호화 이메일이 좋으신가요? 그리고 박사님이 제가 일하는 분야에 특별히 관심이 있으신지 여쭤도 될까요?
 
 
-095. SOFIA: [em inglês] The doctor is interested in people who work with legal licenses, especially in the north of South America. He once said that a good license is a good map.
+097. SOFIA: [em inglês] The doctor is interested in people who work with legal licenses, especially in the north of South America. He once said that a good license is a good map.
      소피아: (영어) 박사님은 합법적인 허가를 다루는 분들, 특히 남미 북부 지역을 다루는 분들에게 관심이 있으십니다. 좋은 허가서는 좋은 지도와 같다고 말씀하신 적이 있어요.
 
 
-096. KAIO: [em inglês] A good license is a good map. I like that very much. In my work, a single signature can change the shape of a whole region.
+098. KAIO: [em inglês] A good license is a good map. I like that very much. In my work, a single signature can change the shape of a whole region.
      카이우: (영어) 좋은 허가서는 좋은 지도다. 아주 마음에 드는 표현입니다. 제 일에서는 서명 하나가 한 지역의 모양을 바꿀 수 있으니까요.
 
 
-097. SOFIA: [em inglês] Then you will understand the doctor very well. Please send the documents, and we will confirm the date in writing. Thank you, Mister Lacerda, and have a good day.
+099. SOFIA: [em inglês] Then you will understand the doctor very well. Please send the documents, and we will confirm the date in writing. Thank you, Mister Lacerda, and have a good day.
      소피아: (영어) 그럼 박사님을 아주 잘 이해하시겠네요. 서류를 보내 주시면 서면으로 날짜를 확정해 드리겠습니다. 감사합니다, 라세르다 씨, 좋은 하루 보내세요.
 
 
-098. KAIO: [em inglês] Thank you, it was a pleasure. Goodbye.
+100. KAIO: [em inglês] Thank you, it was a pleasure. Goodbye.
      카이우: (영어) 감사합니다, 즐거웠습니다. 안녕히 계세요.
+
+
+101. HELENA: Muito bem. Reparou? Ela disse "I remember your message" antes de você explicar qualquer coisa. Isso é puxar assunto com inteligência: eles querem que você se sinta importante pra falar mais do que deveria.
+     엘레나: 잘했어요. 눈치챘나요? 그녀는 당신이 아무것도 설명하기 전에 "메시지 기억한다"고 했어요. 영리하게 말을 건 거예요, 당신이 중요한 사람처럼 느껴 필요 이상으로 말하게 하려는 거죠.
+
+
+102. TADEU: E você respondeu curto, curtinho, tipo menino que não quer entregar a lição de casa. Eu estava segurando o fôlego aqui. Pode soltar, Kaio, o primeiro round foi seu.
+     타데우: 그리고 당신은 짧게, 아주 짧게 대답했어요, 숙제를 내기 싫은 아이처럼요. 저는 여기서 숨을 참고 있었어요. 숨 쉬어요, 카이우, 첫 라운드는 당신 거예요.
 
 
 ### 장면 8 — 같은 사무실, 화요일 오전 10시 20분 (통화 평가: 작은 흔들림)
 
-099. TADEU: Que ouvido fino! A moça falou "a good license is a good map", sem tirar nem pôr, e o Kaio ficou parado dois segundos. Eu vi o gráfico de voz subindo.
+103. TADEU: Que ouvido fino! A moça falou "a good license is a good map", sem tirar nem pôr, e o Kaio ficou parado dois segundos. Eu vi o gráfico de voz subindo.
      타데우: 정말 귀가 밝네요! 그 비서가 "좋은 허가서는 좋은 지도"라고 한 글자도 안 틀리고 말했고 카이우는 2초간 멈췄어요. 음성 그래프가 올라가는 걸 봤어요.
 
 
-100. KAIO: Caraca, eu senti. Aquilo foi a frase do mapa, Helena. "A good license is a good map." Quem disse isso a ela, ou quem disse isso ao doutor?
+104. KAIO: Caraca, eu senti. Aquilo foi a frase do mapa, Helena. "A good license is a good map." Quem disse isso a ela, ou quem disse isso ao doutor?
      카이우: 아이고, 느꼈어요. 그건 지도 문구였잖아요, 엘레나. "좋은 허가서는 좋은 지도다." 누가 그녀에게, 아니면 누가 박사에게 그 말을 했을까요?
 
 
-101. HELENA: Ou a frase é do próprio doutor Keller, e foi uma isca pra ver se o novo cliente reconhece. Você reagiu devagar, e isso foi bom: quem responde rápido demais a uma frase codificada entrega que já conhecia o código.
+105. HELENA: Ou a frase é do próprio doutor Keller, e foi uma isca pra ver se o novo cliente reconhece. Você reagiu devagar, e isso foi bom: quem responde rápido demais a uma frase codificada entrega que já conhecia o código.
      엘레나: 아니면 켈러 박사 본인의 문장인데, 새 고객이 알아보는지 보려는 미끼였을 수도 있어요. 당신이 천천히 반응한 건 좋았어요. 암호 문장에 너무 빨리 답하는 사람은 이미 암호를 알고 있었다고 털어놓는 셈이니까요.
 
 
-102. KAIO: Mas eu não respondi nada diferente, só repeti a frase e elogiei. Foi natural, foi o que um consultor faria.
+106. KAIO: Mas eu não respondi nada diferente, só repeti a frase e elogiei. Foi natural, foi o que um consultor faria.
      카이우: 하지만 저는 특별한 답을 하지 않았고 문장을 되풀이하며 칭찬했을 뿐이에요. 자연스러웠고 컨설턴트가 할 법한 일이었어요.
 
 
-103. HELENA: Foi bom. A moça disse "especially in the north of South America". Pra uma conversa de dez minutos, o banco já sabe da sua região, do seu setor e do seu perfil. Eles pesquisaram o Eduardo antes de ele ligar.
+107. HELENA: Foi bom. A moça disse "especially in the north of South America". Pra uma conversa de dez minutos, o banco já sabe da sua região, do seu setor e do seu perfil. Eles pesquisaram o Eduardo antes de ele ligar.
      엘레나: 좋았어요. 그녀는 "특히 남미 북부"라고 했어요. 10분 통화인데 은행은 이미 당신의 지역, 업종, 프로필을 알고 있어요. 에두아르두가 전화하기 전에 조사한 거예요.
 
 
-104. TADEU: O que significa que a retaguarda funciona, mas que alguém olhou pro nosso Lacerda com lupa. Tá certo, chefe, a gente vai precisar dos três clientes de referência prontos hoje, e dos documentos amanhã cedinho.
+108. TADEU: O que significa que a retaguarda funciona, mas que alguém olhou pro nosso Lacerda com lupa. Tá certo, chefe, a gente vai precisar dos três clientes de referência prontos hoje, e dos documentos amanhã cedinho.
      타데우: 그건 뒷받침이 통한다는 뜻이지만 누군가 우리의 라세르다를 돋보기로 봤다는 뜻이기도 해요. 맞아요, 팀장님, 오늘 추천 고객 세 명을 준비하고 내일 아침 일찍 서류가 필요해요.
 
 
-105. HELENA: E o último ponto, Kaio: a história de saída. Todo personagem precisa de uma porta de saída. Se algo der errado em Genebra, o Eduardo tem uma desculpa pra ir embora sem parecer que está fugindo.
+109. HELENA: E o último ponto, Kaio: a história de saída. Todo personagem precisa de uma porta de saída. Se algo der errado em Genebra, o Eduardo tem uma desculpa pra ir embora sem parecer que está fugindo.
      엘레나: 마지막 요점, 카이우, 철수용 스토리예요. 모든 인물에게는 나가는 문이 필요해요. 제네바에서 뭔가 잘못되면 에두아르두는 도망치는 것처럼 보이지 않고 떠날 핑계가 있어야 해요.
 
 
-106. KAIO: Um problema de saúde na família, um cliente em Manaus que cancelou, uma licença que venceu? Eu prefiro a licença, porque é a desculpa de que todo burocrata acredita.
+110. KAIO: Um problema de saúde na família, um cliente em Manaus que cancelou, uma licença que venceu? Eu prefiro a licença, porque é a desculpa de que todo burocrata acredita.
      카이우: 가족의 건강 문제, 취소한 마나우스 고객, 만료된 허가서요? 저는 허가서가 좋아요, 모든 관료가 믿는 핑계거든요.
 
 
-107. HELENA: Boa escolha, e a gente prepara o documento da licença vencida, que o Tadeu faz parecer velho de verdade. Só não vá usar a desculpa na primeira dificuldade, senão ela vira piada.
+111. HELENA: Boa escolha, e a gente prepara o documento da licença vencida, que o Tadeu faz parecer velho de verdade. Só não vá usar a desculpa na primeira dificuldade, senão ela vira piada.
      엘레나: 좋은 선택이에요. 만료된 허가서 서류는 타데우가 진짜처럼 낡아 보이게 만들 거예요. 다만 첫 어려움에서 그 핑계를 쓰면 농담거리가 되니 그러지 말아요.
 
 
 ### 장면 9 — 식당 겸 술집 "Bar do Zeca", 화요일 저녁 7시 (타데우와 맥주 한잔, 축구와 정치 농담)
 
-108. TADEU: Doutor Eduardo Lacerda, o homem mais sem graça do Brasil, hoje a conta é minha. Eu ganhei uma aposta com a chefe: ela dizia que você ia dar um branco, e você deu só dois segundos de pausa.
+112. TADEU: Doutor Eduardo Lacerda, o homem mais sem graça do Brasil, hoje a conta é minha. Eu ganhei uma aposta com a chefe: ela dizia que você ia dar um branco, e você deu só dois segundos de pausa.
      타데우: 브라질에서 제일 재미없는 남자, 에두아르두 라세르다 박사님, 오늘 계산은 제가 해요. 팀장님과 내기에서 이겼거든요. 팀장님은 당신이 머릿속이 하얘질 거라고 했는데, 2초밖에 안 멈췄어요.
 
 
-109. KAIO: Dois segundos é eternidade pra quem tá do outro lado do telefone. Mas aceito a cerveja, e uma porção de pastel de queijo, porque tenho certeza de que vou perder o apetite em Genebra.
+113. KAIO: Dois segundos é eternidade pra quem tá do outro lado do telefone. Mas aceito a cerveja, e uma porção de pastel de queijo, porque tenho certeza de que vou perder o apetite em Genebra.
      카이우: 전화 반대편에서는 2초가 영원이에요. 하지만 맥주는 받겠어요, 치즈 튀김도요. 제네바에서는 입맛을 잃을 게 분명하거든요.
 
 
-110. TADEU: Se perder o apetite no chocolate suíço, eu me demito. Brinde: ao Eduardo Lacerda, que nunca existiu e já tem mais amigos que eu na internet.
+114. TADEU: Se perder o apetite no chocolate suíço, eu me demito. Brinde: ao Eduardo Lacerda, que nunca existiu e já tem mais amigos que eu na internet.
      타데우: 스위스 초콜릿에 입맛을 잃으면 제가 사표를 낼게요. 건배해요. 존재한 적 없는데 벌써 인터넷에서 저보다 친구가 더 많은 에두아르두 라세르다를 위해.
 
 
-111. KAIO: Saúde! E olha, falando em chocolate, eu li que os suíços votam em plebiscito até pra decidir o tamanho do queijo. Você acha que o nosso Congresso toparia essa ideia?
+115. KAIO: Saúde! E olha, falando em chocolate, eu li que os suíços votam em plebiscito até pra decidir o tamanho do queijo. Você acha que o nosso Congresso toparia essa ideia?
      카이우: 건배! 초콜릿 얘기 나왔으니 말인데, 스위스 사람들은 치즈 크기까지 국민투표로 정한대요. 우리 의회가 그 아이디어에 동의할까요?
 
 
-112. TADEU: O Congresso brasileiro votaria o tamanho do queijo, o preço do queijo, a cor do queijo e depois criaria uma comissão pra investigar quem comeu o queijo.
+116. TADEU: O Congresso brasileiro votaria o tamanho do queijo, o preço do queijo, a cor do queijo e depois criaria uma comissão pra investigar quem comeu o queijo.
      타데우: 브라질 의회는 치즈 크기, 가격, 색깔을 표결하고, 그다음 누가 치즈를 먹었는지 조사할 위원회를 만들 거예요.
 
 
-113. KAIO: Hahaha! Verdade. Já pensou um político suíço passando pelo nosso buraco da rua da minha mãe? Ele ia pedir asilo político.
+117. KAIO: Hahaha! Verdade. Já pensou um político suíço passando pelo nosso buraco da rua da minha mãe? Ele ia pedir asilo político.
      카이우: 하하하! 맞아요. 스위스 정치인이 우리 엄마 동네의 도로 구멍을 지나가는 걸 상상해 봐요. 정치적 망명을 신청할걸요.
 
 
-114. TADEU: Mas aí tem uma vantagem do futebol sobre a política: no futebol a gente sabe quem perdeu. Seu Azulão perdeu o clássico?
+118. TADEU: Mas aí tem uma vantagem do futebol sobre a política: no futebol a gente sabe quem perdeu. Seu Azulão perdeu o clássico?
      타데우: 하지만 축구가 정치보다 나은 점이 있어요. 축구에서는 누가 졌는지 알잖아요. 당신의 아줄랑은 더비에서 졌어요?
 
 
-115. KAIO: Empatou, um a um, o juiz roubou. Dona Neide já falou com Deus e os santos sobre a arbitragem. Você sabe que ela é capaz de pedir um pênalti em oração.
+119. KAIO: Empatou, um a um, o juiz roubou. Dona Neide já falou com Deus e os santos sobre a arbitragem. Você sabe que ela é capaz de pedir um pênalti em oração.
      카이우: 비겼어요, 1대 1, 심판이 도둑이었죠. 네이지 여사가 이미 하느님과 성인들께 심판 문제를 말씀드렸어요. 어머니는 기도로 페널티킥을 요청할 분이에요.
 
 
-116. TADEU: Que mulher! Eu queria uma sogra assim, mas a minha manda eu comer menos pimenta e lavar a louça.
+120. TADEU: Que mulher! Eu queria uma sogra assim, mas a minha manda eu comer menos pimenta e lavar a louça.
      타데우: 대단한 분이네요! 저도 그런 장모님이 있으면 좋겠는데, 우리 장모님은 후추를 덜 먹고 설거지나 하라고 하세요.
 
 
-117. KAIO: Aproveita, que sogra que manda lavar louça é sogra que quer o seu bem. Agora vai, tá na hora: me diz sinceramente, Tadeu, eu estou pronto?
+121. KAIO: Aproveita, que sogra que manda lavar louça é sogra que quer o seu bem. Agora vai, tá na hora: me diz sinceramente, Tadeu, eu estou pronto?
      카이우: 즐겨요, 설거지하라는 장모님은 당신이 잘되길 바라는 거예요. 이제 말해 줘요, 타데우, 솔직히 저 준비됐어요?
 
 
-118. TADEU: Pronto pro Eduardo, sim. Pro Cartógrafo, ninguém nunca está. Mas eu acho que o seu maior trunfo é o seu defeito: você é um péssimo mentiroso que se esforça demais, e isso é muito humano.
+122. TADEU: Pronto pro Eduardo, sim. Pro Cartógrafo, ninguém nunca está. Mas eu acho que o seu maior trunfo é o seu defeito: você é um péssimo mentiroso que se esforça demais, e isso é muito humano.
      타데우: 에두아르두로서는 준비됐어요. 카르토그라푸로서는 아무도 준비되지 않아요. 하지만 당신의 가장 큰 무기는 결점이라고 생각해요. 당신은 너무 애쓰는 서투른 거짓말쟁이고, 그건 아주 인간적이에요.
+
+
+123. KAIO: Falando nisso, Tadeu, e se um dia a gente tiver que acabar com essa vida dupla? Imagina eu na hora de aposentar o Eduardo: quem vai fazer o discurso de despedida?
+     카이우: 그런 얘기가 나왔으니 말인데 타데우, 언젠가 이 이중생활을 끝내야 한다면요? 에두아르두를 은퇴시킬 때 누가 송별 연설을 하죠?
+
+
+124. TADEU: Eu faço, com muita emoção: "Aqui jaz o Eduardo Lacerda, que morreu como viveu, sem graça e com todas as notas fiscais em dia". E a Helena entrega o crachá numa almofadinha.
+     타데우: 제가 감정을 담아 할게요. "여기 에두아르두 라세르다가 잠들다, 산 대로 죽었으니 재미는 없었으나 세금계산서는 빠짐없이 챙겼다." 그리고 엘레나 팀장님이 작은 방석에 명찰을 올려 드리죠.
+
+
+125. KAIO: Você tem futuro no teatro, mermão. Bora pedir mais uma, que amanhã eu volto a ser eu mesmo e a única preocupação vai ser achar o orelhão.
+     카이우: 연극에 소질 있어요, 친구. 하나 더 시켜요, 내일이면 저는 다시 저 자신으로 돌아가고 유일한 걱정은 공중전화를 찾는 거예요.
 
 
 ### 장면 10 — ABIN 본부 앞 주차장과 엘레나의 차 안, 화요일 밤 11시 (마를레니의 이상한 전화, 마나우스로)
 
-119. HELENA: Kaio, ainda bem que te achei. A doutora Marlene tentou ligar pro seu celular de serviço e caiu na caixa; ela ligou pra mim em desespero, e eu não costumo ouvir a doutora desesperada.
+126. HELENA: Kaio, ainda bem que te achei. A doutora Marlene tentou ligar pro seu celular de serviço e caiu na caixa; ela ligou pra mim em desespero, e eu não costumo ouvir a doutora desesperada.
      엘레나: 카이우, 찾아서 다행이에요. 마를레니 검사님이 업무용 휴대폰으로 전화했는데 사서함으로 넘어가서 절박하게 제게 전화했어요. 저는 검사님이 절박한 걸 듣는 데 익숙하지 않아요.
 
 
-120. KAIO: Desculpa, chefe, eu desliguei o aparelho pra preservar a bateria do ensaio. O que aconteceu? É o Gil? É o Bira?
+127. KAIO: Desculpa, chefe, eu desliguei o aparelho pra preservar a bateria do ensaio. O que aconteceu? É o Gil? É o Bira?
      카이우: 죄송해요, 팀장님, 리허설 때문에 배터리를 아끼려고 껐어요. 무슨 일이에요? 질이에요? 비라예요?
 
 
-121. HELENA: Nenhum dos dois, por enquanto. Ontem à noite, às onze e pouco, alguém ligou pra ela de um orelhão no centro de Manaus. Disse uma frase só e desligou. Ela quer te contar pessoalmente, porque não confia no telefone.
+128. HELENA: Nenhum dos dois, por enquanto. Ontem à noite, às onze e pouco, alguém ligou pra ela de um orelhão no centro de Manaus. Disse uma frase só e desligou. Ela quer te contar pessoalmente, porque não confia no telefone.
      엘레나: 지금은 둘 다 아니에요. 어젯밤 11시 조금 넘어 누군가 마나우스 시내 공중전화에서 검사님께 전화했어요. 한 문장만 말하고 끊었대요. 전화는 못 믿겠다며 직접 말하고 싶어 해요.
 
 
-122. KAIO: Um orelhão em pleno século vinte e um. Quem liga de orelhão não quer deixar rastro, e quem não quer deixar rastro tem medo ou tem método. Qual era a frase?
+129. KAIO: Um orelhão em pleno século vinte e um. Quem liga de orelhão não quer deixar rastro, e quem não quer deixar rastro tem medo ou tem método. Qual era a frase?
      카이우: 21세기에 공중전화라니요. 공중전화로 거는 사람은 흔적을 남기기 싫은 건데, 흔적이 싫은 사람은 무섭거나 방법이 있는 거죠. 문장이 뭐였어요?
 
 
-123. HELENA: Ela só disse que tinha a ver com o mapa e que a voz tinha sotaque estrangeiro. O resto eu quero que você ouça dela. Você viaja amanhã cedo, no primeiro voo. O banco pode esperar uma semana, o orelhão não.
+130. HELENA: Ela só disse que tinha a ver com o mapa e que a voz tinha sotaque estrangeiro. O resto eu quero que você ouça dela. Você viaja amanhã cedo, no primeiro voo. O banco pode esperar uma semana, o orelhão não.
      엘레나: 지도와 관련 있고 목소리에 외국 억양이 있었다고만 했어요. 나머지는 당신이 직접 들었으면 해요. 내일 첫 비행기로 가요. 은행은 일주일 기다려도 되지만 공중전화는 아니에요.
 
 
-124. KAIO: Voltar a Manaus com o Eduardo ainda quentinho na cabeça. Bora, chefe, deixa eu pôr as cartas na mesa: eu estou com frio na barriga, mas é um frio bom, de quem sabe que está no caminho certo.
+131. KAIO: Voltar a Manaus com o Eduardo ainda quentinho na cabeça. Bora, chefe, deixa eu pôr as cartas na mesa: eu estou com frio na barriga, mas é um frio bom, de quem sabe que está no caminho certo.
      카이우: 에두아르두가 아직 머릿속에 따끈따끈한 채로 마나우스에 돌아가는군요. 가요, 팀장님, 솔직히 말할게요. 배가 서늘하지만 좋은 서늘함이에요, 옳은 길에 있다는 걸 아는 사람의 서늘함이요.
 
 
-125. HELENA: Eu também, Kaio, e é por isso que eu falo pouco hoje. Vá pra casa, durma quatro horas e leve na mala o Eduardo e o Kaio, porque em Manaus você vai precisar dos dois.
+132. HELENA: Eu também, Kaio, e é por isso que eu falo pouco hoje. Vá pra casa, durma quatro horas e leve na mala o Eduardo e o Kaio, porque em Manaus você vai precisar dos dois.
      엘레나: 저도 그래요, 카이우, 그래서 오늘은 말을 아끼는 거예요. 집에 가서 네 시간 자고, 가방에 에두아르두와 카이우를 둘 다 넣어 가요. 마나우스에서는 둘 다 필요할 테니까요.
 
 
