@@ -9,20 +9,16 @@
 ## 핵심 표현
 - **dar a volta por cima** — 역경을 딛고 일어서다
 - **seguir o ouro** — 금의 흐름을 따라가다 (이 시리즈의 작업 방식)
-- **cair a ficha** — 뒤늦게 깨닫다, 감이 오다
 - **ficar de olho** — 주의 깊게 지켜보다
-- **não tem nada a ver** — 전혀 상관없다, 어울리지 않는다
 - **na verdade** — 사실은
 - **pra variar** — 늘 그렇듯이 (반어적으로 쓰임)
-- **dar um jeito** — 어떻게든 방법을 찾다
-- **colocar as cartas na mesa** — 숨김없이 다 털어놓다
 - **estar com a pulga atrás da orelha** — 의심이 들다, 찜찜하다
 - **bater com** — 서로 맞아떨어지다 (수치·진술 등이)
 - **de cabeça** — 외워서, 암산으로
 - **lenda** — (첩보 용어) 가짜 신분, 커버스토리
+- **o máximo de verdade possível** — 가능한 한 많은 진실(커버스토리 첫 규칙)
 - **bora** — 가자, 하자 (voamos의 구어체 권유)
 - **meu filho, você comeu?** — 얘야, 밥은 먹었니? (네이지 부인의 입버릇)
-- **ser pé no chão** — 현실적이다, 땅에 발을 딛고 있다
 
 ## 대본
 

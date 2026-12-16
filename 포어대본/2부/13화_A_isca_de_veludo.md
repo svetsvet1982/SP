@@ -139,11 +139,11 @@
 036. KAIO: Deputados fingindo que não estão aqui é o meu tipo de festa favorito. Eu prometo não contar a ninguém quem eu vi atrás da árvore de plástico.
      카이우: 여기 없는 척하는 의원들이라니 제가 제일 좋아하는 종류의 파티네요. 플라스틱 나무 뒤에서 누굴 봤는지 아무한테도 안 말하겠다고 약속합니다.
 
-037. RODRIGO: Você é esperto, gostei. Deixa eu apresentar uma pessoa que cuida de todo cliente novo. Bianca, vem cá, quero que você conheça o Caio, de Brasília.
-     로드리구: 영리하시네요, 마음에 들어요. 새 고객을 전부 챙기는 분을 소개해 드리죠. 비앙카, 이리 와, 브라질리아에서 온 카이우를 만나 봐.
+037. RODRIGO: Você é esperto, gostei. Deixa eu chamar quem cuida de todo cliente importante. Bianca, vem cá, você já conhece o Caio, de Brasília, não conhece? Leva ele para respirar um pouco, que ele é cliente.
+     로드리구: 영리하시네요, 마음에 들어요. 중요한 고객을 전부 챙기는 사람을 부르죠. 비앙카, 이리 와, 브라질리아에서 온 카이우는 이미 알지? 숨 좀 쉬게 데려가 줘, 고객이니까.
 
-038. BIANCA: Oi, Kaio, tudo bem? Eu sou a Bianca, cuido da imagem dos clientes e da agenda do Rodrigo, e também de tirar as pessoas do canto do salão onde elas ficam escondidas.
-     비앙카: 안녕하세요, 카이우, 잘 지내세요? 저는 비앙카예요. 고객 이미지와 로드리구의 일정을 맡고, 홀 구석에 숨어 있는 사람들을 끌어내는 일도 해요.
+038. BIANCA: Oi, Caio, tudo bem? A gente já se esbarrou aqui na agência, né? Eu cuido da imagem dos clientes e da agenda do Rodrigo, e também de tirar as pessoas do canto do salão onde elas ficam escondidas.
+     비앙카: 안녕하세요, 카이우, 잘 지내세요? 우리 에이전시에서 이미 마주쳤죠? 저는 고객 이미지와 로드리구의 일정을 맡고, 홀 구석에 숨어 있는 사람들을 끌어내는 일도 해요.
 
 039. KAIO: Eu não estava escondido, estava observando a arquitetura. Aquela lâmpada pendurada custa mais que o meu carro, e eu queria entender qual é a lógica.
      카이우: 숨어 있던 게 아니라 건축을 관찰하고 있었어요. 저 매달린 조명이 제 차보다 비싸 보이는데 그 논리가 궁금했거든요.
@@ -156,8 +156,8 @@
 
 ### 장면 4 — 같은 파티, 테라스 (비앙카가 말을 걸다)
 
-042. BIANCA: Pronto, aqui é mais calmo. Desculpa o jeito do Rodrigo, ele fala de dinheiro como se fosse poesia. Mas você parece alguém que presta atenção nos detalhes, né?
-     비앙카: 자, 여긴 더 조용해요. 로드리구 방식은 이해해 줘요, 돈 얘기를 시처럼 하거든요. 근데 당신은 세부 사항을 잘 보는 사람 같아요, 맞죠?
+042. BIANCA: Pronto, aqui é mais calmo. Desculpa o jeito do Rodrigo, ele fala de dinheiro como se fosse poesia. Mas você, desde a primeira vez que eu te vi, parece alguém que presta atenção nos detalhes, né?
+     비앙카: 자, 여긴 더 조용해요. 로드리구 방식은 이해해 줘요, 돈 얘기를 시처럼 하거든요. 근데 당신은 처음 봤을 때부터 세부 사항을 잘 보는 사람 같았어요, 맞죠?
 
 043. KAIO: Preciso prestar. Quando a gente tem produtora, um quadro fora do lugar vira reclamação de cliente, e uma nota fiscal errada vira problema com o fisco.
      카이우: 그래야죠. 제작사를 하면 화면 한 컷만 어긋나도 고객 불만이 되고, 영수증 하나 틀리면 세무서 문제가 되니까요.
@@ -168,8 +168,8 @@
 045. KAIO: Dinheiro vivo é raro hoje em dia, até o meu fornecedor de equipamento me manda um código de pagamento. Mas cada negócio tem o seu costume, né, e eu não sou ninguém para julgar.
      카이우: 요즘은 현금이 드물어요, 장비 납품업자조차 결제 코드를 보내거든요. 그래도 사업마다 관행이 있는 법이고 제가 판단할 처지는 아니죠.
 
-046. BIANCA: Você é diplomático até demais. Eu puxei assunto para te testar, sabe? Eu faço isso com todo mundo, para ver quem fica nervoso, quem mente e quem escolhe a resposta educada.
-     비앙카: 당신은 지나치게 외교적이네요. 사실 말 걸어서 당신을 시험해 본 거예요, 알죠? 누가 긴장하고 누가 거짓말하고 누가 점잖은 대답을 고르는지 보려고 다 그렇게 해요.
+046. BIANCA: Você é diplomático até demais. Eu puxei assunto da outra vez para te testar, sabe? Eu faço isso com todo mundo, para ver quem fica nervoso, quem mente e quem escolhe a resposta educada.
+     비앙카: 당신은 지나치게 외교적이네요. 지난번에 말 걸어서 당신을 시험해 본 거예요, 알죠? 누가 긴장하고 누가 거짓말하고 누가 점잖은 대답을 고르는지 보려고 다 그렇게 해요.
 
 047. KAIO: E eu passei no teste ou fui reprovado? Pergunto porque, se eu fui reprovado, prefiro saber agora e voltar para Brasília no primeiro voo.
      카이우: 그럼 저는 통과했나요, 떨어졌나요? 떨어졌다면 지금 알고 첫 비행기로 브라질리아로 돌아가고 싶어서요.

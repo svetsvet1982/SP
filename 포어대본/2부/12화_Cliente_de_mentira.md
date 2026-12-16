@@ -204,14 +204,14 @@
 058. KAIO: Aval político? Eu estou pisando em ovos aqui, Rodrigo, porque faço comerciais de roupa, e não pretendo mexer com política. Se eu tiver que pedir favor a deputado, eu prefiro que o meu cliente fique em outra cidade.
      카이우: 정치적 보증이요? 전 옷 광고를 만들 뿐이고 정치를 건드릴 생각이 없어요. 의원에게 부탁해야 한다면 고객은 다른 도시에 있는 게 낫겠어요.
 
-059. RODRIGO: Hahaha, o senhor fala como quem já levou susto. Eu só dei um exemplo. Mas, por exemplo, no mês passado, um deputado estadual, o Aurélio Bastos, passou um fim de semana na nossa casa de campo e se divertiu bastante.
-     로드리구: 하하, 놀란 적 있는 분처럼 말하시네요. 그냥 예를 든 거예요. 하지만 예컨대 지난달에 주 의원 아우렐리우 바스투스가 우리 별장에서 주말을 보내고 아주 즐겼어요.
+059. RODRIGO: Hahaha, o senhor fala como quem já levou susto. Eu só dei um exemplo. Mas, por exemplo, no mês passado, um deputado estadual, o Augusto Peixoto, passou um fim de semana na nossa casa de campo e se divertiu bastante.
+     로드리구: 하하, 놀란 적 있는 분처럼 말하시네요. 그냥 예를 든 거예요. 하지만 예컨대 지난달에 주 의원 아우구스투 페이쇼투가 우리 별장에서 주말을 보내고 아주 즐겼어요.
 
 060. KAIO: Um deputado estadual passando fim de semana numa casa de campo de agência de modelos. Eu faço cara de paisagem, Rodrigo, mas confesso que isso me chama a atenção, porque é gente bem alta pra uma conversa de comercial.
      카이우: 주 의원이 모델 에이전시 별장에서 주말을 보냈다니요. 무표정하게 있지만 솔직히 눈에 띄네요, 광고 얘기치곤 꽤 높은 사람이니까요.
 
-061. RODRIGO: Alta, mas simples. O Aurélio é um homem que sabe agradecer. Depois daquele fim de semana, ele assinou uma carta de apoio ao nosso projeto de lei de incentivo à moda, e agora ele está muito colaborativo.
-     로드리구: 높지만 소박한 사람이에요. 아우렐리우는 고마움을 아는 사람이죠. 그 주말 뒤로 우리 패션 장려 법안 지지 서한에 서명했고 이제 아주 협조적이에요.
+061. RODRIGO: Alta, mas simples. O Augusto é um homem que sabe agradecer. Depois daquele fim de semana, ele assinou uma carta de apoio ao nosso projeto de lei de incentivo à moda, e agora ele está muito colaborativo.
+     로드리구: 높지만 소박한 사람이에요. 아우구스투는 고마움을 아는 사람이죠. 그 주말 뒤로 우리 패션 장려 법안 지지 서한에 서명했고 이제 아주 협조적이에요.
 
 062. KAIO: Muito colaborativo mesmo. Eu juro que não caio na conversa fácil, mas isso tem cara de contrato. E ele nunca se arrependeu de ter assinado? Eu conheço político, e político adora assinar quando está feliz e esquecer quando acorda no dia seguinte.
      카이우: 정말 협조적이네요. 서명한 걸 후회한 적은 없나요? 전 정치인을 아는데, 기분 좋을 땐 서명하다가 다음 날 깨어나면 잊어버려요.
@@ -356,8 +356,8 @@
 
 ### 장면 9 — 호텔 방, 저녁 7시 (시모니와 함께 정치인 약점 잡기 분석)
 
-107. SIMONE: Boa noite. Tadeu me mandou a gravação da reunião, e eu confesso que a parte do deputado Aurélio Bastos me deixou com um nó no estômago. Isso é grave.
-     시모니: 좋은 저녁이에요. 타데우가 회의 녹음을 보냈는데 아우렐리우 바스투스 의원 부분에서 속이 꼬였어요. 이건 심각해요.
+107. SIMONE: Boa noite. Tadeu me mandou a gravação da reunião, e eu confesso que a parte do deputado Augusto Peixoto me deixou com um nó no estômago. Isso é grave.
+     시모니: 좋은 저녁이에요. 타데우가 회의 녹음을 보냈는데 아우구스투 페이쇼투 의원 부분에서 속이 꼬였어요. 이건 심각해요.
 
 108. KAIO: Eu também fiquei assim. O Rodrigo disse, com o maior orgulho, que "guarda uma memória": uma foto, uma nota e uma promessa por escrito. É chantagem descrita como seguro.
      카이우: 저도 그랬어요. 로드리구가 아주 자랑스럽게 사진, 메모, 서면 약속이라는 "기억"을 보관한다고 했죠. 보험으로 포장한 협박이에요.
@@ -377,8 +377,8 @@
 113. KAIO: Eu atendo no viva-voz, mas todo mundo fica calado. Alô, Leilani? Aqui é o Caio. Você está sozinha? Pode falar sem pressa.
      카이우: 스피커로 받을 테니 모두 조용히 해요. 여보세요, 레일라니? 카이우예요. 혼자 있어요? 서두르지 말고 말해요.
 
-114. LEILANI: Estou no banheiro do prédio, com a torneira aberta, pra ninguém ouvir. Eu lembrei de uma coisa e fiquei com medo de esquecer: no fim de semana da casa de campo, eu vi o deputado Aurélio.
-     레일라니: 건물 화장실에서 수도를 틀어 놓고 아무도 못 듣게 하고 있어요. 하나 떠올랐는데 잊을까 봐 겁나요, 별장 주말에 아우렐리우 의원을 봤어요.
+114. LEILANI: Estou no banheiro do prédio, com a torneira aberta, pra ninguém ouvir. Eu lembrei de uma coisa e fiquei com medo de esquecer: no fim de semana da casa de campo, eu vi o deputado Augusto.
+     레일라니: 건물 화장실에서 수도를 틀어 놓고 아무도 못 듣게 하고 있어요. 하나 떠올랐는데 잊을까 봐 겁나요, 별장 주말에 아우구스투 의원을 봤어요.
 
 115. KAIO: Obrigado por confiar. Fala só o que você tem certeza. Não invente nada, e não tente adivinhar. O que você viu, com que pessoa, em qual cômodo?
      카이우: 믿어 줘서 고마워요. 확실한 것만 말해요. 아무것도 지어내거나 추측하지 마요. 뭘 봤고, 누구와 있었고, 어느 방이었죠?
@@ -441,5 +441,5 @@
 
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 맥주 캠페인 옥외광고 부재(광고 다리 = 서류상 캠페인), 주 의원 아우렐리우 바스투스(별장 주말·지지 서한·촬영 사진가 베투 존타), 별장의 "파란 금고"(현금 봉투와 약점 자료), 앨리스의 렌즈 "이틀/사흘" 사소한 불일치, 비앙카가 위장 번호로 단둘이 만나자고 함.
+- 복선: 맥주 캠페인 옥외광고 부재(광고 다리 = 서류상 캠페인), 주 의원 아우구스투 페이쇼투(별장 주말·지지 서한·촬영 사진가 베투 존타), 별장의 "파란 금고"(현금 봉투와 약점 자료), 앨리스의 렌즈 "이틀/사흘" 사소한 불일치, 비앙카가 위장 번호로 단둘이 만나자고 함.
 - 다음 화로 이어지는 끈: 비앙카의 제안(13화 미인계 접근의 시작), 엘레나의 안전 계획, 마를레니 킨탕 검사와의 영장 협의(시모니). 위장 신분 "카이우 노게이라"는 아직 유지.
