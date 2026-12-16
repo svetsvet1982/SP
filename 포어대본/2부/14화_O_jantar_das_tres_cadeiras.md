@@ -265,175 +265,235 @@
 077. KAIO: Entendi. Eu vou passar essa informação hoje à noite, com todo o cuidado, e a gente vai atrás dela. Agora respira, sorri e pega o cardápio, porque o Rodrigo está voltando.
      카이우: 알겠어요. 오늘 밤 조심스럽게 이 정보를 전달하고 찾으러 갈게요. 이제 숨 쉬고 웃고 메뉴판을 들어요, 로드리구가 돌아오네요.
 
-### 장면 7 — 같은 식당, 디저트 (로드리구의 두 번째 시험)
+### 장면 7 — 같은 식당, 로드리구가 전화로 자리를 비운 11분 (비앙카의 연기와 끈질긴 접근, 카이우의 선)
 
-078. RODRIGO: Voltei, e vejo que vocês escolheram o pudim, o que mostra bom gosto e ausência de ambição. Kaio, a Bianca te contou que ela vai passar uns dias fora, numa viagem de trabalho?
+078. RODRIGO: Com licença de novo, o celular não para, e dessa vez é a minha mulher ao telefone e quando ela liga eu atendo, porque casamento é como carro velho, funciona enquanto alguém gira a chave. Bianca, entretém o nosso amigo, que ele é visita da casa e eu não gosto de ver visita olhando para o relógio.
+     로드리구: 다시 실례해요, 휴대폰이 쉬질 않네요, 이번엔 아내 전화인데 오면 받아야 해요, 결혼은 낡은 차 같아서 누가 열쇠를 돌려 줘야 굴러가거든요. 비앙카, 우리 친구를 즐겁게 해 드려, 손님이 시계를 쳐다보는 건 보기 싫으니까.
+
+079. BIANCA: Pode deixar, Rodrigo, eu sei entreter. Pronto, ele foi. Agora são onze minutos sem ele, porque a esposa liga sempre para falar da empregada, e a ligação nunca dura menos que isso. Chego mais perto, você deixa, porque a câmera do vaso de flor está virada para a nossa mesa e eu preciso que pareça que a conversa está ficando íntima.
+     비앙카: 걱정 마, 로드리구, 즐겁게 해 드릴 줄 알아. 이제 갔네요. 11분은 그가 없어요, 부인은 항상 가정부 얘기로 전화하고 그 통화는 그보다 짧은 적이 없거든요. 더 가까이 갈게요, 허락해요, 꽃병 속 카메라가 우리 테이블을 향해 있어서 대화가 다정해지는 것처럼 보여야 해요.
+
+080. KAIO: Eu deixo, e já que a câmera está no vaso, eu me inclino de lado e coloco a taça entre o meu rosto e a lente, assim a boca fica coberta. Fala o que tiver que falar, mas com cara de quem conta uma coisa pessoal. Se a sua expressão ficar séria demais, o Rodrigo revê o vídeo e pergunta o que foi.
+     카이우: 허락해요, 카메라가 꽃병에 있으니 옆으로 기울여 와인잔을 얼굴과 렌즈 사이에 둘게요, 그러면 입이 가려져요. 할 말을 하되 사적인 얘기를 하는 표정으로 해요. 표정이 너무 진지하면 로드리구가 영상을 돌려 보고 무슨 일이냐고 물을 거예요.
+
+081. BIANCA: Vou rir, então. Hihi, você é impossível. Escuta, eu tenho uma coisa que eu nunca disse alto, e vai soar estranha: toda vez que um cliente me olha como você olhou na festa, ou seja, não olhou, eu fico com raiva e com alívio ao mesmo tempo. A raiva é de vaidade, e o alívio é de sobrevivência. Dá para viver com os dois.
+     비앙카: 그럼 웃을게요. 히히, 당신은 불가능한 사람이에요. 들어요, 한 번도 소리 내 말한 적 없는데 이상하게 들릴 거예요. 손님이 파티 때 당신처럼, 즉 쳐다보지 않을 때마다 저는 화나는 동시에 안도해요. 화는 허영 때문이고 안도는 생존 때문이에요. 둘 다 안고 살 수 있어요.
+
+082. KAIO: Que confissão bonita, e eu respondo com outra: o meu trabalho me ensinou a olhar para o lugar onde está o perigo e não para o lugar onde está a graça, e eu pago um preço por isso, porque eu perco muita coisa bonita no caminho. Só que hoje eu perdi de olhos abertos, e escolhi perder.
+     카이우: 아름다운 고백이네요, 저도 하나로 답할게요. 제 일은 매력이 있는 곳이 아니라 위험이 있는 곳을 보라고 가르쳤고, 그 대가로 길에서 아름다운 걸 많이 놓쳐요. 다만 오늘은 눈을 뜨고 놓쳤고, 놓치기로 선택했어요.
+
+083. BIANCA: Você é cruel com educação, sabia? Fala como poeta e me deixa sem resposta. Vou fazer um jogo: eu encosto a minha mão na sua, por cima da toalha, devagar, e você deixa e conta até três antes de puxar. O Rodrigo vai ver três segundos, e essa conta vale ouro para ele, e dura exatamente o que precisa durar.
+     비앙카: 교양 있게 잔인한 거 알아요? 시인처럼 말해서 대답을 못 하게 만들어요. 게임을 하나 할게요, 제가 테이블보 위에서 천천히 당신 손에 제 손을 얹고, 당신이 셋까지 세고 빼요. 로드리구는 3초를 볼 거고 그 계산은 그에게 금이며, 딱 필요한 만큼만 이어져요.
+
+084. KAIO: Um, dois, três, e eu retiro a mão para pegar o guardanapo, o que é um gesto natural. Olha como a gente se vira bem com uma câmera de vaso. E o detalhe que importa: quando eu puxo, você olha para baixo e sorri para a toalha, como quem ficou sem graça. Sem graça é um sentimento que o Rodrigo entende e perdoa.
+     카이우: 하나, 둘, 셋, 그리고 냅킨을 집으려고 손을 빼요, 자연스러운 동작이죠. 꽃병 카메라 하나로 얼마나 잘 해내는지 봐요. 중요한 디테일이 있어요, 제가 빼면 당신은 아래를 보며 테이블보에 미소 지어요, 쑥스러운 사람처럼. 쑥스러움은 로드리구가 이해하고 용서하는 감정이에요.
+
+085. BIANCA: Pronto, sem graça. Funcionou até demais, porque eu fiquei sem graça de verdade. Deve ser a primeira vez em anos que isso acontece em cena, e eu não sei se agradeço ou se te processo. Me diz uma coisa, sem teatro: o que você faria no meu lugar? Se você fosse eu, com dívida, irmã, mãe, uma agência que parece uma família e uma gaiola?
+     비앙카: 됐어요, 쑥스러워요. 너무 잘돼서 진짜로 쑥스러워졌어요. 몇 년 만에 연기 중에 이런 건 처음이라 감사해야 할지 고소해야 할지 모르겠네요. 연기 빼고 하나만 말해 줘요, 당신이 내 처지라면 어떻게 하겠어요? 빚, 여동생, 어머니, 가족 같고 새장 같은 에이전시가 있는데요?
+
+086. KAIO: Eu faria três coisas, na ordem. Primeiro, eu pararia de me culpar pela dívida, porque dívida inflada por contrato abusivo é problema de quem escreveu o contrato, e isso tem jeito na justiça. Segundo, eu protegeria a minha família antes de qualquer outra coisa, e isso significa tirar o endereço da casa do alcance dele. Terceiro, eu escolheria uma pessoa de confiança e contaria tudo a ela, para o segredo não pesar só nas minhas costas.
+     카이우: 세 가지를 순서대로 할 거예요. 첫째, 빚에 대한 자책을 멈춰요, 부풀려진 부당 계약의 빚은 계약서를 쓴 사람의 문제고 법적으로 풀 길이 있어요. 둘째, 무엇보다 가족을 먼저 지켜요, 집 주소를 그의 손이 닿지 않는 곳으로 빼는 거예요. 셋째, 믿을 사람 한 명을 골라 모든 걸 털어놓아 비밀이 내 등에만 얹히지 않게 해요.
+
+087. BIANCA: Mudar o endereço da minha mãe... eu nunca pensei nisso, porque eu achava que a casa era a única coisa que eu tinha de verdade. Mas faz sentido. A minha tia tem um sítio em Ibiúna, e ninguém no escritório sabe. Eu posso levar a minha mãe e a Camila para lá em uma semana, dizendo que é um retiro de saúde.
+     비앙카: 어머니 주소를 바꾸는 것… 한 번도 생각 못 했어요, 집이 제가 가진 유일한 진짜라고 믿었거든요. 하지만 말이 돼요. 이모가 이비우나에 농장이 있는데 사무실에서는 아무도 몰라요. 일주일 안에 어머니와 카밀라를 건강 휴양이라고 하고 거기로 모실 수 있어요.
+
+088. KAIO: Ótimo plano, e eu acrescento um detalhe: ninguém avisa por telefone da agência, ninguém posta foto, e quem leva a sua mãe é um parente, nunca você, porque você é a pessoa que ele vigia. Faz isso em silêncio, com uma desculpa banal, e quando estiver pronto você diz a frase do bolo de milho, e a gente fecha o resto.
+     카이우: 좋은 계획이에요, 디테일 하나 더할게요. 에이전시 전화로 알리지 말고 사진도 올리지 말고, 어머니를 모시는 건 당신이 아니라 친척이에요, 그가 감시하는 사람이 당신이니까요. 평범한 핑계로 조용히 하고, 준비되면 옥수수 케이크 문장을 말해요, 나머지는 우리가 마무리할게요.
+
+089. BIANCA: Tudo bem. Eu vou chorar de felicidade no banheiro mais tarde, mas agora tem outra coisa, e é a mais difícil. O Rodrigo tem planos para você, e eu os conheço. Ele quer que eu vá ao seu hotel esta noite, depois do jantar, com a desculpa de entregar documentos. Se eu for, ele fica sabendo que você aceitou me receber. Se eu não for, ele me pune.
+     비앙카: 좋아요. 나중에 화장실에서 기뻐서 울 텐데, 지금은 가장 어려운 다른 게 있어요. 로드리구가 당신에 대한 계획이 있고 저는 알아요. 오늘 밤 저녁 후에 서류를 전달한다는 핑계로 제가 당신 호텔에 가길 원해요. 가면 당신이 저를 맞이했다는 걸 그가 알게 되고, 안 가면 저를 벌줄 거예요.
+
+090. KAIO: Então a gente resolve do jeito mais chato e mais seguro. Você vai ao hotel, sim, mas o encontro é no saguão, às nove e quarenta, com o recepcionista como testemunha, e dura vinte minutos. Você me entrega um envelope com papel em branco, eu te dou um recibo assinado com o meu nome de cliente, e você volta para ele com o recibo na bolsa. Tudo documentado e tudo vazio.
+     카이우: 그럼 가장 지루하고 가장 안전한 방식으로 풀어요. 호텔에 가세요, 단 만남은 로비에서 9시 40분에 프런트 직원을 증인 삼아 20분만 해요. 당신이 흰 종이가 든 봉투를 주고 저는 고객 이름으로 서명한 영수증을 줘요, 당신은 그 영수증을 가방에 넣고 그에게 돌아가는 거예요. 전부 기록되어 있고 전부 비어 있어요.
+
+091. BIANCA: Eu adoro. É uma coreografia que nenhuma agência de moda ia achar nada demais, e é por isso que funciona. Posso fazer só um pedido, e você pode dizer não, que eu vou rir? Se no saguão a gente se despedir, eu queria um abraço, um só, comprido, desses que parecem de despedida de novela, e eu juro que não passa daí.
+     비앙카: 좋아요. 어떤 패션 에이전시도 별것 아니라고 생각할 안무고 그래서 통해요. 부탁 하나만 해도 될까요, 싫다고 하면 웃고 넘길게요. 로비에서 헤어질 때 포옹 하나만, 긴, 드라마 이별 장면 같은 걸요. 거기서 더 나가지 않는다고 맹세해요.
+
+092. KAIO: Um abraço de despedida, aberto, de três segundos, que eu dou a qualquer amiga que vai pegar a estrada. Sim, é um pedido que cabe. Eu aviso só que ele vai ser de colega e não de outra coisa, e eu falo isso para a gente não se enganar. Quem se engana sozinho em campo de missão acaba fazendo bobagem no pior momento.
+     카이우: 3초짜리 열린 작별 포옹이라면, 길을 떠나는 친구 누구에게나 해 주는 거예요. 네, 그 정도 부탁은 들어줄 수 있어요. 다만 동료의 포옹이지 다른 게 아니라고 미리 말해 두는 건 우리가 스스로 착각하지 않기 위해서예요. 임무 현장에서 혼자 착각하면 최악의 순간에 일을 그르쳐요.
+
+093. BIANCA: Você nunca perde a postura, nem quando eu forço. Quase me dá vontade de te desafiar de novo só para ver até onde vai a muralha. Mas eu acho que a muralha é de quem a gente quer proteger, e não é tijolo, é de gente. Eu vi a sua aliança de novo e entendi: ela segura mais gente do que você.
+     비앙카: 당신은 제가 밀어붙여도 자세를 잃지 않네요. 성벽이 어디까지인지 보려고 다시 도전하고 싶어질 정도예요. 하지만 성벽은 우리가 지키고 싶은 사람들이 쌓는 거고 벽돌이 아니라 사람이라고 생각해요. 반지를 다시 보고 알았어요, 그 반지는 당신보다 더 많은 사람을 붙들고 있어요.
+
+094. KAIO: Bonito de ouvir. E agora, sem teatro, uma última dica de quem já viu muita gente se perder: nessa vida de duas caras, o que salva é ter um lugar onde você só tem uma. Para mim é a cozinha da minha mãe, com panela de feijão e novela das oito. Procura o seu, e protege esse lugar de tudo, até de mim.
+     카이우: 듣기 좋네요. 그리고 연기 없이, 많은 사람이 길을 잃는 걸 본 사람의 마지막 조언이에요. 두 얼굴로 사는 삶에서 구원이 되는 건 얼굴이 하나뿐인 장소가 있다는 거예요. 제겐 콩 냄비와 8시 드라마가 있는 어머니 부엌이에요. 당신의 장소를 찾고 모든 것으로부터, 저로부터도 지켜요.
+
+095. BIANCA: A cozinha da minha avó, em Sorocaba, com o rádio ligado e o cheiro de café passado no coador de pano. Eu não vou lá faz sete anos, porque tenho vergonha do que me tornei. Vou voltar, juro. Olha, o Rodrigo está vindo, ele tem a cara de quem discutiu com a esposa e perdeu. Rindo de novo, e passa o pão.
+     비앙카: 소로카바의 할머니 부엌이에요, 라디오가 켜져 있고 천 필터로 내린 커피 냄새가 나는. 7년째 못 갔어요, 제가 어떻게 됐는지 부끄러워서요. 돌아갈 거예요, 맹세해요. 봐요, 로드리구가 오고 있어요, 아내와 싸우고 진 얼굴이에요. 다시 웃어요, 그리고 빵 좀 건네요.
+
+096. KAIO: Pão de queijo quente, e eu elogio o restaurante em voz alta, que é o que um bom cliente faz quando percebe tensão. Prontos? Ele chegou. Sorriso, taça, e a gente volta ao pudim como se tivéssemos falado só de culinária, o que, de certa forma, é verdade, porque falamos de cozinha, só que de outra.
+     카이우: 따뜻한 치즈빵이에요, 그리고 저는 큰 소리로 식당을 칭찬해요, 좋은 손님은 긴장이 느껴질 때 그렇게 하거든요. 준비됐나요? 그가 도착했어요. 미소, 와인잔, 그리고 요리 얘기만 한 것처럼 푸딩으로 돌아가요, 어떤 의미에서는 사실이에요, 부엌 얘기를 했으니까요, 다른 부엌이었지만요.
+
+### 장면 8 — 같은 식당, 디저트 (로드리구의 두 번째 시험)
+
+097. RODRIGO: Voltei, e vejo que vocês escolheram o pudim, o que mostra bom gosto e ausência de ambição. Kaio, a Bianca te contou que ela vai passar uns dias fora, numa viagem de trabalho?
      로드리구: 돌아왔는데 푸딩을 고르셨네요, 취향이 좋고 야망은 없다는 뜻이죠. 카이우, 비앙카가 며칠 출장으로 자리를 비울 거라고 말했나요?
 
-079. KAIO: Ela não falou nada de viagem. Eu só soube que ela tem uma amiga que está fora de área, e a gente conversou um pouco sobre como é difícil cuidar de amigo quando o trabalho te leva embora.
+098. KAIO: Ela não falou nada de viagem. Eu só soube que ela tem uma amiga que está fora de área, e a gente conversou um pouco sobre como é difícil cuidar de amigo quando o trabalho te leva embora.
      카이우: 출장 얘긴 없었어요. 친구 한 명이 불통이라는 것과, 일 때문에 떠나면 친구를 챙기기 어렵다는 얘기를 조금 나눴어요.
 
-080. RODRIGO: A Leilani. Ela é uma moça sensível, e eu gosto dela como filha. Ela decidiu viajar sem me avisar, e agora eu estou com o telefone na mão esperando uma explicação. Já passei por isso com outras garotas.
+099. RODRIGO: A Leilani. Ela é uma moça sensível, e eu gosto dela como filha. Ela decidiu viajar sem me avisar, e agora eu estou com o telefone na mão esperando uma explicação. Já passei por isso com outras garotas.
      로드리구: 레일라니요. 예민한 아가씨고 딸처럼 아껴요. 저에게 알리지 않고 여행을 떠났고, 지금 전 설명을 기다리며 전화기를 쥐고 있죠. 다른 아가씨들과도 겪어 봤어요.
 
-081. BIANCA: A Leilani não faz isso, Rodrigo. Ela sempre avisa, e você sabe. Se ela sumiu, foi porque alguém levou, e eu não vou fingir que isso é normal só porque o cliente está na mesa.
+100. BIANCA: A Leilani não faz isso, Rodrigo. Ela sempre avisa, e você sabe. Se ela sumiu, foi porque alguém levou, e eu não vou fingir que isso é normal só porque o cliente está na mesa.
      비앙카: 레일라니는 그런 사람이 아니야, 로드리구. 항상 알려, 당신도 알잖아. 사라졌다면 누가 데려간 거고, 고객이 테이블에 있다고 정상인 척하진 않겠어.
 
-082. RODRIGO: Cuidado com o tom, Bianca. Nós temos um convidado, e eu não gosto que os meus problemas de família sejam tratados em público. A gente conversa em casa. Kaio, desculpe o constrangimento.
+101. RODRIGO: Cuidado com o tom, Bianca. Nós temos um convidado, e eu não gosto que os meus problemas de família sejam tratados em público. A gente conversa em casa. Kaio, desculpe o constrangimento.
      로드리구: 말투 조심해, 비앙카. 손님이 계시고 가족 문제가 공공장소에서 다뤄지는 건 싫어. 집에서 얘기하자. 카이우, 불편하게 해서 미안해요.
 
-083. KAIO: Sem problema nenhum. Mas se me permite uma opinião de quem tem loja e funcionários, quando alguém some, a gente liga para a polícia no mesmo dia. Esperar é a pior decisão que existe.
+102. KAIO: Sem problema nenhum. Mas se me permite uma opinião de quem tem loja e funcionários, quando alguém some, a gente liga para a polícia no mesmo dia. Esperar é a pior decisão que existe.
      카이우: 전혀 문제없어요. 하지만 가게와 직원이 있는 사람의 의견을 말하자면, 누가 사라지면 같은 날 경찰에 전화해요. 기다리는 게 최악의 결정이에요.
 
-084. RODRIGO: Polícia, nem a pau. Eu conheço o delegado de lá, a gente já teve problemas com a imprensa, e eu não quero que o nome da agência apareça num jornal. A Leilani aparece quando estiver com fome.
+103. RODRIGO: Polícia, nem a pau. Eu conheço o delegado de lá, a gente já teve problemas com a imprensa, e eu não quero que o nome da agência apareça num jornal. A Leilani aparece quando estiver com fome.
      로드리구: 경찰은 절대 안 돼요. 거기 경감을 알고 언론 문제도 있었고 에이전시 이름이 신문에 나는 건 원치 않아요. 레일라니는 배고프면 나타날 거예요.
 
-085. KAIO: Cada um sabe de si. Eu só digo que, na minha cabeça, a prioridade é a pessoa e não a imagem da empresa. Se a minha funcionária sumisse, a primeira pessoa que eu chamaria seria o pai dela.
+104. KAIO: Cada um sabe de si. Eu só digo que, na minha cabeça, a prioridade é a pessoa e não a imagem da empresa. Se a minha funcionária sumisse, a primeira pessoa que eu chamaria seria o pai dela.
      카이우: 각자 알아서 하는 거죠. 제 생각엔 우선순위는 사람이지 회사 이미지가 아니라는 거예요. 직원이 사라지면 제가 제일 먼저 부를 사람은 그녀의 아버지일 거예요.
 
-086. RODRIGO: O pai da Leilani mora em Belém e não fala com ela há cinco anos. Eu sou o que ela tem de família, meu amigo. Agora vamos falar de coisa boa, que a noite está ótima. Você aceita um café?
+105. RODRIGO: O pai da Leilani mora em Belém e não fala com ela há cinco anos. Eu sou o que ela tem de família, meu amigo. Agora vamos falar de coisa boa, que a noite está ótima. Você aceita um café?
      로드리구: 레일라니 아버지는 벨렝에 살고 5년째 말을 안 해요. 제가 그녀의 가족이에요, 친구. 이제 좋은 얘기를 해요, 밤이 좋잖아요. 커피 한잔 하실래요?
 
-087. KAIO: Aceito, sim, mas curto, que amanhã cedo eu tenho um voo de volta para Brasília. Eu vou levar o orçamento e conversar com o meu sócio, e a gente se fala na quinta, tudo bem?
+106. KAIO: Aceito, sim, mas curto, que amanhã cedo eu tenho um voo de volta para Brasília. Eu vou levar o orçamento e conversar com o meu sócio, e a gente se fala na quinta, tudo bem?
      카이우: 네, 짧게요, 내일 아침 일찍 브라질리아행 비행기가 있어서요. 예산서를 가져가 동업자와 얘기하고 목요일에 연락드릴게요, 괜찮죠?
 
-088. RODRIGO: Perfeito. O motorista, o Neto, te leva ao hotel, que eu não gosto de ver cliente voltando a pé de noite. Ele está esperando lá fora, com o carro limpo e o rádio no volume baixo.
+107. RODRIGO: Perfeito. O motorista, o Neto, te leva ao hotel, que eu não gosto de ver cliente voltando a pé de noite. Ele está esperando lá fora, com o carro limpo e o rádio no volume baixo.
      로드리구: 좋아요. 운전사 네투가 호텔까지 모셔다 드릴 거예요, 고객이 밤에 걸어가는 건 싫거든요. 밖에서 깨끗한 차에 라디오 볼륨 낮추고 기다려요.
 
-089. KAIO: Agradeço, mas eu prefiro caminhar. Depois de um jantar desses, eu preciso queimar as calorias do pudim, e eu gosto de andar à noite em cidade grande. É o meu jeito de pensar.
+108. KAIO: Agradeço, mas eu prefiro caminhar. Depois de um jantar desses, eu preciso queimar as calorias do pudim, e eu gosto de andar à noite em cidade grande. É o meu jeito de pensar.
      카이우: 감사하지만 걷는 게 좋아요. 이런 저녁 뒤엔 푸딩 칼로리를 태워야 하고, 큰 도시에서 밤에 걷는 걸 좋아해요. 제 생각하는 방식이죠.
 
-090. RODRIGO: Como queira, mas leve o meu cartão, e se mudar de ideia, me liga. Eu sempre digo que quem anda sozinho em São Paulo precisa ter jogo de cintura, e você parece ter bastante.
+109. RODRIGO: Como queira, mas leve o meu cartão, e se mudar de ideia, me liga. Eu sempre digo que quem anda sozinho em São Paulo precisa ter jogo de cintura, e você parece ter bastante.
      로드리구: 원하는 대로요, 하지만 제 명함은 가져가요, 마음이 바뀌면 전화하고요. 상파울루에서 혼자 걷는 사람은 요령이 있어야 한다고 늘 말하는데, 당신은 충분히 있어 보이네요.
 
-### 장면 8 — 상파울루 거리와 호텔 앞, 일요일 밤 (귀로의 신호와 호텔 방 안전 확인)
-091. KAIO: Saí do restaurante. Contei dois carros parados na esquina, um preto com placa de Campinas e um cinza com o motorista dentro. O cinza ligou o farol quando eu comecei a andar.
+### 장면 9 — 상파울루 거리와 호텔 앞, 일요일 밤 (귀로의 신호와 호텔 방 안전 확인)
+110. KAIO: Saí do restaurante. Contei dois carros parados na esquina, um preto com placa de Campinas e um cinza com o motorista dentro. O cinza ligou o farol quando eu comecei a andar.
      카이우: 식당에서 나왔어요. 모퉁이에 차 두 대가 서 있는데 하나는 캄피나스 번호판의 검은 차고 하나는 운전사가 탄 회색 차예요. 제가 걷기 시작하자 회색 차가 헤드라이트를 켰어요.
 
-092. TADEU: Eu estou vendo daqui. O cinza é o Neto, o motorista, e o preto eu ainda não identifiquei. Pega um táxi comum na esquina, e no caminho a gente usa o sinal da volta: você só me manda uma foto de comida.
+111. TADEU: Eu estou vendo daqui. O cinza é o Neto, o motorista, e o preto eu ainda não identifiquei. Pega um táxi comum na esquina, e no caminho a gente usa o sinal da volta: você só me manda uma foto de comida.
      타데우: 여기서 보여요. 회색 차는 운전사 네투고 검은 차는 아직 확인 못 했어요. 모퉁이에서 일반 택시를 타고, 가는 길에 귀로 신호를 써요. 음식 사진만 보내요.
 
-093. KAIO: Já estou no táxi. Mando agora a foto do pastel de nata que sobrou na bolsa. Se for só a foto, eu estou limpo e vou para o hotel. Se a foto vier com um emoji de pimenta, eu estou com problema.
+112. KAIO: Já estou no táxi. Mando agora a foto do pastel de nata que sobrou na bolsa. Se for só a foto, eu estou limpo e vou para o hotel. Se a foto vier com um emoji de pimenta, eu estou com problema.
      카이우: 택시 탔어요. 가방에 남은 에그타르트 사진을 지금 보낼게요. 사진만 가면 안전하다는 뜻이고 호텔로 가요. 고추 이모티콘이 붙으면 문제가 있다는 뜻이고요.
 
-094. TADEU: Recebi a foto sem pimenta. Eu vou te mandar de volta uma resposta com o código do hotel: se eu escrever "o quarto está arrumado", o corredor está limpo. Se eu escrever "o quarto está bagunçado", você não sobe, vai ao saguão e pede troca.
+113. TADEU: Recebi a foto sem pimenta. Eu vou te mandar de volta uma resposta com o código do hotel: se eu escrever "o quarto está arrumado", o corredor está limpo. Se eu escrever "o quarto está bagunçado", você não sobe, vai ao saguão e pede troca.
      타데우: 고추 없는 사진 받았어요. 호텔 신호도 답으로 보낼게요. "방이 정돈돼 있어요"라고 쓰면 복도가 깨끗한 거고 "방이 어질러져 있어요"라고 쓰면 올라가지 말고 로비에서 방 교체를 요청해요.
 
-095. KAIO: Chegando no hotel. O Neto parou do outro lado da rua com o carro cinza e ficou olhando a porta de entrada. Eu estou olhando a vitrine da farmácia vinte e quatro horas, esperando o código.
+114. KAIO: Chegando no hotel. O Neto parou do outro lado da rua com o carro cinza e ficou olhando a porta de entrada. Eu estou olhando a vitrine da farmácia vinte e quatro horas, esperando o código.
      카이우: 호텔에 도착해요. 네투가 길 건너에 회색 차를 세우고 입구를 지켜봐요. 저는 24시간 약국 진열창을 보며 코드를 기다리고 있어요.
 
-096. TADEU: "O quarto está arrumado." O corredor está limpo, e a câmera mostra o camisa verde indo embora de táxi. O preto de Campinas dobrou a esquina e não voltou. Sobe, mas pelo elevador de serviço, que fica perto do café.
+115. TADEU: "O quarto está arrumado." O corredor está limpo, e a câmera mostra o camisa verde indo embora de táxi. O preto de Campinas dobrou a esquina e não voltou. Sobe, mas pelo elevador de serviço, que fica perto do café.
      타데우: "방이 정돈돼 있어요." 복도는 깨끗하고 카메라에 초록 셔츠가 택시로 떠나는 게 보여요. 캄피나스 검은 차는 모퉁이를 돌고 안 돌아왔어요. 올라가요, 단 카페 옆 화물 엘리베이터로요.
 
-097. KAIO: Subi. Antes de entrar, eu verifiquei o fio de cabelo que deixei na porta: continua no lugar. Isso quer dizer que ninguém abriu o quarto, e eu respiro um pouquinho melhor.
+116. KAIO: Subi. Antes de entrar, eu verifiquei o fio de cabelo que deixei na porta: continua no lugar. Isso quer dizer que ninguém abriu o quarto, e eu respiro um pouquinho melhor.
      카이우: 올라왔어요. 들어가기 전에 문에 붙여 둔 머리카락을 확인했는데 그대로예요. 아무도 방을 열지 않았다는 뜻이라 숨이 조금 나아졌어요.
 
-098. KAIO: Falando em sinais, eu só queria registrar que o Neto tem a pior técnica de seguir alguém que eu já vi. Ele pisou duas vezes numa poça só para mostrar que estava com pressa, e usava um perfume que dava para sentir a dez metros.
+117. KAIO: Falando em sinais, eu só queria registrar que o Neto tem a pior técnica de seguir alguém que eu já vi. Ele pisou duas vezes numa poça só para mostrar que estava com pressa, e usava um perfume que dava para sentir a dez metros.
      카이우: 신호 얘기가 나왔으니 하나 기록해 두고 싶어요. 네투는 제가 본 가장 서툰 미행자예요. 급하다는 걸 보이려고 물웅덩이를 두 번 밟았고 십 미터 밖에서도 향수 냄새가 났어요.
 
-099. TADEU: Perfume forte é erro de principiante, visse? Quem segue de verdade lava o cabelo sem cheiro e tira o relógio. E é por isso que o camisa verde é o que importa, porque ele é limpo demais para ser coincidência.
+118. TADEU: Perfume forte é erro de principiante, visse? Quem segue de verdade lava o cabelo sem cheiro e tira o relógio. E é por isso que o camisa verde é o que importa, porque ele é limpo demais para ser coincidência.
      타데우: 진한 향수는 초보의 실수예요, 알죠? 진짜 미행자는 냄새 없이 머리를 감고 시계를 풀어요. 그래서 초록 셔츠가 중요한 거예요, 우연이라기엔 너무 깔끔하니까요.
 
-100. TADEU: Hahaha, o Neto perdeu o pênalti e ganhou o respeito. Mas falando sério, hoje todos os sinais funcionaram. Dorme, que amanhã a Helena quer um relatório de cada um.
+119. TADEU: Hahaha, o Neto perdeu o pênalti e ganhou o respeito. Mas falando sério, hoje todos os sinais funcionaram. Dorme, que amanhã a Helena quer um relatório de cada um.
      타데우: 하하하, 네투는 페널티는 놓치고 존경은 얻었네요. 진지하게, 오늘 신호는 전부 통했어요. 자요, 내일 엘레나가 신호마다 보고서를 원해요.
 
-101. KAIO: Anotado. Eu escrevo o relatório antes de dormir, assim que a minha cabeça parar de rodar. E se o Azulão ganhou hoje, eu aceito até um café com o camisa verde.
+120. KAIO: Anotado. Eu escrevo o relatório antes de dormir, assim que a minha cabeça parar de rodar. E se o Azulão ganhou hoje, eu aceito até um café com o camisa verde.
      카이우: 알겠어요. 머리가 도는 게 멈추면 자기 전에 보고서를 쓸게요. 그리고 오늘 아줄랑이 이겼다면 초록 셔츠랑 커피도 마실 수 있어요.
 
-102. TADEU: Hahaha, bora dormir, mermão. Amanhã o dia começa cedo, e eu quero você descansado para o que a Bianca vai trazer.
+121. TADEU: Hahaha, bora dormir, mermão. Amanhã o dia começa cedo, e eu quero você descansado para o que a Bianca vai trazer.
      타데우: 하하하, 자요, 친구. 내일은 일찍 시작하고 비앙카가 가져올 것을 위해 쉬어 두길 바라요.
 
-### 장면 9 — 상파울루 호텔 객실, 일요일 밤 (엘레나와 보고)
+### 장면 10 — 상파울루 호텔 객실, 일요일 밤 (엘레나와 보고)
 
-103. HELENA: Pronto, Kaio, o Tadeu me contou tudo por mensagem, e eu li o seu relatório. Antes de falar de operação, eu quero te perguntar uma coisa: como você está?
+122. HELENA: Pronto, Kaio, o Tadeu me contou tudo por mensagem, e eu li o seu relatório. Antes de falar de operação, eu quero te perguntar uma coisa: como você está?
      엘레나: 자, 카이우, 타데우가 메시지로 다 말했고 보고서를 읽었어요. 작전 얘기 전에 하나 묻고 싶어요. 당신은 어때요?
 
-104. KAIO: Eu estou cansado, mas lúcido. Eu disse para a Bianca que trabalho para o governo. Foi uma decisão no calor da hora, e eu quero que você saiba antes que alguém use isso contra mim.
+123. KAIO: Eu estou cansado, mas lúcido. Eu disse para a Bianca que trabalho para o governo. Foi uma decisão no calor da hora, e eu quero que você saiba antes que alguém use isso contra mim.
      카이우: 피곤하지만 정신은 맑아요. 비앙카에게 정부에서 일한다고 말했어요. 그 자리에서 내린 결정이고, 누가 그걸 나에게 불리하게 쓰기 전에 알려 드리고 싶어요.
 
-105. HELENA: Eu preferia ter sido consultada, mas eu entendo a razão. Com a Leilani sumida, a Bianca precisava de um motivo para continuar acreditando em você. Você disse mais alguma coisa que eu deva saber?
+124. HELENA: Eu preferia ter sido consultada, mas eu entendo a razão. Com a Leilani sumida, a Bianca precisava de um motivo para continuar acreditando em você. Você disse mais alguma coisa que eu deva saber?
      엘레나: 상의했으면 좋았겠지만 이유는 이해해요. 레일라니가 사라져서 비앙카에겐 당신을 계속 믿을 이유가 필요했죠. 내가 알아야 할 다른 말을 했나요?
 
-106. KAIO: Não. Eu disse que não podia contar mais e que, na hora certa, ela ia saber quem eu sou. A delegada Simone Prado me deu a linha: dizer a verdade sem responder mais do que perguntaram.
+125. KAIO: Não. Eu disse que não podia contar mais e que, na hora certa, ela ia saber quem eu sou. A delegada Simone Prado me deu a linha: dizer a verdade sem responder mais do que perguntaram.
      카이우: 아니요. 더 말할 수 없고 적절한 때에 내가 누군지 알게 된다고 했어요. 시모니 경감이 노선을 줬어요, 사실을 말하되 묻는 것 이상으로 답하지 않는 것.
 
-107. HELENA: A Simone é cuidadosa, e eu confio na linha dela. Agora, a Leilani: pelo que a Bianca disse, ela foi para o Pará com o Neto na sexta-feira. Isso encaixa com a nossa suspeita de que o Wanderlei usa as modelos como mulas de dinheiro.
+126. HELENA: A Simone é cuidadosa, e eu confio na linha dela. Agora, a Leilani: pelo que a Bianca disse, ela foi para o Pará com o Neto na sexta-feira. Isso encaixa com a nossa suspeita de que o Wanderlei usa as modelos como mulas de dinheiro.
      엘레나: 시모니는 신중하고 그녀의 노선을 믿어요. 이제 레일라니. 비앙카 말로는 금요일에 네투와 파라로 갔어요. 완데를레이가 모델들을 돈 운반책으로 쓴다는 우리 의심과 맞아요.
 
-108. KAIO: Mulas de dinheiro, ou refém. A mim parece que a Leilani viu alguma coisa que não devia, e a agência a mandou para longe antes que ela falasse com a Bianca. Eu não consigo tirar isso da cabeça.
+127. KAIO: Mulas de dinheiro, ou refém. A mim parece que a Leilani viu alguma coisa que não devia, e a agência a mandou para longe antes que ela falasse com a Bianca. Eu não consigo tirar isso da cabeça.
      카이우: 돈 운반책이거나 인질이요. 제겐 레일라니가 보지 말아야 할 걸 봤고, 에이전시가 비앙카와 말하기 전에 멀리 보낸 것 같아요. 머릿속에서 지워지지 않아요.
 
-109. HELENA: Pode ser. A gente não vai deixar o raciocínio correr na frente da prova. O que eu posso fazer agora é pedir ao Tadeu para rastrear o telefone dela, e à Simone para checar voos e barcos saindo de Belém.
+128. HELENA: Pode ser. A gente não vai deixar o raciocínio correr na frente da prova. O que eu posso fazer agora é pedir ao Tadeu para rastrear o telefone dela, e à Simone para checar voos e barcos saindo de Belém.
      엘레나: 그럴 수 있어요. 추론이 증거보다 앞서가게 두지는 않을 거예요. 지금 할 수 있는 건 타데우에게 그녀 전화를 추적하게 하고, 시모니에게 벨렝 출발 항공편과 선박을 확인시키는 거예요.
 
-110. KAIO: E a Bianca? Ela tem um cartão de memória com uma lista de pagamentos, e vai ao banco do Rodrigo amanhã cedo. Eu falei para ela não copiar mais nada, mas eu não sei se ela vai me obedecer.
+129. KAIO: E a Bianca? Ela tem um cartão de memória com uma lista de pagamentos, e vai ao banco do Rodrigo amanhã cedo. Eu falei para ela não copiar mais nada, mas eu não sei se ela vai me obedecer.
      카이우: 비앙카는요? 지급 목록이 든 메모리 카드가 있고 내일 아침 로드리구의 은행에 가요. 더 복사하지 말라고 했지만 내 말을 들을지 모르겠어요.
 
-111. HELENA: Ela não precisa te obedecer. Ela precisa saber que existe uma pessoa do outro lado. A gente marca com ela um encontro seguro amanhã, num lugar público e com rota de saída para os dois.
+130. HELENA: Ela não precisa te obedecer. Ela precisa saber que existe uma pessoa do outro lado. A gente marca com ela um encontro seguro amanhã, num lugar público e com rota de saída para os dois.
      엘레나: 그녀가 당신에게 복종할 필요는 없어요. 반대편에 사람이 있다는 걸 알아야 해요. 내일 공공장소에서 두 사람 모두 퇴로가 있는 안전한 만남을 잡죠.
 
-112. HELENA: Outra coisa, e eu falo como chefe e como amiga: não deixe que a pena que você sente pela Bianca vire decisão operacional. Pena é um sentimento bonito, mas péssimo conselheiro, e eu já enterrei bons agentes por causa dele.
+131. HELENA: Outra coisa, e eu falo como chefe e como amiga: não deixe que a pena que você sente pela Bianca vire decisão operacional. Pena é um sentimento bonito, mas péssimo conselheiro, e eu já enterrei bons agentes por causa dele.
      엘레나: 또 하나, 상관으로서 그리고 친구로서 말해요. 비앙카에 대한 연민을 작전 판단으로 만들지 마요. 연민은 아름다운 감정이지만 최악의 조언자고, 그것 때문에 좋은 요원들을 잃어 봤어요.
 
-113. KAIO: Eu entendo e agradeço o aviso, chefe. Eu vou separar as duas coisas: o que eu sinto eu levo para a minha mulher e para a terapia, e o que eu faço em campo eu levo para o seu relatório.
+132. KAIO: Eu entendo e agradeço o aviso, chefe. Eu vou separar as duas coisas: o que eu sinto eu levo para a minha mulher e para a terapia, e o que eu faço em campo eu levo para o seu relatório.
      카이우: 이해하고 경고 감사해요, 팀장님. 두 가지를 분리할게요. 느끼는 건 아내와 상담에 가져가고, 현장에서 하는 건 보고서에 가져가죠.
 
-114. KAIO: Boa. Eu proponho o Mercado Municipal, que tem muita gente, muita barraca e muito cheiro de mortadela. Ninguém presta atenção em ninguém quando tem sanduíche de mortadela por perto.
+133. KAIO: Boa. Eu proponho o Mercado Municipal, que tem muita gente, muita barraca e muito cheiro de mortadela. Ninguém presta atenção em ninguém quando tem sanduíche de mortadela por perto.
      카이우: 좋아요. 시립 시장을 제안해요, 사람도 많고 가판도 많고 모르타델라 냄새가 가득해요. 모르타델라 샌드위치가 있으면 아무도 남에게 신경 안 써요.
 
-115. HELENA: O Tadeu vai gostar da escolha, e eu vou querer que o Kaio leve a mortadela de lembrança para a Luíza. Mas prestar atenção: o encontro tem que ser curto, e você não pega nada da mão dela diretamente.
+134. HELENA: O Tadeu vai gostar da escolha, e eu vou querer que o Kaio leve a mortadela de lembrança para a Luíza. Mas prestar atenção: o encontro tem que ser curto, e você não pega nada da mão dela diretamente.
      엘레나: 타데우가 그 선택을 좋아할 거고, 카이우가 루이자에게 모르타델라 선물을 가져가길 바라죠. 하지만 주의해요. 만남은 짧아야 하고 그녀 손에서 직접 아무것도 받지 말아요.
 
-116. KAIO: Como assim, nada direto? Se ela quiser me dar o cartão de memória, eu recuso?
+135. KAIO: Como assim, nada direto? Se ela quiser me dar o cartão de memória, eu recuso?
      카이우: 무슨 뜻이죠, 직접은 안 된다니? 메모리 카드를 주려 하면 거절하나요?
 
-117. HELENA: Você aceita, mas num esquema em que as mãos não se encostam: um lugar onde ela deixa e você pega, depois de a gente verificar que o ponto está limpo. É a técnica que eu quero treinar com vocês amanhã.
+136. HELENA: Você aceita, mas num esquema em que as mãos não se encostam: um lugar onde ela deixa e você pega, depois de a gente verificar que o ponto está limpo. É a técnica que eu quero treinar com vocês amanhã.
      엘레나: 받되 손이 닿지 않는 방식으로요. 그녀가 두고 당신이 가져가는 장소에서, 우리가 그 지점이 깨끗한지 확인한 뒤에요. 내일 두 사람과 연습하고 싶은 기술이에요.
 
-### 장면 10 — 상파울루 호텔 객실, 월요일 새벽 (비앙카의 전화)
+### 장면 11 — 상파울루 호텔 객실, 월요일 새벽 (비앙카의 전화)
 
-118. BIANCA: Kaio, sou eu. Desculpa ligar a essa hora, mas eu não consegui dormir. Eu cheguei em casa e vi que a porta do meu apartamento estava destrancada, e eu tenho certeza de que eu tranquei.
+137. BIANCA: Kaio, sou eu. Desculpa ligar a essa hora, mas eu não consegui dormir. Eu cheguei em casa e vi que a porta do meu apartamento estava destrancada, e eu tenho certeza de que eu tranquei.
      비앙카: 카이우, 나예요. 이 시간에 전화해서 미안해요, 잠이 안 와서요. 집에 와 보니 아파트 문이 열려 있었는데 분명 잠갔거든요.
 
-119. KAIO: Calma, Bianca. Você entrou? Tem alguém dentro? Se tiver, sai agora e vai para a casa de uma vizinha de confiança ou para a portaria, e eu te explico o que fazer em seguida.
+138. KAIO: Calma, Bianca. Você entrou? Tem alguém dentro? Se tiver, sai agora e vai para a casa de uma vizinha de confiança ou para a portaria, e eu te explico o que fazer em seguida.
      카이우: 침착해요, 비앙카. 들어갔어요? 안에 누가 있어요? 있으면 지금 나와서 믿을 만한 이웃집이나 경비실로 가요, 다음 할 일은 설명할게요.
 
-120. BIANCA: Eu não entrei. Estou no corredor, com o porteiro ao meu lado. Ele me disse que um homem de camisa verde subiu há duas horas e falou que era do conserto de ar-condicionado. Eu nunca chamei conserto nenhum.
+139. BIANCA: Eu não entrei. Estou no corredor, com o porteiro ao meu lado. Ele me disse que um homem de camisa verde subiu há duas horas e falou que era do conserto de ar-condicionado. Eu nunca chamei conserto nenhum.
      비앙카: 안 들어갔어요. 복도에서 경비원 옆에 있어요. 두 시간 전에 초록 셔츠 남자가 에어컨 수리 기사라며 올라갔다고 해요. 전 수리를 부른 적 없어요.
 
-121. KAIO: Ele entrou para procurar o cartão de memória, ou para te assustar, ou as duas coisas. Fica com o porteiro, não mexe em nada, e me diz: o cartão está com você agora?
+140. KAIO: Ele entrou para procurar o cartão de memória, ou para te assustar, ou as duas coisas. Fica com o porteiro, não mexe em nada, e me diz: o cartão está com você agora?
      카이우: 메모리 카드를 찾으러 들어갔거나 겁을 주려 했거나 둘 다겠죠. 경비원 곁에 있고 아무것도 만지지 마요, 그리고 말해 줘요. 카드는 지금 당신에게 있어요?
 
-122. BIANCA: Está comigo, escondido no forro da bolsa, desde que eu saí do restaurante. Eu sou esperta quando tenho medo. Agora eu preciso saber se vai valer a pena, porque se o Rodrigo descobrir, eu perco tudo.
+141. BIANCA: Está comigo, escondido no forro da bolsa, desde que eu saí do restaurante. Eu sou esperta quando tenho medo. Agora eu preciso saber se vai valer a pena, porque se o Rodrigo descobrir, eu perco tudo.
      비앙카: 저한테 있어요, 식당에서 나온 뒤로 가방 안감 속에요. 겁나면 영리해져요. 이제 그럴 가치가 있을지 알아야 해요, 로드리구가 알면 전부 잃으니까.
 
-123. KAIO: Eu vou ser sincero, porque você merece. Eu não sei se vai valer a pena para você, mas eu sei que ficar com ele é pior. A dívida, o medo, a Leilani sumida, nada disso vai ficar melhor sozinho.
+142. KAIO: Eu vou ser sincero, porque você merece. Eu não sei se vai valer a pena para você, mas eu sei que ficar com ele é pior. A dívida, o medo, a Leilani sumida, nada disso vai ficar melhor sozinho.
      카이우: 솔직하게 말할게요, 당신은 그럴 자격이 있어요. 당신에게 그럴 가치가 있을지는 모르지만, 그와 있는 게 더 나쁘다는 건 알아요. 빚, 두려움, 사라진 레일라니, 어느 것도 저절로 나아지지 않아요.
 
-124. KAIO: Uma última coisa, Bianca: tranca a porta do apartamento da vizinha por dentro, deixa o celular carregando e desliga o localizador. Se o Rodrigo tiver um jeito de te achar pelo aparelho, eu não quero que ele ache hoje.
+143. KAIO: Uma última coisa, Bianca: tranca a porta do apartamento da vizinha por dentro, deixa o celular carregando e desliga o localizador. Se o Rodrigo tiver um jeito de te achar pelo aparelho, eu não quero que ele ache hoje.
      카이우: 마지막으로 비앙카, 이웃집 문을 안에서 잠그고 휴대폰은 충전해 두되 위치 추적은 꺼요. 로드리구가 기기로 당신을 찾을 방법이 있다면 오늘은 찾지 못하게 하고 싶어요.
 
-125. BIANCA: Você fala como a minha avó falava. Tá bom, eu vou te encontrar. Onde e a que horas? E eu vou sozinha, porque se o camisa verde me segue até lá, eu prefiro que ele me veja com cara de turista.
+144. BIANCA: Você fala como a minha avó falava. Tá bom, eu vou te encontrar. Onde e a que horas? E eu vou sozinha, porque se o camisa verde me segue até lá, eu prefiro que ele me veja com cara de turista.
      비앙카: 우리 할머니처럼 말하네요. 좋아요, 만날게요. 어디서 몇 시에요? 혼자 갈 거예요, 초록 셔츠가 따라오면 관광객 얼굴로 보이는 게 낫거든요.
 
-126. KAIO: Mercado Municipal, às onze, na banca de frutas do segundo andar. Compra uma caixa de morango, olha as cerejas, e eu me aproximo. Se eu não aparecer em quinze minutos, você sai e vai para um lugar cheio.
+145. KAIO: Mercado Municipal, às onze, na banca de frutas do segundo andar. Compra uma caixa de morango, olha as cerejas, e eu me aproximo. Se eu não aparecer em quinze minutos, você sai e vai para um lugar cheio.
      카이우: 시립 시장, 11시, 2층 과일 가판대요. 딸기 한 상자를 사고 체리를 구경하면 제가 다가갈게요. 15분 내에 안 나타나면 나가서 사람 많은 곳으로 가요.
 
-127. BIANCA: Tá. Mas eu quero te perguntar uma coisa antes de desligar. Se eu entregar esse cartão, eu viro um problema para a minha família? A minha mãe mora em Campinas, e ela não tem nada a ver com isso.
+146. BIANCA: Tá. Mas eu quero te perguntar uma coisa antes de desligar. Se eu entregar esse cartão, eu viro um problema para a minha família? A minha mãe mora em Campinas, e ela não tem nada a ver com isso.
      비앙카: 알겠어요. 끊기 전에 하나 물을게요. 이 카드를 넘기면 제 가족에게 문제가 되나요? 엄마는 캄피나스에 사시고 이 일과 아무 관련이 없어요.
 
-128. KAIO: A gente vai pensar na sua mãe também, eu garanto. A delegada que eu conheço tem experiência em proteger família, e a primeira coisa que ela vai perguntar é o endereço da sua mãe, não o seu.
+147. KAIO: A gente vai pensar na sua mãe também, eu garanto. A delegada que eu conheço tem experiência em proteger família, e a primeira coisa que ela vai perguntar é o endereço da sua mãe, não o seu.
      카이우: 어머니도 함께 생각할 거예요, 보장해요. 제가 아는 경감은 가족 보호 경험이 있고, 가장 먼저 당신 주소가 아니라 어머니 주소를 물을 거예요.
 
-129. BIANCA: Obrigada, Kaio. Eu vou dormir na casa da vizinha do quarto andar, que é gente boa e faz um café que acorda até defunto. A gente se vê às onze. E, por favor, não deixa o Rodrigo me pegar.
+148. BIANCA: Obrigada, Kaio. Eu vou dormir na casa da vizinha do quarto andar, que é gente boa e faz um café que acorda até defunto. A gente se vê às onze. E, por favor, não deixa o Rodrigo me pegar.
      비앙카: 고마워요, 카이우. 4층 이웃집에서 잘게요, 좋은 분이고 죽은 사람도 깨우는 커피를 끓여요. 11시에 봐요. 그리고 제발 로드리구가 날 잡지 못하게 해 줘요.
 
-130. KAIO: Ninguém vai te pegar enquanto eu estiver respirando, e eu pretendo respirar por muito tempo. Mande uma mensagem com a palavra bolo se houver qualquer problema, que eu entendo na hora e aviso o Tadeu.
+149. KAIO: Ninguém vai te pegar enquanto eu estiver respirando, e eu pretendo respirar por muito tempo. Mande uma mensagem com a palavra bolo se houver qualquer problema, que eu entendo na hora e aviso o Tadeu.
      카이우: 내가 숨 쉬는 동안엔 아무도 당신을 못 잡아요, 그리고 오래 숨 쉴 생각이에요. 문제가 생기면 케이크라는 단어로 메시지를 보내요, 바로 알아듣고 타데우에게 알릴게요.
 
-131. BIANCA: Bolo, então. Parece que a nossa amizade vai ser feita de palavras de padaria. Boa noite, Kaio, e que Deus te guarde, porque eu acho que daqui para a frente você vai precisar mais do que eu.
+150. BIANCA: Bolo, então. Parece que a nossa amizade vai ser feita de palavras de padaria. Boa noite, Kaio, e que Deus te guarde, porque eu acho que daqui para a frente você vai precisar mais do que eu.
      비앙카: 그럼 케이크네요. 우리 우정은 빵집 단어로 만들어질 모양이에요. 잘 자요, 카이우, 하느님이 지켜 주시길. 이제부터는 내가 아니라 당신이 더 필요할 것 같아요.
 
 ## 이번 화 메모 (낭독하지 않음)
+- 추가 장면 7: 로드리구가 자리를 비운 11분 동안 비앙카가 연기로 접근하며 매달리고, 카이우는 선을 지킴. 어머니·동생의 주소를 이모의 이비우나 농장으로 옮기는 계획, 호텔 로비 9시 40분 '빈 봉투' 접선 합의.
 - 복선: 초록 셔츠 남자(로드리구의 감시자), 운전사 네투, 비앙카의 아파트 침입, 레일라니가 금요일 파라행 후 연락 두절, 비앙카가 복사한 지급 목록(메모리 카드). 로드리구의 파라 파트너십 제안(완데를레이와 점심).
 - 다음 화로 이어지는 끈: 월요일 11시 시립 시장 접선, 손 안 닿는 전달 방식, 비앙카의 선택.
