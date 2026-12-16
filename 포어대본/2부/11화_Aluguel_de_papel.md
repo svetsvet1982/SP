@@ -338,8 +338,8 @@
 100. TADEU: Mexi, chefe. Tem uma empresa, a "Brilho Norte Comunicação", que emitiu quarenta notas em seis meses, todas de valor redondo, tipo cinquenta mil, oitenta mil. Quem faz propaganda de verdade nunca cobra número redondo.
      타데우: 봤습니다, 팀장님. "브리유 노르치 커뮤니케이션"이라는 회사가 육 개월에 계산서 마흔 장을 냈는데 전부 오만, 팔만처럼 딱 떨어지는 금액이에요. 진짜 광고하는 사람은 딱 떨어지는 금액을 안 받아요.
 
-101. HELENA: Valor redondo é um clássico. O primeiro olhar de qualquer perito é: quem inventa valor sempre gosta de número bonito. Brilho Norte está na minha lista. Quem é o dono dessa empresa?
-     엘레나: 딱 떨어지는 금액은 고전이지. 감정사의 첫 시선은, 금액을 지어내는 사람은 항상 예쁜 숫자를 좋아한다는 거야. 브리유 노르치는 내 목록에 있어. 그 회사 주인은 누구지?
+101. HELENA: Valor redondo é um clássico. O primeiro olhar de qualquer perito é: quem inventa valor sempre gosta de número bonito. Brilho Norte entra na minha lista junto com a Luz e Cena e a Brisa Alta, as outras duas fachadas da perna da publicidade. Quem é o dono dessa empresa?
+     엘레나: 딱 떨어지는 금액은 고전이지. 감정사의 첫 시선은, 금액을 지어내는 사람은 항상 예쁜 숫자를 좋아한다는 거야. 브리유 노르치는 광고 다리의 나머지 두 껍데기, 루스 이 세나와 브리자 아우타와 함께 내 목록에 들어가. 그 회사 주인은 누구지?
 
 102. TADEU: Ainda estou quebrando a cabeça com isso. O sócio-administrador é um laranja, uma senhora de oitenta e dois anos, que aparece numa casa simples no interior do Pará.
      타데우: 그건 아직 머리 싸매고 있습니다. 대표 사원은 명의 대여자예요, 파라 내륙 소박한 집에 사는 팔십이 세 할머니입니다.

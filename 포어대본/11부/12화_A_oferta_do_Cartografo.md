@@ -340,11 +340,11 @@
 102. KAIO: O senhor está me ameaçando, e eu acho justo reconhecer que o senhor fez isso com muita elegância. Mas eu preciso lhe perguntar uma coisa, com todo o respeito: o senhor realmente acredita que um homem se compra pelo medo e pelo conforto, e só por isso?
      카이우: 협박하고 계시고, 아주 우아하게 하셨다는 건 인정해야겠네요. 하지만 존중하는 마음으로 하나 여쭙겠습니다. 정말로 사람이 두려움과 안락으로만, 그것만으로 매수된다고 믿으십니까?
 
-103. ÁLVARO: Na minha experiência, noventa e nove em cem. O centésimo é um homem que ainda não foi tentado pela coisa certa. Mas eu sou paciente. O senhor tem até terça-feira, ao meio-dia. Hora de Genebra. Depois disso, a oferta caduca.
-     아우바루: 제 경험으로는 백 중 아흔아홉입니다. 백 번째는 아직 맞는 것으로 시험받지 않은 사람이고요. 하지만 저는 인내심이 있습니다. 화요일 정오까지 시간을 드립니다. 제네바 시간으로요. 그 후에는 제안이 소멸합니다.
+103. ÁLVARO: Na minha experiência, noventa e nove em cem. O centésimo é um homem que ainda não foi tentado pela coisa certa. Mas eu sou paciente. O senhor tem até a terça-feira da semana que vem, ao meio-dia. Hora de Genebra. Depois disso, a oferta caduca.
+     아우바루: 제 경험으로는 백 중 아흔아홉입니다. 백 번째는 아직 맞는 것으로 시험받지 않은 사람이고요. 하지만 저는 인내심이 있습니다. 다음 주 화요일 정오까지 시간을 드립니다. 제네바 시간으로요. 그 후에는 제안이 소멸합니다.
 
-104. KAIO: Terça ao meio-dia. Eu agradeço o prazo, e agradeço que o senhor tenha sido franco. Mas eu lhe deixo uma coisa para pensar, que a minha mãe me ensinou: quem dá demais antes de pedir já pegou mais do que deu.
-     카이우: 화요일 정오. 기한에 감사하고 솔직했던 점도 감사합니다. 하지만 어머니가 가르쳐 주신 걸 생각해 보시라고 남깁니다. 요구하기 전에 너무 많이 주는 사람은 준 것보다 이미 더 많이 가져간 사람이라는 것을요.
+104. KAIO: Terça da semana que vem, ao meio-dia. Eu agradeço o prazo, e agradeço que o senhor tenha sido franco. Mas eu lhe deixo uma coisa para pensar, que a minha mãe me ensinou: quem dá demais antes de pedir já pegou mais do que deu.
+     카이우: 다음 주 화요일 정오. 기한에 감사하고 솔직했던 점도 감사합니다. 하지만 어머니가 가르쳐 주신 걸 생각해 보시라고 남깁니다. 요구하기 전에 너무 많이 주는 사람은 준 것보다 이미 더 많이 가져간 사람이라는 것을요.
 
 105. ÁLVARO: Interessante. A sua mãe parece ser uma mulher notável, e sinto não conhecê-la. Quem sabe um dia. Agora, o meu motorista o leva até o consulado, e eu faço questão, porque está escuro e a margem do lago tem pouca iluminação.
      아우바루: 흥미롭군요. 어머님은 훌륭한 분 같고 뵙지 못해서 아쉽습니다. 언젠가 뵙겠죠. 이제 제 운전기사가 영사관까지 모시겠습니다. 어둡고 호숫가는 조명이 적으니 꼭 그러게 하겠습니다.
@@ -390,8 +390,8 @@
 118. LUÍZA: Eu estou acordada, amor, eu estava corrigindo prova de novo. Fala. Eu não vou perguntar onde você está nem com quem. Só me conta o que você precisa que eu saiba.
      루이자: 깨어 있어, 여보. 또 시험 채점하고 있었어. 말해. 어디 있는지, 누구랑 있는지는 묻지 않을게. 내가 알아야 할 것만 말해 줘.
 
-119. KAIO: Um homem me fez uma oferta hoje. Uma oferta grande, com casa, escola, plano de saúde pra minha mãe. Em troca, eu teria que deixar de fazer o que eu faço, e fingir que não vi o que eu vi. Eu tenho até terça pra responder.
-     카이우: 오늘 어떤 남자가 제안을 했어. 큰 제안이야. 집, 학교, 어머니 건강보험까지. 대신 내가 하던 일을 그만두고 본 걸 못 본 척해야 해. 화요일까지 대답해야 해.
+119. KAIO: Um homem me fez uma oferta hoje. Uma oferta grande, com casa, escola, plano de saúde pra minha mãe. Em troca, eu teria que deixar de fazer o que eu faço, e fingir que não vi o que eu vi. Eu tenho até a terça da semana que vem pra responder.
+     카이우: 오늘 어떤 남자가 제안을 했어. 큰 제안이야. 집, 학교, 어머니 건강보험까지. 대신 내가 하던 일을 그만두고 본 걸 못 본 척해야 해. 다음 주 화요일까지 대답해야 해.
 
 120. LUÍZA: Nossa, Kaio. E o que a sua cabeça diz? E o que o seu coração diz? Porque eu conheço os dois, e eles quase nunca concordam, e quando concordam, é só quando você já decidiu.
      루이자: 세상에, 카이우. 머리는 뭐라고 해? 마음은 뭐라고 해? 난 둘 다 아는데, 둘은 거의 동의하지 않고 동의할 땐 당신이 이미 결정했을 때뿐이야.
@@ -423,8 +423,8 @@
 129. BIRA: Ela quer te dizer isso, e eu traduzo na hora: "Diga ao filho da cidade que o caderno é só uma página. Existe uma outra, que a gente nunca mostrou a ninguém, e é a que o homem do mapa mais teme. Se ele pedir pra você escolher, venha antes ao rio buscar essa página."
      비라: 직접 하고 싶은 말씀이 있고 제가 바로 통역할게요. "도시의 아들에게 전하거라. 공책은 한 페이지에 불과하다. 누구에게도 보여 주지 않은 다른 페이지가 있고, 지도의 신사가 가장 두려워하는 건 그것이다. 그가 선택을 요구하거든 먼저 강으로 와서 그 페이지를 가져가라."
 
-130. KAIO: Outra página. Bira, diz a ela que eu entendi, e que eu vou estar no rio antes de terça ao meio-dia. Eu não vou assinar o desenho de ninguém sem ver a página que falta.
-     카이우: 다른 페이지요. 비라, 알아들었고 화요일 정오 전에 강에 가겠다고 전해 줘요. 빠진 페이지를 보기 전에는 누구의 그림에도 서명하지 않을 거예요.
+130. KAIO: Outra página. Bira, diz a ela que eu entendi, e que eu vou estar no rio antes da terça da semana que vem, ao meio-dia. Eu não vou assinar o desenho de ninguém sem ver a página que falta.
+     카이우: 다른 페이지요. 비라, 알아들었고 다음 주 화요일 정오 전에 강에 가겠다고 전해 줘요. 빠진 페이지를 보기 전에는 누구의 그림에도 서명하지 않을 거예요.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 켈러가 건넨 1,200만 프랑 거래 내역서(손글씨 일련번호·서명, 아우바루가 시켰다는 고백); 아우바루가 인정에 가까운 말을 한 대목("지도의 신사", 히우 클라루 사람 파견, 공책을 안다는 사실); 이라세마 할머니의 "다른 페이지"(아우바루가 가장 두려워하는 것, 내용은 미확정); 아우바루의 기한 화요일 정오(제네바 시간); 엘레나가 카이우 가족에게 정식 보호를 요청; 타데우가 아우바루 측 차량 섀시의 브라질 수입 시리즈를 의심; 켈러의 딸 안니카(취리히)가 열쇠를 가졌다는 11화 단서는 미확정으로 유지.

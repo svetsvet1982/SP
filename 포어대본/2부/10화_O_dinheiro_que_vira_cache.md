@@ -315,11 +315,11 @@
 092. TADEU: Só que existe um problema. Um mochileiro de van não paga a conta do mês inteiro da Aurora. O volume é grande demais, e eu acho que eles têm outro caminho pra misturar.
      타데우: 그런데 문제가 있어. 밴 배달원 한 명으로는 아우로라 한 달 비용을 못 대. 규모가 너무 커서 섞는 다른 길이 있다고 봐.
 
-093. KAIO: Pensa comigo: se ele fosse esperto, não ia usar só cachê. Ia usar tudo o que a agência faz, tipo aluguel de apartamento pra modelo, e a campanha de publicidade que ninguém confere.
-     카이우: 같이 생각해 봐. 영리하다면 출연료만 쓰진 않을 거야. 모델 숙소 임대처럼 에이전시가 하는 모든 걸 쓰겠지, 그리고 아무도 확인 안 하는 광고 캠페인도.
+093. KAIO: Pensa comigo: se ele fosse esperto, não ia usar só cachê. Ia usar tudo o que a agência faz, tipo aluguel de apartamento pra modelo, e a campanha de publicidade, com aquelas notas inchadas da Luz e Cena e da Brisa Alta que a Bianca fotografou, e que ninguém confere.
+     카이우: 같이 생각해 봐. 똑똑하다면 출연료만 쓰진 않을 거야. 모델 아파트 임대, 그리고 아무도 확인 안 하는 광고 캠페인, 비앙카가 찍은 루스 이 세나와 브리자 아우타의 부풀린 계산서까지 에이전시가 하는 모든 걸 쓰겠지.
 
-094. TADEU: Aluguel, cachê e publicidade, as três pernas do banquinho. E a perna do aluguel eu ainda não toquei. Você viu algum prédio, algum endereço, algum nome de proprietário?
-     타데우: 임대, 출연료, 광고, 의자의 세 다리네. 근데 임대 다리는 아직 손도 안 댔어. 건물이든 주소든 집주인 이름이든 본 게 있어?
+094. TADEU: Aluguel, cachê e publicidade, as três pernas do banquinho. A perna da publicidade são as notas das duas empresas de fachada que eu já achei, as da sala vazia em Guarulhos. A perna do aluguel eu ainda não toquei. Você viu algum prédio, algum endereço, algum nome de proprietário?
+     타데우: 임대, 출연료, 광고가 의자의 세 다리예요. 광고 다리는 제가 이미 찾은 두 껍데기 회사, 과룰류스의 빈 사무실 회사의 계산서들이에요. 임대 다리는 아직 못 건드렸어요. 건물이나 주소나 소유주 이름을 본 적 있어요?
 
 095. KAIO: Ela falou que as meninas dividem tudo, o aluguel, o carro e até o dinheiro do táxi. Eu achei bonito de ouvir, mas hoje eu sei que também é uma forma de controle.
      카이우: 그녀가 아가씨들이 월세, 차, 택시비까지 다 나눈다고 했어. 듣기엔 좋았는데 지금 보니 그것도 통제 방식이야.

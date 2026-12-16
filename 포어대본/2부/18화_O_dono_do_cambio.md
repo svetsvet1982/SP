@@ -3,7 +3,7 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아 ABIN 분석실 · 상파울루 구도심의 작은 성당과 카페 · 파라 주 산타렝 환전소 · 시점/날짜: 2부 마지막 날, 17화 이틀 뒤(목요일 전날)부터 다음 날 아침까지
 > - 등장인물: KAIO, HELENA, TADEU, DONA NEIDE(전화), BIANCA ROCHA, LEILANI SOUZA, RODRIGO SALGADO(전화), WANDERLEI GOMES, DELEGADA SIMONE PRADO
-> - 난이도: A2+ (시즌 후반이라 법·자금 어휘 비중↑, 인물이 쉬운 말로 풀어 줌) · 첩보 기술: 서류 위조 판별과 소유 사슬 추적 — 등기·공증 서류를 원본과 대조하고, 겹치는 주소·대리인·서명으로 껍데기 회사 뒤의 실제 주인을 확정하는 방법 · 일상 대화 장면: 장면 3 (카이우와 어머니의 전화: 축구·종교·음식)
+> - 난이도: A2+ (시즌 후반이라 법·자금 어휘 비중↑, 인물이 쉬운 말로 풀어 줌) · 첩보 기술: 안전가옥 운용(casa segura) — 평범해 보이는 집, 소수만 아는 주소, 바뀌는 일과, 비상 탈출구와 예비 주소로 증인을 지키는 방법 · 일상 대화 장면: 장면 3 (카이우와 어머니의 전화: 축구·종교·음식)
 > - 말투·방언 포인트: 엘레나는 미나스("uai", "nó", "trem"), 타데우는 "oxente", "visse?", "arretado". 비앙카는 상파울루 도시 말투("tipo", "meu"). 완데를레이는 인자하고 느린 말투로 위협을 숨김.
 
 ## 핵심 표현
@@ -15,8 +15,6 @@
 - **fechar o cerco** — 포위망을 좁히다
 - **ter a consciência pesada** — 양심의 가책을 느끼다
 - **tirar um peso das costas** — 짐을 덜다
-- **passar a limpo** — 정리해서 바로잡다
-- **cada macaco no seu galho** — 각자 자기 일만 하자
 - **de ponta a ponta** — 처음부터 끝까지
 - **vir à tona** — 수면 위로 드러나다
 - **laranja** — 이름만 빌려 준 명의자(바지 사장)
@@ -68,61 +66,60 @@
      엘레나: 그러니까 환전소의 주인은 인자한 미소의 남자가 아니라 하나의 망이야. 그리고 테라 노바라는 이름은 이 도시에만 머물지 않을 거야, 이런 망은 광산 하나나 강 하나만을 위해 생기지 않으니까.
 
 
-### 장면 2 — 같은 분석실, 오전 8시 반 (서류 위조를 가려내는 법)
-015. HELENA: Antes de a gente bater o martelo, eu quero uma coisa. O Tadeu me mostrou duas certidões da Rio Sombrio: uma que chegou do cartório de Belém por ordem judicial, e outra que o Wanderlei apresentou ao banco há seis meses. Eu quero comparar as duas na frente do Kaio.
-     엘레나: 우리가 결론을 내리기 전에 원하는 게 있어. 타데우가 히우 솜브리우 증명서 두 개를 보여 줬어. 하나는 법원 명령으로 벨렝 공증소에서 온 것이고, 다른 하나는 완데를레이가 육 개월 전 은행에 낸 것. 카이우 앞에서 비교하고 싶어.
+### 장면 2 — 같은 분석실, 오전 8시 반 (엘레나가 두 증인을 맞을 안전가옥 운용 규칙을 정한다)
+015. HELENA: Antes de a gente bater o martelo, eu quero deixar uma parte resolvida. O Tadeu me mostrou que a certidão da Rio Sombrio que o Wanderlei apresentou ao banco é falsa, e isso muda a pressa deste dia. Hoje à noite as duas moças vão dormir numa casa segura em Belém, e a casa precisa estar pronta.
+     엘레나: 결정하기 전에 한 부분을 정리하고 싶어요. 타데우가 완데를레이가 은행에 낸 히우 솜브리우 증명서가 가짜라는 걸 보여 줬고 그게 오늘의 서두름을 바꿔요. 오늘 밤 두 아가씨가 벨렝의 안전가옥에서 자는데 그 집이 준비돼 있어야 해요.
 
-016. KAIO: Boa ideia, chefe. Eu aprendo mais olhando do que ouvindo. Mas o que a gente procura exatamente numa certidão falsa? Eu sei ver uma nota de cinquenta reais falsa, mas papel de cartório é outro mundo.
-     카이우: 좋은 생각입니다, 팀장님. 저는 듣는 것보다 보는 게 더 잘 배웁니다. 그런데 가짜 증명서에서 정확히 뭘 찾아야 하나요? 오십 헤알 위조지폐는 알아보는데 공증 서류는 다른 세계예요.
+016. KAIO: Boa ideia, chefe. Eu já estive em casa segura, mas só como visita. Como é que se opera uma de verdade? Eu imagino uma casa comum com uma porta mais grossa e uma geladeira cheia de água.
+     카이우: 좋은 생각이에요, 팀장님. 안전가옥에 가 본 적은 있지만 손님으로만요. 진짜로는 어떻게 운영해요? 문이 조금 더 두꺼운 평범한 집과 물이 가득한 냉장고를 상상하는데요.
 
-017. HELENA: Eu te ensino em três passos, e você vai ver que não é mágica. O primeiro é o papel: certidão de cartório vem em papel de segurança, com marca d'água e uma textura que a gente sente com o dedo. Passa o polegar aqui, Tadeu.
-     엘레나: 세 단계로 가르쳐 줄게, 마법이 아니란 걸 알게 될 거야. 첫째는 종이야. 공증소 증명서는 워터마크가 있는 보안 용지이고 손가락으로 느낄 수 있는 질감이 있어. 타데우, 여기 엄지로 문질러 봐.
+017. HELENA: É um pouco mais que isso. Regra um: a casa tem que parecer comum. Uma casa de família com roupa no varal, vizinhos que cumprimentam e uma rotina de lixo e de compras. Casa muito quieta chama atenção, e casa que chama atenção deixa de ser segura.
+     엘레나: 그보다는 조금 더 복잡해요. 규칙 하나, 집은 평범해 보여야 해요. 빨래가 널리고 이웃과 인사하고 쓰레기와 장보기 일과가 있는 가정집이요. 너무 조용한 집은 눈에 띄고 눈에 띄는 집은 더는 안전하지 않아요.
 
-018. TADEU: Esta aqui, a autêntica, tem um relevo suave no timbre, e se eu inclino contra a luz, aparece uma marca de pequenas estrelas. Já esta outra, a que foi ao banco, é lisinha, como papel de impressora comum, e a marca d'água não aparece de jeito nenhum.
-     타데우: 이 진짜 서류는 직인에 부드러운 요철이 있고 빛에 기울이면 작은 별 무늬가 나타나요. 은행에 간 다른 것은 일반 프린터 용지처럼 매끈하고 워터마크가 전혀 안 보여요.
+018. TADEU: Regra dois, o endereço. Só quatro pessoas sabem onde é: a delegada Simone, a Helena, o policial que fica de guarda e eu. Nem a família das moças sabe. E quem sabe o endereço não escreve em celular nenhum, só em papel que fica no cofre.
+     타데우: 규칙 둘, 주소예요. 위치를 아는 사람은 넷뿐이에요. 시모니 서장, 엘레나, 경비를 서는 경찰, 그리고 저요. 아가씨들의 가족도 몰라요. 주소를 아는 사람은 어떤 휴대전화에도 적지 않고 금고 안 종이에만 써요.
 
-019. HELENA: Segundo passo: o número de protocolo e a sequência. Cada documento tem um número que o cartório registra em ordem crescente. Se um papel de março tem número maior do que um papel de maio, alguma coisa está errada, porque o tempo não anda para trás.
-     엘레나: 둘째는 접수 번호와 순서야. 공증소는 각 문서 번호를 증가 순서로 등록해. 삼월 서류의 번호가 오월 서류보다 크다면 뭔가 잘못된 거야, 시간은 거꾸로 가지 않으니까.
+019. KAIO: E as moças, como elas ficam em contato com o resto do mundo? A Leilani passou semanas sem falar com a mãe, e eu não quero que ela sinta que trocou uma prisão por outra.
+     카이우: 아가씨들은 바깥세상과 어떻게 연락해요? 레일라니는 몇 주 동안 어머니와 통화를 못 했는데 감옥을 다른 감옥으로 바꿨다고 느끼게 하고 싶지 않아요.
 
-020. KAIO: E nesse caso, o número da certidão falsa bate com a data? Eu estou olhando aqui: março, protocolo quatro, três, sete, nove. E a verdadeira de abril tem protocolo três, nove, um, dois. Então a falsa tem um número maior, mas uma data mais antiga.
-     카이우: 이 경우 위조본 번호가 날짜와 맞나요? 보세요. 삼월, 접수 4379. 진짜 사월 서류는 접수 3912네요. 위조본이 번호는 더 크고 날짜는 더 이르군요.
+020. HELENA: Boa pergunta, e é a regra três: casa segura não é cadeia. Elas podem pedir comida, ver televisão, ler, rezar. Os celulares ficam numa caixa, e a ligação para a família sai por um telefone fixo da PF, com um policial ao lado, uma vez por dia.
+     엘레나: 좋은 질문이고 그게 규칙 셋이에요. 안전가옥은 감옥이 아니에요. 음식을 시키고 TV를 보고 책을 읽고 기도할 수 있어요. 휴대전화는 상자에 두고 가족과 통화는 연방경찰 유선 전화로 경찰 한 명이 옆에 있는 상태에서 하루에 한 번 해요.
 
-021. HELENA: Muito bem, você viu o erro que quase ninguém vê de primeira. Alguém copiou o formato do papel, mas não sabia a sequência do cartório. Agora o terceiro passo, que é o mais bobo e o mais poderoso: a assinatura do escrevente e a fonte do carimbo.
-     엘레나: 아주 좋아, 처음엔 거의 아무도 못 보는 오류를 봤어. 누군가 용지 형식은 베꼈지만 공증소의 순서는 몰랐던 거야. 이제 가장 단순하면서 가장 강력한 셋째, 서기 서명과 도장의 글꼴이야.
+021. TADEU: Regra quatro: rotina. A gente nunca chega nem sai no mesmo horário, e nunca pelo mesmo caminho. O carro da PF vem de dia, o carro de aplicativo à noite, e cada visita registra a hora de entrada e de saída num caderno que só a delegada abre.
+     타데우: 규칙 넷, 일과예요. 같은 시간에 오가지 않고 같은 길로도 오가지 않아요. 낮엔 경찰차가 오고 밤엔 앱 택시가 오고, 방문마다 들어온 시간과 나간 시간을 서장님만 여는 공책에 적어요.
 
-022. TADEU: E aqui o falsário escorregou feio. A palavra Belém, no carimbo falso, está com o acento agudo inclinado para o lado errado, e o E tem uma perninha a mais. Um cartório oficial nunca deixaria isso passar, porque o carimbo é um objeto de metal feito sob encomenda.
-     타데우: 여기서 위조범이 크게 미끄러졌어요. 위조 도장의 'Belém'은 악센트가 반대로 기울었고 E에 다리가 하나 더 있어요. 공식 공증소는 절대 놓치지 않아요, 도장은 주문 제작한 금속 물건이니까요.
+022. KAIO: E se eu quiser visitar a Bianca e a Leilani? Elas passaram por tanta coisa, e eu sou o rosto que elas conhecem. Eu posso entrar na casa a qualquer hora, como amigo?
+     카이우: 제가 비앙카와 레일라니를 만나러 가고 싶으면요? 둘이 그렇게 많은 일을 겪었고 저는 그들이 아는 얼굴이잖아요. 친구로서 아무 때나 들어갈 수 있나요?
 
-023. KAIO: Eu confesso que eu jamais teria visto isso sem a explicação. É um detalhe tão pequeno, mas diz muito: quem falsificou não tinha acesso ao original, só a uma cópia ruim. Isso quer dizer que o Wanderlei mentiu para o banco.
-     카이우: 설명 없이는 절대 못 봤을 거예요. 아주 작은 세부인데 많은 걸 말해요. 위조한 사람은 원본이 없고 나쁜 복사본만 있었던 거네요. 완데를레이가 은행에 거짓말을 했다는 뜻이죠.
+023. HELENA: Não, e eu sei que é duro de ouvir. Regra cinco: quem tem a vida exposta, como você, não visita a casa, porque a sua rotina pode ser acompanhada. Quando você quiser vê-las, vocês se encontram num lugar neutro, e o policial leva as moças.
+     엘레나: 안 돼요, 듣기 힘든 말이란 거 알아요. 규칙 다섯, 당신처럼 신변이 노출된 사람은 안전가옥을 방문하지 않아요. 당신의 일과를 누가 따라다닐 수 있으니까요. 만나고 싶으면 중립 장소에서 보고 경찰이 아가씨들을 데려와요.
 
-024. HELENA: Mentiu, ou aceitou um documento que alguém deu a ele sem perguntar. É por isso que eu digo: passar a limpo é um trabalho de formiga. A gente confere cada papel, compara cada número, e só depois afirma. Cada macaco no seu galho: eu cuido do papel, você cuida das pessoas.
-     엘레나: 거짓말했거나 누가 준 서류를 묻지 않고 받았겠지. 그래서 정리해서 바로잡는 건 개미의 일이라고 말해. 모든 서류를 확인하고 번호를 비교한 뒤에야 단언해. 각자 자기 일을 하자, 나는 서류를, 당신은 사람을 맡아.
+024. TADEU: E regra seis, a saída de emergência: toda casa segura tem duas portas e um plano de fuga. Se alguém tocar a campainha com a senha errada, as moças vão para o quarto dos fundos, e o policial abre a porta de trás, onde um carro espera.
+     타데우: 그리고 규칙 여섯, 비상 탈출이에요. 모든 안전가옥은 문이 둘이고 탈출 계획이 있어요. 누가 틀린 암호로 초인종을 누르면 아가씨들은 뒤쪽 방으로 가고 경찰이 차가 기다리는 뒷문을 열어요.
 
-025. KAIO: Chefe, eu tenho uma dúvida prática. E se o falsário um dia aprender a sequência e comprar um papel de segurança bom? Aí a gente só consegue pegar pela fonte do carimbo, ou existe outra maneira, mais segura, de conferir?
-     카이우: 팀장님, 실무적인 의문이 있습니다. 위조범이 언젠가 순서를 배우고 좋은 보안 용지를 사면요? 그땐 도장 글꼴로만 잡을 수 있나요, 아니면 더 안전한 확인 방법이 있나요?
+025. KAIO: Entendi, e eu fico melhor sabendo que existe uma porta dos fundos. Quem cuida da comida e da saúde delas? A Bianca mencionou que tem pressão alta, e a Leilani não come direito há semanas.
+     카이우: 알겠어요, 뒷문이 있다는 걸 알면 마음이 놓여요. 음식과 건강은 누가 돌봐요? 비앙카가 혈압이 높다고 했고 레일라니는 몇 주째 제대로 먹지 못했어요.
 
-026. HELENA: Existe, e é a regra de ouro: a gente nunca confia só no papel. Papel a gente confere sempre contra a fonte. Ou seja, a gente liga para o cartório, pede o registro eletrônico e compara com o que chegou. Se o cartório diz que aquele protocolo não existe, acabou a conversa.
-     엘레나: 있어, 황금률이야. 종이만 믿지 않아. 종이는 항상 출처와 대조해. 즉 공증소에 전화해 전자 등록부를 요청하고 도착한 것과 비교하는 거야. 공증소가 그 접수 번호는 없다고 하면 이야기는 끝이야.
+026. HELENA: Uma enfermeira da PF vai passar duas vezes por semana, vestida de vendedora de cosméticos, e a comida vem de uma cozinheira de confiança da delegada. A gente cuida do corpo e da cabeça, porque medo cansa mais do que trabalho.
+     엘레나: 연방경찰 간호사가 일주일에 두 번 화장품 판매원 차림으로 들르고 음식은 서장님이 믿는 요리사가 가져와요. 몸과 마음을 같이 돌봐요, 두려움은 일보다 사람을 더 지치게 하니까요.
 
-027. TADEU: E foi o que eu fiz, visse? Eu pedi à delegada que oficiasse o cartório de Belém, e a resposta voltou em duas horas: o protocolo da certidão que o Wanderlei apresentou ao banco simplesmente não existe nos livros deles. É uma certidão inventada de ponta a ponta.
-     타데우: 제가 한 게 그거예요, 아시죠? 경감님이 벨렝 공증소에 공식 문의하게 했고 두 시간 만에 답이 왔어요. 완데를레이가 은행에 낸 증명서의 접수 번호는 그들 장부에 아예 없어요. 처음부터 끝까지 지어낸 증명서입니다.
+027. KAIO: Faz sentido. Tadeu, você me explicou outro dia que a regra de ouro de uma operação é: se uma peça cair, o resto não cai junto. A casa segura é uma peça só, e as duas moças são a operação inteira.
+     카이우: 일리 있어요. 타데우, 전에 작전의 황금률은 한 조각이 무너져도 나머지가 같이 무너지면 안 된다는 거라고 했죠. 안전가옥은 한 조각인데 두 아가씨는 작전 전체예요.
 
-028. KAIO: Então tem um crime de falsidade documental, além de lavagem. Isso já dá para prender, mesmo sem testemunha. Eu entendi a lição: papel é pista, mas só a fonte decide. Vou escrever isso num cartão e colar no espelho do banheiro.
-     카이우: 그럼 자금 세탁 외에 문서 위조 범죄도 있네요. 증인 없이도 체포할 수 있고요. 교훈을 이해했습니다. 종이는 단서일 뿐 출처만이 결정해요. 카드에 적어 욕실 거울에 붙여 둘게요.
+028. TADEU: Por isso a casa tem um reserva: um segundo endereço, que a delegada já alugou em outro bairro. Se alguma coisa der errado, a mudança acontece em quinze minutos, e as moças já dormem sabendo que existe um plano B.
+     타데우: 그래서 집에는 예비가 있어요. 서장님이 이미 다른 동네에 빌려 둔 두 번째 주소요. 무슨 일이 생기면 십오 분 안에 옮기고 아가씨들은 플랜 B가 있다는 걸 알고 잠들어요.
 
-029. HELENA: Hahaha, se você colar esse cartão no espelho, a Luíza vai achar que você virou contador. Mas faz bem. Quem anota aprende, quem aprende erra menos, e quem erra menos dorme melhor. Isso eu aprendi em vinte e cinco anos de serviço.
-     엘레나: 하하, 그 카드를 거울에 붙이면 루이자는 당신이 회계사가 됐다고 생각할 거야. 하지만 잘하는 거야. 적는 사람은 배우고 배우는 사람은 덜 틀리고 덜 틀리는 사람이 잘 자. 이십오 년 근무에서 배운 거야.
+029. HELENA: E tem uma última regra, a que quase todo mundo esquece: a casa também tem prazo. Ninguém fica meses numa casa segura sem uma saída. Por isso o depoimento das duas tem que ser rápido, e o programa de proteção formal precisa começar logo.
+     엘레나: 그리고 거의 모두가 잊는 마지막 규칙이 있어요. 안전가옥에도 기한이 있다는 거예요. 출구 없이 몇 달씩 머무는 사람은 없어요. 그래서 두 사람의 진술은 빨라야 하고 정식 보호 프로그램도 곧 시작돼야 해요.
 
-030. TADEU: E uma dica de quem vive de dado: sempre salve a imagem original em alta resolução antes de qualquer comparação, porque a cópia de uma cópia perde exatamente os detalhes pequenos que denunciam o falsário. Eu sempre guardo três versões, em três lugares diferentes.
-     타데우: 데이터로 먹고사는 사람의 팁이에요. 비교 전에 항상 원본 이미지를 고해상도로 저장하세요, 복사본의 복사본은 위조범을 드러내는 작은 세부를 정확히 잃거든요. 저는 항상 세 가지 버전을 세 군데 다른 곳에 보관해요.
+030. KAIO: Eu entendi a lição. Casa segura é simples de explicar e difícil de manter, porque a parte mais frágil de toda casa é a rotina humana. Eu vou me lembrar disso quando for a minha vez de proteger alguém.
+     카이우: 교훈 알겠어요. 안전가옥은 설명하긴 쉽고 유지하긴 어려워요. 모든 집에서 가장 약한 부분은 사람의 일과니까요. 제가 누군가를 지킬 차례가 오면 기억할게요.
 
-031. TADEU: Fechou. E com essa comparação, o juiz federal já pode bater o martelo na ordem de busca contra o Câmbio Gomes e Filhos, e a PF de Santarém pode entrar hoje à tarde, assim que a delegada Simone confirmar o horário.
-     타데우: 좋아요. 이 비교로 연방 판사가 환전소 고메스 이 필류스에 대한 수색 영장에 결정을 내릴 수 있고, 시모니 경감님이 시간을 확인하면 산타렝 연방경찰이 오늘 오후에 들어갈 수 있어요.
+031. TADEU: Fechou. E com a certidão falsa e a resposta do cartório, o juiz federal já pode bater o martelo na ordem de busca contra o Câmbio Gomes e Filhos, e a PF de Santarém pode entrar hoje à tarde, assim que a delegada Simone confirmar o horário.
+     타데우: 좋아요. 가짜 증명서와 등기소 답변으로 연방 판사가 고메스 이 필류스 환전소에 대한 수색 영장 결정을 내릴 수 있고, 시모니 서장이 시간을 확인하면 산타렝 연방경찰이 오늘 오후에 들어갈 수 있어요.
 
 032. HELENA: Então ligue para a delegada agora e diga que eu autorizo a ABIN a ceder todo o material de análise, sem restrição. Eu quero que ela tenha cada papel de ponta a ponta antes de entrar naquele escritório, para ninguém dizer depois que a gente escondeu nada.
-     엘레나: 그럼 지금 경감님께 전화해서 내가 ABIN의 모든 분석 자료를 제한 없이 넘기도록 승인한다고 전해. 사무실에 들어가기 전에 모든 서류를 처음부터 끝까지 갖게 해서, 나중에 우리가 아무것도 숨겼다고 말하지 못하게 하고 싶어.
-
+     엘레나: 그럼 지금 서장님께 전화해서 제가 ABIN의 분석 자료 전체를 제한 없이 넘기도록 허가한다고 전해요. 그 사무실에 들어가기 전에 모든 서류를 처음부터 끝까지 갖고 있길 바라요, 우리가 아무것도 숨기지 않았다는 걸 누구도 의심하지 않게요.
 
 ### 장면 3 — 상파울루 공항 구내식당, 오전 10시 40분 (일상 대화: 어머니의 전화와 성모님과의 약속)
 033. DONA NEIDE: Meu filho, você comeu? Eu acordei hoje de manhã com uma ansiedade danada, e eu falei para a minha vizinha: eu vou ligar para o Kaio, que eu sinto que ele está passando fome. Mãe sente essas coisas.

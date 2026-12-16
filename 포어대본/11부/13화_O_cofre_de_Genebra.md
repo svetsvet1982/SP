@@ -1,7 +1,7 @@
 # 11부 13화 — O cofre de Genebra (제네바의 금고)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아 ABIN 작전실 → 취리히 공항 → 제네바(사설 은행, 호텔, 호숫가 카페)  · 시점/날짜: 3막 시작, 목요일 새벽부터 다음 주 월요일 전날 밤까지
+> - 무대: 브라질리아 ABIN 작전실 → 취리히 공항 → 제네바(사설 은행, 호텔, 호숫가 카페)  · 시점/날짜: 3막, 12화 일요일의 일주일 뒤, 목요일 새벽부터 다음 주 월요일 전날 밤까지
 > - 등장인물: KAIO, HELENA, TADEU, DR. MATTHIAS KELLER(제네바 은행가, 57세), HELGA WEBER(은행 보안금고 담당 직원, 신규 단역), DRA. MARLENE QUINTÃO(검사), DONA NEIDE, LUÍZA
 > - 난이도: B2 · 첩보 기술: 컷아웃(cutout) — 지시자와 실행자 사이에 중개인을 끼워 서로의 정체를 모르게 하는 사슬 구조와, 양쪽을 아는 고리를 찾아 접근하는 방법 · 일상 대화 장면: 장면 5 (카이우와 어머니의 전화: 음식·종교·정치 농담)
 > - 말투·방언 포인트: 엘레나 "uai/nó", 타데우 "oxente/visse?/arretado", 카이우 "pô/caraca/tá ligado", 네이지 "meu filho, você comeu?". 켈러는 상파울루에서 9년 산 스위스 은행가라 포르투갈어가 유창하지만 약간 격식체이며 영어를 섞는다.
@@ -27,8 +27,8 @@
 ## 대본
 
 ### 장면 1 — 브라질리아, ABIN 작전실, 목요일 06시 40분 (엘레나의 출발 전 브리핑)
-001. HELENA: Bom dia, rapazes. Antes de qualquer coisa, deixa eu repassar onde a gente parou, porque, nó, eu mal dormi e preciso ouvir os fatos em voz alta. A conta de Manaus termina numa holding em Zug, e quem administra essa holding é o doutor Matthias Keller, de Genebra.
-     엘레나: 좋은 아침이야, 다들. 무엇보다 우리가 어디까지 왔는지 다시 정리할게. 어휴, 잠을 거의 못 자서 사실관계를 소리 내서 들어야 하거든. 마나우스 계좌는 추크의 지주회사로 끝나고, 그 회사를 관리하는 사람이 제네바의 마티아스 켈러 박사야.
+001. HELENA: Bom dia, rapazes. Antes de qualquer coisa, deixa eu repassar onde a gente parou, porque, nó, eu mal dormi e preciso ouvir os fatos em voz alta. Faz uma semana que o Álvaro deu o prazo da terça que vem, e dessa vez a gente chega a Genebra antes dele. A conta de Manaus termina numa holding em Zug, e quem administra essa holding é o doutor Matthias Keller, de Genebra.
+     엘레나: 좋은 아침이야, 다들. 무엇보다 우리가 어디까지 왔는지 다시 정리할게. 어휴, 잠을 거의 못 자서 사실관계를 소리 내서 들어야 하거든. 아우바루가 다음 주 화요일 기한을 준 지 일주일이 됐고, 이번엔 우리가 그보다 먼저 제네바에 도착해. 마나우스 계좌는 추크의 지주회사로 끝나고, 그 회사를 관리하는 사람이 제네바의 마티아스 켈러 박사야.
 
 002. TADEU: Foi o que eu consegui fechar na terça, chefa. Cada transferência passa por três empresas de fachada antes de chegar lá, e o rastro do dinheiro só ficou limpo porque um funcionário digitou o mesmo número de conta duas vezes, visse? Erro humano, o melhor amigo de quem investiga.
      타데우: 제가 화요일에 마무리한 게 그거예요, 반장님. 송금마다 유령회사 세 곳을 거쳐서 거기 도착하는데, 돈의 흔적이 깨끗이 드러난 건 어떤 직원이 같은 계좌번호를 두 번 입력했기 때문이에요, 아시겠어요? 사람의 실수는 수사하는 사람의 가장 좋은 친구죠.

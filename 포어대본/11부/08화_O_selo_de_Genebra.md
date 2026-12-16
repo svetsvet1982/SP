@@ -123,11 +123,11 @@
 030. SOFIA: Eu imagino. O doutor já vem, só está terminando uma ligação com Zurique. Aqui, na Suíça, a pontualidade é sagrada, mas ligação de Zurique é mais sagrada ainda.
      소피아: 그렇겠죠. 박사님은 취리히와의 통화를 마무리하는 중이라 곧 오세요. 이곳 스위스에선 시간 엄수가 신성하지만 취리히 전화는 더 신성하답니다.
 
-031. KELLER: Senhor Mendonça, enfim o nome verdadeiro. Da última vez o senhor era consultor de licenças e eu fingi acreditar; hoje é observador, e agradeço a honestidade. Perdoe o atraso de dois minutos. Eu morei nove anos em São Paulo e ainda me sinto culpado quando chego antes de alguém, porque lá isso era considerado quase agressivo.
-     켈러: 멘돈사 씨, 드디어 진짜 이름이군요. 지난번엔 허가 컨설턴트셨고 저는 믿는 척했는데, 오늘은 참관인이시니 솔직함에 감사합니다. 2분 늦은 걸 용서하세요. 상파울루에서 9년 살았는데 누군가보다 먼저 도착하면 아직도 죄책감이 들어요. 거기선 거의 공격적인 일로 여겨졌거든요.
+031. KELLER: Senhor Mendonça, enfim o nome verdadeiro. Da última vez o senhor era consultor de licenças e eu fingi acreditar; hoje é observador, e agradeço a honestidade. Aliás, lamento o jantar daquela noite: o convidado de fora de Genebra não apareceu, e eu só soube na manhã seguinte. Perdoe o atraso de dois minutos. Eu morei nove anos em São Paulo e ainda me sinto culpado quando chego antes de alguém, porque lá isso era considerado quase agressivo.
+     켈러: 멘돈사 씨, 드디어 진짜 이름이군요. 지난번엔 허가 컨설턴트셨고 저는 믿는 척했는데, 오늘은 참관인이시니 솔직함에 감사합니다. 그리고 그날 저녁 식사는 유감입니다. 제네바 밖에서 온 손님이 나타나지 않았고 저도 다음 날 아침에야 알았어요. 2분 늦은 걸 용서하세요. 상파울루에서 9년 살았는데 누군가보다 먼저 도착하면 아직도 죄책감이 들어요. 거기선 거의 공격적인 일로 여겨졌거든요.
 
-032. KAIO: Hahaha, então o senhor aprendeu o essencial do Brasil. O Lacerda se aposentou depois de um dia de fama. Eu sou carioca, e pra gente o horário é uma sugestão elegante. Obrigado por me receber, doutor, principalmente sem aviso prévio.
-     카이우: 하하하, 그럼 브라질의 핵심을 배우셨네요. 라세르다는 하루 유명세를 누리고 은퇴했어요. 저는 카리오카고, 우리에게 시간은 우아한 제안이에요. 사전 통보도 없이 받아 주셔서 감사합니다, 박사님.
+032. KAIO: Hahaha, então o senhor aprendeu o essencial do Brasil. O Lacerda foi ao jantar, esperou duas horas, comeu um rösti sozinho e se aposentou com um dia de fama. Eu sou carioca, e pra gente o horário é uma sugestão elegante. Obrigado por me receber, doutor, principalmente sem aviso prévio.
+     카이우: 하하하, 그럼 브라질의 핵심을 배우셨네요. 라세르다는 저녁 자리에 가서 두 시간을 기다리고 뢰스티를 혼자 먹은 뒤 하루 유명세로 은퇴했어요. 저는 카리오카고, 우리에게 시간은 우아한 제안이에요. 사전 통보도 없이 받아 주셔서 감사합니다, 박사님.
 
 033. KELLER: Foi o senhor quem aceitou o meu convite, o que eu valorizo muito. Vou pôr as cartas na mesa logo: o meu banco administrou, durante dois anos, contas de uma entidade chamada Fundação Rio Claro.
      켈러: 제 초대를 받아 주신 분은 당신이고, 저는 그걸 매우 높이 평가합니다. 바로 카드를 테이블에 올리겠습니다. 우리 은행은 2년간 히우 클라루 재단이라는 단체의 계좌를 관리했어요.
