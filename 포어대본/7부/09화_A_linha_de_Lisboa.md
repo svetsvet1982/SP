@@ -113,7 +113,7 @@
 028. HELENA: Então hoje, depois da reunião com a Teresa, você prepara as versões. Eu confio na sua cabeça pra elaborar três histórias diferentes. Quem não arrisca não petisca, mas também quem arrisca sem plano fica a ver navios.
      엘레나: 그럼 오늘 테레자와의 회의 후에 버전을 준비하세요. 세 가지 다른 이야기를 짜는 건 당신 머리를 믿어요. 모험하지 않으면 얻지 못하지만, 계획 없이 모험하면 헛물켜게 되죠.
 
-### 장면 3 — 사법경찰 근처의 카페 "A Bica Azul", 오후 1시 (테레자와의 첫 만남)
+### 장면 3 — 사법경찰 근처의 카페 "A Bica Azul", 오후 1시 (테레자와의 재회, 타데우와는 첫 대면)
 029. ARMANDO: Boa tarde, meus senhores. O que vão tomar? Já agora, se forem brasileiros, eu aviso que a bica aqui é pequenina e forte, não se assustem.
      아르망두: 안녕하세요, 손님들. 뭘 드릴까요? 참고로 브라질 분들이시면 알려 드리는데, 여기 '비카'는 작고 진하니 놀라지 마세요.
 
@@ -123,8 +123,8 @@
 031. ARMANDO: Boa memória, o senhor. Já vi muito brasileiro pedir "um cafezinho com leite" e ficar a olhar para a chávena sem perceber o que lhe chegou.
      아르망두: 기억력이 좋으시네요. '카페지뉴 콤 레이치'를 달라고 했다가 받은 잔을 보고도 뭔지 모르는 브라질 사람을 많이 봤어요.
 
-032. TERESA: Boa tarde. Vocês devem ser o Kaio e o Tadeu. Eu sou a Teresa Salgueiro, da Polícia Judiciária, e tenho esse sotaque que as pessoas dizem que engole as vogais, mas eu prometo falar devagar pra não vos perder no caminho.
-     테레자: 안녕하세요. 카이우 씨와 타데우 씨죠. 저는 사법경찰의 테레자 살게이루예요. 사람들이 모음을 삼킨다고 하는 억양이 있는데, 길을 잃지 않게 천천히 말할 것을 약속해요.
+032. TERESA: Boa tarde, Kaio, bom ver-te outra vez. E você deve ser o Tadeu, que eu só conhecia da voz e das mensagens. Eu sou a Teresa Salgueiro, da Polícia Judiciária, e tenho esse sotaque que as pessoas dizem que engole as vogais, mas eu prometo falar devagar pra não vos perder no caminho.
+     테레자: 안녕하세요, 카이우 씨, 다시 봐서 반가워요. 그리고 당신이 목소리와 메시지로만 알던 타데우 씨죠. 저는 사법경찰의 테레자 살게이루예요. 사람들이 모음을 삼킨다고 하는 억양이 있는데, 길을 잃지 않게 천천히 말할 것을 약속해요.
 
 033. TADEU: Prazer, inspetora. Eu tô acostumado com sotaque, não se preocupe. Lá em Pernambuco a gente também come as vogais, só que a gente come pra outro lado.
      타데우: 반갑습니다, 경감님. 억양엔 익숙하니 걱정 마세요. 페르남부쿠에서도 모음을 먹는데 우리는 다른 쪽으로 먹어요.

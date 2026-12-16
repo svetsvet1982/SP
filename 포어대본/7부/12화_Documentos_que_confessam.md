@@ -27,7 +27,7 @@
 
 ## 대본
 
-### 장면 1 — 리스본 그라사의 카페, 목요일 아침 (카이우가 도착해 테레자와 첫 대면)
+### 장면 1 — 리스본 그라사의 카페, 목요일 아침 (카이우가 도착해 테레자와 다시 마주함)
 001. ROSÁRIO: Bom dia, meu querido. Quer uma bica ou um galão? Olhe que o galão é café com leite num copo alto, que os brasileiros pedem sempre uma coisa e recebem outra, e depois ficam a olhar para mim como se eu fosse mágica.
      호자리우: 안녕하세요, 손님. 비카 드릴까요, 갈랑 드릴까요? 갈랑은 높은 컵에 담긴 카페라테인데 브라질 분들은 늘 하나를 시키고 다른 걸 받아서 제가 마법사인 줄 쳐다보세요.
 
@@ -43,11 +43,11 @@
 005. ROSÁRIO: É de casa e de rua, meu filho. Eu só digo "você" a quem não conheço, ou a quem me deve dinheiro. Vai lá, que a Teresa é boa rapariga mas não gosta de esperar, e eu levo o pastel quente num instante.
      호자리우: 집에서도 길에서도 쓰지, 얘야. 모르는 사람이나 내게 빚진 사람한테만 "você"라고 해. 가 봐, 테레자는 좋은 아가씨지만 기다리는 걸 싫어해, 파스텔은 금방 따뜻하게 가져갈게.
 
-006. TERESA: Senhor Mendonça, finalmente. A sua fotografia não lhe faz justiça, parece mais velho, e não o digo como ofensa, digo como colega que também dorme mal. Sente-se, e deixe-me pôr os pingos nos is logo de início.
-     테레자: 멘돈사 씨, 드디어 오셨네요. 사진은 실물만 못해요, 더 늙어 보이는데 모욕이 아니라 같이 잠을 설치는 동료로서 하는 말이에요. 앉으세요, 처음부터 분명히 해 두죠.
+006. TERESA: Senhor Mendonça, outra vez por cá. Desde Lisboa da última vez parece mais velho, e não o digo como ofensa, digo como colega que também dorme mal. Sente-se, e deixe-me pôr os pingos nos is logo de início.
+     테레자: 멘돈사 씨, 또 오셨네요. 지난번 리스본 이후로 더 늙어 보이는데 모욕이 아니라 같이 잠을 설치는 동료로서 하는 말이에요. 앉으세요, 처음부터 분명히 해 두죠.
 
-007. KAIO: Prazer, inspetora, e pode dizer que pareço velho, eu já me acostumei com os elogios da minha mãe. Antes de qualquer coisa, quero pedir que me trate por você, que eu me distraio se a senhora usar o tratamento de cerimônia comigo.
-     카이우: 반갑습니다, 경감님, 늙어 보인다고 하셔도 돼요, 어머니의 칭찬에 익숙해졌거든요. 먼저 부탁드릴 게, 저한테 편하게 해 주세요, 격식을 차리시면 제가 산만해져요.
+007. KAIO: Bom rever a senhora, inspetora, e pode dizer que pareço velho, eu já me acostumei com os elogios da minha mãe. Antes de qualquer coisa, peço que continue me tratando por você, que eu me distraio se a senhora usar o tratamento de cerimônia comigo.
+     카이우: 다시 뵈어 반갑습니다, 경감님, 늙어 보인다고 하셔도 돼요, 어머니의 칭찬에 익숙해졌거든요. 먼저 부탁드릴 게, 계속 저한테 편하게 해 주세요, 격식을 차리시면 제가 산만해져요.
 
 008. TERESA: Então tratamo-nos por tu, que é mais rápido, e poupa-nos meia hora de mesuras. Pois, e aqui vai o primeiro ponto. O que tu vais ver hoje não pode sair da sala, nem em fotografia no telemóvel, nem em apontamento no caderno.
      테레자: 그럼 "tu"로 하죠, 더 빨라서 격식 삼십 분이 절약돼요. 그리고 첫 번째 요점이에요. 오늘 보게 될 것은 방 밖으로 못 나가요, 휴대폰 사진도 공책 메모도 안 돼요.

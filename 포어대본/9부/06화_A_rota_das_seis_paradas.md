@@ -63,7 +63,7 @@
 012. KAIO: Obrigado por tudo, Luíza. Daqui a pouco o táxi chega, e eu prometo ligar do hotel pelo telefone fixo, dentro das regras.
      카이우: 다 고마워, 루이자. 곧 택시가 올 거고 호텔 일반 전화로 규칙 안에서 전화할게.
 
-### 장면 2 — 목요일 오전 9시 30분, 런던 블룸즈버리의 카페 (카이우와 매기가 처음 만나 규칙을 정한다)
+### 장면 2 — 목요일 오전 9시 30분, 런던 블룸즈버리의 카페 (카이우와 매기가 만나 규칙을 정한다)
 013. MAGGIE: [em inglês] Good morning, Kaio. You look like someone who crossed an ocean on a seat that doesn't recline. Sit down, and please don't take out your phone, because I made a point of leaving mine in a drawer.
      매기: (영어) 좋은 아침이에요, 카이우. 등받이 안 젖혀지는 좌석으로 대양을 건넌 사람 얼굴이네요. 앉아요, 그리고 휴대전화는 꺼내지 마요. 나는 일부러 서랍에 두고 왔으니까.
 

@@ -10,7 +10,7 @@
 - **ter sangue frio** — 침착함을 유지하다
 - **cair a ficha** — 갑자기 깨닫다
 - **sem pressa** — 서두르지 않고
-- **ficar na moita** — 숨죽이고 가만히 있다
+- **bicho de sete cabeças** — 무서워 보이지만 실은 별것 아닌 것(직역: 머리 일곱 달린 괴물)
 - **meter o bedelho** — 참견하다
 - **não custa nada** — 밑져야 본전이다, 해 봐도 손해 없다
 - **levar fé** — 믿고 기대하다
@@ -19,7 +19,7 @@
 - **dar no pé** — 도망치다, 줄행랑치다
 - **mandar lembranças** — 안부를 전하다
 - **palavra de perigo** — 위험을 알리는 암호
-- **ficar com a pulga atrás da orelha** — 의심이 생겨 찜찜하다
+- **meio caminho andado** — 이미 절반은 온 셈
 
 ## 대본
 
