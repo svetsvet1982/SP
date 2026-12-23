@@ -39,7 +39,7 @@
 003. NILSON: Égua, isso é normal aqui, mano. Quando a nuvem fecha, o piloto prefere esperar. Eu também sou piloto, então eu sei, e eu acho que ele fez certo.
      니우송: 에구아, 여기선 흔한 일이에요. 구름이 닫히면 조종사는 기다리는 걸 택하죠. 저도 조종사니까 알아요, 그분이 잘한 거예요.
 
-004. KAIO: Eu fico feliz que você pensa assim. Se o piloto tivesse arriscado, eu estaria agora conversando com algum jacaré. Como é o calor aqui hoje?
+004. KAIO: Eu fico feliz que você pense assim. Se o piloto tivesse arriscado, eu estaria agora conversando com algum jacaré. Como é o calor aqui hoje?
      카이우: 그렇게 생각해 주니 기쁘네요. 조종사가 모험했다면 지금쯤 악어랑 얘기하고 있었을 거예요. 오늘 더위는 어때요?
 
 005. NILSON: Trinta e quatro graus, com sensação de trinta e oito. Mas pra quem vem do Rio, isso é só uma tarde de verão, né? Pega a mala, vamos para o carro.
@@ -97,14 +97,14 @@
 021. KAIO: Tambaqui eu nunca comi. É parecido com o quê? Eu só conheço peixe de Niterói e da feira do bairro, tudo pequeno e frito.
      카이우: 탐바키는 먹어 본 적 없어요. 뭐랑 비슷해요? 저는 니테로이와 동네 시장 생선밖에 몰라요, 전부 작고 튀긴 거죠.
 
-022. NILSON: Não tem parecido, mano. A costela do tambaqui é uma coisa de outro mundo, assada na brasa com farinha e pimenta de cheiro. Você vai chorar de felicidade.
+022. NILSON: Não tem nada parecido, mano. A costela do tambaqui é uma coisa de outro mundo, assada na brasa com farinha e pimenta de cheiro. Você vai chorar de felicidade.
      니우송: 비슷한 게 없어요. 탐바키 갈비는 딴 세상 거예요, 숯불에 구워서 파리냐와 향신 고추를 곁들이죠. 행복해서 울게 될 거예요.
 
 023. KAIO: Se eu chorar, vou dizer que foi a pimenta. Mas diz uma coisa, aqui no Norte vocês torcem para quem? Eu sou do Tijuca Atlético, o Azulão, e tenho orgulho disso.
      카이우: 울면 고추 때문이라고 할게요. 그런데 말해 봐요, 여기 북쪽에선 어느 팀을 응원해요? 저는 치주카 아틀레치쿠, 아줄랑이고 그게 자랑스러워요.
 
 024. NILSON: Eu sou do Peixe-Boi, o time da cidade. A gente nunca ganhou título grande, mas a torcida canta mais alto do que qualquer outra, e isso conta.
-     니우송: 저는 페이시보이, 이 도시 팀이에요. 큰 우승은 한 번도 못 했지만 응원은 어느 팀보다 크게 불러요, 그것도 쳐줘야죠.
+     니우송: 저는 페이시보이, 이 도시 팀이에요. 큰 우승은 한 번도 못 했지만 응원은 어느 팀보다 크게 불러요, 그것도 쳐 줘야죠.
 
 025. KAIO: Cantar alto e perder, eu conheço bem. O Azulão ficou na zona de rebaixamento no ano passado, e a minha mãe fez novena para ele sair.
      카이우: 크게 부르고 지는 건 잘 알아요. 아줄랑은 작년에 강등권에 있었는데 우리 엄마가 탈출하라고 구일기도를 했어요.
@@ -113,7 +113,7 @@
      니우송: 하! 축구 구일기도라니! 여기 사람들은 성 안토니오에게 서원을 하는데, 팀이 지면 성인상이 옷장 안에서 거꾸로 서 있어요.
 
 027. KAIO: Calma, isso é desrespeito ou é tradição? Eu aprendi a ser cuidadoso com religião, porque a minha mãe tem uma amiga evangélica que não perdoa brincadeira.
-     카이우: 잠깐, 그건 무례예요 전통이에요? 저는 종교에 조심하라고 배웠어요, 우리 엄마의 개신교 친구가 농담은 용서 안 하거든요.
+     카이우: 잠깐, 그건 무례예요, 전통이에요? 저는 종교에 조심하라고 배웠어요, 우리 엄마의 개신교 친구가 농담은 용서 안 하거든요.
 
 028. NILSON: É brincadeira de carinho, mano, a minha avó fazia e rezava logo depois. Santo é amigo, não é inimigo, e amigo entende. A fé aqui é forte, mas o riso também.
      니우송: 애정 담은 장난이에요, 우리 할머니도 그러고 곧바로 기도하셨죠. 성인은 적이 아니라 친구고 친구는 이해해 줘요. 여기 신앙도 강하지만 웃음도 강해요.
@@ -125,7 +125,7 @@
      니우송: 칭찬해요, 주인은 요리를 알아주는 관광객을 좋아해요. 그리고 결국 좋은 탐바키의 유일한 증거는 비운 접시예요.
 
 031. KAIO: Então vou tirar a prova agora. Hummm, é a melhor costela que eu já comi, e olha que eu cresci perto da Tijuca, que não é fraca de comida.
-     카이우: 그럼 지금 확인해 볼게요. 음, 지금까지 먹은 갈비 중 최고예요, 투카 근처에서 자랐는데도요, 먹을 게 모자란 동네가 아닌데.
+     카이우: 그럼 지금 확인해 볼게요. 음, 지금까지 먹은 갈비 중 최고예요, 치주카 근처에서 자랐는데도요, 먹을 게 모자란 동네가 아닌데.
 
 032. NILSON: Eu disse! Agora a gente fala de trabalho. O Zé do Rio quer te ver hoje à tarde, no mercado perto do porto, às quatro, na banca de açaí.
      니우송: 말했죠! 이제 일 얘기를 해요. 제 두 히우가 오늘 오후 4시에 항구 근처 시장의 아사이 가판대에서 보고 싶대요.
@@ -133,13 +133,13 @@
 ### 장면 4 — 호텔 객실, 오후 1시 30분 (카이우가 신분을 정리하고 타데우의 전화를 받는다)
 
 033. KAIO: Alô, Tadeu? Cheguei bem, a feira está boa. Estou no hotel, quarto trezentos e doze, e já guardei o documento verdadeiro no cofre, dentro do envelope lacrado.
-     카이우: 여보세요, 타데우? 잘 도착했어, 장이 좋아. 호텔 312호이고 진짜 신분증은 봉인 봉투에 넣어 금고에 넣었어.
+     카이우: 여보세요, 타데우? 잘 도착했어, 장이 좋아. 호텔 312호이고 진짜 신분증은 봉인 봉투에 담아 금고에 넣었어.
 
 034. TADEU: Oxente, que bom ouvir sua voz. Fez o que eu pedi? Anotou o número da placa de quem te seguiu desde o aeroporto?
      타데우: 아이고, 목소리 들으니 좋네. 내가 부탁한 대로 했어? 공항에서부터 따라온 사람의 번호판은 적었어?
 
 035. KAIO: Ninguém me seguiu, até onde eu vi. Só o Nilson, e ele fala mais do que a rádio. Mas por via das dúvidas, eu fiz uma anotação mental do trânsito.
-     카이우: 내가 본 한 아무도 안 따라왔어. 니우송뿐이고 그 친구는 라디오보다 말이 많아. 그래도 혹시 모르니 교통 상황은 머릿속에 적어 놨어.
+     카이우: 내가 본 바로는 아무도 안 따라왔어. 니우송뿐이고 그 친구는 라디오보다 말이 많아. 그래도 혹시 모르니 교통 상황은 머릿속에 적어 놨어.
 
 036. TADEU: Ótimo. Agora presta atenção, que eu vou te explicar uma técnica que a Helena quer que você use hoje à tarde, antes de ver o Zé: a rota de detecção de vigilância.
      타데우: 좋아. 이제 잘 들어, 오늘 오후 제를 만나기 전에 엘레나가 쓰라고 한 기술을 설명할게, 감시 탐지 경로야.
@@ -153,7 +153,7 @@
 039. KAIO: Compro um chapéu, porque sol eu tenho de sobra. Segundo passo?
      카이우: 모자를 살게, 햇볕은 넘치니까. 두 번째 단계는?
 
-040. TADEU: Segundo, coloque pontos de parada naturais. Uma loja, um café, uma banca de jornal. Lá você para, olha o reflexo da vitrine e reparou quem parou atrás.
+040. TADEU: Segundo, coloque pontos de parada naturais. Uma loja, um café, uma banca de jornal. Lá você para, olha o reflexo da vitrine e repara em quem parou atrás.
      타데우: 둘째, 자연스러운 정류 지점을 넣어. 가게, 카페, 신문 가판대. 거기서 멈춰 진열창에 비친 모습으로 누가 뒤에서 멈췄는지 봐.
 
 041. KAIO: Entendi. E o terceiro passo? Eu sinto que é o mais difícil, porque exige memória.
@@ -210,7 +210,7 @@
      카이우: 매일이라면 저 때문이 아니군요. 고마워요, 모자 좋네요. 이제 빵집에 가요, 빵 없는 카리오카는 생각을 잘 못 하거든요.
 
 058. KAIO: Boa tarde, eu quero um pão com manteiga e um café com leite. E queria saber se a padaria tem uma porta para a rua de trás.
-     카이우: 안녕하세요, 버터빵과 카페 콩 레이치 주세요. 그리고 이 빵집에 뒷길로 나가는 문이 있는지 알고 싶어요.
+     카이우: 안녕하세요, 버터빵과 밀크커피 주세요. 그리고 이 빵집에 뒷길로 나가는 문이 있는지 알고 싶어요.
 
 059. ATENDENTE: Tem, sim, senhor, é a porta de entrega. Mas só funcionário usa. O senhor precisa de alguma coisa lá atrás?
      직원: 있어요, 손님, 납품 문이에요. 하지만 직원만 써요. 뒤쪽에서 필요한 게 있으세요?
@@ -237,7 +237,7 @@
      직원: 저 사람요? 처음 봐요. 어느 가게에도 안 들어가고 걷기만 하면서 바닥만 봐요. 이상하죠?
 
 067. KAIO: Seja como for, eu vou sair pela outra porta. Obrigado pela conversa, e se alguém perguntar por mim, diga que eu comprei um disco de carimbó.
-     카이우: 어쨌든 저는 다른 문으로 나갈게요. 얘기 고마워요, 누가 저를 물으면 카림보 음반을 샀다고 해 주세요.
+     카이우: 어쨌든 저는 다른 문으로 나갈게요. 얘기 고마워요, 누가 저를 찾으면 카림보 음반을 샀다고 해 주세요.
 
 068. KAIO: Estou na rua de trás, andei duas quadras, entrei numa lanchonete e pedi um suco. Pelo vidro, eu não vejo o boné cinza. Será que eu o perdi de vista, ou ele me perdeu?
      카이우: 뒷길에 있고 두 블록 걷다가 간이식당에 들어가 주스를 시켰어. 유리창으로 회색 모자는 안 보여. 내가 놓친 걸까, 걔가 나를 놓친 걸까?
@@ -272,7 +272,7 @@
      카이우: 어떻게 거기서 나오셨어요? 많은 사람이 남아서 영영 못 돌아오잖아요.
 
 078. ZÉ: Meu irmão ficou doente, e o dono do garimpo disse que ele devia trabalhar até pagar o remédio. Eu peguei meu irmão, uma canoa e fui embora de madrugada.
-     제: 형제가 병이 났는데 금광 주인이 약값을 갚을 때까지 일하라고 했어요. 저는 형을 데리고 카누를 타고 새벽에 떠났어요.
+     제: 형이 병이 났는데 금광 주인이 약값을 갚을 때까지 일하라고 했어요. 저는 형을 데리고 카누를 타고 새벽에 떠났어요.
 
 079. KAIO: Puxa vida, isso é muito sério. Eu sinto muito, e agradeço a confiança. Então o senhor conhece bem esse mundo de licenças e papéis falsos?
      카이우: 아이고, 그건 정말 심각하네요. 유감이고 믿어 줘서 고맙습니다. 그럼 허가서와 가짜 서류의 세계를 잘 아시나요?
@@ -287,7 +287,7 @@
      제: 둘 다예요. 아는 사람이 일자리를 구하러 갔다가 말없이 돌아왔어요. 안에 아무도 모르는 검은 셔츠 남자들이 있고 조용히 말한다고만 했어요.
 
 083. KAIO: Homens de camisa preta, que falam baixinho. Eu vou lembrar disso. E o servidor do instituto, o Tião Furtado? O senhor já ouviu esse nome?
-     카이우: 검은 셔츠에 조용히 말하는 남자들이라. 기억해 둘게요. 그리고 연구소 직원 티앙 푸르타두는요? 그 이름 들어 보셨어요?
+     카이우: 검은 셔츠에 조용히 말하는 남자들이라. 기억해 둘게요. 그리고 감독원 직원 티앙 푸르타두는요? 그 이름 들어 보셨어요?
 
 084. ZÉ: O seu Tião? Claro, quem não conhece. Um homem bom, católico de missa, que sempre ajudou o povo do rio a regularizar barco. Ele anda assustado faz umas semanas.
      제: 티앙 씨요? 물론이죠, 누가 모르겠어요. 미사에 다니는 좋은 분이고 강가 사람들의 배 등록을 늘 도와줬죠. 몇 주째 겁먹고 다녀요.
@@ -302,7 +302,7 @@
      카이우: 그럼 겁주지 않고 그분과 얘기해야 해요. 일 밖에서 어디 자주 가는지 아세요?
 
 088. ZÉ: Toda quinta-feira, às seis da tarde, ele vai à missa na igrejinha perto do instituto. Depois ele senta uns minutos sozinho no banco, e ninguém incomoda.
-     제: 매주 목요일 오후 6시에 연구소 근처 작은 성당 미사에 가요. 그러고 나서 몇 분간 혼자 의자에 앉아 있고 아무도 방해하지 않아요.
+     제: 매주 목요일 오후 6시에 감독원 근처 작은 성당 미사에 가요. 그러고 나서 몇 분간 혼자 의자에 앉아 있고 아무도 방해하지 않아요.
 
 089. KAIO: Quinta-feira, às seis, na igrejinha. Eu agradeço, Zé. Quanto o senhor quer pela ajuda? Eu pago o que for justo.
      카이우: 목요일 6시, 작은 성당이요. 고마워요, 제. 도움에 대한 값을 얼마 드릴까요? 정당한 만큼 내겠습니다.
@@ -313,7 +313,7 @@
 ### 장면 7 — 호텔 객실, 밤 9시 (루이자와 영상통화를 하며 일상 대화로 마음을 내려놓는다)
 
 091. LUÍZA: Oi, amor! Que cara é essa, vermelho como um camarão? Você está de chapéu na cabeça dentro do quarto, está tudo bem?
-     루이자: 안녕, 여보! 그 얼굴은 뭐야, 새우처럼 빨개? 방 안에서 모자를 쓰고 있는데 괜찮은 거야?
+     루이자: 안녕, 여보! 그 얼굴은 뭐야, 새우처럼 빨갛잖아? 방 안에서 모자를 쓰고 있는데 괜찮은 거야?
 
 092. KAIO: Estou ótimo, é só o sol de Manaus, que é um agressor profissional. E o chapéu é novo, comprei hoje, olha como combina comigo.
      카이우: 아주 좋아, 마나우스 해가 전문 가해자라서 그래. 모자는 오늘 산 새것이야, 나한테 얼마나 어울리는지 봐.
@@ -328,7 +328,7 @@
      루이자: 알아, 곧 네이지 여사님이 밥 먹었는지 전화하실 거야. 여사님 얘기가 나왔으니 말인데, 오늘 나한테 전화해서 어머님 동네 정치인을 믿을 만하냐고 물으셨어.
 
 096. KAIO: E o que você respondeu? Político confiável é espécie em extinção, igual a onça-pintada.
-     카이우: 그래서 뭐라고 했어? 믿을 만한 정치인은 멸종 위기종이야, 표범 같은 거지.
+     카이우: 그래서 뭐라고 했어? 믿을 만한 정치인은 멸종 위기종이야, 재규어 같은 거지.
 
 097. LUÍZA: Eu respondi que confiança é como ponte, o político sempre promete onde não tem rio. Ela riu e disse que vai usar a frase com a vizinha.
      루이자: 신뢰는 다리와 같아서 정치인은 늘 강이 없는 곳에 약속한다고 대답했어. 어머님이 웃으시며 이웃에게 그 말을 써먹겠다고 하셨어.
@@ -375,7 +375,7 @@
      엘레나: 우아, 잘됐네요. 겁먹은 사람은 성당에서 보호받는다고 느껴서 찾아가죠. 당신은 그분 옆 의자에 가되 관광객으로 가요, 요원으로는 절대 말고요.
 
 111. KAIO: Pode deixar. Mas eu preciso de uma coisa que me ajude a quebrar o gelo com ele. Um assunto que o faça relaxar, antes de eu falar de licença.
-     카이우: 맡겨 주세요. 하지만 그분과 어색함을 깨는 데 도움 될 걸 알아야 해요. 허가서 얘기 전에 긴장을 풀어 줄 화제요.
+     카이우: 맡겨 주세요. 하지만 그분과 어색함을 깨는 데 도움이 될 게 필요해요. 허가서 얘기 전에 긴장을 풀어 줄 화제요.
 
 112. HELENA: O Tadeu descobriu que o Tião coleciona selos antigos e conhece cada barco do rio Negro pelo nome. Fale de barco, e ele vai fazer o resto.
      엘레나: 타데우가 알아냈는데 티앙은 오래된 우표를 수집하고 네그루 강의 배를 이름으로 다 안대요. 배 얘기를 하면 그가 나머지를 할 거예요.
@@ -387,7 +387,7 @@
      엘레나: 잘 자요, 카이우. 눕기 전에 창밖을 봐요. 창밖을 안 보는 요원은 아직 배우는 중이에요.
 
 115. KAIO: Já estou olhando, chefe. Humm, tem um homem de boné cinza parado na esquina, embaixo do poste, olhando o meu andar. Ele não quer mais se esconder.
-     카이우: 보고 있어요, 상관님. 음, 회색 모자 남자가 모퉁이 가로등 아래에 서서 제 층을 보고 있어요. 이제 숨고 싶지도 않은가 봐요.
+     카이우: 보고 있어요, 팀장님. 음, 회색 모자 남자가 모퉁이 가로등 아래에 서서 제 층을 보고 있어요. 이제 숨고 싶지도 않은가 봐요.
 
 116. HELENA: Então o recado é para você ver. Não saia, não ligue as luzes de forma estranha, e fale com o Nilson cedo. Amanhã a gente muda a rotina.
      엘레나: 그렇다면 당신이 보라고 보낸 메시지예요. 나가지 말고 이상하게 불을 켜지도 말고 아침 일찍 니우송과 얘기해요. 내일 일과를 바꿉시다.
@@ -395,10 +395,10 @@
 ### 장면 9 — 호텔 뒷문과 시내 도로, 수요일 새벽 5시 30분 (니우송이 카이우를 빼내 일과를 바꾼다)
 
 117. NILSON: Bom dia, mano. Eu cheguei pela porta dos fundos, como a chefe mandou. Tem um garoto de moto na frente do hotel desde as quatro, e ele não parece querer passageiro.
-     니우송: 좋은 아침이에요. 상관이 시킨 대로 뒷문으로 왔어요. 새벽 4시부터 호텔 앞에 오토바이 소년이 있는데 손님을 원하는 것 같지 않아요.
+     니우송: 좋은 아침이에요. 팀장님이 시킨 대로 뒷문으로 왔어요. 새벽 4시부터 호텔 앞에 오토바이 소년이 있는데 손님을 원하는 것 같지 않아요.
 
 118. KAIO: Era o garoto, então, e não o homem de boné cinza. Eles se revezam, o que quer dizer que tem alguém organizando isso. Não é um capanga solitário.
-     카이우: 그럼 그 소년이었군요, 회색 모자 남자가 아니라. 교대한다는 건 누군가 조직한다는 뜻이에요. 외로운 건달이 아니에요.
+     카이우: 그럼 그 소년이었군요, 회색 모자 남자가 아니라. 교대한다는 건 누군가 조직한다는 뜻이에요. 혼자 움직이는 졸개가 아니에요.
 
 119. NILSON: Égua, é isso mesmo. Eu perguntei para um amigo meu do bairro, e ele disse que a turma que vigia hotel é paga por semana, em dinheiro vivo.
      니우송: 에구아, 맞아요. 동네 친구에게 물었는데 호텔 감시하는 애들은 주급을 현금으로 받는대요.
@@ -410,7 +410,7 @@
      니우송: 중개인을 시켜 매주 금요일 모퉁이 술집에서 봉투를 건네요. 제가 거기서 과라나를 마시며 지켜볼 수 있어요, 조종사를 의심할 사람은 없으니까요.
 
 122. KAIO: Nem pensar, Nilson, é arriscado, e a missão não é essa. Você me ajuda a chegar ao Tião, e o resto deixa que a Helena decide.
-     카이우: 말도 안 돼요, 니우송, 위험하고 이번 임무가 아니에요. 티앙에게 가는 걸 도와줘요, 나머지는 엘레나가 결정하게 둬요.
+     카이우: 말도 안 돼요, 니우송, 위험하고, 그건 이번 임무가 아니에요. 티앙에게 가는 걸 도와줘요, 나머지는 엘레나가 결정하게 둬요.
 
 123. NILSON: Tudo bem, eu respeito. Mas fica o aviso, mano, em Manaus tudo se sabe, e quem pergunta demais vira assunto. Então como é que a gente muda a rotina hoje?
      니우송: 알겠어요, 존중해요. 하지만 경고는 해요, 마나우스에선 다 알려지고 너무 많이 묻는 사람이 화제가 돼요. 그래서 오늘 일과는 어떻게 바꿔요?
@@ -425,7 +425,7 @@
      카이우: 맞아요. 그리고 목요일 6시에 호텔 주방으로 나가 당신이 알려 주는 기사의 택시를 타고 미사 전에 작은 성당에 도착할 거예요.
 
 127. NILSON: Eu conheço um motorista de confiança, o seu Armando, tem sessenta anos e nunca perdeu um passageiro. Mas ele fala de política o caminho inteiro, só aviso.
-     니우송: 믿을 만한 기사를 알아요, 아르만두 씨, 60세이고 승객을 놓친 적이 없어요. 대신 가는 내내 정치 얘기를 해요, 미리 말해 둬요.
+     니우송: 믿을 만한 기사를 알아요, 아르만두 씨, 60세이고 승객을 놓친 적이 없어요. 대신 가는 내내 정치 얘기를 해요, 미리 말해 둘게요.
 
 128. KAIO: Política não me assusta. Eu cresci ouvindo a minha mãe falar do buraco da rua dela durante o jantar inteiro. Já estou treinado.
      카이우: 정치는 안 무서워요. 엄마가 저녁 내내 동네 구덩이 얘기를 하는 걸 들으며 자랐거든요. 이미 훈련됐어요.
@@ -434,11 +434,11 @@
      니우송: 하, 그럼 둘이 잘 맞겠네요. 가요, 해가 벌써 깼고 버스터미널 커피가 도시 최고예요, 믿어도 돼요.
 
 130. KAIO: Uma última coisa antes do café, Nilson. Se alguma coisa der errado, você sabe quanto tempo leva para decolar daqui até o rio Negro, perto do instituto?
-     카이우: 커피 전에 마지막으로, 니우송. 뭔가 잘못되면 여기서 연구소 근처 네그루 강까지 이륙해서 얼마나 걸리는지 알아요?
+     카이우: 커피 전에 마지막으로, 니우송. 뭔가 잘못되면 여기서 감독원 근처 네그루 강까지 이륙해서 얼마나 걸리는지 알아요?
 
 131. NILSON: Quarenta minutos, com o avião abastecido, e ele fica abastecido todos os dias, porque eu sou supersticioso. Pode dormir tranquilo, carioca.
      니우송: 연료를 채운 상태로 40분이에요, 매일 채워 놓아요, 제가 미신을 믿어서요. 안심하고 자요, 카리오카.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 회색 모자(하늘색 티셔츠, 흰 운동화) 남자가 카이우를 두 차례 따라붙고 호텔 앞에서 일부러 노출 — 누가 보냈는지 미확인. 제 두 히우는 세하 도우라다 안에 "조용히 말하는 검은 셔츠 남자들"이 있다고 증언. 티앙은 매주 목요일 오후 6시 연구소 근처 작은 성당 미사에 참석하고 우표 수집가이며 배 이름을 다 안다. 니우송의 아버지는 어부였고 광산 오염으로 생계를 잃었다.
+- 복선: 회색 모자(하늘색 티셔츠, 흰 운동화) 남자가 카이우를 두 차례 따라붙고 호텔 앞에서 일부러 노출 — 누가 보냈는지 미확인. 제 두 히우는 세하 도우라다 안에 "조용히 말하는 검은 셔츠 남자들"이 있다고 증언. 티앙은 매주 목요일 오후 6시 감독원 근처 작은 성당 미사에 참석하고 우표 수집가이며 배 이름을 다 안다. 니우송의 아버지는 어부였고 광산 오염으로 생계를 잃었다.
 - 다음 화로 이어지는 끈: 목요일 6시 성당에서 관광객으로 위장해 티앙에게 접근한다(배 이야기로 접촉). 수요일 아침 니우송과 일과를 바꾼다. 감시자가 노출한 것은 위협인지 경고인지 불분명.

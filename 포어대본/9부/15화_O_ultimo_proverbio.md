@@ -1,7 +1,7 @@
 # 9부 15화 — O último provérbio (마지막 격언)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 리우 산투 크리스투의 감시 지점(차 안)·ABIN 리우 임시 사무실·투카의 칸티나·거리·카이우의 숙소 · 시점/날짜: 14화에서 이어지는 금요일 밤~토요일 밤, 9부 시즌 최종화
+> - 무대: 리우 산투 크리스투의 감시 지점(차 안)·ABIN 리우 임시 사무실·치주카의 칸티나·거리·카이우의 숙소 · 시점/날짜: 14화에서 이어지는 금요일 밤~토요일 밤, 9부 시즌 최종화
 > - 등장인물: KAIO, HELENA, TADEU, JÚLIA, DR. FAUSTO BRANDÃO, ORESTES, DONA NEIDE(전화), 단역 SEU VALDIR(칸티나 웨이터, 63세)
 > - 난이도: B1~B2 · 첩보 기술: 유도 대화(elicitation) — 일부러 틀린 사실을 슬쩍 흘려 상대가 스스로 바로잡게 만들고, 아는 사람만 아는 정보를 끌어낸다 · 일상 대화 장면: 장면 3(칸티나 웨이터와 축구·정치 농담·종교 일화), 장면 9(어머니와 전화)
 > - 말투·방언 포인트: 카이우와 발디르는 카리오카(caraca, pô, tá ligado, mermão, bora), 엘레나는 미나스(uai, trem, nó), 타데우는 페르남부쿠(oxente, visse?), 오레스치스는 온화한 격언조("meu filho"), 파우스투는 격식체.
@@ -55,9 +55,9 @@
      줄리아: 얼굴 땄어요, 스물다섯쯤 되는 청년이고 턱에 흉터가 있어요, 손바닥에 뭔가 적었어요. 전화번호나 시간 같아요. 나중에 확대해서 읽을 수 있어요.
 
 009. KAIO: Boa, Júlia. Isso é trabalho de gente grande, e me desculpa se eu te tratei como estagiária na semana passada. Pega o rosto, e depois a gente identifica pelo cadastro da PF, que a Simone da polícia federal ajuda.
-     카이우: 좋아, 줄리아. 어른 일이야, 지난주에 인턴 취급해서 미안해. 얼굴을 따 두면 나중에 PF 명부로 확인할 수 있어, PF의 시몬이 도와줄 거야.
+     카이우: 좋아, 줄리아. 어른 일이야, 지난주에 인턴 취급해서 미안해. 얼굴을 따 두면 나중에 PF 명부로 확인할 수 있어, PF의 시모니가 도와줄 거야.
 
-010. TADEU: Atenção, ele pegou o celular e está falando baixo, e agora virou de costas. Eu estou lendo o lábio pela câmera, e ele disse "tá vazio, não tem ninguém, pode confirmar que é o lugar certo". Isso quer dizer que alguém do outro lado está ouvindo.
+010. TADEU: Atenção, ele pegou o celular e está falando baixo, e agora virou de costas. Eu estou lendo os lábios dele pela câmera, e ele disse "tá vazio, não tem ninguém, pode confirmar que é o lugar certo". Isso quer dizer que alguém do outro lado está ouvindo.
      타데우: 주의, 휴대폰을 꺼내 작게 말하고 이제 등을 돌렸어. 카메라로 입술을 읽는데 "비었어요, 아무도 없어요, 맞는 곳이라고 확인해도 돼요"라고 했어. 반대편에서 누가 듣고 있다는 뜻이야.
 
 011. KAIO: Então a Terra Nova mordeu a isca, e agora a gente tem o rosto de um dos olheiros dela, no lugar e na hora que a gente escolheu. O pano de fundo desta noite é o seguinte: a mensagem vazou de dentro da nossa casa, e eu acabei de provar isso.
@@ -112,7 +112,7 @@
 027. HELENA: Ninguém está preparado pra isso, Júlia, e se alguém disser que está, está mentindo ou nunca teve um mentor. Agora vão, que o horário é meio-dia e o trânsito de sábado na Grande Tijuca é pior do que qualquer interrogatório.
      엘레나: 아무도 준비돼 있지 않아요, 줄리아, 그렇다고 말하는 사람은 거짓말쟁이거나 멘토가 없던 사람이에요. 이제 가요, 정오고 토요일 그란지 치주카 교통은 어떤 심문보다 나빠요.
 
-### 장면 3 — 투카의 칸티나 "Zé do Sino", 토요일 오전 열한 시 (카이우가 먼저 도착해 웨이터 발디르와 수다를 떤다)
+### 장면 3 — 치주카의 칸티나 "Zé do Sino", 토요일 오전 열한 시 (카이우가 먼저 도착해 웨이터 발디르와 수다를 떤다)
 028. VALDIR: Olha quem apareceu, o Kaiozinho! Eu não te vejo faz mais de um ano, mermão. Sentou na mesa do canto, a da toalha xadrez, a que o seu Orestes gosta. Vai querer o de sempre, o bolinho de bacalhau?
      발디르: 이게 누구야, 카이우지뉴잖아! 일 년도 넘게 못 봤네, 친구. 구석 자리, 체크무늬 식탁보 있는 오레스치스 선생님이 좋아하는 자리에 앉았구나. 늘 먹던 대구 튀김 줄까?
 
@@ -123,10 +123,10 @@
      발디르: 응원하지, 그것도 더 나쁘게 이제 라이벌 팀 유니폼을 입어, 엄마가 선물로 사 줬거든. 우리 딸한테 말했지, 애는 파란색으로 세례받았는데 다른 색 옷을 입히냐고? 이건 배신이고 반역죄야.
 
 031. KAIO: Hahaha, caraca, o senhor ainda é o melhor humorista da Tijuca. E o Azulão, tá feio, né? O técnico manda o time jogar com medo, e a torcida vira o campeonato inteiro numa novela mexicana.
-     카이우: 하하하, 캬, 아저씨는 여전히 투카 최고의 코미디언이에요. 그리고 아주랑은 형편없죠? 감독이 겁먹고 뛰라고 시켜서 응원단이 시즌 전체를 멕시코 드라마로 만들어요.
+     카이우: 하하하, 캬, 아저씨는 여전히 치주카 최고의 코미디언이에요. 그리고 아줄랑은 형편없죠? 감독이 겁먹고 뛰라고 시켜서 응원단이 시즌 전체를 멕시코 드라마로 만들어요.
 
 032. VALDIR: Pois é, e olha o que o prefeito falou na televisão: que a cidade ia ficar pronta pra Copa em dois anos. Eu falei pro meu compadre que a obra só vai ficar pronta no dia do Juízo Final, e que mesmo assim vai faltar o corrimão.
-     발디르: 그러게, 그리고 시장이 TV에서 한 말 좀 봐, 도시가 이 년 안에 월드컵 준비를 끝낸다고. 내 대부한테 공사는 최후의 심판 날에나 끝나는데 그래도 난간은 빠질 거라고 말했어.
+     발디르: 그러게, 그리고 시장이 TV에서 한 말 좀 봐, 도시가 이 년 안에 월드컵 준비를 끝낸다고. 내 친구한테 공사는 최후의 심판 날에나 끝나는데 그래도 난간은 빠질 거라고 말했어.
 
 033. KAIO: Isso é o Brasil, seu Valdir, a gente promete o estádio e entrega o corrimão. Mas me diz uma coisa, o senhor vai à missa de domingo? Eu vi que o padre Aloísio voltou da licença.
      카이우: 그게 브라질이죠, 아저씨, 경기장을 약속하고 난간을 줘요. 그런데 말씀해 보세요, 일요일 미사에 가세요? 알로이지우 신부님이 휴직에서 돌아왔다고 들었어요.
@@ -150,7 +150,7 @@
 039. KAIO: Eu que agradeço, seu Orestes, de verdade. Faz tempo que a gente não almoça sem olhar o relógio, e eu achei que era o momento. Senta aí, que o seu Valdir já está trazendo a sua sopa de legumes.
      카이우: 제가 감사하죠, 오레스치스 선배님, 진심으로요. 시계 안 보고 점심 먹은 지 오래라 지금이 그때라고 생각했어요. 앉으세요, 발디르 아저씨가 야채 수프를 가져오고 있어요.
 
-040. ORESTES: Você lembrou da minha sopa, olha só. Isso é uma das coisas que mais me orgulham em ter te ensinado: um bom agente lembra do que o outro come. Quem esquece o prato esquece o homem.
+040. ORESTES: Você lembrou da minha sopa, olha só. Essa é uma das coisas que mais me orgulham em ter te ensinado: um bom agente lembra do que o outro come. Quem esquece o prato esquece o homem.
      오레스치스: 내 수프를 기억했구나, 이것 봐라. 널 가르치며 가장 자랑스러운 것 중 하나다. 좋은 요원은 상대가 뭘 먹는지 기억하지. 접시를 잊는 사람은 사람을 잊는다.
 
 041. KAIO: O senhor tem um ditado pra tudo, né? Eu estava lembrando ontem, num hotel em Londres, de todas as vezes que o senhor me deu um provérbio no momento exato em que eu precisava, mesmo quando eu não sabia que precisava.
@@ -230,7 +230,7 @@
 065. KAIO: E com o tempo, os calendários viraram endereços, e os endereços viraram pessoas. É assim que isso funciona, e eu aprendi isso com o próprio senhor, numa aula de segurança em Niterói. Foi o senhor que disse que ninguém trai de uma vez, só de pouquinho em pouquinho.
      카이우: 그리고 시간이 지나 일정이 주소가 되고 주소가 사람이 됐겠죠. 그렇게 돌아가고, 저는 그걸 선배님 본인에게서 니테로이 보안 수업 때 배웠어요. 아무도 한꺼번에 배신하지 않고 조금씩 한다고 하신 분이 선배님이에요.
 
-066. ORESTES: Eu falei, e disse porque conhecia o caminho por dentro. A minha esposa morreu em dois mil e onze, e eu tentei sair, mas a esta altura eles tinham tudo, cada papel, cada foto, e eu não tinha coragem de pagar com a minha reputação.
+066. ORESTES: Eu falei, e disse porque conhecia o caminho por dentro. A minha esposa morreu em dois mil e onze, e eu tentei sair, mas a essa altura eles tinham tudo, cada papel, cada foto, e eu não tinha coragem de pagar com a minha reputação.
      오레스치스: 그렇게 말했고, 길을 안쪽에서 알았기 때문에 말한 거다. 아내는 2011년에 세상을 떠났고 나는 빠져나오려 했지만 그때쯤 그들은 모든 서류와 사진을 쥐고 있었고, 내 명예를 걸 용기가 없었다.
 
 067. KAIO: E quando o senhor me recrutou, em Niterói, o senhor já trabalhava pra eles? Eu preciso saber se o primeiro dia da minha carreira, o dia em que o senhor me apertou a mão e disse "bem-vindo", já era parte do esquema.
@@ -242,20 +242,20 @@
 069. KAIO: Mas a Casa de Vidro caiu, seu Orestes, e eu estava lá. Seis pessoas poderiam ter se machucado, a Júlia entre elas, e a gente teve sorte, só isso. O senhor passou o endereço sabendo que eu estaria no prédio?
      카이우: 하지만 유리 집은 무너졌고 저는 거기 있었어요, 선배님. 줄리아를 포함해 여섯 명이 다칠 수도 있었는데 운이 좋았을 뿐이에요. 제가 건물에 있을 걸 알면서 주소를 넘기셨나요?
 
-070. ORESTES: Eu pedi, Kaio, eu implorei ao homem que não houvesse ninguém lá dentro quando eles chegassem. Ele garantiu que seria só uma busca, nada além disso. Eu acreditei porque precisava acreditar, e foi o pior dos passos em falso: dar um passo em falso daquele tamanho custou a minha paz para sempre.
+070. ORESTES: Eu pedi, Kaio, eu implorei ao homem que não houvesse ninguém lá dentro quando eles chegassem. Ele garantiu que seria só uma busca, nada além disso. Eu acreditei porque precisava acreditar, e foi o pior dos passos em falso: ele custou a minha paz para sempre.
      오레스치스: 카이우, 나는 그들이 도착할 때 안에 아무도 없게 해 달라고 그 남자에게 애원했다. 수색일 뿐 그 이상은 없다고 보장했고, 믿어야 했기에 믿었고, 그건 내 인생 최악의 헛디딤이었다.
 
 071. KAIO: O senhor acreditou porque precisava, e é assim que a gente cai. Eu não sei se isso explica ou se piora, mas eu entendo a lógica, e o que eu sinto agora é uma tristeza que eu não sabia que existia.
      카이우: 믿어야 했기에 믿으셨고, 그렇게 사람은 무너져요. 그게 설명이 되는지 더 나쁘게 만드는지 모르겠지만 논리는 이해하고, 지금 느끼는 건 그런 게 있는지도 몰랐던 슬픔이에요.
 
 072. KAIO: Tem uma coisa que eu preciso fechar, seu Orestes: a versão B do nosso teste, a que saiu de Petrópolis na sexta às vinte horas. O doutor Fausto afastou a dona Helena por causa dela. O senhor estava com a versão A. Como a B chegou às mãos de quem vazou?
-     카이우: 마무리해야 할 게 하나 있어요, 선배님. 우리 시험의 B 버전, 금요일 20시 페트로폴리스로 나간 그거요. 파우스투 박사가 그것 때문에 엘레나 상관님을 정지시켰어요. 선배님은 A 버전을 갖고 계셨고요. B가 어떻게 유출한 사람 손에 들어갔어요?
+     카이우: 마무리해야 할 게 하나 있어요, 선배님. 우리 시험의 B 버전, 금요일 20시 페트로폴리스로 나간 그거요. 파우스투 박사가 그것 때문에 엘레나 팀장님을 정지시켰어요. 선배님은 A 버전을 갖고 계셨고요. B가 어떻게 유출한 사람 손에 들어갔어요?
 
 073. ORESTES: A minha versão A eu nunca toquei, meu filho, porque sabia que ela apontaria para mim. Naquela manhã eu fui deixar um bilhete de bom-dia na sala da Helena, e o envelope B estava fechado sobre a mesa, com a letra no canto. Eu abri, li em dois minutos e fechei de novo.
      오레스치스: 내 A 버전은 한 번도 손대지 않았다, 얘야, 나를 가리킬 걸 알았으니까. 그날 아침 엘레나 방에 인사 쪽지를 남기러 갔는데 B 봉투가 책상 위에 닫힌 채 있었고 모서리에 글자가 있었다. 열어서 2분 만에 읽고 다시 닫았지.
 
 074. KAIO: E o senhor usou a B para a suspeita cair sobre a Helena, uma mulher que sempre defendeu o senhor. O senhor viu o afastamento dela e continuou calado, sabendo exatamente de onde o texto tinha saído.
-     카이우: 그리고 선배님은 의심이 엘레나 상관님에게 떨어지게 B를 쓰셨어요, 늘 선배님을 변호한 분인데요. 정지당하는 걸 보면서도 문장이 어디서 나갔는지 정확히 알면서 입을 다무셨어요.
+     카이우: 그리고 선배님은 의심이 엘레나 팀장님에게 떨어지게 B를 쓰셨어요, 늘 선배님을 변호한 분인데요. 정지당하는 걸 보면서도 문장이 어디서 나갔는지 정확히 알면서 입을 다무셨어요.
 
 075. ORESTES: Calei, e é a parte de que eu mais me envergonho. Quando soube do afastamento, eu quase confessei na mesma noite, mas o medo falou mais alto do que a vergonha. Eu escolhi a mesa dela porque a Helena aguenta, e escolhi errado: ninguém deveria aguentar o que a gente não fez.
      오레스치스: 입을 다물었다, 가장 부끄러운 부분이야. 정지 소식을 듣고 그날 밤 거의 자백할 뻔했지만 두려움이 부끄러움보다 컸지. 엘레나라면 견딜 거라 그 책상을 골랐는데 잘못 골랐어, 하지 않은 일을 견뎌야 할 사람은 아무도 없다.
@@ -268,7 +268,7 @@
      오레스치스: 엘레나, 사과할 것 없어요, 집이 무너졌고 당신은 일을 하는 것뿐이에요. 사실 당신의 규율을 늘 존경했어요. 거절하는 당신의 방식에서 더 배웠어야 했는데.
 
 078. FAUSTO: Senhor Orestes Villela, em nome da corregedoria da ABIN, informo que o senhor está afastado de todas as funções e que será entregue à Polícia Federal ainda hoje, com a assessoria de um advogado. O senhor tem direito de permanecer em silêncio.
-     파우스투: 오레스치스 비레라 씨, ABIN 감찰관실 이름으로 알립니다. 귀하는 모든 직무에서 배제되었고 오늘 중으로 변호인의 조력 아래 연방경찰에 인계됩니다. 침묵할 권리가 있습니다.
+     파우스투: 오레스치스 비레라 씨, ABIN 감찰실 이름으로 알립니다. 귀하는 모든 직무에서 배제되었고 오늘 중으로 변호인의 조력 아래 연방경찰에 인계됩니다. 침묵할 권리가 있습니다.
 
 079. ORESTES: Eu sei dos meus direitos, doutor Fausto, e vou usar o de falar, que é o único que me interessa. Eu reconheço tudo o que disse nesta mesa, e vou repetir diante de qualquer juiz, sem advogado nenhum.
      오레스치스: 내 권리는 알고 있소, 파우스투 박사, 그리고 유일하게 관심 있는 말할 권리를 쓰겠소. 이 식탁에서 말한 모든 걸 인정하고 어느 판사 앞에서도 변호사 없이 되풀이하겠소.
@@ -290,13 +290,13 @@
 
 ### 장면 8 — 칸티나 앞 인도, 토요일 오후 한 시 오십 분 (엘레나, 타데우, 줄리아와 카이우가 숨을 고른다)
 085. HELENA: Respira, Kaio. Você está com a mão tremendo desde que o doutor Fausto pediu desculpa. Senta nesse degrau, que a calçada da Tijuca aguenta mais peso do que a gente pensa. E eu estou aqui, uai, não vou sair do seu lado.
-     엘레나: 숨 쉬어요, 카이우. 파우스투 박사가 사과한 뒤로 손이 떨리고 있어요. 이 계단에 앉아요, 투카 인도는 생각보다 더 많은 무게를 견뎌요. 그리고 나 여기 있어요, 우아이, 옆을 안 떠날 거예요.
+     엘레나: 숨 쉬어요, 카이우. 파우스투 박사가 사과한 뒤로 손이 떨리고 있어요. 이 계단에 앉아요, 치주카 인도는 생각보다 더 많은 무게를 견뎌요. 그리고 나 여기 있어요, 옆을 안 떠날 거라고요.
 
 086. KAIO: Obrigado, dona Helena. Eu tive que fazer das tripas coração pra manter a voz firme lá dentro, mas agora que acabou, as pernas viraram gelatina. Eu nunca achei que ia ter tanto medo de acertar.
      카이우: 고맙습니다, 팀장님. 안에서 목소리를 지키려고 있는 힘을 다 짜냈는데 끝나니까 다리가 젤리가 됐어요. 맞히는 게 이렇게 무서울 줄은 몰랐어요.
 
 087. TADEU: Eu desci da van com o fone ainda no ouvido, e ouvi tudo, e confesso que chorei um pouquinho no volante. Não conta pra ninguém, que eu tenho fama de durão, visse? Mas aquele homem falou com tanto carinho que doeu.
-     타데우: 이어폰을 낀 채 밴에서 내렸고 다 들었는데, 운전대에서 조금 울었다고 고백해. 아무한테도 말하지 마, 나 강한 척하는 걸로 유명하니까, 알겠지? 그분이 너무 다정하게 말해서 아팠어.
+     타데우: 이어폰을 낀 채 밴에서 내렸고 다 들었는데, 운전대에서 조금 울었다고 고백할게. 아무한테도 말하지 마, 나 강한 척하는 걸로 유명하니까, 알겠지? 그분이 너무 다정하게 말해서 아팠어.
 
 088. JÚLIA: Eu fico pensando que, se eu estivesse no lugar dele, e minha mãe estivesse doente, talvez eu também caísse. Isso é horrível de admitir, mas é verdade. Eu não perdoo o que ele fez, mas entendo como as coisas escorregam.
      줄리아: 제가 그분 입장이고 엄마가 아프다면 저도 넘어졌을 수 있다고 생각해요. 인정하기 끔찍하지만 사실이에요. 그분이 한 일을 용서하진 않지만 일이 어떻게 미끄러지는지는 이해해요.
@@ -341,11 +341,11 @@
 101. KAIO: Por que o senhor sempre me chamou de "meu filho"? Eu nunca perguntei, porque eu gostava de ouvir. Mas agora, olhando pra trás, eu me pergunto se era carinho verdadeiro ou só técnica, um jeito de baixar a minha guarda.
      카이우: 선배님은 왜 늘 저를 "얘야"라고 부르셨어요? 듣기 좋아서 한 번도 안 물었어요. 하지만 이제 돌아보니 진짜 애정이었는지 아니면 경계를 풀게 하는 기법이었는지 궁금해요.
 
-102. ORESTES: Era os dois, meu filho, e esta é a verdade mais incômoda da minha vida. Eu perdi um filho em dois mil e quatro, de nascença, e quando você entrou na sala de entrevista, com o terno emprestado e as mãos suando, eu vi um rapaz que eu gostaria de ter ajudado a crescer.
+102. ORESTES: Eram os dois, meu filho, e esta é a verdade mais incômoda da minha vida. Eu perdi um filho em dois mil e quatro, de nascença, e quando você entrou na sala de entrevista, com o terno emprestado e as mãos suando, eu vi um rapaz que eu gostaria de ter ajudado a crescer.
      오레스치스: 둘 다였다, 얘야, 내 인생에서 가장 불편한 진실이지. 2004년에 선천성으로 아들을 잃었는데, 네가 빌린 정장에 땀 찬 손으로 면접실에 들어왔을 때 내가 키우는 걸 도왔으면 싶던 청년을 봤다.
 
 103. KAIO: Eu não sabia disso, o senhor nunca me contou. E é uma coisa horrível, porque agora eu vou ter que carregar o seu carinho e a sua traição juntos, sem poder separar um do outro, como a Maggie me avisou ontem à noite.
-     카이우: 몰랐어요, 선배님은 한 번도 말씀 안 하셨어요. 끔찍한 일이에요, 이제 선배님의 애정과 배신을 따로 떼어 낼 수 없이 함께 짊어져야 하니까요, 어제 밤 매기가 경고한 대로요.
+     카이우: 몰랐어요, 선배님은 한 번도 말씀 안 하셨어요. 끔찍한 일이에요, 이제 선배님의 애정과 배신을 따로 떼어 낼 수 없이 함께 짊어져야 하니까요, 어젯밤 매기가 경고한 대로요.
 
 104. ORESTES: Ela é sábia, a Maggie. Aliás, preciso lhe dizer uma coisa, e esta eu digo sem papas na língua, porque pode ser a última vez que falo com você a sós. Isso não acabou. Eu fui uma peça, e as peças maiores ainda estão no tabuleiro.
      오레스치스: 매기는 현명하구나. 그런데 하나 말해 둬야겠다, 거침없이 말하마, 단둘이 얘기하는 마지막일 수 있으니까. 끝난 게 아니다. 나는 말 하나였고 더 큰 말들이 아직 판 위에 있다.
@@ -363,14 +363,14 @@
      오레스치스: 그 말은 "강이 붉어지면 아무도 누가 성냥을 켰는지 묻지 않을 것"이었다. 무슨 뜻인지 몰랐지만 정장 남자가 웃으며 말했고, 아내가 죽은 뒤 처음 느끼는 한기를 느꼈어.
 
 ### 장면 10 — 카이우의 숙소와 거리, 토요일 저녁 (어머니와의 전화, 그리고 루이자)
-109. NEIDE: Meu filho, você comeu? Eu estava preocupada, porque você não me ligou ontem, e eu rezei três ave-marias pro santo antônio, que cuida de gente perdida. Aconteceu alguma coisa? Sua voz está estranha, parece que você chorou.
-     네이지: 아들아, 밥은 먹었니? 어제 전화가 없어서 걱정돼 성 안토니오께 성모송을 세 번 했다, 길 잃은 이들을 돌보시는 분이니까. 무슨 일 있었니? 목소리가 이상하다, 운 것 같아.
+109. NEIDE: Meu filho, você comeu? Eu estava preocupada, porque você não me ligou ontem, e eu rezei três ave-marias pro Santo Antônio, que cuida de gente perdida. Aconteceu alguma coisa? Sua voz está estranha, parece que você chorou.
+     네이지: 아들아, 밥은 먹었니? 어제 전화가 없어서 걱정돼서 성 안토니오께 성모송을 세 번 했다, 길 잃은 이들을 돌보시는 분이니까. 무슨 일 있었니? 목소리가 이상하다, 운 것 같아.
 
-110. KAIO: Mãe, eu estou bem, só estou cansado. Comi hoje um bolinho de bacalhau lá na Tijuca, na cantina do seu Valdir, e a sopa estava ótima. Sentei na mesa do canto, a mesma do meu aniversário de formatura.
-     카이우: 엄마, 괜찮아요, 그냥 피곤해요. 오늘 투카에서 발디르 아저씨 칸티나의 대구 튀김을 먹었고 수프도 맛있었어요. 졸업 기념일에 앉았던 구석 자리에 앉았고요.
+110. KAIO: Mãe, eu estou bem, só estou cansado. Comi hoje um bolinho de bacalhau lá na Tijuca, na cantina do seu Valdir, e a sopa estava ótima. Sentei na mesa do canto, a mesma do meu aniversário de recrutamento.
+     카이우: 엄마, 괜찮아요, 그냥 피곤해요. 오늘 치주카에서 발디르 아저씨 칸티나의 대구 튀김을 먹었고 수프도 맛있었어요. 입사 기념일에 앉았던 구석 자리에 앉았고요.
 
 111. NEIDE: Ai, que lindo, o seu Valdir é um amor. E com quem você almoçou? Sozinho eu sei que não foi, você nunca come sozinho, eu te criei pra isso. Foi com a Luíza, ou com aquele amigo, o seu Orestes?
-     네이지: 아이고, 예쁘다, 발디르 씨는 천사지. 누구랑 먹었니? 혼자는 아니겠지, 혼자 안 먹게 내가 키웠다. 루이자랑이었니, 아니면 그 친구, 오레스치스 씨랑이었니?
+     네이지: 아이고, 보기 좋네, 발디르 씨는 천사지. 누구랑 먹었니? 혼자는 아니겠지, 혼자 안 먹게 내가 키웠다. 루이자랑이었니, 아니면 그 친구, 오레스치스 씨랑이었니?
 
 112. KAIO: Mãe, a senhora lembra do que combinamos sobre falar de gente no telefone? Hoje eu almocei com um colega do trabalho, e depois ele teve que sair. Eu depois te conto tudo, pessoalmente, no próximo fim de semana.
      카이우: 엄마, 전화로 사람 얘기 안 하기로 한 거 기억하세요? 오늘 직장 동료와 먹었고 그분은 나중에 가셔야 했어요. 다음 주말에 직접 만나서 다 얘기해 드릴게요.
@@ -385,7 +385,7 @@
      네이지: 아, 얘야, 그 질문엔 에르네스투 신부님이 사십 분짜리 강론으로 답하실 거다. 나는 짧게 답하마. 그 사람은 여전히 하느님의 자녀지만 한 일에는 책임을 진다. 용서와 망각은 다르고 각자 때가 있어.
 
 116. KAIO: É uma boa resposta, mãe, e mais curta que a do padre. Eu vou lembrar disso. Agora vai dormir, que já é tarde, e amanhã tem missa e jogo, nessa ordem, e na dúvida a senhora reza antes por mim e depois pelo Azulão.
-     카이우: 좋은 답이에요, 엄마, 신부님보다 짧고요. 기억할게요. 이제 주무세요, 늦었고 내일은 미사와 경기가 순서대로 있으니, 헷갈리면 저를 먼저 기도하시고 그다음에 아주랑을 위해 해 주세요.
+     카이우: 좋은 답이에요, 엄마, 신부님보다 짧고요. 기억할게요. 이제 주무세요, 늦었고 내일은 미사와 경기가 순서대로 있으니, 헷갈리면 저를 위해 먼저 기도하시고 그다음에 아줄랑을 위해 해 주세요.
 
 117. NEIDE: Eu rezo pelos dois ao mesmo tempo, que Deus é grande e o meu terço também. Boa noite, meu filho, e come alguma coisa antes de dormir, nem que seja uma banana. Eu te amo, tá? Não esquece que a sua mãe te ama.
      네이지: 둘을 한꺼번에 기도한다, 하느님은 크시고 내 묵주도 길단다. 잘 자라, 얘야, 자기 전에 바나나라도 먹어라. 사랑한다, 알겠지? 엄마가 널 사랑한다는 걸 잊지 마라.
@@ -437,7 +437,7 @@
      파우스투: [사무실 문가에 도착한다] 실례합니다. 복도를 지나다 대화 끝부분을 들었습니다. 국장단이 정오까지 녹음 사본을 요구했는데 엘레나 팀장님이 매 분을 검토하신 뒤에만 넘기겠다고 했습니다. 오레스치스 씨의 말이 편집되도록 놔두지 않겠습니다.
 
 133. HELENA: Eu agradeço, doutor. É o primeiro gesto de aliado que o senhor faz desde o começo da investigação, e eu aceito. Entre, tome um café com a gente, e traga a sua caderneta, porque o relatório vai precisar das suas anotações.
-     엘레나: 감사합니다, 박사님. 조사 시작 이래 처음으로 하신 동지적 행동이고 받아들이겠습니다. 들어와서 커피 한잔 하시고 수첩도 가져오세요, 보고서에 박사님 기록이 필요하니까요.
+     엘레나: 감사합니다, 박사님. 조사 시작 이래 처음으로 하신 아군다운 행동이고 받아들이겠습니다. 들어와서 커피 한잔 하시고 수첩도 가져오세요, 보고서에 박사님 기록이 필요하니까요.
 
 134. FAUSTO: Aceito o café, mas aviso que sou péssimo em conversa fiada. Se alguém quiser falar de futebol, eu vou olhar pro teto, e se falarem de política, vou olhar pro chão. Só sei dizer "sim", "não" e "pode repetir a pergunta".
      파우스투: 커피는 받겠지만 잡담에는 형편없다고 미리 말씀드립니다. 누가 축구 얘기를 하면 천장을 볼 테고, 정치 얘기면 바닥을 볼 겁니다. 할 줄 아는 말은 "네", "아니오", "질문을 반복해 주세요"뿐입니다.
@@ -446,7 +446,7 @@
      타데우: 아이고, 박사님, 이 주 안에 축구 얘기하는 법 가르쳐 드릴게요. 팀을 하나 고르고, 심판을 미워하고, 감독을 탓하면 돼요. 심문 방법이랑 같은데 거꾸로예요, 알겠죠?
 
 136. KAIO: Obrigado, mermão. Agora vamos, que o sol está nascendo sobre a Tijuca e o primeiro ônibus já está passando. Seu Orestes dizia que toda casa de vidro tem uma vantagem: de dentro, a gente vê tudo que está chegando. Eu só queria ter olhado mais pra dentro.
-     카이우: 고마워, 친구야. 이제 가자, 투카 위로 해가 뜨고 첫 버스가 지나가네. 오레스치스 선배님은 모든 유리집에 장점이 있다고 하셨어, 안에서 다가오는 모든 게 보인다고. 나는 안쪽을 더 들여다봤어야 했는데.
+     카이우: 고마워, 친구야. 이제 가자, 치주카 위로 해가 뜨고 첫 버스가 지나가네. 오레스치스 선배님은 모든 유리집에 장점이 있다고 하셨어, 안에서 다가오는 모든 게 보인다고. 나는 안쪽을 더 들여다봤어야 했는데.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 금요일 밤 사카두라 카브라우 7번지에 나타난 정찰꾼(턱에 흉터, 손바닥에 메모)의 얼굴 사진, 오레스치스가 들은 문장 "quando o rio ficar vermelho, ninguém vai perguntar quem acendeu o fósforo"와 "북쪽 국경"의 사고처럼 보일 사건, 엘레나가 받은 북쪽 작전 전환 제안, 매기가 전한 "회색 코트 남자 주머니의 도장 찍힌 쪽지"(도장 내용은 다음 시즌 이후로 미룸).

@@ -45,7 +45,7 @@
 006. DOMINGOS: Fica tranquilo. Para a Baixa eu cobro vinte mil kwanzas, e se eu pegar engarrafamento, o preço não muda. Eu sou um homem sério.
      도밍구스: 걱정 마세요. 바이샤까지는 2만 콴자고, 길이 막혀도 요금은 안 바뀝니다. 저는 정직한 사람이에요.
 
-007. KAIO: Fechado. Mais uma coisa: eu preciso passar na conservatória do registo comercial hoje de manhã, antes de ir para o hotel. O senhor sabe onde fica?
+007. KAIO: Fechado. Mais uma coisa: eu preciso passar na conservatória do registro comercial hoje de manhã, antes de ir para o hotel. O senhor sabe onde fica?
      카이우: 좋아요. 한 가지 더, 호텔 가기 전에 오늘 아침 상업등기소에 들러야 해요. 어디 있는지 아세요?
 
 008. DOMINGOS: Sei, sim. Fica perto do mercado, numa rua que está sempre cheia. Mas olha, o senhor vai pegar fila, que aquela repartição só atende bem quem chega cedo e sorri.
@@ -62,8 +62,8 @@
 011. KAIO: Perfeito. O motorista não entende português do Brasil tão bem quanto parece, e eu estou usando o fone, então pode falar. Qual é o plano?
      카이우: 완벽해. 기사님이 브라질 포르투갈어를 보기보다 잘 못 알아듣고, 나도 이어폰을 쓰니까 말해도 돼. 계획이 뭐야?
 
-012. TADEU: O plano de hoje tem duas partes: de manhã o papel, no registro comercial, e de tarde o homem. O Mateus vai ao banco toda sexta, e você vai segui-lo sozinho. Seguir sozinho é a versão mais difícil, então a gente combina as regras agora.
-     타데우: 오늘 계획은 두 부분이야. 오전엔 상업등기소의 서류, 오후엔 사람. 마테우스는 금요일마다 은행에 가고 넌 혼자 그를 따라가. 혼자 따라가는 게 제일 어려운 방식이니까 지금 규칙을 정하자.
+012. TADEU: O plano de hoje tem duas partes: de manhã o papel, no registro comercial, e amanhã à tarde o homem. O Mateus vai ao banco toda sexta, e você vai segui-lo sozinho. Seguir sozinho é a versão mais difícil, então a gente combina as regras agora.
+     타데우: 오늘 계획은 두 부분이야. 오늘 오전엔 상업등기소의 서류, 내일 오후엔 사람. 마테우스는 금요일마다 은행에 가고 넌 혼자 그를 따라가. 혼자 따라가는 게 제일 어려운 방식이니까 지금 규칙을 정하자.
 
 013. KAIO: Sozinho, sem equipe e sem carro. Qual é a regra número um?
      카이우: 혼자, 팀도 차도 없이. 첫 번째 규칙이 뭐야?
@@ -90,7 +90,7 @@
      타데우: 신문, 카메라 준비된 관광객 휴대폰, 한쪽은 파랑 반대쪽은 베이지인 리버서블 재킷. 얼굴을 바꿔야 하면 10초 만에 다른 사람이 돼.
 
 021. KAIO: Boa. E papel que prove: o que eu vir, anoto hora e lugar. E se alguém me pedir um pagamento por fora no registro hoje de manhã?
-     카이우: 좋아. 그리고 증명하는 서류, 본 건 시각과 장소를 적을게. 오늘 아침 등기소에서 누가 뒷돈을 요구하면?
+     카이우: 좋아. 그리고 증거는, 본 건 시각과 장소를 적을게. 오늘 아침 등기소에서 누가 뒷돈을 요구하면?
 
 022. TADEU: Aí você usa o bom senso. Uma gorjeta pequena e justificável é uma coisa, mas não deixa recibo, não deixa nome e não faz nada que dê problema para a gente depois.
      타데우: 그땐 상식을 써. 작고 설명 가능한 사례비는 괜찮지만 영수증도 이름도 남기지 말고, 나중에 우리에게 문제가 될 일은 하지 마.
@@ -106,7 +106,7 @@
 025. ABEL: Na esquina da avenida tem uma loja da operadora, mas o senhor precisa de passaporte para registar o número. Ou então compra a um miúdo na rua, que é mais rápido e mais barato.
      아벨: 대로 모퉁이에 통신사 매장이 있지만 번호 등록에 여권이 필요해요. 아니면 길에서 청년에게 사시면 더 빠르고 싸요.
 
-026. KAIO: Eu prefiro a loja, que é mais seguro. Mas me diz uma coisa: o senhor acha que o sinal do hotel é confiável para eu fazer chamadas de trabalho?
+026. KAIO: Eu prefiro a loja, que é mais seguro. Mas me diga uma coisa: o senhor acha que o sinal do hotel é confiável para eu fazer chamadas de trabalho?
      카이우: 저는 가게가 더 안전해서 좋아요. 하나 말해 주세요, 호텔 와이파이로 업무 통화를 해도 믿을 만할까요?
 
 027. ABEL: Para dizer a verdade, nem eu uso a rede do hotel para assuntos importantes. Muita gente liga o computador ali e ninguém sabe quem está a ouvir.
@@ -121,7 +121,7 @@
 030. KAIO: Imagina, seu Abel, eu sou só consultor de logística com medo de hacker. Mas tenho uma pergunta de turista: o que o senhor recomenda para o jantar de hoje?
      카이우: 무슨 말씀을요, 아벨 씨, 저는 해커를 무서워하는 물류 컨설턴트일 뿐이에요. 관광객 질문 하나 할게요, 오늘 저녁은 뭘 추천하세요?
 
-031. ABEL: Se o senhor gosta de peixe, vá à Ilha, num restaurante de frente para o mar. A calulu de peixe com funge é bué de bom, mas peça sem muito picante para o seu estômago.
+031. ABEL: Se o senhor gosta de peixe, vá à Ilha, num restaurante de frente para o mar. O calulu de peixe com funge é bué de bom, mas peça sem muito picante para o seu estômago.
      아벨: 생선을 좋아하시면 일랴의 바다 앞 식당에 가세요. 칼룰루 지 페이시 콤 푼지가 엄청 맛있는데, 속을 위해 너무 맵지 않게 시키세요.
 
 032. KAIO: Obrigado, seu Abel. Já anotei, e se o jantar for tão bom quanto a sua recomendação, eu volto aqui e conto tudo na recepção.
@@ -132,7 +132,7 @@
 
 
 ### 장면 4 — 루안다, 상업등기소, 목요일 오전 (카이우가 등기 직원 셀레스치와 법인 서류를 찾는다)
-034. KAIO: Bom dia, senhora. Eu preciso consultar o registo de uma empresa chamada Cabo Norte Serviços, Limitada. Será que a senhora poderia me ajudar?
+034. KAIO: Bom dia, senhora. Eu preciso consultar o registro de uma empresa chamada Cabo Norte Serviços, Limitada. Será que a senhora poderia me ajudar?
      카이우: 안녕하세요, 부인. 카부 노르치 서비스 유한회사라는 회사의 등기를 열람해야 하는데, 도와주실 수 있을까요?
 
 035. CELESTE: Bom dia, senhor. Para consultar, o senhor precisa preencher este formulário e pagar uma taxa. Também preciso ver um documento de identificação com foto.
@@ -142,7 +142,7 @@
      카이우: 물론이죠, 여기 여권과 컨설팅 회사 명함입니다. 고객에게 낼 제안서를 준비하는데, 이 공급업체가 믿을 만한지 확인해야 해서요.
 
 037. CELESTE: Compreendo, é uma prática normal. Só um momento, que eu vou buscar a pasta no arquivo. Aqui os papéis ainda são guardados de forma antiga, em armários.
-     셀레스치: 이해합니다, 일반적인 절차예요. 잠깐만요, 보관실에서 서류철을 가져올게요. 여기는 서류를 아직 예전 방식으로, 서랍장에 보관해요.
+     셀레스치: 이해합니다, 일반적인 절차예요. 잠깐만요, 보관실에서 서류철을 가져올게요. 여기는 서류를 아직 예전 방식으로, 캐비닛에 보관해요.
 
 038. CELESTE: Cá está. A empresa foi constituída há dezoito meses, com sede num escritório alugado em Talatona. O capital social é pequeno, mas há duas sócias e um sócio-gerente.
      셀레스치: 여기 있습니다. 회사는 18개월 전에 설립됐고, 본사는 탈라토나의 임대 사무실이에요. 자본금은 작지만 주주는 법인 둘과 대표 한 명이에요.
@@ -166,7 +166,7 @@
      셀레스치: 가능해요, 다만 인증 사본이라 더 비쌉니다. 도장 찍어 드릴 테니 옆 창구에서 내세요. 팁은 필요 없어요, 여긴 공공 서비스니까요.
 
 045. KAIO: Entendido, e agradeço a honestidade, que hoje em dia é rara. A senhora me ajudou bastante. Deixo aqui um muito obrigado e um bom dia de trabalho.
-     카이우: 알겠습니다, 정직하셔서 고맙습니다, 요즘은 드문 일이죠. 큰 도움 됐어요. 정말 고맙고, 근무 잘 하세요.
+     카이우: 알겠습니다, 정직하셔서 고맙습니다, 요즘은 드문 일이죠. 큰 도움 됐어요. 정말 고맙고, 근무 잘하세요.
 
 
 ### 장면 5 — 루안다, 일랴 지구 카페, 목요일 오후 (카이우가 마테우스 키알라와 만나 커버 스토리로 대화한다)
@@ -207,7 +207,7 @@
      카이우: 좋은 조언입니다. 진지하게 받아들일게요, 이곳은 당신이 저보다 훨씬 잘 아시니까요. 시간 내 주시고 커피 사 주셔서 감사합니다.
 
 058. MATEUS: O prazer foi meu. Vamos fazer bons negócios, se Deus quiser. E, já agora, não deixe de provar a muamba de galinha, que é o melhor prato da nossa terra.
-     마테우스: 제 기쁨입니다. 하느님이 허락하시면 좋은 거래를 합시다. 그리고 우리 땅 최고의 요리, 무암바 지 갈리냐를 꼭 드셔 보세요.
+     마테우스: 제 기쁨입니다. 하느님이 허락하시면 좋은 거래를 합시다. 그리고 우리 땅 최고의 요리, 모암바 데 갈리냐를 꼭 드셔 보세요.
 
 059. KAIO: Eu vou provar, prometo. A minha mãe, lá no Rio, diria que comida boa é a que a gente come com a família, mas eu aceito a sua recomendação.
      카이우: 먹어 볼게요, 약속합니다. 리우에 있는 우리 어머니는 좋은 음식은 가족과 같이 먹는 거라고 하시겠지만, 당신 추천은 받아들이죠.
@@ -215,13 +215,13 @@
 
 ### 장면 6 — 루안다, 택시 안, 목요일 저녁 (도밍구스와 축구 중계를 들으며 논쟁한다 — 일상 대화)
 060. DOMINGOS: Meu kota, o senhor vai me desculpar, mas hoje tem jogo do Estrela do Porto, e eu não perco o jogo do Estrela do Porto nem por todo o dinheiro do porto.
-     도밍구스: 어르신, 죄송하지만 오늘 페트루 경기가 있어서요. 항구의 돈을 다 준대도 페트루 경기는 안 놓칩니다.
+     도밍구스: 어르신, 죄송하지만 오늘 에스트렐라 두 포르투 경기가 있어서요. 항구의 돈을 다 준대도 에스트렐라 두 포르투 경기는 안 놓칩니다.
 
 061. KAIO: Sem problema, seu Domingos, liga o rádio. Eu também sou doente por futebol, só que o meu time sofre mais do que o seu, o Tijuca Atlético.
-     카이우: 문제없어요, 도밍구스 씨, 라디오 켜세요. 저도 축구에 미쳤는데, 제 팀 티주카 아틀레치쿠가 아저씨 팀보다 더 고생해요.
+     카이우: 문제없어요, 도밍구스 씨, 라디오 켜세요. 저도 축구에 미쳤는데, 제 팀 치주카 아틀레치쿠가 아저씨 팀보다 더 고생해요.
 
 062. DOMINGOS: Tijuca? Nunca ouvi falar. É time grande, é? O senhor vai me desculpar, mas aqui o Estrela do Porto é que é gigante, tem muitos títulos de campeão angolano.
-     도밍구스: 티주카요? 처음 들어요. 큰 팀인가요? 죄송하지만 여기선 페트루가 거인이에요, 앙골라 우승을 엄청 했죠.
+     도밍구스: 치주카요? 처음 들어요. 큰 팀인가요? 죄송하지만 여기선 에스트렐라 두 포르투가 거인이에요, 앙골라 우승을 엄청 했죠.
 
 063. KAIO: Time grande de coração, seu Domingos. Em título, o nosso Azulão tem poucos, mas em sofrimento é campeão mundial. Isso não vale nada para o senhor?
      카이우: 마음으로는 큰 팀이에요, 도밍구스 씨. 우승은 우리 아줄랑이 적지만 고생으로는 세계 챔피언이죠. 그건 아저씨한테 아무 가치도 없나요?
@@ -239,7 +239,7 @@
      카이우: 하나 있는데 작아요. 정치인은 축구 심판 같아요. 일을 잘하면 아무도 이름을 기억 못 하고, 실수하면 온 도시가 집 주소를 알죠.
 
 068. DOMINGOS: Essa é boa, kota, essa eu vou contar aos colegas da praça. Olha, golo do Estrela do Porto! Eu disse que hoje era dia! O senhor trouxe sorte!
-     도밍구스: 그거 좋네요, 어르신, 정류장 동료들에게 말해 줄래요. 보세요, 페트루 골이에요! 오늘이 그날이라고 했잖아요! 손님이 행운을 가져왔어요!
+     도밍구스: 그거 좋네요, 어르신, 정류장 동료들에게 말해 줄래요. 보세요, 에스트렐라 두 포르투 골이에요! 오늘이 그날이라고 했잖아요! 손님이 행운을 가져왔어요!
 
 069. KAIO: Então eu cobro comissão, seu Domingos, dez por cento do prêmio da torcida. Brincadeira. Me deixa no hotel que o jogo continua dentro do meu quarto, pelo rádio.
      카이우: 그럼 수수료를 받죠, 도밍구스 씨, 응원 보너스의 10퍼센트. 농담이에요. 호텔에 내려 주세요, 경기는 방에서 라디오로 계속 들을게요.
@@ -280,10 +280,10 @@
      카이우: 무슨 소리야, 이카루, 그냥 컨설턴트의 호기심이야. 나는 무역 쪽에서 일하잖아, 잊었어? 내 인생은 도장과 서류 질문이야.
 
 081. LUÍZA: Tá bom, mas descansa e dorme cedo. E diz alguma coisa para o Ícaro, senão ele vai ficar chorando até o fim do jantar porque o time dele perdeu de novo.
-     루이자: 알았어, 하지만 쉬고 일찍 자. 그리고 이카루한테 한마디 해 줘, 안 그러면 티주카가 또 졌다고 저녁 끝날 때까지 울 거야.
+     루이자: 알았어, 하지만 쉬고 일찍 자. 그리고 이카루한테 한마디 해 줘, 안 그러면 자기 팀이 또 졌다고 저녁 끝날 때까지 울 거야.
 
 082. KAIO: Ícaro, fica tranquilo: o Tijuca ganhou ontem, de virada. Quem perdeu foi o rival, que já está acostumado, e você nem torce para ele, então chora por quê?
-     카이우: 이카루, 걱정 마, 어제 티주카 이겼어, 역전승으로. 진 건 보타포구인데 거긴 익숙하고, 너는 거기 응원하지도 않잖아, 왜 울어?
+     카이우: 이카루, 걱정 마, 어제 치주카 이겼어, 역전승으로. 진 건 라이벌인데 걔네는 익숙하고, 너는 거기 응원하지도 않잖아, 왜 울어?
 
 083. ÍCARO: Eu choro por solidariedade, cunhado, é um sentimento nobre. Boa noite, e traz um souvenir africano para mim, mas nada de leão de verdade, hein.
      이카루: 연대감으로 우는 거죠, 매형, 고귀한 감정이에요. 잘 자요, 아프리카 기념품 하나 가져와요, 진짜 사자만 빼고요.
@@ -315,7 +315,7 @@
      타데우: 아니면 가는 길의 한 점일 수도 있어. 나는 단정하지 않을 거야, 또 다른 층이 있을 수 있으니까. 그래도 브라질에 있다는 점이 걱정스러워.
 
 092. KAIO: Concordo. Eu vou falar com a chefe antes de tirar qualquer conclusão. E vou ficar de boca fechada com o Mateus sobre isso, claro.
-     카이우: 동의해. 결론을 내리기 전에 팀장님과 얘기할게. 그리고 물론 마테우스에게는 그 얘기에 입을 다물고 있을 거야.
+     카이우: 동의해. 결론을 내리기 전에 팀장님과 얘기할게. 그리고 물론 그 얘기는 마테우스에게 입을 다물고 있을 거야.
 
 093. TADEU: Boa. Outra coisa: o pagamento deles em Luanda é feito em dólar, em espécie? Porque se tiver dinheiro vivo no meio, o rastro de papel desaparece.
      타데우: 좋아. 또 하나, 루안다에서 그쪽 결제는 달러 현금으로 해? 현금이 끼면 서류 흔적이 사라지거든.
@@ -332,7 +332,7 @@
      타데우: 신문 거꾸로 들지 않게 조심해, 고전적인 실수야. 말해 봐, 혼자 들어갔어, 아니면 누구랑 같이? 그에 따라 해석이 달라져.
 
 097. KAIO: Sozinho, mas tinha um motorista esperando no carro, com o motor ligado. É um carro preto e discreto, com vidro escuro, que não é táxi.
-     카이우: 혼자, 그런데 차에서 기사가 시동을 켜고 기다렸어. 검은색의 눈에 안 띄는 차, 짙은 유리, 택시는 아니야.
+     카이우: 혼자, 그런데 차에서 기사가 시동을 켜 놓고 기다리고 있어. 검은색의 눈에 안 띄는 차, 짙은 유리, 택시는 아니야.
 
 098. TADEU: Anota a placa. E fotografa sem levantar o celular, finge que está lendo uma mensagem. Qualquer movimento brusco chama atenção, principalmente em frente a banco.
      타데우: 번호판 적어. 그리고 휴대폰을 들지 말고 찍어, 메시지 읽는 척해. 갑작스러운 움직임은 눈에 띄거든, 특히 은행 앞에서는.
@@ -397,10 +397,10 @@
      엘레나: 좋아요. 이제 잘 들어요, 마테우스 추적은 그만해요. 그가 80이라는 숫자를 말했고 당신이 빨리 대답했죠. 뭔가 느꼈을 수 있어요.
 
 118. KAIO: Eu falei oitenta porque o Tadeu tinha me dito a quantidade. Foi um deslize, chefe, eu assumo. Mas ele não demonstrou nenhuma desconfiança durante o resto do encontro.
-     카이우: 80이라고 한 건 타데우가 수량을 알려줘서였습니다. 실수였어요, 팀장님, 인정합니다. 하지만 이후 만남에서 그는 의심하는 기색을 보이지 않았어요.
+     카이우: 80이라고 한 건 타데우가 수량을 알려 줘서였습니다. 실수였어요, 팀장님, 인정합니다. 하지만 이후 만남에서 그는 의심하는 기색을 보이지 않았어요.
 
 119. HELENA: Aparência não é prova, Kaio. O Mateus é um intermediário profissional, e gente assim sorri enquanto conta as suas reações. Por via das dúvidas, a gente muda o plano.
-     엘레나: 겉모습은 증거가 아니에요, 카이우. 마테우스는 직업적인 중개인이고, 그런 사람은 웃으면서 당신 반응을 세요. 만일을 대비해 계획을 바꿉니다.
+     엘레나: 겉모습은 증거가 아니에요, 카이우. 마테우스는 직업적인 중개인이고, 그런 사람은 웃으면서 당신 반응을 관찰해요. 만일을 대비해 계획을 바꿔요.
 
 120. KAIO: Qual é a mudança? Eu fico em Luanda e faço contato com outro agente, ou a senhora quer que eu volte para Brasília? Eu estou pronto para qualquer decisão.
      카이우: 어떤 변경인가요? 루안다에 남아서 다른 에이전트와 접촉할까요, 아니면 브라질리아로 돌아갈까요? 어떤 결정이든 준비됐습니다.
@@ -450,7 +450,7 @@
      네이지: 바로 그거야! 하수구 공사가 6개월째 멈췄는데, 선거가 가까워지니까 거리에 다시 나타났대. 우린 그게 어떤 건지 알잖아.
 
 135. KAIO: Sabe, sim. Político é igual a sol de domingo: some quando a gente mais precisa e aparece quando a gente já está de saída. Mas a senhora vota mesmo assim, né?
-     카이우: 알죠. 정치인은 일요일 햇빛 같아요. 가장 필요할 때 사라지고, 떠나려 할 때 나타나죠. 그래도 엄마는 그래도 투표하시죠?
+     카이우: 알죠. 정치인은 일요일 햇빛 같아요. 가장 필요할 때 사라지고, 떠나려 할 때 나타나죠. 그래도 엄마는 투표하시죠?
 
 136. NEIDE: Voto, claro, que voto é dever e é direito. E rezo antes de votar, para não escolher mal. Você também reza antes de fazer o seu trabalho, filho?
      네이지: 하지, 당연하지, 투표는 의무이자 권리니까. 그리고 투표 전에 기도해, 잘못 고르지 않게. 너도 일하기 전에 기도하니, 아들?
@@ -462,7 +462,7 @@
      네이지: 그럼 하느님이 함께하실 거야. 이제 가라, 비행기 탑승 안내가 나오겠다. 내리면 문자 보내고, 비행기에서도 뭐든 먹어, 알았지?
 
 139. KAIO: Mando, mãe. Um beijo para a senhora e para a Marilda também. Se a mãe de uma e a amiga de outra estão no mesmo culto, o país ainda tem salvação.
-     카이우: 보낼게요, 엄마. 엄마와 마릴다 아줌마께 입맞춤을 전해요. 한 사람의 어머니와 다른 사람의 친구가 같은 예배에 있다면 이 나라는 아직 희망이 있어요.
+     카이우: 보낼게요, 엄마. 엄마와 마릴다 아줌마께 뽀뽀를 보내요. 한 사람의 어머니와 다른 사람의 친구가 같은 예배에 있다면 이 나라는 아직 희망이 있어요.
 
 140. TADEU: Kaio, escuta, chegou o e-mail do Mateus com a proposta que ele prometeu. Eu estou olhando o anexo, e tem um detalhe no cabeçalho do documento que você precisa ver.
      타데우: 카이우, 들어 봐, 마테우스가 약속한 제안서 이메일이 왔어. 첨부 파일을 보고 있는데 문서 머리말에 네가 꼭 봐야 할 게 있어.

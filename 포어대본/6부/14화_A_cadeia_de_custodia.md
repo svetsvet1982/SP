@@ -1,7 +1,7 @@
 # 6부 14화 — A cadeia de custódia (증거 보관의 연쇄)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 리야드 호텔 1층 카페, 브라질리아의 ABIN 비공식 거점·보트코·헬레나의 사무실·차 안 · 시점/날짜: 13화 다음 날 아침부터 이틀간
+> - 무대: 리야드 호텔 1층 카페, 브라질리아의 ABIN 비공식 거점·보테코·엘레나의 사무실·차 안 · 시점/날짜: 13화 다음 날 아침부터 이틀간
 > - 등장인물: KAIO, JÚLIA, BRUNO, TADEU, HELENA, MARCOS VELOSO(내부고발 엔지니어, 41세), SAMIRA(통역사), LUÍZA(카이우의 아내), 새 단역 JANDIRA(마르쿠스의 아내, 39세)
 > - 난이도: B1~B2 · 첩보 기술: 증거 보관 기록(cadeia de custódia) — 원본을 봉인 번호·해시값·서명 기록으로 이어 붙여 누구의 손을 거쳤는지 증명하는 절차 · 일상 대화 장면: 장면 4, 동료와의 보테코 점심(축구 논쟁·정치 농담·북동부 사투리 놀림)과 장면 8, 루이자와의 통화
 > - 말투·방언 포인트: 타데우는 페르남부쿠(oxente, visse, arretado), 엘레나는 미나스(uai, trem, nó), 브루누는 전직 경찰의 건조한 말투, 마르쿠스는 기술자답게 정확하지만 불안한 말투, 루이자는 교사다운 또박또박한 브라질리아 말투.
@@ -102,19 +102,19 @@
 
 ### 장면 3 — 거점의 작업실, 오전 10시 30분 (브루누가 절차를 가르치고 줄리아가 직접 해 본다)
 026. BRUNO: Júlia, hora de botar a mão na massa. Pega as luvas, o saco de evidência numerado e o formulário azul. Nós vamos montar a primeira página da história desse pen drive e ela não pode ter rasura.
-     브루누: 줄리아, 직접 해 볼 시간이야. 장갑, 번호 붙은 증거 봉투, 파란 양식을 잡아. 이 USB 이야기의 첫 페이지를 만들 건데 지운 흔적이 있으면 안 돼.
+     브루누: 줄리아, 직접 해 볼 시간이에요. 장갑, 번호 붙은 증거 봉투, 파란 양식을 잡아요. 이 USB 이야기의 첫 페이지를 만들 건데 지운 흔적이 있으면 안 돼요.
 
 027. JÚLIA: Luvas calçadas. O formulário pede data, hora, local, descrição do objeto, quem entrega e quem recebe. Eu preencho tudo com caneta preta e sem abreviação, certo?
      줄리아: 장갑 꼈어요. 양식은 날짜, 시각, 장소, 물건 설명, 인계자, 인수자를 요구하네요. 검은 펜으로 약어 없이 전부 적으면 맞죠?
 
 028. BRUNO: Certo. E escreve a hora com minuto e fuso, porque amanhã alguém vai querer saber se o lacre foi colocado antes ou depois da câmera ser ligada. Cada minuto pode virar um argumento.
-     브루누: 맞아. 그리고 시각은 분과 시간대까지 적어, 내일 누군가 봉인을 카메라가 켜지기 전에 붙였는지 후에 붙였는지 궁금해할 테니까. 1분 1분이 논거가 될 수 있어.
+     브루누: 맞아요. 그리고 시각은 분과 시간대까지 적어요, 내일 누군가 봉인을 카메라가 켜지기 전에 붙였는지 후에 붙였는지 궁금해할 테니까요. 1분 1분이 논거가 될 수 있어요.
 
 029. JÚLIA: Descrição: pen drive metálico cinza, capacidade trinta e dois gigabytes, marca visível, arranhão no lado esquerdo, número de série gravado na tampa. Estou descrevendo tudo o que consigo ver.
      줄리아: 설명: 회색 금속 USB, 용량 32기가바이트, 상표 보임, 왼쪽에 흠집, 뚜껑에 일련번호 각인. 눈에 보이는 건 다 적고 있어요.
 
 030. BRUNO: Perfeito, agora o lacre. Ele tem um número que também vai no formulário, e quando alguém rompe, o adesivo deixa a marca de uma palavra escondida, tipo VIOLADO. Não adianta tentar colar de novo.
-     브루누: 완벽해, 이제 봉인. 번호가 있고 그 번호도 양식에 적어야 하고, 누가 뜯으면 접착면에 숨은 글자가 남아, 예컨대 훼손됨이라고. 다시 붙이려 해도 소용없어.
+     브루누: 완벽해요, 이제 봉인. 번호가 있고 그 번호도 양식에 적어야 하고, 누가 뜯으면 접착면에 숨은 글자가 남아요, 예컨대 '훼손됨'이라고. 다시 붙이려 해도 소용없어요.
 
 031. JÚLIA: Lacre número zero, quatro, sete, um. Colei cruzando a abertura do saco, e agora o Marcos e eu assinamos por cima, metade na fita e metade no plástico, para a assinatura não se descolar sozinha.
      줄리아: 봉인 번호 0, 4, 7, 1. 봉투 입구를 가로질러 붙였고, 이제 마르쿠스 씨와 제가 그 위에 서명해요, 절반은 테이프에 절반은 비닐에, 서명이 혼자 떨어지지 않게요.
@@ -132,13 +132,13 @@
      줄리아: 왜 두 번이죠? 첫 결과와 둘째가 같으면 이미 안심해도 되는 거 아닌가요? 아니면 제가 의례를 잘못 이해하는 건가요?
 
 036. TADEU: É justamente isso, menina. Se os dois programas independentes entregam o mesmo código, ninguém pode dizer que a ferramenta errou. A defesa adora atacar a ferramenta, e eu gosto de tirar esse brinquedo da mão deles.
-     타데우: 바로 그거예요, 아가씨. 독립된 두 프로그램이 같은 코드를 내놓으면 도구가 틀렸다고 아무도 말 못 해요. 변호인단은 도구를 공격하길 좋아하는데, 전 그 장난감을 그들 손에서 빼앗는 걸 좋아하죠.
+     타데우: 바로 그거예요, 줄리아. 독립된 두 프로그램이 같은 코드를 내놓으면 도구가 틀렸다고 아무도 말 못 해요. 변호인단은 도구를 공격하길 좋아하는데, 전 그 장난감을 그들 손에서 빼앗는 걸 좋아하죠.
 
 037. JÚLIA: Então a gente anota o código no formulário, e o Marcos assina embaixo. A cópia vira o objeto de trabalho, e o original fica lacrado numa sala trancada, sem que ninguém mais encoste.
      줄리아: 그럼 코드를 양식에 적고 마르쿠스 씨가 아래에 서명하는 거네요. 사본이 작업용이 되고 원본은 봉인된 채 잠긴 방에 두고 아무도 손대지 않고요.
 
 038. BRUNO: Isso mesmo, e cada vez que alguém tira o saco do cofre, cria uma linha nova no registro: data, hora, motivo e assinatura. Se faltar uma linha, a cadeia tem um buraco e o caso sangra.
-     브루누: 맞아, 그리고 누군가 금고에서 봉투를 꺼낼 때마다 기록에 새 줄이 생겨. 날짜, 시각, 사유, 서명. 한 줄이라도 비면 사슬에 구멍이 나고 사건은 피를 흘려.
+     브루누: 맞아요, 그리고 누군가 금고에서 봉투를 꺼낼 때마다 기록에 새 줄이 생겨요. 날짜, 시각, 사유, 서명. 한 줄이라도 비면 사슬에 구멍이 나고 사건은 피를 흘려요.
 
 039. KAIO: Eu só acrescento uma regra de ouro: nunca trabalhe sozinha com a prova. Sempre duas pessoas na sala, uma que mexe e outra que olha, e as duas assinam. Assim ninguém pode nos acusar de plantar nada.
      카이우: 제가 황금률 하나만 덧붙일게요. 증거와 절대 혼자 일하지 말 것. 항상 두 사람이 방에 있고, 한 명은 만지고 한 명은 보고, 둘 다 서명하는 거죠. 그래야 아무도 우리가 뭔가 심었다고 비난하지 못해요.
@@ -166,7 +166,7 @@
      타데우: 창가 자리 잡았어요, 주인이 절 알아서 항상 맡아 줘요. 치즈 파스텔 한 접시랑 튀긴 카사바 한 접시 시켰으니 두 분은 불평할 권리도 없어요.
 
 047. KAIO: Reclamar eu não reclamo, mas aipim frito em Brasília é igual samba de gringo, parece que tem tudo e falta o tempero. Aqui o aipim só chega bom na terceira tentativa do cozinheiro.
-     카이우: 불평은 안 하지만 브라질리아의 튀긴 카사바는 외국인의 삼바 같아요, 다 있는 것 같은데 양념이 빠졌어요. 여기선 요리사가 세 번째 시도해야 카사바가 제대로 나와요.
+     카이우: 불평은 안 하지만 브라질리아의 튀긴 카사바는 외국인의 삼바 같아, 다 있는 것 같은데 양념이 빠졌어. 여기선 요리사가 세 번째 시도해야 카사바가 제대로 나와.
 
 048. TADEU: Respeita o aipim, carioca! No Recife a gente come com carne de sol e ninguém reclama. Aliás, você viu que o time lá da minha terra, o Leão, empatou ontem com um jogador a menos?
      타데우: 카사바를 존중해, 카리오카! 헤시피에서는 육포랑 먹고 아무도 불평 안 해. 그나저나 우리 동네 팀 레앙이 어제 한 명 모자란 채로 비긴 거 봤어?
@@ -175,7 +175,7 @@
      카이우: 봤지, 근데 한 명 모자란 채 비긴 건 네 팀이 감독 없을 때 더 잘한다는 증거야. 아줄랑은 적어도 열한 명이 뛰고 품위 있게 지는데, 그게 카리오카 방식이거든.
 
 050. TADEU: Eita, que provocação mais bonita. Você sabe qual é a diferença entre político e jogador de pênalti? O jogador de pênalti, pelo menos, bate de frente e assume quando erra.
-     타데우: 이야, 참 예쁜 도발이네요. 정치인과 페널티 키커의 차이를 알아요? 페널티 키커는 적어도 정면으로 차고 실수하면 인정하거든요.
+     타데우: 이야, 참 예쁜 도발이네. 정치인과 페널티 키커의 차이를 알아? 페널티 키커는 적어도 정면으로 차고 실수하면 인정하거든요.
 
 051. JÚLIA: Essa foi boa, Tadeu. Eu tenho uma de Goiás: qual é a diferença entre um político e uma geladeira? A geladeira, quando abre, pelo menos mostra alguma coisa.
      줄리아: 그거 좋네요, 타데우. 저는 고이아스 버전이 있어요. 정치인과 냉장고의 차이는? 냉장고는 열면 적어도 뭔가는 보여 줘요.
@@ -190,23 +190,23 @@
      카이우: 그건 중상모략이야. 내가 내는 건 이 중 유일하게 어른 월급을 받고, 살 빠지면 따지는 엄마가 있어서야. 네이지 부인이 어제 전화해서 너희가 날 제대로 먹이고 있는지 물으셨어.
 
 055. TADEU: A sua mãe devia ser nomeada chefe de logística da operação, Kaio. Ninguém acompanha mais de perto o nosso cardápio do que ela, e olha que ela nem sabe o que a gente faz.
-     타데우: 어머니를 작전 보급 책임자로 임명해야겠어요, 카이우. 우리 식단을 그분만큼 가까이서 챙기는 사람이 없는데, 우리가 뭘 하는지도 모르시잖아요.
+     타데우: 어머니를 작전 보급 책임자로 임명해야겠어, 카이우. 우리 식단을 그분만큼 가까이서 챙기는 사람이 없는데, 우리가 뭘 하는지도 모르시잖아.
 
 056. JÚLIA: E falando em mães, a minha me ligou ontem para contar que o padre da cidade agora faz homilia sobre a obra da prefeitura. Disse que o povo ficou tão atento que ninguém dormiu na missa pela primeira vez em trinta anos.
      줄리아: 엄마 얘기가 나왔으니, 어제 우리 엄마가 전화해서 동네 신부님이 이제 시청 공사에 대해 강론한대요. 사람들이 너무 집중해서 30년 만에 처음으로 미사 중에 아무도 안 졸았대요.
 
 057. KAIO: Está vendo? Até a fé brasileira tem fiscalização de contrato, só falta o tribunal de contas dar um sermão também. Agora chega de papo, que o pastel esfria e a Helena nos espera às três.
-     카이우: 보세요? 브라질의 신앙에도 계약 감시가 있네요, 감사원이 설교까지 하면 완벽하겠어요. 이제 수다는 그만, 파스텔이 식고 엘레나가 3시에 기다려요.
+     카이우: 보세요? 브라질의 신앙에도 계약 감시가 있네요, 회계감사원이 설교까지 하면 완벽하겠어요. 이제 수다는 그만, 파스텔이 식고 엘레나가 3시에 기다려요.
 
 058. TADEU: Última pergunta séria antes da conta: o aipim estava ou não estava bom? Quero uma resposta honesta, de agente para agente, sem evasivas e sem política.
-     타데우: 계산 전 마지막 진지한 질문이요. 카사바는 괜찮았어요, 아니었어요? 요원 대 요원으로 솔직한 답 원해요, 회피도 정치도 없이요.
+     타데우: 계산 전 마지막 진지한 질문이야. 카사바는 괜찮았어, 아니었어? 요원 대 요원으로 솔직한 답 원해, 회피도 정치도 없이.
 
 059. KAIO: Honestamente? Estava arretado, como você diz, mas eu nunca admito isso diante de um pernambucano. Fica de segredo entre nós, ou meu apelido vira Kaio do Aipim.
      카이우: 솔직히요? 네 말처럼 끝내줬어, 하지만 페르남부쿠 사람 앞에서 절대 인정 안 해. 우리끼리 비밀이야, 아니면 내 별명이 카사바의 카이우가 될 거야.
 
 ### 장면 5 — 거점 작업실, 오후 4시 (증거 인수 기록부: 누구의 손을 거쳤는지 한 줄씩 남긴다)
 060. TADEU: Júlia, vem cá que eu quero te mostrar a ficha mais importante da casa, que o tio Valdo, contador do Recife, me ensinou a respeitar: a ficha de custódia. Cada papel do Marcos ganha uma folha onde cada mão que tocar nele assina.
-     타데우: 줄리아, 이리 와요. 이 집에서 가장 중요한 서식을 보여 줄게요. 레시피의 회계사 발두 삼촌이 존중하라고 가르쳐 준 증거 보관 기록부예요. 마르쿠스의 서류마다 한 장이 붙고, 그걸 만지는 손마다 서명해요.
+     타데우: 줄리아, 이리 와요. 이 집에서 가장 중요한 서식을 보여 줄게요. 헤시피의 회계사 발두 삼촌이 존중하라고 가르쳐 준 증거 보관 기록부예요. 마르쿠스의 서류마다 한 장이 붙고, 그걸 만지는 손마다 서명해요.
 
 061. JÚLIA: Eu já preenchi a primeira linha: item um, caderno de obra, trezentas e doze páginas, entregue pelo Marcos hoje às nove e quarenta. Parece tão burocrático que dá sono, mas imagino que seja exatamente esse o ponto.
      줄리아: 첫 줄은 벌써 채웠어요. 품목 하나, 공사 일지, 삼백십이 쪽, 오늘 아홉 시 사십 분에 마르쿠스가 제출. 졸릴 만큼 관료적이지만 바로 그게 핵심이겠죠.
@@ -227,10 +227,10 @@
      타데우: 맞아요. 하룻밤의 구멍이 상대 변호사가 사는 곳이에요. "금고 안, 봉인 온전"이라고만 적히더라도 모든 시간을 메워요.
 
 067. MARCOS: Posso contribuir com uma coisa que só um engenheiro nota? O caderno tem as medições reais de cada dia, e as notas da Pilar citam medições que não existem. Se a ficha prova que o caderno nunca saiu das mãos certas, o desvio fica evidente.
-     마르쿠스: 엔지니어만 알아채는 걸 하나 보탤게요. 일지에는 매일의 실제 측정이 있고 필라르 계산서는 존재하지 않는 측정을 인용해요. 기록부가 일지가 올바른 손을 벗어난 적이 없다고 증명하면 편차가 명백해져요.
+     마르쿠스: 엔지니어만 알아채는 걸 하나 보탤게요. 일지에는 매일의 실제 측정이 있고 필라르 계산서는 존재하지 않는 측정을 인용해요. 기록부가 일지가 올바른 손을 벗어난 적이 없다고 증명하면 횡령이 명백해져요.
 
 068. KAIO: Então o caderno do Marcos é o espelho da verdade, e as notas da Pilar são o espelho do que eles queriam que existisse. A diferença entre os dois é o tamanho do desvio, e a ficha garante que ninguém mexeu no espelho.
-     카이우: 그러니까 마르쿠스의 일지는 진실의 거울이고 필라르 계산서는 그들이 있기를 바란 것의 거울이군요. 둘의 차이가 편차의 크기이고, 기록부는 아무도 거울을 건드리지 않았음을 보장해요.
+     카이우: 그러니까 마르쿠스의 일지는 진실의 거울이고 필라르 계산서는 그들이 있기를 바란 것의 거울이군요. 둘의 차이가 횡령의 규모이고, 기록부는 아무도 거울을 건드리지 않았음을 보장해요.
 
 069. MARCOS: Fiz uma estimativa hoje de manhã: a diferença passa dos quarenta milhões de reais só nesta obra, sem contar o contrato de Riad. Eu nunca imaginei que o meu caderno valesse tanto.
      마르쿠스: 오늘 아침 추정했는데, 이 공사 하나만으로 차액이 4천만 헤알을 넘어요, 리야드 계약은 빼고요. 제 일지가 이렇게 가치 있을 줄 상상도 못 했어요.
@@ -255,43 +255,43 @@
 
 ### 장면 6 — 엘레나의 사무실, 오후 6시 (전달 계획을 둘러싼 의견 충돌)
 076. HELENA: Sentem, e fechem a porta. Li o relatório do Kaio, e confesso que tenho dois sentimentos: orgulho e uma vontade grande de pedir um café reforçado. Nó, esse caso está ficando maior que a gente.
-     엘레나: 앉아서 문 닫아. 카이우의 보고서를 읽었는데 두 가지 감정이 들어. 자부심, 그리고 진한 커피를 시키고 싶은 큰 욕구. 세상에, 이 사건이 우리보다 커지고 있어.
+     엘레나: 앉아서 문 닫아요. 카이우의 보고서를 읽었는데 두 가지 감정이 들어요. 자부심, 그리고 진한 커피를 시키고 싶은 큰 욕구. 세상에, 이 사건이 우리보다 커지고 있어요.
 
 077. KAIO: Doutora, a proposta é entregar tudo à PF e ao Ministério Público de uma vez, com a cadeia de custódia completa, ainda esta semana. Quanto mais a gente espera, mais chances de vazar.
      카이우: 박사님, 제안은 이번 주 안에 완전한 증거 보관 기록과 함께 모든 걸 연방경찰과 검찰에 한꺼번에 넘기는 겁니다. 기다릴수록 새어 나갈 가능성이 커져요.
 
 078. HELENA: Concordo com o raciocínio, mas discordo da pressa. A ABIN não investiga crime, a gente informa. Se eu entrego um dossiê mal embalado, o procurador pode dizer que nós atropelamos a competência e anular tudo.
-     엘레나: 추론엔 동의하지만 서두름엔 반대야. ABIN은 범죄를 수사하지 않고 정보를 전달해. 내가 허술하게 포장한 자료를 넘기면 검사가 우리가 권한을 침범했다고 말하고 전부 무효화할 수 있어.
+     엘레나: 추론엔 동의하지만 서두름엔 반대예요. ABIN은 범죄를 수사하지 않고 정보를 전달해요. 제가 허술하게 포장한 자료를 넘기면 검사가 우리가 권한을 침범했다고 말하고 전부 무효화할 수 있어요.
 
 079. BRUNO: Eu estive do outro lado do balcão, doutora, e sei como pensa o delegado. Ele vai gostar de receber o material em formato de relatório de inteligência, com anexos lacrados e uma lista objetiva do que cada anexo comprova.
-     브루누: 저는 카운터 반대편에 있었어서 수사관의 생각을 압니다, 박사님. 그는 정보 보고서 형식으로, 봉인된 첨부와 각 첨부가 무엇을 입증하는지 객관적 목록과 함께 받는 걸 좋아할 겁니다.
+     브루누: 저는 카운터 반대편에 서 봤기 때문에 수사관의 생각을 압니다, 박사님. 그는 정보 보고서 형식으로, 봉인된 첨부와 각 첨부가 무엇을 입증하는지 객관적 목록과 함께 받는 걸 좋아할 겁니다.
 
 080. HELENA: Então é isso. Vou ligar para o delegado Renato Aguiar e para o procurador Danilo Freitas, e marcar um encontro amanhã às oito, num lugar neutro. Eu confio nos dois, mas a gente precisa pisar em ovos até o último carimbo.
-     엘레나: 그럼 그렇게 하자. 레나투 아기아르 수사관과 다닐루 프레이타스 검사에게 전화해서 내일 8시에 중립 장소에서 만나기로 할게. 둘을 믿지만 마지막 도장 때까지 살얼음을 걸어야 해.
+     엘레나: 그럼 그렇게 해요. 레나투 아기아르 수사관과 다닐루 프레이타스 검사에게 전화해서 내일 8시에 중립 장소에서 만나기로 할게요. 둘을 믿지만 마지막 도장 때까지 살얼음을 걸어야 해요.
 
 081. JÚLIA: E o nome que a Samira reconheceu, o Rogério Camargo Lins? A gente entrega agora ou prefere manter a gente mais um pouco, esperando uma segunda confirmação independente?
      줄리아: 사미라가 알아본 이름 호제리우 카마르구 린스는요? 지금 넘기나요, 아니면 독립된 두 번째 확인을 기다리며 좀 더 쥐고 있나요?
 
 082. HELENA: A fonte sozinha, não. Eu vou entregar como informação sem confirmação, com o grau de confiança escrito, e o procurador decide se cruza com outros elementos. Se alguém pergunta, a Samira nunca foi nomeada neste papel.
-     엘레나: 출처 하나로는 안 돼. 확인되지 않은 정보로 신뢰 등급을 적어 넘기고, 검사가 다른 요소와 교차할지 결정할 거야. 누가 물으면 사미라는 이 문서에 이름이 오르지 않았어.
+     엘레나: 출처 하나로는 안 돼요. 확인되지 않은 정보로 신뢰 등급을 적어 넘기고, 검사가 다른 요소와 교차할지 결정할 거예요. 누가 물으면 사미라는 이 문서에 이름이 오르지 않았어요.
 
 083. KAIO: Concordo, mas quero deixar registrado que a Samira pode ser a única testemunha direta dessa linha. Se o inquérito vazar, ela vira alvo, e eu não vou aceitar que a gente a abandone.
      카이우: 동의하지만 사미라가 그 줄의 유일한 직접 목격자일 수 있다는 걸 기록으로 남기고 싶습니다. 수사가 새면 그녀가 표적이 되고, 우리가 그녀를 버리는 건 받아들이지 않을 겁니다.
 
 084. HELENA: Ninguém vai abandonar ninguém, Kaio, você pode tirar o cavalo da chuva se achou que eu ia sacrificar a moça. Mas me escute: o risco existe, e o seu trabalho agora é medir e reduzir, não fingir que ele não existe.
-     엘레나: 아무도 버리지 않아, 카이우. 내가 그 아가씨를 희생시킬 거라 생각했다면 기대를 접어. 하지만 들어. 위험은 존재하고, 지금 네 일은 그걸 재고 줄이는 거지 없는 척하는 게 아냐.
+     엘레나: 아무도 버리지 않아요, 카이우. 제가 그 사람을 희생시킬 거라 생각했다면 기대를 접어요. 하지만 들어요. 위험은 존재하고, 지금 당신 일은 그걸 재고 줄이는 거지 없는 척하는 게 아니에요.
 
 085. KAIO: Entendido, doutora. Vou preparar um plano de proteção para a Samira e outro para o Marcos e a família dele, com rota de saída e um contato a cada seis horas.
      카이우: 알겠습니다, 박사님. 사미라를 위한 보호 계획과 마르쿠스와 그 가족을 위한 계획을 만들겠습니다, 탈출 경로와 6시간마다의 연락 포함해서요.
 
 086. HELENA: Ótimo. E, rapazes, uma coisa que quero dizer na frente de todo mundo: foi um trabalho de ponta a ponta muito bem-feito. Nada de euforia, que a euforia é a mãe do vacilo, mas um bom trabalho merece ser dito.
-     엘레나: 좋아. 그리고 얘들아, 모두 앞에서 말하고 싶은 게 있어. 처음부터 끝까지 아주 잘한 일이었어. 도취는 금물이지, 도취는 실수의 어머니니까. 하지만 좋은 일은 말해 줘야지.
+     엘레나: 좋아요. 그리고 여러분, 모두 앞에서 말하고 싶은 게 있어요. 처음부터 끝까지 아주 잘한 일이었어요. 도취는 금물이죠, 도취는 실수의 어머니니까요. 하지만 좋은 일은 말해 줘야죠.
 
 087. TADEU: Doutora Helena fez um elogio, gente! Alguém anota a data e a hora, e o Bruno que lacre o momento com o número de série, que isso é história.
      타데우: 엘레나 박사님이 칭찬을 했어요, 여러분! 누가 날짜와 시각을 적고, 브루누는 일련번호로 이 순간을 봉인해요, 이건 역사예요.
 
 088. HELENA: Tadeu, uma palavra a mais e eu retiro o elogio com juros. Agora vão descansar, que amanhã a gente acorda cedo, e o dia vai ser comprido, trem de gente grande.
-     엘레나: 타데우, 한마디만 더 하면 이자까지 붙여 칭찬을 철회할 거야. 이제 쉬어, 내일은 일찍 일어나고 하루가 길 거야, 어른들의 일이거든.
+     엘레나: 타데우, 한마디만 더 하면 이자까지 붙여 칭찬을 철회할 거예요. 이제 쉬어요, 내일은 일찍 일어나고 하루가 길 거예요, 어른들의 일이거든요.
 
 ### 장면 7 — 마르쿠스 가족의 임시 숙소로 가는 차 안, 밤 8시 30분 (두려움과 원칙)
 089. MARCOS: Kaio, posso te perguntar uma coisa? Você nunca teve vontade de largar tudo e voltar a viver uma vida normal, dessas em que o maior problema é o trânsito na segunda-feira?
@@ -301,25 +301,25 @@
      카이우: 매주 그래요, 마르쿠스. 근데 그런 생각이 들 때마다 첫 상사가 떠올라요. 아무도 안 볼 때 계속 옳게 행동하는 게 가장 어렵다고 말하던 분이요.
 
 091. MARCOS: Na Pilar, eu fiquei três anos olhando para o lado. Fiz medição, assinei relatório, e quando percebi o dinheiro nas notas, já estava dentro. Eu me sinto sujo, mesmo sem ter embolsado um centavo.
-     마르쿠스: 필라르에서 3년 동안 딴 곳만 봤어요. 측정하고 보고서에 서명했고, 송장의 돈을 알아챘을 땐 이미 그 안에 있었죠. 한 푼도 챙기지 않았는데도 더럽혀진 기분이에요.
+     마르쿠스: 필라르에서 3년 동안 딴 곳만 봤어요. 측정하고 보고서에 서명했고, 계산서의 돈을 알아챘을 땐 이미 그 안에 있었죠. 한 푼도 챙기지 않았는데도 더럽혀진 기분이에요.
 
 092. KAIO: Quem se sente sujo costuma ser quem ainda tem consciência. O que importa é o que você faz agora: guardou o caderno, tirou cópias, procurou a gente. Isso conta mais do que os três anos.
      카이우: 더럽다고 느끼는 사람은 대개 아직 양심이 있는 사람이에요. 중요한 건 지금 하는 일입니다. 일지를 보관했고, 사본을 만들고, 우리를 찾아왔어요. 그게 3년보다 더 큰 의미예요.
 
-093. JANDIRA: Marcos, o menino está perguntando se a gente vai dormir na casa nova hoje, e eu não sei o que responder. Fala com ele você, que eu estou com a garganta apertada de tanto segurar o choro.
+093. JANDIRA: Marcos, a menina está perguntando se a gente vai dormir na casa nova hoje, e eu não sei o que responder. Fala com ele você, que eu estou com a garganta apertada de tanto segurar o choro.
      잔지라: 마르쿠스, 아이가 오늘 새집에서 자는지 묻는데 뭐라고 답해야 할지 모르겠어. 당신이 말해 줘, 울음을 참느라 목이 막혀서 그래.
 
 094. MARCOS: Jandira, a gente vai dormir bem, eu prometo. É só uma casa de amigos por uns dias, com cama boa e café da manhã. O papai está resolvendo um problema do trabalho que vai ficar muito melhor.
      마르쿠스: 잔지라, 잘 잘 거야, 약속해. 며칠 친구 집에서 지내는 거고 좋은 침대와 아침 식사가 있어. 아빠가 일 문제를 해결 중인데 훨씬 나아질 거야.
 
 095. KAIO: Dona Jandira, a casa tem um vigia discreto e um telefone direto comigo. Vocês não vão passar nenhuma noite sozinhos, e eu falo isso com a minha palavra, que é a única coisa que eu nunca deixei vencer.
-     카이우: 잔지라 부인, 그 집에는 눈에 띄지 않는 경비와 저에게 직통인 전화가 있습니다. 어느 밤도 혼자 보내지 않으실 거고, 제가 한 번도 만기를 넘기지 않은 유일한 것, 제 말을 걸고 약속합니다.
+     카이우: 잔지라 부인, 그 집에는 눈에 띄지 않는 경비와 저에게 직통인 전화가 있습니다. 어느 밤도 혼자 보내지 않으실 거고, 제 말은 제가 한 번도 유효기간을 넘긴 적 없는 유일한 것이고, 그 말을 걸고 약속합니다.
 
 096. JANDIRA: Obrigada, senhor Kaio. Eu sei que o meu marido às vezes parece um bobo de tanto cuidado, mas é por isso que eu me casei com ele. Só não deixe que ele pague por ser honesto.
      잔지라: 고마워요, 카이우 씨. 남편이 가끔 신중함이 지나쳐 바보처럼 보이지만 그래서 결혼했어요. 정직하다는 이유로 대가를 치르게 하지만 말아 주세요.
 
 097. MARCOS: Fala sério, Jandira, eu não pareço bobo, pareço um homem de método. A única diferença é que o método ainda não me avisou que eu estava no fio da navalha.
-     마르쿠스: 왜 그래, 잔지라, 난 바보가 아니라 방법론자야. 유일한 차이는 내가 위기의 칼날 위에 있다고 그 방법이 아직 알려 주지 않았다는 거지.
+     마르쿠스: 왜 그래, 잔지라, 난 바보가 아니라 체계적인 사람이야. 유일한 차이는 내가 위기의 칼날 위에 있다고 그 방법이 아직 알려 주지 않았다는 거지.
 
 098. KAIO: Chegamos. Subam devagar, e levem só o necessário. O Bruno vai buscar as malas maiores amanhã, depois de varrer o prédio, e ninguém liga para o antigo endereço, combinado?
      카이우: 도착했어요. 천천히 올라가시고 필요한 것만 가져가세요. 브루누가 내일 건물을 훑은 뒤 큰 가방을 가져다줄 겁니다, 아무도 예전 주소로 연락하지 않는 걸로, 알겠죠?
@@ -333,8 +333,8 @@
 101. MARCOS: Kaio, se algum dia isso virar um filme, eu quero que o meu personagem seja bem mais corajoso do que eu fui hoje. E que tenha uma trilha sonora com violinos.
      마르쿠스: 카이우, 언젠가 이게 영화가 되면 제 역할은 오늘의 저보다 훨씬 용감했으면 해요. 바이올린 배경음악도 깔리고요.
 
-102. KAIO: Eu vou pedir que ele tenha menos suor na testa e mais café na mão, que é mais realista. Agora vai, Marcos, que o seu filho está olhando pela janela do prédio e quer ver o pai sorrindo.
-     카이우: 이마 땀은 줄이고 손에 커피를 더 들게 요청할게요, 그게 더 사실적이죠. 이제 들어가요, 마르쿠스. 아드님이 건물 창으로 내다보며 아버지가 웃는 걸 보고 싶어 해요.
+102. KAIO: Eu vou pedir que ele tenha menos suor na testa e mais café na mão, que é mais realista. Agora vai, Marcos, que a sua filha está olhando pela janela do prédio e quer ver o pai sorrindo.
+     카이우: 이마 땀은 줄이고 손에 커피를 더 들게 요청할게요, 그게 더 사실적이죠. 이제 들어가요, 마르쿠스. 따님이 건물 창으로 내다보며 아버지가 웃는 걸 보고 싶어 해요.
 
 103. MARCOS: Então eu sorrio, mesmo que seja por obrigação, que sorriso de pai é um tipo de documento: prova que a vida continua. Boa noite, e que Deus te acompanhe nessa reunião.
      마르쿠스: 그럼 의무감이라도 웃을게요, 아버지의 미소는 일종의 문서니까요. 삶이 계속된다는 증거죠. 안녕히 가세요, 그 회의에 하느님이 함께하시길.
@@ -353,22 +353,22 @@
      루이자: 말해 봐, 여보, 여행 어땠어? 괜찮다는 메시지 하나만 보냈잖아, 나는 당신이 낙타에 둘러싸여 GPS 없이 사막에서 길을 잃은 상상을 했어.
 
 108. KAIO: Foi só reunião e hotel, e a coisa mais exótica que eu vi foi um pistache do tamanho de um dedo. Voltei com uma conclusão científica: a saudade do feijão da minha mãe é mais forte que qualquer saudade.
-     카이우: 회의와 호텔이 전부였고 제가 본 가장 이국적인 건 손가락만 한 피스타치오였어. 과학적 결론을 가지고 돌아왔는데, 어머니 콩 요리가 그리운 마음이 어떤 그리움보다 강하다는 거야.
+     카이우: 회의와 호텔이 전부였고 내가 본 가장 이국적인 건 손가락만 한 피스타치오였어. 과학적 결론을 가지고 돌아왔는데, 어머니 콩 요리가 그리운 마음이 어떤 그리움보다 강하다는 거야.
 
 109. ÍCARO: Falando em dona Neide, ela me ligou ontem para perguntar se você anda emagrecendo, e eu fui obrigado a dizer que você engordou três quilos para ela não vir de ônibus de Madureira até aqui.
-     이카루: 네이지 어머님 얘기 나온 김에, 어제 어머님이 매형이 살 빠지시는지 물으려고 전화하셨어요. 마두레이라에서 여기까지 버스 타고 오시지 않게 세 킬로 쪘다고 해야 했죠.
+     이카루: 네이지 어머님 얘기 나온 김에, 어제 어머님이 매형 살 빠지는지 물으려고 전화하셨어. 마두레이라에서 여기까지 버스 타고 오시지 않게 세 킬로 쪘다고 해야 했지.
 
 110. LUÍZA: Ícaro, não ensine meu marido a mentir para a mãe dele. Já bastam as mentiras que ele conta para mim sobre a hora de voltar para casa, que sempre é daqui a quinze minutos.
      루이자: 이카루, 내 남편에게 어머니께 거짓말하는 법 가르치지 마. 집에 오는 시간에 대해 나한테 하는 거짓말로도 충분해, 맨날 15분 뒤라고 하잖아.
 
 111. KAIO: Hoje eu voltei pontualmente, só que o avião atrasou duas horas, e a culpa foi do tráfego aéreo e da minha vontade imensa de chegar numa noite com sopa. Me perdoa, professora?
-     카이우: 오늘은 정시에 돌아왔는데 비행기가 두 시간 늦어서 항공 교통 탓이고, 수프 있는 밤에 도착하고 싶은 큰 마음 탓이야. 용서해 줄래, 선생님?
+     카이우: 오늘은 정시에 돌아왔는데 비행기가 두 시간 늦었어, 항공 교통 탓이고 수프 있는 밤에 도착하고 싶은 큰 마음 탓이야. 용서해 줄래, 선생님?
 
 112. LUÍZA: Eu perdoo pela sopa, mas fico com a reclamação sobre a viagem. Amanhã, quando você não estiver esperando, vou te dar uma aula inteira sobre confiança conjugal, com chamada oral e tudo.
      루이자: 수프 건은 용서하지만 여행에 대한 불만은 남겨 둘게. 내일 당신이 방심할 때, 구술 출석 부르기까지 포함해 부부 신뢰에 대한 수업 한 시간을 해 줄 거야.
 
 113. ÍCARO: Gente, eu vou pegar o meu prato e me retirar para a varanda, que esse clima de casal assustador ameaça virar cena de novela. Qualquer coisa me chamem, eu estou do lado da janela.
-     이카루: 여러분, 접시 들고 베란다로 물러날게요, 이 무서운 부부 분위기가 드라마 장면이 되려 해요. 무슨 일 있으면 부르세요, 창가에 있을게요.
+     이카루: 여러분, 접시 들고 베란다로 물러날게, 이 무서운 부부 분위기가 드라마 장면이 되려 해. 무슨 일 있으면 불러, 창가에 있을게.
 
 114. KAIO: Luíza, amanhã eu preciso sair às seis e vai ser um dia pesado. Só queria que você soubesse que, aconteça o que acontecer, eu fiz hoje o que eu achei certo, e isso me deixa dormir em paz.
      카이우: 루이자, 내일 6시에 나가야 하고 힘든 하루가 될 거야. 그냥 알아줬으면 해, 무슨 일이 있든 오늘 나는 옳다고 믿는 걸 했고 그래서 편히 잘 수 있어.
@@ -408,7 +408,7 @@
      타데우: 이미 다 했고 롤케이크 레시피 파일 안에 세 번째 사본까지 만들었어요, 범인이 가장 마지막으로 찾아볼 곳이죠. 세상에, 저 이런 거 잘해요.
 
 126. HELENA: Já estou acordada, rapaz, não precisa me chamar. Li a sua mensagem no celular de reserva e mudei o plano: o encontro com o delegado e com o procurador não é mais amanhã às oito, é às seis e meia, num lugar que eu escolhi agora.
-     엘레나: 벌써 깨어 있어, 부르지 않아도 돼. 예비 휴대폰으로 네 메시지를 읽고 계획을 바꿨어. 수사관과 검사와의 만남은 내일 8시가 아니라 6시 반이고, 방금 내가 고른 곳이야.
+     엘레나: 벌써 깨어 있어요, 부르지 않아도 돼요. 예비 휴대폰으로 메시지를 읽고 계획을 바꿨어요. 수사관과 검사와의 만남은 내일 8시가 아니라 6시 반이고, 방금 제가 고른 곳이에요.
 
 127. KAIO: Seis e meia, entendido. Isso reduz o tempo de preparação dos anexos, doutora, mas eu e o Bruno damos conta se a gente não dormir. Quem era o dono da credencial, o Tadeu já descobriu?
      카이우: 6시 반, 알겠습니다. 첨부 준비 시간이 줄지만 브루누와 제가 안 자면 해낼 수 있어요. 자격 증명 주인이 누구인지 타데우가 이미 알아냈나요?
@@ -417,22 +417,22 @@
      타데우: 아직요, 하지만 사용자 코드와 접속 단말을 적어 뒀어요. 주인이 제 생각대로라면 이 이야기는 공사가 아니라 우리가 본 적 없는 사람들끼리의 체스가 될 거예요.
 
 129. HELENA: Vamos com calma e sem pânico. O que a gente tem é um dossiê completo, uma cadeia de custódia perfeita e gente de confiança numa sala. Se o inimigo tiver pressa, é porque tem medo.
-     엘레나: 침착하고 당황하지 말자. 우리에게 있는 건 완벽한 서류, 흠 없는 증거 보관 기록, 방 안의 믿을 만한 사람들이야. 적이 서두른다면 두려워서야.
+     엘레나: 침착하게, 당황하지 말아요. 우리에게 있는 건 완벽한 서류, 흠 없는 증거 보관 기록, 방 안의 믿을 만한 사람들이에요. 적이 서두른다면 두려워서예요.
 
 130. KAIO: Então a gente entrega antes que ele consiga reagir. A pergunta que me preocupa não é quem tentou abrir a pasta, é quem pode fechar a gaveta do outro lado depois que a gente entregar.
      카이우: 그럼 그가 반응하기 전에 넘기죠. 제가 걱정하는 질문은 누가 폴더를 열려 했느냐가 아니라, 우리가 넘긴 뒤 반대편에서 누가 서랍을 닫을 수 있느냐입니다.
 
 131. HELENA: Eu já pensei nisso e deixei meu pressentimento anotado num papel dentro de um cofre. Mas, Kaio, primeiro entrega, depois a gente descobre quem fecha qual gaveta. Agora traga o Bruno e o café.
-     엘레나: 나도 이미 생각했고 예감을 종이에 적어 금고에 넣어 뒀어. 하지만 카이우, 먼저 전달하고 그다음에 누가 어떤 서랍을 닫는지 알아내자. 이제 브루누와 커피를 가져와.
+     엘레나: 저도 이미 생각했고 예감을 종이에 적어 금고에 넣어 뒀어요. 하지만 카이우, 먼저 전달하고 그다음에 누가 어떤 서랍을 닫는지 알아내요. 이제 브루누와 커피를 가져와요.
 
 132. HELENA: Antes de sair, uma regra de casa: ninguém comenta o acesso com mais ninguém, nem com a família, nem com o padre. Aquilo que não está no relatório não existe até eu mandar existir.
-     엘레나: 나가기 전 집안 규칙 하나. 접속 건은 가족에게도 신부에게도 아무에게도 말하지 마. 보고서에 없는 일은 내가 있게 할 때까지 존재하지 않아.
+     엘레나: 나가기 전 집안 규칙 하나. 접속 건은 가족에게도 신부에게도 아무에게도 말하지 마요. 보고서에 없는 일은 제가 있게 할 때까지 존재하지 않아요.
 
 133. KAIO: Entendido. Eu só peço um favor: se alguma coisa der errado amanhã, a Samira e o Marcos têm que ser avisados antes de qualquer jornal, antes de qualquer juiz. Isso não é negociável.
      카이우: 알겠습니다. 부탁 하나만요. 내일 뭔가 잘못되면 어떤 신문이나 판사보다 먼저 사미라와 마르쿠스에게 알려야 합니다. 이건 협상 대상이 아닙니다.
 
 134. HELENA: Prometo, e você sabe que eu não prometo à toa. Vai pegar o Bruno, que o dossiê não se monta sozinho e o amanhecer não espera ninguém.
-     엘레나: 약속해, 내가 괜히 약속하지 않는 거 알잖아. 브루누를 데려와, 서류는 혼자 만들어지지 않고 새벽은 아무도 기다려 주지 않아.
+     엘레나: 약속해요, 제가 괜히 약속하지 않는 거 알잖아요. 브루누를 데려와요, 서류는 혼자 만들어지지 않고 새벽은 아무도 기다려 주지 않아요.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 사미라가 읽은 이름 호제리우 카마르구 린스(연방 공사 기관 계약국장), 높은 직급 자격 증명으로 한밤에 사건 폴더 접근 시도, 타데우가 만든 숨은 3중 사본, "서랍을 닫는 사람"에 대한 카이우의 우려.

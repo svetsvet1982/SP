@@ -34,11 +34,11 @@
 002. KAIO: Obrigado, dona Raimunda. Hoje eu vou fazer uma rota de verificação, quer dizer, um caminho em que eu pare, volte e mude de direção, pra ver se alguém está me acompanhando. Parece teatro, mas é a forma mais barata de ficar tranquilo.
      카이우: 감사합니다, 하이문다 부인. 오늘은 검증 경로를 돌 거예요. 멈췄다가 돌아오고 방향을 바꾸면서 누가 따라오는지 확인하는 거죠. 연극 같지만 마음 편해지는 가장 싼 방법이에요.
 
-003. NANDO: Bom dia, doutor. Minha tia me disse pra te levar onde o senhor mandar. Só uma coisa, eu não gosto de carro branco, que ontem tinha um parado na rua de trás com o motor ligado, e ninguém dentro fumando.
-     난두: 안녕하세요, 선생님. 이모가 가라는 데로 모시라고 했어요. 한 가지만요, 흰 차는 싫어요. 어제 뒷길에 엔진을 켠 채 서 있었는데 안에서 담배 피우는 사람도 없었거든요.
+003. NANDO: Bom dia, doutor. Minha tia me disse pra te levar onde o senhor mandar. Só uma coisa, eu não gosto de carro branco, que ontem tinha um parado na rua de trás com o motor ligado e um sujeito dentro, fumando.
+     난두: 안녕하세요, 선생님. 이모가 가라는 데로 모시라고 했어요. 한 가지만요, 흰 차는 싫어요. 어제 뒷길에 엔진을 켠 채 서 있었는데 안에서 담배 피우는 사람이 있었거든요.
 
 004. KAIO: Entendi, vamos fazer assim. Você me leva até o portão do mercado, eu entro, atravesso as barracas, saio pela entrada do lado do rio, e você me espera lá, longe de qualquer carro. Se alguém me seguir, a gente vai ver quem sai atrás.
-     카이우: 알겠어요, 이렇게 해요. 시장 정문까지 데려다 주면 내가 들어가 가판대를 가로질러 강 쪽 입구로 나갈 테니, 거기서 어떤 차에서도 먼 곳에 기다려 줘요. 누가 따라오면 누가 뒤따라 나오는지 볼 수 있죠.
+     카이우: 알겠어, 이렇게 하자. 시장 정문까지 데려다 주면 내가 들어가 가판대를 가로질러 강 쪽 입구로 나갈 테니, 거기서 어떤 차와도 먼 곳에서 기다려 줘. 누가 따라오면 누가 뒤따라 나오는지 볼 수 있잖아.
 
 005. NANDO: Fechado, doutor. Eu conheço o mercado como a palma da minha mão, desde menino vendo meu pai descarregar peixe. Vamos nessa, sobe aí, e segura firme que a rua tem buraco.
      난두: 알겠어요, 선생님. 어릴 때부터 아버지가 생선 내리는 걸 봐서 손바닥 보듯 시장을 알아요. 타세요, 꽉 잡으세요, 길에 구멍이 있어요.
@@ -67,7 +67,7 @@
 013. KAIO: Então ele me procurou e não achou. Ótimo, uma pergunta só: você conseguiu ver a placa do carro? Se não, eu entendo, eu não quero que você se arrisque por mim.
      카이우: 그럼 나를 찾다가 못 찾았군. 좋아, 질문 하나만. 번호판 봤어? 못 봤어도 괜찮아, 나 때문에 위험을 감수하길 원치 않아.
 
-014. NANDO: Vi sim, doutor, o último número eu guardei, que é um sete, e as letras começam com "OT". Eu sou de olho vivo, porque quem anda de moto precisa memorizar placa pra não cair em golpe.
+014. NANDO: Vi sim, doutor, o último número eu guardei, que é um sete, e as letras começam com "OT". Eu tenho olho vivo, porque quem anda de moto precisa memorizar placa pra não cair em golpe.
      난두: 봤어요, 선생님, 끝 숫자가 7인 건 기억하고 글자는 "OT"로 시작해요. 눈이 밝아요, 오토바이 타는 사람은 사기 안 당하려면 번호판을 외워야 하거든요.
 
 015. KAIO: Perfeito, anota no meu caderno. E agora me leva até a faculdade de economia, mas dá uma volta pelo bairro do cemitério primeiro. Sem pressa, só pra eu ter certeza de que ninguém mais está atrás da gente.
@@ -81,7 +81,7 @@
      카이우: 다행이네요, 박사님. 길게 돌아왔고 밝은 셔츠 청년은 시장에서 제 흔적을 놓친 것 같아요. 하지만 흰 차 번호판이 "OT"로 시작해 7로 끝나는데 동료에게 넘길게요. 이제 내역을 볼까요?
 
 018. VERA: Vamos. Eu abri os extratos das duas contas de Belém ontem à noite, e vou te mostrar uma coisa que me fez tomar dois cafés seguidos. Olha aqui, a primeira coluna é a data, a segunda é o valor e a terceira é quem autorizou a movimentação.
-     베라: 가죠. 어젯밤에 벨렝의 두 계좌 내역을 열었고, 커피를 연달아 두 잔 마시게 한 걸 보여 드릴게요. 보세요, 첫 열은 날짜, 둘째는 금액, 셋째는 누가 이체를 승인했는지예요.
+     베라: 가죠. 어젯밤에 벨렝의 두 계좌 내역을 열었고, 커피를 연달아 두 잔 마시게 한 걸 보여 줄게요. 보세요, 첫 열은 날짜, 둘째는 금액, 셋째는 누가 이체를 승인했는지예요.
 
 019. KAIO: A terceira coluna tem sempre o mesmo código de usuário, um número de oito dígitos. Não tem nome, só número.
      카이우: 셋째 열에 항상 같은 사용자 코드가 있네요, 여덟 자리 숫자요. 이름은 없고 숫자뿐이고요.
@@ -104,8 +104,8 @@
 025. KAIO: Madeireira. Então o dinheiro do petróleo termina numa madeira. É exatamente a segunda ponta que a minha chefe falou, petróleo de um lado e madeira do outro, e agora a gente tem a ponte entre os dois.
      카이우: 목재 회사라. 그러니까 석유 돈이 목재에서 끝나는군요. 상관이 말한 바로 그 두 번째 끝이에요, 한쪽은 석유 한쪽은 목재, 그리고 이제 둘 사이의 다리를 찾았네요.
 
-026. VERA: Ponte, sim. Mas ponte pra quê? O que pode ser, uma madeireira receber dezoito milhões por serviço que nunca foi prestado? Pra mim, só tem duas explicações. Ou é pagamento por madeira ilegal, que sai com papel falso, ou é lavagem pra dar aparência legal a dinheiro de outra origem.
-     베라: 다리 맞죠. 그런데 무엇을 위한 다리일까요? 목재 회사가 제공되지 않은 서비스로 1,800만 헤알을 받을 이유가 뭘까요? 제게는 설명이 둘뿐이에요. 가짜 서류로 나가는 불법 목재 대금이거나, 다른 출처의 돈을 합법처럼 보이게 하는 세탁이거나요.
+026. VERA: Ponte, sim. Mas ponte pra quê? Por que uma madeireira receberia dezoito milhões por serviço que nunca foi prestado? Pra mim, só tem duas explicações. Ou é pagamento por madeira ilegal, que sai com papel falso, ou é lavagem pra dar aparência legal a dinheiro de outra origem.
+     베라: 다리 맞죠. 그런데 무엇을 위한 다리일까요? 목재 회사가 제공되지도 않은 서비스로 1,800만 헤알을 받을 이유가 뭘까요? 제게는 설명이 둘뿐이에요. 가짜 서류로 나가는 불법 목재 대금이거나, 다른 출처의 돈을 합법처럼 보이게 하는 세탁이거나요.
 
 027. KAIO: Ou os dois. A pessoa que pensou nisso gosta de simetria. A nota fiscal falsa de petróleo gera o caixa, e a madeira falsa gera o papel legal. Ninguém precisa pagar imposto de verdade em lugar nenhum.
      카이우: 아니면 둘 다요. 이걸 생각한 사람은 대칭을 좋아하네요. 가짜 석유 송장이 현금을 만들고 가짜 목재가 합법 서류를 만들죠. 어디서도 진짜 세금을 낼 필요가 없고요.
@@ -126,7 +126,7 @@
      베라: 조카 다비가 있어요, 스물여덟 살 회계사이고 매주 수요일 카시우와 풋살을 해요. 믿을 만하지만 제 피붙이라서 위험에 빠뜨리는 건 안 돼요. 위험이 있으면 지금 거절할게요.
 
 033. KAIO: Doutora, eu também não aceito. A regra é simples: ele leva um convite pra um café, sem nome meu e sem tema de trabalho. Ele não sabe de nada, e se alguém perguntar, ele só passou um recado de um conhecido da tia.
-     카이우: 박사님, 저도 안 받아들입니다. 규칙은 간단해요. 그는 제 이름도 업무 주제도 없이 커피 초대만 전하고, 아무것도 모르며, 누가 물으면 이모 지인의 메시지를 전했을 뿐이라고 하는 겁니다.
+     카이우: 박사님, 저도 용납하지 않습니다. 규칙은 간단해요. 그는 제 이름도 업무 주제도 없이 커피 초대만 전하고, 아무것도 모르며, 누가 물으면 이모 지인의 메시지를 전했을 뿐이라고 하는 겁니다.
 
 034. VERA: Tá certo. Vou ligar pra ele agora, e ele chega aqui em meia hora. Mas antes me promete uma coisa, senhor Medeiros: se alguma coisa der errado, o Davi sai antes de qualquer um de nós. Eu perdi um irmão cedo, e não vou perder um sobrinho por causa de uma planilha.
      베라: 맞아요. 지금 전화하면 30분 뒤 여기 올 거예요. 하지만 먼저 약속해 주세요, 메데이루스 씨. 뭔가 잘못되면 다비가 우리 중 누구보다 먼저 빠져나가요. 저는 일찍 형제를 잃었고 스프레드시트 때문에 조카를 잃지 않을 거예요.
@@ -190,8 +190,8 @@
 053. KAIO: Primeira, fazer só uma pergunta pequena no primeiro dia, e deixar o resto pra quando ele quiser. Segunda, nunca prometer o que eu não posso cumprir, tipo perdão ou emprego. Terceira, sempre deixar uma saída: ele pode levantar e ir embora sem dar explicação. Quarta, tratar o medo dele como informação, não como fraqueza.
      카이우: 첫째, 첫날은 작은 질문 하나만 하고 나머지는 그가 원할 때로 미뤄요. 둘째, 용서나 일자리처럼 지킬 수 없는 약속은 절대 안 해요. 셋째, 늘 빠져나갈 길을 열어 둬요. 설명 없이 일어나서 가도 돼요. 넷째, 그의 두려움을 약점이 아니라 정보로 다뤄요.
 
-054. VERA: Boas regras. Eu acrescento uma quinta, que aprendi em trinta anos de perícia: pergunta pela família dele antes de qualquer outra coisa. Fonte que se sente protegida fala. Fonte que se sente caçada mente, e mente bem.
-     베라: 좋은 규칙이에요. 30년 감정 일을 하며 배운 다섯째를 더할게요. 다른 무엇보다 먼저 그의 가족을 물어봐요. 보호받는다고 느끼는 정보원은 말하고, 쫓긴다고 느끼는 정보원은 거짓말을, 그것도 잘해요.
+054. VERA: Boas regras. Eu acrescento uma quinta, que aprendi em vinte anos de perícia: pergunta pela família dele antes de qualquer outra coisa. Fonte que se sente protegida fala. Fonte que se sente caçada mente, e mente bem.
+     베라: 좋은 규칙이에요. 20년 감정 일을 하며 배운 다섯째를 더할게요. 다른 무엇보다 먼저 그의 가족을 물어봐요. 보호받는다고 느끼는 정보원은 말하고, 쫓긴다고 느끼는 정보원은 거짓말을, 그것도 잘해요.
 
 055. KAIO: Anotado. E o primeiro contato tem que ser leve, quase social, sem meu nome verdadeiro e sem assunto de banco. Por isso eu pensei num convite de café, dito por um conhecido em comum, que é o Davi.
      카이우: 적어 둘게요. 그리고 첫 접촉은 가볍고 거의 사교적이어야 해요. 제 진짜 이름도 은행 얘기도 없이요. 그래서 공통 지인인 다비가 전하는 커피 초대를 생각했어요.
@@ -298,7 +298,7 @@
 088. KAIO: Boa tarde, doutor Cássio. Eu sou o Carlos Medeiros, consultor de São Paulo, e a verdade é que sim, tenho. Mas peço que o senhor me escute até o fim antes de decidir qualquer coisa, e eu prometo jogar limpo.
      카이우: 안녕하세요, 카시우 박사님. 상파울루에서 온 컨설턴트 카를루스 메데이루스이고, 사실 관련이 있습니다. 결정하기 전에 끝까지 들어 주시길 부탁드리고, 정정당당히 하겠다고 약속드립니다.
 
-089. CÁSSIO: Jogar limpo. Hum. Isso quer dizer que alguém já está jogando sujo. Eu peço um café pra mim e um pra você, e a gente fala baixo. Dona Ivone, dois cafés, por favor, bem fortes.
+089. CÁSSIO: Jogar limpo. Hum. Isso quer dizer que alguém já está jogando sujo. Eu peço um café pra mim e um pro senhor, e a gente fala baixo. Dona Ivone, dois cafés, por favor, bem fortes.
      카시우: 정정당당이라. 음. 누군가 이미 더럽게 하고 있다는 뜻이군요. 제 커피와 당신 커피를 주문하고 낮게 이야기하죠. 이본 부인, 커피 두 잔, 아주 진하게 부탁해요.
 
 090. KAIO: Perfeito. Vou ser direto, sem rodeios. Eu estou olhando as contas de duas empresas de Belém que movimentam dinheiro pelo banco do senhor. Não estou aqui pra acusar, estou aqui pra entender como essas contas foram abertas e quem autorizou as movimentações.
@@ -319,7 +319,7 @@
 095. CÁSSIO: Vêm sempre por ligação, sempre na sexta à noite, e sempre alguém diferente fala. Eu recebo um valor, o nome da empresa de destino, e a hora. Um dia eu tentei recusar, e dois dias depois a minha filha de seis anos recebeu um bilhete na escola dizendo "o papai precisa colaborar".
      카시우: 항상 전화로, 항상 금요일 밤에, 항상 다른 사람이 말해요. 금액, 목적지 회사 이름, 시간을 받죠. 하루는 거절하려고 했는데 이틀 뒤 여섯 살 딸이 학교에서 "아빠는 협조해야 해요"라는 쪽지를 받았어요.
 
-096. KAIO: Eu sinto muito, doutor Cássio. Isso é crime, e é o tipo de coisa que a gente precisa proteger o senhor e a sua filha de acontecer de novo. Quem sabe disso além do senhor?
+096. KAIO: Eu sinto muito, doutor Cássio. Isso é crime, e a gente precisa proteger o senhor e a sua filha para que isso não aconteça de novo. Quem sabe disso além do senhor?
      카이우: 정말 유감입니다, 카시우 박사님. 범죄이고, 박사님과 따님이 같은 일을 다시 겪지 않도록 우리가 보호해야 할 종류의 일입니다. 박사님 외에 아는 사람이 있나요?
 
 097. CÁSSIO: Ninguém, nem a minha mulher. Eu estou entre a cruz e a espada, senhor. Se eu denunciar, eu perco o emprego, a casa, talvez mais. Se eu continuar, eu vou preso mais cedo ou mais tarde, e a minha filha cresce com o pai na cadeia. Eu estou com a corda no pescoço.
@@ -337,7 +337,7 @@
 101. CÁSSIO: Pudim da dona Vera. O senhor tem um senso de humor curioso pra quem trabalha com crime. Eu guardo o papel. E, senhor Medeiros, ou qualquer que seja o seu nome, eu só queria dizer que eu não nasci pra isso. Eu fiz a primeira assinatura porque achei que era um favor, e depois não consegui parar.
      카시우: 베라 부인의 푸딩이라. 범죄를 다루는 사람치고 독특한 유머 감각이시군요. 종이는 보관하겠습니다. 그리고 메데이루스 씨, 이름이 뭐든 간에 저는 이런 일에 맞게 태어나지 않았다고 말하고 싶었어요. 호의인 줄 알고 첫 서명을 했는데 그 뒤로 멈출 수 없었어요.
 
-102. KAIO: A gente quase nunca sabe onde começa. O senhor ainda está a tempo de saber onde termina. Vá pra casa, abrace a sua filha e durma, se conseguir. Nos falamos pelo número que eu te dei.
+102. KAIO: A gente quase nunca sabe onde começa. O senhor ainda está a tempo de saber onde termina. Vá pra casa, abrace a sua filha e durma, se conseguir. A gente se fala pelo número que eu te dei.
      카이우: 우리는 시작이 어디인지 거의 모르죠. 박사님은 아직 끝이 어디인지 정할 시간이 있습니다. 집에 가서 따님을 안아 주시고 가능하면 주무세요. 드린 번호로 연락합시다.
 
 ### 장면 8 — 같은 날 오후 5시 30분, 대성당 앞 광장 (카이우와 베라의 짧은 평가)
@@ -353,7 +353,7 @@
 106. KAIO: Concordo totalmente, e vou levar isso pra dona Helena hoje à noite. Existe um programa de proteção pra testemunha, mas leva tempo, e eu não posso prometer nada sem a aprovação dela. O que eu posso fazer é não deixar ele sozinho.
      카이우: 전적으로 동의하고 오늘 밤 엘레나 팀장님께 전하겠습니다. 증인 보호 프로그램이 있지만 시간이 걸리고, 팀장님 승인 없이는 아무것도 약속할 수 없어요. 제가 할 수 있는 건 그를 혼자 두지 않는 겁니다.
 
-107. VERA: Eu aposto que ele vai ligar. Aquele homem tem cara de quem precisa de alguém que fale baixinho e escute. Mas, senhor Medeiros, um aviso: o que ele disse sobre telefones de outras pessoas me soa a uma operação bem montada. Quem faz isso tem estrutura, dinheiro e paciência.
+107. VERA: Eu aposto que ele vai ligar. Aquele homem tem cara de quem precisa de alguém que fale baixinho e escute. Mas, senhor Medeiros, um aviso: o que ele disse sobre telefones de outras pessoas me soa como uma operação bem montada. Quem faz isso tem estrutura, dinheiro e paciência.
      베라: 그가 전화할 거라고 장담해요. 낮게 말하고 들어 주는 사람이 필요한 얼굴이었어요. 하지만 경고하자면, 다른 사람들의 전화에 대한 그의 말은 잘 짜인 작전처럼 들려요. 이런 일을 하는 사람에겐 조직, 돈, 인내가 있어요.
 
 108. KAIO: Eu sei, e é por isso que cada passo precisa ser medido. Eu vou voltar pra pensão por um caminho diferente, e vou passar no correio pra mandar o relatório da noite como a minha chefe pediu. Doutora, obrigado pelo café, pelo sobrinho e pelo pudim imaginário.
@@ -373,13 +373,13 @@
      카이우: 지시는 매주 금요일 밤 전화로 오고 목소리가 바뀌며, 금액, 목적지 회사, 시간만 받는다고 했습니다. 하루 거절하려 했더니 이틀 뒤에 협박이 왔다고도 했고요. 며칠 생각할 시간을 요청했고 본인이 직접 저를 찾겠다는 뜻을 비쳤어요.
 
 113. HELENA: Muito bem. Você agiu como eu esperava, de cabeça fria. Mas eu preciso te dizer uma coisa que o Tadeu acabou de me passar. A locadora de Belém respondeu: o carro branco foi alugado há doze dias, por uma empresa chamada Ferrovia Verde Serviços, com sede em Santarém.
-     엘레나: 아주 잘했어요. 예상대로 냉정하게 행동했네요. 하지만 방금 타데우가 전해 준 것을 알려야 해요. 벨렝 렌터카 회사가 답했어요. 흰 차는 12일 전에 산타렝에 본사를 둔 훼호비아 베르지 서비스라는 회사가 빌렸어요.
+     엘레나: 아주 잘했어요. 예상대로 냉정하게 행동했네요. 하지만 방금 타데우가 전해 준 것을 알려야 해요. 벨렝 렌터카 회사가 답했어요. 흰 차는 12일 전에 산타렝에 본사를 둔 페호비아 베르지 서비스라는 회사가 빌렸어요.
 
 114. KAIO: Santarém, a mesma cidade da filial da Madeireira Rio Claro. Isso fecha mais um lado do triângulo, e não é coincidência. Quer dizer que as pessoas que me seguem trabalham pra mesma estrutura que recebe o dinheiro.
      카이우: 산타렝, 마데이레이라 히우 클라루 지사와 같은 도시네요. 삼각형의 변 하나가 더 닫혔고 우연이 아니에요. 저를 따라다니는 사람들이 돈을 받는 같은 구조를 위해 일한다는 뜻입니다.
 
 115. HELENA: É o que parece, mas não confirma. Eu ainda quero olhar a empresa Ferrovia Verde, e quero entender se tem laço com Anselmo Pires. Agora, outra coisa: o Tadeu viu uma movimentação estranha no sistema de monitoramento marítimo. O MV Estrela Boreal está com o transponder desligado desde terça-feira.
-     엘레나: 그렇게 보이지만 확정은 아니에요. 훼호비아 베르지 회사를 더 들여다보고 안셀무 피르스와 관련이 있는지 알고 싶어요. 그리고 다른 것, 타데우가 해상 감시 시스템에서 이상한 움직임을 봤어요. MV 에스트렐라 보레알의 위치 송신기가 화요일부터 꺼져 있어요.
+     엘레나: 그렇게 보이지만 확정은 아니에요. 페호비아 베르지 회사를 더 들여다보고 안셀무 피르스와 관련이 있는지 알고 싶어요. 그리고 다른 것, 타데우가 해상 감시 시스템에서 이상한 움직임을 봤어요. MV 에스트렐라 보레알의 위치 송신기가 화요일부터 꺼져 있어요.
 
 116. KAIO: O navio apagou a luz. Isso é novo, e isso me preocupa. Um navio que desliga o transponder quer não ser visto, e navio não faz isso à toa. Será que alguém descobriu que a gente estava olhando a nota fiscal dele?
      카이우: 배가 불을 껐군요. 새로운 일이고 걱정됩니다. 위치 송신기를 끄는 배는 보이고 싶지 않은 거고, 이유 없이 그러지 않죠. 우리가 그 배의 송장을 보고 있다는 걸 누군가 알아챈 걸까요?
@@ -397,14 +397,14 @@
      카이우: 완벽히 알겠습니다, 팀장님. 우리 대화를 잊지 않아요. 그리고 카시우의 길을 지원해 주셔서 감사합니다, 그는 기회를 얻을 만한 사람이에요.
 
 ### 장면 10 — 금요일 밤, 하숙집 부엌 (엄마의 전화와 하이문다의 위로)
-121. NEIDE: Meu filho, você comeu? Eu estou ligando porque o Azulão ganhou ontem de três a um, e eu gritei tanto que a dona Cida veio bater na porta pra saber se eu estava passando mal. Ela é evangélica, mas pulou no sofá comigo quando saiu o terceiro gol.
-     네이지: 아들아, 밥은 먹었니? 어제 아주랑이 3대 1로 이겨서 하도 소리를 질러서 시다 부인이 어디 아프냐고 문을 두드렸어. 복음주의 신자인데 세 번째 골이 나오자 나랑 소파에서 뛰었단다.
+121. NEIDE: Meu filho, você comeu? Eu estou ligando porque o Azulão ganhou anteontem de três a um, e eu gritei tanto que a dona Cida veio bater na porta pra saber se eu estava passando mal. Ela é evangélica, mas pulou no sofá comigo quando saiu o terceiro gol.
+     네이지: 아들아, 밥은 먹었니? 그저께 아줄랑이 3대 1로 이겨서 하도 소리를 질러서 시다 부인이 어디 아프냐고 문을 두드렸어. 복음주의 신자인데 세 번째 골이 나오자 나랑 소파에서 뛰었단다.
 
 122. KAIO: Hahaha, que maravilha, mãe, eu queria ter visto isso! O Azulão ganhando e a senhora e a dona Cida pulando no sofá. Foi a melhor notícia da semana, de verdade. Eu comi, sim, e hoje foi tapioca, camarão seco e muita conversa.
-     카이우: 하하하, 멋지네요, 엄마, 직접 보고 싶었어요! 아주랑이 이기고 엄마와 시다 부인이 소파에서 뛰다니. 이번 주 최고의 소식이에요. 먹었어요, 오늘은 타피오카, 말린 새우, 그리고 수다였어요.
+     카이우: 하하하, 멋지네요, 엄마, 직접 보고 싶었어요! 아줄랑이 이기고 엄마와 시다 부인이 소파에서 뛰다니. 이번 주 최고의 소식이에요. 먹었어요, 오늘은 타피오카, 말린 새우, 그리고 수다였어요.
 
 123. NEIDE: Que bom, meu filho, tá magro mas feliz. E o trabalho, tá dando certo? Você tem uma voz cansada, parece que carrega um peso que não é seu. Mãe sabe disso, mesmo de longe.
-     네이지: 잘됐구나, 아들아, 마른 대신 행복하구나. 일은 잘되고 있니? 목소리가 피곤해, 네 것이 아닌 짐을 지고 있는 것 같아. 멀리서도 엄마는 알아.
+     네이지: 잘됐구나, 아들아, 말랐어도 행복하구나. 일은 잘되고 있니? 목소리가 피곤해, 네 것이 아닌 짐을 지고 있는 것 같아. 멀리서도 엄마는 알아.
 
 124. KAIO: Mãe, é só cansaço. Tem gente aqui com problema grande, e eu tô tentando ajudar do jeito que dá. Às vezes cansa, mas é um cansaço bom. A senhora me ensinou que a gente ajuda quem precisa, lembra?
      카이우: 엄마, 그냥 피곤해서예요. 여기 큰 문제를 가진 사람들이 있고 제가 할 수 있는 방식으로 도우려 해요. 때로 지치지만 좋은 피로예요. 도움이 필요한 사람을 도우라고 엄마가 가르쳐 주셨잖아요.
@@ -416,7 +416,7 @@
      카이우: 약속해요, 엄마. 내일 대성당에서 저를 위한 초 하나, 엄마를 위한 초 하나, 시다 부인을 위한 초 하나를 켤게요. 일요일에 전화드릴게요. 푹 주무시고 수요일에 심판에게 너무 소리 지르지 마세요.
 
 127. RAIMUNDA: Ô, meu fi, tá aí na cozinha no escuro? Acende a luz que eu esquento um pedaço de torta de camarão. Eu ouvi você falar com sua mãe, que voz boa de filho! Você tem uma mãe que reza, e isso protege mais que muita coisa.
-     하이문다: 어이구, 젊은이, 부엌에서 깜깜하게 있어요? 불 켜요, 새우 파이 한 조각 데워 줄게요. 어머니와 통화하는 걸 들었는데 아들 목소리가 참 좋아요! 기도하는 어머니가 있으니, 그건 많은 것보다 더 지켜 줘요.
+     하이문다: 어이구, 젊은이, 부엌에서 깜깜하게 있어요? 불 켜요, 새우 파이 한 조각 데워 줄게요. 어머니와 통화하는 걸 들었는데 아들 목소리가 참 좋아요! 기도하는 어머니가 있으니, 그게 웬만한 것보다 더 잘 지켜 줘요.
 
 128. KAIO: Obrigado, dona Raimunda. A senhora me trata como filho, e eu tô aprendendo a aceitar isso. Eu vou aceitar a torta também, mas só um pedacinho, que já jantei.
      카이우: 감사합니다, 하이문다 부인. 저를 아들처럼 대해 주시고 저는 그걸 받아들이는 법을 배우는 중이에요. 파이도 받을게요, 이미 저녁을 먹었으니 아주 조금만요.
@@ -427,8 +427,8 @@
 130. KAIO: Um homem mais velho, de terno cinza e chapéu. A senhora consegue descrever o rosto, a altura, qualquer detalhe? Isso é importante, mas eu não quero que a senhora se arrisque, só me conta o que viu sem querer.
      카이우: 회색 정장에 모자 쓴 나이 든 남자라. 얼굴이나 키, 어떤 특징이라도 설명할 수 있나요? 중요하지만 위험을 감수하시길 원치 않고, 우연히 본 것만 말씀해 주세요.
 
-131. RAIMUNDA: Uns sessenta anos, alto, bigode branco, e um jeito de quem manda. O rapaz falava com a cabeça baixa, como quem recebe bronca. O homem mais velho tirou um papel do bolso, e o rapaz guardou. Eu não ouvi, mas o senhor me pediu pra contar, e é só isso.
-     하이문다: 예순 살쯤에 키가 크고 흰 콧수염에 명령하는 사람 같은 태도였어요. 청년은 야단맞는 사람처럼 고개를 숙이고 말했죠. 나이 든 남자가 주머니에서 종이를 꺼내자 청년이 챙겼어요. 듣지는 못했지만 말해 달라고 하셨고 그게 다예요.
+131. RAIMUNDA: Uns sessenta anos, alto, bigode branco, e um jeito de quem manda. O rapaz falava com a cabeça baixa, como quem recebe bronca. O homem mais velho tirou um papel do bolso, e o rapaz guardou. Eu não ouvi, mas você me pediu pra contar, e é só isso.
+     하이문다: 예순 살쯤에 키가 크고 흰 콧수염에 명령하는 사람 같은 태도였어요. 청년은 야단맞는 사람처럼 고개를 숙이고 말했죠. 나이 든 남자가 주머니에서 종이를 꺼내자 청년이 챙겼어요. 듣지는 못했지만 말해 달라고 했으니 그게 다예요.
 
 132. KAIO: Foi muito útil, dona Raimunda, e agora eu tenho que anotar no meu caderno e passar pro meu pessoal. Mas me promete uma coisa: se o senhor de bigode branco aparecer aqui, a senhora não abre a porta. Chama o seu sobrinho e me avisa.
      카이우: 정말 유용했어요, 하이문다 부인, 이제 수첩에 적어 제 사람들에게 전해야 해요. 하지만 하나 약속해 주세요. 흰 콧수염 남자가 여기 나타나면 문을 열지 마시고 조카를 부르고 저한테 알려 주세요.

@@ -23,9 +23,6 @@
 - **mexer os pauzinhos** — 뒤에서 힘을 써서 일이 되게 하다
 - **cair do céu** — 하늘에서 떨어진 듯 뜻밖에 생기다
 - **cadeia de custódia** — 증거 보관 연쇄
-- **dar uma força** — 거들다, 도와주다
-
-## 대본
 
 ## 대본
 
@@ -35,7 +32,7 @@
      카이우: 와, 덥다! 아침에 브라질리아에서 감정 숙취 2도로 출발했는데 리우에 오니 38도 햇볕이네요. 제 도시에 온 걸 환영해요, 여러분, 이 도시는 늘 더위로 한 대 치며 맞아 주죠.
 
 002. JÚLIA: Eu nunca tinha vindo para cá a trabalho. Estou achando bonito demais para uma missão de caça a traidor. Quem diria que a gente ia procurar um vazamento passando na frente do Pão de Açúcar.
-     줄리아: 리우에 업무로 온 건 처음이에요. 배신자 추적 임무치고는 너무 예뻐요. 팬 지 아수카르 앞을 지나며 유출자를 찾게 될 줄 누가 알았겠어요.
+     줄리아: 리우에 업무로 온 건 처음이에요. 배신자 추적 임무치고는 너무 예뻐요. 팡 지 아수카르 앞을 지나며 유출자를 찾게 될 줄 누가 알았겠어요.
 
 003. TADEU: Bonito, bonito, mas hoje ninguém olha a paisagem, visse? Hoje a gente vira escrivão. Quatro versões do mesmo documento vão sair daqui, e a única coisa que vale mais do que o documento é o registro de quem tocou em cada folha.
      타데우: 예쁘죠, 예쁘지만 오늘은 아무도 풍경을 안 봐요, 아시겠어요? 오늘 우리는 서기가 돼요. 같은 문서의 네 가지 버전이 여기서 나가는데, 문서보다 값진 건 각 장을 누가 만졌는지의 기록뿐이에요.
@@ -59,7 +56,7 @@
      타데우: 그리고 몸으로 배운 건데, 기록을 쓰는 사람과 열쇠를 보관하는 사람은 같으면 안 돼요. 한 사람이 쓰고, 다른 사람이 보관하고, 세 번째가 확인해요. 혼자서는 우리 누구나 연쇄에서 가장 약한 고리예요.
 
 010. JÚLIA: Então a gente é três, e cada um faz um papel diferente. E o documento que a gente vai preparar é o que eu entendi: um memorando falso sobre a transferência de uma fonte, em quatro versões, com um detalhe diferente em cada uma.
-     줄리아: 그럼 우리는 셋이고 각자 다른 역할을 하네요. 그리고 우리가 만들 문서는 제가 이해한 대로, 소식통 이전에 관한 가짜 메모를 네 버전으로 만들고 각각 다른 디테일을 넣는 거죠.
+     줄리아: 그럼 우리는 셋이고 각자 다른 역할을 하네요. 그리고 우리가 만들 문서는 제가 이해한 대로, 정보원 이전에 관한 가짜 메모를 네 버전으로 만들고 각각 다른 디테일을 넣는 거죠.
 
 011. KAIO: Isso, e cada suspeito recebe a sua, sem saber das outras. O que importa agora não é o truque do texto, é provar depois, diante do doutor Fausto, que ninguém trocou um envelope no meio do caminho. Sem registro, a prova não existe.
      카이우: 맞아요, 용의자마다 자기 것만 받고 다른 건 몰라요. 지금 중요한 건 글의 요령이 아니라 나중에 파우스투 박사 앞에서 아무도 도중에 봉투를 바꾸지 않았다는 걸 증명하는 거예요. 기록이 없으면 증거도 없어요.
@@ -116,7 +113,7 @@
      타데우: 이제 핵심 질문, 연쇄를 끊지 않고 어떻게 전달하느냐예요. 줄리아가 같은 시각에 각자 책상에 중립적인 경비실 직원이 봉인된 봉투를 놓고 경비실 영수증이 날짜 증거가 되게 하자고 했어요.
 
 028. KAIO: Perfeito. O funcionário nem sabe o conteúdo, e o Fausto, que não está na lista, autoriza a entrega e assume a custódia dos envelopes e do mapa. Eu vou ligar para a dona Helena e para o Fausto agora, porque sem o aval dos dois a gente não pode nem imprimir uma folha.
-     카이우: 좋아요. 직원은 내용을 모르고, 명단에 없는 파우스투가 전달을 승인하고 봉투와 대응표의 보관 책임을 맡아요. 지금 엘레나 상관님과 파우스투에게 전화할게요, 두 분 승인이 없으면 한 장도 인쇄할 수 없으니까요.
+     카이우: 좋아요. 직원은 내용을 모르고, 명단에 없는 파우스투가 전달을 승인하고 봉투와 대응표의 보관 책임을 맡아요. 지금 엘레나 국장님과 파우스투에게 전화할게요, 두 분 승인이 없으면 한 장도 인쇄할 수 없으니까요.
 
 ### 장면 3 — 같은 아파트, 오후 1시 (엘레나와 파우스투에게 전화로 승인받는다)
 
@@ -124,7 +121,7 @@
      엘레나: 말해, 카이우. 나는 부처로 가는 차 안인데 타데우가 계획 도안을 보냈어. 두 번 읽었는데 결함 하나, 내 버전이 오레스치스 선생 것과 시간만 다르잖아?
 
 030. KAIO: A senhora está certa em parte, dona Helena. As variáveis combinam cidade e dia de um jeito que não repete, mas a hora é só da versão D, e eu ia pedir ao Tadeu para fazer a hora mudar em todas.
-     카이우: 부분적으로 맞으십니다, 엘레나 상관님. 변수는 도시와 요일을 반복 없이 조합하지만 시간은 D에만 있고, 타데우에게 모두 바꾸라고 하려던 참입니다.
+     카이우: 부분적으로 맞으십니다, 엘레나 국장님. 변수는 도시와 요일을 반복 없이 조합하지만 시간은 D에만 있고, 타데우에게 모두 바꾸라고 하려던 참입니다.
 
 031. HELENA: Faz isso. E, Kaio, eu quero que o meu envelope entre no sorteio como qualquer outro. Não aceito tratamento especial, nem para mim, nem para o seu Orestes, nem para você, se for o caso.
      엘레나: 그렇게 해. 그리고 카이우, 내 봉투도 다른 것과 똑같이 추첨에 들어가야 해. 나도, 오레스치스 선생도, 필요하다면 너도 특별 대우는 안 받겠어.
@@ -151,13 +148,13 @@
      엘레나: 파우스투는 엄하지만 공정해. 미나스 여자인 나도 비슷한 규칙이 있어. 증명 못 할 일은 말하지 않고, 말한 일은 증명하는 거야.
 
 039. KAIO: Certo, dona Helena. Eu vou distribuir os envelopes amanhã às nove e meia, e a minha ideia é ficar na rua o dia inteiro, de olho vivo, para ver se alguém se mexe.
-     카이우: 알겠습니다, 엘레나 상관님. 내일 9시 반에 봉투를 배포하고 하루 종일 거리에서 눈을 부릅뜨고 누가 움직이는지 보겠습니다.
+     카이우: 알겠습니다, 엘레나 국장님. 내일 9시 반에 봉투를 배포하고 하루 종일 거리에서 눈을 부릅뜨고 누가 움직이는지 보겠습니다.
 
-040. HELENA: E não esquece a parte pessoal, Kaio: você tem um almoço em Tijuca marcado, não tem? A tua mãe me ligou ontem querendo saber se você estava comendo. Esse telefonema eu não esperava.
+040. HELENA: E não esquece a parte pessoal, Kaio: você tem um almoço em Tijuca marcado, não tem? A sua mãe me ligou ontem querendo saber se você estava comendo. Esse telefonema eu não esperava.
      엘레나: 개인적인 부분도 잊지 마, 카이우. 치주카에서 점심 약속이 있지? 어제 네 어머니가 전화하셔서 네가 먹고 있는지 물으셨어. 그 전화는 예상 못 했네.
 
 041. KAIO: A minha mãe ligou para a senhora?! Eu juro que não passei o número, dona Helena. Aquela mulher é a melhor agente da família, e eu nunca vou saber como ela consegue.
-     카이우: 제 어머니가 상관님께 전화하셨다고요?! 번호는 제가 안 알려 드렸다고 맹세합니다, 엘레나 상관님. 그분이 우리 가족 최고의 요원인데 어떻게 하시는지 저는 영영 모를 겁니다.
+     카이우: 제 어머니가 국장님께 전화하셨다고요?! 번호는 제가 안 알려 드렸다고 맹세합니다, 엘레나 국장님. 그분이 우리 가족 최고의 요원인데 어떻게 하시는지 저는 영영 모를 겁니다.
 
 ### 장면 4 — 치주카 네이지의 집, 오후 2시 (일요일식 점심, 축구·종교·정치 수다)
 
@@ -171,7 +168,7 @@
      네이지: 안 돼, 넌 손님이야! 앉아, 알미르 씨가 곧 올 거야. 자기 TV가 고장 나서 나랑 경기 보러 오는데 받아 줬지, 이웃은 서로 도와야지, 안 그러니? 손 하나가 다른 손의 급한 일을 해결해 주는 거야.
 
 045. KAIO: O Tijuca Atlético joga hoje contra quem? Eu perdi até o calendário, mãe, o último jogo que vi inteiro foi o do domingo retrasado.
-     카이우: 오늘 티주카 아틀레치쿠는 누구랑 해요? 일정도 놓쳤어요, 엄마, 제가 끝까지 본 마지막 경기는 지지난 일요일이에요.
+     카이우: 오늘 치주카 아틀레치쿠는 누구랑 해요? 일정도 놓쳤어요, 엄마, 제가 끝까지 본 마지막 경기는 지지난 일요일이에요.
 
 046. NEIDE: Contra o Bangu, e o Almir diz que a gente ganha de três. Mas ele é um falador, fala pelos cotovelos, e acerta placar tanto quanto eu acerto bingo. Ele também é fanático, vai ao jogo com camisa e tudo, coitado.
      네이지: 방구와 하는데 알미르 씨는 3 대 0으로 이긴다고 해. 그런데 그 양반은 쉴 새 없이 떠드는데 점수 맞히는 건 내가 빙고 맞히는 정도야. 열광적이라 유니폼까지 입고 경기장에 가, 불쌍하게도.
@@ -180,7 +177,7 @@
      카이우: 좋아요, 엄마. 하나만 말씀드릴게요. 오늘 결과는 제게 하늘에서 떨어진 선물일 수 있어요, 단순한 기쁨이 정말 필요하고 아줄랑의 승리가 한 주를 구해 줄 테니까요.
 
 048. KAIO: Tá certo, mas se o time ganha, o Almir vai se achar o profeta do bairro, e a gente vai ter que ouvir ele a semana inteira no elevador. Vai ser pior do que perder.
-     카이우: 맞아요, 그런데 팀이 이기면 알미르 씨가 동네 예언자인 줄 알고 우리는 일주일 내내 엘리베이터에서 들어야 해요. 지는 것보다 나빠요.
+     카이우: 맞아요, 그런데 팀이 이기면 알미르 씨가 동네 예언자라도 된 줄 알 테고 우리는 일주일 내내 엘리베이터에서 들어야 해요. 지는 것보다 나빠요.
 
 049. NEIDE: Ai, não fala assim dele. Ele é bom homem, vai à missa, ajuda a limpar a igreja. Aliás, domingo passado o padre falou uma coisa linda no sermão: que a verdade, quando é dita com amor, nunca machuca de verdade.
      네이지: 아이, 그분 그렇게 말하지 마. 좋은 사람이고 미사에도 가고 성당 청소도 돕잖니. 그런데 지난 일요일에 신부님이 강론에서 아름다운 말씀을 하셨어. 진실이 사랑으로 말해지면 결코 진짜로 아프게 하지 않는다고.
@@ -210,7 +207,7 @@
      네이지: 그가 자신 있다고, 정부는 난장판이라고 했어. 그리고 농담까지 했단다. "정치인은 강도 없는 곳에 다리를 약속하고, 국민은 강이 나타나야 알게 된다."
 
 058. KAIO: Eu ouvi essa antes: o prefeito prometeu um metrô até a Barra e entregou uma maquete bonita num shopping. O pessoal só se anima porque a maquete tem arvorezinha de plástico.
-     카이우: 그 얘기 들었어요. 시장이 바하까지 지하철을 약속하고 쇼핑몰에 예쁜 모형을 만들어 놨죠. 사람들은 모형에 플라스틱 나무가 있어서 신나는 거예요.
+     카이우: 그 얘기 들었어요. 시장이 바하까지 지하철을 약속하고 쇼핑몰에 예쁜 모형을 세워 놨죠. 사람들은 모형에 플라스틱 나무가 있어서 신나는 거예요.
 
 059. KAIO: Essa é boa, seu Almir. A versão carioca é: "Prometeu a ponte, entregou o barquinho, e o barquinho furou". Depois que o jogo acabar, o senhor me conta qual dos dois é pior, o goleiro ou o prefeito.
      카이우: 그거 좋네요, 알미르 씨. 카리오카 버전은 "다리를 약속하고 작은 배를 줬는데 배에 구멍이 났다"예요. 경기 끝나면 골키퍼와 시장 중 누가 더 나쁜지 알려 주세요.
@@ -218,13 +215,13 @@
 ### 장면 5 — 치주카의 동네 바, 오후 6시 (자이르 씨의 바에서 타데우와 만난다)
 
 060. JAIR: Olha quem voltou! Kaio Mendonça, o filho pródigo da Tijuca! Senta aí, mermão, que hoje o chope é por conta da casa. Seu time perdeu, mas pelo menos o goleiro não fez gol contra.
-     자이르: 누가 돌아왔나 보세요! 카이우 멘돈사, 치주카의 탕아! 앉아, 친구, 오늘 생맥주는 가게 서비스야. 네 팀은 졌지만 적어도 골키퍼가 자책골은 안 넣었어.
+     자이르: 누가 돌아왔나 좀 봐! 카이우 멘돈사, 치주카의 탕아! 앉아, 친구, 오늘 생맥주는 가게 서비스야. 네 팀은 졌지만 적어도 골키퍼가 자책골은 안 넣었어.
 
 061. KAIO: Seu Jair, o senhor sabe que eu só volto aqui quando a vida está pesada, né? A casa dos nossos pais é refúgio, mas o bar do bairro é confessionário, e o senhor é o padre que serve cerveja.
      카이우: 자이르 씨, 제가 삶이 무거울 때만 여기 오는 거 아시죠? 부모님 집은 피난처지만 동네 바는 고해소이고, 맥주 따라 주는 신부님이 사장님이세요.
 
-062. KAIO: Seu Jair, o senhor continua o mesmo! Eu passei aqui a infância toda esperando o senhor me dar uma coxinha fiado, e a minha dívida já deve ter virado patrimônio histórico.
-     카이우: 자이르 씨, 여전하시네요! 어린 시절 내내 여기서 코싱냐 외상을 기다렸는데, 제 빚은 이미 역사 유산이 됐겠어요.
+062. KAIO: O senhor continua o mesmo, hein! Eu passei aqui a infância toda esperando o senhor me dar uma coxinha fiado, e a minha dívida já deve ter virado patrimônio histórico.
+     카이우: 여전하시네요, 정말! 어린 시절 내내 여기서 코싱냐 외상을 기다렸는데, 제 빚은 이미 역사 유산이 됐겠어요.
 
 063. JAIR: Dívida prescrita, rapaz! A coxinha eu perdoei faz tempo, só falta você me contar quem é esse amigo de sotaque esquisito. Pernambucano, né? Eu escuto de longe.
      자이르: 시효 지났어, 젊은이! 코싱냐는 오래전에 용서했고, 이 억양 이상한 친구가 누군지만 말해 줘. 페르남부쿠 사람이지? 멀리서도 들려.
@@ -239,7 +236,7 @@
      자이르: 네가 아직 이 바에 다니는지, 이 동네에 어머니가 살아 계신지 물었어. 그런 이름 모른다, 여기엔 유니폼 입은 카이우만 있다고 했지. 자랑스럽게 거짓말했다, 젊은이.
 
 067. TADEU: Pernambucano com muito orgulho, seu Jair, e arretado de feliz de conhecer a famosa coxinha. Mas eu fiquei sabendo que o goleiro do Tijuca faz mais gol contra do que o Brasil faz reforma política.
-     타데우: 페르남부쿠 사람인 게 매우 자랑스럽습니다, 자이르 씨, 그 유명한 코싱냐를 알게 돼 너무 기쁩니다. 그런데 티주카 골키퍼가 자책골을 브라질이 정치 개혁을 하는 것보다 더 많이 한다던데요.
+     타데우: 페르남부쿠 사람인 게 매우 자랑스럽습니다, 자이르 씨, 그 유명한 코싱냐를 알게 돼 너무 기쁩니다. 그런데 치주카 골키퍼가 자책골 넣는 횟수가 브라질이 정치 개혁을 하는 횟수보다 많다던데요.
 
 068. JAIR: Ha ha ha! Esse é bom! Esse nordestino já nasceu com humor, mermão. Fica à vontade, que eu vou buscar a porção de pastel, e se quiserem conversa de segredo, a mesa do fundo está vazia.
      자이르: 하하하! 그거 좋다! 이 북동부 친구는 유머를 갖고 태어났네, 친구. 편히 있어, 파스텔 한 접시 가져올게, 비밀 얘기를 하려면 안쪽 테이블이 비었어.
@@ -271,13 +268,13 @@
 ### 장면 6 — 보타포구 아파트, 이튿날 아침 8시 (봉투 추첨과 보관 연쇄)
 
 077. JÚLIA: Tá, eu vou ler a lista de conferência em voz alta, e vocês dois fecham os olhos quando eu anotar. Primeiro: quatro envelopes lacrados, marcados A, B, C, D, com a folha correspondente dentro. Conferido?
-     줄리아: 좋아요, 점검표를 소리 내어 읽을 테니 제가 메모할 때 두 분은 눈을 감아요. 첫째, A, B, C, D로 표시한 봉인 봉투 네 개에 해당 문서가 들어 있다. 확인됐나요?
+     줄리아: 좋아요, 점검표를 소리 내어 읽을 테니 제가 메모할 때 두 분은 눈을 감아요. 첫째, A, B, C, D로 표시한 봉인 봉투 네 개에 해당 문서가 들어 있어요. 확인됐나요?
 
 078. TADEU: Conferido. Eu juro pelo meu cuscuz que as quatro folhas são diferentes só nos detalhes combinados, e que nenhuma tem marca a mais. Confere de novo, que não custa.
      타데우: 확인했어요. 제 쿠스쿠스를 걸고 맹세하는데 네 장은 합의한 디테일만 다르고 추가 표식은 없어요. 한 번 더 확인해요, 손해 볼 게 없으니까.
 
 079. JÚLIA: Segundo: jogo o dado quatro vezes, sem repetir. O resultado decide quem recebe o A, o B, o C e o D, entre a dona Helena, o Tadeu, eu mesma e o seu Orestes. Caramba, eu estou nesta lista também.
-     줄리아: 둘째, 주사위를 네 번 던지되 반복 없이. 결과가 엘레나 상관님, 타데우, 저, 오레스치스 선생님 사이에서 누가 A, B, C, D를 받을지 정해요. 세상에, 저도 이 명단에 있네요.
+     줄리아: 둘째, 주사위를 네 번 던지되 반복 없이. 결과가 엘레나 국장님, 타데우, 저, 오레스치스 선생님 사이에서 누가 A, B, C, D를 받을지 정해요. 세상에, 저도 이 명단에 있네요.
 
 080. KAIO: Isso mesmo, Júlia. E é o que torna o teste honesto: quem sorteia também é suspeito. Se você tremer, tá tudo bem, tremer é humano, só não pode deixar cair o dado pela janela.
      카이우: 맞아요, 줄리아. 그래서 시험이 정직해져요. 추첨하는 사람도 용의자니까요. 떨어도 괜찮아요, 사람이니까요, 다만 주사위를 창밖으로 떨어뜨리면 안 돼요.
@@ -344,10 +341,10 @@
      줄리아: 타데우, 잠이 안 와요. 우리가 존경하는 네 사람, 그중 한 명은 제 상관인데, 그들에게 거짓말을 했고 그걸 커피 마시러 가는 사람의 미소로 했다는 생각이 계속 들어요.
 
 100. TADEU: É o preço da profissão, Júlia. Mas não é mentira de maldade, é mentira de método. A dona Helena mesma aprovou, e ela disse que o envelope dela entrava no sorteio. Quem tem consciência limpa não tem medo do canário.
-     타데우: 직업의 대가예요, 줄리아. 하지만 악의의 거짓말이 아니라 방법의 거짓말이에요. 엘레나 상관님이 직접 승인했고 자기 봉투도 추첨에 넣으라고 했죠. 양심이 깨끗한 사람은 카나리를 두려워하지 않아요.
+     타데우: 직업의 대가예요, 줄리아. 하지만 악의의 거짓말이 아니라 방법의 거짓말이에요. 엘레나 국장님이 직접 승인했고 자기 봉투도 추첨에 넣으라고 했죠. 양심이 깨끗한 사람은 카나리를 두려워하지 않아요.
 
 101. JÚLIA: E se o vazamento vier da dona Helena? Eu ficaria destruída. Ela me recebeu, me deu a primeira missão, me ensinou a escrever relatório, e me chamou de "minha menina" no primeiro dia.
-     줄리아: 누설이 엘레나 상관님에게서 나오면요? 무너질 거예요. 저를 받아 주고 첫 임무를 주고 보고서 쓰는 법을 가르쳤고 첫날 "우리 아가"라고 불렀어요.
+     줄리아: 누설이 엘레나 국장님에게서 나오면요? 무너질 거예요. 저를 받아 주고 첫 임무를 주고 보고서 쓰는 법을 가르쳤고 첫날 "우리 아가"라고 불렀어요.
 
 102. TADEU: Se vier dela, a gente passa mal junto, e depois a gente trabalha. Mas eu duvido, de verdade. O que eu sinto é que o ar da agência anda pesado há meses, desde que mudaram a política de acesso ao arquivo.
      타데우: 그분에게서 나오면 함께 속상해하고 그다음에 일해요. 하지만 정말 의심스러워요. 제 느낌은 아카이브 접근 정책이 바뀐 뒤 몇 달째 조직 공기가 무거웠다는 거예요.
@@ -356,7 +353,7 @@
      줄리아: 저는 이제 막 와서 그 무게를 못 느껴요. 하지만 유리 집을 등에 지고 모두를 보호하려는 카이우의 무게는 느껴요. 이번엔 누가 그 대신 책임을 져 줘야 해요.
 
 104. TADEU: Ninguém deveria pagar o pato, mas a vida é assim, a conta chega para o mais responsável. Vem, vamos tomar um café forte e vigiar o canal. Se o canário cantar, eu quero estar acordado.
-     타데우: 아무도 대신 벌받아선 안 되지만 인생이 그래서, 청구서는 가장 책임감 있는 사람에게 와요. 와요, 진한 커피 마시고 채널을 지켜봐요. 카나리가 노래하면 깨어 있고 싶어요.
+     타데우: 아무도 대신 벌받아선 안 되지만 인생이 그래서, 청구서는 가장 책임감 있는 사람에게 와요. 이리 와요, 진한 커피 마시고 채널을 지켜봐요. 카나리가 노래하면 깨어 있고 싶어요.
 
 105. JÚLIA: Que canal é esse? Eu pensei que a gente só ia esperar uma ligação do Fausto.
      줄리아: 무슨 채널이에요? 우린 파우스투의 전화만 기다리는 줄 알았어요.
@@ -368,10 +365,10 @@
      타데우: 공개 출처와 이미 감시하던 메시지 서비스를 감시하는 모니터를 만들었어요. 단어 목록은 니테로이, 페트로폴리스, 카르톨라, 금요일, 토요일. 함정의 조각이 나타나면 제 휴대폰에서 경보가 울려요.
 
 108. JÚLIA: Isso é legal, e é legal no sentido da lei, né? A gente tem autorização para vigiar esse canal?
-     줄리아: 그거 좋네요, 법적으로도 적법한 거죠? 이 채널을 감시할 권한이 있어요?
+     줄리아: 그거 멋지네요, 법적으로도 문제없는 거죠? 이 채널을 감시할 권한이 있어요?
 
 109. TADEU: Tem, e a assessoria jurídica da agência assinou ontem à noite. Eu sou meio doido, mas não sou irresponsável, Júlia. A gente trabalha no limite, nunca para fora dele.
-     타데우: 있어요, 그리고 마를레니... 아니, 기관 법률 지원이 어젯밤 서명했어요. 저는 좀 미쳤지만 무책임하진 않아요, 줄리아. 한계선에서 일하지만 그 바깥으로 나가지 않아요.
+     타데우: 있어요, 기관 법률 자문실이 어젯밤 서명했어요. 저는 좀 미쳤지만 무책임하진 않아요, 줄리아. 한계선에서 일하지만 그 바깥으로 나가지 않아요.
 
 ### 장면 9 — 보타포구 아파트, 이튿날 아침 7시 (카나리가 노래한다)
 
@@ -397,7 +394,7 @@
      카이우: 그럼 추적하되 어부의 인내심으로 해. 서둘러 줄을 당기면 물고기가 낚싯바늘을 보고 사라져. 오늘 하루가 있고 비행기는 밤이야.
 
 117. KAIO: Nada de ligar para ninguém dentro da agência ainda. A gente só fala com a dona Helena e com o Fausto, por linha segura. Nem uma palavra para o seu Orestes, nem por gentileza.
-     카이우: 아직 기관 내부 누구에게도 전화하지 마. 엘레나 상관님과 파우스투에게만 보안 회선으로 말해. 오레스치스 선생님께는 한 마디도, 호의로라도 하지 마.
+     카이우: 아직 기관 내부 누구에게도 전화하지 마. 엘레나 국장님과 파우스투에게만 보안 회선으로 말해. 오레스치스 선생님께는 한 마디도, 호의로라도 하지 마.
 
 118. JÚLIA: Eu estou sentindo um frio na barriga. Se o vazamento já bateu na Inglaterra, a gente não está falando mais de uma casa de vidro brasileira. Está virando um problema internacional.
      줄리아: 뱃속이 서늘해요. 누설이 이미 영국에 닿았다면 브라질 유리 집 얘기가 아니에요. 국제 문제가 되고 있어요.
@@ -420,7 +417,7 @@
      엘레나: 카이우, 타데우가 이미 암호 메시지로 알려 줬어. 충격이지만 놀랍진 않아. 계획이 근본적으로 바뀌고, 한 번도 끊지 않고 내 말을 들어 줘야 해.
 
 124. KAIO: Pode falar, dona Helena. Eu estou ouvindo e a Júlia está anotando. O Tadeu está montando o rastreio, e o fone está no viva-voz só com a gente aqui.
-     카이우: 말씀하세요, 엘레나 상관님. 듣고 있고 줄리아가 적고 있습니다. 타데우가 추적을 준비 중이고 스피커폰에는 우리뿐입니다.
+     카이우: 말씀하세요, 엘레나 국장님. 듣고 있고 줄리아가 적고 있습니다. 타데우가 추적을 준비 중이고 스피커폰에는 우리뿐입니다.
 
 125. HELENA: Primeiro: a Maggie Holloway, a nossa ligação em Londres, já foi informada, e ela está pronta para receber você e a Júlia amanhã cedo. O voo sai do Galeão hoje às vinte e duas horas, com conexão em Lisboa.
      엘레나: 첫째, 런던 연락관 매기 홀러웨이가 이미 연락받았고 내일 아침 일찍 너와 줄리아를 맞을 준비가 됐어. 비행기는 오늘 22시에 갈레앙에서 리스본 경유로 떠나.
@@ -432,13 +429,13 @@
      카이우: 제가 착륙할 때까지 기다렸다가 누구인지 말씀하신다는 건가요? 시험을 지키는 방법인가요, 아니면 제가 너무 일찍 답을 아는 걸 막으려는 건가요?
 
 128. FAUSTO: As duas coisas, Mendonça. Se o senhor souber agora, pode agir por impulso, e a pessoa que quebrou a confiança merece ser tratada com método, não com raiva. Eu abro o envelope na sua frente, por vídeo, em Londres.
-     파우스투: 둘 다입니다, 멘돈사. 지금 알면 충동적으로 행동할 수 있고 신뢰를 깬 사람은 분노가 아닌 방법으로 대해져야 합니다. 런던에서 당신 앞에서 화상으로 봉투를 열겠습니다.
+     파우스투: 둘 다입니다, 멘돈사. 지금 알면 충동적으로 행동할 수 있고 신뢰를 깬 사람은 분노가 아니라 방법으로 대해야 합니다. 런던에서 당신 앞에서 화상으로 봉투를 열겠습니다.
 
 129. HELENA: E tem mais uma coisa, Kaio. Eu não vou dizer o que eu desconfio, porque se eu estiver errada, eu destruo uma pessoa. Mas guarda isto: a Maggie pediu especificamente que você viesse, e ela sabe de algo que ainda não compartilhou.
      엘레나: 그리고 하나 더, 카이우. 내가 뭘 의심하는지는 말하지 않겠어, 틀리면 한 사람을 파괴하게 되니까. 하지만 이것만 기억해. 매기가 특별히 네가 오라고 했고 아직 공유하지 않은 걸 알고 있어.
 
 130. KAIO: Entendido, dona Helena. Eu vou, e vou com a cabeça fria. Só peço que a Luíza seja avisada por um canal seguro, porque eu não quero que ela descubra por telefone comum que eu estou indo para a Inglaterra.
-     카이우: 알겠습니다, 엘레나 상관님. 가겠고 냉정하게 가겠습니다. 루이자에게 안전한 경로로 알려 주세요, 평범한 전화로 제가 영국에 간다는 걸 알게 하고 싶지 않습니다.
+     카이우: 알겠습니다, 엘레나 국장님. 가겠고 냉정하게 가겠습니다. 루이자에게 안전한 경로로 알려 주세요, 평범한 전화로 제가 영국에 간다는 걸 알게 하고 싶지 않습니다.
 
 131. HELENA: Eu mesma falo com ela, pessoalmente, e levo um bolo de fubá, que ela gosta. Agora arruma a mala, Kaio, e leva um casaco, porque Londres em dezembro não perdoa carioca de bermuda.
      엘레나: 내가 직접 만나서 말하고 그 애가 좋아하는 옥수수 케이크를 가져갈게. 이제 짐 싸, 카이우, 외투 챙겨. 12월 런던은 반바지 입은 카리오카를 봐주지 않아.

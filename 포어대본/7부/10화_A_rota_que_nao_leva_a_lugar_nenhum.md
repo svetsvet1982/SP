@@ -26,7 +26,7 @@
 
 ## 대본
 
-### 장면 1 — 산타크루스 호텔 방, 아침 (카이우가 헬레나와 보안 통화로 상황을 정리한다)
+### 장면 1 — 산타크루스 호텔 방, 아침 (카이우가 엘레나와 보안 통화로 상황을 정리한다)
 001. KAIO: Bom dia, chefe. Estou na linha segura desde as sete, o ruído da ventoinha ajuda a cobrir a voz, e hoje o cabo do telefone está limpo, o Tadeu verificou ontem à noite.
      카이우: 좋은 아침입니다, 팀장님. 일곱 시부터 보안 회선에 있습니다. 선풍기 소음이 목소리를 가려 주고, 어제 밤에 타데우가 점검해서 오늘은 회선이 깨끗합니다.
 
@@ -94,7 +94,7 @@
 022. KAIO: Esse é o tio Jorge clássico, quer rua lisa e bolso limpo ao mesmo tempo. Eu falo que político bom é igual jogador do Tijuca Atlético, todo mundo acha que existe, mas ninguém viu.
      카이우: 전형적인 조르지 삼촌이네요. 매끈한 길과 깨끗한 주머니를 동시에 원하죠. 좋은 정치인은 치주카 아틀레치쿠 선수 같다고 말해요. 다들 있다고 믿는데 본 사람은 없다고요.
 
-023. NEIDE: Que maldade com o Azulão! Domingo passado eles empataram com um gol de pênalti no final, e o teu pai, que Deus o tenha, teria dito que o juiz era parente do goleiro.
+023. NEIDE: Que maldade com o Azulão! Domingo passado eles empataram com um gol de pênalti no final, e o seu pai, que Deus o tenha, teria dito que o juiz era parente do goleiro.
      네이지: 아줄랑한테 너무하네! 지난 일요일엔 막판 페널티킥 골로 비겼어. 네 아버지가 살아 계셨다면 심판이 골키퍼 친척이라고 했을 거야.
 
 024. KAIO: Ele falava isso até quando a gente ganhava. Mãe, preciso desligar, tenho uma reunião de trabalho com um comprador de máquinas, coisa de comércio exterior, a senhora sabe como é.
@@ -113,8 +113,8 @@
 028. TADEU: Vou explicar do jeito mais simples, que eu sou professor nato. Fonte não é caixa eletrônico, é pessoa. A gente começa perguntando por que ele fala: dinheiro, medo, orgulho ou amor. Se você não sabe o motivo, não sabe o que ele vai fazer quando a coisa esquentar.
      타데우: 가장 쉽게 설명할게, 난 타고난 선생이거든. 정보원은 현금인출기가 아니라 사람이야. 먼저 그가 왜 말하는지 물어야 해. 돈, 두려움, 자존심, 사랑. 동기를 모르면 상황이 뜨거워졌을 때 그가 뭘 할지 몰라.
 
-029. KAIO: No caso do Wilmer, a filha. Valentina, onze anos, escola cara e uma dívida com gente que não manda carta de cobrança. A Camila disse que ele tem dinheiro na cabeça, mas o motivo de verdade é o medo de a menina pagar a conta.
-     카이우: 윌메르의 경우는 딸이야. 열한 살 발렌티나, 비싼 학교, 그리고 독촉장을 안 보내는 사람들에게 진 빚. 카밀라는 그가 돈을 생각한다고 했지만 진짜 동기는 딸이 대신 값을 치를까 두려운 거야.
+029. KAIO: No caso do Wilmer, a filha. A Esperanza vai nascer em breve, o parto é caro e ele tem uma dívida com gente que não manda carta de cobrança. A Camila disse que ele tem dinheiro na cabeça, mas o motivo de verdade é o medo de a menina pagar a conta.
+     카이우: 윌메르의 경우는 딸이야. 곧 태어날 에스페란사, 비싼 출산 비용, 그리고 독촉장을 안 보내는 사람들에게 진 빚. 카밀라는 그가 돈을 생각한다고 했지만 진짜 동기는 딸이 대신 값을 치를까 두려운 거야.
 
 030. TADEU: Perfeito, então a regra número um é nunca prometer o que você não entrega. Se você disser "a gente protege a sua filha" e não conseguir, ele não perde só a confiança, perde a cabeça e começa a falar com outras pessoas.
      타데우: 완벽해, 그럼 첫째 규칙은 지키지 못할 약속은 절대 안 하는 거야. "딸을 보호해 주겠다"고 말해 놓고 못 지키면 그는 신뢰만 잃는 게 아니라 정신을 놓고 다른 사람들과 말하기 시작해.
@@ -217,8 +217,8 @@
 062. CHICO: [em espanhol] Ja, ja, ja, entonces somos hermanos de sufrimiento. Mi hijo dice que el fútbol es una religión, pero yo le digo que la religión por lo menos promete cielo, el fútbol solo promete domingo.
      치쿠: [스페인어] 하하하, 그럼 고난의 형제군요. 제 아들은 축구가 종교라는데, 종교는 적어도 천국을 약속하지만 축구는 일요일만 약속한다고 말해 줘요.
 
-063. KAIO: Essa eu vou roubar para contar na minha mãe, ela vai amar. Ela vai à missa todo dia e ainda reclama do pênalti no domingo, então já tem religião nos dois lados da vida.
-     카이우: 이건 훔쳐서 어머니께 말해 줄래요, 좋아하실 거예요. 매일 미사에 가시면서도 일요일 페널티킥에 불평하시니 삶의 양쪽에 종교가 있는 셈이죠.
+063. KAIO: Essa eu vou roubar para contar pra minha mãe, ela vai amar. Ela vai à missa todo dia e ainda reclama do pênalti no domingo, então já tem religião nos dois lados da vida.
+     카이우: 이건 훔쳐서 어머니께 말씀드려야겠어요, 좋아하실 거예요. 매일 미사에 가시면서도 일요일 페널티킥에 불평하시니 삶의 양쪽에 종교가 있는 셈이죠.
 
 064. CHICO: [em espanhol] Llegamos, patrón, son veinte bolivianos. Y le recomiendo el café de doña Lupe en la esquina, el mejor cafecito del barrio, aunque la dueña habla más que radio de taxi.
      치쿠: [스페인어] 도착했어요, 사장님, 20볼리비아노입니다. 모퉁이 루페 부인네 커피를 추천해요, 동네 최고인데 주인이 택시 라디오보다 말이 많아요.
@@ -230,8 +230,8 @@
      치쿠: [스페인어] 치쿠입니다, 도와드릴 일 있으면요. 그리고 "vos"라고 불러 주면 젊어진 기분이에요. 사업 잘 되길 바라요, 형제.
 
 ### 장면 6 — 구 공항 옆 카페, 오후 네 시 (윌메르와 카페에서 다시 마주 앉다)
-067. WILMER: Então o senhor é o Mendonça, o comprador de Goiás? No mercado e na sala alugada eu conheci outro nome, mas aqui todo mundo tem dois, então não reclamo. Continue me chamando de Choque, como todo mundo desde os tempos da escola de aviação.
-     윌메르: 그러니까 고이아스에서 온 구매자 멘돈사 씨군요? 시장과 임대 사무실에서는 다른 이름을 들었지만 여기선 다들 이름이 둘이니 불평은 안 해요. 계속 초케라고 부르세요, 항공 학교 시절부터 다들 그렇게 불러요.
+067. WILMER: Então o senhor é o Moreira, o comprador de Goiás? No mercado e na sala alugada eu conheci outro nome, mas aqui todo mundo tem dois, então não reclamo. Continue me chamando de Choque, como todo mundo desde os tempos da escola de aviação.
+     윌메르: 그러니까 고이아스에서 온 구매자 모레이라 씨군요? 시장과 임대 사무실에서는 다른 이름을 들었지만 여기선 다들 이름이 둘이니 불평은 안 해요. 계속 초케라고 부르세요, 항공 학교 시절부터 다들 그렇게 불러요.
 
 068. KAIO: Bom te rever, Choque. Pode me chamar de Kaio daqui pra frente, e se for mais confortável, eu uso "vos" e você usa "tu" ou "você", do jeito que a língua sair mais natural pra nós dois.
      카이우: 다시 봬서 반가워요, 초케. 이제부터는 카이우라고 불러요. 더 편하면 제가 "vos"를 쓰고 당신은 "tu"나 "você"를 써도 돼요. 둘 다 말이 자연스러운 쪽으로 해요.
@@ -260,8 +260,8 @@
 076. KAIO: Eu entendo a sensação, é como jogar xadrez com alguém que fica atrás de uma cortina. Mas se você me ajudar, talvez a cortina caia, e você sai dessa história com a sua licença de piloto inteira.
      카이우: 그 기분 이해합니다. 커튼 뒤에 있는 사람과 체스를 두는 것 같죠. 하지만 도와주면 커튼이 떨어질 수 있고 당신은 조종사 면허를 지킨 채 이 일에서 빠져나옵니다.
 
-077. WILMER: Licença não enche prato, senhor Kaio. Eu tenho três filhos e um avião velho que bebe mais do que o meu cunhado. O que eu quero é uma garantia de que ninguém vai me procurar depois.
-     윌메르: 면허로 밥상은 못 채워요, 카이우 씨. 저는 아이가 셋이고 처남보다 더 마시는 낡은 비행기가 있어요. 제가 원하는 건 나중에 아무도 저를 찾지 않는다는 보장이에요.
+077. WILMER: Licença não enche prato, senhor Kaio. Eu tenho uma filha a caminho e um avião velho que bebe mais do que o meu cunhado. O que eu quero é uma garantia de que ninguém vai me procurar depois.
+     윌메르: 면허로 밥상은 못 채워요, 카이우 씨. 저는 곧 태어날 딸이 있고 처남보다 더 마시는 낡은 비행기가 있어요. 제가 원하는 건 나중에 아무도 저를 찾지 않는다는 보장이에요.
 
 078. KAIO: Garantia total eu não posso dar, e quem promete isso está mentindo. Mas posso te dizer que existe gente do lado da lei, em Lisboa e aqui, que pode fazer de você uma testemunha protegida, não um réu.
      카이우: 완전한 보장은 드릴 수 없고, 약속하는 사람이 있다면 거짓말쟁이입니다. 하지만 리스본과 이곳에 법의 편에 서서 당신을 피고가 아닌 보호받는 증인으로 만들 수 있는 사람들이 있다고는 말할 수 있어요.
@@ -272,14 +272,14 @@
 080. KAIO: Isso é muito útil, Choque. Você lembra a data dessa ligação, ou o número que apareceu na tela, mesmo que seja só um pedaço dele?
      카이우: 아주 유용한 정보예요, 초케. 그 통화 날짜나 화면에 뜬 번호, 일부라도 기억나나요?
 
-081. WILMER: Foi na terça passada de manhã, e o número começava com trinta e cinco, ou melhor, três, cinco, um, e depois um monte de zeros. Era linha de fora, disso eu tenho certeza, porque deu eco.
+081. WILMER: Foi na terça passada de manhã, e o número começava com três, cinco, um, e depois um monte de zeros. Era linha de fora, disso eu tenho certeza, porque deu eco.
      윌메르: 지난 화요일 아침이었고 번호는 삼, 오, 일로 시작해 영이 잔뜩 이어졌어요. 외국 회선이었고 그건 확실해요, 울림이 있었거든요.
 
 ### 장면 7 — 같은 카페, 오후 (비행 일정과 제안, 윌메르의 망설임)
 082. KAIO: Vamos falar do próximo voo. Você tem alguma data marcada nesta semana, ou o jardineiro ainda não confirmou a janela de saída?
      카이우: 다음 비행 얘기를 하죠. 이번 주에 정해진 날짜가 있나요, 아니면 정원사가 출발 시간대를 아직 확정하지 않았나요?
 
-083. WILMER: A janela era na sexta, às cinco da manhã, saindo de uma pista de terra perto de San Ignacio. Mas ontem à noite o rapaz da moto mandou avisar que mudou, tudo de última hora, para quinta que vem.
+083. WILMER: A janela era na sexta, às cinco da manhã, saindo de uma pista de terra perto de San Ignacio. Mas ontem à noite o rapaz da moto mandou avisar que mudou, tudo de última hora, para a quinta que vem.
      윌메르: 시간대는 금요일 새벽 다섯 시, 산 이그나시오 근처 비포장 활주로 출발이었어요. 하지만 어젯밤 오토바이 청년이 막판에 바뀌었다고 알려 왔어요, 다음 주 목요일로요.
 
 084. KAIO: De última hora, e a mudança foi por quê? Ele disse algum motivo, falou de clima, de combustível, de medo de alguma fiscalização?
@@ -318,7 +318,7 @@
 095. WILMER: O senhor tem filhos? Porque o senhor fala como quem pensa nos filhos dos outros antes de pensar no próprio dinheiro, e isso é raro neste negócio.
      윌메르: 자녀가 있나요? 당신은 자기 돈보다 남의 자식을 먼저 생각하는 사람처럼 말해요. 이 바닥에서는 드문 일이죠.
 
-### 장면 8 — 호텔 방, 저녁 (헬레나·타데우·이카루와 화상 아닌 보안 음성 회의, 보고)
+### 장면 8 — 호텔 방, 저녁 (엘레나·타데우·이카루와 화상 아닌 보안 음성 회의, 보고)
 096. KAIO: Boa noite a todos. Cheguei inteiro, sem sorvete na camisa, e com notícia boa e notícia ruim. Começo pela boa: o Wilmer topou colaborar, com garantias que a gente ainda precisa discutir.
      카이우: 모두 안녕하세요. 셔츠에 아이스크림 없이 멀쩡하게 돌아왔고 좋은 소식과 나쁜 소식이 있습니다. 좋은 소식부터, 윌메르가 협조하기로 했고 보장 조건은 더 논의해야 합니다.
 
@@ -328,7 +328,7 @@
 098. KAIO: Isso mesmo. Era sexta às cinco da manhã, perto de San Ignacio, e agora é na quinta da semana que vem. A mudança veio ontem à noite, por um rapaz de moto, sem explicação nenhuma.
      카이우: 맞습니다. 금요일 새벽 다섯 시 산 이그나시오 근처였는데 이제 다음 주 목요일입니다. 변경은 어젯밤 오토바이 청년을 통해 이유 없이 전해졌어요.
 
-099. TADEU: Eu cruzei com a planilha do Ícaro agora há pouco. Das três datas de voo que ele destacou, duas têm a quinta-feira como dia do mês, sempre à tarde. Isso pode ser padrão da operação, viu?
+099. TADEU: Eu cruzei com a planilha do Ícaro agora há pouco. Das três datas de voo que ele destacou, duas caem numa quinta-feira, sempre à tarde. Isso pode ser padrão da operação, viu?
      타데우: 방금 이카루 엑셀과 대조했어. 그가 표시한 비행 날짜 세 건 중 두 건이 목요일이고 항상 오후야. 작전의 패턴일 수 있어, 알지?
 
 100. ÍCARO: Oi, pessoal. Desculpa a intromissão, mas eu fiz uma checagem rápida na cadeia logística. Os pontos de pouso que o Kaio me mandou aparecem em dois contratos de armazém, um em Cochabamba e outro num porto no Atlântico.
@@ -344,7 +344,7 @@
      엘레나: 이카루, 신경 써 줘서 고마워요. 이제 일상 업무로 돌아가도 좋아요. 오늘 할 일 이상을 했고 물류 부장은 이유 없는 초과근무를 싫어하잖아요.
 
 104. ÍCARO: Tudo bem, dona Helena. Qualquer coisa me liga. Kaio, cuida da saúde, que a Luíza me contou que você anda dormindo mal, e eu não quero ouvir ela reclamar de você no domingo.
-     이카루: 알겠습니다, 헬레나 팀장님. 필요하면 전화하세요. 카이우 매형, 건강 챙기세요. 누나가 매형이 잠을 설친다고 하던데 일요일에 누나 불평을 듣고 싶지 않거든요.
+     이카루: 알겠습니다, 엘레나 팀장님. 필요하면 전화하세요. 카이우 매형, 건강 챙기세요. 누나가 매형이 잠을 설친다고 하던데 일요일에 누나 불평을 듣고 싶지 않거든요.
 
 105. TADEU: Pronto, ele saiu da linha. Kaio, eu não quero ser desconfiado de ninguém, mas "porto no Atlântico" tem o mesmo som que o "porto" do Wilmer, e isso me cutucou, tá? Pode ser só acaso de palavra.
      타데우: 됐어, 그가 회선에서 나갔어. 카이우, 누구를 의심하고 싶진 않지만 "대서양 항구"가 윌메르의 "항구"와 같은 소리라서 마음에 걸렸어, 알지? 단어 우연일 수도 있어.

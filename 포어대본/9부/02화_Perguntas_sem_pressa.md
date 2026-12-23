@@ -12,7 +12,7 @@
 - **ir direto ao ponto** — 곧장 본론으로 가다
 - **cair na real** — 현실을 깨닫다
 - **pôr as cartas na mesa** — 패를 다 까놓다, 솔직하게 털어놓다
-- **dar o braço a torcer** — 자기 틀렸음을 인정하다, 양보하다
+- **dar o braço a torcer** — 자기가 틀렸음을 인정하다, 양보하다
 - **de cabeça erguida** — 당당하게
 - **segurar a onda** — 참고 버티다, 진정하다
 - **deixar a poeira baixar** — 사태가 가라앉기를 기다리다
@@ -34,13 +34,13 @@
      엘레나: 카이우, 앉아서 문 닫아. 파우스투 박사가 오기까지 30분 있는데, 아무도 듣고 싶어 하지 않는 얘기에 이 시간을 쓰고 싶어. 오늘부터 이 방 사람은 아무도 일반 전화로 사건 얘기를 하지 않아.
 
 002. KAIO: Bom dia, dona Helena. A senhora acha que o nosso telefone está grampeado? Eu sei que o passaporte sumiu, mas pensei que o problema fosse um ladrão de gaveta, e não alguém escutando a nossa linha.
-     카이우: 좋은 아침입니다, 엘레나 상관님. 우리 전화가 도청당하고 있다고 보시는 건가요? 여권이 사라진 건 알지만, 문제는 서랍 도둑이지 우리 회선을 듣는 사람은 아니라고 생각했어요.
+     카이우: 좋은 아침입니다, 엘레나 팀장님. 우리 전화가 도청당하고 있다고 보시는 건가요? 여권이 사라진 건 알지만, 문제는 서랍 도둑이지 우리 회선을 듣는 사람은 아니라고 생각했어요.
 
 003. HELENA: Eu não acho nada, e é exatamente por isso que eu mudo o hábito. Quem espera ter certeza para proteger a comunicação já chegou atrasado. O Tadeu vai explicar a parte técnica, que eu só entendo até a segunda tela.
      엘레나: 난 아무것도 단정하지 않아, 그래서 습관을 바꾸는 거야. 확신이 선 다음에 통신을 지키려는 사람은 이미 늦은 거지. 기술적인 부분은 타데우가 설명할 거야, 난 두 번째 화면까지만 알아듣거든.
 
 004. TADEU: Bom dia, gente. Oxente, eu cheguei com a mochila cheia de brinquedo, visse? Primeira regra: dois canais para tudo que importa. O arquivo vai por um caminho, e a senha desse arquivo vai por outro, de outra natureza, em outra hora.
-     타데우: 좋은 아침이에요, 여러분. 오센트, 장난감을 한가득 챙겨 왔어요, 아시겠어요? 첫 번째 규칙은 중요한 건 전부 두 개의 채널로 보내는 거예요. 파일은 한 길로, 그 파일의 비밀번호는 성격이 다른 다른 길로, 다른 시각에 보내요.
+     타데우: 좋은 아침이에요, 여러분. 아이고, 장난감을 한가득 챙겨 왔어요, 아시겠어요? 첫 번째 규칙은 중요한 건 전부 두 개의 채널로 보내는 거예요. 파일은 한 길로, 그 파일의 비밀번호는 성격이 다른 다른 길로, 다른 시각에 보내요.
 
 005. KAIO: Tipo o arquivo por canal criptografado e a senha por mensagem de voz, ou por um bilhete deixado num lugar combinado? Assim, quem pega só um dos dois fica com um montinho de bits sem serventia.
      카이우: 예를 들면 파일은 암호화 채널로, 비밀번호는 음성 메시지나 약속한 장소에 둔 쪽지로 보내는 거죠? 그러면 둘 중 하나만 잡은 사람은 쓸모없는 비트 더미만 갖게 되고요.
@@ -115,8 +115,8 @@
 028. NEIDE: Ele fala pelos cotovelos, esse padre, a homilia dele dura quinze minutos e ele consegue dizer cinco ideias, e eu tenho que anotar na mão pra não esquecer. Mas ele é bondoso, visitou a Dona Lurdes no hospital.
      네이지: 그 신부님은 쉬지 않고 떠들어. 강론이 15분인데 생각을 다섯 개나 말해서 잊을까 봐 손에 적어야 해. 하지만 마음씨가 좋으셔, 도냐 루르지스를 병원으로 문병 오셨어.
 
-029. KAIO: Isso vale mais do que um sermão curto. Mãe, eu preciso entrar agora, a reunião vai começar. Reza pela gente hoje, tá? Principalmente pelas pessoas que vão precisar de paciência hoje de manhã.
-     카이우: 그건 짧은 강론보다 가치가 있죠. 엄마, 이제 들어가야 해요, 회의가 시작돼요. 오늘 우리를 위해 기도해 주세요, 알았죠? 특히 오늘 아침 인내심이 필요한 사람들을 위해서요.
+029. KAIO: Isso vale mais do que um sermão curto. Mãe, eu preciso entrar agora, a reunião vai começar. Reza pela gente, tá? Principalmente pelas pessoas que vão precisar de paciência hoje de manhã.
+     카이우: 그건 짧은 강론보다 가치가 있죠. 엄마, 이제 들어가야 해요, 회의가 시작돼요. 우리를 위해 기도해 주세요, 알았죠? 특히 오늘 아침 인내심이 필요한 사람들을 위해서요.
 
 030. NEIDE: Eu rezo por você e por todo mundo que tem paciência curta, que no caso do meu filho é bastante gente. Come um pão de queijo, que é de Minas mas está no mesmo calendário litúrgico. Beijo, meu amor.
      네이지: 너와 인내심 짧은 모든 사람을 위해 기도할게, 내 아들 경우엔 꽤 많은 사람이지. 빵지케이주 하나 먹어, 미나스 거지만 같은 전례력에 있으니까. 뽀뽀, 내 사랑.
@@ -144,7 +144,7 @@
 037. KAIO: Há onze anos e quatro meses, doutor. Eu entrei por indicação de um colega mais velho, fiz o curso de formação e passei os primeiros anos na área de análise antes de ir para operações de campo.
      카이우: 11년 4개월입니다, 박사님. 선배 한 분의 추천으로 들어와서 양성 과정을 마치고, 야전 작전으로 가기 전 첫 몇 해는 분석 부서에 있었어요.
 
-038. FAUSTO: O senhor tem alguma vez recebido advertência formal, suspensão ou processo disciplinar durante esses onze anos? Eu pergunto por rotina, porque o relatório que eu li é favorável, mas eu prefiro ouvir do senhor.
+038. FAUSTO: O senhor já recebeu alguma advertência formal, suspensão ou processo disciplinar durante esses onze anos? Eu pergunto por rotina, porque o relatório que eu li é favorável, mas eu prefiro ouvir do senhor.
      파우스투: 그 11년 동안 공식 경고, 정직, 징계 절차를 받으신 적이 있습니까? 형식상 묻는 겁니다. 제가 읽은 보고서는 호의적이지만 본인에게 직접 듣는 편을 선호하니까요.
 
 039. KAIO: Uma advertência verbal, há seis anos, por ter me atrasado na entrega de um relatório. Foi um erro meu e eu assumi. Fora isso, nada. E eu digo isso não pra me gabar, mas porque é a resposta correta.
@@ -176,14 +176,14 @@
 047. KAIO: Eu não fumo, e não saí. Levantei uma vez, por volta das duas, pra beber água, e voltei. Isso eu posso ter esquecido de dizer antes, e não vou esconder: acordei, bebi água na cozinha e dormi de novo.
      카이우: 전 담배를 안 피우고 나가지도 않았습니다. 2시쯤 한 번 물 마시러 일어났다가 돌아왔어요. 이건 앞서 말씀드리는 걸 잊었을 수 있는데 숨기지 않겠습니다. 깨서 부엌에서 물 마시고 다시 잤어요.
 
-048. FAUSTO: Interessante. Duas horas é uma hora próxima de duas e cinquenta e oito, mas não igual. Alguém pode confirmar que o senhor estava na cozinha, e não, digamos, na garagem do prédio, onde o seu carro estava?
+048. FAUSTO: Interessante. Duas horas é um horário próximo de duas e cinquenta e oito, mas não igual. Alguém pode confirmar que o senhor estava na cozinha, e não, digamos, na garagem do prédio, onde o seu carro estava?
      파우스투: 흥미롭군요. 2시는 2시 58분에 가까운 시각이지만 같진 않습니다. 당신이 부엌에 있었지, 이를테면 차가 있던 건물 차고에 있지 않았다는 걸 누가 확인해 줄 수 있습니까?
 
 049. KAIO: A Luíza, talvez, se ela acordou. Mas eu não vou pedir que ela confirme uma coisa que ela não viu. E o prédio tem câmera na garagem e na entrada, doutor, que mostram que o meu carro não saiu a noite inteira.
      카이우: 루이자가 깼다면 알 수도 있겠죠. 하지만 그녀가 못 본 걸 확인해 달라고 하진 않겠습니다. 그리고 건물 차고와 입구에 카메라가 있어서 제 차가 밤새 나가지 않은 걸 보여 줄 겁니다, 박사님.
 
 050. FAUSTO: Excelente observação, e é exatamente o tipo de prova que eu gosto de ouvir de um entrevistado. Eu já pedi as imagens à administradora do prédio. Agora vou fazer a mesma pergunta de outro jeito: onde o senhor estava quando o telefone da Dona Helena tocou, na segunda de manhã?
-     파우스투: 훌륭한 지적이고 제가 피조사자에게서 듣고 싶은 바로 그런 증거입니다. 건물 관리사에 영상은 이미 요청했습니다. 이제 같은 질문을 다른 방식으로 하죠. 월요일 아침 엘레나 여사에게 전화가 왔을 때 어디 계셨습니까?
+     파우스투: 훌륭한 지적이고 제가 피조사자에게서 듣고 싶은 바로 그런 증거입니다. 건물 관리인에게 영상은 이미 요청했습니다. 이제 같은 질문을 다른 방식으로 하죠. 월요일 아침 엘레나 여사에게 전화가 왔을 때 어디 계셨습니까?
 
 051. KAIO: Eu estava no chuveiro, e quem me ligou foi o Tadeu, às sete e cinco, mas eu só vi a chamada perdida depois. Ele deixou mensagem dizendo para eu ir direto pra Agência sem passar no café da esquina.
      카이우: 샤워 중이었고 7시 5분에 타데우가 전화했는데 부재중 전화는 나중에야 봤어요. 모퉁이 카페에 들르지 말고 곧장 기관으로 오라는 메시지를 남겼습니다.
@@ -212,7 +212,7 @@
      카이우: 고마워, 타데우. 때맞춰 왔네, 머리에 창이 백 개 동시에 열려 있거든. 파우스투는 믿기엔 너무 정중해서, 나를 쓰러뜨릴 질문을 기다리고 있어.
 
 059. TADEU: Ele tem fama disso, visse? Dizem que o Fausto faz a pessoa se sentir amiga dele durante duas horas, e na terceira hora ela já confessou até o que fez no jardim de infância. Mas eu vi o relatório da gravação, e você está indo bem.
-     타데우: 그 사람은 그런 평판이 있지, 알지? 두 시간 동안은 당신이 자기 친구인 것처럼 느끼게 하다가 세 시간째엔 유치원 때 한 일까지 자백하게 만든다더라. 근데 녹음 요약을 봤는데 너 잘하고 있어.
+     타데우: 그 사람은 그런 평판이 있지, 알지? 두 시간 동안은 상대가 자기 친구인 것처럼 느끼게 하다가 세 시간째엔 유치원 때 한 일까지 자백하게 만든다더라. 근데 녹음 요약을 봤는데 너 잘하고 있어.
 
 060. KAIO: Eu estou tentando segurar a onda, mas a parte da garagem me deixou desconfortável. Se as imagens do prédio mostrarem meu carro parado a noite toda, ótimo. Mas e se o cartão foi clonado e a pessoa entrou sem meu carro?
      카이우: 난 버티려고 노력 중인데 차고 얘기가 불편했어. 건물 영상에 내 차가 밤새 서 있는 게 나오면 좋지. 하지만 카드가 복제됐고 그 사람이 내 차 없이 들어갔다면?
@@ -253,13 +253,13 @@
      파우스투: 그렇죠, 구분은 중요합니다. 그렇다면 당신은 그 시기에 누군가 당신의 얼굴을 안전 가옥 지식과 연결 지었을 가능성이 있다고 인정하시는군요. 당신이 알아봤거나 목소리를 들었을 누군가가요.
 
 072. KAIO: O senhor está tentando me fazer dizer que um deles pode estar do nosso lado, e eu não vou dizer isso, porque seria uma opinião sem fato. Eu ouvi vozes que não reconheci, e o que eu reconheceria eu relatei no mesmo dia em que saí.
-     카이우: 제 입으로 그들 중 한 명이 우리 쪽에 있을 수 있다고 말하게 하려는 거죠. 그건 사실 없는 의견이라 말하지 않겠습니다. 알아듣지 못한 목소리들을 들었고, 알아들을 만한 건 풀려난 날 바로 보고했습니다.
+     카이우: 제 입으로 그들 중 한 명이 우리 쪽에 있을 수 있다고 말하게 하려는 거죠. 그건 사실 없는 의견이라 말하지 않겠습니다. 알아보지 못한 목소리들을 들었고, 알아볼 만한 건 풀려난 날 바로 보고했습니다.
 
-073. FAUSTO: Muito bem. Ficamos em silêncio um momento, se o senhor não se importa, porque eu quero reler minhas anotações, e o senhor pode tomar água. Eu observo que o senhor ficou com a mandíbula tensa, e que é normal.
+073. FAUSTO: Muito bem. Fiquemos em silêncio um momento, se o senhor não se importa, porque eu quero reler minhas anotações, e o senhor pode tomar água. Eu observo que o senhor ficou com a mandíbula tensa, e que é normal.
      파우스투: 좋습니다. 괜찮으시다면 잠시 침묵하죠. 제 메모를 다시 읽고 싶고, 당신은 물을 드셔도 됩니다. 턱이 긴장돼 있는 게 보이는데 그건 정상입니다.
 
 074. KAIO: Obrigado pela observação. Eu vou aproveitar o silêncio pra respirar fundo, não pra acrescentar nada ao que eu disse. Eu entendi o seu método, doutor, e confesso que ele funciona melhor do que eu queria admitir.
-     카이우: 지적 감사합니다. 침묵을 제가 한 말에 뭘 덧붙이는 데가 아니라 깊게 숨 쉬는 데 쓰겠습니다. 박사님의 방식을 이해했고, 인정하기 싫을 만큼 효과가 있다는 걸 고백합니다.
+     카이우: 지적 감사합니다. 침묵은 제가 한 말에 뭘 덧붙이는 데가 아니라 깊게 숨 쉬는 데 쓰겠습니다. 박사님의 방식을 이해했고, 인정하기 싫을 만큼 효과가 있다는 걸 고백합니다.
 
 075. FAUSTO: Aprecio a franqueza. Uma última pergunta deste bloco: o senhor conversou com alguém, fora da Agência, sobre o fato de que a casa existia? A sua esposa, um parente, um amigo de infância, o seu cunhado, por exemplo?
      파우스투: 솔직함에 감사합니다. 이 블록의 마지막 질문입니다. 기관 밖의 누군가에게 그 집이 존재한다는 걸 말한 적이 있습니까? 아내분, 친척, 어릴 적 친구, 이를테면 처남 같은 분께요?
@@ -282,7 +282,7 @@
      타데우: '페후젱'이 맞는 단어예요, 매기. 그리고 당신 포르투갈어는 제 영어보다 나아요, 제 영어는 '마이 테일러 이즈 리치'에서 멈췄거든요. 편하게 말씀하세요, 우리가 알아서 맞출게요.
 
 081. MAGGIE: [em inglês] Obrigada, Tadeu, isso ajuda. Vou direto ao ponto: ontem à tarde, no aeroporto de Gatwick, um dos passaportes de cobertura que vocês perderam foi usado por um homem que entrou no Reino Unido com a identidade falsa de um empresário de Recife.
-     매기: (영어로) 고마워요, 타데우, 도움이 되네요. 본론으로 갈게요. 어제 오후 개트윅 공항에서 당신들이 분실한 위장 여권 중 하나가 레시피 출신 사업가의 가짜 신분으로 영국에 입국한 남자에게 쓰였어요.
+     매기: (영어로) 고마워요, 타데우, 도움이 되네요. 본론으로 갈게요. 어제 오후 개트윅 공항에서 당신들이 분실한 위장 여권 중 하나가 헤시피 출신 사업가의 가짜 신분으로 영국에 입국한 남자에게 쓰였어요.
 
 082. HELENA: Isso é um trem muito sério, Maggie. Quer dizer que o passaporte já saiu do Brasil, em menos de trinta e seis horas depois do roubo? Então não foi um ladrão da vizinhança, foi alguém com uma logística pronta.
      엘레나: 그건 아주 심각한 일이에요, 매기. 도난 후 36시간도 안 돼 여권이 이미 브라질을 떠났다는 뜻이잖아요? 그럼 동네 도둑이 아니라 준비된 물류를 가진 누군가의 짓이네요.
@@ -309,7 +309,7 @@
      매기: 없었어요, 박사님. 일련번호는 어젯밤 런던 시각 11시에 엘레나가 보낸 뒤에야 우리 시스템에 들어왔어요. 유출이 있었다면 대서양 이쪽 편에서 있었던 거고, 최대한 존중하는 마음으로 말씀드려요.
 
 090. HELENA: Eu aceito o respeito e a franqueza, Maggie. É melhor pôr as cartas na mesa agora do que descobrir daqui a um mês que fomos educados demais. Vocês vão manter o rastro do homem de Gatwick ativo?
-     엘레나: 존중과 솔직함을 받아들일게요, 매기. 한 달 뒤에 우리가 너무 예의만 차렸다는 걸 알게 되기보다 지금 패를 까는 편이 낫죠. 개트윅의 그 남자 추적은 계속 유지하실 건가요?
+     엘레나: 존중과 솔직함을 받아들일게요, 매기. 한 달 뒤에 우리가 너무 예의만 차렸다는 걸 알게 되기보다 지금 패를 까는 편이 낫죠. 개트윅의 그 남자 추적은 계속하실 건가요?
 
 091. MAGGIE: Sim. [em inglês] Eu vou colocar duas pessoas nisso, e se o homem se mover de Londres, a gente sabe em minutos. Mas eu preciso de uma coisa em troca: o nome de alguém do seu lado que eu possa chamar diretamente, sem passar por três chefes.
      매기: 네. (영어로) 두 명을 붙일 거고 그가 런던을 떠나면 몇 분 안에 알게 돼요. 하지만 대가로 필요한 게 있어요. 세 상관을 거치지 않고 제가 직접 부를 수 있는 당신 쪽 사람의 이름이에요.
@@ -334,13 +334,13 @@
 097. FAUSTO: Exatamente, e é por isso que eu não encerro nada, nem hoje, nem esta semana, e não vou dar o braço a torcer cedo demais. O que eu faço é registrar que, até aqui, nada contradiz a sua versão. Isso não é absolvição, é apenas a ausência de prova contra o senhor.
      파우스투: 바로 그렇고, 그래서 오늘도 이번 주도 아무것도 종결하지 않고, 너무 일찍 입장을 굽히지도 않을 겁니다. 제가 하는 건 지금까지 당신 진술과 모순되는 게 없다고 기록하는 것입니다. 이건 면죄가 아니라 당신에게 불리한 증거가 없다는 것뿐입니다.
 
-098. HELENA: Eu aprecio a clareza, Fausto, mas eu preciso colocar um ponto na mesa. O Kaio fica de molho nas operações de campo, de acordo, mas ele não vai ficar isolado. Eu preciso dele na análise, no apoio e como ligação com Londres.
+098. HELENA: Eu aprecio a clareza, Fausto, mas eu preciso levantar um ponto. O Kaio fica de molho nas operações de campo, de acordo, mas ele não vai ficar isolado. Eu preciso dele na análise, no apoio e como ligação com Londres.
      엘레나: 명확함에 감사해요, 파우스투, 하지만 한 가지 짚어야겠어요. 카이우가 야전 작전에서 보류되는 건 동의하지만 고립되지는 않을 거예요. 분석, 지원, 런던과의 연락 역할에 그가 필요해요.
 
 099. FAUSTO: Compreendo, e não vou me opor, desde que todas as comunicações dele com Londres passem por cópia à minha mesa. Não é desconfiança pessoal, é a regra para quem está em investigação, e eu mesmo estaria sujeito a ela, no lugar dele.
      파우스투: 이해하고, 런던과의 모든 통신이 제 책상에 사본으로 오는 조건이면 반대하지 않겠습니다. 개인적 불신이 아니라 조사 대상자에게 적용되는 규칙이고, 제가 그의 입장이었어도 적용받을 겁니다.
 
-100. KAIO: Eu aceito, e prefiro assim, porque cada mensagem que passar por você, doutor, é uma prova a meu favor. Mas eu peço uma coisa em troca: que o senhor investigue também de onde o cartão foi copiado, e não só se fui eu.
+100. KAIO: Eu aceito, e prefiro assim, porque cada mensagem que passar pelo senhor, doutor, é uma prova a meu favor. Mas eu peço uma coisa em troca: que o senhor investigue também de onde o cartão foi copiado, e não só se fui eu.
      카이우: 받아들이고, 오히려 그편이 좋습니다. 박사님을 거치는 메시지 하나하나가 제게 유리한 증거니까요. 대신 하나 부탁드립니다. 제가 했는지만이 아니라 카드가 어디서 복제됐는지도 조사해 주세요.
 
 101. FAUSTO: Essa é a investigação inteira, senhor Mendonça. Eu não trabalho para condenar uma pessoa, trabalho para entender um buraco. Se o buraco tem a forma do senhor, eu digo. Se tiver a forma de outra pessoa, eu digo também.
@@ -387,7 +387,7 @@
 114. KAIO: Pior é que a minha mãe tem fé no Azulão mais do que na previsão do tempo. Ela disse ontem: "o time vai ganhar do líder nem que a vaca tussa". Eu respondi que a vaca já tossiu e o time já perdeu.
      카이우: 더 나쁜 건 엄마가 일기 예보보다 아줄랑을 더 믿는다는 거야. 어제 그러셨어. '팀은 리더를 이길 거야, 소가 기침을 해도 이길 거야.' 난 소는 이미 기침했고 팀은 이미 졌다고 대답했지.
 
-115. TADEU: Nó, que resposta! Sua mãe deve ter ficado sem ar. Mas, Kaio, deixa eu te falar uma coisa de amigo, sem trabalho no meio: eu sei que está pesado, e se você precisar desabafar, eu estou aqui, sem relatório.
+115. TADEU: Rapaz, que resposta! Sua mãe deve ter ficado sem ar. Mas, Kaio, deixa eu te falar uma coisa de amigo, sem trabalho no meio: eu sei que está pesado, e se você precisar desabafar, eu estou aqui, sem relatório.
      타데우: 와, 대단한 대답이네! 네 어머니가 숨이 막히셨겠다. 근데 카이우, 일 얘기 빼고 친구로서 하나 말할게. 힘든 거 알아, 털어놓고 싶으면 내가 여기 있어, 보고서 없이.
 
 116. KAIO: Valeu, Tadeu. Eu caí na real hoje: estou pesado, é verdade, mas não é por causa da investigação. É porque eu tenho a sensação de que alguém que eu conheço, alguém próximo, fez isso. E essa sensação é o que mais corrói, mais do que qualquer pergunta.
@@ -417,7 +417,7 @@
      카이우: 가기 전에 파우스투가 물은 걸 하나 말해 줄게, 계속 생각나서. 기관 밖의 누구에게 그 집의 존재를 말했냐고 물었어. 이카루까지 콕 집어서.
 
 124. LUÍZA: Pelo Ícaro? Meu irmão trabalha com caixas de importação, amor, ele só conhece contêiner e prazo de alfândega. Mas eu entendo que ele precise perguntar de todo mundo. Ele não pode ter ficado ofendido com a pergunta, pode?
-     루이자: 이카루를요? 우리 동생은 수입 상자나 다루는데, 여보, 컨테이너와 세관 기한밖에 몰라. 하지만 모두에 대해 물어야 한다는 건 이해해. 당신이 그 질문에 기분 상하진 않았지?
+     루이자: 이카루를? 우리 동생은 수입 상자나 다루는데, 여보, 컨테이너와 세관 기한밖에 몰라. 하지만 모두에 대해 물어야 한다는 건 이해해. 당신이 그 질문에 기분 상하진 않았지?
 
 125. KAIO: Não fiquei ofendido, só fiquei um pouco inquieto. Foi uma pergunta de rotina, ele disse, mas eu aprendi a ler as perguntas de rotina como se fossem previsões do tempo: elas costumam ser a primeira nuvem de uma tempestade.
      카이우: 기분 상하진 않았고 좀 불안했을 뿐이야. 일상적인 질문이라고 했지만 난 일상적인 질문을 일기 예보처럼 읽는 법을 배웠어. 보통 폭풍의 첫 구름이거든.

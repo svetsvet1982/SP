@@ -30,13 +30,13 @@
      카이우: 안녕하세요, 오딜롱 씨. 약 싣고 가는 항해에 태워 주셔서 감사합니다. 승객은 안 받으신다고 알고 있어요. 이라세마 어르신이 선장님은 전적으로 믿을 만하다고 하셨어요.
 
 002. ODILON: A dona Iracema fala pouco, mas quando fala, o rio inteiro escuta. Eu aceito você porque ela pediu, e porque ontem o professor me contou que eu quase entreguei a minha rota de bandeja pro inimigo.
-     오딜롱: 이라세마 어르신은 말이 적지만 말씀하시면 강 전체가 듣지요. 어르신이 부탁했고 어제 선생이 내가 내 항로를 하마터면 적에게 쟁반째 바칠 뻔했다고 알려 줘서 태워요.
+     오딜롱: 이라세마 어르신은 말이 적지만 말씀하시면 강 전체가 듣지요. 어르신이 부탁했고 어제 선생이 내가 내 항로를 하마터면 적에게 쟁반째 바칠 뻔했다고 알려 줘서 태우는 거요.
 
 003. KAIO: Ninguém aqui teve culpa, o rádio funcionava assim fazia anos. E agora o senhor já sabe a palavra de código: "barco da farmácia" quer dizer o senhor, e "porto do peixe" quer dizer Tabatinga.
      카이우: 여기선 아무도 잘못이 없어요, 무전기는 몇 년째 그렇게 쓰였으니까요. 이제 암호 낱말은 아시죠. "약국 배"는 선장님이고 "물고기 항구"는 타바팅가예요.
 
 004. ODILON: Eu guardei na cabeça, rapaz. Minha filha mais velha fez uma musiquinha pra eu não esquecer: "farmácia vai, peixe vem, casa grande espera e ninguém sabe de ninguém". Parece cantiga de roda.
-     오딜롱: 머릿속에 넣었네, 젊은이. 큰딸이 안 잊도록 노래를 만들어 줬어. "약국은 가고 물고기는 오고 큰 집은 기다리고 아무도 아무를 모른다". 동요 같지.
+     오딜롱: 머릿속에 넣었소, 젊은이. 큰딸이 안 잊도록 노래를 만들어 줬소. "약국은 가고 물고기는 오고 큰 집은 기다리고 아무도 아무를 모른다". 동요 같지 않소.
 
 005. KAIO: É um método ótimo, porque música gruda na cabeça e ninguém desconfia de cantiga. Seu Odilon, o senhor viaja entre a vila e Tabatinga há quantos anos, e já viu a lancha de camisa azul antes?
      카이우: 아주 좋은 방법이에요, 노래는 머리에 붙고 동요는 아무도 의심 안 하니까요. 오딜롱 씨, 마을과 타바팅가 사이를 몇 해째 다니시고 파란 셔츠 쾌속정을 전에 본 적 있으세요?
@@ -48,15 +48,15 @@
      카이우: 그럼 그 쾌속정 주인은 강 사람이 아니군요. 어느 회사 것인지 아세요? 제 동료 타데우가 타바팅가의 관광 대행사 소유라는 걸 알아냈거든요.
 
 008. ODILON: Águas do Norte Turismo. Tem um letreiro azul na frente da loja, perto do cais velho, e um escritório com ar condicionado que quase ninguém usa, porque turista não vem aqui desde a época da pandemia.
-     오딜롱: 아구아스 두 노르치 관광이오. 옛 선창 근처 가게 앞에 파란 간판이 있고 에어컨 달린 사무실이 있는데 팬데믹 때부터 관광객이 안 와서 거의 아무도 안 써요.
+     오딜롱: 아구아스 두 노르치 관광이오. 옛 선창 근처 가게 앞에 파란 간판이 있고 에어컨 달린 사무실이 있는데 팬데믹 때부터 관광객이 안 와서 거의 아무도 안 쓰오.
 
 009. KAIO: Turismo sem turista. Isso já é uma pista, e eu pretendo seguir o dinheiro dessa agência hoje até onde ele me levar. O senhor me deixa no cais e fica por ali, caso eu precise de uma volta rápida?
-     카이우: 관광객 없는 관광이라니, 이미 단서네요. 오늘 그 대행사의 돈을 끌려가는 데까지 따라가 보려 해요. 선창에 내려 주시고 그 근처에 계셔 주시겠어요, 빨리 돌아와야 할 때를 대비해서요?
+     카이우: 관광객 없는 관광이라니, 이미 단서네요. 오늘 그 대행사의 돈이 이끄는 데까지 따라가 보려 해요. 선창에 내려 주시고 그 근처에 계셔 주시겠어요, 빨리 돌아와야 할 때를 대비해서요?
 
 010. ODILON: Fico até as quatro da tarde, descarregando remédio e tomando um café com o meu compadre Leôncio, que tem o bar do cais. Depois dessa hora, eu preciso voltar antes do escuro, que o rio à noite não perdoa.
      오딜롱: 오후 네 시까지 있겠소, 약을 내리고 선창 바를 하는 친구 레옹시우와 커피를 마시면서. 그 뒤엔 어두워지기 전에 돌아가야 하오, 밤의 강은 봐주지 않으니까.
 
-011. KAIO: Quatro da tarde, combinado. E, seu Odilon, se alguém perguntar, eu sou um consultor de água que veio medir a qualidade do rio. A gente nunca viu a dona Iracema nem a vila.
+011. KAIO: Quatro da tarde, combinado. E, seu Odilon, se alguém perguntar, eu sou um consultor de água que veio medir a qualidade do rio. O senhor nunca viu a dona Iracema nem a vila.
      카이우: 오후 네 시, 알겠습니다. 그리고 오딜롱 씨, 누가 물으면 저는 강 수질을 재러 온 물 컨설턴트이고 이라세마 어르신도 마을도 본 적 없다고 하세요.
 
 012. ODILON: Eu sou um velho barqueiro que não vê nada e não lembra de nada, rapaz. É o meu melhor talento. Olha, já dá pra ver as luzes de Tabatinga, e do lado de lá, as de Letícia, coladinhas.
@@ -66,7 +66,7 @@
      카이우: 두 도시가 하나처럼 보이는 게 인상적이에요. 멀리서 보면 어디서 브라질이 끝나고 콜롬비아가 시작하는지 몰라요. 숨길 게 있는 사람에게 아주 도움이 되겠죠?
 
 014. ODILON: Ajuda quem tem coisa pra esconder e quem tem coisa pra vender. A fronteira aqui é uma peneira, e o dinheiro passa por ela como água. Por isso eu acho difícil alguém seguir o dinheiro daqui.
-     오딜롱: 숨길 게 있는 사람과 팔 게 있는 사람에게 도움이 되지. 여기 국경은 체인데 돈이 물처럼 빠져나가요. 그래서 여기서 돈을 따라가는 건 어렵다고 생각하오.
+     오딜롱: 숨길 게 있는 사람과 팔 게 있는 사람에게 도움이 되지. 여기 국경은 체인데 돈이 물처럼 빠져나가오. 그래서 여기서 돈을 따라가는 건 어렵다고 생각하오.
 
 015. KAIO: Difícil, mas não impossível. Dinheiro sempre deixa uma marca em algum papel, em alguma mão, em alguma boca que fala demais. É só saber onde olhar, e ter paciência pra ouvir os outros.
      카이우: 어렵지만 불가능하진 않아요. 돈은 언제나 어떤 서류에, 어떤 손에, 말이 너무 많은 어떤 입에 흔적을 남겨요. 어디를 볼지 알고 남의 말을 들을 인내심만 있으면 돼요.
@@ -74,46 +74,46 @@
 
 ### 장면 2 — 타바팅가의 낡은 선착장, 오전 (타데우가 설명하는 자금 추적의 세 지점)
 016. TADEU: Kaio, tô na linha, visse? Deu pra ouvir você falando com o seu Odilon, e eu já anotei três ideias. Mas antes de você entrar na loja, eu quero te passar o mapa do que a gente vai fazer hoje.
-     타데우: 카이우, 연결됐어, 알지? 오딜롱 씨와 하는 말이 들렸고 이미 아이디어 세 개를 적어 놨어. 하지만 가게에 들어가기 전에 오늘 할 일의 지도를 줄게.
+     타데우: 카이우, 연결됐어요, 알죠? 오딜롱 씨와 하는 말이 들렸고 이미 아이디어 세 개를 적어 놨어요. 하지만 가게에 들어가기 전에 오늘 할 일의 지도를 줄게요.
 
 017. KAIO: Pode falar, Tadeu. Eu estou sentado num banco do cais, olhando as lanchas, com um fone no ouvido fingindo ser um ouvinte de rádio. O pessoal aqui parece achar normal.
-     카이우: 말해, 타데우. 나는 선착장 벤치에 앉아 쾌속정들을 보고 있고, 라디오 듣는 사람인 척 이어폰을 꽂고 있어. 여기 사람들은 정상으로 보는 것 같아.
+     카이우: 말해요, 타데우. 저는 선착장 벤치에 앉아 쾌속정들을 보고 있고, 라디오 듣는 사람인 척 이어폰을 꽂고 있어요. 여기 사람들은 정상으로 보는 것 같아요.
 
 018. TADEU: A regra de seguir o dinheiro tem três pontos de verificação. Primeiro: quem recebeu? Segundo: como pagaram? Terceiro: de onde saiu o dinheiro? Cada resposta abre a porta pra próxima.
-     타데우: 돈을 따라가는 규칙에는 확인 지점이 셋 있어. 첫째, 누가 받았나? 둘째, 어떻게 냈나? 셋째, 돈이 어디서 나왔나? 각 대답이 다음 문을 열어.
+     타데우: 돈을 따라가는 규칙에는 확인 지점이 셋 있어요. 첫째, 누가 받았나? 둘째, 어떻게 냈나? 셋째, 돈이 어디서 나왔나? 각 대답이 다음 문을 열어요.
 
 019. KAIO: Quem recebeu é fácil: a agência Águas do Norte. Como pagaram é a parte que a gente sabe só pelo boato do homem de sotaque de quartel e de dinheiro vivo. E de onde saiu é o buraco negro.
-     카이우: 누가 받았는지는 쉬워. 아구아스 두 노르치 대행사야. 어떻게 냈는지는 군대 억양 남자의 현금이라는 소문으로만 알고. 어디서 나왔는지는 블랙홀이고.
+     카이우: 누가 받았는지는 쉬워요. 아구아스 두 노르치 대행사예요. 어떻게 냈는지는 군대 억양 남자의 현금이라는 소문으로만 알고요. 어디서 나왔는지는 블랙홀이고요.
 
 020. TADEU: Isso mesmo. E a regra de ouro é: nunca pergunta direto "quem pagou?". Quem pergunta isso levanta a bandeira, e a pessoa fecha a cara. Você pede o que um cliente comum pediria: tabela de preço, recibo, nota fiscal.
-     타데우: 맞아. 그리고 황금률은 "누가 냈어요?"라고 직접 묻지 않는 거야. 그렇게 물으면 깃발을 올리는 거고 상대가 표정을 닫아. 평범한 손님이 물을 것을 요구해. 가격표, 영수증, 세금 계산서.
+     타데우: 맞아요. 그리고 황금률은 "누가 냈어요?"라고 직접 묻지 않는 거예요. 그렇게 물으면 깃발을 올리는 거고 상대가 표정을 닫아요. 평범한 손님이 물을 것을 요구해요. 가격표, 영수증, 세금 계산서.
 
-021. KAIO: Entendi. Eu quero alugar uma lancha pra medir a água do rio, então tenho todo o direito de perguntar quanto custa, como se paga, e de pedir um recibo da reserva, pra a empresa que me contratou.
-     카이우: 알겠어. 나는 강물을 재려고 쾌속정을 빌리려는 거니까 가격과 지불 방식을 묻고 나를 고용한 회사에 낼 예약 영수증을 요구할 모든 권리가 있어.
+021. KAIO: Entendi. Eu quero alugar uma lancha pra medir a água do rio, então tenho todo o direito de perguntar quanto custa, como se paga, e de pedir um recibo da reserva, pra empresa que me contratou.
+     카이우: 알겠어요. 저는 강물을 재려고 쾌속정을 빌리려는 거니까 가격과 지불 방식을 묻고 저를 고용한 회사에 낼 예약 영수증을 요구할 모든 권리가 있어요.
 
 022. TADEU: Isso. E repara em três detalhes: um, se o recibo tem número de série, porque recibo de agência pequena costuma ser de talão, com numeração; dois, a data e o horário; três, o jeito que a pessoa se comporta quando fala de dinheiro.
-     타데우: 그거야. 그리고 세 가지를 눈여겨봐. 하나, 영수증에 일련번호가 있는지, 작은 대행사 영수증은 보통 번호 있는 장부거든. 둘, 날짜와 시각. 셋, 돈 얘기를 할 때 사람이 어떻게 행동하는지.
+     타데우: 그거예요. 그리고 세 가지를 눈여겨봐요. 하나, 영수증에 일련번호가 있는지, 작은 대행사 영수증은 보통 번호 있는 장부거든요. 둘, 날짜와 시각. 셋, 돈 얘기를 할 때 사람이 어떻게 행동하는지.
 
 023. KAIO: A pessoa que desconversa sobre o pagamento geralmente está escondendo alguma coisa, ou com medo. Se a funcionária ficar nervosa, eu mudo de assunto, tá? Não quero assustar ninguém.
-     카이우: 지불 얘기에 딴청 부리는 사람은 보통 뭔가 숨기거나 겁먹은 거지. 직원이 긴장하면 화제를 바꿀게, 알았지? 아무도 겁주고 싶지 않아.
+     카이우: 지불 얘기에 딴청 부리는 사람은 보통 뭔가 숨기거나 겁먹은 거죠. 직원이 긴장하면 화제를 바꿀게요, 알았죠? 아무도 겁주고 싶지 않아요.
 
 024. TADEU: Boa. E uma coisa que eu aprendi num curso de investigação financeira: dinheiro em espécie quase sempre vem com uma cinta de banco, aquele papelzinho que prende o maço. Se você achar uma, fotografa. A cinta tem data, agência e iniciais.
-     타데우: 좋아. 그리고 금융 수사 과정에서 배운 게 있어. 현금은 거의 항상 다발을 묶는 작은 종이인 은행 띠지가 달려 있어. 하나라도 찾으면 사진을 찍어. 띠지에 날짜, 지점, 이니셜이 있거든.
+     타데우: 좋아요. 그리고 금융 수사 과정에서 배운 게 있어요. 현금은 거의 항상 다발을 묶는 작은 종이인 은행 띠지가 달려 있어요. 하나라도 찾으면 사진을 찍어요. 띠지에 날짜, 지점, 이니셜이 있거든요.
 
 025. KAIO: Cinta de banco. Isso eu nunca pensei. Mas se a agência guardou a cinta de um pagamento antigo, vai estar numa gaveta qualquer, ao lado do grampeador e do cafezinho. Vale a pena tentar.
-     카이우: 은행 띠지, 그건 생각 못 했어. 하지만 대행사가 오래된 지불의 띠지를 보관했다면 스테이플러와 커피 옆 어느 서랍에 있겠지. 시도해 볼 가치가 있어.
+     카이우: 은행 띠지, 그건 생각 못 했어요. 하지만 대행사가 오래된 지불의 띠지를 보관했다면 스테이플러와 커피 옆 어느 서랍에 있겠죠. 시도해 볼 가치가 있어요.
 
 026. TADEU: Mais uma coisa, mermão: se a funcionária te passar alguma informação por conta própria, não agradece demais. Agradecimento exagerado faz a pessoa pensar duas vezes no que falou.
-     타데우: 하나 더, 친구. 직원이 스스로 정보를 주면 너무 과하게 고마워하지 마. 과한 감사는 사람이 자기가 한 말을 다시 생각하게 만들어.
+     타데우: 하나 더요, 친구. 직원이 스스로 정보를 주면 너무 과하게 고마워하지 마요. 과한 감사는 사람이 자기가 한 말을 다시 생각하게 만들어요.
 
 027. KAIO: Tomo nota: agradecer pouco, perguntar pouco, observar muito. Vou entrar agora, já que o relógio da igreja marcou nove horas e a loja deve ter acabado de abrir.
-     카이우: 메모할게. 감사는 적게, 질문은 적게, 관찰은 많이. 성당 시계가 아홉 시를 쳤으니 가게가 막 문을 열었을 테니 이제 들어갈게.
+     카이우: 메모할게요. 감사는 적게, 질문은 적게, 관찰은 많이. 성당 시계가 아홉 시를 쳤으니 가게가 막 문을 열었을 거예요. 이제 들어갈게요.
 
 028. TADEU: Vai, e deixa o fone no bolso, no modo escuta. Eu fico gravando só o seu lado, e se você disser a palavra "cacau", eu entendo que é pra eu ligar pra um amigo da polícia.
-     타데우: 가, 이어폰은 주머니에 넣고 듣기 모드로 둬. 네 쪽 소리만 녹음할 건데 "카카오"라고 말하면 경찰 친구에게 전화하라는 뜻으로 알아들을게.
+     타데우: 가요, 이어폰은 주머니에 넣고 듣기 모드로 둬요. 당신 쪽 소리만 녹음할 건데 "카카오"라고 말하면 경찰 친구에게 전화하라는 뜻으로 알아들을게요.
 
 029. KAIO: Cacau é o código de emergência. Combinado, e caso eu fale "chocolate", significa que está tudo bem e eu só estou com fome. Bora lá, que a vida de consultor de água também tem seus perigos.
-     카이우: 카카오는 비상 코드네. 알겠어, 그리고 "초콜릿"이라고 하면 다 괜찮고 그냥 배고프다는 뜻이야. 가자, 물 컨설턴트의 삶에도 위험은 있으니까.
+     카이우: 카카오는 비상 코드네요. 알겠어요, 그리고 "초콜릿"이라고 하면 다 괜찮고 그냥 배고프다는 뜻이에요. 가죠, 물 컨설턴트의 삶에도 위험은 있으니까요.
 
 
 ### 장면 3 — 아구아스 두 노르치 관광 사무소, 오전 (마릴다 부인과의 대화)
@@ -127,7 +127,7 @@
      마릴다: 강물이요! 아름다운 직업이네요. 돌아가신 제 남편은 강이 하느님의 길이라고 했어요. 저는 마릴다고 카운터와 회계와 커피를 한꺼번에 맡고 있어요.
 
 033. KAIO: Muito prazer, dona Marilda. Meu nome é Carlos Andrade. E a senhora faz tudo isso sozinha? Porque a loja está tão arrumada que parece que tem uma equipe inteira atrás do balcão.
-     카이우: 반갑습니다, 마릴다 부인. 제 이름은 카를루스 안드라지예요. 이 모든 일을 혼자 하시나요? 가게가 너무 잘 정리돼 있어서 카운터 뒤에 팀 전체가 있는 것 같아요.
+     카이우: 반갑습니다, 마릴다 부인. 제 이름은 카를로스 안드라지예요. 이 모든 일을 혼자 하시나요? 가게가 너무 잘 정리돼 있어서 카운터 뒤에 팀 전체가 있는 것 같아요.
 
 034. MARILDA: Sozinha, meu filho, desde que o dono passou a ficar mais em Manaus. Ele aparece uma vez por mês pra assinar papel e olhar o caixa. O resto do tempo, sou eu e as moscas.
      마릴다: 혼자예요, 젊은이, 주인이 마나우스에 더 머물게 된 뒤로요. 한 달에 한 번 서류에 서명하고 금고를 보러 와요. 나머지 시간은 저와 파리들뿐이죠.
@@ -192,7 +192,7 @@
      레옹시우: 검은 부츠에 군대 억양인 청년이에요. 설탕 없는 커피를 시키고 이름을 안 밝히고 연료는 늘 여기 내 주유소에서 새 지폐 현금으로 내요. 한번은 슬쩍 떠보기도 했어요.
 
 054. KAIO: E o que ele respondeu? Porque o senhor tem cara de quem sabe jogar verde pra colher maduro. Aposto que o senhor sabe a hora exata em que ele costuma aparecer.
-     카이우: 뭐라고 대답하던가요? 선생님은 푸른 걸 던져 익은 걸 거두는 데 능한 얼굴이세요. 그가 보통 나타나는 정확한 시각을 아실 것 같은데요.
+     카이우: 뭐라고 대답하던가요? 선생님은 슬쩍 떠보고 속마음을 끌어내는 데 능한 얼굴이세요. 그가 보통 나타나는 정확한 시각을 아실 것 같은데요.
 
 055. LEÔNCIO: Sei, sim: todo dia às quatro e quarenta da manhã, ele aparece com um galão de vinte litros pra abastecer a lancha, e às vezes com outro homem mais velho, de barba grisalha, que fica no carro.
      레옹시우: 알죠, 매일 새벽 네 시 사십 분에 이십 리터 통을 들고 쾌속정에 기름 넣으러 나타나고 가끔 희끗한 수염 난 나이 든 남자와 같이 와요, 그 남자는 차에 남아 있고요.
@@ -201,15 +201,15 @@
      카이우: 차에 남아 있는 희끗한 수염의 남자요. 그 차를 보셨어요? 색, 모델, 번호판요? 어떤 디테일이든 이 일의 윗사람이 누군지 밝히는 데 도움이 돼요.
 
 057. LEÔNCIO: Uma caminhonete branca, placa de Manaus, que termina em "sete-sete". Eu não sou xereta, mas anoto placa desde que me assaltaram em dois mil e doze. Eu tenho um caderninho, pode olhar.
-     레옹시우: 흰 픽업트럭이고 마나우스 번호판이 "칠칠"로 끝나요. 나는 참견쟁이는 아니지만 이천십이 년에 강도를 당한 뒤로 번호판을 적어요. 수첩이 있으니 봐도 돼요.
+     레옹시우: 흰 픽업트럭이고 마나우스 번호판이 "칠칠"로 끝나요. 나는 참견꾼은 아니지만 이천십이 년에 강도를 당한 뒤로 번호판을 적어요. 수첩이 있으니 봐도 돼요.
 
 058. KAIO: Agradeço, mas sem exagero, pra não chamar atenção. Eu vou só copiar os três últimos números e a data, e depois eu esqueço que o senhor me mostrou. É tudo que a gente precisa.
      카이우: 감사하지만 눈에 안 띄게 과하지 않게요. 마지막 숫자 세 개와 날짜만 베끼고 보여 주신 건 잊을게요. 우리에게 필요한 건 그게 다예요.
 
 
 ### 장면 5 — 사무소 안쪽 책상, 오후 (영수증 장부와 현금 띠지)
-059. MARILDA: Pronto, olha o talão azul. Cada recibo tem número, data e carimbo da loja. O número quatrocentos e doze foi o primeiro da lancha grande, e o quatrocentos e vinte e nove foi o de ontem.
-     마릴다: 자, 파란 장부 보세요. 영수증마다 번호와 날짜와 가게 도장이 있어요. 사백십이 번이 대형 쾌속정의 첫 번째였고 사백이십구 번이 어제 거예요.
+059. MARILDA: Pronto, olha o talão azul. Cada recibo tem número, data e carimbo da loja. O número quatrocentos e doze foi o primeiro da lancha grande, e o quatrocentos e vinte e oito foi o de ontem.
+     마릴다: 자, 파란 장부 보세요. 영수증마다 번호와 날짜와 가게 도장이 있어요. 사백십이 번이 대형 쾌속정의 첫 번째였고 사백이십팔 번이 어제 거예요.
 
 060. KAIO: Dezessete recibos em dezessete dias, todos em nome da Norte Alfa Consultoria. E todos com o mesmo valor, mil e quatrocentos reais por dia. Isso é muita regularidade pra um cliente de aventura.
      카이우: 십칠 일 동안 영수증 열일곱 장이고 전부 노르치 알파 컨설팅 명의네요. 값도 전부 하루 천사백 헤알로 같고요. 모험하는 고객치고 너무 규칙적이에요.
@@ -239,10 +239,10 @@
      카이우: 제 버릇이에요, 마릴다 부인. 모든 종이는 들을 인내심이 있는 사람에게 이야기를 들려준다고 배웠어요. 보여 주셔서 고맙고 커피는 더 감사해요, 아주 맛있었어요.
 
 069. TADEU: Kaio, aqui é o Tadeu, pelo fone. Mandei um pessoal olhar a cinta que você fotografou, e já tem um dado: "M.R." bate com uma caixa de agência do centro de Manaus, que atende cliente empresarial.
-     타데우: 카이우, 이어폰 속 타데우야. 네가 찍은 띠지를 사람들에게 보게 했는데 벌써 단서가 나왔어. "M.R."은 마나우스 시내 지점의 기업 고객 담당 창구와 일치해.
+     타데우: 카이우, 이어폰 속 타데우예요. 당신이 찍은 띠지를 사람들에게 보게 했는데 벌써 단서가 나왔어요. "M.R."은 마나우스 시내 지점의 기업 고객 담당 창구와 일치해요.
 
 070. KAIO: Recebi, mas agora eu não posso responder, estou com a dona Marilda na frente. Vou só dizer "chocolate" pra você saber que está tudo bem, e que eu continuo a conversa mais tarde.
-     카이우: 받았지만 지금은 대답할 수 없어, 마릴다 부인이 앞에 있거든. "초콜릿"이라고만 말할게, 다 괜찮고 대화는 나중에 이어 가겠다는 걸 알도록.
+     카이우: 받았지만 지금은 대답할 수 없어요, 마릴다 부인이 앞에 있거든요. "초콜릿"이라고만 말할게요, 다 괜찮고 대화는 나중에 이어 가겠다는 걸 알도록요.
 
 071. MARILDA: Chocolate? Eu tenho uns bombons de cupuaçu na gaveta, se o senhor quiser. É que o meu marido adorava, e eu sempre guardo um pouco, mesmo depois de tantos anos. Pode pegar dois.
      마릴다: 초콜릿이요? 서랍에 쿠푸아수 봉봉이 있어요, 원하시면요. 제 남편이 좋아해서 그렇게 오랜 세월 뒤에도 항상 조금씩 남겨 둬요. 두 개 가져가세요.
@@ -253,43 +253,43 @@
 
 ### 장면 6 — 타바팅가의 작은 여관 방, 오후 (엘레나와 타데우의 분석)
 073. HELENA: Kaio, ouvi tudo. Você trabalhou bem, mas agora precisamos organizar o que temos. A Norte Alfa Consultoria, em Manaus, paga em dinheiro vivo uma lancha por dia, durante dezessete dias.
-     엘레나: 카이우, 다 들었어. 잘했고 이제 가진 걸 정리해야 해. 마나우스의 노르치 알파 컨설팅이 십칠 일 동안 하루에 쾌속정 한 대씩을 현금으로 지불했어.
+     엘레나: 카이우, 다 들었어요. 잘했고 이제 가진 걸 정리해야 해요. 마나우스의 노르치 알파 컨설팅이 십칠 일 동안 하루에 쾌속정 한 대씩을 현금으로 지불했어요.
 
 074. TADEU: Dezessete vezes mil e quatrocentos dá vinte e três mil e oitocentos reais. Mais o combustível, que o seu Leôncio disse que é pago em dinheiro vivo. Eu estimo uns quarenta mil no total, entre barco, gasolina e gente.
-     타데우: 천사백 곱하기 십칠은 이만 삼천팔백 헤알이야. 거기에 레옹시우 씨가 현금으로 낸다고 한 연료비. 배, 휘발유, 사람 값을 합쳐 총 사만 정도로 추산해.
+     타데우: 천사백 곱하기 십칠은 이만 삼천팔백 헤알이에요. 거기에 레옹시우 씨가 현금으로 낸다고 한 연료비가 있고요. 배, 휘발유, 사람 값을 합쳐 총 사만 정도로 추산해요.
 
 075. KAIO: Quarenta mil em três semanas, só pra acompanhar uma vila do rio. É muito dinheiro pra vigiar gente que quase nem tem telefone. A conta não fecha com um simples interesse turístico.
      카이우: 삼 주에 사만이라니, 강 마을 하나를 따라붙으려고요. 전화도 거의 없는 사람들을 감시하기엔 큰돈이에요. 단순한 관광 관심으로는 계산이 안 맞아요.
 
 076. HELENA: E a pista da cinta ajuda: o carimbo de Manaus, oito dias atrás, indica um saque de banco numa agência de cliente empresarial. Se for a Norte Alfa, a empresa tem conta lá, e a conta mostra de onde vem o dinheiro.
-     엘레나: 띠지 단서도 도움이 돼. 팔 일 전 마나우스 도장은 기업 고객 지점의 은행 인출을 가리켜. 노르치 알파라면 거기 계좌가 있고 계좌는 돈이 어디서 오는지 보여 줘.
+     엘레나: 띠지 단서도 도움이 돼요. 팔 일 전 마나우스 도장은 기업 고객 지점의 은행 인출을 가리켜요. 노르치 알파라면 거기 계좌가 있고 계좌는 돈이 어디서 오는지 보여 줘요.
 
-077. TADEU: Só que ver conta de empresa exige ordem judicial, e isso passa pelo gabinete, e o gabinete a gente não pode confiar. Eu tenho um amigo no banco, mas ele não vai me dar de mão beijada.
-     타데우: 그런데 기업 계좌를 보려면 법원 명령이 필요하고 그건 사무실을 거치는데 사무실은 믿을 수 없어. 은행에 친구가 있지만 그가 나한테 공짜로 넘겨주진 않을 거야.
+077. TADEU: Só que ver conta de empresa exige ordem judicial, e isso passa pelo gabinete, e no gabinete a gente não pode confiar. Eu tenho um amigo no banco, mas ele não vai me dar de mão beijada.
+     타데우: 그런데 기업 계좌를 보려면 법원 명령이 필요하고 그건 사무실을 거치는데 사무실은 믿을 수 없어요. 은행에 친구가 있지만 그가 저한테 공짜로 넘겨주진 않을 거예요.
 
 078. HELENA: Eu falo com ele. Conheço o responsável pela segurança dessa rede de bancos desde a época de academia, e ele me deve um favor antigo, que eu nunca cobrei. Hoje é o dia de pôr os pingos nos is.
-     엘레나: 내가 그와 얘기할게. 그 은행 보안 책임자를 학교 때부터 알고 그는 내가 한 번도 청구하지 않은 오래된 신세를 졌어. 오늘이 분명히 짚고 갈 날이야.
+     엘레나: 내가 그와 얘기할게요. 그 은행 보안 책임자를 학교 때부터 알고 그는 내가 한 번도 청구하지 않은 오래된 신세를 졌어요. 오늘이 분명히 짚고 갈 날이에요.
 
 079. KAIO: Boa, chefe. Se ele puder só confirmar o padrão, sem passar números de conta, a gente já ganha muito. Eu quero saber se saques desse valor aparecem toda semana, no mesmo horário.
      카이우: 좋아요, 팀장님. 계좌 번호를 주지 않고 패턴만 확인해 줘도 많은 걸 얻어요. 이 정도 금액의 인출이 매주 같은 시간에 나타나는지 알고 싶어요.
 
 080. HELENA: Isso se chama fracionamento, Kaio. Em vez de sacar tudo de uma vez, a pessoa saca valores parecidos, em dias diferentes, pra não chamar atenção do sistema. É o tipo de coisa que dá pra ver olhando uma lista.
-     엘레나: 그건 분할 인출이라고 해, 카이우. 한 번에 다 뽑는 대신 비슷한 금액을 다른 날 뽑아서 시스템의 눈에 띄지 않게 하는 거야. 목록을 보면 알 수 있는 종류의 일이야.
+     엘레나: 그건 분할 인출이라고 해요, 카이우. 한 번에 다 뽑는 대신 비슷한 금액을 다른 날 뽑아서 시스템의 눈에 띄지 않게 하는 거예요. 목록을 보면 알 수 있는 종류의 일이에요.
 
 081. TADEU: E tem outra pista boa: a placa da caminhonete branca, final sete-sete. Eu vou ver o registro do veículo no sistema de trânsito de Manaus. Se estiver em nome de empresa, a gente acha uma ponta.
-     타데우: 그리고 좋은 단서가 하나 더 있어. 흰 픽업트럭 번호판 끝 칠칠. 마나우스 교통 시스템에서 차량 등록을 볼게. 회사 명의라면 실마리가 나와.
+     타데우: 그리고 좋은 단서가 하나 더 있어요. 흰 픽업트럭 번호판 끝 칠칠. 마나우스 교통 시스템에서 차량 등록을 볼게요. 회사 명의라면 실마리가 나와요.
 
 082. KAIO: E o homem de barba grisalha que fica no carro? Se for o chefe dos de bota preta, a gente tem um nome pra começar. Se não for, pelo menos tem um rosto, e rosto vale mais que nome.
      카이우: 차에 남아 있는 희끗한 수염의 남자는요? 검은 부츠 무리의 우두머리라면 이름을 시작할 수 있어요. 아니라도 얼굴이 생기고 얼굴은 이름보다 값져요.
 
 083. HELENA: Cuidado com o rosto. Ele pode ser o mesmo que mandou o major assinar o termo, e eu prefiro não colocar você na frente dele sem plano. Registra, não confronta. Entendido?
-     엘레나: 얼굴은 조심해. 소령에게 서류에 서명을 받아 오라고 시킨 사람과 같을 수 있고 계획 없이 자네를 그 앞에 세우고 싶지 않아. 기록하되 맞서진 마. 알겠나?
+     엘레나: 얼굴은 조심해요. 소령에게 서류에 서명을 받아 오라고 시킨 사람과 같을 수 있고, 계획 없이 당신을 그 앞에 세우고 싶지 않아요. 기록하되 맞서진 말아요. 알겠어요?
 
 084. KAIO: Entendido, chefe. A tarde ainda é longa, e eu quero voltar ao cais pra observar a movimentação de combustível, sem chamar atenção, no horário em que o seu Leôncio disse que o moço aparece.
      카이우: 알겠습니다, 팀장님. 오후는 아직 길고, 레옹시우 씨가 청년이 나타난다고 한 시간대에 눈에 안 띄게 선착장으로 돌아가 연료 움직임을 관찰하고 싶어요.
 
 085. HELENA: Faça isso, mas pense na saída antes de pensar na entrada. E, Kaio: o general Aragão confirmou a imprensa na fronteira daqui a quatro dias. A gente precisa mais do que suspeitas até lá.
-     엘레나: 그렇게 해, 하지만 들어가기 전에 나갈 길부터 생각해. 그리고 카이우, 아라가웅 장군이 나흘 뒤 국경에 기자단을 확정했어. 그때까지 의심 이상이 필요해.
+     엘레나: 그렇게 해요, 하지만 들어가기 전에 나갈 길부터 생각해요. 그리고 카이우, 아라가웅 장군이 나흘 뒤 국경에 기자단을 확정했어요. 그때까지 의심 이상이 필요해요.
 
 
 ### 장면 7 — 선착장 바 앞, 해 질 녘 (바에 들른 사복 장교를 관찰하는 카이우)
@@ -338,25 +338,25 @@
 
 ### 장면 8 — 약품 운반선 위, 해가 지고 난 뒤 (귀갓길의 정치 농담과 정리)
 100. ODILON: Subiu, rapaz? Cuidado com o degrau, que o barco balança. Eu descarreguei o remédio e ainda recebi um frasco de cachaça de presente do Leôncio. Mas não vou beber, que eu dirijo.
-     오딜롱: 탔소, 젊은이? 발판 조심해요, 배가 흔들리니까. 약을 내렸고 레옹시우가 선물로 카샤사 한 병도 줬는데 운전해야 하니 마시지 않겠소.
+     오딜롱: 탔소, 젊은이? 발판 조심하시오, 배가 흔들리니까. 약을 내렸고 레옹시우가 선물로 카샤사 한 병도 줬는데 운전해야 하니 마시지 않겠소.
 
 101. KAIO: Subi, seu Odilon, e o senhor tem toda a razão de não beber. O rio à noite não perdoa. Foi um dia comprido, mas com bons resultados. Eu encontrei uma cinta, uma placa e um homem de bota.
      카이우: 탔어요, 오딜롱 씨, 안 마시는 게 옳아요. 밤의 강은 봐주지 않으니까요. 긴 하루였지만 결과는 좋았어요. 띠지 하나, 번호판 하나, 부츠 신은 남자 하나를 찾았죠.
 
 102. ODILON: Três coisas num dia só, e ainda dizem que o rio é lento. Mas me conta, rapaz: você acha mesmo que um papel de banco e uma placa de carro derrubam um general, ou isso é só sonho de funcionário?
-     오딜롱: 하루에 셋이라니 강이 느리다는 말은 뭐람. 그런데 말해 봐요, 젊은이. 은행 종이와 자동차 번호판이 정말 장군을 쓰러뜨린다고 생각하오, 아니면 공무원의 꿈이오?
+     오딜롱: 하루에 셋이라니 강이 느리다는 말이 무색하오. 그런데 말해 봐요, 젊은이. 은행 종이와 자동차 번호판이 정말 장군을 쓰러뜨린다고 생각하오, 아니면 공무원의 꿈이오?
 
 103. KAIO: Um papel de banco não derruba general, seu Odilon. Mas muitos papéis juntos mostram uma imagem que nenhum general consegue negar. Dinheiro é o único personagem que não sabe mentir direito.
      카이우: 은행 종이 한 장이 장군을 쓰러뜨리진 않아요, 오딜롱 씨. 하지만 많은 종이가 모이면 어떤 장군도 부정 못 할 그림을 보여 줘요. 돈은 제대로 거짓말할 줄 모르는 유일한 등장인물이에요.
 
 104. ODILON: Bonito isso. Eu vou repetir pro meu compadre, o delegado de Benjamin Constant, que gosta de frase de efeito. Mas em política, rapaz, a verdade demora e a mentira chega de lancha.
-     오딜롱: 멋지오. 효과 있는 문장을 좋아하는 벵자밍 콘스탕 경찰서장 친구에게 반복해 줘야겠소. 그런데 정치에선 말이오, 진실은 늦고 거짓말은 쾌속정으로 와요.
+     오딜롱: 멋지오. 효과 있는 문장을 좋아하는 벵자밍 콘스탕 경찰서장 친구에게 반복해 줘야겠소. 그런데 정치에선 말이오, 진실은 늦고 거짓말은 쾌속정으로 오오.
 
 105. KAIO: Boa! Aliás, ouvi uma piada em Tabatinga: o político promete o céu, a terra e o mar, mas só entrega o mar, porque ele já está na lama. O senhor conhece alguma melhor?
      카이우: 좋네요! 그러고 보니 타바팅가에서 농담을 들었어요. 정치인은 하늘과 땅과 바다를 약속하지만 바다만 주는데 이미 그가 진흙탕에 있어서래요. 더 나은 걸 아세요?
 
 106. ODILON: Conheço uma do tempo do meu pai: um deputado visitou a vila e prometeu uma escola, um posto e uma ponte. A vila inteira bateu palma. Passou um ano, ele voltou, e a vila já tinha feito tudo sozinha.
-     오딜롱: 아버지 때 농담이 하나 있소. 한 의원이 마을을 방문해 학교, 보건소, 다리를 약속했고 마을 전체가 박수쳤지. 일 년 뒤 그가 돌아왔을 땐 마을이 이미 전부 스스로 해 놨소.
+     오딜롱: 아버지 때 농담이 하나 있소. 한 의원이 마을을 방문해 학교, 보건소, 다리를 약속했고 마을 전체가 박수를 쳤소. 일 년 뒤 그가 돌아왔을 땐 마을이 이미 전부 스스로 해 놨소.
 
 107. KAIO: E o deputado? Pediu pra tirar foto na ponte, imagino. Isso é universal, seu Odilon: o político só aparece quando a obra está pronta, e ainda diz que foi ele que pensou nela.
      카이우: 의원은요? 다리 위에서 사진을 찍자고 했겠죠. 보편적인 거예요, 오딜롱 씨. 정치인은 공사가 끝나야 나타나서 자기가 구상했다고 말해요.
@@ -365,10 +365,10 @@
      오딜롱: 정치 예술 작품을 만들었다고 했소. 돈 안 쓰고 약속하면서 박수까지 받으니까. 입찰이 필요 없는 유일한 공사 같소. 봐요, 마을 불빛이 벌써 보이오.
 
 109. KAIO: Já vejo. A luz do rádio, com a antena que o professor Adriano cuida com tanto carinho. Daqui eu só espero que a dona Iracema esteja de bom humor, e que o Bira não tenha tirado a minha rede.
-     카이우: 보여요. 아드리아누 선생님이 정성껏 돌보는 안테나 달린 무전실 불빛이요. 여기서 바라는 건 이라세마 어르신이 기분이 좋으시고 비라가 제 해먹을 치우지 않았기를 바라는 것뿐이에요.
+     카이우: 보여요. 아드리아누 선생님이 정성껏 돌보는 안테나 달린 무전실 불빛이요. 여기서 제가 바라는 건 이라세마 어르신이 기분이 좋으시고 비라가 제 해먹을 치우지 않았기를, 그것뿐이에요.
 
 110. ODILON: Ele não ia fazer isso, o rapaz é bom. E fica tranquilo, se o Bira te expulsar da rede, eu empresto a minha, que é mais larga e mais velha, mas aguenta qualquer funcionário público cansado.
-     오딜롱: 그럴 리 없소, 착한 청년이니. 걱정 마요, 비라가 해먹에서 쫓아내면 내 걸 빌려주겠소, 더 넓고 낡았지만 지친 공무원은 다 버텨요.
+     오딜롱: 그럴 리 없소, 착한 청년이니. 걱정 마요, 비라가 해먹에서 쫓아내면 내 걸 빌려주겠소, 더 넓고 낡았지만 지친 공무원은 다 버티오.
 
 
 ### 장면 9 — 타피라이 선착장과 방문자의 집, 밤 (이라세마에게 올리는 보고)
@@ -408,39 +408,39 @@
 
 ### 장면 10 — 방문자의 집, 한밤 (엘레나의 소식과 서류에 대한 준비)
 122. HELENA: Kaio, tenho notícia. Falei com o meu amigo do banco: a Norte Alfa tem mesmo conta na agência Centro, com saques de noventa mil reais, em quatro parcelas, sempre às terças. É o tal fracionamento.
-     엘레나: 카이우, 소식이 있어. 은행 친구와 얘기했는데 노르치 알파는 센트루 지점에 정말 계좌가 있고 구만 헤알을 네 번에 나눠 늘 화요일마다 인출했어. 바로 그 분할 인출이야.
+     엘레나: 카이우, 소식이 있어요. 은행 친구와 얘기했는데 노르치 알파는 센트루 지점에 정말 계좌가 있고 구만 헤알을 네 번에 나눠 늘 화요일마다 인출했어요. 바로 그 분할 인출이에요.
 
 123. KAIO: Quatro parcelas de noventa mil, e o dinheiro entra na conta de quem? Eu posso arriscar um palpite, mas eu prefiro esperar o nome, em vez de dar nome aos bois sem prova.
      카이우: 구만 헤알 네 번이라, 그 돈은 누구 계좌로 들어와요? 짐작은 할 수 있지만 증거 없이 이름을 콕 집어 말하기보다 이름을 기다리겠어요.
 
 124. HELENA: Muito prudente. O dinheiro entra de uma conta de uma empresa de consultoria em Brasília, que por sua vez recebe de duas associações de empresários do setor de segurança. A conta fecha num lugar que me incomoda.
-     엘레나: 아주 신중하군. 돈은 브라질리아의 한 컨설팅 회사 계좌에서 들어오는데 그 회사는 다시 보안 업종 기업인 협회 두 곳에서 받아. 계산은 나를 불편하게 하는 곳에서 맞아.
+     엘레나: 아주 신중하네요. 돈은 브라질리아의 한 컨설팅 회사 계좌에서 들어오는데 그 회사는 다시 보안 업종 기업인 협회 두 곳에서 받아요. 계산은 나를 불편하게 하는 곳에서 맞아요.
 
-125. TADEU: Nó da questão, visse? Uma dessas associações é a mesma que ligou pro Kaio, no dia que ele chegou em Manaus, se apresentando como "assessoria de empresários". O número deles foi cancelado em vinte minutos.
-     타데우: 핵심이야, 알지? 그 협회 중 하나가 카이우가 마나우스에 도착한 날 전화해서 "기업인 자문"이라고 소개한 곳이야. 그들 번호는 이십 분 만에 해지됐고.
+125. TADEU: Nó da questão, visse? Uma dessas associações é a mesma que ligou pro Kaio, no dia em que ele chegou em Manaus, se apresentando como "assessoria de empresários". O número deles foi cancelado em vinte minutos.
+     타데우: 핵심이에요, 알죠? 그 협회 중 하나가 카이우가 마나우스에 도착한 날 전화해서 "기업인 자문"이라고 소개한 곳이에요. 그들 번호는 이십 분 만에 해지됐고요.
 
 126. KAIO: Então o dinheiro sai de empresários da segurança em Brasília, passa por uma consultoria de fachada, vai pra Manaus em saques picados, e chega num barco de camisa azul que vigia uma vila. É um caminho comprido, mas dá pra enxergar.
      카이우: 그럼 돈은 브라질리아 보안 업계 기업인에게서 나와 위장 컨설팅 회사를 거쳐 마나우스에서 쪼개어 인출되고 마을을 감시하는 파란 셔츠 배에 도착하는 거네요. 긴 길이지만 보여요.
 
 127. HELENA: E o final do caminho é o major Peixoto e o general Aragão, pela lógica. Mas a lógica não é prova, e eu preciso que a prova seja uma coisa que a Justiça aceite. O papel que o major trouxer vai ser o próximo elo.
-     엘레나: 그리고 논리상 길의 끝은 페이슈투 소령과 아라가웅 장군이야. 하지만 논리는 증거가 아니고 나는 증거가 법원이 받아들이는 것이어야 해. 소령이 가져오는 서류가 다음 고리가 될 거야.
+     엘레나: 그리고 논리상 길의 끝은 페이슈투 소령과 아라가웅 장군이에요. 하지만 논리는 증거가 아니고 저는 증거가 법원이 받아들이는 것이어야 해요. 소령이 가져오는 서류가 다음 고리가 될 거예요.
 
 128. TADEU: Eu já separei três modelos de documento militar de verdade, com selo, numeração e papel. Mandei pro canal criptografado do Bira. Se acontecer de o papel do major não ter pé nem cabeça, a gente vai ver a diferença.
-     타데우: 진짜 군 문서 세 가지 서식을 직인과 번호와 종이까지 추려 놨어. 비라의 암호화 채널로 보냈어. 소령의 서류가 앞뒤가 안 맞으면 차이를 보게 될 거야.
+     타데우: 진짜 군 문서 세 가지 서식을 직인과 번호와 종이까지 추려 놨어요. 비라의 암호화 채널로 보냈어요. 소령의 서류가 앞뒤가 안 맞으면 차이를 보게 될 거예요.
 
 129. KAIO: Ótimo. E o Bira vai estudar os três modelos antes de o major chegar. Chefe, eu peço só uma coisa: se a dona Iracema decidir assinar alguma coisa, que seja por vontade própria, e não por pressão nenhuma.
      카이우: 좋아요. 그리고 비라는 소령이 도착하기 전에 세 서식을 공부할 거예요. 팀장님, 하나만 부탁해요. 이라세마 어르신이 뭔가 서명하기로 결정한다면 어떤 압박 때문이 아니라 자기 의지여야 해요.
 
 130. HELENA: Concordo, e o general não vai ter assinatura nenhuma enquanto eu estiver aqui, uai. Descanse, Kaio. Amanhã o Bira e você estudam o papel, e depois de amanhã o major aparece com a pasta e o sorriso.
-     엘레나: 동의해, 그리고 내가 여기 있는 한 장군은 어떤 서명도 얻지 못할 거야. 쉬어, 카이우. 내일 비라와 서류를 공부하고 모레 소령이 서류철과 미소를 들고 나타날 거야.
+     엘레나: 동의해요, 그리고 내가 여기 있는 한 장군은 어떤 서명도 얻지 못할 거예요. 쉬어요, 카이우. 내일 비라와 서류를 공부하고 모레 소령이 서류철과 미소를 들고 나타날 거예요.
 
 131. KAIO: E nós vamos receber o major com banco, água e silêncio, como a dona Iracema ensinou. Boa noite, chefe. Boa noite, Tadeu. E se o Tadeu quiser tapioca, que me peça de manhã, sem barulho.
-     카이우: 그리고 이라세마 어르신이 가르쳐 주신 대로 의자와 물과 침묵으로 소령을 맞이할 겁니다. 안녕히 주무세요, 팀장님. 잘 자, 타데우. 타피오카를 원하면 내일 아침 조용히 부탁해.
+     카이우: 그리고 이라세마 어르신이 가르쳐 주신 대로 의자와 물과 침묵으로 소령을 맞이할 겁니다. 안녕히 주무세요, 팀장님. 잘 자요, 타데우. 타피오카를 원하면 내일 아침 조용히 부탁해요.
 
 132. TADEU: Tô fora, mermão. Se eu falar de tapioca de noite, a dona Neide acorda de sonho e liga pra todo mundo. Boa noite, e que o rio te ouça só quando você quiser.
-     타데우: 난 빠질게, 친구. 밤에 타피오카 얘기하면 네이지 부인이 꿈에서 깨서 모두에게 전화하실 거야. 잘 자, 강이 네가 원할 때만 네 말을 듣기를.
+     타데우: 전 빠질게요, 친구. 밤에 타피오카 얘기하면 네이지 부인이 꿈에서 깨서 모두에게 전화하실 거예요. 잘 자요, 강이 당신이 원할 때만 당신 말을 듣기를.
 
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 파란 셔츠 쾌속정 "피라이바 세군다"는 타바팅가의 관광 대행사 "아구아스 두 노르치"의 배로, 마나우스의 "노르치 알파 컨설팅" 명의로 17일째 매일 1,400헤알을 현금 선불로 빌려 간다. 은행 띠지(마나우스 센트루 지점, 이니셜 M.R.)와 영수증 번호(412~429), 연료는 새 지폐 현금. 번호판 끝 77의 흰 픽업트럭과 차에 남는 희끗한 수염의 남자, 사복 장교(소령으로 추정)가 바에서 "노파의 서명", "서류철"을 말함. 노르치 알파의 자금은 브라질리아 컨설팅 회사와 보안 업종 협회 두 곳에서 오며 협회 중 하나는 2화의 협박 전화와 연결됨. 이라세마: "우리가 간직한 건 비밀이 아니라 기억이다"(공책의 정체는 확정하지 않음).
+- 복선: 파란 셔츠 쾌속정 "피라이바 세군다"는 타바팅가의 관광 대행사 "아구아스 두 노르치"의 배로, 마나우스의 "노르치 알파 컨설팅" 명의로 17일째 매일 1,400헤알을 현금 선불로 빌려 간다. 은행 띠지(마나우스 센트루 지점, 이니셜 M.R.)와 영수증 번호(412~428), 연료는 새 지폐 현금. 번호판 끝 77의 흰 픽업트럭과 차에 남는 희끗한 수염의 남자, 사복 장교(소령으로 추정)가 바에서 "노파의 서명", "서류철"을 말함. 노르치 알파의 자금은 브라질리아 컨설팅 회사와 보안 업종 협회 두 곳에서 오며 협회 중 하나는 2화의 협박 전화와 연결됨. 이라세마: "우리가 간직한 건 비밀이 아니라 기억이다"(공책의 정체는 확정하지 않음).
 - 다음 화로 이어지는 끈: 모레 정오 소령이 서류를 들고 타피라이에 오며, 카이우와 비라가 서류의 진위를 가려낼 준비를 한다.

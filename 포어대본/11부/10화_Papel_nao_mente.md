@@ -41,13 +41,13 @@
      카이우: 잘 기억합니다. 저는 지금도 뭔가에 서명할 때마다 그분이 생각나요. 종이 한 장이 누구 손도 대지 않고 사람을 해칠 수 있다는 걸 처음 깨달은 사건이었어요.
 
 006. HELENA: Pois então escuta a missão desta semana. A doutora Marlene Quintão recebeu, de uma fonte dela em Manaus, a cópia de uma licença nova, com data recente, ligada a uma das três fachadas. Ela quer saber se é verdadeira antes de levar o caso ao juiz.
-     엘레나: 그럼 이번 주 임무를 들어요. 말레니 퀸탕 검사가 마나우스의 제보자에게서 최근 날짜의 새 허가서 사본을 받았어요. 세 페이퍼컴퍼니 중 하나와 연결된 거예요. 판사에게 가져가기 전에 진본인지 알고 싶어 해요.
+     엘레나: 그럼 이번 주 임무를 들어요. 마를레니 킨탕 검사가 마나우스의 제보자에게서 최근 날짜의 새 허가서 사본을 받았어요. 세 페이퍼컴퍼니 중 하나와 연결된 거예요. 판사에게 가져가기 전에 진본인지 알고 싶어 해요.
 
 007. TADEU: Eu posso olhar a parte digital, mas papel de verdade é com o Kaio. Ele tem mão de escrivão, só não gosta que eu diga isso porque fica convencido, tá ligado?
      타데우: 디지털 쪽은 제가 볼 수 있지만, 진짜 종이는 카이우 몫이에요. 기록 담당 서기관의 손 같거든요. 우쭐댈까 봐 본인한테 말은 안 하지만요, 아시죠?
 
 008. KAIO: Eu fico convencido é com a sua comida, Tadeu, que é de graça. De custódia eu sei o básico: o que a Marlene me ensinou naquele caso antigo e o curso rápido que a gente fez no ano passado. Mas bora, eu pego o avião amanhã cedo.
-     카이우: 제가 우쭐해지는 건 공짜로 얻어먹는 네 음식 때문이야, 타데우. 증거 보관은 기본만 알아. 오래전 사건에서 말레니가 가르쳐 준 것과 작년에 한 속성 과정 정도지. 아무튼 내일 아침 비행기 탈게.
+     카이우: 내가 우쭐해지는 건 공짜로 얻어먹는 네 음식 때문이야, 타데우. 증거 보관은 기본만 알아. 오래전 사건에서 마를레니가 가르쳐 준 것과 작년에 한 속성 과정 정도지. 아무튼 내일 아침 비행기 탈게.
 
 009. HELENA: Leva o kit de custódia: sacos, lacres e formulários. E Kaio, uma coisa: se a licença for falsa, isso não é motivo para comemorar. Falso demais pode significar que alguém quer que a gente ache o falso.
      엘레나: 증거 보관 키트, 그러니까 봉투와 봉인과 양식을 가져가요. 그리고 카이우, 한 가지. 허가서가 가짜여도 좋아할 일이 아니에요. 너무 가짜 같다면 누군가 우리가 가짜를 찾길 바라는 걸 수도 있으니까요.
@@ -68,14 +68,14 @@
 014. NEIDE: Meu filho, você comeu? Tô ligando faz meia hora e você nem atende. Eu já estava rezando o terço pra saber se você estava vivo ou só trabalhando, que pra mim às vezes é a mesma coisa.
      네이지: 얘야, 밥은 먹었니? 삼십 분째 전화하는데 받지도 않네. 네가 살아 있는지 일하는 중인지 알려고 묵주기도를 올리고 있었단다. 나한테는 가끔 그게 같은 말이야.
 
-015. KAIO: Mãe, tô vivo, tô comendo, e tô inteiro. Eu estava numa reunião que acabou de terminar. A senhora tem que ligar mais cedo ou mais tarde, não precisa ser sempre às onze da noite.
-     카이우: 엄마, 살아 있고, 먹고 있고, 멀쩡해요. 방금 끝난 회의 중이었어요. 일찍이든 늦게든 전화하셔도 되는데 매번 밤 11시일 필요는 없잖아요.
+015. KAIO: Mãe, tô vivo, tô comendo, e tô inteiro. Eu estava numa reunião que acabou de terminar. A senhora pode ligar mais cedo, não precisa ser sempre às onze da noite.
+     카이우: 엄마, 살아 있고, 먹고 있고, 멀쩡해요. 방금 끝난 회의 중이었어요. 좀 더 일찍 전화하셔도 되는데 매번 밤 11시일 필요는 없잖아요.
 
 016. NEIDE: Ah, agora a mãe tem hora marcada? Eu te dei à luz às sete da manhã e você me deu vinte horas de trabalho, então eu ligo a hora que eu quiser. Mas me diz, o que você jantou?
      네이지: 아, 이제 엄마가 정해진 시간에 전화해야 하니? 널 아침 7시에 낳았고 진통은 스무 시간이었어. 그러니 난 내가 원할 때 전화할 거야. 그건 그렇고 저녁은 뭘 먹었니?
 
 017. KAIO: Um arroz com feijão e um bife acebolado que a Luíza deixou pronto. Uma comida simples, mas na maior. Só faltou a sua farofa, que ninguém no Planalto sabe fazer igual.
-     카이우: 루이자가 만들어 둔 밥에 콩, 양파 스테이크요. 단출해도 최고였어요. 엄마의 파로파만 빠졌죠. 이 도시 누구도 엄마처럼은 못 만들거든요.
+     카이우: 루이자가 만들어 둔 밥과 콩, 양파 스테이크요. 단출해도 최고였어요. 엄마의 파로파만 빠졌죠. 이 도시 누구도 엄마처럼은 못 만들거든요.
 
 018. NEIDE: Hm, farofa de Brasília é farofa de turista. Mas tá bom, você comeu. Agora me conta, você viu o jogo de domingo? O Azulão perdeu de novo, e o seu pai, que Deus o tenha, estaria reclamando do juiz até hoje.
      네이지: 흠, 브라질리아 파로파는 관광객용이야. 그래도 먹었다니 됐다. 이제 말해 봐, 일요일 경기 봤니? 아줄랑이 또 졌어. 네 아버지가 살아 계셨다면 오늘까지도 심판 욕을 하고 계실 거다.
@@ -163,7 +163,7 @@
      마를레니: 좋은 규칙이에요. 묘사해요, 노트북에 기관 시스템을 띄워 놓고 하나하나 대조할게요.
 
 045. KAIO: "Licença de lavra número três, dois, nove, emitida em doze de março, em nome da Mineradora Rio Claro Ltda., com sede na rua das Palmeiras, número oitenta, Manaus." Primeira observação: doze de março foi um sábado.
-     카이우: "채굴 허가서 329호, 3월 12일 발급, 히우 클라루 광업 유한회사 명의, 본사 마나우스 반데이란치스 거리 80번지." 첫 번째 관찰은 3월 12일이 토요일이었다는 거예요.
+     카이우: "채굴 허가서 329호, 3월 12일 발급, 히우 클라루 광업 유한회사 명의, 본사 마나우스 팔메이라스 거리 80번지." 첫 번째 관찰은 3월 12일이 토요일이었다는 거예요.
 
 046. MARLENE: Sábado. Órgão público não emite licença de lavra em sábado, pelo menos não com protocolo normal. Anota como observação um.
      마를레니: 토요일이라. 공공기관은 토요일에 채굴 허가서를 발급하지 않아요, 적어도 정상 절차로는요. 관찰 1로 적어요.
@@ -181,7 +181,7 @@
      마를레니: 네 번째는 사건 번호 줄이 나머지 글보다 진하다는 거예요. 새 토너일 수도 있고 나중에 덧붙였을 수도 있죠. 저는 추측이 아니라 묘사하는 문장만 원해요.
 
 051. KAIO: Quinta: o endereço da sede, rua das Palmeiras, oitenta. Doutora, a senhora conhece esse endereço? Eu vou escrever o que a senhora disser, e só o que a senhora disser.
-     카이우: 다섯 번째는 본사 주소 반데이란치스 거리 80번지예요. 이 주소를 아세요? 검사님이 말하는 것만, 말하는 그대로 적을게요.
+     카이우: 다섯 번째는 본사 주소 팔메이라스 거리 80번지예요. 이 주소를 아세요? 검사님이 말하는 것만, 말하는 그대로 적을게요.
 
 052. MARLENE: Conheço, passei na frente umas mil vezes. Era um prédio residencial que foi demolido, e hoje tem um estacionamento no lugar. Mas eu não vou afirmar a data da demolição sem a certidão da prefeitura. Não vou colocar as cartas na mesa antes disso.
      마를레니: 알아요, 천 번은 앞을 지났어요. 주거용 건물이었는데 철거됐고 지금은 그 자리에 주차장이 있어요. 하지만 시청 증명서 없이 철거 날짜를 단언하진 않을래요. 그 전에는 패를 다 보여 주지 않겠어요.
@@ -203,10 +203,10 @@
 
 ### 장면 5 — 마나우스, 검찰청 앞 식당, 수요일 점심 (타데우가 원격으로 합류해 점심을 함께한다)
 058. TADEU: Kaio, tô te vendo na tela e você tá com uma cara de quem comeu limão. Come esse tambaqui que a doutora pediu, que o peixe do Amazonas é arretado e eu daqui só tenho a minha marmita.
-     타데우: 카이우, 화면으로 보니 레몬 먹은 얼굴이야. 검사님이 시킨 땅바키 먹어, 아마존 생선은 끝내주잖아. 나는 여기서 도시락밖에 없다고.
+     타데우: 카이우, 화면으로 보니 레몬 먹은 얼굴이야. 검사님이 시킨 탐바키 먹어, 아마존 생선은 끝내주잖아. 나는 여기서 도시락밖에 못 먹는다고.
 
 059. KAIO: Mermão, eu estou comendo, calma. É que a cabeça está em outro lugar. A doutora Marlene foi à prefeitura confirmar a demolição, e eu estou aqui matutando por que o falsificador deixou tantos erros no papel.
-     카이우: 야, 먹고 있어, 진정해. 머리가 딴 데 가 있을 뿐이야. 말레니 검사님은 철거 확인하러 시청에 가셨고, 나는 위조범이 왜 서류에 이렇게 오류를 많이 남겼는지 곱씹는 중이야.
+     카이우: 야, 먹고 있어, 진정해. 머리가 딴 데 가 있을 뿐이야. 마를레니 검사님은 철거 확인하러 시청에 가셨고, 나는 위조범이 왜 서류에 이렇게 오류를 많이 남겼는지 곱씹는 중이야.
 
 060. TADEU: Pois eu tenho uma notícia que pode ajudar. Passei a imagem digitalizada do papel num programa que compara o padrão do toner e a pixelização do carimbo, e o resultado é interessante. O carimbo é cópia de outro documento que já estava no nosso arquivo.
      타데우: 그럼 도움이 될 소식이 있어. 서류 스캔 이미지를 토너 패턴과 도장 픽셀화를 비교하는 프로그램에 돌렸는데 결과가 흥미로워. 그 도장은 우리 보관소에 이미 있던 다른 문서에서 복사한 거야.
@@ -218,13 +218,13 @@
      타데우: 5년쯤 전 제재소의 옛 허가서야. 장군 사건 때 보관해 둔 거. 도장이 원 왼쪽에 난 흠집까지 똑같아. 그 고무 도장만 갖고 있던 표식이야.
 
 063. KAIO: Então quem fez a licença nova copiou o carimbo de um papel antigo, e a gente consegue provar a cópia comparando o arranhão. Isso a doutora Marlene pode levar ao juiz, porque é uma prova objetiva, sem "parece".
-     카이우: 그럼 새 허가서를 만든 사람이 옛 서류에서 도장을 복사한 거고, 흠집을 비교해서 그 복사를 입증할 수 있다는 거네. 말레니 검사님이 판사에게 가져갈 수 있는 객관적 증거야, "같아 보인다"가 아니라.
+     카이우: 그럼 새 허가서를 만든 사람이 옛 서류에서 도장을 복사한 거고, 흠집을 비교해서 그 복사를 입증할 수 있다는 거네. 마를레니 검사님이 판사에게 가져갈 수 있는 객관적 증거야, "같아 보인다"가 아니라.
 
 064. TADEU: Isso mesmo, visse? E tem mais: o serviço que o falsificador usou pra montar o PDF deixou um rastro no arquivo. O nome do computador está gravado nos metadados, e o nome é "SECRETARIA-MINERA-04".
      타데우: 맞아, 알겠지? 그리고 더 있어. 위조범이 PDF를 만든 서비스가 파일에 흔적을 남겼어. 컴퓨터 이름이 메타데이터에 기록돼 있는데, "SECRETARIA-MINERA-04"야.
 
 065. KAIO: Secretaria, quarta máquina. Isso soa como um computador de repartição pública, não de um escritório de falsários. Será que a gente tem alguém dentro do órgão fazendo vista grossa para os documentos saírem dali?
-     카이우: 비서실, 네 번째 기계. 위조범 사무실 컴퓨터가 아니라 관공서 컴퓨터 같네. 우리가 아는 누군가가 기관 안에서 서류가 나가도록 모른 척하고 있는 걸까?
+     카이우: 비서실, 네 번째 기계. 위조범 사무실 컴퓨터가 아니라 관공서 컴퓨터 같네. 기관 안에 서류가 나가도록 모른 척하는 사람이 있는 걸까?
 
 066. TADEU: Pode ser, pode ser. Mas olha, também pode ser um nome de máquina copiado de propósito pra gente achar que foi gente de dentro. Eu aprendi que em metadado ninguém tem culpa antes de a gente conferir três vezes, oxente.
      타데우: 그럴 수도 있지. 하지만 우리가 내부자 짓이라고 생각하도록 일부러 기계 이름을 베꼈을 수도 있어. 메타데이터는 세 번 확인하기 전에는 누구도 죄가 없다는 걸 배웠거든, 아이고.
@@ -238,7 +238,7 @@
 069. KAIO: Sério? Depois de tanto silêncio? Esse homem não costuma responder nem a juiz. O que mudou?
      카이우: 진짜? 그 오랜 침묵 끝에? 그 사람은 판사한테도 답 안 하는데. 뭐가 달라졌지?
 
-070. TADEU: Nem eu sei, mermão. A mensagem dele é curta: "Aceito um encontro, desde que o interlocutor chegue sozinho e sem papel." Sem papel, imagina, justo agora que a gente só fala de papel. Dá até vontade de rir.
+070. TADEU: Nem eu sei, rapaz. A mensagem dele é curta: "Aceito um encontro, desde que o interlocutor chegue sozinho e sem papel." Sem papel, imagina, justo agora que a gente só fala de papel. Dá até vontade de rir.
      타데우: 나도 몰라, 친구야. 메시지는 짧아. "상대가 혼자, 서류 없이 오면 만남을 받아들이겠습니다." 서류 없이래, 지금 서류 얘기만 하는 판에 말이야. 웃음이 다 나오네.
 
 ### 장면 6 — 마나우스 시내 바, 수요일 밤 (축구 중계를 보며 정치 농담)
@@ -286,7 +286,7 @@
 
 ### 장면 7 — 마나우스, 검찰청 지하 회의실, 목요일 오전 (마를레니와 결과를 종합하고 결정한다)
 085. MARLENE: Kaio, a prefeitura respondeu rápido, o que já é um milagre. O prédio da rua das Palmeiras, oitenta, foi demolido em janeiro do ano passado. Ou seja, em março, quando a licença diz ter sido emitida, o endereço já não existia.
-     마를레니: 카이우, 시청이 빨리 답했어요, 그것만으로도 기적이에요. 반데이란치스 거리 80번지 건물은 작년 1월에 철거됐어요. 즉 허가서가 발급됐다는 3월에는 그 주소가 이미 없었다는 뜻이에요.
+     마를레니: 카이우, 시청이 빨리 답했어요, 그것만으로도 기적이에요. 팔메이라스 거리 80번지 건물은 작년 1월에 철거됐어요. 즉 허가서가 발급됐다는 3월에는 그 주소가 이미 없었다는 뜻이에요.
 
 086. KAIO: Então temos o endereço. E o Tadeu me mandou o comparativo do carimbo: é cópia da autorização da serraria, com o mesmo arranhão. Adicione o sábado, o acento no nome e o número de processo acrescentado.
      카이우: 그럼 주소는 확보됐네요. 타데우가 도장 비교 결과도 보냈어요. 제재소 허가서의 복사본이고 흠집까지 같아요. 토요일, 이름의 악센트, 나중에 덧붙인 번호까지 더하면요.
@@ -326,12 +326,12 @@
      카이우: 아니, 아직. 연방경찰을 부르면 내가 알아챘다는 걸 그들이 알게 되고 차는 사라질 거야. 계속 걷다가 모퉁이 약국에 들어가서 3분 있다가 옆문으로 나갈게. 차가 나를 기다리는지 보자.
 
 098. TADEU: Tá certo. Vou ficar de olho na câmera do posto de gasolina na outra esquina, que pega a saída lateral da farmácia. Vai, bora.
-     타데우: 좋아. 약국 옆문 출구가 잡히는 건너편 주유소 카메라를 볼게. 가, 보라.
+     타데우: 좋아. 약국 옆문 출구가 잡히는 건너편 주유소 카메라를 볼게. 가, 어서.
 
 099. KAIO: Entrei. Estou olhando o espelho do corredor, que mostra a rua toda, e o carro cinza encostou e apagou o farol, só que o motorista não desceu. Está esperando. Isso não é de quem quer assaltar, é de quem quer saber onde eu durmo.
      카이우: 들어왔어. 복도 거울로 거리 전체가 보이는데 회색 차가 붙어서 전조등을 껐어, 운전자는 안 내렸고. 기다리고 있어. 강도 짓이 아니라 내가 어디서 자는지 알고 싶은 자의 행동이야.
 
-100. TADEU: Conferi a placa. É uma placa registrada em nome de uma locadora de Manaus, que por sua vez é cliente de uma das três fachadas do nosso mapa. Mermão, não é à toa que ele está atrás de você.
+100. TADEU: Conferi a placa. É uma placa registrada em nome de uma locadora de Manaus, que por sua vez é cliente de uma das três fachadas do nosso mapa. Rapaz, não é à toa que ele está atrás de você.
      타데우: 번호판 확인했어. 마나우스의 렌터카 업체 명의인데, 그 업체가 우리 지도의 세 페이퍼컴퍼니 중 하나의 고객이야. 친구야, 그가 널 따라붙는 건 괜한 일이 아니야.
 
 101. KAIO: Então eles sabem que eu estou aqui. A pergunta é se sabem o que eu estou fazendo. Vou sair pela porta lateral agora. Se o carro me seguir a pé, a gente muda o plano e eu volto de ônibus pro aeroporto.
@@ -357,7 +357,7 @@
      엘레나: 저도 그 생각을 했어요. 오류가 너무 조잡하면 세 가지 중 하나예요. 서두름, 경멸, 아니면 메시지. 서두름은 받아들이겠고, 경멸이라면 모욕이고, 가장 걱정되는 건 메시지예요.
 
 108. KAIO: Mensagem pra quem? Pra gente, pra doutora Marlene ou pro próprio Keller?
-     카이우: 누구에게 보내는 메시지죠? 우리에게, 말레니 검사님에게, 아니면 켈러 본인에게요?
+     카이우: 누구에게 보내는 메시지죠? 우리에게, 마를레니 검사님에게, 아니면 켈러 본인에게요?
 
 109. HELENA: Esse é o ponto. Se o papel foi feito pra um terceiro, e a gente só interceptou a cópia, o falsificador pode estar dizendo "eu sei, e já providenciei", a alguém que ainda não conhecemos. Tem um comprador do outro lado desse papel.
      엘레나: 바로 그 점이에요. 서류가 제3자를 위해 만들어졌고 우리는 사본만 가로챈 거라면, 위조범은 아직 모르는 누군가에게 "알고 있고 이미 처리했다"고 말하는 걸 수도 있어요. 그 서류 반대편에는 구매자가 있어요.
@@ -385,7 +385,7 @@
      카이우: 먼저 당신 수업 얘기가 듣고 싶어. 무슨 시험을 채점하고 있어? 학생들이 휴대폰으로 답을 베낄 수 있다는 걸 벌써 알아냈어?
 
 117. LUÍZA: Descobriram faz tempo! Hoje, na prova sobre a Constituição, três alunos entregaram o mesmo parágrafo, palavra por palavra, inclusive com o mesmo erro de ortografia. Eu quase aplaudi o caprichinho do erro.
-     루이자: 벌써 오래전에 알아냈지! 오늘 헌법 시험에서 세 학생이 똑같은 단락을 한 글자도 다르지 않게, 똑같은 맞춤법 오류까지 넣어서 냈어. 오류까지 정성 들인 게 박수 칠 뻔했다니까.
+     루이자: 벌써 오래전에 알아냈지! 오늘 헌법 시험에서 세 학생이 똑같은 단락을 한 글자도 다르지 않게, 똑같은 맞춤법 오류까지 넣어서 냈어. 오류까지 정성 들인 모습에 박수 칠 뻔했다니까.
 
 118. KAIO: Hahaha, então até na sala de aula o papel entrega o mentiroso. Me conta, o que você fez? Deu zero pros três ou chamou pra conversar?
      카이우: 하하하, 교실에서도 서류가 거짓말쟁이를 고발하네. 어떻게 했어? 셋 다 0점 줬어, 아니면 불러서 얘기했어?

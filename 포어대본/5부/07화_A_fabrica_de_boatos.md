@@ -33,7 +33,7 @@
      카이우: 기억합니다, 박사님. 타데우가 같은 새벽에 계정 삼백 개가 만들어졌고, 전부 같은 영상을 같은 설명과 같은 분 단위로 공유한다는 걸 보여 줬죠.
 
 003. HELENA: Exato. Só que o robô sozinho não paga a própria conta de luz, uai. Alguém financia a fábrica, e o nosso fio da meada passa por um estúdio em São Paulo, o do Dudu Paiva.
-     엘레나: 맞아요. 그런데 로봇이 혼자 전기세를 내지는 않죠, 어이. 누군가 이 공장에 자금을 대고 있고, 우리가 잡은 실마리는 상파울루의 두두 파이바 스튜디오를 지나가요.
+     엘레나: 맞아요. 그런데 로봇이 혼자 전기세를 내지는 않잖아요. 누군가 이 공장에 자금을 대고 있고, 우리가 잡은 실마리는 상파울루의 두두 파이바 스튜디오를 지나가요.
 
 004. TADEU: Posso explicar essa parte, chefe? O estúdio recebeu três pagamentos de uma agência chamada Farol Criativo, que não tem site, nem funcionário no cadastro, nem telefone que atenda, visse?
      타데우: 이 부분은 제가 설명해도 될까요, 팀장님? 스튜디오가 파롤 크리아치부라는 대행사에서 세 번 돈을 받았는데, 그 회사는 사이트도, 등록된 직원도, 받는 전화도 없어요, 아시겠어요?
@@ -45,10 +45,10 @@
      엘레나: 가설일 뿐이고, 가설은 증거가 아니에요. 그래서 당신을 안으로 들여보내고 싶지만, 너무 조심스럽게 굴지는 말아요. 두두는 영리하고 캠페인 전략을 맡은 호자나 메이렐리스는 더 영리하니까.
 
 007. KAIO: E o Caio Medeiros, doutora? Eu achei que ele ainda fosse a minha porta de entrada no estúdio. A Rosana me ouviu na sexta como alvo da rede, foi gentil, mas disse que o Caio não devia aparecer perto do Dudu enquanto o boletim dezesseis estivesse circulando.
-     카이우: 카이우 메데이루스는 어떻게 되나요, 박사님? 저는 그가 여전히 스튜디오로 들어가는 문이라고 생각했어요. 호자나는 금요일에 저를 그물망의 표적으로서 들어 주고 친절했지만, 속보 16호가 도는 동안 카이우가 두두 근처에 나타나면 안 된다고 했어요.
+     카이우: 카이우 메데이루스는 어떻게 되나요, 박사님? 저는 그가 여전히 스튜디오로 들어가는 문이라고 생각했어요. 호자나는 금요일에 그 계정망의 표적이 된 제 얘기를 들어 주고 친절했지만, 속보 16호가 도는 동안 카이우가 두두 근처에 나타나면 안 된다고 했어요.
 
 008. HELENA: O Caio Medeiros está encerrado, o nome e a foto dele já foram queimados. Mas a Rosana, o Dudu e o pastor continuam sendo a nossa porta, e eles só viram o Caio pouco tempo. Por isso você volta com uma segunda cobertura: Renato Matos, consultor independente de dados, trinta e cinco anos, nascido em Niterói, de óculos, barba por fazer e cabelo mais curto. Ele vende análises de audiência para pequenos negócios e já trabalhou em duas campanhas municipais.
-     엘레나: 카이우 메데이루스는 폐기됐어요. 이름과 사진이 이미 노출됐으니까요. 하지만 호자나, 두두, 목사님은 여전히 우리의 문이고 그들은 카이우를 잠깐밖에 보지 못했어요. 그래서 두 번째 위장으로 돌아가요. 레나투 마토스, 서른다섯 살 독립 데이터 컨설턴트, 니테로이 출신, 안경에 덥수룩한 수염과 더 짧은 머리예요. 그는 소규모 사업체에 시청자 분석을 팔고 지방 선거 캠페인 두 곳에서 일한 적이 있어요.
+     엘레나: 카이우 메데이루스는 폐기됐어요. 이름과 사진이 이미 노출됐으니까요. 하지만 호자나, 두두, 목사님은 여전히 우리의 문이고 그들은 카이우를 잠깐밖에 보지 못했어요. 그래서 두 번째 위장으로 돌아가요. 레나투 마토스, 서른다섯 살 독립 데이터 컨설턴트, 니테로이 출신, 안경에 며칠 안 깎은 수염과 더 짧은 머리예요. 그는 소규모 사업체에 시청자 분석을 팔고 지방 선거 캠페인 두 곳에서 일한 적이 있어요.
 
 009. TADEU: Eu montei o perfil profissional dele em três dias. Tem uns oito anos de histórico em rede social, três recomendações de clientes de verdade e até uma foto horrível em um congresso, igualzinho a gente de carne e osso.
      타데우: 제가 사흘 동안 그의 직업 프로필을 만들었어요. 소셜미디어 이력이 팔 년 치 있고, 진짜 고객의 추천서 세 개에, 살아 있는 사람처럼 학회에서 찍힌 끔찍한 사진도 있어요.
@@ -59,8 +59,8 @@
 011. HELENA: Isso. E decore os detalhes pequenos, porque é neles que o disfarce rasga: o time de coração do Renato, o bairro onde ele mora, o que ele pede no café. Quem mente sobre o grande acerta quase sempre, quem mente sobre o pequeno erra.
      엘레나: 맞아요. 그리고 사소한 세부를 외워요, 위장은 거기서 찢어지니까요. 레나투가 응원하는 팀, 사는 동네, 카페에서 시키는 것. 큰 것에 대한 거짓말은 대부분 성공하지만 작은 것에서 실수가 나요.
 
-012. KAIO: Ele torce pro Fluvial, imagino, para eu não precisar fingir que odeio o meu Azulão da Tijuca?
-     카이우: 그는 플루비아우를 응원한다는 거죠, 제 아주랑 치주카 아틀레치쿠를 미워하는 척 안 해도 되게?
+012. KAIO: Ele não torce pro Fluvial, imagino? Pra eu não precisar fingir que odeio o meu Azulão da Tijuca.
+     카이우: 그는 플루비아우 팬은 아니겠죠? 제가 제 아줄랑 치주카 아틀레치쿠를 미워하는 척은 하기 싫으니까요.
 
 013. HELENA: Ele torce pelo Tijuca Atlético, como você. Eu não ia pedir que mentisse sobre uma coisa que o seu coração não aguenta. O resto você aprende no avião.
      엘레나: 그는 당신처럼 치주카 아틀레치쿠를 응원해요. 당신 마음이 못 견딜 거짓말까지 시키진 않을 거예요. 나머지는 비행기에서 익혀요.
@@ -113,16 +113,16 @@
 
 ### 장면 3 — 상파울루, 빵집, 화요일 아침 (타데우와 카이우의 축구 수다와 구어체 대화)
 029. TADEU: Bora tomar um café, que eu não aguento mais esse pão de queijo de aeroporto. Esse povo daqui chama de "média" o que a gente chama de café com leite, e eu ainda me perco.
-     타데우: 커피 마시러 가죠, 공항 치즈빵은 더는 못 먹겠어요. 이 동네 사람들은 우리가 카페 콘 레이치라고 부르는 걸 "메지아"라고 불러서 아직도 헷갈려요.
+     타데우: 커피 마시러 가죠, 공항 치즈빵은 더는 못 먹겠어요. 이 동네 사람들은 우리가 카페 콩 레이치라고 부르는 걸 "메지아"라고 불러서 아직도 헷갈려요.
 
 030. KAIO: Em São Paulo, é média na chapa e pão com manteiga, igual ritual de domingo. No Rio, a gente pede um pingado e ninguém pergunta nada, caraca.
      카이우: 상파울루에서는 팬에 구운 빵과 메지아가 의식 같은 거죠, 일요일 의식. 리우에서는 핑가두를 시키면 아무도 안 묻는다니까요, 와.
 
 031. TADEU: Aqui é tudo diferente, meu irmão. Ontem, o rapaz do caixa me chamou de "mano" quatro vezes, e eu respondi "visse, mano" sem querer, e ele ficou olhando como se eu fosse alienígena.
-     타데우: 여긴 다 달라요, 형제여. 어제 계산대 청년이 저를 "마누"라고 네 번 불렀는데, 저도 모르게 "비스, 마누"라고 대답하니까 외계인 보듯 쳐다보더라고요.
+     타데우: 여긴 다 달라요, 친구. 어제 계산대 청년이 저를 "마누"라고 네 번 불렀는데, 저도 모르게 "비스, 마누"라고 대답하니까 외계인 보듯 쳐다보더라고요.
 
 032. KAIO: Cê precisa ensinar ele a falar "oxente" também, pra equilibrar o placar. Falando em placar, viu o jogo de ontem? O Azulão tomou dois gols em dez minutos, e eu quase quebrei a TV do hotel.
-     카이우: 걔한테 "옥센치"도 가르쳐서 균형을 맞춰야죠. 점수 얘기가 나왔으니 어제 경기 봤어요? 아주랑이 십 분 만에 두 골을 먹어서 호텔 TV를 거의 부술 뻔했어요.
+     카이우: 걔한테 "옥센치"도 가르쳐서 균형을 맞춰야죠. 점수 얘기가 나왔으니 어제 경기 봤어요? 아줄랑이 십 분 만에 두 골을 먹어서 호텔 TV를 거의 부술 뻔했어요.
 
 033. TADEU: Vi, sim, e juro que o goleiro dormiu em pé. Aquele trem foi um frango tão grande que eu fiquei com pena, apesar de não torcer para ninguém desse campeonato.
      타데우: 봤어요, 골키퍼가 서서 졸았다니까요. 그 실수가 너무 어이없어서 이 리그에 응원하는 팀도 없는데 안쓰러울 정도였어요.
@@ -131,7 +131,7 @@
      카이우: 방금 "트렝"이라고 했죠? 그건 미나스 말이지 페르남부쿠 말이 아니에요. 엘레나 박사님은 당신이 몰래 자기 사투리를 쓴다고 생각하실 거예요.
 
 035. TADEU: É o contágio do escritório, pô. De tanto a chefe falar "uai" e "nó", eu já estou pegando. Semana que vem eu volto do Recife e falo com todo mundo igual a ela, você vai ver.
-     타데우: 사무실 전염이에요, 이런. 팀장님이 "와이"랑 "노"를 하도 쓰셔서 저도 옮았어요. 다음 주에 헤시피에서 돌아오면 모두에게 팀장님처럼 말할 거예요, 두고 보세요.
+     타데우: 사무실 전염이에요, 이런. 팀장님이 "우아이"랑 "노"를 하도 쓰셔서 저도 옮았어요. 다음 주에 헤시피에서 돌아오면 모두에게 팀장님처럼 말할 거예요, 두고 보세요.
 
 036. KAIO: Aí a gente tem que descobrir quem é pior para ouvir, você de mineiro ou o Zé do Rio com sotaque paulista, tipo "meu, é nóis". Mas voltando ao trabalho: a que horas o estúdio abre?
      카이우: 그럼 누가 더 듣기 힘든지 가려야겠네요, 미나스 말 쓰는 당신인지 상파울루 억양으로 "메우, 에 노이스" 하는 리우 사람인지. 그런데 일 얘기로 돌아가서, 스튜디오는 몇 시에 열어요?
@@ -168,7 +168,7 @@
      카이우: 걱정 말아요, 숫자만 대충 볼게요. 저는 그래프를 보고 인상을 쓰고 나서 그 인상 값을 비싸게 받는 부류의 컨설턴트거든요.
 
 047. DUDU: Eita, quem é esse que chegou antes de mim? Tô achando que o mundo está acabando, meu. Peraí, a gente já se esbarrou? Você me lembra um consultor que a Rosana trouxe duas semanas atrás, só que ele não tinha barba.
-     두두: 어라, 나보다 먼저 온 사람이 누구야? 세상 끝나는 줄 알았네, 메우. 잠깐, 우리 전에 마주친 적 있어? 2주 전 호자나가 데려온 컨설턴트랑 닮았는데, 그 사람은 수염이 없었어.
+     두두: 어라, 나보다 먼저 온 사람이 누구야? 세상 끝나는 줄 알았네, 야. 잠깐, 우리 전에 마주친 적 있어? 2주 전 호자나가 데려온 컨설턴트랑 닮았는데, 그 사람은 수염이 없었어.
 
 048. KAIO: Todo consultor de dados tem a mesma cara de quem dormiu mal, Dudu. Renato Matos, prazer. A Rosana disse que você queria entender melhor por que a audiência cai nas quartas, e eu cheguei cedo porque dado não espera ninguém acordar.
      카이우: 데이터 컨설턴트는 다 잠 못 잔 얼굴이 똑같아, 두두. 레나투 마토스입니다, 반가워요. 호자나 말로는 수요일마다 시청률이 떨어지는 이유를 더 알고 싶어 하신다고 해서, 데이터는 사람이 깨기를 기다려 주지 않으니 일찍 왔어요.
@@ -208,7 +208,7 @@
      호자나: 멋진 비유네요. 당신 프로필을 봤는데 하나 눈에 띄는 게 있어요. 지방 선거 캠페인 두 곳에서 일했는데 어떤 유세 사진에도 안 나와요. 왜죠?
 
 060. KAIO: Porque quem faz a planilha não sobe no palanque. Na primeira campanha, o candidato perdeu e me culpou pelo resultado, então eu aprendi a trabalhar longe do flash e perto do café.
-     카이우: 엑셀을 만드는 사람은 연단에 안 올라가니까요. 첫 번째 캠페인에서 후보가 지고는 저를 탓해서, 플래시에서 멀고 커피에서 가까운 곳에서 일하는 법을 배웠죠.
+     카이우: 스프레드시트를 만드는 사람은 연단에 안 올라가니까요. 첫 번째 캠페인에서 후보가 지고는 저를 탓해서, 플래시에서 멀고 커피에서 가까운 곳에서 일하는 법을 배웠죠.
 
 061. ROSANA: Gostei da resposta, ainda que a postura de vítima dê um pouco de pena. Em qual cidade foi a primeira campanha? Eu conheço bastante gente do interior fluminense.
      호자나: 대답은 마음에 들어요, 피해자 같은 태도는 조금 안쓰럽지만요. 첫 번째 캠페인은 어느 도시였죠? 리우 내륙에는 아는 사람이 꽤 많아서요.
@@ -334,7 +334,7 @@
      카이우: 기대 이상으로 열었어요. 라디오 아나운서처럼 중립적으로 말하는 지우베르투라는 사람이 교회 지붕 값을 대 주고 대신 침묵을 요구했대요. 기부는 "문화 재단"에서 왔고요. 두두와 같은 논리예요. 호의가 먼저, 복종은 나중.
 
 101. TADEU: Fundação cultural? Então essa é a ponta nova do nosso checkpoint três. Lembra o último elo da cadeia da Farol, aquela fundação que aparece só em dezembro? Se o nome for o mesmo, a gente fecha o circuito: o dinheiro do estúdio e o dinheiro do telhado nascem na mesma fonte.
-     타데우: 문화 재단이요? 그렇다면 우리 세 번째 체크포인트의 새 끝이에요. 파롤 사슬의 마지막 고리, 12월에만 나오는 그 재단 기억나요? 이름이 같다면 회로가 닫혀요. 스튜디오 돈과 지붕 돈이 같은 샘에서 나온 거예요.
+     타데우: 문화 재단이요? 그렇다면 우리 세 번째 체크포인트의 새 끝점이에요. 파롤 사슬의 마지막 고리, 12월에만 나오는 그 재단 기억나요? 이름이 같다면 회로가 닫혀요. 스튜디오 돈과 지붕 돈이 같은 샘에서 나온 거예요.
 
 102. KAIO: O pastor não lembrava o nome inteiro, só que tinha a palavra "futuro" no meio. Posso pedir a ele o comprovante da doação sem dizer por quê?
      카이우: 목사님은 이름 전체를 기억 못 했고, 가운데에 "미래"라는 단어가 있었다는 것만 알아요. 이유를 말하지 않고 기부 영수증을 요청할 수 있을까요?

@@ -26,7 +26,7 @@
 
 ## 대본
 
-### 장면 1 — 보고타 차피네로, 임시 거처 거실, 오전 8시 (헬레나의 영상 브리핑)
+### 장면 1 — 보고타 차피네로, 임시 거처 거실, 오전 8시 (엘레나의 영상 브리핑)
 001. HELENA: Bom dia, vocês dois. Antes de qualquer coisa, deixa eu ouvir: o áudio está limpo, a imagem está estável e ninguém está falando alto demais perto da janela?
      엘레나: 좋은 아침이에요, 두 사람. 무엇보다 먼저 확인할게요. 음성은 깨끗하고 화면은 안정적이고, 창문 근처에서 너무 크게 말하는 사람은 없죠?
 
@@ -51,7 +51,7 @@
 008. HELENA: Exatamente. E eu aprendi essa regra do jeito mais caro, numa cidade que eu prefiro não nomear, então não me façam repetir o aprendizado por vocês.
      엘레나: 정확해요. 그리고 저는 그 규칙을 가장 비싼 방식으로 배웠어요. 이름을 말하고 싶지 않은 도시에서요. 그러니 두 사람 때문에 제가 그걸 다시 배우게 하지 마세요.
 
-009. KAIO: Anotado. Mais uma coisa, chefe: depois do que a gente levantou em Brasília, a operação Jardim do Sul já está andando, e a Camila é o rosto em quem a gente mais precisa confiar nela.
+009. KAIO: Anotado. Mais uma coisa, chefe: depois do que a gente levantou em Brasília, a operação Jardim do Sul já está andando, e a Camila é o rosto em quem a gente mais precisa confiar.
      카이우: 적어 뒀습니다. 하나 더요, 팀장님. 브라질리아에서 우리가 파악한 것 이후로 '남쪽 정원' 작전은 이미 굴러가고 있고, 카밀라는 그 작전에서 우리가 가장 믿어야 할 얼굴이에요.
 
 010. HELENA: Por isso mesmo eu estou com o pé atrás. Ela chegou até nós por uma indicação, e indicação é bonita, mas indicação também pode ser isca, então trate tudo como se fosse a primeira vez.
@@ -125,7 +125,7 @@
 032. NEIDE: Ah, o Azulão! Seu pai, que Deus o tenha, dizia que esse time dá mais desgosto que alegria, mas dá uma alegria tão grande quando dá, né? Eu rezei pra Nossa Senhora pro nosso time ganhar, e ela me respondeu com um empate.
      네이지: 아, 아줄랑! 네 아버지가, 하느님이 편히 모시기를, 그 팀은 기쁨보다 속상함을 더 많이 준다고 하셨지. 그래도 기쁨을 줄 때는 얼마나 큰지, 안 그래? 내가 성모님께 우리 팀이 이기게 해 달라고 기도했는데 무승부로 대답하셨어.
 
-033. KAIO: Haha, a Nossa Senhora é justa, mãe, ela não escolhe time. Se escolhesse, o Azulão já tinha ganhado o campeonato duas vezes.
+033. KAIO: Haha, a Nossa Senhora é justa, mãe, ela não escolhe time. Se escolhesse, o Azulão já tinha ganho o campeonato duas vezes.
      카이우: 하하, 성모님은 공정하세요, 엄마. 팀을 고르시는 분이 아니죠. 고르셨다면 아줄랑은 벌써 우승을 두 번은 했을 거예요.
 
 034. NEIDE: E por falar em família, o Ícaro me ligou ontem perguntando se você já tinha chegado bem no lugar, porque ele queria te mandar uma mensagem. Eu falei que ia te avisar, mas eu não sabia onde você estava, então eu disse só que era longe.
@@ -168,7 +168,7 @@
 046. KAIO: Muito obrigado, mas eu já tomei um hoje cedo. O senhor pode me dizer onde fica a farmácia mais próxima, que eu tô com uma dor de cabeça danada por causa da altitude?
      카이우: 정말 감사하지만 아침에 이미 한 잔 마셨어요. 가장 가까운 약국이 어디인지 알려 주실 수 있을까요? 고도 때문에 머리가 엄청 아파서요.
 
-047. ROBERTO: [em espanhol] Ai, que pena com o senhor. Duas quadras abaixo, à mão direita, e se der o soroche, a dor da altitude, tome uma aguinha de panela, que isso serve mais que comprimido.
+047. ROBERTO: [em espanhol] Ai, que pena, meu senhor. Duas quadras abaixo, à mão direita, e se der o soroche, a dor da altitude, tome uma aguinha de panela, que isso serve mais que comprimido.
      로베르투: [스페인어] 아이고, 안됐네요. 두 블록 아래 오른쪽에 있어요. 고산병이 오면 파넬라 물을 한 잔 드세요, 알약보다 낫습니다.
 
 048. KAIO: Agradeço a dica. Ele falou "usted" com um desconhecido e "qué pena" pra mostrar pena, que aqui é jeito de ser educado, né, Tadeu?
@@ -334,8 +334,8 @@
 100. KAIO: Honesto eu consigo ser, desde que me deixem. O que faz um piloto querer sair de um negócio desses, depois de anos voando pra eles?
      카이우: 정직한 건 제가 될 수 있죠, 사람들이 내버려 두기만 하면. 그런 일에서 수년간 비행해 온 조종사가 왜 나오고 싶어 해요?
 
-101. CAMILA: Primeiro, a filha dele vai nascer nos próximos meses, e ele não quer que ela cresça dizendo que o pai é um criminoso. Segundo, os donos do negócio mudaram o plano de voo sem avisar, e ele acha que alguém quer que ele caia num erro, tipo um acidente conveniente.
-     카밀라: 첫째, 곧 몇 달 안에 딸이 태어나는데 딸이 아빠를 범죄자라고 부르며 자라길 원치 않아요. 둘째, 사업 주인들이 예고 없이 비행 계획을 바꿨고, 누군가 자기를 사고 같은 편리한 실수에 빠뜨리려 한다고 생각해요.
+101. CAMILA: Primeiro, a filha dele vai nascer nos próximos meses, e ele não quer que ela cresça dizendo que o pai é um criminoso. Segundo, os donos do negócio mudaram o plano de voo sem avisar, e ele acha que alguém quer que ele caia numa cilada, tipo um acidente conveniente.
+     카밀라: 첫째, 곧 몇 달 안에 딸이 태어나는데 딸이 아빠를 범죄자라고 부르며 자라길 원치 않아요. 둘째, 사업 주인들이 예고 없이 비행 계획을 바꿨고, 누군가 자기를 사고 같은 편리한 함정에 빠뜨리려 한다고 생각해요.
 
 102. KAIO: Entendo. E o que a senhora precisa de mim exatamente? Eu quero ser claro pra não atravessar nenhum limite seu.
      카이우: 알겠어요. 그럼 저한테 정확히 뭐가 필요하세요? 선을 넘지 않게 분명히 하고 싶어서요.
@@ -349,8 +349,8 @@
 105. CAMILA: Cobertura de consultor de logística de grãos, de soja, que eu sei que o senhor entende de papelada e de transporte. Santa Cruz vive disso, e um brasileiro falando de soja não surpreende ninguém, porque lá metade da lavoura é de gente do seu país.
      카밀라: 곡물, 콩 물류 컨설턴트라는 위장이 좋겠어요. 서류와 운송을 아시니까요. 산타크루스는 그걸로 먹고살고, 콩 얘기하는 브라질 사람은 아무도 놀라게 하지 않아요. 거기 농장 절반은 당신 나라 사람들 거니까요.
 
-106. KAIO: Faz sentido, e a minha cobertura de soja eu até posso treinar com um cunhado que mexe com logística de carga. Tô brincando, ele não pode saber de nada.
-     카이우: 말이 되네요. 제 콩 위장은 화물 물류를 다루는 처남한테 연습할 수도 있겠네요. 농담이에요, 그 사람은 아무것도 알면 안 되니까요.
+106. KAIO: Faz sentido, e a minha cobertura de soja eu até posso treinar com o meu cunhado, que mexe com logística de carga. Tô brincando, ele não pode saber de nada.
+     카이우: 말이 되네요. 제 콩 위장은 화물 물류를 다루는 제 처남한테 연습할 수도 있겠네요. 농담이에요, 그 사람은 아무것도 알면 안 되니까요.
 
 107. CAMILA: Ótimo que o senhor brinca, porque eu dou muito valor a quem consegue rir. Mas não se esqueça: em Santa Cruz as paredes têm ouvido e as pessoas têm primo em todos os lugares.
      카밀라: 농담하시니 좋네요. 웃을 줄 아는 사람을 높이 쳐요. 하지만 잊지 마세요. 산타크루스에서는 벽에도 귀가 있고 사람들은 어디에나 사촌이 있어요.
@@ -396,7 +396,7 @@
      카이우: 이상하네. 가족 누구한테도 도시가 보고타라고 말하지 않았어. 남미 출장이라고만 했지.
 
 121. TADEU: Será que a sua mulher falou? A Luíza sabe do seu itinerário, né? Ou a sua mãe contou pra ele que você estava no alto de uma montanha?
-     타데우: 아내분이 말했을까? 루이자는 네 일정을 알잖아? 아니면 어머니가 네가 높은 산 위에 있다고 얘기했을까?
+     타데우: 네 아내가 말했을까? 루이자는 네 일정을 알잖아? 아니면 어머니가 네가 높은 산 위에 있다고 얘기했을까?
 
 122. KAIO: Provavelmente a Luíza, ela sabe que o meu hotel de trabalho é aqui. Deve ser só cuidado de família, e eu tô vendo fantasma onde não tem, que é o meu defeito depois de um dia de percurso.
      카이우: 아마 루이자겠지, 내 출장 숙소가 여기라는 걸 아니까. 그냥 가족의 걱정일 거야. 경로 돌고 나면 없는 데서 유령을 보는 게 내 결점이거든.
@@ -407,7 +407,7 @@
 124. KAIO: Faz isso. E agora eu preciso comer alguma coisa de verdade, porque prometi pra minha mãe, e a promessa pra mãe é a única que eu nunca quebrei.
      카이우: 그렇게 해. 그리고 이제 진짜 뭘 좀 먹어야겠어. 엄마한테 약속했고, 엄마와의 약속은 내가 한 번도 안 깬 유일한 약속이거든.
 
-### 장면 10 — 같은 거실, 밤 9시 40분 (헬레나의 결정과 윌메르의 요청)
+### 장면 10 — 같은 거실, 밤 9시 40분 (엘레나의 결정과 윌메르의 요청)
 125. HELENA: Li o relatório de vocês duas vezes. Percurso limpo, encontro bem conduzido, e a Camila parece confiável, o que, como eu disse hoje cedo, me deixa ainda mais desconfiada.
      엘레나: 두 사람 보고서를 두 번 읽었어요. 경로는 깨끗했고, 만남도 잘 이끌었고, 카밀라는 믿을 만해 보이는데, 아침에 말했듯이 그래서 더 의심스러워요.
 
@@ -445,7 +445,7 @@
      카이우: 무슨 증거요? 우리는 아직 그에게 보여 줄 게 없고, 의심 많은 남자 앞에 빈손으로 가고 싶지 않은데요.
 
 137. HELENA: Depois do mercado alguém foi atrás dele na oficina, então a desconfiança é nova e faz sentido: ele quer saber se vocês são quem dizem ser. Vamos pensar numa prova que não comprometa ninguém. E Kaio, o Tadeu verifica o telefone do seu cunhado por rotina, só pra eliminar a dúvida.
-     엘레나: 시장 이후 누가 정비소로 그를 찾아왔으니 새로 생긴 불신이고 당연해요. 두 사람이 말한 사람들이 맞는지 알고 싶은 거예요. 아무도 곤란하게 하지 않는 증거를 생각해 보죠. 그리고 카이우, 타데우가 처남분 번호를 일상 점검으로 확인할 거예요, 의문을 없애려고요.
+     엘레나: 시장 이후 누가 정비소로 그를 찾아왔으니 새로 생긴 불신이고 당연해요. 두 사람이 말한 사람들이 맞는지 알고 싶은 거예요. 아무도 곤란하게 하지 않는 증거를 생각해 보죠. 그리고 카이우, 타데우가 처남 번호를 일상 점검으로 확인할 거예요, 의문을 없애려고요.
 
 138. KAIO: Faça isso, chefe, e que a dúvida morra rápido, porque eu detestaria ter que explicar pra Luíza por que o irmão dela entrou numa lista.
      카이우: 그렇게 하세요, 팀장님. 의문이 빨리 사라졌으면 좋겠어요. 루이자에게 동생이 왜 명단에 올랐는지 설명하는 건 정말 싫을 테니까요.

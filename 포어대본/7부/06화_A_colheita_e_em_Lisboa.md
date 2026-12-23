@@ -25,7 +25,7 @@
 
 ### 장면 1 — 리스본, 공항 도착장 카페, 오전 10시 (테레자 살게이루와 첫 만남, 어휘 놀림)
 001. TERESA: Então é você o brasileiro que a doutora Helena me mandou. Teresa Salgueiro, inspetora da Judiciária. Sente-se, pá, que você está com uma cara de quem viajou dezoito horas com uma escala e meia. Quer uma bica?
-     테레자: 그러니까 당신이 엘레나 박사님이 보낸 브라질 사람이군요. 사법경찰 테레자 살게이루 경감이에요. 앉아요, 어이, 18시간에 경유 한 번 반 한 얼굴이네요. 비카 마실래요?
+     테레자: 그러니까 당신이 엘레나 팀장님이 보낸 브라질 사람이군요. 사법경찰 테레자 살게이루 경감이에요. 앉아요, 어이, 경유 한 번 반에 18시간 비행한 얼굴이네요. 비카 마실래요?
 
 002. KAIO: Prazer, inspetora. Kaio Mendonça. Eu aceito qualquer coisa que tenha cafeína, mas me explica: bica é o quê? Eu cheguei aqui achando que bica era a torneira da pia, ou então uma bicada de passarinho.
      카이우: 반갑습니다, 경감님. 카이우 멘돈사예요. 카페인만 있으면 뭐든 받겠는데 설명해 주세요. 비카가 뭐죠? 여기 오면서 비카가 싱크대 수도꼭지나 새가 쪼는 건 줄 알았어요.
@@ -46,7 +46,7 @@
      테레자: 그리고 "라파리가"는 브라질에선 욕이고 여기선 그냥 "아가씨"예요. 브라질 사람이 길 한복판에서 "rapariga"라고 외치면 우리는 깜짝 놀라요. 모든 걸 조심해야 하고, 오늘 첫 번째 임무는 어휘로 아무도 모욕하지 않는 거예요.
 
 008. KAIO: Missão aceita. E olha, inspetora, eu não quero parecer que estou fugindo do assunto, mas eu cheguei com a cabeça cheia de coisas. A doutora Helena disse que a senhora tem algo pra mim sobre uma casa de câmbio.
-     카이우: 임무 수락합니다. 그리고 경감님, 화제를 피하는 것처럼 보이고 싶진 않지만 머릿속이 가득 찬 채로 왔어요. 엘레나 박사님이 환전소에 대해 저에게 줄 게 있다고 하셨어요.
+     카이우: 임무 수락합니다. 그리고 경감님, 화제를 피하는 것처럼 보이고 싶진 않지만 머릿속이 가득 찬 채로 왔어요. 엘레나 팀장님이 환전소에 대해 저에게 줄 게 있다고 하셨어요.
 
 009. TERESA: Tenho, sim, mas aqui não é o sítio. Aeroporto é lugar de ouvido e de câmara. Vamos tomar o café como duas pessoas normais, e depois eu te levo de carro até o meu gabinete, que fica no centro. Fala-me de outra coisa enquanto isso.
      테레자: 있어요, 하지만 여기는 장소가 아니에요. 공항은 귀와 카메라의 장소거든요. 평범한 두 사람처럼 커피를 마시고 나서 제 차로 시내 사무실까지 데려다줄게요. 그동안 다른 얘기를 해 줘요.
@@ -64,13 +64,13 @@
      테레자: 어머니들이 최고의 심판이죠, 어이. 우리 어머니는 하느님이 모든 걸 보시고 일요일에는 심판보다 더 잘 보신다고 해요. 자, 커피도 끝났어요. 가방 들어요, 주차장 2층에 세웠고 엘리베이터에서는 일 얘기 하지 말아요.
 
 014. KAIO: Entendido. Posso só dizer uma coisa antes de a gente sair? Eu sei que a senhora não me conhece, e a doutora Helena me pediu pra ser educado. Obrigado por me receber assim, sem fazer cerimônia.
-     카이우: 알겠습니다. 나가기 전에 한 가지만 말해도 될까요? 저를 모르시고 엘레나 박사님이 예의 바르라고 하셨어요. 격식 없이 이렇게 맞아 주셔서 감사합니다.
+     카이우: 알겠습니다. 나가기 전에 한 가지만 말해도 될까요? 저를 모르시고 엘레나 팀장님이 예의 바르라고 하셨어요. 격식 없이 이렇게 맞아 주셔서 감사합니다.
 
 015. TERESA: Não agradeças antes de ver o que eu tenho pra te mostrar. Vais perceber que eu não te recebi por cortesia, recebi porque estou com um problema que sozinha não resolvo.
      테레자: 보여 줄 것을 보기 전에는 감사하지 마요. 예의 때문에 맞은 게 아니라 혼자서는 해결 못 하는 문제가 있어서 맞은 거라는 걸 알게 될 거예요.
 
 ### 장면 2 — 리스본, 사법경찰 지부 회의실, 오전 11시 반 (테레자가 환전소와 자금 흐름을 브리핑한다)
-016. TERESA: Vou ir direto ao ponto, que a Judiciária cobra por minuto. Esta é a Casa de Câmbios Tejo Dourado, na Baixa. Parece uma casa de câmbio de turista, mas faz mais dinheiro por mês que um banco de bairro. Há dezoito meses que a vigio.
+016. TERESA: Vou direto ao ponto, que a Judiciária cobra por minuto. Esta é a Casa de Câmbios Tejo Dourado, na Baixa. Parece uma casa de câmbio de turista, mas faz mais dinheiro por mês que um banco de bairro. Há dezoito meses que a vigio.
      테레자: 곧바로 본론으로 갈게요, 사법경찰은 분 단위로 계산하거든요. 이곳은 바이샤에 있는 환전소 테주 도우라두예요. 관광객용 환전소처럼 보이지만 동네 은행보다 매달 더 많은 돈을 벌어요. 18개월째 지켜보고 있어요.
 
 017. KAIO: E o que é que ela faz de estranho? Troca euro, dólar e real, eu imagino. Mas o que me interessa é de onde vem o dinheiro que entra, e pra onde vai o que sai.
@@ -112,7 +112,7 @@
 029. KAIO: Concreto como? Uma fotografia de um livro de registro, um recibo, uma conversa gravada?
      카이우: 구체적이라면 어떤 거요? 장부 사진, 영수증, 녹음된 대화?
 
-030. TERESA: Qualquer coisa que ligue a Casa Tejo Dourado ao "Jardim" por escrito. Mas antes disso, eu preciso saber se você é seguro de andar na rua. Se alguém está a seguir-te, eu não faço um passo.
+030. TERESA: Qualquer coisa que ligue a Casa Tejo Dourado ao "Jardim" por escrito. Mas antes disso, eu preciso saber se é seguro você andar na rua. Se alguém está a seguir-te, eu não faço um passo.
      테레자: 테주 도우라두와 "정원"을 글로 연결하는 뭐든요. 하지만 그 전에 당신이 길을 걸어도 안전한지 알아야 해요. 누가 당신을 따라다닌다면 저는 한 걸음도 안 움직여요.
 
 ### 장면 3 — 리스본, 알파마의 작은 식당, 오후 1시 반 (점심: 대구, 축구, 성 안토니오, 유머)
@@ -134,7 +134,7 @@
 036. KAIO: Ha, ha! O Santo Antônio no Brasil também é casamenteiro, e as moças colocam a imagem de cabeça pra baixo até arrumarem noivo. A minha tia fez isso por vinte anos, e o santo, coitado, ficou com dor no pescoço.
      카이우: 하하! 브라질에서도 성 안토니오는 중매쟁이여서 아가씨들이 약혼자를 구할 때까지 상을 거꾸로 세워 놔요. 이모가 20년 동안 그랬고 성인은 불쌍하게 목이 아팠겠죠.
 
-037. TERESA: Aqui fazemos o mesmo, em junho, com manjericão e sardinha. Nos santos populares a cidade inteira come sardinha na rua, e quem não tem nada pra fazer fica de sobreaviso, que a polícia é chamada pra tudo, de briga a bebé perdido.
+037. TERESA: Aqui fazemos o mesmo, em junho, com manjericão e sardinha. Nos santos populares a cidade inteira come sardinha na rua, e a polícia fica de sobreaviso, que é chamada pra tudo, de briga a bebé perdido.
      테레자: 여기서도 6월에 바질과 정어리로 똑같이 해요. 민속 성인 축제 때는 온 도시가 길에서 정어리를 먹고, 경찰은 싸움부터 길 잃은 아기까지 모든 일에 불려 가서 늘 대기 상태예요.
 
 038. KAIO: Eu queria ver isso um dia, com a Luíza. Minha mulher é professora de história, e ela ia amar a parte dos festejos e dos santos. E o meu cunhado, o Ícaro, é louco por sardinha. Ele ia me pedir pra trazer um barril.
@@ -153,7 +153,7 @@
      카이우: 먹는 중이에요. 세상에, 너무 맛있어요. 위에 얹은 감자 튀김과 부드러운 스크램블드에그. 어머니가 보셨으면 그리움과 부러움에 우셨을 거예요.
 
 043. TERESA: Já te apanhei. Sorri, que o dono está a olhar, e ele gosta de ver os clientes contentes. Isso também é cobertura, pá: um turista feliz não levanta suspeita.
-     테레자: 이제 알아냈네요. 웃어요, 주인이 보고 있고 손님이 기뻐하는 걸 좋아해요. 그것도 커버예요, 어이. 행복한 관광객은 의심을 사지 않아요.
+     테레자: 딱 걸렸네요. 웃어요, 주인이 보고 있고 손님이 기뻐하는 걸 좋아해요. 그것도 커버예요, 어이. 행복한 관광객은 의심을 사지 않아요.
 
 044. KAIO: Então eu sou o melhor turista da Europa neste momento. Só falta pedir um vinho verde pra provar que eu estou integrado.
      카이우: 그럼 저는 지금 유럽 최고의 관광객이네요. 적응했다는 걸 증명하려면 비뉴 베르드만 시키면 되겠어요.
@@ -199,7 +199,7 @@
      테레자: 더 좋게 해요. 지금 당장 우리 둘이 1번 지점까지 연습해요. 당신이 카드를 어떻게 쓰고, 출납원이 세는 돈을 어떻게 보고, 손을 어떻게 주머니에 넣는지 보고 싶어요. 제가 당신을 믿는 유일한 방법이에요.
 
 058. KAIO: Então bora. Mas aviso já que eu escrevo numeral à brasileira, com o sete cortado ao meio, e a senhora vai achar que é o código de um espião.
-     카이우: 그럼 가요. 미리 말하는데 저는 브라질식으로 숫자 7에 가로줄을 긋는데, 부인은 스파이 암호라고 생각하실 거예요.
+     카이우: 그럼 가요. 미리 말하는데 저는 브라질식으로 숫자 7에 가로줄을 긋는데, 경감님은 스파이 암호라고 생각하실 거예요.
 
 059. TERESA: Eu escrevo o sete cortado, pá, e a minha avó também. Um dia a gente descobre quem inventou aquele risco, e será mais uma pista pra caderno de crime.
      테레자: 저도 7에 줄을 그어요, 우리 할머니도요. 언젠가 누가 그 줄을 발명했는지 알아내면 범죄 수첩의 또 다른 단서가 되겠죠.
@@ -209,13 +209,13 @@
      엘레나: 카이우, 좋은 오후. 타데우와 같이 있고 네가 요청한 목록이 있어. 하지만 그 전에 살게이루 경감이 가까이 있으면 얘기하고 싶어. 말수 적은 분이고 나는 그게 좋아.
 
 061. TERESA: Estou aqui, doutora. Pode falar, que a linha é segura. Eu já mostrei ao seu homem o que tenho, e estamos de acordo em que há um problema de nomes. Pelo que percebi, o seu "Jardim do Sul" é um nome que alguém escolheu depois de saber do meu.
-     테레자: 여기 있습니다, 박사님. 말씀하세요, 회선은 안전해요. 박사님 부하에게 제가 가진 걸 이미 보여 줬고 이름 문제가 있다는 데 의견이 같아요. 제가 이해하기로, 박사님의 "남쪽 정원"은 제 이름을 안 뒤에 누군가 고른 이름이에요.
+     테레자: 여기 있습니다, 팀장님. 말씀하세요, 회선은 안전해요. 팀장님 부하에게 제가 가진 걸 이미 보여 줬고 이름 문제가 있다는 데 의견이 같아요. 제가 이해하기로, 팀장님의 "남쪽 정원"은 제 이름을 안 뒤에 누군가 고른 이름이에요.
 
 062. HELENA: É o que eu temo, e é por isso que eu pedi ao Tadeu uma lista de todos os que tiveram acesso ao documento em que o nome apareceu. A lista tem onze pessoas, de três lugares diferentes. Tadeu, fala.
      엘레나: 내가 우려하는 게 그거고, 그래서 타데우에게 그 이름이 나온 문서에 접근한 모든 사람의 목록을 부탁했어. 목록에는 세 곳의 열한 명이 있어. 타데우, 말해.
 
 063. TADEU: Onze nomes, visse? Cinco são do nosso núcleo de operação: a doutora, eu, o Kaio, mais dois analistas de Brasília. Três são do Ministério, com pedido de ciência formal. E três são externos: dois de ligação com a polícia colombiana e um fornecedor de infraestrutura de comunicação.
-     타데우: 열한 명이야, 알지? 다섯은 우리 작전 핵심이야. 박사님, 나, 카이우, 브라질리아의 분석가 둘. 셋은 정식 통보를 받은 부처 사람들이고. 셋은 외부인이야. 콜롬비아 경찰 연락 담당 둘과 통신 인프라 공급업체 한 명.
+     타데우: 열한 명이야, 알지? 다섯은 우리 작전 핵심이야. 팀장님, 나, 카이우, 브라질리아의 분석가 둘. 셋은 정식 통보를 받은 부처 사람들이고. 셋은 외부인이야. 콜롬비아 경찰 연락 담당 둘과 통신 인프라 공급업체 한 명.
 
 064. KAIO: E o fornecedor de infraestrutura? Eu não sabia que uma empresa de fora tinha acesso a documento da operação.
      카이우: 인프라 공급업체는? 외부 업체가 작전 문서에 접근할 수 있다는 건 몰랐어.
@@ -227,7 +227,7 @@
      엘레나: 새벽 3시에 정기 점검이라. 아직 누구도 보증하지 않았지만 그 업체는 내 목록의 맨 위로 올라가. 타데우, 내일까지 업체에서 누가 그 계정을 가졌는지 전체 보고서를 원해.
 
 067. KAIO: Doutora, posso fazer uma pergunta que talvez seja desconfortável? A lista tem onze pessoas, mas eu fico pensando em quem mais pode ter sabido dos meus movimentos sem ter lido o documento. Na semana passada, eu falei de viagem pra minha mulher e pro meu cunhado, em linhas gerais.
-     카이우: 박사님, 불편할 수 있는 질문을 하나 해도 될까요? 목록에는 열한 명이 있지만 문서를 읽지 않고도 제 움직임을 알 수 있었던 사람이 또 누굴까 생각해요. 지난주에 제 아내와 처남에게 출장에 대해 대략적으로 얘기했거든요.
+     카이우: 팀장님, 불편할 수 있는 질문을 하나 해도 될까요? 목록에는 열한 명이 있지만 문서를 읽지 않고도 제 움직임을 알 수 있었던 사람이 또 누굴까 생각해요. 지난주에 제 아내와 처남에게 출장에 대해 대략적으로 얘기했거든요.
 
 068. HELENA: Em linhas gerais, o que você disse a eles, exatamente?
      엘레나: 대략적으로, 정확히 그들에게 뭐라고 했지?
@@ -239,7 +239,7 @@
      엘레나: 이해해. 네 가족을 누구도 비난하지 않아, 카이우, 이걸 집 안으로 가져가지 않았으면 해. 하지만 "유럽에 갈지도"라는 말도 정보야. 앞으로는 더 적게 말했으면 해.
 
 071. KAIO: Entendido, doutora. Mas eu não quero que a senhora trate a minha família como suspeita sem prova. O Ícaro é gente boa, e eu conheço ele há anos.
-     카이우: 알겠습니다, 박사님. 하지만 증거 없이 제 가족을 용의자로 대하시는 건 원치 않습니다. 이카루는 좋은 사람이고 저는 그를 몇 년 동안 알아 왔어요.
+     카이우: 알겠습니다, 팀장님. 하지만 증거 없이 제 가족을 용의자로 대하시는 건 원치 않습니다. 이카루는 좋은 사람이고 저는 그를 몇 년 동안 알아 왔어요.
 
 072. HELENA: Eu também conheço o seu cunhado de vista, e nunca duvidei dele. Estou apenas fazendo o meu trabalho, que é duvidar de todos, inclusive de mim mesma. Não bata o pé por uma suposição, que eu também não bato.
      엘레나: 나도 네 처남을 얼굴로 알고 그를 의심한 적은 없어. 나는 모든 사람을, 나 자신까지 의심하는 내 일을 할 뿐이야. 추측 하나로 고집부리지 마, 나도 부리지 않을게.
@@ -298,10 +298,10 @@
 
 ### 장면 7 — 리스본, 산타 주스타 엘리베이터 전망대와 주변 골목, 오전 10시 반 (미행자를 따돌리고 신원을 확인한다)
 090. KAIO: Cheguei ao topo do elevador. A vista é linda, o rio ao longe, os telhados vermelhos. Eu queria uma foto com o postal, mas tenho coisa mais urgente. O homem do boné subiu no mesmo carro, e está a dez metros, no corredor do mirante.
-     카이우: 엘리베이터 꼭대기에 도착했어. 전망이 아름다워, 멀리 강, 붉은 지붕들. 엽서와 사진을 찍고 싶지만 더 급한 일이 있어. 모자 쓴 남자가 같은 칸을 타고 올라와서 전망 복도에서 10미터 떨어져 있어.
+     카이우: 엘리베이터 꼭대기에 도착했어. 전망이 아름다워, 멀리 강, 붉은 지붕들. 엽서 같은 사진을 찍고 싶지만 더 급한 일이 있어. 모자 쓴 남자가 같은 칸을 타고 올라와서 전망 복도에서 10미터 떨어져 있어.
 
 091. TERESA: O Nuno está no extremo oposto do mirante, e quer saber se tu consegues passar pela passarela para o Carmo. Aquilo é um corredor estreito, e quem te segue tem de atravessar atrás de ti, sem hipótese de se esconder.
-     테레자: 누노가 전망대 반대쪽 끝에 있고 당신이 카르무 쪽 통로를 건널 수 있는지 알고 싶어 해요. 좁은 복도라서 따라오는 사람은 숨을 곳 없이 당신 뒤로 건너야 해요.
+     테레자: 누누가 전망대 반대쪽 끝에 있고 당신이 카르무 쪽 통로를 건널 수 있는지 알고 싶어 해요. 좁은 복도라서 따라오는 사람은 숨을 곳 없이 당신 뒤로 건너야 해요.
 
 092. KAIO: Posso. Vou andar até a passarela, e lá em cima, eu paro num canto, pego o celular e finjo ler uma mensagem. Quem vier atrás de mim vai ter que decidir entre passar e me ultrapassar, ou parar também.
      카이우: 가능해요. 통로까지 걸어가서 거기 위에서 구석에 멈추고 휴대폰을 꺼내 메시지를 읽는 척할게요. 뒤따라오는 사람은 지나쳐 나를 앞서갈지 같이 멈출지 결정해야 해요.
@@ -313,15 +313,15 @@
      카이우: 사설탐정이라. 덜 심각하지만 더 이상해. 방금 도착한 브라질 사람을 따라다니라고 누가 탐정을 고용하지? 누군가 내가 온다는 걸, 그리고 날짜까지 알았어.
 
 095. TERESA: Dá-me dois minutos. Eu vou entrar no jogo. Nuno, aproxima-te do senhor Sá. Ele está distraído, a olhar para o brasileiro. Aborda-o com a conversa de um polícia de trânsito, a pedir documentos, sem levantar alarido.
-     테레자: 2분만 줘요. 제가 판에 들어갈게요. 누노, 사 씨에게 다가가. 브라질 사람을 보느라 주의가 흐트러져 있어. 교통경찰 같은 어투로 서류를 요구하되 소란은 피우지 마.
+     테레자: 2분만 줘요. 제가 판에 들어갈게요. 누누, 사 씨에게 다가가. 브라질 사람을 보느라 주의가 흐트러져 있어. 교통경찰 같은 어투로 서류를 요구하되 소란은 피우지 마.
 
 096. KAIO: Eu vou até a passarela e paro. O Gilberto continua a me seguir, e agora a mulher do lenço verde subiu também. Ela está na ponta do corredor, e quando eu olho pra ela, ela desvia. Dois contra um, Tadeu, e eu estou andando na corda bamba.
-     카이우: 통로로 가서 멈출게. 질베르투가 계속 따라오고 이제 초록 스카프 여자도 올라왔어. 복도 끝에 있고 내가 쳐다보면 시선을 피해. 둘 대 하나야, 타데우, 긴장되기 시작해.
+     카이우: 통로로 가서 멈출게. 질베르투가 계속 따라오고 이제 초록 스카프 여자도 올라왔어. 복도 끝에 있고 내가 쳐다보면 시선을 피해. 둘 대 하나야, 타데우, 줄타기하는 기분이야.
 
 097. TADEU: Respira. Eles não vão fazer nada em público. Detetive particular segue, fotografa, relata. Quem faz coisa pior é gente de outra categoria. O Nuno já encostou no Sá, e a Teresa vai assumir a mulher. Continua a olhar o celular.
-     타데우: 숨 쉬어. 공공장소에서는 아무것도 안 해. 사설탐정은 따라다니고 촬영하고 보고해. 더 나쁜 짓은 다른 부류의 사람이 해. 누노가 이미 사에게 붙었고 테레자가 여자를 맡을 거야. 계속 휴대폰을 봐.
+     타데우: 숨 쉬어. 공공장소에서는 아무것도 안 해. 사설탐정은 따라다니고 촬영하고 보고해. 더 나쁜 짓은 다른 부류의 사람이 해. 누누가 이미 사에게 붙었고 테레자가 여자를 맡을 거야. 계속 휴대폰을 봐.
 
-098. TERESA: Boa tarde, minha senhora. Polícia Judiciária. Posso falar um instante consigo? Não é nada de grave, é uma verificação de rotina. A senhora está a fotografar uma pessoa sem autorização?
+098. TERESA: Bom dia, minha senhora. Polícia Judiciária. Posso falar um instante consigo? Não é nada de grave, é uma verificação de rotina. A senhora está a fotografar uma pessoa sem autorização?
      테레자: 안녕하세요, 부인. 사법경찰입니다. 잠깐 말씀 나눌 수 있을까요? 심각한 건 아니고 정기 확인이에요. 허가 없이 사람을 촬영하고 계신가요?
 
 099. MULHER: Eu não estou a fazer nada de mal, senhora agente. Eu só trabalho pra uma empresa que me paga pra tirar fotos. Eu não sei quem é o senhor, nem o que ele fez. O meu chefe é o senhor Sá, e eu só recebo as ordens por mensagem.
@@ -331,13 +331,13 @@
      테레자: 누구 메시지요? 휴대폰을 보여 주세요, 겁먹지 말고요, 지시만 보고 싶어요. 잘못한 게 없으면 10분 안에 여기서 가실 거예요.
 
 101. KAIO: Eu ainda estou na passarela, Tadeu. O Gilberto está encostado na parede, e o Nuno está falando com ele, e eu estou a uns trinta metros. Posso ir embora?
-     카이우: 나는 아직 통로에 있어, 타데우. 질베르투는 벽에 기대 있고 누노가 그와 얘기하고 있고 나는 30미터쯤 떨어져 있어. 가도 돼?
+     카이우: 나는 아직 통로에 있어, 타데우. 질베르투는 벽에 기대 있고 누누가 그와 얘기하고 있고 나는 30미터쯤 떨어져 있어. 가도 돼?
 
 102. TADEU: Pode, mas desce pelas escadas, não pelo elevador, e some pelo bairro da Graça. Eu quero que você saia da zona e pegue um táxi na rua de trás. A Teresa te explica o que descobriu mais tarde.
      타데우: 가도 돼, 하지만 엘리베이터 말고 계단으로 내려가서 그라사 동네로 사라져. 구역을 벗어나 뒷길에서 택시를 타. 테레자가 알아낸 걸 나중에 설명해 줄 거야.
 
 ### 장면 8 — 리스본, 안전가옥, 낮 12시 반 (테레자가 미행자 심문 결과와 문자 지시를 공유한다)
-103. TERESA: Sentas-te, e respira. Eu tenho o que queria. O Gilberto Sá não é um profissional perigoso, é um homem que faz o que lhe mandam, e que não pensa duas vezes. Mas as mensagens do telemóvel da rapariga são mais interessantes do que eu esperava.
+103. TERESA: Senta-te e respira. Eu tenho o que queria. O Gilberto Sá não é um profissional perigoso, é um homem que faz o que lhe mandam, e que não pensa duas vezes. Mas as mensagens do telemóvel da rapariga são mais interessantes do que eu esperava.
      테레자: 앉아서 숨 쉬어요. 원하던 걸 얻었어요. 질베르투 사는 위험한 전문가가 아니라 시키는 대로 하고 두 번 생각하지 않는 남자예요. 하지만 그 아가씨 휴대폰의 메시지는 기대보다 흥미로워요.
 
 104. KAIO: Interessantes como? Eu não quero criar esperança, mas me conta que eu estou quase subindo na parede.
@@ -359,7 +359,7 @@
      테레자: 동의해요. 누가 알았나요? 천천히 생각해요, 서두르지 말고요. 카이우 모레이라로 서명하는 걸 누가 봤나요? 리스본행 비행기 표를 누가 받았고 언제였나요?
 
 110. KAIO: O bilhete foi emitido ontem pela Helena, por um sistema do governo. O Don Hernán sabia da cobertura, mas não do bilhete. A Camila sabia da cobertura, e por ela saber do Wilmer, ela sabia do meu movimento no sul. Mas ela não sabia de Lisboa.
-     카이우: 표는 어제 엘레나 박사님이 정부 시스템으로 발급했어요. 돈 에르난은 커버는 알았지만 표는 몰랐고요. 카밀라는 커버를 알았고 윌메르를 알아서 남쪽에서의 제 움직임을 알았지만 리스본은 몰랐어요.
+     카이우: 표는 어제 엘레나 팀장님이 정부 시스템으로 발급했어요. 돈 에르난은 커버는 알았지만 표는 몰랐고요. 카밀라는 커버를 알았고 윌메르를 알아서 남쪽에서의 제 움직임을 알았지만 리스본은 몰랐어요.
 
 111. TERESA: E o teu amigo, o Tadeu? Eu pergunto sem ofensa.
      테레자: 그리고 친구인 타데우는요? 기분 나쁘게 하려는 건 아니에요.
@@ -383,7 +383,7 @@
 117. LUÍZA: Amor, que saudade! Você está em Lisboa, não está? O Ícaro falou que viu uma foto de postal na sua mensagem e adivinhou, que ele é o detetive da família.
      루이자: 여보, 보고 싶었어! 리스본에 있는 거 맞지? 이카루가 네 메시지에서 엽서 사진을 보고 알아맞혔어, 이 애가 우리 집 탐정이거든.
 
-118. KAIO: Foi só um postal de sardinha que eu comprei pra você, e o seu irmão já descobriu o país inteiro. Por que ele não faz isso no trabalho, hein? Era promovido a diretor.
+118. KAIO: Foi só um postal de sardinha que eu comprei pra você, e o seu irmão já descobriu o país inteiro. Por que ele não faz isso no trabalho, hein? Já tinha sido promovido a diretor.
      카이우: 당신에게 주려고 산 정어리 엽서일 뿐인데 처남이 나라 전체를 알아냈네. 일할 때는 왜 안 그러지? 이사로 승진했을 텐데.
 
 119. ÍCARO: Eu faço isso no trabalho, cunhado, mas ninguém me paga por adivinhar. E aí, que cidade! Lisboa é linda, né? Já provou o pastel de nata do lugar onde o povo faz fila de uma hora? Eu quero saber se vale a espera.
@@ -414,7 +414,7 @@
      카이우: 나도 사랑해. 이카루에게 뽀뽀 전해 주고, 그 애 라자냐, 아니 당신 라자냐가 나를 기다리라고 해 줘. 잘 자요, 여러분.
 
 128. ÍCARO: Boa noite, cunhado. Cuida desse pescoço, que hotel pequeno tem travesseiro duro, e boa sorte com as suas planilhas.
-     이카루: 잘 자, 매형. 목 조심해, 작은 호텔 베개는 딱딱하고 엑셀 작업도 행운을 빌어.
+     이카루: 잘 자, 매형. 목 조심해, 작은 호텔 베개는 딱딱하거든. 엑셀 작업도 행운을 빌어.
 
 ### 장면 10 — 리스본, 숙소 객실, 밤 11시 (카밀라의 비상 전화, 윌메르 실종, 2막으로 넘어간다)
 129. CAMILA: Kaio, desculpa a hora. Eu liguei pro Tadeu, e ele disse que você estava acordado. Eu preciso te dizer uma coisa antes de a Helena saber, porque eu quero ver a sua reação primeiro.
@@ -429,7 +429,7 @@
 132. KAIO: Pode ser só um atraso, ou ele ter mudado de plano. Ele disse que usava um canal de mensagem que mudava todo mês, e eu acho que ele não confia em mim ainda por inteiro.
      카이우: 그냥 지연이거나 계획을 바꿨을 수 있어요. 그는 매달 바뀌는 메시지 채널을 쓴다고 했고 아직 저를 완전히 믿지 않는 것 같아요.
 
-133. CAMILA: Eu pensei isso também, até receber a ligação do mecânico dele, dom Eusébio. O homem estava chorando, Kaio. Ele disse que o avião do Wilmer não voltou do voo noturno de ontem, e que a esposa dele recebeu uma visita de dois homens pela manhã.
+133. CAMILA: Eu pensei isso também, até receber a ligação do mecânico dele, Don Eusébio. O homem estava chorando, Kaio. Ele disse que o avião do Wilmer não voltou do voo noturno de ontem, e que a esposa dele recebeu uma visita de dois homens pela manhã.
      카밀라: 저도 그렇게 생각했는데, 그의 정비사 돈 에우세비오의 전화를 받았어요. 그는 울고 있었어요, 카이우. 윌메르의 비행기가 어젯밤 야간 비행에서 돌아오지 않았고 아내가 아침에 남자 둘의 방문을 받았다고 했어요.
 
 134. KAIO: A esposa? Ele nunca falou de esposa. Ele só falou da mãe, que mora no vale. Camila, será que ele escondeu de mim?
@@ -445,13 +445,13 @@
      카밀라: 바로 그래서 전화했어요. 우리에게 몇 시간밖에 없다고 생각해요. 윌메르가 말하거나 말하도록 강요받으면 그들은 책 노점, 선집, 그가 한 모든 걸 알게 돼요. 필로메나 부인이 위험하고 저는 내일 아침 전엔 거기에 갈 수 없어요.
 
 138. KAIO: Então eu aviso a Helena agora, e a gente vai pedir ao Tadeu pra tentar contato com a dona Filomena por um canal que ela use, tipo o telefone fixo da banca. Camila, eu preciso que você não faça nada sozinha. Promete?
-     카이우: 그럼 지금 엘레나 박사님께 알리고, 타데우에게 필로메나 부인이 쓰는 채널, 노점 유선 전화 같은 걸로 연락해 보라고 요청할게요. 카밀라, 혼자 아무것도 하지 않았으면 해요. 약속해요?
+     카이우: 그럼 지금 엘레나 팀장님께 알리고, 타데우에게 필로메나 부인이 쓰는 채널, 노점 유선 전화 같은 걸로 연락해 보라고 요청할게요. 카밀라, 혼자 아무것도 하지 않았으면 해요. 약속해요?
 
 139. CAMILA: Eu prometo, mas eu quero que você me prometa também uma coisa: que essa história de jardim acaba com a gente de pé, e não com mais gente enterrada. Eu já enterrei gente demais por causa desses homens.
      카밀라: 약속해요, 하지만 당신도 하나 약속해 줘요. 이 정원 이야기가 우리가 서 있는 채로 끝나게 하고, 더 많은 사람이 묻히지 않게요. 저는 이 사람들 때문에 이미 너무 많은 사람을 묻었어요.
 
 140. KAIO: Eu prometo o que eu puder cumprir, Camila. É a única promessa honesta que eu sei fazer. Agora vou ligar pra Helena, e amanhã, cedo, a gente decide como fecha o cerco sobre a Casa Tejo Dourado.
-     카이우: 지킬 수 있는 만큼 약속할게요, 카밀라. 제가 아는 유일하게 정직한 약속이에요. 이제 엘레나 박사님께 전화하고, 내일 아침 일찍 테주 도우라두의 포위망을 어떻게 좁힐지 정할게요.
+     카이우: 지킬 수 있는 만큼 약속할게요, 카밀라. 제가 아는 유일하게 정직한 약속이에요. 이제 엘레나 팀장님께 전화하고, 내일 아침 일찍 테주 도우라두의 포위망을 어떻게 좁힐지 정할게요.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 폰치스 & 호샤 커피 무역(커버와 비슷한 이름의 환전소 연계 회사), 남쪽 정원 협회(2019년 이후 휴면 계좌, 테레자 수사가 작전명보다 먼저), "니테로이의 브라질 사람"이라는 정확한 커버 정보가 질베르투 사의 지시문에 있음(커버를 아는 사람 4~5명), 통신 인프라 공급업체의 새벽 3시 파일 열람, 카이우가 가족에게 한 "유럽에 갈지도" 발언과 이카루의 호텔 이름 질문(카이우는 답하지 않음).

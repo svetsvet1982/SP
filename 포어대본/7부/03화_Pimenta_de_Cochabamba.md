@@ -66,11 +66,11 @@
 013. EDGAR: O mercado velho? Claro, é o melhor lugar da cidade pra comer uma salteña de verdade. Só não vá depois das onze, porque acaba tudo, e o senhor vai ter que ouvir o dono se lamentando durante meia hora.
      에드가르: 오래된 시장이요? 물론이죠, 이 도시에서 진짜 살테냐를 먹기에 제일 좋은 곳이에요. 11시 넘어서는 가지 마세요, 다 떨어져서 주인의 한탄을 30분 동안 들어야 해요.
 
-014. KAIO: Então eu vou antes do meio-dia, mas depois do almoço, como um bom turista com dinheiro e sem pressa. O senhor pode me deixar na frente do hotel e esperar uma hora, mais tarde?
-     카이우: 그럼 정오 전에 갈게요, 점심 이후가 아니라요. 돈 있고 서두르지 않는 좋은 관광객처럼요. 호텔 앞에 내려 주시고 나중에 한 시간만 기다려 주실 수 있나요?
+014. KAIO: Então eu vou depois do almoço, como um bom turista com dinheiro e sem pressa. O senhor pode me deixar na frente do hotel e, mais tarde, esperar uma hora por mim?
+     카이우: 그럼 점심 이후에 갈게요, 돈 있고 서두르지 않는 좋은 관광객처럼요. 호텔 앞에 내려 주시고 나중에 한 시간만 기다려 주실 수 있나요?
 
 015. EDGAR: Se me pagar a espera, eu espero até Cristo voltar, chefe. Chegamos! Bem-vindo a Santa Cruz, a terra onde o calor é uma pessoa e a gente aprende a conversar com ele.
-     에드가르: 기다리는 값을 주시면 그리스도가 다시 오실 때까지도 기다리죠, 사장님. 도착했어요! 산타크루스에 오신 걸 환영합니다. 더위가 한 사람이고 우리가 그와 대화하는 법을 배운 땅이에요.
+     에드가르: 기다리는 값을 주시면 그리스도가 다시 오실 때까지도 기다리죠, 사장님. 도착했어요! 산타크루스에 오신 걸 환영합니다. 더위가 한 사람 같아서 우리가 그와 대화하는 법을 배운 땅이에요.
 
 
 ### 장면 2 — 산타크루스, 호텔 방, 같은 날 정오 (타데우와 현지 점검 통화)
@@ -90,7 +90,7 @@
      타데우: "지난주에 아줄랑을 이긴 팀이 어디였죠?" 정답은 "아무도 이기지 않았다, 심판이 훔쳤다"예요. 절대 안 잊도록 감정이 섞인 질문을 골랐어요.
 
 021. KAIO: Excelente escolha, Tadeu, nem sob tortura eu esqueceria. Agora, o que você tem sobre o piloto? Eu quero saber se a ficha dele bate com a versão que a Camila me deu.
-     카이우: 훌륭한 선택이에요, 타데우. 고문 속에서도 못 잊겠네요. 이제 조종사에 대해 뭘 갖고 있나요? 카밀라가 준 얘기와 서류가 맞는지 알고 싶어요.
+     카이우: 훌륭한 선택이에요, 타데우. 고문당해도 못 잊겠네요. 이제 조종사에 대해 뭘 갖고 있나요? 카밀라가 준 얘기와 서류가 맞는지 알고 싶어요.
 
 022. TADEU: Bate quase tudo. Wilmer Choque tem licença de piloto comercial, uma filha de dezessete anos que estuda numa escola cara em Santa Cruz, e uma dívida de cartão que não combina com o salário de piloto de táxi aéreo.
      타데우: 거의 다 맞아요. 윌메르 초케는 상업 조종사 면허가 있고, 산타크루스 비싼 학교에 다니는 열일곱 살 딸이 있고, 에어택시 조종사 월급과 맞지 않는 카드 빚이 있어요.
@@ -118,7 +118,7 @@
 029. KAIO: Então eu aceito a pimenta de Cochabamba, com a minha confiança e um copo d'água. O senhor deve ser o Wilmer. Eu sou o Caio, e a nossa amiga de Bogotá mandou lembranças, junto com um conselho de que o senhor gosta de conversar sentado.
      카이우: 그럼 코차밤바산 고추를 신뢰와 물 한 잔으로 받아들일게요. 윌메르 씨 맞죠. 전 카이우예요. 보고타의 친구가 안부를 전했고 당신이 앉아서 얘기하는 걸 좋아한다고 조언했어요.
 
-030. WILMER: Sim, sou eu. Desculpa a desconfiança, é que eu não durmo direito faz uma semana. Cada carro que pára na esquina me parece um enviado de alguém, e cada telefone tocando é um aviso.
+030. WILMER: Sim, sou eu. Desculpa a desconfiança, é que eu não durmo direito faz uma semana. Cada carro que para na esquina me parece um enviado de alguém, e cada telefone tocando é um aviso.
      윌메르: 네, 접니다. 의심해서 미안해요, 일주일째 제대로 못 자서요. 모퉁이에 서는 차마다 누가 보낸 사람 같고 울리는 전화마다 경고 같아요.
 
 031. KAIO: Eu entendo, e não precisa pedir desculpa. Eu também não durmo bem quando estou em lugar novo. Vamos sentar naquela mesa do fundo, que tem sombra, e a gente conversa baixo, como duas pessoas que combinam preço de frete.
@@ -160,7 +160,7 @@
      윌메르: 맞아요. 조금씩 수수께끼를 풀었어요. 비료도 기계 부품도 아니고 페이스트였고 최종 목적지는 절대 볼리비아가 아니었어요. 상자는 보고타에서 꽃 라벨을 붙이고 돌아왔고 목적지는 리스본이라고 들었어요.
 
 043. KAIO: Você mesmo viu essa etiqueta de flor? Eu preciso saber o que você viu com os seus olhos e o que você só ouviu dizer, porque quem escuta e quem vê vale coisas diferentes no papel.
-     카이우: 직접 그 꽃 라벨을 봤나요? 눈으로 본 것과 들은 것을 구분해야 해요. 문서상 보는 사람과 듣는 사람의 가치는 다르거든요.
+     카이우: 직접 그 꽃 라벨을 봤나요? 눈으로 본 것과 들은 것을 구분해야 해요. 문서상 직접 본 것과 들은 것은 가치가 다르거든요.
 
 044. WILMER: Eu vi duas vezes, em caixas de papelão azul, com um desenho de lírio. Quem organizava o carregamento era um homem que o pessoal chamava de "o Jardineiro", mas eu nunca vi o rosto dele. Só a mão, que usava um relógio muito caro.
      윌메르: 두 번 봤어요. 파란 종이 상자에 백합 그림이 있었어요. 선적을 관리하던 건 사람들이 "정원사"라고 부르던 남자인데 얼굴은 한 번도 못 봤어요. 아주 비싼 시계를 찬 손만 봤어요.
@@ -184,10 +184,10 @@
      윌메르: 빠르길 기대하진 않지만 가만히 앉아서 기다리지도 않을 거예요. 8일 안에 답이 없으면 다시 비행하고 그땐 각자 알아서 하는 거예요.
 
 051. KAIO: Oito dias é um prazo justo, e eu aceito. Eu volto a falar com você por um meio que não seja eu aparecer na sua frente. Eu quero te propor um jeito que a gente chama de caixa morta.
-     카이우: 8일은 공정한 기한이고 받아들일게요. 제가 당신 앞에 나타나지 않는 방법으로 다시 연락할게요. 우리가 '데드드롭'이라고 부르는 방식을 제안하고 싶어요.
+     카이우: 8일은 공정한 기한이고 받아들일게요. 제가 당신 앞에 나타나지 않는 방법으로 다시 연락할게요. 우리가 '죽은 상자', 즉 데드드롭이라고 부르는 방식을 제안하고 싶어요.
 
 052. WILMER: Caixa morta? Parece nome de filme de terror. Mas eu já ouvi falar, em histórias de guerra. Pelo que eu sei, você deixa uma coisa num lugar e eu pego depois, e a gente nunca se vê.
-     윌메르: 데드 박스요? 공포 영화 제목 같네요. 하지만 전쟁 이야기에서 들어 봤어요. 제가 알기로는 한쪽이 장소에 물건을 놔두고 다른 쪽이 나중에 가져가며 서로 보지 않는 거죠.
+     윌메르: 죽은 상자요? 공포 영화 제목 같네요. 하지만 전쟁 이야기에서 들어 봤어요. 제가 알기로는 한쪽이 장소에 물건을 놔두고 다른 쪽이 나중에 가져가며 서로 보지 않는 거죠.
 
 053. KAIO: É isso, só que bem pensado. A gente combina um lugar comum e que ninguém desconfia, um sinal pra avisar que tem coisa lá, e uma regra pra pegar sem ficar parado. E tudo precisa ser tão chato que ninguém repare.
      카이우: 맞아요, 다만 잘 설계해서요. 평범하고 아무도 의심하지 않는 장소, 거기 물건이 있다고 알리는 신호, 멈춰 서지 않고 가져가는 규칙을 정하죠. 그리고 모든 게 눈에 안 띌 만큼 지루해야 해요.
@@ -198,7 +198,7 @@
      윌메르: 아이디어가 하나 있는데 이상하게 들리겠지만 같이 생각해 봐요. 시장 뒤 작은 성당에는 의자마다 성가집이 있는데 거의 아무도 안 펴요. 관리하는 분은 로사리오 부인이에요.
 
 055. KAIO: Eu sinto algum desconforto em usar uma igreja pra isso, e quero te perguntar com respeito: você não acha que é desrespeitoso?
-     카이우: 교회를 이런 용도로 쓰는 것이 어딘가 불편하게 느껴져요, 그래서 존중하며 묻고 싶어요. 무례하다고 생각하지 않나요?
+     카이우: 성당을 이런 용도로 쓰는 것이 어딘가 불편하게 느껴져요, 그래서 존중하며 묻고 싶어요. 무례하다고 생각하지 않나요?
 
 056. WILMER: Eu pensei nisso, Caio, e conversei com a minha consciência. A minha mãe me dizia que Deus está onde tem gente com medo, e eu acho que Ele prefere que um papel de verdade seja deixado entre as páginas de um cântico do que fique escondido num lugar sujo.
      윌메르: 그걸 생각했어요, 카이우. 양심과 대화도 했고요. 어머니는 하느님이 두려워하는 사람들이 있는 곳에 계신다고 하셨어요. 진실한 서류가 더러운 곳에 숨겨지는 것보다 성가집 페이지 사이에 놓이는 걸 더 좋아하신다고 생각해요.
@@ -218,7 +218,7 @@
 061. KAIO: Perfeito, e eu respondo com um risco azul na mesma coluna, mais embaixo, pra dizer "recebi". Assim a gente fecha o ciclo sem nunca se falar, e ninguém precisa entrar em lugar nenhum fora do horário.
      카이우: 완벽해요. 같은 기둥 더 아래에 파란 줄을 그어 "받았다"고 답하고요. 그렇게 서로 말 한마디 없이 순환을 닫고, 아무도 시간 외에 어디도 들어갈 필요가 없죠.
 
-062. WILMER: E a regra do tempo: eu deixo na quinta-feira de manhã, e vos pega no sábado. Se passar uma semana sem recolher, eu pego de volta e jogo fora, pra o papel não ficar lá muito tempo, que é perigoso.
+062. WILMER: E a regra do tempo: eu deixo na quinta-feira de manhã, e vos pega no sábado. Se passar uma semana sem recolher, eu pego de volta e jogo fora, pro papel não ficar lá muito tempo, que é perigoso.
      윌메르: 시간 규칙은 이래요. 저는 목요일 아침에 놓고, "vos"는 토요일에 가져가요. 일주일이 지나도 안 가져가면 제가 도로 가져가 버려요. 종이가 오래 거기 있으면 위험하니까요.
 
 063. KAIO: Faz sentido. E uma regra minha: eu nunca fico sozinho dentro da igreja mais de três minutos, e nunca olho pro papel enquanto estou lá. Eu só pego, fecho o livro, acendo uma vela e vou embora com o rosto de quem rezou.
@@ -227,7 +227,7 @@
 064. WILMER: Gostei dessa regra. E se alguma coisa der errado, se eu perceber que estou sendo seguido, eu faço um risco vermelho, e aí você sabe que não é pra entrar. Cada macaco no seu galho, e cada risco no seu significado.
      윌메르: 그 규칙 좋네요. 만약 뭔가 잘못돼 제가 미행당한다고 느끼면 빨간 줄을 그어요. 그럼 들어가지 말라는 뜻이에요. 원숭이마다 제 가지가 있듯 줄마다 제 의미가 있죠.
 
-065. KAIO: Três cores, três mensagens, nenhuma palavra. Amarelo é "tem", azul é "peguei", vermelho é "não entre". Eu aposto que a gente vai se dar bem, Wilmer, porque você entendeu o conceito mais rápido do que muito agente treinado.
+065. KAIO: Três cores, três mensagens, nenhuma palavra. Amarelo é "tem", azul é "peguei", vermelho é "não entre". Eu aposto que a gente vai se dar bem, Wilmer, porque você entendeu o conceito mais rápido do que muitos agentes treinados.
      카이우: 세 가지 색, 세 가지 메시지, 한 마디도 없이. 노랑은 "있다", 파랑은 "가졌다", 빨강은 "들어오지 마". 우린 잘 맞을 것 같아요, 윌메르. 훈련받은 요원보다 개념을 빨리 이해했어요.
 
 066. WILMER: Eu voo há vinte anos, Caio. Quem pilota aprende cedo que a regra é o que separa o susto do desastre. Agora vai, que eu fico aqui comendo outra salteña, e o senhor sai com a cara de quem comprou a pior de todas.
@@ -236,10 +236,10 @@
 
 ### 장면 6 — 작은 성당, 같은 날 오후 5시 (현장 답사와 사크리스탕 로사리오)
 067. ROSARIO: Boa tarde, filho. Entra, entra, que a igreja está fresca e o Senhor não cobra entrada. O senhor é turista? A gente raramente vê gente de fora nessa hora, quando o sol está mais forte.
-     로사리오: 안녕하세요, 젊은이. 들어오세요, 교회는 시원하고 주님은 입장료를 안 받으세요. 관광객이세요? 해가 제일 센 이 시간에 외부 분은 거의 못 봐요.
+     로사리오: 안녕하세요, 젊은이. 들어오세요, 성당은 시원하고 주님은 입장료를 안 받으세요. 관광객이세요? 해가 제일 센 이 시간에 외부 분은 거의 못 봐요.
 
 068. KAIO: Boa tarde, dona Rosario. Eu sou do Brasil, estou aqui a trabalho por uns dias, e a minha mãe me pediu que acendesse uma vela numa igreja pequena, que ela diz que ouvem mais as orações das pequenas.
-     카이우: 안녕하세요, 로사리오 부인. 브라질에서 와서 며칠 일하러 왔는데, 어머니가 작은 교회에서 초를 켜 달라고 하셨어요. 작은 교회가 기도를 더 잘 듣는다고 하세요.
+     카이우: 안녕하세요, 로사리오 부인. 브라질에서 와서 며칠 일하러 왔는데, 어머니가 작은 성당에서 초를 켜 달라고 하셨어요. 작은 성당이 기도를 더 잘 듣는다고 하세요.
 
 069. ROSARIO: A sua mãe é uma mulher sábia. As velas estão ali na lateral, e a caixinha de oferta é aquela de madeira. Pode acender quantas quiser, e se quiser sentar, os bancos da frente são os mais confortáveis.
      로사리오: 어머님이 현명하시네요. 초는 저 옆쪽에 있고 헌금함은 저 나무 상자예요. 몇 개든 켜시고 앉고 싶으면 앞쪽 의자가 가장 편해요.
@@ -251,7 +251,7 @@
      로사리오: 매일이에요, 젊은이. 의자를 닦고 꽃을 갈고, 들어오는 사람과 들어오지 않고 지나가는 사람을 위해 기도해요. 하느님은 문가에 있는 사람에게 화내지 않으시고 늘 문을 열어 두세요.
 
 072. KAIO: Que frase bonita. Eu vou guardar e contar pra minha mãe. Se a senhora não se importar, eu quero dar uma olhada nos cânticos, que eu adoro música de igreja, principalmente a que a minha avó cantava.
-     카이우: 아름다운 말씀이네요. 간직했다가 어머니께 전할게요. 괜찮으시다면 성가집을 좀 보고 싶어요. 교회 음악을 좋아하고 특히 할머니가 부르시던 걸요.
+     카이우: 아름다운 말씀이네요. 간직했다가 어머니께 전할게요. 괜찮으시다면 성가집을 좀 보고 싶어요. 성당 음악을 좋아하고 특히 할머니가 부르시던 걸요.
 
 073. ROSARIO: Pode pegar, os livros estão em cada banco. Mas tenha cuidado com as páginas, que estão velhinhas. O livro do terceiro banco da esquerda é o mais antigo, e tem até a letra de uma música que o meu avô cantava.
      로사리오: 가져가세요, 의자마다 책이 있어요. 하지만 페이지를 조심하세요, 낡았거든요. 왼쪽 세 번째 의자 책이 가장 오래됐고 우리 할아버지가 부르시던 노래 가사도 있어요.
@@ -311,8 +311,8 @@
 090. KAIO: O prazer é meu, inspetora. A senhora fala "cerimónia" com acento, e eu vou confessar que o meu ouvido brasileiro já se divertiu. Aqui a gente fala "cerimônia", mas eu entendo perfeitamente.
      카이우: 영광이에요, 경감님. "cerimónia"를 악센트 넣어 발음하시니 제 브라질 귀가 벌써 즐거워했어요. 여기선 "cerimônia"라고 하는데 완벽하게 이해해요.
 
-091. TERESA: Pois é, as nossas línguas são primas que se encontram em festas de família e se divertem com as diferenças. Eu aprendo depressa, por isso, se eu disser "telemóvel", leia "celular", e "contentor", leia "container", e vamos poupar tempo.
-     테레자: 맞아요, 우리 언어는 가족 모임에서 만나 차이를 즐기는 사촌 같아요. 저는 빨리 배우니 "telemóvel"은 "celular"로, "contentor"는 "container"로 읽어 주세요. 시간을 아끼죠.
+091. TERESA: Pois é, as nossas línguas são primas que se encontram em festas de família e se divertem com as diferenças. Eu aprendo depressa, por isso, se eu disser "telemóvel", leia "celular", e "contentor", leia "contêiner", e vamos poupar tempo.
+     테레자: 맞아요, 우리 언어는 가족 모임에서 만나 차이를 즐기는 사촌 같아요. 저는 빨리 배우니 "telemóvel"은 "celular"로, "contentor"는 "컨테이너"로 읽어 주세요. 시간을 아끼죠.
 
 092. KAIO: Fechado, inspetora. E o meu "ônibus" vira o seu "autocarro", e o meu "trem" vira o seu "comboio". Fica combinado que a gente se entende, e quando não entender, a gente pergunta.
      카이우: 좋아요, 경감님. 제 "ônibus"는 경감님의 "autocarro", "trem"은 "comboio"가 되겠죠. 서로 이해하기로 하고 이해 못 하면 묻기로 해요.
@@ -356,7 +356,7 @@
      카이우: 성당 앞을 빵집에 가는 사람처럼 천천히 지나가는 중이에요. 정문 세 번째 기둥에 무릎 높이로 노란 줄이 신호등처럼 선명해요. 윌메르가 약속을 지켰네요.
 
 105. TADEU: Ótimo, e eu estou no seu ouvido, mas só pra confirmar o que você já sabe. Entra com calma, pega o livro, e lembra da regra dos três minutos. Eu fico de olho na rua com as câmeras públicas que eu consegui acessar.
-     타데우: 좋아요. 귀에 있지만 이미 아는 걸 확인해 줄 뿐이에요. 침착하게 들어가서 책을 집고 3분 규칙을 기억하세요. 제가 접근 가능한 공공 카메라로 길을 살필게요.
+     타데우: 좋아요. 당신 귀에 연결돼 있지만 이미 아는 걸 확인해 줄 뿐이에요. 침착하게 들어가서 책을 집고 3분 규칙을 기억하세요. 제가 접근 가능한 공공 카메라로 길을 살필게요.
 
 106. KAIO: Entrando agora. A dona Rosario me cumprimentou e foi buscar uma vassoura, o que me dá uma boa desculpa pra não conversar muito. Estou no terceiro banco, abrindo o cântico quarenta e dois, na página do "Gloria al Señor".
      카이우: 들어가는 중이에요. 로사리오 부인이 인사하고 빗자루를 가지러 갔어요, 말을 많이 안 해도 될 좋은 핑계네요. 세 번째 의자에서 42번 성가, "Gloria al Señor" 페이지를 펴요.
@@ -380,7 +380,7 @@
      카이우: 숨 쉬고 있어요, 그냥 긴장돼서요. 종이에는 두 가지가 있어요. 첫째, 보고타에서 11일 뒤에 출발하는 화물 날짜이고 하선 다음 날 아침에 리스본 부두에 도착한다는 거예요. 둘째, 14번이 적힌 창고 영수증 사진요.
 
 113. TADEU: Armazém catorze... deixa eu guardar isso na ponta da língua e cruzar com os dados da Teresa. Você fez um trabalho limpo, Kaio, a gente tem a primeira peça de verdade, e a inspetora vai gostar de acordar com essa notícia.
-     타데우: 14번 창고... 외워 뒀다가 테레자의 자료와 교차해 볼게요. 깔끔하게 해냈어요, 카이우. 우리에게 첫 진짜 조각이 생겼고 경감님은 이 소식에 아침에 기뻐하겠어요.
+     타데우: 14번 창고... 외워 뒀다가 테레자의 자료와 교차해 볼게요. 깔끔하게 해냈어요, 카이우. 우리에게 첫 진짜 조각이 생겼고 경감님은 이 소식으로 아침을 맞으면 기뻐하겠어요.
 
 114. KAIO: Eu também gostei do dia, mas eu fico com uma sensação esquisita. Tudo correu bem demais, Tadeu. Quando uma coisa corre tão bem, eu fico com o pé atrás, porque alguém na outra ponta deve estar vendo a gente dar certo.
      카이우: 저도 오늘이 마음에 들지만 이상한 기분이 들어요. 너무 순조로웠어요, 타데우. 이렇게 잘 풀리면 경계하게 돼요. 저쪽 끝에서 누군가 우리가 성공하는 걸 지켜보고 있을 테니까요.
@@ -397,10 +397,10 @@
      에드가르: 아니 이게 누구세요! 사장님이 보고 싶어서 공짜로 돌고 있었는데 하느님이 브라질 사장님을 보내 주셨네요. 어디로 모실까요? 시장, 호텔, 아니면 어제 말씀하신 미사요?
 
 118. KAIO: Hotel, por favor, seu Edgar, e se der, passa pela avenida grande, que eu quero ver a cidade em movimento. Eu fui na igrejinha atrás do mercado e fiquei impressionado com a calma que tem lá dentro.
-     카이우: 호텔로 부탁해요, 에드가르 씨. 되면 큰길로 가 주세요, 움직이는 도시를 보고 싶어요. 시장 뒤 작은 교회에 갔는데 안의 평온함에 감탄했어요.
+     카이우: 호텔로 부탁해요, 에드가르 씨. 되면 큰길로 가 주세요, 움직이는 도시를 보고 싶어요. 시장 뒤 작은 성당에 갔는데 안의 평온함에 감탄했어요.
 
 119. EDGAR: A igrejinha da dona Rosario, claro. Ela é uma santa viva. Aqui, aliás, a gente leva a sério duas coisas: Deus e o futebol. A terceira é a política, mas essa a gente leva a sério só na hora de reclamar.
-     에드가르: 로사리오 부인의 작은 교회군요. 살아 있는 성녀세요. 참, 여기선 두 가지를 진지하게 받아들여요, 하느님과 축구요. 세 번째는 정치인데 이건 불평할 때만 진지하죠.
+     에드가르: 로사리오 부인의 작은 성당이군요. 살아 있는 성녀세요. 참, 여기선 두 가지를 진지하게 받아들여요, 하느님과 축구요. 세 번째는 정치인데 이건 불평할 때만 진지하죠.
 
 120. KAIO: No Brasil é igualzinho. A gente fala de política com a seriedade de um padre e a malandragem de um camelô. E como está a política aqui? Eu li que tem eleição no ano que vem.
      카이우: 브라질도 똑같아요. 신부님의 진지함과 노점상의 능청으로 정치를 얘기하죠. 여긴 정치가 어때요? 내년에 선거가 있다고 읽었어요.
@@ -438,7 +438,7 @@
      엘레나: 좋은 직감이고 웃지 않을게. 하지만 테레자 경감은 리스본 쪽 명단이 있고 나는 여기 명단이 있어. 우리 둘은 우리만의 증거가 생기기 전까진 양보하지 않기로 했어.
 
 131. KAIO: E o Wilmer, a senhora acha que dá pra confiar? Eu não colocaria a mão no fogo por ninguém nessa fase, mas eu tenho vontade de pôr por ele, porque a filha dele é o motivo mais sincero que eu vi nos últimos tempos.
-     카이우: 그리고 윌메르는 믿어도 될까요? 이 단계에선 누구를 위해서도 손을 불에 넣지 않겠지만, 그를 위해선 넣고 싶어요. 딸이 최근 제가 본 가장 진실한 동기였으니까요.
+     카이우: 그리고 윌메르는 믿어도 될까요? 이 단계에선 누구에 대해서도 손에 장을 지지지 못하겠지만, 그에 대해선 지지고 싶어요. 딸이 최근 제가 본 가장 진실한 동기였으니까요.
 
 132. HELENA: Eu também tenho essa vontade, e é por isso que eu desconfio de mim mesma. Vamos fazer assim: você segue o procedimento à risca, usa o drop só nas datas combinadas e eu acelero o pedido de proteção da menina.
      엘레나: 나도 그런 마음이 들고 그래서 나 자신을 의심해. 이렇게 하자. 너는 절차를 철저히 따르고 정한 날짜에만 드롭을 쓰고, 나는 그 아이의 보호 요청을 서두를게.
@@ -453,7 +453,7 @@
      카이우: 작은 우연이고 아마 아무것도 아닐 거예요. 우리 집의 누군가가 농담처럼 찍어서 "산타크루스"라고 말했어요. 그냥 그뿐이라고 생각하고 싶지만 소란 없이 조용히 살펴봐 주셨으면 해요.
 
 136. HELENA: Anotado, e eu vou fazer o jeito mineiro, de lado e calada. Descansa um pouco, Kaio. Amanhã a gente retoma, e eu quero você inteiro e descansado quando abrir a conversa com a Camila de novo.
-     엘레나: 메모했어, 미나스식으로 곁눈질에 말없이 할게. 좀 쉬어, 카이우. 내일 다시 이어 가고, 카밀라와 다시 대화를 열 땐 온전히 쉬어 있길 바라.
+     엘레나: 메모했어, 미나스식으로 곁눈질에 말없이 할게. 좀 쉬어, 카이우. 내일 다시 이어 가고, 카밀라와 다시 대화를 열 땐 온전히 푹 쉰 상태이길 바라.
 
 
 ## 이번 화 메모 (낭독하지 않음)

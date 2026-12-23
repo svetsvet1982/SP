@@ -27,7 +27,7 @@
 
 ### 장면 1 — 산타크루스, 호텔 방, 자정 12시 30분 (카이우가 분석가 이름을 적어 엘레나에게 넘기고, 두 사람이 미끼 문서 테스트를 설계한다)
 001. HELENA: Boa noite, Kaio. Eu disse que queria o nome por escrito pela manhã, mas a manhã chegou mais cedo do que eu esperava. Antes de qualquer outra coisa, vamos pôr as cartas na mesa: quem é a pessoa que viu o relatório de logística?
-     엘레나: 좋은 밤이에요, 카이우. 아침에 서면으로 이름을 달라고 했지만 아침이 예상보다 일찍 왔네요. 무엇보다 먼저 속내를 다 드러내죠. 물류 보고서를 본 사람이 누구예요?
+     엘레나: 안녕하세요, 카이우. 아침에 서면으로 이름을 달라고 했지만 아침이 예상보다 일찍 왔네요. 무엇보다 먼저 속내를 다 드러내죠. 물류 보고서를 본 사람이 누구예요?
 
 002. KAIO: Eu escrevi o nome numa folha, chefe, e vou mandar por canal limpo, em imagem, que some depois de trinta segundos. Eu não consigo dizer em voz alta. Não por vergonha, mas porque eu não aceito que seja ele.
      카이우: 이름을 한 장에 적었고 안전한 채널에서 이미지로 보내겠습니다. 30초 뒤에 사라지는 거예요. 소리 내어 말은 못 하겠어요. 부끄러워서가 아니라 그 사람일 거라고 받아들일 수 없어서입니다.
@@ -36,7 +36,7 @@
      엘레나: 받았고 읽었어요. 카이우, 지금은 그 이름에 대해 당신에게도 타데우에게도 아무 말 안 하겠어요. 당신의 어려움을 이해하며 제 의무는 비난 전에 시험하는 거라고만 말할게요. 동의해요?
 
 004. KAIO: Estou de acordo, e agradeço o respeito. Qual é o teste? Porque eu conheço a senhora, e a senhora nunca manda um subordinado dormir sem uma ideia na manga.
-     카이우: 동의하고 존중해 주셔서 감사합니다. 테스트가 뭔가요? 팀장님을 아는데, 부하를 소매에 아이디어 없이 재운 적이 없으시니까요.
+     카이우: 동의하고 존중해 주셔서 감사합니다. 테스트가 뭔가요? 팀장님을 아는데, 소매 속에 아이디어 하나 없이 부하를 재우는 법이 없으시니까요.
 
 005. HELENA: Uma armadilha de versões, o velho truque do canário. Vamos produzir o mesmo documento com pequenas diferenças: o ponto B do abastecimento vai aparecer em três coordenadas diferentes, cada uma entregue a uma única pessoa. Se alguém aparecer lá, saberemos de quem veio.
      엘레나: 버전 함정, 오래된 카나리아 수법이에요. 같은 문서를 조금씩 다르게 만들어요. 급유용 B 지점이 세 가지 다른 좌표로 나오고 각 좌표는 한 사람에게만 전달돼요. 누가 거기 나타나면 누구에게서 나왔는지 알게 되죠.
@@ -47,7 +47,7 @@
 007. KAIO: E quem recebe cada versão? Porque se a Camila receber a A e a Inspetora Teresa a B, eu preciso entender a terceira, para saber se eu estou com medo de nada ou de tudo.
      카이우: 누가 각 버전을 받나요? 카밀라가 A, 테레자 경감이 B를 받는다면 제가 아무것도 아닌 것을 두려워하는지 전부를 두려워하는지 알려면 세 번째를 알아야 해요.
 
-008. HELENA: A A vai para a Camila, a B para um funcionário do escritório da Teresa em Lisboa, a C para a pessoa do seu envelope. Você a enviará hoje, com uma desculpa plausível de trabalho, às duas da manhã, e sem qualquer sinal de desconfiança.
+008. HELENA: A versão A vai para a Camila, a B para um funcionário do escritório da Teresa em Lisboa, a C para a pessoa do seu envelope. Você a enviará hoje, com uma desculpa plausível de trabalho, às duas da manhã, e sem qualquer sinal de desconfiança.
      엘레나: A는 카밀라, B는 리스본 테레자 사무실의 직원, C는 당신의 봉투 속 인물에게 가요. 오늘 새벽 두 시에 그럴듯한 업무 핑계로, 어떤 의심의 기색도 없이 보내요.
 
 009. KAIO: Eu preciso mentir para ele, então. Mandar um arquivo falso como se fosse um favor de trabalho. Eu aceito, mas a senhora tem noção do que está me pedindo? É o irmão da... é uma pessoa da minha vida, chefe.
@@ -260,7 +260,7 @@
 074. TERESA: Faremos isso hoje. E digo mais: se o dinheiro que paga o mecânico e o dinheiro que paga outros colaboradores sai do mesmo ponto, teremos o primeiro fio de uma meada que pode chegar a Lisboa, ao porto, ou mais longe.
      테레자: 오늘 하겠어요. 더 말하면, 정비공을 주는 돈과 다른 협력자를 주는 돈이 같은 지점에서 나온다면 리스본, 항구, 혹은 더 먼 곳에 닿을 실타래의 첫 가닥을 얻게 돼요.
 
-075. CAMILA: Desculpem a demora, estava no corredor. Boa notícia: a Bogotá respondeu à minha pergunta, e ele diz que um "mensageiro novo, que não é da casa" lhe passou o horário da decolagem às duas e meia da manhã.
+075. CAMILA: Desculpem a demora, estava no corredor. Boa notícia: o contato de Bogotá respondeu à minha pergunta, e ele diz que um "mensageiro novo, que não é da casa" lhe passou o horário da decolagem às duas e meia da manhã.
      카밀라: 늦어서 미안해요, 복도에 있었어요. 좋은 소식이에요. 보고타 쪽이 제 질문에 답했는데, "집안사람이 아닌 새 전령"이 새벽 두 시 반에 이륙 시각을 전해 줬대요.
 
 076. KAIO: Um mensageiro novo que não é da casa. Quem manda um mensageiro novo? Só quem não quer que um nome conhecido apareça. Isso quer dizer que a pessoa que vende a informação não fala diretamente com ele, tem um intermediário.
@@ -278,7 +278,7 @@
 
 
 ### 장면 6 — 산타크루스 시내 식당, 오후 1시 (카이우와 타데우가 점심을 먹으며 정치 농담과 축구, 종교 얘기로 숨을 돌린다)
-080. TADEU: Oxente, esse prato aqui se chama "majadito", arroz com carne seca e ovo frito por cima. Parece o baião de dois lá de casa, só que mais discreto. O garçom disse que a gente está comendo como cruzenho nato.
+080. TADEU: Oxente, esse prato aqui se chama "majadito", arroz com carne seca e ovo frito por cima. Parece o baião de dois lá de casa, só que mais discreto. O garçom disse que a gente está comendo como cruceño nato.
      타데우: 아이고, 이 요리는 "마하디토"래요. 육포와 계란프라이를 얹은 밥이에요. 우리 동네 바이앙 지 도이스랑 비슷한데 더 얌전하죠. 웨이터가 우리가 토박이 크루세뇨처럼 먹는다고 했어요.
 
 081. KAIO: Eu estava com tanta fome que comeria até o prato. E o ovo frito por cima me faz lembrar o café da manhã da minha mãe, o que me dá vontade de chorar e de pedir repetição ao mesmo tempo.
@@ -294,19 +294,19 @@
      타데우: 하, 그리고 커피는 늘 미지근하죠. 오늘의 또 하나. 제 고향 헤시피 의원이 핫도그를 든 채 "정치는 진지한 일"이라고 라이브에서 말하다 핫도그 소스가 넥타이에 떨어졌어요. 완벽한 은유였죠.
 
 085. KAIO: A política brasileira é o único roteiro em que o autor cansou de pensar e deixou o improviso tomar conta. Mas vamos ao que realmente importa. Você viu o jogo do Azulão ontem? Eu estava com a cabeça longe e perdi o primeiro tempo.
-     카이우: 브라질 정치는 작가가 생각하기 지쳐 즉흥에 맡겨 버린 유일한 대본이에요. 하지만 진짜 중요한 걸 얘기하죠. 어제 아주라웅 경기 봤어요? 정신이 딴 데 가서 전반전을 놓쳤어요.
+     카이우: 브라질 정치는 작가가 생각하기 지쳐 즉흥에 맡겨 버린 유일한 대본이에요. 하지만 진짜 중요한 걸 얘기하죠. 어제 아줄랑 경기 봤어요? 정신이 딴 데 가서 전반전을 놓쳤어요.
 
 086. TADEU: Vi no celular, escondido no banheiro da central. Perdemos de dois a um, com gol contra no final. O goleiro escorregou e chorou na grama. Eu fiquei com pena, mas também com vontade de rir, o que é muito feio.
      타데우: 중앙 사무실 화장실에 숨어서 휴대폰으로 봤어요. 2대 1로 졌고 종료 직전 자책골이었어요. 골키퍼가 미끄러져 잔디에서 울었어요. 안쓰러웠지만 웃고 싶기도 했는데 그게 아주 못된 거죠.
 
 087. KAIO: A minha mãe vai dizer que é castigo por eu ter faltado à missa. Segundo ela, o Azulão só ganha quando eu acendo vela para São Jorge, e como eu não acendi nenhuma, o time ficou sem proteção.
-     카이우: 어머니는 제가 미사에 빠져서 벌 받은 거라고 하실 거예요. 어머니 말로는 제가 성 조르지에게 초를 켜야만 아주라웅이 이기는데 하나도 안 켜서 팀이 보호받지 못했대요.
+     카이우: 어머니는 제가 미사에 빠져서 벌 받은 거라고 하실 거예요. 어머니 말로는 제가 성 조르지에게 초를 켜야만 아줄랑이 이기는데 하나도 안 켜서 팀이 보호받지 못했대요.
 
 088. TADEU: Eu respeito muito a fé da dona Neide, mas eu acho que o problema do Azulão é mais técnico que espiritual. O zagueiro central não passa para o lateral desde 2019. A reza ajuda, mas sem tática, nem São Jorge resolve.
-     타데우: 네이지 부인의 신앙을 매우 존중하지만 아주라웅의 문제는 영적이기보다 기술적인 것 같아요. 중앙 수비수가 2019년부터 측면 수비수에게 패스를 안 해요. 기도는 도움이 되지만 전술이 없으면 성 조르지도 해결 못 해요.
+     타데우: 네이지 부인의 신앙을 매우 존중하지만 아줄랑의 문제는 영적이기보다 기술적인 것 같아요. 중앙 수비수가 2019년부터 측면 수비수에게 패스를 안 해요. 기도는 도움이 되지만 전술이 없으면 성 조르지도 해결 못 해요.
 
 089. KAIO: Ei, respeito com o santo. Mas é verdade, ele precisaria de ajuda da comissão técnica. Na real, a vida do Azulão é uma boa metáfora para a minha: muita gente rezando, pouca estratégia, e um goleiro sozinho na grama.
-     카이우: 이봐요, 성인께 예의를. 하지만 맞아요, 코치진의 도움이 필요하겠죠. 사실 아주라웅의 삶은 제 삶의 좋은 은유예요. 기도하는 사람은 많고 전략은 적고, 골키퍼 혼자 잔디에 있죠.
+     카이우: 이봐요, 성인께 예의를. 하지만 맞아요, 코치진의 도움이 필요하겠죠. 사실 아줄랑의 삶은 제 삶의 좋은 은유예요. 기도하는 사람은 많고 전략은 적고, 골키퍼 혼자 잔디에 있죠.
 
 090. TADEU: Eita, que melancolia. Bora mudar de assunto antes que eu fique emocionado. Me conta uma coisa mais leve: como foi a viagem do seu cunhado até Brasília no mês passado? A Luíza comentou que ele chegou de Santos com uma mala cheia de queijo.
      타데우: 이런, 우울하네요. 감동받기 전에 화제를 바꿔요. 더 가벼운 걸 말해 줘요. 지난달 처남의 브라질리아 여행은 어땠어요? 루이자가 그가 산투스에서 치즈 가득한 가방을 들고 왔다고 했어요.
@@ -326,7 +326,7 @@
      타데우: 다른 종류의 진지한 얘기를 하자면, 우리가 시킨 요리에 사연이 있는 거 알아요? 마하디토는 농장 일꾼의 음식으로 태어나 일요일 요리가 됐대요. 우리 일에 좋은 비유지 않나요?
 
 095. KAIO: Muito boa. O nosso trabalho também começa em lugar humilde, num hangar, numa pista, numa mensagem de texto, e termina em reunião de gente de gravata. Falta só o ovo frito por cima, pra dar um toque de glória.
-     카이우: 아주 좋네요. 우리 일도 격납고, 활주로, 문자 메시지 같은 초라한 곳에서 시작해서 넥타이 맨 사람들의 회의로 끝나요. 영광의 한 방울인 계란프라이만 올리면 되겠네요.
+     카이우: 아주 좋네요. 우리 일도 격납고, 활주로, 문자 메시지 같은 초라한 곳에서 시작해서 넥타이 맨 사람들의 회의로 끝나요. 영광의 한 점이 될 계란프라이만 올리면 되겠네요.
 
 
 ### 장면 7 — 식당 뒷마당, 오후 2시 (카이우가 아내 루이자와 통화하며 정상적인 척하지만 균열이 보인다)
@@ -334,7 +334,7 @@
      루이자: 안녕, 여보, 전화해 줘서 좋아. 과일 바구니를 보면서 당신이 돌아오면 좋아하는 사과 파이를 만들어야겠다고 생각하고 있었어. 산타크루스 날씨는 어때?
 
 097. KAIO: Quente e seco, e o povo daqui diz "calor de rachar". Eu estou bem, pesado de sono, mas bem. Amor, uma coisa: o Ícaro te ligou esta semana? Eu tenho uma consulta que eu queria fazer a ele, rápida, de logística.
-     카이우: 덥고 건조해요. 여기 사람들은 "갈라질 더위"라고 해요. 나는 졸음이 쏟아지지만 괜찮아. 여보, 하나만. 이번 주 이카루가 전화했어? 로지스틱스에 대해 그에게 간단히 물어볼 게 있어서.
+     카이우: 덥고 건조해요. 여기 사람들은 "갈라질 더위"라고 해요. 나는 졸음이 쏟아지지만 괜찮아. 여보, 하나만. 이번 주 이카루가 전화했어? 물류에 대해 그에게 간단히 물어볼 게 있어서.
 
 098. LUÍZA: Ele me ligou ontem à noite, tarde, quase meia-noite. Estava meio esquisito, falando baixo, como se estivesse no corredor. Perguntou se eu tinha ouvido algo do meu marido e eu disse que você estava trabalhando longe.
      루이자: 어젯밤 늦게 자정 가까이에 전화했어. 복도에 있는 것처럼 낮게 말하며 좀 이상했어. 남편한테서 뭐 들은 게 있냐고 물어서 일하러 멀리 있다고 했어.
@@ -342,7 +342,7 @@
 099. KAIO: Ele perguntou por mim, sem eu ter pedido nada. Isso é interessante. Ele comentou alguma coisa mais, qualquer coisa que te chamou atenção? Um comentário sobre a economia, sobre prazos de contêiner?
      카이우: 내가 부탁하지도 않았는데 내 안부를 물었네. 흥미로워. 더 말한 건 없어? 신경 쓰이는 어떤 것이든. 경제나 컨테이너 일정에 대한 얘기라든지.
 
-100. LUÍZA: Disse que a empresa dele ia fechar um contrato grande, que podia trazer um bônus alto, e que era para eu não ficar preocupada se ele estivesse meio ausente. Kaio, o que está acontecendo? A tua voz está diferente, e eu te conheço.
+100. LUÍZA: Disse que a empresa dele ia fechar um contrato grande, que podia trazer um bônus alto, e que era para eu não ficar preocupada se ele estivesse meio ausente. Kaio, o que está acontecendo? A sua voz está diferente, e eu te conheço.
      루이자: 회사가 큰 계약을 맺을 거고 보너스가 클 수 있으니 자기가 좀 멀어져도 걱정 말라고 했어. 카이우, 무슨 일이야? 당신 목소리가 다르고 난 당신을 알아.
 
 101. KAIO: Nada que eu possa te contar agora, meu amor, e eu detesto isso. Só te peço uma coisa: se o Ícaro ligar de novo, escuta com atenção e depois me diz o que ele disse, sem comentar nada para ele. Pode ser?
@@ -351,7 +351,7 @@
 102. LUÍZA: Você está me assustando. Eu sou professora de história, Kaio, eu sei reconhecer quando tem uma conspiração na sala. Mas eu confio em você, então eu vou escutar e te contar. Só me promete que ele não está em perigo.
      루이자: 겁주네. 나는 역사 교사야, 카이우, 교실에 음모가 있을 때 알아봐. 하지만 당신을 믿으니까 듣고 알려 줄게. 그 애가 위험에 처하지 않았다고 약속해 줘.
 
-103. KAIO: Eu prometo que vou fazer o possível para protegê-lo, seja o que for. Isso eu posso jurar. Agora preciso desligar, que o Tadeu está me esperando. Te amo, e dá um abraço na tua mãe, se ela estiver por aí.
+103. KAIO: Eu prometo que vou fazer o possível para protegê-lo, seja o que for. Isso eu posso jurar. Agora preciso desligar, que o Tadeu está me esperando. Te amo, e dá um abraço na sua mãe, se ela estiver por aí.
      카이우: 뭐든 그를 지키기 위해 최선을 다하겠다고 약속해. 그건 맹세할 수 있어. 이제 끊어야 해, 타데우가 기다려. 사랑해, 그리고 어머님 계시면 안아 드려.
 
 104. LUÍZA: Eu também te amo, amor. Vai com cuidado, e não me esconde as coisas por muito tempo. Quando a verdade demora, ela chega mais pesada. Foi uma frase que a minha avó dizia, e que eu estou começando a entender.
@@ -359,10 +359,10 @@
 
 
 
-105. KAIO: Luíza, antes de desligar, me promete outra coisa: que você vai dormir bem. Sei que parece pedir demais, mas a tua ansiedade me pesa mais do que qualquer mala, e eu quero chegar em casa e te encontrar de bom humor.
+105. KAIO: Luíza, antes de desligar, me promete outra coisa: que você vai dormir bem. Sei que parece pedir demais, mas a sua ansiedade me pesa mais do que qualquer mala, e eu quero chegar em casa e te encontrar de bom humor.
      카이우: 루이자, 끊기 전에 다른 것도 약속해 줘. 잘 자겠다고. 무리한 부탁인 거 알지만 당신의 불안이 어떤 가방보다 무겁고, 나는 집에 와서 기분 좋은 당신을 만나고 싶어.
 
-106. LUÍZA: Eu vou tentar, mas hoje eu vou abrir uma garrafa de vinho com a tua mãe, por videochamada, e a gente vai conversar sobre a vida dos santos. Ela me disse que São Jorge e São Judas são sócios no trabalho de cuidar de você.
+106. LUÍZA: Eu vou tentar, mas hoje eu vou abrir uma garrafa de vinho com a sua mãe, por videochamada, e a gente vai conversar sobre a vida dos santos. Ela me disse que São Jorge e São Judas são sócios no trabalho de cuidar de você.
      루이자: 노력할게. 하지만 오늘은 어머님과 화상으로 와인 한 병을 열고 성인들 얘기를 할 거야. 성 조르지와 성 유다가 당신을 돌보는 일에서 동업자래.
 
 
@@ -422,7 +422,7 @@
      엘레나: 비행기 타기 전에 전화해요, 카이우. C 활주로의 여섯 명을 총성 없이 체포했어요. 둘은 벌써 말하기 시작했고 우리가 의심하던 것과 맞아요. 그 위에 조직이 있고 산투스 항을 거쳐요.
 
 124. KAIO: Santos. O Ícaro trabalha com logística portuária em Santos, chefe. Pode ser coincidência, pode ser o fio que a gente procurava. Eu só sei que cada vez que eu tento acreditar na inocência dele, uma peça nova cai no lugar errado.
-     카이우: 산투스. 이카루는 산투스 항만 물류 일을 해요, 팀장님. 우연일 수도, 우리가 찾던 실일 수도 있어요. 그의 결백을 믿으려 할 때마다 새 조각이 엉뚱한 자리에 떨어진다는 것만 압니다.
+     카이우: 산투스. 이카루는 산투스 항만 물류 일을 해요, 팀장님. 우연일 수도, 우리가 찾던 실마리일 수도 있어요. 그의 결백을 믿으려 할 때마다 새 조각이 엉뚱한 자리에 떨어진다는 것만 압니다.
 
 125. HELENA: Agora você disse o nome do lugar e eu não disse o nome da pessoa. Eu deixo registrado que foi você quem ligou os pontos, e que eu respeitei a sua palavra. Mas a partir de hoje, eu quero a Luíza fora de qualquer conversa operacional.
      엘레나: 지금 장소 이름은 당신이 말했고 저는 사람 이름을 말하지 않았어요. 점을 이은 건 당신이고 저는 당신의 말을 존중했다고 기록해 두겠어요. 하지만 오늘부터 루이자는 어떤 작전 대화에서도 빼요.
@@ -440,7 +440,7 @@
      엘레나: 빼지 않은 건 불공평해서고 당신이 필요해서예요. 이제 가서 타고 비행기에서 자요. 브라질리아에 착륙하면 타데우가 중개인에 대한 첫 구체적 단서를 갖고 기다릴 거예요.
 
 130. KAIO: Combinado. Chefe, só mais uma coisa, que não é de trabalho: o jardim está regado, a carga chegou, e ninguém se feriu. Então hoje eu posso dizer, pelo menos para mim mesmo, que a missão foi cumprida. Mesmo que a vitória tenha gosto de cinza.
-     카이우: 알겠습니다. 팀장님, 일과 상관없는 한마디만요. 정원은 물이 흡족하고 화물은 도착했고 아무도 다치지 않았어요. 그래서 오늘은 적어도 스스로에게 임무 완수라고 말할 수 있어요. 승리에 재 맛이 나더라도요.
+     카이우: 알겠습니다. 팀장님, 일과 상관없는 한마디만요. 정원엔 물을 줬고 화물은 도착했고 아무도 다치지 않았어요. 그래서 오늘은 적어도 스스로에게 임무 완수라고 말할 수 있어요. 승리에 재 맛이 나더라도요.
 
 
 131. KAIO: Entendido, chefe. Sem adjetivos, só fatos. Mas existe um fato que nenhum relatório consegue registrar: que o avião levantou, o jardim ficou regado, e que o meu cunhado, ou o que sobrou dele, ainda vai ter que olhar para mim. Eu embarco agora.

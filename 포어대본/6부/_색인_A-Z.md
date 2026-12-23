@@ -24,7 +24,7 @@
 - **botar a mão na massa** — 직접 팔을 걷어붙이고 일하다 · 8화, 12화, 14화
 - **botar a mão no fogo** — 보증하다, 장담하다 · 3화
 - **botar pilha** — 부추기다, 기운을 북돋우다 · 5화
-- **brush pass (passagem de relance)** — 스치며 건네기(걸으면서 이 초 안에 물건을 맞바꾸는 접촉) · 4화
+- **brush pass (passagem de relance)** — 스치며 건네기(걸으면서 2초 안에 물건을 맞바꾸는 접촉) · 4화
 
 ## C
 
@@ -100,7 +100,7 @@
 - **ficha de custódia** — 증거 보관 기록부(손을 거칠 때마다 서명·시간·상태를 적는 서식) · 14화
 - **ficha de normalidade** — 평소 모습 점검표(동네 사람과 낯선 사람을 구분해 적는 표) · 7화
 - **frase de alerta** — 위험을 알리는 사전 약속 문구 · 12화
-- **fuso horário** — 시차 (fuso horário) · 11화, 13화
+- **fuso horário** — 시차 · 11화, 13화
 
 ## G
 

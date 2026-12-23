@@ -40,10 +40,10 @@
      타데우: 며칠 동안 그의 이력을 훑어서 내막을 알아요, 아시죠? 그의 은행은 지난 6개월간 큰 고객 둘을 잃었고 스위스 감독당국 과징금도 맞았어요. 코가 석 자예요. 이런 사람은 도망치거나 입을 열죠.
 
 005. KAIO: Então o que a gente leva pra mesa dele? Eu não posso levar papel, ele pediu. Também não posso prometer imunidade, que isso depende da doutora Marlene e do tribunal. Tenho a minha palavra e a minha cara de pau, nada mais.
-     카이우: 그럼 그의 테이블에 뭘 가져가죠? 서류는 못 가져가요, 본인이 요청했으니까요. 면책도 약속할 수 없어요. 그건 말레니 검사와 법원에 달렸거든요. 제겐 제 말과 뻔뻔한 얼굴밖에 없어요.
+     카이우: 그럼 그의 테이블에 뭘 가져가죠? 서류는 못 가져가요, 본인이 요청했으니까요. 면책도 약속할 수 없어요. 그건 마를레니 검사와 법원에 달렸거든요. 제겐 제 말과 뻔뻔한 얼굴밖에 없어요.
 
 006. HELENA: Vai com a verdade que a gente pode contar: que a ABIN sabe do caminho do dinheiro, que a doutora Marlene tem uma investigação aberta, e que um banqueiro que colabora cedo paga menos que um que espera ser descoberto. Sem rodeios, mas sem ameaça.
-     엘레나: 우리가 말할 수 있는 진실을 가져가요. ABIN이 돈의 경로를 알고, 말레니 검사가 수사를 열었고, 일찍 협조하는 은행가가 발각될 때까지 기다리는 은행가보다 대가가 적다는 것. 돌려 말하지 말되 협박은 하지 말고요.
+     엘레나: 우리가 말할 수 있는 진실을 가져가요. ABIN이 돈의 경로를 알고, 마를레니 검사가 수사를 열었고, 일찍 협조하는 은행가가 발각될 때까지 기다리는 은행가보다 대가가 적다는 것. 돌려 말하지 말되 협박은 하지 말고요.
 
 007. KAIO: Entendido. A abordagem é essa: transparência controlada. E o disfarce? Eu entro na Suíça como o quê?
      카이우: 알겠습니다. 통제된 투명성이군요. 그럼 신분은요? 스위스에는 뭘로 들어가죠?
@@ -51,7 +51,7 @@
 008. HELENA: Consultor de comércio exterior, em viagem de trabalho para uma feira de logística. O seu passaporte é verdadeiro, o cartão de visita é de uma consultoria que existe de verdade, e a história é simples o bastante pra você não esquecer.
      엘레나: 물류 박람회 참석차 출장 온 무역 컨설턴트예요. 여권은 진짜고, 명함은 실제로 존재하는 컨설팅 회사 것이고, 당신이 잊어버리지 않을 만큼 이야기는 단순해요.
 
-009. TADEU: E eu vou como técnico de som da mesma feira, com uma mala cheia de cabos que na verdade são o meu equipamento. A aduana suíça é gentil, mas minuciosa, então eu fiz uma lista com notas fiscais de cada cabo.
+009. TADEU: E eu vou como técnico de som da mesma feira, com uma mala cheia de cabos que na verdade são o meu equipamento. A alfândega suíça é gentil, mas minuciosa, então eu fiz uma lista com notas fiscais de cada cabo.
      타데우: 저는 같은 박람회의 음향 기사로 가요. 케이블이 잔뜩 든 가방은 사실 제 장비예요. 스위스 세관은 친절하지만 꼼꼼해서 케이블마다 영수증을 정리한 목록을 만들었어요.
 
 010. HELENA: Ótimo. Agora, a parte que mais me preocupa. Quando vocês chegarem, a primeira coisa que eu quero é um equipamento limpo na sua mão antes de qualquer contato com o Keller, e passado na rua, em uma passagem relâmpago. Se tem gente de olho em vocês, ninguém pode ver de onde ele vem.
@@ -68,12 +68,12 @@
 
 ### 장면 2 — 제네바 공항 입국장, 금요일 밤 (입국 심사와 가벼운 입씨름)
 014. TADEU: Kaio, olha a fila da imigração, é maior que a de pão em dia de chuva. Se eu soubesse que a Suíça era tão organizada, eu teria trazido uma cadeira de praia pra esperar.
-     타데우: 카이우, 입국 심사 줄 좀 봐, 비 오는 날 빵집 줄보다 길어. 스위스가 이렇게 질서정연한 줄 알았다면 기다리게 해변 의자를 가져왔을 거야.
+     타데우: 카이우, 입국 심사 줄 좀 봐, 비 오는 날 빵집 줄보다 길어. 스위스가 이렇게 질서정연한 줄 알았다면 기다리려고 해변 의자를 가져왔을 거야.
 
 015. KAIO: Fica quieto, Tadeu, e prepara a cara de técnico de som. Respira fundo, lembra que o seu nome é Tadeu Barros, que você mixa shows de pagode e que o seu hobby é cabo XLR. Não precisa inventar nada, só ser você com menos fofoca.
      카이우: 조용히 해, 타데우, 음향 기사 얼굴을 준비해. 숨 크게 쉬고, 이름은 타데우 바호스, 파고지 공연 믹싱을 하고 취미는 XLR 케이블이라는 걸 기억해. 아무것도 지어낼 필요 없어, 수다만 줄인 너 자신이면 돼.
 
-016. TADEU: Oxente, eu sou profissional, viu? Agora o policial tá olhando pro meu passaporte com uma cara de quem achou um trem estranho. Será que o meu retrato tá mais bonito que eu?
+016. TADEU: Oxente, eu sou profissional, viu? Agora o policial tá olhando pro meu passaporte com uma cara de quem achou coisa estranha. Será que o meu retrato tá mais bonito que eu?
      타데우: 이런, 나 프로라고, 알지? 지금 경찰이 내 여권을 이상한 걸 찾은 얼굴로 보고 있어. 사진이 나보다 더 잘생겼나?
 
 017. KAIO: Ele está só conferindo o carimbo, é rotina. Responde o que ele perguntar, sem enfeitar, que o excesso de detalhe é o que denuncia mentiroso. A regra é uma frase curta por pergunta, com a mão onde ele possa ver.
@@ -89,7 +89,7 @@
      타데우: 입국 심사관한테 커피 가격 얘기를 했다고?! 세상에, 웃었어! 스위스 들어가는 비결이 스위스 물가에 불평하는 거라니, 누가 알았겠어.
 
 021. KAIO: Reclamação de estrangeiro é a coisa mais natural do mundo, e é por isso que ela serve de disfarce. Bora pegar a mala. Aliás, repara naquela mulher de cachecol vermelho perto da esteira: eu só quero guardar o rosto dela.
-     카이우: 외국인의 불평은 세상에서 제일 자연스러운 일이라서 위장이 되는 거야. 짐 찾으러 가자. 그런데 컨베이어 옆에 빨간 목도리 한 여자를 눈여겨봐. 얼굴만 기억해 두려는 거야.
+     카이우: 외국인의 불평은 세상에서 제일 자연스러운 일이라서 위장이 되는 거야. 짐 찾으러 가자. 그런데 컨베이어 옆에 빨간 목도리를 두른 여자를 눈여겨봐. 얼굴만 기억해 두려는 거야.
 
 022. TADEU: Guardei também. Se a gente voltar a ver essa mesma mulher amanhã na rua, aí já deixa de ser coincidência. Eu te adianto que, por enquanto, ela só parece estar esperando uma mala rosa enorme.
      타데우: 나도 기억했어. 내일 길에서 그 여자를 다시 보면 더는 우연이 아니지. 미리 말해 두는데, 지금은 커다란 분홍색 가방을 기다리는 것처럼만 보여.
@@ -113,8 +113,8 @@
 028. KAIO: E se ele entregar o documento mas pedir proteção? O que eu posso dizer, sem prometer o que não tenho?
      카이우: 서류를 주면서 보호를 요구하면요? 제가 갖지 못한 걸 약속하지 않으면서 뭐라고 말할 수 있나요?
 
-029. MARLENE: Diz que a doutora pode recomendar ao juiz suíço e ao brasileiro um tratamento favorável a quem colabora. Isso é verdade e não é promessa. Nunca diga "garanto". Quem garante e depois não consegue passa a perna em si mesmo.
-     마를레니: 협조하는 사람에게 유리한 처우를 스위스와 브라질 판사에게 검사가 권고할 수 있다고 말해요. 그건 사실이지 약속이 아니에요. "보장합니다"는 절대 말하지 마요. 보장했다가 못 지키면 스스로를 속이는 꼴이 돼요.
+029. MARLENE: Diz que eu posso recomendar ao juiz suíço e ao brasileiro um tratamento favorável a quem colabora. Isso é verdade e não é promessa. Nunca diga "garanto". Quem garante e depois não consegue passa a perna em si mesmo.
+     마를레니: 협조하는 사람에게 유리한 처우를 스위스와 브라질 판사에게 제가 권고할 수 있다고 말해요. 그건 사실이지 약속이 아니에요. "보장합니다"는 절대 말하지 마요. 보장했다가 못 지키면 스스로를 속이는 꼴이 돼요.
 
 030. KAIO: Anotado: "recomendar", nunca "garantir". Mais uma pergunta, doutora. A senhora acha que ele é vítima ou cúmplice?
      카이우: 적었습니다. "권고", 절대 "보장"이 아니라고요. 하나 더 여쭙겠습니다, 검사님. 그가 피해자라고 보세요, 공범이라고 보세요?
@@ -124,7 +124,7 @@
 
 ### 장면 4 — 제네바 구시가 카페, 토요일 아침 (점심 전 커피, 구어체 수다)
 032. TADEU: Kaio, olha o cardápio. Um sanduíche de queijo custa o que eu pago de aluguel em Recife. Eu juro que se a Suíça cobrasse pelo ar, a gente já tinha ido embora sem respirar.
-     타데우: 카이우, 메뉴판 좀 봐. 치즈 샌드위치가 레시피에서 내 월세만 해. 스위스가 공기에도 요금을 받았다면 숨도 못 쉬고 떠났을 거야.
+     타데우: 카이우, 메뉴판 좀 봐. 치즈 샌드위치가 헤시피에서 내 월세만 해. 스위스가 공기에도 요금을 받았다면 숨도 못 쉬고 떠났을 거야.
 
 033. KAIO: Mermão, quem trouxe a ideia de "ver o lado bom" foi você, lembra? Pede o fondue, que dizem que é tradição, e a gente divide a conta no cartão da operação. A dona Helena só reclama se for sobremesa.
      카이우: 야, "좋은 면을 보자"는 말은 네가 꺼냈잖아, 기억나? 퐁뒤 시켜, 전통이라잖아. 작전 카드로 반반 내면 돼. 엘레나 님은 디저트일 때만 뭐라 하시거든.
@@ -132,8 +132,8 @@
 034. TADEU: Combinado. Sabe o que me impressiona nesse povo? Até o relógio da praça parece que anda na linha. Aqui ninguém atravessa fora da faixa, nem de madrugada, com a rua vazia.
      타데우: 좋아. 이 사람들에 대해 인상 깊은 게 뭔지 알아? 광장의 시계마저 규칙을 지키며 가는 것 같아. 새벽에 거리가 텅 비어도 아무도 횡단보도 밖으로 안 건너.
 
-035. KAIO: Em Tijuca, se alguém esperar o sinal abrir às três da manhã, os vizinhos chamam o médico. Olha, eu confesso que tô com um pouco de saudade da bagunça. Aqui é bonito demais pra eu relaxar.
-     카이우: 투카에서는 새벽 3시에 신호 바뀌기를 기다리는 사람이 있으면 이웃들이 의사를 부를 거야. 솔직히 그 소란이 좀 그리워. 여기는 너무 예뻐서 편히 쉴 수가 없어.
+035. KAIO: Na Tijuca, se alguém esperar o sinal abrir às três da manhã, os vizinhos chamam o médico. Olha, eu confesso que tô com um pouco de saudade da bagunça. Aqui é bonito demais pra eu relaxar.
+     카이우: 치주카에서는 새벽 3시에 신호 바뀌기를 기다리는 사람이 있으면 이웃들이 의사를 부를 거야. 솔직히 그 소란이 좀 그리워. 여기는 너무 예뻐서 편히 쉴 수가 없어.
 
 036. TADEU: Eu sinto o mesmo, pô. Mas e aí, rapaz, me responde sem rodeios: você acha que o Keller vai aparecer hoje à noite? Eu apostei uma rodada de caipirinha com a dona Helena que ele aparece, só que agora tô com medo de perder.
      타데우: 나도 마찬가지야, 이런. 그런데 말이야, 돌려 말하지 말고 답해 줘. 켈러가 오늘 밤 나타날 것 같아? 엘레나 님과 나타난다는 쪽에 카이피리냐 한 순배를 걸었는데 지금 질까 봐 겁나.
@@ -142,7 +142,7 @@
      카이우: 나타날 것 같은데 온전히 올지는 모르겠어. 겁먹은 사람은 반쪽만 만남에 가곤 해. 몸은 가는데 용기는 집에 두고 오는 거지. 그러면 우리가 그 용기를 아파트에서 내려오게 설득해야 해.
 
 038. TADEU: Poético, hein? Escreve isso no relatório e a dona Helena vai te chamar de dramaturgo. Por falar nela, ela me mandou uma mensagem agora cedo avisando pra você ligar pra tua mãe, que a dona Neide já ligou duas vezes pra ela.
-     타데우: 시적이네, 응? 보고서에 적으면 엘레나 님이 극작가라고 부르시겠다. 그분 얘기가 나와서 말인데, 오늘 이른 아침에 문자로 어머니께 전화하라고 하셨어, 네이지 부인이 엘레나 님께 벌써 두 번이나 전화했대.
+     타데우: 시적이네, 응? 보고서에 적으면 엘레나 님이 극작가라고 부르시겠다. 그분 얘기가 나와서 말인데, 오늘 이른 아침에 문자로 네 어머니께 전화하라고 하셨어, 네이지 부인이 엘레나 님께 벌써 두 번이나 전화했대.
 
 039. KAIO: Minha mãe ligou pra minha chefe?! Pelo amor de Deus, como ela conseguiu o número? Eu vou ter que explicar pra Helena que a dona Neide é a única pessoa no Brasil capaz de invadir um sistema de segurança com uma lista telefônica de igreja.
      카이우: 우리 엄마가 내 상관한테 전화했다고?! 맙소사, 번호는 어떻게 알았대? 성당 전화번호부로 보안 시스템을 뚫을 수 있는 브라질 유일한 사람이 네이지 부인이라고 엘레나에게 설명해야겠네.
@@ -177,18 +177,18 @@
      타데우: 그리고 핵심 요령은 장소예요, 아시죠? 다들 이미 천천히 모여서 걷는 곳이어야 해요. 좁은 계단, 가게 문, 관광객으로 붐비는 부두요. 거기서는 부딪쳐도 이상하지 않고 똑같은 쇼핑백 두 개도 눈에 안 띄어요.
 
 049. HELENA: O Tadeu comprou duas sacolas iguais, da loja de chocolate perto da catedral. Você leva uma com uma caixa de chocolates de verdade, pra Luíza. A outra está com a Adriana, da segurança do consulado, e dentro tem uma caixa idêntica, só que com o gravador no fundo falso.
-     엘레나: 타데우가 대성당 근처 초콜릿 가게에서 똑같은 쇼핑백 두 개를 샀어요. 당신 것에는 루이자에게 줄 진짜 초콜릿 상자가 들어 있고, 영사관 보안 담당 아드리아나가 가진 다른 하나에는 똑같은 상자가 있지만 바닥 아래 가짜 바닥에 녹음기가 들어 있어요.
+     엘레나: 타데우가 대성당 근처 초콜릿 가게에서 똑같은 쇼핑백 두 개를 샀어요. 당신 것에는 루이자에게 줄 진짜 초콜릿 상자가 들어 있고, 영사관 보안 담당 아드리아나가 가진 다른 하나에는 똑같은 상자가 있지만 가짜 바닥 밑에 녹음기가 들어 있어요.
 
 050. KAIO: Então a gente só troca as sacolas. Se alguém abrir a minha, acha chocolate. E como eu reconheço a Adriana no meio de uma escada cheia? Eu nunca vi a moça na vida.
      카이우: 그러니까 쇼핑백만 바꾸는 거네요. 누가 제 걸 열어도 초콜릿만 나오고요. 그런데 사람 많은 계단에서 아드리아나를 어떻게 알아봐요? 저는 그분을 본 적도 없는데요.
 
-051. HELENA: Pelo sinal de reconhecimento, e nada de falar. Ela vem descendo a escada coberta com um impermeável lilás e a sacola na mão esquerda. Você sobe pela direita, com a sacola na mão direita. Vocês se cruzam no segundo patamar, e a troca é de mão pra mão, na altura do quadril.
+051. HELENA: Pelo sinal de reconhecimento, e nada de falar. Ela vem descendo a escada coberta, de impermeável lilás e a sacola na mão esquerda. Você sobe pela direita, com a sacola na mão direita. Vocês se cruzam no segundo patamar, e a troca é de mão pra mão, na altura do quadril.
      엘레나: 인식 신호로요, 말은 하지 않고요. 그녀는 연보라색 우비를 입고 왼손에 쇼핑백을 든 채 지붕 덮인 계단을 내려와요. 당신은 오른손에 쇼핑백을 들고 오른쪽으로 올라가고요. 두 번째 층계참에서 스치며 엉덩이 높이에서 손에서 손으로 바꿔요.
 
 052. KAIO: Hmm, o patamar é estreito, e eu sou um cara de um metro e oitenta, com mochila e cara de turista perdido. Se eu trombar mesmo, o que eu digo? "Desculpa" em português ou em francês?
      카이우: 음, 층계참은 좁고 저는 키 180에 배낭을 멘 길 잃은 관광객 얼굴인데요. 진짜로 부딪히면 뭐라고 하죠? 포르투갈어로 "미안해요"인가요, 프랑스어인가요?
 
-053. HELENA: Em nada. Quem fala chama atenção, quem pede desculpa olha pro outro. Você segue em frente, no mesmo ritmo, como se nada tivesse acontecido. O pior erro de uma passagem relâmpago é agradecer com o olhar. Trate o rosto dela como parte da paisagem.
+053. HELENA: Em nenhum dos dois. Quem fala chama atenção, quem pede desculpa olha pro outro. Você segue em frente, no mesmo ritmo, como se nada tivesse acontecido. O pior erro de uma passagem relâmpago é agradecer com o olhar. Trate o rosto dela como parte da paisagem.
      엘레나: 아무 말도 하지 말아요. 말하면 주목을 끌고, 사과하면 상대를 쳐다보게 돼요. 같은 속도로 계속 가고 아무 일도 없었던 척하세요. 브러시 패스에서 가장 큰 실수는 눈빛으로 고마움을 표하는 거예요. 그녀의 얼굴은 풍경의 일부로 취급해요.
 
 054. TADEU: E se um dos dois perceber que tem gente na cola, cancela. Ninguém insiste. A sacola vira só uma sacola, e a gente tenta de novo por outro caminho. Eu fico na ponte principal, de boné azul, de olho nos dois lados da escada.
@@ -200,7 +200,7 @@
 056. KAIO: Beleza. E se o cara for bom e estiver me seguindo desde o hotel, a gente nunca vai saber? Quem é bom espera no carro, a duas ruas, e a gente nunca vê.
      카이우: 좋아요. 그런데 상대가 뛰어나서 호텔부터 저를 따라온다면 우리는 영영 모르는 거 아닌가요? 잘하는 사람은 두 블록 떨어진 차에서 기다리니까 눈에 안 띄잖아요.
 
-057. HELENA: Se o cara for bom, a gente admite que ele é bom e joga no nosso campo. Por isso a sacola do chocolate é de verdade: se alguém mexer, achará um presente de marido distraído. Com os pés no chão, Kaio: o objeto só vale se ninguém souber que ele mudou de mão.
+057. HELENA: Se o cara for bom, a gente admite que ele é bom e joga no nosso campo. Por isso a sacola do chocolate é de verdade: se alguém mexer, vai achar um presente de marido distraído. Com os pés no chão, Kaio: o objeto só vale se ninguém souber que ele mudou de mão.
      엘레나: 상대가 뛰어나다면 인정하고 우리 쪽 경기장에서 놀아요. 그래서 초콜릿 쇼핑백은 진짜예요. 누가 뒤져도 정신없는 남편의 선물일 뿐이죠. 현실적으로 생각해요, 카이우. 그 물건은 손이 바뀌었다는 걸 아무도 모를 때만 가치가 있어요.
 
 058. KAIO: Entendido. Uma dúvida prática: se a Adriana errar o lado e a gente se cruzar sem trocar, eu continuo o trajeto normalmente ou volto?
@@ -253,7 +253,7 @@
 073. KAIO: Agora o bonde de volta. Vou entrar no vagão da frente e sair no último segundo, pela porta de trás, pra garantir. Depois, a caixa vai pro fundo da mala e a sacola do chocolate vai no meu braço até o Keller, como um presente de visitante.
      카이우: 이제 돌아가는 트램이에요. 앞 칸에 탔다가 마지막 순간에 뒷문으로 내려서 확실히 할게요. 그다음 상자는 가방 깊숙이 넣고, 초콜릿 쇼핑백은 방문객 선물처럼 팔에 걸고 켈러에게 갈게요.
 
-074. TADEU: Eu tô na ponte e te vejo no ponto. Entrou, a porta tá fechando, e... saiu! Você saiu e ninguém saiu atrás. Respira, mermão. Você acabou de passar a perna em dois observadores, um profissional e uma outra com cachecol demais.
+074. TADEU: Eu tô na ponte e te vejo no ponto. Entrou, a porta tá fechando, e... saiu! Você saiu e ninguém saiu atrás. Respira, rapaz. Você acabou de passar a perna em dois observadores, um profissional e uma outra com cachecol demais.
      타데우: 다리에서 정류장에 있는 당신이 보여요. 탔고, 문이 닫히고, 그리고... 내렸어요! 당신이 내렸는데 아무도 따라 내리지 않았어요. 숨 쉬어요, 친구. 방금 관찰자 둘을 따돌렸어요, 하나는 프로고 하나는 목도리가 너무 튀는 사람이요.
 
 ### 장면 7 — 제네바 호텔 방, 토요일 오후 5시 (결과를 분석하고 엘레나와 결정한다)
@@ -305,13 +305,13 @@
 
 ### 장면 8 — 제네바 브라질 바, 토요일 저녁 6시 (축구 중계와 정치 농담)
 090. WALDIR: Uai, sô, brasileiro em Genebra! Eu sei quando vejo, é só pelo jeito de olhar o cardápio com a cara de quem fez a conta. Entra, entra, que o jogo do campeonato já tá começando e o meu som é o melhor da cidade.
-     왈지르: 어이, 이봐, 제네바의 브라질 사람이네! 계산한 얼굴로 메뉴를 보는 모습만 봐도 알아. 들어와, 들어와, 선수권 경기 막 시작하는데 내 음향이 이 도시 최고야.
+     왈지르: 어이, 이봐, 제네바의 브라질 사람이네! 계산한 얼굴로 메뉴를 보는 모습만 봐도 알아. 들어와, 들어와, 리그 경기 막 시작하는데 내 음향이 이 도시 최고야.
 
 091. KAIO: Boa tarde, seu Waldir, que bom achar um pedaço do Brasil aqui. A gente só vai ficar um pouquinho, o tempo de tomar uma cerveja, porque temos um compromisso mais tarde. Quem joga hoje?
      카이우: 안녕하세요, 왈지르 씨, 여기서 브라질 한 조각을 찾아서 좋네요. 나중에 약속이 있어서 맥주 한 잔 할 시간만 있다가 갈 거예요. 오늘은 누가 뛰죠?
 
 092. WALDIR: O Azulão da Tijuca joga contra o time do interior de Minas, uma partida que vale vaga na semifinal. Você tem cara de carioca, e carioca com cara de preocupado é torcedor do Azulão. Acertei?
-     왈지르: 투카의 아줄랑이 미나스 내륙 팀과 하는데, 준결승 진출이 걸린 경기야. 자네는 카리오카 얼굴인데 걱정스러운 얼굴의 카리오카는 아줄랑 팬이지. 맞았나?
+     왈지르: 치주카의 아줄랑이 미나스 내륙 팀과 하는데, 준결승 진출이 걸린 경기야. 자네는 카리오카 얼굴인데 걱정스러운 얼굴의 카리오카는 아줄랑 팬이지. 맞았나?
 
 093. KAIO: Acertou em cheio. Eu sofro por esse time desde criança. E o meu amigo aqui é pernambucano, torce pelo Leão do Recife, e vive me enchendo o saco, dizendo que o time dele tem mais história.
      카이우: 정확히 맞혔어요. 어릴 때부터 이 팀 때문에 속을 태웠죠. 이 친구는 페르남부쿠 사람이라 헤시피의 레앙을 응원하는데, 자기 팀이 더 역사가 깊다고 늘 저를 귀찮게 해요.
@@ -360,13 +360,13 @@
      켈러: (영어) 실례했습니다. 협박이 아니라 솔직함을 보이려던 것이었습니다. 제가 지형을 안다는 걸 알려 드리고 싶었죠. 이제 돌려 말하지 않겠습니다. 계좌에 대해 물으러 오신 거죠?
 
 108. KAIO: Sim. Uma conta em nome de uma fundação que recebe dinheiro de três empresas de Manaus por meio de duas offshores. A ABIN e a doutora Marlene Quintão acompanham o caminho do dinheiro, mas só o senhor sabe quem está no fim dele.
-     카이우: 네. 마나우스의 세 회사에서 역외회사 두 곳을 거쳐 돈을 받는 재단 명의 계좌요. ABIN과 말레니 퀸탕 검사는 돈의 경로를 쫓고 있지만, 그 끝에 누가 있는지는 박사님만 아십니다.
+     카이우: 네. 마나우스의 세 회사에서 역외회사 두 곳을 거쳐 돈을 받는 재단 명의 계좌요. ABIN과 마를레니 킨탕 검사는 돈의 경로를 쫓고 있지만, 그 끝에 누가 있는지는 박사님만 아십니다.
 
 109. KELLER: [em inglês] Eu sei, e o senhor sabe que eu sei. Mas veja a minha posição: se eu der um nome, eu deixo de ser um banqueiro e passo a ser um problema. Na minha profissão, quem vira problema não tem aposentadoria longa.
      켈러: (영어) 압니다, 그리고 당신도 제가 안다는 걸 압니다. 하지만 제 입장을 보세요. 이름 하나를 대면 저는 은행가가 아니라 문제가 됩니다. 제 직업에서 문제가 된 사람은 은퇴 생활이 길지 않습니다.
 
 110. KAIO: Eu respeito o risco. Mas deixa eu falar com franqueza também: um banqueiro que colabora cedo e por vontade própria é visto de um jeito, e um banqueiro que é descoberto por outros é visto de outro. A doutora Marlene pode recomendar o primeiro tratamento, sem garantia.
-     카이우: 위험은 존중합니다. 하지만 저도 솔직히 말씀드리죠. 일찍 자발적으로 협조한 은행가와 남들이 발견한 은행가는 다르게 취급됩니다. 말레니 검사는 첫 번째 대우를 권고할 수 있습니다, 보장 없이요.
+     카이우: 위험은 존중합니다. 하지만 저도 솔직히 말씀드리죠. 일찍 자발적으로 협조한 은행가와 남들이 발견한 은행가는 다르게 취급됩니다. 마를레니 검사는 첫 번째 대우를 권고할 수 있습니다, 보장 없이요.
 
 111. KELLER: [em inglês] "Sem garantia." Gosto da sua honestidade. Quem me ofereceu garantias até hoje foi justamente quem me meteu nesta situação. O meu cliente costuma dizer que prometer é a forma mais barata de pagar.
      켈러: (영어) "보장 없이." 당신의 정직함이 마음에 듭니다. 지금까지 제게 보장을 제시한 사람들은 바로 저를 이 상황에 밀어 넣은 이들이었어요. 제 고객은 약속이 가장 싼 지불 방식이라고 말하곤 하죠.

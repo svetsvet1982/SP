@@ -81,7 +81,7 @@
 018. KAIO: Prometo. Mas a senhora sabe que eu sou carioca, e carioca promete rápido e cumpre devagar. Brincadeira, dona Helena, eu ligo.
      카이우: 약속합니다. 하지만 아시다시피 저는 카리오카라서, 카리오카는 약속은 빠르고 지키는 건 느리거든요. 농담이에요, 팀장님, 전화드릴게요.
 
-019. HELENA: Eu sei que é brincadeira. Só que eu já perdi gente boa por causa de piada mal cumprida. Vai lá, e leva o guarda-chuva, que no Maranhão chove até quando o relatório do tempo jura que não.
+019. HELENA: Eu sei que é brincadeira. Só que eu já perdi gente boa por causa de piada mal cumprida. Vai lá, e leva o guarda-chuva, que no Maranhão chove até quando a previsão do tempo jura que não.
      엘레나: 농담인 건 알아요. 그래도 지키지 못한 농담 때문에 좋은 사람을 잃은 적이 있어서요. 가 봐요, 그리고 우산 챙겨요. 마라냥은 일기예보가 안 온다고 장담할 때도 비가 오니까.
 
 ### 장면 2 — 같은 날 오후, 타데우의 분석실 (타데우가 송장과 계좌 자료를 보여 준다)
@@ -125,11 +125,11 @@
      타데우: 종이라니, 구닥다리네, 그래도 논리는 이해해. 여기 있어. 그리고 친구로서 조언 하나, 마라냥에는 타피오카 곁들인 커피가 이 세상 맛이 아니니까 꼭 먹어 봐.
 
 ### 장면 3 — 화요일 오전, 같은 건물의 작은 교육실 (엘레나와 카이우가 커버스토리를 만든다)
-033. HELENA: Muito bem, vamos para a cobertura. Primeiro regra: quanto mais perto da verdade, menos você precisa decorar. Se você inventar uma vida inteira, vai tropeçar no terceiro café.
+033. HELENA: Muito bem, vamos para a cobertura. Primeira regra: quanto mais perto da verdade, menos você precisa decorar. Se você inventar uma vida inteira, vai tropeçar no terceiro café.
      엘레나: 좋아요, 위장 신분을 만들죠. 첫 번째 규칙, 진실에 가까울수록 외울 게 줄어요. 인생 전체를 지어내면 세 번째 커피 자리에서 걸려 넘어질 겁니다.
 
 034. KAIO: Então eu posso continuar sendo carioca, torcedor do Azulão da Tijuca e casado com uma professora de história?
-     카이우: 그럼 저는 계속 카리오카에, 투카 지역 아주랑 팬이고, 역사 교사랑 결혼한 사람으로 있어도 되는 겁니까?
+     카이우: 그럼 저는 계속 카리오카에, 치주카의 아줄랑 팬이고, 역사 교사랑 결혼한 사람으로 있어도 되는 겁니까?
 
 035. HELENA: Pode ficar com o Rio e o time, que isso o povo adora conversar. Mas a esposa a gente guarda longe do assunto. Em São Luís você vai ser Carlos Medeiros, consultor de conformidade, contratado por um grupo de investidores do Sudeste que quer comprar participação em empresas de serviço.
      엘레나: 리우와 팀은 가져가도 돼요. 사람들이 그 얘기를 좋아하니까. 하지만 아내는 이야기에서 멀리 둡시다. 상루이스에서 당신은 카를루스 메데이루스, 소규모 서비스 회사 지분을 사려는 남동부 투자자 그룹이 고용한 컴플라이언스 컨설턴트예요.
@@ -199,7 +199,7 @@
      루이자: 둘 다 못 말려. 먹어, 카이우. 이따 어머님이 전화하면 벌써 저녁 먹었다고 거짓말해야 할 테니까. 그런데 전화가 울리네, 누군지 맞춰 봐.
 
 057. KAIO: Alô, mãe? Oi, tô aqui em casa, tá tudo bem. Calma, calma, a senhora fala tão rápido que parece que tá narrando jogo do Azulão.
-     카이우: 여보세요, 엄마? 안녕, 지금 집이야, 다 괜찮아. 천천히, 천천히요, 엄마가 말이 너무 빨라서 아주랑 경기 중계하는 것 같아.
+     카이우: 여보세요, 엄마? 안녕하세요, 지금 집이에요, 다 괜찮아요. 천천히, 천천히요, 엄마가 말이 너무 빨라서 아줄랑 경기 중계하는 것 같아요.
 
 058. NEIDE: Meu filho, você comeu? Eu estava aqui pensando que você anda magro demais, e olha que eu nem te vi pessoalmente faz um mês. A Luíza está te alimentando direito ou você vive só de café com pão?
      네이지: 아들아, 밥은 먹었니? 네가 너무 말랐다는 생각을 하고 있었어, 직접 못 본 지 한 달이나 됐는데도. 루이자가 제대로 먹여 주니, 아니면 맨날 커피에 빵으로만 사니?
@@ -220,7 +220,7 @@
      카이우: 정말 아름답네요, 엄마. 두 분이 다른 교회에서 같은 아들을 위해 기도하다니. 하느님은 일정이 꽉 차시겠지만 진심으로 감사해요.
 
 064. NEIDE: E o jogo do domingo, você viu? O Azulão perdeu de novo por culpa daquele juiz que não sabe o que é impedimento. Eu fiquei tão nervosa que queimei o arroz, imagina.
-     네이지: 일요일 경기 봤니? 아주랑이 또 졌어, 오프사이드가 뭔지도 모르는 그 심판 탓에. 얼마나 열이 받았는지 밥을 태웠다니까, 상상이 되니?
+     네이지: 일요일 경기 봤니? 아줄랑이 또 졌어, 오프사이드가 뭔지도 모르는 그 심판 탓에. 얼마나 열이 받았는지 밥을 태웠다니까, 상상이 되니?
 
 065. KAIO: Eu vi o final, mãe, e foi um absurdo mesmo. Quando eu voltar, a gente assiste ao jogo juntos no sofá e a senhora xinga o juiz à vontade.
      카이우: 마지막은 봤어요, 엄마, 정말 말도 안 됐어요. 돌아오면 같이 소파에서 경기 봐요, 엄마는 마음껏 심판 욕하시고요.
@@ -232,10 +232,10 @@
 067. DAMIÃO: Com licença, meu rapaz, acho que esse é o meu assento, a janela. Eu sempre peço janela porque eu gosto de ver as nuvens, mesmo sabendo que é só água.
      다미앙: 실례합니다, 젊은이, 이게 제 좌석인 것 같네요, 창가요. 구름이 그저 물이라는 걸 알면서도 보는 게 좋아서 항상 창가를 부탁하거든요.
 
-068. KAIO: Claro, seu senhor, fique à vontade. Eu fico no corredor mesmo, que eu sou desastrado com perna e preciso esticar.
+068. KAIO: Claro, senhor, fique à vontade. Eu fico no corredor mesmo, que eu tenho perna comprida e preciso esticar.
      카이우: 물론이죠, 어르신, 편히 앉으세요. 저는 통로 쪽에 있을게요, 다리가 길어서 뻗어야 하거든요.
 
-069. DAMIÃO: Obrigado. Meu nome é Damião, vou visitar minha filha em São Luís, que casou com um rapaz de lá. E o senhor, vai a passeio ou a trabalho? Pelo jeito de camisa social, é trabalho.
+069. DAMIÃO: Obrigado. Meu nome é Damião, vou visitar minha filha em São Luís, que casou com um rapaz de lá. E o senhor, vai a passeio ou a trabalho? Pelo jeito da camisa social, é trabalho.
      다미앙: 고맙소. 내 이름은 다미앙이고, 거기 청년과 결혼한 딸을 보러 상루이스에 가요. 당신은 여행이오, 일이오? 와이셔츠 차림을 보니 일 같은데.
 
 070. KAIO: Trabalho mesmo, seu Damião. Eu sou o Carlos, faço consultoria para uns investidores que querem comprar parte de empresas de serviço no Maranhão. Muito papel, muita conta, pouca praia.
@@ -260,7 +260,7 @@
      카이우: 강아지 한 마리와 매일 전화하는 어머니가 있어요. 아내는 지금은 과거에만 있고요. 일을 위해 사는 편인데, 안타깝게도 칭찬은 아니죠.
 
 077. DAMIÃO: Que pena, um homem tão educado. Mas a vida muda, meu filho, de repente cai do céu uma moça boa na sua frente e você nem estava procurando. Foi assim comigo.
-     다미앙: 안됐구려, 이렇게 예의 바른 사람이. 하지만 인생은 변하는 법이오. 갑자기 좋은 아가씨가 하늘에서 뚝 떨어져 눈앞에 나타나고 찾고 있지도 않았는데 말이오. 내가 그랬소.
+     다미앙: 안됐구려, 이렇게 예의 바른 사람이. 하지만 인생은 변하는 법이오. 갑자기 좋은 아가씨가 하늘에서 뚝 떨어지듯 눈앞에 나타나지. 찾고 있지도 않았는데 말이오. 내가 그랬소.
 
 078. KAIO: Vou lembrar disso, seu Damião. Olha, o comandante já está falando, é melhor a gente apertar o cinto. Foi um prazer conversar.
      카이우: 기억해 둘게요, 다미앙 씨. 기장님이 방송을 시작하셨네요, 벨트를 매는 게 좋겠어요. 이야기 즐거웠습니다.
@@ -290,7 +290,7 @@
 086. KAIO: Nunca provei, dona Raimunda. Pelo cheiro, já estou apaixonado. O que tem dentro? Eu preciso conhecer o que vou comer, é uma regra pessoal.
      카이우: 한 번도 못 먹어 봤어요, 하이문다 부인. 냄새만으로도 반했네요. 안에 뭐가 들었어요? 먹을 걸 알아야 하는 게 제 개인 규칙이에요.
 
-087. RAIMUNDA: Vinagreira, que é uma folha azedinha, gergelim, farinha de mandioca e o camarão. Tem gente de fora que franze a cara na primeira garfada e depois repete três vezes. Come devagar, que eu não gosto de ver nego engolindo sem sentir.
+087. RAIMUNDA: Vinagreira, que é uma folha azedinha, gergelim, farinha de mandioca e o camarão. Tem gente de fora que faz careta na primeira garfada e depois repete três vezes. Come devagar, que eu não gosto de ver nego engolindo sem sentir.
      하이문다: 새콤한 잎채소 비나그레이라, 참깨, 만지오카 가루, 그리고 새우예요. 외지 사람들은 첫술에 인상을 쓰다가 세 번 더 먹는다니까. 천천히 먹어요, 맛도 안 보고 삼키는 건 보기 싫어서.
 
 088. KAIO: Hmm, é azedinho e salgado ao mesmo tempo. Eu nunca ia imaginar essa combinação. Como é que um carioca chegou aos trinta e quatro anos sem provar isso?
@@ -310,7 +310,7 @@
      카이우: 엘레나 팀장님, 안녕하세요, 카이우입니다. 잘 도착했고, 하숙집은 조용하고 주인도 좋은 분 같아요. 한 가지, 그분이 거리의 모든 사람과 이야기하니까 조심해야 합니다.
 
 093. HELENA: Boa noite, Kaio. Isso pode ser bom ou ruim, depende do uso. Uma dona de pensão que conhece toda a vizinhança é uma fonte excelente, mas também uma ameaça se falar demais. Mantenha a cobertura firme, e não comece a contar vantagem.
-     엘레나: 안녕, 카이우. 쓰기 나름이라 좋을 수도 나쁠 수도 있어요. 동네를 다 아는 하숙집 주인은 훌륭한 정보원이지만 말이 많으면 위협이기도 하죠. 위장 신분을 단단히 유지하고 자랑은 시작하지 말아요.
+     엘레나: 안녕, 카이우. 쓰기 나름이라 좋을 수도 나쁠 수도 있어요. 동네를 다 아는 하숙집 주인은 훌륭한 정보원이지만 말이 많으면 위협이기도 하죠. 위장 신분을 단단히 유지하고 자랑을 늘어놓지는 말아요.
 
 094. KAIO: Entendido. No avião eu testei a história com um senhor aposentado e ela colou direitinho. Ele até me deu um nome: Pires.
      카이우: 알겠습니다. 비행기에서 은퇴한 어르신한테 이야기를 시험해 봤는데 딱 맞게 먹혔어요. 이름까지 하나 주셨어요, 피르스.
@@ -319,7 +319,7 @@
      엘레나: 또 피르스요? 기내 소문으로 결론 내리진 맙시다. 그래도 적어 둬요. 베라 박사는 언제 만나죠?
 
 096. KAIO: Estou prestes a ligar para ela. Queria avisar a senhora primeiro, como combinado, nada de decisão grande sem aviso.
-     카이우: 지금 막 전화하려던 참이에요. 약속대로 먼저 팀장님께 알리려고요, 큰 결정은 알리지 않고 하지 않는다고 했으니까요.
+     카이우: 지금 막 전화하려던 참이에요. 약속대로 먼저 팀장님께 알리려고요, 큰 결정은 미리 알리지 않고는 하지 않기로 했으니까요.
 
 097. HELENA: Boa memória, fico satisfeita. Pode ligar. E depois me manda uma mensagem curta, sem detalhe, só um "tudo certo" ou "problema". O resto fica para conversa cara a cara.
      엘레나: 기억력이 좋네요, 만족스러워요. 전화해요. 그리고 나중에 세부 사항 없이 "이상 없음"이나 "문제 있음"만 짧게 메시지 보내요. 나머지는 직접 만나서 얘기하죠.
@@ -328,7 +328,7 @@
      카이우: 안녕하세요, 베라 루시아 박사님? 상파울루에서 온 컨설턴트 카를루스 메데이루스입니다. 엘레나 팀장님이 번호를 주셨고, 가능하시면 내일 첫 만남을 잡고 싶습니다.
 
 099. VERA: Boa noite, senhor Medeiros. Eu estava esperando a sua ligação. Pode ser amanhã às nove, no meu escritório da Rua Grande, segundo andar, sala quatorze. Eu moro na região desde menina e conheço cada pedra do caminho.
-     베라: 안녕하세요, 메데이루스 씨. 전화를 기다리고 있었어요. 내일 아침 9시, 하을 그란지 거리 제 사무실 2층 14호실이면 되겠네요. 어릴 적부터 이 동네에 살아서 길 돌 하나하나를 알아요.
+     베라: 안녕하세요, 메데이루스 씨. 전화를 기다리고 있었어요. 내일 아침 9시, 후아 그란지 거리 제 사무실 2층 14호실이면 되겠네요. 어릴 적부터 이 동네에 살아서 길 돌 하나하나를 알아요.
 
 100. KAIO: Perfeito, estarei lá às nove em ponto. A senhora quer que eu leve alguma coisa, algum documento, ou é só uma conversa de apresentação?
      카이우: 좋습니다, 9시 정각에 가겠습니다. 가져가야 할 서류가 있나요, 아니면 인사 겸 대화만 하나요?
@@ -362,7 +362,7 @@
      하이문다: 맞아요, 상 조앙 축제 준비로 동네 팀이 연습하는 거예요. 난 의상 담당 팀이에요. 언니 동생들이랑 자정까지 리본을 꿰매고, 그다음엔 소가 아프지 않게 묵주 기도를 하죠.
 
 110. KAIO: Rezar um terço pelo boi, que lindo. Quer dizer que a fé e a brincadeira andam juntas por aqui. No Rio a gente reza pro Azulão ganhar e geralmente não funciona.
-     카이우: 소를 위해 묵주 기도를 하다니 아름답네요. 여기선 믿음과 놀이가 함께 간다는 말이군요. 리우에서는 아주랑이 이기게 해 달라고 기도하는데 보통 안 통해요.
+     카이우: 소를 위해 묵주 기도를 하다니 아름답네요. 여기선 믿음과 놀이가 함께 간다는 말이군요. 리우에서는 아줄랑이 이기게 해 달라고 기도하는데 보통 안 통해요.
 
 111. RAIMUNDA: Hahaha, que menino engraçado! Meu falecido marido era torcedor fanático e dizia que rezar não adianta, que time só ganha com trabalho e sorte. Mas eu ainda acendo vela pra ele, só por precaução.
      하이문다: 하하하, 참 재미있는 청년이네! 돌아가신 남편이 광팬이었는데, 기도는 소용없고 팀은 노력과 운이 있어야 이긴다고 했죠. 그래도 난 만일을 위해 여전히 그 사람 몫으로 초를 켜요.
@@ -395,11 +395,11 @@
 120. KAIO: Uma diferença de dezoito milhões. Isso é muita coisa para ser erro de digitação, a não ser que o digitador tivesse um gato andando em cima do teclado.
      카이우: 1,800만 헤알 차이네요. 오타라기엔 너무 크죠, 타자 치는 사람 키보드 위를 고양이가 걸어 다니지 않았다면요.
 
-121. VERA: Hahaha, gostei do senhor. Mas o que me incomoda não é só a diferença. Olha aqui: toda nota tem a assinatura de aprovação de um mesmo funcionário, o nome é uma letra rabiscada, e nenhum serviço tem comprovante de entrega.
-     베라: 하하하, 당신 마음에 들어요. 하지만 신경 쓰이는 건 차이만이 아니에요. 여기 봐요, 모든 송장에 같은 직원의 승인 서명이 있는데, 이름은 휘갈긴 글자일 뿐이고 어느 서비스에도 인도 증빙이 없어요.
+121. VERA: Hahaha, gostei do senhor. Mas o que me incomoda não é só a diferença. Olha aqui: toda nota tem a assinatura de aprovação de um mesmo funcionário, o nome é só um rabisco ilegível, e nenhum serviço tem comprovante de entrega.
+     베라: 하하하, 당신 마음에 들어요. 하지만 신경 쓰이는 건 차이만이 아니에요. 여기 봐요, 모든 송장에 같은 직원의 승인 서명이 있는데, 이름은 알아볼 수 없는 휘갈김일 뿐이고 어느 서비스에도 인도 증빙이 없어요.
 
-122. KAIO: Nota sem comprovante de entrega. Ou seja, alguém pagou por um serviço que talvez nunca existiu. Isso é o que a gente chama de ponto onde o dinheiro não deixa rastro.
-     카이우: 인도 증빙 없는 송장이라. 즉 누군가 아마 존재하지 않았을 서비스에 돈을 냈다는 거죠. 돈이 흔적을 남기지 않는 지점이라고 하는 곳이네요.
+122. KAIO: Nota sem comprovante de entrega. Ou seja, alguém pagou por um serviço que talvez nunca existiu. Esse é o ponto em que o dinheiro não deixa rastro.
+     카이우: 인도 증빙 없는 송장이라. 즉 누군가 아마 존재하지 않았을 서비스에 돈을 냈다는 거죠. 바로 돈이 흔적을 남기지 않는 지점이네요.
 
 123. VERA: Exato. Eu aprendi a desconfiar de serviço que ninguém consegue tocar. Se a empresa diz que limpou um tanque, eu quero ver a foto do tanque, o nome do operário e o recibo do caminhão que levou o resíduo.
      베라: 맞아요. 아무도 만질 수 없는 서비스는 의심하는 법을 배웠어요. 회사가 탱크를 청소했다고 하면, 탱크 사진과 작업자 이름, 폐기물을 실어 간 트럭 영수증을 보고 싶거든요.

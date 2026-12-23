@@ -37,7 +37,7 @@
      타데우: 그래서 체크포인트를 만들어요. 돈이 우리 은행을 떠날 때 워터마크가 붙어요. 40,317달러 19센트처럼 끝자리가 유일한 금액이에요. 우연히 그런 숫자로 송금하는 사람은 없거든요.
 
 005. KAIO: Então se aparecer uma transferência de quarenta mil, trezentos e dezessete e dezenove em outra conta, a gente sabe que é a nossa boia. Gostei, é simples e elegante, parecido com marcar a bola do campeonato.
-     카이우: 그러니까 다른 계좌에 40,317 19가 나타나면 그게 우리 부표인 줄 아는 거네요. 마음에 들어요, 단순하고 우아하네요. 대회 공에 표시해 두는 것 같아요.
+     카이우: 그러니까 다른 계좌에 40,317.19달러가 나타나면 그게 우리 부표인 줄 아는 거네요. 마음에 들어요, 단순하고 우아하네요. 대회 공에 표시해 두는 것 같아요.
 
 006. HELENA: A explicação é boa, mas tem um risco. Se o valor for dividido em pedaços, a marca desaparece. Por isso o Tadeu também registra data, hora e banco de origem em cada passo, e a gente compara com os extratos que conseguir.
      엘레나: 설명은 좋은데 위험이 하나 있어요. 금액이 쪼개지면 표식이 사라져요. 그래서 타데우가 단계마다 날짜, 시간, 출발 은행도 기록하고 우리가 확보하는 내역서와 대조해요.
@@ -119,7 +119,7 @@
 031. LUÍZA: Que bom. E já deu pra ver alguma coisa histórica? Eu sempre quis conhecer a Fortaleza de São Miguel, aquela que fica na Ilha. Dizem que tem azulejo e canhão, e eu sou apaixonada por canhão desativado.
      루이자: 다행이네. 역사적인 곳은 좀 봤어? 섬에 있는 상미겔 요새는 항상 가 보고 싶었어. 아줄레주와 대포가 있다고 하더라, 난 퇴역한 대포를 너무 좋아하거든.
 
-032. KAIO: Ainda não, amor, cheguei agora. Mas se eu der uma sorte, tiro uma foto do canhão e mando pra você, com legenda "aposentado e feliz". Aliás, como está o seu dia a dia com os alunos?
+032. KAIO: Ainda não, amor, cheguei agora. Mas se eu tiver sorte, tiro uma foto do canhão e mando pra você, com legenda "aposentado e feliz". Aliás, como está o seu dia a dia com os alunos?
      카이우: 아직이야, 여보, 방금 도착했는걸. 운이 좋으면 대포 사진을 찍어서 "은퇴하고 행복함"이라는 설명과 보낼게. 그런데 요즘 학생들이랑은 어떻게 지내?
 
 033. LUÍZA: Ah, hoje um aluno me perguntou se a Revolução Francesa foi antes ou depois do Zapzap. Eu respondi que foi antes, mas que os franceses também espalhavam fofoca, só que mais devagar, de carruagem.
@@ -190,10 +190,10 @@
      카이우: 저는 마음속까지 관료예요, 키알라 씨. 엑셀을 주시면 행복해지고 수식 있는 엑셀을 주시면 감동해서 울어요.
 
 055. KIALA: Hahaha, então vamos nos entender muito bem. A minha empresa fica logo ali, na avenida. Subimos agora, e depois eu te levo pra almoçar numa casa que serve a melhor muamba de Luanda.
-     키알라: 하하하, 그럼 서로 잘 통하겠네요. 제 회사는 바로 저기 대로에 있어요. 지금 올라가고 이따 루안다 최고의 무암바를 하는 집으로 점심 모시고 갈게요.
+     키알라: 하하하, 그럼 서로 잘 통하겠네요. 제 회사는 바로 저기 대로에 있어요. 지금 올라가고 이따 루안다 최고의 모암바를 하는 집으로 점심 모시고 갈게요.
 
 056. KAIO: Muamba, outra coisa pra anotar. Antes que eu me esqueça: o seu motorista conhece uma loja onde eu possa comprar uma lembrança pra minha esposa? Ela é professora de história, e eu prometi uma foto do mar e um canhão antigo.
-     카이우: 무암바, 적어 둘 게 또 생겼네요. 잊기 전에 하나만요. 기사님이 아내 선물을 살 가게를 아시나요? 역사 교사인데 바다 사진과 오래된 대포를 약속했거든요.
+     카이우: 모암바, 적어 둘 게 또 생겼네요. 잊기 전에 하나만요. 기사님이 아내 선물을 살 가게를 아시나요? 역사 교사인데 바다 사진과 오래된 대포를 약속했거든요.
 
 057. KIALA: Um canhão eu não consigo arranjar, mas a Fortaleza de São Miguel tem uns lindos, e a entrada é barata. Depois da reunião, o motorista te leva lá. Eu cuido pessoalmente que a sua esposa fique feliz.
      키알라: 대포는 못 구하지만 상미겔 요새에 멋진 게 있고 입장료도 싸요. 회의 후에 기사님이 모셔다 드릴 거예요. 부인께서 기뻐하시도록 제가 직접 챙길게요.
@@ -294,14 +294,14 @@
      엘레나: 아주 좋아요. 카이우, 내일 당신 일은 컨설턴트의 평범한 일상을 유지하는 거예요. 회의, 점심, 관광, 평소와 다르지 않게요. 관찰당하는 사람은 지루해 보여야 해요.
 
 089. KAIO: Entendido. Amanhã eu vou à Fortaleza ver o canhão pra minha esposa, e vou comer moamba de galinha, que a recepcionista recomendou. Parece que sou o consultor mais feliz da África.
-     카이우: 알겠어요. 내일은 아내를 위해 요새에 가서 대포를 보고, 안내원이 추천한 모암바 데 갈리냐를 먹을게요. 아프리카에서 가장 행복한 컨설턴트가 된 것 같아요.
+     카이우: 알겠어요. 내일은 아내를 위해 요새에 가서 대포를 보고, 프런트 직원이 추천한 모암바 데 갈리냐를 먹을게요. 아프리카에서 가장 행복한 컨설턴트가 된 것 같아요.
 
 090. HELENA: Aproveite, mas fique de olho. Não esqueça de ligar o rastreador do relógio sempre que sair do hotel, e de mandar um sinal a cada duas horas, mesmo que seja só um "tudo bem".
      엘레나: 즐기되 주의는 늦추지 마요. 호텔을 나설 때마다 시계 추적기를 켜는 걸 잊지 말고, 두 시간마다 "이상 없음"이라도 신호를 보내요.
 
 ### 장면 7 — 이야 지구의 식당, 목요일 오후 1시 (점심: 축구 중계와 유머)
 091. KIALA: Pediu a muamba? Aqui o prato é pesado, mas o senhor vai sair daqui querendo voltar amanhã. E olha, daqui a pouco começa o jogo na televisão, é a final do campeonato local, e eu vou ficar insuportável.
-     키알라: 무암바 시키셨어요? 여기 음식은 묵직하지만 내일도 오고 싶어지실 거예요. 그리고 곧 TV에서 경기가 시작되는데 지역 리그 결승이고 저는 참을 수 없는 사람이 될 거예요.
+     키알라: 모암바 시키셨어요? 여기 음식은 묵직하지만 내일도 오고 싶어지실 거예요. 그리고 곧 TV에서 경기가 시작되는데 지역 리그 결승이고 저는 참을 수 없는 사람이 될 거예요.
 
 092. KAIO: Já estou com a cuia, quer dizer, com o garfo na mão. Eu sou de um time que só chega na final em sonho, então vou torcer pelo seu, só pra não ser mal-educado.
      카이우: 이미 호박잔, 아니 포크를 들었어요. 저는 결승에는 꿈에서만 가는 팀 팬이니까 예의상 키알라 씨 팀을 응원할게요.
@@ -319,13 +319,13 @@
      카이우: 하하하, 아슬아슬했네요. 밖에서 보면 축구는 어디나 똑같아요. 열한 명이 공을 쫓고 군중은 집에 불이 난 것처럼 괴로워하죠.
 
 097. KIALA: Falou bonito. E sabe o que é pior? Eu sou o dono de uma empresa, tenho sócios, contratos, e hoje à noite vou perder o sono porque dois homens de camisa listrada resolveram não chutar direito. É a minha loucura.
-     키알라: 멋지게 말씀하셨네요. 더 웃긴 게 뭔지 아세요? 저는 회사 사장이고 동업자와 계약이 있는데 줄무늬 셔츠 입은 두 남자가 제대로 못 찼다는 이유로 오늘 밤 잠을 못 잘 거예요. 그게 제 광기예요.
+     키알라: 멋지게 말씀하셨네요. 더 심한 게 뭔지 아세요? 저는 회사 사장이고 동업자와 계약이 있는데 줄무늬 셔츠 입은 두 남자가 제대로 못 찼다는 이유로 오늘 밤 잠을 못 잘 거예요. 그게 제 광기예요.
 
 098. KAIO: Aliás, o senhor falou de sócios. O Vampiro e o Gringo são sócios do senhor, ou só clientes? Eu pergunto porque, se eu fechar com eles, a minha empresa quer entender a hierarquia pra saber a quem reclamar.
-     카이우: 그런데 동업자 얘기를 하셨죠. 밤피루와 그링구는 동업자인가요, 아니면 그냥 고객인가요? 이들과 계약하면 우리 회사는 누구에게 항의해야 하는지 알기 위해 위계를 이해하고 싶어 해서 묻는 거예요.
+     카이우: 그런데 동업자 얘기를 하셨죠. 밤피루와 그링고는 동업자인가요, 아니면 그냥 고객인가요? 이들과 계약하면 우리 회사는 누구에게 항의해야 하는지 알기 위해 위계를 이해하고 싶어 해서 묻는 거예요.
 
 099. KIALA: O Gringo é um fornecedor de confiança, bom no que faz, mas ele só aparece quando precisa. O Vampiro é quem manda, o chefe da equipe. Eu sou o intermediário, e a minha função é fazer essas pessoas se entenderem sem se matar.
-     키알라: 그링구는 믿을 만한 공급자이고 자기 일을 잘하지만 필요할 때만 나타나요. 밤피루가 지휘하는 팀장이고요. 저는 중개인이고 제 역할은 이 사람들이 서로 죽이지 않고 합의하게 만드는 거예요.
+     키알라: 그링고는 믿을 만한 공급자이고 자기 일을 잘하지만 필요할 때만 나타나요. 밤피루는 지휘자이고 팀의 우두머리예요. 저는 중개인이고 제 역할은 이 사람들이 서로 죽이지 않고 합의하게 만드는 거예요.
 
 100. KAIO: Uma função nobre. Eu tiro o chapéu pra quem faz esse trabalho de diplomacia. Eu mesmo já tive que mediar uma briga entre a minha mãe e a vizinha sobre qual igreja tinha o melhor coral, e foi mais difícil que qualquer contrato.
      카이우: 고귀한 역할이네요. 그런 외교를 하는 분께는 모자를 벗어요. 저도 어머니와 이웃이 어느 교회 합창단이 최고냐를 두고 다툴 때 중재해 본 적이 있는데 어떤 계약보다 어려웠어요.
@@ -337,13 +337,13 @@
      카이우: 축하해요, 키알라 씨! 너무 기뻐서 축하 삼아 점심값은 제가 낼게요. 하지만 경고해요. 동점골을 먹으면 우리는 다시 식당에 있는 낯선 두 남자일 뿐이에요.
 
 103. KIALA: Aceito a ameaça com prazer! E olha, por causa da sua sorte, eu já aviso o Vampiro que o senhor trouxe boa energia. Ele é supersticioso, e vai gostar de saber que o gol veio na sua presença.
-     키알라: 그 협박 기꺼이 받아들이죠! 그리고 당신의 행운 덕에 밤피루에게 좋은 기운을 가져왔다고 말해 둘게요. 그는 미신을 믿어서 당신이 있을 때 골이 났다는 걸 좋아할 거예요.
+     키알라: 그 협박 기꺼이 받아들이죠! 그리고 당신의 행운 덕에 밤피루에게 좋은 기운을 가져왔다고 말해 둘게요. 그는 미신을 믿어서 당신이 있을 때 골이 터졌다는 걸 좋아할 거예요.
 
 104. KAIO: Um chefe de operações especiais supersticioso, então. Isso é novidade. Eu imaginava um homem de aço, sem medo de nada, e agora descubro que ele tem amuleto e crença em gol.
      카이우: 미신을 믿는 특수작전 책임자라, 새로운 사실이네요. 아무것도 두려워하지 않는 강철 같은 사람을 상상했는데 부적과 골에 대한 믿음이 있다니요.
 
 105. KIALA: Todo mundo tem seu ponto fraco, kota. O dele é a luz do sol: ele odeia acordar de manhã, por isso o apelido. Mas deixa pra lá, falo demais, e o que eu falo demais, o Vampiro costuma ouvir.
-     키알라: 누구에게나 약점이 있어요, 형님. 그의 약점은 햇빛이에요. 아침에 일어나는 걸 싫어해서 별명이 그래요. 하지만 그만하죠, 제가 말이 많고 제가 많이 한 말은 밤피루가 듣곤 하니까요.
+     키알라: 누구에게나 약점이 있어요, 형님. 그의 약점은 햇빛이에요. 아침에 일어나는 걸 싫어해서 별명이 그래요. 하지만 그만하죠, 제가 말이 많은데, 제가 많이 떠든 말은 밤피루가 듣곤 하니까요.
 
 ### 장면 8 — 호텔 방, 목요일 밤 11시 30분 (보고와 금요일 준비)
 106. TADEU: Kaio, você tá no ar? Eu tenho uma notícia boa e uma notícia mais ou menos, visse? Qual você quer primeiro?
@@ -376,11 +376,11 @@
 115. HELENA: Boa estratégia, mas cuidado com o excesso de ignorância, que também levanta suspeita. Um consultor de logística de mineração sabe um pouco de segurança, porque é o que protege a carga.
      엘레나: 좋은 전략이지만 지나친 무지는 조심해요, 그것도 의심을 사니까요. 광업 물류 컨설턴트는 화물을 지켜 주는 거라 보안을 조금은 알아요.
 
-116. TADEU: E tem outra coisa pra gente considerar. Outra coisa: o recibo que ele prometeu amanhã de manhã, a gente precisa guardar uma cópia.
-     타데우: 그리고 고려할 점이 하나 더 있어요. 다른 건데, 내일 아침 약속한 영수증 사본을 우리가 보관해야 한다는 거예요.
+116. TADEU: E tem outra coisa pra gente considerar: o recibo que ele prometeu amanhã de manhã, a gente precisa guardar uma cópia.
+     타데우: 그리고 고려할 점이 하나 더 있어요. 내일 아침 약속한 영수증 사본을 우리가 보관해야 한다는 거예요.
 
 117. KAIO: Fotografo no banheiro, com o celular de serviço, e passo pro app em código. Já fiz isso uma vez em Brasília e ninguém desconfiou. A privacidade do banheiro é o melhor escritório do espião.
-     카이우: 화장실에서 업무용 폰으로 찍어서 앱에 암호로 넘길게요. 브라질리아에서 한 번 해 봤는데 아무도 의심하지 않았어요. 화장실의 사생활이 스파이의 최고의 사무실이에요.
+     카이우: 화장실에서 업무용 폰으로 찍어서 앱에 암호로 넘길게요. 브라질리아에서 한 번 해 봤는데 아무도 의심하지 않았어요. 화장실의 사생활이 스파이의 최고 사무실이에요.
 
 118. HELENA: Perfeito. Agora um comentário pessoal, Kaio. Você tem feito um trabalho muito bom nesta missão. A sua calma com o Kiala foi exemplar, e isso eu vou dizer na avaliação.
      엘레나: 완벽해요. 이제 개인적인 코멘트예요, 카이우. 이번 임무에서 아주 잘하고 있어요. 키알라를 대하는 침착함이 모범적이었고 그건 평가에 쓸 거예요.
@@ -393,7 +393,7 @@
 
 ### 장면 9 — 사바나 컨설토리아 회의실, 금요일 오전 9시 40분 (밤피루의 전화와 다음 단계)
 121. KIALA: Bom dia, senhor Matos. O recibo está aqui, assinado e carimbado. E eu tenho uma notícia: o Vampiro chegou de madrugada e quer falar com o senhor agora. Ele está na linha, e eu ponho no viva-voz.
-     키알라: 안녕하세요, 마토스 씨. 영수증은 여기 서명하고 도장 찍어서 있어요. 그리고 소식이 있어요. 밤피루가 새벽에 도착했고 지금 통화하고 싶어 해요. 연결돼 있고 스피커폰으로 돌릴게요.
+     키알라: 안녕하세요, 마토스 씨. 영수증은 여기 있어요, 서명하고 도장도 찍혀 있어요. 그리고 소식이 있어요. 밤피루가 새벽에 도착했고 지금 통화하고 싶어 해요. 연결돼 있고 스피커폰으로 돌릴게요.
 
 122. VAMPIRO: Bom dia, senhor Matos. Valdemar Cruz. Me chamam de Vampiro, mas não se assuste, eu só mordo quem atrasa pagamento. Peço desculpa por não ir pessoalmente, mas as minhas circunstâncias me obrigam a certa cautela.
      밤피루: 안녕하세요, 마토스 씨. 발데마르 크루스입니다. 다들 밤피루라고 부르지만 놀라지 마세요, 저는 지불을 늦추는 사람만 물어요. 직접 가지 못해 죄송하지만 제 상황 때문에 어느 정도 신중해야 합니다.
@@ -423,10 +423,10 @@
      밤피루: 솔직함은 제가 가진 가장 값진 것이에요. 곧 뵙죠, 마토스 씨. 그리고 부인께 요새 대포가 아름답다고 전해 주세요. 키알라 씨가 당신의 부탁에 대해 얘기해 줬어요.
 
 131. KAIO: Eu aviso com prazer. Até a semana que vem, senhor Cruz, e bom trabalho. Senhor Kiala, eu agradeço de novo pela hospitalidade. Foi uma semana inesquecível.
-     카이우: 기꺼이 전할게요. 다음 주에 뵙겠습니다, 크루스 씨, 좋은 하루 되세요. 키알라 씨, 다시 한번 환대에 감사드려요. 잊지 못할 일주일이었어요.
+     카이우: 기꺼이 전할게요. 다음 주에 뵙겠습니다, 크루스 씨, 수고하세요. 키알라 씨, 다시 한번 환대에 감사드려요. 잊지 못할 일주일이었어요.
 
 132. KIALA: Foi um prazer, kota. Vai com Deus, e traz a sorte do gol pra Brasília. Quando o senhor voltar, eu vou ter uma muamba especial pra você, e o meu irmão pastor vai rezar pro seu Azulão.
-     키알라: 기쁨이었어요, 형님. 하느님과 함께 가시고 골의 행운을 브라질리아로 가져가세요. 돌아오시면 특별한 무암바를 준비하고 목사 형이 아줄랑을 위해 기도할 거예요.
+     키알라: 즐거웠어요, 형님. 하느님과 함께 가시고 골의 행운을 브라질리아로 가져가세요. 돌아오시면 특별한 모암바를 준비하고 목사 형이 아줄랑을 위해 기도할 거예요.
 
 133. KAIO: Será uma honra. Diga ao seu irmão que o Azulão precisa de toda ajuda que puder ter, e que eu prometo acender uma vela em troca.
      카이우: 영광이죠. 형님께 아줄랑은 받을 수 있는 모든 도움이 필요하다고, 그 대가로 제가 초를 켜겠다고 전해 주세요.

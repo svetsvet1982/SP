@@ -48,13 +48,13 @@
      카이우: 통행 허가라니. 그렇게 시작되는 거지? 문서에는 "통행"이라고 되어 있지만 아랫줄에는 "양허 목적의 측량과 경계 설정"이라고 적혀 있어. 두 장짜리 종이가 4만 헥타르 광산이 되는 거야.
 
 009. BIRA: Minha avó sabia, e ela contava com os dedos o que cada letra queria dizer. Ela disse que não entregou o papel antes porque ninguém tinha vindo pedir com respeito. O senhor chegou de barco, tirou o chapéu e perguntou pelo caderno.
-     비라: 할머니는 알고 계셨고 글자 하나하나가 무슨 뜻인지 손가락으로 세어 가며 말씀하셨어요. 아무도 존중하며 부탁하러 오지 않았기에 전에는 종이를 내주지 않았다고 하셨어요. 당신은 배로 와서 모자를 벗고 노트를 물으셨죠.
+     비라: 할머니는 알고 계셨고 글자 하나하나가 무슨 뜻인지 손가락으로 세어 가며 말씀하셨어요. 아무도 존중하며 부탁하러 오지 않았기에 전에는 종이를 내주지 않았다고 하셨어요. 당신은 배로 와서 모자를 벗고 공책을 물으셨죠.
 
 010. KAIO: Eu só fiz o que a minha mãe me ensinou, que é pedir licença antes de entrar. Bira, preciso saber de uma coisa com sinceridade: sua avó entende que, se esse papel for pra tribunal, o nome dela vai aparecer, e as pessoas vão comentar?
      카이우: 난 엄마가 가르쳐 준 대로 들어가기 전에 양해를 구했을 뿐이야. 비라, 솔직히 알아야 할 게 있어. 이 종이가 법정에 가면 할머니 이름이 나오고 사람들이 말들을 할 텐데 할머니는 그걸 이해하셔?
 
 011. BIRA: Entende, e disse que o nome dela já está escrito em coisa mais velha que o tribunal. Ela falou que a tinta do Estado seca, mas a memória da comunidade, não. Eu fiquei com os olhos molhados, porque nunca ouvi minha avó falar assim.
-     비라: 이해하세요, 그리고 당신 이름은 이미 법정보다 오래된 것에 쓰여 있다고 하셨어요. 국가의 잉크는 마르지만 공동체의 기억은 마르지 않는다고요. 저는 눈이 젖었어요, 할머니가 그렇게 말씀하시는 건 처음이었거든요.
+     비라: 이해하세요, 그리고 할머니 이름은 이미 법정보다 오래된 것에 쓰여 있다고 하셨어요. 국가의 잉크는 마르지만 공동체의 기억은 마르지 않는다고요. 저는 눈이 젖었어요, 할머니가 그렇게 말씀하시는 건 처음이었거든요.
 
 012. KAIO: Então a gente vai honrar. Eu vou levar o original só no momento certo, e antes disso a gente faz duas cópias certificadas: uma pra doutora Marlene, outra pra senhora ficar, porque ela é a dona da história. Combinado?
      카이우: 그럼 그 뜻을 지키자. 원본은 적절한 순간에만 가져가고 그 전에 인증 사본 두 부를 만들겠어, 한 부는 마를레니 검사님께, 한 부는 할머니께 남겨 드리자, 이야기의 주인이니까. 괜찮아?
@@ -115,7 +115,7 @@
 030. TADEU: Olha só, Kaio, tambaqui na brasa com farofa e vinagrete, e esse molho de tucupi que eu nunca provei. Se a gente morrer hoje, pelo menos morre feliz. Pedi duas porções, uma pra mim e uma pra você, e eu como a sua se você não aguentar.
      타데우: 이것 좀 봐, 카이우, 파로파와 비나그레치를 곁들인 숯불 탐바키에 내가 먹어 본 적 없는 투쿠피 소스까지. 오늘 죽어도 행복하게 죽겠어. 2인분을 시켰고 하나는 내 거, 하나는 네 건데 네가 못 먹으면 내가 먹을게.
 
-031. KAIO: Pô, esse cheiro me faz esquecer o nervosismo. Mas pelo andar da carruagem, eu só devo comer metade, porque meu estômago tem medo de entrar na casa do Álvaro com a barriga cheia. O Bira, você pediu o quê?
+031. KAIO: Pô, esse cheiro me faz esquecer o nervosismo. Mas pelo andar da carruagem, eu só devo comer metade, porque meu estômago tem medo de entrar na casa do Álvaro com a barriga cheia. Bira, você pediu o quê?
      카이우: 야, 이 냄새를 맡으니 긴장이 풀리네. 하지만 돌아가는 꼴을 보면 난 반만 먹어야겠어, 내 위장이 아우바루의 집에 배부르게 들어가는 걸 무서워하거든. 비라, 넌 뭘 시켰어?
 
 032. BIRA: Pedi pirarucu, que é peixe de respeito. Lá em Tapiraí a gente come pirarucu com beiju, e eu sinto falta. Mas aqui o tempero é mais forte, e eu estou aprendendo a gostar. Eu nunca tinha comido num boteco com ar-condicionado.
@@ -125,7 +125,7 @@
      타데우: 그건 술집이 아니야, 비라, 생선 부티크야, 에어컨은 계산서를 식히려고 있는 거야. 헤시피 술집에는 삐걱대는 천장 선풍기가 있고 웨이터가 빚이 있어도 "사장님"이라고 불러 줘.
 
 034. KAIO: No Rio é o contrário, o garçom te chama de "chefe" e te cobra o dobro porque você tem cara de turista. Mas voltando ao assunto sério, gente, vocês viram a votação de ontem? O deputado discursou quarenta minutos pra defender o orçamento do cafezinho.
-     카이우: 리우는 반대야, 웨이터가 "치프"라고 부르면서 관광객 얼굴이라고 두 배를 받아. 그런데 진지한 얘기로 돌아가서, 어제 표결 봤어? 국회의원이 40분 동안 커피 예산을 옹호하는 연설을 했어.
+     카이우: 리우는 반대야, 웨이터가 "보스"라고 부르면서 관광객 얼굴이라고 두 배를 받아. 그런데 진지한 얘기로 돌아가서, 어제 표결 봤어? 국회의원이 40분 동안 커피 예산을 옹호하는 연설을 했어.
 
 035. BIRA: Eu vi um pedaço no celular. Aqui no Amazonas, tem uma piada: o político brasileiro é igual ao boto, aparece só à noite, muda de forma e some quando chega a hora de assumir a responsabilidade. Meu avô contava essa e ria até chorar.
      비라: 휴대폰으로 일부를 봤어요. 아마조나스에는 농담이 있어요, 브라질 정치인은 보투와 같아서 밤에만 나타나고 모습을 바꾸고 책임질 때가 오면 사라진대요. 할아버지는 그 얘기를 하며 눈물 나게 웃으셨어요.
@@ -148,8 +148,8 @@
 041. BIRA: Ela vai gostar de saber disso, porque o maior elogio dela é "esse sabe ouvir o rio". Agora, mano, olha o relógio: faltam quarenta minutos, e você ainda não tocou na comida. Come, que a coragem do estômago vem da boca.
      비라: 그 말을 들으면 좋아하실 거예요, 할머니의 최고 칭찬이 "저 사람은 강 소리를 들을 줄 안다"거든요. 이제 형, 시계 봐요, 40분 남았는데 아직 음식에 손도 안 댔어요. 먹어요, 위의 용기는 입에서 나와요.
 
-042. KAIO: Tá bom, tá bom, eu como. Mas se eu fizer feio na casa dele porque estou com sono de tambaqui, o Tadeu vai ter que me tirar de lá com uma desculpa criativa. Combinado? Aliás, a conta é minha, pra não dar o braço a torcer.
-     카이우: 알았어, 알았어, 먹을게. 하지만 탐바키 졸음 때문에 그 집에서 실수하면 타데우가 창의적인 구실로 날 빼내야 해. 알았지? 참고로 계산은 내가 할게, 내 말이 틀렸다고 인정하기 싫으니까.
+042. KAIO: Tá bom, tá bom, eu como. Mas se eu fizer feio na casa dele porque estou com sono de tambaqui, o Tadeu vai ter que me tirar de lá com uma desculpa criativa. Combinado? Aliás, a conta é minha, e eu não vou dar o braço a torcer.
+     카이우: 알았어, 알았어, 먹을게. 하지만 탐바키 졸음 때문에 그 집에서 실수하면 타데우가 창의적인 구실로 날 빼내야 해. 알았지? 참고로 계산은 내가 할게, 양보 안 할 거야.
 
 ### 장면 4 — 마나우스, 아우바루의 강변 저택 현관과 응접실, 15시 (첫 대면)
 043. ODETE: Boa tarde, senhor Mendonça. O doutor Álvaro está esperando na varanda, de frente pro rio. Ele pediu pra eu avisar que o senhor pode deixar o paletó aqui, mas eu entendo se preferir ficar com ele. Aceita um cafezinho ou um suco de cupuaçu?
@@ -179,14 +179,14 @@
 051. ÁLVARO: Você pisa em ovos com delicadeza, rapaz, e eu agradeço. A história pessoal é simples: meu pai media terra para o governo e voltava pobre, e os homens que compravam a terra que ele media ficavam ricos. Aos trinta anos, eu decidi ser o homem que compra.
      아우바루: 자네는 섬세하게 조심조심 말하는군, 고맙네. 개인사는 단순하다네, 아버지는 정부를 위해 땅을 재고 가난하게 돌아왔고 그가 잰 땅을 사는 사람들은 부자가 됐지. 서른 살에 나는 사는 사람이 되기로 했어.
 
-052. KAIO: Uma decisão racional, ao menos do ponto de vista dele, e que explica a Cartografia Norte, a firma que o senhor abriu em noventa e sete. O senhor ainda guarda alguma lembrança dessa época, uma planta, um carimbo, um contrato?
-     카이우: 합리적인 결정이네요, 적어도 그의 관점에서는요, 그리고 1997년에 설립하신 카르토그라피아 노르치를 설명해 주고요. 그 시절의 추억을 아직 간직하고 계십니까, 도면이나 도장, 계약서 같은 거요?
+052. KAIO: Uma decisão racional, ao menos do seu ponto de vista, e que explica a Cartografia Norte, a firma que o senhor abriu em noventa e sete. O senhor ainda guarda alguma lembrança dessa época, uma planta, um carimbo, um contrato?
+     카이우: 합리적인 결정이네요, 적어도 박사님의 관점에서는요, 그리고 1997년에 설립하신 카르토그라피아 노르치를 설명해 주고요. 그 시절의 추억을 아직 간직하고 계십니까, 도면이나 도장, 계약서 같은 거요?
 
 053. ÁLVARO: Uma planta, sim, a primeira de todas. Está emoldurada no escritório, ao lado da foto do meu pai. Olhe, esse rapaz é um tanto discreto: me pergunta de planta, mas não de dinheiro. Você sabe que não dou ponto sem nó, então me diga o que veio buscar.
      아우바루: 도면, 그래, 가장 처음 것이지. 사무실에 아버지 사진 옆에 액자로 걸려 있네. 이 젊은이는 꽤 조심스럽군, 도면은 묻는데 돈은 안 묻고. 내가 계산 없이는 아무것도 안 한다는 걸 알 테니 뭘 얻으러 왔는지 말해 보게.
 
 ### 장면 5 — 마나우스, 아우바루의 서재, 같은 날 15시 40분 (제안과 말실수)
-054. ÁLVARO: Venha, vamos ao escritório, que ali eu penso melhor. Está vendo este globo? É uma peça do século dezenove, que um navegador deixou numa fazenda do Pará. Quem controla o globo controla a conversa. Pode sentar, e vou ao ponto sem rodeio.
+054. ÁLVARO: Venha, vamos ao escritório, que ali eu penso melhor. Está vendo este globo? É uma peça do século dezenove, que um navegador deixou numa fazenda do Pará. Quem controla o globo controla a conversa. Pode sentar, e vou ao ponto sem rodeios.
      아우바루: 가세, 사무실로 가지, 거기서 더 잘 생각하거든. 이 지구본 보이나? 19세기 물건으로 어느 항해가가 파라의 농장에 두고 간 거네. 지구본을 쥔 사람이 대화를 쥐지. 앉게, 돌려 말하지 않고 요점으로 가겠네.
 
 055. KAIO: Eu agradeço a franqueza, doutor. Mas antes de o senhor falar, eu preciso dizer que eu não tenho autoridade para negociar nada. Eu só posso ouvir e levar a minha chefe uma versão fiel do que o senhor disser, sem alterar uma vírgula.
@@ -245,7 +245,7 @@
 
 ### 장면 6 — 마나우스, 저택 앞 골목의 밴 안, 같은 날 16시 20분 (녹음 확인)
 073. TADEU: Kaio, entra aqui, rápido, e fecha a porta que o ar-condicionado já está esfriando o suspense. Eu escutei tudo no fone, e o seu "mortadela" me fez dar um salto, mas depois eu percebi que era só o Álvaro sendo educado demais.
-     타데우: 카이우, 빨리 들어와서 문 닫아, 에어컨이 서스펜스를 벌써 식히고 있어. 이어폰으로 다 들었는데 네 "모르타델라"에 깜짝 놀랐다가 아우바루가 지나치게 정중했던 거란 걸 깨달았어.
+     타데우: 카이우, 빨리 들어와서 문 닫아요, 에어컨이 서스펜스를 벌써 식히고 있어요. 이어폰으로 다 들었는데 형 "모르타델라"에 깜짝 놀랐다가 아우바루가 지나치게 정중했던 거란 걸 깨달았어요.
 
 074. KAIO: Foi de propósito, mas eu quase usei na hora errada. Quando ele ofereceu o apagamento do arquivo do Ícaro, eu senti o sangue subir, e a palavra de saída chegou a ficar na ponta da língua. Mas segurei, porque a conversa ainda não tinha acabado.
      카이우: 일부러 한 거지만 하마터면 엉뚱한 때 쓸 뻔했어. 이카루의 서류철을 지워 주겠다는 말에 피가 솟았고 중단 암호가 혀끝까지 나왔어. 하지만 대화가 아직 안 끝났기에 참았지.
@@ -300,7 +300,7 @@
      카이우: 이카루, 난 화나지 않았어. 주의 깊게 들어 줘, 그 남자가 뭘 약속하든 지워진 서류철 하나가 거짓에 내 서명을 하는 값어치는 없어. 비싼 대가를 치르더라도 옳은 일을 하겠다는 걸 알아 줘.
 
 091. ÍCARO: Cara, eu não quero que você proteja o meu passado às custas do futuro de vocês. O que eu fiz no sul, eu fiz, e vou responder por isso, se tiver que responder. Não decide por mim, mano. Eu aguento o tranco, e a Luíza aguenta mais ainda.
-     이카루: 형, 난 형이 내 과거를 지키려고 형 부부의 미래를 대가로 치르는 걸 원치 않아. 내가 남쪽에서 한 일은 한 일이고 책임져야 하면 질 거야. 나 대신 결정하지 마, 형. 난 충격을 견디고 누나는 더 잘 견뎌.
+     이카루: 매형, 난 매형이 내 과거를 지키려고 두 사람의 미래를 대가로 치르는 걸 원치 않아. 내가 남쪽에서 한 일은 한 일이고 책임져야 하면 질 거야. 나 대신 결정하지 마, 매형. 난 충격을 견디고 누나는 더 잘 견뎌.
 
 092. LUÍZA: Ele tem razão, amor. Eu pedi pra você fazer o que é certo, e eu pedi sabendo que o certo às vezes dói. Mas me promete uma coisa: se a coisa apertar, você liga primeiro pra mim, antes de ligar pra qualquer chefe. Eu sou a sua primeira instância.
      루이자: 그가 맞아, 자기야. 옳은 일을 하라고 했고 옳은 일이 가끔 아프다는 걸 알고 말했어. 하지만 약속해 줘, 상황이 조여 오면 어떤 상사보다 먼저 나한테 전화해. 나는 당신의 1심이야.
@@ -354,14 +354,14 @@
 108. KAIO: Concordo. Marlene, o mandado sai a tempo? Se a assinatura é às oito de quarta, a gente precisa chegar antes, e eu não quero que a única chance seja um sargento educado batendo na porta às sete e meia da manhã.
      카이우: 동의해. 마를레니, 영장이 제시간에 나와요? 서명이 수요일 8시라면 그 전에 도착해야 하고, 유일한 기회가 오전 7시 반에 문을 두드리는 정중한 중사가 되는 건 싫어요.
 
-### 장면 9 — 마나우스, 호텔 옥상 테라스와 네그루 강, 같은 날 22시 (비라와의 대화, 헬레나의 전화)
+### 장면 9 — 마나우스, 호텔 옥상 테라스와 네그루 강, 같은 날 22시 (비라와의 대화, 엘레나의 전화)
 109. BIRA: Posso falar uma coisa, Kaio? Hoje eu vi o homem que quer a terra da minha avó, e ele era gentil. Ele tinha uma voz de professor, e eu percebi que, se eu não soubesse da história, teria gostado dele. Isso me assusta mais que um bandido de cara feia.
      비라: 한 가지 말해도 돼요, 카이우? 오늘 할머니의 땅을 원하는 남자를 봤는데 친절했어요. 교수 같은 목소리였고 사연을 몰랐다면 좋아했을 거란 걸 깨달았어요. 인상 험한 악당보다 그게 더 무서워요.
 
 110. KAIO: Esse é o maior perigo, Bira. O mal que sabe ser simpático convence a gente de que nada está acontecendo. Meu mentor me dizia uma coisa parecida, só que com mais provérbios: "Meu filho, cuidado com o lobo de gravata, que ele pede licença antes de entrar".
      카이우: 그게 가장 큰 위험이야, 비라. 상냥할 줄 아는 악은 아무 일도 일어나지 않는다고 우리를 설득해. 내 멘토도 비슷한 말을 했는데 속담이 더 많았지, "얘야, 넥타이 맨 늑대를 조심해라, 들어가기 전에 양해를 구하니까".
 
-111. BIRA: Seu mentor parece com a minha avó, só que em português do Rio. Eu estou com medo de que ela fique decepcionada comigo se eu não conseguir proteger Tapiraí. Eu sou o único neto que saiu da aldeia e aprendeu a língua dos juízes.
+111. BIRA: Seu mentor se parece com a minha avó, só que em português do Rio. Eu estou com medo de que ela fique decepcionada comigo se eu não conseguir proteger Tapiraí. Eu sou o único neto que saiu da aldeia e aprendeu a língua dos juízes.
      비라: 당신 멘토는 우리 할머니 같네요, 리우 포르투갈어로 말하는 점만 빼고요. 제가 타피라이를 지키지 못하면 할머니가 실망하실까 봐 두려워요. 마을을 떠나 판사들의 말을 배운 유일한 손자가 저니까요.
 
 112. KAIO: Escuta, a sua avó não vai ficar decepcionada, porque ela já fez a parte mais difícil: guardar o papel por vinte e oito anos, sem saber se alguém ia aparecer. Você só está terminando uma conversa que ela começou em noventa e oito.

@@ -34,7 +34,7 @@
      타데우: 가짜 안테나였어. 휴대폰 기지국인 척하는 작은 장비야. 티앙 씨 전화기가 평범한 통신망인 줄 알고 그것과 대화해. 그 장비가 1킬로미터 안에 있어야만 가능해.
 
 004. KAIO: Então não foi um vazamento de dentro. Foi alguém parado perto da casa dele, talvez dentro do carro cinza que o Zé viu na rua.
-     카이우: 그럼 내부 유출이 아니었네. 그의 집 근처에 서 있던 누군가, 어쩌면 제가 본 회색 차 안에 있던 사람이야.
+     카이우: 그럼 내부 유출이 아니었네. 그의 집 근처에 서 있던 누군가, 어쩌면 제 두 히우가 본 회색 차 안에 있던 사람이야.
 
 005. TADEU: É o que eu penso também. Só que o aparelho deles não conseguiu ler nada, porque o telefone novo estava desligado quase o tempo todo, como você ensinou ao Tião.
      타데우: 나도 그렇게 생각해. 하지만 그들의 장비는 아무것도 못 읽었어. 네가 가르친 대로 새 전화기가 거의 계속 꺼져 있었으니까.
@@ -58,9 +58,9 @@
      엘레나: 좋은 생각이야. 그리고 오늘은 다른 중요한 일을 해 줘. 몇 페이지의 안전 사본을 만들어 증거 보관 사슬에 맞게 정확히 보관하는 거야.
 
 012. TADEU: Isso eu sei explicar bem, chefe. É só botar a mão na massa e seguir uma lista, passo por passo. Quem pegou, quando pegou e onde guardou: tudo no papel.
-     타데우: 그건 제가 잘 설명할 수 있어요, 팀장님. 팔 걷고 목록대로 하나씩 하면 돼요. 누가 잡았고 언제 잡았고 어디 보관했는지 전부 서류로요.
+     타데우: 그건 제가 잘 설명할 수 있어요, 팀장님. 팔 걷고 목록대로 하나씩 하면 돼요. 누가 다뤘고 언제 다뤘고 어디 보관했는지 전부 서류로요.
 
-013. HELENA: Então que seja a doutora Marlene a ensinar o Tião, que é o homem da lei aí. Kaio, você só assiste e assina como testemunha. Nada de heroísmo, nó, eu já tenho cabelo branco demais.
+013. HELENA: Então que seja a doutora Marlene a ensinar o Tião, que é a pessoa da lei aí. Kaio, você só assiste e assina como testemunha. Nada de heroísmo, nó, eu já tenho cabelo branco demais.
      엘레나: 그럼 법 전문가인 마를레니 검사님이 티앙 씨에게 가르치게 해. 카이우, 넌 지켜보고 증인으로 서명만 해. 영웅 놀이는 안 돼, 맙소사, 난 이미 흰머리가 너무 많아.
 
 014. KAIO: Certo, chefe. Eu prometo ficar só na minha cadeira, com cara de funcionário entediado.
@@ -125,7 +125,7 @@
      카이우: 이미 펴 놨어요, 검사님. 늘 들어 봤지만 완전한 수업은 들은 적 없어요. 첫날 학생에게 설명하듯 해 주세요.
 
 033. MARLENE: Muito simples: um documento só vale como prova se for possível mostrar o caminho dele. Quem pegou, em que dia, em que hora, onde guardou, e se alguém mexeu. Se o caminho tem um buraco, a defesa entra por ele.
-     마를레니: 아주 간단해요. 서류는 그 경로를 보여 줄 수 있을 때만 증거 가치가 있어요. 누가 언제 잡았고 어디 보관했고 누가 손댔는지. 경로에 구멍이 있으면 변호인이 그리로 들어옵니다.
+     마를레니: 아주 간단해요. 서류는 그 경로를 보여 줄 수 있을 때만 증거 가치가 있어요. 누가 언제 다뤘고 어디 보관했고 누가 손댔는지. 경로에 구멍이 있으면 변호인이 그리로 들어옵니다.
 
 034. KAIO: Entendi. É como a corrente de uma bicicleta: se um elo quebra, a bicicleta não anda mais.
      카이우: 이해했어요. 자전거 체인 같네요. 고리 하나가 끊어지면 자전거가 더 못 가는 거죠.
@@ -174,7 +174,7 @@
 048. KAIO: Entendi, seu Tião. Então eu falo e o senhor só responde com sim ou não, tudo bem? Não precisa dizer nada que os outros possam estranhar.
      카이우: 알겠어요, 티앙 씨. 그럼 제가 말하고 선생님은 예, 아니오로만 답하세요, 괜찮죠? 다른 사람들이 이상하게 여길 말은 안 하셔도 돼요.
 
-049. TIÃO: Sim, claro, pode deixar. Eu faço o relatório de quarta-feira e depois eu te mando o resultado final, assim que a conta fechar.
+049. TIÃO: Sim, claro, pode deixar. Eu faço o relatório de quarta-feira e depois eu mando o resultado final para o senhor, assim que a conta fechar.
      티앙: 네, 물론이죠, 맡겨 두세요. 수요일 보고서를 만들고 계산이 맞으면 최종 결과를 보낼게요.
 
 050. KAIO: Hoje à noite, às oito, o senhor vai à igreja, como se fosse rezar. A doutora Marlene e eu vamos estar lá. O senhor consegue chegar sem ninguém no seu caminho?
@@ -216,7 +216,7 @@
      카이우: 티앙 씨, 그건 아주 중요해요. 시간 20시 12분과 함께 정확히 그 말을 노트에 적을게요. 정확히 쓰도록 천천히 다시 말씀해 주시겠어요?
 
 062. TIÃO: "Aprovar com urgência." Era assim, sempre em letra de forma. Eu achava estranho, mas pensava: quem sou eu para duvidar de um general?
-     티앙: "긴급 승인." 항상 대문자로 그렇게 쓰여 있었어요. 이상하다 싶었지만 제가 어떻게 장군을 의심하나 생각했죠.
+     티앙: "긴급 승인." 항상 또박또박한 인쇄체로 그렇게 쓰여 있었어요. 이상하다 싶었지만 제가 어떻게 장군을 의심하나 생각했죠.
 
 063. MARLENE: Agora vamos fechar o envelope. Eu coloco as páginas, o senhor passa a fita, e nós três assinamos por cima. O seu nome completo, por favor, e a data de hoje.
      마를레니: 이제 봉투를 닫아요. 제가 페이지를 넣고 선생님이 테이프를 붙이고 우리 셋이 위에 서명합니다. 성명 전체와 오늘 날짜를 적어 주세요.
@@ -248,37 +248,37 @@
 ### 장면 6 — 마나우스, 호텔 앞 벤치, 목요일 밤 9시 (어머니와의 전화)
 
 072. NEIDE: Meu filho, você comeu? Eu liguei três vezes e você não atendeu. Aí eu pensei: ou ele está trabalhando, ou está comendo, ou está dormindo, e nos três casos eu fico preocupada.
-     네이지 부인: 아들아, 밥은 먹었니? 세 번 전화했는데 안 받더라. 그래서 일하거나, 먹거나, 자는 중이겠지 했는데 셋 다 걱정되더구나.
+     네이지: 아들아, 밥은 먹었니? 세 번 전화했는데 안 받더라. 그래서 일하거나, 먹거나, 자는 중이겠지 했는데 셋 다 걱정되더구나.
 
 073. KAIO: Oi, mãe, eu estava em uma reunião longa, e o celular ficou no silencioso. Eu jantei sim, peixe com arroz e salada. Tudo saudável, a senhora pode ficar tranquila.
      카이우: 안녕, 엄마. 긴 회의에 있었고 휴대폰이 무음이었어요. 저녁은 먹었어요, 생선이랑 밥이랑 샐러드요. 다 건강식이니까 안심하세요.
 
 074. NEIDE: Que bom. Hoje na igreja a gente rezou pelo povo que viaja a trabalho, e eu lembrei de você. O padre Augusto falou uma coisa bonita: "Verdade dita com amor vale mais que mentira dita com educação".
-     네이지 부인: 다행이네. 오늘 성당에서 일 때문에 여행하는 사람들을 위해 기도했는데 네 생각이 났어. 아우구스투 신부님이 아름다운 말씀을 하셨어. "사랑으로 말한 진실이 예의 바른 거짓보다 낫다."
+     네이지: 다행이네. 오늘 성당에서 일 때문에 여행하는 사람들을 위해 기도했는데 네 생각이 났어. 아우구스투 신부님이 아름다운 말씀을 하셨어. "사랑으로 말한 진실이 예의 바른 거짓보다 낫다."
 
 075. KAIO: Nossa, mãe, que frase. Eu vou guardar essa. Às vezes no meu trabalho a gente precisa ficar calado, mas uma hora a verdade tem que aparecer, né?
      카이우: 와, 엄마, 대단한 말이네요. 새겨 둘게요. 일하다 보면 가끔 입을 다물어야 하지만 언젠가 진실은 드러나야 하잖아요?
 
-076. NEIDE: Claro que sim. A dona Sônia, a vizinha evangélica, também me disse a mesma coisa hoje de manhã, quando a gente se encontrou na padaria. Cada um com a sua Bíblia, mas a mensagem é igual.
-     네이지 부인: 물론이지. 이웃 개신교 신자 소니아 부인도 오늘 아침 빵집에서 만났을 때 똑같은 말을 했어. 각자 자기 성경이지만 메시지는 같단다.
+076. NEIDE: Claro que sim. A dona Marlí, a vizinha evangélica, também me disse a mesma coisa hoje de manhã, quando a gente se encontrou na padaria. Cada um com a sua Bíblia, mas a mensagem é igual.
+     네이지: 물론이지. 이웃 개신교 신자 말리 아주머니도 오늘 아침 빵집에서 만났을 때 똑같은 말을 했어. 각자 자기 성경이지만 메시지는 같단다.
 
 077. KAIO: Isso é muito bonito. E a senhora deixou ela entrar na sua cozinha para provar o seu pudim, ou ainda está com medo de ela copiar a receita?
-     카이우: 정말 아름답네요. 그럼 엄마 부엌에 들여서 푸딩을 맛보게 했어요, 아니면 아직도 레시피를 베낄까 봐 무서워요?
+     카이우: 정말 아름답네요. 그럼 엄마가 그분을 부엌에 들여서 푸딩을 맛보게 하셨어요, 아니면 아직도 레시피를 베낄까 봐 걱정되세요?
 
 078. NEIDE: Ai, meu filho, eu dei uma fatia para ela, e ela disse que estava bom, mas faltava canela. Imagina! Eu fiz esse pudim a vida inteira. Depois a gente fez as pazes, e ela me deu um pedaço do bolo dela.
-     네이지 부인: 아이고, 한 조각 줬더니 맛있지만 계피가 부족하다고 하더라. 세상에! 평생 만든 푸딩인데. 나중엔 화해했고 자기 케이크도 한 조각 줬어.
+     네이지: 아이고, 한 조각 줬더니 맛있지만 계피가 부족하다고 하더라. 세상에! 평생 만든 푸딩인데. 나중엔 화해했고 자기 케이크도 한 조각 줬어.
 
 079. KAIO: Hahaha, que briga santa. E o jogo do fim de semana? O Tijuca joga contra quem, a senhora sabe?
      카이우: 하하, 거룩한 다툼이네요. 주말 경기는요? 치주카는 누구랑 붙는지 아세요?
 
 080. NEIDE: Joga contra o time lá do Norte, e o seu primo Marcelinho acha que a gente ganha. Eu acho que ele está bebendo antes do meio-dia, mas que Deus ouça a boca dele.
-     네이지 부인: 북쪽 팀이랑 한대. 사촌 마르셀리뉴는 우리가 이긴다고 생각해. 정오 전에 술을 마시는 것 같지만 하느님이 그 입을 들어주시길.
+     네이지: 북쪽 팀이랑 한대. 사촌 마르셀리뉴는 우리가 이긴다고 생각해. 정오 전에 술을 마시는 것 같지만 하느님이 그 입을 들어주시길.
 
 081. KAIO: Eu também torço, mãe. Mas se perder de novo, pelo menos a gente se diverte com a resenha. Agora eu preciso dormir, porque amanhã eu acordo cedo, antes das seis.
      카이우: 저도 응원해요, 엄마. 하지만 또 지더라도 적어도 뒷얘기로 재미있게 보내죠. 이제 자야 해요. 내일 6시 전에 일어나거든요.
 
 082. NEIDE: Antes das seis? Meu filho, esse emprego é de funcionário público ou de padeiro? Dorme bem, reza um Pai-Nosso e não esquece o chapéu. Eu te amo muito.
-     네이지 부인: 6시 전에? 얘, 그 일이 공무원이니 제빵사니? 잘 자고 주기도문 한 번 외우고 모자 잊지 마. 정말 사랑한다.
+     네이지: 6시 전에? 얘, 그 일이 공무원이니 제빵사니? 잘 자고 주기도문 한 번 외우고 모자 잊지 마. 정말 사랑한다.
 
 ### 장면 7 — 마나우스, 하숙집 골목과 카이우의 호텔 로비, 목요일 밤 9시 30분 (제의 급보와 니우송 확인)
 
@@ -318,7 +318,7 @@
 ### 장면 8 — 마나우스, 호텔 방, 목요일 밤 10시 (엘레나의 최종 점검, 타데우 합류)
 
 094. HELENA: Kaio, eu li o seu relatório do dia e achei muito bom, nó. Cada hora anotada, cada assinatura registrada. A doutora Marlene me mandou uma mensagem elogiando você, e olha que ela não elogia ninguém.
-     엘레나: 카이우, 오늘 보고서를 읽었는데 아주 좋더구나. 시간마다 기록하고 서명도 전부 남겼어. 마를레니 검사님이 칭찬 메시지를 보냈는데, 아무도 칭찬 안 하는 분이야.
+     엘레나: 카이우, 오늘 보고서를 읽었는데 아주 좋더라. 시간마다 기록하고 서명도 전부 남겼어. 마를레니 검사님이 칭찬 메시지를 보냈는데, 아무도 칭찬 안 하는 분이야.
 
 095. KAIO: Obrigado, chefe. Eu aprendi com a senhora que um bom relatório vale mais que um bom discurso. Mas eu ainda estou preocupado com esses dois carros na rua do Tião.
      카이우: 감사합니다, 팀장님. 좋은 보고서가 좋은 연설보다 낫다고 팀장님께 배웠어요. 하지만 티앙 씨 집 거리의 두 차가 여전히 걱정돼요.
@@ -415,7 +415,7 @@
      카이우: 고마워, 자기야. 이제 끊어야 해. 선불 휴대폰을 잠깐만 켜 놨는데 누가 날 불렀는지 확인하고 싶거든.
 
 125. LUÍZA: Está bem. Um beijo grande. E, Kaio, se você tiver que escolher entre o trabalho e voltar inteiro, escolha voltar. O Brasil tem muita gente para fazer trabalho, mas só tem um Kaio para mim.
-     루이자: 알았어. 큰 입맞춤. 그리고 카이우, 일과 무사 귀환 중 고르라면 귀환을 골라. 브라질에는 일할 사람이 많지만 나한테 카이우는 한 사람뿐이야.
+     루이자: 알았어. 큰 뽀뽀 보내. 그리고 카이우, 일과 무사 귀환 중 고르라면 귀환을 골라. 브라질에는 일할 사람이 많지만 나한테 카이우는 한 사람뿐이야.
 
 126. KAIO: Eu prometo. Boa noite, meu amor. Dorme bem e sonha com algo bom, tipo o Tijuca ganhando por cinco a zero.
      카이우: 약속해. 잘 자, 내 사랑. 푹 자고 좋은 꿈 꿔, 치주카가 5대 0으로 이기는 꿈 같은 거.

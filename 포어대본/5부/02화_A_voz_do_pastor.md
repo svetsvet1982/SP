@@ -25,7 +25,7 @@
 
 ### 장면 1 — 상파울루 호텔 방, 금요일 아침 (타데우가 화상 통화로 접선 신호 규칙을 정해 준다)
 001. TADEU: Bom dia, consultor! Oxente, você está com cara de quem dormiu pouco e pensou muito. Hoje eu não vou falar de aparelho, vou falar de sinal. Na rua, às vezes ninguém pode ligar para ninguém, e aí os objetos e o corpo têm que falar por nós. Você sabe o que é um sinal de contato, visse?
-     타데우: 좋은 아침이에요, 컨설턴트님! 어이쿠, 잠은 적게 자고 생각은 많이 한 얼굴이네요. 오늘은 기기 얘기가 아니라 신호 얘기를 할게요. 거리에서는 아무도 전화를 걸 수 없을 때가 있고, 그럴 땐 물건과 몸이 대신 말해야 해요. 접선 신호가 뭔지 알죠, 아시겠어요?
+     타데우: 좋은 아침이에요, 컨설턴트님! 어이쿠, 잠은 적게 자고 생각은 많이 한 얼굴이네요. 오늘은 기기 얘기가 아니라 신호 얘기를 할게요. 거리에서는 아무도 전화를 걸 수 없을 때가 있고, 그럴 땐 물건과 몸이 대신 말해야 해요. 접선 신호가 뭔지 알죠?
 
 002. KAIO: Sei o básico: é um aviso combinado que parece coisa banal para quem vê e tem significado para quem sabe. Tipo um boné, um jornal na mesa, uma janela aberta. Mas na prática eu sempre esqueço qual era qual.
      카이우: 기본은 알아요. 보는 사람에겐 평범해 보이고 아는 사람에겐 의미가 있는, 미리 약속한 알림이죠. 모자, 탁자 위 신문, 열린 창문 같은 거요. 그런데 실제로는 뭐가 뭐였는지 늘 잊어버려요.
@@ -40,7 +40,7 @@
      타데우: 맞아요. 그리고 위험 신호는 눈에 띄지 않게 보내기 쉬워야 해요. 긴장하면 손이 복잡한 동작을 못 하니까요. 그래서 컨설턴트가 회의실에서 해도 아무도 이상하게 여기지 않을 동작으로 골랐어요.
 
 006. KAIO: Manda a lista, que eu estou ansioso. Mas já aviso: se for coçar o nariz, esquece, porque eu tenho alergia e coço o nariz o dia inteiro. Vai dar falso alarme de hora em hora.
-     카이우: 목록을 보내 줘요, 궁금해 죽겠어요. 그런데 미리 말해 두는데, 코를 긁는 거라면 잊어요. 저는 알레르기가 있어서 하루 종일 코를 긁거든요. 매시간 오경보가 울릴 거예요.
+     카이우: 목록을 보내 줘요, 궁금해 죽겠어요. 그런데 미리 말해 두는데, 코를 긁는 거라면 그건 빼요. 저는 알레르기가 있어서 하루 종일 코를 긁거든요. 매시간 오경보가 울릴 거예요.
 
 007. TADEU: Haha, então o nariz está proibido. A lista é essa. Reconhecimento: você pede um café sem açúcar e deixa a xícara com a asa virada para a esquerda. Tudo limpo: a cortina da janela do hotel fica aberta pela metade, às seis da tarde. Perigo: a cortina fechada por completo e o seu crachá de visitante virado para baixo na mesa.
      타데우: 하하, 그럼 코는 금지네요. 목록은 이래요. 알아보기는 설탕 없는 커피를 시키고 잔 손잡이를 왼쪽으로 돌려 놓는 거예요. 이상 없음은 오후 6시에 호텔 창문 커튼을 반쯤 열어 두는 거고요. 위험은 커튼을 완전히 닫고 방문증을 탁자에 뒤집어 놓는 거예요.
@@ -83,7 +83,7 @@
      레난: 카이우 맞죠? 난 레난이고 도달 보고서를 맡고 있어요. 호자나가 구석 창가 책상을 쓰게 될 거라고 했어요. 오후 햇빛이 화면에 곧바로 들어오니까 조심해요.
 
 020. KAIO: Valeu, Renan. Eu sou meio vampiro, então não me importo com o sol. Me explica uma coisa, só pra eu me situar: como vocês acompanham por onde uma mensagem viaja, quando ela passa de grupo em grupo?
-     카이우: 고마워요, 레난. 난 좀 밤피루라 햇빛은 신경 안 써요. 하나만 설명해 줘요, 감 잡으려고요. 메시지가 단체방에서 단체방으로 넘어갈 때 어떻게 경로를 따라가요?
+     카이우: 고마워요, 레난. 난 좀 뱀파이어라 햇빛은 신경 안 써요. 하나만 설명해 줘요, 감 잡으려고요. 메시지가 단체방에서 단체방으로 넘어갈 때 어떻게 경로를 따라가요?
 
 021. RENAN: A gente não acompanha tudo, porque as mensagens privadas são criptografadas. O que a gente faz é entrar em grupos abertos, desses que qualquer um entra com um link, e ver quando uma frase aparece pela primeira vez e quando ela explode.
      레난: 전부는 못 따라가요, 개인 메시지는 암호화돼 있으니까요. 우리는 링크만 있으면 누구나 들어올 수 있는 공개 단체방에 들어가서 어떤 문장이 처음 나타난 때와 폭발하는 때를 봐요.
@@ -118,18 +118,18 @@
 031. RENAN: Hum, nunca tinha pensado por esse lado. A gente sempre olhava só o número de repasses e esquecia de olhar quando e por quê. Você é bom, Caio. A Rosana tinha razão.
      레난: 음, 그런 쪽으로는 생각 못 해 봤어요. 우린 늘 재전송 수만 보고 언제, 왜는 안 봤죠. 당신 잘하네요, 카이우. 호자나 말이 맞았어요.
 
-032. KAIO: Eu só faço perguntas chatas, Renan. Se o senhor puder, me ajuda a conseguir uma conversa com o pastor, porque eu acho que ele pagou o pato por um erro que não foi dele.
+032. KAIO: Eu só faço perguntas chatas, Renan. Se você puder, me ajuda a conseguir uma conversa com o pastor, porque eu acho que ele pagou o pato por um erro que não foi dele.
      카이우: 저는 지루한 질문만 해요, 레난. 가능하면 목사님과 대화할 수 있게 도와줘요. 그분이 자기 잘못이 아닌 일로 대신 벌을 받았다고 생각하거든요.
 
 ### 장면 3 — 동네 바, 토요일 저녁 (축구 중계를 보며 두두와 동료들이 논쟁하고 정치 농담을 한다)
 033. SEU VALDO: Boa noite, galera! Hoje é jogo grande, então o chope é por conta da casa na primeira rodada, e a briga é por conta de vocês. Só peço uma coisa: nada de quebrar cadeira, que a última eu ainda estou pagando.
-     세우 바우두: 안녕들 하세요! 오늘은 큰 경기라서 첫 잔은 가게에서 대접하고 싸움은 여러분 몫입니다. 한 가지만 부탁해요. 의자는 부수지 말아요, 지난번 것도 아직 갚는 중이니까요.
+     세우 발두: 안녕들 하세요! 오늘은 큰 경기라서 첫 잔은 가게에서 대접하고 싸움은 여러분 몫입니다. 한 가지만 부탁해요. 의자는 부수지 말아요, 지난번 것도 아직 갚는 중이니까요.
 
 034. DUDU: Seu Valdo, o senhor é o único político honesto que eu conheço, porque promete pouco e entrega o chope. Caio, senta aqui do meu lado, que eu quero te apresentar a minha maldição: sou torcedor de um time que nunca decide nada na hora certa.
-     두두: 발두 씨, 당신은 제가 아는 유일하게 정직한 정치인이에요. 적게 약속하고 맥주는 내놓으니까요. 카이우, 내 옆에 앉아요. 내 저주를 소개할게요. 결정적인 순간에 한 번도 결정하지 못하는 팀의 팬이라는 거요.
+     두두: 발두 아저씨는 제가 아는 유일하게 정직한 정치인이에요. 적게 약속하고 맥주는 내놓으니까요. 카이우, 내 옆에 앉아요. 내 저주를 소개할게요. 결정적인 순간에 한 번도 결정하지 못하는 팀의 팬이라는 거요.
 
 035. KAIO: Aqui eu já me sinto em casa. O meu time, o Azulão da Tijuca, está jogando agora contra uma equipe que não vou nomear por respeito, e eu vou assistir aqui a parte do segundo tempo, se o Seu Valdo deixar mudar o canal.
-     카이우: 여기서 벌써 내 집처럼 느껴져요. 제 팀인 투카의 아줄랑이 지금 경기 중인데 상대는 예의상 이름을 안 부를게요. 발두 씨가 채널 바꾸게 해 주면 후반전을 여기서 볼래요.
+     카이우: 여기서 벌써 내 집처럼 느껴져요. 제 팀인 치주카의 아줄랑이 지금 경기 중인데 상대는 예의상 이름을 안 부를게요. 발두 씨가 채널 바꾸게 해 주면 후반전을 여기서 볼래요.
 
 036. RENAN: Eu aviso que ninguém muda de canal no sábado de jogo grande. Mas a gente pode dividir a tela: metade do jogo grande e metade do seu Azulão. Assim ninguém sofre sozinho e todo mundo sofre junto.
      레난: 큰 경기 하는 토요일에는 아무도 채널 안 바꿔요. 하지만 화면을 나눌 수는 있어요. 절반은 큰 경기, 절반은 당신의 아줄랑. 그러면 아무도 혼자 괴로워하지 않고 모두 함께 괴로워하죠.
@@ -218,22 +218,22 @@
      엘리아스: 가슴이 찢어지는 일이죠. 악은 험상궂은 얼굴로 오는 줄 알았지, 성경 구절이 든 아침 인사로 올 줄은 몰랐어요. 그날부터 의심이 들어 찜찜하고, 휴대폰을 의심 없이 볼 수가 없어요.
 
 064. KAIO: É normal. Mas eu gostaria de pedir uma coisa ao senhor, sem pressa e sem obrigação: se puder, guarde as mensagens desse número, sem apagar nenhuma. Não mostre pra ninguém e não responda, só guarde.
-     카이우: 정상입니다. 하지만 서두르지도, 의무도 아니니 하나만 부탁드립니다. 가능하면 그 번호의 메시지를 하나도 지우지 말고 보관해 주세요. 아무에게도 보여 주지 말고 답장도 하지 말고 그냥 보관만요.
+     카이우: 정상입니다. 하지만 서두르실 필요도 의무도 아니니 하나만 부탁드립니다. 가능하면 그 번호의 메시지를 하나도 지우지 말고 보관해 주세요. 아무에게도 보여 주지 말고 답장도 하지 말고 그냥 보관만요.
 
 065. ELIAS: Guardar, sim. Mas por que o senhor, um consultor de comunicação, está me pedindo isso? Eu não nasci ontem, meu filho. Eu já pastoreei tempo suficiente para saber quando alguém está me contando só uma parte da história.
      엘리아스: 보관하죠. 그런데 커뮤니케이션 컨설턴트인 당신이 왜 이걸 부탁하는 거요? 나는 어제 태어나지 않았어요, 젊은이. 오래 목회해서 누가 이야기의 일부만 말하는지 알아봅니다.
 
 066. KAIO: Tem razão, pastor, e eu não vou fingir que o senhor é bobo. Digo o que posso: eu estou aqui porque alguém está usando a boa-fé da sua comunidade para fazer um mal maior. Se eu puder ajudar a descobrir quem, o senhor e a sua igreja saem protegidos.
-     카이우: 맞습니다, 목사님. 목사님이 어리석은 척하지 않겠습니다. 말할 수 있는 건 이겁니다. 누군가 이 공동체의 선의를 이용해 더 큰 해를 끼치고 있고, 제가 그게 누군지 밝히는 걸 도울 수 있으면 목사님과 교회는 보호받습니다.
+     카이우: 맞습니다, 목사님. 목사님을 어리석은 사람 취급하지 않겠습니다. 말할 수 있는 건 이겁니다. 누군가 이 공동체의 선의를 이용해 더 큰 해를 끼치고 있고, 제가 그게 누군지 밝히는 걸 도울 수 있으면 목사님과 교회는 보호받습니다.
 
 067. ELIAS: Isso eu posso aceitar. Eu respeito quem fala claro, mesmo quando não fala tudo. Vou guardar as mensagens, e se aparecer outra, eu aviso o senhor. Mas me prometa uma coisa: a minha igreja não vai ser usada como bode expiatório.
      엘리아스: 그건 받아들일 수 있어요. 전부는 아니어도 분명하게 말하는 사람을 존중합니다. 메시지는 보관하고 또 오면 알리겠소. 하지만 하나 약속해 줘요. 내 교회를 희생양으로 쓰지 않겠다고요.
 
-068. KAIO: Prometo, pastor. Eu não deixo ninguém pagar o pato por quem enganou. Se a campanha tentar jogar a culpa no senhor, eu falo antes. E se o senhor receber qualquer coisa estranha, ligue para este número, que é um e-mail do Caio Medeiros.
+068. KAIO: Prometo, pastor. Eu não deixo ninguém pagar o pato por quem enganou. Se a campanha tentar jogar a culpa no senhor, eu falo antes. E se o senhor receber qualquer coisa estranha, escreva para este endereço, que é um e-mail do Caio Medeiros.
      카이우: 약속합니다, 목사님. 속인 사람 대신 누구도 벌 받게 두지 않을 거예요. 캠프가 목사님께 책임을 떠넘기려 하면 제가 먼저 말하겠습니다. 그리고 이상한 걸 받으시면 카이우 메데이루스의 이메일로 연락하세요.
 
 069. ELIAS: Boa. E, meu filho, uma coisa mais, de coração: quem anda assim, com um segredo nas costas, deve ter sono ruim. Se o senhor precisar de uma oração, de um café ou de um ombro, a porta desta igreja está aberta. Sem pergunta e sem condição.
-     엘리아스: 좋아요. 그리고 하나 더, 진심으로 말하는데, 이렇게 등에 비밀을 지고 다니는 사람은 잠이 나쁠 겁니다. 기도나 커피나 어깨가 필요하면 이 교회 문은 열려 있어요. 묻지도 조건도 없이요.
+     엘리아스: 좋아요. 그리고 하나 더, 진심으로 말하는데, 이렇게 등에 비밀을 지고 다니는 사람은 잠을 설칠 겁니다. 기도나 커피나 어깨가 필요하면 이 교회 문은 열려 있어요. 묻지도 조건도 없이요.
 
 070. KAIO: Obrigado, pastor. Eu vou me lembrar disso. A minha mãe diria que o senhor é uma bênção e mandaria um bolo de milho. Mas eu volto aqui, prometo, mesmo sem motivo de trabalho.
      카이우: 감사합니다, 목사님. 기억하겠습니다. 어머니라면 목사님을 축복이라고 하며 옥수수 케이크를 보냈을 거예요. 하지만 일과 상관없이도 다시 오겠다고 약속합니다.
@@ -252,7 +252,7 @@
      카이우: 저는 반대라고 봐요. 체로 해를 가리는 건 사건이 없었던 척하는 거죠. 에이토르가 교회에 가서 과장 없이 "목사님과 저는 같은 거짓말의 피해자였습니다"라고 하면 뉴스가 달라져요. 거짓말이 두 사람이 함께 맞서는 문제가 됩니다.
 
 075. ROSANA: Hum. É uma ideia ousada. Se der errado, vai parecer que a gente está usando um pastor para se limpar. Se der certo, a gente ganha dois mil votos de gente que estava com raiva e agora ficou comovida.
-     호자나: 음. 대담한 생각이네요. 잘못되면 우리가 목사를 이용해 우리를 닦는 걸로 보일 거예요. 잘되면 화났다가 감동한 사람들의 표 2천 장을 얻고요.
+     호자나: 음. 대담한 생각이네요. 잘못되면 우리가 목사를 이용해 이미지를 세탁하는 걸로 보일 거예요. 잘되면 화났다가 감동한 사람들의 표 2천 장을 얻고요.
 
 076. KAIO: Eu entendo o cálculo, mas não trato isso como cálculo. Essas pessoas não são votos, são pessoas. Se a campanha entra na igreja de olho só no voto, o pastor sente, e a comunidade sente. Gente de fé percebe quando é usada.
      카이우: 계산은 이해하지만 이걸 계산으로 보진 않아요. 이 사람들은 표가 아니라 사람이에요. 캠프가 표만 노리고 교회에 들어가면 목사님이 느끼고 공동체가 느껴요. 신앙 있는 사람들은 이용당할 때 알아요.
@@ -261,7 +261,7 @@
      호자나: 좋아요, 일부 설득당했어요. 취소하진 않겠어요. 하지만 방문 대본을 준비해 줘요, 최대한 인간적으로요. 구호도, 관중 환심 사기도 없이 그냥 솔직한 대화로요.
 
 078. KAIO: Prepara comigo, então. Eu escrevo uma página, você corta o que for exagero, e o Heitor lê duas vezes antes. Se ele tropeçar numa frase, a gente troca a frase, porque ele não pode parecer ator.
-     카이우: 그럼 같이 준비해요. 제가 한 장을 쓰고 과한 건 호자나가 자르고, 에이토르가 전에 두 번 읽어 보는 거예요. 한 문장에서 걸리면 문장을 바꿔요. 배우처럼 보이면 안 되니까요.
+     카이우: 그럼 같이 준비해요. 제가 한 장을 쓰고 과한 건 호자나가 자르고, 에이토르가 미리 두 번 읽어 보는 거예요. 한 문장에서 걸리면 문장을 바꿔요. 배우처럼 보이면 안 되니까요.
 
 079. ROSANA: Pelo menos você sabe a diferença entre ator e candidato. A maioria dos meus assessores acha que são a mesma coisa. Aliás, eu quero te perguntar uma coisa meio pessoal: por que você largou a vida de consultor tradicional pra vir pra um trabalho como esse?
      호자나: 최소한 배우와 후보의 차이는 아네요. 내 보좌관 대부분은 같은 거라고 생각해요. 그런데 좀 개인적인 질문을 하고 싶어요. 왜 전통적인 컨설턴트 일을 접고 이런 일을 하러 왔어요?
@@ -304,7 +304,7 @@
      카이우: 좋아. 주제를 바꿔서, 오늘 바에서 내 팀이 후반 52분 자책골로 2대 1로 지는 걸 봤어. 울지 마, 타데우. 내가 우리 둘 몫을 이미 울었으니까.
 
 092. TADEU: Meu Deus, o Azulão da Tijuca de novo. Você devia mudar de time, mas eu sei que não vai. Torcedor é que nem político: promete que vai mudar, e aí, na eleição seguinte, continua no mesmo lugar.
-     타데우: 맙소사, 또 투카의 아줄랑이군요. 팀을 바꿔야 하지만 안 바꿀 거 알아요. 팬은 정치인 같아요. 바꾼다고 약속하고 다음 선거에서도 같은 자리에 있죠.
+     타데우: 맙소사, 또 치주카의 아줄랑이군요. 팀을 바꿔야 하지만 안 바꿀 거 알아요. 팬은 정치인 같아요. 바꾼다고 약속하고 다음 선거에서도 같은 자리에 있죠.
 
 093. KAIO: Falou o homem do Recife que ainda torce para um time de rodada passada. Mas vamos voltar ao sério. Tem mais uma coisa que eu queria te dizer, e é sobre o Dudu: ele recebeu uma oferta de pagamento alto para falar mal de alguém, e guardou a mensagem.
      카이우: 지난 라운드 팀을 아직도 응원하는 헤시피 사람이 하는 말이군. 진지한 얘기로 돌아가자. 두두에 대해 할 말이 하나 더 있어. 누군가를 욕해 주는 대가로 높은 보수를 제안받았고, 그 메시지를 보관해 뒀어.
@@ -359,10 +359,10 @@
      두두: 안에서 그 말을 쓰는 사람은 못 들었어요, 적어도 이상한 방식으로는요. 하지만 물어보기가 무서웠어요. 물으면 내가 겁먹은 게 눈에 띌 것 같았거든요.
 
 110. KAIO: Fez bem. Por enquanto, não conte isso a ninguém, nem à Rosana, que eu cuido de ver o momento certo de falar com ela. Quando o assunto for sensível, o primeiro erro costuma ser contar para o amigo errado.
-     카이우: 잘했어요. 일단은 호자나에게도 아무에게 말하지 마요. 그녀에게 말할 적절한 때는 제가 볼게요. 민감한 사안에서 첫 실수는 보통 잘못된 친구에게 말하는 거예요.
+     카이우: 잘했어요. 일단은 호자나에게도 아무한테도 말하지 마요. 그녀에게 말할 적절한 때는 제가 볼게요. 민감한 사안에서 첫 실수는 보통 잘못된 친구에게 말하는 거예요.
 
-111. DUDU: Pode deixar, eu sou um túmulo. Mas, ó, Caio: se isso for sério, eu quero ajudar. Não quero que usem a minha cara nem a minha fama para fazer coisa ruim. Quando eu me levantar hoje, eu quero ter dado a volta por cima, entende?
-     두두: 걱정 마요, 난 무덤이에요. 그런데 카이우, 이게 심각하다면 돕고 싶어요. 내 얼굴과 유명세를 나쁜 일에 쓰게 놔두고 싶지 않아요. 오늘 일어나서 내가 역경을 딛고 일어섰다고 느끼고 싶어요, 알겠어요?
+111. DUDU: Pode deixar, eu sou um túmulo. Mas, ó, Caio: se isso for sério, eu quero ajudar. Não quero que usem a minha cara nem a minha fama para fazer coisa ruim. Quando eu for dormir hoje, eu quero sentir que dei a volta por cima, entende?
+     두두: 걱정 마요, 난 무덤이에요. 그런데 카이우, 이게 심각하다면 돕고 싶어요. 내 얼굴과 유명세를 나쁜 일에 쓰게 놔두고 싶지 않아요. 오늘 잠들 때 내가 역경을 딛고 일어섰다고 느끼고 싶어요, 알겠어요?
 
 112. KAIO: Entendo muito bem. E só pra você saber: não precisa mudar quem você é pra me ajudar. Continua gravando os vídeos, fazendo piada e dormindo às duas da tarde. A única coisa que eu peço é que me avise se qualquer mensagem parecida chegar de novo.
      카이우: 아주 잘 이해해요. 그리고 알아 둬요. 날 도우려고 당신이 변할 필요는 없어요. 계속 영상을 찍고 농담하고 오후 2시에 자요. 부탁은 비슷한 메시지가 또 오면 알려 달라는 것뿐이에요.
@@ -381,7 +381,7 @@
      카이우: 누군가 카이우를 확인했군요. 그러니 캠프 안이나 가까이에 날 못 믿는 사람이 있다는 거네요. 모두를 의심한다고 말한 호자나일 수도, 다른 누군가일 수도 있어요.
 
 117. HELENA: Pode ser. E a consulta foi feita pelo computador de uma lan house, perto da estação de metrô da Sé, o que significa que quem consultou não queria ser identificado. Gente que não confia em você pergunta de dentro do escritório. Gente que quer te estudar pergunta de longe.
-     엘레나: 그럴 수 있어요. 그리고 조회는 세 역 근처 PC방 컴퓨터로 이뤄졌어요. 조회한 사람이 신원이 드러나길 원치 않았다는 뜻이죠. 당신을 못 믿는 사람은 사무실 안에서 물어봐요. 당신을 연구하려는 사람은 멀리서 물어봐요.
+     엘레나: 그럴 수 있어요. 그리고 조회는 세 지하철역 근처 PC방 컴퓨터로 이뤄졌어요. 조회한 사람이 신원이 드러나길 원치 않았다는 뜻이죠. 당신을 못 믿는 사람은 사무실 안에서 물어봐요. 당신을 연구하려는 사람은 멀리서 물어봐요.
 
 118. KAIO: Isso me dá um arrepio. Alguém que sabe que eu sou novo e quer ver se a minha história fecha. A boa notícia é que a cobertura passou no primeiro teste, porque o cadastro está limpo e tem clientes verdadeiros que confirmam.
      카이우: 소름 돋네요. 내가 신입이라는 걸 알고 내 이야기가 맞는지 보려는 사람이 있다는 거죠. 좋은 소식은 위장이 첫 시험을 통과했다는 거예요. 등록 정보가 깨끗하고 확인해 줄 진짜 고객들이 있으니까요.
@@ -396,7 +396,7 @@
      엘레나: 그럼 네 사람이네요. 목사님이 교회 누군가에게 말했다면 더 많고요. 목록이 길고 난 긴 목록을 싫어해요. 잘 들어요. 내일부터 데이터실 출근 시간을 바꾸고, 목사 얘기는 깨끗한 기기로도 누구에게도 하지 마요.
 
 122. KAIO: Entendido. Eu vou entrar na sala duas horas mais tarde, e vou trocar o caminho do hotel até a campanha. Também vou anotar quem chega perto da minha mesa e quem pergunta pelo meu "currículo".
-     카이우: 알겠습니다. 방에 두 시간 늦게 들어가고 호텔에서 캠프까지 가는 길도 바꾸겠습니다. 책상 가까이 오는 사람과 제 "이력서"를 묻는 사람도 적어 두겠습니다.
+     카이우: 알겠습니다. 데이터실에 두 시간 늦게 들어가고 호텔에서 캠프까지 가는 길도 바꾸겠습니다. 책상 가까이 오는 사람과 제 "이력서"를 묻는 사람도 적어 두겠습니다.
 
 123. HELENA: Muito bem. E, Kaio, tem uma segunda notícia, que eu guardei para o fim porque não sei como te dizer sem estragar a sua noite. O Tadeu cruzou o número do pastor com o cadastro da operadora, e a linha está no nome de uma pessoa que morreu há dois anos.
      엘레나: 아주 좋아요. 그리고 카이우, 두 번째 소식이 있는데 당신의 밤을 망치지 않고 전할 방법을 몰라서 마지막에 남겨 뒀어요. 타데우가 목사의 번호를 통신사 가입 정보와 대조했는데, 회선이 2년 전에 죽은 사람 명의로 돼 있어요.
@@ -423,7 +423,7 @@
      카이우: 불 끌게요. 번호판은 7, 8, 4로 끝나고 글자는 못 봤어요. 엘레나, 저 차가 저 때문에 와 있다면 제가 어느 호텔에 묵는지 누가 알았죠?
 
 131. HELENA: A campanha, porque a reserva foi feita pelo departamento de eventos deles, a pedido da Rosana. Por isso eu te disse para mudar o caminho e o horário. Eu não sei ainda se é ameaça ou curiosidade, mas vamos tratar como ameaça até provar o contrário.
-     엘레나: 캠프예요. 호자나의 요청으로 그쪽 행사 부서가 예약했으니까요. 그래서 경로와 시간을 바꾸라고 한 거고요. 위협인지 호기심인지는 아직 모르지만 반증되기 전까지는 위협으로 다뤄요.
+     엘레나: 캠프예요. 호자나의 요청으로 그쪽 행사 부서가 예약했으니까요. 그래서 경로와 시간을 바꾸라고 한 거고요. 위협인지 호기심인지는 아직 모르지만 아니라고 입증되기 전까지는 위협으로 다뤄요.
 
 132. KAIO: Entendido. Vou ficar no quarto, com o aparelho desligado, até o Tadeu me dar o sinal. E se isso for só um motorista de aplicativo esperando passageiro, eu juro que vou rir da minha própria cara amanhã no café da manhã.
      카이우: 알겠어요. 타데우가 신호를 줄 때까지 기기를 끄고 방에 있을게요. 만약 그냥 승객을 기다리는 앱 택시 기사라면, 내일 조식 때 제 얼굴을 보며 웃을 거라고 맹세합니다.

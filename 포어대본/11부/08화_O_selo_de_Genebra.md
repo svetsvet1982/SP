@@ -61,13 +61,13 @@
      루이자: 아, 그리고 이카루가 자기 팀이 또 졌고 조의는 차가운 맥주 형태로만 받는다고 전해 달래. 제네바에선 초콜릿밖에 못 찾을 거라고 했어.
 
 012. KAIO: Diz pra ele que eu levo uma barra de chocolate com recheio de licor, e que ele chore sozinho, que o Azulão da Tijuca também já me fez passar por coisa pior.
-     카이우: 전해 줘, 리큐어 든 초콜릿 바를 가져가겠다고, 혼자 울라고. 투카의 아줄랑도 나한테 더 심한 일을 겪게 했다고.
+     카이우: 전해 줘, 리큐어 든 초콜릿 바를 가져가겠다고, 혼자 울라고. 치주카의 아줄랑도 나한테 더 심한 일을 겪게 했다고.
 
 
 ### 장면 2 — 호텔 객실, 오전 (엘레나의 보안 통화 브리핑)
 
 013. HELENA: Kaio, vamos direto ao ponto, uai. Você está na Suíça em caráter de observador, e isso significa que não tem autoridade nenhuma pra pedir documento a ninguém. Quem pede é o promotor suíço, e ele só recebe o nosso pedido amanhã.
-     엘레나: 카이우, 바로 본론으로 가자, 우아이. 너는 옵서버 신분으로 스위스에 있고, 그건 누구에게도 서류를 요구할 권한이 없다는 뜻이야. 요청은 스위스 검사가 하는데, 우리 요청서는 내일에야 받아.
+     엘레나: 카이우, 바로 본론으로 가자고. 너는 옵서버 신분으로 스위스에 있고, 그건 누구에게도 서류를 요구할 권한이 없다는 뜻이야. 요청은 스위스 검사가 하는데, 우리 요청서는 내일에야 받아.
 
 014. KAIO: Eu sei, Helena. Mas o doutor Keller me procurou por conta própria, depois do contêiner de Manaus. Ele deixou recado no hotel dizendo que tem material "que um observador gostaria de ver".
      카이우: 알아요, 엘레나. 하지만 켈러 박사가 마나우스 컨테이너 사건 뒤에 스스로 저를 찾아왔어요. 호텔에 "옵서버가 보고 싶어 할 자료가 있다"고 메모를 남겼고요.
@@ -130,7 +130,7 @@
      카이우: 하하하, 그럼 브라질의 핵심을 배우셨네요. 라세르다는 저녁 자리에 가서 두 시간을 기다리고 뢰스티를 혼자 먹은 뒤 하루 유명세로 은퇴했어요. 저는 카리오카고, 우리에게 시간은 우아한 제안이에요. 사전 통보도 없이 받아 주셔서 감사합니다, 박사님.
 
 033. KELLER: Foi o senhor quem aceitou o meu convite, o que eu valorizo muito. Vou pôr as cartas na mesa logo: o meu banco administrou, durante dois anos, contas de uma entidade chamada Fundação Rio Claro.
-     켈러: 제 초대를 받아 주신 분은 당신이고, 저는 그걸 매우 높이 평가합니다. 바로 카드를 테이블에 올리겠습니다. 우리 은행은 2년간 히우 클라루 재단이라는 단체의 계좌를 관리했어요.
+     켈러: 제 초대를 받아 주신 분은 당신이고, 저는 그걸 매우 높이 평가합니다. 바로 속내를 털어놓겠습니다. 우리 은행은 2년간 히우 클라루 재단이라는 단체의 계좌를 관리했어요.
 
 034. KAIO: Eu conheço o nome, doutor. Ele apareceu num terminal de Manaus, num contêiner que declarava oito toneladas de peixe e pesava quase quinze. Foi por isso que eu vim.
      카이우: 그 이름은 압니다, 박사님. 신고 8톤인데 실제 거의 15톤이던 컨테이너와 함께 마나우스의 터미널에서 나왔어요. 그래서 제가 온 겁니다.
@@ -320,14 +320,14 @@
 092. KELLER: Perfeito, é o que eu esperava. Dois dias atrás, o doutor Ferraz me ligou. Ele disse que "o cliente" está disposto a encerrar todas as pendências de forma "ordenada e discreta", e que o senhor, em especial, é uma pessoa com quem ele gostaria de conversar.
      켈러: 좋습니다, 예상했던 대로예요. 이틀 전 페하스 박사가 제게 전화했습니다. "고객"이 모든 현안을 "질서 있고 은밀하게" 종결할 용의가 있고, 특히 당신과 이야기하고 싶어 한다고 했어요.
 
-093. KELLER: Antes de seguirmos, só uma pergunta de cortesia: o senhor tem alguma restrição para comer? Mais tarde, quando terminarmos a leitura, vou sugerir um almoço, e prefiro não oferecer fondue a um vegetariano.
-     켈러: 계속하기 전에 예의상 하나만 묻겠습니다. 음식 제한이 있으십니까? 열람이 끝나면 점심을 제안할 텐데, 채식주의자에게 퐁뒤를 권하고 싶진 않아서요.
+093. KELLER: Antes de seguirmos, só uma pergunta de cortesia: o senhor tem alguma restrição para comer? Mais tarde, quando terminarmos a leitura, vou sugerir um jantar, e prefiro não oferecer fondue a um vegetariano.
+     켈러: 계속하기 전에 예의상 하나만 묻겠습니다. 음식 제한이 있으십니까? 열람이 끝나면 저녁을 제안할 텐데, 채식주의자에게 퐁뒤를 권하고 싶진 않아서요.
 
 094. KAIO: Nenhuma, doutor. O único limite que eu tenho é a quantidade, que no meu caso depende de quanto tempo o cozinheiro me deixar falar sem a minha mãe ligar.
      카이우: 없습니다, 박사님. 제 유일한 한계는 양인데, 어머니 전화가 없는 동안 요리사가 저를 얼마나 말하게 두느냐에 달렸죠.
 
-095. KAIO: Comigo? Eu sou um funcionário de nível médio. Por que um homem que movimenta contêineres e fundações se interessaria por mim?
-     카이우: 저요? 저는 중간급 직원입니다. 컨테이너와 재단을 움직이는 사람이 왜 저한테 관심을 갖는 겁니까?
+095. KAIO: Voltando ao que o senhor disse, doutor: comigo? Eu sou um funcionário de nível médio. Por que um homem que movimenta contêineres e fundações se interessaria por mim?
+     카이우: 아까 하신 말씀으로 돌아가서, 저 말입니까? 저는 중간급 직원입니다. 컨테이너와 재단을 움직이는 사람이 왜 저한테 관심을 갖는 겁니까?
 
 096. KELLER: Porque o senhor esteve em Manaus, e em Genebra, e na semana passada o nome "Mendonça" apareceu em três e-mails de pessoas que se preocupam. Eles sabem mais sobre o senhor do que eu gostaria de admitir.
      켈러: 당신이 마나우스에도 제네바에도 있었고, 지난주 걱정 많은 사람들의 이메일 세 통에 "멘돈사"라는 이름이 나왔기 때문입니다. 그들은 제가 인정하고 싶은 것보다 당신에 대해 더 많이 압니다.
@@ -369,7 +369,7 @@
 ### 장면 8 — 호텔 로비 바, 저녁 (엘레나의 통화)
 
 108. HELENA: Kaio, eu li o seu resumo duas vezes, uai. Três extratos verdadeiros, dois falsos, uma apostila com número emprestado, um advogado com servidor em Malta e uma oferta disfarçada de acordo. Nó, é muito trem pra um dia só.
-     엘레나: 카이우, 네 요약을 두 번 읽었어, 우아이. 진짜 명세서 셋, 가짜 둘, 번호를 빌려 온 아포스티유, 몰타 서버를 쓰는 변호사, 합의로 위장한 제안. 어머, 하루치로는 너무 많은 거야.
+     엘레나: 카이우, 네 요약을 두 번 읽었어. 진짜 명세서 셋, 가짜 둘, 번호를 빌려 온 아포스티유, 몰타 서버를 쓰는 변호사, 합의로 위장한 제안. 어머, 하루치로는 너무 많은 거야.
 
 109. KAIO: É verdade, e eu sei que parece muito. Mas eu quero que a senhora saiba que eu não vou aceitar nenhum acordo com silêncio. A verdade tem que sair inteira, mesmo que tarde.
      카이우: 맞아요, 많아 보인다는 거 압니다. 하지만 침묵을 조건으로 한 어떤 합의도 받지 않을 거라는 걸 아시길 바랍니다. 늦더라도 진실은 온전히 나와야 해요.
@@ -392,7 +392,7 @@
 115. KAIO: Eu também. Helena, eu preciso de uma decisão sua: eu vou a Zurique amanhã procurar o doutor Aebischer, com apoio do promotor suíço, ou eu fico em Genebra esperando o pedido formal?
      카이우: 저도요. 엘레나, 팀장님의 결정이 필요합니다. 내일 스위스 검사의 지원을 받아 에비셰르 박사를 찾으러 취리히에 가나요, 아니면 정식 요청을 기다리며 제네바에 있나요?
 
-116. HELENA: Eu entendi a pergunta, mas a decisão não é só minha. Preciso falar com o diretor e com o Itamaraty, porque você em solo suíço, mesmo como observador, é questão diplomática. Dê-me uma hora.
+116. HELENA: Eu entendi a pergunta, mas a decisão não é só minha. Preciso falar com o diretor e com o Itamaraty, porque você em solo suíço, mesmo como observador, é questão diplomática. Me dá uma hora.
      엘레나: 질문은 이해했지만 결정은 나 혼자 하는 게 아니야. 국장과 외교부와 얘기해야 해. 스위스 땅에서 네 존재는 옵서버라도 외교 문제거든. 한 시간만 줘.
 
 117. KAIO: Uma hora é perfeito. Enquanto isso eu vou jantar alguma coisa quente, porque o frio daqui entra pelo sapato e vai direto pra decisão.
@@ -434,7 +434,7 @@
 128. LUÍZA: Hahaha, vou dar essa resposta como cola na próxima prova. Boa noite, Kaio. Dorme bem, e sonha com um fondue sem ninguém querendo te comprar.
      루이자: 하하하, 다음 시험에 그 답을 커닝 페이퍼로 쓸게. 잘 자, 카이우. 푹 자고, 아무도 널 사려 하지 않는 퐁뒤 꿈을 꿔.
 
-129. SOFIA: Desculpe incomodar, senhor Mendonça. O recepcionista do seu hotel me ligou, porque o senhor não atendeu o quarto. Chegou um envelope pra o senhor, entregue em mãos por um mensageiro que não quis se identificar.
+129. SOFIA: Desculpe incomodar, senhor Mendonça. O recepcionista do seu hotel me ligou, porque o senhor não atendeu o quarto. Chegou um envelope para o senhor, entregue em mãos por um mensageiro que não quis se identificar.
      소피아: 방해해서 죄송합니다, 멘돈사 씨. 호텔 프런트가 객실에서 안 받으셔서 제게 전화했어요. 신원을 밝히지 않은 배달원이 직접 건네고 간 봉투가 당신 앞으로 도착했습니다.
 
 130. KAIO: Dona Sofia, a senhora por acaso viu a cor do envelope, ou se havia algum remetente? Eu não estou esperando nenhuma correspondência hoje.

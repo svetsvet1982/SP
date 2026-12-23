@@ -28,86 +28,86 @@
 ### 장면 1 — 상파울루 호텔 방, 아침 7시 30분 (새 번호, 방 점검, 어제 일을 상기)
 
 001. TADEU: Pronto, Kaio, o quarto está limpo. Passei o aparelho em cada tomada, na luminária e até atrás do quadro feio da parede, e não achei nada estranho.
-     타데우: 됐어, 카이우, 방은 깨끗해. 콘센트마다, 조명, 심지어 벽의 못생긴 그림 뒤까지 탐지기를 대 봤는데 이상한 건 없었어.
+     타데우: 됐어요, 카이우, 방은 깨끗해요. 콘센트마다, 조명에, 심지어 벽의 못생긴 그림 뒤까지 탐지기를 대 봤는데 이상한 건 없었어요.
 
 002. KAIO: Que alívio. Eu dormi mal, pensando naquela mensagem da Bianca à meia-noite. Eu respondi só "deixa na recepção", e ela não escreveu mais nada.
-     카이우: 다행이다. 자정에 온 비앙카 메시지가 걸려서 잠을 설쳤어. "안내 데스크에 맡겨 줘요"라고만 답했는데 그 뒤로 아무 말도 없었어.
+     카이우: 다행이에요. 자정에 온 비앙카 메시지가 걸려서 잠을 설쳤어요. "안내 데스크에 맡겨 줘요"라고만 답했는데 그 뒤로 아무 말도 없었어요.
 
 003. TADEU: Silêncio também é resposta. Eu troquei o seu chip e o meu, e agora você usa um número novo que só a Helena, a delegada Simone e eu conhecemos.
-     타데우: 침묵도 답이야. 네 칩이랑 내 칩을 바꿨고, 이제 넌 엘레나, 시모니 서장, 나만 아는 새 번호를 써.
+     타데우: 침묵도 답이에요. 당신 칩이랑 제 칩을 바꿨고, 이제 엘레나, 시모니 경감님, 저만 아는 새 번호를 써요.
 
 004. KAIO: Perfeito. E o consultor Andrade? Se a Aurora procurar a Serra Azul, o que vão achar? Eu não quero dar de cara com uma página em branco.
-     카이우: 좋아. 컨설턴트 안드라지는? 아우로라가 세하 아줄을 찾아보면 뭐가 나오지? 텅 빈 페이지를 마주치긴 싫은데.
+     카이우: 좋아요. 컨설턴트 안드라지는요? 아우로라가 세하 아줄을 찾아보면 뭐가 나와요? 텅 빈 페이지를 마주치긴 싫은데요.
 
 005. TADEU: Eu coloquei um site simples, com telefone, foto de um armazém e três clientes inventados. É feio, mas é um feio crível, que é o melhor tipo de feio pra cobertura.
-     타데우: 간단한 사이트를 올렸어, 전화번호랑 창고 사진이랑 지어낸 고객 셋. 못생겼지만 믿을 만하게 못생겼고, 위장에는 그게 최고야.
+     타데우: 간단한 사이트를 올렸어요, 전화번호랑 창고 사진이랑 지어낸 고객 셋. 못생겼지만 믿을 만하게 못생겼고, 위장에는 그게 최고예요.
 
 006. KAIO: Ótimo. Então o plano de hoje é seguir o papel. Ontem a gente falou de dinheiro vivo, e hoje a gente vai olhar o aluguel, o contrato e o dono do prédio no Itaim.
-     카이우: 좋아. 그럼 오늘 계획은 종이를 따라가는 거네. 어제는 현금 얘기였고 오늘은 이타임 건물의 임대, 계약서, 주인을 보는 거지.
+     카이우: 좋아요. 그럼 오늘 계획은 종이를 따라가는 거네요. 어제는 현금 얘기였고 오늘은 이타임 건물의 임대, 계약서, 주인을 보는 거죠.
 
 007. TADEU: Isso. A Simone conseguiu um pedido formal pro cartório, então a gente não precisa mentir. O que a gente procura é o nome do proprietário e a data da compra.
-     타데우: 맞아. 시모니가 등기소에 정식 요청을 받아 놔서 거짓말할 필요는 없어. 우리가 찾는 건 소유주 이름과 매입 날짜야.
+     타데우: 맞아요. 시모니가 등기소에 낼 정식 요청서를 받아 놔서 거짓말할 필요는 없어요. 우리가 찾는 건 소유주 이름과 매입 날짜예요.
 
 008. KAIO: E depois a gente conversa com alguém que more lá. Se eu der sorte, a zeladora fala muito, e quem fala muito costuma ensinar sem perceber.
-     카이우: 그다음엔 거기 사는 사람과 얘기하자. 운이 좋으면 관리인이 말이 많을 텐데, 말 많은 사람은 모르는 새 가르쳐 주거든.
+     카이우: 그다음엔 거기 사는 사람과 얘기해요. 운이 좋으면 관리인이 말이 많을 텐데, 말 많은 사람은 모르는 새 가르쳐 주거든요.
 
 009. TADEU: Mas antes do cartório, eu estou morrendo de fome. Sabe aquela padaria da esquina? Eu vi um pão de queijo gigante na vitrine, e eu não sou de ferro, oxente.
-     타데우: 근데 등기소 가기 전에 배고파 죽겠어. 모퉁이 빵집 알지? 진열장에 거대한 치즈빵이 있던데, 난 쇠로 된 사람이 아니거든.
+     타데우: 근데 등기소 가기 전에 배고파 죽겠어요. 모퉁이 빵집 알죠? 진열장에 거대한 치즈빵이 있던데, 전 쇠로 된 사람이 아니거든요.
 
 010. KAIO: Bora, então. Se a minha mãe soubesse que eu estava indo comer pão de queijo com um pernambucano, ia dizer que eu estou finalmente alimentado.
-     카이우: 그럼 가자. 우리 엄마가 내가 페르남부쿠 사람이랑 치즈빵 먹으러 간다는 걸 아시면 드디어 먹는다고 하시겠다.
+     카이우: 그럼 가요. 우리 엄마가 제가 페르남부쿠 사람이랑 치즈빵 먹으러 간다는 걸 아시면 드디어 먹는다고 하시겠어요.
 
 ### 장면 2 — 빵집 식당, 오전 9시 (카이우와 타데우의 아침, 정치 농담과 말투 놀림)
 
 011. TADEU: Olha só esse pão de queijo, Kaio. Parece um pão de queijo de político: grande por fora, vazio por dentro, e todo mundo quer um pedaço.
-     타데우: 이 치즈빵 좀 봐, 카이우. 정치인 치즈빵 같아, 겉은 크고 속은 비었고 다들 한 조각 갖고 싶어 해.
+     타데우: 이 치즈빵 좀 봐요, 카이우. 정치인 치즈빵 같아요, 겉은 크고 속은 비었고 다들 한 조각 갖고 싶어 해요.
 
 012. KAIO: Rapaz, essa foi boa. Mas o meu pão de queijo tá recheado, vê só, tem queijo até na ponta. Esse aqui deve ser de político honesto, que existe, só que é raro.
-     카이우: 야, 그거 괜찮네. 근데 내 치즈빵은 속이 꽉 찼어, 봐, 끝까지 치즈가 있어. 이건 정직한 정치인 걸 거야, 있긴 있는데 드물지.
+     카이우: 이봐요, 그거 괜찮네요. 근데 제 치즈빵은 속이 꽉 찼어요, 봐요, 끝까지 치즈가 있어요. 이건 정직한 정치인 걸 거예요, 있긴 있는데 드물죠.
 
 013. TADEU: Político honesto é que nem Tijuca Atlético campeão: todo mundo fala que existe, mas ninguém viu com os próprios olhos.
-     타데우: 정직한 정치인은 투카 아틀레치쿠 우승 같아. 다들 있다고는 하는데 직접 본 사람은 없어.
+     타데우: 정직한 정치인은 치주카 아틀레치쿠 우승 같아요. 다들 있다고는 하는데 직접 본 사람은 없어요.
 
 014. KAIO: Ei, respeita o Azulão! A gente foi campeão em oitenta e sete, e a minha mãe guarda a camisa daquele ano numa gaveta, junto com o terço e a foto do meu pai.
-     카이우: 야, 아줄랑은 존중해! 우린 팔십칠 년에 우승했고 우리 엄마는 그 해 유니폼을 묵주랑 아버지 사진과 같이 서랍에 보관하셔.
+     카이우: 이봐요, 아줄랑은 존중해요! 우린 87년에 우승했고 우리 엄마는 그해 유니폼을 묵주랑 아버지 사진과 같이 서랍에 보관하세요.
 
 015. TADEU: Respeito, sim, mas campeão de oitenta e sete não ganha jogo de hoje. Aqui em Pernambuco, a gente tem o Sport, que vive esperando o próximo título como esperando o ônibus.
-     타데우: 존중은 하지만 팔십칠 년 우승이 오늘 경기를 이기게 하진 않아. 우리 페르남부쿠엔 스포르치가 있는데, 버스 기다리듯 다음 우승을 기다리며 살아.
+     타데우: 존중은 하지만 87년 우승이 오늘 경기를 이기게 하진 않아요. 우리 페르남부쿠엔 스포르치가 있는데, 버스 기다리듯 다음 우승을 기다리며 살아요.
 
 016. KAIO: Vocês pelo menos têm o carnaval, o frevo e o bolo de rolo. Nós, cariocas, temos trânsito, fila de ônibus e promessa de campanha sobre o metrô que nunca chega.
-     카이우: 그래도 너희엔 카니발과 프레부와 볼루 지 홀루가 있잖아. 우리 카리오카는 교통체증, 버스 줄, 그리고 영영 안 오는 지하철 선거 공약이 있고.
+     카이우: 그래도 그쪽엔 카니발과 프레부와 볼루 지 홀루가 있잖아요. 우리 카리오카는 교통체증, 버스 줄, 그리고 영영 안 오는 지하철 선거 공약이 있고요.
 
 017. TADEU: Mas pelo menos o carioca fala "mermão" e "caraca" e já parece que está de férias. Eu falo "oxente" e todo mundo acha que eu estou assustado.
-     타데우: 그래도 카리오카는 "메르망"이랑 "카라카"만 해도 휴가 중인 것 같잖아. 난 "옥센치" 하면 다들 내가 놀란 줄 알아.
+     타데우: 그래도 카리오카는 "메르망"이랑 "카라카"만 해도 휴가 중인 것 같잖아요. 전 "옥센치" 하면 다들 제가 놀란 줄 알아요.
 
 018. KAIO: E quando você fala "visse?" no fim da frase, eu sempre fico sem saber se é pergunta ou se você está me mandando fazer alguma coisa.
-     카이우: 그리고 문장 끝에 "비시?" 할 때마다 그게 질문인지 뭘 하라는 명령인지 늘 헷갈려.
+     카이우: 그리고 문장 끝에 "비시?" 할 때마다 그게 질문인지 뭘 하라는 명령인지 늘 헷갈려요.
 
 019. TADEU: É pergunta e afirmação ao mesmo tempo, que é a economia da língua nordestina. Em Recife a gente é eficiente: uma palavra, dois sentidos, nenhuma explicação.
-     타데우: 질문이자 단언이야, 북동부 말의 경제학이지. 헤시피에선 효율적이거든, 한 단어에 두 뜻, 설명은 없음.
+     타데우: 질문이자 단언이에요, 북동부 말의 경제학이죠. 헤시피에선 효율적이거든요, 한 단어에 두 뜻, 설명은 없음.
 
 020. KAIO: Aí eu vejo que o único lugar onde político e nordestino fazem a mesma coisa é na eficiência de enrolar a gente. Brincadeira, tá? Não leva a mal.
-     카이우: 그럼 정치인과 북동부 사람이 똑같이 하는 건 우릴 효율적으로 얼버무리는 거네. 농담이야, 알지? 기분 나빠하지 마.
+     카이우: 그럼 정치인과 북동부 사람이 똑같이 하는 건 우릴 효율적으로 얼버무리는 거네요. 농담이에요, 알죠? 기분 나빠하지 마요.
 
 021. TADEU: Eu não levo a mal nada de gente que paga o café. Mas falando sério, me diz uma coisa: você já pensou que o dono do prédio pode ser político?
-     타데우: 커피 사 주는 사람 말에 기분 나쁠 일은 없지. 근데 진지하게 하나 묻자. 건물 주인이 정치인일 수도 있다고 생각해 본 적 있어?
+     타데우: 커피 사 주는 사람 말에 기분 나쁠 일은 없죠. 근데 진지하게 하나 물을게요. 건물 주인이 정치인일 수도 있다고 생각해 본 적 있어요?
 
 022. KAIO: Pensei, sim, e isso me dá um frio na barriga. Porque se tem político no meio, o caso deixa de ser só dinheiro e vira poder, e o poder protege os seus.
-     카이우: 생각했지, 그러면 배가 서늘해져. 중간에 정치인이 있으면 사건은 돈 문제에서 권력 문제가 되고, 권력은 자기 사람을 지키니까.
+     카이우: 생각했죠, 그러면 배가 서늘해져요. 중간에 정치인이 있으면 사건은 돈 문제에서 권력 문제가 되고, 권력은 자기 사람을 지키니까.
 
 023. TADEU: Então a gente tem que ser muito mais cuidadoso. Vamos terminar o pão de queijo, que eu preciso de energia pra ficar na fila do cartório, visse?
-     타데우: 그럼 훨씬 더 조심해야겠다. 치즈빵 마저 먹자, 등기소 줄 서려면 에너지가 필요하거든, 알지?
+     타데우: 그럼 훨씬 더 조심해야겠어요. 치즈빵 마저 먹어요, 등기소 줄 서려면 에너지가 필요하거든요, 알죠?
 
 ### 장면 3 — 부동산 등기소 창구, 오전 11시 (등기 직원 마르셀루와 소유주 확인)
 
 024. MARCELO: Bom dia, senhores. Em que posso ajudar? Se for certidão, a senha é na máquina à direita, e a espera hoje está em torno de quarenta minutos.
-     마르셀루: 안녕하세요, 신사분들. 무엇을 도와드릴까요? 증명서라면 오른쪽 기계에서 번호표를 뽑으세요, 오늘 대기는 사십 분 정도입니다.
+     마르셀루: 안녕하세요, 신사분들. 무엇을 도와드릴까요? 증명서라면 오른쪽 기계에서 번호표를 뽑으세요, 오늘 대기는 40분 정도입니다.
 
 025. TADEU: Bom dia, seu Marcelo. A gente já tem um pedido oficial, assinado pela Polícia Federal, pra consultar a matrícula de um prédio no Itaim. Está aqui o ofício.
      타데우: 안녕하세요, 마르셀루 씨. 이타임 건물 등기부를 열람해도 된다는 연방경찰 서명 공문이 이미 있습니다. 여기 있어요.
 
 026. MARCELO: Deixa eu ver. O papel está em ordem, com carimbo e número. Vou pedir pro meu supervisor conferir, só por precaução, porque aqui o regulamento é rígido.
-     마르셀루: 한번 볼게요. 서류는 도장과 번호가 있어 정상이네요. 규정이 엄격해서 만약을 위해 상관에게 확인받겠습니다.
+     마르셀루: 한번 볼게요. 서류는 도장과 번호가 있어 정상이네요. 규정이 엄격해서 만약을 위해 상사에게 확인받겠습니다.
 
 027. KAIO: Sem problema. Aliás, uma curiosidade: como o senhor sabe se um documento é verdadeiro, quando alguém chega com um papel que parece perfeito?
      카이우: 물론이죠. 그런데 궁금한 게 있습니다. 누가 완벽해 보이는 서류를 들고 올 때 진짜인지 어떻게 아세요?
@@ -125,38 +125,38 @@
      카이우: 멋지네요. 그럼 날짜와 요일만으로도 많은 게 드러나는군요. 달력을 볼 생각은 한 번도 못 했는데, 기억해 두겠습니다.
 
 032. MARCELO: Pois é, o calendário é o melhor perito. Pronto, meu supervisor liberou. O prédio da Rua Joaquim Floriano pertence à "Sol Nascente Participações Limitada", comprado há onze meses.
-     마르셀루: 그렇죠, 달력이 최고의 감정사입니다. 자, 상관이 승인했습니다. 호아킹 플로리아누 거리의 그 건물은 "솔 나센치 참여 유한회사" 소유이고 열한 달 전에 샀습니다.
+     마르셀루: 그렇죠, 달력이 최고의 감정사입니다. 자, 상사가 승인했습니다. 호아킹 플로리아누 거리의 그 건물은 "솔 나센치 지분 유한회사" 소유이고 11개월 전에 샀습니다.
 
 033. KAIO: Seu Marcelo, mais uma pergunta de leigo: existe alguma pessoa de dentro que poderia ajudar alguém a produzir um selo falso? Eu pergunto só pra entender o risco do seu trabalho.
-     카이우: 마르셀루 씨, 문외한의 질문 하나 더요. 내부 사람이 가짜 도장 제작을 도울 수도 있나요? 선생님 일의 위험을 이해하려는 것뿐입니다.
+     카이우: 마르셀루 씨, 문외한의 질문 하나 더요. 내부 사람이 가짜 도장 제작을 도울 수도 있나요? 마르셀루 씨 일의 위험을 이해하려는 것뿐입니다.
 
 034. MARCELO: Em tese, só quem tem acesso à máquina emissora. Mas isso é sério demais pra eu comentar sem autorização, e eu prefiro não especular. Se o senhor quiser, eu falo com a corregedoria.
      마르셀루: 이론상 발급기에 접근하는 사람만요. 하지만 허가 없이 말하기엔 너무 심각해서 추측은 피하겠습니다. 원하시면 감찰실에 얘기하겠습니다.
 
 035. TADEU: Onze meses. Isso bate com o aumento de pagamentos da Aurora que a delegada mostrou. Seu Marcelo, o senhor pode me dar os nomes dos sócios dessa empresa?
-     타데우: 열한 달. 서장이 보여 준 아우로라 지급 증가와 맞아떨어지네요. 마르셀루 씨, 그 회사 사원 이름을 알려 주시겠어요?
+     타데우: 11개월. 경감님이 보여 준 아우로라 지급 증가와 맞아떨어지네요. 마르셀루 씨, 그 회사 사원 이름을 알려 주시겠어요?
 
 036. MARCELO: Vou imprimir a certidão. Os sócios são dois: uma pessoa jurídica chamada "Rio Sombrio Participações" e um senhor chamado Jurandir Pacheco, que mora em Belém.
-     마르셀루: 증명서를 출력하겠습니다. 사원은 두 곳이에요, "히우 솜브리우 지분회사"라는 법인과 벨렝에 사는 주란지르 파셰쿠 씨입니다.
+     마르셀루: 증명서를 출력하겠습니다. 사원은 둘입니다, "히우 솜브리우 지분회사"라는 법인과 벨렝에 사는 주란지르 파셰쿠 씨입니다.
 
 037. KAIO: Belém, de novo. Cada vez que eu abro uma porta nesse caso, eu dou de cara com o Pará, como se o país inteiro fosse um corredor que acaba na floresta.
      카이우: 또 벨렝이네요. 이 사건에서 문을 열 때마다 파라와 마주쳐요, 나라 전체가 숲으로 끝나는 복도 같아요.
 
 038. MARCELO: O endereço desse senhor Jurandir está na certidão: uma rua perto do mercado Ver-o-Peso. Eu não conheço, mas o CEP é do centro de Belém.
-     마르셀루: 그 주란지르 씨 주소는 증명서에 있습니다, 베루오페주 시장 근처 거리예요. 전 모르지만 우편번호는 벨렝 중심가입니다.
+     마르셀루: 그 주란지르 씨 주소는 증명서에 있습니다, 베르 우 페주 시장 근처 거리예요. 전 모르지만 우편번호는 벨렝 중심가입니다.
 
 039. TADEU: Muito obrigado, seu Marcelo. O senhor nos poupou três semanas de burocracia, e eu vou falar bem do seu atendimento pra quem mandar na repartição.
-     타데우: 정말 감사합니다, 마르셀루 씨. 삼 주치 관료 절차를 줄여 주셨어요, 상부에 응대가 훌륭했다고 말씀드리겠습니다.
+     타데우: 정말 감사합니다, 마르셀루 씨. 3주치 관료 절차를 줄여 주셨어요, 상부에 응대가 훌륭했다고 말씀드리겠습니다.
 
 ### 장면 4 — 택시 안, 낮 12시 30분 (타데우가 건물 앞에서 기다리며 관찰하는 고정 감시를 가르친다)
 040. KAIO: Tadeu, o endereço de Belém me deixou com uma coisa na cabeça. Eu conheço aquela região do Ver-o-Peso por foto, e a casa de câmbio do ouro fica a dois quarteirões de lá.
-     카이우: 타데우, 벨렝 주소가 계속 머리에 남아요. 베루 우 페주 일대는 사진으로 아는데 금 환전소가 거기서 두 블록 거리예요.
+     카이우: 타데우, 벨렝 주소가 계속 머리에 남아요. 베르 우 페주 일대는 사진으로 아는데 금 환전소가 거기서 두 블록 거리예요.
 
 041. TADEU: Ou seja, o sócio da empresa dona do prédio mora a dois quarteirões do câmbio. Eu ainda não sei se isso é coincidência, mas já vou puxar o fio da meada hoje à noite.
      타데우: 그러니까 건물 소유 회사의 사원이 환전소에서 두 블록 거리에 산다는 거죠. 우연인지 아직 모르지만 오늘 밤 실마리를 잡아 끝까지 따라가 볼게요.
 
 042. KAIO: Antes de entrar no prédio, me ensina uma coisa. Você disse que vai ficar no café da esquina olhando a porta. Como alguém fica horas olhando uma porta sem parecer um policial desocupado?
-     카이우: 건물에 들어가기 전에 하나만 가르쳐 줘요. 모퉁이 카페에서 문을 보고 있겠다고 했죠. 어떻게 경찰 같은 한가한 사람처럼 안 보이면서 몇 시간씩 문을 지켜봐요?
+     카이우: 건물에 들어가기 전에 하나만 가르쳐 줘요. 모퉁이 카페에서 문을 보고 있겠다고 했죠. 어떻게 한가한 경찰처럼 안 보이면서 몇 시간씩 문을 지켜봐요?
 
 043. TADEU: Isso se chama vigilância fixa, ou campana, visse? A primeira regra é ter um motivo para estar ali. Eu vou de notebook, pedir um café e um pão de queijo, e ficar trabalhando. Quem trabalha no computador numa cafeteria é parte da paisagem.
      타데우: 이걸 고정 감시, 캄파나라고 해요, 알죠? 첫째 규칙은 거기 있을 이유가 있어야 한다는 거예요. 저는 노트북을 들고 커피와 치즈빵을 시켜 일하는 척해요. 카페에서 컴퓨터로 일하는 사람은 풍경의 일부거든요.
@@ -165,25 +165,25 @@
      카이우: 뭘 적어요? 작은 글씨로 다 적은 거대한 표를 상상하는데요.
 
 045. TADEU: Uma tabela simples, com cinco colunas: hora, quem entrou ou saiu, o que carregava, em que veículo, e quanto tempo ficou. Se a mesma van passa toda terça às dez e sai vazia, depois de dez minutos, isso já é um padrão.
-     타데우: 단순한 표예요. 시간, 들어가거나 나온 사람, 든 물건, 탄 차량, 머문 시간의 다섯 칸이에요. 같은 밴이 매주 화요일 열 시에 와서 십 분 뒤 빈손으로 나가면 그게 이미 패턴이에요.
+     타데우: 단순한 표예요. 시간, 들어가거나 나온 사람, 든 물건, 탄 차량, 머문 시간의 다섯 칸이에요. 같은 밴이 매주 화요일 10시에 와서 10분 뒤 빈손으로 나가면 그게 이미 패턴이에요.
 
 046. KAIO: Como a van branca com o adesivo de um A dentro do sol, que a gente viu ontem na festa da Aurora. Se ela aparecer aqui, eu lembro da cara do motorista.
      카이우: 어제 아우로라 파티에서 본, 해 안에 A가 들어간 스티커의 흰 밴처럼요. 여기 나타나면 운전사 얼굴을 기억할게요.
 
 047. TADEU: Perfeito, esse é o exemplo. Segunda regra: nunca sentar no mesmo lugar duas vezes seguidas e nunca olhar direto. Eu uso o reflexo da vitrine e o espelho do banheiro, e de hora em hora eu levanto, vou ao balcão e mudo de mesa.
-     타데우: 딱 그 예예요. 둘째 규칙은 같은 자리에 두 번 연속 앉지 않고 정면으로 보지 않는 거예요. 진열창 반사와 화장실 거울을 쓰고 한 시간마다 일어나 카운터에 갔다가 자리를 바꿔요.
+     타데우: 딱 그런 예예요. 둘째 규칙은 같은 자리에 두 번 연속 앉지 않고 정면으로 보지 않는 거예요. 진열창 반사와 화장실 거울을 쓰고 한 시간마다 일어나 카운터에 갔다가 자리를 바꿔요.
 
 048. KAIO: E se a pessoa que eu espero nunca aparecer? Eu tenho pouca paciência, Tadeu. Meu time perdeu ontem e eu ainda estou irritado.
      카이우: 기다리는 사람이 영영 안 나타나면요? 전 참을성이 부족해요, 타데우. 어제 우리 팀이 져서 아직도 짜증이 나 있고요.
 
 049. TADEU: Aí entra a terceira regra: a campana é chata de propósito. Noventa por cento é espera, dez por cento é ação, e a ação só dá certo para quem não dormiu na espera. Pode contar os cinco carros vermelhos que passam, que ajuda a ficar acordado.
-     타데우: 그래서 셋째 규칙이 있어요. 고정 감시는 일부러 지루해요. 구십 퍼센트가 기다림이고 십 퍼센트가 행동인데 행동은 기다리면서 졸지 않은 사람에게만 성공해요. 지나가는 빨간 차 다섯 대를 세 보세요, 깨어 있는 데 도움이 돼요.
+     타데우: 그래서 셋째 규칙이 있어요. 고정 감시는 일부러 지루해요. 90퍼센트가 기다림이고 10퍼센트가 행동인데 행동은 기다리면서 졸지 않은 사람에게만 성공해요. 지나가는 빨간 차 다섯 대를 세 봐요, 깨어 있는 데 도움이 돼요.
 
 050. KAIO: Entendi. E a regra de saída? Se eu estiver lá dentro com a dona Fátima e você vir alguém suspeito entrando, como você me avisa sem ligar?
      카이우: 알겠어요. 그럼 철수 규칙은요? 제가 안에서 파치마 부인과 있는데 수상한 사람이 들어가는 걸 보면 전화 없이 어떻게 알려요?
 
 051. TADEU: Uma mensagem com a palavra "entrega". Se chegar "entrega", você sai em dois minutos, com qualquer desculpa. E eu fotografo a pessoa com o celular na altura do peito, sem levantar o aparelho.
-     타데우: "배달"이라는 단어가 든 메시지요. "배달"이 오면 이 분 안에 아무 핑계로 나와요. 그리고 저는 휴대전화를 가슴 높이에 두고 들어 올리지 않은 채 그 사람을 찍어요.
+     타데우: "배달"이라는 단어가 든 메시지요. "배달"이 오면 2분 안에 아무 핑계로 나와요. 그리고 저는 휴대전화를 가슴 높이에 두고 들어 올리지 않은 채 그 사람을 찍어요.
 
 052. KAIO: Meu pai era motorista de ônibus, e a frase dele era "nunca ultrapassa na curva, filho". Eu acho que a campana é o contrário da pressa, então ele ia gostar de você.
      카이우: 아버지는 버스 기사였는데 "커브에서 추월하지 마라, 아들아"라는 말씀을 하셨어요. 감시는 서두름의 반대니까 아버지도 당신을 좋아하셨을 거예요.
@@ -192,7 +192,7 @@
      타데우: 우리 아버지는 카루아루의 회계사셨고 "아들아, 종이는 뭐든 받아 주지만 숫자는 거짓말을 안 한다"고 하셨어요. 문을 지켜보는 사람은 표도 거짓말을 안 한다는 걸 배워요. 도착했어요, 여기가 이타임 건물이에요.
 
 054. KAIO: Então eu entro, fico dez minutos, e você começa a tabela. Se a dona Fátima for uma boa fonte, a gente descobre quem passa pela portaria sem precisar fazer pergunta nenhuma.
-     카이우: 그럼 제가 들어가 십 분 있고 당신은 표를 시작하세요. 파치마 부인이 좋은 정보원이면 질문 없이도 누가 로비를 지나는지 알게 될 거예요.
+     카이우: 그럼 제가 들어가 10분 있고 당신은 표를 시작해요. 파치마 부인이 좋은 정보원이면 질문 없이도 누가 로비를 지나는지 알게 될 거예요.
 
 ### 장면 5 — 이타임 아파트 로비, 오후 2시 (관리인 파치마가 월세 이야기를 한다)
 
@@ -203,10 +203,10 @@
      카이우: 안녕하세요, 파치마 부인. 전 카를루스고 브랜드 컨설팅 일을 하는데, 제가 대리하는 음료 회사가 외지 직원들 숙소로 쓸 아파트를 찾고 있어요.
 
 057. FÁTIMA: Ah, aluguel! Aqui é complicado, sabe? Quase todos os apartamentos têm contrato com uma empresa só, e quem cuida de tudo é um moço da administradora que aparece no dia cinco.
-     파치마: 아, 임대요! 여기는 복잡해요, 아시죠? 거의 모든 아파트가 한 회사와 계약돼 있고 오 일마다 관리 회사 청년이 와서 다 처리해요.
+     파치마: 아, 임대요! 여기는 복잡해요, 아시죠? 거의 모든 아파트가 한 회사와 계약돼 있고 5일에 관리 회사 청년이 와서 다 처리해요.
 
 058. KAIO: Dia cinco de todo mês? E esse moço recebe o aluguel como, por transferência, por boleto, por cartão?
-     카이우: 매달 오 일이요? 그 청년이 월세를 어떻게 받아요, 이체, 청구서, 카드?
+     카이우: 매달 5일이요? 그 청년이 월세를 어떻게 받아요, 이체, 청구서, 카드?
 
 059. FÁTIMA: Que nada, ó, é tudo em dinheiro, mano. As meninas descem com o envelope, entregam pra ele, e ele dá um papel carimbado. Eu nunca entendi por que não pagam no banco, como gente normal.
      파치마: 아니에요, 그게 전부 현금이에요. 아가씨들이 봉투 들고 내려와 그에게 주고 그는 도장 찍힌 종이를 줘요. 왜 은행에서 보통 사람처럼 안 내는지 전 이해 못 했어요.
@@ -280,7 +280,7 @@
      타데우: 번호를 나중에 매겼다는 뜻이에요. 둘째는 집주인 서명이에요. 시모니가 보내 준 다른 계약서 사진과 비교하는데, 보세요, 픽셀 하나까지 똑같아요.
 
 082. KAIO: Então é carimbo digital. Isso significa que o proprietário não assinou nada, e o contrato de aluguel é só uma folha bonita pra enganar a fiscalização.
-     카이우: 그럼 디지털 복사네요. 집주인은 아무것도 서명하지 않았고 임대 계약서는 감시를 속이려는 예쁜 종이일 뿐이란 뜻이죠.
+     카이우: 그럼 디지털 도장이네요. 집주인은 아무것도 서명하지 않았고 임대 계약서는 감시를 속이려는 예쁜 종이일 뿐이란 뜻이죠.
 
 083. TADEU: E terceiro, o selo da firma reconhecida. Vou digitar o número no site do cartório agora. Um instante. Apareceu "selo não encontrado". Esse selo nunca foi emitido por ninguém.
      타데우: 그리고 셋째, 서명 인증 도장. 지금 등기소 사이트에 번호를 입력해 볼게요. 잠깐만요. "도장을 찾을 수 없음"이 떴어요. 이 도장은 누구도 발급한 적이 없어요.
@@ -292,7 +292,7 @@
      타데우: 솔직히 말할게요, 계약서의 위험은 가장 작은 문제예요. 가장 큰 건 가짜 서류로 이득 보는 사람이고, 그는 당신이 알아내는 걸 좋아하지 않을 거예요.
 
 086. KAIO: Pra você, o risco maior é outro: a pessoa que fez esse papel já sabe que ele é falso, e quem mexe com papel falso costuma se proteger. Por isso, até segunda ordem, não fala disso com ninguém.
-     카이우: 당신에겐 더 큰 위험이 따로 있어요. 이 종이를 만든 사람은 가짜인 줄 알고, 가짜 서류를 다루는 사람은 대개 자신을 보호해요. 그래서 따로 연락 올 때까지 아무에게도 말하지 마세요.
+     카이우: 당신에겐 더 큰 위험이 따로 있어요. 이 종이를 만든 사람은 가짜인 걸 알고, 가짜 서류를 다루는 사람은 대개 자신을 보호해요. 그래서 따로 연락 올 때까지 아무에게도 말하지 마세요.
 
 087. LEILANI: Eu não falo. Mas eu quero que alguém saiba que eu quero sair disso. Eu não conto pros outros, só pra vocês. Posso mandar mensagem por um número seguro?
      레일라니: 말 안 해요. 하지만 이 일에서 빠지고 싶다는 걸 누군가는 알아야 해요. 다른 사람들에겐 말 안 하고 두 분께만요. 안전한 번호로 연락해도 될까요?
@@ -303,13 +303,13 @@
 ### 장면 7 — 호텔 방, 저녁 8시 (시모니·엘레나와의 통화, 서류 분석 결과)
 
 089. HELENA: Boa noite. Rapazes, eu li o relatório do Tadeu duas vezes, e a conclusão é clara: o contrato é falso, o selo é falso e o dono do prédio é uma empresa que nasceu em onze meses.
-     엘레나: 좋은 저녁이야. 타데우 보고서를 두 번 읽었는데 결론은 분명해. 계약서는 가짜, 도장도 가짜, 건물 주인은 열한 달 전에 생긴 회사야.
+     엘레나: 좋은 저녁이야. 타데우 보고서를 두 번 읽었는데 결론은 분명해. 계약서는 가짜, 도장도 가짜, 건물 주인은 11개월 전에 생긴 회사야.
 
 090. SIMONE: E eu tenho mais uma peça. Eu pesquisei a "Rio Sombrio Participações", a outra sócia. O endereço dela em Belém é o mesmo da casa de câmbio do senhor Wanderlei Gomes.
      시모니: 제게도 조각이 하나 더 있어요. 다른 사원인 "히우 솜브리우 지분회사"를 조사했는데, 벨렝 주소가 완데를레이 고메스 씨의 환전소와 같아요.
 
 091. KAIO: O mesmo endereço, delegada? Então o prédio onde as modelos moram pertence, de um jeito torto, ao dono do câmbio que compra o ouro. Agora a ficha caiu.
-     카이우: 같은 주소요, 서장님? 그럼 모델들이 사는 건물이 어딘가 구부러진 길로 금을 사는 환전소 주인 것이라는 거네요. 이제야 퍼뜩 이해가 돼요.
+     카이우: 같은 주소요, 경감님? 그럼 모델들이 사는 건물이 결국 편법으로 금을 사들이는 환전소 주인 소유라는 거네요. 이제야 퍼뜩 이해가 돼요.
 
 092. HELENA: Calma, Kaio. Dois endereços iguais é um sinal que está na cara, mas não basta pra uma acusação, porque o advogado deles vai dizer que é coincidência, ou que a empresa só aluga uma sala. Precisamos de algo que só o dono pode saber.
      엘레나: 진정해, 카이우. 같은 주소 두 개만으론 기소 못 해, 변호사는 우연이라거나 사무실 한 칸을 빌렸을 뿐이라고 할 거야. 소유주만 알 수 있는 게 필요해.
@@ -321,13 +321,13 @@
      시모니: 그래서 지역 경찰이 한 번도 건드리지 않은 거예요. 동료를 고발하진 않지만 감사, 두려움, 이익 때문에 눈감는 사람이 있어요, 셋 중 뭔지는 모르겠고요.
 
 095. KAIO: Delegada, eu entendo a cautela, mas a senhora acha que existe risco de o caso vazar antes de a gente fechar? Eu pergunto porque a Leilani já está com medo demais.
-     카이우: 서장님, 신중함은 이해하지만 우리가 마무리하기 전에 사건이 샐 위험이 있다고 보시나요? 레일라니가 이미 너무 겁에 질려 있어서요.
+     카이우: 경감님, 신중함은 이해하지만 우리가 마무리하기 전에 사건이 샐 위험이 있다고 보시나요? 레일라니가 이미 너무 겁에 질려 있어서요.
 
 096. SIMONE: Existe, sim, e por isso eu reduzi a minha lista de pessoas que sabem. Hoje são quatro, contando comigo, e eu pretendo manter assim até a operação acabar.
      시모니: 있어요, 그래서 아는 사람 명단을 줄였어요. 저를 포함해 지금은 넷이고 작전이 끝날 때까지 그렇게 유지할 생각이에요.
 
 097. HELENA: Vamos com cuidado, então. Vamos fechar o cerco devagar, mas vamos fechar. Kaio, você falou com a modelo, a Leilani, e isso foi corajoso e arriscado. Eu não gosto de risco sem rede.
-     엘레나: 그럼 조심해서 가자. 포위망은 천천히 좁혀져도 좁혀져. 카이우, 모델 레일라니와 얘기한 건 용감하고 위험했어. 난 안전망 없는 위험은 싫어.
+     엘레나: 그럼 조심해서 가자. 포위망은 천천히 좁히되 반드시 좁히자. 카이우, 모델 레일라니와 얘기한 건 용감하고 위험했어. 난 안전망 없는 위험은 싫어.
 
 098. KAIO: Eu sei, chefe, e eu fui devagar. Ela está assustada, mas quer sair. Combinei um canal seguro com a palavra "mãe", e ela só vai usar em emergência.
      카이우: 압니다, 팀장님, 천천히 갔어요. 겁먹었지만 빠져나오고 싶어 합니다. "엄마"라는 단어로 안전 채널을 정했고 비상시에만 쓸 겁니다.
@@ -336,13 +336,13 @@
      엘레나: 잘 생각했네. 이제 구조의 다른 쪽, 광고 캠페인이야. 타데우, 제작사가 아우로라에 발행한 계산서를 봤나?
 
 100. TADEU: Mexi, chefe. Tem uma empresa, a "Brilho Norte Comunicação", que emitiu quarenta notas em seis meses, todas de valor redondo, tipo cinquenta mil, oitenta mil. Quem faz propaganda de verdade nunca cobra número redondo.
-     타데우: 봤습니다, 팀장님. "브리유 노르치 커뮤니케이션"이라는 회사가 육 개월에 계산서 마흔 장을 냈는데 전부 오만, 팔만처럼 딱 떨어지는 금액이에요. 진짜 광고하는 사람은 딱 떨어지는 금액을 안 받아요.
+     타데우: 봤습니다, 팀장님. "브리유 노르치 커뮤니케이션"이라는 회사가 6개월에 계산서 마흔 장을 냈는데 전부 5만, 8만처럼 딱 떨어지는 금액이에요. 진짜 광고하는 사람은 딱 떨어지는 금액을 안 받아요.
 
 101. HELENA: Valor redondo é um clássico. O primeiro olhar de qualquer perito é: quem inventa valor sempre gosta de número bonito. Brilho Norte entra na minha lista junto com a Luz e Cena e a Brisa Alta, as outras duas fachadas da perna da publicidade. Quem é o dono dessa empresa?
      엘레나: 딱 떨어지는 금액은 고전이지. 감정사의 첫 시선은, 금액을 지어내는 사람은 항상 예쁜 숫자를 좋아한다는 거야. 브리유 노르치는 광고 다리의 나머지 두 껍데기, 루스 이 세나와 브리자 아우타와 함께 내 목록에 들어가. 그 회사 주인은 누구지?
 
 102. TADEU: Ainda estou quebrando a cabeça com isso. O sócio-administrador é um laranja, uma senhora de oitenta e dois anos, que aparece numa casa simples no interior do Pará.
-     타데우: 그건 아직 머리 싸매고 있습니다. 대표 사원은 명의 대여자예요, 파라 내륙 소박한 집에 사는 팔십이 세 할머니입니다.
+     타데우: 그건 아직 머리 싸매고 있습니다. 대표 사원은 명의 대여자예요, 파라 내륙 소박한 집에 사는 82세 할머니입니다.
 
 103. SIMONE: Ou seja, ninguém conhece a verdadeira dona. Esse é o ponto: tudo está no nome de gente que não sabe de nada, e quem manda fica atrás da cortina, em silêncio.
      시모니: 즉 진짜 주인은 아무도 몰라요. 핵심이 그거예요, 모든 게 아무것도 모르는 사람 이름으로 되어 있고 지시하는 사람은 커튼 뒤에서 조용히 있죠.
@@ -365,13 +365,13 @@
      루이자: 여기 이카루가 거실에 있는데 당신과 말하고 싶대. 남자 대 남자로 급한 얘기래, 난 벌써 축구일 것 같아.
 
 109. ÍCARO: Fala, cunhado! Eu preciso da sua opinião técnica e imparcial: o Tijuca Atlético tem chance de ganhar a Copa do Brasil, ou eu devo avisar meu amigo carioca pra economizar a esperança?
-     이카루: 어이, 매형! 매형의 기술적이고 공정한 의견이 필요해요. 투카 아틀레치쿠가 코파 두 브라질에서 우승할 가능성이 있나요, 아니면 카리오카 친구한테 기대를 아끼라고 해 줘야 하나요?
+     이카루: 어이, 매형! 매형의 기술적이고 공정한 의견이 필요해요. 치주카 아틀레치쿠가 코파 두 브라질에서 우승할 가능성이 있나요, 아니면 카리오카 친구한테 기대를 아끼라고 해 줘야 하나요?
 
 110. KAIO: Primeiro, eu não sou imparcial, sou apaixonado. Segundo, o Azulão tem alma, tem garra e tem o pior zagueiro do hemisfério sul, então tudo pode acontecer, até um milagre.
      카이우: 첫째, 난 공정하지 않고 열광적이야. 둘째, 아줄랑은 영혼도 투지도 있고 남반구 최악의 중앙 수비수도 있어서 뭐든 일어날 수 있어, 기적까지도.
 
 111. ÍCARO: Isso é a resposta mais honesta que eu já ouvi de um torcedor. Eu torço pro time que meu pai torcia, e a minha irmã diz que eu herdei o sofrimento junto com a camisa.
-     이카루: 토박이 팬에게서 들은 가장 솔직한 답이네요. 전 아버지가 응원하던 팀을 응원하는데, 누나는 제가 유니폼과 함께 고통도 물려받았다고 해요.
+     이카루: 팬에게서 들은 가장 솔직한 답이네요. 전 아버지가 응원하던 팀을 응원하는데, 누나는 제가 유니폼과 함께 고통도 물려받았다고 해요.
 
 112. LUÍZA: E o sofrimento é de família, a gente sofre junto, mas se diverte também. Ícaro, deixa o seu cunhado descansar, que ele tem cara de quem vai dormir em pé.
      루이자: 그리고 고통은 가족 내력이라 같이 괴로워하지만 즐기기도 해. 이카루, 매형 좀 쉬게 놔둬, 서서 잘 얼굴이야.
@@ -427,7 +427,7 @@
      시모니: 상파울루에서 일한 적 없는 외부 분석가를 보내 멀리서 당신을 지켜보게 할게요. 문제가 생기면 그가 먼저 제게 전화하고 그다음 당신들에게 해요.
 
 129. TADEU: Delegada, a senhora tem o jeito de quem já passou por isso. Eu só queria dizer que, de todo o pessoal que eu conheço, a senhora é a única que nunca perdeu a calma.
-     타데우: 서장님은 이런 일을 겪어 본 분 같네요. 제가 아는 모든 사람 중에 한 번도 침착함을 잃지 않은 건 서장님뿐이라는 말을 하고 싶었어요.
+     타데우: 경감님은 이런 일을 겪어 본 분 같네요. 제가 아는 모든 사람 중에 한 번도 침착함을 잃지 않은 건 경감님뿐이라는 말을 하고 싶었어요.
 
 130. SIMONE: Eu perco, Tadeu, só que perco em casa, onde ninguém vê. Agora vamos dormir, que amanhã é um dia longo, e quem dorme pouco comete erro de papel.
      시모니: 저도 잃어요, 타데우, 집에서요, 아무도 안 볼 때. 이제 자요, 내일은 길고 잠이 부족하면 서류 실수를 하니까요.
@@ -442,7 +442,7 @@
      카이우: 내일 마르셀루 씨에게 조심스럽게 똑같은 도장을 본 적 있는지 물어볼게요. 실수로 눈감은 거라면 사건이 새기 전에 알 수 있어요.
 
 134. HELENA: Pergunte com muito cuidado, e eu quero outra coisa: amanhã, antes de qualquer visita, você me liga às oito. A Brilho Norte pode ser a porta que a gente precisa, e também pode ser a armadilha.
-     엘레나: 아주 조심해서 물어. 그리고 하나 더, 내일 어떤 방문 전에라도 여덟 시에 내게 전화해. 브리유 노르치는 우리가 필요한 문일 수도, 함정일 수도 있어.
+     엘레나: 아주 조심해서 물어. 그리고 하나 더, 내일 어떤 방문 전에라도 8시에 내게 전화해. 브리유 노르치는 우리가 필요한 문일 수도, 함정일 수도 있어.
 
 
 ## 이번 화 메모 (낭독하지 않음)

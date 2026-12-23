@@ -30,7 +30,7 @@
 001. HELENA: Bom dia, pessoal. Sentem, que o assunto de hoje não é bonito. Kaio, você chegou de Zurique ontem à noite, e o Bira de Manaus hoje cedo. Antes de qualquer coisa, eu preciso saber se vocês dormiram, nó.
      엘레나: 좋은 아침, 여러분. 앉아요, 오늘 안건은 유쾌하지 않아. 카이우는 어젯밤 취리히에서, 비라는 오늘 아침 마나우스에서 도착했지. 무엇보다 먼저, 둘 다 잤는지 알고 싶어, 어머나.
 
-002. KAIO: Dormi umas quatro horas, chefe. O avião tava cheio de gente com saudade do Brasil, e o menino atrás de mim chutou a minha poltrona do Atlântico inteiro, mas a minha cabeça tá no lugar.
+002. KAIO: Dormi umas quatro horas, chefe. O avião tava cheio de gente com saudade do Brasil, e o menino atrás de mim chutou a minha poltrona o Atlântico inteiro, mas a minha cabeça tá no lugar.
      카이우: 네 시간쯤 잤습니다, 팀장님. 비행기는 브라질이 그리운 사람들로 가득했고, 뒷좌석 아이가 대서양 내내 제 좌석을 걷어찼지만 정신은 제자리에 있어요.
 
 003. BIRA: Eu dormi no avião e acordei com o pescoço torto, mas tô pronto. É estranho estar em Brasília, com o ar seco. Meu nariz tá achando que a minha casa mudou de planeta.
@@ -54,8 +54,8 @@
 009. HELENA: Bira, o processo vai ser justo porque eu vou desenhar com o Tadeu. E tem uma coisa nova: o envelope com a rosa dos ventos que chegou ao Kaio em Genebra. Kaio, abra, por favor, a cópia que o laboratório devolveu.
      엘레나: 비라, 절차는 내가 타데우와 설계하니 공정할 거야. 그리고 새로운 게 있어. 제네바의 카이우에게 도착한 나침반 장미 봉투야. 카이우, 연구소가 돌려준 사본을 열어 줘.
 
-010. KAIO: Aqui está. É um cartão de papel grosso, com a rosa dos ventos em relevo seco e uma frase impressa à mão, em português: "Há quem prefira fechar o mapa a rasgá-lo."
-     카이우: 여기 있습니다. 두꺼운 종이 카드에 나침반 장미 엠보싱이 있고, 포르투갈어로 손으로 인쇄한 문장이 있어요. "지도를 찢기보다 접어 두는 쪽을 택하는 사람들이 있다."
+010. KAIO: Aqui está. É um cartão de papel grosso, com a rosa dos ventos em relevo seco e uma frase escrita à mão, em português: "Há quem prefira fechar o mapa a rasgá-lo."
+     카이우: 여기 있습니다. 두꺼운 종이 카드에 나침반 장미 엠보싱이 있고, 포르투갈어로 손으로 쓴 문장이 있어요. "지도를 찢기보다 접어 두는 쪽을 택하는 사람들이 있다."
 
 011. HELENA: Notem o detalhe: quem manda um cartão desse tipo quer ser reconhecido, quer deixar pistas. Ninguém grava uma rosa dos ventos em relevo seco por acidente. É assinatura, é vaidade, e vaidade é sempre uma fraqueza.
      엘레나: 디테일에 주목해. 이런 카드를 보내는 사람은 알아봐 주길 원해서 단서를 남기려는 거야. 아무도 실수로 나침반 장미를 엠보싱하지 않아. 서명이고 허영이며, 허영은 늘 약점이야.
@@ -63,7 +63,7 @@
 012. KAIO: A senhora tem razão. Um homem que se preocupa em assinar o aviso é um homem que acredita que nunca vai ser pego. E é nessa certeza que a gente vai entrar.
      카이우: 맞는 말씀입니다. 경고에 서명하는 데 신경 쓰는 사람은 절대 잡히지 않을 거라 믿는 사람이에요. 우리는 바로 그 확신을 파고들 거고요.
 
-013. TADEU: Frase bonita, mas é pressão com verniz. "Fechar o mapa" é a mesma ideia do acordo discreto que o Keller te contou. Eles tão dizendo: a gente tem como encerrar isso sem escândalo, e sabemos onde você tá.
+013. TADEU: Frase bonita, mas é pressão com verniz. "Fechar o mapa" é a mesma ideia do acordo discreto que o Keller te contou. Eles tão dizendo: a gente tem como encerrar isso sem escândalo, e a gente sabe onde você tá.
      타데우: 문장은 예쁘지만 겉에 광택을 입힌 압박이야. "지도를 접는다"는 켈러가 말한 은밀한 합의와 같은 발상이지. 스캔들 없이 끝낼 방법이 있고 네가 어디 있는지 안다는 거야.
 
 014. HELENA: Exato. E o fato de o envelope ter chegado a dois lugares, ao Kaio e ao Keller, no mesmo dia, mostra que eles têm gente informada sobre a agenda de ambos. Isso, meus caros, tem que ser tirado a limpo agora, não depois.
@@ -82,7 +82,7 @@
      네이지: 아들, 밥 먹었니? 어젯밤에 전화했더니 루이자가 네가 스위스에서 돌아왔지만 자고 있다고 하더라. 낮에 자고 밤에 먹는 건 누구한테도 좋지 않아, 알겠니?
 
 018. KAIO: Comi, mãe, pode ficar tranquila. A Luíza me fez uma tapioca com queijo, e eu tomei até um café com leite que ela diz que é "terapêutico". A senhora tá com a voz de quem tem novidade, hein?
-     카이우: 먹었어요, 엄마, 안심하세요. 루이자가 치즈 타피오카를 해 줬고 그녀가 "치료용"이라고 부르는 밀크커피도 마셨어요. 엄마 목소리가 새 소식이 있는 사람 같은데요?
+     카이우: 먹었어요, 엄마, 안심하세요. 루이자가 치즈 타피오카를 해 줬고 "치료용"이라고 부르는 밀크커피도 마셨어요. 엄마 목소리가 새 소식이 있는 사람 같은데요?
 
 019. NEIDE: Tenho, sim. Domingo o seu Eliseu, marido da irmã Conceição, fez um culto de ação de graças na igreja deles pela formatura da neta, e me convidou. Eu levei um bolo de fubá, e cantei junto o hino que eu já sabia.
      네이지: 있어, 그럼. 일요일에 콘세이상 자매의 남편 엘리제우 씨가 손녀 졸업을 감사하는 예배를 자기네 교회에서 드렸고 나를 초대했어. 나는 옥수수 케이크를 가져가서 이미 아는 찬송가를 같이 불렀단다.
@@ -94,7 +94,7 @@
      네이지: 목사님이 레시피를 물으셨어! 비결은 버터와 인내이고 서두르는 사람은 케이크도 결혼도 망친다고 했지. 그분은 웃으면서 둘째 부분부터 적겠다고 하셨어.
 
 022. KAIO: Hahaha, esse pastor é sábio. E a política, mãe, como é que tá lá no prédio? Eu sei que o seu Nelson, do quarto andar, tem opinião sobre tudo, inclusive sobre o que ele não leu.
-     카이우: 하하하, 그 목사님 현명하시네요. 그리고 정치는요, 엄마, 건물 안에서 어때요? 4층 넬송 씨는 읽지도 않은 것에 대해서까지 모든 것에 의견이 있는 걸 알아요.
+     카이우: 하하하, 그 목사님 현명하시네요. 그리고 정치는요, 엄마, 건물 안에서 어때요? 4층 넬송 씨는 모든 일에, 읽지도 않은 것에까지 의견이 있는 걸 알아요.
 
 023. NEIDE: Ai, meu filho, o seu Nelson agora diz que vai montar um partido só dele, com um membro, que é ele, e um programa, que é "ninguém me ouve". Eu falei que então já tem a oposição inteira, que é o resto do prédio.
      네이지: 아이고, 아들, 넬송 씨가 이제 자기만의 정당을 만들겠대. 당원은 본인 한 명, 강령은 "아무도 내 말을 안 듣는다"야. 그럼 야당은 이미 완성이라고, 건물 나머지 사람들이라고 했지.
@@ -102,8 +102,8 @@
 024. KAIO: Mãe, a senhora devia anotar essas frases pra montar um livro de humor da família. "O programa do partido é ninguém me ouve" já vendia só pelo título.
      카이우: 엄마, 이런 문장들을 적어서 가족 유머책을 만드셔야 해요. "당 강령은 아무도 내 말을 안 듣는다"는 제목만으로도 팔리겠어요.
 
-025. KAIO: Hahaha, essa foi boa! Mãe, a senhora devia se candidatar a vereadora. Tem o carisma, tem o bolo de fubá, e já conhece todo mundo do bairro pelo nome e pelo problema de saúde.
-     카이우: 하하하, 그거 좋았어요! 엄마, 시의원에 출마하셔야 해요. 카리스마도 있고 옥수수 케이크도 있고, 동네 모든 사람을 이름과 건강 문제로 알고 계시잖아요.
+025. KAIO: Mãe, a senhora devia se candidatar a vereadora. Tem o carisma, tem o bolo de fubá, e já conhece todo mundo do bairro pelo nome e pelo problema de saúde.
+     카이우: 엄마, 시의원에 출마하셔야 해요. 카리스마도 있고 옥수수 케이크도 있고, 동네 모든 사람을 이름과 건강 문제로 알고 계시잖아요.
 
 026. NEIDE: Eu não, que vereador tem que mentir com a cara séria, e eu rio de tudo. Mas me diz: você tá com cara de preocupado, né? Eu escuto na sua voz. Mãe sempre sabe quando o filho tá de boca fechada demais.
      네이지: 나는 안 해, 시의원은 정색하고 거짓말해야 하는데 나는 뭐든 웃거든. 근데 말해 봐, 걱정하는 얼굴이구나, 그렇지? 목소리에서 들려. 엄마는 아들이 너무 입을 다물고 있을 때를 늘 알아.
@@ -132,8 +132,8 @@
 033. TADEU: Hahaha, a Dona Neide, mestra do canário doméstico! Pois é exatamente isso, só que com papel timbrado e planilha. O princípio é o mesmo da fofoca de vizinhança, só mais organizado e sem bolo.
      타데우: 하하하, 네이지 부인, 가정용 카나리아의 대가! 바로 그거야, 다만 공문서 용지와 표가 있을 뿐이지. 동네 소문과 같은 원리인데 더 체계적이고 케이크가 없어.
 
-034. TADEU: Hahaha, não, ainda bem. Funciona assim: eu tenho um relatório com cinco informações. Eu escolho duas delas e escrevo de formas ligeiramente diferentes pra cada pessoa. Uma pessoa recebe "terça", outra "quarta"; uma recebe "Lucerna", outra "Berna".
-     타데우: 하하하, 아니, 다행히. 이렇게 작동해. 정보 다섯 개가 든 보고서가 있어. 그중 두 개를 골라 사람마다 조금씩 다르게 써. 한 사람은 "화요일", 다른 사람은 "수요일", 한 사람은 "루체른", 다른 사람은 "베른"을 받는 거지.
+034. TADEU: Funciona assim: eu tenho um relatório com cinco informações. Eu escolho duas delas e escrevo de formas ligeiramente diferentes pra cada pessoa. Uma pessoa recebe "terça", outra "quarta"; uma recebe "Lucerna", outra "Berna".
+     타데우: 작동 방식은 이래. 정보 다섯 개가 든 보고서가 있어. 그중 두 개를 골라 사람마다 조금씩 다르게 써. 한 사람은 "화요일", 다른 사람은 "수요일", 한 사람은 "루체른", 다른 사람은 "베른"을 받는 거지.
 
 035. KAIO: E se a informação falsa aparecer em algum lugar fora daqui, tipo num jornal, num e-mail ou na boca de alguém, a gente sabe quem foi o canário. A versão que vazou aponta pra quem recebeu aquela versão.
      카이우: 그리고 가짜 정보가 밖에서, 신문이나 이메일이나 누군가의 입에서 나타나면 누가 카나리아였는지 알게 되는 거야. 유출된 버전이 그 버전을 받은 사람을 가리키는 거지.
@@ -163,7 +163,7 @@
      타데우: 무너지지, 그래서 차이를 아주 작게 해서 알아챈 사람이 함정이 아니라 오타라고 생각하게 하는 거야. 그리고 서로 다른 시각에 다른 채널로 전달해서 접촉을 줄이지.
 
 044. KAIO: É bonito como método, porque é limpo: não exige grampo, nem invasão de privacidade, nem coisa pesada. Só exige paciência, planilha e um pouco de maldade bem-intencionada.
-     카이우: 방법으로서 아름답네. 깔끔하니까. 도청도, 사생활 침해도, 무거운 것도 필요 없고 인내와 표 한 장, 선의의 약간의 악의만 있으면 되니까.
+     카이우: 방법으로서 아름답네. 깔끔하니까. 도청도, 사생활 침해도, 무거운 것도 필요 없고 인내와 표 한 장, 선의에서 나온 약간의 악의만 있으면 되니까.
 
 045. TADEU: "Maldade bem-intencionada" eu vou botar no meu currículo. Agora, bora pôr a mão na massa: a Helena vai redigir o relatório base, e eu e vocês desenhamos as quatro versões.
      타데우: "선의의 악의"를 내 이력서에 넣어야겠다. 자, 이제 직접 시작해 보자. 엘레나가 기본 보고서를 쓰고, 나와 너희가 네 가지 버전을 설계할 거야.
@@ -201,11 +201,11 @@
 055. TADEU: Boa, e por isso eu proponho trocar o item: em vez do local do Aebischer, a gente usa o nome do hotel de Zurique onde o Kaio ficou hospedado. Informação sem risco, que não leva a ninguém, mas que dá pra rastrear.
      타데우: 좋아, 그래서 항목을 바꿀 것을 제안해. 에비셰르의 위치 대신 카이우가 묵었던 취리히 호텔 이름을 쓰는 거야. 위험 없는 정보지만 추적은 가능해.
 
-056. KAIO: Eu fiquei num hotel perto da estação, e o nome verdadeiro é "Hotel Alpenblick". Pra versões falsas, a gente usa "Seeblick" e "Bergblick", nomes parecidos, tipos que qualquer pessoa confundiria. Quem repete, repete o nome que viu.
+056. KAIO: Eu fiquei num hotel perto da estação, e o nome verdadeiro é "Hotel Alpenblick". Pra versões falsas, a gente usa "Seeblick" e "Bergblick", nomes parecidos, do tipo que qualquer pessoa confundiria. Quem repete, repete o nome que viu.
      카이우: 저는 역 근처 호텔에 묵었고 진짜 이름은 "알펜블릭 호텔"이야. 가짜 버전에는 비슷한 "제블릭"과 "베르크블릭"을 쓰자. 누구나 헷갈릴 만한 이름이지. 반복하는 사람은 본 이름을 반복할 거야.
 
 057. HELENA: Fechado, vamos trocar. Então o jogo fica: audiência na terça ou na quarta, e o hotel com um de dois nomes falsos. Mas atenção, Kaio: a sua verdadeira hospedagem não pode aparecer em nenhuma versão, pra que ninguém, nem a gente, se confunda.
-     엘레나: 좋아, 바꾸자. 그럼 게임은 심문이 화요일인지 수요일인지, 호텔이 가짜 이름 둘 중 하나인지로 정해져. 하지만 카이우, 네 실제 숙소는 어떤 버전에도 나오면 안 돼, 누구도 우리 자신도 헷갈리지 않게.
+     엘레나: 좋아, 바꾸자. 그럼 게임은 심문이 화요일인지 수요일인지, 호텔이 가짜 이름 둘 중 하나인지로 정해져. 하지만 카이우, 네 실제 숙소는 어떤 버전에도 나오면 안 돼, 누구도, 우리 자신도 헷갈리지 않게.
 
 058. TADEU: Agora a data da audiência: a verdadeira é quinta-feira, e eu vou usar terça e quarta como falsas. Mas e se uma pessoa de dentro dissesse "quinta" no vazamento? Aí saberíamos que ela viu a informação por outro canal, e isso também é útil.
      타데우: 이제 심문 날짜. 진짜는 목요일이고 나는 화요일과 수요일을 가짜로 쓸 거야. 그런데 유출 내용에 "목요일"이 나오면? 다른 채널로 정보를 본 거라는 걸 알게 되고, 그것도 유용해.
@@ -223,13 +223,13 @@
      비라: 저는 반대하지 않지만, 제가 살얼음판을 걷는 기분이라는 걸 말하고 싶어요. 이 네 사람은 동료인데 두 명은 이름도 겨우 알아요. 몸짓 하나 잘못하면 평생 경력을 태울 수 있어요.
 
 063. HELENA: Eu sei, Bira, e é justamente por isso que você vai entregar só duas cópias, com um texto que eu mesma escrevi: "Para sua ciência, conforme pedido do diretor". Curto, formal, nada a mais. Quem não tem nada a esconder, assina e agradece.
-     엘레나: 알아, 비라, 그래서 너는 두 부만 전달하고 내가 직접 쓴 문구를 말해. "국장님 요청에 따라 참고하시라고요." 짧고 공식적이고 더는 없어. 숨길 게 없는 사람은 서명하고 감사하지.
+     엘레나: 알아, 비라, 그래서 너는 두 부만 전달하고 내가 직접 쓴 문구를 말해. "국장님 요청에 따라 참고하시도록 전달드립니다." 짧고 공식적이고 더는 없어. 숨길 게 없는 사람은 서명하고 감사하지.
 
 
 ### 장면 5 — 구내식당, 점심 (타데우, 카이우, 비라의 점심)
 
 064. TADEU: Olha, Kaio, eu preciso te falar uma coisa séria: o seu time, o Azulão da Tijuca, perdeu pro meu time, os Leões do Capibaribe, a última vez que se enfrentaram, e você ainda não pagou a aposta. Dois cafezinhos e uma coxinha, visse?
-     타데우: 저기, 카이우, 진지하게 말할 게 있어. 네 팀 투카의 아줄랑이 우리 팀 카피바리비 사자들한테 마지막 대결에서 졌는데, 아직 내기 값을 안 냈어. 커피 두 잔에 코시냐 하나, 알지?
+     타데우: 저기, 카이우, 진지하게 말할 게 있어. 네 팀 치주카의 아줄랑이 우리 팀 카피바리비 사자들한테 마지막 대결에서 졌는데, 아직 내기 값을 안 냈어. 커피 두 잔에 코시냐 하나, 알지?
 
 065. KAIO: Pô, Tadeu, aquele jogo eu perdi o segundo tempo porque tava num avião sobre a Amazônia. O resultado vale, mas a coxinha tá em disputa até o árbitro de vídeo olhar a minha viagem. Além do mais, o gol de vocês foi impedido.
      카이우: 야, 타데우, 그 경기는 아마존 위를 나는 비행기에 있어서 후반을 놓쳤어. 결과는 인정하지만 코시냐는 비디오 판독이 내 여행을 검토할 때까지 분쟁 중이야. 게다가 너희 골은 오프사이드였어.
@@ -259,7 +259,7 @@
      비라: 동의해요. 할머니는 뱀을 찾는 사람은 어디서나 밧줄을 찾게 된다고 하세요. 사실을 봐야 하고, 사실은 아직 아무도 종이를 받지 않았다는 거예요.
 
 074. TADEU: Sábia, a sua avó. E sobre a coxinha, eu proponho um acordo diplomático: se o Tijuca ganhar o próximo, eu pago o cafezinho e a coxinha; se perder, você paga duas e eu ainda ganho um pão de queijo de consolação.
-     타데우: 할머님은 현명하시네. 그리고 코시냐는 외교적 합의를 제안할게. 투카가 다음 경기를 이기면 내가 커피와 코시냐를 사고, 지면 네가 둘을 사고 나는 위로의 빵 지 케이주까지 받는 거야.
+     타데우: 할머님은 현명하시네. 그리고 코시냐는 외교적 합의를 제안할게. 치주카가 다음 경기를 이기면 내가 커피와 코시냐를 사고, 지면 네가 둘을 사고 나는 위로의 빵 지 케이주까지 받는 거야.
 
 075. KAIO: Hahaha, tá um acordo digno da ONU, só que com mais gordura. Mas eu aceito, e eu vou cobrar a coxinha com recheio de catupiry e sem aquela desculpa de "acabou na hora".
      카이우: 하하하, 유엔에 걸맞은 합의네, 기름이 더 많을 뿐. 받아들일게. 그리고 "방금 다 떨어졌어요"라는 변명 없이 카투피리 속을 넣은 코시냐를 청구할 거야.
@@ -355,7 +355,7 @@
 ### 장면 8 — 작전실, 다음 날 오후 (함정의 결과)
 
 103. TADEU: Gente, parem tudo. Chegou uma coisa. A Marlene recebeu um e-mail de um colunista de um blog político, e eu fiquei sabendo porque ela encaminhou na hora, como combinado. Olhem o texto.
-     타데우: 여러분, 다 멈춰요. 뭔가 왔어요. 마를레니가 한 정치 블로그 칼럼니스트의 이메일을 받았고, 합의대로 즉시 전달해서 알게 됐어. 본문을 봐.
+     타데우: 여러분, 다 멈춰. 뭔가 왔어. 마를레니가 한 정치 블로그 칼럼니스트의 이메일을 받았고, 합의대로 즉시 전달해서 알게 됐어. 본문을 봐.
 
 104. KAIO: Lendo aqui: "Fontes ligadas à investigação dizem que a audiência da procuradora será na terça-feira e que a ABIN teria usado o Hotel Seeblick, em Zurique, como base de contato com um banqueiro." Caraca, isso tá palavra por palavra na versão C.
      카이우: 여기 읽을게요. "수사 관계 소식통에 따르면 검사의 심문은 화요일이고, ABIN이 취리히의 제블릭 호텔을 은행가와의 접촉 기지로 사용했다고 한다." 세상에, 이건 C버전과 한 글자도 안 틀려요.
@@ -402,7 +402,7 @@
 
 ### 장면 9 — ABIN 건물 옥상 테라스, 밤 (정체불명의 전화)
 
-118. KAIO: Que céu bonito esse de Brasília, né? Dá pra ver todas as estrelas. No Rio a gente nunca vê, tem sempre uma luz de algum lugar atrapalhando. Aqui parece que alguém desligou a cidade de propósito.
+118. KAIO: Que céu bonito, esse de Brasília, né? Dá pra ver todas as estrelas. No Rio a gente nunca vê, tem sempre uma luz de algum lugar atrapalhando. Aqui parece que alguém desligou a cidade de propósito.
      카이우: 브라질리아 하늘 참 아름답네, 그렇지? 별이 다 보여. 리우에선 어딘가 불빛이 늘 방해해서 볼 수 없는데, 여기선 누군가 일부러 도시를 끈 것 같아.
 
 119. BIRA: Na minha aldeia, isso é normal. A minha avó diz que as estrelas são as lanternas dos que já foram, e que cada uma aponta o caminho de quem ainda precisa voltar. Eu acho que ela tem razão em tudo, menos na parte do aplicativo do celular.
@@ -418,7 +418,7 @@
      카이우: 또 현명하시네. 그럼 나는 내려갈게, 루이자가 식은 저녁과 "이게 얼마나 갈 거라고 생각해?"라는 얼굴로 기다릴 거야. 하지만 그 전에 잠깐, 내 전화야, 모르는 번호.
 
 123. VOZ: Boa noite, senhor Mendonça. Peço desculpas pelo horário e por não me identificar. O senhor não precisa dizer nada agora. Eu só quero que escute, porque o que eu tenho a dizer é mais gentil do que o que o senhor imagina.
-     목소리: 좋은 밤입니다, 멘돈사 씨. 시간과 신원을 밝히지 않는 점 사과드립니다. 지금 아무 말씀 안 하셔도 됩니다. 들어 주시기만 바랍니다, 제가 하려는 말은 상상하시는 것보다 정중하니까요.
+     목소리: 안녕하십니까, 멘돈사 씨. 시간과 신원을 밝히지 않는 점 사과드립니다. 지금 아무 말씀 안 하셔도 됩니다. 들어 주시기만 바랍니다, 제가 하려는 말은 상상하시는 것보다 정중하니까요.
 
 124. KAIO: Quem fala? E como o senhor conseguiu esse número? Ele não é do trabalho, é um número que quase ninguém conhece.
      카이우: 누구십니까? 그리고 이 번호는 어떻게 아셨죠? 업무용이 아니고 거의 아무도 모르는 번호입니다.
@@ -442,7 +442,7 @@
      목소리: 품격 있는 답이고 제가 예상한 그대로입니다. 하지만 초대는 자정에 만료되지 않는다는 걸 아셔야 합니다. 주소만 바뀔 뿐이죠. 안녕히 주무세요, 멘돈사 씨, 어머님과 옥수수 케이크에 안부 전해 주세요.
 
 131. BIRA: Ele falou do bolo de fubá, Kaio. Você nunca contou isso a ninguém aqui. Só a Helena, o Tadeu e eu sabemos da conversa de hoje de manhã, e nós três estávamos com você.
-     비라: 그가 옥수수 케이크를 말했어요, 카이우. 여기서 누구에게도 얘기한 적 없잖아요. 오늘 아침 통화는 엘레나, 타데우, 저만 아는데, 우리 셋이 형과 함께 있었고요.
+     비라: 그가 옥수수 케이크를 말했어요, 카이우. 여기서 누구에게도 얘기한 적 없잖아요. 오늘 아침 통화는 엘레나, 타데우, 저만 아는데, 우리 셋이 같이 있었고요.
 
 132. KAIO: Não, Bira. Eu falei da conversa com a minha mãe só na copa, de manhã, e tinha mais gente por perto. Mas ele sabe, e agora a casa caiu de vez: eles estão ouvindo a gente, de alguma forma, dentro dessa casa.
      카이우: 아니야, 비라. 엄마와의 통화는 아침 탕비실에서만 말했고 주변에 사람이 더 있었어. 하지만 그가 알고 있고, 이제 완전히 들통났어. 어떻게든 우리가 이 건물 안에서 도청당하고 있는 거야.

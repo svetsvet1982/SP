@@ -43,11 +43,11 @@
 005. ROSÁRIO: É de casa e de rua, meu filho. Eu só digo "você" a quem não conheço, ou a quem me deve dinheiro. Vai lá, que a Teresa é boa rapariga mas não gosta de esperar, e eu levo o pastel quente num instante.
      호자리우: 집에서도 길에서도 쓰지, 얘야. 모르는 사람이나 내게 빚진 사람한테만 "você"라고 해. 가 봐, 테레자는 좋은 아가씨지만 기다리는 걸 싫어해, 파스텔은 금방 따뜻하게 가져갈게.
 
-006. TERESA: Senhor Mendonça, outra vez por cá. Desde Lisboa da última vez parece mais velho, e não o digo como ofensa, digo como colega que também dorme mal. Sente-se, e deixe-me pôr os pingos nos is logo de início.
+006. TERESA: Senhor Mendonça, outra vez por cá. Desde a última vez em Lisboa parece mais velho, e não o digo como ofensa, digo como colega que também dorme mal. Sente-se, e deixe-me pôr os pingos nos is logo de início.
      테레자: 멘돈사 씨, 또 오셨네요. 지난번 리스본 이후로 더 늙어 보이는데 모욕이 아니라 같이 잠을 설치는 동료로서 하는 말이에요. 앉으세요, 처음부터 분명히 해 두죠.
 
 007. KAIO: Bom rever a senhora, inspetora, e pode dizer que pareço velho, eu já me acostumei com os elogios da minha mãe. Antes de qualquer coisa, peço que continue me tratando por você, que eu me distraio se a senhora usar o tratamento de cerimônia comigo.
-     카이우: 다시 뵈어 반갑습니다, 경감님, 늙어 보인다고 하셔도 돼요, 어머니의 칭찬에 익숙해졌거든요. 먼저 부탁드릴 게, 계속 저한테 편하게 해 주세요, 격식을 차리시면 제가 산만해져요.
+     카이우: 다시 뵈어 반갑습니다, 경감님, 늙어 보인다고 하셔도 돼요, 어머니의 칭찬에 익숙해졌거든요. 먼저 부탁드릴 게 있는데, 계속 저를 편하게 대해 주세요, 격식을 차리시면 제가 산만해져요.
 
 008. TERESA: Então tratamo-nos por tu, que é mais rápido, e poupa-nos meia hora de mesuras. Pois, e aqui vai o primeiro ponto. O que tu vais ver hoje não pode sair da sala, nem em fotografia no telemóvel, nem em apontamento no caderno.
      테레자: 그럼 "tu"로 하죠, 더 빨라서 격식 삼십 분이 절약돼요. 그리고 첫 번째 요점이에요. 오늘 보게 될 것은 방 밖으로 못 나가요, 휴대폰 사진도 공책 메모도 안 돼요.
@@ -56,13 +56,13 @@
      카이우: 공정해 보입니다. 저는 정리가 엉망이지만 도난당한 적은 없는 머릿속 금고에 다 담을게요. 그리고 휴대폰은 믿음직해 보이는 호자리우 부인께 맡기겠습니다.
 
 010. TERESA: Celular não, telemóvel, que ainda estou a tentar educar-te. E deixa-o aqui na mesa, desligado, de bateria fora, se for possível. Isso é mais seguro do que deixar com a dona Rosário, que, apesar de ser uma santa, adora uma conversa.
-     테레자: 셀룰라가 아니라 텔레모벨이야, 아직 교육하는 중이잖아. 가능하면 전원을 끄고 배터리를 빼서 여기 테이블에 둬. 호자리우 부인께 맡기는 것보다 안전해요, 성녀지만 수다를 너무 좋아하시거든.
+     테레자: 셀룰라가 아니라 텔레모벨이에요, 아직 교육하는 중이니까요. 가능하면 전원을 끄고 배터리를 빼서 여기 테이블에 둬요. 호자리우 부인께 맡기는 것보다 안전해요, 성녀지만 수다를 너무 좋아하시거든.
 
 011. KAIO: Anotado, telemóvel, bateria fora, mesa. Aqui vai uma lista rápida das diferenças que eu já aprendi. Ônibus é autocarro, banheiro é casa de banho, e geladeira é frigorífico. Estou indo bem para o primeiro dia?
      카이우: 적어 둘게요, 텔레모벨, 배터리 제거, 테이블. 이미 배운 차이를 빠르게 정리하면 ônibus는 autocarro, banheiro는 casa de banho, geladeira는 frigorífico죠. 첫날치고 괜찮은가요?
 
-012. TERESA: Nota dez, e a "rapariga" que eu falei da Rosário também tem outro sentido aí no Brasil. Aqui é apenas "moça", e é elogio. Vais ouvir muita coisa que parece uma coisa e é outra, e aí o contexto é o teu melhor aliado.
-     테레자: 만점이에요, 그리고 제가 호자리우 부인에게 쓴 "rapariga"는 브라질에선 다른 뜻이잖아요. 여기선 그냥 "아가씨"이고 칭찬이에요. 한 가지로 보이는데 다른 걸 자주 들을 테고 문맥이 가장 좋은 동맹이에요.
+012. TERESA: Nota dez, e a "rapariga" que a Rosário disse de mim também tem outro sentido aí no Brasil. Aqui é apenas "moça", e é elogio. Vais ouvir muita coisa que parece uma coisa e é outra, e aí o contexto é o teu melhor aliado.
+     테레자: 만점이에요, 그리고 호자리우 부인이 저를 두고 한 "rapariga"는 브라질에선 다른 뜻이잖아요. 여기선 그냥 "아가씨"이고 칭찬이에요. 한 가지처럼 들리는데 실은 다른 걸 자주 듣게 될 테고 문맥이 가장 좋은 동맹이에요.
 
 013. KAIO: Isso vale para documentos também, não é? Uma coisa que parece uma coisa e é outra. Foi por isso que a senhora insistiu em me chamar pessoalmente.
      카이우: 서류에도 해당되는 얘기죠? 한 가지로 보이는데 다른 것. 그래서 저를 직접 부르신 거고요.
@@ -167,7 +167,7 @@
      테레자: 비유가 마음에 들어서 보고서에 더하지도 빼지도 않고 인용하겠어요. 박사님, 잉크로 넘어가요, 멘돈사 씨는 이미 종이가 거짓말이라는 걸 알았으니까요.
 
 046. MARTINHO: A tinta é mais difícil de criticar. A impressora é de alta qualidade e a tinta tem pigmento estável. Mas observe a assinatura do despachante, que está em azul. Sob a luz ultravioleta, a assinatura desaparece, enquanto o texto impresso permanece.
-     마르치뉴: 잉크는 비판하기 더 어렵습니다. 프린터는 고급이고 잉크는 안정적인 안료예요. 하지만 파란색 통관사 서명을 보세요. 자외선에서 서명은 사라지고 인쇄된 글은 남습니다.
+     마르치뉴: 잉크는 비판하기 더 어렵습니다. 프린터는 고급이고 잉크는 안정적인 안료예요. 하지만 파란색 통관 대리인 서명을 보세요. 자외선에서 서명은 사라지고 인쇄된 글은 남습니다.
 
 047. KAIO: Isso quer dizer que a assinatura foi feita com caneta comum de papelaria, de tinta que não reage, e o texto foi impresso com outra tecnologia. Duas mãos, em dois momentos diferentes, talvez em dois países.
      카이우: 서명은 반응하지 않는 평범한 문구점 펜으로 했고 글은 다른 기술로 인쇄됐다는 뜻이군요. 두 손, 두 시점, 어쩌면 두 나라요.
@@ -199,7 +199,7 @@
 056. TERESA: Dá-me licença, doutor, que agora quero mostrar ao colega o que importa, o pormenor que nos trouxe cá. A margem direita, em baixo. Está a ver o número a lápis, senhor Mendonça?
      테레자: 박사님, 실례합니다. 이제 동료에게 중요한 것, 우리를 이곳에 오게 한 세부를 보여 주고 싶어요. 오른쪽 아래 여백이에요. 연필 번호가 보이나요, 멘돈사 씨?
 
-### 장면 5 — 분석실 옆 작은 회의실, 점심 전 (연필 번호의 정체, 헬레나에게 보안 통화)
+### 장면 5 — 분석실 옆 작은 회의실, 점심 전 (연필 번호의 정체, 엘레나에게 보안 통화)
 057. KAIO: Estou vendo, e a letra é miúda, com um sete cortado no meio, igual a um que eu conheço. Dois caracteres e um traço, depois quatro números. "JS menos zero quatro dois um".
      카이우: 보입니다, 글자가 작고 가운데를 가로지른 7이 제가 아는 것과 같아요. 문자 두 개와 줄표, 그다음 숫자 네 개. "JS 마이너스 0421"입니다.
 
@@ -213,7 +213,7 @@
      테레자: 바로 문제가 그거예요. 연필로 번호를 쓴 사람은 화물이 존재한다는 것과 귀 측 작전이 그걸 뭐라 부르는지를 화물이 레이숑이스에 닿기 전에 알았어요. 아이가 태어나기 전에 이름을 아는 것과 같죠.
 
 061. KAIO: Isso levanta a pergunta que eu não queria fazer. Quem tem acesso ao catálogo de números de carga? Eu, a Helena, o Tadeu, a Camila em Bogotá, e quem mais, inspetora?
-     카이우: 제가 하고 싶지 않던 질문이 생기네요. 화물 번호 목록에 접근하는 사람은 누구죠? 저, 헬레나, 타데우, 보고타의 카밀라, 그리고 또 누구죠, 경감님?
+     카이우: 제가 하고 싶지 않던 질문이 생기네요. 화물 번호 목록에 접근하는 사람은 누구죠? 저, 엘레나, 타데우, 보고타의 카밀라, 그리고 또 누구죠, 경감님?
 
 062. TERESA: Pelo que li na documentação que recebemos, há duas listas. A lista operacional, com os quatro de que falaste, e a lista logística, uma planilha que alimenta o planeamento de transporte e que, segundo o cabeçalho, tem uma dezena de pessoas com acesso.
      테레자: 받은 문서로는 목록이 둘이에요. 말씀하신 네 사람이 쓰는 작전 목록, 그리고 운송 계획에 쓰이고 머리글에 따르면 열 명쯤이 접근하는 물류 목록인 엑셀이요.
@@ -225,7 +225,7 @@
      테레자: 동의해요, 그래서 PDF를 보내지 않고 직접 오라고 했어요. 언론은 물론 내부 우편으로도 집안 빨래를 하고 싶지 않아요. 마땅한 사람에게 당신이 질문하길 바라요.
 
 065. KAIO: Vou ligar para a Helena agora, da sala ao lado, com o seu telefone seguro, se a senhora permitir. Vai ser uma conversa difícil, porque eu preciso perguntar quem tem acesso a essa planilha sem acusar a pessoa errada.
-     카이우: 지금 옆방에서 경감님의 보안 전화로 헬레나에게 걸겠습니다, 허락하신다면요. 어려운 통화가 될 겁니다, 엉뚱한 사람을 고발하지 않으면서 이 엑셀에 누가 접근하는지 물어야 하니까요.
+     카이우: 지금 옆방에서 경감님의 보안 전화로 엘레나에게 걸겠습니다, 허락하신다면요. 어려운 통화가 될 겁니다, 엉뚱한 사람을 고발하지 않으면서 이 엑셀에 누가 접근하는지 물어야 하니까요.
 
 066. HELENA: Fala, Kaio. Estou no corredor do prédio, e o meu telefone está com a bateria quase no fim, então seja breve. Uai, deve ser importante para ligar de um número que eu não conheço.
      엘레나: 말해요, 카이우. 건물 복도에 있고 전화 배터리가 거의 다 돼서 짧게 해요. 어머, 모르는 번호로 전화할 만큼 중요한가 보네요.
@@ -279,8 +279,8 @@
 082. KAIO: Em português do Brasil, se a gente diz que alguém "canta bem demais" na política, é elogio sarcástico. Essa palavra, "cantar", que é verbo bonito, vira acusação quando vem acompanhada de "promessa".
      카이우: 브라질에서는 정치에서 누가 "너무 잘 부른다"고 하면 비꼬는 칭찬이에요. "부르다"라는 아름다운 동사가 "약속"과 함께 쓰이면 비난이 돼요.
 
-083. TERESA: E "pessoa que canta" no Brasil é "cantador", e aqui é "cantador" também, mas é gente que vende serenata. Estás a ver a confusão linguística? Entre nós há mais mal-entendidos do que entre o holandês e o alemão.
-     테레자: 브라질의 "부르는 사람"은 "cantador"이고 여기도 같지만 세레나데를 파는 사람이에요. 언어 혼란 보이죠? 우리 사이에는 네덜란드어와 독일어 사이보다 오해가 더 많아요.
+083. TERESA: E "pessoa que canta" no Brasil é "cantor", e aqui é "cantor" também, mas o "cantador" daqui é gente que vende serenata. Estás a ver a confusão linguística? Entre nós há mais mal-entendidos do que entre o holandês e o alemão.
+     테레자: 브라질에서 "노래하는 사람"은 "cantor"이고 여기도 같지만, 여기서 "cantador"는 세레나데를 파는 사람이에요. 언어 혼란 보이죠? 우리 사이에는 네덜란드어와 독일어 사이보다 오해가 더 많아요.
 
 084. KAIO: É por isso que a língua é tão divertida, inspetora. Eu aprendi com um colega pernambucano que "arretado" é elogio e "arretar" é bagunça, e foi a única vez que um colega me deu aula de português em português.
      카이우: 그래서 언어가 재미있어요, 경감님. 페르남부쿠 동료에게 "arretado"는 칭찬이고 "arretar"는 난장판이라고 배웠는데 포르투갈어로 포르투갈어 수업을 받은 유일한 경우였어요.
@@ -351,7 +351,7 @@
      카이우: 정말 좋은 소식이에요, 카밀라. 가장 중요한 날 채널이 작동했고 감사하는 것 말고 할 일이 떠오르지 않아요. 돈 안 받는다는 조건에도 불구하고 제 몫으로 아구아르디엔테 한 병을 사 드리라고 하세요.
 
 106. CAMILA: [em espanhol] Él diría que no lo acepta, pero lo guarda en el armario del fondo, donde guarda lo que no quiere devolver. Hay también una foto del aeródromo, tomada desde la cabina, que le mando por el canal cifrado de Tadeu.
-     카밀라: [스페인어, 보안 메시지] 그분은 안 받는다고 하시겠지만 돌려주기 싫은 걸 두는 뒷장에 보관하실 거예요. 조종석에서 찍은 비행장 사진도 타데우의 암호 채널로 보내 드려요.
+     카밀라: [스페인어, 보안 메시지] 그분은 안 받는다고 하시겠지만 돌려주기 싫은 걸 두는 안쪽 장에 보관하실 거예요. 조종석에서 찍은 비행장 사진도 타데우의 암호 채널로 보내 드려요.
 
 ### 장면 9 — 사법경찰 건물 옥상 테라스, 저녁 (타데우와의 통화, 실마리와 결심)
 107. TADEU: Cheguei, Kaio, e eu estou de queixo caído com a foto do Wilmer. A pista de terra tem uma segunda faixa pintada de branco, que não aparece no mapa de satélite de três meses atrás. Alguém andou melhorando a pista, e sem dizer a ninguém.
@@ -376,7 +376,7 @@
      타데우: 나도 보고 싶지 않아, 그래서 판사가 받아들일 증거가 있을 때만 결론 내리자. 그때까지 우리 둘은 얌전히 규칙을 따르고 처남에게도 처남 부인에게도 고양이에게도 말하지 않는 거야.
 
 114. KAIO: Combinado, e eu vou sustentar o personagem do comprador chato de Goiás até o fim. Se o jardineiro está de olho em mim, que veja um homem que só pensa em colheitadeiras e em time de futebol que perde.
-     카이우: 합의, 나는 끝까지 고이아스의 귀찮은 구매자를 연기할 거야. 정원사가 나를 지켜본다면 수확기와 지는 축구팀만 생각하는 남자를 보게 하자.
+     카이우: 알겠어, 나는 끝까지 고이아스의 귀찮은 구매자를 연기할 거야. 정원사가 나를 지켜본다면 수확기와 지는 축구팀만 생각하는 남자를 보게 하자.
 
 115. TADEU: Perfeito, esse é o seu melhor papel, e olha que você é bom ator. Agora uma última coisa, Kaio, e é pessoal. Depois dessa semana, você vai precisar de um sono de verdade, com a mulher do seu lado, e não com um papel falso debaixo do travesseiro.
      타데우: 완벽해, 그게 네 최고의 역할이고 넌 좋은 배우야. 마지막으로 개인적인 얘기, 카이우. 이번 주가 지나면 가짜 서류를 베개 밑에 둔 채가 아니라 아내 옆에서 진짜 잠이 필요할 거야.
@@ -426,9 +426,9 @@
 130. KAIO: Isso é a minha cara mesmo. Dorme bem, meu amor, e dá um beijo no gato do vizinho, que ele vai achar que é de mim. Eu te amo, e daqui a pouco volto para casa.
      카이우: 정말 나다운 말이네. 잘 자, 내 사랑, 이웃집 고양이에게 뽀뽀해 줘, 내가 한 줄 알 거야. 사랑해, 곧 집에 돌아갈게.
 
-131. LUÍZA: Também te amo, bobo. Cuida-se, e acende uma vela para a gente em alguma igreja, que eu sei que a sua mãe vai pedir, e eu também quero a minha parte.
+131. LUÍZA: Também te amo, bobo. Se cuida, e acende uma vela para a gente em alguma igreja, que eu sei que a sua mãe vai pedir, e eu também quero a minha parte.
      루이자: 나도 사랑해, 바보. 몸 조심하고 성당 아무 데서나 우리를 위해 초 하나 켜 줘, 어머님이 부탁하실 걸 알고 나도 내 몫을 원해.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 위조 선적 서류의 연필 참조 번호 JS-0421(작전 내부 번호), 세디유 없는 철자 "exportacao", 가운데를 가로지른 7(중부 유럽식 필체), 두 번 접근 요청한 브라질리아 이름(미공개), 사진 속 노란 모자와 운송 회사 "Rio Claro Transportes"(이카루의 회사 고객이기도 함 — 우연 가능성 유지), 헬레나가 접근 목록을 확인하겠다고 약속, 카이우는 아직 누구도 단정하지 않음.
+- 복선: 위조 선적 서류의 연필 참조 번호 JS-0421(작전 내부 번호), 세디유 없는 철자 "exportacao", 가운데를 가로지른 7(중부 유럽식 필체), 두 번 접근 요청한 브라질리아 이름(미공개), 사진 속 노란 모자와 운송 회사 "Rio Claro Transportes"(이카루의 회사 고객이기도 함 — 우연 가능성 유지), 엘레나가 접근 목록을 확인하겠다고 약속, 카이우는 아직 누구도 단정하지 않음.
 - 다음 화로 이어지는 끈: 다음 날 아침 아홉 시 테레자의 사무실에서 종이 명단을 확인한다. 윌메르가 개선된 활주로에서 더 무거운 화물 비행을 준비 중이다(13화 이후 작전과 연결 가능).

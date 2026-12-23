@@ -25,7 +25,7 @@
 
 ### 장면 1 — 강 위의 보트, 밤 8시 (산타렝을 벗어난 배 위에서 레일라니가 처음으로 입을 연다)
 001. KAIO: Capitão, a gente já está há duas horas no rio e eu ainda não ouvi nenhum barulho de motor atrás de nós. Mesmo assim eu prefiro não relaxar, porque a caminhonete preta ficou na minha cabeça desde a praia.
-     카이우: 선장님, 강에 나온 지 두 시간인데 뒤에서 모터 소리가 아직 안 들립니다. 그래도 긴장은 풀지 않을래요. 모래사장에서 본 검은 트럭이 계속 머릿속에 남아 있어서요.
+     카이우: 선장님, 강에 나온 지 두 시간인데 뒤에서 모터 소리가 아직 안 들립니다. 그래도 긴장은 풀지 않겠습니다. 모래사장에서 본 검은 트럭이 계속 머릿속에 남아 있어서요.
 
 002. BETO: O senhor tem razão de desconfiar, mas por enquanto o rio está só com a gente e com os grilos. Eu conheço o barulho de cada motor da região, e atrás de nós não tem nenhum conhecido. Se aparecer, eu aviso antes de o senhor ouvir.
      베투: 의심하시는 게 맞지만 지금은 강에 우리와 귀뚜라미뿐입니다. 이 지역 모터 소리는 전부 알고 있는데 뒤에는 아는 소리가 없어요. 나타나면 박사님이 듣기 전에 제가 알려 드리겠습니다.
@@ -40,7 +40,7 @@
      레일라니: 저는 마라바에서 왔어요, 아세요? 어머니는 재봉사이고 제가 가족 중 처음으로 텔레비전 일을 할 거라고 생각했어요. 로드리구가 동네 미인 대회에서 저를 보고 잡지 표지 얼굴이라고 했어요.
 
 006. KAIO: E você acreditou, porque qualquer pessoa de vinte e três anos acreditaria. Não foi burrice sua, Leilani. Foi um homem experiente aproveitando um sonho bonito, e isso é culpa dele, não sua.
-     카이우: 그래서 믿었겠죠, 스물세 살이면 누구라도 믿었을 거예요. 당신이 어리석었던 게 아니에요, 레일라니. 경험 많은 남자가 아름다운 꿈을 이용한 거고, 그건 그 사람 잘못이지 당신 잘못이 아니에요.
+     카이우: 그래서 믿었겠죠, 23세라면 누구라도 믿었을 거예요. 당신이 어리석었던 게 아니에요, 레일라니. 경험 많은 남자가 아름다운 꿈을 이용한 거고, 그건 그 사람 잘못이지 당신 잘못이 아니에요.
 
 007. LEILANI: Obrigada por falar assim. A minha mãe nem sabe onde eu estou, porque o Rodrigo me mandava falar com ela por mensagem curta, só dizendo que estava tudo bem. Ela deve estar rezando todo dia para a Santíssima Trindade.
      레일라니: 그렇게 말해 줘서 고마워요. 엄마는 제가 어디 있는지도 몰라요, 로드리구가 짧은 메시지로만 연락하고 다 괜찮다고만 쓰게 했거든요. 엄마는 매일 삼위일체께 기도하고 계실 거예요.
@@ -63,13 +63,13 @@
 
 ### 장면 2 — 같은 보트 갑판, 밤 9시 반 (일상 대화: 선장이 축제와 축구 이야기를 꺼낸다)
 013. BETO: Doutor, eu não sei se o senhor já ouviu falar do Círio de Nazaré, lá em Belém. É a maior procissão do Brasil, em outubro, com mais de um milhão de pessoas puxando uma corda enorme atrás da imagem da Nossa Senhora.
-     베투: 박사님, 벨렝의 시리우 지 나자레 얘기를 들어 보셨는지 모르겠네요. 십월에 백만 명도 넘는 사람이 성모상 뒤에서 거대한 밧줄을 끄는 브라질 최대의 행렬입니다.
+     베투: 박사님, 벨렝의 시리우 지 나자레 얘기를 들어 보셨는지 모르겠네요. 10월에 100만 명도 넘는 사람이 성모상 뒤에서 거대한 밧줄을 끄는 브라질 최대의 행렬입니다.
 
 014. KAIO: Já ouvi, sim, e a minha mãe seria capaz de ir andando do Rio até Belém se tivesse saúde. Ela é devota da Nossa Senhora também, e diz que toda promessa tem que ser cumprida, mesmo as que ela faz por causa de futebol.
      카이우: 네, 들었어요. 저희 어머니는 건강만 되면 리우에서 벨렝까지 걸어서라도 가실 분이에요. 어머니도 성모님을 모시고, 축구 때문에 한 약속이라도 약속은 지켜야 한다고 하세요.
 
 015. BETO: Hahaha, esse é o jeito certo! Eu fiz uma promessa em 1998, quando o meu filho nasceu de sete meses e o médico disse que era grave. Eu falei: se ele sobreviver, eu carrego a corda todo ano. Ele hoje tem vinte e seis anos e joga bola melhor que eu.
-     베투: 하하, 그게 맞는 방식이죠! 저는 1998년에 아들이 칠 개월 만에 태어나 의사가 위독하다고 했을 때 약속했습니다. 살아나면 매년 밧줄을 끌겠다고요. 지금 스물여섯 살이고 저보다 축구를 잘합니다.
+     베투: 하하, 그게 맞는 방식이죠! 저는 1998년에 아들이 7개월 만에 태어나 의사가 위독하다고 했을 때 약속했습니다. 살아나면 매년 밧줄을 끌겠다고요. 지금 26세이고 저보다 축구를 잘합니다.
 
 016. KAIO: Que história linda, capitão. E ele joga em algum time grande, ou é só pelada de domingo? Eu sou carioca, então eu só confio em quem sofre por um time, nem que seja pequeno.
      카이우: 아름다운 이야기네요, 선장님. 큰 팀에서 뛰나요, 아니면 일요일 동네 축구인가요? 저는 카리오카라서 팀이 작아도 그 팀 때문에 고생하는 사람만 믿습니다.
@@ -84,10 +84,10 @@
      카이우: 하하, 아버지는 영웅이시네요. 우리 팀 치주카 아틀레치쿠에는 크로스에 나갔다가 돌아오는 걸 잊는 골키퍼가 있어요. 성모님도 나자레도 다른 분들도 우리를 더 도와주셨어야 해요.
 
 020. BETO: Hahaha, ô maninho, não fale assim de Nossa Senhora, que ela escuta tudo! Mas eu entendo. Torcedor sofre, é a vida. E sabe o que eu aprendi com o meu filho? Quem joga na lama aprende a levar fé mesmo quando o campo está feio.
-     베투: 하하, 이보게, 성모님을 그렇게 말하지 마요, 다 들으십니다! 하지만 이해해요. 팬은 고생하는 법이죠. 아들한테서 배운 게 있는데, 진흙탕에서 뛰는 사람은 경기장이 엉망이어도 믿음을 갖는 법을 배웁니다.
+     베투: 하하, 이봐요, 성모님을 그렇게 말하지 마요, 다 들으십니다! 하지만 이해해요. 팬은 고생하는 법이죠. 아들한테서 배운 게 있는데, 진흙탕에서 뛰는 사람은 경기장이 엉망이어도 믿음을 갖는 법을 배웁니다.
 
 021. KAIO: Boa lição, capitão. Eu vou anotar essa e contar para a minha mãe, que adora uma frase de sabedoria. Ela vai dizer que o senhor devia ser padre, e eu vou dizer que o senhor prefere ser capitão.
-     카이우: 좋은 교훈이네요, 선장님. 적어 두었다가 격언을 좋아하는 어머니께 전할게요. 선장님이 신부님이 되셨어야 한다고 하실 텐데, 저는 선장님이 선장이 더 좋다고 하겠습니다.
+     카이우: 좋은 교훈이네요, 선장님. 적어 두었다가 격언을 좋아하는 어머니께 전할게요. 선장님이 신부님이 되셨어야 한다고 하실 텐데, 저는 선장님께는 선장이 더 어울린다고 하겠습니다.
 
 022. BETO: Hahaha, eu sou melhor de barco do que de sermão, com certeza. Mas se o senhor quiser, na volta eu levo o senhor e a sua mãe para ver o Círio, e eu preparo a corda com os meus próprios braços.
      베투: 하하, 저는 설교보다 배가 확실히 낫지요. 원하시면 돌아오는 길에 박사님과 어머님을 시리우 구경에 모시고, 제 팔로 직접 밧줄을 준비하겠습니다.
@@ -102,7 +102,7 @@
      레일라니: 와, 저도 가고 싶어요! 시리우를 가까이서 본 적이 없고 텔레비전으로만 봤어요. 성모상 가까이서 소원을 빌면 언젠가는 은총을 받는다고들 해요.
 
 026. KAIO: Então marcado. Se tudo der certo, a gente se encontra em outubro em Belém, e o primeiro que chegar perto da corda paga o açaí do outro. Combinado?
-     카이우: 그럼 정해졌네요. 모든 게 잘되면 십월에 벨렝에서 만나서, 밧줄에 먼저 가까이 간 사람이 상대에게 아사이를 사 주는 거예요. 어때요?
+     카이우: 그럼 정해졌네요. 모든 게 잘되면 10월에 벨렝에서 만나서, 밧줄에 먼저 가까이 간 사람이 상대에게 아사이를 사 주는 거예요. 어때요?
 
 027. LEILANI: Combinado! E eu vou aceitar o açaí com granola e banana, porque eu mereço.
      레일라니: 좋아요! 그리고 저는 그라놀라와 바나나를 넣은 아사이로 받겠어요, 그럴 자격이 있으니까요.
@@ -149,10 +149,10 @@
      레일라니: 파티에서 신분증을 잃어버렸는데 어디서인지 기억이 안 나요. 쿠푸아수는 오늘 맛있는 걸 먹었다고 말하면 되고요. 해냈다고 생각하는데 손이 차가워요, 보이죠?
 
 041. TADEU: Isso é normal, e mesmo quem já fez mil interrogatórios fica com a mão gelada. O importante é que a sua voz não muda. Respira lento, conta até quatro, e responde. Quem sabe que o ensaio foi bom já fica com meio caminho andado.
-     타데우: 정상이에요, 천 번 심문받아 본 사람도 손이 차가워져요. 중요한 건 목소리가 변하지 않는 거예요. 천천히 숨 쉬고 넷까지 세고 답해요. 연습이 좋았다는 걸 아는 사람은 이미 절반을 온 거예요.
+     타데우: 정상이에요, 천 번 심문받아 본 사람도 손이 차가워져요. 중요한 건 목소리가 변하지 않는 거예요. 천천히 숨 쉬고 넷까지 세고 답해요. 연습이 좋았다는 걸 아는 사람은 이미 절반은 온 거예요.
 
-042. KAIO: Ótimo. Agora desligo, para economizar bateria e não ficar tempo demais no ar. A dona Helena mandou dizer que, por via das dúvidas, ela quer um segundo número de reserva, e um chip novo vem por meio da PF, que a delegada entrega na vila de manhã.
-     카이우: 좋아요. 이제 배터리를 아끼고 통화가 길어지지 않게 끊을게요. 엘레나가 혹시 모르니 예비 번호를 원한다고 했고 새 유심이 연방경찰을 통해 오는데 서장님이 아침에 마을에서 전달해 줄 거예요.
+042. KAIO: Ótimo. Agora desligo, para economizar bateria e não ficar tempo demais no ar. A Helena mandou dizer que, por via das dúvidas, ela quer um segundo número de reserva, e um chip novo vem por meio da PF, que a delegada entrega na vila de manhã.
+     카이우: 좋아요. 이제 배터리를 아끼고 통화가 길어지지 않게 끊을게요. 엘레나가 혹시 모르니 예비 번호를 원한다고 했고 새 유심이 연방경찰을 통해 오는데 경감님이 아침에 마을에서 전달해 줄 거예요.
 
 043. LEILANI: Entendi tudo. Eu vou repetir três vezes na minha cabeça até decorar, porque eu tenho a cabeça ruim para números, mas boa para frases. Obrigada, Tadeu, e obrigada, Kaio. Antes de dormir eu só quero ouvir o barulho do rio.
      레일라니: 다 이해했어요. 외울 때까지 머릿속으로 세 번 반복할게요. 숫자엔 약하지만 문장엔 강하거든요. 고마워요, 타데우, 고마워요, 카이우. 자기 전에 강물 소리만 듣고 싶어요.
@@ -174,13 +174,13 @@
      레일라니: 카이우, 무서워요. 저들은 채굴장에서 본 사람들과 같은 부류예요, 굳은 표정으로 서서 우리를 쳐다보던. 저를 보면 알아볼 거예요.
 
 049. KAIO: Por isso você vai ficar dentro da cabine, com a luz apagada e o lenço na cabeça. Se alguém abrir a porta, você diz que é sobrinha do capitão e que está com dor de barriga. Respira, você tem sangue frio, eu vi hoje.
-     카이우: 그래서 불 끈 선실에서 스카프를 쓰고 있어요. 누가 문을 열면 선장님의 조카이고 배가 아프다고 말해요. 숨 쉬어요, 당신은 침착함이 있어요, 오늘 봤어요.
+     카이우: 그래서 불 끈 선실에서 스카프를 쓰고 있어요. 누가 문을 열면 선장님의 조카이고 배가 아프다고 말해요. 숨 쉬어요, 당신은 침착해요, 오늘 봤어요.
 
 050. BETO: Eles estão acendendo o holofote. Eu vou diminuir o motor devagar, sem pressa, para parecer que a gente não tem nada a esconder. E o senhor, doutor, se eu falar mais do que devia, me corrige com um olhar.
      베투: 서치라이트를 켭니다. 숨길 게 없는 것처럼 보이도록 서두르지 않고 천천히 엔진을 줄이겠습니다. 박사님, 제가 필요 이상으로 말하면 눈빛으로 바로잡아 주세요.
 
 051. RAUL: Boa noite, capitão Beto! Que surpresa agradável, hein? Um barco grande em plena madrugada, com a bandeira de farinha, no meio do canal. Tá fugindo de quê, meu velho? Do imposto ou da saudade da mulher?
-     하울: 안녕하시오, 베투 선장! 반가운 놀라움이군, 응? 새벽 한복판에 밀가루 깃발을 단 큰 배가 수로 한가운데라니. 무엇에서 도망치는 거요, 영감? 세금이오, 아내가 그리워서요?
+     하울: 안녕하시오, 베투 선장! 반가운 놀라움이군, 응? 새벽 한복판에 밀가루 깃발을 단 큰 배가 수로 한가운데라니. 무엇에서 도망치는 거요, 영감? 세금 때문이오, 아니면 아내가 그리워서요?
 
 052. BETO: Boa noite, seu Raul. Eu não estou fugindo de nada, estou subindo carga de farinha para a vila. Eu saí tarde porque o motor deu uma tossida, e o senhor sabe que motor velho é que nem sogra: reclama, mas continua.
      베투: 안녕하시오, 하울 씨. 아무것에서도 도망치지 않아요, 마을로 밀가루 짐을 나르는 중이요. 엔진이 콜록거려서 늦게 출발했고, 낡은 엔진은 장모 같아서 투덜거려도 계속 가지요.
@@ -206,10 +206,10 @@
      카이우: 하울 씨, 그러지 말아 주세요. 선장님 가족인 아가씨가 몸이 안 좋아서 불편하게 하고 싶지 않습니다. 원하시면 제가 직접 얼굴을 보여 줄 수 있는지 물어보겠습니다.
 
 059. RAUL: Doutor, o senhor está me enrolando, e eu não gosto de ser enrolado. Mas tudo bem, pergunta à moça. Eu sou um homem educado, eu espero. Só que a minha educação acaba daqui a dois minutos, e o Estêvão é menos educado do que eu.
-     하울: 박사, 나를 달래는 중이군, 난 그게 싫소. 하지만 좋소, 아가씨에게 물어보시오. 나는 예의 바른 사람이라 기다리겠소. 다만 내 예의는 이 분 뒤에 끝나고, 에스테방은 나보다 덜 예의 바르오.
+     하울: 박사, 나를 속이는 중이군, 난 그게 싫소. 하지만 좋소, 아가씨에게 물어보시오. 나는 예의 바른 사람이라 기다리겠소. 다만 내 예의는 2분 뒤에 끝나고, 에스테방은 나보다 덜 예의 바르오.
 
 060. KAIO: Capitão, eu vou entrar na cabine rapidinho. Se eu demorar mais de um minuto, o senhor puxa uma conversa comprida sobre o preço do óleo diesel, daquelas que ninguém aguenta ouvir. Eu sei que o senhor é craque nisso.
-     카이우: 선장님, 잠깐 선실에 들어가겠습니다. 일 분 넘게 걸리면 아무도 못 견디는 경유 가격 이야기를 길게 시작해 주세요. 선장님이 그 분야 달인이란 걸 압니다.
+     카이우: 선장님, 잠깐 선실에 들어가겠습니다. 1분 넘게 걸리면 아무도 못 견디는 경유 가격 이야기를 길게 시작해 주세요. 선장님이 그 분야 달인이란 걸 압니다.
 
 061. BETO: Pode deixar, doutor. Seu Raul, o senhor já viu como o preço do diesel subiu? Eu enchi o tanque em Santarém e paguei o olho da cara. Eu até falei com o dono do posto: assim eu viro pescador de remo.
      베투: 맡겨 주세요, 박사님. 하울 씨, 경유값 오른 거 보셨소? 산타렝에서 탱크를 채우는데 눈알 값을 냈소. 주유소 주인에게 그랬지, 이러다 노 젓는 어부가 되겠다고.
@@ -221,16 +221,16 @@
      카이우: 그럼 그가 보게 해선 안 돼요. 레일라니, 잘 들어요. 문은 열지 않고 당신은 조용히 있어요. 타데우가 말한 전화로 지금 경감님께 걸게요. 두 번째 계획을 시도해서 손해 볼 건 없어요.
 
 064. SIMONE: Aqui é a delegada Prado. Senhor Kaio, eu estou a quarenta minutos do ponto onde o senhor indicou, na lancha da PF, com três agentes. Quantos homens tem a Guarda do Rio e qual é o estado da moça?
-     시모니: 프라두 경감입니다. 카이우 씨, 알려 주신 지점에서 연방경찰 보트로 사십 분 거리이고 요원 세 명과 함께입니다. 강 경비대는 몇 명이고 아가씨 상태는 어떻습니까?
+     시모니: 프라두 경감입니다. 카이우 씨, 알려 주신 지점에서 연방경찰 보트로 40분 거리이고 요원 세 명과 함께입니다. 강 경비대는 몇 명이고 아가씨 상태는 어떻습니까?
 
 065. KAIO: Delegada, são pelo menos quatro homens armados, em duas lanchas. A moça está bem, mas assustada, e um deles pode reconhecê-la. O chefe é um tal de Raul, conhecido como Corvo, e ele diz que recebeu um aviso de alguém.
      카이우: 경감님, 최소 네 명의 무장한 사람이 보트 두 척에 있습니다. 아가씨는 괜찮지만 겁먹었고, 그중 한 명이 알아볼 수 있습니다. 우두머리는 코르부로 알려진 하울이고 누군가에게 연락을 받았다고 합니다.
 
 066. SIMONE: Entendido. Eu preciso de quarenta minutos. O senhor consegue segurar a situação sem confronto e sem deixar que eles abram a cabine? Se não conseguir, diga uma só palavra, e eu aciono o apoio aéreo.
-     시모니: 알겠습니다. 사십 분이 필요합니다. 대치 없이, 그리고 선실을 열지 못하게 하면서 상황을 버틸 수 있나요? 못 하면 한 단어만 말하세요, 항공 지원을 부르겠습니다.
+     시모니: 알겠습니다. 40분이 필요합니다. 대치 없이, 그리고 선실을 열지 못하게 하면서 상황을 버틸 수 있나요? 못 하면 한 단어만 말하세요, 항공 지원을 부르겠습니다.
 
 067. KAIO: Consigo segurar, delegada. A gente vai ganhar tempo conversando, sem pressa e sem provocar ninguém. O capitão Beto é craque nisso, ele está falando de diesel há três minutos e o Raul está perdendo a paciência.
-     카이우: 버틸 수 있습니다, 경감님. 서두르지 않고 도발하지 않으면서 대화로 시간을 벌겠습니다. 베투 선장님이 달인이라 삼 분째 경유 얘기를 하고 있고 하울은 인내심을 잃고 있어요.
+     카이우: 버틸 수 있습니다, 경감님. 서두르지 않고 도발하지 않으면서 대화로 시간을 벌겠습니다. 베투 선장님이 달인이라 3분째 경유 얘기를 하고 있고 하울은 인내심을 잃고 있어요.
 
 
 ### 장면 6 — 같은 곳, 새벽 2시 50분 (하울이 누구에게서 연락을 받았는지 드러난다)
@@ -253,7 +253,7 @@
      하울: 하하, 용감한 건지 바보인지 아직 결정 못 했소. 에스테방, 지금 올라가서 문을 열어! 박사는 조용히 있고 선장도 그래, 아니면 누가 강을 지배하는지 상기시키려고 하늘에 한 발 쏘겠소.
 
 074. BETO: Seu Raul, o senhor já pensou que esse barco é o meu ganha-pão e o dos meus filhos? Eu estou aqui há trinta anos e nunca causei problema para ninguém. Se o senhor quer mexer com a moça, mexa comigo antes.
-     베투: 하울 씨, 이 배가 저와 제 자식들의 생계라는 걸 생각해 봤소? 삼십 년 여기 있었고 누구에게도 문제를 일으킨 적 없소. 아가씨를 건드리려면 나부터 건드리시오.
+     베투: 하울 씨, 이 배가 저와 제 자식들의 생계라는 걸 생각해 봤소? 30년 여기 있었고 누구에게도 문제를 일으킨 적 없소. 아가씨를 건드리려면 나부터 건드리시오.
 
 075. RAUL: Velho teimoso. Eu respeito a sua idade, mas eu respeito mais quem me paga. Estêvão, anda logo! Eu não vou repetir uma terceira vez.
      하울: 고집 센 영감. 나이는 존중하지만 돈 주는 사람을 더 존중하오. 에스테방, 서둘러! 세 번째로는 말 안 하겠소.
@@ -265,7 +265,7 @@
      하울: 연방 당국? 이 강에서는 연방 당국이 늦게 와서 일찍 떠나오. 박사는 허세를 부리는 거고, 나는 허세 부리는 얼굴을 잘 알아.
 
 078. KAIO: Pode ser, seu Raul, mas olha para trás. Aquele ponto de luz azul subindo o rio, rápido, a uns dois quilômetros, não é pescador. Ninguém pesca de madrugada com luz azul e velocidade de lancha.
-     카이우: 그럴 수도 있지만 뒤를 보세요, 하울 씨. 강을 거슬러 빠르게 올라오는 이 킬로미터쯤의 파란 불빛은 어부가 아닙니다. 새벽에 파란 불에 보트 속도로 고기 잡는 사람은 없어요.
+     카이우: 그럴 수도 있지만 뒤를 보세요, 하울 씨. 강을 거슬러 빠르게 올라오는 2킬로미터쯤의 파란 불빛은 어부가 아닙니다. 새벽에 파란 불에 보트 속도로 고기 잡는 사람은 없어요.
 
 079. ESTÊVÃO: Chefe, ele tem razão. Isso aí é lancha da PF, eu conheço a luz. Eles chegaram mais rápido do que a gente imaginava. A gente tem que dar no pé agora, senão vai todo mundo preso.
      에스테방: 두목, 저 사람 말이 맞아요. 연방경찰 보트예요, 불빛을 압니다. 생각보다 빨리 왔어요. 지금 도망쳐야 해요, 아니면 전부 잡혀요.
@@ -311,7 +311,7 @@
 092. SIMONE: Eu prometo, capitão. O seu barco é prova, mas só vai ficar retido o tempo de uma perícia rápida, no máximo dois dias. Eu mesma providencio um barco emprestado para o senhor trabalhar, e ninguém vai perder nada.
      시모니: 약속합니다, 선장님. 배는 증거이지만 빠른 감정 시간만, 길어야 이틀 보관됩니다. 일하실 수 있게 제가 직접 대여 배를 마련하고 아무도 손해 보지 않게 하겠습니다.
 
-093. LEILANI: Obrigada, delegada. Capitão Beto, obrigada pelo cuca de banana e por não ter deixado eles entrarem. O senhor é um herói de rio.
+093. LEILANI: Obrigada, delegada. Capitão Beto, obrigada pela cuca de banana e por não ter deixado eles entrarem. O senhor é um herói de rio.
      레일라니: 고맙습니다, 경감님. 베투 선장님, 바나나 케이크와 저들을 못 들어오게 해 주셔서 감사해요. 강의 영웅이세요.
 
 094. BETO: Que nada, minha filha, eu só estava falando de diesel. Mas se quiser me chamar de herói, eu aceito, e o meu filho vai ficar com ciúmes. Agora vai com a delegada, que o resto do caminho é com ela.
@@ -356,7 +356,7 @@
      레일라니: 네. 의원이 있는 파티에서 음료를 날랐고 로드리구가 그 사람을 어떤 아가씨와 찍었어요. 나중에 의원이 바지선 법안에 찬성하지 않으면 사진이 언론에 나갈 거라고 했어요. 주방 문에서 다 들었어요.
 
 107. SIMONE: Entendi. Isso entra no depoimento como ameaça de extorsão. Você foi muito corajosa, Leilani. Vamos fazer uma pausa de dez minutos, e eu peço um lanche para você e para o doutor Fernandes.
-     시모니: 알겠어요. 협박 사실로 진술에 들어갑니다. 아주 용감했어요, 레일라니. 십 분 쉬고 당신과 페르난데스 박사님을 위해 간식을 주문하겠습니다.
+     시모니: 알겠어요. 협박 사실로 진술에 들어갑니다. 아주 용감했어요, 레일라니. 10분 쉬고 당신과 페르난데스 박사님을 위해 간식을 주문하겠습니다.
 
 
 ### 장면 9 — 마을 선착장, 아침 10시 (엘레나, 타데우와의 화상 통화와 카이우의 마음)
@@ -373,16 +373,16 @@
      엘레나: 그 히우 솜브리우의 주인은 누구야? 바지 사장 이름은 싫고 판사가 받아들일 서류가 있는 배후 인물이나 집단을 원해. 그게 없으면 예쁜 관계도만 있는 거야.
 
 112. TADEU: Eu estou perto, chefe. Falta a certidão da junta comercial, que a delegada vai pedir por ordem judicial, e um cartório de Belém onde o contrato social foi registrado. Amanhã de manhã eu devo ter a resposta, ou pelo menos uma pista bem forte.
-     타데우: 가까워요, 팀장님. 연방경찰이 법원 명령으로 요청할 상업등기소 증명서와 사회계약이 등록된 벨렝의 공증소 서류가 남았어요. 내일 아침이면 답이나 아주 강한 단서를 얻을 겁니다.
+     타데우: 가까워요, 팀장님. 연방경찰이 법원 명령으로 요청할 상업등기소 증명서와 정관이 등록된 벨렝의 공증소 서류가 남았어요. 내일 아침이면 답이나 아주 강한 단서를 얻을 겁니다.
 
 113. HELENA: Muito bem. Kaio, você precisa dormir quatro horas antes de qualquer outra coisa. Eu não aceito agente cansado tomando decisão no meio de uma investigação que está esquentando.
-     엘레나: 좋아. 카이우, 다른 무엇보다 먼저 네 시간은 자야 해. 열기가 오르는 수사 중에 피곤한 요원이 결정을 내리는 건 받아들이지 않아.
+     엘레나: 좋아. 카이우, 다른 무엇보다 먼저 4시간은 자야 해. 열기가 오르는 수사 중에 피곤한 요원이 결정을 내리는 건 받아들이지 않아.
 
 114. KAIO: Pode deixar, chefe. Eu vou dormir na pousada da vila, com a janela trancada e a bolsa embaixo da cama. Mas antes eu preciso ver como a Leilani está, porque ela passou a noite inteira com medo.
      카이우: 알겠습니다, 팀장님. 마을 여관에서 창문을 잠그고 가방을 침대 밑에 두고 자겠습니다. 하지만 그 전에 레일라니가 어떤지 봐야 합니다, 밤새 두려워했으니까요.
 
 115. HELENA: Vai, mas com calma. E, Kaio, uma coisa: a Bianca ainda é uma pessoa em risco, e talvez em pior risco do que a Leilani agora. Você está fazendo planos para ela?
-     엘레나: 가, 하지만 차분히. 그리고 카이우, 하나 더. 비앙카는 여전히 위험한 사람이고 이제 레일라니보다 더 위험할 수도 있어. 그 사람을 위한 계획이 있어?
+     엘레나: 가, 하지만 차분히. 그리고 카이우, 하나 더. 비앙카는 여전히 위험에 처해 있고 이제 레일라니보다 더 위험할 수도 있어. 그 사람을 위한 계획이 있어?
 
 116. KAIO: Eu tenho uma ideia, chefe. Se a gente conseguir contato seguro com ela hoje, a delegada pode oferecer a mesma proteção. Eu sinto que eu devo isso à Bianca, mesmo que no começo eu tenha sido meio frio com ela.
      카이우: 생각이 있습니다, 팀장님. 오늘 안전한 연락이 되면 경감님이 같은 보호를 제안할 수 있어요. 처음에 제가 그 사람에게 좀 차가웠더라도 비앙카에게 빚이 있다고 느낍니다.
@@ -396,7 +396,7 @@
 
 ### 장면 10 — 마을 여관 앞, 낮 12시 (잠들기 전 도착한 비앙카의 메시지)
 119. LEILANI: Kaio, eu consegui comer uma sopa e dormir meia hora, e me sinto mais gente. A delegada disse que amanhã uma equipe vem buscar a gente em um helicóptero, e a minha mãe vai poder ouvir a minha voz.
-     레일라니: 카이우, 수프를 먹고 삼십 분 잤더니 좀 사람답게 느껴져요. 경감님이 내일 팀이 헬리콥터로 우리를 데리러 올 거고 어머니가 제 목소리를 들을 수 있다고 하셨어요.
+     레일라니: 카이우, 수프를 먹고 30분 잤더니 좀 사람답게 느껴져요. 경감님이 내일 팀이 헬리콥터로 우리를 데리러 올 거고 어머니가 제 목소리를 들을 수 있다고 하셨어요.
 
 120. KAIO: Isso é uma ótima notícia, Leilani. Você merece. E eu quero te dizer uma coisa: eu fui um dos que demorou a entender o que estava acontecendo com você e com a Bianca. Me perdoe, se puder.
      카이우: 아주 좋은 소식이에요, 레일라니. 그럴 자격이 있어요. 하나 말하고 싶은데, 당신과 비앙카에게 무슨 일이 있는지 이해하는 데 저도 늦은 사람 중 하나였어요. 가능하면 용서해 줘요.

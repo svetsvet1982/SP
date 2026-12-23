@@ -28,7 +28,7 @@
      시모니: 카이우, 좋은 아침이에요. 일찍 왔네요. 일곱 시에 오라고 했는데 아직 여섯 시 반이고, 벌써 커피를 들고 있네요.
 
 002. KAIO: Bom dia, delegada. Eu sou carioca, mas aprendi uma coisa nessa viagem: aqui no Pará o dia começa antes do sol. Se eu dormir até tarde, perco a melhor parte da manhã.
-     카이우: 좋은 아침입니다, 델레가다. 저는 카리오카지만 이번 출장에서 하나 배웠어요. 여기 파라에서는 하루가 해보다 먼저 시작해요. 늦잠 자면 아침의 제일 좋은 때를 놓칩니다.
+     카이우: 좋은 아침입니다, 경감님. 저는 카리오카지만 이번 출장에서 하나 배웠어요. 여기 파라에서는 하루가 해보다 먼저 시작해요. 늦잠 자면 아침의 제일 좋은 때를 놓칩니다.
 
 003. SIMONE: Pode me chamar de Simone, a gente já trabalha junto há alguns dias. E me diz uma coisa: você leu o relatório que eu mandei ontem à noite?
      시모니: 그냥 시모니라고 불러요. 우리 며칠째 같이 일하고 있잖아요. 그런데 하나 말해 줘요. 어젯밤에 보낸 보고서 읽었어요?
@@ -49,7 +49,7 @@
      카이우: 정직하다는 게 당신한테는 무슨 뜻이죠? 저는 실어선 안 될 걸 나르는 "정직한" 배를 많이 봤거든요.
 
 009. SIMONE: Significa que ele não aceita carga sem ver o papel. Por isso mesmo ele me procurou semana passada: um cliente pediu pra ele levar umas caixas sem nota, e o Beto estava com a pulga atrás da orelha.
-     시모니: 서류 없이는 짐을 안 받는다는 뜻이에요. 그래서 지난주에 그가 저를 찾아왔어요. 한 고객이 영수증 없이 상자 몇 개를 실어 달라고 했는데, 베투가 수상하다고 느꼈거든요.
+     시모니: 서류 없이는 짐을 안 받는다는 뜻이에요. 그래서 지난주에 그가 저를 찾아왔어요. 한 고객이 세금계산서 없이 상자 몇 개를 실어 달라고 했는데, 베투가 수상하다고 느꼈거든요.
 
 010. KAIO: Ótimo. Um capitão desconfiado vale mais que um radar. Vamos subir no barco, então, e eu prometo não falar de futebol nos primeiros dez minutos.
      카이우: 좋네요. 의심 많은 선장은 레이더보다 낫죠. 그럼 배에 올라요. 처음 십 분은 축구 얘기 안 하겠다고 약속합니다.
@@ -93,7 +93,7 @@
      시모니: 어떤 소리요, 선장님? 어제 지나갈 때는 아무 소리도 못 들었는데요.
 
 023. CAPITÃO BETO: É um zumbido baixinho, de noite, quando o motor está desligado. Parece geladeira velha. Peça de trator não zumbe, delegada, só aparelho ligado na tomada zumbe.
-     베투 선장: 밤에 엔진을 끄면 나는 낮은 윙윙 소리야. 낡은 냉장고 같아. 트랙터 부품은 윙윙거리지 않아요, 형사님. 전원 꽂은 기계만 그러지.
+     베투 선장: 밤에 엔진을 끄면 나는 낮은 윙윙 소리야. 낡은 냉장고 같아. 트랙터 부품은 윙윙거리지 않아요, 경감님. 전원 꽂은 기계만 그러지.
 
 024. KAIO: Então essas caixas estão ligadas em alguma bateria, e alguém quer que elas funcionem durante a viagem. Isso já é uma boa pista, Capitão. Eu quero ver o papel dessa carga antes de abrir qualquer caixa.
      카이우: 그럼 그 상자들이 어떤 배터리에 연결돼 있고, 누군가 여행 중에도 작동하길 바라는 거네요. 이미 좋은 단서예요, 선장님. 상자를 열기 전에 그 짐의 서류부터 보고 싶어요.
@@ -119,7 +119,7 @@
      카이우: 엄마, 그렇게 불평하다 목 쉬겠어요. 말이 나왔으니 말인데, 일요일에 미사 가세요?
 
 031. DONA NEIDE: Vou, claro. Vou rezar pelo Azulão e por você, nessa ordem. Brincadeira, meu filho, por você primeiro. E a Dona Lourdes, da igreja aqui do lado, me convidou pro culto de quinta, e eu vou também, porque ela faz um bolo de fubá que é uma bênção.
-     네이지 부인: 가야지, 당연하지. 아줄랑 위해서 그리고 너를 위해서 기도할 거야, 이 순서로. 농담이다, 너 먼저지. 그리고 옆 교회 롤데스 자매가 목요일 예배에 초대했는데, 그분 옥수수 케이크가 축복이라서 나도 갈 거야.
+     네이지 부인: 가야지, 당연하지. 아줄랑 위해서 그리고 너를 위해서 기도할 거야, 이 순서로. 농담이다, 너 먼저지. 그리고 옆 교회 루르지스 자매가 목요일 예배에 초대했는데, 그분 옥수수 케이크가 축복이라서 나도 갈 거야.
 
 032. KAIO: Que beleza, mãe. Deus agradece, e o bolo de fubá também. Só não esquece de rezar pra eu não pegar chuva aqui, que o rio já está cheio demais.
      카이우: 좋네요, 엄마. 하느님도 고마워하시고 옥수수 케이크도 그렇겠죠. 다만 제가 여기서 비 안 맞게 기도해 주세요, 강이 벌써 너무 불었거든요.
@@ -159,8 +159,8 @@
 043. TADEU: E tem uma ordem, visse? Primeiro a gente fotografa o papel do jeito que ele foi achado, com a data e a hora aparecendo na foto. Depois eu gero um código de cada imagem, e o código nunca mais pode mudar.
      타데우: 그리고 순서가 있어요, 알죠? 먼저 서류를 발견된 그대로 날짜와 시간이 보이게 사진으로 찍어요. 그다음 제가 사진마다 코드를 만드는데, 그 코드는 다시는 바뀌면 안 돼요.
 
-044. KAIO: Então eu fotografo sem mexer em nada. Eu li a nota fiscal número zero zero quatro dois um sete, emitida no dia doze, com peso declarado de duas mil e quinhentas toneladas. Eu só descrevo o que está escrito, sem opinar?
-     카이우: 그럼 아무것도 건드리지 않고 찍는 거군요. 세금계산서 번호는 004217, 발행일은 십이 일, 신고된 무게는 이천오백 톤이에요. 제 의견 없이 적힌 그대로만 설명하면 되나요?
+044. KAIO: Então eu fotografo sem mexer em nada. Eu li a nota fiscal número zero zero quatro dois um sete, emitida no dia doze, com peso declarado de quatro toneladas. Eu só descrevo o que está escrito, sem opinar?
+     카이우: 그럼 아무것도 건드리지 않고 찍는 거군요. 세금계산서 번호는 004217, 발행일은 십이 일, 신고된 무게는 사 톤이에요. 제 의견 없이 적힌 그대로만 설명하면 되나요?
 
 045. HELENA: Exatamente. Anote o que você vê, e deixe a interpretação para o relatório. Se você escrever "isso é falso" no meio da lista, a defesa diz que você já chegou com a ideia pronta.
      엘레나: 정확해요. 보이는 걸 적고 해석은 보고서로 미루세요. 목록 한가운데에 "이건 가짜다"라고 쓰면 변호인이 당신이 결론을 정해 놓고 왔다고 말할 거예요.
@@ -175,20 +175,20 @@
      엘레나: 사본도요. 어디서 왔고 누가 가져왔고 어떤 상태였는지 적어요. 서류가 어디서 나왔는지 설명하지 못하면 예쁜 종잇조각이 될 뿐이고, 베투는 억울하게 곤란해질 수 있어요.
 
 049. KAIO: Entendi, chefe. Vou preparar a primeira folha de registro agora e, quando terminar, eu mando uma foto dela. Hoje à tarde a delegada vai me apresentar o homem dos papéis do porto.
-     카이우: 알겠습니다, 상관님. 지금 첫 기록지를 만들고 끝나면 사진을 보낼게요. 오늘 오후에 경감님이 항구 서류 담당자를 소개해 주기로 했어요.
+     카이우: 알겠습니다, 팀장님. 지금 첫 기록지를 만들고 끝나면 사진을 보낼게요. 오늘 오후에 경감님이 항구 서류 담당자를 소개해 주기로 했어요.
 
 ### 장면 5 — 항만 사무소, 오후 (서류 담당자 제우지치와 시모니 앞에서 증거 보관 기록지를 쓴다)
 050. SIMONE: Kaio, este é o senhor Deusdete, que cuida dos papéis de embarque aqui no porto há trinta anos. Ele concordou em olhar a nota com a gente, sem fazer perguntas.
      시모니: 카이우, 이분은 이곳 항구에서 삼십 년째 선적 서류를 맡고 계신 제우지치 씨예요. 질문 없이 우리와 함께 이 서류를 봐 주기로 하셨어요.
 
 051. DEUSDETE: Boa tarde, rapaz. Eu faço vista grossa pra muita coisa pequena, mas pra papel de porto eu tenho olho de águia. Já dei uma olhada nessa nota hoje cedo, e posso dizer que tem coisa que não bate.
-     제우지치: 안녕하시오, 젊은이. 작은 일엔 눈감아 주는 편이지만 항구 서류에는 매의 눈이라오. 오늘 아침 이 영수증을 한번 봤는데 안 맞는 게 있다고 말할 수 있소.
+     제우지치: 안녕하시오, 젊은이. 작은 일엔 눈감아 주는 편이지만 항구 서류에는 매의 눈이라오. 오늘 아침 이 세금계산서을 한번 봤는데 안 맞는 게 있다고 말할 수 있소.
 
 052. KAIO: O senhor me conta o que viu, seu Deusdete, mas devagar, que a delegada vai anotar na folha de registro. O que o senhor achou não vale nada se ninguém escrever quem falou, onde e quando.
      카이우: 뭘 보셨는지 말씀해 주세요, 제우지치 씨, 다만 천천히요. 경감님이 기록지에 적을 거예요. 누가 어디서 언제 말했는지 적지 않으면 찾아내신 것도 소용이 없어요.
 
 053. DEUSDETE: Ora, que burocracia! Mas tá bom. A data da nota é doze, e o conhecimento de embarque diz que a carga foi recebida no porto dia dez. A nota nasceu depois da carga. Isso não bate, e o selo parece liso, impresso.
-     제우지치: 허, 무슨 관료주의람! 하지만 좋소. 영수증 날짜는 십이 일인데 선적 증서에는 짐이 십 일에 항구에서 접수됐다고 되어 있소. 영수증이 짐보다 나중에 생긴 거요. 안 맞고, 도장도 매끈해서 인쇄한 것 같소.
+     제우지치: 허, 무슨 관료주의람! 하지만 좋소. 세금계산서 날짜는 십이 일인데 선적 증서에는 짐이 십 일에 항구에서 접수됐다고 되어 있소. 세금계산서이 짐보다 나중에 생긴 거요. 안 맞고, 도장도 매끈해서 인쇄한 것 같소.
 
 054. SIMONE: Anotado: "Declaração verbal do senhor Deusdete, no escritório do porto, hoje, às quinze horas e dez minutos." Seu Deusdete, o senhor prefere que o seu nome conste ou que a gente escreva "funcionário do porto"?
      시모니: 기록했어요. "제우지치 씨의 구두 진술, 오늘 항구 사무소, 15시 10분." 제우지치 씨, 성함이 기록에 들어가는 게 좋으세요, 아니면 "항구 직원"이라고 쓸까요?
@@ -197,7 +197,7 @@
      제우지치: "항구 직원"이라고 쓰시오, 제발. 평화롭게 은퇴하고 싶으니. 하지만 이 말을 했다는 것엔 서명하겠소, 단 이 기록지는 잠가 두고 경감님만 열어야 하오.
 
 056. SIMONE: Combinado. Eu guardo no cofre da delegacia, e o livro de entrada e saída registra todo mundo que abrir. Kaio, agora a nota: você coloca a cópia no saco, escreve a etiqueta e eu confiro.
-     시모니: 좋아요. 경찰서 금고에 보관하고 출입 장부에 여는 사람을 전부 적을 거예요. 카이우, 이제 영수증이에요. 사본을 봉투에 넣고 라벨을 쓰면 제가 확인할게요.
+     시모니: 좋아요. 경찰서 금고에 보관하고 출입 장부에 여는 사람을 전부 적을 거예요. 카이우, 이제 세금계산서이에요. 사본을 봉투에 넣고 라벨을 쓰면 제가 확인할게요.
 
 057. KAIO: Etiqueta número um: nota fiscal zero zero quatro dois um sete, cópia colorida, recebida do Capitão Beto, no porto de Santarém, às quinze e vinte. Estado: dobrada ao meio, mancha de café no canto, sem rasuras.
      카이우: 라벨 1번. 세금계산서 004217, 컬러 사본, 산타렝 항구에서 베투 선장에게 받음, 15시 20분. 상태는 반으로 접힘, 모서리에 커피 얼룩, 지운 자국 없음.
@@ -293,7 +293,7 @@
      베투 선장: 오늘 저녁은 내가 사지, 두 분 친절에 대한 감사로. 먹는 동안 카이우는 무역 쪽 사람이 어떻게 가짜 서류를 그렇게 잘 아는지 설명해 주게.
 
 087. KAIO: Boa pergunta, Capitão. Eu li muita nota fiscal na vida, e a gente aprende com o tempo que o papel conta a verdade mesmo quando quer mentir. É só saber o que perguntar a ele.
-     카이우: 좋은 질문이세요, 선장님. 살면서 영수증을 많이 읽다 보니, 서류는 거짓말을 하려 할 때조차 진실을 말한다는 걸 배웠어요. 뭘 물어야 하는지만 알면 되죠.
+     카이우: 좋은 질문이세요, 선장님. 살면서 세금계산서을 많이 읽다 보니, 서류는 거짓말을 하려 할 때조차 진실을 말한다는 걸 배웠어요. 뭘 물어야 하는지만 알면 되죠.
 
 088. SIMONE: O Kaio acertou a resposta de político: respondeu sem responder. Mas deixa pra lá. Agora a parte séria: eu falei com o juiz de plantão e consegui uma autorização para olhar uma única caixa, amanhã cedo.
      시모니: 카이우가 정치인식 대답을 했네요, 답하지 않으면서 답하기. 뭐 됐어요. 이제 진지한 부분이에요. 당직 판사와 얘기해서 내일 아침에 상자 딱 하나를 살펴볼 허가를 받았어요.
@@ -375,7 +375,7 @@
      카이우: 알겠습니다. 베투에게 들은 바로는 웃는 남자 이름은 지우송이에요. 하지만 그는 중개인, 심부름꾼일 뿐이에요. 봉투값을 내는 건 다른 사람이고, 그 사람은 아직 나타나지 않았어요.
 
 113. HELENA: Exato. E o mensageiro nunca tem o nome do patrão, mas sempre tem o telefone. Se a delegada conseguir parar o carro, eu quero o telefone dele. Mas só se for legal, com ordem do juiz.
-     엘레나: 맞아요. 그리고 심부름꾼은 주인의 이름은 몰라도 전화번호는 항상 갖고 있죠. 형사님이 차를 세울 수 있다면 그의 전화번호를 원해요. 단, 합법적으로, 판사 명령이 있을 때만요.
+     엘레나: 맞아요. 그리고 심부름꾼은 주인의 이름은 몰라도 전화번호는 항상 갖고 있죠. 경감님이 차를 세울 수 있다면 그의 전화번호를 원해요. 단, 합법적으로, 판사 명령이 있을 때만요.
 
 114. SIMONE: Eu já tenho a ordem da caixa, mas o telefone é outra coisa. Se ele se recusar, só posso reter o aparelho por seis horas, e a Justiça demora mais que isso pra abrir o conteúdo.
      시모니: 상자에 대한 명령은 있지만 전화는 별개예요. 그가 거부하면 기기를 여섯 시간만 보관할 수 있고, 내용을 열람하는 데는 법원이 그보다 오래 걸려요.
@@ -384,13 +384,13 @@
      카이우: 그럼 다른 방법이 필요해요. 타데우, 웃는 남자의 전화가 이 부두 근처 안테나에 연결됐을 거예요. 새벽 두 시에 근처에 어떤 번호들이 있었는지 알 수 있나요?
 
 116. TADEU: Isso só com pedido formal à operadora, e a Dra. Marlene teria que ajudar, mas ela está em Brasília. Eu preparo o pedido hoje e a delegada assina de lá. Amanhã de tarde a gente tem a lista, arretado!
-     타데우: 그건 통신사에 정식 요청을 해야 하고 마를레니 박사가 도와야 하는데 브라질리아에 있어요. 오늘 요청서를 준비하고 형사님이 거기서 서명하면 돼요. 내일 오후엔 목록이 나올 거예요, 끝내주죠!
+     타데우: 그건 통신사에 정식 요청을 해야 하고 마를레니 박사가 도와야 하는데 브라질리아에 있어요. 오늘 요청서를 준비하고 경감님이 거기서 서명하면 돼요. 내일 오후엔 목록이 나올 거예요, 끝내주죠!
 
 117. HELENA: Faz certinho, Tadeu. Eu quero tudo dentro da lei, sem atalho, porque amanhã isso vai pra uma audiência e nenhum advogado de defesa pode achar um furo no nosso papel.
      엘레나: 정확하게 해요, 타데우. 모든 걸 법대로, 지름길 없이요. 내일 청문회에 올라갈 거고 어떤 피고 측 변호사도 우리 서류에서 허점을 못 찾아야 하니까요.
 
 118. KAIO: Pode deixar, chefe. Falando em papel, a nota dessa carga veio com o selo de uma casa de câmbio no verso: "Câmbio Gomes e Filhos". Eu achei estranho, porque pagar frete de equipamento não é coisa de casa de câmbio.
-     카이우: 맡겨 주세요, 상관님. 서류 얘기가 나왔으니, 이 짐 영수증 뒷면에 환전소 도장이 있었어요. "깜비우 고메스 이 필류스". 장비 운임을 환전소가 낸다는 건 이상해 보였어요.
+     카이우: 맡겨 주세요, 팀장님. 서류 얘기가 나왔으니, 이 짐 세금계산서 뒷면에 환전소 도장이 있었어요. "깜비우 고메스 이 필류스". 장비 운임을 환전소가 낸다는 건 이상해 보였어요.
 
 119. HELENA: Câmbio Gomes e Filhos. Guarda esse nome, Kaio, eu vou pedir pro Tadeu pesquisar o dono da casa, mas sem fazer barulho. Se for quem eu estou pensando, a investigação ganha outro tamanho.
      엘레나: 깜비우 고메스 이 필류스. 그 이름을 기억해 두세요, 카이우. 타데우에게 그 환전소 주인을 조용히 조사하라고 시킬게요. 제가 생각하는 사람이라면 수사의 크기가 달라져요.
@@ -399,7 +399,7 @@
      시모니: 지우송의 차가 방금 제 검문을 지나갔어요. 상자 서류를 확인했는데 카이우 것과 같은 가짜 서류예요. 일부러 차를 보내 줬어요, 그가 목적지까지 상자를 가져가게요.
 
 121. HELENA: Boa decisão, delegada. Um carro solto leva a gente mais longe que um carro parado. Tadeu, você consegue colocar um rastreador discreto no veículo sem violar a lei?
-     엘레나: 좋은 판단이에요, 형사님. 풀어 준 차가 세운 차보다 우리를 더 멀리 데려가죠. 타데우, 법을 어기지 않고 차량에 눈에 띄지 않는 추적기를 달 수 있나요?
+     엘레나: 좋은 판단이에요, 경감님. 풀어 준 차가 세운 차보다 우리를 더 멀리 데려가죠. 타데우, 법을 어기지 않고 차량에 눈에 띄지 않는 추적기를 달 수 있나요?
 
 
 ### 장면 10 — 도나 카실다 호 갑판, 해 뜰 무렵 (베투와 카이우가 밤을 정리하고 다음 날을 준비한다)
@@ -407,7 +407,7 @@
      베투 선장: 말문이 막힐 뻔했어, 젊은이. 내가 그 남자를 붙잡으려는데 그가 기사에게 연락한다며 내 무전기를 집었어. 내가 조심하지 않았으면 우리 대화를 들었을 거야.
 
 123. KAIO: Mas o senhor segurou ele com o café e a conversa. Eu estava vendo daqui e quase aplaudi. O senhor tem talento pra isso, Capitão. Se a vida no rio acabar, o senhor tem futuro na minha profissão.
-     카이우: 하지만 선장님이 커피와 대화로 붙잡으셨죠. 여기서 보다가 박수칠 뻔했어요. 재능이 있으세요, 선장님. 강 생활이 끝나면 제 직업에서 미래가 있으세요.
+     카이우: 하지만 선장님이 커피와 대화로 붙잡으셨죠. 여기서 보다가 박수칠 뻔했어요. 재능이 있으세요, 선장님. 강 생활이 끝나면 제 직업에서 일하셔도 되겠어요.
 
 124. CAPITÃO BETO: Deus me livre, trabalhar de noite o tempo todo! Eu gosto é de dormir cedo e acordar com cheiro de café. Mas se o meu barco ajudar a pegar quem anda enchendo o rio de coisa suja, eu faço o que for preciso.
      베투 선장: 세상에, 밤새 일하다니 질색이야! 난 일찍 자고 커피 냄새에 깨는 게 좋아. 하지만 내 배가 강을 더러운 것으로 채우는 놈들을 잡는 데 도움이 된다면 뭐든 하겠어.
@@ -425,7 +425,7 @@
      베투 선장: 내 몫의 이야기는 끝까지 버티지. 그리고 오늘 아침에 내가 뭘 할지 아나? 조선소 주인에게 이상하게 여길 부탁을 할 거야. 기관실에 숨겨진 카메라를 달아 달라고.
 
 129. KAIO: Com a autorização da delegada, a gente instala a câmera e um rastreador que só a Polícia Federal sabe que existe. O senhor concorda, Capitão?
-     카이우: 형사님 허가가 있으면 카메라와 연방경찰만 아는 추적기를 설치할 수 있어요. 동의하세요, 선장님?
+     카이우: 경감님 허가가 있으면 카메라와 연방경찰만 아는 추적기를 설치할 수 있어요. 동의하세요, 선장님?
 
 130. CAPITÃO BETO: Concordo, mas com uma condição: se o rio ficar perigoso, você me avisa e eu viro o barco de volta. Eu cuido da minha gente, mas gente minha inclui você agora.
      베투 선장: 동의하지만 조건이 하나 있어. 강이 위험해지면 자네가 알려 주고 나는 배를 돌려 돌아오는 거야. 난 내 사람들을 챙기는데, 이제 자네도 내 사람이야.

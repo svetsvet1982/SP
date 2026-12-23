@@ -31,7 +31,7 @@
      엘레나: 좋은 아침이에요, 카이우. 세 시간 잔 얼굴이네요. 뭐든 하기 전에, 리스본에 올 때 아무도 안 따라붙었는지부터 말해 봐요.
 
 002. KAIO: Bom dia, chefe. Cheguei ontem às onze da noite, peguei o metrô duas vezes na direção errada de propósito e ninguém repetiu o trajeto comigo. Pelo menos, ninguém que eu tenha visto.
-     카이우: 좋은 아침입니다, 팀장님. 어제 밤 11시에 도착해서, 일부러 지하철을 두 번 반대 방향으로 탔는데 같은 경로를 반복한 사람은 없었어요. 적어도 제 눈에 보인 사람은요.
+     카이우: 좋은 아침입니다, 팀장님. 어젯밤 11시에 도착해서, 일부러 지하철을 두 번 반대 방향으로 탔는데 같은 경로를 반복한 사람은 없었어요. 적어도 제 눈에 보인 사람은요.
 
 003. HELENA: "Pelo menos ninguém que eu tenha visto" não é relatório, é desculpa. Mas deixa pra lá. Me lembre onde estamos, porque eu quero ouvir o resumo na sua voz, não no papel do Tadeu.
      엘레나: "적어도 제 눈에 보인 사람은"은 보고가 아니라 변명이에요. 하지만 넘어가죠. 우리가 어디까지 왔는지 당신 목소리로 요약해 줘요. 타데우의 서류 말고요.
@@ -137,7 +137,7 @@
 036. TADEU: Anota o homem da jaqueta cinza, sem fazer força. Mas agora o seu trabalho é o envelope: se alguém tentar tomar, a prova perde a cadeia. Segura junto ao corpo, nunca em bolsa aberta.
      타데우: 회색 점퍼 남자는 무리하지 말고 적어 둬. 하지만 지금 네 일은 봉투야. 누가 빼앗으면 증거는 연속성을 잃어. 몸에 붙여서 들고 열린 가방엔 넣지 마.
 
-037. KAIO: Debaixo do casaco, preso ao cinto. Estou subindo em direção a Alfama. No reflexo de uma vitrine de conservas vejo uma senhora com sacola de pão, dois estudantes e o jaqueta cinza do outro lado, olhando uma montra de sapatos.
+037. KAIO: Debaixo do casaco, preso ao cinto. Estou subindo em direção a Alfama. No reflexo de uma vitrine de conservas vejo uma senhora com sacola de pão, dois estudantes e o jaqueta cinza do outro lado, olhando uma vitrine de sapatos.
      카이우: 외투 안쪽 벨트에 고정했어. 알파마 쪽으로 올라가는 중이야. 통조림 가게 진열창 반사로 빵 봉지 든 아주머니, 학생 둘, 그리고 건너편에서 신발 진열대를 보는 회색 점퍼가 보여.
 
 038. TADEU: Segundo avistamento do jaqueta cinza, mas ainda pode ser coincidência de quem mora ali. Segue, e me avisa de qualquer um que fique perto do envelope.
@@ -146,7 +146,7 @@
 039. KAIO: Cheguei ao ponto do bonde amarelo. Subiu uma mulher de casaco vermelho, de costas, com o celular na orelha. Eu acho que já tinha visto ela perto da papelaria.
      카이우: 노란 전차 정류장에 도착했어. 빨간 코트를 입은 여자가 등을 보이고 휴대폰을 귀에 대고 탔어. 문구점 근처에서 본 것 같아.
 
-040. TADEU: Anota a hora e a parada. Dois rostos diferentes na mesma manhã já passam de coincidência, mas teu trabalho continua sendo o envelope. Se tentarem uma abordagem, você não resiste: entrega, porque o original está seguro no meu servidor, com hash.
+040. TADEU: Anota a hora e a parada. Dois rostos diferentes na mesma manhã já passam de coincidência, mas o seu trabalho continua sendo o envelope. Se tentarem uma abordagem, você não resiste: entrega, porque o original está seguro no meu servidor, com hash.
      타데우: 시간과 정류장을 적어. 같은 아침에 서로 다른 얼굴 둘이면 우연을 넘어서지만 네 일은 여전히 봉투야. 접근해 오면 저항하지 말고 넘겨. 원본은 해시와 함께 내 서버에 안전하니까.
 
 041. KAIO: Entendido: a cópia é descartável, a cadeia não. Desci duas paradas depois e voltei a pé. A mulher não desceu, mas virou a cabeça pro lado em que eu estava, e eu fingi que ajeitava o sapato.
@@ -199,7 +199,7 @@
      카이우: 봉인된 봉투에 인쇄한 몇 장이 들어 있어요, 번호 7042입니다. 원본은 안 가져왔고 복사본뿐이며, 박사님이 기록지에 수령 서명을 해 주셨으면 합니다. 줄 번호, 약어, 금액 반올림 방식을 봐 주셨으면 해요.
 
 057. INÊS: Ora, ora. Dê cá. Pois, olhe só, isto é curioso. O traço do sete com a barrinha no meio é assim que o Mbala escreve, e eu conheço aquele homem há vinte anos. Se alguém falsificou isto, falsificou com muito cuidado.
-     이네스: 어머나. 이리 줘 봐요. 그래요, 이거 재미있네요. 가운데 가로획이 있는 7은 음발라가 쓰는 방식이고, 저는 그 사람을 20년 알았어요. 누가 이걸 위조했다면 아주 조심스럽게 했군요.
+     이네스: 어머나. 이리 주세요. 그래요, 이거 재미있네요. 가운데 가로획이 있는 7은 음발라가 쓰는 방식이고, 저는 그 사람을 20년째 알고 지내요. 누가 이걸 위조했다면 아주 조심스럽게 했군요.
 
 058. KAIO: A senhora reconheceu o nome sem eu ter dito. Isso é um problema pra mim, doutora, porque o nome do contabilista não estava em nenhuma folha que eu mostrei.
      카이우: 제가 말하지 않았는데 이름을 알아보셨네요. 저에게는 문제입니다, 박사님. 제가 보여 드린 어떤 쪽에도 그 회계사의 이름은 없었으니까요.
@@ -248,7 +248,7 @@
      카이우: 카스카이스 건물 세 층이면 장부의 네모, "정착"과 맞죠? 12쪽 네 번째 줄을 찾아봐 주세요.
 
 073. INÊS: Aqui está. Quadrado, quatro milhões e duzentos mil euros, data de março de há dois anos. O valor bate com a escritura que eu vi, dentro de uma margem de cem mil. Doutor, isso não cai do céu: ninguém inventa um número tão certo para enganar um estranho.
-     이네스: 여기 있네요. 네모, 420만 유로, 2년 전 3월 날짜. 제가 본 증서와 금액이 10만 이내로 맞아요. 박사님, 이건 하늘에서 떨어지는 게 아니에요. 낯선 사람을 속이려고 이렇게 정확한 숫자를 지어내진 않아요.
+     이네스: 여기 있네요. 네모, 420만 유로, 2년 전 3월 날짜. 제가 본 증서와 금액이 10만 이내로 맞아요. 박사님, 이건 우연히 생긴 숫자가 아니에요. 낯선 사람을 속이려고 이렇게 정확한 숫자를 지어내진 않아요.
 
 074. KAIO: Tá bem. Isso aumenta a chance de o caderno ser verdadeiro, mas não prova. Um adversário esperto poderia misturar dados reais com falsos pra nos conduzir a uma armadilha.
      카이우: 알겠어요. 장부가 진짜일 확률은 올라가지만 증명은 아니에요. 영리한 적이라면 진짜 데이터와 가짜를 섞어 우리를 함정으로 이끌 수도 있죠.
@@ -260,7 +260,7 @@
      카이우: 성탄절 일요일이면 규제 은행은 영업을 안 해요. 그 기록은 허구이거나, 은행을 안 거치는 수단, 가령 현금이나 현물 지급으로 이뤄진 거예요.
 
 077. INÊS: A segunda hipótese é mais provável. E é a mais interessante, porque o dinheiro vivo precisa de um homem que o carregue. Quem lava com círculos, quase sempre conta com um mensageiro de confiança. O caderno, aqui, está a mostrar-nos uma pessoa.
-     이네스: 두 번째 가설이 더 그럴듯해요. 그리고 더 흥미롭죠, 현금은 그걸 나를 사람이 필요하니까요. 동그라미로 세탁하는 쪽은 거의 항상 믿을 만한 운반책이 있어요. 이 장부가 지금 우리에게 한 사람을 보여 주고 있어요.
+     이네스: 두 번째 가설이 더 그럴듯해요. 그리고 더 흥미롭죠, 현금은 그걸 날라 줄 사람이 필요하니까요. 동그라미로 세탁하는 쪽은 거의 항상 믿을 만한 운반책이 있어요. 이 장부가 지금 우리에게 한 사람을 보여 주고 있어요.
 
 078. KAIO: Isso vale ouro. Vou anotar a página e a linha, e peço ao Tadeu pra cruzar as datas de feriado com outros lançamentos parecidos. Se houver outros domingos, a gente tem um padrão.
      카이우: 금만큼 값져요. 쪽과 줄을 적어 두고, 타데우에게 공휴일 날짜를 비슷한 다른 기록과 교차 대조해 달라고 할게요. 일요일이 더 있으면 패턴이 생겨요.
@@ -276,22 +276,22 @@
      네이지: 얘야, 밥은 먹었니? 내가 세 번 전화했는데 안 받더라. 성모송 한 번 외우고 이모를 불러 경찰서에 가려던 참이었는데, 네가 출장 중이란 게 생각났어.
 
 082. KAIO: Oi, mãe, desculpa. Eu estava numa reunião longa e o celular tava no silencioso. Comi sim, comi um pastel de nata e um bacalhau bem salgado. Aqui é tudo bacalhau, mãe, parece que o país inteiro nasceu dentro de uma panela.
-     카이우: 안녕, 엄마, 미안. 긴 회의 중이라 전화가 무음이었어. 먹었어, 파스텔 지 나타랑 아주 짠 대구 요리를. 여기는 다 대구야, 엄마, 나라 전체가 냄비 안에서 태어난 것 같아.
+     카이우: 안녕, 엄마, 미안. 긴 회의 중이라 전화가 무음이었어. 먹었어, 파스텔 드 나타랑 아주 짠 대구 요리를. 여기는 다 대구야, 엄마, 나라 전체가 냄비 안에서 태어난 것 같아.
 
 083. NEIDE: Bacalhau é comida de gente séria, não zombe. Mas me diga, você viu o jogo ontem? O Azulão perdeu em casa por dois a um, e o árbitro foi uma vergonha. Eu fiquei tão nervosa que a Dona Zélia, da igreja, veio me trazer chá de erva-cidreira.
-     네이지: 대구는 진지한 사람들의 음식이야, 놀리지 마. 근데 어제 경기 봤니? 아주랑이 홈에서 2대 1로 졌는데, 심판이 창피할 정도였어. 내가 너무 신경이 곤두서서 교회의 젤리아 부인이 레몬밤차를 가져다줬단다.
+     네이지: 대구는 진지한 사람들의 음식이야, 놀리지 마. 근데 어제 경기 봤니? 아줄랑이 홈에서 2대 1로 졌는데, 심판이 창피할 정도였어. 내가 너무 신경이 곤두서서 교회의 젤리아 부인이 레몬밤차를 가져다줬단다.
 
 084. KAIO: Mãe, o Azulão tá perdendo em casa desde que o treinador resolveu escalar três zagueiros. Ninguém aguenta aquela retranca. Eu juro que, se botasse a minha tia no meio-campo, o time criava mais jogada.
-     카이우: 엄마, 감독이 수비수를 셋 쓰기로 한 뒤로 아주랑이 홈에서 계속 지고 있어. 그 수비 일색 전술은 아무도 못 견뎌. 우리 이모를 미드필더에 세워도 더 많은 공격이 나올걸.
+     카이우: 엄마, 감독이 수비수를 셋 쓰기로 한 뒤로 아줄랑이 홈에서 계속 지고 있어. 그 수비 일색 전술은 아무도 못 견뎌. 우리 이모를 미드필더에 세워도 더 많은 공격이 나올걸.
 
 085. NEIDE: Não fale mal da sua tia. Ela joga melhor do que muito volante que a gente tem. Agora, falando sério, aquele pênalti não foi pênalti. O menino mal encostou! Eu vi pela televisão da vizinha, três vezes, em câmera lenta.
      네이지: 이모 흉보지 마라. 이모가 우리 팀 수비형 미드필더보다 잘 뛴단다. 아무튼 진지하게, 그 페널티는 페널티가 아니었어. 그 애는 거의 건드리지도 않았다니까! 이웃집 텔레비전으로 슬로모션으로 세 번 봤어.
 
 086. KAIO: Mãe, a senhora já virou comentarista de VAR. Tá pronta pra assumir a bancada. Vou mandar o seu currículo pra televisão, vai ter até apelido, "Dona Neide do Replay".
-     카이우: 엄마, 이제 VAR 해설자가 다 되셨네. 방송석을 맡을 준비 됐어요. 엄마 이력서를 방송국에 보낼게, 별명도 생길걸. "리플레이의 네이지 부인."
+     카이우: 엄마, 이제 VAR 해설자가 다 됐네. 방송석 맡을 준비 됐어. 엄마 이력서를 방송국에 보낼게, 별명도 생길걸. "리플레이의 네이지 부인."
 
 087. NEIDE: Debochado. Seu pai, que Deus o tenha, dizia que eu tinha olho de águia pra impedimento. Mas deixa isso. Você está dormindo direito? Está com a voz mais cansada, e eu sou sua mãe, eu conheço.
-     네이지: 놀리기는. 네 아버지가, 하느님이 거두셨지만, 내가 오프사이드엔 독수리 눈이라고 하셨어. 그건 됐고. 잘 자고 있니? 목소리가 더 지쳤어, 나는 네 엄마니까 알아.
+     네이지: 놀리기는. 돌아가신 네 아버지는 내가 오프사이드엔 독수리 눈이라고 하셨어. 그건 됐고. 잘 자고 있니? 목소리가 더 지쳤어, 나는 네 엄마니까 알아.
 
 088. KAIO: Tô dormindo, mãe, na medida do possível. É que o trabalho de comércio exterior tem muita papelada e muita reunião. Mas eu tô bem, de verdade. A Luíza manda um beijo e diz que não é pra senhora se preocupar.
      카이우: 자고 있어, 엄마, 가능한 만큼. 무역 일이 서류도 회의도 많아서 그래. 하지만 진짜 괜찮아. 루이자가 뽀뽀를 보내고 걱정 말래.
@@ -307,18 +307,18 @@
 
 ### 장면 7 — 호텔 객실, 밤 (마푸투의 기자 아멜리아가 암호화 통화로 연락한다)
 092. AMÉLIA: Boa noite, senhor Kaio. Aqui é Amélia Nhantumbo, de Maputo. O seu colega Tadeu deu-me este número e disse que a chamada é segura. Peço desculpa pela hora, mas não pude esperar.
-     아멜리아: 안녕하세요, 카이우 씨. 마푸투의 아멜리아 냔툼부입니다. 동료 타데우 씨가 이 번호를 주면서 통화가 안전하다고 했어요. 시간이 늦어 죄송하지만 기다릴 수 없었어요.
+     아멜리아: 안녕하세요, 카이우 씨. 마푸투의 아멜리아 냔툼보입니다. 동료 타데우 씨가 이 번호를 주면서 통화가 안전하다고 했어요. 시간이 늦어 죄송하지만 기다릴 수 없었어요.
 
 093. KAIO: Boa noite, senhora Amélia. Pode falar, a linha está protegida. Mas vou pedir que a senhora evite nomes de pessoas e lugares específicos até eu confirmar que ninguém mais está ouvindo.
      카이우: 안녕하세요, 아멜리아 씨. 말씀하세요, 회선은 보호돼 있어요. 다만 아무도 더 안 듣는다고 확인될 때까지 특정인 이름과 장소는 피해 주세요.
 
-094. AMÉLIA: Compreendo. Serei objectiva. Há três semanas, fiz uma reportagem sobre terrenos portuários em Moçambique que mudaram de dono sem concurso público. Desde então, um carro cinzento estaciona em frente da minha casa de manhã e à noite.
+094. AMÉLIA: Compreendo. Serei objetiva. Há três semanas, fiz uma reportagem sobre terrenos portuários em Moçambique que mudaram de dono sem concurso público. Desde então, um carro cinza estaciona em frente da minha casa de manhã e à noite.
      아멜리아: 이해해요. 요점만 말할게요. 3주 전에 공개 입찰 없이 주인이 바뀐 모잠비크 항만 부지에 대한 기사를 썼어요. 그 뒤로 아침저녁으로 회색 차 한 대가 우리 집 앞에 서 있어요.
 
 095. KAIO: Isso é preocupante. A senhora já falou com o seu diretor ou com alguma organização de proteção de jornalistas? Eu não posso assumir responsabilidade pela sua segurança, mas posso orientar sobre o básico.
      카이우: 걱정스럽네요. 편집국장이나 기자 보호 단체와는 얘기해 보셨나요? 제가 안전을 책임질 수는 없지만 기본적인 부분은 조언할 수 있어요.
 
-096. AMÉLIA: O meu director sabe, mas está com medo. Recebi uma chamada de um número escondido, que me disse, em tom muito educado, que "o livro certo deve ficar fechado". Foi só isso. Nenhuma ameaça directa, mas eu percebi.
+096. AMÉLIA: O meu diretor sabe, mas está com medo. Recebi uma chamada de um número escondido, que me disse, em tom muito educado, que "o livro certo deve ficar fechado". Foi só isso. Nenhuma ameaça direta, mas eu percebi.
      아멜리아: 편집국장은 알지만 겁먹고 있어요. 번호를 숨긴 전화가 아주 정중한 말투로 "옳은 책은 닫혀 있어야 한다"고 했어요. 그게 전부였어요. 직접적인 위협은 아니었지만 알아들었죠.
 
 097. KAIO: "O livro certo deve ficar fechado". Eles sabem que a senhora tem relação com o caderno, ou estão apenas testando a sua reação. Seja como for, a senhora não deve mais discutir esse assunto no seu telefone normal.
@@ -339,7 +339,7 @@
 102. AMÉLIA: Só os terrenos. Mas tenho um segundo texto quase pronto, em que cito, sem nome, "um contabilista que guarda os livros". Se o senhor me pedir, eu seguro a publicação até a situação em Luanda esclarecer.
      아멜리아: 부지만요. 하지만 거의 완성한 두 번째 글이 있고, 거기엔 이름 없이 "장부를 보관하는 회계사"를 인용했어요. 당신이 요청하면 루안다 상황이 분명해질 때까지 게재를 미룰게요.
 
-103. KAIO: Eu agradeço e peço sim. Segure o texto por pelo menos quarenta e oito horas. Vou saber mais amanhã, e te aviso por esse mesmo canal. Se eu não ligar, pergunte pro Tadeu.
+103. KAIO: Eu agradeço e peço sim. Segure o texto por pelo menos quarenta e oito horas. Vou saber mais amanhã, e lhe aviso por esse mesmo canal. Se eu não ligar, pergunte pro Tadeu.
      카이우: 감사하고, 요청드립니다. 최소 48시간 게재를 미뤄 주세요. 내일 더 알게 될 테니 같은 채널로 알려 드릴게요. 제가 연락하지 않으면 타데우에게 물어보세요.
 
 104. AMÉLIA: Assim farei. Cuide-se, senhor Kaio. Em Moçambique dizemos que o rio que não se vê é o que mais arrasta. Parece que estamos todos dentro de um rio assim.

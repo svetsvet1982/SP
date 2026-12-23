@@ -25,7 +25,6 @@
 - **tipo assim** — 이를테면, 그러니까 (구어체 추임새)
 - **ponto de controle** — 검문 지점, 대조 지점
 - **seguir o dinheiro** — 돈의 흐름을 쫓다
-- **jogar verde para colher maduro** — 슬쩍 떠보아 속내를 끌어내다
 
 ## 대본
 
@@ -59,7 +58,7 @@
      타데우: 정확해요. 그리고 계좌 명의자는 니테로이에 사는 여성으로 빵집에서 일해요. 그녀가 끝인지 또 하나의 고리인지는 모르지만, 빵집이라는 말에 빵 문장 때문에 소름이 돋았어요.
 
 010. KAIO: Tadeu, eu preciso dizer isso em voz alta antes de a senhora Helena dizer por mim: eu não fiz essa transferência. Eu não tenho acesso à conta da fachada, e a minha senha nunca entrou lá.
-     카이우: 타데우, 엘레나 상관님이 대신 말씀하시기 전에 제가 소리 내어 해야 할 말이 있어요. 저는 그 이체를 하지 않았어요. 위장 회사 계좌 접근 권한이 없고 제 비밀번호는 거기 들어간 적이 없어요.
+     카이우: 타데우, 엘레나 국장님이 대신 말씀하시기 전에 제가 소리 내어 해야 할 말이 있어요. 저는 그 이체를 하지 않았어요. 위장 회사 계좌 접근 권한이 없고 제 비밀번호는 거기 들어간 적이 없어요.
 
 011. HELENA: Eu sei, e o Tadeu já conferiu quem tem acesso. Mas isso é exatamente o tipo de pergunta que o Dr. Fausto vai fazer, e eu quero que você responda com os fatos que a gente tem, não com os que a gente gostaria de ter.
      엘레나: 알아, 타데우가 이미 누가 접근 권한이 있는지 확인했어. 하지만 그게 바로 파우스투 박사가 할 질문이고, 나는 네가 우리가 바라는 사실이 아니라 가진 사실로 답하길 바라.
@@ -68,7 +67,7 @@
      카이우: 알겠어요. 그럼 월요일 제 시간표는 이래요. 7시 10분 집을 나섰고, 7시 40분 줄리아와 아사 노르치에 도착했고, 7시 45분 문에서 긁힌 자국을 발견했어요. 전부 이 종이에 있어요.
 
 013. HELENA: Bom começo, mas eu vou apagar o papel depois, porque papel de preparação é arma pra quem encontrar. Você repassa duas vezes e guarda na memória, uai. E separa fato de impressão: "vi a porta arranhada" é fato, "acho que foi alguém de dentro" é impressão.
-     엘레나: 좋은 시작이지만 나중에 그 종이는 지울 거야, 준비용 종이는 찾는 사람에게 무기가 되니까. 두 번 되짚고 머릿속에 넣어, 우아. 그리고 사실과 인상을 구분해. "문에 긁힌 자국을 봤다"는 사실이고 "내부인 같다"는 인상이야.
+     엘레나: 좋은 시작이지만 나중에 그 종이는 지울 거야, 준비용 종이는 찾는 사람에게 무기가 되니까. 두 번 되짚고 머릿속에 넣어. 그리고 사실과 인상을 구분해. "문에 긁힌 자국을 봤다"는 사실이고 "내부인 같다"는 인상이야.
 
 014. KAIO: E se ele me perguntar sobre as transferências, o que eu falo? Porque eu sei que tem mais um detalhe que me incomoda, o nome da padaria, e eu tenho medo de preencher o silêncio dele com palpite.
      카이우: 이체에 대해 물으면 뭐라고 해요? 신경 쓰이는 게 하나 더 있는데 빵집 이름이고, 그의 침묵을 추측으로 채울까 봐 걱정돼요.
@@ -145,7 +144,7 @@
      타데우: 카이우, 마지막으로 뒷얘기 하나. 만약 다 틀어지면, 안 그러길 바라지만, 루이자에게 내가 직접 알릴까 국장님이 알릴까?
 
 038. KAIO: Se der tudo errado, ela merece ouvir de alguém que gosta dela, e esse alguém é você. Mas não vai dar, Tadeu, porque a gente vai pôr as cartas na mesa na hora certa.
-     카이우: 다 틀어지면 그녀를 좋아하는 사람에게서 듣는 게 맞고 그건 너야. 하지만 안 그럴 거야, 타데우, 때가 되면 우리가 카드를 모두 테이블에 올릴 테니까.
+     카이우: 다 틀어지면 그녀를 좋아하는 사람에게서 듣는 게 맞고 그건 너야. 하지만 안 그럴 거야, 타데우, 때가 되면 우리가 패를 모두 까놓을 테니까.
 
 ### 장면 3 — Sala de entrevistas da corregedoria — nove horas (파우스투의 첫 면담, 사실과 시간표)
 
@@ -164,7 +163,7 @@
 043. FAUSTO: Notou ou já sabia que ia encontrar? Essa distinção me importa. Há agentes que chegam já cientes do que vão ver, e a surpresa deles é uma encenação bem ensaiada.
      파우스투: 알아챘습니까, 아니면 발견할 줄 이미 알았습니까? 그 구분이 중요합니다. 볼 것을 알고 도착해서 놀라는 건 잘 연습한 연기인 요원도 있으니까요.
 
-044. KAIO: Notei, doutor. Eu não sabia de nada. Eu só reparo em fechaduras há quinze anos, é um hábito, e o arranhão estava novo, com o metal ainda brilhante.
+044. KAIO: Notei, doutor. Eu não sabia de nada. Eu reparo em fechaduras há quinze anos, é um hábito, e o arranhão estava novo, com o metal ainda brilhante.
      카이우: 알아챘습니다, 박사님. 아무것도 몰랐습니다. 저는 십오 년 동안 자물쇠를 보는 버릇이 있고, 긁힌 자국은 금속이 아직 반짝일 만큼 새것이었습니다.
 
 045. FAUSTO: Registro. O senhor tem o hábito de fotografar lacres. Por quê? Na maioria dos serviços, ninguém fotografa o lacre de um cofre que está fechado.
@@ -243,8 +242,8 @@
 
 ### 장면 5 — Sala de entrevistas — onze horas (두 번째 라운드, 압박과 침묵)
 
-069. FAUSTO: Vamos retomar. Eu li o seu histórico: o senhor foi recrutado há doze anos pelo doutor Orestes Villela, e desde então o senhor frequenta a casa dele aos domingos. É correto?
-     파우스투: 재개하겠습니다. 이력을 읽었습니다. 십이 년 전 오레스치스 비레라 박사에게 영입되었고 이후 일요일마다 그 집을 방문하시는군요. 맞습니까?
+069. FAUSTO: Vamos retomar. Eu li o seu histórico: o senhor foi recrutado há onze anos pelo doutor Orestes Villela, e desde então o senhor frequenta a casa dele aos domingos. É correto?
+     파우스투: 재개하겠습니다. 이력을 읽었습니다. 십일 년 전 오레스치스 비레라 박사에게 영입되었고 이후 일요일마다 그 집을 방문하시는군요. 맞습니까?
 
 070. KAIO: Frequentava, com mais regularidade no passado. Hoje eu vou uma vez por mês, às vezes menos, porque a minha esposa e eu moramos em Brasília, e ele em Sobradinho.
      카이우: 예전에는 더 규칙적으로 갔습니다. 지금은 한 달에 한 번, 때론 그보다 적게 가고, 아내와 저는 브라질리아에, 그분은 소브라지뉴에 삽니다.
@@ -353,12 +352,12 @@
 ### 장면 7 — Bar do Zé, Asa Sul — noite (동료들과 축구 중계 논쟁)
 
 104. BRUNO: Mano, o jogo do Guanabara FC tá passando e o cara da transmissão só fala bobagem. Esse narrador acha que escanteio é gol, e olha que ele ganha pra isso.
-     브루누: 이봐, 과나바라 FC 경기가 나오는데 중계하는 사람이 헛소리만 해. 저 해설자는 코너킥이 골인 줄 알아, 그걸로 돈 받는 사람인데.
+     브루누: 이봐, 과나바라 FC 경기가 나오는데 중계하는 사람이 헛소리만 해. 저 캐스터는 코너킥이 골인 줄 알아, 그걸로 돈 받는 사람인데.
 
-105. TADEU: Oxente, Bruno, você é policial, não é comentarista. E o Guanabara FC ganhou três a zero, então deixa o narrador em paz que ele tá empolgado.
-     타데우: 어머, 브루누, 넌 경찰이지 해설자가 아니야. 그리고 과나바라 FC가 3 대 0으로 이기고 있으니 흥분한 캐스터 좀 내버려 둬.
+105. TADEU: Oxente, Bruno, você é policial, não é comentarista. E o Guanabara FC tá ganhando de três a zero, então deixa o narrador em paz que ele tá empolgado.
+     타데우: 아이고, 브루누, 넌 경찰이지 해설자가 아니야. 그리고 과나바라 FC가 3 대 0으로 이기고 있으니 흥분한 캐스터 좀 내버려 둬.
 
-106. KAIO: Eu não torço pra Guanabara FC, torço pro Tijuca Atlético, que perdeu no domingo com um gol contra no último minuto. Dá pra imaginar a minha tristeza?
+106. KAIO: Eu não torço pro Guanabara FC, torço pro Tijuca Atlético, que perdeu no domingo com um gol contra no último minuto. Dá pra imaginar a minha tristeza?
      카이우: 전 과나바라 FC 응원 안 하고 일요일에 마지막 순간 자책골로 진 치주카 아틀레치쿠를 응원해요. 제 슬픔이 상상돼요?
 
 107. JÚLIA: Eu nem sabia que o Tijuca tinha time profissional. Pensei que fosse um clube de bairro, tipo uma associação de aposentados jogando dominó.
@@ -391,11 +390,11 @@
 116. KAIO: Concordo, só que a gente trabalha pra uma instituição, e o Fausto cumpre procedimento. O que eu posso fazer é não dar o braço a torcer sem ter feito nada, e sair inteiro.
      카이우: 동의하지만 우리는 기관을 위해 일하고 파우스투는 절차를 이행해요. 제가 할 수 있는 건 아무 잘못도 없이 굴복하지 않고 온전히 나오는 것뿐이에요.
 
-117. JÚLIA: Eu acho que o senhor vai sair inteiro, sim. E se precisar de alguém pra lavar roupa suja, a gente tá aqui, mas só com cerveja gelada e sem fofoca.
+117. JÚLIA: Eu acho que você vai sair inteiro, sim. E se precisar de alguém pra lavar roupa suja, a gente tá aqui, mas só com cerveja gelada e sem fofoca.
      줄리아: 선배는 온전히 나오실 거예요. 그리고 속을 털어놓을 사람이 필요하면 저희가 여기 있어요, 차가운 맥주만 있고 험담은 없이요.
 
 118. BRUNO: Um brinde, então: ao Kaio, à Júlia, ao Tadeu, e ao Guanabara FC, que hoje não merece mas ganha mesmo assim. Saúde, galera!
-     브루누: 건배하자, 그럼. 카이우, 줄리아, 타데우, 그리고 오늘은 자격 없는데도 이기는 과나바라 FC를 위해. 건강을 위해, 다들!
+     브루누: 건배하자, 그럼. 카이우, 줄리아, 타데우, 그리고 오늘은 자격 없는데도 이기는 과나바라 FC를 위해. 건배, 다들!
 
 119. TADEU: Gente, eu vou ao banheiro e já volto, mas antes uma dica de nordestino: nunca discuta política depois da terceira cerveja, porque a opinião fica forte e o argumento fica fraco.
      타데우: 여러분, 화장실 갔다 올게요, 그 전에 북동부 사람의 팁 하나. 세 번째 맥주 뒤에는 정치 얘기 하지 마요, 의견은 세지고 논거는 약해지니까요.
@@ -442,7 +441,7 @@
      카이우: 가겠습니다, 국장님. 오늘 방에서, 복도에서, 시험에서 모든 것에 감사드리고 싶어요. 제가 혼자가 아니라고 느끼게 해 주신 유일한 분입니다.
 
 133. HELENA: Para com isso, que eu fico sem jeito. Vai pra casa, abraça a Luíza e come alguma coisa de verdade, não pastel. Eu aviso o Tadeu das passagens. Boa noite, meu filho.
-     엘레나: 그만해, 쑥스러워. 집에 가서 루이자를 안아 주고 빠스텔 말고 진짜 음식을 먹어. 타데우에게 항공권은 내가 알릴게. 잘 자, 얘야.
+     엘레나: 그만해, 쑥스러워. 집에 가서 루이자를 안아 주고 파스텔 말고 진짜 음식을 먹어. 타데우에게 항공권은 내가 알릴게. 잘 자, 얘야.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 오레스치스가 면담 내용(런던 주소 채널)을 "벽이 알려 줬다"며 이미 알고 있음(카이우만 의아해함). 파우스투의 "책이 암호로 쓰인 사례" 질문. 줄리아는 C 버전이라 새지 않은 쪽으로 증명 가능.

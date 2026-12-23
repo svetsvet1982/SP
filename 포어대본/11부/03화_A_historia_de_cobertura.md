@@ -183,7 +183,7 @@
 
 
 039. KAIO: Caramba, eu pisei na bola feio. Eu estou treinando pra mentir pro banco inteiro e entreguei o ouro pra minha esposa no primeiro bolo de macaxeira.
-     카이우: 이런, 심하게 실수했네. 은행 전체를 속이려고 훈련 중인데 첫 번째 카사바 케이크에 아내에게 금을 다 내줬어.
+     카이우: 이런, 심하게 실수했네. 은행 전체를 속이려고 훈련 중인데 첫 번째 카사바 케이크에 아내에게 다 불어 버렸어.
 
 
 040. LUÍZA: Relaxa, o segredo está bem guardado: eu só vou contar pra minha mãe, pro meu irmão e pra diretora da escola. Brincadeira, amor! Eu sou professora, não rádio.
@@ -519,7 +519,7 @@
 
 
 120. TADEU: Que mulher! Eu queria uma sogra assim, mas a minha manda eu comer menos pimenta e lavar a louça.
-     타데우: 대단한 분이네요! 저도 그런 장모님이 있으면 좋겠는데, 우리 장모님은 후추를 덜 먹고 설거지나 하라고 하세요.
+     타데우: 대단한 분이네요! 저도 그런 장모님이 있으면 좋겠는데, 우리 장모님은 매운 걸 덜 먹고 설거지나 하라고 하세요.
 
 
 121. KAIO: Aproveita, que sogra que manda lavar louça é sogra que quer o seu bem. Agora vai, tá na hora: me diz sinceramente, Tadeu, eu estou pronto?

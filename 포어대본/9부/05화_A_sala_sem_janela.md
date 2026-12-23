@@ -1,7 +1,7 @@
 # 9부 5화 — A sala sem janela (창문 없는 방)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아 ABIN 본부 4층(엘레나의 방, 회의실, 감찰부 면담실 "Sala 3"), 처남 이카루의 집 바비큐, 기술실 · 시점/날짜: 현재, 토요일 오전부터 월요일 오후까지
+> - 무대: 브라질리아 ABIN 본부 4층(엘레나의 방, 회의실, 감찰실 면담실 "Sala 3"), 처남 이카루의 집 바비큐, 기술실 · 시점/날짜: 현재, 토요일 오전부터 월요일 오후까지
 > - 등장인물: KAIO, HELENA, TADEU, JÚLIA, ORESTES, FAUSTO, MARISA, LUÍZA, ÍCARO
 > - 난이도: B1~B2 · 첩보 기술: 심문(면담) 준비 — 짧고 확인 가능한 사실만 말하고, 시간 기준점을 잡고, 침묵을 메우려 말을 보태지 않으며, 모르는 것은 모른다고 답하는 방어적 면담 요령 · 일상 대화 장면: 장면 2(이카루 집 바비큐, 축구 중계 논쟁·구어체 유머)
 > - 말투·방언 포인트: 타데우 "oxente", "visse?", "arretado"; 엘레나 "uai", "trem", "nó"; 카이우·이카루 리우·브라질리아의 구어체("tá ligado", "pô", "bora"). 파우스투는 정중하고 느린 표준어.
@@ -28,13 +28,13 @@
 
 ### 장면 1 — 토요일 오전, 엘레나의 방 (파우스투의 돌발 개입 뒤 엘레나가 대응 방침을 정한다)
 001. HELENA: Eu li o seu relatório de ontem à noite duas vezes, Kaio, e a conclusão é simples: o Fausto passou por cima da minha autoridade e mesmo assim está certo no essencial. Nós não avisamos a Corregedoria, e isso vai ter um preço.
-     엘레나: 어젯밤 보고서를 두 번 읽었어, 카이우. 결론은 간단해. 파우스투가 내 권한을 무시했는데도 본질적으로는 맞아. 우린 감찰부에 알리지 않았고 그 대가를 치르게 될 거야.
+     엘레나: 어젯밤 보고서를 두 번 읽었어, 카이우. 결론은 간단해. 파우스투가 내 권한을 무시했는데도 본질적으로는 맞아. 우린 감찰실에 알리지 않았고 그 대가를 치르게 될 거야.
 
 002. KAIO: Eu assumo a responsabilidade, chefe. A ideia foi minha e do Tadeu, e a senhora só autorizou. Se for preciso, eu coloco isso por escrito antes de segunda-feira.
      카이우: 제가 책임지겠습니다, 팀장님. 아이디어는 저와 타데우 거였고 팀장님은 승인만 하셨습니다. 필요하면 월요일 전에 서면으로 남기겠습니다.
 
 003. HELENA: Não precisa, uai. Responsabilidade a gente divide, e eu não vou deixar nenhum subordinado meu entrar numa fria sozinho só porque a Corregedoria acordou de mau humor.
-     엘레나: 그럴 필요 없어. 책임은 나눠 지는 거고, 감찰부가 기분 나쁘게 일어났다고 내 부하 누구도 혼자 곤경에 빠지게 두지 않을 거야.
+     엘레나: 그럴 필요 없어. 책임은 나눠 지는 거고, 감찰실이 기분 나쁘게 일어났다고 내 부하 누구도 혼자 곤경에 빠지게 두지 않을 거야.
 
 004. TADEU: Chefe, eu preciso colocar as cartas na mesa: o arquivo da versão Beta foi aberto às vinte e três e dez, e a conexão passou por um serviço de anonimato bem profissional. Isso não é coisa de curioso.
      타데우: 팀장님, 패를 다 내놓고 말씀드릴게요. 베타 버전 파일은 23시 10분에 열렸고, 접속은 꽤 전문적인 익명화 서비스를 거쳤어요. 호기심 많은 사람이 할 짓이 아니에요.
@@ -67,7 +67,7 @@
      엘레나: 나도 비유 하나 때문에 쉰여덟 살 사람을 비난하진 않겠지만 사실은 적어 둬. 의심이 들면 적어 놓고 가만히 있는 거야.
 
 014. TADEU: E se a Corregedoria decidir bater o martelo cedo demais, chefe? A Júlia pode virar o bode expiatório só porque o arquivo foi aberto de um computador de casa.
-     타데우: 감찰부가 너무 일찍 결론을 내려 버리면요, 팀장님? 집 컴퓨터에서 파일이 열렸다는 이유만으로 줄리아가 희생양이 될 수 있어요.
+     타데우: 감찰실이 너무 일찍 결론을 내려 버리면요, 팀장님? 집 컴퓨터에서 파일이 열렸다는 이유만으로 줄리아가 희생양이 될 수 있어요.
 
 015. HELENA: É por isso que eu quero todos de cabeça erguida na segunda-feira. Quem anda curvado parece culpado, e quem parece culpado já perdeu metade da conversa.
      엘레나: 그래서 월요일엔 모두가 떳떳하게 고개 들고 있길 바라는 거야. 구부정한 사람은 유죄처럼 보이고, 유죄처럼 보이면 대화의 반을 이미 진 거니까.
@@ -77,7 +77,7 @@
      이카루: 이게 누구야, 공무원 매형 아니신가! 후반전에 딱 맞춰 왔네, 휴식 시간 뒤에야 깨어나는 형 팀이랑 똑같이.
 
 017. KAIO: Fala baixo, Ícaro, que o Azulão ainda está vivo na tabela. Um jogo depois do outro, tá ligado? Hoje eu vim só para ver você sofrer.
-     카이우: 목소리 낮춰, 이카루. 아주랑은 아직 순위표에서 살아 있어. 한 경기씩이야, 알지? 오늘은 네가 괴로워하는 걸 보러 온 거야.
+     카이우: 목소리 낮춰, 이카루. 아줄랑은 아직 순위표에서 살아 있어. 한 경기씩이야, 알지? 오늘은 네가 괴로워하는 걸 보러 온 거야.
 
 018. LUÍZA: Meninos, por favor, é domingo. O primeiro que reclamar do juiz vai ajudar a lavar a louça, e eu já decidi que o árbitro hoje vai ser ruim.
      루이자: 얘들아, 제발, 일요일이야. 심판에 대해 먼저 불평하는 사람은 설거지 돕는 거고, 오늘 심판은 형편없을 거라고 내가 이미 정했어.
@@ -113,11 +113,11 @@
      루이자: 됐어, 둘 다 졌네. 둘이 설거지하고, 나는 맥주 들고 후반전을 평화롭게 볼 거야.
 
 029. KAIO: Justo. Mas só depois que o Azulão fizer o gol de empate, que eu tenho certeza que vem aos quarenta e cinco.
-     카이우: 공정하네. 그래도 아주랑이 동점골 넣은 다음에야. 45분에 나올 거라고 확신해.
+     카이우: 공정하네. 그래도 아줄랑이 동점골 넣은 다음에야. 45분에 나올 거라고 확신해.
 
 ### 장면 3 — 일요일 저녁, 4층 소회의실 (카이우가 줄리아에게 면담의 기본 요령을 가르친다)
 030. JÚLIA: Eu li o regulamento da Corregedoria três vezes hoje, Kaio, e mesmo assim sinto que vou tremer na cadeira. Tem alguma coisa que eu possa fazer para não parecer culpada só por estar nervosa?
-     줄리아: 오늘 감찰부 규정을 세 번 읽었는데도 의자에서 떨 것 같아요, 카이우. 긴장했다는 이유만으로 죄지은 것처럼 보이지 않으려면 할 수 있는 게 있나요?
+     줄리아: 오늘 감찰실 규정을 세 번 읽었는데도 의자에서 떨 것 같아요, 카이우. 긴장했다는 이유만으로 죄지은 것처럼 보이지 않으려면 할 수 있는 게 있나요?
 
 031. KAIO: Primeira regra: nervosismo não é prova de nada. Todo mundo fica nervoso numa sala fechada, e um bom entrevistador sabe disso. O que chama atenção é a mudança de comportamento ao longo da conversa.
      카이우: 첫째 규칙. 긴장은 아무것도 증명하지 않아. 닫힌 방에서는 누구나 긴장하고 좋은 면담관은 그걸 알아. 눈에 띄는 건 대화 도중에 행동이 바뀌는 거야.
@@ -137,8 +137,8 @@
 036. JÚLIA: Então a resposta ideal é curta e verdadeira, e depois eu espero. Mas e se ele perguntar uma coisa que eu não sei?
      줄리아: 그러니까 이상적인 답은 짧고 사실에 맞는 거고, 그다음엔 기다리는 거군요. 그럼 제가 모르는 걸 물으면요?
 
-037. KAIO: Você diz "não sei". Três palavras, sem enfeite. Nunca adivinhe, nunca complete, nunca diga "acho que foi assim" quando você não tem certeza, porque a hipótese de hoje vira a mentira de amanhã.
-     카이우: "모릅니다"라고 해. 세 단어, 장식 없이. 절대 추측하지 말고 채워 넣지 말고, 확신 없을 땐 "아마 이랬을 거예요"라고도 하지 마. 오늘의 가설이 내일의 거짓말이 되니까.
+037. KAIO: Você diz "não sei". Duas palavras, sem enfeite. Nunca adivinhe, nunca complete, nunca diga "acho que foi assim" quando você não tem certeza, porque a hipótese de hoje vira a mentira de amanhã.
+     카이우: "모릅니다"라고 해. 짧게, 장식 없이. 절대 추측하지 말고 채워 넣지 말고, 확신 없을 땐 "아마 이랬을 거예요"라고도 하지 마. 오늘의 가설이 내일의 거짓말이 되니까.
 
 038. JÚLIA: E o horário? Eu tenho péssima memória para horas. Se ele me perguntar o que eu fiz na sexta, às vinte e três e dez, eu não vou lembrar.
      줄리아: 시간은요? 저는 시각 기억력이 나빠요. 금요일 23시 10분에 뭘 했냐고 물으면 기억이 안 날 거예요.
@@ -214,11 +214,11 @@
      오레스치스: 배웠구나. 그리고 파우스투가 네 가상 출입증을 요구하면 기억해라. 네가 입사하던 해에 네 첫 토큰을 내가 설정했고 그런 오래된 접근 장치는 어떤 집에서든 약점이다.
 
 062. KAIO: Vou lembrar, e vou pedir ao Tadeu para revisar todos os meus acessos antigos. Obrigado, Orestes, o senhor sempre aparece quando eu mais preciso.
-     카이우: 기억할게요. 타데우에게 제 예전 접근 권한을 전부 점검해 달라고 부탁하겠습니다. 고맙습니다, 오레스치스, 제가 가장 필요할 때 늘 나타나 주세요.
+     카이우: 기억할게요. 타데우에게 제 예전 접근 권한을 전부 점검해 달라고 부탁하겠습니다. 고맙습니다, 오레스치스, 제가 가장 필요할 때 늘 나타나 주시네요.
 
 ### 장면 5 — 월요일 아침 8시 40분, 4층 복도 (카이우가 면담을 기다리며 마리자의 수다를 듣는다)
 063. MARISA: Bom dia, Kaio. Eu trouxe um café para você, porque quem vai tomar chá de cadeira antes de falar com a Corregedoria merece pelo menos um café decente.
-     마리자: 좋은 아침, 카이우. 커피 가져왔어요. 감찰부와 말하기 전에 하염없이 기다릴 사람은 적어도 괜찮은 커피는 마셔야죠.
+     마리자: 좋은 아침, 카이우. 커피 가져왔어요. 감찰실과 말하기 전에 하염없이 기다릴 사람은 적어도 괜찮은 커피는 마셔야죠.
 
 064. KAIO: Obrigado, Marisa, você é uma santa. Já tomei dois, mas esse eu aceito, porque dizem que a terceira dose dá sorte.
      카이우: 고마워요, 마리자, 천사세요. 이미 두 잔 마셨지만 이건 받을게요. 세 번째 잔이 행운을 가져온다더라고요.
@@ -244,10 +244,10 @@
 071. MARISA: Claro, e eu nem entendi o conteúdo direito. Era um negócio de um encontro num clube de barcos, não era? Acho que a gente tem coisa mais importante para se preocupar.
      마리자: 물론이죠. 사실 내용도 잘 이해 못 했어요. 보트 클럽에서 하는 접선이었죠? 우리가 걱정할 중요한 일이 더 많은 것 같아요.
 
-072. KAIO: É, parece bobagem mesmo. Pronto, a porta da Sala 3 abriu, e é a minha hora. Deseja-me sorte, Marisa.
+072. KAIO: É, parece bobagem mesmo. Pronto, a porta da Sala 3 abriu, e é a minha hora. Me deseje sorte, Marisa.
      카이우: 맞아요, 정말 별것 아닌 것 같네요. 자, 3호실 문이 열렸고 제 차례예요. 행운을 빌어 주세요, 마리자.
 
-### 장면 6 — 월요일 오전 9시, 감찰부 면담실 "Sala 3" (파우스투가 카이우를 면담하며 접근 기록을 제시한다)
+### 장면 6 — 월요일 오전 9시, 감찰실 면담실 "Sala 3" (파우스투가 카이우를 면담하며 접근 기록을 제시한다)
 073. FAUSTO: Bom dia, senhor Mendonça. Esta sala não tem janela, e isso é de propósito: sem janela, ninguém olha o relógio, e sem relógio a gente se concentra no que importa. A conversa está sendo gravada, e o senhor tem direito de pedir a presença da sua chefe a qualquer momento.
      파우스투: 좋은 아침입니다, 멘돈사 씨. 이 방에는 창이 없는데 일부러 그렇습니다. 창이 없으면 시계를 보지 않고, 시계가 없으면 중요한 것에 집중하니까요. 대화는 녹음되고 당신은 언제든 상관의 동석을 요구할 수 있습니다.
 
@@ -257,8 +257,8 @@
 075. FAUSTO: Ótimo. Vamos começar de maneira simples: conte-me sobre o senhor. A sua carreira, a sua família, e como o senhor entrou na agência.
      파우스투: 좋습니다. 간단하게 시작하죠. 당신에 대해 말해 보세요. 경력, 가족, 그리고 기관에 어떻게 들어왔는지.
 
-076. KAIO: Eu nasci na Tijuca, no Rio, fiz direito e entrei na agência há doze anos por indicação de um colega mais velho. Sou casado com a Luíza, que é professora de história, e moro em Brasília desde que entrei.
-     카이우: 리우의 치주카에서 태어나 법학을 했고, 12년 전 선배의 추천으로 기관에 들어왔습니다. 역사 교사인 루이자와 결혼했고 입사 이후 브라질리아에 삽니다.
+076. KAIO: Eu nasci na Tijuca, no Rio, fiz direito e entrei na agência há onze anos por indicação de um colega mais velho. Sou casado com a Luíza, que é professora de história, e moro em Brasília desde que entrei.
+     카이우: 리우의 치주카에서 태어나 법학을 했고, 11년 전 선배의 추천으로 기관에 들어왔습니다. 역사 교사인 루이자와 결혼했고 입사 이후 브라질리아에 삽니다.
 
 077. FAUSTO: Esse colega mais velho é o senhor Orestes Villela. Uma relação importante, imagino. O senhor lhe deve muito?
      파우스투: 그 선배가 오레스치스 비레라 씨군요. 중요한 관계겠습니다. 그에게 신세를 많이 졌습니까?
@@ -366,7 +366,7 @@
 111. KAIO: Tadeu, uma pergunta antes de continuar. A pessoa que abriu o arquivo Beta fora da rede e a pessoa que consultou o cofre com a minha credencial: podem ser a mesma?
      카이우: 계속하기 전에 질문 하나. 베타 파일을 망 밖에서 연 사람과 내 인증으로 보관소를 조회한 사람이 같은 사람일 수 있을까?
 
-112. TADEU: A diferença é de dois minutos, mermão. Às vinte e três e oito alguém consultou o cofre, e às vinte e três e dez o arquivo foi aberto em casa. Ou são duas pessoas muito coordenadas, ou uma pessoa muito rápida com dois computadores.
+112. TADEU: A diferença é de dois minutos, rapaz. Às vinte e três e oito alguém consultou o cofre, e às vinte e três e dez o arquivo foi aberto em casa. Ou são duas pessoas muito coordenadas, ou uma pessoa muito rápida com dois computadores.
      타데우: 2분 차이야, 친구. 23시 8분에 누군가 보관소를 조회했고 23시 10분에 집에서 파일이 열렸어. 아주 호흡이 맞는 두 사람이거나 컴퓨터 두 대를 쓰는 아주 빠른 한 사람이야.
 
 113. KAIO: Ou a mesma pessoa que queria tirar a atenção da gente com uma consulta barulhenta, enquanto abria o arquivo para ver se a isca era de verdade. Seria uma jogada para fazer a Júlia parecer culpada.
@@ -379,7 +379,7 @@
      카이우: 맞는 말이야. 그럼 팀장님께 네가 내 토큰을 감사하도록 정식 명령을 요청할게. 지금 우리가 눈감으면 곧 다른 누군가가 우리 대신 그렇게 할 거야.
 
 116. TADEU: Boa. E olha, eu guardo uma cópia do log em um disco que a Corregedoria não conhece. Não é ilegal, é só prudência. Água mole em pedra dura, tanto bate até que fura, e eu vou bater até aparecer um padrão.
-     타데우: 좋아. 그리고 감찰부가 모르는 디스크에 로그 사본을 보관해 둘게. 불법은 아니고 신중함일 뿐이야. 낙숫물이 바위를 뚫는다잖아, 패턴이 나올 때까지 두드릴 거야.
+     타데우: 좋아. 그리고 감찰실이 모르는 디스크에 로그 사본을 보관해 둘게. 불법은 아니고 신중함일 뿐이야. 낙숫물이 바위를 뚫는다잖아, 패턴이 나올 때까지 두드릴 거야.
 
 117. KAIO: Cuidado para não sair pela culatra, mermão. Se o Fausto descobrir um disco paralelo, ele vai achar que a gente tem alguma coisa a esconder.
      카이우: 역효과 안 나게 조심해, 친구. 파우스투가 병행 디스크를 발견하면 우리가 뭔가 숨긴다고 생각할 거야.
@@ -406,10 +406,10 @@
 124. KAIO: Londres? Eu conheço uma única pessoa em Londres que se comunica assim. A Maggie Holloway.
      카이우: 런던이요? 그렇게 연락하는 런던 사람은 한 명밖에 모릅니다. 매기 홀러웨이요.
 
-125. HELENA: Ela mesma. Escreveu: "Preciso do Kaio em Londres, quinta-feira. Algo no vosso lado apareceu no meu. Sem celular, sem avisar a Corregedoria." Seca como sempre, e eu detesto quando ela tem razão.
-     엘레나: 바로 그 사람. 이렇게 썼어. "카이우가 목요일에 런던에 와야 해요. 당신들 쪽의 무언가가 내 쪽에 나타났어요. 휴대전화 없이, 감찰부에는 알리지 말고." 늘 그렇듯 건조하고, 난 그 사람 말이 맞을 때가 싫어.
+125. HELENA: Ela mesma. Escreveu: "Preciso do Kaio em Londres, quinta-feira. Algo do lado de vocês apareceu no meu. Sem celular, sem avisar a Corregedoria." Seca como sempre, e eu detesto quando ela tem razão.
+     엘레나: 바로 그 사람. 이렇게 썼어. "카이우가 목요일에 런던에 와야 해요. 당신들 쪽의 무언가가 내 쪽에 나타났어요. 휴대전화 없이, 감찰실에는 알리지 말고." 늘 그렇듯 건조하고, 난 그 사람 말이 맞을 때가 싫어.
 
-126. KAIO: "Algo no vosso lado apareceu no meu." Chefe, isso pode ser o memorando Beta. Se aquele conteúdo falso apareceu em Londres, a pessoa que abriu o arquivo repassou para alguém no exterior.
+126. KAIO: "Algo do lado de vocês apareceu no meu." Chefe, isso pode ser o memorando Beta. Se aquele conteúdo falso apareceu em Londres, a pessoa que abriu o arquivo repassou para alguém no exterior.
      카이우: "당신들 쪽의 무언가가 내 쪽에 나타났어요." 팀장님, 베타 메모일 수 있습니다. 그 가짜 내용이 런던에 나타났다면 파일을 연 사람이 해외 누군가에게 전달한 겁니다.
 
 127. HELENA: Foi o que eu pensei, mas não vou bater o martelo antes de ouvir a Maggie. O Fausto vai querer te proibir de viajar durante a apuração, então a decisão de te mandar tem que ser minha e tem que ser formal.

@@ -28,9 +28,9 @@
 
 ### 장면 1 — 브라질리아, ABIN 사무실, 월요일 아침 (7화의 결과를 정리하고 루안다 출장을 확정한다)
 001. HELENA: Bom dia, pessoal. Para quem acordou agora, a nossa semana passada em São Paulo deixou três fatos: um pastor pressionado, um influenciador pago por uma empresa de fachada e um servidor em Luanda que visitou o perfil do Renato Matos.
-     엘레나: 모두 좋은 아침이에요. 이제 막 깬 사람을 위해 정리하면, 지난주 상파울루에서 얻은 사실은 셋이에요. 압박받는 목사, 위장 회사에게 돈을 받는 인플루언서, 그리고 레나투 마토스 프로필을 방문한 루안다의 서버.
+     엘레나: 모두 좋은 아침이에요. 이제 막 깬 사람을 위해 정리하면, 지난주 상파울루에서 얻은 사실은 셋이에요. 압박받는 목사, 위장 회사에서 돈을 받는 인플루언서, 그리고 레나투 마토스 프로필을 방문한 루안다의 서버.
 
-002. KAIO: E um quarto fato, doutora: o Renato não pode mais ser o Renato. Se alguém no Dudu ou na Rosana já desconfia dele, eu prefiro queimar a identidade a esperar que ela estoure nas minhas mãos.
+002. KAIO: E um quarto fato, doutora: o Renato não pode mais ser o Renato. Se alguém do Dudu ou da Rosana já desconfia dele, eu prefiro queimar a identidade a esperar que ela estoure nas minhas mãos.
      카이우: 그리고 네 번째 사실이 있습니다, 박사님. 레나투는 더는 레나투일 수 없어요. 두두나 호자나 쪽에서 의심한다면 그 신분이 제 손에서 터지길 기다리기보다 먼저 태워 버리겠습니다.
 
 003. HELENA: Concordo. O Renato fica guardado, vivo na internet, para a Rosana continuar vendo o perfil dele parado. Em Luanda, você vai ser Rafael Nogueira, auditor de segurança digital, contratado por uma empresa de seguros brasileira.
@@ -55,7 +55,7 @@
      타데우: 간단해요, 카이우 삼촌. 서버마다 일기장이 있고 우리는 그걸 접속 기록이라고 불러요. 거기에 누가 어느 기기로 몇 시에 들어왔는지 나와요. 그 기록을 얻으면 봇 주인을 추적할 수 있어요.
 
 010. HELENA: Mas a Fátima não pode entregar isso de graça, porque o contrato dela proíbe. A sua tarefa é conseguir que ela deixe você ver o registro sem violar nenhuma regra, e sem a gente cometer um crime em solo estrangeiro.
-     엘레나: 하지만 파치마가 공짜로 줄 수는 없어요, 계약상 금지니까요. 당신 임무는 그녀가 어떤 규칙도 어기지 않고 기록을 보게 해 주도록 하는 것, 우리가 외국에서 범죄를 저지르지 않도록 하는 것이에요.
+     엘레나: 하지만 파치마가 공짜로 줄 수는 없어요, 계약상 금지니까요. 당신 임무는 그녀가 어떤 규칙도 어기지 않고 기록을 보여 주게 하는 것, 우리가 외국에서 범죄를 저지르지 않도록 하는 것이에요.
 
 011. KAIO: Legalmente, então: pelo contrato de auditoria, o cliente tem direito a ver os registros do próprio ambiente, e eu posso alegar que a seguradora quer conferir como é feita a guarda. Funciona?
      카이우: 합법적으로 가자는 거군요. 감사 계약상 고객은 자기 환경의 기록을 볼 권리가 있고, 저는 보험사가 보관 방식을 확인하려 한다고 주장할 수 있어요. 통할까요?
@@ -71,15 +71,15 @@
 
 ### 장면 2 — 상파울루 공항 라운지와 루안다 택시, 화요일 (출국 전 디지털 흔적 지우기와 도착)
 015. TADEU: Presta atenção, que essa parte é o coração da viagem. Na fronteira de Luanda o celular pode ser pedido, aberto e copiado. Então o aparelho que você leva tem que ser o aparelho do Rafael Nogueira, e nada mais. Eu limpei tudo ontem, e agora vou te mostrar o que sobrou para você conferir.
-     타데우: 잘 들어요, 이 부분이 출장의 핵심이에요. 루안다 국경에서는 휴대폰을 요구해서 열고 복사할 수 있어요. 그러니 가져가는 기기는 라파엘 노게이라의 기기여야 하고 그 외엔 아무것도 없어야 해요. 어제 제가 다 지웠고, 이제 남은 게 뭔지 당신이 확인하도록 보여 줄게요.
+     타데우: 잘 들어요, 이 부분이 출장의 핵심이에요. 루안다 국경에서는 휴대폰을 요구해서 열고 복사할 수 있어요. 그러니 가져가는 기기는 하파엘 노게이라의 기기여야 하고 그 외엔 아무것도 없어야 해요. 어제 제가 다 지웠고, 이제 남은 게 뭔지 당신이 확인하도록 보여 줄게요.
 
 016. KAIO: Limpou como? Eu apaguei umas fotos e achei que bastava. A minha esposa diz que o meu celular é uma gaveta de bagunça organizada, mas nunca disse que era um perigo.
      카이우: 어떻게 지웠어요? 저는 사진 몇 장 지우면 충분한 줄 알았어요. 아내는 제 휴대폰이 정리된 서랍 같은 난장판이라고 하지만 위험하다고는 한 적이 없어요.
 
 017. TADEU: Apagar foto é só o começo, mermão. Eu tirei os dados de localização de tudo, desliguei a sincronização com a nuvem e esvaziei a lixeira, que guarda arquivo por trinta dias. Depois, restaurei o aparelho de fábrica e instalei só o que o Rafael instalaria: mapa, banco, aplicativo de táxi e uma música ruim.
-     타데우: 사진을 지우는 건 시작일 뿐이에요, 친구. 모든 것에서 위치 정보를 빼고 클라우드 동기화를 끄고, 30일간 파일을 보관하는 휴지통도 비웠어요. 그다음 공장 초기화를 하고 라파엘이 깔 만한 것만 깔았죠. 지도, 은행, 택시 앱, 그리고 별로인 노래 하나요.
+     타데우: 사진을 지우는 건 시작일 뿐이에요, 친구. 모든 것에서 위치 정보를 빼고 클라우드 동기화를 끄고, 30일간 파일을 보관하는 휴지통도 비웠어요. 그다음 공장 초기화를 하고 하파엘이 깔 만한 것만 깔았죠. 지도, 은행, 택시 앱, 그리고 별로인 노래 하나요.
 
-018. KAIO: Uma música ruim, por quê? Eu achei que o limpo era perfeito, sem nada.
+018. KAIO: Uma música ruim, por quê? Eu achei que limpo era não ter nada.
      카이우: 별로인 노래는 왜요? 저는 깨끗하다는 게 아무것도 없는 거라고 생각했는데요.
 
 019. TADEU: Porque aparelho vazio demais é suspeito. Quem confere na fronteira desconfia de celular que parece acabado de sair da caixa. A regra é limpar o que liga a você e deixar o que cabe ao personagem. Um histórico de navegação com receita de bolacha e previsão do tempo é mais convincente do que um histórico em branco.
@@ -92,7 +92,7 @@
      타데우: 브라질리아 사무실 금고에 둬요. 비밀번호 저장 없고 아는 네트워크도 없는 깨끗한 노트북만 가져가요. 당신 컴퓨터가 외워 둔 "네이지 여사님 집 와이파이" 같은 것도 없어요. 저장된 네트워크는 전부 지웠고 브라우저는 이제 비밀번호를 하나도 기억 못 해요.
 
 022. KAIO: Entendi: o que o Rafael não sabe, o aparelho dele também não sabe. Mas e a volta? Tudo que eu fizer lá vai deixar rastro no hotel e no táxi.
-     카이우: 알겠어요. 라파엘이 모르는 건 그의 기기도 몰라야 하는 거죠. 그런데 돌아올 때는요? 거기서 제가 하는 모든 일이 호텔과 택시에 흔적을 남길 텐데요.
+     카이우: 알겠어요. 하파엘이 모르는 건 그의 기기도 몰라야 하는 거죠. 그런데 돌아올 때는요? 거기서 제가 하는 모든 일이 호텔과 택시에 흔적을 남길 텐데요.
 
 023. TADEU: Por isso a segunda metade da regra: limpar enquanto se usa. Pague pequenas coisas em dinheiro, peça o recibo em papel e queime ou rasgue em pedaços em lugares diferentes, apague a lista de redes ao sair do hotel e não deixe aparelho conectado no carregador do quarto. Cada gesto desses é um fio que você corta antes que alguém o puxe.
      타데우: 그래서 규칙의 후반부가 있어요. 쓰는 동안 지우는 거예요. 작은 건 현금으로 내고, 종이 영수증은 받아서 서로 다른 곳에서 찢어 버리고, 호텔을 나설 때 네트워크 목록을 지우고, 객실 충전기에 기기를 연결해 두지 마요. 그런 동작마다 누군가 당기기 전에 당신이 잘라 놓는 실이에요.
@@ -129,7 +129,7 @@
      카이우: 알겠어요. 데이터센터나 화면을 사진으로 찍을 땐 어떻게 하죠? 서버를 관광객처럼 찍으면 파치마가 이상하게 볼 텐데요.
 
 034. TADEU: Não tira foto. Anota à mão num caderno comum, em letra miúda, e rasga a folha antes de dormir. Se precisar de imagem, é uma foto sem localização, tirada com o aparelho do Rafael, e eu apago o arquivo original e o recorte assim que você me mandar.
-     타데우: 사진은 찍지 마요. 평범한 공책에 작은 글씨로 손으로 적고 자기 전에 그 장을 찢어요. 이미지가 꼭 필요하면 위치 정보 없이 라파엘의 기기로 찍고, 보내 주는 즉시 원본과 잘라 낸 파일을 지울게요.
+     타데우: 사진은 찍지 마요. 평범한 공책에 작은 글씨로 손으로 적고 자기 전에 그 장을 찢어요. 이미지가 꼭 필요하면 위치 정보 없이 하파엘의 기기로 찍고, 보내 주는 즉시 원본과 잘라 낸 파일을 지울게요.
 
 035. KAIO: Beleza. Agora o próximo passo é a reunião de amanhã. Se eu tropeçar numa palavra técnica, a Fátima vai perceber que eu não sou auditor, e eu quero ensaiar com você.
      카이우: 좋아요. 다음은 내일 회의예요. 기술 용어에서 걸리면 파치마가 제가 감사관이 아니라는 걸 알아챌 테니, 당신과 연습하고 싶어요.
@@ -144,7 +144,7 @@
      타데우: 객실 쓰레기통에는 절대 안 돼요. 조각내서 도시의 서로 다른 두 곳, 가급적 길거리 쓰레기통에 버려요. 객실을 치우는 사람이 다 읽을 수 있고, 쓰레기는 수사관의 첫 번째 자료거든요.
 
 039. KAIO: Boa. Agora vou dormir, que o Rafael Nogueira precisa parecer descansado e chato.
-     카이우: 좋아요. 이제 잘게요, 라파엘 노게이라는 쉰 얼굴로 지루해 보여야 하니까요.
+     카이우: 좋아요. 이제 잘게요, 하파엘 노게이라는 쉰 얼굴로 지루해 보여야 하니까요.
 
 040. TADEU: Descansa, mermão. E eu fico aqui acompanhando os robôs, que não dormem nunca. Eles me dão inveja, de verdade.
      타데우: 쉬어요, 친구. 저는 여기서 절대 안 자는 로봇들을 지켜볼게요. 진심으로 부러워요.
@@ -160,7 +160,7 @@
      파치마: 안녕하세요, 노게이라 씨. 저는 파치마 캄분다이고 고객님 환경을 맡은 기술자입니다. 회의실과 커피를 준비했어요, 여기 앙골라 커피는 진하고 서두르지 않아요.
 
 044. KAIO: Bom dia, Fátima. O café forte é o meu fraco, e pelo que me disseram, você é a pessoa que conhece cada cabo desta casa. Eu vim ver como o nosso futuro armazenamento seria guardado, porque a minha empresa de seguros leva isso muito a sério.
-     카이우: 안녕하세요, 파치마. 진한 커피는 제 약점이고, 들은 바로는 이 건물의 모든 케이블을 아는 분이시라고요. 보험사는 이 일을 아주 진지하게 보니, 저희 미래 저장 공간이 어떻게 보관되는지 보러 왔어요.
+     카이우: 안녕하세요, 파치마. 진한 커피는 제 약점이고, 들은 바로는 이 건물의 모든 케이블을 아는 분이시라고요. 저희 미래 저장 공간이 어떻게 보관될지 보러 왔어요, 보험사가 이 일을 아주 진지하게 보니까요.
 
 045. FÁTIMA: É um prazer. A gente tem três salas protegidas, geradores de reserva e uma equipe que trabalha em turnos, vinte e quatro horas. Posso começar pela visita guiada ou prefere ver primeiro os documentos?
      파치마: 반갑습니다. 우리는 보호된 방 세 개, 예비 발전기, 이십사 시간 교대 근무 팀이 있습니다. 견학부터 할까요, 문서부터 보시겠어요?
@@ -200,7 +200,7 @@
 
 ### 장면 5 — 루안다 시내 식당, 수요일 점심 (음식과 유머 속에서 신뢰를 쌓는다)
 057. FÁTIMA: Se o senhor me permite, hoje o almoço é por minha conta. Aqui perto tem um restaurante que faz muamba de galinha como a minha avó fazia, com o funge no ponto e a banana frita crocante.
-     파치마: 괜찮으시면 오늘 점심은 제가 사겠어요. 근처에 할머니가 만들어 주시던 것처럼 무암바 지 갈리냐를 하는 식당이 있어요, 풍제는 알맞고 바나나 튀김은 바삭해요.
+     파치마: 괜찮으시면 오늘 점심은 제가 사겠어요. 근처에 할머니가 만들어 주시던 것처럼 무암바 지 갈리냐를 잘하는 식당이 있어요, 푼지는 알맞고 바나나 튀김은 바삭해요.
 
 058. KAIO: Aceito com prazer, Fátima. Eu só peço que me explique cada prato, porque no Rio a gente conhece feijoada, mas qualquer coisa fora disso me deixa com cara de turista perdido na rodoviária.
      카이우: 기꺼이 받을게요, 파치마. 각 요리를 설명해 주기만 하세요, 리우에서는 페이조아다만 알고 그 밖에는 터미널에서 길 잃은 관광객 얼굴이 되거든요.
@@ -220,8 +220,8 @@
 063. FÁTIMA: É inviolável. A minha avó dizia que quem pergunta demais pela receita nunca aprende a cozinhar, aprende só a copiar. Eu penso a mesma coisa do meu trabalho: quem copia a pergunta do cliente nunca resolve o problema.
      파치마: 불가침이에요. 할머니는 레시피를 너무 많이 묻는 사람은 요리를 배우는 게 아니라 베끼는 것만 배운다고 하셨어요. 제 일도 똑같아요, 고객의 질문을 베끼는 사람은 문제를 못 풀어요.
 
-064. KAIO: Sábia, a sua avó. A minha, que Deus a tenha, dizia que a comida só presta quando tem quem sente à mesa para dividir. Hoje, aliás, eu estou dividindo a mesa com uma desconhecida, e isso me deixa feliz.
-     카이우: 현명한 할머니시네요. 제 할머니는, 하느님이 돌보시길, 음식은 함께 나눌 사람이 있어야 맛있다고 하셨어요. 오늘 저는 모르는 분과 식탁을 나누는데 행복해요.
+064. KAIO: Sábia, a sua avó. A minha, que Deus a tenha, dizia que a comida só presta quando tem quem se sente à mesa para dividir. Hoje, aliás, eu estou dividindo a mesa com uma desconhecida, e isso me deixa feliz.
+     카이우: 현명한 할머니시네요. 제 할머니는, 하느님이 품어 주시길, 음식은 함께 나눌 사람이 있어야 맛있다고 하셨어요. 오늘 저는 모르는 분과 식탁을 나누는데 행복해요.
 
 065. FÁTIMA: Desconhecida por pouco tempo, senhor Nogueira. O senhor tem esposa, filhos? Eu pergunto porque os brasileiros que vêm aqui sempre mostram foto da família no celular, e o senhor ainda não mostrou nenhuma.
      파치마: 잠깐만 모르는 사이죠, 노게이라 씨. 부인이나 자녀가 있으세요? 여기 오는 브라질 사람들은 늘 가족 사진을 휴대폰으로 보여 주는데 아직 안 보여 주셔서요.
@@ -251,7 +251,7 @@
 073. SEU DOMINGOS: Boa resposta, doutor, mas isso é fugir pela esquerda, como dizem os treinadores. Eu quero um nome: o melhor jogador que o senhor viu ao vivo, no estádio, com a bola no pé.
      도밍구스 씨: 좋은 대답이지만 선생님, 그건 왼쪽으로 빠져나가는 거예요, 감독들 말대로요. 이름이 필요합니다, 경기장에서 직접 본 최고의 선수요.
 
-074. KAIO: Eu vi muito jogo do Tijuca Atlético em Maracanã vazio, então o melhor jogador que eu vi foi um zagueiro que chutava a bola para o alto e rezava. Mas era o nosso zagueiro, e eu amava ele.
+074. KAIO: Eu vi muito jogo do Tijuca Atlético no Maracanã vazio, então o melhor jogador que eu vi foi um zagueiro que chutava a bola para o alto e rezava. Mas era o nosso zagueiro, e eu amava ele.
      카이우: 마라카낭 빈 관중석에서 치주카 아틀레치쿠 경기를 많이 봤어요. 제가 본 최고 선수는 공을 높이 차고 기도하던 수비수였죠. 하지만 우리 수비수였고 저는 그를 사랑했어요.
 
 075. SEU DOMINGOS: Ah, isso é paixão de verdade! Aqui o povo torce pelo time da casa com a mesma fé de quem vai à igreja no domingo, e se o time perde, a segunda-feira vira velório.
@@ -286,7 +286,7 @@
 
 ### 장면 7 — 호텔 앞 야외, 수요일 밤 (엘리아스 목사와의 통화, 신앙과 의심)
 085. KAIO: Boa noite, Tadeu. O pastel está quente, e eu preciso falar com o pastor Elias em seguida. Você pode abrir uma linha limpa por trinta segundos, só para o número dele?
-     카이우: 안녕, 타데우. 파스텔이 뜨거워, 그리고 곧 엘리아스 목사와 통화해야 해. 그의 번호에만 삼십 초 동안 깨끗한 회선을 열어 줄 수 있어?
+     카이우: 안녕, 타데우. 파스텔이 뜨거워요, 그리고 곧 엘리아스 목사와 통화해야 해요. 그의 번호에만 삼십 초 동안 깨끗한 회선을 열어 줄 수 있어요?
 
 086. TADEU: Aberta, pode falar. Mas lembra: nada de nome verdadeiro, nada de lugar, e nada que ligue o Rafael ao Renato. Se ele perguntar, diga que é um amigo que viajou.
      타데우: 열렸어요, 말해요. 다만 진짜 이름도, 장소도, 하파엘을 레나투와 연결할 말도 안 돼요. 그가 물으면 여행 간 친구라고 하세요.
@@ -322,7 +322,7 @@
      카이우: 목사님, 이렇게 중요한 일에 거짓말하지 않겠습니다. 저는 정부의 안보 분야에서 일하고 제 이름은 레나투가 아닙니다. 하지만 제가 원하는 건 목사님이 원하는 것과 같아요, 누구도 신도의 믿음을 화폐처럼 쓰지 않는 것.
 
 097. ELIAS: Obrigado pela franqueza, filho. Eu já desconfiava, porque o senhor ouve mais do que fala, e consultor de dados que ouve de verdade eu nunca vi. Mas eu não vou denunciar o senhor, porque o que o senhor disse ressoa com o que eu sinto.
-     엘리아스: 솔직함에 감사합니다, 아들 같은 분. 이미 의심했습니다, 말하기보다 더 잘 들으셨으니까요. 진짜로 듣는 데이터 컨설턴트는 본 적이 없습니다. 하지만 신고하지 않겠습니다, 말씀이 제 마음과 공명하니까요.
+     엘리아스: 솔직함에 감사합니다, 젊은이. 이미 의심했습니다, 말하기보다 더 잘 들으셨으니까요. 진짜로 듣는 데이터 컨설턴트는 본 적이 없습니다. 하지만 신고하지 않겠습니다, 말씀이 제 마음과 공명하니까요.
 
 098. KAIO: Isso me dá um alívio enorme. Então, pastor, eu preciso de um favor, que é difícil, mas importante: o senhor poderia guardar, sem repassar a ninguém, as mensagens estranhas que chegarem aos grupos? Só guardar.
      카이우: 정말 큰 안도감이 듭니다. 그럼 목사님, 어렵지만 중요한 부탁이 있어요. 단체방에 오는 이상한 메시지를 아무에게도 전달하지 말고 그냥 보관해 주실 수 있을까요?
@@ -330,11 +330,11 @@
 099. ELIAS: Posso guardar, e farei isso com cuidado. A fé me ensinou que a verdade não precisa de pressa, mas também não pode esperar para sempre. Vou conversar com o meu presbítero e com a minha esposa, que é a mais valente da casa.
      엘리아스: 보관할 수 있고 조심해서 하겠습니다. 신앙은 진리가 서두를 필요는 없지만 영원히 기다릴 수도 없다고 가르쳤습니다. 장로와 아내와 상의하겠습니다, 집에서 가장 용감한 사람이니까요.
 
-100. KAIO: Fale com os dois, mas peça que eles não comentem fora de casa. E, pastor, qualquer coisa que o senhor sentir de ameaça, ligue só para este número e diga "o pão está no forno". Eu entendo que é ajuda.
-     카이우: 두 분께 말씀하되 집 밖에서는 말하지 말라고 하세요. 그리고 목사님, 위협을 느끼시면 이 번호로만 전화해서 "빵이 오븐에 있다"고 하세요. 그게 도움 요청이라는 걸 알겠습니다.
+100. KAIO: Fale com os dois, mas peça que eles não comentem fora de casa. E, pastor, qualquer coisa que o senhor sentir de ameaça, ligue só para este número e diga "o pão está no forno". Eu vou entender que é um pedido de ajuda.
+     카이우: 두 분께 말씀하되 집 밖에서는 말하지 말라고 하세요. 그리고 목사님, 위협을 느끼시면 이 번호로만 전화해서 "빵이 오븐에 있다"고 하세요. 그걸 도움 요청으로 알겠습니다.
 
 101. ELIAS: "O pão está no forno". Anotei, filho. Que Deus lhe dê sabedoria na viagem e proteja a sua família, mesmo que eu não saiba como ela se chama.
-     엘리아스: "빵이 오븐에 있다". 적었습니다, 아들 같은 분. 하느님이 여행 중 지혜를 주시고 가족을 지켜 주시길, 이름도 모르지만요.
+     엘리아스: "빵이 오븐에 있다". 적었습니다, 젊은이. 하느님이 여행 중 지혜를 주시고 가족을 지켜 주시길, 이름도 모르지만요.
 
 102. KAIO: Amém, pastor. Obrigado por confiar em mim, e vou fazer de tudo para merecer. Boa noite, e que Deus abençoe o seu telhado e a sua congregação.
      카이우: 아멘, 목사님. 저를 믿어 주셔서 감사하고, 믿음에 걸맞게 최선을 다하겠습니다. 안녕히 주무세요, 하느님이 지붕과 교인들을 축복하시길.
@@ -345,7 +345,7 @@
 104. KAIO: Eu falei só que não me chamo Renato, e não falei o nome verdadeiro. Eu devia isso ao pastor, Tadeu. Alguém que acredita na gente merece pelo menos uma frase honesta, mesmo no meio do disfarce.
      카이우: 레나투가 아니라고만 했고 진짜 이름은 말하지 않았어요. 목사님께 그 정도는 빚졌어요, 타데우. 우리를 믿는 사람에게는 위장 속에서도 최소한 솔직한 문장 하나는 줘야 해요.
 
-105. TADEU: Eu entendo, e na verdade concordo, mas isso vai no relatório. A doutora prefere erro confessado a erro descoberto, e você sabe que ela tem um sexto sentido para esconder-esconde.
+105. TADEU: Eu entendo, e na verdade concordo, mas isso vai no relatório. A doutora prefere erro confessado a erro descoberto, e você sabe que ela tem um sexto sentido para esconde-esconde.
      타데우: 이해하고 사실 동의하지만 보고서에는 들어가요. 박사님은 발견된 실수보다 고백한 실수를 선호하고, 숨바꼭질에 육감이 있다는 거 알잖아요.
 
 ### 장면 8 — 호텔 방, 수요일 밤 (파치마의 고백을 분석하고 다음 단계를 정한다)
@@ -353,7 +353,7 @@
      카이우: 파치마가 점심 때 한 말을 정리하죠, 꽤 많은 걸 열어 줬어요. 계약은 파롤 크리아치부 명의로 체결됐지만 주인이 아니라 긴장한 청년이 서명했고, 그 뒤로 다시 나타나지 않았어요.
 
 107. TADEU: Isso bate com o que eu tenho: a Farol foi aberta em um cartório de Brasília, no dia dois, e fechada de fato no dia cinco do mesmo mês. É uma empresa que existiu só no papel durante três dias.
-     타데우: 제가 가진 정보와 맞아요. 파롤은 브라질리아 공증소에서 이 일에 등록됐고 같은 달 오 일에 사실상 닫혔어요. 종이 위에서만 사흘 존재한 회사죠.
+     타데우: 제가 가진 정보와 맞아요. 파롤은 브라질리아 공증소에서 그달 2일에 등록됐고 같은 달 5일에 사실상 폐업했어요. 종이 위에서만 사흘 존재한 회사죠.
 
 108. KAIO: Três dias para assinar um contrato de hospedagem de robôs. Parece planejamento de quem tem pressa, ou de quem quer apagar o rastro antes de qualquer um olhar.
      카이우: 로봇 호스팅 계약을 위해 사흘이라니. 서두르는 사람의 계획, 아니면 누가 보기 전에 흔적을 지우려는 사람의 계획 같네요.
@@ -365,16 +365,16 @@
      카이우: 그러니 돈의 단서와 기술적 단서가 있어요. 기술적 단서는 파치마가 내일 보여 주기로 한 접속 기록이고, 돈의 단서는 또 다른 구두 상자 회사와 이어질 수 있는 여행사예요.
 
 111. TADEU: Eu abro uma linha de pesquisa sobre a empresa de turismo, e mando um alerta para a doutora Helena, para ela pedir ajuda ao nosso adido em Maputo. Mas atenção: se a gente puxar demais, o dono percebe.
-     타데우: 여행사 조사 라인을 열고 엘레나 박사님께 알림을 보내 마푸투 주재 무관에게 도움을 요청하시게 할게요. 하지만 조심해요, 너무 당기면 주인이 알아채요.
+     타데우: 여행사 조사를 하나 열고 엘레나 박사님께 알림을 보내 마푸투 주재관에게 도움을 요청하시게 할게요. 하지만 조심해요, 너무 당기면 주인이 알아채요.
 
 112. KAIO: É o que eu temo. A Fátima disse que o cliente nunca atende o telefone, mas alguém avisou a ele, ou a ela, que um auditor chegou. Hoje de manhã, uma pessoa da sala de operações saiu correndo para fazer uma ligação.
-     카이우: 그게 두려운 거예요. 파치마는 고객이 전화를 안 받는다고 했지만 누군가 그 사람에게 감사관이 왔다고 알렸어요. 오늘 아침 운영실의 한 사람이 전화를 걸러 급히 뛰어나갔어요.
+     카이우: 그게 두려운 거예요. 파치마는 고객이 전화를 안 받는다고 했지만 누군가 그 사람에게 감사관이 왔다고 알렸어요. 오늘 아침 운영실의 한 사람이 전화를 걸려고 급히 뛰어나갔어요.
 
 113. TADEU: Que fria. Se isso é verdade, eu acho que a gente precisa antecipar o plano: em vez de ver o registro amanhã, pedir à Fátima uma cópia hoje à noite, enquanto ninguém desconfia.
      타데우: 난처하네요. 사실이라면 계획을 앞당겨야 해요. 내일 기록을 보는 대신 아무도 의심하지 않을 때인 오늘 밤 사본을 부탁하는 거예요.
 
 114. KAIO: Hoje à noite, não. Pedir isso à Fátima, a esta hora, é colocar ela em perigo, e eu me recuso a fazer isso. Se o plano falha, falha comigo, e não com uma moça que só queria almoçar com um brasileiro.
-     카이우: 오늘 밤은 안 돼요. 이 시간에 그걸 부탁하면 파치마를 위험에 빠뜨리는 거고 저는 거부해요. 계획이 실패하면 저와 함께 실패해야 하지, 브라질 사람과 점심을 먹고 싶었던 아가씨와 함께여선 안 돼요.
+     카이우: 오늘 밤은 안 돼요. 이 시간에 그걸 부탁하면 파치마를 위험에 빠뜨리는 거고 저는 거부해요. 계획이 실패하면 저와 함께 실패해야 하지, 브라질 사람과 점심을 먹고 싶었던 젊은 사람과 함께여선 안 돼요.
 
 115. TADEU: Tá certo. A doutora vai concordar, e eu também. Então a gente fica com o encontro de amanhã, mas com uma regra nova: se o seu sinal de alerta tocar, você interrompe tudo e sai, sem tentar salvar o dia.
      타데우: 맞아요. 박사님도 저도 동의할 거예요. 그러니 내일 약속은 유지하되 새 규칙이 있어요. 경보가 울리면 모든 걸 멈추고 나와요, 그날을 살리려 애쓰지 말고.
@@ -385,8 +385,8 @@
 117. TADEU: Bom, e eu fico com o carro alugado a duas quadras. Se escutar "faltou sal" no seu telefone, eu já sei que é hora de te buscar. Mas só se escutar, tá? Não saia por aí se eu não souber.
      타데우: 좋아요, 저는 두 블록 떨어진 곳에 렌터카를 대기시킬게요. 전화로 "소금이 모자라"를 들으면 데리러 갈 때라는 걸 알아요. 하지만 들었을 때만요, 제가 모르게 돌아다니지는 마요.
 
-118. KAIO: Prometo. Vou dormir e lembrar de como o Domingos falou: "o senhor ensina paciência". Se isso for uma profecia, eu vou precisar de muita.
-     카이우: 약속해요. 잘 거고 도밍구스 씨가 말한 걸 기억할게요, "손님은 인내를 가르쳐요". 이게 예언이라면 저는 인내가 아주 많이 필요하겠네요.
+118. KAIO: Prometo. Vou dormir e lembrar de como o Domingos falou: "o calor ensina paciência". Se isso for uma profecia, eu vou precisar de muita.
+     카이우: 약속해요. 잘 거고 도밍구스 씨가 말한 걸 기억할게요, "더위는 인내를 가르쳐요". 이게 예언이라면 저는 인내가 아주 많이 필요하겠네요.
 
 119. TADEU: Boa noite, mermão. E não fica pensando na Fátima a noite toda, tá? Ela é adulta, é inteligente, e escolheu falar contigo porque quis. Isso é mais do que muita gente faz.
      타데우: 잘 자요, 친구. 밤새 파치마 생각하지 말고요. 그녀는 어른이고 똑똑하고 스스로 당신과 말하기로 선택했어요. 그건 많은 사람이 못 하는 일이에요.
@@ -423,13 +423,13 @@
      파치마: 프로그램이라고 걸었지만 화요일에는 일곱 시 이 분에 입력 오타가 난 명령으로 들어왔어요. 로봇은 오타를 내지 않아요. 그날 들어온 건 살아 있는 사람이에요.
 
 130. KAIO: Isso é ouro, Fátima. Uma pessoa que atrasa uma hora e que erra uma letra é uma pessoa que dormiu mal, ou que estava com pressa, ou que não é a pessoa de sempre. Vou pedir que copiem este arquivo para a minha equipe, com a sua autorização.
-     카이우: 금 같은 정보예요, 파치마. 한 시간 늦고 글자를 틀린 사람은 잠을 설쳤거나 급했거나 평소의 그 사람이 아닌 거죠. 당신의 허락하에 이 파일을 제 팀에 복사해 달라고 요청하겠습니다.
+     카이우: 금 같은 정보예요, 파치마. 한 시간 늦고 글자를 틀린 사람은 잠을 설쳤거나 급했거나 평소의 그 사람이 아닌 거죠. 허락을 받아 이 파일을 제 팀에 복사해 달라고 요청하겠습니다.
 
 131. FÁTIMA: Autorizo, desde que o senhor ponha por escrito que a cópia foi solicitada pelo cliente, e não retirada às escondidas. Eu sou funcionária, não sou espiã, ainda que esteja começando a gostar do drama.
-     파치마: 허락해요, 사본이 몰래 가져간 게 아니라 고객이 요청한 것이라고 서면으로 적어 주시면요. 저는 직원이지 스파이가 아니에요, 드라마가 좋아지기 시작했지만요.
+     파치마: 허락해요, 사본을 몰래 가져간 게 아니라 고객이 요청한 것이라고 서면으로 적어 주시면요. 저는 직원이지 스파이가 아니에요, 드라마가 좋아지기 시작했지만요.
 
 132. KAIO: Faço agora mesmo, uma carta oficial, assinada em duas vias. E, Fátima, se alguém perguntar, a senhora só cumpriu a cláusula de auditoria do contrato. Isso é o que importa, e é a pura verdade.
-     카이우: 지금 바로 하겠습니다, 두 부 서명한 공식 서한으로요. 그리고 파치마, 누가 물으면 당신은 계약의 감사 조항을 이행한 것뿐입니다. 그게 중요하고 순수한 사실이에요.
+     카이우: 지금 바로 하겠습니다, 두 부 서명한 공식 서한으로요. 그리고 파치마, 누가 물으면 계약의 감사 조항을 이행하셨을 뿐입니다. 그게 중요하고 순수한 사실이에요.
 
 133. FÁTIMA: Que seja assim. Agora o senhor me dá licença, que o meu telefone está tocando, e é o diretor. Se eu não atender, ele vem até aqui, e se eu atender, vai me perguntar do passaporte.
      파치마: 그렇게 되길요. 이제 실례할게요, 전화가 울리는데 이사님이에요. 안 받으면 여기로 올 거고 받으면 여권에 대해 물을 거예요.

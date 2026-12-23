@@ -1,7 +1,7 @@
 # 3부 15화 — A fatura quarenta e sete (47번 송장)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 리우 데 자네이루(공항, 치주카의 어머니 집, 구시가지 공증소, 코르코바도행 길), 브라질리아·마나우스 화상 통화  · 시점/날짜: 3부 마지막 화, 14화 다음 날. 새벽 비행기부터 밤까지
+> - 무대: 리우데자네이루(공항, 치주카의 어머니 집, 구시가지 공증소, 코르코바도행 길), 브라질리아·마나우스 화상 통화  · 시점/날짜: 3부 마지막 화, 14화 다음 날. 새벽 비행기부터 밤까지
 > - 등장인물: KAIO, DONA NEIDE, HELENA, TADEU, VERA(영상 통화), MARLENE(검사), CLEUSA(공증소 직원 클레우자 부인), ORESTES(전화), LUÍZA(문자 언급)
 > - 난이도: B1- · 첩보 기술: 서류 위조 판별(perícia documental) — 종이 결, 워터마크, 잉크, 인쇄 압력, 도장·서명 필압을 대조해 원본과 사본을 구별하는 방법 · 일상 대화 장면: 장면 2(치주카 어머니 집: 먹었니, 축구·성당·이웃 교회 자매 수다, 정치 농담), 장면 3(오레스치스 전화 속 격언)
 > - 말투·방언 포인트: 카이우와 네이지 부인은 리우식(caraca, pô, né, mermão, 'ch'를 부드럽게), 엘레나는 미나스식(uai, trem, nó), 타데우는 페르남부쿠식(oxente, visse?), 클레우자 부인은 리우 공무원의 격식 있는 말투, 베라는 마라냥식
@@ -41,10 +41,10 @@
      카이우: 적었어요. 택시를 타고 폴로 입은 남자가 다른 걸 타게 두면 차가 기다리는지 집에 가는 길인지 알게 돼요.
 
 005. TADEU: Perfeito, e olha: o doutor Anselmo Pires foi retido pela PF agora cedo, no aeroporto de Manaus, quando tentou embarcar para Belém com um passaporte que não era o dele. A doutora Marlene confirmou.
-     타데우: 좋아요, 그리고 안셀무 피리스 박사는 오늘 이른 아침 마나우스 공항에서 다른 사람 여권으로 벨렘행 탑승을 시도하다 연방경찰에 억류됐어요. 마를레니 검사가 확인했어요.
+     타데우: 좋아요, 그리고 안셀무 피르스 박사는 오늘 이른 아침 마나우스 공항에서 다른 사람 여권으로 벨렝행 탑승을 시도하다 연방경찰에 억류됐어요. 마를레니 검사가 확인했어요.
 
 006. KAIO: Ele tentou fugir? Então o rapaz cinza e o amigo de polo verde ficaram sem o chefe, e gente sem chefe, eu já aprendi, faz bobagem. Fica de olho neles, Tadeu.
-     카이우: 도망치려 했다고? 그럼 회색 청년과 폴로 친구는 상사를 잃었고 상사 없는 사람은 바보짓을 한다고 배웠어. 그들을 주시해, 타데우.
+     카이우: 도망치려 했다고요? 그럼 회색 청년과 폴로 친구는 상사를 잃었고 상사 없는 사람은 바보짓을 한다고 배웠어요. 그들을 주시해요, 타데우.
 
 007. TADEU: Tô de olho, visse? Aliás, a dona Vera mandou avisar que o cabo de dados dos celulares do cofre abriu, e tem mensagem em código. Ela diz que a senha do cartório talvez esteja ali.
      타데우: 보고 있어요, 아시죠? 그리고 베라 박사님이 금고 휴대폰 데이터 케이블이 열렸고 암호 메시지가 있다고 전하래요. 공증소 비밀번호가 거기 있을지 모른다고요.
@@ -61,16 +61,16 @@
      네이지 부인: 아들, 이런 깜짝이야! 잠옷 입고 헤어롤을 말고 있었는데! 들어와, 들어와. 먹었니? 오래 제대로 못 먹었지, 얼굴이 야윈 게 보여.
 
 011. KAIO: Mãe, eu tomei café no avião e comi pão de queijo no aeroporto. Eu estou ótimo, olha o braço, forte como sempre. Mas aceito um cafezinho, e talvez um pedaço de bolo.
-     카이우: 엄마, 비행기에서 커피 마시고 공항에서 빵 지 케이주 먹었어. 나 아주 잘 지내, 팔 봐, 늘 그렇듯 튼튼해. 그래도 커피 한 잔이랑 어쩌면 케이크 한 조각은 먹을게.
+     카이우: 엄마, 비행기에서 커피 마시고 공항에서 치즈빵 먹었어요. 저 아주 잘 지내요, 팔 봐요, 늘 그렇듯 튼튼해요. 그래도 커피 한 잔이랑 어쩌면 케이크 한 조각은 먹을게요.
 
-012. DONA NEIDE: Um pedaço de bolo? Eu fiz uma travessa inteira de bolo de fubá e uma panela de feijão, porque sábado a dona Odete vem aqui para a gente ver o jogo. Mas senta, que o café já está passando.
-     네이지 부인: 케이크 한 조각? 옥수수 케이크를 한 판 가득, 콩 요리를 한 냄비 만들었어, 토요일에 오데치 부인이 와서 같이 경기 볼 거거든. 어서 앉아, 커피 내려지고 있어.
+012. DONA NEIDE: Um pedaço de bolo? Eu fiz uma travessa inteira de bolo de fubá e uma panela de feijão, porque sábado a dona Cida vem aqui para a gente ver o jogo. Mas senta, que o café já está passando.
+     네이지 부인: 케이크 한 조각? 옥수수 케이크를 한 판 가득, 콩 요리를 한 냄비 만들었어, 토요일에 시다 부인이 와서 같이 경기 볼 거거든. 어서 앉아, 커피 내려지고 있어.
 
-013. KAIO: A dona Odete, a vizinha evangélica? Eu gosto dela. Da última vez ela me disse que reza pelo Tijuca Atlético, e que deve ter um pastor lá em cima que torce pelo time adversário.
-     카이우: 오데치 부인, 개신교 이웃이요? 좋아해요. 지난번에 그분이 치주카 아틀레치쿠를 위해 기도한다고 했고 저 위에는 상대 팀을 응원하는 목사님이 있나 보다고 하셨어요.
+013. KAIO: A dona Cida, a vizinha evangélica? Eu gosto dela. Da última vez ela me disse que reza pelo Tijuca Atlético, e que deve ter um pastor lá em cima que torce pelo time adversário.
+     카이우: 시다 부인, 개신교 이웃이요? 좋아해요. 지난번에 그분이 치주카 아틀레치쿠를 위해 기도한다고 했고 저 위에는 상대 팀을 응원하는 목사님이 있나 보다고 하셨어요.
 
-014. DONA NEIDE: Ai, aquela mulher é uma figura. Ela falou outro dia que o jogo de quarta foi castigo de Deus, porque o técnico mexeu no time sem consultar ninguém. Eu respondi: "Odete, Deus não tem tempo para técnico".
-     네이지 부인: 아, 그분은 정말 개성 있어. 일전에 수요일 경기는 감독이 아무와도 상의 없이 팀을 바꿔서 하느님의 벌이라고 하더라. 내가 말했지, "오데치, 하느님은 감독 같은 데 쓸 시간이 없어".
+014. DONA NEIDE: Ai, aquela mulher é uma figura. Ela falou outro dia que o jogo de quarta foi castigo de Deus, porque o técnico mexeu no time sem consultar ninguém. Eu respondi: "Cida, Deus não tem tempo para técnico".
+     네이지 부인: 아, 그분은 정말 개성 있어. 일전에 수요일 경기는 감독이 아무와도 상의 없이 팀을 바꿔서 하느님의 벌이라고 하더라. 내가 말했지, "시다, 하느님은 감독 같은 데 쓸 시간이 없어".
 
 015. KAIO: Mãe, a senhora e ela são amigas ou inimigas? Eu nunca entendi, uma acende vela, outra canta hino, as duas gritam gol na mesma hora e depois comem do mesmo bolo.
      카이우: 엄마, 엄마랑 그분은 친구예요, 원수예요? 이해한 적이 없어요. 한 분은 초를 켜고 다른 분은 찬송가를 부르고 둘 다 같은 시간에 골을 외치고 같은 케이크를 먹잖아요.
@@ -79,13 +79,13 @@
      네이지 부인: 우린 고집으로 친구야, 아들. 그분 남편이 돌아가셨을 때 내가 수프를 가져갔고 내가 아팠을 땐 그분이 우리 문 앞에서 기도했어. 내게 믿음은 그런 거야. 이웃에게 선을 행하는 것.
 
 017. KAIO: Que bonito, mãe. A senhora devia dar aula de fé. E, falando em mandar sopa, eu vou ficar poucas horas no Rio hoje, tenho um compromisso de trabalho no centro às dez.
-     카이우: 아름다운 말이네, 엄마. 엄마가 믿음 강의를 하셔야겠어요. 그리고 수프 얘기가 나왔으니 오늘 리우에 몇 시간밖에 없어요, 10시에 시내에서 업무 약속이 있어요.
+     카이우: 아름다운 말이네요, 엄마. 엄마가 믿음 강의를 하셔야겠어요. 그리고 수프 얘기가 나왔으니 오늘 리우에 몇 시간밖에 없어요, 10시에 시내에서 업무 약속이 있어요.
 
-018. DONA NEIDE: Compromisso de trabalho no centro, num sábado? Seu trabalho de funcionário público é estranho. Mas eu sei que você é sério, e que não se mete em bagunça. Você não se mete, não é?
-     네이지 부인: 토요일에 시내에서 업무 약속이라고? 공무원 일은 이상하네. 그래도 네가 성실하고 문제에 안 끼는 건 알아. 안 끼지, 맞지?
+018. DONA NEIDE: Compromisso de trabalho no centro, numa quarta-feira? Seu trabalho de funcionário público é estranho. Mas eu sei que você é sério, e que não se mete em bagunça. Você não se mete, não é?
+     네이지 부인: 수요일에 시내에서 업무 약속이라고? 공무원 일은 이상하네. 그래도 네가 성실하고 문제에 안 끼는 건 알아. 안 끼지, 맞지?
 
 019. KAIO: Mãe, eu trabalho com papel. Eu conferi, comparei e assinei papel a vida inteira. Hoje é só mais um papel, num cartório antigo, com um monte de carimbo.
-     카이우: 엄마, 나는 서류로 일해. 평생 서류를 확인하고 비교하고 서명했어. 오늘도 오래된 공증소에서 도장이 잔뜩 찍힌 서류 하나일 뿐이야.
+     카이우: 엄마, 저는 서류로 일해요. 평생 서류를 확인하고 비교하고 서명했어요. 오늘도 오래된 공증소에서 도장이 잔뜩 찍힌 서류 하나일 뿐이에요.
 
 020. DONA NEIDE: Papel, papel... Quando seu pai morreu, foi um papel que quase tirou esta casa da gente, lembra? Um cartório que errou o número do imóvel. Eu fiquei três meses de sala em sala atrás de um carimbo.
      네이지 부인: 서류, 서류... 네 아버지가 돌아가셨을 때 이 집을 우리에게서 거의 빼앗을 뻔한 것도 서류였지, 기억나? 공증소가 부동산 번호를 잘못 썼어. 도장 하나 때문에 석 달간 이 방 저 방 다녔어.
@@ -105,8 +105,8 @@
 025. KAIO: E ele escolhe o inferno, né? Eu já sei o fim: no dia seguinte, o inferno estava pegando fogo e o diabo disse que aquilo era a campanha eleitoral acabada.
      카이우: 지옥을 고르죠? 결말 알아요. 다음 날 지옥은 불바다였고 악마가 그건 끝난 선거 운동이었다고 말하죠.
 
-026. DONA NEIDE: Você já conhecia? Que pena, eu tinha treinado a piada na missa de ontem com a dona Odete, e ela riu tanto que tossiu o hino inteiro.
-     네이지 부인: 알고 있었니? 아쉽네, 어제 미사에서 오데치 부인과 연습했는데 그분이 너무 웃어서 찬송가 전체를 기침으로 부르셨어.
+026. DONA NEIDE: Você já conhecia? Que pena, eu tinha treinado a piada na missa de ontem com a dona Cida, e ela riu tanto que tossiu o hino inteiro.
+     네이지 부인: 알고 있었니? 아쉽네, 어제 미사에서 시다 부인과 연습했는데 그분이 너무 웃어서 찬송가 전체를 기침으로 부르셨어.
 
 ### 장면 3 — 어머니 집 현관과 복도 (오레스치스의 전화)
 
@@ -160,11 +160,11 @@
 042. CLEUSA: A ordem inclui, sim. O portador chama-se Aurélio Santana, e mora numa cobertura em Ipanema, pelo menos foi o que ele declarou. Eu me lembro dele, ele sempre vinha de terno claro e muito perfume.
      클레우자: 명령에 포함되어 있어요. 소지자는 아우렐리우 산타나이고 이파네마 펜트하우스에 산다고 신고했어요. 기억하는데 늘 밝은 정장에 향수를 많이 뿌리고 왔어요.
 
-043. TADEU: Chefe, me manda o nome por mensagem cifrada, que eu cruzo com a base. Aurélio Santana, procurador de sociedade de consultoria... Aposto que é laranja, visse?
-     타데우: 팀장님, 그 이름을 암호 메시지로 보내 주세요, 데이터베이스와 대조할게요. 아우렐리우 산타나이고 컨설팅 회사 대리인... 명의 대여자일 거예요, 아시겠죠?
+043. TADEU: Kaio, me manda o nome por mensagem cifrada, que eu cruzo com a base. Aurélio Santana, procurador de sociedade de consultoria... Aposto que é laranja, visse?
+     타데우: 카이우, 그 이름을 암호 메시지로 보내 주세요, 데이터베이스와 대조할게요. 아우렐리우 산타나이고 컨설팅 회사 대리인... 명의 대여자일 거예요, 아시겠죠?
 
 044. KAIO: Anotado, Tadeu. Dona Cleusa, eu agradeço a gentileza. Agora, onde fica o arquivo do documento?
-     카이우: 메모했어, 타데우. 클레우자 부인, 친절에 감사드려요. 이제 문서 보관소는 어디죠?
+     카이우: 메모했어요, 타데우. 클레우자 부인, 친절에 감사드려요. 이제 문서 보관소는 어디죠?
 
 045. CLEUSA: No subsolo, num armário de aço com chave dupla. A minha chave eu tenho, e a outra é do tabelião, que está viajando. Mas a ordem judicial me autoriza a chamar o oficial substituto, que chega em dez minutos.
      클레우자: 지하에 이중 열쇠 철제장에 있어요. 제 열쇠는 있고 다른 건 출장 중인 공증인에게 있어요. 하지만 법원 명령으로 대행 직원을 부를 수 있고 10분 뒤 와요.
@@ -207,7 +207,7 @@
      카이우: 좋습니다. 클레우자 부인, 문서 보관소의 돋보기와 램프를 빌려주시겠어요? 종이를 가까이 봐야 하고 베라 박사님이 영상으로 함께 볼 거예요.
 
 057. VERA: Estou na linha, Kaio. Antes de tudo, não toque na folha com a mão nua. Luva branca e pinça, e fotografa de lado, com a luz rasante, que mostra o relevo da tinta.
-     베라: 연결됐어요, 카이우. 우선 맨손으로 종이를 만지지 마요. 흰 장갑과 핀셋, 그리고 비스듬히 빛을 대고 옆에서 촬영해요, 잉크 요철이 보이니까요.
+     베라: 연결됐어요, 카이우. 우선 맨손으로 종이를 만지지 마세요. 흰 장갑과 핀셋, 그리고 비스듬히 빛을 대고 옆에서 촬영해요, 잉크 요철이 보이니까요.
 
 058. KAIO: Luva, pinça, luz rasante. Pronto, estou com a folha na mesa. Papel branco-amarelado, gramatura normal, com dobra no meio e um carimbo azul no canto direito.
      카이우: 장갑, 핀셋, 사광. 됐어요, 책상에 문서가 있어요. 누런빛 흰 종이, 보통 평량, 가운데 접힌 자국과 오른쪽 모서리 파란 도장.
@@ -290,7 +290,7 @@
      카이우: 장군의 서명이에요. 광산 허가서에 나온 똑같은 이름이 예쁜 글씨로, 그리고 이제는 한 번도 존재한 적 없는 회사의 송장에 있어요. 배가 한 번도 받지 않은 연료 값을 치르면서요.
 
 084. VERA: Só que a fatura quarenta e siete não fala de combustível, e eu só me dei conta agora que estou lendo a descrição do item, que fica escondida no rodapé. Kaio, lê para mim a linha de baixo.
-     베라: 그런데 47번 송장은 연료 얘기가 아니에요, 품목 설명을 읽는 지금에야 알았어요, 아래쪽에 숨어 있었어요. 카이우, 맨 아래 줄을 읽어 줘요.
+     베라: 그런데 47번 송장은 연료 얘기가 아니에요. 아래쪽에 숨어 있던 품목 설명을 읽다가 이제야 알았어요. 카이우, 맨 아래 줄을 읽어 줘요.
 
 085. KAIO: "Serviços de assessoria em segurança internacional, conforme contrato reservado. Valor: doze milhões de reais. Destino do pagamento: sociedade sem denominação, conta no exterior." Assinado, com a firma reconhecida do general.
      카이우: "기밀 계약에 따른 국제 보안 자문 서비스. 금액: 1200만 헤알. 지급처: 상호 미기재 법인, 해외 계좌." 장군의 공증 서명이 있어요.
@@ -298,11 +298,11 @@
 086. VERA: Doze milhões por "segurança internacional" e sem nome do destinatário. A gente achou um monte de nota fantasma de combustível, e eu entendo agora: elas eram só a fachada para essa nota ficar escondida entre as outras.
      베라: "국제 보안"에 1200만, 수취인 이름 없이요. 연료 유령 송장을 한가득 찾았는데 이제 알겠어요. 그건 이 송장을 다른 것들 사이에 숨기기 위한 위장일 뿐이었어요.
 
-087. KAIO: Dona Vera, quando a ficha caiu, eu fiquei com um frio na barriga. O Tião Furtado ia nos entregar exatamente esta assinatura, na primeira temporada de tudo isso, e morreu na semana em que combinou.
+087. KAIO: Dona Vera, quando a ficha caiu, eu fiquei com um frio na barriga. O Tião Furtado ia nos entregar exatamente esta assinatura, no começo de tudo isso, e morreu na semana em que combinou.
      카이우: 박사님, 깨달았을 때 속이 서늘했어요. 티앙 푸르타두는 이 모든 일의 시작에서 정확히 이 서명을 우리에게 넘기려 했고 약속한 주에 숨졌어요.
 
 088. VERA: Não diga em voz alta o que você está pensando, Kaio. Primeiro a gente fecha a cadeia de custódia, depois pensa. Dona Cleusa, a senhora pode lacrar o documento de novo e fazer duas cópias autenticadas?
-     베라: 생각하는 걸 소리 내어 말하지 마요, 카이우. 먼저 보관 사슬을 닫고 그다음에 생각해요. 클레우자 부인, 문서를 다시 봉인하고 공증 사본 두 부를 만들어 주실 수 있나요?
+     베라: 생각하는 걸 소리 내어 말하지 마세요, 카이우. 먼저 보관 사슬을 닫고 그다음에 생각해요. 클레우자 부인, 문서를 다시 봉인하고 공증 사본 두 부를 만들어 주실 수 있나요?
 
 089. CLEUSA: Posso sim, doutora. Mas permita-me dizer uma coisa, porque eu tenho muitos anos de balcão: esse nome, eu já vi em outras ocasiões. Sempre em papéis de portador, nunca com o próprio presente.
      클레우자: 할 수 있어요, 박사님. 하지만 카운터 경력이 길어서 한마디 하겠습니다. 이 이름은 다른 때도 본 적이 있어요. 항상 소지자 서류에서였고 본인이 직접 온 적은 없습니다.
@@ -310,10 +310,10 @@
 090. KAIO: A senhora pode me dizer quantas vezes, dona Cleusa? Quantos papéis com essa assinatura passaram por este balcão?
      카이우: 몇 번이었는지 알려 주실 수 있어요, 클레우자 부인? 이 서명이 있는 서류가 이 카운터를 몇 번 거쳤죠?
 
-091. CLEUSA: Aqui, só quatro, que eu me lembre. Mas se a procuradora pedir, eu tiro o livro de protocolo dos últimos dez anos, e a gente vê se é um caso isolado ou apenas a ponta do iceberg.
+091. CLEUSA: Aqui, só quatro, que eu me lembre. Mas se a promotora pedir, eu tiro o livro de protocolo dos últimos dez anos, e a gente vê se é um caso isolado ou apenas a ponta do iceberg.
      클레우자: 여기선 제가 기억하기론 네 번뿐이에요. 하지만 검사님이 요청하시면 지난 10년의 접수 대장을 꺼내서 단발 사건인지 빙산의 일각인지 봅시다.
 
-092. KAIO: Então eu peço a sua ajuda de novo, dona Cleusa: guarde o livro de protocolo longe de qualquer pessoa, até a procuradora mandar buscar. Eu não quero que ninguém tenha tempo de arrancar uma página.
+092. KAIO: Então eu peço a sua ajuda de novo, dona Cleusa: guarde o livro de protocolo longe de qualquer pessoa, até a promotora mandar buscar. Eu não quero que ninguém tenha tempo de arrancar uma página.
      카이우: 그럼 클레우자 부인께 다시 부탁드려요. 검사가 가져가라고 할 때까지 접수 대장을 누구에게서도 멀리 보관해 주세요. 아무도 한 쪽을 뜯어낼 시간이 없게요.
 
 093. CLEUSA: Vou levar para casa na minha bolsa, doutor, e dormir com ela ao lado da cama. Trinta e um anos de balcão me ensinaram que papel importante não dorme em gaveta de repartição.
@@ -377,16 +377,16 @@
 
 ### 장면 9 — 치주카 어머니 집 (저녁 식사)
 
-112. DONA NEIDE: Meu filho, você chegou! Eu já ia ligar. A feijoada está na mesa, e eu chamei a dona Odete para jantar, porque ela ia ficar sozinha. Você não se importa, não é?
-     네이지 부인: 아들, 왔구나! 막 전화하려던 참이야. 페이조아다가 식탁에 있고 오데치 부인이 혼자 있을 것 같아서 저녁에 불렀어. 괜찮지?
+112. DONA NEIDE: Meu filho, você chegou! Eu já ia ligar. A feijoada está na mesa, e eu chamei a dona Cida para jantar, porque ela ia ficar sozinha. Você não se importa, não é?
+     네이지 부인: 아들, 왔구나! 막 전화하려던 참이야. 페이조아다가 식탁에 있고 시다 부인이 혼자 있을 것 같아서 저녁에 불렀어. 괜찮지?
 
-113. KAIO: Claro que não, mãe. A dona Odete é sempre bem-vinda. Boa noite, dona Odete, a senhora está linda, e cheirosa de bolo de fubá também, deve ter ajudado a minha mãe na cozinha.
-     카이우: 물론 괜찮아요, 엄마. 오데치 부인은 언제나 환영이죠. 안녕하세요, 오데치 부인, 아름다우시고 옥수수 케이크 냄새도 나는 걸 보니 어머니 부엌을 도우셨나 봐요.
+113. KAIO: Claro que não, mãe. A dona Cida é sempre bem-vinda. Boa noite, dona Cida, a senhora está linda, e cheirosa de bolo de fubá também, deve ter ajudado a minha mãe na cozinha.
+     카이우: 물론 괜찮아요, 엄마. 시다 부인은 언제나 환영이죠. 안녕하세요, 시다 부인, 아름다우시고 옥수수 케이크 냄새도 나는 걸 보니 어머니 부엌을 도우셨나 봐요.
 
 114. DONA NEIDE: Ela só provou a feijoada e disse que está salgada. Eu respondi que sal é gosto de quem sabe viver, e ela me abençoou. É assim que a gente conversa, com amor e implicância, tudo ao mesmo tempo.
      네이지 부인: 그분은 페이조아다를 맛보고 짜다고만 했어. 소금은 삶을 아는 사람의 맛이라고 답했더니 나를 축복했지. 우린 그렇게 사랑과 시비를 동시에 섞어 말해.
 
-115. KAIO: Eu juro que a feijoada está perfeita, mãe. Está de vento em popa, a melhor da Tijuca. Posso repetir o prato e depois falar uma coisa sério com a senhora?
+115. KAIO: Eu juro que a feijoada está perfeita, mãe. Está de vento em popa, a melhor da Tijuca. Posso repetir o prato e depois falar uma coisa séria com a senhora?
      카이우: 맹세코 페이조아다 완벽해요, 엄마. 순풍에 돛 단 듯, 치주카 최고예요. 한 접시 더 먹고 나서 진지한 얘기 하나 해도 돼요?
 
 116. DONA NEIDE: Come e fala. Mas se for conversa de despedida, eu já aviso que fico triste. Você sempre chega comendo e vai embora com a mala na mão, e o meu coração fica aqui sentado.
@@ -434,7 +434,7 @@
      카이우: 그럼 내일은 관청의 형편없는 커피와 함께 책상으로 돌아가고 베라 박사님이 지도를 읽는 법을 하나 더 가르쳐 주실 거예요. 서명 하나를 알아내려고 이 사건에 들어왔는데 더 큰 질문을 안고 나오네요.
 
 130. HELENA: É assim que a gente reconhece uma investigação séria. Boa viagem, Kaio, e come alguma coisa no avião, porque eu conheço a sua mãe, e ela vai me ligar para perguntar.
-     엘레나: 진지한 수사는 그렇게 알아봐요. 좋은 여행 되세요, 카이우, 비행기에서 뭐라도 먹어요, 어머니를 알아서 저한테 전화해 물으실 테니까요.
+     엘레나: 진지한 수사는 그렇게 알아봐요. 좋은 여행 되세요, 카이우, 비행기에서 뭐라도 먹어요. 제가 어머니를 아니까, 어머니가 저한테 전화해서 물으실 테니까요.
 
 131. KAIO: Ha, ela já ligou, chefe, duas vezes. Boa noite. Amanhã a gente começa a ler o que o general escreveu com a própria mão, e eu quero ver até onde essa letra bonita nos leva.
      카이우: 하, 벌써 두 번 전화하셨어요, 팀장님. 안녕히 주무세요. 내일 장군이 직접 쓴 것을 읽기 시작하고 저는 이 예쁜 글씨가 우리를 어디까지 데려가는지 보고 싶어요.

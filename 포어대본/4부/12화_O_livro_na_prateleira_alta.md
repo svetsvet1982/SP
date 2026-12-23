@@ -51,7 +51,7 @@
 008. KAIO: Eu leio um pouco em espanhol, mas me enrolo nas palavras difíceis. Borges eu li em tradução, e confesso que quebrei a cabeça com "O Aleph". Ainda não entendi se o ponto onde se vê tudo é uma metáfora ou um endereço.
      카이우: 스페인어를 조금 읽지만 어려운 단어에서 꼬여요. 보르헤스는 번역으로 읽었고 「알레프」를 두고 머리를 쥐어짰어요. 모든 걸 볼 수 있는 점이 은유인지 주소인지 아직도 모르겠어요.
 
-009. ABEL: [em espanhol] Hahaha, é as duas coisas, e o autor sabia disso. Fique à vontade. Eu vou lá atrás ver um pedido, e se precisar de algo, é só chamar. Eu tenho a audição de um morcego, ainda que a visão já seja de uma toupeira.
+009. ABEL: [em espanhol] Hahaha, são as duas coisas, e o autor sabia disso. Fique à vontade. Eu vou lá atrás ver um pedido, e se precisar de algo, é só chamar. Eu tenho a audição de um morcego, ainda que a visão já seja de uma toupeira.
      아벨: [스페인어] 하하하, 둘 다예요, 작가도 알았죠. 편히 보세요. 저는 뒤에 가서 주문을 볼게요, 필요하면 부르세요. 청력은 박쥐 같지만 시력은 이미 두더지예요.
 
 010. KAIO: Obrigado, seu Abel. Eu fico aqui por perto. Aliás, a escada do fundo, ela fica fechada ou qualquer um sobe? É que eu sou desastrado e prefiro não pisar em lugar proibido.
@@ -104,7 +104,7 @@
      카이우: 아름답지만 위험하기도 해. 밤피루가 책을 찾으면 메모를 읽고 찜찜해할 거야. 왜 하필 복종의 한계에 대해 쓴 걸까? 이레니가 그에게 보여 주면 역효과가 날 수 있어.
 
 026. HELENA: É um risco, e eu o aceito de olhos abertos. Mas repare no que a nota não diz: ela não menciona o Vampiro, a operação, o país nem a Agência. Quem ler vai pensar que é um estudante de medicina que encheu o livro de anotações. Nenhuma frase pode ser usada contra nós.
-     엘레나: 위험이고 저는 눈을 뜨고 감수해요. 하지만 메모가 말하지 않는 걸 보세요. 밤피루도, 작전도, 나라도, 기관도 언급하지 않아요. 읽는 사람은 의대생이 책에 필기를 가득 채웠다고 생각할 거예요. 어떤 문장도 우리를 겨냥해 쓸 수 없어요.
+     엘레나: 위험이지만 나는 알고서 감수해요. 하지만 메모가 말하지 않는 걸 보세요. 밤피루도, 작전도, 나라도, 기관도 언급하지 않아요. 읽는 사람은 의대생이 책에 필기를 가득 채웠다고 생각할 거예요. 어떤 문장도 우리를 겨냥해 쓸 수 없어요.
 
 027. TADEU: E a minha parte técnica: o número de telefone do marcador é de um chip que só aceita uma mensagem de texto. Depois que ela mandar, o chip se desativa. Ninguém consegue rastrear a origem, e nem eu consigo saber de onde veio, só que alguém mandou.
      타데우: 그리고 내 기술 파트야. 책갈피의 전화번호는 문자 한 통만 받는 칩이야. 그녀가 보내면 칩이 비활성화돼. 아무도 발신 위치를 추적할 수 없고 나조차도 어디서 왔는지는 몰라, 누군가 보냈다는 것만 알아.
@@ -138,7 +138,7 @@
      루이자: 그리고 최악은 다음 날 반지가 콩 냄비 안에서 나왔다는 거야. 할머니가 거꾸로 선 성인 상을 보고 부끄러워 얼굴이 빨개져서 상을 바로 세우고 사과하며 초 아홉 개를 더 켰어. 온 가족이 웃었고 할머니는 "믿음에도 유머가 필요하다"고 하셨지.
 
 037. KAIO: Hahaha, essa é maravilhosa. Eu devia contar para a minha mãe, que tem uma relação semelhante com o santo, e já ameaçou "demitir" ele duas vezes por causa do Azulão. Ela é católica de carteirinha, mas gosta de negociar com os céus.
-     카이우: 하하하, 멋진 얘기다. 우리 어머니께 들려드려야겠어. 성인과 비슷한 관계라서 아주랑 때문에 두 번이나 "해고"하겠다고 협박하셨어. 독실한 가톨릭이지만 하늘과 협상하는 걸 좋아하셔.
+     카이우: 하하하, 멋진 얘기다. 우리 어머니께 들려드려야겠어. 성인과 비슷한 관계라서 아줄랑 때문에 두 번이나 "해고"하겠다고 협박하셨어. 독실한 가톨릭이지만 하늘과 협상하는 걸 좋아하셔.
 
 038. ÍCARO: Esse é o verdadeiro catolicismo brasileiro, cunhado. Respeito total, mas com direito a reclamação. E a minha vizinha evangélica, a Dona Rute, diz que o jeito dela é mais direto: ela não negocia, ela agradece antes, por precaução, e o céu fica sem argumento.
      이카루: 그게 진짜 브라질식 가톨릭이죠, 매형. 완전한 존중에 불평할 권리까지요. 그리고 우리 이웃 개신교 신자 루치 부인은 자기 방식이 더 직접적이라고 해요. 협상하지 않고 미리 감사해서 하늘이 반박할 말을 잃게 한대요.
@@ -209,16 +209,16 @@
 
 ### 장면 5 — 팔레르모, 바 "Bar da Esquina", 토요일 저녁 (축구 중계를 보며 카이우가 상황을 살핀다)
 060. HORACIO: [em espanhol] Chegou o torcedor do Azulão! Senta aí, Caio. Hoje o jogo do Puerto Sur está na tela grande, e o Gringo prometeu aparecer, mas está atrasado, o que é típico, já que ele adora uma entrada triunfal.
-     오라시우: [스페인어] 아주랑 팬이 오셨네요! 앉으세요, 카이우. 오늘 푸에르투 수우 경기가 큰 화면에 나오고 그링고가 온다고 했는데 늦네요. 화려한 등장을 좋아하니 그답죠.
+     오라시우: [스페인어] 아줄랑 팬이 오셨네요! 앉으세요, 카이우. 오늘 푸에르투 수우 경기가 큰 화면에 나오고 그링고가 온다고 했는데 늦네요. 화려한 등장을 좋아하니 그답죠.
 
 061. KAIO: Boa noite, Horacio. Me vê uma cerveja bem gelada e uma porção do que for a especialidade do dia. E aí, como está o Puerto Sur? O senhor parece nervoso, e nervosismo de torcedor é pior do que o do técnico.
      카이우: 안녕하세요, 오라시우. 아주 차가운 맥주와 오늘의 특선 한 접시 주세요. 그런데 푸에르투 수우는 어때요? 초조해 보이시네요, 팬의 초조함은 감독보다 심하죠.
 
 062. HORACIO: [em espanhol] O Puerto Sur está jogando mal, e eu estou nervoso porque eu aposto uma garrafa de vinho com o meu cunhado, que torce para o Ribera. Se o Puerto Sur perder, eu tenho que servir o vinho e ouvir ele cantar o hino.
-     오라시우: [스페인어] 푸에르투 수우가 못하고 있고, 히베라 팬인 매형과 와인 한 병을 걸었어서 초조해요. 푸에르투 수우가 지면 제가 와인을 따르고 그 사람이 응원가 부르는 걸 들어야 해요.
+     오라시우: [스페인어] 푸에르투 수우가 못하고 있고, 히베라 팬인 매형과 와인 한 병을 걸어서 초조해요. 푸에르투 수우가 지면 제가 와인을 따르고 그 사람이 응원가 부르는 걸 들어야 해요.
 
 063. KAIO: Hahaha, que castigo cruel! Eu aposto com o meu cunhado também, mas o nosso sofrimento é compartilhado: ele torce pelo time rival do Azulão, e a gente se consola quando ambos perdem. Já deu certo seis vezes seguidas.
-     카이우: 하하하, 잔인한 벌이네요! 저도 처남과 내기를 하지만 우리 고통은 공유돼요. 처남은 아주랑의 라이벌 팀을 응원하고 둘 다 지면 서로 위로해요. 연속 여섯 번 그랬어요.
+     카이우: 하하하, 잔인한 벌이네요! 저도 처남과 내기를 하지만 우리 고통은 공유돼요. 처남은 아줄랑의 라이벌 팀을 응원하고 둘 다 지면 서로 위로해요. 연속 여섯 번 그랬어요.
 
 064. HORACIO: [em espanhol] Olha que bonito: a amizade construída sobre derrotas conjuntas. Falando em derrota, o senhor esteve na livraria hoje, não esteve? O Abel é meu amigo e me contou que apareceu um brasileiro curioso por anatomia.
      오라시우: [스페인어] 아름답네요, 공동의 패배 위에 세운 우정. 패배 얘기가 나왔으니 말인데, 오늘 서점에 가셨죠? 아벨이 제 친구인데 해부학에 호기심 많은 브라질 사람이 왔다고 하더군요.
@@ -242,7 +242,7 @@
      오라시우: [스페인어] 책방 거리 쪽이었어요, 아벨이 있는 그 길이요. 책을 아는 사람은 늘 그리로 가요, 자석이죠. 왜요, 산책하시게요? 동네 최고의 메디알루나 빵집을 알려 드릴게요.
 
 071. KAIO: Fica para amanhã. Hoje eu quero ficar aqui, com a cerveja e o jogo. Olha só, o Puerto Sur marcou! Que gol, que pancada! O senhor vai ganhar a aposta, Horacio, eu sinto na pele.
-     카이우: 내일로 미뤄요. 오늘은 맥주와 경기와 여기 있고 싶어요. 보세요, 푸에르투 수우가 넣었어요! 대단한 골이에요! 내기에서 이기시겠어요, 오라시우, 피부로 느껴져요.
+     카이우: 내일로 미뤄요. 오늘은 여기서 맥주와 경기를 즐기고 싶어요. 보세요, 푸에르투 수우가 넣었어요! 대단한 골이에요! 내기에서 이기시겠어요, 오라시우, 피부로 느껴져요.
 
 072. HORACIO: [em espanhol] Gol, gol, gol! Santo Deus, que beleza! Hoje eu durmo tranquilo. Fique por aqui, que o Gringo vai chegar logo, e eu quero que você veja o tamanho do abraço que ele dá em quem ele considera amigo.
      오라시우: [스페인어] 골, 골, 골! 세상에, 멋져요! 오늘은 편히 자겠어요. 여기 계세요, 그링고가 곧 올 거고 친구로 여기는 사람을 얼마나 크게 안는지 보셨으면 해요.
@@ -286,7 +286,7 @@
 
 ### 장면 7 — 비야 우르키사, 주택 마당, 일요일 오후 (아사도에서 카이우가 이레니를 처음 만난다)
 085. GRINGO: [em portuñol] Caio! Bem-vindo, bem-vindo! Chegou pontual, olha só, um brasileiro pontual, é um milagre. Esta é a minha casa, esta é a churrasqueira, e esta aqui é a pessoa de quem eu te falei. Irene, este é o Caio, o carioca do Azulão.
-     그링고: [포르투뇰] 카이우! 환영, 환영! 정시에 도착했네, 보라고, 시간 지키는 브라질 사람이라니 기적이야. 여기가 내 집이고 여기가 그릴이고 이쪽이 말했던 분이야. 이레니, 이쪽은 아주랑 팬인 리우 사람 카이우야.
+     그링고: [포르투뇰] 카이우! 환영, 환영! 정시에 도착했네, 보라고, 시간 지키는 브라질 사람이라니 기적이야. 여기가 내 집이고 여기가 그릴이고 이쪽이 말했던 분이야. 이레니, 이쪽은 아줄랑 팬인 리우 사람 카이우야.
 
 086. IRENE: Muito prazer, Caio. O Gustavo me falou de você, e a descrição foi precisa: "um sujeito que conta piada ruim e come com educação". Eu nunca conheci ninguém que reunisse essas duas qualidades.
      이레니: 반가워요, 카이우. 구스타보가 당신 얘기를 했는데 설명이 정확했어요. "썰렁한 농담을 하고 예의 바르게 먹는 사람". 그 두 가지 장점을 갖춘 사람은 처음 봐요.
@@ -307,7 +307,7 @@
      카이우: 아름다운 대답이네요. 저라면 "산투스요, 거기선 크레인 소리를 들으며 자니까요"라고 하겠어요. 훨씬 덜 시적이지만 똑같이 진심이에요.
 
 092. GRINGO: [em portuñol] Hahaha, vocês dois vão se dar bem. Eu vou cuidar da carne, que ela não se vira sozinha, e vocês ficam aqui com o vinho. Irene, mostra para ele a sua coleção de plantas no fundo do quintal, que ela tem uma coleção que é a minha vergonha.
-     그링고: [포르투뇰] 하하하, 둘이 잘 맞을 거야. 고기는 스스로 못 구우니 내가 돌볼게, 너희는 와인과 함께 여기 있어. 이레니, 마당 안쪽 식물 컬렉션을 보여 줘. 내가 부끄러워하는 컬렉션이야.
+     그링고: [포르투뇰] 하하하, 둘이 잘 맞을 거야. 고기는 저절로 구워지지 않으니 내가 돌볼게, 너희는 와인과 함께 여기 있어. 이레니, 마당 안쪽 식물 컬렉션을 보여 줘. 내가 부끄러워하는 컬렉션이야.
 
 093. IRENE: Não é uma coleção, Gustavo, é uma sobrevivência. Mas venha, Caio. As plantas conversam melhor do que as pessoas. E eu preciso de companhia para escolher entre a hortelã e o manjericão, que é um dilema que me persegue desde manhã.
      이레니: 컬렉션이 아니라 생존이에요, 구스타보. 하지만 와요, 카이우. 식물이 사람보다 대화를 더 잘해요. 그리고 박하와 바질 중 고르는 데 동료가 필요해요, 아침부터 저를 쫓아다니는 딜레마예요.
@@ -318,7 +318,7 @@
 095. IRENE: As duas fazem bem. O que não faz bem é a pessoa carregar o peso sozinha e achar que o mundo todo depende dela. Isso eu diagnostico em qualquer um à primeira vista, e o senhor tem um pouco dessa postura, ainda que disfarçada de bom humor.
      이레니: 둘 다 좋아요. 몸에 나쁜 건 혼자 무게를 지고 세상이 자기에게 달렸다고 믿는 거예요. 누구에게서든 첫눈에 진단되고 당신도 그런 자세가 조금 있어요, 유머로 위장했지만요.
 
-096. KAIO: A senhora é perigosa, doutora. Eu vim para comer carne e já fui diagnosticado em três minutos. Se eu fosse mais supersticioso, pediria benção ao Santo Antônio antes de me aproximar de outras plantas.
+096. KAIO: A senhora é perigosa, doutora. Eu vim para comer carne e já fui diagnosticado em três minutos. Se eu fosse mais supersticioso, pediria a bênção do Santo Antônio antes de me aproximar de outras plantas.
      카이우: 위험한 분이네요, 박사님. 고기를 먹으러 왔는데 3분 만에 진단받았어요. 미신을 더 믿었다면 다른 식물에 다가가기 전에 성 안토니오의 축복부터 구했을 거예요.
 
 097. IRENE: Santo Antônio, o santo das coisas perdidas. Curioso que o senhor mencione esse santo. Ontem, numa livraria, eu achei uma coisa que parecia perdida há muito tempo. Um livro de anatomia, com um marcador azul.
@@ -350,7 +350,7 @@
 
 ### 장면 8 — 같은 마당, 늦은 오후 (식탁에서 대화가 이어지고 예상치 못한 손님이 도착한다)
 106. GRINGO: [em portuñol] Pronto, a carne está no ponto! Chorizo, morcilla, e costela de tira, que é a rainha. Caio, senta ao meu lado, e deixa a doutora do outro, porque eu quero que ela nos controle a quantidade de sal, que médico sabe dessas coisas.
-     그링고: [포르투뇰] 자, 고기가 딱 맞게 됐어! 초리소, 모르시야, 그리고 여왕인 갈비. 카이우, 내 옆에 앉고 박사님은 반대쪽에 앉혀, 소금 양을 통제해 주길 원하거든, 의사는 그런 걸 아니까.
+     그링고: [포르투뇰] 자, 고기가 딱 맞게 됐어! 초리소, 모르시야, 그리고 여왕인 갈비. 카이우, 내 옆에 앉아. 박사님은 반대쪽에 앉으세요, 소금 양을 봐 주셨으면 하니까, 의사는 그런 걸 알잖아요.
 
 107. KAIO: Com prazer. E que cheiro maravilhoso, Gustavo. Eu confesso que, no Rio, a gente tem churrasco, mas o asado argentino é um outro nível de respeito pela carne. Parece que cada pedaço foi tratado com biografia.
      카이우: 기꺼이요. 냄새가 환상적이에요, 구스타보. 리우에도 슈하스코가 있지만 아르헨티나 아사도는 고기에 대한 존중이 다른 차원이에요. 한 조각 한 조각이 이력을 가지고 다뤄진 것 같아요.
@@ -383,7 +383,7 @@
      카이우: 밤피루, 대장 말이죠? 말씀 들으니 궁금한 사람이네요. 나타나면 얌전히 있겠다고 맹세해요. 그나저나 샐러드를 더 먹는 게 좋겠어요, 그게 인격의 균형을 보여 주니까요.
 
 117. IRENE: Boa decisão. E, Caio, talvez seja melhor eu avisar uma coisa. O Valdemar não gosta de ser pego de surpresa, e também não gosta de pegar. Ele escolhe quem se senta à mesa, e quase nunca é por acaso.
-     이레니: 좋은 결정이에요. 그리고 카이우, 하나 알려 두는 게 좋겠어요. 발데마르는 허를 찔리는 걸 싫어하고, 허를 찌르는 것도 안 좋아해요. 누가 식탁에 앉을지 그가 고르고 거의 우연이 아니에요.
+     이레니: 좋은 결정이에요. 그리고 카이우, 하나 알려 두는 게 좋겠어요. 발데마르는 허를 찔리는 걸 싫어하고, 허를 찌르는 것도 안 좋아해요. 누가 식탁에 앉을지 그가 고르는데 우연인 경우가 거의 없어요.
 
 118. KAIO: Entendi o recado, doutora. Eu fico como um convidado educado, falo pouco, e deixo que o Gustavo conduza. Se eu pagar mico, que seja só com piada ruim e não com assunto sério.
      카이우: 메시지 알겠어요, 박사님. 예의 바른 손님으로 말은 적게 하고 구스타보가 이끌게 둘게요. 망신을 당해도 진지한 얘기가 아니라 썰렁한 농담으로만 당하겠어요.
@@ -392,13 +392,13 @@
      밤피루: 안녕하십니까. 방해하고 싶지 않습니다. 구스타보, 자네에게 줄 게 있고 금방입니다. 그런데 식탁에 새 얼굴이 보이는데, 누구와 공기를 나누는지 아는 걸 좋아합니다.
 
 120. GRINGO: [em portuñol] Valdemar! Chegou na hora do ponto. Este é o Caio Matos, um carioca que mora em Santos e trabalha com logística de carga de mineração e também de porto. Um sujeito de confiança, tomou duas cervejas comigo e ainda não me pediu dinheiro emprestado.
-     그링고: [포르투뇰] 발데마르! 딱 시간 맞춰 왔네. 이쪽은 산투스에 살며 광산 화물 물류와 항만 쪽 일도 하는 리우 사람 카이우 마토스야. 믿을 만한 사람이고 나와 맥주 두 잔을 마셨는데 아직 돈을 빌려 달라지 않았어.
+     그링고: [포르투뇰] 발데마르! 딱 시간 맞춰 왔네. 이쪽은 산투스에 살며 광산 화물 물류와 항만 쪽 일도 하는 리우 사람 카이우 마토스야. 믿을 만한 사람이고 나와 맥주 두 잔을 마셨는데 아직 돈을 빌려 달라고 하지 않았어.
 
 121. VAMPIRO: Logística de carga e de porto. Curioso. A gente nunca sabe quando precisa de um amigo que entenda de contêiner. Muito prazer, Caio. Eu sou o Valdemar. O senhor me desculpe a pergunta direta, mas quem foi que o indicou ao Gustavo?
      밤피루: 화물과 항만 물류라. 흥미롭군요. 컨테이너를 아는 친구가 언제 필요할지 모릅니다. 반갑습니다, 카이우. 저는 발데마르입니다. 직설적인 질문을 용서하세요, 누가 구스타보에게 당신을 소개했습니까?
 
 122. KAIO: Ninguém, seu Valdemar. A gente se conheceu num bar de Palermo, por causa de futebol. O Gustavo ouviu eu falar de Azulão e puxou assunto. Eu diria que foi a coincidência mais barata da minha vida, custou duas cervejas.
-     카이우: 아무도 없습니다, 발데마르 씨. 팔레르모 바에서 축구 때문에 알게 됐어요. 구스타보가 제가 아주랑 얘기하는 걸 듣고 말을 걸었어요. 제 인생에서 가장 싼 우연이었다고 할 수 있죠, 맥주 두 잔 값이었으니까요.
+     카이우: 아무도 없습니다, 발데마르 씨. 팔레르모 바에서 축구 때문에 알게 됐어요. 구스타보가 제가 아줄랑 얘기하는 걸 듣고 말을 걸었어요. 제 인생에서 가장 싼 우연이었다고 할 수 있죠, 맥주 두 잔 값이었으니까요.
 
 123. VAMPIRO: Uma coincidência barata é uma coisa rara. Costumo desconfiar das caras. Mas o senhor tem o rosto de quem fala a verdade, ou de quem foi muito bem treinado para falar a verdade. Eu ainda não decidi qual das duas.
      밤피루: 싼 우연은 드뭅니다. 저는 비싼 우연을 의심하는 편입니다. 하지만 당신은 진실을 말하는 사람의 얼굴이거나 진실을 말하도록 아주 잘 훈련된 사람의 얼굴이군요. 아직 어느 쪽인지 결정하지 못했습니다.
@@ -450,7 +450,7 @@
      카이우: 알겠습니다, 팀장님. 밤피루가 다시 초대하는데 이레니가 아슬아슬하게 제가 그 앞에 앉아 있을 때 메시지를 보내면요? 그 교차에 대한 계획이 필요해요, 틀림없이 일어날 일이니까요.
 
 139. HELENA: Você tem razão. O Tadeu vai preparar um protocolo para isso, e eu quero revisar com você amanhã de manhã, às sete. Agora vai dormir, Kaio. Uma coisa antes: tire o chapéu para a doutora, ela é uma adversária e uma pessoa digna ao mesmo tempo.
-     엘레나: 맞는 말이에요. 타데우가 그에 대한 절차를 준비하고 저는 내일 아침 7시에 당신과 검토하고 싶어요. 이제 자요, 카이우. 그 전에 하나, 박사님께 경의를 표하세요. 그녀는 적수이자 동시에 품위 있는 사람이에요.
+     엘레나: 맞는 말이에요. 타데우가 그에 대한 절차를 준비하고 나는 내일 아침 7시에 당신과 검토하고 싶어요. 이제 자요, 카이우. 그 전에 하나, 박사님께 경의를 표하세요. 그녀는 적수이자 동시에 품위 있는 사람이에요.
 
 140. KAIO: Eu já tirei o chapéu, chefa. Do primeiro minuto. Boa noite. E obrigado por me lembrar de que o mais difícil desse trabalho é gostar das pessoas e fazer o que precisa ser feito. A minha mãe diria que isso é o preço da consciência.
      카이우: 이미 경의를 표했어요, 팀장님. 첫 순간부터요. 안녕히 주무세요. 그리고 이 일에서 제일 어려운 게 사람들을 좋아하면서도 해야 할 일을 하는 거라고 일깨워 줘서 고마워요. 어머니는 그게 양심의 값이라고 하실 거예요.

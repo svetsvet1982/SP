@@ -77,7 +77,7 @@
 017. HELENA: Segunda pergunta: o objeto fica escondido de quem passa, mas fácil para quem sabe? O livro usado no bazar é ótimo, porque o envelope fica dentro, entre as páginas, e ninguém abre livro velho à toa.
      엘레나: 둘째, 물건이 지나가는 사람에겐 숨겨지고 아는 사람에겐 쉬운가? 바자회의 헌책은 아주 좋아요. 봉투가 쪽 사이에 들어가고 아무도 낡은 책을 괜히 펼치지 않으니까요.
 
-018. KAIO: Mas, vai que alguém compra o livro antes de mim? Num bazar de paróquia, a dona Fulana pega o primeiro livro bonito da mesa e leva embora, e o nosso envelope vai parar na estante de um estranho.
+018. KAIO: Mas vai que alguém compra o livro antes de mim? Num bazar de paróquia, a dona Fulana pega o primeiro livro bonito da mesa e leva embora, e o nosso envelope vai parar na estante de um estranho.
      카이우: 하지만 혹시 누가 저보다 먼저 그 책을 사면요? 성당 바자회에서는 아무 아주머니가 탁자에서 제일 예쁜 책을 집어 가고, 우리 봉투는 낯선 사람의 책장에 가요.
 
 019. TADEU: Boa pergunta, e eu já pensei. A gente escolhe um livro que ninguém compra. Eu fui lá ontem, sem dar na vista, e vi uma enciclopédia de jardinagem de mil novecentos e oitenta e dois. Ninguém pega aquilo nem de graça.
@@ -115,8 +115,8 @@
 
 
 ### 장면 3 — 브라질리아, ABIN 사무실, 오전 11시 (티앙과 통화: 책을 이용한 요청)
-030. KAIO: Rita, boa tarde, aqui é o Kaio Barreto, da Horizonte Sul. Eu preciso retornar a ligação do senhor Sebastião Furtado. A senhora pode me transferir para a linha de teste?
-     카이우: 히타, 안녕하세요, 호리존치 술의 카이우 바헤투입니다. 세바스티앙 푸르타두 씨 전화에 회신해야 해요. 시험 회선으로 연결해 줄 수 있나요?
+030. KAIO: Rita, bom dia, aqui é o Caio Almeida, da Pátio Sul. Eu preciso retornar a ligação do senhor Sebastião Furtado. A senhora pode me transferir para a linha de teste?
+     카이우: 히타, 안녕하세요, 파치우 술의 카이우 알메이다입니다. 세바스티앙 푸르타두 씨 전화에 회신해야 해요. 시험 회선으로 연결해 줄 수 있나요?
 
 031. TIÃO: Alô? Seu Kaio? É o Tião. Desculpe incomodar de novo, eu sei que o senhor está ocupado. É que desde ontem eu não consigo dormir direito, e a minha esposa já notou que eu estou estranho.
      티앙: 여보세요? 카이우 씨? 티앙입니다. 또 귀찮게 해서 죄송해요, 바쁘신 걸 알아요. 어제부터 잠을 제대로 못 자고 아내도 제가 이상하다는 걸 알아챘어요.
@@ -143,7 +143,7 @@
      카이우: 좋아요. 그 바자회에는 헌책 탁자가 있고 저는 낡은 책을 좋아해요. 토요일 아침 정원 가꾸기 책을 사러 들를 건데, 좋은 책을 추천해 주셨으면 해요.
 
 039. TIÃO: Livro de jardinagem... ah, eu entendi o que o senhor quer dizer. Tem uma enciclopédia de jardinagem grande, azul, no canto direito da mesa. Ninguém compra, e a dona Dalva já quis jogar fora três vezes.
-     티앙: 정원 가꾸기 책이라... 아, 무슨 뜻인지 알겠어요. 탁자 오른쪽 구석에 크고 파란 정원 백과사전이 있어요. 아무도 안 사고 다우바 아주머니가 벌써 세 번 버리려고 했어요.
+     티앙: 정원 가꾸기 책이라... 아, 무슨 뜻인지 알겠어요. 탁자 오른쪽 구석에 크고 파란 정원 백과사전이 있어요. 아무도 안 사고 다우바 부인이 벌써 세 번 버리려고 했어요.
 
 040. KAIO: Esse livro parece ideal. O que eu quero propor é: sexta à noite, o senhor coloca dentro dele uma coisa que acha importante, com o cuidado de quem manda uma carta para um amigo. Se estiver lá, o senhor prende uma fita amarela no portão de dentro da igreja.
      카이우: 그 책이 이상적이네요. 제안은 이래요. 금요일 밤, 선생님이 중요하다고 생각하는 걸 친구에게 편지 보내듯 조심해서 그 안에 넣으세요. 넣었다면 성당 안쪽 대문에 노란 리본을 매 주세요.
@@ -157,8 +157,8 @@
 043. TIÃO: O senhor é um homem decente, seu Kaio. Eu fico mais calmo ouvindo a sua voz. Está bem, sexta à noite eu faço isso. Se eu desistir, não coloco a fita, e o senhor entende que é um "ainda não".
      티앙: 선생님은 점잖은 분이에요, 카이우 씨. 목소리를 들으니 마음이 한결 편해져요. 좋아요, 금요일 밤에 그렇게 할게요. 포기하면 리본을 안 달 테니 '아직은 아니다'라고 이해해 주세요.
 
-044. KAIO: Entendido, "ainda não" é uma resposta respeitável. Boa tarde, seu Tião, e obrigado pela confiança. Um abraço para a dona Lúcia e uma geleia para mim.
-     카이우: 알겠습니다, '아직은 아니다'도 존중받을 답이에요. 안녕히 계세요, 티앙 씨, 믿어 주셔서 감사합니다. 루시아 여사님께 안부 전하고 저한테는 잼 하나 남겨 주세요.
+044. KAIO: Entendido, "ainda não" é uma resposta respeitável. Bom dia, seu Tião, e obrigado pela confiança. Um abraço para a dona Lúcia e uma geleia para mim.
+     카이우: 알겠습니다, '아직은 아니다'도 존중받을 답이에요. 안녕히 계세요, 티앙 씨, 믿어 주셔서 감사합니다. 루시아 부인께 안부 전하고 저한테는 잼 하나 남겨 주세요.
 
 
 ### 장면 4 — 브라질리아, 카이우의 차 안, 낮 1시 (어머니와 전화: 일상 대화, 종교 일화)
@@ -168,7 +168,7 @@
 046. KAIO: Eu vou almoçar agora, mãe, juro. Estou no carro, indo para um restaurante perto do trabalho. Mas me conta, a senhora foi à missa de manhã? Eu lembro que o padre Antônio ia fazer uma homilia especial.
      카이우: 지금 점심 먹을 거예요, 엄마, 맹세해요. 차 안이고 직장 근처 식당으로 가는 중이에요. 그런데 얘기해 주세요, 아침 미사에 가셨어요? 안토니우 신부님이 특별한 강론을 하신다고 기억해요.
 
-047. NEIDE: Fui, fui sim, graças a Deus. E sabe o que ele contou? Um homem rezou a vida inteira para ganhar na loteria, e todo domingo pedia: "Senhor, me deixa ganhar". Um dia Deus respondeu: "Meu filho, ajuda eu aqui e compra o bilhete".
+047. NEIDE: Fui, fui sim, graças a Deus. E sabe o que ele contou? Um homem rezou a vida inteira para ganhar na loteria, e todo domingo pedia: "Senhor, me deixa ganhar". Um dia Deus respondeu: "Meu filho, me ajuda aqui e compra o bilhete".
      네이지: 갔지, 갔고말고, 하느님 감사하게도. 그런데 신부님이 뭐라고 하신 줄 아니? 한 남자가 평생 복권에 당첨되게 해 달라고 기도하며 매주 일요일 "주님, 당첨되게 해 주세요"라고 했대. 어느 날 하느님이 "아들아, 나를 좀 도와서 복권을 사거라"라고 대답하셨단다.
 
 048. KAIO: Hahaha, essa é boa. Ele tem razão: fé sem ação fica na porta da igreja. A dona Marlí riu também? Ela é de outra igreja, mas imagino que tenha gostado da história.
@@ -178,16 +178,16 @@
      네이지: 그분은 미사에 안 갔단다, 아들아, 아침에 자기네 예배에 갔다가 우리 집에 들러서 목사님이 거의 같은 이야기를 했다고 알려 줬어. 복권 남자 대신 어부가 나올 뿐이었지.
 
 050. KAIO: Veja só, a mesma lição, com um peixe no lugar do bilhete. Eu gosto de ver que vocês duas se entendem tão bem, mesmo com a bola do Azulão no meio, né?
-     카이우: 보세요, 같은 가르침이 복권 대신 물고기로 바뀌었네요. 푸른 팀 공이 사이에 있어도 두 분이 이렇게 잘 통하는 걸 보면 좋아요, 그렇죠?
+     카이우: 보세요, 같은 가르침이 복권 대신 물고기로 바뀌었네요. 아줄랑 공이 사이에 있어도 두 분이 이렇게 잘 통하는 걸 보면 좋아요, 그렇죠?
 
 051. NEIDE: Ah, a gente faz uma trégua nos dias de jogo. Ela torce pelo rival, eu torço pelo Azulão, e depois a gente come bolo e esquece a briga. Falando em bolo, quando você vem ao Rio? A tia Zuleide quer te ver.
-     네이지: 아, 경기 날에는 휴전한단다. 그분은 상대 팀을 응원하고 나는 푸른 팀을 응원하고, 그 뒤에 케이크를 먹으며 싸움을 잊어. 케이크 얘기가 나왔으니, 리우에 언제 오니? 줄레이지 이모가 널 보고 싶어 해.
+     네이지: 아, 경기 날에는 휴전한단다. 그분은 상대 팀을 응원하고 나는 아줄랑을 응원하고, 그 뒤에 케이크를 먹으며 싸움을 잊어. 케이크 얘기가 나왔으니, 리우에 언제 오니? 줄레이지 이모가 널 보고 싶어 해.
 
 052. KAIO: Assim que eu terminar esse trabalho, mãe, eu vou passar uma semana no Rio. Eu prometo. Eu quero comer a sua feijoada e ver o jogo no Maracanã com o Ícaro, que pagou a aposta.
      카이우: 이 일을 마치자마자 리우에 일주일 갈게요, 엄마, 약속해요. 엄마 페이조아다를 먹고 내기에 진 이카루와 마라카낭에서 경기를 보고 싶어요.
 
 053. NEIDE: Perfeito. E o seu trabalho, está difícil? Você parece cansado na voz. Mãe sente isso. Fez alguma coisa que te preocupa? Tem alguém te incomodando aí em Brasília?
-     네이지: 좋구나. 그리고 일은 어렵니? 목소리가 피곤해 보여. 엄마는 그걸 느끼거든. 걱정되는 일이 있니? 브라질리아에서 누가 널 괴롭히니?
+     네이지: 좋구나. 그리고 일은 어렵니? 목소리가 피곤하게 들려. 엄마는 그걸 느끼거든. 걱정되는 일이 있니? 브라질리아에서 누가 널 괴롭히니?
 
 054. KAIO: Não, mãe, está tudo de boa. É só trabalho demais e pouco sono. Eu estou segurando a onda, e a senhora sabe que eu sempre saio dessas.
      카이우: 아니에요, 엄마, 다 괜찮아요. 그냥 일이 너무 많고 잠이 부족해요. 침착하게 버티고 있고, 제가 늘 이겨 내는 거 아시잖아요.
@@ -222,16 +222,16 @@
      타데우: 알겠어요, 당신은 안전하고 저는 듣고 있어요. 편하게 하고 천장은 보지 마세요. 성당 홀 천장을 보는 사람은 카메라를 찾는 것처럼 보여요.
 
 064. DALVA: Boa tarde, meu filho, pode entrar. Está procurando alguma coisa? Estamos arrumando o bazar para amanhã, mas se você quiser ver as mesas, pode ver. Só não mexe nas garrafas de geleia, que a dona Lúcia me mata.
-     다우바: 안녕하세요, 젊은이, 들어와요. 찾는 게 있어요? 내일 바자회를 준비하는 중이지만 탁자를 보고 싶으면 봐도 돼요. 잼 병만 건드리지 마요, 루시아 여사가 저를 죽일 거예요.
+     다우바: 안녕하세요, 젊은이, 들어와요. 찾는 게 있어요? 내일 바자회를 준비하는 중이지만 탁자를 보고 싶으면 봐도 돼요. 잼 병만 건드리지 마요, 루시아 부인이 나를 잡아먹을 거예요.
 
 065. KAIO: Boa tarde, dona. Meu nome é Kaio, e eu soube do bazar por um amigo. Eu gosto muito de livro usado. A senhora se importa se eu der uma olhada na mesa de livros, rapidinho?
      카이우: 안녕하세요, 아주머니. 카이우라고 하고 친구한테 바자회 얘기를 들었어요. 저는 헌책을 아주 좋아해요. 책 탁자를 잠깐 구경해도 될까요?
 
 066. DALVA: Pode, pode. Eu sou a dona Dalva, tomo conta da mesa de livros há doze anos. Aquele canto da direita é de livro de jardim e culinária. Se você quiser levar algum, eu faço um preço bom, porque aquela enciclopédia azul eu quero doar para alguém.
-     다우바: 그럼요, 그럼요. 저는 다우바 아주머니이고 책 탁자를 십이 년째 맡고 있어요. 오른쪽 구석은 정원과 요리 책이에요. 가져가고 싶은 게 있으면 좋은 값을 드릴게요, 저 파란 백과사전은 누구한테라도 기부하고 싶거든요.
+     다우바: 그럼요, 그럼요. 저는 다우바 부인이고 책 탁자를 십이 년째 맡고 있어요. 오른쪽 구석은 정원과 요리 책이에요. 가져가고 싶은 게 있으면 좋은 값을 드릴게요, 저 파란 백과사전은 누구한테라도 기부하고 싶거든요.
 
 067. KAIO: A enciclopédia azul parece pesada, dona Dalva. Eu volto amanhã de manhã para ver com calma, e talvez compre. A senhora vai estar aqui às nove e meia?
-     카이우: 파란 백과사전은 무거워 보이네요, 다우바 아주머니. 내일 아침에 다시 와서 천천히 보고 어쩌면 살게요. 아홉 시 반에 여기 계세요?
+     카이우: 파란 백과사전은 무거워 보이네요, 다우바 부인. 내일 아침에 다시 와서 천천히 보고 어쩌면 살게요. 아홉 시 반에 여기 계세요?
 
 068. DALVA: Vou estar, e antes também, porque eu abro a mesa às oito. Mas olha, se você chegar às nove e meia, eu estou ocupada servindo o café, então se vir um livro que quiser, é só deixar o dinheiro na caixinha de lata.
      다우바: 있을 거예요, 그 전에도요, 여덟 시에 탁자를 열거든요. 그런데 말이에요, 아홉 시 반에 오면 커피 내느라 바쁘니까 원하는 책이 보이면 그냥 양철 상자에 돈을 넣어 둬요.
@@ -248,16 +248,16 @@
      카이우: 좋은 아침이에요. 버스로 와서 두 정거장 전에 내려 십 분 걸었고, 빵집에 앞문으로 들어가 뒷문으로 나왔어요. 화장실에서 겉옷도 갈아입었고요. 반복되는 사람은 못 봤어요.
 
 072. TADEU: Bom trabalho. Eu também não vejo ninguém de cara suspeita. Só uma senhora com um carrinho de feira, duas crianças com bola e um cachorro caramelo que parece ser o dono da calçada.
-     타데우: 잘했어요. 저도 의심스러운 얼굴은 안 보여요. 장바구니 카트를 끈 아주머니, 공을 든 아이 둘, 인도의 주인 같은 캐러멜색 개뿐이에요.
+     타데우: 잘했어요. 저도 의심스러운 얼굴은 안 보여요. 장바구니 카트를 끌고 있는 아주머니, 공을 든 아이 둘, 인도의 주인 같은 캐러멜색 개뿐이에요.
 
 073. KAIO: O cachorro caramelo é patrimônio nacional. Eu estou na frente do portão da igreja agora. Olha só, tem uma fita amarela amarrada no lado de dentro, no ferro do portão, bem discreta. Ela está lá.
-     카이우: 캐러멜색 개는 국가 문화재예요. 지금 성당 대문 앞이에요. 보세요, 안쪽 대문 쇠에 노란 리본이 아주 조용히 묶여 있어요. 거기 있어요.
+     카이우: 캐러멜색 개는 국가 문화재예요. 지금 성당 대문 앞이에요. 보세요, 안쪽 대문 쇠에 노란 리본이 눈에 띄지 않게 묶여 있어요. 거기 있어요.
 
 074. TADEU: Uma fita só? Conta de novo, porque se tiver duas é sinal de alerta. Eu vejo pela câmera da cafeteria que é uma fita amarela, e tem outra fita, azul, mais para baixo, mas é do grupo de jovens da paróquia, está no cartaz.
      타데우: 리본이 하나요? 다시 세어 봐요, 두 개면 경고 신호예요. 카페 카메라로 보니 노란 리본 하나고, 아래쪽에 파란 리본도 있는데 그건 성당 청년 모임 거고 포스터에 달려 있어요.
 
 075. KAIO: Entendido, a azul é do cartaz, a amarela é a nossa. Uma só. Bom sinal: o Tião não desistiu. Eu vou entrar pelo corredor lateral, como combinado.
-     카이우: 알겠어요, 파란 건 포스터 거고 노란 건 우리 거예요. 하나뿐이에요. 좋은 신호예요. 티앙이 포기하지 않았어요. 합의한 대로 옆 복도로 들어갈게요.
+     카이우: 알겠어요, 파란 건 포스터 거고 노란 건 우리 거예요. 하나뿐이에요. 좋은 신호예요. 티앙이 포기하지 않았어요. 정한 대로 옆 복도로 들어갈게요.
 
 076. TADEU: Atenção, Kaio. Entrou um homem de jaqueta preta no outro lado da rua, parou perto do poste, e está olhando o celular há dois minutos. Ele não é do bairro, eu nunca o vi.
      타데우: 주의해요, 카이우. 길 반대편에 검은 재킷 남자가 들어와서 가로등 근처에 멈춰 이 분째 휴대폰을 보고 있어요. 동네 사람이 아니고 처음 봐요.
@@ -266,7 +266,7 @@
      카이우: 음, 가격을 비교하는 중이에요, 타데우. 여기 인도의 주스 가판대에서 카주 주스를 시키고 진열창 반사로 재킷 청년을 볼게요. 계속 서 있으면 중단해요.
 
 078. TADEU: Concordo. Eu fico de olho nele, e você nem vira a cabeça. Quem sabe é só um rapaz esperando a namorada, mas eu prefiro pensar que é problema até me provarem o contrário.
-     타데우: 동의해요. 제가 그를 주시할 테니 당신은 고개도 돌리지 마세요. 어쩌면 여자 친구를 기다리는 청년일 수도 있지만 반증될 때까지는 문제라고 생각하는 게 좋아요.
+     타데우: 동의해요. 제가 그를 주시할 테니 당신은 고개도 돌리지 마세요. 어쩌면 여자 친구를 기다리는 청년일 수도 있지만 아니라고 증명될 때까지는 문제라고 생각하는 게 좋아요.
 
 079. KAIO: Suco chegou. Muito bom, aliás. O rapaz de jaqueta atende o celular, ri e se afasta com uma mulher de vestido amarelo. Era a namorada. Eu posso respirar de novo.
      카이우: 주스가 왔어요. 그나저나 아주 맛있네요. 재킷 청년이 전화를 받고 웃더니 노란 원피스 여자와 멀어졌어요. 여자 친구였어요. 다시 숨 쉴 수 있어요.
@@ -321,7 +321,7 @@
      엘레나: 두 사람 다 왔네요, 좋아요. 카이우, 마라톤 뛴 얼굴이에요. 앉아서 물 마시고, 절차대로 장갑을 끼고 카메라를 켠 채 같이 봉투를 열어요.
 
 095. TADEU: Câmera gravando, luva calçada. Eu fotografo o envelope fechado primeiro, a abertura, e depois cada folha, na ordem em que sair. Se alguém me perguntar um dia, a cadeia de custódia está completa.
-     타데우: 카메라 녹화 중, 장갑 착용했어요. 먼저 닫힌 봉투를, 열 때를, 그다음 나오는 순서대로 각 장을 촬영할게요. 언젠가 누가 물으면 보관 이력이 완전해요.
+     타데우: 카메라 녹화 중, 장갑 착용했어요. 먼저 닫힌 봉투를, 여는 장면을, 그다음 나오는 순서대로 각 장을 촬영할게요. 언젠가 누가 물으면 보관 이력이 완전해요.
 
 096. KAIO: Dentro tem três folhas. A primeira é uma cópia de um memorando interno, com o carimbo "URGENTE", pedindo que o processo de autorização seja finalizado "sem a conferência complementar". Está assinado com uma rubrica, mas não tem o nome por extenso.
      카이우: 안에 세 장이 있어요. 첫 장은 내부 메모 사본으로 '긴급' 도장이 찍혀 있고 허가 절차를 '추가 확인 없이' 마무리하라는 요청이에요. 약식 서명이 있지만 이름 전체는 없어요.
@@ -350,7 +350,7 @@
 104. HELENA: Concordo, e é por isso que eu só vou prometer depois de falar com a doutora Marlene. Ela tem poder para incluir uma testemunha em programa de proteção. Eu ligo agora e conto, só o necessário.
      엘레나: 동의해요, 그래서 마를레니 검사님과 얘기한 뒤에야 약속할 거예요. 검사님은 증인을 보호 프로그램에 넣을 권한이 있어요. 지금 전화해서 필요한 것만 알릴게요.
 
-105. TADEU: Eu aproveito para digitalizar as três folhas e guardar no servidor criptografado, com duas cópias. A original eu coloco no cofre da sala. Vai que a gente sofre um incêndio, né, ou um assalto bem dirigido.
+105. TADEU: Eu aproveito para digitalizar as três folhas e guardar no servidor criptografado, com duas cópias. Os originais eu coloco no cofre da sala. Vai que a gente sofre um incêndio, né, ou um assalto bem dirigido.
      타데우: 그동안 세 장을 스캔해서 암호화 서버에 두 부 보관할게요. 원본은 사무실 금고에 넣고요. 혹시 화재가 나거나 목적이 분명한 침입이 있을 수도 있잖아요.
 
 106. KAIO: Boa, Tadeu. E eu vou escrever a resposta para o Tião à mão, com letra legível, sem nome e sem promessa precipitada. Só vou dizer que recebi a carta, que o senhor foi corajoso, e que dentro de dois dias eu mando uma resposta formal.
@@ -400,7 +400,7 @@
 
 ### 장면 10 — 브라질리아, ABIN 사무실과 카이우의 집, 일요일 저녁 (답장과 불길한 한 줄)
 120. KAIO: Chefe, eu deixei a resposta no mesmo livro, esta manhã. A dona Dalva me viu entrar e sair e achou que eu fosse devolver a enciclopédia, e eu disse que tinha esquecido um marcador de página. Ela riu.
-     카이우: 팀장님, 오늘 아침 같은 책에 답장을 넣어 뒀어요. 다우바 아주머니가 제가 들어갔다 나오는 걸 보고 백과사전을 반품하는 줄 알았고, 저는 책갈피를 두고 왔다고 말했어요. 그분이 웃었어요.
+     카이우: 팀장님, 오늘 아침 같은 책에 답장을 넣어 뒀어요. 다우바 부인이 제가 들어갔다 나오는 걸 보고 백과사전을 반품하는 줄 알았고, 저는 책갈피를 두고 왔다고 말했어요. 그분이 웃었어요.
 
 121. HELENA: Muito bem. A senhora do bazar é uma testemunha involuntária, mas inofensiva. O Tião pegou a resposta?
      엘레나: 아주 좋아요. 바자회 아주머니는 의도하지 않은 증인이지만 해롭지 않아요. 티앙이 답장을 가져갔나요?
@@ -430,10 +430,10 @@
      엘레나: 어머나, 심각해요. 가족이 없는 동안 집에 누가 다녀갔어요. 카이우, 지금 전화해서 연방경찰이 오늘 밤 감식반을 보낼 거라고 말해요. 그리고 다시 전화해요, 전달을 앞당길 거예요.
 
 130. KAIO: Já estou ligando, chefe. Alô, seu Tião? É o Kaio. Fique calmo, a gente vai mandar uma equipe de perícia hoje à noite, e eu quero que o senhor e a família durmam fora de casa, na casa de um parente, só por esta noite.
-     카이우: 지금 걸고 있어요, 팀장님. 여보세요, 티앙 씨? 카이우예요. 침착하세요, 오늘 밤 감식반을 보낼 거고, 가족과 함께 오늘 밤만 친척 집에서 자 주세요.
+     카이우: 지금 걸고 있어요, 팀장님. 여보세요, 티앙 씨? 카이우예요. 침착하세요, 오늘 밤 감식반을 보낼 거고, 선생님과 가족분들이 오늘 밤만 집 밖의 친척 집에서 주무셨으면 해요.
 
 131. TIÃO: Meu Deus, seu Kaio, eu tenho uma irmã em Ceilândia, e a Lúcia vai querer levar a panela de pressão. Eu falo que é uma visita de última hora. Mas o senhor acha que eles queriam o quê na gaveta?
-     티앙: 맙소사, 카이우 씨, 제게 세일란지아에 누나가 있는데 루시아는 압력솥을 들고 가자고 할 거예요. 갑자기 방문한다고 말할게요. 그런데 그들이 서랍에서 뭘 원했다고 보세요?
+     티앙: 맙소사, 카이우 씨, 제게 세일란지아에 누이가 있는데 루시아는 압력솥을 들고 가자고 할 거예요. 갑자기 방문한다고 말할게요. 그런데 그들이 서랍에서 뭘 원했다고 보세요?
 
 132. KAIO: Eu acho que eles procuraram o que o senhor pode ter guardado, e não acharam, porque o senhor foi cuidadoso. Isso é uma boa notícia, seu Tião. O senhor fez tudo certo até agora.
      카이우: 그들은 선생님이 보관했을 만한 걸 찾았고, 선생님이 조심하셔서 못 찾은 거예요. 그건 좋은 소식이에요, 티앙 씨. 지금까지 모든 걸 잘하셨어요.

@@ -27,16 +27,16 @@
 
 ### 장면 1 — 브라질리아 아사 술, 차고, 월요일 아침 (엘레나가 지난 회의의 성과를 정리하고 서류부터 검증하자고 말한다)
 001. HELENA: Bom dia, pessoal. Primeiro, parabéns ao Kaio e à Júlia pela cobertura no Rio. Segundo, o resumo: a gente saiu de lá com uma lista de nomes e valores, e uma lista de nomes e valores não vale nada num tribunal.
-     엘레나: 좋은 아침이에요, 여러분. 먼저 리우에서의 위장 활동에 대해 카이우와 줄리아에게 축하해요. 다음으로 요약합니다. 우리는 이름과 금액 목록을 얻었지만, 이름과 금액 목록은 법정에서 아무 가치가 없어요.
+     엘레나: 좋은 아침이에요, 여러분. 먼저 리우에서 위장 임무를 해낸 카이우와 줄리아를 축하해요. 다음으로 요약합니다. 우리는 이름과 금액 목록을 얻었지만, 이름과 금액 목록은 법정에서 아무 가치가 없어요.
 
 002. KAIO: Concordo, chefa. O que eu vi foi o aditivo de duzentos e três milhões, a menção a uma consultoria de dez por cento e um envelope pesado. O que eu não tenho é um papel que prove qualquer dessas três coisas.
      카이우: 동의해요, 팀장님. 제가 본 건 이억 삼백만 증액, 십 퍼센트 컨설팅 언급, 무거운 봉투예요. 그 셋 중 어느 것도 증명하는 서류는 없어요.
 
 003. TADEU: Aí entra o arretado aqui, visse? Fiquei o fim de semana inteiro no cadastro da tal Conexão Ponte Leste, e já adianto que a empresa existe no papel e em mais lugar nenhum.
-     타데우: 그래서 이 대단한 사람이 나서는 거죠, 알겠어요? 주말 내내 그 콘섹상 폰치 레스치 등록부를 뒤졌는데, 미리 말하면 그 회사는 서류에만 있고 다른 데는 없어요.
+     타데우: 그래서 이 대단한 사람이 나서는 거죠, 알겠어요? 주말 내내 그 코넥상 폰치 레스치 등록부를 뒤졌는데, 미리 말하면 그 회사는 서류에만 있고 다른 데는 없어요.
 
 004. BRUNO: Como assim, só no papel? Ela emite nota de milhões, tem CNPJ, tem conta bancária. Pra mim, isso já é uma empresa.
-     브루누: 서류에만 있다니 무슨 말이죠? 수백만 세금계산서를 발행하고 사업자번호도 계좌도 있어요. 제겐 그게 이미 회사인데요.
+     브루누: 서류에만 있다니 무슨 말이죠? 수백만 헤알짜리 세금계산서를 발행하고 사업자번호도 계좌도 있어요. 제겐 그게 이미 회사인데요.
 
 005. TADEU: Empresa de fachada, meu irmão. Endereço é uma sala de dezoito metros quadrados num prédio comercial em Niterói, capital social de cinco mil reais, e nenhuma folha de pagamento registrada nos últimos quatro anos.
      타데우: 껍데기 회사예요, 형. 주소는 니테로이 상업용 건물의 십팔 제곱미터 방이고 자본금은 오천 헤알이며 지난 사 년간 등록된 급여 대장이 없어요.
@@ -45,10 +45,10 @@
      줄리아: 니테로이요? 우리 위장 컨설턴트도 니테로이이고 아드리아누가 명함을 확인하러 가져갔잖아요. 우연일 수도 있고 그들이 비슷한 장소를 고른다는 경고일 수도 있어요.
 
 007. HELENA: É coincidência até prova em contrário, Júlia, e eu quero que a gente não se apaixone por teoria. Tadeu, continua. Quem são os sócios dessa empresa de fachada?
-     엘레나: 반증이 나올 때까지는 우연이에요, 줄리아. 우리가 이론에 빠지지 않길 바라요. 타데우, 계속해요. 그 껍데기 회사의 사주는 누구예요?
+     엘레나: 반증이 나올 때까지는 우연이에요, 줄리아. 우리가 이론에 빠지지 않길 바라요. 타데우, 계속해요. 그 껍데기 회사의 동업자는 누구예요?
 
 008. TADEU: Aí é que vem a graça. A sócia-administradora é uma tal de Edivânia Ramos, setenta e um anos, aposentada, que mora num apartamento simples em São Gonçalo e, segundo o cadastro, nunca declarou renda acima de dois salários mínimos.
-     타데우: 여기서 재미있어져요. 대표 사주는 에디바니아 하무스, 칠십일 세 퇴직자로 상곤살루의 소박한 아파트에 살고, 등록상 최저임금 두 배 이상을 신고한 적이 없어요.
+     타데우: 여기서 재미있어져요. 대표 동업자는 에디바니아 하무스, 칠십일 세 퇴직자로 상곤살루의 소박한 아파트에 살고, 등록상 최저임금 두 배 이상을 신고한 적이 없어요.
 
 009. KAIO: Uma senhora de setenta e um anos assinando contrato de milhões. Isso é laranja de livro. Alguém emprestou o nome dela, e provavelmente ela nem sabe quanto dinheiro passou por essa empresa.
      카이우: 칠십일 세 할머니가 수백만 계약에 서명이라니, 교과서적인 바지 사장이에요. 누가 그분 이름을 빌렸고 아마 본인은 이 회사를 거쳐 간 돈이 얼마인지도 모를 거예요.
@@ -57,7 +57,7 @@
      엘레나: 만약 안다면 우리에겐 더 좋아요. 범죄자 취급 없이 조심스럽고 존중하는 태도로 말을 들을 수 있는 사람이니까요. 지금은 아무도 그분께 가지 않아요. 먼저 서류예요.
 
 011. KAIO: E os papéis que a gente tem são cópias, certo? O Marcos conseguiu tirar fotos de uma nota fiscal que a Conexão Ponte Leste emitiu pra Pilar, e a gente não sabe se ela é autêntica ou se alguém montou depois.
-     카이우: 우리가 가진 서류는 사본이죠? 마르쿠스가 콘섹상 폰치 레스치가 필라르에 발행한 세금계산서를 찍은 사진을 구했지만, 진본인지 누군가 나중에 만든 건지 모르죠.
+     카이우: 우리가 가진 서류는 사본이죠? 마르쿠스가 코넥상 폰치 레스치가 필라르에 발행한 세금계산서를 찍은 사진을 구했지만, 진본인지 누군가 나중에 만든 건지 모르죠.
 
 012. HELENA: Perfeito, então a lição de hoje é essa: documento é prova só depois que sobrevive à desconfiança. Júlia, Bruno, vocês dois vão fazer a perícia de aparência hoje, e o Kaio e o Tadeu supervisionam.
      엘레나: 좋아요, 그럼 오늘 수업은 이거예요. 서류는 의심을 견뎌 낸 뒤에야 증거가 돼요. 줄리아, 브루누, 두 사람이 오늘 외관 감정을 하고 카이우와 타데우가 감독해요.
@@ -82,19 +82,19 @@
      타데우: 완벽해요, 그게 규칙이에요. 누가 내고, 누가 받고, 왜, 어디를 거쳐, 어디로. 질문 다섯, 체크포인트 하나씩이에요. 한 지점에 서류가 없으면 돈은 그 지점에서 사라지는 거예요.
 
 019. BRUNO: Ponto um, quem emitiu. Essa nota tem o número trezentos e doze, e a nota anterior da Conexão Ponte Leste, a trezentos e onze, foi paga seis meses atrás. Em seis meses ela não emitiu nada, e agora emite uma de oitenta milhões?
-     브루누: 체크포인트 하나, 발행자요. 이 계산서는 번호가 삼백십이인데 콘섹상 폰치 레스치의 직전 계산서 삼백십일은 육 개월 전에 결제됐어요. 육 개월 동안 아무것도 발행하지 않다가 이제 팔천만 헤알짜리를 발행한다고요?
+     브루누: 체크포인트 하나, 발행자요. 이 계산서는 번호가 삼백십이인데 코넥상 폰치 레스치의 직전 계산서 삼백십일은 육 개월 전에 결제됐어요. 육 개월 동안 아무것도 발행하지 않다가 이제 팔천만 헤알짜리를 발행한다고요?
 
 020. TADEU: Isso eu chamo de dar mole. Quem monta documento com pressa esquece de combinar a lógica do tempo. A emissora é o primeiro ponto e já tem uma bandeira vermelha.
      타데우: 그걸 빈틈 보였다고 해요. 서둘러 서류를 만드는 사람은 시간의 논리를 맞추는 걸 잊어요. 발행자가 첫 지점인데 벌써 빨간 깃발이 올랐어요.
 
 021. JÚLIA: Ponto dois, quem paga e por quê. A nota diz "consultoria técnica" e a pagadora é a Pilar. Mas consultoria de quê, em qual obra, entregue a quem? Não vejo relatório nenhum anexado.
-     줄리아: 체크포인트 둘, 누가 내고 왜냐는 거예요. 계산서에는 "기술 컨설팅"이라 적혀 있고 지불자는 필라르예요. 그런데 무슨 컨설팅이고 어느 공사고 누구에게 납품했죠? 첨부된 보고서가 하나도 안 보여요.
+     줄리아: 체크포인트 둘, 누가 왜 내느냐예요. 계산서에는 "기술 컨설팅"이라 적혀 있고 지불자는 필라르예요. 그런데 무슨 컨설팅이고 어느 공사고 누구에게 납품했죠? 첨부된 보고서가 하나도 안 보여요.
 
 022. KAIO: E esse é o ponto de que o dinheiro mais gosta: serviço que ninguém consegue ver nem medir. Obra a gente fotografa, concreto a gente pesa, consultoria só existe no papel.
      카이우: 그리고 돈이 가장 좋아하는 지점이 그거예요. 아무도 보거나 잴 수 없는 서비스요. 공사는 사진을 찍고 콘크리트는 무게를 재지만 컨설팅은 서류에만 있어요.
 
 023. TADEU: Ponto três, por onde. A nota tem a conta bancária da Conexão, numa agência pequena do interior do Rio. Se a gente conseguir a ordem bancária, vê de qual conta da Pilar o dinheiro saiu e em que dia.
-     타데우: 체크포인트 셋, 어디를 거쳐서요. 계산서에는 리우 내륙의 작은 지점에 있는 콘섹상 계좌가 적혀 있어요. 은행 이체 지시서를 얻으면 필라르의 어느 계좌에서 언제 나갔는지 보여요.
+     타데우: 체크포인트 셋, 어디를 거쳐서요. 계산서에는 리우 내륙의 작은 지점에 있는 코넥상 계좌가 적혀 있어요. 은행 이체 지시서를 얻으면 필라르의 어느 계좌에서 언제 나갔는지 보여요.
 
 024. HELENA: E aqui atenção à lei: a gente só vê o que é público ou o que um juiz mandar abrir. Quebra de sigilo bancário precisa de ordem judicial, e a gente não passa por cima da lei, nem pra pegar quem passa.
      엘레나: 그리고 여기서 법에 주의해요. 우리는 공개된 것이나 판사가 열라고 명한 것만 봐요. 금융 비밀 해제에는 법원 명령이 필요하고, 우린 법 위로 지나가지 않아요, 법을 어기는 사람을 잡으려고 해도요.
@@ -133,7 +133,7 @@
 035. TADEU: Chefa, chegou o retorno da especialista em árabe que o Kaio pediu. É a doutora Layla Haddad, uma tradutora juramentada, brasileira de origem libanesa, que trabalha com contratos comerciais do Oriente Médio.
      타데우: 팀장님, 카이우가 요청한 아랍어 전문가에게서 회신이 왔어요. 레바논계 브라질인으로 중동 상업 계약을 다루는 공인 번역가 라일라 하다드 박사예요.
 
-036. HELENA: Ligue-a, mas sem mencionar nomes. Para ela, é apenas uma frase solta que apareceu num contrato. Kaio, você que ouviu a frase, é quem fala com ela.
+036. HELENA: Liga pra ela, mas sem mencionar nomes. Para ela, é apenas uma frase solta que apareceu num contrato. Kaio, você que ouviu a frase, é quem fala com ela.
      엘레나: 연결해요, 단 이름은 언급하지 말고요. 그분에게는 계약에서 나온 문장 하나일 뿐이에요. 카이우, 문장을 들은 당신이 대화해요.
 
 037. LAYLA: Boa tarde, doutor. Recebi a sua mensagem com a frase transcrita. A senhora Cristina, da secretaria, me disse que o senhor tinha pressa, e eu respondi que o árabe nunca tem pressa, mas eu tenho.
@@ -155,7 +155,7 @@
      줄리아: 라일라 박사님, 하나 여쭤도 될까요? 문장을 말한 사람의 억양이 특정 지역처럼 들렸나요? 아랍어에는 방언이 많다고 알고 있어서 궁금해졌어요.
 
 043. LAYLA: Pela forma como o doutor Kaio reproduziu o som, a vogal longa no início parece mais do Golfo, e o "ittifaq" com ênfase na última sílaba é típico de falantes sauditas. Mas, repito, é só um palpite a partir de uma transcrição.
-     라일라: 카이우 선생님이 소리를 재현한 방식으로 보면 첫머리의 장모음은 걸프 쪽 같고, 마지막 음절 강세가 있는 "잇티파크"는 사우디 화자에게 전형적이에요. 하지만 반복하지만 전사본에서 나온 추측일 뿐이에요.
+     라일라: 카이우 선생님이 소리를 재현한 방식으로 보면 첫머리의 장모음은 걸프 쪽 같고, 마지막 음절 강세가 있는 "잇티파크"는 사우디 화자에게 전형적이에요. 다시 말하지만 전사본에서 나온 추측일 뿐이에요.
 
 044. KAIO: Isso já ajuda muito. Posso pedir um último favor? A senhora poderia enviar, por escrito, a tradução e a explicação, com a data de hoje, só pra eu arquivar?
      카이우: 그것만으로도 큰 도움이 됩니다. 마지막 부탁이에요, 오늘 날짜로 번역과 설명을 서면으로 보내 주시겠어요? 보관용으로만요.
@@ -177,7 +177,7 @@
      브루누: 레앙 두 마르가 이겨요? 타데우, 당신 팀은 내가 경찰에 들어간 뒤로 원정에서 이긴 적이 없어요. 오늘은 테하 알타가 대회 최고 공격이고 당신 팀 골키퍼는 토론 중 정치인보다 더 자주 실수해요.
 
 050. KAIO: Parem, os dois. A gente tem um torcedor do Nordeste e um do Centro-Oeste brigando por times que nenhum de nós conhece direito. O único time que vale a pena discutir é o Azulão da Tijuca, que vai mal e continua lindo.
-     카이우: 둘 다 그만해요. 북동부 응원자와 중서부 응원자가 우리 중 아무도 제대로 모르는 팀을 놓고 싸우고 있어요. 논쟁할 가치가 있는 건 못해도 여전히 아름다운 티주카의 아줄랑뿐이에요.
+     카이우: 둘 다 그만해요. 북동부 응원자와 중서부 응원자가 우리 중 아무도 제대로 모르는 팀을 놓고 싸우고 있어요. 논쟁할 가치가 있는 건 못해도 여전히 아름다운 치주카의 아줄랑뿐이에요.
 
 051. TADEU: Olha o carioca querendo roubar a conversa! Todo mundo sabe que o Azulão ganhou o último título no tempo do meu avô, e o troféu hoje é lembrança de museu, com poeira e tudo.
      타데우: 카리오카가 대화를 가로채려는 것 좀 봐요! 아줄랑이 마지막 우승한 건 우리 할아버지 시절이고 지금 트로피는 먼지 쌓인 박물관 기념품이잖아요.
@@ -229,7 +229,7 @@
      엘레나: 그래요, 줄리아. 그리고 그리는 동안 브루누는 각 지점에 남는 질문을 적어요. 각 체크포인트에는 그것을 확인해 줄 서류가 필요해요. 서류가 없으면 그냥 예쁜 그림이에요.
 
 067. JÚLIA: Ponto um: o Tesouro paga a Alvorada, por medição de obra. Documento: boletim de medição e ordem bancária, que são públicos e, em tese, a gente consegue solicitar sem levantar suspeita.
-     줄리아: 첫째 지점, 국고가 공사 측정에 따라 알보라다에 지급해요. 서류는 측정 보고서와 은행 지급 명령이며 공개 자료라서 원칙적으론 의심을 사지 않고 요청할 수 있어요.
+     줄리아: 첫째 지점, 국고가 공사 측정 결과에 따라 알보라다에 지급해요. 서류는 측정 보고서와 은행 지급 명령이며 공개 자료라서 원칙적으론 의심을 사지 않고 요청할 수 있어요.
 
 068. BRUNO: Pergunta que sobra: o valor medido bate com o valor realmente executado? Isso exige um engenheiro independente olhando a obra, e o Marcos pode dar uma luz, mas o Marcos é parte interessada.
      브루누: 남는 질문은 측정 금액이 실제 시공 금액과 맞는가예요. 독립 엔지니어가 공사를 봐야 하고 마르쿠스가 힌트를 줄 수 있지만 그는 이해 당사자예요.
@@ -241,10 +241,10 @@
      카이우: 그리고 여기서 아드리아누와 연결돼요. 필라르가 소규모 팀이고 다른 회사에 일을 다시 맡긴다면 남는 돈은 누구에게 갈까요? 그게 셋째 지점으로 이어져요.
 
 071. JÚLIA: Ponto três: a Pilar paga a Conexão Ponte Leste, a empresa de fachada, com a nota fiscal de "consultoria técnica" de oitenta milhões que acabamos de analisar. É o ponto em que a gente tem o papel, mas o papel parece ter sido mexido.
-     줄리아: 셋째 지점, 필라르가 방금 분석한 팔천만 "기술 컨설팅" 세금계산서로 껍데기 회사 콘섹상 폰치 레스치에 지급해요. 우리가 서류를 가졌지만 그 서류가 손댄 것 같아 보이는 지점이에요.
+     줄리아: 셋째 지점, 필라르가 방금 분석한 팔천만 "기술 컨설팅" 세금계산서로 껍데기 회사 코넥상 폰치 레스치에 지급해요. 우리가 서류를 가졌지만 그 서류가 손댄 것 같아 보이는 지점이에요.
 
 072. TADEU: E o ponto quatro é o mais enrolado. Depois que a Conexão recebe, o dinheiro sai pra onde? A conta dela tem movimentação numa agência pequena do interior do Rio, mas eu só tenho acesso ao que o sistema público mostra.
-     타데우: 그리고 넷째 지점이 가장 꼬여 있어요. 콘섹상이 받은 뒤 돈은 어디로 가나요? 그 계좌는 리우 내륙의 작은 지점에서 움직이지만 저는 공개 시스템이 보여 주는 것만 접근할 수 있어요.
+     타데우: 그리고 넷째 지점이 가장 꼬여 있어요. 코넥상이 받은 뒤 돈은 어디로 가나요? 그 계좌는 리우 내륙의 작은 지점에서 움직이지만 저는 공개 시스템이 보여 주는 것만 접근할 수 있어요.
 
 073. HELENA: E é aí que a gente para. Pra abrir o extrato, precisa de ordem judicial, e pra ordem judicial, precisa de um procurador ou um promotor que aceite o caso. A gente não pode passar por cima da lei, nem mesmo pra pegar quem passa.
      엘레나: 그리고 거기서 멈춰요. 거래 내역을 열려면 법원 명령이 필요하고 법원 명령에는 사건을 맡는 검사가 필요해요. 법을 넘을 수 없어요, 법을 넘는 사람을 잡기 위해서라도요.
@@ -253,10 +253,10 @@
      브루누: 하지만 팀장님, 돈이 이미 나라 밖으로 나갔다면 어떤 브라질 법원 명령도 늦게 도착해요. 경찰 때 우리는 늘 시계와 거리에 졌어요.
 
 075. HELENA: Sim, e por isso a minha preocupação é com o tempo. Por isso, Tadeu, quero que você investigue se o endereço, o telefone e o e-mail da Conexão Ponte Leste aparecem em outras empresas. Fachada raramente vem sozinha.
-     엘레나: 맞아요, 그래서 시간이 제 걱정이에요. 타데우, 콘섹상 폰치 레스치의 주소, 전화, 이메일이 다른 회사에도 나타나는지 조사해요. 껍데기 회사는 거의 혼자 오지 않아요.
+     엘레나: 맞아요, 그래서 시간이 제 걱정이에요. 타데우, 코넥상 폰치 레스치의 주소, 전화, 이메일이 다른 회사에도 나타나는지 조사해요. 껍데기 회사는 거의 혼자 오지 않아요.
 
 076. TADEU: Já tô nessa. E achei uma coisa antes de vocês chegarem hoje: o telefone da Conexão aparece no cadastro de outra firma, a Atlântica Terminais, que recebe pagamento de um consórcio do porto, e quem assina por ela é um tal de Hamid Suleiman.
-     타데우: 이미 하고 있어요. 오늘 여러분이 오기 전에 하나 찾았는데, 콘섹상 전화번호가 항구 컨소시엄에서 지급받는 다른 회사 아틀란치카 터미나이스의 등록부에 나와요. 거기 서명하는 사람은 하미드 술레이만이에요.
+     타데우: 이미 하고 있어요. 오늘 여러분이 오기 전에 하나 찾았는데, 코넥상 전화번호가 항구 컨소시엄에서 지급받는 다른 회사 아틀란치카 터미나이스의 등록부에 나와요. 거기 서명하는 사람은 하미드 술레이만이에요.
 
 077. KAIO: Hamid Suleiman. Nome árabe, de novo, e de novo ligado a pagamento do porto. O Karim fala do Golfo, o Hamid aparece num cadastro, e a Pilar fatura demais. Tá na cara que as peças se encaixam, mas ainda não temos prova.
      카이우: 하미드 술레이만. 다시 아랍계 이름이고 다시 항구 지급과 연결돼요. 카림은 걸프 출신이고 하미드는 등록부에 나타나고 필라르는 매출이 과해요. 조각이 맞는 게 뻔한데 아직 증거는 없어요.
@@ -265,7 +265,7 @@
      엘레나: 맞아요, 그래서 오늘은 "내 생각엔"으로 시작하는 문장을 원치 않아요. "서류 X가 보여 준다"로 시작하는 문장을 원해요. 알겠죠?
 
 079. JÚLIA: Entendido, dona Helena. Vou refazer o quadro com uma coluna pra cada ponto e uma coluna de "evidência" ao lado, em vermelho quando for hipótese e em verde quando for documento.
-     줄리아: 알겠습니다, 엘레나 팀장님. 각 지점마다 한 열, 옆에 "증거" 열을 만들어 가설은 빨강, 서류는 초록으로 칠판을 다시 만들게요.
+     줄리아: 알겠습니다, 엘레나 팀장님. 칠판을 다시 그릴게요. 지점마다 한 열, 옆에 "증거" 열을 두고 가설은 빨강, 서류는 초록으로 칠할게요.
 
 080. KAIO: Faz assim, que é bem didático. E eu aproveito pra fazer um comentário pro Bruno e pra Júlia: quando a gente vê o desenho completo, dá vontade de chutar o balde e acusar todo mundo. A disciplina é não fazer isso.
      카이우: 그렇게 해요, 아주 교육적이에요. 그리고 브루누와 줄리아에게 한마디 하자면 전체 그림을 보면 판을 엎고 모두를 고발하고 싶어져요. 규율은 그렇게 하지 않는 거예요.
@@ -275,7 +275,7 @@
 
 ### 장면 6 — 카이우의 아파트, 토요일 저녁 (루이자와 이카루가 함께하는 가족 식사, 와인 이야기와 정치 농담)
 082. LUÍZA: Olha quem chegou! O meu irmão, trazendo o famoso vinho português e a famosa versão número quatro da história. Ícaro, antes de abrir a garrafa, eu preciso saber de onde ela veio, de verdade.
-     루이자: 누가 왔나 봐! 그 유명한 포르투갈 와인과 유명한 네 번째 버전 이야기를 들고 온 내 동생이야. 이카루, 병을 열기 전에 이게 진짜 어디서 왔는지 알아야겠어.
+     루이자: 이게 누구야! 그 유명한 포르투갈 와인과 유명한 네 번째 버전 이야기를 들고 온 내 동생이야. 이카루, 병을 열기 전에 이게 진짜 어디서 왔는지 알아야겠어.
 
 083. ÍCARO: Calma, irmã, calma. A versão número quatro é a verdadeira, juro por Deus e pelo Azulão. Foi um cliente de Lisboa, depois de uma reunião de logística que durou seis horas, que me deu a garrafa e falou "isto é para quem aguenta o tédio".
      이카루: 진정해, 누나. 네 번째 버전이 진짜야, 하느님과 아줄랑을 걸고 맹세해. 여섯 시간 걸린 물류 회의 뒤에 리스본의 고객이 병을 주면서 "지루함을 견딘 사람을 위한 거요"라고 했어.
@@ -299,29 +299,29 @@
      루이자: 흠, 내가 아는 철학이네. 내 동생은 어린 시절 내내 공과 열쇠를 잃어버렸는데 지금은 세상의 모든 상자가 어디 있는지 알아야 해. 엄마가 묵주 기도를 다 바치며 감사할 기적이야.
 
 090. ÍCARO: Falando em mamãe, ela perguntou se você já parou de dar aula pra virar influenciadora, Luíza, porque viu um vídeo seu num grupo de professoras. Eu falei que era só uma aula sobre a Revolução Francesa e que você estava de guilhotina de papelão.
-     이카루: 엄마 얘기가 나왔으니, 루이자 누나가 선생님 단톡방에서 누나 영상을 보고 인플루언서가 되려고 수업을 그만뒀냐고 물으셨어. 프랑스 혁명 수업이고 누나가 종이 단두대를 들고 있었다고 했지.
+     이카루: 엄마 얘기가 나왔으니 말인데, 엄마가 선생님들 단톡방에서 누나 영상을 보고 인플루언서가 되려고 수업을 그만뒀냐고 물으셨어, 루이자 누나. 프랑스 혁명 수업이고 누나가 종이 단두대를 들고 있었다고 했지.
 
 091. LUÍZA: Aquela guilhotina de papelão foi o ponto alto da minha carreira. Os alunos pararam de mexer no celular por quinze minutos, o que é um feito histórico. O diretor quase me deu um prêmio.
      루이자: 그 종이 단두대는 내 경력의 정점이었어. 학생들이 십오 분 동안 휴대폰을 만지지 않았어, 역사적 업적이지. 교장 선생님이 상을 줄 뻔했어.
 
 092. KAIO: Falando de revolução, o Brasil é o único país onde a revolução começa com um grupo de Zapzap e termina com um churrasco. Se a gente tivesse a Bastilha aqui, ia ter filé e picanha no dia da tomada.
-     카이우: 혁명 얘기가 나왔으니, 브라질은 혁명이 잡잡 단톡방에서 시작해 바비큐로 끝나는 유일한 나라야. 여기에 바스티유가 있었다면 함락 당일에 안심과 피카냐가 나왔을 거야.
+     카이우: 혁명 얘기가 나왔으니, 브라질은 혁명이 메신저 단톡방에서 시작해 바비큐로 끝나는 유일한 나라야. 여기에 바스티유가 있었다면 함락 당일에 안심과 피카냐가 나왔을 거야.
 
 093. ÍCARO: Genial, cunhado! E eu acho que o primeiro cidadão preso seria o que esqueceu de levar o carvão. Aí, sim, haveria um julgamento popular de verdade.
      이카루: 천재적이야, 매형! 첫 번째로 체포될 시민은 숯을 안 가져온 사람일 거고, 그때야말로 진짜 인민재판이 열리겠지.
 
 094. LUÍZA: Chega de revolução, que a janta tá esfriando. Ícaro, abre o vinho, mas não toma tudo antes da hora do prato. E, Kaio, depois eu quero uma conversa séria sobre a viagem de férias que a gente prometeu pra gente mesmo.
-     루이자: 혁명 얘기는 그만, 저녁이 식고 있어. 이카루, 와인을 열되 요리 나오기 전에 다 마시지 마. 그리고 카이우, 이따가 우리가 서로에게 약속한 휴가 여행에 대해 진지하게 얘기하고 싶어.
+     루이자: 혁명 얘기는 그만, 저녁이 식고 있어. 이카루, 와인을 열되 요리 나오기 전에 다 마시지 마. 그리고 카이우, 이따가 우리 자신에게 약속한 휴가 여행에 대해 진지하게 얘기하고 싶어.
 
 095. KAIO: Prometo que a gente conversa, amor. E, Ícaro, antes de abrir o vinho, um brinde. A quem? Ao tédio, que paga mais do que a gente imagina, e às notas fiscais, que um dia vão contar a verdade.
-     카이우: 얘기하자고 약속해, 여보. 그리고 이카루, 와인 따기 전에 건배하자. 누구를 위해? 우리가 상상하는 것보다 많이 보답하는 지루함과, 언젠가 진실을 말해 줄 세금계산서를 위해.
+     카이우: 얘기하자, 약속할게, 여보. 그리고 이카루, 와인 따기 전에 건배하자. 누구를 위해? 우리가 상상하는 것보다 많이 보답하는 지루함과, 언젠가 진실을 말해 줄 세금계산서를 위해.
 
 096. ÍCARO: Ao tédio e às notas fiscais! E ao Azulão, claro, que, se Deus quiser, vai dar a volta por cima antes que eu fique careca de tanto esperar.
      이카루: 지루함과 세금계산서를 위하여! 그리고 물론 아줄랑을 위해서, 하느님이 원하시면 내가 기다리다 대머리가 되기 전에 다시 일어설 테니까.
 
 ### 장면 7 — 브라질리아 공원 벤치, 일요일 해 질 녘 (카이우가 불안한 마르쿠스를 만나 서명 압박을 확인한다)
 097. MARCOS: Obrigado por vir, Rogério, quer dizer, Kaio, você me disse pra usar o nome que eu quisesse, e eu prefiro o nome verdadeiro, se não for problema. É que eu estou cansado de falar com pessoas sem rosto.
-     마르쿠스: 와 줘서 고마워요, 호제리우, 아니 카이우. 원하는 이름을 쓰라고 하셨는데, 문제없다면 진짜 이름이 좋아요. 얼굴 없는 사람들과 말하는 게 지쳤어요.
+     마르쿠스: 와 줘서 고마워요, 호제리우, 아니 카이우. 원하는 이름을 쓰라고 하셨는데, 문제없다면 진짜 이름이 좋아요. 얼굴 없는 사람들과 말하는 데 지쳤어요.
 
 098. KAIO: Entendo, Marcos. Eu prefiro usar um nome de trabalho, por segurança, mas aqui entre nós, a gente pode ser mais direto. Como você está? Eu li a sua mensagem e fiquei com a impressão de que a semana foi difícil.
      카이우: 이해해요, 마르쿠스. 저는 안전을 위해 업무용 이름을 쓰지만 우리끼리는 더 솔직해도 돼요. 어떠세요? 메시지를 읽고 한 주가 힘들었다는 인상을 받았어요.
@@ -348,10 +348,10 @@
      마르쿠스: 기술 유보는 회의에서 구두로 시도했어요. 질베르투는 못 들은 표정을 지었죠. 하지만 서면으로, 외부 기관에 보낸다면 다르죠. 혼자서는 못 하니 작성하고 접수하는 걸 도와줄 사람이 필요해요.
 
 106. KAIO: A gente consegue organizar isso, mas com cuidado, e na hora certa. Se você protocolar amanhã, eles saberão que foi você, e a investigação toda corre risco. Você aguenta mais uns dias com a caneta sem assinar?
-     카이우: 정리해 드릴 수 있어요, 조심스럽게 적절한 때에요. 내일 접수하면 당신인 줄 알 테고 수사 전체가 위험해져요. 서명 안 한 펜을 며칠 더 버티실 수 있겠어요?
+     카이우: 정리해 드릴 수 있어요, 조심스럽게 적절한 때에요. 내일 접수하면 당신이라는 걸 알 테고 수사 전체가 위험해져요. 서명을 미룬 채 며칠 더 버티실 수 있겠어요?
 
 107. MARCOS: Eu aguento, mas diz uma coisa: se alguém me pressionar, o que eu faço? Eu sou engenheiro, não sei lidar com pressão. Sei lidar com concreto, com aço, com cálculo. Gente é bem mais complicada.
-     마르쿠스: 버틸 수 있어요. 근데 하나 말해 주세요, 누가 압박하면 어떻게 하죠? 저는 엔지니어라 압박은 모릅니다. 콘크리트, 강철, 계산은 다룰 줄 알아요. 사람은 훨씬 복잡해요.
+     마르쿠스: 버틸 수 있어요. 근데 하나 말해 주세요, 누가 압박하면 어떻게 하죠? 저는 엔지니어라 압박을 다룰 줄 몰라요. 콘크리트, 강철, 계산은 다룰 줄 알아요. 사람은 훨씬 복잡해요.
 
 108. KAIO: Você faz o que um bom engenheiro faz: você mede. Você anota quem falou, o que falou, quando e onde, e depois me envia pelo canal seguro. Você não confronta, não promete nem nega, só escuta e agradece.
      카이우: 좋은 엔지니어가 하는 걸 하세요. 측정하는 거예요. 누가 무엇을 언제 어디서 말했는지 적고 안전 채널로 보내 주세요. 맞서지도, 약속하지도 부인하지도 말고 듣고 감사하다고만 하세요.
@@ -369,7 +369,7 @@
      카이우: 가세요, 따님께 제 안부의 포옹을 전해 주세요. 뒷길로 가서 다음 정류장에서 버스를 타세요, 여기서 말고요. 아는 사람이 보이면 멈추지 말고 발표회로 가세요, 거기엔 사람과 불빛이 있어요.
 
 ### 장면 8 — 아사 술 차고, 월요일 새벽 (타데우가 위장 사이트 접속 기록의 이상을 알리고 엘레나가 결정을 내린다)
-113. TADEU: Chefa, acorda, uai! Digo, bom dia, mas é urgente. Eu tava olhando o log do site do consultor, e teve um acesso estranho às duas da manhã de ontem, de um endereço de rede registrado em nome da Pilar Engenharia.
+113. TADEU: Chefa, acorda, oxente! Digo, bom dia, mas é urgente. Eu tava olhando o log do site do consultor, e teve um acesso estranho às duas da manhã de ontem, de um endereço de rede registrado em nome da Pilar Engenharia.
      타데우: 팀장님, 일어나세요! 아니, 좋은 아침이에요, 하지만 급해요. 위장 컨설턴트 사이트의 접속 기록을 보다가 어제 새벽 두 시 필라르 엔지니어링 명의의 네트워크 주소에서 이상한 접속이 있었어요.
 
 114. HELENA: Às duas da manhã? Gente séria não confere cartão de visita às duas da manhã, a não ser que seja urgente. Você consegue ver o que ele olhou, o que baixou, quanto tempo ficou?
@@ -379,7 +379,7 @@
      타데우: 모든 페이지를 보고 추천인 페이지만 내려받고 십일 분 머물렀어요. 그다음 제가 만든 연락 주소로 간단한 질문의 이메일을 보냈어요. "니테로이 사무실을 방문하도록 약속을 잡을 수 있을까요?"
 
 116. KAIO: Querem ver o escritório. Isso quer dizer que a desconfiança do Adriano passou do cartão pra checagem física. Se alguém visitar a sala do coworking que você alugou, tem alguém lá que saiba falar da firma?
-     카이우: 사무실을 보고 싶다는 거네요. 아드리아누의 의심이 명함에서 실물 확인으로 넘어갔다는 뜻이고요. 누가 빌린 코워킹 방에 오면 회사에 대해 말할 사람이 거기 있나요?
+     카이우: 사무실을 보고 싶다는 거네요. 아드리아누의 의심이 명함에서 실물 확인으로 넘어갔다는 뜻이고요. 누가 당신이 빌린 코워킹 방을 찾아오면 회사에 대해 말해 줄 사람이 거기 있나요?
 
 117. TADEU: A recepcionista do coworking tá avisada de que, se alguém perguntar do escritório, ela diz que o Rogério viaja muito e que atende por agendamento. É uma meia verdade, mas aguenta uns dias.
      타데우: 코워킹 접수 직원에게 누가 사무실을 물으면 호제리우가 출장이 많고 예약제로 일한다고 말하라고 일렀어요. 반쯤 진실이지만 며칠은 버텨요.
@@ -397,13 +397,13 @@
      줄리아: 엘레나 팀장님, 대화에 끼어들어 죄송하지만 제안이 있어요. 카이우가 마르쿠스에게 제안한 서면 기술 유보를 통제 기관에 접수할 수 있고 회사가 어떤 결정을 하기 전에 여기서 전부 준비해요.
 
 122. HELENA: É uma boa ideia, mas o momento é delicado. A gente só protocola quando o Ministério Público ou o tribunal de contas aceitar receber, e ainda não falei com ninguém. Vou fazer duas ligações hoje, e preciso que vocês fiquem em silêncio até eu voltar.
-     엘레나: 좋은 생각이지만 시점이 미묘해요. 검찰이나 회계 법원이 받아 주겠다고 할 때만 접수하는데 아직 누구와도 이야기하지 못했어요. 오늘 전화 두 통을 하겠고 제가 돌아올 때까지 조용히 있어 주세요.
+     엘레나: 좋은 생각이지만 시점이 미묘해요. 검찰이나 회계감사원이 받아 주겠다고 할 때만 접수하는데 아직 누구와도 이야기하지 못했어요. 오늘 전화 두 통을 하겠고 제가 돌아올 때까지 조용히 있어 주세요.
 
 123. BRUNO: Chefa, e se o Marcos precisar de nós antes? Ele tem o aparelho de emergência, mas, se ele usar, nós temos que estar prontos pra correr até lá, mesmo sem aviso.
      브루누: 팀장님, 마르쿠스가 그 전에 우리를 필요로 하면요? 비상 단말이 있는데 그가 쓰면 예고 없이도 달려갈 준비가 되어 있어야 해요.
 
 124. HELENA: Por isso eu quero que você e o Kaio durmam na garagem hoje, com o telefone carregado e com a mochila pronta. Eu sei que não é glamouroso, mas é o que a missão pede.
-     엘레나: 그래서 당신과 카이우가 오늘 차고에서 자기를 바라요, 휴대폰은 충전하고 배낭은 준비한 채로요. 화려하진 않지만 임무가 요구하는 일이에요.
+     엘레나: 그래서 당신과 카이우는 오늘 차고에서 자요, 휴대폰은 충전하고 배낭은 준비한 채로요. 화려하진 않지만 임무가 요구하는 일이에요.
 
 125. KAIO: Sem problema, chefa. Eu já avisei a Luíza que posso me atrasar, e ela, que é professora de história, falou que tem fé que a verdade, no fim, sempre aparece, nem que seja em nota de rodapé.
      카이우: 문제없어요, 팀장님. 루이자에게 늦을 수 있다고 알렸는데, 역사 교사인 아내는 진실은 결국 각주로라도 나타난다고 믿는다고 했어요.
@@ -415,7 +415,7 @@
      타데우: 잠깐만요, 팀장님, 하나 잊을 뻔했어요. 사서함에 제가 처음 듣는 목소리의 두 번째 메시지가 있어요. 리우 억양 포르투갈어를 쓰는 여자가 말했어요. "호제리우, 에디바니아예요. 그들이 저와 얘기하기 전에 당신과 먼저 얘기해야 해요."
 
 128. KAIO: Edivânia Ramos? A senhora de setenta e um anos, sócia da Conexão Ponte Leste? Mas como ela conseguiu o número da nossa caixa postal? O nosso cartão só passou pelas mãos do Adriano.
-     카이우: 에디바니아 하무스요? 콘섹상 폰치 레스치의 칠십일 세 사주요? 그런데 우리 사서함 번호를 어떻게 알았죠? 우리 명함은 아드리아누 손만 거쳤는데요.
+     카이우: 에디바니아 하무스요? 코넥상 폰치 레스치의 칠십일 세 동업자요? 그런데 우리 사서함 번호를 어떻게 알았죠? 우리 명함은 아드리아누 손만 거쳤는데요.
 
 129. HELENA: Exatamente, e é por isso que essa mensagem me incomoda e me interessa ao mesmo tempo. Ou o Adriano passou o cartão adiante, ou ela é a pessoa mais esperta daquela empresa de fachada, ou alguém quer que a gente acredite nisso.
      엘레나: 바로 그래서 이 메시지가 신경 쓰이면서도 흥미로워요. 아드리아누가 명함을 넘겼거나, 그분이 그 껍데기 회사에서 가장 똑똑하거나, 누군가 우리가 그렇게 믿길 바라는 거예요.
@@ -423,7 +423,7 @@
 130. JÚLIA: Ou as três coisas ao mesmo tempo. Eu sei que a gente não deve responder emocionalmente, mas uma senhora de setenta e um anos assustada, ligando pra um número de um desconhecido, dá pena. Ela pode ser uma testemunha ou uma vítima.
      줄리아: 아니면 셋 다일 수도요. 감정적으로 반응하면 안 된다는 건 알지만 겁먹은 칠십일 세 할머니가 모르는 사람 번호로 전화하는 건 안쓰러워요. 증인일 수도 피해자일 수도 있어요.
 
-131. HELENA: Pode ser as duas coisas, e pode ser uma isca. Eu não vou ligar de volta hoje. Kaio, amanhã você me conta o que acha, e a gente decide se vale correr o risco de um encontro numa igreja ou num mercado, em lugar público.
+131. HELENA: Podem ser as duas coisas, e pode ser uma isca. Eu não vou ligar de volta hoje. Kaio, amanhã você me conta o que acha, e a gente decide se vale correr o risco de um encontro numa igreja ou num mercado, em lugar público.
      엘레나: 둘 다일 수도 있고 미끼일 수도 있어요. 오늘은 회신하지 않을 거예요. 카이우, 내일 어떻게 생각하는지 말해 주면 교회나 시장 같은 공공장소에서 만나는 위험을 감수할지 정해요.
 
 132. KAIO: Eu acho, chefa, que ela quer falar. E uma pessoa que quer falar e não é ouvida acaba sendo ouvida pela pessoa errada. Mas concordo que a gente precisa preparar a rota antes de qualquer encontro.
@@ -436,7 +436,7 @@
      타데우: 알겠어요, 팀장님. 한마디만요. 에디바니아 부인이 성 없이 "호제리우"라는 이름만 불렀다면 명함이 아니라 대화에서 들은 이름일 거예요. 가설이 바뀌어요.
 
 135. KAIO: Boa, Tadeu. Quem ouve um nome numa conversa estava numa sala. E se ela estava numa sala com o Adriano e o Gilberto, ela vai ter muito mais a contar do que uma sócia de fachada normalmente teria.
-     카이우: 좋아요, 타데우. 대화에서 이름을 들은 사람은 같은 방에 있었다는 뜻이에요. 그리고 아드리아누와 질베르투가 있는 방에 있었다면 껍데기 회사 사주가 보통 갖는 것보다 훨씬 많은 얘기를 가졌을 거예요.
+     카이우: 좋아요, 타데우. 대화에서 이름을 들은 사람은 같은 방에 있었다는 뜻이에요. 그리고 아드리아누와 질베르투가 있는 방에 있었다면 껍데기 회사 동업자가 보통 갖는 것보다 훨씬 많은 얘기를 가졌을 거예요.
 
 136. HELENA: Então anotem a hipótese e deixem ela em vermelho, até que um documento a transforme em verde. Fim da reunião. Kaio, você fica um minuto, porque eu tenho uma coisa pra te dizer longe dos outros.
      엘레나: 그럼 가설을 적고 서류가 초록으로 바꿀 때까지 빨강으로 두세요. 회의 끝. 카이우, 잠깐 남아요, 다른 사람 없는 데서 할 말이 있어요.
@@ -451,7 +451,7 @@
      카이우: 사 년 전에 너무 빨리 종결됐군요. 오레스치스의 격언이 떠올라요. "가장 위험한 서류는 소리 없이 사라지는 서류다." 시스템 안에서 흔적을 지울 줄 아는 누군가를 마주한 걸까요?
 
 140. HELENA: É uma pergunta que eu também me faço, e é por isso que eu vou ligar pra duas pessoas hoje, e uma delas é o Orestes. Ele conhece o sistema por dentro, e ninguém conhece melhor a história dos arquivos que ele.
-     엘레나: 저도 같은 질문을 하고 있어요, 그래서 오늘 두 사람에게 전화할 거고 그중 하나가 오레스치스예요. 그는 시스템 안을 알고 파일의 역사를 그보다 잘 아는 사람은 없어요.
+     엘레나: 저도 같은 질문을 하고 있어요, 그래서 오늘 두 사람에게 전화할 거고 그중 하나가 오레스치스예요. 그는 시스템 내부를 잘 알고, 파일의 역사를 그보다 잘 아는 사람은 없어요.
 
 141. KAIO: Boa ideia, chefa. O Orestes sempre sabe de tudo, e ainda traz um provérbio no bolso. Só espero que desta vez ele traga também uma resposta, e não só mais uma frase bonita pra eu anotar no caderno.
      카이우: 좋은 생각이에요, 팀장님. 오레스치스는 늘 모든 걸 알고 호주머니에 격언도 갖고 있죠. 이번엔 예쁜 문장 하나 더 노트에 적게 하는 게 아니라 답도 가져오길 바랄 뿐이에요.

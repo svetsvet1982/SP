@@ -34,10 +34,10 @@
      카이우: 40분 지연은 별것 아닌 듯해도, 돈을 쫓는 사람에겐 경주에서 폴 포지션을 얻은 거나 마찬가지죠.
 
 004. VERA: Ganhamos, sim, porque a conta da Estrela Boreal Navegação não guardou o dinheiro nem uma hora, e eu quero ouvir pra onde ele foi.
-     베라: 이겼죠. 에스트렐라 보레알 항해 계좌는 돈을 한 시간도 안 쥐고 있었으니까요. 어디로 갔는지 듣고 싶어요.
+     베라: 이겼죠. 에스트렐라 보레알 해운 계좌는 돈을 한 시간도 안 쥐고 있었으니까요. 어디로 갔는지 듣고 싶어요.
 
 005. TADEU: Foi pra uma conta da Madeireira Tucumã Export, em Manaus, depois pra outra em nome de um tal Leandro Mota, e depois pra uma terceira que eu ainda não consegui nomear.
-     타데우: 마나우스의 마데이헤이라 투쿠망 엑스포르트 계좌로 갔고, 레안드루 모타라는 사람 명의 계좌를 거쳐, 아직 이름을 못 붙인 세 번째 계좌로 갔어요.
+     타데우: 마나우스의 마데이레이라 투쿠망 엑스포르트 계좌로 갔고, 레안드루 모타라는 사람 명의 계좌를 거쳐, 아직 이름을 못 붙인 세 번째 계좌로 갔어요.
 
 006. HELENA: Três saltos em menos de duas horas, e o último com o nome escondido. Isso me lembra uma criança correndo pela casa pra esconder o que quebrou.
      엘레나: 두 시간도 안 되어 세 번 건너뛰었고, 마지막은 이름이 감춰져 있네요. 뭔가 깨뜨린 걸 숨기려고 집 안을 뛰는 아이 같아요.
@@ -51,8 +51,8 @@
 009. VERA: Empresa de fachada de manual, e é o tipo de caso em que o tamanho do dinheiro é inversamente proporcional ao tamanho da empresa.
      베라: 교과서적인 페이퍼 컴퍼니네요. 돈의 크기가 회사 크기에 반비례하는 전형적인 사례예요.
 
-010. HELENA: Então a rota passa por Manaus, e como a gente já estava mesmo precisando abrir uma segunda frente, então eu vou bater o martelo: Kaio e Vera, viajam amanhã cedo.
-     엘레나: 그럼 경로가 마나우스를 지나가고, 어차피 제2의 전선이 필요했으니 제가 확정하죠. 카이우와 베라는 내일 아침 출발해요.
+010. HELENA: Então a rota passa por Manaus, e como a gente já precisava mesmo abrir uma segunda frente, eu vou bater o martelo: Kaio e Vera, viajem amanhã cedo.
+     엘레나: 그럼 경로가 마나우스를 지나가고, 어차피 제2의 전선이 필요했으니 내가 확정할게요. 카이우와 베라는 내일 아침 출발해요.
 
 011. KAIO: Amanhã de manhã? Dona Helena, eu ainda estou digerindo o cuxá, e agora vou digerir mais mil e quinhentos quilômetros de avião.
      카이우: 내일 아침이요? 엘레나 팀장님, 전 아직 쿠샤를 소화 중인데 이제 1,500킬로미터 비행도 소화해야 하네요.
@@ -77,7 +77,7 @@
      베라: 탑승을 기다리는 동안, 카이우, 타데우가 숙제 같은 할 일 목록을 보냈어요. 마나우스에 발을 딛기 전에 디지털 흔적을 정리하라는 거예요. 제 휴대폰에는 우리 집보다 발자국이 더 많다고 고백해요.
 
 018. KAIO: Boa, doutora. Eu sei que celular entrega a gente, mas nunca fiz uma faxina de verdade. Por onde a gente começa?
-     카이우: 좋아요, 박사님. 휴대폰이 우리를 불어 버린다는 건 알지만 제대로 청소해 본 적은 없어요. 어디서부터 시작하죠?
+     카이우: 좋아요, 박사님. 휴대폰이 우리를 팔아넘긴다는 건 알지만 제대로 청소해 본 적은 없어요. 어디서부터 시작하죠?
 
 019. VERA: Pela localização. O telefone guarda por onde você andou nas últimas semanas, e basta alguém abrir o histórico pra ver a pensão da dona Raimunda, o terminal e o escritório do Anselmo.
      베라: 위치 기록부터요. 휴대폰은 지난 몇 주 동안 어디를 다녔는지 저장하고 있어서, 누가 기록을 열면 하이문다 부인 하숙집, 터미널, 안셀무의 사무실이 다 보여요.
@@ -89,13 +89,13 @@
      베라: 맞아요. 두 번째는 SNS와 검색 기록이에요. 레안드루가 당신 이름을 검색해서 군복 사진이나 응원하는 팀 사진을 찾으면 커피 나오기 전에 이야기가 끝나요.
 
 022. KAIO: Aí eu tenho um problema sério, porque eu tenho foto do Azulão no perfil desde sempre. O Tijuca Atlético é praticamente a minha impressão digital.
-     카이우: 그럼 큰 문제가 있어요. 제 프로필에는 처음부터 아주랑 사진이 있거든요. 치주카 아틀레치쿠는 사실상 제 지문이에요.
+     카이우: 그럼 큰 문제가 있어요. 제 프로필에는 처음부터 아줄랑 사진이 있거든요. 치주카 아틀레치쿠는 사실상 제 지문이에요.
 
 023. VERA: Por isso o Tadeu vai fechar o seu perfil e tirar as marcações de amigos. Torcer pro Azulão você pode, só que ninguém precisa ver. E a sua mãe, a dona Neide, não pode comentar nenhuma foto sua nesses dias, senão ela vira o rastro mais fácil de seguir.
-     베라: 그래서 타데우가 프로필을 비공개로 바꾸고 친구 태그를 뺄 거예요. 아주랑을 응원하는 건 괜찮지만 아무도 볼 필요는 없죠. 그리고 어머니 네이지 부인이 요 며칠 사진에 댓글을 달면 안 돼요, 안 그러면 제일 쉬운 추적 경로가 되니까요.
+     베라: 그래서 타데우가 프로필을 비공개로 바꾸고 친구 태그를 뺄 거예요. 아줄랑을 응원하는 건 괜찮지만 아무도 볼 필요는 없죠. 그리고 어머니 네이지 부인이 요 며칠 사진에 댓글을 달면 안 돼요, 안 그러면 제일 쉬운 추적 경로가 되니까요.
 
 024. KAIO: Vou avisar minha mãe com jeito, falando que o filho está de dieta digital e que o culto, a missa e o pudim continuam liberados.
-     카이우: 어머니께 요령껏 말씀드릴게요. 아들이 디지털 다이어트 중이지만 미사와 푸딩은 계속 허용이라고요.
+     카이우: 어머니께 요령껏 말씀드릴게요. 아들이 디지털 다이어트 중이지만 예배와 미사와 푸딩은 계속 허용이라고요.
 
 025. VERA: Terceiro ponto, que muita gente esquece: o Wi-Fi do aeroporto e do hotel. Nada de entrar em e-mail pessoal, nem em banco, nem em mensagem com o nome verdadeiro, porque rede pública é como conversar no meio da feira.
      베라: 많은 사람이 잊는 세 번째는 공항과 호텔 와이파이예요. 개인 이메일도, 은행도, 진짜 이름이 들어간 메시지도 안 돼요. 공용 네트워크는 시장 한복판에서 대화하는 것과 같으니까요.
@@ -126,8 +126,8 @@
 033. JANAÍNA: Boa tarde, gente! Primeira vez em Manaus? Pelo jeito de olhar pro céu, parece que vocês acham que vai chover, e eu já adianto: vai, mas só por meia hora.
      자나이나: 안녕하세요, 여러분! 마나우스는 처음이세요? 하늘 쳐다보는 걸 보니 비가 올 거라 생각하시죠. 미리 말하는데, 올 거예요, 하지만 삼십 분만요.
 
-034. KAIO: Boa tarde! O senhor, quer dizer, a senhora, errou o fuso mas acertou o clima, pô, aqui chove com hora marcada, igual dentista.
-     카이우: 안녕하세요! 선생님, 아니 기사님은 시간대는 틀리셨지만 날씨는 맞췄어요. 여긴 치과처럼 시간 맞춰서 비가 오네요.
+034. KAIO: Boa tarde! A senhora acertou o clima, pô, aqui chove com hora marcada, igual dentista.
+     카이우: 안녕하세요! 기사님이 날씨를 맞히셨네요. 여긴 치과처럼 시간 맞춰서 비가 오네요.
 
 035. JANAÍNA: Égua, esse carioca é engraçado, sim senhor! Eu sou a Janaína, e esse carro aqui é o meu escritório, a minha sala de estar e, às vezes, o meu confessionário.
      자나이나: 세상에, 이 카리오카 웃기네! 전 자나이나고, 이 차는 제 사무실이고 거실이고 가끔은 고해소예요.
@@ -173,7 +173,7 @@
 
 ### 장면 4 — 마나우스 호텔 방, 저녁 (타데우와 화상으로 가짜 신분의 디지털 발자국을 정리하고 점검한다)
 049. TADEU: Beleza, Kaio, vou te mostrar o que a internet sabe do seu personagem: Caio Mendes, trinta e quatro anos, comprador da Móveis Serra Azul, de Niterói, que precisa de madeira certificada pra um contrato de escola.
-     타데우: 좋아, 카이우, 인터넷이 네 인물에 대해 아는 걸 보여 줄게. 카이우 메지스, 34세, 니테로이의 모베이스 세하 아주우 구매 담당이고 학교 계약용 인증 목재가 필요해.
+     타데우: 좋아, 카이우, 인터넷이 네 인물에 대해 아는 걸 보여 줄게. 카이우 멘지스, 34세, 니테로이의 모베이스 세하 아주우 구매 담당이고 학교 계약용 인증 목재가 필요해.
 
 050. KAIO: Caio com C, Mendes sem cedilha, eu gostei, é parecido o bastante pra eu não me atrapalhar, e diferente o bastante pra ninguém me achar no buscador.
      카이우: Caio는 C로, Mendes는 세디유 없이. 마음에 들어, 내가 안 헷갈릴 만큼 비슷하고 아무도 검색으로 날 못 찾을 만큼 다르니까.
@@ -185,7 +185,7 @@
      카이우: 뭘 지웠다는 거야? 우린 새로운 걸 만들기만 하는 줄 알았는데.
 
 053. TADEU: Primeiro, o seu e-mail antigo da faculdade, que aparecia num fórum de torcedores do Azulão. Segundo, uma foto sua de 2019 num churrasco na laje da sua mãe, com o geotag da Tijuca. Terceiro, o seu número de telefone numa lista de condomínio que vazou.
-     타데우: 첫째, 아주랑 팬 포럼에 떠 있던 대학 시절 이메일. 둘째, 2019년에 어머니 옥상 바비큐에서 찍은 사진인데 치주카 위치 태그가 붙어 있었어. 셋째, 유출된 아파트 명단에 있던 네 전화번호.
+     타데우: 첫째, 아줄랑 팬 포럼에 떠 있던 대학 시절 이메일. 둘째, 2019년에 어머니 옥상 바비큐에서 찍은 사진인데 치주카 위치 태그가 붙어 있었어. 셋째, 유출된 아파트 명단에 있던 네 전화번호.
 
 054. KAIO: O churrasco da laje! A minha mãe ia ficar ofendida de saber que a famosa laje virou prova de investigação.
      카이우: 옥상 바비큐라니! 그 유명한 옥상이 수사 증거가 됐다는 걸 아시면 어머니가 기분 나빠하시겠다.
@@ -209,7 +209,7 @@
      카이우: 좋아. 시작해, 두다의 개가 내 개가 된 펠레를 찾으면 보너스 점수야.
 
 061. TADEU: Hahaha, o Pelé tem perfil, visse? Já está tudo ajustado. Resultado da busca de agora: zero rastro do Kaio, dois rastros do Caio, e uma foto de vira-lata que ninguém vai estranhar.
-     타데우: 하하하, 펠레는 프로필까지 있어, 알겠어? 이미 다 맞춰 놨지. 방금 검색 결과는 카이우의 흔적 0개, 카이우 메지스의 흔적 2개, 그리고 아무도 이상하게 안 볼 잡종견 사진 한 장이야.
+     타데우: 하하하, 펠레는 프로필까지 있어, 알겠어? 이미 다 맞춰 놨지. 방금 검색 결과는 카이우의 흔적 0개, 카이우 멘지스의 흔적 2개, 그리고 아무도 이상하게 안 볼 잡종견 사진 한 장이야.
 
 062. KAIO: Então eu posso dormir tranquilo. Mas me diz uma coisa: e a minha parte? Eu também posso errar e deixar um rastro novo amanhã.
      카이우: 그럼 안심하고 잘 수 있겠네. 그런데 내 쪽은? 나도 내일 실수해서 새 흔적을 남길 수 있잖아.
@@ -243,11 +243,11 @@
 071. VERA: Pois é, e eu aprendi com ela que respeitar a fé dos outros é como respeitar a casa dos outros: a gente entra de cabeça baixa e sai com o coração mais leve.
      베라: 맞아요. 그리고 할머니한테서 남의 신앙을 존중하는 건 남의 집을 존중하는 거라고 배웠어요. 고개를 숙이고 들어가 마음이 가벼워져 나오는 거죠.
 
-072. KAIO: Bonito isso. A minha mãe tem uma amiga evangélica, a dona Zilda, e as duas vivem competindo pra ver quem reza mais por mim, o que, pra mim, é uma ótima competição.
-     카이우: 멋지네요. 우리 엄마한테는 개신교인 친구 질다 부인이 있는데, 둘이 누가 저를 위해 더 기도하나 경쟁해요. 제겐 아주 좋은 경쟁이에요.
+072. KAIO: Bonito isso. A minha mãe tem uma amiga evangélica, a dona Cida, e as duas vivem competindo pra ver quem reza mais por mim, o que, pra mim, é uma ótima competição.
+     카이우: 멋지네요. 우리 엄마한테는 개신교인 친구 시다 부인이 있는데, 둘이 누가 저를 위해 더 기도하나 경쟁해요. 제겐 아주 좋은 경쟁이에요.
 
-073. VERA: Então você tem a proteção dupla e eu já posso ficar mais tranquila, porque a reza de dona Neide mais a de dona Zilda vale tanto quanto uma boa apólice de seguro.
-     베라: 그럼 이중 보호를 받으니 마음이 놓이네요. 네이지 부인 기도에 질다 부인 기도까지 하면 좋은 보험 증서만큼 값어치 있으니까요.
+073. VERA: Então você tem a proteção dupla e eu já posso ficar mais tranquila, porque a reza de dona Neide mais a de dona Cida vale tanto quanto uma boa apólice de seguro.
+     베라: 그럼 이중 보호를 받으니 마음이 놓이네요. 네이지 부인 기도에 시다 부인 기도까지 하면 좋은 보험 증서만큼 값어치 있으니까요.
 
 074. KAIO: Falando em apólice, doutora, me diz uma coisa sobre o Leandro Mota: o que a senhora quer que eu observe de cabo a rabo naquela sala, além do óbvio?
      카이우: 보험 얘기가 나왔으니, 박사님, 레안드루 모타에 대해 하나 말해 주세요. 뻔한 것 외에 그 방에서 처음부터 끝까지 뭘 관찰하길 원하세요?
@@ -261,7 +261,7 @@
 077. VERA: Bom raciocínio, mas não tira conclusão na hora, só anota, e quando voltar, a gente conversa sobre o que viu sem inventar o que queria ter visto.
      베라: 좋은 추론이에요. 하지만 그 자리에서 결론 내리지 말고 적기만 해요. 돌아오면 보고 싶었던 걸 지어내지 말고 본 것만 얘기해요.
 
-### 장면 6 — 마나우스 공업지구, 마데이헤이라 투쿠망 엑스포르트 사무실, 오후 (카이우가 가짜 신분으로 레안드루와 면담한다)
+### 장면 6 — 마나우스 공업지구, 마데이레이라 투쿠망 엑스포르트 사무실, 오후 (카이우가 가짜 신분으로 레안드루와 면담한다)
 
 078. LEANDRO: Seu Caio, entra, entra, senta aí, aceita um café? A gente aqui tem um café arretado, do interior do Amazonas, feito na hora.
      레안드루: 카이우 씨, 들어오세요, 앉으세요, 커피 드릴까요? 여기엔 아마조나스 내륙에서 온 기막힌 커피가 있어요, 방금 내린 거예요.
@@ -279,7 +279,7 @@
      레안드루: 믿어요. 그곳 교통은 직접 본 적이 있죠. 그래서 카이우 씨, 필요한 걸 자세히 말해 주세요. 투쿠망은 가능한 건 다 해결합니다.
 
 083. KAIO: Preciso de uns cento e vinte metros cúbicos por mês de angelim e cumaru, com certificação, porque o meu cliente é uma rede de escolas e a fiscalização do contrato é rigorosa.
-     카이우: 월 120 입방미터 정도의 앙줄링과 쿠마루가 필요하고 인증이 있어야 해요. 고객이 학교 네트워크라서 계약 감독이 엄격하거든요.
+     카이우: 월 120 입방미터 정도의 앙젤링과 쿠마루가 필요하고 인증이 있어야 해요. 고객이 학교 네트워크라서 계약 감독이 엄격하거든요.
 
 084. LEANDRO: Certificação a gente tem, sim, com todos os carimbos, e o preço eu fecho com o senhor hoje, mas antes me diga: o senhor paga como? Transferência, prazo, adiantamento?
      레안드루: 인증은 있어요, 모든 도장과 함께요. 가격은 오늘 확정하죠. 그런데 먼저 말씀해 주세요. 지급은 어떻게 하십니까? 이체, 기한, 선금?
@@ -387,17 +387,17 @@
 117. ORESTES: Vai com Deus, meu filho, e lembra: quem tem a verdade por dentro não precisa ter medo de vestir outra roupa por fora.
      오레스치스: 하느님과 함께 가거라, 아들아. 그리고 기억해라. 안에 진실을 가진 사람은 밖에 다른 옷을 입는 걸 두려워할 필요가 없단다.
 
-118. HELENA: Kaio, finalmente consegui falar com você, sua linha estava ocupada, e eu vou pôr as cartas na mesa e direto ao ponto porque o assunto não é pra espichar.
+118. HELENA: Kaio, finalmente consegui falar com você, sua linha estava ocupada, e eu vou pôr as cartas na mesa e ir direto ao ponto porque o assunto não é pra espichar.
      엘레나: 카이우, 드디어 통화가 되네요. 선이 계속 통화 중이었어요. 늘어놓을 일이 아니라 바로 본론으로 들어갈게요.
 
-119. KAIO: Pode falar, dona Helena, eu estou sozinho no balcão, só eu, o ventilador e um suco de cupuaçu que está me olhando de lado.
+119. KAIO: Pode falar, dona Helena, eu estou sozinho na varanda, só eu, o ventilador e um suco de cupuaçu que está me olhando de lado.
      카이우: 말씀하세요, 엘레나 팀장님. 발코니에 저 혼자예요. 저, 선풍기, 그리고 절 곁눈질하는 쿠푸아수 주스뿐이에요.
 
 120. HELENA: O Tadeu conseguiu identificar o dono da terceira conta, aquela de fachada, e o nome que apareceu é uma empresa chamada Meridiana Participações, registrada em São Luís.
-     엘레나: 타데우가 세 번째 계좌, 그 페이퍼 컴퍼니의 주인을 찾아냈어요. 나온 이름은 상루이스에 등록된 메리디아나 참가 회사예요.
+     엘레나: 타데우가 세 번째 계좌, 그 페이퍼 컴퍼니의 주인을 찾아냈어요. 나온 이름은 상루이스에 등록된 메리디아나 파르치시파송이스 회사예요.
 
 121. KAIO: Meridiana Participações? Isso vai ficar na minha cabeça a noite inteira, porque eu tenho certeza de que já ouvi esse nome em algum papel que a doutora Vera me mostrou.
-     카이우: 메리디아나 참가라니요? 밤새 머리에 남을 것 같아요. 베라 박사님이 보여 준 서류에서 이 이름을 들은 기억이 확실히 있어요.
+     카이우: 메리디아나 파르치시파송이스라니요? 밤새 머리에 남을 것 같아요. 베라 박사님이 보여 준 서류에서 이 이름을 들은 기억이 확실히 있어요.
 
 122. HELENA: Pode ser, mas por enquanto é só um nome, e eu não quero que ninguém conclua nada antes de confirmar quem são os sócios dela, está claro?
      엘레나: 그럴 수도 있어요. 하지만 지금은 이름뿐이고, 동업자가 누구인지 확인하기 전에는 아무도 결론 내리지 않길 바라요. 알겠죠?

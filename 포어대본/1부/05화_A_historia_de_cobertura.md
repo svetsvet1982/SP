@@ -29,13 +29,13 @@
 
 ### 장면 1 — 마나우스의 작은 호텔 식당, 오전 7시 (새 신분 만들기)
 001. TADEU: Bom dia, Kaio, ou melhor, bom dia, senhor Caio Almeida, consultor de logística da empresa Pátio Sul. Eu mandei tudo cedo, visse? Cartão de visita, e-mail, até um site com foto de caminhão.
-     타데우: 좋은 아침, 카이우, 아니 좋은 아침, 물류 컨설턴트 카이우 알메이다 씨, 파치우 술 사 직원님. 일찍 다 보냈어요, 알죠? 명함, 이메일, 트럭 사진이 있는 사이트까지요.
+     타데우: 좋은 아침, 카이우, 아니 좋은 아침, 물류 컨설턴트 카이우 알메이다 씨, 파치우 술 소속이시죠. 일찍 다 보냈어요, 알죠? 명함, 이메일, 트럭 사진이 있는 사이트까지요.
 
 002. KAIO: Bom dia, Tadeu. Eu li tudo de madrugada. Você exagerou na foto do caminhão, mas gostei do slogan: "Seu produto chega, a sua dor de cabeça fica". Quem escreveu isso?
      카이우: 좋은 아침, 타데우. 새벽에 다 읽었어. 트럭 사진은 과했지만 슬로건은 마음에 들었어: '제품은 도착하고 두통은 남습니다'. 누가 쓴 거야?
 
 003. TADEU: Fui eu, e com orgulho. Uma história de cobertura boa precisa de um pouco de humor, porque empresa chata levanta suspeita. O resto está no seu celular, mas eu repito os pontos principais.
-     타데우: 나예요, 자랑스럽게요. 좋은 커버스토리는 유머가 조금 필요해요, 지루한 회사는 의심을 사거든요. 나머지는 네 휴대폰에 있는데 핵심만 다시 말할게.
+     타데우: 내가 썼어, 자랑스럽게. 좋은 커버스토리는 유머가 조금 필요해, 지루한 회사는 의심을 사거든. 나머지는 네 휴대폰에 있는데 핵심만 다시 말할게.
 
 004. HELENA: Bom dia a todos. Eu quero ouvir o Kaio contar a história inteira em dois minutos, como se ele fosse falar com um desconhecido num elevador. E sem olhar o papel, por favor.
      엘레나: 모두 좋은 아침이에요. 카이우가 엘리베이터에서 낯선 사람에게 말하듯 이 이야기를 이 분 안에 전부 말하는 걸 듣고 싶어요. 그리고 종이는 보지 말고요.
@@ -100,7 +100,7 @@
      이카루: 좋아요, 매형. 다음 가족 정치 토론에서 써먹을게요. 세 번째 잔이 지나야 정치 얘기만 하는 삼촌 알죠? 그 삼촌한테 출처를 달라고 할 거예요.
 
 024. LUÍZA: E ele vai responder "a fonte é o meu primo, que ouviu de um amigo, que viu no zap". É sempre a mesma coisa, tem sempre um primo que viu no zap.
-     루이자: 그러면 삼촌은 '출처는 내 사촌인데 친구한테 들었고 그 친구는 잡잡에서 봤다'고 하겠지. 매번 똑같아, 늘 잡잡에서 본 사촌이 있어.
+     루이자: 그러면 삼촌은 '출처는 내 사촌인데 친구한테 들었고 그 친구는 단톡방에서 봤다'고 하겠지. 매번 똑같아, 늘 단톡방에서 본 사촌이 있어.
 
 025. KAIO: Falando em política, eu ouvi uma piada aqui: "Qual é a diferença entre um político e um jacaré? O jacaré, pelo menos, só abre a boca quando tem fome". Ele chorou de rir, o motorista do táxi.
      카이우: 정치 얘기가 나왔으니 여기서 들은 농담 하나: '정치인과 악어의 차이는? 악어는 적어도 배고플 때만 입을 벌린다'. 택시 기사가 웃다가 울었어.
@@ -120,7 +120,7 @@
 
 ### 장면 3 — 마나우스 IFAN 사무소 접수처, 오전 10시 (커버 신분으로 첫 방문)
 030. ATENDENTE: Bom dia, em que posso ajudar o senhor? O atendimento ao público é no térreo, mas, se o assunto for licença, tem que pegar a senha ali na máquina e esperar.
-     직원: 안녕하세요, 무엇을 도와드릴까요? 민원 응대는 일 층이지만 허가 건이면 저기 기계에서 번호표를 뽑고 기다려야 해요.
+     직원: 안녕하세요, 무엇을 도와드릴까요? 민원 응대는 1층이지만 허가 건이면 저기 기계에서 번호표를 뽑고 기다려야 해요.
 
 031. KAIO: Bom dia. Eu sou Caio Almeida, consultor de logística da Pátio Sul. Eu queria falar com alguém do setor de licenças, por favor, sobre transporte de minério em balsa. Tenho o meu cartão de visita aqui.
      카이우: 안녕하세요. 저는 파치우 술의 물류 컨설턴트 카이우 알메이다입니다. 허가 부서 분과 광물을 바지선으로 운송하는 일에 대해 말씀 나누고 싶어요. 여기 명함이 있습니다.
@@ -129,7 +129,7 @@
      직원: 파치우 술이요... 고이아니아 맞죠? 이번 주에 고이아스 분이 두 번째세요. 요즘 다들 강으로 광물을 실어 나르고 싶어 하나 봐요. 이 일을 맡는 티앙 씨를 부를게요.
 
 033. KAIO: Obrigado. A propósito, eu li que o instituto está com o sistema de protocolo novo. O processo de licença mudou muito nos últimos meses? Eu preciso orientar os meus clientes.
-     카이우: 고맙습니다. 그런데 연구소가 새 접수 시스템을 쓴다고 읽었어요. 허가 절차가 최근 몇 달 사이 많이 바뀌었나요? 고객들에게 안내해야 해서요.
+     카이우: 고맙습니다. 그런데 감독원이 새 접수 시스템을 쓴다고 읽었어요. 허가 절차가 최근 몇 달 사이 많이 바뀌었나요? 고객들에게 안내해야 해서요.
 
 034. ATENDENTE: Mudou, sim. Tem agora o número de protocolo eletrônico, mas, se o senhor quiser o processo na hora, é melhor falar com alguém de carne e osso. Aliás, olha o seu Tião vindo aí. O senhor quer deixar um recado pro seu Tião, caso ele demore? Eu anoto aqui no caderno, e ele lê assim que chega. Ele é meio lento com o computador, mas o caderno ele nunca perde.
      직원: 바뀌었어요. 이제 전자 접수 번호가 있는데 바로 처리하고 싶으면 사람이랑 얘기하는 게 나아요. 아, 티앙 씨가 오시네요. 티앙 씨가 늦으시면 메모를 남기시겠어요? 여기 공책에 적어 두면 오시자마자 읽으세요. 컴퓨터는 좀 느리신데 공책은 절대 안 잃어버리세요.
@@ -142,13 +142,13 @@
      티앙: 안녕하세요, 알메이다 씨? 저는 세바스티앙 푸르타두인데 다들 티앙이라고 불러요. 운송 허가에 대해 알고 싶으신 거죠? 제 사무실로 가죠, 복도에는 귀가 너무 많아요.
 
 037. KAIO: Muito prazer, seu Tião. Eu agradeço a atenção. Eu sou consultor e preciso entender como o instituto aprova licença de lavra e de transporte de minério pro cliente, em especial na região do Rio Preto.
-     카이우: 반갑습니다, 티앙 씨. 신경 써 주셔서 감사합니다. 저는 컨설턴트고 고객을 위해 연구소가 채굴과 광물 운송 허가를 어떻게 승인하는지 이해해야 해요, 특히 리우 프레투 지역에서요.
+     카이우: 반갑습니다, 티앙 씨. 신경 써 주셔서 감사합니다. 저는 컨설턴트고 고객을 위해 감독원이 채굴과 광물 운송 허가를 어떻게 승인하는지 이해해야 해요, 특히 리우 프레투 지역에서요.
 
 038. TIÃO: Rio Preto... Claro, claro. Pode sentar, senhor Almeida. Por favor, me diga: o senhor trabalha com qual tipo de carga? Porque existe o procedimento comum e existe o procedimento especial.
      티앙: 리우 프레투... 그럼요, 그럼요. 앉으세요, 알메이다 씨. 말씀해 주세요: 어떤 종류의 화물을 다루세요? 일반 절차와 특별 절차가 있어서요.
 
-039. KAIO: Sobretudo grão e agora um pouco de minério. Eu acho que vale fazer questão de vir pessoalmente, porque papelada por e-mail demora, e eu prefiro entender o processo com quem trabalha nele todo dia.
-     카이우: 주로 곡물이고 이제는 광물도 조금 해요. 서류는 이메일로 하면 오래 걸려서 직접 오는 게 가치가 있다고 봐요. 매일 그 일을 하는 분께 절차를 이해하고 싶어서요.
+039. KAIO: Sobretudo grão e agora um pouco de minério. Eu acho que vale a pena vir pessoalmente, porque papelada por e-mail demora, e eu prefiro entender o processo com quem trabalha nele todo dia.
+     카이우: 주로 곡물이고 이제는 광물도 조금 해요. 서류는 이메일로 하면 오래 걸려서 직접 오는 게 낫다고 봐요. 매일 그 일을 하는 분께 절차를 직접 듣고 싶어서요.
 
 040. TIÃO: Eu agradeço. Hoje poucos fazem questão de ir pessoalmente. Olha, o procedimento comum leva uns noventa dias. Já o especial, em casos urgentes, pode sair em duas semanas, mas precisa de assinatura da diretoria.
      티앙: 감사합니다. 요즘은 직접 오는 사람이 드물어요. 일반 절차는 구십 일 정도 걸려요. 급한 경우의 특별 절차는 이 주 만에 나올 수 있지만 이사진의 서명이 필요해요.
@@ -168,19 +168,19 @@
 045. KAIO: Entendi. Então, de qualquer jeito, o parecer técnico é o seu, e a assinatura final é de outra pessoa da diretoria, certo? Quem normalmente assina essas licenças especiais?
      카이우: 알겠습니다. 그럼 어쨌든 기술 의견서는 티앙 씨 것이고 최종 서명은 이사진의 다른 분이 하는 거죠? 이런 특별 허가는 보통 누가 서명하나요?
 
-046. TIÃO: Eu... prefiro não falar de nomes. O senhor entende, né? Cada um cuida da sua parte. Mas, de jeito nenhum, eu quero que o senhor fique achando que está tudo errado por aqui.
+046. TIÃO: Eu... prefiro não falar de nomes. O senhor entende, né? Cada um cuida da sua parte. Mas eu não quero, de jeito nenhum, que o senhor fique achando que está tudo errado por aqui.
      티앙: 저는... 이름은 말하고 싶지 않아요. 이해하시죠? 각자 자기 몫을 하니까요. 하지만 절대로 여기서 모든 게 잘못되고 있다고 생각하시게 하고 싶지는 않아요.
 
 
 ### 장면 4 — 마나우스 IFAN 구내 카페, 오전 11시 30분 (커버를 시험하는 낯선 사람)
 047. KAIO: Um cafezinho, por favor, e um pão de queijo. Aqui tem açúcar mascavo, ou só o branco? Eu estou tentando cortar o açúcar branco, mas o médico diz que eu só reclamo e não corto.
-     카이우: 커피 한 잔이랑 빵지케이주 하나 주세요. 여기 황설탕 있어요, 아니면 흰 설탕만 있어요? 흰 설탕을 줄이는 중인데 의사는 제가 불평만 하고 안 줄인다고 해요.
+     카이우: 커피 한 잔이랑 치즈빵 하나 주세요. 여기 황설탕 있어요, 아니면 흰 설탕만 있어요? 흰 설탕을 줄이는 중인데 의사는 제가 불평만 하고 안 줄인다고 해요.
 
 048. FÁBIO: Ha, ha, o meu médico fala a mesma coisa. Com licença, o senhor é novo por aqui? Eu trabalho no andar de cima e conheço todo mundo, mas nunca vi o senhor. Eu sou o Fábio, do jurídico.
      파비우: 하하, 제 의사도 같은 말을 해요. 실례지만 여기 처음이세요? 저는 위층에서 일하고 다들 아는데 당신은 처음 봅니다. 저는 법무팀의 파비우예요.
 
 049. KAIO: Muito prazer, Fábio. Eu sou o Caio Almeida, consultor de logística. Estou em Manaus por uns dias, vendo licença de transporte pra um cliente. Eu estou aqui no instituto desde cedo.
-     카이우: 반갑습니다, 파비우. 저는 물류 컨설턴트 카이우 알메이다예요. 며칠간 마나우스에서 고객을 위한 운송 허가를 보고 있어요. 아침부터 연구소에 와 있었어요.
+     카이우: 반갑습니다, 파비우. 저는 물류 컨설턴트 카이우 알메이다예요. 며칠간 마나우스에서 고객을 위한 운송 허가를 보고 있어요. 아침부터 감독원에 와 있었어요.
 
 050. FÁBIO: Logística, que interessante. E de qual empresa o senhor é? Porque eu conheço quase todas as consultorias que passam por aqui, e o nome Pátio Sul não me diz nada.
      파비우: 물류라니 흥미롭네요. 어느 회사세요? 여기 오는 컨설팅 회사는 거의 다 아는데 파치우 술이라는 이름은 처음 들어요.
@@ -191,20 +191,20 @@
 052. FÁBIO: Ah, Goiânia. Eu tenho um primo lá, que trabalha na rodoviária. Quem sabe o senhor o conhece, o Zeca, de bigode. Ele fala demais, aquele homem, e adora uma conversa.
      파비우: 아, 고이아니아. 거기 사촌이 있는데 터미널에서 일해요. 혹시 아시나요, 콧수염 난 제카요. 말이 너무 많은 사람인데 수다를 좋아해요.
 
-053. KAIO: Goiânia é grande, Fábio, e eu moro do outro lado da cidade, perto do Setor Bueno. Nunca tive a sorte de cruzar com o Zeca, mas se o conhecer, mando um abraço do senhor.
+053. KAIO: Goiânia é grande, Fábio, e eu moro do outro lado da cidade, perto do Setor Bueno. Nunca tive a sorte de cruzar com o Zeca, mas se o conhecer, mando um abraço da sua parte.
      카이우: 고이아니아는 커요, 파비우. 저는 도시 반대편 세토르 부에누 근처에 살아요. 제카를 만나 볼 행운은 없었지만 알게 되면 당신 안부를 전할게요.
 
 054. FÁBIO: Pode mandar. A propósito, o senhor falou com quem lá em cima? Só pra eu saber, porque o instituto tem muita gente que atende, e às vezes o assunto vai parar no setor errado.
-     파비우: 그러세요. 그런데 위에서 누구와 얘기하셨어요? 알아 두려고요, 연구소는 응대하는 사람이 많아서 가끔 건이 엉뚱한 부서로 가거든요.
+     파비우: 그러세요. 그런데 위에서 누구와 얘기하셨어요? 알아 두려고요, 감독원은 응대하는 사람이 많아서 가끔 건이 엉뚱한 부서로 가거든요.
 
 055. KAIO: Falei com o seu Tião, do setor de licenças. Um homem muito educado. Ele me explicou o procedimento oficial, e olha, valeu a pena, porque sem esse papo eu ia errar o pedido.
-     카이우: 허가 부서의 티앙 씨와 얘기했어요. 아주 예의 바른 분이에요. 공식 절차를 설명해 주셨고, 이 대화가 없었으면 신청을 잘못할 뻔해서 가치가 있었어요.
+     카이우: 허가 부서의 티앙 씨와 얘기했어요. 아주 예의 바른 분이에요. 공식 절차를 설명해 주셨고, 이 대화가 없었으면 신청을 잘못할 뻔해서 오길 잘했어요.
 
 056. FÁBIO: O Tião... é, ele é muito sério. Um pouco assustado demais pro meu gosto, mas faz o trabalho. Bom, preciso subir. Foi um prazer conhecer o senhor, seu Caio, e boa estadia em Manaus.
      파비우: 티앙... 네, 아주 진지한 사람이죠. 제 취향엔 좀 너무 겁이 많지만 일은 해요. 자, 올라가 봐야겠어요. 만나서 반가웠어요, 카이우 씨, 마나우스에서 좋은 시간 보내세요.
 
 057. KAIO: Obrigado, Fábio. Antes de você ir, uma curiosidade de consultor: esse café daqui é sempre assim, tão forte, ou só hoje, porque o instituto está cheio de gente nervosa?
-     카이우: 고마워요, 파비우. 가기 전에 컨설턴트로서의 궁금증인데, 여기 커피는 항상 이렇게 진한가요, 아니면 연구소에 긴장한 사람이 많아서 오늘만 그런가요?
+     카이우: 고마워요, 파비우. 가기 전에 컨설턴트로서의 궁금증인데, 여기 커피는 항상 이렇게 진한가요, 아니면 감독원에 긴장한 사람이 많아서 오늘만 그런가요?
 
 058. FÁBIO: Ha, ha, o café é sempre forte, é a única coisa que não muda por aqui. O resto muda a cada ministro novo. Mas, falando sério, cuidado com quem o senhor conversa, tem muita gente curiosa nesse prédio.
      파비우: 하하, 커피는 항상 진해요, 여기서 유일하게 안 바뀌는 거예요. 나머지는 새 장관마다 바뀌고요. 하지만 진지하게, 대화하는 사람 조심하세요, 이 건물에는 호기심 많은 사람이 많아요.
@@ -331,7 +331,7 @@
      엘레나: 검사님, 문제는 시간이에요. 이미 카이우를 따라붙는 사람들이 있고 위협 메시지도 왔어요. 그 직원이 마지막이 아니라 다음 표적이 될까 봐 두려워요.
 
 097. MARLENE: Eu entendo. Então vamos fazer assim: o Kaio tira uma foto da caixa sem tocar em nada, com a data e o jornal do dia ao lado, só pra provar que o documento existia hoje. E a gente protege o homem.
-     마를레니: 이해해요. 그럼 이렇게 하죠: 카이우가 아무것도 만지지 않고 그날 날짜와 신문이 옆에 있는 상자 사진을 찍어서 문서가 오늘 존재했음을 증명해요. 그리고 그 사람을 보호하죠.
+     마를레니: 이해해요. 그럼 이렇게 하죠: 카이우가 아무것도 만지지 않고 날짜가 나온 당일 신문을 옆에 둔 상자 사진을 찍어서 문서가 오늘 존재했음을 증명해요. 그리고 그 사람을 보호하죠.
 
 098. KAIO: Uma foto com jornal, tipo prova de vida de documento. Eu gosto da ideia, doutora. Só que a visita à casa dele precisa ser discreta, e o prédio pode ter olhos em volta.
      카이우: 신문과 같이 찍는 사진, 문서의 생존 증명 같은 거네요. 아이디어 마음에 들어요, 검사님. 다만 집 방문은 눈에 띄지 않아야 하고 건물 주위에 눈이 있을 수 있어요.
@@ -349,7 +349,7 @@
      카이우: 알겠습니다, 검사님. 초대받지 않고는 들어가지 않고 두드리고 허락을 구할 겁니다. 티앙 씨가 문을 열어 줄 거고 저는 그가 보여 주는 상자만 바깥에서 볼게요.
 
 103. MARLENE: Perfeito, assim eu consigo defender o procedimento. Eu volto a ligar quando tiver notícia da corregedoria do instituto, porque eu quero saber quem do jurídico anda fazendo perguntas demais.
-     마를레니: 완벽해요, 그렇게 하면 절차를 변호할 수 있어요. 연구소 감사실 소식이 있으면 다시 연락할게요, 법무팀에서 질문을 너무 많이 하고 다니는 사람이 누군지 알고 싶어서요.
+     마를레니: 완벽해요, 그렇게 하면 절차를 변호할 수 있어요. 감독원 감사실 소식이 있으면 다시 연락할게요, 법무팀에서 질문을 너무 많이 하고 다니는 사람이 누군지 알고 싶어서요.
 
 104. KAIO: O Fábio, doutora. Fábio Siqueira Duarte. Pode ser só curiosidade, mas a gente prefere saber. Obrigado pela ajuda, e desculpe interromper a sua tarde.
      카이우: 파비우예요, 검사님. 파비우 시케이라 두아르치. 그냥 호기심일 수도 있지만 알아 두는 게 좋아요. 도움 감사드리고 오후를 방해해 죄송해요.
@@ -362,17 +362,17 @@
 106. TIÃO: Obrigado por me convidar, seu... seu Caio. Eu pedi pra minha vizinha ficar com o gato, e vim de ônibus, como o senhor pediu. Aqui a comida é boa e é barata, e eu venho aqui às vezes com a minha Lúcia.
      티앙: 초대해 주셔서 고맙습니다, 카이우 씨. 이웃에게 고양이를 맡기고 말씀하신 대로 버스로 왔어요. 여기는 음식이 좋고 싸서 가끔 아내 루시아와 와요.
 
-107. KAIO: Seu Tião, aqui eu sou só um consultor que quer jantar com o homem que lhe explicou o procedimento do instituto. Eu pedi um peixe pra mim e um pra você, e uma jarra de suco de cajá.
-     카이우: 티앙 씨, 여기서 저는 연구소 절차를 설명해 준 분과 저녁을 먹고 싶은 컨설턴트일 뿐이에요. 제 몫과 당신 몫으로 생선을 시켰고 카자 주스 한 병도요.
+107. KAIO: Seu Tião, aqui eu sou só um consultor que quer jantar com o homem que me explicou o procedimento do instituto. Eu pedi um peixe pra mim e um pro senhor, e uma jarra de suco de cajá.
+     카이우: 티앙 씨, 여기서 저는 감독원 절차를 설명해 준 분과 저녁을 먹고 싶은 컨설턴트일 뿐이에요. 제 몫과 당신 몫으로 생선을 시켰고 카자 주스 한 병도요.
 
 108. TIÃO: Obrigado. Eu fico mais à vontade assim. E, olhe, no escritório eu fiz de conta que não conhecia o senhor, e acho que deu certo, porque o Fábio do jurídico nem me olhou.
      티앙: 감사합니다. 이렇게 하니 더 편해요. 그리고 사무실에서는 당신을 모르는 척했고, 잘된 것 같아요, 법무팀 파비우가 저를 쳐다보지도 않았거든요.
 
-109. KAIO: Você agiu muito bem. Mas me diga uma coisa, e fale só o que se sentir confortável: aquele processo do Rio Preto, o número de protocolo foi normal? Quando eu li o alvará, a data me pareceu estranha.
+109. KAIO: O senhor agiu muito bem. Mas me diga uma coisa, e fale só o que se sentir confortável: aquele processo do Rio Preto, o número de protocolo foi normal? Quando eu li o alvará, a data me pareceu estranha.
      카이우: 아주 잘하셨어요. 하나 말씀해 주세요, 편안한 만큼만요: 리우 프레투 건의 접수 번호는 정상이었나요? 허가서를 읽었을 때 날짜가 이상해 보였어요.
 
-110. TIÃO: Estranha é pouco, moço. O número de protocolo daquele processo foi reservado antes da data do pedido. Eu nunca tinha visto isso em trinta anos de serviço, e eu até perguntei pro meu chefe, que mandou eu ficar quieto.
-     티앙: 이상하다는 말로는 부족해요, 젊은이. 그 건의 접수 번호는 신청 날짜보다 먼저 예약돼 있었어요. 삼십 년 근무하면서 본 적이 없고 상사에게 물었더니 가만히 있으라고 했어요.
+110. TIÃO: Estranha é pouco, moço. O número de protocolo daquele processo foi reservado antes da data do pedido. Eu nunca tinha visto isso em vinte e oito anos de serviço, e eu até perguntei pro meu chefe, que mandou eu ficar quieto.
+     티앙: 이상하다는 말로는 부족해요, 젊은이. 그 건의 접수 번호는 신청 날짜보다 먼저 예약돼 있었어요. 28년 근무하면서 본 적이 없고 상사에게 물었더니 가만히 있으라고 했어요.
 
 111. KAIO: Quer dizer que alguém já tinha o número antes de o pedido existir. Isso significa que o processo foi montado de trás pra frente: primeiro a conclusão, depois a papelada.
      카이우: 그러니까 신청이 존재하기도 전에 누군가 번호를 가지고 있었다는 거네요. 절차가 거꾸로 만들어졌다는 뜻이에요: 먼저 결론, 그다음에 서류.
@@ -407,7 +407,7 @@
      카이우: 메시지? 그 번호는 세 사람에게만 줬는데: 티앙, 니우송, IFAN 접수 직원이야. 메시지가 뭐라고 해, 타데우? 한 단어씩 읽어 줘.
 
 121. TADEU: Diz assim: "Bem-vindo a Manaus, seu Caio. Consultor de logística é uma profissão interessante. Cuidado com os voos de quinta". Não tem assinatura, e o número é de um chip pré-pago.
-     타데우: 이렇게 써 있어: '마나우스에 오신 걸 환영합니다, 카이우 씨. 물류 컨설턴트는 흥미로운 직업이죠. 목요일 비행 조심하세요'. 서명은 없고 번호는 선불 칩이야.
+     타데우: 이렇게 쓰여 있어: '마나우스에 오신 걸 환영합니다, 카이우 씨. 물류 컨설턴트는 흥미로운 직업이죠. 목요일 비행 조심하세요'. 서명은 없고 번호는 선불 칩이야.
 
 122. HELENA: Como eles sabem do voo? Esse combinado foi feito hoje de tarde, num hangar pequeno, só com o piloto. Isso quer dizer que alguém ouviu, e o piloto, ou alguém perto dele, está na lista dos outros.
      엘레나: 어떻게 비행을 알죠? 그 약속은 오늘 오후 작은 격납고에서 조종사하고만 했어요. 누군가 들었다는 뜻이고 조종사나 가까운 사람이 그들 명단에 있다는 거예요.

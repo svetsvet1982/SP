@@ -2,7 +2,7 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 아마조나스 마나우스(공항, 시내 카페, 항구, 호텔, 선박 부두), 브라질리아(통화)  · 시점/날짜: 3부 3막 중반, 13화 다음 날부터 사흘간. 마나우스의 무더운 오후와 밤
-> - 등장인물: KAIO, TADEU, VERA(포렌식 회계사), ANSELMO(석유 서비스사 중역 안셀무 피리스), CÁSSIO(전화 출연), HELENA, MARLENE(검사 마를레니 킨탕), GENÉSIO(선장 제네지우), LUÍZA(전화)
+> - 등장인물: KAIO, TADEU, VERA(포렌식 회계사), ANSELMO(석유 서비스사 중역 안셀무 피르스), CÁSSIO(전화 출연), HELENA, MARLENE(검사 마를레니 킨탕), GENÉSIO(선장 제네지우), LUÍZA(전화)
 > - 난이도: B1- · 첩보 기술: 심문 준비(preparação de interrogatório) — 정보를 캐내려는 상대와 마주 앉기 전에 말할 것·안 말할 것을 정하고, 짧게 답하고 침묵하며, 확인 가능한 사실은 속이지 않고 아무것도 받지 않는 방법 · 일상 대화 장면: 장면 2(점심 식탁: 구어체 수다, 정치 농담, 종교 일화 — 타데우 할머니의 서원), 장면 9(루이자와의 전화: 가족 수다, 역사 교사 농담)
 > - 말투·방언 포인트: 카이우는 리우식(caraca, pô, bora), 타데우는 페르남부쿠식(oxente, visse?, arretado), 엘레나는 미나스식(uai, trem), 베라는 마라냥식, 안셀무는 품위 있는 사무적 표준어, 마나우스 식당 주인은 북부 억양(약하게)
 
@@ -32,25 +32,25 @@
      타데우: 아이고, 카이우, 마나우스 더위는 열린 오븐의 입김을 얼굴에 맞는 것 같아요! 헤시피에서 더위를 안다고 생각했는데 여기는 공기에 무게가 있어요, 아시겠죠?
 
 002. KAIO: Esse é o calor úmido, mermão. Na Tijuca o calor é mais leve, a gente tem brisa e tem cerveja gelada. Aqui só tem rio e mosquito. Dormiu no avião?
-     카이우: 이게 습한 더위야. 치주카는 더위가 더 가벼워, 산들바람도 있고 시원한 맥주도 있지. 여긴 강과 모기뿐이야. 비행기에서 잤어?
+     카이우: 이게 습한 더위예요. 치주카는 더위가 더 가벼워요, 산들바람도 있고 시원한 맥주도 있죠. 여긴 강과 모기뿐이에요. 비행기에서 잤어요?
 
 003. TADEU: Dormi nada, fiquei lendo o relatório da dona Vera inteiro. A conta de passagem, o carro de Imperatriz, o navio que muda de rumo. Eu tava com a cabeça em mil lugares.
      타데우: 전혀 못 잤어요, 베라 박사님 보고서를 통째로 읽었어요. 경유 계좌, 임페라트리스 차, 항로를 바꾼 배까지. 머릿속이 천 군데에 있었어요.
 
 004. KAIO: Então me conta o que é certo, e não o que é achismo. O Estrela Boreal saiu de São Luís ontem às dezoito horas e deve chegar aqui em, quanto, três dias?
-     카이우: 그럼 추측 말고 확실한 걸 말해 줘. 에스트렐라 보레알은 어제 18시에 상루이스를 떠났고 여기에 3일쯤 뒤에 도착하지?
+     카이우: 그럼 추측 말고 확실한 걸 말해 줘요. 에스트렐라 보레알은 어제 18시에 상루이스를 떠났고 여기에 3일쯤 뒤에 도착하죠?
 
 005. TADEU: Isso. Tem escala em Santarém, e o prático do porto de Manaus já foi avisado de que ele chega na quinta de manhã, cais de granel, número seis. Declarou carga de peças de reposição de máquinas.
      타데우: 맞아요. 산타렘에 기항하고, 마나우스 항 도선사는 목요일 아침 6번 벌크 부두에 도착한다는 통보를 받았어요. 기계 예비 부품을 화물로 신고했어요.
 
 006. KAIO: Peças de reposição. Todo contrabando do mundo começa com uma peça de reposição. Bora para o hotel, que a doutora Vera chega às cinco e eu quero planejar tudo antes.
-     카이우: 예비 부품이라. 세상 모든 밀수는 예비 부품에서 시작해. 호텔로 가자, 베라 박사님이 5시에 도착하고 그 전에 다 계획하고 싶어.
+     카이우: 예비 부품이라. 세상 모든 밀수는 예비 부품에서 시작해요. 호텔로 가요, 베라 박사님이 5시에 도착하고 그 전에 다 계획하고 싶어요.
 
 007. TADEU: Peraí, taxista, pode ligar o ar-condicionado? Obrigado! Ô Kaio, antes da gente chegar, me diz uma coisa: por que a Helena mandou nós dois, e não um time maior?
      타데우: 잠깐만요, 기사님, 에어컨 켜 주실래요? 고맙습니다! 카이우, 도착하기 전에 말해 줘요, 엘레나 팀장님은 왜 더 큰 팀이 아니라 우리 둘만 보냈죠?
 
 008. KAIO: Porque time grande faz barulho. A gente quer chegar como dois turistas que vieram ver o encontro das águas e comer peixe, e não como uma operação de governo.
-     카이우: 큰 팀은 소란을 피우니까. 우리는 정부 작전이 아니라 물이 만나는 곳을 보고 생선을 먹으러 온 관광객 둘처럼 와야 해.
+     카이우: 큰 팀은 소란을 피우니까요. 우리는 정부 작전이 아니라 물이 만나는 곳을 보고 생선을 먹으러 온 관광객 둘처럼 와야 해요.
 
 ### 장면 2 — 시내 식당 (점심, 정치 농담과 타데우 할머니의 서원)
 
@@ -58,89 +58,89 @@
      타데우: 세상에, 이 타카카 좀 봐요! 그릇에서 김이 나고 잠부가 혀를 마비시켜요. 감동할 지경이에요, 카이우. 우리 할머니는 입이 떨리는 음식은 절대 못 먹게 하셨죠.
 
 010. KAIO: Cuidado com o jambu, a primeira colherada é uma surpresa, tipo discurso de político em época de eleição: parece que vai ser ótimo, e de repente você não sente a cara.
-     카이우: 잠부 조심해, 첫 숟가락은 놀라움이야, 선거철 정치인 연설 같지. 근사할 것 같다가 갑자기 얼굴 감각이 없어져.
+     카이우: 잠부 조심해요, 첫 숟가락은 놀라움이에요, 선거철 정치인 연설 같죠. 근사할 것 같다가 갑자기 얼굴 감각이 없어져요.
 
 011. TADEU: Ha, essa foi boa! Quer ouvir uma de político? Um candidato promete uma ponte numa cidade sem rio. Alguém avisa: "Doutor, aqui não tem rio". E ele responde: "Sem problema, a gente constrói o rio também."
      타데우: 하, 그거 좋네요! 정치인 농담 하나 들어 볼래요? 후보가 강 없는 도시에 다리를 짓겠다고 약속해요. 누가 "박사님, 여긴 강이 없어요" 하니까 "문제없어요, 강도 같이 짓죠"라고 답해요.
 
 012. KAIO: Essa já ouvi com ponte, mas com rio ficou mais chique. A diferença é que aqui, de verdade, tem muita ponte que ninguém construiu e muita obra que foi paga duas vezes.
-     카이우: 그건 다리 버전으로 들었는데 강이 들어가니 더 세련됐네. 차이는 여기엔 정말로 아무도 안 지은 다리가 많고 두 번 지불된 공사도 많다는 거지.
+     카이우: 그건 다리 버전으로 들었는데 강이 들어가니 더 세련됐네요. 차이는 여기엔 정말로 아무도 안 지은 다리가 많고 두 번 지불된 공사도 많다는 거죠.
 
 013. TADEU: Por isso a gente tem emprego, né? Mas olha, falando sério, vovó Zefa fez uma promessa quando eu entrei na faculdade. Ela subiu de joelhos a escadaria da igreja do Morro da Conceição.
      타데우: 그래서 우리가 일자리가 있는 거죠, 맞죠? 그런데 진지하게, 제파 할머니는 제가 대학에 들어갈 때 서원을 하셨어요. 콘세이상 언덕 성당 계단을 무릎으로 올라가셨죠.
 
 014. KAIO: De joelhos? Meu Deus. A tua avó tem fé de ferro. Minha mãe, no máximo, acende uma vela e reclama com o santo se o time perde, mas escada de joelho eu nunca vi.
-     카이우: 무릎으로요? 세상에. 할머니 믿음이 대단하시네. 우리 엄마는 기껏해야 초 하나 켜고 팀이 지면 성인께 불평하는데 무릎 계단은 못 봤어.
+     카이우: 무릎으로요? 세상에. 할머니 믿음이 대단하시네요. 우리 엄마는 기껏해야 초 하나 켜고 팀이 지면 성인께 불평하는데 무릎 계단은 못 봤어요.
 
 015. TADEU: Foram duzentos e doze degraus. Eu fui ao lado dela, com vergonha, e ela só dizia: "Meu neto, fé é isso, a gente faz quando ninguém pediu". Eu botei fé desde esse dia, mesmo sem entender tudo.
      타데우: 212개 계단이었어요. 저는 부끄러워하며 곁에서 갔고 할머니는 "얘야, 믿음이란 아무도 시키지 않았을 때 하는 거란다"라고만 하셨어요. 그날부터 다 이해하진 못해도 믿음을 두게 됐어요.
 
 016. KAIO: Que bonito, Tadeu. Eu respeito muito isso, porque cada pessoa carrega a fé do seu jeito, e a de vocês, dessa vez, ensinou uma coisa útil: quem cumpre promessa não precisa de testemunha.
-     카이우: 정말 아름답네, 타데우. 저는 이걸 깊이 존중해, 사람마다 자기 방식으로 믿음을 지니니까. 그리고 이번엔 유용한 걸 가르쳐 줬어. 약속을 지키는 사람은 증인이 필요 없다는 것.
+     카이우: 정말 아름답네요, 타데우. 저는 이걸 깊이 존중해요, 사람마다 자기 방식으로 믿음을 지니니까요. 그리고 이번엔 유용한 걸 가르쳐 줬어요. 약속을 지키는 사람은 증인이 필요 없다는 것.
 
 017. TADEU: Hum, você sempre transforma tudo em lição de espionagem. Mas é verdade, e a Cássio, quer dizer, o Cássio, também prometeu uma coisa a ele mesmo, e eu torço para ele cumprir.
      타데우: 흠, 늘 모든 걸 첩보 교훈으로 바꾸시네요. 하지만 맞아요, 카시우도 자기 자신에게 무언가를 약속했고 지키길 바라요.
 
 018. KAIO: Torce com força, que o homem está pagando um preço caro. Na hora do aperto, o primeiro que cai pagando o pato costuma ser o funcionário de baixo, nunca o chefe.
-     카이우: 세게 응원해, 그 사람은 비싼 값을 치르고 있어. 궁지에 몰리면 맨 먼저 남의 잘못까지 뒤집어쓰는 건 보통 아랫사람이고 상사는 절대 아냐.
+     카이우: 세게 응원해요, 그 사람은 비싼 값을 치르고 있어요. 궁지에 몰리면 맨 먼저 남의 잘못까지 뒤집어쓰는 건 보통 아랫사람이고 상사는 절대 아니에요.
 
 019. TADEU: É por isso que eu fiz questão de pedir para a Helena que o nome dele ficasse só no arquivo criptografado, e não no relatório do ministério. Esse arquivo só abre com duas chaves, visse?
      타데우: 그래서 저는 엘레나 팀장님께 그의 이름을 부처 보고서가 아닌 암호화 파일에만 두라고 굳이 요청했어요. 그 파일은 열쇠 두 개가 있어야 열려요, 아시죠?
 
 020. KAIO: Boa, mermão. Agora termina esse tacacá, que a gente tem um passeio turístico para fazer, e o passeio vai ser mais comprido do que parece.
-     카이우: 좋아, 친구. 이제 타카카 끝내, 관광 산책을 해야 하는데 보기보다 훨씬 길 거야.
+     카이우: 좋아요, 친구. 이제 타카카 끝내요, 관광 산책을 해야 하는데 보기보다 훨씬 길 거예요.
 
 ### 장면 3 — 마나우스 구시가지 (카이우와 타데우가 걸으며 압박 면담에 대비한다)
 021. KAIO: Tadeu, vou te ensinar uma coisa que o manual inteiro nunca explica direito: como se preparar pra uma conversa em que o outro lado quer te arrancar informação. A gente chama de preparação de interrogatório, mesmo quando a conversa é num bar com suco de cupuaçu.
-     카이우: 타데우, 설명서 전체가 제대로 가르쳐 주지 않는 걸 알려 줄게. 상대가 정보를 캐내려는 대화에 어떻게 대비하느냐야. 컵수아수 주스 마시는 술집 대화여도 우린 심문 대비라고 불러.
+     카이우: 타데우, 설명서 전체가 제대로 가르쳐 주지 않는 걸 알려 줄게요. 상대가 정보를 캐내려는 대화에 어떻게 대비하느냐예요. 쿠푸아수 주스 마시는 술집 대화여도 우린 심문 대비라고 불러요.
 
 022. TADEU: Hum, por que agora? A gente acabou de almoçar e eu estou com sono. E eu achei que o Anselmo só ia mandar flor pra gente.
-     타데우: 흠, 왜 지금이야? 방금 점심 먹었고 졸린데. 안셀무는 우리에게 꽃이나 보내는 줄 알았어.
+     타데우: 흠, 왜 지금이에요? 방금 점심 먹었고 졸린데. 안셀무는 우리에게 꽃이나 보내는 줄 알았어요.
 
 023. KAIO: Porque aquele rapaz de camisa cinza, que eu vi duas vezes na praça do relógio, já nos conhece, e um homem que manda seguir alguém sempre acaba querendo conversar. Eu prefiro chegar nessa conversa preparado.
-     카이우: 시계 광장에서 두 번 본 회색 셔츠 청년이 이미 우리를 알고, 누굴 따라붙게 하는 사람은 결국 대화하고 싶어 하니까. 난 준비하고 그 대화에 들어가고 싶어.
+     카이우: 시계 광장에서 두 번 본 회색 셔츠 청년이 이미 우리를 알고, 누굴 따라붙게 하는 사람은 결국 대화하고 싶어 하니까요. 전 준비하고 그 대화에 들어가고 싶어요.
 
 024. TADEU: Cara conhecida, então. Uma vez é coincidência, duas é curiosidade e três é perseguição. Tá, eu entendi, mas o que eu faço quando o homem sentar na minha frente?
-     타데우: 낯익은 얼굴이라는 거네. 한 번은 우연, 두 번은 호기심, 세 번은 미행이지. 알겠어, 그런데 그 사람이 내 앞에 앉으면 난 뭘 해?
+     타데우: 낯익은 얼굴이라는 거네요. 한 번은 우연, 두 번은 호기심, 세 번은 미행이죠. 알겠어요, 그런데 그 사람이 내 앞에 앉으면 전 뭘 해요?
 
 025. KAIO: Regra um: antes de entrar, decida o que você pode dizer e o que você nunca vai dizer. Escreve na cabeça duas listas. Na primeira, tudo que está no seu cartão de visita. Na segunda, nome da doutora Vera, do Cássio e do navio.
-     카이우: 규칙 하나, 들어가기 전에 말해도 되는 것과 절대 안 말할 것을 정해. 머릿속에 목록 두 개를 써. 첫째는 명함에 있는 모든 것, 둘째는 베라 박사님과 카시우, 그리고 배 이름이야.
+     카이우: 규칙 하나, 들어가기 전에 말해도 되는 것과 절대 안 말할 것을 정해요. 머릿속에 목록 두 개를 써요. 첫째는 명함에 있는 모든 것, 둘째는 베라 박사님과 카시우, 그리고 배 이름이에요.
 
 026. TADEU: Ok. E se ele perguntar de um jeito simpático? Ele é do tipo que pergunta com sorriso e vinho.
-     타데우: 알았어. 그리고 친절하게 물으면? 웃으면서 와인과 함께 묻는 부류잖아.
+     타데우: 알겠어요. 그리고 친절하게 물으면요? 웃으면서 와인과 함께 묻는 부류잖아요.
 
 027. KAIO: Regra dois: quem pergunta com sorriso é o mais perigoso, porque a gente relaxa e dá a resposta de mais. Responde só o que foi perguntado, em frase curta, e depois fica em silêncio. O silêncio incomoda mais ele do que você.
-     카이우: 규칙 둘, 웃으며 묻는 사람이 제일 위험해. 긴장이 풀려서 필요 이상으로 답하게 되거든. 물은 것만 짧은 문장으로 답하고 입을 다물어. 침묵은 네가 아니라 그가 더 불편해해.
+     카이우: 규칙 둘, 웃으며 묻는 사람이 제일 위험해요. 긴장이 풀려서 필요 이상으로 답하게 되거든요. 물은 것만 짧은 문장으로 답하고 입을 다물어요. 침묵은 당신이 아니라 그가 더 불편해해요.
 
 028. TADEU: Regra três, eu aposto: nunca mentir sobre o que ele pode conferir.
-     타데우: 규칙 셋은 내가 맞혀 볼게. 그가 확인할 수 있는 건 절대 거짓말하지 않는다.
+     타데우: 규칙 셋은 제가 맞혀 볼게요. 그가 확인할 수 있는 건 절대 거짓말하지 않는다.
 
 029. KAIO: Exatamente. Se ele pergunta onde você nasceu, você diz Recife. Se pergunta a empresa, você diz a verdade que a gente combinou, e a ficção só entra onde ele não tem como checar. E regra quatro: nunca assinar nem aceitar nada, nem cartão, nem convite, nem um cafezinho que ele pague.
-     카이우: 맞아. 어디서 태어났냐고 하면 헤시피라고 해. 회사를 물으면 우리가 합의한 사실만 말하고, 허구는 그가 확인할 수 없는 곳에만 넣어. 그리고 규칙 넷, 서명도 받지 말고 아무것도 받지 마. 명함도 초대도 그가 사는 커피 한 잔도.
+     카이우: 맞아요. 어디서 태어났냐고 하면 헤시피라고 해요. 회사를 물으면 우리가 합의한 사실만 말하고, 허구는 그가 확인할 수 없는 곳에만 넣어요. 그리고 규칙 넷, 서명도 받지 말고 아무것도 받지 말아요. 명함도 초대도 그가 사는 커피 한 잔도요.
 
 030. TADEU: Até o cafezinho? Isso eu acho cruel, ainda mais com este calor. Mas tá. E se ele me ameaçar com jeito de elogio, tipo "seria uma pena se alguma coisa acontecesse com a sua carreira"?
-     타데우: 커피도? 이 더위에 너무하다. 하지만 알았어. 그리고 칭찬처럼 위협하면? "당신 경력에 뭔가 생기면 아쉬울 텐데요" 같은 거.
+     타데우: 커피도요? 이 더위에 너무하네요. 하지만 알겠어요. 그리고 칭찬처럼 위협하면요? "당신 경력에 뭔가 생기면 아쉬울 텐데요" 같은 거요.
 
 031. KAIO: Você não rebate e não discute. Você diz: "Eu entendo, doutor, e vou passar sua mensagem pra minha chefe." Frase neutra, ele não ganha nada, e a Helena fica sabendo o que foi dito, palavra por palavra.
-     카이우: 반박도 토론도 하지 마. "이해합니다, 박사님, 제 상관에게 말씀 전하겠습니다"라고 해. 중립적인 문장이라 그는 얻을 게 없고, 엘레나는 오간 말을 한 마디도 안 빼고 알게 돼.
+     카이우: 반박도 토론도 하지 말아요. "이해합니다, 박사님, 제 상관에게 말씀 전하겠습니다"라고 해요. 중립적인 문장이라 그는 얻을 게 없고, 엘레나는 오간 말을 한 마디도 안 빼고 알게 돼요.
 
 032. TADEU: Agora um teste. Eu faço o Anselmo, você faz o Tadeu. "Doutor, o senhor veio ao Amazonas só pra passear, não é? Eu conheço um lugar ótimo pra pescar tucunaré, mas só pra gente que tem tempo."
-     타데우: 이제 시험이야. 내가 안셀무를 할 테니 넌 타데우를 해. "박사님은 아마존에 관광하러만 오신 거죠? 투쿠나레 낚시 좋은 데를 아는데 시간 있는 분들만 갈 수 있어요."
+     타데우: 이제 시험이에요. 제가 안셀무를 할 테니 카이우가 타데우를 해요. "박사님은 아마존에 관광하러만 오신 거죠? 투쿠나레 낚시 좋은 데를 아는데 시간 있는 분들만 갈 수 있어요."
 
 033. KAIO: Boa, mas tá fácil demais. Eu respondo: "Eu adoro pescar, doutor, mas hoje só estou de passagem. Quem cuida da agenda é a minha chefe." Curto, simpático e sem nenhuma informação.
-     카이우: 좋아, 하지만 너무 쉬워. 난 이렇게 답할게. "낚시를 좋아하지만 오늘은 지나가는 길이에요, 박사님. 일정은 제 상관이 관리해요." 짧고 상냥하고 정보는 하나도 없어.
+     카이우: 좋아요, 하지만 너무 쉬워요. 전 이렇게 답할게요. "낚시를 좋아하지만 오늘은 지나가는 길이에요, 박사님. 일정은 제 상관이 관리해요." 짧고 상냥하고 정보는 하나도 없죠.
 
 034. TADEU: Agora a pergunta sacana: "E a doutora Vera, ela também gosta de rio? Ouvi dizer que ela é de São Luís, uma mulher muito inteligente com números."
-     타데우: 이제 얄미운 질문이야. "베라 박사님도 강을 좋아하시나요? 상루이스 분이고 숫자에 아주 밝은 분이라고 들었어요."
+     타데우: 이제 얄미운 질문이에요. "베라 박사님도 강을 좋아하시나요? 상루이스 분이고 숫자에 아주 밝은 분이라고 들었어요."
 
 035. KAIO: Aí a campainha toca na minha cabeça. Ele já sabe o nome dela, então eu não nego, mas também não confirmo nada. "Não conheço a vida pessoal dos meus colegas, doutor. Eu só sei que ela é muito boa no que faz." Verdade, curto, e a porta fecha.
-     카이우: 거기서 머릿속에 종이 울리지. 그는 이미 이름을 알아서 부정하진 않되 아무것도 확인해 주지 않아. "동료들의 사생활은 몰라요, 박사님. 일을 아주 잘한다는 것만 알아요." 사실이고 짧고, 문이 닫혀.
+     카이우: 거기서 머릿속에 종이 울려요. 그는 이미 이름을 알아서 부정하진 않되 아무것도 확인해 주지 않아요. "동료들의 사생활은 몰라요, 박사님. 일을 아주 잘한다는 것만 알아요." 사실이고 짧고, 문이 닫혀요.
 
 036. TADEU: Gostei. É estranho, mas essa conversa me deu mais segurança do que o curso inteiro. E o rapaz de camisa cinza? A gente vai deixar ele andando atrás de nós?
-     타데우: 마음에 들어. 이상하지만 이 대화가 코스 전체보다 더 자신감을 줬어. 회색 셔츠 청년은? 우리 뒤를 걷게 그냥 둘 거야?
+     타데우: 마음에 들어요. 이상하지만 이 대화가 코스 전체보다 더 자신감을 줬어요. 회색 셔츠 청년은요? 우리 뒤를 걷게 그냥 둘 거예요?
 
 037. KAIO: Vamos. Não vou dar bola nem mostrar pressa, e voltamos pro hotel pelo caminho mais comprido. Eu quero saber quem encontra esse rapaz depois, e com a cabeça preparada, que o Anselmo, se vier, vem hoje.
-     카이우: 그래. 신경 쓰지도 서두르지도 않고 가장 먼 길로 호텔에 돌아가자. 이 청년을 나중에 누가 만나는지 알고 싶고, 머리는 준비해 두자. 안셀무가 온다면 오늘 올 거야.
+     카이우: 그래요. 신경 쓰지도 서두르지도 않고 가장 먼 길로 호텔에 돌아가요. 이 청년을 나중에 누가 만나는지 알고 싶고, 머리는 준비해 두죠. 안셀무가 온다면 오늘 올 거예요.
 
 ### 장면 4 — 호텔 방 (베라 합류와 선박 서류 점검)
 
@@ -175,18 +175,18 @@
      카이우: 아니면 금속이 아닐 수도 있어요. 나무는 무겁고 철물 상자 밑에 잘 숨겨지고, 여기 마나우스에선 나무가 아무도 안 보는 것처럼 강으로 나가죠.
 
 048. VERA: É o que eu suspeito. Marlene já assinou o pedido de vistoria, e a PF vai estar no cais na hora da atracação. Mas a vistoria só é válida se a gente demonstrar causa provável com os números que eu levantei.
-     베라: 제가 의심하는 게 그거예요. 마를레니 검사가 검사 요청서에 서명했고 접안 시각에 연방경찰이 부두에 있을 거예요. 하지만 제가 뽑은 숫자로 상당한 이유를 입증해야 검사가 유효해요.
+     베라: 제가 의심하는 게 그거예요. 마를레니 검사가 선박 수색 요청서에 서명했고 접안 시각에 연방경찰이 부두에 있을 거예요. 하지만 제가 뽑은 숫자로 상당한 이유를 입증해야 수색이 유효해요.
 
 049. TADEU: Então eu preparo a planilha com o calado, o consumo da bomba e as datas, e mando criptografada para a doutora Marlene. Fica pronto até a meia-noite, vocês vão ver.
      타데우: 그럼 흘수와 펌프 소비량과 날짜로 표를 만들어 마를레니 검사에게 암호화해서 보낼게요. 자정까지 준비돼요, 보세요.
 
 050. KAIO: Ótimo. E, Tadeu, descobre também quem é o rapaz cinza. Eu quero a foto, o carro, e se possível a rede de contatos que sustenta o rapaz.
-     카이우: 좋아. 타데우, 회색 청년이 누군지도 알아봐. 사진, 차, 가능하면 그를 지탱하는 연락망까지 원해.
+     카이우: 좋아요. 타데우, 회색 청년이 누군지도 알아봐요. 사진, 차, 가능하면 그를 지탱하는 연락망까지 원해요.
 
 ### 장면 5 — 호텔 바와 안셀무의 초대 (협상과 압박)
 
 051. ANSELMO: Doutor Kaio? Que prazer! Eu soube que o senhor estava em Manaus e não pude deixar de vir cumprimentar pessoalmente. Anselmo Pires, a seu dispor. Posso me sentar?
-     안셀무: 카이우 박사님? 반갑습니다! 마나우스에 계신다고 들었고 직접 인사드리지 않을 수 없었어요. 안셀무 피리스입니다. 앉아도 될까요?
+     안셀무: 카이우 박사님? 반갑습니다! 마나우스에 계신다고 들었고 직접 인사드리지 않을 수 없었어요. 안셀무 피르스입니다. 앉아도 될까요?
 
 052. KAIO: Claro, doutor Anselmo, o mundo é pequeno. Eu estava justamente tomando um suco, e não sabia que o senhor frequentava esse hotel. Como o senhor me reconheceu?
      카이우: 물론이죠, 안셀무 박사님, 세상 참 좁네요. 마침 주스를 마시던 참이었고 박사님이 이 호텔에 다니시는 줄은 몰랐어요. 어떻게 저를 알아보셨죠?
@@ -265,8 +265,8 @@
 076. HELENA: Só quando eu mandar, Kaio. Imprensa antes da hora estraga caso bom. Primeiro a folha, depois a manchete.
      엘레나: 내가 지시할 때만요, 카이우. 시기 이른 언론 노출은 좋은 사건을 망쳐요. 먼저 장, 그다음 머리기사예요.
 
-077. VERA: Doutora Helena, tem outra coisa. O Cássio me ligou hoje, e a voz dele estava estranha. A esposa dele recebeu uma ligação de um número desconhecido que desligou sem falar nada.
-     베라: 엘레나 박사님, 또 있어요. 오늘 카시우가 전화했는데 목소리가 이상했어요. 그의 아내가 모르는 번호에서 전화를 받았는데 말없이 끊었대요.
+077. VERA: Helena, tem outra coisa. O Cássio me ligou hoje, e a voz dele estava estranha. A esposa dele recebeu uma ligação de um número desconhecido que desligou sem falar nada.
+     베라: 엘레나, 또 있어요. 오늘 카시우가 전화했는데 목소리가 이상했어요. 그의 아내가 모르는 번호에서 전화를 받았는데 말없이 끊었대요.
 
 078. HELENA: Isso é intimidação de aviso. Ela não deve ficar sozinha. Tadeu, manda duas pessoas da regional de Imperatriz para ficar com a família dele, discretamente, e sem uniforme.
      엘레나: 경고성 협박이에요. 아내를 혼자 두면 안 돼요. 타데우, 임페라트리스 지부에서 두 명을 보내 가족 곁에 눈에 띄지 않게, 제복 없이 있게 해요.
@@ -274,8 +274,8 @@
 079. TADEU: Já mandei, chefe. Chegam amanhã de manhã. Em compensação, dona Vera, o planilhão tá pronto, e eu já enviei para a doutora Marlene às onze e quarenta.
      타데우: 이미 보냈어요, 팀장님. 내일 아침 도착해요. 대신 베라 박사님, 큰 표가 준비돼서 11시 40분에 마를레니 검사에게 보냈어요.
 
-080. VERA: Obrigada, Tadeu. Eu tenho uma notícia boa, que veio da procuradora. O juiz já assinou a ordem, e a vistoria no Estrela Boreal acontece amanhã, na atracação.
-     베라: 고마워요, 타데우. 검사에게서 온 좋은 소식이 있어요. 판사가 이미 명령서에 서명했고 에스트렐라 보레알 검사는 내일 접안 때 해요.
+080. VERA: Obrigada, Tadeu. Eu tenho uma notícia boa, que veio da promotora. O juiz já assinou a ordem, e a vistoria no Estrela Boreal acontece amanhã, na atracação.
+     베라: 고마워요, 타데우. 검사님에게서 온 좋은 소식이 있어요. 판사가 이미 명령서에 서명했고 에스트렐라 보레알 수색은 내일 접안 때 해요.
 
 081. KAIO: Amanhã? Mas o navio só chegava na quinta. Tadeu, você disse quinta de manhã, e hoje é terça.
      카이우: 내일이요? 배는 목요일에 도착한다고 했잖아요. 타데우, 목요일 아침이라고 했고 오늘은 화요일인데요.
@@ -325,7 +325,7 @@
      안셀무: 검사님, 선장이 긴장했으니 제가 답하겠습니다. 저는 용선 회사 이사이고 화물이 선의로 계약됐고 서류도 정리되어 있다고 단언합니다.
 
 096. MARLENE: Doutor Anselmo Pires? O senhor veio ao porto exatamente no dia da vistoria? Que coincidência, e que bom, porque assim eu poupo uma intimação. Apresente a documentação, por favor.
-     마를레니: 안셀무 피리스 박사님? 검사 날에 정확히 항구에 오셨네요? 우연이군요, 좋습니다, 소환장을 아낄 수 있겠어요. 서류를 제시하세요.
+     마를레니: 안셀무 피르스 박사님? 수색 날에 정확히 항구에 오셨네요? 우연이군요, 좋습니다, 소환장을 아낄 수 있겠어요. 서류를 제시하세요.
 
 097. ANSELMO: Está no escritório, doutora. Eu mando buscar, e às quatro horas o senhor... quer dizer, a senhora tem tudo na mesa. Só peço calma, a empresa tem advogados.
      안셀무: 사무실에 있습니다, 검사님. 가져오게 하겠고 4시에 검사님께서 모두 책상에 받으실 겁니다. 침착해 주시길 바랄 뿐이며 회사엔 변호사들이 있습니다.
@@ -342,25 +342,25 @@
      제네지우: 저는 명령에 따를 뿐이에요. 금고는 회사 것이고 조합 번호는 모릅니다. 안셀무 씨가 갖고 있는데 지난달 그분이 이 금고를 설치하게 했어요.
 
 101. KAIO: Entendi, e eu agradeço a franqueza, capitão. O senhor não vai pagar o pato por uma coisa que não decidiu, e eu vou lembrar disso na hora do depoimento.
-     카이우: 알겠습니다, 솔직함에 감사드려요, 선장님. 결정하지 않은 일로 대가를 치르지 않게 하고 진술 때 그걸 기억하겠습니다.
+     카이우: 알겠습니다, 솔직함에 감사드려요, 선장님. 결정하지 않은 일로 대가를 치르시지 않게 하겠고, 진술 때 그걸 기억하겠습니다.
 
 102. TADEU: Chefe, me dá dois minutos com o cofre que eu abro. Esse modelo é de fabricante nacional, com teclado numérico simples. Já abri um parecido na faculdade e quase fui expulso.
      타데우: 팀장님, 2분만 주시면 열게요. 이 모델은 국산 제조사의 단순 숫자 키패드예요. 대학 때 비슷한 걸 열었다가 거의 퇴학당할 뻔했어요.
 
 103. KAIO: Tadeu, se a doutora Marlene permitir, abre. A gente documenta cada passo, e o capitão fica de testemunha. Pode ir.
-     카이우: 타데우, 마를레니 검사가 허락하면 열어. 단계마다 기록하고 선장이 증인이 돼. 가.
+     카이우: 타데우, 마를레니 검사님이 허락하면 열어요. 단계마다 기록하고 선장이 증인이 돼요. 가요.
 
 104. TADEU: Abri! Olha só o que tem aqui dentro: dinheiro vivo em euro e em real, três celulares embrulhados em papel alumínio, um passaporte de nome desconhecido e uma pasta de papelão com um código na capa: RJ quarenta e sete.
      타데우: 열었어요! 안에 뭐가 있는지 봐요. 유로와 헤알 현금, 은박지에 싼 휴대폰 세 대, 모르는 이름의 여권, 그리고 표지에 RJ 47이라는 코드가 있는 종이 폴더요.
 
 105. VERA: Rio de Janeiro, quarenta e sete. Kaio, é a nota que o Cássio mostrou sem assinatura. Não pode ser coincidência, e eu quero abrir essa pasta com a doutora Marlene presente.
-     베라: 리우 데 자네이루, 47. 카이우, 카시우가 서명 없이 보여 준 그 송장이에요. 우연일 수 없고 마를레니 검사가 있는 데서 이 폴더를 열고 싶어요.
+     베라: 리우데자네이루, 47. 카이우, 카시우가 서명 없이 보여 준 그 송장이에요. 우연일 수 없고 마를레니 검사가 있는 데서 이 폴더를 열고 싶어요.
 
 106. MARLENE: Podem abrir. Fotografem antes, e eu mesma assino o termo de apreensão. Doutora Vera, leia o que está escrito, devagar, e em voz alta, para o gravador.
      마를레니: 열어도 됩니다. 먼저 촬영하고 압수 조서는 제가 직접 서명하죠. 베라 박사님, 적힌 걸 천천히 소리 내어 읽어 주세요, 녹음기를 위해서요.
 
 107. VERA: "Cópia de segurança, fatura quarenta e sete. Original em custódia no Cartório do Quinto Ofício, Rio de Janeiro. Retirada somente por portador autorizado, mediante senha." E tem um recibo carimbado do cartório.
-     베라: "보관용 사본, 송장 47. 원본은 리우 데 자네이루 제5공증소에 보관 중. 승인된 소지자가 비밀번호로만 인출 가능." 그리고 공증소 도장이 찍힌 영수증이 있어요.
+     베라: "보관용 사본, 송장 47. 원본은 리우데자네이루 제5공증소에 보관 중. 승인된 소지자가 비밀번호로만 인출 가능." 그리고 공증소 도장이 찍힌 영수증이 있어요.
 
 108. KAIO: Então a gente sabe onde está o original. Mas a senha, a pasta não tem, e quem a tem não vai entregar de bom grado. A pergunta agora é como chegar lá antes dele.
      카이우: 그럼 원본이 어디 있는지는 알아요. 하지만 비밀번호는 폴더에 없고 가진 사람은 순순히 내놓지 않을 거예요. 이제 문제는 그보다 먼저 거기 가는 방법이죠.
@@ -412,7 +412,7 @@
 ### 장면 10 — 호텔 방 (밤늦은 마무리: 카시우의 전화와 훅)
 
 123. CÁSSIO: Doutor Kaio, desculpe ligar nesta hora. Eu estou na casa da minha irmã, em Barra do Corda, e achei melhor falar com o senhor de uma vez. Ligaram de novo para a minha esposa.
-     카시우: 카이우 박사님, 이 시간에 전화해서 죄송합니다. 바하 두 코르다 누이 집에 있는데 바로 말씀드리는 게 낫겠어요. 아내에게 또 전화가 왔어요.
+     카시우: 카이우 박사님, 이 시간에 전화해서 죄송합니다. 바하 두 코르다 누나 집에 있는데 바로 말씀드리는 게 낫겠어요. 아내에게 또 전화가 왔어요.
 
 124. KAIO: Cássio, respira. Os dois rapazes da regional já chegaram, e a Vera te encontra amanhã. O que a pessoa disse dessa vez?
      카이우: 카시우, 숨 쉬세요. 지부 직원 둘이 이미 도착했고 베라가 내일 만나요. 이번에는 상대가 뭐라고 했어요?
@@ -427,7 +427,7 @@
      카시우: 박사님을 믿지만 무서워요. 47번 장이 있다는 걸 아는 사람은 내가 그걸 보여 준 것도 알고 그 방에는 세 사람뿐이었어요.
 
 128. KAIO: Três pessoas: o senhor, a doutora Vera e eu. E eu sei que nem a Vera nem eu falamos com ninguém. Então alguém no banco, ou no carro cinza, viu o senhor entregar o extrato.
-     카이우: 세 사람, 당신과 베라 박사와 나. 베라도 나도 아무에게 말하지 않았다는 걸 알아요. 그럼 은행이나 회색 차의 누군가가 당신이 내역서를 넘기는 걸 본 거예요.
+     카이우: 세 사람, 당신과 베라 박사님과 저. 베라 박사님도 저도 아무에게 말하지 않았다는 걸 알아요. 그럼 은행이나 회색 차의 누군가가 당신이 내역서를 넘기는 걸 본 거예요.
 
 129. HELENA: Kaio, desliga com ele e vem para a minha linha. Cássio, o senhor fez a coisa certa, e a gente cuida do senhor. Agora descanse. O resto, amanhã de manhã, no Rio.
      엘레나: 카이우, 그와 끊고 제 회선으로 와요. 카시우 씨, 올바른 일을 하셨고 우리가 돌볼 겁니다. 이제 쉬세요. 나머지는 내일 아침 리우에서요.

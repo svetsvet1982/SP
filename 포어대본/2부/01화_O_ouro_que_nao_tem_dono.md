@@ -66,8 +66,8 @@
 014. HELENA: É isso mesmo. Esse trem se chama esquentar o ouro. E quem esquenta, em geral, é uma casa de câmbio que compra o metal e emite o papel. Tadeu, mostre o nome da casa.
      엘레나: 바로 그거예요. 그걸 '금 세탁하기'라고 부릅니다. 보통 금을 사들이고 서류를 발급하는 환전소가 그 일을 해요. 타데우, 그 환전소 이름을 보여 줘요.
 
-015. TADEU: Aqui está. Câmbio e Ouro Gomes, em Santarém. O dono é o seu Wanderlei Gomes, cinquenta e nove anos, muito simpático, vai à missa, patrocina time de futebol de bairro e dá cesta básica no Natal.
-     타데우: 여기 있습니다. 산타렝의 '고메스 환전·금 거래소'. 주인은 완데를레이 고메스 씨, 쉰아홉 살, 아주 상냥하고, 미사에 다니고, 동네 축구팀을 후원하고, 성탄절엔 식료품 바구니도 나눠 줍니다.
+015. TADEU: Aqui está. Câmbio Gomes e Filhos, em Santarém. O dono é o seu Wanderlei Gomes, cinquenta e nove anos, muito simpático, vai à missa, patrocina time de futebol de bairro e dá cesta básica no Natal.
+     타데우: 여기 있습니다. 산타렝의 환전소 '고메스 이 필류스'. 주인은 완데를레이 고메스 씨, 쉰아홉 살, 아주 상냥하고, 미사에 다니고, 동네 축구팀을 후원하고, 성탄절엔 식료품 바구니도 나눠 줍니다.
 
 016. KAIO: Gente boa demais para ser verdade. Quando o dono de um negócio desses é santo, eu fico de olho dobrado.
      카이우: 너무 좋은 사람이라 믿기 어렵네요. 이런 장사 주인이 성인군자면 저는 눈을 두 배로 뜨고 봅니다.
@@ -76,7 +76,7 @@
      엘레나: 저도 그렇게 생각했어요. 하지만 아직 증거는 아무것도 없어요, 카이우. 맞지 않는 숫자와 상냥한 남자뿐이에요. 사건이 아니라 냄새일 뿐입니다. 냄새가 서류가 되고, 서류가 증거가 되길 바랍니다.
 
 018. TADEU: E tem a segunda parte, que é a mais arretada. Posso mostrar o outro slide? É sobre os equipamentos que entram no porto de Manaus e saem de barco para o Tapajós.
-     타데우: 그리고 두 번째 부분이 있는데, 그게 제일 대박이에요. 다른 슬라이드 보여드릴까요? 마나우스 항구로 들어와 배로 타파조스로 나가는 장비에 대한 겁니다.
+     타데우: 그리고 두 번째 부분이 있는데, 그게 제일 대박이에요. 다른 슬라이드 보여 드릴까요? 마나우스 항구로 들어와 배로 타파조스로 나가는 장비에 대한 겁니다.
 
 019. HELENA: Pode mostrar, mas depois a gente respira. Eu preciso de café, senão eu viro uma onça. Alguém aí quer?
      엘레나: 보여 줘요, 하지만 그다음엔 숨 좀 돌립시다. 커피가 없으면 제가 맹수가 되거든요. 누구 마실 사람 있어요?
@@ -96,7 +96,7 @@
      엘레나: 그런데 왜 누가 숲 한복판에서 쓰려고 위성 모듈을 숨겨서 사죠? 그 장비는 금지품이 아니에요. 가게에서 살 수 있어요.
 
 024. TADEU: Boa pergunta, chefa. Se o equipamento fosse comprado na loja, deixaria nome, CPF e endereço. Nessa rota, o comprador não deixa nome nenhum. O garimpo ilegal quer internet no meio da floresta sem ninguém saber quem pagou a conta.
-     타데우: 좋은 질문이에요, 팀장님. 가게에서 샀다면 이름, 주민번호, 주소가 남겠죠. 이 경로에서는 구매자가 이름을 전혀 남기지 않습니다. 불법 채굴은 숲 한가운데서 인터넷을 쓰되 누가 요금을 냈는지 모르길 원해요.
+     타데우: 좋은 질문이에요, 팀장님. 가게에서 샀다면 이름, 납세자번호(CPF), 주소가 남겠죠. 이 경로에서는 구매자가 이름을 전혀 남기지 않습니다. 불법 채굴은 숲 한가운데서 인터넷을 쓰되 누가 요금을 냈는지 모르길 원해요.
 
 025. KAIO: Faz sentido. Com internet, o dono do garimpo vê o preço do ouro na hora, fala com o piloto, avisa se a fiscalização está chegando. Isso é logística de empresa grande, não de garimpeiro pobre.
      카이우: 말이 되네요. 인터넷이 있으면 채굴장 주인이 금값을 바로 보고, 조종사와 통화하고, 단속이 오면 알릴 수 있죠. 가난한 채굴꾼이 아니라 대기업의 물류예요.
@@ -149,13 +149,13 @@
      카이우: 저는 말할 가치가 있을 때 '카라카'라고 해요. 지금처럼요, 카라카, 지도에 채굴 지점 마흔셋. 그리고 네가 '오젠치'라고 하면 문장의 삼 분의 일만 알아듣고 나머진 찍어.
 
 041. TADEU: Chute bem, que seu time precisa de sorte. Domingo o Azulão perdeu de novo, né? Eu vi no jornal. Três a um em casa. Nem o Tijuca Atlético merece tanto sofrimento.
-     타데우: 잘 찍어요, 형네 팀은 운이 필요하니까. 일요일에 아주랑이 또 졌죠? 신문에서 봤어요. 홈에서 3대 1. 치주카 아틀레치쿠도 그렇게까지 고생할 이유는 없는데.
+     타데우: 잘 찍어요, 형네 팀은 운이 필요하니까. 일요일에 아줄랑이 또 졌죠? 신문에서 봤어요. 홈에서 3대 1. 치주카 아틀레치쿠도 그렇게까지 고생할 이유는 없는데.
 
 042. KAIO: Não me lembra disso agora, que eu tô almoçando. O técnico mexeu no time errado, o goleiro dormiu e o juiz inventou um pênalti. Torcer é um ato de fé, Tadeu, e fé a gente não explica.
      카이우: 지금 그 얘긴 하지 마, 밥 먹는 중이야. 감독이 엉뚱하게 선수를 바꿨고, 골키퍼는 졸았고, 심판은 페널티를 지어냈어. 응원은 믿음의 행위야, 타데우, 믿음은 설명이 안 돼.
 
 043. ORESTES: Posso me sentar com vocês, meus filhos? Eu ouvi a palavra fé e a palavra Azulão na mesma frase, e na minha idade isso me atrai como o cheiro de pão quente.
-     오레스치스: 얘들아, 같이 앉아도 되겠니? 한 문장에서 '믿음'과 '아주랑'이라는 말이 같이 들리던데, 내 나이에는 그게 갓 구운 빵 냄새처럼 끌리는구나.
+     오레스치스: 얘들아, 같이 앉아도 되겠니? 한 문장에서 '믿음'과 '아줄랑'이라는 말이 같이 들리던데, 내 나이에는 그게 갓 구운 빵 냄새처럼 끌리는구나.
 
 044. KAIO: Seu Orestes! Claro que pode, o senhor é sempre bem-vindo. Eu estava justamente reclamando do juiz, e o Tadeu estava me humilhando por causa do placar.
      카이우: 오레스치스 선배님! 물론이죠, 언제나 환영입니다. 마침 제가 심판을 욕하고 있었고 타데우는 점수 때문에 저를 놀리고 있었어요.
@@ -176,7 +176,7 @@
      오레스치스: 좋은 신분은 지어내는 게 아니라 기억하는 거란다, 얘야. 진실에 아주 가까운 단순한 거짓말, 새벽 세 시에 눈 감고도 생각 없이 말할 수 있는 거짓말. 이 조언을 간직해라.
 
 050. KAIO: Guardado. E agora, que tal a gente pedir a feijoada antes que o Tadeu coma o meu pão de queijo?
-     카이우: 간직하겠습니다. 이제 타데우가 제 빵 치즈를 먹어 치우기 전에 페이조아다 시킬까요?
+     카이우: 간직하겠습니다. 이제 타데우가 제 치즈빵을 먹어 치우기 전에 페이조아다 시킬까요?
 
 051. TADEU: Eu? Eu jamais! Quer dizer, eu só experimentei um pouquinho, para ver se estava bom. Foi controle de qualidade, é trabalho técnico.
      타데우: 제가요? 절대 아니에요! 그러니까, 괜찮은지 보려고 아주 조금 맛본 거예요. 품질 관리였어요, 기술 업무라고요.
@@ -186,7 +186,7 @@
 052. DONA NEIDE: Alô, meu filho! Você comeu? Eu liguei agora porque a Dona Zélia disse que viu no jornal que Brasília está com um tempo seco horrível, e eu fiquei preocupada com a sua garganta.
      네이지 부인: 여보세요, 얘야! 밥은 먹었니? 조엘리아 아주머니가 신문에서 봤는데 브라질리아 날씨가 끔찍하게 건조하다고 해서, 네 목이 걱정돼서 지금 전화했어.
 
-053. KAIO: Oi, mãe. Comi, sim, feijoada com couve e laranja, igualzinho o seu. Minha garganta tá ótima, e eu bebo água o dia inteiro. A senhora pode ficar tranquila.
+053. KAIO: Oi, mãe. Comi, sim, feijoada com couve e laranja, igualzinho ao seu. Minha garganta tá ótima, e eu bebo água o dia inteiro. A senhora pode ficar tranquila.
      카이우: 안녕, 엄마. 먹었어요, 엄마 것처럼 케일 넣은 페이조아다에 오렌지까지요. 목은 아주 괜찮고 하루 종일 물 마셔요. 걱정 마세요.
 
 054. DONA NEIDE: Eu fico tranquila quando você me conta, Kaio. E o jogo de domingo? Seu pai, que Deus o tenha, ia dizer que o técnico precisa de um terço e de um padre. Eu rezei duas ave-marias, e mesmo assim perdemos.
@@ -214,7 +214,7 @@
      카이우: 파라예요, 엄마. 하지만 큰 도시에서 에어컨 있는 호텔에 있을 거예요. 잘 먹고 매일 전화한다고 약속해요, 알겠죠?
 
 062. DONA NEIDE: Então tá. Leva um casaco, que o ar-condicionado de hotel dá dor de garganta. E reza um pouquinho, meu filho, nem que seja no ônibus. Eu rezo por você todo dia, e de graça, ouviu?
-     네이지 부인: 그래, 알았다. 호텔 에어컨은 목이 아프니 겉옷을 가져가라. 그리고 조금은 기도하렴, 버스에서라도. 난 매일 널 위해 기도한단다, 공짜로, 알겠니?
+     네이지 부인: 그래, 알았다. 호텔 에어컨은 목을 아프게 하니 겉옷을 가져가라. 그리고 조금은 기도하렴, 버스에서라도. 난 매일 널 위해 기도한단다, 공짜로, 알겠니?
 
 063. KAIO: Ouvi, mãe. Eu agradeço, de coração. Um beijo, e dá um abraço na Dona Zélia pela notícia do tempo seco.
      카이우: 들었어요, 엄마. 진심으로 고마워요. 뽀뽀 보내요, 그리고 건조한 날씨 소식 전해 준 조엘리아 아주머니께 안부 전해 주세요.
@@ -225,12 +225,12 @@
      엘레나: 좋아요, 카이우, 앉아요. 당신의 신분을 만들어 봅시다. 첫째 규칙, 가능한 한 진실을 많이 써요. 큰 거짓말은 기억을 지치게 하고, 지친 기억은 가장 나쁜 순간에 틀립니다.
 
 065. KAIO: Entendi. Então eu continuo carioca, continuo torcedor do Azulão e continuo casado. Só muda o nome do emprego e o motivo da viagem. É isso?
-     카이우: 알겠습니다. 그럼 저는 계속 카리오카고, 아주랑 팬이고, 기혼이고요. 직업 이름과 출장 이유만 바뀌는 거죠?
+     카이우: 알겠습니다. 그럼 저는 계속 카리오카고, 아줄랑 팬이고, 기혼이고요. 직업 이름과 출장 이유만 바뀌는 거죠?
 
 066. HELENA: Quase isso. A esposa fica de fora, por segurança dela. Você será solteiro, divorciado ou noivo, escolha o que combina com o seu jeito. O resto, sim, é seu. Nome: Caio Medeiros. Muda uma letra, o corpo se acostuma.
      엘레나: 거의 맞아요. 아내는 안전을 위해 빠집니다. 독신이든 이혼이든 약혼이든, 당신 성격에 맞는 걸 고르세요. 나머지는 그대로예요. 이름은 카이우 메데이루스. 글자 하나만 바꾸면 몸이 금방 익숙해집니다.
 
-067. KAIO: Caio Medeiros, consultor de logística para mineradoras. Eu ajudo empresas a comprar e transportar equipamento no Norte. Chego a Belém e a Santarém para fazer cotação e estudar rotas.
+067. KAIO: Caio Medeiros, consultor de logística para mineradoras. Eu ajudo empresas a comprar e transportar equipamento no Norte. Viajo a Belém e a Santarém para fazer cotação e estudar rotas.
      카이우: 카이우 메데이루스, 광산 회사 물류 컨설턴트. 북부에서 장비 구매와 운송을 도와주는 사람. 벨렝과 산타렝에 가서 견적을 내고 운송 경로를 조사합니다.
 
 068. HELENA: Boa. Por que essa profissão e não outra? Pense na resposta, Kaio. Uma lenda boa explica o motivo da viagem e o motivo das perguntas, e as duas coisas precisam combinar.
@@ -299,7 +299,7 @@
      카이우: 나보다 나를 더 잘 아네. 파라야, 거의 일주일, 어쩌면 더. 하지만 괜찮은 호텔에 묵고, 맹세하는데 매일 전화할게.
 
 089. ÍCARO: Opa, chegou o cunhado herói! Cheguei mais cedo para ajudar a Luíza na cozinha, mas, na verdade, eu só provei o molho. Está bom, hein? Ela colocou mais pimenta do que o normal.
-     이카루: 오, 영웅 매형이 오셨네! 루이자 부엌 돕는다고 일찍 왔는데 사실 소스만 맛봤어. 맛있어, 응? 평소보다 고추를 더 넣었더라.
+     이카루: 오, 영웅 매형이 오셨네요! 루이자 부엌 돕는다고 일찍 왔는데 사실 소스만 맛봤어요. 맛있어요, 그쵸? 평소보다 고추를 더 넣었더라고요.
 
 090. LUÍZA: Você chegou mais cedo porque a sua geladeira está vazia, Ícaro. Não tente me enganar, eu sou professora de história e sei quando alguém está inventando uma desculpa.
      루이자: 네 냉장고가 비어서 일찍 온 거잖아, 이카루. 속이려 하지 마, 나 역사 선생이라 누가 핑계 대는지 안다고.
@@ -317,7 +317,7 @@
      루이자: 세상에, 저녁 식탁에서 일 얘기를 해요? 오늘은 생선이랑 바나나 튀김을 했고 우리 집 규칙은 가벼운 대화예요. 예를 들어 축구.
 
 095. ÍCARO: Ai, futebol é pior ainda. O Kaio ainda está de luto pelo Azulão. Eu torço para o time do bairro e fico mais calmo, porque a gente perde há tanto tempo que já virou tradição.
-     이카루: 아, 축구는 더 나빠요. 매형은 아직 아주랑 때문에 상중이잖아요. 저는 동네 팀을 응원해서 마음이 편해요, 너무 오래 져서 전통이 됐거든요.
+     이카루: 아, 축구는 더 나빠요. 매형은 아직 아줄랑 때문에 상중이잖아요. 저는 동네 팀을 응원해서 마음이 편해요, 너무 오래 져서 전통이 됐거든요.
 
 096. KAIO: Respeita o meu luto, cunhado. Tenho três anos de dor guardada na gaveta, e ainda assim eu vou ao estádio. Isso é amor ou é teimosia?
      카이우: 내 슬픔을 존중해 줘요, 처남. 3년치 아픔을 서랍에 넣어 두고도 경기장에 가요. 이게 사랑일까요, 고집일까요?
@@ -364,7 +364,7 @@
      카이우: 알겠습니다. 그럼 저는 경감님하고만 이야기하고, 서에서 아무도 제 진짜 이름을 모르게 하죠. 모두에게 저는 컨설턴트 카이우 메데이루스입니다.
 
 110. SIMONE: Combinado. Tem uma pessoa que eu quero que você conheça em Belém, o Capitão Beto. Ele é dono de um barco no rio, conhece cada curva e cada ilha. Foi meu informante por muitos anos e nunca me enganou.
-     시모니: 좋아요. 벨렝에서 만났으면 하는 사람이 있어요, 베투 선장. 강에서 배를 소유하고 굽이굽이 섬을 다 알아요. 오랫동안 제 정보원이었고 한 번도 속인 적이 없습니다.
+     시모니: 좋아요. 벨렝에서 만났으면 하는 사람이 있어요, 베투 선장. 강에 배를 한 척 갖고 있고 강의 굽이와 섬을 하나하나 다 알아요. 오랫동안 제 정보원이었고 한 번도 속인 적이 없습니다.
 
 111. HELENA: A senhora confia nele a ponto de colocar o meu agente num barco no meio do rio? Eu pergunto, porque a pessoa que confia demais é a que mais se machuca.
      엘레나: 그를 믿어서 제 요원을 강 한복판의 배에 태우겠다는 말씀인가요? 묻는 이유는, 너무 믿는 사람이 가장 많이 다치기 때문입니다.

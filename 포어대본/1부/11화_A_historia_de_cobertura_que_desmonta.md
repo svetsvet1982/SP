@@ -111,7 +111,7 @@
      카이우: 사투리 없는 리우 사람식 "미안해요"죠. 거울 앞에서 어머니 얼굴로 연습할게요, 어머니는 어떤 부딪침도 그냥 넘기지 않으시니까요.
 
 029. TADEU: Ha, ha, ha, a dona Neide como instrutora de brush pass. Ela ia exigir recibo do esbarrão. Agora segura essa pasta com a mão esquerda, e eu vou passar de lado. Tenta tirar o bilhete da minha mão sem eu perceber.
-     타데우: 하하하, 네이지 부인이 브러시 패스 교관이라니. 부딪침 영수증을 요구하실걸. 이제 이 서류철을 왼손으로 잡아, 내가 옆으로 지나갈게. 내가 모르게 내 손에서 쪽지를 빼내 봐.
+     타데우: 하하하, 네이지 여사님이 브러시 패스 교관이라니. 부딪침 영수증을 요구하실걸. 이제 이 서류철을 왼손으로 잡아, 내가 옆으로 지나갈게. 내가 눈치채지 못하게 내 손에서 쪽지를 빼내 봐.
 
 030. KAIO: Tentei, e a pasta caiu no chão. Eu pensei no bilhete e esqueci da pasta. Foi pior que perder um jogo do Tijuca.
      카이우: 해 봤는데 서류철이 바닥에 떨어졌어요. 쪽지만 생각하다 서류철을 잊었어요. 치주카 경기를 지는 것보다 나빴어요.
@@ -136,7 +136,7 @@
      카이우: 조심해요, 타데우, 웨이터가 국회의원 조카일 수도 있어요. 여기 브라질리아에선 누구나 중요한 사람의 친척이거나 적어도 그의 운전기사를 알아요.
 
 037. TADEU: Verdade, e o pior: todo mundo sabe de tudo, mas ninguém viu nada. Por falar nisso, você viu o jogo de ontem? O seu Azulão perdeu feio, visse?
-     타데우: 맞아요, 최악은 모두가 다 아는데 아무도 못 봤다는 거죠. 그 얘기가 나왔으니 말인데, 어제 경기 봤어요? 당신의 푸른 팀이 처참하게 졌어요, 알죠?
+     타데우: 맞아요, 최악은 모두가 다 아는데 아무도 못 봤다는 거죠. 그 얘기가 나왔으니 말인데, 어제 경기 봤어요? 당신의 아줄랑이 처참하게 졌어요, 알죠?
 
 038. KAIO: Nem me fala, a minha mãe me ligou às sete da manhã só para xingar o técnico. Ela disse que, se tivesse um terço na mão e uma chuteira no pé, jogava melhor que o time inteiro.
      카이우: 말도 마요, 엄마가 아침 일곱 시에 감독 욕하려고 전화했어요. 묵주를 손에 들고 축구화를 신으면 팀 전체보다 잘할 거라고 하셨어요.
@@ -177,7 +177,7 @@
      카이우: 아직 없어요, 검사님. 허가를 담당한 공무원에게 접근하고 있어요. 신중한 사람이라 조심조심 움직이고 있어요, 그가 도망치면 서류의 경로를 설명할 유일한 사람을 잃으니까요.
 
 050. MARLENE: Entendo, mas o tempo corre contra nós. A juíza que vai analisar o pedido de busca tem prazo, e eu só consigo segurar o processo por mais três semanas. Depois disso, o caso vai para outra mesa.
-     마를레니: 이해하지만 시간이 우리에게 불리해요. 수색 영장을 검토할 판사님에게 기한이 있고, 저는 소송을 앞으로 삼 주만 붙잡아 둘 수 있어요. 그 뒤에는 다른 책상으로 넘어가요.
+     마를레니: 이해하지만 시간이 우리에게 불리해요. 수색 영장을 검토할 판사님에게 기한이 있고, 저는 이 사건을 앞으로 삼 주만 붙잡아 둘 수 있어요. 그 뒤에는 다른 책상으로 넘어가요.
 
 051. KAIO: Três semanas é pouco, mas é possível. A gente vai marcar um encontro nos próximos dias. Posso pedir uma coisa, doutora? Que a senhora não fale com mais ninguém do seu gabinete sobre esse servidor.
      카이우: 삼 주는 짧지만 가능해요. 앞으로 며칠 안에 만남을 잡을 겁니다. 부탁 하나 해도 될까요, 검사님? 이 공무원에 대해 검사님 사무실의 다른 누구에게도 말하지 말아 주세요.
@@ -212,7 +212,7 @@
      루이자: 같은 거예요. 이번 주가 힘들다고 해서 만들었어요. 어디 갔는지 묻지 않아요, 내가 안 묻는 거 알잖아요, 하지만 당신 얼굴을 보면 멀리 다녀온 걸 알아요.
 
 061. KAIO: Foi longe e foi quente. Mas isso eu posso dizer: eu comi tambaqui, andei de avião pequeno e me perdi numa cidade enorme. O resto é segredo de repartição.
-     카이우: 멀었고 더웠어요. 하지만 이건 말할 수 있어요. 탐바키를 먹었고, 작은 비행기를 탔고, 큰 도시에서 길을 잃었어요. 나머지는 관청 비밀이에요.
+     카이우: 멀었고 더웠어. 하지만 이건 말할 수 있어. 탐바키를 먹었고, 작은 비행기를 탔고, 큰 도시에서 길을 잃었어. 나머지는 관청 비밀이야.
 
 062. ÍCARO: Segredo de repartição, hahaha. Cunhado, eu aposto que o segredo mais bem guardado do país é o horário do ônibus. Ninguém sabe, e todo mundo perde.
      이카루: 관청 비밀이라니, 하하하. 매형, 이 나라에서 가장 잘 지켜진 비밀은 버스 시간표일 거예요. 아무도 모르고 모두가 놓치죠.
@@ -230,10 +230,10 @@
      루이자: 자기계발서 문장 같지만 마음에 들어요. 조용히 말해요, 네이지 여사님이 전화하셔서 팀 선발 라인업에 대한 음성 메시지를 세 개 남기셨어요. 자기 전에 들으라고 하셨어요.
 
 067. ÍCARO: Dona Neide é a melhor técnica do Brasil. Ela devia ter o crachá do clube. Cunhado, se o Azulão perder de novo domingo, eu juro que arrumo uma camisa nova e vou com você ao estádio no Rio.
-     이카루: 네이지 여사님은 브라질 최고의 감독이세요. 클럽 출입증을 받아야 해요. 매형, 푸른 팀이 일요일에 또 지면 새 셔츠를 마련해서 리우 경기장에 같이 갈게요, 맹세해요.
+     이카루: 네이지 여사님은 브라질 최고의 감독이세요. 클럽 출입증을 받아야 해요. 매형, 아줄랑이 일요일에 또 지면 새 셔츠를 마련해서 리우 경기장에 같이 갈게요, 맹세해요.
 
 068. KAIO: Combinado. E você vai pagar o ingresso, que o Azulão já me custa caro em emoção. Agora vamos comer, que o estrogonofe esfria e a Luíza me olha com a cara de professora.
-     카이우: 좋아. 입장권은 네가 내야 해, 푸른 팀은 이미 감정적으로 내게 비싸거든. 이제 먹자, 스트로가노프가 식고 루이자가 선생님 얼굴로 쳐다봐.
+     카이우: 좋아. 입장권은 네가 내야 해, 아줄랑은 이미 감정적으로 내게 비싸거든. 이제 먹자, 스트로가노프가 식고 루이자가 선생님 얼굴로 쳐다봐.
 
 069. LUÍZA: A cara de professora tem bons motivos. Quem dá o primeiro prato é a dona da casa. Kaio, você pode abençoar a mesa, como a sua mãe gosta? Só uma frase curta, por favor.
      루이자: 선생님 얼굴에는 이유가 있어요. 첫 접시는 집주인이 담아요. 카이우, 어머니가 좋아하시는 대로 식탁을 위해 기도해 줄래요? 짧은 한마디만요.
@@ -301,7 +301,7 @@
      타데우: 입구 카메라로 봤는데 그는 매일 하는 사람처럼 지나갔어. 그런데 이상한 걸 봤어, 오후에 누군가 그가 일하는 부서의 부처 방문자 명단을 세 번 조회했어. 접속은 건물 안에서야.
 
 089. HELENA: Então alguém dentro do prédio está curioso com o seu Tião. Isso é bom e é ruim. Bom, porque o brush pass aguentou o dia. Ruim, porque ele ainda está sendo olhado, e quanto mais tempo ele fica, mais perigoso fica.
-     엘레나: 그럼 건물 안의 누군가가 티앙 씨에게 호기심이 있다는 거네요. 좋고도 나쁜 일이에요. 좋은 건 브러시 패스가 하루를 버텼다는 거고, 나쁜 건 그가 아직 지켜보이고 있고 오래 있을수록 위험하다는 거예요.
+     엘레나: 그럼 건물 안의 누군가가 티앙 씨에게 호기심이 있다는 거네요. 좋고도 나쁜 일이에요. 좋은 건 브러시 패스가 하루를 버텼다는 거고, 나쁜 건 그가 아직 감시받고 있고 오래 있을수록 위험하다는 거예요.
 
 090. KAIO: Eu acho que ele é do tipo pé no chão: confere tudo duas vezes. Se a gente tentar apressar, ele sente. Se a gente for devagar, ele fala. A pergunta é quanto tempo a gente tem.
      카이우: 그는 현실적인 사람이에요, 모든 걸 두 번 확인하죠. 서두르면 알아채고 천천히 하면 말해요. 문제는 시간이 얼마나 있느냐죠.
@@ -321,8 +321,8 @@
 095. KAIO: Eu não sabia que feijão e espionagem combinavam, mas pelo jeito combinam. Combinado, eu vou.
      카이우: 콩과 첩보가 어울리는지 몰랐는데 어울리나 보네요. 좋아요, 갈게요.
 
-096. HELENA: Falando em combinar, depois do jantar você me conta como foi o treino da noite, e eu quero ouvir a Luíza mencionada. Se ela souber de tudo, que seja pelo seu jeito, e não pelo carro cinza da porta.
-     엘레나: 말이 나왔으니, 저녁 먹고 나서 오늘 밤 훈련이 어땠는지 말해 주고 루이자 얘기도 듣고 싶어요. 그녀가 다 알게 된다면 현관 앞 회색 차가 아니라 당신의 말투로 알게 하세요.
+096. HELENA: Falando em combinar, depois do jantar você me conta como foi o treino da noite, e eu quero ouvir você falar da Luíza. Se ela vier a saber de tudo, que seja pelo seu jeito, e não pelo carro cinza da porta.
+     엘레나: 말이 나왔으니, 저녁 먹고 나서 오늘 밤 훈련이 어땠는지 말해 주고 루이자 얘기도 듣고 싶어요. 루이자가 다 알게 된다면 현관 앞 회색 차가 아니라 당신의 말투로 알게 하세요.
 
 ### 장면 8 — 브라질리아, ABIN 로비와 행정팀 사무실, 오후 5시 30분 (히타가 티앙 역할로 브러시 패스를 연습한다)
 
@@ -365,8 +365,8 @@
 109. RITA: Tá bom, a segunda esquina. Eu anoto na palma da mão, que o meu caderno some. E, se der tudo certo, o Kaio me paga um café.
      히타: 좋아요, 두 번째 모퉁이요. 손바닥에 적어 둘게요, 제 공책은 자꾸 사라지니까요. 그리고 다 잘되면 카이우가 커피를 사 주는 거예요.
 
-110. KAIO: Pago o café e um pão de queijo. Rita, você é a melhor ator coadjuvante que eu conheci. Amanhã eu faço o passe de verdade, e a senhora vai ter contribuído pra isso.
-     카이우: 커피와 치즈빵까지 살게요. 히타, 제가 아는 최고의 조연이에요. 내일 진짜 접촉을 하고 부인은 거기에 기여한 셈이 될 거예요.
+110. KAIO: Pago o café e um pão de queijo. Rita, você é a melhor atriz coadjuvante que eu conheci. Amanhã eu faço o passe de verdade, e a senhora vai ter contribuído pra isso.
+     카이우: 커피와 치즈빵까지 살게요. 히타, 제가 아는 최고의 조연이에요. 내일 진짜 접촉을 하고 히타 씨는 거기에 기여한 셈이 될 거예요.
 
 ### 장면 9 — 브라질리아, 카이우의 아파트 밖, 밤 10시 (귀가 중 이상한 차량과 어머니의 전화)
 111. NEIDE: Meu filho, você comeu? Eu acabei de ouvir no rádio que Brasília teve um temporal e o trânsito parou. Você está bem? Você está em casa? Eu sempre fico com o coração apertado quando chove aí.
@@ -416,8 +416,8 @@
 125. KAIO: Tem um carro estacionado na frente do prédio há três dias, e eu acredito que seja gente que está me vigiando por causa do meu trabalho. Eu não acho que corremos perigo imediato, mas vou pedir ajuda para mudar algumas rotinas.
      카이우: 건물 앞에 삼 일째 주차된 차가 있는데, 제 일 때문에 저를 감시하는 사람들이라고 생각해요. 즉각적인 위험은 없다고 보지만 몇 가지 일과를 바꾸도록 도움을 요청할 거예요.
 
-126. LUÍZA: Eu já tinha reparado, sabia? Um carro cinza, dois homens, sempre quietos. Achei que fosse segurança do prédio vizinho. Mas, ao pé da letra, eu não sou boba, Kaio. Eu fico quieta porque confio em você.
-     루이자: 이미 알아챘어요, 알아요? 회색 차, 남자 둘, 늘 조용히 있죠. 이웃 건물 경비인 줄 알았어요. 하지만 글자 그대로, 나는 바보가 아니에요, 카이우. 당신을 믿어서 조용히 있는 거예요.
+126. LUÍZA: Eu já tinha reparado, sabia? Um carro cinza, dois homens, sempre quietos. Achei que fosse segurança do prédio vizinho. Mas eu não levo tudo ao pé da letra, e também não sou boba, Kaio. Eu fico quieta porque confio em você.
+     루이자: 이미 알아챘어요, 알아요? 회색 차, 남자 둘, 늘 조용히 있죠. 이웃 건물 경비인 줄 알았어요. 하지만 나는 모든 걸 글자 그대로 받아들이지도 않고 바보도 아니에요, 카이우. 당신을 믿어서 조용히 있는 거예요.
 
 127. KAIO: Obrigado por confiar. Eu prometo que vou explicar tudo o que eu puder. A partir de amanhã, você vai sair pela garagem e pegar o ônibus do outro lado do quarteirão, e a gente combina um sinal.
      카이우: 믿어 줘서 고마워요. 말할 수 있는 건 전부 설명하겠다고 약속해요. 내일부터 당신은 주차장으로 나가서 블록 반대편에서 버스를 타고, 우리는 신호를 정해요.
@@ -432,7 +432,7 @@
      루이자: 그럼 슬프지 않은 비상용 노래는 당신이 골라요. 삼바라면 뭐든 받을게요, 당신 팀 응원가만 빼고요. 그건 나한테 빈맥을 일으켜요.
 
 131. KAIO: Combinado: "Mas que nada". Quem recebe essa música já sabe que é para sair de casa com calma, sem pânico. E agora vamos dormir, que a manhã vai ser longa.
-     카이우: 좋아요. '마스 키 나다'로 해요. 이 노래를 받으면 당황하지 않고 침착하게 집을 나서라는 뜻이에요. 이제 자요, 내일 아침이 길 거예요.
+     카이우: 좋아요. '마스 케 나다'로 해요. 이 노래를 받으면 당황하지 않고 침착하게 집을 나서라는 뜻이에요. 이제 자요, 내일 아침이 길 거예요.
 
 132. TIÃO: Boa noite, seu Kaio. Desculpe a hora, mas eu fiquei pensando na nossa conversa. Se o senhor puder, eu gostaria de ver o senhor de novo, num lugar mais reservado. Eu tenho uma coisa para mostrar, e estou com medo.
      티앙: 안녕하세요, 카이우 씨. 늦은 시간에 죄송하지만 우리 대화를 계속 생각했어요. 괜찮으시다면 더 조용한 곳에서 다시 뵙고 싶어요. 보여 드릴 게 있는데 무서워요.

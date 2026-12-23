@@ -27,11 +27,11 @@
      엘레나: 모두 좋은 아침이에요. 앉아요. 마르쿠스 벨로주가 새벽에 우리 메시지에 답했어요. 리우에서 일요일에, 공공장소에서 만나는 건 받아들이는데, 시간은 전날에야 정한다고 해요.
 
 
-002. KAIO: Domingo no Rio, e eu ainda por cima passo em casa de mãe. Já estou vendo a cena: eu com um enorme sorriso e uma sacola de feijoada que eu não pedi.
+002. KAIO: Domingo no Rio, e eu ainda por cima passo na casa da minha mãe. Já estou vendo a cena: eu com um enorme sorriso e uma sacola de feijoada que eu não pedi.
      카이우: 일요일 리우에, 게다가 엄마 집에도 들르게 되겠네요. 벌써 그림이 그려져요, 제가 큰 미소를 짓고 부탁하지도 않은 페이조아다 봉지를 들고 있는 모습이요.
 
 
-003. HELENA: Pelo menos a feijoada vai ser uma boa cobertura. Brincadeiras à parte, a regra é simples: ninguém chega perto do Marcos antes de a gente ter certeza de que ele não vem acompanhado, e que a gente também não.
+003. HELENA: Pelo menos a feijoada vai ser uma boa cobertura. Brincadeiras à parte, a regra é simples: ninguém chega perto do Marcos antes de a gente ter certeza de que ele não vem acompanhado, e de que a gente também não.
      엘레나: 적어도 페이조아다는 좋은 위장이 되겠네요. 농담은 그만하고 규칙은 간단해요. 마르쿠스가 혼자 오는지, 그리고 우리도 안 따라붙었는지 확신하기 전엔 아무도 그에게 접근하지 않아요.
 
 
@@ -48,7 +48,7 @@
 
 
 007. HELENA: Boa pergunta, e a resposta é: sim, é arriscado. Por isso a gente não vai fazer o encontro às cegas. A rota serve pra decidir se o encontro acontece, ou se o Kaio vira turista no Rio e volta pra casa com um chaveiro.
-     엘레나: 좋은 질문이고 답은 그래요, 위험해요. 그래서 눈 감고 만나지 않는 거예요. 경로는 만남을 할지 말지를 정하는 용도예요, 아니면 카이우는 리우 관광객이 되어 열쇠고리 하나 들고 돌아오는 거죠.
+     엘레나: 좋은 질문이고 답은 그래요, 위험해요. 그래서 눈 감고 만나지 않는 거예요. 경로는 만남을 할지 말지 정하는 용도예요. 안 하게 되면 카이우는 리우 관광객이 되어 열쇠고리 하나 들고 돌아오는 거죠.
 
 
 008. KAIO: Eu sempre quis um chaveiro do Cristo Redentor. Mas, falando sério, o objetivo da rota não é fugir de ninguém, é só descobrir se tem alguém. Se tiver, a gente muda o plano e ninguém sai ferido.
@@ -60,7 +60,7 @@
 
 
 010. TADEU: E o tempo não anda de graça, gente. A previsão é de chuva às quatro. Se chover, a gente adapta, mas se for chuva de verdade, eu não saio do ar-condicionado nem a pau.
-     타데우: 그리고 시간은 공짜로 안 가요, 여러분. 4시에 비 온다는 예보예요. 오면 적응하겠지만 진짜 큰비면 난 에어컨 밖으로 절대 안 나가.
+     타데우: 그리고 시간은 공짜로 안 가요, 여러분. 4시에 비 온다는 예보예요. 오면 적응하겠지만 진짜 큰비면 난 에어컨 밖으로 절대 안 나가요.
 
 
 011. BRUNO: Eu, como ex-policial, tenho um pedido: não me deixem só no carro, porque eu fico irritado de ficar parado. Me deixem andar também, que eu sou mais útil de pé.
@@ -93,7 +93,7 @@
 
 
 018. KAIO: É o que todo mundo acha, e é justamente o que não se faz. Quem olha pra trás o tempo todo parece espião de desenho animado, e o seguidor profissional só precisa ficar mais longe e esperar.
-     카이우: 다들 그렇게 생각하고 정확히 그게 하면 안 되는 거예요. 계속 뒤를 보는 사람은 만화 속 스파이처럼 보이고, 전문 미행자는 더 멀리 떨어져서 기다리기만 하면 되죠.
+     카이우: 다들 그렇게 생각하는데, 정확히 그게 하면 안 되는 거예요. 계속 뒤를 보는 사람은 만화 속 스파이처럼 보이고, 전문 미행자는 더 멀리 떨어져서 기다리기만 하면 되죠.
 
 
 019. JÚLIA: Então o segredo é parecer natural. Mas se tudo for natural demais, como é que você descobre alguma coisa? Eu fico meio confusa com essa contradição.
@@ -113,7 +113,7 @@
 
 
 023. JÚLIA: E se a pessoa estiver acompanhada de uma equipe? Num cenário real, não deve ser um homem só, atrás de você, com um chapéu e um jornal.
-     줄리아: 팀이 같이 있다면요? 실제 상황에선 모자 쓰고 신문 든 남자 한 명이 뒤따르진 않을 것 같아요.
+     줄리아: 미행하는 쪽이 팀이라면요? 실제 상황에선 모자 쓰고 신문 든 남자 한 명이 뒤따르진 않을 것 같아요.
 
 
 024. KAIO: Na vida real, é uma equipe de três a seis pessoas, com um carro e uma moto. Por isso a rota precisa ser comprida e variada. Um rosto que aparece em dois lugares diferentes pode ser coincidência. Em três, já é padrão.
@@ -231,7 +231,7 @@
 
 
 052. JÚLIA: Que bonito. Eu, que sou de uma família meio dividida, com um pai católico e uma mãe espírita, aprendi desde cedo que as duas mesas servem bolo, e que a gente não discute religião quando o bolo está quente.
-     줄리아: 정말 아름답네요. 저는 아버지가 가톨릭, 어머니가 심령술 신자인 약간 나뉜 가정 출신인데 두 식탁 다 케이크가 나오고 케이크가 따뜻할 땐 종교 얘기를 안 한다는 걸 어릴 때 배웠어요.
+     줄리아: 정말 아름답네요. 저는 아버지가 가톨릭, 어머니가 심령주의 신자인 약간 나뉜 가정 출신인데 두 식탁 다 케이크가 나오고 케이크가 따뜻할 땐 종교 얘기를 안 한다는 걸 어릴 때 배웠어요.
 
 
 053. TADEU: Sabedoria de mesa! Agora falando de assunto perigoso: Kaio, o seu Tijuca ganhou domingo, mas eu vi o gol de mão. Aquele gol foi tão fora da lei que o juiz devia ter pedido desculpas pro goleiro.
@@ -260,7 +260,7 @@
 
 ### 장면 5 — 시내 도보 구간, 금요일 오후 2시 30분 (줄리아가 직접 경로를 걷고 카이우·브루누가 미행팀 역할을 한다)
 059. KAIO: Bruno, você pega o lado direito da rua e eu o esquerdo. A Júlia sai do prédio às duas e meia, e a gente finge que está seguindo ela. Quem perder o alvo paga o cafezinho.
-     카이우: 브루누, 넌 길 오른쪽을 맡고 난 왼쪽을 맡을게. 줄리아가 2시 30분에 건물에서 나오면 우리는 미행하는 척해요. 대상을 놓치는 사람이 커피를 사는 거예요.
+     카이우: 브루누는 길 오른쪽을 맡고 나는 왼쪽을 맡을게요. 줄리아가 2시 30분에 건물에서 나오면 우리는 미행하는 척해요. 대상을 놓치는 사람이 커피를 사는 거예요.
 
 
 060. BRUNO: Pode deixar. Mas me explica uma coisa: se eu fizer o meu trabalho bem, ela não vai me ver. Como é que eu vou saber se ela está treinando de verdade, ou só andando por andar?
@@ -329,7 +329,7 @@
 
 
 076. BRUNO: Eu pisei na bola em um ponto. Quando a Júlia entrou no corredor da galeria, eu me aproximei demais e quase fiquei ao lado dela no elevador. Se fosse um alvo real, eu teria queimado a minha posição.
-     브루누: 한 지점에서 제가 실수했습니다. 줄리아가 상가 통로에 들어갔을 때 너무 가까이 가서 하마터면 엘리베이터에서 바로 옆에 설 뻔했어요. 실제 대상이었다면 제 위치를 태웠을 겁니다.
+     브루누: 한 지점에서 제가 실수했습니다. 줄리아가 상가 통로에 들어갔을 때 너무 가까이 가서 하마터면 엘리베이터에서 바로 옆에 설 뻔했어요. 실제 대상이었다면 제 위치가 노출됐을 겁니다.
 
 
 077. KAIO: Foi um erro de entusiasmo, e a gente corrige. Mas eu quero registrar uma coisa boa: você percebeu sozinho e se afastou antes que alguém mandasse. Isso vale mais que não errar.
@@ -349,7 +349,7 @@
 
 
 081. KAIO: E o que eu fiz de errado? Alguém aí viu algum erro meu? Eu fui muito bem, mas sempre tem uma coisa que escapa.
-     카이우: 그럼 제가 뭘 잘못했나요? 제 실수를 본 사람 있어요? 아주 잘 했지만 항상 하나는 빠져나가죠.
+     카이우: 그럼 제가 뭘 잘못했나요? 제 실수를 본 사람 있어요? 아주 잘했지만 항상 하나는 빠져나가죠.
 
 
 082. BRUNO: Honestamente, eu só vi um detalhe. No ônibus, você sentou do lado esquerdo e olhou pelo vidro direito. Quem conhece a rota ia perceber que você estava procurando alguém, e não olhando a paisagem.
@@ -373,11 +373,11 @@
 
 
 087. BRUNO: Antes de a gente descer pro carro, uma sugestão. Em vez de a gente voltar cada um pro seu canto, vamos dar uma volta pelo parque e repassar o relatório em voz baixa, enquanto a memória ainda está fresca.
-     브루누: 차로 내려가기 전에 제안이 하나 있습니다. 각자 흩어지지 말고 공원을 한 바퀴 돌면서 기억이 신선할 때 작은 소리로 보고를 복기하죠.
+     브루누: 차로 내려가기 전에 제안이 하나 있습니다. 각자 흩어지지 말고 공원을 한 바퀴 돌면서 기억이 신선할 때 낮은 목소리로 보고를 복기하죠.
 
 
 088. KAIO: Bora, então. Mas sem papel, sem celular e sem fazer cara de quem está contando segredo. Se alguém olhar, a gente é só um grupo de colegas que saiu pra comer pastel.
-     카이우: 그럼 가자. 하지만 종이도 휴대폰도 없이, 비밀 얘기하는 얼굴도 하지 말고. 누가 보면 파스텔 먹으러 나온 동료들일 뿐이야.
+     카이우: 그럼 가요. 하지만 종이도 휴대폰도 없이, 비밀 얘기하는 얼굴도 하지 말고요. 누가 보면 파스텔 먹으러 나온 동료들일 뿐이에요.
 
 
 089. JÚLIA: Pastel eu topo. Eu aprendi hoje que a melhor cobertura do mundo é estar com fome, porque ninguém desconfia de quem está pensando em comida.
@@ -402,7 +402,7 @@
 
 
 094. KAIO: Então alguém tentou comprar o silêncio dele, e depois afastou a família. Isso não é só pressão, Helena, é método. E ele agora resolve falar, o que significa que alguma coisa passou do limite.
-     카이우: 그러니까 누군가 그의 침묵을 사려 했고, 그다음 가족을 멀리 보냈군요. 이건 압박뿐 아니라 방법이에요, 엘레나. 그리고 이제 말하려는 건 뭔가 선을 넘었다는 뜻이고요.
+     카이우: 그러니까 누군가 그의 침묵을 사려 했고, 그다음 가족을 멀리 보냈군요. 이건 단순한 압박이 아니라 수법이에요, 엘레나. 그리고 이제 말하려는 건 뭔가 선을 넘었다는 뜻이고요.
 
 
 095. HELENA: É por isso que eu quero cautela. Se for um homem desesperado, ele pode fazer besteira no encontro, falar alto, gesticular, e chamar atenção. Se for uma isca, pode ter gente esperando o primeiro que aparecer.
@@ -414,7 +414,7 @@
 
 
 097. HELENA: Uma sugestão: marca o encontro num lugar com movimento, tipo um café de esquina, com mesa perto da janela. Mas, se tiver qualquer detalhe estranho, você não pede nada, não senta, e sai como se tivesse errado de endereço.
-     엘레나: 제안 하나, 사람이 많은 곳, 예컨대 모퉁이 카페의 창가 자리에서 만나세요. 하지만 이상한 점이 하나라도 있으면 주문도 앉지도 말고 주소를 잘못 찾은 것처럼 나와요.
+     엘레나: 제안 하나, 사람이 많은 곳, 예컨대 모퉁이 카페의 창가 자리에서 만나요. 하지만 이상한 점이 하나라도 있으면 주문도 하지 말고 앉지도 말고 주소를 잘못 찾은 것처럼 나와요.
 
 
 098. KAIO: Sair como quem errou de endereço é um clássico. Eu faço isso com a minha sogra, sem querer querendo, toda vez que ela convida pra almoço e eu estou atrasado.
@@ -502,13 +502,13 @@
      네이지: 헛소리 그만하고 가서 쉬렴, 아들. 그리고 차 창문 닫아, 바람 소리가 들려. 감기 걸리면 내가 돌봐야 하잖니.
 
 
-119. KAIO: Fechei, mãe, fechei. Beijo, e se cuida. Domingo à noite, sem falta, e não vai deixar o tio Jorge me dar feijoada às onze da noite, pelo amor de Deus.
+119. KAIO: Fechei, mãe, fechei. Beijo, e se cuida. Domingo à noite, sem falta, e não deixa o tio Jorge me dar feijoada às onze da noite, pelo amor de Deus.
      카이우: 닫았어요, 엄마, 닫았어요. 뽀뽀, 몸조심하세요. 일요일 밤에 꼭 갈게요, 그리고 호르지 삼촌이 밤 11시에 페이조아다를 먹이게 두지는 마세요, 제발.
 
 
 ### 장면 9 — 카이우의 동네, 금요일 밤 9시 40분 (집으로 가는 길에 이상한 남자를 발견한다)
 120. KAIO: Tadeu, é o Kaio. Eu sei que é tarde, mas antes de entrar em casa, eu fiz uma rota curta, só pra praticar o que eu ensinei hoje, e eu vi uma coisa que não me agradou. Anota o horário: vinte e uma e quarenta.
-     카이우: 타데우, 카이우예요. 늦은 건 알지만 집에 들어가기 전에 오늘 가르친 걸 연습하려고 짧은 경로를 돌았는데 마음에 안 드는 걸 봤어요. 시간 적어요, 21시 40분.
+     카이우: 타데우, 카이우야. 늦은 건 알지만 집에 들어가기 전에 오늘 가르친 걸 연습하려고 짧은 경로를 돌았는데 마음에 안 드는 걸 봤어. 시간 적어, 21시 40분.
 
 
 121. TADEU: Estou anotando. Fala, mano, e me diz a cor. Isso é amarelo ou é vermelho? Porque a minha esposa já está me olhando feio, achando que eu estou conversando com outra pessoa.
@@ -516,7 +516,7 @@
 
 
 122. KAIO: Amarelo, mas pode subir. Quando eu saí do mercadinho, na esquina da minha rua, vi um homem de jaqueta cinza, mais ou menos um metro e oitenta, com um boné preto. Ele estava parado no ponto de ônibus, sem ônibus passando.
-     카이우: 노랑인데 올라갈 수 있어요. 우리 동네 모퉁이 슈퍼에서 나왔을 때 회색 점퍼에 검은 모자를 쓴 키 180쯤의 남자를 봤어요. 버스가 안 다니는 정류장에 서 있었어요.
+     카이우: 노랑인데 올라갈 수 있어. 우리 동네 모퉁이 슈퍼에서 나왔을 때 회색 점퍼에 검은 모자를 쓴 키 180쯤의 남자를 봤어. 버스가 안 다니는 정류장에 서 있었어.
 
 
 123. TADEU: Calma, calma. Um homem no ponto de ônibus sem ônibus pode ser só um cara esperando um carro por aplicativo, que é uma espécie que existe, e que adora ficar em ponto de ônibus.
@@ -524,7 +524,7 @@
 
 
 124. KAIO: Foi o que eu pensei, por isso eu continuei andando. Dobrei à direita, pra rua da padaria, e parei pra amarrar o sapato, que é o motivo natural mais velho do mundo. E o mesmo homem apareceu na esquina de trás, dois minutos depois.
-     카이우: 나도 그렇게 생각해서 계속 걸었어요. 오른쪽으로 빵집 거리로 꺾어서 신발 끈을 묶으려고 멈췄죠, 세상에서 가장 오래된 자연스러운 이유예요. 그리고 같은 남자가 2분 뒤 뒷모퉁이에 나타났어요.
+     카이우: 나도 그렇게 생각해서 계속 걸었어. 오른쪽으로 빵집 거리로 꺾어서 신발 끈을 묶으려고 멈췄지, 세상에서 가장 오래된 자연스러운 이유잖아. 그리고 같은 남자가 2분 뒤 뒷모퉁이에 나타났어.
 
 
 125. TADEU: Dois pontos de aparição. Isso é um, dois, e a regra dos três ainda não fechou. Mas me diz, ele olhou pra você, ou só passou por perto?
@@ -532,7 +532,7 @@
 
 
 126. KAIO: Ele não olhou. Esse é o problema. Quem passa por acaso costuma dar uma olhada, pelo menos. Esse homem ficou com os olhos no celular o tempo todo, mas o celular estava com a tela apagada.
-     카이우: 안 봤어요. 그게 문제예요. 우연히 지나가는 사람은 대개 한 번은 쳐다보잖아요. 이 남자는 내내 휴대폰만 봤는데 화면이 꺼져 있었어요.
+     카이우: 안 봤어. 그게 문제야. 우연히 지나가는 사람은 대개 한 번은 쳐다보잖아. 이 남자는 내내 휴대폰만 봤는데 화면이 꺼져 있었어.
 
 
 127. TADEU: Eita, isso eu não gostei. Tela apagada, olhando pro celular. Esse é o clássico do iniciante que não pensou na cobertura. Mas pode ser alguém muito bem treinado fazendo o clássico de propósito.
@@ -540,7 +540,7 @@
 
 
 128. KAIO: Foi o que eu pensei também. Tadeu, a pergunta é: o Bruno colocou alguém pra me testar hoje à noite? Porque, se for um exercício, eu não me incomodo, só preciso saber pra não ficar paranoico.
-     카이우: 나도 그렇게 생각했어요. 타데우, 질문은 이거예요. 브루누가 오늘 밤 날 시험하려고 누굴 세웠나요? 훈련이라면 신경 안 쓰는데 편집증이 되지 않으려면 알아야 해서요.
+     카이우: 나도 그렇게 생각했어. 타데우, 질문은 이거야. 브루누가 오늘 밤 날 시험하려고 누굴 세웠어? 훈련이라면 신경 안 쓰는데 편집증이 되지 않으려면 알아야 해서.
 
 
 129. TADEU: Eu pergunto agora. Fica na linha. ... Kaio, o Bruno está atendendo, e ele jura que não colocou ninguém. Disse que está em casa assistindo a um jogo, e que, se você acha que ele armou isso, é elogio.
@@ -548,7 +548,7 @@
 
 
 130. KAIO: Então, não é treino. Eu vou fazer o seguinte: entrar em casa normalmente, não mudar nada, e deixar a luz da sala acesa. Amanhã de manhã, a gente refaz a rota com a Júlia e o Bruno, e a gente procura esse homem de jaqueta cinza.
-     카이우: 그럼 훈련이 아니군요. 이렇게 할게요. 평소처럼 집에 들어가고 아무것도 바꾸지 않고 거실 불을 켜 둘 거예요. 내일 아침 줄리아, 브루누와 경로를 다시 걸으며 회색 점퍼 남자를 찾아요.
+     카이우: 그럼 훈련이 아니군. 이렇게 할게. 평소처럼 집에 들어가고 아무것도 바꾸지 않고 거실 불을 켜 둘 거야. 내일 아침 줄리아, 브루누와 경로를 다시 걸으며 회색 점퍼 남자를 찾자.
 
 
 131. TADEU: Boa. E, Kaio, eu vou rodar as câmeras do bairro agora, pelo acesso que eu tenho. Se aparecer o seu homem de jaqueta cinza, eu te mando uma mensagem verde, amarela ou vermelha, e você escolhe se vai dormir ou não.
@@ -556,7 +556,7 @@
 
 
 132. KAIO: Dormir eu vou, mas com um olho aberto. Boa noite, Tadeu. E, pelo amor de Deus, avisa a sua esposa que eu não sou a outra pessoa.
-     카이우: 잘 건데 한쪽 눈은 뜨고 잘 거예요. 잘 자요, 타데우. 그리고 제발 와이프분께 내가 그 다른 사람이 아니라고 전해 줘요.
+     카이우: 잘 건데 한쪽 눈은 뜨고 잘 거야. 잘 자, 타데우. 그리고 제발 와이프한테 내가 그 다른 사람이 아니라고 전해 줘.
 
 
 ## 이번 화 메모 (낭독하지 않음)

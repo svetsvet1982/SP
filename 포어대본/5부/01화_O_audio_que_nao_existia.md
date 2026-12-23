@@ -55,7 +55,7 @@
      엘레나: 그러게요, 지금까지도 메달은 못 받고 업무량만 받았죠. 본론으로 가죠. 당신은 커뮤니케이션 컨설턴트라는 위장 신분으로 상파울루에 가서 에이토르의 디지털 캠페인을 하는 사람들 가까이로 갈 거예요.
 
 010. KAIO: Consultor de comunicação. Caraca, eu mal consigo escrever uma mensagem de feliz aniversário sem errar a crase. A senhora acha mesmo que eu convenço alguém?
-     카이우: 커뮤니케이션 컨설턴트라고요. 세상에, 저는 생일 축하 메시지 하나도 crase 안 틀리고 쓰기가 힘든데요. 정말 제가 누굴 설득할 수 있다고 보세요?
+     카이우: 커뮤니케이션 컨설턴트라고요. 세상에, 저는 생일 축하 메시지 하나도 crase(à 표기) 안 틀리고 쓰기가 힘든데요. 정말 제가 누굴 설득할 수 있다고 보세요?
 
 011. HELENA: Convence porque a melhor cobertura é a que fica perto da verdade. Você já trabalhou com comércio exterior e já escreveu relatórios para ministério. Só vamos trocar o crachá e acrescentar alguns clientes que existem de verdade e que vão confirmar a sua história.
      엘레나: 최고의 위장은 진실에 가까운 것이라서 설득력이 있어요. 당신은 무역 쪽 일을 했고 부처에 제출하는 보고서도 써 봤잖아요. 명찰만 바꾸고, 당신 이야기를 확인해 줄 실제로 존재하는 고객 몇 곳을 추가할 거예요.
@@ -113,10 +113,10 @@
      타데우: 돼요, 대신 카이우 메데이루스랑 어울리는 가족이어야 해요. 강아지, 장모님, 일요일 바비큐, 전부 앞뒤가 맞게요. 위장의 비결은 지루한 일상이에요. 지루한 사람은 아무도 의심하지 않거든요.
 
 029. KAIO: Ótimo. Então eu vou ser o homem mais chato de São Paulo. Isso eu faço de olho fechado, é só lembrar de todo domingo que passei vendo o jogo do Azulão da Tijuca perder.
-     카이우: 좋아. 그럼 내가 상파울루에서 제일 지루한 남자가 되지. 눈 감고도 하겠다. 투카의 아줄랑이 지는 걸 보며 보낸 일요일들만 떠올리면 되니까.
+     카이우: 좋아. 그럼 내가 상파울루에서 제일 지루한 남자가 되지. 눈 감고도 하겠다. 치주카의 아줄랑이 지는 걸 보며 보낸 일요일들만 떠올리면 되니까.
 
 030. TADEU: Haha, aí você já é um especialista em sofrimento disfarçado de lazer. Bora, então. Vou imprimir o seu cartão de visita falso, e aviso logo: a foto ficou melhor do que você merece.
-     타데우: 하하, 그럼 여가로 위장한 고통의 전문가네요. 갑시다. 가짜 명함을 뽑을게요. 미리 말해 두는데 사진이 당신 분수보다 잘 나왔어요.
+     타데우: 하하, 그럼 여가로 위장한 고통의 전문가네요. 갑시다. 가짜 명함을 뽑을게요. 미리 말해 두는데 사진이 당신한테 과분할 만큼 잘 나왔어요.
 
 ### 장면 3 — 카이우의 퇴근길, 어머니와 통화 (네이지 부인이 가짜 음성을 믿는다)
 031. NEIDE: Alô, meu filho! Você comeu? Tá chegando em casa agora? Já são quase oito horas, e eu aqui preocupada com você passando fome naquela cidade de gente que só come na reunião.
@@ -126,7 +126,7 @@
      카이우: 엄마, 안녕. 먹었어요, 먹었어. 점심에 코싱야랑 빵지케이주 먹었고 이제 루이자랑 저녁 먹을 거예요. 제가 다 큰 어른인 거 아시죠?
 
 033. NEIDE: Crescido, mas magro. Coxinha não é comida, é um lanchinho. Mas deixa pra lá, que eu liguei por outro motivo. Você viu o áudio do candidato Heitor falando daqueles velhinhos? A Zilda do prédio me mandou, e eu fiquei com o coração apertado.
-     네이지: 다 컸어도 말랐지. 코싱야는 식사가 아니라 간식이야. 그건 됐고, 내가 다른 일로 전화했어. 에이토르 후보가 노인들 욕하는 음성 들었니? 건물 사는 질다가 보냈는데, 마음이 아팠어.
+     네이지: 다 컸어도 말랐지. 코싱야는 식사가 아니라 간식이야. 그건 됐고, 내가 다른 일로 전화했어. 에이토르 후보가 노인들 욕하는 음성 들었니? 같은 건물 사는 질다가 보냈는데, 마음이 아팠어.
 
 034. KAIO: Mãe, calma. Antes de ficar com o coração apertado, vamos pensar: a senhora ouviu o áudio inteiro? A voz era dele mesmo, ou só parecia?
      카이우: 엄마, 진정하세요. 마음 아파하기 전에 생각해 봐요. 음성을 끝까지 들으셨어요? 정말 그 사람 목소리였어요, 아니면 비슷하게 들린 거였어요?
@@ -174,8 +174,8 @@
 048. KAIO: Pegou. Ela perguntou o nome da minha ex-secretária e eu respondi sem pensar o nome da secretária do meu último chefe de verdade. Ela olhou pra mim e disse: "Caio Medeiros não tem esse tipo de memória".
      카이우: 걸렸지. 전 비서 이름을 물었는데, 나도 모르게 진짜 마지막 상사의 비서 이름을 말했어. 엘레나가 날 보더니 "카이우 메데이루스는 그런 기억이 없어요"라고 하더라.
 
-049. TADEU: Nó, ela é boa nisso. A Helena é a única pessoa que consegue te corrigir sem levantar a voz e ainda te deixar com vontade de pedir desculpa. Mas me explica uma coisa, porque eu sempre quis saber: como a gente decora uma vida que não é nossa?
-     타데우: 와, 그분 그 일 잘하죠. 목소리 한 번 안 높이고 고쳐 주면서 사과하고 싶게 만드는 유일한 사람이에요. 그런데 하나 설명해 줘요, 늘 궁금했거든요. 자기 것이 아닌 삶을 어떻게 외워요?
+049. TADEU: Oxente, ela é boa nisso. A Helena é a única pessoa que consegue te corrigir sem levantar a voz e ainda te deixar com vontade de pedir desculpa. Mas me explica uma coisa, porque eu sempre quis saber: como a gente decora uma vida que não é nossa?
+     타데우: 아이고, 그분 그 일 잘하죠. 목소리 한 번 안 높이고 고쳐 주면서 사과하고 싶게 만드는 유일한 사람이에요. 그런데 하나 설명해 줘요, 늘 궁금했거든요. 자기 것이 아닌 삶을 어떻게 외워요?
 
 050. KAIO: Não decora, constrói. A Helena me ensinou três regras: primeiro, mantém a mentira pequena; segundo, mistura com verdade; terceiro, cria detalhes que ninguém vai perguntar, mas que você sabe de cor, para parecer natural quando alguém perguntar o que você não esperava.
      카이우: 외우는 게 아니라 쌓는 거야. 엘레나가 세 가지 규칙을 가르쳐 줬어. 첫째, 거짓말을 작게 유지하고, 둘째, 진실을 섞고, 셋째, 아무도 안 물을 세부 사항을 만들어 두는 거야. 예상 밖의 질문이 나왔을 때 자연스럽게 보이도록 외워 두는 거지.
@@ -186,10 +186,10 @@
 052. KAIO: Isso. E a quarta regra, que é minha: nunca se apegue ao personagem. Se o Caio Medeiros começa a ficar mais simpático que o Kaio, a gente tá em perigo, porque ele começa a tomar decisões que eu não tomaria.
      카이우: 맞아. 그리고 내 개인 규칙이 네 번째야. 인물에 절대 정 붙이지 말 것. 카이우 메데이루스가 카이우보다 호감이 가기 시작하면 위험해. 내가 안 할 결정을 내리기 시작하거든.
 
-053. TADEU: Haha, ele já é mais simpático que você, só pelo sobrenome. Medeiros soa a gente que paga a conta do almoço. Falando nisso, hoje a conta é sua, que eu aposto que o governo paga por ela mesmo assim.
+053. TADEU: Haha, ele já é mais simpático que você, só pelo sobrenome. Medeiros soa como gente que paga a conta do almoço. Falando nisso, hoje a conta é sua, que eu aposto que o governo paga por ela mesmo assim.
      타데우: 하하, 성만으로도 이미 당신보다 호감형이에요. 메데이루스는 점심값 내는 사람 같은 소리가 나잖아요. 말 나온 김에 오늘 계산은 당신이 해요. 어차피 정부가 대신 낼 테지만요.
 
-054. KAIO: Aí você me pegou. Está bom, eu pago e deixo o recibo na tua mesa, que não sou besta. Mas me diz uma coisa séria: o que a Helena disse sobre o Heitor Azevedo ser alvo, e não suspeito, está claro pra você?
+054. KAIO: Aí você me pegou. Está bom, eu pago e deixo o recibo na sua mesa, que não sou besta. Mas me diz uma coisa séria: o que a Helena disse sobre o Heitor Azevedo ser alvo, e não suspeito, está claro pra você?
      카이우: 거기서 걸렸네. 알았어, 내가 내고 영수증은 네 책상에 둘게, 바보 아니니까. 진지하게 하나만 말해 줘. 에이토르 아제베두가 용의자가 아니라 표적이라는 엘레나 말씀, 너한테는 분명해?
 
 055. TADEU: Clarinho. A gente ainda precisa descobrir quem se beneficia do ataque, porque quem faz um áudio falso contra um candidato pode estar querendo ajudar o rival, ou pode estar querendo causar caos e só. Quem tem dinheiro para pagar às três da manhã quase nunca quer só ajudar.
@@ -201,7 +201,7 @@
 057. TADEU: Essa é boa, mas eu tenho uma melhor. Sabe qual a diferença entre o político e o ladrão? O ladrão pelo menos tem a decência de aparecer de madrugada. O político vem à tarde, com microfone e com sorriso.
      타데우: 그거 좋네요, 근데 더 좋은 게 있어요. 정치인과 도둑의 차이가 뭔지 알아요? 도둑은 최소한 새벽에 나타날 예의는 있어요. 정치인은 오후에 마이크를 들고 미소를 지으며 와요.
 
-058. KAIO: Haha, pare, que eu estou numa repartição pública e a gente não pode rir de coisa séria, só pode rir de coisa errada. Vamos voltar, que a Helena pegou no meu pé até pra horário de almoço.
+058. KAIO: Haha, para, que eu estou numa repartição pública e a gente não pode rir de coisa séria, só pode rir de coisa errada. Vamos voltar, que a Helena pegou no meu pé até pra horário de almoço.
      카이우: 하하, 그만해. 나 공공기관에 있잖아. 심각한 일로 웃으면 안 되고 틀린 일로만 웃을 수 있다고. 돌아가자, 엘레나는 점심시간까지도 꼬투리를 잡거든.
 
 ### 장면 5 — 카이우의 아파트, 화요일 밤 (루이자와 이카루가 저녁을 먹는다)
@@ -241,11 +241,11 @@
 070. ÍCARO: Olha o meu cunhado dando com a língua nos dentes sem querer. Eu não ouvi nada, eu estou aqui só pelo macarrão. Mas se eu puder dar uma força, é só falar: o pessoal da logística conhece uns caras de tudo quanto é lugar.
      이카루: 매형이 무심코 입을 놀리네. 난 아무것도 못 들었고 파스타 때문에만 와 있어. 그래도 도울 수 있으면 말만 해. 물류 쪽 사람들은 온갖 곳에 아는 사람이 있으니까.
 
-071. KAIO: Obrigado, Ícaro, mas é melhor você ficar fora disso. Trabalho de família não se mistura com trabalho de escritório. Agora passa o parmesão e me conta se o Tijuca Atlético contratou algum goleiro, porque a defesa do ano passado era um peneira.
-     카이우: 고맙다, 이카루. 그래도 넌 빠져 있는 게 좋아. 가족 일이랑 사무실 일은 섞는 게 아니야. 이제 파르메잔 좀 줘 봐. 그리고 티주카 아틀레치쿠가 골키퍼를 영입했는지 말해 줘. 작년 수비는 체였잖아.
+071. KAIO: Obrigado, Ícaro, mas é melhor você ficar fora disso. Trabalho de família não se mistura com trabalho de escritório. Agora passa o parmesão e me conta se o Tijuca Atlético contratou algum goleiro, porque a defesa do ano passado era uma peneira.
+     카이우: 고맙다, 이카루. 그래도 넌 빠져 있는 게 좋아. 가족 일이랑 사무실 일은 섞는 게 아니야. 이제 파르메잔 좀 줘 봐. 그리고 치주카 아틀레치쿠가 골키퍼를 영입했는지 말해 줘. 작년 수비는 체였잖아.
 
 072. ÍCARO: Contratou um goleiro de vinte e dois anos que defende com o pé, com a mão e, às vezes, com a cara. Dizem que é arretado, como o seu amigo Tadeu diria. Veremos domingo, mas eu prometo que não vou chorar antes do segundo tempo.
-     이카루: 스물두 살짜리 골키퍼를 데려왔는데 발로도, 손으로도, 때로는 얼굴로도 막아. 당신 친구 타데우 식으로 말하면 대단하대. 일요일에 보자. 후반 전엔 안 울겠다고 약속할게.
+     이카루: 스물두 살짜리 골키퍼를 데려왔는데 발로도, 손으로도, 때로는 얼굴로도 막아. 매형 친구 타데우 식으로 말하면 대단하대. 일요일에 보자. 후반 전엔 안 울겠다고 약속할게.
 
 ### 장면 6 — ABIN 훈련실, 수요일 (엘레나가 카이우에게 서류 위조 판별을 훈련시킨다)
 073. HELENA: Hoje a gente não treina a sua história, treina os seus olhos. Na mesa tem três pastas, e cada uma guarda um documento que parece legítimo e tem um defeito escondido. São casos antigos, adaptados. Você tem quinze minutos e uma lupa. Quero o defeito antes de saber de quem é o papel.
@@ -278,7 +278,7 @@
 082. KAIO: O selo está em relevo, então passou na primeira prova. Mas o número do selo tem sete dígitos, e os outros contratos da pasta, do mesmo cartório e do mesmo mês, têm oito. Alguém copiou o selo de um modelo mais antigo.
      카이우: 인장은 양각이라 첫 번째 시험은 통과했어요. 그런데 인장 번호가 일곱 자리인데, 같은 공증소에서 같은 달에 만든 폴더 속 다른 계약서들은 여덟 자리예요. 누군가 더 오래된 견본에서 인장을 베낀 겁니다.
 
-083. HELENA: Excelente. Dado que se repete tem que ter formato igual. E agora o endereço do cartório no rodapé. Confira no mapa que eu deixei na terceira gaveta.
+083. HELENA: Excelente. Todo dado que se repete tem que ter formato igual. E agora o endereço do cartório no rodapé. Confira no mapa que eu deixei na terceira gaveta.
      엘레나: 훌륭해요. 반복되는 정보는 형식이 같아야 해요. 이제 하단에 적힌 공증소 주소를 확인해요. 세 번째 서랍에 지도를 넣어 뒀어요.
 
 084. KAIO: O endereço existe, mas o número do prédio é o de uma garagem, e a rua mudou de nome há cinco anos, antes da data do contrato. Quem forjou usou um mapa velho. Dá vontade de ligar para o cartório e perguntar, mas eu sei que não posso usar o telefone que está no próprio papel.
@@ -312,7 +312,7 @@
      엘레나: 그렇게 해요. 내일 아침 일찍 비행기를 타고, 첫 접촉은 호자나 메이렐리스와 해요. 그 사람은 전략가고 누가 캠프에 들어오고 누가 밖에 남는지 결정하는 사람이에요.
 
 094. KAIO: Rosana Meireles. Pelo que eu li, quarenta e três anos, uma carreira de campanhas ganhas e brigas com a imprensa. Ela não vai gostar de ninguém que chegue com cara de relatório.
-     카이우: 호자나 메이렐리스. 읽은 바로는 마흔셋이고 승리한 캠페인과 언론과의 싸움으로 이어진 경력이죠. 보고서 같은 얼굴로 오는 사람은 안 좋아할 겁니다.
+     카이우: 호자나 메이렐리스. 읽은 바로는 마흔셋이고 캠페인에서 이긴 일과 언론과 다툰 일로 채워진 경력이죠. 보고서 같은 얼굴로 오는 사람은 안 좋아할 겁니다.
 
 095. HELENA: Exatamente. Então chega com humildade e com uma pergunta. Quem pergunta bem, na política, ganha mais amigos do que quem responde bem. E lembra: ela pode ser a vilã, pode ser uma pessoa íntegra, ou pode estar sendo usada. Não decida nada antes de ver.
      엘레나: 정확해요. 그러니 겸손과 질문 하나를 들고 가요. 정치에서는 잘 묻는 사람이 잘 대답하는 사람보다 친구를 더 얻어요. 그리고 기억해요. 그 사람은 악당일 수도, 정직한 사람일 수도, 이용당하는 중일 수도 있어요. 보기 전에는 아무것도 결정하지 마요.
@@ -361,7 +361,7 @@
      카이우: 새벽 3시라. 흥미롭네요, 이 세계에서 그 시간이 자주 나오거든요. 소셜 미디어 피크 시간에 관한 연구를 읽었는데 새벽에는 아무도 서명하지 않은 콘텐츠가 엄청난 비율을 차지해요.
 
 110. ROSANA: É, a madrugada é terra de ninguém. Olha, Caio, vou ser sincera, porque eu gosto de pôr as cartas na mesa: eu já não consigo distinguir o que é ataque dos adversários, o que é entusiasmo de voluntário e o que é coisa de fora que quer bagunçar.
-     호자나: 새벽은 무주공산이죠. 있잖아요, 카이우, 솔직히 말할게요. 나는 카드를 탁자에 놓는 걸 좋아하거든요. 이제 뭐가 경쟁자들의 공격이고 뭐가 자원봉사자의 열정이며 뭐가 판을 흐리려는 외부의 일인지 구별을 못 하겠어요.
+     호자나: 새벽은 무주공산이죠. 있잖아요, 카이우, 솔직히 말할게요. 나는 속을 터놓고 말하는 걸 좋아하거든요. 이제 뭐가 경쟁자들의 공격이고 뭐가 자원봉사자의 열정이며 뭐가 판을 흐리려는 외부의 일인지 구별을 못 하겠어요.
 
 111. KAIO: É exatamente aí que um olhar de fora pode ajudar. Eu não vou prometer milagre, mas posso prometer que, no fim da semana, você sabe pelo menos o que não é ataque.
      카이우: 바로 그럴 때 외부의 시선이 도움이 됩니다. 기적은 약속 못 하지만, 주말쯤엔 최소한 무엇이 공격이 아닌지는 아시게 될 거라고 약속드릴 수 있어요.
@@ -371,7 +371,7 @@
 
 ### 장면 8 — 두두의 녹화 스튜디오, 같은 날 정오 (두두 파이바와의 첫 만남)
 113. DUDU: Fala, galera! Hoje o assunto é sério, mas eu vou fazer piada mesmo assim, porque a vida já é difícil o bastante para ser séria o tempo todo. Corta, corta, não, não, a piada ficou ruim. Quem é você, mano?
-     두두: 안녕, 여러분! 오늘 주제는 진지하지만 그래도 농담할 거예요, 인생은 늘 진지하기엔 이미 충분히 힘드니까요. 컷, 컷, 아냐, 농담이 별로네. 넌 누구야, 친구?
+     두두: 안녕, 여러분! 오늘 주제는 진지하지만 그래도 농담할 거예요, 인생이 이미 충분히 힘든데 늘 진지할 순 없으니까요. 컷, 컷, 아냐, 농담이 별로네. 근데 누구세요, 형?
 
 114. KAIO: Caio Medeiros. Sou consultor, a Rosana me pediu para passar uns dias com a equipe de dados. Desculpa interromper, eu só queria me apresentar antes que você pensasse que eu era entregador.
      카이우: 카이우 메데이루스예요. 컨설턴트고, 호자나가 데이터 팀과 며칠 보내라고 했어요. 방해해서 미안해요, 배달원으로 오해하시기 전에 인사만 하려던 거예요.
@@ -412,11 +412,11 @@
 126. KAIO: Justo. Eu não quero que você se arrisque por mim. Quando a Rosana liberar, a gente senta e olha com calma. Enquanto isso, deixa eu te fazer uma pergunta mais leve: qual é o seu time?
      카이우: 공정해요. 저 때문에 위험을 감수하길 바라지 않아요. 호자나가 허락하면 같이 앉아서 차분히 보죠. 그동안 더 가벼운 질문 하나 할게요. 응원하는 팀이 어디예요?
 
-127. DUDU: Meu time é o Palmeirense... não, brincadeira, não posso dizer nome de time real, eu sou criador de conteúdo, não louco. Eu torço pelo time que paga as minhas contas. Hoje é a campanha, amanhã, quem sabe, uma marca de refrigerante.
-     두두: 내 팀은 파우메이렌스... 아니, 농담이에요, 실제 팀 이름은 말하면 안 돼요, 난 크리에이터지 미친 사람이 아니거든요. 내 생활비를 대 주는 팀을 응원해요. 오늘은 캠페인, 내일은 어쩌면 음료수 브랜드죠.
+127. DUDU: Meu time é o Bandeirantino... não, brincadeira, não posso dizer nome de time real, eu sou criador de conteúdo, não louco. Eu torço pelo time que paga as minhas contas. Hoje é a campanha, amanhã, quem sabe, uma marca de refrigerante.
+     두두: 내 팀은 반데이란치스... 아니, 농담이에요, 실제 팀 이름은 말하면 안 돼요, 난 크리에이터지 미친 사람이 아니거든요. 내 생활비를 대 주는 팀을 응원해요. 오늘은 캠페인, 내일은 어쩌면 음료수 브랜드죠.
 
 128. KAIO: Haha, uma torcida profissional. Eu sou do Azulão da Tijuca, que paga as minhas contas com sofrimento. Bom, obrigado pela conversa. A gente se vê amanhã na sala de dados, e eu levo café, que o de vocês está frio.
-     카이우: 하하, 프로 응원단이네요. 전 투카의 아줄랑 팬인데, 그 팀은 고통으로 제 청구서를 갚게 하죠. 얘기해 줘서 고마워요. 내일 데이터실에서 봐요, 커피는 제가 가져올게요. 여긴 식었으니까요.
+     카이우: 하하, 프로 응원단이네요. 전 치주카의 아줄랑 팬인데, 그 팀은 고통으로 제 청구서를 갚게 하죠. 얘기해 줘서 고마워요. 내일 데이터실에서 봐요, 커피는 제가 가져올게요. 여긴 식었으니까요.
 
 ### 장면 9 — 상파울루 호텔 방, 목요일 밤 (첫 보고와 다음 화로 이어지는 훅)
 129. HELENA: Estou ouvindo, Kaio. Estou no carro, então pode falar em código leve, sem nomes. Como foi o primeiro dia da sua vida como o homem mais chato de São Paulo?

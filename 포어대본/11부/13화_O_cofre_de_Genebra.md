@@ -27,8 +27,8 @@
 ## 대본
 
 ### 장면 1 — 브라질리아, ABIN 작전실, 목요일 06시 40분 (엘레나의 출발 전 브리핑)
-001. HELENA: Bom dia, rapazes. Antes de qualquer coisa, deixa eu repassar onde a gente parou, porque, nó, eu mal dormi e preciso ouvir os fatos em voz alta. Faz uma semana que o Álvaro deu o prazo da terça que vem, e dessa vez a gente chega a Genebra antes do prazo dele. A conta de Manaus termina numa holding em Zug, e quem administra essa holding é o doutor Matthias Keller, de Genebra.
-     엘레나: 좋은 아침이야, 다들. 무엇보다 우리가 어디까지 왔는지 다시 정리할게. 어휴, 잠을 거의 못 자서 사실관계를 소리 내서 들어야 하거든. 아우바루가 다음 주 화요일 기한을 준 지 일주일이 됐고, 이번엔 그 기한 전에 우리가 제네바에 도착해. 마나우스 계좌는 추크의 지주회사로 끝나고, 그 회사를 관리하는 사람이 제네바의 마티아스 켈러 박사야.
+001. HELENA: Bom dia, rapazes. Antes de qualquer coisa, deixa eu repassar onde a gente parou, porque, nó, eu mal dormi e preciso ouvir os fatos em voz alta. Faz quatro dias que o Álvaro deu o prazo da terça que vem, e dessa vez a gente chega a Genebra antes do prazo dele. A conta de Manaus termina numa holding em Zug, e quem administra essa holding é o doutor Matthias Keller, de Genebra.
+     엘레나: 좋은 아침이야, 다들. 무엇보다 우리가 어디까지 왔는지 다시 정리할게. 어휴, 잠을 거의 못 자서 사실관계를 소리 내서 들어야 하거든. 아우바루가 다음 주 화요일 기한을 준 지 나흘이 됐고, 이번엔 그 기한 전에 우리가 제네바에 도착해. 마나우스 계좌는 추크의 지주회사로 끝나고, 그 회사를 관리하는 사람이 제네바의 마티아스 켈러 박사야.
 
 002. TADEU: Foi o que eu consegui fechar na terça, chefa. Cada transferência passa por três empresas de fachada antes de chegar lá, e o rastro do dinheiro só ficou limpo porque um funcionário digitou o mesmo número de conta duas vezes, visse? Erro humano, o melhor amigo de quem investiga.
      타데우: 제가 화요일에 마무리한 게 그거예요, 반장님. 송금마다 유령회사 세 곳을 거쳐서 거기 도착하는데, 돈의 흔적이 깨끗이 드러난 건 어떤 직원이 같은 계좌번호를 두 번 입력했기 때문이에요, 아시겠어요? 사람의 실수는 수사하는 사람의 가장 좋은 친구죠.
@@ -66,11 +66,11 @@
 013. TADEU: Ele já mexeu com os advogados, chefa. Ontem o escritório dele protocolou três petições só para pedir o adiamento de qualquer diligência. Quem faz isso está com medo ou está comprando tempo, e eu aposto na segunda opção.
      타데우: 이미 변호인단을 움직였어요, 반장님. 어제 그 사람 사무소가 어떤 수사 조치든 미뤄 달라고 청원서를 세 건이나 냈어요. 그러는 사람은 겁먹었거나 시간을 벌고 있는 건데, 저는 후자에 걸겠어요.
 
-014. HELENA: Aposto junto, Tadeu. Agora vão, que o avião não espera e o meu café já esfriou duas vezes. Boa viagem, Kaio, e lembra: você traz documentos, não heroísmo. Heroísmo não tem cadeia de custódia, uai.
-     엘레나: 나도 같이 걸게, 타데우. 이제 가, 비행기는 안 기다려 주고 내 커피는 벌써 두 번이나 식었어. 잘 다녀와, 카이우, 그리고 기억해, 네가 가져올 건 영웅담이 아니라 서류야. 영웅담엔 증거 보관 기록이 없거든, 알겠니?
+014. HELENA: Aposto junto, Tadeu. Agora vão, que o avião não espera e o meu café já esfriou duas vezes. Boa viagem, Kaio, e lembra: você traz documentos, não heroísmo. Heroísmo não tem cadeia de custódia.
+     엘레나: 나도 같이 걸게, 타데우. 이제 가, 비행기는 안 기다려 주고 내 커피는 벌써 두 번이나 식었어. 잘 다녀와, 카이우, 그리고 기억해, 네가 가져올 건 영웅담이 아니라 서류야. 영웅담엔 증거 보관 기록이 없거든.
 
 ### 장면 2 — 취리히 공항 환승 대기실, 같은 날 14시 (카이우와 타데우의 수다와 작은 경계)
-015. TADEU: Caraca, Kaio, olha o preço desse sanduíche. Doze francos por duas fatias de pão e uma folha de alface que parece que foi passada a ferro. Se a Helena souber que a gente comeu isso, ela desconta do nosso salário e ainda manda um ofício.
+015. TADEU: Oxente, Kaio, olha o preço desse sanduíche. Doze francos por duas fatias de pão e uma folha de alface que parece que foi passada a ferro. Se a Helena souber que a gente comeu isso, ela desconta do nosso salário e ainda manda um ofício.
      타데우: 아이고 카이우, 이 샌드위치 가격 좀 봐. 빵 두 장이랑 다림질한 것처럼 보이는 상추 한 장에 12프랑이야. 엘레나 반장님이 우리가 이걸 먹은 걸 알면 월급에서 깎고 공문까지 보낼걸.
 
 016. KAIO: Pô, aqui o Tijuca Atlético seria rebaixado só pelo preço do estacionamento. Mas deixa pra lá, eu trouxe a mortadela, tá ligado? Minha mãe fez questão de colocar dois pacotes na mala, porque ela acha que a Suíça só tem queijo e relógio.
@@ -108,7 +108,7 @@
 
 ### 장면 3 — 제네바, 호숫가 카페와 사설 은행 응접실, 금요일 오전 (켈러와의 만남)
 027. KELLER: Senhor Mendonça, muito obrigado por vir. Peço desculpas pelo frio, mas o lago Léman é assim em dezembro. Eu morei nove anos em São Paulo, e confesso que sinto mais saudade do pão de queijo do que da minha própria família.
-     켈러: 멘돈사 씨, 와 주셔서 정말 고맙습니다. 추위는 죄송합니다만, 12월의 레만 호수는 이래요. 저는 상파울루에서 5년을 살았는데, 솔직히 제 가족보다 빵 지 케이주가 더 그립습니다.
+     켈러: 멘돈사 씨, 와 주셔서 정말 고맙습니다. 추위는 죄송합니다만, 12월의 레만 호수는 이래요. 저는 상파울루에서 9년을 살았는데, 솔직히 제 가족보다 빵 지 케이주가 더 그립습니다.
 
 028. KAIO: O senhor fala português melhor do que muito carioca que eu conheço. Mas vamos direto ao assunto, doutor Keller. Depois do extrato que o senhor me entregou na capela, o senhor me escreveu dizendo que tem ainda mais documentos. O que ganha com isso, e por que agora, depois de tantos anos administrando essa holding?
      카이우: 켈러 박사님은 제가 아는 리우 사람들보다 포르투갈어를 더 잘하시네요. 그래도 곧바로 본론으로 들어가죠. 예배당에서 명세서를 건네주신 뒤 서류가 더 있다고 편지에 쓰셨습니다. 그걸로 얻는 게 뭐고, 그 지주회사를 그렇게 오래 관리하시다가 왜 하필 지금입니까?
@@ -249,7 +249,7 @@
 072. MARLENE: Manaus? Mas o Keller estava em Genebra. Então a folha falsa nasceu na capital do Amazonas, em computador de gente que acorda de madrugada para fabricar prova. Isso, em juízo, é um presente, desde que a gente consiga rastrear a máquina.
      마를레니: 마나우스라고? 켈러는 제네바에 있었잖아. 그럼 가짜 장은 아마조나스의 주도에서, 새벽에 일어나 증거를 만드는 사람들의 컴퓨터에서 태어난 거네. 그 기계를 추적할 수 있다면 법정에서는 선물이야.
 
-073. KAIO: A gente já tem uma pista do escritório. A Helena me mandou que o provedor registrado no metadado é o mesmo que atende a empresa de despachos do Álvaro. Eu ainda não sei se isso é azar dele ou uma armadilha pra gente cair.
+073. KAIO: A gente já tem uma pista do escritório. A Helena me avisou que o provedor registrado no metadado é o mesmo que atende a empresa de despachos do Álvaro. Eu ainda não sei se isso é azar dele ou uma armadilha pra gente cair.
      카이우: 사무소 쪽 단서는 이미 있어요. 엘레나 반장님이 알려 줬는데, 메타데이터에 등록된 통신사가 아우바루의 통관 대행사를 담당하는 곳과 같아요. 이게 그 사람의 불운인지 우리를 빠뜨리려는 함정인지는 아직 모르겠어요.
 
 074. MARLENE: Boa pergunta, e eu não gosto de coincidência fácil. Vamos tratar a hipótese da armadilha com respeito. Kaio, você vai fazer o seguinte: pede ao Keller que assine uma declaração de que ele recebeu a ordem de destruir registros, com data e hora.
@@ -259,7 +259,7 @@
      카이우: 내일 아침, 그가 마음을 바꾸기 전에 받겠습니다. 은행 전체가 자기를 주시하고 있다고 하더군요, 오늘 상자가 열렸다는 걸 아우바루가 알게 될까 봐 두려워하는 것 같습니다.
 
 076. MARLENE: E tem motivo pra ter medo. Um homem como o Álvaro não manda matar, ele manda comprar, e quando comprar não funciona, ele manda esquecer. Se o Keller sumir da lista de clientes, a gente perde a testemunha sem nem chorar o corpo.
-     마를레니: 두려워할 이유가 있어. 아우바루 같은 사람은 죽이라고 시키지 않고 사 오라고 시키고, 사는 게 안 통하면 잊히게 만들어. 켈러가 고객 명단에서 사라지면 우리는 시신을 애도할 틈도 없이 증인을 잃어.
+     마를레니: 두려워할 이유가 있어. 아우바루 같은 사람은 죽이라고 시키지 않고 매수하라고 시키고, 매수가 안 통하면 잊히게 만들어. 켈러가 고객 명단에서 사라지면 우리는 시신을 애도할 틈도 없이 증인을 잃어.
 
 077. TADEU: Doutora, a gente pode propor ao Keller ficar numa casa segura enquanto durar o depoimento, aqui mesmo em Genebra, com a polícia local. Eu falei com o contato suíço da Helena, e ele disse que isso é possível com um pedido formal.
      타데우: 검사님, 진술이 진행되는 동안 켈러를 이곳 제네바의 안전가옥에서 현지 경찰과 함께 지내게 제안할 수 있어요. 엘레나 반장님의 스위스 연락책과 얘기했는데, 정식 요청서가 있으면 가능하대요.
@@ -333,7 +333,7 @@
      카이우: 호수는 아름다운데 눈길까지 얼어붙어 있어. 루이자, 말해 줄 게 있어, 여기 다음엔 곧장 마나우스에 며칠 가. 별일은 아니고 중요한 사람과의 회의야, 이번 주말 전에 돌아올게.
 
 100. LUÍZA: Kaio, eu sou casada com você há tempo suficiente pra saber o que significa "reunião com alguém importante". Quando você usa essa voz, é porque a coisa é maior do que você diz. Mas eu confio, e só peço uma coisa: volta inteiro.
-     루이자: 카이우, 난 네가 말하는 "중요한 사람과의 회의"가 뭔지 알 만큼 오래 당신과 결혼 생활을 했어. 당신이 그런 목소리를 낼 때는 말보다 일이 더 크다는 뜻이지. 하지만 난 믿어, 한 가지만 부탁해, 온전하게 돌아와.
+     루이자: 카이우, 난 당신이 말하는 "중요한 사람과의 회의"가 뭔지 알 만큼 오래 당신과 결혼 생활을 했어. 당신이 그런 목소리를 낼 때는 말보다 일이 더 크다는 뜻이지. 하지만 난 믿어, 한 가지만 부탁해, 온전하게 돌아와.
 
 101. KAIO: Prometo, amor. E olha, eu só queria dizer que, seja o que for que aconteça nos próximos dias, o que eu estou fazendo é o certo. Eu sei que você ensina pros seus alunos que a história julga, e eu quero estar do lado certo dela.
      카이우: 약속할게, 자기야. 그리고 말이야, 앞으로 며칠 무슨 일이 생기든 내가 하는 일이 옳다는 걸 말하고 싶었어. 당신이 학생들에게 역사가 심판한다고 가르치잖아, 나는 그 역사의 옳은 편에 서고 싶어.
@@ -375,8 +375,8 @@
 113. HELENA: Esse é o raciocínio certo. E agora, doutor Keller, eu preciso falar de uma coisa delicada. O senhor tem família? Se tiver, a polícia suíça pode oferecer proteção também para quem estiver ligado ao senhor.
      엘레나: 그게 올바른 추론이야. 그리고 켈러 박사님, 민감한 얘기를 해야겠습니다. 가족이 있으십니까? 있다면 스위스 경찰이 박사님과 연결된 사람들에게도 보호를 제공할 수 있습니다.
 
-114. KELLER: Tenho uma filha em Lausanne, de trinta e um anos, que estuda restauração de arte. Ela não sabe nada do que eu faço, e prefiro que continue assim. Mas aceito a proteção para ela, e peço que não digam a ela o motivo até eu terminar.
-     켈러: 로잔에 서른한 살 된 딸이 있고 미술 복원을 공부합니다. 딸은 제 일을 아무것도 모르고, 그대로이길 바랍니다. 하지만 딸에 대한 보호는 받아들이고, 제가 끝낼 때까지는 이유를 말하지 않기를 요청합니다.
+114. KELLER: Tenho uma filha em Zurique, de trinta e um anos, que estuda restauração de arte. Ela não sabe nada do que eu faço, e prefiro que continue assim. Mas aceito a proteção para ela, e peço que não digam a ela o motivo até eu terminar.
+     켈러: 취리히에 서른한 살 된 딸이 있고 미술 복원을 공부합니다. 딸은 제 일을 아무것도 모르고, 그대로이길 바랍니다. 하지만 딸에 대한 보호는 받아들이고, 제가 끝낼 때까지는 이유를 말하지 않기를 요청합니다.
 
 115. HELENA: Combinado. Eu vou pedir à polícia que a filha tenha um acompanhamento discreto, sem uniforme, e a gente só conta a ela depois do depoimento. Kaio, anota isso no relatório, e confere se o horário do voo de vocês continua o mesmo.
      엘레나: 합의됐어요. 경찰에 딸에게 제복 없이 눈에 띄지 않는 동행을 붙여 달라고 요청하고 진술이 끝난 뒤에만 알리겠습니다. 카이우, 보고서에 적고 너희 비행 시간이 그대로인지 확인해.
@@ -392,13 +392,13 @@
 
 ### 장면 10 — 제네바, 취리히행 기차 안과 승강장, 일요일 밤 (인장 확대와 마나우스행 훅)
 119. TADEU: Kaio, eu ampliei a foto do envelope onze, aquela folha escondida atrás do balanço. Olha o selo: um círculo com uma bússola no meio e uma frase em volta que eu consegui ler com a lupa digital. Está em inglês, em letra de cartório.
-     타데우: 카이우, 11번 봉투의, 결산서 뒤에 숨겨진 그 장의 사진을 확대했어. 인장 좀 봐, 가운데 나침반이 있는 원이고 둘레에 디지털 돋보기로 읽을 수 있었던 문구가 있어. 영어이고 공증인 서체야.
+     타데우: 카이우, 11번 봉투의, 결산서 뒤에 숨겨진 그 장의 사진을 확대했어요. 인장 좀 보세요, 가운데 나침반이 있는 원이고 둘레에 디지털 돋보기로 읽을 수 있었던 문구가 있어요. 영어이고 공증인 서체예요.
 
 120. KAIO: E o que diz a frase? Porque se a Terra Nova tem selo em inglês, isso significa que existe um documento paralelo, escrito para outro público, em outro país. Isso eu não tinha imaginado, e me deixa com a nuca arrepiada.
      카이우: 문구는 뭐라고 쓰여 있어? 테라 노바에 영어 인장이 있다면 다른 나라, 다른 독자를 위해 쓴 병행 문서가 있다는 뜻이야. 그건 상상도 못 했는데 목덜미가 오싹하네.
 
 121. TADEU: A frase diz algo como "reconhecido para uso em todas as jurisdições", e o centro do selo tem uma palavra apagada, igual ao carimbo da folha doze, amassada de propósito. Eu fiz um realce e dá pra ler as primeiras letras: M, E, R.
-     타데우: 문구는 "모든 관할권에서 사용하도록 인정됨" 비슷한 말이고, 인장 한가운데 단어가 12번 장의 도장처럼 일부러 구겨져 지워져 있어. 대비를 높였더니 첫 글자들이 읽혀, M, E, R이야.
+     타데우: 문구는 "모든 관할권에서 사용하도록 인정됨" 비슷한 말이고, 인장 한가운데 단어가 12번 장의 도장처럼 일부러 구겨져 지워져 있어요. 대비를 높였더니 첫 글자들이 읽혀요, M, E, R이에요.
 
 122. KAIO: M, E, R. Ainda não é uma palavra, é só um começo de palavra. Guarda essa imagem em três cópias: uma no meu descartável, uma na caixa criptografada da Helena, outra no seu notebook velho de guerra, e não mostra pra mais ninguém.
      카이우: M, E, R. 아직 단어가 아니고 단어의 시작일 뿐이야. 그 이미지를 세 부로 보관해, 내 일회용 단말, 엘레나 반장님의 암호화 보관함, 네 낡은 전투용 노트북에, 그리고 아무에게도 보여 주지 마.

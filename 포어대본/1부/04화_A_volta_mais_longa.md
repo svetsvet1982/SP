@@ -39,8 +39,8 @@
 004. TADEU: Oxente, assinatura que não combina é o meu tipo favorito de problema, visse? Mandei as fotos do alvará pro laboratório na sexta. Só que a imagem está meio borrada, e o resultado só sai amanhã.
      타데우: 아이고, 안 맞는 서명은 제가 제일 좋아하는 종류의 문제죠, 알죠? 금요일에 허가서 사진을 연구실에 보냈어요. 근데 사진이 좀 흐려서 결과는 내일에나 나와요.
 
-005. HELENA: Tadeu, deixe o laboratório trabalhar em paz. Kaio, me explique de novo o que a gente já sabe, porque eu preciso repetir o resumo pro diretor e não gosto de errar nenhum detalhe.
-     엘레나: 타데우, 연구실이 조용히 일하게 둬요. 카이우, 지금까지 아는 걸 다시 설명해 줘요. 국장님께 요약을 반복해야 하는데 세부 사항을 틀리는 건 싫어요.
+005. HELENA: Tadeu, deixe o laboratório trabalhar em paz. Kaio, me explique de novo o que a gente já sabe, porque eu preciso repassar o resumo pro diretor e não gosto de errar nenhum detalhe.
+     엘레나: 타데우, 연구실이 조용히 일하게 둬요. 카이우, 지금까지 아는 걸 다시 설명해 줘요. 국장님께 요약을 다시 보고해야 하는데 세부 사항을 틀리는 건 싫어요.
 
 006. KAIO: Claro. Uma empresa pequena, a Serra Dourada, recebeu uma licença de lavra na mina do Rio Preto, perto do rio, e o processo passou rápido demais pelo IFAN. O responsável pelos papéis é o seu Tião Furtado, que me mostrou o original na sexta e prometeu dizer de quem é a assinatura, mas desde então só atende pela metade.
      카이우: 물론이죠. 작은 회사 세하 도우라다가 강 근처 리우 프레투 광산의 채굴 허가를 받았는데 IFAN에서 절차가 너무 빨리 통과됐어요. 서류 담당자는 티앙 푸르타두 씨인데, 금요일에 원본을 보여 주며 서명의 주인을 말해 주겠다고 했지만 그 뒤로는 연락이 반쪽짜리예요.
@@ -49,10 +49,10 @@
      엘레나: 그래서 오늘 그 사람을 다시 찾으려고요? 이런 사건에서 서두르는 건 싫어요. 겁먹은 공무원은 압력솥 같아서 너무 건드리면 터져요.
 
 008. KAIO: Não, hoje eu vou sem pressa. Primeiro encontro o meu informante, o Zé, que conhece as minas da região. Depois, se tudo estiver tranquilo, marco um café com o seu Tião em algum lugar discreto.
-     카이우: 아니요, 오늘은 서두르지 않을 겁니다. 먼저 이 지역 광산을 아는 제보자 제를 만나요. 그다음에 문제없으면 티앙 씨와 조용한 곳에서 커피를 약속할게요.
+     카이우: 아니요, 오늘은 서두르지 않을 겁니다. 먼저 이 지역 광산을 아는 정보원 제를 만날 겁니다. 그다음에 문제없으면 티앙 씨와 조용한 곳에서 커피 약속을 잡을게요.
 
 009. TADEU: E o caminho até o Zé? Lembra que ontem à tarde eu vi um rapaz de boné amarelo na câmera da portaria do hotel. Pode ser coincidência, mas eu prefiro desconfiar de coincidência.
-     타데우: 그럼 제를 만나러 가는 길은요? 어제 오후에 호텔 현관 카메라에서 노란 모자를 쓴 청년을 봤던 거 기억하죠. 우연일 수도 있지만 저는 우연을 의심하는 편이 좋아요.
+     타데우: 그럼 제를 만나러 가는 길은요? 어제 오후에 호텔 현관 카메라에서 노란 모자를 쓴 청년을 봤던 거 기억하죠. 우연일 수도 있지만 저는 우연도 일단 의심하는 쪽이 좋아요.
 
 010. HELENA: Então combine sinais com o Zé antes de qualquer encontro: um para reconhecer, um para dizer que está seguro e um para dizer que há perigo. E tenha um plano B, nada de improvisar.
      엘레나: 그럼 어떤 만남이든 제와 먼저 신호를 정해요. 알아보는 신호, 안전하다는 신호, 위험하다는 신호 하나씩이요. 그리고 즉흥은 안 되니 플랜 B도 있어야 해요.
@@ -74,7 +74,7 @@
 
 
 ### 장면 2 — 호텔 방, 오전 8시 (어머니의 아침 전화)
-016. NEIDE: Alô, Kaio? Meu filho, você comeu? Eu liguei agora porque a tua tia disse que em Manaus só tem peixe e farinha, e eu fiquei preocupada que você não está se alimentando direito.
+016. NEIDE: Alô, Kaio? Meu filho, você comeu? Eu liguei agora porque a tua tia disse que em Manaus só tem peixe e farinha, e eu fiquei preocupada que você não esteja se alimentando direito.
      네이지: 여보세요, 카이우? 아들, 밥 먹었니? 방금 전화한 건 네 이모가 마나우스에는 생선이랑 파리냐밖에 없다고 해서 네가 제대로 못 먹고 있을까 걱정돼서야.
 
 017. KAIO: Oi, mãe. Comi, sim, acabei de tomar café com tapioca e ovo, e depois ainda tomei um suco de cupuaçu. Pode ficar tranquila, aqui tem comida de sobra.
@@ -102,7 +102,7 @@
      네이지: 당연하지, 미사는 미사고 축구는 축구야. 섞지 마라. 이제 가서 일해, 그래도 점심은 제대로 먹어, 알았지? 길에서 과자 같은 것만 먹지 말고.
 
 025. KAIO: Pode deixar, mãe. Um beijo, e manda um abraço pra Dona Lúcia, mesmo ela sendo do time errado.
-     카이우: 알겠어요, 엄마. 뽀뽀 보내요, 그리고 루시아 부인한테도 안부 전해 주세요, 잘못된 팀을 응원하더라도요.
+     카이우: 알겠어요, 엄마. 뽀뽀 보내요, 그리고 루시아 부인한테도 안부 전해 주세요, 그분이 엉뚱한 팀을 응원하셔도요.
 
 
 ### 장면 3 — 마나우스 호텔 로비와 앞길, 오전 10시 (타데우와 제 두 히우와 정한 접선 신호를 마지막으로 맞춘다)
@@ -117,16 +117,16 @@
      카이우: 쉽네, 평범한 사람처럼 보이고. 이 더위에 과라나 든 관광객은 아무도 이상하게 안 보니까. 그럼 장소가 안전한지 알려 주는 안전 신호는?
 
 029. TADEU: O restaurante onde ele vai almoçar tem uma lousa na calçada com o prato do dia. Se estiver escrito "tucunaré", está tudo certo e você pode entrar. Se estiver escrito "pirarucu", tem perigo, e você não entra, nem olha demais.
-     타데우: 제가 점심 먹을 식당 앞 보도에 오늘의 요리를 적은 칠판이 있어. '투쿠나레'라고 적혀 있으면 이상 없으니 들어가도 되고, '피라루쿠'라고 적혀 있으면 위험하니 들어가지 말고 너무 쳐다보지도 마.
+     타데우: 제 두 히우가 점심 먹을 식당 앞 보도에 오늘의 요리를 적은 칠판이 있어. '투쿠나레'라고 적혀 있으면 이상 없으니 들어가도 되고, '피라루쿠'라고 적혀 있으면 위험하니 들어가지 말고 너무 쳐다보지도 마.
 
 030. KAIO: Tucunaré é bom, pirarucu é problema. Eu vou lembrar assim: o peixe pequeno é o amigo, o peixe grande é o dono da casa que não gostou da visita.
      카이우: 투쿠나레는 좋고 피라루쿠는 문제. 이렇게 외울게: 작은 물고기는 친구, 큰 물고기는 손님이 마음에 안 든 집주인.
 
 031. TADEU: Ha, ha, guarda isso, que a dona Helena vai gostar. Agora o sinal seu pro Zé. Quando você chegar à porta, se vier tranquilo, você passa a garrafa de guaraná pra mão direita. Se tiver visto alguma coisa estranha, você continua com ela na esquerda e segue andando.
-     타데우: 하하, 그거 기억해 둬, 엘레나 팀장님이 좋아하실 거야. 이제 네가 제에게 보내는 신호. 문 앞에 편안하게 도착하면 과라나 병을 오른손으로 옮겨. 이상한 걸 봤으면 왼손에 든 채로 계속 걸어가.
+     타데우: 하하, 그거 기억해 둬, 엘레나 팀장님이 좋아하실 거야. 이제 네가 제에게 보내는 신호. 문 앞에 별일 없이 도착하면 과라나 병을 오른손으로 옮겨. 이상한 걸 봤으면 왼손에 든 채로 계속 걸어가.
 
 032. KAIO: Entendido. E se os dois sinais derem errado ao mesmo tempo? Se ele escrever pirarucu e eu passar direto, a gente nunca mais se encontra?
-     카이우: 알겠어. 둘 다 동시에 틀어지면? 제가 피라루쿠라고 쓰고 내가 그냥 지나치면, 우리 영영 못 만나는 거야?
+     카이우: 알겠어. 둘 다 동시에 틀어지면? 제 두 히우가 피라루쿠라고 쓰고 내가 그냥 지나치면, 우리 영영 못 만나는 거야?
 
 033. TADEU: Por isso existe o plano B, e esse é o ponto mais importante da lista. Sinal de perigo quer dizer: espera vinte minutos, longe da porta, e olha a lousa de novo. Se continuar pirarucu, hoje não tem encontro, e a próxima tentativa é amanhã, no mesmo horário, na outra ponta do mercado.
      타데우: 그래서 플랜 B가 있고, 그게 목록에서 제일 중요한 부분이야. 위험 신호는 문에서 떨어진 곳에서 20분 기다렸다 칠판을 다시 보라는 뜻이야. 그래도 피라루쿠면 오늘은 접선 없고, 다음 시도는 내일 같은 시간에 시장 반대쪽 끝이야.
@@ -156,7 +156,7 @@
      카이우: 말이 되네요. 칠판에는 전화번호도, 기록된 시간도, 주인도 없어요. 있다면 분필로 그린 물고기 정도겠죠.
 
 042. TADEU: E se um dia o Zé quiser mudar um sinal, ele também não manda mensagem. Ele aparece com o chapéu virado do avesso na próxima vez, e você entende que tem mudança. Sinal é como segredo de família: poucos sabem e todo mundo respeita.
-     타데우: 제가 신호를 바꾸고 싶으면 그때도 메시지는 안 보내. 다음번에 모자를 뒤집어 쓰고 나타나면 네가 변경이 있다는 걸 알아채는 거야. 신호는 집안 비밀 같아, 아는 사람은 적고 모두가 존중하지.
+     타데우: 제 두 히우가 신호를 바꾸고 싶어도 그때도 메시지는 안 보내. 다음번에 모자를 뒤집어쓰고 나타나면 네가 변경이 있다는 걸 알아채는 거야. 신호는 집안 비밀 같아, 아는 사람은 적고 모두가 존중하지.
 
 043. HELENA: Mais uma coisa: não use o mesmo sinal duas vezes seguidas. Se a lousa disser "tucunaré" hoje, amanhã o peixe é outro. Quem observa por três dias seguidos começa a ver um padrão, e padrão é o que o inimigo mais gosta de achar.
      엘레나: 하나 더: 같은 신호를 연달아 두 번 쓰지 말아요. 오늘 칠판에 '투쿠나레'라고 적으면 내일은 다른 물고기예요. 사흘 연속 지켜보는 사람은 패턴을 보기 시작하고, 패턴은 적이 가장 찾고 싶어 하는 거니까요.
@@ -168,7 +168,7 @@
      타데우: 좋아, 목록은 벌써 암호화해서 네 휴대폰에 넣어 놨어. 물고기 열두 마리, 하루에 하나씩이고 순서는 엘레나 팀장님이 나한테도 안 알려 주고 정하셨어.
 
 046. HELENA: E agora vai, que o relógio não espera. Se tudo der certo, hoje à noite eu quero ouvir que a lousa disse "tucunaré" e que o Zé trouxe notícia. Se não der, eu quero ouvir o plano B.
-     엘레나: 이제 가요, 시계는 기다려 주지 않으니까요. 다 잘되면 오늘 밤 칠판에 '투쿠나레'가 적혔고 제가 소식을 가져왔다는 걸 듣고 싶어요. 안 되면 플랜 B를 듣고 싶고요.
+     엘레나: 이제 가요, 시계는 기다려 주지 않으니까요. 다 잘되면 오늘 밤 칠판에 '투쿠나레'가 적혔고 제 두 히우가 소식을 가져왔다는 걸 듣고 싶어요. 안 되면 플랜 B를 듣고 싶고요.
 
 ### 장면 4 — 마나우스 아마조나스 극장 앞 광장, 오전 11시 30분 (약속 시간을 기다리며 광장에서 자연스럽게 시간을 보낸다)
 
@@ -193,11 +193,11 @@
 053. KAIO: Boa regra. Tadeu, estou vendo um rapaz de boné amarelo do outro lado da praça. Ele está olhando o teatro, mas só o lado onde eu estou. Não me parece coincidência.
      카이우: 좋은 규칙이네요. 타데우, 광장 반대편에 노란 모자 쓴 청년이 보여. 극장을 보는데 내가 있는 쪽만 봐. 우연 같지 않아.
 
-054. TADEU: É o mesmo da câmera do hotel, eu tenho quase certeza. Só vai ficar de olho sem encarar, não levanta, não olha de volta. Hoje o teu trabalho não é descobrir quem é ele, é saber se ele vai estar perto do restaurante às uma e meia.
-     타데우: 호텔 카메라에 찍힌 그 사람 같아, 거의 확실해. 그냥 눈여겨만 보고 마주 보지는 마, 일어나지도 말고 마주 쳐다보지도 마. 오늘 네 일은 그가 누군지 알아내는 게 아니라, 1시 반에 식당 근처에 있을지 아닐지를 보는 거야.
+054. TADEU: É o mesmo da câmera do hotel, eu tenho quase certeza. Só fica de olho, sem encarar; não levanta, não olha de volta. Hoje o teu trabalho não é descobrir quem é ele, é saber se ele vai estar perto do restaurante às uma e meia.
+     타데우: 호텔 카메라에 찍힌 그 사람 같아, 거의 확실해. 그냥 눈여겨만 보고 쳐다보지는 마, 일어나지도 말고 맞받아 보지도 마. 오늘 네 일은 그가 누군지 알아내는 게 아니라, 1시 반에 식당 근처에 있을지 아닐지를 보는 거야.
 
 055. KAIO: Entendi, e a lousa vai me dizer isso melhor que os meus olhos. Se o Zé vir o boné amarelo, ele escreve pirarucu e a decisão já está tomada por ele.
-     카이우: 알겠어, 그리고 그건 내 눈보다 칠판이 더 잘 알려 주겠지. 제가 노란 모자를 보면 피라루쿠라고 쓸 테니 결정은 그가 대신 내려 주는 거야.
+     카이우: 알겠어, 그리고 그건 내 눈보다 칠판이 더 잘 알려 주겠지. 제 두 히우가 노란 모자를 보면 피라루쿠라고 쓸 테니 결정은 그가 대신 내려 주는 거야.
 
 056. TADEU: Isso mesmo. Sinal combinado serve pra isso: tirar a decisão difícil da sua cabeça, quando o nervoso está falando mais alto que a razão. Terminou o sorvete? Então levanta devagar e anda até a rua do restaurante, no passo de quem não tem pressa.
      타데우: 바로 그거야. 정한 신호는 신경이 이성보다 크게 말할 때 어려운 결정을 머리에서 덜어 주려고 있는 거야. 아이스크림 다 먹었어? 그럼 천천히 일어나서 서두르지 않는 걸음으로 식당 거리까지 가.
@@ -214,7 +214,7 @@
      카이우: 식당 문에서 40미터쯤 떨어진 모퉁이에 있고, 과라나는 왼손에 들었어. 보도 칠판에 파란 글씨가 보이고 여기서 읽혀: '피라루쿠'.
 
 060. TADEU: Pirarucu. Então o Zé viu alguma coisa e mandou o sinal de perigo. Mantém o guaraná na esquerda e passa direto, sem diminuir o passo e sem olhar pra porta.
-     타데우: 피라루쿠. 그럼 제가 뭘 보고 위험 신호를 보냈다는 거네. 과라나는 왼손에 그대로 두고, 속도 줄이지 말고 문 쪽 보지도 말고 그냥 지나가.
+     타데우: 피라루쿠. 그럼 제 두 히우가 뭘 보고 위험 신호를 보냈다는 거네. 과라나는 왼손에 그대로 두고, 속도 줄이지 말고 문 쪽 보지도 말고 그냥 지나가.
 
 061. KAIO: Passando. Eu vou até a banca de jornal do outro quarteirão e compro o jornal de esportes, que é uma desculpa boa pra ficar vinte minutos lendo a Série B.
      카이우: 지나가는 중이야. 다음 블록 신문 가판대까지 가서 스포츠 신문을 살게, 20분 동안 2부 리그 기사를 읽고 있을 좋은 핑계거든.
@@ -229,7 +229,7 @@
      신문 가판 상인: 되죠, 되고말고요, 손님은 왕이니까요. 다만 잡지 묶음에는 기대지 마세요, 주인이 하루가 끝나면 다 세거든요.
 
 065. TADEU: Kaio, já passaram oito minutos. Lembra da regra: vinte, nem dezenove e nem trinta. Se você voltar cedo, o sinal perde o sentido, e se voltar tarde, o Zé pode achar que você foi embora.
-     타데우: 카이우, 8분 지났어. 규칙 기억하지: 20분이야, 19분도 30분도 아니고. 일찍 돌아가면 신호가 의미를 잃고, 늦게 가면 제가 네가 가 버렸다고 생각할 수 있어.
+     타데우: 카이우, 8분 지났어. 규칙 기억하지: 20분이야, 19분도 30분도 아니고. 일찍 돌아가면 신호가 의미를 잃고, 늦게 가면 제 두 히우가 네가 가 버렸다고 생각할 수 있어.
 
 066. KAIO: Estou contando. Mais doze minutos, então. Enquanto isso, o rapaz de amarelo não apareceu nesta rua, e ninguém parece interessado em mim, além do jornaleiro que quer vender uma revista.
      카이우: 세고 있어. 그럼 12분 더. 그동안 이 거리에 노란 모자는 안 나타났고, 잡지를 팔고 싶어 하는 상인 말고는 아무도 나한테 관심 없는 것 같아.
@@ -272,27 +272,27 @@
      카이우: 안 돼요, 사진은 절대 안 돼요. 사촌이 잡히면 일자리를 잃고 더 나쁜 일이 생길 수도 있어요. 본 걸 기억해서 적어 두라고만 하고 나중에 휴대폰 없이 저한테 말해 줘요.
 
 079. ZÉ: Pode deixar. E tem mais uma coisa que o senhor precisa saber: ontem à noite apareceram dois caras perguntando por um "moço do Rio, que usa boné de time". Era descrição do senhor, não era?
-     제: 알겠어요. 그리고 알아 두셔야 할 게 하나 더 있어요: 어제 밤에 두 남자가 '모자 쓴 리우 사람'을 찾는다고 물어보고 다녔어요. 카이우 씨 묘사였죠, 맞죠?
+     제: 알겠어요. 그리고 알아 두셔야 할 게 하나 더 있어요: 어젯밤에 두 남자가 '모자 쓴 리우 사람'을 찾는다고 물어보고 다녔어요. 카이우 씨 묘사였죠, 맞죠?
 
 080. KAIO: Era, sim. Isso confirma o que eu vi na rua. Você contou alguma coisa pra eles? Pode falar a verdade, eu não vou ficar bravo, só preciso saber quanto eles já sabem.
      카이우: 맞아요. 길에서 본 게 확인되네요. 그들에게 뭔가 말했나요? 사실대로 말해도 돼요, 화 안 낼게요, 그들이 얼마나 아는지만 알면 돼요.
 
-081. ZÉ: Eu falei que nunca vi ninguém assim, e ainda reclamei que turista de Rio só traz problema. Eles riram e foram embora. Mas, seu Kaio, o senhor tem que tomar cuidado, porque esse pessoal não brinca.
+081. ZÉ: Eu falei que nunca vi ninguém assim, e ainda reclamei que turista do Rio só traz problema. Eles riram e foram embora. Mas, seu Kaio, o senhor tem que tomar cuidado, porque esse pessoal não brinca.
      제: 그런 사람은 본 적 없다고 했고 리우 관광객은 문제만 가져온다고 불평까지 했어요. 그들이 웃고 가 버렸죠. 하지만 카이우 씨, 조심하셔야 해요, 이 사람들은 장난이 아니에요.
 
 082. KAIO: Obrigado, Zé. Você fez certo. Agora come o seu peixe, que eu pago a conta. Na quinta a gente se encontra de novo, mas não aqui: vou te mandar o lugar por uma mensagem curta e sem nome.
      카이우: 고마워요, 제. 잘했어요. 이제 생선 드세요, 계산은 내가 할게요. 목요일에 다시 만나요, 여기는 말고요. 이름 없는 짧은 메시지로 장소를 보낼게요.
 
 083. ZÉ: Ah, e antes que eu esqueça: a minha irmã faz uma farofa de peixe que é de chorar. Se o senhor um dia passar na minha casa, o senhor come, e eu nem aceito conversa de dieta.
-     제: 아, 잊기 전에 말씀드리면: 제 누나가 우는 사람이 생길 만큼 맛있는 생선 파로파를 만들어요. 언젠가 우리 집에 들르시면 드셔야 하고 다이어트 얘기는 안 받아요.
+     제: 아, 잊기 전에 말씀드리면: 제 누나가 눈물이 날 만큼 맛있는 생선 파로파를 만들어요. 언젠가 우리 집에 들르시면 드셔야 하고 다이어트 얘기는 안 받아요.
 
 084. KAIO: Combinado, mas só depois que a gente resolver essa história. Quando tudo acabar, eu volto aqui com a minha esposa, e a gente come a farofa da sua irmã sem olhar pra trás.
-     카이우: 좋아요, 근데 이 일을 해결한 다음에요. 모든 게 끝나면 아내랑 같이 다시 와서 누나의 파로파를 뒤 돌아볼 필요 없이 먹을게요.
+     카이우: 좋아요, 근데 이 일을 해결한 다음에요. 모든 게 끝나면 아내랑 같이 다시 와서 누나의 파로파를 뒤돌아보지 않고 먹을게요.
 
 
 ### 장면 7 — 마나우스 시내 바, 오후 4시 (축구 중계를 보며 웨이터와 수다)
 085. GARÇOM: Pois não, moço, o que vai ser? Hoje o bar está cheio porque tem jogo da Série B, e todo mundo quer ver o time daqui ganhar, ou pelo menos perder com dignidade.
-     웨이터: 네, 손님, 뭘로 하시겠어요? 오늘은 이 부(Série B) 경기가 있어서 바가 꽉 찼어요, 다들 이 동네 팀이 이기는 걸 보고 싶어 하거나, 적어도 품위 있게 지는 걸 보고 싶어 하죠.
+     웨이터: 네, 손님, 뭘로 하시겠어요? 오늘은 2부 리그(Série B) 경기가 있어서 바가 꽉 찼어요, 다들 이 동네 팀이 이기는 걸 보고 싶어 하거나, 적어도 품위 있게 지는 걸 보고 싶어 하죠.
 
 086. KAIO: Uma água com gás e um pastel de queijo, por favor. Eu sou carioca, torço pro Tijuca Atlético, então hoje eu vou torcer pro time da casa, só pra não arrumar briga.
      카이우: 탄산수 한 잔이랑 치즈 파스텔 하나 주세요. 저는 리우 사람이고 치주카 아틀레치쿠를 응원하는데, 오늘은 싸우기 싫으니까 홈팀을 응원할게요.
@@ -332,17 +332,17 @@
 097. TIÃO: Boa tarde. O senhor é o rapaz que esteve no meu escritório na sexta, não é? Eu desliguei o telefone no sábado sem dizer nada, e peço desculpa, mas tive medo. Um homem na minha idade aprende a ter medo.
      티앙: 안녕하세요. 금요일에 사무실에서 만났던 그 청년이죠? 토요일 전화에서 말을 못 하고 끊어서 미안해요. 제 나이가 되면 두려움을 배우게 되거든요.
 
-098. KAIO: Boa tarde, seu Tião. Obrigado por vir. Não precisa se desculpar, o senhor está com a razão de ter medo. Eu escolhi a igreja porque aqui ninguém levanta a voz, e o senhor pode falar baixo.
-     카이우: 안녕하세요, 티앙 씨. 와 주셔서 고맙습니다. 사과하실 필요 없어요, 두려움을 느끼시는 게 당연해요. 여기 성당은 아무도 큰 소리를 내지 않아서 조용히 말씀하실 수 있어서 골랐어요.
+098. KAIO: Boa tarde, seu Tião. Obrigado por vir. Não precisa se desculpar, o senhor tem razão de ter medo. Eu escolhi a igreja porque aqui ninguém levanta a voz, e o senhor pode falar baixo.
+     카이우: 안녕하세요, 티앙 씨. 와 주셔서 고맙습니다. 사과하실 필요 없어요, 두려움을 느끼시는 게 당연해요. 여기 성당은 아무도 큰 소리를 내지 않으니 조용히 말씀하실 수 있어서 골랐어요.
 
 099. TIÃO: A minha Lúcia também rezava aqui toda quinta-feira. Eu venho há vinte anos, sabe? É o único lugar onde eu penso direito. Mas, moço, eu preciso saber, o senhor trabalha pra quem?
-     티앙: 제 아내 루시아도 예전엔 목요일마다 여기 기도하러 왔어요. 저는 20년째 계속 와요, 아시죠? 제대로 생각할 수 있는 유일한 곳이거든요. 그런데 젊은이, 알고 싶어요, 누구 밑에서 일하세요?
+     티앙: 제 아내 루시아도 예전엔 목요일마다 여기로 기도하러 왔어요. 저는 20년째 계속 와요, 아시죠? 제대로 생각할 수 있는 유일한 곳이거든요. 그런데 젊은이, 알고 싶어요, 누구 밑에서 일하세요?
 
 100. KAIO: Eu sou funcionário público, seu Tião, do governo federal, assim como o senhor. Trabalho com a conferência de documentos e de licenças, e o alvará da mina do Rio Preto me chamou atenção.
      카이우: 저는 공무원이에요, 티앙 씨, 연방정부 소속이고요, 당신과 같죠. 서류와 허가 확인 일을 하는데 리우 프레투 광산 허가서가 눈에 띄었어요.
 
 101. TIÃO: Chamou atenção... Eu sabia que um dia alguém ia perguntar. Aquele processo, moço, eu nunca quis assinar. Eu fiz o parecer técnico, mas a decisão final já veio pronta, com um nome que eu nem conheço.
-     티앙: 눈에 띄었다... 언젠가 누군가 물어볼 줄 알았어요. 그 서류는 제가 서명하고 싶지 않았어요. 기술 의견서는 제가 썼지만 최종 결정은 이미 완성되어 왔고 제가 모르는 이름이 적혀 있었어요.
+     티앙: 눈에 띄었다... 언젠가 누군가 물어볼 줄 알았어요. 그 서류는 제가 서명하고 싶지 않았어요. 기술 의견서는 제가 썼지만 최종 결정은 이미 다 정해져서 내려왔고 제가 모르는 이름이 적혀 있었어요.
 
 102. KAIO: Um nome que o senhor não conhece? Isso é importante. Consegue lembrar as letras da assinatura, ainda que só as iniciais? Qualquer pedacinho já nos ajuda a descobrir quem é.
      카이우: 모르는 이름이라고요? 중요한 얘기네요. 서명의 글자를, 머리글자만이라도 기억하세요? 작은 조각이라도 누구인지 알아내는 데 도움이 돼요.
@@ -350,7 +350,7 @@
 103. TIÃO: Eu lembro de um "A" grande e de um "L" no fim, tudo muito inclinado, de caneta azul-escura. Mas o senhor me desculpe, eu estou com medo de falar mais. Se eu falar tudo hoje, eles me encontram amanhã.
      티앙: '에이'가 크게, 끝에는 '엘'이 있고 전부 많이 기울어진 짙은 파란색 펜 글씨였어요. 하지만 죄송해요, 더 말하는 게 무서워요. 오늘 전부 말하면 내일 그들이 저를 찾아낼 거예요.
 
-104. KAIO: Não se preocupe, o senhor não precisa contar tudo agora. A gente vai devagar, no seu tempo. Só me promete uma coisa: se alguém fizer pressão, ligue pra este número, a qualquer hora.
+104. KAIO: Não se preocupe, o senhor não precisa contar tudo agora. A gente vai devagar, no seu tempo. Só me prometa uma coisa: se alguém fizer pressão, ligue pra este número, a qualquer hora.
      카이우: 걱정 마세요, 지금 전부 말하실 필요 없어요. 천천히, 당신 속도에 맞춰 갈게요. 하나만 약속해 주세요: 누가 압박하면 언제든 이 번호로 전화하세요.
 
 105. TIÃO: Eu prometo. Mas, moço, eu quero que o senhor saiba: eu não sou herói. Eu sou só um funcionário que gosta de pasta organizada e carimbo no lugar. Se um dia eu virar problema, não me deixem sozinho.
@@ -362,13 +362,13 @@
 
 ### 장면 9 — 마나우스 호텔 방, 밤 10시 (결과 보고와 불안한 단서)
 107. KAIO: Dona Helena, desculpe ligar tarde. Terminei o dia e posso fazer o relatório: os sinais funcionaram, e a gente confirmou duas coisas, uma boa e outra ruim.
-     카이우: 엘레나 팀장님, 늦게 전화해 죄송해요. 하루가 끝났고 보고드릴 수 있어요. 경로가 효과가 있었고 두 가지가 확인됐는데 하나는 좋고 하나는 나쁩니다.
+     카이우: 엘레나 팀장님, 늦게 전화해 죄송해요. 하루가 끝났고 보고드릴 수 있어요. 신호가 효과가 있었고 두 가지가 확인됐는데 하나는 좋고 하나는 나쁩니다.
 
 108. HELENA: Comece pela ruim, Kaio. Eu prefiro acabar logo com o trem que me tira o sono, e depois a gente conversa da boa com calma, tomando um café.
      엘레나: 나쁜 것부터 시작해요, 카이우. 잠을 못 자게 만드는 일부터 빨리 끝내 두고, 좋은 건 그다음에 커피 마시면서 차분히 얘기해요.
 
 109. KAIO: A ruim é que o rapaz de boné amarelo me vigiou na praça do teatro, e o Zé também o viu perto do restaurante. Não parece coincidência, e alguém sabe que eu estou na cidade.
-     카이우: 나쁜 건 노란 모자 청년이 오늘 광장에서 저를 지켜봤고, 제도 식당 앞에서 그를 봤다는 거예요. 우연으로 보이지 않고, 누군가 제가 이 도시에 있다는 걸 알아요.
+     카이우: 나쁜 건 노란 모자 청년이 오늘 광장에서 저를 지켜봤고, 제 두 히우도 식당 앞에서 그를 봤다는 거예요. 우연으로 보이지 않고, 누군가 제가 이 도시에 있다는 걸 알아요.
 
 110. HELENA: Isso confirma o que eu temia. Então, a partir de amanhã, nada de hotel no mesmo nome e nada de telefone normal. O Tadeu vai trocar o seu quarto de tarde, e você vai mudar de hotel sem avisar ninguém.
      엘레나: 제가 두려워하던 게 확인됐네요. 그럼 내일부터 같은 이름으로 호텔 묵지 말고 일반 전화도 쓰지 말아요. 타데우가 오후에 방을 바꿀 거고 당신은 아무에게도 알리지 않고 호텔을 옮겨요.
@@ -382,7 +382,7 @@
 113. HELENA: Faça isso, Tadeu, mas com calma. Letras não bastam, a gente precisa de um nome inteiro, um documento e uma testemunha. Kaio, o Tião tem medo, e medo é uma coisa que a gente respeita.
      엘레나: 그렇게 해요, 타데우, 하지만 차분히요. 글자만으로는 부족해요, 이름 전체와 문서 하나와 증인이 필요해요. 카이우, 티앙은 두려워하고 있고 두려움은 존중해 줘야 하는 거예요.
 
-114. KAIO: Eu sei. Combinei de encontrar com ele de novo na quinta, e vou ficar uma hora antes pra garantir que ninguém está de olho no lugar. Vou combinar sinais novos, que ninguém conhece.
+114. KAIO: Eu sei. Combinei de encontrar com ele de novo na quinta, e vou chegar uma hora antes pra garantir que ninguém está de olho no lugar. Vou combinar sinais novos, que ninguém conhece.
      카이우: 알아요. 목요일에 그를 다시 만나기로 했고, 한 시간 전에 가서 주변이 이상하지 않은지 볼 거예요. 신호도 새로 정할게요, 아무도 모르는 걸로요.
 
 115. HELENA: Ótimo. Agora vai dormir, que você está com voz de cansado. E coma alguma coisa de verdade, não só pastel, que a sua mãe me liga pra reclamar.
@@ -412,7 +412,7 @@
      카이우: 머리카락이 바닥에 있어. 그럼 누군가 문을 연 거야. 아무것도 만지지 않고 천천히 들어가서 먼저 가방이랑 컴퓨터랑 서류 넣은 서랍을 볼게.
 
 123. TADEU: Calma, e respira fundo. Se tiver alguém lá dentro, você não entra sozinho. Eu posso pedir pro gerente do hotel mandar o segurança subir, e a gente fala que foi um vazamento de água.
-     타데우: 침착하고 심호흡해. 안에 누가 있으면 혼자 들어가지 마. 호텔 지배인에게 경비를 올려 보내 달라고 하고 누수라고 둘러댈 수 있어. 
+     타데우: 침착하고 심호흡해. 안에 누가 있으면 혼자 들어가지 마. 호텔 지배인에게 경비를 올려 보내 달라고 하고 누수라고 둘러댈 수 있어.
 
 124. KAIO: Não tem ninguém. A luz está apagada e eu ouço só o ar-condicionado. A mala está no mesmo lugar, mas o zíper está virado pro lado contrário do que eu deixei. Alguém olhou aqui.
      카이우: 아무도 없어. 불이 꺼져 있고 에어컨 소리만 들려. 가방은 같은 자리지만 지퍼가 내가 둔 것과 반대 방향이야. 누군가 여기를 봤어.
@@ -424,7 +424,7 @@
      카이우: 사본만 있었고 여기 있는데 접힌 방식이 달라. 그들이 사진을 찍었어, 틀림없어. 이제 내가 리우 프레투 광산 허가서를 정확히 들여다보고 있다는 걸 알아.
 
 127. TADEU: Então amanhã é troca de hotel e troca de nome. Eu vou te mandar uma identidade de consultor de logística, e você vai dizer pro mundo inteiro que está aqui por causa de caminhões e de armazéns.
-     타데우: 그럼 내일은 호텔도 이름도 바꿔. 물류 컨설턴트 신분을 보낼게, 그리고 온 세상에 트럭과 창고 때문에 왔다고 말해. 
+     타데우: 그럼 내일은 호텔도 이름도 바꿔. 물류 컨설턴트 신분을 보낼게, 그리고 온 세상에 트럭과 창고 때문에 왔다고 말해.
 
 128. KAIO: Consultor de logística, é? Minha mãe ia ficar orgulhosa: finalmente um trabalho que ela consegue explicar pra Dona Lúcia sem inventar nada. Manda tudo, que eu estudo a noite inteira.
      카이우: 물류 컨설턴트요? 엄마가 자랑스러워하겠네, 드디어 루시아 부인에게 아무것도 지어내지 않고 설명할 수 있는 직업이야. 다 보내, 밤새 공부할게.

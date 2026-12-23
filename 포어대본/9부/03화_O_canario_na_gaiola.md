@@ -24,7 +24,6 @@
 - **pelo andar da carruagem** — 되어 가는 꼴로 보아
 - **entrar numa fria** — 곤경에 빠지다
 - **o barato sai caro** — 싼 게 비지떡이다(속담)
-- **passar o pente-fino** — 샅샅이 훑어보다
 - **a olho nu** — 육안으로
 - **contra a luz** — 빛에 비춰
 
@@ -40,7 +39,7 @@
 003. FAUSTO: E a segunda assinatura? Eu consigo ver a linha, mas o traço está tão apagado que parece uma sombra, e o carimbo abaixo está borrado de propósito. Alguém que apaga o carimbo de um documento oficial costuma saber exatamente o que faz.
      파우스투: 두 번째 서명은요? 선은 보이는데 획이 너무 흐려서 그림자 같고, 아래 도장도 일부러 번지게 찍혔군요. 공식 문서의 도장을 흐리게 만드는 사람은 대개 자기가 뭘 하는지 정확히 압니다.
 
-004. KAIO: Eu conheço o Wagner. Ele me deu aula de arquivologia no curso de formação, um homem seco, que nunca assinou um papel sem ler três vezes. Ele estaria vivo e com a cabeça boa pra explicar essa saída, se a gente conseguisse falar com ele.
+004. KAIO: Eu conheço o Wagner. Ele me deu aula de arquivologia no curso de formação, um homem seco, que nunca assinou um papel sem ler três vezes. Ele está vivo e com a cabeça boa, e podia explicar essa saída se a gente conseguisse falar com ele.
      카이우: 바그네르는 알아요. 양성 과정에서 문서 관리학을 가르쳤는데, 세 번 읽지 않고는 서류에 서명한 적 없는 건조한 사람이죠. 연락이 닿으면 살아서 정신 멀쩡하게 이 반출을 설명할 수 있을 겁니다.
 
 005. TADEU: Eu já tentei hoje cedo. Ele mora em Cabo Frio, a esposa atendeu e disse que ele está na pescaria até o fim de semana, sem sinal de celular. É aquele tipo de pescaria que parece conveniente demais, tá ligado?
@@ -71,7 +70,7 @@
      타데우: 카드 명단은요, 엘레나? 마흔 명과 열한 명을 대조하니 네 이름이 남았어요. 행정부의 호제리우 피멘텔, 등록 담당 베아트리스 칸투아리아, 아무도 비활성화 안 한 옛 토큰이 있는 바그네르 라세르다, 그리고 오레스치스 비레라요.
 
 014. KAIO: O Orestes está na lista só porque ele escolheu a casa há anos e tem acesso de supervisor ao sistema velho. Eu botaria a mão no fogo por ele, e não digo isso como defesa, digo como fato: ele é a razão de eu estar aqui.
-     카이우: 오레스치스가 명단에 있는 건 몇 년 전 그가 집을 골랐고 옛 시스템의 감독 권한이 있어서일 뿐이에요. 저는 그를 위해 손을 불에 넣을 수 있고, 변호가 아니라 사실로 말합니다. 그는 제가 여기 있는 이유예요.
+     카이우: 오레스치스가 명단에 있는 건 몇 년 전 그가 집을 골랐고 옛 시스템의 감독 권한이 있어서일 뿐이에요. 저는 그를 두고 손에 장을 지질 수 있고, 변호가 아니라 사실로 말합니다. 그는 제가 여기 있는 이유예요.
 
 015. FAUSTO: Compreendo o afeto, senhor Mendonça, mas o sistema não conhece afeto. Ele registra acesso. Os quatro nomes ficam na lista, todos eles, com a mesma presunção de inocência e a mesma obrigação de serem verificados.
      파우스투: 애정은 이해하지만, 멘돈사 씨, 시스템은 애정을 모릅니다. 접근만 기록하죠. 네 이름은 모두 같은 무죄 추정과 같은 검증 의무를 지닌 채 명단에 남습니다.
@@ -96,7 +95,7 @@
 021. FAUSTO: Eu preciso garantir, passando um pente-fino em cada passo, que a Corregedoria registre essa operação desde o início, com data, hora e lista de quem recebeu o quê. Se um dia alguém disser que a Dona Helena armou uma situação, o registro tem que provar que foi transparente e autorizado.
      파우스투: 각 단계를 샅샅이 훑으며 감찰실이 이 작전을 처음부터 날짜, 시각, 누가 무엇을 받았는지 명단과 함께 기록해야 합니다. 언젠가 엘레나 여사가 상황을 꾸몄다고 누가 말하면, 기록이 투명하고 승인된 것임을 증명해야 하니까요.
 
-022. HELENA: É exatamente o que eu quero. A chave que liga cada versão ao seu destinatário vai num envelope lacrado, com a minha assinatura e a sua, e fica guardada no cofre da Corregedoria. Ninguém abre sem a gente dois presente.
+022. HELENA: É exatamente o que eu quero. A chave que liga cada versão ao seu destinatário vai num envelope lacrado, com a minha assinatura e a sua, e fica guardada no cofre da Corregedoria. Ninguém abre sem nós dois presentes.
      엘레나: 제가 바라는 바로 그거예요. 각 버전을 수신자와 연결하는 열쇠는 제 서명과 당신 서명이 있는 봉인 봉투에 넣어 감찰실 금고에 보관해요. 우리 둘이 함께 있지 않으면 아무도 열지 못해요.
 
 023. FAUSTO: Concordo. Eu bato o martelo, com uma condição: o senhor Mendonça não participa da distribuição. Ele não escolhe versões, não entrega nada a ninguém e não sabe a chave, porque ele está sob investigação e eu não posso arriscar a validade da prova.
@@ -136,7 +135,7 @@
      타데우: 눈이 좋네요, 줄리아. 그건 젤 볼펜 잉크를 용제로 지우려 한 흔적이에요. 서명을 지우려는 사람은 의도치 않게 얼룩을 남기고, 그 얼룩이 또 다른 종류의 서명이죠.
 
 034. KAIO: E o carimbo borrado? A chefe disse que parecia de propósito, e eu concordo, mas queria entender como a gente prova isso, em vez de só sentir que foi de propósito.
-     카이우: 번진 도장은요? 상관님이 일부러 같다고 하셨고 저도 동의하지만, 일부러 같다는 느낌 말고 어떻게 증명하는지 이해하고 싶어요.
+     카이우: 번진 도장은요? 팀장님이 일부러 그런 것 같다고 하셨고 저도 동의하지만, 일부러 그랬다는 느낌 말고 어떻게 증명하는지 이해하고 싶어요.
 
 035. TADEU: Pela ordem dos traços. Quando o carimbo vem antes da assinatura, a tinta da caneta escorrega por cima da borracha. Aqui é o contrário: o carimbo está por cima da linha, e a borda dele foi arrastada com o dedo, em um só sentido, para esconder a data.
      타데우: 선의 순서로요. 도장이 서명보다 먼저 찍히면 펜 잉크가 도장 위에서 미끄러져요. 여기는 반대예요. 도장이 선 위에 있고, 날짜를 가리려고 가장자리를 손가락으로 한쪽 방향으로 끌었어요.
@@ -157,7 +156,7 @@
      엘레나: 두 부 작성해, 타데우, 하나는 나, 하나는 파우스투에게, 각 단서의 사진을 붙여서. 나중에 우리가 위조를 지어냈다고 하는 사람이 있으면 자외선 사진이 대신 답할 거야.
 
 041. FAUSTO: Eu cheguei no meio da explicação e não quis interromper. A conclusão técnica me parece sólida, mas eu peço uma segunda perícia no laboratório da corregedoria, com um perito que não pertença a esta equipe.
-     파우스투: 설명 도중에 도착했는데 끊고 싶지 않았습니다. 기술적 결론은 탄탄해 보이지만, 이 팀에 속하지 않은 감정관이 감찰부 실험실에서 2차 감정을 해 주기를 요청합니다.
+     파우스투: 설명 도중에 도착했는데 끊고 싶지 않았습니다. 기술적 결론은 탄탄해 보이지만, 이 팀에 속하지 않은 감정관이 감찰실 실험실에서 2차 감정을 해 주기를 요청합니다.
 
 042. TADEU: Concordo, doutor, e fico até aliviado, porque perícia que ninguém confere é só opinião de quem gosta de luz roxa. Eu preparo o material hoje, e a folha original só sai da sala com duas assinaturas.
      타데우: 동의합니다, 박사님, 오히려 마음이 놓여요. 아무도 검증하지 않는 감정은 보라색 빛을 좋아하는 사람의 의견일 뿐이니까요. 오늘 자료를 준비하고, 원본은 두 사람 서명 없이는 방을 나가지 않아요.
@@ -168,7 +167,7 @@
 043. HELENA: Se alguém fabricou o papel, esse alguém ainda acha que o papel passou despercebido. Eu proponho um memorando falso sobre um apartamento novo no Rio, para uma fonte do Ministério da Fazenda, que chegaria na quinta-feira à noite.
      엘레나: 누가 서류를 만들었다면 그 사람은 아직 그 서류가 들키지 않았다고 믿고 있어. 재무부 소식통이 목요일 밤에 도착한다는 내용으로 리우의 새 아파트에 관한 가짜 메모를 만들자고 제안해.
 
-044. KAIO: Eu entendo o objetivo, e o senhor Fausto também vai precisar entender, porque isso mexe com o grupo todo. Quatro pessoas recebem uma cópia, e nenhuma pode saber que as outras receberam algo parecido.
+044. KAIO: Eu entendo o objetivo, e o doutor Fausto também vai precisar entender, porque isso mexe com o grupo todo. Quatro pessoas recebem uma cópia, e nenhuma pode saber que as outras receberam algo parecido.
      카이우: 목적은 이해하고, 파우스투 박사님도 이해하셔야 해요, 팀 전체가 얽히니까요. 네 사람이 사본을 받고, 누구도 다른 사람이 비슷한 걸 받았다는 걸 알면 안 돼요.
 
 045. TADEU: Eu já tenho quatro variações pensadas. Na A, o apartamento é o 703 na Rua Almirante Alexandrino. Na B, o 704 na mesma rua. Na C, o 703 na Joaquim Murtinho, e na D, o 704 na Murtinho.
@@ -181,7 +180,7 @@
      카이우: 그리고 문서는 진짜처럼 보여야 해요. 맨 위에 "비공개" 분류, 프로토콜 번호, 날짜, 수신자, 처음에 건조한 문장 하나. 이제 위조가 어떤 실수를 하는지 정확히 아니까 우리는 그 실수를 하지 않죠.
 
 048. TADEU: Boa, a gente aprendeu com o falsário. Papel da gráfica oficial, numeração do ano certo e carimbo seco na ordem certa. O único defeito que eu deixo é uma letra a menos em "reservado", que um burocrata cansado deixaria passar.
-     타데우: 좋아요, 위조범에게서 배웠네요. 공식 인쇄소 용지, 올해에 맞는 번호, 올바른 순서의 건식 도장이요. 제가 남기는 유일한 결함은 피곤한 관료가 놓칠 법한 "reservado"의 글자 하나 빠뜨림이에요.
+     타데우: 좋아요, 위조범에게서 배웠네요. 공식 인쇄소 용지, 올해에 맞는 번호, 올바른 순서의 엠보싱 도장이요. 제가 남기는 유일한 결함은 피곤한 관료가 놓칠 법한 "reservado"의 글자 하나 빠뜨림이에요.
 
 049. HELENA: Rubrico eu mesma depois que você terminar. O prazo: a fonte chega às vinte horas da quinta e fica três dias, o que cria urgência sem exagero. Agora vamos decidir quem entrega, quando, e em que ordem.
      엘레나: 네가 끝내면 내가 직접 약식 서명할게. 기한은 소식통이 목요일 저녁 8시에 도착해 사흘 머무는 걸로, 과하지 않게 급박함을 만들어. 이제 누가, 언제, 어떤 순서로 전달할지 정하자.
@@ -196,7 +195,7 @@
      엘레나: 그럼 그렇게 정하자. 카이우는 관리 대장을 맡고, 수령자 명단은 내가 만들어. 이 방 밖에서는 아무도 이 시험을 몰라야 하고, 복도나 커피 자리에도 이 얘기는 가지 않아.
 
 053. KAIO: Entendido, chefe. E se eu puder dizer uma coisa: eu preferia que a gente não precisasse enganar quatro colegas para provar que um falsário existe, mas entendo que essa é a parte feia do trabalho.
-     카이우: 알겠습니다, 상관님. 한 가지 말씀드리면, 위조범이 있다는 걸 증명하려고 동료 네 명을 속이지 않아도 되면 좋겠지만, 그게 이 일의 추한 부분이라는 건 이해해요.
+     카이우: 알겠습니다, 팀장님. 한 가지 말씀드리면, 위조범이 있다는 걸 증명하려고 동료 네 명을 속이지 않아도 되면 좋겠지만, 그게 이 일의 추한 부분이라는 건 이해해요.
 
 054. HELENA: É a parte feia, e é por isso que eu falo com os quatro depois, qualquer que seja o resultado. Quem é inocente merece saber que serviu de prova de que a casa estava limpa. Agora mãos à obra, que o relógio não espera.
      엘레나: 추한 부분이 맞고, 그래서 결과가 어떻든 나중에 네 사람 모두와 얘기할 거야. 결백한 사람은 집이 깨끗하다는 증명에 쓰였다는 걸 알 자격이 있어. 자, 일하자, 시계는 기다려 주지 않아.
@@ -206,7 +205,7 @@
      오레스치스: 아들아, 일부러 널 찾아왔다. 엘레나가 날 불러 명단에 대해 설명했고, 네게 직접 말하고 싶었다. 이해하고, 포함된 것에 대해 서운함이 전혀 없다고.
 
 056. KAIO: Eu fiquei preocupado com o senhor. Eu falei na reunião que botaria a mão no fogo, e o Fausto respondeu que o sistema não conhece afeto. Eu detesto ver o seu nome numa lista de suspeitos, mesmo sabendo que é só um protocolo.
-     카이우: 선배님이 걱정됐어요. 회의에서 손을 불에 넣겠다고 했더니 파우스투가 시스템은 애정을 모른다고 답했죠. 단지 프로토콜이라는 걸 알아도 선배님 이름이 용의자 명단에 있는 게 싫어요.
+     카이우: 선배님이 걱정됐어요. 회의에서 손에 장을 지지겠다고 했더니 파우스투가 시스템은 애정을 모른다고 답했죠. 단지 프로토콜이라는 걸 알아도 선배님 이름이 용의자 명단에 있는 게 싫어요.
 
 057. ORESTES: O Fausto está certo, e eu teria feito igual. Quando eu era chefe de seção, eu mesmo montei uma lista com dois amigos meus, e um deles era culpado, e ainda hoje eu me pergunto se eu teria percebido sem o protocolo, sem frieza.
      오레스치스: 파우스투가 옳고 나라도 그렇게 했을 거다. 과장 시절 내가 친구 둘이 든 명단을 만들었는데 그중 하나가 범인이었어. 프로토콜과 냉정함이 없었으면 내가 알아챘을지 지금도 스스로 묻는단다.
@@ -227,10 +226,10 @@
      카이우: 감사해요, 오레스치스. 그리고 내일 상파울루 회의에 가시죠? 시험이 진행되는 동안 선배님이 자리에 없으면 엘레나가 어디 계신지, 누가 함께 있는지 알고 싶어 할 테니까요.
 
 063. ORESTES: Eu vou pro Congresso de Segurança Institucional, saio de manhã e volto na sexta. Vou avisar a Helena do hotel e do telefone. E não se preocupa comigo, que eu sou um velho, mas um velho organizado, e a ficha de viagem eu entrego em dobro.
-     오레스치스: 제도 안보 학회에 간다. 아침에 떠나 금요일에 돌아온다. 엘레나에게 호텔과 전화번호를 알리마. 그리고 걱정 마라, 늙었지만 정리 잘하는 늙은이고 출장 서류도 두 부 제출한다.
+     오레스치스: 기관 안보 회의에 간다. 아침에 떠나 금요일에 돌아온다. 엘레나에게 호텔과 전화번호를 알리마. 그리고 걱정 마라, 늙었지만 정리 잘하는 늙은이고 출장 서류도 두 부 제출한다.
 
 064. KAIO: Isso me tranquiliza, mas eu sei que não deveria ser eu a perguntar. Desculpa a pergunta indevida, é o meu lado rato de arquivo que não descansa. Cuide-se, Orestes, e coma direito, que o senhor também anda abatido.
-     카이우: 안심은 되지만 제가 물을 일이 아니란 건 알아요. 부적절한 질문 죄송해요, 쉬지 않는 문서 쥐 기질이라서요. 몸조심하세요, 오레스치스, 잘 챙겨 드세요, 선배님도 지쳐 보이세요.
+     카이우: 안심은 되지만 제가 물을 일이 아니란 건 알아요. 부적절한 질문 죄송해요, 쉬지 않는 서류 벌레 기질이라서요. 몸조심하세요, 오레스치스, 잘 챙겨 드세요, 선배님도 지쳐 보이세요.
 
 065. ORESTES: Me diz uma coisa, meu filho, só por curiosidade de velho: se você fosse quem escreveu esse memorando, em que lugar da frase você esconderia o erro de digitação que a Helena certamente colocou aí dentro?
      오레스치스: 하나 말해 보렴, 아들아, 늙은이의 호기심으로. 네가 이 메모를 쓴 사람이라면, 엘레나가 분명히 넣었을 오타를 문장 어디에 숨기겠니?
@@ -256,9 +255,9 @@
      카이우: 엄마와 오렌지 시럽을 믿어요. 일요일 경기는 보셨어요? 라디오 중계가 골이 나기도 전에 아줄랑 골을 말했어요, 아나운서가 '골!' 하고 소리쳤는데 공은 아직 중원에 있었어요.
 
 072. NEIDE: Ah, eu ouvi isso, o locutor era aquele rapaz novo que fica empolgado antes da hora. A Dona Zuleide quase teve um troço, ficou de pé na sala, gritou, e depois sentou e disse que o homem merecia uma promessa a Santo Expedito.
-     네이지: 아, 들었어, 그 흥분을 일찍 하는 새 아나운서였지. 도냐 줄레이지는 거의 졸도할 뻔해서 거실에 일어나 소리치다가 앉더니 그 사람도 산투 이스페지투께 서원을 해야 한다고 했어.
+     네이지: 아, 들었어, 너무 일찍 흥분하는 새 아나운서였지. 도냐 줄레이지는 거의 졸도할 뻔했어, 거실에서 벌떡 일어나 소리치다가 앉더니 그 사람도 산투 이스페지투께 서원을 해야 한다고 했어.
 
-073. KAIO: Ha, ha, ha, a Dona Zuleide tem promessa pra tudo: pro time, pro locutor, pro joelho. Mãe, a senhora pode dar um abraço nela por mim? E diz que quando o Azulão subir da zona de rebaixamento, eu pago a promessa em dinheiro, pra ela não precisar subir de joelhos.
+073. KAIO: Ha, ha, ha, a Dona Zuleide tem promessa pra tudo: pro time, pro locutor, pro joelho. Mãe, a senhora pode dar um abraço nela por mim? E diz que quando o Azulão sair da zona de rebaixamento, eu pago a promessa em dinheiro, pra ela não precisar subir de joelhos.
      카이우: 하하하, 도냐 줄레이지는 팀, 아나운서, 무릎까지 모든 것에 서원이 있네요. 엄마, 제 대신 그분을 안아 주실래요? 그리고 아줄랑이 강등권을 벗어나면 제가 서원을 돈으로 대신 갚겠다고 전해 주세요, 무릎으로 안 올라가도록요.
 
 074. NEIDE: Eu falo, mas ela vai dizer que promessa não se paga com dinheiro, se paga com suor. Ela é teimosa, Kaio, igual a você. Come bem, meu filho, e cuida dessa cabeça, que ultimamente você anda com a voz de quem não dormiu direito.
@@ -272,7 +271,7 @@
 
 
 ### 장면 7 — ABIN 구내식당, 오후 3시 (축구 중계 논쟁)
-077. JÚLIA: Senta aqui, Kaio, e me ajuda a resolver uma discussão. O Tadeu está dizendo que o Sport do Recife é maior do que o Tijuca Atlético, e eu falei que isso é uma ofensa pessoal ao senhor, que é o único azulão da Agência.
+077. JÚLIA: Senta aqui, Kaio, e me ajuda a resolver uma discussão. O Tadeu está dizendo que o Sport do Recife é maior do que o Tijuca Atlético, e eu falei que isso é uma ofensa pessoal a você, que é o único azulão da Agência.
      줄리아: 여기 앉아요, 카이우, 논쟁 좀 풀어 줘요. 타데우는 헤시피의 스포르치가 치주카 아틀레치쿠보다 크다고 하는데, 제가 그건 기관의 유일한 아줄랑인 선배님에 대한 개인적 모욕이라고 했어요.
 
 078. TADEU: Eu não falei que o Sport é maior em títulos, eu falei que é maior em torcida, e em barulho. Quando o Sport joga, o Recife inteiro para, até os caranguejos saem do mangue pra ouvir o rádio, visse?
@@ -311,7 +310,7 @@
 
 ### 장면 8 — 작전실, 오후 5시 (배포 절차와 기록)
 089. HELENA: Muito bem, vamos à entrega. A Júlia vai levar o envelope do Rogério Pimentel, na Administração, em mãos e com recibo. Eu não confio em e-mail pra isso, porque e-mail deixa rastro que eu não controlo e pode ser copiado antes de chegar.
-     엘레나: 좋아요, 전달로 가죠. 줄리아가 행정부의 호제리우 피멘텔에게 봉투를 직접, 영수증과 함께 가져가요. 이건 이메일을 못 믿어요. 이메일은 내가 통제 못 하는 흔적을 남기고 도착 전에 복사될 수 있으니까요.
+     엘레나: 좋아요, 전달로 가죠. 줄리아가 행정부의 호제리우 피멘텔에게 봉투를 직접, 영수증과 함께 가져가요. 이메일은 못 믿어요. 이메일은 내가 통제 못 하는 흔적을 남기고 도착 전에 복사될 수 있으니까요.
 
 090. JÚLIA: Entendi. Eu entrego em mãos, peço que ele assine o recibo com data e hora, e volto direto pra cá, sem parar no caminho. Posso perguntar se eu devo observar a reação dele quando ele abrir o envelope?
      줄리아: 알겠어요. 직접 전달하고 날짜와 시각이 있는 영수증에 서명하게 한 뒤 도중에 서지 않고 곧장 돌아올게요. 그가 봉투를 열 때 반응을 관찰해도 되는지 물어도 돼요?
@@ -319,7 +318,7 @@
 091. HELENA: Observa, mas não interpreta, que é uma armadilha de iniciante. Cara de espanto pode ser de culpado ou de inocente. Se ele ler na sua frente e ficar pálido, anota "ficou pálido", e deixa a análise pra gente.
      엘레나: 관찰하되 해석하지 마요, 초보의 함정이에요. 놀란 표정은 범인일 수도 결백한 사람일 수도 있어요. 그가 당신 앞에서 읽고 창백해지면 '창백해짐'이라고 적고 분석은 우리에게 맡겨요.
 
-092. JÚLIA: Anotado. E o das outras duas pessoas? A Beatriz Cantuária eu conheço do refeitório, ela é muito simpática, e acho que eu fico com o pé atrás de desconfiar de alguém tão gentil, mas eu entendo que o protocolo não olha pra simpatia.
+092. JÚLIA: Anotado. E o das outras duas pessoas? A Beatriz Cantuária eu conheço do refeitório, ela é muito simpática, e eu fico meio sem jeito de desconfiar de alguém tão gentil, mas eu entendo que o protocolo não olha pra simpatia.
      줄리아: 알겠어요. 나머지 두 사람은요? 베아트리스 칸투아리아는 식당에서 알아요, 아주 친절하고, 그렇게 상냥한 사람을 의심한다는 게 꺼려지지만 프로토콜은 친절함을 안 본다는 건 이해해요.
 
 093. HELENA: O Tadeu entrega à Beatriz amanhã cedo, e o do Wagner vai pelo correio registrado, porque ele está em Cabo Frio, e o do Orestes você ouviu: já entregue, e ele confirmou por escrito. São quatro envelopes, quatro dias, quatro lugares.
@@ -372,7 +371,7 @@
 108. KAIO: Pode deixar, Helena, eu durmo e acordo às quatro, com café. Maggie, eu te mando por canal seguro, às quatro e meia, a lista dos três pontos do Rio onde o homem pode aparecer. Se você tiver alguma informação nova antes disso, me liga direto.
      카이우: 맡기세요, 엘레나, 자고 4시에 커피와 함께 일어날게요. 매기, 4시 반에 안전 채널로 그 남자가 나타날 수 있는 리우 세 곳의 목록을 보낼게요. 그 전에 새 정보가 있으면 직접 전화 주세요.
 
-109. MAGGIE: Eu ligo, mesmo que seja às três da manhã. [em inglês] E, Kaio, um conselho de amiga: quem preparou isso pensou em cada passo seu e do Helena, e eu tenho a impressão de que cada passo nosso vai estar escrito no roteiro dele.
+109. MAGGIE: Eu ligo, mesmo que seja às três da manhã. [em inglês] E, Kaio, um conselho de amiga: quem preparou isso pensou em cada passo seu e da Helena, e eu tenho a impressão de que cada passo nosso vai estar escrito no roteiro dele.
      매기: 전화할게요, 새벽 3시라도. (영어로) 그리고 카이우, 친구로서 조언이에요. 이걸 준비한 사람은 당신과 엘레나의 모든 걸음을 생각했고, 우리의 걸음 하나하나가 그의 각본에 적혀 있을 것 같아요.
 
 110. KAIO: Eu também tenho essa impressão, Maggie, e por isso a gente tem que escrever uma cena que ele não previu. Obrigado pelo aviso, e dorme um pouco, que no seu fuso já é de madrugada.

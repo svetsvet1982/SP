@@ -179,7 +179,7 @@
 049. KAIO: Mãe, como é que a senhora descobriu que eu estou na Europa? Eu disse que ia pra um lugar frio e que não podia falar o nome, e a senhora já me ligou no hotel.
      카이우: 엄마, 제가 유럽에 있는 건 어떻게 아셨어요? 추운 곳에 간다고만 하고 이름은 못 말한다고 했는데 호텔로 전화하셨네요.
 
-050. NEIDE: Ora, a Luíza falou que você levou casaco grosso, e a dona Cleuza me disse que o Itamaraty tem escritório em Genebra, e eu já juntei os pauzinhos, como diz o seu pai que Deus o tenha.
+050. NEIDE: Ora, a Luíza falou que você levou casaco grosso, e a dona Cleuza me disse que o Itamaraty tem escritório em Genebra, e eu já juntei as peças, como diz o seu pai que Deus o tenha.
      네이지 부인: 아이고, 루이자가 두꺼운 코트를 가져갔다고 했고 클레우자 아주머니가 외무부가 제네바에 사무소가 있다고 해서 퍼즐을 맞췄지, 네 아버지, 하느님이 편히 쉬게 하시길, 말씀하시던 대로.
 
 051. KAIO: A minha mãe, a maior detetive do Brasil, e que não precisa de microfone. Mãe, eu não posso confirmar nada, mas a senhora acertou, e eu preciso que a senhora guarde isso entre nós dois.
@@ -192,7 +192,7 @@
      카이우: 엄마, 지금 설명하신 게 정확히 입을 놀리는 정의예요. 하지만 괜찮아요, 기도의 사슬은 제가 가질 수 있는 최고의 엄호거든요.
 
 054. NEIDE: Então eu vou acender uma vela pra São Jorge e outra pra Nossa Senhora, que protegem quem viaja. E você, me promete que come uma coisa quente, nem que seja uma sopa de cebola.
-     네이지 부인: 그럼 여행자를 지켜 주는 성 조지와 성모님께 초를 하나씩 켤게. 그리고 따뜻한 걸 먹겠다고 약속해, 양파 수프라도.
+     네이지 부인: 그럼 여행자를 지켜 주는 성 조르지와 성모님께 초를 하나씩 켤게. 그리고 따뜻한 걸 먹겠다고 약속해, 양파 수프라도.
 
 055. KAIO: Prometo, mãe, e é capaz de eu comer sopa de queijo, que é o que eles têm de melhor por aqui. E o Azulão, ganhou no domingo, ou a senhora já ficou sabendo da triste notícia?
      카이우: 약속해요, 엄마, 아마 치즈 수프를 먹을 거예요, 여기 최고의 음식이니까요. 아줄랑은 일요일에 이겼어요, 아니면 슬픈 소식을 이미 아셨어요?
@@ -241,7 +241,7 @@
      카이우: 과분한 말씀입니다, 박사님, 그냥 제 일상이에요. 파라와 혼도니아 내륙 생산자들에게 서류가 맞지 않으면 은행이 대출 안 하고, 은행이 없으면 중간상에게 싸게 판다고 하루 종일 설명하죠.
 
 069. KELLER: O atravessador, sim, esse personagem universal. Em alemão se diz "Zwischenhändler", e eu confesso que é uma das poucas palavras alemãs de que eu não gosto, porque soa mais inocente do que é.
-     켈러: 중간상, 그렇죠, 보편적인 인물입니다. [em alemão] Zwischenhändler라고 하는데, 실제보다 순진하게 들려서 제가 좋아하지 않는 몇 안 되는 독일어 단어 중 하나입니다.
+     켈러: 중간상, 그렇죠, 보편적인 인물입니다. Zwischenhändler라고 하는데, 실제보다 순진하게 들려서 제가 좋아하지 않는 몇 안 되는 독일어 단어 중 하나입니다.
 
 070. KAIO: Em português, "atravessador" tem a ideia de quem atravessa na frente, e eu acho mais honesto. Mas o senhor não respondeu a minha pergunta, doutor. Ou será que a resposta é a própria pergunta?
      카이우: 포르투갈어 "atravessador"는 앞을 가로막는 사람이라는 의미가 있어서 더 솔직하다고 봐요. 그런데 박사님은 제 질문에 답하지 않으셨어요. 답이 질문 자체일까요?
@@ -252,7 +252,7 @@
 072. KAIO: Eu gosto de histórias, doutor, e tenho tempo até amanhã de manhã. Quem é essa pessoa, se é que o senhor pode dizer?
      카이우: 저는 이야기를 좋아하고 내일 아침까지 시간이 있습니다. 그 사람이 누굽니까, 말씀하실 수 있다면요?
 
-073. KELLER: Posso dizer que a pessoa gosta de ser chamada de "o desenhista". É um cliente discreto, antigo, que nunca assinou nada com o próprio nome, mas cujas ordens cumprem-se como se fossem leis da natureza.
+073. KELLER: Posso dizer que a pessoa gosta de ser chamada de "o desenhista". É um cliente discreto, antigo, que nunca assinou nada com o próprio nome, mas cujas ordens se cumprem como se fossem leis da natureza.
      켈러: 그 사람은 "도안가"라 불리길 좋아한다고 말할 수 있습니다. 조용하고 오래된 고객으로, 자기 이름으론 아무것도 서명한 적 없지만 그의 지시는 자연법칙처럼 이행됩니다.
 
 074. KAIO: "O desenhista", que nome curioso. O senhor quer dizer que um cliente seu desenha estruturas, empresas, rotas, e o banco só segue os traços, como um empregado que não pergunta?
@@ -315,7 +315,7 @@
      켈러: 관찰입니다, 원하시는 대로 받아들이세요. 원숭이마다 자기 가지가 있다는 걸 아는 사람을 좋아합니다. 남의 가지에 오르는 사람은 좋은 이유와 좋은 보험이 필요하죠.
 
 093. KAIO: Concordo em gênero, número e grau. Eu cuido do meu galho, que é pequeno, e o senhor cuida do seu, que eu imagino que seja uma árvore inteira. Brindamos à neutralidade?
-     카이우: 성별, 수, 격까지 동의합니다. 저는 작은 제 가지를 돌보고 박사님은 아마 나무 전체인 가지를 돌보시죠. 중립을 위해 건배할까요?
+     카이우: 성별, 수, 격까지 동의합니다. 저는 작은 제 가지를 돌보고 박사님은 아마 나무 한 그루 전체일 박사님 쪽을 돌보시죠. 중립을 위해 건배할까요?
 
 ### 장면 8 — 제네바, 켈러의 사설 은행 지하 금고실 앞 복도, 오후 (켈러가 카이우를 시험하고 인장을 보여 준다)
 
@@ -355,8 +355,8 @@
 105. KAIO: O senhor me confunde, doutor. Eu pensei que a reunião era sobre crédito, e de repente estamos falando de bússola, de ausência de passado, e de cofres onde os documentos dormem há vinte e cinco anos.
      카이우: 혼란스럽게 하시네요, 박사님. 대출 얘기인 줄 알았는데 갑자기 나침반, 과거의 부재, 25년째 서류가 잠든 금고 얘기를 하고 있어요.
 
-106. KELLER: Eu estou apenas pondo o carro na frente dos bois, o que é um vício de banqueiro velho. Volto ao começo: o seu cliente "o desenhista" precisa de alguém que conheça a Amazônia pelo lado do papel, e eu pensei no senhor.
-     켈러: 제가 순서를 뒤바꿨군요, 늙은 은행가의 버릇이죠. 처음으로 돌아가겠습니다. 고객 "도안가"는 서류 쪽에서 아마존을 아는 사람이 필요하고, 저는 당신을 떠올렸습니다.
+106. KELLER: Eu estou apenas pondo o carro na frente dos bois, o que é um vício de banqueiro velho. Volto ao começo: o meu cliente "o desenhista" precisa de alguém que conheça a Amazônia pelo lado do papel, e eu pensei no senhor.
+     켈러: 제가 순서를 뒤바꿨군요, 늙은 은행가의 버릇이죠. 처음으로 돌아가겠습니다. 제 고객 "도안가"는 서류 쪽에서 아마존을 아는 사람이 필요하고, 저는 당신을 떠올렸습니다.
 
 107. KAIO: O senhor pensou em mim antes de eu chegar a Genebra, porque o envelope chegou no hotel antes de eu desfazer a mala. Eu não sou ingênuo, doutor: quem me recomendou?
      카이우: 제가 제네바에 도착하기 전에 저를 떠올리셨죠, 가방을 풀기도 전에 호텔에 봉투가 왔으니까요. 순진하지 않습니다, 박사님. 누가 저를 추천했습니까?
@@ -421,7 +421,7 @@
      카이우: 빼지 마세요, 팀장님. 정말 알았다면 저는 창 없는 방에 있었지 인장 상자를 앞에 두고 있지 않았을 거예요. 그는 제게 뭔가 원하고, 저는 그게 뭔지 알고 싶습니다.
 
 127. HELENA: Eu confio no seu instinto, mas não confio no meu estômago, que está dando um nó. Você aceita o jantar, e eu mando o Tadeu e uma equipe da embaixada pra cobrir o entorno, sem se aproximar.
-     엘레나: 당신의 직감은 믿지만 내 위장은 믿지 않아요, 매듭이 지어졌거든요. 저녁을 수락해요, 타데우와 대사관 팀을 주변 엄호로 보낼게요, 접근은 하지 않고요.
+     엘레나: 당신의 직감은 믿지만 내 위장은 믿지 않아요, 꼬여 있거든요. 저녁을 수락해요, 타데우와 대사관 팀을 주변 엄호로 보낼게요, 접근은 하지 않고요.
 
 128. TADEU: Oxente, vou de avião com a maleta, um café brasileiro e uma muda de roupa. Kaio, se o banqueiro chamar de novo, pede pra ele te dar o endereço antes, que a gente chega primeiro, visse?
      타데우: 아이고, 가방, 브라질 커피, 갈아입을 옷 들고 비행기로 갈게요. 카이우, 은행가가 또 부르면 주소를 미리 달라고 해요, 우리가 먼저 도착하게요, 알죠?

@@ -2,7 +2,7 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 상파울루(두두의 스튜디오, 호텔 식당, 구립 도서관, 교회 사무실, 스포츠 바, 캠프 사무실, 호텔) · 시점/날짜: 선거 6주 전 목요일 자정 무렵부터 일요일 밤까지
-> - 등장인물: KAIO, HELENA, TADEU, DUDU, PASTOR ELIAS, ZILDA, CLÁUDIO ARRUDA(교회 협의회 위원, 49세, 새 단역), OTÁVIO(회색 정장 청년, 31세, 새 단역), ROSANA, HEITOR, LUÍZA
+> - 등장인물: KAIO, HELENA, TADEU, DUDU, PASTOR ELIAS, ZILDA, CLÁUDIO ARRUDA(교회 운영위원회 위원, 49세, 새 단역), OTÁVIO(회색 정장 청년, 31세, 새 단역), ROSANA, HEITOR, LUÍZA
 > - 난이도: B1+ · 첩보 기술: 안전가옥 운용 — 가옥 선정(출구 둘, 시야, 카메라 없음), 한 번에 한 명·다른 길·다른 시간 출입, 준비된 구실, 개인 물건 금지, 열쇠 분산, 60초 철수 계획 · 일상 대화 장면: 장면 5(축구 중계 논쟁, 구어체·유머)와 장면 10(루이자와의 통화, 역사 교사의 가짜 뉴스 농담)
 > - 말투·방언 포인트: 타데우(페르남부쿠: "oxente", "visse?", "arretado"), 카이우(리우: "caraca", "pô", "mermão", "tá ligado"), 엘레나(미나스: "uai", "trem", "nó"), 질다는 차분한 교사 말투, 두두는 인플루언서식 빠른 슬랭
 
@@ -29,7 +29,7 @@
      카이우: 두두, 나야, 카이우! 천천히 문 열고, 열기 전에 말부터 해 줘. 안에 혼자 있는지, 누가 억지로 뭘 시키는지 알아야 해.
 
 002. DUDU: Estou sozinho, mano, estou sozinho! Ele já foi embora faz uns cinco minutos. Pode entrar, mas fala baixo, porque o Bolinha está dormindo em cima do roteador e, juro, me deu um branco na hora, eu nem consegui gritar.
-     두두: 혼자야, 형, 혼자라고! 그 사람 간 지 한 오 분 됐어. 들어와, 근데 작게 말해. 볼리냐가 공유기 위에서 자고 있거든. 맹세코 그 순간 머리가 하얘져서 소리도 못 질렀어.
+     두두: 혼자야, 형, 혼자라고! 그 사람 간 지 한 5분 됐어. 들어와, 근데 작게 말해. 볼리냐가 공유기 위에서 자고 있거든. 맹세코 그 순간 머리가 하얘져서 소리도 못 질렀어.
 
 003. KAIO: Respira, você fez tudo certo ao mandar a foto. Agora senta, bebe água e me conta do começo. O que ele disse, o que ele deixou aqui, e se ele encostou em algum computador seu.
      카이우: 숨 쉬어, 사진 보낸 건 아주 잘한 거야. 이제 앉아서 물 마시고 처음부터 말해 줘. 그가 뭐라고 했는지, 뭘 두고 갔는지, 네 컴퓨터를 만졌는지.
@@ -68,10 +68,10 @@
      두두: 볼리냐는 내 생명 보험이야! 이제 가, 카이우, 내가 울컥하기 전에. 그리고 달려와 줘서 고마워. 너만큼 나를 저버리지 않은 사람은 처음이야.
 
 ### 장면 2 — 상파울루, 호텔 식당과 보안 통화, 금요일 아침 (엘레나가 목사 보호 방안과 안전가옥 운용 원칙을 설명한다)
-015. HELENA: Bom dia, Kaio. O Tadeu me passou o resumo da noite e eu gostei de você ter ficado na esquina até a equipe chegar. A parte da corajosa vigilância eu aprovo, a parte de entrar sozinho eu pedi ao céu que você não tentasse.
+015. HELENA: Bom dia, Kaio. O Tadeu me passou o resumo da noite e eu gostei de você ter ficado na esquina até a equipe chegar. A parte da vigilância corajosa eu aprovo, a parte de entrar sozinho eu pedi ao céu que você não tentasse.
      엘레나: 좋은 아침이에요, 카이우. 타데우가 밤 상황을 요약해 줬고, 팀이 올 때까지 모퉁이에 있어 준 건 마음에 들어요. 용감한 감시는 인정하지만 혼자 들어가는 건 하늘에 빌었어요, 제발 시도하지 않기를.
 
-016. KAIO: Bom dia, dona Helena. Eu fiquei na esquina, como combinei com o Tadeu. O Otávio saiu sem pressa, entrou num carro cinza sem placa legível e foi embora. A equipe anotou o modelo e as câmeras da rua vão ajudar.
+016. KAIO: Bom dia, doutora Helena. Eu fiquei na esquina, como combinei com o Tadeu. O Otávio saiu sem pressa, entrou num carro cinza sem placa legível e foi embora. A equipe anotou o modelo e as câmeras da rua vão ajudar.
      카이우: 안녕하세요, 엘레나 박사님. 타데우와 약속한 대로 모퉁이에 있었어요. 오타비우는 서두르지 않고 나와서 번호판이 안 보이는 회색 차를 타고 갔어요. 팀이 차종을 적어 뒀고 거리 카메라가 도움이 될 거예요.
 
 017. HELENA: Ótimo. Agora o assunto que me tira o sono: o Pastor Elias. Se o Otávio visitou o Dudu, a próxima visita é a ele. Eu quero o pastor com uma rotina nova, uma desculpa boa para sair do bairro por alguns dias.
@@ -81,10 +81,10 @@
      카이우: 저도 생각했는데 목사님은 토요일 밤과 일요일 아침 예배가 있어요. 사라지면 신도들도 이상하게 여기고 회색 정장 남자들도 그럴 거예요. 목사님은 머물고 우리가 교회 바깥을 에워싸는 게 낫다고 봐요.
 
 019. HELENA: Faz sentido, nó. Então a gente fica de olho sem aparecer. Mas o pastor, a Zilda e o Dudu precisam de um lugar onde conversar com você sem passar pela porta da igreja nem pelo estúdio. Eu autorizei uma casa segura na zona leste, e eu quero que você a conheça hoje.
-     엘레나: 일리가 있어요, 어이. 그러면 우리는 드러나지 않게 지켜봐요. 하지만 목사님, 질다, 두두에게는 교회 문이나 스튜디오를 거치지 않고 당신과 대화할 장소가 필요해요. 제가 동부 지역에 안전가옥 한 곳을 승인했고, 오늘 당신이 그곳을 알아 두었으면 해요.
+     엘레나: 일리가 있네요. 그러면 우리는 드러나지 않게 지켜봐요. 하지만 목사님, 질다, 두두에게는 교회 문이나 스튜디오를 거치지 않고 당신과 대화할 장소가 필요해요. 제가 동부 지역에 안전가옥 한 곳을 승인했고, 오늘 당신이 그곳을 알아 두었으면 해요.
 
 020. KAIO: Casa segura de verdade, ou aquele apartamento emprestado com cheiro de naftalina que a gente já conhece? Eu pergunto porque, da última vez, o sofá era mais perigoso do que o inimigo.
-     카이우: 진짜 안전가옥인가요, 아니면 우리가 아는 그 장뇌 냄새 나는 빌린 아파트인가요? 지난번엔 소파가 적보다 더 위험했거든요.
+     카이우: 진짜 안전가옥인가요, 아니면 우리가 아는 그 좀약 냄새 나는 빌린 아파트인가요? 지난번엔 소파가 적보다 더 위험했거든요.
 
 021. HELENA: Um apartamento, sim, mas escolhido com critério. As regras de uma casa segura são poucas e duras. Primeira: ninguém chega duas vezes pelo mesmo caminho nem na mesma hora. Segunda: no máximo uma pessoa de fora por vez, e quem sai espera dez minutos antes de o próximo entrar.
      엘레나: 아파트 맞아요, 하지만 기준을 갖고 골랐어요. 안전가옥의 규칙은 적고 엄격해요. 첫째, 같은 길로도 같은 시간에도 두 번 오지 않는다. 둘째, 외부인은 한 번에 한 명만 들어오고, 나간 사람은 다음 사람이 들어오기 전 10분을 기다린다.
@@ -93,7 +93,7 @@
      카이우: 고급 이발소 규칙 같네요. 이웃은요? 호기심 많은 경비원이 있고 모든 걸 관리인에게 일러바치는 이웃이 있는 건물은 어떤 작전도 망쳐요.
 
 023. HELENA: Terceira regra: a casa precisa de uma história pronta. Ela está alugada em nome de um professor de música aposentado, e quem for visto entrando é aluno de violão. Quarta: nada pessoal lá dentro, nem foto, nem agenda, nem remédio com o seu nome. E quinta, a mais importante: um plano de abandono. Se a casa for descoberta, vocês saem em sessenta segundos, e eu já deixei uma mochila de saída atrás da porta.
-     엘레나: 셋째 규칙, 집에는 준비된 이야기가 필요해요. 은퇴한 음악 교사 명의로 빌렸고, 드나드는 사람은 기타 학생이에요. 넷째, 안에는 개인 물건이 없어요. 사진도, 수첩도, 이름이 적힌 약도요. 그리고 가장 중요한 다섯째는 철수 계획이에요. 집이 발각되면 60초 안에 나가고, 비상용 가방은 이미 문 뒤에 놓았어요.
+     엘레나: 셋째 규칙, 집에는 준비된 이야기가 필요해요. 은퇴한 음악 교사 명의로 빌렸고, 드나드는 사람은 기타 학생이에요. 넷째, 안에는 개인 물건이 없어요. 사진도, 수첩도, 이름이 적힌 약봉지도요. 그리고 가장 중요한 다섯째는 철수 계획이에요. 집이 발각되면 60초 안에 나가고, 비상용 가방은 이미 문 뒤에 놓았어요.
 
 024. KAIO: Entendido: caminho diferente, um de cada vez, história pronta, nada pessoal e saída em um minuto. A Zilda sugeriu usar a biblioteca municipal da zona leste para o pastor entregar o histórico das mensagens, porque ele vai lá toda sexta ler jornal e ninguém estranha. A casa segura fica perto dela?
      카이우: 알겠어요. 매번 다른 길, 한 번에 한 명, 준비된 이야기, 개인 물건 없음, 1분 안 철수. 질다는 목사님이 메시지 기록을 전달하도록 동부 구립 도서관을 쓰자고 했어요. 목사님이 매주 금요일 신문을 읽으러 가서 아무도 이상하게 여기지 않으니까요. 안전가옥은 거기서 가깝나요?
@@ -101,7 +101,7 @@
 025. HELENA: Fica a duas quadras, no segundo andar, com janela para a rua da biblioteca. Vá olhar com o Tadeu esta tarde, e mande a avaliação antes das três. E, Kaio, a conta ainda não fecha para mim: por que um grupo capaz de pagar rádio, produtora e figurino manda um moço de terno cinza à casa de um influenciador pequeno?
      엘레나: 두 블록 거리, 2층이고 도서관 거리가 내려다보이는 창이 있어요. 오늘 오후에 타데우와 가서 살펴보고 3시 전에 평가를 보내요. 그리고 카이우, 제겐 아직 계산이 안 맞아요. 라디오, 제작사, 의상까지 댈 수 있는 조직이 왜 작은 인플루언서의 집에 회색 정장 청년을 보낼까요?
 
-026. KAIO: Porque ele é a engrenagem mais barata, dona Helena. Se o Dudu falhar, perdem pouco. Mas ele também é o único que fala, publica e chora na frente da câmera, então quando funciona, funciona muito bem.
+026. KAIO: Porque ele é a engrenagem mais barata, doutora Helena. Se o Dudu falhar, perdem pouco. Mas ele também é o único que fala, publica e chora na frente da câmera, então quando funciona, funciona muito bem.
      카이우: 그가 가장 싼 톱니바퀴이기 때문입니다, 엘레나 박사님. 두두가 실패해도 잃는 게 적어요. 하지만 그는 말하고, 올리고, 카메라 앞에서 울 수 있는 유일한 사람이라서, 통할 때는 아주 잘 통해요.
 
 027. HELENA: Boa leitura. Vá ao seu trabalho, e coma alguma coisa decente antes. Aquele café com pão de queijo do hotel não conta como refeição, e eu estou falando sério.
@@ -121,7 +121,7 @@
      카이우: 이제 약점이에요. 경비원이요. 로비에서 마주쳤는데 제 빵 봉지를 두 번 쳐다봤어요. 동네에 다 떠벌리는 부류라면, 기타 학생이라는 이야기를 모두가 같은 얼굴로 해야 해요.
 
 032. TADEU: Eu resolvo: deixei uma caixa de bombons para ele, com um cartão do "professor Almir". Ele agora acha que somos três alunos tímidos e a única pergunta dele foi se o professor vai dar aula de ritmo. Gente que ganha bombom é gente que não faz pergunta.
-     타데우: 제가 해결했어요. "알미르 선생님"의 카드를 붙인 봉봉 상자를 놓고 왔거든요. 이제 경비원은 우리를 수줍은 학생 셋이라고 생각하고 유일한 질문은 선생님이 리듬 수업도 하냐는 거였어요. 봉봉을 받은 사람은 질문을 안 해요.
+     타데우: 제가 해결했어요. "알미르 선생님"의 카드를 붙인 초콜릿 상자를 놓고 왔거든요. 이제 경비원은 우리를 수줍은 학생 셋이라고 생각하고 유일한 질문은 선생님이 리듬 수업도 하냐는 거였어요. 초콜릿을 받은 사람은 질문을 안 해요.
 
 033. KAIO: Boa. Agora a regra do telefone: aqui dentro ninguém liga o aparelho de uso pessoal, e quem precisa ligar usa o aparelho do apartamento, que a Helena deixou na gaveta da cozinha. Está carregado?
      카이우: 좋아요. 전화 규칙은 이래요. 여기 안에서는 개인 기기를 켜지 않고, 통화가 필요한 사람은 엘레나가 부엌 서랍에 둔 집 전용 기기를 써요. 충전돼 있어요?
@@ -150,12 +150,12 @@
 041. KAIO: Manda. Eu fico mais dez minutos olhando quem circula na calçada da biblioteca, e qualquer rosto que se repetir eu aviso. Amanhã, alguém entra aqui como aluno de violão, e ninguém vai saber que a gente existiu.
      카이우: 보내요. 저는 10분 더 도서관 인도에 누가 다니는지 보고, 반복되는 얼굴이 있으면 알릴게요. 내일 누군가 기타 학생으로 여기 들어오지만 우리가 있었다는 걸 아무도 모를 거예요.
 
-### 장면 4 — 상파울루 동부, 교회 협의회실, 금요일 저녁 (엘리아스 목사가 클라우지우 위원에게 "민중의 목소리"를 캐묻는다)
+### 장면 4 — 상파울루 동부, 교회 운영위원회실, 금요일 저녁 (엘리아스 목사가 클라우지우 위원에게 "민중의 목소리"를 캐묻는다)
 042. ELIAS: Irmão Cláudio, obrigado por ter vindo tão cedo. Eu preparei um café e deixei a sala só para nós dois, porque preciso lhe fazer uma pergunta que não é de conselho nem de culto, é de amizade.
-     엘리아스: 클라우지우 형제, 이렇게 일찍 와 줘서 고맙소. 커피를 끓이고 방을 우리 둘만 쓰게 했어요. 협의회나 예배 문제가 아니라 우정으로 물어볼 게 있어서요.
+     엘리아스: 클라우지우 형제, 이렇게 일찍 와 줘서 고맙습니다. 커피를 끓이고 방을 우리 둘만 쓰게 했어요. 운영위원회나 예배 문제가 아니라 우정으로 물어볼 게 있어서요.
 
 043. CLÁUDIO: Pois não, pastor. O senhor sabe que eu visto a camisa desta igreja há dezessete anos. Se o assunto é a reforma do telhado, eu já conversei com o engenheiro, e o orçamento vai caber no que a gente arrecadou.
-     클라우지우: 그럼요, 목사님. 제가 이 교회 유니폼을 입은 지 17년입니다. 지붕 수리 건이면 기술자와 이미 이야기했고, 예산은 모은 돈 안에 들어올 겁니다.
+     클라우지우: 그럼요, 목사님. 제가 이 교회에 몸 바친 지 17년입니다. 지붕 수리 건이면 기술자와 이미 이야기했고, 예산은 모은 돈 안에 들어올 겁니다.
 
 044. ELIAS: O telhado pode esperar. Eu quero saber do grupo "Voz do Povo". Há uma semana, uma irmã chorou na porta por causa de uma mensagem falsa. Eu repassei sem ler com cuidado, e agora eu me pergunto de onde vem tudo isso.
      엘리아스: 지붕은 기다려도 됩니다. "민중의 목소리" 단체방에 대해 알고 싶어요. 일주일 전 한 자매가 거짓 메시지 때문에 문 앞에서 울었어요. 나는 꼼꼼히 읽지 않고 전달했고, 이제 이 모든 게 어디서 오는지 궁금합니다.
@@ -198,22 +198,22 @@
 
 ### 장면 5 — 상파울루, 동부 스포츠 바, 토요일 오후 (경기 중계로 시끄러운 바에서 카이우와 타데우가 축구 논쟁을 하며 클라우지우를 관찰한다)
 057. TADEU: Meu irmão, você está dizendo que o Azulão da Tijuca tem a melhor defesa do campeonato? Oxente, eu nunca ouvi uma piada tão boa. O time sofreu quatro gols de bola parada em três jogos, visse?
-     타데우: 형제, 지금 치주카 아줄랑이 리그 최고 수비를 가졌다고 말하는 거야? 어머, 이렇게 웃긴 농담은 처음 듣네. 세 경기에서 세트피스로만 네 골을 먹었다고, 알겠어?
+     타데우: 친구, 지금 치주카 아줄랑이 리그 최고 수비를 가졌다고 말하는 거야? 허, 이렇게 웃긴 농담은 처음 듣네. 세 경기에서 세트피스로만 네 골을 먹었다고, 알겠어?
 
 058. KAIO: Pô, Tadeu, eu falei que a defesa tem coração, e não que tem bola parada. O Azulão sofre, mas sofre com dignidade. O teu Beira-Mar do Recife joga bonito e perde pontos para time pequeno, e isso eu acho muito mais triste.
      카이우: 아니, 타데우, 난 수비에 심장이 있다고 했지 세트피스가 좋다고 안 했어. 아줄랑은 고생하지만 품위 있게 고생해. 네 헤시피 베이라마르는 예쁘게 뛰고 약팀에 승점을 흘려, 그게 훨씬 슬픈 거야.
 
 059. TADEU: Isso é ofensa pessoal! O Beira-Mar tem a melhor torcida do Nordeste, e na hora do aperto a gente canta mais alto que o estádio. Você viu o último clássico? Dois a zero, com um gol de bicicleta do nosso camisa nove.
-     타데우: 그건 인신공격이야! 베이라마르는 북동부 최고의 응원단을 가졌고, 위기 땐 경기장보다 더 크게 노래해. 지난 더비 봤어? 2대 0, 우리 9번의 발뒤꿈치 위 가위차기 골로.
+     타데우: 그건 인신공격이야! 베이라마르는 북동부 최고의 응원단을 가졌고, 위기 땐 경기장보다 더 크게 노래해. 지난 더비 봤어? 2대 0, 우리 9번의 오버헤드킥 골로.
 
 060. KAIO: Eu vi, e o juiz deveria ter marcado impedimento. Foi tão claro que até o cachorro do vizinho latiu. O VAR demorou três minutos para confirmar, e eu fiquei pensando que a gente ainda confia em máquina que erra mais que torcedor.
-     카이우: 봤어, 그리고 심판은 오프사이드를 불어야 했어. 너무 분명해서 이웃집 개도 짖었다고. VAR가 확인하는 데 삼 분 걸렸는데, 사람보다 더 틀리는 기계를 아직도 믿는다고 생각했어.
+     카이우: 봤어, 그리고 심판은 오프사이드를 불어야 했어. 너무 분명해서 이웃집 개도 짖었다고. VAR이 확인하는 데 삼 분 걸렸는데, 사람보다 더 틀리는 기계를 아직도 믿는다고 생각했어.
 
 061. TADEU: Calma, olha o garçom chegando com a porção de mandioca frita. Esse é um momento sagrado, Kaio. Futebol e mandioca frita são as duas únicas coisas em que o Brasil inteiro concorda, só não concorda em quem ganha.
      타데우: 진정해, 튀긴 만디오카 접시 들고 웨이터 오는 거 봐. 신성한 순간이야, 카이우. 축구와 튀긴 만디오카는 브라질 전체가 동의하는 유일한 두 가지야. 누가 이기느냐에만 동의가 안 되지.
 
 062. KAIO: Boa, anota aí. Mas, falando sério, olha com discrição para a mesa do canto, perto da TV pequena. Aquele homem de camisa polo azul, com óculos, é o Cláudio, o irmão do conselho que o pastor chamou ontem.
-     카이우: 좋아, 적어 둬. 그런데 진지하게, 작은 TV 근처 구석 탁자를 눈에 안 띄게 봐. 파란 폴로셔츠에 안경 쓴 남자가 어제 목사님이 부른 협의회의 클라우지우 형제야.
+     카이우: 좋아, 적어 둬. 그런데 진지하게, 작은 TV 근처 구석 탁자를 눈에 안 띄게 봐. 파란 폴로셔츠에 안경 쓴 남자가 어제 목사님이 부른 운영위원회의 클라우지우 형제야.
 
 063. TADEU: Estou vendo. Ele está mexendo no celular com muita pressa e olha para a porta a cada trinta segundos. Se ele estiver esperando alguém, essa pessoa vai chegar antes do primeiro tempo acabar. Eu aposto uma coxinha.
      타데우: 보여. 아주 급하게 휴대폰을 만지고 삼십 초마다 문을 봐. 누굴 기다리는 거라면 전반이 끝나기 전에 올 거야. 코시냐 하나 건다.
@@ -228,7 +228,7 @@
      카이우: 오타비우야. 진정해, 직접 보지 마. 경기 얘기를 하고, 위험한 장면에서 소리 지르고, 탁자를 쳐. 난 바 거울에 비친 걸 볼게. 그가 클라우지우와 앉았고 얼음 없는 탄산음료를 시켰어.
 
 067. TADEU: Gol! Gol do Beira-Mar, mermão, olha o replay! Eu avisei que a gente tinha um camisa nove que tinha vergonha na cara. Ah, e do jeito que o Cláudio ficou pálido, o terno cinza deve ter dito algo duro.
-     타데우: 골! 베이라마르 골이야, 봐, 리플레이! 얼굴에 철판 깐 9번이 있다고 내가 말했지. 아, 그리고 클라우지우가 창백해진 걸 보니 회색 정장이 강한 말을 했나 봐.
+     타데우: 골! 베이라마르 골이야, 봐, 리플레이! 양심 있는 9번이 있다고 내가 말했지. 아, 그리고 클라우지우가 창백해진 걸 보니 회색 정장이 강한 말을 했나 봐.
 
 068. KAIO: Foi gol impedido, e você sabe. Eu vou me levantar para pedir mais um suco e passar pela mesa deles com o celular na mão, gravando o ambiente. O áudio vai pegar pelo menos uma frase inteira.
      카이우: 오프사이드 골이야, 너도 알잖아. 주스 하나 더 시키러 일어나서 휴대폰을 들고 그 탁자 옆을 지나가며 주변을 녹음할게. 적어도 한 문장은 온전히 잡힐 거야.
@@ -274,7 +274,7 @@
      카이우: 그럼 후보님은 먼저 말한다는 이점이 있습니다. 어떤 가짜 영상보다 먼저 그 이야기를 하면 힘을 잃어요. 백신과 같아서, 자기 실수를 먼저 말한 사람은 그걸로 협박당할 수 없습니다.
 
 082. HEITOR: Vacina contra mentira. Gostei da imagem, e confesso que fiquei sem chão ao pensar que tenho de expor a minha família ao palco. Mas eu prefiro a verdade dolorosa à mentira que me comanda. Rosana, o que você acha?
-     에이토르: 거짓에 대한 백신이라. 그림이 마음에 들고, 가족을 무대에 세워야 한다고 생각하니 기반이 무너지는 기분이었다고 고백합니다. 그래도 나를 조종하는 거짓보다 아픈 진실이 낫습니다. 호자나, 어떻게 생각해?
+     에이토르: 거짓에 대한 백신이라. 비유가 마음에 들고, 가족을 무대에 세워야 한다고 생각하니 막막해졌다고 고백합니다. 그래도 나를 조종하는 거짓보다 아픈 진실이 낫습니다. 호자나, 어떻게 생각해?
 
 083. ROSANA: Eu acho que o Kaio tem razão, candidato, mas a gente precisa escolher o dia e a forma. Eu quero o senhor numa conversa tranquila, na casa do seu irmão, com ele ao lado. Uma foto de reconciliação vale mais que mil notas oficiais.
      호자나: 카이우 말이 맞다고 봅니다, 후보님. 하지만 날짜와 방식을 골라야 해요. 후보님이 형님 집에서 형님이 옆에 있는 차분한 대화를 하길 바라요. 화해 사진 한 장이 천 장의 공식 성명보다 낫습니다.
@@ -327,7 +327,7 @@
      카이우: 알겠어. 두 블록 떨어진 곳에서 빵 봉지를 들고 천천히 걷는 중이야. 들어가기 전에 다른 두 길을 지나며 진열창에 비친 걸 볼게. 아무도 날 따라오지 않는지 확인하고 싶어.
 
 099. TADEU: Faz bem, porque um homem de boné azul acabou de entrar na biblioteca, e ele não pegou livro nenhum. Eu vi o mesmo boné na sexta, perto da estação de metrô. Não gosto nada disso, meu irmão.
-     타데우: 잘하는 거야, 파란 모자 쓴 남자가 방금 도서관에 들어갔고 책은 하나도 안 집었어. 금요일에 지하철역 근처에서 같은 모자를 봤어. 이거 전혀 마음에 안 들어, 형제.
+     타데우: 잘하는 거야, 파란 모자 쓴 남자가 방금 도서관에 들어갔고 책은 하나도 안 집었어. 금요일에 지하철역 근처에서 같은 모자를 봤어. 이거 전혀 마음에 안 들어, 친구.
 
 100. KAIO: Então eles descobriram que a biblioteca é um ponto, ou estão só seguindo o pastor. Eu não entro. Se ele pegar o pacote, a gente perde a prova e ainda expõe o Elias. Qual é o plano B, Tadeu?
      카이우: 그럼 도서관이 접선 지점임을 알아냈거나 목사님을 따라다니는 중이겠지. 나는 안 들어가. 그가 꾸러미를 집으면 증거를 잃고 엘리아스까지 노출돼. 플랜 B가 뭐야, 타데우?
@@ -339,7 +339,7 @@
      카이우: 그분께 그런 걸 부탁하지 않을 거야. 질다 부인은 이미 충분히 했고 불편한 척하다 진짜 문제가 될 수 있어. 다른 길이 낫겠어. 두두에게 사서인 사촌이 있지 않아? 라이브에서 말했잖아. 그 사촌에게 도움을 청할게.
 
 103. TADEU: Oxente, bem lembrado! O Dudu falou do primo Wesley, que trabalha na biblioteca central, do outro lado da cidade. Mas ele não conhece o nosso esconderijo, nem o plano. É muita gente na equação, Kaio.
-     타데우: 어머, 잘 기억했네! 두두가 도시 반대편 중앙도서관에서 일하는 사촌 웨슬리 얘길 했어. 하지만 그는 우리 은닉처도 계획도 몰라. 방정식에 사람이 너무 많아, 카이우.
+     타데우: 어이쿠, 잘 기억했네! 두두가 도시 반대편 중앙도서관에서 일하는 사촌 웨슬리 얘길 했어. 하지만 그는 우리 은닉처도 계획도 몰라. 방정식에 사람이 너무 많아, 카이우.
 
 104. KAIO: Você tem razão, e eu estou tentando resolver com gente demais. A regra é essa: se o plano precisa de mais um cúmplice, a gente aborta. Eu cancelo o dead drop de hoje e deixo o pastor saber, pelo caminho do bolo.
      카이우: 맞아, 사람을 너무 많이 써서 풀려고 했어. 규칙은 이거야. 계획에 공범이 하나 더 필요하면 중단한다. 오늘 데드드롭은 취소하고, 케이크 경로로 목사님께 알릴게.
@@ -401,7 +401,7 @@
 
 ### 장면 10 — 상파울루, 호텔 방, 일요일 밤 (루이자가 전화를 걸어 역사 교사로서 가짜 뉴스를 농담으로 풀고 카이우의 마음을 다잡는다)
 123. LUÍZA: Oi, amor, eu sei que você está com aquela voz de quem não dormiu. Eu liguei só para dizer que a sua mãe me mandou uma marmita de feijão pela vizinha, e eu comi sozinha na frente da TV, pensando em você.
-     루이자: 안녕, 여보. 잠 못 잔 사람 목소리인 거 알아. 그냥 전화했어. 어머님이 이웃 편에 콩 도시락을 보내 주셔서 TV 앞에서 혼자 먹으며 당신 생각을 했어.
+     루이자: 안녕, 여보. 잠 못 잔 사람 목소리인 거 알아. 그냥 전화했어. 어머님이 이웃 편에 페이장 도시락을 보내 주셔서 TV 앞에서 혼자 먹으며 당신 생각을 했어.
 
 124. KAIO: Oi, meu bem. Eu estou com uma voz de quem passou o fim de semana em biblioteca, capela e bar de futebol, o que é uma combinação estranha, mas combina com o meu trabalho. Como foi a sua semana de aula?
      카이우: 안녕, 내 사랑. 주말을 도서관, 예배당, 축구 바에서 보낸 사람 목소리지. 이상한 조합이지만 내 일엔 어울려. 수업 주간은 어땠어?
@@ -427,20 +427,20 @@
 131. LUÍZA: Que aula bonita! Você devia dar essa aula no meu colégio. Os meninos iam adorar, e eu ia ficar com ciúme da atenção. Mas me diz, você está bem? Eu estou ouvindo um cansaço que não é só de viagem.
      루이자: 아주 멋진 수업이네! 우리 학교에서 그 수업을 해 주면 좋겠어. 아이들이 좋아할 거고 나는 관심을 뺏겨서 질투할 거야. 그런데 말해 줘, 괜찮아? 여행 피로만이 아닌 피곤함이 들려.
 
-132. KAIO: Estou bem, mas eu fico pensando na mãe da Dona Lourdes, na irmã que chorou na igreja, em todo mundo que acredita sem querer. A mentira é um negócio que faz mal às pessoas mais bondosas, e isso me dói.
-     카이우: 괜찮아, 하지만 로우르지스 부인의 어머니, 교회에서 운 자매, 의도 없이 믿는 모든 사람을 계속 생각해. 거짓은 가장 마음씨 좋은 사람들에게 해를 끼치는 거라 그게 아파.
+132. KAIO: Estou bem, mas eu fico pensando na Dona Lourdes, na irmã que chorou na igreja, em todo mundo que acredita sem querer. A mentira é um negócio que faz mal às pessoas mais bondosas, e isso me dói.
+     카이우: 괜찮아, 하지만 로우르지스 부인, 교회에서 운 자매, 의도 없이 믿는 모든 사람을 계속 생각해. 거짓은 가장 마음씨 좋은 사람들에게 해를 끼치는 거라 그게 아파.
 
 133. LUÍZA: É por isso que eu me casei com você: você sente pelos outros e ainda assim faz o trabalho. Mas escuta, não vai chutar o balde, tá? Você ainda tem um campeonato inteiro para sofrer com o Azulão.
      루이자: 그래서 당신과 결혼했어. 남들 몫까지 느끼면서도 일을 해내니까. 그런데 들어, 모든 걸 내팽개치진 마, 알았지? 아줄랑 때문에 괴로워할 리그가 아직 한참 남았잖아.
 
 134. KAIO: Isso aí é motivo suficiente para continuar vivo. Obrigado, amor, você me trouxe de volta. Amanhã eu tenho uma reunião cedo com a Helena, e depois te ligo. Dorme bem e dá um abraço na sua mãe por mim.
-     카이우: 그거면 계속 살아야 할 이유로 충분하네. 고마워, 여보, 날 되돌려 줬어. 내일 일찍 엘레나 팀장님과 회의가 있고 그 뒤에 전화할게. 잘 자고, 장모님께 내 포옹을 전해 줘.
+     카이우: 그거면 계속 살아야 할 이유로 충분하네. 고마워, 여보, 날 되돌려 줬어. 내일 일찍 엘레나 박사님과 회의가 있고 그 뒤에 전화할게. 잘 자고, 장모님께 내 안부랑 포옹도 전해 줘.
 
 135. LUÍZA: Eu dou, e a sua sogra vai perguntar se você está comendo direito, igualzinho à sua mãe. As duas deviam abrir uma firma de preocupação. Boa noite, meu amor, e cuida de você.
      루이자: 전할게, 장모님도 어머님처럼 제대로 먹고 있는지 물으실 거야. 두 분이 걱정 회사를 차려야 해. 잘 자, 내 사랑, 몸 잘 챙기고.
 
 136. KAIO: Boa noite, Lu. Tadeu acabou de me mandar uma mensagem de duas palavras: "Venha agora". O Relojoeiro deve ter feito algo. Eu volto a ligar, mas pode ficar tranquila, que eu vou ao quarto dele em dois minutos.
-     카이우: 잘 자, 루. 타데우가 방금 두 마디 메시지를 보냈어. "지금 와". 시계공이 뭔가 한 모양이야. 다시 전화할게, 걱정하지 마. 이 분 안에 그의 방으로 갈게.
+     카이우: 잘 자, 루. 타데우가 방금 두 마디 메시지를 보냈어. "지금 와". 시계공이 뭔가 한 모양이야. 다시 전화할게, 걱정하지 마. 2분 안에 그의 방으로 갈게.
 
 137. LUÍZA: Vai, e promete que não esquece de me ligar. Eu vou ficar acordada com a TV ligada, num programa de culinária, que é o único lugar onde a mentira é um tempero e não uma arma.
      루이자: 가, 그리고 전화 잊지 않겠다고 약속해. TV를 켜 놓고 요리 프로를 보며 깨어 있을게. 거짓이 무기가 아니라 양념인 유일한 곳이니까.
@@ -455,7 +455,7 @@
      타데우: 열렸어. 에이토르의 목소리야, 카이우. 건설사에서 돈을 받았고 "가족을 위해" 그랬다고 말해. 그런데 스펙트럼을 보면 문장 사이 편집이 너무 완벽해, 시계처럼 완벽해.
 
 141. KAIO: Então a gente começa agora. Você pega o arquivo original e eu ligo para a Helena e para a Rosana. Esse áudio precisa ser desmontado antes das seis da manhã, senão a imprensa acorda com ele no jornal.
-     카이우: 그럼 지금 시작하자. 너는 원본 파일을 확보하고 나는 엘레나 팀장님과 호자나에게 전화할게. 이 음성은 아침 여섯 시 전에 해체해야 해, 아니면 언론이 신문에서 이걸 보며 깨어날 거야.
+     카이우: 그럼 지금 시작하자. 너는 원본 파일을 확보하고 나는 엘레나 박사님과 호자나에게 전화할게. 이 음성은 아침 여섯 시 전에 해체해야 해, 아니면 언론이 신문에서 이걸 보며 깨어날 거야.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: "시계공"이 쓴 메시지의 악센트 누락(영어 키보드 사용 가능성), "Mestre Tempo"와 "o tempo é testemunha"라는 같은 문구, 22시 00분 17초라는 고정된 초 단위. 선불 유심이 에이토르 캠프 5월 행사 명단에도 있다는 점(유출자 또는 조작된 단서). 클라우지우 위원의 딸 장학금(재단의 회유). 오타비우의 "시계공은 시간표 바뀌는 걸 싫어합니다".

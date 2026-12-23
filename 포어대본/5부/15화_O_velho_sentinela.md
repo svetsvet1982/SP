@@ -51,10 +51,10 @@
      엘리아스: 말씀드릴 것이 있는 청년을 강단에 초대합니다. 우리 교회 교인은 아니고 교인이어야 한다는 조건 없이 초대했습니다. 그는 잘못했고 오늘 여기서 얼굴을 걸고 책임지려 합니다. 그리스도께서 들으셨을 것처럼 들어 주시기를 청합니다.
 
 009. DUDU: Bom dia, gente. Eu me chamo Eduardo Paiva, mas todo mundo me conhece como Dudu. Eu tenho dois milhões de seguidores, e nos últimos três meses eu usei esses seguidores pra espalhar coisa que eu sabia que era mentira. Eu recebi dinheiro pra isso.
-     두두: 안녕하세요, 여러분. 제 이름은 에두아르두 파이바고 다들 두두로 알아요. 팔로워가 200만 명인데 최근 석 달 동안 그 팔로워들을 이용해 거짓인 줄 알면서 퍼뜨렸어요. 그 대가로 돈을 받았어요.
+     두두: 안녕하세요, 여러분. 제 이름은 에두아르두 파이바인데 다들 두두라고 불러요. 팔로워가 200만 명인데 최근 석 달 동안 그 팔로워들을 이용해 거짓인 줄 알면서 퍼뜨렸어요. 그 대가로 돈을 받았어요.
 
 010. DUDU: Eu não vou falar quem me pagou, porque isso eu vou dizer pra quem tem que ouvir, no lugar certo. Mas eu quero pedir desculpa pra cada pessoa que viu um vídeo meu e sentiu medo. Eu não sabia o nome de vocês, e esse é o meu maior erro.
-     두두: 누가 돈을 줬는지는 말 안 하겠어요, 들어야 할 사람에게 제자리에서 말할 거니까. 하지만 제 영상을 보고 두려움을 느낀 모든 분께 사과드려요. 여러분의 이름을 몰랐고, 그게 제 가장 큰 잘못이에요.
+     두두: 누가 돈을 줬는지는 말 안 하겠어요, 들어야 할 사람에게 제대로 된 자리에서 말할 거니까. 하지만 제 영상을 보고 두려움을 느낀 모든 분께 사과드려요. 여러분의 이름을 몰랐고, 그게 제 가장 큰 잘못이에요.
 
 011. LOURDES: Meu Deus, esse menino está chorando. Alguém dá um copo d'água pra ele. Jussara, você filmou isso? Porque eu quero mandar pra minha filha, pra ela ver que ainda tem gente que sabe pedir perdão.
      로우르지스: 맙소사, 저 청년이 울어요. 누가 물 한 잔 줘요. 주사라, 이거 찍었어요? 딸에게 보내서 아직도 용서를 구할 줄 아는 사람이 있다는 걸 보여 주고 싶어요.
@@ -102,7 +102,7 @@
 025. KAIO: Você não é lixo, é gente que errou e está consertando. A diferença é enorme. Agora vai, antes que a esposa do pastor te dê outro prato de feijão.
      카이우: 넌 쓰레기가 아니라 잘못하고 고치는 사람이야. 차이는 엄청나. 이제 가, 사모님이 콩을 또 한 접시 주시기 전에.
 
-### 장면 3 — 투카의 네이지 부인 집 ↔ 목사 집 앞 길, 일요일 밤 (어머니와 전화)
+### 장면 3 — 치주카의 네이지 부인 집 ↔ 목사 집 앞 길, 일요일 밤 (어머니와 전화)
 026. NEIDE: Meu filho, você viu o vídeo do pastor? A Jussara mandou pra mim às onze da manhã, e eu chorei no meio da missa. Eu estava na segunda fila, e a minha amiga Zélia olhou pra mim e perguntou: "Neide, o padre falou algo tão bonito?". Eu falei: "Não, é o telefone".
      네이지: 아들, 목사님 영상 봤니? 주사라가 오전 11시에 보내 줬는데 미사 중에 울었어. 두 번째 줄에 있었는데 친구 젤리아가 쳐다보며 "네이지, 신부님이 그렇게 아름다운 말씀을 하셨어?" 하고 물었지. 난 "아니, 전화야"라고 했단다.
 
@@ -190,13 +190,13 @@
      호자나: 안녕하세요, 카이우 씨. 이본 이모가 자기만 만들 줄 아는 치즈빵을 구웠고 "엄마의 그 청년"을 위한 거라고 했어요. 당신이 엄마의 그 청년이 아니라고 설명하지 않았는데 이미 입양하셨네요. 앉으세요.
 
 054. KAIO: Boa noite, Rosana. Obrigado pela recepção, e pelo pão de queijo, que cheira muito bem. Antes de começar, eu quero que a senhora saiba de duas coisas: que a porta dos fundos está livre, e que eu não gravo esta conversa sem a sua autorização.
-     카이우: 안녕하세요, 호자나. 환대와 맛있는 냄새가 나는 치즈빵 감사해요. 시작하기 전에 두 가지를 알아 두세요. 뒷문은 열려 있고 당신의 허락 없이 이 대화를 녹음하지 않습니다.
+     카이우: 안녕하세요, 호자나. 환대 감사드리고, 냄새가 아주 좋은 치즈빵도 고맙습니다. 시작하기 전에 두 가지를 알아 두세요. 뒷문은 열려 있고 당신의 허락 없이 이 대화를 녹음하지 않습니다.
 
 055. ROSANA: Eu gosto disso. Eu estava preparada pra um homem de terno, com cara de bravo, jogando uma pasta em cima da mesa. O senhor me chega com a pergunta da porta. Então eu autorizo a gravação, mas só do áudio, e só pra ficar com os advogados.
      호자나: 마음에 드네요. 양복 입고 화난 얼굴로 서류철을 책상에 던지는 남자를 각오했어요. 당신은 문 얘기부터 하시네요. 그럼 녹음은 허락해요, 음성만, 변호사들에게만 가도록요.
 
 056. KAIO: Combinado. Eu queria começar de um jeito diferente. A senhora é uma das melhores estrategistas do país, e eu quero aprender. Como a senhora explicaria, pra um leigo, o que faz um estrategista de campanha?
-     카이우: 합의했습니다. 다르게 시작하고 싶어요. 당신은 이 나라 최고의 전략가 중 한 분이고 저는 배우고 싶습니다. 일반인에게 선거 전략가가 하는 일을 어떻게 설명하시겠어요?
+     카이우: 좋습니다. 다르게 시작하고 싶어요. 당신은 이 나라 최고의 전략가 중 한 분이고 저는 배우고 싶습니다. 일반인에게 선거 전략가가 하는 일을 어떻게 설명하시겠어요?
 
 057. ROSANA: Que pergunta boa. Um estrategista é uma pessoa que decide qual história a gente conta e qual fica no armário. A campanha é uma cebola, e a gente descasca até achar o medo ou o desejo que mexe com o eleitor. Aí você oferece a ele uma imagem que acalma ou que acende.
      호자나: 좋은 질문이네요. 전략가는 어떤 이야기를 하고 어떤 이야기를 옷장에 둘지 정하는 사람이에요. 선거는 양파라서, 유권자를 움직이는 두려움이나 욕망을 찾을 때까지 껍질을 벗겨요. 그다음 진정시키거나 불붙이는 이미지를 줘요.
@@ -205,7 +205,7 @@
      카이우: 진정시키거나 불붙이거나. 그리고 당신이 "큰 컨설팅"이라 부른 그룹과 일을 시작했을 때 그들은 어떤 이야기를 하고 싶어 했나요?
 
 059. ROSANA: No começo, histórias positivas. Esperança, mudança, o povo no poder. Um mês depois, o tom foi virando. Primeiro, uma pergunta sobre o adversário. Depois, uma insinuação. Em seguida, um áudio com a voz de um sujeito falando de um jeito que eu sabia que não era verdade.
-     호자나: 처음엔 긍정적인 이야기였어요. 희망, 변화, 권력을 쥔 국민. 한 달 뒤 어조가 바뀌기 시작했죠. 먼저 상대에 대한 질문, 그다음 암시, 그다음엔 어떤 사람이 사실이 아닌 줄 아는 식으로 말하는 음성이 나왔어요.
+     호자나: 처음엔 긍정적인 이야기였어요. 희망, 변화, 권력을 쥔 국민. 한 달 뒤 어조가 바뀌기 시작했죠. 먼저 상대에 대한 질문, 그다음 암시, 그다음엔 어떤 사람이 제가 거짓인 줄 아는 내용을 말하는 음성이 나왔어요.
 
 060. KAIO: E a senhora chegou a conversar com alguém sobre isso, quando percebeu que o tom estava virando?
      카이우: 어조가 바뀌는 걸 눈치챘을 때 누군가와 그 얘기를 했나요?
@@ -222,7 +222,7 @@
 064. KAIO: Essa pessoa, a que explicava o mundo, tem nome? A senhora não precisa dizer se não quiser. Eu só quero saber como era a relação entre vocês, se era de chefe, de professor, de amigo.
      카이우: 세상을 설명해 주던 그 사람에게 이름이 있나요? 원하지 않으면 말하지 않아도 돼요. 두 분의 관계가 상사였는지, 선생이었는지, 친구였는지만 알고 싶어요.
 
-065. ROSANA: De professor. Ele me chamava de "menina da tática", e eu o chamava de "o professor". Eu nunca soube o nome verdadeiro dele por muito tempo. Na primeira reunião, me apresentaram como "o consultor sênior", e ele mandava mensagem assinada só com uma inicial.
+065. ROSANA: De professor. Ele me chamava de "menina da tática", e eu o chamava de "o professor". Por muito tempo, eu não soube o nome verdadeiro dele. Na primeira reunião, me apresentaram como "o consultor sênior", e ele mandava mensagem assinada só com uma inicial.
      호자나: 선생이었어요. 그는 저를 "전술 소녀"라 불렀고 저는 그를 "교수님"이라 불렀죠. 오랫동안 진짜 이름은 몰랐어요. 첫 회의에서 "시니어 컨설턴트"로 소개됐고 이니셜 하나로만 서명해 문자를 보냈어요.
 
 066. KAIO: E a senhora descobriu o nome? Eu pergunto sem pressa. Tome o seu tempo, e se quiser um gole de água, eu espero.
@@ -258,11 +258,11 @@
 076. KAIO: Eu não posso prometer o que depende da Justiça, Rosana. Posso prometer que vou falar disso com a doutora que dirige a operação, e que vou pedir, com todas as letras, que a sua mãe seja poupada. Isso eu consigo cumprir.
      카이우: 사법부에 달린 건 약속할 수 없어요, 호자나. 이 작전을 지휘하는 박사님께 말씀드리고 어머니를 빼 달라고 분명히 요청하겠다고는 약속할 수 있어요. 그건 지킬 수 있습니다.
 
-077. ROSANA: É a primeira vez, em um ano, que alguém me diz "isso eu não posso prometer". Fico mais tranquila do que se o senhor tivesse jurado. Come um pão de queijo, antes que a tia Ivone me faça uma cena.
+077. ROSANA: É a primeira vez, em um ano, que alguém me diz "isso eu não posso prometer". Fico mais tranquila do que se o senhor tivesse jurado. Coma um pão de queijo, antes que a tia Ivone me faça uma cena.
      호자나: 1년 만에 처음으로 누가 "그건 약속할 수 없다"고 하네요. 맹세하셨을 때보다 더 마음이 놓여요. 치즈빵 드세요, 이본 이모가 제게 소란을 피우기 전에요.
 
 ### 장면 6 — ABIN 브라질리아, 분석실, 수요일 오전 (타데우의 신상 자료)
-078. TADEU: Chefa, Kaio, senta aí, visse, que eu passei a madrugada de novo e agora eu sei por que o Kaio ouviu aquele tom em algum curso. O perito comparou a voz do áudio de "regras de ouro" com gravações públicas, e achou um casamento de quase noventa e cinco por cento.
+078. TADEU: Chefa, Kaio, senta aí, visse, que eu passei a madrugada de novo e agora eu sei por que o Kaio ouviu aquele tom em algum curso. O perito comparou a voz do áudio de "regras de ouro" com gravações públicas, e achou uma correspondência de quase noventa e cinco por cento.
      타데우: 팀장님, 카이우, 앉아요, 알겠죠, 또 밤샘했고 이제 카이우가 어느 과정에서 그 어조를 들었는지 알아요. 감정사가 "황금률" 음성을 공개 녹음들과 비교했는데 거의 95퍼센트 일치가 나왔어요.
 
 079. HELENA: Qual é a gravação pública, Tadeu? Eu estou ouvindo o seu preâmbulo faz dois minutos, e sou uma mulher de pouca paciência.
@@ -275,15 +275,15 @@
      카이우: 대령 지우마르 세이샤스. 호자나가 어젯밤 전화에서 "세이샤스입니다"라고 정확히 그 이름을 말했어요. 그러니 두 실이 맞았어요. 대시보드의 목소리, "센티넬라", 알림 속 대령. 전부 한 사람이에요.
 
 082. TADEU: Eu fui atrás da empresa. Ele tem uma consultoria de fachada chamada Atalaia, "atalaia" que quer dizer torre de vigia, ou sentinela, só que mais elegante. Ela fatura em contratos de "treinamento de liderança" pra três empresas, uma delas com sede em Luanda.
-     타데우: 회사를 쫓았어요. 그는 아탈라이아라는 위장 컨설팅 회사를 가지고 있는데, "아탈라이아"는 망루, 즉 보초라는 뜻이고 더 우아한 말이죠. "리더십 교육" 계약 세 건으로 매출을 올리는데 그중 하나는 본사가 루안다예요.
+     타데우: 회사를 추적했어요. 그는 아탈라이아라는 위장 컨설팅 회사를 가지고 있는데, "아탈라이아"는 망루, 즉 보초라는 뜻이고 더 우아한 말이죠. "리더십 교육" 계약 세 건으로 매출을 올리는데 그중 하나는 본사가 루안다예요.
 
 083. HELENA: Atalaia. Torre de vigia. O homem tem senso de humor, ou pelo menos tem sentido de poesia. E o endereço dessa empresa, Tadeu?
      엘레나: 아탈라이아. 망루. 이 사람은 유머 감각이 있거나 적어도 시적 감각은 있네요. 그 회사 주소는요, 타데우?
 
-084. TADEU: Uma sala comercial na Asa Sul, a duas quadras do Congresso. Eu liguei pro perfil de "contratos públicos" e vi que a Atalaia tem um prédio inteiro registrado como ponto de treinamento, mas é um andar de um prédio comercial, com recepção alugada.
+084. TADEU: Uma sala comercial na Asa Sul, a duas quadras do Congresso. Eu consultei o cadastro de "contratos públicos" e vi que a Atalaia tem um prédio inteiro registrado como ponto de treinamento, mas é um andar de um prédio comercial, com recepção alugada.
      타데우: 아사 술의 상업용 사무실인데 국회에서 두 블록 거리예요. "공공 계약" 프로필로 조회해 보니 아탈라이아는 건물 전체를 교육 거점으로 등록해 뒀는데 실제로는 상업용 건물의 한 층이고 접수대는 임대예요.
 
-085. KAIO: Uma sala a duas quadras do Congresso. Ele não só monta a máquina, ele fica olhando o resultado da janela. Isso é soberba, ou desprezo.
+085. KAIO: Uma sala a duas quadras do Congresso. Ele não só monta a máquina, ele fica olhando o resultado pela janela. Isso é soberba, ou desprezo.
      카이우: 국회에서 두 블록 거리의 사무실. 기계를 조립할 뿐 아니라 창문으로 결과를 지켜보는 거예요. 오만이거나 경멸이죠.
 
 086. HELENA: Eu preciso falar uma coisa que não esperava ter que falar nesta sala. Eu conheço esse homem. Em dois mil e seis, eu fiz um curso de "análise de ambiente informacional" que ele ministrava. Ele foi meu instrutor durante três meses.
@@ -309,7 +309,7 @@
 
 ### 장면 7 — 브라질리아, 카이우의 집, 목요일 저녁 (루이자·이카루와의 저녁 식사)
 093. ÍCARO: Boa noite, família! Cheguei com a sobremesa, que é um pudim da padaria da esquina, e com uma notícia: a fila do pão, hoje, só falava de política. Um senhor dizia que o candidato A é ladrão, e outro, na mesma fila, jurava que o B é pior. Eu comprei o pudim e fui embora antes de apanhar.
-     이카루: 좋은 저녁, 가족! 후식으로 모퉁이 빵집 푸딩을 들고 왔고 소식도 있어요. 오늘 빵 줄에서 정치 얘기만 했어요. 한 아저씨는 후보 A가 도둑이라 하고 같은 줄의 다른 아저씨는 B가 더 나쁘다고 맹세했죠. 푸딩을 사고 맞기 전에 나왔어요.
+     이카루: 가족 여러분, 안녕! 후식으로 모퉁이 빵집 푸딩을 들고 왔고 소식도 있어요. 오늘 빵 줄에서 정치 얘기만 했어요. 한 아저씨는 후보 A가 도둑이라 하고 같은 줄의 다른 아저씨는 B가 더 나쁘다고 맹세했죠. 푸딩을 사고 맞기 전에 나왔어요.
 
 094. LUÍZA: Ícaro, você é o único adulto que eu conheço que consegue ir à padaria e voltar com um conflito diplomático. Senta aí, o Kaio está terminando o arroz. Quer vinho ou suco?
      루이자: 이카루, 빵집에 가서 외교 분쟁을 달고 돌아오는 어른은 네가 유일해. 앉아, 카이우가 밥을 마무리하고 있어. 와인 마실래, 주스 마실래?
@@ -324,28 +324,28 @@
      루이자: 우리 학교 전체가 본 영상이에요. 학생들이 전달했고 저는 눈이 젖었어요. 그리고 1학년 15세 아이가 부모님께 "누가 보냈나, 증거가 뭔가, 누가 이득을 보나"를 묻겠다고 했어요. 임무 완수구나 싶었어요.
 
 098. ÍCARO: Essas três perguntas deviam virar lei, tipo uma obrigação nacional. Eu sugiro que a gente coloque isso na camiseta do Tijuca Atlético, ao lado do tucano. Torcedor só repassa o que passar no teste.
-     이카루: 그 세 질문은 법이 돼야 해요, 국가적 의무처럼. 티주카 아틀레치쿠 유니폼에 투카노 옆에 박자고 제안해요. 팬들은 시험 통과한 것만 전달하는 거죠.
+     이카루: 그 세 질문은 법이 돼야 해요, 국가적 의무처럼. 치주카 아틀레치쿠 유니폼에 투카노 옆에 박자고 제안해요. 팬들은 시험 통과한 것만 전달하는 거죠.
 
-099. KAIO: Ícaro, eu aceito o patrocínio. Agora imagina o escudo: um tucano de óculos, segurando um celular e perguntando "quem mandou?". Seria uma mascote que ninguém esquece, e com mensagem educativa.
+099. KAIO: Ícaro, eu aceito o patrocínio. Agora imagina o escudo: um tucano de óculos, segurando um celular e perguntando "quem mandou?". Seria um mascote que ninguém esquece, e com mensagem educativa.
      카이우: 이카루, 후원 받아들일게. 이제 엠블럼을 상상해 봐. 안경 쓴 투카노가 휴대폰을 들고 "누가 보냈어?" 하고 묻는 거야. 아무도 잊지 못할 마스코트고 교육적 메시지도 있고.
 
 100. LUÍZA: Vocês dois juntos são perigosos. Eu me preocupo com o futuro do futebol brasileiro. Bora comer, que o arroz esfria e o Ícaro vai começar a fazer piada de político, que é o assunto que ele nunca esgota.
      루이자: 둘이 같이 있으면 위험해. 브라질 축구의 미래가 걱정돼. 먹자, 밥 식고 이카루가 정치인 농담을 시작할 거니까, 그건 이 애가 절대 안 마르는 소재야.
 
-101. ÍCARO: Quer uma? Um deputado entra no céu, e São Pedro pergunta: "O senhor tem algum mérito?". Ele responde: "Eu tenho mil e duzentos discursos". São Pedro diz: "Então fica aí fora, que é perto do portão, e o senhor vai poder discursar pro vento".
+101. ÍCARO: Quer uma? Um deputado entra no céu, e São Pedro pergunta: "O senhor tem algum mérito?". Ele responde: "Eu tenho mil e duzentos discursos". São Pedro diz: "Então fique aí fora, que é perto do portão, e o senhor vai poder discursar pro vento".
      이카루: 하나 들을래요? 국회의원이 천국에 가는데 성 베드로가 "공로가 있습니까?" 하고 물어요. 그는 "연설이 1,200개 있습니다" 해요. 성 베드로가 "그럼 문 가까운 밖에 계십시오, 바람에게 연설하실 수 있게요" 하죠.
 
-102. LUÍZA: Essa foi boa, mas é a versão do ano passado. A de agora é: o deputado entra no céu, e o Deus pergunta: "Por que o senhor votou contra o povo?". Ele diz: "Eu votei pelo povo, só que o povo não sabia".
+102. LUÍZA: Essa foi boa, mas é a versão do ano passado. A de agora é: o deputado entra no céu, e Deus pergunta: "Por que o senhor votou contra o povo?". Ele diz: "Eu votei pelo povo, só que o povo não sabia".
      루이자: 그건 좋았지만 작년 버전이야. 지금 건 이래. 국회의원이 천국에 가는데 하느님이 "왜 국민을 거스르고 투표했습니까?" 묻자 그가 "국민을 위해 투표했는데 국민이 몰랐을 뿐입니다" 하지.
 
 103. KAIO: Eu não vou comentar nenhuma das duas, por razão profissional, e porque eu aprendi que a melhor resposta pra piada de político é comer o pudim em silêncio. Aliás, o pudim está em perigo, Ícaro, porque eu vi a sua mão indo em direção a ele.
      카이우: 직업상 이유로 둘 다 논평 안 해, 그리고 정치인 농담에 대한 최고의 대답은 말없이 푸딩을 먹는 거라고 배웠으니까. 그건 그렇고 푸딩이 위험해, 이카루, 네 손이 그쪽으로 가는 걸 봤거든.
 
-104. ÍCARO: Eu estava só conferindo a firmeza do pudim, cunhado. Fiscalização de qualidade. Agora, falando sério, vocês dois parecem cansados. Seja o que for que o Kaio faz no "comércio exterior", eu espero que termine com chave de ouro.
-     이카루: 푸딩의 단단함을 확인하던 중이에요, 매형. 품질 감독. 이제 진지하게, 두 사람 피곤해 보여요. 카이우 형이 "대외 무역"에서 무엇을 하든 멋지게 마무리되길 바라요.
+104. ÍCARO: Eu estava só conferindo a firmeza do pudim, cunhado. Fiscalização de qualidade. Agora, falando sério, vocês dois parecem cansados. Seja o que for que o Kaio faça no "comércio exterior", eu espero que termine com chave de ouro.
+     이카루: 푸딩의 단단함을 확인하던 중이에요, 매형. 품질 감독. 이제 진지하게, 두 사람 피곤해 보여요. 매형이 "대외 무역"에서 무엇을 하든 멋지게 마무리되길 바라요.
 
 ### 장면 8 — 브라질리아, 아사 술의 카페, 토요일 오후 (세이샤스 대령과의 대면)
-105. SEIXAS: Boa tarde, doutora Helena. Boa tarde, senhor Kaio. Pedi o café sem açúcar pra os dois, porque a doutora, se bem me lembro, nunca gostou de açúcar no café, e o senhor Kaio, pelo que eu li, é torcedor que sofre bastante e prefere o amargo.
+105. SEIXAS: Boa tarde, doutora Helena. Boa tarde, senhor Kaio. Pedi o café sem açúcar pros dois, porque a doutora, se bem me lembro, nunca gostou de açúcar no café, e o senhor Kaio, pelo que eu li, é um torcedor que sofre bastante e prefere o amargo.
      세이샤스: 안녕하세요, 엘레나 박사. 안녕하세요, 카이우 씨. 두 분 커피는 설탕 없이 시켰습니다, 박사는 제 기억이 맞다면 커피에 설탕을 좋아한 적이 없고 카이우 씨는 읽은 바로는 많이 고통받는 팬이라 쓴맛을 선호하니까요.
 
 106. HELENA: Coronel Seixas. O senhor tem a elegância de sempre. Eu confesso que não esperava que o senhor mesmo escolhesse o lugar, e menos ainda que o senhor mandasse uma mensagem avisando que estaria aqui às quatro.
@@ -360,7 +360,7 @@
 109. SEIXAS: Pelo mesmo motivo que o senhor está aqui, senhor Kaio: pra passar a limpo uma conversa que ficou pela metade. O senhor me chamou de "o Sentinela" na sua cabeça, e a Rosana me chamou de "professor". Hoje eu me apresento com o meu nome e a minha patente, que é o que eu tenho de honesto.
      세이샤스: 카이우 씨가 여기 있는 것과 같은 이유입니다. 반쯤 끝난 대화를 정리하려고요. 머릿속에서 저를 "센티넬라"라 불렀고 호자나는 "교수님"이라 불렀지요. 오늘은 제 이름과 계급으로 소개합니다, 제가 가진 정직한 것이니까요.
 
-110. HELENA: Muito bem, Coronel. Então eu serei igualmente franca. A Polícia Federal tem um pedido de busca e apreensão assinado, que vai ser cumprido na Atalaia nesta noite. Os catorze números e os grupos já estão sendo derrubados. O senhor sabe disso, e mesmo assim se sentou conosco.
+110. HELENA: Muito bem, Coronel. Então eu serei igualmente franca. A Polícia Federal tem um mandado de busca e apreensão assinado, que vai ser cumprido na Atalaia nesta noite. Os catorze números e os grupos já estão sendo derrubados. O senhor sabe disso, e mesmo assim se sentou conosco.
      엘레나: 좋습니다, 대령님. 그럼 저도 똑같이 솔직하겠습니다. 연방경찰에 서명된 수색·압수 영장이 있고 오늘 밤 아탈라이아에서 집행됩니다. 열네 개 번호와 단톡방은 이미 내려가고 있어요. 대령님은 그걸 아시고도 우리와 앉으셨죠.
 
 111. SEIXAS: Eu sei de tudo, doutora. Soube da busca antes de o juiz assinar, e soube do cartão de memória antes de a Rosana entregar à mãe dela. Peço que não se ofenda, mas a senhora ensina bem, e o seu aluno também. Só que eu escrevi a apostila que a senhora usa.
@@ -379,10 +379,10 @@
      세이샤스: 저는 나간 적이 없습니다, 박사. 그걸 받아들이셔야 합니다. 원은 편안한 환상이고 사람들은 언제나 선택당해 왔으며 차이는 누가 펜을 쥐느냐뿐이라고 믿습니다. 저는 아마추어들보다 먼저 펜을 쥐기로 했을 뿐입니다.
 
 116. KAIO: Coronel, com todo respeito, essa é a explicação de quem já escolheu. A minha mãe, que tem sessenta e seis anos e um cartaz de três perguntas na geladeira, desmontou a sua máquina mais depressa do que o senhor imaginava. E ela não leu nenhuma apostila.
-     카이우: 대령님, 아주 존중하지만 그건 이미 선택한 사람의 설명입니다. 66세에 냉장고에 질문 세 개 붙인 우리 어머니가 대령님 기계를 생각보다 더 빨리 해체했어요. 그리고 교재는 하나도 안 읽으셨고요.
+     카이우: 대령님, 실례지만 그건 이미 선택한 사람의 설명입니다. 66세에 냉장고에 질문 세 개 붙인 우리 어머니가 대령님 기계를 생각보다 더 빨리 해체했어요. 그리고 교재는 하나도 안 읽으셨고요.
 
 117. SEIXAS: A sua mãe me comove, e eu falo isso sem ironia. Ela é a prova de que o senhor tem razão, em pequena escala. Mas pense: quantas mães como ela existem? E quantas dormiram na noite em que o áudio passou? A conta do meu ofício é estatística, e a estatística é cruel.
-     세이샤스: 어머님은 저를 감동시키고, 아이러니 없이 하는 말입니다. 작은 규모에선 카이우 씨가 옳다는 증거죠. 그런데 생각해 보십시오. 그런 어머니가 얼마나 있을까요? 그리고 음성이 돌던 밤에 몇 분이 잠들었을까요? 제 직업의 셈은 통계고 통계는 잔인합니다.
+     세이샤스: 어머님은 저를 감동시킵니다, 비꼬는 게 아니라 진심입니다. 작은 규모에선 카이우 씨가 옳다는 증거죠. 그런데 생각해 보십시오. 그런 어머니가 얼마나 있을까요? 그리고 음성이 돌던 밤에 몇 분이 잠들었을까요? 제 직업의 셈은 통계고 통계는 잔인합니다.
 
 118. HELENA: O senhor falou em ofício. O senhor serve a quem, Coronel? Porque a Atalaia recebe da Garça Azul, de Luanda, e a Garça Azul recebe de alguém que ainda não identificamos. O senhor é o chefe ou é o intermediário?
      엘레나: "직업"이라고 하셨죠. 누구를 섬기십니까, 대령님? 아탈라이아는 루안다의 가르사 아줄에서 받고, 가르사 아줄은 우리가 아직 확인하지 못한 누군가에게서 받아요. 대령님은 우두머리입니까, 중개인입니까?
@@ -394,7 +394,7 @@
      카이우: 공사 주인이 누구입니까, 대령님? 말씀 안 하실 걸 알지만 질문을 어떻게 다루시는지 들으려고 묻습니다. 윤리를 그토록 생각하는 사람이면 한 방울의 후회라도 있을 거라 기대합니다.
 
 121. SEIXAS: Remorso é um luxo, senhor Kaio, igual à verdade. Mas eu lhe dou uma coisa de mão beijada, porque admiro quem chega até aqui. O que a senhora e o senhor viram é a vitrine. O estoque, a mercadoria de verdade, está nos contratos. Sigam os contratos de obras, e vão ver quem paga o meu salário e o dos outros.
-     세이샤스: 후회는 진실처럼 사치입니다, 카이우 씨. 하지만 여기까지 온 사람을 존경하니 공짜로 하나 드리죠. 두 분이 본 건 쇼윈도입니다. 재고, 진짜 상품은 계약에 있습니다. 공사 계약을 쫓으면 제 월급과 다른 사람들의 월급을 누가 주는지 보게 됩니다.
+     세이샤스: 후회는 진실처럼 사치입니다, 카이우 씨. 하지만 여기까지 온 사람을 존경하니 공짜로 하나 드리죠. 두 분이 본 건 쇼윈도입니다. 재고, 진짜 상품은 계약에 있습니다. 공사 계약을 따라가면 제 월급과 다른 사람들의 월급을 누가 주는지 보게 됩니다.
 
 122. HELENA: O senhor está nos dando uma pista. Eu não confio em pistas dadas de graça por quem sabe que vai ser preso.
      엘레나: 단서를 주시는군요. 체포될 줄 아는 사람이 공짜로 주는 단서는 믿지 않아요.
@@ -431,7 +431,7 @@
      타데우: 루안다 가르사 아줄을 추적했어요. 지난 12개월 동안 리스본의 중개 회사에서 17건을 받았고 그 회사는 리우 법률 사무소 계좌에서 받았어요. 사무소에는 어느 브라질 건설사의 "엔지니어링 컨설팅" 지급금이 들어와요.
 
 133. KAIO: Uma construtora. "Sigam os contratos de obras", o coronel disse. Ele nos deu o nome da pista, e a gente chegou lá sozinho. Quem é a construtora, Tadeu?
-     카이우: 건설사. "공사 계약을 쫓으라"고 대령이 말했어. 그가 단서의 이름을 줬고 우리는 혼자 도착했네. 그 건설사는 어디야, 타데우?
+     카이우: 건설사. "공사 계약을 따라가라"고 대령이 말했어. 그가 단서의 이름을 줬고 우리는 혼자 도착했네. 그 건설사는 어디야, 타데우?
 
 134. TADEU: Construtora Alvorada. Uma das cinco maiores do país, com contratos de rodovia, metrô e hidrelétrica. O nome está em dezoito dos dezenove pagamentos. Eu não consegui acreditar, e fiz a conta três vezes.
      타데우: 콘스트루토라 알보라다. 나라 5대 건설사 중 하나로 도로, 지하철, 수력발전 계약이 있어요. 19건의 지급 중 18건에 그 이름이 있어요. 믿을 수가 없어서 세 번 계산했어요.
@@ -445,17 +445,17 @@
 137. HEITOR: Doutora Helena, desculpe a hora. Acabo de saber que os grupos foram derrubados e que o Dudu e o pastor Elias vão aparecer no telejornal amanhã cedo, antes de abrirem as urnas. Eu não sei como agradecer. A minha mulher chorou de alívio.
      에이토르: 엘레나 박사님, 늦은 시간 죄송합니다. 단톡방들이 내려갔고 두두와 엘리아스 목사님이 내일 이른 아침, 투표소가 열리기 전에 뉴스에 나온다고 방금 들었습니다. 어떻게 감사해야 할지 모르겠습니다. 아내가 안도해서 울었습니다.
 
-138. HELENA: Candidato, agradeça ao Dudu e ao pastor, que deram a cara a tapa. Eu só desencavei papel. E uma advertência: amanhã o senhor ganhe ou perca, vai ser verdade que uma parte da população foi enganada, e o senhor vai governar, ou fazer oposição, com isso na consciência.
-     엘레나: 후보님, 얼굴을 걸고 나선 두두와 목사님께 감사하세요. 나는 서류를 캐냈을 뿐이에요. 그리고 경고 하나. 내일 이기든 지든 국민 일부가 속았던 건 사실이고, 후보님은 통치하든 야당을 하든 그걸 양심에 얹은 채 하게 될 거예요.
+138. HELENA: Candidato, agradeça ao Dudu e ao pastor, que deram a cara a tapa. Eu só desencavei papel. E uma advertência: amanhã, ganhe ou perca, vai continuar sendo verdade que uma parte da população foi enganada, e o senhor vai governar, ou fazer oposição, com isso na consciência.
+     엘레나: 후보님, 얼굴을 걸고 나선 두두와 목사님께 감사하세요. 나는 서류를 캐냈을 뿐이에요. 그리고 경고 하나. 내일 이기든 지든 국민 일부가 속았다는 사실은 그대로이고, 후보님은 통치하든 야당을 하든 그걸 양심에 얹은 채 하게 될 거예요.
 
 139. HEITOR: Eu entendo, doutora. Nadar contra a corrente é cansativo, mas é a única direção que me interessa. Boa noite a todos, e que Deus ilumine o voto de cada brasileiro, inclusive o de quem discorda de mim.
-     에이토르: 이해합니다, 박사님. 흐름을 거슬러 헤엄치는 건 피곤하지만 내가 관심 있는 유일한 방향입니다. 모두 안녕히 주무시고, 하느님이 저와 의견이 다른 사람을 포함한 모든 브라질 국민의 표를 밝혀 주시길 바랍니다.
+     에이토르: 이해합니다, 박사님. 흐름을 거슬러 헤엄치는 건 피곤하지만 제가 관심 있는 유일한 방향입니다. 모두 안녕히 주무시고, 하느님이 저와 의견이 다른 사람을 포함한 모든 브라질 국민의 표를 밝혀 주시길 바랍니다.
 
-140. KAIO: Helena, uma coisa me ocorreu. O Coronel falou "inclusive nos contratos". Ele sabia que a gente não ia desistir. Isso me parece que o homem que paga ele, o dono da obra, também sabe que a gente vai chegar. E talvez queira que a gente chegue.
+140. KAIO: Helena, uma coisa me ocorreu. O Coronel falou "inclusive nos contratos". Ele sabia que a gente não ia desistir. Me parece que o homem que o paga, o dono da obra, também sabe que a gente vai chegar. E talvez queira que a gente chegue.
      카이우: 엘레나, 하나 떠올랐어요. 대령이 "계약까지 포함해"라고 했는데 우리가 포기하지 않을 걸 알았던 거예요. 그에게 돈을 주는 사람, 공사 주인도 우리가 도착할 걸 알고, 어쩌면 도착하길 원할지도 몰라요.
 
 141. HELENA: Pode ser uma armadilha, pode ser uma troca de peças no tabuleiro. Quando um professor entrega a resposta de mão beijada, a lição de verdade começa depois. Eu vou ao Rio ver os arquivos da Alvorada na segunda-feira, mas hoje a gente fecha com chave de ouro: derrubamos a rede.
-     엘레나: 함정일 수도, 판 위의 말 교체일 수도 있어요. 선생이 답을 공짜로 넘기면 진짜 수업은 그 후에 시작해요. 월요일에 리우에서 알보라다 파일을 보러 가겠지만 오늘은 멋지게 마무리하죠. 우리는 네트워크를 쓰러뜨렸어요.
+     엘레나: 함정일 수도, 판 위의 말 교체일 수도 있어요. 선생이 답을 공짜로 넘기면 진짜 수업은 그 후에 시작해요. 월요일에 리우에서 알보라다 파일을 보러 가겠지만 오늘은 멋지게 마무리하죠. 네트워크를 무너뜨렸으니까요.
 
 142. TADEU: Chefa, uma coisa ainda, e é pequena, mas pesa. O Coronel deixou um bilhete na gaveta da mesa da Atalaia, e o agente da PF fotografou. Está escrito à mão, e assina "S." sem ponto de exclamação. Diz: "A pergunta certa nunca é quem mandou. É quem paga a quem manda".
      타데우: 팀장님, 아직 하나 있어요, 작지만 무거워요. 대령이 아탈라이아 책상 서랍에 쪽지를 남겼고 연방경찰 요원이 사진을 찍었어요. 손글씨고 느낌표 없이 "S."로 서명했어요. "올바른 질문은 누가 보냈나가 아니다. 보낸 사람에게 누가 돈을 주느냐다."
@@ -467,5 +467,5 @@
      엘레나: 그럼 적에게서 네 번째 질문을 배우고 그에게 써먹죠. 잘 자요, 카이우. 잘 자요, 타데우. 내일 아침 6시에 투표하고 밤에 진짜로 돈을 쫓기 시작해요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 센티넬라 = 예비역 대령 지우마르 세이샤스(61, 육군 심리작전 출신 교관, 엘레나의 옛 스승), 회사 "Atalaia"(망루), 자금 사슬 루안다 Garça Azul → 리스본 중개사 → 리우 법률사무소 → "Construtora Alvorada"(19건 중 18건), 대령의 "공사 계약을 쫓아라"와 쪽지 "진짜 질문은 보낸 사람에게 누가 돈을 주느냐", 호자나 증언 조건(어머니 제외).
+- 복선: 센티넬라 = 예비역 대령 지우마르 세이샤스(61, 육군 심리작전 출신 교관, 엘레나의 옛 스승), 회사 "Atalaia"(망루), 자금 사슬 루안다 Garça Azul → 리스본 중개사 → 리우 법률사무소 → "Construtora Alvorada"(19건 중 18건), 대령의 "공사 계약을 따라가라"와 쪽지 "진짜 질문은 보낸 사람에게 누가 돈을 주느냐", 호자나 증언 조건(어머니 제외).
 - 다음 화로 이어지는 끈: 6부 "Contratos Gordos" — 건설사 부패·하청 구조 추적, 엘레나의 알보라다 자료 확인(월요일 리우), 결선투표 다음 날부터 돈 추적 시작.

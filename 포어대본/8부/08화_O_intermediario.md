@@ -102,7 +102,7 @@
      카이우: 이해했어요. 넷째 단계는 플랫폼 상담이고, 다섯째는 마무리로, 남은 서류를 히타가 정리하는 거겠죠.
 
 025. TADEU: Isso. E tem uma regra extra, pelo sim, pelo não: se a Rita faltar a um encontro marcado, a gente não tenta de novo no mesmo lugar nem no mesmo dia. Falhou uma vez, o canal esfria.
-     타데우: 맞아. 그리고 혹시 모르니 추가 규칙이 하나 있어. 히타가 약속에 나오지 않으면 같은 장소, 같은 날에는 다시 시도하지 않아. 한 번 실패하면 채널은 식혀.
+     타데우: 맞아. 그리고 혹시 모르니 추가 규칙이 하나 있어. 히타가 약속에 나오지 않으면 같은 장소, 같은 날에는 다시 시도하지 않아. 한 번 실패하면 채널은 식는 거야.
 
 026. KAIO: Faz sentido. Então o intermediário protege os dois lados, mas também é o ponto mais frágil da corrente. Se alguém prender a Rita, o que ela sabe?
      카이우: 말이 되네. 그러니까 중개자는 양쪽을 지켜 주지만 사슬에서 가장 약한 고리이기도 하군. 히타를 잡으면 그녀가 아는 건 뭐지?
@@ -130,7 +130,7 @@
      엘레나: 어머, 브라질리아에서 십 년을 보내면 다들 비슷하게 말하게 돼. 하지만 여기서는 헷갈려. 웨이터가 "페케누 알모수"를 원하냐고 물어서 점심을 작게 담은 요리인 줄 알았어.
 
 034. KAIO: Hahaha! Pequeno-almoço é o nosso café da manhã. E o autocarro é o nosso ônibus, o comboio é o trem, e o telemóvel é o nosso celular. O que eu mais gosto é de "ecrã", que parece nome de um doce.
-     카이우: 하하하! 페케누 알모수는 우리 식 아침 식사야. 오투카루는 우리 버스, 콤보이우는 기차, 텔레모벨은 우리 휴대폰이야. 내가 제일 좋아하는 건 "이크랑"인데 과자 이름 같잖아.
+     카이우: 하하하! 페케누 알모수는 우리 식 아침 식사예요. 오치주카루는 우리 버스, 콤보이우는 기차, 텔레모벨은 우리 휴대폰이고요. 제가 제일 좋아하는 건 "이크랑"인데 과자 이름 같잖아요.
 
 035. HELENA: Nó, que trem engraçado. E o que mais me assusta é que eles falam rápido demais, engolem as vogais e ainda acham que a gente é que fala cantando. Eu fico com vontade de pedir pra repetir tudo duas vezes.
      엘레나: 어머, 재밌는 일이네. 가장 놀라운 건 그들이 너무 빨리 말하고 모음을 삼키면서도 우리가 노래하듯 말한다고 생각한다는 거야. 전부 두 번씩 반복해 달라고 하고 싶어져.
@@ -141,7 +141,7 @@
 037. HELENA: Eles entendem, porque a novela brasileira ensinou Portugal inteiro. Vai por mim: o garçom que nos atendeu cantou o tema de uma novela dos anos noventa, só pra me fazer rir.
      엘레나: 알아들어, 브라질 드라마가 포르투갈 전체를 가르쳤거든. 믿어, 우리를 접대한 웨이터는 구십 년대 드라마 주제가를 부르며 나를 웃기려고 했어.
 
-038. WAITER: Bom dia! O prato do dia é bacalhau à Brás, e a sobremesa é pudim. Querem uma bica para acompanhar, ou preferem um galão, que é o café com leite que vocês chamam de média?
+038. GARÇOM: Bom dia! O prato do dia é bacalhau à Brás, e a sobremesa é pudim. Querem uma bica para acompanhar, ou preferem um galão, que é o café com leite que vocês chamam de média?
      웨이터: 안녕하세요! 오늘의 요리는 대구 브라스식이고 디저트는 푸딩이에요. 커피로는 에스프레소를 곁들이시겠어요, 아니면 브라질에서 "메지아"라고 부르는 카페라테인 갈랑을 드시겠어요?
 
 039. KAIO: Eu fico com uma bica, que o galão me deixa com sono. E a senhora, chefe? Quer um café forte pra enfrentar o dia?
@@ -175,7 +175,7 @@
 048. KAIO: Obrigado. Eu vou aceitar a sugestão e pedir uma bica, que a viagem foi longa e eu vim de fora.
      카이우: 고맙습니다. 제안을 받아들여 비카를 주문할게요. 여행이 길었고 먼 데서 왔거든요.
 
-049. RITA: Pois, dá para ver, que o senhor tem cara de quem veio de longe. Se estiver à procura de alguma coisa específica, aqui no bairro todo o mundo se conhece e eu posso dar uma mãozinha.
+049. RITA: Pois, dá para ver que o senhor tem cara de quem veio de longe. Se estiver à procura de alguma coisa específica, aqui no bairro todo o mundo se conhece e eu posso dar uma mãozinha.
      히타: 그러게요, 먼 데서 오신 분 얼굴이에요. 특정한 걸 찾으시면 이 동네는 서로 다 알아서 제가 조금 도와드릴 수 있어요.
 
 050. KAIO: Agradeço muito. Eu só preciso deixar uma anotação para uma consulta que um colega me indicou, e queria saber se a senhora conhece quem possa entregá-la.
@@ -237,7 +237,7 @@
      히타: 그럼 단타스 씨가 서류철을 거저 달라고 하면요? 우리가 서류철을 많이 들고 다니니 변호사를 서류 배달부로 생각하는 사람들도 있어요.
 
 069. INÊS: Nesse caso, eu recuso com simpatia. Mas, Rita, tenho de ser honesta contigo: a pasta azul não tem só segredo de cliente. Tem um nome ligado a uma fundação que paga as minhas contas, e eu fui ingénua ao aceitar certos honorários.
-     이네스: 그럴 땐 상냥하게 거절할 거야. 하지만 히타, 솔직히 말할게. 파란 서류철에는 고객 비밀만 있는 게 아니야. 내 비용을 대 주는 재단과 연결된 이름이 있고, 나는 어떤 보수들을 받아들인 것이 순진했어.
+     이네스: 그럴 땐 상냥하게 거절할 거야. 하지만 히타, 솔직히 말할게. 파란 서류철에는 고객 비밀만 있는 게 아니야. 내 비용을 대 주는 재단과 연결된 이름이 있고, 어떤 보수를 받아들인 건 내가 순진했어.
 
 070. RITA: Doutora... a senhora está a dizer que recebeu dinheiro de quem faz parte do problema?
      히타: 박사님... 문제의 일부인 쪽에서 돈을 받으셨다는 말씀인가요?
@@ -273,17 +273,17 @@
 080. INÊS: Não aparece. O que aparece é um conselho de administração com três nomes comuns, uma morada num edifício de escritórios partilhados e uma assinatura que, à primeira vista, parece legítima. Mas, se compararmos três documentos, a assinatura muda de feitio.
      이네스: 나타나지 않습니다. 평범한 이름 세 개로 이루어진 이사회, 공유 사무실 건물 주소, 그리고 언뜻 보기에 정당해 보이는 서명이 나옵니다. 하지만 문서 세 개를 비교하면 서명 모양이 달라져요.
 
-081. KAIO: Isso é uma pista valiosa. Uma assinatura que muda de feitio indica que alguém está a assinar por outra pessoa, ou que existe um carimbo mal copiado.
+081. KAIO: Isso é uma pista valiosa. Uma assinatura que muda de feitio indica que alguém está assinando por outra pessoa, ou que existe um carimbo mal copiado.
      카이우: 값진 단서네요. 서명 모양이 변한다는 건 누가 남을 대신해 서명하거나 도장이 허술하게 복제됐다는 뜻입니다.
 
 082. INÊS: E eu tenho uma teoria, que não é prova, mas é instinto de dezoito anos de advocacia. A fundação serve para pagar vantagens a gente que faz vista grossa em Lisboa, em Luanda e talvez em Maputo.
-     이네스: 이론이 하나 있는데 증거는 아니고 십팔 년 변호사 직감입니다. 재단은 리스본, 루안다, 어쩌면 마푸투에서 눈감아 주는 사람들에게 이익을 지급하는 데 쓰여요.
+     이네스: 이론이 하나 있는데 증거는 아니고 십팔 년 변호사 경력에서 나온 직감입니다. 재단은 리스본, 루안다, 어쩌면 마푸투에서 눈감아 주는 사람들에게 이익을 지급하는 데 쓰여요.
 
 083. KAIO: Maputo? Isso é novo para mim. O que a faz pensar em Maputo, doutora?
      카이우: 마푸투요? 제겐 새로운 얘기입니다. 왜 마푸투를 떠올리셨습니까, 박사님?
 
 084. INÊS: Há três meses, uma jornalista moçambicana chamada Amélia Nhantumbo ligou-me e perguntou, sem rodeios, se eu conhecia uma "contabilidade negra" que ligava os três países. Eu disse que não, mas fiquei com a conversa na cabeça.
-     이네스: 석 달 전, 아멜리아 냔툼부라는 모잠비크 기자가 전화해서 돌려 말하지 않고 세 나라를 잇는 "검은 회계"를 아느냐고 물었어요. 모른다고 했지만 대화가 머릿속에 남았죠.
+     이네스: 석 달 전, 아멜리아 냔툼보라는 모잠비크 기자가 전화해서 돌려 말하지 않고 세 나라를 잇는 "검은 회계"를 아느냐고 물었어요. 모른다고 했지만 대화가 머릿속에 남았죠.
 
 085. KAIO: E ela tem alguma coisa concreta, ou só intuição como a senhora?
      카이우: 그녀에게 구체적인 게 있나요, 아니면 박사님처럼 직감뿐인가요?
@@ -291,7 +291,7 @@
 086. INÊS: Ela disse que tinha uma fotografia desfocada de uma folha de caderno, com números e iniciais. Não confirmei nada, nem desmenti. Mas penso que ela pode ter a outra metade do que o Mbala me deu.
      이네스: 숫자와 이니셜이 적힌 공책 한 장을 찍은 흐릿한 사진이 있다고 했어요. 저는 확인도 부인도 하지 않았지만, 그녀가 음발라가 제게 준 것의 나머지 반쪽을 가졌을지도 모릅니다.
 
-087. KAIO: Então preciso falar com ela. Mas antes disso, doutora, existe algum sinal de que alguém já esteja a perguntar por mim, ou por este escritório?
+087. KAIO: Então preciso falar com ela. Mas antes disso, doutora, existe algum sinal de que alguém já esteja perguntando por mim, ou por este escritório?
      카이우: 그럼 그녀와 얘기해야겠군요. 그 전에, 박사님, 누가 이미 저나 이 사무실에 대해 묻고 있다는 신호가 있습니까?
 
 088. INÊS: Há. Anteontem recebi um telefonema de um homem com sotaque angolano, muito cortês, que se apresentou como "assessor de um cliente". Perguntou se tínhamos recebido "um consultor brasileiro". Eu disse que não.
@@ -362,19 +362,19 @@
 109. RITA: Parou. Parou do outro lado, encostado a um quiosque, a fingir que lê o jornal. Está sempre a olhar para a loja.
      히타: 섰어요. 맞은편 가판대에 기대어 신문 읽는 척하고 있어요. 계속 가게 쪽을 봐요.
 
-110. KAIO: Então a senhora está sendo seguida de verdade, Rita. Não é culpa sua, e você não fez nada de errado. Agora vá até o fundo da loja e peça para usar o banheiro, e saia pela porta de trás, sem pressa.
+110. KAIO: Então a senhora está sendo seguida de verdade, Rita. Não é culpa sua, e a senhora não fez nada de errado. Agora vá até o fundo da loja e peça para usar o banheiro, e saia pela porta de trás, sem pressa.
      카이우: 그럼 정말 미행당하는 거예요, 히타. 당신 잘못이 아니고 잘못한 것도 없어요. 이제 가게 안쪽으로 가 화장실을 쓰겠다고 하고, 서두르지 않고 뒷문으로 나가세요.
 
 111. RITA: E depois? Vou para casa? Os meus pais vivem lá, e eu não quero levar problemas para eles.
      히타: 그다음엔요? 집에 가나요? 부모님이 거기 사시는데 문제를 가져가고 싶지 않아요.
 
-112. KAIO: Não vá para casa. Pegue o metro até a estação central, entre num hotel de grande movimento e peça uma sala de espera. Eu vou mandar a doutora Inês ir buscá-la de carro.
+112. KAIO: Não vá para casa. Pegue o metrô até a estação central, entre num hotel de grande movimento e peça uma sala de espera. Eu vou mandar a doutora Inês ir buscá-la de carro.
      카이우: 집에 가지 마세요. 지하철로 중앙역까지 가서 사람이 많은 호텔에 들어가 대기 공간을 달라고 하세요. 이네스 박사에게 차로 모시러 가라고 하겠습니다.
 
 113. RITA: Está bem. Já passei pela porta de trás e estou na rua paralela, com o coração a saltar. Nunca me tinha acontecido uma coisa assim.
      히타: 알겠어요. 뒷문을 지나 평행한 길에 와 있고 심장이 뛰어요. 이런 일은 처음이에요.
 
-114. KAIO: Isso é normal, e a senhora está indo muito bem. Você está sendo mais corajosa do que muito agente treinado. Continue, e diga quando entrar na estação.
+114. KAIO: Isso é normal, e a senhora está indo muito bem. A senhora está sendo mais corajosa do que muito agente treinado. Continue, e diga quando entrar na estação.
      카이우: 정상이고 아주 잘하고 있어요. 훈련받은 요원들보다 용감해요. 계속 가다가 역에 들어서면 말해 주세요.
 
 115. RITA: Entrei na estação. Não vejo o homem de chapéu, mas vejo uma mulher de lenço azul que também estava na loja de postais. Será que são dois?
@@ -403,7 +403,7 @@
      엘레나: 그건 "팔십칠" 번호가 이제 아무 가치가 없다는 뜻이야. 그들이 사건 코드를 아니까. 다른 코드, 다른 채널, 가능하면 다른 나라가 필요해.
 
 123. KAIO: Maputo, então. A doutora Inês falou da jornalista Amélia Nhantumbo, e é a única pessoa fora da corrente que parece ter a outra metade do livro, sem estar sob a vigilância do coronel.
-     카이우: 그럼 마푸투네요. 이네스 박사가 기자 아멜리아 냔툼부를 언급했고, 그녀는 사슬 밖에서 책의 나머지 반쪽을 가진 것 같은 유일한 사람이며 대령의 감시 아래도 아닙니다.
+     카이우: 그럼 마푸투네요. 이네스 박사가 기자 아멜리아 냔툼보를 언급했고, 그녀는 사슬 밖에서 책의 나머지 반쪽을 가진 것 같은 유일한 사람이며 대령의 감시 아래도 아닙니다.
 
 124. HELENA: Eu não afirmaria que não está sob vigilância. Quem consegue pôr um falso técnico dentro de um escritório em Lisboa consegue pôr um falso taxista na porta de uma redação em Maputo.
      엘레나: 감시 아래 있지 않다고 단정하진 않겠어. 리스본 사무실에 가짜 기사를 넣을 수 있는 사람은 마푸투 편집국 문 앞에 가짜 택시 기사도 세울 수 있어.
@@ -421,7 +421,7 @@
      카이우: 이해합니다만 팀장님도 아시잖아요. 문을 세는 건 제 유일한 미신이에요. 그만두면 벌거벗은 기분일 겁니다.
 
 129. HELENA: Então conta, mas conta mais devagar. E uma última coisa, Kaio: o número da Rita ficou com o intermediário errado, e o nosso canal está por um fio. Se alguém ouvir esta conversa, vai saber que Maputo é o próximo passo.
-     엘레나: 그럼 세되 더 천천히 세. 그리고 마지막으로, 카이우. 히타의 번호가 엉뚱한 중개자에게 남았고 우리 채널이 위태로워. 누가 이 대화를 들으면 마푸투가 다음 수라는 걸 알게 돼.
+     엘레나: 그럼 세. 대신 더 천천히 세. 그리고 마지막으로, 카이우. 히타의 번호가 엉뚱한 중개자에게 남았고 우리 채널이 위태로워. 누가 이 대화를 들으면 마푸투가 다음 수라는 걸 알게 돼.
 
 130. TADEU: Por isso eu já troquei o canal e esta chamada vai ser a última nele. Kaio, quando você sentar no avião, me manda uma foto do bilhete de embarque com o dedo tapando o nome, só pra eu saber que você está vivo.
      타데우: 그래서 이미 채널을 바꿨고 이 통화가 그 채널의 마지막이야. 카이우, 비행기에 앉으면 이름을 손가락으로 가린 탑승권 사진을 보내 줘, 네가 살아 있다는 것만 알게.
@@ -434,4 +434,4 @@
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 이네스가 받은 재단 "보수"(자기도 연루된 순진함), 서명이 문서마다 달라지는 재단, 매달 셋째 목요일의 입금 패턴, 서버실의 가짜 "인터넷 기사", 앙골라 억양의 "보좌관" 전화, 누가 "브라질 컨설턴트"를 알렸는가라는 내부 유출 의문.
-- 다음 화로 이어지는 끈: 카이우가 사흘 뒤 요하네스버그 경유로 마푸투에 가서 기자 아멜리아 냔툼부(검은 책의 나머지 반쪽 사진 보유)를 만난다. 이네스와 히타는 카스카이스에 은신.
+- 다음 화로 이어지는 끈: 카이우가 사흘 뒤 요하네스버그 경유로 마푸투에 가서 기자 아멜리아 냔툼보(검은 책의 나머지 반쪽 사진 보유)를 만난다. 이네스와 히타는 카스카이스에 은신.

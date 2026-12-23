@@ -34,10 +34,10 @@
      카이우: 또는 본인이 썼겠죠. 팀장님, 마나우스에서 배운 걸 계속 생각해요. 종이는 거짓말을 안 한다고요. 그런데 이번엔 종이가 그가 직접 제게 썼다고 믿게 하려 해요. 이번 주에서 가장 소름 끼치는 일이에요.
 
 003. TADEU: Terminei de varrer o quarto 412 com o detector. Achei um microfone do tamanho de uma lentilha dentro do abajur, ligado numa bateria de longa duração. Colocaram antes da gente chegar, ou seja, o quarto já estava na lista deles desde a reserva.
-     타데우: 412호 점검을 끝냈어요. 스탠드 안에서 렌즈콩만 한 마이크를 찾았어요, 장수 배터리에 연결돼 있었어요. 우리가 도착하기 전에 설치한 거예요. 예약 때부터 그 방이 그들 명단에 있었다는 뜻이죠.
+     타데우: 412호 점검을 끝냈어요. 스탠드 안에서 렌즈콩만 한 마이크를 찾았어요, 오래가는 배터리에 연결돼 있었어요. 우리가 도착하기 전에 설치한 거예요. 예약 때부터 그 방이 그들 명단에 있었다는 뜻이죠.
 
 004. KAIO: Então tudo que a gente falou no hotel, desde sexta, eles ouviram. O plano da rota, a conversa com a doutora Marlene, a senha do chocolate e da pizza. Caraca, eu falei até da minha mãe e do fondue no quarto!
-     카이우: 그럼 금요일부터 호텔에서 우리가 한 말은 전부 들었다는 거네. 경로 계획, 말레니 검사와의 대화, 초콜릿과 피자 암호까지. 이런, 방에서 엄마와 퐁뒤 얘기까지 했는데!
+     카이우: 그럼 금요일부터 호텔에서 우리가 한 말은 전부 들었다는 거네. 경로 계획, 마를레니 검사와의 대화, 초콜릿과 피자 암호까지. 이런, 방에서 엄마와 퐁뒤 얘기까지 했는데!
 
 005. HELENA: Foi por isso que eu pedi as conversas sensíveis no consulado. Mas a senha vazou, e senha vazada vira armadilha. Daqui pra frente o hotel é só cenário, e a residência do cônsul é a nossa casa segura. Abandonem "o chocolate acabou" e "a pizza esfriou"; o código novo chega por canal físico, não por tela.
      엘레나: 그래서 민감한 대화는 영사관에서 하자고 했던 거예요. 하지만 암호가 샜고, 샌 암호는 함정이 돼요. 이제부터 호텔은 무대일 뿐이고 영사 관저가 우리 안전가옥이에요. "초콜릿이 떨어졌어요"와 "피자가 식었어요"는 버려요. 새 암호는 화면이 아니라 물리적 경로로 올 거예요.
@@ -94,7 +94,7 @@
 022. KAIO: Mãe, a senhora devia se candidatar. Faz campanha com "pão de graça pra todo mundo". Eu garanto que ganha no primeiro turno e ainda leva a dona Lourdes como vice, com as cabras de assessoras.
      카이우: 엄마, 출마하셔야겠어요. "모두에게 공짜 빵"으로 선거 운동 하세요. 1차 투표에서 이기실 거고 로우르데스 자매님을 부통령 후보로, 염소들을 보좌관으로 데려가시면 돼요.
 
-023. NEIDE: Deixa de graça, menino. Mas, falando sério, filho, você está com uma voz diferente. Voz de quem tem um peso na cabeça. Eu sou sua mãe, e mãe não precisa de explicação pra sentir. É coisa séria?
+023. NEIDE: Deixa de gracinha, menino. Mas, falando sério, filho, você está com uma voz diferente. Voz de quem tem um peso na cabeça. Eu sou sua mãe, e mãe não precisa de explicação pra sentir. É coisa séria?
      네이지: 놀리지 마라, 얘야. 하지만 진지하게 말하면, 목소리가 달라. 머리에 짐을 진 사람 목소리야. 나는 네 엄마고, 엄마는 느끼는 데 설명이 필요 없어. 심각한 일이니?
 
 024. KAIO: É um assunto de trabalho, mãe, e eu vou ter que tomar uma decisão difícil nos próximos dias. Não é perigo, é só uma escolha entre o caminho fácil e o certo, e a senhora sabe como eu detesto o caminho fácil.
@@ -122,7 +122,7 @@
 031. KAIO: O senhor do mapa. Bira, a sua avó viu o Cartógrafo sem saber que estava vendo? Ou ouviu o homem da Rio Claro falar dele como "o senhor do mapa"?
      카이우: 지도의 신사요. 비라, 할머님이 자기도 모르게 카르토그라푸를 보신 건가요? 아니면 히우 클라루 사람이 그를 "지도의 신사"라고 부르는 걸 들으신 건가요?
 
-032. BIRA: Ela ouviu. O homem disse: "o senhor do mapa mandou dizer que a terra de vocês já está desenhada, e que só falta o assinar". E ela, que tem o ouvido mais fino da aldeia, anotou a frase com a letra que ela usa pra coisas que não se esquece.
+032. BIRA: Ela ouviu. O homem disse: "o senhor do mapa mandou dizer que a terra de vocês já está desenhada, e que só falta assinar". E ela, que tem o ouvido mais fino da aldeia, anotou a frase com a letra que ela usa pra coisas que não se esquece.
      비라: 들으셨어요. 그 남자가 말했어요. "지도의 신사께서 여러분 땅은 이미 그려졌고 서명만 남았다고 전하라 하셨습니다." 그리고 마을에서 귀가 가장 밝은 할머니가 잊지 않을 일에 쓰는 글씨체로 그 문장을 적으셨어요.
 
 033. MARLENE: Isso, em juízo, tem peso moral, mas pouco peso jurídico: é a palavra de uma senhora de setenta anos contra a de um empresário rico. Mesmo assim, uma anotação com data, escrita na hora, é um tipo de prova que eu sei usar.
@@ -160,7 +160,7 @@
      카이우: 안녕하세요, 박사님. 명함은 문 아래로 도착했지만 그래도 오기로 했습니다. 예배당은 울림이 있으니 낮게 얘기합시다. 가져오신 걸 볼 수 있을까요?
 
 044. KELLER: [em inglês] Aqui está. Um envelope, com uma única folha. É um extrato de um mês, de uma conta da fundação, com a data, o valor, o banco de origem e o destino. Eu a imprimi em casa, na minha impressora, para que não saia do sistema do banco.
-     켈러: (영어) 여기 있습니다. 한 장짜리 봉투예요. 재단 계좌 한 달 치 거래 내역으로 날짜, 금액, 출금 은행과 도착지가 있습니다. 은행 시스템에서 나가지 않도록 집 프린터로 출력했습니다.
+     켈러: (영어) 여기 있습니다. 봉투 하나에 한 장짜리 종이가 들어 있어요. 재단 계좌 한 달 치 거래 내역으로 날짜, 금액, 출금 은행과 도착지가 있습니다. 은행 시스템에서 나가지 않도록 집 프린터로 출력했습니다.
 
 045. KAIO: Impresso em casa. Isso me serve e me preocupa, doutor. Me serve porque não tem rastro no banco, mas me preocupa porque, na cabeça de um advogado de defesa, uma folha impressa em casa é uma folha sem origem.
      카이우: 집에서 출력하셨다고요. 도움이 되기도 하고 걱정되기도 합니다. 은행에 흔적이 없어서 도움이 되지만, 변호인 입장에서는 집에서 출력한 종이는 출처 없는 종이라 걱정이에요.
@@ -181,7 +181,7 @@
      켈러: (영어) 한 달에 1,200만으로 존재한 적 없는 허가를 위해 자금을 댄 거죠. 이제 아시겠죠, 제가 드리는 건 내역서가 아니라 자백입니다. 제가 모든 이체에 서명했으니까요.
 
 051. KAIO: Doutor, eu preciso dizer uma coisa com franqueza: eu não posso lhe dar imunidade. Mas posso levar esta folha, a doutora Marlene vai pedir cooperação formal, e o senhor, se continuar a colaborar, terá o melhor tratamento possível. É a minha única promessa.
-     카이우: 박사님, 솔직히 말씀드려야 합니다. 면책은 드릴 수 없어요. 하지만 이 종이를 가져가고 말레니 검사가 공식 공조를 청구할 것이며, 계속 협조하시면 가능한 최선의 대우를 받으실 겁니다. 그것이 제 유일한 약속입니다.
+     카이우: 박사님, 솔직히 말씀드려야 합니다. 면책은 드릴 수 없어요. 하지만 이 종이를 가져가고 마를레니 검사가 공식 공조를 청구할 것이며, 계속 협조하시면 가능한 최선의 대우를 받으실 겁니다. 그것이 제 유일한 약속입니다.
 
 052. KELLER: [em inglês] É mais do que eu tinha ontem. Agora ouça com atenção, porque eu tenho pouco tempo. Esta noite, às sete, o senhor Álvaro vai receber o senhor na villa dele, às margens do lago. Ele sabe que nos encontramos. Foi ele quem me mandou trazer esta folha.
      켈러: (영어) 어제보다는 많군요. 이제 잘 들으세요, 시간이 별로 없습니다. 오늘 밤 7시에 아우바루 씨가 호숫가 자기 빌라에서 당신을 맞을 겁니다. 우리가 만난 걸 그가 압니다. 이 종이를 가져오라고 제게 시킨 사람이 그입니다.
@@ -224,7 +224,7 @@
      타데우: 발밑 땅이 움직이는 느낌이에요, 엘레나 님. 켈러가 종이를 가져왔지만 가져오라고 시킨 사람은 아우바루예요. 법정에서 쓰려고 할 때만 드러나는 숨은 결함이 있다면요?
 
 065. HELENA: Boa pergunta, e eu já pedi ao laboratório do consulado para checar a data de fabricação do papel e a série de impressão. Se a folha tem um erro plantado, a gente descobre antes de a doutora Marlene pôr o carimbo dela em cima.
-     엘레나: 좋은 질문이에요. 영사관 실험실에 종이의 제조일과 인쇄 일련번호를 확인해 달라고 이미 요청했어요. 종이에 심어 둔 오류가 있다면 말레니 검사가 자기 도장을 찍기 전에 알게 될 거예요.
+     엘레나: 좋은 질문이에요. 영사관 실험실에 종이의 제조일과 인쇄 일련번호를 확인해 달라고 이미 요청했어요. 종이에 심어 둔 오류가 있다면 마를레니 검사가 자기 도장을 찍기 전에 알게 될 거예요.
 
 066. KAIO: Isso me tranquiliza um pouco. Mas quero registrar, chefe, que a minha intuição diz que a folha é verdadeira. O Álvaro não é o tipo que mente com papel. Ele é o tipo que diz a verdade na hora errada, pra cobrar depois.
      카이우: 조금 안심되네요. 하지만 제 직감은 종이가 진짜라고 한다는 걸 기록해 두고 싶습니다, 팀장님. 아우바루는 서류로 거짓말하는 타입이 아니에요. 진실을 엉뚱한 때에 말해 놓고 나중에 대가를 받는 타입이죠.
@@ -271,7 +271,7 @@
      카이우: 안녕하세요, 아우바루 씨. 저는 대화 전에 걷는 걸 좋아합니다. 생각 정리에 도움이 되거든요. 집이 아름답고 여기서 보는 호수는 어떤 카리오카라도 부러워할 만합니다.
 
 080. ÁLVARO: Fico feliz que tenha gostado. Eu a comprei há vinte anos, a pedido da minha falecida esposa, que dizia que um homem que passa a vida desenhando fronteiras precisa de um lugar sem nenhuma. Entre, por favor. Eu mandei acender a lareira da biblioteca.
-     아우바루: 마음에 드셨다니 기쁩니다. 20년 전에 돌아가신 제 아내의 청으로 샀습니다. 평생 경계선을 그리는 사람은 경계가 없는 곳이 필요하다고 했거든요. 들어오세요. 서재 벽난로에 불을 피우라고 일렀습니다.
+     아우바루: 마음에 드셨다니 기쁩니다. 20년 전에, 지금은 고인이 된 제 아내의 청으로 샀습니다. 평생 경계선을 그리는 사람은 경계가 없는 곳이 필요하다고 했거든요. 들어오세요. 서재 벽난로에 불을 피우라고 일렀습니다.
 
 081. KAIO: Obrigado. Eu devo avisar, desde já, que eu não vou beber nem comer nada, por precaução profissional. Não é uma ofensa, é só uma regra que eu sigo em qualquer casa, até na casa da minha sogra.
      카이우: 감사합니다. 처음부터 말씀드리죠. 직업상 신중함으로 아무것도 마시거나 먹지 않겠습니다. 모욕이 아니라 어느 집에서든, 장모님 댁에서까지 지키는 규칙일 뿐입니다.
@@ -322,7 +322,7 @@
 096. KAIO: O caderno da dona Iracema. O senhor sabe do caderno. Então eu devo imaginar que alguém na minha equipe, ou na equipe dela, conversa com o senhor?
      카이우: 이라세마 할머님의 공책이요. 공책을 아시는군요. 그럼 제 팀이나 할머님 쪽의 누군가가 당신과 대화한다고 상상해야 하나요?
 
-097. ÁLVARO: Não, senhor Mendonça. Eu sei do caderno porque o homem que a visitou, há cinco anos, me contou que ela escrevia tudo. Eu mandei a ele que não mexesse, porque uma mulher que escreve o que vê é uma mulher que vai ser lida um dia. Eu só não imaginava que fosse por um neto.
+097. ÁLVARO: Não, senhor Mendonça. Eu sei do caderno porque o homem que a visitou, há cinco anos, me contou que ela escrevia tudo. Eu mandei que ele não mexesse, porque uma mulher que escreve o que vê é uma mulher que vai ser lida um dia. Eu só não imaginava que fosse por um neto.
      아우바루: 아닙니다, 멘돈사 씨. 5년 전 그분을 방문한 사람이 그녀가 모든 걸 적는다고 제게 말해서 압니다. 건드리지 말라고 일렀어요, 본 것을 적는 여자는 언젠가 읽힐 여자니까요. 손자가 읽을 줄은 몰랐지만요.
 
 098. KAIO: O senhor admite então que mandou o homem da Rio Claro à aldeia, e que o "senhor do mapa" é o senhor.
@@ -335,7 +335,7 @@
      카이우: 제가 제안을 거절하면요? 호기심으로 여쭙는 겁니다, 전체 그림을 이해하려고요.
 
 101. ÁLVARO: Se recusar, o senhor vai continuar um homem íntegro, e eu admiro isso. A doutora Marlene vai pedir a busca, o juiz suíço vai levar três anos, e o Keller vai desaparecer do mapa. Mas a sua carreira, senhor Mendonça, acaba na semana em que o seu nome aparecer nos jornais como o agente que invadiu uma casa na Suíça.
-     아우바루: 거절하면 당신은 계속 올곧은 사람으로 남을 것이고 저는 그걸 존경합니다. 말레니 검사는 수색을 청구하고, 스위스 판사는 3년이 걸리고, 켈러는 지도에서 사라질 겁니다. 하지만 스위스 집에 침입한 요원으로 신문에 당신 이름이 나오는 주에 당신의 경력은 끝나요.
+     아우바루: 거절하면 당신은 계속 올곧은 사람으로 남을 것이고 저는 그걸 존경합니다. 마를레니 검사는 수색을 청구하고, 스위스 판사는 3년이 걸리고, 켈러는 지도에서 사라질 겁니다. 하지만 스위스 집에 침입한 요원으로 신문에 당신 이름이 나오는 주에 당신의 경력은 끝나요.
 
 102. KAIO: O senhor está me ameaçando, e eu acho justo reconhecer que o senhor fez isso com muita elegância. Mas eu preciso lhe perguntar uma coisa, com todo o respeito: o senhor realmente acredita que um homem se compra pelo medo e pelo conforto, e só por isso?
      카이우: 협박하고 계시고, 아주 우아하게 하셨다는 건 인정해야겠네요. 하지만 존중하는 마음으로 하나 여쭙겠습니다. 정말로 사람이 두려움과 안락으로만, 그것만으로 매수된다고 믿으십니까?
@@ -362,19 +362,19 @@
 109. TADEU: Kaio, eu tô a cinquenta metros, no ponto combinado. Entra na van e respira. Você ficou uma hora e dez lá dentro, e eu fiquei com o coração em campo minado ouvindo cada palavra do outro lado da linha.
      타데우: 카이우, 합의한 지점에서 50미터 거리에 있어. 밴에 타서 숨 쉬어. 안에 1시간 10분 있었고, 나는 지뢰밭 속 심장으로 회선 너머 한마디 한마디를 들었어.
 
-110. KAIO: Estou inteiro, Tadeu. Entrei com o plano e saí com o pior pesadelo: a oferta é boa. É boa de verdade, e eu fiquei com vontade de aceitar por uns trinta segundos. Isso me assusta mais do que o ameaça.
+110. KAIO: Estou inteiro, Tadeu. Entrei com o plano e saí com o pior pesadelo: a oferta é boa. É boa de verdade, e eu fiquei com vontade de aceitar por uns trinta segundos. Isso me assusta mais do que a ameaça.
      카이우: 멀쩡해, 타데우. 계획을 갖고 들어갔는데 최악의 악몽을 안고 나왔어. 제안이 좋아. 진짜로 좋고, 30초쯤은 받아들이고 싶었어. 협박보다 그게 더 무서워.
 
-111. TADEU: Isso é humano, mermão. Quem ouve uma oferta dessas e não sente nada é porque não ouviu. A dona Helena avisou. O importante é o que você faz depois da vontade, não a vontade em si.
+111. TADEU: Isso é humano, rapaz. Quem ouve uma oferta dessas e não sente nada é porque não ouviu. A dona Helena avisou. O importante é o que você faz depois da vontade, não a vontade em si.
      타데우: 인간적인 거야, 친구. 그런 제안을 듣고 아무 느낌이 없는 사람은 안 들은 사람이야. 엘레나 님이 경고하셨잖아. 중요한 건 마음이 든 뒤에 하는 행동이지 마음 자체가 아냐.
 
 112. HELENA: Estou na linha. Primeiro, ele confessou, mesmo sem confessar, que mandou o homem da Rio Claro à aldeia, e que sabe do caderno, e quem dá de ombros pro caso do Tião Furtado, como ele deu, não perdoa fácil. Segundo, ele disse a data: terça-feira ao meio-dia. Isso é uma pressão controlada, e a gente tem que usar o prazo antes de bater o martelo. Se ele quer nos medir, a gente paga pra ver.
-     엘레나: 회선에 있어요. 첫째, 그는 자백하지 않으면서도 히우 클라루 사람을 마을에 보냈고 공책을 안다고 사실상 시인했고, 티앙 푸르타두 사건을 어깨 한번 으쓱하고 넘기는 사람은 쉽게 용서하지 않아요. 둘째, 날짜를 말했어요. 화요일 정오. 통제된 압박이에요, 우리가 그 기한을 활용하되 못 박기 전에 어디 한번 해 보자고 맞서야 해요.
+     엘레나: 회선에 있어요. 첫째, 그는 자백하지 않으면서도 히우 클라루 사람을 마을에 보냈고 공책을 안다고 사실상 시인했고, 티앙 푸르타두 사건을 어깨 한번 으쓱하고 넘기는 사람은 쉽게 용서하지 않아요. 둘째, 날짜를 말했어요. 화요일 정오. 통제된 압박이에요, 우리는 못 박기 전에 그 기한을 활용해야 해요. 그가 우리를 재 보려 한다면 우리도 어디 한번 해 보자고 맞서야 해요.
 
 113. KAIO: Chefe, tem uma coisa que eu preciso dizer com todas as letras. Quando ele falou da minha mãe e da Luíza, e do plano de saúde, eu pensei que, se alguém pudesse garantir a segurança delas sem eu ter que mexer em nada, eu aceitaria. Eu fiquei entre a cruz e a espada.
      카이우: 팀장님, 분명히 말씀드려야 할 게 있어요. 그가 어머니와 루이자, 건강보험 얘기를 했을 때, 아무것도 건드리지 않고 두 분의 안전을 보장해 줄 수 있다면 받아들이겠다고 생각했어요. 진퇴양난이었어요.
 
-114. HELENA: Obrigada por me dizer, Kaio. Eu sabia, e não é uma fraqueza. É a razão de a gente precisar de uma proteção que não dependa de aceitar nada dele. Eu vou conversar com o diretor agora à noite, pedir uma proteção formal para a sua família, independentemente do seu voto.
+114. HELENA: Obrigada por me dizer, Kaio. Eu sabia, e não é uma fraqueza. É a razão de a gente precisar de uma proteção que não dependa de aceitar nada dele. Eu vou conversar com o diretor agora à noite, pedir uma proteção formal para a sua família, independentemente da sua decisão.
      엘레나: 말해 줘서 고마워요, 카이우. 알고 있었고 약점이 아니에요. 그래서 우리에게 그에게서 아무것도 받지 않아도 되는 보호가 필요한 거예요. 오늘 밤 국장과 얘기해서 당신의 선택과 관계없이 가족에 대한 정식 보호를 요청할게요.
 
 115. TADEU: E eu vou ficar a noite inteira checando as câmeras da vila. Se o Álvaro tem uma debilidade, é o motorista: eu notei que o carro que ele ofereceu tem placa suíça, mas o chassi é de uma série que o Brasil importa. Pode ser coincidência, mas tá estranho.
@@ -402,16 +402,16 @@
 122. LUÍZA: Escuta, Kaio. Eu sou professora de história, e eu ensino todo dia pra adolescentes que o poder de alguns sempre foi comprado com o silêncio de muitos. Eu não vou te dizer o que fazer, mas se você aceitar, eu vou ter que olhar pra cara dos meus alunos e explicar o que eu penso, e eu não sei se consigo.
      루이자: 들어, 카이우. 난 역사 교사고 매일 청소년들에게 소수의 권력이 늘 다수의 침묵으로 샀다는 걸 가르쳐. 뭘 하라고 말하진 않겠지만, 당신이 받아들이면 학생들 얼굴을 보고 내 생각을 설명해야 하는데 그럴 수 있을지 모르겠어.
 
-123. KAIO: Você acabou de me dizer o que eu precisava ouvir, e sem me dizer nada. Obrigado. A decisão ainda é minha, e eu ainda tenho dois dias. Mas, Luíza, eu quero que você saiba que, seja o que eu decidir, eu decidi pensando em você.
-     카이우: 방금 내가 들어야 할 말을 해 줬어, 아무 말도 하지 않으면서. 고마워. 결정은 여전히 내 몫이고 이틀이 남았어. 하지만 루이자, 내가 뭘 결정하든 당신을 생각하며 결정했다는 걸 알아 줘.
+123. KAIO: Você acabou de me dizer o que eu precisava ouvir, e sem me dizer nada. Obrigado. A decisão ainda é minha, e eu ainda tenho uns dias. Mas, Luíza, eu quero que você saiba que, seja o que eu decidir, eu decidi pensando em você.
+     카이우: 방금 내가 들어야 할 말을 해 줬어, 아무 말도 하지 않으면서. 고마워. 결정은 여전히 내 몫이고 며칠 남았어. 하지만 루이자, 내가 뭘 결정하든 당신을 생각하며 결정했다는 걸 알아 줘.
 
 124. LUÍZA: Eu sei, amor. E eu estou aqui, com o meu café frio, e uma pilha de provas, e um marido que parece que vai salvar o mundo sem saber que já salvou o meu. Dorme. Amanhã a gente fala de novo.
      루이자: 알아, 여보. 나는 식은 커피와 시험지 더미, 그리고 이미 내 세상을 구했다는 것도 모르고 세상을 구하려는 것 같은 남편과 여기 있어. 자. 내일 또 얘기해.
 
 125. KAIO: Boa noite, meu bem. Um beijo. Se a dona Neide ligar de madrugada, diz que eu comi tudo, inclusive o pão.
-     카이우: 잘 자, 여보. 뽀뽀. 네이지 어머니가 새벽에 전화하시면 빵까지 다 먹었다고 전해 줘.
+     카이우: 잘 자, 여보. 뽀뽀. 네이지 어머님이 새벽에 전화하시면 빵까지 다 먹었다고 전해 줘.
 
-126. LUÍZA: Pode deixar, e vou dizer que você mandou beijo e que está de casaco. Ah, e Kaio, eu mandei uma mensagem pro Bira, que você deu o contato pra mim ontem. Ele disse que queria falar com você de novo, que a avó dele pediu.
+126. LUÍZA: Pode deixar, e vou dizer que você mandou beijo e que está de casaco. Ah, e Kaio, eu mandei uma mensagem pro Bira, cujo contato você me deu ontem. Ele disse que queria falar com você de novo, que a avó dele pediu.
      루이자: 맡겨 둬, 당신이 뽀뽀를 보내고 외투를 입었다고 전할게. 아, 그리고 카이우, 어제 당신이 준 연락처로 비라에게 메시지를 보냈어. 할머니가 부탁하셨다며 당신과 다시 얘기하고 싶대.
 
 127. BIRA: Kaio, desculpa ligar a esta hora, mas a minha avó não conseguiu dormir. Ela me pediu pra ligar assim que você terminasse a conversa com o homem do mapa. Ela disse que sentiu, no vento, que a conversa tinha acontecido.

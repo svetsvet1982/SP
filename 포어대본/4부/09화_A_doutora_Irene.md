@@ -51,7 +51,7 @@
      엘레나: 그래서 그냥 들어가서 진료 예약을 할 순 없어요. 카이우에게는 소개와 모든 것을 갖춘 탄탄한 위장 스토리가 필요해요. 의심 많은 의사와 20분 대화를 버틸 만한 것으로요.
 
 009. KAIO: Chefe, eu preciso dizer uma coisa antes: o Gringo me viu em Buenos Aires, e é provável que tenha descrito o meu rosto para o grupo. A Irene pode já ter ouvido falar de mim.
-     카이우: 팀장님, 먼저 말씀드릴 게 있습니다. 그링구가 부에노스아이레스에서 저를 봤고, 일당에게 제 얼굴을 설명했을 가능성이 높습니다. 이레니가 이미 저에 대해 들었을 수 있어요.
+     카이우: 팀장님, 먼저 말씀드릴 게 있습니다. 그링고가 부에노스아이레스에서 저를 봤고, 일당에게 제 얼굴을 설명했을 가능성이 높습니다. 이레니가 이미 저에 대해 들었을 수 있어요.
 
 010. HELENA: Eu pensei nisso, e por isso o plano tem duas partes. A primeira é mudar o seu visual e a sua profissão. A segunda é a mais importante: você não vai fazer perguntas à Irene. Você vai fazer a Irene falar.
      엘레나: 나도 그 생각을 했고 그래서 계획은 두 부분이에요. 첫째는 외모와 직업을 바꾸는 것. 둘째가 더 중요해요. 당신은 이레니에게 질문하지 않을 거예요. 이레니가 스스로 말하게 만들 거예요.
@@ -163,7 +163,7 @@
      타데우: 그래서 월급을 받는 거고 그래서 오늘 당신 점심을 얻어먹을 자격이 있어요. 팀장님은 공짜 점심은 없다고 했지만 저는 예외예요.
 
 
-### 장면 4 — 브라질리아, 아사 술 식당, 화요일 점심 (카이우가 아내 루이자와 점심을 먹는다 — 일상 대화: 역사 수업과 정치 농담)
+### 장면 4 — 브라질리아, 아자 술 식당, 화요일 점심 (카이우가 아내 루이자와 점심을 먹는다 — 일상 대화: 역사 수업과 정치 농담)
 045. LUÍZA: Eu mal acredito que você está sentado na minha frente. Duas semanas de viagem e três chamadas de vídeo. A minha mãe ficou me perguntando se você tinha fugido de casa.
      루이자: 네가 내 앞에 앉아 있다는 게 믿기지 않아. 2주 출장에 영상통화 세 번. 우리 엄마가 네가 가출한 거 아니냐고 계속 물으셨어.
 
@@ -188,7 +188,7 @@
 052. KAIO: Hahaha, essa é ótima. Aí o seu aluno deve ter ficado mais confuso ainda, mas pelo menos com fome. Posso usar essa piada numa reunião do trabalho?
      카이우: 하하하, 그거 최고야. 학생은 더 헷갈렸겠지만 적어도 배는 고팠겠다. 회사 회의에서 그 농담 써도 돼?
 
-053. LUÍZA: Pode, mas dá o crédito. E a sério, Kaio: você anda tão calado quando fala do seu trabalho. Eu sei que é consultoria e que tem segredo, mas se algum dia você precisar conversar, eu estou aqui.
+053. LUÍZA: Pode, mas dá o crédito. E falando sério, Kaio: você anda tão calado quando fala do seu trabalho. Eu sei que é consultoria e que tem segredo, mas se algum dia você precisar conversar, eu estou aqui.
      루이자: 써도 되는데 출처는 밝혀. 그리고 진지하게, 카이우, 일 얘기를 할 때 너무 말이 없어. 컨설팅이고 비밀이 있는 건 알지만, 언젠가 얘기하고 싶으면 내가 여기 있어.
 
 054. KAIO: Eu sei, e eu agradeço. Hoje o assunto é só um paciente com dor no ombro e uma doutora séria. Prometo que depois eu te levo para jantar fora, num lugar com vela.
@@ -209,7 +209,7 @@
      소니아: 안녕하세요, 손님. 도와드릴까요? 선생님은 아직 진료 중이시지만 예약하셨으면 잠깐 앉아 계세요.
 
 059. KAIO: Bom dia. Eu sou o Rodrigo Tavares, tenho horário às nove com a doutora Irene. O doutor Heraldo Pinto me indicou e eu confirmei por telefone ontem à tarde.
-     카이우: 안녕하세요. 호드리구 타바리스입니다, 이레니 선생님과 9시 예약이에요. 에랄두 핀투 선생이 소개했고 어제 오후에 전화로 확인했습니다.
+     카이우: 안녕하세요. 로드리구 타바리스입니다, 이레니 선생님과 9시 예약이에요. 에랄두 핀투 선생이 소개했고 어제 오후에 전화로 확인했습니다.
 
 060. SÔNIA: Ah, sim, aqui está o seu nome na agenda. Eu preciso que o senhor preencha esta ficha com os dados pessoais e que assine aqui. A caneta está na mesa.
      소니아: 아, 네, 여기 일정표에 성함이 있어요. 이 접수 카드에 개인 정보를 적으시고 여기 서명해 주세요. 펜은 책상 위에 있어요.
@@ -274,7 +274,7 @@
      이레니: 통증은 진짜지만 심각하진 않아요. 휴식, 냉찜질, 물리치료와 약을 쓰면 6주 안에 불평 없이 안전모와 고집을 다시 짊어지게 될 거예요.
 
 080. KAIO: Que alívio. Obrigado, doutora. Falando em alívio, a clínica tem um clima bem tranquilo. Dá para ver que a senhora cuida das pessoas com carinho e com rigor.
-     카이우: 다행이네요. 고맙습니다, 선생님. 안심이라고 하니 말인데, 진료소 분위기가 아주 평온해요. 선생님이 사람들을 다정하고 엄격하게 돌보시는 게 느껴져요.
+     카이우: 다행이네요. 고맙습니다, 선생님. 다행이라고 하니 말인데, 진료소 분위기가 아주 평온해요. 선생님이 사람들을 다정하고 엄격하게 돌보시는 게 느껴져요.
 
 081. IRENE: É o que eu aprendi: carinho sem rigor é pena, e rigor sem carinho é crueldade. Eu vi os dois extremos e escolhi ficar no meio, que é o lugar mais difícil.
      이레니: 제가 배운 거예요. 엄격함 없는 다정함은 동정이고, 다정함 없는 엄격함은 잔인함이죠. 두 극단을 다 보고 중간에 서기로 했는데, 그게 가장 어려운 자리예요.
@@ -295,15 +295,15 @@
      이레니: 이제 직접 말할게요. 억양이 리우인데 에랄두 선생은 미나스 출신이라고 했어요. 저는 어디서 왔는지 묻는 버릇이 있어요.
 
 087. KAIO: Eu sou carioca mesmo, nasci na Tijuca. Mas a minha mãe é mineira de coração, que ela nasceu em Juiz de Fora. O doutor Heraldo deve ter se confundido com a minha mãe.
-     카이우: 저는 진짜 카리오카이고 투카에서 태어났어요. 하지만 어머니는 마음이 미나스예요, 주이스지포라에서 태어나셨거든요. 에랄두 선생이 어머니와 헷갈렸나 봐요.
+     카이우: 저는 진짜 카리오카이고 치주카에서 태어났어요. 하지만 어머니는 마음이 미나스예요, 주이스지포라에서 태어나셨거든요. 에랄두 선생이 어머니와 헷갈렸나 봐요.
 
 088. IRENE: Ah, a Tijuca. Tem time de futebol que sofre muito por lá, não tem? Eu tenho um colega que torce pelo Azulão e sofre toda quinta-feira.
-     이레니: 아, 투카. 거기 고생 많이 하는 축구팀이 있죠? 아줄랑을 응원하는 동료가 있는데 목요일마다 괴로워해요.
+     이레니: 아, 치주카. 거기 고생 많이 하는 축구팀이 있죠? 아줄랑을 응원하는 동료가 있는데 목요일마다 괴로워해요.
 
 089. KAIO: Esse colega tem a minha simpatia, doutora. O Azulão é o time que ensina a gente a esperar, a perder com dignidade e a rir de nós mesmos.
      카이우: 그 동료분께 공감하네요, 선생님. 아줄랑은 기다림과 품위 있게 지는 법, 스스로 웃는 법을 가르쳐 주는 팀이에요.
 
-090. IRENE: Boa definição. Então, senhor Tavares, voltamos na terça que vem, para ver como o ombro está. E peça para a Sônia remarcar, que ela é a dona da agenda aqui.
+090. IRENE: Boa definição. Então, senhor Tavares, volte na terça que vem, para ver como o ombro está. E peça para a Sônia remarcar, que ela é a dona da agenda aqui.
      이레니: 좋은 정의네요. 그럼 타바리스 씨, 다음 주 화요일에 어깨가 어떤지 보러 다시 오세요. 그리고 소니아에게 다시 잡아 달라고 하세요, 여기 일정은 그 사람이 주인이거든요.
 
 
@@ -338,10 +338,10 @@
      엘레나: 천천히 말해요, 카이우. 숨 쉬어요, 목소리가 빠른 게 들려요. 진료실에서 알아보던가요? 아니면 복도에서 무슨 일이 있었나요?
 
 100. KAIO: No corredor. A Irene falou ao telefone com alguém, achando que eu já tinha saído. Ela disse que os quarenta kits chegaram, e que o Gringo contou sobre um brasileiro em Palermo.
-     카이우: 복도에서요. 이레니가 제가 나간 줄 알고 누군가와 통화했습니다. 키트 마흔 개가 도착했고, 그링구가 팔레르모의 브라질 사람 얘기를 했다고요.
+     카이우: 복도에서요. 이레니가 제가 나간 줄 알고 누군가와 통화했습니다. 키트 마흔 개가 도착했고, 그링고가 팔레르모의 브라질 사람 얘기를 했다고요.
 
 101. HELENA: Então ela confirmou que o Gringo reportou o seu contato. A pergunta é: ela te associou ao homem de Palermo, ou ela só está atenta a qualquer brasileiro novo?
-     엘레나: 그럼 그링구가 당신 접촉을 보고했다는 걸 확인해 준 거네요. 질문은, 그녀가 당신을 팔레르모 남자와 연결했나요, 아니면 새로운 브라질 사람에게 주의를 기울일 뿐인가요?
+     엘레나: 그럼 그링고가 당신 접촉을 보고했다는 걸 확인해 준 거네요. 질문은, 그녀가 당신을 팔레르모 남자와 연결했나요, 아니면 새로운 브라질 사람에게 주의를 기울일 뿐인가요?
 
 102. KAIO: Eu acho que ela não me associou, porque a conversa na sala foi muito natural. Ela até riu duas vezes. Mas ela fez uma pergunta sobre o meu sotaque que me deixou com a pulga atrás da orelha.
      카이우: 연결 못 했다고 봅니다, 진료실 대화는 아주 자연스러웠고 두 번이나 웃었어요. 하지만 억양에 대한 질문이 의심을 남겼습니다.
@@ -350,7 +350,7 @@
      엘레나: 거의 교본이죠. 억양을 묻는 사람은 우호적이더라도 이야기를 시험하는 거예요. 뭐라고 답했죠?
 
 104. KAIO: Eu falei a verdade: carioca da Tijuca, mãe mineira de Juiz de Fora. A parte da mãe mineira é pura invenção, mas a parte da Tijuca é de verdade. Eu cobri a mentira com verdade.
-     카이우: 진실을 말했어요. 투카 출신 카리오카, 어머니는 주이스지포라 출신 미나스. 어머니가 미나스라는 부분은 순전한 지어낸 거지만 투카는 진짜예요. 거짓을 진실로 덮었죠.
+     카이우: 진실을 말했어요. 치주카 출신 카리오카, 어머니는 주이스지포라 출신 미나스. 어머니가 미나스라는 부분은 순전히 지어낸 거지만 치주카는 진짜예요. 거짓을 진실로 덮었죠.
 
 105. HELENA: Isso foi bem pensado, mas é arriscado. Se ela pedir para ver um documento da sua mãe, ou perguntar o nome dela, você precisa ter uma resposta pronta na ponta da língua.
      엘레나: 잘 생각했지만 위험해요. 어머니 서류를 보자고 하거나 이름을 물으면 바로 대답할 준비가 돼 있어야 해요.
@@ -441,7 +441,7 @@
      네이지: 그럼 빨리 와, 나 늙어 가고 있어. 올 때는 루이자랑 이카루도 데려와, 모두에게 페이조아다를 해 주고 싶고, 네가 좋아하는 파로파도 만들게.
 
 133. KAIO: Combinado, mãe. Assim que esse trabalho acalmar, eu levo todo mundo. Um beijo grande, e dorme bem, que eu vou deitar também. Amanhã eu ligo cedo.
-     카이우: 약속해요, 엄마. 이 일이 가라앉자마자 다 데리고 갈게요. 큰 입맞춤을 보내고 잘 주무세요, 저도 누울게요. 내일 일찍 전화할게요.
+     카이우: 약속해요, 엄마. 이 일이 가라앉자마자 다 데리고 갈게요. 뽀뽀 보내요, 잘 주무세요, 저도 누울게요. 내일 일찍 전화할게요.
 
 134. NEIDE: Deus te abençoe, meu filho. E não esquece: quem mente demais acaba esquecendo qual foi a primeira mentira. Fala a verdade sempre que puder, tá bom?
      네이지: 하느님이 널 축복하시길, 아들. 그리고 잊지 마, 거짓말을 너무 많이 하면 첫 거짓말이 뭐였는지 잊어버려. 할 수 있을 때는 늘 진실을 말해, 알았지?

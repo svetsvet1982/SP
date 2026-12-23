@@ -28,7 +28,7 @@
 
 ### 장면 1 — ABIN 브라질리아, 분석실, 화요일 아침 (타데우가 단톡방 지도를 보여 준다)
 001. TADEU: Bom dia, Kaio. Senta aí, visse? Você vai querer ver isso sentado. Passei a madrugada cruzando os grupos de Zapzap que a gente mapeou semana passada, e o resultado é, no mínimo, arretado.
-     타데우: 좋은 아침, 카이우. 앉아 봐, 알겠지? 이건 앉아서 보고 싶을 거야. 지난주에 우리가 지도로 만든 잡잡 단톡방들을 밤새 교차 분석했는데, 결과가 적어도 대단해.
+     타데우: 좋은 아침, 카이우. 앉아 봐, 알겠지? 이건 앉아서 보고 싶을 거야. 지난주에 우리가 지도로 만든 메신저 단톡방들을 밤새 교차 분석했는데, 결과가 적어도 대단해.
 
 002. KAIO: Bom dia. Pelo sorriso de gato que comeu o canário, imagino que seja boa notícia. Ou você dormiu duas horas e está delirando. Me conta logo, Tadeu, que eu ainda nem tomei café.
      카이우: 좋은 아침. 카나리아를 잡아먹은 고양이 같은 그 웃음을 보니 좋은 소식이겠네. 아니면 두 시간 자고 헛소리하는 거거나. 얼른 말해 봐, 타데우. 나 아직 커피도 안 마셨어.
@@ -40,7 +40,7 @@
      카이우: 4분에 3천 개 방이라. 사람이 그렇게 빨리 칠 수는 없으니 봇이네. 그리고 봇을 짠 사람은 일부러 일요일 새벽을 골랐어. 아무도 안 보고 있으니까.
 
 005. HELENA: Bom dia aos dois. Cheguei na hora certa, pelo visto. Tadeu, repita a parte dos catorze números, mas devagar, uai, que eu preciso anotar e a minha caneta hoje está de mau humor.
-     엘레나: 두 사람 좋은 아침. 때맞춰 온 모양이네. 타데우, 열네 개 번호 얘기를 천천히 다시 해 봐요, 아 참. 받아 적어야 하는데 오늘 내 펜이 기분이 안 좋거든요.
+     엘레나: 두 사람 좋은 아침. 때맞춰 온 모양이네. 타데우, 열네 개 번호 얘기를 천천히 다시 해 봐요. 받아 적어야 하는데 오늘 내 펜이 기분이 안 좋거든요.
 
 006. TADEU: Pois não, chefa. Catorze chips pré-pagos, todos ativados no mesmo mês, todos registrados em CPFs de gente que nunca ouviu falar deles. Pra mim, isso é o início do fio. Se a gente puxar o fio da meada, chega em quem comprou os chips.
      타데우: 물론이죠, 팀장님. 선불 칩 열네 개, 전부 같은 달에 개통됐고, 전부 그 칩이 있는 줄도 모르는 사람들의 CPF로 등록됐어요. 제 생각에 이게 실의 시작이에요. 실마리를 풀어 나가면 칩을 산 사람까지 닿을 거예요.
@@ -86,13 +86,13 @@
      타데우: 나는 카르니 지 솔에 마카셰이라를 시켰는데 넌 뭘 시켰어? 샐러드? 카이우, 서른다섯 살 남자가 점심에 샐러드를 시키면 희망을 잃은 남자야.
 
 020. KAIO: Eu pedi filé de frango grelhado com arroz, feijão e farofa, pô. A salada é só enfeite pra minha mãe não brigar comigo por telefone. Caraca, você deveria saber que mãe carioca fiscaliza prato à distância.
-     카이우: 난 구운 닭가슴살에 밥, 콩, 파로파를 시켰어, 참나. 샐러드는 엄마한테 전화로 안 혼나려고 올려놓은 장식이고. 이런, 카리오카 엄마가 멀리서도 접시를 검사한다는 걸 알았어야지.
+     카이우: 난 구운 닭가슴살에 밥, 페이장, 파로파를 시켰어, 참나. 샐러드는 엄마한테 전화로 안 혼나려고 올려놓은 장식이고. 이런, 카리오카 엄마가 멀리서도 접시를 검사한다는 걸 알았어야지.
 
 021. TADEU: Mãe pernambucana também fiscaliza, mas com sentimento de culpa. Ela olha pra mim no telefone e fala: "Meu filho, tá magro". Eu tô a cento e dez quilos, Kaio, a mulher precisa de óculos novos.
      타데우: 페르남부쿠 엄마도 검사해, 대신 죄책감으로. 전화로 날 보면서 "아들, 말랐구나" 해. 나 110킬로야, 카이우. 우리 엄마 새 안경 필요해.
 
 022. KAIO: Falando em exagero, você viu o jogo do meu Tijuca Atlético ontem à noite? Perdemos de dois a um, e o segundo gol saiu de um pênalti que só existiu na cabeça do juiz.
-     카이우: 과장 얘기가 나왔으니 말인데, 어젯밤 우리 티주카 아틀레치쿠 경기 봤어? 2대 1로 졌는데, 두 번째 골은 심판 머릿속에서만 있던 페널티킥에서 나왔어.
+     카이우: 과장 얘기가 나왔으니 말인데, 어젯밤 우리 치주카 아틀레치쿠 경기 봤어? 2대 1로 졌는데, 두 번째 골은 심판 머릿속에서만 있던 페널티킥에서 나왔어.
 
 023. TADEU: Eu vi sim, e aquele pênalti foi claro, Kaio. O zagueiro empurrou com as duas mãos. Dá o braço a torcer, homem, o Azulão jogou mal e o juiz só acordou na hora certa.
      타데우: 봤지, 그 페널티는 분명했어, 카이우. 수비수가 두 손으로 밀었잖아. 인정해, 이 사람아. 아줄랑이 못했고 심판은 딱 맞는 순간에 깨어났을 뿐이야.
@@ -113,7 +113,7 @@
      카이우: 해 봐, 선생님. 근데 사람이 쓰는 말로 설명해 줘. "정보 자산" 이런 말 쓰면 난 샐러드로 돌아가서 말없이 디저트나 시킬 테니까.
 
 029. TADEU: Regra número um de lidar com fonte: descobre por que ele fala com você. Medo, dinheiro, culpa, vaidade ou convicção. O Dudu fala por culpa e por medo, e quem fala por culpa precisa de alguém que não o julgue, senão ele para de falar no dia seguinte.
-     타데우: 정보원 관리 규칙 1번. 그가 왜 당신에게 말하는지 알아내는 거야. 두려움, 돈, 죄책감, 허영, 신념. 두두는 죄책감과 두려움 때문에 말하는데, 죄책감으로 말하는 사람에게는 판단하지 않는 사람이 필요해. 아니면 다음 날 입을 닫아.
+     타데우: 정보원 관리 규칙 1번. 그가 왜 너한테 말하는지 알아내는 거야. 두려움, 돈, 죄책감, 허영, 신념. 두두는 죄책감과 두려움 때문에 말하는데, 죄책감으로 말하는 사람에게는 판단하지 않는 사람이 필요해. 아니면 다음 날 입을 닫아.
 
 030. KAIO: Então eu não posso prometer nada que eu não consiga cumprir, nem o "vai ficar tudo bem". Se eu disser que ele não vai ser processado e depois o promotor aparecer, eu perco o garoto para sempre.
      카이우: 그러니까 지킬 수 없는 약속은 하면 안 되겠네. "다 잘될 거야"도 안 되고. 소송 안 당한다고 말했는데 검사가 나타나면 그 애를 영영 잃을 테니까.
@@ -172,7 +172,7 @@
      네이지: 아들, 밥은 먹었니? 세 번이나 전화했는데 안 받길래 무슨 일 난 줄 알았어. 주사라 부인이 정부가 브라질리아에서 일하는 사람들을 데려가고 있다고 하더라, 내 가슴이 철렁했단다.
 
 048. KAIO: Mãe, eu estou ótimo, comi frango com arroz e feijão, e ninguém levou ninguém. Eu só estava numa reunião e deixei o telefone no silencioso. Que história é essa de governo levando gente?
-     카이우: 엄마, 난 아주 좋아요. 닭고기에 밥이랑 콩 먹었고 아무도 안 데려갔어요. 회의 중이라 전화를 무음으로 해 놨을 뿐이에요. 정부가 사람을 데려간다니 무슨 이야기예요?
+     카이우: 엄마, 난 아주 좋아요. 닭고기에 밥이랑 페이장 먹었고 아무도 안 데려갔어요. 회의 중이라 전화를 무음으로 해 놨을 뿐이에요. 정부가 사람을 데려간다니 무슨 이야기예요?
 
 049. NEIDE: Ah, é um áudio que caiu no grupo da igreja, de um homem falando que, se o Heitor ganhar, ele vai fechar todas as igrejas e prender os pastores. Uma moça chorou no grupo, o pastor teve que ir lá acalmar. É um absurdo, meu filho, será que é verdade?
      네이지: 아, 교회 단톡방에 음성 파일이 하나 떴는데, 어떤 남자가 에이토르가 이기면 교회를 전부 닫고 목사들을 잡아가겠다고 하는 거야. 어떤 아가씨는 단톡방에서 울었고, 목사님이 가서 달래야 했어. 말도 안 되는 일이야, 아들, 진짜일까?
@@ -199,7 +199,7 @@
      카이우: 기뻐요, 엄마. 그리고 그 음성이 가짜라고 단톡방에 알려 주시면 진심으로 고맙겠어요. 정부에서 일하는 아들이 확인해 줬다고 하셔도 돼요, 어느 부처인지만 말씀 안 하시면 돼요.
 
 057. NEIDE: Pode deixar que eu aviso, e ainda vou levar um bolo de fubá na reunião das irmãs pra ninguém ficar com raiva de mim. Falando nisso, você vai comer o quê hoje à noite? Tem que ter uma sopa, não pode jantar só biscoito.
-     네이지: 맡겨라, 내가 알릴게. 게다가 자매님들 모임에 옥수수 케이크를 가져가서 아무도 나한테 화나지 않게 하마. 말 나온 김에, 오늘 밤엔 뭘 먹을 거니? 수프가 있어야지, 과자로만 저녁 먹으면 안 돼.
+     네이지: 맡겨라, 내가 알리마. 게다가 자매님들 모임에 옥수수 케이크를 가져가서 아무도 나한테 화나지 않게 하마. 말 나온 김에, 오늘 밤엔 뭘 먹을 거니? 수프가 있어야지, 과자로만 저녁 먹으면 안 돼.
 
 058. KAIO: A Luíza fez uma sopa de legumes que tem até folha que eu não sei o nome. Eu prometo que vou comer, mãe. Beijo, e desculpa por ter deixado a senhora preocupada.
      카이우: 루이자가 채소 수프를 끓였는데 내가 이름도 모르는 잎까지 들어 있어요. 먹을게요, 엄마, 약속해요. 뽀뽀 보내요, 걱정 끼쳐서 죄송해요.
@@ -244,8 +244,8 @@
 071. LUÍZA: Medo, raiva e pertencimento. Eu vou escrever no quadro amanhã. E você vai me contar, algum dia, quem é o dono desse combustível todo?
      루이자: 두려움, 분노, 소속감. 내일 칠판에 쓸게. 그리고 당신은 언젠가 이 연료의 주인이 누군지 말해 줄 거야?
 
-072. KAIO: Quando eu souber com certeza, eu conto o que puder. Amanhã eu viajo pra São Paulo bem cedo e volto só quinta. Se meu irmão de coração, o Ícaro, ligar pra falar de futebol, diz pra ele que eu estou fazendo exercício de paciência.
-     카이우: 확실히 알게 되면 말할 수 있는 만큼 말해 줄게. 내일 아주 일찍 상파울루에 가서 목요일에야 돌아와. 마음속 형제 이카루가 축구 얘기하러 전화하면, 나 인내심 훈련 중이라고 전해 줘.
+072. KAIO: Quando eu souber com certeza, eu conto o que puder. Amanhã eu viajo pra São Paulo bem cedo e volto só quinta. Se o meu cunhado, o Ícaro, ligar pra falar de futebol, diz pra ele que eu estou fazendo exercício de paciência.
+     카이우: 확실히 알게 되면 말할 수 있는 만큼 말해 줄게. 내일 아주 일찍 상파울루에 가서 목요일에야 돌아와. 처남 이카루가 축구 얘기하러 전화하면, 나 인내심 훈련 중이라고 전해 줘.
 
 073. LUÍZA: Eu falo. E toma cuidado, Kaio. Eu não sei os detalhes e não pergunto, mas eu conheço o seu jeito quando está preocupado. Você começa a arrumar a mochila antes da hora.
      루이자: 전할게. 그리고 조심해, 카이우. 자세한 건 모르고 묻지도 않지만, 걱정될 때 당신 모습은 알아. 시간도 되기 전에 배낭을 싸기 시작하잖아.
@@ -417,7 +417,7 @@
      카이우: 그럼 어느 순간 누군가 비밀번호가 작동을 멈췄거나 다시 돌아왔다는 걸 알아챌 거야. 그리고 이유를 알고 싶어 하겠지. 그렇게 되기까지 시간이 얼마나 있어?
 
 128. TADEU: Eu fiz uma conta de padeiro, e eu chuto uns quatro dias. Mas é chute, não é dado. Tem outra coisa: o rastro do último acesso bem-sucedido vem de uma conexão que passa por Luanda. Uma empresa de hospedagem de lá, com nome de pássaro.
-     타데우: 빵집 아저씨 계산법으로 해 봤는데 나흘쯤으로 짐작해. 근데 짐작이지 데이터는 아니야. 하나 더 있어. 마지막 성공 접속 흔적이 루안다를 거쳐서 와. 그곳의 호스팅 회사인데 이름이 새 이름이야.
+     타데우: 빵집 아저씨 계산법으로 해 봤는데 나흘쯤으로 짐작해. 근데 짐작이지 데이터는 아니야. 하나 더 있어. 마지막 성공 접속 흔적이 루안다를 거쳐서 와. 그곳의 호스팅 회사인데 이름에 새 이름이 붙은 곳이야.
 
 129. KAIO: Luanda de novo. Eu já ouvi esse nome nesta história mais vezes do que gosto de lembrar. Isso não é coincidência, Tadeu, é um desenho. Quem desenha assim pensa em continentes inteiros.
      카이우: 또 루안다네. 이 이야기에서 그 이름을 기억하고 싶은 것보다 더 자주 들었어. 우연이 아니라 설계야, 타데우. 이렇게 설계하는 사람은 대륙 전체를 생각해.
@@ -432,7 +432,7 @@
      타데우: 쉰다는 건 예쁜 말이지만 나한테는 불규칙 동사야. 끊기 전에 하나만 더. 팀장님이 호자나가 처음에 두두에게 뭘 약속했는지 확인했냐고 물어보라고 하셨어. 호자나가 머리인지 그냥 또 하나의 부품인지 알고 싶어 하셔.
 
 133. KAIO: Pelo que o Dudu contou, a Rosana é a voz, a que sorri e negocia. Mas o Sentinela é a mão que decide. Ela falou dele com respeito, quase com medo, e quem tem medo do chefe geralmente não é o chefe.
-     카이우: 두두 얘기로는 호자나는 목소리야, 웃으면서 협상하는 사람. 하지만 결정하는 손은 센티넬라야. 그를 말할 때 존경하듯, 거의 두려운 듯 얘기했고, 상사를 두려워하는 사람은 대개 상사가 아니거든.
+     카이우: 두두 얘기로는 호자나는 목소리야, 웃으면서 협상하는 사람. 하지만 결정하는 손은 센티넬라야. 그를 말할 때 존경하는 듯, 거의 두려워하는 듯 얘기했고, 상사를 두려워하는 사람은 대개 상사가 아니거든.
 
 134. TADEU: Anotado. E tem um detalhe que eu não consigo tirar da cabeça. Todos os roteiros chegam sempre com uma frase final igual: "Fala com firmeza, mas sem levantar a voz". Parece instrução de quartel, sabe?
      타데우: 적어 놨어. 그리고 머리에서 안 떠나는 디테일이 하나 있어. 모든 대본이 항상 똑같은 마지막 문장으로 끝나. "단호하게 말하되 목소리는 높이지 마라." 병영 지시문 같지 않아?

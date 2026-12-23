@@ -1,7 +1,7 @@
 # 5부 3화 — A caixa morta (데드드롭)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 상파울루 호텔·카페·캠프 데이터실, 리우 투카 동네 네이지의 아파트, 리우 센트로의 헌책방, 리우 광장 집회장 · 시점/날짜: 2화 다음 날 화요일부터 일요일 새벽까지(주중 상파울루, 주말 리우)
+> - 무대: 상파울루 호텔·카페·캠프 데이터실, 리우 치주카 동네 네이지의 아파트, 리우 센트로의 헌책방, 리우 광장 집회장 · 시점/날짜: 2화 다음 날 화요일부터 일요일 새벽까지(주중 상파울루, 주말 리우)
 > - 등장인물: KAIO(카이우), TADEU(타데우), HELENA(엘레나), ROSANA MEIRELES(호자나), DUDU PAIVA(두두), CLARICE TAVARES(클라리시 타바리스, 31세, 캠프 데이터 분석가, 새 단역), NEIDE(네이지 부인), DONA CIDA(시다 부인, 네이지의 개신교 이웃, 새 단역), SEU ARISTIDES(헌책방 주인, 새 단역)
 > - 난이도: B1+ · 첩보 기술: 데드드롭(caixa morta) — 직접 만나지 않고 정해진 장소에 물건을 숨겨 주고받는 비접촉 전달 기술. 장소 선택, 호출 신호, 감시 확인 규칙을 포함 · 일상 대화 장면: 장면 5(어머니와 이웃 시다 부인과의 점심, 종교·축구·정치 수다)
 > - 말투·방언 포인트: 카이우와 네이지는 카리오카식("caraca", "pô", "tá ligado", s를 "쉬"로 발음하는 리듬), 타데우는 페르남부쿠식("visse?", "arretado"), 시다 부인은 개신교 신자의 따뜻한 인사말("Deus abençoe")을 쓰되 존중하는 톤
@@ -133,11 +133,11 @@
 035. ROSANA: Confiança é coisa que se perde em um segundo, então não me dê motivo. Agora vai, que o Heitor está me ligando e eu não posso deixar o candidato esperando. Leva um casaco, no Rio à noite a sensação térmica é diferente de São Paulo.
      호자나: 신뢰는 1초 만에 잃는 것이니 이유를 주지 마요. 이제 가 봐요, 에이토르가 전화 중이고 후보를 기다리게 할 수 없어요. 외투 챙겨요, 리우의 밤은 체감 온도가 상파울루와 달라요.
 
-### 장면 4 — 상파울루 호텔 방, 수요일 밤 (헬레나와 타데우가 카이우에게 데드드롭 규칙을 가르친다)
+### 장면 4 — 상파울루 호텔 방, 수요일 밤 (엘레나와 타데우가 카이우에게 데드드롭 규칙을 가르친다)
 036. HELENA: Kaio, eu vou ser rápida, porque o canal só funciona por dez minutos. O Tadeu está na linha também. Você vai receber uma informação de uma pessoa que quer ajudar, mas que não pode ser vista com você. Isso se resolve com uma caixa morta.
      엘레나: 카이우, 간단히 할게요. 채널이 10분만 작동해요. 타데우도 연결돼 있어요. 돕고 싶지만 당신과 함께 보여선 안 되는 사람에게서 정보를 받을 거예요. 이건 데드드롭으로 해결해요.
 
-037. KAIO: Caixa morta. Eu já ouvi falar, mas sempre achei que fosse coisa de filme antigo, com chapéu e banco de praça. Como funciona na vida real, em pleno ano de rede social e câmera por todo lado?
+037. KAIO: Caixa morta. Eu já ouvi falar, mas sempre achei que fosse coisa de filme antigo, com chapéu e banco de praça. Como funciona na vida real, em plena era de rede social e câmera por todo lado?
      카이우: 데드드롭이요. 들어 봤지만 모자와 공원 벤치가 나오는 옛 영화 얘기인 줄 알았어요. 소셜 미디어와 카메라가 어디에나 있는 요즘 현실에서는 어떻게 작동해요?
 
 038. TADEU: Funciona justamente por ser chata. A caixa morta é um lugar comum onde uma pessoa deixa um objeto e a outra pega depois, sem nunca se encontrarem. Ninguém vê ninguém, e se alguém for pego, só pode entregar metade da história.
@@ -179,15 +179,15 @@
 050. KAIO: Ela já sabe porque eu falei que ia pro Rio a trabalho, de comércio exterior. Mas a senhora sabe como é: se eu aparecer na cidade e não passar na casa dela, eu viro assunto da escada do prédio por um mês. É mais seguro visitar.
      카이우: 이미 알아요. 무역 일로 리우에 간다고 말했거든요. 하지만 아시잖아요, 시내에 와서 어머니 댁에 안 들르면 한 달 동안 건물 계단의 화제가 돼요. 방문하는 게 더 안전해요.
 
-051. HELENA: Pelo menos nisso a Dona Neide é um bom aliado de proteção. Vá, almoce, e depois siga o seu roteiro. Dez minutos acabaram, a gente se fala depois do sebo. Boa sorte, Kaio.
+051. HELENA: Pelo menos nisso a Dona Neide é uma boa aliada de proteção. Vá, almoce, e depois siga o seu roteiro. Dez minutos acabaram, a gente se fala depois do sebo. Boa sorte, Kaio.
      엘레나: 적어도 그 점에서는 네이지 여사님이 좋은 보호 동맹이네요. 가서 점심 먹고 일정을 따라요. 10분 끝났어요, 헌책방 다녀온 뒤에 얘기해요. 행운을 빌어요, 카이우.
 
-### 장면 5 — 리우 투카 동네, 네이지의 아파트, 토요일 점심 (네이지와 시다 부인과의 식사)
+### 장면 5 — 리우 치주카 동네, 네이지의 아파트, 토요일 점심 (네이지와 시다 부인과의 식사)
 052. NEIDE: Meu filho! Que saudade, deixa eu te olhar. Você emagreceu, eu sabia, a Luíza não está cuidando de você direito. Entra, entra, que o feijão já está no fogo desde as oito da manhã, e a Cida chegou antes de você, com o bolo.
-     네이지: 아들! 보고 싶었어, 얼굴 좀 보자. 살 빠졌구나, 내가 알았지, 루이자가 너를 제대로 못 챙기네. 들어와, 들어와, 페이정은 아침 8시부터 불 위에 있고 시다가 너보다 먼저 와서 케이크도 가져왔어.
+     네이지: 아들! 보고 싶었어, 얼굴 좀 보자. 살 빠졌구나, 내가 알았지, 루이자가 너를 제대로 못 챙기네. 들어와, 들어와, 페이장은 아침 8시부터 불 위에 있고 시다가 너보다 먼저 와서 케이크도 가져왔어.
 
 053. KAIO: Oi, mãe, a senhora também está linda. A Luíza cuida de mim muito bem, é que o meu trabalho me faz comer mal. Oi, Dona Cida, que prazer ver a senhora de novo! Deus abençoe a sua casa.
-     카이우: 엄마, 안녕하세요, 엄마도 예뻐요. 루이자는 저를 아주 잘 챙기는데 일 때문에 식사가 나빠요. 시다 아주머니, 다시 뵈니 반가워요! 댁에 하나님의 축복이 있기를.
+     카이우: 엄마, 안녕하세요, 엄마도 예뻐요. 루이자는 저를 아주 잘 챙기는데 일 때문에 식사가 부실해요. 시다 아주머니, 다시 뵈니 반가워요! 댁에 하나님의 축복이 있기를.
 
 054. CIDA: Deus te abençoe também, meu querido. Eu fiz o bolo de milho que a sua mãe adora, e ela falou que você ia gostar. Mas eu vim aqui dizer uma coisa séria, porque eu estou com remorso e preciso me confessar com alguém da família.
      시다: 하나님이 너도 축복하시길, 우리 아들. 네 엄마가 좋아하는 옥수수 케이크를 만들었고 네가 좋아할 거라고 했어. 그런데 중요한 말을 하러 왔어. 양심의 가책이 있어서 가족 중 누군가에게 고백해야 해.
@@ -216,8 +216,8 @@
 062. CIDA: Hahaha, Neide, o nosso pastor também faz sermão grande, e a gente nunca tem um passarinho para ajudar. Só tem o cheiro do almoço da dona Eunice, que vem da cozinha e deixa todo mundo com fome antes da hora.
      시다: 하하하, 네이지, 우리 목사님도 설교가 길지만 도와줄 새는 한 마리도 없어. 부엌에서 오는 에우니시 부인의 점심 냄새만 나서 모두 시간도 안 됐는데 배고파져.
 
-063. KAIO: Então a Deus os dois lados servem. Mãe, o feijão está divino. E eu aproveito para perguntar: quem vai ganhar o clássico de amanhã? O Tijuca Atlético joga contra um time forte, e eu prometi que ia ver com o meu tio Zeca, se ele conseguir se levantar da poltrona.
-     카이우: 그럼 양쪽이 모두 하나님을 섬기는 거네요. 엄마, 페이정 천상의 맛이에요. 그리고 묻고 싶어요. 내일 더비는 누가 이겨요? 투카 아틀레치쿠가 강팀과 하는데, 제크 삼촌이 소파에서 일어날 수 있으면 같이 보기로 했어요.
+063. KAIO: Então os dois lados servem a Deus. Mãe, o feijão está divino. E eu aproveito para perguntar: quem vai ganhar o clássico de amanhã? O Tijuca Atlético joga contra um time forte, e eu prometi que ia ver com o meu tio Zeca, se ele conseguir se levantar da poltrona.
+     카이우: 그럼 양쪽이 모두 하나님을 섬기는 거네요. 엄마, 페이장 천상의 맛이에요. 그리고 묻고 싶어요. 내일 더비는 누가 이겨요? 치주카 아틀레치쿠가 강팀과 하는데, 제카 삼촌이 소파에서 일어날 수 있으면 같이 보기로 했어요.
 
 064. NEIDE: O Zeca vai ver sim, ele não perde jogo do Azulão nem com febre. Eu acho que o time perde de um a zero, mas com dignidade. É assim que a gente é: perde sempre, mas perde bonito. A Cida torce pro mesmo time, não é, Cida?
      네이지: 제카는 볼 거야, 열이 나도 아줄랑 경기는 안 놓치거든. 난 팀이 1대 0으로 지지만 품위 있게 진다고 봐. 우린 그래, 늘 지지만 예쁘게 져. 시다도 같은 팀 응원하지, 그렇지?
@@ -241,7 +241,7 @@
      카이우: 말할게요, 엄마. 안 물어봐서 고맙고 점심도 고마워요. 3시에 센트로에서 동료를 만나야 하는데 이카루 몫으로 케이크 한 조각 챙길게요. 엄마가 그립다고 하더라고요.
 
 071. NEIDE: O Ícaro é uma pérola, aquele menino. Leva dois pedaços, e não esquece o tupperware, que eu preciso dele de volta. Vai com Deus, meu filho. E toma cuidado, que o centro do Rio tem muita gente esperta e pouca gente boa.
-     네이지: 이카루는 진주 같은 아이야. 두 조각 가져가고 락앤락 통은 잊지 마, 돌려받아야 해. 하나님과 함께 가렴, 아들. 그리고 조심해, 리우 센트로는 약은 사람은 많고 좋은 사람은 적어.
+     네이지: 이카루는 진주 같은 아이야. 두 조각 가져가고 플라스틱 통은 잊지 마, 돌려받아야 해. 하나님과 함께 가렴, 아들. 그리고 조심해, 리우 센트로는 약은 사람은 많고 좋은 사람은 적어.
 
 ### 장면 6 — 리우 센트로 헌책방, 토요일 오후 (카이우가 데드드롭 장소에서 전달물을 회수한다)
 072. ARISTIDES: Boa tarde! Pode entrar, pode entrar, não tem preço fixo em livro velho, é tudo na conversa. Se o senhor procura alguma coisa específica, fala comigo, que eu conheço cada livro dessas prateleiras pelo cheiro.
@@ -272,7 +272,7 @@
      아리스치지스: 시집 선반 뒤에 오후 햇살이 드는 의자가 있어요. 편히 계세요, 코에 먼지가 들어가면 그건 직업의 아픔이죠. 선수권 경기가 나오는 라디오로 돌아가 볼게요.
 
 081. KAIO: Perfeito, obrigado. Se for o Tijuca Atlético, eu aviso que eu sou torcedor, e eu entendo que o senhor não goste de ouvir a minha opinião, mas hoje eu estou sem esperança, e quem não tem esperança não tem opinião.
-     카이우: 완벽해요, 고맙습니다. 투카 아틀레치쿠 경기라면 제가 팬이라고 말씀드리는데, 제 의견을 듣기 싫으실 수 있지만 오늘은 희망이 없고, 희망 없는 사람은 의견도 없어요.
+     카이우: 완벽해요, 고맙습니다. 치주카 아틀레치쿠 경기라면 제가 팬이라고 말씀드리는데, 제 의견을 듣기 싫으실 수 있지만 오늘은 희망이 없고, 희망 없는 사람은 의견도 없어요.
 
 082. ARISTIDES: Haha, então o senhor é azulão! Eu sou do outro lado, mas vou respeitar a sua dor. Fica com a poltrona, e se o time ganhar, eu pago o café.
      아리스치지스: 하하, 그럼 아줄랑이시군요! 전 반대편이지만 당신의 고통을 존중할게요. 의자에 앉으세요, 팀이 이기면 커피는 제가 사죠.
@@ -382,8 +382,8 @@
 116. KAIO: Então o Relojoeiro quer que a visita seja cancelada. Se o Heitor for à igreja e disser que o pastor foi vítima, o plano de dividir os dois não funciona. Isso mostra que a nossa ideia, aquela que eu dei à Rosana, está mexendo com o jogo.
      카이우: 시계공은 방문이 취소되길 원하네요. 에이토르가 교회에 가서 목사님이 피해자라고 말하면 두 사람을 갈라놓는 계획이 안 통해요. 호자나에게 제안한 우리 생각이 판을 흔들고 있다는 뜻이에요.
 
-117. HELENA: Concordo. E esse é o motivo da segunda notícia, que é mais séria. Quem soube da sua ideia de visita? Só a Rosana, porque você falou no carro. Mas a mensagem já usa a palavra "usada contra o senhor", que é quase a frase que você disse no carro.
-     엘레나: 동의해요. 그게 더 심각한 두 번째 소식의 이유예요. 방문 아이디어를 누가 알았죠? 차에서 말했으니 호자나뿐이에요. 그런데 메시지는 "목사님을 겨냥해 쓰일 겁니다"라는, 당신이 차에서 한 말에 거의 가까운 표현을 써요.
+117. HELENA: Concordo. E esse é o motivo da segunda notícia, que é mais séria. Quem soube da sua ideia de visita? Só a Rosana, porque você falou no carro. Mas a mensagem já usa a expressão "usada contra o senhor", que é quase a frase que você disse no carro.
+     엘레나: 동의해요. 그게 더 심각한 두 번째 소식의 이유예요. 방문 아이디어를 누가 알았죠? 차에서 말했으니 호자나뿐이에요. 그런데 메시지는 "목사님을 겨냥해 쓰일 겁니다"라는, 당신이 차에서 한 말과 거의 같은 표현을 써요.
 
 118. KAIO: Isso me deixa com um nó no estômago. Ou a Rosana repetiu a minha frase para alguém, ou o carro estava grampeado, ou a minha frase é só parecida com uma que qualquer pessoa diria. Eu preciso decidir qual delas é mais provável.
      카이우: 속이 뒤틀리네요. 호자나가 제 문장을 누군가에게 되풀이했거나, 차에 도청이 있었거나, 제 문장이 누구나 할 법한 말과 비슷하거나요. 어느 쪽이 더 가능성 높은지 가려야 해요.
@@ -412,8 +412,8 @@
 126. KAIO: Entendido. Vou pedir um pastel de queijo e uma garapa, e tentar parecer o carioca mais distraído da Cinelândia. Isso, aliás, é a minha especialidade.
      카이우: 알겠어요. 치즈 파스텔과 사탕수수 주스를 시켜서 시넬란지아에서 제일 산만한 카리오카처럼 보이려고 해 볼게요. 사실 그게 제 특기예요.
 
-127. HELENA: E não esqueça a segunda notícia que eu não te dei ainda, porque você me interrompeu. A Luíza ligou para mim ontem à noite, dizendo que recebeu uma carta sem remetente em casa. Dentro, só tinha uma frase: "Pergunte ao seu marido quem é o Caio".
-     엘레나: 그리고 당신이 말을 끊어서 아직 안 한 두 번째 소식도 잊지 마요. 어젯밤 루이자가 전화했는데 집에 발신인 없는 편지가 왔대요. 안에는 한 문장뿐이었어요. "남편에게 카이우가 누군지 물어보세요."
+127. HELENA: E não esqueça que tem mais uma notícia que eu não te dei ainda, porque você me interrompeu. A Luíza ligou para mim ontem à noite, dizendo que recebeu uma carta sem remetente em casa. Dentro, só tinha uma frase: "Pergunte ao seu marido quem é o Caio".
+     엘레나: 그리고 당신이 말을 끊어서 아직 못 전한 소식이 하나 더 있다는 것도 잊지 마요. 어젯밤 루이자가 전화했는데 집에 발신인 없는 편지가 왔대요. 안에는 한 문장뿐이었어요. "남편에게 카이우가 누군지 물어보세요."
 
 128. KAIO: A Luíza recebeu uma carta? Helena, a senhora podia ter me falado primeiro. Isso é um limite. Eles sabem do meu nome verdadeiro e do meu endereço, e usaram a minha esposa como mensagem. Como ela está?
      카이우: 루이자가 편지를 받았다고요? 엘레나, 먼저 말씀해 주실 수도 있었잖아요. 이건 선을 넘은 거예요. 제 진짜 이름과 주소를 알고 아내를 메시지로 썼어요. 그녀는 어때요?

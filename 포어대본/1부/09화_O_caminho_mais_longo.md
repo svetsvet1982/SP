@@ -131,7 +131,7 @@
      카이우: 진정하세요, 티앙 씨, 숨 쉬세요. 편지 얘기는 들었어요. 검사님이 다 말해 주셨어요. 지금 집에 계시나요?
 
 034. TIÃO: Estou, sim. Mas eu não saio, eu não abro a janela. A minha mulher foi para a casa da irmã, no interior, e eu fiquei sozinho.
-     티앙: 네, 집에 있어요. 하지만 나가지도 창문을 열지도 않습니다. 아내는 시골 언니네 집에 갔고 저는 혼자 남았어요.
+     티앙: 네, 집에 있어요. 하지만 나가지도 창문을 열지도 않습니다. 아내는 시골에 있는 자매 집에 갔고 저는 혼자 남았어요.
 
 035. KAIO: Fez bem em mandar a sua esposa para longe. Ela está em segurança, e isso é o mais importante. Agora o senhor também vai sair daí.
      카이우: 아내분을 멀리 보낸 건 잘하셨어요. 안전하시니 그게 가장 중요합니다. 이제 티앙 씨도 거기서 나올 겁니다.
@@ -142,8 +142,8 @@
 037. KAIO: A doutora vai conseguir um atestado, e o senhor fica afastado por motivo de saúde. Ninguém demite quem está doente.
      카이우: 검사님이 진단서를 구해 주실 거고 건강 문제로 휴직하시게 됩니다. 아픈 사람을 해고하진 않아요.
 
-038. TIÃO: Eu nunca faltei trinta anos. Agora vou faltar de mentira, e isso me dói na consciência.
-     티앙: 삼십 년 동안 한 번도 결근하지 않았는데 이제 거짓으로 결근하게 되니 양심이 아파요.
+038. TIÃO: Eu nunca faltei em quase trinta anos. Agora vou faltar de mentira, e isso me dói na consciência.
+     티앙: 삼십 년 가까이 한 번도 결근하지 않았는데 이제 거짓으로 결근하게 되니 양심이 아파요.
 
 039. KAIO: Eu entendo, seu Tião. Mas o senhor não está mentindo para fazer mal a ninguém. É para ficar vivo e dizer a verdade no momento certo.
      카이우: 이해합니다, 티앙 씨. 하지만 누구를 해치려고 거짓말하시는 게 아니에요. 살아 있어서 적절한 때에 진실을 말하기 위해서예요.
@@ -179,7 +179,7 @@
      엘레나: 맞아요, 하지만 황금률이 있어요. 컷아웃은 자기가 나르는 게 뭔지 몰라야 해요. 봉한 봉투를 받아 전해야 할 사람에게 주고 가요. 누군가 컷아웃을 붙잡아도 그가 아는 건 아무 가치가 없죠.
 
 049. TADEU: Eu desenhei a corrente. O senhor Tião fala com o delegado Damião, em Manaus, que mora no mesmo prédio onde o seu Tião vai ficar. O delegado fala com a dona Dulce, em Brasília, por um telefone fixo. E a dona Dulce fala com você.
-     타데우: 사슬을 그려 놨어요. 티앙 씨는 마나우스의 다미앙 경감과 말하는데 경감은 티앙 씨가 머물 건물에 살아요. 경감은 브라질리아의 둘시 부인과 유선 전화로 말하고요. 그리고 둘시 부인이 당신과 말해요.
+     타데우: 사슬을 그려 놨어요. 티앙 씨는 마나우스의 다미앙 서장과 말하는데 서장은 티앙 씨가 머물 건물에 살아요. 서장은 브라질리아의 둘시 부인과 유선 전화로 말하고요. 그리고 둘시 부인이 당신과 말해요.
 
 050. KAIO: Dona Dulce? Eu não conheço essa senhora. Ela é da nossa casa?
      카이우: 둘시 부인이요? 모르는 분인데요. 우리 기관 사람인가요?
@@ -215,7 +215,7 @@
      카이우: 인내심은 있어요. 네이지 부인 아들인데요, 토마토 값 얘기로 20분 통화하는 건 한 번도 무섭지 않았어요.
 
 ### 장면 5 — 브라질리아, 청사 앞 식당, 목요일 점심 (타데우와 점심, 종교와 축구 수다)
-061. TADEU: Bora almoçar, Kaio. Hoje eu quero um prato bem sustentoso, que a vigilância dá fome, e ontem eu fiquei no carro comendo biscoito.
+061. TADEU: Bora almoçar, Kaio. Hoje eu quero um prato bem substancioso, que a vigilância dá fome, e ontem eu fiquei no carro comendo biscoito.
      타데우: 점심 먹으러 가요, 카이우. 오늘은 든든한 걸 먹고 싶어요. 감시는 배고프게 하는데, 어제 차 안에서 과자만 먹었거든요.
 
 062. KAIO: Você gosta de sofrer, né? Eu te falei para levar uma marmita, mas você prefere passar fome por orgulho.
@@ -282,7 +282,7 @@
      둘시: 두세요, 젊은이, 나는 읽지 않고 보관만 해요. 잡지 30쪽과 31쪽 사이에 넣어요. 접수 일을 25년 하면서 배운 게 있어요, 읽지 않으면 말할 것도 없다는 거죠.
 
 082. KAIO: A senhora é uma profissional. O envelope está fechado, e o que está dentro é só um número de dia e hora. Quem vai buscar a revista?
-     카이우: 프로시군요. 봉투는 닫혀 있고 안에는 날짜와 시간 숫자만 있어요. 잡지는 누가 가져가나요?
+     카이우: 전문가시군요. 봉투는 닫혀 있고 안에는 날짜와 시간 숫자만 있어요. 잡지는 누가 가져가나요?
 
 083. DULCE: Um rapaz que vem às sete e meia, e que diz que a esposa gosta de cruzadinha. Eu já vi o rapaz três vezes e nunca perguntei o nome. É o jeito mais fácil de manter a paz.
      둘시: 7시 반에 오는 청년이 있는데 아내가 낱말 퍼즐을 좋아한다고 해요. 세 번 봤고 이름은 한 번도 안 물었어요. 평화를 유지하는 가장 쉬운 방법이죠.
@@ -294,7 +294,7 @@
      카이우: 여기 20헤알이에요. 거스름돈은 가지세요, 둘시 부인, 제 잡지를 이렇게 정성껏 보관해 주시는 값으로요.
 
 086. DULCE: Que moço educado. Se todo cliente fosse assim, eu já estava rica. Agora, meu filho, uma coisa que eu preciso te falar sem alarde: esta semana um homem de jaqueta preta passou duas vezes aqui perguntando se eu vendo cartão de ônibus pra Manaus.
-     둘시: 예의 바른 청년이네. 손님이 다 이렇다면 난 벌써 부자가 됐을 거야. 그런데 청년, 호들갑 없이 말해 둘 게 있어요. 이번 주에 검은 재킷 입은 남자가 두 번 와서 마나우스행 버스 카드 파냐고 물었어요.
+     둘시: 예의 바른 청년이네요. 손님이 다 이렇다면 난 벌써 부자가 됐을 거예요. 그런데 청년, 조용히 해 둘 말이 있어요. 이번 주에 검은 재킷 입은 남자가 두 번 와서 마나우스행 버스 카드 파냐고 물었어요.
 
 087. KAIO: Cartão de ônibus pra Manaus? Ninguém vai de ônibus de Brasília a Manaus. A senhora lembra o rosto dele?
      카이우: 마나우스행 버스 카드요? 브라질리아에서 마나우스까지 버스로 가는 사람은 없는데요. 얼굴 기억하세요?
@@ -323,7 +323,7 @@
      카이우: 그럼 나를 찾은 거네. 그냥 산책하는 사람은 저런 걱정스러운 얼굴로 양쪽을 안 봐. 둘시 부인 말이 맞았어.
 
 095. TADEU: Pois é. Isso quer dizer que a corrente tem um elo exposto, e o elo é a banca. Eu vou ligar pra dona Helena agora e pedir pra fechar esse cutout hoje mesmo. A dona Dulce vai passar uns dias na casa da irmã.
-     타데우: 그러게. 사슬에 노출된 고리가 있다는 뜻이고 그 고리가 가판대야. 지금 엘레나 팀장님께 전화해서 오늘 안으로 이 컷아웃을 닫자고 할게. 둘시 부인은 며칠 언니 집에 가 있을 거야.
+     타데우: 그러게. 사슬에 노출된 고리가 있다는 뜻이고 그 고리가 가판대야. 지금 엘레나 팀장님께 전화해서 오늘 안으로 이 컷아웃을 닫자고 할게. 둘시 부인은 며칠 자매 집에 가 있을 거야.
 
 096. KAIO: Concordo, e prefiro assim. Ela é uma senhora que nunca fez nada de errado, e eu não quero que um homem de relógio grande vá reclamar com ela. Estou chegando na praça.
      카이우: 동의해, 그게 낫겠어. 아무 잘못도 한 적 없는 분이고 큰 시계 찬 남자가 그분께 따지러 가는 건 싫어. 광장에 거의 다 왔어.
@@ -341,7 +341,7 @@
      카이우: 마시는 중이야. 코코넛 워터는 훌륭하고 상황은 최악이야. 하지만 말해 줘, 둘시 부인은 오늘 전에는 나를 본 적이 없어. 이 둘은 내가 여기 올 걸 어떻게 알았지?
 
 101. TADEU: Essa é a pergunta que eu estou fazendo desde que você entrou na galeria. Só três pessoas sabiam do horário: você, eu e a dona Helena. Eu vou checar os meus aparelhos hoje, linha por linha.
-     타데우: 네가 갤러리에 들어간 순간부터 내가 스스로 하고 있는 질문이야. 시간을 아는 사람은 세 명뿐이었어, 너, 나, 엘레나 팀장님. 오늘 내 기기를 한 줄 한 줄 점검할게.
+     타데우: 네가 갤러리에 들어간 순간부터 내가 계속 자문해 온 질문이야. 시간을 아는 사람은 세 명뿐이었어, 너, 나, 엘레나 팀장님. 오늘 내 기기를 한 줄 한 줄 점검할게.
 
 102. KAIO: Isso me dá uma pulga atrás da orelha, Tadeu. Mas por enquanto a regra é a mesma: não mudar o passo, não olhar demais. O que a dona Helena falou sobre o medo?
      카이우: 마음에 걸리네, 타데우. 하지만 지금은 규칙이 같아, 걸음을 바꾸지 않고 너무 쳐다보지도 않는 거. 팀장님이 두려움에 대해 뭐라고 하셨더라?

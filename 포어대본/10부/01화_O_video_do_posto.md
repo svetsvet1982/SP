@@ -63,14 +63,14 @@
 012. HELENA: Exato, mas hipótese não convence ministro. Preciso de elementos concretos até as onze e meia, e preciso que o Tadeu me diga se o vídeo resiste a uma análise técnica de verdade.
      엘레나: 맞아요, 하지만 가설로는 장관을 설득 못 해요. 11시 반까지 구체적인 근거가 필요하고, 타데우가 이 영상이 제대로 된 기술 분석을 견디는지 말해 줘야 해요.
 
-013. TADEU: Me dá duas horas e o arquivo original, se alguém tiver, e eu faço esse trem falar. Vídeo mente muito bem, mas metadado e sombra costumam ser arretados em contar a verdade.
+013. TADEU: Me dá duas horas e o arquivo original, se alguém tiver, e eu faço esse negócio falar. Vídeo mente muito bem, mas metadado e sombra costumam ser arretados em contar a verdade.
      타데우: 두 시간이랑, 원본 파일이 있다면 그걸 주세요, 그럼 이 물건이 말하게 만들겠습니다. 영상은 거짓말을 아주 잘하지만 메타데이터와 그림자는 진실을 꽤 잘 말해 주거든요.
 
 014. HELENA: O original está com a PF, e eu já pedi uma cópia bit a bit. Vai chegar às nove. Até lá, usem a versão que circula, que é a que o Brasil inteiro viu.
      엘레나: 원본은 연방경찰에 있고, 비트 단위 복사본을 이미 요청했어요. 9시에 도착할 거예요. 그때까지는 돌아다니는 버전을 쓰세요. 온 나라가 본 그 버전이요.
 
 015. KAIO: Então, Tadeu, bora para a sua sala. Eu quero ver cada segundo desse vídeo como se fosse a cena de um crime, porque, para mim, pode ser mesmo.
-     카이우: 그럼 타데우, 자네 방으로 가세. 이 영상을 1초도 빠짐없이 범죄 현장처럼 보고 싶어요. 제겐 정말 그럴 수도 있으니까.
+     카이우: 그럼 타데우, 당신 방으로 가요. 이 영상을 1초도 빠짐없이 범죄 현장처럼 보고 싶어요. 제게는 정말 그럴 수도 있으니까요.
 
 ### 장면 2 — ABIN 분석실, 월요일 08시 40분 (타데우가 영상을 한 프레임씩 해부한다)
 016. TADEU: Pronto, está na tela grande. Primeira coisa que eu faço é não acreditar em nada, nem no som, nem na imagem. Se um vídeo parece perfeito, aí é que eu desconfio mais.
@@ -85,8 +85,8 @@
 019. KAIO: A sombra? Em plena selva, com árvore para todo lado, você consegue tirar alguma coisa de uma sombra?
      카이우: 그림자요? 사방이 나무인 정글 한복판에서 그림자로 뭘 알아낼 수 있다는 겁니까?
 
-020. TADEU: Olha o soldado de pé no convés, aos quarenta e dois segundos. A sombra dele cai quase curta, bem debaixo do corpo. Isso é sol alto, quase meio-dia, nessa latitude.
-     타데우: 42초에 갑판에 서 있는 병사를 보세요. 그림자가 거의 짧게 몸 바로 밑에 떨어져요. 이 위도에서 이건 해가 높이 뜬, 거의 정오라는 뜻이에요.
+020. TADEU: Olha o soldado de pé no convés, aos quarenta e dois segundos. A sombra dele é curtinha, bem debaixo do corpo. Isso é sol alto, quase meio-dia, nessa latitude.
+     타데우: 42초에 갑판에 서 있는 병사를 보세요. 그림자가 아주 짧아서 몸 바로 밑에 떨어져요. 이 위도에서 이건 해가 높이 뜬, 거의 정오라는 뜻이에요.
 
 021. KAIO: E o comunicado do Exército disse que a emboscada foi a que horas?
      카이우: 그런데 육군 발표는 매복 공격이 몇 시였다고 했죠?
@@ -101,7 +101,7 @@
      타데우: 그럴 수 있죠, 그래서 그림자에서 멈추지 않아요. 이번엔 소리예요. 배경의 이 새 소리를 들어 보세요, 3초마다 같은 울음이 반복되죠. 이건 루프예요, 카이우. 진짜 새는 메트로놈이 아니에요.
 
 025. KAIO: Caraca, agora que você falou eu não consigo mais ouvir outra coisa. Então alguém colou um som de floresta por baixo da cena, para dar ambiente.
-     카이우: 세상에, 말씀을 듣고 나니 다른 소리는 더 안 들리네요. 그러니까 누군가 분위기를 내려고 장면 밑에 숲 소리를 덧붙인 거군요.
+     카이우: 세상에, 듣고 나니 다른 소리는 더 안 들리네요. 그러니까 누군가 분위기를 내려고 장면 밑에 숲 소리를 덧붙인 거군요.
 
 026. TADEU: E tem mais. O barulho dos tiros chega antes do clarão da arma, em pelo menos dois momentos. Na vida real, o som viaja mais devagar que a luz, então o clarão vem primeiro, sempre.
      타데우: 더 있어요. 총소리가 총구 섬광보다 먼저 도착하는 순간이 최소 두 군데예요. 현실에서는 소리가 빛보다 느려서 섬광이 언제나 먼저 와요.
@@ -109,7 +109,7 @@
 027. KAIO: Isso me parece um erro de quem editou com pressa. Um profissional de verdade não deixaria uma falha dessas.
      카이우: 서둘러 편집한 사람의 실수 같네요. 진짜 전문가라면 그런 결함은 남기지 않았을 텐데요.
 
-028. TADEU: Ou é um erro de propósito, ou é gente competente que teve pouco tempo. O trem é arretado de estranho, mas ainda não tenho prova, tenho só indício. Quando chegar o arquivo da PF, eu olho a estrutura interna.
+028. TADEU: Ou é um erro de propósito, ou é gente competente que teve pouco tempo. O negócio é arretado de estranho, mas ainda não tenho prova, tenho só indício. Quando chegar o arquivo da PF, eu olho a estrutura interna.
      타데우: 일부러 낸 오류이거나, 유능하지만 시간이 부족했던 사람들이거나죠. 정말 이상한 물건인데 아직 증거는 없고 정황뿐이에요. 연방경찰 파일이 오면 내부 구조를 볼 겁니다.
 
 029. KAIO: Antes de você abrir o arquivo, deixa eu dar uma olhada no mapa do posto. Eu preciso entender onde a câmera estava, porque o ângulo me parece alto demais para alguém filmando de dentro do barco.
@@ -129,13 +129,13 @@
      네이지: 얘야, 밥은 먹었니? 일하는 건 알지만 점심 거르는 남자는 성질이 사나워지고, 서른 넘은 남자의 성질은 이미 집안 문제란다.
 
 034. KAIO: Oi, mãe. Eu estou indo almoçar agora, juro. Tem um prato feito aqui no refeitório que parece até comida de casa, só que sem o seu tempero, claro.
-     카이우: 안녕하세요, 엄마. 지금 점심 먹으러 가는 길이에요, 맹세해요. 구내식당에 집밥 같은 백반이 있는데, 엄마 양념이 없는 게 문제죠, 당연히.
+     카이우: 응, 엄마. 지금 점심 먹으러 가는 길이에요, 맹세해요. 구내식당에 집밥 같은 백반이 있는데, 엄마 양념이 없는 게 문제죠, 당연히.
 
 035. NEIDE: Sem o meu tempero nada é comida de casa, é só comida. Escuta, você viu aquele negócio do soldado ferido no rio? A dona Cleuza, da igreja, passou a manhã inteira chorando, coitada, o neto dela está no Exército.
      네이지: 내 양념 없으면 뭐든 집밥이 아니라 그냥 음식이지. 근데 강에서 병사가 다쳤다는 그거 봤니? 교회의 클레우자 부인이 오전 내내 울었어, 가엾게도. 손자가 군대에 있거든.
 
 036. KAIO: Vi, mãe, e sinto muito pela dona Cleuza. Mas fala para ela ficar tranquila, porque o neto dela não está lá no rio, é um outro batalhão, e essa história ainda está sendo apurada.
-     카이우: 봤어요, 엄마. 클레우자 부인께 마음이 아프네요. 그래도 걱정 마시라고 전해 주세요, 손자는 그 강에 있는 게 아니라 다른 대대고, 이 일은 아직 조사 중이니까요.
+     카이우: 봤어요, 엄마. 클레우자 부인 일은 마음이 아프네요. 그래도 걱정 마시라고 전해 주세요, 손자는 그 강에 있는 게 아니라 다른 대대고, 이 일은 아직 조사 중이니까요.
 
 037. NEIDE: Você sempre fala "está sendo apurada", parece notícia da televisão. O seu pai, que Deus o tenha, dizia que quando político e general falam ao mesmo tempo, o povo sempre acaba tendo que pagar o pato.
      네이지: 너는 꼭 "조사 중이다" 하고 말하더라, 텔레비전 뉴스 같아. 네 아버지는, 하느님이 돌보시길, 정치인과 장군이 동시에 떠들 때는 결국 서민이 대가를 치른다고 하셨지.
@@ -143,16 +143,16 @@
 038. KAIO: O papai tinha razão, como quase sempre. Mãe, e o Tijuca Atlético, o que aconteceu ontem? Eu estava tão enrolado que nem vi o resultado.
      카이우: 아빠 말씀이 맞았어요, 거의 늘 그러셨죠. 엄마, 어제 치주카 아틀레치쿠는 어떻게 됐어요? 너무 정신이 없어서 결과도 못 봤어요.
 
-039. NEIDE: Perdeu de dois a um, e de pênalti no último minuto, imagina! Eu estava no sofá, com o terço numa mão e o controle na outra, e nem a Nossa Senhora Aparecida conseguiu segurar aquele goleiro.
-     네이지: 2대 1로 졌단다, 그것도 마지막 분에 페널티킥으로, 상상이 되니! 나는 소파에서 한 손엔 묵주, 한 손엔 리모컨을 들고 있었는데, 아파레시다 성모님도 그 골키퍼는 못 막으시더라.
+039. NEIDE: Perdeu de dois a um, e de pênalti no último minuto, imagina só! Eu estava no sofá, com o terço numa mão e o controle na outra, e nem a Nossa Senhora Aparecida conseguiu segurar aquele goleiro.
+     네이지: 2대 1로 졌단다, 그것도 마지막 분에 페널티킥으로, 글쎄 말이다! 나는 소파에서 한 손엔 묵주, 한 손엔 리모컨을 들고 있었는데, 아파레시다 성모님도 그 골키퍼는 못 막으시더라.
 
 040. KAIO: Ah, o nosso Azulão, sofrendo desse jeito. Mas olha, mãe, cê não pode misturar as coisas: reza pelo time, mas culpa o goleiro, que ele merece.
-     카이우: 아, 우리 아주랑이 그렇게 고생하네요. 그래도 엄마, 섞으시면 안 돼요. 팀을 위해 기도하되 골키퍼는 탓하셔야죠, 그럴 만하니까요.
+     카이우: 아, 우리 아줄랑이 그렇게 고생하네요. 그래도 엄마, 섞으시면 안 돼요. 팀을 위해 기도하되 골키퍼는 탓하셔야죠, 그럴 만하니까요.
 
 041. NEIDE: Ai, meu filho, você fala igualzinho ao seu pai. Agora vai almoçar, e come legume, viu? Não é só arroz e bife. E me liga hoje à noite, que eu quero saber se você vai viajar de novo.
      네이지: 아이고, 얘야, 너는 네 아버지랑 똑같이 말하는구나. 이제 점심 먹으러 가고, 채소도 먹어, 알겠지? 밥이랑 스테이크만 먹지 말고. 오늘 밤 전화해, 또 출장 가는지 알고 싶구나.
 
-042. KAIO: Eu aviso a senhora, mãe. Só não conta para ninguém que eu viajo, tá bom? Ainda mais para a dona Cleuza, que ela fala com a igreja inteira.
+042. KAIO: Eu te aviso, mãe. Só não conta para ninguém que eu viajo, tá bom? Ainda mais para a dona Cleuza, que ela fala com a igreja inteira.
      카이우: 알려 드릴게요, 엄마. 다만 제가 출장 간다는 건 아무한테도 말하지 마세요, 알겠죠? 특히 클레우자 부인께는요, 교회 사람들 전부에게 말씀하시니까.
 
 043. NEIDE: Eu sou uma tumba, meu filho. Pergunta pra qualquer um na rua. Um beijo, e não esquece o legume.
@@ -190,7 +190,7 @@
      타데우: 맞는 말이에요, 그래서 엘레나 팀장님께 가짜를 진짜처럼 팔지 않을 겁니다. 그래서 같은 주에 그 기기로 녹화된 다른 파일들을 비교했는데, 그것들은 날짜가 맞아요. 공격 영상만 날짜가 틀려요.
 
 054. KAIO: Então a data não foi um acidente do relógio. Alguém preparou a gravação antes e depois ajustou o arquivo para encaixar na história do dia do ataque.
-     카이우: 그러면 날짜는 시계 사고가 아니었다는 거네요. 누군가 미리 녹화를 준비했고, 나중에 공격 당일 이야기에 맞게 파일을 손본 거고요.
+     카이우: 그러면 날짜는 시계 오류가 아니었다는 거네요. 누군가 미리 녹화를 준비했고, 나중에 공격 당일 이야기에 맞게 파일을 손본 거고요.
 
 055. TADEU: É a minha hipótese principal. Mas, Kaio, eu preciso de cabeça fria: um laudo que diz "o vídeo é uma farsa" tem que ser sólido como rocha, ou o Exército rasga em cinco minutos e ainda me chama de louco.
      타데우: 제 주된 가설이에요. 하지만 카이우, 냉정해야 해요. "영상은 조작"이라고 쓰는 감정서는 바위처럼 단단해야 하고, 아니면 육군이 5분 만에 찢어 버리고 저를 미친 사람 취급할 테니까요.
@@ -244,8 +244,8 @@
 071. KAIO: Cinco provas técnicas já derrubam o discurso de que o vídeo é "inquestionável". Leva isso para a Helena, e eu fico de olho na reação do Exército quando ela mostrar.
      카이우: 기술적 증거 다섯 개면 이미 영상이 "의심할 여지가 없다"는 주장은 무너집니다. 그걸 엘레나 팀장님께 가져가세요, 저는 보여 드렸을 때 육군의 반응을 지켜보겠습니다.
 
-072. TADEU: Só uma ressalva de rapaz que já levou susto: para essa história fazer sentido, alguém de dentro do posto tem que ter colaborado. Ninguém monta uma emboscada falsa num posto militar sem a ajuda de quem tem a chave do portão.
-     타데우: 한 번 크게 놀라 본 사람의 단서를 하나 달게요. 이 이야기가 말이 되려면 초소 안의 누군가가 협조했어야 해요. 군 초소에서 가짜 매복을 꾸미는 건 정문 열쇠를 가진 사람의 도움 없이는 불가능해요.
+072. TADEU: Só uma ressalva, de quem já levou susto: para essa história fazer sentido, alguém de dentro do posto tem que ter colaborado. Ninguém monta uma emboscada falsa num posto militar sem a ajuda de quem tem a chave do portão.
+     타데우: 한 번 크게 놀라 본 사람으로서 단서 하나만 달게요. 이 이야기가 말이 되려면 초소 안의 누군가가 협조했어야 해요. 군 초소에서 가짜 매복을 꾸미는 건 정문 열쇠를 가진 사람의 도움 없이는 불가능해요.
 
 073. KAIO: Isso eu ainda não quero escrever, nem dizer em voz alta fora desta sala. Se tem gente de farda envolvida, qualquer acusação sem prova vira motivo para eles fecharem ainda mais a porta.
      카이우: 그건 아직 쓰고 싶지 않고, 이 방 밖에서는 입 밖에 내고 싶지도 않아요. 군복 입은 사람이 관련됐다면 증거 없는 모든 고발은 그들이 문을 더 꼭 닫는 구실이 되니까요.
@@ -258,7 +258,7 @@
 
 ### 장면 6 — 위기 회의실, 월요일 18시 (엘레나가 보고를 듣고 임무를 정한다)
 076. HELENA: Li o seu laudo duas vezes, Tadeu. Está bom, objetivo, sem adjetivo. Nó, eu queria que todo analista escrevesse assim. Só tenho uma crítica: a frase "farsa coordenada" ainda está forte demais para o papel.
-     엘레나: 자네 감정서를 두 번 읽었어요, 타데우. 좋아요, 객관적이고 형용사가 없어서. 이런, 분석가가 전부 이렇게 쓰면 좋겠네요. 비판은 하나, "조직적 연출"이라는 표현은 문서치고는 아직 세요.
+     엘레나: 당신 감정서를 두 번 읽었어요, 타데우. 좋아요, 객관적이고 형용사가 없네요. 이런, 분석가가 전부 이렇게 쓰면 좋겠네요. 비판은 하나, "조직적 연출"이라는 표현은 문서치고는 아직 세요.
 
 077. TADEU: Eu troco para "indícios de montagem coordenada", chefe, e deixo as cinco evidências numeradas. Quem ler vai chegar sozinho à conclusão, e conclusão que a pessoa tira sozinha ninguém contesta.
      타데우: "조직적 편집의 정황"으로 바꾸고 증거 다섯 개에 번호를 붙일게요, 팀장님. 읽는 사람이 스스로 결론에 도달할 테고, 스스로 내린 결론은 아무도 반박 못 하니까요.
@@ -270,13 +270,13 @@
      카이우: 그럼 제 임무는 국경 위기로 누가 이득을 보는지 알아내는 거군요. 저는 초소부터 시작하겠습니다. 그날 누가 거기 있었는지, 누가 찍었는지, 우리가 영상을 믿길 바라는 사람이 누구인지.
 
 080. HELENA: Concordo, mas tem um problema de acesso. O Exército fechou o posto e não aceita visita de civil, muito menos de agente de outro órgão. Se você aparecer lá de crachá, é recebido com um "não" e uma queixa formal contra a gente.
-     엘레나: 동의해요, 하지만 접근 문제가 있어요. 육군이 초소를 폐쇄했고 민간인 방문을 받지 않아요, 다른 기관 요원은 더더욱이요. 신분증을 들고 가면 거절과 우리에 대한 공식 항의로 맞이받을 거예요.
+     엘레나: 동의해요, 하지만 접근 문제가 있어요. 육군이 초소를 폐쇄했고 민간인 방문을 받지 않아요, 다른 기관 요원은 더더욱이요. 신분증을 들고 가면 거절과 우리에 대한 공식 항의로 맞게 될 거예요.
 
 081. KAIO: Então eu preciso de outra porta de entrada. Alguém que mora perto do posto, que viu o movimento do rio e que não depende da farda para falar.
      카이우: 그럼 다른 출입구가 필요합니다. 초소 근처에 살면서 강의 움직임을 봤고, 군복에 의존하지 않고 말할 수 있는 사람이요.
 
 082. HELENA: Antes de seguir, uma regra de ouro para você, Kaio: nesta missão, mantenha o pé no chão. Nada de bancar herói nem de resolver a crise sozinho. A sua tarefa é trazer informação, não derrubar general.
-     엘레나: 계속하기 전에 황금률 하나, 카이우. 이번 임무에서는 현실에 발을 딛고 있어요. 영웅 노릇도, 혼자 위기를 해결하려는 것도 안 돼요. 당신의 과업은 정보를 가져오는 것이지 장군을 쓰러뜨리는 게 아니에요.
+     엘레나: 계속하기 전에 황금률 하나, 카이우. 이번 임무에서는 현실에 발을 딛고 있어요. 영웅 노릇도, 혼자 위기를 해결하려는 것도 안 돼요. 당신이 맡은 일은 정보를 가져오는 것이지 장군을 쓰러뜨리는 게 아니에요.
 
 083. KAIO: Entendido, Helena. E se eu descobrir que a coisa é maior do que a gente imaginava? Quem paga o pato se eu errar o tom na comunidade?
      카이우: 알겠습니다, 엘레나. 그런데 일이 우리 생각보다 크다는 걸 알게 되면요? 제가 공동체에서 어조를 잘못 잡으면 누가 대가를 치르죠?
@@ -379,8 +379,8 @@
 115. LUÍZA: Aquele bilhete é segredo de Estado, então não comenta. Agora vem cá, come alguma coisa de verdade, que pastel não é jantar. Tem arroz, feijão e uma couve que eu refoguei do jeito que a sua mãe ensinou.
      루이자: 그 쪽지는 국가 기밀이니까 말하지 마. 이제 이리 와, 제대로 된 걸 먹어, 빠스떼우는 저녁이 아니야. 밥이랑 콩이랑, 어머님이 가르쳐 주신 대로 볶은 케일이 있어.
 
-116. KAIO: A dona Neide ia ficar orgulhosa. Ela me mandou comer legume, e eu jurei que seria a primeira coisa no prato. Agora é só cumprir.
-     카이우: 네이지 어머니가 자랑스러워하시겠네. 엄마가 채소를 먹으라고 하셔서 접시에 제일 먼저 담겠다고 맹세했거든. 이제 지키기만 하면 돼.
+116. KAIO: Minha mãe ia ficar orgulhosa. Ela me mandou comer legume, e eu jurei que seria a primeira coisa no prato. Agora é só cumprir.
+     카이우: 엄마가 자랑스러워하시겠네. 채소를 먹으라고 하셔서 접시에 제일 먼저 담겠다고 맹세했거든. 이제 지키기만 하면 돼.
 
 ### 장면 9 — 카이우의 아파트, 월요일 23시 (밤늦은 메시지, 다음 화로 이어지는 훅)
 117. TADEU: Kaio, desculpa a hora. Chegou uma mensagem para o telefone de contato que a Helena abriu em nome do seu projeto de água, e eu achei que você precisava ver antes de dormir.

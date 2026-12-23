@@ -1,4 +1,4 @@
-# 2부 7화 — A agência Aurora (오로라 에이전시)
+# 2부 7화 — A agência Aurora (아우로라 에이전시)
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 상파울루 호텔 방, 파울리스타 대로 근처 카페, 아젠시아 아우로라 사무실·스튜디오  · 시점/날짜: 파라 출장 직후, 상파울루 도착 이튿날부터 사흘간
@@ -38,10 +38,10 @@
      엘레나: 아이고, 상파울루잖아요. 자, 잘 들어요. 파라에서 우리는 금 돈이 완데를레이 고메스의 환전소를 거쳐 간다는 걸 봤어요. 하지만 그 뒤 어디로 가는지는 아직 몰라요.
 
 004. KAIO: Eu lembro. A Delegada Simone achou três transferências grandes, todas para a mesma empresa de São Paulo. O nome era Agência Aurora, ou Aurora Produções, uma coisa assim.
-     카이우: 기억합니다. 시모니 형사반장이 큰 이체 세 건을 찾았는데 전부 상파울루의 같은 회사로 갔어요. 이름이 아젠시아 아우로라, 아니면 아우로라 프로덕션스, 그런 거였죠.
+     카이우: 기억합니다. 시모니 경감님이 큰 이체 세 건을 찾았는데 전부 상파울루의 같은 회사로 갔어요. 이름이 아젠시아 아우로라, 아니면 아우로라 프로덕션스, 그런 거였죠.
 
 005. HELENA: Agência Aurora, isso. É uma agência de modelos e de publicidade. O dono se chama Rodrigo Salgado, tem quarenta e cinco anos e, pelo que dizem, fala muito bem. Muito bem mesmo.
-     엘레나: 아젠시아 아우로라, 맞아요. 모델과 광고 에이전시예요. 주인 이름은 로드리구 사우가두, 마흔다섯 살이고 듣기로는 말을 아주 잘해요. 정말 잘한대요.
+     엘레나: 아젠시아 아우로라, 맞아요. 모델과 광고 에이전시예요. 주인 이름은 로드리구 살가두, 마흔다섯 살이고 듣기로는 말을 아주 잘해요. 정말 잘한대요.
 
 006. KAIO: Então eu não vou entrar lá como agente da ABIN, né? Se ele fala bem, vai me fazer mil perguntas e eu preciso de uma história que aguente todas elas.
      카이우: 그럼 ABIN 요원으로 들어가는 건 아니겠죠? 말을 잘하는 사람이라면 질문을 천 개쯤 할 텐데, 전부 버텨 줄 이야기가 필요해요.
@@ -50,7 +50,7 @@
      엘레나: 바로 그거예요. 당신은 카를루스 안드라지, 벨루오리존치 음료 회사의 브랜드 컨설턴트가 돼요. 회사가 큰 캠페인을 하려고 영상을 제작할 에이전시를 찾는 설정이에요.
 
 008. KAIO: Uma empresa de bebidas de Minas. Gostei, chefe, porque assim eu posso falar de pão de queijo e a senhora me ajuda com o sotaque, uai.
-     카이우: 미나스의 음료 회사라. 마음에 들어요, 팀장님. 그러면 치즈빵 얘기도 할 수 있고 팀장님이 제 억양도 봐 주실 수 있잖아요, 우아.
+     카이우: 미나스의 음료 회사라. 마음에 들어요, 팀장님. 그러면 치즈빵 얘기도 할 수 있고 팀장님이 제 억양도 봐 주실 수 있잖아요.
 
 009. HELENA: Não faça graça com o meu sotaque. E não esqueça: um bom disfarce tem que ser simples. Quanto mais coisas você inventa, mais coisas você precisa lembrar. Fale pouco da sua vida e muito do trabalho.
      엘레나: 제 억양으로 농담하지 말아요. 그리고 잊지 마요, 좋은 위장은 단순해야 해요. 지어낼수록 기억할 것이 늘어요. 자기 삶은 적게, 일 이야기는 많이 하세요.
@@ -59,7 +59,7 @@
      카이우: 알겠습니다. 일 이야기는 어차피 그가 듣고 싶어 하는 부분이니까요. 나머지 위장은 타데우가 만드나요?
 
 011. HELENA: Ele já está trabalhando nisso desde ontem à noite. Ligue para ele depois do café da manhã. E Kaio, tome cuidado. Esse trabalho não é como o do Pará, onde o perigo vinha de fora. Aqui o perigo sorri para você.
-     엘레나: 어제 밤부터 하고 있어요. 아침 먹고 전화해 봐요. 그리고 카이우, 조심해요. 이번 일은 위험이 밖에서 오던 파라와 달라요. 여기선 위험이 당신에게 웃어 보여요.
+     엘레나: 어젯밤부터 하고 있어요. 아침 먹고 전화해 봐요. 그리고 카이우, 조심해요. 이번 일은 위험이 밖에서 오던 파라와 달라요. 여기선 위험이 당신에게 웃어 보여요.
 
 012. KAIO: Anotado, chefe. Vou ficar de olho em tudo e em todos, principalmente nos que sorrirem demais.
      카이우: 적어 뒀어요, 팀장님. 모든 것과 모든 사람을 주시할게요, 특히 너무 많이 웃는 사람들을요.
@@ -72,13 +72,13 @@
      네이지: 여보세요, 우리 아들! 밥 먹었니? 꿈에 네가 나와서 이른 시간에 걸었어. 네 꿈을 꾸면 마음이 불안해져서.
 
 015. KAIO: Oi, mãe. Ainda não comi, mas já vou comer. Tá tudo bem, tá? Eu estou em São Paulo a trabalho, nada de mais, só reunião e papel.
-     카이우: 안녕, 엄마. 아직 안 먹었는데 곧 먹을 거야. 다 괜찮아, 응? 일 때문에 상파울루에 있는데 별거 없어, 회의랑 서류뿐이야.
+     카이우: 안녕, 엄마. 아직 안 먹었는데 곧 먹을 거예요. 다 괜찮아요, 응? 일 때문에 상파울루에 있는데 별거 없어요, 회의랑 서류뿐이에요.
 
 016. NEIDE: Reunião e papel, sempre reunião e papel. Seu pai, que Deus o tenha, também dizia isso quando voltava com uma mancha de graxa na camisa. Bom, deixa pra lá. Você viu o jogo ontem?
      네이지: 맨날 회의랑 서류래. 네 아버지도, 하느님이 편히 쉬게 하시길, 셔츠에 기름때를 묻혀 오면서 그렇게 말했지. 아무튼 됐다. 어제 경기 봤니?
 
 017. KAIO: Vi sim, mãe. Vi no hotel, num canal que ficava travando. O Azulão perdeu de dois a um, e o gol da vitória saiu aos quarenta e cinco do segundo tempo. Caraca, foi de doer.
-     카이우: 봤어요, 엄마. 호텔에서 봤는데 채널이 자꾸 끊겼어. 아줄랑이 2대 1로 졌고, 결승골이 후반 45분에 나왔어. 아, 정말 가슴 아팠어.
+     카이우: 봤어요, 엄마. 호텔에서 봤는데 채널이 자꾸 끊겼어요. 아줄랑이 2대 1로 졌고, 결승골이 후반 45분에 나왔어요. 아, 정말 가슴 아팠어요.
 
 018. NEIDE: Aquele goleiro novo não serve para nada, Kaio. Eu falei com a Dona Zuleide, aqui do prédio, e ela concorda comigo. Ele sai da área igual a quem está procurando o ônibus.
      네이지: 그 새 골키퍼는 아무 쓸모가 없어, 카이우. 우리 건물 줄레이지 부인한테도 말했는데 그 사람도 동의하더라. 버스 찾는 사람처럼 골문 밖으로 나온다니까.
@@ -109,10 +109,10 @@
      타데우: 아이고, 카이우, 일찍 왔네요! 알죠? 카를루스 안드라지 준비는 다 끝냈는데 그 전에 진짜 카이우 얘기를 해야 해요. 이름을 검색하는 사람은 생각보다 많은 걸 찾아내요.
 
 027. KAIO: Eu quase não uso rede social, Tadeu. Tenho só uma conta antiga, com foto do Azulão, e uma da turma do colégio, lá na Tijuca. Isso é perigoso?
-     카이우: 전 SNS를 거의 안 해요, 타데우. 아줄랑 사진이 있는 오래된 계정 하나랑 투카 고등학교 동창 모임 계정뿐이에요. 그게 위험해요?
+     카이우: 전 SNS를 거의 안 해요, 타데우. 아줄랑 사진이 있는 오래된 계정 하나랑 치주카 고등학교 동창 모임 계정뿐이에요. 그게 위험해요?
 
 028. TADEU: É perigosíssimo, arretado! Se o Rodrigo achar um carioca torcedor do Tijuca Atlético com a mesma cara do consultor de Belo Horizonte, a história cai em cinco minutos. A gente não apaga a conta, que sumir de repente também chama atenção.
-     타데우: 엄청 위험해요! 로드리구가 벨루오리존치 컨설턴트와 같은 얼굴을 한 투카 아틀레치쿠 팬 카리오카를 찾으면 오 분 만에 이야기가 무너져요. 계정을 지우진 않아요, 갑자기 사라지는 것도 눈에 띄거든요.
+     타데우: 엄청 위험해요! 로드리구가 벨루오리존치 컨설턴트와 같은 얼굴을 한 치주카 아틀레치쿠 팬 카리오카를 찾으면 오 분 만에 이야기가 무너져요. 계정을 지우진 않아요, 갑자기 사라지는 것도 눈에 띄거든요.
 
 029. KAIO: Então o que a gente faz? Eu não quero deixar a conta aberta e também não quero apagar tudo.
      카이우: 그럼 어떻게 해요? 계정을 열어 두고 싶지도 않고 전부 지우고 싶지도 않아요.
@@ -130,10 +130,10 @@
      카이우: 좋네요. 휴대전화는요? 탁자 위에 놓인 제 기기를 보게 될 텐데 아직 진짜 연락처와 기록, 일정표가 들어 있어요.
 
 034. TADEU: Por isso você usa o aparelho de campo. Ele está limpo: aplicativos de uma pessoa comum, uns grupos de família, um jogo de palavras e fotos de comida. Eu coloquei até um cachorro, o Pipoca, caso alguém pergunte.
-     타데우: 그래서 현장용 기기를 써요. 깨끗해요. 평범한 사람의 앱, 가족 단톡방 몇 개, 단어 게임, 음식 사진이 들어 있어요. 누가 물으면 대답하라고 강아지 푸치카도 넣었어요.
+     타데우: 그래서 현장용 기기를 써요. 깨끗해요. 평범한 사람의 앱, 가족 단톡방 몇 개, 단어 게임, 음식 사진이 들어 있어요. 누가 물으면 대답하라고 강아지 피포카도 넣었어요.
 
 035. KAIO: Pipoca. Gostei do nome. E o meu celular de verdade? Eu deixo no hotel ligado, desligado, ou entrego pra alguém?
-     카이우: 푸치카. 이름 마음에 드네요. 진짜 휴대전화는요? 호텔에 켜 두나요, 꺼 두나요, 아니면 누구에게 맡기나요?
+     카이우: 피포카. 이름 마음에 드네요. 진짜 휴대전화는요? 호텔에 켜 두나요, 꺼 두나요, 아니면 누구에게 맡기나요?
 
 036. TADEU: Desligado e dentro do cofre, sem chip e sem Wi-Fi, que o Wi-Fi do hotel também registra o seu aparelho. E nunca ligue o celular de campo na rede da sua casa em Brasília, porque ele deixaria uma ponte entre os dois mundos.
      타데우: 끄고 금고에 넣어요, 유심과 와이파이 없이요. 호텔 와이파이도 기기를 기록하니까요. 그리고 현장용 휴대전화를 브라질리아 집 네트워크에 절대 연결하지 마요, 두 세계를 잇는 다리가 되니까요.
@@ -154,14 +154,14 @@
      카이우: 외웠어요. 오늘 지도에서 사라지는 게 일이라는 걸, 작은 흔적 하나가 작전 전체를 무너뜨릴 수 있다는 걸 배웠어요. 머리 냄새까지 신경 쓸게요.
 
 042. TADEU: Calma, o Pipoca vai viver muito, e o que a gente apaga quando termina é só o perfil falso. Agora bora, vai ao encontro da delegada, que ela já está esperando e é pontual igual a relógio suíço.
-     타데우: 진정해요, 푸치카는 오래 살 거고 끝나면 지우는 건 가짜 프로필뿐이에요. 이제 가요, 경감님이 기다려요. 스위스 시계처럼 정확한 분이거든요.
+     타데우: 진정해요, 피포카는 오래 살 거고 끝나면 지우는 건 가짜 프로필뿐이에요. 이제 가요, 경감님이 기다려요. 스위스 시계처럼 정확한 분이거든요.
 
 ### 장면 4 — 파울리스타 대로 옆 카페, 정오 (연방경찰 연락관과 에이전시 정보를 맞춘다)
 043. SIMONE: Você é o Kaio? Eu sou a Simone Prado. A gente já se falou por telefone, mas pessoalmente é diferente. Sente aí, o café daqui é bom e ninguém presta atenção na gente.
      시모니: 카이우 맞죠? 시모니 프라두예요. 전화로는 얘기했지만 직접 보면 다르네요. 앉아요, 여기 커피 좋고 아무도 우리한테 신경 안 써요.
 
 044. KAIO: Prazer, delegada. Obrigado por vir. A Helena disse que a senhora conhece bem a Agência Aurora e que pode me ajudar a saber onde pisar.
-     카이우: 반갑습니다, 반장님. 와 주셔서 감사해요. 엘레나 팀장님이 반장님이 오로라 에이전시를 잘 아시고 어디를 밟아야 할지 알려 주실 수 있다고 하셨어요.
+     카이우: 반갑습니다, 경감님. 와 주셔서 감사해요. 엘레나 팀장님이 경감님이 아우로라 에이전시를 잘 아시고 어디를 밟아야 할지 알려 주실 수 있다고 하셨어요.
 
 045. SIMONE: Conheço no papel, não na rua. A empresa tem seis anos de vida, paga imposto em dia e não tem processo nenhum. Para mim isso já é estranho: uma agência de moda sem nenhuma briga na Justiça? Isso não existe.
      시모니: 서류로 알지 현장으로는 몰라요. 회사는 6년 됐고 세금을 제때 내고 소송이 하나도 없어요. 저한텐 그게 이상해요. 소송 없는 패션 에이전시라니, 그런 건 없어요.
@@ -173,7 +173,7 @@
      시모니: 바로 그거예요. 이제 좋은 부분이에요. 회사는 매출이 좋은데 거의 모든 돈이 소수의 고객에게서 오고, 그중 둘은 직원도 홈페이지도 없는 껍데기 회사예요. 두 곳 서류는 이미 요청했어요.
 
 048. KAIO: E o dono, o Rodrigo Salgado? A senhora sabe alguma coisa sobre ele?
-     카이우: 그럼 주인인 로드리구 사우가두는요? 그에 대해 아시는 게 있나요?
+     카이우: 그럼 주인인 로드리구 살가두는요? 그에 대해 아시는 게 있나요?
 
 049. SIMONE: Sei que ele nasceu em Campinas, trabalhou dez anos em agência grande e saiu para abrir a própria. Tem um carro importado, mora num apartamento no Itaim e vive em festas. Não tem ficha criminal, mas é muito conhecido nos bares caros da cidade.
      시모니: 캄피나스 출신이고 큰 에이전시에서 10년 일하다 나와 자기 회사를 차렸어요. 수입차가 있고 이타임의 아파트에 살고 파티에 살다시피 해요. 전과는 없지만 시내 비싼 바에서는 아주 유명해요.
@@ -191,14 +191,14 @@
      시모니: 좋아요. 마지막으로, 뭔가 잘못되면 다른 누구보다 먼저 저한테 전화해요. 파울리스타 어디서든 20분 거리이고, 저는 첫 문장에서 경찰이라고 밝히지 않으니까요.
 
 054. KAIO: Combinado. Obrigado, delegada. Agora eu preciso de um terno e de uma boa dose de coragem. A coragem eu levo, o terno eu já estou usando.
-     카이우: 약속했어요. 감사합니다, 반장님. 이제 양복과 용기가 필요해요. 용기는 챙겼고 양복은 이미 입고 있고요.
+     카이우: 약속했어요. 감사합니다, 경감님. 이제 양복과 용기가 필요해요. 용기는 챙겼고 양복은 이미 입고 있고요.
 
 ### 장면 5 — 아젠시아 아우로라 접수대, 오후 (카이우가 커버스토리로 사무실에 들어간다)
 055. PATRÍCIA: Boa tarde! Seja bem-vindo à Aurora. O senhor tem horário marcado?
-     파트리시아: 안녕하세요! 오로라에 오신 것을 환영합니다. 예약하셨나요?
+     파트리시아: 안녕하세요! 아우로라에 오신 것을 환영합니다. 예약하셨나요?
 
 056. KAIO: Boa tarde. Sim, tenho uma reunião às três com o Rodrigo Salgado. Meu nome é Carlos Andrade, da Cervejaria Serra Azul, de Belo Horizonte. Está aqui o meu cartão.
-     카이우: 안녕하세요. 네, 3시에 로드리구 사우가두 씨와 회의가 있어요. 제 이름은 카를루스 안드라지고 벨루오리존치의 세하 아줄 양조장에서 왔어요. 여기 명함입니다.
+     카이우: 안녕하세요. 네, 3시에 로드리구 살가두 씨와 회의가 있어요. 제 이름은 카를루스 안드라지고 벨루오리존치의 세하 아줄 양조장에서 왔어요. 여기 명함입니다.
 
 057. PATRÍCIA: Um momentinho, seu Carlos. Vou avisar o Rodrigo. O senhor aceita um café, uma água ou um suco de maracujá? O suco é feito aqui mesmo, na copa.
      파트리시아: 잠깐만요, 카를루스 씨. 로드리구에게 알릴게요. 커피, 물, 아니면 패션프루트 주스 드시겠어요? 주스는 여기 탕비실에서 직접 만들어요.
@@ -370,7 +370,7 @@
      비앙카: 로드리구가 있는 점심은 냅킨 깔린 회의지, 제가 제안하는 건 회의가 아니에요. 그럼 이렇게 합의해요, 가까운 바에서 딱 한 잔만 하고 미나스가 어떤 곳인지 말해 줘요, 저는 가 본 적이 없거든요. 모르는 곳을 얘기하는 사람이 좋아요, 하룻밤 집을 빌려주는 것 같아서요.
 
 112. KAIO: Que forma bonita de dizer "me convida", mas Minas eu te conto de graça agora, em três frases: tem queijo, tem montanha e tem gente que diz "uai" quando a vida complica. Pronto, você já viajou. O bar é que me preocupa, porque a minha regra de viagem é simples: eu escolho o lugar e o horário, ou o lugar escolhe o homem. E hoje eu estou sem horário.
-     카이우: '나를 초대해 줘요'를 참 예쁘게 말하네요, 하지만 미나스는 지금 공짜로 세 문장에 말해 줄게요, 치즈가 있고 산이 있고 인생이 꼬이면 '우아이' 하는 사람들이 있다. 자, 여행 끝났어요. 걱정은 바예요, 제 출장 원칙은 간단하거든요, 장소와 시간은 제가 고르든가, 아니면 장소가 사람을 고르게 돼요. 그리고 오늘은 시간이 없어요.
+     카이우: '나를 초대해 줘요'를 참 예쁘게 말하네요, 하지만 미나스는 지금 공짜로 세 문장에 말해 줄게요, 치즈가 있고 산이 있고 인생이 꼬이면 '우아이' 하는 사람들이 있다. 자, 여행 끝났어요. 걱정되는 건 바예요, 제 출장 원칙은 간단하거든요, 장소와 시간은 제가 고르든가, 아니면 장소가 사람을 고르게 돼요. 그리고 오늘은 시간이 없어요.
 
 113. BIANCA: Você é mais difícil do que o contrato do último cliente, e eu li aquele contrato inteiro duas vezes. Então vamos pelo caminho curto, uma coisinha de nada: uma foto nossa na vista, eu e você, para o mural de clima da campanha. O Rodrigo adora quando o cliente aparece perto da equipe, diz que dá cara de família. Chega aqui, encosta o ombro, olha para mim.
      비앙카: 지난 고객 계약서보다 당신이 더 어려워요, 그 계약서는 제가 두 번이나 다 읽었는데요. 그럼 가까운 길로 가요, 별거 아니에요. 경치 앞에서 당신과 저, 캠페인 분위기 보드에 올릴 사진 한 장요. 로드리구는 고객이 팀 옆에 나오는 걸 좋아해요, 가족 같은 얼굴이 된다고요. 이리 와서 어깨 대고 저를 봐요.
@@ -382,7 +382,7 @@
      비앙카: 사진을 서류처럼 말하네요, 저는 하루에 쉰 장씩 찍는데요. 그런 생각은 해 본 적 없어요, 그냥 사진이잖아요. 그런데 당신이 말하니 기분이 이상해져요, 로드리구가 제 전화에 깔라고 한 일정 앱이 계속 위치를 켜 두라고 하거든요. 기사가 저를 찾을 수 있게 하는 거라고 해요.
 
 116. KAIO: Para o motorista achar a senhorita, durante o expediente, é uma explicação razoável, e eu quero ser justo com ele. Agora, fora do expediente, às onze da noite, no domingo, a mesma explicação deixa de ser serviço e passa a ser vigilância. Quem acompanha a vida da equipe por um ponto no mapa não está cuidando, está segurando uma coleira com fita de seda.
-     카이우: 기사가 아가씨를 찾으려고라니, 근무 시간엔 합리적인 설명이고 로드리구에게 공정하고 싶어요. 하지만 근무 시간 밖, 밤 11시나 일요일에 같은 설명은 업무가 아니라 감시가 돼요. 팀의 삶을 지도 위 점 하나로 지켜보는 사람은 돌보는 게 아니라 비단 리본 달린 목줄을 쥐고 있는 거예요.
+     카이우: 기사가 아가씨를 찾게 하려는 거라니, 근무 시간엔 합리적인 설명이고 로드리구에게 공정하고 싶어요. 하지만 근무 시간 밖, 밤 11시나 일요일에 같은 설명은 업무가 아니라 감시가 돼요. 팀의 삶을 지도 위 점 하나로 지켜보는 사람은 돌보는 게 아니라 비단 리본 달린 목줄을 쥐고 있는 거예요.
 
 117. BIANCA: Cuidado com essa palavra, Carlos. Aqui as paredes escutam, e o Rodrigo não é um homem mau, ele só gosta de ter tudo sob controle. Ele me escreveu agora, olha: "Já subiu com ele? Não deixa ele sair sem marcar jantar." Dez minutos de conversa e ele já cobra resultado, como se eu fosse um relatório de vendas.
      비앙카: 그 단어 조심해요, 카를루스. 여기 벽은 들어요, 그리고 로드리구는 나쁜 사람이 아니에요, 그냥 모든 걸 통제하는 걸 좋아할 뿐이에요. 방금 문자가 왔어요, 봐요. "같이 올라갔어? 저녁 약속 잡기 전엔 못 가게 해." 대화 10분 만에 결과를 요구하네요, 제가 영업 보고서라도 되는 것처럼요.
@@ -397,7 +397,7 @@
      카이우: 호기심은 좋은 신호예요, 동시에 로드리구가 눈치채면 가장 먼저 당신에게 불리하게 쓸 거예요. 그러니 이 호기심을 업무 얘기로 다뤄요. 오늘 할 5분짜리 연습을 공짜로 줄게요, 휴대전화를 열어서 어떤 앱들이 당신이 어디서 자는지 아는지 살펴봐요.
 
 121. BIANCA: Que aula esquisita, e eu estou adorando. Você fala como quem faz auditoria na vida dos outros, sabe? Eu conto tudo ao Rodrigo mesmo, então para que esconder? Já passei três anos mostrando ao mundo cada vestido, cada café, cada cidade. A minha vida é uma vitrine.
-     비앙카: 이상한 수업인데 재미있네요. 남의 인생을 감사하는 사람처럼 말해요, 아세요? 어차피 로드리구에게 다 말하는데 뭘 숨겨요? 3년 동안 드레스, 커피, 도시까지 전부 세상에 보여 줬는걸요. 제 삶은 쇼윈도예요.
+     비앙카: 이상한 수업인데 재미있네요. 남의 인생을 회계 감사하는 사람처럼 말해요, 아세요? 어차피 로드리구에게 다 말하는데 뭘 숨겨요? 3년 동안 드레스, 커피, 도시까지 전부 세상에 보여 줬는걸요. 제 삶은 쇼윈도예요.
 
 122. KAIO: Vitrine tem vidro, e quem decide o que fica atrás do vidro é a dona da loja. Não é para você esconder, é para você escolher. Regra de três perguntas antes de qualquer foto ou localização: quem vai ver, o que isso revela de mim e o que isso liga com o quê. Se uma foto da sua varanda liga com o seu endereço, e o seu endereço liga com a sua agenda, alguém monta o seu dia sem nunca ter te encontrado.
      카이우: 쇼윈도엔 유리가 있고, 유리 뒤에 뭘 둘지는 가게 주인이 정해요. 숨기라는 게 아니라 고르라는 거예요. 사진이나 위치를 올리기 전에 세 가지 질문을 해요, 누가 보나, 이게 나에 대해 뭘 드러내나, 이게 무엇과 무엇을 이어 주나. 베란다 사진이 주소와 이어지고 주소가 일정과 이어지면, 만난 적도 없는 사람이 당신의 하루를 짜 맞춰요.
@@ -507,7 +507,7 @@
      엘레나: 끊기 전에, 카이우. 지금 업무용 휴대전화로 메시지가 하나 도착했어요. 패널에서 보고 있어요. 모르는 상파울루 번호이고 내용은 이것뿐이에요. 혼자서 당신과 얘기해야 해요.
 
 157. KAIO: Um número desconhecido que conhece esse celular de trabalho. Só quem viu o meu cartão sabe esse número. Ou seja, quem escreveu estava no escritório hoje.
-     카이우: 이 업무용 번호를 아는 모르는 번호라니. 제 명함을 본 사람만 아는 번호예요. 그러니까 쓴 사람은 오늘 사무실에 있었던 거죠.
+     카이우: 모르는 번호가 이 업무용 번호를 알고 있다니. 제 명함을 본 사람만 아는 번호예요. 그러니까 쓴 사람은 오늘 사무실에 있었던 거죠.
 
 158. TADEU: Eu rastreio a origem em dois minutos. Calma, não responde ainda. Pode ser a Bianca, pode ser o Rodrigo testando, ou pode ser outra pessoa que a gente nem conhece.
      타데우: 2분이면 발신지를 추적해요. 진정해요, 아직 답장하지 마요. 비앙카일 수도, 로드리구가 시험하는 걸 수도, 우리가 모르는 다른 사람일 수도 있어요.

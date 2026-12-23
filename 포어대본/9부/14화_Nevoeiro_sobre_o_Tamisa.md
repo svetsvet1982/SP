@@ -31,7 +31,7 @@
      매기: 좋은 아침이에요, 카이우, 런던에 온 걸 환영해요. 여섯 시부터 여기 있었고, 밤새 비행한 거 알아요. 커피를 가져왔는데 영국 커피라서, 미리 사과할게요.
 
 002. KAIO: Bom dia, Maggie, e obrigado, de verdade. Seu português está melhorando a cada vez que a gente se vê, só que dessa vez você falou uma frase inteira sem pedir ajuda ao celular, e eu quero aplaudir.
-     카이우: 안녕하세요, 매기, 정말 고마워요. 만날 때마다 포르투갈어가 느는데, 이번엔 휴대폰 도움 없이 문장 하나를 통째로 말하셨네요, 박수 드리고 싶어요.
+     카이우: 안녕하세요, 매기, 정말 고마워요. 만날 때마다 포르투갈어가 느는데, 이번엔 휴대폰 도움 없이 문장 하나를 통째로 말했네요, 박수 치고 싶어요.
 
 003. MAGGIE: Eu estudo todas as noites com um aplicativo, mas o aplicativo ensina a falar com garçom, não com agente. Eu sei dizer "a conta, por favor" muito bem, e "quero um pão de queijo", mas não sei dizer "estamos sendo seguidos".
      매기: 매일 밤 앱으로 공부하는데, 앱은 웨이터와 말하는 법을 가르치지 요원과 말하는 법은 안 가르쳐요. "계산서 주세요"랑 "빵 지 케이주 주세요"는 아주 잘하는데, "미행당하고 있어요"는 말할 줄 몰라요.
@@ -43,7 +43,7 @@
      매기: [영어로] 아직 몰라요, 하지만 당신의 직감은 좋고 저는 뭔가 느끼는 사람 말은 항상 들어요. 제 옆에서 걷고, 뒤돌아보지 말고, 작은 가방은 제가 들게요. 회색 코트를 입은 남자가 제가 도착한 뒤로 같은 신문 면을 읽고 있어요.
 
 006. KAIO: Um homem de casaco cinza lendo o mesmo jornal faz quarenta minutos. Isso é preguiça de leitor ou é trabalho de vigia, e eu não gosto de nenhuma das duas respostas.
-     카이우: 회색 코트의 남자가 사십 분째 같은 신문을 읽고 있다. 게으른 독자거나 감시꾼인데, 어느 쪽이든 마음에 안 드네요.
+     카이우: 회색 코트의 남자가 사십 분째 같은 신문을 읽고 있다니. 게으른 독자거나 감시꾼인데, 어느 쪽이든 마음에 안 드네요.
 
 007. MAGGIE: Calma, eu uso o carro do serviço com um motorista de confiança, e vamos sair pela porta lateral, não pela principal. Em Londres, a porta principal é sempre a porta de quem quer ser visto.
      매기: 진정해요, 정보기관 차량과 믿을 수 있는 운전기사를 쓰고, 정문 말고 옆문으로 나갈 거예요. 런던에서 정문은 늘 보이고 싶은 사람이 쓰는 문이에요.
@@ -83,7 +83,7 @@
      카이우: 천천히 읽을게요. "새 지원 거점, 데포지투, 사카두라 카브라우 거리 7번지, 산투 크리스투, 금요일 밤 열 시, 새 정보원 자료 인계, 극도로 긴급, 믿을 만한 사람을 보내 주기 바람."
 
 019. MAGGIE: [em inglês] That is word for word what you described in your first message to me, with one exception. Look at the first noun. You told me there were five versions of that word, and I want you to tell me which one you are seeing.
-     매기: [영어로] 처음 보낸 메시지에서 설명한 것과 한 글자도 다르지 않아요, 한 가지만 빼고요. 첫 번째 명사를 보세요. 그 단어에 다섯 가지 버전이 있다고 했는데, 지금 어느 것이 보이는지 말해 줘요.
+     매기: [영어로] 처음 보낸 메시지에서 설명한 것과 한 단어도 다르지 않아요, 한 가지만 빼고요. 첫 번째 명사를 보세요. 그 단어에 다섯 가지 버전이 있다고 했는데, 지금 어느 것이 보이는지 말해 줘요.
 
 020. KAIO: Depósito. Eu estou vendo a palavra "depósito", Maggie, e eu preferia estar vendo "galpão", "armazém", "barracão" ou "pavilhão", até "pavilhão", que é a minha. Qualquer uma, menos essa.
      카이우: 데포지투. "데포지투"가 보여요, 매기. 차라리 "갈파웅", "아르마젱", "바하카웅", "파빌리오웅"이 보였으면, 내 것인 "파빌리오웅"이라도 좋았을 거예요. 이것만 아니면 돼요.
@@ -140,7 +140,7 @@
 037. KAIO: A senhora está certa, mas a palavra do fragmento é "depósito", então a dúvida está na pontuação, e não no vocabulário. Doutor Fausto recebeu "galpão", e o seu Orestes recebeu "depósito", e eu detesto ter dito isso em voz alta.
      카이우: 맞습니다, 하지만 조각의 단어가 "데포지투"니까 의문은 어휘가 아니라 구두점에 있어요. 파우스투 박사가 "갈파웅", 오레스치스 선배님이 "데포지투"를 받았는데, 이걸 소리 내어 말한 게 정말 싫습니다.
 
-038. HELENA: Eu também detesto, Kaio, e eu estou aqui com o doutor Fausto batendo na minha porta pedindo notícias da sua viagem. Eu não vou bater o martelo em ninguém com base em meia pista, e você também não vai. Entendido?
+038. HELENA: Eu também detesto, Kaio, e eu estou aqui com o doutor Fausto batendo na minha porta pedindo notícias da sua viagem. Eu não vou bater o martelo sobre ninguém com base em meia pista, e você também não vai. Entendido?
      엘레나: 나도 싫어요, 카이우. 지금 파우스투 박사가 문을 두드리며 당신 출장 소식을 묻고 있어요. 반쪽짜리 단서로 아무도 확정하지 않을 거고, 당신도 그러면 안 돼요. 알겠어요?
 
 039. KAIO: Entendido, dona Helena. Eu só peço que a senhora não conte nada ao seu Orestes, nem de brincadeira, enquanto a gente não tiver a prova inteira. Se eu estiver errado, eu quero poder olhar na cara dele depois.
@@ -155,7 +155,7 @@
      카이우: 반대편 이론은 알아요. 많이 미행당해 봐서 알아채는 법은 배웠어요. 하지만 누굴 따라가 본 건 적고, 늘 뒤에 큰 팀이 있었지 두 사람과 커피 한 잔은 아니었어요.
 
 042. MAGGIE: Por isso a nossa equipe é maior do que parece. O Simon está na rua desde as sete, a Priya sai do escritório agora com a câmera, e eu tenho dois carros na região. A regra número um é: ninguém segue sozinho. Quem segue sozinho acaba virando o seguido.
-     매기: 그래서 우리 팀은 보이는 것보다 커요. 사이먼은 7시부터 거리에 있고 프리야는 지금 카메라를 들고 사무실에서 나오고, 이 일대에 차 두 대가 있어요. 첫 번째 규칙은 아무도 혼자 따라가지 않는다는 거예요. 혼자 따라가는 사람은 결국 따라가진 사람이 돼요.
+     매기: 그래서 우리 팀은 보이는 것보다 커요. 사이먼은 7시부터 거리에 있고 프리야는 지금 카메라를 들고 사무실에서 나오고, 이 일대에 차 두 대가 있어요. 첫 번째 규칙은 아무도 혼자 따라가지 않는다는 거예요. 혼자 따라가는 사람은 결국 미행당하는 사람이 돼요.
 
 043. KAIO: Eu me lembro de que a técnica clássica é revezar. O primeiro fica uns dez metros atrás, o segundo do outro lado da rua, o terceiro uma quadra à frente, e a cada esquina eles trocam de posição.
      카이우: 고전적인 기법이 교대인 건 기억나요. 첫 번째가 10미터 뒤, 두 번째가 길 건너편, 세 번째가 한 블록 앞에 있고 모퉁이마다 위치를 바꾸죠.
@@ -172,7 +172,7 @@
 047. KAIO: Então o meu papel é ser a isca, andando devagar e dando a ele motivo para me acompanhar, enquanto a equipe fecha o círculo atrás dele. Eu detesto ser isca, mas reconheço que é a função mais barata e mais eficaz.
      카이우: 그럼 제 역할은 미끼예요. 천천히 걸으며 그가 따라올 이유를 주고, 팀이 그 뒤로 원을 좁히는 거죠. 미끼는 싫지만 가장 싸고 효과적인 역할이라는 건 인정해요.
 
-048. MAGGIE: Dois cuidados, Kaio. Primeiro, você nunca olha para ele nem para a equipe. Segundo, se ele se aproximar mais do que cinco metros, você pára numa vitrine, e eu digo a palavra "chá". Quem ouve "chá" entra em câmera lenta.
+048. MAGGIE: Dois cuidados, Kaio. Primeiro, você nunca olha para ele nem para a equipe. Segundo, se ele se aproximar mais do que cinco metros, você para numa vitrine, e eu digo a palavra "chá". Quem ouve "chá" entra em câmera lenta.
      매기: 카이우, 두 가지 조심이에요. 첫째, 그에게도 팀에게도 절대 눈길을 주지 않아요. 둘째, 그가 5미터 안으로 들어오면 진열창 앞에 서고 제가 "차"라고 말해요. "차"를 들으면 슬로 모션으로 움직여요.
 
 049. KAIO: "Chá", entendido. E se ele perceber que a gente percebeu? A minha preocupação é um sujeito desse nível sacar que virou alvo e sumir, levando a pista inteira consigo.
@@ -215,7 +215,7 @@
      카이우: 알겠어요. 가세요, 저는 다음 열차를 기다릴게요. 그가 저를 따라오면 약속한 신호인 짧은 기침으로 알리고, 당신을 따라가면 프리야가 이어폰으로 알려 줄 거예요.
 
 061. MAGGIE: Chá. Atenção, Kaio, chá. Ele está olhando para o seu lado agora, e eu quero que você pare naquela vitrine de relógios, e fique tempo suficiente para a Priya ver o rosto dele de frente, e fotografar sem ele perceber.
-     매기: 차. 조심해요, 카이우, 차예요. 그가 지금 당신 쪽을 보고 있으니 저 시계 진열창 앞에 멈추고 프리야가 그의 정면 얼굴을 눈치채이지 않고 찍을 시간 동안 있어 주세요.
+     매기: 차. 조심해요, 카이우, 차예요. 그가 지금 당신 쪽을 보고 있으니 저 시계 진열창 앞에 멈추고 프리야가 그의 정면 얼굴을 눈치채지 못하게 찍을 시간 동안 있어 주세요.
 
 062. KAIO: Parei na vitrine, e o relógio mais barato custa o meu salário de uma semana. Ele está uns dez passos atrás, tirando o celular do bolso e olhando para a tela sem mexer o dedo. Isso é um cara esperando uma ordem.
      카이우: 진열창 앞에 섰어요, 가장 싼 시계가 제 일주일 월급이에요. 그가 열 걸음쯤 뒤에서 주머니에서 휴대전화를 꺼내 손가락도 안 움직이고 화면만 봐요. 지시를 기다리는 사람이에요.
@@ -227,7 +227,7 @@
      카이우: 막판에 열차에 타서 문이 그의 코앞에서 닫혔어요. 신문을 든 채 플랫폼에 남은 표정을 저도 찍고 싶었어요. 방금 코트 주머니에서 낡은 전화기를 꺼냈어요.
 
 065. PRIYA: [em inglês] Ele fez uma ligação curta, de menos de quinze segundos, para um número com prefixo brasileiro. Não falou nada, só ouviu e disse uma palavra. O Simon está atrás dele e está chegando ao rio com ele, e eu estou com a foto, nítida.
-     프리야: [영어로] 15초가 안 되는 짧은 통화를 브라질 국번 번호로 했어요. 말은 안 하고 듣다가 한 단어만 말했어요. 사이먼이 뒤따라 그와 함께 강에 도착하는 중이고 저는 선명한 사진을 갖고 있어요.
+     프리야: [영어로] 15초가 안 되는 짧은 통화를 브라질 국가번호 번호로 했어요. 말은 안 하고 듣다가 한 단어만 말했어요. 사이먼이 뒤따라 그와 함께 강에 도착하는 중이고 저는 선명한 사진을 갖고 있어요.
 
 066. MAGGIE: Muito bem, a foto vai para o Tadeu ainda hoje, junto com o número que ele discou. Hoje a gente não prende ninguém, a gente só aprende o endereço da mão que dá as ordens a ele, e isso vale mais do que uma prisão apressada.
      매기: 좋아요, 사진은 그가 건 번호와 함께 오늘 안에 타데우에게 가요. 오늘은 아무도 체포하지 않고 그에게 지시하는 손의 주소만 알아내요, 그게 성급한 체포보다 값져요.
@@ -237,19 +237,19 @@
      매기: 이 펍은 오래됐지만 피시 앤 칩스가 맛있고 주인이 왼쪽 귀가 안 들려요, 비밀 얘기하려는 사람들이 앉는 쪽이죠. 여기서 편하게 얘기하고 나서 자료실로 들어가요.
 
 068. KAIO: Caraca, o cheiro de fritura inglesa, de cerveja e de chuva molhada é um perfume que eu nunca vou entender, mas gosto. Aliás, tem um jogo passando na televisão, e eu juro que aquele goleiro é brasileiro.
-     카이우: 캬, 영국식 튀김 냄새와 맥주와 젖은 비 냄새라니, 영영 이해 못 할 향수인데 좋아요. 그런데 TV에서 경기가 나오는데 저 골키퍼 브라질 사람이 확실해요.
+     카이우: 캬, 영국식 튀김 냄새와 맥주와 비에 젖은 거리 냄새라니, 영영 이해 못 할 향수인데 좋아요. 그런데 TV에서 경기가 나오는데 저 골키퍼 브라질 사람이 확실해요.
 
 069. MAGGIE: É brasileiro, sim, e é o único motivo pelo qual eu gosto desse time. Eu torço pelo clube do meu bairro, no norte da cidade, e eu sou pé-frio: toda vez que eu vou ao estádio, o time perde, e o dono do clube já me pediu pra ficar em casa.
-     매기: 브라질 사람 맞고 제가 그 팀을 좋아하는 유일한 이유예요. 저는 북쪽 동네 클럽을 응원하는데 저는 응원하면 지는 사람이에요. 경기장에 갈 때마다 지고, 구단주가 집에 있어 달라고 부탁한 적도 있어요.
+     매기: 브라질 사람 맞고 제가 그 팀을 좋아하는 유일한 이유예요. 저는 북쪽 동네 클럽을 응원하는데 징크스가 있는 사람이에요. 경기장에 갈 때마다 지고, 구단주가 집에 있어 달라고 부탁한 적도 있어요.
 
 070. KAIO: Hahaha, então a gente tem algo em comum. O meu pai dizia que eu era pé-frio de nascença, porque a primeira vez que ele me levou ao Maracanã, eu tinha cinco anos e o Azulão perdeu de cinco a zero. E eu não chorei, minha mãe que chorou.
-     카이우: 하하하, 그럼 공통점이 있네요. 아버지는 제가 타고난 응원하면 지는 사람이라고 하셨어요. 처음 마라카낭에 데려가셨을 때 다섯 살이었는데 아주랑이 오 대 영으로 졌거든요. 저는 안 울었고 엄마가 우셨죠.
+     카이우: 하하하, 그럼 공통점이 있네요. 아버지는 제가 타고난 징크스 덩어리라고 하셨어요. 처음 마라카낭에 데려가셨을 때 다섯 살이었는데 아줄랑이 오 대 영으로 졌거든요. 저는 안 울었고 엄마가 우셨죠.
 
 071. MAGGIE: No meu clube, o torcedor mais velho tem oitenta e dois anos, e ele diz que o time vai ganhar o campeonato todo ano desde mil novecentos e setenta. Ele nunca viu isso, mas ele nunca jogou a toalha. Eu admiro essa fé, que é quase religiosa.
      매기: 우리 클럽 최고령 팬은 여든두 살인데 1970년부터 매년 우승할 거라고 말해요. 한 번도 본 적 없지만 포기한 적이 없어요. 거의 종교 같은 그 믿음이 존경스러워요.
 
 072. KAIO: A minha mãe é igual, só que a religião dela tem hora marcada, domingo de manhã na missa, e domingo à tarde no estádio, pelo rádio. Ela diz que Deus cuida do Azulão, mas que o árbitro é um problema de outro departamento.
-     카이우: 우리 엄마도 똑같은데 엄마의 종교는 시간이 정해져 있어요. 일요일 아침엔 미사, 일요일 오후엔 라디오로 경기장이요. 하느님이 아주랑을 돌보시지만 심판은 다른 부서 문제라고 하세요.
+     카이우: 우리 엄마도 똑같은데 엄마의 종교는 시간이 정해져 있어요. 일요일 아침엔 미사, 일요일 오후엔 라디오로 경기장이요. 하느님이 아줄랑을 돌보시지만 심판은 다른 부서 문제라고 하세요.
 
 073. MAGGIE: Eu gosto da sua mãe sem conhecer. Mas olha, eu preciso confessar: eu também tenho um problema de saber demais sobre as pessoas. Quando eu escuto o vendedor de jornal falar, eu já imagino em qual agência ele trabalha.
      매기: 만난 적도 없는데 어머님이 좋아요. 그런데 고백할 게 있어요, 저도 사람들에 대해 너무 많이 아는 문제가 있어요. 신문 가판대 주인이 말하는 걸 들으면 어느 기관에서 일하는지부터 상상해요.
@@ -260,7 +260,7 @@
 075. MAGGIE: [em inglês] I like her already. In England we have a saying that it never rains but it pours, and today, with our grey-coated friend, it started to pour. Tell me, how do you say "pour" in Portuguese, when it is about rain?
      매기: [영어로] 벌써 마음에 들어요. 영국에는 비가 오면 쏟아붓는다는 속담이 있는데 오늘 회색 코트 친구 덕에 쏟아지기 시작했어요. 비에 대해 "쏟아지다"를 포르투갈어로 뭐라고 해요?
 
-076. KAIO: A gente diz "chover canivete", que é chover canivete, quando a chuva cai tão forte que parece que são facas. Ou "chover a cântaros", mais elegante. Mas no Rio, quando chove, a gente só diz "caiu o céu" e fecha a loja.
+076. KAIO: A gente diz "chover canivete" quando a chuva cai tão forte que parece que são facas. Ou "chover a cântaros", mais elegante. Mas no Rio, quando chove, a gente só diz "caiu o céu" e fecha a loja.
      카이우: "chover canivete"라고 해요, 비가 칼날처럼 세게 내릴 때요. 더 우아하게는 "chover a cântaros"고요. 그런데 리우에서는 비가 오면 그냥 "하늘이 무너졌다"고 하고 가게 문을 닫아요.
 
 077. MAGGIE: Eu gosto: "caiu o céu". Eu vou usar na próxima reunião com o meu chefe. Agora come o peixe antes que esfrie, porque daqui a uma hora a gente entra num prédio sem janelas e sem comida.
@@ -300,7 +300,7 @@
 088. KAIO: Foi dito na sala, em voz alta, pra todo mundo. Mas o curioso é que essa frase eu já escutei antes, muitas vezes, em dias de prova de campo, em jantares, em corredor. Ela é de uma pessoa só, e todo mundo da casa já ouviu essa pessoa falar.
      카이우: 방에서 모두에게 소리 내어 말해졌어요. 그런데 이상한 건 그 문장을 전에도 현장 시험 날, 저녁 식사 자리, 복도에서 여러 번 들었다는 거예요. 한 사람의 것이고, 건물 사람들은 다 그 사람이 말하는 걸 들었어요.
 
-089. MAGGIE: Então a frase não prova nada sozinha, porque alguém poderia copiar a piada pra incriminar essa pessoa. Quem quer pagar o pato por outra pessoa, ou quem quer jogar a culpa em alguém, usa exatamente esse tipo de assinatura.
+089. MAGGIE: Então a frase não prova nada sozinha, porque alguém poderia copiar a piada pra incriminar essa pessoa. Quem quer fazer outra pessoa pagar o pato, ou quem quer jogar a culpa em alguém, usa exatamente esse tipo de assinatura.
      매기: 그럼 문장 하나로는 아무것도 증명 못 해요, 누가 그 농담을 베껴 그 사람을 몰아넣을 수도 있으니까요. 남의 죄를 뒤집어쓰게 하거나 누군가에게 죄를 씌우려는 사람이 딱 그런 서명을 써요.
 
 090. KAIO: Você tem razão, e eu preciso me agarrar a isso. Talvez seja uma armadilha dentro da nossa armadilha, com alguém querendo que a gente ache o dono da piada. Mas se não for, Maggie, o dono da piada é a pessoa que me recrutou.
@@ -322,7 +322,7 @@
 095. HELENA: Então eu preciso fazer uma pergunta desconfortável, e você me desculpe. Há quem, na ABIN, possa ter ouvido essa assinatura e usado pra incriminar um colega? Isso me parece possível, mas pouco provável.
      엘레나: 그럼 불편한 질문을 하나 할게요, 미안해요. ABIN에서 그 서명을 들은 누군가가 동료를 몰아넣으려고 썼을 가능성이 있나요? 가능은 하지만 가능성이 낮아 보여요.
 
-096. KAIO: Possível sim, provável não, a senhora tem razão. Só que, se a gente fosse virar a mesa, e fosse o próprio Terra Nova fabricando essa pista pra nos fazer perseguir um inocente, a gente cairia direitinho no jogo deles.
+096. KAIO: Possível sim, provável não, a senhora tem razão. Só que, se a gente fosse virar a mesa, e fosse a própria Terra Nova fabricando essa pista pra nos fazer perseguir um inocente, a gente cairia direitinho no jogo deles.
      카이우: 가능은 하고 가능성은 낮아요, 맞습니다. 그런데 우리가 판을 뒤집으려는데 테라 노바가 무고한 사람을 쫓게 만들려고 이 단서를 조작한 거라면, 우리는 그들의 게임에 딱 걸려드는 거예요.
 
 097. HELENA: Exato, e é por isso que eu não aceito nenhuma conclusão ainda. A diretoria quer um nome até segunda-feira, e eu não vou entregar um nome com base numa piada. Se eu entregar o nome errado, o verdadeiro dorme tranquilo.
@@ -332,7 +332,7 @@
      카이우: 파우스투 박사 얘기가 나왔으니 말인데, 제 출장을 이미 의심하나요? 제가 자기 모르게 런던에 있는 걸 알면 도망친다고 생각하고 제일 먼저 여권을 요구할 거예요.
 
 099. HELENA: Ele me perguntou à queima-roupa, hoje de manhã, no elevador, se você tinha viajado. Eu respondi que você estava numa reunião técnica de rotina, e ele fez aquela cara de quem guarda a resposta pra depois, sem acreditar nem desmentir.
-     엘레나: 오늘 아침 엘리베이터에서 느닷없이 당신이 출장 갔느냐고 물었어요. 일상 기술 회의에 있다고 답했더니 믿지도 반박하지도 않고 대답을 나중으로 넣어 두는 표정을 짓더군요.
+     엘레나: 오늘 아침 엘리베이터에서 느닷없이 당신이 출장 갔느냐고 물었어요. 일상 기술 회의에 있다고 답했더니 믿지도 반박하지도 않고 대답을 나중으로 미뤄 두는 표정을 짓더군요.
 
 100. KAIO: Então a história de cobertura aguenta uns dois dias, no máximo. Depois disso, se ele pedir a lista de voos, cai tudo, e eu não vou conseguir explicar que fui a Londres por causa de uma piada sem pé nem cabeça sobre erro de digitação.
      카이우: 그럼 커버스토리는 길어야 이틀 버티겠네요. 그 뒤에 항공편 명단을 요구하면 다 무너지고, 오타에 관한 앞뒤 안 맞는 농담 때문에 런던에 갔다고는 설명 못 해요.
@@ -340,11 +340,11 @@
 101. HELENA: Se a coisa apertar, eu seguro o Fausto por mais um dia dizendo que a investigação é minha, não dele. Mas eu não vou tirar o time de campo agora, Kaio, nem por pressão da diretoria, nem pelo medo de errar.
      엘레나: 일이 조여 오면 이 조사는 내 것이지 그의 것이 아니라고 하며 하루 더 파우스투를 붙들어 둘게요. 하지만 지금 발을 빼지는 않을 거예요, 카이우, 국장단의 압박에도, 실수가 두려워도요.
 
-102. KAIO: A senhora é a única pessoa nesta casa que eu confio de olhos fechados, e eu falo isso sem bajulação. Eu vou quebrar a cabeça esta noite pensando em como abordar o assunto, e amanhã a senhora vai ter um plano em cima da mesa.
+102. KAIO: A senhora é a única pessoa nesta casa em quem eu confio de olhos fechados, e eu falo isso sem bajulação. Eu vou quebrar a cabeça esta noite pensando em como abordar o assunto, e amanhã a senhora vai ter um plano em cima da mesa.
      카이우: 팀장님은 이 건물에서 제가 눈 감고 믿는 유일한 분이에요, 아부 아니고요. 오늘 밤 접근 방법을 두고 골머리를 앓을 거고, 내일이면 책상 위에 계획이 올라갈 겁니다.
 
 103. HELENA: Eu aceito o elogio, mas não vou deixar ele subir à minha cabeça. Pense bem, durma pouco e coma alguma coisa que não seja pão com café. Eu estou falando como chefe e como mãe de dois adolescentes, uai.
-     엘레나: 칭찬은 받지만 우쭐하지는 않을게요. 잘 생각하고, 조금 자고, 빵에 커피가 아닌 걸 먹어요. 상사로서, 그리고 십 대 둘의 엄마로서 하는 말이에요, 우아이.
+     엘레나: 칭찬은 받지만 우쭐하지는 않을게요. 잘 생각하고, 조금 자고, 빵에 커피가 아닌 걸 먹어요. 상사로서, 그리고 십 대 둘의 엄마로서 하는 말이에요, 거참.
 
 104. KAIO: Eu tenho um jeito de ter certeza sem acusar ninguém, mas depende de uma conversa a sós. Uma conversa no estilo do meu antigo professor, aquela que parece papo de padaria e que a pessoa só percebe mais tarde que respondeu à pergunta.
      카이우: 아무도 고발하지 않고 확신하는 방법이 있는데 일대일 대화에 달렸어요. 제 옛 교관 스타일로, 빵집 수다처럼 보이지만 나중에야 상대가 질문에 대답했다는 걸 깨닫는 대화요.
@@ -403,7 +403,7 @@
 
 ### 장면 10 — 호텔 방, 목요일 자정 (타데우의 메시지와 카이우의 결심)
 122. TADEU: Kaio, desculpa te acordar. Quer dizer, eu sei que você nem deitou, a luz do seu quarto tem sensor, visse? Eu preciso te contar uma coisa que eu achei enquanto vasculhava as câmeras do estacionamento daqui da casa.
-     타데우: 카이우, 깨워서 미안해. 아니, 너 눕지도 않은 거 알아, 네 방 불에 센서가 있거든, 알지? 여기 건물 주차장 카메라를 뒤지다가 찾은 걸 말해야 해.
+     타데우: 카이우, 깨워서 미안해. 아니, 너 눕지도 않은 거 알아, 네 방 조명에 센서가 있거든, 알지? 여기 건물 주차장 카메라를 뒤지다가 찾은 걸 말해야 해.
 
 123. KAIO: Fala, Tadeu. E não me diz que é uma coisa boa, porque eu hoje não acredito em coisa boa. Se for má notícia, eu agradeço pelo menos a pontualidade.
      카이우: 말해, 타데우. 그리고 좋은 일이라고는 하지 마, 오늘은 좋은 일은 안 믿으니까. 나쁜 소식이면 적어도 시간 맞춰 와 준 건 고맙고.
@@ -429,18 +429,18 @@
 130. TADEU: Isso é arretado e é triste ao mesmo tempo. Eu vou preparar o equipamento de gravação e um plano B, e eu vou ficar do lado de fora do lugar, numa van disfarçada de entregador de gás, que é um clássico que nunca falha.
      타데우: 대단하면서 슬프네. 녹음 장비와 플랜 B를 준비하고, 장소 바깥에서 가스 배달부로 위장한 밴에 있을게, 절대 실패 안 하는 고전이지.
 
-131. KAIO: Entregador de gás é bom, só cuida pra não entregar gás de verdade e explodir a Tijuca. Agora vai dormir, que eu vou tentar também. E, Tadeu, obrigado por não ter meter o bedelho onde não devia, e por ter falado só o que precisava.
-     카이우: 가스 배달부 좋아, 진짜 가스 배달해서 투카를 날려 버리지만 마. 이제 자, 나도 자 볼게. 그리고 타데우, 끼어들면 안 될 데 끼어들지 않고 필요한 말만 해 줘서 고마워.
+131. KAIO: Entregador de gás é bom, só cuida pra não entregar gás de verdade e explodir a Tijuca. Agora vai dormir, que eu vou tentar também. E, Tadeu, obrigado por não ter metido o bedelho onde não devia, e por ter falado só o que precisava.
+     카이우: 가스 배달부 좋아, 진짜 가스 배달해서 치주카를 날려 버리지만 마. 이제 자, 나도 자 볼게. 그리고 타데우, 끼어들면 안 될 데 끼어들지 않고 필요한 말만 해 줘서 고마워.
 
 132. MAGGIE: [em inglês] I heard the end of that, Kaio. Your door was ajar and I am a terrible neighbour. I just wanted to say that the conversation on Saturday should be somewhere warm, with food and not a single microphone visible. People confess to soup, not to walls.
      매기: [영어로] 끝부분 들었어요, 카이우. 문이 열려 있었고 저는 형편없는 이웃이에요. 토요일 대화는 따뜻하고 음식이 있고 마이크가 하나도 안 보이는 곳이어야 한다는 말을 하고 싶었어요. 사람들은 벽 말고 수프에 자백해요.
 
 133. KAIO: Eu conheço o lugar perfeito. Uma cantina na Tijuca onde ele já foi comigo no meu aniversário de recrutamento, com a toalha xadrez e o garçom que sabe tudo da vida dele. Ele vai se sentir em casa, e isso, Maggie, é o que me assusta.
-     카이우: 완벽한 장소를 알아요. 입사 기념일에 함께 갔던 투카의 칸티나, 체크무늬 식탁보에 그분 인생을 다 아는 웨이터가 있어요. 그분은 집처럼 편안해할 텐데, 매기, 그게 저를 무섭게 해요.
+     카이우: 완벽한 장소를 알아요. 입사 기념일에 함께 갔던 치주카의 칸티나, 체크무늬 식탁보에 그분 인생을 다 아는 웨이터가 있어요. 그분은 집처럼 편안해할 텐데, 매기, 그게 저를 무섭게 해요.
 
 134. MAGGIE: Então vá, e que a sopa seja boa. E se ele disser a frase da casa de vidro, ou qualquer outra, lembre-se de que um provérbio é só uma maneira educada de mudar de assunto quando a gente não quer mentir diretamente.
      매기: 그럼 가요, 수프가 맛있기를. 그리고 그분이 유리집 문장이나 다른 속담을 말하면, 속담은 직접 거짓말하기 싫을 때 화제를 정중하게 돌리는 방법일 뿐이라는 걸 기억해요.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 미행하던 회색 코트 남자(런던의 테라 노바 감시꾼), 발신 단말이 브라질리아 도서관, "오타의 친구" 속담(오레스치스의 입버릇), 짧은 줄표·한 칸 공백 표식(데포지투/갈파웅 사본 둘 다 해당), 낡은 어두운 세단 영상, 매기가 겪은 멘토 월터 이야기.
-- 다음 화로 이어지는 끈: 카이우의 귀국, 토요일 투카의 칸티나에서 오레스치스와의 단독 대화(엘리싯, 타데우의 녹음 밴), 금요일 밤 사카두라 카브라우 7번지 감시 결과, 파우스투의 월요일 마감.
+- 다음 화로 이어지는 끈: 카이우의 귀국, 토요일 치주카의 칸티나에서 오레스치스와의 단독 대화(엘리싯, 타데우의 녹음 밴), 금요일 밤 사카두라 카브라우 7번지 감시 결과, 파우스투의 월요일 마감.

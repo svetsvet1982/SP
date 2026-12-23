@@ -32,8 +32,8 @@
 002. CAMILA: Costume de Medellín, Kaio. Lá o usted vale até para a mãe e para o namorado. Mas se você preferir, eu mudo para o vos, como fazem aqui os bolivianos, e a gente se mistura melhor.
      카밀라: 메데인 습관이에요, 카이우. 거기선 usted를 어머니한테도 애인한테도 써요. 원하면 여기 볼리비아 사람들처럼 vos로 바꿀게요. 그러면 우리가 더 자연스럽게 섞이겠죠.
 
-003. KAIO: Cuidado, que o vos mudou de dono no caminho. Na Argentina é "vos tenés", aqui em Santa Cruz é "vos tienes" misturado com "pues", e na Colômbia o vos some em quase todo canto. Confesso que já me perdi três vezes esta semana.
-     카이우: 조심해요, vos는 가는 길마다 주인이 바뀌니까요. 아르헨티나에선 "vos tenés", 여기 산타크루스에선 "vos tienes"에 "pues"가 섞이고, 콜롬비아에선 대부분 지역에서 vos가 사라져요. 이번 주에만 세 번 길을 잃었다고 고백합니다.
+003. KAIO: Cuidado, que o vos mudou de dono no caminho. Na Argentina é "vos tenés", aqui em Santa Cruz também é "vos tenés", só que com "pues" no fim, e na Colômbia o vos some em quase todo canto. Confesso que já me perdi três vezes esta semana.
+     카이우: 조심해요, vos는 가는 길마다 주인이 바뀌니까요. 아르헨티나에선 "vos tenés", 여기 산타크루스에선 "vos tenés"에 "pues"가 붙고, 콜롬비아에선 대부분 지역에서 vos가 사라져요. 이번 주에만 세 번 길을 잃었다고 고백합니다.
 
 004. CAMILA: E olha que eu ainda nem falei das palavras. Para o que você chama de legal, o espanhol da Espanha diz "guay", nós dizemos "chévere", e o mexicano diz "padre". Se você gritar "que padre" na Colômbia, vão achar que você está falando de um sacerdote.
      카밀라: 아직 단어 얘기는 시작도 안 했어요. 당신이 '멋지다'고 하는 걸 스페인에선 "guay", 우리는 "chévere", 멕시코 사람은 "padre"라고 해요. 콜롬비아에서 "que padre"라고 외치면 다들 신부님 얘기인 줄 알 거예요.
@@ -130,7 +130,7 @@
      윌메르: 하하, 끔찍하진 않고 재밌어요. 다 알아듣겠는데 "el avión"을 피자 주문하듯 말해요. 그나저나 동네 팀 산타크루스의 티그리 도라두가 어제 또 졌어서 제 정비공이 상중이에요.
 
 033. KAIO: Meu time, o Azulão da Tijuca, perde tanto que a torcida já virou grupo de terapia. Domingo passado levamos três de um time da série B e o goleiro ainda saiu aplaudido. Cada um tem a cruz que merece.
-     카이우: 제 팀 아주라웅 다 치주카는 너무 자주 져서 응원단이 이제 상담 모임이 됐어요. 지난 일요일엔 2부 팀에 세 골을 먹었는데 골키퍼가 박수받으며 나갔죠. 각자 받을 만한 십자가를 지는 겁니다.
+     카이우: 제 팀 치주카의 아줄랑는 너무 자주 져서 응원단이 이제 상담 모임이 됐어요. 지난 일요일엔 2부 팀에 세 골을 먹었는데 골키퍼가 박수받으며 나갔죠. 각자 받을 만한 십자가를 지는 겁니다.
 
 034. WILMER: Então você me entende. Aqui domingo é missa de manhã e velório à tarde, quando o Tigre joga. Mas chega de futebol, que eu te chamei por uma coisa séria, e é sobre dinheiro, não sobre bola.
      윌메르: 그럼 저를 이해하시겠네요. 여기선 티그리가 뛰는 일요일엔 아침엔 미사, 오후엔 장례식이에요. 하지만 축구는 그만하죠. 진지한 일로 불렀고, 공이 아니라 돈 얘기예요.
@@ -182,8 +182,8 @@
 049. KAIO: Entrei na galeria. Tem um homem de boné vermelho que já apareceu na saída do hotel, e agora está aqui, comprando suco com muita calma. Ou ele gosta de mim, ou o meu perfume não é tão discreto quanto eu pensava.
      카이우: 아케이드에 들어왔어요. 호텔 출구에서 본 빨간 모자 남자가 지금 여기서 아주 느긋하게 주스를 사고 있어요. 저를 좋아하거나, 제 향수가 생각보다 은밀하지 않거나 둘 중 하나겠죠.
 
-050. TADEU: Ou os dois, hehe. Mas sério, boné vermelho duas vezes é regra de três: uma vez é acaso, duas é pista, três é vigilância. Vai trocar de lado e vê se ele muda de lado também.
-     타데우: 둘 다일 수도요, 헤헤. 하지만 진지하게, 빨간 모자가 두 번이면 법칙이 있죠. 한 번은 우연, 두 번은 단서, 세 번은 감시예요. 쪽을 바꿔서 그 사람도 바꾸는지 보세요.
+050. TADEU: Ou os dois, hehe. Mas sério, boné vermelho duas vezes entra na regra dos três: uma vez é acaso, duas é pista, três é vigilância. Vai trocar de lado e vê se ele muda de lado também.
+     타데우: 둘 다일 수도요, 헤헤. 하지만 진지하게, 빨간 모자가 두 번이면 3의 법칙이 있죠. 한 번은 우연, 두 번은 단서, 세 번은 감시예요. 쪽을 바꿔서 그 사람도 바꾸는지 보세요.
 
 051. KAIO: Troquei de lado, parei na banca de mangas e comprei uma. Ele ficou parado, olhou o celular e depois foi embora na direção contrária. Pelo jeito era só um cidadão curioso com fome de manga e de gente.
      카이우: 쪽을 바꿔서 망고 가판대에 멈춰 망고를 샀어요. 그 남자는 가만히 있다가 휴대폰을 보고 반대 방향으로 가 버렸어요. 보아하니 망고와 사람 구경에 굶주린 호기심 많은 시민이었나 봐요.
@@ -195,7 +195,7 @@
      카이우: 좋아요. 사람용 비상 접선 지점, 시장 뒤 작은 성당의 벤치로 가서 비어 있는지만 확인하겠습니다. 우리가 흩어지면 전화 없이 거기서 만나는 거예요.
 
 054. TADEU: Esse banco está bom, tem três saídas e uma imagem de santo para você fingir que está rezando. Só não demore muito, porque ninguém acredita num turista que reza vinte minutos com a camisa do Azulão.
-     타데우: 그 벤치 좋네요. 출구가 셋이고 기도하는 척할 성인상도 있어요. 다만 오래 있진 마세요. 아주라웅 셔츠 입고 20분이나 기도하는 관광객은 아무도 안 믿거든요.
+     타데우: 그 벤치 좋네요. 출구가 셋이고 기도하는 척할 성인상도 있어요. 다만 오래 있진 마세요. 아줄랑 셔츠 입고 20분이나 기도하는 관광객은 아무도 안 믿거든요.
 
 
 
@@ -207,7 +207,7 @@
      카이우: 할머니는 훌륭한 요원이 되셨을 거예요. 이제 우리 몫을 연습하죠. 제가 "초가 다 탔어요"라고 하면 어떻게 하고, 생각 없이 바로 답할 두 번째 말은 뭐죠?
 
 057. CAMILA: Eu respondo "acende outra", saio pela porta da esquerda e caminho até a loja de santos, sem olhar para trás. Você espera dez minutos e vai pela direita. Chévere, o ensaio já está decorado de uma.
-     카밀라: "다른 걸 켜요"라고 답하고 왼쪽 문으로 나가 성물 가게까지 뒤돌아보지 않고 걸어요. 당신은 10분 기다렸다가 오른쪽으로 가고요. 훌륭해요, 연습은 이미 당장 외웠어요.
+     카밀라: "다른 걸 켜요"라고 답하고 왼쪽 문으로 나가 성물 가게까지 뒤돌아보지 않고 걸어요. 당신은 10분 기다렸다가 오른쪽으로 가고요. 훌륭해요, 연습은 이미 단번에 외웠어요.
 
 058. KAIO: Chévere é o seu jeito de dizer ótimo, e eu estou aprendendo. Só uma correção: se alguém estiver seguindo você, não vá à loja. Siga para a praça do mercado, que tem gente e câmera, e eu encontro você na terceira banca de mangas.
      카이우: chévere는 당신 식의 "훌륭하다"죠, 배우는 중이에요. 하나만 고칠게요. 누가 미행하면 가게로 가지 마요. 사람과 카메라가 있는 시장 광장으로 가세요. 제가 세 번째 망고 가판대에서 만나요.
@@ -215,8 +215,8 @@
 059. CAMILA: Entendi: o plano B do plano B. Meu Deus, Kaio, já são camadas demais. Eu comecei nisso por dinheiro, agora é por orgulho, e amanhã talvez seja por medo, porque o medo chega sempre por último.
      카밀라: 알겠어요, 플랜 B의 플랜 B. 세상에, 카이우, 벌써 겹이 너무 많아요. 처음엔 돈 때문에 시작했고, 지금은 자존심 때문이고, 내일은 아마 두려움 때문이겠죠. 두려움은 늘 마지막에 오니까요.
 
-060. KAIO: Medo é bom, Camila, ele afia a atenção. O perigoso é quem não sente nada. Mas eu preciso te perguntar uma coisa difícil: depois de depois de amanhã, o que você pretende fazer da sua vida?
-     카이우: 두려움은 좋은 거예요, 카밀라. 주의력을 날카롭게 하니까요. 위험한 건 아무것도 못 느끼는 사람이죠. 하지만 어려운 질문을 해야겠어요. 모레가 지나고 나면 인생을 어떻게 할 생각이에요?
+060. KAIO: Medo é bom, Camila, ele afia a atenção. O perigoso é quem não sente nada. Mas eu preciso te perguntar uma coisa difícil: depois dessa operação, o que você pretende fazer da sua vida?
+     카이우: 두려움은 좋은 거예요, 카밀라. 주의력을 날카롭게 하니까요. 위험한 건 아무것도 못 느끼는 사람이죠. 하지만 어려운 질문을 해야겠어요. 이 작전이 끝나고 나면 인생을 어떻게 할 생각이에요?
 
 061. CAMILA: Quero uma casa pequena com varanda, em Cartagena, longe de avião e de sobrenome. Quero cozinhar sancocho no domingo e ouvir a minha mãe reclamar do tempo. Parece pouco, mas para mim é um continente.
      카밀라: 카르타헤나에 베란다 딸린 작은 집을 갖고 싶어요. 비행기와 성씨에서 멀리요. 일요일엔 산코초를 끓이고 어머니가 날씨 불평하는 걸 듣고 싶어요. 적어 보이지만 저에겐 대륙 하나예요.
@@ -260,7 +260,7 @@
 073. TADEU: A boa: o carro cinza é de uma empresa de segurança privada daqui, contratada pelo dono do mercado para vigiar os caminhões. Não tem ligação com polícia nem com a rede. Foi só azar, mesmo.
      타데우: 좋은 소식은 회색 차가 이곳 민간 경비 업체 소유로, 시장 주인이 트럭 감시를 위해 고용했다는 거예요. 경찰이나 조직과 연결 없어요. 정말 그냥 불운이었어요.
 
-074. KAIO: Então eu perdi um pedaço da minha paciência e quase um pedaço da minha dignidade por causa de um segurança de mercado. Pelo menos o chapéu vermelho era só um cara com fome de manga. E a ruim?
+074. KAIO: Então eu perdi um pedaço da minha paciência e quase um pedaço da minha dignidade por causa de um segurança de mercado. Pelo menos o boné vermelho era só um cara com fome de manga. E a ruim?
      카이우: 그럼 시장 경비 하나 때문에 인내심 한 조각과 자존심 반 조각을 잃을 뻔했네요. 적어도 빨간 모자는 망고에 굶주린 사람일 뿐이었고요. 나쁜 소식은요?
 
 075. TADEU: A ruim é o prazo. A transportadora que ia levar o contêiner até o porto do Atlântico antecipou a saída em vinte e quatro horas, por causa de uma greve. Isso empurra a janela do avião para mais cedo, um dia antes do combinado.
@@ -270,7 +270,7 @@
      카이우: 하루 전이요? 그럼 비행기가 모레가 아니라 내일 새벽에 뜬다는 거네요. 오늘 윌메르와 얘기했는데 그는 아직 48시간 남은 줄 알아요. 긴 밤이 되겠군요.
 
 077. TADEU: Pois é, e essa é a terceira notícia, que eu não sei classificar. Eu acabei de receber uma mensagem da Camila, por canal limpo: o contato de Bogotá disse que "a janela mudou". Só que a mudança da transportadora só chegou para nós hoje, às três da tarde.
-     타데우: 그래요, 그게 분류 못 한 세 번째 소식이에요. 방금 카밀라에게서 안전한 채널로 메시지를 받았는데 보고타 연락책이 "창이 바뀌었다"고 했대요. 그런데 운송사 변경은 우리에게 오늘 오후 세 시에야 도착했어요.
+     타데우: 그래요, 그게 분류 못 한 세 번째 소식이에요. 방금 카밀라에게서 안전한 채널로 메시지를 받았는데 보고타 연락책이 "시간대가 바뀌었다"고 했대요. 그런데 운송사 변경은 우리에게 오늘 오후 세 시에야 도착했어요.
 
 078. KAIO: Espera, repete. O contato de Bogotá soube da mudança de horário antes de nós? Isso quer dizer que a informação da transportadora chegou nele por outro caminho, ou então que alguém dentro do nosso círculo falou com ele.
      카이우: 잠깐, 다시요. 보고타 연락책이 우리보다 먼저 시간 변경을 알았다고요? 운송사 정보가 다른 경로로 그에게 갔거나, 우리 모임 안의 누군가가 그에게 말했다는 뜻이잖아요.
@@ -278,56 +278,56 @@
 079. TADEU: Eu repassei três vezes o log, e a minha conclusão é incômoda. Os horários só passaram pela nossa rede interna, pela Teresa em Lisboa e por um relatório de logística que você mandou ontem à noite para checar a cobertura. Eu prefiro não tirar conclusão sem prova.
      타데우: 로그를 세 번 재검토했는데 결론이 불편해요. 시간 정보는 우리 내부망, 리스본의 테레자, 그리고 어젯밤 당신이 커버 점검을 위해 보낸 물류 보고서만 거쳤어요. 증거 없이 결론 내리는 건 피하고 싶어요.
 
-080. KAIO: Eu também não gosto de pular para a conclusão, mas esse relatório de logística... Eu passei por mais gente do que devia, para consertar um detalhe do contêiner. Eu preciso pensar em quem viu aquele arquivo.
-     카이우: 저도 결론으로 건너뛰는 건 싫지만 그 물류 보고서는... 컨테이너 세부를 고치려고 제가 마땅한 것보다 더 많은 사람을 거쳤어요. 그 파일을 누가 봤는지 생각해 봐야 해요.
+080. KAIO: Eu também não gosto de pular para a conclusão, mas esse relatório de logística... Eu passei o arquivo para mais gente do que devia, para consertar um detalhe do contêiner. Eu preciso pensar em quem viu aquele arquivo.
+     카이우: 저도 결론으로 건너뛰는 건 싫지만 그 물류 보고서는... 컨테이너 세부를 고치려고 제가 마땅한 것보다 더 많은 사람에게 넘겼어요. 그 파일을 누가 봤는지 생각해 봐야 해요.
 
 081. TADEU: Não precisa decidir nada agora. A Helena já sabe e quer falar com você às nove, junto com a Teresa. Até lá, procure comer alguma coisa e, se puder, durma, que amanhã a noite vai ser longa e sem café bom.
      타데우: 지금 결정할 필요 없어요. 엘레나는 이미 알고 있고 아홉 시에 테레자와 함께 당신과 얘기하고 싶어 해요. 그때까지 뭘 좀 먹고 가능하면 자요. 내일 밤은 길고 좋은 커피도 없을 테니까요.
 
 
 
-082. TADEU: Ei, Kaio, desculpa te segurar antes do jantar. Só passando para avisar que a transportadora está tentando fechar o cerco em volta do contêiner com mais inspeções, e eu achei melhor você saber antes da reunião das nove.
-     타데우: 이봐요 카이우, 저녁 전에 붙잡아서 미안해요. 운송사가 검사를 늘려 컨테이너 주변 포위망을 좁히려 한다고 알려 주러 왔어요. 아홉 시 회의 전에 아는 편이 좋겠다 싶어서요.
+082. TADEU: Ei, Kaio, desculpa te segurar antes do jantar. Só passando para avisar que a fiscalização está tentando fechar o cerco em volta do contêiner com mais inspeções, e eu achei melhor você saber antes da reunião das nove.
+     타데우: 이봐요 카이우, 저녁 전에 붙잡아서 미안해요. 당국이 검사를 늘려 컨테이너 주변 포위망을 좁히려 한다고 알려 주러 왔어요. 아홉 시 회의 전에 아는 편이 좋겠다 싶어서요.
 
 083. KAIO: Obrigado, Tadeu, isso é bom saber. Aproveita e come alguma coisa também, que um analista de barriga vazia vê fantasma em planilha. Eu te encontro depois, e a gente conversa na maciota, sem corre-corre, que a noite é longa.
      카이우: 고마워요, 타데우, 알아 두면 좋네요. 당신도 뭘 좀 먹어요. 배고픈 분석가는 엑셀에서 유령을 봐요. 이따 만나서 서두르지 말고 느긋하게 얘기해요. 밤은 길어요.
 
 
 ### 장면 7 — 호텔 레스토랑, 저녁 8시 (카이우가 어머니, 루이자와 전화로 수다를 떨며 잠시 숨을 돌린다)
-084. NEIDE: Meu filho, você comeu? Eu estou ligando faz três vezes, e você não atende. Tua esposa disse que você está no interior a trabalho, mas eu falei que trabalho não é desculpa para jejum.
-     네이지 부인: 아들아, 밥은 먹었니? 세 번이나 전화했는데 안 받더구나. 며느리가 네가 지방에서 일한다고 했지만 일이 굶을 핑계는 아니라고 했다.
+084. NEIDE: Meu filho, você comeu? Eu estou ligando faz três vezes, e você não atende. Sua esposa disse que você está no interior a trabalho, mas eu falei que trabalho não é desculpa para jejum.
+     네이지: 아들아, 밥은 먹었니? 세 번이나 전화했는데 안 받더구나. 며느리가 네가 지방에서 일한다고 했지만 일이 굶을 핑계는 아니라고 했다.
 
 085. KAIO: Comi, mãe, estou jantando agora mesmo. É um prato de arroz com feijão misturado com carne de sol, parece até comida de casa. Pode ficar tranquila, que o seu filho está bem alimentado e bem comportado.
-     카이우: 먹었어요, 엄마, 지금 저녁 먹고 있어요. 쌀밥에 콩, 거기다 육포 같은 고기인데 집밥 같아요. 걱정 마세요, 아드님은 잘 먹고 얌전히 있어요.
+     카이우: 먹었어요, 엄마, 지금 저녁 먹고 있어요. 쌀밥에 콩, 거기다 육포 같은 고기인데 집밥 같아요. 걱정 마세요, 아들은 잘 먹고 얌전히 있어요.
 
 086. NEIDE: Bem comportado, sei. Você sempre diz isso e depois a Luíza me conta que você chegou de madrugada. Mas deixa pra lá, eu rezei por você na missa de ontem, acendi vela para São Judas e pedi para te protegerem na viagem.
-     네이지 부인: 얌전하다니, 글쎄다. 늘 그렇게 말하고서 나중에 루이자가 네가 새벽에 들어왔다고 알려 주더라. 어쨌든 어제 미사에서 널 위해 기도했고 성 유다에게 초도 켜서 여행길 지켜 달라고 했어.
+     네이지: 얌전하다니, 글쎄다. 늘 그렇게 말하고서 나중에 루이자가 네가 새벽에 들어왔다고 알려 주더라. 어쨌든 어제 미사에서 널 위해 기도했고 성 유다에게 초도 켜서 여행길 지켜 달라고 했어.
 
 087. KAIO: Obrigado, mãe, eu sinto essa proteção. E por falar em vela, a minha semana está tão complicada que eu vivo acendendo vela para o santo errado. Se ele não me atender, eu troco de santo, como o Azulão troca de técnico.
-     카이우: 고마워요, 엄마, 그 보호 느껴져요. 초 얘기가 나왔으니 말인데, 이번 주는 너무 복잡해서 엉뚱한 성인에게 초를 켜고 있어요. 안 들어주면 아주라웅이 감독 바꾸듯 성인을 바꿀 거예요.
+     카이우: 고마워요, 엄마, 그 보호 느껴져요. 초 얘기가 나왔으니 말인데, 이번 주는 너무 복잡해서 엉뚱한 성인에게 초를 켜고 있어요. 안 들어주면 아줄랑이 감독 바꾸듯 성인을 바꿀 거예요.
 
 088. NEIDE: Não brinca com santo, Kaio, que eu vou ficar brava. Mas já que falou do Azulão, viu o jogo de domingo? A dona Zeni, aqui do prédio, disse que o goleiro deles virou piada na vizinhança inteira. Eu falei que a fé não pode cair.
-     네이지 부인: 성인을 놀리지 마라, 카이우, 화낼 거야. 하지만 아주라웅 얘기가 나왔으니, 일요일 경기 봤니? 우리 건물 제니 아주머니가 그 골키퍼가 온 동네 웃음거리가 됐다고 하더라. 난 신앙이 꺾이면 안 된다고 했어.
+     네이지: 성인을 놀리지 마라, 카이우, 화낼 거야. 하지만 아줄랑 얘기가 나왔으니, 일요일 경기 봤니? 우리 건물 제니 아주머니가 그 골키퍼가 온 동네 웃음거리가 됐다고 하더라. 난 신앙이 꺾이면 안 된다고 했어.
 
 089. KAIO: Vi o jogo, mãe, e o goleiro estava pior que o tempo no Rio. Mas eu também não estou em posição de rir, porque o meu time é o único do mundo em que o torcedor chora antes do apito inicial.
      카이우: 봤어요, 엄마, 골키퍼가 리우 날씨보다 못했어요. 하지만 저도 웃을 처지가 아니에요. 우리 팀은 킥오프 전에 응원하는 사람이 우는 세상에서 유일한 팀이니까요.
 
 090. NEIDE: A Luíza me contou também que o irmão dela, o Ícaro, teve uma semana puxada. Ele passou lá em casa para jantar e estava com o rosto cansado. Eu fiz torta de frango e ele repetiu duas vezes, coitado, parecia um menino perdido.
-     네이지 부인: 루이자가 그러는데 처남 이카루도 힘든 한 주였대. 우리 집에 저녁 먹으러 왔는데 얼굴이 피곤해 보였어. 닭고기 파이를 만들었더니 두 번이나 더 먹더구나, 불쌍하게, 길 잃은 아이 같았어.
+     네이지: 루이자가 그러는데 걔 동생 이카루도 힘든 한 주였대. 우리 집에 저녁 먹으러 왔는데 얼굴이 피곤해 보였어. 닭고기 파이를 만들었더니 두 번이나 더 먹더구나, 불쌍하게, 길 잃은 아이 같았어.
 
 091. KAIO: O Ícaro esteve aí? Eu não sabia que ele tinha passado na sua casa. Ele comentou alguma coisa, mãe, sobre trabalho, sobre dinheiro, sobre a Luíza? Qualquer detalhe pequeno me serve.
      카이우: 이카루가 거기 왔어요? 엄마 집에 들른 줄 몰랐어요. 일이나 돈, 루이자에 대해 뭔가 말하던가요, 엄마? 작은 거라도 좋아요.
 
 092. NEIDE: Que pergunta estranha, meu filho. Ele só reclamou que o trabalho no porto está uma loucura, com os navios atrasados e uns clientes novos que pagam bem e mandam muito. Mas ele fica sempre cabisbaixo quando fala de dinheiro, é do jeito dele.
-     네이지 부인: 이상한 질문이구나, 아들아. 항구 일이 정신없다고, 배가 늦어지고 후하게 내지만 시키는 게 많은 새 고객들이 있다고만 투덜댔어. 돈 얘기만 나오면 늘 풀이 죽는데, 그 애 방식이지.
+     네이지: 이상한 질문이구나, 아들아. 항구 일이 정신없다고, 배가 늦어지고 후하게 내지만 시키는 게 많은 새 고객들이 있다고만 투덜댔어. 돈 얘기만 나오면 늘 풀이 죽는데, 그 애 방식이지.
 
-093. KAIO: Entendi. Foi só curiosidade de genro. Mãe, preciso desligar, que a comida está esfriando. Mas antes me promete que a senhora vai descansar, que não vai ficar acordada rezando até de madrugada.
-     카이우: 알겠어요. 사위의 호기심이었어요. 엄마, 음식 식으니 끊어야 해요. 하지만 그전에 쉬시겠다고 약속해 주세요. 새벽까지 깨어 기도하지 마시고요.
+093. KAIO: Entendi. Foi só curiosidade minha. Mãe, preciso desligar, que a comida está esfriando. Mas antes me promete que a senhora vai descansar, que não vai ficar acordada rezando até de madrugada.
+     카이우: 알겠어요. 그냥 제 호기심이었어요. 엄마, 음식 식으니 끊어야 해요. 하지만 그전에 쉬시겠다고 약속해 주세요. 새벽까지 깨어 기도하지 마시고요.
 
 094. NEIDE: Prometo, mas não garanto o cumprimento. Quem tem filho trabalhando longe dorme com um olho aberto. Come tudo, bebe água, e não esquece de ligar para a Luíza, que ela está sozinha e com saudade de você.
-     네이지 부인: 약속은 하지만 지킨다는 보장은 못 한다. 자식이 멀리서 일하는 사람은 한 눈을 뜨고 자는 법이야. 다 먹고 물 마시고, 루이자한테도 전화하는 거 잊지 마라. 걔 혼자 있고 네가 그립대.
+     네이지: 약속은 하지만 지킨다는 보장은 못 한다. 자식이 멀리서 일하는 부모는 한쪽 눈을 뜨고 자는 법이야. 다 먹고 물 마시고, 루이자한테도 전화하는 거 잊지 마라. 걔 혼자 있고 네가 그립대.
 
-095. LUÍZA: Oi, amor. A tua mãe me ligou agora há pouco e me deu bronca por tu não atender. Eu disse que você estava ocupado. Estou corrigindo prova de história e juro que meus alunos acham que Napoleão era um vizinho de Brasília.
+095. LUÍZA: Oi, amor. A sua mãe me ligou agora há pouco e me deu bronca por você não atender. Eu disse que você estava ocupado. Estou corrigindo prova de história e juro que meus alunos acham que Napoleão era um vizinho de Brasília.
      루이자: 안녕, 여보. 어머님이 방금 전화하셔서 당신이 안 받는다고 혼내셨어. 바쁘다고 했지. 역사 시험 채점 중인데 우리 학생들은 나폴레옹이 브라질리아 이웃인 줄 아는 게 분명해.
 
 096. KAIO: Napoleão vizinho de Brasília, essa eu vou guardar para contar na minha próxima reunião chata. Meu bem, estou com saudade, e preciso te fazer uma pergunta rápida. O Ícaro te falou alguma coisa estranha esses dias?
@@ -351,7 +351,7 @@
 101. TERESA: Boa noite a todos. Falo de Lisboa, onde já é madrugada, por isso perdoem o meu português um pouco mais arrastado. A minha equipa está pronta no porto, com o contentor sob vigilância, mas eu preciso de saber a hora exata do voo para coordenar.
      테레자: 여러분 안녕하세요. 리스본은 벌써 새벽이라 제 포르투갈어가 좀 늘어지는 걸 이해해 주세요. 우리 팀은 항구에서 컨테이너를 감시하며 준비돼 있지만 조율하려면 정확한 비행 시간을 알아야 해요.
 
-102. HELENA: Então, Teresa, o voo vai sair mais cedo. Se o contentor sai de Santa Cruz para a costa em vinte e quatro horas, o avião parte amanhã às quatro da manhã. A pista é a de Samaipata, a menos que apareça a lona azul.
+102. HELENA: Então, Teresa, o voo vai sair mais cedo. Se o contêiner sai de Santa Cruz para a costa em vinte e quatro horas, o avião parte amanhã às quatro da manhã. A pista é a de Samaipata, a menos que apareça a lona azul.
      엘레나: 그러니 테레자, 비행이 더 일찍 떠요. 컨테이너가 24시간 내 산타크루스에서 해안으로 나간다면 비행기는 내일 새벽 네 시에 떠요. 활주로는 사마이파타고, 파란 방수포가 보이면 예외예요.
 
 103. TERESA: Compreendo. Mas há uma coisa que me preocupa: se o contacto de Bogotá soube antes, quem lhe disse? Eu garanto que ninguém da minha equipa falou com ele. Posso responder pelos meus homens, não pelo telefone de ninguém.
@@ -367,7 +367,7 @@
      엘레나: 외부 분석가요, 카이우? 그건 규정이 아니에요. 하지만 질책은 나중으로 미루죠. 지금은 시간이 없으니까요. 그 분석가가 누구고 왜 그렇게 민감한 검증에 하필 그를 택했죠?
 
 107. KAIO: Porque eu o conheço bem, e porque ele entende de rotas portuárias melhor do que qualquer pessoa que eu conheça. É gente de confiança, chefe, uma pessoa que está do nosso lado. Eu... prefiro não dizer o nome nesta ligação.
-     카이우: 제가 그를 잘 알고, 항만 경로는 내가 아는 누구보다 잘 알아서요. 믿을 만한 사람입니다, 팀장님. 우리 편이에요. 저는... 이 통화에서는 이름을 말하고 싶지 않습니다.
+     카이우: 제가 그를 잘 알고, 항만 경로는 제가 아는 누구보다 잘 알아서요. 믿을 만한 사람입니다, 팀장님. 우리 편이에요. 저는... 이 통화에서는 이름을 말하고 싶지 않습니다.
 
 108. HELENA: Tudo bem, não diga agora. Mas amanhã de manhã, antes de qualquer outra coisa, você me dá o nome por escrito. E até lá, por prudência, ninguém compartilha mais nenhum detalhe com ele. Entendido, Kaio?
      엘레나: 좋아요, 지금은 말하지 않아도 돼요. 하지만 내일 아침 다른 무엇보다 먼저 이름을 서면으로 주세요. 그때까지 신중하게, 아무도 그에게 세부를 더 공유하지 않아요. 알겠죠, 카이우?
@@ -413,7 +413,7 @@
      윌메르: 알겠어요. 뭘 생각하게 하는지 아세요? 정비공이 묻지도 않았는데 "파란 셔츠를 입은 브라질 신사"가 지난주에 저에 대해 물었다고 했어요. 당신이 누굴 보냈어요, 카이우?
 
 121. KAIO: Eu não mandei ninguém, Wilmer, e a minha camisa azul é a do Azulão, que eu uso com orgulho e sem nenhum propósito de espionagem. Isso é novo e preocupa. Mantém a calma e fica com o telefone da farmácia, que eu te ligo de novo à meia-noite e meia.
-     카이우: 저는 아무도 안 보냈어요, 윌메르. 제 파란 셔츠는 아주라웅 셔츠고 자랑스럽게 입을 뿐 첩보 목적은 전혀 없어요. 새로운 정보고 걱정되네요. 침착하게 약국 전화 곁에 있어요. 12시 반에 다시 걸게요.
+     카이우: 저는 아무도 안 보냈어요, 윌메르. 제 파란 셔츠는 아줄랑 셔츠고 자랑스럽게 입을 뿐 첩보 목적은 전혀 없어요. 새로운 정보고 걱정되네요. 침착하게 약국 전화 곁에 있어요. 12시 반에 다시 걸게요.
 
 122. CAMILA: Kaio, desculpa ligar tão tarde, mas aconteceu algo. O meu contato de Bogotá acabou de me escrever: "o homem do jardim da família conhece o piloto, e o piloto conhece o seu homem de confiança". Não entendi, e isso me assustou.
      카밀라: 카이우, 늦게 전화해서 미안해요. 하지만 일이 생겼어요. 보고타 연락책이 방금 이렇게 썼어요. "가족 정원의 남자는 조종사를 알고, 조종사는 당신의 믿을 만한 사람을 안다." 이해가 안 되는데 겁이 났어요.
@@ -441,7 +441,7 @@
      카이우: 구성해 줘요. 다만 비행이 나가서 활주로가 깨끗한지 안 뒤에요. 먼저 화물, 그다음 유출자 사냥이에요. 활주로에서 일이 망가지더라도 적어도 그 잘못은 윌메르가 아니라 제 것이었으면 해요.
 
 130. TADEU: Combinado. Eu vou ficar acordado, tomando o meu terceiro café de hoje, que aqui em Brasília é a única coisa que não falha. Se qualquer coisa se mexer na rede, eu te acordo, nem que seja com um alarme do tamanho de um trio elétrico, visse?
-     타데우: 좋아요. 오늘 세 번째 커피를 마시며 깨어 있을게요. 여기 브라질리아에서 안 실패하는 건 그것뿐이에요. 네트워크에서 뭐라도 움직이면 트리오 엘레트리코만 한 알람으로라도 깨울게요, 알죠?
+     타데우: 좋아요. 오늘 세 번째 커피를 마시며 깨어 있을게요. 여기 브라질리아에서 안 실패하는 건 그것뿐이에요. 네트워크에서 뭐라도 움직이면 트리우 엘레트리쿠(축제 음향 트럭)만 한 알람으로라도 깨울게요, 알죠?
 
 
 ## 이번 화 메모 (낭독하지 않음)

@@ -29,7 +29,7 @@
      엘레나: 좋은 아침입니다. 무엇보다 먼저 주말 결산을 듣고 싶어요. 타데우, 쇼핑몰 회색 차 번호판이요. 알아낸 게 있나요, 아니면 커피를 더 진하게 준비해야 하나요?
 
 002. TADEU: Boa e má notícia, chefe. A boa: eu descobri o dono. A má: o dono é uma locadora de veículos de Goiânia, e o carro foi alugado por uma empresa de consultoria que tem sede num prédio comercial com onze salas e nenhum funcionário visível.
-     타데우: 좋은 소식과 나쁜 소식이 있어요, 팀장님. 좋은 소식은 소유주를 알아냈다는 거고, 나쁜 소식은 소유주가 고이아니아의 렌터카 회사이고 빌린 곳이 열한 개 사무실이 있는데 직원이 하나도 안 보이는 건물에 본사를 둔 컨설팅 회사라는 거예요.
+     타데우: 좋은 소식과 나쁜 소식이 있어요, 팀장님. 좋은 소식은 소유주를 알아냈다는 거고, 나쁜 소식은 소유주가 고이아니아의 렌터카 회사이고 빌린 곳이 사무실 열한 개짜리 건물에 본사를 둔, 직원이 하나도 안 보이는 컨설팅 회사라는 거예요.
 
 003. KAIO: Caraca, empresa de fachada de manual. Alugou o carro três dias antes do encontro, dá pra saber?
      카이우: 와, 교과서에 나오는 페이퍼 컴퍼니네. 만나기 사흘 전에 빌린 건지는 알 수 있어?
@@ -62,7 +62,7 @@
      줄리아: 아니요, 그게 가장 위험한 대목이에요. 측정서마다 마지막 장의 서명은 계약 이사 로베르투 팔캉이고, 마르쿠스의 이름은 서명 없이 '확인함'으로만 나와요.
 
 013. HELENA: Então, se a obra for investigada, quem vai pagar o pato é o engenheiro que "conferiu", e não o diretor que assinou. É por isso que ele está com tanto medo.
-     엘레나: 그러니 공사가 수사되면 오리값을 치르는 건 서명한 이사가 아니라 '확인'한 엔지니어겠군요. 그래서 그가 그렇게 두려워하는 거예요.
+     엘레나: 그러니 공사가 수사되면 책임을 뒤집어쓰는 건 서명한 이사가 아니라 '확인'한 엔지니어겠군요. 그래서 그가 그렇게 두려워하는 거예요.
 
 014. KAIO: Sinceramente, é cara de pau demais. Quem arma o esquema deixa o mais honesto do prédio com a assinatura mais frágil, pra ele ficar calado por medo.
      카이우: 솔직히 너무 뻔뻔하네요. 판을 짠 사람이 건물에서 가장 정직한 사람에게 가장 약한 서명을 남겨 놓고, 두려워서 입 다물게 만드는 거잖아요.
@@ -100,8 +100,8 @@
 024. JÚLIA: Eu vou usar o meu nome verdadeiro, Júlia, mas com sobrenome inventado: Júlia Ramos, analista de risco. Eu estudei engenharia civil por dois anos antes de mudar de curso, e isso é verdade, então não esqueço.
      줄리아: 저는 진짜 이름 줄리아를 쓰되 지어낸 성으로 할게요. 줄리아 하무스, 리스크 분석가. 진로를 바꾸기 전에 토목공학을 이 년 공부했는데 그건 사실이라서 안 잊어버려요.
 
-025. BRUNO: Eu serei Bruno Teles, inspetor de campo. Nove anos fazendo vistoria é o que eu sei fazer, só que de inquérito, e não de concreto. Vou falar pouco e olhar muito, que é o que um inspetor faz.
-     브루누: 저는 브루누 텔리스, 현장 점검관입니다. 구 년간 현장 점검을 했다는 건 사실이고 단지 대상이 콘크리트가 아니라 수사였죠. 점검관답게 말은 적게, 눈은 많이 쓰겠습니다.
+025. BRUNO: Eu serei Bruno Teles, inspetor de campo. Seis anos fazendo vistoria é o que eu sei fazer, só que de inquérito, e não de concreto. Vou falar pouco e olhar muito, que é o que um inspetor faz.
+     브루누: 저는 브루누 텔리스, 현장 점검관입니다. 6년간 현장 점검을 했다는 건 사실이고 단지 대상이 콘크리트가 아니라 수사였죠. 점검관답게 말은 적게, 눈은 많이 쓰겠습니다.
 
 026. KAIO: Eu serei o chefe da missão, Kaio, com sobrenome Sampaio. Carioca de nascimento, e isso eu não escondo, porque sotaque não se disfarça. Em vez de mentir sobre o sotaque, eu mudo a história em volta dele.
      카이우: 저는 팀장 카이우 삼파이우로 하겠습니다. 리우 출신이고 그건 감추지 않아요, 억양은 위장이 안 되니까요. 억양을 속이는 대신 그 주변 이야기를 바꿉니다.
@@ -149,7 +149,7 @@
      줄리아: 우리 할머니도 똑같아요. 이웃이 아팠을 때 닭죽을 가져가고 구일기도를 통째로 바치셨어요. 이웃은 보답으로 옥수수 케이크와 기도를 보냈고요. 진 사람은 없었죠.
 
 040. KAIO: Isso me lembra a minha mãe e a vizinha dela, a Dona Zefa. A Dona Zefa já falou na rua que vai orar pelo Azulão da Tijuca. A minha mãe disse que, se o time subir de divisão, ela acende uma vela e a Zefa canta louvor.
-     카이우: 우리 엄마와 이웃 제파 부인이 생각나네요. 제파 부인은 투카 아줄랑을 위해 기도하겠다고 길에서 말했대요. 엄마는 팀이 승격하면 자기가 촛불을 켜고 제파가 찬송을 부를 거라고 하셨고요.
+     카이우: 우리 엄마와 이웃 제파 부인이 생각나네요. 제파 부인은 치주카 아줄랑을 위해 기도하겠다고 길에서 말했대요. 엄마는 팀이 승격하면 자기가 촛불을 켜고 제파가 찬송을 부를 거라고 하셨고요.
 
 041. TADEU: Oxente, e eu pensando que só no Nordeste rola essa mistura boa de fé e futebol! No São João lá em Caruaru, o padre benze a fogueira, o pastor toca sanfona e todo mundo dança junto.
      타데우: 아니 세상에, 신앙과 축구의 이 좋은 섞임이 북동부에만 있는 줄 알았네! 카루아루 상주앙 축제 때는 신부가 모닥불을 축복하고 목사가 아코디언을 켜고 다들 같이 춤춰요.
@@ -158,7 +158,7 @@
      브루누: 그래서 저는 어떤 신앙이든 존중합니다. 여든 살 할머니가 새벽 다섯 시에 일어나 경찰인 손자를 위해 기도하는 걸 보면, 그걸 비웃지 않는 법을 배워요.
 
 043. KAIO: Bonito isso, Bruno. Só não deixa a Helena ouvir que a gente tá filosofando na hora do almoço, senão ela manda mais um relatório pra gente escrever.
-     카이우: 멋진 말이야, 브루누. 다만 점심시간에 우리가 철학한다고 엘레나가 들으면 보고서 하나 더 쓰라고 할 테니 비밀로 해요.
+     카이우: 멋진 말이에요, 브루누. 다만 점심시간에 우리가 철학한다고 엘레나가 들으면 보고서 하나 더 쓰라고 할 테니 비밀로 해요.
 
 044. JÚLIA: Mas e a conta? Quem paga o almoço? Eu vi o garçom chegando e o cheiro de rodízio de carne já me deu sono.
      줄리아: 그런데 계산은요? 점심은 누가 내죠? 종업원이 오는 게 보이고 고기 뷔페 냄새에 벌써 졸려요.
@@ -176,7 +176,7 @@
      네이지: 여보세요, 카이우? 아들아, 밥은 먹었니? 이번 주에 리우에 온다면서. 루이자가 얘기해 줬는데 기뻐서 의자에서 떨어질 뻔했어.
 
 048. KAIO: Oi, mãe. É viagem de trabalho, vai ser corrida, uns dois dias no máximo. Eu não sei se vou ter tempo de passar na Tijuca, mas eu prometo que vou tentar.
-     카이우: 안녕하세요, 엄마. 출장이라 빡빡할 거고 길어야 이틀이에요. 투카에 들를 시간이 있을지는 모르겠지만 노력할게요, 약속해요.
+     카이우: 안녕하세요, 엄마. 출장이라 빡빡할 거고 길어야 이틀이에요. 치주카에 들를 시간이 있을지는 모르겠지만 노력할게요, 약속해요.
 
 049. DONA NEIDE: Tentar não adianta, filho. Eu já separei o feijão, o aipim e o frango com quiabo, e a Zefa já ofereceu até o bolo de laranja dela. Se você não aparecer, eu vou ter que comer tudo sozinha, e aí o seu cardiologista me manda uma carta.
      네이지: 노력하는 걸론 안 돼, 아들. 콩이랑 마니오카랑 오크라 닭고기도 따로 빼 놨고 제파는 오렌지 케이크까지 내놓겠다고 했어. 네가 안 오면 나 혼자 다 먹어야 하고, 그러면 네 심장내과 의사가 나한테 편지를 보낼 거야.
@@ -191,7 +191,7 @@
      카이우: 엄마가 감동으로 저를 죽이시겠어요. 그런데 엄마, 어제 경기는 아줄랑이 또 졌어요? 늦게까지 일해서 하이라이트만 봤어요.
 
 053. DONA NEIDE: Empatou, graças a Deus. Dois a dois, com gol de pênalti no fim. A Zefa jura que foi a oração dela, e eu falei que foi o goleiro mesmo. Mas eu deixei ela pensar o que quiser, porque a paz da vizinhança vale mais do que ganhar a discussão.
-     네이지: 비겼어, 하느님 감사하게도. 이 대 이, 종료 직전 페널티 골이었지. 제파는 자기 기도 덕이라고 맹세하는데 나는 골키퍼 덕이라고 했어. 하지만 이웃 평화가 논쟁에서 이기는 것보다 중요하니까 믿고 싶은 대로 믿게 뒀지.
+     네이지: 비겼어, 하느님 감사하게도. 2대 2, 종료 직전 페널티 골이었지. 제파는 자기 기도 덕이라고 맹세하는데 나는 골키퍼 덕이라고 했어. 하지만 이웃 평화가 논쟁에서 이기는 것보다 중요하니까 믿고 싶은 대로 믿게 뒀지.
 
 054. KAIO: Sábia, como sempre. O papai ia gostar de ver as duas rezando pelo mesmo time. Mãe, eu tenho que desligar agora, porque amanhã a gente acorda cedo pra viajar.
      카이우: 언제나 현명하세요. 아빠도 두 분이 같은 팀을 위해 기도하는 모습을 보면 좋아하셨을 거예요. 엄마, 이제 끊어야 해요, 내일 일찍 일어나 출발하거든요.
@@ -202,8 +202,8 @@
 
 ### 장면 5 — 브라질리아 공항, 화요일 아침 (출발 전 대기, 사소한 걱정)
 
-056. BRUNO: Eu tenho que confessar uma coisa, e prometo que não vai atrapalhar a missão: eu tenho um pouco de medo de voar. Nove anos de polícia, e eu nunca perdi a calma numa perseguição de carro, mas turbulência me deixa de cabelo em pé.
-     브루누: 고백할 게 하나 있는데 임무에 지장은 없을 겁니다. 비행이 조금 무서워요. 경찰 구 년 동안 자동차 추격전에서도 침착했는데 난기류는 소름이 돋게 해요.
+056. BRUNO: Eu tenho que confessar uma coisa, e prometo que não vai atrapalhar a missão: eu tenho um pouco de medo de voar. Seis anos de polícia, e eu nunca perdi a calma numa perseguição de carro, mas turbulência me deixa de cabelo em pé.
+     브루누: 고백할 게 하나 있는데 임무에 지장은 없을 겁니다. 비행이 조금 무서워요. 경찰 6년 동안 자동차 추격전에서도 침착했는데 난기류는 소름이 돋게 해요.
 
 057. JÚLIA: Sério? Eu amo a decolagem, é a única hora em que eu não consigo pensar em relatório. Mas tenho uma dica: a minha avó, a que reza, me ensinou a respirar contando até quatro. Funciona até pra fiscal de prova.
      줄리아: 정말요? 저는 이륙이 좋아요, 보고서 생각을 못 하는 유일한 순간이거든요. 팁이 하나 있어요. 기도하는 우리 할머니가 숫자를 넷까지 세며 숨 쉬는 법을 가르쳐 주셨어요. 시험 감독관에게도 통해요.
@@ -215,7 +215,7 @@
      브루누: 좋아요, 하지만 심판에 대한 제 의견은 과격합니다. 모든 심판은 2부 리그 팬들로 구성된 배심원에게 재판받아야 한다고 생각해요.
 
 060. JÚLIA: Aproveitando que estamos aqui, eu queria repassar a nossa cobertura, mas baixinho. Eu sou Júlia Ramos, analista, quatro anos na consultoria. O meu último projeto de barragem foi em Minas, e o supervisor era o doutor Álvaro... não, doutor Alberto Mendes.
-     줄리아: 여기 있는 김에 커버를 다시 점검하고 싶은데 작게요. 저는 줄리아 하무스, 분석가, 컨설팅 사 년 차. 마지막 댐 프로젝트는 미나스였고 감독은 알바루 박사... 아니, 알베르투 멘데스 박사였어요.
+     줄리아: 여기 있는 김에 커버를 다시 점검하고 싶은데 작은 소리로 할게요. 저는 줄리아 하무스, 분석가, 컨설팅 사 년 차. 마지막 댐 프로젝트는 미나스였고 감독은 알바루 박사... 아니, 알베르투 멘데스 박사였어요.
 
 061. KAIO: Quase, mas cuidado com o Álvaro. Esse nome é perigoso nesta operação, porque a gente conhece um Álvaro da vida real que não é amigo de ninguém. Troca por outro nome, qualquer um, só que decorado.
      카이우: 거의요, 하지만 알바루는 조심해요. 이 작전에서는 위험한 이름이에요, 우리가 아는 현실의 알바루는 누구의 친구도 아니니까요. 아무 이름으로든 바꾸되 외워 두세요.
@@ -323,7 +323,7 @@
      지에구: 별말씀을요, 영광입니다. 우리 마음의 평화를 보증해 주시는 보험사는 늘 잘 모십니다. 하지만 오늘은 방문에 무게가 더해졌어요. 로베르투 팔캉 박사님이 직접 동행하겠다고 하셨거든요.
 
 093. ROBERTO: Bom dia a todos. Roberto Falcão, diretor de contratos. Perdoem a minha chegada em cima da hora, mas eu faço questão de conhecer pessoalmente quem avalia a nossa obra. Em obra grande, o que não se vê pessoalmente costuma dar problema.
-     로베르투: 안녕하세요, 여러분. 계약 이사 로베르투 팔캉입니다. 임박해서 도착한 걸 양해해 주세요, 우리 공사를 평가하는 분들을 직접 뵙고 싶었습니다. 큰 공사는 직접 보지 않으면 보통 문제가 생기죠.
+     로베르투: 안녕하세요, 여러분. 계약 이사 로베르투 팔캉입니다. 빠듯하게 도착한 걸 양해해 주세요, 우리 공사를 평가하는 분들을 직접 뵙고 싶었습니다. 큰 공사는 직접 보지 않으면 보통 문제가 생기죠.
 
 094. KAIO: Muito prazer, doutor Roberto. A gente agradece a atenção. Na nossa área, o cliente que recebe pessoalmente ajuda muito a acelerar o relatório.
      카이우: 만나서 반갑습니다, 로베르투 박사님. 신경 써 주셔서 감사합니다. 저희 분야에서는 직접 맞이해 주는 고객이 보고서를 빨리 내는 데 큰 도움이 됩니다.
@@ -332,7 +332,7 @@
      로베르투: 그렇죠, 보고서가 빨라지면 증권 갱신도 빨라지고, 은행과 얽힌 골치 아픈 일도 줄어듭니다. 그러니 무엇을 봐야 하는지 말씀하세요, 이 공사의 모든 문을 제한 없이 열어 드리겠습니다.
 
 096. JÚLIA: Obrigada, doutor. Para começar, eu gostaria de ver o cronograma físico atualizado e as medições dos últimos três meses. A política da nossa empresa é conferir sempre a evolução prevista contra a evolução real.
-     줄리아: 감사합니다, 박사님. 우선 최신 물리 공정표와 최근 석 달 치 측정서를 보고 싶습니다. 예정 진행률과 실제 진행률을 대조하는 게 저희 회사 방침입니다.
+     줄리아: 감사합니다, 박사님. 우선 최신 공정 진도표와 최근 석 달 치 측정서를 보고 싶습니다. 예정 진행률과 실제 진행률을 대조하는 게 저희 회사 방침입니다.
 
 097. ROBERTO: Claro, claro. O Diego providencia as medições na sala ao lado. Só peço que a senhora entenda que algumas planilhas são da Pilar Engenharia, nossa subcontratada, e a gente precisa da autorização deles pra compartilhar integralmente.
      로베르투: 물론입니다. 지에구가 옆방에 측정서를 준비해 줄 겁니다. 다만 일부 표는 우리 하청인 필라르 엔지니어링 것이라 전체 공유에는 그쪽 허가가 필요하다는 점을 양해해 주세요.
@@ -344,7 +344,7 @@
      로베르투: 흥미롭네요. 조항을 잘 아는 사람처럼 말씀하시는군요. 이 분야에 얼마나 계셨죠?
 
 100. JÚLIA: Quatro anos. O meu último projeto foi uma barragem em Itabira, com o doutor Alberto Mendes como supervisor. Foi lá que eu aprendi que subcontratada sem acesso aberto vira risco de sinistro.
-     줄리아: 사 년입니다. 마지막 프로젝트는 이타비라 댐이었고 알베르투 멘데스 박사가 감독이었어요. 거기서 공개 접근이 안 되는 하청이 보험 사고 위험이 된다는 걸 배웠습니다.
+     줄리아: 사 년입니다. 마지막 프로젝트는 이타비라 댐이었고 알베르투 멘데스 박사가 감독이었어요. 거기서 자료 접근이 열려 있지 않은 하청이 보험 사고 위험이 된다는 걸 배웠습니다.
 
 101. ROBERTO: Itabira, é? Conheço a região. Ali tem uma barragem de rejeitos, não de água, mas imagino que a senhora tenha se confundido com o termo. Acontece com os mais novos.
      로베르투: 이타비라라고요? 그 지역 압니다. 거기엔 물이 아니라 광미 댐이 있는데, 용어를 혼동하신 것 같군요. 어린 분들에게는 흔한 일이죠.
@@ -362,7 +362,7 @@
      지에구: 마르쿠스 박사님, 이리 오세요. 우리 감리 엔지니어, 이 공사 구석구석을 외우고 있는 분입니다. 마르쿠스, 이분들이 보험사에서 오셨습니다.
 
 105. MARCOS: Bom dia. Marcos Veloso, engenheiro de fiscalização. É um prazer, senhores. Se quiserem percorrer o trecho cinco hoje, eu posso acompanhar com o diretor, desde que vistam o colete e as botas de segurança.
-     마르쿠스: 안녕하세요. 감리 엔지니어 마르쿠스 벨로주입니다. 반갑습니다. 오늘 구간 오를 둘러보시려면 이사님과 함께 안내할 수 있습니다, 조끼와 안전화만 착용하시면요.
+     마르쿠스: 안녕하세요. 감리 엔지니어 마르쿠스 벨로주입니다. 반갑습니다. 오늘 5구간을 둘러보시려면 이사님과 함께 안내할 수 있습니다, 조끼와 안전화만 착용하시면요.
 
 106. KAIO: Seria ótimo, doutor Marcos. Eu gostaria de começar pelo viaduto, que é onde a nossa análise de risco é mais pesada. A Júlia vai cuidando dos números, e o Bruno inspeciona as armaduras.
      카이우: 좋습니다, 마르쿠스 박사님. 위험 분석이 가장 무거운 고가도로부터 시작하고 싶습니다. 줄리아는 숫자를 보고 브루누는 철근 배근을 점검할 겁니다.
@@ -459,4 +459,4 @@
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 회색 차는 필라르와 직접 연결되지 않은 채 "컨설팅 페이퍼 컴퍼니가 임대" 상태로 남김(소유 관계 미확정). 로베르투 팔캉은 "헤나타 박사"의 이름·맥락을 이미 알고 있음(수상함). 마르쿠스는 측정서에 서명하지 않고 '확인함'만 남아 위험을 홀로 짊어질 구조. 추가 합의서 7호, "리야드 참여", 아랍어 통역사.
-- 다음 화로 이어지는 끈: 월요일 오전 10시 큰 회의실에서 열리는 서명식(리야드 투자자 카림 알나세르 관련 암시)에 카이우가 어떻게 들어갈 것인가. 카이우가 어머니에게 한 "목요일 밤 투카 방문" 약속.
+- 다음 화로 이어지는 끈: 월요일 오전 10시 큰 회의실에서 열리는 서명식(리야드 투자자 카림 알나세르 관련 암시)에 카이우가 어떻게 들어갈 것인가. 카이우가 어머니에게 한 "목요일 밤 치주카 방문" 약속.

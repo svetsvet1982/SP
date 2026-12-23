@@ -67,7 +67,7 @@
 ### 장면 2 — 마나우스, 호텔 방, 일요일 밤 (타데우가 전화로 적대적인 질문을 던지며 심문 대비를 시킨다)
 
 014. TADEU: Boa noite, Caio! Ou melhor, boa noite, Kaio, porque o Caio só existe de manhã. Amanhã você vai encontrar gente que faz pergunta de um jeito que não é simpático. Hoje a gente treina isso, e eu vou fazer o papel do mau.
-     타데우: 좋은 저녁이에요, 카이우! 아니 카이우 씨, 카이우는 아침에만 존재하니까요. 내일은 친절하지 않은 방식으로 질문하는 사람들을 만날 거예요. 오늘은 그걸 연습하고 내가 악역을 맡을게요.
+     타데우: 좋은 저녁이야, 알메이다 씨! 아니 카이우, 알메이다 씨는 아침에만 존재하니까. 내일은 친절하지 않은 방식으로 질문하는 사람들을 만날 거야. 오늘은 그걸 연습할 건데 내가 악역을 맡을게.
 
 015. KAIO: Eu já fui interrogado em treino na academia, mas sempre dava vontade de rir. O instrutor tinha uma voz de desenho animado, tá ligado?
      카이우: 훈련원에서 심문 훈련은 받아 봤는데 늘 웃음이 났어요. 교관이 만화 목소리를 갖고 있었거든요, 알죠?
@@ -75,7 +75,7 @@
 016. TADEU: Pois eu não tenho voz de desenho animado, tenho voz de capataz com sono. Primeira regra da preparação: antes de entrar, decida o que você nunca vai dizer. Anota três coisas que ficam trancadas, aconteça o que acontecer.
      타데우: 난 만화 목소리가 아니라 졸린 감독관 목소리야. 준비의 첫 번째 규칙: 들어가기 전에 절대 말하지 않을 것을 정해 둬. 무슨 일이 있어도 잠가 둘 세 가지를 적어.
 
-017. KAIO: Anotei: o meu nome verdadeiro, o nome do Zé e o nome da seu Tião. Esses três nunca saem da minha boca, nem de brincadeira.
+017. KAIO: Anotei: o meu nome verdadeiro, o nome do Zé e o nome do seu Tião. Esses três nunca saem da minha boca, nem de brincadeira.
      카이우: 적었어요. 내 진짜 이름, 제의 이름, 티앙 씨의 이름이요. 이 셋은 농담으로도 절대 입 밖에 안 내요.
 
 018. TADEU: Boa. Segunda regra: responda só o que perguntaram, e pare. Quem fala demais está tentando convencer, e quem tenta convencer parece que mente. Começa: "Qual é o seu trabalho aqui em Manaus, senhor Caio?"
@@ -126,18 +126,18 @@
 033. KAIO: "O tempo vai virar" e o motor liga. Se isso acontecer, Tadeu, eu vou jurar que o céu estava nublado, mesmo debaixo de sol.
      카이우: "날씨가 바뀌겠네요" 하면 시동이 걸린다. 그런 일이 생기면 타데우, 햇볕 아래에서도 하늘이 흐렸다고 맹세할게요.
 
-034. TADEU: Faça isso. E dorme cedo, que o Bené, o capataz, me parece o tipo de gente que acorda às cinco e faz pergunta às cinco e cinco. Boa noite, Kaio, e que o pequi te proteja.
+034. TADEU: Faça isso. E durma cedo, que o Bené, o capataz, me parece o tipo de gente que acorda às cinco e faz pergunta às cinco e cinco. Boa noite, Kaio, e que o pequi te proteja.
      타데우: 그렇게 해요. 그리고 일찍 자요, 감독관 베네는 5시에 일어나 5시 5분에 질문하는 부류 같으니까요. 잘 자요, 카이우, 피키가 지켜 주길 빌어요.
 
 ### 장면 3 — 마나우스, 아침 시장, 월요일 (제 두 히우를 만나 광산 길을 확인한다)
 035. ZÉ: Olha ele, o carioca! Chegou cedo, e de camisa de linho, que beleza. Parece um dono de hotel.
-     제: 어이, 리우 친구! 일찍 왔네, 게다가 린넨 셔츠까지. 호텔 주인 같군.
+     제: 어이, 리우 친구! 일찍 왔네, 게다가 리넨 셔츠까지. 호텔 주인 같군.
 
 036. KAIO: Bom dia, Zé. Eu estou me fazendo passar por consultor, então preciso ter cara de quem não anda no mato.
      카이우: 안녕하세요, 제. 컨설턴트인 척하는 중이라 숲을 안 다니는 사람 같은 얼굴이어야 해요.
 
 037. ZÉ: Ha, ha. Você tem cara de gente que nunca viu mosquito. Toma aqui, o tucumã que eu prometi. Experimenta, é de graça.
-     제: 하하. 모기 한 번 못 본 사람 얼굴이야. 약속한 투쿠마 여기 있어. 먹어 봐, 공짜야.
+     제: 하하. 모기 한 번 못 본 사람 얼굴이야. 약속한 투쿠망 여기 있어. 먹어 봐, 공짜야.
 
 038. KAIO: Obrigado, mas depois, tá? Eu ainda estou me acostumando com a comida daqui. Vamos andando e conversando, para a gente não parar muito.
      카이우: 고맙지만 나중에요, 알겠죠? 아직 여기 음식에 적응 중이에요. 한곳에 오래 서 있지 않게 걸으면서 이야기해요.
@@ -179,7 +179,7 @@
      카이우: 현금에 이름도 없다. 전형적이네요. 고마워요, 제, 이미 큰 도움이 됐어요.
 
 051. ZÉ: Que nada. Vai com Deus, e leva o tucumã no bolso, que a fome no mato não avisa.
-     제: 별말씀을. 하느님과 함께 가고 투쿠마는 주머니에 넣어 가. 숲속 허기는 미리 알려 주지 않으니까.
+     제: 별말씀을. 하느님과 함께 가고 투쿠망은 주머니에 넣어 가. 숲속 허기는 미리 알려 주지 않으니까.
 
 
 ### 장면 4 — 마나우스, 소형 비행장 격납고, 월요일 오후 (니우송과 축구 입씨름, 비행 준비)
@@ -205,13 +205,13 @@
      니우송: 아이고, 생각 좀 해 볼게요. 아들이 태어났을 때였는데 걔가 벌써 여섯 살이에요. 비관적이어야 할 이유가 충분하죠.
 
 059. KAIO: Seis anos! Aí, sim, eu me sinto melhor. O meu time só ficou quatro anos sem ganhar nada.
-     카이우: 육 년이라니! 그러니 마음이 좀 놓이네요. 우리 팀은 사 년밖에 못 이겼거든요.
+     카이우: 육 년이라니! 그러니 마음이 좀 놓이네요. 우리 팀은 사 년 동안만 아무것도 못 이겼어요.
 
 060. NILSON: A diferença é que vocês cariocas reclamam em voz alta e nós, os do norte, reclamamos com sorriso. É questão de educação.
      니우송: 차이는 리우 사람들은 큰 소리로 불평하고 우리 북부 사람은 웃으면서 불평한다는 거예요. 예의의 문제죠.
 
 061. KAIO: Boa, vou usar isso com a minha mãe, que reclama sempre do goleiro. Mas voltando ao voo, o avião está pronto?
-     카이우: 좋네요, 어머니께 써먹어야겠어요. 골키퍼 얘기를 늘 불평하시거든요. 하지만 비행 얘기로 돌아가서, 비행기는 준비됐어요?
+     카이우: 좋네요, 어머니께 써먹어야겠어요. 늘 골키퍼를 불평하시거든요. 하지만 비행 얘기로 돌아가서, 비행기는 준비됐어요?
 
 062. NILSON: Pronto e limpinho. Só uma pergunta: o senhor tem medo de avião pequeno? Esse aqui balança um pouco, tipo uma canoa no ar.
      니우송: 준비됐고 깨끗해요. 한 가지만 물어볼게요. 작은 비행기 무서워하세요? 이건 조금 흔들려요, 하늘을 나는 카누 같아요.
@@ -243,13 +243,13 @@
      카이우: 북부에 있어요, 엄마, 출장 중이에요. 말한 대로 통상 업무예요. 그래도 여긴 아름다워요, 강이 엄청 커요.
 
 071. NEIDE: Que Deus te proteja, meu filho. Hoje eu acendi uma vela na igreja de São Judas e pedi para você voltar com saúde.
-     네이지: 하느님이 널 지켜 주시기를, 아들. 오늘 성당에서 성 유다 초를 켜고 네가 건강하게 돌아오도록 기도했어.
+     네이지: 하느님이 널 지켜 주시기를, 아들. 오늘 성 유다 성당에서 초를 켜고 네가 건강하게 돌아오도록 기도했어.
 
 072. KAIO: Obrigado, mãe. A senhora sempre reza por mim e eu sinto isso, mesmo de longe.
      카이우: 고마워요, 엄마. 늘 저를 위해 기도해 주시고, 멀리 있어도 그게 느껴져요.
 
 073. NEIDE: E a dona Lourdes, a minha vizinha da igreja evangélica, mandou um recado: ela também está orando por você, com o jeitinho dela.
-     네이지: 그리고 복음교회 다니는 이웃 로르지스 부인이 말을 전했어. 그분도 자기 방식으로 너를 위해 기도하신단다.
+     네이지: 그리고 개신교 교회 다니는 이웃 로우르지스 부인이 말을 전했어. 그분도 자기 방식으로 너를 위해 기도하신단다.
 
 074. KAIO: Que linda. Diz para ela que eu agradeço, e que quando voltar eu vou comer o bolo de fubá dela.
      카이우: 정말 고마운 분이네요. 감사하다고 전해 주세요. 돌아가면 그분 옥수수 케이크를 먹겠다고요.
@@ -261,7 +261,7 @@
      카이우: 봤어요, 엄마. 일 대 일, 동점 골이 후반 사십오 분에 나왔어요. 호텔 안에서 소리 지를 뻔했어요.
 
 077. NEIDE: Eu gritei mesmo. A dona Lourdes bateu na parede para ver se estava tudo bem. Nós rimos até chorar.
-     네이지: 나는 정말 소리 질렀어. 로르지스 부인이 벽을 두드려서 괜찮은지 물었지. 우리는 눈물이 나도록 웃었어.
+     네이지: 나는 정말 소리 질렀어. 로우르지스 부인이 벽을 두드려서 괜찮은지 물었지. 우리는 눈물이 나도록 웃었어.
 
 078. KAIO: Essa cena eu queria ter visto. Mãe, preciso desligar, que amanhã levanto cedo. A senhora dorme bem, tá?
      카이우: 그 장면을 보고 싶었어요. 엄마, 끊어야 해요. 내일 일찍 일어나요. 푹 주무세요, 알았죠?
@@ -284,13 +284,13 @@
      카이우: 광산 말씀이죠? 엔진 소리가 바뀌는 게 들려요. 내려가는 건가요?
 
 084. NILSON: Só um pouco, para você olhar. Está vendo aquelas manchas marrons no meio do verde? São buracos feitos por máquina, de dois ou três campos de futebol cada um.
-     니우송: 조금만 내려가요, 보시라고요. 초록 사이 갈색 얼룩 보이죠? 기계로 판 구덩이이고, 하나가 축구장 두세 개 크기예요.
+     니우송: 조금만 내려가는 거예요, 보시라고요. 초록 사이 갈색 얼룩 보이죠? 기계로 판 구덩이이고, 하나가 축구장 두세 개 크기예요.
 
 085. KAIO: Égua, parece uma ferida aberta. E a água ali embaixo, por que tem aquela cor de leite?
      카이우: 아이고, 열린 상처 같아요. 아래 물은 왜 우유 색이에요?
 
 086. NILSON: É a lama que sai do trabalho. Eles lavam a terra com água para separar o ouro, e a lama desce para o rio e mata os peixes.
-     니우송: 작업에서 나오는 진흙이에요. 금을 가르려고 흙을 물로 씻고, 진흙이 강으로 내려가 물고기를 죽여요.
+     니우송: 작업에서 나오는 진흙이에요. 금을 분리하려고 흙을 물로 씻고, 진흙이 강으로 내려가 물고기를 죽여요.
 
 087. KAIO: E o mercúrio? Eu li que eles usam mercúrio para juntar as partículas de ouro.
      카이우: 수은은요? 금 입자를 모으려고 수은을 쓴다고 읽었어요.
@@ -325,7 +325,7 @@
      베네: 고이아니아? 엄청 멀리서 왔네. 그런데 누가 자네를 여기 보냈지? 여기선 부름 없이는 아무도 안 와.
 
 097. KAIO: Ninguém me mandou, seu Bené. Eu estou pesquisando rotas por conta própria, e o Nilson disse que aqui o rio é fundo no inverno.
-     카이우: 아무도 안 보냈습니다, 베네 씨. 제 힘으로 경로를 조사 중인데, 니우송이 여기 강이 겨울에 깊다고 하더군요.
+     카이우: 아무도 안 보냈습니다, 베네 씨. 제 힘으로 경로를 조사 중인데, 니우송이 여기 강이 우기에 깊다고 하더군요.
 
 098. BENÉ: Fundo é, fundo é. Mas pra quê uma empresa de Goiânia quer saber do nosso rio? Isso me cheira a coisa de governo.
      베네: 깊긴 해, 깊지. 그런데 고이아니아 회사가 우리 강을 왜 알고 싶어 해? 정부 일 냄새가 나는데.
@@ -334,7 +334,7 @@
      카이우: 정부는 아닙니다, 다행히요. 디젤이 너무 비싸서 제 고객이 배가 트럭보다 싼지 시험해 보려 해요.
 
 100. BENÉ: Ah, o diesel. Aí eu te entendo, que o meu gerador come tudo o que eu pago. Você gosta de pequi, rapaz?
-     베네: 아, 디젤. 그건 이해해. 내 발전기가 내가 쓰는 걸 다 먹어 치우거든. 자네 피키 좋아하나?
+     베네: 아, 디젤. 그건 이해해. 내 발전기가 내가 쓰는 돈을 다 먹어 치우거든. 자네 피키 좋아하나?
 
 101. KAIO: Tem gente que ama, seu Bené, e eu respeito de longe. Aquele espinho interno me ensinou uma lição.
      카이우: 사랑하는 사람이 있지만 저는 멀리서 존중해요, 베네 씨. 그 안쪽 가시가 교훈을 줬거든요.
@@ -402,7 +402,7 @@
      카이우: 인내심에 감사합니다, 베네 씨. 고객이 승인하면 더 차분히 이야기하러 다시 오겠습니다.
 
 122. BENÉ: Volta, mas avisa antes pelo Nilson, que eu não gosto de visita de surpresa. E leva isso aqui: um pedaço de pirarucu seco.
-     베네: 와, 하지만 전에 니우송을 통해 알려. 깜짝 방문은 싫어. 그리고 이거 가져가, 말린 피라루쿠 한 토막이야.
+     베네: 와, 하지만 미리 니우송을 통해 알려. 깜짝 방문은 싫어. 그리고 이거 가져가, 말린 피라루쿠 한 토막이야.
 
 123. KAIO: Ah, que gentileza! Agradeço de coração. Vou comer no hotel, com farinha.
      카이우: 아, 친절하시네요! 진심으로 감사합니다. 호텔에서 파리냐와 먹을게요.
@@ -440,7 +440,7 @@
      카이우: 번호를 기억해요? 일부라도 도움이 돼요.
 
 134. NILSON: Lembro do começo: "AM, 07" e depois um oito. O resto estava sujo de lodo, não consegui ler.
-     니우송: 앞부분은 기억해요. "AM, 07" 그리고 팔이었어요. 나머지는 진흙으로 더러워서 못 읽었어요.
+     니우송: 앞부분은 기억해요. "AM, 07" 그리고 8이었어요. 나머지는 진흙으로 더러워서 못 읽었어요.
 
 135. KAIO: Já ajudou muito. Eu vou passar essa pista ao Tadeu, que ele acha dono de barco até no fundo do mar.
      카이우: 이미 큰 도움이에요. 이 단서를 타데우에게 넘길게요. 그 친구는 바다 밑에 있는 배 주인도 찾아내요.

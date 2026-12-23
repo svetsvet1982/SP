@@ -61,7 +61,7 @@
      카이우: 네, 그리고 제 세계에서는 접촉 자체가 빨라야 해요. 물건이 평범한 부딪침 속에서 2초 만에 손을 바꾸는 것, 우리가 브러시 패스, 즉 스치듯 전달이라 부르는 거죠.
 
 012. INÊS: Em português a gente chama de passagem rápida, mas confesso que brush pass soa mais interessante, quase nome de filme.
-     이네스: 포르투갈어로는 스치는 전달이라 하지만 브러시 패스가 더 흥미롭게 들려요, 영화 제목 같네요.
+     이네스: 포르투갈어로는 빠른 전달이라 하지만 브러시 패스가 더 흥미롭게 들려요, 영화 제목 같네요.
 
 013. KAIO: Só que a passagem também corre risco, então a regra número um é quem passa nunca saber o que está carregando.
      카이우: 다만 그 전달에도 위험이 따르니 첫째 규칙은 건네는 사람이 자기가 나르는 게 뭔지 모르는 겁니다.
@@ -142,8 +142,8 @@
 037. KAIO: Eu pus a mão no fogo por ela depois de duas horas de conversa, mas o Tadeu pesquisou o histórico dela e eu prefiro que ele fale.
      카이우: 두 시간 얘기해 보고 저는 보증했어요. 하지만 타데우가 그녀 이력을 조사했으니 그가 말하는 게 낫겠습니다.
 
-038. TADEU: Pois é, visse? A doutora tem vinte anos de carreira, nunca teve processo disciplinar e a única mancha é uma multa de estacionamento em dois mil e quinze.
-     타데우: 그렇지, 알지? 박사님은 경력 20년에 징계 이력도 없고 유일한 얼룩이라곤 2015년 주차 위반 딱지 하나야.
+038. TADEU: Pois é, visse? A doutora tem dezoito anos de carreira, nunca teve processo disciplinar e a única mancha é uma multa de estacionamento em dois mil e quinze.
+     타데우: 그렇지, 알지? 박사님은 경력 18년에 징계 이력도 없고 유일한 얼룩이라곤 2015년 주차 위반 딱지 하나야.
 
 039. HELENA: Multa de estacionamento eu aceito, o que eu não aceito é cliente em comum com a construtora de Luanda, e isso o Tadeu precisa me dizer agora.
      엘레나: 주차 위반은 받아들이지. 내가 못 받아들이는 건 루안다 건설사와 공통 의뢰인이 있다는 거야. 그건 타데우가 지금 말해야 해.
@@ -211,7 +211,7 @@
      아멜리아: 그에게는 화물기에서 일하는 사촌이 있어요. 작은 짐은 모른 척해 주는 사람인데 포장만 아주 무난하면 돼요.
 
 060. KAIO: Perfeito, então a mensagem que você leva é: o livro vai para o Diogo, no Chiado, e a frase de reconhecimento chega por um segundo canal na quinta-feira.
-     카이우: 완벽해요. 그럼 당신이 전할 말은 이거예요. 책은 시아두의 디오구에게 가고, 인식 문장은 목요일에 두 번째 채널로 도착한다.
+     카이우: 완벽해요. 그럼 당신이 전할 말은 이거예요. 책은 시아두의 디오구에게 가고, 인식 문장은 목요일에 두 번째 채널로 도착해요.
 
 061. AMÉLIA: Combinado. Mas, Kaio, deixa eu ser franca: se o coronel Zacarias descobrir, ele não vai atrás só do Joaquim, vai atrás de quem falou com ele.
      아멜리아: 알겠어요. 하지만 카이우, 솔직히 말할게요. 자카리아스 대령이 알아내면 조아킹만이 아니라 그와 얘기한 사람을 쫓을 거예요.
@@ -325,7 +325,7 @@
 
 ### 장면 7 — 리스본, 이네스의 사무실, 수요일 저녁 (타데우가 사본 일부를 분석한다)
 096. TADEU: Kaio, a doutora Inês me mandou a foto das três primeiras páginas do livro, e, arretado, esse contador do Mbala escrevia melhor do que muito escritor.
-     타데우: 카이우, 이네스 박사가 책 첫 세 쪽 사진을 보냈는데 정말 대단하다. 이 음발라라는 회계사는 웬만한 작가보다 글씨를 잘 써.
+     타데우: 카이우, 이네스 박사가 책 첫 세 쪽 사진을 보냈는데 정말 대단해. 이 음발라라는 회계사는 웬만한 작가보다 글씨를 잘 써.
 
 097. KAIO: Esquece a caligrafia, Tadeu, o que me interessa é o conteúdo: tem data, valor e nome de beneficiário, como a gente imaginava?
      카이우: 글씨는 잊어, 타데우. 내가 궁금한 건 내용이야. 우리가 예상한 대로 날짜, 금액, 수취인 이름이 있어?
@@ -354,7 +354,7 @@
 105. INÊS: Está bem, eu seguro a caneta, mas se aparecer um risco de eles destruírem provas, eu vou ter de agir independentemente da vossa agenda.
      이네스: 알겠어요, 펜은 잡고 있을게요. 하지만 그들이 증거를 파기할 위험이 생기면 당신들 일정과 상관없이 움직여야 해요.
 
-106. KAIO: Justo, e eu não quero mesmo ser o motivo de a senhora quebrar o seu dever profissional, então a gente combina que você me avisa antes.
+106. KAIO: Justo, e eu não quero mesmo ser o motivo de a senhora quebrar o seu dever profissional, então a gente combina que a senhora me avisa antes.
      카이우: 합당해요. 박사님이 직업 의무를 어기는 이유가 제가 되고 싶진 않아요. 그러니 움직이기 전에 저에게 알려 주기로 하죠.
 
 107. TADEU: Outra coisa: tem uma linha no final da terceira página escrita com tinta diferente, e eu acho que o Mbala acrescentou depois, só que não consigo ler a palavra.
@@ -383,14 +383,14 @@
 114. KAIO: Pode ser só precaução, ele é um homem cuidadoso, e talvez tenha trocado de aparelho para evitar rastreio.
      카이우: 단순한 조심일 수도 있어요. 신중한 사람이니 추적을 피하려고 기기를 바꿨을지도요.
 
-115. AMÉLIA: Também pensei isso, mas a mulher dele, a dona Conceição, ligou para a minha redação, chorando, dizendo que dois homens de camisa preta estiveram em casa.
-     아멜리아: 저도 그렇게 생각했는데 부인인 콘세이상 씨가 제 편집국에 울면서 전화했어요. 검은 셔츠를 입은 남자 둘이 집에 왔었대요.
+115. AMÉLIA: Também pensei isso, mas a mulher dele ligou para a minha redação, chorando, dizendo que dois homens de camisa preta estiveram em casa.
+     아멜리아: 저도 그렇게 생각했는데 부인이 제 편집국에 울면서 전화했어요. 검은 셔츠를 입은 남자 둘이 집에 왔었대요.
 
 116. KAIO: Camisa preta, é o jeito do pessoal do coronel Zacarias se vestir quando quer que todo mundo perceba que eles estão por perto.
      카이우: 검은 셔츠, 자카리아스 대령 부하들이 자기들이 근처에 있다는 걸 모두에게 알리고 싶을 때 입는 옷차림이죠.
 
-117. AMÉLIA: Eles disseram que só queriam conversar, mas levaram o computador do escritório, e a dona Conceição não sabe para onde foi o marido.
-     아멜리아: 그냥 얘기하러 왔다고 했지만 사무실 컴퓨터를 가져갔고, 콘세이상 씨는 남편이 어디로 갔는지 몰라요. |
+117. AMÉLIA: Eles disseram que só queriam conversar, mas levaram o computador do escritório, e a mulher dele não sabe para onde foi o marido.
+     아멜리아: 그냥 얘기하러 왔다고 했지만 사무실 컴퓨터를 가져갔고, 부인은 남편이 어디로 갔는지 몰라요.
 
 118. KAIO: Então o livro que está a caminho de Lisboa pode ser a única cópia que sobrou, e se o primo do voo de carga falhar, a gente perdeu tudo.
      카이우: 그렇다면 리스본으로 오는 그 책이 남은 유일한 사본일 수 있어요. 화물기 사촌이 실패하면 우린 전부 잃는 거죠.
@@ -419,7 +419,7 @@
      카이우: 팀장님, 음발라가 사라졌고 그의 컴퓨터는 압수됐어요. 우리에게 있는 건 책 세 쪽과 카쿠아쿠 주소 단서뿐입니다.
 
 126. HELENA: Eu li o relatório do Tadeu, Kaio, e antes que você diga qualquer besteira, a resposta é não, você não vai a Luanda sozinho.
-     엘레나: 타데우 보고서 읽었어, 카이우. 네가 허튼소리 하기 전에 먼저 말하는데 대답은 안 돼야. 혼자 루안다에 못 가.
+     엘레나: 타데우 보고서 읽었어, 카이우. 네가 허튼소리 하기 전에 먼저 말하는데 대답은 '안 돼'야. 혼자 루안다에 못 가.
 
 127. KAIO: Eu não ia dizer isso, ia dizer que a gente precisa pensar no que fazer se o livro não chegar, porque eu não vou deixar o Mbala na mão.
      카이우: 그 말 하려던 게 아니에요. 책이 도착하지 않으면 어떻게 할지 생각해야 한다고 하려 했어요. 저는 음발라를 버리지 않을 겁니다.

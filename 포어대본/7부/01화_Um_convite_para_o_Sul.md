@@ -29,7 +29,7 @@
      카이우: 좋은 아침이에요, 엘레나. 9시 전에 오라고 하셔서 탕비실에도 안 들르고 바로 왔어요. 솔직히 저한테는 엄청난 희생이죠.
 
 002. HELENA: Bom dia, Kaio. Senta aí e fecha a porta, uai. Faz três semanas que o dossiê da Alvorada foi selado em menos de um dia, e eu ainda não consegui engolir esse trem. Mas o chefe mandou virar a página, então nós vamos virar.
-     엘레나: 좋은 아침, 카이우. 앉아서 문 좀 닫아, 어서. 알바라다 건설 서류가 하루도 안 돼 봉인된 지 3주나 됐는데 난 아직도 그 일이 삼켜지질 않아. 하지만 윗선이 페이지를 넘기라고 했으니 넘겨야지.
+     엘레나: 좋은 아침, 카이우. 앉아서 문 좀 닫아, 어서. 알보라다 건설 서류가 하루도 안 돼 봉인된 지 3주나 됐는데 난 아직도 그 일이 삼켜지질 않아. 하지만 윗선이 페이지를 넘기라고 했으니 넘겨야지.
 
 003. KAIO: Virar a página é fácil de dizer. Eu ainda acordo de madrugada pensando no Marcos Veloso e em todas aquelas planilhas que ninguém vai ler.
      카이우: 페이지를 넘기라는 말은 하기 쉽죠. 저는 아직도 새벽에 깨서 마르쿠스 벨로주와 아무도 읽지 않을 그 엑셀 자료들을 생각해요.
@@ -53,7 +53,7 @@
      타데우: 세상에, 그 정원을 제가 이틀 밤 잠도 안 자고 풀었잖아요, 아시죠? 암호는 우스운데 그 뒤에 있는 논리는 진짜 기가 막히게 잘 짜여 있어요.
 
 010. HELENA: Tadeu, você entrou na minha sala sem bater de novo. Mas, já que está aqui, explica pro Kaio o que você achou, e explica devagar, porque ele ainda está de ressaca de Alvorada.
-     엘레나: 타데우, 또 노크도 없이 들어왔네. 어쨌든 왔으니 네가 찾은 걸 카이우한테 설명해 줘. 천천히 해, 이 친구는 아직 알바라다 후유증이 있으니까.
+     엘레나: 타데우, 또 노크도 없이 들어왔네. 어쨌든 왔으니 네가 찾은 걸 카이우한테 설명해 줘. 천천히 해, 이 친구는 아직 알보라다 후유증이 있으니까.
 
 011. TADEU: Então, Kaio, é o seguinte: o avião decolava de uma pista perto de Santa Cruz de la Sierra, a droga seguia por terra até a Colômbia, e de lá virava carga legítima de flores e café rumo a Lisboa.
      타데우: 그러니까 카이우, 이렇습니다. 비행기는 산타크루스 데 라 시에라 근처 활주로에서 떴고, 마약은 육로로 콜롬비아까지 가서 거기서 합법 화물인 꽃과 커피로 둔갑해 리스본으로 가요.
@@ -68,7 +68,7 @@
      카이우: 그럼 이 정원에서 제 역할은 뭐죠? 식물에 물 주기인가요, 잡초 뽑기인가요?
 
 015. HELENA: Primeiro, olhar. Você viaja pra Bogotá na segunda de madrugada, encontra a colombiana, e daí a gente decide se você sobe pra Bolívia. Nada de heroísmo, nada de improviso, entendeu bem?
-     엘레나: 먼저는 보는 거야. 월요일 새벽에 보고타로 가서 콜롬비아 연락책을 만나고, 그다음에 볼리비아로 올라갈지 결정해. 영웅 행세도 즉흥 행동도 안 돼, 알겠지?
+     엘레나: 먼저 보는 거야. 월요일 새벽에 보고타로 가서 콜롬비아 연락책을 만나고, 그다음에 볼리비아로 올라갈지 결정해. 영웅 행세도 즉흥 행동도 안 돼, 알겠지?
 
 016. KAIO: Entendi. Mas eu confesso que fico com o pé atrás quando alguém me manda olhar e não mexer, porque na minha experiência isso dura até o primeiro problema.
      카이우: 알겠어요. 그런데 보기만 하고 건드리지 말라는 말을 들으면 솔직히 미심쩍어요. 제 경험상 그런 지시는 첫 문제가 터질 때까지만 유효하더라고요.
@@ -83,7 +83,7 @@
      카이우: 그 말이 위로도 되고 무섭기도 해요, 타데우. 엘레나, 위장 신분은 늘 쓰던 걸로 하나요?
 
 020. HELENA: Nó, nunca é a de sempre. Você vai ser consultor de logística de cargas perecíveis, um sujeito que ajuda exportador pequeno a mandar flor e fruta sem estragar no caminho. Tadeu, ele é seu até meio-dia.
-     엘레나: 아이고, 늘 쓰던 건 아니지. 넌 변하기 쉬운 화물 물류 컨설턴트가 되는 거야. 작은 수출업자들이 꽃과 과일을 상하지 않게 보내도록 돕는 사람. 타데우, 정오까지는 이 친구 네 거야.
+     엘레나: 아이고, 늘 쓰던 건 아니지. 넌 상하기 쉬운 화물 물류 컨설턴트가 되는 거야. 작은 수출업자들이 꽃과 과일을 상하지 않게 보내도록 돕는 사람. 타데우, 정오까지는 이 친구 네 거야.
 
 021. TADEU: Arretado! Vem comigo, Kaio, que eu já deixei a sua nova vida impressa e plastificada. Só falta você aprender a mentir sem tirar nem pôr.
      타데우: 아주 좋아요! 따라와요, 카이우. 새 인생은 이미 출력해서 코팅까지 해 뒀어요. 이제 하나도 틀리지 않게 거짓말하는 법만 배우면 돼요.
@@ -120,7 +120,7 @@
 031. TADEU: Ela fica sentada, mas vai ficar com o pé atrás, que é o objetivo da frase. A resposta certa vira uma senha de verdade, e uma resposta torta é um alarme. Vamos treinar: eu sou a Camila, e você chega na mesa com o jornal. Pode começar.
      타데우: 앉아 있기는 하겠지만 경계할 거예요. 그게 이 문장의 목적이니까요. 맞는 대답은 진짜 암호가 되고, 어긋난 대답은 경보가 돼요. 연습해 봐요. 제가 카밀라고, 당신은 신문을 들고 테이블에 도착하는 거예요. 시작해요.
 
-032. KAIO: Boa tarde, tem lugar? Eu li que este café é bom e que as mesas ficam longe da janela. Peço desculpa, eu vim de longe e deixei o jornal cair nesta mesa, pode deixar aí do lado da xícara.
+032. KAIO: Boa tarde, tem lugar? Eu li que este café é bom e que as mesas ficam longe da janela. Peço desculpas, eu vim de longe e deixei o jornal cair nesta mesa, pode deixar aí do lado da xícara.
      카이우: 안녕하세요, 자리 있나요? 이 카페가 맛있고 테이블이 창가에서 멀다고 읽었어요. 죄송해요, 먼 데서 와서 이 테이블에 신문을 떨어뜨렸네요. 컵 옆에 그냥 두세요.
 
 033. TADEU: Nota três de dez. Você explicou demais, e quem explica demais parece que ensaiou. Na vida real o sinal fica no lugar antes de você chegar, você senta e espera, e a pessoa vem até você. Quem se aproxima primeiro é sempre quem já te reconheceu.
@@ -170,7 +170,7 @@
      카이우: 자연스러운 팔 동작이었어요, 타데우. 축구는 몸싸움이 있는 경기인데 규칙이 팔도 방어할 권리가 있다는 걸 이해해야죠.
 
 048. TADEU: Oxente, essa é a melhor defesa que eu já ouvi na vida! Vou mandar a sua tese pro time do meu bairro lá no Recife, que perde de um jeito muito mais criativo que o seu.
-     타데우: 세상에, 제가 평생 들은 변호 중 최고예요! 그 논리를 우리 동네 레시피 팀에 보낼게요. 그 팀은 당신네보다 훨씬 창의적으로 지거든요.
+     타데우: 세상에, 제가 평생 들은 변호 중 최고예요! 그 논리를 우리 동네 헤시피 팀에 보낼게요. 그 팀은 당신네보다 훨씬 창의적으로 지거든요.
 
 049. KAIO: O time do seu bairro perde com estilo, eu reconheço. Mas o Azulão perde com paixão, e paixão, mermão, não tem VAR que explique.
      카이우: 당신 동네 팀이 스타일 있게 지는 건 인정해요. 하지만 아줄랑은 열정으로 지고, 열정은 말이죠, VAR로도 설명이 안 돼요.
@@ -201,11 +201,11 @@
 057. NEIDE: Ai, não me faça rir de político, que eu ainda estou brava. Dona Zélia, que é da igreja ao lado, disse que vai rezar pelo vereador, e eu falei: reza mesmo, porque só milagre resolve.
      네이지: 아이고, 정치인 얘기로 웃기지 마라, 아직 화나 있으니까. 옆 교회 자매 젤리아 부인이 시의원을 위해 기도한다기에 내가 그랬지. 기도해요, 기적이 아니면 해결이 안 되니까.
 
-058. KAIO: A dona Zélia é gente boa, mãe. E a oração dela, a da senhora e a minha, juntas, quem sabe não fazem uma ponte virar uma rua de verdade.
-     카이우: 젤리아 부인은 좋은 분이에요, 엄마. 그분 기도와 엄마 기도와 제 기도를 합치면 어쩌면 길 한 줄이 진짜 도로가 될지도 모르죠.
+058. KAIO: A dona Zélia é gente boa, mãe. E a oração dela, a da senhora e a minha, juntas, quem sabe não fazem uma placa virar uma rua de verdade.
+     카이우: 젤리아 부인은 좋은 분이에요, 엄마. 그분 기도와 엄마 기도와 제 기도를 합치면 어쩌면 표지판 하나가 진짜 도로로 바뀔지도 모르죠.
 
 059. NEIDE: Ela me convidou pra novena de quinta-feira lá na igreja dela, e eu falei que vou, porque o Deus delas é o mesmo que o meu, só que com mais violão e mais palma.
-     네이지: 그분이 목요일 그분 교회 구일기도에 초대했고 나는 간다고 했단다. 그분들 하느님도 내 하느님과 같은 분이거든, 기타와 박수가 좀 더 많을 뿐이지.
+     네이지: 그분이 목요일 그분 교회 9일 기도에 초대했고 나는 간다고 했단다. 그분들 하느님도 내 하느님과 같은 분이거든, 기타와 박수가 좀 더 많을 뿐이지.
 
 060. KAIO: Isso é bonito, mãe. Deus deve gostar de ver vocês duas rezando no mesmo bairro, cada uma no seu jeito, mas uma torcendo pela outra.
      카이우: 아름다워요, 엄마. 두 분이 같은 동네에서 각자 방식으로 기도하면서 서로를 위해 응원하는 모습을 하느님도 좋아하시겠어요.
@@ -237,27 +237,27 @@
      카이우: 이 문제에선 이카루 편이야. 내가 아는 곡만 연주한다면 말이지. 지난번엔 '실험 재즈'라는 걸 연주해서 장모님이 방을 나가셨잖아.
 
 069. ÍCARO: Aquilo não era jazz experimental, era Tom Jobim com uns acordes diferentes, e a sua sogra, quer dizer, a minha mãe, nunca deu valor pra inovação, tá ligado?
-     이카루: 그건 실험 재즈가 아니라 조금 다른 코드의 톰 조빙이었어. 그리고 형 장모님, 그러니까 우리 엄마는 혁신을 한 번도 쳐준 적이 없잖아, 알지?
+     이카루: 그건 실험 재즈가 아니라 조금 다른 코드의 톰 조빙이었어. 그리고 매형 장모님, 그러니까 우리 엄마는 혁신을 한 번도 쳐준 적이 없잖아, 알지?
 
 070. LUÍZA: Eu escuto vocês dois e lembro por que eu ensino história: tudo que a humanidade já errou, esses dois repetem em menos de cinco minutos, com direito a violão.
      루이자: 너희 둘을 보면 내가 왜 역사를 가르치는지 생각나. 인류가 저지른 모든 실수를 이 둘은 5분도 안 돼 기타 반주까지 곁들여 반복해.
 
 071. ÍCARO: Falando em história, cunhado, a Lu me contou que você vai viajar de novo. Será que é pra aquele lugar onde as flores têm preço de ouro? Ouvi dizer que a coisa lá é grande.
-     이카루: 역사 얘기가 나왔으니 말인데, 형, 누나가 형이 또 출장 간다고 하던데. 혹시 꽃 값이 금값인 그 동네로 가는 거야? 거기 규모가 엄청나다고 들었거든.
+     이카루: 역사 얘기가 나왔으니 말인데, 매형, 누나가 매형 또 출장 간다고 하던데. 혹시 꽃 값이 금값인 그 동네로 가는 거야? 거기 규모가 엄청나다고 들었거든.
 
 072. KAIO: É uma viagem de trabalho comum, Ícaro. Comércio exterior, uns exportadores, nada que mereça violão e suspense.
-     카이우: 평범한 출장이야, 이카루. 무역 관련이고 수출업자 몇 명 만나는 거라 기타나 서스펜스 받을 일은 아니야.
+     카이우: 평범한 출장이야, 이카루. 무역 관련이고 수출업자 몇 명 만나는 거라 기타 반주나 서스펜스까지 필요한 일은 아니야.
 
 073. ÍCARO: Tá, tá, desculpa, que eu sou analista de logística e vejo carga em tudo. Se você falar "flor", eu penso em rota, em câmara fria e em atraso de fiscalização, não consigo evitar.
-     이카루: 알았어, 미안. 난 물류 분석가라서 어디서나 화물이 보여. 형이 "꽃"이라고 하면 난 경로, 냉장 창고, 검사 지연이 떠올라. 어쩔 수 없어.
+     이카루: 알았어, 미안. 난 물류 분석가라서 어디서나 화물이 보여. 매형이 "꽃"이라고 하면 난 경로, 냉장 창고, 검사 지연이 떠올라. 어쩔 수 없어.
 
 074. LUÍZA: Você é profissional demais pra um domingo, Ícaro. Senta e come, e o Kaio que fale o que quiser sobre a viagem dele, ou não fale, que eu já me acostumei com o silêncio dele.
      루이자: 넌 일요일에 어울리지 않게 너무 전문가야, 이카루. 앉아서 먹어. 카이우가 출장 얘기를 하든 말든 알아서 하게 둬. 난 이 사람 침묵에 이미 익숙해졌어.
 
 075. KAIO: Eu aprendo todo dia com a minha mulher a arte de não responder com elegância. Passa o queijo ralado, por favor, que a lasanha da Luíza merece uma montanha.
-     카이우: 전 매일 아내한테 우아하게 대답 안 하는 기술을 배워요. 파르메산 좀 건네 줘. 루이자의 라자냐에는 산더미만큼 올려야 하니까.
+     카이우: 전 매일 아내한테 우아하게 대답 안 하는 기술을 배워요. 간 치즈 좀 건네 줘. 루이자의 라자냐에는 산더미만큼 올려야 하니까.
 
-076. ÍCARO: Como a gente tá no tema, vou contar uma história de trabalho: ontem chegou um container de manga com oito toneladas a menos do que a nota fiscal dizia, e todo mundo da empresa jurava que a manga tinha evaporado.
+076. ÍCARO: Como a gente tá no tema, vou contar uma história de trabalho: ontem chegou um contêiner de manga com oito toneladas a menos do que a nota fiscal dizia, e todo mundo da empresa jurava que a manga tinha evaporado.
      이카루: 주제가 나왔으니 일 얘기 하나 할게. 어제 망고 컨테이너가 도착했는데 송장보다 8톤이 모자랐어. 회사 사람들은 다들 망고가 증발했다고 우겼지.
 
 077. LUÍZA: Manga que evapora é uma explicação melhor do que as que eu escuto dos meus alunos quando perdem o trabalho. "Professora, o cachorro comeu o PDF" já virou clássico.
@@ -299,13 +299,13 @@
      카이우: 전부는 못 해, 너도 알잖아. 하지만 말할 수 있는 부분은 꾸밈없이, 더하거나 빼지 않고 온전하게 말하겠다고 약속할게.
 
 089. LUÍZA: Aceito. Ah, e uma coisa estranha: o Ícaro me mandou mensagem depois do almoço perguntando se você ia passar pelo calor da Bolívia. Eu respondi que você não falou de lugar nenhum.
-     루이자: 받아들일게. 아, 이상한 게 하나 있어. 이카루가 점심 후에 메시지로 형이 볼리비아 더위를 겪게 되느냐고 묻더라. 형이 어디 간다고 말한 적 없다고 답했어.
+     루이자: 받아들일게. 아, 이상한 게 하나 있어. 이카루가 점심 후에 메시지로 네가 볼리비아 더위를 겪게 되느냐고 묻더라. 네가 어디 간다고 말한 적 없다고 답했어.
 
 090. KAIO: Ele é analista de logística e chuta rota por vício, como eu chuto o placar do Azulão. Não liga, a cabeça dele é um mapa ambulante e ele não consegue desligar.
      카이우: 이카루는 물류 분석가라 버릇처럼 경로를 찍어 보는 거야. 내가 아줄랑 스코어를 맞혀 보듯이. 신경 쓰지 마, 걔 머리는 걸어 다니는 지도라서 끌 줄을 몰라.
 
 091. LUÍZA: É, deve ser isso. Foi só uma coincidência engraçada, de qualquer forma. Dorme um pouco, que o seu voo é cedo, e eu vou te acordar com café, mesmo você achando que eu não vou.
-     루이자: 그래, 그럴 거야. 어쨌든 웃긴 우연일 뿐이지. 좀 자, 비행기가 일찍이니까. 네가 내가 안 일어날 거라고 생각해도 커피로 깨워 줄게.
+     루이자: 그래, 그럴 거야. 어쨌든 웃긴 우연일 뿐이지. 좀 자, 비행기가 일찍 뜨니까. 네가 내가 안 일어날 거라고 생각해도 커피로 깨워 줄게.
 
 
 ### 장면 7 — 브라질리아 국제공항 출발장, 월요일 새벽 5시 (오레스치스의 배웅)
@@ -319,7 +319,7 @@
      오레스치스: 똑똑한 아내는 선물이자 벌이지, 결혼식 날 내가 말해 줬다. 엘레나가 오늘 네가 떠난다고 알려 줘서 포옹이나 해 주고 싶었지. 늙은이들이나 하는 일이야.
 
 095. KAIO: Obrigado, de verdade. Depois de Alvorada eu ando com uma sensação esquisita de que a gente faz tudo certo e ainda assim alguém lá em cima aperta um botão e apaga.
-     카이우: 정말 고맙습니다. 알바라다 이후로 이상한 기분이 들어요. 우리가 다 제대로 해도 위의 누군가가 버튼 하나로 지워 버린다는 느낌요.
+     카이우: 정말 고맙습니다. 알보라다 이후로 이상한 기분이 들어요. 우리가 다 제대로 해도 위의 누군가가 버튼 하나로 지워 버린다는 느낌요.
 
 096. ORESTES: Eu conheço essa sensação, meu filho. Trinta anos de casa me ensinaram que quem espera justiça rápida deveria ter escolhido padaria. Mas o trabalho que a gente faz fica, mesmo quando o papel some.
      오레스치스: 그 기분 안다, 얘야. 30년 근무가 가르쳐 준 건, 빠른 정의를 바라는 사람은 빵집을 택했어야 한다는 거다. 하지만 서류가 사라져도 우리가 한 일은 남는단다.
@@ -330,7 +330,7 @@
 098. ORESTES: Mania boa, que eu espero que você nunca perca. Só lembra do que eu sempre falo: o jardineiro paciente colhe, o apressado pisa na flor. E este jardim aí, pelo que eu soube, é espinhento.
      오레스치스: 좋은 버릇이니 절대 잃지 않길 바란다. 내가 늘 하는 말만 기억해라. 참을성 있는 정원사는 수확하고 서두르는 사람은 꽃을 밟는다. 이번 정원은 들은 바로는 가시가 많더구나.
 
-099. KAIO: O senhor já sabe do nome da operação? A Helena disse que só meia dúzia de pessoas tinha acesso.
+099. KAIO: O senhor já sabe do nome da operação? A Helena disse que só meia dúzia de pessoas tinham acesso.
      카이우: 작전명을 벌써 아세요? 엘레나는 접근 권한이 있는 사람이 대여섯 명뿐이라고 했는데요.
 
 100. ORESTES: Eu sou das seis, meu filho, a idade ainda me dá algumas vantagens. Anda, vai passar na fila antes que ela cresça, e liga pra sua mãe do hotel, que ela vai querer saber se você comeu.
@@ -385,7 +385,7 @@
 
 
 ### 장면 9 — 보고타 엘도라도 공항 근처 카페, 같은 날 오후 2시 (카밀라와의 첫 접선)
-116. CAMILA: Boa tarde, o senhor deve ser o Caio. Eu vi o jornal dobrado em três ao lado da xícara, então eu sou a Camila, e a gente combinou de se ver aqui porque o café é bom e as mesas estão longe das janelas, o que por si só já é uma razão de profissão.
+116. CAMILA: Boa tarde, o senhor deve ser o Caio. Eu vi o jornal dobrado em três ao lado da xícara, então eu sou a Camila, e a gente combinou de se ver aqui porque o café é bom e as mesas estão longe das janelas, o que por si só já é uma razão profissional.
      카밀라: 안녕하세요, 카이우 씨죠. 컵 옆에 세 번 접은 신문이 보이네요, 그럼 제가 카밀라예요. 여기서 보기로 한 건 커피가 맛있고 테이블이 창문에서 떨어져 있기 때문이에요. 그 자체가 직업적 이유죠.
 
 117. KAIO: Muito prazer, Camila. A associação de exportadores de Brasília me falou muito bem da senhora, e eu trouxe um cartão, mas eu prefiro conversar antes de trocar papel.

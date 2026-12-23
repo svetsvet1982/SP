@@ -43,8 +43,8 @@
 005. KAIO: Esse é exatamente o ponto. Quem entrou conhecia o código ou desligou o sistema por dentro, e nenhuma das duas hipóteses me deixa tranquilo.
      카이우: 바로 그게 핵심이야. 들어온 사람이 코드를 알았거나 안에서 시스템을 껐다는 건데, 어느 쪽도 마음이 편치 않네.
 
-006. JÚLIA: Lembra do que o senhor falou na semana passada, depois que o inquérito do Marcos Veloso foi lacrado em um dia? Que a gente estava sendo observado de perto.
-     줄리아: 지난주에 마르쿠스 벨로주 수사 서류가 하루 만에 봉인된 뒤에 하신 말씀 기억나세요? 우리가 가까이서 감시당하고 있다고요.
+006. JÚLIA: Lembra do que você falou na semana passada, depois que o inquérito do Marcos Veloso foi lacrado em um dia? Que a gente estava sendo observado de perto.
+     줄리아: 지난주에 마르쿠스 벨로주 수사 서류가 하루 만에 봉인된 뒤에 한 말 기억나요? 우리가 가까이서 감시당하고 있다고요.
 
 007. KAIO: Lembro, e eu gostaria de ter errado. Bora entrar devagar, você pela esquerda e eu pela direita, e a gente só fala quando eu mandar.
      카이우: 기억나지, 틀렸으면 좋았을 텐데. 천천히 들어가자. 넌 왼쪽, 난 오른쪽, 내가 말하라고 할 때만 말하는 거야.
@@ -65,10 +65,10 @@
      줄리아: 멀쩡하다니요? 봉인이 멀쩡하면 아무도 금고를 안 연 거고, 그럼 안심해도 되는 거 아닌가요?
 
 013. KAIO: Não necessariamente. Lacre de papel dá pra descolar com vapor e colar de novo, então eu vou fotografar o canto dele com a luz rasante antes de qualquer conclusão.
-     카이우: 꼭 그렇진 않아. 종이 봉인은 증기로 떼었다 다시 붙일 수 있으니, 결론 내기 전에 빗겨 드는 빛으로 모서리를 찍어 볼게.
+     카이우: 꼭 그렇진 않아. 종이 봉인은 증기로 떼었다 다시 붙일 수 있으니, 결론 내기 전에 비스듬히 드는 빛으로 모서리를 찍어 볼게.
 
-014. JÚLIA: Fotografei os quatro cantos também, igual o senhor me ensinou no treinamento. A casa caiu, Kaio, e eu não quero ser a pessoa que vai ligar pra dona Helena.
-     줄리아: 저도 교육 때 배운 대로 네 모서리를 다 찍었어요. 일이 터졌네요, 카이우 선배. 엘레나 국장님께 전화하는 사람은 제가 되고 싶지 않아요.
+014. JÚLIA: Fotografei os quatro cantos também, igual você me ensinou no treinamento. A casa caiu, Kaio, e eu não quero ser a pessoa que vai ligar pra dona Helena.
+     줄리아: 저도 교육 때 배운 대로 네 모서리를 다 찍었어요. 일이 터졌네요, 카이우 선배. 엘레나 팀장님께 전화하는 사람은 제가 되고 싶지 않아요.
 
 015. KAIO: Então eu ligo. Mas pelo telefone seguro, não por esse aparelho comum, e só depois que a gente sair daqui, com a porta trancada como estava.
      카이우: 그럼 내가 걸게. 단, 일반 폰 말고 보안 전화로, 그리고 여기서 나가서 문을 원래대로 잠근 다음에.
@@ -93,19 +93,19 @@
 021. KAIO: Alguém entrou na casa da Asa Norte entre meia-noite e cinco da manhã, sem forçar a porta e sem disparar o alarme. A fechadura tem só um arranhão leve.
      카이우: 아사 노르치 가옥에 자정에서 새벽 다섯 시 사이에 누가 들어갔어. 문을 부수지도, 경보를 울리지도 않고. 자물쇠엔 가벼운 긁힌 자국뿐이야.
 
-022. TADEU: Então a porta eletrônica guarda o histórico de aberturas. Deixa eu puxar o registro, que arretado é isso, a gente não precisa de ninguém pra confirmar.
+022. TADEU: Então a porta eletrônica guarda o histórico de aberturas. Deixa eu puxar o registro. Isso é arretado: a gente não precisa de ninguém pra confirmar.
      타데우: 그럼 전자 도어락에 개폐 기록이 남아 있을 거야. 로그를 뽑아 볼게. 아주 좋은 점이지, 누가 확인해 줄 필요도 없으니까.
 
 023. KAIO: E aí, o que o registro mostra? Sem rodeio, que eu estou com a cabeça a mil.
      카이우: 그래서 기록에 뭐라고 나와? 돌려 말하지 마, 머리가 복잡하니까.
 
 024. TADEU: Mostra uma abertura às duas e dezessete com o código de manutenção, aquele que só existe no cofre da Helena e no sistema do fornecedor. Não tem erro, foi esse.
-     타데우: 두 시 십칠 분에 유지보수 코드로 열린 기록이 있어. 엘레나 국장님 금고와 납품업체 시스템에만 있는 코드야. 틀림없이 그거야.
+     타데우: 두 시 십칠 분에 유지보수 코드로 열린 기록이 있어. 엘레나 팀장님 금고와 납품업체 시스템에만 있는 코드야. 틀림없이 그거야.
 
 025. JÚLIA: Quer dizer que a pessoa não precisou arrombar nada? Ela simplesmente digitou um código que quase ninguém conhece?
      줄리아: 그러니까 아무것도 부술 필요가 없었다는 거예요? 거의 아무도 모르는 코드를 그냥 입력했다고요?
 
-026. TADEU: Foi o que eu disse, só que com menos drama. E tem mais um trem esquisito: a câmera da esquina ficou sem imagem por exatamente onze minutos, justo nessa janela de tempo.
+026. TADEU: Foi o que eu disse, só que com menos drama. E tem mais uma coisa esquisita: a câmera da esquina ficou sem imagem por exatamente onze minutos, justo nessa janela de tempo.
      타데우: 내가 말한 그대로야, 다만 덜 극적으로. 이상한 게 하나 더 있어. 모퉁이 카메라가 딱 열한 분 동안 영상이 끊겼는데 하필 그 시간대야.
 
 027. KAIO: Onze minutos de falha é muita coincidência pra quem só quer trocar de cafeteira, né? A pessoa sabia quando a câmera ia cair, ou ela mesma derrubou.
@@ -138,7 +138,7 @@
      엘레나: 둘 다 앉아, 문 닫고. 어머, 소리 지르진 않을 거지만 이게 작은 문제인 척하지도 않을 거야, 알겠지?
 
 036. KAIO: Dona Helena, eu fiz o relatório completo. O arranhão, o café morno, o lacre do cofre e o registro do código de manutenção, tudo na pasta azul.
-     카이우: 엘레나 국장님, 보고서는 전부 작성했습니다. 긁힌 자국, 따뜻한 커피, 금고 봉인, 유지보수 코드 기록까지 파란 폴더에 있습니다.
+     카이우: 엘레나 팀장님, 보고서는 전부 작성했습니다. 긁힌 자국, 따뜻한 커피, 금고 봉인, 유지보수 코드 기록까지 파란 폴더에 있습니다.
 
 037. HELENA: Li no caminho. E o que me incomoda, Kaio, é que esse código de manutenção eu troquei há dois meses, e só seis pessoas receberam a versão nova.
      엘레나: 오는 길에 읽었어. 나를 불편하게 하는 건 말이지, 카이우, 그 유지보수 코드를 두 달 전에 내가 바꿨고 새 버전을 받은 사람이 여섯 명뿐이라는 거야.
@@ -153,9 +153,9 @@
      카이우: 다른 사람이라니 누구요? 감찰이 이미 가동됐나요? 그렇다면 복도에서가 아니라 지금 알고 싶습니다.
 
 041. HELENA: Foi acionada pelo gabinete, não por mim. O doutor Fausto Brandão volta amanhã de manhã para uma nova rodada, e eu já aviso: ele tem fama de ser educado e implacável ao mesmo tempo.
-     엘레나: 청에서 가동시켰지, 내가 아니야. 내일 아침에 파우스투 브란당 박사가 새 면담 라운드를 하러 돌아와. 미리 말해 두는데, 정중하면서도 가차 없다는 평판이야.
+     엘레나: 장관실에서 가동시켰지, 내가 아니야. 내일 아침에 파우스투 브랑덩 박사가 새 면담 라운드를 하러 돌아와. 미리 말해 두는데, 정중하면서도 가차 없다는 평판이야.
 
-042. TADEU: Nó, então a gente vai ser investigado dentro da própria casa. Eu não sei você, Kaio, mas isso me dá uma coceira no estômago.
+042. TADEU: Eita, então a gente vai ser investigado dentro da própria casa. Eu não sei você, Kaio, mas isso me dá uma coceira no estômago.
      타데우: 맙소사, 그럼 우리 집안에서 우리가 조사받는 거네. 카이우는 어떤지 몰라도 난 속이 근질거려.
 
 043. HELENA: Coceira passa. O que não passa é vazamento. Então eu quero propor uma coisa que o Kaio conhece de livro, mas que a gente nunca fez de verdade aqui dentro.
@@ -183,7 +183,7 @@
      엘레나: 바로 그래서야, 카이우. 규칙은 우리가 사랑하는 사람에게도 적용돼야 하고 안 그러면 규칙이 아니라 벽에 쓴 예쁜 소망일 뿐이야.
 
 051. KAIO: Entendido, dona Helena. Eu só peço que a senhora me deixe falar com ele sobre outros assuntos, porque se eu sumir de repente, ele vai estranhar.
-     카이우: 알겠습니다, 국장님. 다만 다른 주제로는 그분과 얘기하게 해 주세요, 제가 갑자기 사라지면 이상하게 여기실 테니까요.
+     카이우: 알겠습니다, 팀장님. 다만 다른 주제로는 그분과 얘기하게 해 주세요, 제가 갑자기 사라지면 이상하게 여기실 테니까요.
 
 052. HELENA: Fale sobre futebol, sobre a sua mãe, sobre o tempo. Só não fale sobre o que não pode, e finja que nada mudou, que é o que você faz de melhor.
      엘레나: 축구, 어머니, 날씨 얘기는 해. 해선 안 되는 얘기만 하지 말고 아무것도 안 변한 척해, 그게 네가 제일 잘하는 거니까.
@@ -193,11 +193,11 @@
 053. NEIDE: Alô, meu filho, você comeu? Eu liguei pro seu celular três vezes e só deu caixa postal, fiquei já pensando em mandar o seu tio passar aí.
      네이지: 여보세요, 아들, 밥 먹었니? 휴대폰에 세 번 걸었는데 계속 음성사서함이라 네 삼촌을 보낼까 벌써 생각했어.
 
-054. KAIO: Mãe, o meu tio mora em Niterói e eu moro em Brasília, ele ia levar quatro horas só de avião. Eu estou bem, tá? Comi um pastel agorinha.
-     카이우: 엄마, 삼촌은 니테로이에 살고 난 브라질리아에 사는데, 비행기만 네 시간 걸려요. 저 괜찮아요, 아시죠? 방금 빠스텔 먹었어요.
+054. KAIO: Mãe, o meu tio mora em Niterói e eu moro em Brasília, ele ia levar duas horas só de avião. Eu estou bem, tá? Comi um pastel agorinha.
+     카이우: 엄마, 삼촌은 니테로이에 살고 난 브라질리아에 사는데, 비행기만 두 시간 걸려요. 저 괜찮아요, 아시죠? 방금 파스텔 먹었어요.
 
 055. NEIDE: Pastel não é comida, é um pecado com massa. Você precisa de um arroz com feijão e um bife, senão o seu trabalho de gabinete te derruba.
-     네이지: 빠스텔은 음식이 아니라 반죽 입힌 죄악이야. 밥에 콩에 스테이크를 먹어야지, 안 그러면 사무실 일이 널 쓰러뜨려.
+     네이지: 파스텔은 음식이 아니라 반죽 입힌 죄악이야. 밥에 콩에 스테이크를 먹어야지, 안 그러면 사무실 일이 널 쓰러뜨려.
 
 056. KAIO: Mãe, o que a senhora ia me contar? Porque a senhora nunca liga três vezes só pra perguntar se eu almocei.
      카이우: 엄마, 무슨 얘기 하시려던 거예요? 점심 먹었는지 묻자고 세 번이나 전화하실 분은 아니잖아요.
@@ -211,11 +211,11 @@
 059. NEIDE: O Betinho, aquele de cabelo amarelo. Seu pai ia se revirar no túmulo, e olha que ele aguentou o time na segunda divisão por vinte anos sem reclamar.
      네이지: 베치뉴, 노란 머리 걔야. 네 아버지가 무덤에서 돌아누웠을 거다, 이십 년 동안 2부 리그 시절도 불평 없이 견딘 분인데.
 
-060. KAIO: A senhora brigou com a Dona Zuleide da igreja de novo? Eu lembro que ela torce pro time rival e adora pegar no seu pé.
-     카이우: 교회 자매 줄레이지 부인이랑 또 다투셨어요? 그분은 라이벌 팀 응원하면서 엄마 놀리는 걸 좋아하시잖아요.
+060. KAIO: A senhora brigou com a Dona Zuleide da igreja de novo? Eu lembro que ela leva o time a sério demais e adora pegar no seu pé.
+     카이우: 교회 자매 줄레이지 부인이랑 또 다투셨어요? 그분은 팀을 너무 진지하게 받아들이면서 엄마 놀리는 걸 좋아하시잖아요.
 
-061. NEIDE: Briguei nada, ela é uma santa. Só falei que ela podia rezar menos pelo time dela e mais pela defesa dele, e ela riu, então ficamos quites.
-     네이지: 다투긴 뭘, 그분은 성녀야. 자기 팀을 위해 덜 기도하고 수비를 위해 더 기도하라고 했더니 웃으시더라, 그래서 비긴 거지.
+061. NEIDE: Briguei nada, ela é uma santa. Só falei que ela podia rezar menos pelo ataque e mais pela defesa do time, e ela riu, então ficamos quites.
+     네이지: 다투긴 뭘, 그분은 성녀야. 공격보다 수비를 위해 더 기도하라고 했더니 웃으시더라, 그래서 비긴 거지.
 
 062. KAIO: Mãe, só um pedido: se aparecer alguém perguntando por mim aí no prédio, qualquer pessoa, a senhora me avisa na hora, tá bom? Pelo sim, pelo não.
      카이우: 엄마, 부탁 하나요. 건물에 저를 묻는 사람이 오면 누구든 바로 알려 주세요, 아시겠죠? 혹시 모르니까요.
@@ -250,7 +250,7 @@
      오레스치스: 아무것도 못 찾는 것도 정보야, 카이우. 네가 한 일에 문제가 없다면 문제는 밖에서 한 일에 있고, 거기서 조사하는 거지.
 
 072. KAIO: A Helena vai montar uma armadilha do canário, o senhor sabe, aquela com memorandos diferentes. Eu fiquei com receio de que isso divida a equipe.
-     카이우: 엘레나 국장님이 카나리아 함정을 놓으실 거예요, 서로 다른 메모를 쓰는 그거요. 팀이 갈라질까 걱정돼서요.
+     카이우: 엘레나가 카나리아 함정을 놓을 거예요, 서로 다른 메모를 쓰는 그거요. 팀이 갈라질까 걱정돼서요.
 
 073. ORESTES: Divide, sim, mas só por uns dias. Um médico que quer salvar o paciente às vezes precisa abrir a barriga primeiro, e depois ninguém lembra do corte.
      오레스치스: 갈라지긴 하지, 하지만 며칠뿐이야. 환자를 살리려는 의사도 때로는 먼저 배를 갈라야 하고, 나중엔 아무도 그 상처를 기억 못 해.
@@ -291,10 +291,10 @@
      줄리아: 저는 자물쇠만 바꾸는 줄 알았어요. 그렇게 할 게 많아요? 제가 신입이니까 안전가옥을 한 번도 본 적 없다고 생각하고 설명해 주세요.
 
 085. TADEU: Tem muita coisa, oxente. A casa segura vive de três listas: quem pode entrar, quem tem a chave e quem sabe o endereço. As três nunca podem ser iguais, porque se forem, um furo derruba tudo de uma vez.
-     타데우: 많아요, 오센트. 안전가옥은 세 가지 명단으로 살아요. 들어올 수 있는 사람, 열쇠를 가진 사람, 주소를 아는 사람이요. 셋이 같으면 안 돼요, 같으면 구멍 하나에 전부 무너지니까요.
+     타데우: 많아요, 아이고. 안전가옥은 세 가지 명단으로 살아요. 들어올 수 있는 사람, 열쇠를 가진 사람, 주소를 아는 사람이요. 셋이 같으면 안 돼요, 같으면 구멍 하나에 전부 무너지니까요.
 
 086. JÚLIA: Então quem sabe o endereço não necessariamente tem a chave, e quem tem a chave não necessariamente pode entrar sozinho. Isso é o que a dona Helena chama de conhecer só o que precisa conhecer?
-     줄리아: 그럼 주소를 아는 사람이 꼭 열쇠를 갖는 건 아니고, 열쇠를 가진 사람이 혼자 들어갈 수 있는 것도 아니네요. 엘레나 상관님이 필요한 만큼만 안다고 하는 게 이거죠?
+     줄리아: 그럼 주소를 아는 사람이 꼭 열쇠를 갖는 건 아니고, 열쇠를 가진 사람이 혼자 들어갈 수 있는 것도 아니네요. 엘레나 팀장님이 필요한 만큼만 안다고 하는 게 이거죠?
 
 087. TADEU: Isso. Segunda coisa: o código de manutenção muda a cada trinta dias, e quem recebe o código novo assina um caderno de papel. A gente só conta o código em voz baixa, e nunca no mesmo dia em que ele passa a valer.
      타데우: 맞아요. 두 번째는 유지보수 코드가 30일마다 바뀌고, 새 코드를 받는 사람이 종이 장부에 서명한다는 거예요. 코드는 낮은 목소리로만 말하고, 유효해지는 날과 같은 날에는 절대 알려 주지 않아요.
@@ -315,22 +315,22 @@
      줄리아: 그러고 보니 긁힌 자국이 있던 날 쓰레기가 말끔했던 게 기억나요. 아주 작은 디테일인데, 집이 비었다는 걸 숨기려는 사람이라면 딱 그렇게 두겠죠?
 
 093. TADEU: Boa, anota isso para a Helena. Quarta coisa, e é a que mais dói: depois de um incidente, a casa entra em quarentena. Ninguém entra por quinze dias, a gente troca tudo e só abre de novo depois de uma vistoria de fora.
-     타데우: 좋아요, 그건 엘레나 상관님께 적어 두세요. 네 번째, 가장 아픈 건데, 사고 뒤에는 집이 격리에 들어가요. 15일간 아무도 들어가지 않고, 전부 교체하고, 외부 점검 뒤에야 다시 열어요.
+     타데우: 좋아요, 그건 엘레나 팀장님께 적어 두세요. 네 번째, 가장 아픈 건데, 사고 뒤에는 집이 격리에 들어가요. 15일간 아무도 들어가지 않고, 전부 교체하고, 외부 점검 뒤에야 다시 열어요.
 
 094. JÚLIA: E a gente já avisou a quem usava a casa? Eu fico pensando que alguém pode aparecer lá achando que está tudo normal, e eu não queria que o Kaio ou a dona Helena entrassem de surpresa.
-     줄리아: 그리고 집을 쓰던 사람들에게 알렸어요? 누군가 아무 일 없는 줄 알고 거기 나타날 수 있어서, 카이우 선배나 엘레나 상관님이 아무것도 모르고 들어가시는 건 싫어요.
+     줄리아: 그리고 집을 쓰던 사람들에게 알렸어요? 누군가 아무 일 없는 줄 알고 거기 나타날 수 있어서, 카이우 선배나 엘레나 팀장님이 아무것도 모르고 들어가시는 건 싫어요.
 
 095. TADEU: Avisei pelo caminho antigo: um bilhete dobrado na caixa de correio do prédio da Helena, com uma palavra só, "chuva". Mas o aviso do novo código vai de outra forma, e eu vou fazer em pares, para ninguém ficar com a coisa inteira sozinho.
-     타데우: 옛 방식으로 알렸어요. 엘레나 상관님 건물 우편함에 접은 쪽지로, 단어 하나 "비"만 적어서요. 하지만 새 코드 안내는 다른 방식으로, 그리고 둘씩 짝지어서 할 거예요, 아무도 전체를 혼자 쥐지 않게요.
+     타데우: 옛 방식으로 알렸어요. 엘레나 팀장님 건물 우편함에 접은 쪽지로, 단어 하나 "비"만 적어서요. 하지만 새 코드 안내는 다른 방식으로, 그리고 둘씩 짝지어서 할 거예요, 아무도 전체를 혼자 쥐지 않게요.
 
 096. JÚLIA: Pares? Então a gente combina quem fica com quem, e cada par recebe o aviso de um jeito. A Helena decidiu isso, ou você?
-     줄리아: 짝이요? 그럼 누가 누구와 짝인지 정하고 짝마다 다른 방식으로 안내를 받는 거네요. 엘레나 상관님이 정했어요, 아니면 당신이에요?
+     줄리아: 짝이요? 그럼 누가 누구와 짝인지 정하고 짝마다 다른 방식으로 안내를 받는 거네요. 엘레나 팀장님이 정했어요, 아니면 당신이에요?
 
 097. TADEU: A Helena decidiu. Ela fica comigo, o Kaio fica com o Orestes, e você fica com o Bruno. Eu repeti três vezes para mim mesmo, para não errar na hora de entregar, e o aviso de cada par fala de uma padaria diferente, para a pessoa saber que é dela.
-     타데우: 엘레나 상관님이 정했어요. 상관님은 저와, 카이우는 오레스치스와, 줄리아는 브루누와 짝이에요. 전달할 때 틀리지 않으려고 저한테 세 번 되뇌었고, 짝마다 안내문에 다른 빵집 얘기가 나와서 본인 것임을 알게 돼요.
+     타데우: 엘레나 팀장님이 정했어요. 팀장님은 저와, 카이우는 오레스치스와, 줄리아는 브루누와 짝이에요. 전달할 때 틀리지 않으려고 저한테 세 번 되뇌었고, 짝마다 안내문에 다른 빵집 얘기가 나와서 본인 것임을 알게 돼요.
 
 098. JÚLIA: Eu estou no par do Bruno? Então a Helena não só confia em mim como também me colocou na lista de quem pode falar demais. Confesso que primeiro me deu um frio, e depois me deu respeito.
-     줄리아: 제가 브루누 짝이에요? 그럼 엘레나 상관님은 저를 믿을 뿐 아니라 말이 샐 수 있는 사람 명단에도 넣으신 거네요. 처음엔 소름이 돋았고 그다음엔 존경심이 들었어요.
+     줄리아: 제가 브루누 짝이에요? 그럼 엘레나 팀장님은 저를 믿을 뿐 아니라 말이 샐 수 있는 사람 명단에도 넣으신 거네요. 처음엔 소름이 돋았고 그다음엔 존경심이 들었어요.
 
 099. TADEU: É o certo, porque confiança não exclui ninguém de um controle justo. Se o controle deixasse de fora a pessoa em quem a gente mais confia, ele seria inútil. Agora guarda o seu aviso no envelope e vai descansar.
      타데우: 그게 맞아요, 신뢰가 공정한 통제에서 누구도 빼 주지는 않으니까요. 가장 믿는 사람을 빼 주는 통제는 쓸모없죠. 이제 안내문을 봉투에 넣고 쉬러 가요.
@@ -344,7 +344,7 @@
 ### 장면 7 — ABIN, corredor da diretoria — manhã seguinte (파우스투가 도착하고 엘레나가 메모를 배포한다)
 
 102. FAUSTO: Bom dia. Fausto Brandão, corregedoria interna. A senhora deve ser a diretora Duarte, e imagino que ninguém aqui esteja feliz em me ver.
-     파우스투: 안녕하십니까. 파우스투 브란당, 내부 감찰입니다. 두아르치 국장님이시겠군요. 여기서 저를 보고 반가워할 사람은 없겠죠.
+     파우스투: 안녕하십니까. 파우스투 브랑덩, 내부 감찰입니다. 두아르치 국장님이시겠군요. 여기서 저를 보고 반가워할 사람은 없겠죠.
 
 103. HELENA: Feliz não, doutor Fausto, mas educada sim. Esta é a minha equipe, e eu peço que o senhor trate cada um deles com o respeito que merece quem ainda não foi acusado de nada.
      엘레나: 반갑지는 않지만 예의는 지킵니다, 파우스투 박사님. 이쪽이 제 팀이고, 아직 아무 혐의도 받지 않은 사람에게 마땅한 존중으로 대해 주시길 부탁합니다.
@@ -380,7 +380,7 @@
      줄리아: 박사님은 이미 누군가를 염두에 두신 것처럼 말씀하세요. 업무 외 습관에 대해서도 대답할 준비를 해야 하는지 알고 싶어요.
 
 114. FAUSTO: A senhorita deve estar pronta para responder sobre qualquer coisa que o procedimento permita perguntar, e eu sempre aviso antes de perguntar.
-     파우스투: 아가씨는 절차가 허용하는 어떤 질문에도 답할 준비가 되어 있어야 하고, 저는 항상 묻기 전에 알립니다.
+     파우스투: 줄리아 씨는 절차가 허용하는 어떤 질문에도 답할 준비가 되어 있어야 하고, 저는 항상 묻기 전에 알립니다.
 
 ### 장면 8 — Casa de Kaio e Luíza, Brasília — noite (루이자와 저녁, 정치 농담과 걱정)
 
@@ -424,7 +424,7 @@
      루이자: 약속할게. 이카루한테는 말해도 돼? 오늘 괜찮냐고 메시지가 왔는데, 뭔가 잘못되면 걔가 느끼는 것 같아.
 
 128. KAIO: Não conta nada ainda. Diz que o trabalho está puxado e que eu te agradeço o tempo todo, e isso, amor, é a verdade mais completa que eu posso te dar agora.
-     카이우: 아직 아무것도 말하지 마. 일이 빡세고 내가 늘 고마워한다고만 전해. 여보, 그게 지금 내가 줄 수 있는 가장 완전한 진실이야.
+     카이우: 아직 아무것도 말하지 마. 일이 고되고 내가 늘 고마워한다고만 전해. 여보, 그게 지금 내가 줄 수 있는 가장 완전한 진실이야.
 
 ### 장면 9 — Sala de análise técnica — madrugada seguinte (타데우가 첫 신호를 발견한다)
 
@@ -447,20 +447,20 @@
      카이우: B 버전은 나와 오레스치스에게 갔잖아. 그러니까 우리 둘 중 하나에게서 나왔거나, 우리 둘 중 한 사람 책상을 본 누군가가 있다는 거네.
 
 135. TADEU: Calma, não é pra tirar conclusão. A gente combinou que a ferramenta não é sentença, e a Helena ia dar um tapa em mim se eu falasse que é o Orestes.
-     타데우: 진정해, 결론 내리면 안 돼. 도구는 판결이 아니라고 합의했고, 내가 오레스치스라고 하면 국장님이 날 후려칠 거야.
+     타데우: 진정해, 결론 내리면 안 돼. 도구는 판결이 아니라고 합의했고, 내가 오레스치스라고 하면 엘레나가 날 후려칠 거야.
 
-136. KAIO: Eu não estou acusando o Orestes, só estou dizendo que, se o Fausto descobrir que a versão B vazou, vai olhar pra mim primeiro. E eu vou ter que explicar um trem que eu nem entendo.
+136. KAIO: Eu não estou acusando o Orestes, só estou dizendo que, se o Fausto descobrir que a versão B vazou, vai olhar pra mim primeiro. E eu vou ter que explicar uma coisa que eu nem entendo.
      카이우: 오레스치스를 의심하는 게 아니야. 파우스투가 B가 새어 나간 걸 알면 나부터 볼 거라는 거지. 난 이해도 못 하는 일을 해명해야 할 거야.
 
 137. TADEU: Verdade, e tem mais: o canal que recebeu a frase tem endereço de destino em outro continente. Não consegui ver o endereço completo, mas o prefixo é de Londres.
      타데우: 맞아, 게다가 문장을 받은 채널의 도착지 주소가 다른 대륙이야. 전체 주소는 못 봤지만 접두가 런던 거야.
 
 138. KAIO: Londres. Então a gente vai precisar da Maggie Holloway. Eu vou falar com a Helena antes que o doutor Fausto chegue, e você apaga qualquer rastro dessa conversa.
-     카이우: 런던이라. 그럼 매기 홀러웨이가 필요하겠네. 파우스투 박사가 오기 전에 엘레나 국장님과 얘기할 테니 이 대화의 흔적은 네가 지워.
+     카이우: 런던이라. 그럼 매기 홀러웨이가 필요하겠네. 파우스투 박사가 오기 전에 엘레나와 얘기할 테니 이 대화의 흔적은 네가 지워.
 
 139. TADEU: Apago, sim, mas eu guardo uma cópia no cofre de papel, pelo sim, pelo não. E, Kaio, seja o que for, eu confio em você, visse? Isso eu quero que fique claro.
      타데우: 지울게, 하지만 만약을 대비해서 종이 금고에 사본 하나는 보관할게. 그리고 카이우, 무슨 일이든 난 널 믿어, 알지? 그건 분명히 하고 싶어.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 카나리아 B 버전(카이우와 오레스치스 수신)이 런던 접두 주소 채널로 새어 나감. 안전가옥 유지보수 코드는 엘레나가 바꾼 뒤 6인만 수신. 파우스투 브란당이 감찰 시작.
+- 복선: 카나리아 B 버전(카이우와 오레스치스 수신)이 런던 접두 주소 채널로 새어 나감. 안전가옥 유지보수 코드는 엘레나가 바꾼 뒤 6인만 수신. 파우스투 브랑덩이 감찰 시작.
 - 다음 화로 이어지는 끈: 다음 날 아침 아홉 시 파우스투와 카이우의 면담(심문 준비·압박), B 버전 누출은 카이우를 겨냥한 의심으로 이어짐.

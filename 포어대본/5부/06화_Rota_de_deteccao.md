@@ -38,7 +38,7 @@
      마리자: 안녕하세요, 카이우. 저는 상파울루 지역 사무소의 마리자 캄푸스예요. 무엇보다 숨부터 쉬세요. 설명하신 걸로는 아직 진짜 감시인지 모르고, 지금 목표는 도망이 아니라 확인이에요.
 
 004. KAIO: Confirmar, não fugir. Eu gosto disso, mas a minha vontade é pegar o primeiro metrô e sumir. Quando alguém está na minha cola, o corpo pede para correr.
-     카이우: 확인하지, 도망치지 않는다. 마음에 들지만 내 마음은 첫 지하철을 타고 사라지고 싶어. 누가 날 따라붙으면 몸이 뛰라고 하거든.
+     카이우: 확인하지, 도망치지 않는다. 마음에 들지만 제 마음 같아선 첫 지하철을 타고 사라지고 싶어요. 누가 저를 따라붙으면 몸이 뛰라고 하거든요.
 
 005. MARISA: É natural, só que quem corre denuncia que viu. Nós vamos fazer uma rota de detecção de vigilância: caminhar de um jeito natural, com paradas que um turista faria, e observar quem repete o mesmo caminho.
      마리자: 자연스러운 반응이지만, 뛰는 사람은 자기가 봤다는 걸 드러내요. 우리는 감시탐지 경로를 할 거예요. 자연스럽게 걷고 관광객이 할 만한 곳에 멈추면서, 같은 길을 되풀이하는 사람을 관찰하는 거예요.
@@ -191,7 +191,7 @@
      카이우: 효과가 있었어요, 제 심장이 벌써 정상 크기로 돌아왔거든요. 팀 얘기가 나왔으니 말인데, 어디를 응원해요? 적과 같은 차에 타고 있는지 알아야 해서요.
 
 054. MARISA: Torço pelo Tamanduateí, o time da minha rua. A gente só ganhou um torneio de bairro em mil novecentos e noventa e um, mas meu pai fala dele como se fosse a seleção. Ele diz que time bom é o que a gente não troca.
-     마리자: 우리 동네 팀인 타만두아테이를 응원해요. 동네 대회에서 한 번 우승한 게 천구백구십일 년이었는데, 아버지는 대표팀처럼 말씀하세요. 좋은 팀은 바꾸지 않는 팀이라고 하셔요.
+     마리자: 우리 동네 팀인 타만두아테이를 응원해요. 동네 대회에서 한 번 우승한 게 천구백구십일 년이었는데, 아버지는 대표팀처럼 말씀하세요. 좋은 팀은 바꾸지 않는 팀이라고 하세요.
 
 055. KAIO: Seu pai e o meu falariam a noite inteira. O meu diz, ou dizia, que torcer é a única forma de fé em que o fiel sai do culto pior do que entrou, mas volta na semana seguinte com mais convicção.
      카이우: 아버님과 제 아버지는 밤새 얘기하셨을 거예요. 우리 아버지는 응원이란 신자가 예배에서 들어갈 때보다 나빠져서 나오는데도 다음 주에 더 큰 확신으로 돌아오는 유일한 신앙이라고 하셨어요.
@@ -265,7 +265,7 @@
      카이우: 미안해, 여보. 하루가 회의 마라톤이었고 정신 차려 보니 벌써 저녁이었어. 내일은 아침 식사 전에 먼저 전화한다고 약속할게. 당신 하루는 어땠어?
 
 078. LUÍZA: Foi uma loucura, mas uma loucura boa. Fiz com a turma do segundo ano um julgamento simulado de uma notícia falsa. Dividi em acusação, defesa e júri, e os alunos se empolgaram mais do que em campeonato de futebol.
-     루이자: 미친 하루였는데 좋은 미친 하루였어. 이 학년 반이랑 가짜 뉴스 모의재판을 했거든. 검사측, 변호측, 배심원으로 나눴는데 아이들이 축구 대회보다 더 열광했어.
+     루이자: 미친 하루였는데 좋은 미친 하루였어. 이 학년 반이랑 가짜 뉴스 모의재판을 했거든. 검사 측, 변호 측, 배심원으로 나눴는데 아이들이 축구 대회보다 더 열광했어.
 
 079. KAIO: Um julgamento de notícia falsa! Isso é genial. E quem foi o réu? Algum boato famoso, ou uma invenção da própria turma?
      카이우: 가짜 뉴스 재판이라니! 천재적이네. 피고는 누구였어? 유명한 소문이었어, 아니면 반 아이들이 만든 거였어?
@@ -335,7 +335,7 @@
      카이우: 이해해요. 하지만 중요한 디테일이에요. 들어 봐요, 두두. 그 속보는 당신에게만 왔나요, 아니면 조직망의 모든 전달 그룹에 갔나요? 문제의 크기가 크게 달라져요.
 
 101. DUDU: Foi para o grupo de coordenação, mas eu vi que já está nos grupos de apoiadores. Tem uns trinta mil repasses. As pessoas estão escrevendo coisas horríveis, falando de infiltrado, de traição, e um cara disse que quer "dar um recado" ao tal consultor.
-     두두: 조정 그룹으로 갔는데 벌써 지지자 그룹에도 퍼진 걸 봤어요. 삼만 건쯤 전달됐어요. 사람들이 침투자니 배신이니 끔찍한 말을 쓰고 있고, 어떤 사람은 그 컨설턴트에게 "메시지를 전하고" 싶다고 했어요.
+     두두: 조정 그룹으로 갔는데 벌써 지지자 그룹에도 퍼진 걸 봤어요. 삼만 건쯤 전달됐어요. 사람들이 침투자니 배신이니 끔찍한 말을 쓰고 있고, 어떤 사람은 그 컨설턴트에게 "경고를 전하고" 싶다고 했어요.
 
 102. KAIO: Entendi. Dudu, você vai fazer duas coisas agora. Primeiro, tire print do boletim com a hora e o número de repasses, e guarde em dois lugares. Segundo, não responda a ninguém. Nada de resposta, nem curtida, nem comentário.
      카이우: 알겠어요. 두두, 지금 두 가지를 해 줘요. 첫째, 속보를 시각과 전달 횟수가 보이게 캡처해서 두 곳에 보관해요. 둘째, 누구에게도 답하지 말아요. 답장도 좋아요도 댓글도 하지 마요.
@@ -347,7 +347,7 @@
      카이우: 약속도 거절도 하지 마요. 특집 방송을 준비 중이라고 해요. 대본을 요구하면 아직 쓰는 중이라고 하고요. 시간을 벌고 다음 꾸러미가 오는 즉시 알려 줘요. 할 수 있겠어요?
 
 105. DUDU: Consigo. Mas Kaio, eu estou com medo. Eu sempre achei que fama era isso: ter gente gostando de mim. Nunca pensei que ia ser a hora em que gente que eu nem conheço quer me dar um recado.
-     두두: 할 수 있어요. 하지만 카이우, 무서워요. 늘 유명세란 사람들이 저를 좋아하는 거라고 생각했어요. 제가 알지도 못하는 사람들이 제게 메시지를 전하고 싶어 하는 때가 올 줄은 몰랐어요.
+     두두: 할 수 있어요. 하지만 카이우, 무서워요. 늘 유명세란 사람들이 저를 좋아하는 거라고 생각했어요. 제가 알지도 못하는 사람들이 제게 경고를 전하고 싶어 하는 때가 올 줄은 몰랐어요.
 
 ### 장면 8 — 안전 가옥 회의실, 밤 11시 40분 (엘레나·타데우·마리자와 위장 노출 후 대응 회의)
 106. HELENA: Vamos ao ponto. O boletim dezesseis queimou a sua cobertura, Kaio, pelo menos na rede de distribuição e entre os apoiadores. O nome Medeiros e a sua foto estão circulando por mais de trinta mil perfis.
@@ -366,7 +366,7 @@
      타데우: 일부는 동의하지 않아요. 지금 카이우를 빼면 조직망은 "위협"이 제거됐다고 이해하고 일과를 바꿀 거예요. 그가 남고 우리가 반응을 관찰하면, 반응 하나하나가 조직망이 거저 내주는 데이터예요.
 
 111. KAIO: Tadeu tem razão. Eles estão reagindo a nós, e reação deixa rastro. Mas não vou usar isso como desculpa para me expor sem plano. Quero um jeito de continuar na pista sem que a minha cobertura precise seguir a mesma.
-     카이우: 타데우 말이 맞아요. 저쪽이 우리에게 반응하고 있고, 반응은 흔적을 남겨요. 하지만 그걸 계획 없이 노출될 핑계로 삼진 않을 거예요. 위장이 같은 모양일 필요 없이 단서를 계속 쫓을 방법을 원해요.
+     카이우: 타데우 말이 맞아요. 저쪽이 우리에게 반응하고 있고, 반응은 흔적을 남겨요. 하지만 그걸 계획 없이 노출될 핑계로 삼진 않을 거예요. 위장을 그대로 유지하지 않고도 단서를 계속 쫓을 방법을 원해요.
 
 112. HELENA: Proponho o seguinte. Abandonamos o nome Medeiros, mas não o contato. A Rosana, o Dudu e o pastor sabem o seu primeiro nome e o seu rosto. Vamos transformar essa exposição em estratégia: você se apresenta, com cuidado, como alvo da rede.
      엘레나: 이렇게 제안해요. 메데이루스라는 이름은 버리되 접촉은 버리지 않습니다. 호자나와 두두와 목사님은 당신의 이름과 얼굴을 알아요. 이 노출을 전략으로 바꿉시다. 조심스럽게 조직망의 표적으로서 자신을 소개하는 거예요.
@@ -384,10 +384,10 @@
      타데우: 기술 쪽은 제가 맡을게요. 조직망이 아는 어떤 것과도 연결되지 않는 깨끗한 프로필을 만들고 현장용 기기를 바꿀 거예요. 속보가 나왔다는 이유만으로 포기하면 안 돼요.
 
 117. KAIO: Ninguém aqui vai jogar a toalha, Tadeu. Eu só quero ser claro: se alguém aparecer no meu hotel, na casa da minha família ou no caminho do trabalho da minha esposa, eu paro tudo, sem discutir.
-     카이우: 여기서 아무도 포기하지 않을 거야, 타데우. 다만 분명히 하고 싶어요. 누가 제 숙소나 가족의 집이나 아내의 출근길에 나타나면 논쟁 없이 모든 걸 멈출 거예요.
+     카이우: 여기서 아무도 포기하지 않을 거야, 타데우. 다만 분명히 해 두고 싶어. 누가 내 숙소나 가족의 집이나 아내의 출근길에 나타나면 논쟁 없이 모든 걸 멈출 거야.
 
 118. HELENA: Isso já está resolvido, Kaio. A Luíza e a sua mãe estão sob observação discreta desde ontem à noite, por precaução. Não é por perigo imediato, é rotina de contingência, e eu devia ter te avisado antes.
-     엘레나: 그건 이미 해결됐어요, 카이우. 루이자와 어머님은 어젯밤부터 조심 차원에서 은밀한 관찰 아래 있어요. 임박한 위험 때문이 아니라 비상 대비 절차이고, 제가 더 일찍 말씀드렸어야 했어요.
+     엘레나: 그건 이미 해결됐어요, 카이우. 루이자와 어머님은 어젯밤부터 조심 차원에서 은밀한 관찰 아래 있어요. 임박한 위험 때문이 아니라 비상 대비 절차이고, 내가 더 일찍 말해 줬어야 했어요.
 
 119. KAIO: Obrigado por avisar agora, Helena. Mas fico com um nó na garganta. Não quero que a minha família entre numa história que eu escolhi, e que elas não escolheram.
      카이우: 지금이라도 알려 줘서 고마워요, 엘레나. 하지만 목이 멥니다. 제가 선택한 이야기에 제 가족이, 선택하지 않았는데도 들어오는 건 원치 않아요.
@@ -395,7 +395,7 @@
 120. HELENA: Eu sei. É o preço dessa profissão, e eu nunca vou dizer que ele é pequeno. Quanto mais cedo a gente desmontar a rede, menos tempo ela terá para chegar perto de quem você ama. Descanse hoje, que amanhã o dia será longo.
      엘레나: 알아요. 그게 이 직업의 대가이고, 작다고는 절대 말하지 않을 거예요. 조직망을 빨리 해체할수록 그들이 당신이 사랑하는 사람들에게 다가갈 시간이 줄어요. 오늘은 쉬어요, 내일은 길 거예요.
 
-### 장면 9 — 안전 가옥, 밤 자정 (오레스치스의 조언과 로자나의 문자)
+### 장면 9 — 안전 가옥, 밤 자정 (오레스치스의 조언과 호자나의 문자)
 121. ORESTES: Meu filho, boa noite. A Helena me contou o que aconteceu e pediu que eu falasse com você cinco minutos. Eu sei que você é adulto e capaz, mas todo adulto precisa de um velho que diga "calma".
      오레스치스: 아들아, 안녕. 엘레나가 무슨 일이 있었는지 말해 주었고 오 분만 이야기하라고 부탁했단다. 네가 성인이고 유능하다는 건 알지만, 어른에게도 "진정해"라고 말해 줄 노인이 필요하지.
 
@@ -424,7 +424,7 @@
      오레스치스: 그러려고 수화기 반대편에 있는 거란다, 아들아. 이제 가서 쉬어라. 그리고 내일은 제대로 된 걸 먹어. 네가 샌드위치로 저녁을 때우고 식사라고 불렀을 게 뻔하니까. 잘 자거라.
 
 130. KAIO: Boa noite, Orestes. O senhor ainda lê os meus jantares como se fossem cartas. Prometo comer algo de verdade amanhã. Obrigado de novo, e um abraço para a dona Cecília.
-     카이우: 안녕히 주무세요, 오레스치스. 아직도 제 저녁 식사를 편지처럼 읽으시네요. 내일은 진짜 음식을 먹겠다고 약속드려요. 다시 한번 감사드리고, 세칠리아 부인께도 안부 전해 주세요.
+     카이우: 안녕히 주무세요, 오레스치스. 아직도 제 저녁 식사를 편지처럼 읽으시네요. 내일은 진짜 음식을 먹겠다고 약속드려요. 다시 한번 감사드리고, 세실리아 부인께도 안부 전해 주세요.
 
 131. TADEU: Kaio, desculpa interromper a conversa com o seu mentor, mas o telefone profissional da sua cobertura, aquele que você passou por e-mail, acabou de piscar. Chegou uma mensagem, e o texto é curto e direto, quase um bilhete.
      타데우: 카이우, 멘토와의 대화를 끊어서 미안하지만, 이메일로 전달한 위장용 업무 전화가 방금 깜박였어. 메시지가 왔는데 짧고 직설적이야, 쪽지에 가까워.

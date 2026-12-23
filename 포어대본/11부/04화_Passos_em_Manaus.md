@@ -228,7 +228,7 @@
      타데우: 하느님께 월급 인상을 부탁해요. 우리 국가는 괜찮은 점심과 양철 메달밖에 약속 못 하니까요.
 
 066. KAIO: Você é sacrílego, Tadeu, mas vou fingir que não ouvi. Olha, o rapaz de mochila entrou e se ajoelhou na última fila, fazendo um sinal da cruz que parece de manual de instrução.
-     카이우: 너 불경하네, 타데우. 못 들은 걸로 할게. 봐요, 배낭 청년이 들어와서 맨 뒷줄에 무릎 꿇고 십자성호를 긋는데 설명서 같아요.
+     카이우: 불경하군요, 타데우. 못 들은 걸로 할게요. 봐요, 배낭 청년이 들어와서 맨 뒷줄에 무릎 꿇고 십자성호를 긋는데 설명서 같아요.
 
 067. TADEU: Perfeito, agora ele está preso dentro da igreja olhando pra você, e a gente tem a outra porta livre. Sai pelo lado e vai direto pra Praça do Teatro, que lá o Bira já te espera.
      타데우: 좋아요, 이제 그는 성당 안에 갇혀 당신만 보고 있고 반대쪽 문이 비었어요. 옆문으로 나가 곧장 극장 광장으로 가요, 거기서 비라가 기다려요.
@@ -257,7 +257,7 @@
      네이지 부인: 아들아, 밥 먹었니? 새벽에 네 꿈을 꾸고 놀라서 깼어. 꿈에서 네가 말라 있었는데 난 그게 영 마음에 안 들어.
 
 075. KAIO: Comi, mãe, comi cuscuz e ovo no café da manhã. E a senhora, já tomou o remédio da pressão, ou está esperando o sol esquentar pra lembrar?
-     카이우: 먹었어요, 엄마, 아침에 쿠스쿠스랑 달걀 먹었어요. 엄마는 혈압약 드셨어요, 아니면 해가 뜨거워져야 기억하실 거예요?
+     카이우: 먹었어요, 엄마, 아침에 쿠스쿠스랑 달걀 먹었어요. 엄마는 혈압약 드셨어요, 아니면 해가 뜨거워져야 기억나시는 거예요?
 
 076. NEIDE: Tomei, tomei, não me trata como criança. Hoje de manhã eu fui na missa das sete e a dona Cleuza falou que o padre novo reza muito rápido, parece que está com pressa de pegar ônibus.
      네이지 부인: 먹었어, 먹었어, 애 취급하지 마. 오늘 아침 7시 미사에 갔는데 클레우자 아주머니가 새 신부님이 기도를 너무 빨리 해서 버스 타러 급히 가는 것 같대.
@@ -275,7 +275,7 @@
      네이지 부인: 어머, 너 또 마나우스니? 통상 일은 배가 많구나, 그치? 바다 일 하는 사람들은 가족을 잊는다고 생각하게 돼.
 
 081. KAIO: Mãe, é rio, não é mar, e eu não esqueci ninguém. Eu ligo todo dia, e à noite eu falo com a Luíza, que manda um beijo e diz que a senhora vai ganhar um bolo de laranja.
-     카이우: 엄마, 바다가 아니라 강이에요, 그리고 아무도 안 잊었어요. 매일 전화하고 밤에는 루이자와 통화하는데, 키스 보낸다고 하고 오렌지 케이크 해 드린대요.
+     카이우: 엄마, 바다가 아니라 강이에요, 그리고 아무도 안 잊었어요. 매일 전화하고 밤에는 루이자와 통화하는데, 뽀뽀 보낸다고 하고 오렌지 케이크 해 드린대요.
 
 082. NEIDE: Que menina boa! Eu vou rezar uma ave-maria por vocês dois na novena de sexta, e pelo seu trabalho, pra você nunca encontrar uma pessoa má no caminho.
      네이지 부인: 착한 애야! 금요일 구일기도 때 너희 둘과 네 일을 위해 성모송을 바칠게. 가는 길에서 나쁜 사람을 만나지 않도록.
@@ -431,7 +431,7 @@
      카이우: 최선을 다하겠습니다, 검사님. 이제 타데우가 무전으로 저를 부르는데 엘레나가 이미 찾고 있고, 그분은 기다리게 하면 안 됩니다.
 
 131. HELENA: Já estou na linha, Kaio, o Tadeu repassou a frase. "Rua das Aves, número treze." Isso é endereço de banco privado, e eu já ouvi esse nome em algum lugar que não me agrada.
-     엘레나: 이미 연결돼 있어요, 카이우, 타데우가 문장을 전달했어요. "새들의 거리 13번지." 은행 사설 지점 주소이고, 이 이름을 마음에 안 드는 어딘가에서 들은 적이 있어요.
+     엘레나: 이미 연결돼 있어요, 카이우, 타데우가 문장을 전달했어요. "새들의 거리 13번지." 사설 은행 주소이고, 이 이름을 마음에 안 드는 어딘가에서 들은 적이 있어요.
 
 132. KAIO: Armadilha ou presente? A voz do orelhão sabe demais, e quem sabe demais costuma querer algo em troca, ou quer que a gente vá exatamente pra onde ele marcou.
      카이우: 함정입니까, 선물입니까? 공중전화 목소리는 너무 많이 알고 있어요. 너무 많이 아는 사람은 보통 대가를 원하거나, 우리가 딱 자기가 정한 곳으로 가길 바라죠.

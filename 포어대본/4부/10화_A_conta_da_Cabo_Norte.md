@@ -1,4 +1,4 @@
-# 4부 10화 — A conta da Cabo Norte (카보 노르치의 계좌)
+# 4부 10화 — A conta da Cabo Norte (카부 노르치의 계좌)
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아 ABIN 분석실·카이우의 아파트 · 루안다 시내 카페·호텔 방 (통화 연결)  · 시점/날짜: 4부 2막 후반(용병 팀 구성 이후 자금 추적 단계), 어느 화요일 아침부터 밤까지
@@ -28,7 +28,7 @@
 
 ### 장면 1 — 브라질리아, ABIN 분석실, 화요일 아침 (타데우가 용병 팀의 자금 흐름 지도를 벽에 띄운다)
 001. HELENA: Bom dia, rapazes. Antes de qualquer coisa, quero saber uma coisa: o que a gente tem de concreto sobre a Sociedade Cabo Norte, e o que é só palpite? Palpite eu não aceito em relatório, uai.
-     엘레나: 좋은 아침이에요, 여러분. 무엇보다 먼저 알고 싶은 게 있어요. 소시에다지 카보 노르치에 대해 확실한 건 뭐고 그냥 짐작은 뭔가요? 보고서에 짐작은 안 받아요.
+     엘레나: 좋은 아침이에요, 여러분. 무엇보다 먼저 알고 싶은 게 있어요. 소시에다지 카부 노르치에 대해 확실한 건 뭐고 그냥 짐작은 뭔가요? 보고서에 짐작은 안 받아요.
 
 002. TADEU: Oxente, chefa, calma que eu trouxe o mapa inteiro. Olha aqui na tela: cada bolinha é uma empresa ou uma conta, e cada linha é uma transferência que a gente conseguiu confirmar. As linhas pontilhadas ainda são hipótese, visse?
      타데우: 아이고, 팀장님, 진정하세요. 지도를 통째로 가져왔어요. 화면 보세요. 동그라미 하나가 회사 또는 계좌이고, 선 하나가 우리가 확인한 송금이에요. 점선은 아직 가설이고요, 아시죠?
@@ -46,7 +46,7 @@
      카이우: 알겠어. 다리 위에서 낚시하는 거네. 강 전체에서 물고기를 따라가는 게 아니라, 내가 서 있는 곳 아래를 지나가길 기다리는 거지. 그리고 우리 구호는 여전히 똑같고. 돈을 따라가라.
 
 007. TADEU: Isso! Agora olha o primeiro ponto de controle que a gente fixou. É a conta da Cabo Norte no banco de Luanda, aberta pelo Mateus Kiala há uns quatorze meses, com um capital inicial que não faz sentido nenhum para uma empresa de logística.
-     타데우: 맞아요! 이제 우리가 고정한 첫 번째 체크포인트를 보세요. 마테우스 키알라가 한 열네 달 전에 연 루안다 은행의 카보 노르치 계좌예요. 물류 회사치고는 초기 자본금이 말도 안 되는 액수고요.
+     타데우: 맞아요! 이제 우리가 고정한 첫 번째 체크포인트를 보세요. 마테우스 키알라가 한 열네 달 전에 연 루안다 은행의 카부 노르치 계좌예요. 물류 회사치고는 초기 자본금이 말도 안 되는 액수고요.
 
 008. HELENA: E o que a gente sabe sobre a origem desse capital? Porque capital de empresa de fachada costuma ter história bonita, de investidor sério, de herança, de venda de terreno. Qual foi a história bonita desta?
      엘레나: 그 자본의 출처에 대해 아는 게 뭐죠? 껍데기 회사 자본에는 보통 근사한 사연이 붙잖아요. 진지한 투자자, 상속, 땅 매각 같은 거요. 이번엔 어떤 근사한 사연이에요?
@@ -58,7 +58,7 @@
      카이우: 밤피루가 이 계좌로만 다 치르려는 게 괜한 일이 아니야. 아무 말도 안 하는 계약은 실제로 사는 걸 숨기기에 딱 좋지. 사람, 무기, 그리고 배 한 척.
 
 011. TADEU: Segundo ponto de controle: a empresa de câmbio no centro de Luanda. Foi lá que a Cabo Norte converteu uma parte do adiantamento em dólar vivo e em moeda local, para pagar fornecedor sem deixar rastro em banco.
-     타데우: 두 번째 체크포인트는 루안다 시내의 환전소예요. 거기서 카보 노르치가 선금 일부를 현금 달러와 현지 통화로 바꿔서, 은행에 흔적을 남기지 않고 공급업자에게 지불했어요.
+     타데우: 두 번째 체크포인트는 루안다 시내의 환전소예요. 거기서 카부 노르치가 선금 일부를 현금 달러와 현지 통화로 바꿔서, 은행에 흔적을 남기지 않고 공급업자에게 지불했어요.
 
 012. HELENA: E o câmbio guarda registro de cliente, ou é daqueles balcões que fazem a conta e pronto? Porque se for do segundo tipo, o nosso ponto de controle vira um ponto de interrogação.
      엘레나: 환전소가 고객 기록을 남기나요, 아니면 계산만 하고 끝내는 창구예요? 후자라면 우리 체크포인트는 물음표가 되어 버리는데요.
@@ -71,18 +71,18 @@
 
 ### 장면 2 — 브라질리아, 카이우의 아파트, 점심 무렵 (네이지 부인이 전화해 축구와 음식 이야기를 한다)
 015. NEIDE: Meu filho, você comeu? Eu liguei agora porque a Dona Glória, aqui do lado, falou que viu o jogo do Azulão ontem e eu fiquei com vergonha de não ter visto. Como foi que eles perderam?
-     네이지: 얘야, 밥은 먹었니? 지금 전화한 건 옆집 글로리아 부인이 어제 아주랑(Azulão) 경기를 봤다고 해서 내가 못 본 게 부끄러웠기 때문이야. 어쩌다 졌다니?
+     네이지: 얘야, 밥은 먹었니? 지금 전화한 건 옆집 글로리아 부인이 어제 아줄랑 경기를 봤다고 해서 내가 못 본 게 부끄러웠기 때문이야. 어쩌다 졌다니?
 
 016. KAIO: Oi, mãe. Comi, comi, pode ficar tranquila. E não foi perder, foi empatar, mas empatar de um jeito tão triste que parece derrota. O Tijuca Atlético tomou gol aos quarenta e nove do segundo tempo.
-     카이우: 엄마, 안녕. 먹었어요, 먹었어, 걱정 마세요. 그리고 진 게 아니라 비긴 거예요. 근데 너무 슬프게 비겨서 패배 같아요. 치주카 아틀레치쿠가 후반 49분에 골을 먹었거든요.
+     카이우: 엄마, 안녕. 먹었어요, 먹었어요, 걱정 마세요. 그리고 진 게 아니라 비긴 거예요. 근데 너무 슬프게 비겨서 패배 같아요. 치주카 아틀레치쿠가 후반 49분에 골을 먹었거든요.
 
 017. NEIDE: Quarenta e nove! Esse time sofre porque gosta, filho. Eu sempre digo isso para o seu pai, que Deus o tenha: torcer pelo Azulão é um exercício espiritual de paciência, tipo ir à missa em dia de calor.
-     네이지: 49분이라니! 그 팀은 좋아서 고생하는 거야, 얘야. 네 아버지, 하느님이 편히 쉬게 하시길, 한테도 늘 그랬지. 아주랑을 응원하는 건 영적인 인내 훈련이란다, 더운 날 미사 가는 것 같은 거지.
+     네이지: 49분이라니! 그 팀은 좋아서 고생하는 거야, 얘야. 네 아버지한테도, 하느님이 편히 쉬게 하시길, 늘 그랬지. 아줄랑을 응원하는 건 영적인 인내 훈련이란다, 더운 날 미사 가는 것 같은 거지.
 
 018. KAIO: Hahaha, a senhora devia escrever isso num cartaz e levar para o estádio. Pelo menos o goleiro defendeu um pênalti, o que já é um milagre para os padrões do clube.
      카이우: 하하하, 그 말을 피켓에 써서 경기장에 가져가세요. 그래도 골키퍼가 페널티킥을 하나 막았어요. 우리 클럽 기준으로는 기적이죠.
 
-019. NEIDE: Aí Deus ajudou. E você, está dormindo direito? Sua voz está com cara de quem trabalha demais. Esse emprego de comércio exterior é tanto assim de papelada, meu filho?
+019. NEIDE: Aí Deus ajudou. E você, está dormindo direito? Sua voz está com cara de quem trabalha demais. Esse emprego de comércio exterior tem tanta papelada assim, meu filho?
      네이지: 그럼 하느님이 도우신 거네. 그리고 너는 잘 자니? 목소리가 일 너무 많이 하는 사람 목소리야. 대외무역 일이라는 게 서류가 그렇게 많니, 얘야?
 
 020. KAIO: É papelada, sim, mãe. Muita planilha, muito número, muita reunião em que alguém projeta uma tela e todo mundo faz cara de inteligente. Mas eu estou bem, juro, estou me cuidando.
@@ -104,10 +104,10 @@
      네이지: 아이고, 귀엽기도 해라. 그건 그렇고 얘야, 끊어야겠다. 안토니우 신부님이 바자회 명단을 가지러 들르실 거거든. 밤에 전화해, 알았지? 그리고 잘 먹어, 들었니?
 
 026. KAIO: Ouvi, ouvi, mãe. Beijo grande na senhora, e mande um abraço para a Dona Glória. Eu ligo hoje à noite, prometo, de verdade.
-     카이우: 들었어요, 들었어, 엄마. 크게 뽀뽀 보내요. 글로리아 부인께도 안부 전해 주세요. 오늘 밤에 전화할게요, 진짜 약속해요.
+     카이우: 들었어요, 들었어요, 엄마. 크게 뽀뽀 보내요. 글로리아 부인께도 안부 전해 주세요. 오늘 밤에 전화할게요, 진짜 약속해요.
 
 027. NEIDE: Então tá. Que Deus te abençoe, meu filho, e que o Azulão aprenda a marcar o adversário no último minuto. Um beijo.
-     네이지: 그래 알았다. 하느님이 널 축복하시길, 얘야. 그리고 아주랑이 마지막 순간에 상대 선수를 제대로 막을 줄 알게 되길. 뽀뽀 보낸다.
+     네이지: 그래 알았다. 하느님이 널 축복하시길, 얘야. 그리고 아줄랑이 마지막 순간에 상대 선수를 제대로 막을 줄 알게 되길. 뽀뽀 보낸다.
 
 028. KAIO: Beijo, mãe. Tchau. Caraca, essa mulher consegue misturar fé, gol e moqueca numa ligação de três minutos, e eu ainda saio de lá mais leve.
      카이우: 뽀뽀, 엄마. 안녕히. 와, 우리 엄마는 3분 통화에 믿음이랑 골이랑 모케카를 한꺼번에 섞는데, 끊고 나면 마음이 더 가벼워져.
@@ -120,7 +120,7 @@
      카이우: 카페, 카페. 창가 테이블이고 벽을 등지고 앉았어, 가르치는 대로. 키알라는 안쪽 수족관 옆 테이블에서 처음 보는 회색 양복 남자랑 얘기하고 있어.
 
 031. TADEU: Descreve o homem de cinza sem olhar fixo, viu? Olhar fixo é o jeito mais rápido de virar assunto. Usa o reflexo da vitrine ou o seu celular como espelho.
-     타데우: 회색 양복 남자를 쳐다보지 말고 묘사해 봐, 알겠지? 뚫어져라 보는 게 이슈가 되는 제일 빠른 방법이야. 쇼윈도 반사나 휴대폰을 거울처럼 써.
+     타데우: 회색 양복 남자를 쳐다보지 말고 묘사해 봐, 알겠지? 뚫어져라 보는 게 눈에 띄는 제일 빠른 방법이야. 쇼윈도 반사나 휴대폰을 거울처럼 써.
 
 032. KAIO: Cinquenta e poucos anos, cabelo curto grisalho, óculos sem aro, pasta de couro marrom no colo. Ele não está bebendo nada, só segurando o copo. Pelo visto, ele veio para ouvir, não para conversar.
      카이우: 오십 대 초반, 짧은 흰머리, 무테안경, 무릎 위에 갈색 가죽 서류 가방. 아무것도 안 마시고 컵만 쥐고 있어. 보아하니 이야기하러 온 게 아니라 들으러 온 사람이야.
@@ -160,7 +160,7 @@
 
 ### 장면 4 — 브라질리아, ABIN 분석실, 늦은 오후 (타데우가 브라질 쪽 송금을 연결한다)
 044. TADEU: Chefa, saiu o resultado do câmbio de Luanda. A foto do documento que o dono guardou mostra um passaporte emitido no Brasil, em nome de um tal Evaldo Prestes, que é o procurador da Cabo Norte nas operações de campo.
-     타데우: 팀장님, 루안다 환전소 결과가 나왔어요. 주인이 보관한 신분증 사진이 브라질에서 발급된 여권이에요. 에발두 프레스치스라는 사람이고, 현장 거래에서 카보 노르치의 대리인이에요.
+     타데우: 팀장님, 루안다 환전소 결과가 나왔어요. 주인이 보관한 신분증 사진이 브라질에서 발급된 여권이에요. 에발두 프레스치스라는 사람이고, 현장 거래에서 카부 노르치의 대리인이에요.
 
 045. HELENA: Evaldo Prestes. Nome simples, de gente que não quer chamar atenção. Faz uma pesquisa de vida pregressa, e não só no sistema oficial. Quero saber onde ele mora, quem ele frequenta e onde ele compra pão.
      엘레나: 에발두 프레스치스. 눈에 안 띄고 싶은 사람의 단순한 이름이네요. 신원 배경 조사를 해요, 공식 시스템만이 아니라. 어디 살고, 누굴 만나고, 어디서 빵을 사는지 알고 싶어요.
@@ -169,7 +169,7 @@
      타데우: 일부는 해 놨어요. 에발두는 고이아니아에 살고 쉰두 살, 앱 기사로 신고돼 있는데 신고 소득이 석 달 동안 그의 이름으로 지나간 돈의 15분의 1이에요.
 
 047. HELENA: Isso tem cheiro de laranja. Alguém usa o nome dele para abrir conta e assinar papel, e ele recebe uma comissão pequena para não perguntar nada. Quando o dinheiro some, quem paga o pato é o laranja.
-     엘레나: 냄새가 "라랑자"네요. 누군가 그의 이름으로 계좌를 열고 서류에 서명하고, 그는 아무것도 묻지 않는 조건으로 작은 수수료를 받는 거죠. 돈이 사라지면 대신 벌을 받는 건 명의자예요.
+     엘레나: 바지사장 냄새가 나요. 누군가 그의 이름으로 계좌를 열고 서류에 서명하고, 그는 아무것도 묻지 않는 조건으로 작은 수수료를 받는 거죠. 돈이 사라지면 대신 벌을 받는 건 명의자예요.
 
 048. KAIO: Esse é o ponto que me incomoda, chefa. O laranja geralmente é gente humilde, que acredita estar fazendo um favor ou um bico. A gente acompanha esses nomes, mas quem acaba na cadeia é o Evaldo, não o dono do dinheiro.
      카이우: 그 점이 마음에 걸려요, 팀장님. 명의자는 보통 소박한 사람이고, 호의나 부업을 해 준다고 믿어요. 우리는 이 이름들을 추적하지만 결국 감옥에 가는 건 돈 주인이 아니라 에발두죠.
@@ -190,7 +190,7 @@
      엘레나: 그럼 그 계좌의 금융 비밀 해제를 판사에게 요청하죠, 아주 조심해서요. 안에 뭐가 있는지 알기 전에 지점장이 우리 호기심을 아는 건 원치 않아요.
 
 054. TADEU: Combinado. Eu levo o pedido como investigação de lavagem, sem citar o Vampiro, sem citar a Cabo Norte, só o rastro da Planalto Estratégia. Menos nomes, menos risco de vazamento, né?
-     타데우: 알겠어요. 세탁 수사 건으로 올릴게요. 밤피루도 카보 노르치도 언급 없이 플라날투 에스트라테지아의 흔적만요. 이름이 적을수록 유출 위험도 적잖아요, 그쵸?
+     타데우: 알겠어요. 세탁 수사 건으로 올릴게요. 밤피루도 카부 노르치도 언급 없이 플라날투 에스트라테지아의 흔적만요. 이름이 적을수록 유출 위험도 적잖아요, 그쵸?
 
 055. HELENA: Exatamente. E o Evaldo? Quero uma conversa com ele em breve, mas só quando eu souber quanto ele sabe. Por enquanto, a gente fica de olho, sem se aproximar.
      엘레나: 맞아요. 그리고 에발두는요? 곧 대화하고 싶지만 그가 얼마나 아는지 알 때만요. 당분간은 접근하지 않고 지켜보기만 해요.
@@ -220,7 +220,7 @@
 063. VAMPIRO: Eu também não confio no cliente. Só que eu aprendi uma coisa em trinta anos de farda: cliente que paga adiantado é cliente que quer algo urgente. E urgência é o que faz o homem cometer erro.
      밤피루: 나도 고객은 못 믿어. 하지만 30년 군복 입으며 배운 게 있어. 선금을 주는 고객은 급한 게 있는 고객이야. 그리고 급하면 사람은 실수를 하지.
 
-064. GRINGO: [em portuñol] Por eso quiero que la Irene revise el plan sanitario otra vez. Si alguien se herir, no podemos depender de hospital local. Ela é médica, sabe o que faz, pero está muito calada ultimamente.
+064. GRINGO: [em portuñol] Por eso quiero que la Irene revise el plan sanitario otra vez. Si alguien se hiere, no podemos depender de hospital local. Ela é médica, sabe o que faz, pero está muito calada ultimamente.
      그링고: [포르투뇰] 그래서 이레니가 위생·의료 계획을 한 번 더 검토했으면 해. 누가 다치면 현지 병원에 의존할 수 없어. 그녀는 의사라 뭘 하는지 알지만 요즘 너무 조용해.
 
 065. VAMPIRO: A Irene é assim mesmo. Fala pouco, e quando fala, é para dizer o que ninguém quer ouvir. Eu a trouxe justamente por isso. Médico bom não é aquele que concorda comigo, é o que me diz que o plano está errado.
@@ -285,10 +285,10 @@
      카이우: 좋아. 이제 좀 가벼운 얘기. 어제 페르남부쿠 팀은 몇 대 몇으로 이겼어? 호텔 TV에서 일부를 봤는데 해설자가 너무 소리를 질러서 전쟁이 난 줄 알았어.
 
 085. TADEU: Foi três a um, e o terceiro gol saiu aos quarenta do segundo tempo, de pênalti, num ângulo impossível. Meu avô, que está no céu, ia chorar de emoção. Sei que você ia dizer que o Azulão faria melhor.
-     타데우: 3대 1이었고 세 번째 골은 후반 40분에 페널티킥으로, 말도 안 되는 각도에서 나왔어. 하늘에 계신 우리 할아버지가 감동해서 우셨을 거야. 아주랑이 더 잘했을 거라고 말할 거 알아.
+     타데우: 3대 1이었고 세 번째 골은 후반 40분에 페널티킥으로, 말도 안 되는 각도에서 나왔어. 하늘에 계신 우리 할아버지가 감동해서 우셨을 거야. 아줄랑이 더 잘했을 거라고 말할 거 알아.
 
 086. KAIO: Hahaha, eu ia dizer que o Azulão faria melhor, mas com um jogador a menos e um gol sofrido no último minuto, tipo o de ontem. Aliás, valeu a conversa, mano. Eu preciso dormir antes de amanhã.
-     카이우: 하하하, 아주랑이 더 잘할 거라고 말하려 했지, 한 명 퇴장당하고 마지막 순간에 실점하는 어제 같은 방식으로. 아무튼 얘기 고마워, 친구. 내일을 위해 자야겠어.
+     카이우: 하하하, 아줄랑이 더 잘할 거라고 말하려 했지, 한 명 퇴장당하고 마지막 순간에 실점하는 어제 같은 방식으로. 아무튼 얘기 고마워, 친구. 내일을 위해 자야겠어.
 
 087. TADEU: Descansa, Kaio. Amanhã eu te mando a identificação do homem de cinza. Boa noite, e feche a janela, que Luanda à noite tem mais ouvido do que parece.
      타데우: 쉬어, 카이우. 내일 회색 양복 남자의 신원을 보낼게. 잘 자, 그리고 창문 닫아, 루안다의 밤은 보기보다 귀가 많으니까.
@@ -307,7 +307,7 @@
      엘레나: 마음에 들어요. 회색 양복 남자는요? 타데우가 신원을 확인하면 먼저 출신 국가, 그다음 직업, 마지막으로 이름을 알고 싶어요. 이름이 정보가 제일 적은 부분이거든요, 참.
 
 092. KAIO: Faz sentido. Pelo sotaque que eu escutei de relance quando ele pediu água, era um português europeu, bem de leve, ou então alguém que viveu muito tempo em Lisboa. Posso estar enganado, mas o "r" dele foi bem característico.
-     카이우: 일리가 있어요. 그가 물을 달라고 할 때 얼핏 들은 억양으로는 약한 유럽 포르투갈어 같았어요, 아니면 리스본에서 오래 산 사람이거나요. 틀릴 수도 있지만 "r" 발음이 아주 특징적이었어요.
+     카이우: 일리가 있어요. 그가 물을 달라고 할 때 얼핏 들은 억양으로는 살짝 유럽 포르투갈어 억양 같았어요, 아니면 리스본에서 오래 산 사람이거나요. 틀릴 수도 있지만 "r" 발음이 아주 특징적이었어요.
 
 093. HELENA: Então talvez seja um contador ou um advogado de lá. Gente de lá costuma intermediar dinheiro entre dois continentes. Se for isso, a gente tem um quarto ponto de controle, que é o escritório dele.
      엘레나: 그렇다면 그쪽 회계사나 변호사일 수 있어요. 그쪽 사람들은 두 대륙 사이의 자금을 중개하곤 하죠. 그렇다면 네 번째 체크포인트, 그의 사무실이 있는 셈이에요.
@@ -347,7 +347,7 @@
      타데우: 팀장님, 오늘 아침에 퍼뜩 깨달았어요. 세 결과가 마치 누가 짠 듯 거의 동시에 도착했어요. 먼저 선박 등록부. 배는 중고 화물선으로 전에는 "에스트렐라 도우라다"였고 지금은 선체에 이름이 지워져 있어요.
 
 105. TADEU: Uma empresa de transporte de Montevidéu que foi aberta há seis meses e só tem esse barco no nome. O administrador é, de novo, um laranja, um senhor de setenta anos que assinou os papéis num cartório e, ao que parece, nunca viu o mar.
-     타데우: 6개월 전에 설립된 몬테비데우의 운송 회사이고 명의에 이 배밖에 없어요. 관리자는 또 명의자예요. 공증소에서 서류에 서명한 일흔 살 노인인데, 보아하니 바다를 본 적도 없어요.
+     타데우: 6개월 전에 설립된 몬테비데오의 운송 회사이고 명의에 이 배밖에 없어요. 관리자는 또 명의자예요. 공증소에서 서류에 서명한 일흔 살 노인인데, 보아하니 바다를 본 적도 없어요.
 
 106. HELENA: Um barco sem nome é um barco com plano. Quem compra um cargueiro velho e apaga o nome está preparando uma viagem que não quer registrar em porto nenhum. De quem é a propriedade formal?
      엘레나: 이름 없는 배는 계획이 있는 배죠. 낡은 화물선을 사서 이름을 지우는 사람은 어떤 항구에도 기록하고 싶지 않은 항해를 준비하는 거예요. 공식 소유자는 누구예요?
@@ -374,10 +374,10 @@
      타데우: 송금인은 이름이 근사한 시민 단체 "조국의 친구들 재단"이에요. 브라질리아에 등록되어 있고 정관은 일반적이며 이사가 두 명이에요. 이사 한 명은... 아직 확인은 못 했지만 성이 우연이라기엔 너무 흔해요.
 
 114. HELENA: Sobrenome comum demais é a melhor fantasia que existe. Eu não quero palpite agora, quero documento. Puxa os diretores pelo CPF, pelo endereço de registro, pelas assinaturas nos livros da fundação.
-     엘레나: 너무 흔한 성은 최고의 변장이죠. 지금은 짐작 말고 서류를 원해요. 이사들을 주민번호, 등록 주소, 재단 장부의 서명으로 끌어내요.
+     엘레나: 너무 흔한 성은 최고의 변장이죠. 지금은 짐작 말고 서류를 원해요. 이사들을 CPF, 등록 주소, 재단 장부의 서명으로 끌어내요.
 
 115. TADEU: Já pedi. Mas tem um detalhe que me deixou arrepiado: a data de abertura da fundação foi três semanas antes de a Cabo Norte ser registrada em Luanda. Isso não é coincidência, é cronograma.
-     타데우: 이미 요청했어요. 하지만 소름 돋는 세부가 하나 있어요. 재단 설립일이 루안다에서 카보 노르치가 등록되기 3주 전이에요. 우연이 아니라 일정표예요.
+     타데우: 이미 요청했어요. 하지만 소름 돋는 세부가 하나 있어요. 재단 설립일이 루안다에서 카부 노르치가 등록되기 3주 전이에요. 우연이 아니라 일정표예요.
 
 116. KAIO: Então estamos olhando para a mesma mão que desenhou as duas pontas do fio. Uma ponta em Brasília, outra em Luanda. E o meio, o Vampiro, a Irene, o Gringo, é só a ponte.
      카이우: 그러니까 실의 양 끝을 그린 건 같은 손이라는 거네요. 한쪽 끝은 브라질리아, 다른 쪽은 루안다. 그리고 가운데, 밤피루, 이레니, 그링고는 다리일 뿐이고요.
@@ -392,7 +392,7 @@
      엘레나: 그럼 내 방으로 와요. 카이우, 당신은 보안 회선에 계속 있어요. 우리 둘 말고는 누구와도 말하지 말고, 루안다에서 누가 접근하면 항공편 문제 있는 관광객이라는 위장이 계속 유효해요.
 
 120. KAIO: Entendido. Fico no quarto, converso com a recepção sobre o voo remarcado, e deixo a cidade me ignorar. Mas, chefa, uma pergunta rápida: se esse nome que o Tadeu vai mostrar for quem eu estou começando a imaginar, a gente precisa pôr as cartas na mesa com a diretoria?
-     카이우: 알겠습니다. 방에 있으면서 프런트에 연기된 항공편 얘기를 하고 도시가 저를 무시하게 두겠습니다. 그런데 팀장님, 간단한 질문입니다. 타데우가 보여줄 그 이름이 제가 상상하기 시작한 사람이라면, 우리가 지휘부에 패를 다 드러내야 합니까?
+     카이우: 알겠습니다. 방에 있으면서 프런트에 연기된 항공편 얘기를 하고 도시가 저를 무시하게 두겠습니다. 그런데 팀장님, 간단한 질문입니다. 타데우가 보여 줄 그 이름이 제가 상상하기 시작한 사람이라면, 우리가 지휘부에 패를 다 드러내야 합니까?
 
 121. HELENA: Ainda é cedo para falar de diretoria. Antes de pôr as cartas na mesa com quem quer que seja, eu preciso saber quem está na mesa. Não vou dar o nome de ninguém a ninguém sem prova que aguente um juiz e um advogado.
      엘레나: 지휘부 얘기를 하기엔 아직 일러요. 누구에게든 패를 드러내기 전에 테이블에 누가 앉아 있는지 알아야 해요. 판사와 변호사를 견딜 증거 없이는 누구의 이름도 누구에게 주지 않을 거예요.
@@ -438,7 +438,7 @@
      엘레나: 그러면 B안이 있어요, 우연의 계획이요. 같은 장소에 시간대를 바꿔 가며 너무 자주 나타나서 그가 그걸 당연하게 여기게 하는 거예요. 사람은 매일 보는 걸 믿어요. 직접 접근보다 훨씬 잘 통해요.
 
 135. KAIO: Entendi o princípio. É a paciência como técnica. Eu confesso que gosto, porque combina com o meu jeito de torcer pelo Azulão: aguentar o sofrimento até o fim, esperando um milagre no último minuto.
-     카이우: 원리는 알겠어요. 인내를 기술로 쓰는 거죠. 솔직히 마음에 들어요, 제가 아주랑을 응원하는 방식과 닮았어요. 마지막 순간의 기적을 기다리며 끝까지 고통을 견디는 거요.
+     카이우: 원리는 알겠어요. 인내를 기술로 쓰는 거죠. 솔직히 마음에 들어요, 제가 아줄랑을 응원하는 방식과 닮았어요. 마지막 순간의 기적을 기다리며 끝까지 고통을 견디는 거요.
 
 136. HELENA: Eu sei que você faz piada para aliviar a tensão, e eu respeito isso, uai. Mas hoje eu quero que você leve a sério uma coisa: se em algum momento sentir que a sua segurança está em risco, você sai. Sem pedir permissão, sem esperar autorização.
      엘레나: 긴장을 풀려고 농담하는 거 알고 존중해요. 하지만 오늘은 한 가지를 진지하게 받아들여요. 안전이 위험하다고 느끼는 순간이 오면 나와요. 허락 구하지 말고 승인 기다리지 말고요.
@@ -450,11 +450,11 @@
      엘레나: 그럼 그걸 믿어 보죠. 이제 쉬어요, 내일은 길 거예요. 그리고 카이우, 마지막으로 자기 전에 어머니께 전화해요. 어머니는 당신 목소리를 듣고 싶어 하실 거고, 나는 당신이 어머니 목소리를 들었으면 해요.
 
 139. KAIO: Vou ligar sim, chefa. Prometi a ela de manhã e, se eu falhar, a Dona Neide é capaz de abrir um processo administrativo contra mim, com a senhora como testemunha.
-     카이우: 전화할게요, 팀장님. 아침에 약속했는데 어기면 네이지 부인이 저를 상대로 행정 소송을 걸고 팀장님을 증인으로 세울 수도 있어요.
+     카이우: 전화할게요, 팀장님. 아침에 약속했는데 어기면 네이지 부인이 저를 상대로 행정 절차를 밟고 팀장님을 증인으로 세울 수도 있어요.
 
 140. HELENA: Hahaha, nesse caso eu testemunho a favor dela, sem hesitar. Boa noite, Kaio. E boa viagem. Quando você chegar em Buenos Aires, o dinheiro vai estar uma volta mais perto do dono.
      엘레나: 하하하, 그렇다면 주저 없이 어머니 편에서 증언하죠. 잘 자요, 카이우. 그리고 좋은 여행 해요. 부에노스아이레스에 도착할 즈음엔 돈이 주인에게 한 바퀴 더 가까워져 있을 거예요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 재단 "Fundação Amigos da Pátria"의 이사 한 명과 개인 기부자 이름은 엘레나만 확인했고 대사로 공개하지 않음(구체적 정체는 이후 화에서 확정). 에발두 프레스치스(명의자)는 잠재 정보원. 이레니는 의심하는 인물, 그링고는 말 많은 약한 고리. 배는 이름이 지워진 중고 화물선(몬테비데우 회사 명의).
+- 복선: 재단 "Fundação Amigos da Pátria"의 이사 한 명과 개인 기부자 이름은 엘레나만 확인했고 대사로 공개하지 않음(구체적 정체는 이후 화에서 확정). 에발두 프레스치스(명의자)는 잠재 정보원. 이레니는 의심하는 인물, 그링고는 말 많은 약한 고리. 배는 이름이 지워진 중고 화물선(몬테비데오 회사 명의).
 - 다음 화로 이어지는 끈: 카이우가 요하네스버그 경유로 부에노스아이레스(그링고의 팔레르모 바)로 가며, 타데우가 설계한 커버스토리를 외운다.

@@ -1,4 +1,4 @@
-# 9부 A–Z 색인 (핵심 표현 178개)
+# 9부 A–Z 색인 (핵심 표현 177개)
 
 
 ## A
@@ -52,14 +52,14 @@
 - **dar com a língua nos dentes** — 비밀을 입 밖에 내다 · 3화, 4화, 7화, 10화, 13화
 - **dar com os burros n'água** — 일이 크게 틀어져 실패하다 · 9화
 - **dar de ombros** — 어깨를 으쓱하며 대수롭지 않게 넘기다 · 5화
-- **dar o braço a torcer** — 자기 틀렸음을 인정하다, 양보하다 · 2화, 4화, 8화, 10화, 13화
+- **dar o braço a torcer** — 자기가 틀렸음을 인정하다, 양보하다 · 2화, 4화, 8화, 10화, 13화
 - **dar o fora** — 떠나다, 자리를 뜨다 · 12화
 - **dar sinal de vida** — 생존 신호를 보내다, 연락이 오다 · 1화
 - **dar um jeito** — 어떻게든 방법을 찾다 · 7화
 - **dar um nó na garganta** — 목이 메다, 가슴이 먹먹하다 · 5화
 - **dar um passo em falso** — 발을 헛디디다, 실수하다 · 15화
 - **dar um toque** — 슬쩍 알려 주다, 귀띔하다 · 9화, 12화
-- **dar uma força** — 도와주다, 힘을 보태다 · 11화, 11화
+- **dar uma força** — 도와주다, 힘을 보태다 · 11화
 - **dar uma mão** — 도와주다 · 9화
 - **de bandeja** — 손쉽게 갖다 바치듯이 · 1화
 - **de cabeça erguida** — 당당하게 · 2화, 5화
@@ -122,7 +122,7 @@
 - **jogar a toalha** — 포기하다, 두 손 들다 · 14화
 - **jogar conversa fora** — 가볍게 수다를 떨다 · 6화
 - **jogar para a torcida** — 인기를 노리고 행동하다, 관중에게 잘 보이려 하다 · 11화
-- **jogar verde para colher maduro** — 미끼를 던져 속마음을 끌어내다 · 3화, 4화, 8화, 15화
+- **jogar verde para colher maduro** — 미끼를 던져 속마음을 끌어내다 · 3화, 4화, 15화
 - **jogar verde pra colher maduro** — 슬쩍 떠보아 상대의 속내를 알아내다 · 8화
 
 ## L
@@ -166,7 +166,6 @@
 - **pano de fundo** — (사건의) 배경 · 15화
 - **passar a limpo** — 정리해 다시 쓰다, 사실을 정리하다 · 3화
 - **passar batido** — 눈에 띄지 않고 지나가다 · 9화
-- **passar o pente-fino** — 샅샅이 훑어보다 · 3화
 - **passar um pente-fino** — 샅샅이 훑다(가는 빗으로 빗다) · 3화
 - **passe de relance** — 브러시 패스, 스치며 물건을 넘기는 기법 · 9화
 - **pé no chão** — 현실적으로, 침착하게 · 1화

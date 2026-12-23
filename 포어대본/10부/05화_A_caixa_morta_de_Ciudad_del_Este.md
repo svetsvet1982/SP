@@ -4,7 +4,7 @@
 > - 무대: 파라과이 국경 도시 시우다드 델 에스테의 시장·술집·변두리 주택, 브라질리아와의 보안 통화 · 시점/날짜: 4화 다음 날부터 사흘간
 > - 등장인물: KAIO, TADEU, HELENA, DON ANÍBAL ORTIZ(파라과이 연락책, 56세), DOÑA MABEL(아니바우의 아내, 54세, 허구), CHIQUITO(아니바우의 조카, 19세, 허구), TIO VICENTE(술집 주인, 60세, 허구), DONA ROSALBA(시장 노점상, 58세, 허구)
 > - 난이도: B1+ · 첩보 기술: 데드드롭(caixa morta) — 직접 만나지 않고 정해진 장소에 물건·메시지를 두고 표시 신호로 알리는 비밀 전달법 · 일상 대화 장면: 장면 3(술집, 브라질 대 파라과이 축구 논쟁과 유머), 장면 6(가족 식탁, 신앙과 음식)
-> - 말투·방언 포인트: 아니바우은 포르투뇰(포르투갈어에 스페인어 단어 "pero", "nomás", "¿entiende?", "ahorita" 가 섞임). 주변 인물은 약한 파라과이 억양. 카이우는 리우식, 타데우는 페르남부쿠식.
+> - 말투·방언 포인트: 아니바우는 포르투뇰(포르투갈어에 스페인어 단어 "pero", "nomás", "¿entiende?", "ahorita" 가 섞임). 주변 인물은 약한 파라과이 억양. 카이우는 리우식, 타데우는 페르남부쿠식.
 
 ## 핵심 표현
 - **caixa morta** — 데드드롭, 접선 없이 물건을 두고 가져가는 은닉 장소
@@ -36,13 +36,13 @@
      타데우: 데드드롭을 쓸 거예요. 처음 듣는 사람을 위해 설명하면, 메시지를 두는 은닉 장소가 있고 상대는 나중에 가져가요. 두 사람이 같은 시간에 같은 곳에 있을 필요가 없죠.
 
 004. KAIO: Então o risco de alguém nos ver juntos some. Mas aí surge outro problema: como o Aníbal sabe que tem uma mensagem esperando por ele?
-     카이우: 그럼 둘이 같이 있는 걸 누가 볼 위험이 사라지네요. 그런데 다른 문제가 생겨요. 아니바우은 자기를 기다리는 메시지가 있다는 걸 어떻게 알죠?
+     카이우: 그럼 둘이 같이 있는 걸 누가 볼 위험이 사라지네요. 그런데 다른 문제가 생겨요. 아니바우는 자기를 기다리는 메시지가 있다는 걸 어떻게 알죠?
 
 005. TADEU: Para isso existe o sinal de chamada. Você faz uma marca pequena, combinada de antemão, num lugar que ele passa todo dia. Um risco de giz num poste, uma fita colorida, qualquer coisa que pareça acaso para quem não sabe.
      타데우: 그래서 호출 신호가 있어요. 미리 약속한 작은 표시를 그가 매일 지나는 곳에 하는 거죠. 전봇대에 분필 선 하나, 색 리본, 모르는 사람에겐 우연처럼 보이는 것 뭐든요.
 
 006. KAIO: E o Aníbal e eu já combinamos esse sinal?
-     카이우: 그 신호를 아니바우과 내가 이미 정했어요?
+     카이우: 그 신호를 아니바우와 내가 이미 정했어요?
 
 007. TADEU: Combinaram, faz dois anos, numa operação que você nem lembra. Eu achei o registro no arquivo. O sinal é uma fita amarela amarrada na grade do mercado velho, e a caixa morta é um buraco atrás de um vaso de cerâmica no fundo da galeria.
      타데우: 2년 전에 정했어요, 당신이 기억도 못 하는 작전에서요. 기록 문서에서 찾았어요. 신호는 옛 시장 철책에 맨 노란 리본이고, 은닉 장소는 회랑 안쪽 도기 화분 뒤의 틈이에요.
@@ -57,7 +57,7 @@
      카이우: 서두르지 말라는 거군요. 저도 천천히 하는 걸 좋아하지만, 엘레나 팀장님은 위기의 시계가 느긋한 사람을 안 좋아한다고 하셨어요.
 
 011. TADEU: Calma não é lentidão, é precisão. Um erro no sinal e o Aníbal pode ficar três dias esperando uma mensagem que nunca foi deixada. A gente precisa bater o martelo em cada detalhe antes de agir.
-     타데우: 침착함은 느림이 아니라 정확함이에요. 신호가 틀리면 아니바우이 사흘 동안 두지도 않은 메시지를 기다릴 수 있어요. 행동 전에 모든 세부 사항을 확정해야 해요.
+     타데우: 침착함은 느림이 아니라 정확함이에요. 신호가 틀리면 아니바우가 사흘 동안 두지도 않은 메시지를 기다릴 수 있어요. 행동 전에 모든 세부 사항을 확정해야 해요.
 
 012. KAIO: Tudo bem. Qual vai ser o conteúdo da mensagem? Eu não posso escrever o nome de ninguém nem a palavra "Brasil", imagino.
      카이우: 알겠어요. 메시지 내용은 뭐가 되죠? 아무 이름도, '브라질'이라는 단어도 못 쓰겠죠.
@@ -136,7 +136,7 @@
 036. VICENTE: Torço para o Cerro, e o senhor nem me pergunte como foi a temporada. O treinador passou o ano inteiro dizendo que "o projeto está em construção". Obra que não acaba, igual a ponte daqui da fronteira.
      비센치: 세로 팀이오, 시즌이 어땠는지는 묻지도 마시오. 감독이 일 년 내내 '프로젝트가 건설 중'이라고만 했소. 이 국경 다리처럼 끝나지 않는 공사지.
 
-037. KAIO: Aí a gente concorda! O meu time também vive em obra. Chama-se Tijuca Atlético, e o apelido é Azulão. Todo ano o presidente promete "um elenco forte", e todo ano a gente rebaixa o ânimo.
+037. KAIO: Aí a gente concorda! O meu time também vive em obra. Chama-se Tijuca Atlético, e o apelido é Azulão. Todo ano o presidente promete "um elenco forte", e todo ano a gente perde o ânimo.
      카이우: 그 점엔 동의해요! 우리 팀도 늘 공사 중이에요. 치주카 아틀레치쿠, 별명은 아줄랑. 매년 회장이 '강한 선수단'을 약속하고 매년 우린 사기가 떨어져요.
 
 038. VICENTE: Então o senhor tem o meu respeito, que o sofrimento une os povos. Agora me diz, aquele moço de boné preto que está passando ali na calçada, o senhor conhece? Ele entrou aqui ontem e ficou perguntando de brasileiro novo na cidade.
@@ -177,7 +177,7 @@
      엘레나: 제가 걱정하던 게 확인됐네요. 순찰정 문제 근처에서 움직이는 사람이 누군지 알고 싶어 하는 이가 양쪽에 있어요. 카이우, 아직도 데드드롭이 안전하다고 보나요?
 
 050. KAIO: Acho mais seguro do que qualquer encontro. Se eu fosse tomar um café com o Aníbal, os dois observadores ficariam com a foto da gente juntos. Com a caixa morta, eles não têm foto nenhuma, só um homem comprando vaso.
-     카이우: 어떤 만남보다 안전하다고 봅니다. 아니바우과 커피를 마신다면 두 감시자가 우리 둘의 사진을 갖게 되겠죠. 데드드롭이면 사진이 없어요, 화분 사는 남자만 있고요.
+     카이우: 어떤 만남보다 안전하다고 봅니다. 아니바우와 커피를 마신다면 두 감시자가 우리 둘의 사진을 갖게 되겠죠. 데드드롭이면 사진이 없어요, 화분 사는 남자만 있고요.
 
 051. HELENA: Só que o Aníbal também está em risco, e eu não vou jogar a segurança dele no lixo. Ele aceitou o contato por conta própria?
      엘레나: 하지만 아니바우도 위험하고, 그의 안전을 내팽개칠 생각은 없어요. 그는 스스로 접촉을 받아들였나요?
@@ -228,7 +228,7 @@
 066. TADEU: Anotei o horário: dezessete e quarenta e dois. Agora é com o Aníbal, e a gente espera. Você sai do raio do mercado e eu monitoro a grade pela câmera da esquina.
      타데우: 시간 기록했어요, 17시 42분. 이제 아니바우 차례고 우린 기다려요. 시장 반경에서 나와요, 제가 모퉁이 카메라로 철책을 감시할게요.
 
-### 장면 6 — 변두리 주택, 같은 날 저녁 (아니바우이 신호를 발견하고 아내와 얘기)
+### 장면 6 — 변두리 주택, 같은 날 저녁 (아니바우가 신호를 발견하고 아내와 얘기)
 067. MABEL: Aníbal, você chegou tarde de novo. O jantar está frio, e eu estou com cara de quem esperou duas horas. Onde você andava, homem de Deus?
      마벨: 아니바우, 또 늦게 왔네요. 저녁은 식었고 나는 두 시간 기다린 얼굴이에요. 어디 다녀왔어요, 이 사람아?
 
@@ -297,7 +297,7 @@
      아니바우: 멀쩡히 돌아오고 길에서 신발 더럽히지 않으면 안락의자, 무알코올 맥주를 주고 심판 욕도 내내 하게 해 주마. 이제 하느님과 함께 가라.
 
 089. CHIQUITO: Fechou, tio! Eu volto antes do almoço, e a tia Mabel nem vai perceber que eu saí.
-     치키토: 약속해요, 삼촌! 점심 전에 돌아올게요, 마벨 숙모는 제가 나간 줄도 모를 거예요.
+     치키토: 알겠어요, 삼촌! 점심 전에 돌아올게요, 마벨 숙모는 제가 나간 줄도 모를 거예요.
 
 ### 장면 8 — 옛 시장 철책과 호텔 방, 이튿날 저녁 (카이우가 답을 회수)
 090. KAIO: Tadeu, estou na grade. A fita amarela continua no mesmo lugar, mas agora tem uma segunda marca: um traço de giz branco no ferro de baixo. Isso significa que ele recebeu o bilhete?
@@ -310,7 +310,7 @@
      카이우: 가판이 보여요. 끝에 감색 외투가 걸려 있어요. 살 것처럼 입어 볼게요. 가격이 좋으면 정말 살 거예요, 호텔 에어컨 때문에 추웠거든요.
 
 093. TADEU: Cuidado, não vai tirar o foco do que importa. A mão direita no bolso interno. Tem que ter um envelope dobrado em quatro.
-     타데우: 조심해요, 중요한 데서 집중이 흐트러지면 안 돼요. 오른손으로 안쪽 주머니를 봐요. 네 번 접은 봉투가 있어야 해요.
+     타데우: 조심해요, 중요한 데서 집중이 흐트러지면 안 돼요. 오른손을 안쪽 주머니에 넣어 봐요. 네 번 접은 봉투가 있어야 해요.
 
 094. KAIO: Achei. Está aqui, dobrado em quatro, papel meio amarelado. Estou colocando no meu bolso e pedindo à moça o preço do casaco. Quarenta mil guaranis, eu pago em dólar mesmo.
      카이우: 찾았어요. 네 번 접힌 누르스름한 종이예요. 제 주머니에 넣고 점원에게 외투 값을 묻는 중이에요. 4만 과라니, 달러로 낼게요.
@@ -331,9 +331,9 @@
      타데우: 마를롱. 단순한 이름이지만 가명일 수 있어요. 셋째, 넷째 줄은요?
 
 100. KAIO: Linha três é um tipo de vento e linha quatro é só uma palavra: "Tapiraí". Escrita assim, bem clara, no meio do código. Pelo visto, o Aníbal quer que a gente olhe para lá.
-     카이우: 셋째 줄은 바람의 종류고, 넷째 줄은 한 단어예요, '타피라이'. 암호 한복판에 아주 또렷하게 적혀 있어요. 보아하니 아니바우은 우리가 거기를 보기를 원해요.
+     카이우: 셋째 줄은 바람의 종류고, 넷째 줄은 한 단어예요, '타피라이'. 암호 한복판에 아주 또렷하게 적혀 있어요. 보아하니 아니바우는 우리가 거기를 보기를 원해요.
 
-### 장면 9 — 변두리 공중전화 부스 근처, 밤 (아니바우과 짧은 일회용 통화)
+### 장면 9 — 변두리 공중전화 부스 근처, 밤 (아니바우와 짧은 일회용 통화)
 101. ANÍBAL: Alô? Kaio? Estou falando de um telefone que não é meu, então vou ser breve. Tienes cinco minutos, no más. O senhor está sozinho?
      아니바우: 여보세요? 카이우? 내 전화가 아니라서 짧게 하겠소. 5분뿐이오, 그 이상은 안 되오. 혼자 있소?
 
@@ -346,7 +346,7 @@
 104. KAIO: O hotel número três, segundo andar, um brasileiro chamado Marlon. É esse o homem que subiu o vídeo da lancha na rede, não é?
      카이우: 3번 호텔, 2층, 마를롱이라는 브라질 사람. 이 사람이 순찰정 영상을 올린 사람 맞죠?
 
-105. ANÍBAL: O nome eu não ponho a mão no fogo, que pode ser mentira. Mas a pessoa, sim: um brasileiro de uns quarenta anos, fala pouco, paga tudo em dinheiro e saiu do hotel anteontem, depois de receber uma visita de dois homens de terno.
+105. ANÍBAL: Pelo nome eu não ponho a mão no fogo, que pode ser mentira. Mas a pessoa, sim: um brasileiro de uns quarenta anos, fala pouco, paga tudo em dinheiro e saiu do hotel anteontem, depois de receber uma visita de dois homens de terno.
      아니바우: 이름은 보증 못 하오, 거짓일 수 있으니. 하지만 사람은 맞소. 마흔 살쯤의 브라질 사람, 말수가 적고 전부 현금으로 내고 그저께 정장 입은 두 남자의 방문을 받고 호텔을 떠났소.
 
 106. KAIO: Dois homens de terno. O senhor consegue me dizer se eles eram paraguaios, brasileiros ou de outro lugar?
@@ -358,8 +358,8 @@
 108. KAIO: Entendo, e não quero que ele corra risco. Se ele não quiser falar, a gente não força. O senhor também pode parar quando achar que ficou perigoso.
      카이우: 이해합니다, 그가 위험해지는 건 원치 않아요. 말하기 싫어하면 강요하지 않겠습니다. 아니바우 씨도 위험하다 싶으면 언제든 멈추셔도 됩니다.
 
-109. ANÍBAL: Eu agradeço, meu amigo, pero tem uma coisa mais importante. O senhor escreveu "Tapiraí" porque eu escrevi, ou porque já tinha ouvido esse nome antes?
-     아니바우: 고맙소, 친구여, 하지만 더 중요한 게 있소. 내가 적어서 '타피라이'를 쓴 거요, 아니면 전에 그 이름을 들어 봤소?
+109. ANÍBAL: Eu agradeço, meu amigo, pero tem uma coisa mais importante. O senhor reconheceu o nome "Tapiraí" só porque eu escrevi, ou já tinha ouvido antes?
+     아니바우: 고맙소, 친구여, 하지만 더 중요한 게 있소. 내가 적어서 '타피라이'를 알아본 거요, 아니면 전에 그 이름을 들어 봤소?
 
 110. KAIO: Eu escutei esse nome uma vez em Brasília, num relatório antigo. Falava de uma comunidade do alto rio, com gente que guarda a memória do que acontece na região. Mas eu nunca tinha pensado que isso teria a ver com o caso.
      카이우: 브라질리아의 오래된 보고서에서 한 번 들었어요. 그 지역에서 일어난 일을 기억으로 간직하는 사람들이 사는 상류의 공동체라고요. 하지만 이번 사건과 관련 있을 거라곤 생각 못 했습니다.
@@ -396,7 +396,7 @@
 
 ### 장면 10 — 호텔 방과 브라질리아, 새벽 (엘레나에게 보고, 후크)
 121. KAIO: Dona Helena, desculpe ligar a esta hora. Eu falei com o Aníbal por cinco minutos num telefone descartável, e tenho três pontos, mais um quarto que eu não esperava.
-     카이우: 엘레나 팀장님, 이 시간에 전화해서 죄송합니다. 아니바우과 일회용 전화로 5분 통화했고, 세 가지 요점과 예상 못한 네 번째가 있습니다.
+     카이우: 엘레나 팀장님, 이 시간에 전화해서 죄송합니다. 아니바우와 일회용 전화로 5분 통화했고, 세 가지 요점과 예상 못한 네 번째가 있습니다.
 
 122. HELENA: Estou com o caderno aberto, pode ir, uai. Mas fale devagar, que eu anoto à mão e a minha letra já não acompanha o pensamento depois da meia-noite.
      엘레나: 노트 펴 놨어요, 어서요, 우아이. 하지만 천천히 말해요, 손으로 적는데 자정 넘으면 글씨가 생각을 못 따라가요.
@@ -408,7 +408,7 @@
      엘레나: 군대식 억양은 단서지만 증거는 아니에요. 평생 육군에 있어서 그렇게 말하는 사람도 있고, 우리가 군인이라고 생각하게 하려고 흉내 내는 사람도 있어요. 계속해요.
 
 125. KAIO: Três: a canoa com os dois estranhos passou na véspera por uma comunidade chamada Tapiraí, no alto rio. O Aníbal acha que os mais velhos de lá viram e anotaram tudo, e que esse registro pode ser o que a gente procura.
-     카이우: 셋, 낯선 두 사람이 탄 카누가 전날 상류의 타피라이라는 공동체를 지났습니다. 아니바우은 그곳 어른들이 모든 걸 보고 적었으며, 그 기록이 우리가 찾는 것일 수 있다고 봅니다.
+     카이우: 셋, 낯선 두 사람이 탄 카누가 전날 상류의 타피라이라는 공동체를 지났습니다. 아니바우는 그곳 어른들이 모든 걸 보고 적었으며, 그 기록이 우리가 찾는 것일 수 있다고 봅니다.
 
 126. HELENA: Tapiraí. Eu conheço o nome de um relatório de campo de dez anos atrás, e lembro que o texto dizia que era uma comunidade fechada, desconfiada de gente do governo. Com razão, aliás, pela história que eles têm.
      엘레나: 타피라이. 10년 전 현장 보고서에서 그 이름을 알아요. 정부 사람을 경계하는 폐쇄적 공동체라고 적혀 있었어요. 그들이 겪은 역사를 생각하면 이유 있는 경계죠.
@@ -423,14 +423,14 @@
      카이우: 알겠습니다. 그리고 아라가웅 장군 인터뷰는 이미 방송됐습니까?
 
 130. HELENA: Foi ontem à noite, e foi pior do que eu imaginava. Ele não citou o país vizinho, mas disse que "toda tolerância tem um limite" e que o governo deve "estar pronto para atravessar a linha vermelha, se necessário". Eu ouvi duas vezes para ter certeza.
-     엘레나: 어젯밤 방영됐고 상상보다 나빴어요. 이웃 나라를 지목하진 않았지만 '모든 관용엔 한계가 있다'고, 정부가 '필요하다면 붉은 선을 넘을 준비가 돼 있어야 한다'고 말했어요. 확실히 하려고 두 번 들었어요.
+     엘레나: 어젯밤 방영됐고 상상보다 나빴어요. 이웃 나라를 지목하진 않았지만 '모든 관용엔 한계가 있다'고, 정부가 '필요하다면 레드라인을 넘을 준비가 돼 있어야 한다'고 말했어요. 확실히 하려고 두 번 들었어요.
 
 131. KAIO: Linha vermelha. Então eles já escolheram o nome do jogo. A gente tem que chegar a Tapiraí antes que o general escolha a hora.
-     카이우: 붉은 선. 그러니 그들은 이미 게임의 이름을 골랐군요. 장군이 시간을 고르기 전에 우리가 타피라이에 도착해야 합니다.
+     카이우: 레드라인이라. 그러니 그들은 이미 게임의 이름을 골랐군요. 장군이 시간을 고르기 전에 우리가 타피라이에 도착해야 합니다.
 
 132. HELENA: Exatamente. Durma um pouco, que amanhã o Tadeu vai ter um nome para você. E, Kaio, trate de não pagar o pato por causa de ninguém, nem por causa de mim.
      엘레나: 맞아요. 좀 자요, 내일 타데우가 이름 하나를 줄 거예요. 그리고 카이우, 누구 때문에도, 저 때문에도 대신 벌받는 일은 없도록 해요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: (1) 영상 업로더 '마를롱'(가명 가능성)과 정장 두 남자(스페인어 사무풍·군대식 억양 포르투갈어). (2) 카누가 전날 타피라이를 지나갔음 — 공동체의 구술·필사 기록이 열쇠일 수 있음. (3) 아라가웅 인터뷰의 '붉은 선을 넘을 준비' 발언. (4) 검문소 조회 3회로 감시망 존재.
+- 복선: (1) 영상 업로더 '마를롱'(가명 가능성)과 정장 두 남자(스페인어 사무풍·군대식 억양 포르투갈어). (2) 카누가 전날 타피라이를 지나갔음 — 공동체의 구술·필사 기록이 열쇠일 수 있음. (3) 아라가웅 인터뷰의 '레드라인을 넘을 준비' 발언. (4) 검문소 조회 3회로 감시망 존재.
 - 다음 화로 이어지는 끈: 카이우가 타피라이로 가려 하며, 타데우가 외부인 입장을 도울 통역·중개자(비라)를 찾는다. 2막 진입: 위장 신분(수심 조사 컨설턴트)과 존중의 접근이 6화의 과제.

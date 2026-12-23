@@ -3,7 +3,7 @@
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 마나우스 목재 수출사·호텔 → 상루이스(바, 호텔 방, 은행 창구 맞은편 카페, 포우자다)  · 시점/날짜: 3부 2막 중반, 화요일 마나우스 → 수·목요일 상루이스
 > - 등장인물: KAIO, VERA LÚCIA AMORIM, TADEU, HELENA, CÁSSIO RANGEL, CAPITÃO ROQUE(MV Estrela Boreal 선장, 54세), LEANDRO MOTA, ANSELMO PIRES, DONA RAIMUNDA, ZECA
-> - 난이도: B1- · 첩보 기술: 미행 추적(acompanhamento) — 표적을 혼자 따라붙지 않고 교대로 관찰하며 시각·동선을 수첩에 적고, 두 번 눈에 띄면 빠지는 감시 방법 · 일상 대화 장면: 장면 3(축구 중계 논쟁: 티주카 아틀레치쿠 경기를 보며 하이문다·제카와 입씨름)
+> - 난이도: B1- · 첩보 기술: 미행 추적(acompanhamento) — 표적을 혼자 따라붙지 않고 교대로 관찰하며 시각·동선을 수첩에 적고, 두 번 눈에 띄면 빠지는 감시 방법 · 일상 대화 장면: 장면 3(축구 중계 논쟁: 치주카 아틀레치쿠 경기를 보며 하이문다·제카와 입씨름)
 > - 말투·방언 포인트: 호키 선장은 해안 사람 억양(“mermão” 대신 “companheiro”), 하이문다·제카는 마라냥(“pois é”, “rapaz”), 타데우는 “oxente”, “visse?”, 엘레나는 “uai”, “trem”, 카이우는 “pô”, “caraca”, “tá ligado”
 
 ## 핵심 표현
@@ -119,19 +119,19 @@
 030. VERA: Faz isso, e pede também a data da última escala do navio, porque eu tenho a leve impressão de que essa nota pode estar descrevendo uma viagem que nunca aconteceu.
      베라: 그래요. 그리고 배의 마지막 기항 날짜도 요청하세요. 이 서류가 일어나지 않은 항해를 설명하고 있을지 모른다는 가벼운 느낌이 들어요.
 
-### 장면 3 — 상루이스 구시가지 바, 수요일 저녁 (하이문다·제카와 함께 티주카 아틀레치쿠 경기 중계를 보며 입씨름한다)
+### 장면 3 — 상루이스 구시가지 바, 수요일 저녁 (하이문다·제카와 함께 치주카 아틀레치쿠 경기 중계를 보며 입씨름한다)
 
-031. ZECA: Seu Kaio, chega aqui! O jogo do seu Azulão já começou e eu reservei dois lugares, um pro senhor e um pro sofrimento, que sempre vem junto.
-     제카: 카이우 씨, 이리 오세요! 아줄랑 경기가 이미 시작됐는데 두 자리 잡아 놨어요. 하나는 카이우 씨 몫이고 하나는 항상 같이 오는 고통 몫이에요.
+031. ZECA: Seu Carlos, chega aqui! O jogo do seu Azulão já começou e eu reservei dois lugares, um pro senhor e um pro sofrimento, que sempre vem junto.
+     제카: 카를루스 씨, 이리 오세요! 아줄랑 경기가 이미 시작됐는데 두 자리 잡아 놨어요. 하나는 카를루스 씨 몫이고 하나는 항상 같이 오는 고통 몫이에요.
 
 032. KAIO: Valeu, Zeca, eu agradeço a gentileza, e já aviso que se o Tijuca perder, a culpa vai ser do técnico, do juiz, e do ventilador do bar, que atrapalha o sinal.
-     카이우: 고마워요, 제카. 호의 감사해요. 미리 말하는데 티주카가 지면 감독 탓, 심판 탓, 그리고 신호를 방해하는 바 선풍기 탓이에요.
+     카이우: 고마워요, 제카. 호의 감사해요. 미리 말하는데 치주카가 지면 감독 탓, 심판 탓, 그리고 신호를 방해하는 바 선풍기 탓이에요.
 
 033. RAIMUNDA: Rapaz, eu nunca vi um time com o nome de bairro chique e a atitude de time de várzea, e eu sou do Sampaio, mas tenho um carinho por quem sofre com dignidade.
      하이문다: 이봐요, 멋진 동네 이름을 달고 동네 축구 팀 태도를 가진 팀은 처음 봐요. 전 삼파이우 팬이지만 품위 있게 고생하는 사람에겐 애정이 있어요.
 
-034. KAIO: Dona Raimunda, Tijuca não é bairro chique, é bairro com orgulho, e o orgulho do Azulão é continuar existindo mesmo depois de perder da bola de ontem.
-     카이우: 하이문다 부인, 티주카는 고급 동네가 아니라 자부심 있는 동네예요. 아줄랑의 자부심은 어제 공에게 졌어도 계속 존재한다는 거죠.
+034. KAIO: Dona Raimunda, Tijuca não é bairro chique, é bairro com orgulho, e o orgulho do Azulão é continuar existindo mesmo depois de perder ontem.
+     카이우: 하이문다 부인, 치주카는 고급 동네가 아니라 자부심 있는 동네예요. 아줄랑의 자부심은 어제 졌어도 계속 존재한다는 거죠.
 
 035. ZECA: Olha o lance, olha o lance! O zagueiro do Azulão deu um chutão pra frente que nem o goleiro entendeu, e a bola foi parar na arquibancada do lado errado!
      제카: 저 장면 봐요, 저 장면! 아줄랑 수비수가 앞으로 뻥 찼는데 골키퍼도 이해 못 했고 공이 엉뚱한 쪽 관중석으로 갔어요!
@@ -140,12 +140,12 @@
      카이우: 전형적인 헛발질이에요, 제카. 선택지가 세 개였는데 메뉴에 없던 네 번째를 골랐어요.
 
 037. RAIMUNDA: O comentarista disse agora mesmo que o Azulão pode estar por um fio, e eu perguntei ao Zeca o que é isso, e ele disse que é quando o time está pior do que parece.
-     하이문다: 해설자가 방금 경기가 실낱같다고 했는데 제카에게 뭐냐고 물으니 팀이 보이는 것보다 더 나쁜 상태라고 하더라고요.
+     하이문다: 해설자가 방금 아줄랑이 실낱같은 상태일 수 있다고 했는데 제카에게 그게 뭐냐고 물으니 팀이 보이는 것보다 더 나쁜 상태라고 하더라고요.
 
-038. ZECA: Mãe, o comentarista exagera, mas hoje ele tem razão, porque o time do seu Kaio está jogando com onze jogadores e uma novena.
-     제카: 엄마, 해설자는 과장하지만 오늘은 맞아요. 카이우 씨 팀이 열한 명과 구일 기도로 뛰고 있으니까요.
+038. ZECA: Mãe, o comentarista exagera, mas hoje ele tem razão, porque o time do seu Carlos está jogando com onze jogadores e uma novena.
+     제카: 엄마, 해설자는 과장하지만 오늘은 맞아요. 카를루스 씨 팀이 열한 명과 구일 기도로 뛰고 있으니까요.
 
-039. KAIO: Olha o respeito, a novena é a única coisa que ainda segura o placar, e a minha mãe, em Rio de Janeiro, deve estar com o terço na mão neste exato momento.
+039. KAIO: Olha o respeito, a novena é a única coisa que ainda segura o placar, e a minha mãe, no Rio de Janeiro, deve estar com o terço na mão neste exato momento.
      카이우: 예의 좀 지켜요. 구일 기도가 지금 스코어를 붙잡는 유일한 거예요. 리우의 우리 엄마도 지금 묵주를 손에 쥐고 계실 거예요.
 
 040. RAIMUNDA: Aí eu respeito, que reza de mãe é coisa séria, e se a sua mãe está rezando pelo Azulão, então eu vou rezar também, mesmo sendo do Sampaio, pelo menos pelo empate.
@@ -157,7 +157,7 @@
 042. KAIO: Eu não acredito, Zeca, eu estou arrepiado! Mãe, a senhora conseguiu, a novena funcionou, e eu vou ligar agora pra contar, mesmo que ela já saiba.
      카이우: 못 믿겠어요, 제카, 소름 돋았어요! 엄마, 해내셨어요, 구일 기도가 먹혔어요. 지금 전화해서 말씀드릴게요, 이미 아실지라도요.
 
-043. RAIMUNDA: Calma, rapaz, o juiz está olhando o monitor, e eu já vi esse filme: o gol anula, e o senhor volta pro balcão com a cara do cachorro que perdeu o osso.
+043. RAIMUNDA: Calma, rapaz, o juiz está olhando o monitor, e eu já vi esse filme: o gol anula, e você volta pro balcão com a cara do cachorro que perdeu o osso.
      하이문다: 진정해요, 이봐요. 심판이 모니터를 보고 있고 전 이 영화를 본 적이 있어요. 골이 취소되고, 뼈를 잃은 개 얼굴로 카운터에 돌아오죠.
 
 044. ZECA: Validou! O gol valeu, gente, o gol valeu, e hoje o Azulão sai com um ponto e eu vou ter que me render e pagar a cerveja pra todo mundo.
@@ -178,7 +178,7 @@
      카이우: 맙소사, 그럼 서류는 에스트렐라 보레알이 은퇴한 예인선의 신분으로 항해했다고 말하네요. 고인의 신분증을 경비실에 내미는 격이에요.
 
 049. TADEU: E tem mais, o Estrela Boreal de verdade tem um IMO diferente, que termina em sete, dois, um, e ele está registrado como navio de carga geral de bandeira brasileira, de uns oitenta metros.
-     타데우: 그리고 더 있어요. 진짜 에스트렐라 보레알은 7, 2, 1로 끝나는 다른 IMO를 가졌고 브라질 국기 아래 등록된 약 80미터 일반화물선이에요.
+     타데우: 그리고 더 있어요. 진짜 에스트렐라 보레알은 7, 2, 1로 끝나는 다른 IMO를 가졌고 브라질 선적으로 등록된 약 80미터 일반화물선이에요.
 
 050. VERA: Então dá pra duas hipóteses: ou o Leandro usou um modelo velho de outro documento por descuido, ou alguém fabricou esse conhecimento e quis que ele parecesse genuíno, sem se preocupar com o número.
      베라: 그럼 가설이 둘이에요. 레안드루가 부주의로 다른 문서의 옛 양식을 썼거나, 누군가 이 선적 서류를 만들어 진짜처럼 보이게 하면서 번호엔 신경을 안 썼거나요.
@@ -258,7 +258,7 @@
      호키: 네, 네. 펜을 쥐고 계신 김에 말해 주세요. 안셀무가 이번 주에 여기 들렀나요? 서명을 확인하러 온다고 했거든요.
 
 075. CÁSSIO: Anselmo Pires? Não, comandante, não passou, mas se ele vier eu aviso que o senhor perguntou, e quem sabe ele traz a assinatura que o senhor procura.
-     카시우: 안셀무 피리스요? 아뇨, 선장님, 안 왔어요. 오면 선장님이 찾으셨다고 전하겠습니다. 어쩌면 찾으시는 서명을 가져올지도요.
+     카시우: 안셀무 피르스요? 아뇨, 선장님, 안 왔어요. 오면 선장님이 찾으셨다고 전하겠습니다. 어쩌면 찾으시는 서명을 가져올지도요.
 
 076. ROQUE: Muito obrigado, seu Cássio, o senhor é um profissional exemplar, e se o limite subir, a minha empresa vai querer recomendar o senhor pra gerência regional.
      호키: 감사합니다, 카시우 씨. 모범적인 직원이세요. 한도가 오르면 저희 회사가 지역 본부에 당신을 추천하고 싶을 거예요.
@@ -301,8 +301,8 @@
 088. VERA: Esse orgulho é legítimo, Cássio, e se você o carregar com cuidado, ele vira coragem, que é uma coisa que a gente só fabrica no uso, igual calo de mão.
      베라: 그 자부심은 정당해요, 카시우. 조심히 지니면 용기가 되고, 용기는 굳은살처럼 쓰면서만 생기는 거예요.
 
-089. KAIO: Agora volta, e se alguém perguntar, você foi tomar café com um amigo de infância que está de passagem, e que quase não vê desde o colégio.
-     카이우: 이제 돌아가요. 누가 물으면 지나가는 길인 초등학교 친구와 커피를 마셨다고 해요. 학교 이후 거의 못 본 친구요.
+089. KAIO: Agora volta, e se alguém perguntar, você foi tomar café com um amigo de infância que está de passagem, e que você quase não vê desde o colégio.
+     카이우: 이제 돌아가요. 누가 물으면 지나가는 길인 어린 시절 친구와 커피를 마셨다고 해요. 학교 때 이후로 거의 못 본 친구요.
 
 090. CÁSSIO: E se alguém me pegar com a boca na botija, com o celular debaixo da pasta, no meio de uma conversa que eu não devia estar tendo? O que eu respondo nesse caso?
      카시우: 그런데 누가 폴더 밑에 휴대폰을 숨기고 하면 안 되는 대화를 하는 현장을 딱 잡으면요? 그땐 뭐라고 답하죠?
@@ -355,15 +355,15 @@
      카이우: 박사님, 늦어서 죄송해요. 여기 교통이 금요일 리우보다 심해요. 그리고... 아, 안셀무 씨, 반갑습니다. 저희는 막 나가려던 참이에요.
 
 106. ANSELMO: Prazer é todo meu, seu Kaio, ou seria seu Caio, dependendo do dia da semana, não? Que tenham uma boa tarde, e que ninguém precise ficar de molho por causa de tanto sol.
-     안셀무: 천만에요, 카이우 씨. 아니면 요일에 따라 카이우 씨겠죠? 좋은 오후 보내시고, 햇볕이 강하다고 아무도 앓아눕지 않으시길 바랍니다.
+     안셀무: 천만에요, 카이우(Kaio) 씨. 아니면 요일에 따라 카이우(Caio) 씨겠죠? 좋은 오후 보내시고, 햇볕이 강하다고 아무도 앓아눕지 않으시길 바랍니다.
 
 107. VERA: Respira, Kaio, o homem acabou de nos mostrar que sabe o seu nome verdadeiro e o seu nome de cobertura, e isso quer dizer que a nossa vantagem acabou.
      베라: 숨 쉬어요, 카이우. 그가 방금 당신의 진짜 이름과 커버 이름을 안다는 걸 보여 줬고, 이건 우리 우위가 끝났다는 뜻이에요.
 
-### 장면 8 — 상루이스 포우자다 안뜰, 목요일 밤 (엘레나가 메리디아나 참가의 실체를 전하고 다음 이동을 지시한다)
+### 장면 8 — 상루이스 포우자다 안뜰, 목요일 밤 (엘레나가 메리디아나 파르치시파송이스의 실체를 전하고 다음 이동을 지시한다)
 
 108. HELENA: Kaio, Vera, eu quero a atenção de vocês: o Anselmo sabe o seu nome de verdade, então a cobertura Caio Mendes está oficialmente encerrada, e o Tadeu já desativou o site da Serra Azul.
-     엘레나: 카이우, 베라, 집중해 주세요. 안셀무가 당신 본명을 아니까 카이우 멘지스 커버는 공식 종료예요. 타데우가 세하 아줄 사이트도 이미 내렸어요.
+     엘레나: 카이우, 베라, 집중해 주세요. 안셀무가 당신 본명을 아니까 카이우 멘지스 커버는 공식 종료예요. 타데우가 세하 아주우 사이트도 이미 내렸어요.
 
 109. KAIO: Ele sabia os dois nomes, dona Helena, e eu não quero acusar ninguém, mas alguém avisou, e a lista de pessoas que sabiam do Caio Mendes é muito curta.
      카이우: 두 이름을 다 알았어요, 엘레나 팀장님. 누구를 고발하려는 건 아니지만 누군가 알렸고, 카이우 멘지스를 알던 사람 명단은 아주 짧아요.
@@ -371,14 +371,14 @@
 110. HELENA: Eu sei, e a minha primeira providência amanhã vai ser revisar a lista, porque se houve vazamento, ele veio de dentro, ou de um dispositivo que a gente não protegeu direito.
      엘레나: 알아요. 내일 제일 먼저 할 일이 명단 점검이에요. 유출이 있었다면 안에서 왔거나 우리가 제대로 보호하지 못한 기기에서 왔겠죠.
 
-111. TADEU: Eu estou olhando os registros agora, dona Helena, e por enquanto não vejo nenhum acesso estranho, mas vou ficar a noite inteira nisso, e eu garanto que não deixo trem passar.
+111. TADEU: Eu estou olhando os registros agora, dona Helena, e por enquanto não vejo nenhum acesso estranho, mas vou ficar a noite inteira nisso, e eu garanto que não deixo nada passar.
      타데우: 지금 로그를 보고 있어요, 엘레나 팀장님. 지금은 이상한 접속이 안 보이지만 밤새 이걸 볼 거고, 아무것도 지나가지 못하게 보장해요.
 
 112. VERA: Enquanto isso, Helena, eu pergunto: a Meridiana Participações, a empresa do terceiro salto, já tem sócios identificados, ou ainda é só um nome sem rosto?
-     베라: 그동안 엘레나, 묻고 싶어요. 세 번째 구간의 메리디아나 참가 회사에 동업자가 확인됐나요, 아니면 아직 얼굴 없는 이름뿐인가요?
+     베라: 그동안 엘레나, 묻고 싶어요. 세 번째 구간의 메리디아나 파르치시파송이스 회사에 동업자가 확인됐나요, 아니면 아직 얼굴 없는 이름뿐인가요?
 
 113. HELENA: Tem um sócio administrador, um procurador de nome quase invisível, morando num apartamento em Botafogo, no Rio de Janeiro, e eu pedi pro Tadeu levantar tudo sobre ele.
-     엘레나: 사회적 대표 동업자가 하나 있어요. 이름이 거의 보이지 않는 대리인이고 리우 보타포구 아파트에 살아요. 타데우에게 그에 관한 모든 걸 조사하라고 했어요.
+     엘레나: 대표 사원이 한 명 있어요. 이름이 거의 보이지 않는 대리인이고 리우 보타포구 아파트에 살아요. 타데우에게 그에 관한 모든 걸 조사하라고 했어요.
 
 114. KAIO: Rio de Janeiro? Quer dizer que o dinheiro que sai do Maranhão e passa por Manaus acaba voltando pra casa, e eu estou há três dias longe da minha cidade pra descobrir que o caminho vai pra lá.
      카이우: 리우요? 마라냥에서 나와 마나우스를 지나는 돈이 결국 집으로 돌아온다는 뜻이네요. 사흘간 제 도시에서 떨어져 있었는데 길이 그쪽으로 향하다니요.
@@ -400,8 +400,8 @@
 
 ### 장면 9 — 상루이스 포우자다 현관, 금요일 새벽 (제카가 급보를 전하고 이어지는 이동이 열린다)
 
-120. ZECA: Seu Kaio, seu Kaio, acorda, é urgente, eu corri do cais até aqui, e a minha mãe me mandou bater na sua porta antes de o sol nascer, que eu nem sei como ela soube.
-     제카: 카이우 씨, 카이우 씨, 일어나요, 급해요. 부두에서 여기까지 뛰어왔고, 엄마가 해 뜨기 전에 문을 두드리라고 했는데 어떻게 아셨는지 모르겠어요.
+120. ZECA: Seu Carlos, seu Carlos, acorda, é urgente, eu corri do cais até aqui, e a minha mãe me mandou bater na sua porta antes de o sol nascer, que eu nem sei como ela soube.
+     제카: 카를루스 씨, 카를루스 씨, 일어나요, 급해요. 부두에서 여기까지 뛰어왔고, 엄마가 해 뜨기 전에 문을 두드리라고 했는데 어떻게 아셨는지 모르겠어요.
 
 121. KAIO: Calma, Zeca, respira, e me diz o que aconteceu, pelo menos o começo da história, que eu ainda estou procurando o chinelo.
      카이우: 진정해요, 제카, 숨 쉬고 무슨 일인지 말해 줘요. 적어도 이야기의 시작은요. 전 아직 슬리퍼를 찾고 있어요.
@@ -412,7 +412,7 @@
 123. KAIO: Sem avisar a capitania? Isso é grave, Zeca, um navio não pode sair assim sem plano de navegação, e o que mais você viu enquanto ele saía?
      카이우: 항만청에 알리지 않았다고요? 심각해요, 제카. 항해 계획 없이 그렇게 나갈 수 없어요. 출항할 때 또 뭘 봤어요?
 
-124. ZECA: Eu vi dois caminhões encostados no cais, um com tambor azul e outro com caixa de madeira, e vi um homem de camisa social e óculos escuros ajudando a carregar, igual o que apareceu na pousada.
+124. ZECA: Eu vi dois caminhões encostados no cais, um com tambor azul e outro com caixa de madeira, e vi um homem de camisa social e óculos escuros ajudando a carregar, igual ao que apareceu na pousada.
      제카: 부두에 트럭 두 대가 붙어 있었어요. 하나는 파란 드럼통, 하나는 나무 상자였고, 포우자다에 나타났던 것과 같은 와이셔츠에 선글라스 낀 남자가 싣는 걸 도왔어요.
 
 125. RAIMUNDA: Eu falei, eu falei, aquele homem tinha cara de quem não aceita nem água, e agora cada um dos meus nervos está dizendo que o navio foi embora com alguma coisa que não era pra ir.
@@ -421,8 +421,8 @@
 126. KAIO: Dona Raimunda, a senhora pode ter razão, e a hora de agir é agora, então eu preciso falar com a doutora Vera e com a dona Helena antes de a gente perder o rastro do navio.
      카이우: 하이문다 부인, 부인 말이 맞을지도 몰라요. 지금이 행동할 때이니 배의 흔적을 놓치기 전에 베라 박사님과 엘레나 팀장님과 얘기해야 해요.
 
-127. ZECA: O navio vai pro norte, seu Kaio, na direção de Belém, e se vocês quiserem, eu conheço um barqueiro que sai do porto de Cujupe ainda hoje e pode nos aproximar sem chamar atenção.
-     제카: 배는 북쪽 벨렝 방향으로 가고 있어요, 카이우 씨. 원하시면 오늘 쿠주페 항구에서 출발하는 뱃사공을 알아서, 주목 안 끌고 가까이 갈 수 있어요.
+127. ZECA: O navio vai pro norte, seu Carlos, na direção de Belém, e se vocês quiserem, eu conheço um barqueiro que sai do porto de Cujupe ainda hoje e pode nos aproximar sem chamar atenção.
+     제카: 배는 북쪽 벨렝 방향으로 가고 있어요, 카를루스 씨. 원하시면 오늘 쿠주페 항구에서 출발하는 뱃사공을 알아서, 주목 안 끌고 가까이 갈 수 있어요.
 
 128. KAIO: Zeca, você já ajudou demais, e eu não quero que você ou a sua mãe corram nenhum risco, mas eu agradeço, e vou levar essa informação adiante.
      카이우: 제카, 이미 너무 많이 도와줬어요. 당신이나 어머니가 어떤 위험도 지지 않길 바라요. 하지만 감사하고, 이 정보는 가져가겠습니다.
@@ -434,5 +434,5 @@
      카이우: 그렇죠, 박사님. 배는 우리에게서 도망칠 수 있어도 서류에서는 못 도망쳐요. 다음에 찾을 서류에 모든 걸 바꿀 서명이 있을 거라고 장담해요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 선장이 말한 “안셀무가 확인할 서명”(누구의 서명인지 미공개), 가짜 IMO(…439)와 실제 IMO(…721) 불일치, 허위 용역(유령 운송비), 에스트렐라 보레알의 조기 출항, 메리디아나 참가의 대리인(리우 보타포구), 커버 유출 의심.
+- 복선: 선장이 말한 “안셀무가 확인할 서명”(누구의 서명인지 미공개), 가짜 IMO(…439)와 실제 IMO(…721) 불일치, 허위 용역(유령 운송비), 에스트렐라 보레알의 조기 출항, 메리디아나 파르치시파송이스의 대리인(리우 보타포구), 커버 유출 의심.
 - 다음 화로 이어지는 끈: 카이우의 리우 복귀와 메리디아나 대리인 추적, 카시우 보호 계획, 배의 다음 기항지 확인.

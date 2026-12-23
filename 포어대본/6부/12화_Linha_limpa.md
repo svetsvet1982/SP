@@ -33,7 +33,7 @@
      카이우: 좋은 아침입니다, 팀장님. 몸은 새벽에 도착했는데 머리는 아직 리야드에서 세 번째 차를 마시고 있어요. 그래도 비행기에서 보고서를 처음부터 끝까지 써서 보안 채널로 보냈습니다.
 
 003. HELENA: Li antes de você chegar. O jantar na casa do Karim, o que ele disse sobre a Alvorada, a Pilar e a tal Bússola Advisory? Resuma em três frases, sem enfeite.
-     엘레나: 도착 전에 읽었어요. 카림 집의 저녁, 알보라다와 필라, 그리고 그 부솔라 어드바이저리에 대해 뭐라던가요? 장식 없이 세 문장으로 요약해요.
+     엘레나: 도착 전에 읽었어요. 카림 집의 저녁, 알보라다와 필라르, 그리고 그 부솔라 어드바이저리에 대해 뭐라던가요? 꾸밈없이 세 문장으로 요약해요.
 
 004. KAIO: Primeira: o Karim é cuidadoso, não disse nada comprometedor, mas fez questão de que eu soubesse que a comissão é "prática de mercado". Segunda: ele me testou com perguntas sobre a minha lenda e eu respondi sem tropeçar.
      카이우: 첫째, 카림은 신중해서 불리한 말은 안 했지만 수수료가 "시장 관행"이라는 걸 제가 알도록 신경 썼어요. 둘째, 제 위장 신분에 대한 질문으로 저를 시험했고 저는 실수 없이 답했습니다.
@@ -57,7 +57,7 @@
      엘레나: 브루누, 일반화하지 마요, 브라질엔 진지한 협회도 많아요. 하지만 이 경우 배경이 수상해요. 껍데기 사무실, 두바이 계좌, 서비스 설명 없는 수수료. 이미 수사의 한 줄기예요.
 
 011. KAIO: Concordo, e é por isso que eu me preocupo com o Marcos. Se ele foi a fonte, e a Alvorada já desconfia, qualquer ligação dele pra nós pode ser rastreada. A gente precisa blindar o canal agora.
-     카이우: 동의해요, 그래서 마르쿠스가 걱정됩니다. 그가 정보원이고 알보라다가 이미 의심한다면 우리에게 거는 모든 전화가 추적될 수 있어요. 지금 통신망을 단단히 막아야 합니다.
+     카이우: 동의해요, 그래서 마르쿠스가 걱정됩니다. 그가 정보원이고 알보라다가 이미 의심한다면 우리에게 거는 모든 전화가 추적될 수 있어요. 지금 통신 채널을 단단히 보호해야 합니다.
 
 012. HELENA: Foi exatamente por isso que eu chamei o Tadeu pra dar uma aula hoje cedo. Júlia, Bruno, atenção: segurança de comunicação não é pra especialista, é pra todo mundo que carrega um telefone.
      엘레나: 그래서 오늘 아침 타데우에게 수업을 부탁한 거예요. 줄리아, 브루누, 주목해요. 통신 보안은 전문가만의 일이 아니라 전화기를 가진 모두의 일이에요.
@@ -95,7 +95,7 @@
      브루누: 이해했어요, 하나가 잡혀도 사슬 전체가 끌려가지 않는 거죠. 하지만 그러면 우리도 더 외로워지죠, 그렇지 않나요? 뭔가 잘못되면 전체 계획은 누가 알아요?
 
 023. KAIO: A chefe sabe, e uma pessoa de confiança fora do trabalho sabe o mínimo necessário, num envelope fechado com instrução pra abrir só em emergência. É um seguro, não é uma fofoca.
-     카이우: 팀장님이 알고, 업무 밖의 믿을 만한 사람이 봉인된 봉투에 최소한의 내용만 알고 있어요. 비상시에만 열라는 지시와 함께요. 소문이 아니라 보험이죠.
+     카이우: 팀장님이 알고, 업무 밖의 믿을 만한 사람은 봉인된 봉투 속 최소한의 내용만 알아요. 비상시에만 열라는 지시와 함께요. 소문이 아니라 보험이죠.
 
 024. TADEU: Terceira regra, e a mais humana: a frase de alerta. É uma frase normal, que pode estar numa conversa de padaria, mas que significa "estou em perigo, não venha". Pode ser até sobre futebol.
      타데우: 셋째는 가장 인간적인 규칙, 경고 문구예요. 빵집 대화에도 나올 만한 평범한 문장이지만 "위험하니 오지 마"라는 뜻이죠. 축구 얘기여도 돼요.
@@ -104,7 +104,7 @@
      줄리아: 어제 무전에서 정한 "버스가 고장 났어요" 같은 거네요. 누가 들어도 교통 불평으로만 들리겠어요.
 
 026. TADEU: Exatamente, menina. E tem que ter duas frases: uma de alerta e uma de tudo bem. Se a pessoa não usa a de tudo bem na hora certa, a gente já entende que algo está torto.
-     타데우: 정확해요, 아가씨. 그리고 문구는 두 개여야 해요. 경고용과 괜찮다는 용. 상황에 맞게 "괜찮다" 문구를 쓰지 않으면 뭔가 틀어졌다는 걸 바로 알죠.
+     타데우: 정확해요, 줄리아. 그리고 문구는 두 개여야 해요. 경고용과 괜찮다는 용. 상황에 맞게 "괜찮다" 문구를 쓰지 않으면 뭔가 틀어졌다는 걸 바로 알죠.
 
 027. HELENA: E a quarta regra, que parece boba e é a mais difícil: manter o padrão de vida. Se o Marcos sempre tomava cafezinho às oito e deixa de tomar, quem observa percebe. Quem se esconde demais acaba aparecendo.
      엘레나: 넷째 규칙은 바보 같지만 가장 어려워요. 생활 패턴을 유지하는 겁니다. 마르쿠스가 늘 8시에 커피를 마셨는데 안 마시면 관찰하는 사람이 알아채요. 너무 숨으면 오히려 드러나요.
@@ -130,10 +130,10 @@
      이카루: 매형! 사막에서 온 남자가 여기 있네. 이리 와, 매형 거 생맥주랑 파스텔 시켜 놨어. 웨이터는 고기라고 맹세하는데 난 구름 같아.
 
 034. KAIO: Oi, Ícaro, que saudade de gente que me chama pelo apelido certo. Eu estava há uma semana ouvindo "senhor Ricardo", e quase acreditei que era esse mesmo o meu nome.
-     카이우: 안녕, 이카루, 제대로 된 별명으로 불러 주는 사람이 그리웠어. 일주일 동안 "리카르두 씨"만 들어서 정말 그게 내 이름인 줄 알 뻔했어.
+     카이우: 안녕, 이카루, 제대로 된 별명으로 불러 주는 사람이 그리웠어. 일주일 동안 "히카르두 씨"만 들어서 정말 그게 내 이름인 줄 알 뻔했어.
 
 035. ÍCARO: Quem é Ricardo? Não conheço. Você sumiu uma semana e a minha irmã ficou me ligando de hora em hora, perguntando se eu tinha notícia, como se eu fosse o seu secretário.
-     이카루: 리카르두가 누구야? 몰라. 매형이 일주일 사라져서 누나가 한 시간마다 전화해서 소식 있냐고 물었어, 내가 매형 비서라도 되는 것처럼.
+     이카루: 히카르두가 누구야? 몰라. 매형이 일주일 사라져서 누나가 한 시간마다 전화해서 소식 있냐고 물었어, 내가 매형 비서라도 되는 것처럼.
 
 036. KAIO: Desculpa o susto. Trabalho de comércio exterior tem dessas, a gente vive de fuso horário e de reunião que não acaba. Mas eu trouxe uma coisa pra você, uma caixa de tâmaras que eu escondi na mala.
      카이우: 놀라게 해서 미안. 통상 일이 그래, 시차와 안 끝나는 회의로 살아. 그래도 널 위해 가방에 숨겨 온 대추야자 한 상자가 있어.
@@ -142,7 +142,7 @@
      이카루: 대추야자! 이제야 제일 좋아하는 매형이야. 아, 유일한 매형이지. 근데 진짜, 치주카는? 누나가 어머님이 주말 내내 상중이었다고 하더라.
 
 038. KAIO: De luto, sim, perdemos de dois a um num gol irregular no fim. Minha mãe gritou tanto que o vizinho de baixo bateu no teto com um cabo de vassoura. Ela falou que foi de propósito, e eu acredito.
-     카이우: 상중 맞아, 막판 부정 득점으로 2대 1로 졌어. 어머니가 너무 소리쳐서 아래층 이웃이 빗자루로 천장을 쳤대. 일부러 그랬다고 하시는데 나도 그렇게 생각해.
+     카이우: 상중 맞아, 막판 반칙성 골로 2대 1로 졌어. 어머니가 너무 소리쳐서 아래층 이웃이 빗자루로 천장을 쳤대. 일부러 그랬다고 하시는데 나도 그렇게 생각해.
 
 039. ÍCARO: Futebol brasileiro é uma religião que vive de milagre e de erro de arbitragem. Mas fala a verdade, cunhado: se o juiz roubou, é roubo, e a gente tem que reclamar. Ou a gente aceita tudo e vira político?
      이카루: 브라질 축구는 기적과 오심으로 먹고사는 종교야. 그래도 솔직히 말해, 매형, 심판이 훔쳤으면 도둑질이니까 항의해야지. 아니면 다 받아들이면 정치인이 되는 건가?
@@ -163,19 +163,19 @@
      카이우: 컨테이너는 어디 있었어? 그 이야기는 알지만 루이자가 네 버전은 늘 진실보다 예쁘다고 하더라.
 
 045. ÍCARO: No porto de Santos, em outro navio, com outra etiqueta. Alguém digitou um código errado e o container passou duas semanas navegando pro país errado. Papel mente, mas erro de digitação mente mais.
-     이카루: 산투스 항구에서 다른 배에, 다른 라벨을 달고 있었어. 누가 코드를 잘못 입력해서 컨테이너가 2주 동안 엉뚱한 나라로 항해했지. 종이도 거짓말하지만 오타는 더 거짓말을 해.
+     이카루: 산투스 항구에서 다른 배에, 다른 라벨을 달고 있었어. 누가 코드를 잘못 입력해서 컨테이너가 2주 동안 엉뚱한 나라로 항해했지. 종이도 거짓말하지만 오타는 더 심하게 거짓말을 해.
 
 046. KAIO: Essa frase eu vou roubar, porque ela cai bem num assunto em que eu andei trabalhando. Mas me conta como você está, de verdade. A empresa está tratando você bem, ou você está dando mole com o chefe?
      카이우: 그 문장은 훔칠게, 내가 최근 다룬 일에 딱 맞아. 근데 진짜 어떻게 지내? 회사가 잘 대해 줘, 아니면 팀장 앞에서 방심하고 있어?
 
 047. ÍCARO: Estou dando mole só às sextas, quando a gente sai mais cedo. Tirando isso, eu cumpro meta. Mas me conta você, cunhado, a Luíza falou que você parecia preocupado antes de viajar. Aconteceu alguma coisa?
-     이카루: 금요일에만 방심해, 일찍 퇴근할 때. 그것 말고는 목표를 채워. 근데 매형은요? 누나가 출발 전에 걱정스러워 보였다고 하더라. 무슨 일 있어?
+     이카루: 금요일에만 방심해, 일찍 퇴근할 때. 그것 말고는 목표를 채워. 근데 매형은 어때? 누나가 출발 전에 걱정스러워 보였다고 하더라. 무슨 일 있어?
 
 048. KAIO: Nada que um chope não resolva. É só um projeto cheio de papel e de gente que fala demais. Mas eu agradeço a pergunta, e queria te chamar pra jantar lá em casa hoje, com a sua irmã.
-     카이우: 생맥주로 해결 안 될 일은 아니야. 서류와 말 많은 사람이 가득한 프로젝트일 뿐이야. 하지만 물어 줘서 고맙고, 오늘 우리 집에서 누나랑 저녁 같이 먹자고 부르고 싶었어.
+     카이우: 생맥주 한 잔이면 풀릴 일이야. 서류와 말 많은 사람이 가득한 프로젝트일 뿐이야. 하지만 물어 줘서 고맙고, 오늘 우리 집에서 누나랑 저녁 같이 먹자고 부르고 싶었어.
 
 049. ÍCARO: Eu levo a cerveja e a sobremesa. Se a Luíza deixar, eu faço um pudim de leite que ela finge detestar mas come três fatias. Combinado, cunhado, e não esquece de trazer a mala de tâmaras.
-     이카루: 맥주랑 디저트는 내가 가져갈게. 누나가 허락하면 푸딩을 만들 건데, 싫은 척하면서 세 조각 먹어. 정했어, 매형, 대추야자 가방 잊지 마.
+     이카루: 맥주랑 디저트는 내가 가져갈게. 누나가 허락하면 우유 푸딩을 만들 건데, 싫은 척하면서 세 조각 먹어. 좋아, 매형, 대추야자 가방 잊지 마.
 
 
 ### 장면 4 — 거점 상황실, 오후 (브루누의 감시 보고와 엘레나의 결정)
@@ -192,7 +192,7 @@
      엘레나: 그러면 감시당하는 걸 알고 있으니 그 두려움 속에 혼자 둘 수 없어요. 카이우, 오늘 중립 장소에서 그를 만나 일회용 기기를 건네요.
 
 054. KAIO: Eu vou, e preciso de uma cobertura simples. Que tal eu me passar por um técnico de seguro de vida, que passou na casa dele pra renovar a apólice? É um motivo comum, e ninguém estranha.
-     카이우: 가겠습니다, 간단한 위장이 필요해요. 제가 생명보험 기술자로 그의 집에 보험증권 갱신 때문에 들른 걸로 하면 어떨까요? 흔한 이유라 이상하게 여기지 않을 거예요.
+     카이우: 가겠습니다, 간단한 위장이 필요해요. 제가 생명보험 담당자로 그의 집에 보험증권 갱신 때문에 들른 걸로 하면 어떨까요? 흔한 이유라 이상하게 여기지 않을 거예요.
 
 055. HELENA: Não na casa, Kaio. Se o carro cinza está vigiando, a casa é o pior lugar. Vocês se encontram num café a dois quilômetros, e o Bruno e a Júlia fazem a cobertura da rua.
      엘레나: 집은 안 돼요, 카이우. 회색 차가 감시 중이라면 집이 최악의 장소예요. 2킬로미터 떨어진 카페에서 만나고 브루누와 줄리아가 거리를 엄호해요.
@@ -266,7 +266,7 @@
      마르쿠스: 하하하, 고마워요, 웃을 필요가 있었어요. 마지막 질문입니다. 최악의 일이 생기면 제 가족은 보호받나요? 계속하기 전에 그 말을 들어야 해요. 제가 요구하는 건 그것뿐이에요.
 
 078. KAIO: A sua família está no centro do plano, não na margem dele. A chefe já pensou numa saída segura pra eles, e eu coloco a minha palavra nisso. Mas é pra não precisar usar, entendeu?
-     카이우: 가족분은 계획의 가장자리가 아니라 중심에 있어요. 팀장님이 이미 안전한 탈출로를 생각해 두셨고 제가 제 말을 걸겠습니다. 다만 쓰지 않도록 하는 거예요, 아시겠죠?
+     카이우: 가족분은 계획의 가장자리가 아니라 중심에 있어요. 팀장님이 이미 안전한 탈출로를 생각해 두셨고 제가 약속드립니다. 다만 쓰지 않도록 하는 거예요, 아시겠죠?
 
 079. MARCOS: Entendi. Então eu vou pra casa, converso com a minha mulher e deixo a mala pronta. E se eu ouvir qualquer barulho estranho, ligo com a frase combinada, sem pensar duas vezes.
      마르쿠스: 알겠어요. 그럼 집에 가서 아내와 얘기하고 짐을 싸 놓겠습니다. 이상한 소리가 나면 두 번 생각하지 않고 약속한 문구로 전화할게요.
@@ -280,7 +280,7 @@
      엘레나: 발표해요. 1분 버전을 듣고, 설득되면 10분 버전을 듣죠.
 
 082. JÚLIA: Versão de um minuto: a Alvorada paga a Pilar por serviços que o boletim cento e doze diz que existiram. A Pilar paga uma parte a uma empresa de Dubai chamada Bússola Advisory, de doze por cento. A Bússola passa o dinheiro de volta a uma associação em Brasília.
-     줄리아: 1분 버전, 알보라다가 112번 보고서에 존재했다고 적힌 서비스 대금을 필라에 지급합니다. 필라는 그 일부인 12퍼센트를 두바이의 부솔라 어드바이저리에 줍니다. 부솔라는 돈을 브라질리아의 한 협회로 되돌려 보냅니다.
+     줄리아: 1분 버전, 알보라다가 112번 보고서에 존재했다고 적힌 서비스 대금을 필라르에 지급합니다. 필라르는 그 일부인 12퍼센트를 두바이의 부솔라 어드바이저리에 줍니다. 부솔라는 돈을 브라질리아의 한 협회로 되돌려 보냅니다.
 
 083. HELENA: Uma volta completa. O dinheiro sai da obra, vai a Dubai e volta pro Brasil por uma associação. Isso tem um nome na linguagem de quem investiga lavagem: circuito fechado.
      엘레나: 한 바퀴를 다 돌았네요. 돈이 공사에서 나가 두바이로 갔다가 협회를 통해 브라질로 돌아와요. 돈세탁을 수사하는 사람들 말로 그걸 폐쇄 회로라고 하죠.
@@ -292,7 +292,7 @@
      줄리아: 그게 제가 아직 답하지 못한 질문이에요. 협회가 정치 자문 회사 프리즈마 에스트라테지아에 보낸 세 건의 지급을 찾았는데, 금액이 수수료를 올림한 것과 같아요.
 
 086. HELENA: Prisma Estratégia. Eu conheço o nome. Uma empresa pequena que apareceu em campanhas de dois estados, sempre depois de uma licitação importante. Isso é um pano de fundo bem feio.
-     엘레나: 프리즈마 에스트라테지아. 이름을 알아요. 큰 입찰 직후 두 개 주의 선거 캠페인에 나온 작은 회사죠. 상당히 추한 배경이에요.
+     엘레나: 프리즈마 에스트라테지아. 이름을 알아요. 큰 입찰 직후 두 개 주의 선거 캠페인에 나온 작은 회사죠. 상당히 구린 배경이에요.
 
 087. KAIO: Se a associação paga a uma empresa de assessoria política, o dinheiro pode estar financiando alguma coisa fora da obra. Campanha, lobby ou algum tipo de pressão sobre quem decide as licitações.
      카이우: 협회가 정치 자문 회사에 돈을 준다면 그 돈이 공사 밖의 무언가를 대고 있을 수 있어요. 선거 캠페인, 로비, 또는 입찰을 결정하는 사람들에 대한 압박이죠.
@@ -307,7 +307,7 @@
      줄리아: 알겠습니다, 팀장님. 지도의 라벨을 고치고 사실, 추론, 아직 질문인 것을 다른 색으로 표시할게요. 그럼 회의에서 아무도 헷갈리지 않아요.
 
 091. HELENA: Perfeito. E amanhã cedo eu vou à Polícia Federal levar um resumo de uma página, com datas, com fatos separados de hipóteses, e com o pedido formal de proteção para uma testemunha. Preciso do texto até as oito da noite.
-     엘레나: 좋아요. 내일 아침 일찍 저는 연방경찰에 날짜가 있고 사실과 가설이 분리된 한 쪽 요약과 증인 보호의 공식 요청을 가져갑니다. 저녁 8시까지 텍스트가 필요해요.
+     엘레나: 좋아요. 내일 아침 일찍 저는 연방경찰에 가서 날짜를 넣고 사실과 가설을 분리한 한 쪽 요약과 증인 보호 공식 요청서를 전달할 거예요. 저녁 8시까지 글이 필요해요.
 
 
 ### 장면 7 — 엘레나의 사무실, 저녁 (요약서 작성과 보안 점검)
@@ -361,32 +361,32 @@
 107. LUÍZA: Ela tem razão. E por falar na sua mãe, ela ligou duas vezes hoje pra mim, perguntando se você tinha comido, se tinha voltado inteiro e se o terno estava limpo. Eu respondi sim às três.
      루이자: 어머님 말씀이 맞아. 그리고 어머님 얘기가 나왔으니 말인데, 오늘 나한테 두 번 전화하셔서 당신이 먹었는지, 온전히 돌아왔는지, 정장이 깨끗한지 물으셨어. 세 번 다 그렇다고 했어.
 
-108. ÍCARO: Dona Neide é a única pessoa no Brasil que consegue fiscalizar o terno de um homem a seis mil quilômetros. Se o governo tivesse essa eficiência, a gente não teria nem buraco na rua nem fila no hospital.
-     이카루: 네이지 부인은 6천 킬로미터 밖에서 남자의 정장을 감독할 수 있는 브라질 유일한 사람이야. 정부가 그 정도 효율이면 도로에 구멍도 병원 대기줄도 없을 거야.
+108. ÍCARO: Dona Neide é a única pessoa no Brasil que consegue fiscalizar o terno de um homem a dez mil quilômetros. Se o governo tivesse essa eficiência, a gente não teria nem buraco na rua nem fila no hospital.
+     이카루: 네이지 부인은 1만 킬로미터 밖에서 남자의 정장을 감독할 수 있는 브라질 유일한 사람이야. 정부가 그 정도 효율이면 도로에 구멍도 병원 대기줄도 없을 거야.
 
 109. KAIO: Verdade. Aliás, ela vai ligar a qualquer momento, porque já passou das nove e eu ainda não dei notícia. Se o telefone tocar, é ela, e eu atendo com o prato na mão, como um bom filho.
      카이우: 맞아. 그나저나 곧 전화하실 거야, 벌써 9시가 넘었는데 아직 소식을 안 드렸거든. 전화가 울리면 어머니고, 나는 모범 아들처럼 접시를 든 채 받을게.
 
 110. NEIDE: Meu filho, você comeu? Eu liguei pra Luíza de tarde, mas eu queria ouvir a sua voz. Você parece cansado, eu percebo pela maneira como você respira no telefone, e mãe não se engana.
-     네이지 부인: 아들아, 밥은 먹었니? 오후에 루이자한테 전화했지만 네 목소리를 듣고 싶었다. 피곤해 보이는구나, 전화로 숨 쉬는 소리로 알아, 엄마는 속지 않는다.
+     네이지: 아들아, 밥은 먹었니? 오후에 루이자한테 전화했지만 네 목소리를 듣고 싶었다. 피곤해 보이는구나, 전화로 숨 쉬는 소리로 알아, 엄마는 속지 않는다.
 
 111. KAIO: Comi sim, mãe, e estou jantando agora com a Luíza e o Ícaro, uma mesa farta, com frango e pudim. A senhora pode ficar tranquila, que o seu filho está bem alimentado.
      카이우: 먹었어요, 엄마, 지금 루이자와 이카루랑 닭고기와 푸딩이 가득한 식탁에서 저녁 먹는 중이에요. 안심하세요, 아들은 잘 먹고 있어요.
 
 112. NEIDE: Ah, que bom. Eu fui à missa hoje de manhã e rezei por todo mundo, inclusive pelo seu cunhado, que é muito bonzinho. E sabe quem me parou na porta da igreja? A dona Cleuza, com um pacote de pão de queijo.
-     네이지 부인: 아, 다행이다. 오늘 아침 미사에 가서 모두를 위해 기도했단다, 착한 네 처남 포함해서. 성당 문 앞에서 누가 날 붙잡았는지 아니? 클레우자가 치즈빵 한 봉지를 들고 있더라.
+     네이지: 아, 다행이다. 오늘 아침 미사에 가서 모두를 위해 기도했단다, 착한 네 처남 포함해서. 성당 문 앞에서 누가 날 붙잡았는지 아니? 클레우자가 치즈빵 한 봉지를 들고 있더라.
 
 113. KAIO: A dona Cleuza com pão de queijo na porta da igreja? Aquilo é diplomacia de nível internacional. Acho que a ONU devia contratar ela, mãe. Ela resolve guerra com um pacote de salgado.
-     카이우: 성당 문 앞에서 치즈빵을 든 클레우자 아주머니요? 그건 국제 수준의 외교예요. UN이 그분을 고용해야 해요, 엄마. 간식 한 봉지로 전쟁을 해결하시잖아요.
+     카이우: 성당 문 앞에서 치즈빵을 든 클레우자 아주머니요? 그건 국제 수준의 외교예요. 유엔이 그분을 고용해야 해요, 엄마. 간식 한 봉지로 전쟁을 해결하시잖아요.
 
 114. NEIDE: Ela quer fazer as pazes por causa do jogo. Disse que, se o Tijuca subir pra primeira divisão, ela vem assistir comigo e traz o bolo de fubá. Eu respondi que sim, mas só se ela torcer pro Azulão.
-     네이지 부인: 경기 때문에 화해하고 싶어 하는구나. 치주카가 1부로 올라가면 우리 집에 와서 같이 보고 옥수수 케이크를 가져온다더라. 아줄랑을 응원할 때만 오라고 답했다.
+     네이지: 경기 때문에 화해하고 싶어 하는구나. 치주카가 1부로 올라가면 우리 집에 와서 같이 보고 옥수수 케이크를 가져온다더라. 아줄랑을 응원할 때만 오라고 답했다.
 
 115. KAIO: Excelente condição, mãe, a senhora negocia melhor que muito executivo que eu conheço. Passa um beijo pra dona Cleuza, e vê se dorme cedo. Amanhã eu ligo de manhã, tá?
      카이우: 훌륭한 조건이에요, 엄마, 제가 아는 많은 임원보다 협상을 잘하시네요. 클레우자 아주머니께 뽀뽀 전해 주시고 일찍 주무세요. 내일 아침에 전화할게요, 네?
 
 116. NEIDE: Tá bom, meu filho. Deus te proteja, a você e à sua família. E come o pudim também, que pudim alimenta a alma. Tchau, tchau, e manda um beijo pro Ícaro.
-     네이지 부인: 알았다, 아들아. 하느님이 너와 네 가족을 지켜 주시길. 푸딩도 먹어라, 푸딩은 영혼을 먹여 살린단다. 안녕, 이카루에게 뽀뽀 전해라.
+     네이지: 알았다, 아들아. 하느님이 너와 네 가족을 지켜 주시길. 푸딩도 먹어라, 푸딩은 영혼을 먹여 살린단다. 안녕, 이카루에게 뽀뽀 전해라.
 
 117. LUÍZA: Ela é impressionante. Agora senta e come, que eu preciso te perguntar uma coisa que o meu irmão vai achar curiosa: no seu trabalho, quem decide o que é verdade, o papel ou a pessoa?
      루이자: 정말 대단하셔. 이제 앉아서 먹어, 동생이 호기심 가질 질문이 있어. 당신 일에서 무엇이 진실인지 결정하는 건 종이야, 사람이야?
@@ -432,11 +432,11 @@
 130. KAIO: Escuto, chefe. Eu vou pra Garagem agora, com o rádio ligado e o celular na mão. Peça pro Bruno repetir a frase que ele ouviu, e peça pra Júlia se preparar pra montar a linha do tempo.
      카이우: 들립니다, 팀장님. 지금 무전기를 켜고 휴대전화를 손에 든 채 거점으로 가겠습니다. 브루누에게 들은 문구를 반복하라고 하고, 줄리아에게 시간표를 만들 준비를 하라고 하세요.
 
-131. HELENA: Já avisei. E uma coisa, Kaio, antes de você sair: a frase que ele usou, "a chuva atrasou o jogo", tem uma segunda leitura que me preocupa. Quem sabia dessa frase, além de nós quatro?
-     엘레나: 이미 알렸어요. 그리고 카이우, 나가기 전에 하나. 그가 쓴 문구 "비 때문에 경기가 늦어졌어요"에는 저를 걱정시키는 두 번째 의미가 있어요. 우리 넷 말고 이 문구를 아는 사람이 있었나요?
+131. HELENA: Já avisei. E uma coisa, Kaio, antes de você sair: a frase que ele usou, "a chuva atrasou o jogo", tem uma segunda leitura que me preocupa. Quem sabia dessa frase, além de nós cinco?
+     엘레나: 이미 알렸어요. 그리고 카이우, 나가기 전에 하나. 그가 쓴 문구 "비 때문에 경기가 늦어졌어요"에는 저를 걱정시키는 두 번째 의미가 있어요. 우리 다섯 말고 이 문구를 아는 사람이 있었나요?
 
-132. KAIO: Só nós quatro, mais o Marcos. A gente combinou essa frase hoje de manhã, dentro da Garagem, e eu a repeti pra ele no café, em voz baixa. Se alguém mais sabia, a nossa linha deixou de ser limpa.
-     카이우: 우리 넷과 마르쿠스뿐이에요. 오늘 아침 거점에서 정했고 카페에서 낮은 목소리로 그에게 반복해 줬어요. 누가 더 알았다면 우리 회선은 더 이상 깨끗하지 않아요.
+132. KAIO: Só nós cinco, mais o Marcos. A gente combinou essa frase hoje de manhã, dentro da Garagem, e eu a repeti pra ele no café, em voz baixa. Se alguém mais sabia, a nossa linha deixou de ser limpa.
+     카이우: 우리 다섯과 마르쿠스뿐이에요. 오늘 아침 거점에서 정했고 카페에서 낮은 목소리로 그에게 반복해 줬어요. 누가 더 알았다면 우리 회선은 더 이상 깨끗하지 않아요.
 
 133. HELENA: Foi isso que eu pensei, e é por isso que eu quero todo mundo trocando de aparelho esta noite, sem exceção. Se o inimigo ouviu a frase, ele pode usá-la contra a gente, e contra o Marcos.
      엘레나: 제가 생각한 게 바로 그거예요, 그래서 오늘 밤 예외 없이 모두 기기를 교체하길 원해요. 적이 그 문구를 들었다면 우리와 마르쿠스를 상대로 쓸 수 있어요.

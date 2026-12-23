@@ -29,7 +29,7 @@
 002. KAIO: Bom dia. Sei que o nome dele é Edmilson Prates, tem sessenta anos, trabalha sozinho numa sala na Asa Norte e atende umas trinta empresas pequenas.
      카이우: 안녕하세요. 이름은 이지미우송 프라치스이고 육십 세, 아자 노르치의 작은 사무실에서 혼자 일하며 소규모 회사 서른 곳쯤을 맡고 있어요.
 
-003. HELENA: E por que ele falaria com a gente? Contador é uma gente que vive de discrição, e eu não vejo ninguém contando segredo de cliente por simpatia.
+003. HELENA: E por que ele falaria com a gente? Contador é gente que vive de discrição, e eu não vejo ninguém contando segredo de cliente por simpatia.
      엘레나: 그런데 그 사람이 왜 우리와 말을 하겠어요? 회계사는 신중함으로 먹고사는 사람들이고, 호감 때문에 고객 비밀을 털어놓을 사람은 없어요.
 
 004. KAIO: Porque ele está com medo. Segundo o Tadeu, o Edmilson fechou a conta bancária pessoal na semana passada e mudou o telefone, o que não é comportamento de quem está tranquilo.
@@ -85,7 +85,7 @@
 020. TADEU: Isso mesmo. Se uma mesma pessoa aparece três vezes em lugares diferentes, deixa de ser coincidência. Aparecer uma vez é ônibus lotado, duas vezes é estranho, três vezes é aviso.
      타데우: 맞아. 같은 사람이 서로 다른 장소에 세 번 나타나면 우연이 아니지. 한 번은 만원 버스고 두 번은 이상한 거고 세 번은 경고야.
 
-021. KAIO: Eu já ouvi essa regra do três. Mas e se a equipe deles for grande, com um homem a pé, uma mulher no ponto de ônibus e um carro na esquina?
+021. KAIO: Eu já ouvi essa regra dos três. Mas e se a equipe deles for grande, com um homem a pé, uma mulher no ponto de ônibus e um carro na esquina?
      카이우: 그 세 번 규칙은 들어 봤어. 그런데 저쪽 팀이 커서 걷는 남자, 버스 정류장 여자, 모퉁이 차까지 있으면?
 
 022. TADEU: Aí o truque é lembrar de formas, não de rostos. Roupa a gente troca, rosto a gente esconde, mas altura, jeito de andar e o lado que a pessoa leva a bolsa dificilmente mudam.
@@ -124,19 +124,19 @@
      이카루: 매형네 팀이 입장하네! 오늘 치주카 아틀레치쿠는 숙취가 있는 것처럼 뛰는데, 안 그래요?
 
 033. KAIO: Ressaca nada, mermão, é tática. O treinador está guardando energia para o segundo tempo, igual quando o Azulão virou o jogo de dois a zero em dois mil e dezenove.
-     카이우: 숙취는 무슨, 이 친구야, 전술이야. 감독이 후반전에 쓰려고 체력을 아끼는 거지, 아줄랑이 이천십구 년에 이 대 영 경기를 뒤집었을 때처럼.
+     카이우: 숙취는 무슨, 이 친구야, 전술이야. 감독이 후반전에 쓰려고 체력을 아끼는 거지, 아줄랑이 이천십구 년에 이 대 영으로 지던 경기를 뒤집었을 때처럼.
 
 034. LUÍZA: Vocês dois falam desse jogo como se eu tivesse assistido. Eu só lembro que o meu pai chorou e a minha mãe fez bolo para ele parar de chorar.
      루이자: 두 사람은 내가 그 경기를 본 것처럼 말하네. 난 아빠가 울었고 엄마가 울음 그치라고 케이크를 구웠다는 것만 기억나.
 
-035. ÍCARO: Essa é a minha irmã: cultura histórica de professora, mas memória de bolo. A senhora aí atrás da cerveja, dá para trazer mais uma porção de mandioca frita?
-     이카루: 우리 누나답네. 교사의 역사적 교양에 케이크 기억력. 맥주 뒤에 계신 분, 튀긴 만디오카 한 접시 더 갖다 주실래요?
+035. ÍCARO: Essa é a minha irmã: cultura histórica de professora, mas memória de bolo. O senhor aí atrás do balcão, dá para trazer mais uma porção de mandioca frita?
+     이카루: 우리 누나답네. 교사의 역사적 교양에 케이크 기억력. 카운터 뒤에 계신 분, 튀긴 만디오카 한 접시 더 갖다 주실래요?
 
 036. GARÇOM: Já trago, rapaz. Mas eu aviso que a cozinha está atrasada, porque o jogo encheu o bar e todo mundo pediu porção ao mesmo tempo.
-     직원: 곧 갖다 드릴게요, 젊은이. 근데 경기 때문에 바가 가득 차서 모두 동시에 주문하는 바람에 주방이 늦다는 건 알려 드려요.
+     직원: 곧 갖다 드릴게요, 젊은이. 근데 경기 때문에 바가 가득 차서 모두 동시에 주문하는 바람에 주방이 늦어요, 미리 말씀드려요.
 
 037. KAIO: Sem pressa, a gente aproveita para discutir o impedimento que o juiz não marcou. Aquele lance foi claro, o atacante estava uns dois passos adiantado.
-     카이우: 서두르지 않아요, 그동안 심판이 안 분 오프사이드를 논의할게요. 그 장면은 분명했어요, 공격수가 두 걸음쯤 앞서 있었어요.
+     카이우: 서두르지 않아요, 그동안 심판이 안 분 오프사이드를 따져 볼게요. 그 장면은 분명했어요, 공격수가 두 걸음쯤 앞서 있었어요.
 
 038. ÍCARO: Dois passos? Mermão, a linha estava reta. O seu problema é que você enxerga impedimento até em fila de padaria.
      이카루: 두 걸음이라고? 매형, 선은 일직선이었어요. 문제는 매형이 빵집 줄에서도 오프사이드를 본다는 거예요.
@@ -153,7 +153,7 @@
 042. LUÍZA: Meu amor, você nunca me falou de planilha. Normalmente você diz "consultoria de risco" e muda de assunto para o futebol.
      루이자: 여보, 당신 엑셀 얘기는 한 번도 안 했잖아. 보통은 '리스크 컨설팅'이라고 하고 축구로 화제를 돌리던데.
 
-043. KAIO: É que planilha é tão chato que nem eu aguento falar dela. Bora falar de coisa boa: olha o gol! Ai, bateu na trave, que raiva!
+043. KAIO: É que planilha é tão chata que nem eu aguento falar dela. Bora falar de coisa boa: olha o gol! Ai, bateu na trave, que raiva!
      카이우: 엑셀은 너무 지루해서 나도 말하기 싫거든. 좋은 얘기 하자. 저기 골! 아, 골대 맞았네, 속상해라!
 
 044. ÍCARO: Eu falei que o time estava de ressaca! O goleiro deles nem precisou pular, a bola foi fraca como promessa de político.
@@ -251,7 +251,7 @@
      카이우: 나왔어. 복도는 비어 있고 청소하는 분만 걸레질 중이야. 좋은 하루라고 하셔서 공무원 최고의 미소로 답했어.
 
 074. TADEU: Esse sorriso é uma arma secreta, e não é à toa que ninguém desconfia de você. Agora na escada rolante, vai de costas para a direção em que sobe, só para ver quem vem atrás.
-     타데우: 그 미소는 비밀 무기야, 아무도 널 의심하지 않는 게 괜한 일이 아니지. 이제 에스컬레이터에서 올라가는 방향을 등지고 서서 누가 뒤에 오는지 봐.
+     타데우: 그 미소는 비밀 무기야, 아무도 널 의심하지 않는 게 괜히 그런 게 아니지. 이제 에스컬레이터에서 올라가는 방향을 등지고 서서 누가 뒤에 오는지 봐.
 
 075. KAIO: Já fiz isso. Duas pessoas atrás de mim: uma senhora com sacola de supermercado e um rapaz de fone de ouvido. Nenhum deles me olhou duas vezes.
      카이우: 했어. 내 뒤에 두 명이야. 슈퍼 봉지를 든 아주머니와 이어폰 낀 청년. 둘 다 날 두 번 쳐다보지 않았어.
@@ -360,7 +360,7 @@
      카이우: 큰 도움이 됩니다. 그 사람이 여러 번 왔나요? 그를 부리는 사람이나 다른 이름을 말한 적은요?
 
 109. EDMILSON: Falou duas vezes em "Vampiro". Eu achei que fosse um apelido de brincadeira, mas ele falava com um respeito estranho, como quem fala do chefe de um time.
-     이지미우송: 두 번 '밤파이어'를 언급했어요. 장난 별명인 줄 알았는데, 팀 대장을 말하는 것처럼 이상한 존경심을 담아 말했어요.
+     이지미우송: 두 번 '밤피루'를 언급했어요. 장난 별명인 줄 알았는데, 팀 대장을 말하는 것처럼 이상한 존경심을 담아 말했어요.
 
 110. KAIO: Vampiro. Um apelido que combina com quem trabalha de noite. Eu queria pedir uma coisa, seu Edmilson: o senhor guarda cópia dos lançamentos de transferência para Luanda?
      카이우: 밤피루라, 밤에 일하는 사람에게 어울리는 별명이네요. 부탁이 하나 있어요, 이지미우송 씨. 루안다로 가는 이체 기장 사본을 갖고 계신가요?
@@ -404,7 +404,7 @@
      카이우: 팀장님, 지하철에서 한 번 봤고 제가 내릴 때 그 여자는 안에 남았어요. 같은 사람이라면 저보다 먼저 빵집에 있을 수 없죠.
 
 123. HELENA: A não ser que existam duas, ou que a equipe tenha uma pessoa por ponto. Eu não gosto desse tipo de coincidência, e você também não deveria gostar.
-     엘레나: 둘이 아니라면, 혹은 지점마다 한 명씩 두는 팀이라면 가능하죠. 이런 우연은 맘에 안 들고 당신도 좋아하면 안 돼요.
+     엘레나: 그 여자가 두 명이거나, 팀이 지점마다 한 사람씩 배치한다면 모르죠. 이런 우연은 맘에 안 들고 당신도 좋아하면 안 돼요.
 
 124. KAIO: Eu não gosto, mas também não posso inventar uma ameaça só porque a mulher usava casaco da mesma cor. Quem faz isso acaba sem fonte e sem caso.
      카이우: 저도 싫지만 같은 색 코트를 입었다는 이유로 위협을 지어낼 수는 없습니다. 그러면 출처도 사건도 잃거든요.
@@ -412,7 +412,7 @@
 125. HELENA: Concordo com o princípio, mas amanhã o Tadeu vai fazer uma segunda checagem na área com a rota invertida, e você vai sair por um caminho que ninguém conhece.
      엘레나: 원칙에는 동의해요. 하지만 내일은 타데우가 경로를 거꾸로 해서 그 지역을 한 번 더 확인하고, 당신은 아무도 모르는 길로 나가요.
 
-126. TADEU: Posso levar um colega para me ajudar a olhar, ou a senhora prefere que fique só entre a gente três?
+126. TADEU: Posso levar um colega para me ajudar a olhar, ou a senhora prefere que fique só entre nós três?
      타데우: 도와줄 동료를 데려가도 될까요, 아니면 우리 셋만 아는 게 좋으세요?
 
 127. HELENA: Fica entre nós três. Quanto menos gente souber, menos pessoas vão ter que pagar o pato se algo der errado.
@@ -463,12 +463,12 @@
      카이우: 남길게. 그리고 퇴근하면 시민이 말할 수 있는 건 다 얘기해 줄게, 적지만 정직하게.
 
 142. LUÍZA: Fechado. Agora vem jantar, que o macarrão está esfriando e eu não vou te deixar dormir de barriga vazia, igual a minha sogra mandaria.
-     루이자: 좋아. 이제 와서 저녁 먹어, 파스타 식고 있고, 시어머님이라면 하셨을 것처럼 나도 당신을 빈속으로 재우진 않을 거야.
+     루이자: 좋아. 이제 이리 와서 저녁 먹어, 파스타 식어 가고, 시어머님이라면 하셨을 것처럼 나도 당신을 빈속으로 재우진 않을 거야.
 
 143. KAIO: Já vou. E se a dona Neide ligar de novo, diz que eu já comi duas vezes, que é a única resposta que a deixa em paz.
-     카이우: 지금 갈게. 그리고 네이지 어머니가 또 전화하시면 내가 이미 두 번 먹었다고 해, 어머니를 안심시키는 유일한 답이야.
+     카이우: 지금 갈게. 그리고 네이지 어머님이 또 전화하시면 내가 이미 두 번 먹었다고 해, 어머님을 안심시키는 유일한 답이야.
 
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 파란 코트 여자(회계사 말로는 빵집에 있었고 카이우는 지하철에서 한 번 봄), 그링고 페레이라(아르헨티나 억양, 교관 출신), '밤파이어' 별명을 가진 대장, 루안다 송금 사본이 든 USB, 엘레나의 "한 지점마다 한 명" 우려.
+- 복선: 파란 코트 여자(회계사 말로는 빵집에 있었고 카이우는 지하철에서 한 번 봄), 그링고 페레이라(아르헨티나 억양, 교관 출신), '밤피루' 별명을 가진 대장, 루안다 송금 사본이 든 USB, 엘레나의 "한 지점마다 한 명" 우려.
 - 다음 화로 이어지는 끈: 회계사와 다음 날 아침 다른 장소에서 USB 인수, 타데우의 역방향 확인 경로, 카이우가 루안다 중개인 쪽에 접근할 새 가짜 신분(커버)을 준비해야 한다.

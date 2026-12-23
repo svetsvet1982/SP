@@ -1,7 +1,7 @@
 # 5부 14화 — O pastor e o bolo de fubá (목사와 옥수수 케이크)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 리우데자네이루(투카 동네 카이우 어머니 집, 메이에르의 개신교 교회 "Caminho de Luz", 교회 바자회), 브라질리아(화상 통화)  · 시점/날짜: 결선투표 9~8일 전, 금요일~토요일
+> - 무대: 리우데자네이루(치주카 동네 카이우 어머니 집, 메이에르의 개신교 교회 "Caminho de Luz", 교회 바자회), 브라질리아(화상 통화)  · 시점/날짜: 결선투표 9~8일 전, 금요일~토요일
 > - 등장인물: KAIO, DONA NEIDE, DONA JUSSARA(이웃, 개신교 신자), PASTOR ELIAS MONTENEGRO, DUDU PAIVA, ROSANA MEIRELES, HELENA, TADEU, HEITOR AZEVEDO
 > - 난이도: B1+ · 첩보 기술: 브러시 패스 — 두 사람이 스치는 2초 동안 평범한 동작(케이크 값 치르기) 안에서 물건을 넘기고, 인식 질문과 중단 신호를 미리 정하며 멈추거나 대화하거나 눈을 맞추지 않는 기술 · 일상 대화 장면: 장면 1(어머니 집 점심: 종교·정치·축구 수다, 카톨릭과 개신교 이웃의 유머), 장면 6(교회 바자회)
 > - 말투·방언 포인트: 카이우·네이지(리우: "né", "tá", "meu filho", 샤이싱 S), 엘리아스 목사(차분한 설교체, "irmão"), 호자나(상파울루 전략가의 빠른 말투)
@@ -26,9 +26,9 @@
 
 ## 대본
 
-### 장면 1 — 리우, 투카 동네, 네이지 부인의 아파트, 금요일 정오 (점심 식탁의 종교·정치·축구 수다)
+### 장면 1 — 리우, 치주카 동네, 네이지 부인의 아파트, 금요일 정오 (점심 식탁의 종교·정치·축구 수다)
 001. NEIDE: Meu filho, que surpresa boa! Você me ligou ontem dizendo que estava em São Paulo, e hoje aparece na minha porta com cara de quem dormiu em ônibus. Entra, entra, que o feijão está no fogo desde as sete da manhã.
-     네이지: 아들, 기분 좋은 깜짝이구나! 어제는 상파울루에 있다고 전화하더니 오늘은 버스에서 잔 얼굴로 문 앞에 나타났네. 들어와, 들어와, 콩은 아침 7시부터 불에 올려놨단다.
+     네이지: 아들, 기분 좋은 깜짝이구나! 어제는 상파울루에 있다고 전화하더니 오늘은 버스에서 잔 얼굴로 문 앞에 나타났네. 들어와, 들어와, 페이장은 아침 7시부터 불에 올려놨단다.
 
 002. KAIO: Eu dormi mesmo em ônibus, mãe, e a minha coluna está em greve geral. Mas eu tinha um compromisso de trabalho aqui no Rio, e pensei: já que vou pra lá, como a feijoada da minha mãe e economizo um almoço de restaurante.
      카이우: 버스에서 진짜 잤어요, 엄마, 그래서 허리가 총파업 중이에요. 근데 여기 리우에서 업무 약속이 있었고, 온 김에 엄마 페이조아다를 먹으면 식당 점심값을 아낀다고 생각했죠.
@@ -43,7 +43,7 @@
      카이우: 안녕하세요, 주사라 부인. 아빠는 올리브 불평을 하면서 몰래 세 개씩 드셨어요, 아시잖아요. 제가 아빠 대신 파이를 통째로 먹을게요, 추모하는 마음으로요.
 
 006. NEIDE: Antes de comer, a Jussara vai rezar, e eu vou dar o Amém, que é o que a gente combinou. Ela é da igreja evangélica, eu sou da paróquia, mas na hora do feijão a gente é da mesma religião.
-     네이지: 먹기 전에 주사라가 기도할 거고 나는 아멘을 할 거야, 우리가 그렇게 정했거든. 이 사람은 개신교회고 나는 성당인데, 콩 앞에서는 같은 종교란다.
+     네이지: 먹기 전에 주사라가 기도할 거고 나는 아멘을 할 거야, 우리가 그렇게 정했거든. 이 사람은 개신교회고 나는 성당인데, 페이장 앞에서는 같은 종교란다.
 
 007. JUSSARA: Senhor, abençoa este alimento e a mão de quem preparou. Protege o Kaio nas viagens, protege o nosso país nestes dias de eleição, e livra a gente de toda mentira que chega pelo telefone. Em nome de Jesus, amém.
      주사라: 주님, 이 음식과 만든 손을 축복하소서. 카이우를 여행길에서 지켜 주시고, 선거 철인 요즘 우리나라를 지켜 주시며, 전화로 오는 모든 거짓에서 우리를 건져 주소서. 예수님의 이름으로, 아멘.
@@ -61,7 +61,7 @@
      주사라: 메이에르의 카미뉴 지 루스 교회예요, 제 사촌이 다니는 곳. 어떤 목사의 음성이 단톡방에 퍼졌는데 에이토르를 욕하고 그게 그의 목소리였대요. 하지만 로우르지스 부인은 목사님이 그렇게 말할 분이 아니라고 맹세하고, 그 딸이 그 선거 캠페인 쪽 사람들과 일해요.
 
 012. NEIDE: Eita, a filha trabalha com campanha? Então ela deve saber de tudo. Mas escuta, Jussara, vamos mudar de assunto, porque política na hora do almoço azeda a comida. Kaio, o Azulão joga amanhã às quatro, e eu estou com pressentimento.
-     네이지: 어머, 딸이 선거 캠페인에서 일한다고? 그럼 다 알겠네. 근데 주사라, 화제를 바꾸자, 점심때 정치는 음식을 시게 만들어. 카이우, 아줄랑이 내일 4시에 뛰는데 예감이 있단다.
+     네이지: 어머, 딸이 선거 캠페인에서 일한다고? 그럼 다 알겠네. 근데 주사라, 화제를 바꾸자, 점심때 정치는 음식을 쉬게 만들어. 카이우, 아줄랑이 내일 4시에 뛰는데 예감이 있단다.
 
 013. KAIO: Pressentimento bom ou ruim? Porque a senhora tem um histórico de pressentimento ruim que se confirma, mãe. Na final passada a senhora disse que o goleiro ia falhar, e ele falhou, e eu fiquei dois dias sem falar com a senhora.
      카이우: 좋은 예감이에요, 나쁜 예감이에요? 엄마는 나쁜 예감이 맞는 이력이 있잖아요. 지난 결승에서 골키퍼가 실수할 거라고 하셨는데 정말 실수해서 제가 이틀 동안 엄마랑 말을 안 했죠.
@@ -77,7 +77,7 @@
 
 ### 장면 2 — 메이에르, 교회 카미뉴 지 루스, 성구실, 금요일 오후 (카이우와 엘리아스, 목사가 전달 고리가 되겠다고 한다)
 017. ELIAS: Entre, senhor Kaio, e perdoe a desordem. Aqui é a sala onde eu preparo os sermões, e onde eu guardo as cadeiras que sobram das festas. Sente-se, por favor. A minha esposa deixou uma garrafa de café e uns pães de queijo.
-     엘리아스: 들어오세요, 카이우 씨, 어수선한 것은 용서하세요. 여기는 제가 설교를 준비하는 방이고 잔치에서 남은 의자를 보관하는 곳입니다. 앉으세요. 아내가 커피 한 병과 치즈빵을 놓고 갔습니다.
+     엘리아스: 들어오세요, 카이우 씨, 어수선한 것은 용서하세요. 여기는 제가 설교를 준비하는 방이고 잔치에서 남은 의자를 보관하는 곳입니다. 앉으세요. 아내가 보온병에 담은 커피와 치즈빵을 놓고 갔습니다.
 
 018. KAIO: Obrigado, pastor. Antes de tudo, eu preciso ser direto: o rapaz de São Paulo chegou bem? Eu queria saber se a casa do senhor está sendo um bom abrigo para ele.
      카이우: 고맙습니다, 목사님. 무엇보다 직접적으로 묻겠습니다. 상파울루의 청년은 잘 도착했나요? 목사님 댁이 그에게 좋은 피난처인지 알고 싶습니다.
@@ -85,7 +85,7 @@
 019. ELIAS: Chegou ontem à noite, de ônibus, com uma mochila e um olhar de menino que viu o que não devia. A minha esposa deu sopa, e ele dormiu doze horas seguidas. Hoje cedo ele ajudou a esposa a lavar a louça e ainda me pediu desculpa por existir.
      엘리아스: 어젯밤에 버스로 배낭 하나와 봐서는 안 될 걸 본 아이의 눈빛으로 도착했습니다. 아내가 수프를 줬고 연달아 열두 시간을 잤습니다. 오늘 아침엔 아내를 도와 설거지를 하고 존재해서 미안하다고까지 했습니다.
 
-020. KAIO: Isso me parte o coração, pastor. Ele é mais vítima do que parece. Mas eu vim aqui por outro motivo, e vou ir direto ao ponto: o senhor recebeu um pedido de uma mulher chamada Rosana, que é filha de uma irmã da sua igreja?
+020. KAIO: Isso me parte o coração, pastor. Ele é mais vítima do que parece. Mas eu vim aqui por outro motivo, e vou direto ao ponto: o senhor recebeu um pedido de uma mulher chamada Rosana, que é filha de uma irmã da sua igreja?
      카이우: 마음이 아프네요, 목사님. 그는 보이는 것보다 더 피해자입니다. 그런데 제가 온 건 다른 이유 때문이고, 본론으로 가겠습니다. 목사님 교회 자매의 딸인 호자나라는 여자의 부탁을 받으셨나요?
 
 021. ELIAS: Recebi, e fiquei com o pé atrás, confesso. A Dona Lourdes veio falar comigo depois do culto de quarta-feira, chorando, e disse que a filha tinha se metido numa coisa errada e queria "conversar com alguém de confiança". Eu não sabia que a filha era essa Rosana de quem o senhor falou.
@@ -141,7 +141,7 @@
      엘레나: 브러시 패스의 구조를 복습하죠. 내일 좋은 사람들로 가득한 바자회가 있는데 사소한 디테일 하나가 작전을 무너뜨리는 건 원치 않아요. 타데우, 카이우에게 처음인 것처럼 설명해 줘요.
 
 038. TADEU: Oxente, vamos lá. Brush pass é a troca de um objeto em movimento, no instante em que duas pessoas se cruzam. Ninguém para, ninguém conversa, ninguém olha o outro nos olhos. A mão que entrega e a mão que recebe se encontram por dois segundos dentro de um gesto normal, como pagar um bolo. Se alguém filmar, vai ver só uma compra.
-     타데우: 그래, 가 보자. 브러시 패스는 두 사람이 스치는 순간 움직이면서 물건을 주고받는 거야. 아무도 멈추지 않고, 말하지 않고, 서로 눈을 보지도 않아. 주는 손과 받는 손이 케이크 값을 내는 것 같은 평범한 동작 안에서 2초 만나. 누가 찍어도 그냥 물건 사는 장면만 보여.
+     타데우: 어이쿠, 가 보자. 브러시 패스는 두 사람이 스치는 순간 움직이면서 물건을 주고받는 거야. 아무도 멈추지 않고, 말하지 않고, 서로 눈을 보지도 않아. 주는 손과 받는 손이 케이크 값을 내는 것 같은 평범한 동작 안에서 2초 만나. 누가 찍어도 그냥 물건 사는 장면만 보여.
 
 039. KAIO: Aqui o cruzamento é simples: eu na fila do bolo e o pastor atrás do balcão. A Dona Lourdes não sabe nem que existe um "eu", e o pastor não sabe o que tem dentro do objeto, então o único gesto que importa é o dos dois segundos.
      카이우: 여기선 교차가 단순해. 케이크 줄에 선 나와 판매대 뒤의 목사님이야. 로우르지스 부인은 "나"가 있다는 것조차 모르고, 목사님은 물건 안에 뭐가 있는지 모르니까 중요한 건 2초의 동작 하나야.
@@ -153,7 +153,7 @@
      엘레나: 케이크 안에요? 창의적이지만 누가 먹어 버리면요? 입이 꽉 찬 선량한 시민 목에 메모리 카드가 걸리는 장면이 떠올라요.
 
 042. TADEU: Por isso a caixinha fica dentro de uma forma de papel que é diferente das outras formas da barraca. Só o pastor sabe qual é, e ele vende o bolo certo ao Kaio. Se algum voluntário vender o bolo errado, a gente perde um bolo, e não um cartão.
-     타데우: 그래서 상자는 가판대의 다른 틀과 다른 종이 틀 안에 들어가요. 목사님만 어느 것인지 알고 카이우에게 맞는 케이크를 팔아요. 자원봉사자가 틀린 케이크를 팔면 카드가 아니라 케이크 하나를 잃는 거예요.
+     타데우: 그래서 상자는 가판대의 다른 것들과 다른 종이 틀 안에 들어가요. 목사님만 어느 것인지 알고 카이우에게 맞는 케이크를 팔아요. 자원봉사자가 틀린 케이크를 팔면 카드가 아니라 케이크 하나를 잃는 거예요.
 
 043. HELENA: E o Kaio, na hora de pegar, não pode parar nem um segundo a mais que um comprador normal. O brush pass é um encontro de dois segundos, não de dois minutos. Qual é o seu sinal de reconhecimento?
      엘레나: 그리고 카이우는 받을 때 일반 구매자보다 1초도 더 머물면 안 돼요. 브러시 패스는 2분이 아니라 2초짜리 만남이에요. 알아보는 신호는 뭐죠?
@@ -178,7 +178,7 @@
      두두: 좋은 아침이에요, 목사님. 제가 제일 먼저 일어났는데 주방을 만지기 부끄러워서요. 마당에 어제부터 절 흘겨보는 닭이 한 마리 있는데 제가 상파울루 사람인 걸 아는 것 같아요.
 
 050. ELIAS: Essa é a Dona Maria Aparecida, e ela olha torto pra todo mundo, inclusive pra mim. Não leve pro lado pessoal. A minha esposa já preparou o café, e hoje tem tapioca, que é uma coisa que paulista sempre elogia por educação.
-     엘리아스: 이쪽은 마리아 아파레시다 부인인데, 저한테도 모두에게 흘겨본답니다. 개인적으로 받아들이지 마세요. 아내가 커피를 내렸고 오늘은 타피오카가 있어요, 상파울루 사람들은 늘 예의상 칭찬하는 음식이죠.
+     엘리아스: 이쪽은 마리아 아파레시다 부인인데, 저를 포함해 모두를 흘겨본답니다. 개인적으로 받아들이지 마세요. 아내가 커피를 내렸고 오늘은 타피오카가 있어요, 상파울루 사람들은 늘 예의상 칭찬하는 음식이죠.
 
 051. DUDU: Eu não elogio por educação, pastor, eu elogio por fome. Aliás, eu queria agradecer. Eu passei três meses vendendo minha voz pra gente que nem sabia meu sobrenome, e aqui, em dois dias, uma desconhecida me chamou de "filho" e ninguém pediu nada em troca.
      두두: 예의로 칭찬하는 게 아니라 배고파서 칭찬해요, 목사님. 그리고 감사드리고 싶었어요. 석 달 동안 제 성조차 모르는 사람들에게 목소리를 팔았는데, 여기선 이틀 만에 모르는 분이 절 "아들"이라 부르고 아무도 대가를 안 바랐어요.
@@ -196,12 +196,12 @@
      두두: 받아들이고 기도도 받을게요, 최근 몇 년 동안 제가 하느님과 접촉한 건 쇼핑몰 와이파이뿐이었으니까요. 하지만 하나 여쭤볼게요, 목사님. 제가 한 일을 다 아셔도 손님방에서 자게 해 주실 건가요?
 
 056. ELIAS: Eu sei o suficiente. E o que eu não sei, o Senhor sabe, e Ele ainda não mandou eu te expulsar. Agora tome o café, que o dia hoje vai ser longo, e eu preciso de você descansado.
-     엘리아스: 충분히 알고, 내가 모르는 건 주님이 아시는데 아직 널 쫓아내라고 하지 않으셨단다. 이제 커피 마셔라, 오늘은 긴 하루고 네가 쉬어 있어야 하니까.
+     엘리아스: 충분히 알고, 내가 모르는 건 주님이 아시는데 아직 널 쫓아내라고 하지 않으셨단다. 이제 커피 마셔라, 오늘은 긴 하루고 네가 푹 쉬어야 하니까.
 
 057. DUDU: Pastor, uma última coisa: o senhor acha que eu devia fazer um vídeo, depois, falando a verdade? Eu sei que muita gente vai querer me linchar, mas eu tô pensando em dar a volta por cima, tipo, devolver o que eu tirei.
      두두: 목사님, 마지막으로 하나요. 나중에 사실을 말하는 영상을 만들어야 할까요? 저를 린치하려는 사람이 많을 거란 건 알지만, 제가 빼앗은 걸 돌려주는 식으로 재기하는 걸 생각 중이에요.
 
-058. ELIAS: Se for por dentro, de coração, sim. Se for pra ganhar seguidor com a sua dor, não. O Senhor sabe a diferença, e você também vai saber, quando começar a escrever o que vai dizer. Agora venha, que a tapioca esfria.
+058. ELIAS: Se vier de dentro, do coração, sim. Se for pra ganhar seguidor com a sua dor, não. O Senhor sabe a diferença, e você também vai saber, quando começar a escrever o que vai dizer. Agora venha, que a tapioca esfria.
      엘리아스: 마음 깊이에서 나온 거라면 그래라. 네 아픔으로 팔로워를 얻으려는 거라면 안 된다. 주님은 차이를 아시고 네가 말할 내용을 쓰기 시작하면 너도 알게 될 거다. 이제 오너라, 타피오카가 식는다.
 
 ### 장면 5 — 메이에르, 교회 사무실, 토요일 오전 8시 (호자나가 목사 앞에서 털어놓는다)
@@ -223,7 +223,7 @@
 064. ELIAS: E agora a senhora sente.
      엘리아스: 그리고 지금은 느끼시는군요.
 
-065. ROSANA: Agora eu sinto tudo. Eu vi a minha mãe chorando no telefone quando recebeu o áudio e pensou que o senhor tinha mudado. Eu vi que não existe "público alvo", pastor, existe a minha mãe. Foi aí que a ficha caiu.
+065. ROSANA: Agora eu sinto tudo. Eu vi a minha mãe chorando no telefone quando recebeu o áudio e pensou que o senhor tinha mudado. Eu vi que não existe "público-alvo", pastor, existe a minha mãe. Foi aí que a ficha caiu.
      호자나: 지금은 모든 걸 느껴요. 어머니가 음성을 받고 목사님이 변했다고 생각해 전화에서 우는 걸 봤어요. "타깃 대중"이란 건 없고 제 어머니가 있을 뿐이라는 걸 봤죠. 그때 정신이 번쩍 들었어요.
 
 066. ELIAS: Que Deus abençoe a sua mãe e a senhora também. Mas me diga sem enrolação: o que a senhora quer que eu faça?
@@ -236,7 +236,7 @@
      엘리아스: 한 남자가 찾아왔소, 그리고 이름은 자매에게도 말하지 않겠소. 그가 내가 다리가 될 수 있다고 했고, 다리는 자기 위로 뭐가 지나가는지 묻지 않소. 이 일에 나를 믿소?
 
 069. ROSANA: Confio, porque o senhor é a única pessoa que não me pediu nada em troca. Eu levei a mesma proposta pra uma advogada, e ela me pediu quinhentos mil. Eu levei a um jornalista, e ele me pediu exclusividade e fotos. O senhor me ofereceu uma xícara de café.
-     호자나: 믿어요, 목사님은 대가를 요구하지 않은 유일한 분이니까요. 같은 제안을 변호사에게 가져갔더니 50만을 요구했고, 기자에게 가져갔더니 독점과 사진을 요구했어요. 목사님은 저에게 커피 한 잔을 내주셨어요.
+     호자나: 믿어요, 목사님은 대가를 요구하지 않은 유일한 분이니까요. 같은 제안을 변호사에게 가져갔더니 50만 헤알을 요구했고, 기자에게 가져갔더니 독점과 사진을 요구했어요. 목사님은 저에게 커피 한 잔을 내주셨어요.
 
 070. ELIAS: Então a senhora entrega o cartão à sua mãe agora, e ela o põe no fundo do bolo de fubá que a minha esposa assou de madrugada. Foram dois bolos iguais, um com a surpresa e outro sem. E a senhora, depois disso, vai viajar para o interior e passar uns dias na casa da sua tia.
      엘리아스: 그럼 지금 카드를 어머니께 전하시오, 어머니가 아내가 새벽에 구운 옥수수 케이크 바닥에 넣을 거요. 똑같은 케이크가 둘이고 하나엔 깜짝 선물, 다른 하나엔 없소. 그리고 자매는 그 후 시골 이모 댁에서 며칠 지내시오.
@@ -261,7 +261,7 @@
      카이우: 엄마? 엄마가 여기요? 이건... 예상 못 했어요. 저는 옥수수 케이크를 사러 왔을 뿐이에요, 주사라 부인이 목사 사모님 케이크가 유명하다고 해서요.
 
 077. NEIDE: Que coincidência! Vai comprar bolo de fubá, e eu aqui fazendo a mesma coisa. Mas olha, eu vou te dizer uma coisa, o meu bolo de fubá é melhor. Só que hoje eu estou de cabeça aberta, em nome da união das religiões.
-     네이지: 우연도 어쩜! 옥수수 케이크를 사러 오고 난 여기서 똑같은 짓을 하고. 하지만 말해 두는데 내 옥수수 케이크가 더 맛있어. 오늘은 종교 화합을 위해 열린 마음으로 있는 거야.
+     네이지: 우연도 어쩜! 옥수수 케이크를 사러 오고 난 여기서 똑같은 걸 하고. 하지만 말해 두는데 내 옥수수 케이크가 더 맛있어. 오늘은 종교 화합을 위해 열린 마음으로 있는 거야.
 
 078. KAIO: Mãe, por favor, vai lá ajudar a Dona Jussara, que a fila de doces está enorme. Eu compro o bolo e depois a gente conversa. Não repara se eu for rápido, eu tenho que voltar pro meu compromisso de trabalho.
      카이우: 엄마, 제발 주사라 부인을 도우러 가세요, 단 음식 줄이 엄청나요. 케이크 사고 나서 얘기해요. 제가 빨리 가도 이상하게 보지 마세요, 업무 약속에 돌아가야 하거든요.
@@ -293,7 +293,7 @@
 087. JUSSARA: Kaio, meu querido, já vai? Sua mãe estava te procurando pra te apresentar a minha sobrinha, uma moça muito prendada que faz bordado em ponto cruz. Eu falei que você é casado, mas a sua mãe falou que casamento é uma coisa que dá pra repensar, e eu fiquei chocada.
      주사라: 카이우, 얘야, 벌써 가요? 어머니가 내 조카를 소개하려고 찾았어요, 십자수를 놓는 아주 야무진 아가씨예요. 결혼했다고 말했는데 어머니는 결혼은 다시 생각해 볼 수 있다고 하셔서 충격받았어요.
 
-088. KAIO: A minha mãe fala essas coisas pra me provocar, Dona Jussara, a senhora sabe. Eu sou casado, feliz, e a minha esposa tem melhor ponto cruz do que qualquer sobrinha. Mande um abraço à moça, e diga que eu agradeço a gentileza.
+088. KAIO: A minha mãe fala essas coisas pra me provocar, Dona Jussara, a senhora sabe. Eu sou casado, feliz, e a minha esposa tem um ponto cruz melhor do que qualquer sobrinha. Mande um abraço à moça, e diga que eu agradeço a gentileza.
      카이우: 엄마는 저를 놀리려고 그런 말씀을 하시는 거예요, 주사라 부인도 아시잖아요. 저는 결혼했고 행복하며 아내의 십자수가 어느 조카보다 낫습니다. 아가씨께 안부 전해 주시고 친절에 감사한다고 말씀해 주세요.
 
 089. JUSSARA: Ah, a moça vai ficar triste, mas eu aviso. Vai com Deus, meu filho, e come esse bolo com carinho.
@@ -309,7 +309,7 @@
      네이지: 말을 참 과장하는 아이로구나. 하느님과 함께 가고 오늘 밤 전화해라.
 
 ### 장면 7 — 비라 이자벨 아파트, 토요일 오후 (카이우와 타데우, 카드 내용 분석)
-093. TADEU: Você chegou com o bolo inteiro? Eu preciso fazer uma pergunta séria: vocês não comeram nenhum pedaço antes de procurar a caixinha? Porque eu conheço o seu apetite, Kaio, e uma caixinha de cartão de memória pode ter virado digestivo.
+093. TADEU: Você chegou com o bolo inteiro? Eu preciso fazer uma pergunta séria: você não comeu nenhum pedaço antes de procurar a caixinha? Porque eu conheço o seu apetite, Kaio, e uma caixinha de cartão de memória pode ter virado digestivo.
      타데우: 케이크를 통째로 가져왔어? 진지하게 하나 물을게. 작은 상자를 찾기 전에 한 조각도 안 먹었어? 네 식욕을 아는데, 메모리 카드 상자가 소화제가 됐을 수도 있잖아.
 
 094. KAIO: Eu esperei até cortar o fundo com a faca, como o plano mandava, e a caixinha estava ali, embrulhada num pano de prato com a estampa de galinha. Aliás, a minha mãe viu o pano e disse que era igual ao dela. Eu quase morri.
@@ -331,7 +331,7 @@
      타데우: 같은 회사야, 내 월급을 걸겠어. 둘째, 번호와 단톡방 목록, 생성일과 운영자 이름. 셋째, 호자나와 센티넬라 사이의 메시지 교환인데, 그가 그녀의 글을 고치며 "감정보다 두려움을 먼저 강화하라"고 지시해.
 
 100. KAIO: "Reforçar o medo antes da emoção." Isso parece título de manual. Parece o que a gente aprende em curso de operações psicológicas, só que invertido. Em vez de proteger a população, ele ensina a assustar.
-     카이우: "감정보다 두려움을 먼저 강화하라." 교범 제목 같네. 심리전 과정에서 배우는 것 같은데 뒤집혀 있어. 국민을 보호하는 대신 놀라게 하는 법을 가르치는 거지.
+     카이우: "감정보다 두려움을 먼저 강화하라." 교범 제목 같네. 심리전 과정에서 배우는 것 같은데 뒤집혀 있어. 국민을 보호하는 대신 겁주는 법을 가르치는 거지.
 
 101. TADEU: Exato. E o último arquivo é o que me tirou o sono. É um áudio de dois minutos, o Sentinela explicando para um grupo pequeno, de cinco pessoas, as regras de ouro. Ele não mostra a cara, mas a voz dele tem um sotaque estranho, meio de caserna, meio de professor.
      타데우: 맞아. 마지막 파일이 내 잠을 앗아 갔어. 5명의 소규모 그룹에게 황금률을 설명하는 2분짜리 음성인데, 얼굴은 안 보이지만 목소리에 이상한 억양이 있어, 반은 병영, 반은 교수.
@@ -362,7 +362,7 @@
      에이토르: 그렇게 말씀하시지만 표적은 저입니다, 엘레나. 제 이름이고 제 가족이며 제 아이들이 저를 신앙의 적이라고 부르는 사람들의 댓글을 읽고 있습니다. 저는 종교적인 집에서 컸고 할머니는 매일 묵주기도를 하셨습니다. 몇 주째 억울함을 삼켰고 더는 못 견딥니다.
 
 110. KAIO: Candidato, eu entendo o tamanho da dor, e eu também sou filho de uma mulher que reza. Mas eu preciso lhe dizer uma coisa direta: se o senhor for a público agora, dizendo "é tudo mentira", o mundo vai ouvir "é só a versão do candidato", e a rede vai crescer.
-     카이우: 후보님, 고통의 크기를 이해하고 저도 기도하는 여성의 아들입니다. 하지만 직설적으로 말씀드려야 합니다. 지금 공개적으로 "전부 거짓말이다"라고 하시면 세상은 "후보의 입장일 뿐"으로 듣고 네트워크는 커질 겁니다.
+     카이우: 후보님, 고통의 크기를 이해하고 저도 기도하는 어머니를 둔 아들입니다. 하지만 직설적으로 말씀드려야 합니다. 지금 공개적으로 "전부 거짓말이다"라고 하시면 세상은 "후보의 입장일 뿐"으로 듣고 네트워크는 커질 겁니다.
 
 111. HEITOR: Então eu fico calado, engolindo, até domingo que vem? Os meus assessores falam que eu estou perdendo seis pontos por semana, e que quem fica quieto se rende. Eu não nasci pra me render.
      에이토르: 그럼 다음 일요일까지 입 다물고 삼키고만 있으란 말입니까? 보좌관들은 제가 일주일에 6포인트씩 잃고 있고 가만있는 사람은 항복하는 거라고 합니다. 저는 항복하려고 태어나지 않았습니다.
@@ -373,7 +373,7 @@
 113. HEITOR: E se o senhor não conseguir? O que eu digo à minha mulher, que me pergunta toda noite se vale a pena? Eu estou nessa corrida porque acreditei que podia melhorar a vida de gente simples, e agora estão me chamando de perseguidor de pastor.
      에이토르: 그리고 못 하시면요? 매일 밤 이 일이 가치 있냐고 묻는 아내에게 뭐라고 말합니까? 평범한 사람들의 삶을 개선할 수 있다고 믿어서 이 경주에 뛰어들었는데 이제 목사 박해자라고 부릅니다.
 
-114. KAIO: Candidato, posso dizer uma coisa em caráter pessoal? Eu estive hoje num bazar de igreja e vi gente de várias religiões ajudando a consertar um telhado. Isso é o Brasil que o senhor quer defender. Esse Brasil não vai trocar por um áudio falso. A maioria não troca.
+114. KAIO: Candidato, posso dizer uma coisa em caráter pessoal? Eu estive hoje num bazar de igreja e vi gente de várias religiões ajudando a consertar um telhado. Isso é o Brasil que o senhor quer defender. Esse Brasil não se troca por um áudio falso. A maioria não troca.
      카이우: 후보님, 개인적으로 한마디 해도 될까요? 오늘 교회 바자회에서 여러 종교의 사람들이 지붕 고치는 걸 도와주는 걸 봤습니다. 그게 후보님이 지키려는 브라질입니다. 그 브라질은 가짜 음성 하나로 바뀌지 않습니다. 대다수는 바꾸지 않아요.
 
 115. HEITOR: Eu gostaria de acreditar nisso, senhor Kaio. De verdade. Mas medo vende mais do que esperança, e eu não sei se tenho forças para esperar.
@@ -383,7 +383,7 @@
      엘레나: 공포는 더 잘 팔리지만 더 오래가지 않아요. 공포로 이긴 캠페인이 6개월 뒤 정권을 잃는 걸 봤어요. 후보님, 방어라는 건반 말고 진실이라는 건반을 두드려 달라고 부탁드립니다. 교회를 닫지 않겠다고 증명할 필요는 없고, 교회들을 위해 한 일을 보여 주면 됩니다.
 
 117. HEITOR: Eu fui voluntário numa cozinha comunitária de uma igreja por dez anos, antes de entrar na política. Ninguém sabe disso, eu nunca falei porque achava que era promoção pessoal. Talvez fosse a hora.
-     에이토르: 정치에 들어오기 전 10년간 한 교회의 공동 급식소에서 자원봉사를 했습니다. 아무도 모르고, 개인 홍보 같아서 말한 적이 없습니다. 이제가 그때일지도 모르겠습니다.
+     에이토르: 정치에 들어오기 전 10년간 한 교회의 공동 급식소에서 자원봉사를 했습니다. 아무도 모르고, 개인 홍보 같아서 말한 적이 없습니다. 지금이 그때일지도 모르겠습니다.
 
 118. HELENA: Então conte isso, com fotos reais, e com o pastor daquela cozinha ao seu lado. E, por favor, cada um no seu galho: o senhor faz campanha, e a gente cuida das provas. Se o senhor meter o bedelho na minha investigação, eu perco o fio.
      엘레나: 그럼 그걸 실제 사진과 그 급식소 목사님을 곁에 두고 말씀하세요. 그리고 부탁드려요, 각자 자기 일을 합시다. 후보님은 선거 운동을, 우리는 증거를 맡습니다. 후보님이 제 수사에 참견하면 저는 실마리를 잃어요.
@@ -395,7 +395,7 @@
      엘레나: 안녕히 계세요, 후보님. 카이우, 회선에 남아 있어요. 타데우, 당신도요.
 
 121. HELENA: Esse homem é sincero, e isso é perigoso para um político. Mas eu fiquei com a impressão de que ele está mais perto de quebrar do que eu gostaria. Se ele se desesperar e falar demais, a rede toda vai saber que nós sabemos.
-     엘레나: 저 사람은 진심이고 정치인에게는 위험한 일이에요. 하지만 내가 바라는 것보다 부러지기 가까워 보이는 인상이에요. 절망해서 너무 말하면 네트워크 전체가 우리가 안다는 걸 알게 돼요.
+     엘레나: 저 사람은 진심이고 정치인에게는 위험한 일이에요. 하지만 내가 바랐던 것보다 그가 더 무너지기 직전이라는 인상을 받았어요. 절망해서 말을 너무 많이 하면 네트워크 전체가 우리가 안다는 걸 알게 돼요.
 
 ### 장면 9 — 비라 이자벨 아파트, 토요일 밤 (센티넬라의 첫 직접 접촉)
 122. TADEU: Kaio, o perito de voz acabou de responder. Ele diz que a gravação do Sentinela tem marcas de treinamento formal: respiração controlada, ritmo de aula, até o jeito de pronunciar sigla. É a voz de alguém que deu muita aula pra muita gente.
@@ -444,7 +444,7 @@
      카이우: 알겠어. 가고 도착하면 알릴게. 그리고 타데우, 두 시간 안에 내가 답이 없으면 내 아내에게 전화해서 빵을 사러 갔을 뿐이라고 말해 줘.
 
 137. TADEU: Aviso nenhum, que você responde, e pronto. Vai com Deus e com o Azulão.
-     타데우: 그런 통보는 없어, 넌 답할 거니까. 하느님과 아줄랑과 함께 가.
+     타데우: 그런 전화는 안 해, 넌 답할 거니까. 하느님과 아줄랑과 함께 가.
 
 138. HELENA: Kaio, eu li a mensagem que o Tadeu me encaminhou. A pessoa que escreveu "velho sentinela" conhece a sua mãe, o bazar, e o número. Eu estou tirando os aparelhos de todas as casas e mandando um carro pra casa do pastor. Vá com cuidado.
      엘레나: 카이우, 타데우가 전달한 메시지를 읽었어요. "늙은 보초"라고 쓴 사람은 당신 어머니와 바자회와 번호를 알아요. 모든 집의 기기를 회수하고 목사님 댁으로 차를 보내고 있어요. 조심해서 가요.

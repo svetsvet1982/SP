@@ -2,7 +2,7 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 브라질리아 아사 술 차고, 브라질리아 공항, 리우 산투스두몽 공항·포르투 지구의 알보라다 건설사 사무실, 리우 시내 카페  · 시점/날짜: 7화로부터 일주일 뒤, 금요일 하루(6화 센트로 본사 회의 이후 두 번째 방문)
-> - 등장인물: KAIO(위장 신분 "호제리우 메데이루스"), JÚLIA(위장 신분 "비올레타 → 비비아니"), HELENA, TADEU, BRUNO, MARCOS VELOSO, GILBERTO SANTANA(알보라다 계약 담당 이사, 56세), ADRIANO LOPES(필라르 엔지니어링 사주, 48세), 접수 직원(PATRÍCIA), DONA NEIDE
+> - 등장인물: KAIO(위장 신분 "호제리우 메데이루스"), JÚLIA(위장 신분 "비올레타 → 비비아니"), HELENA, TADEU, BRUNO, MARCOS VELOSO, GILBERTO SANTANA(알보라다 계약 담당 이사, 56세), ADRIANO LOPES(필라르 엔지니어링 동업자, 48세), 접수 직원(PATRÍCIA), DONA NEIDE
 > - 난이도: B1~B2 · 첩보 기술: 디지털 흔적 지우기(limpeza de rastro digital) — 위치 기록·사진 메타데이터·검색 기록·와이파이 등 기기에 남은 개인 흔적을 정리하고 위장용 기기로 분리하는 기술 ·말투·소지품을 일관되게 만들고, 녹음 없이 눈과 귀로 본 것을 순서대로 외워 두는 기법 · 일상 대화 장면: 장면 3(카이우와 어머니, 종교·미사 이야기), 장면 4(공항에서 동료와 리우·미나스 사투리 놀림)
 > - 말투·방언 포인트: 카이우는 현장에서 표준어로 격식 있게, 사석에선 리우 말투. 질베르투는 번지르르한 사업가 말투. 엘레나는 미나스("uai", "nó"), 타데우는 페르남부쿠("oxente", "visse")
 
@@ -40,19 +40,19 @@
      브루누: 오늘은 제가 까다로운 조사관 역을 할게요. 둘 중 하나가 틀릴 때까지 질문으로 몰아붙일 거고, 제 일은 두 사람의 위장이 엘리베이터 첫 심문도 못 버틴다는 걸 증명하는 거예요.
 
 006. HELENA: Antes disso, uma lembrança pra quem chegou agora: o Marcos Veloso, o engenheiro, confirmou que a reunião é nesta sexta, às duas da tarde, no escritório da Alvorada, na zona portuária do Rio. Será a nossa segunda visita à empresa, depois da sede no Centro em maio, e por isso o prédio é outro e os nomes são outros.
-     엘레나: 그 전에 방금 온 사람들을 위해 상기시킬게요. 엔지니어 마르쿠스 벨로주가 확인해 줬어요. 회의는 이번 주 금요일 오후 두 시, 리우 항구 지구의 알보라다 사무실이에요. 오 월 센트로 본사 다음으로 이번이 두 번째 방문이라 건물도 이름도 달라요.
+     엘레나: 그 전에 방금 온 사람들을 위해 상기시킬게요. 엔지니어 마르쿠스 벨로주가 확인해 줬어요. 회의는 이번 주 금요일 오후 두 시, 리우 항구 지구의 알보라다 사무실이에요. 5월 센트로 본사 다음으로 이번이 두 번째 방문이라 건물도 이름도 달라요.
 
 007. KAIO: E, na quinta passada, ele explicou o esquema em quatro passos: licitação baixa, aditivo pesado, subcontratação na Pilar e consultoria fantasma pra devolver o dinheiro pra quem aprovou. Hoje a gente vai tentar ver o terceiro e o quarto passos na prática.
      카이우: 그리고 지난 목요일에 그가 구조를 네 단계로 설명했죠. 낮은 입찰, 무거운 증액, 필라르 하청, 그리고 승인한 사람에게 돈을 돌려주는 유령 컨설팅. 오늘은 셋째와 넷째를 실제로 보려는 거예요.
 
 008. JÚLIA: Dona Helena, eu queria perguntar uma coisa. Se eu escutar um nome que a gente ainda não conhece, tipo o do sócio invisível da Pilar, eu devo reagir ou fingir que não ouvi?
-     줄리아: 엘레나 팀장님, 하나 여쭙고 싶어요. 필라르의 보이지 않는 사주 같은, 우리가 아직 모르는 이름을 들으면 반응해야 하나요, 못 들은 척해야 하나요?
+     줄리아: 엘레나 팀장님, 하나 여쭙고 싶어요. 필라르의 보이지 않는 동업자 같은, 우리가 아직 모르는 이름을 들으면 반응해야 하나요, 못 들은 척해야 하나요?
 
 009. HELENA: Fingir que não ouviu, Júlia, e não dar com a língua nos dentes nem com o rosto, porque o rosto de uma pessoa surpresa é uma confissão. E depois, quando estiver sozinha, escreve de memória o nome e o contexto em que ele apareceu.
-     엘레나: 못 들은 척해요, 줄리아. 놀란 얼굴은 자백이나 마찬가지니까요. 그리고 혼자 있을 때 그 이름과 나온 맥락을 기억에서 써 내요.
+     엘레나: 못 들은 척해요, 줄리아. 놀란 얼굴은 자백이나 마찬가지니까요. 그리고 혼자 있을 때 그 이름과 나온 맥락을 기억나는 대로 적어 둬요.
 
 010. TADEU: Trouxe também as roupas. Kaio, o terno é cinza-claro, de loja, sem marca famosa. Consultor de seguro pequeno não usa grife, usa o terno mais chique que cabe no orçamento, e o seu cabe bem justinho.
-     타데우: 옷도 가져왔어요. 카이우, 정장은 밝은 회색에 마트표처럼 유명 브랜드가 아니에요. 작은 보험 컨설턴트는 명품을 안 입고 예산이 허락하는 가장 멋진 정장을 입는데, 당신 건 아주 딱 맞아요.
+     타데우: 옷도 가져왔어요. 카이우, 정장은 밝은 회색인데 매장 기성복이고 유명 브랜드도 아니에요. 작은 보험 컨설턴트는 명품을 안 입고 예산이 허락하는 가장 멋진 정장을 입는데, 당신 건 아주 딱 맞아요.
 
 011. KAIO: Pô, Tadeu, "justinho" é elogio ou ofensa? Porque eu respiro com dificuldade e tenho a impressão de que o botão vai disparar contra alguém.
      카이우: 아니, 타데우, "딱 맞는다"가 칭찬이에요, 모욕이에요? 숨쉬기가 힘들고 단추가 누군가를 향해 발사될 것 같거든요.
@@ -64,7 +64,7 @@
      브루누: 좋네요. 옷이 말하고 시계도 말해요. 참, 카이우, 그 시계는 빼요. 마라톤 뛰는 사람 손목시계인데 호제리우는 버스 쫓아 뛰어 본 적도 없잖아요.
 
 014. KAIO: Tá, tirei. Vou de relógio de pulso de mostrador pequeno, daqueles que a gente ganha de aniversário do sogro. E levo uma pasta de couro sintético, que cheira a plástico de papelaria.
-     카이우: 알았어요, 뺐어요. 장인어른이 생일에 주는 작은 문자판 손목시계를 찰게요. 그리고 문구점 플라스틱 냄새가 나는 합성 가죽 서류 가방을 들고 가고요.
+     카이우: 알았어요, 뺐어요. 장인어른께 생일 선물로 받는 작은 문자판 손목시계를 찰게요. 그리고 문구점 플라스틱 냄새가 나는 합성 가죽 서류 가방을 들고 가고요.
 
 ### 장면 2 — 같은 차고, 이어서 (타데우가 디지털 흔적을 지우는 법을 가르친다)
 015. TADEU: Agora a parte que ninguém vê e que mais derruba cobertura: o rastro digital. Todo mundo põe o celular em cima da mesa, desligado, e eu vou ver o que ele sabe sobre vocês antes que um estranho descubra.
@@ -74,7 +74,7 @@
      카이우: 제 건 깨끗해요, 맹세해요. 엄마가 만든 파스텔 사진이랑 축구 단톡방 음성 삼백 개쯤밖에 없어요.
 
 017. TADEU: Limpo? Kaio, o seu histórico de localização mostra a Tijuca em quarenta e dois fins de semana, a casa da dona Neide e o estádio do Azulão. O Rogério Medeiros de Niterói não tem nada disso.
-     타데우: 깨끗하다고요? 카이우, 당신 위치 기록에는 주말 마흔두 번의 치주카, 네이지 부인 집, 아주랑 경기장이 나와요. 니테로이의 호제리우 메데이루스에게는 그런 게 하나도 없어요.
+     타데우: 깨끗하다고요? 카이우, 당신 위치 기록에는 마흔두 번의 주말 치주카 방문, 네이지 부인 집, 아줄랑 경기장이 나와요. 니테로이의 호제리우 메데이루스에게는 그런 게 하나도 없어요.
 
 018. KAIO: Caraca, o aparelho me conhece melhor do que o meu terapeuta. Tá bom, então o que eu faço, apago tudo e fico sem nada?
      카이우: 세상에, 기계가 제 상담사보다 저를 더 잘 아네요. 좋아요, 그럼 어떻게 하죠, 전부 지우고 아무것도 안 남기나요?
@@ -110,7 +110,7 @@
      브루누: 임무 후에는요? 그땐 긴장을 풀어도 되나요?
 
 029. HELENA: Aí é que a gente mais limpa. Voltou pra base, o aparelho da cobertura vai pro cofre, a conta é desativada, e quem tiver feito alguma pesquisa fora do roteiro me conta antes de eu descobrir sozinha.
-     엘레나: 그때가 가장 많이 정리하는 때예요. 기지로 돌아오면 위장용 기기는 금고에 들어가고 계정은 비활성화되고, 각본 밖에서 검색한 사람은 제가 직접 알아내기 전에 말해야 해요.
+     엘레나: 그때가 가장 많이 정리하는 때예요. 본부로 돌아오면 위장용 기기는 금고에 들어가고 계정은 비활성화되고, 각본 밖에서 검색한 사람은 제가 직접 알아내기 전에 말해야 해요.
 
 030. JÚLIA: E se eu esquecer de apagar alguma coisa e alguém na Alvorada pesquisar o meu nome falso? Eu não quero ser a pessoa que derruba a equipe.
      줄리아: 제가 뭔가 지우는 걸 잊었는데 알보라다의 누가 제 가짜 이름을 검색하면요? 저는 팀을 무너뜨린 사람이 되고 싶지 않아요.
@@ -122,7 +122,7 @@
      카이우: 좋아요, 타데우. 요약하면 들통나는 건 지우고, 어울리는 건 남기고, 실제 생활과 위장 생활을 절대 섞지 않는 거예요. 됐죠?
 
 033. HELENA: Combinado. Chega de teoria, agora a gente bota a mão na massa. Entreguem os aparelhos pessoais ao Tadeu, descansem hoje, e na sexta a gente acorda cedo pra pegar o voo das seis.
-     엘레나: 정해졌어요. 이론은 그만하고 이제 직접 팔을 걷어붙여요. 개인 기기는 타데우에게 맡기고 오늘은 쉬어요, 금요일엔 일찍 일어나 여섯 시 비행기를 타요.
+     엘레나: 좋아요. 이론은 그만하고 이제 직접 팔을 걷어붙여요. 개인 기기는 타데우에게 맡기고 오늘은 쉬어요, 금요일엔 일찍 일어나 여섯 시 비행기를 타요.
 
 ### 장면 3 — 리우 네이지 부인의 아파트에서 아침 전화, 목요일 (네이지 부인이 성당과 이웃 교회 자매 이야기를 하며 아들을 챙긴다)
 034. NEIDE: Meu filho, bom dia! Você comeu? Eu tô ligando antes da missa das sete, porque depois eu vou ficar com o padre João conversando e a manhã vai embora.
@@ -150,7 +150,7 @@
      카이우: 그거 좋네요, 엄마. 일할 때 훔쳐 쓸게요. 아 참, 오늘 저를 위해 기도 부탁드려요. 내일이 좀 무거운 날이라서 위의 도움이 필요해요.
 
 042. NEIDE: Pedido de filho tem prioridade na fila, pode deixar. Mas me diz uma coisa: o que é que tem de pesado na repartição de comércio exterior? Será que o dólar subiu demais e te deixou nervoso?
-     네이지: 아들의 부탁은 줄에서 우선순위야, 걱정 마. 근데 하나 말해 줘. 통상 사무실에 뭐가 그렇게 무거울까? 달러가 너무 올라서 신경 쓰이니?
+     네이지: 아들의 부탁은 줄 서지 않고 먼저란다, 걱정 마. 근데 하나 말해 줘. 통상 사무실에 뭐가 그렇게 무거울까? 달러가 너무 올라서 신경 쓰이니?
 
 043. KAIO: É mais ou menos isso, mãe, tem uns contratos pra revisar e uns números que não fecham. Nada que uma boa noite de sono e um café forte não resolvam. Mas peça mesmo assim, que não custa nada.
      카이우: 대충 그래요, 엄마. 검토할 계약과 안 맞는 숫자가 좀 있어요. 푹 자고 진한 커피 마시면 풀릴 일이에요. 그래도 부탁드려요, 밑질 건 없으니까요.
@@ -162,7 +162,7 @@
 045. JÚLIA: Eu nunca tinha viajado a trabalho com outra pessoa que não fosse da minha família. Fico imaginando se o voo vai ser tranquilo ou se vou passar a hora toda repassando o roteiro de cabeça.
      줄리아: 가족이 아닌 사람과 일로 여행하는 건 처음이에요. 비행이 편할지, 한 시간 내내 머릿속으로 시나리오만 되뇌고 있을지 궁금해요.
 
-046. KAIO: Vai ser os dois, Júlia, e tá tudo bem. O cérebro precisa de repetição, mas também precisa de pausa. Se eu fosse você, eu tomaria um café, olharia pela janela e deixaria o roteiro respirar.
+046. KAIO: Vão ser as duas coisas, Júlia, e tá tudo bem. O cérebro precisa de repetição, mas também precisa de pausa. Se eu fosse você, eu tomaria um café, olharia pela janela e deixaria o roteiro respirar.
      카이우: 둘 다일 거예요, 줄리아, 괜찮아요. 뇌는 반복도 필요하지만 쉼도 필요해요. 저라면 커피를 마시고 창밖을 보면서 시나리오가 숨 쉬게 놔둘 거예요.
 
 047. JÚLIA: Você parece tão tranquilo, e eu aqui com a mão suando. Será que vai passar quando eu pisar no Rio? Ou isso é cobertura de nervoso que eu tenho que aprender a manter?
@@ -189,7 +189,7 @@
 054. KAIO: Vou contar isso pra ela, só que sem dizer a parte do "o resto do país está errado". Vamos embarcar? A comissária já chamou o nosso grupo, e a gente tem que ser os primeiros pra pegar espaço no compartimento.
      카이우: 엘레나에게 전할게요, "나머지 나라가 틀렸다"는 부분만 빼고요. 탑승할까요? 승무원이 우리 그룹을 불렀고 짐칸 자리를 잡으려면 먼저 타야 해요.
 
-### 장면 5 — 리우, 포르투 지구 알보라다 사옥 로비, 정오 직전 (카이우와 줄리아가 로비에서 마르쿠스와 접선하고 입장 절차를 밟는다)
+### 장면 5 — 리우, 포르투 지구 알보라다 사옥 로비, 이른 오후 (카이우와 줄리아가 로비에서 마르쿠스와 접선하고 입장 절차를 밟는다)
 055. PATRÍCIA: Boa tarde, bem-vindos à Construtora Alvorada. Vocês têm agendamento? Preciso do nome completo e de um documento com foto, e o crachá de visitante vai ser impresso na hora.
      파트리시아: 안녕하세요, 알보라다 건설사에 오신 걸 환영합니다. 예약하셨나요? 성함 전체와 사진이 있는 신분증이 필요하고 방문증은 바로 출력됩니다.
 
@@ -214,14 +214,14 @@
 062. KAIO: Boa tarde, Marcos. A gente veio com toda a vontade de contribuir. Pode nos passar, em duas palavras, quem vai estar na sala? Eu gosto de saber com quem estou falando antes de abrir a boca.
      카이우: 안녕하세요, 마르쿠스. 기여할 의욕이 가득해서 왔습니다. 방에 누가 있을지 두 마디로 알려 주실래요? 입을 열기 전에 누구와 말하는지 아는 게 좋아서요.
 
-063. MARCOS: Vão estar o Gilberto, o Adriano Lopes, da Pilar, que é o subcontratado principal, e um advogado da empresa, o doutor Otávio Camargo. Mais uma pessoa deve entrar por videoconferência, mas ninguém me disse quem é.
+063. MARCOS: Vão estar o Gilberto, o Adriano Lopes, da Pilar, que é o subcontratado principal, e um advogado da empresa, o doutor Heitor Camargo. Mais uma pessoa deve entrar por videoconferência, mas ninguém me disse quem é.
      마르쿠스: 질베르투, 주요 하청인 필라르의 아드리아누 로페스, 회사 변호사 에이토르 카마르구 박사가 있을 거예요. 화상으로 한 명이 더 들어오는데 누구인지는 아무도 말해 주지 않았어요.
 
 064. JÚLIA: Uma pessoa por vídeo que ninguém apresenta? Isso é no mínimo interessante. Eu fico com a pulga atrás da orelha, mas vou guardar essa curiosidade pra mim.
      줄리아: 아무도 소개하지 않는 화상 참석자요? 적어도 흥미롭네요. 찜찜하지만 호기심은 제 안에만 두겠습니다.
 
 065. MARCOS: Boa postura. Vamos subir, que o elevador é lento e a sala fica no décimo segundo andar. E um conselho de amigo: sorriam pouco, porque quem sorri demais nessa sala parece que está pedindo alguma coisa.
-     마르쿠스: 좋은 태도예요. 올라가요, 엘리베이터가 느리고 회의실은 십이 층이에요. 친구로서 충고하는데 적게 웃으세요, 이 방에서 너무 웃으면 뭔가 구걸하는 것처럼 보여요.
+     마르쿠스: 좋은 태도예요. 올라가요, 엘리베이터가 느리고 회의실은 12층이에요. 친구로서 충고하는데 적게 웃으세요, 이 방에서 너무 웃으면 뭔가 구걸하는 것처럼 보여요.
 
 ### 장면 6 — 알보라다 12층 복도와 회의실 앞 휴게 공간, 오후 한 시 오십 분 (카이우와 줄리아가 질베르투와 사전 대화를 나누며 위장을 시험받는다)
 066. GILBERTO: Ora, ora, o nosso consultor de seguros! Rogério, o Marcos só fala bem de você. Chegou na hora, o que já mostra respeito. Aceita um café? É pra já, que eu mesmo vou buscar.
@@ -231,7 +231,7 @@
      카이우: 정말 친절하시네요, 질베르투 박사님, 기꺼이 받겠습니다. 훌륭한 커피 솜씨로 소문이 니테로이까지 왔어요. 여기서는 커피만 증액이 없는 제품이라고들 하더군요.
 
 068. GILBERTO: Ha, ha, essa foi boa, Rogério! O senhor tem humor, e isso é raro no mercado de seguros. Em geral são todos uns sisudos, que só falam de risco e de franquia, e me fazem dormir na cadeira.
-     질베르투: 하하, 그거 좋은데요, 호제리우! 유머가 있으시네요, 보험 업계에선 드문 일이에요. 대개 위험과 면책금 얘기만 하는 근엄한 사람들이라 의자에서 졸게 만들거든요.
+     질베르투: 하하, 그거 좋은데요, 호제리우! 유머가 있으시네요, 보험 업계에선 드문 일이에요. 대개 위험과 자기부담금 얘기만 하는 근엄한 사람들이라 의자에서 졸게 만들거든요.
 
 069. KAIO: Eu tento compensar a seriedade do ramo com um pouco de leveza, mas, quando chega a hora de fechar a conta de risco, eu sou o mais sisudo de todos. É o ofício.
      카이우: 업계의 근엄함을 약간의 가벼움으로 보완하려 하지만 위험 정산을 마감할 땐 제가 가장 근엄합니다. 직업이니까요.
@@ -240,12 +240,12 @@
      질베르투: 비비아니 양은 리우가 어때요? 항구 지구는 알고 계셨나요? 낡은 창고와 새 박물관이 다 뒤섞여 역사가 많은 곳이에요.
 
 071. JÚLIA: Eu estudei um pouco da história da região, doutor, porque meu avô trabalhou como estivador antes da reforma. Fiquei curiosa ao ver a mistura de prédios, e a obra do viaduto aqui perto me impressionou.
-     줄리아: 지역 역사를 조금 공부했어요, 박사님. 할아버지가 개발 전에 항만 노동자셨거든요. 건물이 섞인 모습이 궁금했고 근처 고가도로 공사도 인상적이었어요.
+     줄리아: 지역 역사를 조금 공부했어요, 박사님. 할아버지가 재개발 전에 항만 노동자셨거든요. 건물이 섞인 모습이 궁금했고 근처 고가도로 공사도 인상적이었어요.
 
 072. GILBERTO: Ah, o viaduto! É o nosso orgulho, e também o nosso maior desafio técnico. Vocês vão entender daqui a pouco por que a obra exige tanto cuidado e tanta cobertura de seguro.
      질베르투: 아, 고가도로! 우리의 자랑이자 가장 큰 기술적 도전이에요. 곧 왜 그 공사가 그렇게 세심함과 많은 보험 보장을 요구하는지 이해하실 거예요.
 
-073. MARCOS: Gilberto, desculpa interromper, mas o Adriano já chegou e está na sala, com o doutor Otávio. Eles pediram pra começar um pouquinho mais cedo, por causa do compromisso da videoconferência.
+073. MARCOS: Gilberto, desculpa interromper, mas o Adriano já chegou e está na sala, com o doutor Heitor. Eles pediram pra começar um pouquinho mais cedo, por causa do compromisso da videoconferência.
      마르쿠스: 질베르투, 끊어서 미안한데 아드리아누가 이미 도착해 에이토르 박사와 방에 있어요. 화상 회의 일정 때문에 조금 일찍 시작하자고 해요.
 
 074. GILBERTO: Perfeito. Então vamos entrando. Rogério, uma coisa só: o senhor vai ficar sentado ao lado do Marcos, e quando eu fizer sinal, o senhor opina sobre a cobertura do viaduto. Fora isso, escute e anote.
@@ -264,14 +264,14 @@
 078. HEITOR: Do ponto de vista jurídico, o aditivo respeita o limite excepcional previsto no edital, desde que haja justificativa técnica de imprevisibilidade geológica. Essa justificativa consta no parecer do engenheiro responsável.
      에이토르: 법적으로 이 증액은 입찰 공고에 예외로 규정된 한도를 지키고, 지질 예측 불가능성에 대한 기술적 근거가 있을 때 성립합니다. 그 근거는 담당 엔지니어의 의견서에 있어요.
 
-079. KAIO: Doutor Otávio, me permita uma pergunta de seguro: a cobertura de risco geológico entra no contrato original, ou ela só foi contratada depois de a imprevisibilidade ser reconhecida?
+079. KAIO: Doutor Heitor, me permita uma pergunta de seguro: a cobertura de risco geológico entra no contrato original, ou ela só foi contratada depois de a imprevisibilidade ser reconhecida?
      카이우: 에이토르 박사님, 보험 쪽 질문 하나 허락해 주세요. 지질 위험 보장은 원 계약에 들어 있었나요, 아니면 예측 불가능성이 인정된 뒤에야 계약되었나요?
 
 080. HEITOR: A apólice original cobre dano à obra, mas não exclui o risco geológico, e portanto o seguro aceitou a revisão do prêmio. O senhor Marcos pode explicar o parecer técnico, já que foi ele quem o assinou.
-     에이토르: 원 증서는 공사 손해를 보장하되 지질 위험을 배제하지 않았기에 보험사는 보험료 조정에 동의했습니다. 의견서에 서명한 마르쿠스 씨가 기술적 설명을 해 줄 수 있어요.
+     에이토르: 원 보험증서는 공사 손해를 보장하되 지질 위험을 배제하지 않았기에 보험사는 보험료 조정에 동의했습니다. 의견서에 서명한 마르쿠스 씨가 기술적 설명을 해 줄 수 있어요.
 
 081. MARCOS: O parecer é meu, sim, e eu assinei com base no que me entregaram. O relatório de sondagem foi feito por uma empresa terceirizada, e eu confesso que a amostra me pareceu pequena pra um terreno daquele tamanho.
-     마르쿠스: 의견서는 제 것이 맞고 제게 전달된 자료를 근거로 서명했어요. 지반 조사 보고서는 외주 업체가 작성했는데 그 규모의 땅치고 표본이 작아 보였던 건 고백합니다.
+     마르쿠스: 의견서는 제 것이 맞고 제게 전달된 자료를 근거로 서명했어요. 지반 조사 보고서는 외주 업체가 작성했는데 솔직히 그 규모의 부지치고 표본이 작아 보였습니다.
 
 082. GILBERTO: Marcos, a gente já conversou sobre isso, não conversou? A amostra foi aprovada pela fiscalização e por dois laboratórios. Não vamos reabrir uma discussão que o processo já superou. Podemos seguir?
      질베르투: 마르쿠스, 그 얘긴 이미 했잖아요, 안 그래요? 표본은 감독 기관과 두 시험소가 승인했어요. 서류가 이미 넘어선 논의는 다시 열지 맙시다. 계속해도 될까요?
@@ -280,18 +280,18 @@
      마르쿠스: 물론이죠, 질베르투. 투명성을 위해 기술적 유보가 있다는 점만 기록하고 싶었어요. 승인됐다면 진행을 방해하지 않겠습니다.
 
 084. ADRIANO: Já que está tudo certo, doutor Gilberto, eu quero lembrar que a Pilar precisa do primeiro repasse até o dia vinte, pra pagar fornecedor de aço. Sem isso, a fundação atrasa e o prazo estoura.
-     아드리아누: 모든 게 맞으니 질베르투 박사님, 필라르는 철강 공급업체 지급을 위해 이십 일까지 첫 이체를 받아야 한다는 점을 상기시킵니다. 안 그러면 기초가 늦어지고 기한이 깨져요.
+     아드리아누: 모든 게 맞으니 질베르투 박사님, 필라르는 철강 공급업체 지급을 위해 이십 일까지 첫 이체를 받아야 한다는 점을 상기시킵니다. 안 그러면 기초 공사가 늦어지고 기한을 못 맞춰요.
 
 085. GILBERTO: O repasse sai no prazo, desde que a gente tenha o "alinhamento" de sempre. Vocês sabem como é, os dez por cento da consultoria precisam estar acertados antes de qualquer pagamento.
-     질베르투: 이체는 기한 내 나갑니다, 늘 하던 "정렬"만 되어 있다면요. 아시다시피 컨설팅 십 퍼센트가 어떤 지급보다 먼저 합의되어 있어야 해요.
+     질베르투: 이체는 기한 내 나갑니다, 늘 하던 "조율"만 되어 있다면요. 아시다시피 컨설팅 십 퍼센트가 어떤 지급보다 먼저 합의되어 있어야 해요.
 
 086. ADRIANO: A consultoria já está acertada, doutor. A Conexão Ponte Leste emite a nota esta semana, como combinamos, e o pagamento sai pra conta que o senhor indicou, sem pressa de ninguém.
-     아드리아누: 컨설팅은 이미 합의됐습니다, 박사님. 콘섹상 폰치 레스치가 이번 주에 세금계산서를 발행하고, 말씀하신 계좌로 입금되며 누구도 서두르지 않습니다.
+     아드리아누: 컨설팅은 이미 합의됐습니다, 박사님. 코넥상 폰치 레스치가 이번 주에 세금계산서를 발행하고, 말씀하신 계좌로 입금되며 누구도 서두르지 않습니다.
 
 087. HEITOR: Senhores, peço cuidado com o vocabulário. Estamos numa sala com consultores externos, e essas conversas informais não têm cabimento num ambiente de contratação formal.
      에이토르: 여러분, 표현에 주의해 주세요. 외부 컨설턴트가 있는 방이고, 공식 계약 환경에서 이런 비공식 대화는 부적절합니다.
 
-088. GILBERTO: Tem razão, doutor Otávio. Rogério, o senhor entendeu que isso aí são "honorários de consultoria técnica", como tantos outros que aparecem em contratos desse porte?
+088. GILBERTO: Tem razão, doutor Heitor. Rogério, o senhor entendeu que isso aí são "honorários de consultoria técnica", como tantos outros que aparecem em contratos desse porte?
      질베르투: 맞아요, 에이토르 박사님. 호제리우, 그건 이런 규모 계약에 흔히 나오는 "기술 컨설팅 수수료"라고 이해하셨죠?
 
 089. KAIO: Perfeitamente, doutor. No meu ramo, as consultorias técnicas são comuns, e a gente sempre exige nota fiscal e contrato escrito. Imagino que tudo isso esteja devidamente documentado.
@@ -312,16 +312,16 @@
 094. GILBERTO: Seja bem-vindo, senhor Karim. As garantias estão mantidas, e a cláusula catorze, que trata da cessão dos recebíveis, já foi ajustada conforme o senhor pediu. Podemos prosseguir.
      질베르투: 환영합니다, 카림 씨. 보장은 유지되었고 채권 양도에 관한 14조는 요청하신 대로 조정되었습니다. 진행해도 되겠습니다.
 
-095. JÚLIA: Doutor Otávio, me desculpe a pergunta de assistente: a minha pasta tem a minuta da apólice revisada. Devo entregar uma cópia a algum dos presentes antes da assinatura?
+095. JÚLIA: Doutor Heitor, me desculpe a pergunta de assistente: a minha pasta tem a minuta da apólice revisada. Devo entregar uma cópia a algum dos presentes antes da assinatura?
      줄리아: 에이토르 박사님, 조수로서 질문 죄송합니다. 제 가방에 수정 보험증서 초안이 있는데 서명 전에 참석자들에게 사본을 드려야 하나요?
 
 096. HEITOR: Pode entregar ao senhor Gilberto e ao senhor Adriano, srta. Viviane. Os demais já têm o documento. Obrigado pela diligência.
      에이토르: 질베르투 씨와 아드리아누 씨에게 드리세요, 비비아니 양. 나머지는 이미 문서가 있습니다. 성실함에 감사합니다.
 
 097. GILBERTO: Pois bem, todos de acordo? Então, canetas na mão. Adriano, o primeiro a assinar é o senhor, pela Pilar. Depois eu assino, pela Alvorada, e o doutor Karim coloca a rubrica eletrônica dele.
-     질베르투: 자, 모두 동의하시나요? 그럼 펜을 잡으세요. 아드리아누, 필라르 대표로 먼저 서명해요. 그다음 제가 알보라다 대표로 서명하고 카림 박사가 전자 약식 서명을 넣습니다.
+     질베르투: 자, 모두 동의하시나요? 그럼 펜을 잡으세요. 아드리아누, 필라르 대표로 먼저 서명하시죠. 그다음 제가 알보라다 대표로 서명하고 카림 박사가 전자 약식 서명을 넣습니다.
 
-098. ADRIANO: Assinado. E já deixo aqui, com o seu licenciamento, o envelope com os documentos de adiantamento que o senhor pediu. Fica com o doutor Otávio, pra arquivo.
+098. ADRIANO: Assinado. E já deixo aqui, com o seu licenciamento, o envelope com os documentos de adiantamento que o senhor pediu. Fica com o doutor Heitor, pra arquivo.
      아드리아누: 서명했습니다. 그리고 요청하신 선지급 서류가 든 봉투를 인가 문서와 함께 여기 두겠습니다. 보관을 위해 에이토르 박사님이 맡으세요.
 
 099. HEITOR: Recebido. Faço constar na ata que o envelope contém documentos administrativos de adiantamento. Nada mais.
@@ -341,7 +341,7 @@
      아드리아누: 호제리우, 가시기 전에 한마디만요. 이상한 인상이 남았는데 지금 의문을 풀고 싶네요. 제가 어디선가 뵌 적이 있나요, 아니면 닮은 걸까요?
 
 104. KAIO: Pode ser parecença, seu Adriano. Me confundem muito com um ator de novela, aquele que faz papel de vizinho bonzinho. Já me pediram até autógrafo na padaria, e eu assinei, claro, pra não decepcionar.
-     카이우: 닮았을 수 있어요, 아드리아누 씨. 사람들이 저를 드라마의 착한 이웃 역 배우와 자주 헷갈려요. 빵집에서 사인을 부탁받아 실망시키지 않으려고 해 준 적도 있어요.
+     카이우: 닮았을 수 있어요, 아드리아누 씨. 사람들이 저를 드라마의 착한 이웃 역 배우와 자주 헷갈려요. 빵집에서 사인 요청까지 받아서 실망시키지 않으려고 해 드렸죠.
 
 105. ADRIANO: Ha, ha, o senhor tem senso de humor. Mas me diga uma coisa mais séria: a sua consultoria já atendeu alguma obra em que a Pilar tenha participado? É que o senhor falou "conheço de nome" na recepção.
      아드리아누: 하하, 유머 감각이 있으시군요. 하지만 좀 더 진지하게, 필라르가 참여한 공사를 컨설팅한 적 있나요? 접수처에서 "이름은 안다"고 하셨거든요.
@@ -350,7 +350,7 @@
      카이우: 업계에서 이름만 압니다, 아드리아누 씨, 직접 거래는 없었어요. 필라르는 특수 기초로 평판이 좋고 그래서 마르쿠스의 초대를 열의를 갖고 받아들였죠.
 
 107. ADRIANO: Entendi. É que o nosso sócio, que está do outro lado, pediu pra eu "olhar bem" quem chega nessas reuniões. Ele é muito desconfiado, e eu faço o que ele manda. Sem ofensa.
-     아드리아누: 알겠습니다. 다만 우리 사주, 즉 저쪽 편에 있는 분이 이런 회의에 오는 사람을 "잘 보라"고 시켰어요. 아주 의심이 많고 저는 시키는 대로 해요. 기분 나쁘지 마세요.
+     아드리아누: 알겠습니다. 다만 우리 동업자, 즉 저쪽 편에 있는 분이 이런 회의에 오는 사람을 "잘 보라"고 시켰어요. 아주 의심이 많고 저는 시키는 대로 해요. 기분 나쁘지 마세요.
 
 108. JÚLIA: Sem ofensa nenhuma, seu Adriano, é normal. No nosso ramo a gente também verifica quem é quem antes de assinar qualquer apólice. Se o senhor quiser, a gente deixa o cartão com o site e as referências.
      줄리아: 전혀 기분 나쁘지 않아요, 아드리아누 씨, 당연한 일이에요. 우리 업계에서도 보험증서 서명 전에 누가 누군지 확인해요. 원하시면 사이트와 추천인이 있는 명함을 드릴게요.
@@ -372,18 +372,18 @@
      카이우: 무슨 말을 하기 전에 규칙은 늘 같아요. 각자 따로 종이에 기억나는 걸 본 순서대로 적고, 그다음 비교한 뒤에야 논의해요.
 
 114. JÚLIA: Tá, estou escrevendo. Tenho o valor total, o valor da Pilar, a data de repasse, o nome da empresa de consultoria e o do advogado. Mas já adianto que no número da empresa eu fiquei na dúvida.
-     줄리아: 네, 쓰는 중이에요. 총액, 필라르 금액, 이체 날짜, 컨설팅 회사 이름, 변호사 이름은 있어요. 그런데 회사 번호는 확신이 없어요.
+     줄리아: 네, 쓰는 중이에요. 총액, 필라르 금액, 이체 날짜, 컨설팅 회사 이름, 변호사 이름은 있어요. 그런데 회사 등록번호는 확신이 없어요.
 
 115. KAIO: Eu escrevi "Conexão Ponte Leste", que o Adriano mencionou como emissora da nota. E também o detalhe dos "dez por cento" de consultoria, que o Gilberto citou antes da assinatura.
-     카이우: 저는 "콘섹상 폰치 레스치"라고 썼어요, 아드리아누가 세금계산서 발행처로 언급한 곳이요. 그리고 서명 전에 질베르투가 말한 컨설팅 "십 퍼센트" 디테일도요.
+     카이우: 저는 "코넥상 폰치 레스치"라고 썼어요, 아드리아누가 세금계산서 발행처로 언급한 곳이요. 그리고 서명 전에 질베르투가 말한 컨설팅 "십 퍼센트" 디테일도요.
 
-116. JÚLIA: Eu também coloquei os dez por cento, e anotei que o doutor Otávio pediu cuidado com o vocabulário. Aquilo, pra mim, foi um sinal de que eles sabem que estão falando de algo que não devia ser dito.
+116. JÚLIA: Eu também coloquei os dez por cento, e anotei que o doutor Heitor pediu cuidado com o vocabulário. Aquilo, pra mim, foi um sinal de que eles sabem que estão falando de algo que não devia ser dito.
      줄리아: 저도 십 퍼센트를 적었고 에이토르 박사가 어휘에 주의하라고 한 것도 적었어요. 저한텐 말하지 말아야 할 걸 말하고 있다는 걸 안다는 신호였어요.
 
-117. KAIO: Boa observação. E o envelope? Eu lembro que o Adriano o deixou "com o licenciamento", e que o doutor Otávio disse que continha "documentos administrativos". Você viu a espessura dele?
+117. KAIO: Boa observação. E o envelope? Eu lembro que o Adriano o deixou "com o licenciamento", e que o doutor Heitor disse que continha "documentos administrativos". Você viu a espessura dele?
      카이우: 좋은 관찰이에요. 봉투는요? 아드리아누가 "인가 문서와 함께" 두었고 에이토르 박사가 "행정 서류"가 들어 있다고 한 건 기억나요. 두께를 보셨어요?
 
-118. JÚLIA: Era um envelope de papel pardo, tamanho ofício, uns dois dedos de espessura, e o doutor Otávio segurou com as duas mãos, como quem carrega algo pesado. Pelo peso, não eram só papéis administrativos.
+118. JÚLIA: Era um envelope de papel pardo, tamanho ofício, uns dois dedos de espessura, e o doutor Heitor segurou com as duas mãos, como quem carrega algo pesado. Pelo peso, não eram só papéis administrativos.
      줄리아: 사무용 크기의 갈색 종이 봉투였고 두께는 손가락 두 개쯤, 에이토르 박사가 무거운 걸 든 사람처럼 두 손으로 잡았어요. 무게로 보면 행정 서류만은 아니었어요.
 
 119. KAIO: Também me pareceu pesado. Mas a gente anota "pesado", e não "dinheiro", porque isso é impressão, e a gente só trabalha com o que consegue provar. Agora, o ponto mais importante: o Karim Al-Nasser.
@@ -398,7 +398,7 @@
 122. JÚLIA: Ou seja, quem recebe o dinheiro lá de cima não é a Alvorada, é alguém que está no meio, e ninguém no Brasil quer ou consegue saber quem é de verdade. Parece um truque de mágico.
      줄리아: 그러니까 위에서 돈을 받는 건 알보라다가 아니라 중간에 있는 누군가고, 브라질에선 아무도 그가 진짜 누구인지 알고 싶어 하지도 알 수도 없네요. 마술 같아요.
 
-123. KAIO: Truque de mágico é a melhor definição, Júlia. E a gente vai precisar de um contador pra desmontar o truque. Mas, primeiro, vamos juntar tudo e ligar pra chefe.
+123. KAIO: Truque de mágico é a melhor definição, Júlia. E a gente vai precisar de um contador pra desmontar o truque. Mas, primeiro, vamos juntar tudo e ligar pra chefa.
      카이우: 마술이 최고의 정의예요, 줄리아. 그리고 그 속임수를 풀 회계사가 필요해요. 하지만 먼저 모두 정리해서 팀장님께 전화해요.
 
 124. JÚLIA: Eu posso dizer uma coisa, Kaio? Eu fui à reunião achando que ia sentir indignação. O que eu senti foi um tipo de frio. Aquilo é muito polido, muito educado, e isso me assustou mais do que qualquer ameaça.
@@ -424,16 +424,16 @@
      엘레나: 그럼 확인이 이뤄질 테고 타데우의 사이트가 시험대에 오르겠네요. 앞으로 사십팔 시간 동안 사이트와 음성 사서함이 받는 모든 접속을 그가 추적하길 원해요.
 
 131. KAIO: O Tadeu já tá cuidando disso. Agora, o conteúdo: aditivo de duzentos e três milhões e quatrocentos mil, cento e vinte milhões da Pilar, os dez por cento de "consultoria técnica" pagos pela Conexão Ponte Leste e um envelope pesado deixado com o advogado.
-     카이우: 타데우가 이미 하고 있어요. 이제 내용입니다. 이억 삼백사십만 증액, 필라르 일억 이천만, 콘섹상 폰치 레스치가 지급하는 십 퍼센트 "기술 컨설팅", 그리고 변호사에게 맡겨진 무거운 봉투예요.
+     카이우: 타데우가 이미 하고 있어요. 이제 내용입니다. 이억 삼백사십만 증액, 필라르 일억 이천만, 코넥상 폰치 레스치가 지급하는 십 퍼센트 "기술 컨설팅", 그리고 변호사에게 맡겨진 무거운 봉투예요.
 
 132. HELENA: E o Karim Al-Nasser, de Riade, com interesse na cláusula de cessão de recebíveis. Nó, isso aí é um trem muito maior do que eu imaginava. Quem trouxe esse homem pra esse contrato, Kaio?
      엘레나: 그리고 리야드의 카림 알나세르가 채권 양도 조항에 관심을 보이고요. 맙소사, 제가 상상한 것보다 훨씬 큰 일이네요. 누가 그 사람을 이 계약에 끌어들였죠, 카이우?
 
-133. KAIO: Ninguém disse, chefa, e o doutor Otávio leu a ata como se o nome dele já estivesse escrito em outro lugar. Mas eu acho que o sócio invisível da Pilar e o Karim têm alguma ligação, só não sei provar ainda.
-     카이우: 아무도 말하지 않았어요, 팀장님. 에이토르 박사는 그의 이름이 이미 다른 곳에 적혀 있는 듯 회의록을 읽었어요. 필라르의 보이지 않는 사주와 카림이 어떤 연결이 있다고 보지만 아직 증명은 못 해요.
+133. KAIO: Ninguém disse, chefa, e o doutor Heitor leu a ata como se o nome dele já estivesse escrito em outro lugar. Mas eu acho que o sócio invisível da Pilar e o Karim têm alguma ligação, só não sei provar ainda.
+     카이우: 아무도 말하지 않았어요, 팀장님. 에이토르 박사는 그의 이름이 이미 다른 곳에 적혀 있는 듯 회의록을 읽었어요. 필라르의 보이지 않는 동업자와 카림이 어떤 연결이 있다고 보지만 아직 증명은 못 해요.
 
 134. HELENA: Eu só trabalho com o que se prova, e você sabe disso. Então a missão agora é transformar a sua memória em documentos: nota fiscal, contrato da consultoria, extrato. Peça ao Tadeu que comece pela Conexão Ponte Leste.
-     엘레나: 저는 증명되는 것만 다뤄요, 알잖아요. 그러니 지금 임무는 당신 기억을 문서로 바꾸는 거예요. 세금계산서, 컨설팅 계약, 거래 내역이요. 타데우에게 콘섹상 폰치 레스치부터 시작하라고 해요.
+     엘레나: 저는 증명되는 것만 다뤄요, 알잖아요. 그러니 지금 임무는 당신 기억을 문서로 바꾸는 거예요. 세금계산서, 컨설팅 계약, 거래 내역이요. 타데우에게 코넥상 폰치 레스치부터 시작하라고 해요.
 
 135. KAIO: Já pedi, chefa. E o Marcos me deixou um aviso. Ele disse que, na quinta, vai ter que assinar a ART do parecer técnico, e que ele está começando a perceber alguém no corredor observando a mesa dele.
      카이우: 이미 부탁했어요, 팀장님. 그리고 마르쿠스가 경고를 남겼어요. 목요일에 기술 의견서 책임서에 서명해야 하고, 복도에서 누가 자기 책상을 지켜보는 걸 느끼기 시작했대요.
@@ -445,7 +445,7 @@
      카이우: 알겠습니다. 팀장님, 하나만 더요. 카림이 마지막에 아랍어로 한 문장을 했는데 통역이 옮기지 않았어요. 소리를 기억해 뒀어요, "알라 하사브 알이티파크". 타데우가 전문가에게 확인하게 할까요?
 
 138. HELENA: Faça isso, mas com muito cuidado, e sem usar o nome do Karim no pedido. Mande só a frase, pelo canal seguro. Boa noite, e parabéns, vocês dois, pela cobertura de hoje.
-     엘레나: 그렇게 하되 아주 조심하고, 요청에 카림 이름은 쓰지 말아요. 문장만 안전 채널로 보내요. 잘 자요, 그리고 두 사람 모두 오늘의 위장에 축하해요.
+     엘레나: 그렇게 하되 아주 조심하고, 요청에 카림 이름은 쓰지 말아요. 문장만 안전 채널로 보내요. 잘 자요, 그리고 두 사람 모두 오늘 위장 연기 잘했어요.
 
 139. JÚLIA: Obrigada, dona Helena. Eu aprendi mais em uma tarde do que em um mês de aula. Só peço desculpas por ter suado tanto, aposto que dava pra ver a mancha na blusa.
      줄리아: 감사합니다, 엘레나 팀장님. 한 달 수업보다 오후 하나에 더 많이 배웠어요. 땀을 너무 흘려서 죄송해요, 블라우스 얼룩이 보였을 것 같아요.
@@ -454,11 +454,11 @@
      엘레나: 아무도 못 봤어요, 줄리아. 봤다 해도 건물 에어컨이 나쁘다고 생각했을 거예요. 건설사 건물에선 세상에서 가장 그럴듯한 설명이죠.
 
 141. KAIO: Boa noite, chefa. Antes de desligar, a pergunta que não quer calar: o nome "Conexão Ponte Leste" lhe diz alguma coisa? Porque, no corredor, o Marcos disse que já ouviu falar dela, e que ela nem tem funcionário.
-     카이우: 안녕히 주무세요, 팀장님. 끊기 전에 궁금한 질문이 있어요. "콘섹상 폰치 레스치"라는 이름이 팀장님께 뭔가 말해 주나요? 복도에서 마르쿠스가 들어 본 적 있는데 직원이 없는 회사라고 했어요.
+     카이우: 안녕히 주무세요, 팀장님. 끊기 전에 궁금한 질문이 있어요. "코넥상 폰치 레스치"라는 이름이 팀장님께 뭔가 말해 주나요? 복도에서 마르쿠스가 이름을 들어 본 적 있다면서 직원도 없는 회사라고 했어요.
 
 142. HELENA: Se não tem funcionário e emite nota de milhões, é uma empresa de fachada, uai. Amanhã o Tadeu abre o cadastro dela, e eu quero saber quem assinou o contrato social, onde ela fica e quem recebe a correspondência.
-     엘레나: 직원이 없는데 수백만 세금계산서를 발행하면 껍데기 회사예요. 내일 타데우가 그 등록부를 열고, 사회계약에 누가 서명했고 어디 있으며 우편물은 누가 받는지 알고 싶어요.
+     엘레나: 직원이 없는데 수백만 헤알짜리 세금계산서를 발행하면 껍데기 회사예요. 내일 타데우가 그 등기 정보를 열고, 회사 정관에 누가 서명했고 어디 있으며 우편물은 누가 받는지 알고 싶어요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 14조(채권 양도)에 관심을 보인 리야드의 카림 알나세르와 통역이 번역하지 않은 아랍어 문장, 변호사가 받아 간 무거운 봉투, 유령 컨설팅사 콘섹상 폰치 레스치, 명함을 가져가 위장을 확인하려는 아드리아누 로페스
-- 다음 화로 이어지는 끈: 콘섹상 폰치 레스치 등록부 조사와 세금계산서 확보, 아랍어 문장 번역 의뢰, 마르쿠스의 기술책임서 서명 압박
+- 복선: 14조(채권 양도)에 관심을 보인 리야드의 카림 알나세르와 통역이 번역하지 않은 아랍어 문장, 변호사가 받아 간 무거운 봉투, 유령 컨설팅사 코넥상 폰치 레스치, 명함을 가져가 위장을 확인하려는 아드리아누 로페스
+- 다음 화로 이어지는 끈: 코넥상 폰치 레스치 등록부 조사와 세금계산서 확보, 아랍어 문장 번역 의뢰, 마르쿠스의 기술책임서 서명 압박

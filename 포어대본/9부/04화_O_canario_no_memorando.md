@@ -38,10 +38,10 @@
      엘레나: 바로 그거야. 그래서 아무도 눈치만 보고 있게 하고 싶지 않아. 아이고, 팀이 대화하는 걸 무서워하기 시작하면 일 전체가 느리고 의심 많은 기차가 돼 버려.
 
 004. TADEU: Oxente, chefe, mas a Corregedoria já está de olho na gente desde a semana passada e vai fazer todo mundo pisar em ovos mesmo, visse? O doutor Fausto tem fama de entrar numa sala e deixar todo mundo com a boca seca.
-     타데우: 아이고, 팀장님, 그래도 감찰부는 벌써 지난주부터 지켜보고 있고, 그럼 다들 정말 조심조심할 거예요, 아시죠? 파우스투 박사는 방에 들어서면 모두의 입을 바짝 마르게 만든다고 소문났잖아요.
+     타데우: 아이고, 팀장님, 그래도 감찰실은 벌써 지난주부터 지켜보고 있고, 그럼 다들 정말 조심조심할 거예요, 아시죠? 파우스투 박사는 방에 들어서면 모두의 입을 바짝 마르게 만든다고 소문났잖아요.
 
 005. HELENA: Por isso mesmo eu chamei vocês dois antes dele. Se existe um jeito de limpar o nosso próprio quintal sem acusar ninguém de cara, eu quero tentar antes que a Corregedoria transforme este andar num tribunal. E isso é um teste diferente: o da semana passada, com quatro versões, A a D, para os quatro nomes da lista, foi a primeira prova individual. Este agora é um teste por grupos, Alfa, Beta e Gama, montado a partir do que aquele primeiro nos mostrou.
-     엘레나: 그래서 그 사람보다 먼저 둘을 부른 거야. 아무도 대놓고 의심하지 않고 우리 마당을 우리 손으로 치울 방법이 있다면, 감찰부가 이 층을 법정으로 만들기 전에 시도해 보고 싶어. 그리고 이건 다른 시험이야. 지난주의 A~D 네 버전으로 명단의 네 사람에게 한 건 1차 개인 시험이었고, 이번은 그 결과를 토대로 알파·베타·감마 세 그룹으로 하는 그룹 시험이야.
+     엘레나: 그래서 그 사람보다 먼저 둘을 부른 거야. 아무도 대놓고 의심하지 않고 우리 마당을 우리 손으로 치울 방법이 있다면, 감찰실이 이 층을 법정으로 만들기 전에 시도해 보고 싶어. 그리고 이건 다른 시험이야. 지난주의 A~D 네 버전으로 명단의 네 사람에게 한 건 1차 개인 시험이었고, 이번은 그 결과를 토대로 알파·베타·감마 세 그룹으로 하는 그룹 시험이야.
 
 006. KAIO: O Tadeu e eu pensamos numa coisa antiga, mas que funciona bem quando ninguém desconfia: escrever um memorando falso e entregar versões levemente diferentes pra grupos diferentes.
      카이우: 타데우하고 제가 오래된 방식이지만 아무도 의심하지 않을 때는 잘 먹히는 걸 생각했습니다. 가짜 메모를 쓰고, 살짝씩 다른 버전을 서로 다른 그룹에 나눠 주는 겁니다.
@@ -78,16 +78,16 @@
 016. TADEU: Olha só, Kaio, o memorando é assim: "Operação Maré Mansa, encontro com a fonte Pardal, terça às vinte horas". Só que, antes de qualquer cópia sair daqui, eu preciso apagar tudo o que a gente deixou escrito no arquivo sem querer.
      타데우: 보세요, 카이우, 메모는 이래요. "마레 만사 작전, 소식통 파르달과의 접선, 화요일 20시." 하지만 사본이 여기서 나가기 전에, 우리가 모르고 파일에 남긴 걸 전부 지워야 해요.
 
-017. KAIO: Apagar o quê? Eu escrevi o texto no seu computador, o senhor revisou, e a dona Helena aprovou. Eu achava que o arquivo era só o texto, mas pelo seu jeito tem mais coisa dentro.
-     카이우: 뭘 지운다는 거예요? 제가 당신 컴퓨터에서 쓰고, 당신이 검토하고, 상관님이 승인했잖아요. 파일은 글자뿐이라고 생각했는데 말투를 보니 안에 더 들어 있나 보네요.
+017. KAIO: Apagar o quê? Eu escrevi o texto no seu computador, você revisou, e a dona Helena aprovou. Eu achava que o arquivo era só o texto, mas pelo seu jeito tem mais coisa dentro.
+     카이우: 뭘 지운다는 거예요? 제가 당신 컴퓨터에서 쓰고, 당신이 검토하고, 팀장님이 승인했잖아요. 파일은 글자뿐이라고 생각했는데 말투를 보니 안에 더 들어 있나 보네요.
 
 018. TADEU: Tem, e muito. Nome do autor, nome da máquina, histórico de revisões, comentário que você apagou mas que ficou escondido, até a miniatura da primeira página. Quem abre o arquivo com a ferramenta certa lê a nossa vida inteira ali.
      타데우: 많이 있어요. 작성자 이름, 컴퓨터 이름, 수정 이력, 지웠지만 숨은 채 남은 주석, 첫 페이지 미리보기 이미지까지요. 제대로 된 도구로 파일을 열면 우리 사정이 거기 다 읽혀요.
 
 019. KAIO: Caraca, então um memorando falso podia entregar o verdadeiro autor dele. Isso seria um golpe de mestre às avessas: a gente montar a isca e, de brinde, assinar o nosso nome no anzol.
-     카이우: 와, 그럼 가짜 메모가 진짜 작성자를 알려 줄 수도 있었네요. 거꾸로 된 명작이죠, 우리가 미끼를 만들면서 덤으로 낚싯바늘에 우리 이름을 새기는 셈이니까.
+     카이우: 와, 그럼 가짜 메모가 진짜 작성자를 알려 줄 수도 있었네요. 거꾸로 된 묘수죠, 우리가 미끼를 만들면서 덤으로 낚싯바늘에 우리 이름을 새기는 셈이니까.
 
-020. TADEU: Já aconteceu com gente muito mais experiente do que a gente, mermão. Por isso o primeiro passo é limpar o documento: eu copio só o texto puro para um arquivo novo, em uma máquina que nunca entrou na rede da Agência.
+020. TADEU: Já aconteceu com gente muito mais experiente do que a gente, rapaz. Por isso o primeiro passo é limpar o documento: eu copio só o texto puro para um arquivo novo, em uma máquina que nunca entrou na rede da Agência.
      타데우: 우리보다 훨씬 경험 많은 사람들에게도 이미 일어난 일이에요, 친구. 그래서 첫 단계는 문서를 세탁하는 거예요. 기관 네트워크에 한 번도 들어간 적 없는 컴퓨터에서 순수한 글자만 새 파일로 옮겨요.
 
 021. KAIO: E o arquivo velho? Se ele continuar no disco, alguém com tempo e paciência recupera tudo, mesmo que a gente tenha mandado para a lixeira. Lixeira é só uma gaveta com nome bonito.
@@ -100,9 +100,9 @@
      카이우: 이해돼요. 그리고 일부러 남기는 건 뭐예요? 계획에 장소가 다른 세 버전이 있는 걸로 기억하는데, 세탁하다가 차이까지 지우면 우리 함정을 우리가 망치잖아요.
 
 024. TADEU: Aí é que está a graça. Para o grupo Alfa, o ponto é a Marina Ponta Azul; para o Beta, o Iate Clube Sol Nascente; para o Gama, o Cais da Ilha. Essa diferença é a única coisa que a Helena decidiu, e é a única que fica.
-     타데우: 바로 거기가 묘미예요. 알파 그룹은 폰타 아줄 마리나, 베타 그룹은 솔 나센치 요트 클럽, 감마 그룹은 일랴 부두예요. 이 차이는 엘레나 상관님이 정한 유일한 것이고 유일하게 남는 거예요.
+     타데우: 바로 거기가 묘미예요. 알파 그룹은 폰타 아줄 마리나, 베타 그룹은 솔 나센치 요트 클럽, 감마 그룹은 일랴 부두예요. 이 차이는 엘레나 팀장님이 정한 유일한 것이고 유일하게 남는 거예요.
 
-025. KAIO: Então o meu trabalho é garantir que o resto esteja limpo como pé de sala de operação, e o seu trabalho é conferir que a diferença continue lá. Nenhuma outra impressão digital, nem a minha.
+025. KAIO: Então o meu trabalho é garantir que o resto esteja limpo como chão de sala de cirurgia, e o seu trabalho é conferir que a diferença continue lá. Nenhuma outra impressão digital, nem a minha.
      카이우: 그럼 제 일은 나머지가 수술실 바닥처럼 깨끗하도록 하는 거고, 당신 일은 그 차이가 남아 있는지 확인하는 거네요. 다른 지문은 하나도 없게요, 제 것도요.
 
 026. TADEU: Isso. E tem um último cuidado, o que eu chamo de sombra: a impressora. Eu imprimo sem deixar rastro, em uma máquina que não guarda fila de impressão, e depois mando limpar a memória dela. Fila de impressão é o diário secreto de qualquer escritório.
@@ -200,7 +200,7 @@
 056. ORESTES: Fez bem em parar. Era um teste, meu filho, desses que a vida inteira me ensinou a fazer: quem entrega um segredo ao melhor amigo tem sempre mais um para entregar depois.
      오레스치스: 잘 멈췄다. 시험이었어, 얘야. 평생 배운 방식으로 해 본 거지. 가장 친한 친구에게 비밀을 넘기는 사람은 나중에 또 하나를 넘기게 마련이거든.
 
-057. KAIO: Caraca, Orestes, você resolveu jogar verde para colher maduro e eu quase caí direitinho. Cada vez que eu acho que aprendi tudo, o senhor me ensina uma coisa nova com o café na mão.
+057. KAIO: Caraca, Orestes, o senhor resolveu jogar verde para colher maduro e eu quase caí direitinho. Cada vez que eu acho que aprendi tudo, o senhor me ensina uma coisa nova com o café na mão.
      카이우: 세상에, 오레스치스, 떠보려고 미끼를 던지셨네요. 하마터면 제대로 걸릴 뻔했어요. 다 배웠다고 생각할 때마다 선배님이 커피 한 잔 들고 새로운 걸 가르쳐 주십니다.
 
 058. ORESTES: Gato escaldado tem medo de água fria, e eu já fui escaldado várias vezes, por isso eu aprendi a ficar com o pé atrás até com a minha própria sombra. Você também vai aprender, mas devagar.
@@ -281,13 +281,13 @@
      카이우: 정말 아름답네요, 엄마. 한 조각도 못 먹었지만 케이크 좋았다고 전해 주세요.
 
 083. NEIDE: Eu guardei um pedaço no congelador para a sua próxima visita. Falando em visita, quando você vem? O Azulão joga domingo contra o Vila Nova, e o seu pai, que Deus o tenha, nunca perdeu um jogo desses.
-     네이지: 다음에 올 때 먹으라고 냉동실에 한 조각 넣어 놨다. 방문 얘기가 나왔으니 말인데 언제 오니? 일요일에 아주랑이 빌라 노바랑 경기하는데, 네 아버지는 (하느님이 돌봐 주시길) 이런 경기를 한 번도 놓치지 않았지.
+     네이지: 다음에 올 때 먹으라고 냉동실에 한 조각 넣어 놨다. 방문 얘기가 나왔으니 말인데 언제 오니? 일요일에 아줄랑이 빌라 노바랑 경기하는데, 네 아버지는 (하느님이 돌봐 주시길) 이런 경기를 한 번도 놓치지 않았지.
 
 084. KAIO: Domingo eu não consigo, mãe, mas vou ver o jogo na TV com o Ícaro. Ele torce para o time rival, o que torna tudo mais divertido e mais barulhento.
      카이우: 일요일엔 못 가요, 엄마. 하지만 이카루랑 TV로 볼 거예요. 걔는 라이벌 팀을 응원해서 더 재밌고 더 시끄러워요.
 
 085. NEIDE: Aquele menino tem coração bom, mas não entende nada de futebol. Domingo passado, o Azulão perdeu de dois a um, e o juiz roubou, filho, roubou na cara de todo mundo.
-     네이지: 그 애는 마음은 착한데 축구는 하나도 모른다. 지난 일요일에 아주랑이 2대 1로 졌는데 심판이 도둑질했어, 얘야, 모두가 보는 앞에서 대놓고.
+     네이지: 그 애는 마음은 착한데 축구는 하나도 모른다. 지난 일요일에 아줄랑이 2대 1로 졌는데 심판이 도둑질했어, 얘야, 모두가 보는 앞에서 대놓고.
 
 086. KAIO: Mãe, o gol que o juiz anulou estava impedido, eu vi três vezes. Não adianta torcer com o coração e esquecer da regra, a senhora mesma me ensinou isso.
      카이우: 엄마, 심판이 취소한 골은 오프사이드였어요. 세 번 돌려 봤어요. 마음으로만 응원하고 규칙을 잊으면 안 돼요. 엄마가 직접 가르쳐 주신 거잖아요.
@@ -305,7 +305,7 @@
      카이우: 안전해요, 엄마, 정말로요. 제 일은 서류, 회의, 맛없는 커피고, 제일 걱정되는 건 금요일 보고서예요.
 
 091. NEIDE: Assim eu fico mais tranquila. Agora vai dormir, que amanhã eu acendo uma vela por você na capela. E come uma fruta, ouviu?
-     네이지: 그러면 마음이 한결 놓인다. 이제 자라, 내일 성당 경당에서 널 위해 초를 켜 놓으마. 그리고 과일도 먹어라, 알았지?
+     네이지: 그러면 마음이 한결 놓인다. 이제 자라, 내일 경당에서 널 위해 초를 켜 놓으마. 그리고 과일도 먹어라, 알았지?
 
 092. KAIO: Pode deixar, mãe. Beijo grande, e fala para a Dona Cleuza que o seu filho manda um abraço.
      카이우: 알겠어요, 엄마. 큰 뽀뽀 보내요. 클레우자 아주머니께 아들이 안부 전한다고 말씀해 주세요.
@@ -323,8 +323,8 @@
 096. KAIO: Estudando o latim? Como assim, o documento não parecia verdadeiro?
      카이우: 라틴어를 연구해서? 무슨 뜻이야, 문서가 진짜처럼 보이지 않았어?
 
-097. LUÍZA: Parecia, mas a língua dele era de uns quatrocentos anos depois da época em que dizia ter sido escrito. Era um detalhe pequeno, sem tirar nem pôr, igual a uma assinatura numa carta que ninguém notou durante séculos.
-     루이자: 보였지. 하지만 문서에 쓰인 언어가 작성했다고 주장한 시기보다 사백 년쯤 뒤의 것이었어. 하나도 더하거나 빼지 않은 작은 디테일이었고 몇 세기 동안 아무도 눈치 못 챈 편지 속 서명 같은 거야.
+097. LUÍZA: Parecia, mas a língua dele era de uns quatrocentos anos depois da época em que dizia ter sido escrito. Era um detalhe pequeno, igual a uma assinatura numa carta que ninguém notou durante séculos.
+     루이자: 보였지. 하지만 문서에 쓰인 언어가 작성했다고 주장한 시기보다 사백 년쯤 뒤의 것이었어. 작은 디테일이었고 몇 세기 동안 아무도 눈치 못 챈 편지 속 서명 같은 거야.
 
 098. KAIO: Que história boa. Um detalhe pequeno derruba um documento inteiro, e todo mundo achava que era bonito demais para ser mentira.
      카이우: 정말 좋은 이야기네. 작은 디테일 하나가 문서 전체를 무너뜨렸고 다들 거짓말이라기엔 너무 멀쩡해 보인다고 생각했던 거네.
@@ -339,7 +339,7 @@
      루이자: 벌써 잊었어. 나는 교사라서 서른 살 때부터 필요 없는 건 잊어 왔어. 그리고 이카루가 전화했는데, 일요일에 바비큐 하자고 우리 부른 거 알아?
 
 102. KAIO: Ele me falou, sim. O cara acha que vai me ganhar na brincadeira do jogo, porque o time dele está em primeiro lugar, e o Azulão está na lanterna.
-     카이우: 나한테도 말했어. 그 친구는 자기 팀이 1위고 아주랑이 꼴찌라서 내기에서 날 이길 줄 알아.
+     카이우: 나한테도 말했어. 그 친구는 자기 팀이 1위고 아줄랑이 꼴찌라서 내기에서 날 이길 줄 알아.
 
 103. LUÍZA: Ele é seu cunhado e seu melhor adversário. Mas não deixa o futebol estragar a nossa noite, tá? Hoje você fica aqui comigo, inteiro, sem trazer o trabalho para a mesa.
      루이자: 처남이면서 최고의 적수지. 하지만 축구가 오늘 밤을 망치게 두진 마, 알았지? 오늘은 일 없이 온전히 나랑 같이 있어.
@@ -351,11 +351,11 @@
      루이자: 그런 걸 느낀다는 건 양심이 있다는 거야, 여보. 다만 의심이 습관이 되지 않게 조심해. 용량에 따라 약도 되고 독도 되니까.
 
 ### 장면 8 — 금요일 밤 11시 15분, 기술실 (타데우가 추적기 경보를 확인하고 카이우가 현장에서 분석한다)
-106. TADEU: Kaio, acorda! O trem apitou. O rastreador do memorando mandou um aviso às vinte e três e dez, de um endereço fora da rede da agência.
+106. TADEU: Kaio, acorda! O negócio apitou. O rastreador do memorando mandou um aviso às vinte e três e dez, de um endereço fora da rede da agência.
      타데우: 카이우, 일어나! 신호가 울렸어. 메모의 추적기가 23시 10분에 기관 망 밖의 주소에서 경보를 보냈어.
 
 107. KAIO: Demorou a cair a ficha, eu estava quase dormindo na cadeira, mas agora estou mais acordado do que nunca. Qual dos três arquivos foi aberto, Tadeu?
-     카이우: 상황 파악이 늦었어. 의자에서 거의 졸고 있었는데 이제 그 어느 때보다 말짱하다. 세 파일 중 어느 게 열렸어, 타데우?
+     카이우: 상황 파악이 늦었어. 의자에서 거의 졸고 있었는데 이제 그 어느 때보다 말짱해. 세 파일 중 어느 게 열렸어, 타데우?
 
 108. TADEU: O da versão Beta, com o Iate Clube Sol Nascente. Eu verifiquei a marca invisível duas vezes, e não tem erro: o espaço depois do ponto bate sem tirar nem pôr com a cópia da pasta Beta.
      타데우: 베타 버전, 솔 나센치 요트클럽이야. 보이지 않는 표식을 두 번 확인했는데 틀림없어. 마침표 뒤 공백이 베타 폴더 사본과 하나도 안 틀리고 일치해.
@@ -395,7 +395,7 @@
 
 ### 장면 9 — 토요일 새벽 1시, 4층 복도 (파우스투가 예정보다 일찍 나타나 함정에 대해 따진다)
 120. FAUSTO: Boa noite, senhores. Ou bom dia, a depender da sua filosofia de sono. Eu sou o doutor Fausto Brandão, da Corregedoria, e cheguei uma semana antes do previsto, porque vi um alerta que eu não deveria ter visto.
-     파우스투: 안녕하십니까, 여러분. 수면 철학에 따라 좋은 아침이라 해도 좋겠군요. 감찰부의 파우스투 브란당 박사입니다. 보지 말았어야 할 경보를 봐서 예정보다 일주일 먼저 왔습니다.
+     파우스투: 안녕하십니까, 여러분. 수면 철학에 따라 좋은 아침이라 해도 좋겠군요. 감찰실의 파우스투 브랑덩 박사입니다. 보지 말았어야 할 경보를 봐서 예정보다 일주일 먼저 왔습니다.
 
 121. KAIO: Doutor Fausto, a gente não esperava o senhor a esta hora. Posso saber que alerta foi esse?
      카이우: 파우스투 박사님, 이 시간에 오실 줄 몰랐습니다. 어떤 경보였는지 여쭤봐도 되겠습니까?
@@ -407,7 +407,7 @@
      타데우: 박사님, 정중히 말씀드리지만 이건 엘레나 박사님이 승인한 내부 보안 작전이고, 지휘부를 거치지 않고 보시면 안 되는 것입니다.
 
 124. FAUSTO: Eu sou a chefia desse tipo de coisa, meu jovem. Durante o período da apuração, qualquer teste de lealdade nesta casa passa por mim, e uma armadilha com três versões, sem aviso à Corregedoria, é o tipo de coisa que me deixa com a pulga atrás da orelha.
-     파우스투: 이런 종류의 일에서는 내가 지휘부요, 젊은이. 조사 기간 동안 이 기관의 모든 충성 시험은 내 소관이고, 감찰부에 알리지 않은 세 가지 버전 함정은 나를 찜찜하게 만드는 종류의 일입니다.
+     파우스투: 이런 종류의 일에서는 내가 지휘부요, 젊은이. 조사 기간 동안 이 기관의 모든 충성 시험은 내 소관이고, 감찰실에 알리지 않은 세 가지 버전 함정은 나를 찜찜하게 만드는 종류의 일입니다.
 
 125. KAIO: Doutor, foi decisão minha e do Tadeu. A doutora Helena apenas deu o aval, e o senhor pode registrar isso na ata.
      카이우: 박사님, 저와 타데우의 결정이었습니다. 엘레나 박사님은 승인만 하셨고, 회의록에 그렇게 적으셔도 됩니다.
@@ -425,7 +425,7 @@
      타데우: 아이고, 그 전에 우리 잠은 자게 해 주실 거죠? 카나리아도 이렇게는 안 자요.
 
 130. FAUSTO: Eu mesmo não durmo bem desde que aceitei este cargo, rapaz. Mas durma, sim, porque a segunda-feira vai ser longa, e eu prefiro entrevistar pessoas descansadas, que cometem menos erros e se explicam melhor.
-     파우스투: 나도 이 직책을 맡은 뒤로 잘 못 자요, 젊은이. 그래도 주무세요. 월요일은 길 테고 쉰 사람들이 실수도 적고 설명도 잘하니 쉰 사람을 면담하는 게 낫습니다.
+     파우스투: 나도 이 직책을 맡은 뒤로 잘 못 자요, 젊은이. 그래도 주무세요. 월요일은 길 테고, 실수가 적고 설명도 잘하는 충분히 쉰 사람을 면담하는 편이 낫습니다.
 
 131. KAIO: Doutor, uma última pergunta: o senhor acha que alguém desta equipe é culpado, ou quer que eu pense isso?
      카이우: 박사님, 마지막 질문입니다. 이 팀의 누군가가 유죄라고 보십니까, 아니면 제가 그렇게 생각하길 바라십니까?

@@ -34,12 +34,12 @@
      카이우: 타데우, 이 더위 뭐예요? 비행기 계단을 내려오는데 누가 뜨거운 수건을 얼굴에 던진 것 같았어요. 상루이스도 더웠지만 여기는 공기에 무게가 있는 것 같아요.
 
 003. TADEU: É umidade, meu irmão. Aqui o suor nunca seca, ele só muda de lugar. Eu cheguei ontem à noite e já troquei de camisa três vezes, e o pior é que nem estou carregando nada pesado.
-     타데우: 습도예요, 형. 여기선 땀이 마르지 않고 자리만 옮겨요. 어제 밤에 도착했는데 벌써 셔츠를 세 번 갈아입었어요. 무거운 걸 든 것도 아닌데요.
+     타데우: 습도예요, 형. 여기선 땀이 마르지 않고 자리만 옮겨요. 어젯밤에 도착했는데 벌써 셔츠를 세 번 갈아입었어요. 무거운 걸 든 것도 아닌데요.
 
 004. VERA: Eu sou de São Luís e achava que conhecia calor, mas Manaus tem outro nível. Tadeu, a Helena disse que você ia pra São Luís na quinta. O que mudou?
      베라: 저는 상루이스 사람이라 더위를 안다고 생각했는데 마나우스는 차원이 달라요. 타데우, 엘레나 팀장님이 목요일에 상루이스로 간다고 하셨잖아요. 뭐가 바뀌었어요?
 
-005. TADEU: Mudou o seguinte: o gerente do banco, o tal Cássio, pediu uma conversa pra doutora Marlene faz duas semanas, e agora a doutora quer que a gente chegue nele antes do pessoal do Anselmo. Então a dona Helena me mandou direto pra cá, com a mala toda de equipamento.
+005. TADEU: Mudou o seguinte: o gerente do banco, o tal Cássio, pediu uma conversa à doutora Marlene há duas semanas, e agora a doutora quer que a gente chegue nele antes do pessoal do Anselmo. Então a dona Helena me mandou direto pra cá, com a mala toda de equipamento.
      타데우: 이렇게 바뀌었어요. 은행 지점장 카시우가 2주 전에 마를레니 검사에게 대화를 요청했는데, 이제 검사님은 안셀무 쪽 사람들보다 먼저 우리가 그에게 닿길 원해요. 그래서 엘레나 팀장님이 장비 가방을 통째로 들려 저를 곧장 여기로 보냈어요.
 
 006. KAIO: Faz sentido. E o jantar de sexta no clube de iatismo? O Anselmo me ligou ontem à noite e eu ainda não respondi.
@@ -63,7 +63,7 @@
 012. KAIO: Então eu vou pedir uma cuia e rir, mesmo que me custe a dignidade. Mas antes, vamos pro hotel guardar as malas, porque eu não quero andar por aí com os papéis do caso nessa mochila.
      카이우: 그럼 한 그릇 시키고 웃을게요. 품위를 잃더라도요. 하지만 먼저 호텔에 가서 짐을 두죠. 사건 서류를 이 배낭에 넣고 돌아다니고 싶지 않아요.
 
-013. TADEU: Já reservei três quartos no mesmo andar, com paga em dinheiro. A recepcionista é muito gente boa, mas fala pelos cotovelos, então a gente evita dar informação demais pra ela.
+013. TADEU: Já reservei três quartos no mesmo andar, com pagamento em dinheiro. A recepcionista é muito gente boa, mas fala pelos cotovelos, então a gente evita dar informação demais pra ela.
      타데우: 같은 층에 방 세 개를 현금으로 예약해 놨어요. 접수 직원은 아주 좋은 사람인데 쉬지 않고 떠들어서 정보를 너무 많이 주지 않는 게 좋아요.
 
 014. VERA: Falar pelos cotovelos é doença endêmica no Brasil, Tadeu. Eu mesma sofro um pouco disso, só que eu falo de números, então ninguém se interessa.
@@ -104,7 +104,7 @@
      카이우: 이점은 두 가지예요. 문장이 가로채여도 읽을 게 없고, 카시우가 잡혀도 우리 팀 누구의 이름도 몰라요. 각자 자기 가지에만 있고 아무도 나무 전체를 알지 못해요.
 
 026. TADEU: Perfeito, você devia dar aula. A doutora Marlene indicou uma senhora que trabalhou com o Cássio dez anos atrás, a dona Lourdes. Ela vende bolo na praça perto da agência e é a pessoa em quem ele mais confia.
-     타데우: 완벽해요, 형이 수업을 해야겠어요. 마를레니 검사님이 십 년 전 카시우와 함께 일한 루르지스 부인을 추천했어요. 지점 근처 광장에서 케이크를 팔고, 그가 가장 믿는 사람이에요.
+     타데우: 완벽해요, 카이우가 수업을 해야겠어요. 마를레니 검사님이 십 년 전 카시우와 함께 일한 루르지스 부인을 추천했어요. 지점 근처 광장에서 케이크를 팔고, 그가 가장 믿는 사람이에요.
 
 027. VERA: E ela concordou em ajudar? Eu fico com o pé atrás de qualquer pessoa que aceita um favor perigoso sem perguntar nada.
      베라: 그녀가 돕겠다고 했어요? 아무것도 묻지 않고 위험한 부탁을 받아들이는 사람은 저는 의심부터 들어요.
@@ -146,8 +146,8 @@
 039. KAIO: Entendido, doutora. Nenhuma promessa, só escuta, e depois a gente conduz ele pra sua sala. Eu agradeço o apoio.
      카이우: 알겠습니다, 검사님. 약속은 없고 듣기만 하고, 그다음에 그를 검사님 사무실로 모십니다. 지원 감사합니다.
 
-040. MARLENE: E um último aviso: eu soube hoje cedo que a Petrosul contratou um escritório de advocacia de Brasília. Quando o alvo contrata advogado caro, é porque percebeu que está na mira. Andem de olho vivo.
-     마를레니: 마지막 경고입니다. 오늘 아침에 페트로술이 브라질리아의 로펌을 선임했다는 걸 알았어요. 표적이 비싼 변호사를 쓰는 건 자신이 조준되고 있다는 걸 알아챘기 때문이죠. 눈을 크게 뜨고 다니세요.
+040. MARLENE: E um último aviso: eu soube hoje cedo que a Petroserv contratou um escritório de advocacia de Brasília. Quando o alvo contrata advogado caro, é porque percebeu que está na mira. Andem de olho vivo.
+     마를레니: 마지막 경고입니다. 오늘 아침에 페트로세르브이 브라질리아의 로펌을 선임했다는 걸 알았어요. 표적이 비싼 변호사를 쓰는 건 자신이 조준되고 있다는 걸 알아챘기 때문이죠. 눈을 크게 뜨고 다니세요.
 
 041. KAIO: Anotado. Obrigado, doutora, e até breve.
      카이우: 메모했습니다. 감사합니다, 검사님, 곧 뵙겠습니다.
@@ -194,7 +194,7 @@
 
 ### 장면 5 — 같은 날 오후 7시, 식당 (타데우와 카이우의 저녁, 축구와 신앙)
 055. TADEU: Eu aposto que você nunca imaginou que ia jantar com um pernambucano num restaurante amazonense, falando de bolo de macaxeira como quem fala de dinheiro público.
-     타데우: 형이 페르남부쿠 사람과 아마조나스 식당에서 마니옥 케이크 얘기를 공금 이야기처럼 하며 저녁을 먹을 거라곤 상상도 못 했을 거예요.
+     타데우: 카이우가 페르남부쿠 사람과 아마조나스 식당에서 마니옥 케이크 얘기를 공금 이야기처럼 하며 저녁을 먹을 거라곤 상상도 못 했을 거예요.
 
 056. KAIO: Nem eu. Mas agora a gente tem um bom plano e eu estou com fome de novo. Pede o pirarucu, que a doutora Vera disse que é o melhor peixe que ela já comeu na vida, até melhor que o do Maranhão.
      카이우: 저도요. 하지만 이제 좋은 계획이 있고 또 배고파요. 피라루쿠를 시켜요. 베라 박사님이 평생 먹은 최고의 생선이라고, 마라냥 것보다도 낫다고 했어요.
@@ -212,10 +212,10 @@
      카이우: 하느님이 헤시피 아틀레치쿠를 응원한다는 거예요? 우리 어머니가 경악하실 거예요. 하느님은 치주카가 앞서 있을 때만 축구를 보신다고 하시거든요.
 
 061. TADEU: Hahaha, a sua mãe e a minha deviam fazer um podcast de fé e futebol. Elas têm a mesma lógica: quando o time ganha, é bênção, e quando perde, é provação.
-     타데우: 하하하, 형네 어머니랑 우리 어머니가 신앙과 축구 팟캐스트를 해야겠어요. 논리가 똑같아요. 팀이 이기면 축복이고 지면 시련이에요.
+     타데우: 하하하, 카이우네 어머니랑 우리 어머니가 신앙과 축구 팟캐스트를 해야겠어요. 논리가 똑같아요. 팀이 이기면 축복이고 지면 시련이에요.
 
 062. KAIO: A diferença é que a minha tem uma vizinha evangélica que diz que o resultado já estava escrito, e as duas discutem se Deus é torcedor ou árbitro. Sempre termina em bolo de fubá.
-     카이우: 차이는 우리 어머니에겐 결과는 이미 정해져 있었다고 하는 개신교 이웃이 있다는 거예요. 두 분은 하느님이 응원단인지 심판인지 토론하고 항상 옥수수 케이크로 끝나요.
+     카이우: 차이는, 우리 어머니에겐 결과가 이미 정해져 있었다고 하는 개신교 이웃이 있다는 거예요. 두 분은 하느님이 응원단인지 심판인지 토론하고 항상 옥수수 케이크로 끝나요.
 
 063. TADEU: Isso é a coisa mais brasileira que eu já ouvi. Deus de arbitragem e bolo de fubá, tudo em harmonia. Se isso um dia virar política pública, eu voto.
      타데우: 제가 들은 가장 브라질다운 이야기예요. 심판 하느님과 옥수수 케이크가 조화를 이루죠. 이게 정책이 되면 투표할래요.
@@ -237,12 +237,12 @@
 
 ### 장면 6 — 같은 날 밤 9시, 식당 주차장과 호텔 로비 (미행 확인과 추적기)
 069. TADEU: Kaio, a gente sai pela porta lateral, devagar, e na rua eu finjo que estou amarrando o sapato. Se os dois da mesa do canto saírem em seguida, a gente já sabe.
-     타데우: 형, 옆문으로 천천히 나가요. 길에서 제가 구두끈을 묶는 척할게요. 구석 테이블 두 사람이 곧바로 나오면 답이 나와요.
+     타데우: 카이우, 옆문으로 천천히 나가요. 길에서 제가 구두끈을 묶는 척할게요. 구석 테이블 두 사람이 곧바로 나오면 답이 나와요.
 
 070. KAIO: Fechado. Eu vou fingir que estou olhando o celular de trabalho, que é o tipo de coisa que todo mundo faz na rua e não chama atenção.
      카이우: 알겠어요. 업무용 휴대폰을 보는 척할게요. 길에서 누구나 하는 일이라 눈에 띄지 않으니까요.
 
-071. TADEU: Pronto, estou amarrando. Aí, olha para a vitrine da loja de sapatos à sua direita, que reflete a porta do restaurante. Os dois estão saindo agora, e o mais alto está tirando o paletó, apesar de estar quarenta graus.
+071. TADEU: Pronto, estou amarrando. Aí, olha para a vitrine da loja de sapatos à sua direita, que reflete a porta do restaurante. Os dois estão saindo agora, e o mais alto está tirando o paletó, apesar de fazer quarenta graus.
      타데우: 묶는 중이에요. 오른쪽 신발 가게 진열창을 봐요, 식당 문이 비쳐 보여요. 두 사람이 지금 나오고 있고 키 큰 남자가 기온이 40도인데도 재킷을 벗고 있어요.
 
 072. KAIO: Estou vendo. Eles não estão olhando pra nós, estão olhando pro lado oposto, o que é suspeito, porque ninguém sai de um restaurante sem olhar pra rua dos dois lados.
@@ -261,22 +261,22 @@
      카이우: 두 번 뒤를 봤는데 아무도 없어요. 두 사람은 약국에 들어오지 않고 길 건너에서 물 장수와 이야기하고 있어요.
 
 077. TADEU: Então ou eram turistas curiosos ou eram amadores. Mas amador ainda assim pode deixar um rastro. Kaio, antes de a gente voltar pro hotel, eu quero passar o detector de rastreadores no seu carro e nas suas malas.
-     타데우: 그럼 호기심 많은 관광객이거나 아마추어예요. 아마추어도 흔적은 남길 수 있어요. 형, 호텔에 돌아가기 전에 형의 차와 가방에 추적기 탐지기를 돌려 볼게요.
+     타데우: 그럼 호기심 많은 관광객이거나 아마추어예요. 아마추어도 흔적은 남길 수 있어요. 카이우, 호텔에 돌아가기 전에 카이우의 차와 가방에 추적기 탐지기를 돌려 볼게요.
 
 078. KAIO: Eu pensei nisso agora mesmo. Passa o aparelho primeiro na minha mochila, depois no carro, e depois na mala da doutora Vera quando ela descer.
      카이우: 저도 방금 그 생각 했어요. 먼저 제 배낭에, 그다음 차에, 그리고 베라 박사님이 내려오면 박사님 가방에 돌려요.
 
 079. TADEU: Oxente, olha isso. O aparelho apitou na mala da doutora. Tem um rastreador do tamanho de uma moeda grudado embaixo da alça, com ímã.
-     타데우: 이런, 이것 보세요. 박사님 가방에서 탐지기가 울렸어요. 손잡이 아래에 자석으로 붙은 동전만 한 추적기가 있어요.
+     타데우: 이런, 이것 봐요. 박사님 가방에서 탐지기가 울렸어요. 손잡이 아래에 자석으로 붙은 동전만 한 추적기가 있어요.
 
 080. VERA: Meu Deus. Eu carreguei essa mala desde São Luís. Então eles sabem onde eu dormi, onde eu almocei, e por quanto tempo fiquei no porto. Eu me sinto uma tonta.
      베라: 세상에. 상루이스부터 이 가방을 들고 다녔어요. 그럼 그들은 제가 어디서 자고 어디서 점심을 먹고 항구에 얼마나 있었는지 알겠네요. 바보가 된 기분이에요.
 
 081. KAIO: Doutora, a senhora não é tonta, é contadora e não espiã. Ninguém espera que a senhora verifique alça de mala. O que importa é que a gente achou agora, antes que a gente chegasse no Cássio.
-     카이우: 박사님은 바보가 아니라 회계사지 스파이가 아니에요. 아무도 가방 손잡이를 검사하길 기대하지 않아요. 중요한 건 카시우에게 가기 전에 지금 발견했다는 거예요.
+     카이우: 박사님은 바보가 아니라 회계사지 스파이가 아니니까요. 아무도 가방 손잡이를 검사하길 기대하지 않아요. 중요한 건 카시우에게 가기 전에 지금 발견했다는 거예요.
 
 082. TADEU: Eu proponho deixar o rastreador onde está, mas colocar a mala num quarto vazio, de forma que eles pensem que a doutora está parada num lugar. Isso nos dá umas doze horas de vantagem.
-     타데우: 추적기는 그대로 두고 가방을 빈 방에 두자는 제안이에요. 박사님이 한곳에 머무는 걸로 생각하게요. 그러면 열두 시간쯤 이득이에요.
+     타데우: 추적기는 그대로 두고 가방을 빈 방에 두자는 제안이에요. 박사님이 한곳에 머무는 걸로 생각하게요. 그러면 열두 시간쯤 벌어요.
 
 083. VERA: Eu aceito, mas quero uma mala nova. Essa já está queimada, e eu não consigo mais olhar pra ela sem sentir que alguém está espiando dentro da minha roupa.
      베라: 동의해요. 하지만 새 가방을 갖고 싶어요. 이건 이미 쓸 수 없고 누가 내 옷 속을 훔쳐보는 느낌 없이는 쳐다볼 수 없어요.
@@ -298,7 +298,7 @@
      루이자: 이카루가 바로 옆에서 전화기를 가로채려고 해. 책장은 기다릴 수 있지만 다음 일요일 경기는 안 된다고 하네. 바꿔 줄까, 아니면 방해만 하는 걸까?
 
 089. ÍCARO: E aí, cunhado! Escuta, no domingo o jogo é às quatro, então eu levo o carvão e você traz a carne, tá? Minha irmã diz que sua mãe te mandou uma receita de farofa, e eu quero provar antes da final.
-     이카루: 어이, 매형! 일요일 경기는 4시니까 제가 숯을 가져오고 형은 고기를 가져오세요, 알겠죠? 누나 말로는 어머님이 파로파 레시피를 보내셨다던데, 결승 전에 먹어 보고 싶어요.
+     이카루: 어이, 매형! 일요일 경기는 4시니까 제가 숯을 가져오고 매형은 고기를 가져오세요, 알겠죠? 누나 말로는 어머님이 파로파 레시피를 보내셨다던데, 결승 전에 먹어 보고 싶어요.
 
 090. KAIO: Fechado, Ícaro. Mas eu só chego no sábado à noite, então se a carne atrasar a culpa é do voo. Me passa a Luíza de novo.
      카이우: 알겠어요, 이카루. 하지만 토요일 밤에야 도착하니 고기가 늦으면 항공편 탓이에요. 루이자 바꿔 줘요.
@@ -313,11 +313,11 @@
      루이자: 자기는 늘 "일주일"이라고 하는데 한 번도 일주일인 적이 없어. 그래도 믿어. 잘 먹고 자고 내일 아침에 어떤 기기든 전화해.
 
 094. KAIO: Prometo. Um beijo, amor. Dá um abraço no Ícaro por mim e diz pra ele que a carne vai ser boa.
-     카이우: 약속할게. 뽀뽀 보내, 내 사랑. 이카루한테 안아 주고, 고기는 좋을 거라고 전해 줘.
+     카이우: 약속할게. 뽀뽀 보내, 내 사랑. 이카루 꼭 안아 주고, 고기는 좋을 거라고 전해 줘.
 
 ### 장면 8 — 다음 날 오전 9시, 호텔 방 (서점 메모와 카시우의 답)
 095. TADEU: Kaio, a dona Lourdes cumpriu. Eu passei na livraria às oito e achei o bilhete debaixo do livro de capa azul, escrito a lápis, bem pequeno. Quer ler em voz alta ou prefere ler você mesmo?
-     타데우: 형, 루르지스 부인이 해냈어요. 8시에 서점에 들렀더니 파란 표지 책 밑에 연필로 작게 쓴 메모가 있었어요. 소리 내서 읽어 줄까요, 직접 읽을래요?
+     타데우: 카이우, 루르지스 부인이 해냈어요. 8시에 서점에 들렀더니 파란 표지 책 밑에 연필로 작게 쓴 메모가 있었어요. 소리 내서 읽어 줄까요, 직접 읽을래요?
 
 096. KAIO: Lê você, que a minha letra de médico não ajuda a decifrar a dos outros. Mas antes, olha se o bilhete não tem nada escondido, tipo um segundo papel colado.
      카이우: 읽어 줘요. 제 악필이 남의 글씨 해독에 도움이 안 돼서요. 그전에 숨겨진 게 없는지, 두 번째 종이가 붙어 있진 않은지 봐요.
@@ -325,7 +325,7 @@
 097. TADEU: Limpo. Aí vai: "O bolo ficou ótimo, mas ainda está quente. O vizinho quer experimentar amanhã às seis da tarde, no mercado, no banco de madeira em frente à barraca de peixe. Vai de camisa branca, não de azul."
      타데우: 깨끗해요. 읽을게요. "케이크가 아주 좋지만 아직 뜨거워요. 이웃은 내일 오후 6시 시장 생선 가판대 앞 나무 의자에서 맛보고 싶어 해요. 흰 셔츠를 입고 오세요, 파란 셔츠는 안 돼요."
 
-098. KAIO: Camisa branca, não azul. Isso é muito específico, e me parece que o Cássio sabe do homem de camisa azul que foi na pousada da dona Raimunda.
+098. KAIO: Camisa branca, não azul. Isso é muito específico, e me parece que o Cássio sabe do homem de camisa azul que foi à pousada da dona Raimunda.
      카이우: 파란 셔츠 말고 흰 셔츠. 아주 구체적이네요. 카시우가 하이문다 부인 하숙집에 간 파란 셔츠 남자에 대해 아는 것 같아요.
 
 099. VERA: Então o Cássio conhece o homem de camisa azul. Isso quer dizer que ele já esteve na mesma sala com ele, e provavelmente com o Anselmo. Ele é ao mesmo tempo ameaça e testemunha.
@@ -368,8 +368,8 @@
 111. KAIO: O homem de camisa azul de novo. Ele se identificou? Mostrou algum documento?
      카이우: 또 파란 셔츠 남자군요. 신분을 밝혔나요? 문서를 보여 줬어요?
 
-112. CÁSSIO: Disse que era "assessor de compliance" da Petrosul e mostrou um cartão com nome falso, eu tenho certeza, porque o papel era barato demais. Ele sorriu o tempo todo e falou baixo. Quando foi embora, deixou a mão no balcão durante uns segundos, como se quisesse que eu visse o anel dele.
-     카시우: 페트로술의 "준법 감시 보좌관"이라며 명함을 보여 줬는데, 종이가 너무 싸서 가짜 이름이 확실해요. 내내 웃으며 낮게 말했어요. 떠날 때 몇 초 동안 카운터에 손을 올려 두어 반지를 보라는 듯했어요.
+112. CÁSSIO: Disse que era "assessor de compliance" da Petroserv e mostrou um cartão com nome falso, eu tenho certeza, porque o papel era barato demais. Ele sorriu o tempo todo e falou baixo. Quando foi embora, deixou a mão no balcão durante uns segundos, como se quisesse que eu visse o anel dele.
+     카시우: 페트로세르브의 "준법 감시 보좌관"이라며 명함을 보여 줬는데, 종이가 너무 싸서 가짜 이름이 확실해요. 내내 웃으며 낮게 말했어요. 떠날 때 몇 초 동안 카운터에 손을 올려 두어 반지를 보라는 듯했어요.
 
 113. VERA: Cássio, eu sou a doutora Vera, a contadora. Uma pergunta objetiva: o senhor guarda alguma cópia dos documentos da abertura da conta da Laguna, em algum lugar fora do banco?
      베라: 카시우 씨, 회계사 베라 박사입니다. 간단히 물을게요. 라구나 계좌 개설 서류 사본을 은행 밖 어딘가에 보관하고 있나요?
@@ -396,7 +396,7 @@
      카시우: 감사합니다, 박사님. 이 통화 뒤 칩을 버리고 시야에서 사라지겠습니다. 내일 뵙죠, 하느님이 허락하시면요.
 
 121. TADEU: Kaio, eu gravei tudo, e a doutora Vera anotou a parte do cofre. A gente tem que ligar pra doutora Marlene agora mesmo, porque o relógio da auditoria está correndo e o do Cássio também.
-     타데우: 형, 전부 녹음했고 베라 박사님이 금고 부분을 적었어요. 감사 시계가 가고 있고 카시우의 시계도 가고 있으니 지금 당장 마를레니 검사님께 전화해야 해요.
+     타데우: 카이우, 전부 녹음했고 베라 박사님이 금고 부분을 적었어요. 감사 시계가 가고 있고 카시우의 시계도 가고 있으니 지금 당장 마를레니 검사님께 전화해야 해요.
 
 122. KAIO: Liga, e pede à doutora que consiga uma ordem de busca no cofre da irmã dele antes da auditoria chegar lá. Se a gente perder o documento, perde a prova. Se perder a prova, perde o Cássio.
      카이우: 전화하고, 감사팀이 도착하기 전에 그의 누나 금고에 대한 수색 영장을 구해 달라고 부탁해요. 문서를 잃으면 증거를 잃고 증거를 잃으면 카시우를 잃어요.

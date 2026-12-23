@@ -36,7 +36,7 @@
 - **colocar um ponto final** — 마침표를 찍다, 끝내다 · 12화
 - **com jeito** — 요령 있게, 조심스럽게 · 13화
 - **com todas as letras** — 분명하게, 딱 잘라서 · 5화
-- **cortar o mal pela raiz** — 화근을 뿌리부터 자르다 — 화근을 뿌리부터 자르다 · 12화
+- **cortar o mal pela raiz** — 화근을 뿌리부터 자르다 · 12화
 
 ## D
 
@@ -66,7 +66,7 @@
 - **de propósito** — 일부러 · 4화
 - **de relance** — 스치듯, 언뜻 (힐끗 보다) · 2화
 - **de última hora** — 막판에, 마지막 순간에 · 13화
-- **deixar na dúvida** — 의심이 들게 하다, 확신을 흔들다(ficar na dúvida: 망설이다) — 확신하지 못하고 망설이다 · 12화
+- **deixar na dúvida** — 의심이 들게 하다, 확신을 흔들다(ficar na dúvida: 망설이다) · 12화
 - **deixar na mão** — 곤경에 빠뜨리고 저버리다 · 7화, 11화
 - **deixar pra lá** — 그냥 넘기다, 신경 끄다 · 1화
 - **deixar rastro** — 흔적을 남기다 (돈·접속 기록 등에 쓴다) · 4화

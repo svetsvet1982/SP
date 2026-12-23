@@ -60,27 +60,27 @@
 012. KAIO: Churrasco de laje, imagino. Se tiver foto minha com a camisa do Azulão da Tijuca, eu aviso que o contrato de sigilo vai pro espaço.
      카이우: 옥상 바비큐겠지. 내가 아줄랑 다 치주카 셔츠 입은 사진이 있으면, 비밀 유지 계약은 날아간다고 미리 말해 둔다.
 
-013. TADEU: Não tem camisa de time, calma. A Helena disse que torcer pro mesmo time é o tipo de coisa que dá pra provar e dá pra confundir, então ela mandou tirar. Você agora é flamenguista de ocasião, tá bom?
+013. TADEU: Não tem camisa de time, calma. A Helena disse que torcer pro mesmo time é o tipo de coisa que dá pra provar e dá pra confundir, então ela mandou tirar. Você agora é guanabarino de ocasião, tá bom?
      타데우: 팀 셔츠는 없으니 진정해. 엘레나 님이 같은 팀을 응원하는 건 증명도 되고 헷갈리게도 하는 거라서 뺐대. 이제 넌 그때그때 과나바라 FC 팬이야, 알겠지?
 
 014. KAIO: Flamenguista de ocasião é a coisa mais triste que alguém já me falou, mas tá bom. Eu aguento por uma boa causa. Me manda o dossiê completo por esse canal, que eu vou ler de cabo a rabo antes das nove.
-     카이우: 그때그때 과나바라 FC 팬이라니 지금까지 들은 말 중에 제일 슬프지만, 좋아. 좋은 일이니 견딜게. 이 채널로 자료 전체를 보내 줘, 9시 전에 처음부터 끝까지 읽을 테니까.
+     카이우: 그때그때 과나바라 FC 팬이라니 지금까지 들은 말 중에 제일 슬프지만, 좋아. 좋은 일을 위해서니 참을게. 이 채널로 자료 전체를 보내 줘, 9시 전에 처음부터 끝까지 읽을 테니까.
 
 ### 장면 2 — 보고타, 호텔 로비 구석, 오전 8시 반 (어머니 네이지 부인이 매일 거는 전화)
 015. NEIDE: Meu filho, você comeu? Eu acordei hoje com o coração apertado, sonhei que você estava passando fome num lugar frio, de montanha. Será que é verdade que esse lugar onde você tá é frio?
-     네이지: 아들, 밥 먹었니? 오늘 마음이 답답한 채로 깼어. 네가 춥고 산 같은 곳에서 굶고 있는 꿈을 꿨거든. 네가 있는 데가 춥다는 게 사실이니?
+     네이지: 아들, 밥 먹었니? 오늘 마음이 답답한 채로 깼어. 네가 춥고 산악 지대 같은 곳에서 굶고 있는 꿈을 꿨거든. 네가 있는 데가 춥다는 게 사실이니?
 
 016. KAIO: Comi, mãe, comi sim. Aqui é bem fresquinho de manhã, a cidade fica lá em cima, quase três mil metros, mas o café da manhã do hotel é um absurdo de farto. Tem ovo mexido, pão de queijo diferente, queijo derretido no chocolate quente.
      카이우: 먹었어요, 엄마, 먹었다니까요. 여긴 아침에 꽤 쌀쌀해요, 도시가 고지대라 거의 3천 미터거든요. 근데 호텔 조식은 엄청나게 푸짐해요. 스크램블드에그, 색다른 치즈빵, 핫초코에 녹인 치즈까지 있어요.
 
 017. NEIDE: Queijo no chocolate? Ai, Jesus Maria José. Esse povo é muito criativo, mas eu prefiro o meu pãozinho com manteiga na chapa. Você tem rezado, meu filho? Eu pedi à Dona Marlene, lá da igreja, pra colocar o seu nome na lista de intenções do domingo.
-     네이지: 초코에 치즈라고? 아이고 예수 마리아 요셉. 사람들이 참 창의적이긴 한데 난 철판에 구운 버터 빵이 좋아. 기도는 하고 있니, 아들? 성당의 마를레니 부인한테 일요일 지향 기도 명단에 네 이름을 넣어 달라고 부탁했어.
+     네이지: 초코에 치즈라고? 아이고 예수 마리아 요셉. 사람들이 참 창의적이긴 한데 난 버터를 발라 철판에 구운 빵이 좋아. 기도는 하고 있니, 아들? 성당의 마를레니 부인한테 일요일 지향 기도 명단에 네 이름을 넣어 달라고 부탁했어.
 
 018. KAIO: Agradece a ela por mim, mãe. Eu rezo, sim, do meu jeito, no caminho pro trabalho. Aqui tem uma igreja bonita em cada esquina, e eu fico olhando as velas acesas do lado de fora. Dá uma paz danada.
      카이우: 그분께 제 대신 고맙다고 전해 주세요, 엄마. 저도 제 방식대로 출근길에 기도해요. 여긴 길모퉁이마다 예쁜 성당이 있어서 밖에서 켜 놓은 촛불을 보곤 하는데, 마음이 엄청 평온해져요.
 
 019. NEIDE: Que bom. A Dona Rosângela, aquela da igreja aqui do lado, que é crente de verdade, também falou que vai fazer uma corrente de oração por você. Eu falei: gente, a fé de vocês é diferente da minha, mas o coração é o mesmo, e meu filho precisa de todo mundo rezando.
-     네이지: 다행이다. 바로 옆 교회의 호잔젤라 부인, 그 진짜 신자분도 널 위해 기도 모임을 하겠다고 하셨단다. 내가 그랬지. 여러분 신앙은 내 신앙과 다르지만 마음은 같고, 내 아들은 모두의 기도가 필요하다고.
+     네이지: 다행이다. 바로 옆 교회의 호잔젤라 부인, 그 독실한 개신교 신자분도 널 위해 기도 모임을 하겠다고 하셨단다. 내가 그랬지. 여러분 신앙은 내 신앙과 다르지만 마음은 같고, 내 아들은 모두의 기도가 필요하다고.
 
 020. KAIO: Isso é lindo, mãe, de verdade. Eu fico emocionado com essas coisas, e olha que eu sou um homem formado e treinado pra não demonstrar nada. Mas me diz, e o jogo de ontem? Eu não consegui acompanhar.
      카이우: 정말 아름다워요, 엄마. 진심으로요. 저는 이런 데 감동해요, 아무것도 드러내지 않도록 훈련받은 다 큰 남자인데도요. 근데 어제 경기는 어땠어요? 저는 못 봤어요.
@@ -91,7 +91,7 @@
 022. KAIO: Dois a um, caraca. E o goleiro novo, o garoto que o time contratou? Eu falei pro Tadeu que ele ia mandar bem, mas o Tadeu, que é pernambucano, só entende de time de lá.
      카이우: 2대 1이라니, 세상에. 새 골키퍼는요, 구단이 영입한 그 청년이요? 타데우한테 잘할 거라고 했는데, 타데우는 페르남부쿠 사람이라 거기 팀밖에 몰라요.
 
-023. NEIDE: Ele defendeu dois, mas deixou passar um frango de dar vergonha. Ainda bem que você não viu, se não ia ficar com a pressão alta, igual a mim. A minha eu tomei remédio duas vezes, filho.
+023. NEIDE: Ele defendeu dois, mas deixou passar um frango de dar vergonha. Ainda bem que você não viu, senão ia ficar com a pressão alta, igual a mim. Eu já tomei remédio de pressão duas vezes, filho.
      네이지: 두 번은 막았는데 창피할 정도로 쉬운 걸 놓쳤단다. 네가 안 봐서 다행이야, 봤으면 나처럼 혈압이 올랐을 거야. 나는 약을 두 번이나 먹었어, 아들.
 
 024. KAIO: Mãe, pelo amor de Deus, a senhora não pode deixar a pressão subir por causa de futebol. A gente perde, a gente chora, na semana que vem ganha e passa. Esse é o ciclo da vida do torcedor.
@@ -125,7 +125,7 @@
 033. KAIO: Então, se eu chegar em Santa Cruz de la Sierra, que é o próximo lugar do mapa, eu vou ouvir esse vos também?
      카이우: 그럼 다음 지도상 목적지인 산타크루스 데 라 시에라에 가면 그 vos도 듣게 되겠네요?
 
-034. CAMILA: Vai, e muito. No oriente da Bolívia, o vos é o jeito normal de falar com amigo. Já na altiplano, em La Paz, as pessoas são mais formais e o usted volta com tudo. O espanhol não é uma língua só, é uma família grande que se reúne em casamento e briga em velório.
+034. CAMILA: Vai, e muito. No oriente da Bolívia, o vos é o jeito normal de falar com amigo. Já no altiplano, em La Paz, as pessoas são mais formais e o usted volta com tudo. O espanhol não é uma língua só, é uma família grande que se reúne em casamento e briga em velório.
      카밀라: 들을 거예요, 많이요. 볼리비아 동부에서는 vos가 친구에게 하는 보통 말투예요. 반면 라파스가 있는 고원 지대는 더 격식을 차려서 usted가 다시 크게 돌아와요. 스페인어는 하나의 언어가 아니라 결혼식에서 모이고 장례식에서 싸우는 대가족이에요.
 
 035. KAIO: Isso lembra o português. Eu, no Rio, falo "tu vai" e "você vai" misturados, o gaúcho fala "tu vais" quando quer ser correto, e o mineiro come metade das palavras. E a gente chama isso de uma língua só.
@@ -159,10 +159,10 @@
 044. KAIO: Pelo que eu vejo, o primeiro é o histórico de viagens. Um consultor de logística de café deveria ter carimbo de Colômbia, de Brasil e de pelo menos um porto europeu, e o meu passaporte de apoio só tem dois países.
      카이우: 제가 보기엔 첫째는 여행 이력입니다. 커피 물류 컨설턴트라면 콜롬비아, 브라질, 최소 유럽 항구 한 곳의 도장이 있어야 하는데, 지원용 여권에는 두 나라뿐이에요.
 
-045. HELENA: Isso. Eu já pedi pra Tadeu inserir um registro de entrada em Rotterdã de dois anos atrás. Nada de coisa nova demais, uai. Passaporte novo com muito carimbo é tão suspeito quanto passaporte vazio.
-     엘레나: 맞아. 이미 타데우한테 2년 전 로테르담 입국 기록을 넣으라고 했어. 너무 새로운 건 안 돼, 우아이. 도장이 많은 새 여권은 텅 빈 여권만큼 수상하니까.
+045. HELENA: Isso. Eu já pedi pro Tadeu inserir um registro de entrada em Rotterdã de dois anos atrás. Nada de coisa nova demais, uai. Passaporte novo com muito carimbo é tão suspeito quanto passaporte vazio.
+     엘레나: 맞아. 이미 타데우한테 2년 전 로테르담 입국 기록을 넣으라고 했어. 너무 새로운 건 안 돼, 참나. 도장이 많은 새 여권은 텅 빈 여권만큼 수상하니까.
 
-046. KAIO: O segundo ponto é a empresa. Se alguém procurar a Moreira & Pontes num cadastro, vai achar um endereço, um telefone e um site. Mas faltam clientes. Uma consultoria pequena sempre tem, no mínimo, um cliente que reclama no o buscador.
+046. KAIO: O segundo ponto é a empresa. Se alguém procurar a Moreira & Pontes num cadastro, vai achar um endereço, um telefone e um site. Mas faltam clientes. Uma consultoria pequena sempre tem, no mínimo, um cliente que reclama no buscador.
      카이우: 둘째는 회사입니다. 누가 모레이라 & 폰치스를 등록부에서 찾으면 주소, 전화, 웹사이트는 나오지만 고객이 없어요. 작은 컨설팅 회사라면 검색 사이트에 불평하는 고객이 최소 한 명은 있죠.
 
 047. HELENA: Bem observado. Eu tenho um produtor de café de Minas, o seu Geraldo, que aceitou aparecer como cliente de verdade. Ele nem sabe o motivo, só sabe que é um favor pra um conhecido meu. Lá em Minas, favor é moeda mais forte que o dólar.
@@ -181,7 +181,7 @@
      엘레나: 훌륭해. 그건 감정적인 세부 사항이고, 감정적인 세부는 상대의 기억에 달라붙어. 하지만 카이우, 경고해야겠어. 좋은 커버는 외우는 게 아니라 사는 거야. 새벽 3시에 깨서 네가 누구냐고 물으면 정확한 이름이 나와야 해.
 
 052. KAIO: Eu já estou sonhando com a Niterói falsa, doutora. Ontem sonhei que a minha mãe me chamava de Caio e eu respondia.
-     카이우: 벌써 가짜 니테로이 꿈을 꾸고 있어요, 박사님. 어제는 어머니가 저를 카이우라고 부르시고 제가 대답하는 꿈을 꿨습니다.
+     카이우: 벌써 가짜 니테로이 꿈을 꾸고 있어요, 팀장님. 어제는 어머니가 저를 카이우라고 부르시고 제가 대답하는 꿈을 꿨습니다.
 
 053. HELENA: Então está funcionando. Agora, a regra da cebola: cada camada de pergunta tem que ter uma resposta que bata com a anterior. Quem pergunta primeiro a profissão, depois a empresa, depois a cidade onde você mora, depois o nome do seu pai. Você aguenta até a quarta camada?
      엘레나: 그럼 효과가 있는 거네. 이제 양파 규칙이야. 질문의 각 층마다 앞 층과 들어맞는 대답이 있어야 해. 먼저 직업, 그다음 회사, 사는 도시, 그다음 아버지 이름까지 묻는 사람이 있지. 네 번째 층까지 버티겠어?
@@ -193,7 +193,7 @@
      엘레나: 그건 조심해야 해. 진짜 아픔을 커버의 세부로 쓰면 통하지만 나중에 대가를 치러. 필요하면 아버지 이름은 바꾸되 감정은 바꾸지 마. 알겠지?
 
 056. KAIO: Combinado, doutora. Eu troco o nome, mas guardo o sentimento num bolso separado.
-     카이우: 알겠습니다, 박사님. 이름은 바꾸고 감정은 따로 주머니에 보관하겠습니다.
+     카이우: 알겠습니다, 팀장님. 이름은 바꾸고 감정은 따로 주머니에 보관하겠습니다.
 
 057. HELENA: Bom. Agora vai, que a Camila está esperando e eu tenho reunião às onze e meia. Não vai pisar na bola, que eu estou te vendo, mesmo daqui.
      엘레나: 좋아. 이제 가, 카밀라가 기다리고 있고 나는 11시 반에 회의가 있어. 실수하지 마, 여기서도 널 보고 있으니까.
@@ -208,8 +208,8 @@
 060. CAMILA: Fala pro garçom: [em espanhol] "Buenas tardes, me regala un ajiaco, por favor." O "me regala" é um jeito educado de pedir, literalmente "me presenteia", e em Bogotá ele soa simpático. Se disser "dame", parece uma ordem.
      카밀라: 웨이터한테 이렇게 말해요. [스페인어] "안녕하세요, 아히아코 하나 주세요." "me regala"는 정중하게 부탁하는 말로 글자 그대로는 "저에게 선물해 주세요"인데, 보고타에서는 다정하게 들려요. "dame"라고 하면 명령처럼 들려요.
 
-061. KAIO: Vou tentar. [em espanhol] "Buenas tardes, me regala un ajiaco, por favor." E pra beber? "Qué me trae", né? Opa, errei: eu tinha falado "qué me traes", com tu.
-     카이우: [스페인어] 안녕하세요, 아히아코 하나 주세요. 마실 건 뭘 가져다주시나요? 아차, 틀렸네요. "qué me trae"가 맞죠?
+061. KAIO: Vou tentar. [em espanhol] "Buenas tardes, me regala un ajiaco, por favor." E pra beber? "Qué me traes"... Opa, errei: é "qué me trae", com usted, não com tu.
+     카이우: [스페인어] 안녕하세요, 아히아코 하나 주세요. 마실 건 "qué me traes"... 아차, 틀렸네요. tú 말고 usted로 "qué me trae"가 맞죠?
 
 062. CAMILA: Viu? Aí está o tú escapando. Se você falar assim com o garçom, ele nem repara, mas com Don Hernán ele repara e anota. Por isso eu te treino na mesa, enquanto a sopa ainda está quente.
      카밀라: 봤죠? 거기서 tú가 새어 나왔어요. 웨이터한테 그렇게 말하면 눈치 못 채지만 돈 에르난 앞에서는 눈치채고 기록해요. 그래서 수프가 아직 뜨거울 때 식탁에서 훈련하는 거예요.
@@ -226,7 +226,7 @@
 066. CAMILA: Eu sou a que acorda cedo, cuida da mãe, que tem oitenta e dois anos e acha que eu trabalho em banco, e briga com o vizinho por causa do barulho do cachorro. Parece pouco, mas é a minha cobertura e também a minha vida.
      카밀라: 저는 일찍 일어나고, 여든두 살이고 제가 은행에서 일한다고 믿는 어머니를 돌보고, 개 짖는 소리 때문에 이웃이랑 싸우는 사람이에요. 별거 아닌 것 같지만 그게 제 커버이자 제 삶이에요.
 
-067. KAIO: A minha mãe também acha que eu sou funcionário de comércio exterior, e a mulher já pediu pra eu arrumar um contato na alfândega pra tirar um fogão de uma loja. Não é fácil mentir pra mãe.
+067. KAIO: A minha mãe também acha que eu sou funcionário de comércio exterior, e ela já pediu pra eu arrumar um contato na alfândega pra tirar um fogão de uma loja. Não é fácil mentir pra mãe.
      카이우: 우리 엄마도 제가 무역 쪽 공무원이라고 생각하고, 세관에 아는 사람 좀 소개해서 가게에서 가스레인지를 빼 달라고 부탁까지 하셨어요. 엄마한테 거짓말하기는 쉽지 않죠.
 
 068. CAMILA: Rir faz bem, mas é preciso ter cuidado. Quem mente pra mãe e dorme bem é perigoso, e quem mente e dorme mal é humano. Eu durmo mal, e você?
@@ -248,7 +248,7 @@
 073. HERNÁN: [em espanhol] Seja bem-vindo, senhor Moreira. Meu nome é Hernán Ospina, e esta empresa move carga entre a Colômbia e o mundo há trinta e oito anos. A Camila falou bem do senhor, e ela quase nunca fala bem de ninguém.
      에르난: [스페인어] 어서 오세요, 모레이라 씨. 제 이름은 에르난 오스피나고, 이 회사는 38년 동안 콜롬비아와 세계 사이로 화물을 옮겨 왔습니다. 카밀라가 당신 이야기를 좋게 했는데, 그녀는 누구 얘기도 좋게 하는 일이 거의 없어요.
 
-074. KAIO: [em espanhol] Muito prazer, dom Hernán. É uma honra estar no seu escritório. Sou Caio Moreira, de uma consultoria pequena de Niterói, no Brasil. Trabalhamos com logística para produtores de café especial.
+074. KAIO: [em espanhol] Muito prazer, Don Hernán. É uma honra estar no seu escritório. Sou Caio Moreira, de uma consultoria pequena de Niterói, no Brasil. Trabalhamos com logística para produtores de café especial.
      카이우: [스페인어] 반갑습니다, 돈 에르난. 사무실에 오게 되어 영광입니다. 저는 브라질 니테로이의 작은 컨설팅 회사에서 일하는 카이우 모레이라입니다. 스페셜티 커피 생산자를 위한 물류를 다룹니다.
 
 075. HERNÁN: [em espanhol] Niterói. Eu conheço Niterói, estive lá em noventa e sete. Diga-me uma coisa: o museu, aquele prédio que parece um disco voador, ainda está em frente à baía?
@@ -266,7 +266,7 @@
 079. HERNÁN: [em espanhol] Entendo. Mas há um detalhe, senhor Moreira. Um consultor de café normalmente me pergunta por contêineres refrigerados, por umidade, por tempo de espera. O senhor me perguntou primeiro quem acompanha a carga. Por quê?
      에르난: [스페인어] 알겠습니다. 하지만 한 가지 세부가 있어요, 모레이라 씨. 보통 커피 컨설턴트는 냉장 컨테이너, 습도, 대기 시간부터 묻습니다. 당신은 먼저 누가 화물을 동행하는지 물었어요. 왜죠?
 
-080. KAIO: [em espanhol] O senhor tem razão, dom Hernán, e peço desculpas. É que, na minha experiência, o problema do café não é o contêiner, é o caminho. Há dois anos perdemos um lote inteiro por uma parada longa numa barreira, e desde então pergunto pelas pessoas antes de perguntar pela caixa.
+080. KAIO: [em espanhol] O senhor tem razão, Don Hernán, e peço desculpas. É que, na minha experiência, o problema do café não é o contêiner, é o caminho. Há dois anos perdemos um lote inteiro por uma parada longa numa barreira, e desde então pergunto pelas pessoas antes de perguntar pela caixa.
      카이우: [스페인어] 맞습니다, 돈 에르난, 사과드립니다. 제 경험상 커피의 문제는 컨테이너가 아니라 길이거든요. 2년 전에 검문소에서 오래 정차하는 바람에 한 로트를 통째로 잃었고, 그 후로는 상자보다 사람을 먼저 묻습니다.
 
 081. HERNÁN: [em espanhol] Ah, isso sim é resposta de quem já sofreu. Gosto disso. Então vou ser sincero: eu sei quem acompanha a carga, mas não vou dizer hoje. Primeiro preciso saber se o senhor é de confiança.
@@ -278,13 +278,13 @@
 083. HERNÁN: [em espanhol] Eu sei, Camila, eu sei. Mas a confiança tem que ser de dois, não é? Senhor Moreira, uma última pergunta, e por favor não se ofenda. Há quanto tempo existe a sua empresa, e quem são os seus principais clientes no Brasil?
      에르난: [스페인어] 압니다, 카밀라, 알아요. 하지만 신뢰는 둘이서 쌓는 거 아닙니까? 모레이라 씨, 마지막 질문입니다. 기분 상하지 마세요. 당신 회사는 얼마나 됐고 브라질의 주요 고객은 누구입니까?
 
-084. KAIO: [em espanhol] Seis anos, dom Hernán. Meu cliente mais antigo é dom Geraldo, um produtor de Minas Gerais. Se o senhor quiser, passo o telefone dele, e ele confirmará que trabalhamos juntos desde o início.
-     카이우: [스페인어] 6년입니다, 돈 에르난. 가장 오래된 고객은 미나스제라이스의 생산자 돈 제랄두예요. 원하시면 전화번호를 드리겠습니다. 처음부터 같이 일해 왔다고 확인해 주실 겁니다.
+084. KAIO: [em espanhol] Seis anos, Don Hernán. Meu cliente mais antigo é seu Geraldo, um produtor de Minas Gerais. Se o senhor quiser, passo o telefone dele, e ele confirmará que trabalhamos juntos desde o início.
+     카이우: [스페인어] 6년입니다, 돈 에르난. 가장 오래된 고객은 미나스제라이스의 생산자 제랄두 씨예요. 원하시면 전화번호를 드리겠습니다. 처음부터 같이 일해 왔다고 확인해 주실 겁니다.
 
 085. HERNÁN: [em espanhol] Isso me agrada, que o senhor ofereça o telefone antes de eu pedir. Quem tem algo a esconder não oferece. Vou ligar pra ele hoje mesmo e amanhã lhe respondo.
      에르난: [스페인어] 그거 마음에 듭니다, 제가 요청하기 전에 전화번호를 내놓다니. 숨길 게 있는 사람은 내놓지 않아요. 오늘 바로 전화해 보고 내일 답을 드리겠습니다.
 
-086. KAIO: [em espanhol] Perfeito. Muito obrigado pelo seu tempo, dom Hernán. E me perdoe pelo meu espanhol, ainda me confundo entre o tú e o usted, porque no Rio de Janeiro a gente fala diferente.
+086. KAIO: [em espanhol] Perfeito. Muito obrigado pelo seu tempo, Don Hernán. E me perdoe pelo meu espanhol, ainda me confundo entre o tú e o usted, porque no Rio de Janeiro a gente fala diferente.
      카이우: [스페인어] 좋습니다. 시간 내 주셔서 감사합니다, 돈 에르난. 그리고 제 스페인어는 용서해 주세요, 리우데자네이루에서는 말이 달라서 tú와 usted가 아직 헷갈립니다.
 
 087. HERNÁN: [em espanhol] Não se preocupe. Até o meu neto se confunde entre o usted e o vos, e ele nasceu aqui. Camila, acompanhe o senhor até a porta e diga que o café do primeiro andar é o melhor do bairro.
@@ -306,7 +306,7 @@
 092. CAMILA: E você acertou porque esteve em Niterói de verdade, certo? Foi uma coisa inteligente da Helena usar uma cidade que você conhece. Se fosse uma cidade inventada, você teria tropeçado.
      카밀라: 그리고 당신이 맞힌 건 니테로이에 진짜로 가 봤기 때문이죠? 엘레나가 당신이 아는 도시를 쓴 건 영리했어요. 지어낸 도시였다면 걸려 넘어졌을 거예요.
 
-093. KAIO: Fui à Niterói muitas vezes, e eu até gosto daquela travessia de barca. Mas a pergunta que me incomodou foi outra: ele falou "a frontera sur" e "carga que viene de más al sur" antes de eu falar qualquer coisa. Quem te contou que eu ia falar do sul?
+093. KAIO: Fui a Niterói muitas vezes, e eu até gosto daquela travessia de barca. Mas a pergunta que me incomodou foi outra: ele falou "a frontera sur" e "carga que viene de más al sur" antes de eu falar qualquer coisa. Quem te contou que eu ia falar do sul?
      카이우: 니테로이는 여러 번 갔고 배 타고 건너는 것도 좋아해요. 근데 마음에 걸린 질문은 따로 있어요. 제가 아무 말도 하기 전에 그가 "남쪽 국경"과 "더 남쪽에서 오는 화물"을 먼저 말했어요. 제가 남쪽 얘기를 할 거라고 누가 알려 줬죠?
 
 094. CAMILA: Fui eu, e eu pisei na bola. Quando falei com ele pelo telefone, disse que você estava interessado em rotas alternativas e que o sul era a nossa prioridade. Foi um erro meu, eu estava ansiosa e falei mais do que devia.
@@ -404,7 +404,7 @@
 124. TADEU: Pode ser, mas a consulta foi às duas e cinco, e vocês só saíram da reunião às duas e meia. Quem pediu o registro fez isso durante o encontro, ou até antes. Isso me faz pensar que alguém já estava de olho em você antes de você abrir a boca.
      타데우: 그럴 수 있지만 조회는 2시 5분이었고 너희는 2시 반에야 회의를 나왔어. 기록을 요청한 사람은 미팅 중이나 그 전에 했다는 거야. 네가 입을 열기 전부터 누군가 널 주시하고 있었다는 생각이 들어.
 
-125. KAIO: Então a pulga atrás da orelha da Camila tinha razão. Eu vou fazer o que? Trocar de hotel agora, no meio da noite, ou ficar e fingir que não percebi?
+125. KAIO: Então a pulga atrás da orelha da Camila tinha razão. Eu vou fazer o quê? Trocar de hotel agora, no meio da noite, ou ficar e fingir que não percebi?
      카이우: 그럼 카밀라의 찜찜함이 맞았네. 난 어떡해야 하지? 지금 한밤중에 호텔을 옮겨, 아니면 못 본 척하고 남아?
 
 126. TADEU: A Helena decide, mas a minha opinião é ficar. Trocar de hotel de madrugada é o que quem foi descoberto faria. Fique, mantenha a rotina, e eu coloco um sensor na porta e uma câmera pequena no corredor, daquelas que parecem detector de fumaça.
@@ -416,7 +416,7 @@
 128. TADEU: Isso eu não prometo, que a Helena é minha chefe, mas eu prometo avisar rápido. E aproveita pra descansar, que amanhã o Don Hernán liga de volta, e você vai precisar de uma cabeça boa.
      타데우: 그건 약속 못 해, 엘레나 님이 내 상관이니까. 대신 빨리 알리겠다는 건 약속할게. 쉬어 둬, 내일 돈 에르난이 다시 전화하고 그때 머리가 맑아야 하니까.
 
-129. KAIO: Boa noite, Tadeu. E, olha, obrigado por não deixar eu dormir tranquilo. É uma ironia, mas é um favor.
+129. KAIO: Boa noite, Tadeu. E, olha, obrigado por não me deixar dormir tranquilo. É uma ironia, mas é um favor.
      카이우: 잘 자, 타데우. 그리고 나를 편하게 못 자게 해 줘서 고마워. 아이러니지만 호의야.
 
 130. TADEU: Disponha, visse? Amanhã a gente fala de novo do piloto de Santa Cruz, o Wilmer Choque, que a Camila acha que topa um segundo encontro num lugar mais seguro que o mercado. Pelo que eu vi, é gente fina, mas não confia em ninguém.

@@ -28,37 +28,37 @@
 
 ### 장면 1 — 상루이스, 하숙집 2층 방, 이른 아침 (엘레나가 접촉 방식을 정해 준다)
 001. HELENA: Bom dia, gente. Eu estou aqui na tela, e vejo que vocês dormiram pouco. Mas não vamos perder tempo, porque hoje é quinta-feira, e o navio atraca de novo no fim da tarde.
-     엘레나: 좋은 아침, 여러분. 화면으로 보니 잠을 거의 못 잔 것 같네. 하지만 시간을 낭비하지 말자, 오늘은 목요일이고 배는 늦은 오후에 다시 접안하니까.
+     엘레나: 좋은 아침, 여러분. 화면으로 보니 잠을 거의 못 잔 것 같네요. 하지만 시간을 낭비하지 말아요, 오늘은 목요일이고 배는 늦은 오후에 다시 접안하니까요.
 
-002. KAIO: Bom dia, chefe. A gente já trocou de quarto, como a senhora pediu, e a Dona Raimunda anotou duas motos que passaram devagar na frente da pensão ontem à noite. Nada de mais, mas ela é muito atenta.
+002. KAIO: Bom dia, chefe. A gente já trocou de quarto, como a senhora pediu, e a dona Raimunda anotou duas motos que passaram devagar na frente da pensão ontem à noite. Nada de mais, mas ela é muito atenta.
      카이우: 좋은 아침입니다, 팀장님. 말씀하신 대로 방을 바꿨고, 하이문다 부인이 어젯밤 하숙집 앞을 천천히 지나간 오토바이 두 대를 적어 뒀어요. 별일은 아니지만 부인은 아주 주의 깊으세요.
 
 003. HELENA: Ótimo. Vamos ao assunto de hoje, que é a mensagem do Cássio. Vocês dois lembram que eu proibi qualquer contato direto com ele. Eu continuo achando que ele está sendo observado, ou que vai ser logo.
-     엘레나: 좋아. 오늘의 주제는 카시우의 메시지야. 두 사람 다 내가 그와의 직접 접촉을 금지한 걸 기억하지. 나는 여전히 그가 감시당하고 있거나 곧 당할 거라고 생각해.
+     엘레나: 좋아요. 오늘의 주제는 카시우의 메시지예요. 두 사람 다 내가 그와의 직접 접촉을 금지한 걸 기억하죠. 나는 여전히 그가 감시당하고 있거나 곧 당할 거라고 생각해요.
 
 004. VERA: Eu concordo, chefe. Ele está com medo, e o medo faz as pessoas cometerem erros. Mas se a gente não responder, ele pode achar que foi abandonado e procurar outra pessoa, e essa outra pessoa pode ser um problema.
      베라: 동의해요, 팀장님. 그는 겁에 질려 있고 두려움은 사람을 실수하게 만들어요. 하지만 우리가 답하지 않으면 버려졌다고 생각해서 다른 사람을 찾을 수 있고, 그 사람이 문제일 수 있어요.
 
 005. HELENA: Exatamente. Por isso eu proponho usar um intermediário. Uma pessoa de confiança, que leva a mensagem de um lado pro outro sem saber o que está dentro dela. Em inglês, isso se chama cutout, e a gente usa uma ponte assim sempre que o contato direto é perigoso demais.
-     엘레나: 바로 그거야. 그래서 중간 전달자를 쓰자고 제안해. 안에 뭐가 들었는지 모르는 채로 메시지를 이쪽저쪽 날라 주는 믿을 만한 사람. 영어로는 컷아웃이라 하고 직접 접촉이 너무 위험할 때 이런 다리를 써.
+     엘레나: 바로 그거예요. 그래서 중간 전달자를 쓰자고 제안해요. 안에 뭐가 들었는지 모르는 채로 메시지를 이쪽저쪽 날라 주는 믿을 만한 사람이죠. 영어로는 컷아웃이라 하고, 직접 접촉이 너무 위험할 때 이런 다리를 써요.
 
 006. KAIO: Entendi o conceito. Mas, chefe, quem vai ser essa pessoa? A gente não pode usar alguém da pensão, e muito menos alguém do banco.
      카이우: 개념은 알겠어요. 그런데 팀장님, 그 사람이 누구죠? 하숙집 사람은 쓸 수 없고 은행 사람은 더더욱 안 되잖아요.
 
 007. HELENA: Eu estou mandando pra vocês o contato da Eliane Cutrim. Ela trabalha no nosso escritório de apoio aqui na região, faz o trabalho administrativo, e nunca esteve em nenhum caso nosso. Ninguém no banco, e ninguém na empresa, sabe quem ela é.
-     엘레나: 엘리아니 쿠트링의 연락처를 보내는 중이야. 이 지역 지원 사무소에서 행정 업무를 하는데 우리 사건에 한 번도 나온 적이 없어. 은행과 회사 누구도 그녀가 누군지 몰라.
+     엘레나: 엘리아니 쿠트링의 연락처를 보내는 중이에요. 이 지역 지원 사무소에서 행정 업무를 하는데 우리 사건에 한 번도 나온 적이 없어요. 은행과 회사 누구도 그녀가 누군지 몰라요.
 
-008. VERA: Ela concordou em participar? Eu fico meio pé atrás de envolver uma pessoa que não é do campo. Se algo der errado, a culpa vai ser da gente.
+008. VERA: Ela concordou em participar? Eu fico com o pé atrás de envolver uma pessoa que não é do campo. Se algo der errado, a culpa vai ser da gente.
      베라: 그분이 참여하기로 했나요? 현장 요원이 아닌 사람을 끌어들이는 건 좀 미덥지 않아요. 뭔가 잘못되면 책임은 우리에게 있잖아요.
 
 009. HELENA: Concordou, depois que eu expliquei o risco. E eu entendo o seu pé atrás, Vera. Por isso ela só vai fazer uma parte do trabalho: entregar um envelope fechado e trazer outro. Ela não vai ler, não vai seguir ninguém, e não vai ficar sabendo de nada.
-     엘레나: 위험을 설명한 뒤에 동의했어. 베라, 네 망설임은 이해해. 그래서 그녀는 일의 한 부분만 할 거야. 봉한 봉투를 전하고 다른 봉투를 가져오는 것. 읽지도, 누굴 따라다니지도, 아무것도 알게 되지도 않을 거야.
+     엘레나: 위험을 설명한 뒤에 동의했어요. 베라, 망설임은 이해해요. 그래서 그녀는 일의 한 부분만 할 거예요. 봉한 봉투를 전하고 다른 봉투를 가져오는 것. 읽지도, 누굴 따라다니지도, 아무것도 알게 되지도 않을 거예요.
 
 010. KAIO: Quanto menos ela souber, mais protegida ela fica. Eu explico isso na reunião, chefe, e prometo que vou pisar em ovos com ela.
-     카이우: 알수록 덜 보호받는 게 아니라 모를수록 더 보호받죠. 만나서 설명할게요, 팀장님. 그분께 아주 조심스럽게 대하겠다고 약속합니다.
+     카이우: 그분이 모를수록 더 보호받죠. 만나서 설명할게요, 팀장님. 그분께 아주 조심스럽게 대하겠다고 약속합니다.
 
-011. HELENA: Ótimo. Tadeu vai ajudar com a parte técnica da mensagem. E não esqueçam: ninguém dá com a língua nos dentes, nem pra Dona Raimunda, nem pra ninguém na rua. Boa sorte, e me avisem antes de cada passo.
-     엘레나: 좋아. 타데우가 메시지의 기술적인 부분을 도와줄 거야. 그리고 잊지 마, 누구도 입을 함부로 놀리지 마, 하이문다 부인에게도 길에서 만난 누구에게도. 행운을 빌어, 각 단계 전에 나한테 알려.
+011. HELENA: Ótimo. Tadeu vai ajudar com a parte técnica da mensagem. E não esqueçam: ninguém dá com a língua nos dentes, nem pra dona Raimunda, nem pra ninguém na rua. Boa sorte, e me avisem antes de cada passo.
+     엘레나: 좋아요. 타데우가 메시지의 기술적인 부분을 도와줄 거예요. 그리고 잊지 말아요, 누구도 입을 함부로 놀리면 안 돼요. 하이문다 부인에게도, 길에서 만난 누구에게도요. 행운을 빌어요, 각 단계 전에 나한테 알려요.
 
 ### 장면 2 — 같은 방, 계획 점검 (카이우와 베라가 전달자 방식의 원칙을 정리한다)
 012. VERA: Kaio, eu quero entender direitinho como isso funciona. Eu sou contadora, e a minha cabeça gosta de regra. Quais são as regras de um intermediário?
@@ -73,7 +73,7 @@
 015. KAIO: A terceira é a senha: antes de entregar qualquer coisa, os dois trocam uma frase combinada, pra confirmar que é a pessoa certa. A quarta é o plano de emergência: se alguma coisa der errado, o carteiro sabe exatamente o que fazer, e o que não fazer.
      카이우: 셋째는 암호예요. 뭔가 전하기 전에 두 사람이 정해진 문장을 주고받아 맞는 사람인지 확인해요. 넷째는 비상 계획이에요. 뭔가 잘못되면 우체부는 무엇을 해야 하고 무엇을 하지 말아야 하는지 정확히 알아요.
 
-016. VERA: Então a Eliane vai entregar o envelope pro Cássio, e o Cássio vai entregar outro, mas nenhum dos dois sabe quem somos a gente. Isso me deixa um pouco mais calma.
+016. VERA: Então a Eliane vai entregar o envelope pro Cássio, e o Cássio vai entregar outro, mas nenhum dos dois sabe quem a gente é. Isso me deixa um pouco mais calma.
      베라: 그러니까 엘리아니가 카시우에게 봉투를 전하고 카시우가 다른 봉투를 주지만, 둘 다 우리가 누군지는 모르는 거네요. 조금 마음이 놓여요.
 
 017. KAIO: Só um detalhe, doutora: o Cássio já sabe quem a senhora é, porque conversou com a senhora na padaria. Então ele sabe uma ponta da corda. Por isso a Eliane vai ficar no meio, e a gente não vai se encontrar com ele de novo, pelo menos por um tempo.
@@ -94,7 +94,7 @@
 022. VERA: Gostei. Isso é seguro pra ele e útil pra mim. Eu só preciso saber se a lista dele vai bater com o que o Tadeu levantou. Se não bater, a gente tem que repensar.
      베라: 마음에 들어요. 그에게 안전하고 저에게 유용해요. 그의 목록이 타데우가 조사한 것과 맞는지만 알면 돼요. 안 맞으면 다시 생각해야 해요.
 
-023. KAIO: Perfeito, então escreve em linguagem simples, e assina só com uma letra, tipo "V". O Tadeu vai ajudar a gente a esconder o texto.
+023. KAIO: Perfeito, então escreva em linguagem simples, e assine só com uma letra, tipo "V". O Tadeu vai ajudar a gente a esconder o texto.
      카이우: 좋아요, 쉬운 말로 쓰고 "V" 한 글자로만 서명하세요. 타데우가 글 숨기는 걸 도와줄 거예요.
 
 ### 장면 3 — 같은 방, 전화, 늦은 아침 (타데우가 통신 보안 규칙을 알려 준다)
@@ -132,8 +132,8 @@
      타데우: 맞아요. 그녀의 비상 계획은 간단해요. 봉투를 쓰레기통에 버리고 천천히 걸어 나와 사람 많은 가게로 곧장 가요. 그다음 제가 알려 주는 번호로 전화해 "주문이 늦어졌어요"라고만 말해요. 그 이상은 아니에요.
 
 ### 장면 4 — 상루이스, 중앙시장, 오전 (엘리아니와 만나 규칙을 설명한다)
-035. ELIANE: Seu Kaio? Eu sou a Eliane, a prima da dona Zilda do bolo de cenoura. Pelo menos é o que eu vou dizer a qualquer um que perguntar. Como eu me saí no teatro?
-     엘리아니: 카이우 씨? 저는 엘리아니예요, 당근 케이크 만드는 질다 부인의 사촌이죠. 적어도 누가 물으면 그렇게 말할 거예요. 제 연기는 어땠어요?
+035. ELIANE: Seu Carlos? Eu sou a Eliane, a prima da dona Zilda do bolo de cenoura. Pelo menos é o que eu vou dizer a qualquer um que perguntar. Como eu me saí no teatro?
+     엘리아니: 카를루스 씨? 저는 엘리아니예요, 당근 케이크 만드는 질다 부인의 사촌이죠. 적어도 누가 물으면 그렇게 말할 거예요. 제 연기는 어땠어요?
 
 036. KAIO: Excelente, dona Eliane. Eu quase acreditei, e eu nem conheço dona Zilda. Muito obrigado por ter vindo, e me desculpe pelo mistério. Eu sei que é um pedido grande, e a senhora podia ter dito não.
      카이우: 훌륭해요, 엘리아니 부인. 저는 질다 부인도 모르는데 거의 믿을 뻔했어요. 와 주셔서 정말 감사하고 수수께끼처럼 해서 죄송해요. 큰 부탁인 데다 거절하실 수도 있었는데요.
@@ -193,8 +193,8 @@
      카이우: 좋아요! 그럼 우리가 앞서 가고 저는 입구가 보이는 곳에 자리 잡을게요. 박사님은 시장에 계세요, 끝나면 알릴게요. 갑시다.
 
 ### 장면 5 — 시장 안 식당, 점심 (엘리아니와 가볍게 점심을 먹으며 수다를 떤다)
-055. ELIANE: Seu Kaio, eu não vou deixar o senhor sair do mercado sem experimentar o peixe frito do dona Zefa. É o melhor da cidade, e ela ainda faz uma farofa de banana que faz a gente chorar de felicidade.
-     엘리아니: 카이우 씨, 제파 부인의 생선튀김을 맛보기 전에는 시장에서 못 나가게 할 거예요. 도시에서 제일 맛있고, 사람이 행복해서 울 만한 바나나 파로파도 만들어요.
+055. ELIANE: Seu Carlos, eu não vou deixar o senhor sair do mercado sem experimentar o peixe frito da dona Zefa. É o melhor da cidade, e ela ainda faz uma farofa de banana que faz a gente chorar de felicidade.
+     엘리아니: 카를루스 씨, 제파 부인의 생선튀김을 맛보기 전에는 시장에서 못 나가게 할 거예요. 도시에서 제일 맛있고, 사람이 행복해서 울 만한 바나나 파로파도 만들어요.
 
 056. KAIO: Eu ia pedir o mesmo, dona Eliane. Eu estou há uma semana aqui, e meu estômago já virou maranhense. Por favor, me deixa pagar o almoço, que a senhora está me ajudando muito.
      카이우: 저도 같은 걸 시키려던 참이에요, 엘리아니 부인. 일주일째 여기 있는데 위가 벌써 마라냥 사람이 됐어요. 점심은 제가 내게 해 주세요, 큰 도움을 주고 계시니까요.
@@ -291,7 +291,7 @@
 086. KAIO: Tem mais. Ao pé do papel: "Eu só falo com a doutora. A cada três dias, mesmo lugar, mesmo caminho. Se alguém me seguir, eu desapareço da padaria por uma semana." Ele quer manter o mesmo canal.
      카이우: 더 있어요. 종이 아래에 이렇게 쓰여 있어요. "저는 박사님하고만 말합니다. 사흘마다 같은 장소, 같은 경로로요. 누가 저를 따라오면 일주일간 빵집에서 사라질 겁니다." 같은 통로를 유지하려 해요.
 
-087. VERA: Isso é um pedido de confiança, mas é também um aviso. Se ele desaparecer, a gente perde a única fonte dentro do banco. Eu acho que a gente não pode dar o braço a torcer e deixar de proteger esse canal.
+087. VERA: Isso é um pedido de confiança, mas é também um aviso. Se ele desaparecer, a gente perde a única fonte dentro do banco. Eu acho que a gente não pode abrir mão de proteger esse canal.
      베라: 신뢰의 요청이기도 하지만 경고이기도 해요. 그가 사라지면 은행 내부의 유일한 정보원을 잃어요. 이 통로를 보호하는 걸 포기하는 일은 없어야 해요.
 
 088. KAIO: Concordo. Eu também confesso que, no começo, estava com o pé atrás com esse plano de usar a Eliane. Eu achei arriscado. Mas hoje foi a prova de que a ponte funciona, e eu dou o braço a torcer.
@@ -359,16 +359,16 @@
 108. KAIO: Eu vi, mãe. O Azulão empatou em um a um, e o gol de empate saiu aos quarenta e nove do segundo tempo. Eu fiquei num bar, e gritei tanto que o dono do bar pensou que eu era parente do jogador.
      카이우: 봤어요, 엄마. 아줄랑이 1대1로 비겼고 동점골이 후반 49분에 나왔어요. 바에서 너무 소리를 질러서 주인이 제가 선수 친척인 줄 알았어요.
 
-109. NEIDE: Aleluia! A dona Zilda tinha razão, as orações juntas funcionaram. Eu acendi uma vela, ela rezou o salmo, e o goleiro agarrou a bola. Isso aí foi coisa de Deus, não tem outra explicação.
-     네이지: 할렐루야! 질다 부인 말이 맞았어, 함께한 기도가 통했어. 난 초를 켜고 그분은 시편을 기도했고 골키퍼가 공을 잡았어. 하느님의 일이야, 다른 설명은 없어.
+109. NEIDE: Aleluia! A dona Cida tinha razão, as orações juntas funcionaram. Eu acendi uma vela, ela rezou o salmo, e o goleiro agarrou a bola. Isso aí foi coisa de Deus, não tem outra explicação.
+     네이지: 할렐루야! 시다 부인 말이 맞았어, 함께한 기도가 통했어. 난 초를 켜고 그분은 시편을 기도했고 골키퍼가 공을 잡았어. 하느님의 일이야, 다른 설명은 없어.
 
-110. KAIO: Eu não duvido, mãe. Agora eu preciso dormir, que amanhã eu pego uma estrada longa. Eu vou fazer uma viagem de trabalho pra mais longe, uns dias no Norte.
-     카이우: 의심 안 해요, 엄마. 이제 자야 해요, 내일은 먼 길을 가요. 더 먼 곳으로 출장을 가요, 북쪽에서 며칠 있어요.
+110. KAIO: Eu não duvido, mãe. Agora eu preciso dormir, que amanhã o dia vai ser longo. Em breve eu vou fazer uma viagem de trabalho pra mais longe, uns dias no Norte.
+     카이우: 의심 안 해요, 엄마. 이제 자야 해요, 내일 하루가 길 거예요. 곧 더 먼 곳으로 출장을 가요, 북쪽에서 며칠 있어요.
 
 111. NEIDE: Mais longe? Meu Deus do céu, você vai de avião, pelo menos? Eu não gosto de saber que você anda de barco, de ônibus velho, sei lá.
      네이지: 더 멀리? 세상에, 적어도 비행기로 가는 거지? 네가 배나 낡은 버스를 타고 다니는 건 싫어.
 
-112. KAIO: Vou de avião, mãe, fica tranquila. E vou levar um casaco, porque no Norte, à noite, ventos fortes. A senhora sabe, né, eu sou carioca e fico com frio só de ouvir a palavra chuva.
+112. KAIO: Vou de avião, mãe, fica tranquila. E vou levar um casaco, porque no Norte, à noite, venta forte. A senhora sabe, né, eu sou carioca e fico com frio só de ouvir a palavra chuva.
      카이우: 비행기로 가요, 엄마, 안심하세요. 그리고 겉옷도 챙길게요, 북쪽은 밤에 바람이 세거든요. 엄마도 아시죠, 저는 카리오카라서 비라는 말만 들어도 추워요.
 
 113. NEIDE: Isso é verdade. Você pegou isso do seu pai, que usava até casaco no verão. Vai com Deus, meu filho, e não esquece de comer. Um beijo grande, e manda um abraço pra Luíza.
@@ -376,37 +376,37 @@
 
 ### 장면 10 — 대체 숙소, 늦은 밤 (엘레나가 다음 단계를 결정한다)
 114. HELENA: Boa noite, Kaio e Vera. Eu li o relatório do Tadeu, e a lista do Cássio. Eu quero começar dizendo que o intermediário funcionou, e que a Eliane merece um agradecimento oficial, mesmo que seja só uma carta.
-     엘레나: 안녕, 카이우와 베라. 타데우의 보고서와 카시우의 목록을 읽었어. 먼저 중간 전달자가 잘 작동했고 엘리아니는 공식 감사를 받을 자격이 있다고 말하고 싶어. 편지 한 장이어도 말이야.
+     엘레나: 안녕, 카이우, 베라. 타데우의 보고서와 카시우의 목록을 읽었어요. 먼저 중간 전달자가 잘 작동했고 엘리아니는 공식 감사를 받을 자격이 있다고 말하고 싶어요. 편지 한 장이어도요.
 
 115. VERA: Eu estou de acordo, chefe. E eu queria dizer que o Cássio, mesmo com medo, deu mais do que a gente esperava. A lista bate com o que o Tadeu achou nas três empresas de fachada, e acrescenta uma quarta empresa que a gente não conhecia.
      베라: 동의해요, 팀장님. 그리고 카시우가 겁을 먹고도 우리가 기대한 것보다 더 줬다고 말하고 싶어요. 목록은 타데우가 위장 회사 세 곳에서 찾은 것과 맞고 우리가 몰랐던 네 번째 회사를 추가해요.
 
 116. HELENA: Muito bem. Agora a decisão. Pelas informações do Benedito e do Cássio, o navio parte hoje à meia-noite pra Manaus, com caixas lacradas e homens a bordo. Eu entendo que a história principal vai se mover pra lá.
-     엘레나: 아주 좋아. 이제 결정이야. 베네지투와 카시우의 정보에 따르면 배는 오늘 자정 밀봉 상자들과 승선자들을 싣고 마나우스로 떠나. 이야기의 중심이 그리로 옮겨 갈 거라고 판단해.
+     엘레나: 아주 좋아요. 이제 결정이에요. 베네지투와 카시우의 정보에 따르면 배는 오늘 자정 밀봉 상자들과 승선자들을 싣고 마나우스로 떠나요. 이야기의 중심이 그리로 옮겨 갈 거라고 판단해요.
 
 117. KAIO: Concordo, chefe. Se a gente ficar aqui, vai olhar só o começo do fio. A ponta do fio, a gente só acha em Manaus, quando o navio descarregar.
      카이우: 동의합니다, 팀장님. 여기 남으면 실의 시작만 보게 돼요. 실의 끝은 배가 하역하는 마나우스에서만 찾을 수 있어요.
 
 118. HELENA: Então, aqui vai o plano. Vocês dois ficam em São Luís amanhã, porque sexta-feira é dia de transferência e eu quero olhos no dinheiro. A Vera mantém o canal com o Cássio por meio da Eliane e analisa as contas que ainda faltam. O Kaio só vai pra Manaus no sábado.
-     엘레나: 그럼 계획은 이래. 두 사람은 내일 상루이스에 남아. 금요일은 이체가 나가는 날이라 돈에 눈을 붙여 두고 싶어. 베라는 엘리아니를 통해 카시우와의 통로를 유지하고 남은 계정을 분석해. 카이우는 토요일에야 마나우스로 가.
+     엘레나: 그럼 계획은 이래요. 두 사람은 내일 상루이스에 남아요. 금요일은 이체가 나가는 날이라 돈에 눈을 붙여 두고 싶어요. 베라는 엘리아니를 통해 카시우와의 통로를 유지하고 남은 계좌를 분석해요. 카이우는 토요일에야 마나우스로 가요.
 
 119. VERA: Chefe, eu fico contente de ficar na sexta, porque quero ver o dinheiro se mexer com os meus próprios olhos. E depois, quando o Kaio for, não dá pra pôr todos os ovos na mesma cesta. Uma fica aqui, o outro vai, e a gente se fala por mensagens seguras.
      베라: 팀장님, 금요일에 남는 게 반가워요. 돈이 움직이는 걸 제 눈으로 보고 싶거든요. 그리고 카이우가 갈 때는 모든 달걀을 한 바구니에 담을 수 없죠. 한 명은 여기 남고 한 명이 가고, 안전한 메시지로 연락하죠.
 
 120. HELENA: Isso mesmo, Vera. E quando o Kaio for, ele vai se encontrar com o Zé do Rio em Manaus, que já trabalhou com a gente antes, e que conhece o rio e o porto como a palma da mão. Eu falo com ele ainda hoje.
-     엘레나: 맞아, 베라. 그리고 카이우는 갈 때 마나우스에서 전에 함께 일한 적 있고 강과 항구를 손바닥처럼 아는 제 두 히우를 만나. 오늘 안에 내가 그와 이야기할게.
+     엘레나: 맞아요, 베라. 그리고 카이우는 갈 때 마나우스에서 전에 함께 일한 적 있고 강과 항구를 손바닥처럼 아는 제 두 히우를 만나요. 오늘 안에 내가 그와 이야기할게요.
 
 121. KAIO: Fico feliz de reencontrar o Zé. Ele é o homem com quem eu aprendi a olhar um rio e ver o que está debaixo dele. Chefe, mais uma pergunta: e o Anselmo? Ele já sabe que a gente está nessa?
      카이우: 제를 다시 만나서 기뻐요. 강을 보고 그 밑에 있는 걸 보는 법을 배운 분이죠. 팀장님, 하나 더요. 안셀무는요? 우리가 이 일을 하는 걸 이미 알고 있나요?
 
 122. HELENA: Eu acho que sim. O recado dele no escritório foi claro, e o rapaz de boné amarelo já fez o trabalho. A pergunta não é se ele sabe, é o que ele vai fazer. Por isso eu quero vocês dois muito atentos.
-     엘레나: 그렇다고 생각해. 사무실에서 그의 전갈은 분명했고 노란 모자 청년은 이미 제 일을 했어. 문제는 그가 아느냐가 아니라 무엇을 하느냐야. 그래서 두 사람 모두 매우 주의하길 바라.
+     엘레나: 그렇다고 생각해요. 사무실에서 그의 전갈은 분명했고 노란 모자 청년은 이미 제 일을 했어요. 문제는 그가 아느냐가 아니라 무엇을 하느냐예요. 그래서 두 사람 모두 매우 주의하길 바라요.
 
 123. VERA: Chefe, antes de a gente acabar. Eu queria fazer uma promessa pro Cássio, e quero que a senhora saiba. Eu vou pedir uma proteção formal pra ele, junto à autoridade competente, assim que o caso estiver maduro. Ele merece isso.
      베라: 팀장님, 끝내기 전에요. 카시우에게 약속을 하나 하고 싶고 팀장님이 아셨으면 해요. 사건이 무르익는 대로 관할 당국에 그의 공식 보호를 요청할 거예요. 그는 그럴 자격이 있어요.
 
 124. HELENA: Eu apoio, Vera. Quem ajuda a gente precisa saber que não está sozinho. Mas ninguém faz promessa a ele agora, até o Tadeu verificar os canais legais. Ir com calma é a regra até o fim da semana.
-     엘레나: 지지해, 베라. 우리를 돕는 사람은 혼자가 아님을 알아야 해. 하지만 타데우가 법적 경로를 확인할 때까지 지금은 누구도 그에게 약속하지 마. 이번 주 끝까지 서두르지 않는 게 규칙이야.
+     엘레나: 지지해요, 베라. 우리를 돕는 사람은 혼자가 아님을 알아야 해요. 하지만 타데우가 법적 경로를 확인할 때까지 지금은 누구도 그에게 약속하지 말아요. 이번 주 끝까지 서두르지 않는 게 규칙이에요.
 
 125. TADEU: Vou olhar isso amanhã cedo, chefe. E, Kaio, eu já estou olhando o seu voo de sábado de manhã, com conexão curta. Quando fechar a passagem, mando pro seu e-mail seguro, junto com o endereço do hotel que o Zé escolheu.
      타데우: 내일 아침 일찍 확인할게요, 팀장님. 그리고 카이우, 토요일 아침 항공편을 보고 있어, 환승 시간이 짧은 걸로. 예약이 끝나면 제 두 히우가 고른 호텔 주소와 함께 네 보안 메일로 보낼게.
@@ -416,17 +416,18 @@
 
 127. VERA: Eu que agradeço, Kaio. Você é um bom aluno, e um bom parceiro. Cuide-se quando for a Manaus. Aquele rio é grande, e o que está embaixo é maior ainda.
      베라: 제가 고마워요, 카이우. 당신은 좋은 학생이고 좋은 파트너예요. 마나우스에 갈 때 몸조심해요. 그 강은 크고 그 밑에 있는 건 더 커요.
-128. KAIO: Chefe, eu preciso dizer uma coisa antes de dormir. Eu gostei muito de trabalhar com a Vera, e com a Eliane, e com a Dona Raimunda. Essa equipe improvisada é uma das melhores que eu já tive.
+
+128. KAIO: Chefe, eu preciso dizer uma coisa antes de dormir. Eu gostei muito de trabalhar com a Vera, e com a Eliane, e com a dona Raimunda. Essa equipe improvisada é uma das melhores que eu já tive.
      카이우: 팀장님, 자기 전에 말씀드릴 게 있어요. 베라, 엘리아니, 하이문다 부인과 일하는 게 정말 좋았어요. 이 즉석 팀은 제가 가져 본 최고의 팀 중 하나예요.
 
 129. HELENA: Eu sei, Kaio. Eu vejo isso no seu relatório, que está mais humano a cada dia. Só não esqueça que quanto mais a gente gosta das pessoas, mais a gente tem que proteger elas. Isso é parte do trabalho.
-     엘레나: 알아, 카이우. 네 보고서가 날마다 더 인간적으로 변하는 걸 봐. 다만 사람들을 좋아할수록 더 지켜야 한다는 걸 잊지 마. 그게 일의 일부야.
+     엘레나: 알아요, 카이우. 당신 보고서가 날마다 더 인간적으로 변하는 걸 봐요. 다만 사람들을 좋아할수록 더 지켜야 한다는 걸 잊지 말아요. 그게 일의 일부예요.
 
 130. KAIO: Vou lembrar, chefe. E vou dormir um pouco, que amanhã a sexta vai ser comprida. Boa noite a todos, e que o navio não tenha nenhuma surpresa pra gente antes de a gente chegar.
      카이우: 기억할게요, 팀장님. 그리고 내일 금요일이 길 테니 조금 잘게요. 모두 안녕히 주무세요, 우리가 도착하기 전에 배가 놀라운 일을 만들지 않기를요.
 
 131. HELENA: Boa noite, Kaio. Se o navio tiver uma surpresa, que ela venha pra nós antes, e não depois. Descansem.
-     엘레나: 잘 자, 카이우. 배에 뜻밖의 일이 있다면 나중이 아니라 우리에게 먼저 오길. 쉬어.
+     엘레나: 잘 자요, 카이우. 배에 뜻밖의 일이 있다면 나중이 아니라 우리에게 먼저 오길. 쉬어요.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 카시우가 냅킨으로 남긴 목록(열 건의 송금, 작은 회사 네 곳, 같은 트럭의 새벽 반출)은 타데우의 조사와 일치하고 위장 회사 한 곳이 추가됐다. 밀봉된 나무 상자와 외지 남자 여덟 명이 MV Estrela Boreal에 승선, 자정에 마나우스로 출항한다. 검사원은 새집과 새 오토바이가 생겼다. 베라는 카시우의 공식 보호를 약속하려 하지만 엘레나가 "법적 경로 확인 전엔 약속 금지"로 제동을 걸었다.

@@ -76,16 +76,16 @@
 ### 장면 2 — ABIN, sala de casos, segunda-feira de manhã (엘레나와 카이우가 티앙이라는 정보원의 관리 카드를 만든다)
 
 016. TADEU: Antes de a dona Helena entrar, o resultado do laboratório, em dez segundos. A assinatura do alvará é impressa a toner, com um retoque de caneta por cima só pra dar relevo, o papel é mais novo que a data do documento e o carimbo é verdadeiro. Igualzinha a uma cópia colada num documento oficial.
-     타데우: 엘레나 팀장님 들어오시기 전에 연구소 결과를 10초로 말할게. 허가서 서명은 토너로 인쇄된 거고 위에 펜으로 살짝 덧쓴 흔적이 있어서 필적 대조는 가능해, 종이는 문서 날짜보다 새것이고, 도장은 진짜야. 공식 문서에 붙인 복사본이랑 똑같아.
+     타데우: 엘레나 팀장님 들어오시기 전에 연구실 결과를 10초로 말할게. 허가서 서명은 토너로 인쇄된 거고 위에 펜으로 살짝 덧써서 요철만 낸 거야, 종이는 문서 날짜보다 새것이고, 도장은 진짜야. 공식 문서에 붙인 복사본이랑 똑같아.
 
 017. KAIO: Então a gente precisa de alguém de dentro que explique como esse papel entrou no instituto. E o único que fala comigo é o seu Tião, que está com medo de tudo, até do próprio celular.
-     카이우: 그럼 그 서류가 어떻게 연구소에 들어왔는지 설명해 줄 내부 사람이 필요해. 그런데 나랑 말하는 사람은 티앙 씨뿐이고, 그분은 휴대폰까지 포함해서 모든 걸 무서워하잖아.
+     카이우: 그럼 그 서류가 어떻게 감독원에 들어왔는지 설명해 줄 내부 사람이 필요해. 그런데 나랑 말하는 사람은 티앙 씨뿐이고, 그분은 휴대폰까지 포함해서 모든 걸 무서워하잖아.
 
 018. HELENA: Bom dia. Eu ouvi o fim da conversa, e é exatamente por isso que a gente vai trabalhar o seu Tião como fonte, e não como alvo. Sente, Kaio, e abra um caderno. Hoje a gente faz a ficha dele.
      엘레나: 좋은 아침이에요. 대화 끝부분을 들었는데, 그래서 우리가 티앙 씨를 표적이 아니라 정보원으로 관리하는 거예요. 앉아요, 카이우, 공책을 펴요. 오늘은 그의 카드를 만들 거예요.
 
 019. KAIO: Ficha de fonte, certo. Primeiro campo: quem é ele. Sebastião Furtado, cinquenta e sete anos, servidor do IFAN em Manaus há vinte e oito, casado com a Lúcia, uma filha que estuda em Belém.
-     카이우: 정보원 카드요, 알겠습니다. 첫 항목은 누구인가. 세바스치앙 푸르타두, 57세, 마나우스 IFAN 근무 28년, 아내 루시아, 벨렝에서 공부하는 딸 하나.
+     카이우: 정보원 카드요, 알겠습니다. 첫 항목은 누구인가. 세바스티앙 푸르타두, 57세, 마나우스 IFAN 근무 28년, 아내 루시아, 벨렝에서 공부하는 딸 하나.
 
 020. HELENA: Bom. Segundo campo, e é o mais importante: por que ele fala com você? Uma fonte que a gente não entende é uma fonte que a gente perde. É dinheiro, é raiva, é medo ou é consciência?
      엘레나: 좋아요. 두 번째 항목이자 가장 중요한 건, 왜 그가 당신과 말하는가예요. 이해하지 못하는 정보원은 놓치는 정보원이죠. 돈인가, 분노인가, 두려움인가, 양심인가요?
@@ -115,7 +115,7 @@
      타데우: 다섯 번째 항목은 내 거야, 위험. 지난 3개월 동안 사무실 통화 내역을 조사했는데 티앙 씨는 기록을 하나도 지우지 않은 유일한 사람이야. 지우는 사람은 사라지고 보관하는 사람은 표적이 돼.
 
 029. HELENA: Então o risco dele é alto, e o nosso dever é proporcional. Kaio, eu quero uma frase pra você repetir antes de cada contato. "Eu não preciso do que ele sabe mais do que ele precisa de ficar em paz."
-     엘레나: 그럼 그의 위험은 높고 우리의 의무도 거기에 비례해요. 카이우, 매번 접촉 전에 되뇔 문장 하나를 원해요. "나는 그가 아는 것이 필요한 만큼, 그가 평안한 것이 필요하다."
+     엘레나: 그럼 그의 위험은 높고 우리의 의무도 거기에 비례해요. 카이우, 매번 접촉 전에 되뇔 문장 하나를 원해요. "나는 그가 아는 것을, 그가 평안하게 지내는 것보다 더 필요로 하지 않는다."
 
 030. KAIO: Uma frase bonita e difícil. Eu vou escrever no começo do caderno, bem em cima, pra não esquecer nem quando estiver com pressa.
      카이우: 아름답고 어려운 문장이네요. 서두를 때도 잊지 않게 공책 맨 위에 적어 둘게요.
@@ -175,7 +175,7 @@
      카이우: 안녕, 엄마. 먹었어요, 점심에 백반 먹었어요. 밥, 콩, 작은 스테이크까지 푸짐하게요.
 
 048. NEIDE: Bifinho de quê? Não vai me dizer que foi aquele de lanchonete, que é mais couro do que carne.
-     네이지: 무슨 스테이크? 설마 매점에서 파는 그거 아니겠지, 고기보다 가죽에 가까운 거 말이야.
+     네이지: 무슨 스테이크? 설마 간이식당에서 파는 그거 아니겠지, 고기보다 가죽에 가까운 거 말이야.
 
 049. KAIO: Não, mãe, foi num restaurante bom, perto do trabalho. Já aprendi a escolher, não precisa se preocupar.
      카이우: 아니에요, 엄마. 직장 근처 괜찮은 식당이었어요. 고르는 법을 이미 배웠으니 걱정 마세요.
@@ -190,10 +190,10 @@
      네이지: 그 골키퍼는 재앙이야, 내가 늘 말했잖니. 네 아버지는 좋은 골키퍼도 버터가 따뜻할 때만 손에서 미끄러진다고 하셨지.
 
 053. KAIO: Pai tinha cada frase, né? Mas ele sempre defendia o time, mesmo quando a gente perdia feio.
-     카이우: 아빠는 정말 별말씀을 다 하셨죠? 그래도 우리가 크게 져도 항상 팀 편을 드셨어요.
+     카이우: 아빠는 정말 별별 말씀을 다 하셨죠? 그래도 우리가 크게 져도 항상 팀 편을 드셨어요.
 
 054. NEIDE: Defendia, sim. Falando em defesa, domingo vou à missa e depois vou à casa da dona Lourdes, a vizinha da igreja evangélica, tomar um café.
-     네이지: 그랬지. 수비 얘기가 나왔으니 말인데, 일요일에 미사 갔다가 복음교회 다니는 이웃 로르지스 부인 집에 커피 마시러 갈 거야.
+     네이지: 그랬지. 수비 얘기가 나왔으니 말인데, 일요일에 미사 갔다가 개신교 교회 다니는 이웃 로우르지스 부인 집에 커피 마시러 갈 거야.
 
 055. KAIO: Que legal, mãe. Vocês duas se dão superbem, mesmo com igrejas diferentes.
      카이우: 좋네요, 엄마. 두 분은 교회가 달라도 정말 잘 지내시네요.
@@ -246,7 +246,7 @@
      카이우: 어제 경기는 못 봤는데 어머니가 전화로 다 말해 주셨어요. 우리 팀이 졌고 골키퍼가 초보 같은 실수를 했대요.
 
 071. TADEU: Time pequeno sofre assim mesmo. O meu time de Recife faz dez anos que não ganha nada, mas eu continuo na arquibancada, cantando.
-     타데우: 작은 팀은 원래 그렇게 고생해요. 제 레시피 팀은 십 년째 아무것도 못 이겼는데 저는 여전히 관중석에서 노래해요.
+     타데우: 작은 팀은 원래 그렇게 고생해요. 제 헤시피 팀은 십 년째 아무것도 못 이겼는데 저는 여전히 관중석에서 노래해요.
 
 072. KAIO: Isso é amor de verdade, mermão. Quem torce só quando ganha não é torcedor, é cliente.
      카이우: 그건 진짜 사랑이네요, 친구. 이길 때만 응원하는 사람은 팬이 아니라 고객이에요.
@@ -268,8 +268,8 @@
 077. KAIO: Ninguém vai ver o senhor. Pede um pão com manteiga e um café, que é por minha conta, e a gente conversa sem pressa.
      카이우: 아무도 못 봅니다. 빵과 버터, 커피를 시키세요. 제가 사겠습니다. 서두르지 말고 이야기합시다.
 
-078. TIÃO: Obrigado. Eu faço esse trabalho há trinta anos e sempre fui um homem certinho. Nunca peguei nem um clipe da repartição.
-     티앙: 고맙습니다. 저는 이 일을 삼십 년 했고 늘 반듯한 사람이었습니다. 관청에서 클립 하나 가져간 적 없어요.
+078. TIÃO: Obrigado. Eu faço esse trabalho há quase trinta anos e sempre fui um homem certinho. Nunca peguei nem um clipe da repartição.
+     티앙: 고맙습니다. 저는 이 일을 삼십 년 가까이 했고 늘 반듯한 사람이었습니다. 관청에서 클립 하나 가져간 적 없어요.
 
 079. KAIO: Eu sei, e é por isso que estou aqui. Eu preciso entender como o alvará da Serra Dourada chegou à sua mesa.
      카이우: 압니다, 그래서 제가 여기 있는 겁니다. 세하 도우라다 허가서가 어떻게 당신 책상에 왔는지 이해해야 해요.
@@ -278,7 +278,7 @@
      티앙: 정상적인 절차는 책상 세 개를 거칩니다. 제 책상, 감독관 책상, 그리고 국장실이요. 그런데 이 허가서는 봉투에 담겨 이미 완성돼서 왔어요.
 
 081. KAIO: Pronto? Já com a assinatura e o carimbo? Quem entregou o envelope?
-     카이우: 완성돼서요? 서명과 인장이 이미 있었다고요? 봉투는 누가 가져왔죠?
+     카이우: 완성돼서요? 서명과 도장이 이미 있었다고요? 봉투는 누가 가져왔죠?
 
 082. TIÃO: Um motoboy, sem nome na jaqueta. Disse só que vinha de Brasília e que era urgente. O diretor mandou eu registrar sem perguntar nada.
      티앙: 오토바이 배달원인데 재킷에 이름도 없었어요. 브라질리아에서 왔고 급하다고만 했습니다. 국장님이 아무것도 묻지 말고 등록하라고 했어요.
@@ -331,7 +331,7 @@
      카이우: 이미 했어요. 걱정되는 게 하나 있어요. 배달원이 브라질리아에서 왔다고 했잖아요. 여기서 누가 봉투를 보냈을까요?
 
 098. HELENA: Boa pergunta. Vamos pedir ao Tadeu para levantar as empresas de motoboy que fazem entrega entre Brasília e Manaus na semana do alvará.
-     엘레나: 좋은 질문이에요. 타데우에게 허가서 주간에 브라질리아와 마나우스를 오간 오토바이 배송 업체를 조회하라고 시킬게요.
+     엘레나: 좋은 질문이에요. 타데우에게 허가서가 나온 주에 브라질리아와 마나우스를 오간 오토바이 배송 업체를 조회하라고 시킬게요.
 
 099. KAIO: E eu pedi ao Tião para guardar o envelope, se ele ainda tiver. Pode ter impressão digital ou até um endereço escrito a lápis.
      카이우: 그리고 티앙에게 봉투를 아직 갖고 있으면 보관해 달라고 했어요. 지문이나 연필로 쓴 주소가 있을 수도 있으니까요.
@@ -352,7 +352,7 @@
      엘레나: 그래서 앞으로는 티앙과 보안 전화와 공공장소에서만 이야기해요. 알겠죠?
 
 105. KAIO: Combinado, chefe. Eu volto agora para a sala e escrevo o relatório com calma.
-     카이우: 알겠습니다, 상관님. 지금 사무실로 돌아가서 차분히 보고서를 쓰겠습니다.
+     카이우: 알겠습니다, 팀장님. 지금 사무실로 돌아가서 차분히 보고서를 쓰겠습니다.
 
 
 ### 장면 8 — 마나우스(전화 연결), 수요일 저녁 (제 두 히우가 광산 회사 주소에 대해 알려 준다)
@@ -393,13 +393,13 @@
      카이우: 이해해요, 제. 이미 많이 했어요. 제가 마나우스에 가면 조용한 곳, 아침 시장 같은 데서 만나요.
 
 118. ZÉ: Feira é boa, tem muito movimento e ninguém repara em ninguém. Eu levo um tucumã e você leva o dinheiro do combinado.
-     제: 시장 좋지, 사람 많고 아무도 남을 눈여겨보지 않으니까. 나는 투쿠마를 가져가고 자네는 약속한 돈을 가져와.
+     제: 시장 좋지, 사람 많고 아무도 남을 눈여겨보지 않으니까. 나는 투쿠망을 가져가고 자네는 약속한 돈을 가져와.
 
 119. KAIO: Fechado. Eu levo o dinheiro e você guarda o tucumã, que eu não sou muito fã.
-     카이우: 좋아요. 저는 돈을 가져가고 제는 투쿠마를 챙기세요, 저는 그걸 별로 안 좋아해요.
+     카이우: 좋아요. 저는 돈을 가져가고 제는 투쿠망을 챙기세요, 저는 그걸 별로 안 좋아해요.
 
 120. ZÉ: Não gosta de tucumã? Rapaz, você é carioca de coração fraco. Até a próxima, e cuida da vida.
-     제: 투쿠마를 안 좋아한다고? 이 친구, 리우 사람이라 입맛이 약하군. 다음에 보자고, 몸조심하고.
+     제: 투쿠망을 안 좋아한다고? 이 친구, 리우 사람이라 속이 여리군. 다음에 보자고, 몸조심하고.
 
 
 ### 장면 9 — 브라질리아, ABIN 회의실, 목요일 오후 (세 사람이 서명 체인을 정리한다)
@@ -440,10 +440,10 @@
      타데우: 좋아요! 누가 물으면 사무실이 벨루오리존치에 있다고 해요. 어차피 아무도 확인 안 할 테니까요.
 
 133. HELENA: Belo Horizonte, uai? Sem querer ofender, mas só se for para vender pão de queijo. Eu falo que o escritório é em Goiânia.
-     엘레나: 벨루오리존치요, 어머? 기분 나쁘게 하려는 건 아니지만 빵을 파는 게 아니라면요. 사무실은 고이아니아라고 해요.
+     엘레나: 벨루오리존치요, 어머? 기분 나쁘게 하려는 건 아니지만 치즈빵 팔러 가는 게 아니라면요. 사무실은 고이아니아라고 해요.
 
 134. TADEU: Goiânia está ótimo, chefe, e eu preparo os cartões de visita e uma página na internet para a empresa de mentira.
-     타데우: 고이아니아 좋습니다, 상관님. 제가 가짜 회사 명함과 웹페이지를 준비할게요.
+     타데우: 고이아니아 좋습니다, 팀장님. 제가 가짜 회사 명함과 웹페이지를 준비할게요.
 
 135. HELENA: Então está decidido. Kaio, você viaja domingo. Eu aviso o Nilson, o piloto, que vai levar você até a região da mina.
      엘레나: 그럼 결정됐어요. 카이우, 일요일에 출발해요. 조종사 니우송에게 연락해서 광산 지역까지 데려가게 할게요.
@@ -481,7 +481,7 @@
      카이우: 걱정 마세요. 그 전에 루이자에게 전화해서 며칠 자리를 비운다고 말해야 해요. 이제 익숙해졌어요.
 
 146. HELENA: A Luíza é uma santa, e olha que eu falo isso sem exagero. Dá um beijo nela por mim.
-     엘레나: 루이자는 성인이에요, 과장이 아니에요. 제 몫까지 뽀뽀해 줘요.
+     엘레나: 루이자는 성녀예요, 과장이 아니에요. 제 몫까지 뽀뽀해 줘요.
 
 147. KAIO: Dou sim. Boa noite, Helena, e obrigado por confiar em mim nesse caso.
      카이우: 그럴게요. 안녕히 주무세요, 엘레나. 이번 사건에서 저를 믿어 주셔서 고맙습니다.

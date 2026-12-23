@@ -33,7 +33,7 @@
 002. HELENA: Conversa sem papel e sem testemunha é a minha favorita, major. Mas eu aviso que a minha memória é boa, e que o que eu ouvir de manhã eu repito de tarde, na hora certa.
      엘레나: 서류도 증인도 없는 대화는 제가 제일 좋아하죠, 소령님. 다만 제 기억력은 좋고, 아침에 들은 건 오후에 적절한 때 되풀이한다는 걸 알려 드립니다.
 
-003. ARAGÃO: Dona Helena, bom dia. A senhora sempre direta, eu aprecio. Vou ir direto ao ponto, então: a ABIN mandou um agente à fronteira sem avisar o meu gabinete. Isso me incomodou bastante.
+003. ARAGÃO: Dona Helena, bom dia. A senhora é sempre direta, eu aprecio. Vou direto ao ponto, então: a ABIN mandou um agente à fronteira sem avisar o meu gabinete. Isso me incomodou bastante.
      아라가웅: 엘레나 팀장, 좋은 아침입니다. 항상 직설적이시군요, 마음에 듭니다. 그럼 저도 곧바로 본론으로 가겠습니다. ABIN이 우리 사무실에 알리지 않고 국경에 요원을 보냈습니다. 매우 불쾌했습니다.
 
 004. HELENA: General, a ABIN não precisa avisar o gabinete de ninguém quando faz levantamento de rotina. E o senhor sabe que a lei me protege nisso, o que eu agradeço todos os dias antes do café.
@@ -60,7 +60,7 @@
 011. HELENA: O prazer foi todo meu, major. Todo meu, e bastante caro, diga-se de passagem. Nó, esse homem tem um olhar de quem já escolheu o final do filme.
      엘레나: 즐거움은 전적으로 제 쪽이었죠, 소령님. 전부 제 몫이고 값도 꽤 비쌌고요. 어휴, 저 사람은 영화 결말을 이미 고른 사람의 눈빛이에요.
 
-012. TADEU: Chefe, estou te ligando do laboratório, e quando a senhora sair do corredor, me avisa se o general falou alguma coisa sobre uma visita à fronteira. Eu vi uma reserva de hotel em nome do gabinete dele numa cidade pequena, e achei esquisito.
+012. TADEU: Chefe, estou ligando do laboratório e, quando a senhora sair do corredor, me avise se o general falou alguma coisa sobre uma visita à fronteira. Eu vi uma reserva de hotel em nome do gabinete dele numa cidade pequena, e achei esquisito.
      타데우: 팀장님, 실험실에서 전화드리는데, 복도 대화가 끝나면 장군이 국경 방문에 대해 뭔가 말했는지 알려 주세요. 작은 도시에 그의 사무실 명의로 된 호텔 예약을 봤는데 이상해서요.
 
 013. HELENA: Eu já estou indo para a sala de segurança, Tadeu. E guarde essa reserva num arquivo separado, com data e hora, que eu não esqueço nenhum detalhe que um general deixa cair.
@@ -86,13 +86,13 @@
      엘레나: 이 일을 하는 사람들의 오랜 원칙이 있어요. 진실에 가까울수록 좋다는 거요. 전부 거짓말하면 전부 기억해야 해요. 피할 수 없는 부분만 거짓말하면 기억이 당신 편이 돼요.
 
 020. TADEU: Então a gente monta assim: você é funcionário público de verdade, de um órgão de apoio federal, e está verificando um relato sobre o incidente do rio. Só não diz o nome do órgão, nem que está investigando o vídeo.
-     타데우: 그래서 이렇게 짜요. 당신은 진짜 공무원이고 연방 지원 기관 소속이며 강에서 일어난 사건에 대한 얘기를 확인하는 중이에요. 기관 이름이랑 영상을 조사한다는 것만 말하지 않는 거죠.
+     타데우: 그래서 이렇게 짜요. 당신은 진짜 공무원이고 연방 지원 기관 소속이며 강에서 일어난 사건에 대한 얘기를 확인하는 중이에요. 기관 이름이랑, 영상을 조사한다는 것만 말하지 않는 거죠.
 
 021. KAIO: Então eu não vou mentir sobre quem eu sou, só sobre o que eu estou procurando. Isso eu consigo sustentar, porque o meu nome de verdade e a minha cara de preocupado são autênticos.
-     카이우: 그러니까 내가 누구인지는 거짓말하지 않고, 무엇을 찾는지만 거짓말하는 거군요. 그건 버틸 수 있어요. 내 진짜 이름과 걱정스러운 얼굴은 진짜니까요.
+     카이우: 그러니까 제가 누구인지는 거짓말하지 않고, 무엇을 찾는지만 거짓말하는 거군요. 그건 버틸 수 있어요. 제 진짜 이름과 걱정스러운 얼굴은 진짜니까요.
 
 022. HELENA: Quase isso. O nome você ainda esconde, mas o primeiro nome pode ser o verdadeiro, e a profissão pode ser "funcionário do governo", que é verdade. Em Tapiraí, mentira pequena descoberta custa uma porta fechada para sempre.
-     엘레나: 거의 맞아요. 성은 계속 숨기지만 이름은 진짜를 써도 되고, 직업은 '정부 공무원'이라고 하면 사실이에요. 타피라이에선 들킨 작은 거짓말이 영원히 닫힌 문 값을 치르게 해요.
+     엘레나: 거의 맞아요. 성은 계속 숨기지만 이름은 진짜를 써도 되고, 직업은 '정부 공무원'이라고 하면 사실이에요. 타피라이에선 들킨 작은 거짓말은 영원히 닫힌 문이라는 대가를 치러요.
 
 023. KAIO: E se perguntarem por que eu fui até lá sem convite?
      카이우: 초대도 없이 왜 갔느냐고 물으면요?
@@ -135,7 +135,7 @@
      카이우: 약속할게, 루이자. 약속한 단어는 여전히 '비'야. '비가 왔어'라고 하면 계획 밖의 일이 있다는 뜻이야. 안심해, 나는 침착하게 중심 잡고 있어.
 
 036. LUÍZA: Eu confio em você, mas confiar não me impede de sentir saudade. Amanhã eu vou à missa das sete com a minha mãe, e vou pedir proteção para você e para todo mundo que está trabalhando longe de casa.
-     루이자: 당신을 믿지만 믿는다고 보고픔이 사라지진 않아. 내일 어머니와 7시 미사에 가서 당신과 집을 멀리 떠나 일하는 모든 사람을 위한 보호를 청할 거야.
+     루이자: 당신을 믿지만 믿는다고 보고픔이 사라지진 않아. 내일 어머니와 7시 미사에 가서 당신과, 집을 멀리 떠나 일하는 모든 사람을 위해 보호를 청할 거야.
 
 037. KAIO: Obrigado, meu amor. Isso vale mais do que qualquer equipamento que eu carrego na mochila. Dá um beijo no Ícaro e diz que o Azulão vai dar a volta por cima, mesmo que seja só em 2030.
      카이우: 고마워, 내 사랑. 배낭에 든 어떤 장비보다 값져. 이카루에게 뽀뽀해 주고, 아줄랑은 2030년이 되더라도 다시 일어설 거라고 전해 줘.
@@ -228,7 +228,7 @@
 
 ### 장면 6 — 타피라이 선착장 가장자리, 정오 (입장 의례와 기다림)
 066. BIRA: Chegamos. Agora você fica aqui, no pé da escada de barro, e eu subo primeiro pra avisar. Ninguém entra na aldeia sem que alguém vá anunciar. É a nossa porteira.
-     비라: 도착했어요. 이제 진흙 계단 아래에 있어요, 내가 먼저 올라가 알릴게요. 알리는 사람이 없으면 아무도 마을에 못 들어가요. 우리의 문이죠.
+     비라: 도착했어요. 이제 여기 진흙 계단 아래에서 기다려요, 내가 먼저 올라가 알릴게요. 알리는 사람이 없으면 아무도 마을에 못 들어가요. 우리의 문이죠.
 
 067. KAIO: Entendido, eu espero. Posso sentar nessa pedra, ou isso também é falta de respeito?
      카이우: 알겠어요, 기다릴게요. 저 돌에 앉아도 되나요, 아니면 그것도 무례인가요?
@@ -292,7 +292,7 @@
      이라세마: 아름다운 말이네요, 그렇게 말한 사람은 사람의 마음을 가졌어요. 하지만 아름답다고 충분하진 않아요. 당신은 우리가 조심스레 간직하는 걸 청하고 있어요. 한마디 하기 전에 다른 이들과 생각해야 해요.
 
 087. KAIO: Eu entendo, e agradeço desde já por ter me ouvido. Posso esperar o tempo que for preciso, desde que a senhora me diga se devo ficar por perto ou voltar para a cidade.
-     카이우: 이해하고 들어 주신 것만으로도 감사드립니다. 필요한 만큼 기다릴 수 있으니, 가까이 머물지 도시로 돌아갈지만 알려 주시면 됩니다.
+     카이우: 이해합니다. 들어 주신 것만으로도 감사드립니다. 필요한 만큼 기다릴 수 있으니, 가까이 머물지 도시로 돌아갈지만 알려 주시면 됩니다.
 
 088. IRACEMA: Fique. O Bira vai arrumar um canto na casa dos visitantes, que fica longe da minha. E amanhã, quando o sol estiver alto, a gente conversa de novo. Hoje, só olhe e aprenda a não perguntar.
      이라세마: 머물러요. 비라가 방문자의 집에 자리를 마련할 거예요, 내 집에서 먼 곳이에요. 내일 해가 높이 뜨면 다시 얘기해요. 오늘은 보고 질문하지 않는 법을 배워요.
@@ -334,8 +334,8 @@
 100. IRACEMA: Esse homem tinha razão. E onde ele está agora? Se ele estivesse aqui, eu gostaria de fazer duas perguntas.
      이라세마: 그 사람 말이 맞아요. 지금은 어디에 있나요? 여기 있다면 두 가지 질문을 하고 싶군요.
 
-101. KAIO: Em Brasília, trabalhando, e eu aviso que ele mandaria lembranças. Ele é um homem tranquilo, que gosta de ditado e de café forte.
-     카이우: 브라질리아에서 일하고 계십니다. 안부를 전하셨을 겁니다. 차분한 분이고 속담과 진한 커피를 좋아하십니다.
+101. KAIO: Em Brasília, trabalhando, e eu garanto que ele mandaria lembranças. Ele é um homem tranquilo, que gosta de ditado e de café forte.
+     카이우: 브라질리아에서 일하고 계십니다. 안부를 전하셨을 거라고 장담합니다. 차분한 분이고 속담과 진한 커피를 좋아하십니다.
 
 102. IRACEMA: Café forte é uma coisa que a gente entende. Está bem, Kaio, você pode ficar. Mas existe uma condição que eu quero que você aceite antes de dormir: nenhuma pergunta sobre o que a gente guarda até eu mesma tocar no assunto.
      이라세마: 진한 커피는 우리도 이해해요. 좋아요, 카이우, 머물러도 돼요. 다만 자기 전에 받아들일 조건이 있어요. 내가 직접 꺼내기 전엔 우리가 간직한 것에 대해 질문하지 않는 거예요.
@@ -386,7 +386,7 @@
 117. BIRA: De nada, mano. Agora dorme, que amanhã a vovó acorda antes do sol e vai querer te encontrar com cara de gente descansada. E reza um pouquinho, se quiser, que ajuda.
      비라: 천만에요, 형. 이제 자요, 내일 할머니는 해보다 일찍 일어나서 푹 쉰 얼굴의 당신을 만나고 싶어 하실 거예요. 원하면 기도도 조금 하세요, 도움이 돼요.
 
-118. BIRA: Antes de dormir, uma curiosidade: sua esposa, ela é de onde? Eu vi uma foto na carteira quando você abriu pra pagar o café, desculpa a abelhice.
+118. BIRA: Antes de dormir, uma curiosidade: sua esposa, ela é de onde? Eu vi uma foto na carteira quando você abriu pra pagar o café, desculpa a abelhudice.
      비라: 자기 전에 궁금한 게 있어요. 부인은 어디 출신이에요? 커피값 내려고 열 때 지갑에서 사진을 봤어요, 참견해서 미안해요.
 
 119. KAIO: Brasília mesmo, professora de História. Ela dá aula pra adolescente, e consegue explicar a Revolução Francesa com piada de internet. Tem mais jeito com a juventude do que eu com o relógio.
@@ -421,7 +421,7 @@
      카이우: 나쁜 소식은요?
 
 129. TADEU: O general Aragão marcou uma visita oficial à fronteira para daqui a seis dias, com a imprensa e tudo. Se a gente não tiver algo concreto até lá, o discurso dele vai ser sobre atravessar a tal linha vermelha.
-     타데우: 아라가웅 장군이 엿새 뒤 언론까지 동반한 국경 공식 방문을 잡았어요. 그때까지 구체적인 걸 못 얻으면 그의 연설은 그 붉은 선을 넘는 얘기가 될 거예요.
+     타데우: 아라가웅 장군이 엿새 뒤 언론까지 동반한 국경 공식 방문을 잡았어요. 그때까지 구체적인 걸 못 얻으면 그의 연설은 그 레드라인을 넘는 얘기가 될 거예요.
 
 130. HELENA: Seis dias. Kaio, você tem seis dias para conquistar a confiança de uma comunidade que levou séculos para aprender a desconfiar. A gente se vira, mas não vai ser fácil. Respeite o ritmo da dona Iracema, e eu cuido do resto aqui.
      엘레나: 엿새. 카이우, 수 세기 동안 의심하는 법을 익힌 공동체의 신뢰를 6일 안에 얻어야 해요. 우리는 어떻게든 해내지만 쉽진 않을 거예요. 이라세마 어르신의 속도를 존중해요, 나머지는 제가 여기서 맡을게요.

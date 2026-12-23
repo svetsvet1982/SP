@@ -43,7 +43,7 @@
      엘레나: 벌써 알았어요, 타데우. 이 집에서 망가지는 건 망가지기도 전에 제가 알아요. 오늘 고쳐 놔요. 이번 주에 중요한 손님이 오니까.
 
 007. KAIO: Pra quem chegou no meio da história: faz três meses da reunião de segunda-feira na sede da Alvorada, em maio, quando o engenheiro nos deu o aditivo sete e a carta de fiança, e o caso foi esfriando. Agora ele voltou a escrever, e a gente vai reaproximar com nomes e cartões novos, porque a Alvorada já viu a nossa cara uma vez.
-     카이우: 중간에 합류한 사람들을 위해 말하자면, 오 월 알보라다 본사 월요일 회의에서 엔지니어가 추가 합의서 7호와 보증서를 건넨 지 석 달이 지났고 사건은 식어 갔어요. 이제 그가 다시 연락해 왔고, 알보라다가 우리 얼굴을 한 번 봤으니 새 이름과 명함으로 재접근할 거예요.
+     카이우: 중간에 합류한 사람들을 위해 말하자면, 5월 알보라다 본사 월요일 회의에서 엔지니어가 추가 합의서 7호와 보증서를 건넨 지 석 달이 지났고 사건은 식어 갔어요. 이제 그가 다시 연락해 왔고, 알보라다가 우리 얼굴을 한 번 봤으니 새 이름과 명함으로 재접근할 거예요.
 
 008. JÚLIA: O Marcos Veloso, que mandou ontem pelo canal do Tadeu uma planilha nova que não bate com a obra do viaduto, certo? Ele já nos conhece, mas pra Alvorada a gente vai ser gente nova.
      줄리아: 마르쿠스 벨로주 씨죠? 어제 타데우 씨 채널로 고가도로 공사랑 안 맞는 새 엑셀 표를 보낸 사람이요. 그는 우리를 이미 알지만 알보라다에는 우리가 새 얼굴이 되겠죠.
@@ -55,7 +55,7 @@
      엘레나: 그래서 오늘 수업은 그가 할 말이 아니라 그와 일하게 될 장소에 관한 거예요. 목요일까지 누가 이 차고를 알아내면 마르쿠스는 입도 떼기 전에 끝장나요.
 
 011. BRUNO: Então a aula de hoje é sobre casa segura, aquele negócio de usar um lugar todo dia fingindo que é um lugar qualquer.
-     브루누: 그러니까 그러니까 오늘은 안가 수업이군요. 아무 곳도 아닌 척하며 한 장소를 매일 쓰는 그거요.
+     브루누: 그러니까 오늘은 안가 수업이군요. 아무 곳도 아닌 척하며 한 장소를 매일 쓰는 그거요.
 
 012. KAIO: Mais ou menos, Bruno, só que o difícil não é fingir que não está preocupado, é realmente não ficar preocupado, porque quem entra numa garagem com cara de assustado já avisou a todo mundo que tem alguma coisa a esconder.
      카이우: 비슷해요, 브루누. 근데 어려운 건 걱정 안 하는 척이 아니라 정말로 걱정하지 않는 거예요. 겁먹은 얼굴로 차고에 들어가면 숨길 게 있다고 온 세상에 알리는 셈이거든요.
@@ -86,7 +86,7 @@
      카이우: 영화는 재밌지만 현실에서 들통나게 하는 건 패턴이에요. 우리는 풍경의 일부가 되고 싶어요. 같은 시간, 같은 모습으로 도착하고 동네가 이미 기대하는 것과 다른 움직임은 없는 거예요.
 
 021. KAIO: Vou desenhar no quadro. Aqui a porta da frente, que fica só pra cliente de fachada; aqui a saída dos fundos, pro beco; aqui o ponto de onde o vizinho da frente enxerga tudo; e aqui o portão onde a gente nunca estaciona.
-     카이우: 칠판에 그릴게요. 여기 정문은 위장용 손님만 쓰고, 여기 뒷문은 골목으로 나가요. 여기는 맞은편 이웃이 다 내다보이는 자리, 여기는 우리가 절대 주차하지 않는 대문이에요.
+     카이우: 칠판에 그릴게요. 여기 정문은 위장용 손님만 쓰고, 여기 뒷문은 골목으로 나가요. 여기는 맞은편 이웃이 전부 내다볼 수 있는 자리, 여기는 우리가 절대 주차하지 않는 대문이에요.
 
 022. BRUNO: Duas saídas, então. Na polícia, a gente também invadia pensando primeiro na saída que o suspeito ia usar.
      브루누: 그러니까 출구가 둘이군요. 경찰 때도 침입할 때 먼저 용의자가 쓸 출구를 생각했습니다.
@@ -124,7 +124,7 @@
 033. JÚLIA: Existe prova? Ninguém me falou que existia prova, dona Helena, e eu estudei só a parte da teoria.
      줄리아: 시험이 있나요? 아무도 시험이 있다고 말 안 했어요, 엘레나 선생님. 저는 이론 부분만 공부했는데요.
 
-034. HELENA: A prova é a quinta-feira, Júlia, e quem reprova ali não tem segunda chamada. Por isso eu prefiro que você pergunte tudo agora do que improvise depois.
+034. HELENA: A prova é a quinta-feira, Júlia, e quem reprova ali não tem segunda chamada. Por isso eu prefiro que você pergunte tudo agora a improvisar depois.
      엘레나: 시험은 목요일이에요, 줄리아, 거기서 떨어지면 재시험은 없어요. 그래서 나중에 즉흥으로 하느니 지금 다 물어보는 편이 낫죠.
 
 ### 장면 3 — 리우, 네이지 부인의 아파트, 정오 직전 (카이우가 점심시간에 어머니와 전화로 수다를 떤다)
@@ -153,7 +153,7 @@
      카이우: 엄마는 뉴스를 너무 많이 보세요. 그러다 혈압이 오르면 계단 이웃 줄레이지 아줌마가 호르지 아저씨가 TV를 끈 게 맞았다고 하실 거예요.
 
 043. NEIDE: Ela que não se meta, né? Mulher que mete o bedelho em tudo e acha que sabe da vida de todo mundo. Ontem no terço, ela veio me dizer que o time do Tijuca Atlético vai cair de divisão.
-     네이지: 그 사람은 참견 말라고 해. 모든 일에 끼어들어서 남의 인생을 다 아는 줄 알지. 어제 묵주 기도 모임에서 티주카 아틀레치쿠가 강등될 거라고 하더라.
+     네이지: 그 사람은 참견 말라고 해. 모든 일에 끼어들어서 남의 인생을 다 아는 줄 알지. 어제 묵주 기도 모임에서 치주카 아틀레치쿠가 강등될 거라고 하더라.
 
 044. KAIO: Ela falou isso no terço? Meu Deus, a senhora tinha que ter rezado uma Ave-Maria extra pelo Azulão e uma Ave-Maria extra pela língua dela.
      카이우: 묵주 기도 모임에서 그런 소릴 했대요? 세상에, 엄마는 아줄랑을 위해 성모송 한 번 더, 그 아줌마 입을 위해 또 한 번 더 바치셨어야죠.
@@ -175,7 +175,7 @@
      줄리아: 들려요, 타데우. 저를 비올레타라고 불러요, 제가 정한 별칭이에요. 제가 웃으며 나가면 브루누가 버스 정류장에서 얼굴을 찡그리고 있어서일 거예요.
 
 050. BRUNO: Eu não faço careta, Violeta, faço cara de homem concentrado. E o meu codinome é Tatu, porque eu sou lento, resistente e ando com a cabeça baixa.
-     브루누: 나는 찡그리는 게 아니라 집중한 남자의 표정을 짓는 거예요, 비올레타. 내 암호명은 타투예요, 느리고 단단하고 고개 숙이고 걷거든요.
+     브루누: 저는 찡그리는 게 아니라 집중한 남자의 표정을 짓는 거예요, 비올레타. 제 암호명은 타투예요, 느리고 단단하고 고개 숙이고 걷거든요.
 
 051. KAIO: Tatu, você sai primeiro e faz a ronda de dez pontos que a gente desenhou em volta da garagem: padaria, farmácia, banca de jornal, o ponto de ônibus, a loja de ferragens e assim por diante. Violeta, você entra daqui a quinze minutos e preenche a ficha de normalidade: quem é de casa e quem é novo.
      카이우: 타투, 먼저 나가서 차고 주변에 그려 둔 열 군데를 돌아요. 빵집, 약국, 신문 가판대, 버스 정류장, 철물점 등등. 비올레타는 십오 분 뒤에 들어와서 평소 점검표를 채워요. 동네 사람이 누구고 새로 온 사람이 누군지요.
@@ -184,7 +184,7 @@
      브루누: 빵집을 나왔어요. 먹을 생각 없던 치즈빵을 산 건 구실을 만들려고요. 계산대 아가씨는 매일 여덟 시에 빵 사는 차고 청년을 이미 알아요. 이건 평소 모습으로 치는 거죠?
 
 053. JÚLIA: Conta, e eu anotei. Estou três quadras atrás, e o homem de camisa azul entrou numa loja de celular. Ele ainda não saiu, então por enquanto é só um cliente, mas eu pus na coluna dos desconhecidos.
-     줄리아: 쳐요, 적었어요. 저는 세 블록 뒤인데 파란 셔츠 남자가 휴대폰 가게에 들어갔어요. 아직 안 나왔으니 지금은 그냥 손님이지만 모르는 사람 칸에 넣었어요.
+     줄리아: 인정돼요, 적었어요. 저는 세 블록 뒤인데 파란 셔츠 남자가 휴대폰 가게에 들어갔어요. 아직 안 나왔으니 지금은 그냥 손님이지만 모르는 사람 칸에 넣었어요.
 
 054. TADEU: Anotado. A câmera da esquina mostra uma mulher de boné vermelho que passou duas vezes no mesmo enquadramento, uma no sentido contrário. Fica de olho nela, Tatu, mas sem chegar perto.
      타데우: 기록했어요. 모퉁이 카메라에 빨간 모자 쓴 여자가 같은 화면을 두 번 지나갔고 한 번은 반대 방향이었어요. 타투, 눈여겨보되 가까이 가진 마요.
@@ -239,7 +239,7 @@
      타데우: 죄송해요, 팀장님. 근데 보세요, 세상에. 마르쿠스의 표를 읽었는데, 철강 부족으로 공사가 두 번 멈춘 고가도로에 증액이 삼십이 퍼센트였어요.
 
 071. BRUNO: Trinta e dois por cento é muito acima do que a lei tolera. Quando eu estava na polícia, a gente via aditivo de dez, doze por cento, e já mandava a papelada pro tribunal de contas.
-     브루누: 삼십이 퍼센트는 법이 허용하는 것보다 훨씬 많아요. 경찰 때는 십, 십이 퍼센트 증액만 봐도 서류를 회계 법원으로 보냈어요.
+     브루누: 삼십이 퍼센트는 법이 허용하는 것보다 훨씬 많아요. 경찰 때는 십, 십이 퍼센트 증액만 봐도 서류를 회계감사원으로 보냈어요.
 
 072. JÚLIA: Mas quem é que aprova um aditivo desses? Quer dizer, tem que ter alguém dentro do governo, ou da empresa fiscalizadora, que assina e olha pro outro lado.
      줄리아: 그런 증액은 누가 승인하죠? 정부 안이나 감독 업체에 서명하고는 눈을 돌리는 사람이 있어야 하잖아요.
@@ -253,7 +253,7 @@
 075. TADEU: A hipótese mais bonita que eu tenho é a de comer pastel de feira depois desse almoço. Bora lá, alguém me acompanha, ou eu vou ter que comer sozinho feito um sertanejo abandonado?
      타데우: 제가 가진 가장 멋진 가설은 이 점심 후에 시장 파스텔을 먹는 거예요. 같이 갈 사람 있어요, 아니면 버려진 세르탄 가수처럼 혼자 먹어야 해요?
 
-076. JÚLIA: Eu vou, Tadeu, tá ligado que só se você prometa não contar o caso da sua tia que tentou furar a fila do pastel com a bengala de outra pessoa.
+076. JÚLIA: Eu vou, Tadeu, mas só se você prometer não contar o caso da sua tia que tentou furar a fila do pastel com a bengala de outra pessoa.
      줄리아: 저는 갈게요, 타데우. 이모님이 다른 사람의 지팡이를 들고 파스텔 줄에 새치기하려던 이야기를 안 하겠다고 약속하면요.
 
 077. TADEU: Prometo, mas a bengala era minha, viu? A tia só tava emprestando. Foi uma pernambucana exercendo o direito dela de ter pressa.
@@ -264,7 +264,7 @@
      타데우: 이제 지루하지만 중요한 부분이에요. 마르쿠스는 키패드 달린 단순한 기기를 받을 거예요. 카메라도 인터넷도 없고, 읽고 나면 지워지는 암호 메시지만 되는 거죠.
 
 079. BRUNO: E se ele quiser usar o celular dele, tipo, só pra mandar um "tudo bem" pra gente? Tem gente que não consegue resistir a mandar um zap.
-     브루누: 만약 자기 휴대폰을 쓰고 싶어 하면요? 그냥 "괜찮아요" 한마디 보내려고요. 잡잡을 참지 못하는 사람도 있잖아요.
+     브루누: 만약 자기 휴대폰을 쓰고 싶어 하면요? 그냥 "괜찮아요" 한마디 보내려고요. 문자 하나 보내는 걸 참지 못하는 사람도 있잖아요.
 
 080. TADEU: Aí a regra é clara: o celular dele fica em casa, desligado e dentro de uma caixa de metal, que é pra ninguém usar o microfone dele sem ele saber. E eu vou perguntar a cada encontro se ele cumpriu.
      타데우: 그땐 규칙이 분명해요. 그의 휴대폰은 집에 꺼 둔 채 금속 상자 안에 두는 거예요, 본인 모르게 마이크를 못 쓰게요. 만날 때마다 지켰는지 제가 물어볼 거고요.
@@ -359,13 +359,13 @@
      마르쿠스: 넷째, 필라르가 수많은 껍데기 회사에 "컨설팅 비용"을 내고, 그 일부가 증액을 승인한 사람에게 돌아가요. 돈은 한 바퀴 돌지만 늘 있어야 할 곳으로 가요.
 
 110. JÚLIA: A parte da Pilar me interessa, porque eu fiz um curso de análise financeira e uma empresa pequena que fatura demais é sempre o primeiro sinal de alerta. Você tem o nome dos sócios?
-     줄리아: 필라르 부분이 흥미로워요. 저는 재무 분석 과정을 들었는데, 작은 회사의 과도한 매출은 항상 첫 경고 신호예요. 사주 이름을 아세요?
+     줄리아: 필라르 부분이 흥미로워요. 저는 재무 분석 과정을 들었는데, 작은 회사의 과도한 매출은 항상 첫 경고 신호예요. 동업자 이름을 아세요?
 
 111. MARCOS: Um deles se chama Adriano Lopes, que aparece nas reuniões como "o parceiro de confiança". O outro eu nunca vi, e ninguém na empresa sabe dizer quem é. Isso me incomoda faz tempo.
      마르쿠스: 한 명은 아드리아누 로페스인데 회의에 "믿을 만한 파트너"로 나와요. 다른 한 명은 본 적이 없고 회사 누구도 누구인지 몰라요. 그게 오래전부터 신경 쓰였어요.
 
 112. KAIO: Um sócio invisível é sempre a parte mais interessante da história. Mas a gente anda por partes, uma coisa de cada vez. O que você disse que ia acontecer na sexta da semana que vem, no Rio?
-     카이우: 보이지 않는 사주는 늘 이야기에서 가장 흥미로운 부분이죠. 하지만 하나씩 가요. 다음 주 금요일에 리우에서 일어난다고 하신 게 뭐였죠?
+     카이우: 보이지 않는 동업자는 늘 이야기에서 가장 흥미로운 부분이죠. 하지만 하나씩 가요. 다음 주 금요일에 리우에서 일어난다고 하신 게 뭐였죠?
 
 113. MARCOS: Vai ter, na sexta da semana que vem, uma reunião de assinatura de um aditivo grande, de uns duzentos milhões, numa sala do escritório da Alvorada, perto do porto. O Gilberto me chamou pra "dar suporte técnico", mas acho que ele quer testemunhas cúmplices.
      마르쿠스: 항구 근처 알보라다 사무실 회의실에서 이억 헤알쯤 되는 큰 증액 서명 회의가 있어요. 질베르투가 "기술 지원"을 하라고 불렀는데, 공범이 될 증인을 원하는 것 같아요.
@@ -402,7 +402,7 @@
      카이우: 다 말했네. 내 일은 대가를 최소로 만들고, 그 사람이 자기가 뭘 하는지 알게 하고, 계속하게 하려고 영웅이라고 부추기지 않는 거야.
 
 124. LUÍZA: Então você já está fazendo a coisa certa. E eu vou te dar um conselho de professora: dorme, porque quem decide cansado sempre decide pior. Amanhã você vê isso com a cabeça fria.
-     루이자: 그럼 이미 맞게 하고 있는 거야. 교사로서 조언 하나 할게. 자, 피곤할 때 결정하면 늘 더 나쁘게 결정해. 내일 냉정한 머리로 다시 봐.
+     루이자: 그럼 이미 맞게 하고 있는 거야. 교사로서 조언 하나 할게. 이만 자, 피곤할 때 결정하면 늘 더 나쁘게 결정해. 내일 냉정한 머리로 다시 봐.
 
 125. KAIO: Você é a melhor consultora que eu tenho, mesmo sem saber de nada. Aliás, o Ícaro mandou mensagem hoje dizendo que quer jantar com a gente no sábado e trazer aquele vinho português que ele ganhou.
      카이우: 아무것도 모르면서 내 최고의 자문위원이야. 참, 이카루가 오늘 토요일에 우리랑 저녁 먹고 선물 받은 포르투갈 와인을 가져오고 싶다고 메시지 보냈어.
@@ -439,7 +439,7 @@
      엘레나: 오래된 파일을 확인해야 하는데 전화로 할 얘기는 아니에요. 내일 아침 여덟 시, 차고에서 진한 커피와 함께 해요. 자요, 카이우, 이번 주는 길 테니까.
 
 136. KAIO: Boa noite, chefa. E, se me permite o comentário, eu fico com a sensação de que essa história tem um sócio invisível demais pra ser só coincidência.
-     카이우: 안녕히 주무세요, 팀장님. 그리고 한마디만 하자면, 이 이야기엔 우연이라기엔 너무 보이지 않는 사주가 있다는 느낌이 들어요.
+     카이우: 안녕히 주무세요, 팀장님. 그리고 한마디만 하자면, 이 이야기엔 우연이라기엔 너무 보이지 않는 동업자가 있다는 느낌이 들어요.
 
 137. HELENA: Eu também sinto isso, e é exatamente o que eu não gosto. Boa noite, Kaio. Antes de dormir, confira se a janela está trancada e olhe uma vez a rua. Não é paranoia, é hábito.
      엘레나: 저도 그렇게 느끼고, 바로 그게 마음에 안 들어요. 잘 자요, 카이우. 자기 전에 창문이 잠겼는지 확인하고 길을 한 번 내다봐요. 편집증이 아니라 습관이에요.
@@ -451,5 +451,5 @@
      엘레나: 너무 이상하네요. 미나스에서 밤에 화분에 물 주는 건 더 나쁜 걸 숨길 때나 정상이에요. 소란 피우지 말고 그 집 번호를 적어 아침에 보내요. 그냥 일상 절차예요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 마르쿠스가 말한 필라르 엔지니어링의 보이지 않는 두 번째 사주, 밤 열한 시에 화분에 물 주던 이웃 할머니(우연일 수도 있는 감시 신호), 이카루가 토요일 저녁에 가져오겠다는 포르투갈 와인의 바뀌는 출처
+- 복선: 마르쿠스가 말한 필라르 엔지니어링의 보이지 않는 두 번째 동업자, 밤 열한 시에 화분에 물 주던 이웃 할머니(우연일 수도 있는 감시 신호), 이카루가 토요일 저녁에 가져오겠다는 포르투갈 와인의 바뀌는 출처
 - 다음 화로 이어지는 끈: 리우 알보라다 사무실에서의 증액 서명 회의(다음 주 금요일)에 카이우와 줄리아가 보험 컨설턴트 위장으로 들어가기로 한 것

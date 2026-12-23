@@ -1,7 +1,7 @@
 # 8부 15화 — A casa do coronel (대령의 집)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 루안다 카쿠아쿠 외곽의 구금 시설 · 브라질리아(ABIN 상황실, 카이우의 집) · 전화 연결(리스본·마푸투)  · 시점/날짜: 8부 3막 종결, 14화 직후부터 구금 이틀째 밤까지
+> - 무대: 루안다 카쿠아쿠 외곽의 구금 시설 · 브라질리아(ABIN 상황실, 카이우의 집) · 전화 연결(리스본·마푸투) · 시점/날짜: 8부 3막 종결, 14화 직후부터 구금 이틀째 밤까지
 > - 등장인물: KAIO, CABO TOMÁS(경비, 31세), MAJOR FIRMINO(심문 담당, 48세), JOAQUIM MBALA, CORONEL ZACARIAS, HELENA, TADEU, DRA. INÊS MARQUES, AMÉLIA NHANTUMBO, LUÍZA, DONA NEIDE
 > - 난이도: B1~B2 · 첩보 기술: 구금 환경 판독(leitura do ambiente de cativeiro) — 소리·식사 시간·납품 용기 라벨·벽의 흔적으로 시간과 장소와 주인을 추정하고, 대화 유도(elicitation)로 경비에게서 정보를 얻는 기술 · 일상 대화 장면: 장면 2(경비와의 잡담: 축구·음식), 장면 5(루이자·네이지 부인: 종교·음식·걱정)
 > - 말투·방언 포인트: 카이우 리우식(caraca, pô, tá ligado), 엘레나 미나스식(uai, trem, nó), 타데우 페르남부쿠식(oxente, visse?), 자카리아스·토마스·피르미누는 앙골라 억양을 약하게 반영한 PT-BR(대사 표기는 표준). 폭력은 직접 묘사하지 않고 대사와 심리로만 다룸.
@@ -67,7 +67,7 @@
      카이우: 안녕하세요, 하사님. 감사하지만 제가 어디 있고 왜 끌려왔는지 알고 싶군요. 제가 아는 한 그건 납치라고 부르거든요.
 
 015. TOMÁS: Sequestro é palavra pesada, senhor. Aqui a gente chama de acolhimento, e as perguntas o major responde depois do pão.
-     토마스: 납치는 무거운 말이에요, 선생님. 여기선 환대라고 부르고 질문은 빵 드신 뒤에 소령님이 답해 줍니다.
+     토마스: 납치는 무거운 말이에요, 선생님. 여기선 환대라고 부르고 질문은 빵 드신 뒤에 소령님이 답해 주십니다.
 
 
 ### 장면 2 — 같은 방, 아침 (경비 토마스와의 잡담: 축구와 음식에서 얻는 정보)
@@ -77,7 +77,7 @@
 017. TOMÁS: É a minha avó que manda a canela de Benguela, senhor, e ela diz que chá sem canela é água quente com mau humor.
      토마스: 벵겔라에서 할머니가 계피를 보내 주세요. 계피 없는 차는 짜증 난 뜨거운 물이라고 하시죠.
 
-018. KAIO: Sábia, a sua avó. E eu aposto que o senhor é de futebol, porque eu ouvi o senhor assobiando o hino de algum clube lá no corredor.
+018. KAIO: Sábia, a sua avó. E eu aposto que o senhor gosta de futebol, porque eu ouvi o senhor assobiando o hino de algum clube lá no corredor.
      카이우: 현명하시네요, 할머니. 그리고 하사님은 축구 팬일 거예요. 복도에서 어떤 클럽 응원가를 휘파람으로 부는 걸 들었거든요.
 
 019. TOMÁS: O senhor tem bom ouvido, é o hino do Petro, e eu sou torcedor desde criança, mas o meu time perdeu no domingo e eu ainda estou de luto.
@@ -122,7 +122,7 @@
 
 ### 장면 3 — 구금 시설, 심문실, 오전 (피르미누 소령의 첫 심문: 반쪽 진실로 버티기)
 032. FIRMINO: Bom dia, senhor Mendonça. Eu sou o major Firmino, e vamos conversar como adultos, porque eu detesto perder a manhã com gente que acha que é esperta.
-     피르미누: 좋은 아침입니다, 멘돈사 씨. 피르미누 소령입니다. 어른답게 대화하죠. 자기가 영리하다고 생각하는 사람들에게 아침을 허비하는 건 질색이라서요.
+     피르미누: 좋은 아침입니다, 멘돈사 씨. 피르미누 소령입니다. 어른답게 대화하죠. 자기가 영리하다고 생각하는 사람들과 아침을 허비하는 건 질색이라서요.
 
 033. KAIO: Bom dia, major. Eu vou colaborar no que puder, mas primeiro eu queria entender com que base legal eu estou aqui, porque ninguém me apresentou nenhum documento.
      카이우: 안녕하세요, 소령님. 가능한 건 협조하겠습니다. 다만 먼저 어떤 법적 근거로 제가 여기 있는지 알고 싶군요. 아무도 서류를 보여 주지 않았어요.
@@ -134,7 +134,7 @@
      카이우: 풍경 사진 찍기 좋은 곳이라고 해서 그 언덕에 간 겁니다. 소령님, 저는 그냥 여느 관광객처럼 산책하고 있었어요.
 
 036. FIRMINO: Turista com binóculo militar, com um fone de ouvido escondido e com o endereço do galpão anotado, que turista metódico o senhor é.
-     피르미누: 군용 쌍안경에 숨긴 이어폰에 창고 주소 메모까지 가진 관광객이라, 아주 꼼꼼한 관광객이시군요.
+     피르미누: 군용 쌍안경에 숨긴 이어폰, 창고 주소 메모까지 갖춘 관광객이라니, 아주 꼼꼼한 관광객이시군요.
 
 037. KAIO: O binóculo eu comprei numa loja de Luanda, e o fone é do meu celular, que o senhor também levou, então tá tudo registrado, major.
      카이우: 쌍안경은 루안다의 가게에서 샀고 이어폰은 제 휴대폰용인데 그 휴대폰도 가져가셨으니 전부 기록돼 있을 겁니다, 소령님.
@@ -208,7 +208,7 @@
      엘레나: 오레스치스는 늘 이 기관의 좋은 친구였지. 고맙다고, 하지만 당분간은 팀을 작게 유지하고 싶다고 답해 줘.
 
 060. TADEU: Tá bom, mas ele insistiu duas vezes, e o Orestes nunca insiste, visse? Eu achei curioso e vou anotar.
-     타데우: 알겠어요. 하지만 두 번이나 고집했고 오레스치스는 원래 고집 안 부리잖아요, 그렇죠? 이상해서 적어 둘게요.
+     타데우: 알겠어요. 하지만 두 번이나 거듭 권했고 오레스치스는 원래 그런 사람이 아니잖아요, 그렇죠? 이상해서 적어 둘게요.
 
 061. HELENA: Anota, e deixa essa anotação entre nós. Agora, a Luíza. Eu preciso ir à casa dela antes que ela descubra pelo telefone ou pelo jornal.
      엘레나: 적어 둬. 그리고 그 메모는 우리끼리만. 이제 루이자. 전화나 신문으로 알게 되기 전에 내가 집에 찾아가야 해.
@@ -316,7 +316,7 @@
      카이우: 자카리아스 대령님, 나타나실 줄 알았습니다. 다시 만나더라도 더 문명적인 조건이었으면 했어요.
 
 094. ZACARIAS: Civilizado é relativo. Eu sirvo chá, dou pão, tenho cama de ferro e luz elétrica. Já vi hotel pior no interior do Brasil.
-     자카리아스: 문명은 상대적이죠. 차도 주고 빵도 주고 철제 침대와 전등도 있습니다. 브라질 내륙에는 이보다 나쁜 호텔도 봤어요.
+     자카리아스: 문명적이라는 건 상대적이죠. 차도 주고 빵도 주고 철제 침대와 전등도 있습니다. 브라질 내륙에는 이보다 나쁜 호텔도 봤어요.
 
 095. KAIO: Hotel, o senhor diz, mas o hotel tem guarda armado na porta e hóspede sem celular e sem documento, e isso, coronel, tem outro nome.
      카이우: 호텔이라고 하시지만 문에 무장 경비가 있고 투숙객은 휴대폰도 서류도 없어요. 대령님, 그건 다른 이름이 있습니다.
@@ -351,7 +351,7 @@
 105. KAIO: Terra Firme, Terra Nova. O senhor gosta de nomes que começam com terra, coronel, e quem inventa nomes iguais acaba deixando um padrão.
      카이우: 테라 피르미, 테라 노바. 대령님은 '땅'으로 시작하는 이름을 좋아하시는군요. 비슷한 이름을 지으면 결국 패턴을 남기죠.
 
-106. ZACARIAS: O senhor é bom, e por isso eu quero propor um acordo: me diz onde está o livro verdadeiro, e eu devolvo o senhor ao Brasil, no primeiro voo, sem arranhão e com bilhete de primeira classe.
+106. ZACARIAS: O senhor é bom, e por isso eu quero propor um acordo: me diga onde está o livro verdadeiro, e eu devolvo o senhor ao Brasil, no primeiro voo, sem arranhão e com bilhete de primeira classe.
      자카리아스: 대단하시군요. 그래서 거래를 제안합니다. 진짜 책이 어디 있는지 말하면 첫 비행기로 흠집 하나 없이 일등석 표를 줘서 브라질에 돌려보내 드리죠.
 
 107. KAIO: E se eu não souber onde está o livro?
@@ -380,8 +380,8 @@
 114. INÊS: Do ponto de vista jurídico, isso muda tudo. Se a prisão é privada, o Estado angolano pode ser obrigado a agir como se fosse um sequestro, e não uma detenção.
      이네스: 법적으로는 모든 게 달라져요. 구금이 사적이라면 앙골라 국가는 이를 구금이 아니라 납치로 보고 행동할 의무가 생길 수 있어요.
 
-115. TADEU: Só que a gente sabe que o coronel tem amigos em muitos gabinetes, então um pedido formal pode ser avisado ao coronel antes de chegar ao juiz.
-     타데우: 하지만 대령이 여러 사무실에 친구가 있다는 걸 알잖아요. 정식 요청이 판사에게 닿기 전에 대령에게 먼저 알려질 수도 있어요.
+115. TADEU: Só que a gente sabe que o coronel tem amigos em muitos gabinetes, então o coronel pode ser avisado de um pedido formal antes de ele chegar ao juiz.
+     타데우: 하지만 대령이 여러 사무실에 친구가 있다는 걸 알잖아요. 정식 요청이 판사에게 닿기 전에 대령이 먼저 알게 될 수도 있어요.
 
 116. HELENA: É isso que me preocupa. A gente não pode ficar de braços cruzados, mas também não pode apertar o botão errado e colocar o Kaio em risco.
      엘레나: 그게 걱정이야. 손 놓고 있을 수는 없지만 잘못된 버튼을 눌러 카이우를 위험하게 할 수도 없어.
@@ -452,7 +452,7 @@
      자카리아스: 감옥에서도 관대하시군요, 카이우 씨. 하지만 내일 집을 옮기게 될 겁니다. 다음 집은 제 집이 아니라 당신의 브라질리아 친구들을 잘 아는 동업자의 집입니다.
 
 138. KAIO: Então o senhor admite que tem um sócio, e que ele está dentro da minha casa, coronel, porque eu vou lembrar dessa frase quando eu sair daqui.
-     카이우: 그럼 동업자가 있다는 걸, 그리고 그가 제 집 안에 있다는 걸 인정하시는군요, 대령님. 여기서 나가면 이 문장을 기억하겠습니다.
+     카이우: 그럼 동업자가 있다는 걸, 그리고 그가 제 조직 안에 있다는 걸 인정하시는군요, 대령님. 여기서 나가면 이 문장을 기억하겠습니다.
 
 139. ZACARIAS: Se o senhor sair, senhor Kaio, e é um grande se, a primeira coisa que vai descobrir é que o jogo nunca foi o que o senhor pensava, e quem escolheu o campo e a bola fui eu.
      자카리아스: 나가신다면 말이죠, 카이우 씨, 그리고 그건 아주 큰 가정입니다만, 가장 먼저 알게 될 건 이 판이 당신 생각과 다르다는 것과 경기장과 공을 고른 사람이 저라는 겁니다.

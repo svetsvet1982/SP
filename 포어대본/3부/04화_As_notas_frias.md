@@ -38,10 +38,10 @@
 004. KAIO: Quero, sim, obrigado. Aqui no Maranhão a gente come muito melhor do que no Rio. Lá, eu como pão com manteiga em pé, no balcão, e ainda acho que é um café da manhã.
      카이우: 네, 주세요, 고맙습니다. 마라냥에서는 리우보다 훨씬 잘 먹네요. 리우에서는 서서 카운터에 기대어 버터 바른 빵을 먹고도 그걸 아침 식사라고 생각하거든요.
 
-005. VERA: Bom dia. Pode ficar com o seu pão em pé, Kaio. Eu, que sou daqui, acho que um café da manhã sem tapioca é só um lanche triste.
-     베라: 좋은 아침. 서서 먹는 빵은 당신이나 가져요, 카이우. 이곳 출신인 저한테는 타피오카 없는 아침은 그냥 슬픈 간식일 뿐이에요.
+005. VERA: Bom dia. Pode ficar com o seu pão em pé, Carlos. Eu, que sou daqui, acho que um café da manhã sem tapioca é só um lanche triste.
+     베라: 좋은 아침. 서서 먹는 빵은 당신이나 가져요, 카를루스. 이곳 출신인 저한테는 타피오카 없는 아침은 그냥 슬픈 간식일 뿐이에요.
 
-006. RAIMUNDA: Isso mesmo, doutora! Você fala como uma maranhense de verdade. E o carioca aqui, ó, tem cara de quem trabalha muito e come pouco. Isso não está certo.
+006. RAIMUNDA: Isso mesmo, doutora! A senhora fala como uma maranhense de verdade. E o carioca aqui, ó, tem cara de quem trabalha muito e come pouco. Isso não está certo.
      하이문다: 맞아요, 박사님! 진짜 마라냥 사람처럼 말씀하시네요. 그리고 여기 이 카리오카는 일은 많이 하고 먹는 건 적은 얼굴이에요. 그건 옳지 않아요.
 
 007. KAIO: A senhora está certa, mas hoje a gente vai trabalhar bastante. A doutora Vera trouxe uma pilha de papéis, e eu preciso de energia pra ler tudo isso.
@@ -50,7 +50,7 @@
 008. RAIMUNDA: Papéis de quê, se não for indiscrição? Eu sempre pergunto, porque aqui na pensão tem hóspede que some e deixa uma conta enorme pra pagar.
      하이문다: 무슨 서류인지 물어봐도 실례가 아니라면요? 전 항상 물어봐요, 이 하숙집에는 큰 숙박비를 남기고 사라지는 손님도 있었거든요.
 
-009. VERA: Não se preocupe, Dona Raimunda. Somos consultores. A gente está olhando as contas de uma empresa de serviços daqui, e vai ficar uns dias para terminar o trabalho.
+009. VERA: Não se preocupe, dona Raimunda. Somos consultores. A gente está olhando as contas de uma empresa de serviços daqui, e vai ficar uns dias para terminar o trabalho.
      베라: 걱정 마세요, 하이문다 부인. 우리는 컨설턴트예요. 이곳 서비스 회사의 장부를 살펴보는 중이고, 일을 끝내려면 며칠 더 있을 거예요.
 
 010. RAIMUNDA: Consultores... Meu falecido marido dizia que consultor é uma pessoa que pega o seu relógio e depois te diz que horas são. Mas vocês pagam em dia, então eu gosto.
@@ -60,7 +60,7 @@
      카이우: 좋은 농담이네요, 받아들일게요. 그리고 안심하세요, 저희 숙박비는 타피오카 때문에만 늘어날 테니까요, 다른 건 없어요.
 
 012. RAIMUNDA: Então coma, meu filho, que eu vou lá dentro ver se o Zequinha já acordou. Aquele menino dorme mais que um gato de padaria.
-     하이문다: 그럼 드세요, 아드님, 난 안에 가서 제키뇨가 일어났는지 볼게요. 그 애는 빵집 고양이보다 더 많이 자요.
+     하이문다: 그럼 드세요, 젊은이, 난 안에 가서 제키뇨가 일어났는지 볼게요. 그 애는 빵집 고양이보다 더 많이 자요.
 
 013. VERA: Ela é uma figura. Mas, falando sério, Kaio, ontem à noite eu fiquei acordada até tarde e acho que encontrei algo importante nas notas da Norte Óleo Serviços.
      베라: 대단한 분이에요. 그런데 진지하게 말하면, 카이우, 어젯밤 늦게까지 안 자고 있다가 노르치 오레우 서비스의 송장들에서 중요한 걸 찾은 것 같아요.
@@ -68,7 +68,7 @@
 014. KAIO: Já? Eu achei que a gente ia passar a manhã inteira só conferindo carimbo. O que a senhora viu, doutora?
      카이우: 벌써요? 전 오전 내내 도장만 확인하게 될 줄 알았는데요. 뭘 보셨어요, 박사님?
 
-015. VERA: Eu vi um trem que não fecha. Termine o café, e a gente sobe pro quarto. Hoje eu vou te ensinar a guardar prova do jeito que a Justiça aceita.
+015. VERA: Eu vi uma coisa que não fecha. Termine o café, e a gente sobe pro quarto. Hoje eu vou te ensinar a guardar prova do jeito que a Justiça aceita.
      베라: 안 맞아떨어지는 게 하나 보였어요. 커피를 마저 마시고 방으로 올라가요. 오늘은 증거를 법원이 인정하는 방식으로 보관하는 법을 가르쳐 줄게요.
 
 ### 장면 2 — 하숙집 2층 방, 오전 (베라가 증거 보관 기록 쓰는 법을 보여 준다)
@@ -126,7 +126,7 @@
 033. KAIO: Então o erro tem direção. Quando todos os erros apontam pra mesma saída de dinheiro, aí não é descuido, é desenho.
      카이우: 그러니까 오류에도 방향이 있군요. 모든 오류가 같은 자금 유출을 가리키면 그건 부주의가 아니라 설계고요.
 
-034. VERA: Isso mesmo, você aprende rápido. Agora eu fecho os três envelopes, passo a fita, assino a aba e guardo a ficha junto. Daqui a pouco o Tadeu liga, e eu não quero que a Dona Raimunda entre e encontre o quarto parecendo uma repartição.
+034. VERA: Isso mesmo, você aprende rápido. Agora eu fecho os três envelopes, passo a fita, assino a aba e guardo a ficha junto. Daqui a pouco o Tadeu liga, e eu não quero que a dona Raimunda entre e encontre o quarto parecendo uma repartição.
      베라: 바로 그거예요, 빨리 배우네요. 이제 봉투 셋을 닫고 테이프를 붙이고 봉인 부분에 서명하고 카드를 함께 보관해요. 곧 타데우가 전화할 텐데 하이문다 부인이 들어와서 방이 관공서처럼 보이는 건 싫어요.
 
 035. KAIO: Boa ideia. Eu coloco tudo dentro da mochila e deixo só a garrafa de água em cima da mesa. Pra todo mundo que entrar, somos dois turistas sem imaginação.
@@ -252,11 +252,11 @@
 074. KAIO: Caramba, que frase boa. Dinheiro sujo faz silêncio. Eu vou anotar isso e usar numa palestra, mas sem dar o crédito pra senhora, tá bom?
      카이우: 와, 멋진 말이네요. 더러운 돈은 조용하다. 적어 뒀다가 강연에서 쓸게요, 박사님 이름은 빼고요, 괜찮죠?
 
-075. VERA: Se você fizer isso, eu mando a conta do meu trabalho pra você pagar. Mas e o seu time, Kaio? Eu ouvi dizer que o seu time do Rio perdeu no domingo.
-     베라: 그러면 제 작업비 청구서를 당신에게 보낼 거예요. 그런데 당신 팀은 어때요, 카이우? 리우 팀이 일요일에 졌다고 들었어요.
+075. VERA: Se você fizer isso, eu mando a conta do meu trabalho pra você pagar. Mas e o seu time, Carlos? Eu ouvi dizer que o seu time do Rio perdeu no domingo.
+     베라: 그러면 제 작업비 청구서를 당신에게 보낼 거예요. 그런데 당신 팀은 어때요, 카를루스? 리우 팀이 일요일에 졌다고 들었어요.
 
 076. KAIO: Perdeu, e perdeu feio. O Azulão da Tijuca tomou três gols no segundo tempo, e o goleiro ainda xingou o próprio zagueiro. Minha mãe me ligou chorando, parecia que tinha morrido alguém.
-     카이우: 졌어요, 아주 크게요. 치주카 아즐랑이 후반에 세 골을 먹었고, 골키퍼는 자기 수비수한테 욕까지 했어요. 어머니가 울면서 전화하셨는데 누가 죽은 줄 알았다니까요.
+     카이우: 졌어요, 아주 크게요. 치주카의 아줄랑이 후반에 세 골을 먹었고, 골키퍼는 자기 수비수한테 욕까지 했어요. 어머니가 울면서 전화하셨는데 누가 죽은 줄 알았다니까요.
 
 077. VERA: Que drama! Eu não ligo pra futebol, mas aqui todo mundo liga. Se o time do bairro perde, o vizinho fica uma semana sem falar com o outro. É sério.
      베라: 얼마나 드라마예요! 전 축구에 관심 없지만 여기선 다들 관심이 있어요. 동네 팀이 지면 이웃이 일주일 동안 서로 말을 안 해요. 진짜예요.
@@ -275,7 +275,7 @@
      카시우: 고맙습니다. 그 목요일 제과점에서 대화한 뒤로 계속 심장이 빨리 뛰어요. 두 시간밖에 못 잤고 아내가 어디 아프냐고 물었어요, 우리 동네 길에 연방경찰 차가 서 있는데도요. 일 스트레스일 뿐이라고 답했습니다.
 
 082. VERA: Você fez bem. Agora me conta o que você viu. Eu não quero que você traga papel nenhum hoje. Só quero ouvir.
-     베라: 잘했어요. 이제 본 걸 얘기해 줘요. 오늘은 서류는 하나도 가져오지 말길 바랐어요. 듣기만 할게요.
+     베라: 잘했어요. 이제 본 걸 얘기해 줘요. 오늘은 서류는 하나도 가져오지 말길 바라요. 듣기만 할게요.
 
 083. CÁSSIO: No meu banco, entram transferências da Norte Óleo Serviços toda semana. Elas vão para empresas pequenas, e os valores são sempre muito parecidos. Eu nunca tinha reparado, porque as ordens chegam por telefone, uma de cada vez, mas depois da nossa conversa eu pedi pro sistema mostrar os números lado a lado.
      카시우: 우리 은행에는 노르치 오레우 서비스에서 매주 송금이 들어옵니다. 작은 회사들로 가고, 금액은 항상 아주 비슷해요. 전엔 몰랐어요, 지시가 전화로 한 건씩 오니까요. 그런데 우리 대화 뒤에 시스템에 숫자를 나란히 보여 달라고 했어요.
@@ -306,44 +306,44 @@
 
 ### 장면 7 — 하숙집 방, 저녁, 전화 보고 (엘레나에게 낮의 결과를 보고한다)
 092. HELENA: Boa noite, Kaio. Eu li o seu resumo duas vezes, uai. Está bem organizado, mas me explica uma coisa: por que você foi sozinho até o prédio da Transmar, sem avisar ninguém?
-     엘레나: 안녕, 카이우. 네 요약을 두 번 읽었어, 우아이. 잘 정리됐지만 하나 설명해 줘. 왜 아무에게도 알리지 않고 혼자 트란스마르 건물에 갔지?
+     엘레나: 안녕, 카이우. 요약을 두 번 읽었어요, 어머. 잘 정리됐지만 하나 설명해 줘요. 왜 아무에게도 알리지 않고 혼자 트란스마르 건물에 갔죠?
 
 093. KAIO: Eu avisei o Tadeu, chefe, e deixei a localização com ele. Era só uma visita de reconhecimento, em horário de pouco movimento. Eu fiquei dez minutos e não deixei nenhum rastro.
      카이우: 타데우에게 알렸어요, 팀장님, 위치도 남겨 뒀고요. 사람이 적은 시간대에 하는 단순한 정찰이었어요. 10분만 있었고 흔적은 남기지 않았어요.
 
 094. HELENA: Tadeu não é um aviso oficial, é um colega de equipe que pode estar dormindo. Da próxima vez, você me escreve antes. Eu não gosto de saber das coisas depois que elas aconteceram, trem ruim demais isso.
-     엘레나: 타데우는 공식 통보가 아니라 자고 있을지도 모르는 팀 동료야. 다음엔 나한테 먼저 써. 일이 벌어진 다음에 아는 건 싫어, 정말 질색이야.
+     엘레나: 타데우는 공식 통보가 아니라 자고 있을지도 모르는 팀 동료예요. 다음엔 나한테 먼저 써요. 일이 벌어진 다음에 아는 건 싫어요, 정말 질색이에요.
 
 095. KAIO: Entendido, chefe. Foi falha minha, e não vai se repetir. Quer que eu mande o relatório também com o horário em que eu entrei e saí?
      카이우: 알겠습니다, 팀장님. 제 잘못이고 반복하지 않겠습니다. 제가 들어가고 나온 시각도 보고서에 같이 보낼까요?
 
 096. HELENA: Quero. Agora me fala do homem do banco. Ele é confiável, na sua opinião, ou ele está com medo demais pra ajudar?
-     엘레나: 그래. 이제 은행 남자 얘기를 해 봐. 네가 보기에 믿을 만해, 아니면 도울 수 없을 만큼 겁먹었어?
+     엘레나: 그래요. 이제 은행 남자 얘기를 해 봐요. 당신이 보기에 믿을 만해요, 아니면 도울 수 없을 만큼 겁먹었어요?
 
 097. KAIO: Eu não estive na conversa, chefe. A doutora Vera falou com ele, e eu fiquei do outro lado da rua, vendo a entrada da padaria. Pelo que ela me contou depois, ele tem medo mas quer colaborar.
      카이우: 저는 그 대화에 없었어요, 팀장님. 베라 박사님이 얘기했고, 저는 길 건너에서 빵집 입구를 지켜봤어요. 박사님이 나중에 전한 바로는 겁은 내지만 협조하고 싶어 해요.
 
 098. HELENA: Um homem com medo pode ser um bom informante, ou pode ser um problema. Mantenha a distância dele por enquanto. Quem deve conduzir esse contato é a Vera, e você fica de olho de longe.
-     엘레나: 겁먹은 사람은 좋은 정보원이 될 수도, 문제가 될 수도 있어. 일단 거리를 둬. 이 접촉은 베라가 이끌고, 너는 멀리서 지켜봐.
+     엘레나: 겁먹은 사람은 좋은 정보원이 될 수도, 문제가 될 수도 있어. 일단 거리를 둬요. 이 접촉은 베라가 이끌고, 당신은 멀리서 지켜봐요.
 
 099. KAIO: Perfeito. Outra coisa, chefe: a Vera quer reforçar a ficha de custódia das notas das três empresas de fachada, e o Tadeu está montando a planilha. A gente deve ter um quadro mais completo amanhã.
      카이우: 알겠습니다. 팀장님, 또 하나 있어요. 베라 박사님이 위장 회사 세 곳의 송장 보관 기록 카드를 보강하고 싶어 하고, 타데우가 표를 만들고 있어요. 내일이면 더 완전한 그림이 나올 거예요.
 
 100. HELENA: Ótimo. Quero também que vocês anotem tudo que o Anselmo Pires fez nesse período. Datas, viagens, reuniões. Se tem dinheiro saindo, tem um homem decidindo por trás.
-     엘레나: 좋아. 안셀무 피리스가 이 기간 동안 한 일도 전부 기록해 줘. 날짜, 출장, 회의. 돈이 나간다면 뒤에서 결정하는 사람이 있는 거니까.
+     엘레나: 좋아. 안셀무 피르스가 이 기간 동안 한 일도 전부 기록해 줘요. 날짜, 출장, 회의. 돈이 나간다면 뒤에서 결정하는 사람이 있는 거니까요.
 
 101. KAIO: Anotado. E, chefe, eu queria perguntar: se a gente achar a ligação direta entre a nota e a assinatura de alguém lá em cima, a gente pode avançar sem esperar autorização?
      카이우: 적었어요. 팀장님, 하나 여쭐게요. 송장과 윗선 누군가의 서명 사이 직접적인 연결을 찾으면, 허가를 기다리지 않고 진행해도 되나요?
 
 102. HELENA: Não, Kaio. Você me liga, eu decido, e depois a gente age. Eu não quero um herói. Eu quero uma equipe viva e um caso sólido. Boa noite, e coma alguma coisa, que você parece cansado.
-     엘레나: 아니, 카이우. 나한테 전화하면 내가 결정하고 그다음에 움직여. 난 영웅을 원하지 않아. 살아 있는 팀과 탄탄한 사건을 원해. 잘 자, 그리고 뭐라도 먹어, 피곤해 보이니까.
+     엘레나: 아니요, 카이우. 나한테 전화하면 내가 결정하고 그다음에 움직여요. 난 영웅을 원하지 않아요. 살아 있는 팀과 탄탄한 사건을 원해요. 잘 자요, 그리고 뭐라도 먹어요, 피곤해 보이니까.
 
 103. KAIO: Boa noite, chefe. Pode deixar que eu vou comer. Aliás, parece que todo mundo nessa viagem quer me ver comendo.
      카이우: 안녕히 주무세요, 팀장님. 먹을게요. 그건 그렇고, 이번 출장에서는 다들 제가 먹는 걸 보고 싶어 하는 것 같네요.
 
 ### 장면 8 — 하숙집 방, 밤, 어머니와 전화 (어머니와의 수다)
 104. NEIDE: Meu filho, você comeu? Eu não consigo dormir antes de saber que você jantou. O seu pai, que Deus o tenha, dizia que homem que trabalha de barriga vazia vira bicho.
-     네이지: 얘야, 밥은 먹었니? 네가 저녁을 먹었는지 알기 전엔 잠을 못 자겠어. 네 아버지는, 하느님이 돌보시길, 배 곯고 일하는 남자는 짐승이 된다고 하셨어.
+     네이지: 얘야, 밥은 먹었니? 네가 저녁을 먹었는지 알기 전엔 잠을 못 자겠어. 네 아버지는, 하느님이 그분을 품어 주시길, 배 곯고 일하는 남자는 짐승이 된다고 하셨어.
 
 105. KAIO: Comi, mãe, comi muito. Hoje eu almocei um arroz verde que eu nem sei o nome, e agora há pouco a dona da pensão me trouxe um pedaço de bolo de macaxeira.
      카이우: 먹었어요, 엄마, 많이 먹었어요. 오늘 점심에 이름도 모르는 초록색 밥을 먹었고, 방금 하숙집 주인이 마니오크 케이크 한 조각을 가져다줬어요.
@@ -360,11 +360,11 @@
 109. KAIO: Mãe, eu acho que a Nossa Senhora deve estar muito ocupada pra ficar cuidando de zagueiro. Ela tem problemas maiores.
      카이우: 엄마, 성모님은 수비수까지 돌볼 만큼 한가하지 않으실 거예요. 더 큰 문제가 있으시잖아요.
 
-110. NEIDE: Não fale assim, menino! Ela cuida de tudo, até de zagueiro ruim. A dona Zilda, minha vizinha da igreja evangélica, falou que vai rezar também pelo time. Imagina, duas religiões juntas pelo Azulão.
-     네이지: 그렇게 말하지 마, 이 녀석아! 성모님은 모든 걸 돌보셔, 못하는 수비수까지도. 개신교 교회 다니는 이웃 질다 부인도 팀을 위해 기도해 주겠대. 상상해 봐, 아줄랑을 위해 두 종교가 힘을 합치는 거야.
+110. NEIDE: Não fale assim, menino! Ela cuida de tudo, até de zagueiro ruim. A dona Cida, minha vizinha da igreja evangélica, falou que vai rezar também pelo time. Imagina, duas religiões juntas pelo Azulão.
+     네이지: 그렇게 말하지 마, 이 녀석아! 성모님은 모든 걸 돌보셔, 못하는 수비수까지도. 개신교 교회 다니는 이웃 시다 부인도 팀을 위해 기도해 주겠대. 상상해 봐, 아줄랑을 위해 두 종교가 힘을 합치는 거야.
 
-111. KAIO: Isso é lindo, mãe. Se o time perder de novo, pelo menos ele perde com muito apoio espiritual. A dona Zilda ainda faz aquele bolo de laranja?
-     카이우: 멋지네요, 엄마. 팀이 또 져도 영적인 응원은 넘치게 받고 지는 거네요. 질다 부인은 아직도 그 오렌지 케이크 만들어요?
+111. KAIO: Isso é lindo, mãe. Se o time perder de novo, pelo menos ele perde com muito apoio espiritual. A dona Cida ainda faz aquele bolo de laranja?
+     카이우: 멋지네요, 엄마. 팀이 또 져도 영적인 응원은 넘치게 받고 지는 거네요. 시다 부인은 아직도 그 오렌지 케이크 만들어요?
 
 112. NEIDE: Faz, e me trouxe um pedaço ontem. A gente se dá muito bem, né? Ela fala da Bíblia dela, eu falo do meu terço, e no fim todo mundo come bolo. Deus deve achar graça.
      네이지: 하지, 어제도 한 조각 가져왔어. 우린 정말 잘 지내, 그치? 그분은 자기 성경 얘기를 하고 난 내 묵주 얘기를 하고, 결국엔 다 같이 케이크를 먹어. 하느님도 재미있어하실 거야.
@@ -406,16 +406,17 @@
 124. KAIO: Então amanhã de manhã a gente vai ao cais ver esse navio de perto. Vamos juntos, mas separados, cada um chegando por um lado. Eu aviso a chefe, dessa vez antes.
      카이우: 그럼 내일 아침에 부두에 가서 그 배를 가까이서 봐요. 같이 가지만 따로, 각자 다른 쪽으로 도착하죠. 이번엔 먼저 팀장님께 알릴게요.
 
-125. VERA: Combinado. E, Kaio, eu preciso te dizer uma coisa. Eu trabalho com papel há trinta anos, e a primeira vez que eu senti medo foi quando eu olhei o nome do Anselmo Pires na assinatura de três notas.
-     베라: 좋아요. 그리고 카이우, 말해 둘 게 있어요. 서류 일을 30년 했는데 처음으로 겁을 느낀 건 송장 세 장의 서명에서 안셀무 피리스의 이름을 봤을 때였어요.
+125. VERA: Combinado. E, Kaio, eu preciso te dizer uma coisa. Eu trabalho com papel há vinte anos, e a primeira vez que eu senti medo foi quando eu olhei o nome do Anselmo Pires na assinatura de três notas.
+     베라: 좋아요. 그리고 카이우, 말해 둘 게 있어요. 서류 일을 20년 했는데 처음으로 겁을 느낀 건 송장 세 장의 서명에서 안셀무 피르스의 이름을 봤을 때였어요.
 
 126. KAIO: Eu estou do seu lado, doutora. Mas agora pelo menos a gente sabe pra onde olhar. Se o dinheiro faz silêncio, a gente vai ouvir bem de perto.
      카이우: 저는 박사님 편이에요. 그래도 이제 어디를 봐야 할지는 알죠. 돈이 침묵한다면 아주 가까이서 귀 기울여 보죠.
+
 127. KAIO: Doutora, antes de dormir, eu queria entender uma coisa. Se o navio é a ponta do fio, quem é que vai ficar mais nervoso quando a gente chegar perto dele?
      카이우: 박사님, 자기 전에 하나 이해하고 싶어요. 배가 실의 끝이라면 우리가 가까이 갈 때 누가 제일 불안해질까요?
 
 128. VERA: Quem paga as notas, Kaio, e quem as aprova. O Anselmo Pires assina, o Cássio aprovou sem saber, e alguém no meio recebe o dinheiro. Esse alguém é o mais nervoso, e também o mais perigoso.
-     베라: 송장을 결제하고 승인하는 사람들이죠, 카이우. 안셀무 피리스가 서명하고, 카시우는 모르고 승인했고, 중간의 누군가가 돈을 받아요. 그 사람이 가장 불안하고 가장 위험해요.
+     베라: 송장을 결제하고 승인하는 사람들이죠, 카이우. 안셀무 피르스가 서명하고, 카시우는 모르고 승인했고, 중간의 누군가가 돈을 받아요. 그 사람이 가장 불안하고 가장 위험해요.
 
 129. KAIO: Então a gente precisa fazer o contrário de tudo que ele espera. Ele espera pressa, nós vamos devagar. Ele espera barulho, nós vamos com camisa de turista e boné.
      카이우: 그럼 그 사람이 기대하는 것의 정반대로 해야겠네요. 급하게 올 줄 아니까 천천히 가고, 소란을 기대하니까 관광객 셔츠에 모자 쓰고 가고요.
@@ -430,5 +431,5 @@
      베라: 즐거웠어요. 잘 자요, 카이우. 그리고 내일은 가진 것 중 가장 못생긴 셔츠를 입어요. 못생길수록 변장이 좋아요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 위장 회사 3곳(Transmar 등)이 한 전화번호·한 부두·목요일 오후 4~6시 패턴을 공유한다. 우편물을 한 달에 한 번 가져가는 검은 오토바이의 선글라스 여성. 카시우는 일부 송금을 직접 승인했고 이틀의 생각할 시간을 요청했다. 베라는 송장 서명에서 안셀무 피리스의 이름을 확인했다.
+- 복선: 위장 회사 3곳(Transmar 등)이 한 전화번호·한 부두·목요일 오후 4~6시 패턴을 공유한다. 우편물을 한 달에 한 번 가져가는 검은 오토바이의 선글라스 여성. 카시우는 일부 송금을 직접 승인했고 이틀의 생각할 시간을 요청했다. 베라는 송장 서명에서 안셀무 피르스의 이름을 확인했다.
 - 다음 화로 이어지는 끈: 다음 날 아침 부두에서 MV Estrela Boreal을 직접 확인한다. 엘레나가 "혼자 움직이지 말고 먼저 보고하라"고 못 박았다.

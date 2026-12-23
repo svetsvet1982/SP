@@ -70,15 +70,15 @@
      글로리아: 지루한 얼굴이죠. 그건 시나리오 작가가 필요 없는 유일한 배역일 거예요. 이제 층을 쌓아 봅시다.
 
 016. KAIO: Bora, instrutora, eu só peço que a senhora pegue leve com a cadeira, porque o meu lombar já tá reclamando.
-     카이우: 가시죠, 교관님. 의자만 좀 봐 주세요. 제 허리가 벌써 불평하고 있어서요.
+     카이우: 가시죠, 교관님. 의자는 좀 살살 해 주세요. 제 허리가 벌써 불평하고 있어서요.
 
 
 ### 장면 2 — 브라질리아, 구내식당, 점심 (카이우와 타데우의 점심: 정치 농담과 말장난)
 017. TADEU: Eita, Kaio, tu tá com uma cara de quem passou a manhã tomando prova oral sem ter estudado, visse?
-     타데우: 어이쿠, 카이우, 구술시험을 공부도 안 하고 하루 아침 보고 온 사람 얼굴이다, 알지?
+     타데우: 어이쿠, 카이우, 구술시험을 공부도 안 하고 아침 내내 치르고 온 사람 얼굴이다, 알지?
 
 018. KAIO: A instrutora Glória me deu uma aula sobre como mentir sem mentir, e eu saí de lá com a sensação de que nunca disse uma verdade completa na vida.
-     카이우: 글로리아 교관이 거짓말하지 않고 거짓말하는 법을 가르쳤어. 평생 한 번도 완전한 진실을 말해 본 적 없는 기분으로 나왔다.
+     카이우: 글로리아 교관이 거짓말하지 않고 거짓말하는 법을 가르쳤어. 평생 한 번도 완전한 진실을 말해 본 적 없는 기분으로 나왔어.
 
 019. TADEU: Ah, mas isso é a especialidade dos políticos, e olha que eu falo isso com respeito, porque alguns são arretados nessa arte.
      타데우: 아, 그건 정치인들의 전문 분야잖아. 존중해서 하는 말인데 몇몇은 그 기술이 대단하다니까.
@@ -90,7 +90,7 @@
      타데우: 하하하, 그거 좋다. 페르남부쿠판은 의사 없는 병원을 개원한 시장 얘기야. 아무도 불평 안 할 테니 도시 보건이 더 안정될 거라고 했대.
 
 022. KAIO: Em compensação, no Rio o político promete fechar o trânsito para ter menos acidente, e o carioca chama isso de plano de mobilidade.
-     카이우: 그 대신 리우에서는 정치인이 사고를 줄이려고 도로를 막겠다고 약속하고, 카리오카들은 그걸 이동성 계획이라고 불러.
+     카이우: 그 대신 리우에서는 정치인이 사고를 줄이려고 도로를 막겠다고 약속하고, 카리오카들은 그걸 교통 대책이라고 불러.
 
 023. TADEU: Deixa o povo de lá em paz, que o carioca já sofre bastante com o calor, o trânsito e o Azulão perdendo todo domingo.
      타데우: 거기 사람들 좀 가만 둬. 카리오카는 더위랑 교통이랑 매주 일요일 지는 아줄랑 때문에 이미 고생이 많아.
@@ -102,7 +102,7 @@
      타데우: 버릇없는 공, 그거 내가 훔쳐서 쓸게. 일요일에 내 스포르치가 지고 엄마가 전화해서 투덜댈 때 써야지.
 
 026. KAIO: Sua mãe também liga todo dia? Achei que só a dona Neide tinha esse contrato de exclusividade com o meu telefone.
-     카이우: 네 어머니도 매일 전화하셔? 나는 네이지 여사만 내 전화기와 독점 계약을 맺은 줄 알았는데.
+     카이우: 네 어머니도 매일 전화하셔? 네이지 여사만 내 전화기와 독점 계약을 맺은 줄 알았는데.
 
 027. TADEU: Liga duas vezes: de manhã pra saber se eu acordei e à noite pra saber se eu comi, e se eu esqueço de atender, ela liga pra minha vizinha.
      타데우: 하루 두 번. 아침엔 내가 일어났는지, 밤엔 내가 먹었는지 물어. 내가 못 받으면 우리 이웃집에 전화해.
@@ -199,7 +199,7 @@
      루이자: 공무원 연수 과정에 있다고 했더니 그 과정에 휴식 수업도 넣어야 한다고 하시더라.
 
 057. KAIO: Ela tem razão, mas sabe que essa mentira da senhora Neide, a de que eu sou funcionário de comércio, já virou uma meia-verdade que eu uso todo dia?
-     카이우: 맞는 말씀이야. 그런데 네이지 여사가 믿는 그 거짓, 내가 무역 공무원이라는 게 이제 내가 매일 쓰는 반쪽 진실이 됐다는 거 알아?
+     카이우: 엄마 말이 맞아. 그런데 네이지 여사가 믿는 그 거짓, 내가 무역 공무원이라는 게 이제 내가 매일 쓰는 반쪽 진실이 됐다는 거 알아?
 
 058. LUÍZA: Que filosofia é essa, Kaio? Eu sou professora de história, eu trabalho com fatos, e depois de uma semana com você eu já nem sei qual versão é a oficial.
      루이자: 무슨 철학이야, 카이우? 나는 역사 선생이라 사실을 다루는데 당신과 일주일을 지내니 어느 버전이 공식인지도 모르겠어.
@@ -279,7 +279,7 @@
      글로리아: 어떤 축구 문장이죠? 어느 대화에서든 자연스럽고 평범한 코멘트와 혼동될 수 없어야 해요.
 
 083. KAIO: "O Azulão perdeu de virada", porque no meu mundo isso é uma tragédia tão específica que ninguém usaria sem motivo.
-     카이우: '아줄랑이 역전패했어'요. 제 세계에선 너무 구체적인 비극이라 아무도 이유 없이 쓰지 않거든요.
+     카이우: '아줄랑이 역전패했다'예요. 제 세계에선 너무 구체적인 비극이라 아무도 이유 없이 쓰지 않거든요.
 
 084. GLÓRIA: Aprovado. E uma regra de ouro: sinal de perigo só se usa uma vez, e se a equipe ouvir, não responde por canal nenhum. Apaga e age.
      글로리아: 승인합니다. 그리고 황금률이 있어요. 위험 신호는 한 번만 쓰고 팀이 들으면 어떤 채널로도 답하지 않아요. 지우고 행동합니다.
@@ -331,7 +331,7 @@
 
 ### 장면 7 — 브라질리아, 엘레나의 방, 이튿날 저녁 (아멜리아가 전한 음발라의 메시지: 진위 검증)
 099. HELENA: Kaio, Tadeu, sentem. A Amélia mandou uma mensagem de voz que diz ser do Mbala, e eu quero a opinião de vocês antes de a gente bater o martelo.
-     엘레나: 카이우, 타데우, 앉아. 아멜리아가 음발라의 것이라는 음성 메시지를 보냈어. 우리가 결정하기 전에 너희 의견을 듣고 싶다.
+     엘레나: 카이우, 타데우, 앉아. 아멜리아가 음발라의 것이라는 음성 메시지를 보냈어. 우리가 결정하기 전에 너희 의견을 듣고 싶어.
 
 100. TADEU: Eu já ouvi três vezes, chefa. A voz é parecida com a do Mbala, mas o fundo tem um zumbido de ar-condicionado, e ele sempre falou de lugares abertos.
      타데우: 세 번 들었어요, 팀장님. 목소리는 음발라와 비슷한데 배경에 에어컨 웅웅 소리가 있어요. 그는 항상 열린 장소에서 말했는데요.
@@ -339,11 +339,11 @@
 101. HELENA: Então coloca para tocar, e o Kaio escuta com a cabeça fria, e depois a gente conversa.
      엘레나: 그럼 틀어. 카이우는 냉정하게 들어 보고 그다음에 얘기하자.
 
-102. KAIO: Amélia, é o Joaquim. Estou vivo, tiraram o meu telefone mas me deixaram usar o dos meus filhos. Preciso falar com o brasileiro pessoalmente. Sexta-feira, galpão sete, em Cacuaco, ao pôr do sol.
-     카이우: 아멜리아, 조아킹이에요. 살아 있어요. 제 전화기는 뺏겼지만 아이들 것은 쓰게 해 줬어요. 그 브라질 사람과 직접 얘기해야 해요. 금요일, 카쿠아쿠 창고 7, 해 질 녘.
+102. MBALA: Amélia, é o Joaquim. Estou vivo, tiraram o meu telefone mas me deixaram usar o dos meus filhos. Preciso falar com o brasileiro pessoalmente. Sexta-feira, galpão sete, em Cacuaco, ao pôr do sol.
+     음발라: 아멜리아, 조아킹이에요. 살아 있어요. 제 전화기는 뺏겼지만 아이들 것은 쓰게 해 줬어요. 그 브라질 사람과 직접 얘기해야 해요. 금요일, 카쿠아쿠 창고 7, 해 질 녘.
 
 103. HELENA: É isso. Vocês perceberam o que está errado? Eu percebi duas coisas, mas quero ouvir de vocês primeiro.
-     엘레나: 이거야. 뭐가 이상한지 알겠어? 나는 두 가지를 알아챘지만 너희 얘기를 먼저 듣고 싶다.
+     엘레나: 이거야. 뭐가 이상한지 알겠어? 나는 두 가지를 알아챘지만 너희 얘기를 먼저 듣고 싶어.
 
 104. KAIO: Primeiro, ele falou "o brasileiro", e não "o Kaio", e o Joaquim sempre me chamou pelo nome, porque a gente já tinha conversado muitas vezes.
      카이우: 첫째, 그는 '카이우'가 아니라 '그 브라질 사람'이라고 했어요. 조아킹은 우리가 여러 번 얘기했으니 항상 이름으로 불렀죠.
@@ -373,7 +373,7 @@
      카이우: 그럼 보내 주시는 건가요? 오후 내내 싸워야 할 줄 알았는데요.
 
 113. HELENA: Eu não deixo, eu autorizo com condições, que é diferente. E se você der um passo fora dessas condições, eu mesma te busco pelo colarinho.
-     엘레나: 보내 주는 게 아니라 조건부로 허가하는 거야. 다르지. 그리고 조건에서 한 걸음이라도 벗어나면 내가 직접 멱살 잡고 데려올 거다.
+     엘레나: 보내 주는 게 아니라 조건부로 허가하는 거야. 다르지. 그리고 조건에서 한 걸음이라도 벗어나면 내가 직접 멱살 잡고 데려올 거야.
 
 
 ### 장면 8 — 브라질리아, 작전실, 같은 밤 (조건 협의: 관찰만, 확인 주기, 위험 신호)
@@ -449,13 +449,13 @@
      타데우: 카이우, 너 목소리 크고 선명하게 들려. 위성으로 창고를 봤는데 앞에 차 두 대가 서 있고 세 번째 차는 시동이 걸려 있어.
 
 137. KAIO: Entendido, vou subir a pé os últimos duzentos metros, e o Severino fica na curva com o carro, de luz apagada.
-     카이우: 알겠어. 마지막 200미터는 걸어서 올라갈게. 세베리누는 모퉁이에 불을 끄고 차를 세워 둬요.
+     카이우: 알겠어. 마지막 200미터는 걸어서 올라갈게. 세베리누는 모퉁이에 불을 끄고 차를 세워 둬.
 
 138. SEVERINO: Fico, patrão, mas se eu tocar a buzina duas vezes, o senhor desce correndo, que eu não discuto com cachorro bravo.
      세베리누: 있겠습니다, 사장님. 하지만 제가 경적을 두 번 누르면 뛰어 내려오세요. 저는 사나운 개와 입씨름 안 합니다.
 
 139. KAIO: Combinado. Tadeu, entrei no ponto de observação, estou a uns cento e cinquenta metros do galpão e consigo ver o portão principal.
-     카이우: 알겠어요. 타데우, 관측 지점에 들어왔어. 창고에서 150미터쯤이고 정문이 보여.
+     카이우: 알겠어. 타데우, 관측 지점에 들어왔어. 창고에서 150미터쯤이고 정문이 보여.
 
 140. TADEU: Perfeito, mantém o sangue frio e conta quantas pessoas saem e entram, e a cada vinte minutos, lembra do clique no relógio.
      타데우: 좋아, 침착함 유지하고 드나드는 사람 수를 세. 20분마다 시계 클릭 잊지 말고.

@@ -33,7 +33,7 @@
      카이우: 좋은 아침입니다, 팀장님. 커피도 들었고 수첩도 펼쳤어요. 말투를 보니 평범한 업무는 아닌가 보네요, 그렇죠?
 
 003. HELENA: Não é, não, uai. Começou com um aviso de um parceiro estrangeiro, três semanas atrás. Disseram que alguém está montando uma equipe de homens armados para trabalhar fora do Brasil.
-     엘레나: 아니, 아니에요. 삼 주 전에 외국 파트너 기관에서 온 통보로 시작됐어요. 누군가 무장한 사람들로 팀을 꾸려서 브라질 밖에서 일을 시키려 한다는 거죠.
+     엘레나: 평범한 일이 아니에요. 삼 주 전에 외국 파트너 기관에서 온 통보로 시작됐어요. 누군가 무장한 사람들로 팀을 꾸려서 브라질 밖에서 일을 시키려 한다는 거죠.
 
 004. KAIO: Homens armados, tipo segurança de empresa, ou tipo gente que derruba governo? Porque são dois mundos bem diferentes.
      카이우: 무장한 사람들이라면 회사 경호원 같은 거예요, 아니면 정부를 뒤엎는 부류예요? 둘은 완전히 다른 세계라서요.
@@ -50,7 +50,7 @@
 008. KAIO: Isso já me cheira a empresa de fachada. Cliente nenhum, dinheiro entrando e saindo, e um nome que parece de agência de turismo.
      카이우: 벌써 위장 회사 냄새가 나네요. 고객은 없는데 돈은 들락날락하고, 이름은 관광 회사 같고요.
 
-009. HELENA: Pode ser, mas eu só aceito palavra "fachada" quando tiver papel que prove. Em trabalho de inteligência, o cheiro serve para começar, nunca para concluir.
+009. HELENA: Pode ser, mas eu só aceito a palavra "fachada" quando tiver papel que prove. Em trabalho de inteligência, o cheiro serve para começar, nunca para concluir.
      엘레나: 그럴 수도 있지만 '위장'이라는 말은 증명할 서류가 있을 때만 받아들일 겁니다. 정보 업무에서 냄새는 시작하는 데는 쓸모 있어도 결론 내리는 데는 아니에요.
 
 010. KAIO: Tá certo. Então o primeiro passo é um levantamento básico: quem assinou, onde fica o endereço, de onde vem o dinheiro e para onde ele vai.
@@ -110,7 +110,7 @@
      카이우: 동의해. 서명이랑 도장이랑 날짜를 직접 보고 싶어. 오늘 오후에 인증 사본 신청 가능해?
 
 028. TADEU: Dá, sim, senhor. Eu já deixei o pedido pronto e só falta alguém ir até o balcão. Vai ser você, porque eu sou analista, e analista bom não sai da cadeira.
-     타데우: 되고말고요. 신청서는 벌써 만들어 놨고 창구에 갈 사람만 필요해. 네가 가는 거야. 난 분석가인데 좋은 분석가는 의자에서 안 일어나거든.
+     타데우: 되고말고. 신청서는 벌써 만들어 놨고 창구에 갈 사람만 필요해. 네가 가는 거야. 난 분석가인데 좋은 분석가는 의자에서 안 일어나거든.
 
 029. KAIO: Que conveniente, hein? Você sempre acha um bom motivo para ficar no ar-condicionado.
      카이우: 참 편리하네. 넌 항상 에어컨 밑에 있을 그럴듯한 핑계를 찾는구나.
@@ -151,7 +151,7 @@
      카이우: 해외 보안이라. 신기하네요. 대표는 세일란지아의 은퇴하신 분이고 연방구를 한 번도 안 떠났다고 들었거든요.
 
 041. NOEMIA: Eu não posso comentar sobre as pessoas, só sobre os papéis. Mas o senhor vai ver que a assinatura da alteração parece diferente da assinatura do contrato inicial.
-     노에미아: 사람에 대해서는 말씀드릴 수 없고 서류만 말씀드릴 수 있어요. 그런데 변경서의 서명이 최초 정관의 서명과 달라 보이는 건 보실 거예요.
+     노에미아: 사람에 대해서는 말씀드릴 수 없고 서류만 말씀드릴 수 있어요. 그런데 변경서의 서명이 최초 정관의 서명과 달라 보이는 걸 보실 수 있을 거예요.
 
 042. KAIO: Diferente como? A letra, a pressão da caneta, o jeito de escrever o sobrenome?
      카이우: 어떻게 다르죠? 글씨체, 펜 누르는 힘, 성을 쓰는 방식 같은 거요?
@@ -160,7 +160,7 @@
      노에미아: 첫 글자 R이 더 기울어졌고 '파셰쿠' 끝에 예전에는 없던 획이 있어요. 여기서 이십 년 일하다 보니 그런 게 눈에 들어와요.
 
 044. KAIO: Isso ajuda muito, de verdade. Eu vou pedir a cópia certificada das duas versões, a antiga e a nova, para comparar com calma.
-     카이우: 정말 큰 도움이 됩니다. 새 것과 옛 것 두 버전 다 인증 사본으로 부탁드려요, 차분히 비교해 보게요.
+     카이우: 정말 큰 도움이 됩니다. 옛 것과 새 것 두 버전 다 인증 사본으로 부탁드려요, 차분히 비교해 보게요.
 
 045. NOEMIA: Perfeito. Fica pronto em quarenta minutos, e o senhor pode esperar naquela cadeira azul. Só não deixe a fila esconder o seu nome quando eu chamar.
      노에미아: 좋아요. 사십 분 뒤에 나오고 저쪽 파란 의자에서 기다리시면 돼요. 제가 부를 때 줄에 묻혀서 이름을 놓치지는 마세요.
@@ -179,7 +179,7 @@
 049. KAIO: E tem um detalhe que me incomoda mais: o reconhecimento de firma está datado de um sábado. Cartório não costuma abrir no sábado à tarde.
      카이우: 더 걸리는 점이 있어. 서명 인증 날짜가 토요일이야. 공증소는 보통 토요일 오후에 안 열잖아.
 
-050. TADEU: Nó, boa! Isso a gente cruza com a lista de plantões. Se o cartório não estava de plantão, o carimbo é falso ou foi colocado depois.
+050. TADEU: Oxente, boa! Isso a gente cruza com a lista de plantões. Se o cartório não estava de plantão, o carimbo é falso ou foi colocado depois.
      타데우: 와, 좋은 발견이야! 그건 당직 명단이랑 대조해 보자. 그 공증소가 당직이 아니었다면 도장이 가짜거나 나중에 찍은 거야.
 
 051. KAIO: Pode ser só descuido, tá ligado? Eu não quero acusar ninguém de falsificação por causa de um detalhe de calendário.
@@ -253,7 +253,7 @@
 073. ORESTES: Está ótima, reclamando do joelho e plantando manjericão no apartamento inteiro. Passa lá no domingo, ela vai adorar te ver com a Luíza.
      오레스치스: 잘 지낸다. 무릎 타령하면서 아파트 전체에 바질을 심고 있어. 일요일에 루이자랑 들러라, 보면 아주 좋아하실 거야.
 
-074. KAIO: Vou combinar com ela. Obrigado pelo conselho, seu Orestes, ele chegou na hora certa.
+074. KAIO: Vou combinar com a Luíza. Obrigado pelo conselho, seu Orestes, ele chegou na hora certa.
      카이우: 루이자랑 얘기해 볼게요. 조언 고맙습니다, 선배님. 딱 맞는 때에 와 닿았어요.
 
 075. ORESTES: Vai, meu filho, e lembra do que a minha avó dizia: quem tem pressa come cru, e quem tem paciência acha o sal.
@@ -362,7 +362,7 @@
      카이우: 수요일 페이조아다는 우리의 영광의 날이지. 근데 하나만 설명해 봐. 식당은 왜 파로파를 고기랑 늘 멀리 놓지?
 
 108. TADEU: É política de Estado, meu amigo. Se juntasse tudo no mesmo balcão, ia faltar assunto para o nosso grupo de reclamação.
-     타데우: 그건 국가 정책이야, 친구. 한 데 모아 놓으면 우리 불평 모임이 할 얘기가 없어지잖아.
+     타데우: 그건 국가 정책이야, 친구. 한데 모아 놓으면 우리 불평 모임이 할 얘기가 없어지잖아.
 
 109. KAIO: Falando em política de Estado, ouvi dizer que o deputado novo prometeu zerar o preço do café na cantina do Congresso.
      카이우: 국가 정책 얘기가 나왔으니 말인데, 신임 의원이 국회 매점 커피값을 공짜로 만들겠다고 약속했다더라.

@@ -37,7 +37,7 @@
 003. TADEU: Pequeno-almoço, que nome mais elegante pra um negócio que a gente chama de pão com manteiga. Oxente, em Portugal até o pão com manteiga tem sobrenome.
      타데우: 페케누 알모수라니, 우리가 빵에 버터라고 하는 걸 부르는 이름치곤 너무 우아하네. 아이고, 포르투갈에선 빵에 버터에도 성이 붙네.
 
-004. KAIO: Cuidado com o taxista, que ele tá nos ouvindo. Boa tarde, meu senhor, é no hotel perto do Rossio, por favor. Nós viemos a trabalho.
+004. KAIO: Cuidado com o taxista, que ele tá nos ouvindo. Bom dia, meu senhor, é no hotel perto do Rossio, por favor. Nós viemos a trabalho.
      카이우: 기사님이 우릴 듣고 있어, 조심해. 안녕하세요, 호시우 근처 호텔로 가 주세요. 업무차 왔어요.
 
 005. TADEU: Eu tô com sono, mas não vou dormir no táxi. Uma coisa que eu aprendi com a Helena: quem dorme em carro de aluguel acorda sem carteira, ou, pior, sem a história que ia contar.
@@ -136,10 +136,10 @@
      카이우: 보고타에서 그걸 배웠는데 이제 '픽스'도 적어 둘게요. 여행이란 '레갈'이라고 말하는 단어를 모으는 일 같아요.
 
 036. TERESA: É uma bela definição, a de um viajante. E os vossos "tá, né"? Eu ouço isso nos filmes e nas telenovelas, e é a coisa mais brasileira que existe. Num instante a gente percebe que é de lá.
-     테레자: 여행자의 멋진 정의네요. 그리고 당신들의 '따, 네'는요? 영화와 드라마에서 듣는데 가장 브라질다운 말이에요. 금방 거기 사람인 걸 알아요.
+     테레자: 여행자의 멋진 정의네요. 그리고 당신들의 '타, 네'는요? 영화와 드라마에서 듣는데 가장 브라질다운 말이에요. 금방 거기 사람인 걸 알아요.
 
 037. KAIO: Tá, né? É isso mesmo, a gente não consegue fechar frase sem pedir concordância. Mas a senhora acaba de me ensinar um jeito de se divertir com a língua, e eu agradeço.
-     카이우: 따, 네? 정말 그래요. 맞장구 없이는 문장을 못 끝내요. 하지만 방금 언어로 즐기는 법을 가르쳐 주셨네요, 감사합니다.
+     카이우: 타, 네? 정말 그래요. 맞장구 없이는 문장을 못 끝내요. 하지만 방금 언어로 즐기는 법을 가르쳐 주셨네요, 감사합니다.
 
 038. TERESA: Bem, deixa lá a gíria. Eu sou da Judiciária há dezanove anos e a Helena me falou de vocês, mas eu quero ouvir da vossa boca: o que é que o Wilmer disse, e porque é que eu devo expor a minha equipa a uma operação brasileira?
      테레자: 자, 속어는 접어 두죠. 저는 사법경찰에 19년 있었고 엘레나가 두 분 얘기를 했지만 직접 듣고 싶어요. 윌메르가 뭐라고 했고, 제가 왜 우리 팀을 브라질 작전에 노출해야 하죠?
@@ -187,14 +187,14 @@
 052. TERESA: Eu estou por dentro disso, a Helena me contou. E acho que a causa pode estar mais perto do que vocês querem admitir. Sem ofensa, mas a minha experiência diz que as fugas de informação costumam estar do lado de quem está mais confiante.
      테레자: 저도 알고 있어요, 엘레나가 얘기했거든요. 그리고 원인이 당신들이 인정하고 싶은 것보다 가까이 있을 수 있어요. 기분 나쁘게 듣지 마세요, 하지만 제 경험상 정보 유출은 가장 자신만만한 쪽에 있곤 해요.
 
-053. KAIO: Sem ofensa nenhuma. É assim que a gente aprende. Eu proponho uma coisa: antes de qualquer flagrante, a gente testa os canais com umo teste de canais, e a senhora nos dá um endereço falso pra cada um.
-     카이우: 기분 나쁠 것 없어요. 그렇게 배우는 거죠. 제안이 있어요. 현행 포착에 앞서 채널 시험으로 채널을 시험하고, 경감님이 채널마다 가짜 주소 하나씩을 주세요.
+053. KAIO: Sem ofensa nenhuma. É assim que a gente aprende. Eu proponho uma coisa: antes de qualquer flagrante, a gente faz o teste de canais, e a senhora nos dá um endereço falso pra cada um.
+     카이우: 기분 나쁠 것 없어요. 그렇게 배우는 거죠. 제안이 있어요. 현행 포착에 앞서 채널 시험을 하고, 경감님이 채널마다 가짜 주소 하나씩을 주세요.
 
 054. TERESA: Gosto da ideia, e dou-vos três moradas: o Cais da Pedra, o Cais do Sodré e uma travessa que nem existe, junto da Rua do Alecrim. Se aparecer gente numa delas, sabemos de onde vieram.
      테레자: 아이디어가 좋아요. 주소 세 개를 드릴게요. 카이스 다 페드라, 카이스 두 소드레, 그리고 알레크링 거리 옆 존재하지 않는 골목요. 그중 어느 곳에 사람이 나타나면 어디서 온 건지 알게 되죠.
 
 055. KAIO: Então são três versões do mesmo encontro: o endereço real só no nosso circuito mais fechado, e os falsos nos outros dois. Se alguém aparecer no falso, o canal tem furo.
-     카이우: 그럼 같은 만남의 세 가지 버전이네요. 진짜 주소는 가장 닫힌 우리 회선에만 있고 가짜는 나머지 두 개에요. 가짜에 누가 나타나면 그 채널에 구멍이 있는 거죠.
+     카이우: 그럼 같은 만남의 세 가지 버전이네요. 진짜 주소는 가장 닫힌 우리 회선에만 있고 가짜는 나머지 두 개예요. 가짜에 누가 나타나면 그 채널에 구멍이 있는 거죠.
 
 056. TERESA: Perfeito. E eu deixo claro: se aparecer alguém no falso, eu não faço nada nesse dia, só observo. Prender cedo demais é mais estúpido que não prender.
      테레자: 완벽해요. 분명히 해 두는데, 가짜에 누가 나타나면 그날은 아무것도 안 하고 관찰만 해요. 너무 일찍 잡는 건 안 잡는 것보다 어리석어요.
@@ -212,7 +212,7 @@
 060. KAIO: Isso é clássico. Nós temos outra: aqui a "rapariga" é só uma moça, e no Brasil, em alguns lugares, é palavra que a gente não usa em público, então eu aprendi a ser cuidadoso. E a senhora, inspetora, usa "cuecas"?
      카이우: 고전적이죠. 또 있어요. 여기서 '라파리가'는 그냥 젊은 여자인데 브라질 일부 지역에서는 공공장소에서 안 쓰는 말이라 조심하는 법을 배웠어요. 그리고 경감님, '꾸에카스'는 쓰세요?
 
-061. TERESA: Não vamos por aí, que o almoço ainda nem chegou. Mas olha, o garçom já vem com o bacalhau, e atenção, que nesta casa o bacalhau é a única coisa que se leva a sério.
+061. TERESA: Não vamos por aí, que o almoço ainda nem chegou. Mas olha, o empregado já vem com o bacalhau, e atenção, que nesta casa o bacalhau é a única coisa que se leva a sério.
      테레자: 그쪽으로는 가지 말죠, 점심이 아직 오지도 않았으니까요. 근데 보세요, 웨이터가 바칼랴우를 가지고 오는데, 이 집에서 진지하게 대하는 건 바칼랴우뿐이에요.
 
 062. TADEU: Eu já gostei desse lugar. E a televisão ali no canto, tá passando o quê? Parece telejornal, e o apresentador tá com uma cara de quem tá mentindo bonito.
@@ -230,8 +230,8 @@
 066. TADEU: Lá no Brasil, a gente promete a ponte, e quando acaba, falta o resto: a estrada, a escola e o prefeito. Mas a gente é feliz, que o futebol segura o país.
      타데우: 브라질에서는 다리를 약속하고 끝나면 나머지가 없어요. 도로, 학교, 시장까지요. 그래도 우린 행복해요, 축구가 나라를 붙들고 있으니까.
 
-067. TERESA: Aí está, o futebol! Vocês torcem por quê? Eu sou do Benfica, daqui de Lisboa, e acho que o vosso Kaio também deve ter um clube que lhe parte o coração.
-     테레자: 맞아요, 축구! 당신들은 어디를 응원해요? 저는 이곳 리스본의 벤피카고, 카이우 씨도 마음을 아프게 하는 팀이 있을 것 같아요.
+067. TERESA: Aí está, o futebol! Vocês torcem por quê? Eu sou do Lusitano FC, daqui de Lisboa, e acho que o vosso Kaio também deve ter um clube que lhe parte o coração.
+     테레자: 맞아요, 축구! 당신들은 어디를 응원해요? 저는 이곳 리스본의 루지타누 FC고, 카이우 씨도 마음을 아프게 하는 팀이 있을 것 같아요.
 
 068. KAIO: Tenho, o Tijuca Atlético, o Azulão. É um time que ganha pouco e perde com muita elegância. Minha mãe diz que eu torço por ele só pra aprender a ter paciência, e que a Nossa Senhora anda cansada de ouvir esse pedido.
      카이우: 있어요, 치주카 아틀레치쿠, 아줄랑이에요. 이기는 일은 적고 아주 우아하게 지는 팀이죠. 엄마는 제가 인내심을 배우려고 응원하는 거라고, 성모님이 그 청을 듣는 데 지치셨다고 해요.
@@ -279,10 +279,10 @@
 082. KAIO: Falta só uma coisa: a hora do envio. Se as três saírem juntas, o vazamento pode ser coincidência de horário. Se saírem com dez minutos de diferença, a gente consegue ver se a ordem da aparição repete a ordem do envio.
      카이우: 하나만 빠졌어. 발송 시각이야. 세 개가 함께 나가면 유출이 시각의 우연일 수 있어. 10분 간격으로 나가면 나타나는 순서가 발송 순서를 따르는지 볼 수 있어.
 
-083. TADEU: Gostei. Mando A agora, B às seis e dez, C às seis e vinte. Eu anoto tudo numa folha que depois eu queimo, ou melhor, eu tenho uma app que apaga sozinha em doze horas.
+083. TADEU: Gostei. Mando A agora, B às seis e dez, C às seis e vinte. Eu anoto tudo numa folha que depois eu queimo, ou melhor, eu tenho um app que apaga sozinha em doze horas.
      타데우: 좋아. A는 지금, B는 6시 10분, C는 6시 20분에 보낼게. 전부 종이에 적어서 나중에 태우거나, 아니, 열두 시간 뒤 스스로 지워지는 앱이 있어.
 
-084. KAIO: Eu prefiro a app, porque o fogo no quarto de hotel é o tipo de história que não tem final feliz. Manda, e que o teste fale só com quem precisa.
+084. KAIO: Eu prefiro o app, porque o fogo no quarto de hotel é o tipo de história que não tem final feliz. Manda, e que o teste fale só com quem precisa.
      카이우: 난 앱이 좋아, 호텔 방에서 불을 피우면 해피엔딩이 안 되니까. 보내, 시험이 필요한 사람에게만 말하기를.
 
 ### 장면 7 — 호텔 방, 밤 9시 반 (루이자와의 영상통화, 이카루의 합석)
@@ -296,7 +296,7 @@
      루이자: 더 심해. 한 학생이 시험지에 인터넷이 없어서 로마 제국이 끝났다고 썼어. 웃다가 울 뻔하고, 그다음엔 절망했어. 그리고 여기 인사하고 싶은 사람이 있어.
 
 088. ÍCARO: E aí, cunhado! Tô aqui no jantar, comendo o macarrão da sua sogra, que é bom demais pra ser verdade. Como é que tá a vida no mundo dos negócios internacionais? Você anda sumido, hein.
-     이카루: 안녕, 매형! 저녁 먹는 자리에서 장모님 파스타 먹는 중인데 믿기 힘들 정도로 맛있어요. 국제 사업 세계의 삶은 어때요? 많이 사라졌네요.
+     이카루: 안녕, 매형! 저녁 먹는 자리에서 장모님 파스타 먹는 중인데 믿기 힘들 정도로 맛있어요. 국제 사업 세계의 삶은 어때요? 통 연락이 없으시네요.
 
 089. KAIO: Fala, Ícaro! A vida é cheia de reunião, avião e comida que eu não sei pronunciar. Mas tá tudo bem, e eu mando abraço pra todo mundo. O seu trabalho, como é que tá, com os contêineres?
      카이우: 안녕, 이카루! 삶은 회의와 비행기와 발음할 줄 모르는 음식으로 가득해. 그래도 다 잘 지내고 모두에게 안부 전해. 일은 어때, 컨테이너 쪽은?
@@ -310,7 +310,7 @@
 092. LUÍZA: Fui eu, amor, desculpa. Eu falei pra minha mãe e pro Ícaro que você ia pra Portugal depois da América do Sul, porque a minha mãe queria mandar uma encomenda de doce de leite pro Natal, e eu achei que não tinha problema. Eu devia ter perguntado antes.
      루이자: 나야, 자기, 미안해. 남미 다음에 포르투갈에 간다고 엄마랑 이카루한테 말했어. 엄마가 크리스마스에 둘세 지 레이치를 보내고 싶어 하셔서 문제없다고 생각했거든. 미리 물었어야 했는데.
 
-093. KAIO: Tudo bem, amor, não tem problema. É que eu sou desconfiado por profissão, e a gente só esquece que o bolo é de verdade quando já comeu. Ícaro, obrigado pela oferta, mas eu não preciso de dado nenhum, é só uma reunião.
+093. KAIO: Tudo bem, amor, não tem problema. É que eu sou desconfiado por profissão, e a gente só percebe que o bolo é de verdade quando já comeu. Ícaro, obrigado pela oferta, mas eu não preciso de dado nenhum, é só uma reunião.
      카이우: 괜찮아, 자기, 문제없어. 직업상 의심이 많아서 그래. 케이크가 진짜라는 걸 다 먹고 나서야 깨닫는 거지. 이카루, 제안은 고맙지만 자료는 필요 없어, 그냥 회의야.
 
 094. ÍCARO: Beleza, cunhado, a oferta fica de pé caso mude de ideia. Eu só quis ser útil, que você sabe que eu adoro ajudar. E a minha irmã tá com saudade, vê se liga mais.
@@ -319,8 +319,8 @@
 095. LUÍZA: Ele tem razão, e eu também. E amanhã a minha mãe vai te mandar uma mensagem com uma receita de bacalhau à brás, porque ela acha que você nunca vai comer direito sem ela.
      루이자: 말이 맞아, 나도 그렇고. 그리고 내일 엄마가 바칼랴우 아 브라스 레시피를 메시지로 보내실 거야. 엄마 없이는 네가 제대로 못 먹는다고 생각하셔서.
 
-096. KAIO: Mande um beijo pra sua mãe, amor, e pra dona Neide quando ela ligar. Eu preciso desligar agora, que tenho uma reunião cedo, mas amo vocês, tá? Cuidem-se.
-     카이우: 장모님께 뽀뽀 전해 줘, 그리고 네이지 어머니가 전화하시면 어머니께도. 이제 끊어야 해, 일찍 회의가 있어서. 하지만 사랑해, 알았지? 몸조심해.
+096. KAIO: Manda um beijo pra sua mãe, amor, e pra minha mãe quando ela ligar. Eu preciso desligar agora, que tenho uma reunião cedo, mas amo vocês, tá? Cuidem-se.
+     카이우: 장모님께 뽀뽀 전해 줘, 그리고 우리 엄마가 전화하시면 엄마한테도. 이제 끊어야 해, 일찍 회의가 있어서. 하지만 사랑해, 알았지? 몸조심해.
 
 097. LUÍZA: Também te amo, vai com Deus e liga amanhã. Beijo! Tchau, tchau!
      루이자: 나도 사랑해, 하느님과 함께 가고 내일 전화해. 뽀뽀! 안녕, 안녕!

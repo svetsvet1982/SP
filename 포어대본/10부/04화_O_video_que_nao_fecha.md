@@ -33,7 +33,7 @@
      카이우: 어젯밤에 보고서를 읽었습니다, 엘레나 팀장님. 적힌 대로라면 공격은 건너편 강둑에서 왔고, SNS에 도는 영상이 그 증거라는 거죠.
 
 003. HELENA: Seria, exatamente. Eu escolhi bem o verbo, Kaio. Uma prova que ninguém verificou ainda é só uma história bonita contada em alta resolução.
-     엘레나: 맞아요, 그 '일 것이다'요. 동사를 일부러 골랐어요, 카이우. 아직 아무도 검증하지 않은 증거는 그냥 고해상도로 찍은 그럴싸한 이야기일 뿐이에요.
+     엘레나: 맞아요, 조건법 그대로요. 동사를 일부러 골랐어요, 카이우. 아직 아무도 검증하지 않은 증거는 그냥 고해상도로 찍은 그럴싸한 이야기일 뿐이에요.
 
 004. TADEU: Oxente, e olha que o vídeo tem mais de dois milhões de visualizações, visse? Tem general na televisão pedindo vingança com base em trinta segundos de imagem tremida.
      타데우: 아이고, 그 영상 조회수가 200만이 넘어요, 알겠죠? 흔들리는 30초짜리 화면 하나 가지고 텔레비전에 나와서 보복하자는 장군도 있다니까요.
@@ -79,7 +79,7 @@
      카이우: 그것만으로도 이상하긴 한데, 이상한 사람도 진짜를 찍을 수는 있잖아요. 화면 안에서는 뭐가 안 맞죠?
 
 018. TADEU: Olha a sombra do mastro da lancha. A legenda diz que foi às seis da manhã, mas a sombra está curta demais, parece quase meio-dia. Eu fiz as contas com a posição do sol naquele trecho do rio, e não bate por mais de quatro horas.
-     타데우: 순찰정 돛대 그림자를 봐요. 자막엔 아침 여섯 시라고 되어 있는데 그림자가 너무 짧아서 거의 정오 같아요. 그 구간 강에서 태양 위치로 계산해 봤는데, 네 시간 넘게 안 맞아요.
+     타데우: 순찰정 마스트 그림자를 봐요. 자막엔 아침 여섯 시라고 되어 있는데 그림자가 너무 짧아서 거의 정오 같아요. 그 구간 강에서 태양 위치로 계산해 봤는데, 네 시간 넘게 안 맞아요.
 
 019. KAIO: Pode ser que alguém tenha só escrito a hora errada na legenda, não pode?
      카이우: 그냥 누가 자막에 시간을 잘못 적은 걸 수도 있잖아요?
@@ -114,8 +114,8 @@
 029. KAIO: Isso é a mesma disciplina de um cofre de documentos, só que digital. Eu gosto. Papel sem registro é fofoca, e arquivo sem registro também.
      카이우: 서류 금고와 같은 규율인데 디지털판이네요. 마음에 들어요. 기록 없는 종이는 소문이고, 기록 없는 파일도 마찬가지죠.
 
-030. TADEU: Exatamente. E tem outro detalhe que me incomoda: a legenda do vídeo usa uma palavra que ninguém na região usa. Falam "ataque covarde", que é jeito de jornal de Brasília, e não de gente do rio.
-     타데우: 맞아요. 그리고 신경 쓰이는 게 또 하나 있어요. 자막이 이 지역 사람이 안 쓰는 단어를 써요. '비겁한 공격'이라고 하는데, 강가 사람이 아니라 브라질리아 신문 말투예요.
+030. TADEU: Exatamente. E tem outro detalhe que me incomoda: a legenda do vídeo usa uma expressão que ninguém na região usa. É "ataque covarde", que é jeito de jornal de Brasília, e não de gente do rio.
+     타데우: 맞아요. 그리고 신경 쓰이는 게 또 하나 있어요. 자막이 이 지역 사람이 안 쓰는 표현을 써요. '비겁한 공격'이라고 하는데, 강가 사람이 아니라 브라질리아 신문 말투예요.
 
 ### 장면 3 — ABIN 구내식당, 정오 (점심, 축구와 사투리 놀림)
 031. KAIO: Tadeu, eu posso te falar uma coisa séria? O seu prato tem mais farinha do que comida. Isso é um crime contra a nutrição.
@@ -159,7 +159,7 @@
      네이지: 샐러드라고? 그럼 산투 이스페지투께 초를 켜야겠구나, 기적이 일어났으니. 그리고 어제 경기는 어쩌면 좋니? 묵주기도를 다 바쳤는데도 그 골을 먹었어.
 
 044. KAIO: Mãe, a senhora rezou o terço e o zagueiro dormiu em pé. Santo nenhum consegue ajudar quando o marcador não marca ninguém.
-     카이우: 엄마, 엄마는 묵주기도를 하셨는데 센터백은 서서 졸았어요. 수비수가 아무도 마크 안 하면 어떤 성인도 도울 수가 없어요.
+     카이우: 엄마, 엄마가 묵주기도를 하셨는데도 센터백은 서서 졸았어요. 수비수가 아무도 마크 안 하면 어떤 성인도 도울 수가 없어요.
 
 045. NEIDE: Não fala assim do rapaz, ele é de família boa. A mãe dele vai à missa comigo, sabia? A coitada está envergonhada, não sai de casa.
      네이지: 그 청년 그렇게 말하지 마라, 집안이 좋단다. 그 어머니가 나랑 같이 미사에 다녀, 알고 있었니? 불쌍하게도 창피해서 집 밖에도 안 나온다.
@@ -266,7 +266,7 @@
      카이우: 우리 분석관이 찾은 것과 일치합니다. 이걸 적어 두고 대위님 이름은 빼고 '현지 정보원'으로만 표기해도 되겠습니까?
 
 079. DAMASCENO: Pode. Eu sou militar de carreira, mas não sou idiota. Se alguém quer a minha farda para uma guerra de mentira, eu prefiro tirar o time de campo e deixar a verdade jogar sozinha.
-     다마세누: 됩니다. 저는 직업 군인이지만 바보는 아닙니다. 누가 가짜 전쟁에 제 군복을 쓰려 한다면, 저는 발을 빼고 진실이 혼자 뛰게 두겠습니다.
+     다마세누: 그러십시오. 저는 직업 군인이지만 바보는 아닙니다. 누가 가짜 전쟁에 제 군복을 쓰려 한다면, 저는 발을 빼고 진실이 혼자 뛰게 두겠습니다.
 
 ### 장면 7 — 초소 선착장, 해질 무렵 (순찰정을 직접 확인)
 080. DAMASCENO: Esta é a lancha. Pode olhar à vontade, mas sem encostar nas marcas na lataria, que o pessoal da perícia pediu para preservar. Elas continuam do jeito que ficaram.
@@ -275,7 +275,7 @@
 081. KAIO: Eu só vou olhar. Capitão, essas marcas parecem pequenas e concentradas numa área só, sempre do mesmo lado do casco. Isso não é muito estranho para um ataque vindo de longe?
      카이우: 보기만 하겠습니다. 대위님, 이 자국들은 작고 한 구역에, 항상 선체 같은 쪽에만 모여 있네요. 멀리서 온 공격치고는 이상하지 않습니까?
 
-082. DAMASCENO: Eu pensei a mesma coisa, mas não sou perito. Mas, de fato, quem atira de longe espalha mais. Esses pontos parecem feitos de perto e com calma, por alguém que sabia onde queria acertar.
+082. DAMASCENO: Eu pensei a mesma coisa, mas não sou perito. De fato, quem atira de longe espalha mais. Esses pontos parecem feitos de perto e com calma, por alguém que sabia onde queria acertar.
      다마세누: 저도 같은 생각을 했지만 감식관은 아닙니다. 다만 멀리서 쏘면 더 흩어지죠. 이 자국들은 가까이서, 침착하게, 어디를 맞힐지 아는 사람이 낸 것 같습니다.
 
 083. KAIO: Então o senhor está me dizendo que a lancha pode ter sido marcada por alguém que chegou perto depois, e não durante a ronda?
@@ -294,7 +294,7 @@
      카이우: 좋습니다, 대위님. 그리고 누가 배를 '청소'하거나 다른 곳으로 옮기겠다고 나타나면 바로 알려 주십시오.
 
 088. DAMASCENO: Combinado. Vou avisar pelo rádio do posto, mas só com o código que o senhor me der, porque eu não confio em canal aberto nesse trecho do rio.
-     다마세누: 알겠습니다. 초소 무전기로 알리겠지만, 이 강 구간에서는 열린 채널을 믿지 않으니 당신이 주는 암호로만 하겠습니다.
+     다마세누: 알겠습니다. 초소 무전기로 알리겠지만, 이 강 구간에서는 열린 채널을 믿지 않으니 선생님이 주시는 암호로만 하겠습니다.
 
 089. KAIO: Anote uma frase combinada: se o senhor disser que "a chuva chegou mais cedo", eu entendo que alguém veio mexer na lancha. Se disser que "o café acabou", é só um aviso comum.
      카이우: 약속 문구를 적어 두세요. '비가 일찍 왔다'고 하시면 누가 순찰정을 건드리러 왔다는 뜻으로 알겠습니다. '커피가 떨어졌다'고 하시면 그냥 평범한 연락이고요.
@@ -319,10 +319,10 @@
      카이우: 그 호텔이 어딘지 알아낼 방법은 있나요?
 
 096. TADEU: Eu só consigo chegar até o bairro. Para o hotel exato, precisa de gente em campo, alguém que conheça o terreno. Eu tenho uma sugestão, mas você não vai gostar: o Don Aníbal.
-     타데우: 동네까지만 갈 수 있어요. 정확한 호텔은 현장 사람이, 지형을 아는 사람이 필요해요. 제안이 하나 있는데 당신은 싫어할 거예요. 돈 아니바우이에요.
+     타데우: 동네까지만 갈 수 있어요. 정확한 호텔은 현장 사람이, 지형을 아는 사람이 필요해요. 제안이 하나 있는데 당신은 싫어할 거예요. 돈 아니바우예요.
 
 097. KAIO: O Aníbal Ortiz, o nosso contato paraguaio? Ele fala meio portunhol, meio espanhol, e meio mistério. Cada conversa com ele é um exercício de paciência.
-     카이우: 아니바우 오르티스요, 우리 파라과이 연락책? 반은 포르투뇰, 반은 스페인어, 반은 수수께끼로 말하는 사람이죠. 그 사람과 대화할 때마다 인내심 시험이에요.
+     카이우: 아니바우 오르치스요, 우리 파라과이 연락책? 반은 포르투뇰, 반은 스페인어, 반은 수수께끼로 말하는 사람이죠. 그 사람과 대화할 때마다 인내심 시험이에요.
 
 098. TADEU: Mas ele conhece a região de cabo a rabo, e eu não conheço mais ninguém que tenha tanto acesso. A Helena já autorizou o contato, só falta você decidir como e onde.
      타데우: 하지만 그 지역을 샅샅이 알고, 그만큼 접근 권한 가진 사람은 달리 없어요. 엘레나 팀장님은 접촉을 이미 승인했고, 어떻게 어디서 할지만 당신이 정하면 돼요.
@@ -389,7 +389,7 @@
      발두: 잘하는 거요. 여기 사람들은 작게 말하오. 크게 말하는 사람은 사라지니까. 하느님과 함께 가시오, 젊은이. 돌아가는 길 조심하고, 강의 밤은 눈을 속이니까.
 
 ### 장면 10 — 초소 숙소, 자정 직전 (엘레나에게 보고)
-119. KAIO: Dona Helena, desculpe a hora. Eu consegui três coisas importantes hoje e preciso que a senhora esteja com a cabeça fresca para ouvir. Pode falar?
+119. KAIO: Dona Helena, desculpe a hora. Eu consegui três coisas importantes hoje e preciso que a senhora esteja com a cabeça no lugar para ouvir. Pode falar?
      카이우: 엘레나 팀장님, 늦은 시간에 죄송합니다. 오늘 중요한 걸 세 가지 얻었는데, 머리가 맑으셔야 들으실 수 있습니다. 통화 가능하십니까?
 
 120. HELENA: Estou acordada, Kaio, eu não durmo desde o início dessa crise. Pode começar do começo, com calma, e eu anoto.
@@ -399,7 +399,7 @@
      카이우: 첫째, 다마세누 대위가 자기 원본 보고서가 브라질리아에서 쓴 더 공격적인 버전으로 바뀌었다고 확인했습니다. 누군가 위에서 사건이 장관에게 도달하기 전에 다시 썼다는 뜻입니다.
 
 122. HELENA: Nó, isso é grave. Reescrever relatório de comandante sem registro é o tipo de coisa que, se for provada, derruba gente. Continue.
-     엘레나: 어머, 이건 심각해요. 지휘관의 보고서를 기록 없이 다시 쓰는 건 증명되면 사람이 쓰러질 일이에요. 계속해요.
+     엘레나: 어머, 이건 심각해요. 지휘관의 보고서를 기록 없이 다시 쓰는 건 증명되면 여러 사람이 물러나게 될 일이에요. 계속해요.
 
 123. KAIO: Segundo, as marcas na lancha parecem feitas de perto, e o barco ficou doze horas sem guarda na véspera. Terceiro, um velho barqueiro jura que ouviu bombinha de festa e viu uma canoa com dois estranhos, um deles filmando.
      카이우: 둘째, 순찰정의 자국은 가까이서 만든 것 같고 배는 전날 열두 시간 경비 없이 있었습니다. 셋째, 늙은 뱃사공이 폭죽 소리를 들었고 낯선 두 사람이 탄 카누에서 한 명이 촬영하고 있었다고 맹세합니다.
@@ -411,7 +411,7 @@
      카이우: 저도 그렇게 생각했습니다. 그리고 한 조각 더 있습니다. 타데우가 영상 첫 업로드를 파라과이 쪽 안테나까지 추적했습니다. 파일을 올린 호텔까지 가고 싶습니다.
 
 126. HELENA: Então o Don Aníbal entra na história. Eu autorizei, mas vou repetir: nada de encontro direto, nada de telefone pessoal e nada de pressa. Quem tem pressa nessa operação é o outro lado.
-     엘레나: 그럼 돈 아니바우이 이야기에 들어오는군요. 승인했지만 반복해요. 직접 만남도, 개인 전화도, 서두름도 안 돼요. 이 작전에서 서두르는 건 상대편이에요.
+     엘레나: 그럼 돈 아니바우가 이야기에 들어오는군요. 승인했지만 반복해요. 직접 만남도, 개인 전화도, 서두름도 안 돼요. 이 작전에서 서두르는 건 상대편이에요.
 
 127. KAIO: Entendi. Amanhã eu recebo a instrução do Tadeu e saio do posto antes de o dia clarear. Alguém pode estar de olho no capitão, então eu quero que ele fique fora de qualquer registro meu.
      카이우: 알겠습니다. 내일 타데우의 지시를 받고 날이 밝기 전에 초소를 떠나겠습니다. 누가 대위를 지켜보고 있을 수 있으니, 그가 제 어떤 기록에도 나오지 않게 하겠습니다.
@@ -427,4 +427,4 @@
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: (1) 영상의 그림자·음향·계정 이력 불일치와 폭죽 소리 증언은 '연출된 사건'의 핵심 증거 후보. (2) 다마세누 대위의 보고서가 브라질리아에서 수정된 정황 — 내부에 손댄 사람이 있다는 암시. (3) 카누에서 촬영한 낯선 두 사람은 마을 사람이 아님. (4) 업로드 위치가 파라과이 쪽 안테나.
-- 다음 화로 이어지는 끈: 카이우가 돈 아니바우 오르티스와 직접 만나지 않고 비밀 전달 방식(caixa morta)으로 접촉하기로 함. 호텔 위치와 업로드 인물 추적이 5화의 목표. 카이우와 다마세누는 '비가 일찍 왔다' 암구호를 약속함.
+- 다음 화로 이어지는 끈: 카이우가 돈 아니바우 오르치스와 직접 만나지 않고 비밀 전달 방식(caixa morta)으로 접촉하기로 함. 호텔 위치와 업로드 인물 추적이 5화의 목표. 카이우와 다마세누는 '비가 일찍 왔다' 암구호를 약속함.

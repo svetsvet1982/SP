@@ -38,7 +38,7 @@
      카이우: 그럼 전 끝났네요. 리우에선 계산하고 나서야 그걸 알거든요, 알죠?
 
 004. RAIMUNDA: Pode rir, mas eu notei que você e a doutora Vera chegaram tarde ontem e saíram cedo hoje, e ninguém trabalha tanto assim só com planilha.
-     하이문다: 웃어도 돼요. 하지만 선생이랑 베라 박사가 어제 늦게 들어오고 오늘 일찍 나가는 걸 봤는데, 엑셀만 가지고 그렇게 일하는 사람은 없어요.
+     하이문다: 웃어도 돼요. 하지만 당신이랑 베라 박사가 어제 늦게 들어오고 오늘 일찍 나가는 걸 봤는데, 엑셀만 가지고 그렇게 일하는 사람은 없어요.
 
 005. KAIO: Auditoria é assim, dona Raimunda: papel demais, hora de menos, e o café sempre frio na hora em que a gente senta pra comer.
      카이우: 감사는 원래 그래요, 하이문다 부인. 서류는 너무 많고 시간은 모자라고, 앉아서 먹으려 하면 꼭 커피가 식어 있죠.
@@ -52,8 +52,8 @@
 008. KAIO: Bom dia, doutora, a senhora dormiu ou ficou contando nota fiscal no teto do quarto?
      카이우: 좋은 아침이에요, 박사님. 주무셨어요, 아니면 천장에 송장을 세고 계셨어요?
 
-009. VERA: Os dois, Kaio, e o teto ganhou, porque aquele lote de faturas da Petroserv me incomoda desde ontem à noite.
-     베라: 둘 다요, 카이우. 그리고 천장이 이겼어요. 어제 저녁부터 그 페트로세르브 송장 묶음이 계속 신경 쓰여서요.
+009. VERA: Os dois, Carlos, e o teto ganhou, porque aquele lote de faturas da Petroserv me incomoda desde ontem à noite.
+     베라: 둘 다요, 카를루스. 그리고 천장이 이겼어요. 어제 저녁부터 그 페트로세르브 송장 묶음이 계속 신경 쓰여서요.
 
 010. RAIMUNDA: Eu não vou meter o bedelho, mas a doutora come primeiro e se preocupa depois, senão o cuxá esfria e eu fico ofendida.
      하이문다: 제가 끼어들 일은 아니지만, 박사님은 먼저 드시고 걱정은 나중에 하세요. 안 그러면 쿠샤가 식어서 제가 섭섭해요.
@@ -78,8 +78,8 @@
 
 ### 장면 2 — 포우자다 식당 구석 테이블, 오전 (베라가 송장 묶음을 펼쳐 놓고 번호 연속성 검사를 설명한다)
 
-017. VERA: Vem aqui, Kaio, vou te explicar uma técnica simples, mas que já derrubou muita empresa grande: a gente olha pra numeração das faturas.
-     베라: 이리 와 봐요, 카이우. 간단하지만 큰 회사를 여럿 무너뜨린 기법을 설명해 줄게요. 송장 번호를 살펴보는 거예요.
+017. VERA: Vem aqui, Carlos, vou te explicar uma técnica simples, mas que já derrubou muita empresa grande: a gente olha pra numeração das faturas.
+     베라: 이리 와 봐요, 카를루스. 간단하지만 큰 회사를 여럿 무너뜨린 기법을 설명해 줄게요. 송장 번호를 살펴보는 거예요.
 
 018. KAIO: Numeração? Eu achava que o que importava era o valor, quem pagou e quem recebeu.
      카이우: 번호요? 전 중요한 게 금액이랑 누가 내고 누가 받았는지인 줄 알았어요.
@@ -109,7 +109,7 @@
      카이우: 그럼 이 테이블 위 서류를 보면 그 실마리는 어디로 이어지는데요?
 
 027. VERA: Olha: a Petroserv Maranhão emitiu cento e oitenta faturas pra Anselmo Pires em doze meses, mas as datas estão bagunçadas, com notas de março saindo depois de notas de abril.
-     베라: 보세요. 페트로세르브 마라냥은 12개월간 안셀무 피리스 앞으로 송장 180장을 발행했는데, 날짜가 뒤죽박죽이에요. 3월 송장이 4월 송장보다 나중에 나왔어요.
+     베라: 보세요. 페트로세르브 마라냥은 12개월간 안셀무 피르스 앞으로 송장 180장을 발행했는데, 날짜가 뒤죽박죽이에요. 3월 송장이 4월 송장보다 나중에 나왔어요.
 
 028. KAIO: Quer dizer que alguém escreveu nota velha agora, tipo uma redação entregue fora do prazo?
      카이우: 누가 지금 와서 옛날 날짜로 송장을 썼다는 뜻이에요? 마감 지나서 낸 숙제처럼요?
@@ -132,7 +132,7 @@
 ### 장면 3 — 포우자다 안뜰 벤치, 오전 늦게 (네이지 부인이 리우에서 전화를 걸어 음식·미사·축구 얘기를 쏟아 낸다)
 
 034. NEIDE: Meu filho, você comeu? Eu sonhei que você estava magro igual poste, e acordei com o coração apertado.
-     네이지: 아들, 밥 먹었니? 네가 전봇대처럼 말랐는 꿈을 꿨는데, 깨어나니까 가슴이 답답하더라.
+     네이지: 아들, 밥 먹었니? 네가 전봇대처럼 말라 있는 꿈을 꿨는데, 깨어나니까 가슴이 답답하더라.
 
 035. KAIO: Mãe, eu comi, sim, comi cuxá, comi arroz de cuxá, comi até uma coisa que parecia um pão e era uma torta de camarão, pode ficar tranquila.
      카이우: 엄마, 먹었어요. 쿠샤도 먹었고, 쿠샤 밥도 먹었고, 빵 같은데 새우 파이였던 것까지 먹었어요. 걱정 마세요.
@@ -143,20 +143,20 @@
 037. KAIO: Cuidado com a pressão é o que a senhora me fala desde que eu tinha dez anos, e até hoje a minha pressão tá ótima.
      카이우: 혈압 조심하라는 건 제가 열 살 때부터 하신 말씀인데, 지금까지 제 혈압은 아주 좋아요.
 
-038. NEIDE: Porque eu rezo por você todo domingo, meu filho, hoje mesmo a dona Zilda, da igreja aqui do lado, disse que também vai pôr você na oração dela.
-     네이지: 내가 일요일마다 너를 위해 기도하니까 그렇지, 아들. 오늘도 옆 교회 질다 부인이 자기 기도에도 너를 넣겠다고 하더라.
+038. NEIDE: Porque eu rezo por você todo domingo, meu filho, hoje mesmo a dona Cida, da igreja aqui do lado, disse que também vai pôr você na oração dela.
+     네이지: 내가 일요일마다 너를 위해 기도하니까 그렇지, 아들. 오늘도 옆 교회 시다 부인이 자기 기도에도 너를 넣겠다고 하더라.
 
 039. KAIO: Que bom, mãe, o meu nome já está em duas igrejas, em três se contar a paróquia da senhora, ninguém aguenta mais me proteger.
      카이우: 좋네요, 엄마. 제 이름이 벌써 두 교회에 올라 있고, 엄마 성당까지 치면 세 곳이니, 이제 아무도 날 더 보호 못 하겠어요.
 
-040. NEIDE: Não brinca com isso, não, tem coisa que é de respeito, e a dona Zilda é evangélica, mas é gente boa e faz um bolo de fubá que Jesus ia gostar.
-     네이지: 그런 걸로 농담하지 마. 존중해야 할 게 있어. 질다 부인은 개신교인이지만 좋은 사람이고, 예수님도 좋아하실 옥수수 케이크를 만들어.
+040. NEIDE: Não brinca com isso, não, tem coisa que é de respeito, e a dona Cida é evangélica, mas é gente boa e faz um bolo de fubá que Jesus ia gostar.
+     네이지: 그런 걸로 농담하지 마. 존중해야 할 게 있어. 시다 부인은 개신교인이지만 좋은 사람이고, 예수님도 좋아하실 옥수수 케이크를 만들어.
 
 041. KAIO: Tá certo, mãe, retiro o que eu disse, mas o bolo de fubá eu quero provar quando voltar, pode guardar uma fatia pra mim.
      카이우: 맞아요, 엄마, 말 취소할게요. 그래도 옥수수 케이크는 돌아가서 먹고 싶으니까 한 조각 남겨 두세요.
 
 042. NEIDE: Guardo, sim. E o Tijuca Atlético, viu? Perdeu de novo no domingo, e o locutor falou que o Azulão tem a defesa mais generosa do campeonato.
-     네이지: 남겨 둘게. 그런데 티주카 아틀레치쿠 말이다, 일요일에 또 졌어. 중계 아나운서가 아줄랑의 수비가 리그에서 제일 인심 좋다고 하더라.
+     네이지: 남겨 둘게. 그런데 치주카 아틀레치쿠 말이다, 일요일에 또 졌어. 중계 아나운서가 아줄랑의 수비가 리그에서 제일 인심 좋다고 하더라.
 
 043. KAIO: Generosa, é? Que gentileza do locutor, porque a defesa dá gol de presente igual a gente dá presente de Natal pra tio chato.
      카이우: 인심이 좋다고요? 아나운서가 참 친절하네요. 수비가 골을 선물로 주는 게, 우리가 귀찮은 삼촌한테 크리스마스 선물 주는 것 같아요.
@@ -170,14 +170,14 @@
 046. NEIDE: E você ria no sofá, menino levado, agora não ri tanto, né, com esse trabalho de gabinete que te leva pro fim do mundo.
      네이지: 그러고 넌 소파에서 웃었지, 말썽꾸러기. 이제는 그렇게 안 웃지, 그렇지? 널 세상 끝까지 보내는 그 사무실 일 때문에.
 
-047. KAIO: Rio de Janeiro é o fim do mundo? Não, mãe, aqui é só mais um lugar com um prédio de repartição e um café ruim, o que tem de diferente é o sotaque.
-     카이우: 이 일이 세상 끝이라고요? 아니에요, 엄마. 여기도 관공서 건물이랑 맛없는 커피가 있는 곳일 뿐이고, 다른 건 억양뿐이에요.
+047. KAIO: O Maranhão é o fim do mundo? Não, mãe, aqui é só mais um lugar com um prédio de repartição e um café ruim, o que tem de diferente é o sotaque.
+     카이우: 마라냥이 세상 끝이라고요? 아니에요, 엄마. 여기도 관공서 건물이랑 맛없는 커피가 있는 곳일 뿐이고, 다른 건 억양뿐이에요.
 
 048. NEIDE: Então tá bom. Cuida da alimentação, reza antes de dormir, e liga de noite que eu quero ouvir a sua voz sem barulho de rua.
      네이지: 그럼 됐다. 식사 잘 챙기고, 자기 전에 기도하고, 밤에 전화해. 길거리 소음 없이 네 목소리를 듣고 싶구나.
 
-049. KAIO: Ligo sim, mãe, prometo, e dá um beijo na dona Zilda e no bolo de fubá por mim.
-     카이우: 할게요, 엄마, 약속해요. 질다 부인이랑 옥수수 케이크한테 제 뽀뽀 전해 주세요.
+049. KAIO: Ligo sim, mãe, prometo, e dá um beijo na dona Cida e no bolo de fubá por mim.
+     카이우: 할게요, 엄마, 약속해요. 시다 부인이랑 옥수수 케이크한테 제 뽀뽀 전해 주세요.
 
 ### 장면 4 — 상루이스 항만지구, 페트로세르브 마라냥 사무실, 오후 (일상적인 서류 검토 방문으로 위장하고 안셀무를 만난다)
 
@@ -234,11 +234,11 @@
 066. RAIMUNDA: Esse é o meu filho Zeca, trabalha na vigilância do porto, e é um torcedor pra lá de fanático, que reza na hora do pênalti.
      하이문다: 여기가 제 아들 제카예요. 항구 경비를 하는데, 어찌나 열성적인 팬인지 페널티 때 기도를 해요.
 
-067. ZECA: Prazer, doutora, prazer, seu Kaio, minha mãe disse que o senhor é do Rio, então já aviso: aqui nós somos do Sampaio, e o resto é detalhe.
-     제카: 반갑습니다, 박사님, 카이우 씨. 어머니가 리우 분이라고 하셔서 미리 말하는데, 여기선 우리는 삼파이우 팬이고 나머지는 사소한 일이에요.
+067. ZECA: Prazer, doutora, prazer, seu Carlos, minha mãe disse que o senhor é do Rio, então já aviso: aqui nós somos do Sampaio, e o resto é detalhe.
+     제카: 반갑습니다, 박사님, 카를루스 씨. 어머니가 리우 분이라고 하셔서 미리 말하는데, 여기선 우리는 삼파이우 팬이고 나머지는 사소한 일이에요.
 
 068. KAIO: Pô, Zeca, no Rio eu torço pro Tijuca Atlético, o Azulão, que é um time que vive de esperança, e esperança, tá ligado, não paga conta nem ganha jogo.
-     카이우: 아이고, 제카. 전 리우에서 티주카 아틀레치쿠, 아줄랑을 응원해요. 희망으로 사는 팀인데, 희망은 요금도 안 내고 경기도 못 이기죠, 알죠?
+     카이우: 아이고, 제카. 전 리우에서 치주카 아틀레치쿠, 아줄랑을 응원해요. 희망으로 사는 팀인데, 희망은 요금도 안 내고 경기도 못 이기죠, 알죠?
 
 069. ZECA: Hahaha, Azulão? Eu já ouvi falar, é aquele que a torcida canta mais alto do que o time joga, né?
      제카: 하하하, 아줄랑이요? 들어 봤어요. 팬이 선수들이 뛰는 것보다 더 크게 노래한다는 팀이죠?
@@ -258,8 +258,8 @@
 074. KAIO: Então concordamos em uma coisa, Zeca, o juiz tem sempre alguma culpa, e o resto do mundo, às vezes, também.
      카이우: 그럼 한 가지는 의견이 같네요, 제카. 심판에게는 항상 어느 정도 잘못이 있고, 나머지 세상에도 가끔은요.
 
-075. ZECA: Falou bonito. Mudando de assunto, seu Kaio, eu vi a Petroserv mexendo com caminhão no cais de madrugada, e isso não é horário normal pra carga de serviço.
-     제카: 말 잘하셨네요. 화제를 바꿔서, 카이우 씨, 제가 페트로세르브가 새벽에 부두에서 트럭을 움직이는 걸 봤는데, 서비스용 화물 시간대가 아니에요.
+075. ZECA: Falou bonito. Mudando de assunto, seu Carlos, eu vi a Petroserv mexendo com caminhão no cais de madrugada, e isso não é horário normal pra carga de serviço.
+     제카: 말 잘하셨네요. 화제를 바꿔서, 카를루스 씨, 제가 페트로세르브가 새벽에 부두에서 트럭을 움직이는 걸 봤는데, 서비스용 화물 시간대가 아니에요.
 
 076. KAIO: Madrugada? Interessante, e você viu o que carregavam, ou só a luz do farol e a fumaça do escapamento?
      카이우: 새벽이요? 흥미롭네요. 뭘 싣는지 봤어요, 아니면 헤드라이트 불빛이랑 배기가스 연기만 봤어요?
@@ -282,7 +282,7 @@
 ### 장면 6 — 호텔 업무용 방, 오후 (엘레나와 타데우가 화상으로 연결해 은행 데이터를 보고한다)
 
 082. HELENA: Kaio, Vera, estão me ouvindo bem? Aqui em Brasília o sinal está pior que o humor do Ministério em véspera de feriado, uai.
-     엘레나: 카이우, 베라, 잘 들려요? 여기 브라질리아는 연휴 전날 부처 분위기보다 신호가 더 나빠요, 우아이.
+     엘레나: 카이우, 베라, 잘 들려요? 여기 브라질리아는 연휴 전날 부처 분위기보다 신호가 더 나빠요, 어머.
 
 083. TADEU: Oxente, dona Helena, o sinal tá bom, quem tá ruim é o café da copa, mas deixa pra lá, visse? Já tenho o primeiro resultado do cruzamento.
      타데우: 이런, 엘레나 팀장님, 신호는 괜찮아요. 나쁜 건 탕비실 커피예요, 하지만 그건 넘어가죠. 교차 분석 첫 결과가 나왔어요.
@@ -297,16 +297,16 @@
      베라: 뭐가 뭐랑 맞았어요, 타데우? 이체 중 송장이 있는 게 몇 건이고, 서류 없이 혼자 나온 게 몇 건인지 알고 싶어요.
 
 087. TADEU: Trinta e uma batem direitinho, com número e data certos, mas onze aparecem sem fatura, e desses onze, sete foram pra uma conta no nome da Estrela Boreal Navegação.
-     타데우: 31건은 번호랑 날짜까지 딱 맞아요. 하지만 11건은 송장이 없고, 그중 7건은 에스트렐라 보레알 항해 명의 계좌로 갔어요.
+     타데우: 31건은 번호랑 날짜까지 딱 맞아요. 하지만 11건은 송장이 없고, 그중 7건은 에스트렐라 보레알 해운 명의 계좌로 갔어요.
 
 088. HELENA: Sete pagamentos pra uma empresa de navegação que, até onde eu sei, não presta serviço nenhum pra Petroserv, nem de longe, trem estranho esse.
-     엘레나: 서비스를 전혀 안 하는 걸로 아는 해운 회사한테 7건이나요? 내가 알기로는 멀리서도 관계없는데, 이상한 일이네요.
+     엘레나: 내가 아는 한 페트로세르브에 서비스를 전혀 제공하지 않는 해운 회사로 7건이 갔다니, 이상한 일이에요.
 
 089. VERA: Pra mim isso vai estar na cara de qualquer juiz, dona Helena, é um dinheiro que sai da empresa e entra num barco, e o papel só chega depois, quando chega.
      베라: 제 눈엔 뻔해요, 엘레나 팀장님. 회사에서 돈이 나가 배로 들어가고 서류는 나중에, 오더라도 늦게 와요.
 
 090. HELENA: Cuidado com a palavra, doutora, a gente descreve o que vê, não o que imagina, e hoje o que a gente vê é um padrão incompleto, mas também não vamos fazer vista grossa pra ele.
-     엘레나: 단어를 조심하세요, 박사님. 우리는 상상하는 게 아니라 보이는 걸 설명하고, 오늘 보이는 건 불완전한 패턴이에요.
+     엘레나: 말을 조심하세요, 박사님. 우리는 상상하는 게 아니라 보이는 걸 설명하고, 오늘 보이는 건 불완전한 패턴이에요. 그렇다고 못 본 척하지도 않을 거예요.
 
 091. VERA: Aceito a correção, Helena, e peço desculpas, é que a minha vontade de fechar a conta às vezes anda mais rápido do que a prova.
      베라: 정정을 받아들일게요, 엘레나. 그리고 사과드려요. 계산을 끝내고 싶은 마음이 가끔 증거보다 빨라서요.
@@ -315,9 +315,9 @@
      엘레나: 괜찮아요. 우리는 엄격함 쪽으로 틀리는 거니까. 난 첫 심리에서 아무도 못 뒤집을 보고서를 원할 뿐이에요.
 
 093. TADEU: E tem mais um detalhe arretado: as sete transferências saíram sempre numa sexta-feira, depois das seis da tarde, quando o banco já está fechando o caixa.
-     타데우: 그리고 더 멋진 세부 사항이 있어요. 그 7건은 항상 금요일 저녁 6시 이후, 은행이 정산하러 닫을 때 나갔어요.
+     타데우: 그리고 더 멋진 세부 사항이 있어요. 그 7건은 항상 금요일 저녁 6시 이후, 은행이 마감 정산을 할 때 나갔어요.
 
-094. KAIO: Sexta à noite, quando ninguém olha o relatório até segunda, e quando o gerente já está pensando no chopp e no jogo do fim de semana.
+094. KAIO: Sexta à noite, quando ninguém olha o relatório até segunda, e quando o gerente já está pensando no chope e no jogo do fim de semana.
      카이우: 금요일 밤은 월요일까지 아무도 보고서를 안 보고, 지점장도 맥주랑 주말 경기를 생각하는 때죠.
 
 095. HELENA: Então a nossa próxima pergunta é quem aprovou essas sextas-feiras, e eu aposto que o nome dele está no sistema, mesmo que na assinatura apareça só uma sigla.
@@ -331,7 +331,7 @@
 
 ### 장면 7 — 상루이스 페레이라 광장 벤치, 해 질 녘 (은행 내부자 카시우가 불안한 얼굴로 은밀히 만난다)
 
-098. CÁSSIO: Obrigado por aceitarem encontrar aqui, eu não queria ser visto perto de nenhum prédio do banco, nem de nenhum café onde eu conheça o garçom.
+098. CÁSSIO: Obrigado por aceitarem me encontrar aqui, eu não queria ser visto perto de nenhum prédio do banco, nem de nenhum café onde eu conheça o garçom.
      카시우: 여기서 만나 줘서 고맙습니다. 은행 건물 근처도, 웨이터를 아는 카페에서도 보이고 싶지 않았어요.
 
 099. KAIO: Tranquilo, Cássio, a gente chegou separado e vai sair separado, e se alguém perguntar, nós só estamos aproveitando o ventinho da tarde.
@@ -347,7 +347,7 @@
      카시우: 터미널 이사회 요청이었고 저는 표준 절차를 따랐다고 했어요. 판사가 두 번 요청하기 전에 응하는 것처럼요.
 
 103. KAIO: Boa resposta, e é a mesma que a doutora deu hoje ao Anselmo, o que me tranquiliza, porque duas versões iguais não parecem combinadas, parecem verdade.
-     카이우: 좋은 대답이고, 박사님이 오늘 안셀무에게 한 말과 같아서 안심이 돼요. 같은 두 버전은 짜 맞춘 게 아니라 사실처럼 보이거든요.
+     카이우: 좋은 대답이고, 박사님이 오늘 안셀무에게 한 말과 같아서 안심이 돼요. 두 버전이 같으면 짜 맞춘 게 아니라 사실처럼 보이거든요.
 
 104. CÁSSIO: Pode ser, mas eu preciso contar uma coisa que eu escondi: eu vi aquela sigla, A.P.L., nas aprovações, e eu sei de quem é, só tive medo de dizer.
      카시우: 그럴 수도 있죠. 하지만 숨겼던 걸 털어놔야겠어요. 승인란의 그 약자 A.P.L.을 봤고 누구 건지 알아요. 말하기 두려웠을 뿐이에요.
@@ -359,7 +359,7 @@
      카시우: 알아요, 박사님, 믿습니다. 하지만 그 약자의 주인은 문마다 친구가 있고, 제 이름이 새면 제가, 그리고 제 딸도 대가를 치르게 돼요.
 
 107. KAIO: Entendo, e a gente não vai te pedir coragem de herói, Cássio, só um passo por vez, e a gente vai te dar uma força em cada um, com cada passo anotado e com um plano pra você sair seguro.
-     카이우: 이해해요. 영웅 같은 용기를 요구하진 않아요, 카시우. 한 걸음씩, 걸음마다 기록하고 당신이 안전하게 빠져나올 계획과 함께요.
+     카이우: 이해해요. 영웅 같은 용기를 요구하진 않아요, 카시우. 한 걸음씩, 걸음마다 힘이 되어 드리고 기록하고 당신이 안전하게 빠져나올 계획과 함께할게요.
 
 108. CÁSSIO: Um passo por vez eu aguento. O próximo é o seguinte: sexta-feira agora vai ter outra transferência, e dessa vez a ordem já está no sistema, só falta a liberação final.
      카시우: 한 걸음씩이면 견딜 수 있어요. 다음은 이거예요. 이번 금요일에 또 이체가 있고, 이번에는 주문이 이미 시스템에 있어서 최종 승인만 남았어요.
@@ -368,7 +368,7 @@
      베라: 얼마인가요, 카시우? 금액, 수신 계좌, 가능하면 승인 예정 시각이 필요해요.
 
 110. CÁSSIO: Quatrocentos e oitenta mil reais, conta da Estrela Boreal Navegação, liberação depois das dezoito horas, e eu posso atrasar a minha parte por uns quarenta minutos, não mais.
-     카시우: 48만 헤알, 에스트렐라 보레알 항해 계좌, 18시 이후 승인이고, 제 몫은 40분쯤 늦출 수 있어요. 그 이상은 안 돼요.
+     카시우: 48만 헤알, 에스트렐라 보레알 해운 계좌, 18시 이후 승인이고, 제 몫은 40분쯤 늦출 수 있어요. 그 이상은 안 돼요.
 
 111. KAIO: Quarenta minutos é ouro, Cássio, e a gente vai usar bem, mas me diz uma coisa: alguém mais sabe que você está falando com a gente?
      카이우: 40분이면 금이에요, 카시우. 잘 쓸게요. 그런데 하나만 말해 줘요. 우리와 이야기하는 걸 아는 사람이 또 있어요?
@@ -406,7 +406,7 @@
      베라: 맞아요. 내일 아침엔 이 송장의 레터헤드를 진짜로 확인된 송장과 비교하고 싶어요. 8월에 로고 색조가 바뀌었거든요.
 
 122. KAIO: Mudou de tom? Eu nem teria reparado, pra mim azul é azul, e o resto é Tijuca Atlético contra o mundo.
-     카이우: 색조가 바뀌었어요? 전 알아채지도 못했을 거예요. 제겐 파랑은 파랑이고 나머지는 티주카 아틀레치쿠 대 세상이에요.
+     카이우: 색조가 바뀌었어요? 전 알아채지도 못했을 거예요. 제겐 파랑은 파랑이고 나머지는 치주카 아틀레치쿠 대 세상이에요.
 
 123. VERA: Por isso existe auditor, Kaio, a gente repara em coisa que ninguém quer reparar, e muitas vezes é aí que a verdade aparece sem pedir licença.
      베라: 그래서 감사인이 있는 거예요, 카이우. 우린 아무도 알아채고 싶지 않은 걸 알아채고, 그럴 때 진실이 허락도 없이 나타나요.
@@ -425,8 +425,8 @@
 
 ### 장면 9 — 포우자다 현관과 앞 골목, 자정 가까운 시각 (하이문다가 수상한 방문자와 차 얘기를 전한다)
 
-128. RAIMUNDA: Kaio, ainda acordado? Eu não ia incomodar, mas tem uma coisa que me deixou com uma pulga atrás da orelha, e eu não consigo dormir assim.
-     하이문다: 카이우, 아직 안 자요? 방해하고 싶지 않았지만 마음에 걸리는 일이 있어서 이대로는 잠을 못 자겠어요.
+128. RAIMUNDA: Carlos, ainda acordado? Eu não ia incomodar, mas tem uma coisa que me deixou com uma pulga atrás da orelha, e eu não consigo dormir assim.
+     하이문다: 카를루스, 아직 안 자요? 방해하고 싶지 않았지만 마음에 걸리는 일이 있어서 이대로는 잠을 못 자겠어요.
 
 129. KAIO: Pode falar, dona Raimunda, a senhora nunca incomoda, e eu estou mais acordado que poste de rua em noite de jogo.
      카이우: 말씀하세요, 하이문다 부인. 방해된 적 없어요. 전 경기 있는 밤의 가로등보다 더 말똥말똥해요.
@@ -443,8 +443,8 @@
 133. KAIO: Dona Raimunda, a senhora é uma atriz melhor que muita gente da televisão, e eu fico muito grato, mas, por favor, daqui pra frente não se arrisque assim.
      카이우: 하이문다 부인, 부인은 텔레비전에 나오는 많은 사람보다 연기를 잘하세요. 정말 감사하지만, 앞으로는 그렇게 위험을 무릅쓰지 마세요.
 
-134. RAIMUNDA: Eu criei dois filhos sozinha numa rua onde a polícia só entrava de dia, rapaz, e o que eu sei de gente mal-intencionada daria um livro.
-     하이문다: 저는 경찰이 낮에만 들어오던 동네에서 혼자 두 아이를 키웠어요. 나쁜 마음을 가진 사람들에 대해서라면 책 한 권도 쓰죠.
+134. RAIMUNDA: Eu criei três filhos sozinha numa rua onde a polícia só entrava de dia, rapaz, e o que eu sei de gente mal-intencionada daria um livro.
+     하이문다: 저는 경찰이 낮에만 들어오던 동네에서 혼자 세 아이를 키웠어요. 나쁜 마음을 가진 사람들에 대해서라면 책 한 권도 쓰죠.
 
 135. KAIO: Eu acredito. Ele chegou de carro ou a pé? Se a senhora reparou na cor, na marca, em qualquer coisa que pareça pequena demais pra ser importante.
      카이우: 믿어요. 그는 차로 왔어요, 걸어서 왔어요? 색깔이든 차종이든, 너무 사소해서 중요하지 않아 보이는 것까지 기억하시면 말해 주세요.
@@ -468,5 +468,5 @@
      카이우: 과하게 점잖은 게 걱정이에요. 제 생각이 맞다면 내일부터 에스트렐라 보레알은 엑셀 속 이름 정도가 아니게 될 거예요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: A.P.L. 약자의 주인(정체는 아직 밝히지 않음), 에스트렐라 보레알 항해로 가는 금요일 야간 이체 7건과 이번 금요일 48만 헤알 예정 이체, 카시우의 40분 지연 약속, 소급 작성 송장(메타데이터 15:40), 새벽 부두 드럼통·나무 상자, 회색 세단 감시.
+- 복선: A.P.L. 약자의 주인(정체는 아직 밝히지 않음), 에스트렐라 보레알 해운로 가는 금요일 야간 이체 7건과 이번 금요일 48만 헤알 예정 이체, 카시우의 40분 지연 약속, 소급 작성 송장(메타데이터 15:40), 새벽 부두 드럼통·나무 상자, 회색 세단 감시.
 - 다음 화로 이어지는 끈: 금요일 이체의 흐름을 따라가는 작전과 카시우를 지키는 방법(커버스토리), 폐기 문서 창고, 안셀무의 반응.

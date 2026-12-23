@@ -26,8 +26,8 @@
 ## 대본
 
 ### 장면 1 — 상루이스, 하숙집 식당, 오전 7시 (하이문다 부인의 아침상과 수다)
-001. RAIMUNDA: Seu Kaio, senta aí que o café já está na mesa. Fiz cuxá com peixe frito, porque homem que trabalha o dia inteiro com papel precisa de comida de verdade, não de pão com café.
-     하이문다: 카이우 씨, 앉아요, 아침 벌써 차려 놨어요. 생선튀김에 쿠샤(마라냥식 쌀 요리)를 했어요. 하루 종일 서류와 씨름하는 남자는 빵에 커피 말고 진짜 음식을 먹어야 하니까요.
+001. RAIMUNDA: Seu Carlos, senta aí que o café já está na mesa. Fiz cuxá com peixe frito, porque homem que trabalha o dia inteiro com papel precisa de comida de verdade, não de pão com café.
+     하이문다: 카를루스 씨, 앉아요, 아침 벌써 차려 놨어요. 생선튀김에 쿠샤(마라냥식 쌀 요리)를 했어요. 하루 종일 서류와 씨름하는 남자는 빵에 커피 말고 진짜 음식을 먹어야 하니까요.
 
 002. KAIO: Dona Raimunda, a senhora vai me deixar mal-acostumado. Lá em Brasília eu tomo café em pé, na pressa, e olhe lá se sobra tempo pra uma banana.
      카이우: 하이문다 부인, 저를 버릇없게 만드시겠어요. 브라질리아에서는 서서 급하게 커피만 마시고, 바나나 하나 먹을 시간이나 있으면 다행이에요.
@@ -50,8 +50,8 @@
 008. KAIO: Ela trabalhou até tarde com as faturas da empresa de petróleo. Eu acho que ela dormiu umas três horas, e acordou com cara de quem encontrou um defeito num número.
      카이우: 석유 회사 송장을 가지고 늦게까지 일하셨어요. 서너 시간쯤 주무셨을 텐데, 숫자에서 결함을 찾아낸 사람 같은 얼굴로 일어나셨을 거예요.
 
-009. VERA: Bom dia, bom dia. Dona Raimunda, o seu café é a única razão pela qual eu ainda não pedi demissão da minha própria vida. Kaio, a conta não fecha, e eu preciso te mostrar agora.
-     베라: 안녕하세요, 안녕하세요. 하이문다 부인, 부인의 커피 덕분에 제가 아직 제 인생을 그만두지 않고 있어요. 카이우, 계산이 안 맞아요. 지금 당장 보여 줘야겠어요.
+009. VERA: Bom dia, bom dia. Dona Raimunda, o seu café é a única razão pela qual eu ainda não pedi demissão da minha própria vida. Carlos, a conta não fecha, e eu preciso te mostrar agora.
+     베라: 안녕하세요, 안녕하세요. 하이문다 부인, 부인의 커피 덕분에 제가 아직 제 인생을 그만두지 않고 있어요. 카를루스, 계산이 안 맞아요. 지금 당장 보여 줘야겠어요.
 
 010. RAIMUNDA: Doutora, primeiro come, depois fecha conta. Sentou, serviu, comeu. Nada de papel em cima da minha mesa de café, que gordura de peixe e nota fiscal não combinam.
      하이문다: 박사님, 먼저 드시고 나서 계산을 맞추세요. 앉고, 담고, 먹고. 내 아침 식탁에 서류는 안 돼요. 생선 기름과 송장은 어울리지 않아요.
@@ -69,8 +69,8 @@
      하이문다: 계약서는 필요 없고, 이 늙은이를 보러 다시 오겠다고 약속만 하면 돼요. 자, 어서 먹어요. 박사님이 벌써 당신 접시를 노려보고 있어요.
 
 ### 장면 2 — 같은 날 오전, 하숙집 식당 방 (베라와 카이우가 하숙집을 안전가옥처럼 운용하는 규칙을 정한다)
-015. VERA: Olha só, Kaio. Eu espalhei aqui as vinte e três faturas que a Petrosul Serviços emitiu para o contrato do navio Estrela Boreal, e já separei seis que me deixam com a pulga atrás da orelha, pelo número e pelo papel. Mas antes de qualquer fatura, a gente precisa falar da casa da dona Raimunda.
-     베라: 보세요, 카이우. 여기 페트로술 서비스가 선박 에스트렐라 보리알 계약으로 발행한 송장 스물세 장을 펼쳐 놨고, 번호와 종이 때문에 찜찜한 여섯 장은 이미 따로 뺐어요. 하지만 송장보다 먼저 하이문다 부인 집 얘기를 해야 해요.
+015. VERA: Olha só, Kaio. Eu espalhei aqui as vinte e três faturas que a Petroserv Serviços emitiu para o contrato do navio Estrela Boreal, e já separei seis que me deixam com a pulga atrás da orelha, pelo número e pelo papel. Mas antes de qualquer fatura, a gente precisa falar da casa da dona Raimunda.
+     베라: 보세요, 카이우. 여기 페트로세르브 서비스가 선박 에스트렐라 보레알 계약으로 발행한 송장 스물세 장을 펼쳐 놨고, 번호와 종이 때문에 찜찜한 여섯 장은 이미 따로 뺐어요. 하지만 송장보다 먼저 하이문다 부인 집 얘기를 해야 해요.
 
 016. KAIO: A pensão? Eu achei que era só um lugar bom pra dormir e comer cuxá. O que tem a casa da dona Raimunda?
      카이우: 하숙집이요? 자고 쿠샤를 먹기 좋은 곳인 줄만 알았어요. 하이문다 부인 집이 왜요?
@@ -119,16 +119,16 @@
      카이우: 엄마, 엄마가 전화하신다고 하셨잖아요, 기억나세요? 먹었어요. 쿠샤에 생선튀김을 먹었는데 배가 너무 불러서 의자에서 일어나기도 힘들었어요.
 
 031. NEIDE: Ai, que bom, filho. Eu fico mais tranquila. Agora me diz uma coisa séria: você viu o jogo de ontem? O Azulão perdeu de novo, eu quase passei mal na frente da televisão.
-     네이지: 아이고, 잘됐다, 아들. 이제 마음이 놓이네. 이제 진지한 얘기 하나 하자. 어제 경기 봤니? 아줄랑이 또 졌어. 텔레비전 앞에서 쓰러질 뻔했단다.
+     네이지: 아이고, 잘됐다, 아들. 이제 마음이 놓이네. 자, 진지한 얘기 하나 하자. 어제 경기 봤니? 아줄랑이 또 졌어. 텔레비전 앞에서 쓰러질 뻔했단다.
 
-032. KAIO: Vi pelo celular, escondido no banheiro da pousada. Aquele pênalti não existiu, mãe. O juiz estava com a pulga atrás da orelha desde o primeiro tempo, e quando chegou a hora foi lá e marcou.
-     카이우: 하숙집 화장실에 숨어서 휴대폰으로 봤어요. 그 페널티킥은 없었어요, 엄마. 심판이 전반부터 괜히 찜찜해하더니 때가 되니까 가서 불었어요.
+032. KAIO: Vi pelo celular, escondido no banheiro da pousada. Aquele pênalti não existiu, mãe. O juiz estava com a gente na mira desde o primeiro tempo, e quando chegou a hora foi lá e marcou.
+     카이우: 하숙집 화장실에 숨어서 휴대폰으로 봤어요. 그 페널티킥은 없었어요, 엄마. 심판이 전반부터 우리를 벼르고 있더니 때가 되니까 가서 불었어요.
 
-033. NEIDE: Foi o que eu disse pra dona Zuleide, aquela evangélica do quinto andar. Ela falou que eu estava com raiva, mas que é lance de campo. Eu falei: lance de campo uma ova!
-     네이지: 5층 개신교 부인 줄레이지한테도 그렇게 말했어. 그 사람은 내가 화가 나서 그런 거라고, 경기에서 있을 수 있는 장면이라더구나. 내가 그랬지, 경기는 무슨 경기!
+033. NEIDE: Foi o que eu disse pra dona Cida, aquela evangélica do quinto andar. Ela falou que eu estava com raiva, mas que é lance de campo. Eu falei: lance de campo uma ova!
+     네이지: 5층 개신교 부인 시다한테도 그렇게 말했어. 그 사람은 내가 화가 나서 그런 거라고, 경기에서 있을 수 있는 장면이라더구나. 내가 그랬지, 경기는 무슨 경기!
 
-034. KAIO: E a dona Zuleide, como é que está? Continua te chamando pro culto de quinta-feira?
-     카이우: 줄레이지 부인은 어떠세요? 아직도 목요일 예배에 엄마를 초대하세요?
+034. KAIO: E a dona Cida, como é que está? Continua te chamando pro culto de quinta-feira?
+     카이우: 시다 부인은 어떠세요? 아직도 목요일 예배에 엄마를 초대하세요?
 
 035. NEIDE: Chama toda semana, e toda semana eu digo que vou pensar. Ontem ela trouxe um bolo de fubá e eu não tive coragem de dizer não. Então vou ao culto uma vez, só pra ouvir a música, que é bonita.
      네이지: 매주 부르고, 매주 나는 생각해 보겠다고 해. 어제는 옥수수 케이크를 가져왔는데 거절할 용기가 없더구나. 그래서 한 번 예배에 가 보려고. 음악이 예쁘다니까 음악만 들으러.
@@ -159,10 +159,10 @@
      카이우: 팀장님, 송장 스물세 장 중 여섯 장에 번호나 종이에 문제가 있습니다. 베라 박사님은 이미 지급된 돈을 정당화하려고 나중에 끼워 넣은 송장이라고 보십니다.
 
 044. VERA: Eu diria que são faturas "construídas". Os valores são redondos demais, cento e oitenta mil, duzentos e dez mil. Serviço de verdade tem centavo, tem imposto, tem desconto. Isso aqui parece sem pé nem cabeça.
-     베라: 저는 "지어낸" 송장이라고 하겠어요. 금액이 너무 딱 떨어져요. 18만, 21만. 진짜 서비스에는 센타부도 있고 세금도 있고 할인도 있죠. 이건 말도 안 되는 모양이에요.
+     베라: 저는 "지어낸" 송장이라고 하겠어요. 금액이 너무 딱 떨어져요. 18만, 21만. 진짜 서비스에는 센타부도 있고 세금도 있고 할인도 있죠. 이건 앞뒤가 안 맞는 꼴이에요.
 
-045. HELENA: Valores redondos são o assinatura de quem inventa, concordo. Tadeu, você está aí? Quero saber se o sistema da Receita confirma essas chaves.
-     엘레나: 딱 떨어지는 금액은 지어내는 사람의 서명 같은 거죠. 동의해요. 타데우, 거기 있나? 세무 시스템이 이 키들을 확인해 주는지 알고 싶네.
+045. HELENA: Valores redondos são a assinatura de quem inventa, concordo. Tadeu, você está aí? Quero saber se o sistema da Receita confirma essas chaves.
+     엘레나: 딱 떨어지는 금액은 지어내는 사람의 서명 같은 거죠. 동의해요. 타데우, 거기 있어요? 세무 시스템이 이 키들을 확인해 주는지 알고 싶어요.
 
 046. TADEU: Tô aqui, dona Helena, com o terceiro café do dia. Oxente, o negócio é arretado: eu conferi as vinte e três chaves, visse? Dezessete batem direitinho, mas seis não existem no sistema. Nem uma linha, nem um cancelamento.
      타데우: 여기 있습니다, 엘레나 팀장님, 오늘 세 번째 커피와 함께요. 이야, 이거 대단합니다. 스물세 개 키를 확인했는데, 열일곱 개는 정확히 맞고 여섯 개는 시스템에 아예 없습니다. 한 줄도, 취소 기록도 없어요.
@@ -170,23 +170,23 @@
 047. KAIO: São exatamente as seis que a doutora Vera separou pelo papel. Então a gente tem uma coincidência perfeita entre o olho e o sistema.
      카이우: 베라 박사님이 종이로 가려낸 바로 그 여섯 장이군요. 눈으로 본 것과 시스템이 완벽하게 일치합니다.
 
-048. TADEU: E tem mais, que eu ia guardar de surpresa. Nas seis faturas falsas, o beneficiário do pagamento não é a Petrosul. É uma tal de Laguna Consultoria, que abriu há onze meses numa sala comercial em Niterói.
-     타데우: 그리고 서프라이즈로 아껴 두려던 게 더 있어요. 가짜 송장 여섯 장에서 돈을 받은 쪽은 페트로술이 아니에요. 열한 달 전 니테로이의 사무실 하나에 등록된 라구나 컨설토리아라는 곳입니다.
+048. TADEU: E tem mais, que eu ia guardar de surpresa. Nas seis faturas falsas, o beneficiário do pagamento não é a Petroserv. É uma tal de Laguna Consultoria, que abriu há onze meses numa sala comercial em Niterói.
+     타데우: 그리고 서프라이즈로 아껴 두려던 게 더 있어요. 가짜 송장 여섯 장에서 돈을 받은 쪽은 페트로세르브이 아니에요. 열한 달 전 니테로이의 사무실 하나에 등록된 라구나 컨설토리아라는 곳입니다.
 
 049. HELENA: Uma empresa de fachada, então. Onze meses de vida e já recebe seiscentos mil por fatura. Vera, a senhora consegue botar a mão no fogo de que essa Laguna não presta nenhum serviço?
      엘레나: 그렇다면 껍데기 회사네요. 생긴 지 열한 달인데 벌써 송장당 60만을 받고. 베라 박사님, 라구나가 아무 서비스도 제공하지 않는다고 장담하실 수 있나요?
 
 050. VERA: Dona Helena, eu boto a mão no fogo, mas prefiro botar a mão num documento. Preciso do contrato social e do endereço real. Se a sala em Niterói for um cubículo com um vaso de planta, eu fico satisfeita.
-     베라: 팀장님, 저는 장담도 하지만 문서에 손을 얹는 쪽을 더 좋아해요. 회사 정관과 실제 주소가 필요해요. 니테로이의 그 사무실이 화분 하나 놓인 칸막이 방이라면 만족하겠어요.
+     베라: 팀장님, 저는 장담하지만 그래도 손을 얹는 건 문서 쪽이 더 좋아요. 회사 정관과 실제 주소가 필요해요. 니테로이의 그 사무실이 화분 하나 놓인 칸막이 방이라면 만족하겠어요.
 
-051. HELENA: Tadeu, vai buscar o contrato social. E Kaio, enquanto isso, ninguém comenta nada com o pessoal da Petrosul. Quem é o contato que a gente tem lá?
-     엘레나: 타데우, 정관을 찾아봐. 그리고 카이우, 그동안 페트로술 사람들에게는 아무 말도 하지 마. 거기서 우리 연락처가 누구지?
+051. HELENA: Tadeu, vai buscar o contrato social. E Kaio, enquanto isso, ninguém comenta nada com o pessoal da Petroserv. Quem é o contato que a gente tem lá?
+     엘레나: 타데우, 정관을 찾아 줘요. 그리고 카이우, 그동안 페트로세르브 사람들에게는 아무 말도 하지 마세요. 거기서 우리 연락처가 누구죠?
 
 052. KAIO: O Anselmo Pires, diretor de operações. Ele me chamou pra jantar esta semana pensando que eu sou consultor de logística. Gosta de falar, de vinho e de mostrar que é importante.
-     카이우: 운영 이사 안셀무 피리스입니다. 제가 물류 컨설턴트인 줄 알고 이번 주에 저녁 식사에 초대했어요. 말하기, 와인, 자기가 중요한 사람인 걸 보여 주는 걸 좋아합니다.
+     카이우: 운영 이사 안셀무 피르스입니다. 제가 물류 컨설턴트인 줄 알고 이번 주에 저녁 식사에 초대했어요. 말하기, 와인, 자기가 중요한 사람인 걸 보여 주는 걸 좋아합니다.
 
 053. HELENA: Então aceita o jantar. Escuta mais do que fala. E lembra: ele não pode perceber que você está de olho nos papéis. Confirmado?
-     엘레나: 그럼 저녁 초대를 받아들여. 말하기보다 들어. 그리고 기억해, 서류를 주시하고 있다는 걸 그가 알아채선 안 돼. 알겠나?
+     엘레나: 그럼 저녁 초대를 받아들이세요. 말하기보다 들으세요. 그리고 기억해요, 서류를 주시하고 있다는 걸 그가 알아채선 안 돼요. 알겠죠?
 
 054. KAIO: Confirmado, chefe. Eu vou como um consultor simpático e meio sonso, que só quer saber onde fica o melhor restaurante da cidade.
      카이우: 알겠습니다, 팀장님. 맛집 어디 있는지만 알고 싶은, 친절하고 약간 능청스러운 컨설턴트로 가겠습니다.
@@ -195,11 +195,11 @@
      타데우: 카이우, 내기하는데 능청스러운 역할이 컨설턴트 역할보다 더 잘 나올 겁니다. 타고난 재능이에요, 아시죠?
 
 056. HELENA: Tadeu, chega de piada, que o meu café esfriou. Me mandem o relatório até as oito da noite. Até logo.
-     엘레나: 타데우, 농담은 그만. 내 커피 식었네. 보고서는 밤 8시까지 보내 줘. 그럼 이만.
+     엘레나: 타데우, 농담은 그만해요. 내 커피가 식었네요. 보고서는 밤 8시까지 보내 줘요. 그럼 이만.
 
-### 장면 5 — 같은 날 16시, 부두 (에스트렐라 보리알이 정박한 항구)
+### 장면 5 — 같은 날 16시, 부두 (에스트렐라 보레알이 정박한 항구)
 057. KAIO: Seu Benedito, boa tarde. Eu sou consultor de uma empresa de comércio exterior e estou fazendo um levantamento de embarcações que operam aqui no porto. Esse navio branco, o Estrela Boreal, está parado há muito tempo?
-     카이우: 베네지투 씨, 안녕하세요. 저는 무역 회사 컨설턴트인데 이 항구에서 운영되는 선박을 조사하고 있습니다. 저 흰 배, 에스트렐라 보리알은 오래 정박해 있나요?
+     카이우: 베네지투 씨, 안녕하세요. 저는 무역 회사 컨설턴트인데 이 항구에서 운영되는 선박을 조사하고 있습니다. 저 흰 배, 에스트렐라 보레알은 오래 정박해 있나요?
 
 058. BENEDITO: Boa tarde, moço. Aquele ali saiu de madrugada na sexta passada, sem avisar ninguém, e voltou ontem à noite. Trouxe um carregamento de tubo e peça, descarregaram em um dia, e o navio ficou parado, só com o pessoal da manutenção.
      베네지투: 안녕하세요, 젊은이. 저 배는 지난 금요일 새벽에 아무한테도 말 없이 떠났다가 어제 밤에 돌아왔어요. 관과 부품을 싣고 와서 하루 만에 내렸고, 배는 정비 인원만 남은 채 서 있어요.
@@ -228,11 +228,11 @@
 066. BENEDITO: De nada, doutora. Só um conselho de quem vê o porto há trinta anos: se o navio ficar parado mais uma semana, é porque ele não está esperando carga. Está esperando alguém.
      베네지투: 천만에요, 박사님. 삼십 년 동안 이 항구를 본 사람으로서 충고 하나만 드릴게요. 배가 일주일 더 서 있으면 짐을 기다리는 게 아니에요. 누군가를 기다리는 거예요.
 
-067. KAIO: Isso é uma boa observação, e eu vou guardar. Boa noite, seu Benedito, e obrigado.
+067. KAIO: Isso é uma boa observação, e eu vou guardar. Boa tarde, seu Benedito, e obrigado.
      카이우: 좋은 관찰이네요, 기억해 두겠습니다. 안녕히 계세요, 베네지투 씨, 감사합니다.
 
 068. VERA: Kaio, você reparou que o vigia nunca olhou diretamente pro navio? Ele olhava pro chão, pro portão, pra gente. Quem tem medo de uma coisa evita encarar a coisa.
-     베라: 카이우, 경비가 한 번도 배를 똑바로 쳐다보지 않은 거 눈치채셨어요? 바닥, 출입문, 우리를 봤어요. 뭔가를 무서워하는 사람은 그걸 마주 보는 걸 피해요.
+     베라: 카이우, 경비가 한 번도 배를 똑바로 쳐다보지 않은 거 눈치챘어요? 바닥, 출입문, 우리를 봤어요. 뭔가를 무서워하는 사람은 그걸 마주 보는 걸 피해요.
 
 069. KAIO: Reparei, sim. Ele fez vista grossa por trinta anos e agora está cansado de fingir que não vê. É um bom informante em potencial, mas a gente precisa dar um tempo pra ele confiar.
      카이우: 눈치챘어요. 삼십 년 동안 알면서 모른 척했고, 이제는 못 본 척하는 게 지쳤을 거예요. 잠재적으로 좋은 정보원이지만 믿게 하려면 시간을 줘야 해요.
@@ -282,19 +282,19 @@
 
 ### 장면 7 — 같은 날 밤 10시, 식당 방 (베라가 결정적 불일치를 발견한다)
 084. VERA: Kaio, vem cá. Estou olhando a planilha dos pagamentos que o Tadeu mandou, e agora caiu a ficha de uma coisa que estava na minha frente há dois dias.
-     베라: 카이우, 이리 와요. 타데우가 보낸 지급 내역표를 보고 있는데, 이틀 동안 눈앞에 있던 게 이제야 퍼뜩 깨달아졌어요.
+     베라: 카이우, 이리 와요. 타데우가 보낸 지급 내역표를 보고 있는데, 이틀 동안 눈앞에 있던 게 이제야 퍼뜩 떠올랐어요.
 
 085. KAIO: Fala que eu estou escutando, com o cérebro meio mole de cansaço, mas escutando.
      카이우: 말씀하세요. 피곤해서 머리가 물렁물렁하지만 듣고 있어요.
 
-086. VERA: Os pagamentos para a Laguna não acontecem em qualquer data. Todos eles saem três dias depois de um desembolso grande do banco para a Petrosul, sempre pelo mesmo valor, menos dez por cento.
-     베라: 라구나에 대한 지급은 아무 날이나 이뤄지지 않아요. 전부 은행이 페트로술에 큰 금액을 지급하고 사흘 뒤에 나가고, 항상 같은 금액에서 10퍼센트를 뺀 액수예요.
+086. VERA: Os pagamentos para a Laguna não acontecem em qualquer data. Todos eles saem três dias depois de um desembolso grande do banco para a Petroserv, sempre pelo mesmo valor, menos dez por cento.
+     베라: 라구나에 대한 지급은 아무 날이나 이뤄지지 않아요. 전부 은행이 페트로세르브에 큰 금액을 지급하고 사흘 뒤에 나가고, 항상 같은 금액에서 10퍼센트를 뺀 액수예요.
 
 087. KAIO: Dez por cento. Isso parece comissão, não parece pagamento de serviço.
      카이우: 10퍼센트요. 서비스 대금이 아니라 수수료처럼 보이네요.
 
-088. VERA: Parece e é. A Petrosul recebe o dinheiro grande, devolve dez por cento pra Laguna como se fosse consultoria, e a Laguna repassa pra outra pessoa. É uma propina com nota fiscal, o que é a forma mais elegante de propina.
-     베라: 보이는 대로예요. 페트로술이 큰돈을 받고, 10퍼센트를 컨설팅 명목으로 라구나에 돌려주고, 라구나가 다른 사람에게 넘겨요. 송장이 붙은 뇌물이죠. 가장 우아한 형태의 뇌물이에요.
+088. VERA: Parece e é. A Petroserv recebe o dinheiro grande, devolve dez por cento pra Laguna como se fosse consultoria, e a Laguna repassa pra outra pessoa. É uma propina com nota fiscal, o que é a forma mais elegante de propina.
+     베라: 보이는 대로예요. 페트로세르브이 큰돈을 받고, 10퍼센트를 컨설팅 명목으로 라구나에 돌려주고, 라구나가 다른 사람에게 넘겨요. 송장이 붙은 뇌물이죠. 가장 우아한 형태의 뇌물이에요.
 
 089. KAIO: E quem recebe de verdade, no fim da linha? A Laguna tem conta em qual banco?
      카이우: 그럼 끝에서 실제로 받는 사람은 누구예요? 라구나는 어느 은행에 계좌가 있어요?
@@ -311,14 +311,14 @@
 093. KAIO: Os dois casos são perigosos. Um cúmplice vai querer apagar vestígio, e um homem que sabe demais vai querer fugir. Qualquer um dos dois faz barulho.
      카이우: 두 경우 다 위험해요. 공범은 흔적을 지우려 할 거고, 너무 많이 아는 사람은 도망치려 할 거예요. 어느 쪽이든 소란이 나죠.
 
-094. VERA: E tem outra coisa estranha: os números não batem nem com os extratos do banco nem com o contrato do navio. Se eu somo tudo o que a Petrosul declarou, falta quase quatro milhões de reais. Eu não consigo achar esse dinheiro em lugar nenhum.
-     베라: 이상한 게 또 있어요. 은행 거래 명세와도, 선박 계약과도 숫자가 맞지 않아요. 페트로술이 신고한 걸 다 더하면 거의 400만 헤알이 모자라요. 그 돈이 어디에도 안 보여요.
+094. VERA: E tem outra coisa estranha: os números não batem nem com os extratos do banco nem com o contrato do navio. Se eu somo tudo o que a Petroserv declarou, falta quase quatro milhões de reais. Eu não consigo achar esse dinheiro em lugar nenhum.
+     베라: 이상한 게 또 있어요. 은행 거래 명세와도, 선박 계약과도 숫자가 맞지 않아요. 페트로세르브이 신고한 걸 다 더하면 거의 400만 헤알이 모자라요. 그 돈이 어디에도 안 보여요.
 
 095. KAIO: Quatro milhões que sumiram entre a fatura e o pagamento. Então ou a conta está errada, ou tem um buraco no meio do caminho.
      카이우: 송장과 지급 사이에서 사라진 400만이군요. 그럼 계산이 틀렸거나 중간에 구멍이 있다는 뜻이네요.
 
 096. VERA: A conta não está errada, eu conferi três vezes. O buraco existe, e ele tem forma de navio. Eu acho que o Estrela Boreal carregou alguma coisa que não está em nenhuma fatura.
-     베라: 계산은 틀리지 않았어요. 세 번 확인했어요. 구멍은 있고, 그 모양은 배예요. 에스트렐라 보리알이 어떤 송장에도 없는 뭔가를 실었다고 생각해요.
+     베라: 계산은 틀리지 않았어요. 세 번 확인했어요. 구멍은 있고, 그 모양은 배예요. 에스트렐라 보레알이 어떤 송장에도 없는 뭔가를 실었다고 생각해요.
 
 097. KAIO: Isso casa com o que o seu Benedito falou: navio parado esperando alguém. Se tem carga sem fatura, tem que ter alguém que assine a saída.
      카이우: 베네지투 씨가 한 말과 맞아떨어지네요. 배는 누군가를 기다리며 서 있고요. 송장 없는 짐이 있다면 출항을 서명해 줄 사람이 있어야 해요.
@@ -327,8 +327,8 @@
      베라: 정확해요. 배가 떠나기 전에 그 사람을 찾아야 해요. 내일 아주 일찍 마를레니 검사에게 항만청 기록 열람 허가를 요청할 거예요. 지금 자는 건 사치지만 노력해 볼게요.
 
 ### 장면 8 — 같은 날 밤 11시, 하숙집 마당 (안셀무의 전화)
-099. ANSELMO: Alô, doutor Kaio? Aqui é o Anselmo Pires, da Petrosul. Desculpe ligar a essa hora, mas eu sou do tipo que não consegue dormir antes de resolver as pendências do dia.
-     안셀무: 여보세요, 카이우 박사님? 페트로술의 안셀무 피리스입니다. 이 시간에 전화해서 죄송하지만, 저는 그날의 일을 정리하기 전에는 잠을 못 자는 사람이라서요.
+099. ANSELMO: Alô, doutor Carlos? Aqui é o Anselmo Pires, da Petroserv. Desculpe ligar a essa hora, mas eu sou do tipo que não consegue dormir antes de resolver as pendências do dia.
+     안셀무: 여보세요, 카를루스 박사님? 페트로세르브의 안셀무 피르스입니다. 이 시간에 전화해서 죄송하지만, 저는 그날의 일을 정리하기 전에는 잠을 못 자는 사람이라서요.
 
 100. KAIO: De forma nenhuma, seu Anselmo, eu também estava acordado, com uns relatórios aqui. O senhor deve ter lembrado do jantar, né?
      카이우: 천만에요, 안셀무 씨. 저도 보고서를 보며 깨어 있었어요. 저녁 식사 생각이 나서 전화하셨죠, 그렇죠?
@@ -346,7 +346,7 @@
      카이우: 갔습니다. 조사의 일부로 배 몇 척을 멀리서 보러 들렀어요. 누가 저를 봤나요?
 
 105. ANSELMO: Gente do porto fala muito, doutor. Me disseram que um consultor de Brasília conversou com o vigia do Estrela Boreal. Eu fico feliz, porque o senhor está fazendo o trabalho direito, só queria saber o que foi dito.
-     안셀무: 항구 사람들은 말이 많아요, 박사님. 브라질리아에서 온 컨설턴트가 에스트렐라 보리알 경비와 이야기했다고 하더군요. 일을 제대로 하고 계셔서 기쁩니다. 다만 무슨 말을 했는지 알고 싶었어요.
+     안셀무: 항구 사람들은 말이 많아요, 박사님. 브라질리아에서 온 컨설턴트가 에스트렐라 보레알 경비와 이야기했다고 하더군요. 일을 제대로 하고 계셔서 기쁩니다. 다만 무슨 말을 했는지 알고 싶었어요.
 
 106. KAIO: Nada demais. Perguntei quanto tempo o navio ficava parado e quais eram os turnos de vigilância. Dados básicos pra calcular custo de estadia.
      카이우: 별일 아니에요. 배가 얼마나 정박하는지, 경비 교대가 어떻게 되는지 물었습니다. 정박 비용 계산용 기본 자료예요.
@@ -367,13 +367,13 @@
      카이우: 모르겠어요. 하지만 누군가 여섯 시간도 안 되어 알렸어요. 항구 전체가 그의 눈의 그물이라는 뜻이죠. 이제부터 더 조심해서 다녀요.
 
 ### 장면 9 — 같은 날 자정 직전, 하숙집 현관 (하이문다 부인의 경고)
-112. RAIMUNDA: Seu Kaio, ainda acordado? Eu desci pra trancar o portão e vi o senhor aí no escuro, com cara de quem viu assombração. Aconteceu alguma coisa?
-     하이문다: 카이우 씨, 아직 안 주무세요? 대문을 잠그러 내려왔다가 어둠 속에서 귀신 본 얼굴로 서 계신 걸 봤어요. 무슨 일 있어요?
+112. RAIMUNDA: Seu Carlos, ainda acordado? Eu desci pra trancar o portão e vi o senhor aí no escuro, com cara de quem viu assombração. Aconteceu alguma coisa?
+     하이문다: 카를루스 씨, 아직 안 주무세요? 대문을 잠그러 내려왔다가 어둠 속에서 귀신 본 얼굴로 서 계신 걸 봤어요. 무슨 일 있어요?
 
 113. KAIO: Nada grave, dona Raimunda, só um telefonema de trabalho. A senhora não devia estar de pé a essa hora.
      카이우: 심각한 일은 아니에요, 하이문다 부인. 업무 전화였어요. 이 시간에 서 계시면 안 되는데요.
 
-114. RAIMUNDA: Eu durmo pouco, é a idade. Mas escuta, meu filho, eu vou te dizer uma coisa e não quero que o senhor leve a mal. Hoje à tarde, enquanto os senhores estavam no porto, um homem veio aqui perguntar de vocês.
+114. RAIMUNDA: Eu durmo pouco, é a idade. Mas escuta, meu filho, eu vou te dizer uma coisa e não quero que você leve a mal. Hoje à tarde, enquanto os senhores estavam no porto, um homem veio aqui perguntar de vocês.
      하이문다: 나는 잠이 적어요, 나이 때문이죠. 그런데 얘야, 한 가지 말할 게 있는데 기분 나쁘게 듣지 말아요. 오늘 오후에 두 분이 항구에 계신 동안 어떤 남자가 와서 두 분에 대해 물었어요.
 
 115. KAIO: Como assim, perguntou o quê? Dona Raimunda, isso é importante. Tenta lembrar tudo, a roupa, a voz, o carro.
@@ -392,7 +392,7 @@
      카이우: 정확히 맞게 하셨어요. 하이문다 부인, 내일부터 누가 우리에 대해 물으면 조용히 일하고 숙박비를 제때 내는 컨설턴트라고만 하시고 더는 모른다고 하세요.
 
 120. RAIMUNDA: Isso eu faço de olhos fechados, que sou viúva de vigia de porto e conheço o ofício. Mas quero que me prometa uma coisa: se tiver perigo, o senhor me avisa antes. Eu não aguento surpresa de madrugada.
-     하이문다: 그건 눈 감고도 해요. 나는 항구 경비의 미망인이라 이 일을 알거든요. 하지만 한 가지 약속해 줘요. 위험이 있으면 먼저 알려 주세요. 새벽에 놀라는 건 못 견뎌요.
+     하이문다: 그건 눈 감고도 해요. 나는 항구 경비의 미망인이라 이 일을 알아요. 하지만 한 가지 약속해 줘요. 위험이 있으면 먼저 알려 주세요. 새벽에 놀라는 건 못 견뎌요.
 
 121. KAIO: Prometo, dona Raimunda. Mas acho que não vai ter perigo nenhum. O que vai ter é muita conversa e muito papel.
      카이우: 약속합니다, 하이문다 부인. 하지만 위험은 없을 거라고 생각해요. 많은 대화와 많은 서류만 있을 거예요.
@@ -416,20 +416,20 @@
      카이우: 그럼 그들이 문을 닫기 전에 우리가 사실을 밝혀내요. 내일 아침 엘레나와 이야기하고, 내일 오후에는 마나우스에서 그 카시우 항겔을 찾아가요.
 
 128. HELENA: Kaio, o Tadeu acabou de me avisar que você ligou do pátio da pousada. Uai, o que aconteceu? Me conta tudo, sem enfeite, e na ordem certa.
-     엘레나: 카이우, 타데우가 방금 네가 하숙집 마당에서 전화했다고 알려 줬어. 어머, 무슨 일이야? 꾸미지 말고 순서대로 전부 말해 봐.
+     엘레나: 카이우, 타데우가 방금 당신이 하숙집 마당에서 전화했다고 알려 줬어요. 어머, 무슨 일이에요? 꾸미지 말고 순서대로 전부 말해 봐요.
 
 129. KAIO: Chefe, um homem de camisa azul esteve na pousada à tarde, o Anselmo sabia da minha conversa no porto, e a doutora Vera achou um buraco de quase quatro milhões nas faturas. Tudo no mesmo dia.
      카이우: 팀장님, 오후에 파란 셔츠 남자가 하숙집에 왔고, 안셀무는 제가 항구에서 한 대화를 알고 있었고, 베라 박사님이 송장에서 400만 가까운 구멍을 찾았습니다. 모두 같은 날이에요.
 
-130. HELENA: Então o jantar de sexta-feira deixa de ser um jantar e vira uma operação. Vou mandar o Tadeu aí na quinta com equipamento, e você não sai do hotel, quer dizer, da pousada, sem avisar a mim.
-     엘레나: 그럼 금요일 저녁은 저녁이 아니라 작전이 되는군. 목요일에 타데우를 장비와 함께 보낼 테니, 나한테 알리지 않고는 호텔, 아니 하숙집에서 나가지 마.
+130. HELENA: Então o jantar de sexta-feira deixa de ser um jantar e vira uma operação. Vou mandar o Tadeu aí na quinta com equipamento, e você não sai do hotel, quer dizer, da pousada, sem me avisar.
+     엘레나: 그럼 금요일 저녁은 저녁이 아니라 작전이 되겠네요. 목요일에 타데우를 장비와 함께 보낼 테니, 나한테 알리지 않고는 호텔, 아니 하숙집에서 나가지 마세요.
 
 131. KAIO: Entendido. E eu peço desculpa se fui descuidado no porto. Falei com o vigia à luz do dia, na frente de todo mundo, e isso foi erro de principiante.
      카이우: 알겠습니다. 항구에서 제가 부주의했다면 사과드립니다. 대낮에 모두가 보는 앞에서 경비와 이야기했는데, 초보자의 실수였어요.
 
 132. HELENA: Foi erro, mas é um erro que a gente corrige, e não o último que você vai cometer. Agora vai dormir, que amanhã você vai precisar da cabeça inteira.
-     엘레나: 실수였지만 고칠 수 있는 실수고, 네가 하는 마지막 실수도 아니야. 이제 자. 내일은 머리가 온전해야 하니까.
+     엘레나: 실수였지만 고칠 수 있는 실수고, 당신이 하는 마지막 실수도 아니에요. 이제 자요. 내일은 머리가 온전해야 하니까요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 가짜 송장 6장(번호 건너뜀·종이 두께 다름·세무 시스템에 없음)과 라구나 컨설토리아(니테로이, 11개월 된 껍데기 회사, 송장당 10퍼센트 환류), 장부상 약 400만 헤알의 구멍과 에스트렐라 보리알이 송장 없는 짐을 실었을 가능성, 은행 지점장 카시우 항겔의 증인 서명, 정장 셔츠 입은 희끗한 머리의 남자(안셀무의 사람), 금요일 요트 클럽 저녁 약속.
+- 복선: 가짜 송장 6장(번호 건너뜀·종이 두께 다름·세무 시스템에 없음)과 라구나 컨설토리아(니테로이, 11개월 된 껍데기 회사, 송장당 10퍼센트 환류), 장부상 약 400만 헤알의 구멍과 에스트렐라 보레알이 송장 없는 짐을 실었을 가능성, 은행 지점장 카시우 항겔의 증인 서명, 정장 셔츠 입은 희끗한 머리의 남자(안셀무의 사람), 금요일 요트 클럽 저녁 약속.
 - 다음 화로 이어지는 끈: 카이우와 베라가 마나우스의 카시우 항겔을 찾아가 접촉한다. 안셀무는 이미 카이우의 동선을 알고 있다. 하이문다 부인의 하숙집이 감시당하고 있다.

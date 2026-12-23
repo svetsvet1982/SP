@@ -1,7 +1,7 @@
 # 6부 3화 — Letra miúda (깨알 같은 글씨)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아 ABIN 작은 방, 공항, 리우 센트루의 카페와 식당, 티주카의 바, 네이지 부인의 아파트 · 시점/날짜: 3월 첫째 주 토요일~일요일, 2화 직후 · 현재
+> - 무대: 브라질리아 ABIN 작은 방, 공항, 리우 센트루의 카페와 식당, 치주카의 바, 네이지 부인의 아파트 · 시점/날짜: 3월 첫째 주 토요일~일요일, 2화 직후 · 현재
 > - 등장인물: KAIO, HELENA, TADEU, JÚLIA, BRUNO, MARCOS VELOSO(내부고발 엔지니어, 41세), DONA NEIDE, SEU ZECA(바 주인, 60세), REINALDO PACHECO(알보라다 임원, 얼굴만 등장), 통역사와 외국인 수행원(침묵 역)
 > - 난이도: B1~B2 · 첩보 기술: 관찰·기억 보고(relatório de observação) — 사람·장소·시간·행동을 순서대로 외워 문서 없이 정확히 재구성하는 훈련 · 일상 대화 장면: 장면 3(축구 중계 논쟁, 바), 장면 8(어머니 집 저녁, 정치 농담·종교 일화)
 > - 말투·방언 포인트: 카이우와 제카는 리우식(s를 쉬 소리로, caraca, mermão, pô), 브루누는 고이아스식, 마르쿠스는 조심스러운 내륙 억양의 기술자 어투, 엘레나는 미나스식, 타데우는 페르남부쿠식
@@ -37,7 +37,7 @@
 
 
 004. BRUNO: Dá pra ler a placa do carro prata? Se der, eu consigo puxar o proprietário em dez minutos, porque eu ainda tenho um contato na polícia civil que me deve um favor.
-     브루누: 은색 차 번호판을 읽을 수 있습니까? 가능하면 10분 안에 소유자를 뽑을 수 있습니다, 아직 민간경찰에 저한테 신세 진 지인이 있어서요.
+     브루누: 은색 차 번호판을 읽을 수 있습니까? 가능하면 10분 안에 소유자를 뽑을 수 있습니다, 아직 주 수사경찰에 저한테 신세 진 지인이 있어서요.
 
 
 005. TADEU: Dá, e eu já puxei, sem dever favor pra ninguém. O carro está no nome de uma empresa de segurança privada chamada Vigília Segura, aqui de Brasília mesmo. Ela presta serviço pra vários condomínios e algumas construtoras.
@@ -49,11 +49,11 @@
 
 
 007. KAIO: Helena, mas repara numa coisa: o homem era um amador. Jaqueta cinza, boné preto, celular de tela apagada. Quem tem dinheiro pra pagar uma segurança privada normalmente paga uma equipe melhor.
-     카이우: 엘레나, 한 가지 보세요. 그 남자는 아마추어였어요. 회색 점퍼, 검은 모자, 꺼진 화면의 휴대폰. 사설 경호업체를 쓸 돈이 있으면 보통 더 나은 팀을 쓰죠.
+     카이우: 엘레나, 한 가지 짚고 갈게요. 그 남자는 아마추어였어요. 회색 점퍼, 검은 모자, 꺼진 화면의 휴대폰. 사설 경호업체를 쓸 돈이 있으면 보통 더 나은 팀을 쓰죠.
 
 
 008. HELENA: Concordo, e isso me diz duas coisas. Ou eles não nos consideram uma ameaça séria, o que é bom, ou o amador era só o que a gente deveria ver, enquanto os profissionais ficavam atrás, o que é ruim.
-     엘레나: 동의하고 그건 두 가지를 알려 줘요. 우리를 심각한 위협으로 보지 않는다는 좋은 신호거나, 우리가 보도록 아마추어를 내세우고 프로들은 뒤에 있다는 나쁜 신호거나요.
+     엘레나: 동의해요, 그리고 그건 두 가지를 알려 주죠. 우리를 심각한 위협으로 보지 않는다는 좋은 신호거나, 우리가 보도록 아마추어를 내세우고 프로들은 뒤에 있다는 나쁜 신호거나요.
 
 
 009. JÚLIA: Então a gente vai pro Rio mesmo assim? Eu pensei que a doutora fosse cancelar tudo depois dessa história. Na minha cabeça, eu já tinha até desfeito a mala.
@@ -73,11 +73,11 @@
 
 
 013. TADEU: Eu vou ficar aqui na central e botar a mão no fogo pela segurança de vocês, mas não prometo que o café vai estar quente quando vocês voltarem. Qualquer coisa estranha, mandem amarelo.
-     타데우: 전 여기 상황실에서 여러분 안전을 책임질 테지만 돌아왔을 때 커피가 뜨거울 거란 약속은 못 해요. 이상한 게 있으면 노랑을 보내요.
+     타데우: 전 여기 상황실에서 여러분 안전을 보증하겠지만 돌아왔을 때 커피가 뜨거울 거란 약속은 못 해요. 이상한 게 있으면 노랑을 보내요.
 
 
 014. HELENA: Vão. E lembrem-se de uma coisa que eu falei no primeiro dia: uma andorinha só não faz verão. Ninguém aqui resolve nada sozinho, e quem tentar vai pagar o pato por todos.
-     엘레나: 가요. 그리고 첫날 한 말을 기억해요. 제비 한 마리가 여름을 만들진 못해요. 여기서 혼자 해결하는 사람은 없고 시도하는 사람은 모두 몫의 대가를 치르게 돼요.
+     엘레나: 가요. 그리고 첫날 한 말을 기억해요. 제비 한 마리가 여름을 만들진 못해요. 여기서 혼자 해결하는 사람은 없고 시도하는 사람이 모두의 대가를 치르게 돼요.
 
 
 ### 장면 2 — 브라질리아 공항, 같은 날 오전 10시 (카이우가 대기 중에 신입들에게 관찰 연습을 시킨다)
@@ -89,8 +89,8 @@
      줄리아: 들려요, 근데 카이우는 30미터쯤 떨어진 커피 줄에 있어요. 저는 32번 게이트 근처에 어제 신문을 들고 앉아 연착된 비행기를 기다리는 척하고 있고요.
 
 
-017. BRUNO: Eu estou perto das lojas, olhando um estande de óculos de sol. Nunca comprei óculos tão caros na vida, e já tentei experimentar quatro pares só pra parecer natural.
-     브루누: 전 상점 근처에서 선글라스 진열대를 보고 있습니다. 평생 이렇게 비싼 안경은 사 본 적이 없는데 자연스러워 보이려고 벌써 네 개를 써 봤어요.
+017. BRUNO: Eu estou perto das lojas, olhando um estande de óculos de sol. Nunca vi óculos tão caros na vida, e já experimentei quatro pares só pra parecer natural.
+     브루누: 전 상점 근처에서 선글라스 진열대를 보고 있습니다. 평생 이렇게 비싼 안경은 본 적이 없는데 자연스러워 보이려고 벌써 네 개를 써 봤어요.
 
 
 018. KAIO: Perfeito. O exercício de hoje é o relatório de observação. Em dois minutos, vocês vão olhar pra um ponto do saguão, e depois eu vou perguntar tudo: quantas pessoas, que roupas, que horas, o que cada uma estava fazendo.
@@ -142,14 +142,14 @@
 
 
 030. KAIO: Aí você usa a pergunta devolvida, que a gente treinou. "E o senhor, vai pra onde?" Ninguém resiste a falar de si mesmo, e você ganha tempo pra chegar ao portão.
-     카이우: 그땐 연습한 질문 되돌려주기를 써요. "선생님은 어디 가세요?" 자기 얘기를 안 하고 못 배기니 게이트까지 갈 시간을 벌어요.
+     카이우: 그땐 연습한 질문 되돌려주기를 써요. "선생님은 어디 가세요?" 누구도 자기 얘기를 하고 싶은 걸 참지 못하니 게이트까지 갈 시간을 벌어요.
 
 
-031. BRUNO: Eu aprendi mais de espionagem em três dias com vocês do que em seis anos de delegacia. Só não conta pro meu antigo chefe, que ele ainda acha que eu entendo de investigação.
-     브루누: 3일간 여러분과 하며 6년간 경찰서에서보다 첩보를 더 배웠습니다. 옛 상관한테는 말하지 마세요, 아직도 제가 수사를 안다고 생각하거든요.
+031. BRUNO: Eu aprendi mais sobre espionagem em três dias com vocês do que em seis anos de delegacia. Só não conta pro meu antigo chefe, que ele ainda acha que eu entendo de investigação.
+     브루누: 여러분과 3일 지내며 6년간 경찰서에서보다 첩보를 더 배웠습니다. 옛 상관한테는 말하지 마세요, 아직도 제가 수사를 안다고 생각하거든요.
 
 
-### 장면 3 — 리우 티주카, 토요일 저녁 7시 (바에서 경기 중계를 보며 벌이는 축구 논쟁)
+### 장면 3 — 리우 치주카, 토요일 저녁 7시 (바에서 경기 중계를 보며 벌이는 축구 논쟁)
 032. SEU ZECA: Olha quem voltou! Kaio Mendonça, o filho da Dona Neide! Entra, entra, que o jogo já vai começar. Eu guardei a sua mesa de sempre, a que tem vista pra TV e pro banheiro, o que é perfeito pra quem bebe e assiste.
      제카 씨: 누가 돌아왔나 보세요! 카이우 멘돈사, 네이지 부인 아들! 들어와요, 경기 곧 시작해요. 늘 앉던 자리 맡아 뒀어요, TV도 화장실도 보이는 자리, 마시며 보는 사람에게 딱이죠.
 
@@ -170,7 +170,7 @@
      카이우: 새우 파스텔은 받을게요, 근데 열아홉 살 애는 유소년 팀 최고예요. 20세 이하 경기를 봤는데 30미터 패스가 마법 같아요.
 
 
-037. BRUNO: Mágica ou não, jogar de zagueiro é outra coisa. Zagueiro precisa de cabeça fria, e menino de dezenove anos tem cabeça quente. Eu apostei no Seu Zeca, porque eu aprendi na polícia que é melhor ficar do lado de quem conhece o bairro.
+037. BRUNO: Mágica ou não, jogar de zagueiro é outra coisa. Zagueiro precisa de cabeça fria, e menino de dezenove anos tem cabeça quente. Eu aposto no Seu Zeca, porque eu aprendi na polícia que é melhor ficar do lado de quem conhece o bairro.
      브루누: 마법이든 아니든 수비수는 다릅니다. 수비수는 냉정해야 하는데 열아홉 살은 머리가 뜨거워요. 전 제카 씨에게 걸겠습니다, 경찰 때 동네를 아는 사람 편에 서는 게 낫다고 배웠거든요.
 
 
@@ -183,11 +183,11 @@
 
 
 040. BRUNO: Calma, Kaio, não foi falta. Foi disputa de ombro. Eu vi três vezes na repetição mental e, honestamente, o seu atacante caiu mais do que devia. Aqui no Rio vocês têm essa mania de cair e depois reclamar.
-     브루누: 진정해, 카이우, 파울 아니었어. 어깨싸움이었어. 머릿속 재생으로 세 번 봤는데 솔직히 너희 공격수가 필요 이상으로 쓰러졌어. 리우에선 넘어지고 나서 불평하는 버릇이 있잖아.
+     브루누: 진정하세요, 카이우, 파울 아니었습니다. 어깨싸움이었어요. 머릿속 재생으로 세 번 봤는데 솔직히 그쪽 공격수가 필요 이상으로 쓰러졌어요. 리우 사람들은 넘어지고 나서 불평하는 버릇이 있잖아요.
 
 
 041. SEU ZECA: Ôôô, goiano, agora falou o que não devia. Cair e reclamar é patrimônio cultural do carioca! Tá no estatuto do bar. Quem não cai é turista.
-     제카 씨: 오오오, 고이아스 양반, 하지 말아야 할 말을 했네. 넘어지고 불평하는 건 카리오카의 문화유산이야! 바 규정에 있어요. 안 넘어지는 사람은 관광객이에요.
+     제카 씨: 오오오, 고이아스 양반, 하지 말아야 할 말을 했네요. 넘어지고 불평하는 건 카리오카의 문화유산이에요! 바 규정에 있어요. 안 넘어지는 사람은 관광객이죠.
 
 
 042. KAIO: Isso, Seu Zeca! E a gente defende o time com unha e dente. Agora, falando sério, o menino de dezenove anos está jogando bem. Ele tirou a bola dois lances seguidos, e olha só, o pastel de camarão está ficando mais perto.
@@ -195,7 +195,7 @@
 
 
 043. BRUNO: Admito que ele joga mais do que eu esperava. Eu queria dar o braço a torcer, mas só no intervalo. Durante o jogo, qualquer elogio vira um pecado de lesa-pátria.
-     브루누: 기대보다 잘 뛴다는 건 인정합니다. 팔을 굽히고 싶지만 하프타임에만요. 경기 중에 칭찬하는 건 반역죄 같으니까요.
+     브루누: 기대보다 잘 뛴다는 건 인정합니다. 인정하고 싶지만 하프타임에만요. 경기 중에 칭찬하는 건 반역죄 같으니까요.
 
 
 044. SEU ZECA: Eu adoro essa conversa de bar. É por isso que eu não fecho o negócio nem pra aposentar. Agora, olha lá: o menino fez o gol! De cabeça, aos trinta e cinco do primeiro tempo!
@@ -207,20 +207,20 @@
 
 
 046. BRUNO: Eu aceito a cerveja com a dignidade de um goiano derrotado. Mas, no fundo, no fundo, eu estou gostando mais do que devia. Só não conta pro meu time.
-     브루누: 패배한 고이아스 사람의 위엄으로 맥주를 받겠습니다. 하지만 속으로는 해야 할 것 이상으로 즐기고 있어요. 우리 팀에는 말하지 마세요.
+     브루누: 패배한 고이아스 사람의 위엄으로 맥주를 받겠습니다. 하지만 속으로는 생각보다 더 즐기고 있어요. 우리 팀에는 말하지 마세요.
 
 
-### 장면 4 — 티주카의 바 안쪽 테이블, 토요일 밤 9시 (마르쿠스의 메시지와 약속 장소 확인)
+### 장면 4 — 치주카의 바 안쪽 테이블, 토요일 밤 9시 (마르쿠스의 메시지와 약속 장소 확인)
 047. TADEU: Kaio, é o Tadeu. O Marcos mandou o horário e o lugar. Eu estou te mandando por canal seguro, e o código é amarelo, porque tem uma exigência estranha no meio.
-     타데우: 카이우, 타데우예요. 마르쿠스가 시간과 장소를 보냈어요. 보안 채널로 보내는 중이고 코드는 노랑이에요, 중간에 이상한 요구가 있어서요.
+     타데우: 카이우, 타데우야. 마르쿠스가 시간과 장소를 보냈어. 보안 채널로 보내는 중이고 코드는 노랑이야, 중간에 이상한 요구가 있어서.
 
 
 048. KAIO: Fala, estou no banheiro do bar, que é onde eu atendo as ligações importantes. Qual é a exigência?
-     카이우: 말해요, 바 화장실에 있어요, 중요한 전화를 받는 곳이죠. 요구가 뭔가요?
+     카이우: 말해, 바 화장실에 있어, 중요한 전화를 받는 곳이잖아. 요구가 뭔데?
 
 
 049. TADEU: Ele disse: "Domingo, dez da manhã, na confeitaria da rua do Ouvidor, mesa do fundo. Quero ver o seu rosto antes de dizer qualquer coisa, e não aceito ninguém que chegue depois de mim."
-     타데우: 이렇게 썼어요. "일요일 오전 10시, 오비도르 거리 제과점 안쪽 테이블. 아무 말 하기 전에 얼굴부터 보고 싶고 저보다 늦게 오는 사람은 받지 않겠습니다."
+     타데우: 이렇게 썼어. "일요일 오전 10시, 오비도르 거리 제과점 안쪽 테이블. 아무 말 하기 전에 얼굴부터 보고 싶고 저보다 늦게 오는 사람은 받지 않겠습니다."
 
 
 050. KAIO: Ele chega antes e vê todo mundo entrar. Faz sentido, é o que eu faria. Ele escolheu bem: a rua do Ouvidor é estreita, tem pouco carro, e a confeitaria tem duas portas.
@@ -228,11 +228,11 @@
 
 
 051. TADEU: Então eu sugiro que você chegue às nove e meia, sente na mesa mais perto da porta lateral, e deixe ele te ver antes de trocar qualquer palavra. A Júlia fica na rua de cima e o Bruno, na esquina da padaria.
-     타데우: 그럼 9시 30분에 도착해서 옆문 가장 가까운 테이블에 앉아 말을 나누기 전에 그가 당신을 보게 하라고 제안해요. 줄리아는 윗길에, 브루누는 빵집 모퉁이에 있게 하고요.
+     타데우: 그럼 9시 30분에 도착해서 옆문 가장 가까운 테이블에 앉아, 말을 나누기 전에 그가 널 보게 하라고 제안할게. 줄리아는 윗길에, 브루누는 빵집 모퉁이에 있게 하고.
 
 
 052. KAIO: Perfeito. E uma coisa, Tadeu: se ele chegar antes das nove e meia, eu vou ver o horário na hora. Eu não confio em ninguém que chega muito cedo, porque ou ele é um homem organizado, ou é um homem com companhia.
-     카이우: 좋아요. 그리고 타데우, 그가 9시 30분 전에 오면 바로 시간을 확인할 거예요. 너무 일찍 오는 사람은 안 믿어요, 질서 있는 사람이거나 동행이 있는 사람이니까요.
+     카이우: 좋아. 그리고 타데우, 그가 9시 30분 전에 오면 바로 시간을 확인할 거야. 너무 일찍 오는 사람은 안 믿어, 질서 있는 사람이거나 동행이 있는 사람이니까.
 
 
 053. TADEU: Nó, que desconfiado. Mas é verdade. Eu vou monitorar o sinal dele a noite toda e te aviso se o celular dele se mexer de lugar antes da hora.
@@ -248,7 +248,7 @@
 
 
 056. KAIO: A gente existe pra tentar mudar esse final, Bruno. Não promete que muda, mas tenta. E, no fundo, no fundo, o que mantém a gente aqui é achar que um dia a conta vai chegar pra quem mereceu.
-     카이우: 우린 그 결말을 바꾸려고 존재해요, 브루누. 바뀐다고 약속은 못 하지만 시도해요. 그리고 사실 우리를 여기 붙들어 두는 건 언젠가 청구서가 받아야 할 사람에게 갈 거란 믿음이에요.
+     카이우: 우린 그 결말을 바꾸려고 존재해요, 브루누. 바뀐다고 약속은 못 하지만 시도해요. 그리고 사실 우리를 여기 붙들어 두는 건 언젠가 마땅히 치러야 할 사람에게 청구서가 갈 거란 믿음이에요.
 
 
 057. BRUNO: Bonito isso. Eu vou guardar. Agora, bora voltar pra mesa, que o Seu Zeca já está olhando como se a gente tivesse fugido sem pagar.
@@ -284,15 +284,15 @@
      마르쿠스: 공사 일지는 건설의 일기예요. 매일 기술 책임자가 콘크리트를 얼마나 썼는지, 인부가 몇 명 왔는지, 어떤 장비가 도착했는지 적습니다. 정부에 가는 공식 일지는 숫자를 조정한 깨끗한 버전이에요.
 
 
-065. KAIO: Ajustados pra cima, imagino. Se eu pago por mil metros de concreto, e só foram usados setecentos, a diferença vira dinheiro que ninguém vê, e que entra no bolso de alguém.
-     카이우: 위로 조정됐겠죠. 콘크리트 1000미터를 지불했는데 700만 쓰였다면 그 차이가 아무도 못 보는 돈이 되어 누군가 주머니로 들어가겠네요.
+065. KAIO: Ajustados pra cima, imagino. Se eu pago por mil metros cúbicos de concreto, e só foram usados setecentos, a diferença vira dinheiro que ninguém vê, e que entra no bolso de alguém.
+     카이우: 위로 조정됐겠죠. 콘크리트 1000세제곱미터를 지불했는데 700만 쓰였다면 그 차이가 아무도 못 보는 돈이 되어 누군가의 주머니로 들어가겠네요.
 
 
 066. MARCOS: Exatamente. E a Pilar Engenharia é o canal por onde esse dinheiro passa. Ela nunca tem obra de verdade, só notas fiscais. Eu mesmo assinei, uma vez, a aceitação de um serviço que a Pilar nunca fez, porque o diretor me pediu e eu fiz corpo mole pra recusar.
-     마르쿠스: 정확해요. 필라르 엔지니어링이 그 돈이 지나는 통로입니다. 진짜 공사는 없고 세금계산서만 있어요. 저도 한 번 필라르가 하지도 않은 서비스의 인수 서명을 했습니다, 이사가 부탁했는데 제가 거절을 미적거렸거든요.
+     마르쿠스: 정확해요. 필라르 엔지니어링이 그 돈이 지나는 통로입니다. 진짜 공사는 없고 세금계산서만 있어요. 저도 한 번 필라르가 하지도 않은 서비스의 인수 서명을 했습니다, 이사가 부탁했는데 제가 굳이 거절하려 애쓰지 않았거든요.
 
 
-067. KAIO: O senhor está me dizendo que assinou, e agora quer corrigir. Isso exige coragem, Marcos. Eu não vou te julgar, a minha função é te ouvir e proteger o que você me entregar.
+067. KAIO: O senhor está me dizendo que assinou, e agora quer corrigir. Isso exige coragem, Marcos. Eu não vou julgá-lo, a minha função é ouvi-lo e proteger o que o senhor me entregar.
      카이우: 서명하셨고 이제 바로잡고 싶다는 말씀이네요. 용기가 필요한 일입니다, 마르쿠스. 판단하지 않을 거고 제 역할은 듣는 것과 건네주신 걸 보호하는 거예요.
 
 
@@ -301,7 +301,7 @@
 
 
 069. KAIO: Sinto muito. Eu vou ser sincero: eu não posso prometer que tudo vai ficar bem, mas posso prometer que ninguém vai ficar sabendo do senhor pela minha boca. O que o senhor tem, e como a gente pega?
-     카이우: 안타깝습니다. 솔직히 말씀드리면 다 잘될 거라고 약속은 못 해도 제 입으로 당신 이름이 새어 나가지 않게 약속은 해요. 가지고 계신 게 뭐고 어떻게 받으면 되죠?
+     카이우: 안타깝습니다. 솔직히 말씀드리면 다 잘될 거라고 약속은 못 해도 제 입으로 마르쿠스 씨 이야기가 새어 나가지 않게 하겠다는 약속은 드립니다. 가지고 계신 게 뭐고 어떻게 받으면 되죠?
 
 
 070. MARCOS: Eu tenho três cadernos escondidos, fora do Rio. Eu não vou trazer hoje, é arriscado. Mas eu trouxe isso aqui: uma única folha, fotocópia de um aditivo, onde uma cláusula em letra miúda muda quem paga a diferença do preço.
@@ -309,7 +309,7 @@
 
 
 071. KAIO: Letra miúda. Aquela que ninguém lê porque dói a vista. Posso ver sem pegar? Eu prefiro não deixar digital no papel, e o senhor também não devia segurar muito tempo.
-     카이우: 깨알 글씨, 눈이 아파서 아무도 안 읽는 거죠. 만지지 않고 봐도 될까요? 종이에 지문 남기고 싶지 않고 당신도 오래 들고 있으면 안 돼요.
+     카이우: 깨알 글씨, 눈이 아파서 아무도 안 읽는 거죠. 만지지 않고 봐도 될까요? 종이에 지문 남기고 싶지 않고 마르쿠스 씨도 오래 들고 계시면 안 돼요.
 
 
 072. MARCOS: Pode olhar. Eu coloquei o dedo na cláusula sete: "os custos adicionais decorrentes de ajuste de projeto serão rateados conforme anexo reservado". Anexo reservado. Ninguém nunca me deixou ver esse anexo.
@@ -333,7 +333,7 @@
 
 
 077. KAIO: Eu entendo. Vou sair primeiro, e o senhor espera quinze minutos antes de pagar. Se o senhor perceber alguém estranho na saída, volta pro balcão e pede outro café. Posso contar com isso?
-     카이우: 알겠습니다. 제가 먼저 나가고 당신은 계산하기 전에 15분 기다리세요. 나갈 때 이상한 사람을 보면 카운터로 돌아가 커피를 한 잔 더 시키세요. 그렇게 해 주실 수 있나요?
+     카이우: 알겠습니다. 제가 먼저 나가고 마르쿠스 씨는 계산하기 전에 15분 기다리세요. 나갈 때 이상한 사람을 보면 카운터로 돌아가 커피를 한 잔 더 시키세요. 그렇게 해 주실 수 있나요?
 
 
 078. MARCOS: Posso. E, Kaio, uma última coisa: eu não confio em ninguém, mas o senhor me olhou nos olhos quando eu falei da minha filha. Isso, pra mim, valeu mais que um crachá.
@@ -399,7 +399,7 @@
 
 ### 장면 7 — 센트루의 작은 사무실 임대 방, 일요일 오후 3시 (세 사람이 각자 기억해 따로 쓰는 보고서 대조)
 093. KAIO: Todo mundo sentou? Então a regra é: ninguém conversa até terminar de escrever. Eu vou escrever o meu primeiro, depois a Júlia, depois o Bruno, e só depois a gente compara. Vocês têm vinte minutos.
-     카이우: 다 앉았어요? 규칙은 글을 끝낼 때까지 아무도 대화하지 않는 거예요. 저부터 쓰고 다음 줄리아, 그다음 브루누, 그리고 비교해요. 20분 있어요.
+     카이우: 다 앉았어요? 규칙은 글을 끝낼 때까지 아무도 대화하지 않는 거예요. 저부터 쓰고 다음 줄리아, 그다음 브루누, 그리고 비교해요. 20분 드릴게요.
 
 
 094. JÚLIA: Eu estava na rua de cima, e vi só a entrada do restaurante. Eu vou escrever o que eu vi: seis pessoas entrando, às doze e quatorze, e um carro preto que ficou parado na esquina por quinze minutos, com motorista dentro.
@@ -427,7 +427,7 @@
 
 
 100. JÚLIA: Eu quero ver o croqui. ... Ficou ótimo. Só um detalhe: você colocou o homem de linho na cabeceira, mas na minha descrição, pelo que o Kaio disse no fone, ele estava de costas pra janela.
-     줄리아: 약도 보고 싶어요. ... 훌륭하네요. 한 가지만요. 린넨 남자를 상석에 그렸는데 카이우가 이어폰으로 한 말로는 제 설명에선 그가 창문을 등지고 있었어요.
+     줄리아: 약도 보고 싶어요. ... 훌륭하네요. 한 가지만요. 린넨 남자를 상석에 그렸는데 카이우가 이어폰으로 해 준 말로 제가 정리한 설명에서는 그가 창문을 등지고 있었어요.
 
 
 101. BRUNO: Era o que eu pensava, mas o espelho inverte. Eu vi do lado errado. Isso é o tipo de erro que só aparece quando a gente junta as versões, e é uma ótima prova de que ninguém deve confiar em uma testemunha só.
@@ -442,11 +442,11 @@
      줄리아: 이제 이 보고서는 어떻게 되나요? 엘레나 박사님께 바로 가나요, 아니면 검사 같은 누군가를 먼저 거치나요?
 
 
-104. KAIO: Vai pra Helena, e ela decide se mexe os pauzinhos com o Ministério Público. Eu tenho uma ideia de quem pode se interessar, mas é cedo pra falar nomes. Por hoje, a gente dormiu bem com o dever cumprido.
+104. KAIO: Vai pra Helena, e ela decide se mexe os pauzinhos com o Ministério Público. Eu tenho uma ideia de quem pode se interessar, mas é cedo pra falar nomes. Por hoje, a gente dorme bem com o dever cumprido.
      카이우: 엘레나에게 가고 그녀가 검찰에 손을 쓸지 정해요. 누가 관심 가질지 짐작은 가지만 이름을 말하기엔 일러요. 오늘은 맡은 일을 마친 걸로 푹 자는 거예요.
 
 
-### 장면 8 — 티주카, 네이지 부인의 아파트, 일요일 밤 8시 (어머니와 저녁, 정치 농담과 종교 일화)
+### 장면 8 — 치주카, 네이지 부인의 아파트, 일요일 밤 8시 (어머니와 저녁, 정치 농담과 종교 일화)
 105. NEIDE: Meu filho, entra! Eu fiz a sopa de legumes e o bolo de fubá, e fiz também um arroz-doce porque eu sei que você gosta. Senta ali, que eu vou buscar a toalha pra você limpar as mãos.
      네이지: 아들, 들어와! 채소 수프랑 옥수수 케이크를 만들었고 네가 좋아하니까 쌀 푸딩도 만들었어. 저기 앉아, 손 닦을 수건 가져올게.
 
@@ -468,7 +468,7 @@
 
 
 110. KAIO: Mãe... a senhora sabe qual restaurante eu fui? Eu não falei o nome. Foi coincidência, ou a senhora tem alguém me vigiando em nome do cuidado materno?
-     카이우: 엄마... 제가 어느 식당 갔는지 아세요? 이름 말 안 했는데요. 우연이에요, 아니면 모성애의 이름으로 저를 감시하는 사람이 있어요?
+     카이우: 엄마... 제가 어느 식당 갔는지 아세요? 이름 말 안 했는데요. 우연이에요, 아니면 모성애의 이름으로 저를 감시하는 사람이라도 두셨어요?
 
 
 111. NEIDE: Foi só um palpite, filho. Não tem restaurante nenhum no Centro em que a gente já não tenha comido, seu pai e eu. Agora, me conta uma coisa mais divertida: viu o noticiário? O deputado que prometeu zerar a fila do hospital?
@@ -504,7 +504,7 @@
 
 
 119. KAIO: Mãe, a senhora quer me tirar o emprego? O Bruno é de Goiás, tem mania de arrumar a casa dos outros e, se a senhora o apresentar pra prima Dora, ele vai pedir um dossiê completo sobre ela antes do cafezinho.
-     카이우: 엄마, 제 일자리를 뺏으려고요? 브루누는 고이아스 사람이고 남의 집 정리하는 버릇이 있어서 도라 사촌에게 소개하면 커피 전에 그녀에 대한 신상 서류를 요구할 거예요.
+     카이우: 엄마, 제 일자리를 뺏으려고요? 브루누는 고이아스 사람이고 남의 집 정리하는 버릇이 있어서 사촌 도라에게 소개하면 커피 전에 그녀에 대한 신상 서류를 요구할 거예요.
 
 
 120. NEIDE: Dossiê é coisa de quem se importa. Eu prefiro isso a um moço cara de pau, que promete mundos e fundos e some na hora do aluguel. Eu deixo o recado, depois você me conta.
@@ -512,7 +512,7 @@
 
 
 121. KAIO: Está bem, mãe, eu falo com ele. Mas, por favor, não manda o Tadeu pra ficar de olho na prima Dora, que ele ia gostar demais do projeto e não ia largar mais.
-     카이우: 알았어요, 엄마, 말해 볼게요. 하지만 제발 타데우를 보내서 도라 사촌을 지켜보게 하지는 마세요, 그 프로젝트를 너무 좋아해서 놓지 않을 거예요.
+     카이우: 알았어요, 엄마, 말해 볼게요. 하지만 제발 타데우를 보내서 사촌 도라를 지켜보게 하지는 마세요, 그 프로젝트를 너무 좋아해서 놓지 않을 거예요.
 
 
 ### 장면 9 — 네이지 부인 아파트 아래 거리, 일요일 밤 10시 (마르쿠스의 2차 메시지와 훅)
@@ -521,39 +521,39 @@
 
 
 123. KAIO: Lê a mensagem inteira, palavra por palavra, e depois me diz o que o aparelho dele fez no último minuto. Eu estou na calçada, e já fiz uma volta no quarteirão pra ver se tem gente me olhando.
-     카이우: 메시지 전체를 한 글자도 빼지 말고 읽어 줘요. 그다음 그의 기기가 마지막 1분에 뭘 했는지 말해요. 인도에 있고 사람들이 보는지 확인하려 블록을 한 바퀴 돌았어요.
+     카이우: 메시지 전체를 한 글자도 빼지 말고 읽어 줘. 그다음 그의 기기가 마지막 1분에 뭘 했는지 말해 줘. 인도에 있고 사람들이 보는지 확인하려고 블록을 한 바퀴 돌았어.
 
 
 124. TADEU: A mensagem diz: "Esqueci de falar uma coisa. Tem um terceiro contrato, o do estrangeiro. Quem assinou hoje no almoço não é quem decide. O dinheiro vem de Riad. Não me procurem de novo sem aviso." Só isso.
-     타데우: 메시지는 이래요. "한 가지를 말 못 했습니다. 세 번째 계약이 있습니다, 외국인 쪽입니다. 오늘 점심에 서명한 사람은 결정권자가 아닙니다. 돈은 리야드에서 옵니다. 예고 없이 다시 찾지 마십시오." 이게 다예요.
+     타데우: 메시지는 이래. "한 가지를 말 못 했습니다. 세 번째 계약이 있습니다, 외국인 쪽입니다. 오늘 점심에 서명한 사람은 결정권자가 아닙니다. 돈은 리야드에서 옵니다. 예고 없이 다시 찾지 마십시오." 이게 다야.
 
 
 125. KAIO: Riad. Então o homem de linho não era o dono do dinheiro, era só o mensageiro. O dono está no outro lado do mundo, e o Marcos sabe disso porque viu ou ouviu alguma coisa que não me contou.
-     카이우: 리야드. 그럼 린넨 남자는 돈의 주인이 아니라 전령이었군요. 주인은 지구 반대편에 있고 마르쿠스는 제게 말하지 않은 걸 보거나 들어서 그걸 아는 거예요.
+     카이우: 리야드. 그럼 린넨 남자는 돈의 주인이 아니라 전령이었군. 주인은 지구 반대편에 있고, 마르쿠스는 내게 말하지 않은 걸 보거나 들어서 그걸 아는 거야.
 
 
 126. TADEU: E o aparelho dele fez o seguinte: ligou na torre de Niterói, desligou, ligou numa torre perto da Rodoviária, e depois apagou. Ou ele está andando muito rápido, ou o celular está em outra mão.
-     타데우: 그리고 그의 기기는 이렇게 했어요. 니테로이 기지국에 연결됐다가 꺼지고, 버스터미널 근처 기지국에 연결됐다가 사라졌어요. 아주 빨리 이동 중이거나 휴대폰이 다른 사람 손에 있는 거예요.
+     타데우: 그리고 그의 기기는 이렇게 했어. 니테로이 기지국에 연결됐다가 꺼지고, 버스터미널 근처 기지국에 연결됐다가 사라졌어요. 아주 빨리 이동 중이거나 휴대폰이 다른 사람 손에 있는 거야.
 
 
 127. KAIO: Ou ele passou o celular pra alguém, ou alguém pegou. Eu não gosto das duas opções. Chama a Helena, Tadeu, e fala que o Marcos pode estar em perigo. Quanto tempo a gente leva pra chegar na Rodoviária?
-     카이우: 휴대폰을 누구에게 넘겼거나 누가 가져갔거나요. 둘 다 마음에 안 들어요. 타데우, 엘레나에게 연락해서 마르쿠스가 위험할 수 있다고 전해요. 버스터미널까지 얼마나 걸리죠?
+     카이우: 휴대폰을 누구에게 넘겼거나 누가 가져갔거나겠지. 둘 다 마음에 안 들어. 타데우, 엘레나에게 연락해서 마르쿠스가 위험할 수 있다고 전해. 버스터미널까지 얼마나 걸려?
 
 
 128. TADEU: De carro, vinte e cinco minutos, mas é domingo, a Linha Vermelha deve estar livre. A Júlia e o Bruno já estão no carro, esperando você na esquina. Eles me disseram que não vão deixar você ir sozinho.
-     타데우: 차로 25분이지만 일요일이라 리냐 베르멜랴는 한산할 거예요. 줄리아와 브루누는 이미 차에서 모퉁이에 서서 기다리고 있어요. 혼자 가게 두지 않겠대요.
+     타데우: 차로 25분이지만 일요일이라 리냐 베르멜랴는 한산할 거야. 줄리아와 브루누는 이미 차를 타고 모퉁이에서 기다리고 있어. 혼자 가게 두지 않겠대.
 
 
 129. KAIO: Dois novatos que não aceitam ordem. Está começando a parecer a turma que eu sempre quis ter. Fala pra Helena que a gente vai, e que eu volto pro apartamento da minha mãe depois, se eu estiver vivo.
-     카이우: 명령을 안 듣는 신입 둘이라니. 내가 늘 원하던 반 같아지는데요. 엘레나에게 우리가 간다고 전하고, 살아 있으면 나중에 엄마 아파트로 돌아간다고 전해요.
+     카이우: 명령을 안 듣는 신입 둘이라니. 내가 늘 원하던 반 같아지는데. 엘레나에게 우리가 간다고 전하고, 살아 있으면 나중에 엄마 아파트로 돌아간다고 전해.
 
 
 130. TADEU: Kaio, não brinca com isso. A sua mãe ia me matar. Vai, e me manda um verde ou um amarelo a cada dez minutos, que eu vou cuidar das câmeras da Rodoviária.
-     타데우: 카이우, 그런 걸로 장난치지 마. 네 엄마가 날 죽일 거야. 가요, 10분마다 초록이나 노랑을 보내고, 난 버스터미널 카메라를 맡을게.
+     타데우: 카이우, 그런 걸로 장난치지 마. 네 엄마가 날 죽일 거야. 가, 10분마다 초록이나 노랑을 보내고, 난 버스터미널 카메라를 맡을게.
 
 
 131. KAIO: Combinado, Tadeu. E, se der tempo, descobre quem é o homem de linho, porque, se o dinheiro vem de Riad, alguém me deve uma explicação do que um engenheiro de Taguatinga fez pra chegar num almoço dessas proporções.
-     카이우: 알겠어요, 타데우. 그리고 시간 되면 린넨 남자가 누군지 알아봐요. 돈이 리야드에서 온다면 타구아칭가의 엔지니어가 어떻게 그런 규모의 점심 자리까지 가게 됐는지 누군가 설명할 의무가 있어요.
+     카이우: 알겠어, 타데우. 그리고 시간 되면 린넨 남자가 누군지 알아봐. 돈이 리야드에서 온다면 타구아칭가의 엔지니어가 어떻게 그런 규모의 점심 자리까지 가게 됐는지 누군가 설명할 의무가 있어.
 
 
 ## 이번 화 메모 (낭독하지 않음)

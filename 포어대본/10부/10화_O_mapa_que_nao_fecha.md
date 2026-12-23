@@ -119,46 +119,46 @@
 
 ### 장면 3 — 강가 바위, 낮 (위성전화로 타데우가 사진 메타데이터를 보고한다)
 031. TADEU: Oxente, Kaio, finalmente você atende! Eu liguei três vezes e só caía na caixa postal, achei que a onça tinha te levado, visse?
-     타데우: 아이고, 카이우, 드디어 받네! 세 번이나 걸었는데 계속 음성사서함이었어, 재규어한테 잡혀간 줄 알았다니까, 알지?
+     타데우: 아이고, 카이우, 드디어 받네요! 세 번이나 걸었는데 계속 음성사서함이었어요. 재규어한테 잡혀간 줄 알았다니까요, 알죠?
 
 032. KAIO: Fala baixo, Tadeu, eu estou sentado no meio do nada, numa pedra, com o telefone por satélite no ouvido e um macaco me olhando torto.
-     카이우: 목소리 낮춰, 타데우. 나는 아무것도 없는 외진 곳 바위에 앉아서 위성전화를 귀에 대고 있고, 원숭이 한 마리가 나를 흘겨보고 있어.
+     카이우: 목소리 낮춰요, 타데우. 저는 아무것도 없는 외진 곳 바위에 앉아서 위성전화를 귀에 대고 있고, 원숭이 한 마리가 저를 흘겨보고 있어요.
 
 033. TADEU: Então o macaco tem bom gosto, que cara de espião é essa mesmo. Bom, vamos ao que interessa. Baixei as fotos do ataque que o Exército divulgou pra imprensa.
-     타데우: 그럼 그 원숭이 안목이 좋네, 원래 스파이 얼굴이 그렇잖아. 그럼 본론으로 가자. 군이 언론에 풀었던 공격 사진들을 내려받았어.
+     타데우: 그럼 그 원숭이 안목이 좋네요, 원래 스파이 얼굴이 그렇잖아요. 그럼 본론으로 가죠. 군이 언론에 풀었던 공격 사진들을 내려받았어요.
 
 034. KAIO: E aí? Tem alguma coisa que chama atenção?
-     카이우: 그래서? 눈에 띄는 거 있어?
+     카이우: 그래서요? 눈에 띄는 거 있어요?
 
 035. TADEU: Tem uma coisa arretada. Os dados escondidos dentro de cada foto, os metadados, dizem que as imagens foram feitas à uma e quarenta, e não às duas.
-     타데우: 아주 기막힌 게 있어. 사진마다 숨어 있는 데이터, 그러니까 메타데이터가 한 시 사십 분에 찍었다고 하지, 두 시가 아니고.
+     타데우: 아주 기막힌 게 있어요. 사진마다 숨어 있는 데이터, 그러니까 메타데이터가 한 시 사십 분에 찍었다고 해요, 두 시가 아니고요.
 
 036. KAIO: Caraca. Então a senhora aqui da vila estava certa, o estouro foi antes. E como é que o Exército explica isso nos documentos?
-     카이우: 세상에. 그러니까 여기 마을 어르신이 맞았네, 폭음이 먼저였어. 그럼 군은 서류에서 그걸 어떻게 설명해?
+     카이우: 세상에. 그러니까 여기 마을 어르신이 맞았네요, 폭음이 먼저였어요. 그럼 군은 서류에서 그걸 어떻게 설명해요?
 
 037. TADEU: Não explica. Alguém ajustou a hora da câmera pra bater com o comunicado e esqueceu de mudar o campo do arquivo original. Descuido de quem tem pressa, tá ligado?
-     타데우: 설명 안 해. 누가 카메라 시계를 발표문에 맞게 고쳤는데 원본 파일 항목을 바꾸는 건 잊어버렸어. 서두르는 사람의 실수지, 알지?
+     타데우: 설명 안 해요. 누가 카메라 시계를 발표문에 맞게 고쳤는데 원본 파일 항목을 바꾸는 건 잊어버렸어요. 서두르는 사람의 실수죠, 알죠?
 
 038. KAIO: Isso é bom, mas ainda não é prova de nada. Qualquer advogado diz que o relógio da câmera estava desregulado.
-     카이우: 좋긴 한데 아직 아무것도 입증하진 않아. 변호사라면 누구나 카메라 시계가 틀어져 있었다고 말할 거야.
+     카이우: 좋긴 한데 아직 아무것도 입증하진 않아요. 변호사라면 누구나 카메라 시계가 틀어져 있었다고 말할 거예요.
 
 039. TADEU: Eu sei, por isso não parei por aí. Comparei a sombra do poste na foto com a posição do sol naquele dia, e a sombra mostra fim de tarde, não madrugada.
-     타데우: 알아, 그래서 거기서 멈추지 않았어. 사진 속 전봇대 그림자를 그날 해 위치와 비교했더니, 그림자는 새벽이 아니라 해 질 녘을 보여 줘.
+     타데우: 알아요, 그래서 거기서 멈추지 않았어요. 사진 속 전봇대 그림자를 그날 해 위치와 비교했더니, 그림자는 새벽이 아니라 해 질 녘을 보여 줘요.
 
 040. KAIO: Espera aí, fim de tarde? Então a foto do posto danificado foi tirada em outro dia, ou o ataque aconteceu antes e eles só esperaram pra divulgar.
-     카이우: 잠깐만, 해 질 녘이라고? 그럼 파손된 초소 사진은 다른 날 찍었거나, 공격이 훨씬 먼저 있었는데 발표를 기다렸다는 거네.
+     카이우: 잠깐만요, 해 질 녘이라고요? 그럼 파손된 초소 사진은 다른 날 찍었거나, 공격이 훨씬 먼저 있었는데 발표를 기다렸다는 거네요.
 
 041. TADEU: Ou o posto foi danificado na véspera, com calma, e a cena toda foi montada. Eu ainda não sei qual das duas, mas nenhuma é boa pra quem assinou o comunicado.
-     타데우: 아니면 초소를 전날 여유 있게 부숴 놓고 장면 전체를 연출했거나. 둘 중 뭔지는 아직 모르지만, 어느 쪽이든 발표문에 서명한 사람한테는 좋지 않아.
+     타데우: 아니면 초소를 전날 여유 있게 부숴 놓고 장면 전체를 연출했거나요. 둘 중 뭔지는 아직 모르지만, 어느 쪽이든 발표문에 서명한 사람한테는 좋지 않아요.
 
 042. KAIO: Manda tudo isso pra Helena num pacote cifrado, com a minha anotação dizendo que é indício, não prova. Ela vai querer a diferença bem clara.
-     카이우: 이거 전부 엘레나에게 암호화 묶음으로 보내 줘, 증거가 아니라 정황이라는 내 메모를 붙여서. 그 차이를 분명히 해 두길 원할 거야.
+     카이우: 이거 전부 엘레나에게 암호화 묶음으로 보내 줘요, 증거가 아니라 정황이라는 제 메모를 붙여서요. 그 차이를 분명히 해 두길 원할 거예요.
 
 043. TADEU: Já tá indo. E Kaio, um conselho de amigo: não confia no sinal daí, que a rede é uma peneira. Fala pouco e desliga rápido.
-     타데우: 벌써 보내는 중이야. 그리고 카이우, 친구로서 충고하는데, 거기 신호는 믿지 마, 망이 체나 다름없어. 말은 짧게 하고 빨리 끊어.
+     타데우: 벌써 보내는 중이에요. 그리고 카이우, 친구로서 충고하는데, 거기 신호는 믿지 말아요, 망이 체나 다름없어요. 말은 짧게 하고 빨리 끊어요.
 
 044. KAIO: Anotado. Se o macaco me atacar, você sabe quem é o culpado. Fala com a Helena que eu ligo hoje à noite, por canal seguro.
-     카이우: 알겠어. 원숭이가 날 공격하면 누구 탓인지 알지. 엘레나한테 오늘 밤 보안 채널로 전화한다고 전해 줘.
+     카이우: 알겠어요. 원숭이가 절 공격하면 누구 탓인지 알죠. 엘레나한테 오늘 밤 보안 채널로 전화한다고 전해 줘요.
 
 ### 장면 4 — 강가, 정오 (어머니 네이지가 평소처럼 전화를 건다)
 045. NEIDE: Meu filho, você comeu? Eu liguei e a ligação caiu duas vezes, fiquei aflita, achei que você tinha ido parar no fundo de um rio.
@@ -198,7 +198,7 @@
      카이우: 정말 좋네요, 엄마, 두 분이 각자 방식으로 저를 위해 기도해 주시다니요. 어떤 면에서 그 이중 보호는 방탄조끼보다 낫다고 생각해요.
 
 057. NEIDE: Vai, não bota o nome de colete na minha frente que eu fico nervosa. Come direito, dorme cedo e liga quando puder. Eu te amo, viu, meu filho?
-     네이지: 얘, 내 앞에서 조끼 얘기는 하지 마라 마음이 불안해진다. 잘 먹고 일찍 자고 되면 전화해라. 사랑한다, 알았지, 아들아?
+     네이지: 얘, 내 앞에서 조끼 얘기는 하지 마라, 마음이 불안해진다. 잘 먹고 일찍 자고 되면 전화해라. 사랑한다, 알았지, 아들아?
 
 058. KAIO: Também te amo, mãe. Beijo, e manda um abraço pra Dona Cleuza, mas fala pra ela maneirar na guerra.
      카이우: 저도 사랑해요, 엄마. 뽀뽀 보내요, 클레우자 아주머니께도 안부 전하시고 전쟁 얘기는 좀 자제하시라고 해 주세요.
@@ -237,7 +237,7 @@
 069. BIRA: Entendi. E eu faço o quê, enquanto você faz isso? Fico parado vendo?
      비라: 알겠어요. 그럼 카이우 씨가 하는 동안 저는 뭘 해요? 가만히 보고 있어요?
 
-070. KAIO: Você é meus olhos de fora. Vai uns vinte metros atrás de mim, como se não me conhecesse, e olha quem anda no meu ritmo e quem pára quando eu paro.
+070. KAIO: Você é meus olhos de fora. Vai uns vinte metros atrás de mim, como se não me conhecesse, e olha quem anda no meu ritmo e quem para quando eu paro.
      카이우: 비라는 바깥쪽 내 눈이에요. 나를 모르는 사람처럼 이십 미터쯤 뒤에서 가면서, 내 속도에 맞춰 걷는 사람과 내가 설 때 같이 서는 사람을 봐요.
 
 071. BIRA: Isso é bem mais difícil do que parece. Mas eu quero aprender, porque se alguém está de olho em nós, é na minha vila que isso cai.
@@ -309,7 +309,7 @@
      엘레나: 세 지점이라. 그럼 진짜 감시군요, 그것도 어설픈 프로네요, 잘하는 사람은 두 번 모습을 안 드러내니까. 누가 당신을 주시하는데, 나는 그게 누군지 알고 싶어요.
 
 093. KAIO: Eu desconfio de gente ligada ao general Aragão, porque o comunicado do ataque saiu de um gabinete que responde a ele, e ele já falou na televisão que a fronteira é uma linha vermelha.
-     카이우: 아라가웅 장군 쪽 사람들이 의심됩니다. 공격 발표문이 그분에게 보고하는 사무실에서 나왔고, 그분은 이미 방송에서 국경이 붉은 선이라고 말했으니까요.
+     카이우: 아라가웅 장군 쪽 사람들이 의심됩니다. 공격 발표문이 그분에게 보고하는 사무실에서 나왔고, 그분은 이미 방송에서 국경이 레드라인이라고 말했으니까요.
 
 094. HELENA: Cuidado com acusação sem prova, Kaio. O general Rubens Aragão é duro, fala grosso, mas ele tem apoio de muita gente em Brasília. Se a gente errar o alvo, perde o caso inteiro e a nossa vaga.
      엘레나: 증거 없는 비난은 조심해요, 카이우. 후벵스 아라가웅 장군은 강경하고 목소리가 크지만 브라질리아에 지지자가 많아요. 표적을 잘못 잡으면 사건 전체와 우리 자리를 잃어요.
@@ -324,13 +324,13 @@
      카이우: 아이고, 그건 좋네요. 웃음이 위기보다 오래가길 바랄 뿐이에요. 팀장님, 어려운 부탁을 해야겠어요. 여기서 며칠 더 머물고, 파라과이 쪽에 믿을 만한 사람 한 명이 필요합니다.
 
 098. HELENA: O Don Aníbal Ortiz, é isso? O Tadeu já me adiantou. Ele é útil, mas é um sujeito escorregadio, mistura portunhol com negócio, e eu não ponho a mão no fogo por ele.
-     엘레나: 아니바우 오르티스 씨, 맞죠? 타데우가 미리 말해 줬어요. 쓸모는 있지만 미끈거리는 사람이고, 포르투뇰에 사업을 섞는 인물이라, 나는 그를 보증 못 해요.
+     엘레나: 아니바우 오르치스 씨, 맞죠? 타데우가 미리 말해 줬어요. 쓸모는 있지만 미끈거리는 사람이고, 포르투뇰에 사업을 섞는 인물이라, 나는 그를 보증 못 해요.
 
 099. KAIO: Nem eu, chefe, mas eu ponho a mão no fogo pela informação que ele pode ter, desde que a gente confira cada pedaço antes de usar. Eu vou tratar do jeito certo.
      카이우: 저도 못 해요, 팀장님. 하지만 그가 가진 정보는 보증합니다, 쓰기 전에 조각마다 확인한다는 조건으로요. 제대로 다루겠습니다.
 
 100. HELENA: Então tira o cavalinho da chuva de ficar muito tempo aí. Você tem até o fim da semana, e eu aprovo o contato indireto com o Ortiz, sem encontro direto até eu falar com o Tadeu sobre o canal.
-     엘레나: 그럼 거기 오래 있겠다는 기대는 접으세요. 이번 주말까지이고, 오르티스와의 간접 접촉은 승인하지만 타데우와 채널 얘기를 하기 전까지는 직접 만남은 안 돼요.
+     엘레나: 그럼 거기 오래 있겠다는 기대는 접어요. 이번 주말까지이고, 오르치스와의 간접 접촉은 승인하지만 타데우와 채널 얘기를 하기 전까지는 직접 만남은 안 돼요.
 
 101. KAIO: Entendido. Eu vou dar conta, pode deixar. E antes que a senhora desligue: obrigado por me defender lá em cima, eu sei que não é fácil.
      카이우: 알겠습니다. 해내겠습니다, 맡겨 주세요. 끊으시기 전에, 위에서 저를 변호해 주셔서 감사합니다, 쉽지 않다는 걸 압니다.
@@ -338,7 +338,7 @@
 102. HELENA: Eu não defendo ninguém, Kaio, eu defendo o resultado. Mas quem trabalha direito eu protejo, sim. Agora desliga e come alguma coisa, que a voz está de quem não almoçou.
      엘레나: 나는 누구를 변호하는 게 아니라 결과를 변호해요, 카이우. 그래도 일 제대로 하는 사람은 지켜요, 그건 맞아요. 이제 끊고 뭐라도 먹어요, 점심 안 먹은 사람 목소리예요.
 
-### 장면 8 — 타피라이, 밤 (이라세마가 붉은 선의 오래된 의미를 이야기한다)
+### 장면 8 — 타피라이, 밤 (이라세마가 레드라인의 오래된 의미를 이야기한다)
 103. IRACEMA: Voltaram cedo, e com cara de quem viu bicho. Senta, Bira, e conta pra sua avó o que aconteceu, sem enfeitar.
      이라세마: 일찍 돌아왔구나, 뭘 본 사람 얼굴로. 앉거라, 비라, 그리고 할미에게 있었던 일을 꾸미지 말고 말해 보렴.
 
@@ -358,10 +358,10 @@
      비라: 사실은 공책들과 녹음 테이프, 손으로 그린 지도 몇 장인데, 우리끼리만 아는 곳에 보관해 두고 있어요. 외부 사람이 그걸 원할 거라곤 생각도 못 했어요.
 
 109. KAIO: Eu não vou pedir pra ver nada agora, e prometo que nada sai daqui sem a permissão da senhora. Mas eu preciso entender uma coisa: por que o general chama a fronteira de linha vermelha?
-     카이우: 지금 뭘 보여 달라고 하진 않겠습니다, 어르신 허락 없이 여기서 나가는 건 없다고 약속합니다. 다만 하나는 알아야겠습니다. 장군은 왜 국경을 붉은 선이라고 부르나요?
+     카이우: 지금 뭘 보여 달라고 하진 않겠습니다, 어르신 허락 없이 여기서 나가는 건 없다고 약속합니다. 다만 하나는 알아야겠습니다. 장군은 왜 국경을 레드라인이라고 부르나요?
 
 110. IRACEMA: Porque ele aprendeu o nome num livro de guerra. A nossa linha vermelha é outra: é o risco de urucum que o meu avô pintou nos troncos, de árvore em árvore, marcando até onde a nossa gente caminha e planta.
-     이라세마: 전쟁 책에서 그 이름을 배웠으니까요. 우리의 붉은 선은 달라요, 우리 할아버지가 나무줄기마다 우쿠룸으로 그은 줄이에요, 우리 사람들이 어디까지 걷고 심는지 표시한 거죠.
+     이라세마: 전쟁 책에서 그 이름을 배웠으니까요. 우리의 레드라인은 달라요, 우리 할아버지가 나무줄기마다 우루쿰으로 그은 줄이에요, 우리 사람들이 어디까지 걷고 심는지 표시한 거죠.
 
 111. KAIO: Então a linha de vocês é mais velha que a do Exército, e tem um sentido de cuidado, não de ameaça.
      카이우: 그럼 어르신들의 선은 군의 선보다 오래됐고, 위협이 아니라 돌봄의 뜻을 가졌군요.
@@ -380,25 +380,25 @@
 
 ### 장면 9 — 타피라이 선착장, 아침 (아니바우의 메시지가 도착하고 비라가 동행을 선언한다)
 116. TADEU: Kaio, acorda, que tem notícia. O Don Aníbal Ortiz mandou um recado pelo canal que a gente combinou, e está bem nervoso. Eu vou ler do jeito que veio, com o portunhol dele e tudo.
-     타데우: 카이우, 일어나, 소식이 있어. 아니바우 오르티스가 우리가 정한 채널로 메시지를 보냈는데 아주 초조해 보여. 그 사람 포르투뇰 그대로 읽어 줄게.
+     타데우: 카이우, 일어나요, 소식이 있어요. 아니바우 오르치스가 우리가 정한 채널로 메시지를 보냈는데 아주 초조해 보여요. 그 사람 포르투뇰 그대로 읽어 줄게요.
 
 117. KAIO: Lê aí, e vai devagar. Se ele estiver nervoso, é porque tem alguma coisa pesada na mão.
-     카이우: 읽어 줘, 천천히. 그 사람이 초조하다면 손에 뭔가 무거운 걸 쥐고 있어서야.
+     카이우: 읽어 줘요, 천천히요. 그 사람이 초조하다면 손에 뭔가 무거운 걸 쥐고 있어서일 거예요.
 
 118. TADEU: [em portunhol] "Amigo Kaio, tengo la lista de quién pagó el transporte del material para o 'ataque'. Pero hay gente de uniforme preguntando por mim, y no quero hablar por teléfono. Vem a Ciudad del Este, en dos días."
-     타데우: [포르투뇰] "친구 카이우, '공격'에 쓰인 물자 운송비를 낸 사람들의 명단이 있어요. 그런데 군복 입은 사람들이 저를 찾고 다니고 전화로는 말하기 싫습니다. 이틀 뒤 시우다드 델 에스테로 오세요."
+     타데우: [포르투뇰] "친구 카이우, '공격'에 쓰인 물자 운송비를 낸 사람들의 명단이 있어요. 그런데 군복 입은 사람들이 저를 찾고 다니고 전화로는 말하기 싫습니다. 이틀 뒤 시우다드 델 에스테 오세요."
 
 119. KAIO: Uma lista de quem pagou o transporte. Se for verdadeira, vale mais do que qualquer foto. E se for isca, é a isca mais bem montada que eu já vi.
-     카이우: 운송비를 낸 사람들 명단이라. 진짜라면 어떤 사진보다 값어치가 있어. 미끼라면 내가 본 중 가장 정교하게 만든 미끼고.
+     카이우: 운송비를 낸 사람들 명단이라. 진짜라면 어떤 사진보다 값어치가 있어요. 미끼라면 제가 본 중 가장 정교하게 만든 미끼고요.
 
 120. TADEU: Eu fico com o pé atrás também, visse? Ele pediu pra você ir sozinho e disse "dos días", que é curto demais pra gente montar uma operação decente. Tem cheiro de pressa.
-     타데우: 나도 의심스러워, 알지? 혼자 오라고 했고 "이틀"이라니까, 제대로 된 작전을 짜기엔 너무 짧아. 서두르는 냄새가 나.
+     타데우: 저도 의심스러워요, 알죠? 혼자 오라고 했고 "이틀"이라니까, 제대로 된 작전을 짜기엔 너무 짧아요. 서두르는 냄새가 나요.
 
 121. KAIO: Concordo. Mas a Helena aprovou contato indireto, então a gente responde que eu vou, mas só se ele aceitar um intermediário. Eu não entro numa sala sozinho com ele sem alguém de fora conferindo.
-     카이우: 동감이야. 하지만 엘레나가 간접 접촉은 승인했으니, 중개인을 받아들일 때만 간다고 답하자. 바깥에서 확인해 줄 사람 없이 그와 단둘이 방에 들어가진 않아.
+     카이우: 동감이에요. 하지만 엘레나가 간접 접촉은 승인했으니, 중개인을 받아들일 때만 간다고 답하죠. 바깥에서 확인해 줄 사람 없이 그와 단둘이 방에 들어가진 않아요.
 
 122. TADEU: Combinado. Eu preparo a mensagem e a resposta cifrada, e você pensa em quem pode servir de ponte do lado de lá. Bora trabalhar, que o tempo anda curto.
-     타데우: 알았어. 메시지랑 암호 답신은 내가 준비할 테니, 넌 저쪽에서 다리 역할 할 사람을 생각해 둬. 일하자, 시간이 촉박해.
+     타데우: 알겠어요. 메시지랑 암호 답신은 제가 준비할 테니, 카이우는 저쪽에서 다리 역할 할 사람을 생각해 둬요. 일하죠, 시간이 촉박해요.
 
 123. BIRA: Eu escutei, desculpa, estava aqui no fundo do barco. Eu quero ir com você pro Paraguai, Kaio. Não como estudante, como alguém da vila que viu o mesmo que você viu.
      비라: 들었어요, 죄송해요, 배 뒤쪽에 있었거든요. 파라과이에 같이 가고 싶어요, 카이우 씨. 학생으로서가 아니라 카이우 씨가 본 것을 같이 본 마을 사람으로서요.
@@ -410,7 +410,7 @@
      비라: 그럼 밤새 생각한 걸 말할게요. 돈 낸 사람 명단에 이름이 있다면, 그 사람들이 우리 땅을 지나간 적이 있는지 누군가 말해 줘야 해요. 그걸 아는 사람은 저뿐이에요.
 
 126. KAIO: Isso é um argumento forte, e eu detesto quando alguém me ganha na lógica antes do café. Vou falar com a Dona Iracema e com a Helena, e a decisão vai ser dos três, não só minha.
-     카이우: 강력한 논거네요, 커피 마시기도 전에 누가 논리로 이기면 정말 싫은데요. 이라세마 어르신과 엘레나에게 얘기할게요, 결정은 제 혼자가 아니라 셋이 하는 거예요.
+     카이우: 강력한 논거네요, 커피 마시기도 전에 누가 논리로 이기면 정말 싫은데요. 이라세마 어르신과 엘레나에게 얘기할게요, 결정은 저 혼자가 아니라 셋이 하는 거예요.
 
 127. BIRA: Combinado. E, Kaio, mais uma coisa. Antes de a gente partir, a minha avó quer te mostrar o lugar onde ela guarda os cadernos. Ela disse que, se a gente vai pra tão longe, você precisa saber o que está protegendo.
      비라: 그러죠. 그리고 카이우 씨, 하나 더요. 떠나기 전에 할머니가 공책들을 보관하는 곳을 보여 주고 싶어 하세요. 그렇게 멀리 가려면 무엇을 지키는지 알아야 한다고 하셨어요.
@@ -421,7 +421,7 @@
 129. BIRA: Ela nunca falou isso, mas ela sempre disse uma frase: "o que a gente escreve, o rio guarda, e um dia o rio devolve". Eu achava que era só poesia, e agora acho que era aviso.
      비라: 그렇게 말씀하신 적은 없지만 늘 하던 문장이 있어요. "우리가 쓰면 강이 보관하고, 언젠가 강이 돌려준다." 그냥 시라고 생각했는데 이제 경고였다는 생각이 들어요.
 
-130. KAIO: Eu acho que era os dois, e eu estou começando a achar que o caso inteiro vai caber numa folha de caderno. Bora, que tem rio pra subir e nome pra descobrir.
+130. KAIO: Eu acho que eram os dois, e eu estou começando a achar que o caso inteiro vai caber numa folha de caderno. Bora, que tem rio pra subir e nome pra descobrir.
      카이우: 둘 다였을 거예요, 그리고 이 사건 전체가 공책 한 장에 담길 것 같다는 생각이 들기 시작했어요. 가요, 올라갈 강이 있고 찾아낼 이름이 있으니까요.
 
 131. IRACEMA: Eu ouvi vocês falando baixo, e vou dizer em voz alta o que eu penso, pra ninguém dizer depois que não foi dito. O Bira vai, mas volta. E você, Kaio, é o responsável por isso.
@@ -434,14 +434,14 @@
      이라세마: 그럼 된 거예요. 이제 가거라, 해 지기 전에 다시 여기서 보고 싶구나, 이 모든 것보다 더 오래된 걸 하나 더 보여 줄 게 있으니까.
 
 134. KAIO: Estaremos aqui, eu garanto. Tadeu, ainda tá na linha? Manda a resposta pro Ortiz: Kaio vai a Ciudad del Este, com condições. E diz pra Helena que a gente precisa conversar sobre o general, e é pra já.
-     카이우: 여기 있겠습니다, 보장합니다. 타데우, 아직 통화 중이야? 오르티스에게 답을 보내, 카이우가 조건부로 시우다드 델 에스테에 간다고. 그리고 엘레나에게 장군에 대해 얘기해야 한다고 전해, 지금 당장.
+     카이우: 여기 있겠습니다, 보장합니다. 타데우, 아직 통화 중이에요? 오르치스에게 답을 보내요, 카이우가 조건부로 시우다드 델 에스테에 간다고요. 그리고 엘레나에게 장군에 대해 얘기해야 한다고 전해 줘요, 지금 당장요.
 
 135. TADEU: É pra já, chefe. Mensagem cifrada na fila de saída, e eu ligo pra Helena em cinco minutos. Só não esquece de levar repelente, que mosquito do Paraguai também morde espião.
-     타데우: 지금 당장 하죠, 대장. 암호 메시지는 발송 대기열에 있고 오 분 뒤에 엘레나에게 전화할게. 모기약 챙기는 거 잊지 마, 파라과이 모기도 스파이를 문다고.
+     타데우: 지금 당장 하죠, 대장. 암호 메시지는 발송 대기열에 있고 오 분 뒤에 엘레나에게 전화할게요. 모기약 챙기는 거 잊지 마요, 파라과이 모기도 스파이를 문다니까요.
 
 136. KAIO: Anotado, e um caderno novo também, que eu aprendi hoje que caderno é arma séria. A próxima parada é a ponte, Tadeu, e não vai ser tão tranquila quanto um peixe assado.
-     카이우: 적어 둘게, 새 공책도 챙기고, 오늘 공책이 진지한 무기라는 걸 배웠으니까. 다음 정차지는 다리야, 타데우, 구운 생선처럼 평온하진 않을 거야.
+     카이우: 적어 둘게요, 새 공책도 챙기고요, 오늘 공책이 진지한 무기라는 걸 배웠으니까요. 다음 정차지는 다리예요, 타데우, 구운 생선처럼 평온하진 않을 거예요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 사진 메타데이터(1시 40분)와 그림자 방향이 공식 발표(새벽 2시)와 불일치. 이라세마가 들은 시각(1시)과 모터 충돌 소리(강을 모르는 외부인). 마을의 공책·녹음테이프·손그림 지도(공동체 기록)와 우쿠룸 붉은 선의 원래 의미. 폭음 날 밤 마을 배가 아닌 배의 통행 기록이 적힌 공책 한 장을 카이우가 받음. 타바팅가 뱃사공과 모자 쓴 남자·노란 조끼 여자의 감시.
-- 다음 화로 이어지는 끈: 아니바우 오르티스의 메시지(운송비 지불자 명단), 이틀 뒤 시우다드 델 에스테, 중개인 조건, 비라 동행 결정.
+- 복선: 사진 메타데이터(1시 40분)와 그림자 방향이 공식 발표(새벽 2시)와 불일치. 이라세마가 들은 시각(1시)과 모터 충돌 소리(강을 모르는 외부인). 마을의 공책·녹음테이프·손그림 지도(공동체 기록)와 우루쿰 레드라인의 원래 의미. 폭음 날 밤 마을 배가 아닌 배의 통행 기록이 적힌 공책 한 장을 카이우가 받음. 타바팅가 뱃사공과 모자 쓴 남자·노란 조끼 여자의 감시.
+- 다음 화로 이어지는 끈: 아니바우 오르치스의 메시지(운송비 지불자 명단), 이틀 뒤 시우다드 델 에스테, 중개인 조건, 비라 동행 결정.

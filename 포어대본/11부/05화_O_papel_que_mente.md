@@ -55,7 +55,7 @@
      클라라: 있어도 돼요. 이 방엔 규칙이 셋 있어요. 시료 근처에서 커피 금지, 예고 없는 강한 조명 금지, 제가 돋보기를 든 동안 질문 금지.
 
 010. TADEU: Três regras e eu já quebrei duas só de chegar com café na mão. Deixa eu botar isso na mesa lá fora, senão a doutora me expulsa antes da primeira lupa.
-     타데우: 규칙이 셋인데 커피 들고 온 걸로 벌써 둘을 어겼네요. 박사님이 첫 돋보기도 들기 전에 쫓아내기 전에 밖에 놓고 올게요.
+     타데우: 규칙이 셋인데 커피 들고 온 걸로 벌써 둘을 어겼네요. 박사님이 첫 돋보기를 들기도 전에 저를 쫓아내시기 전에 밖에 놓고 올게요.
 
 011. CLARA: Obrigada. Vou começar pelas páginas simples: ver o papel, ver a tinta, ver a impressão, e só no fim o carimbo e a assinatura. O diabo mora nos detalhes, e eu gosto de começar pelos mais bobos.
      클라라: 고마워요. 단순한 페이지부터 시작합니다. 종이, 잉크, 인쇄를 보고 마지막에 도장과 서명을 보죠. 악마는 디테일에 있고, 전 가장 하찮은 것부터 시작하길 좋아해요.
@@ -131,7 +131,7 @@
      클라라: 저는 심리학자는 아니지만 볼 줄은 압니다. 매일 서명하는 사람은 리듬이 있는데 이 서명은 글자 가운데 멈춤이 있어요. 모델을 확인하느라 펜이 멈출 때 생기는 거죠.
 
 034. KAIO: Então eu entendi certo: alguém olhou uma assinatura verdadeira e desenhou uma cópia lentamente. Mas por que logo a página onze, no meio do contrato?
-     카이우: 그럼 제가 맞게 이해했네요. 누군가 진짜 서명을 보고 천천히 복사해 그렸다는 거죠. 그런데 왜 하필 계약서 중간의 11쪽입니까?
+     카이우: 그럼 제가 맞게 이해했네요. 누군가 진짜 서명을 보고 천천히 베껴 그렸다는 거죠. 그런데 왜 하필 계약서 중간의 11쪽입니까?
 
 035. CLARA: Porque é a página das garantias, a que dá poder ao contrato inteiro. Quem falsifica uma página pequena arrisca pouco, mas quem falsifica a das garantias sabe exatamente onde o contrato se sustenta.
      클라라: 보증 조항 쪽이라서요, 계약 전체에 힘을 주는 쪽이죠. 작은 쪽을 위조하면 위험이 적지만 보증 쪽을 위조하는 사람은 계약이 어디서 버티는지 정확히 아는 겁니다.
@@ -174,7 +174,7 @@
 047. TADEU: Olha a doutora entrando na briga! Kaio, tu perdeu a maioria. Aliás, ouvi uma piada no elevador, e eu preciso contar antes que eu esqueça: sabe por que o político atravessou a rua?
      타데우: 박사님이 싸움에 끼어드네요! 카이우, 당신 다수결에서 졌어요. 그건 그렇고 엘리베이터에서 농담 하나 들었는데 잊기 전에 해야 해요. 정치인이 왜 길을 건넜게요?
 
-048. KAIO: Pra chegar do outro lado? Isso é muito velha, Tadeu, até a minha mãe já ouviu essa, e ela ouve piada com a mesma atenção com que ouve notícia de futebol.
+048. KAIO: Pra chegar do outro lado? Essa é muito velha, Tadeu, até a minha mãe já ouviu essa, e ela ouve piada com a mesma atenção com que ouve notícia de futebol.
      카이우: 반대편에 가려고? 너무 오래된 건데, 타데우. 우리 엄마도 들어 봤어요. 엄마는 축구 뉴스 듣듯이 농담을 들으시거든요.
 
 049. TADEU: Não, a minha versão é nova: o político atravessou a rua porque alguém prometeu que do outro lado tinha uma ponte, mas quando chegou lá, a ponte era só a promessa de construir a ponte.
@@ -190,7 +190,7 @@
      타데우: 멋져요, 그래도 농담 청문회에 소환되기 전에 주제를 바꿔요. 클라라 박사님, 축구 좋아하세요? 카이우가 오후 내내 아줄랑 얘기를 할 테니까요.
 
 053. CLARA: Eu torço pro time da minha cidade, em Goiânia, e já sofri bastante na vida. Mas respeito quem sofre por um time com a dignidade de quem sabe que vai chorar no fim do campeonato.
-     클라라: 저는 고이아니아의 고향 팀을 응원하고 인생에서 이미 충분히 고생했어요. 그래도 선수권 끝에 울 걸 알면서 품위 있게 고통받는 팬은 존중합니다.
+     클라라: 저는 고이아니아의 고향 팀을 응원하고 인생에서 이미 충분히 고생했어요. 그래도 리그 끝에 울 걸 알면서 품위 있게 고통받는 팬은 존중합니다.
 
 054. KAIO: Isso! A doutora entendeu o espírito! O Azulão é a prova de que a fé move montanhas, só que as montanhas continuam no mesmo lugar e a gente continua na série B.
      카이우: 그거예요! 박사님이 정신을 이해하셨네요! 아줄랑은 믿음이 산을 옮긴다는 증거인데, 산은 그 자리에 있고 우리는 2부 리그에 그대로 있죠.
@@ -209,8 +209,8 @@
 058. CLARA: Doutora Marlene, boa tarde. Eu vou resumir o que encontramos em cinco pontos e depois respondo suas perguntas, mas só depois, porque eu odeio ser interrompida no meio do raciocínio.
      클라라: 마를레니 검사님, 안녕하세요. 발견한 걸 다섯 가지로 요약하고 질문엔 그 뒤에 답하겠습니다. 추론 도중 끊기는 걸 아주 싫어해서요.
 
-059. MARLENE: Concordo plenamente, doutora Clara, eu sou do mesmo time dos que não gostam de aparte. Pode falar, e eu tomo nota com a caneta que eu uso pra assinar sentenças.
-     마를레니: 전적으로 동의해요, 클라라 박사님, 저도 말 끊는 걸 싫어하는 쪽이에요. 말씀하세요, 판결문에 서명하는 만년필로 필기하겠습니다.
+059. MARLENE: Concordo plenamente, doutora Clara, eu sou do mesmo time dos que não gostam de aparte. Pode falar, e eu tomo nota com a caneta que eu uso pra assinar denúncias.
+     마를레니: 전적으로 동의해요, 클라라 박사님, 저도 말 끊는 걸 싫어하는 쪽이에요. 말씀하세요, 공소장에 서명하는 만년필로 필기하겠습니다.
 
 060. CLARA: Primeiro, o contrato mistura papéis de duas fábricas e duas impressoras diferentes. Segundo, a fonte do rodapé não existia na data declarada. Terceiro, a página onze foi assinada devagar, por alguém que copiava um modelo.
      클라라: 첫째, 계약서는 두 공장 종이와 두 프린터가 섞여 있습니다. 둘째, 하단 서체는 명시된 날짜에 존재하지 않았습니다. 셋째, 11쪽은 모델을 베끼는 사람이 천천히 서명했습니다.
@@ -221,7 +221,7 @@
 062. MARLENE: Então, no fim das contas, a senhora está me dizendo que este contrato de afretamento é falso, e que alguém tentou dar gato por lebre a um tribunal inteiro.
      마를레니: 그러니 결국 이 용선 계약서가 가짜이고 누군가 법원 전체를 속이려 했다는 말씀이죠.
 
-063. CLARA: Eu estou dizendo que as páginas sete a doze foram produzidas depois, por uma pessoa com acesso a um modelo de assinatura e a uma réplica do selo. Se isso é falso ou fraude depende do que a senhora provar.
+063. CLARA: Eu estou dizendo que as páginas sete a doze foram produzidas depois, por uma pessoa com acesso a um modelo de assinatura e a uma réplica do selo. Se isso é falsificação ou fraude depende do que a senhora provar.
      클라라: 7~12쪽이 서명 모델과 인장 복제품에 접근 가능한 사람에 의해 나중에 제작됐다고 말하는 겁니다. 그게 위조인지 사기인지는 검사님이 증명할 내용에 달렸어요.
 
 064. MARLENE: Entendi a distinção, e agradeço o cuidado. Posso incluir no meu pedido de busca a requisição do livro de registro do cartório e o interrogatório do tabelião?
@@ -239,7 +239,7 @@
 068. TADEU: E se mesmo assim o tabelião estiver ligado a eles? Doutora, desculpe a pergunta, mas se a gente bate na porta dele e ele já está avisado, a gente fica a ver navios.
      타데우: 그래도 공증인이 그들과 연결돼 있으면요? 박사님, 질문을 용서하세요, 그런데 문을 두드렸을 때 그가 이미 통보받았다면 허탕만 치게 되잖아요.
 
-069. MARLENE: É possível, e por isso eu vou fazer as duas coisas em simultâneo: a busca no cartório e o pedido de vigilância sobre ele, como uma rede de dois lados. Quem fugir pra um, cai no outro.
+069. MARLENE: É possível, e por isso eu vou fazer as duas coisas ao mesmo tempo: a busca no cartório e o pedido de vigilância sobre ele, como uma rede de dois lados. Quem fugir pra um, cai no outro.
      마를레니: 가능하죠, 그래서 둘을 동시에 하겠습니다. 공증소 수색과 그에 대한 감시 요청, 양면 그물처럼요. 한쪽으로 도망치면 다른 쪽에 걸립니다.
 
 070. CLARA: Eu preparo o laudo formal em quarenta e oito horas, com fotografias, ampliações e a cadeia de custódia de cada arquivo. A senhora pode usar em audiência sem receio.
@@ -398,8 +398,8 @@
 119. TADEU: Oxente, tu acabou de me colocar na lista de suspeitos? Eu tô magoado, e eu ainda trouxe tapioca pra dividir contigo, que eu tinha escondido na gaveta.
      타데우: 아니, 지금 날 용의자 목록에 넣은 거예요? 상처받았어요, 서랍에 숨겨 둔 타피오카도 같이 먹자고 가져왔는데.
 
-120. KAIO: Eu estou te colocando na lista de pessoas que merecem dar o braço a torcer quando eu pedir desculpa. Me desculpa, e me passa a tapioca, que eu estou com uma fome de leão.
-     카이우: 당신을 내가 사과할 때 기꺼이 받아 주실 사람 목록에 넣은 거예요. 미안해요, 그리고 타피오카 줘요, 사자처럼 배고파요.
+120. KAIO: Eu estou te colocando na lista de pessoas que merecem as minhas desculpas. Me desculpa, e me passa a tapioca, que eu estou com uma fome de leão.
+     카이우: 당신을 내 사과를 받을 자격이 있는 사람 목록에 넣은 거예요. 미안해요, 그리고 타피오카 줘요, 사자처럼 배고파요.
 
 ### 장면 9 — 브라질리아, 엘레나의 사무실, 오전 (제네바 작전의 승인, 2막으로 가는 문턱)
 

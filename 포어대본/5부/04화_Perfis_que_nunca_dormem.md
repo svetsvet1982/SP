@@ -4,7 +4,7 @@
 > - 무대: 브라질리아(ABIN 분석실·보안실, 카이우의 집 식탁, 공항 탑승구) · 시점/날짜: 1차 투표 7주 전, 월요일~화요일
 > - 등장인물: KAIO, HELENA, TADEU, DONA NEIDE(전화), ROSANA MEIRELES, LUÍZA, ÍCARO
 > - 난이도: B1+ · 첩보 기술: 통신 보안(comunicação segura) — 개인 기기와 업무 기기 분리, 일회용 대화방, 평범한 암호 단어, 장소와 시간을 다른 채널로 나눠 보내기 · 일상 대화 장면: 장면 3(어머니와 전화: 종교·축구·가짜 음성 메시지), 장면 4(동료와 커피: 지역 놀림·축구), 장면 7(가족 저녁: 정치 농담·축구)
-> - 말투·방언 포인트: 엘레나는 미나스 말투("uai"), 타데우는 페르남부쿠 말투("oxente", "visse?", "arretado"), 카이우는 카리오카("pô", "tá ligado"), 로자나는 상파울루 도시 말투(표준에 가까움)
+> - 말투·방언 포인트: 엘레나는 미나스 말투("uai"), 타데우는 페르남부쿠 말투("oxente", "visse?", "arretado"), 카이우는 카리오카("pô", "tá ligado"), 호자나는 상파울루 도시 말투(표준에 가까움)
 
 ## 핵심 표현
 - **deixar rastro** — 흔적을 남기다 (돈·접속 기록 등에 쓴다)
@@ -30,10 +30,10 @@
      엘레나: 좋은 아침입니다, 여러분. 무엇보다 먼저 우리가 아는 것을 정리합시다. 지난주 회의가 끝났을 때는 답보다 질문이 더 많았으니까요.
 
 002. KAIO: Bom dia, Helena. Resumindo, há uma onda de áudios e vídeos falsos contra o candidato Heitor Azevedo, e nenhum deles nasce no lugar onde parece nascer.
-     카이우: 좋은 아침입니다, 엘레나. 요약하면, 하이토르 아제베두 후보를 겨냥한 가짜 음성과 영상이 물결처럼 퍼지고 있고, 그중 어느 것도 출처처럼 보이는 곳에서 나오지 않았습니다.
+     카이우: 좋은 아침입니다, 엘레나. 요약하면, 에이토르 아제베두 후보를 겨냥한 가짜 음성과 영상이 물결처럼 퍼지고 있고, 그중 어느 것도 출처처럼 보이는 곳에서 나오지 않았습니다.
 
 003. HELENA: Correto. E o prazo é curto, uai. Faltam sete semanas para o primeiro turno, e cada dia sem resposta é um dia a favor de quem fabrica essas mentiras.
-     엘레나: 맞아요. 그리고 시간이 촉박해요, 우아이. 1차 투표까지 일곱 주 남았고, 대응 없이 보내는 하루하루는 이 거짓말을 만드는 쪽에 유리한 하루예요.
+     엘레나: 맞아요. 그리고 시간이 촉박해요. 1차 투표까지 일곱 주 남았고, 대응 없이 보내는 하루하루는 이 거짓말을 만드는 쪽에 유리한 하루예요.
 
 004. TADEU: Eu passei o fim de semana inteiro dentro dos dados, visse? Dormi duas horas por noite, tomei café demais e descobri uma coisa que vocês vão achar arretada.
      타데우: 저는 주말 내내 데이터 속에 파묻혀 있었어요, 아시죠? 밤마다 두 시간밖에 못 자고 커피를 너무 마셨는데, 여러분이 아주 대단하다고 느낄 걸 하나 찾아냈어요.
@@ -66,7 +66,7 @@
      엘레나: 즉, 근무 체계를 갖춘 작전이 있다는 거죠. 누군가 월급을 주거나, 최소한 실적 보고를 요구하고 있어요. 문제의 크기가 달라집니다.
 
 014. KAIO: Muda mesmo. Rede com expediente tem chefe, tem planilha e tem dinheiro correndo em algum lugar. E dinheiro deixa rastro, ao contrário de áudio.
-     카이우: 정말 달라지죠. 근무 체계가 있는 조직망에는 우두머리와 엑셀 표가 있고, 어딘가에 돈이 흐르고 있어요. 그리고 돈은 음성 파일과 달리 흔적을 남기죠.
+     카이우: 정말 달라지죠. 근무 체계가 있는 조직망에는 우두머리와 스프레드시트가 있고, 어딘가에 돈이 흐르고 있어요. 그리고 돈은 음성 파일과 달리 흔적을 남기죠.
 
 015. HELENA: Guardem essa frase. Mas hoje a prioridade é proteger o que descobrirmos, porque quem tem expediente também pode ter alguém vigiando a nossa conversa.
      엘레나: 그 문장 기억해 두세요. 하지만 오늘의 우선순위는 우리가 알아낸 것을 지키는 일이에요. 근무 체계가 있는 쪽은 우리 대화를 지켜보는 사람도 둘 수 있으니까요.
@@ -106,7 +106,7 @@
      타데우: 맞아, 친구. 하지만 예약 게시는 수고가 들어. 게으른 운영자는 대부분 실시간으로 올리고, 실시간 게시는 쓰는 사람의 일과를 드러내 버리거든.
 
 027. HELENA: E o áudio em si? O laboratório já terminou a perícia da voz do suposto Heitor?
-     엘레나: 그럼 음성 파일 자체는요? 연구실에서 '하이토르'라는 목소리의 감정을 끝냈나요?
+     엘레나: 그럼 음성 파일 자체는요? 연구실에서 '에이토르'라고 주장되는 목소리의 감정을 끝냈나요?
 
 028. TADEU: Terminou agora de manhã. A voz é sintética, mas bem-feita. Tem um ruído de fundo repetido a cada quatro segundos, como se alguém tivesse colado o mesmo pedaço de sala vazia.
      타데우: 오늘 아침에 끝났어요. 목소리는 합성인데 잘 만들었어요. 사 초마다 같은 배경 소음이 반복되는데, 누군가 빈 방의 같은 조각을 붙여 넣은 것처럼요.
@@ -131,7 +131,7 @@
      카이우: 알았어요, 엄마한테 들켰네요. 이따가 먹을게요, 약속해요. 그런데 얘기해 주세요, 일요일 미사는 어땠어요? 제랄도 신부님은 무슨 말씀을 하셨어요?
 
 035. NEIDE: Ele falou sobre perdoar quem fala mal da gente. Foi bonito, mas aí a Dona Zuleide, do grupo da igreja, me mandou um áudio dizendo que aquele candidato, o Heitor, fez um acordo com gente perigosa.
-     네이지: 우리를 험담하는 사람을 용서하라는 말씀이었어. 아름다웠지, 그런데 성당 모임의 줄레이지 부인이 나한테 음성 메시지를 보냈지 뭐니. 그 후보 하이토르가 위험한 사람들과 거래를 했다는 거야.
+     네이지: 우리를 험담하는 사람을 용서하라는 말씀이었어. 아름다웠지, 그런데 성당 모임의 줄레이지 부인이 나한테 음성 메시지를 보냈지 뭐니. 그 후보 에이토르가 위험한 사람들과 거래를 했다는 거야.
 
 036. KAIO: Mãe, a senhora ouviu esse áudio inteiro? E a senhora repassou para alguém?
      카이우: 엄마, 그 음성 메시지를 끝까지 들으셨어요? 그리고 누구한테 전달하셨어요?
@@ -158,14 +158,14 @@
      네이지: 말하는 게 네 아버지랑 똑같구나. 도둑은 훔친 사람이지 도둑맞은 사람이 아니라고 하셨지. 그런데 치주카 아틀레치쿠는 어땠니? 토요일 경기 봤어?
 
 044. KAIO: Vi pela televisão, e quase tive um treco. O Azulão perdeu um gol feito no último minuto, o centroavante chutou tão por cima que a bola devia estar em órbita.
-     카이우: 텔레비전으로 봤는데 가슴이 철렁했어요. 아줄랑이 마지막 분에 다 된 골을 놓쳤어요, 공격수가 얼마나 높이 찼는지 공이 궤도에 올랐을 거예요.
+     카이우: 텔레비전으로 봤는데 가슴이 철렁했어요. 아줄랑이 마지막 순간에 다 된 골을 놓쳤어요, 공격수가 얼마나 높이 찼는지 공이 궤도에 올랐을 거예요.
 
 045. NEIDE: Aquele rapaz só serve para a foto do álbum! Mas eu vou rezar pelo time, porque rezar não custa nada. Agora vai almoçar, meu filho, e come direitinho, ouviu?
      네이지: 그 녀석은 앨범 사진용으로나 쓸모 있지! 하지만 팀을 위해 기도할게, 기도는 돈이 안 드니까. 이제 가서 점심 먹어라, 아들, 제대로 먹고, 알겠지?
 
 ### 장면 4 — 청사 구내 카페, 같은 날 오후 1시 (타데우와 커피·빵: 지역 놀림과 축구)
 046. TADEU: Chegou o homem do Rio! Eu já pedi o seu pão de queijo, porque sei que carioca acha que mineiro não sabe fazer, mas esse aqui é de verdade.
-     타데우: 리우 사나이 납시었네! 자네 치즈빵은 벌써 시켜 놨어. 리우 사람들은 미나스 사람이 치즈빵을 못 만든다고 생각하지만, 이건 진짜야.
+     타데우: 리우 사나이 납시었네! 네 치즈빵은 벌써 시켜 놨어. 리우 사람들은 미나스 사람이 치즈빵을 못 만든다고 생각하지만, 이건 진짜야.
 
 047. KAIO: Olha, eu respeito pão de queijo, mas respeito mais quando ele vem com um café coado na hora. Esse café de máquina tem gosto de caneta velha.
      카이우: 난 치즈빵을 존중하지만, 막 내린 필터 커피랑 같이 나올 때 더 존중해. 이 자판기 커피는 오래된 볼펜 맛이 나.
@@ -180,13 +180,13 @@
      타데우: 바로 그게 날 무섭게 해. 내 카루아루 이모랑 네 어머니가 걸려들었다면 나라 전체는 어떻겠어. 이 사기는 머리를 공격하는 게 아니라 신뢰를 공격해.
 
 051. KAIO: E a confiança vem do jeito de falar. Áudio de zap de parente tem cara de verdade, porque é bagunçado, tem tosse, tem cachorro latindo ao fundo.
-     카이우: 신뢰는 말하는 방식에서 나오지. 친척이 보낸 잡잡 음성은 진짜처럼 느껴져, 어수선하고 기침 소리도 있고 뒤에서 개가 짖으니까.
+     카이우: 신뢰는 말하는 방식에서 나오지. 친척이 메신저로 보낸 음성은 진짜처럼 느껴져, 어수선하고 기침 소리도 있고 뒤에서 개가 짖으니까.
 
 052. TADEU: Por isso a perícia achou o ruído repetido. O falsário colocou barulho de propósito, só que colocou do mesmo jeito toda hora, como quem tempera tudo com o mesmo sal.
      타데우: 그래서 감정 결과에 반복 소음이 나온 거야. 위조범이 일부러 소음을 넣었는데, 매번 똑같이 넣었어. 모든 음식에 같은 소금만 치는 사람처럼.
 
 053. KAIO: E lá no Recife, o que o povo está dizendo da eleição? Tem alguém importante da sua terra entrando nessa história?
-     카이우: 헤시피에서는 사람들이 선거에 대해 뭐라고 해? 자네 고향의 중요한 누군가가 이 이야기에 끼어 있어?
+     카이우: 헤시피에서는 사람들이 선거에 대해 뭐라고 해? 네 고향의 중요한 누군가가 이 이야기에 끼어 있어?
 
 054. TADEU: Em Recife eu só ouço falar de frevo e de preço de tapioca, Kaio. A gente discute política, mas no fim todo mundo para pra ver o jogo, mesmo quando o time perde.
      타데우: 헤시피에선 프레보랑 타피오카 값 얘기만 들려, 카이우. 정치 토론은 하지만 결국엔 다들 경기 보려고 멈춰, 팀이 져도 말이야.
@@ -198,7 +198,7 @@
      타데우: 페널티킥이 선거보다 위험해, 알지? 선거는 사 년이면 끝나는데 페널티킥 원한은 평생 가고 아버지에게서 아들한테까지 넘어가.
 
 057. KAIO: Aliás, essa semana a Helena me perguntou se eu estava dormindo bem. Eu respondi que sim, e ela disse "uai, então por que essa cara de cansado?".
-     카이우: 그러고 보니 이번 주에 엘레나가 나한테 잘 자고 있냐고 물었어. 그렇다고 했더니 "우아이, 그런데 왜 이렇게 피곤한 얼굴이에요?" 하더라.
+     카이우: 그러고 보니 이번 주에 엘레나가 나한테 잘 자고 있냐고 물었어. 그렇다고 했더니 "아니, 그런데 왜 이렇게 피곤한 얼굴이에요?" 하더라.
 
 058. TADEU: Porque ela é mineira e lê rosto melhor que programa de computador. Ela não precisa de algoritmo, ela só precisa ficar em silêncio olhando para você.
      타데우: 그분은 미나스 사람이라서 컴퓨터 프로그램보다 얼굴을 더 잘 읽으니까. 알고리즘이 필요 없고, 그냥 조용히 쳐다보기만 하면 돼.
@@ -244,7 +244,7 @@
      카이우: 그런데 '레시피'는 우리 엄마가 하루에 스무 번은 쓰는 말이에요. 엄마가 메시지를 보내면 제가 위험한 줄 알고 회의장에서 저를 끌어내실 거예요.
 
 072. TADEU: Ha! Então a gente combina que o código só vale no aparelho de campo, e que a sua mãe nunca teve acesso a ele. Resolvido, sem confusão com receita de bolo.
-     타데우: 하! 그럼 암호는 현장용 기기에서만 유효하고 자네 어머니는 거기에 접근한 적이 없다고 합의하자. 케이크 레시피와 헷갈릴 일 없이 해결됐어.
+     타데우: 하! 그럼 암호는 현장용 기기에서만 유효하고 네 어머니는 거기에 접근한 적이 없다고 합의하자. 케이크 레시피와 헷갈릴 일 없이 해결됐어.
 
 073. HELENA: Regra três: nunca escrever nome, lugar e horário no mesmo texto. Se precisar combinar um encontro, o lugar vai por um canal e a hora vai por outro.
      엘레나: 규칙 셋, 이름과 장소와 시간을 같은 글에 쓰지 않는다. 만남을 정해야 하면 장소는 한 채널로, 시간은 다른 채널로 보냅니다.
@@ -256,9 +256,9 @@
      엘레나: 정확해요. 그리고 가장 무시당하는 규칙 넷, 업무 대화는 음성 메시지로 보내지 않습니다. 목소리는 개인적인 것이고, 소리로 된 지문을 남기며, 방금 본 것처럼 복제될 수 있어요.
 
 076. TADEU: O áudio do falso Heitor ensinou isso pra gente do jeito mais caro. Hoje qualquer voz de dez segundos vira um discurso inteiro, e ninguém na casa do dono da voz percebe.
-     타데우: 가짜 하이토르의 음성이 우리에게 가장 비싼 방식으로 그걸 가르쳐 줬어요. 요즘은 십 초짜리 목소리만 있으면 연설 한 편이 만들어지고, 목소리 주인 집안사람들조차 눈치 못 채요.
+     타데우: 가짜 에이토르의 음성이 우리에게 가장 비싼 방식으로 그걸 가르쳐 줬어요. 요즘은 십 초짜리 목소리만 있으면 연설 한 편이 만들어지고, 목소리 주인 집안사람들조차 눈치 못 채요.
 
-### 장면 6 — 상파울루 정치 세미나 휴식 시간, 수요일 오전 (로자나 메이렐리스와의 첫 대화)
+### 장면 6 — 상파울루 정치 세미나 휴식 시간, 수요일 오전 (호자나 메이렐리스와의 첫 대화)
 077. ROSANA: Desculpe, você é o rapaz que perguntou sobre desinformação na mesa da manhã? Eu gostei da pergunta, porque ninguém nesse evento quer falar do problema com números.
      호자나: 실례지만, 오전 토론에서 허위 정보에 대해 질문하신 분 맞죠? 질문이 마음에 들었어요. 이 행사에서는 아무도 그 문제를 숫자로 얘기하려고 하지 않거든요.
 
@@ -269,7 +269,7 @@
      호자나: 제발 편하게 말씀하세요, '세뇨라'는 우리 이모한테나 쓰는 말이에요. 저는 확산에는 패턴이 있고, 그 패턴이 주제보다 작성자에 대해 더 많은 걸 보여 준다고 말했어요.
 
 080. KAIO: Concordo. Mas na prática, como é que a campanha do doutor Heitor lida com isso? Vocês respondem a cada mentira, ou deixam passar para não dar mais audiência?
-     카이우: 동의합니다. 하지만 실제로 하이토르 박사 캠프는 이걸 어떻게 다루나요? 거짓말 하나하나에 대응하나요, 아니면 관심을 더 주지 않으려고 그냥 넘기나요?
+     카이우: 동의합니다. 하지만 실제로 에이토르 박사 캠프는 이걸 어떻게 다루나요? 거짓말 하나하나에 대응하나요, 아니면 관심을 더 주지 않으려고 그냥 넘기나요?
 
 081. ROSANA: Essa é a pergunta de um milhão de reais. Se a gente responde, amplifica. Se a gente ignora, parece que concordou. Hoje a gente tenta desmentir uma vez, com calma, e seguir em frente.
      호자나: 그건 백만 헤알짜리 질문이에요. 대응하면 증폭시키고, 무시하면 인정한 것처럼 보여요. 지금은 한 번 차분하게 부인하고 앞으로 나아가려고 해요.
@@ -287,7 +287,7 @@
      호자나: 바로 그거예요, 그리고 그런 사람들은 이용이 아니라 존중을 받아야 해요. 목사와 지역 지도자를 확성기처럼 다루다가, 나중에 확성기가 음이 틀렸다고 불평하는 캠프를 본 적이 있어요.
 
 086. KAIO: Falando em pastor, eu ouvi dizer que o pastor Elias Montenegro tem muita influência na zona leste. Ele apoia o Heitor ou está em cima do muro?
-     카이우: 목사님 얘기가 나왔으니 말인데, 엘리아스 몬테네그루 목사님이 동부 지역에 영향력이 크다고 들었어요. 하이토르를 지지하나요, 아니면 중립인가요?
+     카이우: 목사님 얘기가 나왔으니 말인데, 엘리아스 몬테네그루 목사님이 동부 지역에 영향력이 크다고 들었어요. 에이토르를 지지하나요, 아니면 중립인가요?
 
 087. ROSANA: O pastor Elias é um homem sério, e eu vou te dizer uma coisa em off: ele ainda não decidiu. Ele quer ouvir o candidato falar de verdade, sem roteiro.
      호자나: 엘리아스 목사님은 진지한 분이에요. 비공식으로 하나 말씀드리면, 아직 결정하지 않으셨어요. 후보가 대본 없이 진심으로 말하는 걸 듣고 싶어 하세요.
@@ -330,13 +330,13 @@
      이카루: 루이자, 그건 불공평해. 누나가 공화국 선포 날짜를 억지로 외우게 했던 것도 기억나는데, 내가 누나가 날 그만 시험하게 하려고 일부러 시험에서 틀렸잖아.
 
 100. LUÍZA: Eu sei! Meu pai ficou furioso, e eu fui punida junto, porque ele disse que era responsabilidade da irmã mais velha. Eu carrego esse trauma até hoje.
-     루이자: 알아! 아빠가 격분하셨고, 나도 같이 벌을 받았어. 큰누나의 책임이라고 하셔서. 나는 그 트라우마를 지금까지 안고 있어.
+     루이자: 알아! 아빠가 격분하셨고, 나도 같이 벌을 받았어. 맏이인 내 책임이라고 하셔서. 나는 그 트라우마를 지금까지 안고 있어.
 
 101. KAIO: Mas falando sério, os alunos estão comentando a eleição? Imagino que, em ano de votação, adolescente tenha opinião sobre tudo e certeza sobre nada.
      카이우: 그런데 진지하게, 학생들이 선거 얘기를 해? 투표하는 해에는 십 대가 모든 것에 의견이 있고 아무것에도 확신은 없을 것 같아.
 
 102. LUÍZA: Comentam muito, e o pior é que trazem prints de mensagem como se fossem documentos históricos. Ontem um menino me mostrou um áudio dizendo que o Heitor ia fechar as igrejas.
-     루이자: 많이 얘기해, 그리고 최악은 메시지 캡처를 역사 문서인 양 가져온다는 거야. 어제 한 남학생이 하이토르가 교회들을 닫을 거라는 음성을 보여 줬어.
+     루이자: 많이 얘기해, 그리고 최악은 메시지 캡처를 역사 문서인 양 가져온다는 거야. 어제 한 남학생이 에이토르가 교회들을 닫을 거라는 음성을 보여 줬어.
 
 103. ÍCARO: Eu recebi esse mesmo áudio no grupo da firma. Um colega que se acha o gênio da política deu "joinha" e escreveu: "Eu sempre soube". Sempre soube o quê, se nem existiu?
      이카루: 나도 그 음성을 회사 단체방에서 받았어. 자기가 정치 천재인 줄 아는 동료가 '좋아요'를 누르고 "난 항상 알고 있었어"라고 썼어. 있지도 않았던 걸 뭘 항상 알았다는 거야?
@@ -348,10 +348,10 @@
      카이우: 정말 좋아, 여보. 그게 최고의 약이야. "누가, 언제, 무엇을 위해 만들었나"를 묻도록 가르치는 거. 모두가 물으면 이 재앙의 절반은 사라질 거야.
 
 106. ÍCARO: Kaio, você que trabalha com comércio exterior não vê dessas coisas, né? Aposto que o seu dia é só planilha, tarifa e reunião com gente de gravata.
-     이카루: 카이우 형, 대외 무역 쪽 일하는 형은 이런 건 안 보죠? 형의 하루는 엑셀 표와 관세와 넥타이 맨 사람들과의 회의일 거라고 장담해요.
+     이카루: 카이우 형, 대외 무역 쪽 일하는 형은 이런 건 안 보죠? 형의 하루는 스프레드시트와 관세와 넥타이 맨 사람들과의 회의일 거라고 장담해요.
 
 107. KAIO: Exatamente, só planilha e gravata. Meu momento mais emocionante da semana foi quando a impressora travou e o Tadeu chamou o técnico de "traidor da pátria".
-     카이우: 정확해, 엑셀 표와 넥타이뿐이야. 이번 주 가장 짜릿했던 순간은 프린터가 멈췄을 때 타데우가 기술자를 '조국의 배신자'라고 불렀을 때야.
+     카이우: 정확해, 스프레드시트와 넥타이뿐이야. 이번 주 가장 짜릿했던 순간은 프린터가 멈췄을 때 타데우가 기술자를 '조국의 배신자'라고 불렀을 때야.
 
 ### 장면 8 — 카이우의 집 발코니, 같은 날 밤 10시 (현장용 기기로 암호화 채널 회의)
 108. TADEU: Kaio, você me ouve? Estou na sala criptografada, a que a gente combinou, e a sala vai se autodestruir em quinze minutos. Fala devagar e sem nome.
@@ -399,7 +399,7 @@
 122. KAIO: Entendido. Eu vou como consultor de comunicação, conforme combinamos, e vou levar o aparelho de campo. Se eu precisar cancelar o encontro, a palavra de código é "domingo", certo?
      카이우: 알겠습니다. 합의한 대로 커뮤니케이션 컨설턴트로 가고 현장용 기기를 가져가겠습니다. 만남을 취소해야 하면 암호 단어는 '일요일'이죠?
 
-### 장면 9 — 브라질리아 공항 탑승구, 수요일 이른 아침 (출발 직전, 로자나의 초대와 다음 화 연결)
+### 장면 9 — 브라질리아 공항 탑승구, 수요일 이른 아침 (출발 직전, 호자나의 초대와 다음 화 연결)
 123. LUÍZA: Você vai para São Paulo de novo? Duas viagens em duas semanas, Kaio. Se continuar assim, eu vou pedir milhas em dobro e me hospedar no aeroporto com você.
      루이자: 또 상파울루에 가? 두 주 동안 두 번이야, 카이우. 이러다간 마일리지를 두 배로 달라고 해서 당신이랑 공항에서 지낼 거야.
 

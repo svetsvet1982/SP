@@ -4,7 +4,7 @@
 > - 무대: 부에노스아이레스(에세이사 공항, 택시, 호텔, 바라카스 지구의 선박 부품 상점, 파리예라 식당, 카페) · 시점/날짜: 4부 1막 후반, 월요일~목요일
 > - 등장인물: KAIO(커버 신분 "카이우 마토스"), TADEU, HELENA(전화), MARTA QUIROGA(선박 부품 공급업자, 48세, 아르헨티나인), SEU ROQUE(택시 기사, 60세), GUSTAVO "GRINGO" FERREYRA(전화 속 목소리), DONA NEIDE(전화)
 > - 난이도: B1 · 첩보 기술: 컷아웃(cutout) — 접촉 대상과 직접 만나지 않고, 사정을 모르는 중간 사람을 통해 메시지와 거래를 전달하는 기술 · 일상 대화 장면: 장면 2(택시에서 축구 논쟁), 장면 5(점심: 정치·마테 vs 시마웅 유머), 장면 6(어머니와 전화: 종교·음식)
-> - 말투·방언 포인트: 마르타와 그링구는 아르헨티나 억양의 포르투갈어(포르투뇰): "che", "vos", "sí" 등 스페인어 단어를 약간 섞음(대사는 기본 PT-BR). 타데우=페르남부쿠, 카이우=리우
+> - 말투·방언 포인트: 마르타와 그링고는 아르헨티나 억양의 포르투갈어(포르투뇰): "che", "vos", "sí" 등 스페인어 단어를 약간 섞음(대사는 기본 PT-BR). 타데우=페르남부쿠, 카이우=리우
 
 ## 핵심 표현
 - **cutout** — (첩보 용어) 정체를 모르는 채 중간에서 연락을 전달하는 사람
@@ -28,25 +28,25 @@
      타데우: 도착했어요, 카이우. 이 부에노스아이레스 겨울 초입 공기를 들이마셔요. 앞으로 나흘은 엠파나다, 커피, 그리고 시치미 뗀 얼굴로 하는 대화로 살 거니까요.
 
 002. KAIO: Eu respiro, mas o frio já entrou no meu casaco carioca e tá fazendo greve. Caraca, eu achei que fosse só um friozinho, e aqui tá mais perto de congelador de sorveteria.
-     카이우: 숨은 쉬는데 추위가 이미 내 카리오카 코트 안으로 들어와 파업 중이에요. 아이고, 그냥 쌀쌀한 줄 알았는데 여긴 아이스크림 가게 냉동고에 가깝네요.
+     카이우: 숨은 쉬는데 추위가 이미 내 카리오카 코트 안으로 들어와 파업 중이에요. 맙소사, 그냥 쌀쌀한 줄 알았는데 여긴 아이스크림 가게 냉동고에 가깝네요.
 
 003. TADEU: Eu sou do Recife, esse frio pra mim é crime ambiental. Mas vamos ao que interessa: lembra do nosso plano, né? Você nunca encontra o Gringo diretamente, nem agora, nem depois.
-     타데우: 저는 헤시피 출신이라 이 추위는 환경 범죄예요. 하지만 중요한 얘기로 가요. 우리 계획 기억하죠? 카이우는 그링구를 직접 만나지 않아요, 지금도 나중에도요.
+     타데우: 저는 헤시피 출신이라 이 추위는 환경 범죄예요. 하지만 중요한 얘기로 가요. 우리 계획 기억하죠? 카이우는 그링고를 직접 만나지 않아요, 지금도 나중에도요.
 
 004. KAIO: Lembro. A gente vai usar um cutout, uma ponte. Uma pessoa legítima, com negócio de verdade, que vende peça pra ele sem saber quem eu sou. A Marta Quiroga, né?
      카이우: 기억해요. 컷아웃, 그러니까 다리를 쓸 거죠. 진짜 사업을 하는 합법적인 사람이 내가 누군지도 모르고 그에게 부품을 파는 거예요. 마르타 키로가 맞죠?
 
 005. TADEU: Isso. Ela tem uma loja de peças pra barco em Barracas, vende motor, hélice, bomba d'água. Faz dez anos que o Gringo compra dela, e nunca teve problema nenhum.
-     타데우: 맞아요. 바라카스에 배 부품 가게가 있어요. 엔진, 프로펠러, 물 펌프를 팔죠. 10년 전부터 그링구가 거기서 사 왔고 문제는 한 번도 없었어요.
+     타데우: 맞아요. 바라카스에 배 부품 가게가 있어요. 엔진, 프로펠러, 물 펌프를 팔죠. 10년 전부터 그링고가 거기서 사 왔고 문제는 한 번도 없었어요.
 
 006. KAIO: E por que a Marta serve como ponte? Se eu fosse direto, o Gringo desconfiaria, e se eu mandasse uma carta anônima, ele ia achar que era polícia.
-     카이우: 마르타가 왜 다리가 되죠? 내가 곧장 가면 그링구가 의심할 거고, 익명 편지를 보내면 경찰이라고 생각할 거예요.
+     카이우: 마르타가 왜 다리가 되죠? 내가 곧장 가면 그링고가 의심할 거고, 익명 편지를 보내면 경찰이라고 생각할 거예요.
 
 007. TADEU: Exato, e tem outra vantagem. Se alguma coisa der errado, quem aparece pra ele é um comprador de uma empresa de verdade que quer fazer negócio, não um agente de governo. A Marta é um para-choque.
      타데우: 맞아요, 그리고 다른 장점도 있어요. 뭔가 잘못돼도 그에게 나타나는 건 정부 요원이 아니라 거래하고 싶은 실제 회사의 구매자예요. 마르타가 완충 장치인 셈이죠.
 
 008. KAIO: Só que isso me incomoda um pouco, mano. A Marta não sabe que está sendo usada, e se o Gringo descobrir, ela é quem vai pagar o pato. Eu não quero ferir uma pessoa que só vende peça de barco.
-     카이우: 그런데 그게 좀 마음에 걸려요, 친구. 마르타는 자기가 이용당하는 줄 모르고, 그링구가 알게 되면 대가를 치르는 건 마르타예요. 배 부품 파는 사람을 다치게 하고 싶지 않아요.
+     카이우: 그런데 그게 좀 마음에 걸려요, 친구. 마르타는 자기가 이용당하는 줄 모르고, 그링고가 알게 되면 대가를 치르는 건 마르타예요. 배 부품 파는 사람을 다치게 하고 싶지 않아요.
 
 009. TADEU: Eu entendo, e a Helena também. Por isso o plano é jogar limpo no que for possível: a gente não mente sobre o negócio, só sobre quem somos. E a gente vai cuidar da segurança dela durante e depois.
      타데우: 이해해요, 엘레나도 그렇고요. 그래서 가능한 한 정직하게 가는 게 계획이에요. 거래에 대해선 거짓말 안 하고 우리 정체에 대해서만 숨겨요. 그리고 진행 중에도 이후에도 그분 안전을 지킬 거예요.
@@ -77,7 +77,7 @@
      카이우: 아주 좋아해요, 호키 씨. 저는 리우 출신이고 치주카 아틀레치쿠를 응원하는데, 지금은 영적인 시기를 보내는 중이에요. 그러니까 기도만 하고 이기질 못해요.
 
 018. ROQUE: Hahaha, aqui a gente também reza. Eu sou do Club Atlético Barrio Sur, e faz quinze anos que o meu time só ganha na minha imaginação. Mas nunca troco, che. Time é igual a esposa: a gente aguenta.
-     호키: 하하하, 여기서도 기도해요. 저는 클루비 아틀레치쿠 바히우 술 팬인데, 15년 동안 우리 팀은 내 상상 속에서만 이겨요. 그래도 절대 안 바꿔요, 이봐요. 팀은 아내 같아서 참고 사는 거예요.
+     호키: 하하하, 여기서도 기도해요. 저는 클루브 아틀레티코 바리오 수르 팬인데, 15년 동안 우리 팀은 내 상상 속에서만 이겨요. 그래도 절대 안 바꿔요, 이봐요. 팀은 아내 같아서 참고 사는 거예요.
 
 019. TADEU: Oxente, seu Roque, essa frase eu vou anotar. Mas deixa eu perguntar uma coisa polêmica: quem joga melhor, o brasileiro ou o argentino? Eu já aviso que sou parcial.
      타데우: 이런, 호키 씨, 그 문장은 적어 둬야겠네요. 그런데 논쟁거리 하나 물어볼게요. 누가 더 잘해요, 브라질 선수 아니면 아르헨티나 선수? 저는 편파적이라고 미리 말해 둘게요.
@@ -95,13 +95,13 @@
      타데우: 하하하, 정직함이 감동적이네요. 주소를 적어 둘게요. 고기가 맛있으면 팁을 더 드릴게요.
 
 024. ROQUE: Pois eu aviso: peçam o bife de chorizo com chimichurri, e não aceitem mate frio, que é pecado. Aliás, o mate é a coisa mais séria da Argentina, mais séria que o governo, che.
-     호키: 그럼 알려 드리죠. 키미추리 소스를 곁들인 비페 데 초리소를 시키고, 식은 마테는 받지 마세요, 죄악이거든요. 사실 마테는 아르헨티나에서 정부보다 더 진지한 물건이에요.
+     호키: 그럼 알려 드리죠. 치미추리 소스를 곁들인 비페 데 초리소를 시키고, 식은 마테는 받지 마세요, 죄악이거든요. 사실 마테는 아르헨티나에서 정부보다 더 진지한 물건이에요.
 
 025. KAIO: No Rio a gente toma mate gelado na praia, e eu imagino que o senhor está tendo um infarto agora. Desculpa, seu Roque, é cultura de calor, a gente não tem culpa.
      카이우: 리우에서는 해변에서 차가운 마테를 마시는데, 지금 심장마비 오시겠네요. 죄송해요, 호키 씨, 더운 지방 문화예요, 우리 잘못이 아니에요.
 
 026. ROQUE: Meu Deus do céu, eu vou fingir que não ouvi. Vocês são gente boa, então eu perdoo. Mas na minha frente não repete isso, senão eu paro o carro e peço transferência.
-     호키: 맙소사, 못 들은 척할게요. 좋은 분들이니 용서하죠. 하지만 내 앞에서 다시는 말하지 마세요, 안 그러면 차를 세우고 환불해 드려요.
+     호키: 맙소사, 못 들은 척할게요. 좋은 분들이니 용서하죠. 하지만 내 앞에서 다시는 말하지 마세요, 안 그러면 차를 세우고 다른 기사로 바꿔 달라고 할 거예요.
 
 027. TADEU: Combinado, seu Roque. Mate quente e conversa fiada, como manda a lei. Chegamos ao hotel? Já dá pra ver a placa ali na esquina.
      타데우: 알겠어요, 호키 씨. 뜨거운 마테와 수다, 법이 시키는 대로요. 호텔에 도착했나요? 모퉁이에 간판이 벌써 보이네요.
@@ -110,7 +110,7 @@
      호키: 맞아요, 도착했습니다. 영수증 여기 있어요. 두 분은 운이 좋아요. 부에노스아이레스는 세계에서 가장 아름다운 도시예요, 물론 리우 다음이지만요. 브라질 사람마다 하는 말인데 오늘은 진짜예요.
 
 029. KAIO: Hahaha, seu Roque, o senhor devia ser embaixador do turismo. Muito obrigado pela conversa e pelas dicas, e boa sorte com o Barrio Sur.
-     카이우: 하하하, 호키 씨, 관광 대사를 하셔야겠어요. 대화와 팁 정말 감사하고, 바히우 술 행운을 빌어요.
+     카이우: 하하하, 호키 씨, 관광 대사를 하셔야겠어요. 대화와 팁 정말 감사하고, 바리오 수르 행운을 빌어요.
 
 ### 장면 3 — 호텔 객실, 월요일 정오 (엘레나와 통화, 커버 리허설)
 030. HELENA: Boa tarde, vocês dois. Já estão no hotel? Eu quero uma confirmação rápida, porque aqui em Brasília o dia está pesado e eu prefiro escutar notícia boa.
@@ -119,8 +119,8 @@
 031. KAIO: Estamos sim, chefe, e tudo tranquilo. A viagem foi boa, o taxista nos deu dicas de restaurante e uma aula de futebol, e eu quase fui convertido ao mate quente.
      카이우: 네, 팀장님. 모든 게 조용해요. 여행은 좋았고 택시 기사님이 식당 팁과 축구 수업까지 해 줬어요. 저는 뜨거운 마테로 개종할 뻔했어요.
 
-032. HELENA: Fico feliz que a tecnologia da Argentina esteja tão amistosa. Agora vamos à parte séria. Kaio, repita pra mim a sua história de cobertura, do começo ao fim, como se eu fosse a Marta.
-     엘레나: 아르헨티나 기술이 그렇게 우호적이라니 기뻐요. 이제 진지한 부분이에요. 카이우, 내가 마르타라고 생각하고 커버 스토리를 처음부터 끝까지 말해 봐요.
+032. HELENA: Fico feliz que a hospitalidade da Argentina esteja tão amistosa. Agora vamos à parte séria. Kaio, repita pra mim a sua história de cobertura, do começo ao fim, como se eu fosse a Marta.
+     엘레나: 아르헨티나 사람들이 그렇게 호의적이라니 기뻐요. 이제 진지한 부분이에요. 카이우, 내가 마르타라고 생각하고 커버 스토리를 처음부터 끝까지 말해 봐요.
 
 033. KAIO: Boa tarde, dona Marta. Eu sou Caio Matos, consultor de logística de cargas de mineração, e também de porto. Estou procurando um fornecedor de peças pra embarcações de apoio que vão operar no litoral africano.
      카이우: 안녕하세요, 마르타 사장님. 저는 카이우 마토스, 광산 화물과 항만 쪽 물류 컨설턴트입니다. 아프리카 해안에서 운영될 지원선용 부품 납품업체를 찾고 있어요.
@@ -135,10 +135,10 @@
      타데우: 존재해요. 팀이 산투스에서 마르타 가게와 구매 기록이 있는 조선소를 찾았고, 거기 매니저가 혹시 전화가 오면 이름을 확인해 주기로 했어요. 거의 전부 사실이에요, 아시겠죠?
 
 037. HELENA: Muito bom. Agora a regra do cutout: você nunca pergunta pelo Gringo, nunca menciona o nome dele, e nunca pede que ela te apresente. Você só deixa a oferta, e ela decide se repassa ou não.
-     엘레나: 아주 좋아요. 이제 컷아웃 규칙이에요. 그링구에 대해 묻지 말고, 이름도 꺼내지 말고, 소개해 달라고도 하지 마요. 제안만 남기고 전달할지는 그분이 결정하게 두세요.
+     엘레나: 아주 좋아요. 이제 컷아웃 규칙이에요. 그링고에 대해 묻지 말고, 이름도 꺼내지 말고, 소개해 달라고도 하지 마요. 제안만 남기고 전달할지는 그분이 결정하게 두세요.
 
 038. KAIO: Mas se eu não falo do Gringo, como a oferta chega nele? Eu preciso que ela lembre que tem um cliente grande que compra do mesmo tipo de peça, pra ela fazer a ligação por conta própria.
-     카이우: 그링구 얘기를 안 하면 제안이 어떻게 그에게 가죠? 같은 종류의 부품을 사는 큰 고객이 있다는 걸 그분이 떠올려서 스스로 전화하게 만들어야 해요.
+     카이우: 그링고 얘기를 안 하면 제안이 어떻게 그에게 가죠? 같은 종류의 부품을 사는 큰 고객이 있다는 걸 그분이 떠올려서 스스로 전화하게 만들어야 해요.
 
 039. HELENA: Exatamente, e é aí que entra o seu talento. Você faz uma oferta grande demais para ela atender sozinha, e que só um cliente com contatos no setor poderia ajudar a cumprir. O resto é natural.
      엘레나: 정확해요, 거기서 당신의 재능이 필요해요. 혼자서는 감당 못 할 만큼 큰 제안을 하되 업계 인맥이 있는 고객만 도울 수 있는 규모로요. 나머지는 자연스럽게 따라와요.
@@ -180,7 +180,7 @@
 051. KAIO: Dez dias é aceitável, desde que a senhora me dê uma data firme. Eu não preciso saber quem é o colega, só preciso saber se ele tem capacidade, e que a nota fiscal saia certinha.
      카이우: 열흘은 괜찮아요, 확정된 날짜만 주신다면요. 동료가 누군지 알 필요는 없고 그분이 역량이 있는지, 그리고 세금계산서가 제대로 나오는지만 알면 돼요.
 
-052. MARTA: Olha, isso eu gosto: você não pergunta demais. Tem cliente que quer saber até o nome do cachorro do meu fornecedor. Eu faço assim: pego a sua proposta, conversa lá com o meu pessoal, e depois te dou uma resposta.
+052. MARTA: Olha, isso eu gosto: você não pergunta demais. Tem cliente que quer saber até o nome do cachorro do meu fornecedor. Eu faço assim: pego a sua proposta, converso lá com o meu pessoal, e depois te dou uma resposta.
      마르타: 그런 점이 좋네요. 너무 많이 안 묻잖아요. 어떤 손님은 제 공급업자의 개 이름까지 알려고 해요. 이렇게 할게요. 제안서를 받아서 거기 사람들과 얘기하고 나중에 답을 드릴게요.
 
 053. KAIO: Perfeito. Aqui está a proposta impressa, com os valores, os prazos e o sinal de trinta por cento. A oferta fica válida por uma semana, e depois a gente revê, sem compromisso nenhum.
@@ -204,7 +204,7 @@
 059. KAIO: Porque eu não confio em quem só entrega e some. Um colega do estaleiro de Santos disse que a senhora responde quando tem problema, e isso vale mais pra mim do que um desconto de cinco por cento.
      카이우: 납품만 하고 사라지는 곳은 믿지 않아서요. 산투스 조선소 동료가 문제가 생기면 사장님이 답을 해 준다고 했는데, 저한테는 5퍼센트 할인보다 그게 더 가치 있어요.
 
-060. MARTA: Ah, essa resposta vale um mate adicional. Fica à vontade. A gente conversa, e nos próximos dias eu te escrevo, ou te ligo, ou aviso na pessoa. Mas olha, eu não prometo nada.
+060. MARTA: Ah, essa resposta vale um mate adicional. Fica à vontade. A gente conversa, e nos próximos dias eu te escrevo, ou te ligo, ou te aviso pessoalmente. Mas olha, eu não prometo nada.
      마르타: 아, 그 대답은 마테 한 잔 추가 가치예요. 편히 계세요. 이야기 나누다가 며칠 안에 편지나 전화, 아니면 직접 알려 드릴게요. 하지만 약속은 못 해요.
 
 ### 장면 5 — 엘 린콘 데 페페, 월요일 오후 8시 (저녁 식사와 정치·마테 농담)
@@ -212,10 +212,10 @@
      타데우: 호키 씨가 거짓말 안 했네요, 이 고기 끝내줘요. 우리 어머니가 알면 나를 벌 세우고 나서 레시피를 달라고 하실 거예요.
 
 062. KAIO: Eu falei que ia comer o bife de chorizo com o chimichurri, e esse molho me ganhou. A minha mãe diria que o tempero é bom, mas que faltou pimenta, porque o povo do Rio não aguenta comida sem alma.
-     카이우: 키미추리 곁들인 비페 데 초리소 먹겠다고 했는데 이 소스에 반했어요. 우리 엄마는 맛은 좋은데 고추가 부족하다고 하실 거예요, 리우 사람들은 영혼 없는 음식을 못 견디니까요.
+     카이우: 치미추리 곁들인 비페 데 초리소 먹겠다고 했는데 이 소스에 반했어요. 우리 엄마는 맛은 좋은데 고추가 부족하다고 하실 거예요, 리우 사람들은 영혼 없는 음식을 못 견디니까요.
 
 063. TADEU: Aliás, a Marta foi bem simpática. Me diz a verdade: você acha que ela vai ligar pro Gringo ou vai nos tratar como cliente comum e esquecer a proposta?
-     타데우: 그건 그렇고 마르타 분위기가 아주 좋았어요. 솔직히 말해 봐요, 그분이 그링구에게 전화할 것 같나요, 아니면 일반 손님으로 취급하고 제안을 잊을 것 같나요?
+     타데우: 그건 그렇고 마르타 분위기가 아주 좋았어요. 솔직히 말해 봐요, 그분이 그링고에게 전화할 것 같나요, 아니면 일반 손님으로 취급하고 제안을 잊을 것 같나요?
 
 064. KAIO: Eu acho que ela vai ligar, porque vi o olhar dela quando eu falei de Luanda. Ela fez uma pausa curta, como quem lembra de alguém. Eu nunca vi tanta gente pensando em silêncio ao mesmo tempo.
      카이우: 전화할 거라고 봐요. 루안다 얘기 했을 때 눈빛을 봤거든요. 누군가 떠올리는 사람처럼 짧게 멈췄어요. 그렇게 조용히 생각에 잠긴 모습은 처음 봐요.
@@ -248,7 +248,7 @@
      타데우: 둘세 데 레체 얹은 플랑을 시켜요, 국민 디저트예요. 과일 샐러드를 시킨 걸 알게 되면 엘레나에게 알리고, 당신은 겨울 내내 브라질리아에서 잠옷 차림으로 지내게 될 거예요.
 
 074. KAIO: Ameaça aceita, flan com doce de leite pros dois. Eu pago, mas não conto pra Helena que gastei tanto, senão eu escuto uma palestra de uma hora sobre despesa de viagem.
-     카이우: 협박 접수했어요, 둘세 데 레체 플랑 두 개요. 제가 낼게요. 하지만 엘레나에게 이렇게 썼다고는 말 안 할 거예요. 안 그러면 출장비 얘기 한 시간짜리 강의를 들어야 하니까요.
+     카이우: 협박 접수했어요, 둘세 데 레체 플랑 두 개요. 제가 낼게요. 하지만 엘레나에게 이렇게 많이 썼다고는 말 안 할 거예요. 안 그러면 출장비 얘기 한 시간짜리 강의를 들어야 하니까요.
 
 ### 장면 6 — 호텔 방, 월요일 밤 10시 (어머니와 전화)
 075. NEIDE: Alô, meu filho! Eu liguei três vezes e você não atendeu. Onde você está? Eu fiquei preocupada, e a dona Cleide falou que eu devia rezar uma Ave-Maria e esperar. Você comeu?
@@ -264,16 +264,16 @@
      카이우: 갑자기 잡힌 출장이었어요, 엄마, 죄송해요. 크고 예쁜 도시이고, 사람들이 엄마만큼 축구를 좋아해요. 알파호르 사다 드릴게요, 약속해요.
 
 079. NEIDE: Alfajor? Então é Argentina! Eu sei, porque a Marlene tem uma sobrinha que trouxe uma caixa de lá. Eu comi três, e a dona Cleide me deu uma bronca por causa da gula, mas valeu a pena.
-     네이지: 알파호르? 그럼 아르헨티나구나! 알아, 말레니 씨 조카가 거기서 한 상자 사 왔거든. 세 개나 먹었고 클레이지 부인이 탐식이라고 꾸중했지만 그럴 가치가 있었어.
+     네이지: 알파호르? 그럼 아르헨티나구나! 알아, 마를레니 씨 조카가 거기서 한 상자 사 왔거든. 세 개나 먹었고 클레이지 부인이 탐식이라고 꾸중했지만 그럴 가치가 있었어.
 
 080. KAIO: Ela é implacável, essa dona Cleide. Mas a senhora sabe que lá em Buenos Aires tem uma catedral muito linda, bem no centro da cidade. Se eu passar por lá, acendo uma vela pra senhora.
      카이우: 클레이지 부인은 용서가 없으시네요. 그런데 엄마, 부에노스아이레스에는 시내 한복판에 아주 아름다운 대성당이 있어요. 거기 지나가면 엄마 위해 초 하나 켤게요.
 
 081. NEIDE: Ai, meu filho, que coisa mais linda! Eu vou rezar um terço por você hoje à noite, e a Marlene vai fazer uma oração na igreja dela também. Dois pedidos valem mais que um, né?
-     네이지: 아이고, 아들아, 정말 예쁜 말이다! 오늘 밤 너를 위해 묵주기도를 바칠게, 말레니 씨도 자기 교회에서 기도해 준대. 부탁이 둘이면 하나보다 낫지?
+     네이지: 아이고, 아들아, 정말 예쁜 말이다! 오늘 밤 너를 위해 묵주기도를 바칠게, 마를레니 씨도 자기 교회에서 기도해 준대. 부탁이 둘이면 하나보다 낫지?
 
 082. KAIO: Com certeza, mãe. Eu me sinto mais protegido do que se levasse um colete à prova de bala. A senhora e a Marlene formam a melhor equipe de segurança do mundo.
-     카이우: 물론이죠, 엄마. 방탄조끼를 입은 것보다 더 보호받는 느낌이에요. 엄마와 말레니 씨가 세계 최고의 경호팀이에요.
+     카이우: 물론이죠, 엄마. 방탄조끼를 입은 것보다 더 보호받는 느낌이에요. 엄마와 마를레니 씨가 세계 최고의 경호팀이에요.
 
 083. NEIDE: Colete à prova de bala? Que conversa é essa, menino? Eu pensei que você trabalhava com papel e planilha. Não me assuste assim, que eu tenho pressão alta.
      네이지: 방탄조끼? 그게 무슨 말이니, 얘야? 서류랑 엑셀 일을 하는 줄 알았는데. 그렇게 놀라게 하지 마, 나 고혈압이야.
@@ -287,7 +287,7 @@
 086. KAIO: Prometo, mãe. Um beijo grande, boa noite. Reza por mim e pelo Azulão, que a gente precisa dos dois.
      카이우: 약속해요, 엄마. 큰 뽀뽀 보내요, 잘 자요. 저랑 아줄랑을 위해 기도해 주세요, 둘 다 필요하거든요.
 
-### 장면 7 — 팔레르모의 카페, 수요일 오전 11시 (마르타가 그링구의 말을 전함)
+### 장면 7 — 팔레르모의 카페, 수요일 오전 11시 (마르타가 그링고의 말을 전함)
 087. MARTA: Obrigada por ter vindo aqui, Caio. Eu preferi te encontrar longe da loja, num lugar neutro. Tem gente que tem ouvido grande nas paredes de Barracas, e eu não quero que falem do meu negócio.
      마르타: 와 줘서 고마워요, 카이우 씨. 가게에서 떨어진 중립적인 곳에서 만나고 싶었어요. 바라카스 벽에는 귀가 큰 사람들이 있고 제 사업 얘기가 돌길 원치 않아서요.
 
@@ -356,7 +356,7 @@
      카이우: 카페 뒷문으로 나가서 옆길로 가고 거기 역에서 지하철을 탈게요. 타데우는 다른 방향으로 가고, 나중에 서로 다른 길로 호텔에서 만나요.
 
 109. TADEU: Faz isso. E a Marta? Ela vai ficar sozinha na mesa, e se aquele pessoal for atrás dela, a gente tem uma responsabilidade moral. Eu já mandei uma mensagem pra Helena pedindo orientação.
-     타데우: 그렇게 해요. 마르타는요? 혼자 테이블에 남을 텐데 저 사람들이 마르타를 쫓으면 우리에게 도덕적 책임이 있어요. 지도를 부탁하는 메시지를 이미 엘레나에게 보냈어요.
+     타데우: 그렇게 해요. 마르타는요? 혼자 테이블에 남을 텐데 저 사람들이 마르타를 쫓으면 우리에게 도덕적 책임이 있어요. 지침을 부탁하는 메시지를 이미 엘레나에게 보냈어요.
 
 110. HELENA: Eu recebi a mensagem, e a decisão é a seguinte: o Kaio avisa a Marta, discretamente, que ela deve ficar no café por mais quinze minutos e depois ir pra uma loja cheia de gente. Ninguém vai fazer nada com ela em público.
      엘레나: 메시지 받았어요. 결정은 이래요. 카이우가 마르타에게 조용히 15분 더 카페에 있다가 사람이 많은 가게로 가라고 알려요. 공개된 장소에서 마르타에게 아무도 뭘 하진 않을 거예요.
@@ -377,7 +377,7 @@
      카이우: 심각한 일 아니에요, 마르타 사장님, 그냥 신중함이에요. 금액이 큰 거래에서는 궁금해하는 사람이 돈을 쫓지 못하게 막아야 하거든요. 오늘 밤 전화드리면 다 괜찮을 거예요.
 
 116. MARTA: Está bem. E o seu cartão de hotel, o do número escrito à lápis? Guarde bem, porque o meu colega falou que se perder, não tem segunda via. Tchau, Caio.
-     마르타: 알겠어요. 그리고 연필로 번호 쓴 호텔 카드는요? 잘 보관하세요, 동료가 잃어버리면 재발급이 없다고 했어요. 안녕히 가세요, 카이우 씨.
+     마르타: 알겠어요. 그리고 연필로 번호 쓴 호텔 카드는요? 잘 보관하세요, 동료가 그러는데 잃어버리면 재발급이 없대요. 안녕히 가세요, 카이우 씨.
 
 117. TADEU: Kaio, o carro cinza ainda tá lá. Se você sair agora pela porta dos fundos, eles não vão te ver. Eu fico aqui de olho e te aviso se alguém descer.
      타데우: 카이우, 회색 차가 아직 있어요. 지금 뒷문으로 나가면 못 볼 거예요. 제가 여기서 지켜보다가 누가 내리면 알려 줄게요.
@@ -396,7 +396,7 @@
      타데우: 거기 제 연락 상대와 이미 얘기했고 수락했어요. 아무도 모를 거예요. 마르타는 순찰차가 하루에 두 번 지나가는 것만 보고 동네 일상으로 생각할 거예요. 작은 조치지만 좋은 한 겹이에요.
 
 122. KAIO: Obrigado, Tadeu. Sobre a mensagem do Gringo: "fornezco, pero quiero ver o dinheiro em Luanda". Isso significa que o dinheiro dele vai estar parado num lugar controlado pelo tal senhor de Luanda, que eu imagino ser o Mateus Kiala.
-     카이우: 고마워요, 타데우. 그링구의 메시지에 대해서요. "내가 공급하겠지만 돈은 루안다에서 보고 싶다". 그의 돈이 루안다의 그 신사가 관리하는 곳에 묶여 있을 거라는 뜻이고, 저는 그게 마테우스 키알라라고 생각해요.
+     카이우: 고마워요, 타데우. 그링고의 메시지에 대해서요. "내가 공급하겠지만 돈은 루안다에서 보고 싶다". 그의 돈이 루안다의 그 신사가 관리하는 곳에 묶여 있을 거라는 뜻이고, 저는 그게 마테우스 키알라라고 생각해요.
 
 123. HELENA: É a hipótese mais razoável. O cartão do hotel tem o nome de um estabelecimento na Ilha de Luanda, e o Tadeu já identificou o quarto: pertence a uma empresa de consultoria de segurança cujo nome a gente ainda não tinha visto.
      엘레나: 가장 합리적인 가설이에요. 카드의 호텔 이름은 루안다 섬에 있는 업소이고 타데우가 이미 방을 확인했어요. 우리가 지금껏 보지 못한 보안 컨설팅 회사 소유예요.
@@ -432,10 +432,10 @@
      카이우: 완벽해요. 소유주를 찾으면 적어도 누가 우리 행보를 지켜보는지 알 수 있어요. 한 가지만 두려워요. 우리가 생각하는 것보다 더 가까운 누군가일까 봐서요.
 
 134. HELENA: Eu também penso nisso, Kaio, mas não vamos tirar conclusões antes de ter fatos. Por enquanto, vocês dois descansem, que a semana que vem vai ser puxada, e Luanda não perdoa quem chega cansado.
-     엘레나: 저도 그 생각을 해요, 카이우. 하지만 사실을 확보하기 전에는 결론을 내리지 말아요. 일단 두 사람은 쉬어요. 다음 주는 빡빡할 거고 루안다는 지친 채 도착한 사람을 봐주지 않아요.
+     엘레나: 나도 그 생각을 해요, 카이우. 하지만 사실을 확보하기 전에는 결론을 내리지 말아요. 일단 두 사람은 쉬어요. 다음 주는 빡빡할 거고 루안다는 지친 채 도착한 사람을 봐주지 않아요.
 
 135. KAIO: Entendido, chefe. Última coisa: o Gringo falou "fornezco", com Z, mesmo escrevendo em português. Eu vou lembrar disso, porque quem mistura as línguas assim está acostumado a negociar em vários lugares ao mesmo tempo.
-     카이우: 알겠어요, 팀장님. 마지막으로, 그링구는 포르투갈어로 말하면서도 Z로 "fornezco"라고 했어요. 기억해 둘게요. 언어를 그렇게 섞는 사람은 여러 곳에서 동시에 협상하는 데 익숙하다는 뜻이거든요.
+     카이우: 알겠어요, 팀장님. 마지막으로, 그링고는 포르투갈어로 말하면서도 Z로 "fornezco"라고 했어요. 기억해 둘게요. 언어를 그렇게 섞는 사람은 여러 곳에서 동시에 협상하는 데 익숙하다는 뜻이거든요.
 
 136. TADEU: Boa observação, Kaio. Mistura de língua é assinatura de operador de fronteira. A gente vai guardar isso no perfil dele, junto com o resto. Agora vai dormir, que eu vou ficar mais um tempo conferindo as placas.
      타데우: 좋은 관찰이에요, 카이우. 언어 혼용은 국경 업자의 서명 같은 거예요. 나머지와 함께 프로필에 저장해 둘게요. 이제 자요, 저는 번호판을 좀 더 확인할게요.

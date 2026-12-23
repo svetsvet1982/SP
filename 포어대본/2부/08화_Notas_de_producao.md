@@ -85,7 +85,7 @@
      타데우: 하하, 맞는 말이에요. 그런데 진지한 얘기 하나 할게요. 제가 어렸을 때 열이 심하게 나서 의사가 위험할 수 있다고 하자 할머니가 안토니오 성인께 약속을 하셨어요.
 
 021. KAIO: E qual foi a promessa? A minha mãe também faz dessas. Uma vez, ela prometeu que ia subir a escada da igreja de joelhos se o Tijuca Atlético ganhasse o campeonato.
-     카이우: 약속이 뭐였는데요? 우리 엄마도 그런 걸 해요. 한번은 티주카 아틀레치쿠가 우승하면 성당 계단을 무릎으로 오르겠다고 하셨어요.
+     카이우: 약속이 뭐였는데요? 우리 엄마도 그런 걸 해요. 한번은 치주카 아틀레치쿠가 우승하면 성당 계단을 무릎으로 오르겠다고 하셨어요.
 
 022. TADEU: E ele ganhou? Porque se ganhou, tua mãe tem que ter subido a escada inteira, que é uma devoção muito séria. Mas o que a minha avó prometeu foi assim: se eu melhorasse, ela doava todos os bolos da festa do santo para o orfanato.
      타데우: 그래서 우승했어요? 했다면 어머니가 계단을 다 올라야죠, 아주 진지한 신앙이에요. 우리 할머니의 약속은 이랬어요. 제가 낫는다면 성인 축일의 케이크를 전부 보육원에 기부하겠다고요.
@@ -205,13 +205,13 @@
      카이우: 알겠어요. 그럼 먼저 가격이요. 장소 대여나 팀 일당의 적정 가격을 어떻게 알아요?
 
 060. TADEU: Eu pego tabelas de sindicato, pesquisas de mercado e orçamentos públicos de eventos parecidos. Aí eu faço as contas. Uma locação de chácara com piscina custa de oito a doze mil por dia. A nota deles diz cento e dez. Isso é dez vezes mais, e bate com o que a Bianca falou.
-     타데우: 노조 단가표, 시장 조사, 비슷한 행사의 공공 견적서를 가져와서 계산해요. 수영장 있는 농장 대여는 하루 팔천에서 만이천이에요. 그 계산서에는 십일만이라고 적혀 있어요. 열 배고 비앙카가 한 말과 맞아요.
+     타데우: 노조 단가표, 시장 조사, 비슷한 행사의 공공 견적서를 가져와서 계산해요. 수영장 있는 농장 대여는 하루 팔천에서 만이천이에요. 그 계산서에는 11만이라고 적혀 있어요. 열 배고 비앙카가 한 말과 맞아요.
 
 061. KAIO: Dez vezes. Isso nem é erro, é de propósito. E uma segunda fonte que concorda sobe a nota dela, certo? E as duas empresas? O que você descobriu?
      카이우: 열 배요. 실수가 아니라 일부러네요. 그리고 두 번째 출처가 일치하면 점수가 오르는 거죠? 두 회사는요? 뭘 알아냈어요?
 
 062. TADEU: Aí fica melhor. As duas foram abertas no mesmo mês, há catorze meses, usam o mesmo contador e têm o mesmo endereço, uma sala comercial em Guarulhos. Eu mandei uma pessoa passar na frente: é uma sala vazia, com a porta fechada e um tapete na entrada.
-     타데우: 여기서부터 더 재밌어요. 두 회사는 같은 달, 십사 개월 전에 열렸고 같은 회계사와 같은 주소를 써요. 과룰류스의 상가 사무실이에요. 사람을 보내 앞을 지나가게 했더니 문이 닫힌 빈 사무실에 현관 매트만 있어요.
+     타데우: 여기서부터 더 재밌어요. 두 회사는 같은 달, 14개월 전에 열렸고 같은 회계사와 같은 주소를 써요. 과룰류스의 상가 사무실이에요. 사람을 보내 앞을 지나가게 했더니 문이 닫힌 빈 사무실에 현관 매트만 있어요.
 
 063. KAIO: Empresa de fachada. Uma sala vazia, uma assinatura e um carimbo. E não tem funcionário?
      카이우: 껍데기 회사네요. 빈 사무실, 서명 하나, 도장 하나. 직원도 없고요?
@@ -236,13 +236,13 @@
      시모니: 안녕하세요. 타데우가 요청한 걸 가져왔어요. 두 회사의 정관, 은행 등록 내역, 위임장 목록이에요. 전부 이 폴더에 종이로 있어요, 회의에서는 그게 낫거든요.
 
 070. KAIO: Obrigado, delegada. A senhora conseguiu isso muito rápido. A Justiça costuma demorar semanas para liberar esse tipo de coisa.
-     카이우: 고맙습니다, 반장님. 아주 빨리 구하셨네요. 사법부는 보통 이런 걸 풀어 주는 데 몇 주가 걸려요.
+     카이우: 고맙습니다, 경감님. 아주 빨리 구하셨네요. 사법부는 보통 이런 걸 풀어 주는 데 몇 주가 걸려요.
 
 071. SIMONE: Eu mexi uns pauzinhos. Tenho um colega no cartório que me deve um favor, e ele me liberou os documentos em uma tarde. Não é o caminho mais bonito, mas é um caminho legal, que fique claro.
      시모니: 뒤에서 손을 좀 썼어요. 등기소에 저한테 신세 진 동료가 있어서 오후 한나절에 서류를 내줬어요. 가장 예쁜 길은 아니지만 합법적인 길이에요, 분명히 해 두죠.
 
 072. TADEU: Delegada, uma pergunta: o procurador das duas empresas é o mesmo advogado? Eu vi uma assinatura igual nos dois documentos, mas a letra está meio apagada.
-     타데우: 반장님, 질문 하나요. 두 회사의 대리인이 같은 변호사인가요? 두 문서에서 같은 서명을 봤는데 글씨가 좀 흐려요.
+     타데우: 경감님, 질문 하나요. 두 회사의 대리인이 같은 변호사인가요? 두 문서에서 같은 서명을 봤는데 글씨가 좀 흐려요.
 
 073. SIMONE: É o mesmo. Doutor Álvaro Pimentel, um advogado de Guarulhos com escritório numa sala igualzinha às das empresas. Eu fui ver pessoalmente, e a secretária disse que ele está de férias há seis meses, mas as assinaturas continuam chegando.
      시모니: 같아요. 과룰류스의 알바루 피멘텔 변호사인데 사무실이 그 회사들과 똑같은 방이에요. 직접 가 봤더니 비서가 6개월째 휴가 중이라는데 서명은 계속 나와요.
@@ -254,16 +254,16 @@
      시모니: 저는 두 가설 모두에 걸겠어요. 이제 제게 필요한 건 판사에게 가져갈 증거예요. 모델이 찍은 계산서 사진은 도움이 되지만 증언이 없으면 변호인이 가짜라고 주장해요.
 
 076. KAIO: Então a Bianca teria que depor. Eu não quero pressionar a menina, delegada. Ela já está com medo, e a colega dela sumiu.
-     카이우: 그럼 비앙카가 증언해야 한다는 거군요. 그 아가씨를 압박하고 싶지 않아요, 반장님. 이미 겁먹은 데다 동료가 사라졌어요.
+     카이우: 그럼 비앙카가 증언해야 한다는 거군요. 그 아가씨를 압박하고 싶지 않아요, 경감님. 이미 겁먹은 데다 동료가 사라졌어요.
 
 077. SIMONE: Eu entendo. Ninguém vai obrigar ninguém, pode acreditar. Mas se a gente achar a Leilani e ela confirmar o que viu, o depoimento das duas juntas é muito mais forte. Uma testemunha é uma história, duas são um caso.
-     시모니: 이해해요. 아무도 누구를 강요하지 않아요, 믿어요. 하지만 레일라니를 찾아 본 걸 확인해 주면 두 사람의 증언이 훨씬 강해져요. 증인 하나는 이야기, 둘은 사건이에요.
+     시모니: 이해해요. 아무도 누구를 강요하지 않아요, 믿어요. 하지만 레일라니를 찾아서 그 애가 본 걸 확인해 주면 두 사람의 증언이 훨씬 강해져요. 증인 하나는 이야기, 둘은 사건이에요.
 
 078. TADEU: E eu vou continuar cavando o dinheiro, delegada. Se a gente achar a rota de volta do dinheiro para a agência, a gente tem a prova sem depender de testemunha. Eu vou ao fundo disso.
-     타데우: 저는 계속 돈을 파겠습니다, 반장님. 돈이 에이전시로 돌아오는 경로를 찾으면 증인 없이도 증거가 돼요. 끝까지 파고들게요.
+     타데우: 저는 계속 돈을 팔게요, 경감님. 돈이 에이전시로 돌아오는 경로를 찾으면 증인 없이도 증거가 돼요. 끝까지 파고들게요.
 
 079. SIMONE: Ótimo. Eu já levei o caso informalmente a uma promotora de confiança, e ela está aguardando. Mas tem um prazo: quando a Aurora perceber que a gente está olhando, os papéis vão sumir. Então rápido, e silencioso.
-     시모니: 좋아요. 신뢰하는 검사에게 비공식으로 사건을 알렸고 대기 중이에요. 하지만 기한이 있어요. 오로라가 우리가 보는 걸 알면 서류가 사라질 거예요. 그러니 빠르고 조용하게요.
+     시모니: 좋아요. 신뢰하는 검사에게 비공식으로 사건을 알렸고 대기 중이에요. 하지만 기한이 있어요. 아우로라가 우리가 보는 걸 알면 서류가 사라질 거예요. 그러니 빠르고 조용하게요.
 
 ### 장면 7 — 호텔 로비 라운지, 초저녁 (로드리구가 보낸 비앙카의 끈질긴 접근과 출처·정보 점수 매기기)
 080. BIANCA: Carlos! Que surpresa boa, eu estava passando aqui perto e pensei: será que ele ainda está nesse hotel? Deixa eu olhar para você, está com cara de quem dormiu pouco e pensou muito, e isso, sinceramente, te cai bem. O Rodrigo me pediu para trazer o convite impresso da festa e para te levar a um jantar de boas-vindas, então você não pode me dizer não.
@@ -273,13 +273,13 @@
      카이우: 안녕하세요, 비앙카, 반가워요. 초대장은 정중히 받겠지만 저녁 식사는 저기 로비 한가운데 소파에 앉아서 얘기해요, 불도 밝고 사람도 많고 제 커피를 아는 웨이터도 있으니까요. 그리고 제가 의심 많다고 하기 전에 안쪽 의자에 신문을 접어 든 아저씨를 봐요, 20분째 같은 면이에요.
 
 082. BIANCA: Eu não tinha reparado, ou fingi que não reparei, que é o que eu faço melhor. Pois então senta aqui do meu lado, assim ele vê o que o Rodrigo quer que ele veja. Você tem um jeito de escutar que eu não encontro em ninguém da agência, sabia? Os outros olham para a minha boca e esperam a próxima frase, e você olha nos meus olhos e espera a próxima verdade. Eu já reservei uma mesa para dois, em nome do Carlos, num lugar lindo a dez minutos daqui.
-     비앙카: 못 봤어요, 아니면 못 본 척했어요, 제가 제일 잘하는 거죠. 그럼 여기 내 옆에 앉아요, 그래야 그가 로드리구가 보여 주고 싶은 걸 봐요. 당신은 에이전시 누구에게서도 못 본 방식으로 들어요, 알아요? 다른 사람들은 내 입술을 보며 다음 문장을 기다리는데 당신은 눈을 보며 다음 진실을 기다려요. 제가 이미 카를루스 이름으로 10분 거리의 멋진 곳에 2인 테이블을 예약했어요.
+     비앙카: 못 봤어요, 아니면 못 본 척했어요, 제가 제일 잘하는 거죠. 그럼 여기 내 옆에 앉아요, 그래야 저 사람이 로드리구가 보여 주고 싶은 걸 봐요. 당신은 에이전시 누구에게서도 못 본 방식으로 들어요, 알아요? 다른 사람들은 내 입술을 보며 다음 문장을 기다리는데 당신은 눈을 보며 다음 진실을 기다려요. 제가 이미 카를루스 이름으로 10분 거리의 멋진 곳에 2인 테이블을 예약했어요.
 
 083. KAIO: Você reservou uma mesa no meu nome sem eu saber? Isso, no meu trabalho, se chama emitir documento sem procuração, e dá multa. Brincadeira. Eu agradeço a gentileza, mas hoje eu tenho uma reunião de vídeo com a minha diretoria às oito, e quem vai ao jantar sem terminar o dever de casa acaba esquecendo o nome da própria empresa. Posso te oferecer vinte minutos de café com pão de queijo, aqui, à vista de todo mundo?
      카이우: 제 이름으로 제가 모르는 사이 예약했다고요? 제 일에서는 위임장 없는 문서 발급이라고 해서 벌금이 나와요. 농담이에요. 호의는 고맙지만 오늘 8시에 이사회와 화상 회의가 있고, 숙제를 안 끝내고 저녁 먹으러 가면 자기 회사 이름도 잊어버려요. 여기 모두가 보이는 데서 커피와 파웅 지 케이주로 20분은 대접할 수 있어요.
 
 084. BIANCA: Vinte minutos, que homem mais econômico. Está bem, eu aceito o café, mas só porque a sua mão fica tão elegante em volta da xícara que eu fico com vontade de pintar. Olha, eu vou te contar uma coisa que eu não deveria: se eu voltar sem você ter dito sim para o jantar, o Rodrigo faz uma cara que eu conheço bem, e depois ele pergunta quantos minutos, quantas frases e que roupa você usava. Ele cronometra até o meu dentista, e hoje o dentista rendeu uma desculpa ótima.
-     비앙카: 20분이라니, 정말 알뜰한 남자네요. 좋아요, 커피는 받을게요, 당신 손이 찻잔을 감싼 모습이 너무 우아해서 그림이 그리고 싶어지니까요. 있잖아요, 말하면 안 되는 걸 말할게요, 당신이 저녁에 예스를 안 했는데 제가 돌아가면 로드리구가 제가 잘 아는 표정을 짓고 몇 분, 몇 마디, 무슨 옷을 입었는지까지 물어요. 치과까지 시간을 재는데, 오늘 치과가 아주 좋은 핑계가 됐어요.
+     비앙카: 20분이라니, 정말 알뜰한 남자네요. 좋아요, 커피는 받을게요, 당신 손이 찻잔을 감싼 모습이 너무 우아해서 그림으로 그리고 싶어지니까요. 있잖아요, 말하면 안 되는 걸 말할게요, 당신이 저녁에 예스를 안 했는데 제가 돌아가면 로드리구가 제가 잘 아는 표정을 짓고 몇 분, 몇 마디, 무슨 옷을 입었는지까지 물어요. 치과까지 시간을 재는데, 오늘 치과가 아주 좋은 핑계가 됐어요.
 
 085. KAIO: Um chefe que cronometra a ida ao dentista não está cuidando de ninguém, Bianca, está segurando uma corda, e eu prefiro não participar de cabo de guerra com a sua agenda. Mas deixa eu te dizer uma coisa que eu faço por hábito de auditor: quando uma mensagem chega por uma moça bonita, eu não confundo a moça com a mensagem. Você é a mensageira, e mensageira não é fonte. Eu pergunto sempre três coisas: quem disse, como essa pessoa soube, e quem mais confirma.
      카이우: 치과 가는 시간까지 재는 상사는 누구를 돌보는 게 아니라 줄을 쥐고 있는 거예요, 비앙카, 저는 당신 일정을 두고 줄다리기하고 싶지 않아요. 하지만 감사 일을 하면서 생긴 습관을 하나 말할게요, 예쁜 사람이 메시지를 가져와도 저는 그 사람과 메시지를 헷갈리지 않아요. 당신은 전령이고 전령은 출처가 아니에요. 늘 세 가지를 물어요, 누가 말했는지, 그 사람이 어떻게 알았는지, 또 누가 확인해 주는지요.
@@ -336,7 +336,7 @@
      비앙카: 하하하, 점수 추첨에서 지고 공짜 수업을 받았으니 최고의 상이에요. 오늘 처음으로 관객 없이 웃었고 그 소리에 거의 놀랐어요. 돌아가서 로드리구에게 카를루스는 불가능한 사람이라고, 저녁도 테라스도 안 가고 계약서 읽듯 파웅 지 케이주를 먹는다고 말할게요.
 
 103. KAIO: Pode dizer, que isso é verdade e verdade a gente nunca precisa lembrar. Diz também que eu falei da minha cachorra Pipoca por cinco minutos e que perguntei duas vezes o preço do estacionamento do hotel. Detalhe pequeno e chato é o que dá cara de real. Agora levanta, ri um pouco mais baixo, e repete comigo, bem alto, para o jornal ouvir: você é impossível, Carlos!
-     카이우: 그렇게 말해요, 사실이니 기억할 필요도 없어요. 제가 강아지 푸치카 얘기를 5분 했고 호텔 주차 요금을 두 번 물었다고도 해요. 작고 지루한 세부가 진짜처럼 보이게 하거든요. 이제 일어나서 조금 더 낮게 웃고 신문이 들리게 크게 따라 해요, 당신 정말 불가능한 사람이에요, 카를루스!
+     카이우: 그렇게 말해요, 사실이니 기억할 필요도 없어요. 제가 강아지 피포카 얘기를 5분 했고 호텔 주차 요금을 두 번 물었다고도 해요. 작고 지루한 세부가 진짜처럼 보이게 하거든요. 이제 일어나서 조금 더 낮게 웃고 신문이 들리게 크게 따라 해요, 당신 정말 불가능한 사람이에요, 카를루스!
 
 104. BIANCA: Você é impossível, Carlos! Eu jamais vou conseguir te levar a lugar nenhum! Saiu bom? Eu pareço sincera demais quando é verdade. Fica tranquilo, eu entro no carro, o Walter me leva, e eu vou dormir sem o telefone no travesseiro. As fotos das notas eu mando quando a casa estiver quieta, como combinamos, e nada antes disso.
      비앙카: 당신 정말 불가능한 사람이에요, 카를루스! 나는 절대 당신을 어디에도 못 데려가겠어요! 잘 나왔어요? 진짜일 때는 제가 너무 진지해 보여요. 걱정 말아요, 차에 타면 월테르가 데려다주고 베개 위에 전화기 올리지 않고 잘게요. 계산서 사진은 집이 조용해지면 약속대로 보낼게요, 그 전엔 아무것도 안 해요.
@@ -346,7 +346,7 @@
 
 ### 장면 8 — 호텔 방, 저녁 (엘레나와 위험·역할 정리)
 106. HELENA: Eu li os três relatórios: o seu, o do Tadeu e o da delegada. A imagem está ficando clara, e eu confesso que me incomoda. O dinheiro do ouro está sendo lavado por meio de uma agência bonita, com festas e políticos, e por uma moça de vinte e sete anos que sabe demais.
-     엘레나: 세 보고서를 읽었어요. 당신, 타데우, 형사반장 것. 그림이 선명해지고 솔직히 불편해요. 금 돈이 파티와 정치인이 있는 예쁜 에이전시를 통해 세탁되고, 너무 많이 아는 스물일곱 살 여성이 있어요.
+     엘레나: 세 보고서를 읽었어요. 당신, 타데우, 경감님 것. 그림이 선명해지고 솔직히 불편해요. 금 돈이 파티와 정치인이 있는 예쁜 에이전시를 통해 세탁되고, 너무 많이 아는 스물일곱 살 여성이 있어요.
 
 107. KAIO: A Bianca é a nossa janela para dentro, chefe. Mas eu tenho medo de usá-la demais. Se o Rodrigo descobrir que ela falou comigo, a Leilani pode ser só a primeira.
      카이우: 비앙카는 안으로 들어가는 우리의 창이에요, 팀장님. 하지만 지나치게 쓸까 봐 겁나요. 로드리구가 그녀가 저와 말한 걸 알면 레일라니는 시작일 뿐일 수 있어요.
@@ -358,7 +358,7 @@
      카이우: 전적으로 동의해요. 하지만 내일 파티는요? 안 가면 로드리구가 이상하게 생각할 거예요. 가면 그의 집 안으로 들어가는 거고요.
 
 110. HELENA: Você vai. A festa é a melhor chance de ver quem passa por ali e como o dinheiro se mexe. Mas você não vai sozinho no escuro. A Simone coloca duas viaturas à paisana e o Tadeu fica na escuta, e eu quero um procedimento de saída combinado.
-     엘레나: 가요. 파티는 누가 지나가고 돈이 어떻게 움직이는지 볼 최고의 기회예요. 하지만 어둠 속에 혼자 가지 않아요. 시모니가 사복 차량 두 대를 대기시키고 타데우가 청취하고, 탈출 절차도 정해 둡니다.
+     엘레나: 가요. 파티는 누가 지나가고 돈이 어떻게 움직이는지 볼 최고의 기회예요. 하지만 어둠 속에 혼자 가지 않아요. 시모니가 사복 차량 두 대를 대기시키고 타데우가 도청하고, 탈출 절차도 정해 둬요.
 
 111. KAIO: Um sinal de saída. Posso dizer, por exemplo, que a minha mãe está me ligando, e que eu preciso atender. Eu duvido que alguém desconfie de um homem que atende a mãe.
      카이우: 탈출 신호요. 예를 들어 어머니가 전화하신다고 받아야 한다고 말할 수 있어요. 어머니 전화를 받는 남자를 의심할 사람은 없을 거예요.
@@ -405,7 +405,7 @@
 
 ### 장면 10 — 호텔 방, 밤 (로드리구의 전화)
 125. RODRIGO: Carlos? Aqui é o Rodrigo. Desculpa ligar tão tarde, mas eu estava pensando em você e na nossa conversa. Eu não queria que você achasse que eu esqueci do convite.
-     로드리구: 카를루스? 로드리구예요. 이렇게 늦게 전화해서 미안해요, 당신과 우리 대화를 생각하고 있었어요. 초대를 잊었다고 생각하실까 봐서요.
+     로드리구: 카를루스? 로드리구예요. 이렇게 늦게 전화해서 미안해요, 당신과 우리 대화를 생각하고 있었어요. 초대를 잊었다고 생각할까 봐서요.
 
 126. KAIO: Imagina, Rodrigo, eu estava acordado. Já falei com a minha diretoria, e eles gostaram do orçamento. Eu vou à festa de sábado, com muito prazer.
      카이우: 별말씀을요, 로드리구, 깨어 있었어요. 이사회와 이미 얘기했는데 견적을 마음에 들어 해요. 토요일 파티에 기꺼이 가겠습니다.
@@ -417,7 +417,7 @@
      카이우: 센터 노르치 쇼핑, 2층, 6시, 검은 차, 월테르. 적었어요. 특별한 복장이 있나요? 정장 입고 갔는데 다들 반바지면 곤란해서요.
 
 129. RODRIGO: Ha, ha! Vai à vontade, camisa social e calça, sem gravata. É uma festa de negócios, mas é uma festa. Ah, e, Carlos, uma coisa que eu esqueci de perguntar: como é que você chegou até nós? Quem indicou a Aurora para a sua empresa?
-     로드리구: 하하! 편하게 오세요, 셔츠와 바지, 넥타이는 없이요. 사업 파티지만 파티니까요. 아, 그리고 카를루스, 물어보는 걸 잊었는데 우리 회사를 어떻게 알게 됐어요? 누가 오로라를 추천했나요?
+     로드리구: 하하! 편하게 오세요, 셔츠와 바지, 넥타이는 없이요. 사업 파티지만 파티니까요. 아, 그리고 카를루스, 물어보는 걸 잊었는데 우리 회사를 어떻게 알게 됐어요? 누가 아우로라를 추천했나요?
 
 130. KAIO: Foi uma indicação de um colega da área de bebidas, que trabalhou com vocês há uns dois anos. Não me lembro bem do nome dele, mas ele falou muito bem do seu trabalho e do cuidado que vocês têm com a privacidade.
      카이우: 2년쯤 전에 함께 일한 음료 업계 동료가 추천했어요. 이름은 정확히 기억 안 나지만 당신의 작업과 사생활 보호에 대한 신경을 크게 칭찬했어요.
@@ -451,7 +451,7 @@
      엘레나: 아니면 사법부까지 가지 않은 문제에서 누군가를 빼내려고 낸 걸 수도 있어요. 레일라니의 실종과 맞아요. 결론을 내리고 싶진 않지만 한 달 전 그 이름의 모델이 체포되거나 불심검문을 받았는지 시모니가 찾았으면 해요.
 
 140. KAIO: Eu falo com a delegada de manhã cedo. E amanhã, na festa, eu vou ficar atento a qualquer menção a esse assunto. Se alguém falar fiança, eu escuto.
-     카이우: 아침 일찍 형사반장과 얘기할게요. 내일 파티에서는 그 주제에 대한 언급에 주의할게요. 누가 보증 얘기를 하면 들을게요.
+     카이우: 아침 일찍 경감님과 얘기할게요. 내일 파티에서는 그 주제에 대한 언급에 주의할게요. 누가 보증 얘기를 하면 들을게요.
 
 141. HELENA: Muito bem. Mais uma vez: você não é herói, você é observador. Entra, olha, ouve, sai. O Tadeu coloca um microtransmissor na sua caneta, e a gente testa de manhã.
      엘레나: 좋아요. 다시 말하지만 당신은 영웅이 아니라 관찰자예요. 들어가서 보고 듣고 나와요. 타데우가 펜에 초소형 송신기를 넣고 아침에 시험해요.
@@ -478,7 +478,7 @@
      카이우: 안녕히 주무세요, 팀장님. 잘 자요, 타데우. 내일 봐요.
 
 149. BIANCA: Carlos, desculpa mandar mensagem de novo, mas eu preciso te avisar de uma coisa antes da festa. Não confie em ninguém que chegar depois das oito, e não aceite carona de volta com ninguém que o Rodrigo apresentar.
-     비앙카: 카를루스, 또 메시지 보내서 미안해요, 파티 전에 꼭 알려야 할 게 있어요. 8시 이후에 오는 사람은 아무도 믿지 말고, 로드리구가 소개하는 사람의 귀가 차는 타지 마요.
+     비앙카: 카를루스, 또 메시지 보내서 미안해요, 파티 전에 꼭 알려야 할 게 있어요. 8시 이후에 오는 사람은 아무도 믿지 말고, 로드리구가 소개하는 사람의 차는 돌아올 때 얻어 타지 마요.
 
 150. KAIO: Entendi. Por que depois das oito? O que muda?
      카이우: 알겠어요. 왜 8시 이후죠? 뭐가 달라져요?
@@ -493,13 +493,13 @@
      엘레나: 카이우, 패널로 메시지를 읽었는데 우리 시간 창은 이제 8시예요. 그때까지 있으려면 타데우가 농장 위치를 알아야 해요, 팀이 눈 감고 갈 수는 없으니까요.
 
 154. TADEU: Eu mapeio o trajeto do motorista Walter desde o shopping. Vou pedir à delegada as imagens das câmeras da rodovia, e com isso eu reconstruo a rota, mesmo se ele fizer desvios. Você só precisa estar no carro certo, na hora certa.
-     타데우: 쇼핑몰부터 기사 월테르의 경로를 지도에 그릴게요. 반장님께 고속도로 카메라 영상을 요청해 우회해도 경로를 복원해요. 당신은 맞는 차에, 맞는 시간에 타 있기만 하면 돼요.
+     타데우: 쇼핑몰부터 기사 월테르의 경로를 지도에 그릴게요. 경감님께 고속도로 카메라 영상을 요청해 우회해도 경로를 복원해요. 당신은 맞는 차에, 맞는 시간에 타 있기만 하면 돼요.
 
 155. KAIO: E se ele me pedir o celular na entrada? Muita festa dessas pede para deixar o aparelho na portaria.
      카이우: 입구에서 휴대전화를 달라고 하면요? 이런 파티는 대개 휴대전화를 경비실에 맡기라고 해요.
 
 156. HELENA: Então você entrega o celular limpo do Carlos, aquele do cachorro Pipoca, e leva escondido o aparelho secundário, o da caneta. Se pedirem a caneta, é assinatura de contrato, e você diz que quer assinar durante a festa.
-     엘레나: 그럼 푸치카 강아지가 있는 깨끗한 카를루스 전화기를 내주고, 보조 기기, 즉 펜에 든 것을 숨겨 가요. 펜을 달라고 하면 계약서 서명용이고 파티 중에 서명하고 싶다고 말해요.
+     엘레나: 그럼 피포카 강아지가 있는 깨끗한 카를루스 전화기를 내주고, 보조 기기, 즉 펜에 든 것을 숨겨 가요. 펜을 달라고 하면 계약서 서명용이고 파티 중에 서명하고 싶다고 말해요.
 
 157. KAIO: Entendido. Eu vou assinar um contrato falso com uma caneta de verdade, e transmitir a verdade com uma caneta falsa. Ironia pura.
      카이우: 알겠어요. 진짜 펜으로 가짜 계약서를 서명하고 가짜 펜으로 진실을 전송하는 거네요. 순수한 아이러니예요.

@@ -29,13 +29,13 @@
      엘레나: 안녕하세요, 여러분. 시작하기 전에 정리부터 하죠. 마르쿠스 벨로주가 지난주에 약속한 서류를 드디어 넘기기로 했으니, 누구도 즉흥적으로 굴지 않았으면 합니다.
 
 002. KAIO: Uai, dona Helena, o sotaque mineiro está contagiando a sala inteira. Mas está certo: a Construtora Alvorada ganhou a obra do complexo viário, e a Pilar Engenharia subcontratou quase tudo.
-     카이우: 엘레나 팀장님, 미나스 사투리가 방 전체에 옮겠어요. 아무튼 맞습니다. 알보라다 건설이 도로 복합 단지 공사를 따냈고, 필라 엔지니어링이 거의 전부를 하청받았죠.
+     카이우: 엘레나 팀장님, 미나스 사투리가 방 전체에 옮고 있네요. 아무튼 맞습니다. 알보라다 건설이 도로 복합 단지 공사를 따냈고, 필라르 엔지니어링이 거의 전부를 하청받았죠.
 
 003. HELENA: Exato. E o que me incomoda é o tamanho da fatura. Os boletins de medição da Pilar mostram uma quantidade de aço e concreto que eu não consigo achar no canteiro de obras nem de binóculo.
-     엘레나: 맞아요. 그리고 거슬리는 건 청구서 규모예요. 필라의 측정 보고서에 적힌 철근과 콘크리트 양은 공사 현장 어디에서도, 쌍안경으로도 찾을 수가 없어요.
+     엘레나: 맞아요. 그리고 거슬리는 건 청구서 규모예요. 필라르의 측정 보고서에 적힌 철근과 콘크리트 양은 공사 현장 어디에서도, 쌍안경으로도 찾을 수가 없어요.
 
-004. JÚLIA: Eu fiz as contas ontem à noite. Se os números dos boletins estiverem certos, a ponte teria que estar duas vezes maior do que aparece nas fotos de satélite.
-     줄리아: 제가 어젯밤에 계산해 봤어요. 보고서 숫자가 맞다면 다리가 위성 사진에 보이는 것보다 두 배는 커야 해요.
+004. JÚLIA: Eu fiz as contas ontem à noite. Se os números dos boletins estiverem certos, o viaduto teria que estar duas vezes maior do que aparece nas fotos de satélite.
+     줄리아: 제가 어젯밤에 계산해 봤어요. 보고서 숫자가 맞다면 고가도로가 위성 사진에 보이는 것보다 두 배는 커야 해요.
 
 005. BRUNO: Isso tem cara de superfaturamento clássico. Na polícia, a gente dizia que o papel aceita tudo, mas o papel também deixa rastro, e é o rastro que a gente procura.
      브루누: 전형적인 과다 청구처럼 보이네요. 경찰 시절에 종이는 뭐든 받아 준다고들 했지만, 종이도 흔적을 남기고, 우리가 찾는 건 그 흔적이죠.
@@ -44,7 +44,7 @@
      엘레나: 브루누, 그 말 기억해 둬요. 오늘 그게 수업이 될 테니까. 마르쿠스가 서류 상자를 가져오는데, 정밀 점검을 하기 전에는 여기 누구도 아무것도 믿지 않을 겁니다.
 
 007. TADEU: Oxente, eu já separei a mesa de luz, a lâmpada ultravioleta e o scanner. Só falta o café, visse? Sem café, minha desconfiança fica meio fraca.
-     타데우: 어머나, 저는 라이트 테이블이랑 자외선 램프, 스캐너까지 이미 준비했어요. 커피만 있으면 돼요, 아시죠? 커피 없으면 제 의심이 좀 약해지거든요.
+     타데우: 세상에, 저는 라이트 테이블이랑 자외선 램프, 스캐너까지 이미 준비했어요. 커피만 있으면 돼요, 아시죠? 커피 없으면 제 의심이 좀 약해지거든요.
 
 008. HELENA: O café está na copa, Tadeu, e quem fez fui eu, então é forte. Kaio, você fica responsável pelo encontro com o Marcos, e os dois novatos acompanham tudo de perto.
      엘레나: 커피는 탕비실에 있어요, 타데우. 제가 내렸으니 진할 거예요. 카이우, 마르쿠스와의 만남은 당신 담당이고, 신입 둘은 가까이서 지켜봐요.
@@ -55,7 +55,7 @@
 010. HELENA: Ele jura que não. Mesmo assim, eu estou com a pulga atrás da orelha desde que ele pediu pra mudar o horário duas vezes. Gente nervosa muda de horário, e gente vigiada também.
      엘레나: 본인은 아니라고 맹세해요. 그래도 시간을 두 번이나 바꿔 달라고 한 뒤로 저는 찜찜해요. 불안한 사람도 시간을 바꾸고, 감시당하는 사람도 그러니까요.
 
-011. KAIO: Então a gente faz o percurso de verificação antes, e eu só me aproximo se o caminho estiver limpo. Se aparecer qualquer trem estranho, a gente aborta e remarca.
+011. KAIO: Então a gente faz o percurso de verificação antes, e eu só me aproximo se o caminho estiver limpo. Se aparecer qualquer coisa estranha, a gente aborta e remarca.
      카이우: 그럼 먼저 감시 확인 경로를 돌고, 길이 깨끗할 때만 접근하겠습니다. 이상한 게 하나라도 보이면 중단하고 다시 잡죠.
 
 012. HELENA: É isso. Nada de heroísmo. Heroísmo em operação de campo costuma terminar em relatório de incidente, e eu detesto escrever relatório de incidente.
@@ -68,45 +68,45 @@
      줄리아: 저는 "버스가 늦었어요" 같은 평범한 문장이 좋아요. 누가 들어도 그냥 브라질리아 사람의 불평으로 들릴 테니까요.
 
 015. HELENA: Aprovado. E se a frase for "o ônibus quebrou", todo mundo sai do local sem olhar pra trás, nem pra pegar o guarda-chuva. Alguém tem dúvida sobre o procedimento?
-     엘레나: 승인. 그리고 "버스가 고장 났어요"라고 하면 우산을 챙기러도 돌아보지 말고 모두 현장을 떠나는 겁니다. 절차에 대해 의문 있는 사람?
+     엘레나: 승인. 그리고 "버스가 고장 났어요"라고 하면 우산을 챙기러 돌아가지도 뒤돌아보지도 말고 모두 현장을 떠나는 겁니다. 절차에 대해 의문 있는 사람?
 
 016. BRUNO: Nenhuma, chefe. Só uma curiosidade: a senhora sempre soube fazer café tão forte, ou isso é um tipo de interrogatório lento que a gente ainda não percebeu?
-     브루누: 없습니다, 팀장님. 호기심 하나만요. 커피를 원래 그렇게 진하게 내리셨나요, 아니면 우리가 모르는 느린 심문 같은 건가요?
+     브루누: 없습니다, 팀장님. 호기심 하나만요. 커피를 원래부터 그렇게 진하게 내릴 줄 아셨나요, 아니면 우리가 모르는 느린 심문 같은 건가요?
 
 
 ### 장면 2 — 카이우의 휴대전화, 같은 날 아침 (네이지 부인의 매일 전화)
 017. NEIDE: Meu filho, você comeu? Eu liguei cedo porque sonhei que você estava magro, e eu acordei com o coração apertado. Me diz que tomou café da manhã.
-     네이지 부인: 아들아, 밥은 먹었니? 네가 마른 꿈을 꾸고 가슴이 답답해서 일찍 전화했다. 아침 먹었다고 말해 다오.
+     네이지: 아들아, 밥은 먹었니? 네가 마른 꿈을 꾸고 가슴이 답답해서 일찍 전화했다. 아침 먹었다고 말해 다오.
 
 018. KAIO: Tomei sim, mãe, pão com queijo e um café bem forte. A senhora não precisa se preocupar tanto, tá? Eu estou do mesmo tamanho de sempre, tá ligado?
      카이우: 먹었어요, 엄마. 빵이랑 치즈, 진한 커피로요. 그렇게 걱정 안 하셔도 돼요, 네? 저 늘 그대로예요, 아시죠?
 
 019. NEIDE: Do mesmo tamanho porque você sempre foi magro. Mas deixa pra lá. Você viu o jogo de ontem do Tijuca Atlético? Eu quase passei mal na frente da televisão.
-     네이지 부인: 늘 말랐으니 그대로겠지. 아무튼 됐다. 어제 치주카 아틀레치쿠 경기 봤니? 텔레비전 앞에서 쓰러질 뻔했다.
+     네이지: 늘 말랐으니 그대로겠지. 아무튼 됐다. 어제 치주카 아틀레치쿠 경기 봤니? 텔레비전 앞에서 쓰러질 뻔했다.
 
 020. KAIO: Vi o final, mãe. O Azulão tomou gol aos quarenta e cinco do segundo tempo. Caraca, aquilo foi covardia, o goleiro saiu da área como se estivesse procurando o ônibus.
      카이우: 끝부분만 봤어요, 엄마. 아줄랑이 후반 45분에 골을 먹었죠. 아이고, 그건 너무했어요. 골키퍼가 버스 찾으러 나가는 사람처럼 골문을 비웠잖아요.
 
 021. NEIDE: Eu falei pro seu pai, que Deus o tenha, que time que sofre assim é time que tem fé. No domingo eu acendi uma vela na missa e pedi pelo zagueiro, aquele rapaz moreno.
-     네이지 부인: 네 아버지, 하느님이 돌보시길, 에게 그랬단다. 그렇게 고생하는 팀은 믿음이 있는 팀이라고. 일요일 미사에서 초를 켜고 그 수비수, 그 거무스름한 청년을 위해 기도했어.
+     네이지: 돌아가신 네 아버지한테도 그랬단다. 그렇게 고생하는 팀은 믿음이 있는 팀이라고. 일요일 미사에서 초를 켜고 그 수비수, 피부가 가무잡잡한 그 청년을 위해 기도했어.
 
 022. KAIO: A senhora rezando pelo zagueiro do Tijuca já merecia um prêmio. E a dona Cleuza, a vizinha da igreja evangélica, continua torcendo pro time rival só pra implicar com a senhora?
      카이우: 엄마가 수비수를 위해 기도하시는 걸로 이미 상 받으셔야겠어요. 그리고 개신교 교회 다니는 이웃 클레우자 아주머니는 엄마 약 올리려고 아직도 라이벌 팀 응원하세요?
 
 023. NEIDE: Ela torce, mas ontem trouxe um bolo de fubá pra mim e disse que, se o Tijuca cair de divisão, a oração dela também vale. Eu respeito muito aquela mulher, ela é de coração bom.
-     네이지 부인: 응원은 하는데, 어제는 나한테 옥수수 케이크를 가져와서는 치주카가 강등되면 자기 기도도 효력이 있대. 그 사람 정말 존경한다, 마음이 착해.
+     네이지: 응원은 하는데, 어제는 나한테 옥수수 케이크를 가져와서는 치주카가 강등되면 자기 기도도 효력이 있대. 그 사람 정말 존경한다, 마음이 착해.
 
 024. KAIO: Isso é que é ecumenismo à brasileira: bolo de fubá, vela de missa e culto na mesma rua. Se o político da cidade fizesse metade disso, a gente já tinha resolvido o país.
      카이우: 그게 바로 브라질식 에큐메니즘이네요. 옥수수 케이크, 미사 초, 예배가 한 골목에. 시장님이 그 반만 해도 나라 문제가 풀렸을 거예요.
 
 025. NEIDE: Falando em político, o prefeito prometeu consertar o viaduto aqui perto e já faz três anos. Eu disse pra dona Cleuza que ele conserta no dia em que o Tijuca ganhar a Libertadores.
-     네이지 부인: 정치 얘기가 나왔으니 말인데, 시장이 이 근처 고가도로 고친다고 약속한 지 벌써 3년이다. 클레우자한테 그랬어, 치주카가 리베르타도레스 우승하는 날에나 고칠 거라고.
+     네이지: 정치 얘기가 나왔으니 말인데, 시장이 이 근처 고가도로 고친다고 약속한 지 벌써 3년이다. 클레우자한테 그랬어, 치주카가 리베르타도레스 우승하는 날에나 고칠 거라고.
 
 026. KAIO: Mãe, esse viaduto vai ser inaugurado antes do dia do juízo. Olha, eu preciso desligar, que tenho uma reunião importante de trabalho com uns documentos de obra.
      카이우: 엄마, 그 고가도로는 최후의 심판 날 전에는 개통될 거예요. 저 이제 끊어야 해요. 공사 서류 관련 중요한 회의가 있거든요.
 
 027. NEIDE: Documentos de obra? Seu trabalho de comércio exterior é muito estranho, meu filho. Mas tudo bem, eu não pergunto. Come direito no almoço e manda um beijo pra Luíza.
-     네이지 부인: 공사 서류라니? 네 통상 쪽 일은 참 이상하구나, 아들아. 그래도 됐다, 안 물으마. 점심 잘 챙겨 먹고 루이자한테 뽀뽀 전해 주렴.
+     네이지: 공사 서류라니? 네 통상 쪽 일은 참 이상하구나, 아들아. 그래도 됐다, 안 물으마. 점심 잘 챙겨 먹고 루이자한테 뽀뽀 전해 주렴.
 
 028. KAIO: Mando, sim, mãe. Um beijo pra senhora também, e diz pra dona Cleuza que eu agradeço o bolo, mesmo sem ter provado. Tchau, tchau.
      카이우: 전할게요, 엄마. 엄마께도 뽀뽀를 보내요. 그리고 클레우자 아주머니께 케이크 고맙다고 전해 주세요, 제가 먹어 보진 못했지만요. 안녕히 계세요.
@@ -129,7 +129,7 @@
      카이우: 좋아요, 브루누. 볼펜은 반대로 종이를 눌러서 홈을 남기죠. 손전등을 비스듬히 비추면 필압이 보여요. 복사해서 붙인 서명에는 필압이 전혀 없습니다.
 
 034. JÚLIA: E se a pessoa usar uma caneta e assinar de verdade, mas com data errada? Isso também se descobre pelo papel?
-     줄리아: 서명을 진짜 펜으로 했는데 날짜가 틀렸다면요? 그것도 종이로 알 수 있나요?
+     줄리아: 직접 진짜로 서명했는데 날짜가 틀렸다면요? 그것도 종이로 알 수 있나요?
 
 035. KAIO: Às vezes. Se o papel tiver marca d'água de um lote que só foi vendido no ano passado, e o documento é de cinco anos atrás, a mentira se entrega sozinha. Aí entra a luz do Tadeu.
      카이우: 가끔은요. 종이에 지난해에야 판매된 제조 묶음의 워터마크가 있는데 문서는 5년 전 것이라면 거짓말이 저절로 드러나죠. 거기서 타데우의 조명이 등장합니다.
@@ -141,12 +141,12 @@
      브루누: 그럼 2020년 보고서가 클럽 간판처럼 빛나면 누군가 지금 인쇄해서 옛날 날짜를 넣었다는 거네요. 꽤 쓸모 있네요, 타데우.
 
 038. KAIO: Segundo ponto: a sequência numérica. Nota fiscal, ordem de serviço e boletim de medição têm número. Se a Pilar emitiu o boletim de número cento e dez e depois o cento e nove, tem algo errado.
-     카이우: 둘째, 일련번호입니다. 세금계산서, 작업지시서, 측정 보고서에는 번호가 있어요. 필라가 110번 보고서를 내고 그다음에 109번을 냈다면 뭔가 잘못된 겁니다.
+     카이우: 둘째, 일련번호입니다. 세금계산서, 작업지시서, 측정 보고서에는 번호가 있어요. 필라르가 110번 보고서를 내고 그다음에 109번을 냈다면 뭔가 잘못된 겁니다.
 
 039. JÚLIA: E se houver um buraco na sequência? Tipo cem, cento e um e depois cento e quatro. Isso é suspeito ou só falha de arquivo?
      줄리아: 번호에 구멍이 있으면요? 100, 101, 그다음에 104처럼요. 수상한 건가요, 그냥 문서 보관 실수인가요?
 
-040. KAIO: Pode ser os dois, e por isso a gente não acusa ninguém só com um indício. Buraco de sequência é pergunta, não é resposta. A resposta vem quando três ou quatro pistas apontam pro mesmo lado.
+040. KAIO: Pode ser as duas coisas, e por isso a gente não acusa ninguém só com um indício. Buraco de sequência é pergunta, não é resposta. A resposta vem quando três ou quatro pistas apontam pro mesmo lado.
      카이우: 둘 다일 수 있어요. 그래서 단서 하나로 누구도 비난하지 않습니다. 번호 구멍은 질문이지 답이 아니에요. 답은 서너 개의 단서가 같은 방향을 가리킬 때 나옵니다.
 
 041. BRUNO: Terceiro ponto eu já sei: carimbo. Carimbo de cartório tem borda irregular, a tinta se espalha um pouquinho. Carimbo digital impresso é perfeito demais, e perfeição em documento público cheira a coisa podre.
@@ -176,7 +176,7 @@
      줄리아: 숨은 라벨이요? 파일 안에 있는데 아무도 못 보는 정보, 메타데이터 말씀이세요?
 
 049. TADEU: Isso mesmo, menina. Todo PDF carrega o nome do programa que criou, a data de criação, a data da última modificação e às vezes até o nome do computador. Arretado, né?
-     타데우: 맞아요, 아가씨. PDF는 만든 프로그램 이름, 생성일, 마지막 수정일, 때로는 컴퓨터 이름까지 갖고 있어요. 기가 막히죠?
+     타데우: 맞아요, 줄리아. PDF는 만든 프로그램 이름, 생성일, 마지막 수정일, 때로는 컴퓨터 이름까지 갖고 있어요. 기가 막히죠?
 
 050. BRUNO: Então se o boletim de março de dois mil e vinte e dois foi criado em dois mil e vinte e quatro, o arquivo se entregou sozinho. Dá pra provar isso na Justiça?
      브루누: 그럼 2022년 3월 보고서가 2024년에 만들어졌다면 파일이 스스로 정체를 드러낸 셈이네요. 법정에서 증명할 수 있나요?
@@ -222,11 +222,11 @@
 063. KAIO: Essa foi boa, Júlia. Fala sério, Bruno, você torce pra quem? Eu preciso saber, porque time de coração diz muito sobre o caráter de uma pessoa, tá ligado?
      카이우: 그거 좋았어요, 줄리아. 진지하게 브루누, 어느 팀 응원해요? 알아야겠어요. 응원 팀은 사람 성격을 많이 말해 주거든요, 아시죠?
 
-064. BRUNO: Sou corintiano doente, nasci em São Paulo. Sei que no Rio tem gente que acha que isso é pecado, mas eu já vi título mundial e não vou pedir desculpa por ter ido ao estádio.
-     브루누: 저는 열성 코린치안스 팬이에요, 상파울루에서 태어났거든요. 리우에는 그게 죄라고 생각하는 사람들이 있는 거 알지만, 월드 챔피언도 봤고 경기장 간 걸 사과하진 않을 겁니다.
+064. BRUNO: Sou bandeirantino doente, nasci em São Paulo. Sei que no Rio tem gente que acha que isso é pecado, mas eu já vi título mundial e não vou pedir desculpa por ter ido ao estádio.
+     브루누: 저는 열성 반데이란치스 팬이에요, 상파울루에서 태어났거든요. 리우에는 그게 죄라고 생각하는 사람들이 있는 거 알지만, 월드 챔피언도 봤고 경기장 간 걸 사과하진 않을 겁니다.
 
-065. KAIO: Corintiano! Júlia, chama a segurança. Mas calma, eu respeito. Pior seria se você fosse daqueles que torcem pra time europeu e nunca pisaram num estádio brasileiro.
-     카이우: 코린치안스! 줄리아, 경비 불러요. 근데 진정, 존중합니다. 유럽 팀 응원하면서 브라질 경기장에 한 번도 안 가 본 사람보다는 나으니까요.
+065. KAIO: Bandeirantino! Júlia, chama a segurança. Mas calma, eu respeito. Pior seria se você fosse daqueles que torcem pra time europeu e nunca pisaram num estádio brasileiro.
+     카이우: 반데이란치스! 줄리아, 경비 불러요. 근데 진정, 존중합니다. 유럽 팀 응원하면서 브라질 경기장에 한 번도 안 가 본 사람보다는 나으니까요.
 
 066. JÚLIA: Eu sou da Bahia por parte de mãe e do Vitória por teimosia. Meu pai tentou me converter pro outro time da cidade e perdeu feio, igual ao time dele nos últimos dez anos.
      줄리아: 저는 어머니 쪽이 바이아 출신이고 고집으로 비토리아 팬이에요. 아버지가 같은 도시의 다른 팀으로 개종시키려다 지독하게 졌어요, 지난 10년간 아버지 팀처럼요.
@@ -247,7 +247,7 @@
      브루누: 지난주 만남에서 그 사람 얼굴을 본 뒤로 마르쿠스를 더 믿어요. 이미 내린 결정 때문에 잠을 잃은 사람 같았거든요.
 
 072. KAIO: Isso é sensação, Bruno, não é prova. Mas é uma sensação que vale anotar. Bora terminar o almoço, que daqui a pouco eu preciso sair pro percurso antes do café.
-     카이우: 그건 느낌이지 증거가 아니에요, 브루누. 하지만 적어 둘 가치는 있는 느낌이죠. 점심 마저 해요. 곧 카페 전에 경로 확인하러 나가야 하거든요.
+     카이우: 그건 느낌이지 증거가 아니에요, 브루누. 하지만 적어 둘 가치는 있는 느낌이죠. 점심 마저 해요. 곧 카페에 가기 전에 경로 확인하러 나가야 하거든요.
 
 073. JÚLIA: Vai com Deus, Kaio, e leva o guarda-chuva. O céu de Brasília está com cara de quem vai desabar a qualquer momento.
      줄리아: 조심히 다녀와요, 카이우. 우산도 챙기고요. 브라질리아 하늘이 금방이라도 쏟아질 얼굴이에요.
@@ -264,7 +264,7 @@
      카이우: 옷 가게에 들어왔습니다. 셔츠 하나 보면서 내 뒤에 누가 들어오는지 볼게요. 요령은 지루한 척하는 거죠, 아내를 기다리는 남편처럼요.
 
 077. JÚLIA: Aqui no corredor está tudo limpo. Só passou uma moça com dois carrinhos de bebê e um senhor que reclamava do preço do cafezinho. Ninguém repetiu o rosto.
-     줄리아: 복도는 전부 깨끗해요. 유모차 두 대를 끈 아가씨와 커피 값이 비싸다고 불평하는 아저씨만 지나갔어요. 같은 얼굴이 두 번 보이진 않았어요.
+     줄리아: 복도는 전부 깨끗해요. 유모차 두 대를 끈 젊은 여자와 커피 값이 비싸다고 불평하는 아저씨만 지나갔어요. 같은 얼굴이 두 번 보이진 않았어요.
 
 078. KAIO: Perfeito. Vou sair pela porta lateral e subir pela escada rolante contrária. Se alguém voltar atrás de mim, vai dar na vista. Daqui eu sigo pro café da livraria.
      카이우: 좋아요. 옆문으로 나가 반대편 에스컬레이터로 올라갑니다. 누가 되돌아서 따라오면 눈에 띄겠죠. 여기서 서점 카페로 갑니다.
@@ -294,7 +294,7 @@
      카이우: 열어 보세요. 만지기 전에 한 장씩 촬영하겠습니다. 옆 테이블 부인이 우리를 보고 있지만, 서류보다 브리가데이루에 더 관심이 있어 보이네요.
 
 087. MARCOS: Esses aqui são os boletins que a Pilar enviou. Veja o de número cento e doze, o último do trimestre. Eu estive no canteiro naquela semana e a fundação nem tinha sido concretada.
-     마르쿠스: 이게 필라가 보낸 보고서들이에요. 분기 마지막인 112번을 보세요. 그 주에 제가 현장에 있었는데 기초는 콘크리트도 안 부은 상태였어요.
+     마르쿠스: 이게 필라르가 보낸 보고서들이에요. 분기 마지막인 112번을 보세요. 그 주에 제가 현장에 있었는데 기초는 콘크리트도 안 부은 상태였어요.
 
 088. KAIO: Então o boletim diz que o serviço estava cem por cento pronto e o senhor viu a obra a zero por cento. É uma diferença que se paga com dinheiro público.
      카이우: 그러니까 보고서는 공정이 100퍼센트 끝났다고 하는데 마르쿠스 씨는 현장이 0퍼센트인 걸 보셨군요. 그 차이는 공금으로 지불됩니다.
@@ -373,7 +373,7 @@
      엘레나: 그건 이미 생각했어요. 브루누가 이번 주 그의 집 주변을 눈에 안 띄게 지켜볼 거고, 우리는 그에게 우리하고만 통화하는 일회용 휴대전화를 줄 겁니다.
 
 112. KAIO: Concordo. Mas e se o Marcos perder a coragem e tirar o time de campo? Ele é nossa única fonte dentro da Pilar, e a gente não pode pressionar um homem assustado.
-     카이우: 동의해요. 그런데 마르쿠스가 용기를 잃고 발을 빼면요? 필라 안의 유일한 정보원인데, 겁먹은 사람을 압박할 순 없잖아요.
+     카이우: 동의해요. 그런데 마르쿠스가 용기를 잃고 발을 빼면요? 필라르 안의 유일한 정보원인데, 겁먹은 사람을 압박할 순 없잖아요.
 
 113. HELENA: Não vamos pressionar. A gente vai tratá-lo como o que ele é: um profissional honesto que cometeu um ato de coragem. Você manda uma mensagem curta, de apoio, e mais nada.
      엘레나: 압박하지 않을 겁니다. 그가 누구인지, 용기 있는 행동을 한 정직한 전문가로 대할 거예요. 짧게 응원하는 메시지만 보내고 그 이상은 하지 말아요.
@@ -382,7 +382,7 @@
      카이우: 알겠어요, 지금 보낼게요. 그리고 개인적인 의견 하나. 두렵다는 사람이 두렵지 않다는 사람보다 더 믿음이 가요. 두려움은 위험을 이해한다는 신호니까요.
 
 115. HELENA: Você sempre foi sentimental, Mendonça. Vá pra casa. Amanhã a gente começa a montar a lenda do consultor, e depois de amanhã você aprende o suficiente de contratos árabes pra enganar um advogado.
-     엘레나: 당신은 늘 감상적이었죠, 멘돈사. 집에 가요. 내일 컨설턴트 설정을 만들기 시작하고, 모레엔 사우디 계약을 변호사를 속일 만큼 익혀요.
+     엘레나: 당신은 늘 감상적이었죠, 멘돈사. 집에 가요. 내일 컨설턴트 설정을 만들기 시작하고, 모레엔 사우디 계약에 대해 변호사를 속일 만큼 배워요.
 
 116. KAIO: Só mais uma coisa, chefe. Se o diretor da Alvorada me reconhecer de alguma audiência antiga, a cobertura cai no primeiro minuto. Dá pra checar quem está indo na comitiva?
      카이우: 한 가지만 더요, 팀장님. 알보라다 이사가 옛 청문회 같은 데서 저를 알아보면 신분은 첫 분 만에 무너져요. 수행단에 누가 가는지 확인할 수 있을까요?
@@ -417,13 +417,13 @@
      카이우: 좋아. 이카루 불러, 맥주 가져오고 물류 매니저가 신발 컨테이너 하나를 통째로 잃어버린 농담도 해 달라고 해. 그건 아무리 들어도 안 질려.
 
 126. LUÍZA: Combinado. E Kaio, uma pergunta de professora de história: quando alguém fabrica um documento antigo, o que ele quer que a gente esqueça? Quem escreve a mentira sempre quer apagar algum fato.
-     루이자: 정했어. 그리고 카이우, 역사 교사로서의 질문. 누가 옛날 문서를 꾸며 낼 때 그는 우리가 무엇을 잊길 바랄까? 거짓을 쓰는 사람은 항상 어떤 사실을 지우고 싶어 하거든.
+     루이자: 좋아. 그리고 카이우, 역사 교사로서의 질문. 누가 옛날 문서를 꾸며 낼 때 그는 우리가 무엇을 잊길 바랄까? 거짓을 쓰는 사람은 항상 어떤 사실을 지우고 싶어 하거든.
 
 127. KAIO: Boa pergunta, professora. Quer apagar o dia em que o dinheiro saiu antes da obra existir. Se a gente achar quem mandou criar aquele arquivo em abril de dois mil e vinte e quatro, a história inteira desmonta.
      카이우: 좋은 질문이에요, 선생님. 공사가 있기도 전에 돈이 나간 그날을 지우고 싶은 거지. 2024년 4월에 그 파일을 만들라고 지시한 사람을 찾으면 이야기 전체가 무너져.
 
 128. LUÍZA: Então vai achar. Mas come primeiro, que seu prato está esfriando e eu conheço a sua mãe. Se ela souber que você deixou o frango, a ligação de amanhã vai durar duas horas.
-     루이자: 그럼 찾아내. 하지만 먼저 먹어, 접시 식잖아. 난 당신 어머님을 알아. 닭고기를 남긴 걸 아시면 내일 통화가 두 시간 걸릴 거야.
+     루이자: 그럼 찾아내. 하지만 먼저 먹어, 접시가 다 식잖아. 난 당신 어머님을 알아. 닭고기를 남긴 걸 아시면 내일 통화가 두 시간 걸릴 거야.
 
 129. KAIO: Verdade, comendo. Ah, antes que eu esqueça: o Tadeu mandou um áudio dizendo que o celular do Marcos recebeu duas chamadas de número privado hoje, uma às dezoito e outra às dezenove.
      카이우: 맞네, 먹을게. 아, 잊기 전에. 타데우가 음성 메시지를 보냈는데, 마르쿠스 휴대전화가 오늘 비공개 번호로 전화를 두 번 받았대. 6시와 7시에.

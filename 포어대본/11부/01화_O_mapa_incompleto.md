@@ -134,7 +134,7 @@
 
 
 027. TADEU: Foi essa planilha que descobriu os desvios da obra, lembra? Planilha bonita salva vidas. Mas olha, falando sério, eu fiquei com uma pulga atrás da orelha.
-     타데우: 그 엑셀이 공사 비리 유용을 찾아냈잖아요, 기억나요? 예쁜 엑셀은 사람을 살려요. 근데 진지하게, 저는 찜찜한 게 하나 있어요.
+     타데우: 그 엑셀이 공사 자금 횡령을 찾아냈잖아요, 기억나요? 예쁜 엑셀은 사람을 살려요. 근데 진지하게, 저는 찜찜한 게 하나 있어요.
 
 
 028. KAIO: Pulga atrás da orelha de quê? Fala logo, que o café tá esfriando.
@@ -180,7 +180,7 @@
 
 
 038. NEIDE: Eu falo a mesma coisa pra ela! Nós duas rezamos pelo mesmo motivo: pra você chegar em casa inteiro. Mudando de assunto, você viu o que o vereador do bairro falou na televisão?
-     네이지 부인: 나도 그 사람한테 똑같이 말한단다! 우리 둘은 같은 이유로 기도해, 네가 온전히 집에 돌아오라고. 화제를 바꾸자면, 동네 시의원이 텔레비전에서 한 말 봤니?
+     네이지 부인: 나도 그분한테 똑같이 말한단다! 우리 둘은 같은 이유로 기도해, 네가 온전히 집에 돌아오게 해 달라고. 화제를 바꾸자면, 동네 시의원이 텔레비전에서 한 말 봤니?
 
 
 039. KAIO: Não vi, mãe. O que foi que o homem disse dessa vez?
@@ -245,7 +245,7 @@
      카이우: 저랑요? 그 사람이 제 이름을 알았어요?
 
 
-054. MARLENE: Sabia o seu nome, o seu apelido e até o time de que você torce, Kaio. Eu achei esquisito e anotei: ele conhece detalhes demais para quem se diz um simples funcionário.
+054. MARLENE: Sabia o seu nome, o seu apelido e até o time para o qual você torce, Kaio. Eu achei esquisito e anotei: ele conhece detalhes demais para quem se diz um simples funcionário.
      마를레니: 이름도, 별명도, 심지어 응원하는 팀도 알았어요, 카이우. 이상해서 적어 뒀어요. 그냥 직원이라는 사람치고는 세부 사항을 너무 많이 알아요.
 
 
@@ -254,7 +254,7 @@
 
 
 056. MARLENE: Proteção, mais nada. Disse que perdeu o emprego há um mês, que anda com medo de sair de casa e que só entrega a segunda folha pessoalmente ao Kaio, amanhã à noite, em Brasília.
-     마를레니: 보호요, 그 외엔 없어요. 한 달 전 직장을 잃었고 집 밖에 나가기가 무서우며, 두 번째 장은 내일 밤 브라질리아에서 카이우에게 직접만 주겠다고 했어요.
+     마를레니: 보호요, 그 외엔 없어요. 한 달 전 직장을 잃었고 집 밖에 나가기가 무서우며, 두 번째 장은 내일 밤 브라질리아에서 카이우에게 직접 주겠다고 했어요.
 
 
 057. TADEU: Amanhã à noite? Isso é rápido demais, doutora. Rápido assim parece armadilha, visse?
@@ -300,7 +300,7 @@
 068. HELENA: Exatamente. E nenhum sinal é usado duas vezes: depois de amanhã, as fitas, as revistas e os copos voltam a ser só fitas, revistas e copos. Um sinal repetido vira um hábito, e hábito é o que o inimigo mais gosta de estudar.
      엘레나: 정확해요. 그리고 신호는 한 번 쓰면 다시 쓰지 않아요. 모레면 리본도 잡지도 잔도 다시 그냥 리본, 잡지, 잔이 되죠. 반복된 신호는 습관이 되고, 습관이야말로 적이 가장 즐겨 연구하는 대상이에요.
 
-069. TADEU: E tem a regra dos três, né? Uma vez que você vê uma pessoa é coincidência, duas vezes é curiosidade, três vezes é inimigo. A minha vó em Caruaru já sabia disso sem curso nenhum.
+069. TADEU: E tem a regra dos três, né? Se você vê uma pessoa uma vez, é coincidência, duas vezes é curiosidade, três vezes é inimigo. A minha vó em Caruaru já sabia disso sem curso nenhum.
      타데우: 그리고 3의 법칙도 있죠, 맞죠? 한 사람을 한 번 보면 우연, 두 번이면 호기심, 세 번이면 적. 카루아루의 우리 할머니는 강좌 하나 없이도 이미 아셨어요.
 
 070. HELENA: Sua avó seria uma excelente chefe de contrainteligência. Kaio, e se o Gil acertar os três sinais, mas estiver nervoso demais? Você se aproxima só por causa da fita?
@@ -310,7 +310,7 @@
      카이우: 아니요, 팀장님. 신호는 그가 약속한 사람이라는 걸 말해 주지만, 자유로운 상태인지는 행동이 말해 줘요. 땀을 흘리고 문을 흘끗거리고 마시지도 않으면서 잔만 만지작거리면, 저는 멈춰서 평범한 손님처럼 카운터에서 커피를 시킬 거예요.
 
 072. TADEU: Eu fico numa viatura estacionada, ouvindo você pelo ponto no ouvido. Não vou te seguir; vou olhar quem aparece atrás de você. A gente conversa em código: "padaria" é parada, "pamonha quente" é perigo.
-     타데우: 저는 주차된 차 안에서 귀의 이어폰으로 당신 말을 들을 거예요. 따라가지는 않고 당신 뒤에 누가 나타나는지만 볼 거예요. 암호로 얘기해요. "빵집"은 정차, "뜨거운 파모냐"는 위험이에요.
+     타데우: 저는 주차된 차 안에서 귀의 이어폰으로 당신 말을 들을 거예요. 따라가지는 않고 당신 뒤에 누가 나타나는지만 볼 거예요. 암호로 얘기해요. "빵집"은 멈춤, "뜨거운 파모냐"는 위험이에요.
 
 073. KAIO: Pamonha quente é perigo? Tadeu, na minha terra pamonha é coisa séria, não posso associar isso a risco. Pode ser "angu frio"? Eu não tenho respeito nenhum por angu.
      카이우: 뜨거운 파모냐가 위험이라고요? 타데우, 우리 동네에서 파모냐는 진지한 음식이라 위험과 엮을 수가 없어요. "차가운 앙구"는 어때요? 앙구한테는 제가 존경심이 하나도 없거든요.
@@ -389,9 +389,9 @@
      타데우: 당신을 혼자 걷게 두고 싶은 마음이 달라졌죠. 좋아요, 신호 안정적이에요. 이제 막 터미널에서 나왔죠? 올라가는 에스컬레이터가 목록의 첫 번째예요.
 
 093. KAIO: Tô na frente dela, comprando água numa lanchonete pra ter um motivo de parar. Olhando daqui, no corrimão da direita, lá em cima, tem uma fita azul amarrada com laço duplo. Sinal de reconhecimento número um, confirmado.
-     카이우: 에스컬레이터 앞 간이식당에서 정차할 이유로 물을 사는 중이에요. 여기서 보면 오른쪽 난간 위쪽에 파란 리본이 이중 매듭으로 묶여 있어요. 첫 번째 신호 확인됐어요.
+     카이우: 에스컬레이터 앞 간이식당에서 멈춰 설 이유로 물을 사는 중이에요. 여기서 보면 오른쪽 난간 위쪽에 파란 리본이 이중 매듭으로 묶여 있어요. 첫 번째 신호 확인됐어요.
 
-094. TADEU: Registrei. Só que na tua frente, perto da escada, tem um homem de boné laranja olhando o celular. Pode ser nada, mas o boné chama a atenção, e ele está parado exatamente de frente pra fita.
+094. TADEU: Registrei. Só que na sua frente, perto da escada, tem um homem de boné laranja olhando o celular. Pode ser nada, mas o boné chama a atenção, e ele está parado exatamente de frente pra fita.
      타데우: 기록했어요. 그런데 당신 앞쪽 계단 근처에 주황색 모자를 쓴 남자가 휴대폰을 보고 있어요. 별거 아닐 수도 있지만 모자가 눈에 띄고, 하필 리본 정면에 서 있네요.
 
 095. KAIO: Boné laranja anotado. Vou subir pela escada rolante e só olho pra trás quando chegar lá em cima, fingindo que procuro alguém. Se o laço for duplo, fui eu que combinei com o Gil, e a fita tem a ponta cortada em diagonal, como a gente falou.
@@ -401,7 +401,7 @@
      타데우: 제 레이더 안에 있어요. 첫 구간을 올랐는데 주황 모자는 그 자리에 서 있어요. 아직은 따라오지 않았고 리본만 쳐다봤어요. 리본을 쳐다보는 사람은 그게 신호라는 걸 아는 거예요.
 
 097. KAIO: Boa observação. Então pelo menos um dos dois lados da história sabe ler fita. Agora desço pelo outro lado e atravesso a passarela. Parada número dois: banca de jornal, onde eu finjo que procuro revista de palavras cruzadas.
-     카이우: 좋은 관찰이에요. 그럼 이야기 양쪽 중 적어도 한쪽은 리본을 읽을 줄 안다는 거네요. 이제 반대편으로 내려가 육교를 건너요. 두 번째 정차는 신문 가판대고, 십자말풀이 잡지를 찾는 척할게요.
+     카이우: 좋은 관찰이에요. 그럼 이야기 양쪽 중 적어도 한쪽은 리본을 읽을 줄 안다는 거네요. 이제 반대편으로 내려가 육교를 건너요. 두 번째 지점은 신문 가판대고, 십자말풀이 잡지를 찾는 척할게요.
 
 098. TADEU: Na banca tem uma moça de casaco verde, um senhor de camisa de time e... espera. O boné laranja apareceu de novo, trinta metros atrás de você, do lado da farmácia.
      타데우: 가판대에는 초록 코트 입은 아가씨, 팀 유니폼 입은 아저씨, 그리고... 잠깐. 주황 모자가 또 나타났어요, 당신 뒤 30미터, 약국 옆에요.
@@ -421,7 +421,7 @@
      타데우: 카이우, 파모냐. 반복합니다, 뜨거운 파모냐. 주황 모자가 빵집에 들어와 당신 뒤 두 번째 자리에서 줄을 섰어요. 쇼윈도로 보고 있어요.
 
 103. KAIO: Terceira vez, então. E o copo no balcão está com a tampa pro lado certo, não ao contrário, e tem uma fita vermelha amarrada na alça. Sinal de perigo, Tadeu, no ponto exato onde o Gil devia estar sentado.
-     카이우: 그럼 세 번째네요. 그리고 카운터의 잔은 뚜껑이 거꾸로가 아니라 제대로 덮여 있고, 손잡이에 빨간 리본이 묶여 있어요. 위험 신호예요, 타데우, 질이 앉아 있어야 할 바로 그 자리에요.
+     카이우: 그럼 세 번째네요. 그리고 카운터의 잔은 뚜껑이 거꾸로가 아니라 제대로 덮여 있고, 손잡이에 빨간 리본이 묶여 있어요. 위험 신호예요, 타데우, 질이 앉아 있어야 할 바로 그 자리예요.
 
 104. TADEU: Calma, calma. Tem uma segunda pessoa, uma mulher de jaqueta cinza, parada na calçada do outro lado da rua. Ela mexeu no celular assim que você levantou o café.
      타데우: 침착, 침착. 두 번째 사람이 있어요. 회색 재킷의 여자가 길 건너 보도에 서 있어요. 당신이 커피를 들자마자 휴대폰을 만졌어요.
@@ -479,7 +479,7 @@
 
 
 119. KAIO: A Helena tem um dom pra isso. Mas olha, o boné laranja e a mulher de jaqueta cinza queriam ser vistos. Se quisessem me seguir de verdade, teriam trocado de roupa na segunda parada.
-     카이우: 엘레나는 그런 재능이 있어요. 그런데 보세요, 주황 모자 남자와 회색 재킷 여자는 보이고 싶어 했어요. 정말 따라붙으려 했다면 두 번째 정차 때 옷을 갈아입었을 거예요.
+     카이우: 엘레나는 그런 재능이 있어요. 그런데 보세요, 주황 모자 남자와 회색 재킷 여자는 보이고 싶어 했어요. 정말 따라붙으려 했다면 두 번째 지점에서 옷을 갈아입었을 거예요.
 
 
 120. HELENA: Concordo. Então o recado deles era: "a gente sabe que você vai se encontrar com alguém". Quem manda esse tipo de recado quer que a gente fique nervoso e cometa um erro.

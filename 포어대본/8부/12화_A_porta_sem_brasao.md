@@ -42,7 +42,7 @@
      필로메누: 리우데자네이루라니! 형님, 저는 삼촌 집에서 브라질 경기를 보며 자랐어요. 어느 팀을 응원하세요? 저는 에스트렐라 두 무술루인데, 대화가 안 좋게 흐를 수 있다고 미리 알립니다.
 
 006. KAIO: Tijuca Atlético, o Azulão. Um time que perde com tanta dignidade que a gente quase esquece que perdeu. Se o seu time é o Estrela, então nós dois temos a mesma doença e podemos fazer terapia de grupo.
-     카이우: 치주카 아틀레치쿠, 아주랑이요. 아주 품위 있게 지는 팀이라 졌다는 걸 거의 잊게 되죠. 하사님 팀이 에스트렐라라면 우리 둘은 같은 병을 앓고 있고 단체 치료를 할 수 있겠네요.
+     카이우: 치주카 아틀레치쿠, 아줄랑이요. 아주 품위 있게 지는 팀이라 졌다는 걸 거의 잊게 되죠. 하사님 팀이 에스트렐라라면 우리 둘은 같은 병을 앓고 있고 단체 치료를 할 수 있겠네요.
 
 007. FILOMENO: Ha, ha! Terapia de grupo, gosto. No último jogo, o nosso avançado marcou um golo e depois pediu desculpa ao guarda-redes. Pediu desculpa! O treinador quase o atirou para dentro do rio.
      필로메누: 하하! 단체 치료, 좋네요. 지난 경기에서 우리 공격수가 골을 넣고 나서 골키퍼에게 사과했어요. 사과를요! 감독이 그를 강에 던질 뻔했죠.
@@ -94,7 +94,7 @@
      오레스치스: 진정해, 엘레나. 젊을 때 교관이 가르쳐 줬어, 절망은 비싸고 성질 나쁜 조언자라고. 우리는 시간과 정면으로 부딪치지 않고 협상하는 거야. 그런데 카이우의 스위치는 작동하게 해 놨나?
 
 023. TADEU: Ligado e contando. A primeira camada vence na terça-feira, às oito da manhã de Brasília. Se o Kaio não cancelar até lá, uma cópia das fotografias vai pra doutora Inês e pro contato da chefa. Mas eu pensei bem, seu Orestes: acho que a chefa não deve deixar vazar.
-     타데우: 켜져 있고 카운트 중이에요. 첫 번째 층은 화요일 브라질리아 시간 아침 8시에 만료돼요. 카이우가 그때까지 취소하지 않으면 사진 사본이 이네스 박사와 팀장님의 연락처에게 가요. 그런데 잘 생각해 봤어요, 선배님. 팀장님은 그걸 새게 놔두면 안 된다고 봐요.
+     타데우: 켜져 있고 카운트 중이에요. 첫 번째 층은 화요일 브라질리아 시간 아침 8시에 만료돼요. 카이우가 그때까지 취소하지 않으면 사진 사본이 이네스 박사와 팀장님 쪽 연락처로 가요. 그런데 잘 생각해 봤어요, 선배님. 팀장님은 그걸 새게 놔두면 안 된다고 봐요.
 
 024. HELENA: O interruptor só pode ser usado quando eu tiver certeza de que o Kaio não vai pagar por isso. Se eu liberar as fotografias com ele ainda nas mãos do coronel, eu entrego a prova de que ele sabia da rede, e isso piora a situação dele.
      엘레나: 스위치는 카이우가 그 대가를 치르지 않는다고 확신할 때만 쓸 수 있어요. 대령 손에 그가 있는 상태에서 사진을 공개하면 그가 조직을 알고 있었다는 증거를 넘기는 거라 상황이 더 나빠져요.
@@ -124,7 +124,7 @@
      엘레나: 알겠어요, 선생님. 그리고 고집쟁이라고 하지 말아요, 그렇게 생각하는 거 알아요.
 
 ### 장면 3 — 회상: 브라질리아 안가, 2년 전 (오레스치스가 카이우에게 안가 운용의 원칙을 가르친다)
-033. ORESTES: Senta, meu filho, e deixa a sua mochila no chão. Hoje a gente vai falar de uma casa, não de um interrogatório. Casa segura é onde você vai ficar escondido quando o resto do mundo estiver procurando, e eu vou te ensinar quatro coisas simples. Repita comigo.
+033. ORESTES: Senta, meu filho, e deixa a sua mochila no chão. Hoje a gente vai falar de uma casa, não de um interrogatório. Casa segura é onde você vai ficar escondido quando o resto do mundo estiver procurando, e eu vou te ensinar quatro coisas simples. Repete comigo.
      오레스치스: 앉아라, 내 아들, 배낭은 바닥에 내려놓고. 오늘은 심문이 아니라 집 이야기를 할 거다. 안가는 세상이 널 찾는 동안 숨어 있을 곳이고, 간단한 네 가지를 가르쳐 주마. 나를 따라 해라.
 
 034. KAIO: Quatro coisas, tá bom. Pode falar, seu Orestes. Eu trouxe caderno, mas pelo jeito o senhor não vai deixar eu anotar.
@@ -185,7 +185,7 @@
 052. ZACARIAS: Boa tarde, senhor Mendonça. Sente-se, por favor. Aceita um café? Pedi que o preparassem fresco. O senhor tem dormido mal, vê-se nos olhos, e eu não quero que se diga que o tratei sem a hospitalidade que a minha mãe me ensinou.
      자카리아스: 좋은 오후입니다, 멘돈사 씨. 앉으세요. 커피 드시겠습니까? 신선하게 준비시켰습니다. 잘 못 주무신 게 눈에 보이는군요, 어머니가 가르친 환대 없이 대했다는 말이 나오지 않았으면 합니다.
 
-053. KAIO: Aceito o café, obrigado. Mas o nome que o senhor usa não é o meu. Eu me chamo Leandro Ferraz, e continuo a pedir que me levem ao consulado do Brasil ou me deixem falar com um advogado.
+053. KAIO: Aceito o café, obrigado. Mas o nome que o senhor usa não é o meu. Eu me chamo Leandro Ferraz, e continuo pedindo que me levem ao consulado do Brasil ou me deixem falar com um advogado.
      카이우: 커피는 받겠습니다, 감사합니다. 하지만 쓰시는 이름은 제 이름이 아닙니다. 저는 레안드루 페라스이고, 계속 브라질 영사관에 데려가 달라고, 변호사와 통화하게 해 달라고 요청합니다.
 
 054. ZACARIAS: Leandro Ferraz, certo. Eu respeito o seu trabalho, senhor Leandro. É difícil sustentar um nome por dois dias seguidos sem se contradizer. Mas eu prefiro conversar com um homem que sabe de que lado está. Diga-me, como foi a viagem de Lisboa?
@@ -201,7 +201,7 @@
      카이우: 읽고 싶은 걸 읽으시는군요, 대령님. 저는 받은 질문에 답했습니다. "왜 리스본?"이라고 묻길 원하시면 묻겠습니다. 왜 리스본입니까?
 
 058. ZACARIAS: Porque o senhor esteve lá. Isso eu sei, não pela adivinhação, mas por papel. Hotel na Baixa, quarto quatrocentos e três, reserva em nome de um tal Renato Camargo, e um café na Alfama com uma senhora advogada de nome conhecido. Quer que eu continue?
-     자카리아스: 거기 계셨으니까요. 짐작이 아니라 서류로 압니다. 바이샤의 호텔, 403호, 헤나투 카마르구라는 이름의 예약, 그리고 알파마 카페에서 이름이 알려진 변호사 부인과 만난 것. 계속할까요?
+     자카리아스: 거기 계셨으니까요. 짐작이 아니라 서류로 압니다. 바이샤의 호텔, 403호, 헤나투 카마르구라는 이름의 예약, 그리고 알파마 카페에서 이름이 알려진 여성 변호사와 만난 것. 계속할까요?
 
 059. KAIO: Eu não conheço nenhum Renato Camargo nem nenhuma senhora advogada. Se o senhor tem papel, mostre o papel. Eu não posso responder a uma lista que eu não vi.
      카이우: 헤나투 카마르구도 여자 변호사도 모릅니다. 서류가 있다면 서류를 보여 주세요. 보지 못한 목록에는 대답할 수 없습니다.
@@ -225,7 +225,7 @@
 065. FILOMENO: Bom dia, senhor Leandro. Hoje o pequeno-almoço é arroz doce, que a cozinheira fez de propósito porque ouviu dizer que o senhor tem feitio de quem gosta de coisa doce. Não me pergunte quem disse, que eu não sei.
      필로메누: 좋은 아침입니다, 레안드루 씨. 오늘 아침은 쌀푸딩입니다, 요리사가 일부러 만들었어요, 단것을 좋아할 사람 같다는 말을 들어서요. 누가 말했냐고는 묻지 마세요, 저는 몰라요.
 
-066. KAIO: Muito obrigado, sargento. Hoje é segunda-feira, dia dezassete, e são sete e quarenta, se o seu relógio não mentir. Eu estou contando as horas em voz alta pra não esquecer, não me leve a mal.
+066. KAIO: Muito obrigado, sargento. Hoje é segunda-feira, dia dezessete, e são sete e quarenta, se o seu relógio não mentir. Eu estou contando as horas em voz alta pra não esquecer, não me leve a mal.
      카이우: 정말 고맙습니다, 하사님. 오늘은 월요일, 17일이고 시계가 거짓말을 하지 않는다면 7시 40분입니다. 잊지 않으려고 소리 내어 시간을 세는 거니 오해하지 마세요.
 
 067. FILOMENO: Não levo a mal. Sete e quarenta e cinco, para ser exacto. O senhor tem boa cabeça. Eu cá perco-me nos dias quando a mulher me dá uma folga.
@@ -256,7 +256,7 @@
 075. INÊS: Boa tarde, senhor Ferraz. Chamo-me Inês Marques, sou advogada e fui contratada pela sua família para o assistir. Dispõe de dez minutos, que é o que o senhor coronel me concedeu, com a porta aberta e um sargento a escutar. Podemos começar?
      이네스: 안녕하세요, 페라스 씨. 이네스 마르케스, 변호사이고 가족이 선생님을 돕도록 저를 고용했습니다. 대령이 허락한 건 10분이고 문은 열려 있으며 하사가 듣고 있어요. 시작해도 될까요?
 
-076. KAIO: Boa tarde, doutora. Eu agradeço muito a visita, e peço desculpa pelo desconforto. Eu estou bem, não me fizeram mal nenhum, só me privaram da liberdade e do telefone. Quem é a minha família que a contratou?
+076. KAIO: Boa tarde, doutora. Eu agradeço muito a visita, e peço desculpas pelo desconforto. Eu estou bem, não me fizeram mal nenhum, só me privaram da liberdade e do telefone. Quem é a minha família que a contratou?
      카이우: 안녕하세요, 박사님. 방문에 깊이 감사하고 불편을 끼쳐 죄송합니다. 저는 괜찮습니다, 해를 입히진 않았고 자유와 전화만 빼앗겼어요. 박사님을 고용한 제 가족이 누구죠?
 
 077. INÊS: A sua esposa, senhor Ferraz. A senhora Luíza, que me ligou ontem à noite, muito serena e muito exata. Pediu que lhe dissesse que está tudo bem em casa e que a sua mãe lhe manda uma oração e uma panela de feijão, que vai ficar à sua espera.
@@ -366,7 +366,7 @@
 111. HELENA: Eu aceito os cinquenta por cento, e prometo trabalhar pelos outros cinquenta. Quer que eu mande alguém ficar com você essa noite? Tenho uma colega que é de confiança e faz um café horroroso.
      엘레나: 50퍼센트 받아들이고 나머지 50퍼센트를 위해 일하겠다고 약속해요. 오늘 밤 누가 같이 있어 주길 바라요? 믿을 만하고 끔찍한 커피를 타는 동료가 있어요.
 
-112. LUÍZA: Obrigada, mas não precisa. O irmão do Kaio, quer dizer, o meu irmão, o Ícaro, está aqui em casa. Veio de São Paulo de surpresa, com uma pizza e muita conversa fiada. É o melhor remédio contra a preocupação.
+112. LUÍZA: Obrigada, mas não precisa. O cunhado do Kaio, quer dizer, o meu irmão, o Ícaro, está aqui em casa. Veio de São Paulo de surpresa, com uma pizza e muita conversa fiada. É o melhor remédio contra a preocupação.
      루이자: 고맙지만 괜찮아요. 카이우의 처남, 그러니까 제 동생 이카루가 집에 와 있어요. 피자와 쓸데없는 수다를 들고 상파울루에서 깜짝 방문했어요. 걱정에는 최고의 약이에요.
 
 113. HELENA: O Ícaro é um bom menino, uai. Dá um abraço nele por mim. E, Luíza, uma última coisa: não fale desse assunto por telefone com ninguém, nem com a mãe do Kaio. Se ela perguntar, diga que ele está bem e que liga assim que puder.
@@ -375,8 +375,8 @@
 114. LUÍZA: Entendido. Eu vou dizer que ele está bem, que não é mentira, e que liga quando puder, que é a parte que eu mais quero que seja verdade. Boa noite, Dona Helena.
      루이자: 알겠어요. 잘 있다고 하겠어요, 거짓말이 아니니까요, 그리고 가능할 때 전화한다고, 그 부분이 가장 진짜이길 바라는 말이에요. 안녕히 주무세요, 팀장님.
 
-115. TADEU: Chefa, tô aqui com o relógio do interruptor. Faltam trinta e cinco horas pra primeira camada vencer. Eu simulei três cenários, e em dois deles a gente tem que decidir até segunda-feira à meia-noite. Quero saber a sua posição antes de ir dormir um pouco.
-     타데우: 팀장님, 스위치 시계를 보고 있어요. 첫 번째 층이 만료될 때까지 35시간 남았어요. 세 가지 시나리오를 돌렸는데 둘은 월요일 자정까지 결정해야 해요. 잠깐 자러 가기 전에 팀장님 입장을 알고 싶어요.
+115. TADEU: Chefa, tô aqui com o relógio do interruptor. Faltam treze horas pra primeira camada vencer. Eu simulei três cenários, e em dois deles a gente tem que decidir até segunda-feira à meia-noite. Quero saber a sua posição antes de ir dormir um pouco.
+     타데우: 팀장님, 스위치 시계를 보고 있어요. 첫 번째 층이 만료될 때까지 13시간 남았어요. 세 가지 시나리오를 돌렸는데 둘은 월요일 자정까지 결정해야 해요. 잠깐 자러 가기 전에 팀장님 입장을 알고 싶어요.
 
 116. HELENA: A minha posição é que a gente não vai liberar nada enquanto o Kaio estiver sob guarda dele. Mas eu também não quero que o relógio passe sem plano. Prepara uma versão do pacote com as páginas mais fracas, as que não incriminam ninguém e não identificam o Mbala.
      엘레나: 제 입장은 카이우가 그의 감시 아래 있는 동안 아무것도 공개하지 않는다는 거예요. 하지만 계획 없이 시계가 지나가는 것도 원치 않아요. 가장 약한 쪽들, 아무도 연루시키지 않고 음발라를 식별하지 못하는 쪽들로 패키지 한 판을 준비해요.
@@ -389,7 +389,7 @@
 
 ### 장면 9 — 독방, 월요일 밤 (복도에서 들려오는 노래, 카이우의 다짐)
 119. KAIO: Segunda-feira, dezessete. Passam das onze da noite, pelo barulho do corredor. Hoje eu vi o coronel duas vezes, a doutora Inês uma vez e o sargento Filomeno quatro. O café vem de Malanje, o arroz doce é da cozinheira, a porta não tem brasão e o endereço não está na lista.
-     카이우: 월요일, 17일. 복도 소리로 보아 밤 11시가 넘었어. 오늘 대령을 두 번, 이네스 박사를 한 번, 필로메누 하사를 네 번 봤다. 커피는 말랑제에서 오고, 쌀푸딩은 요리사가 만들고, 문에는 문장이 없고 주소는 목록에 없다.
+     카이우: 월요일, 17일. 복도 소리로 보아 밤 11시가 넘었어. 오늘 대령을 두 번, 이네스 박사를 한 번, 필로메누 하사를 네 번 봤어. 커피는 말랑제에서 오고, 쌀푸딩은 요리사가 만들고, 문에는 문장이 없고 주소는 목록에 없어.
 
 120. FILOMENO: Senhor Leandro, ainda acordado? O coronel mandou-me trazer-lhe uma manta, porque a noite arrefece. Não é gentileza, é regulamento. Mas aceite, que o frio não pergunta quem manda.
      필로메누: 레안드루 씨, 아직 깨어 계십니까? 대령님이 담요를 가져다드리라고 하셨어요, 밤이 차가워져서요. 호의가 아니라 규정입니다. 그래도 받으세요, 추위는 누가 지휘하는지 묻지 않으니까요.
@@ -410,13 +410,13 @@
      카이우: 살아 있어. 음발라 씨가 살아 있고, 노래하고 있고, 나에게서 30미터도 안 떨어진 곳에 있어. 내가 알아야 했던 건 이게 전부고, 지금까지 침묵으로 간직해야 했던 것 중 가장 어려운 일이야.
 
 126. KAIO: Terça-feira de manhã, às oito, o interruptor vence a primeira camada. Se eu cancelar com a frase do Azulão, eu protejo o Mbala por hoje, mas jogo a toalha da minha chance de sair com a prova. Se eu não cancelar, a doutora e a Helena recebem as fotografias, e o coronel perde o que mais quer.
-     카이우: 화요일 아침 8시에 스위치의 첫 층이 만료된다. 아주랑 문장으로 취소하면 오늘은 음발라를 보호하지만 증거를 갖고 나갈 기회를 포기하는 셈이야. 취소하지 않으면 박사와 엘레나가 사진을 받고 대령은 가장 원하는 걸 잃는다.
+     카이우: 화요일 아침 8시에 스위치의 첫 층이 만료돼. 아줄랑 문장으로 취소하면 오늘은 음발라를 보호하지만 증거를 갖고 나갈 기회를 포기하는 셈이야. 취소하지 않으면 박사와 엘레나가 사진을 받고 대령은 가장 원하는 걸 잃어.
 
 127. KAIO: Mas eu não tenho como cancelar de dentro desta cela, não tenho telefone, não tenho a calculadora, e a frase só vale se eu a disser na janela das oito. Então a decisão não é minha. O Tadeu, a Helena e a doutora vão ter que decidir por mim.
-     카이우: 하지만 이 방 안에서는 취소할 방법이 없다. 전화도 계산기 앱도 없고, 그 문장은 8시 창구에서 말해야만 유효해. 그러니 결정은 내 몫이 아니야. 타데우, 엘레나, 박사가 나 대신 결정해야 해.
+     카이우: 하지만 이 방 안에서는 취소할 방법이 없어. 전화도 계산기 앱도 없고, 그 문장은 8시 창구에서 말해야만 유효해. 그러니 결정은 내 몫이 아니야. 타데우, 엘레나, 박사가 나 대신 결정해야 해.
 
 128. KAIO: Então eu faço o que posso fazer. Repito a data, o dia da semana e três coisas pequenas: o telhado de zinco do galpão que não existe, o arroz doce com cheiro de infância e o hino do senhor Joaquim. Se amanhã eu esquecer o resto, essas três coisas me trazem de volta.
-     카이우: 그러니 내가 할 수 있는 걸 하자. 날짜, 요일, 그리고 작은 것 셋을 되뇐다. 존재하지 않는 창고의 양철 지붕, 어린 시절 냄새가 나는 쌀푸딩, 음발라 씨의 찬송가. 내일 나머지를 잊더라도 이 셋이 날 되돌려 줄 거야.
+     카이우: 그러니 내가 할 수 있는 걸 하자. 날짜, 요일, 그리고 작은 것 셋을 되뇌어. 존재하지 않는 창고의 양철 지붕, 어린 시절 냄새가 나는 쌀푸딩, 음발라 씨의 찬송가. 내일 나머지를 잊더라도 이 셋이 날 되돌려 줄 거야.
 
 129. MBALA: [cantando, ao longe] Guarda a mão que não se rende, guarda o nome do amigo, guarda o livro que não ardeu.
      음발라: [멀리서 노래하며] 항복하지 않는 손을 지키고, 친구의 이름을 지키고, 타지 않은 책을 지키네.

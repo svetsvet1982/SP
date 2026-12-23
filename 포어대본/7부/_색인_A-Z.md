@@ -164,7 +164,7 @@
 - **pequeno-almoço** — 아침 식사(포르투갈어, 브라질은 "café da manhã") · 9화
 - **percurso de detecção** — 감시탐지 경로(미행 여부를 확인하려고 걷는 길) · 7화
 - **perder a cabeça** — 이성을 잃다 · 10화
-- **perder o homem** — (첩보) 일부러 혹은 어쩔 수 없이 대상을 놓치다하다 · 2화
+- **perder o homem** — (첩보) 일부러 혹은 어쩔 수 없이 대상을 놓치다 · 2화
 - **perder o rastro** — 흔적을 놓치다, 추적을 놓치다 · 10화
 - **pisar em ovos** — 조심조심 살얼음판을 걷듯 행동하다 · 1화, 10화, 13화
 - **pisar na bola** — 실수하다, 일을 그르치다 · 4화

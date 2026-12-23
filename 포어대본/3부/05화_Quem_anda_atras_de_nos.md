@@ -30,20 +30,20 @@
 001. KAIO: Doutora, a senhora trouxe o seu chapéu de palha? Hoje vai fazer um calor de rachar, e a gente vai ficar parado no sol bastante tempo.
      카이우: 박사님, 밀짚모자 가져오셨어요? 오늘은 살인적으로 더울 텐데 우린 햇볕 아래 꽤 오래 서 있을 거예요.
 
-002. VERA: Trouxe, e trouxe também um protetor solar que pode proteger uma família inteira. Eu sou daqui, Kaio, e sei que o sol de São Luís não perdoa quem acha que é forte.
+002. VERA: Trouxe, e trouxe também um protetor solar que pode proteger uma família inteira. Eu sou daqui, Carlos, e sei que o sol de São Luís não perdoa quem acha que é forte.
      베라: 가져왔고, 한 가족을 통째로 지킬 선크림도 챙겼어요. 저는 이곳 사람이니까 상루이스 햇볕이 자기가 세다고 생각하는 사람을 봐주지 않는다는 걸 알아요.
 
 003. RAIMUNDA: Bom dia de novo, meus filhos! Hoje eu fiz cuscuz com ovo, porque quem vai pra rua precisa de comida de verdade. Tem café, tem suco de cupuaçu e tem até um bolinho de arroz pra levar.
      하이문다: 다시 좋은 아침이에요, 얘들아! 오늘은 달걀 곁들인 쿠스쿠스를 했어요, 거리로 나갈 사람은 제대로 된 음식을 먹어야 하니까요. 커피도, 쿠푸아수 주스도, 가져갈 쌀 과자도 있어요.
 
-004. KAIO: A senhora é um anjo, Dona Raimunda. Mas olha, hoje a gente volta tarde. Não precisa esperar a gente acordada pra abrir a porta.
+004. KAIO: A senhora é um anjo, dona Raimunda. Mas olha, hoje a gente volta tarde. Não precisa esperar a gente acordada pra abrir a porta.
      카이우: 부인은 천사세요, 하이문다 부인. 그런데 오늘은 늦게 돌아와요. 문 열어 주려고 깨어 계시지 않아도 돼요.
 
 005. RAIMUNDA: Eu espero sim, porque eu não durmo bem quando tem hóspede na rua. É o costume de quem já criou filho. Vocês vão pra onde, se eu posso saber?
      하이문다: 기다릴 거예요. 손님이 밖에 있으면 잠을 잘 못 자거든요, 자식 키운 사람의 버릇이에요. 어디 가시는데요, 여쭤봐도 된다면요?
 
-006. VERA: Vamos passear um pouco pelo porto, depois pelo centro histórico. O Kaio nunca viu os azulejos das casas antigas, e eu prometi uma volta de guia turística.
-     베라: 항구를 좀 산책하고 구시가지에 갈 거예요. 카이우가 오래된 집들의 아줄레주를 한 번도 못 봤다고 해서 가이드 투어를 약속했어요.
+006. VERA: Vamos passear um pouco pelo porto, depois pelo centro histórico. O Carlos nunca viu os azulejos das casas antigas, e eu prometi uma volta de guia turística.
+     베라: 항구를 좀 산책하고 구시가지에 갈 거예요. 카를루스가 오래된 집들의 아줄레주를 한 번도 못 봤다고 해서 가이드 투어를 약속했어요.
 
 007. RAIMUNDA: Ah, então prestem atenção, que o centro tem muito ladrão de celular. Vira e mexe sai no jornal um turista que perdeu o telefone na Rua Portugal. Olho vivo, viu?
      하이문다: 아, 그럼 조심하세요, 시내엔 휴대폰 도둑이 많아요. 툭하면 포르투갈 거리에서 폰을 잃어버린 관광객이 신문에 나와요. 정신 바짝 차리세요, 아셨죠?
@@ -54,8 +54,8 @@
 009. RAIMUNDA: Então vai com Deus, e quando voltar me conta se gostou do centro. Eu nasci lá, sabia? Naquelas ruas de pedra, eu aprendi a andar de chinelo.
      하이문다: 그럼 하느님과 함께 가세요, 돌아오면 시내가 마음에 들었는지 말해 줘요. 제가 거기서 태어났거든요, 아세요? 그 돌길에서 슬리퍼를 신고 걷는 걸 배웠어요.
 
-010. VERA: Combinado. Kaio, antes de a gente sair, repasse o plano comigo. Eu não gosto de sair com a cabeça cheia de dúvida.
-     베라: 좋아요. 카이우, 나가기 전에 계획을 저와 같이 다시 훑어봐요. 머릿속에 의문이 가득한 채로 나가는 건 싫어요.
+010. VERA: Combinado. Carlos, antes de a gente sair, repasse o plano comigo. Eu não gosto de sair com a cabeça cheia de dúvida.
+     베라: 좋아요. 카를루스, 나가기 전에 계획을 저와 같이 다시 훑어봐요. 머릿속에 의문이 가득한 채로 나가는 건 싫어요.
 
 011. KAIO: Beleza. Eu chego ao cais primeiro, de ônibus, e fico na lanchonete em frente ao navio. A senhora chega meia hora depois, de táxi, e passa direto, sem olhar pra mim.
      카이우: 좋아요. 제가 먼저 버스로 부두에 도착해 배 맞은편 간이식당에 있을게요. 박사님은 30분 뒤에 택시로 오셔서 저를 쳐다보지 말고 그냥 지나가세요.
@@ -71,25 +71,25 @@
      카이우: 안녕하세요, 팀장님. 어제 말씀하신 대로 나가기 전에 전화드려요. 오늘은 부두에 가서 에스트렐라 보레알 배를 보고 그다음 시내를 돌아다닐 예정이에요.
 
 015. HELENA: Que bom que você ligou, Kaio. Eu estou vendo aqui o seu plano, e gosto dele. Mas eu quero acrescentar uma regra: se você achar que alguém está seguindo vocês, cancela tudo na hora. Não vale a pena insistir.
-     엘레나: 전화해 줘서 다행이야, 카이우. 네 계획을 보고 있는데 마음에 들어. 하지만 규칙 하나를 추가할게. 누가 너희를 따라온다고 느끼면 즉시 전부 취소해. 고집부릴 가치가 없어.
+     엘레나: 전화해 줘서 다행이에요, 카이우. 계획을 보고 있는데 마음에 들어요. 하지만 규칙 하나를 추가할게요. 누가 여러분을 따라온다고 느끼면 즉시 전부 취소해요. 고집부릴 가치가 없어요.
 
 016. KAIO: Entendido. A gente combinou até uma palavra de alarme. Se alguém sentir perigo, manda "cuxá" por mensagem, e a gente se separa e volta pra pensão por caminhos diferentes.
      카이우: 알겠습니다. 경보 단어도 정했어요. 위험을 느끼면 문자로 "쿠샤"를 보내고, 서로 갈라져 서로 다른 길로 하숙집에 돌아와요.
 
-017. HELENA: Cuxá? Que palavra mais boa pra alarme, uai. Mas tudo bem, é difícil esquecer. Só não vai mandar "cuxá" porque você está com fome, tá?
-     엘레나: 쿠샤? 경보 단어치곤 정말 좋은데, 우아이. 뭐, 잊어버리기 어렵긴 하겠어. 배고프다고 "쿠샤"를 보내진 마, 알았지?
+017. HELENA: Cuxá? Que palavra boa pra alarme, uai. Mas tudo bem, é difícil esquecer. Só não vai mandar "cuxá" porque você está com fome, tá?
+     엘레나: 쿠샤? 경보 단어치곤 정말 좋네요, 어머. 뭐, 잊어버리기 어렵긴 하겠어요. 배고프다고 "쿠샤"를 보내진 말아요, 알았죠?
 
 018. KAIO: Prometo, chefe. Ia ser um alarme falso bem caro, de fome. Outra coisa: se eu notar algum rosto repetido, devo tentar descobrir quem é, ou só me afastar?
      카이우: 약속합니다, 팀장님. 배고파서 보내는 거면 아주 비싼 거짓 경보가 되겠네요. 또 하나, 반복되는 얼굴을 알아채면 누군지 알아내려 해야 하나요, 아니면 그냥 물러나야 하나요?
 
 019. HELENA: Primeiro você se afasta. Depois, com calma, você tira uma foto de longe e passa pro Tadeu. A curiosidade é uma ótima qualidade num analista e uma péssima qualidade num alvo.
-     엘레나: 먼저 물러나. 그다음 침착하게 멀리서 사진을 찍어 타데우에게 넘겨. 호기심은 분석가에겐 훌륭한 자질이고 표적이 된 사람에겐 최악의 자질이야.
+     엘레나: 먼저 물러나요. 그다음 침착하게 멀리서 사진을 찍어 타데우에게 넘겨요. 호기심은 분석가에겐 훌륭한 자질이고 표적이 된 사람에겐 최악의 자질이에요.
 
 020. KAIO: Ótima frase, chefe. Eu vou colocar isso na minha lista, junto com a frase da doutora Vera sobre o dinheiro sujo fazer silêncio.
      카이우: 멋진 말이에요, 팀장님. 더러운 돈은 조용하다는 베라 박사님의 말과 함께 제 목록에 넣을게요.
 
 021. HELENA: Você está coletando frases agora? Está virando poeta de repartição, é? Vai lá, vai. E, Kaio, olho vivo. Eu não quero receber um telefonema ruim hoje.
-     엘레나: 이제 말을 모으는 거야? 관공서 시인이 돼 가네, 응? 가 봐, 어서. 그리고 카이우, 정신 바짝 차려. 오늘은 나쁜 전화를 받고 싶지 않아.
+     엘레나: 이제 말을 모으는 거예요? 관공서 시인이 돼 가네요, 그래요? 가 봐요, 어서. 그리고 카이우, 정신 바짝 차려요. 오늘은 나쁜 전화를 받고 싶지 않아요.
 
 ### 장면 3 — 상루이스, 항구 부두 앞 간이식당, 오전 (카이우가 배를 관찰하며 하역 노동자와 대화한다)
 022. KAIO: Moço, me vê um pastel de camarão e um guaraná gelado, por favor. E essa sombra aqui está livre? O sol já está me cozinhando.
@@ -166,10 +166,10 @@
      베라: 약속해요. 혹시 모르니 제 동생이 좋아하는 택시 기사의 연락처를 휴대폰 화면에 띄워 놨어요. 가요, 몸조심하고요.
 
 046. KAIO: Aqui vou eu. Primeira curva, um beco com degraus de pedra, e um senhor vendendo ervas na esquina. Eu vou fingir que estou interessado em chá de boldo.
-     카이우: 갑니다. 첫 번째 모퉁이, 돌계단이 있는 골목, 길모퉁이엔 약초를 파는 어르신이 있네요. 보르두 차에 관심 있는 척할게요.
+     카이우: 갑니다. 첫 번째 모퉁이, 돌계단이 있는 골목, 길모퉁이엔 약초를 파는 어르신이 있네요. 볼두 차에 관심 있는 척할게요.
 
 047. KAIO: Moço, esse chá é bom pra quê? Eu tenho um problema de estômago desde que cheguei na cidade, e acho que é a pimenta.
-     카이우: 이 차는 어디에 좋아요? 이 도시에 온 뒤로 위가 안 좋은데 후추 때문인 것 같아요.
+     카이우: 이 차는 어디에 좋아요? 이 도시에 온 뒤로 위가 안 좋은데 매운 고추 때문인 것 같아요.
 
 048. ERVEIRO: É bom pra tudo, doutor! Fígado, estômago, tristeza de amor. Leva dois saquinhos que eu faço desconto, e o senhor vai ver que o estômago melhora rapidinho.
      약초상: 다 좋아요, 선생님! 간, 위, 사랑의 슬픔까지요. 두 봉지 가져가시면 깎아 드릴게요, 위가 금방 좋아지는 걸 보실 거예요.
@@ -189,7 +189,7 @@
 053. KAIO: Boa tarde, irmão. Posso entrar só pra sentar um pouquinho? Eu não sou daqui, mas eu gosto do silêncio de uma igreja, principalmente com esse calor.
      카이우: 안녕하세요, 형제님. 잠깐 앉아도 될까요? 이곳 사람은 아니지만 성당의 고요함이 좋아요, 특히 이런 더위엔요.
 
-054. SACRISTÃO: Pode entrar, meu filho, a casa de Deus é de todos. Sente no banco do fundo, que ali venta mais. Se quiser acender uma vela, o caixinha fica à direita.
+054. SACRISTÃO: Pode entrar, meu filho, a casa de Deus é de todos. Sente no banco do fundo, que ali venta mais. Se quiser acender uma vela, a caixinha fica à direita.
      성당지기: 들어오세요, 아들, 하느님의 집은 모두의 것이에요. 뒤쪽 의자에 앉으세요, 거기가 바람이 더 불어요. 초를 켜고 싶으면 봉헌함은 오른쪽에 있어요.
 
 055. KAIO: Obrigado. Uma pergunta, se não incomodar: essa igreja tem uma porta lateral, que dá pra outra rua? Eu prometi encontrar um amigo, e acho que errei o endereço.
@@ -215,7 +215,7 @@
      아데미르: 바로 드릴게요, 친구! 그리고 텔레비전 가까이 앉으세요, 곧 경기가 시작해요. 오늘은 더비라서 축구는 다 알면서 골은 하나도 못 넣는 사람들로 가게가 가득 차요.
 
 062. KAIO: Eu sou um desses, seu Ademir. Torço pelo Azulão da Tijuca, lá do Rio, e ele tomou três gols no domingo. Eu estou num luto que ninguém entende.
-     카이우: 저도 그런 사람이에요, 아데미르 씨. 리우의 치주카 아줄랑을 응원하는데 일요일에 세 골을 먹었어요. 아무도 이해 못 할 상중이에요.
+     카이우: 저도 그런 사람이에요, 아데미르 씨. 리우의 치주카의 아줄랑을 응원하는데 일요일에 세 골을 먹었어요. 아무도 이해 못 할 상중이에요.
 
 063. ADEMIR: Ih, rapaz, sinto muito. Mas aqui a gente também sofre. Meu time ficou quatro anos sem ganhar nada, e eu cheguei a pensar em mudar de time. Aí minha mulher disse que, se eu mudasse de time, ela mudava de marido.
      아데미르: 이런, 안됐네요. 하지만 여기서도 고생해요. 우리 팀은 4년 동안 아무것도 못 이겼고 저는 팀을 바꿀까도 생각했어요. 그랬더니 아내가 팀을 바꾸면 자기는 남편을 바꾸겠다고 했어요.
@@ -226,7 +226,7 @@
 065. FREGUÊS: Meu amigo, desculpa me meter, mas eu escutei você falar do Rio. O time de lá só tem fama. Aqui em casa, a gente diz que carioca joga bem na praia e mal no campo.
      손님: 친구, 끼어들어서 미안한데 리우 얘기를 하는 걸 들었어요. 거기 팀은 이름값만 있어요. 우리 집에선 카리오카는 해변에선 잘하고 구장에선 못한다고 해요.
 
-066. KAIO: Levo na esportiva, que a gente também fala mal de vocês. Nós dizemos que quem nasce no Maranhão joga bola de verdade, mas a bola nunca chega no gol, porque o jogador pára pra tomar caldo de sururu.
+066. KAIO: Levo na esportiva, que a gente também fala mal de vocês. Nós dizemos que quem nasce no Maranhão joga bola de verdade, mas a bola nunca chega no gol, porque o jogador para pra tomar caldo de sururu.
      카이우: 웃어넘길게요, 우리도 여러분 흉을 보니까요. 마라냥에서 태어난 사람은 진짜로 공을 차지만 공이 절대 골에 도달하지 않는다고 해요, 선수가 수루루 수프 먹으러 멈추니까요.
 
 067. ADEMIR: Ha, ha, essa foi boa! Põe mais uma cerveja pra esse rapaz, que ele tem humor. E o senhor vai assistir o jogo todo, ou só vai tomar o caldo e sumir?
@@ -251,8 +251,8 @@
 073. KAIO: Tadeu, é o Kaio. Estou numa linha segura, e mandei três fotos agora há pouco. É um homem de boné amarelo, mais ou menos trinta e cinco anos, uma cicatriz pequena no queixo. Você recebeu?
      카이우: 타데우, 카이우야. 안전한 회선이고 방금 사진 세 장을 보냈어. 노란 모자를 쓴 서른다섯 살쯤 된 남자고 턱에 작은 흉터가 있어. 받았어?
 
-074. TADEU: Cheguei aqui, Kaio, oxente! A foto tá meio escura, mas a boa é a terceira, do lado do bar. Eu já rodei o reconhecimento facial aqui, e pelo menos deu um nome possível. Posso falar?
-     타데우: 도착했어, 카이우, 아이고! 사진이 좀 어둡지만 바 옆에서 찍은 세 번째가 좋아. 얼굴 인식을 돌렸는데 가능한 이름 하나가 나왔어. 말해도 돼?
+074. TADEU: Chegaram aqui, Kaio, oxente! A foto tá meio escura, mas a boa é a terceira, do lado do bar. Eu já rodei o reconhecimento facial aqui, e pelo menos deu um nome possível. Posso falar?
+     타데우: 잘 받았어, 카이우, 아이고! 사진이 좀 어둡지만 바 옆에서 찍은 세 번째가 좋아. 얼굴 인식을 돌렸는데 가능한 이름 하나가 나왔어. 말해도 돼?
 
 075. KAIO: Pode falar. Mas dá o nome e o contexto, sem exagerar. Eu sei que você adora uma história longa.
      카이우: 말해. 하지만 이름이랑 정황만, 과장 없이. 넌 긴 이야기를 좋아하는 걸 아니까.
@@ -269,7 +269,7 @@
 079. KAIO: Concordo, é muita coincidência pra ser coincidência, mas pouca prova pra ser certeza. Eu vou tratar como possível vigilância, e não vou confrontar ninguém. Não ia dar nada bom.
      카이우: 동의해. 우연이라기엔 너무 많은 우연이고 확신이라기엔 증거가 부족해. 감시일 가능성으로 다루고 아무에게도 따지지 않을 거야. 좋을 게 없으니까.
 
-080. TADEU: Faz bem. E o Kaio, um conselho de amigo: vira e mexe a gente acha que está sendo seguido, e é só o nosso medo. Mas o seu instinto foi bom, porque o homem existe e tem ligação com o alvo.
+080. TADEU: Faz bem. Kaio, um conselho de amigo: vira e mexe a gente acha que está sendo seguido, e é só o nosso medo. Mas o seu instinto foi bom, porque o homem existe e tem ligação com o alvo.
      타데우: 잘하는 거야. 카이우, 친구로서 조언 하나, 우리는 툭하면 누가 따라온다고 생각하지만 그냥 두려움일 때도 있어. 하지만 네 직감은 좋았어, 그 남자는 실존하고 표적과 연결이 있으니까.
 
 081. KAIO: Valeu, mermão. Agora eu preciso avisar a Vera e a chefe. A Vera vai ficar nervosa, mas eu acho que ela aguenta.
@@ -282,8 +282,8 @@
 083. SECRETÁRIA: Senhor Anselmo, os consultores da financiadora chegaram. O senhor tem quinze minutos antes da videoconferência com o escritório do Rio.
      비서: 안셀무 이사님, 금융사에서 온 컨설턴트들이 도착했습니다. 리우 사무실과의 화상 회의 전까지 15분 있으십니다.
 
-084. ANSELMO: Mande entrar, mande entrar. Doutora Vera, que prazer! E o senhor, imagino, é o doutor Kaio. Sentem-se, por favor, e aceitem um cafezinho. Aqui no Maranhão a gente nunca recebe visita sem café.
-     안셀무: 들어오라고 해요, 들어오라고요. 베라 박사님, 반갑습니다! 그리고 선생님이 카이우 박사님이시군요. 앉으시고 커피 한 잔 받으세요. 마라냥에서는 커피 없이 손님을 맞는 법이 없어요.
+084. ANSELMO: Mande entrar, mande entrar. Doutora Vera, que prazer! E o senhor, imagino, é o doutor Carlos. Sentem-se, por favor, e aceitem um cafezinho. Aqui no Maranhão a gente nunca recebe visita sem café.
+     안셀무: 들어오라고 해요, 들어오라고요. 베라 박사님, 반갑습니다! 그리고 선생님이 카를루스 박사님이시군요. 앉으시고 커피 한 잔 받으세요. 마라냥에서는 커피 없이 손님을 맞는 법이 없어요.
 
 085. VERA: Muito obrigada, senhor Anselmo. O senhor foi muito gentil de nos receber assim, de última hora. Como falei por telefone, a gente está revisando alguns fornecedores da sua empresa, só por rotina.
      베라: 대단히 감사합니다, 안셀무 이사님. 이렇게 급하게 맞아 주셔서 친절하시네요. 전화로 말씀드렸듯이 귀사의 몇몇 납품업체를 일상적으로 검토하고 있습니다.
@@ -309,8 +309,8 @@
 092. ANSELMO: Nasci em Caxias, meu rapaz, e cresci aqui. Aliás, hoje de manhã vi vocês dois no porto. Que coincidência, não? A doutora com um chapéu de palha lindo, e o senhor tomando um pastel. A cidade é pequena.
      안셀무: 카시아스에서 태어나 여기서 자랐어요, 젊은이. 그건 그렇고 오늘 아침 항구에서 두 분을 봤어요. 우연이죠, 안 그래요? 박사님은 예쁜 밀짚모자를 쓰고, 선생님은 파스텔을 드시고 있었죠. 도시가 작아요.
 
-093. VERA: Que engraçado, o senhor estava no cais? Eu fiquei olhando os navios, é um hábito antigo. Eu adoro o movimento do porto, e o Kaio queria provar o pastel de camarão.
-     베라: 신기하네요, 이사님도 부두에 계셨어요? 저는 배들을 구경했어요, 오랜 습관이에요. 항구의 움직임이 좋고 카이우는 새우 파스텔을 먹어 보고 싶어 했죠.
+093. VERA: Que engraçado, o senhor estava no cais? Eu fiquei olhando os navios, é um hábito antigo. Eu adoro o movimento do porto, e o Carlos queria provar o pastel de camarão.
+     베라: 신기하네요, 이사님도 부두에 계셨어요? 저는 배들을 구경했어요, 오랜 습관이에요. 항구의 움직임이 좋고 카를루스는 새우 파스텔을 먹어 보고 싶어 했죠.
 
 094. ANSELMO: Eu não estava lá, não. Alguém da minha equipe me contou. Aqui todo mundo se conhece, e as notícias correm mais rápido que o vento. Mas não se preocupem, vocês estão seguros na nossa cidade.
      안셀무: 제가 거기 있었던 건 아니에요. 팀 사람이 말해 줬어요. 여기선 다들 서로 알고 소문이 바람보다 빨리 달립니다. 하지만 걱정 마세요, 우리 도시에선 안전하세요.
@@ -334,7 +334,7 @@
 100. RAIMUNDA: Então come, meu filho. Mas eu preciso contar uma coisa. Hoje à tarde veio um homem aqui na porta perguntando sobre os hóspedes. Perguntou quantos eram, de onde vinham, e se estavam sempre juntos.
      하이문다: 그럼 드세요, 얘야. 그런데 말해 줄 게 있어요. 오늘 오후에 어떤 남자가 문 앞에 와서 손님들에 대해 물었어요. 몇 명인지, 어디서 왔는지, 항상 같이 다니는지 물었어요.
 
-101. VERA: Que homem era esse, Dona Raimunda? A senhora lembra como ele era, o que ele vestia, se disse o nome?
+101. VERA: Que homem era esse, dona Raimunda? A senhora lembra como ele era, o que ele vestia, se disse o nome?
      베라: 어떤 남자였어요, 하이문다 부인? 어떻게 생겼고 뭘 입었는지, 이름을 말했는지 기억하세요?
 
 102. RAIMUNDA: Magro, moreno, de boné escuro. Disse que era de uma empresa de pesquisa de turismo, e que estava fazendo um levantamento. Mas eu fiquei com a pulga atrás da orelha, porque ele não tinha crachá nem papel nenhum.
@@ -356,7 +356,7 @@
      카이우: 부인은 그쪽의 웬만한 요원보다 영리하세요. 그런데 거실에서 촛불이 켜진 성인상을 봤어요. 매일 기도하세요?
 
 108. RAIMUNDA: Todo dia, meu filho, e agora tem uma razão a mais. Aquele é São Benedito, o santo preto, protetor da cozinha. Eu rezo pra ele cuidar da minha casa e de quem dorme aqui dentro.
-     하이문다: 매일이에요, 얘야, 이젠 이유가 하나 더 생겼어요. 저건 검은 성인 성 베네딕토, 부엌의 수호성인이죠. 우리 집과 여기서 자는 사람들을 돌봐 달라고 기도해요.
+     하이문다: 매일이에요, 얘야, 이젠 이유가 하나 더 생겼어요. 저건 흑인 성인 성 베네딕토, 부엌의 수호성인이죠. 우리 집과 여기서 자는 사람들을 돌봐 달라고 기도해요.
 
 109. VERA: Na minha família, a gente é de igreja evangélica, mas eu respeito muito a devoção da senhora. No fim, todo mundo pede a mesma coisa, que é paz e comida na mesa.
      베라: 저희 집안은 개신교지만 부인의 신심을 무척 존중해요. 결국 다들 같은 걸 바라잖아요, 평화와 식탁의 음식을요.
@@ -393,7 +393,7 @@
      카이우: 그래서 팀장님이 카시우와 직접 연락하는 걸 멈추라고 한 거예요. 새로운 만남은 전부 간접 경로여야 해요. 방법을 생각해 볼게요.
 
 120. VERA: Kaio, o meu celular acabou de vibrar. É uma mensagem de número desconhecido. Calma, deixa eu ler. "Doutora, preciso falar hoje. Não é no banco. Não é por telefone. É o Cássio."
-     베라: 카이우, 제 휴대폰이 방금 진동했어요. 모르는 번호의 메시지예요. 잠깐, 읽어 볼게요. "박사님, 오늘 말씀드려야 해요. 은행에서 아니고 전화로도 아니에요. 카시우예요."
+     베라: 카이우, 제 휴대폰이 방금 진동했어요. 모르는 번호의 메시지예요. 잠깐, 읽어 볼게요. "박사님, 오늘 말씀드려야 해요. 은행에서는 안 돼요. 전화로도 안 돼요. 카시우예요."
 
 121. KAIO: Não responde agora. Ele está com medo, e provavelmente está usando um número que a gente não conhece. Vamos esperar a chefe e o Tadeu, e decidir como responder sem criar rastro.
      카이우: 지금은 답하지 마세요. 겁먹은 상태이고 우리가 모르는 번호를 쓰는 것 같아요. 팀장님과 타데우를 기다렸다가 흔적을 만들지 않고 답할 방법을 정해요.
@@ -403,32 +403,33 @@
 
 123. KAIO: A gente consegue, doutora. Mas só se a gente trabalhar como equipe, passar o recado direito, e não deixar o Cássio sozinho. Boa noite, e tranca a porta.
      카이우: 나갈 수 있어요, 박사님. 하지만 팀으로 일하고, 전갈을 제대로 전하고, 카시우를 혼자 두지 않아야만 가능해요. 안녕히 주무세요, 문 잠그세요.
+
 124. HELENA: Boa noite a todos. O Tadeu me passou o nome do Ronaldo Tavares e eu li o dossiê. Ele é um soldado treinado, sem passagem pela polícia, mas com muita experiência em seguir pessoas. Vocês não o pegaram no flagra, certo?
-     엘레나: 모두 안녕. 타데우가 호나우두 타바리스 이름을 보내 줬고 자료를 읽었어. 훈련받은 병사고 경찰 기록은 없지만 사람 뒤를 밟는 경험이 많아. 너희가 현장에서 그를 잡은 건 아니지?
+     엘레나: 다들 안녕해요. 타데우가 호나우두 타바리스 이름을 보내 줬고 자료를 읽었어요. 훈련받은 병사고 경찰 기록은 없지만 사람 뒤를 밟는 경험이 많아요. 여러분이 현장에서 그를 잡은 건 아니죠?
 
 125. KAIO: Não, chefe. A gente não confrontou ele, e eu o despistei na igreja, pela porta lateral. Mas ele ficou três bancos atrás de mim, e isso tira qualquer dúvida de que era vigilância.
      카이우: 아닙니다, 팀장님. 대치하지 않았고 성당 옆문으로 따돌렸어요. 하지만 제 뒤 세 번째 의자에 앉았다는 건 감시였다는 의심을 지워 줍니다.
 
-126. HELENA: Muito bem. Aprendam uma coisa: o objetivo da rota de detecção não é fugir, é saber. Depois que vocês sabem que são seguidos, vocês mudam o comportamento, e não o contrário. Ele já sabe o hotel de vocês?
-     엘레나: 아주 좋아. 하나 배워 둬. 탐지 경로의 목적은 도망이 아니라 아는 거야. 따라붙는다는 걸 알게 된 후엔 행동을 바꾸는 거지 반대가 아니야. 그는 이미 너희 숙소를 알아?
+126. HELENA: Muito bem. Aprendam uma coisa: o objetivo da rota de detecção não é fugir, é saber. Depois que vocês sabem que são seguidos, vocês mudam o comportamento, e não o contrário. Ele já sabe a pensão de vocês?
+     엘레나: 아주 좋아요. 하나 배워 둬요. 탐지 경로의 목적은 도망이 아니라 아는 거예요. 따라붙는다는 걸 알게 된 후엔 행동을 바꾸는 거지 반대가 아니에요. 그는 이미 여러분 숙소를 알아요?
 
-127. VERA: Acho que sim, chefe. Um homem veio perguntar na pensão de Dona Raimunda hoje à tarde. Pode ter sido ele, pode ter sido outro. Em ambos os casos, o endereço já não é segredo.
+127. VERA: Acho que sim, chefe. Um homem veio perguntar na pensão de dona Raimunda hoje à tarde. Pode ter sido ele, pode ter sido outro. Em ambos os casos, o endereço já não é segredo.
      베라: 그런 것 같아요, 팀장님. 오늘 오후에 어떤 남자가 하이문다 부인의 하숙집에 와서 물었어요. 그 사람일 수도, 다른 사람일 수도 있어요. 어느 쪽이든 주소는 이미 비밀이 아니에요.
 
 128. HELENA: Então a gente reforça a segurança, sem sair daí. Kaio, você e a Vera trocam de quarto. O Tadeu vai reservar uma pensão de apoio, em outro bairro, caso a gente precise sair às pressas.
-     엘레나: 그럼 거기서 나가지 않고 보안을 강화해. 카이우, 너와 베라는 방을 바꿔. 타데우가 급히 나가야 할 때를 대비해 다른 동네에 대체 숙소를 예약할 거야.
+     엘레나: 그럼 거기서 나가지 않고 보안을 강화해요. 카이우, 당신과 베라는 방을 바꿔요. 타데우가 급히 나가야 할 때를 대비해 다른 동네에 대체 숙소를 예약할 거예요.
 
 129. TADEU: Já estou vendo as opções, chefe. Tem uma pousada simples perto do rio, com entrada por duas ruas. Eu vou fazer a reserva em nome de uma empresa de turismo que a gente já usou.
      타데우: 벌써 선택지를 보고 있어요, 팀장님. 강 근처에 두 거리로 출입구가 있는 소박한 숙소가 있어요. 우리가 전에 쓴 관광 회사 이름으로 예약할게요.
 
 130. HELENA: Ótimo. E sobre a mensagem do Cássio: ninguém responde antes de eu autorizar. Amanhã de manhã, a gente decide o caminho. Agora, descansem. Quem trabalha cansado erra, e erro aqui custa caro.
-     엘레나: 좋아. 그리고 카시우의 메시지는 내가 허가하기 전엔 아무도 답하지 마. 내일 아침에 방법을 정하자. 이제 쉬어. 피곤하게 일하면 실수하고 여기서 실수는 비싸게 먹혀.
+     엘레나: 좋아요. 그리고 카시우의 메시지는 내가 허가하기 전엔 아무도 답하지 말아요. 내일 아침에 방법을 정해요. 이제 쉬어요. 피곤하게 일하면 실수하고 여기서 실수는 비싸게 먹혀요.
 
 131. KAIO: Entendido, chefe. Boa noite. E obrigado por segurar a equipe o dia todo.
      카이우: 알겠습니다, 팀장님. 안녕히 주무세요. 하루 종일 팀을 붙잡아 주셔서 감사합니다.
 
 132. HELENA: Não me agradeça, agradeça ficando vivo. Boa noite, gente.
-     엘레나: 고마워하지 말고 살아 있는 걸로 고마움을 표해. 잘 자, 여러분.
+     엘레나: 고마워하지 말고 살아 있는 걸로 고마움을 표해요. 잘 자요, 여러분.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 노란 모자의 호나우두 타바리스(전직 육군 병사, 경비 회사 직원)는 노르치 오레우 서비스와 계약된 경비 회사 소속이다. 안셀무는 "항구에서 두 분을 봤다"고 말해 감시를 흘렸다. 하숙집에 정체불명의 남자가 투숙객에 대해 캐물었다. 항만 노동자 베네지투는 목요일마다 검사원이 커피를 마시러 간다고 증언했다.

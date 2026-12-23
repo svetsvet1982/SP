@@ -32,7 +32,7 @@
      타데우: 맞습니다, 팀장님. 이틀 전 부에노스아이레스 아사도에서 돌아왔고 어제 마테우스와 저녁을 먹은 뒤 미행 없이 호텔로 갔어요. 다만 마테우스는 햇볕 아래 아이스크림보다 더 땀을 흘리며 나왔고요, 아시겠어요?
 
 003. HELENA: Uai, e isso é bom ou ruim? Eu preciso de fatos, não de poesia pernambucana.
-     엘레나: 어머, 그게 좋은 거예요 나쁜 거예요? 나는 페르남부쿠식 시가 아니라 사실이 필요해요.
+     엘레나: 이런, 그게 좋은 거예요 나쁜 거예요? 나는 페르남부쿠식 시가 아니라 사실이 필요해요.
 
 004. TADEU: É bom e ruim ao mesmo tempo. Bom porque ele está com medo do Vampiro e quer conversar. Ruim porque quem tem medo costuma dar bandeira, e a equipe do Vampiro sabe ler gente assustada.
      타데우: 좋기도 하고 나쁘기도 해요. 좋은 건 그가 밤피루를 무서워해서 말을 하고 싶어 한다는 거고, 나쁜 건 겁먹은 사람은 티를 내기 마련인데 밤피루 팀은 겁먹은 사람을 읽을 줄 안다는 거예요.
@@ -65,7 +65,7 @@
      엘레나: 그래서 그가 가볍게 받아들였어요?
 
 014. TADEU: Levou, e ainda disse que o Tijuca Atlético já perdeu jogo por menos. Aquele homem transforma qualquer erro em piada de estádio.
-     타데우: 네, 게다가 티주카 아틀레치쿠는 그보다 사소한 일로도 경기를 졌다고 하더군요. 그 사람은 어떤 실수든 경기장 농담으로 바꿔요.
+     타데우: 네, 게다가 치주카 아틀레치쿠는 그보다 사소한 일로도 경기를 졌다고 하더군요. 그 사람은 어떤 실수든 경기장 농담으로 바꿔요.
 
 015. HELENA: Perfeito. Então a primeira janela abre hoje às catorze horas, horário de Luanda. Eu quero você grudado nesse aparelho sem desviar o olho, entendeu?
      엘레나: 좋아요. 그럼 첫 번째 창은 오늘 루안다 시각 14시에 열립니다. 그 기기에서 눈을 떼지 말고 붙어 있어요, 알겠죠?
@@ -79,7 +79,7 @@
      카이우: 먹었어요, 엄마, 먹었다니까요. 지금 빵이랑 이름도 모르는 과일로 아침 먹는 중이에요. 어제는 너무 지쳐서 옷도 안 갈아입고 쓰러졌어요.
 
 018. DONA NEIDE: Esse seu trabalho de comércio exterior acaba com você. Em vez de ficar viajando, devia arrumar uma mesa tranquila em Brasília, que nem o seu tio Jorge, que sentou numa repartição e nunca mais levantou.
-     네이지 부인: 그 무역 일이 널 잡아먹는구나. 돌아다니지 말고 브라질리아에서 조용한 책상을 구해라. 네 조르지 삼촌은 관청에 앉아서 다시는 일어난 적이 없잖니.
+     네이지 부인: 그 무역 일이 널 잡아먹는구나. 돌아다니지 말고 브라질리아에서 조용한 책상을 구해라. 네 조르지 삼촌은 관청에 앉아서 다시 일어나질 않았잖니.
 
 019. KAIO: Mãe, o tio Jorge sentou em 1985 e ainda tá sentado. Isso não é emprego, é monumento histórico. Mas fica tranquila, tá tudo sob controle por aqui.
      카이우: 엄마, 조르지 삼촌은 1985년에 앉아서 아직도 앉아 계세요. 그건 직장이 아니라 문화재예요. 그래도 걱정 마세요, 여기선 다 통제되고 있어요.
@@ -91,7 +91,7 @@
      카이우: 하이라이트만 봤는데 울고 싶더라고요. 그래도 진정하세요, 어린 선수잖아요. 아줄랑 수비수는 다 실수로 시작했어요, 지금은 전설인 발칭유 씨도요.
 
 022. DONA NEIDE: Eu rezei um terço pro time na missa de sábado. A dona Dalva, aquela irmã da igreja aqui do lado, falou que vai pedir pro pastor orar também. Quem sabe Deus resolve a defesa.
-     네이지 부인: 토요일 미사에서 팀을 위해 묵주기도를 했단다. 옆 교회 자매인 달바 부인은 목사님께 기도를 부탁하겠다더라. 하나님이 수비를 고쳐 주시려나.
+     네이지 부인: 토요일 미사에서 팀을 위해 묵주기도를 했단다. 옆 교회 자매인 달바 부인은 목사님께 기도를 부탁하겠다더라. 하느님이 수비를 고쳐 주시려나.
 
 023. KAIO: Isso é ecumenismo de verdade, mãe: catolicismo e evangélicos unidos por um zagueiro ruim. Se o time subir na tabela, vocês duas merecem um troféu.
      카이우: 그게 진짜 교회 일치죠, 엄마. 형편없는 수비수 하나로 가톨릭과 개신교가 하나가 됐네요. 팀이 순위를 올리면 두 분께 트로피를 드려야겠어요.
@@ -109,7 +109,7 @@
      카이우: 꼭 걸게요, 엄마, 약속해요. 이제 끊어야 해요, 여기 고객이랑 회의가 있는데 늦은 고객은 돈 안 내는 고객이 되거든요. 크게 뽀뽀해요.
 
 028. DONA NEIDE: Vai com Deus, meu filho, e não esquece de comer. Você sempre foi magro, mas agora parece que vive de vento.
-     네이지 부인: 하나님과 함께 가라, 아들아, 먹는 것 잊지 말고. 넌 늘 말랐지만 지금은 바람만 먹고 사는 것 같더라.
+     네이지 부인: 하느님과 함께 가라, 아들아, 먹는 것 잊지 말고. 넌 늘 말랐지만 지금은 바람만 먹고 사는 것 같더라.
 
 ### 장면 3 — 루안다, 옥상 바 — 오후 (카이우가 불안해하는 중개인 마테우스와 만난다)
 
@@ -135,7 +135,7 @@
      마테우스: 그 권리는 있으시죠, 하지만 저는 루안다에 가족이 있어요. 제가 너무 말하면 제 목숨만 계산에 들어가는 게 아니에요. 당신이 비밀을 지킬 사람인지 알아야 합니다.
 
 036. KAIO: Mateus, eu vou pôr as cartas na mesa: o meu cliente só paga a segunda parcela se eu entender o plano inteiro. Sem informação, eu não libero um centavo, e aí o seu comissionamento também some.
-     카이우: 마테우스 씨, 카드를 테이블에 올리죠. 제 고객은 계획 전체를 이해해야만 두 번째 지급분을 냅니다. 정보가 없으면 한 푼도 못 풀고, 그러면 당신 수수료도 사라집니다.
+     카이우: 마테우스 씨, 패를 터놓고 말하죠. 제 고객은 계획 전체를 이해해야만 두 번째 지급분을 냅니다. 정보가 없으면 한 푼도 못 풀고, 그러면 당신 수수료도 사라집니다.
 
 037. MATEUS: Eu entendo a pressão do cliente, mas o senhor também precisa entender a minha. Se o senhor Valdemar descobre que eu contei algo, ele me corta em silêncio, sem barulho nenhum.
      마테우스: 고객의 압박은 이해하지만 당신도 제 압박을 이해하셔야 해요. 발데마르 씨가 제가 뭘 말했는지 알면 소리 없이 저를 정리할 겁니다.
@@ -190,7 +190,7 @@
 053. KAIO: Falou o que dava. A segunda parcela precisa estar na conta até o fim da semana, e o dinheiro passa por Buenos Aires, com o argentino organizando tudo. Também falou de cinquenta kits médicos.
      카이우: 할 수 있는 만큼 말했어요. 두 번째 지급분은 주말까지 계좌에 있어야 하고, 돈은 부에노스아이레스를 거치며 아르헨티나 사람이 전부 조직합니다. 의료 키트 쉰 개 얘기도 했어요.
 
-054. TADEU: Cinquenta kits... isso casa com a compra que eu rastreei: uma distribuidora de material hospitalar em Johanesburgo recebeu um pedido da Sociedade Cabo Norte com entrega em Luanda. Caiu a ficha agora.
+054. TADEU: Cinquenta kits... isso casa com a compra que eu rastreei: uma distribuidora de material hospitalar em Joanesburgo recebeu um pedido da Sociedade Cabo Norte com entrega em Luanda. Caiu a ficha agora.
      타데우: 쉰 개라... 제가 추적한 구매와 맞아요. 요하네스버그의 의료 물품 유통사가 카부 노르치 회사의 주문을 받았고 납품지는 루안다예요. 이제야 감이 오네요.
 
 055. KAIO: Então não é só um boato de corredor: eles realmente esperam baixas. Tadeu, eu estou ouvindo um zumbido estranho na linha. Isso é normal nesses aparelhos?
@@ -247,7 +247,7 @@
      이레니: 그런 일을 본 사람처럼 말씀하시네요. 약속은 못 하지만 그 말은 간직하겠어요. 창고 문은 일곱 시에 닫으니 누가 눈치채기 전에 나가시는 게 좋겠어요.
 
 072. KAIO: Obrigado pela visita e pela franqueza. Se precisar de um bom comprador de curativos, a senhora sabe onde me achar, e eu pago em dia, mesmo quando a vida aperta.
-     카이우: 방문과 솔직함에 감사합니다. 좋은 지혈대 구매자가 필요하시면 어디서 찾을지 아시죠, 사정이 어려워도 제 때 지불합니다.
+     카이우: 방문과 솔직함에 감사합니다. 좋은 지혈 드레싱 구매자가 필요하시면 어디서 찾을지 아시죠, 사정이 어려워도 제때 지불합니다.
 
 073. IRENE: Vá com cuidado, senhor Caio. A cidade parece calma, mas aqui as paredes escutam, e as paredes dessa região têm muita memória.
      이레니: 조심해서 가세요, 카이우 씨. 도시는 평온해 보여도 여기선 벽이 듣고, 이 지역의 벽들은 기억력이 좋아요.
@@ -287,7 +287,7 @@
 ### 장면 7 — 루안다, 호텔 방 — 저녁 (부에노스아이레스의 그링고가 전화로 카이우를 초대한다)
 
 084. GRINGO: Alô, don Caio, aqui é o Gustavo, o argentino do asado. Perdoe o telefone, que o meu português sai pior quando a linha é ruim, y cuando estoy nervioso me sale todo mezclado.
-     그링고: 여보세요, 카이우 선생님, 아사도에서 만난 아르헨티나 사람 그링고입니다. 전화로 해서 죄송해요, 선이 나쁠수록 제 포르투갈어가 더 엉망이 되고, 긴장하면 전부 뒤섞여서요.
+     그링고: 여보세요, 카이우 선생님, 아사도에서 만난 아르헨티나 사람 구스타보입니다. 전화로 해서 죄송해요, 선이 나쁠수록 제 포르투갈어가 더 엉망이 되고, 긴장하면 전부 뒤섞여서요.
 
 085. KAIO: Fica à vontade, Gustavo, eu entendo o seu portunhol melhor do que o meu cunhado entende a tabela do campeonato. O Mateus disse que o senhor organiza a passagem do dinheiro, é verdade?
      카이우: 편하게 하세요, 그링고 씨. 제 처남이 리그 순위표를 이해하는 것보다 당신의 포르투뇰을 더 잘 이해하니까요. 마테우스 씨 말로는 자금 이동을 조직하신다던데 맞나요?
@@ -314,7 +314,7 @@
      그링고: 하하, 순수한 진실입니다! 거기선 대통령은 사 년마다 바뀌어도 마음의 팀은 죽을 때까지 지켜요, 져도요. 선생님의 아줄랑은 여전히 속을 썩이나요?
 
 093. KAIO: Tijuca Atlético, o Azulão. É um time que só me dá desgosto, mas desgosto fiel. Eu acho que é por isso que a gente se entende, Gustavo: nós dois torcemos por quem a gente não escolheu.
-     카이우: 티주카 아틀레치쿠, 아줄랑이에요. 속상한 일만 주는 팀이지만 충실하게 속상하죠. 그래서 우리가 말이 통하는 것 같아요, 그링고. 둘 다 선택하지 않은 팀을 응원하니까요.
+     카이우: 치주카 아틀레치쿠, 아줄랑이에요. 속상한 일만 주는 팀이지만 충실하게 속상하죠. 그래서 우리가 말이 통하는 것 같아요, 그링고. 둘 다 선택하지 않은 팀을 응원하니까요.
 
 094. GRINGO: Qué frase linda, don Caio. Eu mando os detalhes do voo por um canal seguro amanhã. Hasta pronto, e não esqueça de levar apetite, que a parrilla aqui não perdoa quem come pouco.
      그링고: 멋진 말이네요, 카이우 선생님. 내일 안전한 경로로 비행 정보를 보내겠습니다. 곧 뵙죠, 식욕을 가져오세요, 여기 파리야는 적게 먹는 사람을 용서하지 않아요.
@@ -328,7 +328,7 @@
      밤피루: 안녕하세요, 카이우 박사님. 말씀하시는 쪽은 타데우 박사가 아니고, 그가 누구든 말이죠. 아사도에서 뵌 발데마르 크루스입니다, 번호를 잘못 거신 것 같군요.
 
 097. KAIO: Senhor Valdemar, que surpresa agradável. Eu devo ter confundido os números, esses aparelhos descartáveis parecem todos iguais. O senhor está bem? A voz está diferente.
-     카이우: 발데마르 씨, 반가운 놀람이군요. 번호를 헷갈렸나 봐요, 이 일회용 기기들은 다 똑같아 보여서요. 괜찮으세요? 목소리가 달라 보입니다.
+     카이우: 발데마르 씨, 반가운 놀람이군요. 번호를 헷갈렸나 봐요, 이 일회용 기기들은 다 똑같아 보여서요. 괜찮으세요? 목소리가 다르게 들립니다.
 
 098. VAMPIRO: Estou ótimo. Só estou curioso. O Mateus me contou que o senhor fez perguntas sobre os kits médicos, e eu fico pensando por que um homem de logística se interessa tanto por torniquete.
      밤피루: 아주 좋습니다. 그냥 궁금해서요. 마테우스가 의료 키트에 대해 질문하셨다고 하던데, 물류 하는 분이 왜 지혈대에 그렇게 관심 있는지 생각 중이었어요.
@@ -369,7 +369,7 @@
 ### 장면 9 — 브라질리아, ABIN 보안실 — 한밤 (엘레나와 타데우가 통화 내용을 분석한다)
 
 110. TADEU: Chefa, o aparelho do Kaio caiu na minha mesa agora há pouco, e eu só consegui recuperar a janela inteira porque a gravação ficou dentro da rede segura. Eu nunca vi o Vampiro entrar assim na linha.
-     타데우: 팀장님, 카이우의 기기가 방금 제 책상에 떨어졌고, 녹음이 보안망 안에 남아 있어서 창 전체를 복구할 수 있었어요. 밤피루가 이렇게 회선에 들어오는 건 처음 봐요.
+     타데우: 팀장님, 카이우의 기기 건이 방금 제 책상에 넘어왔고, 녹음이 보안망 안에 남아 있어서 창 전체를 복구할 수 있었어요. 밤피루가 이렇게 회선에 들어오는 건 처음 봐요.
 
 111. HELENA: Então ele sabia o número. Como? O Kaio usou o aparelho novo, e só você e eu conhecíamos a ordem de rotação. Isso me dá um frio na barriga, Tadeu.
      엘레나: 그러면 번호를 알고 있었다는 뜻이네요. 어떻게요? 카이우는 새 기기를 썼고 교체 순서는 당신과 나만 알았어요. 배가 서늘해지네요, 타데우.
@@ -396,13 +396,13 @@
      타데우: 보냅니다. 팀장님, 친구로서 하나 묻는데, 우리가 이걸 감당할 준비가 됐다고 보세요? 머리는 그렇다는데 배는 계속 뒤집혀요.
 
 119. HELENA: Tadeu, eu aprendi que ninguém está pronto, a gente só fica menos despreparado. E, na maioria das vezes, a diferença está em quem não desiste às três da manhã. Agora vá dormir duas horas.
-     엘레나: 타데우, 아무도 준비되지 않는다는 걸 배웠어요, 덜 준비 안 된 상태가 될 뿐이죠. 대부분 그 차이는 새벽 세 시에 포기하지 않는 사람에게 있어요. 이제 두 시간만 자요.
+     엘레나: 타데우, 아무도 준비되지 않는다는 걸 배웠어요, 준비 부족이 조금 줄어들 뿐이죠. 대부분 그 차이는 새벽 세 시에 포기하지 않는 사람에게 있어요. 이제 두 시간만 자요.
 
 120. TADEU: Obedeço, mas só se a senhora também for pra casa. Eu não consigo dormir sabendo que a chefe ficou sozinha com as luzes acesas, visse? Oxente, deixa pelo menos eu pedir um táxi.
      타데우: 따르죠, 팀장님도 퇴근하신다면요. 팀장님이 불을 켜고 혼자 남아 계신다는 걸 알면 못 자요, 아시겠어요? 이런, 적어도 택시는 제가 불러 드릴게요.
 
 121. HELENA: Uai, que menino mandão. Está bem, vamos os dois. Mas amanhã às seis eu quero você de volta com o relatório da auditoria, e com um café bem forte, que o seu é sempre o melhor.
-     엘레나: 어머, 참견쟁이네. 좋아요, 둘이 같이 가죠. 하지만 내일 6시에 감사 보고서를 들고 돌아와요, 아주 진한 커피도요. 당신 커피가 늘 최고니까.
+     엘레나: 이런, 시키기 좋아하는 녀석이네. 좋아요, 둘이 같이 가죠. 하지만 내일 6시에 감사 보고서를 들고 돌아와요, 아주 진한 커피도요. 당신 커피가 늘 최고니까.
 
 ### 장면 10 — 루안다, 호텔 발코니 — 새벽 (루이자의 짧은 전화와 타데우의 메시지)
 

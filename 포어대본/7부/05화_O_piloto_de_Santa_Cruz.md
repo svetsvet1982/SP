@@ -26,17 +26,17 @@
 001. RAMIRO: [em espanhol] Bem-vindo a Santa Cruz, amigo. Brasileiro, né? Dá pra notar pela camisa e pela cara de quem não dormiu. Eu sou o Ramiro, dirijo este táxi há vinte e dois anos, então aprendi a distinguir brasileiro de argentino a um quarteirão.
      라미루: [스페인어] 산타크루스에 오신 걸 환영합니다, 친구. 브라질 분이죠? 셔츠랑 잠 못 잔 얼굴에서 티가 나요. 저는 라미루고 22년째 이 택시를 몰아서 한 블록 밖에서도 브라질 사람과 아르헨티나 사람을 구분해요.
 
-002. KAIO: Acertou, sou brasileiro. Eu vou entender o seu espanhol se o senhor falar devagar, que eu estou treinando. E o senhor aceita eu responder em português, ou isso é crime contra a língua?
+002. KAIO: Acertou, sou brasileiro. Eu vou entender o seu espanhol se o senhor falar devagar, que eu estou treinando. E o senhor aceita que eu responda em português, ou isso é crime contra a língua?
      카이우: 맞히셨어요, 브라질 사람입니다. 천천히 말씀하시면 스페인어를 알아듣겠어요, 연습 중이거든요. 그리고 제가 포르투갈어로 대답해도 괜찮을까요, 아니면 언어에 대한 범죄인가요?
 
 003. RAMIRO: Pode falar como quiser, amigo, que eu entendo o seu português melhor que o de muita gente daqui, e olha que eu falo um portunhol de respeito. Aprendi com os clientes de Corumbá e de Mato Grosso. De onde o senhor vem, do Rio?
      라미루: 편한 대로 말해요, 친구. 여기 사람들 포르투갈어보다 당신 말이 더 잘 들리고, 저도 꽤 괜찮은 포르투뇰을 해요. 코룸바와 마투그로수 손님들한테 배웠죠. 리우에서 왔어요?
 
-004. KAIO: Do Rio, sim, mas moro em outro lugar agora. E o futebol aqui, quem é que a cidade torce? Eu vi uma faixa enorme perto do aeroporto com um time verde.
+004. KAIO: Do Rio, sim, mas moro em outro lugar agora. E o futebol aqui, pra quem a cidade torce? Eu vi uma faixa enorme perto do aeroporto com um time verde.
      카이우: 리우 출신 맞아요, 지금은 다른 곳에 살지만요. 그리고 여기 축구는 도시가 누구를 응원해요? 공항 근처에서 초록색 팀의 엄청난 현수막을 봤어요.
 
 005. RAMIRO: Ah, esse é o time do coração da cidade, o verde e branco, e quando perde o taxista chora no volante. Mas eu sou do outro time, o dos azuis, e a minha mulher sofre porque meu filho resolveu torcer pro rival. Em casa a gente tem guerra civil em dia de clássico.
-     라미루: 아, 그건 도시의 사랑 받는 팀, 초록 흰색이에요. 지면 택시 기사들이 핸들에서 울죠. 저는 다른 팀, 파랑 쪽인데 아들이 라이벌을 응원하기로 해서 아내가 괴로워해요. 우리 집은 더비 날에 내전이 나요.
+     라미루: 아, 그건 도시가 사랑하는 팀, 초록 흰색이에요. 지면 택시 기사들이 핸들에서 울죠. 저는 다른 팀, 파랑 쪽인데 아들이 라이벌을 응원하기로 해서 아내가 괴로워해요. 우리 집은 더비 날에 내전이 나요.
 
 006. KAIO: Isso eu entendo muito bem. Eu torço pro Azulão da Tijuca, lá no Rio, e a minha mãe fica com a pressão alta em dia de jogo. Ela acha que o juiz só apita contra a gente de propósito, e que tem um complô no apito.
      카이우: 그건 아주 잘 알겠네요. 저는 리우의 아줄랑 다 치주카를 응원하고, 어머니는 경기 날이면 혈압이 오르세요. 심판이 일부러 우리한테만 불리하게 분다고, 호루라기에 음모가 있다고 생각하시죠.
@@ -48,13 +48,13 @@
      카이우: 고해성사 비밀이라니 아주 좋은 대답이네요. 우리 어머니도 같은 말을 하시고 나서 골키퍼를 위해 초를 켜실 거예요. 신앙 얘기가 나왔으니 말인데, 창밖으로 아주 예쁜 성당과 문 앞의 작은 행렬을 봤어요.
 
 009. RAMIRO: É a festa da Virgem, amigo. Aqui a devoção é grande, e as pessoas caminham quilômetros, de joelho às vezes, pra pagar promessa. Eu não sou muito de ir, mas minha esposa vai todo ano, e eu levo ela de táxi. É o jeito de eu ter parte na bênção.
-     라미루: 성모 축일이에요, 친구. 여기 신심은 깊어서 사람들이 약속을 지키려고 몇 킬로미터를 걷고, 때로는 무릎으로도 가요. 저는 자주 안 가지만 아내는 매년 가고 제가 택시로 모셔요. 그게 제가 축복에 몫을 얻는 방법이죠.
+     라미루: 성모 축일이에요, 친구. 여기 신심은 깊어서 사람들이 서원을 갚으려고 몇 킬로미터를 걷고, 때로는 무릎으로도 가요. 저는 자주 안 가지만 아내는 매년 가고 제가 택시로 모셔요. 그게 제가 축복의 몫을 얻는 방법이죠.
 
 010. KAIO: Bonito jeito de participar. Agora me diz, Ramiro, se eu quiser comer algo típico antes de uma reunião, onde o senhor me leva? Eu tenho fome de turista, mas com bolso de funcionário.
      카이우: 참여하는 방식이 아름답네요. 그럼 알려 주세요, 라미루. 회의 전에 전형적인 음식을 먹고 싶으면 어디로 데려가시겠어요? 관광객의 허기에 공무원의 주머니예요.
 
 011. RAMIRO: Eu levo o senhor num lugar de pique macho, que é carne com batata frita, tomate, cebola e pimenta, tudo misturado numa travessa. Perto da praça central tem um que é barato e honesto. E se o senhor não aguentar a pimenta, é só pedir sem, que aqui ninguém julga.
-     라미루: 삐께 마초 하는 곳으로 모실게요. 고기에 감자튀김, 토마토, 양파, 고추를 큰 접시에 섞은 거예요. 중앙 광장 근처에 싸고 정직한 집이 있어요. 매운 걸 못 드시면 빼 달라고 하세요, 여기선 아무도 흉보지 않아요.
+     라미루: 피케 마초 하는 곳으로 모실게요. 고기에 감자튀김, 토마토, 양파, 고추를 큰 접시에 섞은 거예요. 중앙 광장 근처에 싸고 정직한 집이 있어요. 매운 걸 못 드시면 빼 달라고 하세요, 여기선 아무도 흉보지 않아요.
 
 012. KAIO: Perfeito. Eu aguento pimenta, mas minha barriga tem opinião própria. Aliás, falando em vos: o senhor me chama de usted, mas a sua mulher chama o senhor de vos?
      카이우: 완벽해요. 저는 매운 걸 견디지만 제 배는 자기 의견이 있죠. 아, 그리고 vos 얘기가 나왔으니 말인데, 저한테는 usted를 쓰시는데 부인은 당신께 vos를 쓰나요?
@@ -73,13 +73,13 @@
      엘레나: 카이우, 좋은 아침. 잘 도착했어? 먼저 좋은 소식이야. 돈 에르난이 제랄두 씨에게 전화했고 우리 이야기와 처음부터 끝까지 들어맞았어. 작은 시험 거래를 하기로 했고 계약서를 준비 중이야.
 
 017. KAIO: Isso me tira um peso, doutora. Aquela consulta no registro do hotel, em Bogotá, ainda me preocupa, mas pelo menos o Don Hernán está do nosso lado. Eu espero.
-     카이우: 마음이 한결 가볍네요, 박사님. 보고타 호텔 기록 조회는 아직 걸리지만 적어도 돈 에르난은 우리 편이에요. 그러길 바랍니다.
+     카이우: 마음이 한결 가볍네요, 팀장님. 보고타 호텔 기록 조회는 아직 걸리지만 적어도 돈 에르난은 우리 편이에요. 그러길 바랍니다.
 
 018. HELENA: Esperar não é estratégia, Kaio. O Tadeu continua monitorando. Agora, o piloto. Wilmer Choque é o homem que a Camila indicou, e a única maneira de chegar a ele sem levantar suspeita é ele escolher o lugar e a hora. Ele não vai te dar nada na primeira conversa.
      엘레나: 기다리는 건 전략이 아니야, 카이우. 타데우가 계속 감시 중이고. 이제 조종사 얘기야. 윌메르 초케는 카밀라가 소개한 사람이고, 의심을 사지 않고 접근하는 유일한 방법은 그가 장소와 시간을 고르는 거야. 첫 대화에서는 아무것도 안 줄 거야.
 
 019. KAIO: Faz sentido. Quem vive de voar carga sem perguntar o que tem dentro fica com o pé atrás de qualquer um que faça perguntas. Eu vou deixar ele falar e só escutar.
-     카이우: 일리 있어요. 안에 뭐가 든지 묻지 않고 화물을 나르며 사는 사람은 질문하는 사람은 누구든 경계하죠. 그가 말하게 두고 듣기만 할게요.
+     카이우: 일리 있어요. 안에 뭐가 들었는지 묻지 않고 화물을 나르며 사는 사람은 질문하는 사람은 누구든 경계하죠. 그가 말하게 두고 듣기만 할게요.
 
 020. HELENA: Bom. E se ele topar colaborar, ele não vai querer encontro marcado toda semana, e nós também não. Por isso eu quero que você aprenda o brush pass, a passagem de mão: duas pessoas se cruzam andando e trocam um objeto em dois segundos, sem parar, sem conversar e sem nem olhar uma pra outra.
      엘레나: 좋아. 그리고 그가 협조하겠다고 하면 매주 약속을 잡고 만나는 걸 원치 않을 거고 우리도 마찬가지야. 그래서 브러시 패스, 스치는 전달을 배워 둬. 두 사람이 걸으며 스쳐 지나가다 2초 안에 물건을 바꾸고, 멈추지도 말하지도 서로 쳐다보지도 않는 거야.
@@ -103,7 +103,7 @@
      엘레나: 그래. 그리고 윌메르에 대해서, 카밀라 말로는 빈틈이 없는 사람이야. 작은 질문으로 널 시험하고 네 손이 뭘 하는지 볼 거야. 가만히 있고 침묵이 일하게 둬.
 
 027. KAIO: Vou deixar o silêncio trabalhar, doutora. É o único colega que nunca reclama de salário.
-     카이우: 침묵이 일하게 두겠습니다, 박사님. 월급 불평을 안 하는 유일한 동료니까요.
+     카이우: 침묵이 일하게 두겠습니다, 팀장님. 월급 불평을 안 하는 유일한 동료니까요.
 
 028. HELENA: Não faça piadas com o silêncio, que ele cobra caro. Vai. Quando acabar a reunião, me liga por canal seguro, e só depois de se afastar do local pelo menos quarenta minutos.
      엘레나: 침묵을 놀리지 마, 비싼 값을 치르게 하니까. 가. 회의가 끝나면 현장에서 최소 40분 떨어진 뒤에 보안 채널로 전화해.
@@ -145,7 +145,7 @@
 040. KAIO: Perfeito. Só que o Wilmer ainda nem aceitou, Tadeu. A gente está desenhando uma casa pra um cara que nem sabe que vai se mudar.
      카이우: 좋아. 근데 윌메르는 아직 받아들이지도 않았어, 타데우. 이사 갈 줄도 모르는 사람 집을 설계하는 거네.
 
-041. TADEU: É isso que a gente faz, uai. Prepara o terreno e espera o cara dizer sim. Se ele disser não, a gente guarda o desenho na gaveta. Eu gosto de trocar figurinha com você porque você pergunta o que eu esqueci.
+041. TADEU: É isso que a gente faz, oxente. Prepara o terreno e espera o cara dizer sim. Se ele disser não, a gente guarda o desenho na gaveta. Eu gosto de trocar figurinha com você porque você pergunta o que eu esqueci.
      타데우: 그게 우리 일이잖아. 땅을 닦아 놓고 그 사람이 좋다고 하길 기다리는 거지. 싫다고 하면 설계도는 서랍에 넣고. 네가 내가 놓친 걸 물어서 너랑 의견을 나누는 게 좋아.
 
 042. KAIO: Então vou perguntar mais uma: e se o Wilmer for o tipo de cara que entrega o nosso material pra quem pagar mais?
@@ -174,7 +174,7 @@
      카이우: [스페인어] 남쪽에서 예쁜 서류 없이 화물이 어떻게 움직이는지 알고 싶습니다. 고객들이 가격과 지연 때문에 힘들어하는데, 당신이 매뉴얼에 안 나오는 경로를 안다고 들었어요.
 
 050. WILMER: [em espanhol] Rotas que não aparecem nos manuais, claro. O senhor fala de um território onde cada metro de pista tem dono. Moreira, há três anos eu era um piloto de pulverização que ganhava um salário digno e dormia tranquilo. Hoje tenho dívidas que não são minhas.
-     윌메르: [스페인어] 매뉴얼에 안 나오는 경로라, 그렇군요. 당신은 활주로 1미터마다 주인이 있는 영역 얘기를 하고 있어요, 모레이라. 3년 전 저는 존엄한 월급을 받고 편히 자던 농약 살포 조종사였습니다. 오늘은 제 것이 아닌 빚이 있어요.
+     윌메르: [스페인어] 매뉴얼에 안 나오는 경로라, 그렇군요. 당신은 활주로 1미터마다 주인이 있는 영역 얘기를 하고 있어요, 모레이라. 3년 전 저는 괜찮은 월급을 받고 편히 자던 농약 살포 조종사였습니다. 오늘은 제 것이 아닌 빚이 있어요.
 
 051. KAIO: [em espanhol] Lamento muito ouvir isso. Se não for indiscrição, o que aconteceu para as dívidas virarem suas?
      카이우: [스페인어] 그 말을 들으니 정말 유감입니다. 실례가 아니라면, 어떻게 해서 빚이 당신 것이 됐습니까?
@@ -231,7 +231,7 @@
 068. KAIO: [em espanhol] Isso me interessa. Quem mais conhecia a sua agenda? Um sócio, um mecânico, alguém da torre de controle?
      카이우: [스페인어] 그거 흥미롭네. 네 일정을 또 누가 알았어? 동업자, 정비사, 관제탑의 누군가?
 
-069. WILMER: [em espanhol] Meu mecânico, dom Eusébio, é de confiança, e a mulher da torre, dona Rita, não me faria mal. Os outros não passam de quatro. Algum deles deu com a língua nos dentes, ou alguém lá de cima sabia de tudo.
+069. WILMER: [em espanhol] Meu mecânico, Don Eusébio, é de confiança, e a mulher da torre, dona Rita, não me faria mal. Os outros não passam de quatro. Algum deles deu com a língua nos dentes, ou alguém lá de cima sabia de tudo.
      윌메르: [스페인어] 제 정비사 돈 에우세비오는 믿을 만하고 관제탑의 리타 부인은 저를 해치지 않아요. 다른 사람들은 네 명이 안 됩니다. 그중 누군가 입을 잘못 놀렸거나, 더 위의 누군가가 모든 걸 알고 있었던 거죠.
 
 070. KAIO: [em espanhol] Lá de cima, quão lá de cima? Mais alto que Santa Cruz?
@@ -244,19 +244,19 @@
      카이우: [스페인어] 정원이라. 그 단어를 기억해 둘게. 윌메르, 솔직히 말할게. 나도 이 정원 안에 있어, 다른 쪽에서. 그리고 정원사에게 닿고 싶어.
 
 073. WILMER: [em espanhol] Então estamos no mesmo barco, embora em lados diferentes do convés. Mas não quero que você ponha a sua vida na minha mão. Um homem que não sabe se lhe restam dois meses não é bom sócio.
-     윌메르: [스페인어] 그럼 같은 배에 있는 거네요, 갑판 반대편에 있을 뿐. 하지만 당신이, 아니 자네가 목숨을 내 손에 맡기는 건 원치 않아요. 두 달이 남았는지도 모르는 사람은 좋은 파트너가 아닙니다.
+     윌메르: [스페인어] 그럼 같은 배에 있는 거네요, 갑판 반대편에 있을 뿐. 하지만 당신이 목숨을 내 손에 맡기는 건 원치 않아요. 두 달이 남았는지도 모르는 사람은 좋은 파트너가 아닙니다.
 
 074. KAIO: [em espanhol] Eu não peço a vida toda, peço uma coisa pequena. Que quando receber a próxima mensagem, você nos conte. Não precisa vir me ver. Vamos organizar uma passagem rápida do material, sem que ninguém nos veja juntos.
-     카이우: [스페인어] 인생 전부를 달라는 게 아니야, 작은 걸 부탁해. 다음 메시지를 받으면 우리에게 알려 줘. 나를 보러 올 필요는 없어. 아무도 우리를 같이 보지 못하게 물건을 놓을 장소를 마련할 거야.
+     카이우: [스페인어] 인생 전부를 달라는 게 아니야, 작은 걸 부탁해. 다음 메시지를 받으면 우리에게 알려 줘. 나를 보러 올 필요는 없어. 아무도 우리를 같이 보지 못하게 스치면서 물건을 빠르게 건네는 방법을 마련할 거야.
 
 075. WILMER: [em espanhol] Uma passagem de mão, como nos filmes. Já imagino a cena. Está bem, Moreira, está bem. Me dê três dias pra pensar, e se eu decidir que sim, eu mesmo digo onde e quando.
      윌메르: [스페인어] 영화처럼 스치며 건네는 거라. 장면이 벌써 떠오르네요. 좋아요, 모레이라, 좋습니다. 생각할 시간을 사흘 줘요. 하겠다고 하면 장소는 제가 직접 알려 줄게요.
 
 076. KAIO: [em espanhol] Três dias. Está bem. Mas se me permite uma sugestão: o lugar tem que ser público, com muito movimento, e fácil de esquecer. Eu já tenho uma ideia, a banca de livros usados perto da catedral, onde duas pessoas podem se cruzar sem ninguém notar.
-     카이우: [스페인어] 사흘. 좋아. 그런데 제안 하나 해도 될까? 장소는 공개적이고 사람이 많고 쉽게 잊혀야 해. 나는 이미 생각이 있어, 대성당 근처의 헌책 노점이야.
+     카이우: [스페인어] 사흘. 좋아. 그런데 제안 하나 해도 될까? 장소는 공개적이고 사람이 많고 쉽게 잊혀야 해. 나는 이미 생각이 있어, 대성당 근처의 헌책 노점이야. 거기선 두 사람이 아무도 모르게 스칠 수 있어.
 
 077. WILMER: [em espanhol] A dona Filomena? Que ironia, compro romances dela há dez anos. Se tem algo de que estou certo, é que ela não olha pra ninguém. Bom, falaremos disso a toque de caixa, que o tempo está curto. Agora vá, que vem meu mecânico.
-     윌메르: [스페인어] 필로메나 부인요? 아이러니하군요, 저는 10년째 그분께 소설을 사요. 확신하는 건 그분이 누구도 쳐다보지 않는다는 거예요. 좋아요, 곧 얘기하죠, 서두르지 말고요. 이제 가세요, 정비사가 오네요.
+     윌메르: [스페인어] 필로메나 부인요? 아이러니하군요, 저는 10년째 그분께 소설을 사요. 확신하는 건 그분이 누구도 쳐다보지 않는다는 거예요. 좋아요, 그건 서둘러 얘기하죠, 시간이 없으니까요. 이제 가세요, 정비사가 오네요.
 
 ### 장면 6 — 산타크루스, 호텔 방, 밤 9시 (엘레나, 타데우, 카밀라와 통화하며 스치는 전달의 세부를 확정한다)
 078. CAMILA: Kaio, o Tadeu me contou que o piloto aceitou pensar. É mais do que consegui em seis meses. Me conte tudo, sem guardar nada, que eu preciso explicar aos meus chefes por que dei o nome dele.
@@ -293,17 +293,17 @@
      엘레나: 조용히 듣고 있었지만 한 가지 참견할게. 봉투는 책 한가운데, 80쪽 언저리에 부피 없이 있어야 해. 그리고 둘 중 하나라도 망설이면 교환하지 마. 카메라가 보는 건 망설임이야.
 
 089. KAIO: Anotado, doutora. Antes da passagem, eu ainda vou fazer um percurso de checagem de quarenta minutos. Se aparecer alguém, eu nem chego perto da banca.
-     카이우: 적었습니다, 박사님. 전달 전에 40분짜리 확인 경로도 걸을 거예요. 누가 나타나면 노점 근처에도 안 갈 겁니다.
+     카이우: 적었습니다, 팀장님. 전달 전에 40분짜리 확인 경로도 걸을 거예요. 누가 나타나면 노점 근처에도 안 갈 겁니다.
 
 090. HELENA: É assim que se faz. E repara na ordem: primeiro o rosto entediado, depois a mão. Quem começa pela mão, entrega o que está fazendo.
      엘레나: 그렇게 하는 거야. 순서도 기억해. 먼저 지루한 얼굴, 그다음이 손이야. 손부터 시작하는 사람은 자기가 무슨 짓을 하는지 광고하는 거지.
 
 091. KAIO: Rosto entediado eu tenho de nascença, doutora. A minha mãe diz que é herança do meu pai, e do Azulão da Tijuca nas segundas-feiras.
-     카이우: 지루한 얼굴은 타고났어요, 박사님. 어머니는 아버지한테서 물려받은 거고, 월요일의 아줄랑 다 치주카 탓도 있다고 하세요.
+     카이우: 지루한 얼굴은 타고났어요, 팀장님. 어머니는 아버지한테서 물려받은 거고, 월요일의 아줄랑 다 치주카 탓도 있다고 하세요.
 
 ### 장면 7 — 산타크루스, 중앙 광장과 대성당 주변, 사흘 뒤 오전 10시 (카이우가 노점 앞에서 윌메르와 스치는 전달을 한다)
 092. TADEU: Kaio, tô com você no ouvido. Chegou uma mensagem do Wilmer pelo mensageiro: "Dez horas, banca da catedral". Câmera da farmácia pegou um homem de boné cinza e jaqueta jeans, mais ou menos um e setenta, que bate com ele, e a fita azul está na alça.
-     타데우: 카이우, 귀로 같이 있어. 윌메르가 메신저로 "10시, 대성당 노점"이라고 보냈어. 약국 카메라에 회색 모자와 청재킷, 키 170쯤 되는 남자가 잡혔는데 그와 맞고, 손잡이에 파란 끈이 있어.
+     타데우: 카이우, 네 귀에 연결돼 있어. 윌메르가 메신저로 "10시, 대성당 노점"이라고 보냈어. 약국 카메라에 회색 모자와 청재킷, 키 170쯤 되는 남자가 잡혔는데 그와 맞고, 손잡이에 파란 끈이 있어.
 
 093. KAIO: Boa. Eu estou a duas quadras da praça, caminhando como turista perdido, o que não é difícil porque eu realmente estou meio perdido. Vou entrar na sorveteria pra ver o reflexo da vitrine.
      카이우: 좋아. 광장에서 두 블록 떨어진 곳에서 길 잃은 관광객처럼 걷고 있어. 진짜로 좀 길을 잃어서 어렵지 않아. 진열창 반사를 보려고 아이스크림 가게에 들어갈게.
@@ -402,8 +402,8 @@
 124. KAIO: E a voz? Dá pra saber quem é?
      카이우: 그럼 목소리는? 누군지 알 수 있어?
 
-125. TADEU: Voz de homem, falando espanhol com um sotaque que não é boliviano. Tem uma pausa estranha no meio da frase, como se tivesse sido cortada de outra gravação. Eu mando pra Helena e pra uma amiga do laboratório de voz. Mas escuta você também.
-     타데우: 남자 목소리고 볼리비아 억양이 아닌 스페인어야. 문장 중간에 이상한 쉼이 있어, 다른 녹음에서 잘라 붙인 것처럼. 엘레나 님과 음성 연구소 친구에게 보낼게. 하지만 너도 들어 봐.
+125. TADEU: Voz de homem, falando português com um sotaque que eu não consigo situar. Tem uma pausa estranha no meio da frase, como se tivesse sido cortada de outra gravação. Eu mando pra Helena e pra uma amiga do laboratório de voz. Mas escuta você também.
+     타데우: 남자 목소리고 어느 지역인지 가늠이 안 되는 억양의 포르투갈어야. 문장 중간에 이상한 쉼이 있어, 다른 녹음에서 잘라 붙인 것처럼. 엘레나 님과 음성 연구소 친구에게 보낼게. 하지만 너도 들어 봐.
 
 126. KAIO: Estou ouvindo. A voz diz: "O jardineiro só abre a porta de quem traz a chave certa." Está em português, Tadeu. Português do Brasil, e o sotaque não é de lugar nenhum que eu consiga identificar.
      카이우: 듣고 있어. 목소리가 말해. "정원사는 맞는 열쇠를 가져온 사람에게만 문을 연다." 포르투갈어야, 타데우. 브라질 포르투갈어인데 억양이 내가 알아낼 수 있는 어느 곳도 아니야.
@@ -413,7 +413,7 @@
      엘레나: 카이우, 오디오를 네 번 들었어. 말하는 사람은 브라질인인데 억양을 지우도록 훈련받았어. 드물고 비싼 일이야. 거기에 투자하는 사람은 동네 깡패가 아니야. 그리고 "정원사"라는 표현이 아주 걱정돼.
 
 128. KAIO: Também me preocupa, doutora. A foto atrás tem o nome da nossa operação. Eu não quero acusar ninguém, mas alguém, em algum lugar, está nos acompanhando de perto.
-     카이우: 저도 걱정입니다, 박사님. 사진 뒤에 우리 작전 이름이 있습니다. 누구를 고발하고 싶지는 않지만 어딘가의 누군가가 우리를 가까이서 따라가고 있어요.
+     카이우: 저도 걱정입니다, 팀장님. 사진 뒤에 우리 작전 이름이 있습니다. 누구를 고발하고 싶지는 않지만 어딘가의 누군가가 우리를 가까이서 따라가고 있어요.
 
 129. HELENA: Eu pedi pro Tadeu fazer a lista de acessos, e eu mesma vou olhar com um dos meus contatos de dentro, de modo discreto. Não vou tirar conclusão antes da hora. Mas quero reduzir o nosso risco. Você não volta pra Bogotá.
      엘레나: 타데우에게 접근 목록을 만들게 했고 나도 내부 지인과 조용히 살펴보겠어. 때가 되기 전에 결론을 내리지 않을 거야. 하지만 위험을 줄이고 싶어. 넌 보고타로 돌아가지 않아.
@@ -431,22 +431,22 @@
      엘레나: 리스본. 이 정원에서 나가는 돈이 그곳 환전소를 거친다는 경보가 유럽 쪽에서 왔어. 포르투갈 사법경찰의 동료, 테레자 살게이루 경감과 얘기했어. 우리에게 없는 기록에 접근할 수 있고 목요일에 널 만나고 싶어 해.
 
 134. KAIO: Quinta-feira. Eu tenho dois dias pra fechar a coisa daqui e viajar. Doutora, o Wilmer não pode ficar sozinho. Se alguém descobrir o envelope, ele paga o preço.
-     카이우: 목요일이네요. 여기를 정리하고 이동할 시간이 이틀 있어요. 박사님, 윌메르를 혼자 둘 수 없어요. 누가 봉투를 발견하면 그가 대가를 치러요.
+     카이우: 목요일이네요. 여기를 정리하고 이동할 시간이 이틀 있어요. 팀장님, 윌메르를 혼자 둘 수 없어요. 누가 봉투를 발견하면 그가 대가를 치러요.
 
 135. HELENA: Eu sei, e é por isso que a Camila vai manter um canal de emergência com ele, sem passar por você. Você não é o único cuidando das pessoas, Kaio. Aprende a delegar, que é uma habilidade que você ainda não tem.
      엘레나: 알아, 그래서 카밀라가 너를 거치지 않고 그와 비상 채널을 유지할 거야. 사람을 돌보는 사람이 너 하나만은 아니야, 카이우. 위임하는 법을 배워, 아직 없는 기술이야.
 
 136. KAIO: Aprendo, doutora. Mas se me permite uma observação: a senhora disse "um alerta do lado europeu". Quem mandou o alerta?
-     카이우: 배우겠습니다, 박사님. 하지만 한 가지 말씀드려도 되면, "유럽 쪽 경보"라고 하셨죠. 누가 경보를 보냈나요?
+     카이우: 배우겠습니다, 팀장님. 하지만 한 가지 말씀드려도 되면, "유럽 쪽 경보"라고 하셨죠. 누가 경보를 보냈나요?
 
 137. HELENA: Foi a própria inspetora Salgueiro, por um canal oficial. Ela não me disse como descobriu, e eu não perguntei por telefone. Vamos ver isso olho no olho, em Lisboa, e eu confio mais em quem deixa o assunto pra conversa pessoal.
      엘레나: 살게이루 경감 본인이 공식 채널로 보냈어. 어떻게 알았는지 말하지 않았고 나는 전화로 묻지 않았어. 리스본에서 직접 보기로 했고, 대화를 대면으로 미루는 사람을 더 믿어.
 
 138. KAIO: Entendi. Vou arrumar a mala, me despedir do Ramiro, e ligar pra minha mãe, que já deve estar perguntando se eu comi. Aproveito pra dizer que, sim, comi, e mais de uma vez.
-     카이우: 알겠습니다. 짐을 싸고 라미루에게 작별하고 어머니께 전화할게요. 밥 먹었냐고 물어보고 계실 거예요. 네, 그것도 여러 번 먹었다고 말씀드릴 기회네요.
+     카이우: 알겠습니다. 짐을 싸고 라미루에게 작별하고 어머니께 전화할게요. 밥 먹었냐고 물으실 텐데, 이번엔 여러 번 먹었다고 말씀드릴 수 있겠네요.
 
-139. HELENA: Boa viagem. E, Kaio, tem uma coisa que eu não falei: a foto queimada. Pediu pro Tadeu escanear com luz ultravioleta. Há uma segunda frase apagada embaixo da primeira, que só aparece assim.
-     엘레나: 좋은 여행이 되길. 그리고 카이우, 말 안 한 게 하나 있어. 그을린 사진. 타데우에게 자외선 스캔을 시키라고 했어. 첫 문장 아래에 지워진 두 번째 문장이 있고 그렇게만 보여.
+139. HELENA: Boa viagem. E, Kaio, tem uma coisa que eu não falei: a foto queimada. Pedi pro Tadeu escanear com luz ultravioleta. Há uma segunda frase apagada embaixo da primeira, que só aparece assim.
+     엘레나: 좋은 여행이 되길. 그리고 카이우, 말 안 한 게 하나 있어. 그을린 사진. 타데우에게 자외선 스캔을 시켰어. 첫 문장 아래에 지워진 두 번째 문장이 있고 그렇게만 보여.
 
 140. KAIO: E o que diz a segunda frase?
      카이우: 두 번째 문장은 뭐라고 쓰여 있어요?

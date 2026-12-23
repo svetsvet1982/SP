@@ -7,7 +7,7 @@
 > - 말투·방언 포인트: 엘레나는 미나스식("uai", "trem", "nó"), 타데우는 페르남부쿠식("oxente", "visse?", "arretado"), 카이우는 리우식("caraca", "pô", "tá ligado"). 마르쿠스는 표준 PT-BR, 긴장하면 문장이 짧아진다.
 
 ## 핵심 표현
-- **brush pass (passagem de relance)** — 스치며 건네기(걸으면서 이 초 안에 물건을 맞바꾸는 접촉)
+- **brush pass (passagem de relance)** — 스치며 건네기(걸으면서 2초 안에 물건을 맞바꾸는 접촉)
 - **sem pressa, mas sem pausa** — 서두르지 않되 멈추지도 않는다
 - **dar bandeira** — 티가 나다, 들통나다
 - **entregar o ouro** — 비밀을 털어놓다, 실토하다
@@ -29,23 +29,23 @@
 002. JÚLIA: Bom dia, dona Helena. Eu trouxe o caderno e três canetas, caso uma pare de funcionar. Prefiro sobrar caneta do que faltar atenção.
      줄리아: 좋은 아침입니다, 엘레나 선생님. 노트랑 펜 세 자루를 가져왔어요, 하나가 안 나올 경우를 대비해서요. 집중이 모자라느니 펜이 남는 편이 낫죠.
 
-003. BRUNO: Bom dia. Eu só trouxe a minha experiência de nove anos na polícia, que já deve valer por uma caneta ou duas.
-     브루누: 좋은 아침입니다. 저는 경찰에서 보낸 구 년의 경험만 가져왔습니다. 펜 한두 자루 값은 하겠죠.
+003. BRUNO: Bom dia. Eu só trouxe a minha experiência de seis anos na polícia, que já deve valer por uma caneta ou duas.
+     브루누: 좋은 아침입니다. 저는 경찰에서 보낸 6년의 경험만 가져왔습니다. 펜 한두 자루 값은 하겠죠.
 
 004. HELENA: Experiência é ótima, seu Bruno, mas aqui o senhor vai desaprender metade dela. Na polícia, o senhor via uma entrega com a campana inteira em volta. Agora vai aprender a fazer uma entrega que ninguém consegue ver.
      엘레나: 경험은 훌륭하죠, 브루누 씨. 하지만 여기서는 그 절반을 잊어야 해요. 경찰에서는 잠복조가 빙 둘러싼 가운데 전달 현장을 봤겠죠. 이제는 아무도 볼 수 없는 전달을 하는 법을 배울 거예요.
 
 005. KAIO: Resumindo, gente: a gente vai aprender a passar um objeto pra outra pessoa sem parar, sem falar e sem olhar. Parece truque de mágico, mas é só rotina bem ensaiada.
-     카이우: 요약하면, 멈추지도 말하지도 쳐다보지도 않고 다른 사람에게 물건을 넘기는 법을 배우는 거예요. 마술 같지만 잘 연습한 일상일 뿐이에요.
+     카이우: 요약하면, 멈추지도 말하지도 쳐다보지도 않고 다른 사람에게 물건을 넘기는 법을 배우는 거예요. 마술 같지만 잘 연습한 반복 작업일 뿐이에요.
 
 006. HELENA: Obrigada, Kaio, mas deixa que eu explico. A ferramenta de hoje se chama brush pass, ou passagem de relance. Dois desconhecidos se cruzam andando, um deixa algo na mão ou na sacola do outro, e a coisa toda dura dois segundos.
-     엘레나: 고마워요, 카이우, 하지만 제가 설명할게요. 오늘의 도구는 브러시 패스, 스쳐 지나가며 건네기예요. 모르는 사이인 두 사람이 걷다가 스치고, 한 사람이 상대의 손이나 가방에 뭔가를 넣고, 전체가 이 초 만에 끝나요.
+     엘레나: 고마워요, 카이우, 하지만 제가 설명할게요. 오늘의 도구는 브러시 패스, 스쳐 지나가며 건네기예요. 모르는 사이인 두 사람이 걷다가 스치고, 한 사람이 상대의 손이나 가방에 뭔가를 넣고, 전체가 2초 만에 끝나요.
 
 007. JÚLIA: Mas por que não marcar um lugar tranquilo e entregar de uma vez? Eu pensei que o risco maior fosse ser vista andando pela cidade.
      줄리아: 그런데 왜 조용한 곳에서 한 번에 건네지 않나요? 도시를 걸어 다니는 모습이 보이는 게 제일 큰 위험이라고 생각했어요.
 
 008. HELENA: O risco maior é ser vista parada com a fonte. Dois que conversam num banco de praça deixam registro de rosto, de conversa e de tempo. Dois que se cruzam em dois segundos não deixam nada, só uma pessoa que passou perto de outra.
-     엘레나: 가장 큰 위험은 정보원과 멈춰 서 있는 모습이에요. 광장 벤치에서 대화하는 두 사람은 얼굴, 대화, 시간의 기록을 남겨요. 이 초 동안 스치는 두 사람은 아무것도 남기지 않고, 그냥 누가 누구 곁을 지나간 거죠.
+     엘레나: 가장 큰 위험은 정보원과 멈춰 서 있는 모습이에요. 광장 벤치에서 대화하는 두 사람은 얼굴, 대화, 시간의 기록을 남겨요. 2초 동안 스치는 두 사람은 아무것도 남기지 않고, 그냥 누가 누구 곁을 지나간 거죠.
 
 009. BRUNO: Nisso eu discordo um pouco. Se o cara é bom, ele repara em qualquer movimento de mão. Se eu estivesse seguindo a Júlia, ia olhar justamente pra mão de quem cruza com ela.
      브루누: 그 점은 조금 다르게 봅니다. 상대가 능숙하면 손의 어떤 움직임도 알아챕니다. 제가 줄리아를 미행한다면 그녀와 스치는 사람의 손을 바로 볼 겁니다.
@@ -60,13 +60,13 @@
      카이우: 타데우, 근무 중에 엄마한테 문자 보내는 사람은 너밖에 없어. 우리 엄마는 하루에 한 번 정해진 시간에 전화하고, 나는 철저하게 받는 거고.
 
 013. TADEU: Oxente, e eu não respondo as mensagens dela? Tá bom, tá bom, entreguei o ouro. Dona Helena, pode continuar.
-     타데우: 아니, 엄마 문자에 답하는 게 뭐 어때서요? 알았어요, 알았어요, 제가 졌어요. 엘레나 선생님, 계속하세요.
+     타데우: 아니, 엄마 문자에 답하는 게 뭐 어때서요? 알았어요, 알았어요, 다 실토할게요. 엘레나 선생님, 계속하세요.
 
 014. HELENA: Obrigada. Primeiro princípio: sem pressa, mas sem pausa. Quem anda rápido demais chama atenção, e quem para sem motivo também. O corpo continua a vida normal de alguém que tem uma tarde livre, e só a mão faz o trabalho.
      엘레나: 고마워요. 첫째 원칙은 서두르지 않되 멈추지도 않는 거예요. 너무 빨리 걸으면 눈에 띄고, 이유 없이 서도 눈에 띄어요. 몸은 오후가 한가한 사람의 평범한 일상을 이어 가고, 일은 손만 해요.
 
 015. JÚLIA: Entendi. E se uma criança esbarrar na gente, ou um vendedor cruzar no meio? Isso não seria dar bandeira?
-     줄리아: 알겠어요. 그런데 아이가 부딪히거나 장수가 중간에 지나가면요? 그러면 티가 나는 거 아닌가요?
+     줄리아: 알겠어요. 그런데 아이가 부딪히거나 행상이 중간에 지나가면요? 그러면 티가 나는 거 아닌가요?
 
 016. HELENA: Aí a gente cancela, e o cancelamento faz parte do método. Se a passagem não estiver limpa, ninguém entrega nada, cada um segue o seu caminho e o encontro simplesmente não existe naquele dia. Melhor perder uma passagem do que perder uma fonte.
      엘레나: 그럴 땐 취소하고, 취소도 방법의 일부예요. 통로가 깨끗하지 않으면 아무도 아무것도 건네지 않고 각자 길을 가고, 그날 접촉은 없었던 일이 돼요. 정보원을 잃느니 한 번의 전달을 놓치는 게 나아요.
@@ -76,7 +76,7 @@
      카이우: 칠판에 그릴게요. 여기가 아사 술, 이 선이 W3, 이 줄이 상가 구역이에요. 패스에는 늘 세 박자가 있어요. 접근, 접촉, 이탈. 접촉이 가장 짧고, 거기서는 누구도 실수하면 안 돼요.
 
 018. BRUNO: Mas onde cabe um contato de dois segundos? Numa passarela, num corredor de shopping, numa escada rolante?
-     브루누: 그런데 이 초짜리 접촉은 어디서 하죠? 육교, 쇼핑몰 복도, 에스컬레이터 같은 데서요?
+     브루누: 그런데 2초짜리 접촉은 어디서 하죠? 육교, 쇼핑몰 복도, 에스컬레이터 같은 데서요?
 
 019. KAIO: Em lugar estreito e movimentado, onde todo mundo se esbarra de qualquer jeito. Porta giratória, escada de galeria, corredor entre duas estantes de livraria: lá, dois corpos que se cruzam parecem a coisa mais normal do dia.
      카이우: 좁고 붐비는 곳이요, 다들 아무렇게나 부딪히는 곳. 회전문, 상가 계단, 서점 서가 사이 통로. 거기서는 두 몸이 스치는 게 하루 중 가장 평범한 일처럼 보여요.
@@ -123,7 +123,7 @@
      타데우: 여러분, 주문하기 전에 진지한 얘기를 해야겠어요. 플라날투 스포르치 클루비가 서른아홉 살짜리 수비수를 영입했대요. 서른아홉이요! 그 사람은 제가 교정기 끼던 시절에도 뛰고 있었다니까요.
 
 033. KAIO: Caraca, mas isso é a cara do Planalto, mermão. Time que vive de passado e de milagre. Já o Azulão da Tijuca contratou um menino de dezenove que tá jogando um futebol arretado, como você falaria.
-     카이우: 와, 그건 완전 플라날투답네, 친구. 과거랑 기적으로 먹고사는 팀이잖아. 반면에 투카의 아줄랑은 열아홉 살 애를 데려왔는데, 너 표현대로 하면 아주 '아헤타두' 하게 뛰어.
+     카이우: 와, 그건 완전 플라날투답네, 친구. 과거랑 기적으로 먹고사는 팀이잖아. 반면에 치주카의 아줄랑은 열아홉 살 애를 데려왔는데, 너 표현대로 하면 아주 '아헤타두' 하게 뛰어.
 
 034. TADEU: Arretado, Kaio, arretado com dois erres e com o sotaque certo! Mas olha, menino de dezenove anos joga bonito até chegar o primeiro clássico. Aí a perna treme e o craque vira estagiário.
      타데우: 아헤타두, 카이우, 'ㄹ' 두 개에 억양까지 제대로 해야지! 근데 열아홉 살 애는 첫 더비가 올 때까지만 멋지게 뛰어요. 그때부터 다리가 떨리고 에이스가 인턴이 되죠.
@@ -171,20 +171,20 @@
 047. KAIO: Boa tarde, mãe. Almocei sim, comi um pratinho com arroz, feijão e bife. Tinha salada também, juro. E o pastel só foi de sobremesa, tá?
      카이우: 안녕하세요, 엄마. 먹었어요, 밥에 콩에 스테이크 한 접시요. 샐러드도 있었어요, 진짜예요. 파스텔은 디저트로만 먹었고요, 아셨죠?
 
-048. DONA NEIDE: Pastel de sobremesa? Esse trabalho em Brasília tá te deixando maluco. Mas me diz uma coisa, você viu o jogo de domingo do Azulão? Eu vi com a Dona Zefa da vizinha, e a gente quase chorou.
+048. DONA NEIDE: Pastel de sobremesa? Esse trabalho em Brasília tá te deixando maluco. Mas me diz uma coisa, você viu o jogo de domingo do Azulão? Eu vi com a Dona Zefa, a vizinha, e a gente quase chorou.
      네이지: 파스텔이 디저트라니? 브라질리아 일이 너를 이상하게 만드는구나. 근데 일요일 아줄랑 경기 봤니? 옆집 제파 부인이랑 같이 봤는데 둘이 거의 울었어.
 
 049. KAIO: Vi sim, mãe. Dois a um no último minuto, doeu. Mas o menino novo marcou um golaço, o de fora da área, lembra?
      카이우: 봤어요, 엄마. 마지막에 2대 1로 졌는데 아팠어요. 근데 새로 온 애가 박스 밖에서 환상적인 골을 넣었잖아요, 기억나세요?
 
 050. DONA NEIDE: Lembro, lembro. A Dona Zefa falou que é o garoto mais bonito do campeonato, mas eu disse que isso não ganha jogo. Ela é da igreja evangélica da esquina, sabe, e ela falou que ia orar pelo time.
-     네이지: 기억나, 기억나. 제파 부인은 그 애가 리그에서 제일 잘생겼다고 하는데 나는 외모로 경기 이기는 거 아니라고 했지. 그 사람은 모퉁이 개신교 교회 다니거든, 팀을 위해 기도하겠다고 하더라.
+     네이지: 기억나, 기억나. 제파 부인은 그 애가 리그에서 제일 잘생겼다고 하는데 나는 외모로 경기 이기는 거 아니라고 했지. 그분은 모퉁이 개신교 교회 다니거든, 팀을 위해 기도하겠다고 하더라.
 
 051. KAIO: Que beleza, mãe. Eu falo sempre que reza de católica e reza de evangélica, juntas, formam um time mais forte que o do Planalto. Quem sabe ajuda mesmo.
      카이우: 좋네요, 엄마. 저는 늘 말하잖아요, 가톨릭 기도랑 개신교 기도가 합쳐지면 플라날투보다 센 팀이 된다고요. 정말 도움이 될지도 몰라요.
 
 052. DONA NEIDE: Fala baixo que o padre ouve. Mas é verdade, ontem na missa eu pedi pelo seu trabalho também. Eu não sei bem o que você faz com esses papéis de comércio exterior, só sei que tem cara de coisa pesada.
-     네이지: 조용히 해라, 신부님 들으신다. 하지만 맞아, 어제 미사에서 네 일을 위해서도 기도했어. 그 무역 서류 일이 정확히 뭔지는 모르지만 무거운 일처럼 보이는 건 알겠더라.
+     네이지: 조용히 말해, 신부님 들으신다. 하지만 맞아, 어제 미사에서 네 일을 위해서도 기도했어. 그 무역 서류 일이 정확히 뭔지는 모르지만 무거운 일처럼 보이는 건 알겠더라.
 
 053. KAIO: É chato, mãe, coisa de papelada mesmo. Contrato, assinatura, carimbo. Nada que mereça tanta reza.
      카이우: 지루한 일이에요, 엄마, 말 그대로 서류 일이에요. 계약, 서명, 도장. 그렇게 많이 기도해 줄 만한 건 아니에요.
@@ -195,7 +195,7 @@
 055. KAIO: Lembro, mãe. Essa frase do papai eu vou carregar pra sempre. Olha, eu preciso desligar porque a reunião vai começar, mas amanhã eu ligo de volta.
      카이우: 기억나요, 엄마. 아빠 그 말씀은 평생 간직할 거예요. 저기, 회의가 시작돼서 끊어야 해요, 내일 제가 다시 전화할게요.
 
-056. DONA NEIDE: Tá bom, vai trabalhar. Mas come uma fruta de noite, tá? Nada de pastel no jantar. E dá um beijo na Luíza por mim e fala pra ela que a sopa de abóbora que eu mandei a receita é boa de verdade.
+056. DONA NEIDE: Tá bom, vai trabalhar. Mas come uma fruta de noite, tá? Nada de pastel no jantar. E dá um beijo na Luíza por mim e fala pra ela que a receita da sopa de abóbora que eu mandei é boa de verdade.
      네이지: 그래, 가서 일해. 근데 저녁에 과일 하나 먹어, 알았지? 저녁에 파스텔은 안 된다. 루이자한테 내 대신 뽀뽀해 주고, 내가 보낸 호박 수프 레시피 진짜 맛있다고 전해 주렴.
 
 
@@ -218,10 +218,10 @@
      엘레나: 그 말은 겁먹고 혼자라는 거죠. 그런 사람은 불안해서 실수를 해요. 천천히 소리 내어 읽어 봐요, 타데우.
 
 062. TADEU: Está escrito assim: "Recebi o recado. Aceito falar, mas não por telefone nem por e-mail da empresa. Posso estar no sábado, às quatro da tarde, na livraria do shopping. Levo cópias, não os originais."
-     타데우: 이렇게 쓰여 있어요. "메시지 받았습니다. 대화는 하겠지만 전화나 회사 이메일로는 안 합니다. 토요일 오후 네 시에 쇼핑몰 서점에서 만날 수 있습니다. 원본은 말고 사본을 가져가겠습니다."
+     타데우: 이렇게 쓰여 있어요. "메시지 받았습니다. 대화는 하겠지만 전화나 회사 이메일로는 안 합니다. 토요일 오후 네 시에 쇼핑몰 서점에서 만날 수 있습니다. 원본이 아니라 사본을 가져가겠습니다."
 
 063. KAIO: Ele escolheu um lugar público e movimentado. É bom sinal, porque quem quer se esconder demais costuma propor sítio deserto, e isso assusta mais do que protege.
-     카이우: 사람 많은 공공장소를 골랐네요. 좋은 신호예요, 지나치게 숨으려는 사람은 외딴 데를 제안하는데 그게 보호보다 두려움을 키우거든요.
+     카이우: 사람 많은 공공장소를 골랐네요. 좋은 신호예요, 지나치게 숨으려는 사람은 외딴 데를 제안하는데 보호하기보다 겁을 주거든요.
 
 064. HELENA: Concordo. Tadeu, qual é o risco no canal que ele usou? Preciso saber se tem alguma chance de a empresa estar monitorando o aparelho dele.
      엘레나: 동의해요. 타데우, 그가 쓴 채널의 위험은 뭐죠? 회사가 그의 기기를 감시하고 있을 가능성이 있는지 알아야 해요.
@@ -248,10 +248,10 @@
 ### 장면 6 — 카이우의 아파트, 금요일 밤 (가족과의 가벼운 저녁 식사)
 
 071. LUÍZA: Amor, você chegou cedo. Eu pensei que o seu "trabalho de sexta" ia durar até a meia-noite. O Ícaro tá aqui, e ele trouxe uma caixa de brigadeiro que já está pela metade.
-     루이자: 자기, 일찍 왔네. 네 '토요일 업무'가 밤까지 갈 줄 알았어. 이카루가 와 있어, 브리가데이루 한 상자 가져왔는데 벌써 반이나 없어졌어.
+     루이자: 자기, 일찍 왔네. 네 '금요일 업무'가 밤까지 갈 줄 알았어. 이카루가 와 있어, 브리가데이루 한 상자 가져왔는데 벌써 반이나 없어졌어.
 
 072. ÍCARO: Quem come brigadeiro com o estômago vazio é herói, e quem come com o estômago cheio é guloso. Eu estava na primeira categoria até o quinto doce, aí passei pra segunda.
-     이카루: 빈속에 브리가데이루를 먹으면 영웅이고, 배가 부를 때 먹으면 먹보죠. 다섯 번째 사탕까지는 첫 번째 쪽이었는데 그 뒤로 두 번째로 넘어갔어요.
+     이카루: 빈속에 브리가데이루를 먹으면 영웅이고, 배가 부를 때 먹으면 먹보죠. 다섯 개째까지는 첫 번째 쪽이었는데 그 뒤로 두 번째로 넘어갔어요.
 
 073. KAIO: Você é do tipo que classifica até a própria gula, né, Ícaro? Isso deve ser efeito do trabalho de logística. Tudo tem tabela, tudo tem prazo.
      카이우: 너는 네 탐욕까지 분류하는구나, 이카루? 물류 일의 영향이겠지. 모든 게 표가 있고 기한이 있잖아.
@@ -263,13 +263,13 @@
      카이우: 질문 조심해, 처남. 팀은 종교랑 같아서 자기 팀 얘기는 뭐든 해도 남이 같은 말을 하는 건 못 참아.
 
 076. LUÍZA: Chega de futebol, vocês dois. Eu dei aula hoje à tarde sobre a Era Vargas pra um grupo de reforço, e os alunos ficaram mais animados com a revolta do que com a bola. Dá pra acreditar?
-     루이자: 둘 다 축구 얘기는 그만해. 나는 오늘 아침 보충반에서 바르가스 시대를 가르쳤는데 학생들이 공보다 혁명에 더 신나 있더라. 믿어져?
+     루이자: 둘 다 축구 얘기는 그만해. 나는 오늘 오후 보충반에서 바르가스 시대를 가르쳤는데 학생들이 공보다 혁명에 더 신나 있더라. 믿어져?
 
 077. ÍCARO: Isso significa que a juventude tá pronta pra revolução ou pelo menos pra uma prova bem difícil. Mas e você, Kaio? O que você fez hoje, enquanto a Luíza corrigia prova?
-     이카루: 그건 젊은이들이 혁명 준비가 됐거나 최소한 아주 어려운 시험 준비가 됐다는 뜻이죠. 그럼 카이우 형은요? 루이자가 채점하는 토요일에 뭘 하셨어요?
+     이카루: 그건 젊은이들이 혁명 준비가 됐거나 최소한 아주 어려운 시험 준비가 됐다는 뜻이죠. 그럼 매형은요? 루이자가 채점하는 동안 오늘 뭘 하셨어요?
 
 078. KAIO: Eu passei o dia numa sala fechada, ensinando uns colegas novos a andar na rua. É tão chato quanto parece, prometo.
-     카이우: 저는 카페 테이블에 앉아 길의 움직임을 보면서 신입들 훈련시켰어. 들리는 만큼 지루해, 약속할게.
+     카이우: 나는 하루 종일 닫힌 방에서 신입 동료들한테 길 걷는 법을 가르쳤어. 들리는 만큼 지루해, 약속할게.
 
 079. LUÍZA: Um dia você me conta o que de fato faz nessa repartição, né? Eu só sei que você sai com cara de quem carregou o mundo e volta com cara de quem esqueceu de almoçar.
      루이자: 언젠가는 그 부서에서 정말 뭘 하는지 말해 줄 거지? 나는 네가 세상을 짊어지고 나갔다가 점심 거르고 돌아오는 얼굴인 것만 알아.
@@ -281,7 +281,7 @@
      이카루: 흥미롭네요. 저도 대외무역 일을 하는데 그런 얼굴로 나온 적은 없어요. 제 일이 충분히 신비롭지 않은가 봐요.
 
 082. LUÍZA: O seu mistério é onde você guarda tanta fome. Come mais uma fatia de bolo, vai, e deixa o seu cunhado em paz.
-     루이자: 네 미스터리는 그 많은 식욕을 어디에 숨기느냐지. 케이크 한 조각 더 먹고 형부 좀 가만히 둬.
+     루이자: 네 미스터리는 그 많은 식욕을 어디에 숨기느냐지. 케이크 한 조각 더 먹고 네 매형 좀 가만히 둬.
 
 
 ### 장면 7 — 브라질리아 아사 술, 토요일 오후 2시 (줄리아의 브러시 패스 훈련)
@@ -344,7 +344,7 @@
      마르쿠스: 안녕하세요. 재료 강도학 책을 찾는데요, 옛 판본이고 파란 표지예요. 공학 서가에 아직 있나요?
 
 102. KAIO: Boa tarde. Tem sim, mas está meio escondido atrás da edição nova. A gente já se conhece, doutor Marcos, mas hoje eu sou só um cliente procurando o mesmo livro. Fale baixo e olhe a lombada, não o meu rosto.
-     카이우: 안녕하세요. 있어요, 새 판본 뒤에 좀 숨어 있네요. 우린 이미 아는 사이지만 오늘 저는 같은 책을 찾는 손님일 뿐이에요. 낮게 말하고 제 얼굴이 아니라 책등을 보세요.
+     카이우: 안녕하세요. 있어요, 새 판본 뒤에 좀 숨어 있네요. 우린 이미 아는 사이지만 오늘 저는 같은 책을 찾는 손님일 뿐이에요. 낮은 목소리로 말하고 제 얼굴이 아니라 책등을 보세요.
 
 103. MARCOS: Desculpa a cara de assustado. Faz três semanas que eu não durmo direito, e eu fico olhando por cima do ombro, até dentro de casa. Eu odeio ter que vir num lugar tão cheio.
      마르쿠스: 겁먹은 얼굴이라 죄송해요. 삼 주째 잠을 제대로 못 자고 집 안에서까지 어깨 너머를 봐요. 이렇게 붐비는 곳에 오는 게 싫어요.
@@ -368,7 +368,7 @@
      마르쿠스: 그게 다예요? 봉투와 암호가 나오는 더 영화 같은 걸 상상했는데, 마니토 선물 교환처럼 똑같은 가방 두 개일 줄은 몰랐어요.
 
 110. KAIO: A vida real é bem mais sem graça, e é por isso que funciona. O contato dura dois segundos, nenhum de nós para de andar e ninguém olha pra uma troca que não parece troca.
-     카이우: 현실은 훨씬 재미없고, 그래서 통해요. 접촉은 이 초 걸리고 우리 둘 다 걸음을 멈추지 않고, 교환처럼 안 보이는 교환은 아무도 안 쳐다봐요.
+     카이우: 현실은 훨씬 재미없고, 그래서 통해요. 접촉은 2초 걸리고 우리 둘 다 걸음을 멈추지 않고, 교환처럼 안 보이는 교환은 아무도 안 쳐다봐요.
 
 111. MARCOS: Então eu só preciso lembrar de duas coisas: não olhar pra você e não apertar o passo.
      마르쿠스: 그러면 두 가지만 기억하면 되겠네요. 당신을 보지 않기, 걸음 재촉하지 않기.
@@ -388,7 +388,7 @@
 ### 장면 9 — 훈련실, 토요일 저녁 7시 (보고와 첫 의심의 그림자)
 
 116. HELENA: Pelo que eu entendi, a sacola foi recolhida sem incidentes, e o doutor Marcos saiu pelo estacionamento do lado leste. A Júlia, como foi o treino?
-     엘레나: 제가 이해하기로는 쇼핑백이 별 사고 없이 수거됐고 마르쿠스 박사는 동쪽 주차장으로 나갔어요. 줄리아, 경로는 어땠죠?
+     엘레나: 제가 이해하기로는 쇼핑백이 별 사고 없이 수거됐고 마르쿠스 박사는 동쪽 주차장으로 나갔어요. 줄리아, 훈련은 어땠죠?
 
 117. JÚLIA: Além do Bruno e do Tadeu, que eu já esperava, fiquei na dúvida sobre um terceiro. Um homem de óculos escuros que apareceu no corredor da galeria e depois no ponto de ônibus, mas que ninguém conhece.
      줄리아: 미행자 둘, 브루누와 타데우를 알아봤고 세 번째에 대해서는 의심이 남았어요. 상가 복도에서 선글라스 낀 남자가 나타났다가 버스 정류장에서 또 봤는데 아무도 아는 사람이 아니에요.

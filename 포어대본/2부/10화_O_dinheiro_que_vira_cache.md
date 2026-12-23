@@ -12,7 +12,7 @@
 - **cachê** — (모델·연예인의) 출연료
 - **fazer vista grossa** — 알면서 모른 척 눈감아 주다
 - **de fachada** — 껍데기뿐인, 위장용의(empresa de fachada)
-- **nota fiscal** — 세금 계산서, 영수증 성격의 공식 문서
+- **nota fiscal** — 세금계산서, 영수증 성격의 공식 문서
 - **ficar de olho** — 주시하다, 눈여겨보다
 - **pôr a mão na massa** — 직접 팔을 걷어붙이고 일하다
 - **dar um jeito** — 어떻게든 방법을 찾다
@@ -34,13 +34,13 @@
      타데우: 아이고, 카이우, 이 컴퓨터는 우리 형제들보다 대답을 더 잘해. 커피는 한 잔만 마셨는데 스프레드시트는 벌써 세 개나 다 읽었어, 알지?
 
 003. KAIO: Então me lembra do ponto onde a gente parou ontem, porque eu dormi pensando em modelo, em foto e em nota de cinquenta reais.
-     카이우: 그럼 어제 어디까지 했는지 다시 짚어 줘. 난 모델이랑 사진이랑 오십 헤알짜리 지폐 생각을 하면서 잠들었거든.
+     카이우: 그럼 어제 어디까지 했는지 다시 짚어 줘. 난 모델이랑 사진이랑 50헤알짜리 지폐 생각을 하면서 잠들었거든.
 
 004. TADEU: A gente descobriu que a Agência Aurora cobra da produtora um preço de anúncio sem pé nem cabeça, que não combina com nada. Uma foto simples custa dez vezes mais do que o mercado cobra.
-     타데우: 우리는 아젠시아 아우로라가 제작사에 받는 광고 가격이 말도 안 되게 앞뒤가 안 맞는다는 걸 알아냈지. 단순한 사진 한 장이 시장 가격의 열 배야.
+     타데우: 우리는 아젠시아 아우로라가 제작사에 받는 광고 가격이 앞뒤가 안 맞는다는 걸 알아냈지. 단순한 사진 한 장이 시장 가격의 열 배야.
 
 005. KAIO: E a festa daquele sábado, na casa de campo, também entrou na conta como "evento de marca". Isso eu lembro bem, porque a nota fiscal tinha até o preço do champanhe.
-     카이우: 그리고 그 토요일 별장 파티도 "브랜드 행사"로 계산에 들어갔지. 그건 잘 기억나, 영수증에 샴페인 값까지 적혀 있었으니까.
+     카이우: 그리고 그 토요일 별장 파티도 "브랜드 행사"로 계산에 들어갔지. 그건 잘 기억나, 세금계산서에 샴페인 값까지 적혀 있었으니까.
 
 006. TADEU: Pois é. Mas antes do dinheiro, dois recados: a Simone ainda espera o juiz sobre o mandado da casa de baixo, e a Leilani continua sem aparecer. Também já arrumei a linha da empresa de bebidas: se o Rodrigo ligar de novo, cai numa atendente nossa. Agora a pergunta importante: de onde vem o dinheiro que paga tudo isso? Preço inflado sozinho não prova nada, é só um sinal.
      타데우: 맞아. 근데 돈 얘기 전에 전할 게 둘 있어. 시모니는 아래채 영장 때문에 아직 판사를 기다리는 중이고 레일라니는 계속 나타나지 않아. 그리고 음료 회사 전화선도 손봤어. 로드리구가 다시 걸면 우리 쪽 상담원이 받아. 이제 중요한 질문은 이거야. 이 모든 걸 지불하는 돈이 어디서 오느냐. 부풀린 가격만으론 아무것도 증명 못 해, 신호일 뿐이니까.
@@ -60,7 +60,7 @@
 011. KAIO: Pode falar, mas fala devagar. Eu ainda não terminei o meu café, e o meu cérebro só liga depois da segunda xícara.
      카이우: 말해 봐, 대신 천천히. 난 아직 커피를 다 안 마셨고 내 뇌는 두 번째 잔 뒤에야 켜지거든.
 
-012. TADEU: Combinado. Primeiro vou fazer uma ligação rápida pra sua mãe não ficar sem notícia, porque ela me mandou mensagem às seis da manhã perguntando se você já tinha comido.
+012. TADEU: Combinado. Primeiro faz uma ligação rápida pra sua mãe não ficar sem notícia, porque ela me mandou mensagem às seis da manhã perguntando se você já tinha comido.
      타데우: 좋아. 먼저 어머님 걱정 안 하시게 빨리 전화부터 해 줘. 새벽 여섯 시에 나한테 메시지 보내서 네가 밥 먹었냐고 물으셨거든.
 
 013. KAIO: Ela fez isso de novo? Que vergonha. Tá bom, eu ligo agora, mas se ela falar de futebol eu perco a manhã inteira.
@@ -87,13 +87,13 @@
      카이우: 휴대폰으로 호텔 복도에서 몰래 봤어요. 심판이 우리한테 불어 준 그 페널티는 말도 안 돼요, 엄마, 순전히 사기예요.
 
 020. NEIDE: Safadeza total! E o goleiro? O Zeca falou comigo na feira que o goleiro é bom, mas eu disse que ele é lento igual ônibus da Tijuca em dia de chuva.
-     네이지: 완전 사기지! 그럼 골키퍼는? 제카가 장터에서 골키퍼가 좋다고 하길래, 비 오는 날 투카 버스처럼 느리다고 했지.
+     네이지: 완전 사기지! 그럼 골키퍼는? 제카가 장터에서 골키퍼가 좋다고 하길래, 비 오는 날 치주카 버스처럼 느리다고 했지.
 
 021. KAIO: Ah, mas aí a senhora está sendo injusta. Ele defendeu dois chutes difíceis, tá ligada? O problema é a zaga, que dorme em pé.
      카이우: 아, 그건 엄마가 너무하신 거예요. 어려운 슈팅을 두 개나 막았잖아요, 아시죠? 문제는 수비진이에요, 서서 자거든요.
 
 022. NEIDE: A zaga dorme, o técnico dorme, e a diretoria nem acorda. Domingo eu vou rezar um terço antes do jogo, porque só Deus resolve o Tijuca Atlético.
-     네이지: 수비는 자고, 감독도 자고, 임원진은 깨지도 않아. 일요일엔 경기 전에 묵주기도를 올릴 거야, 투카 아틀레치쿠는 하느님만 해결해 주시니까.
+     네이지: 수비는 자고, 감독도 자고, 임원진은 깨지도 않아. 일요일엔 경기 전에 묵주기도를 올릴 거야, 치주카 아틀레치쿠는 하느님만 해결해 주시니까.
 
 023. KAIO: Faz bem, mãe. Reza um pouquinho por mim também, que eu preciso de paciência com uns assuntos complicados aqui.
      카이우: 그러세요, 엄마. 저 위해서도 조금만 기도해 주세요, 여기 복잡한 일이 좀 있어서 인내심이 필요하거든요.
@@ -172,7 +172,7 @@
      카이우: 자책하지 마세요, 배낭을 의심하는 사람은 없으니까요. 지금 제일 중요한 건 시간이에요. 정확히 몇 시, 무슨 요일이었죠?
 
 047. BETO: Foi na quinta, às três e dez da tarde. Eu sei porque o sino da igreja bateu logo depois, e eu estava com fome, esperando a hora do almoço.
-     베투: 목요일 오후 세 시 십 분이었어요. 직후에 성당 종이 울렸고, 점심시간을 기다리며 배가 고팠던 걸 기억해서요.
+     베투: 목요일 오후 3시 10분이었어요. 직후에 성당 종이 울렸고, 점심시간을 기다리며 배가 고팠던 걸 기억해서요.
 
 048. KAIO: Uma última pergunta, capitão. O rapaz da mochila parecia de lá mesmo, de Belém, ou falava como gente de outro estado?
      카이우: 마지막으로 하나만요, 선장님. 배낭 멘 청년은 벨렝 사람 같았나요, 아니면 다른 주 사람 말투였나요?
@@ -181,7 +181,7 @@
      베투: 상파울루 억양이었어요, r을 끄는 그런 말투요. 코코넛 물을 달라고 할 때 들었는데, 상파울루 사람이 돈을 나르면서 코코넛 물을 시키는 게 웃기더군요.
 
 050. KAIO: Perfeito, o senhor tem uma memória de investigador. Mais uma coisa: o senhor aceitaria dizer isso diante de uma delegada, se for necessário no futuro?
-     카이우: 완벽하네요, 수사관 같은 기억력이십니다. 하나만 더요. 앞으로 필요하다면 경찰서장 앞에서도 그렇게 말씀해 주실 수 있나요?
+     카이우: 완벽하네요, 수사관 같은 기억력이십니다. 하나만 더요. 앞으로 필요하다면 경감 앞에서도 그렇게 말씀해 주실 수 있나요?
 
 051. BETO: Se for pra pegar quem estraga o meu rio com esse ouro sujo, eu falo diante do juiz, do padre e do governador. Só peço que cuidem da minha família.
      베투: 내 강을 이 더러운 금으로 망치는 놈들을 잡는 거라면 판사 앞에서도 신부님 앞에서도 주지사 앞에서도 말하겠습니다. 가족만 지켜 주세요.
@@ -192,13 +192,13 @@
 ### 장면 5 — 상파울루 카페, 오후 1시 (연방경찰 연락관 시모니가 자금 흐름 자료를 가져온다)
 
 053. SIMONE: Kaio, desculpa o atraso. A reunião lá na superintendência demorou, e o delegado falou quarenta minutos sobre estacionamento. Estacionamento, imagina.
-     시모니: 카이우, 늦어서 미안해요. 지방청 회의가 길어졌는데 서장이 주차장 얘기만 사십 분 했어요. 주차장이요, 상상이 돼요?
+     시모니: 카이우, 늦어서 미안해요. 지방청 회의가 길어졌는데 서장이 주차장 얘기만 40분 했어요. 주차장이요, 상상이 돼요?
 
 054. KAIO: Imagino, sim. Toda repartição do mundo tem uma reunião sobre estacionamento. Mas me diz, a senhora trouxe o que eu pedi sobre os pagamentos da Aurora?
      카이우: 상상이 가죠. 세상 모든 관청에는 주차장 회의가 있으니까요. 그런데 제가 부탁드린 아우로라 지급 자료는 가져오셨나요?
 
 055. SIMONE: Trouxe, e está feio. Nos últimos oito meses, a agência fez mais de quatrocentos pagamentos a pessoas físicas, quase todos entre mil e novecentos e dois mil e cem reais.
-     시모니: 가져왔고, 상태가 안 좋아요. 지난 여덟 달 동안 에이전시가 개인에게 사백 건 넘게 지급했는데 거의 다 천구백에서 이천백 헤알 사이예요.
+     시모니: 가져왔고, 상태가 안 좋아요. 지난 8개월 동안 에이전시가 개인에게 400건 넘게 지급했는데 거의 다 1,900에서 2,100헤알 사이예요.
 
 056. KAIO: Sempre perto de dois mil. Isso é o fracionar que o Tadeu explicou, né? Valor pequeno o bastante pra ninguém fazer pergunta, mas repetido tantas vezes que vira montanha.
      카이우: 항상 이천 근처네요. 타데우가 설명한 쪼개기 수법이죠? 아무도 묻지 않을 만큼 작지만, 반복돼서 산이 되는 금액이요.
@@ -207,7 +207,7 @@
      시모니: 맞아요. 그리고 이상한 점이 있는데, 이 이름 중 상당수가 어떤 광고 캠페인에도 나오지 않아요. 즉 일도 안 하고 출연료를 받은 거죠.
 
 058. KAIO: Pessoas de fachada, então. Gente que empresta o nome e o CPF, recebe um pouco e devolve o resto em dinheiro vivo. Eu já vi esse esquema em outro caso, mas nunca tão organizado.
-     카이우: 그러니까 명의만 빌려주는 사람들이네요. 이름과 주민번호를 빌려주고 조금 받은 뒤 나머지는 현금으로 돌려주는. 다른 사건에서 본 적 있지만 이렇게 조직적인 건 처음이에요.
+     카이우: 그러니까 명의만 빌려주는 사람들이네요. 이름과 납세자번호(CPF)를 빌려주고 조금 받은 뒤 나머지는 현금으로 돌려주는. 다른 사건에서 본 적 있지만 이렇게 조직적인 건 처음이에요.
 
 059. SIMONE: E tem mais: três dessas pessoas aparecem no mesmo endereço, num prédio no Itaim. Pelo menos no papel, elas dividem a casa e dividem o cachê.
      시모니: 그리고 더 있어요. 이 사람들 중 셋이 이타임의 같은 건물 주소로 나와요. 적어도 서류상으론 집도 출연료도 함께 나누는 거죠.
@@ -216,10 +216,10 @@
      카이우: 그럼 그 건물이 구조의 두 번째 다리, 임대일 수 있겠네요. 타데우에게 오늘 중으로 그 주소를 부동산 등기소와 대조하라고 하겠습니다.
 
 061. SIMONE: A pessoa assina um recibo, deposita na conta, saca na boca do caixa e entrega o envelope na porta do prédio. Tudo com nota fiscal, nada fora da lei no papel.
-     시모니: 그 사람이 영수증에 서명하고, 계좌에 입금받고, 창구에서 인출해서 건물 앞에서 봉투를 건네요. 전부 계산서가 있고, 서류상으로는 불법이 하나도 없죠.
+     시모니: 그 사람이 영수증에 서명하고, 계좌에 입금받고, 창구에서 인출해서 건물 앞에서 봉투를 건네요. 전부 세금계산서가 있고, 서류상으로는 불법이 하나도 없죠.
 
 062. KAIO: Delegada, o capitão Beto viu uma van com um A dentro de um sol saindo de uma casa de câmbio em Belém. Isso conecta a ponta do ouro com a ponta do cachê, mas ainda é testemunho de um só homem.
-     카이우: 서장님, 베투 선장이 벨렝의 환전소에서 해 안에 A가 있는 밴이 나오는 걸 봤어요. 금 쪽과 출연료 쪽이 이어지지만 아직은 한 사람의 증언일 뿐이죠.
+     카이우: 경감님, 베투 선장이 벨렝의 환전소에서 해 안에 A가 있는 밴이 나오는 걸 봤어요. 금 쪽과 출연료 쪽이 이어지지만 아직은 한 사람의 증언일 뿐이죠.
 
 063. SIMONE: Um testemunho bom, mas não basta. Eu preciso de data, placa e imagem. Vou pedir às câmeras do porto, só que a burocracia vai demorar. Quando eu peço, alguém sempre faz vista grossa.
      시모니: 좋은 증언이지만 충분하진 않아요. 날짜, 번호판, 영상이 필요하죠. 항구 카메라를 요청하겠지만 절차가 오래 걸릴 거예요. 제가 요청하면 꼭 누군가는 눈감아 주거든요.
@@ -231,13 +231,13 @@
      시모니: 최소한만 알아요. 세금 사기 수사를 따라가고 있다고 했더니 만족하더군요. 아는 사람이 적을수록 모두에게 더 안전해요.
 
 066. KAIO: Ótimo. Então a senhora fica com as câmeras do porto e eu fico com a agência. Hoje à noite tem um evento da Aurora, e eu consegui um convite.
-     카이우: 좋아요. 그럼 서장님은 항구 카메라를, 전 에이전시를 맡죠. 오늘 밤 아우로라 행사가 있는데 초대장을 구했어요.
+     카이우: 좋아요. 그럼 경감님은 항구 카메라를, 전 에이전시를 맡죠. 오늘 밤 아우로라 행사가 있는데 초대장을 구했어요.
 
 067. SIMONE: Cuidado, Kaio. Se o dono dessa agência faz isso com tanto capricho, ele também sabe reconhecer uma pessoa que não pertence ao ambiente. Não faça gracinha.
      시모니: 조심해요, 카이우. 이 에이전시 대표가 이렇게 꼼꼼하다면 환경에 안 어울리는 사람도 알아볼 거예요. 장난치지 마요.
 
 068. KAIO: Eu nunca faço gracinha em trabalho, só em almoço de família. Obrigado pelos documentos, delegada, e depois eu conto como foi a noite.
-     카이우: 전 일할 땐 절대 장난 안 쳐요, 가족 점심 때만요. 자료 고맙습니다, 서장님, 밤 어땠는지는 나중에 말씀드릴게요.
+     카이우: 전 일할 땐 절대 장난 안 쳐요, 가족 점심 때만요. 자료 고맙습니다, 경감님, 밤 어땠는지는 나중에 말씀드릴게요.
 
 ### 장면 6 — 아젠시아 아우로라 행사장, 밤 9시 (카이우가 위장 신분으로 로드리구와 대화한다)
 
@@ -251,7 +251,7 @@
      로드리구: 괜찮아요, 의심은 저의 국민 스포츠니까요. 아우로라가 크는 건 모델을 옷걸이가 아니라 사람으로 대해서입니다. 시장은 잔인하죠, 하지만 제 밑에선 아무도 궁핍하지 않아요. 잘 주고 제때 줍니다.
 
 072. KAIO: Pago na hora como? Porque na minha área, bebidas, a gente espera sessenta dias pra receber, e quando chega o dinheiro, o imposto já comeu metade.
-     카이우: 제때 준다는 게 어떻게요? 제 분야인 음료에선 육십 일을 기다려야 받고, 돈이 오면 세금이 이미 절반을 먹어 버리거든요.
+     카이우: 제때 준다는 게 어떻게요? 제 분야인 음료에선 60일을 기다려야 받고, 돈이 오면 세금이 이미 절반을 먹어 버리거든요.
 
 073. RODRIGO: Ah, aí é que a gente é diferente. Muita modelo nova nem tem conta em banco direito, então eu dou um jeito e entrego o cachê em dinheiro vivo, no mesmo dia. Todo mundo sai feliz.
      로드리구: 아, 거기서 저희가 달라요. 신인 모델 중엔 은행 계좌가 제대로 없는 애들도 많아서 제가 방법을 찾아 같은 날 현금으로 출연료를 줍니다. 모두 행복하게 돌아가죠.
@@ -269,7 +269,7 @@
      카이우: 다시 봬서 반가워요, 비앙카. 웃는 게 계산보다 어렵고 둘 다 못하는 사람이 많은데요. 로드리구와는 일한 지 얼마나 됐어요?
 
 078. BIANCA: Uns três anos. Ele me tirou de um shopping em Campinas e me trouxe pra cá, então eu devo muita coisa a ele. Quer dizer, quase tudo.
-     비앙카: 한 삼 년요. 캄피나스 쇼핑몰에서 절 데려와 여기로 오게 해 줬으니까 많은 걸 빚졌죠. 아니, 거의 전부요.
+     비앙카: 한 3년요. 캄피나스 쇼핑몰에서 절 데려와 여기로 오게 해 줬으니까 많은 걸 빚졌죠. 아니, 거의 전부요.
 
 079. RODRIGO: Ela exagera, ela trabalha mais que todo mundo. Bianca, mostra pro senhor Andrade o estúdio do segundo andar, enquanto eu atendo um telefonema rapidinho.
      로드리구: 과장이에요, 얘가 누구보다 일을 많이 합니다. 비앙카, 안드라지 씨에게 이층 스튜디오 좀 보여 드려요, 전 전화 한 통 금방 받고 올게요.
@@ -325,7 +325,7 @@
      비앙카: 일 한 건에 한 장, 번호가 매겨져 있고 이름, 날짜, 금액을 손으로 써요, 회계사가 손글씨가 도장보다 믿음을 준다고 해서요. 제가 서명하면 그날 일이 끝날 때 재무팀 청년이 안내 데스크에서 봉투를 주고, 인생은 계속되죠. 그런데 밤새 서류 얘기만 하실 거예요? 전 하이힐 신고 차려입고 여기 있는데 번호 매기기를 물으시네요!
 
 096. KAIO: Numeração é um assunto romântico para quem vive de cerveja, pode acreditar. E você está muito bem arrumada, sim, eu não sou cego, só sou casado com uma professora de história, que me ensinou a elogiar sem atravessar a rua. Você disse que o financeiro fica onde, exatamente? Pergunto porque eu gosto de saber por onde o dinheiro passa antes de pôr o meu nome numa campanha.
-     카이우: 맥주로 먹고사는 사람한테 번호 매기기는 로맨틱한 주제예요, 믿으세요. 그리고 아주 멋지게 차려입으셨어요, 전 장님이 아니니까요, 다만 역사 교사와 결혼한 사람이라 길을 건너지 않고 칭찬하는 법을 배웠죠. 재무팀이 정확히 어디에 있다고 하셨죠? 캠페인에 제 이름을 올리기 전에 돈이 어디를 지나는지 알고 싶어서요.
+     카이우: 맥주로 먹고사는 사람한테 번호 매기기는 로맨틱한 주제예요, 믿으세요. 그리고 아주 멋지게 차려입으셨어요, 전 장님이 아니니까요, 다만 역사 교사와 결혼한 사람이라 선을 넘지 않고 칭찬하는 법을 배웠죠. 재무팀이 정확히 어디에 있다고 하셨죠? 캠페인에 제 이름을 올리기 전에 돈이 어디를 지나는지 알고 싶어서요.
 
 097. BIANCA: No térreo, atrás da recepção, numa sala com porta de ferro que eu nunca vi aberta de dia. Só entram o rapaz, o contador e o Rodrigo. O envelope vem fechado com uma fita azul e o meu nome escrito por fora, às vezes só o primeiro nome. O senhor é meio detetive, hein? Eu gosto de gente curiosa, é a única coisa que me atrai mais que gente rica.
      비앙카: 1층 안내 데스크 뒤쪽, 대낮에 열려 있는 걸 한 번도 못 본 철문 달린 방이에요. 들어가는 사람은 청년, 회계사, 로드리구뿐이고요. 봉투는 파란 리본으로 봉해져 있고 겉에 제 이름이 적혀 있어요, 가끔 이름만요. 탐정 기질이 좀 있으시네요? 전 호기심 많은 사람이 좋아요, 부자보다 저를 끄는 유일한 게 그거예요.
@@ -343,7 +343,7 @@
      비앙카: 아무 얘기도요. 제가 몇 번 웃었는지 아무도 세지 않는 식탁에 앉는 얘기요. 제 휴대폰 보이시죠? 올라온 뒤로 벌써 네 번 울렸어요. 로드리구가 괜찮은지, 고객이 즐거운지, 스튜디오는 벌써 보여 줬는지 묻는 거예요, 계단이 한 층뿐인 것처럼요. 전 "아주 좋아요" 하고 답하면 그는 작은 하트를 보내는데, 세상에서 가장 나쁜 메시지예요.
 
 102. KAIO: Quatro mensagens em dez minutos não é cuidado, é fiscalização com coraçãozinho, e eu digo isso sem prazer nenhum, porque ninguém devia ter que provar a cada cinco minutos que está sorrindo. Se você quiser, a gente responde junto: diz que o consultor da Serra Azul está perguntando de contrato de imagem e de prazo de pagamento. É verdade, é chato, e ele vai ficar tranquilo.
-     카이우: 십 분에 메시지 네 통은 배려가 아니라 하트 달린 감시예요, 이 말을 하면서 하나도 즐겁지 않네요, 오 분마다 웃고 있다고 증명해야 하는 사람은 없어야 하니까요. 원하면 같이 답해요, 세하 아줄 컨설턴트가 초상권 계약과 지급 기한을 묻고 있다고 하세요. 사실이고, 지루하고, 그가 안심할 거예요.
+     카이우: 10분에 메시지 네 통은 배려가 아니라 하트 달린 감시예요, 이 말을 하면서 하나도 즐겁지 않네요, 5분마다 웃고 있다고 증명해야 하는 사람은 없어야 하니까요. 원하면 같이 답해요, 세하 아줄 컨설턴트가 초상권 계약과 지급 기한을 묻고 있다고 하세요. 사실이고, 지루하고, 그가 안심할 거예요.
 
 103. BIANCA: Que esperto, o senhor me dá um álibi com cara de reunião. Pronto, mandei: "o cliente está fazendo mil perguntas de contrato, estou sendo muito profissional". Sabe o que é engraçado? Sempre que alguém me protege eu fico desconfiada. Quem protege sem pedir nada em troca é uma espécie rara, quase extinta, ou então é um vendedor muito bom.
      비앙카: 영리하세요, 회의처럼 보이는 알리바이를 주시네요. 됐어요, 보냈어요, "고객이 계약 질문을 천 개나 해서 아주 프로답게 하고 있어요". 웃긴 게 뭔지 아세요? 누가 절 보호해 주면 늘 의심스러워요. 대가 없이 보호하는 사람은 거의 멸종한 희귀종이거나, 아니면 아주 훌륭한 영업 사원이에요.
@@ -378,14 +378,14 @@
 113. KAIO: Recibo numerado, uma folha por trabalho, nome, data e valor escritos à mão. Envelope fechado com fita azul, entregue no mesmo dia na portaria por um rapaz do financeiro. Uns dois mil por trabalho, e acima disso em vários envelopes. A sala do financeiro fica no térreo, atrás da recepção, com porta de ferro. Uma vez o papel dizia quatro e o envelope tinha dois. Errei alguma coisa?
      카이우: 번호 붙은 영수증, 일 한 건당 한 장, 이름, 날짜, 금액은 손으로. 파란 리본으로 봉한 봉투는 그날 안내 데스크에서 재무팀 청년이 전달. 한 건에 이천 안팎이고 그 이상이면 여러 봉투. 재무팀 방은 1층 안내 데스크 뒤, 철문. 한 번은 서류에 사천인데 봉투엔 이천. 틀린 게 있나요?
 
-114. BIANCA: Só um detalhe: o rapaz nem sempre é o mesmo, às vezes é outro, de boné, que eu nunca ouvi falar. E a fita é azul quando o envelope é meu, para as meninas novas é vermelha, não pergunte por quê. O resto está certo, e eu estou assustada com a sua memória. O senhor guarda tudo assim, ou só o que não deveria interessar a um cliente de bebida?
+114. BIANCA: Só um detalhe: o rapaz nem sempre é o mesmo, às vezes é outro, de boné, de quem eu nunca ouvi falar. E a fita é azul quando o envelope é meu, para as meninas novas é vermelha, não pergunte por quê. O resto está certo, e eu estou assustada com a sua memória. O senhor guarda tudo assim, ou só o que não deveria interessar a um cliente de bebida?
      비앙카: 디테일 하나만요, 청년이 늘 같은 사람은 아니고 가끔 모자 쓴 다른 사람인데 말하는 걸 한 번도 못 들었어요. 그리고 제 봉투는 리본이 파랑이고 신입 애들은 빨강이에요, 이유는 묻지 마요. 나머지는 맞아요, 기억력에 놀랐어요. 늘 이렇게 다 기억하세요, 아니면 음료 고객이 흥미를 가지면 안 되는 것만요?
 
 115. KAIO: Eu guardo o que é bonito de contar depois, e uma noite com fita azul, fita vermelha e coração que vibra no bolso é uma boa história. Mas me deixa dizer uma coisa em voz baixa, porque a câmera da escada não tem som: se o Rodrigo conta os seus sorrisos por mensagem, o problema não é o seu sorriso. Dar um emprego e cobrar a cada cinco minutos não é presente, é aluguel de uma pessoa.
-     카이우: 나중에 얘기하기 좋은 건 기억해요, 파란 리본, 빨간 리본, 주머니에서 떨리는 하트가 있는 밤이면 좋은 이야기죠. 하지만 낮은 소리로 하나만 말할게요, 계단 카메라엔 소리가 없으니까요. 로드리구가 메시지로 당신의 미소를 센다면 문제는 당신의 미소가 아니에요. 일자리를 주고 오 분마다 요구하는 건 선물이 아니라 사람을 세 놓는 거예요.
+     카이우: 나중에 얘기하기 좋은 건 기억해요, 파란 리본, 빨간 리본, 주머니에서 떨리는 하트가 있는 밤이면 좋은 이야기죠. 하지만 낮은 소리로 하나만 말할게요, 계단 카메라엔 소리가 없으니까요. 로드리구가 메시지로 당신의 미소를 센다면 문제는 당신의 미소가 아니에요. 일자리를 주고 5분마다 요구하는 건 선물이 아니라 사람을 세 놓는 거예요.
 
 116. BIANCA: Não fale assim dele, ele me tirou de um lugar onde ninguém me via, e eu devo isso a ele, isso eu não esqueço. Mas obrigada por não me dizer que eu sou boba, porque todo mundo diz, até as outras meninas. O senhor tem a delicadeza de um cobrador que sabe o dia em que o cliente tem o aniversário. Eu devia ter vergonha de gostar disso.
-     비앙카: 그분을 그렇게 말하지 마세요, 아무도 절 봐 주지 않던 곳에서 꺼내 줬고 그 빚은 제가 잊지 않아요. 하지만 바보라고 하지 않아 줘서 고마워요, 다들 그렇게 말하거든요, 다른 애들까지도요. 당신은 손님 생일을 아는 수금원 같은 섬세함이 있어요. 이게 좋은 걸 부끄러워해야 하는데.
+     비앙카: 그분을 그렇게 말하지 마세요, 아무도 절 봐 주지 않던 곳에서 꺼내 줬고 그 빚은 제가 잊지 않아요. 하지만 바보라고 하지 않아 줘서 고마워요, 다들 그렇게 말하거든요, 다른 애들까지도요. 당신은 손님 생일을 아는 수금원 같은 섬세함이 있어요. 이게 좋다는 게 부끄러워야 하는데.
 
 117. KAIO: Dever gratidão a alguém não é dever obediência a toda hora, e isso vale para qualquer patrão, até para o meu. Eu não vou te dar conselho de cliente, só uma frase: você pode responder rápido a mensagem dele e ainda assim guardar uma parte da noite só para você. Não precisa ser comigo, pode ser um café sozinha, uma música que ninguém escolheu.
      카이우: 누군가에게 고마워할 의무가 매 순간 복종할 의무는 아니에요, 어느 상사에게나 해당돼요, 제 상사에게도요. 고객 같은 충고는 안 할게요, 한마디만요, 그의 메시지에 빨리 답하면서도 밤의 한 부분은 당신만을 위해 남겨 둘 수 있어요. 저와 함께일 필요는 없고, 혼자 마시는 커피나 아무도 고르지 않은 노래여도 돼요.
@@ -400,7 +400,7 @@
      비앙카: 전화가 방금 또 울렸어요, "지금 올라가고 있어." 웃으세요, 로드리구가 오고 있고 계단 카메라는 수다쟁이니까요. 그리고 아직 안 주신 탄산수도 고마워요, 다음에 받으러 올게요.
 
 121. RODRIGO: Aí estão vocês! Então, senhor Andrade, o que achou do estúdio? A Bianca é boa guia, eu sei, mas às vezes se empolga e esquece que o cliente também quer descansar. Bianca, o senhor Andrade já está cansado de você? Se estiver, me avisa, que eu resolvo.
-     로드리구: 여기 계셨군요! 그래, 안드라지 씨, 스튜디오는 어땠어요? 비앙카가 좋은 가이드인 건 알지만 가끔 들떠서 고객도 쉬고 싶다는 걸 잊어요. 비앙카, 안드라지 씨가 벌써 너한테 지쳤니? 그러면 말해, 내가 해결할 테니까.
+     로드리구: 여기 계셨군요! 자, 안드라지 씨, 스튜디오는 어땠어요? 비앙카가 좋은 가이드인 건 알지만 가끔 들떠서 고객도 쉬고 싶다는 걸 잊어요. 비앙카, 안드라지 씨가 벌써 너한테 지쳤니? 그러면 말해, 내가 해결할 테니까.
 
 122. KAIO: Pelo contrário, Rodrigo, a Bianca me explicou o estúdio com mais clareza que o meu diretor explica o orçamento. A luz é excelente e eu fiz umas mil perguntas de contrato e de prazo de pagamento, que é o meu vício. Se ela me guiou assim, a casa merece um elogio, e o elogio é dela, não o contrário.
      카이우: 반대예요, 로드리구, 비앙카는 우리 이사가 예산을 설명하는 것보다 더 명확하게 스튜디오를 설명해 줬어요. 조명도 훌륭하고 제가 계약과 지급 기한 질문을 천 개쯤 했는데 그게 제 버릇이에요. 이렇게 안내해 줬다면 이 집이 칭찬받아야 하고, 칭찬은 그녀 몫이지 반대가 아니에요.
@@ -426,7 +426,7 @@
      카이우: 같이 생각해 봐. 똑똑하다면 출연료만 쓰진 않을 거야. 모델 아파트 임대, 그리고 아무도 확인 안 하는 광고 캠페인, 비앙카가 찍은 루스 이 세나와 브리자 아우타의 부풀린 계산서까지 에이전시가 하는 모든 걸 쓰겠지.
 
 129. TADEU: Aluguel, cachê e publicidade, as três pernas do banquinho. A perna da publicidade são as notas das duas empresas de fachada que eu já achei, as da sala vazia em Guarulhos. A perna do aluguel eu ainda não toquei. Você viu algum prédio, algum endereço, algum nome de proprietário?
-     타데우: 임대, 출연료, 광고가 의자의 세 다리예요. 광고 다리는 제가 이미 찾은 두 껍데기 회사, 과룰류스의 빈 사무실 회사의 계산서들이에요. 임대 다리는 아직 못 건드렸어요. 건물이나 주소나 소유주 이름을 본 적 있어요?
+     타데우: 임대, 출연료, 광고가 의자의 세 다리야. 광고 다리는 내가 이미 찾은 두 껍데기 회사, 과룰류스의 빈 사무실 회사의 계산서들이야. 임대 다리는 아직 못 건드렸어. 건물이나 주소나 소유주 이름을 본 적 있어?
 
 130. KAIO: Ela falou que as meninas dividem tudo, o aluguel, o carro e até o dinheiro do táxi. Eu achei bonito de ouvir, mas hoje eu sei que também é uma forma de controle.
      카이우: 그녀가 아가씨들이 월세, 차, 택시비까지 다 나눈다고 했어. 듣기엔 좋았는데 지금 보니 그것도 통제 방식이야.
@@ -435,7 +435,7 @@
      타데우: 통제와 세탁이 한 집에서 돌아가는 거지. 모델마다 상징적인 월세를 현금으로 내고 집주인이 그 금액을 신고하면 끝, 더러운 돈이 부동산 수입이 되는 거야.
 
 132. KAIO: Bianca comentou que mora num apartamento que a agência paga, no Itaim, junto com mais cinco meninas. Ela falou o nome da rua, mas não o número.
-     카이우: 비앙카가 에이전시가 내 주는 이타임 아파트에서 다른 여섯 명이랑 같이 산다고 했어. 길 이름은 말했는데 번지는 안 말했어.
+     카이우: 비앙카가 에이전시가 내 주는 이타임 아파트에서 다른 다섯 명이랑 같이 산다고 했어. 길 이름은 말했는데 번지는 안 말했어.
 
 133. TADEU: Rua já ajuda. Eu cruzo com o cartório de imóveis amanhã cedo. Se o dono do prédio for uma empresa de fachada, a gente puxa o fio e vê onde ele termina.
      타데우: 길 이름만으로도 돼. 내일 아침 일찍 부동산 등기소와 대조할게. 건물 주인이 위장 회사라면 실을 당겨서 어디서 끝나는지 보면 돼.
@@ -461,10 +461,10 @@
 ### 장면 9 — 호텔 방, 자정 직전 (엘레나와의 보안 영상 통화, 결정과 후크)
 
 140. HELENA: Boa noite, rapazes. Eu estou em Brasília, são onze e cinquenta, e eu ainda não jantei, então me deem boas notícias, por favor, uai.
-     엘레나: 좋은 밤이야, 자네들. 난 브라질리아인데 열한 시 오십 분이고 아직 저녁도 못 먹었어, 그러니 좋은 소식을 줘, 제발, 우아이.
+     엘레나: 좋은 밤이야, 자네들. 난 브라질리아인데 11시 50분이고 아직 저녁도 못 먹었어, 그러니 좋은 소식을 줘, 제발, 우아이.
 
 141. KAIO: Temos três, chefe. A primeira: o capitão Beto viu uma van de dinheiro saindo da casa de câmbio em Belém. A segunda: a delegada Simone confirmou pagamentos fracionados na Aurora.
-     카이우: 세 가지 있습니다, 팀장님. 첫째, 베투 선장이 벨렝 환전소에서 현금을 실은 밴이 나오는 걸 봤습니다. 둘째, 시모니 서장이 아우로라의 쪼개기 지급을 확인했습니다.
+     카이우: 세 가지 있습니다, 팀장님. 첫째, 베투 선장이 벨렝 환전소에서 현금을 실은 밴이 나오는 걸 봤습니다. 둘째, 시모니 경감님이 아우로라의 쪼개기 지급을 확인했습니다.
 
 142. TADEU: E a terceira, que eu gosto mais: o Rodrigo confessou, sem querer, que paga cachê em dinheiro vivo no mesmo dia. Agora temos a entrada, a saída e um pedaço do meio.
      타데우: 그리고 제가 제일 좋아하는 셋째는, 로드리구가 무심코 같은 날 현금으로 출연료를 준다고 털어놨다는 겁니다. 이제 입구, 출구, 그리고 중간 일부가 있어요.
@@ -485,7 +485,7 @@
      엘레나: 좋은 대답이야. 타데우, 내일 아침 일찍 등기소와 상업등기소. 카이우, 아우로라를 다시 방문하되 더 단단한 위장으로 하게. 오늘은 금이 갔더군, 보고서에서 읽었어.
 
 148. TADEU: Chefe, a senhora já leu o relatório? Eu mandei faz dez minutos. A senhora lê mais rápido que o meu computador, e olha que ele é arretado.
-     타데우: 팀장님, 벌써 보고서를 읽으셨어요? 십 분 전에 보냈는데요. 제 컴퓨터보다 빠르게 읽으시네요, 그게 얼마나 대단한 건데.
+     타데우: 팀장님, 벌써 보고서를 읽으셨어요? 10분 전에 보냈는데요. 제 컴퓨터보다 빠르게 읽으시네요, 그 녀석도 꽤 대단한데요.
 
 149. HELENA: Eu leio rápido porque leio com raiva, Tadeu. É o jeito mineiro de aprender. Agora ouçam: esta operação começa a ficar perigosa, e eu não quero ninguém pagando o pato por erro de vaidade.
      엘레나: 화가 나서 빨리 읽는 거야, 타데우. 미나스 식 배움이지. 이제 들어. 이 작전은 위험해지기 시작했고 허영 때문에 실수해서 누가 대신 벌 받는 건 원치 않아.
@@ -502,10 +502,10 @@
 ### 장면 10 — 호텔 방, 새벽 0시 20분 (모르는 번호의 메시지, 다음 화로 이어지는 후크)
 
 153. TADEU: Kaio, seu celular está vibrando. É um número que eu não conheço, e ele já mandou duas mensagens em menos de um minuto.
-     타데우: 카이우, 네 휴대폰이 울리고 있어. 내가 모르는 번호인데 일 분도 안 되어 벌써 두 번이나 보냈어.
+     타데우: 카이우, 네 휴대폰이 울리고 있어. 내가 모르는 번호인데 1분도 안 되어 벌써 두 번이나 보냈어.
 
 154. KAIO: Calma, não toca ainda. Deixa eu ler com cuidado. Diz: "Senhor Andrade, aqui é a Bianca. Você esqueceu o cartão de visita no estúdio. Posso devolver amanhã?"
-     카이우: 잠깐, 아직 만지지 마. 조심해서 읽을게. "안드라지 씨, 비앙카예요. 스튜디오에 명함을 두고 가셨어요. 내일 돌려드려도 될까요?"
+     카이우: 잠깐, 아직 만지지 마. 조심해서 읽을게. "안드라지 씨, 비앙카예요. 스튜디오에 명함을 두고 가셨어요. 내일 돌려 드려도 될까요?"
 
 155. TADEU: Você deixou o cartão de visita? Eu mesmo fiz esse cartão ontem, com o nome da empresa de fachada. Se alguém ligar pro número, a gente tem que atender como Cervejaria Serra Azul.
      타데우: 명함을 두고 왔다고? 그 명함은 내가 어제 위장 회사 이름으로 직접 만든 건데. 누가 그 번호로 전화하면 세르베자리아 세하 아줄로 받아야 해.
@@ -532,7 +532,7 @@
      카이우: 말해 봐, 타데우. 어머니가 또 전화하시는 거 아니면 오늘은 걱정 하나쯤 더 감당할 수 있어.
 
 163. TADEU: A mensagem chegou às zero e vinte, logo depois da ligação com a Helena. Alguém sabia que a gente tinha terminado a reunião. Alguém está de olho em nós, Kaio.
-     타데우: 메시지는 영 시 이십 분, 엘레나와 통화가 끝난 직후에 왔어. 우리가 회의를 막 끝낸 걸 누군가 알고 있었던 거야. 누군가 우리를 주시하고 있어, 카이우.
+     타데우: 메시지는 0시 20분, 엘레나와 통화가 끝난 직후에 왔어. 우리가 회의를 막 끝낸 걸 누군가 알고 있었던 거야. 누군가 우리를 주시하고 있어, 카이우.
 
 164. KAIO: Pode ser coincidência, mas eu não gosto de coincidência. Amanhã cedo, antes do café, a gente varre o quarto e confere o corredor do hotel inteiro.
      카이우: 우연일 수 있지만 난 우연이 싫어. 내일 이른 아침, 커피 마시기 전에 방을 훑고 호텔 복도 전체를 확인하자.

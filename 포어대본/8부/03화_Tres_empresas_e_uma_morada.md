@@ -98,7 +98,7 @@
 023. TAXISTA: Claro, ela não sabe o que é ônibus, aqui é autocarro. Ônibus soa a nome de bicho do mato, senhor. E o café, o senhor pede uma bica, que é um café curto e forte, e não um cafezinho, que é nome de criança.
      택시 기사: 당연하죠, 그분은 ônibus가 뭔지 모르고 여기선 autocarro예요. ônibus는 숲속 짐승 이름처럼 들려요, 손님. 커피는 bica를 시키세요, 짧고 진한 커피예요. cafezinho는 아이 이름 같아요.
 
-024. KAIO: Bica, autocarro, sumo, vou anotar tudo na cabeça. Em compensação, eu aprendi que aqui o "rapariga" é só menina, e no Brasil, se eu falar "rapariga" para a minha sogra, eu apanho.
+024. KAIO: Bica, autocarro, sumo, vou anotar tudo na cabeça. Em compensação, eu aprendi que aqui "rapariga" é só menina, e no Brasil, se eu falar "rapariga" para a minha sogra, eu apanho.
      카이우: bica, autocarro, sumo, 머릿속에 다 적어 둘게요. 대신 배운 건, 여기서 rapariga는 그냥 소녀인데 브라질에서 장모님께 rapariga라고 하면 맞는다는 거예요.
 
 025. TAXISTA: Ha ha ha, eu já ouvi essa história. Um colega meu levou um casal de brasileiros e, quando disse que a rapariga dele era boa pessoa, a senhora saiu do carro. Cada língua tem as suas armadilhas.
@@ -186,7 +186,7 @@
 051. KAIO: Faz sentido, mas eu vou ser sincero: eu preciso confirmar. Uma advogada que defende o Mbala, e que recebe cartas dele, e que divide o endereço com empresas suspeitas, pode ser vítima, mas pode também ser parte do esquema.
      카이우: 일리는 있지만 솔직히 말씀드리자면 확인이 필요합니다. 음발라를 변호하고 그의 편지를 받으며 수상한 회사들과 주소를 나누는 변호사는 피해자일 수도, 수법의 일부일 수도 있으니까요.
 
-052. INÊS: Muito bem, senhor Couto. Se o senhor tivesse aceitado a minha palavra sem conferir, eu teria duvidado de si. Então, o que eu posso mostrar para o senhor acreditar? Contratos, extratos, a lista de clientes?
+052. INÊS: Muito bem, senhor Couto. Se o senhor tivesse aceito a minha palavra sem conferir, eu teria duvidado de si. Então, o que eu posso mostrar para o senhor acreditar? Contratos, extratos, a lista de clientes?
      이네스: 좋습니다, 쿠투 씨. 확인 없이 제 말을 받아들이셨다면 오히려 선생님을 의심했을 거예요. 그럼 무엇을 보여 드려야 믿으시겠어요? 계약서, 거래 내역, 고객 목록?
 
 053. KAIO: Eu preferia que a senhora me contasse como conheceu o Mbala, e por que ele confia na senhora. Confiança não está em papel, está em história, e história eu consigo verificar.
@@ -284,7 +284,7 @@
      타데우: 카이우, 말해도 돼? 회선에 있고 네가 박사 사무실에 있는 걸 봤어. 루소마르의 상업 등기를 찾아봤는데 파스텔 드 나타 한 판은 줄 만한 걸 발견했어.
 
 083. KAIO: Pode falar, Tadeu, a doutora é de confiança, e eu coloquei você no viva-voz porque ela quer ouvir. O que você achou, e por que é que eu estou sentindo um friozinho na barriga?
-     카이우: 말해, 타데우, 박사님은 믿을 만하고 네가 스피커로 들리게 해서 그녀도 듣고 싶어 해. 뭘 찾았어, 그리고 왜 배가 서늘해지는 거지?
+     카이우: 말해, 타데우, 박사님은 믿을 만하고 네가 스피커폰으로 돌려서 그녀도 듣고 싶어 해. 뭘 찾았어, 그리고 왜 배가 서늘해지는 거지?
 
 084. TADEU: Porque o endereço da sede da Lusomar mudou três vezes em dois anos, e em todas as três, o novo endereço é o de uma firma de domiciliação diferente, mas todas com o mesmo contador responsável.
      타데우: 루소마르 본사 주소가 2년간 세 번 바뀌었는데 매번 새 주소는 서로 다른 주소지 대행 회사 것이지만 담당 회계사는 모두 같기 때문이야.
@@ -292,7 +292,7 @@
 085. INÊS: O mesmo contador, é? Isso é um padrão que eu não conhecia, e que encaixa com a minha suspeita de que há uma única mão a administrar essas três empresas, mesmo que os nomes mudem.
      이네스: 같은 회계사라고요? 제가 몰랐던 패턴이고 이름이 바뀌어도 이 세 회사를 관리하는 손은 하나라는 제 의심과 맞아떨어집니다.
 
-086. TADEU: Isso mesmo, doutora. E o contador, pelo número do registro profissional, é um senhor que já morreu faz quatro anos. Alguém está a usar o nome de um defunto para assinar balanço.
+086. TADEU: Isso mesmo, doutora. E o contador, pelo número do registro profissional, é um senhor que já morreu faz quatro anos. Alguém está usando o nome de um defunto para assinar balanço.
      타데우: 맞습니다, 박사님. 그리고 전문 등록 번호로 보면 그 회계사는 4년 전에 이미 돌아가신 분이에요. 누군가 고인의 이름으로 결산서에 서명하고 있는 거죠.
 
 087. KAIO: Um defunto assinando balanço, essa é uma forma criativa de ter o rabo preso, só que ao contrário. Isso é falsidade documental pesada, e alguém no cartório fez vista grossa por anos.
@@ -301,7 +301,7 @@
 088. TADEU: Ou então ninguém conferiu, porque conferir dá trabalho, e trabalho a gente não quer fazer em ano de eleição, visse? Mas olha, tem mais: a Índico Logística, em Maputo, tem o mesmo contador defunto.
      타데우: 아니면 아무도 확인하지 않았겠지, 확인은 일이고 선거 해에는 일하기 싫으니까, 알지? 그런데 더 있어, 마푸투의 인디쿠 로지스치카에도 같은 고인 회계사가 있어.
 
-089. KAIO: Então o fio do novelo é um só: um contador morto, três empresas e uma conta. Já dá para eu dizer à chefe que a gente não está a perseguir fantasma, está a perseguir um morto muito ocupado. Agora chega de teoria, vamos meter a mão na massa.
+089. KAIO: Então o fio do novelo é um só: um contador morto, três empresas e uma conta. Já dá para eu dizer à chefe que a gente não está perseguindo fantasma, está perseguindo um morto muito ocupado. Agora chega de teoria, vamos meter a mão na massa.
      카이우: 그러니 실타래의 실은 하나야. 죽은 회계사 한 명, 회사 셋, 계좌 하나. 우리가 유령을 쫓는 게 아니라 아주 바쁜 고인을 쫓고 있다고 팀장님께 말할 수 있겠어. 이제 이론은 그만하고 팔 걷고 뛰어들자.
 
 090. INÊS: Eu fico espantada com a rapidez do vosso trabalho. Mas isto muda uma coisa: se a minha morada aparece nas três empresas, então o meu escritório está sendo usado, e eu preciso de proteção, não só de conselhos.
@@ -330,7 +330,7 @@
 097. AMÉLIA: Entendo, e não faço mais perguntas sobre isso. Vamos trocar: eu lhe digo o que eu sei sobre o porto, e o senhor me diz o que pode dizer sobre as empresas. Aceita, ou o senhor quer dar uma de João sem braço?
      아멜리아: 이해하고 그건 더 묻지 않을게요. 교환하죠. 제가 항구에 대해 아는 걸 말하고, 선생님은 회사에 대해 말할 수 있는 걸 말하세요. 받아들이시겠어요, 아니면 모르는 척하시겠어요?
 
-098. KAIO: Aceito, e não vou dar uma de João sem braço. A empresa que me interessa é a Índico Logística. A senhora já ouviu falar dela, ou está a ouvir pela primeira vez agora?
+098. KAIO: Aceito, e não vou dar uma de João sem braço. A empresa que me interessa é a Índico Logística. A senhora já ouviu falar dela, ou está ouvindo pela primeira vez agora?
      카이우: 받아들이고 모르는 척하지 않겠습니다. 제 관심은 인디쿠 로지스치카예요. 들어 보셨나요, 지금 처음 들으시는 건가요?
 
 099. AMÉLIA: Eu estive no cais da Índico, em março, de madrugada, escondida num chapa, que é um dos nossos minibus, e vi seis contentores serem descarregados sem nenhum fiscal por perto. No dia seguinte, dois fiscais foram transferidos.
@@ -361,7 +361,7 @@
      아멜리아: 좋습니다. 하지만 쿠투 씨, 개인적인 얘기를 하나 하자면, 존재하지 않는 번호에서 제 어머니나 잘 챙기라는 이상한 문자를 받고 있어요. 그들은 이렇게 시작하고, 저는 어떻게 끝나는지 봤어요.
 
 108. KAIO: Eu sinto muito, Amélia, de verdade. Peça para a sua mãe ficar na casa de uma irmã por uns dias, e não use o telefone de casa para nada importante. A gente vai arranjar um canal mais seguro para falar.
-     카이우: 정말 유감입니다, 아멜리아. 어머님께 며칠 언니나 여동생 댁에 계시라고 하고, 집 전화로는 중요한 얘기를 하지 마세요. 말할 더 안전한 채널을 마련하겠습니다.
+     카이우: 정말 유감입니다, 아멜리아. 어머님께 며칠 언니나 여동생 댁에 계시라고 하고, 집 전화로는 중요한 얘기를 하지 마세요. 통화할 더 안전한 채널을 마련하겠습니다.
 
 
 ### 장면 8 — 리스본 호텔 방, 토요일 저녁 (네이지 부인이 전화하고 수다를 늘어놓는다)
@@ -378,13 +378,13 @@
      카이우: 한 번도 리우를 떠난 적 없으시면서 언제부터 포르투갈을 좋아하셨어요? 제 생각엔 연속극으로 여행하시는데, 9시 드라마엔 늘 '푸아스'라고 하는 포르투갈 인물이 나오죠.
 
 113. NEIDE: Ora, e a novela é professora, meu filho! Escute, o jogo de hoje do Azulão foi terrível. Perdemos de dois a zero para um time que nem o nome eu sei, e o técnico falou na televisão que a culpa foi do gramado.
-     네이지 부인: 어머, 드라마는 선생님이란다! 들어 봐라, 오늘 아즐랑 경기는 끔찍했어. 이름도 모르는 팀에 2대 0으로 졌는데 감독이 텔레비전에서 잔디 탓이라고 하더라.
+     네이지 부인: 어머, 드라마는 선생님이란다! 들어 봐라, 오늘 아줄랑 경기는 끔찍했어. 이름도 모르는 팀에 2대 0으로 졌는데 감독이 텔레비전에서 잔디 탓이라고 하더라.
 
 114. KAIO: A culpa é sempre do gramado, do juiz ou da lua. Eu já estou acostumado, e a senhora também deveria estar. Mas olha, mãe, amanhã é domingo, a senhora vai à missa das nove, não vai?
      카이우: 탓은 늘 잔디나 심판이나 달이죠. 전 익숙하고 엄마도 익숙하셔야 해요. 그런데 엄마, 내일이 일요일인데 9시 미사에 가시죠?
 
 115. NEIDE: Vou sim, e vou rezar por você, pela Luíza e pelo Azulão, nessa ordem de importância, que Deus me perdoe. A irmã Joana vai ao culto das dez, e depois a gente se encontra na padaria para comer pão de queijo.
-     네이지 부인: 가지, 그리고 너와 루이자와 아즐랑을 위해 기도할 거야, 중요한 순서대로, 하느님이 용서하시길. 조아나 자매는 10시 예배에 가고 그다음 빵집에서 만나 치즈빵을 먹을 거야.
+     네이지 부인: 가지, 그리고 너와 루이자와 아줄랑을 위해 기도할 거야, 중요한 순서대로, 하느님이 용서하시길. 조아나 자매는 10시 예배에 가고 그다음 빵집에서 만나 치즈빵을 먹을 거야.
 
 116. KAIO: Que bonito, a senhora e a irmã Joana, uma na missa, outra no culto, e as duas no pão de queijo. Se a política fosse assim, a gente não tinha tanto problema no país.
      카이우: 보기 좋네요, 한 분은 미사, 한 분은 예배, 두 분은 치즈빵에서 만나시고요. 정치도 이랬다면 나라에 이렇게 문제가 많지 않았을 거예요.
@@ -393,16 +393,16 @@
      네이지 부인: 정치 얘기는 하지 마라, 혈압이 올라. 어제 2층 이웃이 국회의원이 다 해결하겠다고 했다더구나, 내가 그랬지. 약속한 것만 빼고 다 해결한다고.
 
 118. KAIO: Ha ha, essa é boa, mãe, eu vou usar na repartição. O político é igual a fralda, tem que ser trocado com frequência, e pelo mesmo motivo. Isso eu ouvi do taxista, aqui em Lisboa.
-     카이우: 하하, 좋네요, 엄마, 사무실에서 써야겠어요. 정치인은 기저귀와 같아서 자주 갈아야 하고 이유도 같다. 리스본 택시 기사한테 들은 말이에요.
+     카이우: 하하, 좋네요, 엄마, 사무실에서 써야겠어요. 정치인은 기저귀와 같아서 자주 갈아야 하고 이유도 같죠. 리스본 택시 기사한테 들은 말이에요.
 
 119. NEIDE: Que ofensa, mas que verdade. Agora me diz uma coisa, você está sozinho aí no hotel? Porque eu não gosto de pensar que meu filho está sozinho num quarto, longe da mulher, comendo bolacha com água.
      네이지 부인: 모욕적이지만 사실이구나. 이제 말해 봐라, 호텔에 혼자 있니? 내 아들이 아내와 떨어져 방에서 과자에 물이나 마시고 있다고 생각하는 건 싫구나.
 
-120. KAIO: Eu estou bem, mãe, eu não como bolacha com água, eu tenho uma lista de restaurantes do taxista. E a Luíza e eu a gente se fala todo dia, não se preocupe com isso.
+120. KAIO: Eu estou bem, mãe, eu não como bolacha com água, eu tenho uma lista de restaurantes do taxista. E a Luíza e eu nos falamos todo dia, não se preocupe com isso.
      카이우: 괜찮아요, 엄마, 과자에 물 안 먹고, 택시 기사가 준 식당 목록이 있어요. 그리고 루이자와 저는 매일 통화하니 그건 걱정 마세요.
 
 121. NEIDE: Está bom, está bom. Reza antes de dormir, e come um pedacinho de bacalhau por mim. E se o Azulão vencer na semana que vem, você me manda uma mensagem com a palavra gol.
-     네이지 부인: 알았다, 알았어. 자기 전에 기도하고 대구 한 조각은 나 대신 먹어라. 다음 주에 아즐랑이 이기면 '골'이라고 문자 보내렴.
+     네이지 부인: 알았다, 알았어. 자기 전에 기도하고 대구 한 조각은 나 대신 먹어라. 다음 주에 아줄랑이 이기면 '골'이라고 문자 보내렴.
 
 122. KAIO: Mando, mãe. Prometo. Aliás, a senhora vai ver, quando eu voltar eu levo para a senhora um pano de Luanda e um pastel de nata congelado, que o meu amigo Tadeu jura que dá para trazer no avião.
      카이우: 보낼게요, 엄마. 약속해요. 돌아가면 엄마께 루안다 천과 냉동 파스텔 드 나타를 가져갈게요. 제 친구 타데우가 비행기에 가져갈 수 있다고 장담했어요.
@@ -439,7 +439,7 @@
 132. KAIO: A senhora não está sozinha, doutora. Eu vou procurar, e eu não sou o único. O meu time inteiro está nisto, e a minha chefe é a pessoa mais teimosa que eu conheço.
      카이우: 박사님은 혼자가 아닙니다. 제가 찾을 거고 저만이 아닙니다. 우리 팀 전체가 이 일에 매달려 있고 제 상관은 제가 아는 가장 고집 센 사람입니다.
 
-133. TADEU: Kaio, desculpa interromper, mas é urgente. A mensagem que a doutora Inês recebeu saiu de uma torre de telefone em Luanda, e a mesma torre registrou, há uma hora, o telemóvel da Amélia Nhantumbo recebendo uma mensagem idêntica.
+133. TADEU: Kaio, desculpa interromper, mas é urgente. A mensagem que a doutora Inês recebeu saiu de uma torre de telefone em Luanda, e a mesma torre registrou, há uma hora, o celular da Amélia Nhantumbo recebendo uma mensagem idêntica.
      타데우: 카이우, 끼어들어서 미안하지만 급해. 이네스 박사가 받은 문자는 루안다의 기지국에서 나왔고, 같은 기지국이 한 시간 전 아멜리아 냔툼보의 휴대폰에 온 똑같은 문자도 기록했어.
 
 134. KAIO: A mesma mensagem para as duas, então eles sabem que as duas falaram comigo hoje. Alguém nos viu, ou alguém nos ouviu, e eu preciso descobrir como, antes de qualquer outra coisa acontecer.

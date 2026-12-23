@@ -34,7 +34,7 @@
      엘레나: 좋은 아침, 카이우. 숨 쉬고 잘 들어. 우리는 모든 통화가 발자국이 되는 지점에 와 있어. 루안다가 네 호텔을, 리스본이 네 만남을 알았다면 누군가 들어서는 안 될 만큼 듣고 있어.
 
 003. KAIO: Eu concordo. E ontem, no avião, eu fiz um exercício chato mas útil: listei tudo o que eu fiz com telefone nas últimas duas semanas, e dei de cara com três erros meus.
-     카이우: 동의합니다. 어제 비행기에서 지루하지만 유용한 연습을 했습니다. 지난 이 주간 전화로 한 일을 모두 적어 보니 제 실수가 세 개 나왔습니다.
+     카이우: 동의합니다. 어제 비행기에서 지루하지만 유용한 연습을 했습니다. 지난 2주 동안 전화로 한 일을 모두 적어 보니 제 실수가 세 개 나왔습니다.
 
 004. HELENA: Pelo menos você admite, e isso já é mais do que muito chefe de seção consegue. Quais foram os três?
      엘레나: 최소한 인정하는군, 그건 많은 과장들이 못 하는 일이야. 세 가지가 뭐였어?
@@ -46,7 +46,7 @@
      엘레나: 둘째가 제일 심각해. 네 가족을 네 일과 연결하니까. 오늘부터 네이지 여사는 작전 사람 누구와도 통화하지 않은 번호의 전화만 받아. 타데우와도, 나와도 마찬가지로.
 
 007. KAIO: Concordo, e vou comprar um chip novo hoje mesmo. Mas, chefe, eu preciso lhe perguntar uma coisa antes: a senhora desconfia de alguém da casa?
-     카이우: 동의하고, 오늘 새 유심을 사겠습니다. 하지만 팀장님, 먼저 여쭤야 합니다. 팀 안의 누군가를 의심하십니까?
+     카이우: 동의하고, 오늘 새 유심을 사겠습니다. 하지만 팀장님, 먼저 여쭤봐야 합니다. 팀 안의 누군가를 의심하십니까?
 
 008. HELENA: Eu desconfio de tudo e de todos, que é o dever do cargo. Não tenho nome, e prefiro não ter, porque nome sem prova vira acusação. O que eu tenho é um padrão: os vazamentos coincidem com as vezes em que a gente usou o canal oficial.
      엘레나: 나는 모든 것과 모든 사람을 의심해, 그게 직책의 의무야. 이름은 없고 갖고 싶지도 않아. 증거 없는 이름은 고발이 되니까. 내게 있는 건 패턴이야. 유출은 우리가 공식 채널을 쓴 때와 겹쳐.
@@ -58,7 +58,7 @@
      엘레나: 타데우가 자세히 설명하겠지만 미리 말하면, 주 채널, 예비 채널, 비상 채널 세 개가 있을 거야. 각각 기능과 담당자가 다르고 어느 것도 네 이름을 쓰지 않아.
 
 011. KAIO: Isso me parece mais organizado do que o meu guarda-roupa. Chefe, a senhora tem alguma instrução específica sobre a jornalista, a Amélia Nhantumbo?
-     카이우: 제 옷장보다 더 정리돼 있네요. 팀장님, 기자 아멜리아 냔툼부에 대한 구체적 지시가 있습니까?
+     카이우: 제 옷장보다 더 정리돼 있네요. 팀장님, 기자 아멜리아 냔툼보에 대한 구체적 지시가 있습니까?
 
 012. HELENA: Tenho. Ela é uma fonte, e jornalista é fonte que pensa. Isso significa que vai te testar, vai querer saber quem você é e quem manda em você. Responda o mínimo e não minta mais do que o necessário.
      엘레나: 있어. 그녀는 취재원이지만 생각하는 취재원이야. 너를 시험해 보고 네가 누구이고 누가 지시하는지 알고 싶어 할 거야. 최소한만 답하고 필요 이상으로 거짓말하지 마.
@@ -126,7 +126,7 @@
      아멜리아: 그러니까 돌아오셨군요. 2주가 넘게 지났고 저는 다시는 못 볼 거라 결론 내렸어요. 약속 도중에 사라진 사람은 보통 죽었거나 배신자로 여겨지니까요.
 
 033. KAIO: Voltei, e fico aliviado de ver a senhora inteira. Para quem está de fora, Amélia, hoje eu sou Leandro Ferraz, consultor de logística portuária. Para a senhora continuo a ser o Kaio. Por onde andou desde aquela manhã no jardim?
-     카이우: 돌아왔고, 무사하신 걸 보니 안심입니다. 바깥사람들에게 오늘의 저는 항만 물류 컨설턴트 레안드루 페하스지만 아멜리아 씨에게는 계속 카이우예요. 그 아침 정원 이후로 어디 계셨습니까?
+     카이우: 돌아왔고, 무사하신 걸 보니 안심입니다. 바깥사람들에게 오늘의 저는 항만 물류 컨설턴트 레안드루 페라스지만 아멜리아 씨에게는 계속 카이우예요. 그 아침 정원 이후로 어디 계셨습니까?
 
 034. AMÉLIA: Escondida em casa de uma tia, na Matola, sem telefone, sem redação, de luz apagada. Um rapaz de camisa clara esteve a perguntar por mim na recepção do jornal, e eu não sou corajosa, sou prudente.
      아멜리아: 마톨라의 이모 집에 숨어 있었어요. 전화도, 편집국도 없이 불을 끄고요. 밝은 셔츠를 입은 청년이 신문사 접수대에서 저를 찾았고, 저는 용감한 게 아니라 신중한 사람이에요.
@@ -189,7 +189,7 @@
 053. KAIO: Parece o Rio de Janeiro: cada um reza do seu jeito, mas na hora do aperto todo mundo pede a mesma coisa. Que o dinheiro dure até o fim do mês e que o filho passe de ano.
      카이우: 리우 같네요. 각자 방식대로 기도해도 어려울 땐 다들 같은 걸 빌어요. 월급이 월말까지 가고 아이가 진급하기를.
 
-054. WAITER: Aqui está a matapa, o camarão grelhado com piri-piri e o arroz. O piri-piri é fortíssimo, então vá devagar, senhor. Quem não é daqui costuma chorar na primeira garfada.
+054. GARÇOM: Aqui está a matapa, o camarão grelhado com piri-piri e o arroz. O piri-piri é fortíssimo, então vá devagar, senhor. Quem não é daqui costuma chorar na primeira garfada.
      웨이터: 마타파, 피리피리를 곁들인 구운 새우, 밥 나왔습니다. 피리피리가 아주 매우니 천천히 드세요. 이곳 분이 아니면 첫 포크에 눈물 흘리는 일이 많아요.
 
 055. KAIO: Eu sou carioca, e o carioca aguenta tudo, menos fila de ônibus e derrota do time. Vou provar... Caraca! Isso pega fogo no céu da boca, mas é uma delícia.
@@ -218,7 +218,7 @@
      카이우: 진정해, 진정해, 나야. 다른 번호가 고장 나서 새 번호로 걸었어. 차단하지 마, 나는 아주 성실한 사기꾼이고 당신을 속인 건 요리할 줄 안다고 말했던 딱 한 번뿐이야.
 
 063. LUÍZA: Kaio! Ai, que alívio. Faz quatro dias que eu não escuto você, e a minha cabeça já inventou umas vinte histórias, cada uma pior que a outra. A última era você casado com uma rainha africana.
-     루이자: 카이우! 아, 다행이다. 사흘이 아니라 나흘째 목소리를 못 들었고 내 머리는 스무 가지쯤 이야기를 지어냈어. 하나같이 더 나빴어. 마지막은 당신이 아프리카 여왕과 결혼한 거였어.
+     루이자: 카이우! 아, 다행이다. 나흘째 목소리를 못 들었고 내 머리는 스무 가지쯤 이야기를 지어냈어. 하나같이 더 나빴어. 마지막은 당신이 아프리카 여왕과 결혼한 거였어.
 
 064. KAIO: Rainha eu dispenso, que já tenho uma em Brasília, que corrige meu português e fala dos romanos como se fossem vizinhos. Como foi a semana, amor? Os alunos te deram trabalho?
      카이우: 여왕은 사양할게, 브라질리아에 이미 한 명 있으니까. 내 포르투갈어를 고쳐 주고 로마인을 이웃처럼 말하는 사람. 한 주는 어땠어, 자기야? 학생들이 힘들게 했어?
@@ -226,7 +226,7 @@
 065. LUÍZA: Hoje um aluno me perguntou se Napoleão tinha celular. Eu respondi que não, mas que tinha secretário, e que o secretário era basicamente o Zapzap da época. A turma riu, e o menino ficou orgulhoso.
      루이자: 오늘 한 학생이 나폴레옹이 휴대폰이 있었냐고 물었어. 없지만 비서가 있었고 그 비서가 사실상 그 시대의 잡잡이었다고 답했지. 반 전체가 웃었고 그 애는 자랑스러워했어.
 
-066. KAIO: Ótima resposta. Agora, uma coisa séria: eu vou ficar mais uns dias fora, e vou ligar de números diferentes. Se você receber uma ligação de um número estranho, não se assusta. Pode ser eu.
+066. KAIO: Ótima resposta. Agora, uma coisa séria: eu vou ficar mais uns dias fora, e vou ligar de números diferentes. Se você receber uma ligação de um número estranho, não se assuste. Pode ser eu.
      카이우: 훌륭한 대답이네. 이제 진지한 얘기야. 나는 며칠 더 밖에 있을 거고 다른 번호로 전화할 거야. 낯선 번호로 전화가 오면 놀라지 마. 나일 수 있어.
 
 067. LUÍZA: Você está pisando em ovos, dá para perceber. A sua voz fica um pouquinho mais alta quando você quer me proteger de uma coisa. Eu sou historiadora, amor, entendo de silêncios.
@@ -257,7 +257,7 @@
      루이자: 사랑해, 바보야. 마음과 위장을 챙기고 빨리 돌아와. 돌아오면 이카루와 저녁 약속을 잡자, 걔는 연락이 뜸하고 이상하게 굴며 이모티콘 스티커로만 답해.
 
 076. KAIO: Boa ideia. Eu também te amo, e quando eu voltar a gente faz uma feijoada e eu juro que não vou cozinhar. Um beijo, amor. Tchau.
-     카이우: 좋은 생각이야. 나도 사랑해. 돌아오면 페이조아다를 먹자, 내가 요리하지 않는다고 맹세할게. 키스를, 자기야. 안녕.
+     카이우: 좋은 생각이야. 나도 사랑해. 돌아오면 페이조아다를 먹자, 내가 요리하지 않는다고 맹세할게. 뽀뽀 보낼게, 자기야. 안녕.
 
 ### 장면 6 — 신문사 편집국 뒷방, 금요일 오전 (아멜리아가 사진 속 장부 페이지를 보여 주고 두 사람이 대조한다)
 077. AMÉLIA: Entre e feche a porta. Esta é a sala de arquivo velho, onde ninguém entra desde que o diretor aposentou o último fax. O meu computador aqui não está ligado a nenhuma rede, e o telefone eu deixei lá fora, na gaveta da recepção.
@@ -340,7 +340,7 @@
      아멜리아: 안경이 두껍고 못 듣는 척하는 제일 연장자 동료를 보낼게요. 마치 처음인 듯 유심 가격을 묻는 예순 살 남자를 의심하는 사람은 없어요.
 
 103. KAIO: Boa. E eu preciso sair desta rua agora. Se me virem saindo do jornal, a senhora fica ligada a mim em fotografia. Vou pela saída lateral, ao lado da lanchonete.
-     카이우: 좋아요. 그리고 저는 지금 이 길을 떠나야 합니다. 신문사에서 나가는 걸 보면 사진상으로 당신이 제게 엮입니다. 간이식당 옆 옆문으로 나가겠습니다.
+     카이우: 좋아요. 그리고 저는 지금 이 길을 떠나야 합니다. 신문사에서 나가는 걸 보면 사진상으로 당신이 제게 엮입니다. 간이식당 옆의 옆문으로 나가겠습니다.
 
 ### 장면 8 — 마푸투 시내 골목과 시장, 같은 날 오후 (카이우가 통신 규칙을 지키며 추적자를 피해 호텔을 포기한다)
 104. KAIO: Tadeu, canal reserva. Rascunho enviado às catorze e dez: "chuva". Estou saindo do jornal pela lateral e há um carro preto com vidros escuros parado a quarenta metros, na esquina da farmácia. Motor ligado.
@@ -387,7 +387,7 @@
 
 ### 장면 9 — 항구 근처 하숙 앞 공중전화, 같은 날 밤 아홉 시 (자카리아스 대령이 직접 말을 걸어 와 카이우의 진짜 이름을 부른다)
 118. KAIO: Cheguei à pensão perto do porto, e a dona me deu um quarto no fundo do corredor, com uma janela para o pátio e uma cama que range. Eu estou sem telefone ligado, só com um papelzinho que eu vou queimar assim que decorar o endereço.
-     카이우: 항구 근처 하숙에 도착했고 주인이 복도 끝 마당 쪽 창과 삐걱거리는 침대가 있는 방을 줬다. 전화는 꺼 둔 채 주소를 외우면 태울 작은 종이쪽지뿐이다.
+     카이우: 항구 근처 하숙에 도착했고 주인이 복도 끝 마당 쪽 창과 삐걱거리는 침대가 있는 방을 줬어. 전화는 꺼 둔 채 주소를 외우면 태울 작은 종이쪽지뿐이야.
 
 119. TADEU: Kaio, estou vendo no rascunho que você chegou. Escute: eu consegui rastrear a origem do SMS que a jornalista recebeu. Foi enviado por uma central que pertence a uma empresa de segurança, e o responsável tem um número fixo em Luanda.
      타데우: 카이우, 임시 저장함에서 네가 도착한 걸 봤어. 들어. 기자가 받은 문자의 발신원을 추적했어. 경비 업체 소유의 교환 장치에서 보냈고 담당자는 루안다에 유선 번호가 있어.
@@ -414,7 +414,7 @@
      카이우: 그럼 네가 아니고 우연만도 아니네. 누군가 우리 채널을 읽고 우리 규칙을 우리만큼 잘 알아. 전화를 받겠어. 안 받으면 그들이 직접 올 테니까.
 
 127. ZACARIAS: Boa noite, senhor Ferraz. Peço desculpas por incomodar a esta hora, mas me disseram que o senhor gosta de conversar com gente educada, e eu sou o coronel Zacarias, a quem o senhor tem perguntado tanto, em tantas cidades.
-     자카리아스: 좋은 밤입니다, 멘돈사 씨. 이 시간에 방해해서 미안합니다만, 예의 바른 사람과 대화하길 좋아하신다고 들었습니다. 저는 자카리아스 대령, 당신이 여러 도시에서 그렇게 많이 물어보고 다닌 사람입니다.
+     자카리아스: 좋은 밤입니다, 페라스 씨. 이 시간에 방해해서 미안합니다만, 예의 바른 사람과 대화하길 좋아하신다고 들었습니다. 저는 자카리아스 대령, 당신이 여러 도시에서 그렇게 많이 물어보고 다닌 사람입니다.
 
 128. KAIO: Boa noite, coronel. O senhor tem o número certo e o nome errado. Aqui só há um viajante cansado de nome Ferraz, que procurava um quarto barato.
      카이우: 안녕하십니까, 대령님. 번호는 맞게 거셨는데 이름은 틀렸습니다. 여기엔 싼 방을 찾던 페라스라는 지친 여행자뿐입니다.

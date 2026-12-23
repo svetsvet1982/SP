@@ -42,20 +42,20 @@
 005. LUÍZA: Vou guardar na gaveta da cômoda, com o carregador, e se alguém ligar eu digo que você está viajando a trabalho. Posso atender a sua mãe? Ela vai me ligar amanhã cedo, e eu já conheço o discurso.
      루이자: 화장대 서랍에 충전기와 같이 넣어 둘게. 누가 전화하면 일 때문에 여행 중이라고 말할게. 어머님 전화는 받아도 돼? 내일 아침 일찍 틀림없이 전화하실 텐데 그 연설은 이미 알아.
 
-006. KAIO: Atende, claro. Ela vai perguntar se eu comi, e você responde que eu comi, mesmo que a senhora precise inventar um prato. Dona Neide fica mais calma quando tem um prato para imaginar.
+006. KAIO: Atende, claro. Ela vai perguntar se eu comi, e você responde que eu comi, mesmo que você precise inventar um prato. Dona Neide fica mais calma quando tem um prato para imaginar.
      카이우: 받아, 당연하지. 엄마가 밥 먹었냐고 물으실 텐데 요리를 지어내서라도 먹었다고 대답해 줘. 네이지 여사는 상상할 요리가 있으면 마음이 더 편하셔.
 
 007. LUÍZA: Eu invento uma moqueca de camarão. Ela adora, e vai passar o dia contando para as vizinhas. Agora me escuta, Kaio: eu não sei o que você faz, mas eu sei que o seu silêncio dessa semana é diferente do de sempre.
-     루이자: 새우 모케카를 지어낼게. 엄마가 좋아하시니 하루 종일 이웃들에게 자랑하시겠지. 이제 들어 봐, 카이우. 난 당신이 뭘 하는지 몰라도 이번 주 당신의 침묵이 평소와 다르다는 건 알아.
+     루이자: 새우 모케카를 지어낼게. 어머님이 좋아하시니 하루 종일 이웃들에게 자랑하시겠지. 이제 들어 봐, 카이우. 난 당신이 뭘 하는지 몰라도 이번 주 당신의 침묵이 평소와 다르다는 건 알아.
 
-008. KAIO: Eu sei, e peço desculpas por isso. Tem uma pessoa em quem eu sempre confiei, e agora eu estou começando a pôr as barbas de molho, e é um trem muito feio de sentir.
+008. KAIO: Eu sei, e peço desculpas por isso. Tem uma pessoa em quem eu sempre confiei, e agora eu estou começando a pôr as barbas de molho, e é uma sensação muito feia de ter.
      카이우: 알아, 미안해. 늘 믿어 온 사람이 있는데 이제 조심하기 시작했어. 정말 못된 기분이야.
 
 009. LUÍZA: Em história a gente aprende que a desconfiança certeira dói mais que a errada, porque a errada a gente pode consertar. Vai com cuidado, e volta inteiro.
      루이자: 역사에서 배우는 건, 적중한 의심이 틀린 의심보다 더 아프다는 거야. 틀린 건 고칠 수 있으니까. 조심해서 다녀오고 멀쩡하게 돌아와.
 
 010. KAIO: Prometo. Se o Ícaro ligar de novo para falar de futebol, diz que o Azulão vai dar a volta por cima, mesmo que ele não acredite.
-     카이우: 약속할게. 이카루가 또 축구 얘기로 전화하면 아주랑이 반등할 거라고 말해 줘. 그가 안 믿어도.
+     카이우: 약속할게. 이카루가 또 축구 얘기로 전화하면 아줄랑이 반등할 거라고 말해 줘. 그가 안 믿어도.
 
 011. LUÍZA: Digo, sim. E eu mesma não acredito, mas faz parte do casamento dar corda para o sonho do outro. Bom voo, meu amor.
      루이자: 그럴게. 나도 안 믿지만 결혼이란 게 상대의 꿈에 태엽을 감아 주는 거니까. 잘 다녀와, 내 사랑.
@@ -114,7 +114,7 @@
      매기: (영어) 규칙 하나. 경로엔 이유가 있어야 해요. 완벽한 원을 그리며 걸으면 첩자고, 책과 샌드위치와 우산을 사러 걸으면 관광객이죠. 모든 정거장엔 따분한 핑계가 필요해요.
 
 029. KAIO: Faz sentido. A rota natural tem que parecer preguiçosa, como a de alguém sem pressa. Eu trabalho assim no Rio: ando devagar, paro no botequim, e peço um café que eu nem quero.
-     카이우: 이해가 돼요. 자연스러운 경로는 서두르지 않는 사람처럼 게으르게 보여야죠. 리우에서도 그렇게 해요. 천천히 걷고 식당에 들러 원하지도 않는 커피를 시켜요.
+     카이우: 이해가 돼요. 자연스러운 경로는 서두르지 않는 사람처럼 게으르게 보여야죠. 리우에서도 그렇게 해요. 천천히 걷고 동네 술집에 들러 원하지도 않는 커피를 시켜요.
 
 030. MAGGIE: [em inglês] Rule two: choke points. These are places where the number of ways to follow you drops to one. A long escalator, a footbridge, a shop with a single door. Anyone who passes those points behind you has to commit.
      매기: (영어) 규칙 둘. 병목 지점. 따라올 방법이 하나로 줄어드는 곳이에요. 긴 에스컬레이터, 보행교, 문이 하나뿐인 가게. 그곳을 당신 뒤로 지나는 사람은 정체를 드러내야 해요.
@@ -184,7 +184,7 @@
      매기: (영어) 우리 어머니도 "밥 먹었니?"라고 하시는데 미안한 얼굴로 물으시죠. 차이는 축구뿐이에요. 우리 집은 해머스미스 로버스를 응원하는데 가장 시적인 방식으로 지는 걸로 유명한 팀이에요.
 
 052. KAIO: Então a gente é parente! O meu Tijuca Atlético, o Azulão, é o único time do mundo que consegue perder um jogo ganho nos acréscimos e ainda assim ganhar a simpatia do bairro inteiro.
-     카이우: 그럼 우리는 친척이네요! 내 치주카 아틀레치쿠, 아주랑은 이긴 경기를 추가 시간에 지고도 동네 전체의 호감을 얻는 세상에서 유일한 팀이에요.
+     카이우: 그럼 우리는 친척이네요! 내 치주카 아틀레치쿠, 아줄랑은 이긴 경기를 추가 시간에 지고도 동네 전체의 호감을 얻는 세상에서 유일한 팀이에요.
 
 053. MAGGIE: [em inglês] Last season we lost eleven matches by one goal, and the supporters still sang. A friend told me it's called "passion", but I think it's closer to a medical condition.
      매기: (영어) 지난 시즌에 우리는 1골 차로 열한 경기를 졌는데도 서포터들은 노래했어요. 친구는 "열정"이라 했지만 의학적 증상에 더 가깝다고 생각해요.
@@ -208,7 +208,7 @@
      매기: (영어) 내 포르투갈어가 당신 영어보다 못하니 비긴 거예요. 우리 기관 사람들이 지금 우리가 축구와 생선 얘기로 웃는 걸 보면 우리가 백미러를 확인한다고는 아무도 의심 안 할 거예요.
 
 060. KAIO: Esse é o objetivo, né? A melhor cobertura é a que parece a vida. Olha só, o pedido chegou, e eu confesso que o cheiro é mais convincente que qualquer discurso.
-     카이우: 그게 목표죠? 최고의 위장은 삶처럼 보이는 위장이에요. 어머, 주문이 왔네요. 냄새가 어떤 연설보다 설득력이 있다는 걸 고백해요.
+     카이우: 그게 목표죠? 최고의 위장은 삶처럼 보이는 위장이에요. 아, 주문이 나왔네요. 냄새가 어떤 연설보다 설득력이 있다는 걸 고백해요.
 
 061. MAGGIE: [em inglês] Eat, Kaio. After this, you leave first, and you do not look for me. Stop three is the bookshop with the green door on the corner. Take your time, and don't be seen to check your watch.
      매기: (영어) 먹어요, 카이우. 이거 다음엔 당신이 먼저 나가고 나를 찾지 마요. 세 번째 정거장은 모퉁이의 초록 문 서점이에요. 천천히 하고 시계를 확인하는 모습은 보이지 마요.
@@ -245,7 +245,7 @@
      사이먼: (영어) 제 계산도 같아요. 쉰 살쯤에 중간 키, 작은 가죽 가방을 들었어요. 왼손으로 컵을 잡고 있지만 마시지 않는 걸 보면 즐기러 온 게 아니라 지켜보러 온 거예요.
 
 072. KAIO: Ele só estava ali para fazer hora o tempo todo. Isso é a assinatura de um mau seguidor: o bom nunca fica parado, o ruim fica esperando a gente decidir o próximo passo.
-     카이우: 그는 내내 시간을 끌었어요. 서툰 미행자의 서명이죠. 좋은 사람은 절대 가만있지 않고, 서툰 사람은 우리가 다음 행동을 정하길 기다려요.
+     카이우: 그는 내내 시간을 끌었어요. 서툰 미행자의 서명이죠. 좋은 미행자는 절대 가만있지 않고, 서툰 미행자는 우리가 다음 행동을 정하길 기다려요.
 
 073. SIMON: [em inglês] Or a very good follower pretending to be a bad one. In my experience, those are the ones who don't blink. What would you like me to do, sir?
      사이먼: (영어) 아니면 서툰 척하는 아주 잘하는 미행자일 수도 있죠. 제 경험상 그런 사람들은 눈을 깜빡이지 않아요. 어떻게 할까요?
@@ -324,7 +324,7 @@
      카이우: 2년이군요. 매기, 엘레나가 우리 내부 조사에 대해 이미 뭐라고 했나요? 당신이 아는 걸 말하다 내가 모르는 걸 드러낼까 봐 두려워요.
 
 098. MAGGIE: [em inglês] She told me that a Corregedoria officer has arrived, that your team is under pressure, and that someone near you may be the Glazier. I won't ask whom you suspect. I'll ask only whether the pool of suspects is larger than five.
-     매기: (영어) 감찰부 관리가 도착했고 당신 팀이 압박받고 있으며 당신 가까이의 누군가가 유리장이일 수 있다고 하더군요. 누굴 의심하는지는 묻지 않을게요. 용의자 풀이 다섯 명보다 큰지만 물을게요.
+     매기: (영어) 감찰실 관리가 도착했고 당신 팀이 압박받고 있으며 당신 가까이의 누군가가 유리장이일 수 있다고 하더군요. 누굴 의심하는지는 묻지 않을게요. 용의자 풀이 다섯 명보다 큰지만 물을게요.
 
 099. KAIO: Não é maior que cinco, e eu não gosto de nenhuma das cinco hipóteses. Uma delas é uma colega de vinte e seis anos que está sendo a bola da vez porque abriu o arquivo fora da rede.
      카이우: 다섯보다 크지 않고, 다섯 가지 가설 중 마음에 드는 건 하나도 없어요. 그중 하나는 파일을 망 밖에서 열어서 이번 표적이 된 스물여섯 살 동료예요.
@@ -379,7 +379,7 @@
      루이자: 잘 자, 내 사랑. 비가 허락하면 자기 전에 런던 하늘을 봐. 개면 슬프게 예쁘다고들 하더라.
 
 116. KAIO: Vou olhar e pensar em você. Um beijo grande, Luíza, e diz ao Ícaro que o Azulão ainda vai dar a volta por cima.
-     카이우: 보면서 당신을 생각할게. 큰 뽀뽀, 루이자. 이카루에게 아주랑이 아직 반등할 거라고 말해 줘.
+     카이우: 보면서 당신을 생각할게. 큰 뽀뽀, 루이자. 이카루에게 아줄랑이 아직 반등할 거라고 말해 줘.
 
 ### 장면 8 — 목요일 밤 11시, 호텔 로비와 객실 (카이우가 호텔 근처에서 미행자를 다시 마주치고 매기가 신원 단서를 알려 준다)
 117. MAGGIE: [em inglês] Kaio, I'm using the hotel's landline, because Simon just sent me the photograph. The grey coat followed you from the station to your door, then stood across the street for twenty minutes. He is still there.
@@ -410,7 +410,7 @@
      매기: (영어) 출장 기록이요. 누가 읽을 수 있죠?
 
 126. KAIO: A secretaria da chefe, a administração, a Corregedoria, e... qualquer pessoa com credencial de supervisão. Maggie, lá no Brasil, eu disse a todo mundo que estaria em Salvador, em capacitação, exatamente para que ninguém soubesse de Londres.
-     카이우: 팀장님 비서, 행정팀, 감찰부, 그리고... 감독 인증이 있는 누구든요. 매기, 브라질에선 모두에게 살바도르에서 교육 중이라고 했어요. 런던을 아무도 모르게 하려고요.
+     카이우: 팀장님 비서, 행정팀, 감찰실, 그리고... 감독 인증이 있는 누구든요. 매기, 브라질에선 모두에게 살바도르에서 교육 중이라고 했어요. 런던을 아무도 모르게 하려고요.
 
 127. MAGGIE: [em inglês] Then someone saw through your lie in less than twenty-four hours, which is more than a coincidence. Kaio, I'm going to say something unpleasant: the Glazier may not be a leak. He may be a mirror. He reflects what he sees in your house, and he does it faster than you can lie.
      매기: (영어) 그럼 누군가 24시간도 안 돼 당신 거짓말을 간파했다는 건데, 우연 이상이에요. 불쾌한 말을 할게요. 유리장이는 유출구가 아니라 거울일 수 있어요. 당신 집에서 보는 것을 반사하고 당신이 거짓말하는 것보다 빨라요.

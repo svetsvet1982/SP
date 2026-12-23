@@ -33,7 +33,7 @@
      니우송: 연료비를 값 불평 없이 내는 공무원이 제가 제일 좋아하는 손님이죠. 그런데 하나 말씀해 주세요. 정말로 오늘 그 광산을 보러 가는 겁니까?
 
 004. KAIO: Vamos ver de longe. Depois da mina sem nome, o Zé do Rio descobriu uma segunda frente de lavra, do outro lado do igarapé, uns quarenta minutos de voo daqui, e dá para passar por cima sem pousar.
-     카이우: 멀리서 볼 겁니다. 이름 없는 광산 다음으로 제 두 히우가 작은 물줄기 건너편에서 두 번째 채굴 구역을 찾았는데, 여기서 비행으로 사십 분쯤 걸리고 착륙하지 않고 위로 지나갈 수 있대요.
+     카이우: 멀리서 볼 겁니다. 이름 없는 광산 다음으로 제 두 히우가 작은 지류 건너편에서 두 번째 채굴 구역을 찾았는데, 여기서 비행으로 사십 분쯤 걸리고 착륙하지 않고 위로 지나갈 수 있대요.
 
 005. NILSON: Passar por cima eu faço de olhos fechados, mas pode ficar tranquilo que não vou fechar. Só aviso desde já: se alguém aparecer com cara de bravo, eu volto para Manaus e não discuto.
      니우송: 위로 지나가는 건 눈 감고도 하지만, 걱정 마세요, 눈은 안 감을 겁니다. 다만 미리 말해 두는데, 누가 화난 얼굴로 나타나면 저는 논쟁 없이 마나우스로 돌아옵니다.
@@ -63,7 +63,7 @@
      니우송: 그럼 오늘 우리는 서류에 있는 광산을 찾는 겁니까, 숲에 있는 광산을 찾는 겁니까? 제가 아는 바로는 그 둘이 항상 같은 건 아니거든요.
 
 014. KAIO: Exatamente a pergunta certa, Nilson. Bora, que o sol não espera a gente terminar o café. Primeiro eu preciso encontrar o Zé na cidade, e depois seguimos para o aeroporto.
-     카이우: 딱 맞는 질문이에요, 니우송. 갑시다, 해는 우리가 커피 다 마실 때까지 안 기다려 줘요. 먼저 시내에서 제를 만나고, 그다음 공항으로 가죠.
+     카이우: 딱 맞는 질문이에요, 니우송. 갑시다, 해는 우리가 커피 다 마실 때까지 안 기다려 줘요. 먼저 시내에서 제 두 히우를 만나고, 그다음 공항으로 가죠.
 
 
 ### 장면 2 — 마나우스, 시장 근처 골목, 오전 7시 30분 (제 두 히우와 안전한 숙소의 조건을 정한다)
@@ -110,10 +110,10 @@
 ### 장면 3 — 마나우스, 시다 부인의 하숙집, 오전 8시 20분 (카이우가 방을 점검하고 안전가옥의 규칙을 정한다)
 
 028. CIDA: Bom dia, meu filho! Você deve ser o rapaz que o Josué falou, o consultor de Goiânia. Entra, entra, que eu acabei de fazer um bolo de macaxeira, e quem passa pela minha porta sem provar fica com a cara fechada o dia todo.
-     시다: 좋은 아침이야, 젊은이! 조수에가 말한 고이아니아 컨설턴트군요. 들어와요, 들어와, 방금 마니오카 케이크를 구웠는데 우리 집 문 앞을 지나며 안 먹으면 하루 종일 얼굴이 굳어요.
+     시다: 좋은 아침이에요, 젊은이! 조수에가 말한 고이아니아 컨설턴트군요. 들어와요, 들어와, 방금 마니오카 케이크를 구웠는데 우리 집 문 앞을 지나며 안 먹으면 하루 종일 얼굴이 굳어요.
 
 029. KAIO: Bom dia, dona Cida. Prazer, e obrigado por aceitar um hóspede de última hora. Eu prometo ser quieto e pagar em dia, e se a senhora quiser, ainda lavo a minha louça.
-     카이우: 안녕하세요, 시다 부인. 반갑습니다, 갑자기 오는 손님을 받아 줘서 고맙습니다. 조용히 지내고 날짜 맞춰 낼게요, 원하시면 설거지도 제가 할게요.
+     카이우: 안녕하세요, 시다 부인. 반갑습니다, 갑자기 오는 손님을 받아 주셔서 고맙습니다. 조용히 지내고 날짜 맞춰 낼게요, 원하시면 설거지도 제가 할게요.
 
 030. CIDA: Louça deixa comigo, que eu não confio em louça de hóspede. O quarto é esse aqui, com cama, armário e uma janela que dá pro quintal. A porta da cozinha fica logo ali, mas eu tranco às dez da noite.
      시다: 설거지는 나한테 맡겨요, 손님이 닦은 그릇은 못 믿거든요. 방은 여기, 침대와 장롱과 마당으로 난 창이 있어요. 부엌문은 바로 저기인데 밤 10시에 잠가요.
@@ -125,13 +125,13 @@
      시다: 그건 눈 감고도 해요. 돌아가신 남편이 어부였는데 물고기가 어디 있는지 아무한테도 말 안 했어요. 너무 많이 묻는 사람은 대답을 못 얻어요, 젊은이.
 
 033. KAIO: A senhora é uma professora. Agora, dona Cida, preciso fazer umas regrinhas pra gente não esquecer nada. Primeira: eu nunca entro duas vezes pelo mesmo lado da rua e nunca na mesma hora. Segunda: eu não recebo visita aqui, nem o Zé.
-     카이우: 선생님 같으시네요. 이제 시다 부인, 우리가 아무것도 잊지 않도록 작은 규칙을 정하고 싶어요. 첫째, 같은 쪽 길로 같은 시간에 두 번 들어오지 않아요. 둘째, 여기서는 손님을 받지 않아요, 제도 마찬가지고요.
+     카이우: 선생님 같으시네요. 이제 시다 부인, 우리가 아무것도 잊지 않도록 작은 규칙을 정하고 싶어요. 첫째, 같은 쪽 길로 같은 시간에 두 번 들어오지 않아요. 둘째, 여기서는 손님을 받지 않아요, 제 두 히우도 마찬가지고요.
 
 034. CIDA: O Josué eu entendo, mas o padre vem aqui toda quarta-feira pra benzer a casa. É a única visita. Padre não conta, né?
-     시다: 조수에는 이해해요, 그런데 신부님이 수요일마다 집을 축복하러 와요. 유일한 방문객이죠. 신부님은 안 세죠, 그렇죠?
+     시다: 조수에는 이해해요, 그런데 신부님이 수요일마다 집을 축복하러 와요. 유일한 방문객이죠. 신부님은 쳐 주지 않죠, 그렇죠?
 
 035. KAIO: Padre não conta, e eu fico até feliz, que a casa precisa de proteção. Terceira regra, e essa é pra mim: eu nunca deixo um papel no quarto, nem lixo com papel. Tudo o que eu escrever, eu levo comigo ou queimo no fogão da senhora.
-     카이우: 신부님은 안 세요, 집에 보호가 필요하니 오히려 기뻐요. 세 번째 규칙은 제 몫이에요. 방에 종이를 두지 않고 종이가 든 쓰레기도 안 버려요. 쓴 건 전부 가지고 가거나 부인 화덕에서 태워요.
+     카이우: 신부님은 안 쳐도 돼요, 집에 보호가 필요하니 오히려 기뻐요. 세 번째 규칙은 제 몫이에요. 방에 종이를 두지 않고 종이가 든 쓰레기도 안 버려요. 쓴 건 전부 가지고 가거나 부인 화덕에서 태워요.
 
 036. CIDA: Pode queimar no fogão, mas me avisa antes, que eu não quero chamar bombeiro por causa de cinza. E o que você vai deixar de bagagem? Eu preciso saber, pra não achar que é coisa de ladrão.
      시다: 화덕에서 태워도 되는데 먼저 말해 줘요, 재 때문에 소방관을 부르고 싶진 않으니까요. 그리고 짐은 뭘 둘 거예요? 도둑 물건으로 오해하지 않게 알아야 해요.
@@ -162,7 +162,7 @@
 044. TADEU: Kaio, eu estou ouvindo pelo fone. Muito bom, você deixou uma pista falsa de propósito: volta na sexta, pro interior. Quem quiser te seguir vai ficar esperando aqui, enquanto você dorme em outro lugar.
      타데우: 카이우, 이어폰으로 듣고 있어. 아주 좋아, 일부러 가짜 단서를 남겼네. 금요일 복귀, 내륙행. 널 따라오려는 사람은 여기서 기다리고 너는 다른 곳에서 자는 거지.
 
-045. KAIO: É a regra do isca: o hotel velho vira uma vitrine, e a casa nova vira um cofre. Quanto mais gente olhar pra vitrine, menos gente olha pro cofre.
+045. KAIO: É a regra da isca: o hotel velho vira uma vitrine, e a casa nova vira um cofre. Quanto mais gente olhar pra vitrine, menos gente olha pro cofre.
      카이우: 미끼 규칙이야, 옛 호텔은 진열창이 되고 새 집은 금고가 되는 거지. 진열창을 보는 사람이 많을수록 금고를 보는 사람은 적어져.
 
 046. TADEU: E a mala grande, o que tem dentro? Se alguém abrir, vai achar o quê?
@@ -218,7 +218,7 @@
      카이우: 아직요, 엄마, 하지만 오늘 밤엔 탐바키 먹기로 약속할게요. 거짓말 아니라는 걸 보시게 사진도 보낼 거라고 맹세해요.
 
 063. NEIDE: Ótimo. Meu filho, e o jogo de ontem? Eu assisti com a dona Marlí aqui do prédio, e eu tenho que te falar, aquele goleiro do Azulão me deu um nervoso que eu quase rezei o terço no meio do jogo.
-     네이지: 좋아. 아들아, 어제 경기는? 아파트의 말리 아주머니랑 같이 봤는데 말이다, 푸른 팀 골키퍼 때문에 신경이 곤두서서 경기 중간에 묵주기도를 거의 할 뻔했어.
+     네이지: 좋아. 아들아, 어제 경기는? 아파트의 말리 아주머니랑 같이 봤는데 말이다, 아줄랑 골키퍼 때문에 신경이 곤두서서 경기 중간에 묵주기도를 거의 할 뻔했어.
 
 064. KAIO: Pois é, mãe, eu vi o resumo no hotel. Dois a um em casa, e o gol da derrota saiu aos quarenta e cinco do segundo tempo. Caraca, eu quase joguei o celular na parede.
      카이우: 그러게요, 엄마, 호텔에서 하이라이트를 봤어요. 홈에서 이 대 일, 패배 골이 후반 사십오 분에 나왔죠. 맙소사, 휴대폰을 벽에 던질 뻔했어요.
@@ -286,7 +286,7 @@
      카이우: 좋아요, 니우송. 저는 조용히 뒤 유리를 볼게요. 비행기도 안 보이고 우리를 부르는 무전도 없어요. 지금까지는 괜찮아요.
 
 085. NILSON: Então vamos para o pouso técnico no rio, que o Zé disse que é o ponto seguro. Dá para esticar as pernas, tomar um café e pensar no que vem depois.
-     니우송: 그럼 강변 임시 착륙지로 가죠, 제 말로는 거기가 안전한 지점이래요. 다리도 펴고 커피도 마시고 다음 일을 생각할 수 있어요.
+     니우송: 그럼 강변 임시 착륙지로 가죠, 제 두 히우 말로는 거기가 안전한 지점이래요. 다리도 펴고 커피도 마시고 다음 일을 생각할 수 있어요.
 
 
 ### 장면 7 — 강가 선착장, 오후 1시 (정보원 제와 위협적인 낯선 사람)
@@ -332,7 +332,7 @@
 
 ### 장면 8 — 마나우스, 새 숙소의 방, 오후 5시 (타데우와 엘레나에게 보고)
 099. TADEU: Oxente, Kaio, caiu na minha mão uma coisa arretada! Eu comparei as fotos que você mandou da autorização com a assinatura do arquivo do general, e a letra do "V" é igualzinha, visse?
-     타데우: 세상에, 카이우, 대단한 게 손에 들어왔어요! 당신이 보낸 허가서 사진을 장군 기록 보관 서명과 비교했는데 'V' 글자가 똑같아요, 알죠?
+     타데우: 세상에, 카이우, 대단한 게 손에 들어왔어요! 당신이 보낸 허가서 사진을 장군 기록 보관소의 서명과 비교했는데 'V' 글자가 똑같아요, 알죠?
 
 100. KAIO: Igualzinha como? Eu preciso que você me explique devagar, Tadeu, porque eu estou cansado e você está falando que nem apresentador de leilão.
      카이우: 똑같다니 어떻게요? 타데우, 천천히 설명해 줘요, 저는 피곤한데 당신은 경매 사회자처럼 말하고 있어요.
@@ -368,7 +368,7 @@
      엘레나: 동의해요, 하지만 너무 살살 하진 말아요. 이 작전에서는 시간이 돈이고 돈이 사람이에요. 카이우, 다른 호텔은 있어요? 제 두 히우는 안전해요?
 
 111. KAIO: Estou num quarto novo, com outro nome, que o Zé arranjou, e ele mesmo já foi pra casa da irmã, em outro bairro. Eu avisei para ele ficar quieto por uns dias e não atender número desconhecido.
-     카이우: 제가 구해 준 새 방에 다른 이름으로 있고, 제 본인은 이미 다른 동네에 있는 누나 집으로 갔어요. 며칠은 조용히 있고 모르는 번호는 받지 말라고 일러 줬어요.
+     카이우: 제 두 히우가 구해 준 새 방에 다른 이름으로 있고, 본인은 이미 다른 동네에 있는 자매 집으로 갔어요. 며칠은 조용히 있고 모르는 번호는 받지 말라고 일러 줬어요.
 
 112. HELENA: Bom. Amanhã cedo você me liga pelo número seguro, não por este. E, Kaio, uma coisa: você fez tudo certo hoje. Eu não digo isso muito, então aproveita.
      엘레나: 좋아요. 내일 아침 일찍 이 번호 말고 보안 번호로 전화해요. 그리고 카이우, 오늘은 모든 걸 잘했어요. 나는 이런 말을 자주 안 하니까 즐겨요.

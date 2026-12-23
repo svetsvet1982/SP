@@ -27,13 +27,13 @@
 
 ### 장면 1 — 방문자의 집, 이른 아침 (진짜 서식을 보며 서류 판별 체크리스트를 만드는 카이우와 비라)
 001. KAIO: Bira, senta aqui e põe os três modelos que o Tadeu mandou lado a lado, na esteira. O primeiro é um ofício de verdade do gabinete, o segundo é uma portaria e o terceiro é um termo parecido com o que o major vai trazer.
-     카이우: 비라, 여기 앉아서 타데우가 보낸 서식 세 개를 돗자리에 나란히 놓아. 첫째는 진짜 사무실 공문, 둘째는 훈령, 셋째는 소령이 가져올 것과 비슷한 협약서야.
+     카이우: 비라, 여기 앉아서 타데우가 보낸 서식 세 개를 돗자리에 나란히 놓아 봐요. 첫째는 진짜 사무실 공문, 둘째는 훈령, 셋째는 소령이 가져올 것과 비슷한 협약서예요.
 
 002. BIRA: Tá, tô com eles na mão. Pô, mano, são lindos e chatos ao mesmo tempo. Tem um monte de brasão, número, carimbo e linha que eu nunca prestei atenção. Por onde eu começo a olhar?
      비라: 네, 손에 있어요. 와, 형, 예쁘면서 지루해요. 문장과 번호와 도장과 한 번도 눈여겨보지 않던 줄이 잔뜩 있어요. 어디서부터 봐야 하죠?
 
 003. KAIO: Pelo papel, que é a primeira coisa que a mão sente. Papel timbrado de gabinete é grosso, branco quase azulado, e o brasão vem impresso, não colado. Passa o dedo e me diz se tem relevo na tinta.
-     카이우: 종이부터요, 손이 가장 먼저 느끼는 거니까. 사무실 공식 용지는 두껍고 푸르스름한 흰색이고 문장은 붙인 게 아니라 인쇄돼요. 손가락으로 쓸어 보고 잉크에 요철이 있는지 말해 줘.
+     카이우: 종이부터요, 손이 가장 먼저 느끼는 거니까요. 사무실 공식 용지는 두껍고 푸르스름한 흰색이고 문장은 붙인 게 아니라 인쇄돼요. 손가락으로 쓸어 보고 잉크에 요철이 있는지 말해 줘요.
 
 004. BIRA: Tem, no primeiro e no segundo. No terceiro, o brasão é mais liso. Será que é porque é uma cópia, e a gente tá vendo só o arquivo que o Tadeu escaneou? Nada garante que a tinta seja diferente.
      비라: 첫째와 둘째에는 있어요. 셋째는 문장이 더 매끈해요. 사본이어서 그런 걸까요, 타데우가 스캔한 파일만 보는 거라서요? 잉크가 다르다는 보장은 없잖아요.
@@ -253,34 +253,34 @@
 
 ### 장면 6 — 방문자의 집, 이어서 (타데우와 엘레나의 확인)
 073. TADEU: Kaio, mandei as fotos pro nosso laboratório, e o resultado saiu em quinze minutos. O número quatrocentos e oitenta e dois pertence a uma sequência de ofícios de outro comando, de uma unidade da região sul.
-     타데우: 카이우, 사진을 우리 연구실에 보냈고 결과가 십오 분 만에 나왔어. 사백팔십이 번은 남부 지역 한 부대의 다른 사령부 공문 번호 연속에 속해.
+     타데우: 카이우, 사진을 우리 연구실에 보냈는데 십오 분 만에 결과가 나왔어요. 사백팔십이 번은 남부 지역 한 부대의 다른 사령부 공문 번호 연속에 속해요.
 
 074. KAIO: Então o número foi copiado de outro lugar, e não foi emitido pelo gabinete do general. Isso confirma o que a gente viu a olho nu: o termo é uma montagem, feita por alguém que tinha acesso a modelos reais.
-     카이우: 그럼 번호는 다른 곳에서 베낀 거고 장군 사무실에서 발급한 게 아니란 뜻이네. 우리가 맨눈으로 본 걸 확인해 줘. 서류는 실제 서식에 접근할 수 있던 누군가가 만든 조작품이야.
+     카이우: 그럼 번호는 다른 곳에서 베낀 거고 장군 사무실에서 발급한 게 아니란 뜻이네요. 우리가 맨눈으로 본 걸 확인해 주는군요. 서류는 실제 서식에 접근할 수 있던 누군가가 만든 조작품이에요.
 
 075. TADEU: Tem mais, visse? A fonte do corpo do texto é de um programa que o Exército só passou a usar este ano, mas o brasão no cabeçalho é de uma versão antiga, de dez anos atrás. Isso não casa, mermão.
-     타데우: 더 있어, 알지? 본문 서체는 육군이 올해부터 쓰기 시작한 프로그램 것인데 머리글 문장은 십 년 전 옛 버전이야. 그건 안 맞아, 친구.
+     타데우: 더 있어요, 알죠? 본문 서체는 육군이 올해부터 쓰기 시작한 프로그램 것인데 머리글 문장은 십 년 전 옛 버전이에요. 그건 안 맞아요, 친구.
 
 076. KAIO: Brasão antigo, fonte nova, número de outro comando e cartório fechado. É muito erro junto, Tadeu. Alguém fez o termo às pressas, em cima da hora, e confiou na ignorância de quem fosse assinar.
-     카이우: 옛 문장, 새 서체, 다른 사령부 번호, 문 닫은 공증소. 오류가 너무 많이 모였어, 타데우. 누군가 서둘러 마감 임박해서 만들고 서명할 사람이 모르리라 믿은 거야.
+     카이우: 옛 문장, 새 서체, 다른 사령부 번호, 문 닫은 공증소. 오류가 너무 많이 모였어요, 타데우. 누군가 마감에 쫓겨 서둘러 만들었고 서명할 사람이 모르리라 믿은 거예요.
 
 077. HELENA: Kaio, aqui é a Helena. Eu estou escutando, e quero dizer duas coisas. Primeiro, parabéns pela precisão, e ao Bira também. Segundo, não conte nada disso ao major. Deixe ele pensar que a vila ainda está lendo.
-     엘레나: 카이우, 엘레나야. 듣고 있고 두 가지를 말하고 싶어. 첫째, 정확한 작업을 축하하고 비라도 그래. 둘째, 이 중 어떤 것도 소령에게 말하지 마. 마을이 아직 읽고 있다고 생각하게 둬.
+     엘레나: 카이우, 엘레나예요. 듣고 있고 두 가지를 말하고 싶어요. 첫째, 정확한 작업을 축하해요. 비라도요. 둘째, 이 중 어떤 것도 소령에게 말하지 마요. 마을이 아직 읽고 있다고 생각하게 둬요.
 
 078. KAIO: Entendido, chefe, mas a dona Iracema vai precisar responder até as seis. Se ela disser que a vila não assina, o major pode reagir mal, e eu não gosto de deixar a comunidade exposta diante dos soldados.
      카이우: 알겠습니다, 팀장님, 하지만 이라세마 어르신은 여섯 시까지 답해야 해요. 마을이 서명하지 않는다고 하면 소령이 나쁘게 반응할 수 있고 군인들 앞에서 공동체를 노출시키는 건 싫습니다.
 
 079. HELENA: A recusa deve ser pela razão certa: não "não queremos o posto", mas "o documento tem defeitos e a vila precisa de tempo e de assessoria jurídica". Assim a vila não rejeita a proteção, só exige que ela seja verdadeira.
-     엘레나: 거절은 올바른 이유여야 해. "초소를 원치 않는다"가 아니라 "서류에 결함이 있고 마을은 시간과 법률 자문이 필요하다"로. 그러면 마을은 보호를 거부하는 게 아니라 그것이 진짜이길 요구하는 거야.
+     엘레나: 거절은 올바른 이유여야 해요. "초소를 원치 않는다"가 아니라 "서류에 결함이 있고 마을은 시간과 법률 자문이 필요하다"로요. 그러면 마을은 보호를 거부하는 게 아니라 그것이 진짜이길 요구하는 거예요.
 
 080. BIRA: Doutora Helena, eu estudo direito, e acho que a gente pode citar três artigos do Código Civil sobre vícios de vontade e de forma, e sobre a nulidade de ato sem a forma exigida. Posso escrever uma notinha curta.
      비라: 엘레나 박사님, 저는 법학을 공부하는데 의사와 형식의 하자, 요구되는 형식이 없는 행위의 무효에 관한 민법 조항 세 개를 인용할 수 있을 것 같아요. 짧은 메모를 쓸 수 있어요.
 
 081. HELENA: Faça isso, e deixe a nota curta, com linguagem simples, pra dona Iracema ler em voz alta. Uma recusa bem fundamentada ganha tempo e protege a vila, sem humilhar o major diante dos soldados.
-     엘레나: 그렇게 하고 메모는 짧게, 이라세마 어르신이 소리 내어 읽을 수 있게 쉬운 말로 써. 근거가 탄탄한 거절은 시간을 벌고 소령을 군인들 앞에서 모욕하지 않으면서 마을을 지켜.
+     엘레나: 그렇게 해요. 메모는 짧게, 이라세마 어르신이 소리 내어 읽을 수 있게 쉬운 말로 써요. 근거가 탄탄한 거절은 시간을 벌고 소령을 군인들 앞에서 모욕하지 않으면서 마을을 지켜 줘요.
 
 082. TADEU: E eu já organizei uma pasta com cada erro e a prova lado a lado, pra ninguém dizer que a gente inventou. Se um dia isso for pra juiz, o diabo mora nos detalhes, e a gente tem todos eles anotados.
-     타데우: 그리고 각 오류와 증거를 나란히 놓은 폴더도 정리했어, 우리가 지어냈다고 아무도 못 말하게. 언젠가 판사에게 가면 악마는 디테일에 숨어 있고 우리는 그걸 전부 적어 놨어.
+     타데우: 그리고 각 오류와 증거를 나란히 놓은 폴더도 정리했어요. 우리가 지어냈다고 아무도 못 말하게요. 언젠가 판사 앞에 가면 악마는 디테일에 숨어 있다는데, 우리는 그걸 전부 적어 놨어요.
 
 
 ### 장면 7 — 이라세마의 부엌 그늘, 늦은 오후 (어르신과 나누는 식사와 신앙 이야기)
@@ -356,13 +356,13 @@
      페이슈투: 그렇게 되기를 바랍니다. 모두 안녕히 계십시오, 물과 커피에 감사드립니다. 상사, 탑승하자, 이 강에서는 밤이 빨리 내려. 그리고 카이우 씨, 곧 뵙겠습니다. 다시 만날 것 같은 인상입니다.
 
 106. KAIO: O prazer é todo meu, major. Boa viagem, e cuidado com as pedras do baixio. O rio aqui não perdoa quem não o conhece, e a vila não gosta de ver barco encalhado na porta.
-     카이우: 천만에요, 소령님. 안전한 항해를 바랍니다. 여울의 바위를 조심하세요. 여기 강은 강을 모르는 사람을 봐주지 않고 마을은 문 앞에 좌초된 배를 좋아하지 않아요.
+     카이우: 저야말로요, 소령님. 안전한 항해를 바랍니다. 여울의 바위를 조심하세요. 여기 강은 강을 모르는 사람을 봐주지 않고 마을은 문 앞에 좌초된 배를 좋아하지 않아요.
 
 107. BIRA: Foi bem, vovó. Ele saiu sem bater a porta, mas com o rosto de quem vai contar tudo ao general. A gente conseguiu ganhar tempo, mas o relógio do general continua andando.
      비라: 잘됐어요, 할머니. 그는 문을 쾅 닫지 않고 나갔지만 장군에게 모든 걸 말할 사람의 얼굴이에요. 우리는 시간을 벌었지만 장군의 시계는 계속 가고 있어요.
 
 
-108. IRACEMA: Ganhamos uma noite, neto, e uma noite no rio vale um dia da cidade. Amanhã o conselho dos mais velhos se reúne, e eu quero que o Kaio escreva a lista de erros com a letra dele, pra a vila guardar.
+108. IRACEMA: Ganhamos uma noite, neto, e uma noite no rio vale um dia da cidade. Amanhã o conselho dos mais velhos se reúne, e eu quero que o Kaio escreva a lista de erros com a letra dele, pra vila guardar.
      이라세마: 하룻밤을 벌었구나, 손자야, 강에서의 하룻밤은 도시의 하루만큼 값지단다. 내일 어른들 회의가 열리고 마을이 간직하도록 카이우가 오류 목록을 자기 글씨로 써 주기를 바란다.
 
 109. KAIO: Eu escrevo agora mesmo, dona Iracema, com letra bem clara e sem enfeite, pra que qualquer criança da escola consiga ler. E o Bira entra como testemunha, porque o povo precisa de alguém da casa pra assinar embaixo.
@@ -377,22 +377,22 @@
 
 ### 장면 9 — 방문자의 집, 밤 (엘레나의 지시와 새 임무)
 112. HELENA: Kaio, o major deve ter mandado a mensagem pro general antes mesmo de sair da vila. Eu acho que a situação vai esquentar, e quero você fora da aldeia por algumas horas, pra não virar alvo direto.
-     엘레나: 카이우, 소령은 마을을 떠나기도 전에 장군에게 메시지를 보냈을 거야. 상황이 달아오를 거라고 생각하고, 직접 표적이 되지 않게 몇 시간 마을 밖에 있길 바라.
+     엘레나: 카이우, 소령은 마을을 떠나기도 전에 장군에게 메시지를 보냈을 거예요. 상황이 달아오를 거라고 생각해요. 직접 표적이 되지 않게 몇 시간 마을 밖에 있길 바라요.
 
 113. KAIO: Entendo, mas a comunidade fica menos protegida sem mim. A dona Iracema nunca pediu proteção física, e isso me preocupa. Se alguém aparecer aqui à noite, eu preciso estar por perto.
      카이우: 이해하지만 제가 없으면 공동체는 덜 보호받아요. 이라세마 어르신은 물리적 보호를 요청한 적이 없고 그게 걱정돼요. 밤에 누가 오면 제가 근처에 있어야 해요.
 
 114. HELENA: Eu sei, e é por isso que a gente precisa de um plano pra quando você sair. Eu quero que você volte a Tabatinga de madrugada, fale com o tabelião de verdade e peça uma certidão de que o ato nunca foi registrado.
-     엘레나: 알아, 그래서 자네가 떠날 때의 계획이 필요해. 새벽에 타바팅가로 돌아가 진짜 공증인과 얘기하고 그 행위가 등록된 적 없다는 증명서를 요청해 줘.
+     엘레나: 알아요, 그래서 떠날 때의 계획이 필요해요. 새벽에 타바팅가로 돌아가 진짜 공증인과 얘기하고 그 행위가 등록된 적 없다는 증명서를 요청해 줘요.
 
 115. KAIO: Uma certidão negativa, que prova que o cartório nunca reconheceu aquela firma. Isso vale muito mais que a nossa opinião sobre erros de forma. É prova pronta pra mostrar a um juiz.
      카이우: 부정 증명서군요, 공증소가 그 서명을 인증한 적이 없음을 증명하는. 형식 오류에 대한 우리 의견보다 훨씬 값져요. 판사에게 보여 줄 완성된 증거예요.
 
 116. TADEU: E eu fico aqui, pelo rádio, tentando descobrir quem fabricou o papel. O brasão antigo e a fonte nova me dão uma pista: o autor tem acesso a arquivos antigos e a computadores novos. Um burocrata esperto.
-     타데우: 나는 여기서 무전으로 누가 서류를 만들었는지 알아낼게. 옛 문장과 새 서체가 단서를 줘. 작성자는 옛 문서고와 새 컴퓨터에 접근할 수 있어. 영리한 관료야.
+     타데우: 저는 여기서 무전으로 누가 서류를 만들었는지 알아낼게요. 옛 문장과 새 서체가 단서를 줘요. 작성자는 옛 문서고와 새 컴퓨터에 접근할 수 있어요. 영리한 관료예요.
 
 117. HELENA: Cuidado, Tadeu, burocrata esperto é o pior tipo. Não faça perguntas diretas a ninguém do gabinete, e não use o computador da sua mesa. Eu prefiro que você use o notebook velho do arquivo.
-     엘레나: 조심해, 타데우, 영리한 관료가 가장 나쁜 종류야. 사무실 누구에게도 직접 묻지 말고 네 책상 컴퓨터는 쓰지 마. 문서고 낡은 노트북을 쓰는 걸 선호해.
+     엘레나: 조심해요, 타데우. 영리한 관료가 가장 나쁜 종류예요. 사무실 누구에게도 직접 묻지 말고 책상 컴퓨터는 쓰지 말아요. 문서고의 낡은 노트북을 쓰면 좋겠어요.
 
 118. TADEU: Ô chefa, o notebook velho tem teclado que trava, visse? Mas eu aguento, que o que não mata engorda. Se achar o autor, eu mando uma mensagem codificada com a palavra "tapioca".
      타데우: 팀장님, 낡은 노트북은 키보드가 걸려요, 알죠? 하지만 견딜게요, 죽이지 않는 건 살찌우니까요. 작성자를 찾으면 "타피오카"라는 낱말이 든 암호 메시지를 보낼게요.
@@ -401,13 +401,13 @@
      카이우: 그럼 타피오카가 사건의 공식 코드가 되겠네요. 팀장님, 동트기 전에 오딜롱 씨와 배로 떠나겠습니다. 하지만 떠나기 전에 비라에게 도시를 미행당하지 않고 걷는 법을 가르치고 싶어요.
 
 120. HELENA: Ótima ideia, desde que seja prático e curto. Você já viu que a vila tem olhos nas margens e ouvidos na água. Se o Bira vai ficar sozinho aí, ele precisa saber se defender com cabeça.
-     엘레나: 좋은 생각이야, 실용적이고 짧다면. 마을 강가에 눈이 있고 물속에 귀가 있다는 건 봤을 거야. 비라가 거기 혼자 남는다면 머리로 자신을 지킬 줄 알아야 해.
+     엘레나: 좋은 생각이에요. 실용적이고 짧다면요. 마을 강가에 눈이 있고 물속에 귀가 있다는 건 봤죠? 비라가 거기 혼자 남는다면 머리로 자신을 지킬 줄 알아야 해요.
 
 121. KAIO: Vou ensinar o básico: mudar de ritmo, observar reflexos, repetir caminhos e reconhecer rostos. Quando eu voltar, a gente faz um treino de verdade em Tabatinga, de dia, no mercado, sem ninguém desconfiar.
      카이우: 기본을 가르칠게요. 속도 바꾸기, 반사 관찰, 경로 반복, 얼굴 알아보기. 돌아오면 타바팅가 시장에서 낮에 아무도 의심하지 않게 진짜 훈련을 할 거예요.
 
 122. HELENA: Combinado. Descansa um pouco, Kaio. O general chega daqui a dois dias, e a gente precisa chegar antes com mais do que defeitos de forma. Precisamos da razão pela qual o papel existe.
-     엘레나: 알겠어. 좀 쉬어, 카이우. 장군은 이틀 뒤에 오고 우린 형식 결함 이상을 갖고 먼저 도착해야 해. 서류가 존재하는 이유가 필요해.
+     엘레나: 알겠어요. 좀 쉬어요, 카이우. 장군은 이틀 뒤에 오고 우린 형식 결함 이상을 갖고 먼저 도착해야 해요. 서류가 존재하는 이유가 필요해요.
 
 
 ### 장면 10 — 마을 선착장, 동트기 직전 (출발하는 카이우와 이라세마의 당부)
@@ -427,16 +427,16 @@
      카이우: 아주 좋아요, 비라. 하지만 기억해요. 훈련은 필요할 때만을 위한 거예요. 목표는 필요할 일이 없는 거예요. 제가 없는 동안 선생님의 무전을 듣고 할머니 곁에 있어요.
 
 128. BIRA: Pode deixar. E manda uma mensagem pelo seu Odilon quando chegar, usando o código da farmácia. Se tiver notícia boa, "o remédio chegou". Se for ruim, "o barco encalhou". Tá bom assim?
-     비라: 걱정 마세요. 그리고 도착하면 오딜롱 씨 편으로 약국 암호를 써서 메시지를 보내 줘요. 좋은 소식이면 "약이 도착했다", 나쁜 소식이면 "배가 좌초했다". 이렇게 하면 돼요?
+     비라: 걱정 마세요. 그리고 도착하면 오딜롱 씨 편으로 약국 암호를 써서 메시지를 보내 주세요. 좋은 소식이면 "약이 도착했다", 나쁜 소식이면 "배가 좌초했다". 이렇게 하면 돼요?
 
 129. KAIO: Perfeito, você aprendeu rápido. E diz ao professor Adriano pra tocar o sino curto se alguém estranho chegar. Quem trouxe um sino pra converter, agora ele ajuda a guardar. Isso tem uma beleza que eu não sei explicar.
-     카이우: 완벽해요, 빨리 배웠네요. 그리고 낯선 사람이 오면 선생님께 짧게 종을 치라고 해 줘요. 개종하러 가져온 종이 이제는 지키는 걸 돕는다는 건 제가 설명할 수 없는 아름다움이 있어요.
+     카이우: 완벽해요, 빨리 배웠네요. 그리고 낯선 사람이 오면 선생님께 짧게 종을 치라고 해 줘요. 개종하러 가져온 종이 이제는 마을 지키는 걸 돕다니, 제가 설명할 수 없는 아름다움이 있어요.
 
 130. IRACEMA: A beleza é o jeito de a vida corrigir os erros dela. Vai com o rio, Kaio, e quando voltar, quero te mostrar o que o rio escreveu para a gente, não o que os homens escreveram para o rio.
      이라세마: 아름다움은 삶이 자기 실수를 바로잡는 방식이에요. 강과 함께 가요, 카이우, 돌아오면 사람들이 강에게 쓴 것이 아니라 강이 우리에게 쓴 것을 보여 주고 싶어요.
 
 131. KAIO: Eu volto, dona Iracema, e vou escutar com tudo o que eu tenho. Seu Odilon, pode ligar o motor, mas bem devagar, pra não acordar a vila antes da hora. Bora pra Tabatinga, que o dia vai ser comprido.
-     카이우: 돌아오겠습니다, 이라세마 어르신, 가진 모든 걸로 듣겠습니다. 오딜롱 씨, 모터를 시동 거세요, 아주 천천히요, 마을이 때 이르게 깨지 않게. 타바팅가로 가요, 긴 하루가 될 테니까.
+     카이우: 돌아오겠습니다, 이라세마 어르신, 가진 모든 걸로 듣겠습니다. 오딜롱 씨, 모터를 시동 거세요, 아주 천천히요, 마을이 일찍 깨지 않게. 타바팅가로 가요, 긴 하루가 될 테니까.
 
 132. ODILON: Larguei a corda, rapaz. Segura firme no banco, que o rio hoje está de mau humor. E se o major aparecer de novo, eu canto a cantiga da farmácia, pra ele pensar que eu sou só um velho distraído.
      오딜롱: 밧줄을 풀었소, 젊은이. 의자 꽉 잡아요, 오늘 강이 기분이 안 좋소. 소령이 또 나타나면 약국 동요를 불러서 그가 나를 그저 산만한 노인으로 생각하게 하겠소.

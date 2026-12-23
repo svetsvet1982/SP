@@ -56,7 +56,7 @@
      타데우: 맞아. 우리가 고른 이름 레안드루 페라스도 봐 봐. 마푸투에서 쓴 이름인데 아직 루안다엔 돌지 않았고, 여기서 존재하도록 디지털 흔적을 새로 하나만 더했어. 누가 찾으면 흔적은 나오지만 가벼운 흔적이야.
 
 010. KAIO: Tá. Agora preciso de um táxi que não seja o primeiro da fila. Passo pelo balcão de câmbio, troco cem dólares e escolho um carro que esteja pelo menos três lugares atrás.
-     카이우: 알았어. 이제 줄의 첫 번째가 아닌 택시가 필요해. 환전소에 들러 100달러를 바꾸고 최소 세 번째 뒤의 차를 고를게.
+     카이우: 알았어. 이제 줄의 첫 번째가 아닌 택시가 필요해. 환전소에 들러 100달러를 바꾸고 최소 세 대 뒤의 차를 고를게.
 
 011. TADEU: Isso. O primeiro táxi muitas vezes é o que já está combinado com alguém. Vai com calma, que eu acompanho pelo seu celular de trabalho, aquele que só tem o aplicativo de mapas e a conta do hotel.
      타데우: 그렇지. 첫 번째 택시는 이미 누군가와 약속된 경우가 많거든. 천천히 가, 난 네 업무용 휴대폰으로 지켜볼게. 지도 앱과 호텔 예약만 들어 있는 그거.
@@ -81,7 +81,7 @@
      벤투: 카리오카라니! 그럼 축구를 아시겠네요. 브라질은 우리에게 최고의 선수들과 최악의 해설자들을 주는데, 여기서는 둘 다 고생이에요. 말해 보세요, 어느 팀 팬이십니까?
 
 018. KAIO: Do Tijuca Atlético, o Azulão. Um time pequeno, que sofre mais do que ganha, mas que me ensinou que a gente pode amar uma coisa sabendo que ela vai perder no domingo.
-     카이우: 치주카 아틀레치쿠, 아주랑이요. 작은 팀이라 이기는 것보다 고생을 많이 하지만, 질 걸 알면서도 뭔가를 사랑할 수 있다는 걸 가르쳐 줬어요.
+     카이우: 치주카 아틀레치쿠, 아줄랑이요. 작은 팀이라 이기는 것보다 고생을 많이 하지만, 질 걸 알면서도 뭔가를 사랑할 수 있다는 걸 가르쳐 줬어요.
 
 019. BENTO: Ah, isso é filosofia de adepto do Estrela do Mussulo, o meu clube. Há dezasseis anos que não ganha nada, e eu continuo a pagar a quota. A minha mulher diz que eu tenho uma amante, e a amante é o estádio.
      벤투: 아, 그건 제 팀 에스트렐라 두 무술루 팬의 철학이네요. 16년째 아무것도 못 이겼는데 저는 계속 회비를 냅니다. 아내는 제가 애인이 있다고 하는데, 그 애인이 경기장이에요.
@@ -124,7 +124,7 @@
      카이우: 디지털 발자국, 알았어. 업무용 휴대폰은 지도와 호텔에만 썼는데 공항 와이파이는 기분이 안 좋았어.
 
 032. TADEU: Com razão. Wifi público nunca sem rede privada, e sincronização com a nuvem desligada. Localização desligada também, e o histórico de buscas e o cache do aplicativo de mapas se apagam sempre depois de usar, não no fim do dia.
-     타데우: 맞는 감이야. 공용 와이파이는 사설망 없이 쓰지 말고 클라우드 동기화는 꺼 둬. 위치 기능도 끄고 검색 기록과 지도 앱 캐시는 하루 끝이 아니라 쓸 때마다 바로 지워.
+     타데우: 맞는 말이야. 공용 와이파이는 사설망 없이 쓰지 말고 클라우드 동기화는 꺼 둬. 위치 기능도 끄고 검색 기록과 지도 앱 캐시는 하루 끝이 아니라 쓸 때마다 바로 지워.
 
 033. KAIO: E as quarenta fotos do caderno? Elas têm metadados, não têm? Local e hora em que foram tiradas?
      카이우: 그럼 장부 사진 마흔 장은? 메타데이터가 있잖아, 찍은 장소랑 시간 말이야.
@@ -160,7 +160,7 @@
      카이우: 72시간은 수요일에 붙잡히면 짧고, 오늘 붙잡히면 길어. 압박을 받아도 말할 수 있는 취소 문장이 필요해.
 
 044. TADEU: Eu pensei nisso. A frase tem que parecer natural em qualquer conversa e não pode ser a mesma que você usa em casa. Que tal "O Azulão joga melhor quando chove em Recife"? Ninguém sabe que isso é senha, e você fala sem esforço.
-     타데우: 그것도 생각했어. 문장은 어떤 대화에서도 자연스러워야 하고 집에서 쓰는 말과 같아선 안 돼. "비가 헤시피에 올 때 아주랑이 더 잘 뛴다"는 어때? 아무도 암호인 줄 모르고 넌 힘들이지 않고 말하지.
+     타데우: 그것도 생각했어. 문장은 어떤 대화에서도 자연스러워야 하고 집에서 쓰는 말과 같아선 안 돼. "비가 헤시피에 올 때 아줄랑이 더 잘 뛴다"는 어때? 아무도 암호인 줄 모르고 넌 힘들이지 않고 말하지.
 
 045. KAIO: Gostei. É a minha cara e tem a sua assinatura. Agora me diz como eu aperto o botão de seis em seis horas sem deixar rastro no celular de trabalho.
      카이우: 마음에 들어. 나다우면서 네 서명도 있어. 이제 업무용 휴대폰에 흔적 없이 6시간마다 버튼을 누르는 방법을 알려 줘.
@@ -183,7 +183,7 @@
 051. HELENA: Por que essa, e não as outras duas? Eu preciso entender o seu raciocínio, porque se alguém me perguntar depois, eu não quero dizer "o Kaio achou".
      엘레나: 왜 나머지 둘이 아니고 그 교회죠? 당신 논리를 이해해야 해요, 나중에 누가 물을 때 "카이우가 그렇게 생각했다"고 말하고 싶지 않으니까.
 
-052. KAIO: Porque o Mbala escreveu "a igreja da colina" como quem fala de um sítio que ele frequenta, não de um sítio famoso. Eu perguntei a um motorista ontem, e ele me disse que a única colina com igreja ativa em dia de semana é a de Nossa Senhora do Cabo, a duas ruas do mercado do Roque.
+052. KAIO: Porque o Mbala escreveu "a igreja da colina" como quem fala de um lugar que ele frequenta, não de um lugar famoso. Eu perguntei a um motorista ontem, e ele me disse que a única colina com igreja ativa em dia de semana é a de Nossa Senhora do Cabo, a duas ruas do mercado do Roque.
      카이우: 음발라가 "언덕의 교회"라고 쓴 건 유명한 장소가 아니라 자기가 다니는 곳을 말하는 방식이에요. 어제 운전기사에게 물었더니 평일에도 활동하는 언덕 교회는 로케 시장에서 두 블록 떨어진 '곶의 성모' 교회뿐이라고 했습니다.
 
 053. HELENA: Muito bem. Então vá com cuidado. Se for uma armadilha, vai ser a mais elegante que eu já vi, porque tem Deus no meio.
@@ -233,7 +233,7 @@
      음발라: 직접은 아니에요. 대령은 손을 더럽힌 적이 없습니다. 보고서를 받고, 사람이 문제가 되는 건 보고서 안에서죠. 하지만 카이우 씨 이름을 알면 직접 만나고 싶어 할 거고, 그의 초대는 거절 못 합니다.
 
 068. KAIO: Então não me chame pelo nome, aqui dentro. O meu nome de hoje é Leandro. Agora, o senhor precisa sair de Luanda. Eu tenho uma equipe que pode providenciar uma saída discreta, por terra ou por ar, ainda esta semana.
-     카이우: 그럼 여기서는 제 이름을 부르지 마세요. 오늘 제 이름은 레안드루입니다. 이제 당신은 루안다를 떠나야 해요. 이번 주 안에 육로나 공로로 조용히 나갈 수 있게 해 줄 팀이 있습니다.
+     카이우: 그럼 여기서는 제 이름을 부르지 마세요. 오늘 제 이름은 레안드루입니다. 이제 당신은 루안다를 떠나야 해요. 이번 주 안에 육로나 항공으로 조용히 나갈 수 있게 해 줄 팀이 있습니다.
 
 069. MBALA: Sair e deixar a minha filha, a minha mulher, a minha mãe de oitenta anos? O senhor não faz ideia do que está a pedir. Se eu desapareço, quem fica com a família é quem eles apertam primeiro. Quem tem família tem o rabo preso, senhor.
      음발라: 딸과 아내, 여든 살 어머니를 두고 떠나라고요? 무엇을 요구하는지 모르시는군요. 제가 사라지면 가족이 남고, 그들이 제일 먼저 압박하는 건 가족입니다. 가족이 있는 사람은 약점이 잡힌 거나 마찬가지예요.
@@ -247,7 +247,7 @@
 072. KAIO: "Aquele que guarda a porta guarda o caminho". Tem um número escrito a lápis ao lado: quatrocentos e doze. Isso é um endereço, uma gaveta, um cofre?
      카이우: "문을 지키는 자가 길을 지킨다." 옆에 연필로 쓴 숫자 412가 있어요. 주소입니까, 서랍입니까, 금고입니까?
 
-073. MBALA: É um cacifo, um armário numeroso daqueles que se alugam no mercado do Roque, aqui perto, para quem vende e precisa guardar a mercadoria. Eu aluguei sob outro nome, há dois anos, por precaução. O livro está lá, dentro de uma caixa de sapatos.
+073. MBALA: É um cacifo, um armário numerado daqueles que se alugam no mercado do Roque, aqui perto, para quem vende e precisa guardar a mercadoria. Eu aluguei sob outro nome, há dois anos, por precaução. O livro está lá, dentro de uma caixa de sapatos.
      음발라: 사물함, 이 근처 로케 시장에서 상인들이 물건 맡기려고 빌리는 번호 달린 보관함입니다. 2년 전에 다른 이름으로 대비 삼아 빌렸어요. 장부는 신발 상자 안에 있습니다.
 
 074. KAIO: Uma caixa de sapatos. O senhor tem humor, senhor Mbala, mesmo no pior dia. E a chave, onde está?
@@ -373,7 +373,7 @@
 113. CONCEIÇÃO: Meu filho, outra vez por aqui? Pensei que já estivesse longe. Entra pelos fundos, que a sacristia está vazia. O padre foi visitar uma família doente no musseque.
      콘세이상: 내 아들, 또 여기 오다니? 벌써 멀리 간 줄 알았는데. 뒷문으로 들어와요, 성구실이 비어 있어요. 신부님은 빈민가 병든 가족을 방문하러 갔어요.
 
-114. KAIO: Perdoe a pressa, dona Conceição. Voltei porque me lembrei que trouxe uns abacaxis pra senhora e esqueci de entregar. Na verdade, são dois, mas um deles, eu confesso, estou querendo muito que a senhora guarde pra mim uns dias.
+114. KAIO: Perdoe a pressa, dona Conceição. Voltei porque me lembrei que trouxe uns abacaxis pra senhora e esqueci de entregar. Na verdade, são dois, mas um deles, confesso, eu gostaria muito que a senhora guardasse pra mim por uns dias.
      카이우: 서두름을 용서하세요, 콘세이상 여사님. 아주머니께 드릴 파인애플을 가져왔다가 잊고 안 드렸다는 게 생각나서 돌아왔어요. 사실 두 개인데 하나는, 고백하자면, 며칠 맡아 주셨으면 해서요.
 
 115. CONCEIÇÃO: Guardar abacaxi? Meu filho, o abacaxi não dura. Mas já percebi que não é do abacaxi que o senhor está a falar. Eu sou velha, mas não sou tola. Há ali alguma coisa que eu não deva ver?
@@ -383,7 +383,7 @@
      카이우: 책이 하나 있습니다, 아주머니. 공통 친구인 호아킹 씨의 공책인데, 눈에 띄게 가진 사람에게 문제를 일으킬 수 있어요. 더 말씀드릴 수 없고, 아주머니가 위험해지는 건 원치 않습니다. 거절하셔도 이해하고 다른 곳을 찾겠습니다.
 
 117. CONCEIÇÃO: O senhor Joaquim é um homem bom, e por ele eu ponho a mão no fogo. Há vinte anos que ele paga o aluguel da viúva da esquina sem ninguém saber. Se é dele, e se é para o proteger, eu guardo. Ponho no armário dos paramentos, atrás do manto de Quaresma, que ninguém mexe fora do tempo certo.
-     콘세이상: 호아킹 씨는 좋은 사람이라 제가 장담해요. 20년 동안 아무도 모르게 모퉁이 과부의 월세를 내 줬어요. 그분 것이고 그분을 지키기 위한 거라면 내가 보관해요. 사순절 망토 뒤 제의 장롱에 둘게요, 때가 아니면 아무도 안 건드리거든요.
+     콘세이상: 호아킹 씨는 좋은 사람이라 내가 장담해요. 20년 동안 아무도 모르게 모퉁이 과부의 월세를 내 줬어요. 그분 것이고 그분을 지키기 위한 거라면 내가 보관해요. 사순절 망토 뒤 제의 장롱에 둘게요, 때가 아니면 아무도 안 건드리거든요.
 
 118. KAIO: A senhora é uma pessoa extraordinária. Quando tudo acalmar, eu ou alguém de confiança vem buscar, com a senha que o senhor Joaquim escolheu: "o caminho está guardado". Se vier outra pessoa sem a senha, a senhora não entrega nada.
      카이우: 아주머니는 대단한 분입니다. 모든 게 잠잠해지면 저나 믿을 만한 사람이 음발라 씨가 정한 암호 "길은 지켜지고 있다"를 말하며 찾으러 올 겁니다. 암호 없이 다른 사람이 오면 아무것도 건네지 마세요.

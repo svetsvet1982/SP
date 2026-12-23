@@ -79,10 +79,10 @@
 ### 장면 2 — 마나우스, 시장 앞 식당, 화요일 오전 11시 (니우송과의 이른 점심, 축구 논쟁)
 
 017. KAIO: Então eu vou pedir o mesmo que você. Quando eu estou numa cidade nova, eu sempre faço o que o piloto faz, porque piloto nunca come mal.
-     카이우: 그럼 저도 같은 걸로 할게요. 새 도시에선 늘 조종사가 하는 대로 해요. 조종사는 절대 못 먹는 법이 없으니까요.
+     카이우: 그럼 저도 같은 걸로 할게요. 새 도시에선 늘 조종사가 하는 대로 해요. 조종사는 절대 형편없이 먹지 않으니까요.
 
 018. KAIO: Pô, Nilson, não me lembra disso agora. O Azulão perdeu de dois a zero e o goleiro sofreu um gol sem querer, bem no último minuto.
-     카이우: 아이고, 니우송, 지금은 떠올리게 하지 마요. 아줄랑이 2대 0으로 졌고 골키퍼가 마지막 분에 어이없는 실수로 한 골을 먹었어요.
+     카이우: 아이고, 니우송, 지금은 떠올리게 하지 마요. 아줄랑이 2대 0으로 졌고 골키퍼가 마지막 1분에 어이없는 실수로 한 골을 먹었어요.
 
 019. KAIO: Isso é torcida de verdade: sofrer junto e ainda rir. Minha mãe fala que torcer pelo Tijuca é uma penitência que Deus mandou.
      카이우: 그게 진짜 응원이죠. 같이 괴로워하면서도 웃는 것. 우리 어머니는 치주카를 응원하는 건 하느님이 내린 고행이라고 하세요.
@@ -192,7 +192,7 @@
 ### 장면 6 — 마나우스, 시장 뒤편 골목 카페, 수요일 아침 (정보원 제의 급보)
 
 052. KAIO: Bom dia, Zé. Pelo seu rosto, as notícias não são boas. Fala logo, que eu prefiro saber de uma vez a ficar imaginando.
-     카이우: 좋은 아침, 제. 표정을 보니 소식이 좋지 않군요. 바로 말해 주세요. 상상하는 것보다 한 번에 아는 편이 나아요.
+     카이우: 좋은 아침이에요, 제. 표정을 보니 소식이 좋지 않군요. 바로 말해 주세요. 상상하는 것보다 한 번에 아는 편이 나아요.
 
 053. KAIO: Então o carro cinza que ele viu é verdade. Ele não está imaginando coisas. Você viu o rosto deles ou a placa do carro?
      카이우: 그럼 그가 본 회색 차는 사실이군요. 상상이 아니에요. 얼굴이나 번호판은 봤어요?
@@ -212,43 +212,43 @@
 ### 장면 7 — 마나우스, 호텔 앞 벤치, 수요일 점심 (어머니와의 전화, 일상 장면)
 
 058. NEIDE: Alô, meu filho! Meu filho, você comeu? Eu sonhei que você estava magro igual a um palito de fósforo, e acordei com o coração apertado.
-     네이지 부인: 여보세요, 아들아! 밥은 먹었니? 네가 성냥개비처럼 말라 있는 꿈을 꾸고 가슴이 답답해서 깼어.
+     네이지: 여보세요, 아들아! 밥은 먹었니? 네가 성냥개비처럼 말라 있는 꿈을 꾸고 가슴이 답답해서 깼어.
 
 059. KAIO: Oi, mãe, eu comi sim. Hoje de manhã eu comi pão com manteiga, e ontem à noite eu comi um tambaqui enorme com farinha. Pode ficar tranquila.
      카이우: 안녕, 엄마. 먹었어요. 오늘 아침엔 버터 바른 빵, 어제 저녁엔 커다란 탐바키에 파리냐를 먹었어요. 걱정 마요.
 
 060. NEIDE: Tambaqui? Isso é peixe de rio, né? Eu só conheço peixe do mar. Aqui no Rio a gente compra tainha na feira, e a dona Lourdes faz uma moqueca de dar água na boca.
-     네이지 부인: 탐바키? 강물고기 맞지? 난 바다 생선만 알아. 여기 리우에선 시장에서 숭어를 사는데 로우르지스 부인이 군침 도는 모케카를 만들어.
+     네이지: 탐바키? 강물고기 맞지? 난 바다 생선만 알아. 여기 리우에선 시장에서 숭어를 사는데 로우르지스 부인이 군침 도는 모케카를 만들어.
 
 061. KAIO: É verdade, mãe, aqui é tudo diferente. O sabor é mais forte e o rio é enorme, parece até um mar de água doce. Eu vou levar uma foto para a senhora.
      카이우: 맞아요, 엄마, 여기는 다 달라요. 맛이 더 진하고 강이 엄청 커서 민물 바다 같아요. 사진 가져가서 보여 드릴게요.
 
 062. NEIDE: Ai, que bonito! E domingo, você viu o jogo? O Tijuca perdeu de novo, meu filho. Eu quase tive um troço na frente da televisão. Até o rádio da cozinha ficou triste.
-     네이지 부인: 아이고, 예쁘기도 해라! 일요일에 경기 봤니? 치주카가 또 졌어, 아들아. 텔레비전 앞에서 거의 쓰러질 뻔했어. 부엌 라디오까지 슬퍼하더라.
+     네이지: 아이고, 예쁘기도 해라! 일요일에 경기 봤니? 치주카가 또 졌어, 아들아. 텔레비전 앞에서 거의 쓰러질 뻔했어. 부엌 라디오까지 슬퍼하더라.
 
 063. KAIO: Eu vi o resultado no celular, mãe. Aquele goleiro falhou no último minuto e o time inteiro ficou com cara de enterro. Ninguém merece.
-     카이우: 결과는 휴대폰으로 봤어요, 엄마. 그 골키퍼가 마지막 분에 실수해서 팀 전체가 초상집 얼굴이었어요. 누가 이런 걸 견디겠어요.
+     카이우: 결과는 휴대폰으로 봤어요, 엄마. 그 골키퍼가 마지막 1분에 실수해서 팀 전체가 초상집 얼굴이었어요. 누가 이런 걸 견디겠어요.
 
 064. NEIDE: Eu acendi uma vela para são Judas Tadeu, que é o santo das causas difíceis. Se o Tijuca não é uma causa difícil, eu não sei o que é.
-     네이지 부인: 어려운 일의 성인이신 성 유다 다대오께 초를 켰어. 치주카가 어려운 일이 아니면 뭐가 어려운 일이겠니.
+     네이지: 어려운 일의 성인이신 성 유다 타대오께 초를 켰어. 치주카가 어려운 일이 아니면 뭐가 어려운 일이겠니.
 
-065. KAIO: Hahaha, mãe, a senhora é demais. A vizinha evangélica, a dona Sônia, ainda faz oração junto com a senhora, ou ela já desistiu do Tijuca?
-     카이우: 하하, 엄마 최고예요. 이웃 개신교 신자 소니아 부인은 아직 엄마랑 같이 기도해 주세요, 아니면 치주카를 포기했나요?
+065. KAIO: Hahaha, mãe, a senhora é demais. A vizinha evangélica, a dona Marlí, ainda faz oração junto com a senhora, ou ela já desistiu do Tijuca?
+     카이우: 하하, 엄마 최고예요. 이웃 개신교 신자 말리 아주머니는 아직 엄마랑 같이 기도하세요, 아니면 치주카를 포기하셨어요?
 
 066. NEIDE: Ela reza todo domingo e fala que Deus ouve todo mundo, católico ou não. Ontem ela me trouxe um bolo de milho, e eu levei um pão de queijo para ela. A gente se entende bem.
-     네이지 부인: 일요일마다 기도하고 하느님은 가톨릭이든 아니든 모두의 소리를 들으신다고 해. 어제 옥수수 케이크를 가져다줬고 나는 치즈빵을 줬지. 우린 잘 지내.
+     네이지: 그분은 일요일마다 기도하고 하느님은 가톨릭이든 아니든 모두의 소리를 들으신다고 해. 어제 옥수수 케이크를 가져다줬고 나는 치즈빵을 줬지. 우린 잘 지내.
 
 067. KAIO: Isso é bonito, mãe. Cada um com a sua fé, e todo mundo comendo bolo junto. Eu acho que o Brasil seria melhor se fosse assim sempre.
      카이우: 그거 아름답네요, 엄마. 각자 믿음을 갖고 다 같이 케이크를 먹다니. 브라질이 늘 그렇다면 더 좋은 나라일 거예요.
 
 068. NEIDE: E o seu trabalho de comércio exterior, vai bem? Você está sempre viajando e eu fico preocupada com esses papéis e essas reuniões, meu filho.
-     네이지 부인: 그리고 네 무역 일은 잘 되니? 늘 출장이고 나는 그 서류와 회의들이 걱정돼, 아들아.
+     네이지: 그리고 네 무역 일은 잘 되니? 늘 출장이고 나는 그 서류와 회의들이 걱정돼, 아들아.
 
 069. KAIO: Vai bem, mãe, é só papelada mesmo. Eu fico o dia inteiro numa sala, de camisa, falando com gente que gosta de carimbo e de formulário.
      카이우: 잘돼요, 엄마, 그냥 서류 일이에요. 하루 종일 방에서 셔츠 입고 도장과 양식을 좋아하는 사람들과 얘기해요.
 
 070. NEIDE: Então tá bom. Mas toma cuidado com o sol, usa chapéu e bebe água. Eu rezo para você voltar inteiro, e a Luíza também reza do jeito dela.
-     네이지 부인: 그럼 됐다. 하지만 햇볕 조심하고 모자 쓰고 물 마셔. 네가 무사히 돌아오도록 기도하고 루이자도 자기 방식으로 기도한단다.
+     네이지: 그럼 됐다. 하지만 햇볕 조심하고 모자 쓰고 물 마셔. 네가 무사히 돌아오도록 기도하고 루이자도 자기 방식으로 기도한단다.
 
 071. KAIO: Eu vou, mãe, eu prometo. Eu volto logo, bora comer feijoada juntos no domingo que vem, e a senhora me conta tudo da vizinhança.
      카이우: 그럴게요, 엄마, 약속해요. 곧 돌아가요. 다음 일요일에 같이 페이조아다 먹으러 가요. 동네 얘기 다 들려주세요.
@@ -256,7 +256,7 @@
 ### 장면 8 — 마나우스, 검찰 사무실, 수요일 오후 (타데우의 발견과 티앙의 소식)
 
 072. TADEU: Kaio, a placa que o Zé anotou é de um carro alugado. A locadora fica em Manaus, e o contrato foi feito em nome de uma empresa de fachada que eu já tinha visto antes.
-     타데우: 카이우, 제가 적은 번호판은 렌터카예요. 렌터카 업체는 마나우스에 있고 계약은 내가 전에 본 적 있는 유령 회사 이름으로 되어 있어.
+     타데우: 카이우, 제 두 히우가 적어 둔 번호판은 렌터카야. 렌터카 업체는 마나우스에 있고 계약은 내가 전에 본 적 있는 유령 회사 이름으로 되어 있어.
 
 073. KAIO: Que empresa é essa? Fala devagar, porque eu estou anotando tudo no caderno, como a doutora Marlene pediu.
      카이우: 무슨 회사야? 마를레니 검사님이 시킨 대로 노트에 다 적고 있으니 천천히 말해 줘.
@@ -371,13 +371,13 @@
      카이우: 이 일에선 아주 큰 장점이에요, 믿으세요. 연락처 번호를 드릴 거고 부인과 따님이 단어 하나를 외우셨으면 해요. "비"입니다.
 
 109. LÚCIA: Chuva. Se acontecer alguma coisa estranha, eu ligo e digo que está chovendo. Mas e se eu estiver nervosa e disser a palavra sem querer, só porque está mesmo chovendo?
-     루시아: 비. 이상한 일이 생기면 전화해서 비가 온다고 말하는 거죠. 하지만 긴장해서 정말 비가 와서 무심코 그 말을 하면요?
+     루시아: 비. 이상한 일이 생기면 전화해서 비가 온다고 말하는 거죠. 하지만 제가 긴장해서, 정말로 비가 오니까 무심코 그 말을 해 버리면요?
 
 110. MARLENE: Boa pergunta. Então a senhora diz "está chovendo forte". Só essa frase completa conta como alarme. "Está chovendo" sozinho, o Kaio entende como comentário do tempo.
      마를레니: 좋은 질문이에요. 그럼 "비가 세게 와요"라고 하세요. 그 문장 전체만 경보로 칩니다. "비가 와요"만 하면 카이우 씨는 날씨 얘기로 알아들을 거예요.
 
 111. LÚCIA: Entendi. "Está chovendo forte". Eu vou anotar na agenda da igreja, entre o horário da missa e o telefone do padre. Ninguém vai olhar ali.
-     루시아: 알겠어요. "비가 세게 와요". 교회 수첩, 미사 시간과 신부님 전화번호 사이에 적어 둘게요. 거기는 아무도 안 볼 거예요.
+     루시아: 알겠어요. "비가 세게 와요". 성당 수첩, 미사 시간과 신부님 전화번호 사이에 적어 둘게요. 거기는 아무도 안 볼 거예요.
 
 112. MARLENE: Excelente ideia. A fé às vezes protege em mais de um jeito. Agora a senhora vai para casa e faça tudo como sempre, sem mudar a rotina. Amanhã eu ligo para o celular do seu marido.
      마를레니: 훌륭한 생각이에요. 믿음은 가끔 여러 방식으로 지켜 주죠. 이제 집에 가셔서 평소처럼 지내세요. 내일 남편분 휴대폰으로 연락드릴게요.
@@ -409,7 +409,7 @@
      카이우: 맞아. 자, 자기야, 이제 끊어야 해. 다른 전화기를 써야 하고 내 친구에게 전화할 시간이 거의 됐거든.
 
 121. LUÍZA: Está bem. Um beijo, e dorme um pouco. Eu amo você, mesmo quando você mente para a minha mãe sobre o lugar onde está.
-     루이자: 알았어. 입맞춤하고 조금 자. 당신이 우리 엄마한테 어디 있는지 거짓말을 해도 사랑해.
+     루이자: 알았어. 뽀뽀 보내고 좀 자. 당신이 우리 엄마한테 어디 있는지 거짓말을 해도 사랑해.
 
 122. KAIO: Eu também amo você. Boa noite, e manda um beijo para a sua mãe, tá? Agora eu preciso ligar para o meu amigo.
      카이우: 나도 사랑해. 잘 자, 어머님께 안부 전해 줘, 알았지? 이제 내 친구에게 전화해야 해.

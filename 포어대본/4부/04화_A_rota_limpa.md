@@ -35,7 +35,7 @@
      엘레나: 그걸 다 파는 사람이 여기 브라질리아의 의료용품 유통업자 아르나우두 페이쇼투 씨죠. 어젯밤에 만나자고 전화했는데, 목소리 톤이 마음에 안 들었어요.
 
 004. TADEU: Oxente, o homem tava com a voz tremendo, visse? Eu ouvi a gravação três vezes. Ou ele tá com medo de alguém, ou tá escondendo trem grande.
-     타데우: 이런, 그 사람 목소리가 떨리더라고요, 아시겠어요? 녹음을 세 번 들었어요. 누군가가 무섭거나, 아니면 큰 걸 숨기고 있는 거예요.
+     타데우: 이런, 그 사람 목소리가 떨리더라고요, 아시겠어요? 녹음을 세 번 들었어요. 누군가를 무서워하거나, 아니면 큰 걸 숨기고 있는 거예요.
 
 005. HELENA: Nó, Tadeu, eu que sou mineira e falo trem. Mas ele tem razão: um fornecedor assustado é um fornecedor que talvez já tenha recebido visita.
      엘레나: 어머, 타데우, '트렝' 쓰는 건 미나스 사람인 나라고요. 그래도 말은 맞아요. 겁먹은 납품업자는 이미 누가 찾아왔을지도 모르는 납품업자예요.
@@ -111,7 +111,7 @@
      카이우: 좋은 말씀이네요, 클레이지 부인. 그런데 성당 얘기가 나왔으니 말인데, 그 건물 이웃의 개신교 자매님이랑 아직도 커피 같이 드세요? 엄마한테 옥수수 케이크 가져다주는 분이요.
 
 029. NEIDE: Claro! A Marlene é uma bênção. Ela reza pra mim e eu rezo pra ela, cada um do seu jeito, e no fim a gente come o bolo junto. Deus não tem ciúme de bolo, meu filho.
-     네이지: 물론이지! 말레니 씨는 축복이야. 그분이 나를 위해 기도하고 나도 그분을 위해 기도해, 각자 방식대로. 그러고 나서 같이 케이크를 먹어. 하느님은 케이크에 질투 안 하셔, 아들.
+     네이지: 물론이지! 마를레니 씨는 축복이야. 그분이 나를 위해 기도하고 나도 그분을 위해 기도해, 각자 방식대로. 그러고 나서 같이 케이크를 먹어. 하느님은 케이크에 질투 안 하셔, 아들.
 
 030. KAIO: Hahaha, essa frase merece ser bordada numa almofada, mãe. Eu preciso desligar, mas depois eu ligo de novo, tá bom? Mande um beijo pra todo mundo.
      카이우: 하하하, 그 말은 쿠션에 수놓아야겠어요, 엄마. 이제 끊어야 하는데 나중에 다시 전화할게요, 알았죠? 모두에게 뽀뽀 전해 주세요.
@@ -191,7 +191,7 @@
      엘레나: 타데우 말이 맞아요. 메뉴판을 보면서 심심해서 말을 거는 사람처럼 물어보고, 펜은 필요 이상으로 쳐다보지 마요. 멀리서도 보이는 신호는 더 이상 신호가 아니라 지켜보는 사람에게 주는 경고예요.
 
 055. KAIO: Entendi, mais tédio e menos teatro. "Bom dia, esse jornal é de hoje?" Assim, com a cara de quem acabou de acordar?
-     카이우: 알겠어요, 더 심드렁하게 연기는 덜. "안녕하세요, 이 신문 오늘 거예요?" 이렇게, 막 일어난 사람 얼굴로요?
+     카이우: 알겠어요, 더 심드렁하게, 연기는 덜. "안녕하세요, 이 신문 오늘 거예요?" 이렇게, 막 일어난 사람 얼굴로요?
 
 056. HELENA: Melhor. Agora o inverso: se você pedir café com açúcar, o que o Arnaldo entende, Tadeu?
      엘레나: 훨씬 나아요. 이번엔 반대로, 당신이 설탕 넣은 커피를 시키면 아르나우두는 뭘 알아듣죠, 타데우?
@@ -315,8 +315,8 @@
 095. KAIO: Faz sentido. Em todo caso, eu me sinto como aquele goleiro do Azulão que levou o gol no último minuto: eu estava bem, mas bastou um deslize pra ficar tudo difícil.
      카이우: 일리 있어요. 어쨌든 저는 마지막 분에 골을 먹은 아줄랑 골키퍼가 된 기분이에요. 괜찮았는데 한 번 삐끗하니 전부 어려워졌어요.
 
-096. TADEU: Calma, o seu deslize foi nenhum. Você fez tudo certinho, e foi o protocolo de sinais que mostrou o problema. Se não tivesse sinal combinado, hoje você estaria tomando café com o Arnaldo e uma câmera na parede.
-     타데우: 진정해요, 당신 실수는 없었어요. 전부 제대로 했고 문제를 보여 준 건 신호 규칙이에요. 신호 규칙이 없었다면 오늘 아르나우두와 커피를 마시고 벽에 카메라가 있었을 거예요.
+096. TADEU: Calma, você não teve deslize nenhum. Você fez tudo certinho, e foi o protocolo de sinais que mostrou o problema. Se não tivesse sinal combinado, hoje você estaria tomando café com o Arnaldo e uma câmera na parede.
+     타데우: 진정해요, 당신 실수는 없었어요. 전부 제대로 했고 문제를 보여 준 건 신호 규칙이에요. 신호 규칙이 없었다면 오늘 벽의 카메라 앞에서 아르나우두와 커피를 마시고 있었을 거예요.
 
 ### 장면 7 — 안전가옥 작전실, 오후 3시 40분 (아르나우두의 전화)
 097. HELENA: Pessoal, a ligação do Arnaldo acabou de entrar na linha segura. Tadeu, ponha no viva-voz e grave. Kaio, você não fala, só escuta, entendido?
@@ -335,7 +335,7 @@
      카이우: 빨간 배낭 그 여자잖아요? 인상착의가 딱 맞고, 주인이 말을 너무 많이 하는지 확인하러 간 거예요.
 
 102. HELENA: Senhor Arnaldo, o senhor disse alguma coisa a ela sobre os clientes? O senhor tem que me responder com sinceridade, porque a sua segurança depende disso.
-     엘레나: 아르나우두 씨, 그 여자에게 고객에 대해 뭔가 말씀하셨나요? 솔직하게 대답하셔야 해요. 씨의 안전이 거기에 달려 있으니까요.
+     엘레나: 아르나우두 씨, 그 여자에게 고객에 대해 뭔가 말씀하셨나요? 솔직하게 대답하셔야 해요. 당신의 안전이 거기에 달려 있으니까요.
 
 103. ARNALDO: Eu não dei com a língua nos dentes, juro por Deus. Falei que a política da empresa é não revelar cliente. Mas ela sorriu e disse que "os clientes dela eram parecidos com os meus", e eu fiquei gelado.
      아르나우두: 입을 놀리지 않았어요, 하느님께 맹세해요. 회사 방침상 고객은 밝히지 않는다고 말했어요. 그런데 여자가 웃으면서 "자기 고객들이 제 고객들과 비슷하다"고 해서 얼어붙었어요.
@@ -350,10 +350,10 @@
      엘레나: 이해해요. 하지만 일상에서 벗어나는 행동은 하지 마세요. 본인 것이 아닌 휴대폰으로 각 계산서를 찍으시거나, 더 좋은 건 오늘은 아무것도 하지 않는 거예요. 내일 더 안전한 전달 방법을 정할게요.
 
 107. ARNALDO: Está bem, eu confio na senhora. Só uma coisa que eu lembrei agora: nas notas tem uma entrega marcada pra Luanda, e um nome que não é português: Ferreyra. Eu nunca tinha visto aquele nome.
-     아르나우두: 좋아요, 믿겠습니다. 방금 하나 생각났는데, 계산서에 루안다행 배송이 하나 있고 포르투갈식이 아닌 이름이 하나 있어요. 페헤이라. 그 이름은 처음 봤어요.
+     아르나우두: 좋아요, 믿겠습니다. 방금 하나 생각났는데, 계산서에 루안다행 배송이 하나 있고 포르투갈식이 아닌 이름이 하나 있어요. 페레이라. 그 이름은 처음 봤어요.
 
-108. TADEU: Ferreyra com ípsilon, eu juro que é o Gringo. Ele escreve assim nos documentos do passaporte argentino, e era o que a gente procurava desde a semana passada.
-     타데우: 이프실론 들어간 페헤이라, 그링구가 틀림없어요. 아르헨티나 여권 서류에 그렇게 쓰고, 지난주부터 우리가 찾던 이름이에요.
+108. TADEU: Ferreyra com ípsilon, eu juro que é o Gringo. Ele escreve assim no passaporte argentino, e era o que a gente procurava desde a semana passada.
+     타데우: 이프실론 들어간 페레이라, 그링고가 틀림없어요. 아르헨티나 여권에 그렇게 쓰고, 지난주부터 우리가 찾던 이름이에요.
 
 109. HELENA: Senhor Arnaldo, anote esse nome e não repita com mais ninguém. Obrigada pela coragem. Nós ligamos amanhã de manhã, no mesmo número, e a sua rotina continua igual.
      엘레나: 아르나우두 씨, 그 이름을 적어 두시고 아무에게도 되풀이하지 마세요. 용기에 감사드려요. 내일 아침 같은 번호로 연락드릴게요. 일상은 그대로 유지하세요.
@@ -365,8 +365,8 @@
      엘레나: 누구도 이런 일을 하려고 태어나지는 않아요, 아르나우두 씨. 중요한 일을 하고 계세요. 좋은 오후 보내시고 문단속 잘하세요.
 
 ### 장면 8 — 카이우의 아파트, 같은 날 저녁 8시 (가족 저녁 식사)
-112. LUÍZA: Chegou, finalmente! Eu já ia mandar uma mensagem. Seu irmão postiço aqui, quer dizer, o meu irmão de verdade, já está com fome e ameaçando comer a salada sozinho.
-     루이자: 드디어 왔네! 막 메시지 보내려던 참이었어. 여기 당신 의붓동생, 아니 내 진짜 동생이 벌써 배고프다면서 샐러드를 혼자 먹겠다고 협박하고 있어.
+112. LUÍZA: Chegou, finalmente! Eu já ia mandar uma mensagem. O seu cunhado aqui, quer dizer, o meu irmão, já está com fome e ameaçando comer a salada sozinho.
+     루이자: 드디어 왔네! 막 메시지 보내려던 참이었어. 여기 당신 처남, 아니 내 동생이 벌써 배고프다면서 샐러드를 혼자 먹겠다고 협박하고 있어.
 
 113. ÍCARO: Eu não ameacei, eu só comentei que a salada estava muito sozinha na mesa. Boa noite, cunhado. Você parece que andou dez quilômetros hoje, tá com uma cara de maratonista.
      이카루: 협박한 게 아니라 샐러드가 식탁에서 너무 외로워 보인다고 말했을 뿐이야. 안녕하세요, 매형. 오늘 10킬로미터는 걸으신 얼굴이네요, 마라토너 같아요.
@@ -384,7 +384,7 @@
      이카루: 나는 우리 동네 팀을 응원하는데 어제 7대 0으로 졌거든요, 그러니 마지막 분 골 가지고 불평하지 마세요. 카리오카들은 사소한 골 하나에 너무 울어요.
 
 118. KAIO: Sete a zero? Pô, nesse caso eu retiro tudo o que eu disse, e ofereço um pedaço de bolo. Mas ninguém pode contar isso pra minha mãe, senão ela acende vela pro seu time também.
-     카이우: 7대 0이라고? 아이고, 그럼 내가 한 말 전부 취소하고 케이크 한 조각 줄게. 그런데 엄마한테는 말하면 안 돼, 안 그러면 자네 팀을 위해서도 초를 켜실 거야.
+     카이우: 7대 0이라고? 아이고, 그럼 내가 한 말 전부 취소하고 케이크 한 조각 줄게. 그런데 엄마한테는 말하면 안 돼, 안 그러면 네 팀을 위해서도 초를 켜실 거야.
 
 119. LUÍZA: Seria até bonito. Ela e a vizinha evangélica rezando juntas pelo time do Ícaro, uma com terço e outra com a Bíblia, e a defesa continua vazando do mesmo jeito.
      루이자: 오히려 아름답겠다. 어머님과 개신교 이웃이 이카루네 팀을 위해 함께 기도하는 거야, 한 분은 묵주로 한 분은 성경으로. 그래도 수비는 똑같이 뚫리겠지만.
@@ -418,16 +418,16 @@
      엘레나: 정확해요. 둘째, 그 여자는 당신을 쫓은 게 아니라 아르나우두가 가려던 경로를 쫓았어요. 우리 실수는 그 여자가 이미 조사해 둔 곳에 접선 장소를 잡았다는 거예요.
 
 129. TADEU: E o terceiro ponto é o mais gostoso, chefe: as notas fiscais que o Arnaldo mandou à noite. Eu comparei com o cadastro da Cabo Norte, e a nota do envio pra Luanda tem o nome do Ferreyra e um código de transporte.
-     타데우: 그리고 세 번째가 제일 맛있는 부분이에요, 팀장님. 아르나우두가 밤에 보낸 계산서요. 카부 노르치 등록 정보와 비교했더니, 루안다행 발송 계산서에 페헤이라 이름과 운송 코드가 있어요.
+     타데우: 그리고 세 번째가 제일 맛있는 부분이에요, 팀장님. 아르나우두가 밤에 보낸 계산서요. 카부 노르치 등록 정보와 비교했더니, 루안다행 발송 계산서에 페레이라 이름과 운송 코드가 있어요.
 
 130. KAIO: Então o Gringo está ligado à parte logística da equipe, e Luanda não é só um ponto de chegada. É onde o dinheiro e os equipamentos passam por um intermediário local.
-     카이우: 그러니까 그링구는 팀의 물류 파트와 연결돼 있고, 루안다는 단순 도착지가 아니라 돈과 장비가 현지 중개인을 거쳐 가는 곳이네요.
+     카이우: 그러니까 그링고는 팀의 물류 파트와 연결돼 있고, 루안다는 단순 도착지가 아니라 돈과 장비가 현지 중개인을 거쳐 가는 곳이네요.
 
 131. HELENA: O corretor que opera em Luanda aparece na papelada como "M. Kiala", e é o mesmo Mateus Kiala que você já contatou na semana passada: quarenta e quatro anos, intermediário de contratos de segurança.
      엘레나: 루안다에서 활동하는 중개인은 서류에 "M. 키알라"로 나오는데, 당신이 지난주에 이미 접촉한 바로 그 마테우스 키알라예요. 44세, 보안 계약 중개인이고요.
 
-132. TADEU: Mas pra chegar nele, eu acho que a gente precisa passar pelo Gringo primeiro, que tá em Buenos Aires. Segundo os dados, ele recebe peças e ferramenta por um fornecedor de lá.
-     타데우: 하지만 그에게 가려면 먼저 부에노스아이레스에 있는 그링구를 거쳐야 할 것 같아요. 자료에 따르면 거기 납품업자를 통해 부품과 공구를 받아요.
+132. TADEU: Mas pra chegar nele, eu acho que a gente precisa passar pelo Gringo primeiro, que tá em Buenos Aires. Segundo os dados, ele recebe peças e ferramentas por um fornecedor de lá.
+     타데우: 하지만 그에게 가려면 먼저 부에노스아이레스에 있는 그링고를 거쳐야 할 것 같아요. 자료에 따르면 거기 납품업자를 통해 부품과 공구를 받아요.
 
 133. KAIO: Buenos Aires. Cara, eu nunca fui lá, só fui pra Foz do Iguaçu, que não conta. Vou ter que treinar o meu espanhol, que é sofrível, e aprender a falar "alfajor" sem parecer um turista.
      카이우: 부에노스아이레스요. 와, 저는 가 본 적이 없어요. 폭스 두 이구아수만 가 봤는데 그건 안 쳐요. 형편없는 스페인어를 연습하고 관광객처럼 안 들리게 "알파호르"라고 발음하는 법도 배워야겠네요.
@@ -442,7 +442,7 @@
      엘레나: 너무 들뜨지 마요, 단서가 오고 있어요. 셋, 이레니 소아리스가 브라질리아에 있다는 건 밤피루 팀이 이미 여기에 기지를 꾸리고 있다는 뜻인데 우리는 아직 어디인지 몰라요.
 
 137. TADEU: E a gente também não sabe o que ela fez depois que saiu do shopping. Eu tô puxando as câmeras de trânsito entre o shopping e a Asa Norte, e esse trabalho vai levar o dia todo.
-     타데우: 그리고 쇼핑센터를 나간 뒤에 뭘 했는지도 몰라요. 쇼핑센터와 아사 노르치 사이 교통 카메라를 끌어오고 있는데 하루 종일 걸릴 거예요.
+     타데우: 그리고 쇼핑센터를 나간 뒤에 뭘 했는지도 몰라요. 쇼핑센터와 아자 노르치 사이 교통 카메라를 끌어오고 있는데 하루 종일 걸릴 거예요.
 
 138. KAIO: Posso ajudar com isso. Eu estudei a rota inteira de memória e lembro de cada esquina, cada ponto de ônibus. Se a gente cruzar com as câmeras, a gente acha o carro em que ela saiu.
      카이우: 제가 도울 수 있어요. 경로 전체를 외워 두었고 모든 모퉁이와 정류장이 기억나요. 카메라와 맞춰 보면 그 여자가 타고 나간 차를 찾을 수 있을 거예요.
@@ -454,11 +454,11 @@
      타데우: 이런, 드디어 진짜 마테를 맛보겠네요. 카이우는 5월의 부에노스아이레스 추위를 알게 되고요. 대단한 여행이 될 거예요, 아시겠죠? 다만 거기 사람들이 다 천천히 말하진 않는다고 미리 말해 둘게요.
 
 141. KAIO: Bora então, que o Gringo não vai se encontrar sozinho. Mas me diz uma coisa, chefe: se a Irene estava atrás do fornecedor, será que ela também vai atrás do Gringo, e quem vai chegar primeiro nele?
-     카이우: 그럼 가죠, 그링구가 혼자서 만날 수는 없으니까요. 그런데 팀장님, 이레니가 납품업자를 쫓았다면 그링구도 쫓을 텐데, 누가 먼저 그에게 도착할까요?
+     카이우: 그럼 가죠, 그링고가 알아서 만나 주러 오진 않으니까요. 그런데 팀장님, 이레니가 납품업자를 쫓았다면 그링고도 쫓을 텐데, 누가 먼저 그에게 도착할까요?
 
 142. HELENA: Essa é a pergunta certa, Kaio. Se a Irene estiver em Buenos Aires na mesma semana, a gente vai ter um problema, e se a gente chegar primeiro, vai ter uma oportunidade. Prepare-se pra qualquer das duas.
      엘레나: 바로 그 질문이에요, 카이우. 이레니가 같은 주에 부에노스아이레스에 있다면 문제가 생길 것이고, 우리가 먼저 도착하면 기회가 생길 거예요. 둘 중 어느 쪽이든 대비하세요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 이레니 소아리스가 아르나우두의 가게를 먼저 방문했고 카이우의 경로와 겹침. 누군가 접선 시간·장소를 안 것일 수 있다는 카이우의 의문(내부 정보 유출 암시, 해소하지 않음). 계산서의 "Ferreyra"(그링구)와 루안다행 운송 코드, "M. Kiala".
-- 다음 화로 이어지는 끈: 카이우와 타데우가 월요일 부에노스아이레스로 출발, 새 커버 신분으로 그링구의 납품업자에게 접근. 이레니가 같은 시기에 와 있을 가능성.
+- 복선: 이레니 소아리스가 아르나우두의 가게를 먼저 방문했고 카이우의 경로와 겹침. 누군가 접선 시간·장소를 안 것일 수 있다는 카이우의 의문(내부 정보 유출 암시, 해소하지 않음). 계산서의 "Ferreyra"(그링고)와 루안다행 운송 코드, "M. Kiala".
+- 다음 화로 이어지는 끈: 카이우와 타데우가 월요일 부에노스아이레스로 출발, 새 커버 신분으로 그링고의 납품업자에게 접근. 이레니가 같은 시기에 와 있을 가능성.

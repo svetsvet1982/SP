@@ -40,7 +40,7 @@
      타데우: 좋아요. 첫째는 알아보는 신호예요. 카시우는 신문을 접어 겨드랑이에 끼고 시장 나무 의자 왼쪽에 앉아요. 카이우는 이미 거기서 똑같은 신문을 오른손에 들고 읽고 있어요. 서로 알아보려고 말을 할 필요가 없어요.
 
 005. VERA: E se o Cássio sentar do lado errado? Ele é bancário, e bancário erra o lado quando está nervoso.
-     베라: 카시우가 반대편에 앉으면요? 은행원이고, 은행원은 긴장하면 방향을 틀리잖아요.
+     베라: 카시우가 반대편에 앉으면요? 은행원이고, 은행원은 긴장하면 방향을 헷갈리잖아요.
 
 006. KAIO: Aí o Tadeu corrige com o segundo sinal, o de segurança. Se tudo estiver limpo, eu dobro o jornal em quatro e coloco no colo. Se o Cássio vir o jornal em quatro, ele sabe que pode falar. Se o jornal ficar aberto, ele só cumprimenta e vai embora.
      카이우: 그럼 타데우가 두 번째 신호, 안전 신호로 바로잡아요. 모든 게 깨끗하면 제가 신문을 네 겹으로 접어 무릎에 놓아요. 카시우가 네 겹 신문을 보면 말해도 된다는 걸 알고, 신문이 펼쳐져 있으면 인사만 하고 가요.
@@ -128,11 +128,11 @@
 033. KAIO: O senhor disse isso na minha formação e eu ainda tenho anotado no caderno. "Devagar se vai ao longe, mas de pé parado ninguém chega a lugar nenhum."
      카이우: 선배님이 교육 때 말씀하셨고 아직 공책에 적혀 있어요. "천천히 가면 멀리 가지만 서 있으면 아무도 어디에도 못 간다."
 
-034. ORESTES: Hahaha, essa segunda parte é de sua autoria, e eu aprovo. E como está o Azulão? Eu li no jornal que perdeu no domingo, e eu pensei em ti na mesma hora, porque sei que você sofre com cada derrota.
+034. ORESTES: Hahaha, essa segunda parte é de sua autoria, e eu aprovo. E como está o Azulão? Eu li no jornal que perdeu no domingo, e eu pensei em você na mesma hora, porque sei que você sofre com cada derrota.
      오레스치스: 하하하, 두 번째 부분은 네 창작이고 마음에 든다. 아줄랑은 어떠니? 일요일에 졌다고 신문에서 읽고 바로 네 생각을 했다. 패배마다 괴로워하는 걸 아니까.
 
-035. KAIO: Sofro, sim, seu Orestes. Mas eu aprendi com minha mãe que torcer é um ato de fé: não se perde a fé por causa de um jogo. A senhora dona Neide manda lembranças pro senhor.
-     카이우: 괴롭죠, 오레스치스 선배님. 하지만 어머니께 배운 건 응원이 신앙 행위라는 거예요. 경기 하나 때문에 믿음을 잃지 않아요. 네이지 어머니가 안부 전하셨어요.
+035. KAIO: Sofro, sim, seu Orestes. Mas eu aprendi com minha mãe que torcer é um ato de fé: não se perde a fé por causa de um jogo. A minha mãe manda lembranças pro senhor.
+     카이우: 괴롭죠, 오레스치스 선배님. 하지만 어머니께 배운 건 응원이 신앙 행위라는 거예요. 경기 하나 때문에 믿음을 잃지 않아요. 어머니가 안부 전해 달라고 하셨어요.
 
 036. ORESTES: Diga a ela que eu vou te levar de volta pro Rio em breve pra almoçar na casa dela, e vou querer aquele pastel de forno que ela faz. Mas me diz, filho, onde você está, exatamente? A dona Helena foi vaga.
      오레스치스: 곧 너를 리우로 데려가 어머니 댁에서 점심 먹겠다고 전해라. 그분이 만드는 오븐 파이도 먹고 싶고. 그런데 얘야, 정확히 어디에 있니? 엘레나 팀장이 두루뭉술하게 말하더구나.
@@ -202,8 +202,8 @@
 057. KAIO: Boa tarde, senhor Cássio. Senta, por favor. Eu me chamo Kaio e trabalho com a doutora Marlene, mas hoje eu estou aqui só pra ouvir. Não vou prometer nada, e o senhor não precisa dizer nada que não queira.
      카이우: 안녕하세요, 카시우 씨. 앉으세요. 저는 카이우이고 마를레니 검사님과 일하지만 오늘은 듣기만 하러 왔습니다. 아무것도 약속하지 않고 원치 않는 말은 안 하셔도 됩니다.
 
-058. CÁSSIO: Eu agradeço. Eu vou pôr as cartas na mesa, porque se eu não falar agora, eu não falo nunca. Há dois anos, a Petrosul abriu uma conta comigo, e desde o primeiro dia eu assinei coisa que eu não entendia. Ninguém me ameaçou, ninguém me obrigou. Eu assinei porque era confortável.
-     카시우: 감사합니다. 카드를 다 내놓겠습니다. 지금 말하지 않으면 영영 못 해요. 2년 전 페트로술이 저와 계좌를 열었고 첫날부터 이해하지 못하는 걸 서명했어요. 아무도 협박하거나 강요하지 않았어요. 편했기 때문에 서명했어요.
+058. CÁSSIO: Eu agradeço. Eu vou pôr as cartas na mesa, porque se eu não falar agora, eu não falo nunca. Há dois anos, a Petroserv abriu uma conta comigo, e desde o primeiro dia eu assinei coisa que eu não entendia. Ninguém me ameaçou, ninguém me obrigou. Eu assinei porque era confortável.
+     카시우: 감사합니다. 속을 다 털어놓겠습니다. 지금 말하지 않으면 영영 못 해요. 2년 전 페트로세르브가 저와 계좌를 열었고 첫날부터 이해하지 못하는 걸 서명했어요. 아무도 협박하거나 강요하지 않았어요. 편했기 때문에 서명했어요.
 
 059. KAIO: Isso é mais comum do que parece. A gente aprende a não fazer pergunta quando a pergunta atrapalha a rotina. O que mudou pra senhor decidir falar?
      카이우: 보기보다 흔한 일입니다. 질문이 일상을 방해하면 안 묻는 법을 배우게 되죠. 말하기로 결심하게 만든 건 뭐였습니까?
@@ -223,8 +223,8 @@
 064. CÁSSIO: Eu liguei pra ela hoje de manhã e contei metade da verdade. Ela chorou, falou um monte de coisa, e no fim disse: "Seu pai teria vergonha, e teria orgulho". Ela vai. Eu já deixei o termo de autorização assinado por ela dentro desse jornal.
      카시우: 오늘 아침 전화해서 진실의 절반을 말했어요. 울면서 이런저런 말을 하다가 끝에 말했죠. "아버지가 부끄러워하시겠지만 자랑스러워도 하실 거야." 누나는 가요. 허락서에 서명을 받아 이 신문 안에 넣어 뒀어요.
 
-065. KAIO: Ótimo, eu pego o jornal na saída. Agora uma pergunta mais difícil: das faturas da Petrosul que o senhor aprovou, havia alguma que não passou por uma aprovação normal, que veio já aprovada "de cima"?
-     카이우: 좋습니다, 나갈 때 신문을 받겠습니다. 이제 더 어려운 질문입니다. 카시우 씨가 승인한 페트로술 송장 중에 정상 승인을 거치지 않고 이미 "위에서" 승인되어 내려온 것이 있었습니까?
+065. KAIO: Ótimo, eu pego o jornal na saída. Agora uma pergunta mais difícil: das faturas da Petroserv que o senhor aprovou, havia alguma que não passou por uma aprovação normal, que veio já aprovada "de cima"?
+     카이우: 좋습니다, 나갈 때 신문을 받겠습니다. 이제 더 어려운 질문입니다. 카시우 씨가 승인한 페트로세르브 송장 중에 정상 승인을 거치지 않고 이미 "위에서" 승인되어 내려온 것이 있었습니까?
 
 066. CÁSSIO: Tinha uma ou duas. A direção regional me mandava um e-mail dizendo "pagar conforme orientação superior", sem explicar quem era o superior. Eu sempre achei que era o diretor regional, mas uma vez eu vi um anexo estranho e fiquei na dúvida.
      카시우: 한두 건 있었어요. 지역본부가 "상부 지침에 따라 지급"이라는 메일을 보내면서 상부가 누군지 설명하지 않았죠. 늘 지역본부장이라고 생각했지만 한 번 이상한 첨부 파일을 봐서 의문이 들었습니다.
@@ -239,7 +239,7 @@
      카이우: 그럼 금고는 우리가 생각한 것보다 더 중요하군요. 카시우 씨, 그 첨부 파일이 어느 송장에 관한 것인지 번호를 기억하세요?
 
 070. CÁSSIO: Não me recordo. O que eu me lembro é que a fatura tinha um valor redondo e um nome de navio, o Estrela Boreal. E a referência da fatura estava em branco, o que eu achei absurdo, mas paguei porque a ordem veio de cima.
-     카시우: 기억 안 나요. 기억나는 건 금액이 딱 떨어졌고 에스트렐라 보리알이라는 배 이름이 있었다는 거예요. 송장 참조란이 비어 있어서 말도 안 된다 싶었지만 위에서 지시가 왔으니 지급했어요.
+     카시우: 기억 안 나요. 기억나는 건 금액이 딱 떨어졌고 에스트렐라 보레알이라는 배 이름이 있었다는 거예요. 송장 참조란이 비어 있어서 말도 안 된다 싶었지만 위에서 지시가 왔으니 지급했어요.
 
 071. KAIO: Entendi. A doutora Vera vai gostar de saber disso. Amanhã às oito, a doutora Marlene e a sua irmã estarão na porta da agência do outro banco, e o senhor também. Pode ser?
      카이우: 알겠습니다. 베라 박사님이 아주 좋아할 정보입니다. 내일 8시에 마를레니 검사님과 누나분이 다른 은행 지점 앞에 있을 거고 카시우 씨도 오셔야 합니다. 가능합니까?
@@ -273,47 +273,47 @@
      카시우: 고맙습니다, 마누엘 씨. 이 친절은 절대 잊지 않을게요. 카이우 박사님, 감사하고 내일 하느님이 허락하시면 뵙겠습니다.
 
 081. KAIO: Vai com cuidado, senhor Cássio. Eu fico aqui um pouco mais, finjo que estou lendo o jornal, e depois saio pelo lado oposto. A rota vai ficar suja até a gente entender como eles chegaram aqui.
-     카이우: 조심해서 가세요, 카시우 씨. 저는 신문을 읽는 척하며 조금 더 앉아 있다가 반대편으로 나갈게요. 그들이 어떻게 여기까지 왔는지 이해할 때까지 경로는 더러워진 상태일 거예요.
+     카이우: 조심해서 가세요, 카시우 씨. 저는 신문을 읽는 척하며 조금 더 앉아 있다가 반대편으로 나갈게요. 그들이 어떻게 여기까지 왔는지 알아낼 때까지 경로는 오염된 상태일 거예요.
 
 082. TADEU: Kaio, o homem de camisa azul chegou no banco de madeira três minutos depois que o Cássio saiu. Ele sentou, olhou pro jornal na sua mão e deu de ombros, como quem diz "eu não quero problema". Depois levantou e foi embora.
-     타데우: 카이우, 카시우가 나간 3분 뒤 파란 셔츠 남자가 나무 의자에 도착했어요. 앉아서 형 손의 신문을 보더니 문제를 원하지 않는다는 듯 어깨를 으쓱하고 일어나 가 버렸어요.
+     타데우: 카이우, 카시우가 나간 3분 뒤 파란 셔츠 남자가 나무 의자에 도착했어요. 앉아서 카이우 손의 신문을 보더니 문제를 원하지 않는다는 듯 어깨를 으쓱하고 일어나 가 버렸어요.
 
 083. KAIO: Isso é novo. Ele veio pra mostrar que sabe, e não pra impedir. É uma mensagem: "Eu estou aqui, vocês não estão sozinhos." Eu vou levar esse jornal, e a gente conversa no carro.
      카이우: 새로운 점이에요. 막으러 온 게 아니라 안다는 걸 보여 주러 왔어요. 메시지죠. "우리는 여기 있고 당신들은 혼자가 아니다." 이 신문을 가져가고 차에서 이야기해요.
 
 ### 장면 7 — 같은 날 밤 9시, 호텔 방 (엘레나와의 화상 보고)
 084. HELENA: Uai, Kaio, você está com uma cara de quem levou um susto bom. Me conta o que aconteceu, e conta na ordem, que eu odeio quando você começa pelo final.
-     엘레나: 어머, 카이우, 좋은 쪽으로 놀란 얼굴이네. 무슨 일이 있었는지 순서대로 말해. 네가 결말부터 시작하면 질색이거든.
+     엘레나: 어머, 카이우, 좋은 쪽으로 놀란 얼굴이네요. 무슨 일이 있었는지 순서대로 말해 줘요. 결말부터 시작하면 질색이거든요.
 
 085. KAIO: Chefe, a rota de vigilância encontrou dois suspeitos na praça do teatro, mas eles sumiram. Eu fui ao mercado, encontrei o Cássio, e ele confirmou que existe um cofre no nome da irmã dele, com cópias e uma página estranha de aprovação "de cima".
      카이우: 팀장님, 감시탐지 경로에서 극장 광장에 의심자 둘이 있었지만 사라졌습니다. 시장에서 카시우를 만났고 그의 누나 명의 금고에 사본과 "위에서 온" 이상한 승인 페이지가 있다고 확인했습니다.
 
 086. HELENA: "De cima". Trem esquisito. Quem é "cima" num banco regional, o diretor, o presidente, um político? Eu quero saber se a gente está falando de um nome só, ou de uma estrutura.
-     엘레나: "위에서." 이상한 얘기네. 지역은행에서 "위"가 누구야, 이사, 은행장, 정치인? 이름 하나를 말하는 건지 구조를 말하는 건지 알고 싶어.
+     엘레나: "위에서." 이상한 얘기네요. 지역은행에서 "위"가 누구죠, 이사, 은행장, 정치인? 이름 하나를 말하는 건지 구조를 말하는 건지 알고 싶어요.
 
 087. VERA: Dona Helena, eu acho que é uma pessoa de fora do banco, que tem peso suficiente pra mandar o gerente pagar sem pergunta. Se a página existir, a assinatura vai nos dizer. Eu quero esse papel nas mãos.
      베라: 팀장님, 은행 밖의 사람이라고 생각해요. 질문 없이 지급하라고 지점장에게 시킬 만큼 영향력이 있는 사람이요. 페이지가 있다면 서명이 알려 줄 거예요. 그 종이를 손에 쥐고 싶어요.
 
 088. HELENA: Então o cofre é a prioridade. Kaio, quem estava no mercado? Você falou de camisa azul.
-     엘레나: 그럼 금고가 우선이네. 카이우, 시장에 누가 있었지? 파란 셔츠라고 했는데.
+     엘레나: 그럼 금고가 우선이에요. 카이우, 시장에 누가 있었죠? 파란 셔츠라고 했는데.
 
 089. KAIO: O mesmo homem que foi na pousada de São Luís e na agência do Cássio. Ele veio, sentou no banco, olhou o jornal e foi embora. Eu acho que ele quis nos avisar que eles sabem.
      카이우: 상루이스 하숙집과 카시우 지점에 간 바로 그 남자입니다. 와서 의자에 앉고 신문을 보고 갔어요. 우리에게 그들이 안다는 걸 알리려 한 것 같습니다.
 
 090. HELENA: Ou quis ver até onde você vai. É um truque velho: mostrar o rosto pra ver quem corre. Você não correu, e isso eu aprovo. Mas ele agora sabe que a gente tem o Cássio.
-     엘레나: 아니면 네가 어디까지 가는지 보려는 거지. 오래된 수법이야. 얼굴을 보여 줘서 누가 달아나는지 보는 거. 넌 안 달아났고 그건 인정해. 하지만 이제 그는 우리가 카시우를 갖고 있다는 걸 알아.
+     엘레나: 아니면 당신이 어디까지 가는지 보려는 거죠. 오래된 수법이에요. 얼굴을 보여 줘서 누가 달아나는지 보는 거. 당신은 안 달아났고 그건 인정해요. 하지만 이제 그는 우리가 카시우를 갖고 있다는 걸 알아요.
 
 091. TADEU: Dona Helena, eu proponho um segundo carro e dois agentes da PF no estacionamento da agência amanhã de manhã. Se eles apertarem o cerco no cofre, a gente precisa de gente com arma e carteira.
      타데우: 팀장님, 내일 아침 지점 주차장에 차 한 대와 연방경찰 요원 둘을 더 제안합니다. 금고 쪽으로 포위망을 좁히면 총과 신분증이 있는 사람이 필요해요.
 
 092. HELENA: Já falei com a delegada. Vão ser dois, em carro comum, longe da porta. E um recado pra todos: ninguém dá com a língua nos dentes no hotel, nem pro recepcionista, nem pro garçom. Pode ter gente do outro lado em qualquer lugar.
-     엘레나: 이미 경찰 팀장과 이야기했어. 둘이 일반 차를 타고 문에서 먼 곳에 있을 거야. 모두에게 당부해. 호텔에서 접수 직원에게도 종업원에게도 비밀을 흘리지 마. 어디든 반대편 사람이 있을 수 있어.
+     엘레나: 이미 담당 경찰 간부와 이야기했어요. 둘이 일반 차를 타고 문에서 먼 곳에 있을 거예요. 모두에게 당부해요. 호텔에서 접수 직원에게도 종업원에게도 비밀을 흘리지 마세요. 어디든 반대편 사람이 있을 수 있어요.
 
 093. KAIO: Entendido. E o jantar com o Anselmo, que eu adiei pra semana que vem? Ele ligou de novo esta tarde, e eu deixei sem resposta.
      카이우: 알겠습니다. 다음 주로 미룬 안셀무와의 저녁은요? 오늘 오후 또 전화했는데 답하지 않았어요.
 
 094. HELENA: Responde amanhã, depois do cofre. Diz que você está ocupado, mas que topa. Quanto mais ele achar que você é só um consultor distraído, menos ele vai querer te machucar. Boa noite, e durmam.
-     엘레나: 내일 금고 뒤에 답해. 바쁘지만 수락한다고 해. 네가 산만한 컨설턴트로만 보일수록 널 해치고 싶어 하지 않을 거야. 잘 자, 모두 쉬어.
+     엘레나: 내일 금고 뒤에 답하세요. 바쁘지만 수락한다고 하세요. 당신이 산만한 컨설턴트로만 보일수록 해치고 싶어 하지 않을 거예요. 잘 자요, 모두 쉬세요.
 
 ### 장면 8 — 다음 날 오전 8시, 다른 은행 지점 금고실 (금고 개방)
 095. MARLENE: Bom dia a todos. Senhora Cecília, eu sou a promotora Marlene Quintão, e a senhora é uma mulher de coragem. Antes de abrirmos o cofre, eu preciso que confirme, em voz alta, que autoriza a abertura voluntária.
@@ -353,7 +353,7 @@
      베라: 하나 보여요. 송장 번호가 가장자리에 칼자국이 난 채 뜯겨 있어요. 누군가 자기 서명을 지우듯 조심스럽게 번호를 없앴어요. 이해할 때까지 이 송장을 "얼굴 없는 송장"이라고 부를게요.
 
 107. CÁSSIO: Foi essa mesma que veio com o e-mail "de cima". Eu me lembro agora, tinha o nome do navio, o Estrela Boreal, e o valor era redondo, dois milhões e duzentos mil reais.
-     카시우: 바로 그게 "위에서" 온 메일과 함께 왔던 거예요. 이제 기억나요. 배 이름 에스트렐라 보리알이 있었고 금액은 딱 떨어지는 220만 헤알이었어요.
+     카시우: 바로 그게 "위에서" 온 메일과 함께 왔던 거예요. 이제 기억나요. 배 이름 에스트렐라 보레알이 있었고 금액은 딱 떨어지는 220만 헤알이었어요.
 
 108. MARLENE: Dois milhões e duzentos mil. Doutora Vera, isso é parte do buraco de quatro milhões que a senhora encontrou em São Luís?
      마를레니: 220만. 베라 박사님, 상루이스에서 찾은 400만 구멍의 일부인가요?
@@ -377,7 +377,7 @@
 114. CÁSSIO: Alô, doutor Kaio? Eu ia ligar agora mesmo. Acabaram de me ligar da matriz, e a notícia é estranha. O diretor regional quer que eu me apresente amanhã de manhã no escritório de São Luís, pra "esclarecer procedimentos de abertura de conta".
      카시우: 여보세요, 카이우 박사님? 지금 막 전화하려던 참이었어요. 본사에서 방금 전화가 왔는데 소식이 이상해요. 지역본부장이 내일 아침 상루이스 사무실로 와서 "계좌 개설 절차를 해명"하라고 합니다.
 
-115. KAIO: São Luís de novo. Eles estão te chamando pra perto deles, onde podem te vigiar de perto. Senhor Cássio, o senhor não deve ir sozinho. A gente vai estar lá também, porque eu estou voltando pra São Luís agora.
+115. KAIO: São Luís de novo. Eles estão chamando o senhor pra perto deles, onde podem vigiar de perto. Senhor Cássio, o senhor não deve ir sozinho. A gente vai estar lá também, porque eu estou voltando pra São Luís agora.
      카이우: 또 상루이스군요. 가까이서 감시할 수 있는 곳으로 부르는 겁니다. 카시우 씨, 혼자 가시면 안 됩니다. 저도 지금 상루이스로 돌아가니 우리도 거기 있을 겁니다.
 
 116. CÁSSIO: Se eu não for, eles vão achar que eu sei alguma coisa. Se eu for, eu posso não voltar. Eu estou por um fio, doutor.
@@ -390,7 +390,7 @@
      카시우: 좋아요. 무섭지만 어제와는 다른, 결심한 사람의 두려움이에요. 이미 결정을 내렸고 돌아서지 않을 거예요.
 
 119. VERA: Kaio, acabei de olhar o celular de trabalho: a Marlene mandou uma mensagem dizendo que o laboratório da PF achou na página escaneada o contorno de um carimbo com as letras "Gen". Só isso, ainda sem nome. Mas é uma pista pra continuar.
-     베라: 카이우, 업무용 휴대폰을 방금 봤는데 마를레니 검사님이 문자를 보냈어요. 연방경찰 실험실이 스캔 페이지에서 "장"이라는 글자가 있는 도장 윤곽을 찾았대요. 그것뿐이고 이름은 아직 없어요. 하지만 이어 갈 실마리예요.
+     베라: 카이우, 업무용 휴대폰을 방금 봤는데 마를레니 검사님이 문자를 보냈어요. 연방경찰 실험실이 스캔 페이지에서 "Gen"이라는 글자가 있는 도장 윤곽을 찾았대요. 그것뿐이고 이름은 아직 없어요. 하지만 이어 갈 실마리예요.
 
 120. KAIO: "Gen". Pode ser "general", pode ser "genérico", pode ser "Gentil", pode ser qualquer coisa. Eu não vou tirar conclusão com três letras. Mas guardei na memória.
      카이우: "Gen". "general"일 수도, "genérico"일 수도, "Gentil"일 수도, 아무거나일 수 있어요. 세 글자로 결론은 내리지 않겠어요. 하지만 기억해 두었어요.
@@ -414,14 +414,14 @@
 126. KAIO: A senhora é mais esperta que o Tadeu. Eu não consigo ir, mãe, a reunião foi prorrogada. Mas eu prometo que no mês que vem eu passo uma semana inteira aí, e a gente faz aquele feijão de domingo.
      카이우: 엄마는 타데우보다 똑똑하세요. 못 가요, 엄마, 회의가 연장됐어요. 하지만 다음 달에 일주일 내내 갈게요. 그 일요일 콩 요리를 같이 해요.
 
-127. NEIDE: Hum, eu escuto essa promessa desde a época da faculdade. Mas eu perdoo, porque a dona Zuleide me convidou pro culto da quinta e eu vou estar ocupada de qualquer maneira. Fui até comprar uma blusa nova.
-     네이지: 흠, 대학 때부터 그 약속을 들었어. 하지만 용서해 줄게. 줄레이지 부인이 목요일 예배에 초대했고 어차피 바쁠 테니까. 새 블라우스도 샀단다.
+127. NEIDE: Hum, eu escuto essa promessa desde a época da faculdade. Mas eu perdoo, porque a dona Cida me convidou pro culto da quinta e eu vou estar ocupada de qualquer maneira. Fui até comprar uma blusa nova.
+     네이지: 흠, 대학 때부터 그 약속을 들었어. 하지만 용서해 줄게. 시다 부인이 목요일 예배에 초대했고 어차피 바쁠 테니까. 새 블라우스도 샀단다.
 
 128. KAIO: A senhora vai mesmo ao culto? Mãe, e a missa de domingo, a senhora não vai trocar, né?
      카이우: 정말 예배에 가세요? 엄마, 일요일 미사는 바꾸지 않으시죠?
 
-129. NEIDE: Que ideia! Eu vou ao culto pra ouvir a música e conhecer as irmãs, e depois vou à missa de domingo e conto pro padre Anselmo que a dona Zuleide canta melhor que o nosso coro. Ele ri de tudo, é um santo.
-     네이지: 무슨 소리! 음악을 듣고 자매들을 만나러 예배에 가고, 일요일엔 미사에 가서 안셀무 신부님께 줄레이지 부인이 우리 성가대보다 노래를 잘한다고 말할 거야. 그분은 뭐든 웃으셔, 성인이야.
+129. NEIDE: Que ideia! Eu vou ao culto pra ouvir a música e conhecer as irmãs, e depois vou à missa de domingo e conto pro padre Anselmo que a dona Cida canta melhor que o nosso coro. Ele ri de tudo, é um santo.
+     네이지: 무슨 소리! 음악을 듣고 자매들을 만나러 예배에 가고, 일요일엔 미사에 가서 안셀무 신부님께 시다 부인이 우리 성가대보다 노래를 잘한다고 말할 거야. 그분은 뭐든 웃으셔, 성인이야.
 
 130. KAIO: Padre Anselmo? Que coincidência, o nome do homem que eu estou investigando também é Anselmo. Mas o do senhor padre é muito mais simpático, imagino.
      카이우: 안셀무 신부님이요? 우연이네요, 제가 조사 중인 사람 이름도 안셀무예요. 신부님은 훨씬 호감 가는 분이겠죠.
@@ -429,8 +429,8 @@
 131. NEIDE: Investigando? Você não disse que era trabalho de comércio exterior, de papel? Meu filho, está me escondendo alguma coisa?
      네이지: 조사 중이라고? 무역 일이고 서류 일이라고 하지 않았니? 아들, 나한테 뭘 숨기고 있니?
 
-132. KAIO: Investigando no sentido de pesquisar mesmo, mãe, de olhar currículo de empresa. Eu falei errado, foi o cansaço. Deixa pra lá, volta a falar do culto da dona Zuleide.
-     카이우: 회사 이력을 보는, 그러니까 조사한다는 뜻이에요, 엄마. 피곤해서 잘못 말했어요. 그건 넘기고 줄레이지 부인의 예배 이야기를 계속해요.
+132. KAIO: Investigando no sentido de pesquisar mesmo, mãe, de olhar currículo de empresa. Eu falei errado, foi o cansaço. Deixa pra lá, volta a falar do culto da dona Cida.
+     카이우: 회사 이력을 보는, 그러니까 조사한다는 뜻이에요, 엄마. 피곤해서 잘못 말했어요. 그건 넘기고 시다 부인의 예배 이야기를 계속해요.
 
 133. NEIDE: Hum, tá bom, mas eu tenho olho de mãe. Come direito, dorme, e me liga amanhã. Se o Azulão ganhar domingo, eu faço pudim. Se perder, eu faço dois, e você vem provar nos dois.
      네이지: 흠, 알겠다. 하지만 엄마 눈은 속일 수 없어. 잘 먹고 자고 내일 전화해. 일요일에 아줄랑이 이기면 푸딩 하나, 지면 두 개 만들 거고 둘 다 먹으러 와야 해.
@@ -439,5 +439,5 @@
      카이우: 알겠어요, 엄마. 뽀뽀 보내요, 예배 자매들과 잘 지내세요. 제 비행기 탑승 안내가 나와서 가 봐야 해요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 감시탐지 경로에서 포착된 흰 모자 남자와 빨간 헬멧 오토바이, 파란 셔츠 남자가 시장에 와서 "알고 있다"고 보여 주고 떠남. 카시우 누나(세실리아)의 금고에서 "얼굴 없는 송장"(번호가 칼로 뜯긴 220만 헤알 송장, 에스트렐라 보리알 관련), 지역본부 메일 "상부 지침에 따라 지급", 바랜 스캔 페이지에 원형 도장과 "Gen" 글자 윤곽(이름은 확정하지 않음). 오레스치스의 따뜻한 안부 전화("어디 있니"), 카이우의 가족 바비큐 약속은 취소.
+- 복선: 감시탐지 경로에서 포착된 흰 모자 남자와 빨간 헬멧 오토바이, 파란 셔츠 남자가 시장에 와서 "알고 있다"고 보여 주고 떠남. 카시우 누나(세실리아)의 금고에서 "얼굴 없는 송장"(번호가 칼로 뜯긴 220만 헤알 송장, 에스트렐라 보레알 관련), 지역본부 메일 "상부 지침에 따라 지급", 바랜 스캔 페이지에 원형 도장과 "Gen" 글자 윤곽(이름은 확정하지 않음). 오레스치스의 따뜻한 안부 전화("어디 있니"), 카이우의 가족 바비큐 약속은 취소.
 - 다음 화로 이어지는 끈: 카시우가 지역본부장 호출로 상루이스로 간다(변호인 동행·녹음). 카이우와 베라가 상루이스로 돌아가 거래 내역서와 송장 대조(체크포인트)를 이어 간다. 판독 중인 스캔 페이지 결과는 후속 화에서 다룬다.

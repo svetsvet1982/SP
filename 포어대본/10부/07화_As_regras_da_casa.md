@@ -29,43 +29,43 @@
      비라: 일어나요, 형, 여기 하루는 해 뜨기 전에 시작하고 할머니 말씀으론 남의 집에서 늦잠 자면 커피를 못 마셔요. 저는 벌써 강에서 씻었는데 형은 아직 브라질리아 얼굴이에요.
 
 002. KAIO: Bom dia, Bira. Eu dormi umas três horas, entre o rádio de emergência, os bichos e o medo de pisar no lugar errado. Tem alguma regra que eu preciso saber antes de sair da casa?
-     카이우: 좋은 아침, 비라. 비상 무전기와 짐승 소리와 잘못된 데를 밟을까 하는 걱정 사이에서 세 시간쯤 잤어. 집을 나서기 전에 알아야 할 규칙이 있어?
+     카이우: 좋은 아침이에요, 비라. 비상 무전기와 짐승 소리와 잘못된 데를 밟을까 하는 걱정 사이에서 세 시간쯤 잤어요. 집을 나서기 전에 알아야 할 규칙이 있어요?
 
 003. BIRA: Várias, e vou falar rápido. Primeiro, não entra em casa fechada, porque é a casa de quem não te chamou. Segundo, não aponta pra ninguém com o dedo, aponta com o queixo. Terceiro, tem que pedir licença antes de pegar água.
      비라: 여러 개고 빨리 말할게요. 첫째, 닫힌 집에는 들어가지 마요, 부르지 않은 사람의 집이니까요. 둘째, 사람을 손가락으로 가리키지 말고 턱으로 가리켜요. 셋째, 물을 뜨기 전에 양해를 구해요.
 
 004. KAIO: Apontar com o queixo, tá. Isso eu vou errar umas vinte vezes, porque carioca aponta com o dedo, com a mão e com o corpo inteiro. Tem mais alguma?
-     카이우: 턱으로 가리키기, 알겠어. 그건 스무 번쯤 틀릴 거야, 카리오카는 손가락과 손과 온몸으로 가리키니까. 더 있어?
+     카이우: 턱으로 가리키기, 알겠어요. 그건 스무 번쯤 틀릴 거예요, 카리오카는 손가락과 손과 온몸으로 가리키니까요. 더 있어요?
 
 005. BIRA: A quarta é a mais difícil pra visita: aqui ninguém marca hora. A vovó diz que quem marca hora vira escravo do relógio, e que o rio nunca olhou pra relógio nenhum.
      비라: 네 번째가 손님에게 가장 어려워요. 여기서는 아무도 시간을 정하지 않아요. 할머니는 시간을 정하는 사람은 시계의 노예가 된다고, 강은 어떤 시계도 본 적이 없다고 하세요.
 
 006. KAIO: Eu entendo, mas faltam cinco dias pro general Aragão aparecer na fronteira com a imprensa inteira. Não é pressão, é só um número que fica pulsando na minha cabeça desde ontem.
-     카이우: 이해해, 하지만 아라가웅 장군이 기자들을 몽땅 데리고 국경에 나타나기까지 닷새가 남았어. 압박이 아니라 어제부터 머릿속에서 계속 뛰는 숫자일 뿐이야.
+     카이우: 이해해요, 하지만 아라가웅 장군이 기자들을 몽땅 데리고 국경에 나타나기까지 닷새가 남았어요. 압박이 아니라 어제부터 머릿속에서 계속 뛰는 숫자일 뿐이에요.
 
 007. BIRA: Eu sei, e é por isso que eu estou te avisando agora. Se você mostrar pressa, ela vai te dar uma tarefa de paciência. Se você mostrar paciência, ela vai te dar uma tarefa de confiança.
      비라: 알아요, 그래서 지금 알려 주는 거예요. 서두르는 걸 보이면 할머니는 인내심 과제를 주시고, 인내심을 보이면 신뢰의 과제를 주세요.
 
 008. KAIO: Então eu escolho a paciência, ou pelo menos a cara dela. Mas me diz uma coisa: ontem, na chegada, eu vi uma lancha de camisa azul passar devagar demais perto da ponta de areia. Vocês já tinham reparado?
-     카이우: 그럼 인내심을 택할게, 아니면 적어도 그 표정을. 그런데 하나 말해 줘. 어제 도착할 때 파란 셔츠 쾌속정이 모래톱 근처를 너무 천천히 지나가는 걸 봤어. 알고 있었어?
+     카이우: 그럼 인내심을 택할게요, 아니면 적어도 그 표정을요. 그런데 하나 말해 줘요. 어제 도착할 때 파란 셔츠 쾌속정이 모래톱 근처를 너무 천천히 지나가는 걸 봤어요. 알고 있었어요?
 
 009. BIRA: Já faz três dias que ela passa de manhã e de tarde, sempre no mesmo trecho, com dois homens que fingem pescar sem isca. A vovó chama de "os pescadores que não gostam de peixe".
      비라: 사흘째예요, 아침과 오후에 늘 같은 구간으로 지나가고 남자 둘이 미끼 없이 낚시하는 척해요. 할머니는 "물고기를 안 좋아하는 어부들"이라고 부르세요.
 
 010. KAIO: Gostei do apelido. E o rádio da vila, quem usa? Quando eu cheguei, ouvi uma conversa no canal aberto com o nome do barqueiro e a hora exata em que ele ia sair. Isso me deixou preocupado.
-     카이우: 별명이 마음에 드네. 그럼 마을 무전기는 누가 써? 도착했을 때 공개 채널에서 뱃사공 이름과 정확한 출발 시각이 나오는 대화를 들었어. 걱정됐어.
+     카이우: 별명이 마음에 들어요. 그럼 마을 무전기는 누가 써요? 도착했을 때 공개 채널에서 뱃사공 이름과 정확한 출발 시각이 나오는 대화를 들었어요. 걱정됐어요.
 
 011. BIRA: O rádio é do professor Adriano. Ele fala com a cidade três vezes por dia pra avisar sobre remédio, barco e escola. Todo mundo escuta, porque é o jeito mais fácil de saber das coisas.
      비라: 무전기는 아드리아누 선생님 거예요. 하루에 세 번 시내와 교신하면서 약, 배, 학교 소식을 알려요. 다들 듣는데, 일을 아는 가장 쉬운 방법이니까요.
 
 012. KAIO: Todo mundo escuta. Esse é o problema, Bira. Se todo mundo da vila ouve, qualquer pessoa num barco com um rádio barato também ouve. Mas, antes de falar com o professor, eu preciso falar com a sua avó.
-     카이우: 다들 듣는다는 게 문제야, 비라. 마을 사람이 다 들으면 싸구려 무전기를 가진 배 위의 누구든 똑같이 듣는 거야. 하지만 선생님과 얘기하기 전에 할머니와 먼저 말해야 해.
+     카이우: 다들 듣는다는 게 문제예요, 비라. 마을 사람이 다 들으면 싸구려 무전기를 가진 배 위의 누구든 똑같이 듣는 거예요. 하지만 선생님과 얘기하기 전에 할머니와 먼저 말해야 해요.
 
 013. BIRA: Então vem, ela já está no pátio de trás com o café e o beiju, e hoje acordou de bom humor. Anda devagar, não pisa no pilão e não elogia o café antes de provar.
      비라: 그럼 가요, 할머니는 벌써 뒷마당에서 커피와 베이주를 앞에 두고 계시고 오늘은 기분이 좋으세요. 천천히 걷고, 절구를 밟지 말고, 마시기 전에 커피를 칭찬하지 마요.
 
 014. KAIO: Elogiar só depois de provar, essa regra eu respeito até no Rio de Janeiro. Vamos lá, e se eu cometer alguma gafe, faz sinal com o queixo.
-     카이우: 맛보기 전에 칭찬하지 않는 건 리우에서도 지키는 규칙이야. 가자, 내가 실수하면 턱으로 신호해 줘.
+     카이우: 맛보기 전에 칭찬하지 않는 건 리우에서도 지키는 규칙이에요. 가죠, 제가 실수하면 턱으로 신호해 줘요.
 
 
 ### 장면 2 — 이라세마의 뒷마당, 이른 아침 (어른과 나누는 두 번째 대화)
@@ -73,10 +73,10 @@
      이라세마: 좋은 아침, 젊은이. 저기 돗자리에 앉고 커피가 좀 식을 때까지 말하지 말아요. 혀가 데인 채 말하는 사람은 머리가 아니라 입으로 생각한답니다.
 
 016. KAIO: Bom dia, dona Iracema. Eu espero o café esfriar, e aproveito pra agradecer outra vez pela noite. Dormi na casa de visita como se fosse a casa da minha mãe, só que sem o telefone tocando.
-     카이우: 안녕하세요, 이라세마 어르신. 커피가 식기를 기다리고, 그동안 지난밤에 다시 감사드립니다. 방문자의 집에서 엄마 집처럼 잤어요, 전화가 안 울린다는 점만 달랐지만요.
+     카이우: 안녕하세요, 이라세마 어르신. 커피가 식기를 기다리고, 그동안 지난밤 일에 다시 감사드릴게요. 방문자의 집에서 엄마 집처럼 잤어요, 전화가 안 울린다는 점만 달랐지만요.
 
 017. IRACEMA: Mãe que liga todo dia é mãe que ama, ou mãe que não confia. Às vezes as duas coisas, e não tem erro nisso. Pode beber agora, que o café já aceitou a sua presença.
-     이라세마: 날마다 전화하는 어머니는 사랑하는 어머니거나 못 믿는 어머니지요. 어떨 땐 둘 다고 그건 잘못이 아니에요. 이제 마셔요, 커피가 당신의 존재를 받아들였어요.
+     이라세마: 날마다 전화하는 어머니는 사랑하는 어머니거나 못 믿는 어머니지요. 어떨 땐 둘 다이고 그건 잘못이 아니에요. 이제 마셔요, 커피가 당신의 존재를 받아들였어요.
 
 018. KAIO: Está ótimo, e eu só estou elogiando depois de provar, como o Bira mandou. Dona Iracema, eu queria entender como a senhora gostaria que eu usasse os meus dias aqui, já que o tempo é curto.
      카이우: 아주 맛있습니다, 비라가 시킨 대로 맛본 뒤에야 칭찬하는 거예요. 이라세마 어르신, 제가 여기서 하루하루를 어떻게 쓰면 좋겠는지 알고 싶습니다. 시간이 짧아서요.
@@ -94,9 +94,9 @@
      이라세마: 좋은 인격의 표시예요. 과제는 이거예요. 오늘 해가 머리 위에 올 때까지 여자들과 함께 마니오카 껍질을 벗겨요. 그분들은 끝없이 수다를 떨고 당신은 듣기만 해요.
 
 023. KAIO: Descascar mandioca e escutar, combinado. Mas, dona Iracema, eu preciso perguntar uma coisa sobre a segurança da vila. A senhora me permite, sem tocar no que a comunidade guarda?
-     카이우: 마니오카 껍질 벗기고 듣기, 알겠습니다. 하지만 이라세마 어르신, 마을의 안전에 대해 하나 여쭤야 합니다. 공동체가 간직한 것은 건드리지 않고 물어도 될까요?
+     카이우: 마니오카 껍질 벗기고 듣기, 알겠습니다. 하지만 이라세마 어르신, 마을의 안전에 대해 하나 여쭤봐야 합니다. 공동체가 간직한 것은 건드리지 않고 물어도 될까요?
 
-024. IRACEMA: Se for sobre a vila de fora pra dentro, e não de dentro pra fora, pode. A minha regra é pra o que está guardado, não pra o que está passando pelo rio.
+024. IRACEMA: Se for sobre a vila de fora pra dentro, e não de dentro pra fora, pode. A minha regra é pro que está guardado, não pro que está passando pelo rio.
      이라세마: 마을을 바깥에서 안으로 보는 이야기라면 괜찮아요, 안에서 바깥으로 가는 게 아니라면요. 내 규칙은 간직한 것에 대한 거지 강으로 지나가는 것에 대한 게 아니에요.
 
 025. KAIO: Então eu pergunto: o rádio da escola, que o professor Adriano usa três vezes por dia, a senhora sabe que qualquer barco com um receptor pode escutar o que se fala nele?
@@ -129,22 +129,22 @@
      네이지: 타피오카는 좋지만 식사가 아니라 고급 간식이야. 아들, 미사는? 지난 일요일에 가서 너를 위해 기도했고 제라우두 신부님이 빵의 기적에 대해 강론하셨어.
 
 034. KAIO: A multiplicação dos pães, que coincidência. Aqui eu estou descascando mandioca, e se multiplicar o que eu descasquei, vai dar pra alimentar a vila inteira. A senhora ouviu a homilia direitinho, ou cochilou?
-     카이우: 빵의 기적이라니 우연이네요. 여기서 저는 마니오카 껍질을 벗기는데 제가 벗긴 걸 늘리면 마을 전체를 먹일 수 있어요. 강론은 제대로 들으셨어요, 졸으셨어요?
+     카이우: 빵의 기적이라니 우연이네요. 여기서 저는 마니오카 껍질을 벗기는데 제가 벗긴 걸 늘리면 마을 전체를 먹일 수 있어요. 강론은 제대로 들으셨어요, 조셨어요?
 
 035. NEIDE: Cochilei dois minutinhos, mas Deus perdoa. Quem não cochila é a dona Cleide, que bateu palma durante a pregação na igreja dela e me disse que a minha missa é muito sossegada.
-     네이지: 이 분쯤 졸았지만 하느님은 용서하셔. 안 조는 사람은 클레이지 부인인데 자기 교회 설교 때 박수를 쳤고 우리 미사가 너무 조용하다고 하더구나.
+     네이지: 2분쯤 졸았지만 하느님은 용서하셔. 안 조는 사람은 클레이지 부인인데 자기 교회 설교 때 박수를 쳤고 우리 미사가 너무 조용하다고 하더구나.
 
 036. KAIO: Cada um reza do seu jeito, mãe. A senhora com o terço, a dona Cleide com a bateria. O importante é que as duas rezam pelo mesmo filho, que sou eu, né?
      카이우: 사람마다 자기 방식으로 기도하는 거예요, 엄마. 엄마는 묵주로, 클레이지 부인은 드럼으로요. 중요한 건 두 분이 같은 아들, 즉 나를 위해 기도한다는 거잖아요, 그렇죠?
 
 037. NEIDE: Rezamos, e ela até pediu pra eu colocar o seu nome no caderninho de orações da igreja dela. Eu coloquei, mas escrevi "Kaio, funcionário público, magro". Pra Deus saber quem é.
-     네이지: 기도하지, 그리고 그분이 자기 교회 기도 수첩에 네 이름을 적어 달라고까지 했어. 적었는데 "카이우, 공무원, 마름"이라고 썼어. 하느님이 누군지 아시도록.
+     네이지: 기도하지, 그리고 그분이 자기 교회 기도 수첩에 네 이름을 적어 달라고까지 했어. 적었는데 "카이우, 공무원, 마른 사람"이라고 썼어. 하느님이 누군지 아시도록.
 
 038. KAIO: Mãe, eu não estou magro! Estou perfeitamente proporcional pra um homem de trinta e tantos anos que sobe barco e come banana. Mas obrigado pelo caderninho. E o Azulão, como foi no fim de semana?
      카이우: 엄마, 나 마르지 않았어요! 배 타고 바나나 먹는 삼십몇 살 남자치고 완벽하게 균형 잡혔다고요. 수첩은 고마워요. 아줄랑은 주말에 어땠어요?
 
 039. NEIDE: Ganhou de um a zero, mas foi pênalti duvidoso, e eu fiquei com vergonha de comemorar. O Seu Geraldo do bar disse que o juiz tinha pena do goleiro deles. Eu disse que juiz com pena não é juiz.
-     네이지: 일 대 영으로 이겼는데 애매한 페널티킥이라 기뻐하기 부끄러웠어. 술집의 제라우두 씨는 심판이 저쪽 골키퍼를 불쌍히 여긴 거라고 했고 나는 불쌍히 여기는 심판은 심판이 아니라고 했지.
+     네이지: 1 대 0으로 이겼는데 애매한 페널티킥이라 기뻐하기 부끄러웠어. 술집의 제라우두 씨는 심판이 저쪽 골키퍼를 불쌍히 여긴 거라고 했고 나는 불쌍히 여기는 심판은 심판이 아니라고 했지.
 
 040. KAIO: Isso, mãe, pode escrever na parede da delegacia. Mas fica tranquila, que eu vou ver o jogo da próxima rodada com o professor da vila, que é torcedor do Fluvial e já me desafiou.
      카이우: 맞아요, 엄마, 경찰서 벽에 써 놓으세요. 하지만 걱정 마세요. 다음 라운드 경기는 이 마을 선생님과 볼 건데 플루비아우 팬이고 이미 저한테 도전장을 냈어요.
@@ -190,7 +190,7 @@
 053. KAIO: Não se sinta mal, professor. Quase todo mundo faz isso, até gente do governo. A boa notícia é que o rádio não precisa ser abandonado. Ele só precisa de disciplina de rádio.
      카이우: 마음 상해하지 마세요, 선생님. 거의 모든 사람이 그러고, 정부 사람들도 그래요. 좋은 소식은 무전기를 버릴 필요가 없다는 거예요. 무전 규율만 있으면 돼요.
 
-054. ADRIANO: Disciplina de rádio? Isso me soa a quartel, e eu fui dispensado do serviço militar por causa de uma hérnia e de uma vocação pra professor. Mas sou todo ouvidos, que me interessa.
+054. ADRIANO: Disciplina de rádio? Isso me soa como coisa de quartel, e eu fui dispensado do serviço militar por causa de uma hérnia e de uma vocação pra professor. Mas sou todo ouvidos, que me interessa.
      아드리아누: 무전 규율이요? 군대 냄새가 나는데 나는 탈장과 교사 천직 때문에 병역 면제를 받았어요. 하지만 귀를 활짝 열게요, 관심이 가니까요.
 
 055. KAIO: Não é coisa de quartel, é coisa de bom senso. Eu te mostro com calma, usando só o que a vila já tem: o rádio, o relógio e a sua memória. E uma xícara de café, se a vila tiver.
@@ -220,7 +220,7 @@
      아드리아누: 이십 초요? 대모님께 아침 인사만 해도 이십 초가 걸리는데요. 많이 연습해야겠어요, 나는 약이 공장에서 나온 이야기부터 하는 사람이라서요.
 
 063. KAIO: Treina com o cronômetro do relógio. E a terceira regra é a mais importante pra vocês: nada de horário fixo. Se o senhor fala sempre às seis, ao meio-dia e às seis, qualquer pessoa vira dono do seu relógio.
-     카이우: 시계의 초시계로 연습하세요. 셋째 규칙은 여러분에게 가장 중요해요. 고정 시간은 안 돼요. 늘 여섯 시, 정오, 여섯 시에 말하면 누구든 선생님의 시계 주인이 돼요.
+     카이우: 시계의 스톱워치 기능으로 연습하세요. 셋째 규칙은 여러분에게 가장 중요해요. 고정 시간은 안 돼요. 늘 여섯 시, 정오, 여섯 시에 말하면 누구든 선생님의 시계 주인이 돼요.
 
 064. ADRIANO: Mas a vila gosta da regularidade. As mães sabem que ao meio-dia tem notícia, e as crianças esperam a hora de ouvir o rádio como quem espera o recreio. Tirar isso é meio cruel.
      아드리아누: 하지만 마을은 규칙적인 걸 좋아해요. 어머니들은 정오에 소식이 있다는 걸 알고 아이들은 쉬는 시간처럼 무전기 시간을 기다려요. 그걸 없애는 건 좀 잔인해요.
@@ -228,7 +228,7 @@
 065. KAIO: Então a gente mantém a hora da escola e muda a hora do que é sério. Notícia comum vai na hora de sempre, e aviso importante usa uma janela diferente a cada dia, combinada por um sinal simples.
      카이우: 그럼 학교 시간은 유지하고 중요한 것의 시간만 바꿔요. 일상 소식은 늘 하던 시간에 하고, 중요한 알림은 간단한 신호로 정한 매일 다른 시간대를 써요.
 
-066. BIRA: Um sinal simples tipo o sino da escola tocar duas vezes mais curto? Ou a bandeira vermelha no mastro? Assim ninguém precisa falar nada, e só quem mora aqui sabe o que quer dizer.
+066. BIRA: Um sinal simples tipo o sino da escola tocando duas vezes curtas? Ou a bandeira vermelha no mastro? Assim ninguém precisa falar nada, e só quem mora aqui sabe o que quer dizer.
      비라: 학교 종을 짧게 두 번 치는 것 같은 간단한 신호요? 아니면 깃대에 빨간 깃발이요? 그럼 아무도 말할 필요가 없고 여기 사는 사람만 의미를 알죠.
 
 067. KAIO: Exato, o sino resolve. E a quarta regra: primeiro escutar, depois falar. Antes de apertar o botão, ficar uns trinta segundos na escuta, pra ver se tem outro canal, outra voz, algum ruído estranho.
@@ -237,8 +237,8 @@
 068. ADRIANO: Escutar primeiro. Tá, isso é filosofia, e eu gosto. Mas se um dia aparecer uma voz estranha no canal, o que eu faço? Eu respondo? Eu desligo? Ou eu fico de olho, esperando?
      아드리아누: 먼저 듣기. 좋아요, 철학이네요, 마음에 들어요. 하지만 어느 날 채널에 낯선 목소리가 나타나면 어떻게 하죠? 대답해요? 꺼요? 아니면 지켜보며 기다려요?
 
-069. KAIO: Não responde, não desliga de repente, e não finge que não ouviu. Vai ter que fazer ouvido de mercador e anotar: hora, frequência, quanto durou. Depois me conta, ou conta pra dona Iracema. Informação anotada vale mais que informação lembrada.
-     카이우: 대답하지 말고 갑자기 끄지도 말고 못 들은 척도 하지 마세요. 못 들은 척 가만히 있으면서 시각, 주파수, 지속 시간을 적어요. 그리고 저나 이라세마 어르신께 알려요. 적어 둔 정보가 기억한 정보보다 값져요.
+069. KAIO: Não responde e não desliga de repente. Pro estranho, faz ouvido de mercador; pra informação, não: anota hora, frequência, quanto durou. Depois me conta, ou conta pra dona Iracema. Informação anotada vale mais que informação lembrada.
+     카이우: 대답하지 말고 갑자기 끄지도 마세요. 낯선 목소리에는 못 들은 척하되 정보는 흘려듣지 말고 시각, 주파수, 지속 시간을 적어요. 그리고 저나 이라세마 어르신께 알려요. 적어 둔 정보가 기억한 정보보다 값져요.
 
 070. ADRIANO: Anotado, literalmente. Eu vou fazer um caderninho só pra isso e vou escrever na capa "Cuidado, a vila tem ouvidos". Quanto à isca que a dona Iracema comentou, eu soube que você vai me pedir um favor.
      아드리아누: 말 그대로 적었어요. 이것만을 위한 수첩을 만들어 표지에 "조심, 마을에는 귀가 있다"고 쓸게요. 이라세마 어르신이 말한 미끼 얘기도 들었는데 부탁이 하나 있다고 하더군요.
@@ -254,13 +254,13 @@
 073. KAIO: É uma isca, professor. A gente solta uma informação que só existe no rádio e vê quem reage a ela. Se alguém aparecer onde a mensagem diz, é prova de que essa pessoa estava escutando.
      카이우: 미끼예요, 선생님. 무전에서만 존재하는 정보를 흘리고 누가 반응하는지 봐요. 메시지가 말한 곳에 누군가 나타나면 그 사람이 듣고 있었다는 증거예요.
 
-074. BIRA: Então a gente inventa um barco de remédio que chega amanhã bem cedo, e o horário e o lugar só vão aparecer no rádio, nunca na boca de ninguém da vila. Se a lancha azul aparecer, é porque ela vai cair na armadilha.
+074. BIRA: Então a gente inventa um barco de remédio que chega amanhã bem cedo, e o horário e o lugar só vão aparecer no rádio, nunca na boca de ninguém da vila. Se a lancha azul aparecer, é porque ela caiu na armadilha.
      비라: 그럼 내일 아주 일찍 도착하는 약 배를 만들어 내고, 시각과 장소는 무전에만 나오고 마을 누구의 입에도 오르지 않게 하는 거죠. 파란 쾌속정이 나타나면 함정에 빠진 거예요.
 
 075. KAIO: Isso mesmo. E precisa ser um lugar fácil de observar de longe, mas onde ninguém corra risco. Algum ponto da margem onde um barco poderia mesmo ancorar, mas onde não tem casa nem criança brincando.
-     카이우: 바로 그거야. 멀리서 관찰하기 쉽지만 아무도 위험하지 않은 곳이어야 해. 배가 실제로 정박할 수 있는 강가 어딘가인데 집도 없고 노는 아이도 없는 곳.
+     카이우: 바로 그거예요. 멀리서 관찰하기 쉽지만 아무도 위험하지 않은 곳이어야 해요. 배가 실제로 정박할 수 있는 강가 어딘가인데 집도 없고 노는 아이도 없는 곳이요.
 
-076. ADRIANO: Conheço um: a prainha da Pedra Preta, a uns quarenta minutos de canoa. Tem um bancão de areia, uma árvore grande e nenhuma casa. A gente usa pra pescar de noite e pra ver estrela.
+076. ADRIANO: Conheço um: a prainha da Pedra Preta, a uns quarenta minutos de canoa. Tem um banco de areia, uma árvore grande e nenhuma casa. A gente usa pra pescar de noite e pra ver estrela.
      아드리아누: 하나 알아요. 검은 바위 해변인데 카누로 사십 분쯤이에요. 큰 모래톱이 있고 큰 나무가 있고 집은 없어요. 밤낚시와 별 보기에 써요.
 
 077. KAIO: Perfeito. Então a mensagem é: "Barco da farmácia chega amanhã às cinco e meia na praia da pedra, carga de remédio." Falo "praia da pedra" e não "Pedra Preta", pra ficar um pouco mais genérico.
@@ -273,7 +273,7 @@
      비라: 저랑 그 강가를 눈 감고도 아는 사촌 치아구가 해요. 새벽에 카누로 나가 쓰러진 통나무 뒤에 숨어서 해가 뜰 때까지 조용히 있을 거예요.
 
 080. KAIO: Boa, mas eu preciso pedir um cuidado, Bira: ninguém chega perto, ninguém tira foto de perto, ninguém aceita carona se oferecerem. Se a lancha chegar, vocês só observam e voltam.
-     카이우: 좋아, 하지만 조심해야 해, 비라. 아무도 가까이 가지 않고, 가까이서 사진 찍지 않고, 태워 주겠다고 해도 타지 않아. 쾌속정이 오면 관찰만 하고 돌아와.
+     카이우: 좋아요, 하지만 조심해야 해요, 비라. 아무도 가까이 가지 않고, 가까이서 사진 찍지 않고, 태워 주겠다고 해도 타지 않아요. 쾌속정이 오면 관찰만 하고 돌아와요.
 
 081. BIRA: Pode deixar. A vovó já deixou claro: ninguém se arrisca por orgulho. Quem se arrisca por orgulho, ela diz, acaba virando história que os outros contam no fogo, e ela não quer isso.
      비라: 걱정 마세요. 할머니가 분명히 하셨어요. 자존심 때문에 위험을 감수하는 사람은 없다고요. 자존심 때문에 위험을 감수하면 남들이 모닥불가에서 이야기하는 사람이 된다고, 그건 원하지 않으신대요.
@@ -290,34 +290,34 @@
      카이우: 팀장님, 카이우입니다. 비상 무전기를 쓰고 있는데 배터리가 거의 다 돼서 짧게 말하겠습니다. 1단계가 끝났습니다. 마을 교사의 신뢰를 얻었고 공개 채널에 미끼를 만들었습니다.
 
 085. HELENA: Uma isca? Explica melhor, Kaio, que eu não gosto de operação com nome bonito e conteúdo vago. E antes de explicar, me diz se a dona Iracema sabe e aprovou, uai.
-     엘레나: 미끼? 더 설명해, 카이우, 이름만 예쁘고 내용이 모호한 작전은 안 좋아해. 설명하기 전에 이라세마 어르신이 아시고 승인하셨는지부터 말해, 우아이.
+     엘레나: 미끼? 더 설명해 봐요, 카이우, 이름만 예쁘고 내용이 모호한 작전은 안 좋아해요. 설명하기 전에 이라세마 어르신이 아시고 승인하셨는지부터 말해요, 우아이.
 
 086. KAIO: Sabe e aprovou, com uma condição: a vila inteira fica sabendo que é um engano. Ela não quer enganar o próprio povo, só o inimigo. Achei isso uma regra de ouro que a gente devia usar mais em Brasília.
      카이우: 아시고 승인하셨고 조건이 하나 있어요. 마을 전체가 그게 속임수라는 걸 알아야 한다는 거예요. 자기 사람들을 속이고 싶지 않고 적만 속이겠다는 거죠. 브라질리아에서도 더 써야 할 황금률이라고 생각했어요.
 
 087. TADEU: Eu gostei do professor Adriano e do seu rádio de caminhão, visse? Já peguei uma frequência aqui do outro lado, e a lancha azul tem um receptor barato, desses de comprar em loja de pesca.
-     타데우: 아드리아누 선생과 트럭 무전기가 마음에 들었어, 알지? 이쪽에서 주파수 하나 잡았고 파란 쾌속정에는 낚시 용품점에서 파는 싸구려 수신기가 있어.
+     타데우: 아드리아누 선생과 트럭 무전기가 마음에 들었어요, 알죠? 이쪽에서 주파수 하나 잡았고 파란 쾌속정에는 낚시 용품점에서 파는 싸구려 수신기가 있어요.
 
 088. KAIO: Então a gente tem uma boa chance de fisgar. Tadeu, você consegue gravar o que o canal da lancha disser amanhã às cinco e meia? Se eles falarem alguma coisa entre si, pode ser ouro.
-     카이우: 그럼 낚을 가능성이 높네. 타데우, 내일 다섯 시 반에 쾌속정 채널이 하는 말을 녹음할 수 있어? 서로 뭐라고 말하면 금이 될 수 있어.
+     카이우: 그럼 낚을 가능성이 높네요. 타데우, 내일 다섯 시 반에 쾌속정 채널이 하는 말을 녹음할 수 있어요? 서로 뭐라고 말하면 금이 될 수 있어요.
 
 089. TADEU: Eu fico acordado a noite toda, mermão. Só preciso de um café forte e de um pacote de biscoito. A Helena já prometeu me pagar uma tapioca se eu pegar a voz do cabeça deles.
-     타데우: 밤새 깨어 있을게, 친구. 진한 커피와 과자 한 봉지만 있으면 돼. 엘레나 팀장님이 그들 우두머리 목소리를 따면 타피오카를 사 주기로 약속했어.
+     타데우: 밤새 깨어 있을게요, 친구. 진한 커피와 과자 한 봉지만 있으면 돼요. 엘레나 팀장님이 그들 우두머리 목소리를 따면 타피오카를 사 주기로 약속했어요.
 
 090. HELENA: Prometi tapioca, não prometi nada de promoção. Kaio, eu aprovo a isca, desde que não haja risco pra comunidade e que o Bira e o primo fiquem longe de qualquer perigo. Se a lancha chegar armada, volta tudo.
-     엘레나: 타피오카를 약속했지 승진은 약속 안 했어. 카이우, 공동체에 위험이 없고 비라와 사촌이 어떤 위험에서도 멀리 있는 조건으로 미끼를 승인해. 쾌속정이 무장하고 오면 전부 취소야.
+     엘레나: 타피오카를 약속했지 승진은 약속 안 했어요. 카이우, 공동체에 위험이 없고 비라와 사촌이 어떤 위험에서도 멀리 있는 조건으로 미끼를 승인해요. 쾌속정이 무장하고 오면 전부 취소예요.
 
 091. KAIO: Entendido. E uma coisa a mais, chefe: o professor falou que o rádio da vila é escutado por qualquer um com um aparelho barato, o que explica o homem de quartel que alugou a lancha.
      카이우: 알겠습니다. 팀장님, 하나 더 있어요. 선생님 말로는 마을 무전기를 싸구려 기기만 있으면 누구나 들을 수 있는데, 그게 쾌속정을 빌린 군대 억양 남자를 설명해 줘요.
 
 092. HELENA: Faz sentido. Ele não precisava de espião dentro da vila, bastava um ouvido na água. Preste atenção: quando a isca funcionar, não comemore, não grite, não conte pra ninguém além de nós.
-     엘레나: 말이 돼. 그는 마을 안에 첩자가 필요 없었고 물 위에 귀 하나면 충분했던 거야. 주의해. 미끼가 통해도 기뻐하지 말고 소리 지르지 말고 우리 외에는 아무에게도 말하지 마.
+     엘레나: 말이 돼요. 그는 마을 안에 첩자가 필요 없었고 물 위에 귀 하나면 충분했던 거예요. 주의해요. 미끼가 통해도 기뻐하지 말고 소리 지르지 말고 우리 외에는 아무에게도 말하지 마요.
 
 093. KAIO: Combinado. E dorme bem, Tadeu, que amanhã o dia começa mais cedo do que o próprio galo. Eu desligo o rádio agora, pra poupar a bateria e pra não chamar a atenção de ninguém.
-     카이우: 알겠습니다. 타데우, 잘 자, 내일은 수탉보다 하루가 일찍 시작되니까. 배터리 아끼고 아무의 주의도 끌지 않으려고 무전기를 이제 끌게.
+     카이우: 알겠습니다. 타데우, 잘 자요, 내일은 수탉보다 일찍 하루가 시작되니까요. 배터리 아끼고 아무의 주의도 끌지 않으려고 무전기를 이제 끌게요.
 
 094. TADEU: Tô dormindo com um olho só, mermão. Se a lancha falar, eu escuto. Se ela cantar, eu gravo. Se ela rezar, eu mando uma vela pra igreja da dona Neide em seu nome.
-     타데우: 한쪽 눈만 감고 잘게, 친구. 쾌속정이 말하면 듣고 노래하면 녹음하고 기도하면 네 이름으로 네이지 부인 성당에 초를 보낼게.
+     타데우: 한쪽 눈만 감고 잘게요, 친구. 쾌속정이 말하면 듣고 노래하면 녹음하고 기도하면 당신 이름으로 네이지 부인 성당에 초를 보낼게요.
 
 
 ### 장면 8 — 모닥불가, 밤 (축구를 두고 맞붙는 카이우와 교사)
@@ -346,7 +346,7 @@
      아드리아누: 그냥 거기 있고 싶네요. 하지만 진지하게 말해 줘요. 어떻게 정부 요원이 되죠? 어릴 때 내 꿈은 골키퍼였는데 지금은 무전 교사예요.
 
 103. KAIO: Eu entrei por acaso, a convite de um homem mais velho que viu em mim alguma coisa. Eu queria ser jornalista esportivo e passei no concurso errado. Depois disso, a vida foi me convencendo de que o erro era o certo.
-     카이우: 우연히 들어갔어요. 어떤 나이 든 분이 제게서 뭔가를 보고 초대했죠. 저는 스포츠 기자가 되고 싶었는데 엉뚱한 공채에 붙었어요. 그 뒤로 삶이 잘못된 선택이 옳은 선택이었다고 설득했어요.
+     카이우: 우연히 들어갔어요. 어떤 나이 든 분이 제게서 뭔가를 보고 초대했죠. 저는 스포츠 기자가 되고 싶었는데 엉뚱한 공채에 붙었어요. 그 뒤로 삶이 그 잘못된 선택이 옳았다고 저를 설득했어요.
 
 104. ADRIANO: Então somos dois de carreira errada que deu certo. Faz um brinde: ao rádio de caminhão, ao Azulão sofredor e ao Fluvial que ainda vai te dar um susto antes do fim do ano!
      아드리아누: 그럼 우린 틀린 경력이 잘 풀린 두 사람이네요. 건배해요. 트럭 무전기에, 고통받는 아줄랑에, 올해가 끝나기 전에 당신을 놀라게 할 플루비아우에!
@@ -360,19 +360,19 @@
      비라: 형, 일어나요, 돌아왔어요! 저랑 치아구는 네 시 반부터 통나무 뒤에 숨어 있었고 모기에게 뜯기며 있었어요. 다섯 시 이십팔 분에 모터 소리가 들렸고 파란 쾌속정이 바위 해변에 도착했어요.
 
 107. KAIO: Cinco e vinte e oito, dois minutos antes do horário da isca! Eles caíram na armadilha, então, e chegaram adiantados pra tomar posição. Quantos homens estavam a bordo, e o que eles fizeram na praia?
-     카이우: 다섯 시 이십팔 분, 미끼 시각보다 이 분 일찍! 그럼 함정에 빠진 거고 자리를 잡으려 일찍 도착한 거네. 배에는 몇 명이었고 해변에서 뭘 했어?
+     카이우: 다섯 시 이십팔 분, 미끼 시각보다 2분 일찍! 그럼 함정에 빠진 거고 자리를 잡으려 일찍 도착한 거네요. 배에는 몇 명이었고 해변에서 뭘 했어요?
 
 108. BIRA: Três homens. Dois eram os mesmos pescadores sem isca, e o terceiro era mais alto, de bota preta, que ficou na proa com um binóculo grande, olhando o rio em direção à vila. Ninguém falava.
      비라: 세 명이에요. 둘은 같은 미끼 없는 어부들이었고 셋째는 더 키가 크고 검은 부츠를 신었는데 뱃머리에서 큰 쌍안경으로 마을 방향 강을 보고 있었어요. 아무도 말하지 않았어요.
 
 109. KAIO: Bota preta, binóculo grande, postura rígida. Caraca, isso é treino. Ele ficou parado quanto tempo, e o que fez quando percebeu que não tinha barco de remédio nenhum?
-     카이우: 검은 부츠, 큰 쌍안경, 경직된 자세. 와, 훈련받은 사람이야. 얼마나 서 있었고 약 배가 없다는 걸 알았을 때 뭘 했어?
+     카이우: 검은 부츠, 큰 쌍안경, 경직된 자세. 와, 훈련받은 사람이에요. 얼마나 서 있었고 약 배가 없다는 걸 알았을 때 뭘 했어요?
 
 110. BIRA: Uns quarenta minutos. Depois ele disse uma coisa pro outro, bem baixo, e o homem pegou um aparelho e falou rápido. Eu só entendi uma palavra: "major". Aí a lancha deu meia-volta e foi embora.
      비라: 사십 분쯤이요. 그다음 다른 사람에게 아주 낮게 뭐라고 말했고 그 사람이 기기를 들고 빠르게 말했어요. 한 단어만 알아들었어요. "소령". 그러고 나서 쾌속정이 돌아서 가 버렸어요.
 
 111. KAIO: "Major". Isso é um fio importantíssimo. O Tadeu deve ter gravado a conversa do rádio deles, e se a palavra "major" aparecer em áudio, a gente começa a ligar a lancha a alguém com patente.
-     카이우: "소령". 아주 중요한 실마리야. 타데우가 그들 무전 대화를 녹음했을 테고 "소령"이라는 단어가 음성에 나오면 쾌속정을 계급 있는 누군가와 연결하기 시작할 수 있어.
+     카이우: "소령". 아주 중요한 실마리예요. 타데우가 그들 무전 대화를 녹음했을 테고 "소령"이라는 단어가 음성에 나오면 쾌속정을 계급 있는 누군가와 연결하기 시작할 수 있어요.
 
 112. IRACEMA: Meu neto, você voltou inteiro, e eu agradeço ao rio. Kaio, a sua isca pescou o que você queria? Eu vi a lancha passar no começo da manhã, com pressa, pra longe da vila.
      이라세마: 내 손자, 멀쩡히 돌아왔구나, 강에 감사한다. 카이우, 당신의 미끼가 원하던 걸 낚았나요? 아침 일찍 쾌속정이 서두르며 마을에서 멀어지는 걸 봤어요.
@@ -405,25 +405,25 @@
 
 ### 장면 10 — 방문자의 집 앞, 아침 (타데우의 녹음과 다음 단계)
 121. TADEU: Kaio, bom dia, aqui é o Tadeu, e eu trago presente! Peguei a conversa da lancha azul, doze segundos de áudio, e tem uma frase boa: "O major quer saber se o termo já está assinado pela velha."
-     타데우: 카이우, 좋은 아침, 타데우야, 선물이 있어! 파란 쾌속정의 대화를 땄는데 십이 초짜리 음성이고 좋은 문장이 있어. "소령이 노파가 서류에 이미 서명했는지 알고 싶어 한다."
+     타데우: 카이우, 좋은 아침, 타데우예요, 선물이 있어요! 파란 쾌속정의 대화를 땄는데 십이 초짜리 음성이고 좋은 문장이 있어요. "소령이 노파가 서류에 이미 서명했는지 알고 싶어 한다."
 
 122. KAIO: "O termo", "a velha". Isso aponta pra um documento que a vila ainda não assinou, e a velha deve ser a dona Iracema. Mas qual major, e que termo é esse? Eu preciso descobrir antes de ele chegar.
-     카이우: "서류", "노파". 마을이 아직 서명하지 않은 문서를 가리키고 노파는 이라세마 어르신일 거야. 하지만 어느 소령이고 어떤 서류지? 그가 오기 전에 알아내야 해.
+     카이우: "서류", "노파". 마을이 아직 서명하지 않은 문서를 가리키고 노파는 이라세마 어르신일 거예요. 하지만 어느 소령이고 어떤 서류죠? 그가 오기 전에 알아내야 해요.
 
 123. HELENA: O major só pode ser o major Peixoto, ajudante de ordens do general Aragão. Eu o vi quatro dias atrás, no corredor do Ministério, carregando uma pasta preta com um selo dourado que me deu calafrio.
-     엘레나: 그 소령은 아라가웅 장군의 부관 페이슈투 소령일 수밖에 없어. 나흘 전 부처 복도에서 금색 직인이 찍힌 검은 서류철을 든 그를 봤는데 소름이 돋았어.
+     엘레나: 그 소령은 아라가웅 장군의 부관 페이슈투 소령일 수밖에 없어요. 나흘 전 부처 복도에서 금색 직인이 찍힌 검은 서류철을 든 그를 봤는데 소름이 돋았어요.
 
 124. KAIO: Então é provável que ele traga um papel pra vila assinar, e a vila já tem dois recados dele: o primeiro foi pedido de sigilo, o segundo é uma assinatura. Preciso de tempo pra preparar a dona Iracema.
      카이우: 그럼 그가 마을에 서명받을 서류를 가져올 가능성이 크고 마을은 이미 그의 메시지를 두 번 받았어요. 첫째는 비밀 유지 요청, 둘째는 서명이죠. 이라세마 어르신을 준비시킬 시간이 필요해요.
 
 125. HELENA: Você não vai ter muito. Tadeu me disse que o major deve chegar aí daqui a três dias, por volta do meio-dia, com dois soldados em roupa civil. Eu não gosto nada dessa roupa civil.
-     엘레나: 시간이 많지 않을 거야. 타데우 말로는 소령이 사흘 뒤 정오쯤 도착하고 사복 입은 군인 둘이 함께 와. 그 사복이 전혀 마음에 안 들어.
+     엘레나: 시간이 많지 않을 거예요. 타데우 말로는 소령이 사흘 뒤 정오쯤 도착하고 사복 입은 군인 둘이 함께 와요. 그 사복이 전혀 마음에 안 들어요.
 
 126. BIRA: Ele vem de roupa civil pra parecer visita, mas o rosto de quem manda ninguém consegue esconder. Se ele chegar sem aviso, a vovó vai querer receber com banco, água e silêncio, e deixar o homem esperando.
      비라: 방문객처럼 보이려고 사복으로 오지만 명령하는 사람의 얼굴은 아무도 숨기지 못해요. 예고 없이 오면 할머니는 의자와 물과 침묵으로 맞이하시고 그 사람을 기다리게 하실 거예요.
 
 127. KAIO: E isso é uma boa tática, mas a gente precisa de algo mais: saber se o papel dele é verdadeiro. Um documento que parece oficial pode ser uma armadilha, ou só um trapo com carimbo.
-     카이우: 그건 좋은 전술이지만 더 필요한 게 있어. 그 서류가 진짜인지 알아야 해. 공식 문서처럼 보여도 함정일 수 있고 도장 찍힌 걸레일 수도 있어.
+     카이우: 그건 좋은 전술이지만 더 필요한 게 있어요. 그 서류가 진짜인지 알아야 해요. 공식 문서처럼 보여도 함정일 수 있고 도장 찍힌 걸레일 수도 있어요.
 
 128. IRACEMA: Se o major trouxer papel, eu quero que o Kaio veja o papel antes de eu decidir. O homem de fora sabe ler as manhas dos homens de fora, e eu quero a sua leitura, não a sua assinatura.
      이라세마: 소령이 서류를 가져오면 내가 결정하기 전에 카이우가 그 서류를 보았으면 해요. 외부 사람은 외부 사람들의 수작을 읽을 줄 알고, 나는 당신의 서명이 아니라 당신의 해석을 원해요.
@@ -432,10 +432,10 @@
      카이우: 제 약속입니다. 정부의 눈이 아니라 마을의 눈으로 읽겠습니다. 비라가 문서를 신중하게 보도록 훈련하고 확인할 항목 목록을 준비하겠습니다.
 
 130. TADEU: E eu preparo uma página do que o general e o major costumam usar de papel e carimbo, pra gente comparar. Eu tenho uma pasta cheia de documentos reais. Assim vocês sabem como é o verdadeiro.
-     타데우: 나는 장군과 소령이 보통 쓰는 종이와 도장 서식 한 장을 준비해 비교하게 할게. 진짜 문서가 가득한 폴더가 있어. 그래야 너희가 진짜가 어떤 건지 알 테니까.
+     타데우: 저는 장군과 소령이 보통 쓰는 종이와 도장 서식 한 장을 준비해 비교하게 할게요. 진짜 문서가 가득한 폴더가 있어요. 그래야 여러분이 진짜가 어떤 건지 알 테니까요.
 
 131. HELENA: Combinado, e escuta, Kaio: de agora em diante, tudo o que você disser no canal aberto vai ser pensado duas vezes. O rio tem ouvidos, o rádio tem ouvidos, e o papel, às vezes, tem olhos também.
-     엘레나: 좋아. 그리고 들어, 카이우, 이제부터 공개 채널에서 말하는 건 전부 두 번 생각해. 강에도 귀가 있고 무전기에도 귀가 있고 종이에도 때로는 눈이 있으니까.
+     엘레나: 좋아요. 그리고 들어요, 카이우, 이제부터 공개 채널에서 말하는 건 전부 두 번 생각해요. 강에도 귀가 있고 무전기에도 귀가 있고 종이에도 때로는 눈이 있으니까요.
 
 132. KAIO: Entendido, chefe. Dona Iracema, bora tomar o café da manhã e pensar no que fazer quando o major chegar com o papel debaixo do braço. Eu aviso o professor pra combinar o toque do sino curto.
      카이우: 알겠습니다, 팀장님. 이라세마 어르신, 아침 식사부터 하시고 소령이 서류를 옆구리에 끼고 올 때 어떻게 할지 생각하죠. 선생님께 짧은 종소리 신호를 정해 두라고 알리겠습니다.

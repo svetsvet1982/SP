@@ -73,19 +73,19 @@
 ### 장면 2 — 하숙집 아침 식탁 (하이문다 부인의 수다와 축구 중계 논쟁)
 
 015. RAIMUNDA: Bom dia, meus filhos! Fiz cuscuz com ovo, tem tapioca recheada de queijo coalho e um café coado na hora. Sentem, que o dia lá fora vai ser comprido.
-     하이문다: 좋은 아침, 얘들아! 달걀 곁들인 쿠스쿠스 만들었고 코알류 치즈 넣은 타피오카랑 막 내린 커피도 있어. 앉아, 오늘 밖에서 하루가 길 거야.
+     하이문다: 좋은 아침이에요, 얘들아! 달걀 곁들인 쿠스쿠스 만들었고 코알류 치즈 넣은 타피오카랑 막 내린 커피도 있어요. 앉아요, 오늘 밖에서 하루가 길 거예요.
 
 016. KAIO: Dona Raimunda, a senhora vai me estragar. Lá em casa minha mãe pergunta todo dia se eu comi, e agora a senhora faz o mesmo. Eu virei criança de novo.
      카이우: 하이문다 부인, 저를 버릇없게 만드시겠어요. 집에선 어머니가 매일 먹었냐고 물으시는데 이제 부인도 똑같이 하시네요. 제가 다시 애가 됐어요.
 
 017. RAIMUNDA: Mãe é tudo igual, meu filho. A tua pergunta, se comeu, é amor em forma de pergunta. E come tudo, que homem magro não tem moral para falar de futebol.
-     하이문다: 엄마는 다 똑같단다. 먹었냐는 질문은 질문 모양을 한 사랑이야. 다 먹어, 마른 남자는 축구 얘기할 자격도 없어.
+     하이문다: 엄마는 다 똑같아요, 얘야. 먹었냐는 질문은 질문 모양을 한 사랑이에요. 다 먹어요, 마른 남자는 축구 얘기할 자격도 없어요.
 
 018. KAIO: Pô, falando em futebol, o jogo do Tijuca Atlético ontem foi um absurdo. O Azulão perdeu de um a zero com um gol aos quarenta e nove do segundo tempo, aquilo é maldade com torcedor.
      카이우: 아, 축구 얘기가 나왔으니 말인데 어제 치주카 아틀레치쿠 경기는 말도 안 됐어요. 아줄랑이 후반 49분 골로 1대 0으로 졌는데 팬한테 못할 짓이죠.
 
 019. RAIMUNDA: Eu ouvi no rádio da cozinha. O narrador gritava tanto que eu achei que o time tinha ganhado. Mas o time daqui não faz melhor, meu filho, o goleiro deles tem mão de manteiga.
-     하이문다: 부엌 라디오로 들었어. 해설자가 어찌나 소리를 지르는지 이긴 줄 알았지. 근데 여기 우리 팀도 나을 게 없어, 골키퍼가 손에 버터를 발랐거든.
+     하이문다: 부엌 라디오로 들었어요. 중계 아나운서가 어찌나 소리를 지르는지 이긴 줄 알았죠. 근데 여기 우리 팀도 나을 게 없어요, 골키퍼가 손에 버터를 발랐거든요.
 
 020. VERA: Eu não entendo nada de futebol, mas entendo de números. Time que perde todo jogo nos acréscimos tem um problema de condicionamento, não de azar.
      베라: 저는 축구는 하나도 모르지만 숫자는 알아요. 매번 추가 시간에 지는 팀은 불운이 아니라 체력 문제가 있는 거예요.
@@ -94,13 +94,13 @@
      카이우: 와, 통계 박사님이시네! 그런데 틀리셨어요, 아줄랑은 마음의 팀이고 마음은 엑셀 표를 따르지 않거든요. 아시겠죠?
 
 022. RAIMUNDA: Isso aí! Quando o time perde, o certo é pedir perdão ao santo e comer mais um pedaço de bolo. É o que eu faço desde mil novecentos e oitenta e poucos.
-     하이문다: 바로 그거야! 팀이 지면 성인께 용서를 빌고 케이크를 한 조각 더 먹는 게 맞아. 나는 1980년대 초부터 그렇게 했어.
+     하이문다: 바로 그거예요! 팀이 지면 성인께 용서를 빌고 케이크를 한 조각 더 먹는 게 맞아요. 나는 1980년대 초부터 그렇게 했어요.
 
-023. VERA: Dona Raimunda, a senhora lembra se o rapaz do banco, o doutor Cássio, passou aqui ontem à noite? Ele disse que ia deixar um recado com a senhora.
-     베라: 하이문다 부인, 은행 직원 카시우 박사님이 어젯밤 여기 들르셨는지 기억하세요? 부인께 전할 말을 남기겠다고 했거든요.
+023. VERA: Dona Raimunda, a senhora lembra se o rapaz do banco, o Cássio, passou aqui ontem à noite? Ele disse que ia deixar um recado com a senhora.
+     베라: 하이문다 부인, 은행 직원 카시우 씨가 어젯밤 여기 들르셨는지 기억하세요? 부인께 전할 말을 남기겠다고 했거든요.
 
 024. RAIMUNDA: Passou, sim. Chegou todo suado, parecia que tinha corrido a Ponta da Areia inteira. Deixou um envelope fechado e pediu para eu só entregar para a senhora, na mão.
-     하이문다: 들렀지, 그럼. 땀범벅으로 와서는 폰타 다 아레이아를 다 뛰어온 줄 알았어. 봉투를 닫아서 두고 갔고 꼭 선생님 손에 직접 전하라고 했어.
+     하이문다: 들렀죠, 그럼요. 땀범벅으로 와서는 폰타 다 아레이아를 다 뛰어온 줄 알았어요. 봉투를 닫아서 두고 갔고 꼭 박사님 손에 직접 전하라고 했어요.
 
 025. VERA: Obrigada. Posso abrir agora? Ele pode ter combinado um horário diferente do que estava no plano.
      베라: 고마워요. 지금 열어 봐도 될까요? 계획에 있던 것과 다른 시간으로 정했을지 몰라요.
@@ -117,10 +117,10 @@
 ### 장면 3 — 하숙집 옥상, 브라질리아와의 보안 화상 통화
 
 029. HELENA: Bom dia, Kaio. Bom dia, doutora Vera. Tadeu garante que esta linha está limpa, mas eu repito: nada de nome de gente ou de banco falado em voz alta, uai.
-     엘레나: 좋은 아침, 카이우. 좋은 아침, 베라 박사님. 타데우가 이 회선은 깨끗하다고 하지만 반복할게요, 사람이나 은행 이름은 소리 내어 말하지 마요, 알겠죠.
+     엘레나: 좋은 아침, 카이우. 좋은 아침, 베라 박사님. 타데우가 이 회선은 깨끗하다고 하지만 반복할게요, 사람이나 은행 이름은 소리 내어 말하지 마세요, 알겠죠?
 
 030. TADEU: Oxente, dona Helena, a linha tá limpíssima, visse? Passei a madrugada criptografando e até o meu café tá com senha. Pode confiar.
-     타데우: 세상에, 엘레나 님, 회선은 아주 깨끗해요, 아시겠죠? 새벽 내내 암호화했고 제 커피에도 비밀번호가 걸려 있어요. 믿으셔도 돼요.
+     타데우: 세상에, 엘레나 팀장님, 회선은 아주 깨끗해요, 아시겠죠? 새벽 내내 암호화했고 제 커피에도 비밀번호가 걸려 있어요. 믿으셔도 돼요.
 
 031. KAIO: Então vou direto ao ponto. O contato da agência bancária marcou um encontro às onze e quinze numa padaria perto da praça. Ele quer entregar o extrato original, mas pediu só um acompanhante.
      카이우: 그럼 바로 본론입니다. 은행 지점 쪽 접촉자가 11시 15분에 광장 근처 빵집에서 만나자고 했습니다. 원본 내역서를 넘기고 싶어 하는데 동행은 한 명만 원해요.
@@ -141,7 +141,7 @@
      카이우: 시장 골목은 좋네요, 분위기가 달아오르면 그리로 나가면 되겠어요. 내역서는 그다음에 어떻게 하죠? 주머니에 넣으면 간단한 몸수색 한 번에 끝장이에요.
 
 037. HELENA: Você não guarda. A Vera fotografa cada folha com o aparelho que o Tadeu preparou, a imagem sobe criptografada e o papel fica com ela dentro de um livro de receitas. Ninguém revista livro de receita.
-     엘레나: 보관하지 마요. 베라가 타데우가 준비한 기기로 한 장씩 찍고 이미지는 암호화돼 올라가고, 종이는 베라가 요리책 안에 넣어 둬요. 요리책은 아무도 안 뒤져요.
+     엘레나: 보관하지 마세요. 베라가 타데우가 준비한 기기로 한 장씩 찍고 이미지는 암호화돼 올라가고, 종이는 베라가 요리책 안에 넣어 둬요. 요리책은 아무도 안 뒤져요.
 
 038. VERA: Gostei da ideia. Dona Raimunda tem um livro de receita todo manchado de óleo na cozinha, e ela me empresta, tenho certeza.
      베라: 좋은 생각이에요. 하이문다 부인이 부엌에 기름 얼룩투성이 요리책이 있는데 빌려주실 거예요, 확실해요.
@@ -230,8 +230,8 @@
 065. VERA: Exatamente, e é aí que eu preciso ir hoje à tarde. Eu pedi para o Tadeu conseguir o livro de abastecimento do terminal, e se ele não tiver a linha da nota trinta e um, a operação inteira é de papel.
      베라: 정확해요, 그래서 오늘 오후에 거기 가야 해요. 타데우에게 터미널 주입 대장을 구해 달라고 했고, 31번 송장 줄이 없다면 거래 전체가 종이뿐이에요.
 
-066. KAIO: Vera, olha aqui, a última folha. A nota quarenta e sete tem o número do pagamento, mas o campo do assinante está em branco no extrato do Cássio. Todas as outras onze têm assinatura de autorização.
-     카이우: 베라, 여기 마지막 장을 보세요. 47번 송장에는 지급 번호가 있는데 카시우의 내역서에서 서명자 칸이 비어 있어요. 나머지 열한 장은 전부 승인 서명이 있고요.
+066. KAIO: Doutora, olha aqui, a última folha. A nota quarenta e sete tem o número do pagamento, mas o campo do assinante está em branco no extrato do Cássio. Todas as outras onze têm assinatura de autorização.
+     카이우: 박사님, 여기 마지막 장을 보세요. 47번 송장에는 지급 번호가 있는데 카시우의 내역서에서 서명자 칸이 비어 있어요. 나머지 열한 장은 전부 승인 서명이 있고요.
 
 067. VERA: Em branco. Eu vou botar uma estrela do lado. Se alguém tirou a assinatura dessa nota, é porque ela era mais importante do que as outras onze juntas.
      베라: 비어 있네요. 옆에 별표를 하겠어요. 누가 이 송장의 서명을 뺐다면 나머지 열한 장을 합친 것보다 중요하기 때문일 거예요.
@@ -248,13 +248,13 @@
 ### 장면 6 — 하숙집 부엌 (사진 촬영과 요리책 은닉)
 
 071. RAIMUNDA: Meu Deus do céu, que cara é essa, Vera? Parece que viu assombração. Tem pudim na geladeira, se quiser, que cura qualquer susto.
-     하이문다: 세상에, 베라, 그 얼굴이 뭐야? 귀신이라도 본 것 같아. 냉장고에 푸딩 있어, 어떤 놀람이든 낫게 해 줘.
+     하이문다: 세상에, 베라, 그 얼굴이 뭐예요? 귀신이라도 본 것 같아요. 냉장고에 푸딩 있어요, 원하면 드세요. 어떤 놀람이든 낫게 해 줘요.
 
 072. VERA: Obrigada, dona Raimunda. Eu queria pedir um favor esquisito: a senhora me empresta aquele caderno de receitas, o grande, de capa oleosa?
      베라: 고마워요, 하이문다 부인. 이상한 부탁이 하나 있는데, 그 기름진 표지의 큰 요리 공책을 빌려주시겠어요?
 
 073. RAIMUNDA: O caderno da minha avó? Pode levar, minha filha, mas se perder a receita do bolo de macaxeira eu te cobro em pudim pelo resto da vida.
-     하이문다: 우리 할머니 공책? 가져가도 돼, 얘야, 대신 마카셰이라 케이크 레시피를 잃어버리면 평생 푸딩으로 갚게 할 거야.
+     하이문다: 우리 할머니 공책? 가져가도 돼요, 얘야. 대신 마카셰이라 케이크 레시피를 잃어버리면 평생 푸딩으로 갚게 할 거예요.
 
 074. KAIO: Vou fiscalizar pessoalmente. Doutora, agora a gente bota a mão na massa: eu seguro a luz e a senhora fotografa cada folha, ordem certa, sem pular nenhuma.
      카이우: 제가 직접 감독할게요. 박사님, 이제 팔 걷고 시작하죠. 제가 불을 잡을 테니 박사님이 한 장씩 순서대로 하나도 빼지 말고 찍어요.
@@ -278,10 +278,10 @@
      타데우: 이미 하고 있어요. 40분쯤 걸려요, 상업등기소 서버가 목발 짚은 달팽이보다 느려요. 끝나면 알릴게요, 괜찮죠?
 
 081. RAIMUNDA: Vocês falam de nota e de talão como quem fala de santo, e eu só sei de caderneta de fiado. Meu marido, que Deus o tenha, dizia que quem anota demais tem medo de esquecer o que fez.
-     하이문다: 너희는 성인 얘기하듯 송장과 영수증철 얘기를 하는데 나는 외상 장부밖에 몰라. 우리 남편, 하느님이 거두어 주셨지만, 너무 많이 적는 사람은 자기가 한 일을 잊을까 두렵다고 했어.
+     하이문다: 여러분은 성인 얘기하듯 송장과 영수증철 얘기를 하는데 나는 외상 장부밖에 몰라요. 우리 남편, 하느님이 거두어 주셨지만, 너무 많이 적는 사람은 자기가 한 일을 잊을까 두렵다고 했어요.
 
 082. VERA: Seu marido era um homem sábio, dona Raimunda. Só que no meu ofício a gente anota justamente porque os outros esqueceram de propósito. Papel é a memória de quem não pode confiar na palavra.
-     베라: 부인의 남편은 현명한 분이셨네요, 하이문다 부인. 다만 제 일에서는 남들이 일부러 잊었기 때문에 적어요. 종이는 말을 믿을 수 없는 사람의 기억이에요.
+     베라: 남편분은 현명한 분이셨네요, 하이문다 부인. 다만 제 일에서는 남들이 일부러 잊었기 때문에 적어요. 종이는 말을 믿을 수 없는 사람의 기억이에요.
 
 083. KAIO: Essa frase é boa, doutora. Se a senhora me deixar, eu roubo e uso na próxima aula de treinamento da equipe, sem dar crédito nenhum.
      카이우: 그 문장 좋네요, 박사님. 허락하시면 훔쳐서 다음 팀 교육 시간에 출처 없이 쓸게요.
@@ -293,7 +293,7 @@
      베라: 고마워요, 타데우. 그동안 저와 카이우는 터미널에 가서 급유 장부를 확인할게요. 하이문다 부인, 누가 우리를 찾으면 관광 갔다고 해 주세요.
 
 086. RAIMUNDA: Turismo, é? Eu invento história melhor que novela das nove. Vão com Deus, e voltem para o almoço, que eu fiz peixe com pirão.
-     하이문다: 관광이라고? 나는 저녁 9시 드라마보다 이야기를 더 잘 지어내. 하느님과 함께 가고 점심엔 돌아와, 생선이랑 피랑 만들었어.
+     하이문다: 관광이라고요? 나는 저녁 9시 드라마보다 이야기를 더 잘 지어내요. 하느님과 함께 가고 점심엔 돌아와요, 생선에 피랑(마니옥 가루 죽)을 곁들여 만들었어요.
 
 ### 장면 7 — 항구 터미널 사무소와 선착장 (실물 화물 대조)
 
@@ -304,7 +304,7 @@
      카이우: 보험사라고 한 건 아무도 보험사를 좋아하지 않지만 아무도 감히 거절하지 못하기 때문이에요. 오늘 우리 명함이죠.
 
 089. VERA: Entendi o espírito, Kaio, mas fala mais baixo. Olha, o livro é este. Semana do dia dez, abastecimento, embarcação, litros, assinatura do operador. Vou passar o dedo linha por linha.
-     베라: 취지는 알겠지만 더 작게 말해요, 카이우. 봐요, 장부는 이거예요. 10일 주간, 급유, 선박, 리터, 작업자 서명. 줄마다 손가락으로 짚어 볼게요.
+     베라: 취지는 알겠지만 목소리를 낮춰요, 카이우. 봐요, 장부는 이거예요. 10일 주간, 급유, 선박, 리터, 작업자 서명. 줄마다 손가락으로 짚어 볼게요.
 
 090. KAIO: Doutora, e se o abastecimento tiver acontecido fora do livro? Em porto pequeno, às vezes o combustível entra à noite e ninguém anota.
      카이우: 박사님, 급유가 장부 밖에서 이뤄졌다면요? 작은 항구에선 연료가 밤에 들어가도 아무도 기록하지 않을 때가 있어요.
@@ -325,13 +325,13 @@
      베라: 여기 정박 기록이에요. 에스트렐라 보레알은 4번 부두에 열 시간만 있었고 급유는 안 했어요. 빈 배로 들어와 빈 배로 나갔고 선장은 처음 보는 필체로 서명했어요.
 
 096. KAIO: Quer dizer, o navio estava aqui, mas o combustível, não. Então o combustível da nota existiu no papel e foi para a conta de alguém. Pra mim, isso já é suficiente para a doutora Marlene abrir uma investigação formal.
-     카이우: 그러니까 배는 여기 있었지만 연료는 아니었다는 거죠. 송장의 연료는 종이 위에만 존재했고 누군가의 계좌로 갔어요. 제겐 마를레니 검사가 정식 수사를 열기에 충분해요.
+     카이우: 그러니까 배는 여기 있었지만 연료는 아니었다는 거죠. 송장의 연료는 종이 위에만 존재했고 누군가의 계좌로 갔어요. 제 생각엔 이 정도면 마를레니 검사님이 정식 수사를 열기에 충분해요.
 
-097. VERA: Concordo, só que a procuradora vai querer a prova inteira. Eu quero também o plano de viagem do navio, porque, se ele saiu daqui sem carga, para onde foi, e com quem?
-     베라: 동의해요, 다만 검사는 증거 전체를 원할 거예요. 저는 선박 항해 계획도 원해요. 빈 몸으로 여기서 나갔다면 어디로 누구와 갔을까요?
+097. VERA: Concordo, só que a promotora vai querer a prova inteira. Eu quero também o plano de viagem do navio, porque, se ele saiu daqui sem carga, para onde foi, e com quem?
+     베라: 동의해요, 다만 검사님은 증거 전체를 원할 거예요. 저는 선박 항해 계획도 원해요. 화물 없이 여기서 나갔다면 어디로 누구와 갔을까요?
 
 098. TADEU: Kaio, tô ouvindo a conversa pelo seu fone, e eu já descobri. O plano de viagem do Estrela Boreal foi alterado ontem à noite: destino que era Belém agora é Manaus, saída hoje às dezoito horas.
-     타데우: 카이우, 이어폰으로 대화 듣고 있었는데 알아냈어요. 에스트렐라 보레알의 항해 계획이 어젯밤에 바뀌었어요. 목적지가 벨렘이었는데 이제 마나우스, 출발은 오늘 18시예요.
+     타데우: 카이우, 이어폰으로 대화 듣고 있었는데 알아냈어요. 에스트렐라 보레알의 항해 계획이 어젯밤에 바뀌었어요. 목적지가 벨렝이었는데 이제 마나우스, 출발은 오늘 18시예요.
 
 099. KAIO: Manaus, hoje às dezoito. Doutora, isso quer dizer que alguém ficou sabendo que a gente chegou perto e está tirando o navio daqui.
      카이우: 오늘 18시 마나우스라니. 박사님, 우리가 가까이 온 걸 누군가 알고 배를 여기서 빼낸다는 뜻이에요.
@@ -345,25 +345,25 @@
      네이지 부인: 여보세요, 아들! 먹었니? 세 번이나 전화했는데 안 받더라. 가슴이 철렁했어, 네가 길에 쓰러져 있고 밥도 배터리도 없는 줄 알았지.
 
 102. KAIO: Oi, mãe. Calma, eu estou vivo, comi cuscuz de manhã e agora vou almoçar peixe. O sinal aqui é ruim, só isso. Como estão as coisas aí no Rio?
-     카이우: 안녕, 엄마. 진정해, 나 살아 있어, 아침엔 쿠스쿠스 먹었고 지금 생선 먹으러 가. 여긴 신호가 안 좋을 뿐이야. 리우는 어때?
+     카이우: 엄마, 진정하세요, 저 살아 있어요. 아침엔 쿠스쿠스 먹었고 지금 생선 먹으러 가요. 여긴 신호가 안 좋을 뿐이에요. 리우는 어때요?
 
 103. DONA NEIDE: Ah, aqui está uma loucura! A tua tia Dalva brigou com a vizinha por causa de uma vaga de garagem, e domingo na missa o padre fez uma homilia sobre paciência, olhando para as duas. Eu quase morri de rir.
      네이지 부인: 아, 여긴 난리야! 달바 이모가 주차 자리 때문에 이웃이랑 싸웠는데 일요일 미사에서 신부님이 둘을 쳐다보며 인내에 대한 강론을 하셨어. 웃다가 죽을 뻔했어.
 
 104. KAIO: Ai, mãe, que cena. E o Tijuca Atlético? Eu vi o jogo de ontem numa televisão de bar aqui, e se a senhora quiser chorar de raiva, eu entendo.
-     카이우: 아, 엄마, 대단한 장면이네. 그리고 치주카 아틀레치쿠는? 어제 경기를 여기 술집 TV로 봤는데 엄마가 화나서 울고 싶다면 이해해.
+     카이우: 아, 엄마, 대단한 장면이네요. 그리고 치주카 아틀레치쿠는요? 어제 경기를 여기 술집 TV로 봤는데 엄마가 화나서 울고 싶으시다면 이해해요.
 
 105. DONA NEIDE: Nem me fala! Gol aos quarenta e nove do segundo tempo, parece que eles fazem de propósito. Eu acendi uma vela para são Judas Tadeu, porque ele cuida de causa perdida, e causa perdida é o nosso time.
      네이지 부인: 말도 마! 후반 49분 골이라니, 일부러 그러는 것 같아. 상 주다스 타데우께 초를 켰어, 그분이 절망적인 일을 돌보시는데 우리 팀이 딱 절망적인 사건이거든.
 
 106. KAIO: Mãe, a senhora e a vela fazem o time ser mais forte do que o time merece. Escuta, eu vou ficar uns dias sem ligar muito, o trabalho aqui está apertado. Não fica preocupada, tá?
-     카이우: 엄마, 엄마랑 초가 팀을 팀이 받을 자격보다 강하게 만들어. 있잖아, 며칠은 전화를 자주 못 할 거야, 여기 일이 빡빡해. 걱정하지 마, 알았지?
+     카이우: 엄마, 엄마랑 초가 팀을 팀이 받을 자격보다 더 강하게 만드네요. 있잖아요, 며칠은 전화를 자주 못 할 거예요, 여기 일이 빡빡해요. 걱정하지 마세요, 아셨죠?
 
 107. DONA NEIDE: Preocupada eu já estou, meu filho. Mãe nasce preocupada. Mas você é um bom menino, e quem trabalha com os papéis do governo tem que ter paciência. Come direito e agasalha o peito.
      네이지 부인: 걱정은 이미 하고 있어, 아들. 엄마는 걱정하며 태어나. 하지만 넌 착한 아이고 정부 서류를 다루는 사람은 인내심이 있어야 해. 잘 먹고 가슴 따뜻하게 해.
 
 108. KAIO: Agasalhar o peito aqui no Maranhão, com trinta e cinco graus? Mãe, eu te amo, mas até a senhora tem que concordar que isso é piada.
-     카이우: 여기 마라냥에서 35도에 가슴을 따뜻하게요? 엄마, 사랑하지만 엄마도 이건 농담이라는 걸 인정해야 해.
+     카이우: 여기 마라냥에서 35도에 가슴을 따뜻하게요? 엄마, 사랑하지만 엄마도 이건 농담이라는 걸 인정하셔야 해요.
 
 109. DONA NEIDE: Piada nenhuma, a umidade pega no peito de quem menos espera. Beijo, meu filho, e me liga hoje à noite, nem que seja para dizer só boa noite.
      네이지 부인: 농담 아니야, 습기는 가장 예상 못 한 사람 가슴에 들어와. 뽀뽀, 아들, 오늘 밤에 전화해, 잘 자라는 말만이라도.
@@ -377,10 +377,10 @@
      베라: 다른 법인이라고요? 47번은 다른 송장과 같은 회사에서 나온 게 아니고 누가 출처를 숨기려고 순서 한가운데 끼워 넣었다는 뜻이에요.
 
 112. TADEU: Isso mesmo, e aí vem a parte interessante: o nome da outra empresa não está na junta comercial do Maranhão. Está num cartório do Rio de Janeiro, numa folha que alguém pediu para arquivar sem escritura.
-     타데우: 바로 그거예요. 재미있는 건 그 다른 회사 이름이 마라냥 상업등기소에 없다는 거예요. 리우 데 자네이루의 한 공증소에 누가 증서 없이 보관해 달라고 한 서류로 있어요.
+     타데우: 바로 그거예요. 재미있는 건 그 다른 회사 이름이 마라냥 상업등기소에 없다는 거예요. 리우데자네이루의 한 공증소에 누가 증서 없이 보관해 달라고 한 서류로 있어요.
 
 113. KAIO: Rio? Pô, mermão, a minha cidade? Então a assinatura que falta está do outro lado do país, no mesmo lugar em que a minha mãe acende vela para são Judas Tadeu.
-     카이우: 리우요? 와, 내 도시라고? 그럼 빠진 서명은 나라 반대편, 우리 엄마가 상 주다스 타데우께 초를 켜는 바로 그곳에 있네.
+     카이우: 리우요? 와, 제 도시라니요? 그럼 빠진 서명은 나라 반대편, 우리 엄마가 상 주다스 타데우께 초를 켜는 바로 그곳에 있네요.
 
 114. HELENA: Kaio, eu estava ouvindo. Voltem para Brasília antes do Estrela Boreal sair, e o Tadeu monta o plano de intercepção em Manaus. Vocês estão com a corda no pescoço, mas, trem bão, também estão perto do fim.
      엘레나: 카이우, 듣고 있었어요. 에스트렐라 보레알이 떠나기 전에 브라질리아로 돌아오고 타데우가 마나우스 차단 계획을 짜요. 궁지에 몰렸지만, 좋은 점은 끝도 가깝다는 거예요.
@@ -404,13 +404,13 @@
      엘레나: 그럼 적은 돈과 인내와 은행 사람들에 대한 접근이 있군요. 베라, 솔직히 답해 줘요, 안셀무가 눈치채지 못하게 카시우를 보호할 방법을 찾을 수 있을까요?
 
 121. VERA: Posso tentar. Vou pedir a ele que tire uns dias de férias e vá para a casa da irmã, no interior, e eu mesma levo a papelada dele para um cofre de aluguel. Ninguém liga férias a delação.
-     베라: 해 볼 수 있어요. 며칠 휴가를 내서 시골 누이 집에 가라고 하고 서류는 제가 직접 대여 금고에 넣을게요. 휴가를 밀고와 연결 짓는 사람은 없어요.
+     베라: 해 볼 수 있어요. 며칠 휴가를 내서 시골에 있는 누나 집에 가라고 하고 서류는 제가 직접 대여 금고에 넣을게요. 휴가를 밀고와 연결 짓는 사람은 없어요.
 
 122. KAIO: Boa, doutora. Quando eu estava no começo da carreira, o Orestes me falou que a melhor proteção é a rotina: a vida do informante tem que parecer tão chata quanto antes.
      카이우: 좋아요, 박사님. 제가 신입이었을 때 오레스치스 선배가 최고의 보호는 일상이라고 하셨어요. 정보원의 삶은 전과 똑같이 지루해 보여야 한다고요.
 
 123. RAIMUNDA: Já vão embora, meus filhos? Levem pelo menos uma marmita, nem que seja só o peixe com pirão. A viagem é longa e ninguém merece trabalhar com fome.
-     하이문다: 벌써 가니, 얘들아? 하다못해 생선이랑 피랑 도시락이라도 가져가. 여행은 길고 배고프게 일할 자격은 아무도 없어.
+     하이문다: 벌써 가요, 얘들아? 하다못해 생선에 피랑(마니옥 가루 죽) 곁들인 도시락이라도 가져가요. 여행은 길고 배고프게 일할 자격은 아무도 없어요.
 
 ### 장면 10 — 하숙집 앞 저녁 (카이우의 독백과 엘레나의 마무리 통화)
 
@@ -418,7 +418,7 @@
      카이우: 하이문다 부인, 부인이 저희 한 주를 살리셨어요. 이게 끝나면 일 얘기 없이 마카셰이라 케이크만 먹으러 다시 오겠다고 맹세해요.
 
 125. RAIMUNDA: Eu guardo um pedaço, meu filho. E leva também o terço que eu pus na marmita, não custa nada e protege. Se Deus quiser, vocês voltam inteiros.
-     하이문다: 한 조각 남겨 둘게. 도시락에 넣어 둔 묵주도 가져가, 돈 안 들고 지켜 줘. 하느님이 원하시면 모두 멀쩡히 돌아올 거야.
+     하이문다: 한 조각 남겨 둘게요. 도시락에 넣어 둔 묵주도 가져가요, 돈 안 들고 지켜 줘요. 하느님이 원하시면 모두 멀쩡히 돌아올 거예요.
 
 126. KAIO: Eu respeito muito, dona Raimunda, e vou levar com carinho. Minha mãe diria que a senhora e ela seriam grandes amigas, as duas mandam a gente comer e rezar na mesma frase.
      카이우: 정말 존경해요, 하이문다 부인, 소중히 가져갈게요. 어머니는 부인과 대단한 친구가 될 거라고 하실 거예요, 두 분 다 같은 문장에서 먹고 기도하라고 하시거든요.
@@ -432,11 +432,11 @@
 129. HELENA: Então anota o que você aprendeu: o dinheiro mente no papel, e a verdade fica no cais, no tanque e no contador da bomba. Esse é o jeito do Siga o dinheiro, e ele não perdoa quem pula etapa.
      엘레나: 그럼 배운 걸 적어 둬요. 돈은 서류에서 거짓말하고 진실은 부두와 탱크와 펌프 계량기에 남아요. 이게 돈을 따라라의 방식이고 단계를 건너뛰는 사람은 용서하지 않아요.
 
-130. VERA: Doutora Helena, se me permite, eu quero fechar a conta nessa semana. A nota quarenta e sete é a última peça, e eu tenho a sensação, difícil de explicar, de que ela vai nos assustar.
-     베라: 엘레나 박사님, 허락하시면 이번 주에 계산을 마무리하고 싶어요. 47번 송장이 마지막 조각이고 설명하기 어렵지만 그것이 우리를 놀라게 할 거란 느낌이 들어요.
+130. VERA: Helena, se me permite, eu quero fechar a conta nessa semana. A nota quarenta e sete é a última peça, e eu tenho a sensação, difícil de explicar, de que ela vai nos assustar.
+     베라: 엘레나, 허락하시면 이번 주에 계산을 마무리하고 싶어요. 47번 송장이 마지막 조각이고 설명하기 어렵지만 그것이 우리를 놀라게 할 거란 느낌이 들어요.
 
 131. HELENA: Eu também tenho essa sensação, Vera, e olha que eu sou mineira, a gente desconfia até de pão de queijo quente demais. Embarquem, e amanhã às oito eu quero o plano de Manaus na minha mesa.
-     엘레나: 저도 그런 느낌이 들어요, 베라, 게다가 저는 미나스 사람이라 너무 뜨거운 빵 지 케이주도 의심해요. 출발하고 내일 8시에 마나우스 계획서를 제 책상에 올려요.
+     엘레나: 저도 그런 느낌이 들어요, 베라, 게다가 저는 미나스 사람이라 너무 뜨거운 치즈빵도 의심해요. 출발하고 내일 8시에 마나우스 계획서를 제 책상에 올려 주세요.
 
 132. KAIO: Tá certo, chefe. Rio, Manaus e uma assinatura que sumiu do papel. Eu tenho a impressão de que a gente está prestes a ver o rosto de quem escreveu a primeira linha dessa história.
      카이우: 알겠습니다, 팀장님. 리우, 마나우스 그리고 서류에서 사라진 서명 하나. 이 이야기의 첫 줄을 쓴 사람의 얼굴을 곧 보게 될 것 같은 느낌이에요.

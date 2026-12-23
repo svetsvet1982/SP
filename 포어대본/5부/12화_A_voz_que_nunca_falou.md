@@ -8,16 +8,16 @@
 
 ## 핵심 표현
 - **tomar pé da situação** — 상황을 파악하다
-- **cortar o mal pela raiz** — 화근을 뿌리부터 자르다 — 화근을 뿌리부터 자르다
+- **cortar o mal pela raiz** — 화근을 뿌리부터 자르다
 - **pôr lenha na fogueira** — 불난 집에 부채질하다
 - **no olho do furacão** — 사태의 한복판에서
 - **matar a cobra e mostrar o pau** — 말만 하지 않고 증거를 대다
 - **dar as caras** — 모습을 드러내다
-- **meter os pés pelas mãos** — 일을 서두르다 망치다
+- **meter os pés pelas mãos** — 서두르다 일을 망치다
 - **bater o martelo** — 최종 결정하다
 - **sair pela culatra** — 역효과가 나다
 - **pegar no flagra** — 현장에서 딱 잡다
-- **deixar na dúvida** — 의심이 들게 하다, 확신을 흔들다(ficar na dúvida: 망설이다) — 확신하지 못하고 망설이다
+- **deixar na dúvida** — 의심이 들게 하다, 확신을 흔들다(ficar na dúvida: 망설이다)
 - **colocar um ponto final** — 마침표를 찍다, 끝내다
 - **quem vê cara não vê coração** — 겉모습으로는 속마음을 알 수 없다
 - **cadeia de custódia** — 증거보관 연속성(증거가 훼손되지 않았음을 입증하는 기록 체계)
@@ -33,7 +33,7 @@
      타데우: 파일을 동결합니다, 팀장님. 숫자로 된 지문 같은 해시를 만들어서 날짜, 시간, 내려받은 사람 이름과 함께 목록에 보관합니다. 그 뒤로는 사본으로만 작업하고 원본은 절대 안 건드립니다.
 
 003. HELENA: Muito bem. Isso se chama cadeia de custódia, Kaio, e quem esquece dela perde o caso no tribunal. Se alguém disser que a gente mexeu no arquivo, o hash prova que não, e o registro mostra por quais mãos ele passou.
-     엘레나: 좋아요. 이걸 증거보관 연속성이라고 해요, 카이우. 이걸 잊은 사람은 법정에서 사건을 잃습니다. 누가 우리가 파일을 건드렸다고 하면 해시가 아니라는 걸 증명하고, 기록은 어떤 손을 거쳤는지 보여 줘요.
+     엘레나: 좋아요. 이걸 증거보관 연속성이라고 해요, 카이우. 이걸 잊은 사람은 법정에서 사건을 잃습니다. 누가 우리가 파일을 건드렸다고 하면 해시가 그렇지 않았음을 증명하고, 기록은 어떤 손을 거쳤는지 보여 줘요.
 
 004. KAIO: Entendi, e eu baixei a primeira cópia do grupo da igreja às vinte e duas horas e dois minutos, com o celular de serviço, sem abrir. Mandei o arquivo para o Tadeu pelo canal criptografado, e ele confirmou o recebimento.
      카이우: 알겠습니다. 저는 22시 02분에 업무용 휴대폰으로 교회 단체방에서 첫 사본을 열지 않고 내려받았고, 암호화 채널로 타데우에게 보냈으며 그가 수신을 확인했습니다.
@@ -65,14 +65,14 @@
 013. HELENA: Concordo, e por isso a ordem é esta: primeiro a PF, com a cadeia de custódia completa. O tribunal só recebe depois de o perito dar um parecer preliminar. Se a gente meter os pés pelas mãos, a prova inteira cai.
      엘레나: 동의하고, 그래서 순서는 이렇습니다. 먼저 완전한 증거보관 기록이 붙은 연방경찰. 재판소는 감정관의 예비 소견 뒤에 받습니다. 우리가 서두르다 망치면 증거 전체가 무너져요.
 
-014. KAIO: Perfeito, dona Helena. Eu vou à campanha agora, para falar com a Rosana e pegar as gravações verdadeiras. O Tadeu fica aqui com o espectrograma, e a gente se fala à meia-noite.
-     카이우: 좋습니다, 엘레나 팀장님. 지금 캠프로 가서 호자나와 이야기하고 진짜 녹음을 받아 오겠습니다. 타데우는 여기서 스펙트로그램을 다루고, 자정에 다시 얘기합시다.
+014. KAIO: Perfeito, doutora Helena. Eu vou à campanha agora, para falar com a Rosana e pegar as gravações verdadeiras. O Tadeu fica aqui com o espectrograma, e a gente se fala à meia-noite.
+     카이우: 좋습니다, 엘레나 박사님. 지금 캠프로 가서 호자나와 이야기하고 진짜 녹음을 받아 오겠습니다. 타데우는 여기서 스펙트로그램을 다루고, 자정에 다시 얘기합시다.
 
 015. HELENA: Fechado. E lembrem do que eu sempre digo: não interessa quem tem a prova mais bonita, e sim a mais limpa. Boa sorte, e que ninguém esqueça de comer.
      엘레나: 좋아요. 그리고 늘 하는 말을 기억해요. 가장 멋진 증거가 아니라 가장 깨끗한 증거가 중요하다고. 행운을 빌고, 아무도 먹는 걸 잊지 마세요.
 
 016. TADEU: Oxente, chefe, a gente come, mas é pão com mortadela, que é o jantar oficial de quem trabalha em operação. Eu rezo para o espectrograma ser mais saboroso do que a mortadela.
-     타데우: 어머, 팀장님, 먹죠, 근데 작전하는 사람의 공식 저녁인 모르타델라 빵이에요. 스펙트로그램이 모르타델라보다는 맛있기를 기도합니다.
+     타데우: 어이쿠, 팀장님, 먹죠, 근데 작전 중인 사람의 공식 저녁인 모르타델라 빵이에요. 스펙트로그램이 모르타델라보다는 맛있기를 기도합니다.
 
 ### 장면 2 — 상파울루, 에이토르 캠프 사무실, 일요일 밤 23시 (캠프 위기실에서 에이토르, 호자나, 카이우가 대응 방식을 놓고 충돌한다)
 017. ROSANA: Eu quero soltar a nota de desmentido agora, Kaio. A imprensa já está ligando, os grupos estão pegando fogo, e cada minuto de silêncio parece confissão. Se a gente esperar a manhã, o estrago já fez a volta no país.
@@ -94,7 +94,7 @@
      카이우: 그럼 다른 방식으로 화근을 뿌리부터 잘라 내자. 성명은 이렇게 해. "이것은 후보의 목소리가 아닙니다. 기술 증거를 모으고 있으며 오늘 경찰에 제출합니다." 형용사도 분노도 없이, 감정서를 보여 주겠다는 약속과 함께.
 
 023. HEITOR: Eu gosto dessa, Rosana. Curta, firme, sem gritar. E eu mesmo posso gravar um vídeo de trinta segundos olhando para a câmera, dizendo apenas que aquela voz não é a minha e que amanhã, com provas, eu falo de novo.
-     에이토르: 호자나, 그건 마음에 들어. 짧고 단호하고 소리치지 않고. 나도 카메라를 보며 30초짜리 영상을 찍을 수 있어요. 저 목소리는 내 것이 아니고 내일 증거와 함께 다시 말하겠다고만요.
+     에이토르: 호자나, 그건 마음에 들어. 짧고 단호하고 소리치지 않고. 나도 카메라를 보며 30초짜리 영상을 찍을 수 있어. 저 목소리는 내 것이 아니고 내일 증거와 함께 다시 말하겠다고만 하면 돼.
 
 024. ROSANA: Está bem, eu cedo, mas com uma condição: nenhum adjetivo contra o adversário, e nada de acusar ninguém antes de ter nome e prova. Um deslize e o jornal inverte a manchete, e a gente vira o vilão.
      호자나: 좋아, 양보할게. 하지만 조건이 있어. 상대에 대한 형용사는 없고, 이름과 증거 없이는 누구도 비난하지 않아. 한 번 실수하면 신문이 헤드라인을 뒤집고 우리가 악당이 돼.
@@ -106,7 +106,7 @@
      호자나: 캠프 서버에 전부 있어. 하지만 그 폴더는 네 명만 열 수 있고 그중 한 명이 아직 지목하고 싶지 않은 사람이야. 디스크에 복사해서 후보님 앞에서 직접 줄게.
 
 027. HEITOR: Rosana, se eu estou sendo vigiado por alguém de dentro, eu quero saber. A minha equipe é como uma família, e eu prefiro uma facada franca a um beijo falso. Pode falar o nome, eu aguento.
-     에이토르: 호자나, 내가 내부 누군가에게 감시받고 있다면 알고 싶어요. 우리 팀은 가족 같고 나는 가짜 입맞춤보다 솔직한 칼을 택해요. 이름을 말해요, 견딜 수 있어요.
+     에이토르: 호자나, 내가 내부 누군가에게 감시받고 있다면 알고 싶어. 우리 팀은 가족 같고 나는 가짜 입맞춤보다 솔직한 칼을 택해. 이름을 말해, 견딜 수 있어.
 
 028. ROSANA: Eu não tenho certeza de nada, candidato, e nome sem certeza é acusação. Dá-me até amanhã de tarde. Se a minha desconfiança for besteira, eu me desculpo diante de todos. Se não for, o senhor vai saber primeiro.
      호자나: 아무것도 확실하지 않아요, 후보님. 확실하지 않은 이름은 고발이에요. 내일 오후까지 주세요. 내 의심이 헛소리라면 모두 앞에서 사과하겠습니다. 아니라면 후보님이 제일 먼저 아시게 될 거예요.
@@ -173,7 +173,7 @@
 048. GONÇALO: Bom dia, senhores. Confirmo: o hash que recebi termina em "b4e9", e é o mesmo que consta na planilha de vocês. Isso me tranquiliza, porque a cadeia de custódia começa limpa. Agora vamos olhar o arquivo por dentro.
      곤살루: 안녕하세요, 여러분. 확인합니다. 제가 받은 해시도 "b4e9"로 끝나고 여러분 표와 같아요. 증거보관 연속성이 깨끗하게 시작되어 안심입니다. 이제 파일 안쪽을 보죠.
 
-049. KAIO: Doutor, o que a gente pode esperar dessa análise? Eu sou leigo, e quero entender o que o senhor procura para explicar depois à candidata e ao público de um jeito simples.
+049. KAIO: Doutor, o que a gente pode esperar dessa análise? Eu sou leigo, e quero entender o que o senhor procura para explicar depois ao candidato e ao público de um jeito simples.
      카이우: 박사님, 이 분석에서 무엇을 기대할 수 있나요? 저는 문외한이라, 나중에 후보 쪽과 대중에게 쉽게 설명할 수 있도록 무엇을 찾는지 이해하고 싶습니다.
 
 050. GONÇALO: Boa pergunta. Eu procuro três tipos de rastro. O primeiro, no metadado: data de criação, programa que gerou o arquivo, fuso horário. O segundo, no espectrograma, que é uma imagem do som. O terceiro, na própria voz: ritmo, respiração, ressonância.
@@ -185,8 +185,8 @@
 052. GONÇALO: Aqui, sim. O fuso é "mais uma hora" em relação ao tempo universal. Isso não é o fuso de Brasília, que é "menos três". Quem criou este arquivo estava em um lugar quatro horas à frente do Brasil, ou configurou o computador assim.
      곤살루: 여기 있군요. 시간대가 세계표준시보다 "플러스 1시간"입니다. 브라질리아의 "마이너스 3시간"이 아닙니다. 이 파일을 만든 사람은 브라질보다 네 시간 앞선 곳에 있었거나 컴퓨터를 그렇게 설정한 겁니다.
 
-053. KAIO: Quatro horas à frente do Brasil. Isso inclui Lisboa no inverno, Luanda, Lagos, e boa parte da África ocidental. Doutor, a gente ainda não pode afirmar o lugar, certo? Um fuso pode ser configurado por qualquer um.
-     카이우: 브라질보다 네 시간 앞. 겨울의 리스본, 루안다, 라고스, 서아프리카 상당 부분이 포함돼요. 박사님, 장소를 아직 단정할 수는 없겠죠? 시간대는 누구든 설정할 수 있으니까요.
+053. KAIO: Quatro horas à frente do Brasil. Isso inclui Lisboa no verão, Luanda, Lagos, e boa parte da África ocidental. Doutor, a gente ainda não pode afirmar o lugar, certo? Um fuso pode ser configurado por qualquer um.
+     카이우: 브라질보다 네 시간 앞. 여름의 리스본, 루안다, 라고스, 서아프리카 상당 부분이 포함돼요. 박사님, 장소를 아직 단정할 수는 없겠죠? 시간대는 누구든 설정할 수 있으니까요.
 
 054. GONÇALO: Exatamente, e é por isso que eu sou cauteloso. O fuso é um indício, não uma prova. Mas junto com o espectrograma, a história pode ficar mais robusta. Tadeu, projete o espectrograma na tela.
      곤살루: 맞습니다, 그래서 저는 조심스럽습니다. 시간대는 정황이지 증거가 아닙니다. 하지만 스펙트로그램과 합치면 이야기가 더 단단해질 수 있어요. 타데우 씨, 스펙트로그램을 화면에 띄우세요.
@@ -223,7 +223,7 @@
      카이우: 좋은 아침입니다, 목사님, 질다 부인. 노크 없이 들어와 죄송하지만 문이 열려 있었어요. 라디오에서 말씀하시려 한다고 들었는데, 가장 좋은 시간과 방식에 대해 다정하게 이야기하고 싶습니다.
 
 065. ELIAS: Que bom que você veio, filho. Eu passei a noite sem dormir lendo a mensagem do áudio falso. Eu sei que ela é falsa, porque eu conheço a voz do Heitor, que esteve na nossa igreja uma vez e se comportou com humildade.
-     엘리아스: 와 줘서 고맙네, 젊은이. 가짜 음성 메시지를 읽으며 잠 못 자고 밤을 보냈어요. 가짜인 걸 알아요, 에이토르의 목소리를 아는데, 한 번 우리 교회에 와서 겸손하게 처신했거든요.
+     엘리아스: 와 줘서 고마워요, 젊은이. 가짜 음성 메시지를 읽으며 잠 못 자고 밤을 보냈어요. 가짜인 걸 알아요, 에이토르의 목소리를 아는데, 한 번 우리 교회에 와서 겸손하게 처신했거든요.
 
 066. KAIO: Eu acredito no senhor, e acho bonito que queira falar. Mas há duas coisas a considerar. Primeiro: se o senhor falar sem prova técnica, o homem de terno cinza vai dizer que o pastor foi comprado pela campanha adversária.
      카이우: 믿습니다, 그리고 말씀하시려는 마음이 아름답다고 생각해요. 하지만 고려할 게 두 가지 있습니다. 첫째, 기술적 증거 없이 말씀하시면 회색 정장 남자는 목사님이 상대 캠프에 매수됐다고 말할 겁니다.
@@ -263,7 +263,7 @@
      타데우: 10분 쉬자고 제안해. 내 머리가 이미 스펙트로그램 소리를 내고 있어. "가족을 위해"를 한 번만 더 들으면 치즈빵 때문에도 울 것 같아.
 
 078. ROSANA: Eu topo, e eu pago, porque eu estou há dezoito horas sem comer algo que não seja café. Garçom, uma feijoada completa para mim e uma água sem gás para esses dois, que parecem cansados demais para pedir.
-     호자나: 찬성하고 내가 낼게. 18시간 동안 커피 말고는 못 먹었거든. 웨이터, 나는 전통 페이조아다 한 접시, 이 둘에게는 탄산 없는 물을. 너무 지쳐서 주문도 못 할 것 같아 보여.
+     호자나: 찬성하고 내가 낼게. 18시간 동안 커피 말고는 못 먹었거든. 웨이터, 나는 정식 페이조아다 한 접시, 이 둘에게는 탄산 없는 물을. 너무 지쳐서 주문도 못 할 것 같아 보여.
 
 079. KAIO: Feijoada na segunda? Eu sou carioca e te digo: feijoada de segunda é para quem desistiu da vida, ou para quem precisa de força para a semana. Eu quero a mesma coisa, mas sem a couve, porque eu detesto couve.
      카이우: 월요일에 페이조아다? 나는 리우 사람인데, 월요일 페이조아다는 인생을 포기한 사람이나 한 주를 버틸 힘이 필요한 사람을 위한 거야. 같은 걸 주문하는데 케일은 빼 줘, 케일을 싫어해서.
@@ -274,7 +274,7 @@
 081. ROSANA: Esse é um candidato que não passou pela minha campanha, senão eu cortava a promessa. Em política, promessa de preço de comida só funciona quando ela vem acompanhada de um prato na mão do eleitor, e ninguém cumpre isso.
      호자나: 우리 캠페인을 안 거친 후보네, 안 그랬으면 그 공약을 잘랐을 거야. 정치에서 음식 가격 공약은 유권자 손에 접시가 쥐어질 때만 통하는데 아무도 그걸 지키지 않아.
 
-082. KAIO: Eu conheço uma dessas. Em Tijuca, um vereador prometeu que ia consertar a praça em trinta dias. Passaram três anos, o buraco virou lago, e o povo plantou peixe, que ele depois inaugurou como "reserva ecológica".
+082. KAIO: Eu conheço uma dessas. Na Tijuca, um vereador prometeu que ia consertar a praça em trinta dias. Passaram três anos, o buraco virou lago, e o povo soltou peixe, que ele depois inaugurou como "reserva ecológica".
      카이우: 그런 거 하나 알아. 치주카에서 어느 시의원이 30일 안에 광장을 고치겠다고 했어. 3년이 지나 구멍이 호수가 됐고 주민이 물고기를 풀자 그가 나중에 "생태 보호구역"이라며 준공식을 했어.
 
 083. TADEU: Essa é tão boa que eu quero acreditar que seja verdade! Na minha terra, um prefeito inaugurou uma ponte que ligava o nada ao lugar nenhum, e disse que era "um investimento para o futuro". Até hoje ninguém sabe qual futuro.
@@ -340,7 +340,7 @@
 
 ### 장면 8 — 상파울루, 호텔 방과 보안 회선, 월요일 오후 6시 20분 (곤살루의 예비 소견이 도착하고 엘레나가 대응 순서를 확정한다)
 103. HELENA: Boa tarde, rapazes. O doutor Gonçalo acabou de enviar o parecer preliminar, às dezoito horas em ponto. Eu vou ler as conclusões em voz alta, e vocês me interrompem se algo não ficar claro.
-     엘레나: 안녕, 두 사람. 곤살루 박사님이 18시 정각에 예비 소견을 보냈어요. 결론을 소리 내어 읽을 테니 불분명한 게 있으면 끊고 물어보세요.
+     엘레나: 안녕하세요, 두 사람. 곤살루 박사님이 18시 정각에 예비 소견을 보냈어요. 결론을 소리 내어 읽을 테니 불분명한 게 있으면 끊고 물어보세요.
 
 104. TADEU: Pode ler, chefe. Eu estou com o caderno aberto, e o Kaio com um café frio na mão. Se o doutor foi tão rápido, deve ter algo importante, porque ele disse que levava até as vinte horas.
      타데우: 읽으세요, 팀장님. 노트를 펴 놨고 카이우는 식은 커피를 들고 있어요. 박사님이 그렇게 빨랐다면 중요한 게 있을 겁니다. 20시까지 걸린다고 했거든요.
@@ -349,13 +349,13 @@
      엘레나: 첫 번째 결론. 65초 음성은 적어도 다섯 구간으로 구성됩니다. 두 구간은 2년 전 11월 후보의 실제 연설에서 추출됐고 세 구간은 음성 합성으로 만들어졌어요.
 
 106. KAIO: Então a gente matou a cobra e mostrou o pau. Os dois trechos reais comprovam a colagem, e o discurso de novembro está no arquivo público. Qualquer jornalista consegue conferir, e isso é muito poderoso.
-     카이우: 그럼 증거로 보여 줬네요. 진짜 두 구간이 이어 붙임을 입증하고 11월 연설은 공개 자료에 있어요. 어떤 기자도 확인할 수 있으니 아주 강력합니다.
+     카이우: 그럼 말만 한 게 아니라 증거를 보여 준 셈이네요. 진짜 두 구간이 이어 붙임을 입증하고 11월 연설은 공개 자료에 있어요. 어떤 기자도 확인할 수 있으니 아주 강력합니다.
 
 107. HELENA: Segunda conclusão: o fuso horário e a codificação sugerem que o arquivo foi montado em um computador configurado em "mais uma hora" em relação ao tempo universal, em uma sessão de trabalho que começou às quatro da tarde do horário local.
      엘레나: 두 번째 결론. 시간대와 인코딩은 파일이 세계표준시 대비 "플러스 1시간"으로 설정된 컴퓨터에서, 현지 시간 오후 4시에 시작된 작업 세션에서 조립됐음을 시사합니다.
 
-108. TADEU: Isso é interessante, chefe, porque o disparo foi às vinte e duas, no horário de Brasília. Se o arquivo foi criado às dezesseis, no fuso mais um, então eles terminaram a montagem às onze da noite local, e esperaram quatro horas para soltar.
-     타데우: 흥미롭네요, 팀장님. 발송은 브라질리아 시간 22시였어요. 파일이 플러스 1 시간대 16시에 만들어졌다면 현지 밤 11시에 조립을 마치고 네 시간 기다렸다가 푼 겁니다.
+108. TADEU: Isso é interessante, chefe, porque o disparo foi às vinte e duas, no horário de Brasília. Se o arquivo foi criado às dezesseis, no fuso mais um, então eles terminaram a montagem às onze da noite local, e esperaram três horas para soltar.
+     타데우: 흥미롭네요, 팀장님. 발송은 브라질리아 시간 22시였어요. 파일이 플러스 1 시간대 16시에 만들어졌다면 현지 밤 11시에 조립을 마치고 세 시간 기다렸다가 푼 겁니다.
 
 109. HELENA: Exato. Eles prepararam a mentira com calma, esperaram o horário perfeito e soltaram quando o país estava em casa. Isso é planejamento profissional. Terceira conclusão: a assinatura do software de síntese é incomum e a PF quer cruzar com um banco de casos.
      엘레나: 정확해요. 거짓말을 차분히 준비하고 완벽한 시간을 기다렸다가 나라가 집에 있을 때 풀었어요. 전문가의 계획입니다. 세 번째 결론. 합성 소프트웨어의 서명이 흔치 않아서 연방경찰이 사건 데이터베이스와 대조하려 합니다.
@@ -364,7 +364,7 @@
      카이우: 박사님의 결론이 있으니 캠프에 소식을 전할 수 있지만 감정서가 새지 않게 어떻게 보호하죠? 언론이 예비 소견을 잡으면 확정인 것처럼 보도해서 우리가 통제력을 잃습니다.
 
 111. HELENA: Esse é o ponto. A campanha vai receber um resumo de duas páginas, assinado pelo perito, que diz "indícios fortes, análise em andamento". A divulgação pública só sai depois do laudo final, em quarenta e oito horas.
-     엘레나: 그게 핵심이에요. 캠프는 감정관이 서명한 두 쪽짜리 요약을 받고, 거기엔 "강한 정황, 분석 진행 중"이라고 적힙니다. 공개는 최종 감정서가 나온 48시간 뒤에만 이뤄집니다.
+     엘레나: 그게 핵심이에요. 캠프는 감정관이 서명한 두 쪽짜리 요약을 받고, 거기엔 "강한 정황, 분석 진행 중"이라고 적힙니다. 공개는 48시간 안에 나올 최종 감정서 뒤에만 이뤄집니다.
 
 112. TADEU: Quarenta e oito horas é muito, chefe. A eleição está a seis semanas, mas a imprensa não espera. Eu sugiro que a campanha divulgue o resumo com a assinatura do perito, para dar uma resposta antes do jornal da noite.
      타데우: 48시간은 길어요, 팀장님. 선거는 6주 뒤지만 언론은 안 기다립니다. 캠프가 감정관 서명이 있는 요약을 공개해서 저녁 뉴스 전에 대응하는 걸 제안해요.
@@ -410,7 +410,7 @@
      카이우: 이해해. 하지만 사람과 일한다는 게 그래. 겉모습으로 속마음을 알 수 없고 배신자가 파티에서 제일 많이 웃기도 해. 다 괜찮을 거라고는 안 하겠지만 네 곁에 있을게.
 
 126. ROSANA: Obrigada. E tem outra coisa: eu recebi um recado estranho, às dezoito e quarenta, de um número escondido. Era uma mensagem de texto de quatro palavras: "O tempo é testemunha." Eu fiquei com a pele arrepiada.
-     호자나: 고마워. 그리고 하나 더. 18시 40분에 숨은 번호로 이상한 전갈이 왔어. 네 단어짜리 문자였어. "시간은 증인이다." 소름이 돋았어.
+     호자나: 고마워. 그리고 하나 더. 18시 40분에 발신 번호 숨김으로 이상한 전갈이 왔어. 네 단어짜리 문자였어. "시간은 증인이다." 소름이 돋았어.
 
 127. KAIO: A frase do Relojoeiro. Ele sabe que você está perto, Rosana, e quer que você saiba que ele sabe. Não responda, não apague, e me mostra o aparelho agora. Eu fotografo a tela e passo ao Tadeu com o horário e a origem.
      카이우: 시계공의 문구야. 네가 가까이 있다는 걸 알고 그가 안다는 걸 너도 알게 하려는 거야. 답하지 말고 지우지 말고 지금 기기를 보여 줘. 화면을 찍어서 시간과 출처와 함께 타데우에게 넘길게.
@@ -432,7 +432,7 @@
      타데우: 맞아. 하지만 서버를 임대한 계정은 3월에 열렸고 2월에 페 이 푸투루 재단을 등록한 이메일과 같아. 우연히 대조했는데 의자에서 떨어질 뻔했어. 복구용 주소가 똑같아.
 
 133. KAIO: Então a campanha, o instituto e o servidor têm a mesma mão por trás, e essa mão tem vínculo com um país africano. Isso é grande, Tadeu. A Helena já sabe?
-     카이우: 그럼 캠페인, 재단, 서버 뒤에 같은 손이 있고 그 손은 아프리카 어느 나라와 연결돼 있네. 이건 큰 일이야, 타데우. 엘레나 팀장님은 아세요?
+     카이우: 그럼 캠페인, 재단, 서버 뒤에 같은 손이 있고 그 손은 아프리카 어느 나라와 연결돼 있네. 이건 큰일이야, 타데우. 엘레나 박사님은 알아?
 
 134. TADEU: Eu mandei a mensagem às vinte e três e dois, pelo canal seguro. A resposta dela foi curtinha: "Recebi. Não comentem com ninguém. Aguardem." E ela está acordada, porque o ponto verde ao lado do nome dela está aceso.
      타데우: 23시 02분에 보안 채널로 보냈어. 팀장님 답은 짧았어. "받았음. 아무에게도 말하지 마. 대기." 그리고 깨어 계셔, 이름 옆 초록 불이 켜져 있어.

@@ -95,14 +95,14 @@
 
 
 018. BRUNO: Boa tarde, Kaio. Bruno Carvalho. Eu trabalhei seis anos na polícia civil antes de vir pra cá, mais da metade deles em investigação de fraude em licitação, então esse assunto não me é estranho.
-     브루누: 안녕하세요, 카이우. 브루누 카르발류입니다. 여기 오기 전에 민간경찰에서 6년 일했고, 절반 넘게 입찰 사기 수사를 했어서 이 분야가 낯설지 않습니다.
+     브루누: 안녕하세요, 카이우. 브루누 카르발류입니다. 여기 오기 전에 주 수사경찰에서 6년 일했고, 절반 넘게 입찰 사기 수사를 했어서 이 분야가 낯설지 않습니다.
 
 
 019. KAIO: Ainda é de manhã, Bruno, mas eu entendo, o relógio de quem vem da polícia anda diferente. E fraude em licitação vai ajudar muito, pode acreditar.
      카이우: 아직 아침이에요, 브루누. 하지만 이해해요, 경찰 출신은 시계가 다르게 가죠. 입찰 사기 경험은 정말 큰 도움이 될 거예요.
 
 
-020. BRUNO: Desculpa, é costume. Na delegacia a gente trocava de turno e o dia nunca tinha começo nem fim. Mas posso ser sincero? Eu acho estranho essa história de aula numa saleta sem nome.
+020. BRUNO: Desculpa, é costume. Na delegacia a gente trocava de turno e o dia nunca tinha começo nem fim. Mas posso ser sincero? Eu acho estranha essa história de aula numa saleta sem nome.
      브루누: 미안합니다, 버릇이에요. 경찰서에선 교대를 하다 보니 하루에 시작도 끝도 없었거든요. 솔직히 말해도 될까요? 이름도 없는 작은 방에서 교육한다는 게 좀 이상합니다.
 
 
@@ -111,7 +111,7 @@
 
 
 022. JÚLIA: Isso faz sentido. Na faculdade, eu aprendi muita teoria sobre inteligência, mas nenhum professor me explicou como se faz pra ficar sem nome. Quero entender a prática, de verdade.
-     줄리아: 일리가 있네요. 대학에서 정보 이론은 많이 배웠지만, 이름 없이 지내는 법을 설명해 준 교수는 없었어요. 실제 실무를 제대로 이해하고 싶어요.
+     줄리아: 일리가 있네요. 대학에서 정보 이론은 많이 배웠지만, 이름 없이 지내는 법을 설명해 준 교수는 없었어요. 실무를 제대로 이해하고 싶어요.
 
 
 023. KAIO: Então a gente começa pela parte mais simples e mais difícil ao mesmo tempo: ensinar vocês a contar quem vocês não são. Mas antes disso, vocês dois já almoçaram?
@@ -159,7 +159,7 @@
      타데우: 네이지 여사님은 별개의 사례지, 형. 근데 어제 나한테 케이크 사진을 보냈는데 내 번호를 어떻게 구했는지 아직도 모르겠어.
 
 
-034. KAIO: Quem sabe a minha mãe descobre qualquer coisa, Tadeu. Se a ABIN quisesse um serviço de inteligência de verdade, era só contratar ela pra olhar a vizinhança.
+034. KAIO: A minha mãe descobre qualquer coisa, Tadeu. Se a ABIN quisesse um serviço de inteligência de verdade, era só contratar ela pra olhar a vizinhança.
      카이우: 우리 엄마는 뭐든 알아내요, 타데우. ABIN이 진짜 정보기관을 원했다면 그냥 엄마를 고용해서 동네를 지켜보게 하면 됐을 거예요.
 
 
@@ -213,7 +213,7 @@
 
 ### 장면 4 — 구내 카페, 점심시간 (카이우가 어머니 네이지 부인의 전화를 받는다)
 047. NEIDE: Meu filho, você comeu? Eu estou ligando agora porque o seu pai, que Deus o tenha, sempre dizia que ninguém trabalha direito de barriga vazia, e hoje é segunda-feira, a pior de todas.
-     네이지: 아들, 밥 먹었니? 지금 전화하는 건 네 아버지가, 하느님이 거두셨지만, 배가 비면 아무도 일을 제대로 못 한다고 늘 말씀하셨기 때문이야, 그리고 오늘은 월요일, 제일 안 좋은 날이잖니.
+     네이지: 아들, 밥 먹었니? 지금 전화하는 건 하느님 품에 계신 네 아버지가 배가 비면 아무도 일을 제대로 못 한다고 늘 말씀하셨기 때문이야, 그리고 오늘은 월요일, 제일 안 좋은 날이잖니.
 
 
 048. KAIO: Oi, mãe. Eu estou na fila do refeitório, juro. Hoje tem arroz, feijão, frango assado e uma salada que parece que perdeu uma briga, mas eu vou comer tudo, pode ficar tranquila.
@@ -241,7 +241,7 @@
 
 
 054. KAIO: Com essa torcida de mãe, de santo e de irmã de outra igreja, o juiz não tinha nem como apitar contra a gente. A senhora devia ser contratada pelo clube.
-     카이우: 엄마, 성인, 다른 교회 자매님까지 응원하면 심판은 우리한테 불리하게 불 수도 없었겠네요. 엄마는 구단에 채용돼야 해요.
+     카이우: 엄마에 성인에 다른 교회 자매님까지 응원하면 심판은 우리한테 불리하게 불 수도 없었겠네요. 엄마는 구단에 채용돼야 해요.
 
 
 055. NEIDE: Meu filho, eu só quero que você se alimente e que durma. Você anda com uma voz meio cansada, e esse trabalho de comércio exterior, de gabinete, parece que consome muito.
@@ -257,7 +257,7 @@
 
 
 058. KAIO: Ligo sim, mãe. Um beijo, e manda um abraço pra Dona Cida, mas não fala nada do genro dela, tá bom? Esse trem é perigoso.
-     카이우: 할게요, 엄마. 뽀뽀 보내요, 시다 부인께 안부 전해 주세요, 사위 얘기는 하지 말고요, 아셨죠? 그건 위험한 일이에요.
+     카이우: 할게요, 엄마. 뽀뽀 보내요, 시다 부인께 안부 전해 주세요, 사위 얘기는 하지 말고요, 아셨죠? 그 얘기는 위험해요.
 
 
 ### 장면 5 — 작은 방, 오후 (카이우가 접선 신호를 가르치는 첫 수업)
@@ -341,7 +341,7 @@
      엘레나: 그래서 카이우를 앞에 세우고 줄리아와 브루누는 옆에서 배우게 하려는 거예요. 첫 접촉은 느리게, 열린 장소에서, 출구가 있게. 영웅심은 금물이에요.
 
 
-082. KAIO: Helena, e o prazo? Pelo jeito, vocês já estão com pressa, porque a senhora pediu pra eu ensinar em duas semanas o que normalmente leva três meses.
+082. KAIO: Helena, e o prazo? Pelo jeito, a senhora já está com pressa, porque pediu pra eu ensinar em duas semanas o que normalmente leva três meses.
      카이우: 엘레나, 기한은요? 보아하니 급하신 것 같아요, 보통 석 달 걸리는 걸 2주 안에 가르치라고 하셨으니까요.
 
 
@@ -354,7 +354,7 @@
 
 
 085. HELENA: Por enquanto, é só rumor, e eu não gosto de dar nome a rumor. Quando tiver confirmação, vocês serão os primeiros a saber, depois do Kaio e de mim, claro.
-     엘레나: 지금은 소문일 뿐이고 저는 소문에 이름 붙이는 걸 안 좋아해요. 확인되면 당신들이 제일 먼저 알게 될 거예요, 물론 카이우와 저 다음에요.
+     엘레나: 지금은 소문일 뿐이고 저는 소문에 이름 붙이는 걸 안 좋아해요. 확인되면 둘이 제일 먼저 알게 될 거예요, 물론 카이우와 저 다음에요.
 
 
 086. JÚLIA: Antes de a gente sair, eu queria entender uma coisa sobre o nosso papel. Quando o Kaio estiver na frente, a gente apenas observa, ou também tem alguma tarefa?
@@ -375,19 +375,19 @@
 
 ### 장면 7 — 작은 방, 수요일 오후 (신입의 첫 접선 신호 시연과 카이우의 지적)
 090. KAIO: Bruno, é a sua vez. A Júlia faz o papel do contato esperando no café, e você chega de fora. Mostra pra mim os três sinais, na ordem, sem papel. Quando eu levantar a mão, o ensaio acabou.
-     카이우: 브루누, 네 차례예요. 줄리아가 카페에서 기다리는 접촉 상대 역을 하고, 브루누가 밖에서 들어가요. 세 신호를 순서대로 종이 없이 보여 줘요. 제가 손을 들면 연습 끝이에요.
+     카이우: 브루누, 차례예요. 줄리아가 카페에서 기다리는 접촉 상대 역을 하고, 브루누가 밖에서 들어가요. 세 신호를 순서대로 종이 없이 보여 줘요. 제가 손을 들면 연습 끝이에요.
 
 091. BRUNO: Certo. O de reconhecimento é um jornal dobrado ao meio embaixo do braço direito, com a página de esportes pra fora. O de segurança é a chave do carro em cima da mesa, e o de cancelamento é eu atender uma ligação falsa.
      브루누: 알겠습니다. 인식 신호는 오른팔 밑에 스포츠면이 밖으로 나오게 반으로 접은 신문입니다. 안전 신호는 탁자 위의 자동차 키, 취소 신호는 가짜 전화를 받는 겁니다.
 
 092. KAIO: E o que a Júlia devolve? Você descreveu o seu lado, mas sinal é conversa, não monólogo. Como ela responde?
-     카이우: 줄리아는 뭘 돌려주죠? 자기 쪽만 설명했는데 신호는 대화지 독백이 아니에요. 그녀가 어떻게 응답하죠?
+     카이우: 줄리아는 뭘 돌려주죠? 자기 쪽만 설명했는데 신호는 대화지 독백이 아니에요. 줄리아가 어떻게 응답하죠?
 
 093. BRUNO: Ela... hã... mexe o café, e eu entendo que... não, calma. Ela mexe o café, eu acho, e eu entendo que está tudo bem.
      브루누: 그녀는... 어... 커피를 젓고, 저는 그걸 이해하고... 아니, 잠깐만요. 그녀가 커피를 젓는다고 생각하고, 저는 괜찮다는 뜻으로 알아들어요.
 
 094. KAIO: Para aí. Mão levantada. Você percebeu o que aconteceu? Em três momentos você travou: no "hã", no "não, calma" e no "eu acho". Eu bati o olho e já senti que o sinal estava mal decorado.
-     카이우: 잠깐요. 손 올렸어요. 무슨 일이 있었는지 알겠어요? 세 번 막혔어요. "어", "아니 잠깐만요", "그렇게 생각해요"에서요. 한눈에 신호가 제대로 외워지지 않았다는 걸 알았어요.
+     카이우: 잠깐만요. 손 올렸어요. 무슨 일이 있었는지 알겠어요? 세 번 막혔어요. "어", "아니 잠깐만요", "그렇게 생각해요"에서요. 한눈에 신호가 제대로 외워지지 않았다는 걸 알았어요.
 
 095. BRUNO: Poxa, eu estava indo bem até a resposta. Eu sempre fui bom em campana, mas decorar o gesto do outro é diferente. Admito, é mais difícil do que parece.
      브루누: 이런, 응답 전까진 잘 가고 있었는데요. 잠복은 늘 잘했는데 상대 동작을 외우는 건 다르네요. 인정합니다, 보기보다 어렵습니다.
@@ -401,7 +401,7 @@
 098. KAIO: Boa, e cabe numa mão só, com desculpa pronta. Repara que eu não te dei uma nota, eu te dei uma pergunta. Isso é o que o mundo real vai fazer o tempo todo.
      카이우: 좋아요, 한 손으로 되고 핑계도 준비돼 있네요. 점수를 준 게 아니라 질문을 줬다는 걸 봐요. 현실 세계가 늘 하는 일이 그거예요.
 
-099. BRUNO: Então eu mostro o jornal de longe, e só deixo a chave em cima da mesa depois de sentar, pra o sinal de segurança aparecer só pra quem já está perto.
+099. BRUNO: Então eu mostro o jornal de longe, e só deixo a chave em cima da mesa depois de sentar, pro sinal de segurança aparecer só pra quem já está perto.
      브루누: 그러니까 신문은 멀리서 보여 주고, 안전 신호인 키는 앉은 뒤에야 탁자에 놓아서 가까이 있는 사람에게만 보이게 하면 되겠네요.
 
 100. KAIO: Isso, sinal de longe e sinal de perto, em dois tempos. Quem está vigiando só vê metade da conversa, e a gente quer que ele nunca consiga juntar as duas metades.

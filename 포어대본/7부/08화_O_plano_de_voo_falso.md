@@ -146,7 +146,7 @@
      카이우: 우리 엄마도 똑같이 말씀하실 거예요, 호자리우 씨. 매주 성모님께 초를 켜고 초가 누가 받을 만한지 안다고 장담하시죠. 제가 아직 이 도시에 있으면 경건하게 행렬을 보러 갈게요.
 
 ### 장면 4 — 도심 공원 벤치, 오후 3시 40분 (파란 모자와 암호)
-041. TADEU: Eu me afasto agora, Kaio. O que eu vejo: um rapaz de boné azul, camisa social por fora da calça, sentado na terceira bancada perto da fonte, com um jornal dobrado. Boa sorte.
+041. TADEU: Eu me afasto agora, Kaio. O que eu vejo: um rapaz de boné azul, camisa social por fora da calça, sentado no terceiro banco perto da fonte, com um jornal dobrado. Boa sorte.
      타데우: 이제 빠질게, 카이우. 내가 보는 건 이거야. 파란 모자에 셔츠를 바지 밖으로 뺀 청년, 분수 근처 세 번째 벤치에 신문을 접어 들고 앉아 있어. 행운을 빌어.
 
 042. KAIO: Boa tarde, o senhor tem horas? Eu acho que o tempo mudou, tá mais fresco do que de manhã.
@@ -182,7 +182,7 @@
 052. KAIO: Eu entendo o suficiente pra não passar vergonha. Agora, a gente pode conversar num lugar mais fechado? Esse banco é ótimo pra pombo, mas péssimo pra segredo.
      카이우: 창피당하지 않을 만큼은 알아요. 이제 좀 더 닫힌 곳에서 얘기할 수 있을까요? 이 벤치는 비둘기에겐 훌륭하지만 비밀에겐 최악이에요.
 
-053. WILMER: Tenho um escritório alugado no segundo andar de um prédio velho, perto do mercado. Fica atrás de uma loja de peças de moto. Vá a pé, e eu vou separado, dez minutos depois.
+053. WILMER: Tenho um escritório alugado no segundo andar de um prédio velho, perto do mercado. Fica atrás de uma loja de peças de moto. Vai a pé, e eu vou separado, dez minutos depois.
      윌메르: 시장 근처 낡은 건물 이층에 사무실을 하나 빌려 놨어요. 오토바이 부품 가게 뒤에 있죠. 걸어서 가세요, 나는 따로 십 분 뒤에 갈게요.
 
 054. KAIO: Perfeito. Eu chego primeiro, dou uma olhada em volta e te espero com a porta encostada.
@@ -201,11 +201,11 @@
 058. KAIO: Ainda não, mas a minha mulher e eu conversamos sobre isso. Eu tenho uma sobrinha, e uma mãe que me liga todo dia pra perguntar se eu comi, o que talvez seja a mesma coisa que ter vários filhos ao mesmo tempo.
      카이우: 아직 없지만 아내와 그 얘기는 해요. 조카가 있고, 매일 전화해서 밥 먹었냐고 묻는 어머니가 있는데, 아마 자녀 여럿을 동시에 둔 것과 비슷할 거예요.
 
-059. WILMER: Riu de si mesmo, isso eu gosto. A minha filha nasce em três meses. O nome vai ser Esperanza, porque é o que eu tenho, e porque a minha mãe, que Deus a tenha, dizia que esperança é a última coisa que se perde.
-     윌메르: 자기 자신을 웃어넘기는 거, 마음에 들어요. 딸이 석 달 뒤에 태어나요. 이름은 에스페란사로 할 거예요, 내게 있는 게 그거니까, 그리고 돌아가신 우리 어머니가 희망은 마지막까지 잃지 않는 거라고 하셨거든요.
+059. WILMER: Rir de si mesmo, isso eu gosto. A minha filha nasce em três meses. O nome vai ser Esperanza, porque é o que eu tenho, e porque a minha mãe, que Deus a tenha, dizia que esperança é a última coisa que se perde.
+     윌메르: 자기 자신을 보고 웃는 거, 마음에 들어요. 딸이 석 달 뒤에 태어나요. 이름은 에스페란사로 할 거예요, 내게 있는 게 그거니까, 그리고 돌아가신 우리 어머니가 희망은 마지막까지 잃지 않는 거라고 하셨거든요.
 
 060. KAIO: É um nome bonito, e que combina com o que eu penso: ainda dá tempo de ela crescer sem a sombra do pai nesse trabalho.
-     카이우: 아름다운 이름이고 제 생각과도 맞아요. 딸이 아버지의 이 일의 그림자 없이 자랄 시간은 아직 있어요.
+     카이우: 아름다운 이름이고 제 생각과도 맞아요. 딸이 이 일에 얽힌 아버지의 그림자 없이 자랄 시간은 아직 있어요.
 
 061. WILMER: Eu comecei a voar pra eles há seis anos. Primeiro era só soja e madeira, depois apareceram caixas que eu não podia abrir, depois apareceram homens que eu não podia olhar no rosto, e quando eu me dei conta, já era tarde.
      윌메르: 6년 전부터 그들을 위해 비행했어요. 처음엔 콩과 목재뿐이었는데, 그다음엔 열 수 없는 상자들이 나왔고, 그다음엔 얼굴을 쳐다볼 수 없는 남자들이 나왔고, 정신 차렸을 땐 이미 늦었어요.
@@ -220,7 +220,7 @@
      카이우: 그러니까 공식 서류에는 무해한 경로가 나오고, 진짜 경로는 기록이 안 남는군요. 누가 수사하면 비행을 숨기려는 사람에겐 말이 되네요.
 
 065. WILMER: E tem pior: se eu cair numa rota que não existe no papel, ninguém vai me procurar no lugar certo. Quem desenha um plano falso desse jeito já pensou em quem vai pagar o preço se a coisa der errado.
-     윌메르: 더 나쁜 게 있어요. 서류에 없는 경로로 추락하면 아무도 엉뚱한 곳 말고 제대로 된 곳에서 나를 찾지 않을 거예요. 이렇게 가짜 계획서를 짜는 사람은 일이 틀어지면 누가 대가를 치를지까지 생각해 둔 거죠.
+     윌메르: 더 나쁜 게 있어요. 서류에 없는 경로로 추락하면 아무도 제대로 된 곳에서 나를 찾지 않을 거예요. 이렇게 가짜 계획서를 짜는 사람은 일이 틀어지면 누가 대가를 치를지까지 생각해 둔 거죠.
 
 066. KAIO: Eu entendo o medo. Quantos desses planos você tem aqui?
      카이우: 두려움을 이해해요. 이런 계획서가 여기 몇 장 있어요?
@@ -233,12 +233,12 @@
      카이우: 어느 서류든 만지기 전에 기록을 시작해도 되는지 허락이 필요해요. 저는 보관 기록 카드라고 불러요. 누가 넘겼고 누가 받았는지, 시각, 종이 상태, 보관 장소요. 카드 없는 서류는 말이 되고, 말은 증거가 안 돼요.
 
 069. WILMER: À vontade, nomás. Você tem mão de relojoeiro, e não é à toa que a Camila confia em você, ela só confia em quem tem paciência.
-     윌메르: 편하게 하세요, nomás. 당신은 시계공 손을 가졌네요. 카밀라가 당신을 믿는 게 괜한 일이 아니에요, 그녀는 인내심 있는 사람만 믿거든요.
+     윌메르: 편하게 하세요, 노마스. 당신은 시계공 손을 가졌네요. 카밀라가 당신을 믿는 게 괜한 일이 아니에요, 그녀는 인내심 있는 사람만 믿거든요.
 
 070. KAIO: Primeira linha da ficha: quatro páginas, abril, maio e duas de junho, recebidas das suas mãos hoje às dezessete horas e três minutos. Eu uso luvas e só seguro pelas bordas, e eu peço que você conte comigo o que cada folha tem, sem comentar o que acha.
      카이우: 카드 첫 줄입니다. 4월, 5월, 6월 두 장, 총 네 쪽을 오늘 17시 3분에 당신 손에서 받았어요. 장갑을 끼고 가장자리만 잡을 테니, 각 장에 뭐가 있는지 의견 없이 함께 세어 주세요.
 
-071. WILMER: Quatro folhas, sem dobra nova, com a marca de café na de abril. Isso fui eu, num voo de madrugada, e eu quero que fique escrito pra ninguém dizer depois que foi o senhor.
+071. WILMER: Quatro folhas, sem dobra nova, com a marca de café na de abril. Isso fui eu, num voo de madrugada, e eu quero que fique escrito pra ninguém dizer depois que foi você.
      윌메르: 네 장, 새 접힌 자국 없고 4월 장에는 커피 자국이 있어요. 그건 제가 새벽 비행 중에 낸 거니, 나중에 당신이 그랬다고 하지 않게 적어 주세요.
 
 072. KAIO: Anotado: mancha de café na folha de abril, canto inferior direito, antiga. Agora a foto: cada folha sobre fundo cinza, com uma régua ao lado e a hora no visor, frente e verso, com luz de lado. Quem olhar a foto daqui a um ano tem que ver o papel como ele está agora.
@@ -248,7 +248,7 @@
      윌메르: 제 정비공이 엔진에 쏟는 것보다 더 신경을 쓰네요. 그리고 그 기기는 어디에도 사본을 저장하지 않나요?
 
 074. KAIO: Não guarda na nuvem. As imagens vão pra um cartão, e o cartão ganha um número de série que eu escrevo na ficha. Depois o Tadeu calcula uma assinatura digital de cada arquivo, uma espécie de impressão digital do arquivo, e se um pixel mudar, a assinatura muda.
-     카이우: 클라우드에 저장하지 않아요. 이미지는 카드로 가고 카드에는 일련번호를 붙여 카드에 적어요. 그다음 타데우가 파일마다 디지털 서명, 파일의 지문 같은 값을 계산하는데, 픽셀 하나만 바뀌어도 값이 바뀌어요.
+     카이우: 클라우드에 저장하지 않아요. 이미지는 메모리 카드로 가고, 그 카드의 일련번호를 기록 카드에 적어요. 그다음 타데우가 파일마다 디지털 서명, 파일의 지문 같은 값을 계산하는데, 픽셀 하나만 바뀌어도 값이 바뀌어요.
 
 075. WILMER: Então se alguém mexer na foto depois, a impressão digital denuncia. Isso eu entendo, é igual ao número do motor no certificado de aeronavegabilidade.
      윌메르: 그러니까 누가 나중에 사진을 건드리면 지문이 고발하는 거네요. 이해해요, 감항증명서의 엔진 번호와 같은 거예요.
@@ -256,7 +256,7 @@
 076. KAIO: Exatamente. Agora uma coisa que eu anoto só como observação, sem laudo: a folha de maio não tem marca-d'água, o número do formulário de junho repete o de abril, e o sete da hora de decolagem parece mais fino. Eu não declaro falsificação, eu registro o que vejo, e quem tem laboratório conclui.
      카이우: 그렇죠. 이제 감정서 없이 관찰로만 적는 것인데, 5월 장에는 워터마크가 없고 6월 양식 번호가 4월과 같고 이륙 시각의 7이 더 가늘어 보여요. 위조라고 선언하지 않고 보이는 걸 기록하며 결론은 실험실이 내리죠.
 
-077. WILMER: Então eu digo o que eu vi e o senhor escreve o que o senhor vê. Eu decolei às duas e dez, e o papel diz quatro e dez. Isso eu assino, se quiser.
+077. WILMER: Então eu digo o que eu vi e você escreve o que você vê. Eu decolei às duas e dez, e o papel diz quatro e dez. Isso eu assino, se quiser.
      윌메르: 그럼 저는 제가 본 걸 말하고 당신은 당신이 보는 걸 적는 거네요. 저는 2시 10분에 이륙했고 서류에는 4시 10분이라고 돼 있어요. 원하면 이건 서명할게요.
 
 078. KAIO: Quero sim, em folha separada: declaração sua, com data, hora e o lugar em que você está falando. E sem eu ditar uma palavra, porque depoimento ditado vira roteiro, e roteiro não aguenta uma pergunta de advogado.
@@ -277,8 +277,8 @@
 083. WILMER: Aceito. É a primeira vez que um papel me dá mais segurança do que medo. Eu levo o recibo escondido na sola do sapato, que é onde eu guardo as coisas que importam.
      윌메르: 받아들여요. 종이가 저에게 두려움보다 안심을 주는 건 처음이에요. 영수증은 신발 밑창에 숨겨 가져가겠어요, 중요한 걸 두는 곳이거든요.
 
-084. KAIO: Boa escolha, mas sola de sapato molha, então dobra em plástico. Agora eu mando as fotos pro Tadeu por um canal que nem a Helena conhece o nome, e peço que ele confira a assinatura de cada arquivo contra a minha ficha.
-     카이우: 좋은 선택이지만 신발 밑창은 젖으니 비닐에 접어 넣어요. 이제 사진을 엘레나도 이름을 모르는 채널로 타데우에게 보내고, 각 파일의 서명을 제 카드와 대조해 달라고 할게요.
+084. KAIO: Boa escolha, mas sola de sapato molha, então embrulha em plástico. Agora eu mando as fotos pro Tadeu por um canal que nem a Helena conhece o nome, e peço que ele confira a assinatura de cada arquivo contra a minha ficha.
+     카이우: 좋은 선택이지만 신발 밑창은 젖으니 비닐로 싸 두세요. 이제 사진을 엘레나도 이름을 모르는 채널로 타데우에게 보내고, 각 파일의 서명을 제 카드와 대조해 달라고 할게요.
 
 ### 장면 7 — 같은 사무실, 오후 6시 (타데우의 원격 대조와 기록 확인)
 085. TADEU: Kaio, recebi as fotos e tô olhando agora. Pra quem tá vendo de longe, deixa eu confirmar o que você acha: o número repetido é de abril e de junho, e o de junho é o falso, certo?
@@ -306,7 +306,7 @@
      타데우: 부분적으로. 남쪽으로 가다가 팔십 분쯤 뒤에 신호가 끊기고, 세 시간 반 뒤에 같은 곳에서 다시 나타나. 서류는 북쪽으로 갔다고 하고. 계산이 전혀 안 맞아.
 
 093. KAIO: Tadeu, escreve isso agora pra Helena: papel falso, horário adulterado, rota ocultada, carga acima do limite. Quatro irregularidades, quatro documentos.
-     카이우: 타데우, 이거 지금 엘레나 팀장님께 써. 가짜 서류, 조작된 시각, 숨겨진 경로, 한도 초과 화물. 네 가지 불법, 네 장의 문서.
+     카이우: 타데우, 이거 지금 엘레나 팀장님께 써. 가짜 서류, 조작된 시각, 숨겨진 경로, 한도 초과 화물. 네 가지 위반 사항, 네 장의 문서.
 
 094. TADEU: Já tô digitando. Mais um detalhe: o escritório que emitiu esse formulário é uma empresa de fachada. Eu achei só um endereço e um telefone, e o endereço é uma caixa postal.
      타데우: 이미 치는 중이야. 하나 더. 이 서식을 발급한 사무소는 껍데기 회사야. 주소랑 전화번호밖에 못 찾았는데 주소는 사서함이야.
@@ -322,7 +322,7 @@
      카이우: 엄살이라고 전혀 생각 안 해요. 우리 엄마도 똑같이 하시는데, 엄마의 초는 아줄랑이 이기게 해 달라는 것과 제가 온전히 돌아오게 해 달라는 것인데, 날에 따라 그 순서가 바뀌어요.
 
 098. WILMER: Ha, uma mãe de verdade. A minha mãe me deu esta medalha quando eu tirei o brevê. Ela diz que a medalha não afasta o perigo, só lembra a gente de quem reza por nós.
-     윌메르: 하하, 진짜 어머니네요. 우리 어머니가 조종사 면허를 땄을 때 이 메달을 주셨어요. 메달이 위험을 쫓아내진 않고, 우리를 위해 기도하는 사람이 누군지 떠올리게만 한다고 하셨죠.
+     윌메르: 하하, 진짜 어머니네요. 제가 조종사 면허를 땄을 때 우리 어머니가 이 메달을 주셨어요. 메달이 위험을 쫓아내진 않고, 우리를 위해 기도하는 사람이 누군지 떠올리게만 한다고 하셨죠.
 
 099. KAIO: É uma boa definição de fé, e eu acho que a minha mãe assinaria embaixo. Agora, o que você precisa que a gente faça por você?
      카이우: 좋은 신앙의 정의네요, 우리 엄마도 서명하실 것 같아요. 그럼 우리가 당신을 위해 뭘 해 줘야 하나요?
@@ -352,7 +352,7 @@
      카이우: 로자, 꽃이군요. 그러니까 보고타의 꽃 경로와 남쪽 경로가 어디선가 만나는 거고, 그건 우리가 의심하던 바로 그거예요.
 
 ### 장면 9 — 사무실 건물 앞 골목, 밤 8시 반 (새어 나간 소문)
-108. WILMER: Eu tenho que te falar uma coisa antes de a gente se despedir, e eu não sei se é importante. Anteontem um homem veio no hangar perguntando se eu tinha conhecido um brasileiro nos últimos dias.
+108. WILMER: Eu tenho que te falar uma coisa antes de a gente se despedir, e eu não sei se é importante. Anteontem um homem veio ao hangar perguntando se eu tinha conhecido um brasileiro nos últimos dias.
      윌메르: 헤어지기 전에 말해야 할 게 있는데 중요한지 모르겠어요. 그저께 한 남자가 격납고에 와서 최근에 브라질 사람을 알게 됐냐고 물었어요.
 
 109. KAIO: Um homem que você conhecia? Descreve ele, por favor.
@@ -373,19 +373,19 @@
 114. WILMER: Só a Camila e, acho, um amigo dela em Bogotá que cuida de transporte de flores. Mas pode ter outros, porque quem trabalha nesse negócio tem ouvido grande e boca pequena.
      윌메르: 카밀라와, 아마 보고타에서 꽃 운송을 담당하는 그녀 친구뿐이에요. 하지만 다른 사람도 있을 수 있어요. 이 업계 사람들은 귀가 크고 입이 작거든요.
 
-115. KAIO: Eu preciso avisar meu pessoal agora. Você sai pelos fundos e vai a pé até a esquina, e eu saio pela frente, dez minutos depois. Tem uma bomba de gasolina onde a gente se encontra se precisar de você de novo.
+115. KAIO: Eu preciso avisar meu pessoal agora. Você sai pelos fundos e vai a pé até a esquina, e eu saio pela frente, dez minutos depois. Tem um posto de gasolina onde a gente se encontra se precisar de você de novo.
      카이우: 지금 우리 쪽에 알려야 해요. 당신은 뒷문으로 나가 모퉁이까지 걸어가고, 저는 십 분 뒤에 앞문으로 나갈게요. 다시 필요하면 만날 주유소가 있어요.
 
 116. WILMER: Combinado. E, brasileiro, obrigado por me escutar como um homem e não como uma ficha. Fazia muito tempo que ninguém fazia isso.
      윌메르: 알겠어요. 그리고 브라질 양반, 나를 서류가 아니라 사람으로 들어 줘서 고마워요. 오랫동안 아무도 그러지 않았어요.
 
-117. KAIO: Não precisa agradecer. Você é pai da Esperanza antes de ser piloto, e é essa a parte que eu vou lembrar. Cuida-te, vos.
+117. KAIO: Não precisa agradecer. Você é pai da Esperanza antes de ser piloto, e é essa a parte que eu vou lembrar. Se cuida, vos.
      카이우: 고마워하지 마세요. 당신은 조종사이기 전에 에스페란사의 아버지고, 제가 기억할 부분은 그거예요. 몸조심해요, '보스'.
 
 118. WILMER: Ha, você falou "vos". Tá ficando camba, brasileiro. Vai com Deus.
      윌메르: 하하, '보스'라고 했네요. 캄바가 되어 가는데요, 브라질 양반. 가세요, 하느님과 함께.
 
-### 장면 10 — 호텔 방, 밤 10시 (헬레나의 해석과 리스본으로)
+### 장면 10 — 호텔 방, 밤 10시 (엘레나의 해석과 리스본으로)
 119. TADEU: Já enviei tudo pra Helena, e ela quer falar com a gente por voz agora. Tô chamando por um canal separado, de um aparelho que eu comprei hoje no mercado.
      타데우: 팀장님께 전부 보냈고 지금 음성으로 얘기하고 싶으시대. 오늘 시장에서 산 기기로 별도 채널로 연결 중이야.
 
@@ -410,7 +410,7 @@
 126. TADEU: Eu já pesquisei. A rua existe, fica na zona do porto de Lisboa, e a data cai numa quinta-feira daqui a nove dias. Um endereço, um dia, e a palavra Rosa pode ser um código ou o nome de alguém.
      타데우: 이미 조사했어요. 그 거리는 있고 리스본 항구 구역에 있으며, 날짜는 아흐레 뒤 목요일이에요. 주소 하나, 날짜 하나, 그리고 '로자'는 암호이거나 누군가의 이름일 수 있어요.
 
-127. HELENA: Eu já falei com a inspetora Teresa Salgueiro, da Polícia Judiciária de Portugal, que trabalha em tráfico por via marítima e aérea. Ela aceitou nos receber em Lisboa e tem uma pessoa que quer nos mostrar.
+127. HELENA: Eu já falei com a inspetora Teresa Salgueiro, da Polícia Judiciária de Portugal, que trabalha com tráfico por via marítima e aérea. Ela aceitou nos receber em Lisboa e tem uma pessoa que quer nos mostrar.
      엘레나: 포르투갈 사법경찰의 테레자 살게이루 경감과 이미 얘기했어요. 해상과 항공 밀매를 담당하는 분이고, 리스본에서 우리를 맞기로 했으며 보여 주고 싶은 사람이 있대요.
 
 128. KAIO: E o Wilmer? Eu não quero deixar ele sozinho, principalmente depois do homem de bigode no hangar.

@@ -55,13 +55,13 @@
      카밀라: [스페인어] 제가 걱정하던 게 확인됐네요. 반대편 누군가가 이미 당신 창문을 봤다면 윌메르는 당신이나 저와 직접 얘기할 수 없어요. 직접 접촉은 전부 보이고 들리고 추적될 테니까요.
 
 010. KAIO: Foi exatamente isso que eu concluí no avião, e é por isso que pedi esta reunião pessoalmente, sem telefone, sem mensagem. A Helena me disse que a senhora tem uma ideia de como passar informação sem passar por nós dois.
-     카이우: 비행기에서 제가 내린 결론도 바로 그거고, 그래서 전화도 메시지도 없이 직접 만나자고 했습니다. 헬레나 팀장님이 우리 둘을 거치지 않고 정보를 넘길 방법을 당신이 구상했다고 하더군요.
+     카이우: 비행기에서 제가 내린 결론도 바로 그거고, 그래서 전화도 메시지도 없이 직접 만나자고 했습니다. 엘레나 팀장님이 우리 둘을 거치지 않고 정보를 넘길 방법을 당신이 구상했다고 하더군요.
 
 011. CAMILA: Tengo más que una idea, tengo a un hombre. Se llama don Aurelio, vende flores en la plaza de Paloquemao desde hace cuarenta años y conoce a medio mundo sin que nadie sepa para quién trabaja, porque él trabaja para todos y para nadie.
-     카밀라: [스페인어] 구상 이상이에요, 사람이 있어요. 아우렐리오 씨라고, 파로케마오 광장에서 사십 년째 꽃을 팔고 반쯤 세상 사람을 알지만 누구를 위해 일하는지는 아무도 몰라요. 모두를 위해, 누구도 위해서가 아니니까요.
+     카밀라: [스페인어] 구상 이상이에요, 사람이 있어요. 아우렐리오 씨라고, 파로케마오 광장에서 사십 년째 꽃을 팔고 세상 사람 절반은 알지만 누구를 위해 일하는지는 아무도 몰라요. 모두를 위해, 누구도 위해서가 아니니까요.
 
 012. KAIO: Um vendedor de flores, parece coisa de livro. Mas eu tenho que perguntar, Camila, porque a vida me ensinou a perguntar. Ele joga limpo? Porque se for homem que vende informação para quem pagar mais, ele nos entrega em cinco minutos.
-     카이우: 꽃 장수라니 책 속 얘기 같네요. 하지만 삶이 묻는 법을 가르쳐서 물어야겠어요, 카밀라. 정정당당한 사람인가요? 정보를 더 주는 쪽에 파는 사람이라면 오 분 만에 우리를 넘길 겁니다.
+     카이우: 꽃 장수라니 책 속 얘기 같네요. 하지만 삶이 묻는 법을 가르쳐서 물어야겠어요, 카밀라. 정정당당한 사람인가요? 정보를 돈 더 주는 쪽에 파는 사람이라면 오 분 만에 우리를 넘길 겁니다.
 
 013. CAMILA: Don Aurelio no vende nada que no sea flores, y le diré por qué. Su hijo murió en el conflicto hace años y le debe a mi familia un favor de aquellos que no se cobran. Él me dijo una vez: "Camila, si algún día necesita una puerta, aquí la tiene."
      카밀라: [스페인어] 아우렐리오 씨는 꽃 말고는 아무것도 안 팔아요, 이유를 말씀드리죠. 그분 아들이 몇 해 전 분쟁 중에 죽었고 우리 가족에게 값을 못 받는 종류의 신세를 졌어요. 어느 날 이러셨죠. "카밀라, 문이 필요하면 여기 있소."
@@ -119,7 +119,7 @@
 030. AURELIO: [em espanhol] Camila, mijita, qué alegría verla. Y este señor, ¿es el amigo del que usted me habló? Acérquese, que aquí no muerdo, solo vendo rosas y consejos, y los consejos son gratis.
      아우렐리오: [스페인어] 카밀라, 우리 딸, 반갑구나. 이분이 말했던 친구요? 가까이 오시오, 여기선 물지 않아요. 장미와 충고만 팔고 충고는 공짜지.
 
-031. KAIO: Muito prazer, seu Aurelio. Eu me chamo Kaio e venho do Brasil. Eu vou falar português devagar, e a Camila me ajuda quando a palavra escorregar. O senhor tem uma banca linda, essas flores cheiram a manhã de domingo.
+031. KAIO: Muito prazer, seu Aurelio. Eu me chamo Kaio e venho do Brasil. Eu vou falar português devagar, e a Camila me ajuda quando a palavra escorregar. O senhor tem uma banca linda, essas flores têm cheiro de manhã de domingo.
      카이우: 만나서 반갑습니다, 아우렐리오 씨. 카이우이고 브라질에서 왔습니다. 천천히 포르투갈어로 말씀드리고 단어가 미끄러지면 카밀라가 도와줄 겁니다. 가판이 아름답네요, 꽃에서 일요일 아침 냄새가 나요.
 
 032. AURELIO: [em espanhol] Qué bonito habla el portugués, parece una canción de cuna. Pero dígame, ¿qué necesita? Porque un brasileño con una colombiana en una plaza a las nueve de la mañana no viene a comprar claveles.
@@ -137,7 +137,7 @@
 036. AURELIO: [em espanhol] Eso es lo que dicen todos, y después la historia sigue su camino sin ellos. Pero usted no me miente, joven, se lo veo en los ojos. Dígame, ¿contra quién es esto?
      아우렐리오: [스페인어] 다들 그렇게 말하고 이야기는 그들 없이 흘러가지. 하지만 젊은이는 거짓말하지 않아, 눈에 보여. 말해 보시오, 이건 누구를 상대로 하는 일이오?
 
-037. CAMILA: Contra los que mataron a su hijo, don Aurelio, o contra los que se parecen a ellos. Gente que usa aviones pequeños, camuflan cargas y compran silencio. Gente que no da la cara y se esconde detrás de una sociedad con nombre de jardín.
+037. CAMILA: Contra los que mataron a su hijo, don Aurelio, o contra los que se parecen a ellos. Gente que usa aviones pequeños, camufla cargas y compra silencio. Gente que no da la cara y se esconde detrás de una sociedad con nombre de jardín.
      카밀라: [스페인어] 당신 아들을 죽인 자들, 아니면 그들을 닮은 자들을 상대로요, 아우렐리오 씨. 소형기를 쓰고 짐을 위장하고 침묵을 사는 자들이에요. 얼굴을 안 보이고 정원 이름의 회사 뒤에 숨는 자들이죠.
 
 038. AURELIO: [em espanhol] Entonces cuente conmigo, pero con una condición. Que nadie me pague, porque si me pagan, dejo de ser puerta y me vuelvo mercancía. Yo les doy una mano por mi hijo, no por un sueldo.
@@ -196,7 +196,7 @@
      카밀라: [스페인어] 조카는 이모가 외국 고객 주문을 옮겨 적어 달라고 하고 간단한 일에 돈을 잘 받는다는 것만 알아요. 조종사도 브라질도 우리가 얘기하는 어떤 것도 몰라요.
 
 056. TADEU: Isso é o que a gente chama de elo cego, e é bom, desde que ele continue cego. Kaio, tem uma última coisa, e é mais chata. A regra do silêncio, se o Wilmer pedir flor duas vezes no mesmo dia, ninguém responde, o canal fecha por quarenta e oito horas.
-     타데우: 그게 맹점 고리라는 건데 계속 눈먼 상태라면 좋은 거야. 카이우, 마지막으로 더 귀찮은 게 있어. 침묵 규칙이야. 윌메르가 같은 날 꽃을 두 번 주문하면 아무도 답하지 않고 채널은 사십팔 시간 닫혀.
+     타데우: 그게 눈먼 고리라는 건데 계속 눈먼 상태라면 좋은 거야. 카이우, 마지막으로 더 귀찮은 게 있어. 침묵 규칙이야. 윌메르가 같은 날 꽃을 두 번 주문하면 아무도 답하지 않고 채널은 사십팔 시간 닫혀.
 
 057. KAIO: Duas encomendas no mesmo dia significa pânico ou armadilha, e nos dois casos o certo é fechar a porta. Gostei, Tadeu. A tabela é um poema, só falta a gente não errar a cor na hora H.
      카이우: 같은 날 두 번 주문은 공황이거나 함정이고 두 경우 다 문을 닫는 게 맞아. 마음에 들어, 타데우. 표는 시야, 결정적 순간에 색만 안 틀리면 돼.
@@ -206,7 +206,7 @@
 
 ### 장면 5 — 라 칸델라리아 근처 식당, 점심 (콜롬비아식 점심, 종교와 유머)
 059. MESEIRA: [em espanhol] Buenas tardes, ¿qué van a ordenar? El ajiaco de hoy está espectacular, con alcaparras, crema y aguacate, y lo servimos con arroz blanco aparte.
-     직원: [스페인어] 안녕하세요, 무엇을 주문하시겠어요? 오늘 아히아코가 훌륭해요, 케이퍼, 크림, 아푸에르투 수우도를 곁들였고 흰쌀밥은 따로 나갑니다.
+     직원: [스페인어] 안녕하세요, 무엇을 주문하시겠어요? 오늘 아히아코가 훌륭해요, 케이퍼, 크림, 아보카도를 곁들였고 흰쌀밥은 따로 나갑니다.
 
 060. KAIO: Vou querer o ajiaco, e se a senhora me disser que dá para repetir, eu aceito já. Aqui no frio de Bogotá a gente tem que comer como se estivesse protegendo a vida de quem a gente ama.
      카이우: 아히아코로 할게요, 더 달라고 해도 된다면 지금 수락하죠. 보고타의 추위 속에서는 사랑하는 사람의 목숨을 지키듯 먹어야 하니까요.
@@ -244,7 +244,7 @@
 071. CAMILA: [em espanhol] Ja, qué buena, y qué parecida a la realidad. Le voy a robar la broma para mi tío, que es concejal y todavía no entiende por qué la gente no le aplaude cuando entra a un restaurante.
      카밀라: [스페인어] 하하, 훌륭하고 현실과 닮았네요. 삼촌에게 써먹을게요, 시의원인데 식당에 들어갈 때 왜 사람들이 박수 안 치는지 아직 이해 못 하는 분이거든요.
 
-072. KAIO: Usa à vontade, a cara de pau da política é patrimônio da humanidade, não tem dono. Agora, se a senhora me permite, eu vou terminar esse ajiaco antes que ele esfrie e me deixe com saudade do verão de Santa Cruz.
+072. KAIO: Use à vontade, a cara de pau da política é patrimônio da humanidade, não tem dono. Agora, se a senhora me permite, eu vou terminar esse ajiaco antes que ele esfrie e me deixe com saudade do verão de Santa Cruz.
      카이우: 마음껏 쓰세요, 정치의 뻔뻔함은 인류 유산이라 주인이 없어요. 괜찮다면 식어서 산타크루스의 여름이 그리워지기 전에 아히아코를 끝낼게요.
 
 ### 장면 6 — 호텔 방, 저녁 (루이자·이카루와의 가족 통화, 축구와 유머)
@@ -267,7 +267,7 @@
      카이우: 이봐, 우리 집 앞에서 우리 팀을 그렇게 말하면 안 되지, 그것도 전화로, 꿀밤도 못 때리는 상황에서. 아줄랑에겐 영혼이 있고 모자란 건 왼쪽 미드필더야.
 
 079. ÍCARO: Ha, ha, a alma do time deve estar de férias, então. Mas me conta, como foi com o piloto? A Luíza falou que você estava com um cara de aviação, e a minha curiosidade de logística já acordou.
-     이카루: 하하, 팀의 영혼은 휴가 중이겠네요. 그런데 얘기해 줘요, 조종사와는 어땠어요? 누나가 매형이 항공 쪽 사람과 있다고 했고 제 물류 호기심이 깼어요.
+     이카루: 하하, 팀의 영혼은 휴가 중이겠네요. 그런데 얘기해 줘요, 조종사와는 어땠어요? 누나가 매형이 항공 쪽 사람과 있다고 했고 제 물류 호기심이 깨어났어요.
 
 080. KAIO: Foi uma conversa bem prosaica, Ícaro, um sujeito reclamando do preço de combustível e do mau humor da fiscalização. Aviação pequena é tudo a mesma lamúria, de qualquer país.
      카이우: 아주 평범한 대화였어, 이카루. 연료 값과 단속 당국의 까칠함을 불평하는 사람이야. 소형 항공은 어느 나라든 같은 푸념이지.
@@ -287,7 +287,7 @@
 085. LUÍZA: Te amo também. Dorme bem e come a sopa que a sua mãe mandar. Beijo, meu bem.
      루이자: 나도 사랑해. 잘 자고 어머님이 보내 주시는 수프도 먹어. 뽀뽀, 내 사랑.
 
-### 장면 7 — 호텔 방, 밤 (헬레나와 보안 통화, 계획 승인과 의심 공유)
+### 장면 7 — 호텔 방, 밤 (엘레나와 보안 통화, 계획 승인과 의심 공유)
 086. HELENA: Boa noite, Kaio. Recebi o relatório do Tadeu sobre o canal de flores, e devo admitir que tive vontade de rir e de chorar ao mesmo tempo. Parece coisa de novela mexicana, mas a lógica é sólida.
      엘레나: 안녕, 카이우. 타데우의 꽃 채널 보고서를 받았는데 웃고 싶기도 울고 싶기도 했어요. 멕시코 드라마 같지만 논리는 탄탄해요.
 
@@ -307,7 +307,7 @@
      카이우: 저도 걱정됩니다. 세 가지 가설을 세웠어요. 윌메르가 말했거나, 누가 카페 테이블을 도청했거나, 시각과 장소를 알면서 현장에 없어도 되는 먼 곳 사람에게서 샜거나요.
 
 092. HELENA: A terceira hipótese é a que eu menos gosto e mais temo. Kaio, vou ser franca, estamos numa posição em que quem sabe do plano é muito pouca gente. Você, eu, o Tadeu, a Camila, o Ícaro com os dados logísticos, e o diretor da Divisão.
-     엘레나: 세 번째 가설이 가장 싫고 가장 두려워요. 카이우, 솔직히 말해 우리는 계획을 아는 사람이 아주 적은 위치예요. 당신, 나, 타데우, 카밀라, 물류 자료를 가진 이카루, 그리고 국 부장이죠.
+     엘레나: 세 번째 가설이 가장 싫고 가장 두려워요. 카이우, 솔직히 말해 우리는 계획을 아는 사람이 아주 적은 위치예요. 당신, 나, 타데우, 카밀라, 물류 자료를 가진 이카루, 그리고 국장이죠.
 
 093. KAIO: Inclui o Ícaro na lista, dona Helena, e eu sei o que isso significa para a senhora, e para a minha mulher. Mas eu prefiro não puxar o fio da meada antes de ter uma prova que sustente. Se eu errar, destruo uma família para nada.
      카이우: 이카루를 목록에 넣으시는군요, 팀장님. 팀장님과 제 아내에게 그것이 무슨 의미인지 압니다. 하지만 근거가 될 증거 전에 실마리를 당기고 싶지 않아요. 틀리면 아무 이유 없이 가족을 파괴합니다.
@@ -438,5 +438,5 @@
      타데우: 아니면 둘 다겠지. 오레스치스의 말이 떠올라, 낯선 사람을 의심하지만 우리를 넘기는 건 늘 아는 사람이라고. 미안해, 카이우, 밤이 길 거야, 나는 커피를 지킬게.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 꽃 암호 체계(해바라기=위험, 흰 장미=취소 등), 회색 오토바이와 부분 번호판, 이카루가 호텔 위치를 캐묻는 대화, 헬레나의 용의자 목록(이카루 포함 가능성 시사하되 확정 아님), 테레자가 말한 연필 참조 번호와 "물류 우편함"을 거친 보고서 경로.
+- 복선: 꽃 암호 체계(해바라기=위험, 흰 장미=취소 등), 회색 오토바이와 부분 번호판, 이카루가 호텔 위치를 캐묻는 대화, 엘레나의 용의자 목록(이카루 포함 가능성 시사하되 확정 아님), 테레자가 말한 연필 참조 번호와 "물류 우편함"을 거친 보고서 경로.
 - 다음 화로 이어지는 끈: 카이우가 보고타 채널을 마무리하고 리스본으로 이동해 테레자와 위조 선적 서류(종이·도장·참조 번호)를 직접 검증한다. 윌메르의 비행은 목요일.

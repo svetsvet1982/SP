@@ -14,7 +14,7 @@
 - **estar na corda bamba** — 아슬아슬한 처지에 있다
 - **pisar em ovos** — 조심조심 행동하다
 - **abrir o jogo** — 속셈이나 사실을 솔직히 밝히다
-- **fuso horário** — 시차 (fuso horário)
+- **fuso horário** — 시차
 - **fechar negócio** — 거래를 성사시키다
 - **nas entrelinhas** — 행간에, 말하지 않은 뜻 속에
 - **comissão de consultoria** — 컨설팅 수수료(명목상의 대가)
@@ -41,7 +41,7 @@
      엘레나: 좋아요. 이제 무너뜨리는 질문이에요. 법학을 공부하셨다고요. 어디서, 그리고 회사법 교수는 누구였나요? 답이 바뀌는지 보려고 같은 질문을 다른 모양으로 두 번 더 할 거예요.
 
 006. KAIO: Faculdade de Direito do Largo de São Francisco, turma de dois mil e dois, professor doutor Almeida Prado. Se a senhora perguntar de novo daqui a dez minutos, vai ouvir a mesma coisa, com as mesmas palavras.
-     카이우: 라르구 지 상 프란시스쿠 법학부, 이천이 년 입학, 알메이다 프라두 박사 교수님입니다. 십 분 뒤에 다시 물으셔도 같은 말, 같은 단어로 들으실 겁니다.
+     카이우: 라르구 지 상 프란시스쿠 법학부, 2002년 입학, 알메이다 프라두 박사 교수님입니다. 십 분 뒤에 다시 물으셔도 같은 말, 같은 단어로 들으실 겁니다.
 
 007. HELENA: Ótimo, esse é o primeiro princípio do interrogatório: a resposta não muda quando a pergunta muda de roupa. Segundo princípio: responda só o que foi perguntado. Quem fala demais abre portas que ninguém pediu pra abrir.
      엘레나: 훌륭해요. 그게 심문의 첫째 원칙이에요. 질문이 옷을 갈아입어도 답은 바뀌지 않아요. 둘째 원칙은 물은 것에만 답하는 거예요. 말이 많은 사람은 아무도 열라고 하지 않은 문을 열어요.
@@ -61,8 +61,8 @@
 012. KAIO: Tá certo. Eu vou pisar em ovos com a intérprete, porque se ela estiver ali pra relatar tudo ao diretor, qualquer comentário meu vira fofoca de corredor.
      카이우: 알겠어요. 통역사에게는 살얼음 걷듯 할게요. 그녀가 이사에게 모든 걸 보고하려고 있는 거라면 제 말 한마디가 복도 소문이 되니까요.
 
-013. HELENA: Exatamente. E me lembre: nunca fale português ao telefone com o Tadeu ou comigo quando houver alguém perto do quarto. Use o código da coluna de esportes: "O Azulão perdeu" é gente demais por perto, "o Azulão empatou" é tudo normal.
-     엘레나: 맞아요. 그리고 상기시켜 줘요. 방 근처에 누가 있으면 타데우나 저와 통화할 때 포르투갈어로 말하지 마요. 스포츠면 암호를 써요. "아줄랑이 졌다"는 주변에 사람이 너무 많다는 뜻이고 "아줄랑이 비겼다"는 이상 없다는 뜻이에요.
+013. HELENA: Exatamente. E lembre-se: nunca fale português ao telefone com o Tadeu ou comigo quando houver alguém perto do quarto. Use o código da coluna de esportes: "O Azulão perdeu" é gente demais por perto, "o Azulão empatou" é tudo normal.
+     엘레나: 맞아요. 그리고 기억해요. 방 근처에 누가 있으면 타데우나 저와 통화할 때 포르투갈어로 말하지 마요. 스포츠면 암호를 써요. "아줄랑이 졌다"는 주변에 사람이 너무 많다는 뜻이고 "아줄랑이 비겼다"는 이상 없다는 뜻이에요.
 
 014. KAIO: Entendi, isso eu tiro de letra. Última pergunta do ensaio, doutora: e se o diretor perguntar de onde veio o meu interesse por contratos de obras? Conto que trabalhei sete anos em auditoria numa construtora média em Campinas e vi uma obra pública parar por causa de uma cláusula mal escrita. Parece verdade porque é verdade, só que de outra pessoa.
      카이우: 알겠어요, 그건 거뜬해요. 연습 마지막 질문입니다, 박사님. 이사가 공사 계약에 관심을 갖게 된 계기를 물으면 어떡하죠? 캄피나스의 중견 건설사에서 감사 일을 칠 년 했고 계약 조항 하나 때문에 공공 공사가 멈추는 걸 봤다고 말하겠어요. 진짜처럼 들리는 건 진짜이기 때문인데, 다른 사람의 이야기일 뿐이죠.
@@ -90,7 +90,7 @@
      사미라: 그럼 카리오카세요? 회사에서는 상파울루 분이라고 하던데요. 그냥 궁금해서 묻는 거예요, 방금 "s" 발음 때문에 헷갈렸거든요.
 
 022. KAIO: Boa observação. Eu nasci em Niterói, estudei em São Paulo e morei vinte anos lá. O sotaque da gente vira uma sopa. Quem me escuta na rua acha que sou de qualquer lugar.
-     카이우: 좋은 관찰이에요. 저는 니테로이에서 태어나 상파울루에서 공부하고 20년을 살았어요. 억양이 수프가 되죠. 길에서 들으면 아무 데나 출신으로 보여요.
+     카이우: 좋은 관찰이에요. 저는 니테로이에서 태어나 상파울루에서 공부하고 20년을 살았어요. 억양이 이것저것 섞인 수프가 돼요. 길에서 들으면 아무 데나 출신으로 보여요.
 
 023. SAMIRA: Entendi, a lenda do homem sem sotaque. Mas, falando sério, o senhor tem cuidado com o que diz. Eu trabalho há dez anos com gente de empresa grande e quem escolhe tanto as palavras costuma ter algo a proteger.
      사미라: 아, 억양 없는 남자의 설정이군요. 그런데 진지하게, 말을 아주 신중히 고르시네요. 10년간 대기업 사람들과 일했는데 단어를 그렇게 고르는 사람은 보통 지킬 게 있더라고요.
@@ -116,39 +116,39 @@
 
 ### 장면 3 — 호텔 객실, 밤 (네이지 부인의 전화, 시차)
 030. NEIDE: Meu filho, você comeu? Eu sei que você está longe, a Luíza me contou, mas não me disse pra onde. Eu fiquei olhando o mapa do mundo na parede da cozinha e rezando.
-     네이지 부인: 아들아, 밥은 먹었니? 네가 멀리 있다는 건 루이자가 말해 줬는데 어디인지는 말 안 하더구나. 부엌 벽의 세계 지도를 보며 기도했다.
+     네이지: 아들아, 밥은 먹었니? 네가 멀리 있다는 건 루이자가 말해 줬는데 어디인지는 말 안 하더구나. 부엌 벽의 세계 지도를 보며 기도했다.
 
-031. KAIO: Comi sim, mãe, comi uma carne com arroz que estava ótima. A senhora está acordada a essa hora? Aí já deve ser mais de meia-noite, porque o fuso horário é enorme.
-     카이우: 먹었어요, 엄마. 맛있는 고기랑 밥을 먹었어요. 이 시간에 안 주무세요? 거기는 자정이 넘었을 텐데요, 시차가 엄청나거든요.
+031. KAIO: Comi sim, mãe, comi uma carne com arroz que estava ótima. Que horas são aí? Aqui já passa da meia-noite, porque o fuso horário é enorme.
+     카이우: 먹었어요, 엄마. 맛있는 고기랑 밥을 먹었어요. 거기는 몇 시예요? 여기는 자정이 넘었어요, 시차가 엄청나거든요.
 
 032. NEIDE: São seis da tarde aqui, meu filho, a missa das sete ainda não começou. Eu acordo cedo mesmo. Você está num país de que religião? Eu pergunto porque quero saber a quem agradecer.
-     네이지 부인: 여기는 오후 6시란다, 아들아. 7시 미사가 아직 시작도 안 했어. 어차피 일찍 일어나고. 그 나라는 무슨 종교의 나라니? 누구에게 감사해야 할지 알고 싶어서 묻는 거야.
+     네이지: 여기는 오후 6시란다, 아들아. 7시 미사가 아직 시작도 안 했어. 어차피 일찍 일어나고. 그 나라는 무슨 종교의 나라니? 누구에게 감사해야 할지 알고 싶어서 묻는 거야.
 
 033. KAIO: Mãe, a senhora agradece a Deus e fica tudo bem, que Deus é um só pra todo mundo. Aqui o povo é muito religioso, as lojas fecham na hora da oração e todo mundo é muito educado comigo.
      카이우: 엄마, 하느님께 감사드리면 돼요, 하느님은 모두에게 한 분이시니까요. 여기 사람들은 아주 신앙심이 깊어서 기도 시간에는 가게가 문을 닫고 저에게도 다들 예의 바르게 대해요.
 
 034. NEIDE: Eu respeito muito. A dona Cleuza me ensinou que quem reza, de qualquer jeito, não faz mal a ninguém. Ela rezou por você no culto de quarta, sabia? Eu fiquei comovida, quase chorei de novo.
-     네이지 부인: 존중하고 말고. 클레우자가 가르쳐 줬단다, 어떤 식으로든 기도하는 사람은 아무에게도 해를 끼치지 않는다고. 수요 예배에서 널 위해 기도했다는구나. 감동받아서 또 울 뻔했다.
+     네이지: 존중하고 말고. 클레우자가 가르쳐 줬단다, 어떤 식으로든 기도하는 사람은 아무에게도 해를 끼치지 않는다고. 수요 예배에서 널 위해 기도했다는구나. 감동받아서 또 울 뻔했다.
 
 035. KAIO: Manda um abraço pra ela, e diz que eu pago um almoço quando voltar. E o Tijuca? Aqui eu perdi o jogo, não consegui sinal nenhum na televisão do hotel, só canal de notícias.
      카이우: 클레우자 아주머니께 포옹 전해 주시고, 돌아가면 점심 산다고 하세요. 치주카는요? 여기선 경기를 못 봤어요. 호텔 텔레비전에서 신호가 하나도 안 잡히고 뉴스 채널뿐이거든요.
 
 036. NEIDE: Perdeu de dois a um, filho, com um gol irregular no fim. Eu gritei tanto que o vizinho do andar de baixo bateu no teto com o cabo da vassoura. Ele é torcedor do outro time, então eu acho que foi de propósito.
-     네이지 부인: 2대 1로 졌다, 아들아, 막판에 부정 득점이 났어. 내가 너무 소리쳐서 아래층 이웃이 빗자루 자루로 천장을 쳤단다. 그 사람은 상대 팀 팬이니 일부러 그런 것 같다.
+     네이지: 2대 1로 졌다, 아들아, 막판에 반칙성 골이 들어갔어. 내가 너무 소리쳐서 아래층 이웃이 빗자루 자루로 천장을 쳤단다. 그 사람은 상대 팀 팬이니 일부러 그런 것 같다.
 
 037. KAIO: Era o único jeito de ele comemorar sem ser mal-educado. Mãe, eu vou desligar porque a ligação internacional é cara e eu preciso dormir. Amanhã tenho uma reunião cedo.
      카이우: 그 사람이 예의 없이 굴지 않고 기뻐할 유일한 방법이었겠네요. 엄마, 국제 전화는 비싸고 저도 자야 해서 끊을게요. 내일 아침 일찍 회의가 있어요.
 
 038. NEIDE: Vai, meu filho, vai dormir. Deus te abençoe e te traga de volta. E bota um agasalho, que lugar de deserto é quente de dia e frio de noite. Eu vi isso numa reportagem de domingo.
-     네이지 부인: 그래, 아들아, 가서 자라. 하느님이 널 축복하고 돌려보내 주시길. 그리고 겉옷 입어라, 사막은 낮에 덥고 밤에 춥단다. 일요일 방송에서 봤어.
+     네이지: 그래, 아들아, 가서 자라. 하느님이 널 축복하고 돌려보내 주시길. 그리고 겉옷 입어라, 사막은 낮에 덥고 밤에 춥단다. 일요일 방송에서 봤어.
 
 039. KAIO: Eu visto, mãe, prometo. A senhora também se cuida e não deixa a pressão subir por causa de gol roubado. Beijo, até amanhã.
-     카이우: 입을게요, 엄마, 약속해요. 엄마도 몸 챙기시고 부정 득점 때문에 혈압 오르지 않게 하세요. 뽀뽀, 내일 또 전화드릴게요.
+     카이우: 입을게요, 엄마, 약속해요. 엄마도 몸 챙기시고 억울한 골 때문에 혈압 오르지 않게 하세요. 뽀뽀, 내일 또 전화드릴게요.
 
 
 ### 장면 4 — 호텔 식당, 이튿날 정오 (사미라, 질베르투와 점심)
 040. GILBERTO: Doutor Ricardo, finalmente! Eu sou o Gilberto Santana. Peço desculpa por não ter ido buscar o senhor no aeroporto, mas a agenda aqui é uma loucura. Sente, sente, vamos almoçar antes da reunião.
-     질베르투: 히카르두 박사님, 드디어! 질베르투 삼파이우입니다. 공항에 못 나가서 죄송합니다. 여기 일정이 정신없어서요. 앉으세요, 앉으세요, 회의 전에 점심부터 합시다.
+     질베르투: 히카르두 박사님, 드디어! 질베르투 산타나입니다. 공항에 못 나가서 죄송합니다. 여기 일정이 정신없어서요. 앉으세요, 앉으세요, 회의 전에 점심부터 합시다.
 
 041. KAIO: Muito prazer, senhor Gilberto. A culpa foi minha de chegar cansado, e a Samira foi uma ótima anfitriã. Ela me explicou como funciona o ritual do chá, que eu confesso não conhecer.
      카이우: 반갑습니다, 질베르투 씨. 지쳐서 도착한 제 탓이고, 사미라가 훌륭한 안내자였어요. 차 의식이 어떻게 진행되는지 설명해 줬는데 솔직히 몰랐거든요.
@@ -165,8 +165,8 @@
 045. KAIO: Nem um, nem outro. Eu sou de um time pequeno, de pouca glória e muito sofrimento. Meu pai me levou ao estádio quando eu tinha seis anos, e desde então eu pago essa promessa com juros.
      카이우: 둘 다 아니에요. 저는 영광은 적고 고난은 많은 작은 팀 팬이에요. 여섯 살 때 아버지가 경기장에 데려갔고, 그 뒤로 그 약속을 이자까지 쳐서 갚고 있죠.
 
-046. GILBERTO: Ah, esse sofrimento eu entendo! Gremista é assim, a gente nasce com tristeza e aprende a sorrir de lado. Mas agora falando de coisa séria: a minuta do aditivo que eu te mandei, o senhor leu?
-     질베르투: 아, 그 고난은 이해해요! 그레미우 팬이 그렇죠, 슬픔을 안고 태어나 비스듬히 웃는 법을 배우니까. 이제 진지한 얘기를 하자면, 제가 보낸 부가 계약 초안은 읽으셨나요?
+046. GILBERTO: Ah, esse sofrimento eu entendo! Gremista é assim, a gente nasce com tristeza e aprende a sorrir de lado. Mas agora falando de coisa séria: a minuta do aditivo que eu mandei, o senhor leu?
+     질베르투: 아, 그 고난은 이해해요! 그레미우 팬이 그렇죠, 슬픔을 안고 태어나 비스듬히 웃는 법을 배우니까. 이제 진지한 얘기를 하자면, 제가 보낸 추가 합의서 초안은 읽으셨나요?
 
 047. KAIO: Li de cabo a rabo no avião. Tenho algumas observações sobre a cláusula de pagamento e sobre o anexo técnico, mas prefiro discutir isso depois do almoço, sem a pressão da mesa.
      카이우: 비행기에서 처음부터 끝까지 읽었습니다. 지급 조항과 기술 별첨에 몇 가지 의견이 있지만 식탁의 압박 없이 점심 후에 논의하고 싶어요.
@@ -175,7 +175,7 @@
      질베르투: 좋아요, 감이 정확하시네요. 그리고 박사님, 솔직히 말씀드리죠. 오늘 서명은 회사에 중요하고 준법 보고서가 깨끗하게 나와야 합니다. 무슨 뜻인지 아시겠죠?
 
 049. KAIO: Entendo que o senhor quer um relatório limpo, e o meu trabalho é dizer se ele está limpo, não deixá-lo limpo. É uma diferença sutil, mas é a diferença entre consultoria e maquiagem.
-     카이우: 깨끗한 보고서를 원하신다는 건 이해합니다. 제 일은 깨끗한지 말하는 것이지 깨끗하게 만드는 게 아니에요. 미묘한 차이지만 컨설팅과 화장술의 차이죠.
+     카이우: 깨끗한 보고서를 원하신다는 건 이해합니다. 제 일은 깨끗한지 말하는 것이지 깨끗하게 만드는 게 아니에요. 미묘한 차이지만 컨설팅과 화장칠의 차이죠.
 
 050. GILBERTO: Bem dito, bem dito. Eu gosto de profissional que tem espinha dorsal. Mas lembre-se de que o senhor Karim é um sócio importante e pode ter uma visão diferente do que é "limpo".
      질베르투: 맞는 말씀이에요. 척추가 있는 전문가가 좋습니다. 하지만 카림 씨는 중요한 파트너이고 "깨끗하다"에 대해 다른 관점을 가졌을 수 있다는 점을 기억하세요.
@@ -201,7 +201,7 @@
      카이우: 이런, 상황이 달라지네요. 그러니 가족 추천으로 고용됐을 수 있고 이사에게 충성해서 반드시 온 건 아니겠군요. 사촌이 회사에 있는 사람의 충성은 복잡하죠.
 
 057. TADEU: Pois é, visse? Pode ser um motivo pra ela te proteger ou te entregar. Outra coisa: a Pilar Engenharia tem um sócio oculto numa empresa de consultoria em Dubai, e a minuta de hoje cita uma consultoria com nome parecido.
-     타데우: 그렇죠, 아시죠? 그녀가 당신을 보호할 이유일 수도, 넘길 이유일 수도 있어요. 또 하나, 필라 엔지니어링에는 두바이 컨설팅 회사에 숨은 파트너가 있고, 오늘 초안에 이름이 비슷한 컨설팅이 나와요.
+     타데우: 그렇죠, 아시죠? 그녀가 당신을 보호할 이유일 수도, 넘길 이유일 수도 있어요. 또 하나, 필라르 엔지니어링에는 두바이 컨설팅 회사에 숨은 파트너가 있고, 오늘 초안에 이름이 비슷한 컨설팅이 나와요.
 
 058. KAIO: Isso eu tenho que confirmar com os meus próprios olhos. Se aparecer uma comissão de consultoria sem serviço descrito, aí a gente tem o elo que a Helena queria.
      카이우: 그건 제 눈으로 확인해야겠네요. 서비스 내용 없는 컨설팅 수수료가 나오면 엘레나가 원하던 고리가 생기는 거죠.
@@ -210,13 +210,13 @@
      타데우: 맞아요. 그리고 주의하세요, 회의실에서 촬영도 많은 필기도 안 돼요. 너무 많이 쓰면 기록하는 것처럼 보이고 그게 의심을 사요. 숫자를 외워요.
 
 060. KAIO: Vou usar o velho método do palácio de memória: cada número vai virar uma parte do meu bairro lá na Tijuca. A comissão fica na padaria, o prazo na esquina da escola, e assim por diante.
-     카이우: 오래된 기억의 궁전 방법을 쓰겠습니다. 각 숫자가 투카 동네의 한 장소가 되는 거죠. 수수료는 빵집에, 기한은 학교 모퉁이에 두는 식으로요.
+     카이우: 오래된 기억의 궁전 방법을 쓰겠습니다. 각 숫자가 치주카 동네의 한 장소가 되는 거죠. 수수료는 빵집에, 기한은 학교 모퉁이에 두는 식으로요.
 
 061. TADEU: Arretado! E se o Karim perguntar algo que você não sabe, não invente. Diga "eu verifico e retorno". Esse tipo de frase é o ouro de um consultor, porque ninguém desconfia de quem promete verificar.
-     타데우: 멋져요! 카림이 모르는 걸 물으면 지어내지 마요. "확인하고 답하겠습니다"라고 해요. 그런 문장은 컨설턴트의 금덩이예요, 확인하겠다는 사람을 아무도 의심하지 않거든요.
+     타데우: 멋져요! 카림이 모르는 걸 물으면 지어내지 마요. "확인하고 연락드리겠습니다"라고 해요. 그런 문장은 컨설턴트의 금덩이예요, 확인하겠다는 사람을 아무도 의심하지 않거든요.
 
 062. KAIO: Verificar e retornar. Guardei. E me avisa se o Bruno disser alguma coisa sobre o Marcos. Eu fiquei com a cabeça dividida entre Riad e aquela casinha em Brasília.
-     카이우: 확인하고 답한다. 기억했어요. 그리고 브루누가 마르쿠스 얘기를 하면 알려 줘요. 머릿속이 리야드와 브라질리아의 그 작은 집 사이에서 갈라져 있어요.
+     카이우: 확인하고 연락드린다. 기억했어요. 그리고 브루누가 마르쿠스 얘기를 하면 알려 줘요. 머릿속이 리야드와 브라질리아의 그 작은 집 사이에서 갈라져 있어요.
 
 063. TADEU: O Bruno disse que a rua está calma, mas um carro cinza passou duas vezes na frente da casa. Já peguei a placa e estou rodando no sistema. Eu ligo de volta assim que tiver resposta.
      타데우: 브루누 말로는 거리가 조용하지만 회색 차가 집 앞을 두 번 지나갔대요. 번호판 따서 시스템에 돌리는 중이에요. 결과 나오면 바로 다시 전화할게요.
@@ -276,7 +276,7 @@
      카림: [아랍어로] 박사님은 꼼꼼하시고 그건 좋은 일입니다. 하지만 서류를 많이 요구하는 사람은 때로 거래를 적게 원한다는 걸 기억하세요. 이렇게 합시다. 제가 메모를 가져오고 그 대신 나머지는 오늘 마무리합니다.
 
 081. SAMIRA: O senhor Karim elogia o rigor, mas observa que quem pede muito papel às vezes quer pouco negócio. Ele propõe trazer o memorando e, em troca, fechar o restante hoje.
-     사미라: 카림 씨가 꼼꼼함을 칭찬하되, 서류를 많이 요구하는 사람은 때로 거래를 적게 원한다고 말합니다. 메모를 가져오고 그 대신 나머지를 오늘 마무리하자고 제안하세요.
+     사미라: 카림 씨가 꼼꼼함을 칭찬하되, 서류를 많이 요구하는 사람은 때로 거래를 적게 원한다고 말합니다. 메모를 가져오고 그 대신 나머지를 오늘 마무리하자고 제안합니다.
 
 082. KAIO: Aceito a troca, desde que o memorando seja anexado antes da assinatura, não depois. Posso esperar quinze minutos, e aproveito pra repassar a cláusula de pagamento com o senhor Gilberto.
      카이우: 그 교환을 받아들입니다, 메모가 서명 뒤가 아니라 전에 첨부된다는 조건으로요. 15분 기다릴 수 있고, 그동안 질베르투 씨와 지급 조항을 다시 살피겠습니다.
@@ -290,7 +290,7 @@
 
 ### 장면 7 — 같은 회의실, 오후 3시 (서명 장면과 별도 서한)
 085. GILBERTO: Doutor, o memorando chegou. Está datado de abril de dois mil e vinte e quatro, assinado por mim e pelo representante da Pilar. Dê uma olhada com a calma que o senhor quiser.
-     질베르투: 박사님, 메모가 도착했습니다. 2024년 4월자이고 저와 필라 대표가 서명했어요. 원하는 만큼 차분히 보세요.
+     질베르투: 박사님, 메모가 도착했습니다. 2024년 4월자이고 저와 필라르 대표가 서명했어요. 원하는 만큼 차분히 보세요.
 
 086. KAIO: Obrigado. Reparei que a data é dezessete de abril, a mesma do arquivo digital que me mostraram. O papel parece novo, mas isso é natural, uma cópia recente. Vou registrar no relatório que recebi o documento às três da tarde.
      카이우: 감사합니다. 날짜가 4월 17일이고, 제가 본 디지털 파일과 같네요. 종이가 새것 같지만 최근 복사본이라 자연스러워요. 오후 3시에 문서를 받았다고 보고서에 기록하겠습니다.
@@ -311,7 +311,7 @@
      카이우: 압박은 이해합니다, 질베르투 씨. 하지만 사람들이 보고 싶지 않아 하는 걸 보라고 저를 고용하셨어요. 서한을 빨리 한 번 보면 다음 주에 같은 질문을 또 하지 않아도 됩니다.
 
 092. KARIM: [em árabe] Deixe o doutor ler. Um homem que não tem nada a esconder não teme a leitura. Mas que ele leia aqui, na minha frente, sem tirar o papel da mesa.
-     카림: [아랍어로] 박사님이 읽게 두시오. 숨길 게 없는 사람은 읽는 걸 두려워하지 않습니다. 다만 제 앞에서, 종이를 탁자에서 치우지 않고 읽게 하십시오.
+     카림: [아랍어로] 박사님이 읽게 하십시오. 숨길 게 없는 사람은 읽는 걸 두려워하지 않습니다. 다만 제 앞에서, 종이를 탁자에서 치우지 않고 읽게 하십시오.
 
 093. SAMIRA: O senhor Karim autoriza a leitura, mas pede que seja feita aqui, na frente dele, sem retirar o papel da mesa.
      사미라: 카림 씨가 읽는 것을 허락하지만 그의 앞, 이 자리에서 종이를 탁자에서 치우지 않고 읽어 달라고 하십니다.
@@ -346,7 +346,7 @@
      사미라: 노게이라 박사님, 차가 오기 전에 잠깐 얘기해도 될까요? 회의에 관한 건데 질베르투 씨가 듣지 않았으면 해서요.
 
 103. KAIO: Claro, Samira. Estou aqui, com o meu chá frio na mão e a minha paciência quente. Pode falar, que eu escuto.
-     카이우: 물론이죠, 사미라. 차가운 차를 들고 따뜻한 인내심으로 여기 있어요. 말해요, 듣고 있을게요.
+     카이우: 물론이죠, 사미라. 식은 차를 들고 뜨끈한 인내심으로 여기 있어요. 말해요, 듣고 있을게요.
 
 104. SAMIRA: Na carta que o senhor leu, o nome Bússola Advisory me chamou atenção. Eu traduzi para a Alvorada, semanas atrás, uma correspondência em que o nome aparecia ligado a um endereço em Brasília.
      사미라: 박사님이 읽은 서한에서 부솔라 어드바이저리라는 이름이 눈에 띄었어요. 몇 주 전 알보라다를 위해 번역한 서신에 그 이름이 브라질리아 주소와 연결돼 나왔거든요.

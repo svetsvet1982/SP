@@ -95,7 +95,7 @@
 022. NEIDE: Culpa do técnico nada, quem chutou pra fora foi o menino! Mas deixa isso pra lá. Você está sem tomar café direito de novo, pra variar, eu estou ouvindo na sua voz, essa voz de quem comeu só uma bolacha.
      네이지: 감독 잘못은 무슨, 밖으로 찬 건 그 애야! 아무튼 그건 넘어가자. 너 또 아침을 제대로 안 먹었지, 늘 그렇듯이. 목소리에서 들려. 과자 하나 먹은 사람 목소리야.
 
-023. KAIO: Mãe, eu tomei café com leite e comi pão com manteiga, pode ficar sossegada. É que hoje a manhã começou corrida e eu tenho uma reunião de trabalho daqui a pouco, lá fora do prédio.
+023. KAIO: Mãe, eu tomei café com leite e comi pão com manteiga, pode ficar sossegada. É que hoje a manhã começou corrida e eu tenho uma reunião de trabalho daqui a pouco, fora do prédio.
      카이우: 엄마, 카페 콩 레이치랑 버터 바른 빵 먹었으니 안심하세요. 오늘 아침이 바쁘게 시작됐고 조금 있다가 건물 밖에서 업무 회의가 있어서 그래요.
 
 024. NEIDE: Reunião de trabalho de funcionário de comércio exterior, que coisa mais misteriosa. Eu conto pra todo mundo na igreja que meu filho trabalha com números e contratos, e ninguém imagina que você vive correndo.
@@ -151,7 +151,7 @@
 040. KAIO: É isso. Mas escuta, não é uma tarefa de segunda categoria. Muita gente já morreu porque o olho de fora dormiu no ponto, então eu quero você acordada, de olho em cada coisa estranha, mesmo pequena.
      카이우: 맞아. 근데 들어 봐, 이건 이류 임무가 아니야. 밖에 있는 눈이 방심해서 죽은 사람이 많아. 그러니까 네가 깨어서, 아무리 작아도 이상한 건 전부 주시했으면 해.
 
-041. JÚLIA: Pode deixar comigo, eu prometo que vou ficar atenta. E, sem querer ser chata, você acha que a casa foi mesmo invadida, ou a Helena está exagerando por causa do que aconteceu com você?
+041. JÚLIA: Pode deixar comigo, eu prometo que vou ficar atenta. E, sem querer ser chata, o senhor acha que a casa foi mesmo invadida, ou a Helena está exagerando por causa do que aconteceu com o senhor?
      줄리아: 저한테 맡기세요, 집중하겠다고 약속해요. 그리고 귀찮게 하려는 건 아닌데, 정말 집이 침입당했다고 보세요, 아니면 엘레나가 선배님 일 때문에 과민한 걸까요?
 
 042. KAIO: Primeiro, para de me chamar de senhor, que eu tenho trinta e oito anos e ainda me sinto com trinta. Segundo, a Helena nunca exagera, e eu tenho um pressentimento, mas vamos olhar antes de decidir.
@@ -196,7 +196,7 @@
      타데우: 내가 모퉁이 카메라로 카이우를 따라갈게. 그가 대문 앞을 지날 때 2층 창문에 누가 있으면 알려 줄게. 거긴 너희 둘의 유일한 사각지대니까, 알았지?
 
 055. KAIO: Passando agora. O vaso de samambaia está à esquerda da porta, como deveria. Sinal número um positivo, e a samambaia até parece bem regada, o que é estranho pra uma casa que ninguém usa desde março.
-     카이우: 지금 지나가는 중. 고사리 화분은 문 왼쪽에 있어, 원래대로. 첫 번째 신호는 정상이야. 근데 고사리가 물까지 잘 먹은 것 같아, 3월부터 아무도 안 쓴 집치고는 이상하지.
+     카이우: 지금 지나가는 중. 고사리 화분은 문 왼쪽에 있어, 원래대로. 첫 번째 신호는 정상이야. 근데 고사리가 물도 잘 받은 것 같아, 3월부터 아무도 안 쓴 집치고는 이상하지.
 
 056. KAIO: Agora a base da porta. Júlia, escreve aí: o fio de cabelo não está lá. Não está em lugar nenhum, nem caído no chão. Alguém abriu essa porta e pôs a samambaia no lugar certo, mas esqueceu o segundo sinal.
      카이우: 이제 문 아래쪽이야. 줄리아, 적어. 머리카락이 없어. 어디에도 없고 바닥에 떨어져 있지도 않아. 누군가 이 문을 열었고 화분은 제자리에 놔뒀지만, 두 번째 신호는 잊었어.
@@ -209,8 +209,8 @@
 058. KAIO: E o que o histórico diz? Fala logo, Tadeu, que eu estou parado na frente de uma porta e isso, pra quem trabalha com a gente, nunca é uma boa posição.
      카이우: 이력이 뭐라는데? 빨리 말해 봐, 타데우. 나 문 앞에 서 있는데, 우리 같은 일 하는 사람한테 그건 절대 좋은 자세가 아니야.
 
-059. TADEU: Diz que a porta foi aberta uma vez, às duas e cinquenta e oito da madrugada, e fechada às três e oito. Dez minutos lá dentro. E quatro minutos depois, às três e doze, o alarme parou de bater o coração.
-     타데우: 문이 새벽 2시 58분에 한 번 열렸고 3시 8분에 닫혔다고 나와. 안에서 10분. 그리고 4분 뒤인 3시 12분에 경보기가 심장 뛰기를 멈췄어.
+059. TADEU: Diz que a porta foi aberta uma vez, às duas e cinquenta e oito da madrugada, e fechada às três e oito. Dez minutos lá dentro. E quatro minutos depois, às três e doze, o alarme parou de bater, feito um coração.
+     타데우: 문이 새벽 2시 58분에 한 번 열렸고 3시 8분에 닫혔다고 나와. 안에서 10분. 그리고 4분 뒤인 3시 12분에 경보기가 심장처럼 뛰기를 멈췄어.
 
 060. KAIO: Dez minutos para desligar um alarme e levar o que quisesse. É tempo curto, mas suficiente pra quem sabia o que estava procurando. Tem alguma coisa sobre qual código abriu a porta?
      카이우: 경보기를 끄고 원하는 걸 가져가는 데 10분이라. 짧지만 뭘 찾는지 아는 사람에게는 충분한 시간이야. 어떤 코드로 문이 열렸는지는 나와?
@@ -244,16 +244,16 @@
 
 
 ### 장면 6 — 거점 내부, 오전 10시 10분 (너무 깨끗한 집)
-070. KAIO: Entrei. O cheiro é de produto de limpeza, daqueles de pinho, e eu reparei que a casa estava fechada há meses, mas não tem a poeira que deveria ter. Tadeu, você está me ouvindo bem?
+070. KAIO: Entrei. O cheiro é de produto de limpeza, daqueles de pinho, e a casa está fechada há meses, mas não tem a poeira que deveria ter. Tadeu, você está me ouvindo bem?
      카이우: 들어왔어. 소나무 향 청소 세제 냄새가 나는데, 몇 달째 닫혀 있던 집이라면 있어야 할 먼지가 없어. 타데우, 잘 들려?
 
 071. TADEU: Claro e limpo, Kaio. Eu estou com a planta baixa da casa aberta aqui. Você está na sala, certo? O cofre embutido fica atrás do quadro da paisagem, na parede da esquerda, ao lado da lareira.
      타데우: 선명하고 깨끗하게. 집 평면도를 열어 놨어. 지금 거실이지? 내장 금고는 왼쪽 벽, 벽난로 옆의 풍경화 뒤에 있어.
 
-072. KAIO: O quadro está no lugar. Vou levantar com cuidado, usando luva... O cofre está aberto, Tadeu. A porta está só encostada, e o que está dentro é nada. Está completamente vazio.
+072. KAIO: O quadro está no lugar. Vou levantar com cuidado, usando luva... O cofre está aberto, Tadeu. A porta está só encostada, e dentro não tem nada. Está completamente vazio.
      카이우: 그림은 제자리에 있어. 장갑 끼고 조심히 들어 볼게... 금고가 열려 있어, 타데우. 문은 그냥 맞닿아 있고 안은 아무것도 없어. 완전히 비었어.
 
-073. TADEU: Nó, era esperado e eu mesmo assim sinto no estômago. Ali dentro tinha o notebook offline com a lista das fontes, um pendrive de backup e os dois passaportes de cobertura que a Helena guarda pra emergências.
+073. TADEU: Rapaz, era esperado e eu mesmo assim sinto no estômago. Ali dentro tinha o notebook offline com a lista das fontes, um pendrive de backup e os dois passaportes de cobertura que a Helena guarda pra emergências.
      타데우: 이런, 예상했는데도 속이 철렁하네. 거기엔 정보원 명단이 든 오프라인 노트북, 백업 USB, 그리고 엘레나가 비상용으로 보관하던 위장 여권 두 개가 있었어.
 
 074. KAIO: Então levaram tudo que importa e deixaram a casa com cheiro de faxina. Isso não é ladrão comum, ladrão comum bagunça. Quem fez isso limpou a cena como quem tem treinamento e pressa ao mesmo tempo.
@@ -312,10 +312,10 @@
 091. KAIO: O primeiro suspeito sou eu, claro, entregue de bandeja. O homem que passou semanas preso e que, aos olhos de qualquer burocrata desconfiado, pode ter voltado com a cabeça virada. Quem desenhou isso conhece bem o meu histórico.
      카이우: 제일 먼저 의심받는 건 나죠, 쟁반에 담아 바친 듯이. 몇 주 동안 갇혀 있다가 돌아온 사람, 의심 많은 관료의 눈엔 머리가 돌아서 왔을지 모르는 사람. 이걸 설계한 사람은 내 이력을 아주 잘 알아.
 
-092. TADEU: Eu não vou fingir que isso não me preocupa. E tem mais: a Helena vai precisar comunicar a Corregedoria, quer queira, quer não. Quando existe o seu nome no log, o protocolo manda abrir a investigação interna.
+092. TADEU: Eu não vou fingir que isso não me preocupa. E tem mais: a Helena vai precisar comunicar a Corregedoria, quer queira, quer não. Quando o seu nome aparece no log, o protocolo manda abrir a investigação interna.
      타데우: 걱정 안 되는 척은 안 할게. 게다가 엘레나는 원하든 원치 않든 감찰실에 알려야 해. 로그에 네 이름이 있으면 규정상 내부 조사를 시작해야 하니까.
 
-093. KAIO: Eu sei, eu escrevi metade desse protocolo na época em que eu era o chato da turma. É uma ironia bem do meu estilo. Júlia, o que você aprendeu até agora com essa manhã?
+093. KAIO: Eu sei, eu escrevi metade desse protocolo na época em que eu era o chato da turma. É uma ironia bem do meu estilo. Júlia, o que você aprendeu com essa manhã até agora?
      카이우: 알아, 내가 반에서 제일 깐깐하던 시절에 그 규정의 절반을 내가 썼으니까. 내 스타일다운 아이러니지. 줄리아, 오늘 아침에서 지금까지 뭘 배웠어?
 
 094. JÚLIA: Que a pessoa que invadiu sabia do primeiro sinal, a samambaia, e não sabia do segundo, o cabelo. Quer dizer que ela conhecia parte do protocolo, mas não o protocolo todo, e isso estreita a lista, eu acho.
@@ -391,7 +391,7 @@
 116. ORESTES: Deixa eu pensar com calma. Houve um engenheiro da manutenção, que foi transferido para Goiânia faz uns anos, e um motorista antigo da casa que se aposentou. Mas eu não botaria a mão no fogo por nenhum dos dois, nem contra.
      오레스치스: 가만 생각해 보자. 몇 년 전에 고이아니아로 전보된 유지보수 기술자가 있었고, 퇴직한 옛 기사가 있었지. 하지만 둘 중 누구에 대해서도 보증은 못 하겠구나, 반대로 의심하지도 않지만.
 
-117. KAIO: Eu vou passar esses dois nomes pro Tadeu conferir. Obrigado, Orestes. O senhor sempre aparece quando eu mais preciso, e eu nunca disse como isso significa pra mim, desde que o senhor me chamou pra essa carreira.
+117. KAIO: Eu vou passar esses dois nomes pro Tadeu conferir. Obrigado, Orestes. O senhor sempre aparece quando eu mais preciso, e eu nunca disse o quanto isso significa pra mim, desde que o senhor me chamou pra essa carreira.
      카이우: 그 두 이름을 타데우에게 넘겨 확인하게 할게요. 감사해요, 오레스치스. 제가 가장 필요할 때마다 나타나 주시는데, 절 이 길로 부르신 뒤로 그게 저한테 얼마나 큰 의미인지 말씀드린 적이 없네요.
 
 118. ORESTES: Não precisa dizer nada, meu filho. Quem ensina um bom rapaz a andar nessa profissão não espera agradecimento, espera só que ele continue de pé. E vai almoçar direito amanhã, que você está magro.
@@ -399,7 +399,7 @@
 
 
 ### 장면 10 — 엘레나의 사무실, 오후 6시 (명함과 첫 번째 대결)
-119. HELENA: Fecha a porta, Kaio. O Tadeu me contou a história do registro, e eu já passei a tarde inteira com o presidente da Corregedoria no telefone, uai. Antes de qualquer coisa, eu quero ouvir de você, olhando nos meus olhos.
+119. HELENA: Fecha a porta, Kaio. O Tadeu me contou a história do registro, e eu já passei a tarde inteira com o corregedor-geral no telefone, uai. Antes de qualquer coisa, eu quero ouvir de você, olhando nos meus olhos.
      엘레나: 문 닫아요, 카이우. 타데우가 로그 얘기를 해 줬고 오후 내내 감찰실장과 통화했어요. 무엇보다 먼저 당신 입으로, 내 눈을 보고 듣고 싶어요.
 
 120. KAIO: Eu não entrei naquela casa desde março, Helena. Eu estava em casa, com a Luíza, e a gente assistiu a um filme ruim e dormiu no sofá. Eu não tenho prova disso além da palavra dela e a da vizinha de cima.
@@ -429,7 +429,7 @@
 128. KAIO: Eu vou tentar, e eu sei que ele vai testar justamente o ponto em que eu perco a paciência. A senhora acha que ele pensa que sou eu, ou ele só está fazendo o trabalho dele?
      카이우: 노력할게요, 그리고 그가 정확히 제가 인내심을 잃는 지점을 시험할 거란 것도 알아요. 그가 저라고 생각한다고 보세요, 아니면 그냥 자기 일을 하는 걸까요?
 
-129. HELENA: O Fausto não pensa nada antes de ouvir. É a maior qualidade e o maior defeito dele. Agora vai pra casa, dorme, e leva essa pasta com as regras da entrevista de amanhã. Leia tudo, inclusive as letras miúdas.
+129. HELENA: O Fausto não pensa nada antes de ouvir. É a maior qualidade e o maior defeito dele. Agora vai pra casa, dorme, e leva essa pasta com as regras da entrevista de amanhã. Lê tudo, inclusive as letras miúdas.
      엘레나: 파우스투는 듣기 전엔 아무 생각도 안 해요. 그게 그의 최대 장점이자 최대 단점이죠. 이제 집에 가서 자요, 그리고 내일 면담 규칙이 든 이 서류철을 가져가요. 작은 글씨까지 전부 읽고요.
 
 

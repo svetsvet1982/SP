@@ -88,7 +88,7 @@
      아르밍두: 고맙습니다, 하지만 문제가 있어요. 제가 아주 빨리 말하고 브라질 사람들은 제가 모음을 삼킨다고 하거든요. 한번은 헤시피에서 온 부부가 세 번씩 반복해 달라고 하더니 결국 "멋지네요"라고만 하고 요금을 냈어요.
 
 021. KAIO: Hahaha, "fixe" é uma palavra que eu adoro. A gente lá diria "legal" ou "massa", dependendo do estado. Mas eu tenho um medo: a primeira vez que cheguei aqui, pedi um café da manhã e a moça olhou pra mim como se eu estivesse pedindo um jantar de madrugada.
-     카이우: 하하하, "픽스"는 제가 좋아하는 단어예요. 브라질에선 지역에 따라 "레갈"이나 "마사"라고 하죠. 그런데 걱정이 있어요, 처음 여기 왔을 때 "카페 다 마냥"을 달라고 했더니 직원이 새벽에 저녁을 시키는 사람처럼 쳐다봤어요.
+     카이우: 하하하, "픽스"는 제가 좋아하는 단어예요. 브라질에선 지역에 따라 "레갈"이나 "마사"라고 하죠. 그런데 걱정이 있어요, 처음 여기 왔을 때 "카페 다 마냐"을 달라고 했더니 직원이 새벽에 저녁을 시키는 사람처럼 쳐다봤어요.
 
 022. ARMINDO: Pois! Aqui é pequeno-almoço, e o café é uma bica, se for pequeno e forte, ou um galão, se for com leite num copo alto. Se disser "café com leite" na pastelaria, ainda lhe trazem, mas olham para si com pena.
      아르밍두: 그렇죠! 여긴 "페케누 알모수"고, 작고 진하면 "비카", 우유가 들어가 긴 잔에 나오면 "갈랑"이에요. 제과점에서 "카페 콩 레이트"라고 해도 가져다주긴 하지만 불쌍하다는 눈으로 보죠.
@@ -100,10 +100,10 @@
      아르밍두: 여기선 "텔레모벨", 그쪽은 "셀룰라"인데 그래도 서로 알아들으니 다행이에요. 유럽과 브라질이 다른 언어를 쓴다면 카몽이스가 무덤에서 나와 정리했을 겁니다.
 
 025. KAIO: Boa! Mas pra ser justo, o Brasil também tem as suas pegadinhas. Um português que visitou meu bairro no Rio ficou meia hora tentando descobrir o que era "pegar um busão" e achou que era uma espécie de animal.
-     카이우: 좋은데요! 하지만 공정하게 말하자면 브라질도 함정이 있어요. 제 리우 동네를 방문한 포르투갈 사람이 "버스앙 타다"가 뭔지 삼십 분 동안 알아내려다 일종의 동물이라고 생각했어요.
+     카이우: 좋은데요! 하지만 공정하게 말하자면 브라질도 함정이 있어요. 제 리우 동네를 방문한 포르투갈 사람이 "부장(busão) 타다"가 뭔지 삼십 분 동안 알아내려다 일종의 동물이라고 생각했어요.
 
 026. ARMINDO: Hahaha, "busão", gosto disso! E diga-me, na terra do senhor também há aquela mania de dizer que o governo é que tem a culpa de tudo, desde o trânsito até o tempo?
-     아르밍두: 하하하, "부장", 마음에 드네요! 그런데 손님 나라에서도 교통부터 날씨까지 정부 탓을 하는 그 버릇이 있나요?
+     아르밍두: 하하하, "부장(busão)", 마음에 드네요! 그런데 손님 나라에서도 교통부터 날씨까지 정부 탓을 하는 그 버릇이 있나요?
 
 027. KAIO: Tem, e a gente é campeão mundial nisso. Lá se diz que político é que nem fralda: tem que ser trocado de tempos em tempos, pelo mesmo motivo.
      카이우: 있죠, 그 분야 세계 챔피언이에요. 브라질에선 정치인이 기저귀 같다고 해요. 때때로 갈아야 하고, 이유도 같거든요.
@@ -168,7 +168,7 @@
      카이우: 안녕하세요, 박사님. 세상이 좁네요, 쿠투 씨가 안부를 전하더군요. 에스프레소 마시겠고 브라질 커피 얘기는 못 들은 척하겠습니다. 사무실이 멋지네요, 아래로 마르케스 광장이 보여요.
 
 047. INÊS: Obrigada. Os clientes gostam de olhar para o Marquês enquanto assinam, dá-lhes a sensação de que a história lhes pertence. Pois então, em que posso ajudar? O seu e-mail dizia que quer investir em imóveis, mas não dizia muito mais.
-     이네스: 고맙습니다. 고객들은 서명하면서 마르케스 광장을 보는 걸 좋아해요, 역사가 자기 것이 된 기분이 드니까요. 그래서 무엇을 도와드릴까요? 이메일에는 부동산에 투자하고 싶다고만 있었고 그 이상은 없었어요.
+     이네스: 고맙습니다. 고객들은 서명하면서 폼발 광장을 보는 걸 좋아해요, 역사가 자기 것이 된 기분이 드니까요. 그래서 무엇을 도와드릴까요? 이메일에는 부동산에 투자하고 싶다고만 있었고 그 이상은 없었어요.
 
 048. KAIO: Sou diretor financeiro da Verdemar, uma empresa familiar de grãos de Campinas. Queremos diversificar, e o nosso desejo é comprar três ou quatro imóveis em Lisboa, em nome de uma estrutura que proteja o patrimônio da família.
      카이우: 저는 캄피나스의 곡물 가족 기업 베르데마르의 재무이사입니다. 다각화하고 싶고, 리스본에 부동산 서너 채를 가문 자산을 보호하는 구조 명의로 사려는 게 목표입니다.
@@ -216,12 +216,12 @@
      카이우: 이해했습니다. 그럼 가장 약한 고리는 대양 건너편에 있다는 거군요. 신뢰할 만한 관할지를 고르면 위험이 줄고요. 박사님은 어디를 추천하십니까?
 
 063. INÊS: Há três que costumo propor, e todas estão num mapa que o senhor poderá consultar com calma. Mas hoje não vou entrar em nomes, senhor Camargo. Prefiro conhecê-lo melhor antes de pôr as cartas na mesa. Aceita almoçar comigo?
-     이네스: 제가 보통 제안하는 곳이 셋 있는데 모두 지도에 있어서 천천히 보실 수 있어요. 하지만 오늘은 이름까지는 말씀드리지 않겠어요. 카드를 테이블에 올리기 전에 먼저 더 알고 싶네요. 점심 같이 하시겠어요?
+     이네스: 제가 보통 제안하는 곳이 셋 있는데 모두 지도에 있어서 천천히 보실 수 있어요. 하지만 오늘은 이름까지는 말씀드리지 않겠어요. 속내를 터놓기 전에 먼저 더 알고 싶네요. 점심 같이 하시겠어요?
 
 064. KAIO: Com muito gosto. Mas só uma coisa antes: a senhora me parece cuidadosa. Existe alguma exigência de identificação nesta fase? Eu trouxe o passaporte e os documentos da empresa.
      카이우: 기꺼이요. 다만 전에 하나 여쭙겠습니다, 박사님은 신중해 보이시는데 이 단계에서 신원 확인 요건이 있나요? 여권과 회사 서류를 가져왔습니다.
 
-065. INÊS: Oh, mas que ótimo, é exatamente o que pedimos. A minha assistente tira uma cópia agora mesmo e entrega-lhe a original antes de sairmos. Costumamos guardar tudo no arquivo digital, que é seguro, não se preocupe.
+065. INÊS: Oh, mas que ótimo, é exatamente o que pedimos. A minha assistente tira uma cópia agora mesmo e entrega-lhe o original antes de sairmos. Costumamos guardar tudo no arquivo digital, que é seguro, não se preocupe.
      이네스: 어머, 정말 좋네요, 정확히 저희가 요청하는 겁니다. 제 비서가 지금 복사하고 나가기 전에 원본을 돌려드릴 거예요. 모든 걸 디지털 문서고에 보관하는데 안전하니 걱정 마세요.
 
 066. KAIO: Perfeito, aqui estão. A senhora vai ver que tem tudo em ordem. A Verdemar é pequena, mas é uma empresa de gente séria.
@@ -237,7 +237,7 @@
      이네스: 아름답네요. 실례가 아니라면 아내분은 무엇을 가르치세요? 제 언니도 역사 교사였고 학생들과 대항해 시대에 대해 토론하는 걸 좋아했거든요.
 
 070. KAIO: História, imagine só. E vive brigando com os alunos por causa da data das coisas. Ela diz que a pior inimiga do professor de História é a pessoa que decorou a data e esqueceu a causa.
-     카이우: 역사예요, 놀랍죠. 그리고 학생들과 날짜 문제로 늘 싸워요. 역사 교사의 최대의 적은 날짜는 외우고 원인은 잊은 사람이라고 말하죠.
+     카이우: 역사예요, 놀랍죠. 그리고 학생들과 날짜 문제로 늘 싸워요. 역사 교사의 최대 적은 날짜는 외우고 원인은 잊은 사람이라고 말하죠.
 
 071. INÊS: Gosto dela já. Pronto, a Margarida chegou. Aqui está a sua documentação, senhor Camargo, intacta. Agora vamos almoçar, que eu conheço um restaurante no Chiado onde o bacalhau é tão bom que até um brasileiro se emociona.
      이네스: 벌써 마음에 드네요. 마르가리다가 왔군요. 카마르구 씨, 서류 여기 있습니다, 그대로예요. 이제 점심 먹으러 가죠, 키아두에 브라질 사람도 감동할 만큼 바칼랴우가 맛있는 식당을 알아요.
@@ -289,7 +289,7 @@
      이네스: 제가 인정하지 않는 목적이라면 불편하죠. 하지만 제 일은 구조를 짜는 것이지 판단하는 게 아니에요. 고객마다 이유가 있고 법의 테두리 안이기만 하면 됩니다. 아시다시피 법에는 문이 많아요.
 
 087. KAIO: E a senhora sabe qual abrir. Isso me faz pensar que eu bati na porta certa. Brindemos a isso, Inês, e a boas estruturas, claras e limpas.
-     카이우: 그리고 어느 문을 열지 아시고요. 제가 제대로 된 사람을 찾아왔다는 생각이 듭니다. 이네스, 그것과 명확하고 깨끗한 좋은 구조를 위해 건배합시다.
+     카이우: 그리고 어느 문을 열지 아시고요. 제가 제대로 된 사람을 찾아왔다는 생각이 듭니다. 이네스, 그 일과 명확하고 깨끗한 좋은 구조를 위해 건배합시다.
 
 ### 장면 6 — 오후의 호텔 방, 오후 6시 (어머니의 전화: 음식과 종교)
 088. NEIDE: Meu filho, você comeu? Eu liguei três vezes e você não atendeu. Já estava rezando o terço pra você, que Deus me perdoe a ansiedade.
@@ -299,7 +299,7 @@
      카이우: 엄마, 회의 중이라 전화기를 무음으로 해 놨어요. 먹었어요, 예쁜 식당에서 바칼랴우를 와인까지 곁들여서요. 엄마도 여기 좋아하실 거예요.
 
 090. NEIDE: Bacalhau! Faz tempo que eu quero comer bacalhau de verdade, mas o que a gente compra aqui no mercado custa um olho da cara. Você viu como é feito o tempero lá? Leva batata palha, né?
-     네이지: 바칼랴우! 진짜 바칼랴우를 먹어 보고 싶었는데 여기 시장에서 파는 건 눈알이 튀어나올 값이야. 거기선 양념을 어떻게 하는지 봤니? 감자튀김 가루가 들어가지, 그렇지?
+     네이지: 바칼랴우! 진짜 바칼랴우를 먹어 보고 싶었는데 여기 시장에서 파는 건 눈알이 튀어나올 값이야. 거기선 양념을 어떻게 하는지 봤니? 가늘게 튀긴 감자가 들어가지, 그렇지?
 
 091. KAIO: Leva batata palha e ovo, mãe, chama bacalhau à Brás. Eu tirei foto do prato pra senhora ver depois. Mas me conta uma coisa: como estão as coisas por aí? A senhora continua indo na missa das sete?
      카이우: 감자 튀김과 달걀이 들어가요, 엄마, 바칼랴우 아 브라스라고 해요. 나중에 보시라고 접시 사진을 찍어 놨어요. 그런데 이야기해 주세요, 거긴 어때요? 아직 일곱 시 미사에 다니세요?
@@ -332,7 +332,7 @@
      네이지: 뽀뽀, 내 사랑. 음식을 내어 준 사람에게 "고맙습니다" 하고 말해라, 예의는 돈이 안 들거든. 하느님이 너를 축복하시기를.
 
 101. KAIO: Falo sim, mãe. Pode deixar. Ah, e mãe, quando eu voltar, a gente faz um feijão com torresmo bem gordo, tá? Prometo.
-     카이우: 그럴게요, 엄마. 맡기세요. 아, 그리고 엄마, 제가 돌아가면 기름진 토레스무 콩 요리를 같이 해 먹어요, 약속해요.
+     카이우: 그럴게요, 엄마. 맡기세요. 아, 그리고 엄마, 제가 돌아가면 기름진 토헤스무 콩 요리를 같이 해 먹어요, 약속해요.
 
 ### 장면 7 — 호텔 방, 밤 9시 (타데우의 등기부 추적 결과)
 102. TADEU: Kaio, eu tenho novidade quente. Passei o dia inteiro nos registros comerciais portugueses, que são públicos, e no cadastro de sociedades que a Inês forneceu pra você como exemplo de estrutura. Tem coisa esquisita.
@@ -362,7 +362,7 @@
 110. TADEU: As provas são o nome do beneficiário final. Em duas empresas, ele aparece como um tal Sr. Eusébio Kamunga, que, segundo as redes, nunca teve trabalho conhecido. Em outra, é uma associação beneficente de que ninguém ouviu falar.
      타데우: 증거는 최종 수익 소유자의 이름이야. 두 회사에서는 에우제비우 카문가라는 사람으로 나오는데 인터넷상 알려진 직업이 없어. 다른 한 곳은 아무도 들어 본 적 없는 자선 단체야.
 
-111. KAIO: Um laranja e uma associação de fachada. Que clássico! A Inês está no meio disso tudo, mas ela mesma disse que só estrutura, não julga. Cuidado pra eu não encurtar a conclusão.
+111. KAIO: Um laranja e uma associação de fachada. Que clássico! A Inês está no meio disso tudo, mas ela mesma disse que só estrutura, não julga. Cuidado pra eu não tirar conclusão precipitada.
      카이우: 바지사장과 위장 단체라. 전형적이네! 이네스가 이 모든 것의 중간에 있지만 본인 말로는 구조만 짠다고 했어. 결론을 성급히 내리지 않게 조심해야 해.
 
 112. TADEU: Isso mesmo. Ela pode ser cúmplice, ou pode ser a advogada que prepara os papéis sem saber de onde vem o dinheiro. O que eu sei é que o escritório dela aparece em todos os documentos de constituição. Em todos.
@@ -383,7 +383,7 @@
 117. KAIO: Hahaha, uma empresa falsa que já recebe cliente. Se a coisa seguir assim, a gente abre filial. Oxe, olha eu falando igual a você!
      카이우: 하하하, 가짜 회사가 벌써 고객을 받네. 이대로면 지사를 열겠어. 어이쿠, 나 지금 너처럼 말하네!
 
-118. TADEU: Arretado, tá pegando o sotaque! Agora fala com a Helena, que ela quer uma decisão sobre o próximo passo. O que o Mbala disse, a gente tem que ir pra Maputo, ver a terceira ponta do triângulo.
+118. TADEU: Arretado, tá pegando o sotaque! Agora fala com a Helena, que ela quer uma decisão sobre o próximo passo. Pelo que o Mbala disse, a gente tem que ir pra Maputo, ver a terceira ponta do triângulo.
      타데우: 대단해, 억양이 옮았네! 이제 엘레나 팀장님과 얘기해, 다음 단계 결정을 원하셔. 음발라가 한 말대로 마푸투에 가서 삼각형의 세 번째 꼭짓점을 봐야 해.
 
 119. KAIO: Falo com ela agora. Deixa eu só tomar uma água, que a bica do almoço ainda está me fazendo companhia no sistema nervoso.
@@ -452,7 +452,7 @@
      카이우: 왜 저에게 경고하시는 거죠? 박사님은 일이 구조를 짜는 것이지 판단하는 게 아니라고 하지 않으셨나요?
 
 140. INÊS: Era, e continua a ser. Mas há coisas que eu não estruturo. Há um limite, e esse limite passa pelo que fazem às pessoas que fazem perguntas. Eu já vi o que acontece aos que perguntam demais, senhor, e não quero ver outra vez.
-     이네스: 그랬고 지금도 그래요. 하지만 제가 구조화하지 않는 일들이 있어요. 한계가 있고, 그 한계는 질문하는 사람들에게 하는 짓을 지나갑니다. 너무 많이 물은 사람들에게 벌어지는 일을 본 적이 있고, 다시 보고 싶지 않아요.
+     이네스: 그랬고 지금도 그래요. 하지만 제가 구조화하지 않는 일들이 있어요. 한계가 있고, 그 한계는 질문하는 사람들에게 가해지는 짓에서 그어져요. 너무 많이 물은 사람들에게 벌어지는 일을 본 적이 있고, 다시 보고 싶지 않아요.
 
 141. KAIO: Isso soa como uma confissão. Se a senhora quer que eu confie, tem que dar algo em troca. Um nome, uma data, um documento. A senhora está disposta a dar com a língua nos dentes?
      카이우: 고백처럼 들리는군요. 믿어 달라시면 대가를 주셔야 합니다. 이름, 날짜, 서류 중 하나요. 입을 열 용의가 있으십니까?

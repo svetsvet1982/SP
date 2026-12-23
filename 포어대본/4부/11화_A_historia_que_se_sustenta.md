@@ -38,12 +38,12 @@
      타데우: 일부러 그랬어요. 완전히 다른 이름을 지어내면 불렸을 때 반 박자 늦게 반응하고 그 반 박자가 영원이거든요. 하지만 오늘 주제는 이름이 아니라 카이우가 디지털 세계에 남기는 것이에요. 이름은 뭐든 어울리지만 흔적이 정체를 불어요.
 
 004. KAIO: Rastro digital, então. Eu tenho o celular de sempre, o do trabalho e agora esse aparelho novo na caixa. Qual dos três eu levo pro bar do Gringo?
-     카이우: 디지털 흔적이군요. 평소 쓰는 폰, 업무 폰, 그리고 이제 상자에 든 새 기기가 있어요. 그링구의 바에는 세 개 중 어느 걸 가져가요?
+     카이우: 디지털 흔적이군요. 평소 쓰는 폰, 업무 폰, 그리고 이제 상자에 든 새 기기가 있어요. 그링고의 바에는 세 개 중 어느 걸 가져가요?
 
 005. TADEU: Só o novo. Os outros dois ficam desligados no cofre do hotel, dentro de um saco que bloqueia sinal. O aparelho novo nunca conectou em nenhuma rede sua, tem conta de e-mail nova do Caio e nenhum aplicativo seu instalado.
      타데우: 새 기기만요. 나머지 둘은 호텔 금고 안, 신호 차단 파우치에 넣고 꺼 둬요. 새 기기는 당신 계정으로 어떤 네트워크에도 접속한 적이 없고 카이우의 새 이메일 계정만 있고 당신 앱은 하나도 깔려 있지 않아요.
 
-006. KAIO: E o que eu faço com o meu histórico? Eu sou torcedor de cinco aplicativos de futebol e tenho uns duzentos grupos de família no celular. Se alguém abrir o aparelho velho, descobre tudo.
+006. KAIO: E o que eu faço com o meu histórico? Eu tenho cinco aplicativos de futebol e tenho uns duzentos grupos de família no celular. Se alguém abrir o aparelho velho, descobre tudo.
      카이우: 그럼 제 기록은요? 축구 앱 다섯 개를 쓰고 가족 단톡방이 이백 개쯤 있어요. 누가 옛 기기를 열면 다 알게 되잖아요.
 
 007. TADEU: Por isso o aparelho velho não vai pro bar, e o novo só pode ter coisas que o Caio teria. Time de futebol pode, porque a cobertura é noventa por cento verdade: o Tijuca Atlético fica, só que numa conta nova, sem o seu e-mail antigo.
@@ -62,16 +62,16 @@
      타데우: 기록하니까 절대 연결하지 마요. 기기는 제가 개통해 둔 현지 칩을 쓰고 출국할 때 칩은 폐기해요. 카이우의 이야기와 당신의 이야기를 이을 만한 건 아무것도 뒤에 남지 않아요.
 
 012. KAIO: E se o Gringo, como bom desconfiado, procurar o Caio na internet? Eu vou ser um fantasma ou um homem de verdade?
-     카이우: 의심 많은 그링구가 인터넷에서 카이우를 검색하면요? 유령이 될까요, 진짜 사람이 될까요?
+     카이우: 의심 많은 그링고가 인터넷에서 카이우를 검색하면요? 유령이 될까요, 진짜 사람이 될까요?
 
 013. TADEU: Um homem de verdade, e aí entra a parte que eu mais gosto. Registrei a empresa em Santos, a "Matos & Lacerda Logística de Cargas", com site, telefone fixo que toca de verdade e CNPJ ativo há quatro anos. É uma empresa que a Agência mantém dormindo, com contadora de verdade e imposto em dia.
-     타데우: 진짜 사람이 돼요. 제가 제일 좋아하는 부분이에요. 산투스에 "마토스 & 라세르다 화물 물류"을 등록했고 홈페이지, 실제로 울리는 유선 전화, 4년째 활성인 사업자 번호가 있어요. 정보국이 잠재워 둔 회사고 진짜 회계사와 납세 기록도 있어요.
+     타데우: 진짜 사람이 돼요. 제가 제일 좋아하는 부분이에요. 산투스에 "마토스 & 라세르다 화물 물류"를 등록했고 홈페이지, 실제로 울리는 유선 전화, 4년째 활성인 사업자 번호가 있어요. 정보국이 잠재워 둔 회사고 진짜 회계사와 납세 기록도 있어요.
 
 014. KAIO: Então a conta de e-mail nova aponta pro site, o site aponta pra Santos e o telefone fixo toca de verdade. Tudo bate sem eu inventar nada.
      카이우: 그러니까 새 이메일은 사이트를 가리키고 사이트는 산투스를 가리키고 유선 전화는 진짜로 울리죠. 제가 지어내지 않아도 다 맞아떨어지네요.
 
 015. TADEU: É isso. E você não vai ao bar do Gringo por acaso: o dono do hotel, o seu Marcelo, te recomendou um lugar "onde passa jogo brasileiro e tem bife bom". Ele é amigo nosso e já está avisado. As duas versões batem.
-     타데우: 맞아요. 그리고 그링구의 바에 우연히 가는 게 아니에요. 호텔 주인 마르셀루 씨가 "브라질 경기를 틀어 주고 스테이크가 맛있는 곳"을 추천했어요. 그는 우리 친구고 이미 말을 맞춰 놨어요. 두 버전이 일치해요.
+     타데우: 맞아요. 그리고 그링고의 바에 우연히 가는 게 아니에요. 호텔 주인 마르셀루 씨가 "브라질 경기를 틀어 주고 스테이크가 맛있는 곳"을 추천했어요. 그는 우리 친구고 이미 말을 맞춰 놨어요. 두 버전이 일치해요.
 
 ### 장면 2 — 부에노스아이레스, 호텔 방, 오전 (엘레나가 기기를 점검하며 남은 흔적을 찾아낸다)
 016. HELENA: Bom dia, Kaio, ou melhor, Caio. A partir deste momento, eu só falo com o Caio Matos. Passa o aparelho novo pra mim, que eu vou fazer a inspeção de rastros igual a gente treinou na Escola, lembra?
@@ -87,7 +87,7 @@
      카이우: 거치지 않았어요. 어제 접시였는데 너무 배고파서 다 잊었어요. 제 실수예요. 지금 지울게요.
 
 020. HELENA: Apagar não basta. A foto fica na lixeira e na cópia automática da nuvem. Você desliga a sincronização, esvazia a lixeira, e reinstala o álbum limpo. E nunca fotografa comida com o Gringo na mesa, porque turista que fotografa prato é normal, mas turista que fotografa o rosto do vizinho não é.
-     엘레나: 지우는 걸로는 부족해요. 사진은 휴지통과 클라우드 자동 복사본에 남아요. 동기화를 끄고 휴지통을 비우고 앨범을 깨끗이 다시 설치해요. 그리고 그링구가 있는 자리에선 절대 음식 사진을 찍지 마요, 접시를 찍는 관광객은 정상이지만 옆 사람 얼굴을 찍는 관광객은 아니니까요.
+     엘레나: 지우는 걸로는 부족해요. 사진은 휴지통과 클라우드 자동 복사본에 남아요. 동기화를 끄고 휴지통을 비우고 앨범을 깨끗이 다시 설치해요. 그리고 그링고가 있는 자리에선 절대 음식 사진을 찍지 마요, 접시를 찍는 관광객은 정상이지만 옆 사람 얼굴을 찍는 관광객은 아니니까요.
 
 021. KAIO: Entendido. Cloud, lixeira e metadado, as três gavetas. Qual é a terceira verificação, que eu já estou nervoso?
      카이우: 알겠습니다. 클라우드, 휴지통, 메타데이터, 세 서랍이네요. 세 번째 확인은 뭐예요, 벌써 긴장돼요.
@@ -105,7 +105,7 @@
      카이우: 저예요. 그런데 카이우 마토스도 치주카 팬이잖아요? 우리가 정한 진실의 일부예요.
 
 026. HELENA: Pode ficar, justamente porque combina com ele. O que eu não aceito é rastro que combina só com o Kaio. Se um dia o Gringo mandar alguém abrir esse aparelho, ele precisa encontrar um homem comum, com manias bobas e nada mais.
-     엘레나: 그에게 어울리니까 남겨도 돼요. 내가 받아들이지 못하는 건 카이우에게만 어울리는 흔적이에요. 언젠가 그링구가 누군가를 시켜 이 기기를 열게 하면 사소한 버릇이 있는 평범한 남자 말고는 아무것도 나오면 안 돼요.
+     엘레나: 그에게 어울리니까 남겨도 돼요. 내가 받아들이지 못하는 건 카이우에게만 어울리는 흔적이에요. 언젠가 그링고가 누군가를 시켜 이 기기를 열게 하면 사소한 버릇이 있는 평범한 남자 말고는 아무것도 나오면 안 돼요.
 
 027. KAIO: Entendi, e a Luíza já sabe que, nesta viagem, eu sou "o marido que está num congresso de logística". Eu ensaiei a história com ela ontem, e ela fez a pergunta mais difícil: "e se alguém te perguntar quantos filhos você tem?".
      카이우: 알겠어요. 루이자도 이번 여행에서 제가 "물류 학회에 간 남편"이라는 걸 알아요. 어제 같이 연습했는데 가장 어려운 질문을 했어요. "누가 자식이 몇이냐고 물으면?"
@@ -133,7 +133,7 @@
      오라시우: [스페인어] 당연히 푸에르투 수우죠. 여기 팔레르모는 반으로 갈리지만 제 마음은 여섯 살 때부터 파랑과 노랑이에요. 손님은요? 맞혀 볼게요. 과나바라 FC, 빨강과 검정 셔츠를 입은 브라질 사람은 다들 큰 소리로 말하는 걸 좋아하니까.
 
 035. KAIO: Errou, e errou feio! Eu sou do Tijuca Atlético, o Azulão da Tijuca. É um time pequeno, mas de um sofrimento enorme. Eu aprendi a sofrer em campo antes de aprender a andar de bicicleta.
-     카이우: 틀렸어요, 아주 크게요! 저는 치주카 아틀레치쿠, 치주카의 아주랑 팬이에요. 작은 팀이지만 고통은 엄청나죠. 자전거 타는 법보다 경기장에서 고생하는 법을 먼저 배웠어요.
+     카이우: 틀렸어요, 아주 크게요! 저는 치주카 아틀레치쿠, 치주카의 아줄랑 팬이에요. 작은 팀이지만 고통은 엄청나죠. 자전거 타는 법보다 경기장에서 고생하는 법을 먼저 배웠어요.
 
 036. HORACIO: [em espanhol] Azul! Então estamos quase da mesma cor. Quem sabe seja um bom sinal. Olha, deixa eu trazer a cerveja primeiro, e depois o senhor me conta direito por que um time pequeno merece uma torcida tão apaixonada.
      오라시우: [스페인어] 파랑이네요! 그럼 거의 같은 색이에요. 좋은 징조일지도 몰라요. 맥주부터 가져올게요, 그 뒤에 작은 팀이 왜 그렇게 열정적인 팬들을 받을 자격이 있는지 제대로 말해 주세요.
@@ -142,7 +142,7 @@
      카이우: 좋아요. 그리고 말이죠, 구석 테이블 사람들 대화를 방해하고 싶진 않지만 줄무늬 셔츠 입은 저 어르신이 5분째 저를 보고 있어요. 제가 뭘 잘못했나요?
 
 038. HORACIO: [em espanhol] Ah, esse é o Gustavo, mas todo mundo chama de Gringo, ainda que ele seja argentino da cabeça aos pés. Ele olha para todo mundo assim, é o hábito de quem já foi soldado. Não se preocupe, ele late mais do que morde.
-     오라시우: [스페인어] 아, 그링고예요, 다들 그링고라고 부르지만 머리끝부터 발끝까지 아르헨티나 사람이죠. 모든 사람을 저렇게 봐요. 군인이었던 사람의 습관이에요. 걱정 마세요, 짖는 건 많아도 안 물어요.
+     오라시우: [스페인어] 아, 구스타보예요, 다들 그링고라고 부르지만 머리끝부터 발끝까지 아르헨티나 사람이죠. 모든 사람을 저렇게 봐요. 군인이었던 사람의 습관이에요. 걱정 마세요, 짖는 건 많아도 안 물어요.
 
 039. KAIO: Um ex-soldado que fala com sotaque misturado. Interessante. Eu gosto de gente com sotaque misturado, tem sempre uma história boa por trás.
      카이우: 억양이 뒤섞인 전직 군인이라. 흥미롭네요. 억양이 섞인 사람은 늘 뒤에 좋은 이야기가 있어서 좋아해요.
@@ -151,7 +151,7 @@
      오라시우: [스페인어] 얘기가 많죠. 어떤 건 진짜고 어떤 건 들을 때마다 더 좋아져요. 하지만 좋은 사람이에요. 수다 떨고 싶으면 축구로 말을 걸어 보세요. 대표팀 논쟁은 절대 거절하지 않아요.
 
 041. KAIO: Boa dica, obrigado. Eu vou ver como a cerveja chega e, se der, eu levanto um brinde para o Puerto Sur e para o Azulão no mesmo copo.
-     카이우: 좋은 조언 고맙습니다. 맥주가 어떻게 오는지 보고 되면 푸에르투 수우와 아주랑을 위해 한 잔으로 건배할게요.
+     카이우: 좋은 조언 고맙습니다. 맥주가 어떻게 오는지 보고 되면 푸에르투 수우와 아줄랑을 위해 한 잔으로 건배할게요.
 
 042. HORACIO: [em espanhol] Só se você me deixar tirar uma foto desse brinde histórico para pôr na parede. Eu coleciono fotos de clientes de times pequenos e de jogadores que bateram na trave em final.
      오라시우: [스페인어] 그 역사적인 건배를 벽에 걸 사진으로 찍게 해 주신다면요. 저는 작은 팀 손님들과 결승전에서 골대를 맞힌 선수들의 사진을 모으거든요.
@@ -161,7 +161,7 @@
 
 ### 장면 4 — 같은 바, 조금 뒤 (그링고가 카이우의 테이블로 다가와 대화가 이어진다)
 044. GRINGO: [em portuñol] Disculpa, amigo, perdón la intromissão. Eu ouvi você falando de Azulão, e fiquei curioso, porque Azulão tem muita gente no Brasil. Qual é, o da Tijuca ou o do interior de São Paulo?
-     그링고: [포르투뇰] 실례, 친구, 끼어들어서 미안해. 아주랑 얘기하는 걸 들었는데 궁금해졌어. 브라질엔 아주랑이 많잖아. 어느 쪽이야, 치주카야, 아니면 상파울루 내륙?
+     그링고: [포르투뇰] 실례, 친구, 끼어들어서 미안해. 아줄랑 얘기하는 걸 들었는데 궁금해졌어. 브라질엔 아줄랑이 많잖아. 어느 쪽이야, 치주카야, 아니면 상파울루 내륙?
 
 045. KAIO: O da Tijuca, claro. O outro é parente distante, mas coração mesmo é do Rio. Prazer, eu me chamo Caio, e já aproveito para quebrar o gelo. Pode sentar, se quiser, já que o Horacio disse que o senhor só discute futebol com cerveja na mão.
      카이우: 당연히 치주카죠. 다른 쪽은 먼 친척이고 마음은 리우예요. 반갑습니다, 카이우입니다. 어색함도 풀 겸요. 앉으세요, 오라시우가 맥주를 들어야만 축구 얘기하신다고 하던데요.
@@ -176,9 +176,9 @@
      그링고: [포르투뇰] 아, 뻔뻔하기는! 여기 와서 스테이크 시키더니 벌써 나를 약 올리네! 그 점은 절대 내 생각을 굽히지 않을 거야, 친구, 절대. 하지만 적어도 펠레 얘기를 예의 바르게 했으니 그건 존중하지.
 
 049. KAIO: Eu aprendi com a minha mãe, que diz que dá para discordar de tudo, desde que seja de boca cheia e de bom humor. Aliás, ela reza para Santo Antônio, torce pelo Azulão e vota em quem promete asfalto, nessa ordem de prioridade.
-     카이우: 어머니께 배웠어요. 입에 음식이 가득하고 기분이 좋을 때면 뭐든 반대해도 된다고요. 참고로 어머니는 성 안토니오께 기도하고, 아주랑을 응원하고, 포장도로를 약속하는 사람에게 투표해요. 이 우선순위로요.
+     카이우: 어머니께 배웠어요. 입에 음식이 가득하고 기분이 좋을 때면 뭐든 반대해도 된다고요. 참고로 어머니는 성 안토니오께 기도하고, 아줄랑을 응원하고, 포장도로를 약속하는 사람에게 투표해요. 이 우선순위로요.
 
-050. GRINGO: [em portuñol] Hahaha, Santo Antônio é o santo dos que buscam coisas perdidas, no? Mi abuela rezava para ele quando perdia as chaves. Eu confesso que reze para ele quando perco o fio da conversa com minha ex-esposa.
+050. GRINGO: [em portuñol] Hahaha, Santo Antônio é o santo dos que buscam coisas perdidas, no? Mi abuela rezava para ele quando perdia as chaves. Eu confesso que rezo para ele quando perco o fio da conversa com minha ex-esposa.
      그링고: [포르투뇰] 하하하, 성 안토니오는 잃어버린 물건을 찾는 성인이잖아, 안 그래? 우리 할머니는 열쇠를 잃어버릴 때 그분께 기도했어. 고백하자면 나는 전처와 대화의 실마리를 놓칠 때 그분께 기도해.
 
 051. KAIO: Eu entendo perfeitamente. Se bem que, no meu caso, o santo está mais ocupado em procurar o meu time na tabela de classificação. Há anos que ele procura e não acha, mas eu não perco a fé.
@@ -210,7 +210,7 @@
      카이우: 구운 프로볼로네라니, 콜레스테롤은 벌써 항복하자는데 마음은 받아들이네요. 어, 전화가 와요. 미안해요, 어머니예요. 안 받으면 호텔에 전화하고, 영사관에 하고, 경찰에 할 거예요.
 
 060. NEIDE: Meu filho, você comeu? Eu liguei para saber se você chegou bem, porque eu vi na televisão que teve um problema de aviação em algum lugar, e eu fiquei com o coração apertado. Você está em Buenos Aires mesmo?
-     네이지: 얘야, 밥은 먹었니? 도착은 잘 했는지 알고 싶어서 전화했어. 텔레비전에서 어딘가 항공 사고가 났다는 걸 봤는데 가슴이 졸아붙더구나. 정말 부에노스아이레스에 있는 거니?
+     네이지: 얘야, 밥은 먹었니? 도착은 잘했는지 알고 싶어서 전화했어. 텔레비전에서 어딘가 항공 사고가 났다는 걸 봤는데 가슴이 졸아붙더구나. 정말 부에노스아이레스에 있는 거니?
 
 061. KAIO: Estou, mãe, estou num bar com um amigo novo, comendo queijo, e a senhora vai gostar de saber que ele é torcedor de um time pequeno que sofre tanto quanto o nosso. Já comi um pouco, não se preocupe.
      카이우: 네, 엄마, 새 친구랑 바에서 치즈를 먹고 있어요. 엄마가 좋아하실 텐데, 이 친구는 우리 팀만큼 고생하는 작은 팀 팬이에요. 조금 먹었으니 걱정 마세요.
@@ -231,7 +231,7 @@
      네이지: 뽀뽀, 얘야. 하느님이 널 축복하시길. 네 친구에게 리우 사람 어머니가 안부를 보낸다고 전해 주렴. 안녕, 안녕.
 
 067. KAIO: Pronto, desculpa. A minha mãe manda lembranças ao senhor, que é como ela chama qualquer pessoa que ela nunca viu, mas já considera da família. Ela perguntou se eu comi, e eu menti: comi bem pouco.
-     카이우: 끝났어요, 죄송해요. 어머니가 안부를 전하셔요. 한 번도 못 본 사람인데 이미 가족으로 여기는 분들께 늘 그렇게 하세요. 밥 먹었냐고 하셔서 거짓말했어요. 아주 조금밖에 안 먹었는데요.
+     카이우: 끝났어요, 죄송해요. 어머니가 안부를 전하세요. 한 번도 못 본 사람인데 이미 가족으로 여기는 분들께 늘 그렇게 하세요. 밥 먹었냐고 하셔서 거짓말했어요. 아주 조금밖에 안 먹었는데요.
 
 068. GRINGO: [em portuñol] Hahaha, mi madre também fazia isso! Perguntava se eu comi antes de perguntar se eu estava vivo. Você tem sorte, Caio. Uma mãe que liga todo dia é um tesouro que a gente só entende quando perde. A minha faleceu faz dez anos, e eu ainda atendo o telefone esperando a voz dela.
      그링고: [포르투뇰] 하하하, 우리 어머니도 그랬어! 내가 살아 있는지 묻기 전에 먹었는지부터 물으셨지. 넌 운이 좋아, 카이우. 매일 전화하는 어머니는 잃고 나서야 깨닫는 보물이야. 우리 어머니는 10년 전에 돌아가셨는데, 나는 아직도 그분 목소리를 기다리며 전화를 받아.
@@ -329,7 +329,7 @@
      엘레나: 루안다. 그링고가 새 친구 얘기를 즉시 누군가에게 했거나, 키알라가 그룹에 접근하는 누구든 감시하고 있다는 뜻이군요. 검색은 뭘 찾았나요?
 
 099. TADEU: Tudo o que a gente plantou: o site, o telefone fixo, o registro do CNPJ, a página da contadora, um post antigo da empresa no LinkedIn, e uma foto do Caio Matos num congresso de portos em Santos, em dois mil e vinte e três. A foto é montagem minha, mas a luz é perfeita.
-     타데우: 우리가 심어 둔 전부요. 웹사이트, 일반 전화, 사업자 등록, 회계사 페이지, 링크드인의 오래된 회사 게시물, 그리고 2023년 산투스 항만 학회에서 찍은 카이우 마토스 사진이요. 사진은 제가 합성했지만 조명은 완벽해요.
+     타데우: 우리가 심어 둔 전부요. 웹사이트, 유선 전화, 사업자 등록, 회계사 페이지, 링크드인의 오래된 회사 게시물, 그리고 2023년 산투스 항만 학회에서 찍은 카이우 마토스 사진이요. 사진은 제가 합성했지만 조명은 완벽해요.
 
 100. HELENA: Boa. E a segunda pesquisa, a que não é de Luanda?
      엘레나: 좋아요. 그리고 루안다가 아닌 두 번째 검색은요?
@@ -365,20 +365,20 @@
 110. KAIO: Hahaha, o pão de queijo argentino merece uma tese de doutorado. Eu aceito, e prometo não reclamar. Mas só de olhar parece mais um bolinho de queijo do que o nosso. Quando o Gringo chega?
      카이우: 하하하, 아르헨티나식 빵지케이주는 박사 논문감이죠. 받을게요, 불평하지 않겠다고 약속해요. 하지만 보기엔 우리 것보다 치즈 경단 같네요. 그링고는 언제 와요?
 
-111. HORACIO: [em espanhol] Daqui a pouco, ele vem sempre às nove. Hoje está mais ansioso porque a doutora chega no sábado de viagem, e ele fica nervoso quando a doutora aparece. Mas não é por mal. Ele só quer que tudo esteja perfeito para ela.
+111. HORACIO: [em espanhol] Daqui a pouco, ele vem sempre às nove. Hoje está mais ansioso porque a doutora chega de viagem no sábado, e ele fica nervoso quando a doutora aparece. Mas não é por mal. Ele só quer que tudo esteja perfeito para ela.
      오라시우: [스페인어] 곧 올 거예요, 항상 9시에 오거든요. 오늘은 더 초조해요, 박사님이 토요일에 여행에서 도착하는데 박사님이 나타나면 긴장해요. 나쁜 뜻은 아니에요. 그녀를 위해 모든 게 완벽하길 바랄 뿐이죠.
 
 112. KAIO: A doutora? Nossa, ele não tinha me contado que tem uma doutora na equipe. Uma médica, imagino, porque o Gringo tem cara de quem precisa de médico.
-     카이우: 박사님이요? 어머, 팀에 박사님이 있다고는 안 했는데요. 의사겠죠? 그링고는 의사가 필요해 보이는 얼굴이거든요.
+     카이우: 박사님이요? 와, 팀에 박사님이 있다고는 안 했는데요. 의사겠죠? 그링고는 의사가 필요해 보이는 얼굴이거든요.
 
-113. HORACIO: [em espanhol] Hahaha, também acho. Ela se chama Irene, uma brasileira como o senhor, mas fala pouco e escuta tudo. Quando ela vem, o Gringo fica um outro homem, mais calado e mais respeitoso. Eu acho que ele a admira, e um pouco tem medo.
+113. HORACIO: [em espanhol] Hahaha, também acho. Ela se chama Irene, uma brasileira como o senhor, mas fala pouco e escuta tudo. Quando ela vem, o Gringo fica um outro homem, mais calado e mais respeitoso. Eu acho que ele a admira, e tem um pouco de medo dela.
      오라시우: [스페인어] 하하하, 저도 그렇게 생각해요. 이름은 이레니고 손님처럼 브라질 사람인데 말은 적고 다 들어요. 그녀가 오면 그링고가 다른 사람이 돼요. 더 조용하고 더 공손해져요. 존경하면서 조금 무서워하는 것 같아요.
 
 114. KAIO: Interessante. Eu confesso que adoro gente que impõe respeito sem levantar a voz. Deve ser uma mulher e tanto. Eu adoraria conhecê-la, se o Gringo me apresentar.
      카이우: 흥미롭네요. 목소리를 높이지 않고 존경을 받는 사람이 정말 좋아요. 대단한 여성이겠어요. 그링고가 소개해 주면 꼭 만나 보고 싶네요.
 
 115. GRINGO: [em portuñol] Bom dia, Caio! Estava falando de mim pelas costas com o Horacio, né? Eu escuto de longe. Senta, senta. Hoje o café é por minha conta, que ontem você pagou duas cervejas e eu tenho educação.
-     그링고: [포르투뇰] 좋은 아침, 카이우! 오라시우하고 내 뒷담화 하고 있었지? 멀리서도 들려. 앉아, 앉아. 오늘 커피는 내가 낼게. 어제 네가 맥주 두 병을 냈는데 나도 예의는 있거든.
+     그링고: [포르투뇰] 좋은 아침, 카이우! 오라시우하고 내 뒷담화를 하고 있었지? 멀리서도 들려. 앉아, 앉아. 오늘 커피는 내가 낼게. 어제 네가 맥주 두 병을 냈는데 나도 예의는 있거든.
 
 116. KAIO: Falando de você, sim, mas só coisa boa. O Horacio disse que você é um homem que late mais do que morde. Eu respondi que a minha mãe ia gostar de você, o que é o maior elogio possível.
      카이우: 선생님 얘기 맞아요, 하지만 좋은 얘기만요. 오라시우가 짖는 건 많아도 안 무는 사람이라고 하더라고요. 저는 어머니가 선생님을 좋아하실 거라고 답했어요. 가장 큰 칭찬이죠.
@@ -442,7 +442,7 @@
      엘레나: 하하하, 그럼 네이지 부인은 모르는 채 접촉 기법 전문가네요. 컨설턴트로 채용해야겠어요. 이제 쉬어요, 카이우. 내일은 서점, 일요일엔 이레니. 그리고 뭔가 잘못되면 논쟁 없이 발을 빼요.
 
 136. KAIO: Fechado, chefa. Boa noite, e que o Azulão me proteja amanhã. Se a livraria cair numa fria, eu reclamo com o santo e com o técnico do time, nessa ordem.
-     카이우: 알겠습니다, 팀장님. 안녕히 주무세요, 내일 아주랑이 저를 지켜 주길. 서점이 곤란해지면 성인과 팀 감독에게 순서대로 항의하겠어요.
+     카이우: 알겠습니다, 팀장님. 안녕히 주무세요, 내일 아줄랑이 저를 지켜 주길. 서점이 곤란해지면 성인과 팀 감독에게 순서대로 항의하겠어요.
 
 137. HELENA: Boa noite, Kaio. Sem brincadeira agora: eu não gosto da sensação de que, a cada passo que a gente dá, alguém do outro lado dá um passo à frente. O Gringo checou o seu nome em uma hora. Isso é velocidade demais para um homem que só toma cerveja.
      엘레나: 잘 자요, 카이우. 이제 농담 없이요. 우리가 한 걸음 내디딜 때마다 반대편 누군가가 한 걸음 앞서가는 느낌이 마음에 안 들어요. 그링고가 한 시간 만에 당신 이름을 조회했어요. 맥주만 마시는 남자치고 너무 빨라요.

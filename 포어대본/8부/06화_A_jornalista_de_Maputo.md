@@ -96,7 +96,7 @@
      카이우: 적었어요. 고마워요, 셀레스트. 도시 얘기를 하면서 관광 상품을 팔려 하지 않은 건 당신이 처음이라 팁과 축복을 받을 자격이 있어요.
 
 024. CELESTE: Se for abençoar, senhor, que seja antes do almoço, que de tarde eu só tenho paciência para café. Boa sorte na Baixa, e se vir um velhinho a vender cajus à porta da igreja, compre, que o caju daqui é o melhor do mundo.
-     셀레스트: 축복하시려면 점심 전에 해 주세요, 오후에는 커피 참을성밖에 없거든요. 바이샤에서 행운을 빌어요, 성당 앞에서 캐슈너트 파는 할아버지를 보면 사 가세요, 여기 캐슈가 세상에서 최고예요.
+     셀레스트: 축복하시려면 점심 전에 해 주세요, 오후에는 커피 여유밖에 없거든요. 바이샤에서 행운을 빌어요, 성당 앞에서 캐슈너트 파는 할아버지를 보면 사 가세요, 여기 캐슈가 세상에서 최고예요.
 
 025. KAIO: O caju daqui é o melhor do mundo? Isso é perigoso de dizer pra um brasileiro, Celeste. Eu vou comparar, e a pátria depende disso.
      카이우: 여기 캐슈가 세상에서 최고라고요? 브라질 사람에게 하기엔 위험한 말이에요, 셀레스트. 비교해 볼 텐데 조국의 명예가 달려 있다고요.
@@ -112,7 +112,7 @@
      카이우: 안녕하세요, 아멜리아. 이번엔 소리도 끊김 없이 만나 반갑습니다. 알겠어요, 문학에 대해 똑똑한 말을 하는 척하죠. 사실 제 현실과 그리 멀지도 않아요.
 
 029. AMÉLIA: Gosto do seu humor, mas hoje não tenho paciência para ele. Pelo ecrã qualquer um parece honesto, por isso quero ouvir de novo, olhando para si: quem é o senhor, quem o enviou, e o que quer de mim. Em ordem, por favor, e sem poesia.
-     아멜리아: 유머는 마음에 들지만 오늘은 참을성이 없어요. 화면으로는 누구나 정직해 보이니 눈을 보고 다시 듣고 싶어요. 당신은 누구고, 누가 보냈고, 저에게 뭘 원하죠? 순서대로, 시 같은 말은 빼고요.
+     아멜리아: 유머는 마음에 들지만 오늘은 여유가 없어요. 화면으로는 누구나 정직해 보이니 눈을 보고 다시 듣고 싶어요. 당신은 누구고, 누가 보냈고, 저에게 뭘 원하죠? 순서대로, 시 같은 말은 빼고요.
 
 030. KAIO: Sou brasileiro, trabalho para o Estado brasileiro, numa função que acompanha o dinheiro que circula entre países de língua portuguesa. Fui enviado por uma equipe que investiga uma rede de lavagem de dinheiro entre Luanda, Lisboa e Maputo. E quero a sua ajuda pra entender a terceira ponta.
      카이우: 저는 브라질 사람이고 브라질 정부를 위해 일하며, 포르투갈어권 국가 간 오가는 돈을 추적하는 일을 합니다. 루안다, 리스본, 마푸투를 잇는 자금세탁 조직을 조사하는 팀이 저를 보냈어요. 세 번째 꼭짓점을 이해하도록 도와주시길 바랍니다.
@@ -228,7 +228,7 @@
      아멜리아: 여기선 타이거 새우를 버터와 피리피리 소스로 구워 줘요. 매운 거 드세요? 처음으로 이런 곳에 모시고 온 브라질 사람이 피리피리를 빼 달라고 했는데도 결국 식탁에서 울었거든요.
 
 067. KAIO: Eu sou carioca, aguento pimenta no churrasco. Mas confesso que a minha mãe diz que sempre fui "sensível de estômago". Se eu chorar, é de emoção por estar numa mesa tão boa.
-     카이우: 저는 카리오카라 바비큐 후추는 견뎌요. 하지만 어머니는 제가 항상 "위가 예민했다"고 하세요. 제가 운다면 이렇게 좋은 식탁에 있는 감동 때문일 겁니다.
+     카이우: 저는 카리오카라 슈하스쿠에 뿌리는 후추 정도는 견뎌요. 하지만 어머니는 제가 항상 "위가 예민했다"고 하세요. 제가 운다면 이렇게 좋은 식탁에 있는 감동 때문일 겁니다.
 
 068. AMÉLIA: Hahaha, então vamos pedir. Dois camarões tigre, uma salada de manga, e uma cerveja de gengibre para o senhor, que bebida alcoólica ao meio-dia faz mal ao raciocínio. Concorda?
      아멜리아: 하하하, 그럼 주문하죠. 타이거 새우 둘, 망고 샐러드, 그리고 당신은 생강 맥주로요, 한낮의 술은 추론에 해로우니까요. 동의하세요?
@@ -252,12 +252,12 @@
      아멜리아: 저도 비슷한 이유로 기자가 됐어요. 아버지는 초등학교 교사셨고 진실은 빚이라고 늘 말씀하셨어요. 아는 사람은 그것을 말할 의무가 있다고요. 첫 글을 내기 전에 돌아가셨지만 그 말은 남았어요.
 
 075. KAIO: É uma frase bonita. A senhora tem um pai de que se orgulhar. Posso perguntar uma coisa mais pessoal? A sua fé, a sua religião, ajuda nesse caminho? Pergunto porque o meu povo, lá, mistura muita fé com trabalho.
-     카이우: 아름다운 말씀이네요. 자랑스러운 아버지를 두셨어요. 조금 개인적인 걸 여쭤도 될까요? 믿음이나 종교가 이 길에 도움이 되나요? 우리 사람들은 믿음과 일을 많이 섞어서 묻는 겁니다.
+     카이우: 아름다운 말씀이네요. 자랑스러운 아버지를 두셨어요. 조금 개인적인 걸 여쭤도 될까요? 믿음이나 종교가 이 길에 도움이 되나요? 우리 사람들은 믿음과 일을 많이 섞거든요. 그래서 묻는 겁니다.
 
 076. AMÉLIA: Ajuda. A minha mãe é católica, a minha tia é de uma igreja pentecostal, e o meu avô fazia as cerimónias dos antepassados. Em minha casa, rezar sempre foi uma coisa de mesa grande. Eu já não frequento tanto, mas tenho respeito por todos eles.
      아멜리아: 도움이 돼요. 어머니는 가톨릭이고 이모는 오순절 교회, 할아버지는 조상 의례를 올리셨죠. 우리 집에서 기도는 늘 큰 식탁의 일이었어요. 저는 이제 자주 가지 않지만 모두를 존중해요.
 
-077. KAIO: Parece a minha família. A minha mãe é católica, a vizinha dela é evangélica, e as duas disputam quem reza mais por mim. Eu acho que, se rezas somarem, devo ter uma proteção maior que muito blindado.
+077. KAIO: Parece a minha família. A minha mãe é católica, a vizinha dela é evangélica, e as duas disputam quem reza mais por mim. Eu acho que, se as rezas somarem, devo ter uma proteção maior que muito blindado.
      카이우: 우리 가족 같네요. 어머니는 가톨릭이고 이웃은 개신교인데 둘이 저를 위해 누가 더 많이 기도하는지 겨뤄요. 기도가 합쳐지면 저는 방탄차보다 더 큰 보호를 받는 것 같아요.
 
 078. AMÉLIA: Hahaha, a esperança de que as rezas somem é a única economia que funciona. Experimente o camarão antes que arrefeça. E tenha cuidado com o piripiri, que ele não perdoa quem o subestima.
@@ -343,7 +343,7 @@
 104. KAIO: Passando agora. A mureta está igual, a terceira pedra da esquerda parece no lugar. O senhor do jornal não levantou os olhos, as crianças foram embora, a mulher que varria foi pro outro lado. Nada de diferente.
      카이우: 지금 지나가는 중. 담은 그대로고 왼쪽 세 번째 돌은 제자리에 있는 듯해. 신문 든 아저씨는 눈을 안 들었고, 아이들은 떠났고, 쓸던 여자는 반대편으로 갔어. 달라진 게 없어.
 
-105. TADEU: Ótimo. Agora você dá a volta no quarteirão, volta pela direita, e finge que perdeu a fita do sapato. Apoia o pé na mureta, tira a pedra, e pega o envelope sem olhar pra ele.
+105. TADEU: Ótimo. Agora você dá a volta no quarteirão, volta pela direita, e finge que o cadarço desamarrou. Apoia o pé na mureta, tira a pedra, e pega o envelope sem olhar pra ele.
      타데우: 좋아. 이제 한 블록 돌아서 오른쪽으로 되돌아와 신발 끈이 풀린 척해. 담에 발을 올리고 돌을 빼서 봉투를 보지 말고 집어.
 
 106. KAIO: Estou no pé da mureta. A pedra saiu, tem um envelope pardo atrás. Peguei, coloquei dentro do casaco, e recoloquei a pedra. Dez segundos, acho. Tadeu, se alguém estava olhando, eu não vi.
@@ -395,10 +395,10 @@
 121. KAIO: Então temos duas camadas de fraude. A carga real, que ninguém declara, e a fatura inflada, que ajuda a mandar dinheiro. A pergunta é quem ganha com cada uma, e se é o mesmo bolso.
      카이우: 그럼 사기가 두 겹이네. 아무도 신고하지 않는 실제 화물과 돈을 보내는 걸 돕는 부풀린 송장. 질문은 각각 누가 이득을 보며 같은 주머니인지야.
 
-122. TADEU: Aqui entra o meu cruzamento. Os cinco contentores saíram em nome da mesma exportadora, que se chama Cajú do Índico Limitada. E sabe quem aparece como representante legal, com procuração? Um escritório de contabilidade de Maputo, cuja carimbadora é a mesma de Luanda, a do J. M.
+122. TADEU: Aqui entra o meu cruzamento. Os cinco contentores saíram em nome da mesma exportadora, que se chama Caju do Índico Limitada. E sabe quem aparece como representante legal, com procuração? Um escritório de contabilidade de Maputo, cuja carimbo é a mesma de Luanda, a do J. M.
      타데우: 여기서 내 교차 확인이 나와. 다섯 컨테이너 모두 "카주 두 인디쿠 유한회사"라는 같은 수출사 이름으로 나갔어. 위임장을 가진 법적 대리인이 누군지 알아? 마푸투의 한 회계 사무소인데 도장이 루안다 것, J. M.의 것과 같아.
 
-123. KAIO: A mesma carimbadora de Luanda, de Lisboa e de Maputo. Então o Mbala não só montou o esquema, ele montou o sistema inteiro, nas três pontas. E o carimbo é o fio que une tudo.
+123. KAIO: A mesma carimbo de Luanda, de Lisboa e de Maputo. Então o Mbala não só montou o esquema, ele montou o sistema inteiro, nas três pontas. E o carimbo é o fio que une tudo.
      카이우: 루안다, 리스본, 마푸투의 같은 인장이라. 음발라는 계획만 짠 게 아니라 세 곳 전체 시스템을 만들었네. 그리고 인장이 모든 걸 잇는 실이야.
 
 124. TADEU: Isso. E tem uma coisa mais, que me deu um arrepio. Os pagamentos desses cinco contentores não vieram de Angola. Vieram de uma das tais sociedades de Lisboa, aquelas que a Inês nos mostrou como exemplo.
@@ -472,5 +472,5 @@
      카이우: 숨 쉬고 있어. 고마워, 타데우. 팀장님께 2막이 시작됐고 점잖지 않을 거라고 전해 줘.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 아멜리아가 데드드롭에 나타나지 않고 전화 마지막 접속이 신문사 근처에서 끊겼다. 담의 세 번째 돌을 누군가 건드렸고, 야외 카페의 밝은 셔츠를 입은 젊은 남자가 카이우의 얼굴을 보았다. 위장 이메일(베르데마르)이 루안다 주소에서 열렸다. 컨테이너 무게 불일치(신고보다 실제가 육~팔 톤 많음)와 송장 부풀리기, 수출사 "Cajú do Índico Limitada", 루안다·리스본·마푸투 공통의 J. M. 인장, 매달 지급이 흘러가는 별명 "Tio Zaca"(코로넬 자카리아스와의 연결은 확정하지 않음). 항구 서기 토마스는 압박받으면 입을 열 수 있는 취약한 취재원.
+- 복선: 아멜리아가 데드드롭에 나타나지 않고 전화 마지막 접속이 신문사 근처에서 끊겼다. 담의 세 번째 돌을 누군가 건드렸고, 야외 카페의 밝은 셔츠를 입은 젊은 남자가 카이우의 얼굴을 보았다. 위장 이메일(베르데마르)이 루안다 주소에서 열렸다. 컨테이너 무게 불일치(신고보다 실제가 육~팔 톤 많음)와 송장 부풀리기, 수출사 "Caju do Índico Limitada", 루안다·리스본·마푸투 공통의 J. M. 인장, 매달 지급이 흘러가는 별명 "Tio Zaca"(코로넬 자카리아스와의 연결은 확정하지 않음). 항구 서기 토마스는 압박받으면 입을 열 수 있는 취약한 취재원.
 - 다음 화로 이어지는 끈: 카이우가 호텔 철수 비상 계획을 따를지, 아멜리아의 행방을 어떻게 알아낼지. 엘레나에게 "2막이 시작됐다"는 소식이 전달된다. 타데우는 "Zaca" 파일과 "이름 없는 대령" 파일을 교차 확인하는 중.

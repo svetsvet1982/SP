@@ -52,7 +52,7 @@
      타데우: 그래서 규칙이 네 개예요. 첫째, 같은 가게의 똑같은 가방. 둘째, 더 빠르지도 느리지도 않은 평소 걸음 속도. 셋째, 동작은 몸 안쪽, 엉덩이 앞에서 하고 팔을 뻗지 않기. 넷째, 서로 쳐다보지 않기.
 
 010. KAIO: Sacola igual, ritmo normal, gesto curto e olhar neutro. E como a gente sabe de longe que vai acontecer?
-     카이우: 똑같은 가방, 평소 속도, 짧은 동작, 무심한 시선. 그럼 멀리서 어떻게 일이 벌어질 걸 알아요?
+     카이우: 똑같은 가방, 평소 속도, 짧은 동작, 무심한 시선. 그럼 멀리서 그게 벌어질 걸 어떻게 알아요?
 
 011. TADEU: Pelo sinal de reconhecimento: ela leva um jornal dobrado no braço esquerdo, e o senhor, um livro de capa vermelha na mão direita. Quando se virem, cada um continua andando, sem acenar.
      타데우: 알아보는 신호로요. 그녀는 왼팔에 접은 신문을 끼고 당신은 오른손에 빨간 표지 책을 들어요. 서로 보이면 손도 흔들지 않고 각자 계속 걸어요.
@@ -119,10 +119,10 @@
      카이우: 안녕하세요. 라플라타강에 관한 역사책을 찾아요. 아내가 교사인데 공항 기념품이 아닌 걸 가져가겠다고 약속했거든요.
 
 031. ERNESTO: Sua esposa tem sorte. O senhor vai levar este aqui, que conta como o porto mudou a cidade. A capa está meio gasta, mas as páginas são firmes, como as pessoas daqui.
-     에르네스투: 부인께서 복이 있으시네요. 이걸 가져가세요, 항구가 도시를 어떻게 바꿨는지 담았어요. 표지는 좀 닳았지만 장은 이곳 사람들처럼 단단합니다.
+     에르네스투: 부인께서 복이 있으시네요. 이걸 가져가세요, 항구가 도시를 어떻게 바꿨는지 담았어요. 표지는 좀 닳았지만 책장은 이곳 사람들처럼 단단합니다.
 
 032. KAIO: Estou lendo o índice enquanto o senhor fala. Posso fazer hora aqui por uns minutos? Tem muita coisa que me interessa, e eu ando tão apressado que nem estou sabendo olhar.
-     카이우: 말씀하시는 동안 목차를 읽고 있어요. 여기서 몇 분 시간을 보내도 될까요? 관심 가는 게 많은데 너무 서두르다 보니 제대로 볼 줄도 몰랐네요.
+     카이우: 말씀하시는 동안 목차를 읽고 있어요. 여기서 몇 분 시간을 보내도 될까요? 관심 가는 게 많은데 너무 서두르다 보니 제대로 볼 줄도 모르겠네요.
 
 033. ERNESTO: Fique o quanto quiser, amigo. A livraria é pequena, mas o tempo aqui dentro é grande. Eu bato um papo com qualquer um, até com quem só quer olhar a vitrine pra fugir da chuva.
      에르네스투: 원하는 만큼 계세요, 친구. 서점은 작지만 이 안의 시간은 커요. 저는 누구와도 수다를 떨어요, 비를 피하려 진열창만 보는 사람과도요.
@@ -163,7 +163,7 @@
      파울루: 탄산 없는 물이요? 다이어트하러 아르헨티나에 오셨어요? 여기선 와인으로 건배하고 팀이 이기면 가게에서 제일 비싼 와인으로 건배해요.
 
 045. KAIO: Se eu bebesse a cada vitória do meu time, eu seria o homem mais sóbrio do mundo. O Tijuca Atlético ganha tão pouco que a minha mãe diz que é treino de paciência.
-     카이우: 제 팀이 이길 때마다 마신다면 전 세상에서 가장 맑은 정신일 거예요. 티주카 아틀레치쿠는 거의 못 이겨서 어머니는 인내 훈련이라고 하세요.
+     카이우: 제 팀이 이길 때마다 마신다면 전 세상에서 가장 맑은 정신일 거예요. 치주카 아틀레치쿠는 거의 못 이겨서 어머니는 인내 훈련이라고 하세요.
 
 046. PAULO: Ha ha, o meu time também sofre, mas o nosso sofrimento tem história. Em 1986 a gente ganhou uma copa com uma mão que não era de ninguém, e até hoje o mundo discute se foi gol ou trapaça.
      파울루: 하하, 우리 팀도 고생하지만 우리 고통엔 역사가 있어요. 1986년엔 누구의 것도 아닌 손으로 월드컵을 땄고, 지금도 세상은 골이었는지 속임수였는지 따지죠.
@@ -175,7 +175,7 @@
      파울루: 신사시군요! 우리 손을 흉보지 않으셨네요. 그 친절로 서비스 엠파나다를 드리고, 제가 잠깐 앉아서 이야기해 드리죠.
 
 049. KAIO: Aceito, mas vou pedir uma coisa: me deixa sentar de frente pra porta. Tenho mania de olhar quem entra, herança de quem cresceu na Tijuca e aprendeu que distração custa o celular.
-     카이우: 좋아요, 하지만 하나 부탁해요. 문을 마주 보고 앉게 해 주세요. 입구를 보는 버릇이 있어요, 투카에서 자라며 방심하면 휴대폰을 잃는다는 걸 배웠거든요.
+     카이우: 좋아요, 하지만 하나 부탁해요. 문을 마주 보고 앉게 해 주세요. 입구를 보는 버릇이 있어요, 치주카에서 자라며 방심하면 휴대폰을 잃는다는 걸 배웠거든요.
 
 050. PAULO: Pode sentar onde quiser, a casa é sua. E olha só, aquele rapaz de jaqueta azul entrou agora e senta lá perto do balcão. Ele veio atrás do senhor, ou o meu olho já está enganando?
      파울루: 어디든 앉으세요, 집이라고 생각하시고요. 그런데 보세요, 파란 점퍼 청년이 방금 들어와서 카운터 근처에 앉네요. 선생님을 따라온 건가요, 제 눈이 속는 건가요?
@@ -219,13 +219,13 @@
      카이우: 응답이 빨리 왔군요. 박사님의 믿음을 존중하고, 토요 미사를 다니는 가톨릭 신자인 어머니의 믿음도 존중합니다. 다른 점은 어머니는 축구팀을 위해 기도하신다는 거예요.
 
 063. IRENE: Ha, a fé de cada um tem a sua urgência. A minha é um pouco mais séria: eu estou prestes a cair na real. Eu passei vinte anos achando que a farda me protegia, e a farda só me protegeu do arrependimento.
-     이레니: 하, 사람마다 믿음의 절박함이 있죠. 제 건 조금 더 진지해요. 현실을 깨닫기 직전이에요. 이십 년 동안 군복이 나를 지켜 준다고 믿었는데, 군복은 후회만 막아 줬어요.
+     이레니: 하, 사람마다 믿음의 절박함이 있죠. 제 건 조금 더 진지해요. 현실을 깨닫기 직전이에요. 이십 년 동안 군복이 저를 지켜 준다고 믿었는데, 군복은 후회만 막아 줬어요.
 
 064. KAIO: Doutora, eu não quero pressionar a senhora dentro de uma igreja. Mas preciso perguntar: o que a senhora está pensando em fazer? Porque um passo errado aqui pode custar a vida de muita gente.
      카이우: 박사님, 성당 안에서 압박하고 싶진 않아요. 하지만 물어야 해요. 무엇을 하실 생각이죠? 여기서 한 걸음만 잘못 디뎌도 많은 사람의 목숨이 걸려 있어요.
 
 065. IRENE: Eu tenho comigo a cópia do livro-caixa, o caderno onde o Gustavo anota quem pagou o quê. Eu fotografei páginas inteiras enquanto ele dormia. Não confio no Valdemar, mas confio na letra miúda do Gustavo.
-     이레니: 그링고가 누가 무엇을 냈는지 적은 장부 사본을 갖고 있어요. 그가 자는 동안 페이지 전체를 촬영했죠. 발데마르는 못 믿지만 그링고의 깨알 같은 글씨는 믿어요.
+     이레니: 구스타보가 누가 무엇을 냈는지 적은 장부 사본을 갖고 있어요. 그가 자는 동안 페이지 전체를 촬영했죠. 발데마르는 못 믿지만 구스타보의 깨알 같은 글씨는 믿어요.
 
 066. KAIO: Isso muda tudo. A senhora está arriscando muito, e eu preciso garantir que o material chegue em segurança. Quando e onde a gente pode passar esse caderno sem ninguém ver?
      카이우: 그건 모든 걸 바꿔요. 큰 위험을 지고 계시니 자료가 안전하게 도착하도록 해야 합니다. 언제 어디서 아무도 보지 않게 그 장부를 넘길 수 있을까요?
@@ -236,7 +236,7 @@
 068. KAIO: Entendi. Mais uma coisa, doutora: hoje de manhã um rapaz de jaqueta azul me seguiu. A senhora o conhece? Ele é gente do Valdemar?
      카이우: 알겠어요. 박사님, 하나 더요. 오늘 아침 파란 점퍼 청년이 따라붙었어요. 아시나요? 발데마르 쪽 사람이에요?
 
-069. IRENE: Não conheço, e isso me preocupa. O Valdemar nunca contrata amador pra vigiar, ele gosta de silêncio. Se tem um rapaz de jaqueta azul seguindo o senhor, então tem outra pessoa interessada em você nesta cidade.
+069. IRENE: Não conheço, e isso me preocupa. O Valdemar nunca contrata amador pra vigiar, ele gosta de silêncio. Se tem um rapaz de jaqueta azul seguindo o senhor, então tem outra pessoa interessada no senhor nesta cidade.
      이레니: 몰라요, 그래서 걱정돼요. 발데마르는 감시에 아마추어를 쓰지 않고 침묵을 좋아해요. 파란 점퍼 청년이 따라붙었다면 이 도시에 당신에게 관심 있는 다른 사람이 있다는 뜻이에요.
 
 070. KAIO: Ou é um garoto que alguém contratou pra apertar o meu nervo. De qualquer jeito, eu saio de fininho agora. A senhora fica mais uns minutos, reza, e só depois levanta, como uma fiel qualquer.
@@ -253,7 +253,7 @@
 073. DONA NEIDE: Alô, meu filho? Eu liguei pro seu número de sempre e deu uma moça falando uma coisa que eu não entendi. Que telefone é esse? Aí você está falando de onde? Tem um barulho esquisito de gente cantando.
      네이지 부인: 여보세요, 아들? 평소 번호로 걸었더니 어떤 아가씨가 알아듣지 못할 말을 하더라. 이게 무슨 전화냐? 어디서 말하는 거야? 사람들 노랫소리가 이상하게 나는데.
 
-074. KAIO: Mãe, eu estou em São Paulo, num bar com um colega, e a gente tá vendo um jogo de um time da série B. Esse barulho todo é a torcida. O telefone é do bar, o meu fica sem bateria.
+074. KAIO: Mãe, eu estou em São Paulo, num bar com um colega, e a gente tá vendo um jogo de um time da série B. Esse barulho todo é a torcida. O telefone é do bar, o meu está sem bateria.
      카이우: 엄마, 상파울루 바에서 동료와 2부 리그 경기를 보고 있어요. 이 소음은 응원이에요. 이 전화는 바 거고 제 건 배터리가 나갔어요.
 
 075. DONA NEIDE: Torcida cantando em espanhol? Meu filho, eu fui criada no subúrbio, mas não nasci ontem. Está parecendo que você foi parar na Argentina, e olha que você nem me avisou.
@@ -269,10 +269,10 @@
      카이우: 먹고 있어요, 엄마, 담요도 있고 소동은 아줄랑이 질 때만 찾아요. 그런데 말해 주세요, 미사는 어땠어요? 달바 부인이 약속대로 팀을 위해 기도했어요?
 
 079. DONA NEIDE: Rezou, e o pastor dela também, aí a gente fez uma corrente de oração. O padre Jonas falou que Deus não olha placar, mas eu discordo, porque o Azulão ganhou por dois a zero no domingo.
-     네이지 부인: 기도했고 그분 목사님도 하셔서 기도의 고리를 만들었단다. 요나스 신부님은 하느님은 점수를 안 보신다고 했지만, 난 동의 안 해. 아줄랑이 일요일에 이대영으로 이겼으니까.
+     네이지 부인: 기도했고 그분 목사님도 하셔서 기도의 고리를 만들었단다. 요나스 신부님은 하느님은 점수를 안 보신다고 했지만, 난 동의 안 해. 아줄랑이 일요일에 2대 0으로 이겼으니까.
 
 080. KAIO: Dois a zero? Mãe, isso é um milagre. A senhora e a dona Dalva podem abrir uma agência de intercessão esportiva e cobrar comissão. A gente fica rico em um mês.
-     카이우: 이대영이요? 엄마, 그건 기적이에요. 엄마랑 달바 부인이 스포츠 중보기도 대행사를 열어 수수료를 받으세요. 한 달이면 부자가 돼요.
+     카이우: 2대 0이요? 엄마, 그건 기적이에요. 엄마랑 달바 부인이 스포츠 중보기도 대행사를 열어 수수료를 받으세요. 한 달이면 부자가 돼요.
 
 081. DONA NEIDE: Não brinca com coisa santa, meu filho. Mas ri, que eu gosto de ouvir você rir. Desliga que a ficha está acabando, e se cuida. Você sabe que eu rezo por você todo dia.
      네이지 부인: 거룩한 걸로 장난치지 마라, 얘야. 그래도 웃어라, 네 웃음소리 듣는 게 좋구나. 끊어라, 동전이 다 되어 간다, 몸조심하고. 내가 매일 널 위해 기도하는 거 알지.
@@ -289,7 +289,7 @@
      밤피루: 안녕하세요, 박사님. 시작하기 전에 이해하셨으면 합니다. 여기서 저는 전화 속 사람이 아닙니다. 누가 실수하면 계산서를 내는 사람이고 그 계산서는 대개 비쌉니다.
 
 085. KAIO: Eu entendo, senhor Valdemar. O meu cliente também paga conta cara e gosta de saber quem recebe. Por isso eu vim, pra ver o dinheiro pelo olho, como o Gustavo disse.
-     카이우: 이해합니다, 발데마르 씨. 제 고객도 비싼 계산서를 내며 받는 사람을 알고 싶어 하죠. 그래서 그링고 말대로 눈으로 돈을 보려고 왔습니다.
+     카이우: 이해합니다, 발데마르 씨. 제 고객도 비싼 계산서를 내며 받는 사람을 알고 싶어 하죠. 그래서 구스타보 말대로 눈으로 돈을 보려고 왔습니다.
 
 086. GRINGO: Perfeito. Vou explicar o caminho do dinheiro: a segunda parcela sai de uma conta num banco em Montevidéu, passa por uma sociedade aqui em Buenos Aires e entra numa terceira conta em Luanda. Três saltos, e cada salto parece uma coisa banal.
      그링고: 좋아요. 돈의 경로를 설명하죠. 두 번째 지급분은 몬테비데오 은행 계좌에서 나가 여기 부에노스아이레스 법인을 거쳐 루안다의 세 번째 계좌로 들어갑니다. 세 번 도약하고 각 도약은 평범해 보여요.
@@ -313,7 +313,7 @@
      그링고: 발데마르, 진정해. 카이우 선생님은 정직한 고객이고 신뢰를 느끼시라고 제가 초대했어. 선생님, 와인 한잔 하시겠어요? 이 집은 주인이 소수에게만 내는 레드를 줍니다.
 
 093. KAIO: Aceito um copo pequeno, que amanhã eu tenho reunião cedo. Mas me diga, Gustavo: se o dinheiro passa por três contas e cada uma tem uma justificativa, quem vigia que as três fechem certo?
-     카이우: 작은 잔으로 받겠습니다, 내일 일찍 회의가 있어서요. 그런데 그링고, 돈이 세 계좌를 지나고 각각 명분이 있다면 세 계좌가 맞게 맞물리는지 누가 감시하죠?
+     카이우: 작은 잔으로 받겠습니다, 내일 일찍 회의가 있어서요. 그런데 구스타보, 돈이 세 계좌를 지나고 각각 명분이 있다면 세 계좌가 맞게 맞물리는지 누가 감시하죠?
 
 094. GRINGO: Eu mesmo, com um caderno de couro. O senhor vai achar antiquado, mas um caderno de papel não pega vírus e não se apaga por acidente. A minha avó dizia que o que está escrito à mão fica escrito na memória.
      그링고: 제가 직접, 가죽 노트로요. 구식이라 생각하시겠지만 종이 노트는 바이러스에 안 걸리고 실수로 지워지지 않아요. 할머니는 손으로 쓴 건 기억에도 쓰인다고 하셨죠.
@@ -353,7 +353,7 @@
 105. KAIO: Meu? Eu mal tenho um assistente em São Paulo, senhor Valdemar, quanto mais um rapaz de jaqueta em Buenos Aires. Eu tinha reparado nele e achei que fosse seu, pra me proteger ou pra me testar.
      카이우: 제 사람이요? 상파울루에도 조수가 겨우 하나인데 부에노스아이레스에서 점퍼 청년이라니요. 저도 봤고 당신이 보호하거나 시험하려고 보낸 줄 알았어요.
 
-106. VAMPIRO: Não era meu. E havia uma senhora de casaco cinza sentada ao lado do senhor na pizzaria. Ela também não é sua, imagino. Você fala sozinho nos restaurantes, doutor, ou fala com desconhecidas?
+106. VAMPIRO: Não era meu. E havia uma senhora de casaco cinza sentada ao lado do senhor na pizzaria. Ela também não é sua, imagino. O senhor fala sozinho nos restaurantes, doutor, ou fala com desconhecidas?
      밤피루: 내 사람이 아니었습니다. 그리고 피자집엔 회색 코트 입은 부인이 옆에 앉아 있었죠. 그녀도 박사님 사람은 아니겠지요. 식당에서 혼잣말을 하십니까, 모르는 여자들과 하십니까?
 
 107. KAIO: Eu só pedi licença pra ela sentar, porque a casa estava cheia. É uma senhora mineira, muito simpática, falou do voo e dos cafés. A gente brasileiro tem essa mania de fazer amizade com a fila do banco.
@@ -383,9 +383,9 @@
      엘레나: 알아요, 옳게 행동했어요. 이제 성당 대화를 천천히 말해 줘요. 이 장부가 한밤 강변 대로에서의 작전이라는 위험을 치를 가치가 있는지 판단해야 해요.
 
 115. KAIO: A Irene fotografou páginas do livro-caixa do Gustavo enquanto ele dormia. Ela quer entregar hoje à meia-noite, numa passagem de relance na Costanera, perto de um banco de pedra. Ela está com medo, mas decidida.
-     카이우: 이레니가 그링고가 자는 동안 장부 페이지를 촬영했어요. 오늘 자정 코스타네라 돌 벤치 근처에서 스치며 건네고 싶대요. 두려워하지만 결심했어요.
+     카이우: 이레니가 구스타보가 자는 동안 장부 페이지를 촬영했어요. 오늘 자정 코스타네라 돌 벤치 근처에서 스치며 건네고 싶대요. 두려워하지만 결심했어요.
 
-116. HELENA: E se for armadilha? Vampiro já desconfia de mim, de você e, pelo que você contou, da própria Irene. Uma passagem de relance à meia-noite numa avenida beira-rio é o lugar perfeito pra eu perder um agente.
+116. HELENA: E se for armadilha? O Vampiro já desconfia de mim, de você e, pelo que você contou, da própria Irene. Uma passagem de relance à meia-noite numa avenida beira-rio é o lugar perfeito pra eu perder um agente.
      엘레나: 함정이면요? 밤피루는 이미 나, 당신, 그리고 당신 말대로 이레니 본인도 의심해요. 자정의 강변 대로에서 스치며 건네는 건 요원 하나를 잃기 딱 좋은 방식이에요.
 
 117. KAIO: Eu sei, e por isso mesmo eu proponho fazer o que o Tadeu treinou: duas rotas de aproximação, uma pela esquerda e outra pela direita, e eu só faço o cruzamento se a senhora der o sinal de que a área está limpa.
@@ -436,7 +436,7 @@
      카이우: 받았어요. 2초였고 그녀는 저를 쳐다보지도 않았어요. 바뀐 가방이 조금 눅눅하지만 안의 신문은 온전해요. 안에 메모리 카드와 접힌 종이가 있는데 빽빽한 글씨라 어둠 속에선 못 읽겠어요.
 
 132. IRENE: Se o senhor está ouvindo esta mensagem, é porque eu não consegui falar de outro jeito. Anotei na última página uma coisa que o Gustavo nunca mostrou nem pro Valdemar. Veja o selo do recibo, e não confie em ninguém de farda.
-     이레니: 이 메시지를 들으신다면 다른 방법으로 말할 수 없었기 때문입니다. 그링고가 발데마르에게도 보여 준 적 없는 걸 마지막 장에 적었어요. 영수증 직인을 보세요, 군복 입은 누구도 믿지 마세요.
+     이레니: 이 메시지를 들으신다면 다른 방법으로 말할 수 없었기 때문입니다. 구스타보가 발데마르에게도 보여 준 적 없는 걸 마지막 장에 적었어요. 영수증 직인을 보세요, 군복 입은 누구도 믿지 마세요.
 
 133. KAIO: Irene deixou o recado num gravador minúsculo dentro do jornal. A última página fala de farda e de selo. Chefa, eu acho que a gente acabou de encontrar o nome que o Vampiro não quis dizer.
      카이우: 이레니가 신문 안 작은 녹음기에 말을 남겼어요. 마지막 페이지는 군복과 직인 이야기예요. 팀장님, 밤피루가 말하지 않으려던 이름을 방금 찾은 것 같아요.

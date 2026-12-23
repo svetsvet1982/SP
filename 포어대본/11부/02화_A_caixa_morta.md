@@ -326,8 +326,8 @@
 
 
 
-060. KAIO: Minha mãe diria que isso é graça alcançada com bom humor. Ela conta a vida inteira com uma irmã de outra igreja, e as duas rezam pro mesmo filho, que sou eu.
-     카이우: 우리 엄마는 그게 유머로 얻은 은총이라고 하실 거예요. 평생 다른 교회의 자매님과 함께 지내시는데, 두 분이 같은 아들, 그러니까 저를 위해 기도하세요.
+060. KAIO: Minha mãe diria que isso é graça alcançada com bom humor. Ela divide as aflições com uma irmã de outra igreja, e as duas rezam pro mesmo filho, que sou eu.
+     카이우: 우리 엄마는 그게 유머로 얻은 은총이라고 하실 거예요. 다른 교회의 자매님과 시름을 나누시는데, 두 분이 같은 아들, 그러니까 저를 위해 기도하세요.
 
 
 
@@ -504,7 +504,7 @@
 
 
 095. NILSON: Seis e dez: passou a mulher do bolo de macaxeira, ainda cedo, mas ela disse que hoje tinha encomenda. Seis e vinte: o carteiro. Seis e trinta e cinco: um homem de chinelo, sem boné, sem polo, com uma sacola de pão.
-     니우송: 6시 10분, 카사바 케이크 아주머니가 지나갔고 일렀지만 오늘은 주문이 있다고 했어요. 6시 20분, 우체부. 6시 35분, 슬리퍼 신은 남자가 빵 봉지를 들고 모자도 폴로도 없이 지나가요.
+     니우송: 6시 10분, 카사바 케이크 아주머니가 지나갔고 이른 시간이지만 오늘은 주문이 있다고 했어요. 6시 20분, 우체부. 6시 35분, 슬리퍼 신은 남자가 빵 봉지를 들고 모자도 폴로도 없이 지나가요.
 
 
 
@@ -586,7 +586,7 @@
 
 
 
-112. KAIO: A folha mostra a margem do rio e mais quatro áreas marcadas em vermelho, mais pequenas. Na legenda, tem uma coluna de siglas, "P. 1.2", "P. 2.7", e embaixo uma única palavra em tinta preta: "Chaves".
+112. KAIO: A folha mostra a margem do rio e mais quatro áreas marcadas em vermelho, menores. Na legenda, tem uma coluna de siglas, "P. 1.2", "P. 2.7", e embaixo uma única palavra em tinta preta: "Chaves".
      카이우: 이 장에는 강변과 더 작은 빨간 구역 네 곳이 있어요. 범례에는 "P. 1.2", "P. 2.7" 같은 약호 열이 있고, 아래에 검은 잉크로 단어 하나가 있어요. "열쇠".
 
 

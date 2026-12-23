@@ -46,10 +46,10 @@
      카이우: 세상에, 짐작은 했어요. 한 시간 전에 제 휴대폰 마지막 한 칸이 사라졌고, 도시를 떠난 뒤로 안테나는 하나밖에 못 봤어요.
 
 007. HELENA: Então a gente combina uma janela de contato: todos os dias às nove da noite, cinco minutos, com o telefone satelital que o Beto guarda na casa de máquinas. Se você não aparecer em dois dias seguidos, a delegada Simone entra em ação.
-     엘레나: 그럼 연락 시간대를 정해요. 매일 밤 아홉 시에 오 분, 베투가 기관실에 보관하는 위성 전화로요. 이틀 연속 나타나지 않으면 시모니 형사님이 움직입니다.
+     엘레나: 그럼 연락 시간대를 정해요. 매일 밤 아홉 시에 오 분, 베투가 기관실에 보관하는 위성 전화로요. 이틀 연속 나타나지 않으면 시모니 경감님이 움직입니다.
 
 008. KAIO: Cinco minutos é pouco, chefe, mas eu entendo. Uma ligação longa chama atenção de quem escuta, e escutar é o que esse povo faz de melhor.
-     카이우: 오 분은 짧아요, 상관님, 하지만 이해해요. 긴 통화는 엿듣는 사람들의 주의를 끄니까요, 그리고 엿듣는 게 그 사람들이 제일 잘하는 일이죠.
+     카이우: 오 분은 짧아요, 팀장님, 하지만 이해해요. 긴 통화는 엿듣는 사람들의 주의를 끄니까요, 그리고 엿듣는 게 그 사람들이 제일 잘하는 일이죠.
 
 009. HELENA: Regra dois: você leva dois celulares. O de fachada é o do comprador, com fotos de motor, mensagens de fornecedor e conta de mercado. O verdadeiro fica desligado, dentro da bota, e só liga em emergência.
      엘레나: 규칙 둘, 휴대폰을 두 대 가져가세요. 겉용은 구매자의 것으로 엔진 사진, 공급업체 메시지, 시장 계정이 들어 있어요. 진짜는 꺼 둔 채 장화 안에 넣고 비상 때만 켜요.
@@ -69,7 +69,7 @@
 
 ### 장면 2 — 도나 카실다 호 갑판, 늦은 오후 (카이우가 베투에게 간단한 통신 규칙을 가르친다)
 014. KAIO: Capitão, preciso de dois minutos do seu tempo. Eu vou explicar uma coisa que o senhor vai achar chover no molhado, mas vale a pena repetir, porque a pressa faz a gente esquecer o básico.
-     카이우: 선장님, 이 분만 시간 좀 내주세요. 선장님은 이미 아는 말이라고 하시겠지만 반복할 만해요, 서두르면 기본을 잊으니까요.
+     카이우: 선장님, 2분만 시간 좀 내 주세요. 선장님은 이미 아는 말이라고 하시겠지만 반복할 만해요, 서두르면 기본을 잊으니까요.
 
 015. CAPITÃO BETO: Fala, rapaz. Eu já fui barqueiro de rio em tempo de guerra de gangue, e posso te dizer que o básico salvou mais vida que arma.
      베투 선장: 말해 보게, 젊은이. 난 갱단 전쟁 시절에 강 뱃사공이었는데, 기본이 무기보다 더 많은 목숨을 살렸다고 말할 수 있어.
@@ -108,7 +108,7 @@
      카이우: 그럼 다 정리됐네요. 두 문장을 기관실 안 종이에 적어 둘 테니 밤에 기억이 가물가물하면 보세요.
 
 027. CAPITÃO BETO: Boa ideia, mas escreve em letra grande. Meus olhos já viram muito rio, mas pouca letra pequena.
-     베투 선장: 선장님 좋은 생각이지만 큰 글씨로 쓰게. 내 눈은 강은 많이 봤어도 작은 글씨는 별로 못 봤거든.
+     베투 선장: 좋은 생각이지만 큰 글씨로 쓰게. 내 눈은 강은 많이 봤어도 작은 글씨는 별로 못 봤거든.
 
 
 ### 장면 3 — 강 위, 저녁 (신호가 잡히는 마지막 지점에서 카이우가 루이자, 이카루와 영상 통화를 한다)
@@ -157,7 +157,7 @@
 
 ### 장면 4 — 도나 카실다 호, 이튿날 오전 (신호가 완전히 사라지고, 강 위의 어부와 마주쳐 위장 신분이 시험된다)
 042. CAPITÃO BETO: Pronto, rapaz. Olha o seu celular. Sem barrinha nenhuma. Daqui até a vila, só os rádios e os pássaros vão te fazer companhia.
-     베투 선장: 됐네, 젊은이. 휴대폰 봐 봐. 한 칸도 없지. 여기서 마을까지는 무전기와 새들만 자네 친구야.
+     베투 선장: 됐네, 젊은이. 휴대폰 보게. 한 칸도 없지. 여기서 마을까지는 무전기와 새들만 자네 친구야.
 
 043. KAIO: Fora de área, como a Helena avisou. Eu botei o celular de fachada no bolso de fora, e o verdadeiro está dentro da bota, desligado, junto com a meia que eu não lavo faz dois dias.
      카이우: 통신 범위 밖이네요, 엘레나가 말한 대로요. 겉용 폰은 바깥 주머니에, 진짜는 이틀째 안 빤 양말과 함께 꺼진 채 장화 안에 있어요.
@@ -165,7 +165,7 @@
 044. CAPITÃO BETO: Que bom que a meia está de guarda. Ninguém mexe num pé de carioca sem coragem. Olha lá, uma canoa vindo na nossa direção, com um velho de chapéu de palha. É o seu Raimundo.
      베투 선장: 양말이 지켜 주니 다행이군. 용기 없이는 아무도 카리오카 발을 건드리지 못하지. 저기 봐, 밀짚모자 쓴 노인이 탄 카누가 이쪽으로 오네. 하이문두 씨야.
 
-045. RAIMUNDO: Bom dia, Capitão! Está levando carga ou passageiro? Hoje eu pesquei muito e queria vender um pouco de tucunaré, mas o senhor está com o barco tão baixo que parece levando ferro.
+045. RAIMUNDO: Bom dia, Capitão! Está levando carga ou passageiro? Hoje eu pesquei muito e queria vender um pouco de tucunaré, mas o senhor está com o barco tão baixo que parece que está levando ferro.
      하이문두: 안녕하신가, 선장님! 짐 싣고 가시나, 손님 태우고 가시나? 오늘 고기를 많이 잡아서 투쿠나레를 좀 팔고 싶은데, 배가 너무 낮아서 쇠라도 실은 것 같소.
 
 046. CAPITÃO BETO: Bom dia, seu Raimundo. Estou levando peça de trator, e esse rapaz aqui é um comprador do Rio de Janeiro. Quer ver equipamento de garimpo lá em cima.
@@ -187,7 +187,7 @@
      하이문두: 그렇게 하시오. 그리고 선장님을 어떻게 아느냐고 물으면 친구 형제를 통해서라고 하시오. 파라에서는 누구나 누군가의 친구의 형제거든.
 
 052. CAPITÃO BETO: Seu Raimundo, o senhor é um filósofo. Se o senhor ouvir algum movimento estranho aí pra cima, deixa uma pedra branca no tronco da castanheira velha, que eu passo e vejo.
-     베투 선장: 하이문두 씨, 당신은 철학자요. 이 위쪽에서 이상한 움직임이 들리면 늙은 밤나무 줄기에 흰 돌을 놓아 두시오, 내가 지나가며 볼 테니.
+     베투 선장: 하이문두 씨, 당신은 철학자요. 이 위쪽에서 이상한 움직임이 들리면 늙은 브라질너트 나무 줄기에 흰 돌을 놓아 두시오, 내가 지나가며 볼 테니.
 
 053. RAIMUNDO: Pedra branca no tronco. Entendi, Capitão. Eu não meto o bedelho em nada, mas eu escuto bastante. Boa viagem pros dois.
      하이문두: 줄기에 흰 돌이라. 알겠소, 선장님. 나는 아무 일에도 참견 안 하지만 잘 듣는 편이오. 두 분 안녕히 가시오.
@@ -201,7 +201,7 @@
 
 ### 장면 5 — 이가라페 푼두의 굽이, 오후 (추적기를 끄라는 지시 구간에서 누군가 무전을 엿듣는 것을 알아챈다)
 056. CAPITÃO BETO: Chegamos na curva do Igarapé Fundo. Aqui o cliente mandou eu desligar o rastreador. Eu vou deixar o oficial dele desligado, mas o outro, o que a delegada instalou, continua piscando escondido.
-     베투 선장: 이가라페 푼두 굽이에 도착했네. 여기서 고객이 추적기를 끄라고 했지. 그 사람 용도의 공식 장치는 끄겠지만 형사님이 설치한 다른 건 숨겨진 채 계속 깜박이고 있어.
+     베투 선장: 이가라페 푼두 굽이에 도착했네. 여기서 고객이 추적기를 끄라고 했지. 그 사람 용도의 공식 장치는 끄겠지만 경감님이 설치한 다른 건 숨겨진 채 계속 깜박이고 있어.
 
 057. KAIO: Perfeito, Capitão. Só não esquece: se o homem perguntar, o senhor diz que o aparelho falhou sozinho, e que o senhor é um homem que odeia tecnologia.
      카이우: 완벽해요, 선장님. 다만 잊지 마세요, 그 남자가 물으면 장치가 저절로 고장 났고, 선장님은 기술을 싫어하는 사람이라고 하세요.
@@ -233,7 +233,7 @@
 066. CAPITÃO BETO: Toma, rapaz. Mas fala devagar, porque o homem do outro lado fala rápido e não gosta de brincadeira.
      베투 선장: 받게, 젊은이. 하지만 천천히 말해, 저쪽 남자는 빨리 말하고 농담을 싫어하니까.
 
-067. KAIO: Boa tarde, base. Meu nome é Kaio Mendonça, eu sou comprador de equipamento de Rio de Janeiro, e estou aqui pra ver as máquinas que vocês mostraram na proposta. Se o patrão quiser um documento, eu mostro assim que chegar.
+067. KAIO: Boa tarde, base. Meu nome é Kaio Mendonça, eu sou comprador de equipamento do Rio de Janeiro, e estou aqui pra ver as máquinas que vocês mostraram na proposta. Se o patrão quiser um documento, eu mostro assim que chegar.
      카이우: 안녕하세요, 기지. 제 이름은 카이우 멘돈사, 리우 데 자네이루에서 온 장비 구매자이고, 제안서에서 보여 준 기계들을 보러 왔습니다. 사장님이 서류를 원하시면 도착하는 대로 보여 드리겠습니다.
 
 068. CELSO: Mendonça. Tá anotado. Pode seguir viagem, mas leve os documentos na mão quando desembarcar. E não tire foto de nada, que o celular fica comigo até o fim da visita.
@@ -263,10 +263,10 @@
      카이우: 빈 사무실이 회사 본사라니. 껍데기 회사 냄새가 나네요, 서류에만 있는 회사요. 세 번째 소식은요, 타데우? 멀리서 모터 소리가 들려요.
 
 076. TADEU: A terceira é a mais interessante: a conta é paga sempre em dinheiro vivo, na boca do caixa de uma casa de câmbio de Santarém. A mesma casa que carimbou a nota de ontem, a Gomes e Filhos.
-     타데우: 세 번째가 가장 흥미로워요. 요금은 항상 산타렝 환전소 창구에서 현금으로 내요. 어제 영수증에 도장을 찍은 그 환전소, 고메스 이 필류스예요.
+     타데우: 세 번째가 가장 흥미로워요. 요금은 항상 산타렝 환전소 창구에서 현금으로 내요. 어제 세금계산서에 도장을 찍은 그 환전소, 고메스 이 필류스예요.
 
 077. KAIO: Então a gente já tem duas vezes o mesmo nome: na nota da carga e na conta do satélite. Uma vez é acaso, duas já é um fio puxando. Tadeu, vira pra Helena e pede pra ela bater o martelo sobre quem vai olhar esse câmbio.
-     카이우: 그러니까 같은 이름이 벌써 두 번이에요, 화물 영수증과 위성 요금 둘 다. 한 번은 우연이지만 두 번이면 이미 당겨지는 실이에요. 타데우, 엘레나에게 그 환전소를 누가 살필지 결정해 달라고 전해요.
+     카이우: 그러니까 같은 이름이 벌써 두 번이에요, 화물 세금계산서와 위성 요금 둘 다. 한 번은 우연이지만 두 번이면 이미 당겨지는 실이에요. 타데우, 엘레나에게 그 환전소를 누가 살필지 결정해 달라고 전해요.
 
 078. TADEU: Pode deixar, visse? Ela já falou que quer mandar o Kaio descer depois do garimpo pra ver o dono do câmbio, tipo, uma visita social de comprador com saudade de dinheiro.
      타데우: 맡겨요, 알죠? 엘레나가 이미 채굴장 다음에 카이우를 내려 보내 환전소 주인을 보게 하고 싶다고 했어요. 돈이 그리운 구매자의 사교 방문 같은 거죠.
@@ -336,7 +336,7 @@
      카이우: 정확히 뭐로부터 지키나요? 그런 기계를 사려면 실제로 뭘 하는지 알아야 해서요. 속아서 사고 싶진 않거든요.
 
 099. CELSO: Ela faz o drone da fiscalização cair no rio. Não, brincadeira, ela só bloqueia o sinal dele, e o drone volta pra casa sem ver nada. Foi o patrão que mandou trazer três dessas, e custam mais que um carro.
-     세우수: 감독청 드론을 강에 떨어뜨리는 거요. 아니, 농담이오, 신호만 막아서 드론이 아무것도 못 보고 돌아가지. 사장님이 이런 걸 세 대 가져오라고 하셨는데 자동차보다 비싸오.
+     세우수: 단속용 드론을 강에 떨어뜨리는 거요. 아니, 농담이오, 신호만 막아서 드론이 아무것도 못 보고 돌아가지. 사장님이 이런 걸 세 대 가져오라고 하셨는데 자동차보다 비싸오.
 
 100. KAIO: Mais que um carro. Então o patrão tem muito dinheiro e uma fonte de peças bem organizada. Mas diga uma coisa: se o aparelho quebrar, vocês chamam quem?
      카이우: 자동차보다 비싸다니. 그럼 사장님은 돈이 많고 부품 공급처도 잘 정리돼 있군요. 근데 말해 주세요, 장치가 고장 나면 누굴 부르나요?
@@ -386,16 +386,16 @@
      카이우: 배에 도착했어요. 개가 두 번 짖고 모케카를 먹더니 이제 친구가 됐어요. 위성 전화를 켤게요, 누가 물으면 수건 찾고 있었다고 할게요.
 
 115. HELENA: Kaio, aqui é a Helena. Eu estou na linha desde as nove em ponto e já estava preparando a delegada pra descer o rio. Você me dá um susto desses de novo e eu te mando ficar em Brasília catalogando arquivo.
-     엘레나: 카이우, 엘레나예요. 아홉 시 정각부터 통화 대기 중이었고 형사님에게 강을 내려가라고 준비시키는 중이었어요. 또 이런 식으로 놀라게 하면 브라질리아에서 서류 정리나 시킬 거예요.
+     엘레나: 카이우, 엘레나예요. 아홉 시 정각부터 통화 대기 중이었고 경감님에게 강을 내려가라고 준비시키는 중이었어요. 또 이런 식으로 놀라게 하면 브라질리아에서 서류 정리나 시킬 거예요.
 
 116. KAIO: Desculpa, chefe. O vigia atrasou tudo. Mas eu tenho notícia boa: vi a antena, o bloqueador e a assinatura do satélite. A caixa preta do lado tem uma etiqueta em português: "Contrato catorze, Boa Esperança".
-     카이우: 죄송해요, 상관님. 경비 때문에 다 늦어졌어요. 하지만 좋은 소식이 있어요. 안테나, 방해 장치, 위성 가입 표지를 봤어요. 옆 검은 상자 라벨에 포르투갈어로 "계약 14, 보아 에스페란사"라고 있어요.
+     카이우: 죄송해요, 팀장님. 경비 때문에 다 늦어졌어요. 하지만 좋은 소식이 있어요. 안테나, 방해 장치, 위성 가입 표지를 봤어요. 옆 검은 상자 라벨에 포르투갈어로 "계약 14, 보아 에스페란사"라고 있어요.
 
 117. HELENA: Contrato catorze. Eu pedi pro Tadeu procurar esse número no cadastro de importação. Se o número está em outro papel, a gente conecta as caixas, o garimpo e o câmbio, tudo numa linha só.
      엘레나: 계약 14. 타데우에게 수입 등록부에서 그 번호를 찾아보라고 했어요. 그 번호가 다른 서류에 있으면 상자, 채굴장, 환전소를 한 줄로 연결할 수 있어요.
 
 118. KAIO: Tem mais uma coisa, chefe. O Celso me disse que o ouro desce em barco pra "um homem de confiança em Santarém", e que o patrão paga tudo em dinheiro vivo. Ele falou isso sem perceber que falou demais.
-     카이우: 하나 더 있어요, 상관님. 세우수가 금은 배로 "산타렝의 믿을 만한 사람"에게 내려가고 사장님이 모든 걸 현금으로 낸다고 했어요. 너무 많이 말한 걸 모르고 말했죠.
+     카이우: 하나 더 있어요, 팀장님. 세우수가 금은 배로 "산타렝의 믿을 만한 사람"에게 내려가고 사장님이 모든 걸 현금으로 낸다고 했어요. 너무 많이 말한 걸 모르고 말했죠.
 
 119. HELENA: Muito bem, Kaio. Mas não faz nada com essa informação ainda. Não toca em ninguém, não pergunta mais, e volta pro quarto antes de o vigia estranhar. Essa foi a janela boa, não vamos estragar.
      엘레나: 아주 잘했어요, 카이우. 하지만 이 정보로 아직 아무것도 하지 마요. 누구도 건드리지 말고 더 묻지도 말고, 경비가 이상하게 여기기 전에 방으로 돌아가요. 이번이 좋은 시간대였고 망치지 맙시다.
@@ -427,7 +427,7 @@
      카이우: 정확히 맞히셨네요, 세우수 씨. 어머니는 리우에서 제일 시간 잘 지키는 분이에요. 지금 메시지 보낼게요. 선장님, 배 준비됐나요?
 
 128. CAPITÃO BETO: Pronto, rapaz. Eu já desliguei o rastreador oficial na hora combinada, mas o escondido continua mandando o nosso caminho pra delegada. Quando você quiser, a gente solta as amarras.
-     베투 선장: 준비됐네, 젊은이. 약속한 시간에 공식 추적기는 껐지만 숨긴 건 계속 우리 경로를 형사님께 보내고 있어. 자네가 원하면 밧줄을 풀겠네.
+     베투 선장: 준비됐네, 젊은이. 약속한 시간에 공식 추적기는 껐지만 숨긴 건 계속 우리 경로를 경감님께 보내고 있어. 자네가 원하면 밧줄을 풀겠네.
 
 129. KAIO: Então bora. Antes de descer, eu mando a mensagem pra Tia Rita: "Cheguei bem, e já estou de volta." Pronto, enviada, e o Celso não leu porque ele estava ocupado com o dono do cachorro.
      카이우: 그럼 출발해요. 내려가기 전에 리타 이모에게 메시지를 보내요. "잘 도착했고 이제 돌아가요." 됐어요, 보냈고 세우수는 개 주인과 이야기하느라 못 읽었어요.

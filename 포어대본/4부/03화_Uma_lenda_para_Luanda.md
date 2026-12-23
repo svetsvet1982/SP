@@ -193,7 +193,7 @@
 054. ORESTES: Está muito bom. E agora a parte que quase ninguém faz: pensa nas perguntas chatas. Onde você almoçou ontem, que time você torce, com quem você mora.
      오레스치스: 아주 좋다. 이제 거의 아무도 안 하는 부분이야. 귀찮은 질문을 생각해 봐. 어제 어디서 점심 먹었나, 어느 팀을 응원하나, 누구와 사나.
 
-055. KAIO: Time eu respondo a verdade, que o Azulão é paixão de família. O resto eu invento só o necessário e deixo o resto simples.
+055. KAIO: Time eu respondo a verdade, que o Azulão é paixão de família. O resto eu invento só o necessário e deixo simples.
      카이우: 응원 팀은 사실대로 답해요, 아줄랑은 집안의 열정이니까요. 나머지는 필요한 만큼만 꾸미고 단순하게 둘게요.
 
 056. ORESTES: Esse é o caminho. Mentira detalhada demais é como bolo com recheio demais: parece bonito, mas desmancha na primeira garfada.
@@ -215,7 +215,7 @@
      카이우: 그건 첩보뿐 아니라 인생 전반에 해당하네요. 나중에 선배님께 커피 한 잔 살게요, 오늘은 머리가 딴 데 가 있어서요.
 
 062. ORESTES: Aceito e cobro. Vai com Deus, meu filho. E, quando se sentir sozinho, lembra que a lenda é do Caio, mas a consciência continua sendo sua.
-     오레스치스: 받아들이고 받아 낼게. 하느님과 함께 가거라, 얘야. 그리고 외로울 땐 신분은 카이우의 것이지만 양심은 여전히 네 것임을 기억해.
+     오레스치스: 그러마, 그리고 꼭 받아 내마. 하느님과 함께 가거라, 얘야. 그리고 외로울 땐 신분은 카이우의 것이지만 양심은 여전히 네 것임을 기억해.
 
 
 ### 장면 5 — ABIN 회의실, 수요일 늦은 오후 (엘레나의 모의 심문 리허설)
@@ -238,7 +238,7 @@
      카이우: 맞습니다. 더 명확히 말씀드리죠. 산투스의 통관 대행인 바우테르 씨가 장비 화물 문제 뒤에 키알라 씨 이름을 알려 줬습니다.
 
 069. HELENA: Valter de Santos. Agora ficou concreto, mas eu não conheço nenhum Valter de Santos. O senhor tem como provar que existe?
-     엘레나: 산투스의 바우테르. 구체적이 됐지만 나는 산투스의 바우테르를 아무도 몰라요. 존재한다는 걸 증명할 수 있나요?
+     엘레나: 산투스의 바우테르. 구체적이 됐지만 나는 산투스의 바우테르라는 사람을 전혀 몰라요. 존재한다는 걸 증명할 수 있나요?
 
 070. KAIO: Posso dar um telefone, mas ele atende pouco. É um senhor de sessenta anos, fala alto e adora contar história de guerra, tá ligado? Se o senhor ligar, ele vai confirmar.
      카이우: 전화번호는 드릴 수 있지만 잘 받진 않아요. 육십 세의 큰 목소리에 무용담을 좋아하는 분이죠, 아시죠? 전화하시면 확인해 줄 겁니다.
@@ -364,7 +364,7 @@
 
 ### 장면 8 — 메시지와 통화, 목요일 밤 여덟 시 (마테우스 키알라와의 첫 접촉)
 109. MATEUS: Boa noite, Senhor Matos. Aqui é o Mateus Kiala, de Luanda. Recebi a sua mensagem e confesso que fiquei curioso, porque pouca gente me escreve com tanta objetividade.
-     마테우스: 안녕하세요, 마토스 씨. 루안다의 마테우스 키알라입니다. 메시지를 받았는데, 이렇게 명료하게 쓰는 사람이 드물어서 궁금했다고 고백해요.
+     마테우스: 안녕하세요, 마토스 씨. 루안다의 마테우스 키알라입니다. 메시지를 받았는데, 이렇게 명료하게 쓰는 사람이 드물어서 솔직히 궁금했어요.
 
 110. KAIO: Boa noite, Senhor Kiala. Obrigado por responder rápido. Eu gosto de ir direto ao ponto, que é o que um cliente ocupado como o senhor normalmente prefere.
      카이우: 안녕하세요, 키알라 씨. 빨리 답해 주셔서 감사합니다. 저는 곧장 본론으로 들어가는 걸 좋아하는데, 바쁜 고객은 보통 그걸 선호하죠.
@@ -420,7 +420,7 @@
      엘레나: 오레스치스 선배 말이 늘 맞죠. 하지만 '산투스의 바우테르'는 당신이 지어낸 거고 키알라는 확인한다는 걸 보여 줬어요. 다음엔 전화번호가 있는 진짜 바우테르를 만들죠.
 
 127. TADEU: Chefe, eu já estou preparando. Um despachante de Santos aposentado, que adora contar história de porto, e que vai ter o número ativo a partir da tarde.
-     타데우: 팀장님, 이미 준비 중이에요. 이야기하길 좋아하는 은퇴한 산투스 통관 대행인에게 오늘 오후부터 번호를 활성화할 거예요.
+     타데우: 팀장님, 이미 준비 중이에요. 항구 이야기를 좋아하는 은퇴한 산투스 통관 대행인이고, 오늘 오후부터 번호가 활성화돼요.
 
 128. KAIO: Eu fiquei com uma sensação estranha, chefe. O Kiala falou do "kota Gustavo" como alguém mais velho e respeitado, e ele quer que o argentino converse comigo amanhã.
      카이우: 찜찜한 느낌이 들어요, 팀장님. 키알라는 '어르신 그링고'를 더 나이 많고 존경받는 사람처럼 말했고, 내일 그 아르헨티나 사람이 저와 얘기하게 하려 해요.
@@ -453,9 +453,9 @@
      카이우: 좋아요, 합리적이네요. 초대에 '혼자 오라'나 '아무에게도 알리지 마라' 같은 이상한 조건이 붙으면요?
 
 138. HELENA: Aí é exatamente o que eu espero, Kaio. Esse é o tipo de convite que o Vampiro faria, e é o convite que a gente vai aceitar, mas com a nossa rede de proteção por baixo.
-     엘레나: 그게 바로 제가 예상하는 거예요, 카이우. 밤피루가 할 법한 초대이고 우리가 받아들일 초대예요, 다만 아래에 우리의 보호망을 깔고요.
+     엘레나: 그게 바로 내가 예상하는 거예요, 카이우. 밤피루가 할 법한 초대이고 우리가 받아들일 초대예요, 다만 아래에 우리의 보호망을 깔고요.
 
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 키알라 물류가 11개월 동안 매달 고정 금액 42,000달러를 받음(월급형 지급), 부에노스아이레스의 위장 훈련 회사 '에스쿠엘라 수르'(고인 명의), 키알라가 카이우의 '산투스의 바우테르'를 시험했으나 카이우가 인정하고 만회, 쿠데타 시점은 오~육 개월 뒤라는 파트너 정보.
-- 다음 화로 이어지는 끈: 내일 그링고 페레이라가 카이우(카이우)에게 연락하고, 부에노스아이레스 초대 가능성이 있다. 엘레나는 서면 초대 확인 후 최종 승인(bater o martelo)하겠다고 했고, 탈출 계획(중단 암호, 대체 접선지, 전용 전화)이 필요하다.
+- 다음 화로 이어지는 끈: 내일 그링고 페레이라가 카이우(마토스)에게 연락하고, 부에노스아이레스 초대 가능성이 있다. 엘레나는 서면 초대 확인 후 최종 승인(bater o martelo)하겠다고 했고, 탈출 계획(중단 암호, 대체 접선지, 전용 전화)이 필요하다.

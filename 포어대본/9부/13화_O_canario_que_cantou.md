@@ -30,13 +30,13 @@
      엘레나: 좋은 아침. 문 닫고, 휴대폰은 전부 꺼서 상자에 넣어요. 라구 노르치의 유리 집이 무너진 지 열흘인데, 테라 노바가 우리보다 먼저 거기 도착한 이유를 아직 아무도 설명 못 했어요. 그리고 먼저 말해 두죠. 네, 저는 제 자리로 돌아왔어요.
 
 002. KAIO: Dona Helena, a senhora não imagina o alívio. Em Londres, quando o doutor Fausto abriu o envelope e disse que a versão B era da sua mesa, eu pensei que a gente tinha perdido a chefe justamente quando mais precisava dela.
-     카이우: 엘레나 상관님, 얼마나 안심되는지 모르실 거예요. 런던에서 파우스투 박사가 봉투를 열고 B 버전이 상관님 책상 것이라고 했을 때, 가장 필요한 순간에 상관님을 잃었다고 생각했어요.
+     카이우: 엘레나 팀장님, 얼마나 안심되는지 모르실 거예요. 런던에서 파우스투 박사가 봉투를 열고 B 버전이 팀장님 책상 것이라고 했을 때, 가장 필요한 순간에 팀장님을 잃었다고 생각했어요.
 
 003. HELENA: O Tadeu foi buscar o livro de visitas e as câmeras do corredor, como eu pedi. Nas duas horas em que eu estive na reunião, passaram pela minha sala quatro pessoas: a Marisa, o Rogério Lacerda, a doutora Cleide Moura e o Orestes, que deixou um bilhete de bom-dia e saiu em três minutos.
      엘레나: 타데우가 내가 부탁한 대로 방문 장부와 복도 카메라를 확인해 왔어. 내가 회의에 있던 두 시간 동안 내 방에 네 사람이 지나갔어. 마리자, 호제리우 라세르다, 클레이지 모우라 부국장, 그리고 인사 쪽지를 남기고 3분 만에 나간 오레스치스야.
 
 004. TADEU: Com quatro nomes, visse, a mesa da chefe deixou de ser prova contra ela e virou só uma mesa aberta demais. O doutor Fausto leu o relatório ontem à noite, suspendeu o afastamento, e a chefe voltou com a condição de assinar tudo em dupla.
-     타데우: 이름이 넷이면 상관님 책상은 상관님에게 불리한 증거가 아니라 그냥 너무 열려 있던 책상이 돼요, 아시겠어요? 파우스투 박사가 어젯밤 보고서를 읽고 직무 정지를 풀었고, 상관님은 모든 걸 이중 서명한다는 조건으로 복귀했어요.
+     타데우: 이름이 넷이면 팀장님 책상은 팀장님에게 불리한 증거가 아니라 그냥 너무 열려 있던 책상이 돼요, 아시겠어요? 파우스투 박사가 어젯밤 보고서를 읽고 직무 정지를 풀었고, 팀장님은 모든 걸 이중 서명한다는 조건으로 복귀했어요.
 
 005. KAIO: Dona Helena, eu repassei o caso umas vinte vezes na cabeça, e todas as vezes chego na mesma conclusão. Alguém que conhecia o endereço, o horário e a rotina de troca de turno passou tudo adiante, e esse alguém está dentro do prédio.
      카이우: 엘레나 팀장님, 저도 머릿속으로 스무 번은 되짚어 봤는데 매번 같은 결론이에요. 주소와 시간, 교대 일정까지 아는 누군가가 전부 넘겼고, 그 사람은 이 건물 안에 있습니다.
@@ -116,13 +116,13 @@
      타데우: 오늘 메뉴 좀 봐, 카이우. 페이장 트로페이루, 케일, 계란프라이, 그리고 구두창 같은 고기. 이게 국가 안보라는데 우리 밥은 공중보건 위험이야, 아이고.
 
 030. KAIO: Caraca, você reclama mas já repetiu duas vezes, tá ligado? Lá na Tijuca, minha mãe diria que quem reclama de comida e vai de novo é político em campanha, que promete mudar e come tudo.
-     카이우: 캬, 불평하면서 벌써 두 번이나 더 먹었잖아, 알지? 투카에서 우리 엄마라면 밥 타박하면서 또 가는 사람은 선거운동 중인 정치인이라고 하실걸. 바꾸겠다고 약속해 놓고 다 먹어 치우는 사람이라고.
+     카이우: 캬, 불평하면서 벌써 두 번이나 더 먹었잖아, 알지? 치주카에서 우리 엄마라면 밥 타박하면서 또 가는 사람은 선거운동 중인 정치인이라고 하실걸. 바꾸겠다고 약속해 놓고 다 먹어 치우는 사람이라고.
 
 031. JÚLIA: Essa é boa, mas me deixem contar a melhor que ouvi esta semana. Perguntaram a um deputado como ele conseguia dormir tão bem, e ele respondeu que dormia como um bebê, acordava a cada duas horas e chorava pedindo verba.
      줄리아: 그거 좋네요, 근데 이번 주에 들은 최고의 농담을 들려 드릴게요. 어떤 의원한테 어떻게 그렇게 잘 자냐고 물었더니, 아기처럼 잔다고, 두 시간마다 깨서 예산을 달라고 운다고 했대요.
 
 032. TADEU: Arretado, essa eu vou roubar pra um churrasco lá em Recife. Aliás, em Pernambuco a gente tem outra: político bom é igual a dinossauro, todo mundo ouve falar, mas ninguém nunca viu um de verdade, visse?
-     타데우: 대단하네, 그건 내가 레시피 바비큐 파티에서 써먹어야겠다. 참고로 페르남부쿠엔 이런 것도 있어. 좋은 정치인은 공룡 같다고, 다들 얘기만 들었지 진짜로 본 사람은 없다고, 알겠지?
+     타데우: 대단하네, 그건 내가 헤시피 바비큐 파티에서 써먹어야겠다. 참고로 페르남부쿠엔 이런 것도 있어. 좋은 정치인은 공룡 같다고, 다들 얘기만 들었지 진짜로 본 사람은 없다고, 알겠지?
 
 033. KAIO: Pô, eu vou ter que pedir pra vocês pararem, porque o clima lá em cima está pesado e o riso está me fazendo sentir culpado. Eu estou sendo investigado, e aqui estou eu contando piada de político.
      카이우: 아, 둘 다 그만해 줘. 위층 분위기가 무거운데 웃음이 나오니까 죄책감이 들어. 나는 조사받는 중인데 여기서 정치인 농담이나 하고 있잖아.
@@ -136,7 +136,7 @@
 036. KAIO: Galpão, armazém, depósito, barracão e pavilhão. São cinco palavras pro mesmo lugar, e cada uma soa natural dependendo de quem fala. Um general diria depósito, um político diria galpão, e um mineiro diria barracão e acabou.
      카이우: 갈파웅, 아르마젱, 데포지투, 바하카웅, 파빌리오웅. 같은 장소에 쓰는 다섯 단어고, 말하는 사람에 따라 다 자연스러워. 장군은 데포지투, 정치인은 갈파웅, 미나스 사람은 바하카웅이라 하고 끝이지.
 
-037. TADEU: Eu falei um mineiro, mas a dona Helena não está aqui, e eu juro que não disse nada. Nós vamos mandar cinco cópias, uma pra cada pessoa, e a quinta é a sua, pra ninguém dizer que você ficou de fora do jogo.
+037. TADEU: Eu falei mineiro, mas a dona Helena não está aqui, e eu juro que não disse nada. Nós vamos mandar cinco cópias, uma pra cada pessoa, e a quinta é a sua, pra ninguém dizer que você ficou de fora do jogo.
      타데우: 미나스 사람이라고 했지만 엘레나 팀장님은 여기 없고, 나는 아무 말도 안 했어. 사본은 다섯 부를 보낼 거고, 다섯 번째는 네 거야. 네가 게임에서 빠졌다는 말이 안 나오도록.
 
 038. KAIO: Muito bom, porque se a palavra que me entregarem aparecer lá fora, eu quero ser o primeiro a saber que fui eu, e não que me acusaram sem prova. Deixa eu pagar a sobremesa, que hoje eu estou me sentindo um réu generoso.
@@ -149,7 +149,7 @@
 040. TADEU: E o número do lote? Se eu coloco um endereço que não bate com nada no mapa, qualquer analista da Terra Nova percebe que é falso em dois minutos. Eu preciso de um lote real, vazio, que a gente consiga vigiar de graça.
      타데우: 번지는요? 지도에 없는 주소를 넣으면 테라 노바 분석가가 이 분 만에 가짜인 걸 알아요. 우리가 공짜로 감시할 수 있는, 실제로 있는 빈 부지가 필요합니다.
 
-041. KAIO: Eu conheço um galpão abandonado a duas quadras da Rodoviária Novo Rio, e dá pra ver a porta da frente do prédio da frente sem chamar atenção. Ontem mesmo pedi pra um velho amigo da PF confirmar que o dono não aparece lá faz anos.
+041. KAIO: Eu conheço um galpão abandonado a duas quadras da Rodoviária Novo Rio, e dá pra ver a porta do prédio da frente sem chamar atenção. Ontem mesmo pedi pra um velho amigo da PF confirmar que o dono não aparece lá faz anos.
      카이우: 노부 히우 버스터미널에서 두 블록 떨어진 버려진 창고를 아는데, 맞은편 건물에서 눈에 안 띄게 정문이 보여요. 어제 PF 옛 친구한테 주인이 몇 년째 안 나타난다는 걸 확인해 달라고 했어요.
 
 042. HELENA: Ótimo, então o lote é o sete da Sacadura Cabral. A data do suposto encontro será sexta-feira, às vinte e duas horas, e o motivo é a entrega de arquivos de um informante novo. Isso tem que cheirar a urgência, senão ninguém morde.
@@ -199,7 +199,7 @@
      줄리아: 봉인은요? 누가 도중에 봉투를 열면 제가 알아야 하잖아요, 안 그러면 증거 전체가 가치를 잃으니까요.
 
 057. KAIO: Boa, e é aí que entra um truque velho. Eu passo um fio de cabelo fino na dobra interna da aba, ou uso uma gota de cera quase invisível, e depois olho de novo. Se o fio mudou de lugar, alguém mexeu.
-     카이우: 좋아, 거기서 옛날 요령이 나와. 뚜껑 안쪽 접힌 곳에 가는 머리카락을 하나 붙이거나 거의 안 보이는 밀랍 한 방울을 쓰고, 나중에 다시 봐. 머리카락이 움직였으면 누가 손댄 거야.
+     카이우: 좋아, 거기서 옛날 요령이 나와. 덮개 안쪽 접힌 곳에 가는 머리카락을 하나 붙이거나 거의 안 보이는 밀랍 한 방울을 쓰고, 나중에 다시 봐. 머리카락이 움직였으면 누가 손댄 거야.
 
 058. JÚLIA: Isso me lembra o meu avô, que checava a correspondência do vizinho pra saber se ele estava vivo. Ele dizia que a vida inteira é um envelope, e que o difícil é saber quem abriu primeiro.
      줄리아: 우리 할아버지 생각나요. 이웃이 살아 있는지 알아보려고 그 집 우편물을 확인하셨거든요. 인생 전체가 봉투 같고, 누가 먼저 열었는지 아는 게 어렵다고 하셨죠.
@@ -267,13 +267,13 @@
      루이자: 나는 팔 년째 독재 시대를 가르치니까 당신이 말하는 분위기를 알아. 모두가 서로를 감시하기 시작하면 제일 먼저 죽는 건 복도 대화고, 그다음엔 함께 일하고 싶은 마음이야.
 
 079. KAIO: É exatamente isso. Hoje eu fiquei olhando um colega que eu conheço há anos e pensei: será que foi ele? E na mesma hora senti nojo de mim mesmo, porque eu não queria ter esse pensamento.
-     카이우: 정확히 그거야. 오늘 몇 년 알고 지낸 동료를 쳐다보면서 '이 사람이 그랬을까?' 하고 생각했고, 바로 내 자신이 역겨웠어. 그런 생각을 하고 싶지 않았거든.
+     카이우: 정확히 그거야. 오늘 몇 년 알고 지낸 동료를 쳐다보면서 '이 사람이 그랬을까?' 하고 생각했고, 바로 나 자신이 역겨웠어. 그런 생각을 하고 싶지 않았거든.
 
 080. LUÍZA: Isso não é nojo, é o seu juízo funcionando. Quem não sabe ter o pé atrás de vez em quando acaba sendo enganado, e você, meu bem, tem o coração grande demais pra ser enganado duas vezes.
      루이자: 그건 역겨움이 아니라 당신의 판단력이 작동하는 거야. 가끔이라도 경계하지 않는 사람은 속게 되고, 당신은 마음이 너무 커서 두 번 속을 사람이 아니야.
 
 081. KAIO: Você sempre diz isso, e eu juro que acredito, mas hoje eu não consegui colocar a mão no fogo por ninguém, nem por gente que me trouxe pra dentro do serviço. Isso é um troço horrível de sentir.
-     카이우: 늘 그렇게 말해 주고 나도 믿지만, 오늘은 누구를 위해서도, 나를 이 일로 이끈 사람을 위해서도 불에 손을 넣어 보증할 수 없었어. 정말 끔찍한 기분이야.
+     카이우: 늘 그렇게 말해 주고 나도 믿지만, 오늘은 누구를 위해서도, 나를 이 일로 이끈 사람을 위해서도 손에 장을 지지며 장담할 수 없었어. 정말 끔찍한 기분이야.
 
 082. LUÍZA: Escuta, vou te contar uma coisa que o meu pai dizia. Quando ele ficava desconfiado de um vizinho, esperava três dias antes de falar qualquer coisa, e na maioria das vezes o vizinho só estava com problema em casa.
      루이자: 들어 봐, 우리 아버지가 하시던 말씀 하나 해 줄게. 이웃이 의심스러우면 아무 말 하기 전에 사흘을 기다리셨는데, 대개는 그 이웃이 집에 문제가 있었을 뿐이었대.
@@ -291,12 +291,12 @@
      루이자: 그럼 오늘 밤만큼은 다 괜찮아. 내일은 현실로 돌아가자. 그리고 내 동생한테 연락해 봐, 이카루가 당신 안부를 물으며 일요일 경기를 맥주랑 같이, 일 얘기 없이 보고 싶대.
 
 087. KAIO: Caraca, o Ícaro e o futebol sem assunto de trabalho, isso eu topo de olhos fechados. Diz pra ele que eu levo o carvão, e que se o Azulão perder de novo, o churrasco vai ter um minuto de silêncio.
-     카이우: 와, 이카루랑 일 얘기 없는 축구라면 눈 감고도 좋지. 내가 숯을 가져간다고 전해 줘, 그리고 아주랑이 또 지면 바비큐에서 묵념 일 분 한다고.
+     카이우: 와, 이카루랑 일 얘기 없는 축구라면 눈 감고도 좋지. 내가 숯을 가져간다고 전해 줘, 그리고 아줄랑이 또 지면 바비큐에서 묵념 일 분 한다고.
 
 088. LUÍZA: Combinado. Mas me promete uma coisa, e é só uma: quando a hora chegar de pôr as cartas na mesa com quem você suspeita, você não vai fazer isso sozinho. Nem pela honra, nem pelo orgulho, nem por nada.
      루이자: 좋아. 그런데 한 가지만 약속해 줘. 의심하는 사람 앞에서 속내를 다 밝힐 때가 오면 혼자 하지 마. 명예 때문이든 자존심 때문이든 어떤 이유로든.
 
-089. KAIO: Prometo, e falo sério. Eu sei que isso vai ser um daqueles momentos em que o nome do culpado vai cair a ficha só depois, e eu quero alguém por perto quando isso acontecer. Normalmente é você quem segura a minha mão.
+089. KAIO: Prometo, e falo sério. Eu sei que isso vai ser um daqueles momentos em que a ficha do nome do culpado só vai cair depois, e eu quero alguém por perto quando isso acontecer. Normalmente é você quem segura a minha mão.
      카이우: 약속할게, 진심이야. 범인의 이름이 나중에야 실감 나는 순간이 올 텐데, 그때 곁에 누가 있었으면 해. 보통 내 손을 잡아 주는 건 당신이잖아.
 
 090. LUÍZA: Então seguro de novo, onde você estiver. E se a coisa ficar feia, e se algum figurão mandar alguém dar o braço a torcer só pra você ficar quieto, eu quero ser a primeira a saber. Agora come, que o macarrão está esfriando.
@@ -316,7 +316,7 @@
      네이지: 아이고 다행이다, 넥타이 맨 내 아들이 고생하는 건 싫으니까. 그건 그렇고 어제 치주카 아틀레치쿠 경기 봤니? 로르지스 부인이랑 봤는데, 한마디만 하련다. 심판이 우리 골을 훔쳤어.
 
 095. KAIO: Mãe, eu vi só o segundo tempo, no celular, no corredor do trabalho. Mas o lance foi legal, o atacante estava na linha, e o Azulão joga como quem tem medo de ganhar. Eu sei que dói, mas a senhora tem que aceitar.
-     카이우: 엄마, 저는 후반전만 직장 복도에서 휴대폰으로 봤어요. 그 장면은 정당했고, 공격수는 라인 위에 있었어요. 아주랑은 이기는 게 무서운 팀처럼 뛰죠. 아픈 거 알지만 인정하셔야 해요.
+     카이우: 엄마, 저는 후반전만 직장 복도에서 휴대폰으로 봤어요. 그 장면은 정당했고, 공격수는 라인 위에 있었어요. 아줄랑은 이기는 게 무서운 팀처럼 뛰죠. 아픈 거 알지만 인정하셔야 해요.
 
 096. NEIDE: Você sempre defende o juiz, igualzinho ao seu pai, que Deus o tenha. Ele dizia que o árbitro é o único homem do estádio que ninguém quer e todo mundo precisa. Mas tudo bem, domingo a gente se vinga.
      네이지: 너는 꼭 네 아버지처럼 늘 심판 편을 드는구나, 하느님이 그분을 보살피시길. 심판은 경기장에서 아무도 원하지 않지만 모두가 필요로 하는 유일한 남자라고 하셨지. 괜찮다, 일요일에 복수하자.
@@ -362,7 +362,7 @@
      카이우: 그 말씀이 희망도 주고 화도 조금 나게 하네요. 그런데 이 건물에서 제가 가장 믿는 분이니 여쭤볼게요. 파우스투 박사가 저부터 조사하는 게 옳다고 보세요?
 
 110. ORESTES: Eu acho que o Fausto faz o trabalho dele, e que ele só enxerga o mundo com uma lente, a da dúvida. Mas ele é honesto, e eu não colocaria a mão no fogo por muita gente, só por você, por ele e por mim mesmo.
-     오레스치스: 파우스투는 자기 일을 하는 거고, 의심이라는 렌즈 하나로만 세상을 본다고 생각한다. 하지만 정직한 사람이야. 나는 많은 사람을 위해 불에 손을 넣어 보증하진 않지만, 너와 그와 나 자신은 보증하마.
+     오레스치스: 파우스투는 자기 일을 하는 거고, 의심이라는 렌즈 하나로만 세상을 본다고 생각한다. 하지만 정직한 사람이야. 나는 많은 사람을 두고 손에 장을 지지며 장담하진 않지만, 너와 그와 나 자신은 장담하마.
 
 111. KAIO: Esse é o tipo de frase que o senhor sempre diz, e eu sempre anoto na cabeça. Lembro quando o senhor me recrutou, em Niterói, e me disse que o espião honesto é o que mente pelos outros mas nunca pra si mesmo.
      카이우: 늘 하시는 말씀이고, 저는 늘 머릿속에 적어 둬요. 니테로이에서 저를 영입하실 때, 정직한 첩보원은 남들을 위해선 거짓말해도 자기 자신한테는 안 한다고 하셨던 게 기억나요.

@@ -126,7 +126,7 @@
      벤투: 있죠, 어르신. 큰 대로에 아주 좋은 데가 있어요, 에어컨까지 있고. 브라질 분이시죠? 억양으로 보면 리우라고 걸겠는데요.
 
 033. KAIO: Quase. Eu trabalho com comércio exterior e viajo muito, então meu sotaque fica meio misturado. O senhor tem ouvido bom.
-     카이우: 거의요. 저는 통상 일을 하고 출장이 잦아서 억양이 좀 섞였어요. 귀가 좋으시네요.
+     카이우: 거의요. 저는 무역 일을 하느라 출장이 잦아서 억양이 좀 섞였어요. 귀가 좋으시네요.
 
 034. BENTO: Eu levo brasileiro todo dia, patrão. Gente de obra, gente de banco, gente de igreja. Cada um fala de um jeito, mas todo mundo pergunta se o peixe é fresco.
      벤투: 저는 매일 브라질 사람을 태워요, 사장님. 공사하는 사람, 은행 사람, 교회 사람. 말투는 다 달라도 다들 생선이 신선하냐고 묻죠.
@@ -190,7 +190,7 @@
      카이우: 엄마, 내가 엄마 정말 좋아하는 거 알지? 진짜로. 이렇게 웃어 본 지 오래됐어.
 
 054. NEIDE: Ué, meu filho, e por que a sua voz está esquisita? Tem alguma coisa te preocupando? Você trabalha demais nesse trabalho de comércio e esquece de comer.
-     네이지: 어머, 우리 아들, 목소리가 왜 이상하니? 무슨 걱정이 있어? 그 통상 일 한다고 너무 일하고 밥을 잊어버리잖아.
+     네이지: 어머, 우리 아들, 목소리가 왜 이상하니? 무슨 걱정이 있어? 그 무역 일 한다고 너무 일하고 밥을 잊어버리잖아.
 
 055. KAIO: Não é nada, mãe, é só o calor daqui e a correria. Eu estou na África a trabalho, mas é tudo burocracia, papel e reunião, nada de perigo.
      카이우: 아무것도 아니야, 엄마, 여기 더위와 정신없는 일정 때문이야. 일 때문에 아프리카에 와 있는데 전부 서류, 회의 같은 행정이지 위험한 건 없어.
@@ -258,7 +258,7 @@
      타데우: 카이우, 단어는 "비"야. 회색 차가 방금 출발해서 성당 옆문 쪽으로 블록을 돌고 있어. 그들이 그렇게 멍청하지는 않네.
 
 076. KAIO: Então não posso sair pela lateral. Tem uma sacristia aqui, com um corredor que dá numa casa paroquial. Vou pedir ajuda ao padre.
-     카이우: 그럼 옆문으로는 나갈 수 없어. 여기 성구실이 있고 사제관으로 통하는 복도가 있어. 신부님께 도움을 청하겠어.
+     카이우: 그럼 옆문으로는 나갈 수 없어. 여기 성물실이 있고 사제관으로 통하는 복도가 있어. 신부님께 도움을 청하겠어.
 
 077. KAIO: Boa tarde, padre. Eu sou um fiel de passagem, e preciso de um favor muito pequeno: estou com uns homens me incomodando lá fora, e queria sair por outro lado, sem confusão.
      카이우: 안녕하세요, 신부님. 저는 지나가는 신자인데 아주 작은 부탁이 있습니다. 밖에서 어떤 남자들이 저를 괴롭히고 있어서 소란 없이 다른 쪽으로 나가고 싶습니다.
@@ -300,11 +300,11 @@
 089. KAIO: Eu acredito. Mas agora que estamos os dois na mesma mesa, vamos pôr as cartas na mesa: o que há exatamente na parte do livro negro que está com o senhor, e por que aceitou me ver de novo sob outro nome?
      카이우: 믿습니다. 하지만 이제 같은 식탁에 있으니 카드를 다 내놓읍시다. 선생님이 가지고 계신 검은 책 부분에 정확히 무엇이 있고, 왜 다른 이름으로 온 저를 다시 만나기로 하셨습니까?
 
-090. MBALA: Eu abro o jogo, então. O livro negro é um caderno de capa preta, de duzentas páginas, onde eu anotei durante nove anos todo pagamento que passou pelas contas que eu administro.
-     음발라: 그럼 솔직히 말씀드리죠. 검은 책은 검은 표지의 이백 쪽짜리 공책이고, 구 년 동안 제가 관리한 계좌를 지나간 모든 지급을 적어 놓았습니다.
+090. MBALA: Eu abro o jogo, então. O livro negro é um caderno de capa preta, de duzentas páginas, onde eu anotei durante onze anos todo pagamento que passou pelas contas que eu administro.
+     음발라: 그럼 솔직히 말씀드리죠. 검은 책은 검은 표지의 이백 쪽짜리 공책이고, 십일 년 동안 제가 관리한 계좌를 지나간 모든 지급을 적어 놓았습니다.
 
 091. KAIO: Nove anos de pagamentos. E o senhor anotou de onde veio o dinheiro, para onde foi, e quem mandou?
-     카이우: 구 년 치 지급이군요. 돈이 어디서 와서 어디로 갔고 누가 지시했는지까지 적으셨습니까?
+     카이우: 십일 년 치 지급이군요. 돈이 어디서 와서 어디로 갔고 누가 지시했는지까지 적으셨습니까?
 
 092. MBALA: Anotei tudo, senhor Camargo. A origem aparece em código, o destino aparece em código, mas a ordem de pagamento sempre tem as iniciais de quem mandou. Eu fui esperto: nunca escrevi nomes, só letras.
      음발라: 전부 적었습니다, 카마르구 씨. 출처도 암호, 목적지도 암호지만 지급 지시에는 늘 지시한 사람의 이니셜이 있어요. 저는 영리했죠. 이름은 쓰지 않고 글자만 썼습니다.

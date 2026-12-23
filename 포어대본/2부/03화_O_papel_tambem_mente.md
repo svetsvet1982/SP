@@ -57,7 +57,7 @@
      카이우: 논리가 마음에 들어요. 저도 매일 저를 위해 기도하는 어머니가 계신데, 어떤 보험보다 더 지켜 주시는 것 같아요. 승선해도 될까요?
 
 010. BETO: Pode, e cuidado com o degrau, que ele escorrega com orvalho. Marcelo, solta a corda da proa, e a gente vai pé na estrada, ou melhor, pé na água, antes que o sol complique a minha vida.
-     베투: 그러게, 계단 조심하게, 이슬에 미끄러워. 마르셀루, 뱃머리 밧줄 풀어, 해가 내 인생을 힘들게 하기 전에 길을 나서자고, 아니 물을 나서자고 해야겠군.
+     베투: 타게, 계단 조심하게, 이슬에 미끄러워. 마르셀루, 뱃머리 밧줄 풀어, 해가 내 인생을 힘들게 하기 전에 길을 나서자고, 아니 물을 나서자고 해야겠군.
 
 011. MARCELO: Solto, capitão! O motor está ronronando igual gato de padaria, e o diesel está completo. Hoje a gente vai embora sem problema, se Deus quiser e se o rio deixar.
      마르셀루: 풉니다, 선장님! 엔진이 빵집 고양이처럼 가르랑거리고 경유도 가득합니다. 하느님이 원하시고 강이 허락하면 오늘은 문제없이 가겠어요.
@@ -92,7 +92,7 @@
      베투: 쌍안경으로 보되 천천히, 내가 말하면 내리게. 낚시하러 가는 것처럼 더 가까이 가고, 마르셀루가 그럴듯하게 그물을 던질 거야.
 
 021. MARCELO: Eu jogo sempre a rede do jeito errado, mas hoje eu juro que vou jogar bem, para o seu Caio não pensar que eu sou o pior pescador do Pará.
-     마르셀루: 전 늘 그물을 엉터리로 던지지만 오늘은 카이우 씨가 제가 파라 최악의 어부라고 생각하지 않게 잘 던질 것을 맹세해요.
+     마르셀루: 전 늘 그물을 엉터리로 던지지만 오늘은 카이우 씨가 제가 파라 최악의 어부라고 생각하지 않게 잘 던지겠다고 맹세해요.
 
 022. KAIO: Estou vendo uma balsa com uma torre de metal e um tubo grosso entrando na água. É a draga, certo? E tem um gerador grande, uma antena parabólica e um módulo branco no teto. Aquilo é equipamento novo, caríssimo.
      카이우: 금속 탑과 물속으로 들어가는 굵은 관이 있는 바지선이 보여요. 준설기 맞죠? 그리고 큰 발전기, 위성 안테나, 지붕에 흰 모듈이 있어요. 새 장비고 엄청 비싸 보여요.
@@ -136,7 +136,7 @@
      마르셀루: 좋아요, 이제 됐네요! 발지르 감독님은 소리를 지르지만 진심이에요. 이번 시즌 두 번 목이 쉬었고 탈의실의 존경을 얻었죠. 문제는 수비인데 경기 중에 해먹에 누운 듯 졸아요.
 
 035. KAIO: Mesmo problema do Azulão! A nossa defesa cochila, o goleiro come a bola, e o técnico diz na entrevista "estamos evoluindo". Eu juro que, se ouvir essa frase mais uma vez, eu viro torcedor de vôlei.
-     카이우: 아주랑도 같은 문제예요! 우리 수비는 졸고 골키퍼는 공을 놓치고 감독은 인터뷰에서 "발전하고 있다"고 해요. 그 말을 한 번만 더 들으면 배구 팬이 될 거예요.
+     카이우: 아줄랑도 같은 문제예요! 우리 수비는 졸고 골키퍼는 공을 놓치고 감독은 인터뷰에서 "발전하고 있다"고 해요. 그 말을 한 번만 더 들으면 배구 팬이 될 거예요.
 
 036. BETO: Evoluindo para trás, né? Hahaha. Escuta, rapaz, eu ouvi o Marcelo dizer que a defesa deles dorme. Quando eu era jovem, o Furacão tinha um zagueiro que dormia até de pé, e ainda assim ganhava o campeonato. Era sorte, ou santa?
      베투: 뒤로 발전하는 거겠지. 하하하. 들어 보게, 마르셀루가 수비가 잔다고 했는데, 젊을 땐 푸라캉에 서서도 자는 수비수가 있었는데도 우승했어. 행운이었나, 성녀 덕이었나?
@@ -250,7 +250,7 @@
 071. KAIO: Bom dia, senhor. Eu sou o Caio Medeiros, consultor, e estou aqui como convidado do Capitão, para tirar umas fotos. Este é o meu documento, e esta é a máquina, se o senhor quiser ver.
      카이우: 안녕하세요. 컨설턴트 카이우 메데이루스이고 선장님 초대로 사진을 찍으러 왔습니다. 제 신분증이고 이건 카메라인데, 보시겠어요?
 
-072. FISCAL: Não precisa da máquina, obrigado. O senhor tem cara de quem não faz mal a ninguém. Tudo certo com os papéis. Capitão, na próxima vez, deixa o colete salva-vidas mais à vista, que a multa por isso é salgada.
+072. FISCAL: Não precisa da máquina, obrigado. O senhor tem cara de quem não faz mal a ninguém. Tudo certo com os papéis. Capitão, na próxima vez, deixe o colete salva-vidas mais à vista, que a multa por isso é salgada.
      감시관: 카메라는 괜찮아요, 고맙습니다. 누구에게도 해 끼칠 것 같지 않은 얼굴이시네요. 서류는 다 정상입니다. 선장님, 다음엔 구명조끼를 눈에 더 띄게 두세요, 그 위반 벌금이 세거든요.
 
 073. BETO: Pode deixar, senhor, vou colocar bem na frente. Fiscal educado é raro, e eu agradeço a gentileza. Boa viagem para os senhores, e Deus abençoe o trabalho de vocês.
@@ -274,7 +274,7 @@
      베투: 산타렝에 도착했네, 젊은이. 시장 옆 옛 부두 보이나? 배가 서고 사람들이 사고팔고 웃고 싸우는 곳이야, 전부 동시에. 조심해서 정박할게.
 
 079. KAIO: É lindo, Capitão. A água é de duas cores, uma azul e uma marrom, que se encontram sem misturar. Eu li sobre isso, mas ver é diferente. Minha mulher, que é professora de história, ia chorar de emoção.
-     카이우: 아름답네요, 선장님. 물이 파랗고 갈색인 두 색이고 섞이지 않고 만나요. 읽은 적은 있지만 보는 건 달라요. 역사 교사인 제 아내라면 감동해서 울었을 거예요.
+     카이우: 아름답네요, 선장님. 물이 파란색과 갈색 두 가지 색이고 섞이지 않은 채 만나요. 읽은 적은 있지만 보는 건 달라요. 역사 교사인 제 아내라면 감동해서 울었을 거예요.
 
 080. WANDERLEI: Capitão Beto! Que alegria ver o senhor, e o barco tão bonito! Como vai a família, e a saúde, graças a Deus? Eu estava justamente rezando por todos os que trabalham no rio, porque amanhã tem missa no mercado.
      완데를레이: 베투 선장님! 뵈니 반갑고 배도 참 예쁘네요! 가족은 어떻고 건강은 어떠신가요, 하느님 덕분에요? 마침 강에서 일하는 모든 분을 위해 기도하던 중이었어요, 내일 시장에서 미사가 있거든요.
@@ -289,7 +289,7 @@
      카이우: 영광입니다, 완데를레이 씨. 이미 말씀을 들었는데 좋은 얘기뿐이었어요. 지역 사회를 돕고 식료품 바구니를 나누고 동네 팀을 후원하신다고요.
 
 084. WANDERLEI: Ah, o povo exagera, meu jovem. Eu só faço o que a minha mãe me ensinou, que quem tem muito, divide. Mas eu fico feliz que a fama chegue até Brasília. O senhor é de lá, não é? Eu percebi pelo jeito de falar, meio carioca, meio candango.
-     완데를레이: 아, 사람들이 과장하는 거예요, 젊은이. 어머니가 가르쳐 준 대로 많이 가진 사람이 나눈다는 것을 할 뿐이죠. 그래도 명성이 브라질리아까지 갔다니 기쁘네요. 거기 출신이죠? 말투가 반은 카리오카 반은 브라질리아 사람이던데요.
+     완데를레이: 아, 사람들이 과장하는 거예요, 젊은이. 어머니가 가르쳐 준 대로 많이 가진 사람은 나눠야 한다는 가르침대로 할 뿐이죠. 그래도 명성이 브라질리아까지 갔다니 기쁘네요. 그곳 출신이시죠? 말투가 반은 카리오카 반은 브라질리아 사람이던데요.
 
 085. KAIO: O senhor tem um bom ouvido. Eu nasci no Rio e trabalho em Brasília há alguns anos. Estou fazendo um levantamento de rotas para um cliente da área de mineração, e queria entender a logística do ouro e dos equipamentos aqui.
      카이우: 귀가 좋으시네요. 리우에서 태어나 몇 년째 브라질리아에서 일해요. 광업 분야 고객을 위해 경로를 조사 중인데 이곳의 금과 장비 물류를 이해하고 싶었어요.
@@ -320,7 +320,7 @@
 093. BETO: Você é bom de observar, rapaz. É verdade, fiquei quieto. O seu Wanderlei é uma pessoa muito educada, e eu gosto disso. Mas, quando um homem tão educado fala de peixe da Semana Santa depois de eu ter falado do galpão, eu sinto frio na nuca.
      베투: 관찰을 잘하는군, 젊은이. 맞아, 조용해졌지. 완데를레이 씨는 아주 예의 바른 사람이고 난 그게 좋아. 하지만 내가 창고 얘기를 한 직후에 그렇게 예의 바른 사람이 성주간 생선 얘기를 하면 목덜미가 서늘해지네.
 
-094. KAIO: Eu senti a mesma coisa, mas não quis dizer. Se o senhor concorda, amanhã eu converso com a delegada Simone sobre isso, e a gente combina um jeito de o senhor ficar protegido, sem chamar atenção.
+094. KAIO: Eu senti a mesma coisa, mas não quis dizer. Se o senhor concorda, hoje à noite eu converso com a delegada Simone sobre isso, e a gente combina um jeito de o senhor ficar protegido, sem chamar atenção.
      카이우: 저도 같은 걸 느꼈지만 말하지 않았어요. 동의하시면 오늘 밤 시모니 경감님과 이 일을 얘기하고, 눈에 띄지 않게 선장님이 보호받을 방법을 정할게요.
 
 095. BETO: Eu agradeço, mas não quero dar trabalho. Eu estou neste rio desde antes de você nascer, e já passei por coisa pior. Só não quero que o Marcelo se meta em problema, porque ele é menino, e tem a mãe doente em casa.
@@ -330,7 +330,7 @@
      마르셀루: 선장님, 전 더 이상 애가 아니에요, 열아홉 살이라고요! 그리고 어머니는 나아지셨어요, 기도를 많이 했고 의사가 약에 잘 반응한다고 했어요. 그래도 걱정해 주셔서 감사합니다, 카이우 씨, 그리고 선장님도요.
 
 097. KAIO: Isso é uma ótima notícia, Marcelo. A fé e o remédio, os dois juntos, costumam funcionar bem. A minha mãe diz que Deus ajuda quem cedo madruga, e que o médico ajuda quem cedo vai ao consultório.
-     카이우: 아주 좋은 소식이야, 마르셀루. 믿음과 약, 둘이 함께하면 보통 잘 듣지. 우리 엄마는 하느님이 일찍 일어나는 사람을 돕고 의사는 일찍 진찰실에 가는 사람을 돕는다고 하셔.
+     카이우: 아주 좋은 소식이에요, 마르셀루. 믿음과 약, 둘이 함께하면 보통 잘 듣죠. 우리 엄마는 하느님이 일찍 일어나는 사람을 돕고 의사는 일찍 진찰실에 가는 사람을 돕는다고 하세요.
 
 098. BETO: Sua mãe é sábia. Escuta, no sábado de manhã, às sete, passa aqui neste restaurante, que eu te entrego o envelope com a cópia. Se eu não estiver, a dona Rosário entrega, ela é de confiança, e eu já combinei com ela.
      베투: 자네 어머니는 현명하시군. 들어 보게, 토요일 아침 일곱 시에 이 식당에 들르게, 사본이 든 봉투를 줄 거야. 내가 없으면 호자리우 아주머니가 줘, 믿을 만한 분이고 이미 얘기해 뒀어.
@@ -365,7 +365,7 @@
      카이우: 하나, 토요일 날짜. 둘, 두 달에 두 장뿐인 순서 어긋난 일련번호. 셋, CNPJ 검증 숫자 불일치. 넷, 도장 잉크와 압력, 가운데는 진하고 가장자리는 번짐. 다섯, 이름과 금액의 서로 다른 글꼴.
 
 108. SIMONE: Excelente, Caio. É um método bom. Eu acrescento um sexto, que é o papel. Quando o papel é novo demais para uma nota de dois meses atrás, o perito percebe pela textura. Eu mando o original para o laboratório, quando a cópia chegar.
-     시모니: 훌륭해요, 카이우. 좋은 방법이에요. 여섯 번째로 종이를 더할게요. 두 달 전 서류인데 종이가 너무 새것이면 감정관은 질감으로 알아요. 사본이 오면 원본은 연구소로 보낼게요.
+     시모니: 훌륭해요, 카이우. 좋은 방법이에요. 여섯 번째로 종이를 더할게요. 두 달 전 서류인데 종이가 너무 새것이면 감정관은 질감으로 알아요. 사본이 오면 원본은 실험실로 보낼게요.
 
 109. KAIO: O Capitão Beto vai entregar a cópia amanhã, em terra, num envelope sem nada. Delegada, uma coisa me deixou incomodado. O seu Wanderlei me convidou para ir à casa de câmbio na segunda, às nove, e disse que vai deixar o meu nome com a secretária.
      카이우: 베투 선장이 내일 육지에서 아무 표시 없는 봉투로 사본을 줄 거예요. 경감님, 한 가지가 마음에 걸려요. 완데를레이 씨가 월요일 9시에 환전소로 초대하며 비서에게 제 이름을 남겨 둔다고 했어요.
@@ -386,7 +386,7 @@
      시모니: 작은 도시에서는 글자와 숫자 둘로도 도움이 돼요. 말해 줘요, 지역 운송사 트럭 목록과 대조할게요. 전 인내심이 있고 여기 번호판을 다 알아요, 6년 동안 봤으니까요.
 
 115. KAIO: As letras eram P, R e T, e os números, quatro e sete. O caminhão era azul-escuro, com a lona verde e uma frase pintada na porta, "Deus é fiel". Muito caminhão aqui tem essa frase.
-     카이우: 글자는 P, R, T이고 숫자는 4와 7이었어요. 짙은 파랑 트럭에 녹색 덮개, 문에 "하느님은 신실하시다"라는 문구가 있었어요. 여기 트럭은 많이 그 문구가 있더군요.
+     카이우: 글자는 P, R, T이고 숫자는 4와 7이었어요. 짙은 파랑 트럭에 녹색 덮개, 문에 "하느님은 신실하시다"라는 문구가 있었어요. 여기 트럭 중에는 그 문구가 있는 게 많더군요.
 
 116. SIMONE: Verdade, é frase comum, e eu respeito a fé de quem escreve. Não é pista, mas ajuda a eliminar. Eu pesquiso hoje à noite. Agora vá descansar, que amanhã você recebe o envelope, e no domingo a gente fala de novo, em segurança.
      시모니: 사실이에요, 흔한 문구고 쓰는 분의 믿음은 존중해요. 단서는 아니지만 배제에 도움이 되죠. 오늘 밤 조사할게요. 이제 쉬어요, 내일 봉투를 받고 일요일에 안전하게 다시 이야기해요.
@@ -400,7 +400,7 @@
      카이우: 호텔이에요, 엄마, 샤워했고 머리가 젖었고 잠옷을 입었어요. 생선과 파리냐를 먹었는데 아주 맛있었고 그라비올라 주스도 마셨어요. 걱정 마세요, 오늘의 유일한 모험은 시장 구경이었어요.
 
 119. DONA NEIDE: Ainda bem. E o jogo do Azulão, no domingo? Seu tio Jorge ligou aqui dizendo que vai ser transmitido na televisão aberta, e eu já preparei o pano de prato. Eu torço melhor com um pano de prato na mão.
-     네이지 부인: 다행이다. 일요일 아주랑 경기는? 조르지 삼촌이 전화해서 공중파로 중계한다고 했고 나는 행주를 준비해 놨어. 행주를 손에 들면 응원이 더 잘돼.
+     네이지 부인: 다행이다. 일요일 아줄랑 경기는? 조르지 삼촌이 전화해서 공중파로 중계한다고 했고 나는 행주를 준비해 놨어. 행주를 손에 들면 응원이 더 잘돼.
 
 120. KAIO: Eu não sei se vou conseguir ver, mãe, mas vou pedir ao Tadeu que me mande o placar por mensagem. E a senhora fica com o pano de prato, que traz sorte. A gente vai ganhar, vai ver.
      카이우: 볼 수 있을지 모르겠어요, 엄마, 하지만 타데우에게 점수를 메시지로 보내 달라고 할게요. 엄마는 행주를 들고 계세요, 행운이 오니까요. 우리가 이길 거예요.
@@ -433,7 +433,7 @@
      카이우: "브라질리아" 차이만 말했고 메시지 얘기는 안 했어. 내일 아침 일찍 선장님을 만나기 전에 경감님께 전화할게. 그리고 타데우, 선장님을 이미 위험에 놓인 사람처럼 대하고 싶어.
 
 130. TADEU: Concordo, e a Helena também, quando eu contar. Vai dormir, Caio, que amanhã o dia começa cedo outra vez. E, olha, hoje você foi muito bem, e olhou o papel como poucos olham. Vou te dizer isso uma vez só, depois nego.
-     타데우: 동의하고 말하면 팀장님도 그러실 거야. 자, 카이우, 내일도 일찍 시작해. 그리고 오늘 아주 잘했어, 서류를 보통 사람들은 못 보게 봤어. 이 말은 한 번만 할게, 그다음엔 부인할 거야.
+     타데우: 동의해, 내가 말씀드리면 팀장님도 그러실 거야. 자, 카이우, 내일도 일찍 시작해. 그리고 오늘 아주 잘했어, 서류를 보는 눈이 남달랐어. 이 말은 한 번만 할게, 그다음엔 부인할 거야.
 
 131. KAIO: Eu vou guardar o elogio na gaveta, junto com as três fotos da balsa. Boa noite, Tadeu. Se o Capitão ligar de madrugada, eu atendo. Em outra hora eu desligo o telefone, mas hoje não.
      카이우: 칭찬은 바지선 사진 세 장과 함께 서랍에 넣어 둘게. 잘 자, 타데우. 선장님이 새벽에 전화하면 받을 거야. 다른 때는 전화를 끄지만 오늘은 아니야.

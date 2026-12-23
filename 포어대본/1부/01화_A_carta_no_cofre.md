@@ -45,7 +45,7 @@
      루이자: 그럼 뭐라도 먹어, 빈속으로는 아무도 제대로 생각 못 해. 오븐에 치즈빵 있고, 오렌지 주스도 만들어 놨어.
 
 006. KAIO: Pão de queijo em Brasília na segunda-feira de manhã? Você está me mimando. Seus alunos de história sabem que a professora é tão carinhosa assim?
-     카이우: 월요일 아침 브라질리아에서 치즈빵이라니? 나 너무 오냐오냐해 주는데. 역사 수업 듣는 애들은 선생님이 이렇게 다정한 줄 알아?
+     카이우: 월요일 아침 브라질리아에서 치즈빵이라니? 나를 너무 오냐오냐해 주네. 역사 수업 듣는 애들은 선생님이 이렇게 다정한 줄 알아?
 
 007. LUÍZA: Meus alunos só sabem que eu tomo prova na sexta e que eu não aceito desculpa. A propósito, hoje à noite o Ícaro vem jantar, lembra?
      루이자: 우리 반 애들은 내가 금요일에 시험을 보고 변명은 안 받아 준다는 것만 알아. 그건 그렇고, 오늘 밤에 이카루가 저녁 먹으러 오는 거 기억하지?
@@ -138,8 +138,8 @@
 035. KAIO: Mas a licença saiu mesmo assim, em tempo recorde. Isso não tem cara de burocracia brasileira, que normalmente leva anos.
      카이우: 그런데도 허가는 기록적인 속도로 나왔다는 거죠. 보통 몇 년씩 걸리는 브라질 관료제 같지가 않네요.
 
-036. HELENA: Você pensou rápido. E tem mais, na última página existe uma assinatura que a gente não deveria ver ali. Vou mostrar para o Tadeu explicar melhor.
-     엘레나: 빨리 파악했네요. 게다가 마지막 장에는 우리가 거기서 보면 안 되는 서명이 있어요. 타데우가 더 잘 설명하도록 보여 줄 거예요.
+036. HELENA: Você pensou rápido. E tem mais, na última página existe uma assinatura que a gente não deveria ver ali. Vou pedir para o Tadeu explicar melhor.
+     엘레나: 빨리 파악했네요. 게다가 마지막 장에는 우리가 거기서 보면 안 되는 서명이 있어요. 타데우한테 더 자세히 설명해 달라고 할게요.
 
 037. KAIO: Uma assinatura de quem? Se for do ministro, eu já vou avisar a Luíza que o jantar de hoje vai ser silencioso.
      카이우: 누구 서명인데요? 장관 거라면 오늘 저녁 식사는 조용히 해야 한다고 루이자한테 미리 말해 둘게요.
@@ -220,7 +220,7 @@
 
 ### 장면 5 — ABIN, sala técnica do Tadeu, 14h (타데우가 카이우의 디지털 흔적을 정리하고 가짜 이름의 흔적을 심는다)
 
-062. TADEU: Senta aqui, carioca. Eu abri o seu nome num buscador, e em dois minutos achei a sua vida inteira. Olha só: uma foto sua no estádio do Tijuca, com a camisa azul e uma cerveja na mão.
+062. TADEU: Senta aqui, carioca. Eu digitei o seu nome num buscador, e em dois minutos achei a sua vida inteira. Olha só: uma foto sua no estádio do Tijuca, com a camisa azul e uma cerveja na mão.
      타데우: 여기 앉아, 카리오카. 검색창에 네 이름을 넣었더니 2분 만에 네 인생이 다 나왔어. 봐, 치주카 경기장에서 파란 셔츠 입고 맥주 든 네 사진이야.
 
 063. KAIO: Caraca, essa foto é de uns cinco anos atrás. Foi o dia em que o Azulão ganhou de virada. Eu nem sabia que ela ainda estava na internet.
@@ -278,7 +278,7 @@
      카이우: 말이 되네. 하파에우를 검색하면 배와 엑셀을 좋아하는 좀 밋밋한 사람이 나오겠지. 완벽해, 나도 좀 밋밋하니까.
 
 081. HELENA: Não se faça de modesto. Agora presta atenção, porque este é o ponto que eu mais cobro. Nunca, em hipótese nenhuma, entre numa conta pessoal enquanto estiver como Rafael. Nem pra ver o resultado do Azulão.
-     엘레나: 겸손한 척하지 말아요. 이제 집중해요, 내가 가장 따져 묻는 부분이니까. 하파에우로 있는 동안에는 절대, 어떤 경우에도 개인 계정에 들어가지 말아요. 아줄랑 경기 결과를 보려고도 안 돼요.
+     엘레나: 겸손한 척하지 말아요. 이제 집중해요, 내가 가장 철저히 챙기는 부분이니까. 하파에우로 있는 동안에는 절대, 어떤 경우에도 개인 계정에 들어가지 말아요. 아줄랑 경기 결과를 보려고도 안 돼요.
 
 082. KAIO: Nem o resultado do jogo? Chefe, a senhora está pedindo um sacrifício maior do que ficar longe da minha família.
      카이우: 경기 결과도요? 팀장님, 가족과 떨어지는 것보다 더 큰 희생을 요구하시네요.
@@ -299,7 +299,7 @@
      엘레나: 제대로 정리했어요. 그리고 마지막 하나, 가장 인간적인 거예요: 당신의 발자국은 디지털만이 아니에요. 어머니의 목소리, 루이자의 웃음, 놀라면 "caraca" 하고 말하는 당신의 버릇도 그래요.
 
 088. KAIO: Boa. Como Rafael, eu vou dizer "nossa" em vez de "caraca", e vou fingir que sou de Goiás. Quer dizer, que eu sou do interior e não sei nada de praia.
-     카이우: 좋은 지적이에요. 하파에우로 있을 땐 "caraca" 대신 "nossa"라고 하고, 해변은 하나도 모르는 내륙 사람인 척할게요.
+     카이우: 좋은 지적이에요. 하파에우로 있을 땐 "caraca" 대신 "nossa"라고 하고, 고이아스 사람인 척할게요. 아니, 내륙 사람이라 해변은 하나도 모르는 척이요.
 
 089. TADEU: Aí eu te adoro, carioca. Quando você disser "nossa" com sotaque de Goiás, eu juro que vou pedir o seu autógrafo na câmera.
      타데우: 그래서 내가 널 좋아해, 카리오카. 네가 고이아스 억양으로 "nossa" 하면 카메라 앞에서 사인해 달라고 할게, 맹세해.
@@ -307,7 +307,7 @@
 ### 장면 6 — ABIN, cantina, 12시 30분 (점심에 오레스치스가 합류해 격언과 농담을 나눈다)
 
 090. ORESTES: Boa tarde, meus filhos. Posso me sentar com os dois? Eu trouxe um pastel de queijo, mas não tenho coragem de comer sozinho.
-     오레스치스: 안녕, 얘들아. 둘 사이에 앉아도 될까? 치즈 파스텔을 가져왔는데 혼자 먹을 용기가 없어.
+     오레스치스: 안녕, 얘들아. 너희 둘이랑 같이 앉아도 될까? 치즈 파스텔을 가져왔는데 혼자 먹을 용기가 없어.
 
 091. TADEU: Seu Orestes, o senhor é uma pessoa generosa demais. O pastel está quentinho? Sem querer falar mal da cantina, mas o senhor trouxe de fora, visse?
      타데우: 오레스치스 씨, 너무 후하세요. 파스텔은 따끈한가요? 구내식당 욕하려는 건 아니지만 밖에서 사 오셨네요, 그렇죠?
@@ -321,8 +321,8 @@
 094. ORESTES: Acredito. Uma mãe que reza pelo time do filho é a prova de que o amor também é teimoso. Já dizia o meu avô, quem planta paciência colhe fé.
      오레스치스: 믿지. 아들의 팀을 위해 기도하는 어머니는 사랑도 고집이 세다는 증거야. 우리 할아버지 말씀이, 인내를 심는 자는 믿음을 거둔다고 했지.
 
-095. TADEU: Eu gosto dos ditados do senhor, mas aqui no Nordeste a gente diz que quem planta mandioca também colhe, e colhe mais rápido.
-     타데우: 선생님 격언 좋아해요, 근데 여기 북동부에서는 만디오카를 심는 사람도 거두고 더 빨리 거둔다고들 하거든요.
+095. TADEU: Eu gosto dos ditados do senhor, mas lá no Nordeste a gente diz que quem planta mandioca também colhe, e colhe mais rápido.
+     타데우: 선생님 격언 좋아해요, 근데 저희 북동부에서는 만디오카를 심는 사람도 거두고 더 빨리 거둔다고들 하거든요.
 
 096. ORESTES: Ha, ha, o nordestino sempre tem a resposta pronta. Mas me diz, Kaio, é verdade que a Helena vai te mandar para o Norte?
      오레스치스: 하하, 북동부 사람은 항상 답을 준비해 놓고 있군. 근데 카이우, 엘레나가 너를 북쪽으로 보낸다는 게 사실이니?
@@ -352,7 +352,7 @@
      카이우: 감사합니다, 오레스치스 선생님. 선생님 추천이 없었다면 저는 아직도 니테로이의 관청에서 수입 서류에 도장이나 찍고 있었을 거예요.
 
 105. ORESTES: Carimbar papel também é trabalho digno, meu filho. A diferença é que o papel que você vai ver agora talvez tenha carimbado alguém.
-     오레스치스: 서류에 도장 찍는 것도 존엄한 일이야, 아들아. 다른 점은 네가 이제 볼 서류가 어쩌면 누군가를 찍어 놓았을지도 모른다는 거지.
+     오레스치스: 서류에 도장 찍는 것도 떳떳한 일이야, 아들아. 다른 점은 네가 이제 볼 서류가 어쩌면 누군가를 찍어 놓았을지도 모른다는 거지.
 
 ### 장면 7 — 브라질리아, 카이우의 아파트, 밤 8시 (이카루가 와서 가족 저녁 식사를 하고, 카이우가 출장을 알린다)
 
@@ -360,7 +360,7 @@
      이카루: 안녕, 가족들! 칠레 와인과 약속을 가져왔어요, 오늘은 컨테이너 얘기 안 해요. 맹세해요, 브라질의 모든 항구를 걸고.
 
 107. KAIO: Olha só, o homem que ama contêiner jurou por todos os portos. Eu espero ver isso durar pelo menos até a sobremesa.
-     카이우: 이야, 컨테이너를 사랑하는 사람이 모든 항구를 걸고 맹세했네. 적어도 디저트 때까지는 가길 바란다.
+     카이우: 이야, 컨테이너를 사랑하는 사람이 모든 항구를 걸고 맹세했네. 적어도 디저트 때까지는 가길 바랄게.
 
 108. ÍCARO: Até a sobremesa eu aguento. Depois, não prometo nada, porque ontem eu descobri que um navio ficou onze dias parado em Santos por causa de um papel errado.
      이카루: 디저트까지는 참을게. 그 후엔 장담 못 해, 어제 서류 하나가 잘못돼서 배 한 척이 산투스에서 11일이나 멈춰 있었다는 걸 알았거든.
@@ -425,10 +425,10 @@
      마를레니: 전화로 두 번요, 두 번 다 아무것도 모른다고 했어요. 하지만 목소리가 떨렸고 저는 그걸 알아볼 만한 20년 경력이 있어요.
 
 128. HELENA: Por isso o Kaio não vai chegar como autoridade, e sim como consultor. Um homem que pergunta de rio e de barco não assusta ninguém.
-     엘레나: 그래서 카이우는 권위자가 아니라 컨설턴트로 갈 거예요. 강과 배에 대해 묻는 남자는 아무도 겁주지 않으니까요.
+     엘레나: 그래서 카이우는 수사 당국 사람이 아니라 컨설턴트로 갈 거예요. 강과 배에 대해 묻는 남자는 아무도 겁주지 않으니까요.
 
 129. MARLENE: Boa estratégia. Mas eu aviso, agente, a pessoa que pressionou o servidor tem poder, e esse poder não gosta de ser descoberto. Tenha cuidado onde você pisa.
-     마를레니: 좋은 전략이에요. 그래도 경고하는데요, 요원님, 서무 직원을 압박한 사람은 힘이 있고 그 힘은 드러나는 걸 싫어해요. 어디를 딛는지 조심하세요.
+     마를레니: 좋은 전략이에요. 그래도 경고하는데요, 요원님, 직원을 압박한 사람은 힘이 있고 그 힘은 드러나는 걸 싫어해요. 어디를 딛는지 조심하세요.
 
 130. KAIO: Entendido, doutora. Eu não vou dar um passo sem conferir o chão. Se precisar de qualquer coisa, eu falo com a Helena.
      카이우: 알겠습니다, 박사님. 바닥을 확인하지 않고는 한 걸음도 안 뗄게요. 필요한 게 있으면 엘레나에게 말하겠습니다.
@@ -449,7 +449,7 @@
      카이우: 금고 속의 편지라. 이제야 감이 오네요, 그가 그렇게 압박받는 이유가요. 편지가 증거고 그도 그걸 알아요.
 
 136. HELENA: É a minha hipótese também. Mas hipótese não é fato, então não conte para ninguém. Nem para a sua esposa, nem para o seu cunhado.
-     엘레나: 제 가설도 그래요. 하지만 가설은 사실이 아니니 아무에게도 말하지 마요. 부인에게도 처남에게도요.
+     엘레나: 제 가설도 그래요. 하지만 가설은 사실이 아니니 아무에게도 말하지 말아요. 부인에게도 처남에게도요.
 
 137. KAIO: Nem sonhando. Para eles, eu vou estudar rios, e a coisa mais perigosa que eu enfrento é o mosquito.
      카이우: 꿈에도 안 해요. 그들에게 저는 강을 조사하러 가는 거고, 제가 맞서는 가장 위험한 건 모기예요.
@@ -490,7 +490,7 @@
      엘레나: 저는 늘 그렇죠. 탑승까지 몇 분 안 남았어요, 가요. 그리고 카이우, 마지막으로 하나, 서류는 당신 목숨만큼 가치 있지 않아요. 위험하면 빠져나와요.
 
 149. KAIO: Entendi, chefe. Eu volto com a licença verdadeira e uma história boa para contar. Se Deus quiser, e se o Azulão ganhar no domingo.
-     카이우: 알겠습니다, 상관님. 진짜 허가서와 들려줄 좋은 이야기를 가지고 돌아오겠습니다. 하느님이 허락하시고 아줄랑이 일요일에 이긴다면요.
+     카이우: 알겠습니다, 팀장님. 진짜 허가서와 들려줄 좋은 이야기를 가지고 돌아오겠습니다. 하느님이 허락하시고 아줄랑이 일요일에 이긴다면요.
 
 150. VOZ: Atenção, senhores passageiros do voo para Manaus, o embarque será realizado pelo portão doze. Tenham a documentação em mãos, por favor.
      안내방송: 마나우스행 승객 여러분께 안내드립니다, 탑승은 12번 게이트에서 진행됩니다. 서류를 손에 준비해 주십시오.

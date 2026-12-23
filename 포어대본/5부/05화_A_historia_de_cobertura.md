@@ -4,7 +4,7 @@
 > - 무대: 상파울루(호텔 객실, 방송 스튜디오와 분장실, 택시, 동부 지역 교회와 식당) · 시점/날짜: 1차 투표 7주 전, 수요일~목요일
 > - 등장인물: KAIO, TADEU, HELENA, ROSANA MEIRELES, BÁRBARA(방송 프로듀서), DUDU PAIVA, DONA NEIDE(전화), PASTOR ELIAS MONTENEGRO
 > - 난이도: B1+ · 첩보 기술: 커버 스토리(história de cobertura) — 진실에 가깝게 만든 위장 신분, 이름은 반사적으로 반응하도록 유지, 확인 가능한 부분은 사실 그대로, 실수는 가볍게 넘기기, 묻지 않은 것은 말하지 않기 · 일상 대화 장면: 장면 5(어머니와 전화: 종교·음식), 장면 7(교회 대화: 종교), 장면 8(점심: 축구·유머)
-> - 말투·방언 포인트: 로자나와 방송 관계자는 상파울루 도시 말투, 카이우는 카리오카, 타데우는 페르남부쿠("peraí", "visse?"), 네이지는 리우 노년층 말투
+> - 말투·방언 포인트: 호자나와 방송 관계자는 상파울루 도시 말투, 카이우는 카리오카, 타데우는 페르남부쿠("peraí", "visse?"), 네이지는 리우 노년층 말투
 
 ## 핵심 표현
 - **na ponta da língua** — 입끝에, 바로 말할 수 있게 외운 상태로
@@ -28,7 +28,7 @@
 
 ### 장면 1 — 상파울루 호텔 객실, 수요일 아침 7시 (타데우와 위장 신분 리허설)
 001. TADEU: Bom dia, São Paulo! Aqui é a sala descartável número dois, então fale baixo e sem nomes. Vamos ensaiar a sua história de cobertura, porque hoje ela vai trabalhar mais do que você.
-     타데우: 좋은 아침, 상파울루! 여기는 일회용 대화방 이 번이야, 그러니 낮게, 이름 없이 말해. 위장 신분 이야기를 연습하자고, 오늘은 그게 자네보다 더 열심히 일할 테니까.
+     타데우: 좋은 아침, 상파울루! 여기는 일회용 대화방 2번이야, 그러니 낮게, 이름 없이 말해. 위장 신분 이야기를 연습하자고, 오늘은 그게 자네보다 더 열심히 일할 테니까.
 
 002. KAIO: Bom dia, Tadeu. Já li o texto três vezes no avião e uma no banho. Meu nome de trabalho é Kaio Medeiros, consultor de uma firma pequena de análise de dados chamada Medeiros Comunicação e Dados.
      카이우: 좋은 아침, 타데우. 비행기에서 세 번, 샤워하면서 한 번 읽었어. 내 업무용 이름은 카이우 메데이루스고, 메데이루스 커뮤니케이션 앤 데이터라는 작은 데이터 분석 회사의 컨설턴트야.
@@ -43,7 +43,7 @@
      타데우: 이름에는 생각 없이, 잠들어서도 반응하니까. 누가 길에서 "카이우!" 하고 외치면 자네는 고개를 돌려. 가짜 성은 누가 물을 때만 기억하면 되고.
 
 006. KAIO: Faz sentido. E o meu passado profissional? Eu não queria inventar uma faculdade, porque qualquer pessoa pode ligar para a secretaria e perguntar.
-     카이우: 일리 있어. 그럼 내 경력은? 학교를 지어내고 싶지는 않아. 누구든 사무실에 전화해서 물어볼 수 있으니까.
+     카이우: 일리 있어. 그럼 내 경력은? 학교를 지어내고 싶지는 않아. 누구든 학교 사무처에 전화해서 물어볼 수 있으니까.
 
 007. TADEU: Por isso você estudou de verdade. Mantivemos a faculdade e o ano de formatura. O que inventamos é um estágio numa agência pequena de Niterói, que fechou há dois anos. É difícil checar uma empresa que não existe mais.
      타데우: 그래서 자네는 진짜로 공부한 거야. 학교와 졸업 연도는 그대로 뒀어. 우리가 만든 건 니테로이의 작은 에이전시 인턴십인데, 이 년 전에 문을 닫았어. 이제 없는 회사는 확인하기 어렵지.
@@ -129,7 +129,7 @@
      카이우: 저도 눈치챘어요. 그리고 '진실'이라는 말을 이십 초마다 반복하네요, 관객이 믿기 전에 들어야 하는 것처럼요. 그건 언론이 아니라 마이크 훈련이에요.
 
 034. DUDU: Pessoal, chegou para mim um documento de uma pessoa de dentro. O candidato Heitor Azevedo teria feito uma promessa a certos grupos para mudar a lei sobre templos religiosos depois da eleição.
-     두두: 여러분, 내부 인물이 보낸 문서가 제게 도착했습니다. 하이토르 아제베두 후보가 선거 후 종교 시설에 관한 법을 바꾸겠다고 특정 집단에게 약속했다고 합니다.
+     두두: 여러분, 내부 인물이 보낸 문서가 제게 도착했습니다. 에이토르 아제베두 후보가 선거 후 종교 시설에 관한 법을 바꾸겠다고 특정 집단에게 약속했다고 합니다.
 
 035. ROSANA: Isso é pura invenção! Ele não tem proposta nenhuma sobre templos. Esse "teria feito" é a armadilha, porque o verbo no condicional permite acusar sem assumir a responsabilidade.
      호자나: 순전한 날조예요! 후보에게는 종교 시설에 관한 공약이 하나도 없어요. 저 '했다고 합니다'가 함정이에요. 조건법 동사가 책임을 지지 않고 고발하게 해 주니까요.
@@ -169,7 +169,7 @@
      두두: 호자나, 뜻밖이네요. 제가 악당이라고 하실 건 알지만, 시작하기 전에 한마디 해야겠어요. 저는 아무것도 지어내지 않았어요. 받은 걸 전달했을 뿐이에요.
 
 047. ROSANA: E quem te entregou, Dudu? Se você tem um documento, deve conhecer a origem, ou pelo menos ter perguntado de onde vinha. Isso é responsabilidade de quem tem quatro milhões de pessoas ouvindo.
-     호자나: 그럼 누가 줬죠, 두두? 문서가 있다면 출처를 알거나 적어도 어디서 왔는지 물어봤어야 해요. 사백만 명이 듣는 사람의 책임이에요.
+     호자나: 그럼 누가 줬죠, 두두? 문서가 있다면 출처를 알거나 적어도 어디서 왔는지 물어봤어야 해요. 사백만 명이 듣는 사람이 져야 할 책임이에요.
 
 048. DUDU: Eu perguntei! Mandei mensagem pedindo a fonte, e responderam que era "de dentro do gabinete" e que a identidade seria protegida por segurança. Eu achei que era como jornalista protege informante, sabe?
      두두: 물어봤어요! 출처를 달라고 메시지를 보냈더니 '집무실 내부'이고 신원은 안전을 위해 보호된다고 답했어요. 기자가 제보자를 보호하는 것과 같다고 생각했어요, 아시죠?
@@ -256,14 +256,14 @@
 075. NEIDE: Numa igreja? Ai, que bom, meu filho! Vai de camisa passada e sapato limpo, e pede licença antes de entrar. E fala com respeito, que Deus escuta até o que a gente pensa. Boa noite!
      네이지: 교회에? 아이고, 잘됐구나, 아들! 다린 셔츠에 깨끗한 구두로 가고, 들어가기 전에 양해를 구하렴. 그리고 공손하게 말해라, 하느님은 우리가 생각하는 것까지 들으신단다. 잘 자거라!
 
-### 장면 6 — 로자나의 자동차, 목요일 아침 (동부 지역으로 가는 길, 커버 스토리 시험)
+### 장면 6 — 호자나의 자동차, 목요일 아침 (동부 지역으로 가는 길, 커버 스토리 시험)
 076. ROSANA: Pegamos o trânsito logo cedo, mas a zona leste é assim: quem sai tarde já chega atrasado. Aproveita para me contar mais de você, Kaio. Eu só sei que é carioca e que gosta de perguntar.
      호자나: 이른 아침부터 정체에 걸렸네요, 동부 지역이 원래 그래요, 늦게 출발한 사람은 이미 늦게 도착해요. 이 시간에 당신 얘기를 더 해 주세요, 카이우. 제가 아는 건 리우 사람이고 질문을 좋아한다는 것뿐이에요.
 
 077. KAIO: A primeira informação é verdadeira e a segunda é um defeito. Sou da Tijuca, no Rio, filho de uma dona de casa que liga todos os dias para saber se eu comi. E moro em Brasília com a minha esposa, que é professora.
      카이우: 첫 번째 정보는 사실이고 두 번째는 결점이에요. 저는 리우의 치주카 출신이고, 제가 밥을 먹었는지 매일 전화로 묻는 전업주부 어머니의 아들이에요. 그리고 교사인 아내와 브라질리아에 살아요.
 
-078. ROSANA: Que gentileza a dela, professora. E a sua firma? Medeiros, não é? De onde ela atua? Eu gosto de saber com quem estou andando, é mania de estrategista.
+078. ROSANA: Professora, que bonito. E a sua firma? Medeiros, não é? De onde ela atua? Eu gosto de saber com quem estou andando, é mania de estrategista.
      호자나: 선생님이라니 멋지네요. 그런데 당신 회사는요? 메데이루스 맞죠? 어디에서 일하죠? 누구와 다니는지 알고 싶어요, 전략가의 버릇이에요.
 
 079. KAIO: A firma é pequena, três sócios e um estagiário que reclama de tudo. A sede é em Niterói, mas a gente trabalha mais em casa, por videochamada. Eu já tive um escritório, mas o aluguel era um assalto.
@@ -371,7 +371,7 @@
      카이우: 저는 그가 한 사람이 아닐 거라고 생각해요. 어디에서나 이름이 바뀌는 역할일 수 있어요. 친절한 형제, 컴퓨터를 아는 자매, 휴대폰 쓰는 법을 가르치는 청년 같은.
 
 113. ROSANA: É um bom raciocínio. Você não perguntou o nome dele ao pastor, aliás. Eu notei e achei prudente. Perguntar o nome cedo demais podia assustar o homem.
-     호자나: 좋은 추론이에요. 그런데 목사님께 그 사람의 이름을 묻지 않으셨네요. 눈에 띄었고 신중하다고 생각했어요. 이름을 너무 일찍 물으면 목사님이 놀랄 수 있으니까요.
+     호자나: 좋은 추론이에요. 그런데 목사님께 그 사람의 이름을 묻지 않으셨네요. 그걸 알아챘고 신중하다고 생각했어요. 이름을 너무 일찍 물으면 목사님이 놀랄 수 있으니까요.
 
 114. KAIO: Eu preferi deixar o pastor oferecer. Quando alguém fala de coração, a informação sai mais completa do que quando a gente força com pergunta. Em português claro: jogar verde para colher maduro.
      카이우: 목사님이 스스로 말씀하시게 두는 쪽을 택했어요. 누군가 진심으로 말할 때는 질문으로 몰아붙일 때보다 정보가 더 온전히 나와요. 쉬운 포르투갈어로 하면, 떠보는 말을 던져 속마음을 끌어내는 거죠.
@@ -386,13 +386,13 @@
      호자나: 저는 폰치 페케나를 응원해요. 마지막 우승이 제가 치아 교정기를 끼던 때였어요. 할아버지는 그 팀을 응원하는 건 영적 훈련이라고, 폰치를 견디는 사람은 무엇이든 견딘다고 하셨어요.
 
 118. KAIO: Então a gente tem a mesma religião de sofrimento. O meu Azulão da Tijuca perdeu um gol feito no último minuto no sábado, e minha mãe disse que vai rezar pelo centroavante, porque só um milagre resolve.
-     카이우: 그럼 우리는 같은 고통의 종교를 믿네요. 제 치주카의 아줄랑은 토요일에 마지막 분에 다 된 골을 놓쳤는데, 어머니가 공격수를 위해 기도하겠다고 하셨어요, 기적만이 해결할 수 있다면서요.
+     카이우: 그럼 우리는 같은 고통의 종교를 믿네요. 제 치주카의 아줄랑은 토요일에 마지막 순간에 다 된 골을 놓쳤는데, 어머니가 공격수를 위해 기도하겠다고 하셨어요, 기적만이 해결할 수 있다면서요.
 
 119. ROSANA: Rezar pelo centroavante! Eu gosto da sua mãe. Se ela algum dia vier a São Paulo, eu a levo para tomar um café e a gente reza junto pelo Ponte Pequena também.
      호자나: 공격수를 위해 기도하다니! 어머님이 마음에 들어요. 언젠가 상파울루에 오시면 커피를 사 드리고 같이 폰치 페케나를 위해서도 기도할게요.
 
 120. KAIO: Ela ia adorar. Mas deixa eu perguntar: o Heitor, como pessoa, fora da campanha, torce por algum time? Eu pergunto porque político que não torce por ninguém costuma ser difícil de confiar.
-     카이우: 어머니가 아주 좋아하실 거예요. 하나 물어볼게요. 하이토르는 사람으로서, 캠프 밖에서는 응원하는 팀이 있나요? 아무도 응원하지 않는 정치인은 믿기 어려운 경우가 많아서 묻는 거예요.
+     카이우: 어머니가 아주 좋아하실 거예요. 하나 물어볼게요. 에이토르는 사람으로서, 캠프 밖에서는 응원하는 팀이 있나요? 아무도 응원하지 않는 정치인은 믿기 어려운 경우가 많아서 묻는 거예요.
 
 121. ROSANA: Ele diz que torce por todos os times da cidade, e isso é a pior coisa que um político pode dizer. Ninguém acredita em quem não sofre por ninguém. Eu falei com ele, e ele está treinando uma resposta melhor.
      호자나: 그분은 도시의 모든 팀을 응원한다고 말하는데, 그건 정치인이 할 수 있는 최악의 말이에요. 누구를 위해서도 고생하지 않는 사람은 아무도 믿지 않아요. 제가 얘기했고, 더 나은 대답을 연습하는 중이에요.
@@ -431,14 +431,14 @@
 132. KAIO: Falando em ficar de olho, Helena, tem uma coisa que me incomoda desde o almoço. Um rapaz de boné azul estava na calçada em frente à igreja, e eu o vi de novo na esquina do restaurante.
      카이우: 지켜본다는 말이 나왔으니, 엘레나, 점심 때부터 마음에 걸리는 게 있어요. 파란 모자를 쓴 청년이 교회 앞 인도에 있었는데, 식당 모퉁이에서도 다시 봤어요.
 
-133. HELENA: Pode ter sido coincidência. Nesta cidade, boné azul tem mais gente que habitante em cidade pequena. Mas descreva melhor: altura, roupa, o que ele fazia quando você olhou.
+133. HELENA: Pode ter sido coincidência. Nesta cidade, tem mais gente de boné azul do que habitantes numa cidade pequena. Mas descreva melhor: altura, roupa, o que ele fazia quando você olhou.
      엘레나: 우연일 수 있어요. 이 도시에는 파란 모자가 작은 도시 인구보다 많으니까요. 하지만 더 자세히 설명해요. 키, 옷, 당신이 봤을 때 뭘 하고 있었는지.
 
 134. KAIO: Mais ou menos um metro e setenta e cinco, camiseta cinza, mochila preta, fones nos ouvidos. Estava com o celular na mão, mas não estava olhando para a tela, estava olhando para a minha direção, de lado.
      카이우: 키는 일 미터 칠십오쯤, 회색 티셔츠, 검은 배낭, 이어폰을 꼈어요. 손에 휴대폰을 들었지만 화면은 안 보고 제 쪽을 옆으로 보고 있었어요.
 
 135. TADEU: Peraí, Kaio. O seu aparelho de campo está com o localizador desligado, né? Eu configurei, mas você pode ter ativado sem querer na hora de usar o aplicativo do táxi.
-     타데우: 잠깐, 카이우. 현장용 기기의 위치 추적 기능 꺼져 있지? 내가 설정했지만 택시 앱을 쓸 때 모르고 켰을 수도 있어.
+     타데우: 잠깐, 카이우. 현장용 기기의 위치 추적 기능이 꺼져 있지? 내가 설정했지만 택시 앱을 쓸 때 모르고 켰을 수도 있어.
 
 136. KAIO: Desligado, eu conferi agora. Só que o táxi parou num sinal, e olhei pelo retrovisor: o boné azul está dentro de um carro três carros atrás de nós. Acho que isso passou de coincidência.
      카이우: 꺼져 있어, 방금 확인했어. 그런데 택시가 신호에 멈췄을 때 백미러를 봤더니 파란 모자가 우리 뒤 세 번째 차 안에 있어. 이건 우연의 범위를 넘은 것 같아.
@@ -450,5 +450,5 @@
      카이우: 알겠습니다. 비입니다, 엘레나. 상파울루에 비가 내리고 있고, 우산이 제 유일한 계획이에요. 지금 기기를 끄고, 약속대로 호텔까지 가장 긴 길로 가겠습니다.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 두두에게 지시를 보내는 "조정실"은 늘 밤 9시 30분 정각, 대금은 항상 제때, 후원 에이전시 "Vitrine Mídia Digital"은 3개월 전 설립, 서로 다른 두 회사의 딱 떨어지는 송금(같은 회계사), 지방의 노인 명의 도용. 교회 디지털 기도 모임을 만든 "새로 온 친절한 형제"는 이름이 아직 나오지 않았고 역할로 보인다. 로자나는 카이우를 의심하면서도 곁에 둔다(커버 스토리의 니테로이/코파카바나 실수는 가볍게 넘김). 파란 모자의 청년이 카이우를 미행한다.
+- 복선: 두두에게 지시를 보내는 "조정실"은 늘 밤 9시 30분 정각, 대금은 항상 제때, 후원 에이전시 "Vitrine Mídia Digital"은 3개월 전 설립, 서로 다른 두 회사의 딱 떨어지는 송금(같은 회계사), 지방의 노인 명의 도용. 교회 디지털 기도 모임을 만든 "새로 온 친절한 형제"는 이름이 아직 나오지 않았고 역할로 보인다. 호자나는 카이우를 의심하면서도 곁에 둔다(커버 스토리의 니테로이/코파카바나 실수는 가볍게 넘김). 파란 모자의 청년이 카이우를 미행한다.
 - 다음 화로 이어지는 끈: 카이우가 암호 단어 '비(chuva)'를 쓰고 감시탐지 경로(SDR)로 상파울루 시내를 돌아 미행을 확인·차단한다. 미행자의 정체는 아직 확정하지 않는다.

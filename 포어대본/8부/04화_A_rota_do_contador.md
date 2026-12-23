@@ -75,7 +75,7 @@
      카이우: 좋은 아침입니다, 팀장님. 말씀하세요. 첫 번째 규칙은, 서두르지 않는다. 음발라가 네 시간 안에 도시를 떠나진 않을 테니까요.
 
 017. HELENA: Errado, nó! A primeira regra é: se você não estiver limpo, não tem encontro. A segunda é que ninguém decide sozinho abortar o encontro, a decisão é sua, mas o aviso é do Tadeu.
-     엘레나: 틀렸어, 맙소사! 첫 번째 규칙은, 깨끗하지 않으면 접선은 없다야. 두 번째는 접선 중단을 혼자 결정하지 않는 거고, 결정은 카이우 몫이지만 경고는 타데우가 하는 거야.
+     엘레나: 틀렸어, 맙소사! 첫 번째 규칙은, 깨끗하지 않으면 접선은 없다는 거야. 두 번째는 접선 중단을 혼자 결정하지 않는 거고, 결정은 카이우 몫이지만 경고는 타데우가 하는 거야.
 
 018. TADEU: Anotado, dona Helena. E a terceira é a minha preferida: se a gente achar que alguém está de olho, ninguém sai correndo, ninguém dá bandeira.
      타데우: 적었습니다, 엘레나 팀장님. 그리고 세 번째가 제가 제일 좋아하는 건데요, 누가 주시하고 있는 것 같아도 아무도 뛰지 않고 티도 내지 않는 겁니다.
@@ -92,8 +92,8 @@
 022. KAIO: Turismo e fome, isso eu represento de olhos fechados. Posso perguntar uma coisa, chefe? Por que a senhora está tão preocupada com esse contador?
      카이우: 관광이랑 배고픔은 눈 감고도 연기하죠. 하나 여쭤봐도 될까요, 팀장님? 왜 이 회계사에 대해 그렇게 걱정하세요?
 
-023. HELENA: Porque homem de cinquenta e cinco anos que guarda um livro de contas durante duas décadas não está guardando por nostalgia. Ele está guardando como seguro de vida. E quem tem um seguro assim vive com medo.
-     엘레나: 쉰다섯 살 남자가 이십 년 동안 장부를 간직한다면 그건 향수 때문이 아니니까. 생명 보험으로 갖고 있는 거야. 그런 보험을 가진 사람은 두려움 속에 살지.
+023. HELENA: Porque homem de cinquenta e cinco anos que guarda um livro de contas há mais de dez anos não está guardando por nostalgia. Ele está guardando como seguro de vida. E quem tem um seguro assim vive com medo.
+     엘레나: 쉰다섯 살 남자가 십 년 넘게 장부를 간직한다면 그건 향수 때문이 아니니까. 생명 보험으로 갖고 있는 거야. 그런 보험을 가진 사람은 두려움 속에 살지.
 
 024. TADEU: E medroso fala pouco e foge fácil, visse? A gente precisa fazer o homem se sentir seguro sem prometer o que não pode cumprir.
      타데우: 겁먹은 사람은 말이 적고 도망도 쉽지, 알겠죠? 지킬 수 없는 약속은 하지 않으면서 그 사람이 안전하다고 느끼게 만들어야 해요.
@@ -120,11 +120,11 @@
 031. KAIO: Caraca, já fui descoberto no primeiro bom-dia! Sou do Rio, sim, de um bairro chamado Tijuca. Aposto que o senhor também tem time de coração.
      카이우: 세상에, 첫 인사에 들켰네요! 네, 리우에서 왔고 투카라는 동네 출신이에요. 어르신도 응원하는 팀이 있으실 것 같은데요.
 
-032. DOMINGOS: Ya, claro! Eu sou do meu clube da Ilha desde miúdo, sofro bué todo fim de semana. Perdemos ontem por um golo, e foi um golo que o árbitro inventou, kota.
+032. DOMINGOS: Ya, claro! Eu torço pelo meu clube da Ilha desde miúdo, sofro bué todo fim de semana. Perdemos ontem por um golo, e foi um golo que o árbitro inventou, kota.
      도밍구스: 그럼요! 저는 어릴 때부터 섬 쪽 우리 클럽 팬이고, 주말마다 아주 많이 고생해요. 어제 한 골 차로 졌는데, 심판이 만들어 준 골이었다니까요, 어르신.
 
 033. KAIO: Isso é a mesma coisa em qualquer lugar do mundo. O meu Azulão da Tijuca vive reclamando de árbitro e, no fim, quem perde pênalti é o nosso atacante, que nem chuta direito.
-     카이우: 그건 세상 어디나 똑같네요. 우리 투카의 아줄랑도 늘 심판 탓을 하지만, 결국 페널티를 놓치는 건 제대로 못 차는 우리 공격수죠.
+     카이우: 그건 세상 어디나 똑같네요. 우리 치주카의 아줄랑도 늘 심판 탓을 하지만, 결국 페널티를 놓치는 건 제대로 못 차는 우리 공격수죠.
 
 034. DOMINGOS: Hahaha, então somos irmãos de sofrimento! Aqui, quando o time perde, a gente diz que o treinador é pé-frio. Quando ganha, o treinador é génio. O futebol é uma religião sem templo.
      도밍구스: 하하하, 그럼 우린 고통의 형제네요! 여기선 팀이 지면 감독이 재수 없는 사람이라 하고, 이기면 천재라고 해요. 축구는 성전 없는 종교죠.
@@ -144,7 +144,7 @@
 039. KAIO: Vou lembrar disso, kota. Obrigado pela conversa, o senhor me alegrou a manhã. Fica com o troco e um abraço do Azulão.
      카이우: 기억해 둘게요, 어르신. 이야기 덕분에 아침이 즐거웠어요. 거스름돈은 가지시고, 아줄랑의 포옹도 받으세요.
 
-040. DOMINGOS: Deus lhe abençoe, meu irmão, e que o seu time dê a volta por cima. Qualquer coisa, pergunte por Domingos no ponto da Ingombota.
+040. DOMINGOS: Deus o abençoe, meu irmão, e que o seu time dê a volta por cima. Qualquer coisa, pergunte por Domingos no ponto da Ingombota.
      도밍구스: 신의 축복이 있기를, 형제님. 그리고 당신 팀이 다시 일어서길 빌어요. 필요하면 잉곰보타 정류장에서 도밍구스를 찾으세요.
 
 ### 장면 4 — 해안도로와 구시가 골목, 오전 10시부터 낮 12시 (약속된 신호를 확인하고 응답한다)
@@ -207,7 +207,7 @@
      카이우: 안녕, 엄마! 지금 점심 먹고 있어요, 생선에 밥, 그리고 팜유 콩 요리인데 우리 페이조아다의 앙골라 버전이에요. 맛있으니까 안심하세요.
 
 060. NEIDE: Ai, que bom. Mas feijão sem torresmo não é feijão, meu filho. Eu só quero que você não passe fome nessas viagens de trabalho. A gente vê no jornal como a economia desses países anda complicada.
-     네이지: 아이고, 잘됐다. 근데 토레스무 없는 콩은 콩이 아니야, 아들. 난 네가 이런 출장에서 굶지만 않았으면 해. 그 나라들 경제가 얼마나 복잡한지 뉴스에서 보잖니.
+     네이지: 아이고, 잘됐다. 근데 토헤스무 없는 콩은 콩이 아니야, 아들. 난 네가 이런 출장에서 굶지만 않았으면 해. 그 나라들 경제가 얼마나 복잡한지 뉴스에서 보잖니.
 
 061. KAIO: Mãe, é um trabalho de comércio, eu só converso com empresário e leio contrato. A senhora vê o jornal demais, isso sim.
      카이우: 엄마, 무역 일이라 기업가들하고 얘기하고 계약서만 읽어요. 엄마가 뉴스를 너무 많이 보시는 거예요.
@@ -314,7 +314,7 @@
      카이우: 이런, 그럼 각각이 뭔지 알고 있었다는 거네. 우연히 지나가는 사람은 매듭 둘 리본이나 고무줄을 걷어 가지 않아. 신호 전체가 타 버린 거지?
 
 095. TADEU: Queima, sim. Sinal é como senha: depois que alguém aprende, vira lixo. Mas ainda não sabemos se ele só viu você deixar o elástico ou se alguém contou o código pra ele. Não vá direto pro hotel, pegue um táxi qualquer e peça pra dar umas voltas.
-     타데우: 맞아, 탔어. 신호는 비밀번호 같아서 누가 알아내면 쓰레기가 돼. 하지만 네가 고무줄 두는 걸 본 건지 누가 암호를 알려 준 건지는 아직 몰라. 호텔로 곧장 가지 말고 아무 택시나 타서 돌아가 달라고 해.
+     타데우: 맞아, 타 버렸어. 신호는 비밀번호 같아서 누가 알아내면 쓰레기가 돼. 하지만 네가 고무줄 두는 걸 본 건지 누가 암호를 알려 준 건지는 아직 몰라. 호텔로 곧장 가지 말고 아무 택시나 타서 돌아가 달라고 해.
 
 096. KAIO: Já tem um táxi parando. Boa tarde, meu amigo, pode me levar até o hotel da Ingombota, mas faça o favor de passar pela Marginal primeiro? Quero ver o pôr do sol.
      카이우: 택시가 마침 서네. 안녕하세요, 잉곰보타 호텔로 가 주시되 먼저 마지널을 지나가 주실래요? 노을을 보고 싶어서요.

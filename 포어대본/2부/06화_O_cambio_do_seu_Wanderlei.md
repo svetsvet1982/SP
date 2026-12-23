@@ -182,7 +182,7 @@
      카이우: 알겠어요. 금도 사시나요? 세우수가 말해서 궁금했어요, 저한테 금은 보석과 결혼반지였지 화폐 개념은 아니었거든요.
 
 051. WANDERLEI: Compro, sim, mas com muito cuidado, só de quem tem papel e licença. Eu sou um homem honesto, meu filho. O ouro entra pela porta da frente, pesa na balança, e sai pela porta de trás com nota fiscal.
-     완데를레이: 삽니다, 하지만 아주 조심해서 서류와 허가가 있는 사람 것만요. 전 정직한 사람이에요, 젊은이. 금은 앞문으로 들어와 저울에 달리고 영수증과 함께 뒷문으로 나가죠.
+     완데를레이: 삽니다, 하지만 아주 조심해서 서류와 허가가 있는 사람 것만요. 전 정직한 사람이에요, 젊은이. 금은 앞문으로 들어와 저울에 달리고 세금계산서와 함께 뒷문으로 나가죠.
 
 052. KAIO: O senhor atende muita gente por dia, imagino. Como consegue lembrar o nome de todo mundo?
      카이우: 하루에 많은 사람을 상대하실 텐데요. 어떻게 모두의 이름을 기억하세요?
@@ -357,7 +357,7 @@
 
 ### 장면 9 — 산타렝 호텔 방, 밤 (타데우가 띠지와 서류의 표식을 대조해 지구본의 의미를 확인한다)
 106. TADEU: Kaio, eu tenho notícia boa e notícia que vai te dar um frio na barriga. Mandei a foto da cinta pro laboratório e pedi uma comparação com os quatro papéis de transporte que a gente pegou em Belém, visse?
-     타데우: 카이우, 좋은 소식과 배가 서늘해질 소식이 있어요. 띠지 사진을 연구소에 보내 벨렝에서 확보한 네 장의 운송 서류와 비교해 달라고 했어요, 알죠?
+     타데우: 카이우, 좋은 소식과 배가 서늘해질 소식이 있어요. 띠지 사진을 실험실에 보내 벨렝에서 확보한 네 장의 운송 서류와 비교해 달라고 했어요, 알죠?
 
 107. KAIO: Pode falar a parte do frio na barriga primeiro, que a boa eu guardo pra sobremesa.
      카이우: 배가 서늘해지는 쪽부터 말해요, 좋은 소식은 후식으로 남겨 둘게요.
@@ -372,10 +372,10 @@
      카이우: 저도 그렇게 생각해요. "그림자에 머물기를 선호하는 해외 파트너"를 말했고 전화는 결정권자와 한 거였어요. 그의 머릿속에선 자기가 주인이지만 실제로는 위의 누군가가 줄을 당겨요.
 
 111. TADEU: E a boa notícia: o homem do carro cinza de São Paulo foi seguido pela equipe da delegada até um prédio comercial perto da Paulista. Ele ficou vinte minutos e saiu sem a sacola. Só deixei de te contar o nome do prédio, que é um segredo da bandeja.
-     타데우: 그리고 좋은 소식이에요. 회색 차 남자를 형사님 팀이 파울리스타 근처 상업 건물까지 따라갔어요. 이십 분 있다가 자루 없이 나왔고요. 건물 이름은 안 알려 드렸는데 그건 쟁반 위의 비밀이에요.
+     타데우: 그리고 좋은 소식이에요. 회색 차 남자를 경감님 팀이 파울리스타 근처 상업 건물까지 따라갔어요. 이십 분 있다가 자루 없이 나왔고요. 건물 이름은 안 알려 드렸는데 그건 쟁반 위의 비밀이에요.
 
 112. HELENA: Não precisa dar o nome do prédio agora, Tadeu. A gente vai segurar essa informação até ter certeza do que tem lá dentro. Mas me fala: o que mais o laboratório achou?
-     엘레나: 건물 이름은 지금 안 줘도 돼요, 타데우. 안에 뭐가 있는지 확실해질 때까지 그 정보를 잡고 있을 거예요. 그런데 말해요, 연구소가 또 뭘 찾았죠?
+     엘레나: 건물 이름은 지금 안 줘도 돼요, 타데우. 안에 뭐가 있는지 확실해질 때까지 그 정보를 잡고 있을 거예요. 그런데 말해요, 실험실가 또 뭘 찾았죠?
 
 113. TADEU: Achou impressão digital em duas notas do maço. Uma é da Dona Fátima, e a outra é de uma pessoa que ainda não está no cadastro. Eu vou cruzar com a base nacional amanhã cedo.
      타데우: 다발 속 지폐 두 장에서 지문을 찾았어요. 하나는 파치마 부인 것이고 다른 하나는 아직 등록 안 된 사람이에요. 내일 아침 전국 데이터와 대조할게요.
@@ -387,7 +387,7 @@
      엘레나: 저도 같은 쪽에 걸게요. 하지만 반대쪽, 나가는 돈의 방향에서도 실마리를 당길 거예요. 타데우, 환전소가 지난 육 개월간 상파울루 회사들에 보낸 이체 전부의 목록을 원해요.
 
 116. TADEU: Já estou com ela, chefe. São duzentas e doze transferências. A maioria é pequena, mas tem uma que se repete todo mês, no mesmo dia, do mesmo valor, pra uma empresa com a descrição "serviços de publicidade".
-     타데우: 이미 갖고 있어요, 상관님. 이체는 이백열두 건이에요. 대부분 소액인데 매달 같은 날 같은 금액이 한 회사로 나가는 게 있고 내역은 "광고 서비스"예요.
+     타데우: 이미 갖고 있어요, 팀장님. 이체는 이백열두 건이에요. 대부분 소액인데 매달 같은 날 같은 금액이 한 회사로 나가는 게 있고 내역은 "광고 서비스"예요.
 
 117. KAIO: Publicidade? Um câmbio no meio do Pará pagando publicidade todo mês em São Paulo? Isso não bate com o tamanho da loja, e muito menos com o tipo de cliente que eu vi lá.
      카이우: 광고요? 파라 한복판의 환전소가 매달 상파울루에 광고비를 낸다고요? 가게 규모와 안 맞고 거기서 본 고객 유형과는 더더욱 안 맞아요.
@@ -396,10 +396,10 @@
      엘레나: 제가 생각한 바로 그거예요. 회사 이름이 뭐죠, 타데우? 서류를 보기 전에 먼저 듣고 싶어요, 이름이 이야기를 들려주니까요.
 
 119. TADEU: O nome é "Agência Aurora Produções e Eventos". A conta de destino fica num banco de São Paulo, e o responsável legal se chama Rodrigo Salgado. Eu já mandei a ficha dele pro seu e-mail, chefe.
-     타데우: 이름은 "아젠시아 아우로라 프로두송이스 이 에벤투스"예요. 수취 계좌는 상파울루의 한 은행에 있고 법적 대표는 로드리구 살가두예요. 상관님 이메일로 이미 그의 정보를 보냈어요.
+     타데우: 이름은 "아젠시아 아우로라 프로두송이스 이 에벤투스"예요. 수취 계좌는 상파울루의 한 은행에 있고 법적 대표는 로드리구 살가두예요. 팀장님 이메일로 이미 그의 정보를 보냈어요.
 
 120. KAIO: Chefe, e a Dona Fátima? Ela contou o dinheiro sem hesitar, mas pareceu nervosa quando eu perguntei da cinta. Eu acho que ela sabe mais do que diz.
-     카이우: 상관님, 파치마 부인은요? 망설임 없이 돈을 셌지만 제가 띠지를 물었을 때 긴장해 보였어요. 말하는 것보다 더 많이 아는 것 같아요.
+     카이우: 팀장님, 파치마 부인은요? 망설임 없이 돈을 셌지만 제가 띠지를 물었을 때 긴장해 보였어요. 말하는 것보다 더 많이 아는 것 같아요.
 
 121. HELENA: Pode ser, mas a gente não pressiona ninguém sem prova. Um funcionário assustado é alguém que a gente pode proteger, se for o caso. Guarda essa impressão no relatório.
      엘레나: 그럴 수 있지만 증거 없이 누구도 압박하지 않아요. 겁먹은 직원은 필요하면 우리가 보호할 수 있는 사람이에요. 그 인상을 보고서에 적어 두세요.
@@ -419,7 +419,7 @@
      카이우: 알겠습니다. 완데를레이와의 목요일은요? 취소하나요? 제안서를 들고 다시 오겠다고 약속했고 그는 약속을 잊지 않는 사람이에요.
 
 126. HELENA: Não cancela, mas quem vai é a delegada Simone, com um agente à paisana, se passando por assistente do senhor Mendonça. Você precisa sair de cena antes de ele fazer perguntas demais sobre o seu passado.
-     엘레나: 취소하지 않지만 시모니 형사님이 사복 요원과 함께 멘돈사 씨의 비서 역할로 가요. 그가 당신의 과거에 대해 질문을 너무 많이 하기 전에 당신은 무대에서 빠져야 해요.
+     엘레나: 취소하지 않지만 시모니 경감님이 사복 요원과 함께 멘돈사 씨의 비서 역할로 가요. 그가 당신의 과거에 대해 질문을 너무 많이 하기 전에 당신은 무대에서 빠져야 해요.
 
 127. KAIO: Faz sentido. Eu me despeço do Capitão Beto agora, e vou pro aeroporto, rumo a São Paulo, com a mala vazia e a cabeça cheia. Ele me deu uma bota de presente, e eu quero devolver com um bilhete.
      카이우: 말이 되네요. 지금 베투 선장님께 작별 인사를 하고 가방은 비고 머릿속은 가득 찬 채로 상파울루행 공항으로 갈게요. 장화를 선물로 받았는데 쪽지를 써서 돌려드리고 싶어요.

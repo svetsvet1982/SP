@@ -28,43 +28,43 @@
 ### 장면 1 — 마나우스 아이도 공항 도착 홀, 이른 아침 (카이우와 비라가 돈과 화물을 따라가는 네 체크포인트를 맞춘다)
 
 001. KAIO: Bira, antes de a gente sair daqui, eu quero repassar o mapa de hoje. Lá fora a gente não vai atrás de gente, vai atrás de dinheiro e de peso, porque os dois mentem bem menos que as pessoas.
-     카이우: 비라, 여기서 나가기 전에 오늘의 지도를 다시 짚어 보고 싶어요. 밖에서 우린 사람을 쫓는 게 아니라 돈과 무게를 쫓을 거예요. 둘은 사람보다 훨씬 덜 거짓말하니까요.
+     카이우: 비라, 여기서 나가기 전에 오늘의 지도를 다시 짚어 보고 싶어. 밖에서 우린 사람을 쫓는 게 아니라 돈과 무게를 쫓을 거야. 둘은 사람보다 훨씬 덜 거짓말하니까.
 
 002. BIRA: Tá bom. A doutora Marlene quer saber por onde passa o dinheiro de uma carga que sai daqui pra Roterdã. Você é Caio Mendes, comprador de uma rede de supermercados, e eu sou o seu guia. A história de ontem continua, mas o trabalho de hoje é outro.
-     비라: 좋아요. 마를레니 검사님은 여기서 로테르담으로 나가는 화물의 돈이 어디를 지나는지 알고 싶어 해요. 당신은 슈퍼마켓 체인 구매 담당 카이우 멘데스고 저는 가이드죠. 어제의 설정은 그대로고 오늘 일은 다르네요.
+     비라: 좋아요. 마를레니 검사님은 여기서 로테르담으로 나가는 화물의 돈이 어디를 지나는지 알고 싶어 해요. 형은 슈퍼마켓 체인 구매 담당 카이우 멘데스고 저는 가이드죠. 어제의 설정은 그대로고 오늘 일은 다르네요.
 
 003. KAIO: Isso. Chama-se rastreamento por pontos de controle, os checkpoints: quatro lugares por onde toda carga e todo pagamento têm que passar. O primeiro é o galpão, onde a gente vê o que entra, quanto pesa e como é guardado.
-     카이우: 맞아요. 체크포인트 추적이라고 해요. 모든 화물과 지불이 반드시 지나야 하는 네 곳이죠. 첫째는 창고예요. 뭐가 들어오고 무게가 얼마고 어떻게 보관되는지 봐요.
+     카이우: 맞아. 체크포인트 추적이라고 해. 모든 화물과 지불이 반드시 지나야 하는 네 곳이야. 첫째는 창고야. 뭐가 들어오고 무게가 얼마고 어떻게 보관되는지 보는 거지.
 
 004. BIRA: O segundo é a agência de despacho, que registra o embarque e recebe a ordem de pagamento. O terceiro é a pesagem oficial do porto, e o quarto é o banco de onde o dinheiro sai. Quatro pontos, quatro papéis.
      비라: 둘째는 선적 대행사로, 선적을 기록하고 지급 지시를 받아요. 셋째는 항구의 공식 계량이고, 넷째는 돈이 나오는 은행이에요. 네 지점, 네 서류죠.
 
 005. KAIO: Exato. Em cada ponto a gente anota só números: data, valor, peso, nome de quem paga. Depois compara um ponto com o outro. Quem mente costuma contar uma versão diferente em cada porta.
-     카이우: 정확해요. 각 지점에서는 숫자만 적어요. 날짜, 금액, 무게, 지불자 이름이요. 그리고 지점끼리 비교하죠. 거짓말하는 사람은 문마다 다른 버전을 말하곤 해요.
+     카이우: 정확해. 각 지점에서는 숫자만 적어. 날짜, 금액, 무게, 지불자 이름. 그리고 지점끼리 비교하지. 거짓말하는 사람은 문마다 다른 버전을 말하곤 해.
 
 006. BIRA: Minha avó diria que quem conta o peixe e o dinheiro com a mesma régua nunca se engana. Só que ela falaria isso olhando pro rio, não pra um aeroporto.
      비라: 할머니라면 물고기와 돈을 같은 자로 재는 사람은 절대 속지 않는다고 하실 거예요. 공항이 아니라 강을 보면서요.
 
 007. KAIO: Ela é sábia. Segunda regra: ninguém pergunta "isso é lavagem de dinheiro?". A gente pergunta "quanto, quando, quem pagou e quem recebeu". Pergunta chata ninguém estranha, e pergunta chata rende resposta.
-     카이우: 현명하세요. 둘째 규칙은 아무도 "이거 돈세탁이에요?"라고 묻지 않는 거예요. "얼마, 언제, 누가 냈고 누가 받았나"를 묻죠. 지루한 질문은 아무도 이상해하지 않고, 지루한 질문이 대답을 끌어내요.
+     카이우: 현명하셔. 둘째 규칙은 아무도 "이거 돈세탁이에요?"라고 묻지 않는 거야. "얼마, 언제, 누가 냈고 누가 받았나"를 묻는 거지. 지루한 질문은 아무도 이상해하지 않고, 지루한 질문이 대답을 끌어내.
 
 008. BIRA: E se um número não bater, a gente reclama na hora? Eu não quero ficar parado, com cara de quem encontrou ouro e esqueceu de avisar.
      비라: 숫자가 안 맞으면 그 자리에서 따지나요? 금을 찾고도 알리는 걸 깜빡한 표정으로 서 있고 싶진 않아요.
 
 009. KAIO: Não. Quando um número não bate, a gente fica quieto e anota. Diferença é pista, e quem avisa que viu a diferença vira alvo. A reclamação vem depois, pela doutora, com papel e juiz.
-     카이우: 아니요. 숫자가 안 맞으면 조용히 적어 둬요. 차이는 단서고, 차이를 봤다고 알리는 사람은 표적이 돼요. 항의는 나중에 검사님이 서류와 판사를 통해 하죠.
+     카이우: 아니. 숫자가 안 맞으면 조용히 적어 둬. 차이는 단서고, 차이를 봤다고 알리는 사람은 표적이 돼. 항의는 나중에 검사님이 서류와 판사를 통해 하지.
 
 010. BIRA: E o que eu faço com um número que eu não entendo, tipo código de banco, que parece sopa de letrinhas?
      비라: 이해 못 하는 숫자, 예를 들어 글자 수프처럼 보이는 은행 코드는 어떻게 하죠?
 
 011. KAIO: Anota exatamente como está escrito, com os zeros e as letras. Quem copia um código errado acabou de apagar a pista. O Tadeu decifra depois, e a gente cruza com o resto.
-     카이우: 쓰인 그대로 0과 글자까지 정확히 적어요. 코드를 틀리게 베끼면 단서를 지워 버린 거예요. 타데우가 나중에 풀고 나머지와 대조해요.
+     카이우: 쓰인 그대로 0과 글자까지 정확히 적어. 코드를 틀리게 베끼면 단서를 지워 버린 거야. 타데우가 나중에 풀고 나머지와 대조해.
 
 012. BIRA: Entendi: pouca pergunta, muito número e nenhuma opinião no papel. Se eu ficar nervoso, eu respiro e olho a data.
      비라: 알겠어요. 질문은 적게, 숫자는 많이, 종이에는 의견 없이요. 긴장하면 숨을 쉬고 날짜를 보고요.
 
 013. KAIO: Exatamente. E se der branco, a resposta universal é: "Isso eu prefiro confirmar com o escritório." Ninguém desconfia de quem quer confirmar antes de fechar negócio.
-     카이우: 맞아요. 그리고 머리가 하얘지면 만능 답변은 "그건 사무실에 확인해 보겠습니다"예요. 계약 전에 확인하겠다는 사람을 의심하는 사람은 없어요.
+     카이우: 맞아. 그리고 머리가 하얘지면 만능 답변은 "그건 사무실에 확인해 보겠습니다"야. 계약 전에 확인하겠다는 사람을 의심하는 사람은 없어.
 
 ### 장면 2 — 호텔 앞 택시 승차장, 이른 아침 (네이지 부인의 안부 전화)
 
@@ -72,10 +72,10 @@
      네이지: 아들, 밥 먹었니? 마나우스는 엄청 덥다고 신문에서 봤는데, 너는 일하면 밥 먹는 걸 자꾸 잊잖아.
 
 015. KAIO: Comi, mãe, comi sim. Tomei café com tapioca e um suco de cupuaçu que eu juro que tava mais gostoso que o de qualquer padaria da Tijuca.
-     카이우: 먹었어요, 엄마, 먹었다니까요. 타피오카랑 쿠푸아수 주스를 마셨는데, 투카의 어느 빵집 것보다 맛있다고 맹세해요.
+     카이우: 먹었어요, 엄마, 먹었다니까요. 타피오카랑 쿠푸아수 주스를 마셨는데, 치주카의 어느 빵집 것보다 맛있다고 맹세해요.
 
 016. NEIDE: Que absurdo você falar isso da Tijuca! Eu vou contar pra dona Zélia que meu filho agora é traidor de padaria.
-     네이지: 투카를 두고 그런 말을 하다니! 제리아 아주머니한테 우리 아들이 이제 빵집 배신자가 됐다고 일러야겠다.
+     네이지: 치주카를 두고 그런 말을 하다니! 젤리아 아주머니한테 우리 아들이 이제 빵집 배신자가 됐다고 일러야겠다.
 
 017. KAIO: Pode contar, mas diz também que o Azulão ganhou no domingo e eu não perdi nenhum lance, mesmo com o sinal de internet daqui.
      카이우: 말씀하세요, 근데 일요일에 아줄랑이 이겼고, 여기 인터넷 신호로도 한 장면도 안 놓쳤다고 같이 전해 주세요.
@@ -93,10 +93,10 @@
      카이우: 그럼 양쪽에서 응원군을 받은 셈이네요. 엄마, 이제 끊어야 해요, 차가 왔어요. 이따 밤에 전화할게요.
 
 022. NEIDE: Liga mesmo. E não aceita comida de rua sem olhar a cara de quem faz, que o seu pai dizia que cozinheiro bom tem avental limpo.
-     네이지: 꼭 전화해. 그리고 만드는 사람 얼굴을 안 보고는 길거리 음식 받아먹지 마라. 네 아버지가 맛있게 하는 요리사는 앞치마가 깨끗하다고 하셨거든.
+     네이지: 꼭 전화해. 그리고 만드는 사람 얼굴을 안 보고는 길거리 음식 받아먹지 마라. 네 아버지가 훌륭한 요리사는 앞치마가 깨끗하다고 하셨거든.
 
 023. KAIO: Pode deixar, mãe. Um beijo, e manda um abraço pra irmã Conceição e pra dona Zélia, mesmo que ela vá me chamar de traidor.
-     카이우: 걱정 마세요, 엄마. 뽀뽀 보내요, 그리고 콘세이상 자매님과 제리아 아주머니께 안부 전해 주세요, 저를 배신자라고 부르시겠지만요.
+     카이우: 걱정 마세요, 엄마. 뽀뽀 보내요, 그리고 콘세이상 자매님과 젤리아 아주머니께 안부 전해 주세요, 저를 배신자라고 부르시겠지만요.
 
 024. NEIDE: E a Luíza, tá bem? Ela me mandou uma mensagem dizendo que você só mandou "tudo certo" de manhã. Marido que só escreve "tudo certo" tá escondendo alguma coisa, meu filho.
      네이지: 루이자는 잘 있니? 네가 아침에 "다 잘돼 가"라고만 보냈다고 나한테 메시지를 보냈더구나. "다 잘돼 가"라고만 쓰는 남편은 뭔가 숨기는 거야, 아들.
@@ -143,8 +143,8 @@
 037. MARLENE: Só a perícia federal e dois agentes meus, sem aviso prévio ao terminal. Se vazar, eu sei que o vazamento saiu do meu lado, e esse é um risco que eu mesma controlo.
      마를레니: 연방 감정팀과 제 요원 두 명뿐이고, 터미널엔 사전 통지가 없습니다. 새어 나가면 제 쪽에서 샌 거라는 걸 아니까, 그건 제가 직접 통제하는 위험이에요.
 
-038. MARLENE: É o que eu preciso ouvir. Boa sorte, e lembrem que o rio aqui é grande, mas a memória de quem trabalha no porto é maior ainda.
-     마를레니: 제가 듣고 싶은 말이네요. 행운을 빕니다. 그리고 여기 강은 크지만 부두에서 일하는 사람들의 기억력은 더 크다는 걸 명심하세요.
+038. MARLENE: Então estamos combinados. Boa sorte, e lembrem que o rio aqui é grande, mas a memória de quem trabalha no porto é maior ainda.
+     마를레니: 그럼 합의된 겁니다. 행운을 빕니다. 그리고 여기 강은 크지만 부두에서 일하는 사람들의 기억력은 더 크다는 걸 명심하세요.
 
 
 ### 장면 4 — 리우 네그루 강변 부두, 늦은 오전 (창고 관리인과의 첫 접촉)
@@ -204,7 +204,7 @@
      비라: 잠부예요, 형. 입을 떨리게 하는 건데, 처음 먹는 카리오카는 다 똑같이 놀란 표정을 지어요. 에구아, 지금 형 얼굴을 봤어야 해요!
 
 056. KAIO: Égua? Eu vou levar essa palavra pro Rio e todo mundo vai achar que eu fui picado por algum bicho. Mas, pô, é bom demais, e olha que eu sou fiel ao açaí da Tijuca.
-     카이우: 에구아? 이 단어를 리우로 가져가면 다들 내가 무슨 벌레에 물렸다고 생각하겠다. 그래도 진짜 맛있다, 나는 투카 아사이에 충성하는 사람인데도.
+     카이우: 에구아? 이 단어를 리우로 가져가면 다들 내가 무슨 벌레에 물렸다고 생각하겠다. 그래도 진짜 맛있다, 나는 치주카 아사이에 충성하는 사람인데도.
 
 057. BIRA: Açaí aqui a gente come com peixe e farinha, não com granola nem banana. Se você pedir com leite condensado, o dono do restaurante chama a polícia.
      비라: 여기선 아사이를 생선과 파리냐에 곁들여 먹지, 그라놀라나 바나나랑은 안 먹어요. 연유를 넣어 달라고 하면 식당 주인이 경찰을 부를걸요.
@@ -362,7 +362,7 @@
      비라: 그럼 제가 시작할게요. 마나우스 나시오나우는 일요일에 이길 수 있었어요, 골키퍼가 후반에 졸지만 않았다면요, 형!
 
 106. KAIO: Cê tá doido? O Azulão da Tijuca teria feito três nesse goleiro, tá ligado? Pô, o cara dormiu, mas a defesa inteira tava de pijama!
-     카이우: 너 미쳤어? 투카의 아줄랑이었으면 그 골키퍼한테 세 골은 넣었을걸, 알지? 야, 그 사람만 졸았나, 수비진 전체가 잠옷 차림이었는데!
+     카이우: 너 미쳤어? 치주카의 아줄랑이었으면 그 골키퍼한테 세 골은 넣었을걸, 알지? 야, 그 사람만 졸았나, 수비진 전체가 잠옷 차림이었는데!
 
 107. BIRA: Ele entrou, Kaio. Boné cinza, mesa do canto, pediu água e não tirou o olho da gente. Isso já não é impressão minha.
      비라: 그가 들어왔어요, 카이우. 회색 모자, 구석 테이블, 물을 시키고 우리한테서 눈을 안 떼요. 이건 제 착각이 아니에요.

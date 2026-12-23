@@ -80,16 +80,16 @@
      카이우: 가판대야. 판매원이 나를 쳐다보는데, 아무도 이렇게 진지하게 서서 신문을 읽는 걸 본 적이 없나 봐. 광장 지점까지 시간을 때울게. 아, 노란 모자 남자가 길 건너편으로 지나갔어.
 
 017. TADEU: Oxente, o mesmo boné? Pode ser coincidência, essa cidade tem mais boné amarelo do que formiga. Mas continue. Ele atravessou a rua ou só passou reto?
-     타데우: 어머, 같은 모자? 우연일 수 있어, 이 도시엔 개미보다 노란 모자가 많아. 어쨌든 계속해. 길을 건넜어, 아니면 그냥 지나갔어?
+     타데우: 어이구, 같은 모자? 우연일 수 있어, 이 도시엔 개미보다 노란 모자가 많아. 어쨌든 계속해. 길을 건넜어, 아니면 그냥 지나갔어?
 
 018. KAIO: Passou reto, olhando para o celular. Não olhou para mim, nem para a banca. Eu não vou tirar conclusão. Agora vou andar até a praça da igreja, e por uma rua que não é a mais direta.
-     카이우: 그냥 지나갔고 휴대폰을 보고 있었어. 나도 가판대도 안 봤어. 결론 내리진 않을래. 이제 성당 광장까지 가는데, 가장 빠른 길 말고 다른 길로 갈게.
+     카이우: 그냥 지나갔고 휴대폰을 보고 있었어. 나도 가판대도 쳐다보지 않았어. 결론 내리진 않을래. 이제 성당 광장까지 가는데, 가장 빠른 길 말고 다른 길로 갈게.
 
 019. TADEU: Boa. Uma coisa, quando você chegar à praça, sente em um banco e fique de costas para a igreja, que assim você vê quem entra pelo lado da rua. E finge que está falando ao telefone.
      타데우: 좋아. 광장에 도착하면 벤치에 성당을 등지고 앉아, 그러면 거리 쪽으로 누가 들어오는지 볼 수 있어. 그리고 통화하는 척해.
 
 020. KAIO: Sentado. A igreja é linda, caraca, parece até a igreja do meu bairro no Rio, só que com mais azulejo. Estou olhando de canto para a esquerda, e tem uma mulher com criança, dois idosos jogando dominó e um rapaz de camisa de time.
-     카이우: 앉았어. 성당이 아름답네, 카라카, 리우 우리 동네 성당 같은데 타일이 더 많아. 왼쪽을 곁눈질로 보는데 아이를 데린 여자, 도미노 하는 노인 둘, 팀 유니폼 입은 청년이 있어.
+     카이우: 앉았어. 성당이 아름답네, 카라카, 리우 우리 동네 성당 같은데 타일이 더 많아. 왼쪽을 곁눈질로 보는데 아이를 데리고 있는 여자, 도미노 하는 노인 둘, 팀 유니폼 입은 청년이 있어.
 
 021. TADEU: Estou vendo você daqui, de camisa azul clara. Tem um rapaz de camisa de time sim, mas ele está comendo tapioca há dez minutos, e não acho que seja policial, a menos que seja policial da tapioca.
      타데우: 여기서 연한 파란 셔츠 입은 네가 보여. 팀 유니폼 입은 청년 있어, 근데 십 분째 타피오카를 먹고 있어서 경찰 같진 않아, 타피오카 경찰이라면 모를까.
@@ -107,7 +107,7 @@
      타데우: 넌 재능이 있어, 친구. 노란 모자 남자가 거리 끝에서 오는 게 보여. 봉투를 들고 너와 같은 방향으로 가고 있어. 그런데 모퉁이에서 멈추지 않고 끝까지 곧장 갔어. 침착하네.
 
 026. KAIO: Então talvez ele seja só um vizinho com pressa. Mas eu anoto, é a segunda vez. Vou para o mercado, e lá a gente vê se ele aparece de novo.
-     카이우: 그럼 그냥 바쁜 이웃일지도 몰라. 하지만 적어 둬, 두 번째야. 시장으로 갈 거고 거기서 또 나타나는지 보자.
+     카이우: 그럼 그냥 바쁜 이웃일지도 몰라. 하지만 적어 둘게, 두 번째야. 시장으로 갈 거고 거기서 또 나타나는지 보자.
 
 027. TADEU: Fechado. Mas, Caio, não confunda atenção com paranoia. Se você olhar para todo mundo como suspeito, você vai se cansar e vai deixar passar o suspeito de verdade. Respira.
      타데우: 알겠어. 그런데 카이우, 주의와 피해망상을 혼동하지 마. 모든 사람을 의심하면 지쳐서 진짜 의심스러운 사람을 놓쳐. 숨 쉬어.
@@ -130,7 +130,7 @@
      카이우: 도전을 받아들일게요, 아주머니. 다만 제 카리오카 위장은 고추를 범죄로 여겨서 조금 겁나요. 그래도 벨렝 고추는 먹어 보고 싶어요, 궁금하거든요.
 
 033. NILDA: Vou fazer uma coisa. Eu te dou uma pimentinha, que é de cheiro, não é de fogo. É boa para quem está começando. E diz uma coisa, o que você faz da vida, que você tem cara de gente de escritório?
-     니우다: 이렇게 할게요. 작은 고추를 하나 줄게요, 불맛 말고 향 고추예요. 시작하는 사람한테 좋아요. 그리고 말해 봐요, 무슨 일 하세요? 사무실 사람 같은 얼굴인데.
+     니우다: 이렇게 할게요. 작은 고추를 하나 줄게요, 맵지 않은 향 고추예요. 시작하는 사람한테 좋아요. 그리고 말해 봐요, 무슨 일 하세요? 사무실 사람 같은 얼굴인데.
 
 034. KAIO: Eu sou consultor de logística. Ajudo empresa a levar equipamento pesado para o interior, por rio e por estrada. Estou aqui para conhecer os barcos e os portos, porque o meu cliente quer abrir uma operação no Tapajós.
      카이우: 물류 컨설턴트예요. 회사들이 내륙으로 중장비를 강과 도로로 운반하도록 도와요. 고객이 타파조스에서 사업을 시작하려고 해서 배와 항구를 알아보러 왔어요.
@@ -148,7 +148,7 @@
      카이우: 좋은 속담이네요. 우리 엄마도 비슷한 게 있어요, "말 많은 사람은 말에게 아침 인사를 한다". 어디서 가져왔는지 모르지만 잘 맞아요. 대화 고마웠어요, 아주머니.
 
 039. NILDA: Agora me diga, rapaz, você é de igreja? Porque eu vejo que você tem cara de quem rezou hoje de manhã. Eu vou à missa das seis todo dia, e no mês de outubro, no Círio, eu carrego o terço desde cedo.
-     니우다: 그런데 젊은이, 교회에 다니나요? 오늘 아침에 기도한 얼굴 같아서요. 저는 매일 새벽 여섯 시 미사에 가고, 시월 시리우 축제 때는 아침부터 묵주를 들고 다녀요.
+     니우다: 그런데 젊은이, 성당에 다니나요? 오늘 아침에 기도한 얼굴 같아서요. 저는 매일 새벽 여섯 시 미사에 가고, 시월 시리우 축제 때는 아침부터 묵주를 들고 다녀요.
 
 040. KAIO: Minha mãe é bem de igreja, sim, e reza por mim todo dia. Eu só não vou tanto quanto ela gostaria, mas eu respeito muito. O Círio de vocês é famoso, e eu sempre quis ver aquela multidão com respeito e emoção.
      카이우: 우리 엄마는 신앙이 깊고 매일 저를 위해 기도하세요. 저는 엄마가 바라는 만큼은 못 가지만 매우 존중해요. 여러분의 시리우는 유명하고, 존경과 감동 속의 그 인파를 늘 보고 싶었어요.
@@ -157,7 +157,7 @@
      니우다: 그럼 시월에 다시 와요, 사촌 집 창가 자리를 드릴게요. 주스 받아요, 서비스예요. 하지만 이야기 값으로 3헤알은 낸 거예요, 알았죠?
 
 042. KAIO: Combinado, dona Nilda. Eu volto, e trago a minha mãe, se ela aceitar viajar de avião. O cupuaçu está pai d'égua, aliás, como se diz aqui, certo?
-     카이우: 그러죠, 닐다 아주머니. 다시 오고, 비행기 타는 걸 받아들이시면 엄마도 모시고 올게요. 그런데 쿠푸아수 정말 끝내주네요, 여기선 이렇게 말하는 거 맞죠?
+     카이우: 그러죠, 니우다 아주머니. 다시 오고, 비행기 타는 걸 받아들이시면 엄마도 모시고 올게요. 그런데 쿠푸아수 정말 끝내주네요, 여기선 이렇게 말하는 거 맞죠?
 
 043. NILDA: Égua, você aprende rápido! Pai d'égua mesmo. Vai com Deus, moço, e toma cuidado com o sol, que ele aqui não é de brincadeira.
      니우다: 어머, 빨리 배우네! 정말 '파이 데구아'예요. 몸조심해요, 젊은이, 여기 햇볕은 장난이 아니에요.
@@ -212,7 +212,7 @@
      베투: 하하하, 처음엔 다들 인상을 쓰지만 나중엔 한 그릇 더 시켜. 한번은 장관을 이 노점에서 봤는데, 입이 얼얼한 채로 "어머, 너무 좋다"며 더 달라고 하는데 말도 제대로 못 하더군.
 
 059. KAIO: Eu acredito. Já estou sentindo a língua formigando e acho que gostei. Capitão, o senhor torce para algum time? Eu sou do Tijuca Atlético, o Azulão, e levo a fama de torcedor sofredor.
-     카이우: 믿어요. 벌써 혀가 간질간질한데 마음에 드는 것 같아요. 선장님은 응원하는 팀이 있나요? 저는 치주카 아틀레치쿠, 아주랑 팬이고 고생하는 팬으로 유명해요.
+     카이우: 믿어요. 벌써 혀가 간질간질한데 마음에 드는 것 같아요. 선장님은 응원하는 팀이 있나요? 저는 치주카 아틀레치쿠, 아줄랑 팬이고 고생하는 팬으로 유명해요.
 
 060. BETO: Eu sou do Furacão do Guamá, aqui do bairro. Time pequeno, mas de coração enorme. Ganha pouco, perde muito, e, quando empata, a gente faz festa na rua. Você tem que sofrer com orgulho, rapaz.
      베투: 난 이 동네의 푸라캉 두 과마 팬이야. 작은 팀이지만 마음은 커. 이기는 건 드물고 지는 건 많고, 비기면 길에서 잔치를 벌이지. 자부심을 갖고 고생해야 해, 젊은이.
@@ -282,8 +282,8 @@
 081. KAIO: Ótimo. Mais uma coisa, delegada. O Capitão me convidou para o barco amanhã às cinco e meia. Eu devo ir sozinho ou levar o Tadeu, que está aqui comigo na cidade, como apoio?
      카이우: 좋아요. 하나 더요, 경감님. 선장님이 내일 5시 반에 배에 초대했어요. 혼자 가야 하나요, 아니면 이곳에 같이 있는 타데우를 지원으로 데려갈까요?
 
-082. SIMONE: Vá sozinho, mas o Tadeu fica no cais com um binóculo e um boné de pescador, que é um bom disfarce, de olho aberto. Se o barco demorar mais de oito horas, ele me liga. E, Caio, não tome nenhum risco.
-     시모니: 혼자 가되, 타데우는 쌍안경과 낚시 모자를 쓰고 부두에서 정신 바짝 차리고 있게 해요, 좋은 위장이에요. 배가 여덟 시간 넘게 안 오면 저한테 전화하게 하고요. 그리고 카이우, 위험은 감수하지 마요.
+082. SIMONE: Vá sozinho, mas o Tadeu fica no cais com um binóculo e um boné de pescador, que é um bom disfarce, de olho aberto. Se o barco demorar mais de oito horas, ele me liga. E, Caio, não corra nenhum risco.
+     시모니: 혼자 가되, 타데우는 쌍안경과 낚시 모자를 쓰고 부두에서 정신 바짝 차리고 있게 해요, 좋은 위장이에요. 배가 여덟 시간 넘게 안 오면 저한테 전화하게 하고요. 그리고 카이우, 위험을 무릅쓰지 마요.
 
 083. KAIO: Entendido, delegada. Eu sou um homem tranquilo, e a minha mulher me ensinou que o melhor negócio é o que termina com todo mundo jantando em casa.
      카이우: 알겠습니다, 경감님. 저는 차분한 사람이고, 아내가 가르쳐 줬어요, 최고의 거래는 모두가 집에서 저녁을 먹는 걸로 끝나는 거래라고요.
@@ -297,16 +297,16 @@
      카이우: 그럼 북부 요리의 세계에 온 걸 환영해, 여기선 시간도 양념이야. 나는 숯불 생선에 파리냐를 먹을래, 카리오카라 단순한 게 좋아. 그리고 아주 차가운 과라나도 주세요.
 
 086. TADEU: Pede um guaraná para mim também, mas sem açúcar, que eu estou numa dieta que dura até amanhã de manhã. Olha, você viu a televisão ali no canto? Passando o jornal, e aquele deputado de novo prometendo uma ponte.
-     타데우: 나도 과라나 줘요, 설탕 없이, 내일 아침까지만 하는 다이어트 중이거든. 저기 구석 텔레비전 봤어? 뉴스에 그 의원이 또 다리를 놓겠다고 약속해.
+     타데우: 나도 과라나 시켜 줘, 설탕 없는 걸로, 내일 아침까지만 하는 다이어트 중이거든. 저기 구석 텔레비전 봤어? 뉴스에 그 의원이 또 다리를 놓겠다고 약속해.
 
 087. KAIO: Uma ponte? Em ano de eleição, o político promete ponte até onde não tem rio. Meu pai dizia que, no Brasil, a ponte mais usada é a que o político promete e nunca constrói, porque o povo atravessa de esperança.
      카이우: 다리요? 선거철에는 정치인이 강이 없는 곳에도 다리를 약속하지. 우리 아빠는 브라질에서 가장 많이 건너는 다리는 정치인이 약속만 하고 짓지 않는 다리라고 하셨어, 사람들이 희망으로 건너니까.
 
 088. TADEU: Que frase, meu irmão! Lá em Pernambuco, a gente fala que o político só aparece em dois momentos, quando quer o voto e quando quer a foto. No resto do ano, ele está de licença para estudar o próprio problema.
-     타데우: 명언이다, 형! 페르남부쿠에선 정치인이 두 번만 나타난다고 해, 표가 필요할 때와 사진이 필요할 때. 나머지 해엔 자기 문제를 연구하러 휴가를 가.
+     타데우: 명언이다, 형! 페르남부쿠에선 정치인이 두 번만 나타난다고 해, 표가 필요할 때와 사진이 필요할 때. 나머지 기간엔 자기 문제를 연구하러 휴가를 가.
 
 089. KAIO: Rio e Pernambuco concordam em alguma coisa, é uma data histórica. Mas falando sério, Tadeu, eu respeito muito quem faz política direito. A minha professora de história, na escola, dizia que política é a arte de dividir o bolo, e o problema é quem corta o bolo.
-     카이우: 리우와 페르남부쿠가 뭔가 일치하다니 역사적인 날이야. 그래도 진지하게, 타데우, 정치를 제대로 하는 사람은 존경해. 학교 역사 선생님이 정치는 케이크를 나누는 기술이라고 하셨는데 문제는 케이크를 자르는 사람이야.
+     카이우: 리우와 페르남부쿠가 뭔가에 의견이 일치하다니 역사적인 날이야. 그래도 진지하게, 타데우, 정치를 제대로 하는 사람은 존경해. 학교 역사 선생님이 정치는 케이크를 나누는 기술이라고 하셨는데 문제는 케이크를 자르는 사람이야.
 
 090. TADEU: E o problema é que o cortador sempre quer a fatia do meio, que tem mais recheio. Mudando de assunto, Kaio, eu preciso confessar uma coisa. Eu fiquei nervoso hoje, na hora em que você disse "tá fresquinho". Eu quase deixei o café cair.
      타데우: 그리고 문제는 자르는 사람이 속이 가장 많은 가운데 조각을 원한다는 거지. 화제를 바꿔서, 카이우, 고백할 게 있어. 오늘 네가 "선선하다"고 했을 때 긴장했어. 커피를 떨어뜨릴 뻔했어.
@@ -339,10 +339,10 @@
      카이우: 이 밀리미터가 팀장님이 공개적으로 보이는 최대 감정이야. 집에서는 웃으실 것 같지만 본 적이 없으니 이론일 뿐이지.
 
 100. TADEU: Teoria que eu aprovo. Brinda comigo, com guaraná, para a gente não ficar com a cara de quem passou o dia inteiro dando voltas. Ao Pará, à lenda do Caio Medeiros e ao Azulão, que Deus ajude.
-     타데우: 이론에 찬성. 과라나로 건배하자, 하루 종일 돌아다닌 얼굴이 되지 않게. 파라와 카이우 메데이루스의 신분과 아주랑을 위해, 하느님이 도우시길.
+     타데우: 이론에 찬성. 과라나로 건배하자, 하루 종일 돌아다닌 얼굴이 되지 않게. 파라와 카이우 메데이루스의 신분과 아줄랑을 위해, 하느님이 도우시길.
 
 101. KAIO: Ao Pará, ao Caio e ao Azulão. Que o rio nos conte alguma coisa amanhã, e que o Capitão Beto não esqueça o protetor solar, porque eu vou precisar de dois litros.
-     카이우: 파라와 카이우, 그리고 아주랑을 위해. 내일 강이 우리에게 무언가 알려 주길, 그리고 베투 선장이 선크림을 잊지 않길, 나는 이 리터는 필요하니까.
+     카이우: 파라와 카이우, 그리고 아줄랑을 위해. 내일 강이 우리에게 무언가 알려 주길, 그리고 베투 선장이 선크림을 잊지 않길, 나는 이 리터는 필요하니까.
 
 ### 장면 8 — 호텔 방, 밤 (시모니의 사진 확인과 내일 계획)
 
@@ -405,7 +405,7 @@
      루이자: 안녕, 여보! 드디어 전화했네. 고래 다큐를 보며 누워서 호텔 에어컨이 시끄럽지 않을까 생각했어. 말해 봐, 오늘 어땠어?
 
 120. KAIO: Foi um dia bom, de muita caminhada e muito suco de cupuaçu. Eu conheci uma dona que vende suco no mercado e a gente conversou de religião, de rio, de ditado. Ela me convidou para o Círio, em outubro.
-     카이우: 좋은 하루였어, 많이 걷고 쿠푸아수 주스를 많이 마셨지. 시장에서 주스 파는 아주머니를 만나 종교, 강, 속담 이야기를 했어. 십 월 시리우에 초대받았어.
+     카이우: 좋은 하루였어, 많이 걷고 쿠푸아수 주스를 많이 마셨지. 시장에서 주스 파는 아주머니를 만나 종교, 강, 속담 이야기를 했어. 시월 시리우에 초대받았어.
 
 121. LUÍZA: Que lindo, o Círio! Eu ensino sobre ele nas aulas de história cultural, é uma festa enorme, com muita fé e muita família. Se você for, eu vou junto, e a gente leva a sua mãe.
      루이자: 멋지다, 시리우! 내 문화사 수업에서 가르쳐, 믿음과 가족이 가득한 거대한 축제야. 가게 되면 나도 같이 가고, 당신 어머니도 모셔 가자.

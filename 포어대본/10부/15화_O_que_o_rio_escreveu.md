@@ -4,7 +4,7 @@
 > - 무대: 브라질리아 공항과 ABIN 안전가옥 증거실, 안전가옥 정원, 국방부 국방회의장 및 복도 · 시점/날짜: 14화 직후, 국방회의 전날 오후부터 회의 당일 오후까지
 > - 등장인물: KAIO, HELENA, TADEU, BIRA, DONA IRACEMA, GENERAL RUBENS ARAGÃO, DONA NEIDE(전화), DR. HUMBERTO LACERDA(안보 자문관), MINISTRA TEREZINHA SOBRAL(국방부 장관, 회의 주재), DRA. SOLANGE VIEIRA(문서·필적 감정관), DONA TUÍRA(단역), TENENTE-CORONEL SIQUEIRA
 > - 난이도: B1~B2 · 첩보 기술: 증거 진위 판별과 보관 인계(cadeia de custódia) — 봉인, 인계 서명, 사진 기록, 독립된 사본의 교차 대조, 공개 가능한 외부 사실(달의 위상)과의 대조 · 일상 대화 장면: 장면 3(카이우와 어머니 전화, 정치 수다·종교·음식·축구)
-> - 말투·방언 포인트: 카이우 리우식, 엘레나 미나스식(uai, trem, nó), 타데우 페르남부쿠식(oxente, visse?), 아라가웅 장군은 격식체·위압적, 이라세마 어른은 비유가 많은 간결한 말투(비라가 통역, 허구 언어 표기는 [na língua de Tapiraí]). 회의장 장면은 공식 어휘.
+> - 말투·방언 포인트: 카이우 리우식, 엘레나 미나스식(uai, trem, nó), 타데우 페르남부쿠식(oxente, visse?), 아라가웅 장군은 격식체·위압적, 이라세마 어르신은 비유가 많은 간결한 말투(비라가 통역, 허구 언어 표기는 [na língua de Tapiraí]). 회의장 장면은 공식 어휘.
 
 ## 핵심 표현
 - **cadeia de custódia** — 증거 보관·인계 기록(누가 언제 어떻게 보관했는지의 연속된 기록)
@@ -22,12 +22,12 @@
 
 ## 대본
 
-### 장면 1 — 브라질리아 공항 도착장, 오후 2시 (이라세마 어른의 첫 도시, 인계 기록 시작)
+### 장면 1 — 브라질리아 공항 도착장, 오후 2시 (이라세마 어르신의 첫 도시, 인계 기록 시작)
 001. BIRA: Seu Kaio, a minha avó está olhando pro teto do aeroporto faz cinco minutos. Ela perguntou se aquele céu de metal é feito pra guardar a chuva ou pra esconder o sol, e eu não soube responder com honestidade.
      비라: 카이우 씨, 할머니가 공항 천장을 5분째 쳐다보세요. 저 금속 하늘이 비를 가두려는 건지 해를 숨기려는 건지 물으셨는데, 솔직하게 대답을 못 했어요.
 
 002. KAIO: Diga a ela que é um pouco das duas coisas, e que as pessoas aqui ainda não decidiram qual. Dona Iracema, bem-vinda a Brasília. Se a cidade parecer barulhenta demais, a gente para num lugar tranquilo, e eu pago o café.
-     카이우: 반쯤은 둘 다고 여기 사람들도 아직 어느 쪽인지 정하지 못했다고 전해 주세요. 이라세마 어른, 브라질리아에 오신 걸 환영합니다. 도시가 너무 시끄러우면 조용한 곳에서 멈추고 커피는 제가 사겠습니다.
+     카이우: 둘 다 조금씩 그렇고, 여기 사람들도 아직 어느 쪽인지 정하지 못했다고 전해 주세요. 이라세마 어르신, 브라질리아에 오신 걸 환영합니다. 도시가 너무 시끄러우면 조용한 곳에서 멈추고 커피는 제가 사겠습니다.
 
 003. IRACEMA: [na língua de Tapiraí] Esta cidade é grande demais pra ter o rio dentro. Mas não tenha receio, rapaz, eu trouxe o meu rio comigo: ele está na bolsa, embrulhado em pano e em oração.
      이라세마: [타피라이의 말로] 이 도시는 강을 품기엔 너무 크구나. 하지만 걱정 마라, 젊은이. 내 강을 가져왔다. 가방 속에 천과 기도로 싸여 있지.
@@ -36,13 +36,13 @@
      비라: 책 얘기예요, 물론. 사본 네 부가 할머니 가방에 있고, 투이라 부인은 파랑 계절 사본을 아기처럼 안고 무릎에 올려 뒀어요. 아무도 내려놓으라고 말할 용기가 없어요.
 
 005. HELENA: Eu entendo, e é exatamente por isso que a gente precisa começar a cadeia de custódia aqui, no corredor do aeroporto. Dona Iracema, a minha equipe vai anotar quem segura cada cópia e a que hora, e a senhora assina onde achar certo.
-     엘레나: 이해해요, 그래서 바로 이 공항 복도에서 보관 인계 기록을 시작해야 해요. 이라세마 어른, 우리 팀이 각 사본을 누가 쥐고 있고 몇 시인지 적을 거고, 어른이 옳다고 보는 곳에 서명하세요.
+     엘레나: 이해해요, 그래서 바로 이 공항 복도에서 보관 인계 기록을 시작해야 해요. 이라세마 어르신, 우리 팀이 각 사본을 누가 쥐고 있고 몇 시인지 적을 거고, 어르신이 옳다고 보는 곳에 서명하세요.
 
 006. BIRA: Ela perguntou o que é "custódia", e eu falei que é um jeito de provar que ninguém mexeu na coisa no meio do caminho. Ela respondeu que isso a comunidade faz há vinte e cinco anos, só que sem papel de cartório.
      비라: "보관 인계"가 뭐냐고 물으셔서 중간에 아무도 손대지 않았다는 걸 증명하는 방법이라고 했어요. 공동체는 25년째 그걸 해 왔고 다만 공증 서류가 없었다고 하세요.
 
 007. TADEU: Isso é uma verdade tão grande que eu devia mandar bordar numa almofada. Dona Iracema, aqui está o lacre: cada cópia vai num envelope separado, com um número, e o seu dedo vai marcar a tinta do lacre, igual cartório, só que mais bonito.
-     타데우: 너무 큰 진실이라 방석에 수놓아야겠어요. 이라세마 어른, 여기 봉인 스티커가 있습니다. 사본마다 번호 붙은 봉투를 따로 쓰고, 어른의 손가락이 봉인 잉크에 찍힙니다. 공증처럼 하되 더 예쁘게요.
+     타데우: 너무 큰 진실이라 방석에 수놓아야겠어요. 이라세마 어르신, 여기 봉인 스티커가 있습니다. 사본마다 번호 붙은 봉투를 따로 쓰고, 어르신의 손가락이 봉인 잉크에 찍힙니다. 공증처럼 하되 더 예쁘게요.
 
 008. IRACEMA: [na língua de Tapiraí] O meu dedo vale mais que qualquer carimbo. Mas se o carimbo ajuda os homens de gravata a acreditar, eu empresto. Pode marcar. Só que o livro não sai das minhas mãos até a hora de abrir.
      이라세마: [타피라이의 말로] 내 손가락은 어떤 도장보다 값지다. 하지만 도장이 넥타이 맨 이들이 믿게 돕는다면 빌려 주마. 찍어라. 다만 책은 열 때까지 내 손을 떠나지 않는다.
@@ -64,7 +64,7 @@
      솔랑지: 안녕하세요. 솔랑지 비에이라 박사이고 솔직히 말하겠습니다. 저는 여러분이 원하는 걸 확인하러 온 게 아닙니다. 증거를 무너뜨리려 해 보고, 끝까지 서 있는 것에만 서명하겠습니다.
 
 014. KAIO: É exatamente isso que a gente precisa, doutora. A senhora tem toda a liberdade de duvidar, e a dona Iracema aceitou que a senhora examine as quatro cópias, desde que o Bira esteja ao lado durante todo o trabalho.
-     카이우: 바로 그게 필요합니다, 박사님. 마음껏 의심하셔도 되고, 이라세마 어른은 작업 내내 비라가 곁에 있다는 조건으로 네 사본의 감정을 허락하셨습니다.
+     카이우: 바로 그게 필요합니다, 박사님. 마음껏 의심하셔도 되고, 이라세마 어르신은 작업 내내 비라가 곁에 있다는 조건으로 네 사본의 감정을 허락하셨습니다.
 
 015. SOLANGE: Combinado. Primeiro, as perguntas incômodas: quem escreveu cada página, em que ordem, e com que instrumento? Se a resposta for "muita gente, vários dias, e canetas diferentes", eu fico mais tranquila, porque falsário gosta de coerência demais.
      솔랑지: 좋습니다. 먼저 불편한 질문입니다. 쪽마다 누가, 어떤 순서로, 어떤 도구로 썼습니까? 답이 "많은 사람, 여러 날, 다른 펜"이라면 더 안심됩니다. 위조자는 일관성을 너무 좋아하니까요.
@@ -109,7 +109,7 @@
      카이우: 박사님, 이걸 분명한 문장으로 쓴 감정서에 서명해 주시겠습니까? 장군이 감정서와 박사님, 박사님이 대표하는 감정 기관을 공격할 것을 알면서요?
 
 029. SOLANGE: Eu assino. Trinta anos de carreira me ensinaram que laudo bonito é laudo que sobrevive a ataque, e esse aqui vai sobreviver. Só vou exigir uma coisa: o relatório vai incluir, na íntegra, as marcas da comunidade, com a autorização por escrito da dona Iracema.
-     솔랑지: 서명합니다. 30년 경력이 예쁜 감정서란 공격을 견디는 감정서라고 가르쳤고, 이건 견딜 겁니다. 한 가지만 요구합니다. 보고서에 공동체의 표시를 전부 포함하되, 이라세마 어른의 서면 허락을 받겠습니다.
+     솔랑지: 서명합니다. 30년 경력이 예쁜 감정서란 공격을 견디는 감정서라고 가르쳤고, 이건 견딜 겁니다. 한 가지만 요구합니다. 보고서에 공동체의 표시를 전부 포함하되, 이라세마 어르신의 서면 허락을 받겠습니다.
 
 030. BIRA: Ela diz que autoriza, e que o seu Mané vai ficar de queixo caído quando souber que o rabo torto do peixe dele vai entrar num papel do governo. Ele sempre disse que o desenho era feio, e agora virou prova de verdade.
      비라: 허락하신다고, 마네 씨는 자기 물고기의 비뚤어진 꼬리가 정부 서류에 들어간다는 걸 알면 입이 떡 벌어질 거라고 하세요. 늘 그림이 못났다고 했는데 이제 진짜 증거가 됐어요.
@@ -124,20 +124,20 @@
 033. KAIO: Comi, mãe, comi arroz com peixe, que um povo muito gentil me deu. Estou numa viagem longa de trabalho, e o povo daqui é tão generoso que eu vou voltar uns três quilos mais pesado.
      카이우: 먹었어요, 엄마. 아주 친절한 분들이 주신 생선과 밥을 먹었어요. 긴 출장 중인데 여기 사람들이 너무 너그러워서 3킬로는 더 쪄서 돌아갈 거예요.
 
-034. NEIDE: Ótimo, que Deus abençoe quem alimenta meu filho. Mas me diz uma coisa: eu vi na televisão, no jornal da noite, que amanhã vai ter uma reunião muito séria em Brasília, com a ministra, com general, tudo. Você está nessa reunião?
+034. NEIDE: Ótimo, que Deus abençoe quem alimenta meu filho. Mas me diz uma coisa: eu vi na televisão, no jornal da noite, que amanhã vai ter uma reunião muito séria em Brasília, com a ministra, com o general, tudo. Você está nessa reunião?
      네이지: 잘됐구나, 내 아들을 먹여 주는 사람에게 하느님이 복 주시길. 그런데 하나 말해 봐. 저녁 뉴스에서 봤는데 내일 브라질리아에서 장관, 장군 다 나오는 아주 중요한 회의가 있다더라. 너 그 회의에 있니?
 
 035. KAIO: Eu estou perto, mãe, numa salinha lá nos fundos, mexendo em papel. Eu sou aquele que leva a pasta e traz o café. A ministra nem sabe meu nome, e eu prefiro assim, pra poder tomar café sossegado.
      카이우: 가까이 있어요, 엄마, 뒤쪽 작은 방에서 서류나 만지고 있어요. 서류 가방 들고 커피 가져오는 사람이에요. 장관은 제 이름도 모르고, 저도 그게 좋아요, 커피를 마음 편히 마실 수 있으니까요.
 
-036. NEIDE: Sei. Você sempre foi bom em falar pouco. Teu pai era igual, só dizia o essencial e a gente que adivinhasse o resto. Mas escuta: a Cleusa sonhou ontem que você estava num rio grande, e que uma senhora de cabelo branco te dava uma pedra.
+036. NEIDE: Sei. Você sempre foi bom em falar pouco. Seu pai era igual, só dizia o essencial e a gente que adivinhasse o resto. Mas escuta: a Cleusa sonhou ontem que você estava num rio grande, e que uma senhora de cabelo branco te dava uma pedra.
      네이지: 그래. 너는 늘 말을 아끼는 데 소질이 있었지. 네 아버지도 그랬어, 핵심만 말하고 나머지는 알아서 짐작하라고. 근데 들어 봐. 클레우자가 어제 꿈을 꿨는데, 네가 큰 강에 있고 흰머리 할머니가 너한테 돌을 줬대.
 
 037. KAIO: Mãe, a Cleusa precisa parar de ver filme antes de dormir. Mas eu confesso que, se alguém me desse uma pedra, eu ia agradecer de joelhos, porque às vezes uma pedra é o que falta pra segurar uma ponte.
      카이우: 엄마, 클레우자한테 자기 전에 영화 좀 그만 보라고 하세요. 하지만 누가 저한테 돌을 준다면 무릎 꿇고 감사했을 거예요, 가끔은 돌 하나가 다리를 버티는 데 모자란 전부니까요.
 
-038. NEIDE: Meu filho está filosófico hoje. Eu digo que isso é falta de comida, porque homem bem alimentado não faz poesia. Bom, ele fica na mesa do almoço do domingo, e o Azulão ganha esse jogo, você vai ver. Eu rezo um terço por ele também.
-     네이지: 우리 아들이 오늘 철학적이네. 내가 말하는데 그건 영양 부족이야, 잘 먹은 남자는 시를 안 쓰거든. 그건 그렇고, 일요일 점심 식탁에서 아줄랑이 이번 경기 이길 거야, 두고 봐. 나는 아줄랑을 위해서도 묵주기도 한 단 해.
+038. NEIDE: Meu filho está filosófico hoje. Eu digo que isso é falta de comida, porque homem bem alimentado não faz poesia. Bom, o jogo é no domingo depois do almoço, e o Azulão ganha esse jogo, você vai ver. Eu rezo um terço por ele também.
+     네이지: 우리 아들이 오늘 철학적이네. 내가 말하는데 그건 영양 부족이야, 잘 먹은 남자는 시를 안 쓰거든. 그건 그렇고, 일요일 점심 뒤에 경기가 있는데 아줄랑이 이길 거야, 두고 봐. 나는 아줄랑을 위해서도 묵주기도 한 단 해.
 
 039. KAIO: Então é vitória certa. A senhora reza por mim, pela Cleusa, pelo Azulão e pelo general. Se Deus anotar tudo isso, vai precisar de duas mil páginas de caderno, e eu sei de um povo que tem experiência com caderno.
      카이우: 그럼 승리는 확실하네요. 엄마는 저와 클레우자와 아줄랑과 장군을 위해 기도하세요. 하느님이 그걸 다 적으시면 공책 2천 쪽은 필요할 텐데, 공책에 경험이 많은 사람들을 제가 알아요.
@@ -180,23 +180,23 @@
      카이우: 도난이 우리의 비장의 카드예요, 엘레나. 그가 큰 책을 들고 위조라고 하면, 한 번도 본 적 없는 책이 위조인 걸 어떻게 아느냐고 물을 거예요. 책을 훔친 사람은 언제 열어 봤는지 설명해야 해요.
 
 052. HELENA: Gostei. Agora o ponto humano: a dona Iracema vai estar na sala com homens de farda e gente de terno, falando uma língua que ninguém ali sabe. Eu quero que o Bira prepare ela pra que ninguém a apresse e que ela possa se levantar a qualquer hora.
-     엘레나: 마음에 들어요. 이제 사람 문제예요. 이라세마 어른은 군복 입은 남자들과 정장 입은 사람들이 가득한 방에서 아무도 모르는 말로 말씀하실 거예요. 비라가 어른을 준비시켜서 누구도 서두르게 하지 않고 어른이 언제든 일어날 수 있게 하세요.
+     엘레나: 마음에 들어요. 이제 사람 문제예요. 이라세마 어르신은 군복 입은 남자들과 정장 입은 사람들이 가득한 방에서 아무도 모르는 말로 말씀하실 거예요. 비라가 어르신을 준비시켜서 누구도 서두르게 하지 않고 어르신이 언제든 일어날 수 있게 하세요.
 
 053. KAIO: Eu falo com ela agora, no jardim. Sem pressa, e sem pedir nada. Só pra ouvir se ela está bem, e o que ela precisa pra ficar de pé na frente do general amanhã.
-     카이우: 지금 정원에서 말씀드릴게요. 서두르지 않고, 아무것도 청하지 않고요. 어른이 괜찮으신지, 내일 장군 앞에 서려면 무엇이 필요하신지 듣기만 하려고요.
+     카이우: 지금 정원에서 말씀드릴게요. 서두르지 않고, 아무것도 청하지 않고요. 어르신이 괜찮으신지, 내일 장군 앞에 서려면 무엇이 필요하신지 듣기만 하려고요.
 
 ### 장면 5 — 정원, 밤 11시 40분 (이라세마와의 조용한 대화)
 054. IRACEMA: [na língua de Tapiraí] Rapaz, esta cidade não tem noite de verdade. A lâmpada nunca dorme. Eu fiquei olhando o céu e só consegui contar três estrelas, e uma delas era avião.
      이라세마: [타피라이의 말로] 젊은이, 이 도시엔 진짜 밤이 없구나. 전등은 절대 자지 않아. 하늘을 보며 별을 세려 했는데 셋밖에 못 셌고 그중 하나는 비행기였다.
 
 055. KAIO: A senhora tem razão, dona Iracema. Eu cresci no Rio, e a gente só vê mais estrela quando vai pro sertão ou pra serra. Se a senhora quiser, amanhã, depois da reunião, eu levo a senhora num lugar com menos luz.
-     카이우: 맞는 말씀입니다, 이라세마 어른. 저는 리우에서 자라서 오지나 산에 가야 별이 더 보입니다. 원하시면 내일 회의 후에 불빛이 적은 곳으로 모시겠습니다.
+     카이우: 맞는 말씀입니다, 이라세마 어르신. 저는 리우에서 자라서 오지나 산에 가야 별이 더 보입니다. 원하시면 내일 회의 후에 불빛이 적은 곳으로 모시겠습니다.
 
 056. BIRA: Ela falou que o senhor é gentil, mas que o céu verdadeiro está no rio, e que ela só vai olhar de novo quando voltar. Depois disse uma coisa que eu nunca tinha ouvido: que está com medo de ser a pessoa que perdeu o livro.
      비라: 카이우 씨가 친절하지만 진짜 하늘은 강에 있고 돌아가서야 다시 보시겠다고 하세요. 그러고는 제가 처음 듣는 말씀을 하셨어요. 책을 잃어버린 사람이 될까 봐 두렵다고요.
 
 057. KAIO: Mas a senhora não perdeu nada, dona Iracema. Roubaram um papel, e o que está escrito está salvo, em quatro casas e em muitas memórias. Eu quero dizer que o livro grande não era a senhora, e a memória nunca esteve só nele.
-     카이우: 하지만 이라세마 어른은 아무것도 잃지 않으셨습니다. 종이를 훔쳐 갔을 뿐이고 쓰인 것은 네 집과 많은 기억 속에 안전합니다. 큰 책은 어른이 아니었고 기억은 거기에만 있지 않았다는 걸 말씀드리고 싶습니다.
+     카이우: 하지만 이라세마 어르신은 아무것도 잃지 않으셨습니다. 종이를 훔쳐 갔을 뿐이고 쓰인 것은 네 집과 많은 기억 속에 안전합니다. 큰 책은 어르신이 아니었고 기억은 거기에만 있지 않았다는 걸 말씀드리고 싶습니다.
 
 058. IRACEMA: [na língua de Tapiraí] Você aprendeu rápido. Eu tenho setenta anos e ainda aprendo. Amanhã, quando eu abrir o livro na frente do homem de estrelas, eu não vou falar pra ele. Vou falar pro rio, e deixar o homem ouvir.
      이라세마: [타피라이의 말로] 빨리 배웠구나. 나는 일흔 살인데도 아직 배운다. 내일 별 단 사람 앞에서 책을 열 때, 나는 그에게 말하지 않을 거다. 강에게 말하고 그가 듣게 하겠다.
@@ -252,7 +252,7 @@
 
 ### 장면 7 — 같은 국방회의장, 오전 9시 40분 (이라세마의 증언과 책의 공개)
 075. BIRA: Bom dia, senhora ministra, senhores. Eu me chamo Bira, sou neto da dona Iracema, anciã da comunidade de Tapiraí. Ela vai falar na nossa língua, e eu traduzirei com o cuidado que a língua dela merece, mesmo que a tradução demore.
-     비라: 안녕하십니까, 장관님, 여러분. 저는 타피라이 공동체의 어른 이라세마 할머니의 손자 비라입니다. 할머니는 우리말로 말씀하시고 저는 그 말이 마땅히 받아야 할 정성으로 통역하겠습니다. 시간이 걸리더라도요.
+     비라: 안녕하십니까, 장관님, 여러분. 저는 타피라이 공동체 원로 이라세마 할머니의 손자 비라입니다. 할머니는 우리말로 말씀하시고 저는 그 말이 마땅히 받아야 할 정성으로 통역하겠습니다. 시간이 걸리더라도요.
 
 076. IRACEMA: [na língua de Tapiraí] Senhora, eu vim porque o rio me pediu. Eu não vim pra acusar ninguém. Eu vim mostrar o que as nossas mãos escreveram durante vinte e cinco anos, porque o que acontece no rio, o rio escreve.
      이라세마: [타피라이의 말로] 부인, 강이 부탁해서 왔습니다. 누구를 고발하러 온 게 아닙니다. 25년 동안 우리 손이 쓴 것을 보여 주러 왔습니다. 강에서 일어나는 일은 강이 쓰기 때문입니다.
@@ -261,7 +261,7 @@
      비라: 강의 부탁으로 왔고 고발하러 오지 않았다고 하세요. 공동체가 25년째 날마다 쓰는 기록, 40명이 넘는 사람이 번갈아 쓰고 네 집에 사본이 보관된 기록을 보여 주러 왔다고요.
 
 078. ARAGÃO: Senhora ministra, o respeito pela anciã é inegável, mas isso é um caderno de aldeia. Eu peço que a perícia técnica do Exército o avalie antes de o Conselho tomar conhecimento do conteúdo.
-     아라가웅: 장관님, 어른에 대한 존중은 부정할 수 없지만 이것은 마을 공책입니다. 위원회가 내용을 알기 전에 육군의 기술 감정이 평가하도록 요청합니다.
+     아라가웅: 장관님, 원로에 대한 존중은 부정할 수 없지만 이것은 마을 공책입니다. 위원회가 내용을 알기 전에 육군의 기술 감정이 평가하도록 요청합니다.
 
 079. MINISTRA: General, a perícia do Exército tem muito a contribuir, mas neste caso a análise já foi feita por uma perita da Polícia Federal. Doutora Solange, a senhora tem a palavra, e peço que seja objetiva.
      장관: 장군, 육군 감정도 기여할 점이 많겠지만 이번 건은 이미 연방경찰 감정관이 분석했습니다. 솔랑지 박사, 발언하십시오. 객관적으로 부탁합니다.
@@ -278,14 +278,14 @@
 083. ARAGÃO: Senhora ministra, a doutora fala em termos astronômicos, mas o vídeo foi feito com luz infravermelha, e o efeito de sombra é característico dessa tecnologia. Isso é do conhecimento de qualquer técnico.
      아라가웅: 장관님, 박사는 천문 용어로 말하지만 영상은 적외선 조명으로 촬영됐고 그림자 효과는 그 기술의 특징입니다. 어떤 기술자라도 아는 사실입니다.
 
-084. TADEU: Perdão, general. Eu analisei os metadados do arquivo original, e ele não registra nenhum sensor infravermelho. Registra uma câmera de cinema, com abertura aberta e luz artificial controlada. Isso é uma filmagem de estúdio, num campo preparado.
-     타데우: 실례합니다, 장군님. 원본 파일 메타데이터를 분석했는데 적외선 센서는 기록돼 있지 않습니다. 조리개를 연 영화용 카메라와 통제된 인공조명이 기록돼 있습니다. 준비된 현장에서 한 스튜디오 촬영입니다.
+084. TADEU: Perdão, general. Eu analisei os metadados do arquivo original, e ele não registra nenhum sensor infravermelho. Registra uma câmera de cinema, com diafragma bem aberto e luz artificial controlada. Isso é uma filmagem de estúdio, num campo preparado.
+     타데우: 실례합니다, 장군님. 원본 파일 메타데이터를 분석했는데 적외선 센서는 기록돼 있지 않습니다. 조리개를 크게 연 영화용 카메라와 통제된 인공조명이 기록돼 있습니다. 준비된 현장에서 한 스튜디오 촬영입니다.
 
 085. ARAGÃO: Isso é especulação de um técnico que sequer tem credencial militar. Senhora ministra, vamos perder tempo com um caderno de aldeia e com um rapaz que mexe em computador enquanto a fronteira corre risco?
      아라가웅: 군 자격도 없는 기술자의 추측입니다. 장관님, 국경이 위험한 동안 마을 공책과 컴퓨터나 만지는 청년 때문에 시간을 낭비하시겠습니까?
 
 086. MINISTRA: General, o tempo que for necessário para evitar que o país entre numa crise baseada em prova falsa não é tempo perdido. Dona Iracema, a senhora quer abrir o livro?
-     장관: 장군, 거짓 증거에 근거한 위기로 나라가 들어가는 것을 막는 데 필요한 시간은 낭비가 아닙니다. 이라세마 어른, 책을 여시겠습니까?
+     장관: 장군, 거짓 증거에 근거한 위기로 나라가 들어가는 것을 막는 데 필요한 시간은 낭비가 아닙니다. 이라세마 어르신, 책을 여시겠습니까?
 
 087. IRACEMA: [na língua de Tapiraí] Eu abro. Mas antes, eu quero que todos saibam que há uma página que ninguém aqui pode ler, porque ela está em outra língua. A página da noite em que o rio dormiu. Bira, lê pra eles, devagar.
      이라세마: [타피라이의 말로] 연다. 하지만 먼저 여기 아무도 읽을 수 없는 쪽이 있음을 모두 알아야 한다. 다른 말로 쓰인 쪽, 강이 잠든 밤의 쪽이다. 비라, 천천히 읽어 드려라.
@@ -294,7 +294,7 @@
      비라: 빨강 계절 쪽 1행부터 15행까지 읽겠습니다. "오늘 강이 잠들었다. 모래가 수로 한가운데 드러났고 큰 배는 비어 있어도 지나가지 못했을 것이다. 아이가 돌에 만수 선보다 여섯 뼘 아래를 칠했다. 서명, 물고기, 잎, 별."
 
 089. BIRA: Continuando. "Às dez da noite um barulho de helicóptero veio do lado do posto e foi embora antes da meia-noite. Não houve motor de barco, nem tiro na beira do rio. A lua não saiu, e o céu ficou preto como o fundo do rio. A dona Iracema não dormiu."
-     비라: 계속 읽습니다. "밤 10시에 초소 쪽에서 헬리콥터 소리가 와서 자정 전에 사라졌다. 보트 엔진 소리도 강가 총소리도 없었다. 달이 나오지 않았고 하늘은 강바닥처럼 검었다. 이라세마 어른은 잠들지 못했다."
+     비라: 계속 읽습니다. "밤 10시에 초소 쪽에서 헬리콥터 소리가 와서 자정 전에 사라졌다. 보트 엔진 소리도 강가 총소리도 없었다. 달이 나오지 않았고 하늘은 강바닥처럼 검었다. 이라세마 어르신은 잠들지 못했다."
 
 090. HUMBERTO: Senhora ministra, o general afirmou que o ataque veio de barco, em noite de cheia, e que houve luar. O registro, escrito por mais de uma mão no dia seguinte, diz exatamente o oposto, e a doutora Solange afirma a autenticidade.
      움베르투: 장관님, 장군은 공격이 만수기 밤에 배로 왔고 달빛이 있었다고 했습니다. 이튿날 여러 손으로 쓴 기록은 정반대를 말하고 솔랑지 박사는 진본임을 확인합니다.
@@ -342,36 +342,36 @@
 104. ARAGÃO: Isso é um golpe, senhora ministra! Um golpe de gabinete, contra um general que serviu este país por quarenta anos. O senhor não tem esse direito, doutor, e o Exército não vai aceitar essa humilhação calado.
      아라가웅: 이건 쿠데타입니다, 장관님! 이 나라를 40년 섬긴 장군에 대한 집무실 쿠데타입니다. 박사님은 그럴 권리가 없고 육군은 이 굴욕을 잠자코 받아들이지 않을 겁니다.
 
-105. MINISTRA: General, golpe é fabricar um ataque pra empurrar o país numa guerra. O que o Conselho faz hoje é cumprir a lei e a sua função. Coloco a resolução em votação. Os que a favor, queiram levantar a mão.
+105. MINISTRA: General, golpe é fabricar um ataque pra empurrar o país numa guerra. O que o Conselho faz hoje é cumprir a lei e a sua função. Coloco a resolução em votação. Os que forem a favor, queiram levantar a mão.
      장관: 장군, 쿠데타란 나라를 전쟁으로 밀어 넣기 위해 공격을 조작하는 것입니다. 오늘 위원회는 법과 직무를 이행합니다. 결의안을 표결에 부칩니다. 찬성하는 분은 손을 드십시오.
 
 106. HUMBERTO: Seis votos a favor, dois contra, uma abstenção. A resolução está aprovada, senhora ministra, e o deslocamento de tropas fica suspenso até nova ordem escrita do Ministério.
      움베르투: 찬성 여섯, 반대 둘, 기권 하나입니다. 결의안은 가결됐고 병력 이동은 부처의 새 서면 명령이 있을 때까지 중단됩니다.
 
 107. MINISTRA: Aprovada. Os senhores têm minha palavra de que o Conselho agradecerá publicamente, em nota oficial, a colaboração da comunidade de Tapiraí. Dona Iracema, o país lhe deve uma explicação e um pedido de desculpas pela forma como seu povo foi tratado.
-     장관: 가결되었습니다. 위원회가 공식 성명으로 타피라이 공동체의 협조에 공개적으로 감사할 것임을 약속합니다. 이라세마 어른, 나라는 어른께 설명과, 어른의 사람들이 대우받은 방식에 대한 사과의 빚을 졌습니다.
+     장관: 가결되었습니다. 위원회가 공식 성명으로 타피라이 공동체의 협조에 공개적으로 감사할 것임을 약속합니다. 이라세마 어르신, 나라는 어르신께 설명과, 어르신의 사람들이 대우받은 방식에 대한 사과의 빚을 졌습니다.
 
 108. BIRA: Ela está agradecendo e disse uma coisa: "O pedido de desculpas é bom, mas o melhor pedido é cuidar do rio, e deixar que quem escreve nele continue escrevendo sem medo". Ela pede que o Estado lembre que a gente também faz parte do país.
      비라: 감사하시고 한 말씀 하세요. "사과도 좋지만 가장 좋은 사과는 강을 돌보는 것이고, 강에 쓰는 사람들이 두려움 없이 계속 쓰게 두는 것이다." 국가가 우리도 이 나라의 일부임을 기억하길 요청하세요.
 
 109. MINISTRA: Entendido, e eu levo as palavras da dona Iracema pra dentro do Ministério. A sessão está encerrada, e a Polícia Federal fica responsável por conduzir o general e o tenente-coronel à sala ao lado, para o início das providências formais.
-     장관: 알겠으며 이라세마 어른의 말씀을 부처 안으로 가져가겠습니다. 회의를 마칩니다. 연방경찰은 장군과 중령을 옆방으로 모셔 공식 절차를 시작할 책임이 있습니다.
+     장관: 알겠으며 이라세마 어르신의 말씀을 부처 안으로 가져가겠습니다. 회의를 마칩니다. 연방경찰은 장군과 중령을 옆방으로 모셔 공식 절차를 시작할 책임이 있습니다.
 
 110. KAIO: Dona Iracema, eu acho que a gente conseguiu virar o jogo, mas a vitória é da senhora e do seu povo, e eu só carreguei a bolsa. Posso apertar a sua mão, com respeito, como se aperta a mão de um rio?
-     카이우: 이라세마 어른, 우리가 판세를 뒤집은 것 같지만 승리는 어른과 어른의 사람들 것이고 저는 가방만 날랐습니다. 존중을 담아, 강의 손을 잡듯이 어른의 손을 잡아도 될까요?
+     카이우: 이라세마 어르신, 우리가 판세를 뒤집은 것 같지만 승리는 어르신과 어르신의 사람들 것이고 저는 가방만 날랐습니다. 존중을 담아, 강의 손을 잡듯이 어르신의 손을 잡아도 될까요?
 
 111. IRACEMA: [na língua de Tapiraí] Rapaz, quem carrega bem a bolsa também escreve a história. Meu neto me contou que você pediu licença antes de perguntar. Isso é uma raridade, e a raridade merece uma pedra. Toma, a pedra do sonho da sua vizinha.
      이라세마: [타피라이의 말로] 젊은이, 가방을 잘 나르는 사람도 역사를 쓴다. 손자가 네가 묻기 전에 허락을 구했다고 했다. 그건 귀한 일이고 귀한 일은 돌 하나를 받을 만하다. 받아라, 네 이웃 꿈에 나온 그 돌이다.
 
 112. KAIO: Uma pedra do rio. Mas como a senhora sabia do sonho da dona Cleusa? Eu só falei dela no jardim, de passagem, e a senhora já estava de costas. Eu sinceramente estou de queixo caído.
-     카이우: 강의 돌이네요. 그런데 클레우자 부인의 꿈을 어떻게 아셨습니까? 정원에서 지나가며 얘기했을 뿐인데 어른은 이미 등을 돌리고 계셨어요. 정말로 입이 떡 벌어집니다.
+     카이우: 강의 돌이네요. 그런데 클레우자 부인의 꿈을 어떻게 아셨습니까? 정원에서 지나가며 얘기했을 뿐인데 어르신은 이미 등을 돌리고 계셨어요. 정말로 입이 떡 벌어집니다.
 
 113. BIRA: Seu Kaio, eu contei pra ela, na hora do jantar. Eu não resisti, e ela quis fazer uma surpresa. A pedra é de verdade, e ela pegou no rio no dia em que a gente saiu. Disse que era pra dar a quem merecesse.
      비라: 카이우 씨, 제가 저녁 식사 때 말씀드렸어요. 참지 못했고 할머니가 깜짝 선물을 하고 싶어 하셨어요. 돌은 진짜고 떠나던 날 강에서 집으셨어요. 받을 자격이 있는 사람에게 주려고요.
 
 ### 장면 9 — 국방부 복도, 낮 12시 반 (아라가웅과 이라세마의 마주침)
 114. ARAGÃO: Senhor Mendonça. Eu quero reconhecer uma coisa: o senhor jogou melhor do que eu esperava. Mas quero dizer também que o senhor ganhou uma batalha, não a guerra, e que esta anciã não faz ideia do que está por trás de tudo.
-     아라가웅: 멘돈사 씨. 인정할 게 있소. 당신은 예상보다 잘 겨뤘소. 하지만 당신은 전투 하나를 이겼을 뿐 전쟁을 이긴 게 아니고, 이 노부인은 모든 것 뒤에 무엇이 있는지 모릅니다.
+     아라가웅: 멘돈사 씨. 인정할 게 있소. 당신은 예상보다 잘 겨뤘소. 하지만 당신은 전투 하나를 이겼을 뿐 전쟁을 이긴 게 아니고, 이 노부인은 모든 것 뒤에 무엇이 있는지 모르오.
 
 115. KAIO: General, eu não pretendo discutir com o senhor nos corredores. Se o senhor tem alguma coisa a dizer, diga pro delegado da PF, que está esperando na sala. Foi o senhor que escolheu o jogo, eu só joguei de acordo com as regras.
      카이우: 장군님, 복도에서 논쟁하고 싶지 않습니다. 하실 말씀이 있으면 방에서 기다리는 PF 수사관에게 하십시오. 경기를 고른 건 장군님이고 저는 규칙대로 뛰었을 뿐입니다.
@@ -380,7 +380,7 @@
      아라가웅: 규칙. 규칙이 있다고 믿는 사람처럼 말하는군. 알게 될 거요, 젊은이, 규칙이란 권력 가진 자가 보여 주기로 고른 게임의 일부일 뿐이라는 걸. 나는 더 큰 판 위의 말 하나였소.
 
 117. HELENA: General, o senhor acabou de dizer uma frase que o delegado vai querer ouvir de novo, com mais detalhes. "Uma peça num tabuleiro maior". Quem joga com o senhor? Quem lhe pagou o estúdio, a estação, a mala e o discurso?
-     엘레나: 장군, 방금 수사관이 더 자세히 다시 듣고 싶어 할 문장을 말씀하셨어요. "더 큰 판 위의 말". 누가 장군과 함께 둡니까? 스튜디오와 관측소, 가방과 연설을 누가 대 줬습니까?
+     엘레나: 장군, 방금 수사관이 더 자세히 다시 듣고 싶어 할 문장을 말씀하셨어요. "더 큰 판 위의 말". 누가 장군과 같이 판을 짜고 있습니까? 스튜디오와 관측소, 가방과 연설을 누가 대 줬습니까?
 
 118. ARAGÃO: Eu não vou dizer um nome no corredor, senhora Duarte. O que eu posso dizer é que quem me procurou não tinha cara, só uma assinatura num contrato. E que a assinatura vinha acompanhada de um selo muito antigo, que eu nunca tinha visto em nenhum documento militar.
      아라가웅: 복도에서 이름을 대지 않겠소, 두아르치 여사. 말할 수 있는 건, 날 찾아온 사람은 얼굴이 없고 계약서의 서명뿐이었다는 것이오. 그리고 그 서명엔 내가 군 문서에서 본 적 없는 아주 오래된 도장이 붙어 있었소.
@@ -429,7 +429,7 @@
      엘레나: 전화하세요. 그다음엔 쉬세요, 앞에 긴 길이 있으니까요. 이 도장이 제 생각대로라면 다음 단계는 강보다 크고 국경보다 크며 우릴 아무도 모르는 곳을 지나게 될 거예요.
 
 133. TADEU: Eu já abri um arquivo novo, Helena. O nome é "Cartógrafo", e a primeira linha diz: "A chave estava no rio, a porta está no mapa". Vai dar trabalho, mas eu estou pronto pra dar a volta por cima e achar o dono dessa rosa dos ventos.
-     타데우: 이미 새 파일을 열었어요, 엘레나. 이름은 "카르토그라푸"이고 첫 줄은 "열쇠는 강에 있었고 문은 지도에 있다"예요. 일이 많겠지만 저는 딴 사람처럼 일어나 이 나침반 장미의 주인을 찾을 준비가 됐어요.
+     타데우: 이미 새 파일을 열었어요, 엘레나. 이름은 "카르토그라푸"이고 첫 줄은 "열쇠는 강에 있었고 문은 지도에 있다"예요. 일이 많겠지만 저는 다시 털고 일어나 이 나침반 장미의 주인을 찾을 준비가 됐어요.
 
 134. KAIO: Então fica combinado. Hoje a gente respira, amanhã a gente abre o mapa. E se alguém perguntar o que aconteceu aqui, eu vou dizer que um rio escreveu a verdade, e que a gente teve a sorte de saber ler.
      카이우: 그럼 정해졌습니다. 오늘은 숨 쉬고 내일 지도를 펼쳐요. 누가 여기서 무슨 일이 있었느냐고 물으면 강이 진실을 썼고 우리는 읽을 줄 아는 행운을 가졌다고 말할 거예요.
@@ -441,7 +441,7 @@
      비라: 어머니를 타피라이에 모시고 오라고 하세요. 웃고 계시는데 그건 드문 일이에요, 카이우 씨. 그 방에서 본 장군 얼굴도 못 잊겠지만 지금 할머니의 이 얼굴도 못 잊을 거예요.
 
 137. KAIO: Vai ser uma honra, dona Iracema. Minha mãe vai levar uma panela de feijão, três terços e mais perguntas que o rio inteiro. E vai querer saber, claro, se a senhora já comeu.
-     카이우: 영광이 될 겁니다, 이라세마 어른. 엄마는 콩 솥, 묵주 셋, 강 전체보다 많은 질문을 들고 올 거예요. 그리고 물론 어른이 식사하셨는지 알고 싶어 하시겠죠.
+     카이우: 영광이 될 겁니다, 이라세마 어르신. 엄마는 콩 솥, 묵주 셋, 강 전체보다 많은 질문을 들고 올 거예요. 그리고 물론 어르신이 식사하셨는지 알고 싶어 하시겠죠.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선/시즌말 반전: 군사 위기를 막는 열쇠는 타피라이 공동체의 "강의 책"(40여 명이 쓴 일지, 네 집의 사본, 서명 표시, 선착장 돌의 수위). 달이 없는 밤(삭)이라는 기록이 영상의 달빛 그림자를 반박했고, 폰탈이 운영한 관측소의 거짓 수위가 드러남. 아라가웅은 "더 큰 판의 말"이라 인정, 문서 도장은 나침반 장미에 붉은 선(「카르토그라푸」 암시).

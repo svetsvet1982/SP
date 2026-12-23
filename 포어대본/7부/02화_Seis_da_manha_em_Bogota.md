@@ -17,7 +17,7 @@
 - **revezamento** — (첩보) 미행 팀이 선두를 교대하는 방식
 - **cauda** — (첩보) 뒤따라붙은 미행자
 - **dar uma volta** — 한 바퀴 돌다, 산책하다
-- **perder o homem** — (첩보) 일부러 혹은 어쩔 수 없이 대상을 놓치다하다
+- **perder o homem** — (첩보) 일부러 혹은 어쩔 수 없이 대상을 놓치다
 - **pegar no pé** — 귀찮게 잔소리하며 따라다니다
 - **manter a distância** — 거리를 유지하다
 - **entrar numa fria** — 곤란한 처지에 빠지다
@@ -36,7 +36,7 @@
      타데우: 흥미로웠어요. 컨설팅 회사 홈페이지에 새벽 2시에서 4시 사이 보고타의 같은 주소에서 세 번 방문이 있었고, 전부 고객 페이지에 한참 머물렀어요.
 
 004. KAIO: Então alguém conferiu a minha vida de papel antes mesmo de eu tomar café. A Camila falou que alguém andou perguntando por um brasileiro, e agora eu tenho a prova de que ela não estava exagerando.
-     카이우: 그러니까 누군가 제가 커피를 마시기도 전에 제 서류상 인생을 확인했군요. 카밀라가 누가 브라질 사람을 물었다고 했는데 과장이 아니라는 증거가 생겼네요.
+     카이우: 그러니까 누군가 제가 커피를 마시기도 전에 제 서류상 인생을 확인했군요. 카밀라가 누군가 브라질 사람에 대해 물었다고 했는데 과장이 아니라는 증거가 생겼네요.
 
 005. TADEU: Eu rastreei até onde deu, mas o acesso passou por duas camadas de anonimato, então eu não sei dizer quem é. Só sei que é gente que não dá ponto sem nó, porque olhou até a data do domínio.
      타데우: 추적할 수 있는 데까지 했는데 익명화 두 겹을 거쳐서 누군지는 몰라요. 다만 도메인 등록일까지 본 걸 보면 빈틈없는 사람들이에요.
@@ -45,7 +45,7 @@
      카이우: 그래서 가짜 신분은 버텼어요? 창피당하지 않고 카이우 모레이라라고 소개하고 다녀도 되는지 알고 싶어요.
 
 007. TADEU: Aguentou direitinho, porque cada coisa que eles procuraram tinha uma resposta já pronta. Mas, Kaio, por favor, hoje de manhã não leve o celular de Brasília, nem desligado, nem no bolso, nem na meia.
-     타데우: 아주 잘 버텼어요. 그들이 찾아본 건 하나하나 이미 답이 준비돼 있었거든요. 하지만 카이우, 오늘 아침엔 브라질리아 휴대폰은 꺼서도, 주머니에도, 양말에도 넣고 가지 마세요.
+     타데우: 아주 잘 버텼어요. 그들이 찾아본 건 하나하나 이미 답이 준비돼 있었거든요. 하지만 카이우, 오늘 아침엔 브라질리아 휴대폰은 꺼진 채로도, 주머니에도, 양말에도 넣고 가지 마세요.
 
 008. KAIO: Eu já deixei ele dentro do cofre do hotel, embrulhado numa meia, que eu sou um homem criativo. Levo só o aparelho local que você me deu e um papel com o endereço do café.
      카이우: 이미 호텔 금고에 양말로 싸서 넣어 뒀어요. 저도 창의적인 사람이거든요. 당신이 준 현지 기기와 카페 주소가 적힌 종이만 들고 가요.
@@ -54,7 +54,7 @@
      타데우: 좋아요. 주소는 외우고 종이는 첫 쓰레기통에 버리는 걸 잊지 마세요. 종이는 스파이의 최악의 친구니까요. 그리고 카이우, 오늘은 침착하게 다니세요. 하루가 길 거예요.
 
 010. KAIO: Pode deixar. Se eu me perder, eu te ligo, e se eu me achar, eu também te ligo, só pra você não ficar com ciúme da Camila.
-     카이우: 걱정 마요. 길을 잃으면 전화하고, 길을 찾아도 전화할게요. 당신이 카밀라한테 질투하지 않게요.
+     카이우: 걱정 마요. 길을 잃으면 전화하고, 길을 찾아도 전화할게요. 당신이 카밀라를 질투하지 않게요.
 
 
 ### 장면 2 — 보고타 칸델라리아 거리의 작은 카페, 아침 6시 (카밀라가 미행 추적의 규칙을 설명)
@@ -123,7 +123,7 @@
      카이우: 그가 움직였어요. 카레라 세프티마를 따라 북쪽으로, 손은 주머니에 넣고 보폭이 짧아요. 저는 25미터 뒤 보도 왼쪽이에요.
 
 032. CAMILA: Estou vendo vocês dois. Ele olhou pra trás duas vezes, e quem olha pra trás duas vezes está procurando o senhor, não a mim. Quando ele atravessar a avenida, o senhor fica, e eu pego o primeiro lugar.
-     카밀라: 둘 다 보여요. 그가 두 번 뒤를 봤는데 두 번 돌아보는 사람은 저가 아니라 당신을 찾는 거예요. 그가 큰길을 건너면 당신은 남고 제가 맨 앞자리를 맡아요.
+     카밀라: 둘 다 보여요. 그가 두 번 뒤를 봤는데 두 번 돌아보는 사람은 제가 아니라 당신을 찾는 거예요. 그가 큰길을 건너면 당신은 남고 제가 맨 앞자리를 맡아요.
 
 033. KAIO: Entendi. Ele atravessou, eu parei no semáforo. Uma senhora de sacola verde está do meu lado, e eu já a vi na padaria da esquina anterior.
      카이우: 알겠어요. 그가 건넜고 저는 신호등에서 멈췄어요. 옆에 초록 가방 든 부인이 있는데 앞 모퉁이 빵집에서 본 사람이에요.
@@ -166,7 +166,7 @@
      카이우: 앞문으로 나와서 멈추고 시계를 봤고, 이어 휴대폰을 꺼냈어요. 고개를 숙이고 짧게 통화하더니 우리 반대 방향으로 걸어가요.
 
 046. CAMILA: Esse é o terceiro sinal e a gente já pode chamar de vigilância, mas ele está sozinho, e vigilância profissional trabalha em equipe de quatro ou cinco. Se for um só, é amador ou um olheiro de rua, e a gente mantém a distância até ele chegar em quem manda.
-     카밀라: 이게 세 번째 신호라서 이제 감시라고 부를 수 있어요. 하지만 혼자예요. 전문 감시는 네댓 명 팀으로 움직이거든요. 하나뿐이면 아마추어거나 거리 망꾼이니, 그가 지시하는 사람에게 닿을 때까지 거리를 유지해요.
+     카밀라: 이게 세 번째 신호라서 이제 감시라고 부를 수 있어요. 하지만 혼자예요. 전문 감시는 네댓 명 팀으로 움직이거든요. 하나뿐이면 아마추어거나 거리 망꾼이니, 그에게 지시하는 사람에게 닿을 때까지 거리를 유지해요.
 
 047. KAIO: Estou a trinta metros. Ele entrou numa galeria comercial e subiu a escada rolante. Eu fico embaixo, olhando a vitrine de bolsas, e a senhora sobe pelo outro lado.
      카이우: 30미터 뒤예요. 그가 상가 아케이드로 들어가 에스컬레이터를 탔어요. 저는 아래서 가방 진열창을 보고 있을게요, 부인은 반대쪽으로 올라가세요.
@@ -205,20 +205,20 @@
 058. CAMILA: Funciona assim: a dona Gloria é mais velha, então eu falo "usted" por respeito, e ela me chama de "mija" por carinho. Entre amigos da minha idade, a gente também usa "usted" e se chama de "parce", e os dois juntos formam a mistura bogotana.
      카밀라: 이렇게 돼요. 글로리아 부인이 연장자라서 저는 존중으로 'usted'를 쓰고 부인은 애정으로 저를 "mija"라고 불러요. 제 또래 친구끼리도 'usted'를 쓰고 "parce"라고 부르니 둘이 합쳐진 게 보고타식 혼합이에요.
 
-059. KAIO: Então "parce" é o nosso "mermão", e "usted" é a nossa "senhoria" sem a frieza. É como falar "mermão, o senhor quer mais café?".
-     카이우: 그러니까 "parce"는 우리의 "mermão"고 "usted"는 차가움 없는 우리의 "senhoria"네요. "친구, 커피 더 드시겠어요?"처럼요.
+059. KAIO: Então "parce" é o nosso "mermão", e "usted" é o nosso "o senhor" sem a frieza. É como falar "mermão, o senhor quer mais café?".
+     카이우: 그러니까 "parce"는 우리의 "mermão"고 "usted"는 차가움 없는 우리의 "o senhor"네요. "친구, 커피 더 드시겠어요?"처럼요.
 
 060. CAMILA: Perfeito, o senhor entendeu em dez segundos o que muitos estrangeiros levam um ano pra entender. E se for a Medellín, aí muda, porque lá o povo diz "vos" e fala cantando. Parece que a conversa está sempre em tom de música.
-     카밀라: 완벽해요. 많은 외국인이 1년 걸려 이해하는 걸 10초 만에 이해하셨네요. 메데인에 가면 달라요. 거기선 "vos"라고 하고 노래하듯이 말해요. 대화가 늘 음악 톤 같아요.
+     카밀라: 완벽해요. 많은 외국인이 1년 걸려 이해하는 걸 10초 만에 이해하셨네요. 메데인에 가면 달라요. 거기선 "vos"라고 하고 노래하듯이 말해요. 대화가 늘 음악 같은 억양이에요.
 
 061. KAIO: E em Santa Cruz, onde eu vou depois, o piloto Wilmer provavelmente vai me chamar de "vos" também, porque a dona Marta do avião disse que lá é assim. Como eu respondo sem parecer arrogante?
      카이우: 그리고 제가 다음에 가는 산타크루스에선 조종사 윌메르도 아마 저를 "vos"라고 부르겠죠. 비행기에서 마르타 부인이 거기선 그렇다고 했거든요. 거만해 보이지 않게 어떻게 답하죠?
 
-062. CAMILA: Respondendo com "vos" também, depois de uns minutos. Em Santa Cruz as pessoas são abertas e rápidas pra intimidade, e uma pessoa formal demais parece escondendo alguma coisa. Quanto mais natural o senhor soar, menos ele vai pegar no seu pé.
+062. CAMILA: Respondendo com "vos" também, depois de uns minutos. Em Santa Cruz as pessoas são abertas e rápidas pra intimidade, e uma pessoa formal demais parece estar escondendo alguma coisa. Quanto mais natural o senhor soar, menos ele vai pegar no seu pé.
      카밀라: 몇 분 뒤에 똑같이 "vos"로 답하세요. 산타크루스 사람들은 개방적이고 친밀해지는 게 빨라서, 너무 격식 차리는 사람은 뭔가 숨기는 것처럼 보여요. 자연스러울수록 그가 당신을 귀찮게 캐지 않을 거예요.
 
 063. KAIO: Boa dica. Mudando de assunto, quando eu disse "chévere" no avião, uma moça me olhou com cara de quem ouviu um velhinho tentando falar gíria. Eu estou fazendo errado?
-     카이우: 좋은 조언이에요. 화제를 바꿔서, 비행기에서 제가 "chévere"라고 했더니 어떤 아가씨가 할아버지가 속어 쓰려는 걸 본 표정으로 쳐다보더라고요. 제가 틀리게 쓰는 건가요?
+     카이우: 좋은 조언이에요. 화제를 바꿔서, 비행기에서 제가 "chévere"라고 했더니 어떤 아가씨가 할아버지가 속어를 쓰려는 걸 들은 표정으로 쳐다보더라고요. 제가 틀리게 쓰는 건가요?
 
 064. CAMILA: Um pouquinho, porque o senhor fala "chévere" muito sério, como quem lê um contrato. A palavra precisa vir com um sorriso, tipo "qué chévere, parce!", e o tom sobe no final, como se fosse uma risadinha.
      카밀라: 조금요, 계약서를 읽듯 너무 진지하게 "chévere"라고 하시니까요. 이 말은 웃음과 함께 나와야 해요. "qué chévere, parce!" 하고 끝에서 톤이 올라가는 작은 웃음처럼요.
@@ -229,7 +229,7 @@
 066. CAMILA: Quase. O senhor soou como um advogado tentando rir numa audiência, mas já é um progresso enorme. Ha! Agora coma a changua antes que ela esfrie, e eu prometo que não conto pra ninguém a sua tentativa.
      카밀라: 거의요. 법정에서 웃어 보려는 변호사처럼 들렸지만 이미 엄청난 진전이에요. 하! 이제 식기 전에 창구아를 드세요. 시도하신 건 아무한테도 말 안 한다고 약속할게요.
 
-067. KAIO: Aceito o acordo. E a changua... nó, é boa mesmo. Eu estava pronto pra reclamar, mas o meu estômago me traiu.
+067. KAIO: Aceito o acordo. E a changua... caraca, é boa mesmo. Eu estava pronto pra reclamar, mas o meu estômago me traiu.
      카이우: 그 합의를 받아들일게요. 그리고 창구아는... 와, 정말 맛있네요. 불평할 준비가 돼 있었는데 위장이 저를 배신했어요.
 
 
@@ -241,25 +241,25 @@
      카이우: 쳐다보기만 해도 숨이 차요. 전 카리오카라서 해수면에서 사는데 여기선 숨소리가 늙고 지친 말 같아요.
 
 070. CAMILA: Respire devagar, e tome um pouquinho de água de coca, que aqui é chá, e não tem nada a ver com o que a gente persegue. A minha avó subia essa montanha de joelhos uma vez por ano pra pagar uma promessa.
-     카밀라: 천천히 숨 쉬세요. 코카 차를 조금 드세요, 여기선 그냥 차이고 우리가 쫓는 것과는 아무 상관 없어요. 우리 할머니는 일 년에 한 번 약속을 지키려고 무릎으로 이 산을 올라가셨어요.
+     카밀라: 천천히 숨 쉬세요. 코카 차를 조금 드세요, 여기선 그냥 차이고 우리가 쫓는 것과는 아무 상관 없어요. 우리 할머니는 일 년에 한 번 서원을 갚으려고 무릎으로 이 산을 올라가셨어요.
 
 071. KAIO: De joelhos? Que fé impressionante. Eu sou católico mais pelo lado da minha mãe do que pelo meu, mas ela também acendeu uma vela pela minha viagem, e a vela dela vale mais que muita blindagem.
      카이우: 무릎으로요? 대단한 신앙이네요. 전 제 쪽보다 어머니 쪽으로 가톨릭인데, 어머니도 제 출장을 위해 초를 켜셨고 그 초는 어떤 방탄보다 값어치가 있어요.
 
-072. CAMILA: Então a nossa avó e a sua mãe têm algo em comum: ambas acham que um fio de cera segura o mundo. E o curioso é que, de vez em quando, elas têm razão. A minha avó dizia que a fé não é pra pedir milagre, é pra aguentar a espera.
-     카밀라: 그럼 우리 할머니와 당신 어머니는 공통점이 있네요. 둘 다 밀랍 한 줄이 세상을 붙든다고 생각하죠. 신기한 건 가끔 맞다는 거예요. 할머니는 믿음이 기적을 구하려는 게 아니라 기다림을 견디려는 거라고 하셨어요.
+072. CAMILA: Então a minha avó e a sua mãe têm algo em comum: ambas acham que um fio de cera segura o mundo. E o curioso é que, de vez em quando, elas têm razão. A minha avó dizia que a fé não é pra pedir milagre, é pra aguentar a espera.
+     카밀라: 그럼 제 할머니와 당신 어머니는 공통점이 있네요. 둘 다 밀랍 한 줄이 세상을 붙든다고 생각하죠. 신기한 건 가끔 맞다는 거예요. 할머니는 믿음이 기적을 구하려는 게 아니라 기다림을 견디려는 거라고 하셨어요.
 
 073. KAIO: Que frase boa. A minha mãe tem uma amiga de outra igreja, evangélica, que reza por todos os vereadores do bairro, e as duas vão uma na novena da outra. Eu acho lindo, porque ninguém ali discute doutrina, só discute receita de bolo.
-     카이우: 좋은 말이네요. 우리 엄마에겐 다른 교회, 개신교 친구가 있는데 동네 시의원 전원을 위해 기도하세요. 두 분이 서로의 구일기도에 가세요. 아름답다고 생각해요, 거기선 교리는 논쟁하지 않고 케이크 레시피만 논쟁하거든요.
+     카이우: 좋은 말이네요. 우리 엄마에겐 다른 교회, 개신교 친구가 있는데 동네 시의원 전원을 위해 기도하세요. 두 분이 서로의 9일 기도에 가세요. 아름답다고 생각해요, 거기선 교리는 논쟁하지 않고 케이크 레시피만 논쟁하거든요.
 
 074. CAMILA: Se todo conflito do mundo fosse resolvido por receita de bolo, a minha profissão não existiria. Eu perdi a fé por um tempo, sabe, depois que meu irmão morreu numa estrada de montanha, atropelado por um caminhão sem placa.
      카밀라: 세상 모든 갈등이 케이크 레시피로 해결된다면 제 직업은 없었겠죠. 한동안 신앙을 잃었어요. 제 오빠가 산길에서 번호판 없는 트럭에 치여 죽은 뒤에요.
 
-075. KAIO: Sinto muito, Camila. De verdade. Eu não imaginava que a senhora carregava isso, e desculpe se a minha piada com o Tijuca foi desrespeitosa no meio de uma conversa dessas.
+075. KAIO: Sinto muito, Camila. De verdade. Eu não imaginava que a senhora carregasse isso, e desculpe se a minha piada com o Tijuca foi desrespeitosa no meio de uma conversa dessas.
      카이우: 정말 유감이에요, 카밀라. 그런 걸 지고 계신 줄 몰랐어요. 이런 대화 중에 치주카 농담을 한 게 무례했다면 미안해요.
 
 076. CAMILA: Não foi, o humor me ajuda a seguir. O caminhão sem placa pertencia à rede que a gente persegue, e é por isso que eu aceito trabalhar com estrangeiros que desconfiam de mim. Eu quero que essa rede acabe, e quero ver o rosto de quem ordenou aquilo.
-     카밀라: 아니에요, 유머는 계속 가도록 도와줘요. 번호판 없던 트럭은 우리가 쫓는 조직의 것이었고, 그래서 저를 의심하는 외국인들과도 일하기로 한 거예요. 이 조직이 끝나길 바라고, 그걸 명령한 사람의 얼굴을 보고 싶어요.
+     카밀라: 아니에요, 유머가 버티게 해 줘요. 번호판 없던 트럭은 우리가 쫓는 조직의 것이었고, 그래서 저를 의심하는 외국인들과도 일하기로 한 거예요. 이 조직이 끝나길 바라고, 그걸 명령한 사람의 얼굴을 보고 싶어요.
 
 077. KAIO: Eu entendo. Então eu vou pôr as cartas na mesa também: eu não sou só consultor de logística, a senhora já sabe, e eu vim de um serviço do meu governo pra ajudar a desmontar essa rede, sem fazer espetáculo.
      카이우: 이해해요. 그럼 저도 패를 터놓을게요. 전 단순한 물류 컨설턴트가 아니고, 이미 아시겠지만 우리 정부의 기관에서 이 조직을 요란 없이 해체하도록 도우러 왔어요.
@@ -335,7 +335,7 @@
      카이우: 먹었어요, 엄마. 창구아라는 우유 달걀 수프인데 맛있었어요, 믿으세요. 춥긴 한데 기분 좋은 추위고 엄마가 가방에 넣으라고 한 외투를 입고 있어요.
 
 100. NEIDE: Que bom! Eu falei com a dona Zélia sobre a sua viagem, e ela disse que vai fazer uma oração especial pra você na novena de quinta. Disse que Deus escuta melhor quando é uma oração de mãe e de vizinha.
-     네이지: 잘됐구나! 젤리아 부인에게 네 출장 얘기를 했더니 목요일 구일기도에서 널 위해 특별 기도를 하겠다더라. 엄마와 이웃이 함께 하는 기도를 하느님이 더 잘 들으신대.
+     네이지: 잘됐구나! 젤리아 부인에게 네 출장 얘기를 했더니 목요일 9일 기도에서 널 위해 특별 기도를 하겠다더라. 엄마와 이웃이 함께 하는 기도를 하느님이 더 잘 들으신대.
 
 101. KAIO: Agradeça a ela por mim, mãe, e diga que eu aceito qualquer oração que venha com bolo. Diz também pro Seu Albino que, quando eu voltar, o próximo jogo a gente vai ver juntos, e ele vai ter que me explicar o pênalti.
      카이우: 저 대신 감사 인사 전해 주세요, 엄마. 케이크가 따라오는 기도라면 뭐든 받는다고요. 알비누 씨에게도 제가 돌아오면 다음 경기를 같이 보고 그 페널티를 설명해 달라고 해 주세요.
@@ -375,7 +375,7 @@
 112. KAIO: Gostei dela de antemão. Amanhã às sete eu pego o voo pra Santa Cruz, e depois que eu falar com o Wilmer, eu mando notícia pelo canal do Tadeu, sem enrolar.
      카이우: 벌써 마음에 드네요. 내일 7시에 산타크루스행 비행기를 타고, 윌메르와 얘기한 뒤에 타데우 채널로 소식을 보낼게요, 질질 끌지 않고요.
 
-113. HELENA: Ótimo. Boa viagem, Kaio, e use o casaco da sua mãe. Aí, e uma última coisa: eu não gosto de pessoa que consulta site de madrugada e some. Gente assim costuma voltar de dia e de crachá no peito.
+113. HELENA: Ótimo. Boa viagem, Kaio, e use o casaco da sua mãe. E uma última coisa: eu não gosto de pessoa que consulta site de madrugada e some. Gente assim costuma voltar de dia e de crachá no peito.
      엘레나: 좋아. 잘 다녀와, 카이우, 그리고 어머니 외투를 입어. 그리고 마지막으로, 새벽에 사이트를 조회하고 사라지는 사람은 마음에 안 들어. 그런 사람들은 보통 낮에 명찰을 달고 돌아오거든.
 
 
@@ -392,11 +392,11 @@
 117. KAIO: Boa. É igual ao nosso "né" e ao "tá", que um estrangeiro acha que está pedindo confirmação a cada segundo, quando é só ritmo de conversa.
      카이우: 좋네요. 우리의 "né"나 "tá"와 같네요. 외국인은 매 순간 확인을 구하는 줄 알지만 사실 대화 리듬일 뿐이죠.
 
-118. CAMILA: Perfeito. Agora, a parte séria: os sinais de segurança em Santa Cruz. O senhor vai tirar um chip local no aeroporto, e vai deixar o seu celular de trabalho no quarto, desligado. Nada de mandar mensagem pra mim, nem pra ninguém.
+118. CAMILA: Perfeito. Agora, a parte séria: os sinais de segurança em Santa Cruz. O senhor vai comprar um chip local no aeroporto, e vai deixar o seu celular de trabalho no quarto, desligado. Nada de mandar mensagem pra mim, nem pra ninguém.
      카밀라: 이제 진지한 부분이에요. 산타크루스의 보안 신호들요. 공항에서 현지 유심을 사고 업무용 휴대폰은 꺼서 방에 두세요. 저한테든 누구한테든 메시지는 보내지 마시고요.
 
 119. KAIO: Eu já estou treinado nisso. Se um plano muda de rumo, eu só uso o canal do Tadeu, e a senhora só fica sabendo quando eu voltar a Bogotá ou quando eu estiver numa situação em que o plano já é outro.
-     카이우: 훈련돼 있어요. 계획이 바뀌면 타데우 채널만 쓰고, 당신은 제가 보고타로 돌아오거나 계획이 이미 다른 것이 된 상황이 되어서야 알게 되겠죠.
+     카이우: 훈련돼 있어요. 계획이 바뀌면 타데우 채널만 쓰고, 당신은 제가 보고타로 돌아오거나 계획이 이미 달라진 상황이 되어서야 알게 되겠죠.
 
 120. CAMILA: Combinado. E mais um ponto: se o Wilmer pedir pra mudar o lugar da conversa, aceite, porque piloto assustado vive mudando de ideia. Mas não aceite entrar em carro desconhecido, nem ir a um lugar sem saída.
      카밀라: 좋아요. 하나 더, 윌메르가 대화 장소를 바꾸자고 하면 받아들이세요, 겁먹은 조종사는 마음을 자주 바꾸니까요. 하지만 모르는 차에 타거나 출구 없는 곳에 가는 건 받아들이지 마세요.
@@ -404,7 +404,7 @@
 121. KAIO: Duas regras de ouro: lugar aberto e saída dupla. Eu sei que a senhora não gosta de pegar no pé, mas eu prefiro um aviso a mais do que um funeral a mais, como diz a minha chefe.
      카이우: 황금 규칙 두 개네요. 열린 장소와 이중 출구. 당신이 잔소리를 좋아하지 않는 건 알지만 저는 장례식 하나 더보다 경고 하나 더가 낫다고요, 제 상관 말처럼요.
 
-122. CAMILA: Sua chefe parece uma mulher que eu gostaria de conhecer. Mas e o homem do boné vermelho, o que o senhor acha que ele queria? Se ele estava na cola de quem, na minha ou na sua?
+122. CAMILA: Sua chefe parece uma mulher que eu gostaria de conhecer. Mas e o homem do boné vermelho, o que o senhor acha que ele queria? Ele estava na cola de quem, de mim ou do senhor?
      카밀라: 상관 분은 제가 만나 보고 싶은 사람 같네요. 그런데 빨간 모자 남자는 뭘 원했다고 생각하세요? 그가 따라붙은 건 누구였을까요, 저, 아니면 당신?
 
 123. KAIO: Eu estou dividido. Ele reapareceu quando a gente estava junto, mas só mostrou interesse na senhora quando a gente se separou. Eu acho que ele não seguia nenhum dos dois, ele seguia um padrão: duas pessoas saindo de um café logo cedo.
@@ -419,7 +419,7 @@
 
 ### 장면 11 — 엘도라도 공항 출발장, 수요일 새벽 5시 30분 (카밀라의 배웅과 출발)
 126. CAMILA: Bom dia, parce. Eu fiz o circuito de manhã sozinha, uma hora e vinte, e o senhor pode ficar tranquilo: o corredor até a porta de embarque está limpo, e eu vi três pessoas conhecidas, mas todas do meu bairro.
-     카밀라: 좋은 아침이에요, 친구. 아침에 혼자 회로를 돌았어요. 한 시간 20분이었고, 안심하세요. 탑승구까지 통로는 깨끗해요. 아는 얼굴을 세 명 봤는데 전부 우리 동네 사람이었어요.
+     카밀라: 좋은 아침이에요, 친구. 아침에 혼자 코스를 돌았어요. 한 시간 20분이었고, 안심하세요. 탑승구까지 통로는 깨끗해요. 아는 얼굴을 세 명 봤는데 전부 우리 동네 사람이었어요.
 
 127. KAIO: Eu dormi cinco horas e meia, o que na minha profissão é quase uma temporada de férias. Estou com a mala de mão, o casaco da minha mãe e o endereço do quiosque de salteñas na cabeça.
      카이우: 5시간 반 잤어요. 제 직업에선 거의 휴가 한 시즌이죠. 기내용 가방, 어머니 외투, 머릿속에 살테냐 가판 주소가 있어요.

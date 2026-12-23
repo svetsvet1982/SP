@@ -32,7 +32,7 @@
 002. KAIO: Já estou sentado, com o café frio do hotel na mão, que é o único café que eu tenho. Começa pela boa, que eu preciso de ânimo, e depois você me destrói com a estranha.
      카이우: 이미 앉았어, 호텔의 식은 커피를 들고. 내가 가진 유일한 커피야. 좋은 소식부터 말해, 힘이 필요하니까. 그다음에 이상한 소식으로 날 부숴.
 
-003. TADEU: A boa é que o número que o recepcionista anotou não foi registrado em nome de gente nenhuma, é chip pré-pago, comprado em dinheiro em Brasília, numa banca de rodoviária. Isso a gente sabe fazer cara de culpado, mas nem sempre sabe provar.
+003. TADEU: A boa é que o número que o recepcionista anotou não foi registrado em nome de gente nenhuma, é chip pré-pago, comprado em dinheiro em Brasília, numa banca de rodoviária. Dá para desconfiar de quem foi, mas nem sempre dá para provar.
      타데우: 좋은 소식은 접수원이 적은 번호가 누구 이름으로도 등록되지 않았다는 거야. 브라질리아 버스터미널 가판대에서 현금으로 산 선불 유심이야. 이런 건 누가 범인인지 짐작은 가는데 증명하긴 어렵지.
 
 004. KAIO: E a estranha, qual é? Porque se o chip foi comprado em Brasília, e o número está aqui em Luanda, alguém levou o chip na mala, ou alguém daqui tem um primo lá.
@@ -79,7 +79,7 @@
 017. KAIO: Eu enfrento qualquer coisa que a sua esposa mande. Opa, que cheiro bom! Tem dendê, tem quiabo, tem um alho que eu sinto no peito. A minha mãe ia chorar de emoção se visse isso aqui.
      카이우: 부인이 보내신 건 뭐든 감당하죠. 와, 냄새 좋네요! 팜유, 오크라, 가슴으로 느껴지는 마늘까지. 우리 엄마가 이걸 봤으면 감격해서 우셨을 거예요.
 
-018. BELARMINO: Prove, prove, e depois me diz com franqueza, sem papas na língua, se está melhor que a da minha cunhada. Eu não saio daqui sem a sentença, que a família inteira depende de mim para a fofoca.
+018. BELARMINO: Prove, prove, e depois me diga com franqueza, sem papas na língua, se está melhor que a da minha cunhada. Eu não saio daqui sem a sentença, que a família inteira depende de mim para a fofoca.
      벨라르미누: 드셔 보세요, 그리고 거침없이 솔직하게, 처형 것보다 나은지 말해 주세요. 판결을 못 받으면 여기서 안 나갑니다. 온 가족이 소문 때문에 저한테 의지하거든요.
 
 019. KAIO: Hum, caramba, que delícia. É macio, é forte, e o dendê dá um calor que vai subindo devagar. Eu não conheço a sua cunhada, mas a sua esposa acaba de ganhar um voto no meu coração.
@@ -148,13 +148,13 @@
      타데우: 이런, 훈련인 줄 알았는데. 지도 다음으로 경로의 세 번째 단계는 역전이야. 예고 없이 방향을 바꿔, 지갑을 잊은 사람처럼 온 길을 되돌아가고 누가 같이 되돌아가는지 보는 거지.
 
 040. KAIO: Boa. E a regra dos três? Uma vez é acaso, duas vezes é coincidência, três vezes é acompanhamento. Se eu vir o mesmo rosto, o mesmo casaco ou o mesmo boné em três lugares diferentes, é sinal.
-     카이우: 좋아. 그리고 '세 번의 규칙'은? 한 번은 우연, 두 번은 일치, 세 번은 미행이지. 같은 얼굴, 같은 외투, 같은 모자가 세 곳에서 보이면 신호야.
+     카이우: 좋아. 그리고 '세 번의 규칙'은? 한 번은 우연, 두 번은 우연의 일치, 세 번은 미행이지. 같은 얼굴, 같은 외투, 같은 모자가 세 곳에서 보이면 신호야.
 
 041. TADEU: Exato. E uma coisa importante sobre comunicação: não fale no fone quando passar perto de alguém. Eu vou te mandar um toque curto na orelha, um para manga, dois para caju, e três para abacaxi.
      타데우: 정확해. 그리고 통신에서 중요한 점. 누군가 지나갈 땐 이어폰에 말하지 마. 내가 귀에 짧은 신호음을 보낼게. 한 번은 망가, 두 번은 카주, 세 번은 아바카시야.
 
 042. KAIO: Um toque, dois toques, três toques, igual a campainha da casa da minha avó. Então eu fico com o hábito da escuta, e você fica com a visão do alto. Parece um bom casamento.
-     카이우: 한 번, 두 번, 세 번, 우리 할머니 댁 초인종 같네. 그럼 난 귀로 듣는 습관을 갖고 넌 위에서 보는 시야를 갖는 거지. 좋은 결합이야.
+     카이우: 한 번, 두 번, 세 번, 우리 할머니 댁 초인종 같네. 그럼 난 귀로 듣는 습관을 갖고 넌 위에서 보는 시야를 갖는 거지. 좋은 궁합이야.
 
 043. TADEU: Casamento sem briga, e a gente ainda tem a vantagem de poder desligar o outro. Falando nisso, qual é o primeiro ponto do roteiro? Você já decorou os cinco?
      타데우: 싸움 없는 결혼이네, 게다가 상대를 끌 수도 있다는 장점까지 있고. 말 나온 김에 경로의 첫 지점은? 다섯 개 다 외웠어?
@@ -214,11 +214,11 @@
 060. KAIO: Preço de irmão, é? Então eu quero ver o pano azul com flor branca, o que está pendurado na esquerda. É para a minha esposa, que é professora, e disse que quer uma lembrança que dure.
      카이우: 형제 가격이라, 좋아요. 왼쪽에 걸린 흰 꽃 파란 천을 보고 싶어요. 교사인 아내가 오래갈 기념품이 갖고 싶다고 해서요.
 
-061. VENDEDORA: Esse é o melhor da banca, tecido grosso, cor que não desbota, e a minha avó que bordou a barra. Eu cobro oito mil, mas para o senhor, sete mil, porque o seu sotaque me faz lembrar a novela.
+061. VENDEDORA: Esse é o melhor da banca, tecido grosso, cor que não desbota, e foi a minha avó que bordou a barra. Eu cobro oito mil, mas para o senhor, sete mil, porque o seu sotaque me faz lembrar a novela.
      상인 제파: 가게 최고급이에요, 두꺼운 천, 바래지 않는 색, 가장자리는 할머니가 직접 수놓았죠. 8천인데 선생님껜 7천에 드릴게요, 억양이 연속극을 떠올리게 해서요.
 
-062. KAIO: Sete mil é muito para um professor de escola, minha senhora, mas o pano é lindo. Se eu pago cinco mil e quinhentos, a senhora vai dar o braço a torcer ou vai me deixar chorando na calçada?
-     카이우: 학교 교사에겐 7천이 크네요, 아주머니, 하지만 천은 아름답습니다. 5천 5백을 내면 한발 물러서 주시겠어요, 아니면 저를 길바닥에서 울게 두시겠어요?
+062. KAIO: Sete mil é muito para o orçamento de uma casa de professora, minha senhora, mas o pano é lindo. Se eu pago cinco mil e quinhentos, a senhora vai dar o braço a torcer ou vai me deixar chorando na calçada?
+     카이우: 교사 집 살림엔 7천이 크네요, 아주머니, 하지만 천은 아름답습니다. 5천 5백을 내면 한발 물러서 주시겠어요, 아니면 저를 길바닥에서 울게 두시겠어요?
 
 063. VENDEDORA: Ha ha, o senhor é teimoso, mas é simpático. Eu não dou o braço a torcer assim fácil, mas por causa da professora eu fecho em seis mil, e ainda ponho um lenço de brinde.
      상인 제파: 하하, 고집이 세시지만 상냥하시네요. 그렇게 쉽게 양보하진 않지만 교사 사모님을 위해 6천에 하고 손수건도 덤으로 드릴게요.
@@ -229,7 +229,7 @@
 065. KAIO: Seis mil e o lenço, fechado. Mas eu quero ver outras coisas antes de pagar, se a senhora me deixar dar uma volta pela banca. A feira é grande e eu gosto de olhar tudo com calma.
      카이우: 6천에 손수건 포함, 좋아요. 하지만 계산 전에 다른 것도 보고 싶은데, 가판대를 한 바퀴 돌아봐도 될까요? 시장이 커서 천천히 다 보고 싶어요.
 
-066. VENDEDORA: Pode olhar, pode olhar, a banca é do tamanho do coração. Mas o senhor tem que cuidar da carteira, que aqui no meio da feira tem gente de dedo ligeiro, tanto turista quanto local, visse?
+066. VENDEDORA: Pode olhar, pode olhar, a banca é do tamanho do coração. Mas o senhor tem que cuidar da carteira, que aqui no meio da feira tem gente de dedo ligeiro, tanto turista quanto local, ouviu?
      상인 제파: 보세요, 보세요, 가판대는 마음만큼 큽니다. 하지만 지갑 조심하세요, 시장 한복판엔 손 빠른 사람이 있어요, 관광객도 현지인도요, 알죠?
 
 067. KAIO: Cuido, cuido. Aliás, a senhora conhece aquele senhor de boné cinza que está perto da banca de frutas? Ele me parece familiar, e eu estou tentando lembrar onde já o vi.
@@ -265,25 +265,25 @@
      카이우: 안녕하세요, 안쪽 자리와 오늘의 요리 부탁합니다. 오늘 메뉴는 뭐고, 텔레비전에서 하는 저 경기는 누가 뛰는 건가요?
 
 077. GARÇOM: Hoje temos calulu de peixe com funge, e o jogo é do campeonato daqui, Atlético Sol Nascente contra a Estrela da Baía. Está dois a um para a Estrela, e a bancada do bar já quer brigar com o árbitro.
-     웨이터: 오늘은 생선 칼룰루와 퓨니가 있고, 경기는 여기 리그의 아틀레치쿠 솔 나센치와 에스트렐라 다 바이아예요. 에스트렐라가 2대 1로 앞서 있고 바 손님들은 벌써 심판과 싸우고 싶어 합니다.
+     웨이터: 오늘은 생선 칼룰루와 푼지가 있고, 경기는 여기 리그의 아틀레치쿠 솔 나센치와 에스트렐라 다 바이아예요. 에스트렐라가 2대 1로 앞서 있고 바 손님들은 벌써 심판과 싸우고 싶어 합니다.
 
 078. KAIO: Calulu de peixe com funge e um guaraná, por favor. E me diga uma coisa: o senhor torce para qual? Porque no Brasil a gente nunca pergunta o nome da mulher antes de saber o time do homem.
-     카이우: 생선 칼룰루와 퓨니, 과라나 하나 주세요. 그런데 어느 팀을 응원하세요? 브라질에선 남자의 팀을 알기 전엔 아내 이름도 안 묻거든요.
+     카이우: 생선 칼룰루와 푼지, 과라나 하나 주세요. 그런데 어느 팀을 응원하세요? 브라질에선 남자의 팀을 알기 전엔 아내 이름도 안 묻거든요.
 
 079. GARÇOM: Eu sou Sol Nascente de berço, senhor, e hoje o meu time está a levar uma lição. O árbitro roubou um pênalti no primeiro tempo, e é por isso que eu estou com a pressão alta.
      웨이터: 전 날 때부터 솔 나센치 팬입니다. 오늘은 우리 팀이 한 수 배우고 있어요. 심판이 전반에 페널티를 훔쳤고 그래서 제 혈압이 높습니다.
 
 080. KAIO: Pênalti roubado é a causa de metade das brigas de bar do mundo. No meu time, o Tijuca Atlético, o Azulão, a gente reclama do juiz até quando ganha. É um esporte de família.
-     카이우: 도둑맞은 페널티는 세계 바 싸움의 절반 원인이죠. 제 팀 티주카 아틀레치쿠, 아즐랑에선 이겨도 심판 탓을 해요. 집안 스포츠죠.
+     카이우: 도둑맞은 페널티는 세계 바 싸움의 절반 원인이죠. 제 팀 치주카 아틀레치쿠, 아줄랑에선 이겨도 심판 탓을 해요. 집안 스포츠죠.
 
 081. GARÇOM: Tijuca? Nunca ouvi falar. Mas aqui no balcão tem um senhor que sabe tudo do futebol brasileiro, é o seu Marcolino. Seu Marcolino, venha cá, tem um carioca que diz que torce por um time chamado Azulão!
-     웨이터: 티주카요? 들어 본 적 없네요. 하지만 여기 카운터에 브라질 축구를 다 아는 분이 있어요, 마르콜리누 씨. 마르콜리누 씨, 이리 오세요, 아즐랑이라는 팀을 응원한다는 카리오카가 있어요!
+     웨이터: 치주카요? 들어 본 적 없네요. 하지만 여기 카운터에 브라질 축구를 다 아는 분이 있어요, 마르콜리누 씨. 마르콜리누 씨, 이리 오세요, 아줄랑이라는 팀을 응원한다는 카리오카가 있어요!
 
 082. KAIO: Calma, calma, não precisa chamar a plateia. O Azulão é pequeno, é modesto, ganhou a taça uma vez e até hoje a minha mãe conta para a vizinhança. Mas o amor é o mesmo de qualquer grande clube.
-     카이우: 진정하세요, 관객까지 부를 필요 없어요. 아즐랑은 작고 소박하고, 한 번 컵을 들었는데 우리 엄마는 지금도 이웃들에게 그 얘길 하세요. 하지만 사랑은 어느 명문 팀 못지않습니다.
+     카이우: 진정하세요, 관객까지 부를 필요 없어요. 아줄랑은 작고 소박하고, 한 번 컵을 들었는데 우리 엄마는 지금도 이웃들에게 그 얘길 하세요. 하지만 사랑은 어느 명문 팀 못지않습니다.
 
 083. GARÇOM: O senhor falou bem, que clube pequeno é onde o torcedor sofre de verdade. Aqui está o seu calulu, quente, e se quiser repetir o funge, é só gritar, que eu estou escutando entre o gol e o grito.
-     웨이터: 말씀 잘하셨네요, 작은 팀이야말로 팬이 진짜로 고생하는 곳이죠. 여기 칼룰루 뜨겁게 나왔고, 퓨니 더 원하시면 외치세요, 골과 함성 사이로 들을게요.
+     웨이터: 말씀 잘하셨네요, 작은 팀이야말로 팬이 진짜로 고생하는 곳이죠. 여기 칼룰루 뜨겁게 나왔고, 푼지 더 원하시면 외치세요, 골과 함성 사이로 들을게요.
 
 084. TADEU: Caju, caju. O boné cinza acabou de passar de novo pela janela do bar, agora do lado oposto, na calçada. É a terceira vez, Kaio. Não olhe, não vire a cabeça, só continue comendo.
      타데우: 카주, 카주. 회색 모자가 방금 다시 바 창문 앞을 지나갔어, 이번엔 반대편 보도에서. 세 번째야, 카이우. 쳐다보지 마, 고개 돌리지 말고 그냥 계속 먹어.
@@ -326,7 +326,7 @@
 096. TADEU: Visse? Eu deixo um bilhete anônimo para o gerente dizendo que foi manutenção da rede. Eu sou criativo, mas não sou bandido. Agora vai descansar uma hora, tomar um banho e comer uma fruta.
      타데우: 알았지? 지배인께 네트워크 정비였다는 익명 메모를 남겨 둘게. 난 창의적이지만 범죄자는 아니야. 이제 한 시간 쉬고, 샤워하고, 과일 좀 먹어.
 
-097. KAIO: Com carinho, eu como a manga, que hoje é código de segurança e sobremesa ao mesmo tempo. Mas antes, deixa eu passar o plano para a chefe, só uma mensagem curta no canal.
+097. KAIO: Com prazer, eu como a manga, que hoje é código de segurança e sobremesa ao mesmo tempo. Mas antes, deixa eu passar o plano para a chefe, só uma mensagem curta no canal.
      카이우: 기꺼이 망고를 먹지, 오늘은 보안 암호이자 디저트니까. 그 전에 팀장님께 계획을 전달할게, 채널로 짧게 한 줄만.
 
 098. TADEU: Passa, mas não conte o plano todo, que eu conheço a dona Helena: se ela souber que o seu único apoio é um chip de câmera e um bilhete anônimo, ela vai querer cancelar a missão.
@@ -377,10 +377,10 @@
      카이우: 초대 감사합니다, 박사님. 갈 수 있도록 최선을 다하겠습니다. 하나만 말씀해 주세요. 제가 지금 미행당하고 있다고 생각할 이유가 있으십니까?
 
 113. INÊS: Tenho um motivo, sim: o meu escritório recebeu uma visita, ontem, de um homem que se apresentou como auditor e que perguntou pelo nome do senhor. Eu disse que não conhecia ninguém com esse nome.
-     이네스: 있습니다. 어제 제 사무실에 감사원이라 소개한 남자가 방문해서 선생님 이름을 물었어요. 그런 이름은 모른다고 했습니다.
+     이네스: 있습니다. 어제 제 사무실에 감사관이라 소개한 남자가 방문해서 선생님 이름을 물었어요. 그런 이름은 모른다고 했습니다.
 
 114. KAIO: Auditor que pergunta o meu nome, e eu aqui sendo seguido por um boné cinza. A senhora tem razão, tem coisa demais acontecendo. Boa noite, doutora, e obrigado pelo aviso.
-     카이우: 제 이름을 묻는 감사원이라, 그리고 전 회색 모자에게 미행당하고. 맞는 말씀이에요, 일이 너무 많이 일어나고 있네요. 안녕히 주무세요, 박사님, 경고 감사합니다.
+     카이우: 제 이름을 묻는 감사관이라, 그리고 전 회색 모자에게 미행당하고. 맞는 말씀이에요, 일이 너무 많이 일어나고 있네요. 안녕히 주무세요, 박사님, 경고 감사합니다.
 
 
 ### 장면 9 — 루안다, 옛 시장 앞 광장, 밤 9시 (카이우가 음발라를 만난다)
@@ -388,7 +388,7 @@
      타데우: 망가, 망가, 망가. 경로는 깨끗해. 회색 모자는 8시 10분까지 호텔에 있다가 택시를 타고 반대쪽으로 갔어. 9시까지 3분 여유가 있어.
 
 116. KAIO: Recebido. Estou em frente ao mercado velho, com a luz fraca de um poste e um cachorro magro me olhando como se eu devesse dinheiro. A praça está quase vazia, só tem um vendedor de castanha.
-     카이우: 수신. 옛 시장 앞이고 가로등 불빛은 약하고 마른 개가 내가 돈이라도 빚진 듯 쳐다보고 있어. 광장은 거의 비었고 밤 파는 상인만 있어.
+     카이우: 수신. 옛 시장 앞이고 가로등 불빛은 약하고 마른 개가 내가 돈이라도 빚진 듯 쳐다보고 있어. 광장은 거의 비었고 견과 파는 상인만 있어.
 
 117. TADEU: Seu pulso está acelerado, pelo monitor do relógio, uns cem batimentos. Respire fundo, expire devagar, e não olhe para as janelas. Quem vem ao encontro de cabeça erguida chega em paz.
      타데우: 시계 모니터로 보니 맥박이 빨라, 한 100 정도야. 숨을 깊게 들이쉬고 천천히 내쉬어. 창문은 쳐다보지 마. 고개 들고 만나러 오는 사람이 편안히 도착하는 법이야.

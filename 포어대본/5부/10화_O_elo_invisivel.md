@@ -23,7 +23,7 @@
 
 ## 대본
 
-### 장면 1 — 브라질리아, ABIN 안전가옥 사무실, 화요일 아침 (엘레나가 카이우와 타데우에게 교회 잡잡 망 문제와 컷아웃 접촉 계획을 설명한다)
+### 장면 1 — 브라질리아, ABIN 안전가옥 사무실, 화요일 아침 (엘레나가 카이우와 타데우에게 교회 메신저 망 문제와 컷아웃 접촉 계획을 설명한다)
 001. HELENA: Bom dia. Antes de qualquer coisa, vamos relembrar onde paramos na semana passada: o áudio falso que atribuíram ao Heitor Azevedo foi derrubado em dois dias, mas as cópias continuaram circulando em grupos de igreja.
      엘레나: 좋은 아침입니다. 먼저 지난주에 어디까지 했는지 짚고 갑시다. 에이토르 아제베두의 것이라며 퍼진 가짜 음성은 이틀 만에 내려갔지만, 복사본은 계속 교회 단체방을 돌고 있어요.
 
@@ -34,7 +34,7 @@
      카이우: 그럼 이름과 작은 거짓말은 인정하고 나머지는 진실로 둘게요. 그게 최고의 위장이니까요. 오히려 더 쉬워요. 태어난 적 없는 남자의 생일을 더는 기억하지 않아도 되니까요.
 
 004. TADEU: Isso mesmo, chefe. Eu mapeei quarenta e dois grupos, e o que me deixou arretado de curioso é que todos recebem a mensagem quase no mesmo minuto, sempre depois das dez da noite, visse?
-     타데우: 맞습니다, 팀장님. 제가 단체방 마흔두 개를 지도로 그렸는데, 놀라운 건 전부 거의 같은 분 단위에 메시지를 받는다는 겁니다. 늘 밤 열 시 이후고요.
+     타데우: 맞습니다, 팀장님. 제가 단체방 마흔두 개를 추적해 정리했는데, 놀라운 건 전부 거의 같은 분 단위에 메시지를 받는다는 겁니다. 늘 밤 열 시 이후고요.
 
 005. KAIO: Então não é gente espalhando por conta própria, é distribuição organizada. Alguém aperta um botão e a mensagem cai nos celulares como se fosse uma entrega de padaria.
      카이우: 그러니까 사람들이 알아서 퍼 나르는 게 아니라 조직적인 배포라는 거네요. 누가 버튼을 누르면 빵집 배달처럼 휴대폰마다 메시지가 떨어지는 거죠.
@@ -42,7 +42,7 @@
 006. HELENA: Uai, é essa a hipótese. E tem um detalhe que me incomoda: em trinta e um desses grupos, a primeira pessoa a repassar é a mesma, o Pastor Elias Montenegro, da Igreja Caminho Aberto, na zona leste de São Paulo.
      엘레나: 그렇죠, 그게 가설이에요. 그런데 마음에 걸리는 게 있어요. 그 단체방 서른한 곳에서 맨 처음 전달하는 사람이 같은 사람입니다. 상파울루 동부의 카미뉴 아베르투 교회 엘리아스 몬테네그루 목사요.
 
-007. KAIO: Pastor Elias eu já conheço, doutora: ele me recebeu duas vezes, uma antes do boletim e outra como Renato. O que diz que ama o povo e que reza todo dia pelos eleitores. Eu vi o culto dele na internet também, e a congregação parece gente séria e trabalhadora.
+007. KAIO: Pastor Elias eu já conheço, doutora: ele me recebeu duas vezes, uma antes do boletim e outra como Renato. Aquele que diz que ama o povo e que reza todo dia pelos eleitores. Eu vi o culto dele na internet também, e a congregação parece gente séria e trabalhadora.
      카이우: 엘리아스 목사님은 이미 알아요, 박사님. 두 번 맞아 주셨어요. 속보 전에 한 번, 레나투로 한 번이요. 국민을 사랑하고 매일 유권자를 위해 기도한다는 분이죠. 온라인으로도 예배를 봤는데 신도들이 성실하고 진지한 분들 같더군요.
 
 008. HELENA: Exatamente por isso precisamos pisar em ovos. Se ele for um criminoso, é um criminoso muito raro. Se for um homem de boa-fé que está sendo usado, e a gente o assusta, perdemos a única ponta do fio que temos.
@@ -52,10 +52,10 @@
      타데우: 또 하나 있어, 카이우. 에이토르 캠프 사람들도 그 목사를 지켜보고 있어. 네가 교회에 들어가는 걸 누가 보면 이틀 안에 어느 단체방에든 지어낸 설명이 붙은 네 사진이 올라올 거야.
 
 010. HELENA: Por isso você não vai falar com ele. Vamos usar um cutout, quer dizer, um intermediário. A Zilda Peixoto trabalha na secretaria da igreja há onze anos e foi minha colaboradora em Goiânia, muito tempo atrás.
-     엘레나: 그래서 자네가 직접 말하지 않을 거예요. 컷아웃, 즉 중개인을 씁니다. 질다 페이쇼투는 교회 사무실에서 11년째 일하고 있고, 아주 오래전 고이아니아에서 내 협조자였어요.
+     엘레나: 그래서 당신이 직접 말하지 않을 거예요. 컷아웃, 즉 중개인을 씁니다. 질다 페이쇼투는 교회 사무실에서 11년째 일하고 있고, 아주 오래전 고이아니아에서 내 협조자였어요.
 
-011. KAIO: Desculpa a pergunta, dona Helena, mas ela sabe quem a gente é? Eu preciso entender até onde ela vai nesse trabalho, porque não gosto de colocar uma senhora comum no meio de uma coisa dessas.
-     카이우: 이런 질문 죄송합니다, 엘레나 팀장님. 그분은 우리가 누군지 아나요? 그분이 이 일에서 어디까지 관여하는지 알아야겠어요. 평범한 분을 이런 일 한가운데 세우는 건 마음이 편치 않아서요.
+011. KAIO: Desculpa a pergunta, doutora Helena, mas ela sabe quem a gente é? Eu preciso entender até onde ela vai nesse trabalho, porque não gosto de colocar uma senhora comum no meio de uma coisa dessas.
+     카이우: 이런 질문 죄송합니다, 박사님. 그분은 우리가 누군지 아나요? 그분이 이 일에서 어디까지 관여하는지 알아야겠어요. 평범한 분을 이런 일 한가운데 세우는 건 마음이 편치 않아서요.
 
 012. HELENA: Ela sabe o mínimo. Sabe que o assunto é a integridade da eleição, sabe que o pastor não é o alvo e sabe que pode dizer não a qualquer momento. A regra de ouro do cutout é essa: ele nunca conhece o plano inteiro.
      엘레나: 최소한만 알아요. 주제가 선거의 무결성이라는 것, 목사가 표적이 아니라는 것, 그리고 언제든 거절할 수 있다는 것. 컷아웃의 황금률이 그거예요. 중개인은 계획 전체를 절대 모릅니다.
@@ -110,8 +110,8 @@
      카이우: 엄마는 곧장 천국행이에요, 경유 없이. 자, 엄마, 공항에 도착했어요. 오늘 밤에 전화할게요. 포크랑 나이프 쓰는 진짜 저녁을 먹겠다고 약속해요.
 
 ### 장면 3 — 상파울루, 호텔 방, 화요일 저녁 (타데우와 영상 통화로 신호 체계와 접선 규칙을 점검한다)
-029. TADEU: Boa noite, meu irmão. Cheguei do aeroporto agora, e a conexão do hotel está um trem lento, mas eu usei a rede segura que a gente combinou, então fica tranquilo.
-     타데우: 좋은 밤이야, 형제. 방금 공항에서 도착했어. 호텔 연결이 느려 터졌지만 우리가 정한 보안망을 썼으니 걱정 마.
+029. TADEU: Boa noite, meu irmão. Cheguei do aeroporto agora, e a conexão do hotel está uma lesma, mas eu usei a rede segura que a gente combinou, então fica tranquilo.
+     타데우: 좋은 밤이야, 친구. 방금 공항에서 도착했어. 호텔 연결이 느려 터졌지만 우리가 정한 보안망을 썼으니 걱정 마.
 
 030. KAIO: Boa noite, Tadeu. Eu estou olhando a vitrine da padaria pela janela. A vela ainda não está acesa, o que quer dizer que a Zilda ainda não chegou em casa ou ainda não decidiu se vai falar comigo.
      카이우: 안녕, 타데우. 창밖으로 빵집 진열창을 보고 있어. 촛불이 아직 안 켜졌어. 그러니까 질다 씨가 아직 집에 안 왔거나, 나랑 이야기할지 아직 결정 못 했다는 뜻이야.
@@ -141,7 +141,7 @@
      카이우: 웃었어, 웃었다고. 어, 지금 촛불이 켜졌어. 진열창 구석에 아주 작은 노란 불이야. 질다 씨가 이야기하기로 했네.
 
 039. TADEU: Então vai com Deus, meu irmão, e deixa o celular aqui no hotel, só com o rádio simples de emergência no bolso. Qualquer coisa estranha, você usa a palavra "feriado" e eu aciono a Helena.
-     타데우: 그럼 잘 다녀와, 형제. 휴대폰은 호텔에 두고 간단한 비상 무전기만 주머니에 넣고 가. 이상한 게 있으면 "공휴일"이라는 단어를 써. 그러면 내가 엘레나 팀장님을 부를게.
+     타데우: 그럼 잘 다녀와, 친구. 휴대폰은 호텔에 두고 간단한 비상 무전기만 주머니에 넣고 가. 이상한 게 있으면 "공휴일"이라는 단어를 써. 그러면 내가 엘레나 팀장님을 부를게.
 
 040. KAIO: Fechado. Feriado é a palavra. Se eu disser que amanhã é feriado e ainda tenho muito trabalho, você já sabe que o problema é sério.
      카이우: 좋아. 공휴일이 암호구나. 내가 내일이 공휴일인데도 할 일이 많다고 하면 심각한 문제라는 거 알겠지.
@@ -151,13 +151,13 @@
 
 ### 장면 4 — 상파울루, 파드카리아 안쪽 테이블, 화요일 밤 (카이우가 컷아웃 질다 페이쇼투를 처음 만난다)
 042. ZILDA: O senhor deve ser o rapaz que a dona Helena mandou. Pode sentar. Eu pedi um café com leite e um pão na chapa, e digo logo que o pão de hoje está quente.
-     질다: 선생이 엘레나 씨가 보낸 청년이시죠. 앉으세요. 카페라테랑 구운 빵을 시켰는데, 먼저 말씀드리자면 오늘 빵은 따끈해요.
+     질다: 그쪽이 엘레나 씨가 보낸 청년이시죠. 앉으세요. 카페라테랑 구운 빵을 시켰는데, 먼저 말씀드리자면 오늘 빵은 따끈해요.
 
 043. KAIO: Boa noite, dona Zilda. Que bom ouvir isso. Eu me chamo Kaio, e agradeço de coração a senhora ter vindo, porque eu sei que o pedido que a gente fez não é pequeno.
      카이우: 안녕하세요, 질다 부인. 그 말씀 들으니 다행입니다. 저는 카이우입니다. 와 주셔서 진심으로 감사해요. 저희가 드린 부탁이 작지 않다는 걸 알거든요.
 
 044. ZILDA: Eu dei aula de matemática durante vinte e oito anos, meu filho, e aprendi que nenhum pedido é pequeno quando alguém tem medo. O senhor está com medo?
-     질다: 나는 28년 동안 수학을 가르쳤어요, 젊은이. 누가 두려워할 때는 어떤 부탁도 작지 않다는 걸 배웠지요. 선생은 두려워하세요?
+     질다: 나는 28년 동안 수학을 가르쳤어요, 젊은이. 누가 두려워할 때는 어떤 부탁도 작지 않다는 걸 배웠지요. 지금 무서운가요?
 
 045. KAIO: Um pouco, para ser sincero. Não de ter que falar com a senhora, mas de fazer algo que acabe machucando gente de bem. Por isso eu prefiro ser claro desde o começo sobre o que eu quero e o que não quero.
      카이우: 솔직히 조금요. 부인과 이야기하는 게 아니라, 선한 사람들을 다치게 하는 일을 하게 될까 봐요. 그래서 처음부터 제가 원하는 것과 원하지 않는 것을 분명히 하고 싶습니다.
@@ -206,7 +206,7 @@
      질다: 그 자매가 읽은 글은 어디서 왔나요? 친구로서 묻는 거예요, 목사님. 참견하려는 건 아니지만 밤마다 많은 걸 전달하시는 게 보이고, 저도 몇 개 받았거든요.
 
 060. ELIAS: Eu repasso o que o irmão Cláudio, do conselho, me manda. Ele diz que vem de um grupo chamado "Voz do Povo", feito por pastores de várias cidades para proteger as famílias. Pareceu-me coisa de bem.
-     엘리아스: 협의회의 클라우지우 형제가 보내 주는 걸 전달합니다. 가정을 지키려고 여러 도시 목사들이 만든 "민중의 목소리"라는 모임에서 온다고 하더군요. 좋은 일처럼 보였어요.
+     엘리아스: 운영위원회의 클라우지우 형제가 보내 주는 걸 전달합니다. 가정을 지키려고 여러 도시 목사들이 만든 "민중의 목소리"라는 모임에서 온다고 하더군요. 좋은 일처럼 보였어요.
 
 061. ZILDA: E o irmão Cláudio conhece essas pessoas? Já viu o rosto de alguém desse grupo, ou eles falam só por mensagem?
      질다: 그럼 클라우지우 형제는 그 사람들을 아나요? 그 모임 사람 얼굴을 본 적이 있나요, 아니면 메시지로만 이야기하나요?
@@ -252,10 +252,10 @@
      카이우: 안녕하세요, 질다 부인. 괜찮으세요? 주무셨어요? 이 모든 걸 혼자 짊어지시기엔 너무 무겁지 않았나 계속 생각했습니다.
 
 075. ZILDA: Eu dormi como uma criança, porque a minha consciência está limpa. Vou responder suas três perguntas na ordem: primeiro, o texto chega por um irmão do conselho, o Cláudio, que o recebe de um grupo chamado "Voz do Povo".
-     질다: 아이처럼 잤어요, 양심이 깨끗하니까요. 세 질문에 순서대로 답할게요. 첫째, 글은 협의회의 클라우지우 형제를 통해 오고, 그는 "민중의 목소리"라는 모임에서 받습니다.
+     질다: 아이처럼 잤어요, 양심이 깨끗하니까요. 세 질문에 순서대로 답할게요. 첫째, 글은 운영위원회의 클라우지우 형제를 통해 오고, 그는 "민중의 목소리"라는 모임에서 받습니다.
 
 076. KAIO: Anotado de cabeça. "Voz do Povo", via irmão Cláudio. Já é um começo, porque se eu conseguir chegar ao Cláudio, consigo puxar o fio da meada até o administrador do grupo.
-     카이우: 머릿속에 적었습니다. 클라우지우 형제를 거친 "민중의 목소리". 벌써 시작이네요. 클라우지우 씨에게 닿으면 그 단체방 관리자까지 실마리를 잡아 당길 수 있으니까요.
+     카이우: 머릿속에 적었습니다. 클라우지우 형제를 거친 "민중의 목소리". 벌써 시작이네요. 클라우지우 씨에게 닿으면 그 단체방 관리자까지 실마리를 잡아당길 수 있으니까요.
 
 077. ZILDA: Segunda resposta: quem paga a rádio é o Instituto Fé e Futuro, que apareceu em março. Terceira: veio um moço de terno cinza, que não disse o nome completo, e falou em "organizar a conversa" antes das eleições.
      질다: 둘째 답. 라디오 비용은 3월에 나타난 페 이 푸투루 재단이 냅니다. 셋째, 회색 정장의 청년이 왔는데 전체 이름은 말하지 않았고 선거 전에 "대화를 정리"하자고 했어요.
@@ -264,7 +264,7 @@
      카이우: 회색 정장, 신생 재단, 그리고 명령을 감추는 고운 말. 정말 훌륭한 일을 해 주셨습니다. 이제 실제 위험이 생겼으니 더는 알아보지 말아 주세요.
 
 079. ZILDA: O senhor está me mandando para casa como se eu fosse uma menina. Eu vou obedecer, mas lembre-se de uma coisa: o pastor Elias disse que quer ajudar. Ele só não sabe como.
-     질다: 나를 계집아이처럼 집으로 돌려보내시는군요. 따르겠지만 하나만 기억하세요. 엘리아스 목사님은 돕고 싶다고 하셨어요. 방법을 모를 뿐이에요.
+     질다: 나를 어린애처럼 집으로 돌려보내시는군요. 따르겠지만 하나만 기억하세요. 엘리아스 목사님은 돕고 싶다고 하셨어요. 방법을 모를 뿐이에요.
 
 080. KAIO: Eu me lembro, e isso é importante. Vá com cuidado, e pode ficar com este bilhete de metrô que ainda tem quatro viagens. Quando a senhora precisar de mim, acende a vela de novo, e eu apareço.
      카이우: 기억하겠습니다, 아주 중요한 얘기네요. 조심히 가시고, 아직 네 번 남은 이 지하철표를 가지세요. 필요하시면 다시 촛불을 켜세요. 제가 나타나겠습니다.
@@ -276,7 +276,7 @@
      카이우: 알았어. 전체 경로로 갈게. 세(Sé) 역에서 내려 노선 갈아타고, 다른 계단으로 나와서 신발 가게에 들어가 유리에 비친 걸 볼 거야. 오토바이가 다시 나타나면 약속한 단어를 말할게.
 
 083. TADEU: Feito. E, meu irmão, ande como quem não tem pressa nenhuma, tá? Quem olha o relógio demais chama atenção, e quem fica olhando para trás chama mais ainda.
-     타데우: 알았어. 그리고 형제, 급할 것 없는 사람처럼 걸어, 알겠지? 시계를 자꾸 보면 눈에 띄고, 뒤를 자꾸 돌아보면 더 눈에 띄거든.
+     타데우: 알았어. 그리고 친구, 급할 것 없는 사람처럼 걸어, 알겠지? 시계를 자꾸 보면 눈에 띄고, 뒤를 자꾸 돌아보면 더 눈에 띄거든.
 
 084. KAIO: Anotado. Estou na loja de sapatos agora. No reflexo, eu vejo um homem de boné azul parado do outro lado da rua, mexendo no celular sem digitar nada. Vou testar: entro no provador e saio pelo fundo.
      카이우: 알겠어. 지금 신발 가게야. 유리에 파란 모자 쓴 남자가 길 건너에 서서 아무것도 입력하지 않고 휴대폰만 만지는 게 보여. 시험해 볼게. 탈의실에 들어갔다가 뒷문으로 나갈 거야.
@@ -285,7 +285,7 @@
      타데우: 카메라로 파란 모자가 네 쪽으로 걸음을 재촉하는 게 보여. 전혀 우연이 아니야. 뒷문으로 나가서 상가 에스컬레이터를 타고 올라가, 거기 사람이 많아.
 
 086. KAIO: Estou subindo. Boné azul perdeu o meu rastro no corredor, mas ele falou com alguém pelo ponto no ouvido. Quer dizer que são pelo menos dois. Eu volto ao hotel por outro caminho, e hoje não encontro mais ninguém.
-     카이우: 올라가는 중이야. 파란 모자는 복도에서 날 놓쳤는데 귀에 꽂은 장치로 누군가에게 말했어. 적어도 둘이라는 뜻이야. 다른 길로 호텔에 돌아갈게. 오늘은 더 아무도 안 만나.
+     카이우: 올라가는 중이야. 파란 모자는 복도에서 날 놓쳤는데 귀에 꽂은 장치로 누군가에게 말했어. 적어도 둘이라는 뜻이야. 다른 길로 호텔에 돌아갈게. 오늘은 더 이상 아무도 안 만날 거야.
 
 ### 장면 7 — 상파울루, 에이토르 후보 선거 캠프 사무실, 목요일 오후 (호자나가 카이우를 불러 캠프 내부 유출을 의심한다고 말한다)
 087. ROSANA: Entra, Kaio, e fecha a porta. Eu preciso conversar com você sem a minha equipe ouvindo, porque nos últimos dias eu comecei a desconfiar até do café da copa.
@@ -295,7 +295,7 @@
      카이우: 안녕, 호자나. 피곤해 보여. 에이토르의 가짜 음성이 동부 지역 수치를 떨어뜨렸고 언론이 너희한테 달라붙었다고 들었어.
 
 089. ROSANA: Caiu quatro pontos em uma semana, e nenhuma pesquisa interna explica isso. Eu faço campanha há vinte anos e sei reconhecer um problema comum. Isto aqui não é problema comum, é alguém fabricando um inimigo para o Heitor.
-     호자나: 일주일에 4포인트 떨어졌어. 내부 조사로는 설명이 안 돼. 20년 캠페인을 했으니 흔한 문제는 알아봐. 이건 흔한 문제가 아니야. 누군가 에이토르를 위해 적을 만들어 내고 있어.
+     호자나: 일주일에 4포인트 떨어졌어. 내부 조사로는 설명이 안 돼. 20년 캠페인을 했으니 흔한 문제는 알아봐. 이건 흔한 문제가 아니야. 누군가 에이토르에게 적을 만들어 붙이고 있어.
 
 090. KAIO: Um inimigo fabricado costuma ter pistas. Por exemplo: horário fixo de disparo, textos com o mesmo erro de português, nomes de grupo que aparecem e somem. Você viu algo assim?
      카이우: 만들어진 적에겐 보통 단서가 있어. 예를 들어 정해진 발송 시간, 똑같은 맞춤법 오류가 있는 글, 나타났다 사라지는 단체방 이름. 그런 거 봤어?
@@ -307,7 +307,7 @@
      카이우: 여섯 명이면 작은 집단이라 오히려 도움이 돼. 이름을 주면 누가 어디에, 몇 시에, 어떤 기기로 있었는지 대조해 볼 수 있어. 아무도 고발하지 않고 보기만 할게.
 
 093. ROSANA: Eu não vou lhe dar os nomes ainda. Eu ainda não sei direito de que lado você está, Kaio, e uma estrategista que entrega a lista dos suspeitos à pessoa errada acaba sem emprego e sem campanha.
-     호자나: 아직은 이름 안 줄 거야. 네가 어느 편인지 아직 정확히 모르겠어, 카이우. 의심 가는 목록을 엉뚱한 사람에게 넘기는 전략가는 일도 캠페인도 잃어.
+     호자나: 아직은 이름 안 줄 거야. 네가 어느 편인지 아직 정확히 모르겠어, 카이우. 용의자 목록을 엉뚱한 사람에게 넘기는 전략가는 일도 캠페인도 잃어.
 
 094. KAIO: Justo. Eu também não entregaria. Mas eu posso lhe dar algo em troca: o horário de disparo, depois das dez da noite, sempre no mesmo minuto, parece ter sido planejado por alguém que conhece bem o ritmo de uma redação.
      카이우: 맞는 말이야. 나라도 안 줘. 대신 이걸 줄게. 밤 열 시 이후, 늘 같은 분에 발송되는 건 편집국의 리듬을 잘 아는 누군가가 계획한 것처럼 보여.
@@ -374,14 +374,14 @@
      두두: 강아지 사진이 구조 신호라니, 마음에 들어! 하루 종일 내 키보드 위에 올라가 있는 푸들 볼리냐가 있어. 걔가 비밀 요원이 되겠네.
 
 115. KAIO: O Bolinha merece uma medalha. Então combinado: você aceita, atrasa, e me manda tudo o que o Relojoeiro enviar, com o horário exato. Eu quero cada mensagem de cabo a rabo, sem apagar nada.
-     카이우: 볼리냐는 훈장을 받아야겠다. 그럼 합의했다. 받아들이고, 지연시키고, 시계공이 보내는 건 정확한 시간과 함께 전부 보내. 한 건도 지우지 말고 처음부터 끝까지 다 원해.
+     카이우: 볼리냐는 훈장을 받아야겠다. 그럼 정한 거다. 받아들이고, 지연시키고, 시계공이 보내는 건 정확한 시간과 함께 전부 보내. 한 건도 지우지 말고 처음부터 끝까지 다 보내 줘.
 
 ### 장면 9 — 브라질리아와 상파울루, 보안 통화와 호텔 방, 목요일 밤 (엘레나에게 진행을 보고하고, 하나의 새 위협이 나타난다)
 116. HELENA: Boa noite, Kaio. Eu li o resumo do Tadeu sobre a moto e o homem de boné azul, e queria ouvir de você, porque o que importa para mim é a sua leitura, e não o relatório.
-     엘레나: 안녕, 카이우. 오토바이와 파란 모자 남자에 대한 타데우의 요약은 읽었어요. 자네한테 직접 듣고 싶어요. 나한테 중요한 건 보고서가 아니라 자네의 판단이니까.
+     엘레나: 안녕, 카이우. 오토바이와 파란 모자 남자에 대한 타데우의 요약은 읽었어요. 당신한테 직접 듣고 싶어요. 나한테 중요한 건 보고서가 아니라 당신의 판단이니까.
 
-117. KAIO: Boa noite, dona Helena. Minha leitura é que alguém ficou de olho na Zilda, ou em mim, ou nos dois. O homem de boné tinha ponto no ouvido e passou a informação para outra pessoa, então não era curioso, era equipe.
-     카이우: 안녕하세요, 엘레나 팀장님. 제 판단은 누군가 질다 씨나 저, 혹은 둘 다를 지켜봤다는 겁니다. 파란 모자는 귀에 장치가 있었고 다른 사람에게 전달했어요. 호기심 많은 사람이 아니라 팀이었습니다.
+117. KAIO: Boa noite, doutora Helena. Minha leitura é que alguém ficou de olho na Zilda, ou em mim, ou nos dois. O homem de boné tinha ponto no ouvido e passou a informação para outra pessoa, então não era curioso, era equipe.
+     카이우: 안녕하세요, 박사님. 제 판단은 누군가 질다 씨나 저, 혹은 둘 다를 지켜봤다는 겁니다. 파란 모자는 귀에 장치가 있었고 다른 사람에게 전달했어요. 호기심 많은 사람이 아니라 팀이었습니다.
 
 118. HELENA: Concordo, e isso muda a conta. Se eles estão vigiando a secretaria da igreja, é porque entenderam que o pastor pode ser um elo fraco. Quero a Zilda fora do caminho a partir de amanhã, de forma discreta.
      엘레나: 동의해요, 그러면 계산이 달라지죠. 교회 사무실을 감시한다면 목사가 약한 고리일 수 있다고 판단한 거예요. 내일부터 질다 씨를 조용히 이 길에서 빼 주세요.
@@ -390,7 +390,7 @@
      카이우: 이미 질다 씨에게 더 이상 알아보지 말라고 했습니다. 하지만 솔직히 말씀드리면 목사님은 돕고 싶어 해요. 우리가 혼자 두면 회색 정장 남자가 더 큰 압박을 가지고 돌아올 겁니다.
 
 120. HELENA: Uai, então a gente precisa proteger o pastor sem assustá-lo, o que é um trem delicado. Eu mando uma proposta amanhã. Agora me conta do Dudu, porque o Tadeu disse que você saiu de lá com um sorriso.
-     엘레나: 그럼 목사를 겁주지 않고 보호해야 하는데, 그건 섬세한 일이네요. 내일 제안을 보내겠어요. 이제 두두 얘기를 해 줘요. 타데우 말로는 자네가 웃으면서 나왔다던데.
+     엘레나: 그럼 목사를 겁주지 않고 보호해야 하는데, 그건 섬세한 일이네요. 내일 제안을 보내겠어요. 이제 두두 얘기를 해 줘요. 타데우 말로는 당신이 웃으면서 나왔다던데.
 
 121. KAIO: Saí sorrindo por causa do cachorro dele, o Bolinha. Mas, falando sério, o Dudu me deu o nome de quem manda os roteiros: um perfil chamado "Relojoeiro", sem rosto, que cobra horários exatos e prepara um vídeo de desculpas falsas do Heitor.
      카이우: 그의 강아지 볼리냐 때문에 웃었어요. 하지만 진지하게, 두두가 대본을 보내는 사람 이름을 줬습니다. 얼굴 없는 "시계공"이라는 계정인데, 정확한 시간을 요구하고 에이토르의 가짜 사과 영상을 준비하고 있어요.
@@ -410,8 +410,8 @@
 126. HELENA: Eu acredito em gente que sente vergonha do que fez sem querer. Essa pessoa, quando recebe uma chance honesta de consertar, costuma se tornar a melhor testemunha. Mas eu não boto a mão no fogo por ninguém antes de ver a prova.
      엘레나: 의도하지 않고 한 일을 부끄러워하는 사람을 믿어요. 그런 사람은 정직하게 바로잡을 기회를 받으면 최고의 증인이 되곤 해요. 하지만 증거를 보기 전에는 누구도 전적으로 보증하지 않아요.
 
-127. KAIO: Faz sentido, e é por isso que eu gosto de trabalhar com a senhora. Boa noite, dona Helena. Vou ligar para o Tadeu e depois dormir um pouco, que amanhã o dia promete.
-     카이우: 맞는 말씀이고, 그래서 팀장님과 일하는 게 좋습니다. 안녕히 주무세요, 엘레나 팀장님. 타데우에게 전화하고 조금 자겠습니다. 내일도 할 일이 많을 것 같아요.
+127. KAIO: Faz sentido, e é por isso que eu gosto de trabalhar com a senhora. Boa noite, doutora Helena. Vou ligar para o Tadeu e depois dormir um pouco, que amanhã o dia promete.
+     카이우: 맞는 말씀이고, 그래서 박사님과 일하는 게 좋습니다. 안녕히 주무세요, 박사님. 타데우에게 전화하고 조금 자겠습니다. 내일도 할 일이 많을 것 같아요.
 
 128. HELENA: Boa noite, Kaio. E coma alguma coisa de verdade antes de dormir, porque sei muito bem que a sua mãe vai me cobrar se eu deixar o filho dela passar fome em São Paulo.
      엘레나: 잘 자요, 카이우. 자기 전에 제대로 된 걸 먹어요. 아드님을 상파울루에서 굶겼다고 어머님이 내게 따지실 게 뻔하니까요.
@@ -420,8 +420,8 @@
 129. TADEU: Kaio, boa notícia e má notícia, visse? A boa é que a busca da Helena deu certo: o apelido "Relojoeiro" aparece numa lista de contas que a gente monitorou durante um caso de dois anos atrás, em outro país.
      타데우: 카이우, 좋은 소식과 나쁜 소식이 있어, 알겠지? 좋은 소식은 엘레나 팀장님의 검색이 맞았다는 거야. "시계공"이라는 별명이 2년 전 다른 나라 사건에서 우리가 감시한 계정 목록에 나와.
 
-130. KAIO: Em outro país? Isso é muito mais do que eu esperava. E a má notícia, qual é? Pode falar, eu já estou sentado e com o estômago cheio, como a dona Helena mandou.
-     카이우: 다른 나라? 예상보다 훨씬 큰데. 그럼 나쁜 소식은? 말해도 돼, 엘레나 팀장님 말씀대로 앉아 있고 배도 불러.
+130. KAIO: Em outro país? Isso é muito mais do que eu esperava. E a má notícia, qual é? Pode falar, eu já estou sentado e com o estômago cheio, como a doutora Helena mandou.
+     카이우: 다른 나라? 예상보다 훨씬 큰데. 그럼 나쁜 소식은? 말해도 돼, 박사님 말씀대로 앉아 있고 배도 불러.
 
 131. TADEU: A má é que a conta antiga e a conta nova usam a mesma frase de despedida, "o tempo é testemunha". Isso me diz que é a mesma pessoa, ou a mesma escola, e quem escreve assim conhece o nosso jeito de investigar.
      타데우: 나쁜 소식은 옛 계정과 새 계정이 같은 작별 문구 "시간은 증인이다"를 쓴다는 거야. 같은 사람이거나 같은 학교 출신이라는 뜻이야. 이렇게 쓰는 사람은 우리 수사 방식을 알고 있어.
@@ -442,7 +442,7 @@
      카이우: 이미지를 열어서 주변에 뭐가 있는지 봐. 사진 뒤쪽에 쓰지 못한 걸 보여 주려 했을지도 몰라. 나 지금 주머니에 무전기 넣고 로비로 내려가는 중이야.
 
 137. TADEU: Abri. O Bolinha está no teclado, certinho, mas tem um reflexo na tela do computador. Eu aumentei a imagem: é um homem de terno cinza parado na porta do estúdio, com uma pasta na mão, e a porta está só encostada.
-     타데우: 열었어. 볼리냐는 키보드 위에 멀쩡히 있는데 컴퓨터 화면에 반사가 보여. 확대해 봤어. 회색 정장 남자가 손에 서류 가방을 들고 스튜디오 문 앞에 서 있고, 문은 살짝 닫혀만 있어.
+     타데우: 열었어. 볼리냐는 키보드 위에 멀쩡히 있는데 컴퓨터 화면에 반사가 보여. 확대해 봤어. 회색 정장 남자가 손에 서류 가방을 들고 스튜디오 문 앞에 서 있고, 문은 살짝 걸쳐 놓기만 했어.
 
 138. KAIO: Droga. O Dudu estava sozinho, e o terno cinza chegou à casa dele. Tadeu, liga para a Helena e pede uma equipe de apoio em São Paulo, agora. Eu vou para lá a pé, que são só doze minutos daqui.
      카이우: 젠장. 두두는 혼자였고 회색 정장이 그의 집에 도착했어. 타데우, 엘레나 팀장님께 전화해서 지금 상파울루 지원팀을 요청해. 나는 걸어서 갈게, 여기서 12분밖에 안 걸려.
@@ -451,7 +451,7 @@
      타데우: 카이우, 제발 혼자 가지 마! 그 사람이 무장했거나 인도에 더 있으면 네가 다음 표적이 돼. 팀을 기다려, 8분 뒤 도착해.
 
 140. KAIO: Oito minutos é muito tempo para quem tem um homem de terno na porta. Eu vou até a esquina e fico observando de longe, sem entrar. Prometo que não faço nada sem você na minha orelha.
-     카이우: 문 앞에 정장 남자가 있는 사람에게 8분은 너무 길어. 모퉁이까지 가서 멀리서 지켜볼게, 들어가진 않아. 귀에 네가 없으면 아무것도 안 하겠다고 약속해.
+     카이우: 문 앞에 정장 남자가 있는 사람에게 8분은 너무 길어. 모퉁이까지 가서 멀리서 지켜볼게, 들어가진 않아. 네가 귀에서 말해 주지 않으면 아무것도 안 하겠다고 약속해.
 
 141. TADEU: Combinado, mas fala comigo o caminho inteiro, e se eu disser "feriado", você para onde estiver. Eu estou ligando para a Helena e abrindo a câmera da rua do Dudu agora mesmo.
      타데우: 좋아, 하지만 가는 내내 나랑 말해. 내가 "공휴일"이라고 하면 어디 있든 멈춰. 엘레나 팀장님께 전화하고 두두네 거리 카메라를 지금 바로 열게.

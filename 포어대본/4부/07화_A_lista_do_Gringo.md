@@ -36,7 +36,7 @@
      타데우: 저는 벌써 두 번 읽었어요. 세금계산서에, 송금 내역에, 캠핑용품 가게 영수증까지 있네요. 정부를 뒤엎으려는 사람치고는 정리가 아주 잘돼 있어요.
 
 004. KAIO: Pera aí, Tadeu. Isso aqui é da Sociedade Cabo Norte? Eu lembro que a gente achou o nome dessa empresa na semana passada, num contrato de aluguel de armazém.
-     카이우: 잠깐만, 타데우. 이거 소시에다드 카부 노르치 거야? 지난주에 창고 임대 계약서에서 이 회사 이름을 봤던 기억이 나는데.
+     카이우: 잠깐만, 타데우. 이거 소시에다지 카부 노르치 거야? 지난주에 창고 임대 계약서에서 이 회사 이름을 봤던 기억이 나는데.
 
 005. HELENA: Exatamente. A Cabo Norte é a empresa de fachada do grupo do Vampiro. No papel, ela vende serviços de logística para expedições de turismo de aventura na África.
      엘레나: 맞아요. 카부 노르치는 '밤피루' 일당의 위장 회사예요. 서류상으로는 아프리카 모험 관광 탐험대에 물류 서비스를 파는 곳이죠.
@@ -54,10 +54,10 @@
      엘레나: 그러니까요. 수량을 봐요. 외상 응급 키트가 마흔 개인데, 눈에 띄지 않게 작은 묶음으로 나눠 주문했어요. 누군가 이 목록을 아주 신중하게 만들었죠.
 
 010. TADEU: Os pedidos saíram todos de um e-mail só, de um tal Gustavo Ferreyra. A gente conhece ele como Gringo, o argentino do time, o que fala portunhol.
-     타데우: 주문은 전부 한 이메일에서 나왔어요. 그링고 페헤이라라는 사람이요. 우리가 아는 '그링구', 팀의 아르헨티나 사람이고 포르투뇰을 쓰죠.
+     타데우: 주문은 전부 한 이메일에서 나왔어요. 그링고 페레이라라는 사람이요. 우리가 아는 '그링고', 팀의 아르헨티나 사람이고 포르투뇰을 쓰죠.
 
 011. KAIO: Então a ideia é eu ir a Buenos Aires ver o que o Gringo compra, onde compra e com quem fala. Sem encostar nele, certo?
-     카이우: 그러니까 제가 부에노스아이레스에 가서 그링구가 뭘 사고, 어디서 사고, 누구와 말하는지 보라는 거죠. 접촉은 하지 말고요, 맞죠?
+     카이우: 그러니까 제가 부에노스아이레스에 가서 그링고가 뭘 사고, 어디서 사고, 누구와 말하는지 보라는 거죠. 접촉은 하지 말고요, 맞죠?
 
 012. HELENA: Sem encostar. Você vai como comprador brasileiro de material de acampamento, uma história simples, e o Tadeu vai te dar suporte à distância até quarta.
      엘레나: 접촉은 금지예요. 카이우는 브라질 캠핑용품 구매자로 가요. 단순한 설정이죠. 타데우는 수요일까지 멀리서 지원하고요.
@@ -66,7 +66,7 @@
      타데우: 저는 노트북이랑 호텔 인터넷을 붙잡고 있겠네요. 집 떠난 북동부 사람한테는 최악의 악몽인데, 뭐, 조국을 위해서니까요.
 
 014. HELENA: Última coisa, Kaio. O Gringo é ex-militar e tem fama de desconfiado. Se ele perceber você, a operação acaba antes de começar. Então tome muito cuidado.
-     엘레나: 마지막으로, 카이우. 그링구는 전직 군인이고 의심 많기로 소문났어요. 당신을 알아채면 작전은 시작도 전에 끝나요. 그러니 각별히 조심해요.
+     엘레나: 마지막으로, 카이우. 그링고는 전직 군인이고 의심 많기로 소문났어요. 당신을 알아채면 작전은 시작도 전에 끝나요. 그러니 각별히 조심해요.
 
 
 ### 장면 2 — 부에노스아이레스, 에세이사 공항 도착장, 월요일 오후 (카이우와 타데우가 전화로 도착 후 절차를 점검한다)
@@ -86,7 +86,7 @@
      카이우: 이미 하고 있어. 야, 택시 기사가 방금 "야, 브라질 사람, 환영해"라고 했어. 내 얼굴만 보고도 어디 사람인지 아는 것 같아.
 
 020. TADEU: Ué, você anda com a camisa do Tijuca Atlético por baixo do casaco. Isso também é uma forma de se esconder, né? Esconder o jogo e mostrar o time.
-     타데우: 어? 너 재킷 안에 티주카 아틀레치쿠 셔츠 입고 있잖아. 그것도 일종의 위장이네. 속셈은 숨기고 팀은 보여주는 거지.
+     타데우: 어? 너 재킷 안에 치주카 아틀레치쿠 셔츠 입고 있잖아. 그것도 일종의 위장이네. 속셈은 숨기고 팀은 보여 주는 거지.
 
 021. KAIO: Aí você pegou pesado. Esta camisa é de dois mil e dezenove, ano em que o Azulão quase subiu de divisão, e ela me dá sorte.
      카이우: 야, 너무했다. 이 셔츠는 2019년 거야. 아줄랑이 거의 승격할 뻔한 해라서 나한테 행운을 줘.
@@ -95,7 +95,7 @@
      타데우: 거의 승격하고 거의 우승했다, 그게 네 팀의 정신이지. 자, 마무리하고 가. 택시 기사 기다리잖아.
 
 023. KAIO: Beleza. Amanhã de manhã eu vou na loja que está no pedido do Gringo, a Casa Patagonia, em Palermo. Você já tem o horário de abertura?
-     카이우: 알았어. 내일 아침에 그링구 주문서에 있는 가게, 팔레르모의 카사 파타고니아에 갈게. 개점 시간 알아?
+     카이우: 알았어. 내일 아침에 그링고 주문서에 있는 가게, 팔레르모의 카사 파타고니아에 갈게. 개점 시간 알아?
 
 024. TADEU: Abre às nove e meia. E tem um detalhe: o último pedido foi feito para retirada no balcão, ou seja, ele mesmo deve aparecer lá pessoalmente.
      타데우: 9시 반에 열어. 그리고 한 가지 더, 마지막 주문은 매장 수령이야. 그러니까 본인이 직접 나타날 가능성이 커.
@@ -115,13 +115,13 @@
      카이우: 엄마, 안녕. 나 괜찮아, 괜찮아. 비행기랑 택시 타느라 이제야 앉았어. 여기 카페에서 고기 엠파나다 먹었고 카페오레 마시는 중이야.
 
 029. NEIDE: Empanada? Isso é um pastelzinho assado, né? Ai, meu Deus, eu vivo com saudade de você, mas quando você viaja eu fico com mais saudade ainda.
-     네이지: 엠파나다? 구운 작은 튀김만두 같은 거지? 아이고, 늘 네가 보고 싶은데, 여행 갈 때는 더 보고 싶어.
+     네이지: 엠파나다? 구운 작은 만두 같은 거지? 아이고, 늘 네가 보고 싶은데, 여행 갈 때는 더 보고 싶어.
 
 030. KAIO: É parecido, mãe. Tem recheio de carne, ovo e azeitona. A senhora ia gostar, mas ia dizer que falta tempero, como sempre.
      카이우: 비슷해요, 엄마. 속에 고기, 달걀, 올리브가 들어가요. 엄마도 좋아하실 텐데, 늘 그렇듯 간이 약하다고 하시겠죠.
 
 031. NEIDE: Falta mesmo, porque argentino não sabe usar pimenta. Mas escuta, filho: você viu o jogo do Tijuca ontem? Eu quase tive um troço no sofá.
-     네이지: 진짜 부족할걸, 아르헨티나 사람들은 고추를 쓸 줄 모르니까. 그건 그렇고 아들, 어제 티주카 경기 봤니? 나 소파에서 심장이 멎는 줄 알았어.
+     네이지: 진짜 부족할걸, 아르헨티나 사람들은 고추를 쓸 줄 모르니까. 그건 그렇고 아들, 어제 치주카 경기 봤니? 나 소파에서 심장이 멎는 줄 알았어.
 
 032. KAIO: Eu vi o resultado no celular, mãe. Dois a um, de virada, aos quarenta e cinco do segundo tempo. Eu estava dentro de um táxi e gritei tanto que o motorista freou.
      카이우: 결과는 휴대폰으로 봤어요, 엄마. 2대 1, 후반 45분 역전승. 택시 안에서 너무 소리를 질러서 기사가 브레이크를 밟았어요.
@@ -148,7 +148,7 @@
      네이지: 그럼 커피 다 마시고 일찍 자고, 자기 전에 기도해. 내일 또 전화하고. 그리고 그 팀 셔츠는 벗어라, 아르헨티나 땅에서 응원단 티를 내면 재수 없어.
 
 
-### 장면 4 — 팔레르모, 카사 파타고니아 매장, 화요일 아침 (카이우가 그링고 페헤이라를 눈앞에서 관찰한다)
+### 장면 4 — 팔레르모, 카사 파타고니아 매장, 화요일 아침 (카이우가 그링고 페레이라를 눈앞에서 관찰한다)
 040. KAIO: Bom dia. Eu estou procurando uma barraca para quatro pessoas, que aguente chuva forte e vento. É para uma excursão de amigos, no sul do Brasil.
      카이우: 안녕하세요. 4인용 텐트를 찾는데, 폭우와 강풍을 견디는 걸로요. 브라질 남부로 가는 친구들 여행용이에요.
 
@@ -212,7 +212,7 @@
      타데우: 좋아요. 이제 사진인데 그 사람 얼굴에 대고 폰을 들지는 마요. 진열창을 찍는 척하고 나중에 잘라 내요. 시각과 장소가 없는 사진은 술집에서 들은 이야기만도 못해요.
 
 060. KAIO: Tirei, e o relógio da vitrine apareceu no fundo, marcando doze e quarenta e três. Isso ajuda a provar a hora, né? Agora estou numa livraria olhando um mapa e o mesmo homem parou na calçada em frente, fingindo mexer no celular.
-     카이우: 찍었어요, 배경에 진열창 시계가 열두 시 사십삼 분을 가리키며 찍혔어요. 시각 증명에 도움이 되죠? 지금 서점에서 지도를 보는데 같은 남자가 맞은편 인도에 서서 휴대폰 만지는 척해요.
+     카이우: 찍었어요, 배경에 진열창 시계가 열두 시 사십삼 분을 가리키고 있어요. 시각 증명에 도움이 되죠? 지금 서점에서 지도를 보는데 같은 남자가 맞은편 인도에 서서 휴대폰 만지는 척해요.
 
 061. TADEU: Essa é a terceira vez, e agora o registro vale mais que a sua impressão. Anota a terceira aparição com a mesma estrutura e compra o mapa, porque o recibo também é um carimbo de hora e de lugar.
      타데우: 세 번째예요, 이제 기록이 당신 인상보다 가치 있어요. 같은 형식으로 세 번째 출현을 적고 지도를 사요, 영수증도 시각과 장소가 찍힌 도장이니까요.
@@ -230,13 +230,13 @@
      타데우: 전부 받았고 코드도 만들었어요, 짧은 메시지로 보낼게요. 영수증은 봉투에 넣고 겉에 시각과 당신 위장 이름을 적어요. 이후에 증거를 받는 사람은 같은 봉투에 서명해야 해요.
 
 066. KAIO: Entendido. Agora o homem de jaqueta azul entrou numa farmácia e eu passei direto. Anotei: treze e cinco, farmácia na Santa Fe, ele não saiu até eu virar a esquina. Sem conclusão, só fato.
-     카이우: 알겠어요. 지금 파란 재킷 남자가 약국에 들어갔고 저는 그냥 지나쳤어요. 적었어요. 열세 시 오 분, 산타페 약국, 제가 모퉁이를 돌 때까지 나오지 않았음. 결론은 없이 사실만요.
+     카이우: 알겠어요. 지금 파란 재킷 남자가 약국에 들어갔고 저는 그냥 지나쳤어요. 적었어요. 열세 시 오 분, 산타페 약국, 제가 모퉁이를 돌 때까지 나오지 않았음. 결론 없이 사실만요.
 
 067. TADEU: É assim que se faz. Pergunta importante, só pra o campo "o que eu acho": ele é do Gringo ou é de outra pessoa?
-     타데우: 이렇게 하는 거예요. '내 생각' 칸에 쓸 중요한 질문이에요. 그는 그링구 쪽인가요, 아니면 다른 사람 쪽인가요?
+     타데우: 이렇게 하는 거예요. '내 생각' 칸에 쓸 중요한 질문이에요. 그는 그링고 쪽인가요, 아니면 다른 사람 쪽인가요?
 
 068. KAIO: Eu não sei. Ele chegou na loja antes do Gringo sair, então pode estar seguindo o próprio Gringo e eu entrei no meio da fila. Escrevo isso como hipótese, com ponto de interrogação.
-     카이우: 모르겠어요. 그링구가 나가기 전에 가게에 와 있었으니 그링구 본인을 쫓는데 제가 줄 중간에 낀 걸 수도 있어요. 가설로, 물음표를 붙여서 적을게요.
+     카이우: 모르겠어요. 그링고가 나가기 전에 가게에 와 있었으니 그링고 본인을 쫓는데 제가 줄 중간에 낀 걸 수도 있어요. 가설로, 물음표를 붙여서 적을게요.
 
 069. TADEU: Bom. De repente é a polícia argentina, ou outro serviço. O que a gente faz é guardar o que tem, sem agir em cima de palpite. Volta pro hotel, mas sem mudar de jeito de andar e sem se gabar pra ninguém.
      타데우: 좋아요. 아르헨티나 경찰일 수도, 다른 기관일 수도 있어요. 우리는 가진 걸 보관하고 추측으로 움직이지 않아요. 호텔로 돌아가되 걸음걸이를 바꾸지 말고 아무에게도 자랑하지 마요.
@@ -256,7 +256,7 @@
      타데우: 세상에, 카이우, 이 고기 냄새에 힘이 풀리네. 나는 북동부 사람이지만, 맹세컨대 여기 고기는 명성값을 해.
 
 074. KAIO: Calma, deixa chegar o prato. O garçom disse que o corte da casa é o "bife de chorizo", que não tem nada a ver com linguiça, apesar do nome.
-     카이우: 진정해, 요리가 오게 놔둬. 웨이터가 이 집 추천은 "비페 지 쇼리수"라는데, 이름과 달리 소시지랑은 아무 상관없대.
+     카이우: 진정해, 요리가 오게 놔둬. 웨이터가 이 집 추천은 "비페 데 초리소"라는데, 이름과 달리 소시지랑은 아무 상관없대.
 
 075. TADEU: Ah, que decepção. Eu pensei que era linguiça gigante. Mas tudo bem, carne é carne, e eu aceito qualquer coisa que venha com chimichurri.
      타데우: 아, 실망이네. 거대한 소시지인 줄 알았는데. 뭐 어때, 고기는 고기고, 치미추리가 곁들여지면 뭐든 괜찮아.
@@ -265,10 +265,10 @@
      카이우: 고기랑 아르헨티나 얘기가 나왔으니 말인데, 이 사람들은 2022년 월드컵 얘기를 어제 일처럼 하는 거 알아? 웨이터가 2분 만에 그 말을 하더라.
 
 077. TADEU: Normal, eles têm direito, ganharam mesmo. Mas eu aprendi uma coisa: nunca discuta futebol com argentino de estômago cheio, porque ele fica ainda mais convincente.
-     타데우: 당연하지, 그럴 권리 있어, 진짜 이겼으니까. 하지만 하나 배웠어. 배부른 아르헨티나 사람이랑은 축구 얘기를 하지 마, 더 설득력이 세지거든.
+     타데우: 당연하지, 그럴 권리 있어, 진짜 이겼으니까. 하지만 하나 배웠어. 배부른 아르헨티나 사람이랑은 축구 얘기를 하지 마, 더 설득력 있어지거든.
 
 078. KAIO: Verdade. Eu respondo sempre com a mesma frase: "vocês têm um campeão do mundo, nós temos o Azulão da Tijuca". Eles ficam sem saber se eu estou brincando ou chorando.
-     카이우: 맞아. 나는 늘 같은 대답을 해. "너희한텐 월드컵 챔피언이 있고, 우리한텐 티주카의 아줄랑이 있어." 그러면 내가 농담하는 건지 우는 건지 모른대.
+     카이우: 맞아. 나는 늘 같은 대답을 해. "너희한텐 월드컵 챔피언이 있고, 우리한텐 치주카의 아줄랑이 있어." 그러면 내가 농담하는 건지 우는 건지 모른대.
 
 079. TADEU: E eu acho que você está fazendo as duas coisas. Mas olha, mudando de assunto: você viu a notícia de que o ministro foi a um debate e esqueceu o nome do próprio ministério?
      타데우: 둘 다 하고 있는 것 같은데. 그건 그렇고 화제를 바꿔서, 장관이 토론회에 갔다가 자기 부처 이름을 잊어버렸다는 뉴스 봤어?
@@ -283,7 +283,7 @@
      카이우: 의리 있고 고집 세지. 우리 엄마는 가장 정직한 정치인은 아직 당선 안 된 사람이고, 최고의 후보는 투표 후에 잊어버리는 사람이라고 해.
 
 083. TADEU: Dona Neide filósofa, gostei. Agora vamos ao que interessa. Você me falou que o Gringo pegou doze caixas, mas o pedido total tem quarenta kits, então faltam as outras.
-     타데우: 네이지 여사님은 철학자시네, 좋아. 이제 본론으로 가자. 그링구가 상자 열두 개를 가져갔다고 했는데, 전체 주문은 키트 마흔 개잖아, 나머지는 어딨지?
+     타데우: 네이지 여사님은 철학자시네, 좋아. 이제 본론으로 가자. 그링고가 상자 열두 개를 가져갔다고 했는데, 전체 주문은 키트 마흔 개잖아, 나머지는 어딨지?
 
 084. KAIO: Eu pensei nisso. Se ele retira em lotes, vai ter mais viagens à loja, e cada viagem é uma chance de a gente achar o próximo elo da cadeia, que é o despachante.
      카이우: 나도 그 생각을 했어. 묶음으로 찾아가면 가게에 올 일이 더 있을 테고, 올 때마다 사슬의 다음 고리, 곧 통관 대행인을 찾을 기회야.
@@ -297,7 +297,7 @@
 
 ### 장면 7 — 부에노스아이레스, 호텔 방, 화요일 밤 (타데우가 구매 목록의 숫자를 분석한다)
 087. TADEU: Kaio, deixa eu mostrar uma coisa nessa planilha. Eu juntei todas as notas fiscais que a Cabo Norte emitiu nos últimos três meses e separei por tipo de produto.
-     타데우: 카이우, 이 스프레드시트에서 보여줄 게 있어. 카부 노르치가 지난 석 달간 발행한 세금계산서를 전부 모아 상품 종류별로 나눴어.
+     타데우: 카이우, 이 스프레드시트에서 보여 줄 게 있어. 카부 노르치가 지난 석 달간 발행한 세금계산서를 전부 모아 상품 종류별로 나눴어.
 
 088. KAIO: Pô, está bem organizado. Eu vejo a coluna de comunicação, a de saúde e a de proteção pessoal. A de saúde é a que mais cresce, né?
      카이우: 와, 아주 잘 정리됐네. 통신, 보건, 개인 보호 열이 보여. 보건 열이 제일 많이 늘어나지, 그치?
@@ -312,7 +312,7 @@
      타데우: 나는 군의관 출신 이레니 소아리스라고 봐. 전문 용어가 그 사람이 썼을 법한 것과 맞아. 보통 사람은 "전술 지혈대" 같은 걸 외워서 주문하지 않으니까.
 
 092. KAIO: Faz sentido. Então o Gringo compra, a Irene especifica e o Vampiro aprova. É uma divisão de trabalho que parece até empresa de verdade, só que o produto é guerra.
-     카이우: 말이 되네. 그링구가 사고, 이레니가 규격을 정하고, 밤피루가 승인하는 거지. 진짜 회사 같은 분업인데, 상품이 전쟁이라는 게 다르네.
+     카이우: 말이 되네. 그링고가 사고, 이레니가 규격을 정하고, 밤피루가 승인하는 거지. 진짜 회사 같은 분업인데, 상품이 전쟁이라는 게 다르네.
 
 093. TADEU: E tem a parte do dinheiro. Todos os pagamentos saíram de uma conta em um banco de Montevidéu, mas o titular é uma terceira empresa, que a gente ainda não identificou.
      타데우: 그리고 돈 문제가 있어. 모든 결제가 몬테비데오 은행 계좌에서 나갔는데, 명의자는 우리가 아직 확인 못 한 제3의 회사야.
@@ -341,7 +341,7 @@
 
 ### 장면 8 — 부에노스아이레스 항만 구역, 수요일 오전 (카이우와 타데우가 통관 대행사 앞에서 화물 서류를 확인한다)
 101. TADEU: Aquele é o armazém da despachante Silva e Ibarra. Eu vi o endereço no pedido, e o Gringo chegou há dez minutos, com duas caixas no porta-malas de um carro alugado.
-     타데우: 저기가 통관 대행사 실바 이 이바라 창고야. 주문서에서 주소를 봤고, 그링구가 10분 전에 렌터카 트렁크에 상자 두 개를 싣고 도착했어.
+     타데우: 저기가 통관 대행사 실바 이 이바라 창고야. 주문서에서 주소를 봤고, 그링고가 10분 전에 렌터카 트렁크에 상자 두 개를 싣고 도착했어.
 
 102. KAIO: Eu estou na cafeteria da esquina, com uma boa vista da porta. Ele entrou com a caixa e saiu de mãos vazias, então deixou a carga lá dentro.
      카이우: 나는 모퉁이 카페에 있어, 문이 잘 보여. 상자를 들고 들어갔다가 빈손으로 나왔으니까 화물을 안에 두고 간 거야.
@@ -353,7 +353,7 @@
      카이우: 방법이 있어. 캠핑용품 운송을 맡기려는 고객이라고 소개하고 접수처에서 가격표 책자를 달라고 할게.
 
 105. TADEU: Cuidado, o Gringo pode ainda estar lá dentro. Se ele te vir pela segunda vez, não vai acreditar em coincidência de novo, e a gente perde tudo.
-     타데우: 조심해, 그링구가 아직 안에 있을지 몰라. 두 번째로 널 보면 이번엔 우연이라고 안 믿을 거고, 우린 다 잃어.
+     타데우: 조심해, 그링고가 아직 안에 있을지 몰라. 두 번째로 널 보면 이번엔 우연이라고 안 믿을 거고, 우린 다 잃어.
 
 106. KAIO: Ele saiu agora, pela porta lateral, e pegou um táxi. Vou entrar, e se alguma coisa der errado eu volto direto para a cafeteria.
      카이우: 방금 옆문으로 나가서 택시 탔어. 들어갈게, 뭔가 잘못되면 곧장 카페로 돌아올게.
@@ -400,7 +400,7 @@
      엘레나: 말해요, 카이우. 회선은 안전하고 나는 방에 혼자 있어요. 3분 안에 임무 요약을 듣고 싶어요. 이따가 국장님과 회의가 있으니까.
 
 120. KAIO: Chefe, resumo curto: o Gringo comprou o material em lotes na Casa Patagonia, levou ao armazém da despachante Silva e Ibarra, e a carga tem como destino o porto de Luanda.
-     카이우: 팀장님, 짧게 요약합니다. 그링구가 카사 파타고니아에서 물자를 분할 구매해서 실바 이 이바라 대행사 창고로 보냈고, 화물 목적지는 루안다 항입니다.
+     카이우: 팀장님, 짧게 요약합니다. 그링고가 카사 파타고니아에서 물자를 분할 구매해서 실바 이 이바라 대행사 창고로 보냈고, 화물 목적지는 루안다 항입니다.
 
 121. HELENA: Luanda, então. E o recebedor? Você tem um nome, ou eu vou ter que esperar a análise do Tadeu para saber alguma coisa, uai?
      엘레나: 루안다군요. 수취인은요? 이름이 있어요, 아니면 타데우의 분석이 끝나길 기다려야 하나요?
@@ -415,7 +415,7 @@
      타데우: 팀장님, 확인드립니다. 그 계좌가 모든 주문을 결제하는데 명의자는 제3의 회사예요. 그 이름이 루안다 어느 등기에도 나오는지 보고 싶어요.
 
 125. HELENA: Autorizado. Kaio, tem uma coisa que eu preciso saber: você teve contato direto com o Gringo na loja, correto? Eu li no seu relatório rápido.
-     엘레나: 승인합니다. 카이우, 알아야 할 게 있어요. 가게에서 그링구와 직접 접촉했죠? 간단 보고서에서 읽었어요.
+     엘레나: 승인합니다. 카이우, 알아야 할 게 있어요. 가게에서 그링고와 직접 접촉했죠? 간단 보고서에서 읽었어요.
 
 126. KAIO: Sim, chefe. Ele puxou conversa sobre barracas, e eu respondi como comprador. Não houve nenhum sinal de que ele desconfiou, mas eu assumo que foi um risco desnecessário.
      카이우: 네, 팀장님. 그쪽이 텐트 얘기로 말을 걸었고, 저는 구매자로서 답했습니다. 의심하는 기색은 없었지만 불필요한 위험이었다고 인정합니다.
@@ -427,7 +427,7 @@
      카이우: 알겠습니다, 팀장님. 두 번째로, 파란 재킷 남자가 어제 저를 따라왔습니다. 세 번 나타난 시각과 장소를 적고 사진을 보안 채널에 보관했지만 누구 사람인지는 모릅니다.
 
 129. HELENA: Isso me preocupa mais do que o Gringo. Se existe uma terceira parte olhando para a mesma gente, ou é a polícia local ou é alguém que quer o mesmo que a gente, ou o contrário.
-     엘레나: 그게 그링구보다 더 걱정돼요. 같은 사람들을 보는 제3자가 있다면 현지 경찰이거나, 우리와 같은 걸 원하는 누군가, 아니면 그 반대 쪽이겠죠.
+     엘레나: 그게 그링고보다 더 걱정돼요. 같은 사람들을 보는 제3자가 있다면 현지 경찰이거나, 우리와 같은 걸 원하는 누군가, 아니면 그 반대 쪽이겠죠.
 
 130. TADEU: Eu posso olhar as câmeras da Santa Fe, chefe. Talvez a gente consiga um rosto, e depois eu compare com o banco de dados do nosso pessoal.
      타데우: 산타페 거리 카메라를 볼 수 있어요, 팀장님. 얼굴을 건지면 우리 쪽 데이터베이스와 비교해 볼게요.
@@ -448,7 +448,7 @@
      카이우: 좋아, 하지만 영수증은 챙겨 둬, 환급 신청할 거 다 아니까. 팀장님, 루안다에 내리면 연락드리고 보안 회선으로 소식 보내겠습니다.
 
 136. HELENA: Boa viagem, então. E lembra: o Vampiro e a turma dele não são amadores, e o Mateus Kiala conhece Luanda melhor do que você conhece a Tijuca. Anda com os olhos abertos.
-     엘레나: 그럼 잘 다녀와요. 그리고 기억해요, 밤피루와 그 일당은 아마추어가 아니고, 마테우스 키알라는 당신이 투카를 아는 것보다 루안다를 더 잘 알아요. 눈을 크게 뜨고 다녀요.
+     엘레나: 그럼 잘 다녀와요. 그리고 기억해요, 밤피루와 그 일당은 아마추어가 아니고, 마테우스 키알라는 당신이 치주카를 아는 것보다 루안다를 더 잘 알아요. 눈을 크게 뜨고 다녀요.
 
 
 ## 이번 화 메모 (낭독하지 않음)

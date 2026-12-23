@@ -79,7 +79,7 @@
      루이자: 그럼 루안다네. 미리 알려 주지도 않고? 난 여기서 프랑스 혁명 시험지 스물여덟 장을 채점하고 있었는데, 당신은 침대 위에 가방을 펼쳐 놓고 나타나네.
 
 018. KAIO: Eu soube hoje de manhã, amor, juro por tudo que é sagrado e por todo o Tijuca Atlético. Pelo que me disseram, é uma viagem curta, de comércio exterior, conversa de consultor mesmo.
-     카이우: 오늘 아침에 알았어, 자기야. 신성한 모든 것과 티주카 아틀레치쿠 이름을 걸고 맹세해. 들은 바로는 짧은 출장이고, 무역 쪽 컨설턴트 얘기 같은 거야.
+     카이우: 오늘 아침에 알았어, 자기야. 신성한 모든 것과 치주카 아틀레치쿠 이름을 걸고 맹세해. 들은 바로는 짧은 출장이고, 무역 쪽 컨설턴트 얘기 같은 거야.
 
 019. LUÍZA: Consultor de comércio exterior com uma cara de quem não vai me contar nada. Eu sou professora de história, Kaio, a minha profissão é reparar no que as pessoas deixam de dizer.
      루이자: 아무 말도 안 해 줄 것 같은 얼굴의 무역 컨설턴트라니. 난 역사 교사야, 카이우. 사람들이 말하지 않는 걸 알아채는 게 내 직업이라고.
@@ -91,7 +91,7 @@
      루이자: 이번엔, 이라니. 방금 한 말 들었어? 내 동생 일 다 겪고 나서도 난 밤마다 깨어서, 내가 알고 자란 이카루와 보고서에 나온 이카루를 따로 떼어 놓으려 애쓰고 있어.
 
 022. KAIO: Eu sei, e eu também. Mas ele é seu irmão, e eu não vou deixar essa história virar uma parede entre nós dois. Você é a única pessoa com quem eu posso pôr as cartas na mesa, mesmo quando eu não posso falar tudo.
-     카이우: 알아, 나도 그래. 하지만 그 애는 네 동생이고, 난 이 일이 우리 사이의 벽이 되게 두지 않을 거야. 전부는 말 못 해도, 내가 속을 터놓을 수 있는 사람은 당신뿐이야.
+     카이우: 알아, 나도 그래. 하지만 그 애는 당신 동생이고, 난 이 일이 우리 사이의 벽이 되게 두지 않을 거야. 전부는 말 못 해도, 내가 속을 터놓을 수 있는 사람은 당신뿐이야.
 
 023. LUÍZA: Essa frase é bonita, e eu sou fraca para frase bonita. Só me responde uma coisa: esse lugar para onde você vai, é perigoso, ou é perigoso do jeito que você diz que não é?
      루이자: 문장 예쁘네. 난 예쁜 문장에 약해. 하나만 대답해 줘. 가는 곳이 위험해, 아니면 당신이 위험하지 않다고 말하는 식으로 위험해?
@@ -99,7 +99,7 @@
 024. KAIO: É perigoso do jeito de uma cidade grande com muito dinheiro e pouca transparência. Vou ficar em hotel, andar de carro com motorista, comer peixe e voltar na sexta com um monte de ímã de geladeira.
      카이우: 큰돈은 있고 투명성은 모자란 대도시가 위험한 정도의 위험이야. 호텔에 묵고, 기사 딸린 차로 다니고, 생선 먹고, 금요일에 냉장고 자석을 잔뜩 사 들고 돌아올게.
 
-025. LUÍZA: Ímã de geladeira, é? Então traz um para a minha mãe e outro para a minha sala de aula, que eu vou dizer aos alunos que o papai conhece Luanda, e eles vão achar que eu tenho um marido interessante.
+025. LUÍZA: Ímã de geladeira, é? Então traz um para a minha mãe e outro para a minha sala de aula, que eu vou dizer aos alunos que o meu marido conhece Luanda, e eles vão achar que eu tenho um marido interessante.
      루이자: 냉장고 자석이라, 좋아. 우리 엄마 것 하나, 내 교실 것 하나 사 와. 학생들한테 남편이 루안다를 안다고 하면 내가 재밌는 남편을 뒀다고 생각할 테니까.
 
 026. KAIO: Você tem um marido interessante, só que ele ronca. Eu falo sério, hein, se eu esquecer o carregador, você me manda um e-mail, mas não me liga no horário de trabalho, ouviu?
@@ -120,10 +120,10 @@
      네이지 부인: 아들아, 밥 먹었니? 평소보다 일찍 전화했어. 네가 빵 한 조각도 없이 배 위에 있는 꿈을 꿨는데, 깨 보니 가슴이 답답하더라.
 
 031. KAIO: Bom dia, mãe. Eu comi sim, tomei café com pão na chapa e queijo. A senhora ficou sonhando com barco porque ontem à noite o jogo do Azulão estava passando no rádio, a senhora viu?
-     카이우: 좋은 아침이에요, 엄마. 먹었어요, 커피에 구운 빵이랑 치즈까지요. 배 꿈은 어젯밤 라디오로 아즐랑 경기 중계를 틀어 놔서 그런 걸 거예요. 보셨어요?
+     카이우: 좋은 아침이에요, 엄마. 먹었어요, 커피에 구운 빵이랑 치즈까지요. 배 꿈은 어젯밤 라디오로 아줄랑 경기 중계를 틀어 놔서 그런 걸 거예요. 보셨어요?
 
 032. NEIDE: Escutei, escutei o jogo inteiro, e que sofrimento. O Tijuca Atlético tomou gol com quarenta e cinco minutos, o goleiro caiu como se tivesse tropeçado no próprio sapato, eu falei para a Dona Alzira: esse time vai me matar do coração.
-     네이지 부인: 들었다 들었어, 경기 전부를. 얼마나 속이 타던지. 티주카 아틀레치쿠가 전반 45분에 골을 먹었는데, 골키퍼가 자기 신발에 걸린 것처럼 넘어지더라. 알지라 아줌마한테 그랬지, 이 팀이 날 심장병으로 죽이겠다고.
+     네이지 부인: 들었다 들었어, 경기 전부를. 얼마나 속이 타던지. 치주카 아틀레치쿠가 전반 45분에 골을 먹었는데, 골키퍼가 자기 신발에 걸린 것처럼 넘어지더라. 알지라 아줌마한테 그랬지, 이 팀이 날 심장병으로 죽이겠다고.
 
 033. KAIO: Mãe, o goleiro não tropeçou no sapato, ele tropeçou numa defesa que dormiu em serviço. Mas a gente empatou no segundo tempo, tá ligada? Eu vi o resumo e o gol foi lindo.
      카이우: 엄마, 골키퍼가 신발에 걸린 게 아니라 수비가 근무 중에 졸았던 거예요. 그래도 후반에 비겼잖아요, 아시죠? 하이라이트 봤는데 골이 예뻤어요.
@@ -144,7 +144,7 @@
      네이지 부인: 말할게, 말하고말고. 그리고 거기선 닭고기 모암바를 한다더라, 오크라랑 팜유 넣어서 아주 맛있대. 꼭 먹어 봐라, 네 할아버지가 늘 그 음식 칭찬하셨어.
 
 039. KAIO: Provo, mãe, prometo. Moamba de galinha, funge, peixe grelhado, tudo. Eu volto uns três quilos mais gordo, e a senhora vai ficar contente.
-     카이우: 먹어 볼게요, 엄마, 약속해요. 닭 모암바, 퓨니, 생선구이, 다요. 3킬로쯤 쪄서 돌아올 테니 엄마가 좋아하시겠네요.
+     카이우: 먹어 볼게요, 엄마, 약속해요. 닭 모암바, 푼지, 생선구이, 다요. 3킬로쯤 쪄서 돌아올 테니 엄마가 좋아하시겠네요.
 
 040. NEIDE: Contente eu fico quando você me liga e fala a verdade. Esse trabalho de comércio, ele é tão importante assim que você vive saindo, e eu nunca vejo nem uma amostra de produto?
      네이지 부인: 난 네가 전화해서 사실대로 말해 줄 때 기쁘단다. 그 무역 일이라는 게 얼마나 중요하기에 늘 나가 있는데 나는 샘플 하나 본 적이 없니?
@@ -156,7 +156,7 @@
      네이지 부인: 알았다, 아들아. 이제 끊을게, 드라마가 시작하거든. 너 때문에도 안 놓친단다. 잘 먹고, 자기 전에 기도하고, 루이자한테 입맞춤 전해라.
 
 043. KAIO: Mando, mãe. Beijo, e se o Azulão ganhar domingo, me manda uma mensagem só com a palavra gol, que eu entendo o recado.
-     카이우: 전할게요, 엄마. 뽀뽀요. 일요일에 아즐랑이 이기면 '골'이라는 단어만 문자로 보내 주세요. 그럼 알아들을게요.
+     카이우: 전할게요, 엄마. 뽀뽀요. 일요일에 아줄랑이 이기면 '골'이라는 단어만 문자로 보내 주세요. 그럼 알아들을게요.
 
 
 ### 장면 4 — ABIN 기술실, 같은 날 오전 (타데우가 커버스토리를 점검한다)
@@ -179,7 +179,7 @@
      카이우: 더 설명해 봐. 속임수 뒤의 논리를 보고 싶어. 속임수만으로는 대화 중간에 잊어버리는데 논리는 내 안에 남거든.
 
 050. TADEU: A verdade é o que você já sabe fazer: você entende de comércio entre Brasil e África, gosta de peixe, torce para o Azulão e tem mãe que liga todo dia. Quanto mais verdade na história, menos você precisa inventar.
-     타데우: 진실은 네가 이미 할 줄 아는 것들이야. 브라질-아프리카 무역을 이해하고, 생선을 좋아하고, 아즐랑을 응원하고, 매일 전화하는 엄마가 있고. 이야기에 진실이 많을수록 지어낼 게 줄어들어.
+     타데우: 진실은 네가 이미 할 줄 아는 것들이야. 브라질-아프리카 무역을 이해하고, 생선을 좋아하고, 아줄랑을 응원하고, 매일 전화하는 엄마가 있고. 이야기에 진실이 많을수록 지어낼 게 줄어들어.
 
 051. KAIO: E a segunda camada, a que dá para verificar: perfil profissional na internet, um conhecido que confirme que eu existo, e um hotel que tenha a minha reserva com o nome certo.
      카이우: 그리고 둘째 겹, 확인 가능한 것은 인터넷 직업 프로필, 내가 존재한다고 확인해 줄 지인, 그리고 내 이름이 제대로 적힌 호텔 예약이겠지.
@@ -197,7 +197,7 @@
      카이우: 좋아, 그럼 강아지 이름은 펠레, 잡종견, 나랑 아과스 클라라스에 살아. 근데 하나 말해 줘. 누가 질문을 너무 많이 하면 시험이라는 게 뻔히 보이지 않아?
 
 056. TADEU: Tá na cara, sim. Quando a pergunta é mais curiosa do que a situação pede, a regra é responder devagar, sorrir e devolver outra pergunta. Gente que testa não gosta de ser testada de volta.
-     타데우: 보이지, 그럼. 질문이 상황에 필요한 것보다 더 호기심 어리면 천천히 답하고, 웃고, 되물으라는 게 규칙이야. 떠보는 사람은 자기가 떠보임당하는 걸 싫어하거든.
+     타데우: 보이지, 그럼. 질문이 상황에 필요한 것보다 더 호기심 어리면 천천히 답하고, 웃고, 되물으라는 게 규칙이야. 떠보는 사람은 자기가 되떠보이는 걸 싫어하거든.
 
 057. KAIO: Boa. E o passaporte e o visto, eles estão no nome da Atlântica, com carta-convite de uma empresa de Luanda? Porque a imigração lá vai querer ver o endereço de onde eu vou ficar.
      카이우: 좋네. 그리고 여권과 비자는 아틀란치카 명의에 루안다 회사의 초청장이 붙어 있어? 거기 입국 심사가 내가 묵을 곳 주소를 보려 할 텐데.
@@ -252,7 +252,7 @@
 073. OFICIAL: Pode perguntar, mas eu não garanto resposta. Eu sou funcionário público, e funcionário público só responde o que sabe, e às vezes nem isso.
      입국 심사관: 물어보세요. 다만 답을 보장은 못 합니다. 저는 공무원이라 아는 것만 대답하고, 어떤 땐 그것조차 못 하거든요.
 
-074. KAIO: Qual é o melhor lugar aqui perto para comer peixe grelhado sem pagar preço de turista? A minha mãe me fez prometer que eu vou voltar mais gordo do que cheguei.
+074. KAIO: Qual é o melhor lugar aqui perto para comer peixe grelhado sem pagar preço de turista? A minha mãe me fez prometer que eu voltaria mais gordo do que cheguei.
      카이우: 이 근처에서 관광객 가격 안 내고 생선구이 먹을 최고의 장소가 어디예요? 어머니가 올 때보다 살쪄서 돌아오라고 약속시키셨거든요.
 
 075. OFICIAL: Peça ao seu motorista que o leve ao Mussulo, ou a um restaurante na Ilha, mas diga que o senhor quer o preço de quem mora aqui. Se ele fingir que não ouviu, a gente se encontra de novo no aeroporto.
@@ -284,7 +284,7 @@
 083. KAIO: Cada buraco pelo nome, essa eu quero ouvir. Fala um que eu vou saber que você é de confiança, tipo "o buraco do doutor", "o buraco da sogra", sei lá.
      카이우: 구덩이마다 이름이라니, 그건 듣고 싶네요. 하나만 말해 봐요, 믿을 만한 사람이란 걸 알게요. '박사의 구덩이'나 '장모의 구덩이' 같은 거요, 모르겠지만.
 
-084. BELARMINO: Ha, aquele que o senhor vai ver agora chama-se "o Beijo da Mãe", porque quando a roda cai lá dentro a mãe do carro fala alto. Mas eu desvio, não se preocupe.
+084. BELARMINO: Ha, aquele que o senhor vai ver agora se chama "o Beijo da Mãe", porque quando a roda cai lá dentro a mãe do carro fala alto. Mas eu desvio, não se preocupe.
      벨라르미누: 하, 곧 보실 게 '엄마의 입맞춤'이라는 건데, 바퀴가 거기 빠지면 차의 엄마가 큰 소리로 말하거든요. 하지만 제가 피해 갑니다, 걱정 마세요.
 
 085. KAIO: Tá bom, já gostei do homem. Mas agora, mudando de assunto, o hotel Baía Azul, ele fica perto da Ilha? Porque eu tenho um jantar marcado amanhã com um conhecido, num restaurante que me disseram ser bom.
@@ -297,21 +297,21 @@
      카이우: 흥미롭네요, 아무도 안 묻는 곳이고 주인은 기억력은 좋고 수다는 싫어한다는 거죠. 사업 얘기하기엔 그런 곳이 좋아요.
 
 088. BELARMINO: O senhor fala como alguém que já trabalhou com gente difícil. Mas olhe, eu não pergunto nada, é a minha regra: motorista bom é aquele que vê tudo e não lembra de nada.
-     벨라르미누: 어르신은 까다로운 사람들과 일해 본 분처럼 말씀하시네요. 하지만 전 아무것도 안 묻는 게 규칙입니다. 좋은 운전사는 다 보고도 아무것도 기억 못 하는 사람이죠.
+     벨라르미누: 선생님은 까다로운 사람들과 일해 본 분처럼 말씀하시네요. 하지만 전 아무것도 안 묻는 게 규칙입니다. 좋은 운전사는 다 보고도 아무것도 기억 못 하는 사람이죠.
 
 089. KAIO: Essa frase é de ouro, Belarmino, e eu vou usar na minha empresa sem pagar direito autoral. Agora, chega de conversa séria: me conta onde eu como a tal da moamba de galinha, que a minha mãe jurou que eu preciso provar.
-     카이우: 그 말 금값이네요, 벨라르미누 씨. 저작권료 안 내고 제 회사에서 써먹을게요. 이제 진지한 얘기는 그만하고, 어머니가 꼭 먹어 보라고 맹세시킨 닭 모암바는 어디서 먹을 수 있는지 알려 줘요.
+     카이우: 그 말 금값이네요, 벨라르미누 씨. 저작권료 안 내고 제 회사에서 써먹을게요. 이제 진지한 얘기는 그만하고, 어머니가 꼭 먹어 보라고 당부하신 닭 모암바는 어디서 먹을 수 있는지 알려 줘요.
 
 090. BELARMINO: A minha esposa faz a melhor de Luanda, mas eu não posso dizer isso em voz alta porque a minha cunhada também cozinha. Amanhã eu levo uma marmita, e o senhor conta depois se eu estou mentindo.
      벨라르미누: 제 아내가 루안다 최고로 만들지만, 처형도 요리를 해서 큰 소리로는 말 못 합니다. 내일 도시락을 가져올 테니 제가 거짓말이었는지 나중에 말씀해 주세요.
 
 
 ### 장면 7 — 루안다, 일랴 지구의 식당, 다음 날 저녁 (카이우가 조아킹 음발라와 처음 만난다)
-091. MBALA: O senhor é o Couto, da Atlântica? Eu sou o Joaquim Mbala. Sente-se, por favor, mas de costas para a parede, porque eu prefiro ver a porta e o senhor, pelo menos por agora, não tem preferência.
-     음발라: 아틀란치카의 쿠투 씨 맞습니까? 조아킹 음발라입니다. 앉으세요, 다만 벽을 등지고요. 전 문이 보이는 쪽이 좋고, 적어도 지금은 선생님이 선호하는 자리가 없으니까요.
+091. MBALA: O senhor é o Couto, da Atlântica? Eu sou o Joaquim Mbala. Sente-se, por favor, mas de costas para a porta, porque eu prefiro ver a porta e o senhor, pelo menos por agora, não tem preferência.
+     음발라: 아틀란치카의 쿠투 씨 맞습니까? 조아킹 음발라입니다. 앉으세요, 다만 문을 등지고요. 전 문이 보이는 쪽이 좋고, 적어도 지금은 선생님이 선호하는 자리가 없으니까요.
 
 092. KAIO: Muito prazer, senhor Mbala. A sua carta me chegou pelo correio de uma colega, e eu vim com a cabeça aberta. Mas antes de qualquer coisa, posso pedir um copo d'água? A viagem foi longa.
-     카이우: 만나서 반갑습니다, 음발라 씨. 동료를 통해 선생님 편지를 받았고 열린 마음으로 왔습니다. 그런데 무엇보다 먼저 물 한 잔 부탁해도 될까요? 여정이 길었어서요.
+     카이우: 만나서 반갑습니다, 음발라 씨. 동료를 통해 선생님 편지를 받았고 열린 마음으로 왔습니다. 그런데 무엇보다 먼저 물 한 잔 부탁해도 될까요? 여정이 길었거든요.
 
 093. MBALA: Claro, claro, miúdo, perdoe a minha pressa. Peço o peixe do dia para dois, e uma água, e deixo o vinho para quando eu confiar no senhor, porque homem que bebe com desconhecido costuma falar demais.
      음발라: 물론이죠, 젊은 친구, 서두른 걸 용서하세요. 오늘의 생선 2인분과 물을 시키겠습니다. 와인은 선생님을 믿게 되면 마시죠. 모르는 사람과 마시면 말이 많아지기 쉬우니까요.
@@ -346,14 +346,14 @@
 103. MBALA: Nomes, datas, valores, e o caminho de cada pagamento, do primeiro banco até o último bolso. Eu fui anotando durante onze anos, porque tinha medo de um dia me acusarem do que eu não fiz, e então precisaria provar que fui só o escriba.
      음발라: 이름, 날짜, 금액, 그리고 첫 은행부터 마지막 호주머니까지 모든 지불의 경로입니다. 11년간 적어 왔어요. 언젠가 제가 안 한 일로 고발당할까 두려웠고, 그러면 단지 서기였을 뿐이라고 증명해야 했으니까요.
 
-104. KAIO: Onze anos de anotação. Então o senhor não é só testemunha, é arquivo vivo, e isso explica por que alguém prefere que o senhor desapareça do que que o senhor fale.
+104. KAIO: Onze anos de anotação. Então o senhor não é só testemunha, é arquivo vivo, e isso explica por que alguém prefere que o senhor desapareça a que o senhor fale.
      카이우: 11년의 기록이군요. 그럼 선생님은 증인이 아니라 살아 있는 문서고이고, 그래서 누군가 선생님이 말하기보다 사라지기를 바라는 거겠네요.
 
-105. MBALA: Fala com sinceridade, o senhor. Mas escute com atenção: eu estou com a pulga atrás da orelha desde que o senhor entrou. O seu sotaque é mesmo do Rio, e o seu cartão é mesmo da Atlântica, mas a sua calma não é de consultor.
+105. MBALA: O senhor fala com sinceridade. Mas escute com atenção: eu estou com a pulga atrás da orelha desde que o senhor entrou. O seu sotaque é mesmo do Rio, e o seu cartão é mesmo da Atlântica, mas a sua calma não é de consultor.
      음발라: 솔직하게 말씀하시네요. 하지만 잘 들으세요. 선생님이 들어왔을 때부터 저는 뭔가 수상하다는 의심이 듭니다. 억양은 정말 리우 사람이고 명함도 아틀란치카 것인데, 침착함은 컨설턴트의 것이 아니거든요.
 
 106. KAIO: A minha mãe diria que eu fui criado com calma, na Tijuca, vendo o time perder domingo atrás de domingo. Mas eu entendo a sua desconfiança, e não vou me ofender se o senhor quiser me testar.
-     카이우: 어머니라면 제가 일요일마다 팀이 지는 걸 보며 티주카에서 침착하게 자랐다고 하실 거예요. 하지만 의심은 이해합니다. 절 시험하셔도 기분 나빠하지 않을게요.
+     카이우: 어머니라면 제가 일요일마다 팀이 지는 걸 보며 치주카에서 침착하게 자랐다고 하실 거예요. 하지만 의심은 이해합니다. 절 시험하셔도 기분 나빠하지 않을게요.
 
 107. MBALA: Pois bem, um teste só: na quinta-feira à noite o senhor me espera em frente ao mercado velho, às nove, sozinho, sem motorista. Se vier, eu falo. Se aparecer alguém consigo, o senhor nunca mais me vê.
      음발라: 좋습니다, 시험은 하나만. 목요일 밤 9시에 옛 시장 앞에서 혼자, 운전사 없이 기다리세요. 오시면 말씀드리겠습니다. 누가 같이 나타나면 다시는 저를 못 봅니다.
@@ -399,7 +399,7 @@
 120. KAIO: Fico feliz. Ele sempre foi o meu porto seguro, e escutar a voz dele, mesmo que através de uma mensagem sua, já me dá um pouco de calma. Agora vou tentar dormir.
      카이우: 다행이네요. 선배는 늘 제 든든한 항구였고, 팀장님을 통해서라도 그분 목소리를 들으면 조금 안정이 됩니다. 이제 자 보려고요.
 
-121. HELENA: Dorme, e se você não conseguir pregar o olho, pelo menos deita e fecha a vista, que o corpo agradece. Boa noite, Kaio, e sem herói amanhã, combinado?
+121. HELENA: Dorme, e se você não conseguir pregar o olho, pelo menos deita e fecha os olhos, que o corpo agradece. Boa noite, Kaio, e sem herói amanhã, combinado?
      엘레나: 자요, 잠이 안 와도 최소한 누워서 눈은 감아요, 몸이 고마워하니까. 잘 자요, 카이우. 내일은 영웅 놀이 없기예요, 알았죠?
 
 122. KAIO: Combinado, chefe. Boa noite, e que Deus escute a senhora, porque a minha mãe já pediu a ele duas vezes por mim hoje.
@@ -435,7 +435,7 @@
      카이우: 적어 두세요, 제 이름만요, 자세한 건 빼고. 그리고 더 높은 층 객실로 바꿔 주실 수 있나요? 무서운 건 아니고, 그냥 편히 자고 싶어서요.
 
 132. RECEPCIONISTA: Posso oferecer o sexto andar, quarto seiscentos e quatro, com vista para a baía. A diferença de preço é pequena, e eu mesmo faço a mudança das suas coisas para o senhor.
-     접수 직원: 6층 604호를 드릴 수 있습니다, 만 전망이에요. 가격 차이는 작고, 짐 이동은 제가 직접 해 드리겠습니다.
+     접수 직원: 6층 604호를 드릴 수 있습니다, 만이 보이는 방이에요. 가격 차이는 작고, 짐 이동은 제가 직접 해 드리겠습니다.
 
 133. KAIO: Agradeço, mas as minhas coisas eu levo comigo, que é um hábito antigo. Só uma pergunta final: o técnico, o do nome que o senhor não conhece, ele deixou alguma anotação no sistema, algum telefone?
      카이우: 감사하지만 제 짐은 제가 들고 가겠습니다, 오랜 습관이라서요. 마지막 질문 하나. 모르는 이름의 그 기술자가 시스템에 메모나 전화번호를 남겼나요?

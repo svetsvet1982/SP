@@ -39,13 +39,13 @@
      엘레나: 돌려 말하지 말아요, 타데우. 카이우는 내일모레 허가서 원본을 볼 텐데, 직감만이 아니라 눈으로 위조를 알아보길 원해요.
 
 004. TADEU: Beleza, chefe. Primeiro, o papel. Documento oficial do IFAN usa papel com fibras claras e um cheiro de papel de repartição, meio azedo. Papel novo de copiadora é liso demais.
-     타데우: 알겠어요, 상관님. 첫째, 종이. IFAN 공식 문서는 섬유가 비치는 종이를 쓰고 관청 종이 특유의 약간 시큼한 냄새가 나. 복사용 새 종이는 너무 매끈해.
+     타데우: 알겠어요, 팀장님. 첫째, 종이. IFAN 공식 문서는 섬유가 비치는 종이를 쓰고 관청 종이 특유의 약간 시큼한 냄새가 나. 복사용 새 종이는 너무 매끈해.
 
 005. KAIO: Então eu passo o dedo na folha, e se estiver lisa demais, desconfio. E se eu ficar na dúvida porque o papel estava guardado num lugar úmido?
      카이우: 그럼 종이를 손가락으로 쓸어 보고 너무 매끈하면 의심하는 거네. 습한 곳에 보관돼서 확신이 안 서면?
 
-006. TADEU: Aí você olha o segundo ponto, o brasão d'água, que é o desenho invisível no meio da folha. Segura contra a luz e vê se aparece uma coroa de folhas, que é o símbolo do instituto.
-     타데우: 그럼 두 번째, 워터마크, 종이 중앙의 보이지 않는 무늬를 봐. 빛에 대고 잎사귀 왕관이 보이는지 확인해, 연구소의 상징이야.
+006. TADEU: Aí você olha o segundo ponto, a marca d'água, que é o desenho invisível no meio da folha. Segura contra a luz e vê se aparece uma coroa de folhas, que é o símbolo do instituto.
+     타데우: 그럼 두 번째, 워터마크, 종이 중앙의 보이지 않는 무늬를 봐. 빛에 대고 잎사귀 왕관이 보이는지 확인해, 감독원의 상징이야.
 
 007. KAIO: Coroa de folhas contra a luz, anotado. Terceiro ponto? Eu espero que não seja uma coisa que precise de laboratório, porque o meu laboratório é uma lupa de bolso.
      카이우: 빛에 대고 잎사귀 왕관, 적었어. 세 번째는? 실험실이 필요한 게 아니길 바라, 내 실험실은 주머니 돋보기야.
@@ -63,9 +63,9 @@
      카이우: 아주 좋네요. 문서 번호는요? 번호도 사기를 드러낼 수 있다고 들었는데 어떻게인지 몰라요.
 
 012. TADEU: O instituto numera licença em ordem, de um em um, e registra num livro. Se o número desta licença é maior do que o da licença do mês seguinte, tem alguma coisa torta por baixo dos panos.
-     타데우: 연구소는 허가서를 한 장씩 순서대로 번호를 매기고 장부에 기록해. 이 허가서 번호가 다음 달 것보다 크다면 뒤에서 뭔가 틀어졌다는 뜻이야.
+     타데우: 감독원은 허가서를 한 장씩 순서대로 번호를 매기고 장부에 기록해. 이 허가서 번호가 다음 달 것보다 크다면 뒤에서 뭔가 틀어졌다는 뜻이야.
 
-013. KAIO: Papel, brasão d'água, tinta, carimbo e número. Cinco pontos. Eu sinto que vou precisar de uma cola, porque na hora H eu esqueço tudo.
+013. KAIO: Papel, marca d'água, tinta, carimbo e número. Cinco pontos. Eu sinto que vou precisar de uma cola, porque na hora H eu esqueço tudo.
      카이우: 종이, 워터마크, 잉크, 직인, 번호. 다섯 가지네. 커닝 쪽지가 필요할 것 같아, 결정적인 순간엔 다 잊거든.
 
 014. HELENA: Cola nenhuma. Você fica com o pé no chão, respira, e verifica um ponto de cada vez. Se esquecer algum, a gente examina de novo pela foto que você tirar.
@@ -89,15 +89,15 @@
      카이우: 열쇠를 먹는 개라니. 별별 얘기를 다 들어 봤지만 이건 최고네요. 여기 오래 사셨어요?
 
 020. ARMANDO: Nasci aqui, macho. E aqui eu vi muito prefeito prometer ponte, estrada, hospital. A ponte veio, mas o hospital ainda é um prédio com cartaz de "em breve" faz dez anos.
-     아르만두: 여기서 태어났어요, 아니. 시장이 다리, 도로, 병원을 약속하는 걸 많이 봤죠. 다리는 왔지만 병원은 10년째 "곧 개원" 팻말이 붙은 건물이에요.
+     아르만두: 여기서 태어났어요, 이봐요. 시장이 다리, 도로, 병원을 약속하는 걸 많이 봤죠. 다리는 왔지만 병원은 10년째 "곧 개원" 팻말이 붙은 건물이에요.
 
 021. KAIO: Em breve é uma expressão boa. A gente tem uma parecida no Rio, que é "depois da Copa". Tudo no Rio acontece depois da Copa.
      카이우: "곧"은 좋은 표현이네요. 리우에도 비슷한 게 있어요, "월드컵 끝나고". 리우에선 모든 게 월드컵 뒤에 일어나요.
 
 022. ARMANDO: Ha, ha, essa eu vou levar para os meus passageiros. Mas olha, doutor, a política daqui é como o rio, tem corrente de cima e corrente de baixo, e quem entra sem saber nadar se afoga.
-     아르만두: 하하, 그건 승객들에게 써먹어야겠네요. 근데 박사님, 여기 정치는 강과 같아서 위 물살과 아래 물살이 있고 수영 모르고 들어가면 빠져요.
+     아르만두: 하하, 그건 승객들에게 써먹어야겠네요. 근데 박사님, 여기 정치는 강과 같아서 위 물살과 아래 물살이 있고 수영도 못 하고 들어가면 빠져 죽어요.
 
-023. KAIO: Ainda por cima, imagino que o povo só descobre o que o político fez depois da eleição, quando a promessa já virou fumaça.
+023. KAIO: Ainda por cima, imagino que o povo só descubra o que o político fez depois da eleição, quando a promessa já virou fumaça.
      카이우: 게다가 사람들은 선거 후, 공약이 연기가 되고 나서야 정치인이 뭘 했는지 알게 되겠죠.
 
 024. ARMANDO: Isso mesmo! Mas eu não desisto, porque tenho fé. Todo domingo eu vou à missa com a minha esposa, rezo pelo prefeito, e peço a Deus que ele aprenda a ler um orçamento.
@@ -121,7 +121,7 @@
      티앙: 앉으세요, 청년. 줄은 비어 있고 여기선 기도하러 오는 분은 어디서 오든 환영이에요. 이 도시를 지나가는 길이신가요?
 
 030. KAIO: Estou, trabalho com transporte de carga em rio. Eu cheguei há uns dias, e a minha mãe me disse que onde eu estiver, tenho que entrar numa igreja, nem que seja para ficar em silêncio.
-     카이우: 네, 강 화물 운송 일을 해요. 며칠 전에 왔는데 엄마가 어디에 있든 조용히 있을 때라도 성당에 들어가라고 하셨어요.
+     카이우: 네, 강 화물 운송 일을 해요. 며칠 전에 왔는데 엄마가 어디에 있든 성당에는 들어가라고, 조용히 앉아만 있어도 된다고 하셨어요.
 
 031. TIÃO: Uma mãe sábia. Eu venho aqui toda quinta, há mais de vinte anos. Aqui eu penso melhor, e a bem da verdade, às vezes só preciso do silêncio.
      티앙: 현명한 어머니네요. 저는 20년 넘게 매주 목요일에 와요. 여기서 생각이 더 잘 되고, 사실대로 말하자면 가끔은 그냥 침묵이 필요해요.
@@ -130,7 +130,7 @@
      카이우: 이해해요. 침묵은 도움이 되죠, 특히 하루 종일 엑셀을 한 뒤에는요. 실례가 아니라면 무슨 일을 하세요?
 
 033. TIÃO: Sou servidor público, no instituto ambiental, na parte de licenças de navegação e de lavra. É um trabalho de papel, muito papel, e pouca gente nos agradece.
-     티앙: 환경 연구소의 공무원이에요, 항행과 채굴 허가 쪽이죠. 서류 일이고 아주 많은 서류이며 우리에게 고마워하는 사람은 거의 없어요.
+     티앙: 환경감독원 공무원이에요, 항행과 채굴 허가 쪽이죠. 서류 일, 그것도 아주 많은 서류 일이라서 우리에게 고마워하는 사람은 거의 없어요.
 
 034. KAIO: Que coincidência boa. Eu estou estudando rotas de barcaça e gostaria de entender melhor como funciona a licença de navegação no rio Negro. O senhor aceitaria bater um papo depois da missa?
      카이우: 좋은 우연이네요. 바지선 항로를 조사 중인데 네그루 강의 항행 허가가 어떻게 돌아가는지 더 알고 싶습니다. 미사 후에 잠깐 얘기해 주실 수 있을까요?
@@ -165,10 +165,10 @@
      티앙: 오늘은 침묵을 포기할게요, "산타 루지아" 얘기가 제게 좋았어요. 저 모퉁이 카페에 갈까요? 제가 살게요, 꼭 사고 싶어요.
 
 044. KAIO: Aceito com prazer. Mas só se eu pagar a próxima rodada, porque eu sou carioca e não deixo ninguém pagar duas vezes pela minha companhia.
-     카이우: 기꺼이 받아요. 대신 다음 잔은 제가 살게요, 저는 카리오카라 제 동행 값을 두 번 누가 내게 두지 않아요.
+     카이우: 기꺼이 받아요. 대신 다음 잔은 제가 살게요, 저는 카리오카라 누가 제 몫을 두 번 내게 놔두지 않아요.
 
 045. TIÃO: Trato feito. Dois cafés com leite, por favor, e um pão de queijo para o senhor, que parece ter fome de gente.
-     티앙: 약속해요. 카페 콩 레이치 두 잔 주세요, 그리고 사람에 굶주려 보이는 이분께 치즈빵 하나요.
+     티앙: 그렇게 해요. 밀크커피 두 잔 주세요, 그리고 사람에 굶주려 보이는 이분께 치즈빵 하나요.
 
 046. KAIO: Obrigado. Então me explica uma coisa, seu Tião. Para uma empresa montar uma operação nova no rio, como se pede a licença? Eu preciso entender os passos.
      카이우: 감사합니다. 그럼 하나 설명해 주세요, 티앙 씨. 회사가 강에서 새 사업을 시작하려면 허가를 어떻게 신청하나요? 단계를 이해해야 해요.
@@ -188,17 +188,17 @@
 051. TIÃO: Não precisa pedir desculpa. É que ao longo dos últimos meses, muita gente me perguntou coisa. E nem todos tinham a sua educação.
      티앙: 사과할 필요 없어요. 지난 몇 달 동안 많은 사람이 제게 이것저것 물었고, 모두가 당신 같은 예의를 갖춘 건 아니었어요.
 
-052. KAIO: Quem são essas pessoas, se o senhor pode me dizer? Eu sou estrangeiro aqui, e se for o caso, posso evitar os mesmos lugares por precaução.
+052. KAIO: Quem são essas pessoas, se o senhor pode me dizer? Eu sou forasteiro aqui, e se for o caso, posso evitar os mesmos lugares por precaução.
      카이우: 그 사람들이 누구예요, 말씀하실 수 있다면요? 저는 외지인이라 필요하면 조심해서 같은 곳을 피할 수 있어요.
 
 053. TIÃO: Homens de camisa preta, que falam baixinho e dizem que representam um "investidor". Eles nunca dão nome. Eu dei de ombros da primeira vez, mas na terceira vez eu não consegui dormir.
      티앙: 검은 셔츠에 조용히 말하고 "투자자"를 대표한다는 남자들이에요. 절대 이름을 안 밝히죠. 처음엔 어깨를 으쓱했지만 세 번째에는 잠을 못 잤어요.
 
 054. KAIO: Eu entendo. O senhor tem família, seu Tião? Quando a gente tem medo, o primeiro pensamento é quem mora na nossa casa.
-     카이우: 이해해요. 가족이 있으세요, 티앙 씨? 겁이 나면 첫 번째로 우리 집에 사는 사람이 떠오르죠.
+     카이우: 이해해요. 가족이 있으세요, 티앙 씨? 겁이 나면 가장 먼저 한집에 사는 가족이 떠오르죠.
 
 055. TIÃO: Tenho a minha mulher, a Lúcia, professora, e uma filha que estuda em Belém. Eu não quero que elas sofram por causa de um papel que eu assinei sem querer.
-     티앙: 아내 루시아가 있고 교사이며 벨렝에서 공부하는 딸이 있어요. 제가 본의 아니게 서명한 서류 때문에 그들이 괴로워지는 건 원치 않아요.
+     티앙: 아내 루시아는 교사이고, 벨렝에서 공부하는 딸이 하나 있어요. 제가 본의 아니게 서명한 서류 때문에 그들이 괴로워지는 건 원치 않아요.
 
 056. KAIO: Um papel que o senhor assinou sem querer, é isso mesmo? Eu escutei bem, ou o cansaço me enganou?
      카이우: 본의 아니게 서명한 서류라고요, 그 말 맞아요? 제가 잘 들은 건가요, 아니면 피곤해서 착각했나요?
@@ -221,7 +221,7 @@
      카이우: 저 대신 감사하다고 전해 주시고 저도 아무도 못 보게 아주 조용히 기도했다고 하세요. 여긴 가톨릭 신자가 많고 개신교 교회도 많아요. 모두가 기도해요.
 
 062. NEIDE: Isso é bom, porque o Brasil precisa mesmo de oração, né? Falando nisso, a irmã Lúcia, aquela vizinha evangélica, fez um bolo de milho e mandou uma fatia pra mim. Ficou uma delícia.
-     네이지: 그건 좋은 거야, 브라질은 정말 기도가 필요하잖아, 그치? 말이 나왔으니 말인데, 개신교 이웃 루시아 자매가 옥수수 케이크를 만들어 한 조각 보냈어. 맛있었다.
+     네이지: 그건 좋은 거야, 브라질은 정말 기도가 필요하잖아, 그치? 말이 나왔으니 말인데, 개신교 이웃 루시아 자매가 옥수수 케이크를 만들어 한 조각 보냈어. 맛있더라.
 
 063. KAIO: Olha só, bolo de milho unindo as igrejas. Aí a senhora retribuiu com o quê? A senhora não deixa ninguém sem resposta.
      카이우: 이것 좀 봐, 옥수수 케이크가 교회들을 이어 주네요. 그래서 엄마는 뭘로 답례하셨어요? 엄마는 아무도 답례 없이 두지 않잖아요.
@@ -244,7 +244,7 @@
      니우송: 형, 페이시보이가 일요일에 홈에서 또 졌어요, 3대 0으로요. 감독이 인터뷰에서 어깨를 으쓱하며 "축구가 원래 그렇다"고 했어요. 텔레비전을 창밖으로 던질 뻔했어요.
 
 069. KAIO: Calma, piloto, a gente precisa de você inteiro e com o avião. Mas me conta, o time vai dar a volta por cima, ou vai ficar nessa fase triste?
-     카이우: 진정해요, 조종사, 당신이 온전하게 비행기와 함께 있어야 해요. 말해 봐요, 팀이 다시 일어설까요, 아니면 이 슬픈 시기에 머물까요?
+     카이우: 진정해요, 조종사, 당신이 멀쩡한 몸으로 비행기와 함께 있어야 해요. 말해 봐요, 팀이 다시 일어설까요, 아니면 이 슬픈 시기에 머물까요?
 
 070. NILSON: Vai dar a volta por cima, tenho fé. Todo time cai uma vez, e o Peixe-Boi cai com estilo. Aqui o povo diz que torcida de peixe-boi é lenta, mas nunca desiste.
      니우송: 다시 일어설 거예요, 믿음이 있어요. 모든 팀이 한 번은 넘어지고 페이시보이는 멋있게 넘어져요. 여기선 해우 팬들은 느리지만 절대 포기 안 한다고 해요.
@@ -290,8 +290,8 @@
 083. KAIO: Ninguém vai saber. O senhor mesmo abre e eu só olho. Se algum barulho aparecer, eu saio pela porta dos fundos e o senhor diz que estava arrumando arquivo.
      카이우: 아무도 모를 거예요. 직접 여시고 저는 보기만 할게요. 소리가 나면 뒷문으로 나가고 서류 정리 중이었다고 하세요.
 
-084. TIÃO: Está aberto. Aqui está a licença da Serra Dourada. Eu a trouxe do cofre, e a guardo na pasta azul, para não perder. Pode olhar, mas com cuidado, que a folha é frágil.
-     티앙: 열렸어요. 여기 세하 도우라다 허가서예요. 금고에서 꺼내 파란 폴더에 보관해 둬요, 잃어버리지 않으려고요. 보세요, 하지만 종이가 약하니 조심해서요.
+084. TIÃO: Está aberto. Aqui está a licença da Serra Dourada. Eu a tirei do cofre e a deixei na pasta azul, para não perder. Pode olhar, mas com cuidado, que a folha é frágil.
+     티앙: 열렸어요. 여기 세하 도우라다 허가서예요. 금고에서 꺼내 파란 폴더에 넣어 뒀어요, 잃어버리지 않으려고요. 보세요, 하지만 종이가 약하니 조심해서요.
 
 085. KAIO: Obrigado. Vou começar pelo papel, passando o dedo na borda. A folha tem uma textura de repartição, um pouco áspera, e o cheiro é de arquivo velho. Está correta até agora.
      카이우: 감사합니다. 종이부터 시작하죠, 가장자리를 손가락으로 쓸어 볼게요. 관청 종이 질감이고 약간 거칠고 오래된 서류 냄새가 나요. 지금까지는 정상이에요.
@@ -299,11 +299,11 @@
 086. TIÃO: Eu já examinei muitas vezes e acho que o papel é verdadeiro. O problema, rapaz, não é a folha, é o que está escrito nela.
      티앙: 저는 여러 번 살펴봤고 종이는 진짜 같아요. 문제는 종이가 아니라 거기에 적힌 내용이에요, 청년.
 
-087. KAIO: Vamos ver o brasão d'água. Se eu segurar a folha contra a luz da janela, aparece a coroa de folhas no centro. Sim, está aqui, nítida, sem borrão.
+087. KAIO: Vamos ver a marca d'água. Se eu segurar a folha contra a luz da janela, aparece a coroa de folhas no centro. Sim, está aqui, nítida, sem borrão.
      카이우: 워터마크를 볼게요. 창문 불빛에 종이를 대면 중앙에 잎사귀 왕관이 나타나요. 네, 여기 있고 또렷하고 번짐이 없어요.
 
 088. TIÃO: Eu sempre achei esse desenho bonito. Os antigos diretores desenharam, e o instituto usa há trinta anos. Ninguém consegue copiar esse tipo de marca sem uma gráfica boa.
-     티앙: 이 무늬는 늘 예쁘다고 생각했어요. 옛 원장들이 도안했고 연구소가 30년 쓰고 있죠. 좋은 인쇄소 없이는 이런 표시를 아무도 복제 못 해요.
+     티앙: 이 무늬는 늘 예쁘다고 생각했어요. 옛 원장들이 도안했고 감독원이 30년 쓰고 있죠. 좋은 인쇄소 없이는 이런 표시를 아무도 복제 못 해요.
 
 089. KAIO: Agora a lupa, e a tinta da assinatura grande, aquela do canto. A borda é suave, como se a caneta tivesse pressionado e a tinta entrado nas fibras. Isso é caneta-tinteiro, sem dúvida.
      카이우: 이제 돋보기로 구석의 큰 서명 잉크를 볼게요. 가장자리가 부드러워요, 펜이 눌러서 잉크가 섬유로 스민 것처럼요. 틀림없이 만년필이에요.
@@ -320,7 +320,7 @@
 ### 장면 8 — IFAN 사무소 안, 금요일 저녁 7시 40분 (직인과 번호 점검, 금고 속 편지의 부재, 불청객의 등장)
 
 093. KAIO: Terceiro ponto concluído. Agora o carimbo. Eu viro a folha, passo o dedo no verso, e sinto o relevo das letras do instituto. É um carimbo seco, verdadeiro, bem pressionado.
-     카이우: 세 번째 점검 완료. 이제 직인이에요. 종이를 뒤집어 뒷면을 쓸면 연구소 글자의 양각이 느껴져요. 눌러 찍은 진짜 건식 직인이에요.
+     카이우: 세 번째 점검 완료. 이제 직인이에요. 종이를 뒤집어 뒷면을 쓸면 감독원 글자의 양각이 느껴져요. 눌러 찍은 진짜 건식 직인이에요.
 
 094. TIÃO: Fui eu que carimbei. Eu cumpri a ordem, e o carimbo é o meu. Isso é o que me tira o sono, rapaz, o papel é verdadeiro, mas a ordem nasceu errada.
      티앙: 제가 찍었어요. 명령을 따랐고 직인은 제 것이에요. 그게 제 잠을 앗아 가요, 청년, 서류는 진짜인데 명령이 잘못 태어났어요.
@@ -329,7 +329,7 @@
      카이우: 다섯 번째 점검, 번호가 남았어요. 번호를 비교하려면 여기 있는 등록 장부를 열게요.
 
 096. TIÃO: O livro está na gaveta de baixo. Pode abrir, só cuidado para não sujar. É a história do instituto, e eu o mantenho limpo há vinte e oito anos.
-     티앙: 장부는 아래 서랍에 있어요. 열어 보세요, 더럽히지만 마세요. 연구소의 역사이고 28년째 깨끗하게 유지해 왔어요.
+     티앙: 장부는 아래 서랍에 있어요. 열어 보세요, 더럽히지만 마세요. 감독원의 역사이고 28년째 깨끗하게 유지해 왔어요.
 
 097. KAIO: Aqui, a licença número quatrocentos e doze está registrada com data de dois de fevereiro. Mas a Serra Dourada, que é a quatrocentos e treze, tem data de vinte de janeiro.
      카이우: 여기, 412번 허가서가 2월 2일자로 기록돼 있어요. 그런데 413번인 세하 도우라다는 1월 20일자예요.
@@ -344,7 +344,7 @@
      티앙: 맞아요, 하지만 안전하게요. 그리고 하나 더 있어요, 청년. 금고에는 허가서와 함께 제가 직접 쓴 편지를 보관했어요, 그들이 시킨 모든 걸 설명하는 편지를요.
 
 101. KAIO: Uma carta! Foi o que a promotora comentou. Onde está? Eu preciso vê-la, ou pelo menos saber onde ela está guardada.
-     카이우: 편지라니! 검사님이 말한 거네요. 어디 있어요? 봐야 하거나 최소한 어디 보관됐는지 알아야 해요.
+     카이우: 편지라니! 검사님이 말한 거네요. 어디 있어요? 제가 봐야 해요, 아니면 최소한 어디 보관됐는지라도 알아야 해요.
 
 102. TIÃO: Na hora H eu quis mostrar, abri o cofre, e... o envelope está aqui, mas está vazio. A carta sumiu, e eu juro que eu a vi na segunda-feira.
      티앙: 결정적인 순간에 보여 드리려 금고를 열었는데... 봉투는 여기 있는데 비어 있어요. 편지가 사라졌고 월요일에 분명히 봤다고 맹세해요.
@@ -358,7 +358,7 @@
 105. KAIO: Seu Tião, um favor, o senhor pode me dar uma foto da folha da licença com o seu celular? Eu levo para o meu colega, e se for o caso, a gente compara depois com outros documentos.
      카이우: 티앙 씨, 부탁인데 휴대폰으로 허가서 사진을 찍어 주시겠어요? 동료에게 가져가고 필요하면 나중에 다른 서류와 비교할게요.
 
-106. TIÃO: Eu tiro. Mas rápido, que eu ouvi o elevador. É cedo para o vigia. Rapaz, apaga a luz da mesa, e fique parado atrás da estante, por favor.
+106. TIÃO: Eu tiro. Mas rápido, que eu ouvi o elevador. É cedo para o vigia. Rapaz, apague a luz da mesa e fique parado atrás da estante, por favor.
      티앙: 찍을게요. 하지만 빨리요, 엘리베이터 소리가 들렸어요. 경비가 오기엔 이르네요. 청년, 책상 불을 끄고 서가 뒤에 가만히 있어 주세요.
 
 107. KAIO: Apaguei. Estou atrás da estante, sem me mexer. Se for o vigia, o senhor diz que veio pegar um documento esquecido, e age com naturalidade.
@@ -394,7 +394,7 @@
      엘레나: 미행당했어요? 천천히 말해요, 심각한 일이에요. 무엇보다 지금 티앙이 안전한지 알고 싶어요.
 
 117. KAIO: Eu não fui seguido, até onde eu vi. Mas o Tião ficou lá sozinho com aquele homem, e eu não gosto disso. Ele me pediu para ligar amanhã cedo, e ele disse que vai me contar de quem é a assinatura.
-     카이우: 제가 본 한 미행은 없었어요. 하지만 티앙이 그 남자와 단둘이 남았고 마음에 안 들어요. 내일 아침 전화하라고 했고 서명의 주인을 말해 주겠다고 했어요.
+     카이우: 제가 본 바로는 미행은 없었어요. 하지만 티앙이 그 남자와 단둘이 남았고 마음에 안 들어요. 내일 아침 전화하라고 했고 서명의 주인을 말해 주겠다고 했어요.
 
 118. TADEU: Eu estou aqui, oxente. Já recebi a foto da folha. Passei na máquina e a assinatura grande bateu em sessenta e dois por cento com uma pessoa que a gente conhece. Eu ainda não vou dizer o nome.
      타데우: 나 여기 있어. 허가서 사진 받았어. 기계에 돌렸더니 큰 서명이 우리가 아는 사람과 62퍼센트 일치해. 아직 이름은 말 안 할게.
@@ -406,7 +406,7 @@
      엘레나: 내일 아침 티앙에게 전화하세요. 하지만 잘 들어요, 첫 시도에 받지 않으면 재촉하지 마요. 니우송을 깨우고 계획을 바꿔요.
 
 121. KAIO: Entendido, chefe. Eu levo isso a sério. Só queria pedir uma coisa, caso algo aconteça com ele, a senhora fala com a doutora Marlene para proteger a família dele?
-     카이우: 알겠습니다, 상관님. 진지하게 받아들여요. 한 가지만 부탁하자면, 그분께 무슨 일이 생기면 마를레니 박사님께 말해서 그분 가족을 보호해 주시겠어요?
+     카이우: 알겠습니다, 팀장님. 진지하게 받아들이겠습니다. 한 가지만 부탁하자면, 그분께 무슨 일이 생기면 마를레니 박사님께 말해서 그분 가족을 보호해 주시겠어요?
 
 122. HELENA: Já pedi. A promotora disse que pode mandar uma viatura da PF, mas só se o Tião aceitar. Ele é teimoso, e a decisão é dele. Vá dormir, Kaio, e sonhe com o rio.
      엘레나: 이미 요청했어요. 검사님이 연방경찰 차량을 보낼 수 있다고 했지만 티앙이 받아들일 때만이에요. 고집이 세고 결정은 그의 몫이죠. 가서 자요, 카이우, 강 꿈을 꾸고요.
@@ -421,13 +421,13 @@
      타데우: 세하 도우라다 회사 이력을 봤는데, 맞혀 봐, 폐창고 주소가 광업사 세 곳의 서류를 만든 통관 대행업자 회사 주소와 같아. 알겠지?
 
 126. KAIO: Um despachante de papel. Então o fio parte do galpão e chega ao instituto, e o instituto chega a quem assina por cima. A gente está montando uma corda inteira, Tadeu.
-     카이우: 서류 대행업자라. 그럼 실은 창고에서 시작해 연구소에 닿고 연구소는 위에서 서명하는 사람에게 닿네. 우리는 밧줄 하나를 통째로 엮고 있어, 타데우.
+     카이우: 서류 대행업자라. 그럼 실마리가 창고에서 시작해 감독원에 닿고 감독원은 위에서 서명하는 사람에게 닿네. 우리는 밧줄 하나를 통째로 엮고 있어, 타데우.
 
 127. HELENA: Mas ninguém corre. Quem corre derruba o fio. Kaio, amanhã ligue para o Tião pelo telefone descartável, sem usar o celular do hotel, e escolha uma hora em que ele esteja saindo de casa.
      엘레나: 하지만 아무도 서두르지 말아요. 서두르면 실이 끊겨요. 카이우, 내일 호텔 휴대폰 말고 일회용 전화로 티앙에게 전화하되 그가 집에서 나가는 시간을 골라요.
 
 128. KAIO: Entendido. Se ele disser o nome do general, eu anoto, repito baixinho e ligo para a senhora de um ponto diferente, longe do hotel. Ninguém vai ouvir.
-     카이우: 알겠습니다. 그가 장군의 이름을 말하면 적고 작게 되뇌고 호텔에서 먼 다른 지점에서 엘레나께 전화할게요. 아무도 못 들을 거예요.
+     카이우: 알겠습니다. 그가 장군의 이름을 말하면 적고 나직이 되뇌고 호텔에서 먼 다른 지점에서 엘레나께 전화할게요. 아무도 못 들을 거예요.
 
 129. HELENA: Eu não falei que era um general, Kaio. Você ouviu de alguém, ou deduziu?
      엘레나: 장군이라고 말하지 않았어요, 카이우. 누구에게 들었어요, 아니면 추측했어요?

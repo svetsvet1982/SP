@@ -31,7 +31,7 @@
      엘레나: 좋은 아침이에요, 카를로스 안드라지. 이 이름에 익숙해지세요, 이제부터 당신 이름이니까. 여기 직업 신분증, 명함, 회사 소개서가 든 봉투예요.
 
 002. KAIO: Bom dia, Helena. Carlos Andrade, engenheiro sanitarista, trinta e oito anos. Pelo menos a idade é verdadeira. Mas me explica uma coisa: por que eu tenho que ser engenheiro, se eu mal consigo trocar um chuveiro?
-     카이우: 좋은 아침입니다, 엘레나. 카를로스 안드라지, 위생 공학자, 서른여덟 살. 적어도 나이는 진짜네요. 그런데 하나만 설명해 주세요. 샤워기 하나 제대로 못 가는 제가 왜 공학자여야 하죠?
+     카이우: 좋은 아침입니다, 엘레나. 카를로스 안드라지, 위생 공학자, 서른여덟 살. 적어도 나이는 진짜네요. 그런데 하나만 설명해 주세요. 샤워기 하나 제대로 못 갈아 끼우는 제가 왜 공학자여야 하죠?
 
 003. HELENA: Porque engenheiro é profissão que pergunta de tudo e ninguém estranha. Quem pergunta de rio, de poço e de barco, na região, é bem-vindo, desde que traga uma proposta de filtro. Uma cobertura boa é a que explica as suas perguntas antes de você fazê-las.
      엘레나: 공학자는 모든 걸 묻는 직업이라 아무도 이상하게 여기지 않으니까요. 그 지역에서 강, 우물, 배에 대해 묻는 사람은 정수 필터 제안서만 들고 오면 환영받아요. 좋은 위장 신분은 당신이 질문하기도 전에 그 질문들을 설명해 주는 신분이에요.
@@ -64,13 +64,13 @@
      카이우: 국제 보건 협력 기금이 조사를 대고, 회사는 사업이 성사돼야만 돈을 법니다. 기금 이름을 물으면 사무실에 확인해 봐야 한다고 하겠습니다.
 
 013. HELENA: Perfeito. Última coisa: seu celular de trabalho vai ficar com o Tadeu em Brasília, e você leva o aparelho da empresa, que tem só os contatos da Hidrovida e o número do Bira. Para falar comigo, só pelo canal que combinamos, e sem horário fixo.
-     엘레나: 마지막이에요. 업무용 휴대폰은 브라질리아의 타데우가 갖고, 당신은 회사 기기를 가져가요, 이드로비다 연락처와 비라 번호만 들어 있죠. 저와 통화는 합의한 채널로만, 고정 시간 없이요.
+     엘레나: 마지막이에요. 업무용 휴대폰은 브라질리아의 타데우가 갖고, 당신은 회사 기기를 가져가요, 이드로비다 연락처와 비라 번호만 들어 있죠. 저와의 통화는 합의한 채널로만, 고정 시간 없이요.
 
 014. KAIO: Entendido. Eu só queria que, no caso de alguém conferir o meu documento, não fosse a Dona Neide ligando para saber se o filho comeu. Isso não tem como o Tadeu esconder.
-     카이우: 알겠습니다. 다만 누가 제 서류를 확인할 때 네이지 어머니가 아들이 밥은 먹었냐고 전화하는 일만 없었으면 좋겠어요. 그건 타데우도 못 숨기니까요.
+     카이우: 알겠습니다. 다만 누가 제 서류를 확인할 때 우리 어머니가 아들이 밥은 먹었냐고 전화하는 일만 없었으면 좋겠어요. 그건 타데우도 못 숨기니까요.
 
 015. HELENA: Ela está avisada de que o seu número vai ficar mudo por uns dias, e eu mesma vou ligar de vez em quando dizendo que você está bem. Boa viagem, Carlos. E, por favor, você precisa pisar em ovos, porque o rio é pequeno, e a notícia corre mais rápido que a canoa.
-     엘레나: 몇 날 동안 번호가 불통일 거라고 어머니께 알려 놨고, 제가 가끔 전화해 잘 있다고 말씀드릴게요. 즐거운 여행, 카를로스. 그리고 조심조심 행동하세요, 강은 작고 소문은 카누보다 빨리 달리니까요.
+     엘레나: 며칠 동안 연락이 안 될 거라고 어머니께 알려 놨고, 제가 가끔 전화해 잘 있다고 말씀드릴게요. 즐거운 여행, 카를로스. 그리고 조심조심 행동하세요, 강은 작고 소문은 카누보다 빨리 달리니까요.
 
 ### 장면 2 — 마나우스행 비행기 안, 화요일 08시 (옆자리 승객과의 수다, 종교 일화와 유머)
 016. SOLANGE: Moço, desculpa a pergunta, mas o senhor vai para Manaus a trabalho ou a passeio? Eu pergunto porque tenho um olho bom para turista, e o senhor está com cara de homem que leu muito manual.
@@ -80,21 +80,21 @@
      카이우: 일하러 갑니다, 아주머니, 정확히 맞히셨어요. 저는 공학자라서 샴푸 라벨까지 매뉴얼처럼 읽거든요. 강변 공동체의 식수에 대해 현장 방문 조사를 하러 가요.
 
 018. SOLANGE: Água potável, que coisa boa! Eu sou Solange, tenho uma barraca de tapioca e de artesanato no mercado de Manaus, e frequento a igreja Assembleia há trinta anos. Quando eu falo em água, eu penso logo em Jesus no poço da Samaria.
-     솔랑지: 식수라니, 좋은 일이네요! 저는 솔랑지고 마나우스 시장에서 타피오카와 공예품 가판을 하고, 30년째 아세블레이아 교회에 다녀요. 물 얘기를 들으면 사마리아 우물가의 예수님이 바로 떠올라요.
+     솔랑지: 식수라니, 좋은 일이네요! 저는 솔랑지고 마나우스 시장에서 타피오카와 공예품 가판을 하고, 30년째 아셈블레이아 교회에 다녀요. 물 얘기를 들으면 사마리아 우물가의 예수님이 바로 떠올라요.
 
 019. KAIO: Minha mãe é católica, e na casa dela água benta nunca falta. Aliás, ela já tentou me convencer de que o filtro mais eficiente do mundo é uma oração e um coador de pano.
      카이우: 저희 어머니는 가톨릭이라 집에 성수가 떨어질 날이 없어요. 사실 어머니는 세상에서 제일 효율적인 필터는 기도와 천 거름망이라고 저를 설득하려 한 적도 있어요.
 
-020. SOLANGE: Ha, ha, ha, a sua mãe e eu já nos entendemos! Mas olha, no meu bairro tem um irmão que faz piada que Deus fez o rio Negro preto de propósito, para a gente não ver a sujeira que bota nele.
+020. SOLANGE: Ha, ha, ha, a sua mãe e eu já nos entendemos! Mas olha, no meu bairro tem um irmão que faz piada dizendo que Deus fez o rio Negro preto de propósito, para a gente não ver a sujeira que bota nele.
      솔랑지: 하하하, 어머님과 저는 벌써 통했네요! 그런데 우리 동네에 어떤 형제가 하느님이 네그루 강을 일부러 검게 만드셨다고 농담해요, 우리가 거기에 버린 더러움이 안 보이게요.
 
 021. KAIO: Eu preciso anotar essa, pode ser que ajude na próxima apresentação. A senhora é de Manaus mesmo, ou de alguma comunidade do interior?
      카이우: 그건 적어 둬야겠네요, 다음 발표에 도움이 될지도 몰라요. 마나우스 토박이세요, 아니면 내륙 공동체 출신이세요?
 
 022. SOLANGE: Eu nasci num município pequeno, a duas noites de barco da capital, e vim para Manaus aos dezesseis anos. Hoje tenho três filhos criados e um neto que quer ser engenheiro, igual ao senhor.
-     솔랑지: 저는 주도에서 배로 이틀 밤 걸리는 작은 군에서 태어났고 열여섯 살에 마나우스로 왔어요. 지금은 아이 셋을 키웠고, 선생님처럼 공학자가 되고 싶은 손자가 하나 있어요.
+     솔랑지: 저는 주도에서 배로 이틀 밤 걸리는 작은 시골 도시에서 태어났고 열여섯 살에 마나우스로 왔어요. 지금은 아이 셋을 키웠고, 선생님처럼 공학자가 되고 싶은 손자가 하나 있어요.
 
-023. KAIO: Então faz favor de dizer a ele que engenheiro trabalha muito, ganha pouco e ainda recebe pergunta de tia na cadeira do avião. Mas é uma profissão linda, graças a Deus.
+023. KAIO: Então diz a ele, por favor, que engenheiro trabalha muito, ganha pouco e ainda recebe pergunta de tia na cadeira do avião. Mas é uma profissão linda, graças a Deus.
      카이우: 그럼 그 아이에게 전해 주세요, 공학자는 일은 많이 하고 돈은 적게 벌고 비행기 좌석에서 아주머니 질문까지 받는다고요. 그래도 아름다운 직업이에요, 하느님 덕분에.
 
 024. SOLANGE: O senhor tem um sorriso bom, mas tem cara de quem não dormiu bem. É por causa dessa confusão na televisão, com o general falando que vai ter guerra? Lá na igreja o pastor pediu oração pela paz na fronteira.
@@ -113,11 +113,11 @@
      솔랑지: 어제 생선값도, 조앙 씨가 관광객에게 얼마를 더 받았는지도 알아요, 젊은이. 이제 좀 쉬어요, 비행기 커피는 끔찍하고 하늘에서 한 시간 반은 더 가야 하니까.
 
 ### 장면 3 — 마나우스 호텔 방, 화요일 15시 (타데우가 보안 채널로 백스톱을 확인해 준다)
-029. TADEU: Alô, Carlos Andrade? Aqui é a Hidrovida Consultoria, bom dia. Estou brincando, Kaio, só treinando o meu tom de secretária. Nossa empresa recebeu uma ligação às treze e dez, e eu quero te contar quem foi.
-     타데우: 여보세요, 카를로스 안드라지 씨? 이드로비다 컨설팅입니다, 좋은 하루 되세요. 농담이에요, 카이우, 비서 목소리 연습 중이었어요. 우리 회사에 13시 10분에 전화가 왔는데 누구였는지 말해 주고 싶어요.
+029. TADEU: Alô, Carlos Andrade? Aqui é a Hidrovida Consultoria, boa tarde. Estou brincando, Kaio, só treinando o meu tom de secretária. Nossa empresa recebeu uma ligação às treze e dez, e eu quero te contar quem foi.
+     타데우: 여보세요, 카를로스 안드라지 씨? 이드로비다 컨설팅입니다, 안녕하세요. 농담이에요, 카이우, 비서 목소리 연습 중이었어요. 우리 회사에 13시 10분에 전화가 왔는데 누구였는지 말해 주고 싶어요.
 
-030. KAIO: Já? Eu só desci do avião há duas horas. Quem ligou para uma empresa que praticamente não existe há uma semana?
-     카이우: 벌써요? 비행기에서 내린 지 두 시간밖에 안 됐어요. 일주일 전엔 사실상 존재하지도 않던 회사에 누가 전화했어요?
+030. KAIO: Já? Eu só desci do avião hoje de manhã. Quem ligou para uma empresa que praticamente não existe há uma semana?
+     카이우: 벌써요? 비행기에서 내린 게 오늘 아침이에요. 일주일 전엔 사실상 존재하지도 않던 회사에 누가 전화했어요?
 
 031. TADEU: Uma voz de homem, sotaque do Sul, que se apresentou como "assessor de uma associação de empresas". Perguntou se o engenheiro Carlos estava em Manaus, e se a empresa tinha contrato com o governo federal.
      타데우: 남자 목소리였고 남부 억양이었는데 "기업 협회 보좌관"이라고 소개했어요. 카를로스 공학자가 마나우스에 있는지, 회사가 연방정부와 계약이 있는지 물었어요.
@@ -149,7 +149,7 @@
 040. KAIO: Faz sentido. Anota, mas não comenta com a Helena como acusação, só como fato. Agora vou ao porto contratar o barco, que amanhã cedo a lancha parte para o Alto Rio.
      카이우: 이해가 돼요. 적어 두되 엘레나 팀장님께는 고발이 아니라 사실로만 말해요. 이제 항구에 가서 배를 구해야겠어요, 내일 이른 아침 쾌속선이 상류로 떠나니까.
 
-041. TADEU: Agora que o assunto está na mesa, eu preciso te contar uma coisa que só me caiu a ficha hoje. O site da Hidrovida foi visitado, nas últimas horas, mais vezes do que no ano inteiro de antes.
+041. TADEU: Agora que o assunto está na mesa, eu preciso te contar uma coisa, porque a ficha só caiu hoje. O site da Hidrovida foi visitado, nas últimas horas, mais vezes do que no ano inteiro de antes.
      타데우: 이제 얘기가 나왔으니 오늘에서야 깨달은 걸 말해야겠어요. 이드로비다 사이트가 최근 몇 시간 동안 이전 한 해 전체보다 더 많이 방문됐어요.
 
 042. KAIO: Quem visita um site de consultoria pequena tantas vezes é quem quer saber se o dono existe. Isso me diz que a nossa cobertura virou, de uma hora para outra, o assunto de alguém importante.
@@ -168,7 +168,7 @@
      타데우: 합의됐어요, 오늘 제 단어는 이미 골랐어요. "가랑비"는 "누가 보고 있지만 아직 심각하진 않다"는 뜻이에요. 한 가지, 카이우. 약한 네트워크 신호는 믿지 마세요, 엿듣고 싶은 사람에게만 쓸모 있으니까.
 
 047. KAIO: Anotei. Vou usar o aparelho só em lugar aberto, de pé, de costas para a parede, e por poucos minutos. Boa tarde, Tadeu, e obrigado por transformar uma firma de mentirinha em uma fortaleza.
-     카이우: 메모했어요. 기기는 탁 트인 곳에서 서서 벽에 등을 대고 몇 분만 쓸게요. 안녕히 계세요, 타데우, 가짜 회사를 요새로 바꿔 줘서 고마워요.
+     카이우: 메모했어요. 기기는 탁 트인 곳에서 서서 벽에 등을 대고 몇 분만 쓸게요. 그럼 끊을게요, 타데우, 가짜 회사를 요새로 바꿔 줘서 고마워요.
 
 ### 장면 4 — 상류로 가는 강배 위, 수요일 오전 (선장 오다이르와 축구 라디오 논쟁)
 048. ODAIR: Rapaz, senta aí, que a viagem até a Vila Boa Esperança são dezenove horas, se o rio ajudar. Se ele não ajudar, são vinte e cinco, e a gente chama de "o rio estava de mau humor".
@@ -181,12 +181,12 @@
      오다이르: 좋아, 젊은이, 과자를 가져온 사람은 분별 있게 여행하는 거야. 봐, 라디오에서 경기가 시작돼, 아마조나스 에스포르치 대 파라 팀이야. 자네는 어느 쪽이야? 미리 말해 두는데 여기선 땅보다 축구 때문에 더 싸워.
 
 051. KAIO: Eu sou do Rio, Seu Odair, e o meu time é o Tijuca Atlético, o Azulão da Tijuca. A gente não ganha título faz muito tempo, mas ganha em fé, em paciência e em sofrimento.
-     카이우: 저는 리우 사람이고 제 팀은 치주카 아틀레치쿠, 치주카의 아주랑입니다. 우승한 지 오래됐지만 신앙, 인내, 고통에서는 우리가 이겨요.
+     카이우: 저는 리우 사람이고 제 팀은 치주카 아틀레치쿠, 치주카의 아줄랑입니다. 우승한 지 오래됐지만 신앙, 인내, 고통에서는 우리가 이겨요.
 
 052. ODAIR: Tijuca? Nunca ouvi falar, cabra, deve ser time de bairro. Aqui o povo só conhece Guanabara FC, Bandeirantes e o time daqui, e todo mundo grita como se tivesse apostado a casa.
      오다이르: 치주카? 들어 본 적 없네, 이 친구야, 동네 팀인가 보군. 여기 사람들은 과나바라 FC, 반데이란치스랑 우리 지역 팀만 알고, 다들 집이라도 걸고 내기한 것처럼 소리를 지르지.
 
-053. KAIO: Seu Odair, o senhor tá me ofendendo, tá ligado? Time de bairro é a base de tudo, é de onde saem os craques, depois aí vão jogar para outro clube e ganhar muito mais.
+053. KAIO: Seu Odair, o senhor tá me ofendendo, tá ligado? Time de bairro é a base de tudo, é de onde saem os craques, depois vão jogar para outro clube e ganhar muito mais.
      카이우: 선장님, 저를 모욕하시는 거예요, 아시죠? 동네 팀이 모든 것의 기반이에요, 스타 선수들이 거기서 나오고 나중에 다른 클럽에서 훨씬 더 많이 벌어요.
 
 054. ODAIR: Ha, ha, ha, gostei da resposta! Mas vem cá, carioca, escuta o locutor: "Pênalti para o Amazonas!" Você viu? Isso é o que eu chamo de justiça, porque o juiz estava devendo um pênalti desde a rodada passada.
@@ -196,7 +196,7 @@
      카이우: 그럼 우리 같은 말을 하는 거네요. 일요일 치주카 경기에서 심판이 VAR을 4분 보고 우리 팀에 페널티킥을 줬어요. 저는 텔레비전을 창밖으로 던질 뻔했어요.
 
 056. ODAIR: Aqui no rio, a gente não tem nem sinal de internet, imagina VAR! Quem decide é o juiz e a vontade de Deus. E o juiz, às vezes, tem preferência por quem paga o almoço dele.
-     오다이르: 여기 강에선 인터넷 신호도 없는데 VAR는 말해 뭐해! 결정은 심판이랑 하느님의 뜻이 해. 그리고 심판은 가끔 자기 점심을 사 주는 쪽을 편애하지.
+     오다이르: 여기 강에선 인터넷 신호도 없는데 VAR는 말해 뭐해! 결정은 심판과 하느님의 뜻에 달렸지. 그리고 심판은 가끔 자기 점심을 사 주는 쪽을 편애하지.
 
 057. KAIO: Esse tipo de justiça eu conheço. Mas me diz, Seu Odair, o senhor faz essa rota há muito tempo? Deve ter visto muita coisa passar neste rio.
      카이우: 그런 종류의 정의라면 알죠. 그런데 말씀해 주세요, 선장님, 이 항로를 오래 다니셨죠? 이 강에서 지나가는 걸 많이 보셨겠네요.
@@ -233,7 +233,7 @@
      비라: 아무 말도 안 하겠습니다, 걱정 마세요. 그런데 할머니께서 메시지에서 선생님 이름을 보시고 우리 말로 한 문장을 하셨는데, 대략 이런 뜻이에요. "이 사람은 짐보다 큰 이야기를 가져온다."
 
 068. KAIO: Sua avó tem um olho muito fino. Eu vou ser sincero com você, Bira, mas só até onde eu puder: eu trabalho para o governo, em uma área ligada à segurança, e quero entender o que realmente aconteceu no posto.
-     카이우: 할머님은 눈이 정말 밝으시네요. 비라, 제가 할 수 있는 선까지만 솔직할게요. 저는 정부에서 일하고 안보와 관련된 분야이며, 초소에서 정말 무슨 일이 있었는지 알고 싶어요.
+     카이우: 할머님은 눈이 정말 밝으시네요. 비라, 제가 할 수 있는 선까지만 솔직할게요. 저는 정부에서, 안보와 관련된 분야에서 일하고, 초소에서 정말 무슨 일이 있었는지 알고 싶어요.
 
 069. BIRA: Então o engenheiro foi uma máscara. Eu agradeço o respeito de me contar. Mas, para a minha avó, a verdade não pode vir pela metade, e o senhor vai ter que escolher o que dizer a ela e o que guardar.
      비라: 그러니까 공학자는 가면이었군요. 말씀해 주신 존중에 감사합니다. 하지만 할머니께는 진실이 반쪽으로 올 수 없고, 선생님이 그분께 무엇을 말하고 무엇을 간직할지 고르셔야 할 겁니다.
@@ -241,7 +241,7 @@
 070. KAIO: Eu entendo. Uma cobertura boa tem camadas, e a mais profunda tem que ser verdadeira com quem confia na gente. Eu vou contar a ela o essencial, e deixar os detalhes de segurança comigo.
      카이우: 이해합니다. 좋은 위장은 층이 있고, 가장 깊은 층은 우리를 믿는 사람에게 진실이어야 하죠. 필수적인 건 말씀드리고 보안 세부 사항은 제가 간직하겠습니다.
 
-071. BIRA: Combinado. Agora, uma coisa prática: o Exército tem passado na vila e perguntando por um engenheiro. Eles sabem que um engenheiro chegou, mas ainda não sabem o seu rosto, porque o senhor veio de madrugada.
+071. BIRA: Combinado. Agora, uma coisa prática: o Exército tem passado na vila perguntando por um engenheiro. Eles sabem que um engenheiro chegou, mas ainda não sabem o seu rosto, porque o senhor veio de madrugada.
      비라: 합의됐네요. 이제 실무적인 이야기예요. 육군이 마을에 들러 공학자를 찾고 있어요. 공학자가 도착했다는 건 알지만 선생님이 새벽에 오셔서 아직 얼굴은 몰라요.
 
 072. KAIO: Então eu acabei de dar de cara com um problema antes mesmo de tomar café. Quem são "eles"? Soldados do posto ou gente de fora, de civil?
@@ -252,7 +252,7 @@
 
 ### 장면 6 — 보아 에스페란사 시장, 목요일 11시 (시장에서의 위장 점검과 감시 포착)
 074. CHICA: Moço, o senhor é o engenheiro da água? A notícia já correu pela vila inteira! Eu sou a Chica, vendo peixe e farinha aqui desde o tempo em que o rio ainda tinha cachoeira. Vem ver o que eu tenho, que eu te explico tudo.
-     시카: 젊은이, 물 공학자 맞죠? 소문이 마을 전체에 퍼졌어요! 저는 시카고 강에 아직 폭포가 있던 시절부터 여기서 생선과 마니오카 가루를 팔아요. 와서 내 물건 보면 다 설명해 줄게요.
+     시카: 젊은이, 물 공학자 맞죠? 소문이 마을 전체에 퍼졌어요! 저는 시카예요. 강에 아직 폭포가 있던 시절부터 여기서 생선과 마니오카 가루를 팔아요. 와서 내 물건 보면 다 설명해 줄게요.
 
 075. KAIO: Bom dia, Dona Chica. É isso mesmo, estou fazendo uma visita técnica para um projeto de filtros comunitários. A senhora poderia me contar de onde a vila tira a água para beber e cozinhar?
      카이우: 안녕하세요, 시카 아주머니. 맞아요, 공동체 정수 필터 사업을 위한 현장 방문 조사를 하고 있어요. 마을이 마시고 요리할 물을 어디서 얻는지 말씀해 주시겠어요?
@@ -263,8 +263,8 @@
 077. KAIO: Gosto de óleo no peixe? Isso interessa muito ao meu estudo, dona Chica. Quanto tempo faz que a senhora percebeu essa mudança?
      카이우: 생선에서 기름 맛이요? 제 조사에 아주 중요한 내용이에요, 시카 아주머니. 그런 변화를 알아챈 지 얼마나 됐어요?
 
-078. CHICA: Uns vinte dias. Começou quando teve aquele barulho de motor à noite, uns três dias antes do tal ataque da televisão. Eu falei pro meu marido: "Alguma coisa estão carregando nesse rio, e não é peixe".
-     시카: 한 20일쯤요. 밤에 그 엔진 소리가 난 때부터 시작됐는데, 텔레비전에 나온 그 공격 사흘쯤 전이었어요. 남편한테 그랬죠. "이 강에서 뭔가 싣고 가는데 생선은 아니야."
+078. CHICA: Uns oito dias. Começou quando teve aquele barulho de motor à noite, uns três dias antes do tal ataque da televisão. Eu falei pro meu marido: "Alguma coisa estão carregando nesse rio, e não é peixe".
+     시카: 한 8일쯤요. 밤에 그 엔진 소리가 난 때부터 시작됐는데, 텔레비전에 나온 그 공격 사흘쯤 전이었어요. 남편한테 그랬죠. "이 강에서 뭔가 싣고 가는데 생선은 아니야."
 
 079. BIRA: Dona Chica adora falar pelos cotovelos, mas observa mais do que muita gente. Se me der licença, Carlos, a gente compra a farinha e já vai andando, que a minha avó espera o senhor antes do meio-dia de amanhã.
      비라: 시카 아주머니는 말씀은 많으시지만 많은 사람보다 더 잘 관찰하세요. 괜찮으시다면, 카를로스, 마니오카 가루를 사서 곧 가시죠. 할머니께서 내일 정오 전에 선생님을 기다리십니다.
@@ -306,8 +306,8 @@
 091. KAIO: Boa, Bira. Ele entrou na rua. Agora, boné cinza, vem vindo devagar, com a mão no bolso. Ele não parece ter pressa, o que me diz que alguém combinou onde ele devia nos encontrar.
      카이우: 잘했어요, 비라. 그가 골목에 들어왔네요. 회색 모자가 주머니에 손을 넣고 천천히 오고 있어요. 서두르지 않는 걸 보니 우리를 어디서 만날지 누군가 정해 둔 것 같아요.
 
-092. KAIO: Boa tarde, amigo, está perdido? Eu vi o senhor no mercado, olhando as mangas. Pode me dizer o seu nome, para eu ao menos saber a quem estou emprestando a minha sombra?
-     카이우: 안녕하세요, 친구, 길을 잃으셨어요? 시장에서 망고를 보고 계신 걸 봤어요. 제 그림자를 누구에게 빌려주는지는 알게 이름이라도 말해 주시겠습니까?
+092. KAIO: Bom dia, amigo, está perdido? Eu vi o senhor no mercado, olhando as mangas. Pode me dizer o seu nome, para eu ao menos saber a quem estou emprestando a minha sombra?
+     카이우: 좋은 아침이에요, 친구, 길을 잃으셨어요? 시장에서 망고를 보고 계신 걸 봤어요. 제 그림자를 누구에게 빌려주는지는 알도록 이름이라도 말해 주시겠습니까?
 
 093. HOMEM: Eu não estou perdido, engenheiro. Meu nome não importa. Sou assessor de uma associação de empresas e quero fazer uma proposta ao senhor: abandone essa visita técnica e volte para Manaus hoje mesmo.
      남자: 길을 잃은 게 아닙니다, 공학자 선생. 제 이름은 중요하지 않아요. 저는 기업 협회 보좌관이고 선생께 제안을 하나 하겠습니다. 이 현장 조사를 포기하고 오늘 안에 마나우스로 돌아가세요.
@@ -321,7 +321,7 @@
 096. KAIO: Entendo a preocupação, e agradeço o aviso. Só que, para um assessor de empresa, o senhor sabe muito sobre os militares. Talvez a sua associação tenha mais contato com o Exército do que com o rio?
      카이우: 걱정은 이해하고 알려 주셔서 감사합니다. 그런데 기업 보좌관치고는 군인들에 대해 아시는 게 많네요. 혹시 협회가 강보다 육군과 접촉이 더 많은 건가요?
 
-097. HOMEM: Isso é uma insinuação? Eu prefiro não discutir com um engenheiro que carrega um mapa com o posto marcado. Boa tarde, e tenha cuidado com a água. Dizem que anda contaminada.
+097. HOMEM: Isso é uma insinuação? Eu prefiro não discutir com um engenheiro que carrega um mapa com o posto marcado. Bom dia, e tenha cuidado com a água. Dizem que anda contaminada.
      남자: 그건 암시입니까? 초소가 표시된 지도를 들고 다니는 공학자와는 말다툼하고 싶지 않군요. 안녕히 가세요, 그리고 물 조심하세요. 오염됐다고들 하니까.
 
 098. BIRA: Ele foi embora sem olhar para trás. Carlos, essa última frase, "tenha cuidado com a água", foi uma ameaça, não foi? A minha avó diria que o rio entende tudo o que a gente fala perto dele.
@@ -344,10 +344,10 @@
 
 ### 장면 8 — 비라의 집 뒷방, 목요일 21시 (엘레나와 암호 통화)
 104. HELENA: Estou na linha segura, Kaio. Fale primeiro o código do dia, para eu saber que é você e que ninguém está do seu lado apontando uma arma para a sua cabeça.
-     엘레나: 보안 회선이에요, 카이우. 먼저 오늘의 암호를 말해요, 당신이 맞는지, 곁에서 누가 머리에 총구를 대고 있지 않은지 알게요.
+     엘레나: 보안 회선이에요, 카이우. 먼저 오늘의 암호를 말해요, 당신이 맞는지, 곁에서 누가 머리에 총구를 대고 있지 않은지 알아야 하니까요.
 
 105. KAIO: Café, sem açúcar, chuva fina. Para a segunda parte do protocolo: a camisa está seca. Estou sozinho e em segurança, Helena, num quarto emprestado pelo Bira, com uma rede e uma lamparina.
-     카이우: 커피, 설탕 없이, 가랑비. 규약 두 번째 부분은 셔츠가 말라 있다. 저는 혼자고 안전해요, 엘레나, 비라가 빌려준 방에서 해먹과 등불 하나 놓고요.
+     카이우: 커피, 설탕 없이, 가랑비. 규약 두 번째 부분은 셔츠가 말라 있어요. 저는 혼자고 안전해요, 엘레나, 비라가 빌려준 방에서 해먹과 등불 하나 놓고요.
 
 106. HELENA: Ótimo. Pode relatar, mas com frases curtas e sem nomes. Imagine que estou escrevendo a lápis.
      엘레나: 좋아요. 보고하세요, 짧은 문장으로 이름은 빼고요. 제가 연필로 쓰고 있다고 생각해요.
@@ -380,7 +380,7 @@
 115. KAIO: Pode falar, Seu Odair. Eu não anoto nada, e nem digo o seu nome para ninguém. Só quero entender o que o senhor viu.
      카이우: 말씀하세요, 오다이르 선장님. 아무것도 안 적고 선장님 이름도 누구에게도 말하지 않을게요. 선장님이 본 게 뭔지만 알고 싶어요.
 
-116. ODAIR: Faz uns vinte dias, de madrugada, eu estava ancorado perto do igarapé Fundo, esperando a maré subir, quando vi três barcos descendo sem luz. Dois eram do Exército, a cor eu conheço, e o terceiro era uma lancha civil, com motor forte, bem acima do que pescador usa.
+116. ODAIR: Faz uns vinte dias, de madrugada, eu estava ancorado perto do igarapé Fundo, esperando a água subir, quando vi três barcos descendo sem luz. Dois eram do Exército, a cor eu conheço, e o terceiro era uma lancha civil, com motor forte, bem acima do que pescador usa.
      오다이르: 20일쯤 전 새벽에 이가라페 푼두 근처에 닻을 내리고 물이 불길 기다리고 있었는데, 불 끈 배 세 척이 내려가는 걸 봤어. 둘은 육군 배였고 색깔을 아니까, 세 번째는 어부들이 쓰는 것보다 훨씬 센 엔진을 단 민간 쾌속선이었어.
 
 117. KAIO: Duas embarcações do Exército e uma civil, juntas, de madrugada, sem luz. Isso parece um comboio, e não uma patrulha. A lancha civil parou em algum ponto, ou seguiu com os outros?
@@ -395,8 +395,8 @@
 120. ODAIR: Eu penso que eram caixas, e uma estrutura de madeira que parecia um andaime. Para que um posto de fronteira precisa de andaime no meio da noite? É a pergunta que eu me faço faz vinte dias.
      오다이르: 상자들이었고, 비계처럼 보이는 나무 구조물도 있었던 것 같아. 국경 초소가 한밤중에 비계가 왜 필요하겠어? 20일 전부터 내가 나 자신에게 하는 질문이야.
 
-121. KAIO: Andaime, câmera em ponto alto, ângulo de dez metros. Isso explicaria o vídeo. Alguém montou um cenário no posto. Seu Odair, o senhor acabou de me dar a peça que faltava.
-     카이우: 비계, 높은 곳의 카메라, 10미터 높이 각도. 영상이 설명되네요. 누군가 초소에 무대를 세운 거예요. 선장님이 방금 빠진 조각을 주셨어요.
+121. KAIO: Andaime, câmera em ponto alto, a dez metros de altura. Isso explicaria o vídeo. Alguém montou um cenário no posto. Seu Odair, o senhor acabou de me dar a peça que faltava.
+     카이우: 비계, 높은 곳의 카메라, 10미터 높이. 영상이 설명되네요. 누군가 초소에 무대를 세운 거예요. 선장님이 방금 빠진 조각을 주셨어요.
 
 122. ODAIR: Então, não conta que fui eu, porque eu tenho barco para sustentar e família para criar. E toma cuidado com a sua curiosidade, rapaz. Já vi gente boa pagar caro por perguntar demais.
      오다이르: 그럼 내가 말했다고 하지 마, 먹여 살릴 배와 키울 가족이 있으니까. 그리고 자네 호기심 조심해, 젊은이. 너무 많이 물어서 비싼 값 치른 좋은 사람들을 봤어.
@@ -417,7 +417,7 @@
      카이우: 그럼 역사가 가르쳐 준 것과 반대로 하겠습니다. 들으러 가겠습니다. 안녕히 주무세요, 비라, 공학자가 가면이라는 걸 알고도 저를 믿어 줘서 고마워요.
 
 128. HELENA: Kaio, uma última coisa, antes de eu desligar. O Tadeu me mandou os dados da armadilha de mel, e já apareceu uma visita. Veio de um endereço dentro de uma rede pra lá de restrita, que pertence a um órgão militar.
-     엘레나: 카이우, 끊기 전에 마지막 하나. 타데우가 꿀 덫 자료를 보냈는데 벌써 방문자가 나왔어요. 군 기관 소유의 이용이 한참 제한된 망 내부 주소에서 왔어요.
+     엘레나: 카이우, 끊기 전에 마지막 하나. 타데우가 꿀 덫 자료를 보냈는데 벌써 방문자가 나왔어요. 접근이 극도로 제한된, 군 기관 소유 망 내부의 주소에서 왔어요.
 
 129. KAIO: Então a ficha caiu para todo mundo ao mesmo tempo. Alguém no Exército está olhando para a nossa cobertura, e alguém fora do Exército, o homem de camisa branca, está olhando também. Dois olhares diferentes para a mesma sombra.
      카이우: 그러니까 모두에게 동시에 깨달음이 온 거네요. 육군의 누군가가 우리 위장을 보고 있고, 육군 밖의 누군가, 흰 셔츠 남자도 보고 있어요. 같은 그림자를 두 개의 다른 시선이 보고 있는 거죠.
@@ -425,7 +425,7 @@
 130. HELENA: Isso me ajudou a matar a charada de um pedaço do quebra-cabeça: tem um intermediário entre o general e quem fez o vídeo, e esse intermediário usa o nome "associação de empresas". Eu ainda não sei o nome verdadeiro.
      엘레나: 퍼즐 한 조각의 수수께끼가 풀렸어요. 장군과 영상 제작자 사이에 중개인이 있고, 그 중개인이 "기업 협회"라는 이름을 쓴다는 거죠. 진짜 이름은 아직 몰라요.
 
-131. KAIO: Então a gente precisa de um nome, e eu desconfio de que quem pode dar esse nome não está no rio, e sim em outro lugar da fronteira, fora do Brasil. Eu falo daquele contato do Paraguai, o Don Aníbal, de quem a gente já conversou.
+131. KAIO: Então a gente precisa de um nome, e eu desconfio de que quem pode dar esse nome não está no rio, e sim em outro lugar da fronteira, fora do Brasil. Eu falo daquele contato do Paraguai, o Don Aníbal, de quem a gente já falou.
      카이우: 그러면 이름이 필요하고, 그 이름을 줄 수 있는 사람은 강이 아니라 국경의 다른 곳, 브라질 밖에 있을 것 같아요. 파라과이 연락책, 돈 아니바우 얘기예요. 전에 이야기한 적 있잖아요.
 
 ## 이번 화 메모 (낭독하지 않음)

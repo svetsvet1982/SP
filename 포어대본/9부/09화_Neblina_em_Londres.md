@@ -71,7 +71,7 @@
      줄리아: 알겠어요. 휴대폰은요? 국장님이 일회용 기기만 쓰고 일반 폰은 꺼서 닫힌 가방에 두라고 하셨어요.
 
 015. KAIO: Exatamente, e o descartável só liga em lugar aberto, nunca no hotel, nunca na mesa do café. É regra de ouro que eu ouvi no meu primeiro dia de academia.
-     카이우: 맞아, 그리고 일회용은 열린 장소에서만 켜고 호텔이나 카페 테이블에선 절대 안 켜. 사관학교 첫날 들은 황금률이야.
+     카이우: 맞아, 그리고 일회용은 열린 장소에서만 켜고 호텔이나 카페 테이블에선 절대 안 켜. 아카데미 첫날 들은 황금률이야.
 
 016. JÚLIA: Entendido. Posso fazer uma pergunta pessoal? O senhor está nervoso, né, por causa da investigação do doutor Fausto?
      줄리아: 알겠어요. 개인적인 질문 하나 해도 돼요? 선배 긴장하셨죠, 파우스투 박사의 조사 때문에요?
@@ -112,7 +112,7 @@
      카이우: 아직 아무것도 못 먹었어요, 비행기에서 슬픈 샌드위치 하나뿐이에요. 하지만 여기서는 "파이"라는 고기 파이를 만들고 이 나라 특산이래요.
 
 028. NEIDE: Torta de carne? Isso é um pastel gordo, meu filho. Se te servirem, come tudo e agradece, mas não faz média com o garçom, que ele não te deve nada.
-     네이지: 고기 파이? 그건 통통한 빠스텔이야, 얘야. 주면 다 먹고 고맙다고 해, 하지만 웨이터 비위는 맞추지 마라, 너한테 빚진 게 없으니까.
+     네이지: 고기 파이? 그건 통통한 파스텔이야, 얘야. 주면 다 먹고 고맙다고 해, 하지만 웨이터 비위는 맞추지 마라, 너한테 빚진 게 없으니까.
 
 029. KAIO: Combinado. A senhora quer que eu mande uma foto da torta? Assim a senhora vê que eu estou me alimentando e para de me ligar três vezes por dia.
      카이우: 알겠어요. 파이 사진 보내 드릴까요? 그러면 제가 먹고 있다는 걸 보시고 하루 세 번 전화를 그만하시겠죠.
@@ -121,7 +121,7 @@
      네이지: 어림없다, 하루 세 번 계속 전화할 거고 넌 계속 받을 거야. 어머니와 아들 사이의 계약이고 추가 조항은 없어.
 
 031. KAIO: Tá bom, assinado de cruz. Mãe, eu preciso desligar, vou dar uma volta antes do jantar. Dá um beijo no tio, e reza por mim de novo, tá?
-     카이우: 좋아요, 서명했어요. 엄마, 끊어야 해요, 저녁 전에 산책하러 가요. 삼촌께 입맞춤 전해 주시고 저를 위해 다시 기도해 주세요, 아시죠?
+     카이우: 좋아요, 서명했어요. 엄마, 끊어야 해요, 저녁 전에 산책하러 가요. 삼촌께 안부 전해 주시고 저를 위해 다시 기도해 주세요, 아시죠?
 
 032. NEIDE: Rezo, rezo, sempre. Vai com Deus, vai com os santos, e vai com o seu pai, que lá de cima vai te guiar. Eu te amo, meu filho, e come direito.
      네이지: 기도하지, 항상. 하느님과 함께, 성인들과 함께, 하늘에서 인도할 네 아버지와 함께 가라. 사랑한다, 아들, 제대로 먹고.
@@ -214,8 +214,8 @@
 060. MAGGIE: Tenho uma pessoa, uma mulher, assistente de escritório no prédio. Ela vai me passar um pacote amanhã, e quero que você o receba, Kaio, e não eu.
      매기: 한 사람이 있어요, 건물의 사무 보조원인 여성이에요. 내일 제게 꾸러미를 줄 건데 제가 아니라 카이우 당신이 받길 원해요.
 
-061. KAIO: Eu? Por que eu? A senhora é a oficial local, e se alguém estiver vigiando, uma agente do MI6 é muito mais fácil de reconhecer do que um turista brasileiro.
-     카이우: 저요? 왜 저죠? 현지 담당관이시고 감시가 있다면 MI6 요원이 브라질 관광객보다 훨씬 알아보기 쉬워요.
+061. KAIO: Eu? Por que eu? Você é a oficial local, e se alguém estiver vigiando, uma agente do MI6 é muito mais fácil de reconhecer do que um turista brasileiro.
+     카이우: 저요? 왜 저죠? 현지 담당관이고 감시가 있다면 MI6 요원이 브라질 관광객보다 훨씬 알아보기 쉬워요.
 
 062. MAGGIE: Exato. E tem outra razão: [em inglês] my office is under internal review as well. If a package passes through my hands, it could be questioned later. Through yours, it arrives clean.
      매기: 맞아요. 그리고 다른 이유가 있어요. [영어로] 우리 사무실도 내부 검토를 받고 있어요. 꾸러미가 제 손을 거치면 나중에 의문이 제기될 수 있어요. 당신 손을 거치면 깨끗하게 도착해요.
@@ -271,15 +271,15 @@
      줄리아: 두 시간 안에 제가 나타나지 않으면요?
 
 079. KAIO: Aí eu ligo pra Maggie, que tem o seu número, e depois pra dona Helena. Mas você vai aparecer, porque eu sei que você fez tudo certo até agora.
-     카이우: 그럼 당신 번호를 아는 매기에게, 그다음 헬레나 국장님께 전화할게. 하지만 넌 나타날 거야, 지금까지 다 잘했다는 걸 아니까.
+     카이우: 그럼 네 번호를 아는 매기에게, 그다음 엘레나 국장님께 전화할게. 하지만 넌 나타날 거야, 지금까지 다 잘했다는 걸 아니까.
 
 ### 장면 6 — Margem sul do Tâmisa — meio-dia e meia (브러시 패스 실행)
 
 080. JÚLIA: Estou na posição, no banco de madeira perto do pier, com o café de papelão. Eu vejo o senhor ao longe, de casaco azul-marinho e jornal dobrado no braço esquerdo.
-     줄리아: 부두 근처 나무 벤치에서 종이컵 커피와 위치에 있어요. 멀리 감색 코트에 접은 신문을 왼팔에 낀 선배가 보여요.
+     줄리아: 부두 근처 나무 벤치에서 종이컵 커피를 들고 위치에 있어요. 멀리 감색 코트에 접은 신문을 왼팔에 낀 선배가 보여요.
 
 081. KAIO: Recebido. Eu estou andando devagar, olhando as pessoas, e já contei sete guarda-chuvas pretos, dois azuis e um vermelho. O verde ainda não apareceu.
-     카이우: 알겠다. 천천히 걸으며 사람들을 보는데 검은 우산 일곱, 파란 우산 둘, 빨간 우산 하나를 셌어. 초록은 아직 안 나왔어.
+     카이우: 알았어. 천천히 걸으며 사람들을 보는데 검은 우산 일곱, 파란 우산 둘, 빨간 우산 하나를 셌어. 초록은 아직 안 나왔어.
 
 082. JÚLIA: Atenção: há um homem de casaco cinza, o mesmo de ontem, parado uns vinte metros atrás de você, fingindo olhar o celular. Será que é ele?
      줄리아: 주의하세요, 어제 그 회색 코트 남자가 선배 뒤 20미터쯤에서 휴대폰 보는 척하며 서 있어요. 그 사람일까요?
@@ -297,7 +297,7 @@
      줄리아: 저도 보여요. 약간 너무 빨리 걷고 있어요, 선배가 속도를 줄이라고 귀띔해 주면 좋겠어요, 아니면 눈에 띌 거예요.
 
 087. KAIO: Eu não posso falar com ela, o passe é mudo. Mas eu vou diminuir o meu passo pra ela se ajustar sem perceber. É assim que se dá um recado sem palavras.
-     카이우: 말을 할 수 없어요, 접촉은 무언이니까. 대신 내 걸음을 줄여서 그녀가 모르게 맞추게 할게. 말 없이 메시지를 주는 방법이야.
+     카이우: 말을 할 수 없어, 접촉은 무언이니까. 대신 내 걸음을 줄여서 그녀가 모르게 맞추게 할게. 말 없이 메시지를 주는 방법이야.
 
 088. JÚLIA: Ela diminuiu! O senhor tem razão. Agora vocês estão a uns dez metros, com o rio do lado, e a neblina cobrindo as duas pontas da passarela.
      줄리아: 줄였어요! 선배 말이 맞아요. 이제 두 분이 10미터쯤, 강이 옆에 있고 안개가 보행로 양쪽 끝을 덮었어요.
@@ -364,7 +364,7 @@
 ### 장면 8 — Hotel — noite (타데우와 보안 화상 통화, 꾸러미 분석)
 
 108. TADEU: Boa noite, Kaio, e boa noite, Júlia. Aqui é o Tadeu, direto do bunker, com o café e o cuscuz que eu não consegui parar de comer. A conexão está limpa, visse?
-     타데우: 안녕, 카이우, 안녕, 줄리아. 타데우야, 벙커에서 직통이고 커피와 계속 먹은 쿠스쿠스랑 같이야. 연결은 깨끗해, 알지?
+     타데우: 안녕, 카이우, 안녕, 줄리아. 타데우야, 벙커에서 바로 연결했고 커피랑 멈출 수 없던 쿠스쿠스랑 같이 있어. 연결은 깨끗해, 알지?
 
 109. KAIO: Boa noite, Tadeu. Eu estou com o pendrive aqui, embalado em papel, e a Júlia vai ligar o computador isolado, o que nunca viu a internet, como a gente combinou.
      카이우: 안녕, 타데우. 종이에 싼 USB가 여기 있고 줄리아가 합의한 대로 인터넷을 본 적 없는 격리 컴퓨터를 켤 거야.
@@ -376,7 +376,7 @@
      줄리아: 이미지를 떴고 요약도 보냈고 이제 주 폴더를 열고 있어요. 파일이 셋이에요. 스프레드시트, 메시지 기록, 접힌 종이 사진 한 장이요.
 
 112. TADEU: Começa pelo registro de mensagens. Oxente, esse formato eu conheço: é do mesmo canal que a gente estava monitorando. Me lê as três últimas linhas, devagar.
-     타데우: 메시지 기록부터 봐. 어머, 이 형식 알아. 우리가 감시하던 같은 채널이야. 마지막 세 줄을 천천히 읽어 줘.
+     타데우: 메시지 기록부터 봐. 아이고, 이 형식 알아. 우리가 감시하던 같은 채널이야. 마지막 세 줄을 천천히 읽어 줘.
 
 113. JÚLIA: A primeira diz: "Recebido o memorando do pão". A segunda: "Confirmar a origem com o Professor". E a terceira: "Aguardar nova remessa da Casa de Vidro".
      줄리아: 첫 줄은 "빵 메모 수신". 둘째는 "교수님과 출처 확인". 셋째는 "유리 집의 새 송부 대기"예요.
@@ -388,7 +388,7 @@
      타데우: 몰라, 하지만 "교수님"은 기록에 네 번 나오고 항상 발신자가 보낸 걸 확인하는 위치야. 직책이 아니라 별명 같아.
 
 116. JÚLIA: Será que é alguém que ensina? Tipo um instrutor, ou um superior que dá aula na academia? Eu estou tentando matar a charada, mas só me vêm nomes aleatórios.
-     줄리아: 가르치는 사람일까요? 교관이나 사관학교에서 강의하는 상급자 같은요. 수수께끼를 풀어 보려는데 아무 이름만 떠올라요.
+     줄리아: 가르치는 사람일까요? 교관이나 아카데미에서 강의하는 상급자 같은요. 수수께끼를 풀어 보려는데 아무 이름만 떠올라요.
 
 117. KAIO: Não adianta chutar nome agora, que isso é o jeito mais rápido de acusar a pessoa errada. Tadeu, o que o resto dos arquivos mostra? A planilha, a foto?
      카이우: 지금 이름을 찍어 봐야 소용없고 엉뚱한 사람을 가장 빨리 모함하는 방법이야. 타데우, 나머지 파일은 뭘 보여 줘? 스프레드시트, 사진은?
@@ -396,7 +396,7 @@
 118. TADEU: A planilha é uma lista de pagamentos pequenos, tipo mil libras por mês, indo pra uma conta numa ilha. O titular é uma empresa de fachada, e o nome começa com "Cartog...", ali cortado.
      타데우: 스프레드시트는 작은 지급 목록이야, 한 달에 천 파운드쯤, 한 섬의 계좌로 가는. 명의는 위장 회사이고 이름이 "카르토그..."로 시작하는데 잘려 있어.
 
-119. KAIO: "Cartog..." Pode ser Cartógrafo, mas também pode ser Cartografia, Cartogram, qualquer coisa. Eu não vou saltar pra conclusão. Anota só como pista fraca.
+119. KAIO: "Cartog..." Pode ser Cartógrafo, mas também pode ser Cartografia, Cartograma, qualquer coisa. Eu não vou saltar pra conclusão. Anota só como pista fraca.
      카이우: "카르토그..." 카르토그라푸일 수도, 카르토그라피아나 카르토그램일 수도 있어. 결론으로 건너뛰지 않겠어. 약한 단서로만 적어.
 
 120. JÚLIA: E a foto do papel dobrado? Eu estou ampliando, mas está desfocada. Parece uma letra manuscrita, só que eu não consigo ler a assinatura embaixo.
@@ -423,7 +423,7 @@
      카이우: 말해, 줄리아. 호텔 복도고 아무도 안 들어. 침묵 속에 곱씹는 의심보다 작은 소리로 말하는 의심이 낫지.
 
 127. JÚLIA: O doutor Orestes dá aula na academia todo semestre, e os alunos mais antigos chamam ele de "o Professor", com carinho. Eu ouvi isso no meu primeiro dia.
-     줄리아: 오레스치스 박사는 매 학기 사관학교에서 강의하고 오래된 학생들은 애정을 담아 "교수님"이라고 불러요. 첫날 들었어요.
+     줄리아: 오레스치스 박사는 매 학기 아카데미에서 강의하고 오래된 학생들은 애정을 담아 "교수님"이라고 불러요. 첫날 들었어요.
 
 128. KAIO: Eu sei, Júlia. Eu mesmo já chamei ele assim, na brincadeira, e ele ria e me dava um conselho. Mas isso não prova nada, tem muita gente que a gente chama de professor.
      카이우: 알아, 줄리아. 나도 장난으로 그렇게 불렀고 그분은 웃으며 조언을 주셨어. 하지만 그건 아무것도 증명 안 해, 우리가 교수라 부르는 사람은 많아.
@@ -446,7 +446,7 @@
 134. KAIO: Vamos esperar. Agora vai dormir, que amanhã é sábado e a gente ainda tem que fingir que foi a um seminário. E obrigado por ter me dito, de verdade.
      카이우: 기다려 보자. 이제 가서 자, 내일은 토요일이고 우리는 아직 세미나에 간 척해야 해. 그리고 말해 줘서 정말 고마워.
 
-135. JÚLIA: Boa noite, Kaio. E, se me permite, eu tiro o chapéu pra o senhor. Eu não sei se eu teria a mesma calma, se fosse a minha mentora naquela mesa.
+135. JÚLIA: Boa noite, Kaio. E, se me permite, eu tiro o chapéu pro senhor. Eu não sei se eu teria a mesma calma, se fosse a minha mentora naquela mesa.
      줄리아: 안녕히 주무세요, 카이우 선배. 그리고 허락하신다면 존경을 표해요. 제 멘토가 그 테이블에 있었다면 저는 같은 침착함을 갖지 못했을 거예요.
 
 136. KAIO: Calma eu não tenho, tenho só prática de fingir que tenho. Mas obrigado. Vai dormir, que amanhã, quando a neblina abrir, a gente vê o que sobrou.
@@ -462,5 +462,5 @@
      엘레나: 모르겠어, 카이우, 그게 날 두렵게 해. [영어로] 누군가 그에게 알렸어. 그리고 알린 사람은 우리가 인정하고 싶은 것보다 우리에게 더 가까워. 계획대로 일요일에 돌아와. 다른 누구도 믿지 마.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 런던 중개인 러퍼스 헤일(사우스워크, 고객 없는 컨설턴트)이 채널의 "우편함". 메시지 기록에 "O Professor"(교수님)와 "Casa de Vidro"가 등장, 오레스치스는 사관학교 강의 때문에 "o Professor"로 불리지만 카이우는 증거가 아니라며 판단 유보. 위장 회사 명의가 "Cartog..."로 잘림(약한 단서). 파우스투가 출장을 이미 알고 있음(새 누출).
+- 복선: 런던 중개인 러퍼스 헤일(사우스워크, 고객 없는 컨설턴트)이 채널의 "우편함". 메시지 기록에 "O Professor"(교수님)와 "Casa de Vidro"가 등장, 오레스치스는 아카데미 강의 때문에 "o Professor"로 불리지만 카이우는 증거가 아니라며 판단 유보. 위장 회사 명의가 "Cartog..."로 잘림(약한 단서). 파우스투가 출장을 이미 알고 있음(새 누출).
 - 다음 화로 이어지는 끈: 타데우의 서명 필체 분석과 발송 시각 기록, 일요일 귀국, 카이우의 알리바이 확인과 파우스투의 반격(2막 후반, 10화 방향은 담당 범위 밖이므로 확정하지 않음).
