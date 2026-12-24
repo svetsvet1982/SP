@@ -1,7 +1,7 @@
 # 10부 11화 — O intermediário (중개인)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 시우다드 델 에스테(파라과이)로 가는 육로 버스 안, 국경 다리, 상점가 안쪽 가게 뒷방, 간이식당, 호텔 방 · 시점/날짜: 10화로부터 이틀 뒤, 10월 하순
+> - 무대: 시우다드 델 에스테(파라과이)로 가는 육로 버스 안, 국경 다리, 상점가 안쪽 가게 뒷방, 간이식당, 호텔 방 · 시점/날짜: 10화 마지막 날(일요일 아침)로부터 이틀 뒤(화요일), 3월 하순
 > - 등장인물: KAIO, BIRA, DON ANÍBAL ORTIZ, SEU GENÉSIO(상점 주인, 61세, 새 단역, 타데우의 오랜 지인), HELENA, TADEU, 텔레비전 속 GENERAL RUBENS ARAGÃO(방송 발언)
 > - 난이도: B1~B2 · 첩보 기술: 컷아웃(cutout) — 접선자 사이에 중개인을 두어 두 당사자가 서로를 직접 모르게 하는 연락 방식 · 일상 대화 장면: 장면 4 (점심 식사, 종교·축구·정치 농담)
 > - 말투·방언 포인트: 아니바우는 파라과이 출신 포르투뇰 화자(스페인어 단어가 섞임: pues, no sé, ¿entiende?, mire), 세우 제네지우는 상파울루 출신 이민 1세대 말투(né, sô). 대사는 기본 PT-BR이며 아니바우의 지역색은 약하게만 표현. 타데우 페르남부쿠, 엘레나 미나스, 카이우 리우 말투 유지.
@@ -333,8 +333,8 @@
      비라: 알겠어요. 하지만 나머지를 입증할 때까지 이 두 글자는 머릿속에 둘게요.
 
 ### 장면 8 — 호텔 방, 밤 (엘레나와 보안 통화, 타데우가 표를 분석한다)
-102. TADEU: Kaio, o pacote que você escaneou chegou limpinho, e eu já comecei a cruzar os nomes das empresas. A "Locadora Planalto" foi aberta em março, com um sócio que morreu em dois mil e dezenove.
-     타데우: 카이우, 스캔한 묶음이 깨끗하게 도착했고 회사 이름들을 대조하기 시작했어요. "플라날투 렌터카"는 3월에 열렸는데 공동 대표가 2019년에 이미 죽은 사람이에요.
+102. TADEU: Kaio, o pacote que você escaneou chegou limpinho, e eu já comecei a cruzar os nomes das empresas. A "Locadora Planalto" foi aberta em março do ano passado, com um sócio que morreu em dois mil e dezenove.
+     타데우: 카이우, 스캔한 묶음이 깨끗하게 도착했고 회사 이름들을 대조하기 시작했어요. "플라날투 렌터카"는 작년 3월에 열렸는데 공동 대표가 2019년에 이미 죽은 사람이에요.
 
 103. KAIO: Um sócio morto. É a assinatura clássica de empresa de fachada, alguém que usou o nome de um falecido pra abrir a papelada. Tem como rastrear quem assinou no lugar dele?
      카이우: 죽은 공동 대표라니. 고인 이름을 도용해 서류를 연 전형적인 위장 회사의 서명이죠. 그 사람 대신 서명한 이를 추적할 수 있어요?

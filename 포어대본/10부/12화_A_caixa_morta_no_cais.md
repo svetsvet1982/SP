@@ -1,7 +1,7 @@
 # 10부 12화 — A caixa morta no cais (선착장의 데드드롭)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 강 위 배, 브라질리아 ABIN 접견실, 타피라이 공동체 기록 보관소, 타바팅가 바, 레티시아 보행로, 호텔 방, 타피라이 선착장 · 시점/날짜: 11화로부터 하루 뒤, 아라가웅이 지목한 날의 전날
+> - 무대: 강 위 배, 브라질리아 ABIN 접견실, 타피라이 공동체 기록 보관소, 타바팅가 바, 레티시아 보행로, 호텔 방, 타피라이 선착장 · 시점/날짜: 11화로부터 하루 뒤, 아라가웅이 지목한 날의 전날부터 당일 이른 아침까지
 > - 등장인물: KAIO, BIRA, DONA IRACEMA, HELENA, TADEU, GENERAL RUBENS ARAGÃO, DONA NEIDE (짧은 전화)
 > - 난이도: B1~B2 · 첩보 기술: 브러시 패스(passe de relance) — 사람 많은 길에서 걸음을 멈추지 않고 스쳐 지나는 순간 손에서 손으로 물건을 건네는 방법. 장소 선정, 식별 신호, 2초 안의 동작, 이상 시 취소가 핵심 · 일상 대화 장면: 장면 4 (바에서 동료와 축구 중계 논쟁과 방언 놀림, 구어체 리듬/유머)
 > - 말투·방언 포인트: 엘레나 미나스(uai, trem, nó), 타데우 페르남부쿠(oxente, visse?, arretado), 카이우 리우(caraca, mermão, tá ligado), 아라가웅 장군은 격식 있는 군인 말투와 부드러운 설득조, 이라세마 어른은 느리고 단정한 문장. 허구 마을이며 실존 민족명은 쓰지 않음.
@@ -90,8 +90,8 @@
 022. HELENA: Agentes da Agência circulam em muitas regiões, general, e perguntam coisa a muita gente. É o nosso trabalho. Se o senhor quiser saber de alguém específico, eu preciso do nome.
      엘레나: 우리 요원은 여러 지역을 다니며 많은 사람에게 질문합니다, 장군님. 그게 우리 일이죠. 특정인을 알고 싶으시면 이름이 필요합니다.
 
-023. ARAGÃO: O nome eu não tenho. Tenho a descrição: um carioca de uns trinta e cinco anos, que estava em Tabatinga ontem e hoje atravessou a ponte de Ciudad del Este, acompanhado de um jovem da comunidade local.
-     아라가웅: 이름은 없습니다. 인상착의만 있죠, 서른다섯쯤 된 리우 사람이 어제 타바팅가에 있었고 오늘 시우다드 델 에스테 다리를 건넜는데 현지 공동체의 젊은이와 동행했다고 합니다.
+023. ARAGÃO: O nome eu não tenho. Tenho a descrição: um carioca de uns trinta e cinco anos, que esteve em Tabatinga na semana passada e ontem atravessou a ponte de Ciudad del Este, acompanhado de um jovem da comunidade local.
+     아라가웅: 이름은 없습니다. 인상착의만 있죠, 서른다섯쯤 된 리우 사람이 지난주에 타바팅가에 있었고 어제 시우다드 델 에스테 다리를 건넜는데 현지 공동체의 젊은이와 동행했다고 합니다.
 
 024. HELENA: Interessante o senhor saber tanto sobre os passos de um homem que, segundo o senhor mesmo, ninguém identificou. Pelo visto a sua informação anda mais rápida do que o nosso rádio.
      엘레나: 장군님 스스로 아무도 신원을 모른다고 하신 사람의 발걸음을 그렇게 아신다니 흥미롭군요. 정보가 우리 무전보다 빠른가 봅니다.
@@ -418,8 +418,8 @@
 129. BIRA: Kaio, acorda, pelo amor de Deus. Tem um barulho no céu que eu nunca ouvi daqui. É de helicóptero, e está descendo na clareira do campo de futebol da vila, a menos de duzentos metros.
      비라: 카이우 씨, 일어나요, 제발요. 이 마을에서 한 번도 들어 본 적 없는 하늘 소리가 나요. 헬리콥터인데 마을 축구장 공터에 내려오고 있어요, 이백 미터도 안 돼요.
 
-130. KAIO: Já? Era pra ser só amanhã no fim do dia. Eles anteciparam a chegada, ou vieram preparar o terreno. Quantas pessoas estão descendo?
-     카이우: 벌써요? 내일 해 질 녘이어야 했는데. 도착을 앞당겼거나 지형을 준비하러 온 거예요. 몇 명이 내리고 있어요?
+130. KAIO: Já? Era pra ser só hoje no fim do dia. Eles anteciparam a chegada, ou vieram preparar o terreno. Quantas pessoas estão descendo?
+     카이우: 벌써요? 오늘 해 질 녘이어야 했는데. 도착을 앞당겼거나 지형을 준비하러 온 거예요. 몇 명이 내리고 있어요?
 
 131. BIRA: Quatro, de farda verde, e um quinto de roupa civil que eu não vi direito, mas parece o homem do boné de Ciudad del Este. Ele está apontando pra casa da minha avó.
      비라: 네 명, 초록 군복이고 다섯 번째는 사복인데 제대로 못 봤지만 시우다드 델 에스테의 모자 쓴 남자 같아요. 할머니 집을 가리키고 있어요.
@@ -448,8 +448,8 @@
 139. BIRA: Eu estou aqui, vó, e o Kaio também. A gente vai ficar do seu lado até o fim da conversa. Seja o que for que eles disserem, a gente já guardou cada palavra.
      비라: 저 여기 있어요, 할머니, 카이우 씨도요. 대화가 끝날 때까지 곁에 있을게요. 저들이 뭐라고 하든 우리는 한 마디도 빠짐없이 기록해 두었어요.
 
-140. KAIO: E a linha vermelha de vocês, Dona Iracema, é mais velha do que qualquer ordem que eles trouxerem hoje. Eu acho que o dia de amanhã começou um dia antes, mas o fim dessa história ainda não foi escrito.
-     카이우: 그리고 어르신들의 레드라인은 저들이 오늘 가져온 어떤 명령보다 오래됐습니다. 내일의 일이 하루 일찍 시작됐다고 생각하지만 이 이야기의 끝은 아직 쓰이지 않았습니다.
+140. KAIO: E a linha vermelha de vocês, Dona Iracema, é mais velha do que qualquer ordem que eles trouxerem hoje. Eu acho que o dia de hoje começou algumas horas antes, mas o fim dessa história ainda não foi escrito.
+     카이우: 그리고 어르신들의 레드라인은 저들이 오늘 가져온 어떤 명령보다 오래됐습니다. 오늘 저녁의 일이 몇 시간 일찍 시작됐다고 생각하지만 이 이야기의 끝은 아직 쓰이지 않았습니다.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 아라가웅이 엘레나에게 48시간 내 철수 제안과 "내일 해 질 녘 순찰대가 미확인 선박에 발포"를 미리 말함. 암호 해독 결과 공격 시각 내일 18시 40분, 좌표는 굽이 여울 상류 200미터, 공동체 레드라인 위, 암호어 "Maré". 이라세마의 천 지도(우루쿰·제니파푸로 그린 레드라인)와 파란 공책(25년분 통행 기록)·녹음 테이프 보관소. 파란 공책 최근분 복사본을 담은 메모리 카드를 레티시아 보행로에서 카이우가 타데우에게 브러시 패스로 건네려 했으나 밝은 셔츠 남자 때문에 인수 취소, 카드는 타데우가 계속 보관. 밝은 셔츠 남자의 반복 출현. 마를레니 검사 가동 준비.

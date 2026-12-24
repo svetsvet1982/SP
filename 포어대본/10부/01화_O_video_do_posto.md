@@ -91,11 +91,11 @@
 021. KAIO: E o comunicado do Exército disse que a emboscada foi a que horas?
      카이우: 그런데 육군 발표는 매복 공격이 몇 시였다고 했죠?
 
-022. TADEU: Dezessete e dez, final de tarde. Só que às cinco da tarde, aqui, o sol está baixo e a sombra seria comprida, quase do tamanho de duas pessoas. Isso não bate, entendeu?
-     타데우: 17시 10분, 늦은 오후요. 그런데 오후 5시에는 해가 낮아서 그림자가 두 사람 키만큼 길게 늘어져야 해요. 이건 안 맞아요, 알겠어요?
+022. TADEU: Duas da madrugada, noite fechada. Só que de madrugada não tem sol nenhum, e uma sombra curta e nítida bem embaixo do corpo só existe com o sol a pino. Isso não bate, entendeu?
+     타데우: 새벽 2시, 한밤중이요. 그런데 한밤에는 해가 없는데, 몸 바로 밑에 짧고 또렷한 그림자는 해가 머리 위에 있을 때만 생겨요. 이건 안 맞아요, 알겠어요?
 
-023. KAIO: À primeira vista, então, o vídeo foi gravado no meio do dia e entregue como se fosse do fim da tarde. Mas pode ser erro do comunicado, não pode? Militar também erra horário.
-     카이우: 그러니까 언뜻 보면 영상은 한낮에 찍혔는데 늦은 오후 것처럼 제출됐다는 거군요. 그래도 발표문의 실수일 수 있지 않을까요? 군인도 시간은 틀리니까요.
+023. KAIO: À primeira vista, então, o vídeo foi gravado no meio do dia e entregue como se fosse da madrugada. Mas pode ser erro do comunicado, não pode? Militar também erra horário.
+     카이우: 그러니까 언뜻 보면 영상은 한낮에 찍혔는데 한밤중 것처럼 제출됐다는 거군요. 그래도 발표문의 실수일 수 있지 않을까요? 군인도 시간은 틀리니까요.
 
 024. TADEU: Pode, por isso eu não paro na sombra. Agora o som. Escuta esse pássaro ao fundo, repetindo o mesmo canto de três em três segundos. Isso é um loop, Kaio, e pássaro de verdade não é metrônomo.
      타데우: 그럴 수 있죠, 그래서 그림자에서 멈추지 않아요. 이번엔 소리예요. 배경의 이 새 소리를 들어 보세요, 3초마다 같은 울음이 반복되죠. 이건 루프예요, 카이우. 진짜 새는 메트로놈이 아니에요.
@@ -214,11 +214,11 @@
 061. KAIO: E essa conta é de quê? De um jornalista, de um blogueiro, de um militar?
      카이우: 그 계정은 누구 거예요? 기자인가요, 블로거인가요, 군인인가요?
 
-062. TADEU: Nada disso. A conta foi criada há onze dias, sem foto, sem amigo, sem nenhuma publicação antes. Postou o vídeo às quinze e quarenta no sábado, e o Exército só divulgou o comunicado às dezesseis e vinte.
-     타데우: 아무것도 아니에요. 계정은 11일 전에 만들어졌고, 사진도 친구도 이전 게시물도 없어요. 토요일 15시 40분에 영상을 올렸는데 육군은 16시 20분에야 발표문을 냈죠.
+062. TADEU: Nada disso. A conta foi criada há onze dias, sem foto, sem amigo, sem nenhuma publicação antes. Postou o vídeo às vinte e três e trinta de sábado, e o Exército só divulgou o comunicado às duas e cinquenta da madrugada de domingo.
+     타데우: 아무것도 아니에요. 계정은 11일 전에 만들어졌고, 사진도 친구도 이전 게시물도 없어요. 토요일 밤 23시 30분에 영상을 올렸는데 육군은 일요일 새벽 2시 50분에야 발표문을 냈죠.
 
-063. KAIO: Quarenta minutos de diferença. E o ataque, segundo o próprio Exército, foi às dezessete e dez. Ou seja, o vídeo foi postado uma hora e meia antes de o ataque acontecer.
-     카이우: 40분 차이네요. 그런데 육군 말로 공격은 17시 10분이었으니, 영상은 공격이 일어나기 한 시간 반 전에 올라온 셈이군요.
+063. KAIO: Três horas e vinte de diferença. E o ataque, segundo o próprio Exército, foi às duas da manhã. Ou seja, o vídeo foi postado duas horas e meia antes de o ataque acontecer.
+     카이우: 3시간 20분 차이네요. 그런데 육군 말로 공격은 새벽 2시였으니, 영상은 공격이 일어나기 두 시간 반 전에 올라온 셈이군요.
 
 064. TADEU: Isso não faz o menor sentido, a não ser que o fuso horário tenha confundido alguém. Eu já corrigi o fuso, Kaio, o Amazonas está uma hora atrás de Brasília. Mesmo assim, o vídeo sai antes do ataque. Quem fez isso errou na conta, ou queria que a gente achasse o erro.
      타데우: 시간대 때문에 누가 헷갈린 게 아니라면 말이 전혀 안 되죠. 시간대는 이미 보정했어요, 카이우. 아마조나스는 브라질리아보다 한 시간 느려요. 그래도 영상은 공격보다 먼저 나갔어요. 만든 사람이 계산을 틀렸거나, 우리가 오류를 찾길 바랐거나죠.

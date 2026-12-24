@@ -191,11 +191,11 @@
      비라: [포르투갈어로 통역하며] 첫 페이지는 비어 있고 할머니가 허락하신 것만 적는다고 합니다. 너무 많이 쓰면 그 장을 찢으셔도 된답니다.
 
 ### 장면 5 — 큰 집 그늘, 금요일 11시 (이라세마가 지난 밤들의 이야기를 시작한다)
-054. IRACEMA: [na língua da comunidade] Então eu vou contar do começo, de fio a pavio, porque história cortada no meio fica manca. Há vinte e poucos dias, numa noite sem lua, os cachorros da aldeia começaram a latir para o rio, e eles nunca latem para o rio.
-     이라세마: [공동체 언어로] 그럼 처음부터 끝까지 이야기하마, 중간이 잘린 이야기는 절름발이가 되니까. 20여 일 전, 달 없는 밤에 마을 개들이 강을 향해 짖기 시작했는데, 개들은 한 번도 강을 향해 짖은 적이 없다.
+054. IRACEMA: [na língua da comunidade] Então eu vou contar do começo, de fio a pavio, porque história cortada no meio fica manca. Faz nove dias, numa noite sem lua, os cachorros da aldeia começaram a latir para o rio, e eles nunca latem para o rio.
+     이라세마: [공동체 언어로] 그럼 처음부터 끝까지 이야기하마, 중간이 잘린 이야기는 절름발이가 되니까. 아흐레 전, 달 없는 밤에 마을 개들이 강을 향해 짖기 시작했는데, 개들은 한 번도 강을 향해 짖은 적이 없다.
 
-055. BIRA: Ela vai contar a história do começo, de fio a pavio. Há vinte e poucos dias, numa noite sem lua, os cachorros da aldeia latiram para o rio, e eles nunca fazem isso. Ela diz que quer que o senhor guarde esse detalhe.
-     비라: 처음부터 끝까지 이야기하시겠대요. 20여 일 전 달 없는 밤에 마을 개들이 강을 향해 짖었는데 평소엔 절대 그러지 않는다고요. 그 세부를 기억해 달라고 하세요.
+055. BIRA: Ela vai contar a história do começo, de fio a pavio. Faz nove dias, numa noite sem lua, os cachorros da aldeia latiram para o rio, e eles nunca fazem isso. Ela diz que quer que o senhor guarde esse detalhe.
+     비라: 처음부터 끝까지 이야기하시겠대요. 아흐레 전 달 없는 밤에 마을 개들이 강을 향해 짖었는데 평소엔 절대 그러지 않는다고요. 그 세부를 기억해 달라고 하세요.
 
 056. KAIO: Eu vou guardar. Dona Iracema, pode me dizer quantos barcos a senhora ouviu nessa noite, e em que direção eles iam?
      카이우: 기억하겠습니다. 이라세마 어르신, 그날 밤 배가 몇 척이나 들렸고 어느 방향으로 갔는지 말씀해 주시겠어요?

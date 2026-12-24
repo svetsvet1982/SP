@@ -39,8 +39,8 @@
 004. HELENA: General, a ABIN não precisa avisar o gabinete de ninguém quando faz levantamento de rotina. E o senhor sabe que a lei me protege nisso, o que eu agradeço todos os dias antes do café.
      엘레나: 장군님, ABIN은 일상적인 현황 조사를 할 때 누구의 사무실에도 알릴 필요가 없습니다. 그리고 법이 그 점에서 저를 보호한다는 걸 아시죠, 매일 아침 커피 전에 그 점에 감사합니다.
 
-005. ARAGÃO: Eu respeito a lei, dona Helena, mas respeito mais a segurança do país. Três dias atrás uma lancha do Exército foi alvejada, e o povo quer uma resposta. Eu não posso fazer de conta que nada aconteceu.
-     아라가웅: 저는 법을 존중하지만 국가 안보를 더 존중합니다. 사흘 전 육군 순찰정이 총격을 받았고 국민은 대응을 원합니다. 아무 일 없었던 것처럼 행동할 수는 없습니다.
+005. ARAGÃO: Eu respeito a lei, dona Helena, mas respeito mais a segurança do país. Duas semanas atrás uma lancha do Exército foi alvejada, e o povo quer uma resposta. Eu não posso fazer de conta que nada aconteceu.
+     아라가웅: 저는 법을 존중하지만 국가 안보를 더 존중합니다. 2주 전 육군 순찰정이 총격을 받았고 국민은 대응을 원합니다. 아무 일 없었던 것처럼 행동할 수는 없습니다.
 
 006. HELENA: Ninguém pede que o senhor faça de conta, general. Eu só peço que espere o laudo. Um país que responde ao vídeo errado fica com a guerra errada, e depois não consegue devolver.
      엘레나: 아무도 모른 척하라고 하지 않습니다, 장군님. 감정서를 기다려 달라는 것뿐입니다. 잘못된 영상에 대응하는 나라는 잘못된 전쟁을 맡게 되고, 그다음엔 되돌릴 수 없습니다.
@@ -67,8 +67,8 @@
      엘레나: 보안실로 가는 중이에요, 타데우. 그 예약은 날짜와 시각을 붙여 별도 파일에 보관해요. 장군이 흘린 세부 사항은 하나도 안 잊으니까요.
 
 ### 장면 2 — ABIN 보안 회의실, 같은 날 오전 (카이우·타데우·엘레나, 위장 신분 재설계)
-014. TADEU: Bom dia, pessoal. O Bira mandou recado pelo rádio da escola: a avó dele aceita que você volte, mas não vai repetir a conversa de sexta, quer ver se você chega com a mesma cara. Ele vai estar no porto fluvial amanhã de manhã comprando mantimentos, e vai te levar de canoa.
-     타데우: 다들 좋은 아침이에요. 비라가 학교 무전으로 전갈을 보냈어요. 할머니가 다시 오는 건 받아들이지만 금요일 대화를 되풀이하진 않을 거고, 같은 얼굴로 오는지 보고 싶어 하신대요. 내일 아침 항구에서 식료품을 사고 있을 테고 카누로 데려다줄 거예요.
+014. TADEU: Bom dia, pessoal. O Bira mandou recado pelo rádio da escola: a avó dele aceita que você volte, mas não vai repetir a conversa de sexta passada, quer ver se você chega com a mesma cara. Ele vai estar no porto fluvial amanhã de manhã comprando mantimentos, e vai te levar de canoa.
+     타데우: 다들 좋은 아침이에요. 비라가 학교 무전으로 전갈을 보냈어요. 할머니가 다시 오는 건 받아들이지만 지난주 금요일 대화를 되풀이하진 않을 거고, 같은 얼굴로 오는지 보고 싶어 하신대요. 내일 아침 항구에서 식료품을 사고 있을 테고 카누로 데려다줄 거예요.
 
 015. KAIO: Então a porta ficou entreaberta, como eu esperava. Se o Bira me aprovar de novo, as portas abrem, e se ele me reprovar, nem a porteira abre. Ele ficou com alguma dúvida do "Carlos" que eu usei na primeira visita?
      카이우: 그럼 예상대로 문이 반쯤 열려 있군요. 비라가 다시 저를 승인하면 문이 열리고, 반대하면 선착장 문조차 안 열리겠죠. 첫 방문 때 쓴 "카를로스"에 대해 의심이 남았대요?
@@ -76,8 +76,8 @@
 016. TADEU: Ele só disse que a avó desmontou o "Carlos" em dois minutos e achou graça. O rapaz estudou numa universidade federal, fez curso de línguas e trabalha como intérprete para a comunidade, quando chegam médicos, pesquisadores e funcionários. A Helena confirmou o histórico dele com o órgão de saúde.
      타데우: 할머니가 "카를로스"를 2분 만에 간파하고 재미있어하셨대요. 그 청년은 연방 대학에서 언어 과정을 밟았고 의사, 연구자, 공무원이 올 때 공동체 통역을 해요. 엘레나가 보건 기관에 그의 이력을 확인했고요.
 
-017. HELENA: Agora o ponto delicado é a sua lenda de cobertura, Kaio. O "Carlos" já caiu na sexta, e a de consultor de balsa, com a pesquisa de calado, não vai durar cinco minutos na frente de gente que vive no rio desde antes de existir mapa.
-     엘레나: 이제 민감한 점은 당신의 위장 이야기예요, 카이우. "카를로스"는 금요일에 이미 무너졌고, 흘수 조사를 하는 바지선 컨설턴트 설정도 지도가 생기기 전부터 강에서 산 사람들 앞에서는 5분도 못 가요.
+017. HELENA: Agora o ponto delicado é a sua lenda de cobertura, Kaio. O "Carlos" já caiu na sexta passada, e a de consultor de balsa, com a pesquisa de calado, não vai durar cinco minutos na frente de gente que vive no rio desde antes de existir mapa.
+     엘레나: 이제 민감한 점은 당신의 위장 이야기예요, 카이우. "카를로스"는 지난주 금요일에 이미 무너졌고, 흘수 조사를 하는 바지선 컨설턴트 설정도 지도가 생기기 전부터 강에서 산 사람들 앞에서는 5분도 못 가요.
 
 018. KAIO: Concordo. Quando o capitão Damasceno me deu um sorrisinho de lado, eu percebi que até ele achava a história meio fraca. O que a senhora sugere?
      카이우: 동의합니다. 다마세누 대위가 옆으로 살짝 웃었을 때 그분도 이야기가 좀 약하다고 생각한다는 걸 알았어요. 팀장님은 어떻게 하자는 겁니까?
@@ -273,8 +273,8 @@
 080. IRACEMA: Então o rapaz já te lembrou das lições. Isso quebra um pouco o gelo. Agora diga: o que o governo quer desta vez de uma velha que mora num ponto pequeno do mapa?
      이라세마: 그럼 젊은이가 벌써 교훈을 다시 일러 줬군요. 서먹함이 조금 풀리네요. 이제 말해 봐요. 이번엔 정부가 지도의 작은 점에 사는 늙은이에게 뭘 원하죠?
 
-081. KAIO: Eu não falo em nome de todo o governo, dona Iracema. Falo em nome de uma pessoa que quer evitar que uma mentira vire guerra. Na sexta eu disse que o vídeo não conta a verdade. Hoje eu digo o que ele quer: que a lancha atingida seja culpa do outro lado da fronteira.
-     카이우: 정부 전체를 대신해 말하는 건 아닙니다, 이라세마 어르신. 거짓말이 전쟁이 되는 걸 막으려는 한 사람을 대신해 말합니다. 금요일엔 영상이 진실을 말하지 않는다고 했고, 오늘은 그 영상이 원하는 걸 말씀드립니다. 순찰정이 맞은 책임이 국경 건너편에 있다고 믿게 하려는 겁니다.
+081. KAIO: Eu não falo em nome de todo o governo, dona Iracema. Falo em nome de uma pessoa que quer evitar que uma mentira vire guerra. Na sexta passada eu disse que o vídeo não conta a verdade. Hoje eu digo o que ele quer: que a lancha atingida seja culpa do outro lado da fronteira.
+     카이우: 정부 전체를 대신해 말하는 건 아닙니다, 이라세마 어르신. 거짓말이 전쟁이 되는 걸 막으려는 한 사람을 대신해 말합니다. 지난주 금요일엔 영상이 진실을 말하지 않는다고 했고, 오늘은 그 영상이 원하는 걸 말씀드립니다. 순찰정이 맞은 책임이 국경 건너편에 있다고 믿게 하려는 겁니다.
 
 082. IRACEMA: Eu ouvi falar. O rádio da escola chegou aqui com notícia de vingança. Eu pensei: quando os homens falam de vingança tão cedo, é porque alguém já decidiu o final antes de saber o começo.
      이라세마: 들었어요. 학교 라디오가 복수 소식을 전해 왔죠. 나는 생각했어요. 사람들이 이렇게 빨리 복수를 말한다면 시작을 알기 전에 누군가 끝을 정한 거라고.
@@ -313,11 +313,11 @@
 093. KAIO: A senhora tem razão, em parte. Eu trabalho num órgão que cuida de informação de segurança, e prefiro não dizer o nome dele aqui. É a única coisa que eu escondo, e eu escondo porque diz respeito a outras pessoas, não porque eu queira enganar a senhora.
      카이우: 일부는 맞습니다. 저는 안보 정보를 다루는 기관에서 일하고, 이곳에서 기관명은 말하고 싶지 않습니다. 제가 숨기는 건 그것 하나이고 다른 사람들과 관련되기 때문이지 어르신을 속이려는 게 아닙니다.
 
-094. IRACEMA: Isso eu respeito mais do que uma mentira enfeitada. Na sexta você chegou com o nome de Carlos. Quando você veio pelo rio hoje, pensou em me dizer que era consultor de barco?
-     이라세마: 그건 꾸며 낸 거짓말보다 존중해요. 금요일엔 카를로스라는 이름으로 왔죠. 오늘 강으로 올 때는 배 컨설턴트라고 말할까 생각했나요?
+094. IRACEMA: Isso eu respeito mais do que uma mentira enfeitada. Na sexta passada você chegou com o nome de Carlos. Quando você veio pelo rio hoje, pensou em me dizer que era consultor de barco?
+     이라세마: 그건 꾸며 낸 거짓말보다 존중해요. 지난주 금요일엔 카를로스라는 이름으로 왔죠. 오늘 강으로 올 때는 배 컨설턴트라고 말할까 생각했나요?
 
-095. KAIO: Pensei, dona Iracema. Era a minha história de cobertura pro caso de alguém nos parar no caminho, mas o Bira me avisou que não ia durar cinco minutos, e a minha chefe concordou. Depois do "Carlos" que a senhora desmontou na sexta, eu decidi chegar com o mínimo de segredo possível.
-     카이우: 생각했습니다, 이라세마 어르신. 가는 길에 누가 막을 경우를 대비한 위장 이야기였는데 비라가 5분도 못 간다고 했고 제 상관도 동의했습니다. 금요일에 어르신이 간파하신 "카를로스" 뒤로는 가능한 한 적은 비밀로 도착하기로 했습니다.
+095. KAIO: Pensei, dona Iracema. Era a minha história de cobertura pro caso de alguém nos parar no caminho, mas o Bira me avisou que não ia durar cinco minutos, e a minha chefe concordou. Depois do "Carlos" que a senhora desmontou na sexta passada, eu decidi chegar com o mínimo de segredo possível.
+     카이우: 생각했습니다, 이라세마 어르신. 가는 길에 누가 막을 경우를 대비한 위장 이야기였는데 비라가 5분도 못 간다고 했고 제 상관도 동의했습니다. 지난주 금요일에 어르신이 간파하신 "카를로스" 뒤로는 가능한 한 적은 비밀로 도착하기로 했습니다.
 
 096. IRACEMA: O que os olhos não veem, o coração não sente, dizem os de fora. Aqui a gente diz o contrário: o que os olhos não veem, o coração desconfia. E o coração de uma velha desconfia bastante.
      이라세마: 바깥사람들은 눈에 안 보이면 마음도 안 아프다고 하죠. 여기선 반대로 말해요, 눈에 안 보이면 마음이 의심한다고. 늙은이의 마음은 의심이 꽤 많아요.
@@ -408,8 +408,8 @@
 124. HELENA: Então vamos respeitar isso. Quanto à cobertura, o que você disse a ela?
      엘레나: 그럼 그걸 존중합시다. 위장은요, 그분께 뭐라고 하셨죠?
 
-125. KAIO: Eu disse a verdade, quase toda. Disse que sou funcionário de um órgão de segurança, que o meu nome é Kaio e que voltei para ouvir e evitar um erro. Só não disse o nome da ABIN. Ela já tinha desmontado o "Carlos" na sexta, então eu optei pela honestidade parcial.
-     카이우: 사실을 거의 다 말했습니다. 안보 기관 공무원이고 이름은 카이우이며 듣고 실수를 막으러 돌아왔다고요. ABIN 이름만 말하지 않았습니다. 어르신은 금요일에 이미 "카를로스"를 간파하셨기에 부분적 정직을 택했습니다.
+125. KAIO: Eu disse a verdade, quase toda. Disse que sou funcionário de um órgão de segurança, que o meu nome é Kaio e que voltei para ouvir e evitar um erro. Só não disse o nome da ABIN. Ela já tinha desmontado o "Carlos" na sexta passada, então eu optei pela honestidade parcial.
+     카이우: 사실을 거의 다 말했습니다. 안보 기관 공무원이고 이름은 카이우이며 듣고 실수를 막으러 돌아왔다고요. ABIN 이름만 말하지 않았습니다. 어르신은 지난주 금요일에 이미 "카를로스"를 간파하셨기에 부분적 정직을 택했습니다.
 
 126. HELENA: Boa decisão. Eu teria feito igual. Uma lenda de cobertura só serve até o momento em que ela atrapalha a confiança, e aí você a troca por algo mais perto da verdade. Pelo visto, você aprendeu isso mais rápido do que eu esperava.
      엘레나: 좋은 결정이에요. 저라도 똑같이 했을 거예요. 커버스토리는 신뢰를 방해하기 전까지만 쓸모 있고, 그다음엔 진실에 더 가까운 것으로 바꿔요. 보아하니 기대보다 빨리 배웠네요.

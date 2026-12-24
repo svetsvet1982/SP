@@ -1,7 +1,7 @@
 # 10부 10화 — O mapa que não fecha (맞지 않는 지도)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 아마존 국경 지대의 허구 마을 타피라이(Tapiraí), 타바팅가 시내 시장과 카페, 강가 · 시점/날짜: 10월 중순, 가짜 국경 습격 사건 일주일 뒤
+> - 무대: 아마존 국경 지대의 허구 마을 타피라이(Tapiraí), 타바팅가 시내 시장과 카페, 강가 · 시점/날짜: 3월 하순 무렵(금요일 아침~일요일 아침), 가짜 국경 습격 사건 3주 뒤
 > - 등장인물: KAIO, BIRA, DONA IRACEMA, HELENA, TADEU, DONA NEIDE (전화)
 > - 난이도: B1 · 첩보 기술: 감시탐지 경로(rota de detecção de vigilância) — 일부러 길을 꺾고 멈추고 되짚어서 미행이 있는지 가려내는 걷기 · 일상 대화 장면: 장면 4 (어머니와 전화, 구어체 리듬/축구/종교), 장면 7 도입부 (정치 농담)
 > - 말투·방언 포인트: 카이우 리우 말투(caraca, pô, tá ligado), 엘레나 미나스(uai, trem, nó), 타데우 페르남부쿠(oxente, visse?, arretado), 비라는 공동체 출신 청년으로 차분한 표준 브라질 포르투갈어 사용. 이라세마는 천천히 또박또박 말함. 허구 마을이며 실존 민족명은 쓰지 않음.
@@ -56,8 +56,8 @@
 010. KAIO: Ótimo. E a vila, como passou a noite depois da visita do major? Eu li o relatório do Exército, mas relatório é uma coisa, vila é outra.
      카이우: 좋아요. 그럼 소령이 다녀간 뒤 마을은 밤을 어떻게 보냈어요? 군 보고서는 읽었지만 보고서와 마을은 다르니까요.
 
-011. BIRA: A vila está com medo, mas não do jeito que a televisão mostra. O medo daqui é de soldado chegando e fechando o rio, não de guerrilheiro atravessando. E muita coisa não fecha, né, e quando a coisa não fecha a vila inteira fica com o pé atrás.
-     비라: 마을은 겁을 먹었지만 텔레비전이 보여 주는 식은 아니에요. 여기 두려움은 군인이 와서 강을 막는 것이지, 게릴라가 건너오는 게 아니에요. 그리고 앞뒤가 안 맞는 게 많잖아요, 맞지 않으면 마을 전체가 의심해요.
+011. BIRA: A vila está com medo, mas não do jeito que a televisão mostra. O medo daqui é de soldado chegando e fechando o rio, não de guerrilheiro atravessando. E muita coisa não fecha, né, e quando a coisa não fecha a vila inteira fica com o pé atrás. Aliás, o rádio disse hoje cedo que a visita do general à fronteira, marcada para hoje, foi "reprogramada", sem nova data.
+     비라: 마을은 겁을 먹었지만 텔레비전이 보여 주는 식은 아니에요. 여기 두려움은 군인이 와서 강을 막는 것이지, 게릴라가 건너오는 게 아니에요. 그리고 앞뒤가 안 맞는 게 많잖아요, 맞지 않으면 마을 전체가 의심해요. 그런데 오늘로 잡혀 있던 장군의 국경 방문이 라디오에서 날짜 없이 '재조정'됐다고 하네요.
 
 012. KAIO: Então eu estou no lugar certo, porque é exatamente isso que eu preciso: gente com o pé atrás e com memória boa. Me conta o resto no caminho.
      카이우: 그럼 제대로 온 거네요. 제게 필요한 게 딱 그거예요, 의심 많고 기억력 좋은 사람들. 나머지는 가면서 얘기해 줘요.
@@ -81,23 +81,23 @@
 018. KAIO: Então eu vou direto ao ponto, com respeito. Na noite do ataque ao posto, a senhora estava aqui. O que a senhora ouviu?
      카이우: 그럼 예의를 갖춰 곧장 본론으로 가겠습니다. 초소 공격이 있던 밤에 어르신은 여기 계셨죠. 무엇을 들으셨습니까?
 
-019. IRACEMA: Ouvi três estouros secos, vindos do lado do rio, bem depois da hora em que os pássaros noturnos já tinham se calado. Uma hora antes do que o rádio disse.
-     이라세마: 강 쪽에서 마른 폭음 세 번을 들었어요, 밤새들이 이미 조용해진 한참 뒤에요. 라디오가 말한 시각보다 한 시간 이르게요.
+019. IRACEMA: Ouvi cinco estouros secos, vindos do lado do rio, bem depois da hora em que os pássaros noturnos já tinham se calado. Uma hora antes do que o rádio disse.
+     이라세마: 강 쪽에서 마른 폭음 다섯 번을 들었어요, 밤새들이 이미 조용해진 한참 뒤에요. 라디오가 말한 시각보다 한 시간 이르게요.
 
 020. KAIO: Uma hora antes? O comunicado oficial fala de um ataque às duas da manhã, e a senhora está dizendo que foi à uma.
      카이우: 한 시간 이르다고요? 공식 발표는 새벽 두 시 공격이라고 하는데, 어르신은 한 시였다고 하시는 거군요.
 
-021. IRACEMA: Eu não uso relógio, meu filho. Eu uso a lua e o bicho. A lua estava ainda alta atrás do cajueiro, e o sapo-boi nem tinha começado a cantar o canto da madrugada.
-     이라세마: 나는 시계를 안 써요. 달과 짐승을 쓰죠. 달이 아직 캐슈나무 뒤로 높이 있었고 황소개구리는 새벽 노래를 시작하지도 않았어요.
+021. IRACEMA: Eu não uso relógio, meu filho. Eu uso o céu e o bicho. As estrelas estavam ainda altas atrás do cajueiro, e o sapo-boi nem tinha começado a cantar o canto da madrugada.
+     이라세마: 나는 시계를 안 써요. 하늘과 짐승을 쓰죠. 별들이 아직 캐슈나무 뒤로 높이 있었고 황소개구리는 새벽 노래를 시작하지도 않았어요.
 
 022. BIRA: Minha avó erra pouco nisso. Quando ela diz uma hora, dá pra apostar. Ela conhece a noite daqui como você conhece o caminho de casa.
      비라: 할머니는 이런 걸로 거의 안 틀리세요. 한 시라고 하시면 걸어도 돼요. 카이우 씨가 집 가는 길을 아는 것만큼 이 밤을 아세요.
 
-023. KAIO: Eu acredito. O problema é que, no papel, uma hora de diferença vira um buraco enorme: quem fala em duas da manhã tem testemunha, câmera e carimbo, e a senhora só tem a lua.
-     카이우: 믿습니다. 문제는 서류 위에서는 한 시간 차이가 엄청난 구멍이 된다는 거예요. 새벽 두 시라고 하는 쪽엔 증인과 카메라와 도장이 있고, 어르신께는 달밖에 없으니까요.
+023. KAIO: Eu acredito. O problema é que, no papel, uma hora de diferença vira um buraco enorme: quem fala em duas da manhã tem testemunha, câmera e carimbo, e a senhora só tem as estrelas.
+     카이우: 믿습니다. 문제는 서류 위에서는 한 시간 차이가 엄청난 구멍이 된다는 거예요. 새벽 두 시라고 하는 쪽엔 증인과 카메라와 도장이 있고, 어르신께는 별밖에 없으니까요.
 
-024. IRACEMA: A lua não precisa de carimbo pra existir. Mas eu entendo o seu mundo, e por isso eu vou te dizer outra coisa, que você pode levar a sério ou não.
-     이라세마: 달은 존재하려고 도장이 필요하지 않아요. 그래도 당신 세상을 이해하니 다른 얘기를 하나 하지요, 진지하게 들을지는 당신 몫이에요.
+024. IRACEMA: As estrelas não precisam de carimbo pra existir. Mas eu entendo o seu mundo, e por isso eu vou te dizer outra coisa, que você pode levar a sério ou não.
+     이라세마: 별은 존재하려고 도장이 필요하지 않아요. 그래도 당신 세상을 이해하니 다른 얘기를 하나 하지요, 진지하게 들을지는 당신 몫이에요.
 
 025. KAIO: Eu levo a sério tudo que a senhora disser. Pode falar.
      카이우: 어르신 말씀은 전부 진지하게 듣겠습니다. 말씀하세요.
@@ -191,8 +191,8 @@
 054. KAIO: Mandou bem, mãe. Posso usar essa frase numa reunião? Ia ganhar muita gente na conversa.
      카이우: 잘하셨어요, 엄마. 그 말 회의에서 써도 돼요? 대화에서 사람들을 많이 설득할 텐데요.
 
-055. NEIDE: Pode, mas cita a fonte. E amanhã é domingo, eu vou na missa das oito e vou acender uma vela pra você, e a Dona Lourdes da igreja vizinha disse que vai orar pelo seu trabalho também.
-     네이지: 그래라, 대신 출처는 밝혀. 그리고 내일은 일요일이라 여덟 시 미사에 가서 너를 위해 초를 켤 거야, 이웃 교회의 로우르지스 자매도 네 일을 위해 기도해 주겠다더구나.
+055. NEIDE: Pode, mas cita a fonte. E domingo eu vou na missa das oito e vou acender uma vela pra você, e a Dona Lourdes da igreja vizinha disse que vai orar pelo seu trabalho também.
+     네이지: 그래라, 대신 출처는 밝혀. 그리고 일요일에는 여덟 시 미사에 가서 너를 위해 초를 켤 거야, 이웃 교회의 로우르지스 자매도 네 일을 위해 기도해 주겠다더구나.
 
 056. KAIO: Que bonito isso, mãe, as duas rezando por mim cada uma do seu jeito. Eu acho que, de algum jeito, essa proteção dupla vale mais que colete de aço.
      카이우: 정말 좋네요, 엄마, 두 분이 각자 방식으로 저를 위해 기도해 주시다니요. 어떤 면에서 그 이중 보호는 방탄조끼보다 낫다고 생각해요.

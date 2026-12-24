@@ -22,7 +22,7 @@
 
 ## 대본
 
-### 장면 1 — 브라질리아 공항 도착장, 오후 2시 (이라세마 어르신의 첫 도시, 인계 기록 시작)
+### 장면 1 — 브라질리아 공항 도착장, 오후 5시 (이라세마 어르신의 첫 도시, 인계 기록 시작)
 001. BIRA: Seu Kaio, a minha avó está olhando pro teto do aeroporto faz cinco minutos. Ela perguntou se aquele céu de metal é feito pra guardar a chuva ou pra esconder o sol, e eu não soube responder com honestidade.
      비라: 카이우 씨, 할머니가 공항 천장을 5분째 쳐다보세요. 저 금속 하늘이 비를 가두려는 건지 해를 숨기려는 건지 물으셨는데, 솔직하게 대답을 못 했어요.
 
@@ -47,8 +47,8 @@
 008. IRACEMA: [na língua de Tapiraí] O meu dedo vale mais que qualquer carimbo. Mas se o carimbo ajuda os homens de gravata a acreditar, eu empresto. Pode marcar. Só que o livro não sai das minhas mãos até a hora de abrir.
      이라세마: [타피라이의 말로] 내 손가락은 어떤 도장보다 값지다. 하지만 도장이 넥타이 맨 이들이 믿게 돕는다면 빌려 주마. 찍어라. 다만 책은 열 때까지 내 손을 떠나지 않는다.
 
-009. HELENA: Combinado. A van está pronta, e vamos direto pra uma sala da ABIN que o Tadeu montou nesta madrugada. Tem mesa grande, luz natural e uma perita que eu trouxe da PF, a doutora Solange Vieira. Ela é severa, mas justa.
-     엘레나: 정해졌어요. 승합차가 준비됐고, 타데우가 오늘 새벽 꾸민 ABIN 방으로 곧장 갑니다. 큰 탁자와 자연광이 있고 제가 PF에서 모셔 온 감정관 솔랑지 비에이라 박사가 있어요. 엄격하지만 공정해요.
+009. HELENA: Combinado. A van está pronta, e vamos direto pra uma sala da ABIN que a minha equipe montou ao longo do dia. Tem mesa grande, luz natural e uma perita que eu trouxe da PF, a doutora Solange Vieira. Ela é severa, mas justa.
+     엘레나: 정해졌어요. 승합차가 준비됐고, 우리 팀이 오늘 낮 동안 꾸민 ABIN 방으로 곧장 갑니다. 큰 탁자와 자연광이 있고 제가 PF에서 모셔 온 감정관 솔랑지 비에이라 박사가 있어요. 엄격하지만 공정해요.
 
 010. KAIO: Eu conheço a doutora Solange de nome e de lenda. Dizem que ela já descobriu uma assinatura falsa só pelo cheiro da caneta. Se o livro passar por ela, passa por qualquer tribunal do país.
      카이우: 솔랑지 박사는 이름과 전설로 알고 있어요. 펜 냄새만으로 가짜 서명을 찾아낸 적이 있다고들 하죠. 그분을 통과하면 이 나라 어떤 법정이든 통과해요.
@@ -59,7 +59,7 @@
 012. BIRA: A minha avó pediu pra perguntar se tem lugar de rezar na van, porque ela vai querer pedir licença ao livro antes de ele ser aberto longe do rio. Eu disse que acho que sim, e ela disse que então ela confia na van.
      비라: 할머니가 승합차에 기도할 자리가 있느냐고 물으세요. 책이 강에서 멀리 열리기 전에 책에게 양해를 구하고 싶으시대요. 있을 거라 했더니 그럼 승합차를 믿겠다고 하세요.
 
-### 장면 2 — ABIN 안전가옥 증거실, 오후 4시 (필적·잉크·달의 위상으로 교차 대조)
+### 장면 2 — ABIN 안전가옥 증거실, 오후 6시 (필적·잉크·달의 위상으로 교차 대조)
 013. SOLANGE: Boa tarde. Eu sou a doutora Solange Vieira, e vou ser direta: eu não estou aqui pra confirmar o que vocês querem. Estou aqui pra tentar derrubar a prova, e o que sobrar de pé é o que eu vou assinar.
      솔랑지: 안녕하세요. 솔랑지 비에이라 박사이고 솔직히 말하겠습니다. 저는 여러분이 원하는 걸 확인하러 온 게 아닙니다. 증거를 무너뜨리려 해 보고, 끝까지 서 있는 것에만 서명하겠습니다.
 
@@ -302,14 +302,14 @@
 091. ARAGÃO: Isso é uma versão, e é uma versão conveniente. Eu quero lembrar ao Conselho que as comunidades da região são frequentemente influenciadas por organizações estrangeiras. Quem garante que o livro não foi escrito sob orientação deles?
      아라가웅: 이건 하나의 버전이고 편리한 버전입니다. 이 지역 공동체가 흔히 외국 단체의 영향을 받는다는 걸 위원회에 상기시킵니다. 책이 그들의 지도 아래 쓰이지 않았다고 누가 보장합니까?
 
-092. KAIO: Senhora ministra, posso responder? O general pergunta quem garante. A garantia é o próprio general, porque, na sexta de manhã, alguém entrou na casa da memória da comunidade e roubou o livro grande, exatamente o que ele chama de "versão conveniente".
-     카이우: 장관님, 답변해도 되겠습니까? 장군은 누가 보장하느냐고 묻습니다. 보장은 장군 자신입니다. 금요일 아침 누군가 공동체 기억의 집에 들어가 큰 책을 훔쳤는데, 바로 그가 "편리한 버전"이라 부르는 책입니다.
+092. KAIO: Senhora ministra, posso responder? O general pergunta quem garante. A garantia é o próprio general, porque, ontem de manhã, alguém entrou na casa da memória da comunidade e roubou o livro grande, exatamente o que ele chama de "versão conveniente".
+     카이우: 장관님, 답변해도 되겠습니까? 장군은 누가 보장하느냐고 묻습니다. 보장은 장군 자신입니다. 어제 오전 누군가 공동체 기억의 집에 들어가 큰 책을 훔쳤는데, 바로 그가 "편리한 버전"이라 부르는 책입니다.
 
 093. ARAGÃO: Isso é uma calúnia, senhor Mendonça. O senhor não tem nenhuma prova de que um oficial meu esteve naquela casa. O senhor, aliás, é uma pessoa sobre a qual o meu gabinete tem várias perguntas, e eu proponho que ele seja afastado desta sala.
      아라가웅: 중상모략입니다, 멘돈사 씨. 제 장교가 그 집에 있었다는 증거는 하나도 없습니다. 게다가 당신에 대해선 제 집무실에 여러 질문이 있으니 이 방에서 퇴장시킬 것을 제안합니다.
 
-094. TADEU: Senhora ministra, eu tenho uma prova, e ela é pública. A lancha alugada por uma empresa de turismo, e usada pelo tenente-coronel Siqueira, aparece num registro do porto de Tapiraí, escrito a lápis pelo vigia, às três da manhã de sexta.
-     타데우: 장관님, 증거가 있고 공개된 겁니다. 관광회사가 빌려 시케이라 중령이 사용한 모터보트가 금요일 새벽 3시 타피라이 항구의 감시인이 연필로 쓴 기록에 나타납니다.
+094. TADEU: Senhora ministra, eu tenho uma prova, e ela é pública. A lancha alugada por uma empresa de turismo, e usada pelo tenente-coronel Siqueira, aparece num registro do porto de Tapiraí, escrito a lápis pelo vigia, às dez da manhã de ontem.
+     타데우: 장관님, 증거가 있고 공개된 겁니다. 관광회사가 빌려 시케이라 중령이 사용한 모터보트가 어제 오전 10시 타피라이 항구의 감시인이 연필로 쓴 기록에 나타납니다.
 
 095. HELENA: E, para completar, senhora ministra, a lancha atracou onde só se chega pelos fundos da casa da memória. Se o tenente-coronel quiser dizer que passeava, ele precisa explicar por que um passeio de turismo levou um saco de lona e saiu mais pesado.
      엘레나: 그리고 덧붙이자면 장관님, 보트는 기억의 집 뒤쪽으로만 닿는 곳에 정박했습니다. 중령이 산책 중이었다고 하려면 관광 산책이 왜 천 가방을 싣고 나갈 때 더 무거웠는지 설명해야 합니다.

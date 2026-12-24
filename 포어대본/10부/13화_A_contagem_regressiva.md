@@ -1,7 +1,7 @@
 # 10부 13화 — A contagem regressiva (카운트다운)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아 ABIN 안전가옥, 점심 식당, 아순시온과의 보안 통화, 국방 자문 사무실 복도, 이동 중 차 안 · 시점/날짜: 가짜 공격 사건 후 나흘째, 안보 회의까지 72시간 남은 시점
+> - 무대: 브라질리아 ABIN 안전가옥, 점심 식당, 아순시온과의 보안 통화, 국방 자문 사무실 복도, 이동 중 차 안 · 시점/날짜: 목요일 밤 가짜 공격(2막) 후 나흘째(월요일), 안보 회의까지 72시간 남은 시점
 > - 등장인물: KAIO, HELENA, TADEU, DONA NEIDE(전화), DON ANÍBAL ORTIZ(파라과이 연락책), GENERAL RUBENS ARAGÃO, BIRA(전화), 단역 DR. HUMBERTO LACERDA(안보 자문관)
 > - 난이도: B1~B2 · 첩보 기술: 보안 채널과 강압 신호문(duress code) — 통화 도중 정해 둔 평범한 문장을 말하면 "지금 협박당하는 중"이라는 뜻이 되는 약속 · 일상 대화 장면: 장면 3(카이우와 어머니 전화, 축구·종교·음식), 장면 6(점심 식당, 축구 논쟁과 정치 농담)
 > - 말투·방언 포인트: 카이우는 리우식(caraca, pô, tá ligado), 엘레나는 미나스식(uai, trem, nó), 타데우는 페르남부쿠식(oxente, visse?, arretado). 돈 아니바우는 파라과이 출신 포르투뇰 화자로, 포르투갈어에 스페인어가 약하게 섞임(대사는 PT-BR로 표기). 아라가웅 장군은 격식체.
@@ -25,8 +25,8 @@
 ## 대본
 
 ### 장면 1 — 브라질리아, ABIN 안전가옥 회의실, 아침 6시 (남은 시간 72시간, 엘레나의 상황 정리)
-001. HELENA: Bom dia, pessoal. Antes de qualquer café, vamos recapitular, porque o relógio está contra a gente. Na quinta à noite, o Posto Igarapé Fundo foi atacado, dois soldados saíram feridos, e desde então o general Aragão repete na televisão que a culpa é de um grupo vindo do Paraguai.
-     엘레나: 좋은 아침이에요, 여러분. 커피 전에 정리부터 하죠. 시간이 우리 편이 아니니까요. 목요일 밤 이가라페 푼두 초소가 공격받아 병사 둘이 부상을 입었고, 그 뒤로 아라가웅 장군은 파라과이에서 넘어온 무리의 짓이라고 방송에서 되풀이하고 있어요.
+001. HELENA: Bom dia, pessoal. Antes de qualquer café, vamos recapitular, porque o relógio está contra a gente. Depois do caso da lancha, no mês passado, na quinta à noite o Posto Igarapé Fundo foi atacado, dois soldados saíram feridos, e desde então o general Aragão repete na televisão que a culpa é de um grupo vindo do Paraguai.
+     엘레나: 좋은 아침이에요, 여러분. 커피 전에 정리부터 하죠. 시간이 우리 편이 아니니까요. 지난달 순찰정 사건에 이어 목요일 밤 이가라페 푼두 초소가 공격받아 병사 둘이 부상을 입었고, 그 뒤로 아라가웅 장군은 파라과이에서 넘어온 무리의 짓이라고 방송에서 되풀이하고 있어요.
 
 002. KAIO: Eu vi a entrevista de ontem, Helena. Ele fala devagar, olha direto pra câmera e usa a palavra "soberania" a cada dez segundos. Quem não sabe o que está por trás compra a história inteira.
      카이우: 어제 인터뷰 봤어요, 엘레나. 천천히 말하고, 카메라를 똑바로 쳐다보고, 10초마다 "주권"이라는 단어를 쓰더군요. 속사정을 모르는 사람은 이야기를 통째로 믿겠어요.
@@ -261,8 +261,8 @@
 077. KAIO: A gente bem que podia pagar o almoço do general com a nota fiscal da vergonha dele. Brincadeira à parte, Tadeu, e a sua cabeça com o gráfico do rio? Você olhou de novo antes de sair?
      카이우: 장군 점심값을 그의 망신 영수증으로 계산하게 하면 좋겠네요. 농담은 그만하고, 타데우, 강 그래프는 어때요? 나오기 전에 다시 봤어요?
 
-078. TADEU: Olhei, e a minha impressão piorou. Os dados vêm de uma estação automática no Igarapé Fundo, e essa estação foi trocada por uma nova em outubro, mas o responsável pelo contrato é aquela mesma empresa de logística, a Pontal.
-     타데우: 봤는데 인상이 더 나빠졌어요. 데이터는 푼두 샛강의 자동 관측소에서 오는데, 그 관측소는 10월에 새것으로 교체됐고 계약 담당이 바로 그 물류회사 폰탈이에요.
+078. TADEU: Olhei, e a minha impressão piorou. Os dados vêm de uma estação automática no Igarapé Fundo, e essa estação foi trocada por uma nova em outubro do ano passado, mas o responsável pelo contrato é aquela mesma empresa de logística, a Pontal.
+     타데우: 봤는데 인상이 더 나빠졌어요. 데이터는 푼두 샛강의 자동 관측소에서 오는데, 그 관측소는 작년 10월에 새것으로 교체됐고 계약 담당이 바로 그 물류회사 폰탈이에요.
 
 079. KAIO: Então o Don Aníbal acertou duas vezes. A mesma empresa grava a voz falsa e opera a estação que diz que o rio estava cheio. Isso parece coisa de quem planejou com meses de antecedência.
      카이우: 그럼 돈 아니바우가 두 번 맞혔네요. 같은 회사가 가짜 음성을 녹음하고 강이 불어났다고 말하는 관측소도 운영해요. 몇 달 전부터 계획한 사람의 솜씨 같아요.

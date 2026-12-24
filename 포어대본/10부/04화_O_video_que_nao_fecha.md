@@ -1,7 +1,7 @@
 # 10부 4화 — O vídeo que não fecha (앞뒤가 안 맞는 영상)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아 ABIN 상황실과 분석실, 아마존 국경 강변의 전진 초소 · 시점/날짜: 위기 발생 후 사흘째, 오전~밤
+> - 무대: 브라질리아 ABIN 상황실과 분석실, 아마존 국경 강변의 전진 초소 · 시점/날짜: 순찰정 사건 후 일주일째(토요일 아침)부터 이튿날 자정 직전까지
 > - 등장인물: KAIO, HELENA, TADEU, DONA NEIDE(전화), CAPITÃO DAMASCENO(초소 지휘관, 41세, 허구), SEU VALDO(강 뱃사공, 63세, 허구)
 > - 난이도: B1 · 첩보 기술: 출처 검증과 보관 연속성(cadeia de custódia) — 영상 파일이 누구 손을 거쳤는지 기록하고 원본·사본을 구별하는 기술 · 일상 대화 장면: 장면 3(점심, 축구와 사투리 유머), 장면 4(어머니 전화, 종교·음식)
 > - 말투·방언 포인트: 엘레나는 미나스식("uai", "trem", "nó"), 타데우는 페르남부쿠식("oxente", "visse?", "arretado"), 카이우는 리우식("caraca", "pô", "tá ligado"). 뱃사공은 강변 사람의 느린 말투.
@@ -25,9 +25,9 @@
 
 ## 대본
 
-### 장면 1 — 브라질리아, ABIN 상황실, 아침 (사흘 전 강 위 순찰정 사건 이후 첫 정식 브리핑)
-001. HELENA: Bom dia a todos. Vamos direto ao assunto, porque o relógio não está do nosso lado. Faz três dias que a lancha de patrulha foi atacada, e desde então o Ministério só fala em resposta militar.
-     엘레나: 모두 좋은 아침입니다. 바로 본론으로 들어가죠. 시간은 우리 편이 아니니까요. 순찰정이 공격받은 지 사흘이 지났고, 그때부터 장관실은 군사적 대응 얘기만 합니다.
+### 장면 1 — 브라질리아, ABIN 상황실, 아침 (일주일 전 강 위 순찰정 사건 이후 정식 브리핑)
+001. HELENA: Bom dia a todos. Vamos direto ao assunto, porque o relógio não está do nosso lado. Faz uma semana que a lancha de patrulha foi atacada, e desde então o Ministério só fala em resposta militar.
+     엘레나: 모두 좋은 아침입니다. 바로 본론으로 들어가죠. 시간은 우리 편이 아니니까요. 순찰정이 공격받은 지 일주일이 지났고, 그때부터 장관실은 군사적 대응 얘기만 합니다.
 
 002. KAIO: Eu li o relatório de ontem à noite, dona Helena. Pelo que está escrito, o ataque teria vindo da margem do outro país, e o vídeo que circula nas redes seria a prova disso.
      카이우: 어젯밤에 보고서를 읽었습니다, 엘레나 팀장님. 적힌 대로라면 공격은 건너편 강둑에서 왔고, SNS에 도는 영상이 그 증거라는 거죠.
@@ -78,8 +78,8 @@
 017. KAIO: Isso já é estranho, mas gente estranha também filma coisa verdadeira. O que dentro da imagem não bate?
      카이우: 그것만으로도 이상하긴 한데, 이상한 사람도 진짜를 찍을 수는 있잖아요. 화면 안에서는 뭐가 안 맞죠?
 
-018. TADEU: Olha a sombra do mastro da lancha. A legenda diz que foi às seis da manhã, mas a sombra está curta demais, parece quase meio-dia. Eu fiz as contas com a posição do sol naquele trecho do rio, e não bate por mais de quatro horas.
-     타데우: 순찰정 마스트 그림자를 봐요. 자막엔 아침 여섯 시라고 되어 있는데 그림자가 너무 짧아서 거의 정오 같아요. 그 구간 강에서 태양 위치로 계산해 봤는데, 네 시간 넘게 안 맞아요.
+018. TADEU: Olha a sombra do mastro da lancha. A legenda diz que foi às duas da madrugada, mas a sombra está curta demais, parece quase meio-dia. Eu fiz as contas com a posição do sol naquele trecho do rio, e não bate por dez horas.
+     타데우: 순찰정 마스트 그림자를 봐요. 자막엔 새벽 두 시라고 되어 있는데 그림자가 너무 짧아서 거의 정오 같아요. 그 구간 강에서 태양 위치로 계산해 봤는데, 열 시간이나 안 맞아요.
 
 019. KAIO: Pode ser que alguém tenha só escrito a hora errada na legenda, não pode?
      카이우: 그냥 누가 자막에 시간을 잘못 적은 걸 수도 있잖아요?
@@ -99,8 +99,8 @@
 024. TADEU: Ainda não é prova, é só um conjunto de coisas que não fecham. Para virar prova, eu preciso do arquivo original da câmera, com o registro interno de data e local. Esse arquivo só existe na mão de quem filmou.
      타데우: 아직 증거는 아니고, 안 맞는 것들의 묶음일 뿐이에요. 증거가 되려면 카메라 원본 파일이 필요해요, 내부 날짜·장소 기록이 들어 있는 거요. 그 파일은 찍은 사람 손에만 있죠.
 
-025. KAIO: Então eu preciso descobrir quem estava segurando o celular naquela manhã, ou naquela hora de meio-dia, sei lá.
-     카이우: 그럼 그날 아침, 아니 정오였든 뭐든, 누가 휴대폰을 들고 있었는지 내가 알아내야겠네요.
+025. KAIO: Então eu preciso descobrir quem estava segurando o celular naquela noite, ou naquela hora de meio-dia, sei lá.
+     카이우: 그럼 그날 밤, 아니 정오였든 뭐든, 누가 휴대폰을 들고 있었는지 내가 알아내야겠네요.
 
 026. TADEU: É isso. E toma cuidado: quem montou essa cena sabe que alguém vai olhar de perto, então deve ter deixado gente de olho em quem faz perguntas.
      타데우: 맞아요. 그리고 조심해요. 이 장면을 꾸민 사람은 누군가 자세히 들여다볼 거라는 걸 알 테니까, 질문하는 사람을 지켜보는 사람을 뒀을 거예요.
@@ -235,14 +235,14 @@
 068. KAIO: Obrigado por me receber, capitão. Eu represento um setor de apoio do governo e só preciso de umas informações para completar um levantamento sobre o incidente da lancha.
      카이우: 맞아 주셔서 감사합니다, 대위님. 저는 정부 지원 부서 소속이고, 순찰정 사건에 대한 현황 조사를 마무리하려고 정보 몇 가지만 필요합니다.
 
-069. DAMASCENO: Levantamento, sei. Já vieram três "levantamentos" desde sexta-feira. Um jornalista, um assessor do ministério e agora o senhor. Cada um faz as mesmas perguntas e ninguém traz cobertura de sinal.
-     다마세누: 현황 조사라, 알겠습니다. 금요일 이후로 벌써 세 번째 '조사'입니다. 기자, 장관실 보좌관, 그리고 이제 당신이죠. 다들 같은 질문만 하고 신호 중계기는 아무도 안 가져옵니다.
+069. DAMASCENO: Levantamento, sei. Já vieram três "levantamentos" desde sábado. Um jornalista, um assessor do ministério e agora o senhor. Cada um faz as mesmas perguntas e ninguém traz cobertura de sinal.
+     다마세누: 현황 조사라, 알겠습니다. 토요일 이후로 벌써 세 번째 '조사'입니다. 기자, 장관실 보좌관, 그리고 이제 당신이죠. 다들 같은 질문만 하고 신호 중계기는 아무도 안 가져옵니다.
 
-070. KAIO: Então eu vou tentar ser diferente: em vez de perguntar o que aconteceu, eu queria que o senhor me contasse a sua rotina naquela manhã, hora por hora, do jeito que lembrar.
-     카이우: 그럼 저는 다르게 해 보겠습니다. 무슨 일이 있었는지 묻는 대신, 그날 아침 대위님의 일과를 시간대별로 기억나는 대로 말씀해 주십시오.
+070. KAIO: Então eu vou tentar ser diferente: em vez de perguntar o que aconteceu, eu queria que o senhor me contasse a sua rotina naquela noite, hora por hora, do jeito que lembrar.
+     카이우: 그럼 저는 다르게 해 보겠습니다. 무슨 일이 있었는지 묻는 대신, 그날 대위님의 일과를 시간대별로 기억나는 대로 말씀해 주십시오.
 
-071. DAMASCENO: Isso eu posso fazer. Acordei às cinco, tomei café, conferi o rádio. A lancha saiu às oito e pouco para a ronda de rotina. Às nove e meia o rádio dela ficou mudo por uns dez minutos, e depois ela voltou sozinha, com dois soldados machucados de tombo no convés, nada de bala, que o enfermeiro do posto tratou.
-     다마세누: 그건 할 수 있습니다. 5시에 일어나 커피를 마시고 무전기를 점검했습니다. 순찰정은 8시 조금 넘어 정기 순찰을 나갔고요. 9시 반쯤 무전이 한 십 분 끊겼다가, 갑판에서 넘어져 다친 병사 둘, 총상은 아니고, 초소 위생병이 치료한 상태로 혼자 돌아왔습니다.
+071. DAMASCENO: Isso eu posso fazer. Acordei às cinco, tomei café, conferi o rádio. A lancha saiu às dez da noite para a ronda de rotina. Pouco depois da uma da manhã o rádio dela ficou mudo por uns dez minutos, e depois ela voltou sozinha, com dois soldados machucados de tombo no convés, nada de bala, que o enfermeiro do posto tratou.
+     다마세누: 그건 할 수 있습니다. 5시에 일어나 커피를 마시고 무전기를 점검했습니다. 순찰정은 밤 10시에 정기 순찰을 나갔고요. 새벽 1시 조금 넘어 무전이 한 십 분 끊겼다가, 갑판에서 넘어져 다친 병사 둘, 총상은 아니고, 초소 위생병이 치료한 상태로 혼자 돌아왔습니다.
 
 072. KAIO: Dois feridos, mas de tombo e não de tiro, e o relatório que eu li fala em "ataque com disparos a partir da margem oposta". Quem escreveu isso?
      카이우: 부상자 둘이지만 총상이 아니라 넘어진 거였는데, 제가 읽은 보고서에는 '맞은편 강둑에서의 발포 공격'이라고 되어 있습니다. 누가 그렇게 썼습니까?
@@ -259,8 +259,8 @@
 076. KAIO: Errada em que sentido, capitão? O senhor consegue me dizer o que o incomodou?
      카이우: 어떤 점에서 잘못됐다는 겁니까, 대위님? 무엇이 마음에 걸렸는지 말씀해 주실 수 있습니까?
 
-077. DAMASCENO: A luz, para começar. Naquele dia, às nove e meia, estava nublado, quase chuva. No vídeo, o sol está de rachar. E a margem do vídeo tem uma árvore alta que eu nunca vi em lugar nenhum desse trecho.
-     다마세누: 우선 빛이요. 그날 9시 반에는 흐려서 비가 올 듯했는데 영상에선 해가 쨍쨍합니다. 그리고 영상 속 강둑에는 이 구간 어디서도 본 적 없는 큰 나무가 있습니다.
+077. DAMASCENO: A luz, para começar. Naquela noite, à uma da manhã, estava um breu, sem um fiapo de lua. No vídeo, o sol está de rachar. E a margem do vídeo tem uma árvore alta que eu nunca vi em lugar nenhum desse trecho.
+     다마세누: 우선 빛이요. 그날 새벽 1시에는 달도 없이 칠흑 같았는데 영상에선 해가 쨍쨍합니다. 그리고 영상 속 강둑에는 이 구간 어디서도 본 적 없는 큰 나무가 있습니다.
 
 078. KAIO: Isso combina com o que o nosso analista encontrou. Eu posso anotar isso e colocar o seu nome só como "fonte local", sem identificar o senhor?
      카이우: 우리 분석관이 찾은 것과 일치합니다. 이걸 적어 두고 대위님 이름은 빼고 '현지 정보원'으로만 표기해도 되겠습니까?
@@ -358,8 +358,8 @@
 108. VALDO: Sessenta e três anos nesse rio, moço. Eu sei até quando o peixe está de mau humor. O que o senhor quer saber? Eu já aviso que não gosto de repórter.
      발두: 이 강에서 예순셋이오, 젊은이. 물고기가 언제 기분 나쁜지도 안다오. 뭘 알고 싶소? 미리 말해 두지만 나는 기자를 안 좋아하오.
 
-109. KAIO: Eu não sou repórter, seu Valdo. Eu só estou tentando entender o que aconteceu naquela manhã em que a lancha ficou parada. O senhor viu alguma coisa?
-     카이우: 기자 아닙니다, 발두 씨. 순찰정이 멈춰 있던 그날 아침에 무슨 일이 있었는지 이해하려는 것뿐입니다. 뭐 보신 게 있습니까?
+109. KAIO: Eu não sou repórter, seu Valdo. Eu só estou tentando entender o que aconteceu naquela noite em que a lancha ficou parada. O senhor viu alguma coisa?
+     카이우: 기자 아닙니다, 발두 씨. 순찰정이 멈춰 있던 그날 밤에 무슨 일이 있었는지 이해하려는 것뿐입니다. 뭐 보신 게 있습니까?
 
 110. VALDO: Vi, e foi estranho. Nesse dia ninguém atirou, moço. O que eu ouvi foi uma barulheira de bombinha, dessas de festa junina, só que fora de época. Estalava assim, tá-tá-tá, bem certinho.
      발두: 봤소, 이상했소. 그날 아무도 총을 쏘지 않았소, 젊은이. 내가 들은 건 6월 축제 때 쓰는 폭죽 소리였소, 철도 아닌데. 이렇게 딱-딱-딱, 아주 규칙적으로 터졌소.

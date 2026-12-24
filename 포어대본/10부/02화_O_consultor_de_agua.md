@@ -380,8 +380,8 @@
 115. KAIO: Pode falar, Seu Odair. Eu não anoto nada, e nem digo o seu nome para ninguém. Só quero entender o que o senhor viu.
      카이우: 말씀하세요, 오다이르 선장님. 아무것도 안 적고 선장님 이름도 누구에게도 말하지 않을게요. 선장님이 본 게 뭔지만 알고 싶어요.
 
-116. ODAIR: Faz uns vinte dias, de madrugada, eu estava ancorado perto do igarapé Fundo, esperando a água subir, quando vi três barcos descendo sem luz. Dois eram do Exército, a cor eu conheço, e o terceiro era uma lancha civil, com motor forte, bem acima do que pescador usa.
-     오다이르: 20일쯤 전 새벽에 이가라페 푼두 근처에 닻을 내리고 물이 불길 기다리고 있었는데, 불 끈 배 세 척이 내려가는 걸 봤어. 둘은 육군 배였고 색깔을 아니까, 세 번째는 어부들이 쓰는 것보다 훨씬 센 엔진을 단 민간 쾌속선이었어.
+116. ODAIR: Faz uns oito dias, de madrugada, eu estava ancorado perto do igarapé Fundo, esperando a água subir, quando vi três barcos descendo sem luz. Dois eram do Exército, a cor eu conheço, e o terceiro era uma lancha civil, com motor forte, bem acima do que pescador usa.
+     오다이르: 여드레쯤 전 새벽에 이가라페 푼두 근처에 닻을 내리고 물이 불길 기다리고 있었는데, 불 끈 배 세 척이 내려가는 걸 봤어. 둘은 육군 배였고 색깔을 아니까, 세 번째는 어부들이 쓰는 것보다 훨씬 센 엔진을 단 민간 쾌속선이었어.
 
 117. KAIO: Duas embarcações do Exército e uma civil, juntas, de madrugada, sem luz. Isso parece um comboio, e não uma patrulha. A lancha civil parou em algum ponto, ou seguiu com os outros?
      카이우: 육군 배 둘과 민간 배 하나가 같이, 새벽에, 불 끄고요. 순찰이 아니라 호송대 같네요. 민간 쾌속선은 어딘가에 섰나요, 아니면 다른 배들과 계속 갔나요?
@@ -392,8 +392,8 @@
 119. KAIO: Seu Odair, o que o senhor acha que era? Armas, material de filmagem, combustível? Qualquer palpite ajuda, mesmo que não seja certo.
      카이우: 선장님은 뭐였다고 생각하세요? 무기, 촬영 장비, 연료? 확실하지 않아도 짐작이라면 뭐든 도움이 돼요.
 
-120. ODAIR: Eu penso que eram caixas, e uma estrutura de madeira que parecia um andaime. Para que um posto de fronteira precisa de andaime no meio da noite? É a pergunta que eu me faço faz vinte dias.
-     오다이르: 상자들이었고, 비계처럼 보이는 나무 구조물도 있었던 것 같아. 국경 초소가 한밤중에 비계가 왜 필요하겠어? 20일 전부터 내가 나 자신에게 하는 질문이야.
+120. ODAIR: Eu penso que eram caixas, e uma estrutura de madeira que parecia um andaime. Para que um posto de fronteira precisa de andaime no meio da noite? É a pergunta que eu me faço faz oito dias.
+     오다이르: 상자들이었고, 비계처럼 보이는 나무 구조물도 있었던 것 같아. 국경 초소가 한밤중에 비계가 왜 필요하겠어? 여드레 전부터 내가 나 자신에게 하는 질문이야.
 
 121. KAIO: Andaime, câmera em ponto alto, a dez metros de altura. Isso explicaria o vídeo. Alguém montou um cenário no posto. Seu Odair, o senhor acabou de me dar a peça que faltava.
      카이우: 비계, 높은 곳의 카메라, 10미터 높이. 영상이 설명되네요. 누군가 초소에 무대를 세운 거예요. 선장님이 방금 빠진 조각을 주셨어요.

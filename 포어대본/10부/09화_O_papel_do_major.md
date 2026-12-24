@@ -1,7 +1,7 @@
 # 10부 9화 — O papel do major (소령의 서류)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 허구의 마을 타피라이(Tapiraí)의 방문자의 집·선착장·공동 마당, 강가의 새벽 · 시점/날짜: 7화로부터 사흘째 하루 반(8화 다음 날 포함), 아라가웅 장군의 국경 방문 2일 전
+> - 무대: 허구의 마을 타피라이(Tapiraí)의 방문자의 집·선착장·공동 마당, 강가의 새벽 · 시점/날짜: 7화로부터 사흘 뒤(8화 이틀 뒤)부터 하루 반, 아라가웅 장군의 국경 방문 2일 전
 > - 등장인물: KAIO, BIRA, DONA IRACEMA, MAJOR PEIXOTO(아라가웅의 부관, 38세), PROFESSOR ADRIANO, TADEU(통화), HELENA(통화)
 > - 난이도: B1~B2 · 첩보 기술: 서류 위조 판별(verificação de documentos) — 머리글 서식, 일련번호의 순서, 직인·서명의 겹침, 공증 도장, 문서 날짜, 조항의 어투를 진짜 서식과 대조해 가짜를 가려낸다 · 일상 대화 장면: 장면 7(어르신과의 점심, 종교 이야기: 존중하는 톤)
 > - 말투·방언 포인트: 페이슈투 소령은 격식 있고 매끄러운 군인 말투와 부드러운 설득조, 이라세마는 느리고 비유가 많은 말투, 비라는 젊은 구어체, 카이우는 리우식, 엘레나는 미나스식("uai", "nó"), 타데우는 페르남부쿠식("visse?", "arretado")
@@ -78,7 +78,7 @@
      카이우: 의심하는 건 좋지만 증거 없는 의심은 짐작일 뿐이에요. 우리가 원하는 건 이라세마 어르신이 공동체와 필요하면 판사에게 보여 줄 수 있는 구체적 오류 목록이에요.
 
 
-### 장면 2 — 타피라이 선착장, 사흘째 정오 (소령의 도착과 마을의 맞이)
+### 장면 2 — 타피라이 선착장, 7화 사흘 뒤 정오 (소령의 도착과 마을의 맞이)
 018. ADRIANO: Atenção, Bira! O sino da escola tocou duas vezes curtas, como combinado. Quer dizer que o barco do major apareceu na curva, com três homens a bordo. Eu já avisei a dona Iracema pelo recado do menino.
      아드리아누: 비라, 주목해! 학교 종이 약속대로 짧게 두 번 울렸어. 소령의 배가 굽이에 나타났다는 뜻이고 세 사람이 타고 있어. 이라세마 어르신께는 아이 편에 이미 전했어.
 
@@ -214,8 +214,8 @@
 060. KAIO: Anota. Pode ser erro de digitação, mas não é erro pequeno. Documento oficial copia o cabeçalho de um modelo fixo, e nenhum oficial mexe nisso. O próximo ponto é o número de protocolo. Qual é o número?
      카이우: 적어요. 오타일 수도 있지만 작은 오류가 아니에요. 공식 문서는 고정된 서식에서 머리글을 복사하고 어떤 장교도 그걸 바꾸지 않아요. 다음 점검은 문서 번호예요. 번호가 뭐예요?
 
-061. BIRA: "Termo número zero, quatro, oito, dois, barra, vinte e vinte e cinco". E a data do documento é "domingo, doze". Pô, mano, o major disse que o cartório reconheceu a assinatura na semana passada, num domingo?
-     비라: "문서 번호 영, 사, 팔, 이, 슬래시, 이천이십오". 그리고 문서 날짜는 "일요일 십이 일"이에요. 형, 소령은 공증소가 지난주에 서명을 인증했다고 했는데 일요일에요?
+061. BIRA: "Termo número zero, quatro, oito, dois, barra, vinte e vinte e cinco". E a data do documento é "domingo, quinze". Pô, mano, o major disse que o cartório reconheceu a assinatura na semana passada, num domingo?
+     비라: "문서 번호 영, 사, 팔, 이, 슬래시, 이천이십오". 그리고 문서 날짜는 "일요일 십오 일"이에요. 형, 소령은 공증소가 지난주에 서명을 인증했다고 했는데 일요일에요?
 
 062. KAIO: Exato, esse é o segundo erro. Cartório de cidade pequena não abre aos domingos, e o plantão só reconhece firma em caso de urgência judicial. Além disso, o número quatrocentos e oitenta e dois é altíssimo pra esse gabinete.
      카이우: 맞아요, 두 번째 오류예요. 작은 도시 공증소는 일요일에 안 열고 당직은 법원 긴급 사유일 때만 서명을 인증해요. 게다가 사백팔십이라는 번호는 이 사무실에 너무 높아요.

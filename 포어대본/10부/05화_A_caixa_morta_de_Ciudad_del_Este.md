@@ -407,8 +407,8 @@
 124. HELENA: Sotaque de quartel é uma pista, mas não é prova. Há gente que fala assim por ter passado a vida no Exército, e há quem imite porque quer que a gente pense que é militar. Continue.
      엘레나: 군대식 억양은 단서지만 증거는 아니에요. 평생 육군에 있어서 그렇게 말하는 사람도 있고, 우리가 군인이라고 생각하게 하려고 흉내 내는 사람도 있어요. 계속해요.
 
-125. KAIO: Três: a canoa com os dois estranhos passou na véspera por Tapiraí, a comunidade do alto rio que eu visitei na sexta. O Aníbal acha que os mais velhos de lá viram e anotaram tudo, e que esse registro pode ser o que a gente procura.
-     카이우: 셋, 낯선 두 사람이 탄 카누가 전날 제가 금요일에 방문한 상류 공동체 타피라이를 지났습니다. 아니바우는 그곳 어른들이 모든 걸 보고 적었으며, 그 기록이 우리가 찾는 것일 수 있다고 봅니다.
+125. KAIO: Três: a canoa com os dois estranhos passou na véspera do ataque por Tapiraí, a comunidade do alto rio que eu visitei na sexta passada. O Aníbal acha que os mais velhos de lá viram e anotaram tudo, e que esse registro pode ser o que a gente procura.
+     카이우: 셋, 낯선 두 사람이 탄 카누가 사건 전날 제가 지난 금요일에 방문한 상류 공동체 타피라이를 지났습니다. 아니바우는 그곳 어른들이 모든 걸 보고 적었으며, 그 기록이 우리가 찾는 것일 수 있다고 봅니다.
 
 126. HELENA: Tapiraí outra vez. A anciã conversou com você, mas guardou o que mais importava, e ela tem razão de desconfiar de gente do governo, pela história que eles têm. Se a canoa passou por lá, ela viu mais do que contou.
      엘레나: 또 타피라이군요. 어른이 당신과 얘기는 했지만 가장 중요한 건 간직했고, 그들이 겪은 역사를 생각하면 정부 사람을 의심하는 게 당연해요. 카누가 거기를 지났다면 말한 것보다 더 많이 봤을 거예요.

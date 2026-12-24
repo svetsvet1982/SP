@@ -1,7 +1,7 @@
 # 10부 14화 — O livro do rio (강의 책)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 마나우스 항구와 강 위의 배, 허구의 마을 타피라이(Tapiraí), 마을 회의 공터, 강가 선착장 · 시점/날짜: 13화 직후 이틀째, 국방회의까지 약 48시간
+> - 무대: 마나우스 항구와 강 위의 배, 허구의 마을 타피라이(Tapiraí), 마을 회의 공터, 강가 선착장 · 시점/날짜: 13화 다음 날 새벽(화요일)부터 이틀간, 국방회의까지 약 52시간
 > - 등장인물: KAIO, TADEU, HELENA(위성 전화), BIRA, DONA IRACEMA, DON ANÍBAL(소식만), 마을 어른 SEU MANÉ(단역), 마을 여성 DONA TUÍRA(단역), TENENTE-CORONEL SIQUEIRA(아라가웅의 부하, 단역)
 > - 난이도: B1~B2 · 첩보 기술: 통역을 통한 정보원 면담(유도 신문 피하기) — 열린 질문, 침묵 허용, 통역자와 사전 합의, 기록은 동의를 받은 뒤에만 · 일상 대화 장면: 장면 2(배 위 축구·유머), 장면 6(종교 이야기, 존중하는 톤)
 > - 말투·방언 포인트: 카이우는 리우식, 타데우는 페르남부쿠식(oxente, visse?), 엘레나는 미나스식. 비라는 도시에서 공부한 청년이라 표준 포르투갈어에 가깝고, 이라세마 어르신은 간결하고 비유가 많은 말투(허구 마을의 허구 언어이며 실존 민족명은 쓰지 않음). 시케이라 중령은 군인 격식체.
@@ -352,11 +352,11 @@
 106. KAIO: Então fica combinado. A comunidade mostra, o Bira acompanha, o Tadeu registra com régua e data, e eu carrego a responsabilidade política de garantir que ninguém use isso pra outra coisa que não seja deter a mentira.
      카이우: 그럼 정해졌습니다. 공동체가 보여 주고, 비라가 동행하고, 타데우가 자와 날짜로 기록하고, 저는 이게 거짓을 막는 용도 외엔 쓰이지 않도록 보장할 정치적 책임을 집니다.
 
-### 장면 9 — 강가 선착장, 오후 4시 (시케이라 중령과의 대면)
-107. SIQUEIRA: Boa tarde, senhores. Tenente-coronel Siqueira, do Ministério da Defesa, em missão de inspeção logística. Peço licença para atracar, e peço também a gentileza de que a comunidade nos receba, como manda a boa vizinhança.
+### 장면 9 — 강가 선착장, 오전 10시 (시케이라 중령과의 대면)
+107. SIQUEIRA: Bom dia, senhores. Tenente-coronel Siqueira, do Ministério da Defesa, em missão de inspeção logística. Peço licença para atracar, e peço também a gentileza de que a comunidade nos receba, como manda a boa vizinhança.
      시케이라: 안녕하십니까, 여러분. 국방부 소속 시케이라 중령으로, 물류 점검 임무 중입니다. 정박 허가를 청하며, 이웃의 예의대로 공동체가 우리를 맞아 주시길 정중히 부탁드립니다.
 
-108. KAIO: Boa tarde, coronel. A comunidade tem o direito de decidir quem entra e quem não entra, e hoje está em assembleia fechada. Se o senhor quiser aguardar na margem, nós avisamos assim que acabar.
+108. KAIO: Bom dia, coronel. A comunidade tem o direito de decidir quem entra e quem não entra, e hoje está em assembleia fechada. Se o senhor quiser aguardar na margem, nós avisamos assim que acabar.
      카이우: 안녕하십니까, 중령님. 공동체는 누가 들어오고 누가 못 들어오는지 결정할 권리가 있고 오늘은 비공개 회의 중입니다. 강둑에서 기다리시면 끝나는 대로 알려 드리겠습니다.
 
 109. SIQUEIRA: Senhor Mendonça, o general me falou do senhor ontem. Ele disse que o senhor tem boa cabeça, e que as pessoas de boa cabeça costumam acabar do lado certo. Eu vim pra ajudar, de verdade, a manter a ordem na região.
@@ -386,24 +386,24 @@
 117. SIQUEIRA: Tem razão em um ponto: eu vou aguardar. Eu tenho muita paciência, senhor Mendonça. O que eu não tenho é muita fé em quem passa a noite numa aldeia achando que vai tirar dela algo que não é seu.
      시케이라: 한 가지는 맞습니다. 기다리겠습니다. 인내심은 많습니다, 멘돈사 씨. 제게 많지 않은 건 마을에서 밤을 보내며 자기 것이 아닌 걸 거기서 가져가리라 생각하는 사람에 대한 믿음입니다.
 
-118. KAIO: Então estamos de acordo no principal, coronel: ninguém deve tirar nada de quem não quer dar. Boa tarde, e boa espera. A água do rio está tranquila, e eu recomendo que o senhor aproveite a sombra do embarcadouro.
+118. KAIO: Então estamos de acordo no principal, coronel: ninguém deve tirar nada de quem não quer dar. Bom dia, e boa espera. A água do rio está tranquila, e eu recomendo que o senhor aproveite a sombra do embarcadouro.
      카이우: 그럼 핵심에선 의견이 같군요, 중령님. 주고 싶지 않은 사람에게서 아무도 가져가선 안 됩니다. 안녕히, 그리고 기다림이 좋길 바랍니다. 강은 잔잔하니 선착장 그늘을 즐기시길 권합니다.
 
-### 장면 10 — 기억의 집, 다음 날 새벽 5시 (사라진 원본과 훅)
-119. BIRA: Seu Kaio, acorda, por favor. A porta da casa da memória está aberta e a estante da estação vermelha está vazia. O livro grande sumiu na madrugada e ninguém viu nem ouviu nada.
-     비라: 카이우 씨, 일어나 주세요. 기억의 집 문이 열려 있고 빨강 계절 선반이 비었어요. 큰 책이 새벽에 사라졌는데 아무도 보거나 듣지 못했어요.
+### 장면 10 — 기억의 집, 같은 날 정오 무렵 (사라진 원본과 훅)
+119. BIRA: Seu Kaio, vem depressa, por favor. A porta da casa da memória está aberta e a estante da estação vermelha está vazia. O livro grande sumiu durante a assembleia e ninguém viu nem ouviu nada.
+     비라: 카이우 씨, 어서 와 주세요. 기억의 집 문이 열려 있고 빨강 계절 선반이 비었어요. 큰 책이 회의 중에 사라졌는데 아무도 보거나 듣지 못했어요.
 
 120. KAIO: Meu Deus. O Siqueira esperou na margem, mas os homens dele devem ter entrado pelo fundo, por onde a lancha encosta. Eu fui ingênuo de achar que ele ia respeitar a regra da casa.
      카이우: 맙소사. 시케이라는 강둑에서 기다렸지만 부하들이 보트가 닿는 뒤쪽으로 들어갔을 거예요. 그가 집의 규칙을 존중하리라 믿은 제가 순진했어요.
 
-121. TADEU: Eu fotografei a pedra do porto ontem e as três páginas da estação vermelha que a dona Iracema deixou ver. Tenho as fotos, com régua e testemunha. Não é o livro inteiro, mas é um pedaço sólido e datado.
-     타데우: 어제 선착장 돌과, 이라세마 어르신이 보게 해 준 빨강 계절 세 쪽을 찍었어요. 자와 증인이 있는 사진이에요. 책 전체는 아니지만 날짜가 있는 단단한 한 조각이에요.
+121. TADEU: Eu fotografei a pedra do porto hoje cedo e as três páginas da estação vermelha que a dona Iracema deixou ver. Tenho as fotos, com régua e testemunha. Não é o livro inteiro, mas é um pedaço sólido e datado.
+     타데우: 오늘 아침 선착장 돌과, 이라세마 어르신이 보게 해 준 빨강 계절 세 쪽을 찍었어요. 자와 증인이 있는 사진이에요. 책 전체는 아니지만 날짜가 있는 단단한 한 조각이에요.
 
 122. KAIO: Isso é uma boa notícia, mas insuficiente, e o Siqueira sabe disso. Se ele destruir o livro grande, o general vai dizer na reunião que o livro nunca existiu e que nós inventamos a história.
      카이우: 좋은 소식이지만 충분하진 않고 시케이라도 그걸 알아요. 큰 책을 없애면 장군은 회의에서 책은 존재한 적 없고 우리가 지어낸 이야기라고 하겠죠.
 
-123. BIRA: Eu vou falar com a minha avó. Ela está sentada na beira do rio desde antes do sol sair, com o cachimbo apagado, e não quis dizer nada pra ninguém. Eu tenho medo de que ela esteja muito triste.
-     비라: 할머니께 말씀드릴게요. 해 뜨기 전부터 꺼진 곰방대를 든 채 강가에 앉아 계시고 아무에게도 말씀을 안 하세요. 너무 슬퍼하실까 봐 걱정돼요.
+123. BIRA: Eu vou falar com a minha avó. Ela está sentada na beira do rio desde que descobriram o sumiço, com o cachimbo apagado, e não quis dizer nada pra ninguém. Eu tenho medo de que ela esteja muito triste.
+     비라: 할머니께 말씀드릴게요. 책이 사라진 걸 안 뒤부터 꺼진 곰방대를 든 채 강가에 앉아 계시고 아무에게도 말씀을 안 하세요. 너무 슬퍼하실까 봐 걱정돼요.
 
 124. IRACEMA: [na língua de Tapiraí] Quem pegou o livro pegou papel, rapaz. Não pegou o que está escrito, porque o que está escrito já passou de casa em casa. O general pode queimar um livro, mas ele não consegue queimar quatro famílias.
      이라세마: [타피라이의 말로] 책을 가져간 자는 종이를 가져간 거다, 젊은이. 쓰인 것은 가져가지 못했다, 이미 집에서 집으로 건너갔으니까. 장군은 책 한 권은 태울 수 있어도 네 가족을 태울 수는 없다.
@@ -423,8 +423,8 @@
 129. BIRA: Seu Kaio, a minha avó disse mais uma coisa antes de eu voltar: ela disse que quer ir também. Ela nunca saiu do rio, nunca viu uma cidade grande, e não confia em ninguém pra segurar o livro por ela.
      비라: 카이우 씨, 할머니가 제가 돌아오기 전에 한마디 더 하셨어요. 함께 가고 싶다고요. 강을 떠난 적도, 큰 도시를 본 적도 없고, 책을 대신 쥐어 줄 누구도 믿지 않으신대요.
 
-130. KAIO: Então vamos levá-la com todo o cuidado, e é ela quem decide cada passo. Ela é a guardiã, e eu sou só o carregador de mala. Diga a ela que o primeiro voo sai ao meio-dia e que eu aguardo com a canoa na margem.
-     카이우: 그럼 모든 정성을 다해 모시고, 한 걸음 한 걸음은 어르신이 결정하십니다. 어르신은 수호자이고 저는 짐꾼일 뿐입니다. 첫 비행기가 정오에 떠나고 제가 강둑에서 카누와 함께 기다린다고 전해 주세요.
+130. KAIO: Então vamos levá-la com todo o cuidado, e é ela quem decide cada passo. Ela é a guardiã, e eu sou só o carregador de mala. Diga a ela que o voo fretado sai à uma da tarde e que eu aguardo com a canoa na margem.
+     카이우: 그럼 모든 정성을 다해 모시고, 한 걸음 한 걸음은 어르신이 결정하십니다. 어르신은 수호자이고 저는 짐꾼일 뿐입니다. 전세기가 오후 한 시에 떠나고 제가 강둑에서 카누와 함께 기다린다고 전해 주세요.
 
 131. HELENA: Kaio, aqui é a Helena. O Tadeu me passou a mensagem de cozinha. O Conselho foi adiado em seis horas, e o general anunciou que vai apresentar o "relatório definitivo" amanhã de manhã. A conta não fecha pra ele, a menos que ele tenha apagado o rio inteiro.
      엘레나: 카이우, 엘레나예요. 타데우가 부엌 말 메시지를 전해 줬어요. 국방회의는 여섯 시간 연기됐고, 장군은 내일 아침 "최종 보고서"를 발표한다고 알렸어요. 그가 강 전체를 지우지 않는 한 그에게도 계산이 안 맞아요.
