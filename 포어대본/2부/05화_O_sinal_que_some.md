@@ -233,11 +233,11 @@
 066. CAPITÃO BETO: Toma, rapaz. Mas fala devagar, porque o homem do outro lado fala rápido e não gosta de brincadeira.
      베투 선장: 받게, 젊은이. 하지만 천천히 말해, 저쪽 남자는 빨리 말하고 농담을 싫어하니까.
 
-067. KAIO: Boa tarde, base. Meu nome é Kaio Mendonça, eu sou comprador de equipamento do Rio de Janeiro, e estou aqui pra ver as máquinas que vocês mostraram na proposta. Se o patrão quiser um documento, eu mostro assim que chegar.
-     카이우: 안녕하세요, 기지. 제 이름은 카이우 멘돈사, 리우 데 자네이루에서 온 장비 구매자이고, 제안서에서 보여 준 기계들을 보러 왔습니다. 사장님이 서류를 원하시면 도착하는 대로 보여 드리겠습니다.
+067. KAIO: Boa tarde, base. Meu nome é Caio Matos, eu sou comprador de equipamento do Rio de Janeiro, e estou aqui pra ver as máquinas que vocês mostraram na proposta. Se o patrão quiser um documento, eu mostro assim que chegar.
+     카이우: 안녕하세요, 기지. 제 이름은 카이우 마투스, 리우 데 자네이루에서 온 장비 구매자이고, 제안서에서 보여 준 기계들을 보러 왔습니다. 사장님이 서류를 원하시면 도착하는 대로 보여 드리겠습니다.
 
-068. CELSO: Mendonça. Tá anotado. Pode seguir viagem, mas leve os documentos na mão quando desembarcar. E não tire foto de nada, que o celular fica comigo até o fim da visita.
-     세우수: 멘돈사. 적었소. 항해를 계속하시오, 하지만 하선할 때 서류는 손에 들고 오시오. 그리고 아무것도 사진 찍지 마시오, 방문이 끝날 때까지 휴대폰은 내가 맡겠소.
+068. CELSO: Matos. Tá anotado. Pode seguir viagem, mas leve os documentos na mão quando desembarcar. E não tire foto de nada, que o celular fica comigo até o fim da visita.
+     세우수: 마투스. 적었소. 항해를 계속하시오, 하지만 하선할 때 서류는 손에 들고 오시오. 그리고 아무것도 사진 찍지 마시오, 방문이 끝날 때까지 휴대폰은 내가 맡겠소.
 
 069. KAIO: Entendi. Obrigado pela recepção, base. Câmbio e desligo.
      카이우: 알겠습니다. 환영해 주셔서 감사합니다, 기지. 교신 끝.
@@ -282,8 +282,8 @@
 
 
 ### 장면 7 — 비스타 보아 에스페란사 선착장, 이튿날 아침 (채굴 마을에 도착하고 세우수가 카이우의 위장 신분을 시험한다)
-082. CELSO: Então você é o Mendonça. Eu sou o Celso, o gerente daqui. Primeiro as regras da casa: celular fica comigo, mochila passa pela revista, e quem tira foto sem pedir sai da vila a pé.
-     세우수: 그러니까 당신이 멘돈사로군. 나는 여기 관리인 세우수요. 먼저 이곳 규칙이오. 휴대폰은 내가 맡고 배낭은 검사받고 허락 없이 사진 찍는 사람은 걸어서 마을을 떠나게 되오.
+082. CELSO: Então você é o Matos. Eu sou o Celso, o gerente daqui. Primeiro as regras da casa: celular fica comigo, mochila passa pela revista, e quem tira foto sem pedir sai da vila a pé.
+     세우수: 그러니까 당신이 마투스로군. 나는 여기 관리인 세우수요. 먼저 이곳 규칙이오. 휴대폰은 내가 맡고 배낭은 검사받고 허락 없이 사진 찍는 사람은 걸어서 마을을 떠나게 되오.
 
 083. KAIO: Bom dia, seu Celso. Eu não tenho problema com regra. Aqui está o celular, a mochila, e o meu RG. Eu só peço que o senhor devolva o telefone antes do almoço, que eu preciso responder o meu fornecedor.
      카이우: 안녕하세요, 세우수 씨. 규칙은 문제없습니다. 휴대폰, 배낭, 신분증 여기 있어요. 점심 전에 전화기를 돌려주시길 부탁드려요, 공급업체에 답해야 하거든요.
@@ -318,8 +318,8 @@
 093. KAIO: Um homem de confiança em Santarém. Entendi. Eu não vou perguntar o nome dele, não se preocupe. Eu só quero saber se ele também vende equipamento, porque um fornecedor só resolveria o meu problema todo.
      카이우: 산타렝의 믿을 만한 사람이군요. 알겠습니다. 이름은 묻지 않을게요, 걱정 마세요. 그 사람이 장비도 파는지만 알고 싶어요, 공급업체 하나면 제 문제가 다 해결되니까요.
 
-094. CELSO: Cuidado com a curiosidade, Mendonça. Um homem de olho aberto vive mais do que um homem de língua solta. Mas olha, de repente eu te apresento, se o negócio for bom e o preço também.
-     세우수: 호기심을 조심하시오, 멘돈사. 경계하는 사람이 입이 가벼운 사람보다 오래 사오. 하지만 보시오, 거래도 좋고 가격도 좋으면 어쩌면 소개해 줄 수도 있소.
+094. CELSO: Cuidado com a curiosidade, Matos. Um homem de olho aberto vive mais do que um homem de língua solta. Mas olha, de repente eu te apresento, se o negócio for bom e o preço também.
+     세우수: 호기심을 조심하시오, 마투스. 경계하는 사람이 입이 가벼운 사람보다 오래 사오. 하지만 보시오, 거래도 좋고 가격도 좋으면 어쩌면 소개해 줄 수도 있소.
 
 
 ### 장면 8 — 채굴 마을 안, 오후 (카이우가 마을을 둘러보며 방해 장치와 위성 접시를 눈여겨본다)
@@ -347,8 +347,8 @@
 102. KAIO: Um técnico de óculos. Eu fico imaginando a cara dele, subindo o rio com uma caixa de ferramentas e um colete salva-vidas. Deve ser sem noção como eu, que subi de sapato novo.
      카이우: 안경 쓴 기술자라니. 공구함과 구명조끼를 들고 강을 올라오는 그의 얼굴이 상상돼요. 새 신발로 올라온 저처럼 눈치가 없을 것 같네요.
 
-103. CELSO: Aqui ninguém anda de sapato novo, Mendonça. Sapato bom morre na primeira semana, e a gente vive de bota emprestada. Mas fica sossegado, depois eu te arranjo uma.
-     세우수: 여기선 아무도 새 신발을 안 신소, 멘돈사. 좋은 신발은 첫 주에 죽고 우린 빌린 장화로 사오. 걱정 마시오, 나중에 하나 구해 주겠소.
+103. CELSO: Aqui ninguém anda de sapato novo, Matos. Sapato bom morre na primeira semana, e a gente vive de bota emprestada. Mas fica sossegado, depois eu te arranjo uma.
+     세우수: 여기선 아무도 새 신발을 안 신소, 마투스. 좋은 신발은 첫 주에 죽고 우린 빌린 장화로 사오. 걱정 마시오, 나중에 하나 구해 주겠소.
 
 104. KAIO: Já ganhei uma bota do Capitão Beto, então o meu pé está de boa. Mas obrigado pelo gesto, seu Celso. A gente já está fazendo amizade.
      카이우: 이미 베투 선장님한테 장화를 받아서 제 발은 괜찮아요. 하지만 호의 감사합니다, 세우수 씨. 우리 벌써 친해지고 있네요.
@@ -359,8 +359,8 @@
 106. KAIO: Jacaré? Meu Deus, minha mãe ia me perguntar se eu estou comendo direito. Eu vou fotografar o prato, mas o senhor está com o meu celular, então vou ter que memorizar o sabor.
      카이우: 악어요? 세상에, 어머니가 제대로 먹고 있냐고 물으시겠네요. 접시를 찍고 싶지만 제 폰은 세우수 씨가 갖고 계시니 맛으로 기억해야겠어요.
 
-107. CELSO: Boa piada, Mendonça. Vamos. E pega leve com a farinha, que ela aqui é forte e o seu estômago de cidade grande vai reclamar.
-     세우수: 좋은 농담이오, 멘돈사. 갑시다. 그리고 파리냐는 살살 드시오, 여기 건 독해서 대도시 위장이 불평할 거요.
+107. CELSO: Boa piada, Matos. Vamos. E pega leve com a farinha, que ela aqui é forte e o seu estômago de cidade grande vai reclamar.
+     세우수: 좋은 농담이오, 마투스. 갑시다. 그리고 파리냐는 살살 드시오, 여기 건 독해서 대도시 위장이 불평할 거요.
 
 
 ### 장면 9 — 마을 숙소, 밤 (카이우가 몰래 암호 문자를 보낼 방법을 찾고, 엘레나가 연락 두절에 대응한다)
@@ -402,8 +402,8 @@
 
 
 ### 장면 10 — 마을 숙소와 선착장, 이틀 뒤 아침 (카이우가 마을을 떠나며 암호 문자를 보내고, 다음 목적지가 정해진다)
-120. CELSO: Mendonça, acordou cedo. Eu vi a luz do seu quarto acesa até meia-noite. O senhor está com insônia ou com dor de consciência?
-     세우수: 멘돈사, 일찍 일어났군. 방 불이 자정까지 켜져 있는 걸 봤소. 불면증이오, 아니면 양심의 가책이오?
+120. CELSO: Matos, acordou cedo. Eu vi a luz do seu quarto acesa até meia-noite. O senhor está com insônia ou com dor de consciência?
+     세우수: 마투스, 일찍 일어났군. 방 불이 자정까지 켜져 있는 걸 봤소. 불면증이오, 아니면 양심의 가책이오?
 
 121. KAIO: Insônia mesmo, seu Celso. Eu penso demais em orçamento. Quando a conta não fecha, eu não consigo dormir, e ontem a conta das máquinas me deixou sem sono.
      카이우: 정말 불면이에요, 세우수 씨. 예산 생각을 너무 많이 해서요. 계산이 안 맞으면 잠이 안 오는데, 어제는 기계 값 때문에 잠이 달아났어요.

@@ -1,6 +1,6 @@
 # 9부 8화 — O relato sem emenda (이음매 없는 진술)
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아(ABIN 본부 국장실·감찰 면담실·구내식당·지하 주차장), 카이우의 집 근처 바  · 시점/날짜: 9부 2막 중반, 7화 다음 날 새벽부터 밤까지 하루
+> - 무대: 브라질리아(ABIN 본부 팀장실·감찰 면담실·구내식당·지하 주차장), 카이우의 집 근처 바  · 시점/날짜: 9부 2막 중반, 7화 다음 날 새벽부터 밤까지 하루
 > - 등장인물: KAIO, HELENA, TADEU, JÚLIA, BRUNO, ORESTES, FAUSTO, NEIDE(전화)
 > - 난이도: B1~B2 · 첩보 기술: 자금 추적 체크포인트(pontos de controle do rastreio financeiro) — 출발·중간·도착 지점마다 금액이 맞는지 대조해, 위장 회사 계좌에서 몰래 얹힌 소액 이체를 찾아내는 방법 · 일상 대화 장면: 2번(타데우·줄리아와 점심, 정치 농담/구어체), 7번(바에서 축구 중계 논쟁)
 > - 말투·방언 포인트: 카이우=리우 말투(caraca, pô, mermão는 친구에게만), 엘레나=미나스(uai, trem, nó), 타데우=페르남부쿠(oxente, visse?), 파우스투=차갑고 정확한 표준어, 브루누=경찰 출신의 직설적인 말투. 심문은 대사와 심리로만 다루며 신체적 강압은 없고, 장시간 면담이라는 압박에 대한 비판적 시선을 담음.
@@ -28,7 +28,7 @@
 
 ## 대본
 
-### 장면 1 — ABIN, sala da diretoria — madrugada (엘레나와 타데우가 거점 임대료의 돈 흐름을 짚고 면담을 준비시킨다)
+### 장면 1 — ABIN, sala da chefia — madrugada (엘레나와 타데우가 거점 임대료의 돈 흐름을 짚고 면담을 준비시킨다)
 
 001. HELENA: Obrigada por vir cedo, Kaio. O Tadeu me contou sobre a frase do pão, e antes de eu repassar o que vai acontecer às nove horas, ele trouxe uma coisa que muda o clima da conversa. Tadeu, mostra.
      엘레나: 일찍 와 줘서 고마워, 카이우. 타데우가 빵 문장 얘기를 해 줬고, 9시에 벌어질 일을 짚기 전에 대화 분위기를 바꿀 게 하나 있어. 타데우, 보여 줘.
@@ -58,13 +58,13 @@
      타데우: 정확해요. 그리고 계좌 명의자는 니테로이에 사는 여성으로 빵집에서 일해요. 그녀가 끝인지 또 하나의 고리인지는 모르지만, 빵집이라는 말에 빵 문장 때문에 소름이 돋았어요.
 
 010. KAIO: Tadeu, eu preciso dizer isso em voz alta antes de a senhora Helena dizer por mim: eu não fiz essa transferência. Eu não tenho acesso à conta da fachada, e a minha senha nunca entrou lá.
-     카이우: 타데우, 엘레나 국장님이 대신 말씀하시기 전에 제가 소리 내어 해야 할 말이 있어요. 저는 그 이체를 하지 않았어요. 위장 회사 계좌 접근 권한이 없고 제 비밀번호는 거기 들어간 적이 없어요.
+     카이우: 타데우, 엘레나 팀장님이 대신 말씀하시기 전에 제가 소리 내어 해야 할 말이 있어요. 저는 그 이체를 하지 않았어요. 위장 회사 계좌 접근 권한이 없고 제 비밀번호는 거기 들어간 적이 없어요.
 
 011. HELENA: Eu sei, e o Tadeu já conferiu quem tem acesso. Mas isso é exatamente o tipo de pergunta que o Dr. Fausto vai fazer, e eu quero que você responda com os fatos que a gente tem, não com os que a gente gostaria de ter.
      엘레나: 알아, 타데우가 이미 누가 접근 권한이 있는지 확인했어. 하지만 그게 바로 파우스투 박사가 할 질문이고, 나는 네가 우리가 바라는 사실이 아니라 가진 사실로 답하길 바라.
 
-012. KAIO: Eu entendi. Então a minha linha do tempo da segunda-feira fica assim: sete e dez, saí de casa; sete e quarenta, cheguei na Asa Norte com a Júlia; sete e quarenta e cinco, achei o arranhão na porta. Está tudo neste papel.
-     카이우: 알겠어요. 그럼 월요일 제 시간표는 이래요. 7시 10분 집을 나섰고, 7시 40분 줄리아와 아사 노르치에 도착했고, 7시 45분 문에서 긁힌 자국을 발견했어요. 전부 이 종이에 있어요.
+012. KAIO: Eu entendi. Então a minha linha do tempo da segunda-feira fica assim: sete e dez, saí de casa; sete e quarenta, cheguei no Lago Norte com a Júlia; sete e quarenta e cinco, achei o arranhão na porta. Está tudo neste papel.
+     카이우: 알겠어요. 그럼 월요일 제 시간표는 이래요. 7시 10분 집을 나섰고, 7시 40분 줄리아와 라구 노르치에 도착했고, 7시 45분 문에서 긁힌 자국을 발견했어요. 전부 이 종이에 있어요.
 
 013. HELENA: Bom começo, mas eu vou apagar o papel depois, porque papel de preparação é arma pra quem encontrar. Você repassa duas vezes e guarda na memória, uai. E separa fato de impressão: "vi a porta arranhada" é fato, "acho que foi alguém de dentro" é impressão.
      엘레나: 좋은 시작이지만 나중에 그 종이는 지울 거야, 준비용 종이는 찾는 사람에게 무기가 되니까. 두 번 되짚고 머릿속에 넣어. 그리고 사실과 인상을 구분해. "문에 긁힌 자국을 봤다"는 사실이고 "내부인 같다"는 인상이야.
@@ -72,8 +72,8 @@
 014. KAIO: E se ele me perguntar sobre as transferências, o que eu falo? Porque eu sei que tem mais um detalhe que me incomoda, o nome da padaria, e eu tenho medo de preencher o silêncio dele com palpite.
      카이우: 이체에 대해 물으면 뭐라고 해요? 신경 쓰이는 게 하나 더 있는데 빵집 이름이고, 그의 침묵을 추측으로 채울까 봐 걱정돼요.
 
-015. HELENA: Você diz o que viu e o que não viu, e para o resto diz: "Não tenho autorização para falar sobre isso, peça à diretora". A bola volta para mim. E uma coisa dura: eu não vou contar ao Fausto sobre a armadilha do canário, e você também não conta.
-     엘레나: 본 것과 못 본 것만 말하고 나머지는 "그것에 대해 말할 권한이 없습니다, 국장에게 요청하십시오"라고 해. 공은 나한테 돌아와. 그리고 모진 얘기인데, 나는 파우스투에게 카나리아 함정 얘기를 하지 않을 거고 너도 하지 마.
+015. HELENA: Você diz o que viu e o que não viu, e para o resto diz: "Não tenho autorização para falar sobre isso, peça à chefe". A bola volta para mim. E uma coisa dura: eu não vou contar ao Fausto sobre a armadilha do canário, e você também não conta.
+     엘레나: 본 것과 못 본 것만 말하고 나머지는 "그것에 대해 말할 권한이 없습니다, 팀장에게 요청하십시오"라고 해. 공은 나한테 돌아와. 그리고 모진 얘기인데, 나는 파우스투에게 카나리아 함정 얘기를 하지 않을 거고 너도 하지 마.
 
 016. KAIO: Mas se ele me perguntar diretamente se eu sei de alguma coisa sobre vazamento, eu minto? Eu não sei mentir pra ele sem passar a impressão de que estou escondendo algo.
      카이우: 하지만 유출에 대해 아는 게 있냐고 직접 물으면 거짓말을 해요? 저는 그에게 뭔가 숨기는 인상을 주지 않고는 거짓말을 못 해요.
@@ -141,15 +141,15 @@
      브루누: 실제로 일하는 걸 보는 사람들을 믿고, 댈 이름 셋은 없다고 답했어. 십 초쯤 말없이 날 보더라, 나는 꿋꿋이 버텼고.
 
 037. TADEU: Kaio, uma última pergunta de bastidor: se der tudo errado, e eu espero que não dê, você prefere que eu avise a Luíza pessoalmente ou que a dona Helena faça isso?
-     타데우: 카이우, 마지막으로 뒷얘기 하나. 만약 다 틀어지면, 안 그러길 바라지만, 루이자에게 내가 직접 알릴까 국장님이 알릴까?
+     타데우: 카이우, 마지막으로 뒷얘기 하나. 만약 다 틀어지면, 안 그러길 바라지만, 루이자에게 내가 직접 알릴까 팀장님이 알릴까?
 
 038. KAIO: Se der tudo errado, ela merece ouvir de alguém que gosta dela, e esse alguém é você. Mas não vai dar, Tadeu, porque a gente vai pôr as cartas na mesa na hora certa.
      카이우: 다 틀어지면 그녀를 좋아하는 사람에게서 듣는 게 맞고 그건 너야. 하지만 안 그럴 거야, 타데우, 때가 되면 우리가 패를 모두 까놓을 테니까.
 
 ### 장면 3 — Sala de entrevistas da corregedoria — nove horas (파우스투의 첫 면담, 사실과 시간표)
 
-039. FAUSTO: Bom dia, senhor Mendonça. Sente-se, por favor. A porta está destrancada, como combinado com a diretora, e há água na mesa. Posso gravar a conversa?
-     파우스투: 안녕하십니까, 멘돈사 씨. 앉으세요. 국장님과 약속한 대로 문은 열려 있고 책상에 물이 있습니다. 대화를 녹음해도 되겠습니까?
+039. FAUSTO: Bom dia, senhor Mendonça. Sente-se, por favor. A porta está destrancada, como combinado com a chefe, e há água na mesa. Posso gravar a conversa?
+     파우스투: 안녕하십니까, 멘돈사 씨. 앉으세요. 팀장님과 약속한 대로 문은 열려 있고 책상에 물이 있습니다. 대화를 녹음해도 되겠습니까?
 
 040. KAIO: Pode gravar, doutor. Eu só peço que o senhor me avise antes de qualquer mudança de assunto, porque eu prefiro responder com a cabeça no lugar.
      카이우: 녹음하셔도 됩니다, 박사님. 다만 주제가 바뀌기 전에 알려 주세요, 정신이 제자리일 때 답하고 싶어서요.
@@ -157,8 +157,8 @@
 041. FAUSTO: Aviso, sim, é o meu método. Vamos começar pelo começo: conte-me, em ordem, o que o senhor fez desde que saiu de casa na manhã em que encontrou a porta arranhada.
      파우스투: 알리겠습니다, 그게 제 방식입니다. 처음부터 시작하죠. 문에 긁힌 자국을 발견한 날 아침 집에서 나온 뒤 한 일을 순서대로 말씀해 주세요.
 
-042. KAIO: Saí às sete e dez, peguei o carro, cheguei à Asa Norte às sete e quarenta com a agente Júlia Antunes. Às sete e quarenta e cinco notei o arranhão na fechadura.
-     카이우: 7시 10분에 나와서 차를 타고 7시 40분 줄리아 안투네스 요원과 아사 노르치에 도착했습니다. 7시 45분에 자물쇠의 긁힌 자국을 알아챘습니다.
+042. KAIO: Saí às sete e dez, peguei o carro, cheguei ao Lago Norte às sete e quarenta com a agente Júlia Antunes. Às sete e quarenta e cinco notei o arranhão na fechadura.
+     카이우: 7시 10분에 나와서 차를 타고 7시 40분 줄리아 안투네스 요원과 라구 노르치에 도착했습니다. 7시 45분에 자물쇠의 긁힌 자국을 알아챘습니다.
 
 043. FAUSTO: Notou ou já sabia que ia encontrar? Essa distinção me importa. Há agentes que chegam já cientes do que vão ver, e a surpresa deles é uma encenação bem ensaiada.
      파우스투: 알아챘습니까, 아니면 발견할 줄 이미 알았습니까? 그 구분이 중요합니다. 볼 것을 알고 도착해서 놀라는 건 잘 연습한 연기인 요원도 있으니까요.
@@ -181,8 +181,8 @@
 049. FAUSTO: O senhor separa fato de impressão com notável disciplina. Isso é treinamento, ou é uma preparação feita ontem à noite?
      파우스투: 사실과 인상을 놀랍도록 규율 있게 구분하는군요. 훈련입니까, 아니면 어젯밤에 한 준비입니까?
 
-050. KAIO: É treinamento, doutor, e a diretora Helena ensina isso a todo agente novo desde o primeiro dia. Não é nada que eu tenha inventado agora.
-     카이우: 훈련입니다, 박사님. 엘레나 국장님이 모든 신입에게 첫날부터 가르치는 겁니다. 제가 지금 만든 게 아닙니다.
+050. KAIO: É treinamento, doutor, e a chefe Helena ensina isso a todo agente novo desde o primeiro dia. Não é nada que eu tenha inventado agora.
+     카이우: 훈련입니다, 박사님. 엘레나 팀장님이 모든 신입에게 첫날부터 가르치는 겁니다. 제가 지금 만든 게 아닙니다.
 
 051. FAUSTO: Registro de novo. Mudo de assunto: o senhor tem algum canal de contato fora da instituição com pessoas em Londres, ou em qualquer cidade do Reino Unido?
      파우스투: 다시 기록합니다. 주제를 바꿉니다. 기관 밖에서 런던이나 영국 어느 도시에 있는 사람과 연락하는 경로가 있습니까?
@@ -205,7 +205,7 @@
      엘레나: 어땠어? 문이 열려 있어서 끝부분만 들었는데 숨은 잘 쉬었더라. 물은 마셨어?
 
 057. KAIO: Tomei, dona Helena. Ele fez a mesma pergunta de três jeitos e eu respondi igual três vezes, como a senhora falou. Só que a pergunta sobre Londres me pegou.
-     카이우: 마셨어요, 국장님. 같은 질문을 세 가지로 했고 말씀하신 대로 세 번 똑같이 답했어요. 다만 런던 질문에는 허를 찔렸어요.
+     카이우: 마셨어요, 팀장님. 같은 질문을 세 가지로 했고 말씀하신 대로 세 번 똑같이 답했어요. 다만 런던 질문에는 허를 찔렸어요.
 
 058. HELENA: Ele sabe que a frase foi pra Londres? Não é possível, a menos que o corregedor tenha acesso ao tráfego que o Tadeu monitora, e isso eu duvido.
      엘레나: 문장이 런던으로 갔다는 걸 아나? 감찰관이 타데우가 감시하는 통신에 접근하지 않는 한 불가능한데, 난 그럴 거라 안 믿어.
@@ -231,14 +231,14 @@
 065. KAIO: Vou usar. E se ele insistir? Se ele disser que eu estou me recusando a colaborar?
      카이우: 사용하겠습니다. 그가 고집하면요? 협조를 거부한다고 말하면요?
 
-066. HELENA: Responde que você está colaborando dentro do seu direito de pedir descanso, e que se ele quiser continuar, a diretora estará presente. Aí eu entro na sala, e a conversa muda de tom.
-     엘레나: 쉬겠다는 권리 안에서 협조하고 있고 계속하려면 국장이 동석한다고 답해. 그럼 내가 방에 들어가고 분위기가 달라질 거야.
+066. HELENA: Responde que você está colaborando dentro do seu direito de pedir descanso, e que se ele quiser continuar, a chefe estará presente. Aí eu entro na sala, e a conversa muda de tom.
+     엘레나: 쉬겠다는 권리 안에서 협조하고 있고 계속하려면 팀장이 동석한다고 답해. 그럼 내가 방에 들어가고 분위기가 달라질 거야.
 
 067. HELENA: Kaio, antes de você voltar pra sala, eu quero te dizer que a sua defesa foi boa. Eu já vi gente dar a volta por cima com menos, e você tem mais do que imagina.
      엘레나: 카이우, 방에 돌아가기 전에 네 방어가 좋았다고 말하고 싶어. 그보다 적은 걸로 재기한 사람도 봤는데 넌 생각보다 많이 갖고 있어.
 
 068. KAIO: Obrigado, dona Helena. Mas eu ainda sinto que tudo isso é chover no molhado: o Fausto já decidiu o que quer ouvir, e eu estou só tentando não atrapalhar a conclusão dele.
-     카이우: 감사합니다, 국장님. 하지만 아직도 이 모든 게 같은 말의 반복처럼 느껴져요. 파우스투는 듣고 싶은 걸 이미 정했고 저는 그의 결론에 방해되지 않으려는 거죠.
+     카이우: 감사합니다, 팀장님. 하지만 아직도 이 모든 게 같은 말의 반복처럼 느껴져요. 파우스투는 듣고 싶은 걸 이미 정했고 저는 그의 결론에 방해되지 않으려는 거죠.
 
 ### 장면 5 — Sala de entrevistas — onze horas (두 번째 라운드, 압박과 침묵)
 
@@ -405,13 +405,13 @@
 121. KAIO: Minha mãe resolve isso com uma regra simples: na mesa de domingo, cada um reza do seu jeito, depois todo mundo come do mesmo prato. A fé separa menos do que a panela une.
      카이우: 엄마는 간단한 규칙으로 해결해요. 일요일 식탁에선 각자 방식대로 기도하고 그다음엔 모두 한 접시에서 먹는 거예요. 신앙이 가르는 것보다 냄비가 잇는 게 많죠.
 
-### 장면 8 — ABIN, sala da diretoria — fim da noite (파우스투의 결과와 런던행 결정)
+### 장면 8 — ABIN, sala da chefia — fim da noite (파우스투의 결과와 런던행 결정)
 
 122. HELENA: Kaio, ainda bem que você atendeu. Eu estou na minha sala, e o Fausto acabou de me entregar um resumo preliminar. Sem muita festa: ele não tem nada contra você, mas também não te liberou.
      엘레나: 카이우, 받아 줘서 다행이야. 내 방인데 파우스투가 방금 예비 요약을 줬어. 큰 기쁨은 없어, 널 겨냥한 건 없지만 풀어 주지도 않았어.
 
 123. KAIO: Quer dizer que eu fico em observação, como um paciente que não se sabe doente. Eu esperava isso, mas ouvir da senhora é diferente.
-     카이우: 그러니까 병든 줄 모르는 환자처럼 관찰 대상으로 남는다는 거군요. 예상했지만 국장님께 듣는 건 다르네요.
+     카이우: 그러니까 병든 줄 모르는 환자처럼 관찰 대상으로 남는다는 거군요. 예상했지만 팀장님께 듣는 건 다르네요.
 
 124. HELENA: Também recebi uma mensagem da Maggie Holloway. Ela escreveu em inglês, e eu vou ler na íntegra, porque o português dela ainda tropeça nas preposições.
      엘레나: 매기 홀러웨이의 메시지도 받았어. 영어로 썼고 그녀의 포르투갈어는 아직 전치사에서 걸려 넘어지니 전문을 읽을게.
@@ -426,7 +426,7 @@
      엘레나: 네가 가야 해. 파우스투가 출장을 알면 안 되니 공식 사유는 항공 보안 협력 세미나야. 줄리아를 데려가.
 
 128. KAIO: A Júlia? Ela é nova, dona Helena, e eu não sei se é boa ideia mandar uma agente de seis meses pra uma missão que pode virar um incêndio.
-     카이우: 줄리아요? 신입이에요, 국장님, 여섯 달차 요원을 불길이 될 수 있는 임무에 보내는 게 좋은 생각인지 모르겠어요.
+     카이우: 줄리아요? 신입이에요, 팀장님, 여섯 달차 요원을 불길이 될 수 있는 임무에 보내는 게 좋은 생각인지 모르겠어요.
 
 129. HELENA: Justamente por isso: ela está na versão C, e a versão C não vazou. Se a gente quer saber em quem confiar, o jeito é testar quem não vazou, e ela é a única que a gente consegue provar.
      엘레나: 바로 그래서야. 그 애는 C 버전이고 C는 새지 않았어. 누굴 믿을지 알고 싶다면 안 샌 쪽을 시험해야 하고 증명 가능한 건 그 애뿐이야.
@@ -438,7 +438,7 @@
      엘레나: 알아. 그래서 다른 누구보다 네가 먼저 거기 가길 원해, 매기가 네가 아니라는 걸 증명할 자료를 갖고 있을 수 있거든. 목요일에 출발해.
 
 132. KAIO: Eu vou, dona Helena. Só queria agradecer por tudo hoje, na sala, no corredor, na prova. A senhora é a única pessoa que me fez sentir que eu não estava sozinho.
-     카이우: 가겠습니다, 국장님. 오늘 방에서, 복도에서, 시험에서 모든 것에 감사드리고 싶어요. 제가 혼자가 아니라고 느끼게 해 주신 유일한 분입니다.
+     카이우: 가겠습니다, 팀장님. 오늘 방에서, 복도에서, 시험에서 모든 것에 감사드리고 싶어요. 제가 혼자가 아니라고 느끼게 해 주신 유일한 분입니다.
 
 133. HELENA: Para com isso, que eu fico sem jeito. Vai pra casa, abraça a Luíza e come alguma coisa de verdade, não pastel. Eu aviso o Tadeu das passagens. Boa noite, meu filho.
      엘레나: 그만해, 쑥스러워. 집에 가서 루이자를 안아 주고 파스텔 말고 진짜 음식을 먹어. 타데우에게 항공권은 내가 알릴게. 잘 자, 얘야.

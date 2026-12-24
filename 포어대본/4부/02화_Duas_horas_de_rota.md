@@ -354,7 +354,7 @@
      카이우: 키 큰 회색 머리 아르헨티나 사람이라고요. 이름을 말하거나 명함을 남겼나요?
 
 107. EDMILSON: Disse que se chamava Gustavo, mas pelo que eu vi nos papéis que ele assinou depois, o sobrenome era Ferreyra. Uma assinatura inclinada, de gente que escreve muito.
-     이지미우송: 그링고라고 했고 나중에 서명한 서류를 보니 성은 페레이라였어요. 글을 많이 쓰는 사람 특유의 기울어진 서명이었죠.
+     이지미우송: 구스타보라고 했고 나중에 서명한 서류를 보니 성은 페레이라였어요. 글을 많이 쓰는 사람 특유의 기울어진 서명이었죠.
 
 108. KAIO: Isso é uma ajuda enorme. Ele apareceu mais de uma vez, e mencionou alguém que mandava nele, ou mencionou outros nomes?
      카이우: 큰 도움이 됩니다. 그 사람이 여러 번 왔나요? 그를 부리는 사람이나 다른 이름을 말한 적은요?
@@ -377,10 +377,10 @@
 
 ### 장면 8 — ABIN 회의실, 월요일 오후 (보고와 분석)
 114. KAIO: Chefe, o contador deu três informações importantes: o argentino se chama Gustavo Ferreyra, o grupo fala de um chefe chamado "Vampiro", e existe um pen drive com os lançamentos para Luanda.
-     카이우: 팀장님, 회계사가 중요한 정보 세 가지를 줬어요. 아르헨티나 사람 이름은 그링고 페레이라, 그룹은 '밤피루'라는 대장을 말하고, 루안다 송금 기장이 든 USB가 있다는 거예요.
+     카이우: 팀장님, 회계사가 중요한 정보 세 가지를 줬어요. 아르헨티나 사람 이름은 구스타보 페레이라, 그룹은 '밤피루'라는 대장을 말하고, 루안다 송금 기장이 든 USB가 있다는 거예요.
 
 115. HELENA: Gustavo Ferreyra. Tadeu, esse nome já aparece em algum banco de dados nosso, ou na lista que o parceiro estrangeiro mandou?
-     엘레나: 그링고 페레이라. 타데우, 이 이름이 우리 데이터베이스나 외국 파트너가 보낸 명단에 이미 있어요?
+     엘레나: 구스타보 페레이라. 타데우, 이 이름이 우리 데이터베이스나 외국 파트너가 보낸 명단에 이미 있어요?
 
 116. TADEU: Aparece, chefe, e é o tipo de nome que eu preferia não encontrar. Um instrutor argentino, ex-militar, que treinou segurança privada na Líbia e depois sumiu dos registros públicos.
      타데우: 있어요, 팀장님. 그리고 찾고 싶지 않던 종류의 이름이에요. 아르헨티나 출신 교관이고 전직 군인인데, 리비아에서 민간 경호를 훈련하다 공개 기록에서 사라졌어요.

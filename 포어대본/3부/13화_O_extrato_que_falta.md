@@ -403,8 +403,8 @@
 120. HELENA: Então o inimigo tem dinheiro, paciência e acesso a gente do banco. Vera, me responde com sinceridade: você acha que consegue dar um jeito de proteger o Cássio sem que o Anselmo perceba?
      엘레나: 그럼 적은 돈과 인내와 은행 사람들에 대한 접근이 있군요. 베라, 솔직히 답해 줘요, 안셀무가 눈치채지 못하게 카시우를 보호할 방법을 찾을 수 있을까요?
 
-121. VERA: Posso tentar. Vou pedir a ele que tire uns dias de férias e vá para a casa da irmã, no interior, e eu mesma levo a papelada dele para um cofre de aluguel. Ninguém liga férias a delação.
-     베라: 해 볼 수 있어요. 며칠 휴가를 내서 시골에 있는 누나 집에 가라고 하고 서류는 제가 직접 대여 금고에 넣을게요. 휴가를 밀고와 연결 짓는 사람은 없어요.
+121. VERA: Posso tentar. Vou pedir a ele que tire uns dias de férias e vá para a casa da irmã, em Manaus, e eu mesma levo a papelada dele para um cofre de aluguel. Ninguém liga férias a delação.
+     베라: 해 볼 수 있어요. 며칠 휴가를 내서 마나우스에 있는 누나 집에 가라고 하고 서류는 제가 직접 대여 금고에 넣을게요. 휴가를 밀고와 연결 짓는 사람은 없어요.
 
 122. KAIO: Boa, doutora. Quando eu estava no começo da carreira, o Orestes me falou que a melhor proteção é a rotina: a vida do informante tem que parecer tão chata quanto antes.
      카이우: 좋아요, 박사님. 제가 신입이었을 때 오레스치스 선배가 최고의 보호는 일상이라고 하셨어요. 정보원의 삶은 전과 똑같이 지루해 보여야 한다고요.

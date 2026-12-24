@@ -158,13 +158,13 @@
 042. KAIO: Sem pressa. Eu vou dar uma olhada nos preços e nas mochilas também. Pelo jeito a loja está bem cheia hoje, não é?
      카이우: 천천히 하세요. 가격이랑 배낭도 둘러볼게요. 오늘 가게가 꽤 붐비는 모양이네요, 그렇죠?
 
-043. GUSTAVO: [em portunhol] Buenos días, Leandro. Vengo a buscar o pedido, o número quarenta y dois. Já está tudo pronto, ou falta ainda alguma coisa?
+043. GRINGO: [em portunhol] Buenos días, Leandro. Vengo a buscar o pedido, o número quarenta y dois. Já está tudo pronto, ou falta ainda alguma coisa?
      그링고: [포르투뇰] 안녕, 레안드루. 주문 찾으러 왔어요, 42번. 다 준비됐나요, 아니면 아직 빠진 게 있나요?
 
 044. LEANDRO: Don Gustavo, buen día. Está tudo separado nas caixas. Só falta a assinatura aqui, e o senhor me confirma de novo o endereço para a entrega, por favor.
-     레안드루: 그링고 님, 안녕하세요. 전부 상자에 분류해 뒀습니다. 여기 서명만 하시면 되고요, 배송 주소를 다시 한 번 확인해 주세요.
+     레안드루: 돈 구스타보 님, 안녕하세요. 전부 상자에 분류해 뒀습니다. 여기 서명만 하시면 되고요, 배송 주소를 다시 한 번 확인해 주세요.
 
-045. GUSTAVO: [em portunhol] Ya te lo dije, mas tá bien. O envio vai para o depósito de uma agência de despacho no porto, e de lá a carga sai por barco, sem pressa nenhuma.
+045. GRINGO: [em portunhol] Ya te lo dije, mas tá bien. O envio vai para o depósito de uma agência de despacho no porto, e de lá a carga sai por barco, sem pressa nenhuma.
      그링고: [포르투뇰] 이미 말했지만 좋아요. 배송은 항구의 통관 대행사 창고로 가고, 거기서 배로 나가요. 급할 것 없어요.
 
 046. KAIO: Eu estou ouvindo o homem falar um espanhol misturado com português. Isso quer dizer que ele deve ter morado no Brasil, ou conviveu com brasileiros durante muito tempo.
@@ -173,19 +173,19 @@
 047. TADEU: Eu estou ouvindo você pelo fone, Kaio, mas fala mais baixo, mermão. Você está murmurando e a barraca do lado não é um microfone.
      타데우: 이어폰으로 들려, 카이우. 그래도 작게 말해, 친구야. 중얼거리고 있는데 옆 텐트는 마이크가 아니라고.
 
-048. GUSTAVO: [em portunhol] Oye, brasileiro, essa barraca de quatro pessoas é boa. Eu levei uma igual no ano passado e aguentou uma tormenta inteira.
+048. GRINGO: [em portunhol] Oye, brasileiro, essa barraca de quatro pessoas é boa. Eu levei uma igual no ano passado e aguentou uma tormenta inteira.
      그링고: [포르투뇰] 이봐요, 브라질 분, 그 4인용 텐트 좋아요. 작년에 똑같은 걸 가져갔는데 폭풍 하나를 통째로 견뎠어요.
 
 049. KAIO: É mesmo? Que bom saber, porque eu sou meio sortudo, mas as barracas que eu compro sempre acabam voando. Você faz excursões com frequência?
      카이우: 정말요? 알아서 다행이네요. 저는 운이 좀 있는 편인데, 제가 산 텐트는 늘 날아가 버리거든요. 여행을 자주 다니세요?
 
-050. GUSTAVO: [em portunhol] Trabalho com logística de expedições, amigo. Muita gente, muito material, e pouca paciência. Mas gosto de comprar bem, porque o barato sai caro.
+050. GRINGO: [em portunhol] Trabalho com logística de expedições, amigo. Muita gente, muito material, e pouca paciência. Mas gosto de comprar bem, porque o barato sai caro.
      그링고: [포르투뇰] 탐험 물류 일을 해요, 친구. 사람 많고, 물건 많고, 인내심은 적죠. 그래도 제대로 사는 게 좋아요, 싼 게 비지떡이니까.
 
 051. KAIO: Concordo cem por cento. Então a lição é comprar bem uma vez só, e não duas vezes mal. Obrigado pela dica, e boa viagem na sua expedição.
      카이우: 백 퍼센트 동감이에요. 그러니까 한 번만 제대로 사고, 두 번 허술하게 사지 말라는 거죠. 조언 고마워요, 탐험 잘 다녀오세요.
 
-052. GUSTAVO: [em portunhol] De nada, amigo. Cuide-se, que o vento do sul não perdoa ninguém. Até logo.
+052. GRINGO: [em portunhol] De nada, amigo. Cuide-se, que o vento do sul não perdoa ninguém. Até logo.
      그링고: [포르투뇰] 별말씀을요, 친구. 몸조심해요, 남쪽 바람은 아무도 봐주지 않으니까. 또 봐요.
 
 053. TADEU: Caramba, Kaio, você conversou com o alvo. Era para ficar sem dar na vista, e você fez uma amizade. A chefe vai me matar primeiro, por ter deixado.
@@ -206,7 +206,7 @@
      타데우: 그럼 제대로 해요. 현장 기록의 첫 규칙은 시각, 장소, 본 것, 생각한 것을 그 순서로 칸을 나눠 적는 거예요. 본 것은 사실이고 생각한 것은 추측이라서 절대 섞지 않아요.
 
 058. KAIO: Anotando por voz no celular de turista. Doze e dez, Casa Patagonia, homem de uns trinta anos, jaqueta azul-marinho, mochila preta, entrou depois de mim e saiu antes do Gustavo. Doze e quarenta, esquina da Santa Fe, mesma jaqueta.
-     카이우: 관광객 휴대폰에 음성으로 적고 있어요. 열두 시 십 분, 카사 파타고니아, 서른 살쯤 남자, 감색 재킷, 검은 배낭, 저보다 늦게 들어와서 그링고보다 먼저 나갔어요. 열두 시 사십 분, 산타페 모퉁이, 같은 재킷.
+     카이우: 관광객 휴대폰에 음성으로 적고 있어요. 열두 시 십 분, 카사 파타고니아, 서른 살쯤 남자, 감색 재킷, 검은 배낭, 저보다 늦게 들어와서 구스타보보다 먼저 나갔어요. 열두 시 사십 분, 산타페 모퉁이, 같은 재킷.
 
 059. TADEU: Bom. Agora uma foto, mas sem levantar o aparelho na cara dele. Tira como se estivesse fotografando a vitrine e depois corta a imagem. A foto sem hora e sem local vale menos que uma história contada num bar.
      타데우: 좋아요. 이제 사진인데 그 사람 얼굴에 대고 폰을 들지는 마요. 진열창을 찍는 척하고 나중에 잘라 내요. 시각과 장소가 없는 사진은 술집에서 들은 이야기만도 못해요.

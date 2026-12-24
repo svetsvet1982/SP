@@ -220,8 +220,8 @@
 061. KAIO: Agradeça a ela por mim, e diga que eu rezei também, bem baixinho, para ninguém ver. Aqui o povo é muito católico, e também tem muita igreja evangélica. Todo mundo reza.
      카이우: 저 대신 감사하다고 전해 주시고 저도 아무도 못 보게 아주 조용히 기도했다고 하세요. 여긴 가톨릭 신자가 많고 개신교 교회도 많아요. 모두가 기도해요.
 
-062. NEIDE: Isso é bom, porque o Brasil precisa mesmo de oração, né? Falando nisso, a irmã Lúcia, aquela vizinha evangélica, fez um bolo de milho e mandou uma fatia pra mim. Ficou uma delícia.
-     네이지: 그건 좋은 거야, 브라질은 정말 기도가 필요하잖아, 그치? 말이 나왔으니 말인데, 개신교 이웃 루시아 자매가 옥수수 케이크를 만들어 한 조각 보냈어. 맛있더라.
+062. NEIDE: Isso é bom, porque o Brasil precisa mesmo de oração, né? Falando nisso, a irmã Marlí, aquela vizinha evangélica, fez um bolo de milho e mandou uma fatia pra mim. Ficou uma delícia.
+     네이지: 그건 좋은 거야, 브라질은 정말 기도가 필요하잖아, 그치? 말이 나왔으니 말인데, 개신교 이웃 말리 자매가 옥수수 케이크를 만들어 한 조각 보냈어. 맛있더라.
 
 063. KAIO: Olha só, bolo de milho unindo as igrejas. Aí a senhora retribuiu com o quê? A senhora não deixa ninguém sem resposta.
      카이우: 이것 좀 봐, 옥수수 케이크가 교회들을 이어 주네요. 그래서 엄마는 뭘로 답례하셨어요? 엄마는 아무도 답례 없이 두지 않잖아요.

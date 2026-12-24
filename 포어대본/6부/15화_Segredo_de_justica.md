@@ -59,8 +59,8 @@
 011. DANILO: Chegamos a uma página que me chama a atenção: a anotação do engenheiro com o nome de quem mandou ajustar a medição, datada de três anos atrás. Letra manuscrita, caneta azul, uma assinatura na margem. Isso é ouro processual.
      다닐루: 눈길을 끄는 쪽이 있네요. 측정 조정을 지시한 사람의 이름이 적힌 엔지니어의 메모, 3년 전 날짜입니다. 손글씨, 파란 펜, 여백의 서명. 이건 소송에서 금덩이 같은 증거예요.
 
-012. KAIO: E o relatório de Riad aponta o beneficiário final nomeado numa versão árabe da carta paralela: Rogério Camargo Lins, diretor de contratos de uma autarquia federal. A fonte é uma intérprete, e o grau de confiança está escrito na página.
-     카이우: 리야드 보고서는 이면 합의서 아랍어판에 명시된 최종 수혜자를 지목합니다. 연방 기관 계약국장 호제리우 카마르구 린스입니다. 출처는 통역사이고 신뢰 등급은 그 면에 적혀 있습니다.
+012. KAIO: E o relatório de Riad aponta o beneficiário final nomeado numa versão árabe da carta paralela: Otávio Bastos Lins, diretor de contratos de uma autarquia federal. A fonte é uma intérprete, e o grau de confiança está escrito na página.
+     카이우: 리야드 보고서는 이면 합의서 아랍어판에 명시된 최종 수혜자를 지목합니다. 연방 기관 계약국장 오타비우 바스투스 린스입니다. 출처는 통역사이고 신뢰 등급은 그 면에 적혀 있습니다.
 
 013. RENATO: Eu conheço esse nome de relatórios antigos, e não é de hoje que ele aparece em coisas esquisitas. Mas eu só me pronuncio quando tiver prova concreta e documento assinado, como o senhor trouxe.
      레나투: 그 이름은 오래된 보고서에서 봤고, 수상쩍은 일에 등장하는 게 어제오늘 일이 아닙니다. 하지만 구체적인 증거와 서명된 문서가 있을 때만 입장을 밝힙니다, 카이우 씨가 가져오신 것처럼요.
@@ -133,14 +133,14 @@
 035. BRUNO: Assessor especial do Palácio mexendo na pasta de um caso de contratos de obra? Isso não é bisbilhotice, isso é o Palácio querendo saber quanto a gente já sabe antes de decidir o que fazer com a gente.
      브루누: 궁의 특별 보좌관이 공사 계약 사건 폴더를 만지작거려요? 그건 훔쳐보기가 아니라 궁이 우리를 어떻게 할지 정하기 전에 우리가 얼마나 아는지 알고 싶은 거죠.
 
-036. JÚLIA: E a conexão com o Rogério Camargo Lins, o diretor de contratos? Se esse Edmundo Pacheco tem alguma relação com ele, a coisa muda de tamanho, porque não é mais um funcionário de autarquia.
-     줄리아: 그리고 계약국장 호제리우 카마르구 린스와의 연결은요? 에드문두 파셰쿠가 그와 관계가 있다면 일의 크기가 달라져요, 더는 기관 직원 한 명이 아니니까요.
+036. JÚLIA: E a conexão com o Otávio Bastos Lins, o diretor de contratos? Se esse Edmundo Pacheco tem alguma relação com ele, a coisa muda de tamanho, porque não é mais um funcionário de autarquia.
+     줄리아: 그리고 계약국장 오타비우 바스투스 린스와의 연결은요? 에드문두 파셰쿠가 그와 관계가 있다면 일의 크기가 달라져요, 더는 기관 직원 한 명이 아니니까요.
 
-037. TADEU: Achei três coisas: eles estudaram juntos no mesmo curso de especialização, apareceram juntos em dois eventos de uma associação de empreiteiras, e o Edmundo foi quem indicou o Rogério para a diretoria. Não é de hoje que esses dois andam de braço dado.
-     타데우: 세 가지를 찾았어요. 같은 전문 과정을 함께 다녔고, 건설업 협회 행사 두 곳에 같이 나왔고, 에드문두가 호제리우를 국장직에 추천했어요. 이 둘이 팔짱 끼고 다닌 건 어제오늘 일이 아니에요.
+037. TADEU: Achei três coisas: eles estudaram juntos no mesmo curso de especialização, apareceram juntos em dois eventos de uma associação de empreiteiras, e o Edmundo foi quem indicou o Otávio para a diretoria. Não é de hoje que esses dois andam de braço dado.
+     타데우: 세 가지를 찾았어요. 같은 전문 과정을 함께 다녔고, 건설업 협회 행사 두 곳에 같이 나왔고, 에드문두가 오타비우를 국장직에 추천했어요. 이 둘이 팔짱 끼고 다닌 건 어제오늘 일이 아니에요.
 
-038. KAIO: Então a árvore de decisão é essa: a Alvorada paga, a Pilar disfarça, o Karim recebe o recado, o Rogério é o beneficiário e o Edmundo é quem cuida de que nada atrapalhe a engrenagem. Isso é um quebra-cabeça de poder, não de obras.
-     카이우: 그럼 구도는 이래요. 알보라다가 지급하고, 필라르가 위장하고, 카림이 전갈을 받고, 호제리우가 수혜자이고, 에드문두가 아무것도 톱니바퀴를 방해하지 않게 챙겨요. 공사가 아니라 권력의 퍼즐이에요.
+038. KAIO: Então a árvore de decisão é essa: a Alvorada paga, a Pilar disfarça, o Karim recebe o recado, o Otávio é o beneficiário e o Edmundo é quem cuida de que nada atrapalhe a engrenagem. Isso é um quebra-cabeça de poder, não de obras.
+     카이우: 그럼 구도는 이래요. 알보라다가 지급하고, 필라르가 위장하고, 카림이 전갈을 받고, 오타비우가 수혜자이고, 에드문두가 아무것도 톱니바퀴를 방해하지 않게 챙겨요. 공사가 아니라 권력의 퍼즐이에요.
 
 039. TADEU: Eu sei que a parte que vem agora vai deixar a doutora Helena com enxaqueca, mas eu sou obrigado a falar. O mesmo usuário abriu, às oito e quinze desta manhã, o sistema de pedidos judiciais de uma corte superior.
      타데우: 이어지는 부분은 엘레나 박사님에게 편두통을 줄 테지만 말해야 해요. 같은 사용자가 오늘 아침 8시 15분에 상급 법원의 사법 청구 시스템을 열었어요.

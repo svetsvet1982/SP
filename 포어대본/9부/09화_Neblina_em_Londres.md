@@ -68,7 +68,7 @@
      카이우: 가방 찾으러 가자, 그리고 지금부터는 단둘이 있을 때만 포르투갈어로 말해. 공공장소에선 영어가 코트처럼 우리를 덮어 줘.
 
 014. JÚLIA: Entendi. E o celular? A dona Helena disse pra gente usar só o aparelho descartável, e deixar o comum desligado, dentro da bolsa fechada.
-     줄리아: 알겠어요. 휴대폰은요? 국장님이 일회용 기기만 쓰고 일반 폰은 꺼서 닫힌 가방에 두라고 하셨어요.
+     줄리아: 알겠어요. 휴대폰은요? 팀장님이 일회용 기기만 쓰고 일반 폰은 꺼서 닫힌 가방에 두라고 하셨어요.
 
 015. KAIO: Exatamente, e o descartável só liga em lugar aberto, nunca no hotel, nunca na mesa do café. É regra de ouro que eu ouvi no meu primeiro dia de academia.
      카이우: 맞아, 그리고 일회용은 열린 장소에서만 켜고 호텔이나 카페 테이블에선 절대 안 켜. 아카데미 첫날 들은 황금률이야.
@@ -271,7 +271,7 @@
      줄리아: 두 시간 안에 제가 나타나지 않으면요?
 
 079. KAIO: Aí eu ligo pra Maggie, que tem o seu número, e depois pra dona Helena. Mas você vai aparecer, porque eu sei que você fez tudo certo até agora.
-     카이우: 그럼 네 번호를 아는 매기에게, 그다음 엘레나 국장님께 전화할게. 하지만 넌 나타날 거야, 지금까지 다 잘했다는 걸 아니까.
+     카이우: 그럼 네 번호를 아는 매기에게, 그다음 엘레나 팀장님께 전화할게. 하지만 넌 나타날 거야, 지금까지 다 잘했다는 걸 아니까.
 
 ### 장면 6 — Margem sul do Tâmisa — meio-dia e meia (브러시 패스 실행)
 
@@ -406,10 +406,10 @@
      타데우: 사진 보내, 보정 프로그램이 있어. 필체라면 기관의 샘플 은행과 비교할게. 시간이 걸리니 자고, 아침에 알릴게.
 
 122. KAIO: Tadeu, mais uma coisa: ninguém no Brasil fica sabendo do "Professor" por enquanto, nem a Helena, até a gente ter um nome com prova. Se vazar, o canário morre.
-     카이우: 타데우, 하나 더. 지금은 브라질의 누구도 "교수님"을 알면 안 돼, 증거 있는 이름이 생길 때까지 엘레나 국장님도. 새면 카나리아가 죽어.
+     카이우: 타데우, 하나 더. 지금은 브라질의 누구도 "교수님"을 알면 안 돼, 증거 있는 이름이 생길 때까지 엘레나 팀장님도. 새면 카나리아가 죽어.
 
 123. TADEU: Nem a Helena? Kaio, eu confio nela, e ela vai querer saber, e vai ficar uma fera se descobrir que eu escondi. Mas tá bom, eu fico de molho até amanhã.
-     타데우: 국장님도요? 카이우, 난 국장님을 믿고 알고 싶어 하실 텐데 내가 숨긴 걸 알면 불같이 화낼 거야. 하지만 알았어, 내일까지 잠잠히 있을게.
+     타데우: 팀장님도요? 카이우, 난 팀장님을 믿고 알고 싶어 하실 텐데 내가 숨긴 걸 알면 불같이 화낼 거야. 하지만 알았어, 내일까지 잠잠히 있을게.
 
 124. KAIO: Obrigado, irmão. É só até a gente fechar essa pista. Eu prometo que a primeira pessoa a saber vai ser ela, antes de qualquer corregedor, antes de qualquer outro.
      카이우: 고마워, 형제. 이 단서를 마무리할 때까지만이야. 그녀가 어떤 감찰관보다, 누구보다 먼저 알게 될 거라고 약속해.
@@ -456,7 +456,7 @@
      엘레나: [영어로] 카이우, 지켜보는 이에게 줄이 불분명하도록 영어로 보냅니다. 한 시간 전 파우스투가 제 방에 있었고 출장을 알고 있어요.
 
 138. KAIO: Dona Helena, que susto. A senhora está me ligando em plena madrugada de Londres. O Fausto sabe de tudo? Como é que ele descobriu, se só a senhora e o Tadeu sabiam?
-     카이우: 국장님, 놀랐어요. 런던의 한밤중에 전화하시다니요. 파우스투가 다 알아요? 국장님과 타데우만 알았는데 어떻게 알았죠?
+     카이우: 팀장님, 놀랐어요. 런던의 한밤중에 전화하시다니요. 파우스투가 다 알아요? 팀장님과 타데우만 알았는데 어떻게 알았죠?
 
 139. HELENA: Não sei, Kaio, e é isso que me assusta. [em inglês] Someone told him. And whoever told him is closer to us than we want to admit. Come home on Sunday, as planned. Trust no one else.
      엘레나: 모르겠어, 카이우, 그게 날 두렵게 해. [영어로] 누군가 그에게 알렸어. 그리고 알린 사람은 우리가 인정하고 싶은 것보다 우리에게 더 가까워. 계획대로 일요일에 돌아와. 다른 누구도 믿지 마.

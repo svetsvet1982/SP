@@ -186,8 +186,8 @@
 051. KAIO: Pega bem, a senhorita. A minha avó era de Madureira, me criou nas férias inteiras, e eu juro que ela me ensinou mais a falar que a escola, mesmo sem nunca ter lido um livro.
      카이우: 예리하시네요, 아가씨. 할머니가 마두레이라 분이라 방학 내내 저를 키우셨고, 책 한 권 읽은 적 없는데도 학교보다 말하는 법을 더 가르쳐 주셨어요.
 
-052. BIANCA: Eu gosto de gente que fala da avó sem vergonha. A minha me criou sozinha em Campinas, e é por causa dela que eu tenho pavor de ser pobre outra vez.
-     비앙카: 할머니 얘기를 부끄럼 없이 하는 사람이 좋아요. 저는 엄마가 캄피나스에서 혼자 키웠고, 그래서 다시 가난해지는 게 너무 무서워요.
+052. BIANCA: Eu gosto de gente que fala da avó sem vergonha. A minha avó me ajudou a criar, quase sozinha, em Sorocaba, e é por causa dela que eu tenho pavor de ser pobre outra vez.
+     비앙카: 할머니 얘기를 부끄럼 없이 하는 사람이 좋아요. 저는 할머니가 소로카바에서 거의 혼자 키우다시피 해 주셨고, 그래서 다시 가난해지는 게 너무 무서워요.
 
 053. KAIO: Isso eu entendo. Medo de passar necessidade é o motor de metade das pessoas que eu conheço, inclusive eu. Mas você não parece alguém que vai voltar para o ponto de partida.
      카이우: 그건 이해해요. 궁핍해질까 두려운 건 제가 아는 사람 절반의 동력이고 저도 그래요. 하지만 당신은 출발점으로 돌아갈 사람 같지 않아요.
@@ -483,14 +483,14 @@
 146. BIANCA: E qual é a solução, então? Porque eu não tenho para onde ir. Se eu voltar para o apartamento, tem o porteiro, a câmera e o carro dele na esquina. Se eu ficar no hall, ele manda alguém. Você diz tudo isso com tanta calma que parece que eu estou sendo ridícula de pedir qualquer coisa.
      비앙카: 그럼 해법이 뭐예요? 저는 갈 데가 없어요. 아파트로 돌아가면 수위, 카메라, 길모퉁이에 그의 차가 있고, 로비에 있으면 사람을 보낼 거예요. 당신은 이 모든 걸 너무 차분하게 말해서 제가 뭔가 부탁하는 게 우스운 일처럼 느껴져요.
 
-147. KAIO: Você não é ridícula, você é uma pessoa pedindo abrigo, e abrigo é pedido legítimo. A solução é a Helena. Ela tem um quarto no sexto andar, no nome dela, e uma colega de viagem dessa noite, a delegada Simone, que está hospedada no mesmo hotel. Vocês duas, uma mulher que você nunca viu e uma policial, passam a noite no mesmo andar, e eu não apareço em lugar nenhum.
-     카이우: 우스운 게 아니에요, 쉼터를 청하는 사람이고 그건 정당한 요청이에요. 해법은 엘레나예요. 6층에 그녀 이름으로 방이 있고 오늘 밤 같은 호텔에 묵는 시모니 경감도 있어요. 처음 보는 여성과 경찰이 같은 층에서 밤을 보내고 저는 어디에도 나타나지 않아요.
+147. KAIO: Você não é ridícula, você é uma pessoa pedindo abrigo, e abrigo é pedido legítimo. A solução é a Helena. Ela tem um quarto no sexto andar, no nome dela, e uma amiga minha, a Simone, advogada, que está hospedada no mesmo hotel. Vocês duas, uma mulher que você nunca viu e uma advogada de confiança, passam a noite no mesmo andar, e eu não apareço em lugar nenhum.
+     카이우: 우스운 게 아니에요, 쉼터를 청하는 사람이고 그건 정당한 요청이에요. 해법은 엘레나예요. 6층에 그녀 이름으로 방이 있고 오늘 밤 같은 호텔에 묵는 제 친구인 변호사 시모니도 있어요. 처음 보는 여성과 변호사가 같은 층에서 밤을 보내고 저는 어디에도 나타나지 않아요.
 
-148. BIANCA: Uma policial? Você me quer entregar para a polícia? Caio, se o Rodrigo souber que eu estive perto de polícia, ele me destrói, e a minha irmã paga junto. Eu não confio nesse tipo de ajuda, eu já vi o que acontece com quem vai à delegacia aqui em São Paulo e volta pior do que foi.
-     비앙카: 경찰이요? 저를 경찰에 넘기려는 거예요? 로드리구가 제가 경찰 근처에 있었다는 걸 알면 저를 망가뜨리고 제 동생도 같이 대가를 치러요. 그런 도움은 못 믿어요, 이곳 상파울루에서 경찰서에 갔다가 더 나빠져서 돌아온 사람들을 봤어요.
+148. BIANCA: Uma advogada? Você me quer entregar para um escritório de processo? Caio, se o Rodrigo souber que eu procurei advogado, ele me destrói, e a minha irmã paga junto. Eu não confio nesse tipo de ajuda, eu já vi o que acontece com quem procura advogado aqui em São Paulo e volta pior do que foi.
+     비앙카: 변호사요? 저를 소송 사무실에 넘기려는 거예요? 로드리구가 제가 변호사를 찾았다는 걸 알면 저를 망가뜨리고 제 동생도 같이 대가를 치러요. 그런 도움은 못 믿어요, 이곳 상파울루에서 변호사를 찾았다가 더 나빠져서 돌아온 사람들을 봤어요.
 
-149. KAIO: Ninguém te entrega a ninguém, ouviu? A Simone está aqui como colega minha de trabalho e não vai abrir boletim, não vai anotar o seu nome em livro nenhum. Vocês vão tomar chá de camomila e conversar sobre qualquer outra coisa. Você escolhe tudo, inclusive sair pela porta quando quiser, e eu te dou a minha palavra de que a porta não vai estar trancada.
-     카이우: 아무도 당신을 누구에게도 넘기지 않아요, 알겠죠? 시모니는 제 동료로 이곳에 있고 신고서도 쓰지 않고 어떤 장부에도 당신 이름을 적지 않아요. 둘이 캐모마일 차를 마시며 다른 얘기를 하게 될 거예요. 모든 걸 당신이 선택하고 원하면 언제든 문으로 나갈 수 있어요, 문은 잠겨 있지 않을 거라고 약속해요.
+149. KAIO: Ninguém te entrega a ninguém, ouviu? A Simone está aqui como amiga minha, não como advogada de ninguém, e não vai abrir processo, não vai anotar o seu nome em livro nenhum. Vocês vão tomar chá de camomila e conversar sobre qualquer outra coisa. Você escolhe tudo, inclusive sair pela porta quando quiser, e eu te dou a minha palavra de que a porta não vai estar trancada.
+     카이우: 아무도 당신을 누구에게도 넘기지 않아요, 알겠죠? 시모니는 제 친구로 이곳에 있지 누구의 변호사로 있는 게 아니라서 소송도 열지 않고 어떤 장부에도 당신 이름을 적지 않아요. 둘이 캐모마일 차를 마시며 다른 얘기를 하게 될 거예요. 모든 걸 당신이 선택하고 원하면 언제든 문으로 나갈 수 있어요, 문은 잠겨 있지 않을 거라고 약속해요.
 
 150. BIANCA: Você promete mesmo, a porta aberta? Todo mundo que me ofereceu abrigo antes queria alguma coisa em troca, uma noite, uma assinatura, um favor que nunca terminava. Eu me acostumei a procurar o preço em cada gentileza, e é cansativo achar o preço e ver que a pessoa tem razão de cobrar.
      비앙카: 정말 약속하는 거예요, 열린 문? 전에 쉼터를 제안한 사람들은 모두 대가를 원했어요, 하룻밤이나 서명이나 끝나지 않는 부탁이요. 모든 친절에서 값을 찾는 데 익숙해졌고, 값을 찾았는데 상대가 청구할 만하다는 걸 확인하는 건 정말 피곤해요.

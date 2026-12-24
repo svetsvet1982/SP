@@ -364,13 +364,13 @@
      오레스치스: 아들아, 네 목소리를 들으니 기쁘구나. 마나우스는 습하다고들 하지만, 나는 늘 습기란 도시가 일을 너무 많이 해서 흘리는 땀이라고 생각했단다.
 
 110. KAIO: Seu Orestes, que saudade, o senhor sempre com uma frase pra cada clima, e hoje eu estou precisando de uma pra dar certo amanhã, na segunda entrevista com o cara.
-     카이우: 오레스치스 선생님, 보고 싶었어요. 기후마다 문장이 하나씩 있으시네요. 오늘은 내일 그 사람과 하는 두 번째 면담이 잘되도록 문장이 필요해요.
+     카이우: 오레스치스 선배님, 보고 싶었어요. 기후마다 문장이 하나씩 있으시네요. 오늘은 내일 그 사람과 하는 두 번째 면담이 잘되도록 문장이 필요해요.
 
 111. ORESTES: Ouvi dizer que você está de cobertura, e eu te dou a mais antiga que conheço: a pessoa que mente bem é a que não precisa lembrar da mentira, porque ela mora dentro dela.
      오레스치스: 네가 커버 중이라고 들었다. 내가 아는 가장 오래된 문장을 주마. 거짓말을 잘하는 사람은 거짓말을 기억할 필요가 없는 사람이야. 거짓말이 그 안에 살고 있으니까.
 
 112. KAIO: Mas isso é perigoso, não é, seu Orestes? Morar na mentira tem preço, e eu não quero chegar em casa e não lembrar mais qual das versões é a minha.
-     카이우: 하지만 그건 위험하지 않나요, 선생님? 거짓말 속에 살면 대가가 있고, 집에 돌아와서 어느 버전이 내 것인지 잊고 싶지 않아요.
+     카이우: 하지만 그건 위험하지 않나요, 선배님? 거짓말 속에 살면 대가가 있고, 집에 돌아와서 어느 버전이 내 것인지 잊고 싶지 않아요.
 
 113. ORESTES: Por isso eu falei de dentro dela, e não de dentro de você, meu filho: a cobertura é uma roupa, a gente veste, a gente tira, e a pele continua sendo a nossa.
      오레스치스: 그래서 네 안이 아니라 그 안에 산다고 한 거란다, 아들아. 커버는 옷이야. 입고, 벗고, 피부는 여전히 우리 것이지.
@@ -382,7 +382,7 @@
      오레스치스: 하하하, 타데우와 개라니, 그 아이는 재능이 있구나. 그리고 말이다, 타데우가 말해 주길 엘레나가 새 소식을 가지고 네게 전화할 거라는구나.
 
 116. KAIO: Então vou desligar pra não atrapalhar a linha, seu Orestes, e obrigado pelo conselho, que eu vou carregar no bolso até amanhã.
-     카이우: 그럼 선이 겹치지 않게 끊을게요, 선생님. 조언 고맙습니다. 내일까지 주머니에 넣고 다닐게요.
+     카이우: 그럼 선이 겹치지 않게 끊을게요, 선배님. 조언 고맙습니다. 내일까지 주머니에 넣고 다닐게요.
 
 117. ORESTES: Vai com Deus, meu filho, e lembra: quem tem a verdade por dentro não precisa ter medo de vestir outra roupa por fora.
      오레스치스: 하느님과 함께 가거라, 아들아. 그리고 기억해라. 안에 진실을 가진 사람은 밖에 다른 옷을 입는 걸 두려워할 필요가 없단다.

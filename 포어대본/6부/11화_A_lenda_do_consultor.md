@@ -121,8 +121,8 @@
 031. KAIO: Comi sim, mãe, comi uma carne com arroz que estava ótima. Que horas são aí? Aqui já passa da meia-noite, porque o fuso horário é enorme.
      카이우: 먹었어요, 엄마. 맛있는 고기랑 밥을 먹었어요. 거기는 몇 시예요? 여기는 자정이 넘었어요, 시차가 엄청나거든요.
 
-032. NEIDE: São seis da tarde aqui, meu filho, a missa das sete ainda não começou. Eu acordo cedo mesmo. Você está num país de que religião? Eu pergunto porque quero saber a quem agradecer.
-     네이지: 여기는 오후 6시란다, 아들아. 7시 미사가 아직 시작도 안 했어. 어차피 일찍 일어나고. 그 나라는 무슨 종교의 나라니? 누구에게 감사해야 할지 알고 싶어서 묻는 거야.
+032. NEIDE: São seis da tarde aqui, meu filho, a missa das sete ainda não começou. Eu vou chegar cedo, como sempre, pra pegar lugar na frente. Você está num país de que religião? Eu pergunto porque quero saber a quem agradecer.
+     네이지: 여기는 오후 6시란다, 아들아. 7시 미사가 아직 시작도 안 했어. 나는 늘 일찍 가서 앞자리를 잡거든. 그 나라는 무슨 종교의 나라니? 누구에게 감사해야 할지 알고 싶어서 묻는 거야.
 
 033. KAIO: Mãe, a senhora agradece a Deus e fica tudo bem, que Deus é um só pra todo mundo. Aqui o povo é muito religioso, as lojas fecham na hora da oração e todo mundo é muito educado comigo.
      카이우: 엄마, 하느님께 감사드리면 돼요, 하느님은 모두에게 한 분이시니까요. 여기 사람들은 아주 신앙심이 깊어서 기도 시간에는 가게가 문을 닫고 저에게도 다들 예의 바르게 대해요.

@@ -230,8 +230,8 @@
      치쿠: [스페인어] 치쿠입니다, 도와드릴 일 있으면요. 그리고 "vos"라고 불러 주면 젊어진 기분이에요. 사업 잘 되길 바라요, 형제.
 
 ### 장면 6 — 구 공항 옆 카페, 오후 네 시 (윌메르와 카페에서 다시 마주 앉다)
-067. WILMER: Então o senhor é o Moreira, o comprador de Goiás? No mercado e na sala alugada eu conheci outro nome, mas aqui todo mundo tem dois, então não reclamo. Continue me chamando de Choque, como todo mundo desde os tempos da escola de aviação.
-     윌메르: 그러니까 고이아스에서 온 구매자 모레이라 씨군요? 시장과 임대 사무실에서는 다른 이름을 들었지만 여기선 다들 이름이 둘이니 불평은 안 해요. 계속 초케라고 부르세요, 항공 학교 시절부터 다들 그렇게 불러요.
+067. WILMER: Então o senhor é o Moreira, o consultor de café que agora virou comprador de Goiás? No mercado e na sala alugada eu ouvi outro nome ainda, mas aqui todo mundo tem dois ou três, então não reclamo. Continue me chamando de Choque, como todo mundo desde os tempos da escola de aviação.
+     윌메르: 그러니까 커피 컨설턴트였다가 이제 고이아스 구매자가 된 모레이라 씨군요? 시장과 임대 사무실에서는 또 다른 이름을 들었지만 여기선 다들 이름이 둘, 셋이니 불평은 안 해요. 계속 초케라고 부르세요, 항공 학교 시절부터 다들 그렇게 불러요.
 
 068. KAIO: Bom te rever, Choque. Pode me chamar de Kaio daqui pra frente, e se for mais confortável, eu uso "vos" e você usa "tu" ou "você", do jeito que a língua sair mais natural pra nós dois.
      카이우: 다시 봬서 반가워요, 초케. 이제부터는 카이우라고 불러요. 더 편하면 제가 "vos"를 쓰고 당신은 "tu"나 "você"를 써도 돼요. 둘 다 말이 자연스러운 쪽으로 해요.

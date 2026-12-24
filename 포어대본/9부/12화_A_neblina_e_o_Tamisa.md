@@ -88,7 +88,7 @@
      네이지: 걱정이라니, 내가? 초 두 개 켜고 엘레나 씨한테 전화했을 뿐이야. 좋은 분이라 바로 받아서 너는 괜찮으니 걱정 말라 했지. 그래서 세 배로 걱정했어.
 
 019. KAIO: Mãe, a senhora ligou para a minha chefe de novo? Eu já falei que isso me deixa sem graça. A dona Helena é do tipo que faz cara de paisagem, mas depois me conta a conversa inteira.
-     카이우: 엄마, 또 제 상관에게 전화하셨어요? 민망하다고 말씀드렸잖아요. 엘레나 국장님은 무표정한 분이지만 나중에 저한테 대화를 다 말해 주신다고요.
+     카이우: 엄마, 또 제 상관에게 전화하셨어요? 민망하다고 말씀드렸잖아요. 엘레나 팀장님은 무표정한 분이지만 나중에 저한테 대화를 다 말해 주신다고요.
 
 020. NEIDE: Ha ha, é que ela é minha amiga agora! Mas olha, tem uma coisa séria: antes de ontem apareceu um rapaz aqui na portaria perguntando se o senhor Kaio ainda morava no prédio. Falou que era da companhia de gás.
      네이지: 하하, 이제 내 친구야! 그런데 진지한 얘기가 있어. 그저께 어떤 청년이 관리실에 와서 카이우 씨가 아직 이 건물에 사느냐고 물었어. 가스 회사라더라.
@@ -173,7 +173,7 @@
      매기: (영어) 완벽해요. 저도 밖에 사람이 있어요, 제 분석관 데릭인데 영국에서 커피에 가장 알레르기 있는 사람이에요. 괜찮으시면 나중에 사무실에서 합류할 거예요.
 
 046. KAIO: Combinado. Maggie, vou ser direto: o nosso teste de vazamento funcionou, e a mensagem saiu do Brasil para um número britânico. A dona Helena disse que você sabe de algo que ainda não compartilhou. Posso saber o que é?
-     카이우: 합의했어요. 매기, 직설적으로 말하겠습니다. 우리 누설 시험이 작동했고 메시지가 브라질에서 영국 번호로 갔어요. 엘레나 국장님은 아직 공유하지 않은 걸 아신다고 했어요. 그게 뭔지 알 수 있을까요?
+     카이우: 합의했어요. 매기, 직설적으로 말하겠습니다. 우리 누설 시험이 작동했고 메시지가 브라질에서 영국 번호로 갔어요. 엘레나 팀장님은 아직 공유하지 않은 걸 아신다고 했어요. 그게 뭔지 알 수 있을까요?
 
 047. MAGGIE: [em inglês] Eu sei, e é por isso que eu pedi para você vir pessoalmente. Telefone, mensagem, e-mail, nada disso é seguro neste caso. Vou abrir o jogo, mas só depois de a gente sair daqui e subir ao escritório.
      매기: (영어) 알아요, 그래서 직접 오라고 했어요. 전화, 문자, 이메일 중 이 건에서 안전한 건 없어요. 솔직히 말할게요, 하지만 여기서 나가 사무실로 올라간 뒤에요.
@@ -299,16 +299,16 @@
      파우스투: 읽을 수 있습니다, 줄리아 씨. 필체가 완벽히 읽힙니다. 이렇게 적혀 있어요. "A 버전 오레스치스 비레라. B 버전 엘레나 두아르치. C 버전 타데우 바호스. D 버전 줄리아 안투네스."
 
 086. KAIO: Versão B... Helena Duarte? Não, doutor, isso não pode estar certo. A dona Helena foi quem sugeriu que o envelope dela entrasse no sorteio, e ela é a pessoa que mais defende esta equipe.
-     카이우: B 버전... 엘레나 두아르치? 아니에요, 박사님, 그럴 리 없어요. 엘레나 국장님은 자기 봉투를 추첨에 넣자고 한 분이고 이 팀을 가장 옹호하는 사람이에요.
+     카이우: B 버전... 엘레나 두아르치? 아니에요, 박사님, 그럴 리 없어요. 엘레나 팀장님은 자기 봉투를 추첨에 넣자고 한 분이고 이 팀을 가장 옹호하는 사람이에요.
 
-087. FAUSTO: Eu entendo o seu choque, Mendonça, mas o mapa é claro, e o método foi seu. A versão que vazou, Petrópolis na sexta, às vinte horas, foi entregue na mesa da diretora Duarte. Eu preciso ser objetivo.
-     파우스투: 충격은 이해합니다, 멘돈사, 하지만 대응표는 분명하고 방법도 당신 것이었습니다. 유출된 버전, 금요일 20시 페트로폴리스는 두아르치 국장의 책상에 전달됐습니다. 객관적이어야 합니다.
+087. FAUSTO: Eu entendo o seu choque, Mendonça, mas o mapa é claro, e o método foi seu. A versão que vazou, Petrópolis na sexta, às vinte horas, foi entregue na mesa da chefe Duarte. Eu preciso ser objetivo.
+     파우스투: 충격은 이해합니다, 멘돈사, 하지만 대응표는 분명하고 방법도 당신 것이었습니다. 유출된 버전, 금요일 20시 페트로폴리스는 두아르치 팀장의 책상에 전달됐습니다. 객관적이어야 합니다.
 
 088. JÚLIA: Mas isso não prova que foi ela quem mandou a mensagem! Outras pessoas entram na sala dela, a secretária, o próprio Orestes, que é amigo antigo. Um envelope sobre uma mesa é um envelope sobre uma mesa.
      줄리아: 하지만 그분이 메시지를 보냈다는 증거는 아니에요! 비서, 오랜 친구인 오레스치스 선생님 등 다른 사람도 그분 방에 들어가요. 책상 위의 봉투는 책상 위의 봉투일 뿐이에요.
 
-089. FAUSTO: É um bom argumento, e eu o registro. Contudo, o regulamento me obriga a afastar a diretora Duarte das funções até a conclusão da apuração. Eu já comuniquei o fato à direção, e ela está sendo informada neste exato momento.
-     파우스투: 좋은 논거이고 기록하겠습니다. 다만 규정상 조사가 끝날 때까지 두아르치 국장을 직무에서 배제해야 합니다. 이미 지휘부에 통보했고 지금 이 순간 본인에게 알려지고 있습니다.
+089. FAUSTO: É um bom argumento, e eu o registro. Contudo, o regulamento me obriga a afastar a chefe Duarte das funções até a conclusão da apuração. Eu já comuniquei o fato à direção, e ela está sendo informada neste exato momento.
+     파우스투: 좋은 논거이고 기록하겠습니다. 다만 규정상 조사가 끝날 때까지 두아르치 팀장을 직무에서 배제해야 합니다. 이미 지휘부에 통보했고 지금 이 순간 본인에게 알려지고 있습니다.
 
 090. KAIO: O senhor vai afastar a Helena justamente agora, com a equipe em Londres, sem comando, e com o vazamento em andamento? Isso é puxar o tapete de quem está correndo atrás do traidor!
      카이우: 지금 이 순간 팀은 런던에 있고 지휘관도 없고 누설이 진행 중인데 엘레나를 배제하신다고요? 배신자를 쫓는 사람의 발밑 양탄자를 걷어 내는 겁니다!
@@ -316,23 +316,23 @@
 091. FAUSTO: Eu respeito a sua indignação, mas eu não vou vender gato por lebre. O seu método produziu um dado, e o dado aponta para uma pessoa. Se ela for inocente, a verdade a defenderá. Se eu ignorar o dado, serei cúmplice.
      파우스투: 분노는 존중하지만 가짜를 진짜로 속여 팔지 않겠습니다. 당신의 방법이 데이터를 만들었고 그 데이터가 한 사람을 가리킵니다. 그분이 결백하면 진실이 지켜 줄 겁니다. 데이터를 무시하면 저는 공범이 됩니다.
 
-092. KAIO: O senhor tem razão em um ponto, doutor: eu criei o método e não posso reclamar do resultado. Mas fica registrado que eu acho que a mesa de uma diretora é um lugar onde qualquer pessoa pode ler um envelope em dois minutos.
-     카이우: 한 가지는 맞으십니다, 박사님. 제가 방법을 만들었으니 결과에 불평할 수 없죠. 하지만 국장의 책상은 누구든 2분 안에 봉투를 읽을 수 있는 곳이라 생각한다는 점은 기록해 주십시오.
+092. KAIO: O senhor tem razão em um ponto, doutor: eu criei o método e não posso reclamar do resultado. Mas fica registrado que eu acho que a mesa de uma chefe é um lugar onde qualquer pessoa pode ler um envelope em dois minutos.
+     카이우: 한 가지는 맞으십니다, 박사님. 제가 방법을 만들었으니 결과에 불평할 수 없죠. 하지만 팀장의 책상은 누구든 2분 안에 봉투를 읽을 수 있는 곳이라 생각한다는 점은 기록해 주십시오.
 
-093. FAUSTO: Registrado, e eu concordo com a lógica. É por isso que a minha ordem é de afastamento, não de acusação formal. Há diferença jurídica entre as duas coisas, e eu pretendo preservar o nome da diretora na medida do possível.
-     파우스투: 기록했고 논리에 동의합니다. 그래서 제 명령은 공식 고발이 아니라 직무 배제입니다. 둘 사이엔 법적 차이가 있고 저는 가능한 한 국장의 이름을 지키려 합니다.
+093. FAUSTO: Registrado, e eu concordo com a lógica. É por isso que a minha ordem é de afastamento, não de acusação formal. Há diferença jurídica entre as duas coisas, e eu pretendo preservar o nome da chefe na medida do possível.
+     파우스투: 기록했고 논리에 동의합니다. 그래서 제 명령은 공식 고발이 아니라 직무 배제입니다. 둘 사이엔 법적 차이가 있고 저는 가능한 한 팀장의 이름을 지키려 합니다.
 
-094. MAGGIE: [em inglês] Doutor Fausto, eu sou a ligação de Londres e posso dizer que, do ponto de vista do meu serviço, a diretora Duarte nunca foi vista na Inglaterra neste ano. Isso é um fato que eu preciso colocar na mesa.
-     매기: (영어) 파우스투 박사님, 런던 연락관으로서 제 기관 관점에서 말씀드리면 두아르치 국장은 올해 영국에서 목격된 적이 없습니다. 테이블에 올려야 할 사실이에요.
+094. MAGGIE: [em inglês] Doutor Fausto, eu sou a ligação de Londres e posso dizer que, do ponto de vista do meu serviço, a chefe Duarte nunca foi vista na Inglaterra neste ano. Isso é um fato que eu preciso colocar na mesa.
+     매기: (영어) 파우스투 박사님, 런던 연락관으로서 제 기관 관점에서 말씀드리면 두아르치 팀장은 올해 영국에서 목격된 적이 없습니다. 테이블에 올려야 할 사실이에요.
 
 095. FAUSTO: Anotado, senhora Holloway. Isso muda pouco, porque o vazamento pode ser feito de qualquer lugar, mas aumenta a necessidade de entender quem é o "amigo" que recebe a mensagem em Londres.
      파우스투: 기록했습니다, 홀러웨이 씨. 누설은 어디서든 가능하므로 크게 바뀌진 않지만 런던에서 메시지를 받는 "친구"가 누군지 이해할 필요를 높입니다.
 
 096. KAIO: Doutor, eu peço uma coisa: antes de a notícia chegar à direção em definitivo, deixe-me falar com a dona Helena. Eu preciso olhar nos olhos dela, ou melhor, ouvir a voz dela, e saber o que ela pensa disso.
-     카이우: 박사님, 부탁이 있습니다. 지휘부에 소식이 확정되기 전에 엘레나 국장님과 말하게 해 주세요. 눈을 보거나 목소리를 듣고 그분이 어떻게 생각하는지 알아야 합니다.
+     카이우: 박사님, 부탁이 있습니다. 지휘부에 소식이 확정되기 전에 엘레나 팀장님과 말하게 해 주세요. 눈을 보거나 목소리를 듣고 그분이 어떻게 생각하는지 알아야 합니다.
 
 097. FAUSTO: Eu concedo cinco minutos, por linha segura, depois desta reunião. E, Mendonça, eu espero que o senhor não ponha lenha na fogueira. Se a dona Helena for inocente, ela vai precisar de gente calma ao lado.
-     파우스투: 이 회의 뒤 보안 회선으로 5분을 허락합니다. 그리고 멘돈사, 불에 장작을 더하지 않길 바랍니다. 엘레나 국장님이 결백하다면 곁에 차분한 사람이 필요할 겁니다.
+     파우스투: 이 회의 뒤 보안 회선으로 5분을 허락합니다. 그리고 멘돈사, 불에 장작을 더하지 않길 바랍니다. 엘레나 팀장님이 결백하다면 곁에 차분한 사람이 필요할 겁니다.
 
 ### 장면 8 — 블룸즈버리 사무실 보조실, 오후 6시 (엘레나와의 짧은 통화, 기록 대조)
 
@@ -340,25 +340,25 @@
      엘레나: 카이우, 나야. 이미 다 알아, 파우스투가 지휘부에 말하기 전에 전화했어. 위로할 필요 없어. 직무 정지 날치고는 드물게 마음이 평온해.
 
 099. KAIO: Dona Helena, a senhora tem alguma explicação sobre como a versão B chegou à mesa da senhora e saiu para o exterior? Eu não acredito em nenhuma acusação, mas eu preciso saber a sua versão dos fatos.
-     카이우: 엘레나 국장님, B 버전이 국장님 책상에 와서 외부로 나간 경위에 대한 설명이 있으십니까? 어떤 고발도 믿지 않지만 국장님의 사실관계를 알아야 합니다.
+     카이우: 엘레나 팀장님, B 버전이 팀장님 책상에 와서 외부로 나간 경위에 대한 설명이 있으십니까? 어떤 고발도 믿지 않지만 팀장님의 사실관계를 알아야 합니다.
 
 100. HELENA: Tenho um fato e uma suspeita. O fato: o envelope foi entregue às nove e meia, e eu saí da sala às nove e quarenta para uma reunião de duas horas, deixando o envelope fechado em cima da mesa, porque eu confio na minha equipe.
      엘레나: 사실 하나와 의심 하나가 있어. 사실은, 봉투가 9시 반에 전달됐고 나는 9시 40분에 두 시간짜리 회의로 방을 나서며 팀을 믿어서 봉투를 닫힌 채 책상 위에 뒀다는 거야.
 
 101. KAIO: E durante essas duas horas, quem entrou na sala da senhora? Eu estou perguntando por causa do livro de visitas da portaria, que registra quem passou pelo corredor.
-     카이우: 그 두 시간 동안 누가 국장님 방에 들어왔습니까? 복도를 지나간 사람을 기록하는 경비실 방문 장부 때문에 묻습니다.
+     카이우: 그 두 시간 동안 누가 팀장님 방에 들어왔습니까? 복도를 지나간 사람을 기록하는 경비실 방문 장부 때문에 묻습니다.
 
 102. HELENA: Eu não vou falar nomes por telefone, nem a você. Eu vou pedir ao Tadeu que consulte o livro de visitas e as câmeras do corredor, e se a resposta for a que eu temo, a gente conversa pessoalmente.
      엘레나: 전화로는, 너에게도 이름을 말하지 않을 거야. 타데우에게 방문 장부와 복도 카메라를 확인해 달라고 하겠고, 내가 두려워하는 답이 나오면 직접 이야기하자.
 
 103. KAIO: Entendi. Eu confio na senhora, dona Helena, e quero que a senhora saiba disso antes de qualquer perícia. Se tiver que escolher entre o regulamento e a senhora, eu vou escolher a verdade, e a verdade me parece a senhora.
-     카이우: 알겠습니다. 국장님을 믿고 어떤 감정 전에 그걸 아셨으면 합니다. 규정과 국장님 중 하나를 골라야 한다면 저는 진실을 택할 텐데, 진실은 국장님 쪽 같습니다.
+     카이우: 알겠습니다. 팀장님을 믿고 어떤 감정 전에 그걸 아셨으면 합니다. 규정과 팀장님 중 하나를 골라야 한다면 저는 진실을 택할 텐데, 진실은 팀장님 쪽 같습니다.
 
-104. HELENA: Obrigada, filho. Agora uma ordem, a última como diretora, antes de o Fausto me tirar a caneta: não deixe a Maggie agir sozinha, e não deixe ninguém em Brasília, ninguém, saber o que você descobrir em Londres.
-     엘레나: 고맙다, 아들. 이제 파우스투가 내 펜을 빼앗기 전 국장으로서의 마지막 명령이야. 매기가 혼자 움직이지 않게 하고, 브라질리아의 누구도, 정말 누구도 네가 런던에서 알아낸 걸 알지 못하게 해.
+104. HELENA: Obrigada, filho. Agora uma ordem, a última como chefe, antes de o Fausto me tirar a caneta: não deixe a Maggie agir sozinha, e não deixe ninguém em Brasília, ninguém, saber o que você descobrir em Londres.
+     엘레나: 고맙다, 아들. 이제 파우스투가 내 펜을 빼앗기 전 팀장으로서의 마지막 명령이야. 매기가 혼자 움직이지 않게 하고, 브라질리아의 누구도, 정말 누구도 네가 런던에서 알아낸 걸 알지 못하게 해.
 
 105. KAIO: Entendido, dona Helena. Eu só tenho uma última pergunta, e é pessoal: a senhora comeu hoje? Porque a minha mãe me ensinou que ninguém enfrenta tempestade de barriga vazia.
-     카이우: 알겠습니다, 엘레나 국장님. 마지막 질문은 개인적인 겁니다. 오늘 드셨습니까? 어머니가 빈속으로는 아무도 폭풍을 견디지 못한다고 가르치셨거든요.
+     카이우: 알겠습니다, 엘레나 팀장님. 마지막 질문은 개인적인 겁니다. 오늘 드셨습니까? 어머니가 빈속으로는 아무도 폭풍을 견디지 못한다고 가르치셨거든요.
 
 106. HELENA: Ha, uai! A sua mãe está me contaminando. Comi um pão de queijo e tomei um café, e agora eu vou comer o que sobrou do bolo de fubá que eu levei para a Luíza. Cuida da Júlia, e cuida de você.
      엘레나: 하, 어머나! 네 어머니가 날 전염시키네. 치즈빵 먹고 커피 마셨고 이제 루이자에게 가져갔던 옥수수 케이크 남은 걸 먹을 거야. 줄리아와 너 자신을 돌봐.
@@ -372,13 +372,13 @@
      카이우: 아름다워요, 줄리아, 서정에 동의해요. 구아나바라 만을 보며 자라 어떤 물에도 감동하지 않을 줄 알았는데, 이 회색 강엔 존중 같은 게 있어서 우리 말을 듣는 것 같아요.
 
 109. JÚLIA: Você está pensando na dona Helena. Dá para ver no seu olhar, na forma como você não para de mexer no anel de casamento. Eu também estou pensando nela, e não consigo acreditar.
-     줄리아: 선배, 엘레나 국장님 생각하고 있죠. 눈빛과 결혼반지를 계속 만지작거리는 모습에서 보여요. 저도 그분을 생각하는데 믿기지가 않아요.
+     줄리아: 선배, 엘레나 팀장님 생각하고 있죠. 눈빛과 결혼반지를 계속 만지작거리는 모습에서 보여요. 저도 그분을 생각하는데 믿기지가 않아요.
 
 110. KAIO: Eu estou pensando na gente, Júlia, e no preço do silêncio. A cada hora que a gente fica calado, uma pessoa que a gente respeita é vista como traidora. E o verdadeiro traidor, quem quer que seja, ri no escuro.
      카이우: 우리를 생각해요, 줄리아, 그리고 침묵의 대가를요. 우리가 입을 닫은 매시간 존경하는 사람 하나가 배신자로 보여요. 진짜 배신자는 누구든 어둠 속에서 웃고 있고요.
 
 111. JÚLIA: E a lista era de cinco nomes, mas o Fausto só deu quatro nas versões: dona Helena, Orestes, Tadeu e eu. O quinto era você, e você não recebeu o canário. Será que ele tem razão em tudo, ou está nos conduzindo?
-     줄리아: 명단은 다섯 명이었는데 파우스투는 버전에 네 명만 줬어요. 엘레나 국장님, 오레스치스, 타데우, 저. 다섯째는 당신이었고 카나리는 안 받았죠. 그가 다 맞을까요, 아니면 우리를 이끄는 걸까요?
+     줄리아: 명단은 다섯 명이었는데 파우스투는 버전에 네 명만 줬어요. 엘레나 팀장님, 오레스치스, 타데우, 저. 다섯째는 당신이었고 카나리는 안 받았죠. 그가 다 맞을까요, 아니면 우리를 이끄는 걸까요?
 
 112. KAIO: Pode ser as duas coisas. O Fausto é correto, mas é um funcionário da lógica dele, e a lógica dele só enxerga o que o papel mostra. O papel mostrou a Helena. Então a Helena é culpada, na lógica do papel.
      카이우: 둘 다일 수 있어요. 파우스투는 올곧지만 자기 논리의 공무원이고 그의 논리는 종이가 보여 주는 것만 봐요. 종이가 엘레나를 보여 줬으니 종이의 논리상 엘레나가 유죄예요.

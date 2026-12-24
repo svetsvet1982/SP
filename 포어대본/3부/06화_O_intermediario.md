@@ -186,11 +186,11 @@
 052. VERA: Gostei da ideia do plano B. Na contabilidade a gente chama de contingência. Quando acontece um imprevisto, a gente já tem um número reservado pra ele.
      베라: B안 아이디어가 마음에 들어요. 회계에서는 예비비라고 해요. 돌발 상황이 생기면 이미 그걸 위해 따로 둔 숫자가 있죠.
 
-053. TADEU: Olha, vocês dois falando assim parecem um casal que combinou tudo antes do casamento. Mas eu tenho uma ótima notícia: a dona Eliane acabou de me ligar, ela chegou na padaria uns vinte minutos mais cedo, e disse que o lugar está calmo. Isso caiu do céu.
-     타데우: 두 분이 그렇게 말하니 결혼 전에 모든 걸 합의한 부부 같아요. 그런데 좋은 소식이 있어요. 엘리아니 부인이 방금 전화했는데 빵집에 20분 일찍 도착했고 분위기가 조용하대요. 이건 하늘에서 떨어진 선물이에요.
+053. TADEU: Olha, vocês dois falando assim parecem um casal que combinou tudo antes do casamento. Mas eu tenho uma ótima notícia: acabei de testar o telefone de emergência que a dona Eliane vai usar, e ele atendeu na primeira chamada, com a linha limpinha. Isso caiu do céu.
+     타데우: 두 분이 그렇게 말하니 결혼 전에 모든 걸 합의한 부부 같아요. 그런데 좋은 소식이 있어요. 엘리아니 부인이 쓸 비상 전화를 방금 시험해 봤는데 첫 신호에 받았고 음질도 깨끗해요. 이건 하늘에서 떨어진 선물이에요.
 
-054. KAIO: Boa! Então a gente vai na frente, e eu me posiciono pra olhar a entrada. Doutora, a senhora fica no mercado, e eu aviso quando acabar. Vamos nessa.
-     카이우: 좋아요! 그럼 우리가 앞서 가고 저는 입구가 보이는 곳에 자리 잡을게요. 박사님은 시장에 계세요, 끝나면 알릴게요. 갑시다.
+054. KAIO: Boa! Então o telefone de emergência está funcionando. Antes de a dona Eliane seguir pra padaria, a gente almoça com ela aqui no mercado, bem cedo, pra acalmar os nervos. Depois eu vou na frente e me posiciono pra olhar a entrada. Doutora, a senhora fica no mercado, e eu aviso quando acabar. Vamos nessa.
+     카이우: 좋아요! 그럼 비상 전화가 잘 작동하는 거네요. 엘리아니 부인이 빵집으로 가기 전에 여기 시장에서 일찍 같이 점심을 먹으며 긴장을 풀어요. 그다음 제가 먼저 가서 입구가 보이는 곳에 자리 잡을게요. 박사님은 시장에 계세요, 끝나면 알릴게요. 갑시다.
 
 ### 장면 5 — 시장 안 식당, 점심 (엘리아니와 가볍게 점심을 먹으며 수다를 떤다)
 055. ELIANE: Seu Carlos, eu não vou deixar o senhor sair do mercado sem experimentar o peixe frito da dona Zefa. É o melhor da cidade, e ela ainda faz uma farofa de banana que faz a gente chorar de felicidade.
@@ -202,8 +202,8 @@
 057. ELIANE: Eu aceito, porque eu sou pobre mas não sou orgulhosa. Me conta uma coisa, o senhor é casado? Porque eu tenho uma sobrinha lindíssima, de trinta e dois anos, que é dentista e adora um carioca.
      엘리아니: 받아들일게요, 가난해도 자존심 세우진 않거든요. 하나 말해 봐요, 결혼하셨어요? 서른둘 된 아주 예쁜 조카가 치과 의사인데 카리오카를 좋아해요.
 
-058. KAIO: Ha, ha, eu sou casado, dona Eliane, com a Luíza. Ela é professora de história em Brasília, e se ela ouvisse isso, ia dar uma aula de duas horas sobre o casamento no século dezenove.
-     카이우: 하하, 기혼이에요, 엘리아니 부인, 루이자와요. 브라질리아에서 역사 교사고, 이 얘길 들으면 19세기 결혼에 대해 두 시간짜리 수업을 할 거예요.
+058. KAIO: Ha, ha, sou casado sim, dona Eliane, e a minha mulher ia adorar ouvir essa oferta. Ia me dar um sermão de duas horas sobre casamento no século dezenove, e eu ia ficar calado.
+     카이우: 하하, 기혼이에요, 엘리아니 부인. 아내가 이 제안을 들으면 아주 좋아할 거예요. 19세기 결혼에 대해 두 시간짜리 설교를 할 테고, 저는 입 다물고 듣겠죠.
 
 059. ELIANE: Ai, que pena e que bom ao mesmo tempo. Mas me fala, o que o senhor acha da política? Eu estou cansada de ouvir candidato prometendo hospital, e depois fazendo uma placa bem grande com o nome dele na porta de um hospital que não existe.
      엘리아니: 아이고, 아쉽기도 하고 다행이기도 하네요. 그런데 정치에 대해선 어떻게 생각해요? 후보가 병원을 약속하고 나서 존재하지도 않는 병원 문에 자기 이름이 큰 간판을 다는 걸 듣는 게 지겨워요.
@@ -273,8 +273,8 @@
 080. ELIANE: Aqui está, seu Kaio. Foi tudo tão rápido que eu mal senti. Quando eu voltei pro ônibus, as minhas pernas começaram a tremer. Mas o guardanapo está inteirinho.
      엘리아니: 여기 있어요, 카이우 씨. 너무 빨라서 거의 못 느꼈어요. 버스에 돌아왔을 때 다리가 떨리기 시작했어요. 하지만 냅킨은 멀쩡해요.
 
-081. KAIO: A senhora foi perfeita, dona Eliane. Agora, por favor, volte pro escritório, tome um café forte, e se alguém perguntar, a senhora passou a manhã arrumando pasta de arquivo. E obrigado, de coração.
-     카이우: 완벽했어요, 엘리아니 부인. 이제 사무실로 돌아가 진한 커피를 드시고, 누가 물으면 오전 내내 서류철을 정리했다고 하세요. 진심으로 감사합니다.
+081. KAIO: A senhora foi perfeita, dona Eliane. Agora, por favor, volte pro escritório, tome um café forte, e se alguém perguntar, a senhora passou a hora do almoço arrumando pasta de arquivo. E obrigado, de coração.
+     카이우: 완벽했어요, 엘리아니 부인. 이제 사무실로 돌아가 진한 커피를 드시고, 누가 물으면 점심시간 내내 서류철을 정리했다고 하세요. 진심으로 감사합니다.
 
 082. ELIANE: Foi um prazer, meu filho. E me avisa, se precisar de novo, que esse trabalho me deu mais emoção do que dez anos de planilha. Fiquem com Deus, vocês dois.
      엘리아니: 즐거웠어요, 얘야. 또 필요하면 알려 주세요, 이 일이 10년 동안의 엑셀보다 더 큰 감동을 줬어요. 두 분 다 하느님과 함께하세요.

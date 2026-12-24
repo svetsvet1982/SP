@@ -64,11 +64,11 @@
      엘레나: 전 채널에 남을게요. 누가 미행하는 기색이 있으면 "콩이 탔다" 같은 부엌 말로 메시지를 보낼게요. 좋은 여행 하고, 무사히 돌아와요.
 
 ### 장면 2 — 강 위의 배, 오전 10시 (강을 오르며, 비라와 축구·유머)
-013. BIRA: Seu Kaio, bem-vindo ao rio. Esse barco do seu Mané é velho, mas é teimoso, que nem a minha avó. O jeito é aproveitar a vista e não olhar muito pra trás, porque a lancha dos homens de fora ainda não apareceu.
-     비라: 카이우 씨, 강에 오신 걸 환영해요. 마네 씨 배는 낡았지만 우리 할머니처럼 고집이 세요. 경치를 즐기고 뒤는 너무 보지 마세요, 외지 사람들 보트는 아직 안 보이니까요.
+013. BIRA: Seu Kaio, bem-vindo de volta ao rio. Esse barco do seu Mané é velho, mas é teimoso, que nem a minha avó. O jeito é aproveitar a vista e não olhar muito pra trás, porque a lancha dos homens de fora ainda não apareceu.
+     비라: 카이우 씨, 강에 다시 오신 걸 환영해요. 마네 아저씨의 이 배는 낡았지만 우리 할머니처럼 고집이 세요. 경치를 즐기고 뒤는 너무 보지 않는 게 좋아요, 외지 사람들의 보트가 아직 안 보이니까요.
 
-014. KAIO: Eu confesso que nunca estive num rio tão largo. No Rio de Janeiro, rio é um fiozinho cheio de lixo que a gente atravessa de ponte. Aqui, a água parece o oceano, só que marrom e com mais respeito.
-     카이우: 이렇게 넓은 강은 처음이라고 고백해요. 리우에서 강은 쓰레기 가득한 가는 줄기라 다리로 건너잖아요. 여기선 물이 바다 같은데 갈색이고 더 위엄이 있어요.
+014. KAIO: Eu confesso que ainda não me acostumei com um rio tão largo, mesmo depois de tantos dias nele. No Rio de Janeiro, rio é um fiozinho cheio de lixo que a gente atravessa de ponte. Aqui, a água parece o oceano, só que marrom e com mais respeito.
+     카이우: 솔직히 며칠이나 있었는데도 이렇게 넓은 강에는 아직 익숙해지지 않아요. 리우데자네이루에서 강은 쓰레기 가득한 실개천이라 다리로 건너죠. 여기 물은 바다 같은데 갈색이고 더 경외심이 들어요.
 
 015. TADEU: Eu estou sentado há uma hora olhando um ponto fixo do horizonte, como o Bira falou. A teoria funciona, mas eu pareço uma estátua de santo com enjoo. Alguém me diz que a margem está chegando?
      타데우: 비라 말대로 한 시간째 수평선의 한 점만 보며 앉아 있어요. 이론은 통하는데 전 멀미 난 성인 조각상 같아요. 누가 강둑이 가까워진다고 말해 줘요.
@@ -100,8 +100,8 @@
 024. BIRA: Ah, então os senhores vão entender a minha avó melhor do que pensam. Ela costuma dizer que traduzir é como levar água numa peneira: o importante é chegar com o que molha, mesmo que não chegue com tudo.
      비라: 아, 그럼 두 분은 할머니를 생각보다 더 잘 이해하시겠네요. 할머니는 번역이란 체에 물을 나르는 것과 같다고 하세요. 전부는 못 가져가도 적시는 것만큼은 가져가야 한다고요.
 
-025. KAIO: Que imagem bonita. Falando nisso, Bira, eu queria combinar com você como vai ser a conversa. Posso te explicar o que eu penso, e você me corrige? Eu não conheço o jeito certo de perguntar.
-     카이우: 아름다운 비유네요. 그 얘기 나온 김에, 비라, 대화를 어떻게 할지 함께 정하고 싶어요. 제 생각을 설명하면 바로잡아 줄래요? 올바른 질문 방식을 저는 몰라요.
+025. KAIO: Que imagem bonita. Falando nisso, Bira, eu queria combinar com você como vai ser a conversa de hoje. Posso te explicar o que eu penso, e você me corrige? Com o Tadeu aqui, eu não quero errar o jeito de perguntar sobre o livro.
+     카이우: 아름다운 비유네요. 그 얘기 나온 김에, 비라, 오늘 대화를 어떻게 할지 함께 정하고 싶어요. 제 생각을 설명하면 바로잡아 줄래요? 타데우도 와 있으니 책에 대해 묻는 방식을 틀리고 싶지 않아요.
 
 ### 장면 3 — 같은 배 위, 정오 (통역자와의 사전 합의: 면담 준비)
 026. BIRA: Pode falar, seu Kaio. Vou dizer logo uma coisa: eu não traduzo palavra por palavra, porque a nossa língua tem ideias que não cabem em português. Se o senhor quiser tudo ao pé da letra, vai ter mais confusão do que resposta.
@@ -143,15 +143,15 @@
 038. KAIO: Vou ficar de olho no horizonte pra ver se o Siqueira aparece. Se ele nos alcançar antes da aldeia, a gente muda o plano e deixa a lancha passar, porque eu não quero chegar na casa da dona Iracema com um problema nas costas.
      카이우: 시케이라가 나타나는지 수평선을 지켜볼게요. 마을 전에 따라잡히면 계획을 바꿔 보트를 먼저 보내요. 이라세마 어르신 집에 문제를 달고 도착하고 싶지 않으니까요.
 
-### 장면 4 — 타피라이 선착장과 마을, 오후 2시 (이라세마 어르신과의 첫 만남)
+### 장면 4 — 타피라이 선착장과 마을, 오후 2시 (이라세마 어르신과의 재회)
 039. IRACEMA: [na língua de Tapiraí] Quem chega pelo rio chega primeiro com a palavra, depois com os pés. Vocês chegaram com os pés, e a palavra ainda está vindo atrás.
      이라세마: [타피라이의 말로] 강으로 오는 사람은 먼저 말로 오고 그다음에 발로 온단다. 너희는 발로 먼저 왔고, 말은 아직 뒤에서 오는 중이구나.
 
-040. BIRA: Ela está dando as boas-vindas, seu Kaio, e dizendo que o senhor chegou com os pés antes da palavra. É uma maneira educada de dizer que o senhor ainda precisa explicar quem é e o que veio fazer.
-     비라: 환영 인사를 하시는 거예요, 카이우 씨. 발이 말보다 먼저 왔다고 하시는데, 누구고 무슨 일로 왔는지 아직 설명해야 한다는 정중한 표현이에요.
+040. BIRA: Ela está dando as boas-vindas, seu Kaio, e dizendo que o senhor chegou com os pés antes da palavra. É uma maneira educada de dizer que o senhor ainda precisa explicar o que veio fazer desta vez, e quem é o rapaz que veio com o senhor.
+     비라: 환영 인사를 하시는 거예요, 카이우 씨. 발이 말보다 먼저 왔다고 하시는데, 이번엔 무슨 일로 왔는지, 같이 온 청년이 누구인지 설명해야 한다는 정중한 표현이에요.
 
-041. KAIO: Dona Iracema, é uma honra estar na sua casa. Eu me chamo Kaio, trabalho pro governo, e vim porque ouvi uma preocupação sua. Eu não trago ordem nenhuma, eu trago uma pergunta e um pedido de licença pra fazê-la.
-     카이우: 이라세마 어르신, 댁에 오게 되어 영광입니다. 제 이름은 카이우이고 정부에서 일하며, 어르신의 걱정을 듣고 왔습니다. 저는 아무 명령도 가져오지 않았고, 질문 하나와 그것을 해도 되는지 허락을 구하러 왔습니다.
+041. KAIO: Dona Iracema, é uma honra voltar à sua casa. Este é o Tadeu, meu colega, e eu volto porque ouvi uma preocupação sua pelo rádio. Eu não trago ordem nenhuma, eu trago uma pergunta e um pedido de licença pra fazê-la.
+     카이우: 이라세마 어르신, 댁에 다시 오게 되어 영광입니다. 이쪽은 제 동료 타데우이고, 무전으로 어르신의 걱정을 듣고 돌아왔습니다. 저는 아무 명령도 가져오지 않았고, 질문 하나와 그것을 해도 되는지 허락을 구하러 왔습니다.
 
 042. IRACEMA: Você fala bem pra quem tem pressa nos olhos. Senta. Come primeiro, e depois conversa. O peixe de hoje foi a minha neta que pegou, e não aceito que meus convidados passem fome por causa de conversa de homem.
      이라세마: 눈에 서두름이 가득한 사람치곤 말을 잘하는구나. 앉아라. 먼저 먹고 그다음에 이야기하자. 오늘 생선은 손녀가 잡았고, 손님이 남자들 이야기 때문에 굶는 건 용납 못 한다.

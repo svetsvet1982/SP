@@ -373,8 +373,8 @@
 113. DUDU: Bora, Renatão, a primeira cerveja é por minha conta. Hoje você mostrou que sabe o que faz, e eu estou aprendendo a gostar de gente que trabalha sem fazer drama.
      두두: 가자, 레나탕, 첫 맥주는 내가 쏜다. 오늘 일을 제대로 한다는 걸 보여 줬고 난 드라마 없이 일하는 사람이 좋아지는 중이야.
 
-114. KAIO: Aceito, mas só uma, que amanhã eu tenho que explicar um gráfico para a Rosana, e ela percebe ressaca igual cachorro percebe medo. E você, Dudu, como começou nessa vida de vídeo?
-     카이우: 받겠지만 한 잔만요, 내일 호자나에게 그래프를 설명해야 하는데 그녀는 개가 두려움을 알아채듯 숙취를 알아채거든요. 그런데 두두, 영상 일은 어떻게 시작했어요?
+114. KAIO: Aceito, mas só uma, que amanhã cedo tem reunião e eu prefiro chegar com a cabeça no lugar. E você, Dudu, como começou nessa vida de vídeo?
+     카이우: 받겠지만 한 잔만요, 내일 아침 일찍 회의가 있어서 정신 말짱하게 가고 싶거든요. 그런데 두두, 영상 일은 어떻게 시작했어요?
 
 115. DUDU: Foi sem querer, mano. Eu era garçom e fazia imitação do patrão para os colegas, aí um cliente gravou e viralizou. Três dias depois, o meu patrão me demitiu, e em uma semana eu tinha um milhão de seguidores.
      두두: 우연이었어, 형. 난 웨이터였고 동료들한테 사장 흉내를 냈는데 손님이 찍어서 터졌어. 사흘 뒤에 사장이 날 해고했고 일주일 만에 팔로워가 백만이 됐지.

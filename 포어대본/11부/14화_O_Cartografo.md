@@ -79,7 +79,7 @@
      엘레나: 그래. 우리는 검증 가능한 말실수라고 불러, 변호인이 추측이라고 설명할 수 없는 세부 사항으로 비밀 문서에만 나오는 거지. 타데우, 카이우가 닻으로 쓸, 아우바루가 몰라야 하는 사실이 뭐야?
 
 019. TADEU: Eu separei três âncoras, chefa. Primeira: o horário exato da morte do Tião Furtado, cinco e doze da manhã, que só consta no laudo pericial lacrado da PF. Segunda: o número da caixa 4471. Terceira: a palavra "Nunes", o nome do terceiro inventado na folha doze.
-     타데우: 닻을 세 개 골랐어요, 반장님. 첫째, 티앙 푸르타두의 정확한 사망 시각인 새벽 5시 12분, 연방경찰의 봉인된 감정서에만 있어요. 둘째, 4471번 상자 번호. 셋째, 12번 장에서 지어낸 제3자 이름 "누누스".
+     타데우: 닻을 세 개 골랐어요, 팀장님. 첫째, 티앙 푸르타두의 정확한 사망 시각인 새벽 5시 12분, 연방경찰의 봉인된 감정서에만 있어요. 둘째, 4471번 상자 번호. 셋째, 12번 장에서 지어낸 제3자 이름 "누누스".
 
 020. KAIO: Então a ideia é eu nunca dizer esses fatos primeiro. Eu deixo o Álvaro falar, conduzo a conversa em volta deles, e se ele pisar num deles sem querer, eu não reajo. Eu só sigo adiante, e a gravação guarda o tropeço.
      카이우: 그러니까 제가 그 사실들을 먼저 말하지 않는다는 거죠. 아우바루가 말하게 하고 그 주위로 대화를 이끌고, 그가 무심코 하나를 밟아도 반응하지 않는 거예요. 그냥 이어 가고 녹음이 걸려 넘어진 걸 보관하도록요.
@@ -94,13 +94,13 @@
      마를레니: 마를레니예요, 보안 회선으로 말해요. 법적 경고예요, 대화 당사자 한 명의 환경 녹음은 브라질에서 유효하지만 카이우가 범죄를 유도하지 않았을 때만 그래요. 질문하고 살짝 도발할 수는 있어도 아우바루에게 뭔가를 저지르라고 암시해선 안 돼요.
 
 024. KAIO: Entendido, doutora. Nada de induzir, só perguntar e escutar. E sobre silêncio: eu sei que a Helena me ensinou a esperar sete segundos depois de uma resposta, porque a maioria das pessoas não suporta o vazio e preenche sozinha.
-     카이우: 알겠습니다, 검사님. 유도는 없이 질문하고 듣기만 하겠습니다. 침묵 말인데, 엘레나 반장님이 답 뒤에 7초를 기다리라고 가르쳐 줬어요, 대부분 사람은 빈 공간을 못 견뎌서 스스로 채우거든요.
+     카이우: 알겠습니다, 검사님. 유도는 없이 질문하고 듣기만 하겠습니다. 침묵 말인데, 엘레나 팀장님이 답 뒤에 7초를 기다리라고 가르쳐 줬어요, 대부분 사람은 빈 공간을 못 견뎌서 스스로 채우거든요.
 
 025. HELENA: Sete segundos é uma eternidade numa conversa, então pratique com o Tadeu agora. Tadeu, faz uma pergunta e depois fica em silêncio, sem mexer a cara, enquanto o Kaio conta até sete. Quero ver se ele aguenta sem sorrir.
      엘레나: 대화에서 7초는 영원이니 지금 타데우와 연습해. 타데우, 질문을 하고 얼굴을 움직이지 말고 가만히 있어, 카이우가 7까지 세는 동안. 웃지 않고 버티는지 볼 거야.
 
 026. TADEU: Seu Kaio, o senhor conhece uma firma chamada Cartografia Norte? E agora eu fico quieto, de olho fixo nele, sem piscar. Um, dois, três, quatro... Oxente, ele está rindo, chefa, ele não aguentou, perdeu a rodada!
-     타데우: 카이우 씨, 카르토그라피아 노르치라는 회사를 아십니까? 이제 가만히 있겠습니다, 눈을 깜빡이지 않고 그를 응시하면서요. 하나, 둘, 셋, 넷... 아이고, 웃고 있어요, 반장님, 못 버티고 라운드를 졌어요!
+     타데우: 카이우 씨, 카르토그라피아 노르치라는 회사를 아십니까? 이제 가만히 있겠습니다, 눈을 깜빡이지 않고 그를 응시하면서요. 하나, 둘, 셋, 넷... 아이고, 웃고 있어요, 팀장님, 못 버티고 라운드를 졌어요!
 
 027. KAIO: Foi o sotaque pernambucano de sargento, não consegui. Mas tudo bem, na casa dele eu tenho motivo pra não rir. Falta combinar a palavra de saída. Se eu disser a palavra, vocês entram, em dois minutos, com algum pretexto.
      카이우: 헤시피 억양으로 하는 병장 흉내 때문이야, 참을 수 없었어. 하지만 그의 집에서는 웃지 않을 이유가 있지. 중단 암호를 정하는 일이 남았어. 내가 그 단어를 말하면 너희가 2분 안에 구실을 대고 들어오는 거야.
@@ -266,13 +266,13 @@
      엘레나: 카이우, 엘레나야. 회선에 있어서 다 들었어. 무엇보다 숨부터 쉬어. 아주 잘했고 이카루는 죄책감의 이유가 되면 안 돼. 오늘 아침 조용히 그와 얘기했는데 협조할 준비가 되어 있다고 했어.
 
 080. KAIO: Falou com o Ícaro? Eu não sabia, chefa. Pô, isso me alivia e me dá raiva ao mesmo tempo, porque o Álvaro sabia que podia usar o cunhado contra mim, e eu quase fui pego de surpresa. Preciso ligar pra Luíza antes que ela saiba por outro lado.
-     카이우: 이카루와 얘기하셨다고요? 몰랐습니다, 반장님. 안심되면서 동시에 화도 나네요, 아우바루가 처남을 이용할 수 있다는 걸 알았고 제가 하마터면 허를 찔릴 뻔했으니까요. 다른 경로로 알기 전에 루이자에게 전화해야겠어요.
+     카이우: 이카루와 얘기하셨다고요? 몰랐습니다, 팀장님. 안심되면서 동시에 화도 나네요, 아우바루가 처남을 이용할 수 있다는 걸 알았고 제가 하마터면 허를 찔릴 뻔했으니까요. 다른 경로로 알기 전에 루이자에게 전화해야겠어요.
 
 081. HELENA: Liga, mas com calma. Conta o que for necessário, e deixa o resto pra gente resolver aqui. E uma observação importante: o Álvaro deu o prazo de quarta ao meio-dia. Isso significa que a licença final, a tal do selo, será assinada antes, e eu vou descobrir quando.
      엘레나: 전화해, 하지만 침착하게. 필요한 것만 말하고 나머지는 우리가 여기서 해결하게 둬. 그리고 중요한 관찰 하나, 아우바루가 수요일 정오라는 기한을 줬어. 마지막 허가서, 그 인장이 그 전에 서명될 거란 뜻이고 난 언제인지 알아낼 거야.
 
 082. TADEU: Chefa, eu já tenho uma pista. A funcionária de recepção do IFAN, aquela que me passou o horário da agenda semana passada, mandou uma mensagem dizendo que o diretor regional vai assinar uma "licença integrada" na quarta às oito da manhã.
-     타데우: 반장님, 단서가 하나 있어요. 지난주 일정 시간을 알려 줬던 IFAN 접수 직원이 지역 본부장이 수요일 아침 8시에 "통합 허가서"에 서명할 거라고 문자를 보냈어요.
+     타데우: 팀장님, 단서가 하나 있어요. 지난주 일정 시간을 알려 줬던 IFAN 접수 직원이 지역 본부장이 수요일 아침 8시에 "통합 허가서"에 서명할 거라고 문자를 보냈어요.
 
 083. KAIO: Quarta às oito, e o prazo do Álvaro é ao meio-dia. Ele combinou as duas coisas pra me fazer acreditar que tem controle total. Se a gente impedir a assinatura antes das oito, o jogo dele quebra, e quem vai estar fora do tabuleiro é ele.
      카이우: 수요일 8시, 그리고 아우바루의 기한은 정오. 그는 모든 걸 통제한다고 내가 믿게 만들려고 두 가지를 맞춘 거야. 8시 전에 서명을 막으면 그의 판이 깨지고 판 밖으로 밀려나는 건 그 사람이야.
@@ -288,13 +288,13 @@
      루이자: 누구의 압박이야, 카이우? 난 역사 교사지 순진하지 않아. 누가 업무 대화에서 내 동생을 거론한다면 나와 당신이 겁먹기를 원하는 거야. 지금 전부 진실을 듣고 싶어, 설탕 없이.
 
 087. KAIO: Um empresário muito poderoso que eu estou investigando ofereceu apagar um arquivo antigo do Ícaro, em troca de eu encerrar o caso do jeito que ele quer. Eu disse que não vou responder hoje, e a Helena já falou com o Ícaro. Ele está de acordo em ajudar.
-     카이우: 내가 조사하는 아주 영향력 있는 사업가가 내가 자기가 원하는 방식으로 사건을 끝내면 이카루의 오래된 서류철을 지워 주겠다고 했어. 오늘 답하지 않겠다고 했고 엘레나 반장님이 이카루와 이미 얘기했어. 돕는 데 동의했대.
+     카이우: 내가 조사하는 아주 영향력 있는 사업가가 내가 자기가 원하는 방식으로 사건을 끝내면 이카루의 오래된 서류철을 지워 주겠다고 했어. 오늘 답하지 않겠다고 했고 엘레나 팀장님이 이카루와 이미 얘기했어. 돕는 데 동의했대.
 
 088. LUÍZA: Então o meu irmão sabia, e não me contou. Que lindo, uma família inteira de gente que protege os outros escondendo as coisas. Vou conversar com ele agora, que ele está aqui do meu lado, mexendo na geladeira como se nada tivesse acontecido.
      루이자: 그럼 내 동생은 알았고 나한테 말 안 했구나. 멋지네, 서로 숨기면서 지켜 주는 사람들로 가득한 가족이라니. 지금 얘기할게, 바로 내 옆에서 아무 일도 없었다는 듯이 냉장고를 뒤지고 있거든.
 
 089. ÍCARO: Oi, cunhado! Escuta, eu sei que a Luíza está de cara feia, mas deixa eu explicar. A Helena me procurou hoje cedo e disse pra eu não falar pra ninguém até você voltar. Eu obedeci, e agora levo bronca da minha irmã. Isso é injustiça com jeito de família.
-     이카루: 안녕, 매형! 들어 봐, 루이자가 인상 쓰고 있는 거 알지만 설명할게. 엘레나 반장님이 오늘 아침 찾아와서 매형이 돌아올 때까지 아무에게도 말하지 말라고 했어. 난 따랐는데 이제 누나에게 혼나고 있어. 가족 모양을 한 불공평이야.
+     이카루: 안녕, 매형! 들어 봐, 루이자가 인상 쓰고 있는 거 알지만 설명할게. 엘레나 팀장님이 오늘 아침 찾아와서 매형이 돌아올 때까지 아무에게도 말하지 말라고 했어. 난 따랐는데 이제 누나에게 혼나고 있어. 가족 모양을 한 불공평이야.
 
 090. KAIO: Ícaro, eu não estou bravo com você. Eu só preciso que você me escute com atenção: não importa o que esse homem prometa, nenhum arquivo apagado vale a minha assinatura numa mentira. Quero que você saiba que eu vou fazer o que for certo, mesmo que custe caro.
      카이우: 이카루, 난 화나지 않았어. 주의 깊게 들어 줘, 그 남자가 뭘 약속하든 지워진 서류철 하나가 거짓에 내 서명을 하는 값어치는 없어. 비싼 대가를 치르더라도 옳은 일을 하겠다는 걸 알아 줘.
@@ -374,28 +374,28 @@
      카이우: 멋진 말이야. 그렇게 생각해 본 적 없어, 리우에서는 바다를 보면 수평선이 보이는데 여기 숲은 수평선이자 사람이니까. 너한테 더 배워야겠어. 하지만 지금은 전화 받을게, 일회용 단말이 울려.
 
 115. HELENA: Kaio, desculpa ligar tão tarde. O diretor-geral da ABIN falou comigo agora há pouco, e ele já sabe do seu encontro com o Álvaro. Ele não gostou de você ter ido sem autorização expressa, e quer uma reunião amanhã cedo, em Brasília.
-     엘레나: 카이우, 이렇게 늦게 전화해서 미안해. 방금 ABIN 청장님과 통화했는데 네가 아우바루를 만난 걸 이미 알아. 명시적 승인 없이 간 걸 좋아하지 않았고 내일 아침 일찍 브라질리아에서 회의를 원해.
+     엘레나: 카이우, 이렇게 늦게 전화해서 미안해. 방금 ABIN 국장님과 통화했는데 네가 아우바루를 만난 걸 이미 알아. 명시적 승인 없이 간 걸 좋아하지 않았고 내일 아침 일찍 브라질리아에서 회의를 원해.
 
 116. KAIO: Eu entendo, chefa. Mas eu fui com a sua aprovação verbal, e a gravação está salva, com cadeia de custódia certinha. O diretor-geral tem medo do quê, exatamente? De a gente ganhar, ou de a gente atrapalhar alguém lá em cima?
-     카이우: 이해합니다, 반장님. 하지만 반장님의 구두 승인을 받고 갔고 녹음은 증거 보관 기록이 정확히 맞게 저장돼 있습니다. 청장님은 정확히 무엇이 두려운 겁니까, 우리가 이기는 거예요, 아니면 위의 누군가를 방해하는 거예요?
+     카이우: 이해합니다, 팀장님. 하지만 팀장님의 구두 승인을 받고 갔고 녹음은 증거 보관 기록이 정확히 맞게 저장돼 있습니다. 국장님은 정확히 무엇이 두려운 겁니까, 우리가 이기는 거예요, 아니면 위의 누군가를 방해하는 거예요?
 
 117. HELENA: Sem papas na língua: ele tem medo de que o general seja o único culpado que a política aguenta, e que o Álvaro, com tantos amigos, vire problema grande. Ele sugeriu que a proposta de troca seja avaliada com seriedade, antes de qualquer mandado.
      엘레나: 돌려 말하지 않으면, 정치가 견딜 수 있는 유일한 범인이 장군이고 친구가 많은 아우바루가 큰 문제가 될까 봐 두려워하는 거야. 어떤 영장보다 먼저 거래 제안을 진지하게 검토하자고 제안했어.
 
 118. KAIO: Então o diretor-geral pode querer tirar o time de campo, e deixar a Terra Nova inteira de pé. Chefa, a senhora sabe qual é a minha opinião, e eu sei qual é a sua. Eu volto a Brasília amanhã cedo, e a gente conversa de frente.
-     카이우: 그럼 청장님이 팀을 경기장에서 빼고 테라 노바를 통째로 살려 두려 할 수도 있다는 거군요. 반장님은 제 의견을 알고 저도 반장님 의견을 압니다. 내일 아침 브라질리아로 돌아가서 정면으로 얘기하겠습니다.
+     카이우: 그럼 국장님이 팀을 경기장에서 빼고 테라 노바를 통째로 살려 두려 할 수도 있다는 거군요. 팀장님은 제 의견을 알고 저도 팀장님 의견을 압니다. 내일 아침 브라질리아로 돌아가서 정면으로 얘기하겠습니다.
 
 119. HELENA: Eu vou estar do seu lado, mas preciso que você saiba que a minha posição é limitada. Eu sou funcionária pública, e se o diretor mandar, eu cumpro. O que eu posso fazer é criar condições pra você decidir com todas as informações na mão.
-     엘레나: 난 네 편이지만 내 입장이 제한적이라는 건 알아야 해. 나는 공무원이고 청장이 지시하면 따라. 내가 할 수 있는 건 네가 모든 정보를 손에 쥐고 결정할 수 있는 조건을 만드는 거야.
+     엘레나: 난 네 편이지만 내 입장이 제한적이라는 건 알아야 해. 나는 공무원이고 국장이 지시하면 따라. 내가 할 수 있는 건 네가 모든 정보를 손에 쥐고 결정할 수 있는 조건을 만드는 거야.
 
 120. KAIO: Isso já é muito, chefa. Eu sei que a senhora nunca me deixou sozinho, e não vai ser agora. Amanhã eu levo o original da planta, o áudio da conversa e a minha decisão, que ainda não está completa, mas está se formando rápido.
-     카이우: 그것만으로도 큰 거예요, 반장님. 반장님이 저를 혼자 둔 적이 없고 지금도 그렇지 않을 걸 압니다. 내일 도면 원본, 대화 녹음, 그리고 아직 완성되진 않았지만 빠르게 형성되고 있는 제 결정을 가져가겠습니다.
+     카이우: 그것만으로도 큰 거예요, 팀장님. 팀장님이 저를 혼자 둔 적이 없고 지금도 그렇지 않을 걸 압니다. 내일 도면 원본, 대화 녹음, 그리고 아직 완성되진 않았지만 빠르게 형성되고 있는 제 결정을 가져가겠습니다.
 
 121. HELENA: Boa noite, Kaio. E, pelo amor de Deus, come alguma coisa que não seja mortadela. Eu sei que você vai falar que a sua mãe aprovaria, mas a Luíza me ligou mais cedo e disse que está preocupada com a sua alimentação.
      엘레나: 잘 자, 카이우. 그리고 제발 모르타델라 말고 뭔가를 먹어. 어머니가 승인하셨을 거라고 할 걸 알지만 루이자가 아까 전화해서 네 식사를 걱정한다고 했어.
 
 122. KAIO: A Luíza ligou pra senhora? Essa mulher é uma força da natureza. Pode deixar, chefa, eu como um prato de peixe antes de dormir. Boa noite, e obrigado por estar do outro lado da linha, mesmo quando é tarde e a situação é complicada.
-     카이우: 루이자가 반장님께 전화했어요? 그 사람은 자연의 힘이에요. 걱정 마세요, 반장님, 자기 전에 생선 요리 한 접시 먹을게요. 안녕히 주무세요, 늦은 시간에 상황이 복잡해도 선 반대편에 계셔 주셔서 감사합니다.
+     카이우: 루이자가 팀장님께 전화했어요? 그 사람은 자연의 힘이에요. 걱정 마세요, 팀장님, 자기 전에 생선 요리 한 접시 먹을게요. 안녕히 주무세요, 늦은 시간에 상황이 복잡해도 선 반대편에 계셔 주셔서 감사합니다.
 
 ### 장면 10 — 마나우스, 국제공항 출발 홀, 화요일 05시 30분 (원본 인계와 출발)
 123. MARLENE: Bom dia, Kaio. Eu estou aqui no saguão, com o oficial de justiça que vai receber a planta de noventa e oito. Preciso que você descreva o estado do papel, quem tocou nele e em que horários, pra gente fechar a cadeia de custódia antes do embarque.
@@ -414,7 +414,7 @@
      마를레니: 그 문장을 받아들일게요, 정당한 권리이고 제가 개인적으로 보증해요. 이제 나쁜 소식, 판사는 오늘 정오 이후에야 수색 영장을 처리할 거예요, 아우바루 변호인단이 기록 열람을 요청했거든요. 좋은 소식은 답이 호의적일 가능성이 높다는 거예요.
 
 128. TADEU: Chefe, o embarque começou. Eu já despachei as malas, e a mochila do notebook vai comigo na cabine, com a criptografia ativa. Se a gente correr, dá pra pegar um café no portão, antes de a Helena nos esperar no hangar com aquela cara de segunda-feira.
-     타데우: 형, 탑승이 시작됐어요. 짐은 부쳤고 노트북 배낭은 암호화를 켠 채로 기내에 들고 가요. 뛰면 엘레나 반장님이 월요일 같은 얼굴로 격납고에서 기다리기 전에 게이트에서 커피 한 잔 할 수 있어요.
+     타데우: 형, 탑승이 시작됐어요. 짐은 부쳤고 노트북 배낭은 암호화를 켠 채로 기내에 들고 가요. 뛰면 엘레나 팀장님이 월요일 같은 얼굴로 격납고에서 기다리기 전에 게이트에서 커피 한 잔 할 수 있어요.
 
 129. KAIO: Bora, então. Bira, cuida da sua avó e não saia do esconderijo até a Marlene mandar o recado. Você é a pessoa mais importante dessa história agora, e eu preciso de você inteiro, de cabelo pra cima, com a cabeça no lugar.
      카이우: 그럼 가자. 비라, 할머니를 돌보고 마를레니 검사님이 전갈을 보낼 때까지 은신처를 떠나지 마. 지금 이 이야기에서 네가 가장 중요한 사람이고 난 네가 머리를 똑바로 쓴 온전한 모습이길 바라.
@@ -427,4 +427,4 @@
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 1998년 측량 도면(Cartografia Norte, A. T. de Menezes)과 이라세마의 "지도를 보관하는 사람은 도난 시각도 보관한다" 전언, 아우바루의 "5시 12분" 말실수(녹음됨), "경찰서 친구", 이카루의 서류철 제안(매수 시도), 수요일 오전 8시 IFAN 지역 본부장의 "통합 허가서" 서명, 영어판 인장의 M-E-R-I... 판독, 콘소르시우 아우로라 베르지(자본금 1천 헤알).
-- 다음 화로 이어지는 끈: 청장의 "안전한 거래" 압박과 카이우의 선택(15화), 마를레니의 수색영장, 켈러의 브라질 진술, 마지막 허가서의 영어판 도장.
+- 다음 화로 이어지는 끈: 국장의 "안전한 거래" 압박과 카이우의 선택(15화), 마를레니의 수색영장, 켈러의 브라질 진술, 마지막 허가서의 영어판 도장.

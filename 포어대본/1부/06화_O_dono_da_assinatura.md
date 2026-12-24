@@ -284,8 +284,8 @@
 082. KAIO: Comi, mãe, comi peixe e arroz, e até um pedaço de pudim. Eu não sou apressado, eu sou eficiente. Mas diga, o que o padre falou da paciência, que eu ainda não ouvi nenhum sermão sobre isso?
      카이우: 먹었어요, 엄마, 생선과 밥, 푸딩 한 조각까지요. 저는 성급한 게 아니라 효율적인 거예요. 근데 말해 봐요, 신부님이 인내에 대해 뭐라고 했어요? 아직 그런 설교는 들은 적이 없어요.
 
-083. NEIDE: Ele contou uma história de um agricultor que plantou uma semente e ficou cavando todo dia pra ver se tinha brotado. No fim, a semente morreu, porque ele não deixou ela em paz. A Dona Lúcia chorou, coitada.
-     네이지: 어느 농부가 씨를 심고 싹이 텄는지 보려고 매일 파 봤다는 이야기를 했어. 결국 씨앗은 가만히 두지 않아서 죽었지. 루시아 부인이 울었어, 가엾게도.
+083. NEIDE: Ele contou uma história de um agricultor que plantou uma semente e ficou cavando todo dia pra ver se tinha brotado. No fim, a semente morreu, porque ele não deixou ela em paz. A Dona Cida chorou, coitada.
+     네이지: 어느 농부가 씨를 심고 싹이 텄는지 보려고 매일 파 봤다는 이야기를 했어. 결국 씨앗은 가만히 두지 않아서 죽었지. 시다 부인이 울었어, 가엾게도.
 
 084. KAIO: Bonito, mãe. E a moral é "deixe a semente em paz", né? Eu vou guardar essa. No meu trabalho, às vezes a gente tem que esperar, e quem fica cavando todo dia estraga o resultado.
      카이우: 아름답네요, 엄마. 교훈은 '씨앗을 가만히 두어라'죠? 기억할게요. 제 일에서도 가끔은 기다려야 하고 매일 파는 사람은 결과를 망치죠.

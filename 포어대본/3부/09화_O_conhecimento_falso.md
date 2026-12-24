@@ -2,9 +2,9 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 마나우스 목재 수출사·호텔 → 상루이스(바, 호텔 방, 은행 창구 맞은편 카페, 포우자다)  · 시점/날짜: 3부 2막 중반, 화요일 마나우스 → 수·목요일 상루이스
-> - 등장인물: KAIO, VERA LÚCIA AMORIM, TADEU, HELENA, CÁSSIO RANGEL, CAPITÃO ROQUE(MV Estrela Boreal 선장, 54세), LEANDRO MOTA, ANSELMO PIRES, DONA RAIMUNDA, ZECA
-> - 난이도: B1- · 첩보 기술: 미행 추적(acompanhamento) — 표적을 혼자 따라붙지 않고 교대로 관찰하며 시각·동선을 수첩에 적고, 두 번 눈에 띄면 빠지는 감시 방법 · 일상 대화 장면: 장면 3(축구 중계 논쟁: 치주카 아틀레치쿠 경기를 보며 하이문다·제카와 입씨름)
-> - 말투·방언 포인트: 호키 선장은 해안 사람 억양(“mermão” 대신 “companheiro”), 하이문다·제카는 마라냥(“pois é”, “rapaz”), 타데우는 “oxente”, “visse?”, 엘레나는 “uai”, “trem”, 카이우는 “pô”, “caraca”, “tá ligado”
+> - 등장인물: KAIO, VERA LÚCIA AMORIM, TADEU, HELENA, CÁSSIO RANGEL, CAPITÃO ROQUE(MV Estrela Boreal 선장, 54세), LEANDRO MOTA, ANSELMO PIRES, DONA RAIMUNDA, NONATO
+> - 난이도: B1- · 첩보 기술: 미행 추적(acompanhamento) — 표적을 혼자 따라붙지 않고 교대로 관찰하며 시각·동선을 수첩에 적고, 두 번 눈에 띄면 빠지는 감시 방법 · 일상 대화 장면: 장면 3(축구 중계 논쟁: 치주카 아틀레치쿠 경기를 보며 하이문다·노나투와 입씨름)
+> - 말투·방언 포인트: 호키 선장은 해안 사람 억양(“mermão” 대신 “companheiro”), 하이문다·노나투는 마라냥(“pois é”, “rapaz”), 타데우는 “oxente”, “visse?”, 엘레나는 “uai”, “trem”, 카이우는 “pô”, “caraca”, “tá ligado”
 
 ## 핵심 표현
 - **passa o bastão** — 바통을 넘기다(교대하다, passar o bastão)
@@ -83,11 +83,11 @@
 018. VERA: Por isso eu quero um método, e a Helena me mandou o resumo do que o serviço chama de acompanhamento. A primeira regra: ninguém segue sozinho. Com um só par de olhos, o alvo vira a esquina e some.
      베라: 그래서 방법이 필요하고 엘레나가 정보기관이 말하는 미행 추적 요약본을 보내 줬어요. 첫째 규칙은 혼자 따라가지 않는다는 거예요. 눈이 한 쌍이면 목표가 모퉁이를 돌자마자 사라져요.
 
-019. KAIO: Então a gente reveza. Eu fico na frente do banco, a senhora no café do outro lado da rua, e o Zeca, que conhece todo mundo, na esquina da praça pra ver pra onde o comandante vai depois.
-     카이우: 그럼 교대하는 거네요. 저는 은행 앞, 박사님은 길 건너 카페, 모두를 아는 제카는 광장 모퉁이에서 선장이 그다음에 어디로 가는지 보는 거고요.
+019. KAIO: Então a gente reveza. Eu fico na frente do banco, a senhora no café do outro lado da rua, e o Nonato, que conhece todo mundo, na esquina da praça pra ver pra onde o comandante vai depois.
+     카이우: 그럼 교대하는 거네요. 저는 은행 앞, 박사님은 길 건너 카페, 모두를 아는 노나투는 광장 모퉁이에서 선장이 그다음에 어디로 가는지 보는 거고요.
 
-020. VERA: Quase. O Zeca não entra, porque ele é conhecido e o comandante pode já ter visto a cara dele no porto. A segunda regra é usar gente que o alvo não reconhece, e a terceira é nunca olhar direto.
-     베라: 거의요. 제카는 안 돼요, 얼굴이 알려져 있고 선장이 부두에서 봤을 수도 있으니까요. 둘째 규칙은 목표가 알아보지 못하는 사람을 쓰는 거고, 셋째는 절대 정면으로 쳐다보지 않는 거예요.
+020. VERA: Quase. O Nonato não entra, porque ele é conhecido e o comandante pode já ter visto a cara dele no porto. A segunda regra é usar gente que o alvo não reconhece, e a terceira é nunca olhar direto.
+     베라: 거의요. 노나투는 안 돼요, 얼굴이 알려져 있고 선장이 부두에서 봤을 수도 있으니까요. 둘째 규칙은 목표가 알아보지 못하는 사람을 쓰는 거고, 셋째는 절대 정면으로 쳐다보지 않는 거예요.
 
 021. KAIO: Olhar pelo reflexo da vitrine, pela tela do celular, pelo cardápio. Eu aprendi a ler o cardápio de cabeça pra baixo, doutora, e ainda não consegui pedir nada que preste.
      카이우: 쇼윈도 반사로, 휴대폰 화면으로, 메뉴판 너머로 보는 거죠. 메뉴판을 거꾸로 읽는 법은 배웠는데 아직 제대로 된 걸 시킨 적이 없어요.
@@ -119,13 +119,13 @@
 030. VERA: Faz isso, e pede também a data da última escala do navio, porque eu tenho a leve impressão de que essa nota pode estar descrevendo uma viagem que nunca aconteceu.
      베라: 그래요. 그리고 배의 마지막 기항 날짜도 요청하세요. 이 서류가 일어나지 않은 항해를 설명하고 있을지 모른다는 가벼운 느낌이 들어요.
 
-### 장면 3 — 상루이스 구시가지 바, 수요일 저녁 (하이문다·제카와 함께 치주카 아틀레치쿠 경기 중계를 보며 입씨름한다)
+### 장면 3 — 상루이스 구시가지 바, 수요일 저녁 (하이문다·노나투와 함께 치주카 아틀레치쿠 경기 중계를 보며 입씨름한다)
 
-031. ZECA: Seu Carlos, chega aqui! O jogo do seu Azulão já começou e eu reservei dois lugares, um pro senhor e um pro sofrimento, que sempre vem junto.
-     제카: 카를루스 씨, 이리 오세요! 아줄랑 경기가 이미 시작됐는데 두 자리 잡아 놨어요. 하나는 카를루스 씨 몫이고 하나는 항상 같이 오는 고통 몫이에요.
+031. NONATO: Seu Carlos, chega aqui! O jogo do seu Azulão já começou e eu reservei dois lugares, um pro senhor e um pro sofrimento, que sempre vem junto.
+     노나투: 카를루스 씨, 이리 오세요! 아줄랑 경기가 이미 시작됐는데 두 자리 잡아 놨어요. 하나는 카를루스 씨 몫이고 하나는 항상 같이 오는 고통 몫이에요.
 
-032. KAIO: Valeu, Zeca, eu agradeço a gentileza, e já aviso que se o Tijuca perder, a culpa vai ser do técnico, do juiz, e do ventilador do bar, que atrapalha o sinal.
-     카이우: 고마워요, 제카. 호의 감사해요. 미리 말하는데 치주카가 지면 감독 탓, 심판 탓, 그리고 신호를 방해하는 바 선풍기 탓이에요.
+032. KAIO: Valeu, Nonato, eu agradeço a gentileza, e já aviso que se o Tijuca perder, a culpa vai ser do técnico, do juiz, e do ventilador do bar, que atrapalha o sinal.
+     카이우: 고마워요, 노나투. 호의 감사해요. 미리 말하는데 치주카가 지면 감독 탓, 심판 탓, 그리고 신호를 방해하는 바 선풍기 탓이에요.
 
 033. RAIMUNDA: Rapaz, eu nunca vi um time com o nome de bairro chique e a atitude de time de várzea, e eu sou do Sampaio, mas tenho um carinho por quem sofre com dignidade.
      하이문다: 이봐요, 멋진 동네 이름을 달고 동네 축구 팀 태도를 가진 팀은 처음 봐요. 전 삼파이우 팬이지만 품위 있게 고생하는 사람에겐 애정이 있어요.
@@ -133,17 +133,17 @@
 034. KAIO: Dona Raimunda, Tijuca não é bairro chique, é bairro com orgulho, e o orgulho do Azulão é continuar existindo mesmo depois de perder ontem.
      카이우: 하이문다 부인, 치주카는 고급 동네가 아니라 자부심 있는 동네예요. 아줄랑의 자부심은 어제 졌어도 계속 존재한다는 거죠.
 
-035. ZECA: Olha o lance, olha o lance! O zagueiro do Azulão deu um chutão pra frente que nem o goleiro entendeu, e a bola foi parar na arquibancada do lado errado!
-     제카: 저 장면 봐요, 저 장면! 아줄랑 수비수가 앞으로 뻥 찼는데 골키퍼도 이해 못 했고 공이 엉뚱한 쪽 관중석으로 갔어요!
+035. NONATO: Olha o lance, olha o lance! O zagueiro do Azulão deu um chutão pra frente que nem o goleiro entendeu, e a bola foi parar na arquibancada do lado errado!
+     노나투: 저 장면 봐요, 저 장면! 아줄랑 수비수가 앞으로 뻥 찼는데 골키퍼도 이해 못 했고 공이 엉뚱한 쪽 관중석으로 갔어요!
 
-036. KAIO: Isso é uma bola fora clássica, Zeca, o rapaz tinha três opções e escolheu a quarta, que nem estava no cardápio.
-     카이우: 전형적인 헛발질이에요, 제카. 선택지가 세 개였는데 메뉴에 없던 네 번째를 골랐어요.
+036. KAIO: Isso é uma bola fora clássica, Nonato, o rapaz tinha três opções e escolheu a quarta, que nem estava no cardápio.
+     카이우: 전형적인 헛발질이에요, 노나투. 선택지가 세 개였는데 메뉴에 없던 네 번째를 골랐어요.
 
-037. RAIMUNDA: O comentarista disse agora mesmo que o Azulão pode estar por um fio, e eu perguntei ao Zeca o que é isso, e ele disse que é quando o time está pior do que parece.
-     하이문다: 해설자가 방금 아줄랑이 실낱같은 상태일 수 있다고 했는데 제카에게 그게 뭐냐고 물으니 팀이 보이는 것보다 더 나쁜 상태라고 하더라고요.
+037. RAIMUNDA: O comentarista disse agora mesmo que o Azulão pode estar por um fio, e eu perguntei ao Nonato o que é isso, e ele disse que é quando o time está pior do que parece.
+     하이문다: 해설자가 방금 아줄랑이 실낱같은 상태일 수 있다고 했는데 노나투에게 그게 뭐냐고 물으니 팀이 보이는 것보다 더 나쁜 상태라고 하더라고요.
 
-038. ZECA: Mãe, o comentarista exagera, mas hoje ele tem razão, porque o time do seu Carlos está jogando com onze jogadores e uma novena.
-     제카: 엄마, 해설자는 과장하지만 오늘은 맞아요. 카를루스 씨 팀이 열한 명과 구일 기도로 뛰고 있으니까요.
+038. NONATO: Mãe, o comentarista exagera, mas hoje ele tem razão, porque o time do seu Carlos está jogando com onze jogadores e uma novena.
+     노나투: 엄마, 해설자는 과장하지만 오늘은 맞아요. 카를루스 씨 팀이 열한 명과 구일 기도로 뛰고 있으니까요.
 
 039. KAIO: Olha o respeito, a novena é a única coisa que ainda segura o placar, e a minha mãe, no Rio de Janeiro, deve estar com o terço na mão neste exato momento.
      카이우: 예의 좀 지켜요. 구일 기도가 지금 스코어를 붙잡는 유일한 거예요. 리우의 우리 엄마도 지금 묵주를 손에 쥐고 계실 거예요.
@@ -151,17 +151,17 @@
 040. RAIMUNDA: Aí eu respeito, que reza de mãe é coisa séria, e se a sua mãe está rezando pelo Azulão, então eu vou rezar também, mesmo sendo do Sampaio, pelo menos pelo empate.
      하이문다: 그럼 존중해요. 어머니 기도는 진지한 거니까요. 어머님이 아줄랑을 위해 기도하신다면 저도 삼파이우 팬이지만 적어도 무승부를 위해서 기도할게요.
 
-041. ZECA: Gol, gol, gol! Do Azulão, gente, do Azulão! Pasmem, o jogo virou, e o seu time empatou aos quarenta e quatro do segundo tempo!
-     제카: 골, 골, 골! 아줄랑이에요, 여러분, 아줄랑! 놀라세요, 판이 뒤집혔고 후반 44분에 동점이에요!
+041. NONATO: Gol, gol, gol! Do Azulão, gente, do Azulão! Pasmem, o jogo virou, e o seu time empatou aos quarenta e quatro do segundo tempo!
+     노나투: 골, 골, 골! 아줄랑이에요, 여러분, 아줄랑! 놀라세요, 판이 뒤집혔고 후반 44분에 동점이에요!
 
-042. KAIO: Eu não acredito, Zeca, eu estou arrepiado! Mãe, a senhora conseguiu, a novena funcionou, e eu vou ligar agora pra contar, mesmo que ela já saiba.
-     카이우: 못 믿겠어요, 제카, 소름 돋았어요! 엄마, 해내셨어요, 구일 기도가 먹혔어요. 지금 전화해서 말씀드릴게요, 이미 아실지라도요.
+042. KAIO: Eu não acredito, Nonato, eu estou arrepiado! Mãe, a senhora conseguiu, a novena funcionou, e eu vou ligar agora pra contar, mesmo que ela já saiba.
+     카이우: 못 믿겠어요, 노나투, 소름 돋았어요! 엄마, 해내셨어요, 구일 기도가 먹혔어요. 지금 전화해서 말씀드릴게요, 이미 아실지라도요.
 
 043. RAIMUNDA: Calma, rapaz, o juiz está olhando o monitor, e eu já vi esse filme: o gol anula, e você volta pro balcão com a cara do cachorro que perdeu o osso.
      하이문다: 진정해요, 이봐요. 심판이 모니터를 보고 있고 전 이 영화를 본 적이 있어요. 골이 취소되고, 뼈를 잃은 개 얼굴로 카운터에 돌아오죠.
 
-044. ZECA: Validou! O gol valeu, gente, o gol valeu, e hoje o Azulão sai com um ponto e eu vou ter que me render e pagar a cerveja pra todo mundo.
-     제카: 인정됐어요! 골이 유효예요, 여러분. 오늘 아줄랑이 승점 1점을 가져가고 저는 항복하고 모두에게 맥주를 사야 해요.
+044. NONATO: Validou! O gol valeu, gente, o gol valeu, e hoje o Azulão sai com um ponto e eu vou ter que me render e pagar a cerveja pra todo mundo.
+     노나투: 인정됐어요! 골이 유효예요, 여러분. 오늘 아줄랑이 승점 1점을 가져가고 저는 항복하고 모두에게 맥주를 사야 해요.
 
 ### 장면 4 — 상루이스 호텔 방, 수요일 밤 (타데우와 베라가 샘플 서류와 공개 기록을 대조해 위조를 확정한다)
 
@@ -398,22 +398,22 @@
 119. HELENA: Já estou cuidando disso com a procuradoria, Vera, e eu vou te passar o nome de quem vai conversar com ele, que é uma pessoa de confiança, e que não tem nada a ver com a minha casa.
      엘레나: 그건 검찰과 이미 처리 중이에요, 베라. 그와 대화할 사람 이름을 알려 줄게요. 믿을 만한 사람이고 제 쪽 사람은 아니에요.
 
-### 장면 9 — 상루이스 포우자다 현관, 금요일 새벽 (제카가 급보를 전하고 이어지는 이동이 열린다)
+### 장면 9 — 상루이스 포우자다 현관, 금요일 새벽 (노나투가 급보를 전하고 이어지는 이동이 열린다)
 
-120. ZECA: Seu Carlos, seu Carlos, acorda, é urgente, eu corri do cais até aqui, e a minha mãe me mandou bater na sua porta antes de o sol nascer, que eu nem sei como ela soube.
-     제카: 카를루스 씨, 카를루스 씨, 일어나요, 급해요. 부두에서 여기까지 뛰어왔고, 엄마가 해 뜨기 전에 문을 두드리라고 했는데 어떻게 아셨는지 모르겠어요.
+120. NONATO: Seu Carlos, seu Carlos, acorda, é urgente, eu corri do cais até aqui, e a minha mãe me mandou bater na sua porta antes de o sol nascer, que eu nem sei como ela soube.
+     노나투: 카를루스 씨, 카를루스 씨, 일어나요, 급해요. 부두에서 여기까지 뛰어왔고, 엄마가 해 뜨기 전에 문을 두드리라고 했는데 어떻게 아셨는지 모르겠어요.
 
-121. KAIO: Calma, Zeca, respira, e me diz o que aconteceu, pelo menos o começo da história, que eu ainda estou procurando o chinelo.
-     카이우: 진정해요, 제카, 숨 쉬고 무슨 일인지 말해 줘요. 적어도 이야기의 시작은요. 전 아직 슬리퍼를 찾고 있어요.
+121. KAIO: Calma, Nonato, respira, e me diz o que aconteceu, pelo menos o começo da história, que eu ainda estou procurando o chinelo.
+     카이우: 진정해요, 노나투, 숨 쉬고 무슨 일인지 말해 줘요. 적어도 이야기의 시작은요. 전 아직 슬리퍼를 찾고 있어요.
 
-122. ZECA: O Estrela Boreal zarpou às quatro da manhã, um dia antes do previsto, com as luzes de navegação apagadas e sem avisar a capitania, eu vi da guarita com o binóculo.
-     제카: 에스트렐라 보레알이 예정보다 하루 일찍 새벽 4시에 출항했어요. 항해등을 끄고 항만청에 알리지도 않았고, 경비 초소에서 쌍안경으로 봤어요.
+122. NONATO: O Estrela Boreal zarpou às quatro da manhã, um dia antes do previsto, com as luzes de navegação apagadas e sem avisar a capitania, eu vi da guarita com o binóculo.
+     노나투: 에스트렐라 보레알이 예정보다 하루 일찍 새벽 4시에 출항했어요. 항해등을 끄고 항만청에 알리지도 않았고, 경비 초소에서 쌍안경으로 봤어요.
 
-123. KAIO: Sem avisar a capitania? Isso é grave, Zeca, um navio não pode sair assim sem plano de navegação, e o que mais você viu enquanto ele saía?
-     카이우: 항만청에 알리지 않았다고요? 심각해요, 제카. 항해 계획 없이 그렇게 나갈 수 없어요. 출항할 때 또 뭘 봤어요?
+123. KAIO: Sem avisar a capitania? Isso é grave, Nonato, um navio não pode sair assim sem plano de navegação, e o que mais você viu enquanto ele saía?
+     카이우: 항만청에 알리지 않았다고요? 심각해요, 노나투. 항해 계획 없이 그렇게 나갈 수 없어요. 출항할 때 또 뭘 봤어요?
 
-124. ZECA: Eu vi dois caminhões encostados no cais, um com tambor azul e outro com caixa de madeira, e vi um homem de camisa social e óculos escuros ajudando a carregar, igual ao que apareceu na pousada.
-     제카: 부두에 트럭 두 대가 붙어 있었어요. 하나는 파란 드럼통, 하나는 나무 상자였고, 포우자다에 나타났던 것과 같은 와이셔츠에 선글라스 낀 남자가 싣는 걸 도왔어요.
+124. NONATO: Eu vi dois caminhões encostados no cais, um com tambor azul e outro com caixa de madeira, e vi um homem de camisa social e óculos escuros ajudando a carregar, igual ao que apareceu na pousada.
+     노나투: 부두에 트럭 두 대가 붙어 있었어요. 하나는 파란 드럼통, 하나는 나무 상자였고, 포우자다에 나타났던 것과 같은 와이셔츠에 선글라스 낀 남자가 싣는 걸 도왔어요.
 
 125. RAIMUNDA: Eu falei, eu falei, aquele homem tinha cara de quem não aceita nem água, e agora cada um dos meus nervos está dizendo que o navio foi embora com alguma coisa que não era pra ir.
      하이문다: 내가 말했죠, 내가 말했죠. 그 남자는 물도 안 받는 얼굴이었어요. 이제 제 신경 하나하나가 배가 가면 안 되는 걸 싣고 떠났다고 말하네요.
@@ -421,11 +421,11 @@
 126. KAIO: Dona Raimunda, a senhora pode ter razão, e a hora de agir é agora, então eu preciso falar com a doutora Vera e com a dona Helena antes de a gente perder o rastro do navio.
      카이우: 하이문다 부인, 부인 말이 맞을지도 몰라요. 지금이 행동할 때이니 배의 흔적을 놓치기 전에 베라 박사님과 엘레나 팀장님과 얘기해야 해요.
 
-127. ZECA: O navio vai pro norte, seu Carlos, na direção de Belém, e se vocês quiserem, eu conheço um barqueiro que sai do porto de Cujupe ainda hoje e pode nos aproximar sem chamar atenção.
-     제카: 배는 북쪽 벨렝 방향으로 가고 있어요, 카를루스 씨. 원하시면 오늘 쿠주페 항구에서 출발하는 뱃사공을 알아서, 주목 안 끌고 가까이 갈 수 있어요.
+127. NONATO: O navio vai pro norte, seu Carlos, na direção de Belém, e se vocês quiserem, eu conheço um barqueiro que sai do porto de Cujupe ainda hoje e pode nos aproximar sem chamar atenção.
+     노나투: 배는 북쪽 벨렝 방향으로 가고 있어요, 카를루스 씨. 원하시면 오늘 쿠주페 항구에서 출발하는 뱃사공을 알아서, 주목 안 끌고 가까이 갈 수 있어요.
 
-128. KAIO: Zeca, você já ajudou demais, e eu não quero que você ou a sua mãe corram nenhum risco, mas eu agradeço, e vou levar essa informação adiante.
-     카이우: 제카, 이미 너무 많이 도와줬어요. 당신이나 어머니가 어떤 위험도 지지 않길 바라요. 하지만 감사하고, 이 정보는 가져가겠습니다.
+128. KAIO: Nonato, você já ajudou demais, e eu não quero que você ou a sua mãe corram nenhum risco, mas eu agradeço, e vou levar essa informação adiante.
+     카이우: 노나투, 이미 너무 많이 도와줬어요. 당신이나 어머니가 어떤 위험도 지지 않길 바라요. 하지만 감사하고, 이 정보는 가져가겠습니다.
 
 129. VERA: Kaio, já estou de pé, ouvi a conversa do corredor, e a nossa vantagem pode ter acabado mesmo, mas o navio ainda tem que parar em algum porto, e todo porto tem um registro.
      베라: 카이우, 이미 일어나 있었고 복도에서 대화를 들었어요. 우리 우위가 끝났을지 몰라도 배는 어느 항구엔 서야 하고 모든 항구엔 기록이 있어요.

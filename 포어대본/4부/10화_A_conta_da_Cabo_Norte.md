@@ -177,8 +177,8 @@
 049. HELENA: Concordo, e é por isso que a gente trata o Evaldo como fonte potencial, não como alvo. Se ele souber o que está fazendo, ele vai se assustar, e se ele se assustar, vai dar com a língua nos dentes para a pessoa errada.
      엘레나: 동의해요. 그래서 우리는 에발두를 목표가 아니라 잠재적 정보원으로 다뤄요. 자기가 뭘 하는지 알게 되면 겁을 먹을 거고, 겁을 먹으면 엉뚱한 사람에게 비밀을 불어 버릴 테니까요.
 
-050. TADEU: Tem mais uma coisa que me deixou intrigado. O dinheiro que entrou na conta do Evaldo veio de uma empresa de consultoria aqui de Brasília, a Planalto Estratégia, com sede num prédio comercial em que a gente só achou uma sala vazia.
-     타데우: 흥미로운 게 하나 더 있어요. 에발두 계좌로 들어온 돈은 여기 브라질리아의 컨설팅 회사 플라날투 에스트라테지아에서 왔는데, 본사가 있는 상업 건물에 우리가 찾은 건 빈 사무실 하나뿐이에요.
+050. TADEU: Tem mais uma coisa que me deixou intrigado. O dinheiro que entrou na conta do Evaldo veio de uma empresa daqui de Brasília, a Planalto Alto Consultoria, com sede num prédio comercial em que a gente só achou uma sala vazia.
+     타데우: 흥미로운 게 하나 더 있어요. 에발두 계좌로 들어온 돈은 여기 브라질리아의 회사 플라날투 아우투 컨설토리아에서 왔는데, 본사가 있는 상업 건물에 우리가 찾은 건 빈 사무실 하나뿐이에요.
 
 051. KAIO: Sala vazia, empresa de fachada clássica, está na cara. Mas quem paga a luz e o condomínio dessa sala? Porque alguém tem que pagar, nem que seja uma vez por ano, para o prédio não tirar o letreiro da porta.
      카이우: 빈 사무실, 전형적인 껍데기 회사네, 뻔히 보여. 근데 그 방 전기료와 관리비는 누가 내? 최소한 일 년에 한 번은 내야 건물이 문패를 떼지 않을 텐데.
@@ -189,8 +189,8 @@
 053. HELENA: Então vamos pedir ao juiz o afastamento do sigilo bancário dessa conta, mas com muito cuidado. Eu não quero que o gerente da agência saiba da nossa curiosidade antes de a gente saber o que tem lá dentro.
      엘레나: 그럼 그 계좌의 금융 비밀 해제를 판사에게 요청하죠, 아주 조심해서요. 안에 뭐가 있는지 알기 전에 지점장이 우리 호기심을 아는 건 원치 않아요.
 
-054. TADEU: Combinado. Eu levo o pedido como investigação de lavagem, sem citar o Vampiro, sem citar a Cabo Norte, só o rastro da Planalto Estratégia. Menos nomes, menos risco de vazamento, né?
-     타데우: 알겠어요. 세탁 수사 건으로 올릴게요. 밤피루도 카부 노르치도 언급 없이 플라날투 에스트라테지아의 흔적만요. 이름이 적을수록 유출 위험도 적잖아요, 그쵸?
+054. TADEU: Combinado. Eu levo o pedido como investigação de lavagem, sem citar o Vampiro, sem citar a Cabo Norte, só o rastro da Planalto Alto Consultoria. Menos nomes, menos risco de vazamento, né?
+     타데우: 알겠어요. 세탁 수사 건으로 올릴게요. 밤피루도 카부 노르치도 언급 없이 플라날투 아우투 컨설토리아의 흔적만요. 이름이 적을수록 유출 위험도 적잖아요, 그쵸?
 
 055. HELENA: Exatamente. E o Evaldo? Quero uma conversa com ele em breve, mas só quando eu souber quanto ele sabe. Por enquanto, a gente fica de olho, sem se aproximar.
      엘레나: 맞아요. 그리고 에발두는요? 곧 대화하고 싶지만 그가 얼마나 아는지 알 때만요. 당분간은 접근하지 않고 지켜보기만 해요.
@@ -339,8 +339,8 @@
 102. KAIO: Entendido. Eu vou preparar uma hipótese de abordagem baseada no que o Tadeu levantar. Mas antes preciso de uma resposta sobre o rumo da operação. Para onde a gente vai agora?
      카이우: 알겠습니다. 타데우가 조사한 걸 바탕으로 접근 가설을 준비할게요. 하지만 작전 방향에 대한 답이 먼저 필요해요. 이제 우리는 어디로 가나요?
 
-103. HELENA: Vamos esperar a identificação do homem de cinza, a resposta do cadastro naval e o sigilo da Planalto Estratégia. Quando os três chegarem, eu decido se você fica em Luanda ou se a gente muda o foco de lugar.
-     엘레나: 회색 양복 남자의 신원, 선박 등록부 회신, 플라날투 에스트라테지아의 비밀 해제를 기다려요. 세 가지가 오면 당신이 루안다에 남을지 초점을 옮길지 결정할게요.
+103. HELENA: Vamos esperar a identificação do homem de cinza, a resposta do cadastro naval e o sigilo da Planalto Alto Consultoria. Quando os três chegarem, eu decido se você fica em Luanda ou se a gente muda o foco de lugar.
+     엘레나: 회색 양복 남자의 신원, 선박 등록부 회신, 플라날투 아우투 컨설토리아의 비밀 해제를 기다려요. 세 가지가 오면 당신이 루안다에 남을지 초점을 옮길지 결정할게요.
 
 ### 장면 8 — 브라질리아, ABIN 분석실, 다음 날 아침 (결과가 하나씩 도착한다)
 104. TADEU: Chefa, a ficha caiu agora de manhã. Os três resultados chegaram quase juntos, como se alguém tivesse combinado. Primeiro o cadastro naval: o barco é um cargueiro de segunda mão, antes chamado "Estrela Dourada", agora sem nome pintado no casco.
@@ -364,8 +364,8 @@
 110. KAIO: Exatamente. Ele pegou o envelope do Kiala, que provavelmente tinha as credenciais da conta e os poderes de assinatura. Dali ele vai montar a ponte entre o dinheiro do cliente e a conta que o Vampiro usa.
      카이우: 맞아요. 키알라의 봉투를 받았는데, 아마 계좌 인증 정보와 서명 권한이 들어 있었을 거예요. 거기서 고객의 돈과 밤피루가 쓰는 계좌 사이의 다리를 놓겠죠.
 
-111. TADEU: E o terceiro resultado, chefa, é o que eu queria que a senhora ouvisse sentada. O juiz liberou o sigilo da Planalto Estratégia. A conta que paga o condomínio recebe, todo mês, um depósito pequeno e regular, do mesmo remetente.
-     타데우: 그리고 세 번째 결과는 앉아서 들으셨으면 하는 거예요, 팀장님. 판사가 플라날투 에스트라테지아의 비밀을 풀어 줬어요. 관리비를 내는 계좌에 매달 같은 송금인에게서 작고 규칙적인 입금이 있어요.
+111. TADEU: E o terceiro resultado, chefa, é o que eu queria que a senhora ouvisse sentada. O juiz liberou o sigilo da Planalto Alto Consultoria. A conta que paga o condomínio recebe, todo mês, um depósito pequeno e regular, do mesmo remetente.
+     타데우: 그리고 세 번째 결과는 앉아서 들으셨으면 하는 거예요, 팀장님. 판사가 플라날투 아우투 컨설토리아의 비밀을 풀어 줬어요. 관리비를 내는 계좌에 매달 같은 송금인에게서 작고 규칙적인 입금이 있어요.
 
 112. HELENA: Quem é o remetente? Fala logo, Tadeu, que eu estou com a caneta na mão há um minuto.
      엘레나: 송금인이 누구예요? 빨리 말해요, 타데우. 1분째 펜을 들고 있다고요.
@@ -416,8 +416,8 @@
 127. KAIO: Sim, chefa. Fechei a janela, desliguei o Wi-Fi do hotel, e a TV está ligada num canal de novela portuguesa, para fazer barulho de fundo. Pode falar.
      카이우: 네, 팀장님. 창문 닫았고 호텔 와이파이 껐고, TV는 포르투갈 드라마 채널에 틀어 놨어요, 배경 소음용으로요. 말씀하세요.
 
-128. HELENA: O nome que o Tadeu me mostrou não vou dizer por linha nenhuma, mesmo segura. Digo só que tem duas coisas ali que me incomodam: uma é a posição da pessoa, a outra é o endereço do depósito. Os dois pedem prudência extrema.
-     엘레나: 타데우가 보여 준 이름은 아무리 안전한 회선이라도 말하지 않을 거예요. 거기 거슬리는 게 두 가지 있다고만 해 둘게요. 하나는 그 사람의 위치, 다른 하나는 입금 주소예요. 둘 다 극도의 신중함을 요구해요.
+128. HELENA: O nome que o Tadeu me mostrou não vou dizer por linha nenhuma, mesmo segura. Digo só que tem duas coisas ali que me incomodam: uma é a posição da pessoa, a outra é o endereço de quem faz o depósito. Os dois pedem prudência extrema.
+     엘레나: 타데우가 보여 준 이름은 아무리 안전한 회선이라도 말하지 않을 거예요. 거기 거슬리는 게 두 가지 있다고만 해 둘게요. 하나는 그 사람의 위치, 다른 하나는 입금자의 주소예요. 둘 다 극도의 신중함을 요구해요.
 
 129. KAIO: Entendido. Isso muda a minha missão em Luanda? Porque se for algo sensível, eu prefiro não ficar mais tempo do que o necessário. Tenho uma sensação ruim sobre a cidade e sobre o Kiala.
      카이우: 알겠습니다. 그게 루안다에서의 제 임무를 바꾸나요? 민감한 사안이면 필요 이상으로 오래 머물고 싶지 않아요. 도시와 키알라에 대해 나쁜 느낌이 들어요.

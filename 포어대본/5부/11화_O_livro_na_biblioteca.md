@@ -427,8 +427,8 @@
 131. LUÍZA: Que aula bonita! Você devia dar essa aula no meu colégio. Os meninos iam adorar, e eu ia ficar com ciúme da atenção. Mas me diz, você está bem? Eu estou ouvindo um cansaço que não é só de viagem.
      루이자: 아주 멋진 수업이네! 우리 학교에서 그 수업을 해 주면 좋겠어. 아이들이 좋아할 거고 나는 관심을 뺏겨서 질투할 거야. 그런데 말해 줘, 괜찮아? 여행 피로만이 아닌 피곤함이 들려.
 
-132. KAIO: Estou bem, mas eu fico pensando na Dona Lourdes, na irmã que chorou na igreja, em todo mundo que acredita sem querer. A mentira é um negócio que faz mal às pessoas mais bondosas, e isso me dói.
-     카이우: 괜찮아, 하지만 로우르지스 부인, 교회에서 운 자매, 의도 없이 믿는 모든 사람을 계속 생각해. 거짓은 가장 마음씨 좋은 사람들에게 해를 끼치는 거라 그게 아파.
+132. KAIO: Estou bem, mas eu fico pensando na Dona Cida, na irmã que chorou na igreja, em todo mundo que acredita sem querer. A mentira é um negócio que faz mal às pessoas mais bondosas, e isso me dói.
+     카이우: 괜찮아, 하지만 시다 부인, 교회에서 운 자매, 의도 없이 믿는 모든 사람을 계속 생각해. 거짓은 가장 마음씨 좋은 사람들에게 해를 끼치는 거라 그게 아파.
 
 133. LUÍZA: É por isso que eu me casei com você: você sente pelos outros e ainda assim faz o trabalho. Mas escuta, não vai chutar o balde, tá? Você ainda tem um campeonato inteiro para sofrer com o Azulão.
      루이자: 그래서 당신과 결혼했어. 남들 몫까지 느끼면서도 일을 해내니까. 그런데 들어, 모든 걸 내팽개치진 마, 알았지? 아줄랑 때문에 괴로워할 리그가 아직 한참 남았잖아.

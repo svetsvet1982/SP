@@ -150,7 +150,7 @@
      카이우: 적어 두죠. 그리고 돈은 어디서 나가나요? 제 쪽에 계좌를 준비해 두라고 알려야 하는데, 안 그러면 송금이 중간에 걸립니다.
 
 041. MATEUS: Não vai sair de Luanda, isso eu garanto. O senhor Gustavo, o argentino, é quem organiza a passagem do dinheiro por Buenos Aires. O resto o senhor vai ter que ouvir dele.
-     마테우스: 루안다에서는 나가지 않아요, 그건 보장합니다. 아르헨티나 사람 그링고 씨가 부에노스아이레스를 거치는 자금 이동을 조직해요. 나머지는 그에게서 들으셔야 합니다.
+     마테우스: 루안다에서는 나가지 않아요, 그건 보장합니다. 아르헨티나 사람 구스타보 씨가 부에노스아이레스를 거치는 자금 이동을 조직해요. 나머지는 그에게서 들으셔야 합니다.
 
 042. KAIO: Perfeito, já ajudou bastante. E agora, só pra amenizar o clima, me conta uma coisa leve: em Luanda, qual é o prato que o senhor recomenda pra quem quer comer bem sem passar mal?
      카이우: 완벽해요, 많이 도움이 됐어요. 분위기도 풀 겸 가벼운 질문 하나 할게요. 루안다에서 탈 없이 맛있게 먹으려면 어떤 요리를 추천하세요?
@@ -290,7 +290,7 @@
      그링고: 여보세요, 카이우 선생님, 아사도에서 만난 아르헨티나 사람 구스타보입니다. 전화로 해서 죄송해요, 선이 나쁠수록 제 포르투갈어가 더 엉망이 되고, 긴장하면 전부 뒤섞여서요.
 
 085. KAIO: Fica à vontade, Gustavo, eu entendo o seu portunhol melhor do que o meu cunhado entende a tabela do campeonato. O Mateus disse que o senhor organiza a passagem do dinheiro, é verdade?
-     카이우: 편하게 하세요, 그링고 씨. 제 처남이 리그 순위표를 이해하는 것보다 당신의 포르투뇰을 더 잘 이해하니까요. 마테우스 씨 말로는 자금 이동을 조직하신다던데 맞나요?
+     카이우: 편하게 하세요, 구스타보 씨. 제 처남이 리그 순위표를 이해하는 것보다 당신의 포르투뇰을 더 잘 이해하니까요. 마테우스 씨 말로는 자금 이동을 조직하신다던데 맞나요?
 
 086. GRINGO: É verdade, pero eu não gosto de falar dessas cosas por telefone. Por isso eu quero convidar o senhor pra voltar a Buenos Aires, porque a parcela passa por aqui. Um café, uma carne boa, e eu mostro todos os papéis com calma.
      그링고: 맞아요, 하지만 이런 건 전화로 얘기하기 싫습니다. 그래서 부에노스아이레스로 다시 초대하고 싶어요, 지급분이 이쪽을 지나가거든요. 커피 한잔, 좋은 고기, 그리고 서류 전부를 차분히 보여 드리죠.
@@ -308,13 +308,13 @@
      그링고: 발데마르도 올 겁니다만 대화는 제가 먼저 시작하길 원해요. 엄격하다고 소문났지만 실수를 용서하지 않는 사람일 뿐이고, 이 일에서 실수는 우리를 죽이는 전부죠.
 
 091. KAIO: Concordo plenamente com ele nessa parte. Bom, então eu aceito o convite. Mas me diga, Gustavo: é verdade que em Buenos Aires o futebol é mais respeitado que o governo?
-     카이우: 그 점은 전적으로 동의해요. 좋아요, 초대를 받아들이겠습니다. 그런데 말해 봐요, 그링고. 부에노스아이레스에선 축구가 정부보다 더 존중받는다는 게 사실이에요?
+     카이우: 그 점은 전적으로 동의해요. 좋아요, 초대를 받아들이겠습니다. 그런데 말해 봐요, 구스타보. 부에노스아이레스에선 축구가 정부보다 더 존중받는다는 게 사실이에요?
 
 092. GRINGO: Ha ha, é a pura verdade! Lá o presidente muda a cada quatro anos, mas o time do coração a gente mantém até o fim da vida, mesmo quando perde. O seu Azulão ainda lhe dá desgosto?
      그링고: 하하, 순수한 진실입니다! 거기선 대통령은 사 년마다 바뀌어도 마음의 팀은 죽을 때까지 지켜요, 져도요. 선생님의 아줄랑은 여전히 속을 썩이나요?
 
 093. KAIO: Tijuca Atlético, o Azulão. É um time que só me dá desgosto, mas desgosto fiel. Eu acho que é por isso que a gente se entende, Gustavo: nós dois torcemos por quem a gente não escolheu.
-     카이우: 치주카 아틀레치쿠, 아줄랑이에요. 속상한 일만 주는 팀이지만 충실하게 속상하죠. 그래서 우리가 말이 통하는 것 같아요, 그링고. 둘 다 선택하지 않은 팀을 응원하니까요.
+     카이우: 치주카 아틀레치쿠, 아줄랑이에요. 속상한 일만 주는 팀이지만 충실하게 속상하죠. 그래서 우리가 말이 통하는 것 같아요, 구스타보. 둘 다 선택하지 않은 팀을 응원하니까요.
 
 094. GRINGO: Qué frase linda, don Caio. Eu mando os detalhes do voo por um canal seguro amanhã. Hasta pronto, e não esqueça de levar apetite, que a parrilla aqui não perdoa quem come pouco.
      그링고: 멋진 말이네요, 카이우 선생님. 내일 안전한 경로로 비행 정보를 보내겠습니다. 곧 뵙죠, 식욕을 가져오세요, 여기 파리야는 적게 먹는 사람을 용서하지 않아요.
@@ -431,7 +431,7 @@
      타데우: 비상 채널로 암호화 메시지 수신. '부에노스아이레스 출장 승인. 밤피루가 다시 직접 만나기를 원하고 지급분은 사흘 뒤 그곳을 지나감. 같은 번호에 두 번 걸지 말 것.'
 
 130. KAIO: Entendido, Tadeu. Acabei de escutar a mesma frase da boca do próprio Vampiro, só que ele disse com mais veneno. Embarco na primeira ligação com o Gustavo. Vou fechar o canal agora.
-     카이우: 알겠어요, 타데우. 방금 밤피루 본인 입에서 같은 문장을 들었는데, 그는 더 독하게 말했어요. 그링고와 첫 연락이 되는 대로 출발합니다. 이제 채널을 닫을게요.
+     카이우: 알겠어요, 타데우. 방금 밤피루 본인 입에서 같은 문장을 들었는데, 그는 더 독하게 말했어요. 구스타보와 첫 연락이 되는 대로 출발합니다. 이제 채널을 닫을게요.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 발데마르가 일회용 기기의 번호를 알고 있었다 → 내부 유출 가능성(타데우의 조용한 감사). 이레니는 키트 50개의 용도와 '출발 지점'을 알고 불편해한다(전향 가능성). 오레스치스가 세부 사항을 유난히 자세히 묻는다. 그링고가 부에노스아이레스 초대와 지급분 경유 3일 전 일정을 제시.

@@ -24,8 +24,8 @@
 ## 대본
 
 ### 장면 1 — 브라질리아 아사 술, 임대 차고, 화요일 아침 (엘레나가 신입들 앞에서 지난 일을 정리하고 오늘의 훈련을 소개한다)
-001. HELENA: Bom dia, gente. Antes de começar, vamos recapitular, porque quem chegou há seis meses ainda acha que isto aqui é um curso de curiosidades, e não é.
-     엘레나: 좋은 아침이에요, 여러분. 시작하기 전에 정리부터 하죠. 여섯 달 전에 온 사람들은 아직 이게 교양 강좌인 줄 아는데, 아니거든요.
+001. HELENA: Bom dia, gente. Antes de começar, vamos recapitular, porque quem chegou faz alguns meses ainda acha que isto aqui é um curso de curiosidades, e não é.
+     엘레나: 좋은 아침이에요, 여러분. 시작하기 전에 정리부터 하죠. 몇 달 전에 온 사람들은 아직 이게 교양 강좌인 줄 아는데, 아니거든요.
 
 002. JÚLIA: Eu não acho que seja um curso de curiosidades, dona Helena, mas confesso que ainda me surpreendo quando vejo que o nosso quartel-general é uma garagem com cheiro de óleo e um bebedouro quebrado.
      줄리아: 저는 교양 강좌라고 생각하지 않아요, 엘레나 팀장님. 다만 우리 본부가 기름 냄새 나는 차고에 고장 난 정수기뿐이라는 게 아직도 놀랍긴 해요.

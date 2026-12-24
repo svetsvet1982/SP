@@ -263,8 +263,8 @@
 077. KAIO: Segurança patrimonial. Isso bate com o que o dono do bar falou, que o boné tem o nome de uma empresa. E essa empresa de segurança presta serviço pra quem?
      카이우: 시설 경비라. 바 주인이 모자에 회사 이름이 있다고 한 것과 맞네. 그 경비 회사는 누구에게 서비스를 제공해?
 
-078. TADEU: Aí está o pedaço bom. Entre os clientes dela tem a Norte Óleo Serviços, o contrato é de dois anos atrás. Mas eu preciso avisar: isso não prova que ele esteja seguindo você. Pode ser rotina de segurança.
-     타데우: 바로 그게 좋은 대목이야. 고객 중에 노르치 오레우 서비스가 있고 계약은 2년 전이야. 하지만 알려 둬야 해, 그가 너를 따라다닌다는 증거는 아니야. 경비 일과일 수도 있어.
+078. TADEU: Aí está o pedaço bom. Entre os clientes dela tem a Petroserv, o contrato é de dois anos atrás. Mas eu preciso avisar: isso não prova que ele esteja seguindo você. Pode ser rotina de segurança.
+     타데우: 바로 그게 좋은 대목이야. 고객 중에 페트로세르브가 있고 계약은 2년 전이야. 하지만 알려 둬야 해, 그가 너를 따라다닌다는 증거는 아니야. 경비 일과일 수도 있어.
 
 079. KAIO: Concordo, é muita coincidência pra ser coincidência, mas pouca prova pra ser certeza. Eu vou tratar como possível vigilância, e não vou confrontar ninguém. Não ia dar nada bom.
      카이우: 동의해. 우연이라기엔 너무 많은 우연이고 확신이라기엔 증거가 부족해. 감시일 가능성으로 다루고 아무에게도 따지지 않을 거야. 좋을 게 없으니까.
@@ -432,5 +432,5 @@
      엘레나: 고마워하지 말고 살아 있는 걸로 고마움을 표해요. 잘 자요, 여러분.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 노란 모자의 호나우두 타바리스(전직 육군 병사, 경비 회사 직원)는 노르치 오레우 서비스와 계약된 경비 회사 소속이다. 안셀무는 "항구에서 두 분을 봤다"고 말해 감시를 흘렸다. 하숙집에 정체불명의 남자가 투숙객에 대해 캐물었다. 항만 노동자 베네지투는 목요일마다 검사원이 커피를 마시러 간다고 증언했다.
+- 복선: 노란 모자의 호나우두 타바리스(전직 육군 병사, 경비 회사 직원)는 페트로세르브와 계약된 경비 회사 소속이다. 안셀무는 "항구에서 두 분을 봤다"고 말해 감시를 흘렸다. 하숙집에 정체불명의 남자가 투숙객에 대해 캐물었다. 항만 노동자 베네지투는 목요일마다 검사원이 커피를 마시러 간다고 증언했다.
 - 다음 화로 이어지는 끈: 카시우가 "은행도 아니고 전화도 아닌" 만남을 요청했다. 엘레나는 직접 접촉 금지를 지시했으므로 중간 전달자를 쓴 간접 경로를 마련해야 한다.

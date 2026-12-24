@@ -25,8 +25,8 @@
 ## 대본
 
 ### 장면 1 — 브라질리아, ABIN 안전가옥 회의실, 아침 6시 (남은 시간 72시간, 엘레나의 상황 정리)
-001. HELENA: Bom dia, pessoal. Antes de qualquer café, vamos recapitular, porque o relógio está contra a gente. Na quinta à noite, o Posto Pedra Branca foi atacado, houve mortos, e desde então o general Aragão repete na televisão que a culpa é de um grupo vindo do Paraguai.
-     엘레나: 좋은 아침이에요, 여러분. 커피 전에 정리부터 하죠. 시간이 우리 편이 아니니까요. 목요일 밤 페드라 브랑카 초소가 공격받아 사망자가 났고, 그 뒤로 아라가웅 장군은 파라과이에서 넘어온 무리의 짓이라고 방송에서 되풀이하고 있어요.
+001. HELENA: Bom dia, pessoal. Antes de qualquer café, vamos recapitular, porque o relógio está contra a gente. Na quinta à noite, o Posto Igarapé Fundo foi atacado, dois soldados saíram feridos, e desde então o general Aragão repete na televisão que a culpa é de um grupo vindo do Paraguai.
+     엘레나: 좋은 아침이에요, 여러분. 커피 전에 정리부터 하죠. 시간이 우리 편이 아니니까요. 목요일 밤 이가라페 푼두 초소가 공격받아 병사 둘이 부상을 입었고, 그 뒤로 아라가웅 장군은 파라과이에서 넘어온 무리의 짓이라고 방송에서 되풀이하고 있어요.
 
 002. KAIO: Eu vi a entrevista de ontem, Helena. Ele fala devagar, olha direto pra câmera e usa a palavra "soberania" a cada dez segundos. Quem não sabe o que está por trás compra a história inteira.
      카이우: 어제 인터뷰 봤어요, 엘레나. 천천히 말하고, 카메라를 똑바로 쳐다보고, 10초마다 "주권"이라는 단어를 쓰더군요. 속사정을 모르는 사람은 이야기를 통째로 믿겠어요.
@@ -123,8 +123,8 @@
 032. KAIO: Mãe, calma, eu estou bem, estou comendo pão com manteiga e tomando café, olha só que luxo. Foi só reunião cedo, essas coisas de trabalho de comércio exterior, o pessoal da balança comercial fica nervoso.
      카이우: 엄마, 진정해요, 저 잘 있어요. 빵에 버터 발라 먹고 커피 마시는 중이에요, 사치죠. 이른 회의였을 뿐이에요, 무역 쪽 일이 그렇잖아요, 무역수지 담당자들이 예민해져서요.
 
-033. NEIDE: Balança comercial, sei. Mas eu vi no jornal essa história da fronteira, os soldados que morreram, e fiquei com o coração pequenininho. Você não vai pra lá, vai? Diz que você fica sentadinho em Brasília.
-     네이지: 무역수지, 그래. 그런데 신문에서 국경 얘기를 봤어, 죽은 군인들 얘기, 그래서 가슴이 조마조마했어. 너 거기 안 가는 거지? 브라질리아에 얌전히 앉아 있다고 말해 줘.
+033. NEIDE: Balança comercial, sei. Mas eu vi no jornal essa história da fronteira, os soldados que se feriram, e fiquei com o coração pequenininho. Você não vai pra lá, vai? Diz que você fica sentadinho em Brasília.
+     네이지: 무역수지, 그래. 그런데 신문에서 국경 얘기를 봤어, 다친 군인들 얘기, 그래서 가슴이 조마조마했어. 너 거기 안 가는 거지? 브라질리아에 얌전히 앉아 있다고 말해 줘.
 
 034. KAIO: Mãe, eu sou funcionário público, não sou soldado. A senhora sabe que eu fico em sala com ar-condicionado e planilha. O máximo de perigo que eu corro é um colega derrubar café no meu teclado.
      카이우: 엄마, 전 공무원이지 군인이 아니에요. 에어컨 있는 방에서 엑셀 파일이나 만지는 거 아시잖아요. 제가 겪는 최대 위험은 동료가 키보드에 커피를 쏟는 거예요.
@@ -277,8 +277,8 @@
      타데우: 그건 강등팀 수비수가 할 조언이지만 받아들이죠. 스테이크 드세요, 시간이 가고 있고 엘레나는 40분 안에 우리가 책상에 돌아오길 원할 테니까요.
 
 ### 장면 7 — 국방 자문 사무실 복도, 오후 3시 (엘레나와 자문관 라세르다의 대면)
-083. HELENA: Doutor Humberto, agradeço por me receber sem hora marcada. Eu vou pôr as cartas na mesa: a imagem do ataque ao Posto Pedra Branca pode ser uma montagem, e o Conselho vai decidir em cima dela.
-     엘레나: 움베르투 박사님, 약속 없이 만나 주셔서 감사합니다. 패를 다 까놓고 말씀드리죠. 페드라 브랑카 초소 공격 영상은 조작일 수 있고, 국방회의는 그걸 근거로 결정하려 합니다.
+083. HELENA: Doutor Humberto, agradeço por me receber sem hora marcada. Eu vou pôr as cartas na mesa: a imagem do ataque ao Posto Igarapé Fundo pode ser uma montagem, e o Conselho vai decidir em cima dela.
+     엘레나: 움베르투 박사님, 약속 없이 만나 주셔서 감사합니다. 패를 다 까놓고 말씀드리죠. 이가라페 푼두 초소 공격 영상은 조작일 수 있고, 국방회의는 그걸 근거로 결정하려 합니다.
 
 084. HUMBERTO: Helena, eu a conheço há vinte anos e sei que a senhora não vem aqui por capricho. Mas a senhora sabe que, do lado de lá da mesa, ninguém quer ouvir a palavra "montagem" sem uma prova na mão.
      움베르투: 엘레나, 알고 지낸 지 20년이라 변덕으로 오시는 게 아닌 건 압니다. 하지만 저쪽 테이블에서는 증거 없이 "조작"이라는 단어를 듣고 싶어 하는 사람이 없다는 것도 아시잖아요.
@@ -320,8 +320,8 @@
 096. KAIO: General, é um prazer. Eu vim só entregar um relatório a uma colega do setor administrativo. Mas, já que estamos aqui, eu posso dizer que acompanho o trabalho do senhor com muita atenção, principalmente nas entrevistas.
      카이우: 장군님, 영광입니다. 저는 행정부서 동료에게 보고서를 전달하러 왔을 뿐입니다. 하지만 이렇게 마주쳤으니 말씀드리자면, 특히 인터뷰에서 장군님 일을 매우 주의 깊게 지켜보고 있습니다.
 
-097. ARAGÃO: Fico lisonjeado. Eu falo pouco e procuro falar claro: a pátria não espera, e o inimigo também não. Dois soldados jovens morreram naquele posto, e eu não vou aceitar que alguém transforme essa dor em burocracia.
-     아라가웅: 과분한 말씀이군요. 저는 말을 적게 하고 분명하게 하려 합니다. 조국은 기다려 주지 않고 적도 마찬가지입니다. 그 초소에서 젊은 병사 둘이 죽었고, 저는 누가 그 아픔을 관료주의로 바꾸도록 두지 않겠습니다.
+097. ARAGÃO: Fico lisonjeado. Eu falo pouco e procuro falar claro: a pátria não espera, e o inimigo também não. Dois soldados jovens foram feridos naquele posto, e eu não vou aceitar que alguém transforme essa dor em burocracia.
+     아라가웅: 과분한 말씀이군요. 저는 말을 적게 하고 분명하게 하려 합니다. 조국은 기다려 주지 않고 적도 마찬가지입니다. 그 초소에서 젊은 병사 둘이 부상을 입었고, 저는 누가 그 아픔을 관료주의로 바꾸도록 두지 않겠습니다.
 
 098. KAIO: Eu respeito a dor, general, e peço desculpas se pareci frio. Só que, como gente do comércio, eu aprendi que quando todos os números batem perfeitos demais, a gente costuma revisar uma segunda vez. É só hábito de planilha.
      카이우: 그 아픔은 존중합니다, 장군님. 차가워 보였다면 사과드립니다. 다만 무역 일을 하는 사람으로서, 숫자가 지나치게 완벽히 맞으면 한 번 더 검토하는 법을 배웠습니다. 그냥 엑셀 습관이에요.

@@ -30,8 +30,8 @@
 002. KAIO: Eu também, e olha que durmo bem até em avião. Júlia está no quarto fazendo as malas, então a gente pode bater um papo tranquilo, como dois conhecidos que se despedem de uma cidade.
      카이우: 저도요, 비행기에서도 잘 자는 편인데요. 줄리아는 방에서 짐을 싸고 있으니 작별하는 지인 두 사람처럼 편하게 수다를 떨어도 됩니다.
 
-003. SAMIRA: Então vou ser rápida e falar baixo. O nome que eu li na versão árabe foi Rogério Camargo Lins, diretor de contratos de uma autarquia federal de obras. Escrito inteiro, com o cargo ao lado.
-     사미라: 그럼 빠르게, 낮은 목소리로 말할게요. 아랍어판에서 읽은 이름은 호제리우 카마르구 린스, 연방 공사 관리 기관의 계약국장이에요. 직책까지 옆에 전부 적혀 있었어요.
+003. SAMIRA: Então vou ser rápida e falar baixo. O nome que eu li na versão árabe foi Otávio Bastos Lins, diretor de contratos de uma autarquia federal de obras. Escrito inteiro, com o cargo ao lado.
+     사미라: 그럼 빠르게, 낮은 목소리로 말할게요. 아랍어판에서 읽은 이름은 오타비우 바스투스 린스, 연방 공사 관리 기관의 계약국장이에요. 직책까지 옆에 전부 적혀 있었어요.
 
 004. KAIO: Obrigado, Samira. Sei o quanto isso pesa para você, e quero que escute uma coisa: não vou pedir que repita isso em lugar nenhum se você não estiver pronta e protegida.
      카이우: 고마워요, 사미라. 이게 당신에게 얼마나 무거운지 알아요. 하나 들어 주세요, 당신이 준비되고 보호받기 전에는 어디서도 이걸 반복하라고 요구하지 않을 겁니다.
@@ -269,8 +269,8 @@
 080. HELENA: Então é isso. Vou ligar para o delegado Renato Aguiar e para o procurador Danilo Freitas, e marcar um encontro amanhã às oito, num lugar neutro. Eu confio nos dois, mas a gente precisa pisar em ovos até o último carimbo.
      엘레나: 그럼 그렇게 해요. 레나투 아기아르 수사관과 다닐루 프레이타스 검사에게 전화해서 내일 8시에 중립 장소에서 만나기로 할게요. 둘을 믿지만 마지막 도장 때까지 살얼음을 걸어야 해요.
 
-081. JÚLIA: E o nome que a Samira reconheceu, o Rogério Camargo Lins? A gente entrega agora ou prefere manter a gente mais um pouco, esperando uma segunda confirmação independente?
-     줄리아: 사미라가 알아본 이름 호제리우 카마르구 린스는요? 지금 넘기나요, 아니면 독립된 두 번째 확인을 기다리며 좀 더 쥐고 있나요?
+081. JÚLIA: E o nome que a Samira reconheceu, o Otávio Bastos Lins? A gente entrega agora ou prefere manter a gente mais um pouco, esperando uma segunda confirmação independente?
+     줄리아: 사미라가 알아본 이름 오타비우 바스투스 린스는요? 지금 넘기나요, 아니면 독립된 두 번째 확인을 기다리며 좀 더 쥐고 있나요?
 
 082. HELENA: A fonte sozinha, não. Eu vou entregar como informação sem confirmação, com o grau de confiança escrito, e o procurador decide se cruza com outros elementos. Se alguém pergunta, a Samira nunca foi nomeada neste papel.
      엘레나: 출처 하나로는 안 돼요. 확인되지 않은 정보로 신뢰 등급을 적어 넘기고, 검사가 다른 요소와 교차할지 결정할 거예요. 누가 물으면 사미라는 이 문서에 이름이 오르지 않았어요.
@@ -435,5 +435,5 @@
      엘레나: 약속해요, 제가 괜히 약속하지 않는 거 알잖아요. 브루누를 데려와요, 서류는 혼자 만들어지지 않고 새벽은 아무도 기다려 주지 않아요.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 사미라가 읽은 이름 호제리우 카마르구 린스(연방 공사 기관 계약국장), 높은 직급 자격 증명으로 한밤에 사건 폴더 접근 시도, 타데우가 만든 숨은 3중 사본, "서랍을 닫는 사람"에 대한 카이우의 우려.
+- 복선: 사미라가 읽은 이름 오타비우 바스투스 린스(연방 공사 기관 계약국장), 높은 직급 자격 증명으로 한밤에 사건 폴더 접근 시도, 타데우가 만든 숨은 3중 사본, "서랍을 닫는 사람"에 대한 카이우의 우려.
 - 다음 화로 이어지는 끈: 새벽 6시 30분 연방경찰·검찰과의 전달, 마르쿠스 가족과 사미라의 보호, 자격 증명 주인의 정체, 서류 봉인에 대한 불길한 예감.

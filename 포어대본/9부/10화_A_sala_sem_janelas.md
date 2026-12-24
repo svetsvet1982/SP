@@ -30,7 +30,7 @@
      엘레나: 카이우, 거기 앉아서 이 커피 식기 전에 마셔. 파우스투 박사가 오기까지 한 시간 있는데, 그 전에 너랑 열어야 할 서류철이 있어. 라구 노르치의 네 정보원, 하이문두 씨 서류철이야.
 
 002. KAIO: Obrigado, dona Helena. Eu não dormi quase nada, e confesso que não pensei no Seu Raimundo desde que voltei de Londres. O zelador do prédio em frente é uma pessoa tão discreta que eu me esqueço de que ele é nossa fonte.
-     카이우: 고맙습니다, 엘레나 국장님. 거의 못 잤고, 런던에서 돌아온 뒤로 하이문두 씨는 생각도 못 했어요. 맞은편 건물 관리인은 너무 조용한 분이라 우리 정보원이라는 걸 잊어버리곤 해요.
+     카이우: 고맙습니다, 엘레나 팀장님. 거의 못 잤고, 런던에서 돌아온 뒤로 하이문두 씨는 생각도 못 했어요. 맞은편 건물 관리인은 너무 조용한 분이라 우리 정보원이라는 걸 잊어버리곤 해요.
 
 003. HELENA: É exatamente essa discrição que a gente protege. Eu abri o caderno de contato e vi que o último encontro com ele foi há onze semanas. Fonte que fica onze semanas sem ser vista começa a se sentir esquecida, e fonte esquecida fala com quem lembrar dela.
      엘레나: 바로 그 조용함을 우리가 지키는 거야. 접촉 기록부를 열어 보니 그와의 마지막 만남이 11주 전이더라. 11주 동안 만나지 못한 정보원은 잊혔다고 느끼기 시작하고, 잊힌 정보원은 자기를 기억해 주는 사람에게 말을 해.
@@ -56,8 +56,8 @@
 010. KAIO: E o doutor Fausto vai pedir esse envelope. Ele tem fama de abrir o que estiver lacrado. Eu preciso saber o que fazer se ele me perguntar o nome da fonte, porque a minha vontade é proteger o homem a qualquer custo.
      카이우: 파우스투 박사가 그 봉투를 요구할 거예요. 봉인된 건 뭐든 연다는 소문이 있죠. 정보원 이름을 물으면 어떻게 해야 하는지 알아야 해요, 제 마음은 그분을 무슨 수를 써서든 지키고 싶거든요.
 
-011. HELENA: Você responde: "Eu tenho uma fonte nessa região, o nome só a diretora pode liberar". E eu libero, mas só se ele provar que precisa, e só ao Fausto em pessoa, sem assistente e sem cópia. Proteger fonte também é regra de Estado.
-     엘레나: "그 지역에 정보원이 하나 있고 이름은 국장만 공개할 수 있습니다"라고 답해. 그러면 내가 공개하는데, 그가 필요성을 증명할 때만 하고 파우스투 본인에게만, 보조원도 복사본도 없이야. 정보원 보호도 국가의 규칙이야.
+011. HELENA: Você responde: "Eu tenho uma fonte nessa região, o nome só a chefe pode liberar". E eu libero, mas só se ele provar que precisa, e só ao Fausto em pessoa, sem assistente e sem cópia. Proteger fonte também é regra de Estado.
+     엘레나: "그 지역에 정보원이 하나 있고 이름은 팀장만 공개할 수 있습니다"라고 답해. 그러면 내가 공개하는데, 그가 필요성을 증명할 때만 하고 파우스투 본인에게만, 보조원도 복사본도 없이야. 정보원 보호도 국가의 규칙이야.
 
 012. KAIO: Entendido. E existe uma coisa que eu preciso contar, porque o senhor Raimundo me ligou na semana passada. Ele disse que viu uma van branca estacionada em frente à casa por duas noites, e que o motorista nunca desceu.
      카이우: 알겠습니다. 그리고 말씀드릴 게 있는데, 지난주에 하이문두 씨가 전화했어요. 흰색 밴이 이틀 밤 집 앞에 서 있었고 운전사는 한 번도 내리지 않았다고 했어요.
@@ -162,7 +162,7 @@
      파우스투: 호텔, 점심, 영수증을 적었습니다. 제가 자주 하는 말이, 잘 짜인 거짓말은 시각은 많고 영수증은 적고, 지루한 진실은 뭐든 영수증이 있다는 겁니다.
 
 044. KAIO: Então eu devo ser a verdade mais chata do prédio, doutor. Tenho recibo até do pão de queijo, e a dona Helena sempre reclama que eu junto papel demais.
-     카이우: 그럼 제가 이 건물에서 제일 지루한 진실이겠네요, 박사님. 치즈빵 영수증까지 있고 엘레나 국장님은 제가 종이를 너무 모은다고 늘 불평하시죠.
+     카이우: 그럼 제가 이 건물에서 제일 지루한 진실이겠네요, 박사님. 치즈빵 영수증까지 있고 엘레나 팀장님은 제가 종이를 너무 모은다고 늘 불평하시죠.
 
 045. FAUSTO: Muito bem. E depois do almoço? O senhor foi direto para a casa de vidro ou passou em outro lugar?
      파우스투: 좋습니다. 점심 뒤에는요? 곧장 유리 집으로 가셨습니까, 아니면 다른 곳에 들르셨습니까?
@@ -186,7 +186,7 @@
      파우스투: 좋네요, 확인 가능합니다. 밤에 유리 집에는 몇 시에 도착하셨습니까?
 
 052. KAIO: Eu não cheguei à casa de vidro naquela noite. Fui para lá só de manhã, depois do telefonema da dona Helena, e já encontrei a viatura e a perícia no portão.
-     카이우: 그날 밤에는 유리 집에 가지 않았습니다. 엘레나 국장님의 전화를 받고 아침에야 갔고, 이미 순찰차와 감식반이 문 앞에 있었습니다.
+     카이우: 그날 밤에는 유리 집에 가지 않았습니다. 엘레나 팀장님의 전화를 받고 아침에야 갔고, 이미 순찰차와 감식반이 문 앞에 있었습니다.
 
 053. FAUSTO: Então por que o seu cartão de acesso foi registrado na entrada lateral às duas e quarenta da madrugada, vinte e seis minutos depois do alarme?
      파우스투: 그렇다면 왜 당신 출입 카드가 새벽 2시 40분, 경보 26분 뒤에 옆문에 기록됐습니까?
@@ -221,7 +221,7 @@
      파우스투: 저는 진실을 이해하려는 겁니다. 피로 때문에 진술이 바뀐다면 이전 진술이 허약했다는 뜻이고, 그것도 제게 쓸모가 있습니다. 어쨌든 지난달 얘기를 해 주세요.
 
 063. KAIO: No último mês eu trabalhei em duas frentes, as duas registradas no relatório mensal que a dona Helena assinou. Eu posso resumir o que fiz em cada semana, se o senhor quiser.
-     카이우: 지난달에는 두 건을 맡았고 둘 다 엘레나 국장님이 서명한 월간 보고서에 등록돼 있습니다. 원하시면 주마다 한 일을 요약하겠습니다.
+     카이우: 지난달에는 두 건을 맡았고 둘 다 엘레나 팀장님이 서명한 월간 보고서에 등록돼 있습니다. 원하시면 주마다 한 일을 요약하겠습니다.
 
 064. FAUSTO: Não, quero outra coisa. Me conte do seu casamento. A Luíza sabe o que o senhor faz de verdade, ou ela também acredita na história de "comércio exterior"?
      파우스투: 아니, 다른 걸 원합니다. 결혼 생활을 얘기해 보세요. 루이자 씨는 당신이 실제로 뭘 하는지 압니까, 아니면 부인도 "통상" 이야기를 믿습니까?
@@ -250,7 +250,7 @@
 ### 장면 6 — ABIN 구내 카페, 오후 3시 (줄리아와 타데우가 기다리며 로그를 확인한다)
 
 072. JÚLIA: Tadeu, eu não aguento mais esperar. Faz seis horas que o Kaio está naquela sala e ninguém me diz nada. Eu sou a nova da equipe, não a decorativa, uai... quer dizer, ai, estou até falando igual a dona Helena.
-     줄리아: 타데우, 더는 못 기다리겠어요. 카이우가 그 방에 있은 지 여섯 시간인데 아무도 말해 주지 않아요. 저는 팀의 신입이지 장식품이 아니라고요, 어머... 아니, 아이고, 제가 엘레나 국장님 말투를 따라 하고 있네요.
+     줄리아: 타데우, 더는 못 기다리겠어요. 카이우가 그 방에 있은 지 여섯 시간인데 아무도 말해 주지 않아요. 저는 팀의 신입이지 장식품이 아니라고요, 어머... 아니, 아이고, 제가 엘레나 팀장님 말투를 따라 하고 있네요.
 
 073. TADEU: Calma, Júlia, oxente. Eu também estou com o estômago embrulhado, mas passar nervoso não resolve nada, visse? Toma um café e come esse pão de queijo, que você tá branca igual papel.
      타데우: 진정해요, 줄리아. 나도 속이 뒤집어졌지만 초조해한다고 해결되는 게 없어요, 알겠죠? 커피 마시고 이 치즈빵 먹어요, 종이처럼 하얗네요.
@@ -289,7 +289,7 @@
      줄리아: 이 정보를 어떻게 해요? 안에 가져가면 파우스투가 카이우에게 불리하게 쓸 수 있고, 숨기면 우리도 같은 처지가 돼요.
 
 085. TADEU: Eu vou entregar à dona Helena, em mão, antes de qualquer outra pessoa. Se tiver que ser usado, que seja pela chefe que cuida dos nossos, e não por quem só quer fechar processo.
-     타데우: 엘레나 국장님께 직접, 다른 누구보다 먼저 전달할 거예요. 쓰여야 한다면 우리 사람을 지키는 국장님이 쓰는 게 낫지, 서류만 끝내려는 사람이 쓰는 건 아니에요.
+     타데우: 엘레나 팀장님께 직접, 다른 누구보다 먼저 전달할 거예요. 쓰여야 한다면 우리 사람을 지키는 팀장님이 쓰는 게 낫지, 서류만 끝내려는 사람이 쓰는 건 아니에요.
 
 086. JÚLIA: Eu concordo. E, Tadeu, obrigada por não me deixar na ignorância. Eu sei que você poderia ter me mandado esperar na sala.
      줄리아: 동의해요. 그리고 타데우, 저를 모르는 채로 두지 않아 줘서 고마워요. 방에서 기다리라고 할 수도 있었잖아요.
@@ -312,7 +312,7 @@
      오레스치스: 그리고 실용적인 조언 하나, 파우스투 박사를 험담하지 마라, 뒤에서도. 그는 적이 아니라 우리에게 필요한 거울이다. 거울에 맞서는 사람은 자기의 가장 큰 흠만 보게 된다.
 
 092. KAIO: Eu estou tentando seguir o conselho da dona Helena. Verdade, em ordem, sem enfeite. Mas confesso que a pergunta sobre a Luíza me desmontou um pouquinho.
-     카이우: 엘레나 국장님 조언을 따르려 하고 있어요. 진실을 순서대로, 꾸밈 없이. 하지만 루이자에 대한 질문이 저를 조금 무너뜨렸다고 고백합니다.
+     카이우: 엘레나 팀장님 조언을 따르려 하고 있어요. 진실을 순서대로, 꾸밈 없이. 하지만 루이자에 대한 질문이 저를 조금 무너뜨렸다고 고백합니다.
 
 093. ORESTES: É o ponto fraco de todo mundo, meu filho. Quem tem família tem alvo, e o interrogador sabe disso. Mas a Luíza é forte, eu conheço ela. Ela vai ficar bem, e vocês dois vão rir disso um dia.
      오레스치스: 누구에게나 약점이지, 아들아. 가족이 있는 사람은 표적이 있는 사람이고 심문관은 그걸 알아. 하지만 루이자는 강하다, 내가 안다. 괜찮을 거고 둘이 언젠가 웃게 될 거다.
@@ -321,7 +321,7 @@
      카이우: 오레스치스 선생님, 하나 여쭤도 될까요? 선생님은 유리 집도 주소도 다 알고 계셨죠, 그렇죠?
 
 095. ORESTES: Claro que sabia, eu ajudei a aprovar o aluguel, com a dona Helena, faz dois anos. E se você está pensando em me perguntar se eu me preocupo com a lista de quem sabia, a resposta é sim. Eu também estou nessa lista.
-     오레스치스: 물론 알았지, 2년 전에 엘레나 국장과 임대를 승인하는 걸 도왔다. 그리고 아는 사람 명단이 걱정되느냐고 묻는다면, 그렇다. 나도 그 명단에 있다.
+     오레스치스: 물론 알았지, 2년 전에 엘레나 팀장과 임대를 승인하는 걸 도왔다. 그리고 아는 사람 명단이 걱정되느냐고 묻는다면, 그렇다. 나도 그 명단에 있다.
 
 096. KAIO: Eu não estava insinuando nada, seu Orestes. Era só para entender o tamanho do círculo, porque o doutor Fausto vai querer falar sobre isso daqui a pouco.
      카이우: 아무것도 암시하지 않았습니다, 선생님. 원이 얼마나 큰지 알고 싶었을 뿐이에요, 파우스투 박사가 곧 그 얘기를 하려 할 테니까요.
@@ -341,7 +341,7 @@
      파우스투: 재개하겠습니다. 간단한 명단을 만들었습니다. 일요일에 유리 집의 정확한 주소와 경보 조합을 아는 사람은 다섯 명뿐이었습니다. 누구인지 아십니까?
 
 101. KAIO: Eu imagino. A dona Helena, o Tadeu, eu, a Júlia desde a semana passada e mais uma pessoa que aprovou o aluguel. Isso dá cinco, se a conta for essa.
-     카이우: 짐작합니다. 엘레나 국장님, 타데우, 저, 지난주부터 줄리아, 그리고 임대를 승인한 사람 한 명. 그 계산이 맞다면 다섯입니다.
+     카이우: 짐작합니다. 엘레나 팀장님, 타데우, 저, 지난주부터 줄리아, 그리고 임대를 승인한 사람 한 명. 그 계산이 맞다면 다섯입니다.
 
 102. FAUSTO: A conta é essa. Agora o senhor vai me dizer qual dos outros quatro, na sua opinião, seria capaz de vender a casa. Eu vou ouvir o senhor com muita atenção.
      파우스투: 그 계산이 맞습니다. 이제 나머지 넷 중 누가 집을 팔 만하다고 보는지 말해 주세요. 매우 주의 깊게 듣겠습니다.
@@ -435,7 +435,7 @@
      카이우: 저를 말씀하신다면 한 마디도 거짓이 없었다고 거듭 말씀드립니다. 다른 사람이라면 추측보다는 증거가 더 있기를 바랍니다.
 
 131. FAUSTO: Eu tenho um palpite e uma pergunta que não vou fazer hoje. Amanhã o senhor vai ao Rio, a pedido da dona Helena, e lá eu quero que a verdade que o senhor me contou hoje continue a mesma.
-     파우스투: 제겐 추측 하나와 오늘은 하지 않을 질문 하나가 있습니다. 내일 엘레나 국장의 요청으로 리우에 가시고, 거기서도 오늘 해 주신 진실이 똑같이 유지되길 바랍니다.
+     파우스투: 제겐 추측 하나와 오늘은 하지 않을 질문 하나가 있습니다. 내일 엘레나 팀장의 요청으로 리우에 가시고, 거기서도 오늘 해 주신 진실이 똑같이 유지되길 바랍니다.
 
 132. KAIO: Ela vai continuar a mesma, doutor, porque ela é uma só. Agradeço a sala, o café e o silêncio, e eu espero nunca mais entrar nela.
      카이우: 똑같을 겁니다, 박사님, 하나뿐이니까요. 방과 커피와 침묵에 감사드리며, 다시는 이 방에 들어오지 않기를 바랍니다.
@@ -444,13 +444,13 @@
      엘레나: 카이우, 네가 서 있는 걸 보니 안도돼. 파우스투가 결과를 미리 알려 줬고, 이해해 둘 게 있어. 내일 리우에서 집을 누설한 사람을 찾을 함정을 놓게 될 거야.
 
 134. KAIO: Uma armadilha de documento, dona Helena? Versões diferentes do mesmo relatório para cada suspeito, e a gente vê qual versão aparece do lado de fora?
-     카이우: 문서 함정입니까, 엘레나 국장님? 용의자마다 같은 보고서의 다른 버전을 주고 어느 버전이 밖에서 나타나는지 보는 거죠?
+     카이우: 문서 함정입니까, 엘레나 팀장님? 용의자마다 같은 보고서의 다른 버전을 주고 어느 버전이 밖에서 나타나는지 보는 거죠?
 
 135. HELENA: Isso. O Tadeu já está montando o gabarito. Vai pra casa, abraça a Luíza, dorme cinco horas, e amanhã às sete a gente se vê no aeroporto. E, Kaio, nada de contar isso a ninguém, nem ao seu Orestes.
      엘레나: 맞아. 타데우가 이미 틀을 만들고 있어. 집에 가서 루이자를 안아 주고 다섯 시간 자고, 내일 7시에 공항에서 보자. 그리고 카이우, 누구에게도 말하지 마, 오레스치스 선생에게도.
 
 136. KAIO: Nem ao seu Orestes? A senhora está falando sério, dona Helena? O seu Orestes é o homem que me trouxe para esta casa.
-     카이우: 오레스치스 선생님에게도요? 진심이세요, 엘레나 국장님? 오레스치스 선생님은 저를 이 조직으로 데려온 분입니다.
+     카이우: 오레스치스 선생님에게도요? 진심이세요, 엘레나 팀장님? 오레스치스 선생님은 저를 이 조직으로 데려온 분입니다.
 
 137. HELENA: Eu estou falando sério justamente porque eu gosto dele. Se a lista tem cinco nomes, a regra é cinco nomes, sem exceção, e o meu também entra. Agora vai, que o carro está te esperando no estacionamento.
      엘레나: 진지해, 바로 그분을 좋아하기 때문에. 명단에 다섯 이름이 있다면 규칙은 예외 없이 다섯이고, 내 이름도 들어가. 이제 가, 주차장에 차가 기다리고 있어.

@@ -334,7 +334,7 @@
      그링고: 선생님, 그건 발데마르와 상의해야 하지만 문제없을 것 같아요. 내일 아침 이미 아시는 채널로 시간 확인을 보내 드릴게요.
 
 100. VAMPIRO: Deixe a decisão comigo, Gustavo. Doutor Caio, enquanto o senhor aguarda a confirmação, eu o aconselho a não passear sozinho. A cidade tem gente curiosa, e curiosidade, nesse mundo, atrapalha a saúde.
-     밤피루: 결정은 제게 맡겨, 그링고. 카이우 박사님, 확인을 기다리는 동안 혼자 산책하지 않으시길 권합니다. 이 도시엔 호기심 많은 사람들이 있고 이 세계에서 호기심은 건강에 해롭죠.
+     밤피루: 결정은 제게 맡겨, 구스타보. 카이우 박사님, 확인을 기다리는 동안 혼자 산책하지 않으시길 권합니다. 이 도시엔 호기심 많은 사람들이 있고 이 세계에서 호기심은 건강에 해롭죠.
 
 101. KAIO: Anotado, senhor Valdemar. Eu volto pro hotel e fico no quarto, com um livro de história. Obrigado pela carne, que foi a melhor da viagem.
      카이우: 알겠습니다, 발데마르 씨. 호텔로 돌아가 방에서 역사책이나 읽겠어요. 고기 감사합니다, 이번 여행 중 최고였어요.

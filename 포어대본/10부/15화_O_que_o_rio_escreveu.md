@@ -217,11 +217,11 @@
      이라세마: [타피라이의 말로] 내 손자가 아픔으로 농담할 줄 아는 남자가 됐구나. 돌아가신 할아버지에게 물려받은 거지. 자러 가자, 내일은 거울 앞에서 너무 예뻐지는 사람을 기다려 주지 않는다.
 
 ### 장면 6 — 국방부 국방회의장, 다음 날 오전 9시 (아라가웅의 보고)
-064. MINISTRA: Bom dia, senhores. Declaro aberta a sessão extraordinária do Conselho de Defesa. A pauta é única: avaliar a resposta do país ao incidente do Posto Pedra Branca. Dou a palavra ao general Aragão, que apresentará o relatório definitivo.
-     장관: 좋은 아침입니다, 여러분. 국방회의 임시 회의를 개회합니다. 안건은 하나, 페드라 브랑카 초소 사건에 대한 국가의 대응 평가입니다. 최종 보고서를 발표할 아라가웅 장군에게 발언권을 드립니다.
+064. MINISTRA: Bom dia, senhores. Declaro aberta a sessão extraordinária do Conselho de Defesa. A pauta é única: avaliar a resposta do país ao incidente do Posto Igarapé Fundo. Dou a palavra ao general Aragão, que apresentará o relatório definitivo.
+     장관: 좋은 아침입니다, 여러분. 국방회의 임시 회의를 개회합니다. 안건은 하나, 이가라페 푼두 초소 사건에 대한 국가의 대응 평가입니다. 최종 보고서를 발표할 아라가웅 장군에게 발언권을 드립니다.
 
-065. ARAGÃO: Senhora ministra, senhores conselheiros. Há cinco dias, dois jovens soldados brasileiros foram assassinados ao cumprirem seu dever na fronteira. O vídeo que os senhores verão, as comunicações interceptadas e a munição recolhida não deixam margem a dúvida.
-     아라가웅: 장관님, 위원 여러분. 닷새 전 젊은 브라질 병사 둘이 국경에서 임무를 수행하다 살해되었습니다. 이제 보시게 될 영상과 감청된 교신, 수거된 탄약은 의심의 여지를 남기지 않습니다.
+065. ARAGÃO: Senhora ministra, senhores conselheiros. Há uma semana, dois jovens soldados brasileiros foram baleados ao cumprirem seu dever na fronteira. O vídeo que os senhores verão, as comunicações interceptadas e a munição recolhida não deixam margem a dúvida.
+     아라가웅: 장관님, 위원 여러분. 일주일 전 젊은 브라질 병사 둘이 국경에서 임무를 수행하다 총에 맞았습니다. 이제 보시게 될 영상과 감청된 교신, 수거된 탄약은 의심의 여지를 남기지 않습니다.
 
 066. ARAGÃO: A rota do ataque foi o Igarapé Fundo, em noite de cheia, e o autor pertence a um grupo paramilitar que atua com apoio logístico do outro lado da fronteira. Senhores, a hesitação agora seria um convite ao próximo ataque.
      아라가웅: 공격 경로는 만수기 밤의 푼두 샛강이었고, 가해자는 국경 반대편의 물류 지원을 받는 준군사 집단 소속입니다. 여러분, 지금 망설이는 것은 다음 공격에 대한 초대장이 될 것입니다.

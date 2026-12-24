@@ -75,8 +75,8 @@
 016. TADEU: Bom dia, rapaz, ou boa tarde, que já passou do meio-dia. Sente aí e veja o seu novo site: "CM Consultoria em Logística de Cargas", com logo azul e tudo.
      타데우: 좋은 아침이야, 아니 좋은 오후지, 정오가 지났으니까. 앉아서 네 새 홈페이지를 봐. 'CM 화물 물류 컨설팅', 파란 로고까지 있어.
 
-017. KAIO: Ficou bonito. Mas azul de novo? Parece que todo mundo em Brasília, até o Tijuca Atlético, resolveu ser azul.
-     카이우: 예쁘네. 그런데 또 파란색이야? 브라질리아 사람은 치주카 아틀레치쿠까지 전부 파란색으로 하기로 했나 봐.
+017. KAIO: Ficou bonito. Mas azul de novo? Parece que todo mundo, até o meu Tijuca Atlético, resolveu ser azul.
+     카이우: 예쁘네. 그런데 또 파란색이야? 다들, 내가 응원하는 치주카 아틀레치쿠까지 전부 파란색으로 하기로 했나 봐.
 
 018. TADEU: É que azul passa confiança. Eu li num estudo, ou então inventei agora, mas funciona. Agora olha o perfil: formação em logística, dez anos em transportadoras e depois consultoria.
      타데우: 파란색은 신뢰를 주거든. 연구에서 읽었거나 방금 지어냈는데, 어쨌든 효과가 있어. 프로필을 봐. 물류 전공, 운송 회사 십 년, 그다음 컨설팅.
@@ -406,7 +406,7 @@
      카이우: 스파이요? 무슨 말씀을요, 키알라 씨. 저는 미스터리보다 엑셀과 다니고, 아내는 제가 브라질리아에서 가장 신비롭지 않은 남자래요.
 
 123. MATEUS: Ha, ha, gostei. Mas lembre-se de que em Luanda a cortesia é a primeira defesa. Envie o arquivo hoje, e amanhã um colega meu entra em contato, o kota Gustavo.
-     마테우스: 하하, 마음에 들어요. 하지만 루안다에서는 예의가 첫 방어선임을 기억하세요. 오늘 파일을 보내면 내일 제 동료인 어르신 그링고가 연락할 거예요.
+     마테우스: 하하, 마음에 들어요. 하지만 루안다에서는 예의가 첫 방어선임을 기억하세요. 오늘 파일을 보내면 내일 제 동료인 어르신 구스타보가 연락할 거예요.
 
 
 ### 장면 9 — ABIN 엘레나의 방, 금요일 아침 (결과 분석과 다음 단계의 훅)
@@ -423,10 +423,10 @@
      타데우: 팀장님, 이미 준비 중이에요. 항구 이야기를 좋아하는 은퇴한 산투스 통관 대행인이고, 오늘 오후부터 번호가 활성화돼요.
 
 128. KAIO: Eu fiquei com uma sensação estranha, chefe. O Kiala falou do "kota Gustavo" como alguém mais velho e respeitado, e ele quer que o argentino converse comigo amanhã.
-     카이우: 찜찜한 느낌이 들어요, 팀장님. 키알라는 '어르신 그링고'를 더 나이 많고 존경받는 사람처럼 말했고, 내일 그 아르헨티나 사람이 저와 얘기하게 하려 해요.
+     카이우: 찜찜한 느낌이 들어요, 팀장님. 키알라는 '어르신 구스타보'를 더 나이 많고 존경받는 사람처럼 말했고, 내일 그 아르헨티나 사람이 저와 얘기하게 하려 해요.
 
 129. HELENA: Isso confirma que o Gustavo Ferreyra é o filtro. Ele decide quem entra na equipe, e o Vampiro só aparece depois. Está na hora de colocar as cartas na mesa com você.
-     엘레나: 그링고 페레이라가 필터라는 게 확인되네요. 그가 누가 팀에 들어올지 정하고 밤피루는 그다음에야 나타나요. 당신에게 패를 터놓을 때예요.
+     엘레나: 구스타보 페레이라가 필터라는 게 확인되네요. 그가 누가 팀에 들어올지 정하고 밤피루는 그다음에야 나타나요. 당신에게 패를 터놓을 때예요.
 
 130. KAIO: Pode falar, chefe. Eu estou preparado para ouvir qualquer coisa, mesmo que seja ruim.
      카이우: 말씀하세요, 팀장님. 나쁜 소식이라도 어떤 얘기든 들을 준비가 됐어요.
@@ -444,7 +444,7 @@
      엘레나: 맞아요, 그래서 완전한 탈출 계획을 원해요. 중단용 암호, 대체 접선 장소, 나만 받는 전화번호. 전화를 무음으로 놓고 자면 안 돼요.
 
 135. KAIO: Combinado. E se o Gustavo pedir para eu viajar a Buenos Aires para conhecê-lo pessoalmente? A senhora autoriza, ou eu tenho que voltar para pedir?
-     카이우: 알겠습니다. 그링고가 직접 만나자며 부에노스아이레스로 오라고 하면요? 허가하시나요, 아니면 돌아와서 허락을 구해야 하나요?
+     카이우: 알겠습니다. 구스타보가 직접 만나자며 부에노스아이레스로 오라고 하면요? 허가하시나요, 아니면 돌아와서 허락을 구해야 하나요?
 
 136. HELENA: Autorizo, com condição: você só embarca depois que eu bater o martelo, e eu só bato o martelo depois de ver o convite por escrito, com data, local e nome de quem te recebe.
      엘레나: 허가하되 조건이 있어요. 내가 최종 결정을 내린 뒤에야 탑승하고, 날짜, 장소, 맞이하는 사람 이름이 적힌 초대장을 서면으로 본 뒤에야 내가 결정해요.

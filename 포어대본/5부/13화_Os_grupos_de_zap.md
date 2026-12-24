@@ -168,8 +168,8 @@
      엘레나: 조용히 기도해요, 타데우. 그리고 상파울루의 카이우를 위해 촛불도 하나 켜 둬요, 필요할 테니까요.
 
 ### 장면 4 — 카이우의 집 앞 길, 같은 날 저녁 (어머니와 전화: 교회 단톡방의 가짜 소문)
-047. NEIDE: Meu filho, você comeu? Eu liguei três vezes e você não atendeu, aí eu pensei que tinha acontecido alguma coisa. A Dona Jussara falou que o governo está levando gente que trabalha em Brasília, e eu fiquei com o coração na mão.
-     네이지: 아들, 밥은 먹었니? 세 번이나 전화했는데 안 받길래 무슨 일 난 줄 알았어. 주사라 부인이 정부가 브라질리아에서 일하는 사람들을 데려가고 있다고 하더라, 내 가슴이 철렁했단다.
+047. NEIDE: Meu filho, você comeu? Eu liguei três vezes e você não atendeu, aí eu pensei que tinha acontecido alguma coisa. A Dona Cida falou que o governo está levando gente que trabalha em Brasília, e eu fiquei com o coração na mão.
+     네이지: 아들, 밥은 먹었니? 세 번이나 전화했는데 안 받길래 무슨 일 난 줄 알았어. 시다 부인이 정부가 브라질리아에서 일하는 사람들을 데려가고 있다고 하더라, 내 가슴이 철렁했단다.
 
 048. KAIO: Mãe, eu estou ótimo, comi frango com arroz e feijão, e ninguém levou ninguém. Eu só estava numa reunião e deixei o telefone no silencioso. Que história é essa de governo levando gente?
      카이우: 엄마, 난 아주 좋아요. 닭고기에 밥이랑 페이장 먹었고 아무도 안 데려갔어요. 회의 중이라 전화를 무음으로 해 놨을 뿐이에요. 정부가 사람을 데려간다니 무슨 이야기예요?
@@ -180,8 +180,8 @@
 050. KAIO: Mãe, respira. Esse áudio não tem pé nem cabeça. Se alguém quisesse fechar igreja, precisaria de lei, de Congresso, de votação, de juiz. Ninguém consegue isso numa canetada, ainda mais em país com tanta igreja como o nosso.
      카이우: 엄마, 숨 쉬어요. 그 음성은 말이 안 돼요. 교회를 닫으려면 법도, 의회도, 표결도, 판사도 필요하잖아요. 아무도 펜 한 번 휘둘러서 그걸 못 해요, 우리처럼 교회 많은 나라에선 더욱요.
 
-051. NEIDE: É que a voz parecia de verdade, sabe? Parecia de um deputado que eu já vi na televisão. Eu falei pra Jussara: "Esse aí tem cara de quem fala isso mesmo". Ai, meu Deus, será que eu estou ficando caduca?
-     네이지: 근데 목소리가 진짜 같았거든, 알지? 텔레비전에서 본 국회의원 같았어. 내가 주사라한테 "저 사람이면 정말 그런 말 할 얼굴이야" 했다니까. 아이고, 내가 노망이 드는 건가?
+051. NEIDE: É que a voz parecia de verdade, sabe? Parecia de um deputado que eu já vi na televisão. Eu falei pra Cida: "Esse aí tem cara de quem fala isso mesmo". Ai, meu Deus, será que eu estou ficando caduca?
+     네이지: 근데 목소리가 진짜 같았거든, 알지? 텔레비전에서 본 국회의원 같았어. 내가 시다한테 "저 사람이면 정말 그런 말 할 얼굴이야" 했다니까. 아이고, 내가 노망이 드는 건가?
 
 052. KAIO: A senhora não está ficando caduca, mãe, a senhora está sendo enganada, o que é bem diferente. Hoje existe programa que copia voz de qualquer pessoa em dois minutos. É só alguém ter uma gravação antiga e um computador.
      카이우: 엄마는 노망나신 게 아니에요, 속은 거예요, 아주 다른 얘기죠. 요즘은 누구 목소리든 2분이면 따라 하는 프로그램이 있어요. 옛날 녹음 하나랑 컴퓨터만 있으면 돼요.
@@ -207,8 +207,8 @@
 059. NEIDE: Beijo, meu filho. E fica de olho nesse povo da política, que eles mentem até quando dormem. Deus te abençoe e te proteja.
      네이지: 뽀뽀, 아들. 그리고 그 정치하는 사람들 잘 지켜봐라, 자면서도 거짓말하는 사람들이니까. 하느님이 널 축복하시고 지켜 주시길.
 
-060. KAIO: Amém, mãe. E eu vou ficar de olho, pode ficar tranquila. Boa noite pra senhora e pra Dona Jussara também.
-     카이우: 아멘, 엄마. 지켜볼게요, 걱정 마세요. 엄마랑 주사라 부인도 안녕히 주무세요.
+060. KAIO: Amém, mãe. E eu vou ficar de olho, pode ficar tranquila. Boa noite pra senhora e pra Dona Cida também.
+     카이우: 아멘, 엄마. 지켜볼게요, 걱정 마세요. 엄마랑 시다 부인도 안녕히 주무세요.
 
 061. NEIDE: Boa noite. E come a sopa toda, hein?
      네이지: 잘 자라. 수프 다 먹어야 한다, 알았지?

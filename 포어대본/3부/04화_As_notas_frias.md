@@ -62,8 +62,8 @@
 012. RAIMUNDA: Então coma, meu filho, que eu vou lá dentro ver se o Zequinha já acordou. Aquele menino dorme mais que um gato de padaria.
      하이문다: 그럼 드세요, 젊은이, 난 안에 가서 제키뇨가 일어났는지 볼게요. 그 애는 빵집 고양이보다 더 많이 자요.
 
-013. VERA: Ela é uma figura. Mas, falando sério, Kaio, ontem à noite eu fiquei acordada até tarde e acho que encontrei algo importante nas notas da Norte Óleo Serviços.
-     베라: 대단한 분이에요. 그런데 진지하게 말하면, 카이우, 어젯밤 늦게까지 안 자고 있다가 노르치 오레우 서비스의 송장들에서 중요한 걸 찾은 것 같아요.
+013. VERA: Ela é uma figura. Mas, falando sério, Kaio, ontem à noite eu fiquei acordada até tarde e acho que encontrei algo importante nas notas da Petroserv.
+     베라: 대단한 분이에요. 그런데 진지하게 말하면, 카이우, 어젯밤 늦게까지 안 자고 있다가 페트로세르브의 송장들에서 중요한 걸 찾은 것 같아요.
 
 014. KAIO: Já? Eu achei que a gente ia passar a manhã inteira só conferindo carimbo. O que a senhora viu, doutora?
      카이우: 벌써요? 전 오전 내내 도장만 확인하게 될 줄 알았는데요. 뭘 보셨어요, 박사님?
@@ -90,8 +90,8 @@
 021. KAIO: Estado do papel? Eu nunca ia pensar nisso. Pra mim, papel é papel.
      카이우: 종이 상태요? 저는 생각도 못 했을 거예요. 제게 종이는 그냥 종이인데요.
 
-022. VERA: Se amanhã alguém disser que a gente rasgou ou trocou uma folha, a foto de hoje responde. Agora pega esta nota. É da Norte Óleo Serviços para uma empresa chamada Transmar Apoio Logístico, cento e noventa e oito mil reais, por "transporte especial de equipamentos".
-     베라: 내일 누가 우리가 한 장을 찢었거나 바꿨다고 하면 오늘 사진이 답해요. 이 송장을 집어 보세요. 노르치 오레우 서비스가 트란스마르 물류 지원이라는 회사에 발행한 거예요, 19만 8천 헤알, 사유는 "장비 특수 운송"이에요.
+022. VERA: Se amanhã alguém disser que a gente rasgou ou trocou uma folha, a foto de hoje responde. Agora pega esta nota. É da Petroserv para uma empresa chamada Transmar Apoio Logístico, cento e noventa e oito mil reais, por "transporte especial de equipamentos".
+     베라: 내일 누가 우리가 한 장을 찢었거나 바꿨다고 하면 오늘 사진이 답해요. 이 송장을 집어 보세요. 페트로세르브가 트란스마르 물류 지원이라는 회사에 발행한 거예요, 19만 8천 헤알, 사유는 "장비 특수 운송"이에요.
 
 023. KAIO: Transporte especial. Parece bom e vago ao mesmo tempo. Quem escreve "especial" normalmente está escondendo alguma coisa.
      카이우: 특수 운송이라. 그럴듯하면서도 모호하네요. "특수"라고 쓰는 사람은 보통 뭔가를 감추고 있죠.
@@ -277,8 +277,8 @@
 082. VERA: Você fez bem. Agora me conta o que você viu. Eu não quero que você traga papel nenhum hoje. Só quero ouvir.
      베라: 잘했어요. 이제 본 걸 얘기해 줘요. 오늘은 서류는 하나도 가져오지 말길 바라요. 듣기만 할게요.
 
-083. CÁSSIO: No meu banco, entram transferências da Norte Óleo Serviços toda semana. Elas vão para empresas pequenas, e os valores são sempre muito parecidos. Eu nunca tinha reparado, porque as ordens chegam por telefone, uma de cada vez, mas depois da nossa conversa eu pedi pro sistema mostrar os números lado a lado.
-     카시우: 우리 은행에는 노르치 오레우 서비스에서 매주 송금이 들어옵니다. 작은 회사들로 가고, 금액은 항상 아주 비슷해요. 전엔 몰랐어요, 지시가 전화로 한 건씩 오니까요. 그런데 우리 대화 뒤에 시스템에 숫자를 나란히 보여 달라고 했어요.
+083. CÁSSIO: No meu banco, entram transferências da Petroserv toda semana. Elas vão para empresas pequenas, e os valores são sempre muito parecidos. Eu nunca tinha reparado, porque as ordens chegam por telefone, uma de cada vez, mas depois da nossa conversa eu pedi pro sistema mostrar os números lado a lado.
+     카시우: 우리 은행에는 페트로세르브에서 매주 송금이 들어옵니다. 작은 회사들로 가고, 금액은 항상 아주 비슷해요. 전엔 몰랐어요, 지시가 전화로 한 건씩 오니까요. 그런데 우리 대화 뒤에 시스템에 숫자를 나란히 보여 달라고 했어요.
 
 084. VERA: Valores parecidos quanto? Dá um exemplo, sem dizer nome de cliente.
      베라: 얼마나 비슷한데요? 고객 이름은 말하지 말고 예를 들어 봐요.

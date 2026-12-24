@@ -1,6 +1,6 @@
 # 9부 7화 — A casa rachou (집에 금이 갔다)
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아(아사 노르치의 안전가옥, ABIN 사무실, 카이우의 집), 리우(전화)  · 시점/날짜: 9부 2막 중반, 우기가 시작되는 10월, 런던 첫 출장 뒤의 월요일(1화 거점 붕괴 후 정리 점검 주간)
+> - 무대: 브라질리아(라구 노르치의 안전가옥, ABIN 사무실, 카이우의 집), 리우(전화)  · 시점/날짜: 9부 2막 중반, 우기가 시작되는 10월, 런던 첫 출장 뒤의 월요일(1화 거점 붕괴 후 정리 점검 주간)
 > - 등장인물: KAIO, HELENA, TADEU, JÚLIA, ORESTES, FAUSTO, NEIDE(전화), LUÍZA
 > - 난이도: B1~B2 · 첩보 기술: 안전가옥 운용(operação de casa segura) — 출입자·열쇠·주소를 아는 사람의 명단을 나누고, 코드를 주기적으로 바꾸고, 위장 설정과 사고 후 격리 기간을 정해 집을 관리하는 방법 · 일상 대화 장면: 4번(네이지와의 전화, 구어체 리듬/축구), 8번(루이자와 저녁, 유머/정치)
 > - 말투·방언 포인트: 카이우=리우 말투(caraca, pô, tá ligado), 엘레나=미나스(uai, trem, nó), 타데우=페르남부쿠(oxente, visse?, arretado), 네이지=리우 어머니 말투, 파우스투=차갑고 정확한 표준어
@@ -26,7 +26,7 @@
 
 ## 대본
 
-### 장면 1 — 아사 노르치, 안전가옥 앞 — 이른 아침 (카이우와 줄리아가 가옥 문에 남은 흔적을 발견한다)
+### 장면 1 — 라구 노르치, 안전가옥 앞 — 이른 아침 (카이우와 줄리아가 가옥 문에 남은 흔적을 발견한다)
 
 001. KAIO: Júlia, a gente volta à Casa de Vidro para o levantamento de pós-queda, que é só a continuação do que a gente começou naquela segunda em que a casa ficou calada. Antes de entrar, para um segundo e olha o batente da porta. Tá vendo esse arranhão novinho em volta da fechadura? Ontem à noite ele não estava aí, tá ligado?
      카이우: 줄리아, 우리는 사후 점검을 하러 유리 집에 돌아온 거야. 집이 입을 닫았던 그 월요일에 시작한 일의 후속 정리지. 들어가기 전에 잠깐 멈추고 문틀을 봐. 자물쇠 주변에 새로 난 이 긁힌 자국 보여? 어젯밤엔 없었어, 알겠지?
@@ -90,8 +90,8 @@
 020. TADEU: Oxente, cheguei cedo e já tem problema, visse? Me conta direitinho o que aconteceu, que eu preciso entender antes de abrir o computador.
      타데우: 어이쿠, 일찍 왔는데 벌써 문제네, 알지? 컴퓨터 열기 전에 이해해야 하니까 정확히 말해 줘.
 
-021. KAIO: Alguém entrou na casa da Asa Norte entre meia-noite e cinco da manhã, sem forçar a porta e sem disparar o alarme. A fechadura tem só um arranhão leve.
-     카이우: 아사 노르치 가옥에 자정에서 새벽 다섯 시 사이에 누가 들어갔어. 문을 부수지도, 경보를 울리지도 않고. 자물쇠엔 가벼운 긁힌 자국뿐이야.
+021. KAIO: Alguém entrou na casa do Lago Norte entre meia-noite e cinco da manhã, sem forçar a porta e sem disparar o alarme. A fechadura tem só um arranhão leve.
+     카이우: 라구 노르치 가옥에 자정에서 새벽 다섯 시 사이에 누가 들어갔어. 문을 부수지도, 경보를 울리지도 않고. 자물쇠엔 가벼운 긁힌 자국뿐이야.
 
 022. TADEU: Então a porta eletrônica guarda o histórico de aberturas. Deixa eu puxar o registro. Isso é arretado: a gente não precisa de ninguém pra confirmar.
      타데우: 그럼 전자 도어락에 개폐 기록이 남아 있을 거야. 로그를 뽑아 볼게. 아주 좋은 점이지, 누가 확인해 줄 필요도 없으니까.
@@ -132,7 +132,7 @@
 034. TADEU: Tem, e a bateria estava com noventa por cento. Quem entrou não precisou de truque de eletricista, só de uma informação que não era dele, e isso me preocupa mais.
      타데우: 있어, 배터리는 90퍼센트였어. 들어온 사람은 전기공 재주가 필요 없고 자기 것이 아닌 정보만 있으면 됐어, 그게 더 걱정이야.
 
-### 장면 3 — ABIN, sala da diretoria — fim da manhã (엘레나가 소수만 아는 정보의 범위를 따진다)
+### 장면 3 — ABIN, sala da chefia — fim da manhã (엘레나가 소수만 아는 정보의 범위를 따진다)
 
 035. HELENA: Sentem aí, vocês dois, e fechem a porta. Uai, eu não vou gritar com ninguém, mas também não vou fingir que isso é um problema pequeno, tá bom?
      엘레나: 둘 다 앉아, 문 닫고. 어머, 소리 지르진 않을 거지만 이게 작은 문제인 척하지도 않을 거야, 알겠지?
@@ -237,8 +237,8 @@
 067. ORESTES: Meu filho, você está com uma cara de quem perdeu uma partida no pênalti. Senta aqui e toma um café comigo, que quem tem pressa come cru.
      오레스치스: 아들아, 승부차기에서 진 사람 얼굴이구나. 여기 앉아서 나랑 커피 한잔하자. 서두르는 사람은 날것을 먹는 법이야.
 
-068. KAIO: Seu Orestes, o senhor já soube da casa da Asa Norte? Eu não sei se eu devia estar comentando isso fora do prédio, mas com o senhor eu me sinto seguro.
-     카이우: 오레스치스 선배님, 아사 노르치 가옥 일 들으셨어요? 건물 밖에서 이런 얘기를 해도 되는지 모르겠지만 선배님과는 안심이 돼요.
+068. KAIO: Seu Orestes, o senhor já soube da casa do Lago Norte? Eu não sei se eu devia estar comentando isso fora do prédio, mas com o senhor eu me sinto seguro.
+     카이우: 오레스치스 선배님, 라구 노르치 가옥 일 들으셨어요? 건물 밖에서 이런 얘기를 해도 되는지 모르겠지만 선배님과는 안심이 돼요.
 
 069. ORESTES: Fiquei sabendo, a Helena me contou por cima. E vou te dizer uma coisa que eu aprendi em trinta anos: ninguém é tão desconfiado quanto uma casa que foi violada.
      오레스치스: 들었다, 엘레나가 대충 말해 줬어. 삼십 년 동안 배운 걸 하나 말해 주마. 침입당한 집만큼 의심 많은 존재는 없어.
@@ -341,10 +341,10 @@
 101. TADEU: Adianta porque a gente sabe onde o furo não está, e isso já fecha a lista. Se o Bruno perguntar o que tem no seu envelope, diz que é bobagem administrativa e muda de assunto, que ele é policial e desconfia de tudo.
      타데우: 소용 있어요, 구멍이 어디 없는지 알게 되고 그게 명단을 좁히니까요. 브루누가 봉투에 뭐가 들었냐고 물으면 행정 잡무라고 하고 화제를 돌려요, 그는 경찰 출신이라 모든 걸 의심하거든요.
 
-### 장면 7 — ABIN, corredor da diretoria — manhã seguinte (파우스투가 도착하고 엘레나가 메모를 배포한다)
+### 장면 7 — ABIN, corredor da chefia — manhã seguinte (파우스투가 도착하고 엘레나가 메모를 배포한다)
 
-102. FAUSTO: Bom dia. Fausto Brandão, corregedoria interna. A senhora deve ser a diretora Duarte, e imagino que ninguém aqui esteja feliz em me ver.
-     파우스투: 안녕하십니까. 파우스투 브랑덩, 내부 감찰입니다. 두아르치 국장님이시겠군요. 여기서 저를 보고 반가워할 사람은 없겠죠.
+102. FAUSTO: Bom dia. Fausto Brandão, corregedoria interna. A senhora deve ser a chefe Duarte, e imagino que ninguém aqui esteja feliz em me ver.
+     파우스투: 안녕하십니까. 파우스투 브랑덩, 내부 감찰입니다. 두아르치 팀장님이시겠군요. 여기서 저를 보고 반가워할 사람은 없겠죠.
 
 103. HELENA: Feliz não, doutor Fausto, mas educada sim. Esta é a minha equipe, e eu peço que o senhor trate cada um deles com o respeito que merece quem ainda não foi acusado de nada.
      엘레나: 반갑지는 않지만 예의는 지킵니다, 파우스투 박사님. 이쪽이 제 팀이고, 아직 아무 혐의도 받지 않은 사람에게 마땅한 존중으로 대해 주시길 부탁합니다.
@@ -352,8 +352,8 @@
 104. FAUSTO: Terei o respeito que o procedimento exige, e nada além disso. Preciso das listas de acesso, dos registros de ligação e de uma sala sem janela pra ouvir as pessoas.
      파우스투: 절차가 요구하는 존중은 하겠습니다, 그 이상은 아닙니다. 출입 명단, 통화 기록, 그리고 사람들 이야기를 들을 창 없는 방이 필요합니다.
 
-105. KAIO: Doutor Fausto, eu sou o Kaio Mendonça, fui eu quem encontrou a casa na Asa Norte. Fico à disposição, e se o senhor quiser eu repito agora tudo o que eu fiz.
-     카이우: 파우스투 박사님, 저는 카이우 멘돈사이고 아사 노르치 가옥을 발견한 사람입니다. 필요하시면 지금 제가 한 모든 걸 다시 말씀드리겠습니다.
+105. KAIO: Doutor Fausto, eu sou o Kaio Mendonça, fui eu quem encontrou a casa no Lago Norte. Fico à disposição, e se o senhor quiser eu repito agora tudo o que eu fiz.
+     카이우: 파우스투 박사님, 저는 카이우 멘돈사이고 라구 노르치 가옥을 발견한 사람입니다. 필요하시면 지금 제가 한 모든 걸 다시 말씀드리겠습니다.
 
 106. FAUSTO: Senhor Mendonça, quem encontra o problema é, por definição, o primeiro a ser ouvido, e não é um elogio nem uma suspeita. Conversaremos amanhã às nove.
      파우스투: 멘돈사 씨, 문제를 발견한 사람은 정의상 가장 먼저 들어야 하는 사람이고, 칭찬도 의심도 아닙니다. 내일 아홉 시에 얘기하죠.

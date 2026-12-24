@@ -31,7 +31,7 @@
      엘레나: 좋은 아침이야, 다들. 무엇보다 우리가 어디까지 왔는지 다시 정리할게. 어휴, 잠을 거의 못 자서 사실관계를 소리 내서 들어야 하거든. 아우바루가 다음 주 화요일 기한을 준 지 나흘이 됐고, 이번엔 그 기한 전에 우리가 제네바에 도착해. 마나우스 계좌는 추크의 지주회사로 끝나고, 그 회사를 관리하는 사람이 제네바의 마티아스 켈러 박사야.
 
 002. TADEU: Foi o que eu consegui fechar na terça, chefa. Cada transferência passa por três empresas de fachada antes de chegar lá, e o rastro do dinheiro só ficou limpo porque um funcionário digitou o mesmo número de conta duas vezes, visse? Erro humano, o melhor amigo de quem investiga.
-     타데우: 제가 화요일에 마무리한 게 그거예요, 반장님. 송금마다 유령회사 세 곳을 거쳐서 거기 도착하는데, 돈의 흔적이 깨끗이 드러난 건 어떤 직원이 같은 계좌번호를 두 번 입력했기 때문이에요, 아시겠어요? 사람의 실수는 수사하는 사람의 가장 좋은 친구죠.
+     타데우: 제가 화요일에 마무리한 게 그거예요, 팀장님. 송금마다 유령회사 세 곳을 거쳐서 거기 도착하는데, 돈의 흔적이 깨끗이 드러난 건 어떤 직원이 같은 계좌번호를 두 번 입력했기 때문이에요, 아시겠어요? 사람의 실수는 수사하는 사람의 가장 좋은 친구죠.
 
 003. KAIO: E o Keller aceitou me receber sem advogado, de livre e espontânea vontade, o que já é estranho. Banqueiro suíço que marca encontro assim normalmente quer vender alguma coisa ou quer se livrar de alguma coisa, e eu ainda não sei qual dos dois é o caso dele.
      카이우: 그리고 켈러가 변호사도 없이 자발적으로 나를 만나겠다고 한 것부터 이상해요. 이런 식으로 약속을 잡는 스위스 은행가는 보통 뭘 팔고 싶거나 뭘 털어내고 싶은 건데, 그 사람이 둘 중 어느 쪽인지 아직 모르겠어요.
@@ -58,20 +58,20 @@
      엘레나: 전화는? 둘 다 타데우가 준비한 암호화 앱이 깔린 일회용 단말만 써. 업무용 휴대폰은 취리히 환승 때부터 귀국할 때까지 가방 속 차폐 파우치 안에서 꺼 둬야 해.
 
 011. KAIO: Entendido, chefa. Celular de verdade no saco, descartável no bolso de dentro do casaco, e eu só ligo da rua ou do banheiro, nunca do saguão. Já passei por isso no Rio, e a gente aprende rápido quando o sinal cai na pior hora.
-     카이우: 알겠습니다, 반장님. 진짜 휴대폰은 파우치에, 일회용은 코트 안주머니에 두고, 로비에서는 절대 안 쓰고 길이나 화장실에서만 켜겠습니다. 리우에서도 겪어 봤는데, 최악의 순간에 신호가 끊기면 금방 배우게 돼요.
+     카이우: 알겠습니다, 팀장님. 진짜 휴대폰은 파우치에, 일회용은 코트 안주머니에 두고, 로비에서는 절대 안 쓰고 길이나 화장실에서만 켜겠습니다. 리우에서도 겪어 봤는데, 최악의 순간에 신호가 끊기면 금방 배우게 돼요.
 
 012. HELENA: Mais uma coisa, e esta é pessoal. O Álvaro Teixeira de Menezes não é general nem vilão de filme, é um homem de 66 anos que se acha dono do mapa do país inteiro. Gente assim não perde com elegância, então espere uma reação.
      엘레나: 하나 더, 이건 개인적인 얘기야. 아우바루 테이셰이라 지 메네자스는 장군도 영화 속 악당도 아니고, 자기가 나라 전체의 지도를 소유했다고 믿는 예순여섯 살 남자야. 그런 사람은 우아하게 지는 법이 없으니 반격을 각오해.
 
 013. TADEU: Ele já mexeu com os advogados, chefa. Ontem o escritório dele protocolou três petições só para pedir o adiamento de qualquer diligência. Quem faz isso está com medo ou está comprando tempo, e eu aposto na segunda opção.
-     타데우: 이미 변호인단을 움직였어요, 반장님. 어제 그 사람 사무소가 어떤 수사 조치든 미뤄 달라고 청원서를 세 건이나 냈어요. 그러는 사람은 겁먹었거나 시간을 벌고 있는 건데, 저는 후자에 걸겠어요.
+     타데우: 이미 변호인단을 움직였어요, 팀장님. 어제 그 사람 사무소가 어떤 수사 조치든 미뤄 달라고 청원서를 세 건이나 냈어요. 그러는 사람은 겁먹었거나 시간을 벌고 있는 건데, 저는 후자에 걸겠어요.
 
 014. HELENA: Aposto junto, Tadeu. Agora vão, que o avião não espera e o meu café já esfriou duas vezes. Boa viagem, Kaio, e lembra: você traz documentos, não heroísmo. Heroísmo não tem cadeia de custódia.
      엘레나: 나도 같이 걸게, 타데우. 이제 가, 비행기는 안 기다려 주고 내 커피는 벌써 두 번이나 식었어. 잘 다녀와, 카이우, 그리고 기억해, 네가 가져올 건 영웅담이 아니라 서류야. 영웅담엔 증거 보관 기록이 없거든.
 
 ### 장면 2 — 취리히 공항 환승 대기실, 같은 날 14시 (카이우와 타데우의 수다와 작은 경계)
 015. TADEU: Oxente, Kaio, olha o preço desse sanduíche. Doze francos por duas fatias de pão e uma folha de alface que parece que foi passada a ferro. Se a Helena souber que a gente comeu isso, ela desconta do nosso salário e ainda manda um ofício.
-     타데우: 아이고 카이우, 이 샌드위치 가격 좀 봐. 빵 두 장이랑 다림질한 것처럼 보이는 상추 한 장에 12프랑이야. 엘레나 반장님이 우리가 이걸 먹은 걸 알면 월급에서 깎고 공문까지 보낼걸.
+     타데우: 아이고 카이우, 이 샌드위치 가격 좀 봐. 빵 두 장이랑 다림질한 것처럼 보이는 상추 한 장에 12프랑이야. 엘레나 팀장님이 우리가 이걸 먹은 걸 알면 월급에서 깎고 공문까지 보낼걸.
 
 016. KAIO: Pô, aqui o Tijuca Atlético seria rebaixado só pelo preço do estacionamento. Mas deixa pra lá, eu trouxe a mortadela, tá ligado? Minha mãe fez questão de colocar dois pacotes na mala, porque ela acha que a Suíça só tem queijo e relógio.
      카이우: 야, 여기 물가라면 치주카 아틀레치쿠는 주차비만으로도 강등됐겠다. 근데 신경 쓰지 마, 난 모르타델라 챙겨 왔으니까, 알지? 우리 엄마는 스위스에 치즈랑 시계밖에 없다고 생각해서 두 봉지나 가방에 꼭 넣어 주셨어.
@@ -250,7 +250,7 @@
      마를레니: 마나우스라고? 켈러는 제네바에 있었잖아. 그럼 가짜 장은 아마조나스의 주도에서, 새벽에 일어나 증거를 만드는 사람들의 컴퓨터에서 태어난 거네. 그 기계를 추적할 수 있다면 법정에서는 선물이야.
 
 073. KAIO: A gente já tem uma pista do escritório. A Helena me avisou que o provedor registrado no metadado é o mesmo que atende a empresa de despachos do Álvaro. Eu ainda não sei se isso é azar dele ou uma armadilha pra gente cair.
-     카이우: 사무소 쪽 단서는 이미 있어요. 엘레나 반장님이 알려 줬는데, 메타데이터에 등록된 통신사가 아우바루의 통관 대행사를 담당하는 곳과 같아요. 이게 그 사람의 불운인지 우리를 빠뜨리려는 함정인지는 아직 모르겠어요.
+     카이우: 사무소 쪽 단서는 이미 있어요. 엘레나 팀장님이 알려 줬는데, 메타데이터에 등록된 통신사가 아우바루의 통관 대행사를 담당하는 곳과 같아요. 이게 그 사람의 불운인지 우리를 빠뜨리려는 함정인지는 아직 모르겠어요.
 
 074. MARLENE: Boa pergunta, e eu não gosto de coincidência fácil. Vamos tratar a hipótese da armadilha com respeito. Kaio, você vai fazer o seguinte: pede ao Keller que assine uma declaração de que ele recebeu a ordem de destruir registros, com data e hora.
      마를레니: 좋은 질문이고, 난 쉬운 우연이 싫어. 함정 가설도 진지하게 대하자. 카이우, 이렇게 해: 켈러에게 기록 파기 지시를 받았다는 날짜와 시간이 적힌 진술서에 서명해 달라고 해.
@@ -262,7 +262,7 @@
      마를레니: 두려워할 이유가 있어. 아우바루 같은 사람은 죽이라고 시키지 않고 매수하라고 시키고, 매수가 안 통하면 잊히게 만들어. 켈러가 고객 명단에서 사라지면 우리는 시신을 애도할 틈도 없이 증인을 잃어.
 
 077. TADEU: Doutora, a gente pode propor ao Keller ficar numa casa segura enquanto durar o depoimento, aqui mesmo em Genebra, com a polícia local. Eu falei com o contato suíço da Helena, e ele disse que isso é possível com um pedido formal.
-     타데우: 검사님, 진술이 진행되는 동안 켈러를 이곳 제네바의 안전가옥에서 현지 경찰과 함께 지내게 제안할 수 있어요. 엘레나 반장님의 스위스 연락책과 얘기했는데, 정식 요청서가 있으면 가능하대요.
+     타데우: 검사님, 진술이 진행되는 동안 켈러를 이곳 제네바의 안전가옥에서 현지 경찰과 함께 지내게 제안할 수 있어요. 엘레나 팀장님의 스위스 연락책과 얘기했는데, 정식 요청서가 있으면 가능하대요.
 
 078. MARLENE: Perfeito. Eu faço o pedido formal amanhã bem cedo, e a Helena assina em nome da ABIN. Agora descansem, os dois. Amanhã o Keller vai oferecer outra coisa, pelo meu faro, e eu quero vocês descansados quando a oferta chegar.
      마를레니: 완벽해. 내일 아주 이른 시간에 내가 정식 요청서를 내고 엘레나가 ABIN 명의로 서명할 거야. 이제 둘 다 쉬어. 내 감으로는 내일 켈러가 또 다른 걸 제안할 텐데, 제안이 올 때 너희가 푹 쉰 상태이길 바라.
@@ -312,7 +312,7 @@
      엘레나: 카이우, 네 보고서를 세 번 읽었는데 켈러에게 아무것도 약속할 권한이 없다고 말한 부분까지 전부 잘했어. 이제 어려운 질문이야, 마나우스에 가서 아우바루를 직접 만나겠니, 아니면 다른 사람을 보낼까?
 
 093. KAIO: Eu quero ir, chefa. Mas quero ir com objetivo claro e com gravação, o que é legal quando eu sou um dos interlocutores. Se ele quer uma conversa sem advogados, eu levo o Tadeu na van lá fora, e levo a doutora Marlene em contato.
-     카이우: 가고 싶습니다, 반장님. 하지만 분명한 목표를 갖고 녹음하면서 가고 싶어요, 제가 대화 당사자일 때는 합법이니까요. 변호사 없는 대화를 원한다면 타데우를 밖 밴에 두고 마를레니 검사님과 연락을 유지하겠습니다.
+     카이우: 가고 싶습니다, 팀장님. 하지만 분명한 목표를 갖고 녹음하면서 가고 싶어요, 제가 대화 당사자일 때는 합법이니까요. 변호사 없는 대화를 원한다면 타데우를 밖 밴에 두고 마를레니 검사님과 연락을 유지하겠습니다.
 
 094. HELENA: Eu aprovo, com uma condição. Você não aceita comida, nem bebida, nem nada que tenha sido servido de bandeja. Não porque o Álvaro seja um envenenador, mas porque quem come na mesa dele fica devendo um favor, e ele cobra juros.
      엘레나: 승인할게, 조건이 하나 있어. 음식도 음료도 쟁반에 담겨 나온 건 아무것도 받지 마. 아우바루가 독살범이라서가 아니라, 그 사람 식탁에서 먹는 사람은 호의를 빚지게 되고 그는 이자를 받으니까.
@@ -324,7 +324,7 @@
      엘레나: 농담은 마음에 들었는데 진지한 부분도 생각해. 루이자는 네가 어디 가는지 알아? 가족에게 숨기는 상사가 되고 싶지 않아, 나중에 계산서는 네가 집 앞에서 무릎 꿇고 치르게 되니까.
 
 097. KAIO: Ela sabe o suficiente, chefa. Vou ligar agora, do lado de fora, no descartável. Eu prefiro dizer a ela que vou a Manaus por trabalho, sem detalhar, e escutar a opinião dela, que costuma ser mais precisa que a de muito analista.
-     카이우: 필요한 만큼은 압니다, 반장님. 지금 밖에서 일회용 단말로 전화하겠습니다. 마나우스에 업무로 간다고만 하고 자세한 건 말하지 않으면서 아내 의견을 듣고 싶어요, 웬만한 분석관보다 정확할 때가 많거든요.
+     카이우: 필요한 만큼은 압니다, 팀장님. 지금 밖에서 일회용 단말로 전화하겠습니다. 마나우스에 업무로 간다고만 하고 자세한 건 말하지 않으면서 아내 의견을 듣고 싶어요, 웬만한 분석관보다 정확할 때가 많거든요.
 
 098. LUÍZA: Oi, amor, que saudade. Eu estava corrigindo prova de História aqui e já ia desistir, porque os alunos confundem a Revolução Francesa com um filme de zumbis. Como está o frio por aí, e você já foi ao lago?
      루이자: 안녕, 자기야, 보고 싶어. 여기서 역사 시험지를 채점하다가 포기하려던 참이었어, 학생들이 프랑스 혁명이랑 좀비 영화를 헷갈리거든. 거긴 추위가 어때, 호수는 가 봤어?
@@ -370,7 +370,7 @@
      엘레나: 흥미롭고 아주 많은 걸 드러내는 말이에요. 자기 역사의 지도 제작자로 자신을 보는 사람은 누구의 재판에서도 조연이 되길 받아들이지 않죠. 그래서 변호사가 아니라 카이우와 다시 직접 얘기하고 싶어 하는 거예요.
 
 112. KAIO: Chefa, eu não vou aceitar nenhuma oferta. Mas eu quero ouvir a dele inteira, até o último detalhe, porque o que ele diz quando acha que está ganhando costuma ser o que ele esconde quando acha que está perdendo.
-     카이우: 반장님, 어떤 제안도 받아들이지 않겠습니다. 하지만 그 사람의 제안을 마지막 세부까지 전부 듣고 싶어요. 이기고 있다고 생각할 때 하는 말이 지고 있다고 생각할 때 숨기는 것일 때가 많으니까요.
+     카이우: 팀장님, 어떤 제안도 받아들이지 않겠습니다. 하지만 그 사람의 제안을 마지막 세부까지 전부 듣고 싶어요. 이기고 있다고 생각할 때 하는 말이 지고 있다고 생각할 때 숨기는 것일 때가 많으니까요.
 
 113. HELENA: Esse é o raciocínio certo. E agora, doutor Keller, eu preciso falar de uma coisa delicada. O senhor tem família? Se tiver, a polícia suíça pode oferecer proteção também para quem estiver ligado ao senhor.
      엘레나: 그게 올바른 추론이야. 그리고 켈러 박사님, 민감한 얘기를 해야겠습니다. 가족이 있으십니까? 있다면 스위스 경찰이 박사님과 연결된 사람들에게도 보호를 제공할 수 있습니다.
@@ -382,7 +382,7 @@
      엘레나: 합의됐어요. 경찰에 딸에게 제복 없이 눈에 띄지 않는 동행을 붙여 달라고 요청하고 진술이 끝난 뒤에만 알리겠습니다. 카이우, 보고서에 적고 너희 비행 시간이 그대로인지 확인해.
 
 116. KAIO: Anotado, chefa. O voo sai às 22h40, e o Tadeu já está com os bilhetes no descartável. Doutor Keller, o senhor fez uma coisa corajosa, e eu quero dizer isso antes de ir, porque sei que ninguém vai dizer pelo senhor.
-     카이우: 적었습니다, 반장님. 비행기는 22시 40분에 떠나고 타데우가 일회용 단말에 표를 갖고 있어요. 켈러 박사님, 용기 있는 일을 하셨습니다, 가기 전에 그 말을 하고 싶습니다, 아무도 박사님 대신 말해 주지 않을 테니까요.
+     카이우: 적었습니다, 팀장님. 비행기는 22시 40분에 떠나고 타데우가 일회용 단말에 표를 갖고 있어요. 켈러 박사님, 용기 있는 일을 하셨습니다, 가기 전에 그 말을 하고 싶습니다, 아무도 박사님 대신 말해 주지 않을 테니까요.
 
 117. KELLER: Obrigado, senhor Mendonça. Eu não me sinto corajoso, sinto-me atrasado. Gostaria de ter feito isso antes que um homem morresse numa estrada, mas, como dizem no Brasil, antes tarde do que nunca. Vá, e que a sua viagem seja tranquila.
      켈러: 고맙습니다, 멘돈사 씨. 저는 용감하다기보다 늦었다고 느낍니다. 한 사람이 길에서 죽기 전에 이렇게 했어야 했지만, 브라질에서 말하듯 늦더라도 안 하는 것보단 낫지요. 가세요, 여행이 평안하길 바랍니다.
@@ -401,7 +401,7 @@
      타데우: 문구는 "모든 관할권에서 사용하도록 인정됨" 비슷한 말이고, 인장 한가운데 단어가 12번 장의 도장처럼 일부러 구겨져 지워져 있어요. 대비를 높였더니 첫 글자들이 읽혀요, M, E, R이에요.
 
 122. KAIO: M, E, R. Ainda não é uma palavra, é só um começo de palavra. Guarda essa imagem em três cópias: uma no meu descartável, uma na caixa criptografada da Helena, outra no seu notebook velho de guerra, e não mostra pra mais ninguém.
-     카이우: M, E, R. 아직 단어가 아니고 단어의 시작일 뿐이야. 그 이미지를 세 부로 보관해, 내 일회용 단말, 엘레나 반장님의 암호화 보관함, 네 낡은 전투용 노트북에, 그리고 아무에게도 보여 주지 마.
+     카이우: M, E, R. 아직 단어가 아니고 단어의 시작일 뿐이야. 그 이미지를 세 부로 보관해, 내 일회용 단말, 엘레나 팀장님의 암호화 보관함, 네 낡은 전투용 노트북에, 그리고 아무에게도 보여 주지 마.
 
 123. TADEU: Feito, chefe. E tem outra coisa, uma mensagem que chegou no canal seguro enquanto você falava com a Luíza. É do Bira, aquele neto da dona Iracema. Ele diz que está em Manaus e que a avó guardou uma coisa que você precisa ver.
      타데우: 했어요, 형. 그리고 하나 더, 형이 루이자와 통화하는 동안 보안 채널로 메시지가 왔어요. 이라세마 할머니의 손자 비라가 보낸 건데, 마나우스에 있고 할머니가 형이 꼭 봐야 할 걸 보관해 왔다고 해요.
@@ -416,7 +416,7 @@
      카이우: 1998년이라. 테라 노바가 그 이름으로 존재하기 훨씬 전이야. 그 종이에 아우바루가 아직 평범한 측량사였을 때의 서명이 있다면, 카르토그라푸는 진짜로 타피라이에서 태어난 거야.
 
 127. TADEU: Então a rota é Zurique, Brasília e Manaus, sem tempo pra respirar. O voo sai daqui a duas horas, e a Helena já mandou os bilhetes. Eu só peço uma coisa: no próximo aeroporto, o sanduíche é por sua conta, que eu estou falido.
-     타데우: 그럼 경로는 취리히, 브라질리아, 마나우스고 숨 쉴 틈도 없어요. 비행기는 두 시간 뒤에 떠나고 엘레나 반장님이 이미 표를 보냈어요. 부탁 하나만요, 다음 공항 샌드위치는 형이 사세요, 저는 파산했어요.
+     타데우: 그럼 경로는 취리히, 브라질리아, 마나우스고 숨 쉴 틈도 없어요. 비행기는 두 시간 뒤에 떠나고 엘레나 팀장님이 이미 표를 보냈어요. 부탁 하나만요, 다음 공항 샌드위치는 형이 사세요, 저는 파산했어요.
 
 128. KAIO: Fechado, eu pago o sanduíche e a água. Sabe, Tadeu, eu estou com uma sensação esquisita. Todo mundo que mexeu nesse caso queria me vender alguma coisa, mas a única pessoa que me ofereceu algo sem querer troco foi uma senhora de setenta anos.
      카이우: 좋아, 샌드위치랑 물은 내가 낼게. 있잖아 타데우, 이상한 기분이 들어. 이 사건에 손댄 사람은 다 나한테 뭔가를 팔고 싶어 했는데, 대가 없이 뭔가를 내민 사람은 일흔 살 할머니 한 분뿐이야.

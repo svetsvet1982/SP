@@ -51,11 +51,11 @@
 009. KAIO: Pode deixar. Eu sou o Caio Almeida, consultor de logística fluvial, de Goiânia, trinta e quatro anos, noivo.
      카이우: 맡겨 주세요. 저는 고이아니아 출신 하천 물류 컨설턴트 카이우 알메이다, 서른네 살, 약혼 상태입니다.
 
-010. HELENA: Esse "Duarte" foi ideia do Tadeu para me provocar, né? Tenho certeza. Mas tudo bem, é um sobrenome comum.
-     엘레나: 그 "두아르치"는 타데우가 저를 놀리려고 낸 아이디어죠? 확실해요. 그래도 흔한 성이니 괜찮아요.
+010. HELENA: Esse "noivo" foi ideia do Tadeu para me provocar, né? Tenho certeza. Mas tudo bem, é um detalhe que dá vida ao personagem.
+     엘레나: 그 "약혼" 설정은 타데우가 저를 놀리려고 낸 아이디어죠? 확실해요. 그래도 인물에 생기를 주는 디테일이니 괜찮아요.
 
-011. KAIO: Ele jurou que foi coincidência. A cara dele quando falou isso não ajudou em nada, claro.
-     카이우: 우연이라고 맹세했어요. 그렇게 말할 때 표정은 전혀 도움이 안 됐지만요.
+011. KAIO: Ele jurou que foi só para dar credibilidade. A cara dele quando falou isso não ajudou em nada, claro.
+     카이우: 신빙성을 주려고 그랬을 뿐이라고 맹세했어요. 그렇게 말할 때 표정은 전혀 도움이 안 됐지만요.
 
 012. HELENA: Ele é um moleque. Agora vai, e você tem que tomar cuidado, porque em cidade grande até a poeira escuta.
      엘레나: 걔는 장난꾸러기예요. 이제 가요, 그리고 조심해요. 큰 도시에서는 먼지도 듣고 있으니까요.
@@ -183,11 +183,11 @@
 
 
 ### 장면 4 — 마나우스, 소형 비행장 격납고, 월요일 오후 (니우송과 축구 입씨름, 비행 준비)
-052. NILSON: Bom dia, doutor Caio! Ou boa tarde, porque já passou do meio-dia. Eu sou o Nilson, o piloto mais bonito do norte do país.
-     니우송: 안녕하세요, 카이우 박사님! 아니, 벌써 정오가 지났으니 안녕하세요. 저는 니우송, 북부에서 제일 잘생긴 조종사입니다.
+052. NILSON: Boa tarde, doutor Caio! Que bom revê-lo. Já passou do meio-dia, e o avião está pronto para amanhã cedo. Eu sou o Nilson, o piloto mais bonito do norte do país, caso o senhor tenha esquecido.
+     니우송: 안녕하세요, 카이우 박사님! 다시 뵈니 반가워요. 벌써 정오가 지났고 비행기는 내일 아침 일찍을 위해 준비돼 있어요. 혹시 잊으셨을까 봐 말하는데 저는 북부에서 제일 잘생긴 조종사 니우송입니다.
 
-053. KAIO: Boa tarde, Nilson. Eu ouvi dizer que você também é o mais humilde, né?
-     카이우: 안녕하세요, 니우송. 가장 겸손하기도 하다고 들었어요, 맞죠?
+053. KAIO: Boa tarde, Nilson. Eu ouvi dizer que você também é o mais humilde, né? Passei só para ver o avião, já que a gente decola amanhã.
+     카이우: 안녕하세요, 니우송. 가장 겸손하기도 하다고 들었어요, 맞죠? 내일 이륙하니까 비행기 좀 보려고 들렀어요.
 
 054. NILSON: Ha, ha! Gostei. Carioca é rápido na língua. De que time você é, aliás? Eu preciso saber antes de decolar.
      니우송: 하하! 마음에 들어요. 리우 사람은 말이 빠르네요. 그런데 어느 팀 팬이에요? 이륙하기 전에 알아야겠어요.
@@ -219,8 +219,8 @@
 063. KAIO: Um pouquinho, mas eu vou fazer de conta que estou num ônibus bem macio.
      카이우: 조금요. 하지만 아주 푹신한 버스에 탄 척할게요.
 
-064. NILSON: Assim que se fala! Põe o cinto, que a gente vai passar por cima do rio Negro, e o rio é um espetáculo.
-     니우송: 그렇게 말해야죠! 안전벨트 매요. 네그루 강 위를 지나갈 건데 강이 장관이에요.
+064. NILSON: Assim que se fala! Amanhã, põe o cinto, que a gente vai passar por cima do rio Negro, e o rio é um espetáculo.
+     니우송: 그렇게 말해야죠! 내일은 안전벨트 매요. 네그루 강 위를 지나갈 건데 강이 장관이에요.
 
 065. KAIO: Eu vou querer tirar fotos, mas não posso, né? Quando a gente tá na cobertura, foto é problema.
      카이우: 사진을 찍고 싶겠지만 안 되겠죠? 위장 신분일 때는 사진이 문제가 돼요.
@@ -301,8 +301,8 @@
 089. KAIO: Isso é muito triste. A gente fala de papel e assinatura, mas por trás de cada alvará tem um rio doente.
      카이우: 정말 슬프네요. 우리는 서류와 서명 얘기를 하지만 허가서마다 뒤에는 병든 강이 있어요.
 
-090. NILSON: É por isso que eu gosto de ajudar vocês. Meu avô era pescador, e ele chorava quando via o rio mudar de cor.
-     니우송: 그래서 제가 당신들을 돕는 게 좋아요. 할아버지가 어부였고 강 색이 변하는 걸 보면 우셨어요.
+090. NILSON: É por isso que eu gosto de ajudar vocês. Meu pai era pescador, e ele chorava quando via o rio mudar de cor.
+     니우송: 그래서 제가 당신들을 돕는 게 좋아요. 아버지가 어부였고 강 색이 변하는 걸 보면 우셨어요.
 
 091. KAIO: Seu avô tinha razão. Quanto tempo falta para o campo de pouso?
      카이우: 할아버지 말씀이 맞아요. 활주로까지 얼마나 남았어요?

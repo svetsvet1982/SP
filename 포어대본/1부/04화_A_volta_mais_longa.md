@@ -80,8 +80,8 @@
 017. KAIO: Oi, mãe. Comi, sim, acabei de tomar café com tapioca e ovo, e depois ainda tomei um suco de cupuaçu. Pode ficar tranquila, aqui tem comida de sobra.
      카이우: 안녕, 엄마. 먹었어요, 방금 타피오카랑 달걀로 아침 먹었고 쿠푸아수 주스도 마셨어요. 걱정 마세요, 여기 먹을 거 넘쳐나요.
 
-018. NEIDE: Cupuaçu eu nunca provei, mas a Dona Lúcia da igreja diz que é um creme de Deus. Escuta, e esse trabalho de comércio exterior, tá difícil? Você está viajando demais, e a Luíza fica sozinha em Brasília.
-     네이지: 쿠푸아수는 먹어 본 적이 없는데 성당의 루시아 부인이 하느님의 크림이라고 하더라. 근데 그 무역 일은 힘드니? 너 너무 많이 돌아다니고 루이자는 브라질리아에서 혼자 있잖아.
+018. NEIDE: Cupuaçu eu nunca provei, mas a Dona Cida da igreja diz que é um creme de Deus. Escuta, e esse trabalho de comércio exterior, tá difícil? Você está viajando demais, e a Luíza fica sozinha em Brasília.
+     네이지: 쿠푸아수는 먹어 본 적이 없는데 성당의 시다 부인이 하느님의 크림이라고 하더라. 근데 그 무역 일은 힘드니? 너 너무 많이 돌아다니고 루이자는 브라질리아에서 혼자 있잖아.
 
 019. KAIO: É só uma reunião de trabalho com uns fornecedores, mãe. Daqui a uns dias eu volto. A Luíza entende, e a gente conversa por vídeo todo dia, tá ligado?
      카이우: 거래처 몇 군데랑 하는 회의일 뿐이에요, 엄마. 며칠 있으면 돌아가요. 루이자는 이해해 주고 우리는 매일 영상통화 해요, 알죠?
@@ -92,17 +92,17 @@
 021. KAIO: Vi um pedaço no celular, mãe. O time joga bem até os trinta minutos e depois parece que esquece como se chuta uma bola. Caraca, aquele goleiro falhou no segundo gol, foi uma vergonha.
      카이우: 휴대폰으로 일부만 봤어요, 엄마. 팀이 삼십 분까지는 잘하다가 그 뒤에는 공 차는 법을 까먹은 것 같아요. 세상에, 골키퍼가 두 번째 골에서 실수한 건 창피한 일이었어요.
 
-022. NEIDE: Pois é, e o técnico só sabe falar de planejamento. Planejamento não faz gol, meu filho! Eu disse isso pra Dona Lúcia, e ela, que torce pelo time rival, ficou rindo da minha cara.
-     네이지: 그러게 말이다, 감독은 계획 얘기만 할 줄 알아. 계획이 골을 넣니, 아들! 루시아 부인한테 그렇게 말했더니 라이벌 팀을 응원하는 그 사람이 내 얼굴 보고 웃더라고.
+022. NEIDE: Pois é, e o técnico só sabe falar de planejamento. Planejamento não faz gol, meu filho! Eu disse isso pra Dona Cida, e ela, que torce pelo time rival, ficou rindo da minha cara.
+     네이지: 그러게 말이다, 감독은 계획 얘기만 할 줄 알아. 계획이 골을 넣니, 아들! 시다 부인한테 그렇게 말했더니 라이벌 팀을 응원하는 그 사람이 내 얼굴 보고 웃더라고.
 
-023. KAIO: Mãe, a senhora e a Dona Lúcia brigam por futebol e depois vão juntas pra missa de domingo. Isso é a coisa mais carioca que eu conheço.
-     카이우: 엄마, 엄마랑 루시아 부인은 축구로 싸우고 일요일엔 같이 미사에 가시잖아요. 제가 아는 가장 리우다운 일이에요.
+023. KAIO: Mãe, a senhora e a Dona Cida brigam por futebol e depois vão juntas pra missa de domingo. Isso é a coisa mais carioca que eu conheço.
+     카이우: 엄마, 엄마랑 시다 부인은 축구로 싸우고 일요일엔 같이 미사에 가시잖아요. 제가 아는 가장 리우다운 일이에요.
 
 024. NEIDE: Claro, a missa é a missa, e o futebol é o futebol. Não misture as coisas. Agora vai, vai trabalhar, mas almoça direito, ouviu? Nada de comer só salgadinho na rua.
      네이지: 당연하지, 미사는 미사고 축구는 축구야. 섞지 마라. 이제 가서 일해, 그래도 점심은 제대로 먹어, 알았지? 길에서 과자 같은 것만 먹지 말고.
 
-025. KAIO: Pode deixar, mãe. Um beijo, e manda um abraço pra Dona Lúcia, mesmo ela sendo do time errado.
-     카이우: 알겠어요, 엄마. 뽀뽀 보내요, 그리고 루시아 부인한테도 안부 전해 주세요, 그분이 엉뚱한 팀을 응원하셔도요.
+025. KAIO: Pode deixar, mãe. Um beijo, e manda um abraço pra Dona Cida, mesmo ela sendo do time errado.
+     카이우: 알겠어요, 엄마. 뽀뽀 보내요, 그리고 시다 부인한테도 안부 전해 주세요, 그분이 엉뚱한 팀을 응원하셔도요.
 
 
 ### 장면 3 — 마나우스 호텔 로비와 앞길, 오전 10시 (타데우와 제 두 히우와 정한 접선 신호를 마지막으로 맞춘다)
@@ -426,8 +426,8 @@
 127. TADEU: Então amanhã é troca de hotel e troca de nome. Eu vou te mandar uma identidade de consultor de logística, e você vai dizer pro mundo inteiro que está aqui por causa de caminhões e de armazéns.
      타데우: 그럼 내일은 호텔도 이름도 바꿔. 물류 컨설턴트 신분을 보낼게, 그리고 온 세상에 트럭과 창고 때문에 왔다고 말해.
 
-128. KAIO: Consultor de logística, é? Minha mãe ia ficar orgulhosa: finalmente um trabalho que ela consegue explicar pra Dona Lúcia sem inventar nada. Manda tudo, que eu estudo a noite inteira.
-     카이우: 물류 컨설턴트요? 엄마가 자랑스러워하겠네, 드디어 루시아 부인에게 아무것도 지어내지 않고 설명할 수 있는 직업이야. 다 보내, 밤새 공부할게.
+128. KAIO: Consultor de logística, é? Minha mãe ia ficar orgulhosa: finalmente um trabalho que ela consegue explicar pra Dona Cida sem inventar nada. Manda tudo, que eu estudo a noite inteira.
+     카이우: 물류 컨설턴트요? 엄마가 자랑스러워하겠네, 드디어 시다 부인에게 아무것도 지어내지 않고 설명할 수 있는 직업이야. 다 보내, 밤새 공부할게.
 
 129. TADEU: Mando em dez minutos, criptografado. E, Kaio, dorme com o celular no travesseiro e a porta travada por dentro. Se o boné amarelo voltar, ele que se explique pra recepção.
      타데우: 십 분 뒤에 암호화해서 보낼게. 그리고 카이우, 휴대폰은 베개 밑에 두고 문은 안에서 잠가. 노란 모자가 돌아오면 그가 접수처에 설명하라고 해.

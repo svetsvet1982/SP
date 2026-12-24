@@ -175,7 +175,7 @@
      카이우: 아니면 금속이 아닐 수도 있어요. 나무는 무겁고 철물 상자 밑에 잘 숨겨지고, 여기 마나우스에선 나무가 아무도 안 보는 것처럼 강으로 나가죠.
 
 048. VERA: É o que eu suspeito. Marlene já assinou o pedido de vistoria, e a PF vai estar no cais na hora da atracação. Mas a vistoria só é válida se a gente demonstrar causa provável com os números que eu levantei.
-     베라: 제가 의심하는 게 그거예요. 마를레니 검사가 선박 수색 요청서에 서명했고 접안 시각에 연방경찰이 부두에 있을 거예요. 하지만 제가 뽑은 숫자로 상당한 이유를 입증해야 수색이 유효해요.
+     베라: 제가 의심하는 게 그거예요. 마를레니 검사가 선박 임검 요청서에 서명했고 접안 시각에 연방경찰이 부두에 있을 거예요. 하지만 제가 뽑은 숫자로 상당한 이유를 입증해야 임검이 유효해요.
 
 049. TADEU: Então eu preparo a planilha com o calado, o consumo da bomba e as datas, e mando criptografada para a doutora Marlene. Fica pronto até a meia-noite, vocês vão ver.
      타데우: 그럼 흘수와 펌프 소비량과 날짜로 표를 만들어 마를레니 검사에게 암호화해서 보낼게요. 자정까지 준비돼요, 보세요.
@@ -275,7 +275,7 @@
      타데우: 이미 보냈어요, 팀장님. 내일 아침 도착해요. 대신 베라 박사님, 큰 표가 준비돼서 11시 40분에 마를레니 검사에게 보냈어요.
 
 080. VERA: Obrigada, Tadeu. Eu tenho uma notícia boa, que veio da promotora. O juiz já assinou a ordem, e a vistoria no Estrela Boreal acontece amanhã, na atracação.
-     베라: 고마워요, 타데우. 검사님에게서 온 좋은 소식이 있어요. 판사가 이미 명령서에 서명했고 에스트렐라 보레알 수색은 내일 접안 때 해요.
+     베라: 고마워요, 타데우. 검사님에게서 온 좋은 소식이 있어요. 판사가 이미 명령서에 서명했고 에스트렐라 보레알 임검은 내일 접안 때 해요.
 
 081. KAIO: Amanhã? Mas o navio só chegava na quinta. Tadeu, você disse quinta de manhã, e hoje é terça.
      카이우: 내일이요? 배는 목요일에 도착한다고 했잖아요. 타데우, 목요일 아침이라고 했고 오늘은 화요일인데요.
@@ -283,7 +283,7 @@
 082. TADEU: Disse, e o prático já atualizou: o Estrela Boreal acelerou e chega amanhã às dez. Quem tem pressa está assustado, e eu gosto de gente assustada, porque ela erra.
      타데우: 그랬죠. 도선사가 갱신했어요. 에스트렐라 보레알이 속도를 올려 내일 10시에 도착해요. 서두르는 사람은 겁먹은 사람이고 겁먹은 사람은 실수하니 좋아요.
 
-### 장면 7 — 마나우스 항 6번 부두 (접안과 연방경찰 검사)
+### 장면 7 — 마나우스 항 6번 부두 (접안과 연방경찰의 선박 임검)
 
 083. VERA: Olha o Estrela Boreal chegando, Kaio. Casco azul, ferrugem na proa e uma linha d'água que quase encostou no convés. Se isso é carga de peças leves, eu sou a rainha da Inglaterra.
      베라: 에스트렐라 보레알이 들어오는 걸 봐요, 카이우. 파란 선체, 뱃머리의 녹, 거의 갑판에 닿을 듯한 흘수선. 이게 가벼운 부품이면 저는 영국 여왕이에요.
@@ -292,7 +292,7 @@
      카이우: 박사님, 이렇게 가라앉았으면서 이렇게 평온한 배는 처음 봐요. 선장이 하얀 셔츠로 선교에서 우리를 보고 있어요. 우리가 있다는 걸 알아요.
 
 085. MARLENE: Bom dia a todos. Sou a doutora Marlene Quintão, e estou aqui com a ordem judicial e dois agentes da PF. Não vou fazer discurso: vistoria de carga, ponte, porões e cabines, a começar agora.
-     마를레니: 모두 좋은 아침입니다. 마를레니 킨탕 검사이고 법원 명령서와 연방경찰 요원 둘과 함께 왔습니다. 연설은 하지 않겠습니다. 화물, 선교, 선창, 선실 검사를 지금 시작합니다.
+     마를레니: 모두 좋은 아침입니다. 마를레니 킨탕 검사이고 법원 명령서와 연방경찰 요원 둘과 함께 왔습니다. 연설은 하지 않겠습니다. 화물, 선교, 선창, 선실 임검을 지금 시작합니다.
 
 086. KAIO: Doutora Marlene, que bom ver a senhora de novo. A última vez foi em Brasília, e eu lembro que a senhora não deixou ninguém terminar uma frase.
      카이우: 마를레니 검사님, 다시 뵈어 반갑습니다. 마지막은 브라질리아였는데 검사님이 아무도 문장을 끝내지 못하게 하셨던 게 기억나요.
@@ -325,7 +325,7 @@
      안셀무: 검사님, 선장이 긴장했으니 제가 답하겠습니다. 저는 용선 회사 이사이고 화물이 선의로 계약됐고 서류도 정리되어 있다고 단언합니다.
 
 096. MARLENE: Doutor Anselmo Pires? O senhor veio ao porto exatamente no dia da vistoria? Que coincidência, e que bom, porque assim eu poupo uma intimação. Apresente a documentação, por favor.
-     마를레니: 안셀무 피르스 박사님? 수색 날에 정확히 항구에 오셨네요? 우연이군요, 좋습니다, 소환장을 아낄 수 있겠어요. 서류를 제시하세요.
+     마를레니: 안셀무 피르스 박사님? 임검 날에 정확히 항구에 오셨네요? 우연이군요, 좋습니다, 소환장을 아낄 수 있겠어요. 서류를 제시하세요.
 
 097. ANSELMO: Está no escritório, doutora. Eu mando buscar, e às quatro horas o senhor... quer dizer, a senhora tem tudo na mesa. Só peço calma, a empresa tem advogados.
      안셀무: 사무실에 있습니다, 검사님. 가져오게 하겠고 4시에 검사님께서 모두 책상에 받으실 겁니다. 침착해 주시길 바랄 뿐이며 회사엔 변호사들이 있습니다.
@@ -411,8 +411,8 @@
 
 ### 장면 10 — 호텔 방 (밤늦은 마무리: 카시우의 전화와 훅)
 
-123. CÁSSIO: Doutor Kaio, desculpe ligar nesta hora. Eu estou na casa da minha irmã, em Barra do Corda, e achei melhor falar com o senhor de uma vez. Ligaram de novo para a minha esposa.
-     카시우: 카이우 박사님, 이 시간에 전화해서 죄송합니다. 바하 두 코르다 누나 집에 있는데 바로 말씀드리는 게 낫겠어요. 아내에게 또 전화가 왔어요.
+123. CÁSSIO: Doutor Kaio, desculpe ligar nesta hora. Eu estou na casa da minha irmã, aqui em Manaus, e achei melhor falar com o senhor de uma vez. Ligaram de novo para a minha esposa.
+     카시우: 카이우 박사님, 이 시간에 전화해서 죄송합니다. 마나우스의 누나 집에 있는데 바로 말씀드리는 게 낫겠어요. 아내에게 또 전화가 왔어요.
 
 124. KAIO: Cássio, respira. Os dois rapazes da regional já chegaram, e a Vera te encontra amanhã. O que a pessoa disse dessa vez?
      카이우: 카시우, 숨 쉬세요. 지부 직원 둘이 이미 도착했고 베라가 내일 만나요. 이번에는 상대가 뭐라고 했어요?

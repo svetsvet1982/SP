@@ -1,7 +1,7 @@
 # 8부 13화 — O elo que não pode ser visto (보이면 안 되는 연결고리)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 리스본(변호사 사무실, 식당, 호텔, 서점) · 루안다·마푸투(전화 연결)  · 시점/날짜: 8부 3막 시작, 월요일 아침부터 목요일 새벽까지(카이우의 신분이 노출된 뒤 리스본 도착 사흘째)
+> - 무대: 리스본(변호사 사무실, 식당, 호텔, 서점) · 루안다·마푸투(전화 연결)  · 시점/날짜: 8부 3막 시작, 월요일 아침부터 목요일 새벽까지(루안다 구금에서 풀려난 지 닷새 뒤, 브라질리아 사후 면담을 거쳐 리스본에 도착한 이튿날)
 > - 등장인물: KAIO, DRA. INÊS MARQUES, HELENA, TADEU, AMÉLIA NHANTUMBO, DIOGO(서점 점원·전달책), DONA NEIDE
 > - 난이도: B1~B2 · 첩보 기술: 브러시 패스(brush pass, 스치듯 전달) — 붐비는 곳에서 평범한 부딪침 속에 2초 만에 물건을 건네고, 약속한 문장으로 확인한 뒤 서로 반대 방향으로 헤어지는 방법 · 일상 대화 장면: 장면 2(점심·유머·축구), 장면 6(어머니 전화: 음식·미사·축구)
 > - 말투·방언 포인트: 카이우는 리우식(caraca, pô, tá ligado), 엘레나는 미나스식(uai, trem, nó), 타데우는 페르남부쿠식(oxente, visse?). 이네스는 리스본 사람이지만 브라질 학습자를 위해 대사는 PT-BR 위주에 "pá", "fixe" 정도의 약한 PT-PT 색만 넣음. 아멜리아는 마푸투 억양, 표준에 가깝게.
@@ -29,6 +29,12 @@
 ### 장면 1 — 리스본, 이네스의 법률사무소, 아침 (3막의 시작: 카이우가 이네스와 지금까지의 상황을 정리한다)
 001. KAIO: Doutora Inês, antes de qualquer coisa, deixa eu repassar onde a gente está, porque desde que a minha cobertura caiu em Luanda eu mal tive tempo de respirar.
      카이우: 이네스 박사님, 무엇보다 지금 상황을 정리해 볼게요. 루안다에서 제 위장 신분이 깨진 뒤로 숨 돌릴 틈도 없었거든요.
+
+001A. INÊS: Antes de repassar qualquer coisa, deixe-me dizer que ainda me custa acreditar que o senhor esteja sentado aí. Na terça o sargento só me deu dez minutos de visita, e na quarta ligaram do consulado a dizer que o coronel ia largá-lo sem explicação nenhuma.
+     이네스: 뭘 정리하시기 전에 말씀드리자면, 그쪽이 거기 앉아 계신 게 아직도 믿기지 않아요. 화요일엔 하사가 면회를 10분만 허락했고, 수요일엔 영사관에서 대령이 아무 설명 없이 풀어 줄 거라고 전화가 왔죠.
+
+001B. KAIO: Sem explicação e sem um pedido de desculpa. Faz cinco dias que me deixaram na porta do aeroporto de Luanda com o passaporte e um aviso de que não volto a entrar tão cedo. Depois foram dois dias de conversa com a Helena em Brasília, e cheguei ontem a Lisboa. Mas a cela fica pra depois, então deixa eu repassar onde a gente está.
+     카이우: 설명도 사과도 없었어요. 닷새 전에 루안다 공항 문 앞에 여권과 함께 내려놓더니 당분간 다시 못 들어온다고 경고했죠. 그러고 브라질리아에서 엘레나 팀장님과 이틀 면담을 했고 어제 리스본에 도착했어요. 하지만 감방 얘기는 나중에 하고, 지금 상황부터 정리해 볼게요.
 
 002. INÊS: Pode repassar, senhor Kaio, mas vou avisando que o meu escritório é um lugar seguro só até certo ponto, porque a porta da frente tem câmara e eu não controlo quem passa na rua.
      이네스: 정리하세요, 카이우 씨. 다만 미리 말해 두는데 제 사무실이 안전한 건 어느 선까지예요. 정문에 카메라가 있고 길에 누가 지나다니는지는 제가 통제 못 하니까요.

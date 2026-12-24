@@ -95,11 +95,11 @@
 022. WILMER: Kaio, aqui é o falcão pequeno. Estou com a carga a bordo, o motor quente e o jardim, pelo que vejo, está regado. Posso rolar quando você me der o sinal, pues.
      윌메르: 카이우, 작은 매입니다. 화물 적재했고 엔진은 달궈졌고 정원은 보기에 물이 흠뻑입니다. 신호 주시면 활주 시작합니다, pues.
 
-023. KAIO: Aqui é o jardineiro. Jardim regado, confirmado. Rola agora, Wilmer, e não olha para trás. Quando você estiver no ar, eu te passo o ponto de abastecimento, e só nesse momento, como combinado.
-     카이우: 정원사입니다. 정원 물 줌 확인. 지금 활주해요, 윌메르, 뒤돌아보지 말고요. 공중에 뜨면 급유 지점을 알려 줄게요. 약속대로 그때 딱 한 번만요.
+023. KAIO: Aqui é a base. Jardim regado, confirmado. Rola agora, Wilmer, e não olha para trás. Quando você estiver no ar, eu te passo o ponto de abastecimento, e só nesse momento, como combinado.
+     카이우: 기지입니다. 정원 물 줌 확인. 지금 활주해요, 윌메르, 뒤돌아보지 말고요. 공중에 뜨면 급유 지점을 알려 줄게요. 약속대로 그때 딱 한 번만요.
 
-024. WILMER: Entendido, jardineiro. Rolando. Meu Deus, que vento bom. Eu sentia falta disso mais do que de dinheiro, sabe? O avião sobe e o mundo fica pequeno, e as brigas do chão ficam sem importância.
-     윌메르: 알겠습니다, 정원사. 활주 중. 맙소사, 바람 좋네요. 돈보다 이게 그리웠어요, 아세요? 비행기가 오르면 세상이 작아지고 땅의 다툼은 별것 아니게 돼요.
+024. WILMER: Entendido, base. Rolando. Meu Deus, que vento bom. Eu sentia falta disso mais do que de dinheiro, sabe? O avião sobe e o mundo fica pequeno, e as brigas do chão ficam sem importância.
+     윌메르: 알겠습니다, 기지. 활주 중. 맙소사, 바람 좋네요. 돈보다 이게 그리웠어요, 아세요? 비행기가 오르면 세상이 작아지고 땅의 다툼은 별것 아니게 돼요.
 
 025. CAMILA: Decolou. O avião passou por cima das árvores e já está sumindo no escuro. Agora o mecânico está olhando para o telefone. Ele está mandando mensagem, Kaio. O dedo dele não para.
      카밀라: 이륙했어요. 비행기가 나무 위를 지나 어둠 속으로 사라지고 있어요. 이제 정비공이 휴대폰을 보네요. 메시지를 보내고 있어요, 카이우. 손가락이 멈추질 않아요.
@@ -128,11 +128,11 @@
 
 
 ### 장면 3 — 상공, 윌메르의 경비행기와 지상 관제 통화, 새벽 5시 10분 (카이우가 공중에서 급유 지점 A를 알려 주고 윌메르가 의심을 내비친다)
-033. KAIO: Falcão pequeno, aqui é o jardineiro. Você já está a três mil pés, e este é o momento: o ponto de abastecimento é a fazenda abandonada a leste, perto do rio seco. Eu repito, a leste, perto do rio seco, fora da carta.
-     카이우: 작은 매, 정원사입니다. 이미 3천 피트고 이 순간이에요. 급유 지점은 동쪽 마른 강 근처의 폐농장입니다. 반복합니다, 동쪽, 마른 강 근처, 항공도에는 없어요.
+033. KAIO: Falcão pequeno, aqui é a base. Você já está a três mil pés, e este é o momento: o ponto de abastecimento é a fazenda abandonada a leste, perto do rio seco. Eu repito, a leste, perto do rio seco, fora da carta.
+     카이우: 작은 매, 기지입니다. 이미 3천 피트고 이 순간이에요. 급유 지점은 동쪽 마른 강 근처의 폐농장입니다. 반복합니다, 동쪽, 마른 강 근처, 항공도에는 없어요.
 
-034. WILMER: Recebi, jardineiro. Fazenda a leste, rio seco. Mas, vos sabés, eu acho esquisito o nome do rio, porque neste mapa antigo que eu tenho no joelho, a fazenda aparece com outro nome. Pode ter erro de digitação na ficha que você me passou.
-     윌메르: 받았습니다, 정원사. 동쪽 농장, 마른 강. 하지만 vos sabés, 강 이름이 이상해요. 제 무릎 위 옛 지도에는 농장이 다른 이름으로 나와요. 당신이 준 서류에 오타가 있을 수 있어요.
+034. WILMER: Recebi, base. Fazenda a leste, rio seco. Mas, vos sabés, eu acho esquisito o nome do rio, porque neste mapa antigo que eu tenho no joelho, a fazenda aparece com outro nome. Pode ter erro de digitação na ficha que você me passou.
+     윌메르: 받았습니다, 기지. 동쪽 농장, 마른 강. 하지만 vos sabés, 강 이름이 이상해요. 제 무릎 위 옛 지도에는 농장이 다른 이름으로 나와요. 당신이 준 서류에 오타가 있을 수 있어요.
 
 035. KAIO: Esse detalhe não é erro, Wilmer, é de propósito. Deixa a ficha de lado e voa pelo que eu te disse agora, pelo rádio, e não pelo que está no papel. O papel serve para outra coisa, e eu te explico no chão.
      카이우: 그 디테일은 오류가 아니라 일부러예요, 윌메르. 서류는 제쳐 두고 지금 제가 무전으로 말한 대로 날아요. 종이는 다른 용도예요. 땅에서 설명할게요.
@@ -161,14 +161,14 @@
 043. KAIO: É boa prática, Wilmer, faz a volta. E quando descer, não desliga o motor por completo. Reabastece com o galão extra que está escondido no poço seco, debaixo da lona cinzenta, e sobe de novo em menos de dez minutos.
      카이우: 좋은 습관이에요, 윌메르, 한 바퀴 돌아요. 내릴 때 엔진을 완전히 끄지 말고요. 마른 우물 속 회색 방수포 밑에 숨긴 여분 연료통으로 급유하고 10분 안에 다시 올라가요.
 
-044. WILMER: Descendo, jardineiro. Pouso suave, ninguém por perto. Estou abastecendo agora. O galão estava mesmo no poço, graças a Deus, e o cheiro de gasolina me parece o melhor perfume do mundo.
-     윌메르: 착륙 중입니다, 정원사. 부드러운 착륙에 근처는 아무도 없어요. 지금 급유 중입니다. 정말로 연료통이 우물에 있었네요, 하느님 감사합니다. 휘발유 냄새가 세상에서 제일 좋은 향수 같아요.
+044. WILMER: Descendo, base. Pouso suave, ninguém por perto. Estou abastecendo agora. O galão estava mesmo no poço, graças a Deus, e o cheiro de gasolina me parece o melhor perfume do mundo.
+     윌메르: 착륙 중입니다, 기지. 부드러운 착륙에 근처는 아무도 없어요. 지금 급유 중입니다. 정말로 연료통이 우물에 있었네요, 하느님 감사합니다. 휘발유 냄새가 세상에서 제일 좋은 향수 같아요.
 
 045. KAIO: Ótimo. Agora, uma pergunta de rotina enquanto você enche o tanque: depois que você decolou, ouviu alguma voz na frequência de emergência? Qualquer coisa que não fosse nossa, nem do rádio comercial.
      카이우: 좋아요. 연료 넣는 동안 일상적인 질문 하나. 이륙 후 비상 주파수에서 어떤 목소리라도 들었나요? 우리 것도 상업 방송도 아닌 어떤 것이든요.
 
-046. WILMER: Uma vez só, jardineiro, e eu fiquei com o pelo arrepiado. Uma voz de homem disse "é a pista errada, vai pousar na pista errada", duas vezes, e depois silêncio. Sem pé nem cabeça, mas me deu um frio.
-     윌메르: 딱 한 번요, 정원사. 소름이 돋았어요. 남자 목소리가 "엉뚱한 활주로야, 엉뚱한 활주로에 내릴 거야"라고 두 번 말하고 침묵했어요. 앞뒤가 안 맞지만 오싹했어요.
+046. WILMER: Uma vez só, base, e eu fiquei com o pelo arrepiado. Uma voz de homem disse "é a pista errada, vai pousar na pista errada", duas vezes, e depois silêncio. Sem pé nem cabeça, mas me deu um frio.
+     윌메르: 딱 한 번요, 기지. 소름이 돋았어요. 남자 목소리가 "엉뚱한 활주로야, 엉뚱한 활주로에 내릴 거야"라고 두 번 말하고 침묵했어요. 앞뒤가 안 맞지만 오싹했어요.
 
 047. KAIO: Interessante. "Pista errada" quer dizer que alguém está esperando o avião numa pista que não é essa. Isso pode ser exatamente o que nós queríamos descobrir. Decola, Wilmer, e segue para o destino final como combinado.
      카이우: 흥미롭네요. "엉뚱한 활주로"는 누군가 이 활주로가 아닌 곳에서 비행기를 기다린다는 뜻이에요. 우리가 알아내려던 바로 그것일 수 있어요. 이륙해요, 윌메르, 약속대로 최종 목적지로 가요.

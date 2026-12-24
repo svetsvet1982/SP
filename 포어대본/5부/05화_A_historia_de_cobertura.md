@@ -30,7 +30,7 @@
 001. TADEU: Bom dia, São Paulo! Aqui é a sala descartável número dois, então fale baixo e sem nomes. Vamos ensaiar a sua história de cobertura, porque hoje ela vai trabalhar mais do que você.
      타데우: 좋은 아침, 상파울루! 여기는 일회용 대화방 2번이야, 그러니 낮게, 이름 없이 말해. 위장 신분 이야기를 연습하자고, 오늘은 그게 자네보다 더 열심히 일할 테니까.
 
-002. KAIO: Bom dia, Tadeu. Já li o texto três vezes no avião e uma no banho. Meu nome de trabalho é Kaio Medeiros, consultor de uma firma pequena de análise de dados chamada Medeiros Comunicação e Dados.
+002. KAIO: Bom dia, Tadeu. Já li o texto três vezes no avião e uma no banho. Meu nome de trabalho é Caio Medeiros, consultor de uma firma pequena de análise de dados chamada Medeiros Comunicação e Dados.
      카이우: 좋은 아침, 타데우. 비행기에서 세 번, 샤워하면서 한 번 읽었어. 내 업무용 이름은 카이우 메데이루스고, 메데이루스 커뮤니케이션 앤 데이터라는 작은 데이터 분석 회사의 컨설턴트야.
 
 003. TADEU: Isso. Regra de ouro: quanto mais perto da verdade, menos você precisa decorar. Você continua carioca, continua casado, continua torcendo pelo Azulão. Só muda o empregador e o assunto do dia a dia.

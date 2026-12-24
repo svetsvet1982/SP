@@ -2,7 +2,7 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 리우 메이에르의 교회·목사의 집, 카이우의 어머니와의 전화, 발렌사 인근 안전 가옥, 브라질리아 ABIN·카이우의 집·카페  · 시점/날짜: 결선투표 7일 전 일요일 ~ 전날 토요일
-> - 등장인물: KAIO, HELENA, TADEU, DONA NEIDE(전화), LUÍZA, ÍCARO LEMOS, PASTOR ELIAS MONTENEGRO, DUDU PAIVA, ROSANA MEIRELES, DONA LOURDES, DONA JUSSARA, HEITOR AZEVEDO(전화), CORONEL (R) GILMAR SEIXAS
+> - 등장인물: KAIO, HELENA, TADEU, DONA NEIDE(전화), LUÍZA, ÍCARO LEMOS, PASTOR ELIAS MONTENEGRO, DUDU PAIVA, ROSANA MEIRELES, DONA LOURDES, DONA CIDA, HEITOR AZEVEDO(전화), CORONEL (R) GILMAR SEIXAS
 > - 난이도: B1+ · 첩보 기술: 심문 준비(preparação de entrevista) — 강압 없이 라포를 쌓고, 열린 질문부터 좁혀 가며, 침묵을 활용하고, 증거는 마지막 순서에 내놓는 면담 설계. 강압은 효과가 낮고 비윤리적이라는 비판적 시선 포함 · 일상 대화 장면: 장면 3(어머니 전화: 축구·종교·밥), 장면 7(가족 저녁: 정치 농담, 처남 이카루와 축구)
 > - 말투·방언 포인트: 세이샤스(차분하고 교수 같은 표준어, 느린 호흡), 엘레나(미나스: uai, trem), 타데우(페르남부쿠: oxente, visse), 카이우·네이지(리우: né, tá, pô)
 
@@ -29,11 +29,11 @@
 001. ELIAS: Irmãos e irmãs, bom dia. Hoje eu não vou abrir a Bíblia logo de início, porque eu preciso primeiro abrir o meu coração. Na quarta-feira passada, um áudio com a minha voz circulou nos grupos de vocês, dizendo coisas que eu nunca disse e jamais diria. Eu venho pedir perdão por ter demorado a falar.
      엘리아스: 형제자매 여러분, 좋은 아침입니다. 오늘은 처음부터 성경을 펴지 않겠습니다, 먼저 제 마음을 열어야 하니까요. 지난 수요일 제 목소리가 담긴 음성이 여러분 단톡방에 돌았는데, 제가 한 적도 없고 앞으로도 할 리 없는 말을 담고 있었습니다. 말씀드리는 것이 늦은 데 대해 용서를 구합니다.
 
-002. JUSSARA: Psiu, Dona Lourdes, o pastor está falando do áudio. A senhora está bem? Eu trouxe um lencinho, pode usar.
-     주사라: 쉿, 로우르지스 부인, 목사님이 그 음성 얘기를 하세요. 괜찮으세요? 손수건 가져왔으니 쓰세요.
+002. CIDA: Psiu, Dona Lourdes, o pastor está falando do áudio. A senhora está bem? Eu trouxe um lencinho, pode usar.
+     시다: 쉿, 로우르지스 부인, 목사님이 그 음성 얘기를 하세요. 괜찮으세요? 손수건 가져왔으니 쓰세요.
 
-003. LOURDES: Estou bem, Jussara, só emocionada. Eu tenho uma filha que errou muito, e tenho um pastor que vai falar o que a gente precisa ouvir. Deus escreve certo por linhas tortas, e hoje eu estou vendo o desenho.
-     로우르지스: 괜찮아요, 주사라, 그냥 감동해서요. 크게 잘못한 딸이 있고, 우리가 들어야 할 걸 말해 줄 목사님이 있죠. 하느님은 굽은 줄로도 바르게 쓰신다는데 오늘은 그림이 보이네요.
+003. LOURDES: Estou bem, Cida, só emocionada. Eu tenho uma filha que errou muito, e tenho um pastor que vai falar o que a gente precisa ouvir. Deus escreve certo por linhas tortas, e hoje eu estou vendo o desenho.
+     로우르지스: 괜찮아요, 시다, 그냥 감동해서요. 크게 잘못한 딸이 있고, 우리가 들어야 할 걸 말해 줄 목사님이 있죠. 하느님은 굽은 줄로도 바르게 쓰신다는데 오늘은 그림이 보이네요.
 
 004. ELIAS: Aquele áudio foi fabricado por um programa de computador, e outras vozes de outros pastores, outras igrejas, outros irmãos, foram copiadas da mesma forma. Isso tem nome: é mentira com a roupa da nossa voz. E eu tenho que lhes dizer, com a vergonha que cabe a um servo: eu também repassei, no mês passado, uma mensagem que não verifiquei.
      엘리아스: 그 음성은 컴퓨터 프로그램이 만든 것이고, 다른 목사들과 다른 교회와 다른 형제들의 목소리도 같은 방식으로 복제됐습니다. 이름이 있습니다. 우리 목소리의 옷을 입은 거짓입니다. 그리고 종의 부끄러움을 안고 말씀드려야 합니다. 저도 지난달 확인하지 않은 메시지를 전달했습니다.
@@ -41,26 +41,26 @@
 005. ELIAS: A Bíblia diz que a verdade nos libertará. Ela não diz que a verdade é confortável. Eu não vou dizer em quem os irmãos devem votar, porque o voto é uma conversa entre cada um e a própria consciência. Mas eu peço, em nome do Senhor: antes de repassar qualquer coisa, perguntem quem mandou, qual é a prova e quem ganha com isso.
      엘리아스: 성경은 진리가 우리를 자유롭게 한다고 하지, 진리가 편안하다고 하지 않습니다. 누구에게 투표하라고는 말하지 않겠습니다, 투표는 각자와 자기 양심 사이의 대화니까요. 하지만 주님의 이름으로 부탁합니다. 무엇이든 전달하기 전에 누가 보냈는지, 증거가 뭔지, 누가 이득을 보는지 물어보십시오.
 
-006. JUSSARA: Dona Lourdes, essas três perguntas são as mesmas que a Dona Neide colou na geladeira dela. A mulher é católica e deu uma lição melhor do que muito sermão que eu já ouvi.
-     주사라: 로우르지스 부인, 그 세 질문은 네이지 부인이 냉장고에 붙인 거랑 같아요. 그 사람은 가톨릭인데 제가 들은 어떤 설교보다 훌륭한 가르침을 줬어요.
+006. CIDA: Dona Lourdes, essas três perguntas são as mesmas que a Dona Neide colou na geladeira dela. A mulher é católica e deu uma lição melhor do que muito sermão que eu já ouvi.
+     시다: 로우르지스 부인, 그 세 질문은 네이지 부인이 냉장고에 붙인 거랑 같아요. 그 사람은 가톨릭인데 제가 들은 어떤 설교보다 훌륭한 가르침을 줬어요.
 
-007. LOURDES: A sabedoria passa por baixo da porta, Jussara, não pergunta de que religião é. Olha, o pastor está chamando alguém. É o rapaz que está hospedado na casa dele.
-     로우르지스: 지혜는 문 밑으로 지나가요, 주사라, 무슨 종교인지 묻지 않고. 봐요, 목사님이 누군가를 부르시네요. 집에 묵고 있는 청년이에요.
+007. LOURDES: A sabedoria passa por baixo da porta, Cida, não pergunta de que religião é. Olha, o pastor está chamando alguém. É o rapaz que está hospedado na casa dele.
+     로우르지스: 지혜는 문 밑으로 지나가요, 시다, 무슨 종교인지 묻지 않고. 봐요, 목사님이 누군가를 부르시네요. 집에 묵고 있는 청년이에요.
 
 008. ELIAS: Convido ao púlpito um jovem que tem algo a dizer. Ele não é membro da nossa igreja, e eu o convidei sem exigir que fosse. Ele errou, e hoje está aqui para dar a cara a tapa. Peço aos irmãos que o escutem como Cristo escutaria.
      엘리아스: 말씀드릴 것이 있는 청년을 강단에 초대합니다. 우리 교회 교인은 아니고 교인이어야 한다는 조건 없이 초대했습니다. 그는 잘못했고 오늘 여기서 얼굴을 걸고 책임지려 합니다. 그리스도께서 들으셨을 것처럼 들어 주시기를 청합니다.
 
-009. DUDU: Bom dia, gente. Eu me chamo Eduardo Paiva, mas todo mundo me conhece como Dudu. Eu tenho dois milhões de seguidores, e nos últimos três meses eu usei esses seguidores pra espalhar coisa que eu sabia que era mentira. Eu recebi dinheiro pra isso.
-     두두: 안녕하세요, 여러분. 제 이름은 에두아르두 파이바인데 다들 두두라고 불러요. 팔로워가 200만 명인데 최근 석 달 동안 그 팔로워들을 이용해 거짓인 줄 알면서 퍼뜨렸어요. 그 대가로 돈을 받았어요.
+009. DUDU: Bom dia, gente. Eu me chamo Eduardo Paiva, mas todo mundo me conhece como Dudu. Eu tenho quatro milhões de seguidores, e nos últimos três meses eu usei esses seguidores pra espalhar coisa que eu sabia que era mentira. Eu recebi dinheiro pra isso.
+     두두: 안녕하세요, 여러분. 제 이름은 에두아르두 파이바인데 다들 두두라고 불러요. 팔로워가 400만 명인데 최근 석 달 동안 그 팔로워들을 이용해 거짓인 줄 알면서 퍼뜨렸어요. 그 대가로 돈을 받았어요.
 
 010. DUDU: Eu não vou falar quem me pagou, porque isso eu vou dizer pra quem tem que ouvir, no lugar certo. Mas eu quero pedir desculpa pra cada pessoa que viu um vídeo meu e sentiu medo. Eu não sabia o nome de vocês, e esse é o meu maior erro.
      두두: 누가 돈을 줬는지는 말 안 하겠어요, 들어야 할 사람에게 제대로 된 자리에서 말할 거니까. 하지만 제 영상을 보고 두려움을 느낀 모든 분께 사과드려요. 여러분의 이름을 몰랐고, 그게 제 가장 큰 잘못이에요.
 
-011. LOURDES: Meu Deus, esse menino está chorando. Alguém dá um copo d'água pra ele. Jussara, você filmou isso? Porque eu quero mandar pra minha filha, pra ela ver que ainda tem gente que sabe pedir perdão.
-     로우르지스: 맙소사, 저 청년이 울어요. 누가 물 한 잔 줘요. 주사라, 이거 찍었어요? 딸에게 보내서 아직도 용서를 구할 줄 아는 사람이 있다는 걸 보여 주고 싶어요.
+011. LOURDES: Meu Deus, esse menino está chorando. Alguém dá um copo d'água pra ele. Cida, você filmou isso? Porque eu quero mandar pra minha filha, pra ela ver que ainda tem gente que sabe pedir perdão.
+     로우르지스: 맙소사, 저 청년이 울어요. 누가 물 한 잔 줘요. 시다, 이거 찍었어요? 딸에게 보내서 아직도 용서를 구할 줄 아는 사람이 있다는 걸 보여 주고 싶어요.
 
-012. JUSSARA: Filmei, sim, e antes que a senhora pergunte: eu fiz as três perguntas. Quem mandou fui eu, a prova é o próprio rapaz chorando, e quem ganha é a verdade. Posso mandar pra todos os grupos agora?
-     주사라: 찍었죠, 그리고 묻기 전에 말해요, 세 질문 다 했어요. 보낸 사람은 저고, 증거는 우는 청년 본인이고, 이득 보는 건 진실이에요. 지금 모든 단톡방에 보내도 될까요?
+012. CIDA: Filmei, sim, e antes que a senhora pergunte: eu fiz as três perguntas. Quem mandou fui eu, a prova é o próprio rapaz chorando, e quem ganha é a verdade. Posso mandar pra todos os grupos agora?
+     시다: 찍었죠, 그리고 묻기 전에 말해요, 세 질문 다 했어요. 보낸 사람은 저고, 증거는 우는 청년 본인이고, 이득 보는 건 진실이에요. 지금 모든 단톡방에 보내도 될까요?
 
 ### 장면 2 — 목사의 집 주방, 일요일 오후 (카이우와 두두, 영상 이후)
 013. KAIO: Você foi muito bem lá, Dudu. Eu estava no fundo da igreja e vi a Dona Lourdes chorar com a sua fala. A parte do "eu não sabia o nome de vocês" foi a que mais pegou. Ninguém escreveu isso pra você, certo?
@@ -103,14 +103,14 @@
      카이우: 넌 쓰레기가 아니라 잘못하고 고치는 사람이야. 차이는 엄청나. 이제 가, 사모님이 콩을 또 한 접시 주시기 전에.
 
 ### 장면 3 — 치주카의 네이지 부인 집 ↔ 목사 집 앞 길, 일요일 밤 (어머니와 전화)
-026. NEIDE: Meu filho, você viu o vídeo do pastor? A Jussara mandou pra mim às onze da manhã, e eu chorei no meio da missa. Eu estava na segunda fila, e a minha amiga Zélia olhou pra mim e perguntou: "Neide, o padre falou algo tão bonito?". Eu falei: "Não, é o telefone".
-     네이지: 아들, 목사님 영상 봤니? 주사라가 오전 11시에 보내 줬는데 미사 중에 울었어. 두 번째 줄에 있었는데 친구 젤리아가 쳐다보며 "네이지, 신부님이 그렇게 아름다운 말씀을 하셨어?" 하고 물었지. 난 "아니, 전화야"라고 했단다.
+026. NEIDE: Meu filho, você viu o vídeo do pastor? A Cida mandou pra mim às onze da manhã, e eu chorei no meio da missa. Eu estava na segunda fila, e a minha amiga Zélia olhou pra mim e perguntou: "Neide, o padre falou algo tão bonito?". Eu falei: "Não, é o telefone".
+     네이지: 아들, 목사님 영상 봤니? 시다가 오전 11시에 보내 줬는데 미사 중에 울었어. 두 번째 줄에 있었는데 친구 젤리아가 쳐다보며 "네이지, 신부님이 그렇게 아름다운 말씀을 하셨어?" 하고 물었지. 난 "아니, 전화야"라고 했단다.
 
 027. KAIO: A senhora chorou no meio da missa por causa de um vídeo evangélico, e eu duvido que o padre ficou feliz. Mãe, eu vi o sermão ao vivo, e foi lindo, sim. Eu estava lá, no fundo, sem aparecer.
      카이우: 엄마가 미사 중에 개신교 영상 때문에 우셨다니 신부님이 기뻐하셨을 것 같진 않네요. 엄마, 저는 그 설교를 실시간으로 봤고 정말 아름다웠어요. 뒤쪽에서 눈에 안 띄게 있었거든요.
 
-028. NEIDE: Você estava lá? Meu Deus do céu, então você é o homem do bazar que levou o bolo, não é? Eu sabia! Mãe sabe! Eu falei com a Jussara: "Aquele menino que comprou o bolo tem a postura do meu filho". E ela disse que eu estava vendo coisa.
-     네이지: 거기 있었다고? 세상에, 그럼 케이크를 사 간 바자회 남자가 너였구나, 맞지? 알았어! 엄마는 안단다! 주사라에게 "저 케이크 산 청년이 내 아들 자세야" 했는데 헛것 본다고 하더라.
+028. NEIDE: Você estava lá? Meu Deus do céu, então você é o homem do bazar que levou o bolo, não é? Eu sabia! Mãe sabe! Eu falei com a Cida: "Aquele menino que comprou o bolo tem a postura do meu filho". E ela disse que eu estava vendo coisa.
+     네이지: 거기 있었다고? 세상에, 그럼 케이크를 사 간 바자회 남자가 너였구나, 맞지? 알았어! 엄마는 안단다! 시다에게 "저 케이크 산 청년이 내 아들 자세야" 했는데 헛것 본다고 하더라.
 
 029. KAIO: Mãe, eu estava no Rio a trabalho, e a senhora sabe que eu não posso contar detalhes. Mas eu agradeço por ter ido ao bazar. A senhora fez uma coisa boa pra comunidade, e eu me orgulho.
      카이우: 엄마, 일 때문에 리우에 있었고 자세히 말할 수 없는 거 아시잖아요. 하지만 바자회에 가 주셔서 감사해요. 공동체에 좋은 일을 하셨고 자랑스러워요.
@@ -463,8 +463,8 @@
 143. KAIO: Ele reescreveu a regra da minha mãe. E o pior é que ele tem razão. As três perguntas serviram pra parar o áudio, mas a quarta pergunta é a que derruba a obra.
      카이우: 우리 엄마의 규칙을 고쳐 썼네. 그리고 최악은 그가 옳다는 거야. 세 질문은 음성을 멈추는 데 쓸모 있었지만 사업을 무너뜨리는 건 네 번째 질문이야.
 
-144. HELENA: Então a gente aprende a quarta com um adversário, e vai usar contra ele. Boa noite, Kaio. Boa noite, Tadeu. Amanhã, às seis, a gente vota, e à noite, a gente começa a seguir o dinheiro de verdade.
-     엘레나: 그럼 적에게서 네 번째 질문을 배우고 그에게 써먹죠. 잘 자요, 카이우. 잘 자요, 타데우. 내일 아침 6시에 투표하고 밤에 진짜로 돈을 쫓기 시작해요.
+144. HELENA: Então a gente aprende a quarta com um adversário, e vai usar contra ele. Boa noite, Kaio. Boa noite, Tadeu. Amanhã, às oito, quando abrirem as urnas, a gente vota, e à noite, a gente começa a seguir o dinheiro de verdade.
+     엘레나: 그럼 적에게서 네 번째 질문을 배우고 그에게 써먹죠. 잘 자요, 카이우. 잘 자요, 타데우. 내일 아침 8시, 투표소가 열리면 투표하고 밤에 진짜로 돈을 쫓기 시작해요.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 센티넬라 = 예비역 대령 지우마르 세이샤스(61, 육군 심리작전 출신 교관, 엘레나의 옛 스승), 회사 "Atalaia"(망루), 자금 사슬 루안다 Garça Azul → 리스본 중개사 → 리우 법률사무소 → "Construtora Alvorada"(19건 중 18건), 대령의 "공사 계약을 따라가라"와 쪽지 "진짜 질문은 보낸 사람에게 누가 돈을 주느냐", 호자나 증언 조건(어머니 제외).

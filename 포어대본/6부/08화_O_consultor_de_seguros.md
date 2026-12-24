@@ -303,8 +303,8 @@
 091. HEITOR: Passando às assinaturas. A videoconferência já foi conectada. Peço à tela que se identifique, para fins de registro de ata.
      에이토르: 서명으로 넘어갑니다. 화상 회의가 연결되었습니다. 회의록 기록을 위해 화면 쪽은 신원을 밝혀 주시기 바랍니다.
 
-092. KARIM: [em inglês] Boa tarde, senhores. Aqui é Karim Al-Nasser, falando de Riade. Meu intérprete vai me ajudar, porque o meu português é limitado. Confirmo a nossa participação, sujeita à redação final da cláusula catorze.
-     카림: [영어로] 안녕하십니까, 여러분. 리야드에서 말하는 카림 알나세르입니다. 제 포르투갈어는 제한적이라 통역이 도울 것입니다. 14조 최종 문구를 조건으로 참여를 확인합니다.
+092. KARIM: [em inglês] Boa tarde, senhores. Aqui é Karim Al-Nasser, falando de Riade. Meu intérprete vai me ajudar, porque eu não falo português. Confirmo a nossa participação, sujeita à redação final da cláusula catorze.
+     카림: [영어로] 안녕하십니까, 여러분. 리야드에서 말하는 카림 알나세르입니다. 제가 포르투갈어를 못 해서 통역이 도울 것입니다. 14조 최종 문구를 조건으로 참여를 확인합니다.
 
 093. INTÉRPRETE: O senhor Karim Al-Nasser confirma a participação do grupo dele, sob a condição de revisão da cláusula catorze. Ele diz que está disposto a assinar hoje, se as garantias forem mantidas.
      통역: 카림 알나세르 씨는 자기 그룹의 참여를 확인하며 14조 검토를 조건으로 합니다. 보장이 유지된다면 오늘 서명할 용의가 있다고 합니다.
@@ -343,8 +343,8 @@
 104. KAIO: Pode ser parecença, seu Adriano. Me confundem muito com um ator de novela, aquele que faz papel de vizinho bonzinho. Já me pediram até autógrafo na padaria, e eu assinei, claro, pra não decepcionar.
      카이우: 닮았을 수 있어요, 아드리아누 씨. 사람들이 저를 드라마의 착한 이웃 역 배우와 자주 헷갈려요. 빵집에서 사인 요청까지 받아서 실망시키지 않으려고 해 드렸죠.
 
-105. ADRIANO: Ha, ha, o senhor tem senso de humor. Mas me diga uma coisa mais séria: a sua consultoria já atendeu alguma obra em que a Pilar tenha participado? É que o senhor falou "conheço de nome" na recepção.
-     아드리아누: 하하, 유머 감각이 있으시군요. 하지만 좀 더 진지하게, 필라르가 참여한 공사를 컨설팅한 적 있나요? 접수처에서 "이름은 안다"고 하셨거든요.
+105. ADRIANO: Ha, ha, o senhor tem senso de humor. Mas me diga uma coisa mais séria: a sua consultoria já atendeu alguma obra em que a Pilar tenha participado? É que, quando o Gilberto citou a Pilar, o senhor reagiu como quem já conhecia o nome.
+     아드리아누: 하하, 유머 감각이 있으시군요. 하지만 좀 더 진지하게, 필라르가 참여한 공사를 컨설팅한 적 있나요? 길베르투 씨가 필라르를 언급했을 때 이미 이름을 아는 사람처럼 반응하셨거든요.
 
 106. KAIO: Conheço de nome, pelo mercado, seu Adriano, mas nunca tive negócio direto. A Pilar tem boa reputação em fundação especial, e é por isso que eu aceitei o convite do Marcos com tanto entusiasmo.
      카이우: 업계에서 이름만 압니다, 아드리아누 씨, 직접 거래는 없었어요. 필라르는 특수 기초로 평판이 좋고 그래서 마르쿠스의 초대를 열의를 갖고 받아들였죠.

@@ -1,7 +1,7 @@
 # 3부 7화 — A fatura que faltava (사라진 송장)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 마라냥 상루이스(하숙집 포우자다 도나 하이문다, 석유 서비스사 사무실, 광장 식당, 호텔 방)  · 시점/날짜: 3부 2막 중반, 현재 · 상루이스 도착 사흘째
+> - 무대: 마라냥 상루이스(하숙집 포우자다 도나 하이문다, 석유 서비스사 사무실, 광장 식당, 호텔 방)  · 시점/날짜: 3부 2막 중반, 현재 · 6화 며칠 뒤, 상루이스 체류 둘째 주
 > - 등장인물: KAIO, VERA LÚCIA AMORIM, DONA RAIMUNDA, ANSELMO PIRES, CÁSSIO RANGEL, HELENA, TADEU, NEIDE(전화)
 > - 난이도: B1- · 첩보 기술: 송장 번호 연속성 검사(buraco na numeração) — 발행 번호의 빈 구간과 날짜 순서의 어긋남으로 장부에서 빠진 거래를 찾아내는 회계 분석 · 일상 대화 장면: 장면 3(카이우와 어머니 전화: 구어체 리듬·음식·종교), 장면 5(하이문다와 점심: 축구)
 > - 말투·방언 포인트: 베라와 하이문다는 마라냥 억양(“égua” 대신 가벼운 “rapaz”, “pois é”), 엘레나는 미나스 표현(“uai”, “trem”), 타데우는 “oxente”, “visse?”, 카이우는 카리오카(“caraca”, “tá ligado”, “pô”)
@@ -26,7 +26,7 @@
 
 ## 대본
 
-### 장면 1 — 상루이스, 도나 하이문다의 포우자다, 아침 식사 시간 (이틀 전 은행 서류를 확보한 일을 떠올리며 하루를 시작한다)
+### 장면 1 — 상루이스, 도나 하이문다의 포우자다, 아침 식사 시간 (며칠 전 은행 서류를 확보한 일을 떠올리며 하루를 시작한다)
 
 001. KAIO: Dona Raimunda, desculpa a pergunta, mas esse cuxá é de verdade ou a senhora está querendo me conquistar pelo estômago?
      카이우: 하이문다 부인, 이런 질문 죄송한데요, 이 쿠샤(마라냥식 음식)는 진짜 음식이에요, 아니면 저를 배로 사로잡으려는 거예요?
@@ -61,8 +61,8 @@
 011. VERA: Combinado, dona Raimunda, a senhora é uma chefe mais firme que a minha antiga diretora de banco.
      베라: 알겠어요, 하이문다 부인. 부인은 제 옛날 은행 이사님보다 더 단호한 상사세요.
 
-012. KAIO: Resumindo pra mim mesmo: anteontem pegamos os extratos do Cássio, ontem a doutora cruzou os pagamentos, e hoje a gente tenta descobrir pra onde o dinheiro vai de verdade.
-     카이우: 저 스스로 정리해 보면, 그저께 카시우의 거래 내역을 받았고, 어제 박사님이 지급 내역을 교차 대조했고, 오늘은 돈이 진짜 어디로 가는지 알아내려는 거죠.
+012. KAIO: Resumindo pra mim mesmo: no começo da semana pegamos os extratos do Cássio, ontem a doutora cruzou os pagamentos, e hoje a gente tenta descobrir pra onde o dinheiro vai de verdade.
+     카이우: 저 스스로 정리해 보면, 주초에 카시우의 거래 내역을 받았고, 어제 박사님이 지급 내역을 교차 대조했고, 오늘은 돈이 진짜 어디로 가는지 알아내려는 거죠.
 
 013. VERA: Isso. Os extratos mostram o caminho do dinheiro, mas as faturas mostram a desculpa que deram pra ele passar, e é a desculpa que eu quero ler hoje.
      베라: 맞아요. 거래 내역은 돈이 간 길을 보여 주고, 송장은 돈을 통과시키려고 댄 핑계를 보여 주죠. 오늘 제가 읽고 싶은 건 그 핑계예요.
@@ -190,11 +190,11 @@
 052. KAIO: Bonito conceito, senhor Anselmo, no Rio todo mundo tem porta de vidro e grade por fora, é o que a gente chama de transparência segura.
      카이우: 멋진 개념이네요, 안셀무 씨. 리우에서는 다들 유리문에 바깥에는 쇠창살을 달죠. 그걸 안전한 투명성이라고 하죠.
 
-053. ANSELMO: Hahaha, o senhor tem humor, e eu gosto de quem tem humor, mas me diga, a que escritório o senhor pertence, mesmo?
-     안셀무: 하하하, 유머가 있으시네요, 저는 유머 있는 사람을 좋아합니다. 그런데 어느 사무소 소속이라고 하셨죠?
+053. ANSELMO: Hahaha, o senhor tem humor, e eu gosto de quem tem humor, mas me diga, seu Carlos, a doutora faz parte do grupo dos seus investidores?
+     안셀무: 하하하, 유머가 있으시네요, 저는 유머 있는 사람을 좋아합니다. 그런데 카를루스 씨, 박사님도 투자자 쪽 팀이신가요?
 
-054. KAIO: Eu sou assistente técnico da doutora, trabalho com conferência de documentos, sou aquele que carrega a pasta e pergunta onde fica o banheiro.
-     카이우: 전 박사님의 기술 보조고, 서류 대조를 합니다. 가방을 들고 화장실이 어디냐고 묻는 사람이죠.
+054. KAIO: Faz sim, doutor Anselmo. A doutora Vera é a perita contábil que os investidores contrataram, e eu sou o consultor que carrega a pasta e pergunta onde fica o banheiro.
+     카이우: 그렇습니다, 안셀무 씨. 베라 박사님은 투자자들이 고용한 회계 감정인이고, 저는 가방을 들고 화장실이 어디냐고 묻는 컨설턴트죠.
 
 055. VERA: E o banheiro eu garanto que ele vai achar sozinho. Senhor Anselmo, pra começar, preciso das cópias das faturas emitidas entre março e junho do ano passado.
      베라: 화장실은 혼자 찾을 거라고 보장해요. 안셀무 씨, 우선 작년 3월부터 6월까지 발행한 송장 사본이 필요해요.
@@ -229,19 +229,19 @@
 065. KAIO: Ficou claro que ele ficou incomodado, doutora, e não foi com a revisão, foi com a pergunta de quem pediu.
      카이우: 그가 불편해했다는 게 분명했어요, 박사님. 검토 때문이 아니라 누가 요청했느냐는 질문 때문에요.
 
-### 장면 5 — 상루이스 구시가지, 식당 ‘Sabor do Reviver’, 점심 (하이문다의 소개로 가서 아들 제카와 함께 축구 얘기로 웃는다)
+### 장면 5 — 상루이스 구시가지, 식당 ‘Sabor do Reviver’, 점심 (하이문다의 소개로 가서 아들 노나투와 함께 축구 얘기로 웃는다)
 
-066. RAIMUNDA: Esse é o meu filho Zeca, trabalha na vigilância do porto, e é um torcedor pra lá de fanático, que reza na hora do pênalti.
-     하이문다: 여기가 제 아들 제카예요. 항구 경비를 하는데, 어찌나 열성적인 팬인지 페널티 때 기도를 해요.
+066. RAIMUNDA: Esse é o meu filho Nonato, trabalha na vigilância do porto, e é um torcedor pra lá de fanático, que reza na hora do pênalti.
+     하이문다: 여기가 제 아들 노나투예요. 항구 경비를 하는데, 어찌나 열성적인 팬인지 페널티 때 기도를 해요.
 
-067. ZECA: Prazer, doutora, prazer, seu Carlos, minha mãe disse que o senhor é do Rio, então já aviso: aqui nós somos do Sampaio, e o resto é detalhe.
-     제카: 반갑습니다, 박사님, 카를루스 씨. 어머니가 리우 분이라고 하셔서 미리 말하는데, 여기선 우리는 삼파이우 팬이고 나머지는 사소한 일이에요.
+067. NONATO: Prazer, doutora, prazer, seu Carlos, minha mãe disse que o senhor é do Rio, então já aviso: aqui nós somos do Sampaio, e o resto é detalhe.
+     노나투: 반갑습니다, 박사님, 카를루스 씨. 어머니가 리우 분이라고 하셔서 미리 말하는데, 여기선 우리는 삼파이우 팬이고 나머지는 사소한 일이에요.
 
-068. KAIO: Pô, Zeca, no Rio eu torço pro Tijuca Atlético, o Azulão, que é um time que vive de esperança, e esperança, tá ligado, não paga conta nem ganha jogo.
-     카이우: 아이고, 제카. 전 리우에서 치주카 아틀레치쿠, 아줄랑을 응원해요. 희망으로 사는 팀인데, 희망은 요금도 안 내고 경기도 못 이기죠, 알죠?
+068. KAIO: Pô, Nonato, no Rio eu torço pro Tijuca Atlético, o Azulão, que é um time que vive de esperança, e esperança, tá ligado, não paga conta nem ganha jogo.
+     카이우: 아이고, 노나투. 전 리우에서 치주카 아틀레치쿠, 아줄랑을 응원해요. 희망으로 사는 팀인데, 희망은 요금도 안 내고 경기도 못 이기죠, 알죠?
 
-069. ZECA: Hahaha, Azulão? Eu já ouvi falar, é aquele que a torcida canta mais alto do que o time joga, né?
-     제카: 하하하, 아줄랑이요? 들어 봤어요. 팬이 선수들이 뛰는 것보다 더 크게 노래한다는 팀이죠?
+069. NONATO: Hahaha, Azulão? Eu já ouvi falar, é aquele que a torcida canta mais alto do que o time joga, né?
+     노나투: 하하하, 아줄랑이요? 들어 봤어요. 팬이 선수들이 뛰는 것보다 더 크게 노래한다는 팀이죠?
 
 070. KAIO: Exatamente, e ainda assim a gente vai ao estádio com a mesma fé de quem espera ônibus em dia de chuva.
      카이우: 맞아요. 그래도 우린 비 오는 날 버스 기다리는 사람 같은 믿음으로 경기장에 가요.
@@ -249,35 +249,35 @@
 071. VERA: Eu fico fora dessa conversa, porque aqui no Maranhão todo mundo tem uma opinião sobre futebol e nenhuma delas é neutra.
      베라: 저는 이 대화에서 빠질게요. 마라냥에선 다들 축구에 의견이 있는데 중립적인 의견은 하나도 없거든요.
 
-072. RAIMUNDA: Doutora, o Zeca já brigou com o primo por causa de impedimento, e só fizeram as pazes porque o primo é padrinho do filho dele.
-     하이문다: 박사님, 제카는 오프사이드 때문에 사촌이랑 싸운 적이 있는데, 사촌이 자기 아들 대부라서 화해했어요.
+072. RAIMUNDA: Doutora, o Nonato já brigou com o primo por causa de impedimento, e só fizeram as pazes porque o primo é padrinho do filho dele.
+     하이문다: 박사님, 노나투는 오프사이드 때문에 사촌이랑 싸운 적이 있는데, 사촌이 자기 아들 대부라서 화해했어요.
 
-073. ZECA: Foi impedimento mal marcado, mãe, e o bandeirinha estava de olho em outra coisa, eu nunca vou dar o braço a torcer nesse caso.
-     제카: 오프사이드 오심이었어요, 엄마. 부심은 딴 데를 보고 있었고, 저는 이 일에선 절대 고집을 안 꺾을 거예요.
+073. NONATO: Foi impedimento mal marcado, mãe, e o bandeirinha estava de olho em outra coisa, eu nunca vou dar o braço a torcer nesse caso.
+     노나투: 오프사이드 오심이었어요, 엄마. 부심은 딴 데를 보고 있었고, 저는 이 일에선 절대 고집을 안 꺾을 거예요.
 
-074. KAIO: Então concordamos em uma coisa, Zeca, o juiz tem sempre alguma culpa, e o resto do mundo, às vezes, também.
-     카이우: 그럼 한 가지는 의견이 같네요, 제카. 심판에게는 항상 어느 정도 잘못이 있고, 나머지 세상에도 가끔은요.
+074. KAIO: Então concordamos em uma coisa, Nonato, o juiz tem sempre alguma culpa, e o resto do mundo, às vezes, também.
+     카이우: 그럼 한 가지는 의견이 같네요, 노나투. 심판에게는 항상 어느 정도 잘못이 있고, 나머지 세상에도 가끔은요.
 
-075. ZECA: Falou bonito. Mudando de assunto, seu Carlos, eu vi a Petroserv mexendo com caminhão no cais de madrugada, e isso não é horário normal pra carga de serviço.
-     제카: 말 잘하셨네요. 화제를 바꿔서, 카를루스 씨, 제가 페트로세르브가 새벽에 부두에서 트럭을 움직이는 걸 봤는데, 서비스용 화물 시간대가 아니에요.
+075. NONATO: Falou bonito. Mudando de assunto, seu Carlos, eu vi a Petroserv mexendo com caminhão no cais de madrugada, e isso não é horário normal pra carga de serviço.
+     노나투: 말 잘하셨네요. 화제를 바꿔서, 카를루스 씨, 제가 페트로세르브가 새벽에 부두에서 트럭을 움직이는 걸 봤는데, 서비스용 화물 시간대가 아니에요.
 
 076. KAIO: Madrugada? Interessante, e você viu o que carregavam, ou só a luz do farol e a fumaça do escapamento?
      카이우: 새벽이요? 흥미롭네요. 뭘 싣는지 봤어요, 아니면 헤드라이트 불빛이랑 배기가스 연기만 봤어요?
 
-077. ZECA: Vi tambor azul, uns dez, e uma caixa de madeira com a marca de um navio, Estrela alguma coisa, já tinha escurecido e a placa estava meio apagada.
-     제카: 파란 드럼통이 열 개쯤이랑, 어떤 배 표시가 있는 나무 상자를 봤어요. 에스트렐라 뭐라고 했는데, 이미 어두웠고 표지는 반쯤 지워져 있었어요.
+077. NONATO: Vi tambor azul, uns dez, e uma caixa de madeira com a marca de um navio, Estrela alguma coisa, já tinha escurecido e a placa estava meio apagada.
+     노나투: 파란 드럼통이 열 개쯤이랑, 어떤 배 표시가 있는 나무 상자를 봤어요. 에스트렐라 뭐라고 했는데, 이미 어두웠고 표지는 반쯤 지워져 있었어요.
 
 078. VERA: Estrela Boreal, por acaso? É o nome de uma embarcação que aparece como beneficiária em dois dos pagamentos suspeitos.
      베라: 혹시 에스트렐라 보레알인가요? 의심스러운 지급 두 건에 수취인으로 나오는 선박 이름이에요.
 
-079. ZECA: Pode ser, doutora, mas não ponha a minha cara nisso, que eu não quero pagar o pato e a minha mãe me bota de castigo, mesmo com trinta e dois anos.
-     제카: 그럴 수도 있어요, 박사님. 하지만 제 얼굴은 빼 주세요. 제가 대가를 치르면 엄마가 서른두 살인 저를 벌 세울 거예요.
+079. NONATO: Pode ser, doutora, mas não ponha a minha cara nisso, que eu não quero pagar o pato e a minha mãe me bota de castigo, mesmo com trinta e dois anos.
+     노나투: 그럴 수도 있어요, 박사님. 하지만 제 얼굴은 빼 주세요. 제가 대가를 치르면 엄마가 서른두 살인 저를 벌 세울 거예요.
 
 080. RAIMUNDA: Isso eu faço mesmo, e ainda tiro o cuxá do almoço de domingo, não tem negociação.
      하이문다: 그건 정말 할 거야. 일요일 점심 쿠샤도 빼 버릴 거고, 협상은 없어.
 
-081. KAIO: Fica tranquilo, Zeca, a gente nunca cita a fonte, quem trabalha com papel aprende a esquecer de quem entregou a pasta.
-     카이우: 걱정 마요, 제카. 우리는 출처를 절대 안 밝혀요. 서류 일을 하면 누가 파일을 줬는지 잊는 법을 배우거든요.
+081. KAIO: Fica tranquilo, Nonato, a gente nunca cita a fonte, quem trabalha com papel aprende a esquecer de quem entregou a pasta.
+     카이우: 걱정 마요, 노나투. 우리는 출처를 절대 안 밝혀요. 서류 일을 하면 누가 파일을 줬는지 잊는 법을 배우거든요.
 
 ### 장면 6 — 호텔 업무용 방, 오후 (엘레나와 타데우가 화상으로 연결해 은행 데이터를 보고한다)
 

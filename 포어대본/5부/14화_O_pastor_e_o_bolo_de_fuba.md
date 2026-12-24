@@ -2,7 +2,7 @@
 
 > **표기 정보 (낭독하지 않음)**
 > - 무대: 리우데자네이루(치주카 동네 카이우 어머니 집, 메이에르의 개신교 교회 "Caminho de Luz", 교회 바자회), 브라질리아(화상 통화)  · 시점/날짜: 결선투표 9~8일 전, 금요일~토요일
-> - 등장인물: KAIO, DONA NEIDE, DONA JUSSARA(이웃, 개신교 신자), PASTOR ELIAS MONTENEGRO, DUDU PAIVA, ROSANA MEIRELES, HELENA, TADEU, HEITOR AZEVEDO
+> - 등장인물: KAIO, DONA NEIDE, DONA CIDA(이웃, 개신교 신자), PASTOR ELIAS MONTENEGRO, DUDU PAIVA, ROSANA MEIRELES, HELENA, TADEU, HEITOR AZEVEDO
 > - 난이도: B1+ · 첩보 기술: 브러시 패스 — 두 사람이 스치는 2초 동안 평범한 동작(케이크 값 치르기) 안에서 물건을 넘기고, 인식 질문과 중단 신호를 미리 정하며 멈추거나 대화하거나 눈을 맞추지 않는 기술 · 일상 대화 장면: 장면 1(어머니 집 점심: 종교·정치·축구 수다, 카톨릭과 개신교 이웃의 유머), 장면 6(교회 바자회)
 > - 말투·방언 포인트: 카이우·네이지(리우: "né", "tá", "meu filho", 샤이싱 S), 엘리아스 목사(차분한 설교체, "irmão"), 호자나(상파울루 전략가의 빠른 말투)
 
@@ -33,47 +33,47 @@
 002. KAIO: Eu dormi mesmo em ônibus, mãe, e a minha coluna está em greve geral. Mas eu tinha um compromisso de trabalho aqui no Rio, e pensei: já que vou pra lá, como a feijoada da minha mãe e economizo um almoço de restaurante.
      카이우: 버스에서 진짜 잤어요, 엄마, 그래서 허리가 총파업 중이에요. 근데 여기 리우에서 업무 약속이 있었고, 온 김에 엄마 페이조아다를 먹으면 식당 점심값을 아낀다고 생각했죠.
 
-003. NEIDE: Economizar! Esse menino diz "economizar" e eu escuto "me alimenta". Senta aí na mesa, que a Dona Jussara está chegando. Eu falei pra ela que você vinha, e ela trouxe uma torta de frango, porque a mulher não consegue visitar ninguém de mão vazia.
-     네이지: 아낀다고! 이 애가 "아낀다"고 하면 난 "먹여 달라"로 듣는단다. 식탁에 앉아라, 주사라 부인이 오고 있어. 네가 온다고 했더니 닭고기 파이를 가져오더라, 그 사람은 빈손으로 누굴 방문하지 못해.
+003. NEIDE: Economizar! Esse menino diz "economizar" e eu escuto "me alimenta". Senta aí na mesa, que a Dona Cida está chegando. Eu falei pra ela que você vinha, e ela trouxe uma torta de frango, porque a mulher não consegue visitar ninguém de mão vazia.
+     네이지: 아낀다고! 이 애가 "아낀다"고 하면 난 "먹여 달라"로 듣는단다. 식탁에 앉아라, 시다 부인이 오고 있어. 네가 온다고 했더니 닭고기 파이를 가져오더라, 그 사람은 빈손으로 누굴 방문하지 못해.
 
-004. JUSSARA: Boa tarde, Dona Neide, boa tarde, Kaio! Que Deus abençoe esta casa. Eu trouxe a torta, mas já aviso: o recheio tem azeitona, e eu sei que o seu pai, que Deus o tenha, não suportava azeitona.
-     주사라: 안녕하세요, 네이지 부인, 안녕, 카이우! 하느님이 이 집을 축복하시기를. 파이를 가져왔는데 미리 말해요, 속에 올리브가 들었고, 하느님이 돌보시길, 아버님이 올리브를 못 참으셨다는 거 알아요.
+004. CIDA: Boa tarde, Dona Neide, boa tarde, Kaio! Que Deus abençoe esta casa. Eu trouxe a torta, mas já aviso: o recheio tem azeitona, e eu sei que o seu pai, que Deus o tenha, não suportava azeitona.
+     시다: 안녕하세요, 네이지 부인, 안녕, 카이우! 하느님이 이 집을 축복하시기를. 파이를 가져왔는데 미리 말해요, 속에 올리브가 들었고, 하느님이 돌보시길, 아버님이 올리브를 못 참으셨다는 거 알아요.
 
-005. KAIO: Boa tarde, Dona Jussara. Meu pai reclamava de azeitona e comia três na calada, a senhora sabe. Pode deixar que eu como a torta inteira por ele, em homenagem à memória.
-     카이우: 안녕하세요, 주사라 부인. 아빠는 올리브 불평을 하면서 몰래 세 개씩 드셨어요, 아시잖아요. 제가 아빠 대신 파이를 통째로 먹을게요, 추모하는 마음으로요.
+005. KAIO: Boa tarde, Dona Cida. Meu pai reclamava de azeitona e comia três na calada, a senhora sabe. Pode deixar que eu como a torta inteira por ele, em homenagem à memória.
+     카이우: 안녕하세요, 시다 부인. 아빠는 올리브 불평을 하면서 몰래 세 개씩 드셨어요, 아시잖아요. 제가 아빠 대신 파이를 통째로 먹을게요, 추모하는 마음으로요.
 
-006. NEIDE: Antes de comer, a Jussara vai rezar, e eu vou dar o Amém, que é o que a gente combinou. Ela é da igreja evangélica, eu sou da paróquia, mas na hora do feijão a gente é da mesma religião.
-     네이지: 먹기 전에 주사라가 기도할 거고 나는 아멘을 할 거야, 우리가 그렇게 정했거든. 이 사람은 개신교회고 나는 성당인데, 페이장 앞에서는 같은 종교란다.
+006. NEIDE: Antes de comer, a Cida vai rezar, e eu vou dar o Amém, que é o que a gente combinou. Ela é da igreja evangélica, eu sou da paróquia, mas na hora do feijão a gente é da mesma religião.
+     네이지: 먹기 전에 시다가 기도할 거고 나는 아멘을 할 거야, 우리가 그렇게 정했거든. 이 사람은 개신교회고 나는 성당인데, 페이장 앞에서는 같은 종교란다.
 
-007. JUSSARA: Senhor, abençoa este alimento e a mão de quem preparou. Protege o Kaio nas viagens, protege o nosso país nestes dias de eleição, e livra a gente de toda mentira que chega pelo telefone. Em nome de Jesus, amém.
-     주사라: 주님, 이 음식과 만든 손을 축복하소서. 카이우를 여행길에서 지켜 주시고, 선거 철인 요즘 우리나라를 지켜 주시며, 전화로 오는 모든 거짓에서 우리를 건져 주소서. 예수님의 이름으로, 아멘.
+007. CIDA: Senhor, abençoa este alimento e a mão de quem preparou. Protege o Kaio nas viagens, protege o nosso país nestes dias de eleição, e livra a gente de toda mentira que chega pelo telefone. Em nome de Jesus, amém.
+     시다: 주님, 이 음식과 만든 손을 축복하소서. 카이우를 여행길에서 지켜 주시고, 선거 철인 요즘 우리나라를 지켜 주시며, 전화로 오는 모든 거짓에서 우리를 건져 주소서. 예수님의 이름으로, 아멘.
 
-008. NEIDE: Amém. E amém também pra mentira do telefone, que eu já sofri muito com ela. Sabe, Jussara, o Kaio me ensinou umas perguntas, e eu colei na geladeira. Quem mandou, qual é a prova, quem ganha com isso. Foi a coisa mais inteligente que eu aprendi esse ano.
-     네이지: 아멘. 전화 거짓말에도 아멘이야, 나도 많이 당했으니까. 있잖아 주사라, 카이우가 질문을 가르쳐 줘서 냉장고에 붙였어. 누가 보냈나, 증거가 뭔가, 누가 이득을 보나. 올해 배운 것 중에 제일 똑똑한 거야.
+008. NEIDE: Amém. E amém também pra mentira do telefone, que eu já sofri muito com ela. Sabe, Cida, o Kaio me ensinou umas perguntas, e eu colei na geladeira. Quem mandou, qual é a prova, quem ganha com isso. Foi a coisa mais inteligente que eu aprendi esse ano.
+     네이지: 아멘. 전화 거짓말에도 아멘이야, 나도 많이 당했으니까. 있잖아 시다, 카이우가 질문을 가르쳐 줘서 냉장고에 붙였어. 누가 보냈나, 증거가 뭔가, 누가 이득을 보나. 올해 배운 것 중에 제일 똑똑한 거야.
 
-009. JUSSARA: Eu li, está bonito, de letra caprichada. Eu também comecei a fazer isso no grupo das irmãs. Antes eu repassava tudo, agora eu leio duas vezes e pergunto. Mas a Dona Lourdes, lá da nossa igreja, ficou com o pé atrás com a história do pastor Elias.
-     주사라: 읽었어요, 글씨도 정성스럽게 예쁘네요. 저도 자매들 단톡방에서 그렇게 하기 시작했어요. 전에는 전부 전달했는데 이젠 두 번 읽고 물어봐요. 근데 우리 교회 로우르지스 부인은 엘리아스 목사님 이야기 때문에 의심을 품게 됐어요.
+009. CIDA: Eu li, está bonito, de letra caprichada. Eu também comecei a fazer isso no grupo das irmãs. Antes eu repassava tudo, agora eu leio duas vezes e pergunto. Mas a Dona Lourdes, lá da nossa igreja, ficou com o pé atrás com a história do pastor Elias.
+     시다: 읽었어요, 글씨도 정성스럽게 예쁘네요. 저도 자매들 단톡방에서 그렇게 하기 시작했어요. 전에는 전부 전달했는데 이젠 두 번 읽고 물어봐요. 근데 우리 교회 로우르지스 부인은 엘리아스 목사님 이야기 때문에 의심을 품게 됐어요.
 
-010. KAIO: Que história do pastor Elias, Dona Jussara? Eu tenho curiosidade, porque conheci o nome dele numa reunião dessas de trabalho. Ele é pastor da igreja aqui perto?
-     카이우: 엘리아스 목사님 얘기가 뭔데요, 주사라 부인? 궁금해서요, 이름은 업무 모임에서 알게 됐거든요. 가까운 교회 목사님이세요?
+010. KAIO: Que história do pastor Elias, Dona Cida? Eu tenho curiosidade, porque conheci o nome dele numa reunião dessas de trabalho. Ele é pastor da igreja aqui perto?
+     카이우: 엘리아스 목사님 얘기가 뭔데요, 시다 부인? 궁금해서요, 이름은 업무 모임에서 알게 됐거든요. 가까운 교회 목사님이세요?
 
-011. JUSSARA: É do Méier, da igreja Caminho de Luz, onde a minha prima congrega. Dizem que um áudio de um pastor chegou nos grupos, falando mal do Heitor, e que era a voz dele. Mas a Dona Lourdes jura que o pastor nunca falaria assim, e a filha dela trabalha com esse povo de campanha.
-     주사라: 메이에르의 카미뉴 지 루스 교회예요, 제 사촌이 다니는 곳. 어떤 목사의 음성이 단톡방에 퍼졌는데 에이토르를 욕하고 그게 그의 목소리였대요. 하지만 로우르지스 부인은 목사님이 그렇게 말할 분이 아니라고 맹세하고, 그 딸이 그 선거 캠페인 쪽 사람들과 일해요.
+011. CIDA: É do Méier, da igreja Caminho de Luz, onde a minha prima congrega. Dizem que um áudio de um pastor chegou nos grupos, falando mal do Heitor, e que era a voz dele. Mas a Dona Lourdes jura que o pastor nunca falaria assim, e a filha dela trabalha com esse povo de campanha.
+     시다: 메이에르의 카미뉴 지 루스 교회예요, 제 사촌이 다니는 곳. 어떤 목사의 음성이 단톡방에 퍼졌는데 에이토르를 욕하고 그게 그의 목소리였대요. 하지만 로우르지스 부인은 목사님이 그렇게 말할 분이 아니라고 맹세하고, 그 딸이 그 선거 캠페인 쪽 사람들과 일해요.
 
-012. NEIDE: Eita, a filha trabalha com campanha? Então ela deve saber de tudo. Mas escuta, Jussara, vamos mudar de assunto, porque política na hora do almoço azeda a comida. Kaio, o Azulão joga amanhã às quatro, e eu estou com pressentimento.
-     네이지: 어머, 딸이 선거 캠페인에서 일한다고? 그럼 다 알겠네. 근데 주사라, 화제를 바꾸자, 점심때 정치는 음식을 쉬게 만들어. 카이우, 아줄랑이 내일 4시에 뛰는데 예감이 있단다.
+012. NEIDE: Eita, a filha trabalha com campanha? Então ela deve saber de tudo. Mas escuta, Cida, vamos mudar de assunto, porque política na hora do almoço azeda a comida. Kaio, o Azulão joga amanhã às quatro, e eu estou com pressentimento.
+     네이지: 어머, 딸이 선거 캠페인에서 일한다고? 그럼 다 알겠네. 근데 시다, 화제를 바꾸자, 점심때 정치는 음식을 쉬게 만들어. 카이우, 아줄랑이 내일 4시에 뛰는데 예감이 있단다.
 
 013. KAIO: Pressentimento bom ou ruim? Porque a senhora tem um histórico de pressentimento ruim que se confirma, mãe. Na final passada a senhora disse que o goleiro ia falhar, e ele falhou, e eu fiquei dois dias sem falar com a senhora.
      카이우: 좋은 예감이에요, 나쁜 예감이에요? 엄마는 나쁜 예감이 맞는 이력이 있잖아요. 지난 결승에서 골키퍼가 실수할 거라고 하셨는데 정말 실수해서 제가 이틀 동안 엄마랑 말을 안 했죠.
 
-014. NEIDE: Foi o goleiro que falhou, não fui eu! Eu só avisei com antecedência, que é um serviço de utilidade pública. A Jussara é testemunha de que eu avisei todo mundo na rua.
-     네이지: 실수한 건 골키퍼지 내가 아니야! 난 미리 알려 준 것뿐이고, 그건 공공 서비스야. 내가 길에서 모두에게 알렸다는 걸 주사라가 증인이란다.
+014. NEIDE: Foi o goleiro que falhou, não fui eu! Eu só avisei com antecedência, que é um serviço de utilidade pública. A Cida é testemunha de que eu avisei todo mundo na rua.
+     네이지: 실수한 건 골키퍼지 내가 아니야! 난 미리 알려 준 것뿐이고, 그건 공공 서비스야. 내가 길에서 모두에게 알렸다는 걸 시다가 증인이란다.
 
-015. JUSSARA: É verdade, a senhora gritou da janela. Eu tive que pedir desculpa pra vizinha do quinto andar. Mas olha, Kaio, eu torço por time nenhum, eu torço só pra Jesus, e ele nunca me decepcionou, nem em final.
-     주사라: 맞아요, 창문에서 소리를 지르셨어요. 5층 이웃에게 제가 사과해야 했죠. 근데 카이우, 난 어느 팀도 응원 안 하고 예수님만 응원하는데, 그분은 결승전에서도 날 실망시킨 적이 없어요.
+015. CIDA: É verdade, a senhora gritou da janela. Eu tive que pedir desculpa pra vizinha do quinto andar. Mas olha, Kaio, eu só torço pelo time do meu falecido marido por promessa; de coração eu torço pra Jesus, que nunca me decepcionou, nem em final.
+     시다: 맞아요, 창문에서 소리를 지르셨어요. 5층 이웃에게 제가 사과해야 했죠. 근데 카이우, 난 돌아가신 남편 팀을 약속 때문에만 응원하고 진심으로는 예수님을 응원하는데, 그분은 결승전에서도 날 실망시킨 적이 없어요.
 
-016. KAIO: Isso é uma vantagem competitiva, Dona Jussara. A senhora nunca engole sapo de torcedor. Eu, que sou do Azulão, engulo sapo desde o primeiro jogo que eu vi, e o prato está sempre cheio.
-     카이우: 그건 경쟁 우위예요, 주사라 부인. 부인은 응원하는 사람이 삼키는 억울함을 삼킨 적이 없잖아요. 아줄랑 팬인 저는 처음 본 경기부터 억울함을 삼켜 왔고 접시는 늘 가득해요.
+016. KAIO: Isso é uma vantagem competitiva, Dona Cida. A senhora nunca engole sapo de torcedor. Eu, que sou do Azulão, engulo sapo desde o primeiro jogo que eu vi, e o prato está sempre cheio.
+     카이우: 그건 경쟁 우위예요, 시다 부인. 부인은 응원하는 사람이 삼키는 억울함을 삼킨 적이 없잖아요. 아줄랑 팬인 저는 처음 본 경기부터 억울함을 삼켜 왔고 접시는 늘 가득해요.
 
 ### 장면 2 — 메이에르, 교회 카미뉴 지 루스, 성구실, 금요일 오후 (카이우와 엘리아스, 목사가 전달 고리가 되겠다고 한다)
 017. ELIAS: Entre, senhor Kaio, e perdoe a desordem. Aqui é a sala onde eu preparo os sermões, e onde eu guardo as cadeiras que sobram das festas. Sente-se, por favor. A minha esposa deixou uma garrafa de café e uns pães de queijo.
@@ -254,17 +254,17 @@
      엘리아스: 신도들에게 하는 말을 해 주겠소. 음이 안 맞는 기도도 도달한다오. 이제 갑시다, 어머니가 기다리고 있소.
 
 ### 장면 6 — 메이에르, 교회 마당의 자선 바자회, 토요일 오전 10시 30분 (브러시 패스)
-075. NEIDE: Meu filho, olha só quanta gente! E olha que eu vim sem avisar, porque a Jussara me convidou pra ajudar na barraca de doces. Quem diria, uma católica trabalhando na quermesse da igreja evangélica, e o dia ainda não terminou.
-     네이지: 아들, 사람 좀 봐라! 그리고 알리지도 않고 왔단다, 주사라가 단 음식 가판대 일을 도우라고 초대했으니까. 가톨릭 신자가 개신교 교회 바자회에서 일하다니, 하루는 아직 끝나지도 않았는데.
+075. NEIDE: Meu filho, olha só quanta gente! E olha que eu vim sem avisar, porque a Cida me convidou pra ajudar na barraca de doces. Quem diria, uma católica trabalhando na quermesse da igreja evangélica, e o dia ainda não terminou.
+     네이지: 아들, 사람 좀 봐라! 그리고 알리지도 않고 왔단다, 시다가 단 음식 가판대 일을 도우라고 초대했으니까. 가톨릭 신자가 개신교 교회 바자회에서 일하다니, 하루는 아직 끝나지도 않았는데.
 
-076. KAIO: Mãe? A senhora aqui? Isso é... eu não esperava. Eu vim comprar um bolo de fubá, só isso, porque a Dona Jussara comentou que o da esposa do pastor é famoso.
-     카이우: 엄마? 엄마가 여기요? 이건... 예상 못 했어요. 저는 옥수수 케이크를 사러 왔을 뿐이에요, 주사라 부인이 목사 사모님 케이크가 유명하다고 해서요.
+076. KAIO: Mãe? A senhora aqui? Isso é... eu não esperava. Eu vim comprar um bolo de fubá, só isso, porque a Dona Cida comentou que o da esposa do pastor é famoso.
+     카이우: 엄마? 엄마가 여기요? 이건... 예상 못 했어요. 저는 옥수수 케이크를 사러 왔을 뿐이에요, 시다 부인이 목사 사모님 케이크가 유명하다고 해서요.
 
 077. NEIDE: Que coincidência! Vai comprar bolo de fubá, e eu aqui fazendo a mesma coisa. Mas olha, eu vou te dizer uma coisa, o meu bolo de fubá é melhor. Só que hoje eu estou de cabeça aberta, em nome da união das religiões.
      네이지: 우연도 어쩜! 옥수수 케이크를 사러 오고 난 여기서 똑같은 걸 하고. 하지만 말해 두는데 내 옥수수 케이크가 더 맛있어. 오늘은 종교 화합을 위해 열린 마음으로 있는 거야.
 
-078. KAIO: Mãe, por favor, vai lá ajudar a Dona Jussara, que a fila de doces está enorme. Eu compro o bolo e depois a gente conversa. Não repara se eu for rápido, eu tenho que voltar pro meu compromisso de trabalho.
-     카이우: 엄마, 제발 주사라 부인을 도우러 가세요, 단 음식 줄이 엄청나요. 케이크 사고 나서 얘기해요. 제가 빨리 가도 이상하게 보지 마세요, 업무 약속에 돌아가야 하거든요.
+078. KAIO: Mãe, por favor, vai lá ajudar a Dona Cida, que a fila de doces está enorme. Eu compro o bolo e depois a gente conversa. Não repara se eu for rápido, eu tenho que voltar pro meu compromisso de trabalho.
+     카이우: 엄마, 제발 시다 부인을 도우러 가세요, 단 음식 줄이 엄청나요. 케이크 사고 나서 얘기해요. 제가 빨리 가도 이상하게 보지 마세요, 업무 약속에 돌아가야 하거든요.
 
 079. NEIDE: Tá bom, mas eu vou ficar de olho em você. Você está com uma cara de quem está escondendo alguma coisa, e mãe sabe, não adianta. Come alguma coisa antes de ir, sim?
      네이지: 알았다, 하지만 계속 지켜볼 거야. 뭔가 숨기는 얼굴이고 엄마는 알아, 소용없단다. 가기 전에 뭐라도 먹으렴, 알겠지?
@@ -290,20 +290,20 @@
 086. ELIAS: Amém, irmão. Passe bem, e volte sempre.
      엘리아스: 아멘, 형제님. 안녕히 가시고 또 오세요.
 
-087. JUSSARA: Kaio, meu querido, já vai? Sua mãe estava te procurando pra te apresentar a minha sobrinha, uma moça muito prendada que faz bordado em ponto cruz. Eu falei que você é casado, mas a sua mãe falou que casamento é uma coisa que dá pra repensar, e eu fiquei chocada.
-     주사라: 카이우, 얘야, 벌써 가요? 어머니가 내 조카를 소개하려고 찾았어요, 십자수를 놓는 아주 야무진 아가씨예요. 결혼했다고 말했는데 어머니는 결혼은 다시 생각해 볼 수 있다고 하셔서 충격받았어요.
+087. CIDA: Kaio, meu querido, já vai? Sua mãe estava te procurando pra te apresentar a minha sobrinha, uma moça muito prendada que faz bordado em ponto cruz. Eu falei que você é casado, mas a sua mãe falou que casamento é uma coisa que dá pra repensar, e eu fiquei chocada.
+     시다: 카이우, 얘야, 벌써 가요? 어머니가 내 조카를 소개하려고 찾았어요, 십자수를 놓는 아주 야무진 아가씨예요. 결혼했다고 말했는데 어머니는 결혼은 다시 생각해 볼 수 있다고 하셔서 충격받았어요.
 
-088. KAIO: A minha mãe fala essas coisas pra me provocar, Dona Jussara, a senhora sabe. Eu sou casado, feliz, e a minha esposa tem um ponto cruz melhor do que qualquer sobrinha. Mande um abraço à moça, e diga que eu agradeço a gentileza.
-     카이우: 엄마는 저를 놀리려고 그런 말씀을 하시는 거예요, 주사라 부인도 아시잖아요. 저는 결혼했고 행복하며 아내의 십자수가 어느 조카보다 낫습니다. 아가씨께 안부 전해 주시고 친절에 감사한다고 말씀해 주세요.
+088. KAIO: A minha mãe fala essas coisas pra me provocar, Dona Cida, a senhora sabe. Eu sou casado, feliz, e a minha esposa tem um ponto cruz melhor do que qualquer sobrinha. Mande um abraço à moça, e diga que eu agradeço a gentileza.
+     카이우: 엄마는 저를 놀리려고 그런 말씀을 하시는 거예요, 시다 부인도 아시잖아요. 저는 결혼했고 행복하며 아내의 십자수가 어느 조카보다 낫습니다. 아가씨께 안부 전해 주시고 친절에 감사한다고 말씀해 주세요.
 
-089. JUSSARA: Ah, a moça vai ficar triste, mas eu aviso. Vai com Deus, meu filho, e come esse bolo com carinho.
-     주사라: 아, 아가씨가 슬퍼하겠지만 전할게요. 하느님과 함께 가요, 얘야, 그 케이크는 정성껏 먹어요.
+089. CIDA: Ah, a moça vai ficar triste, mas eu aviso. Vai com Deus, meu filho, e come esse bolo com carinho.
+     시다: 아, 아가씨가 슬퍼하겠지만 전할게요. 하느님과 함께 가요, 얘야, 그 케이크는 정성껏 먹어요.
 
 090. NEIDE: Meu filho, volta aqui! Você nem se despediu direito! E esse bolo, pelo amor de Deus, não come tudo hoje, que dá dor de barriga. Come um pedaço e deixa o resto pra amanhã, tá?
      네이지: 아들, 이리 와! 제대로 인사도 안 하고! 그리고 그 케이크는 제발 오늘 다 먹지 마라, 배탈 난다. 한 조각만 먹고 나머지는 내일 먹으렴, 알았지?
 
-091. KAIO: Prometo, mãe. Um pedaço hoje, o resto amanhã. Beijo, e obrigado por vir ajudar a Dona Jussara, a senhora é uma santa ecumênica.
-     카이우: 약속해요, 엄마. 오늘 한 조각, 나머지는 내일. 뽀뽀하고, 주사라 부인을 도우러 와 주셔서 고마워요, 엄마는 초교파적 성인이세요.
+091. KAIO: Prometo, mãe. Um pedaço hoje, o resto amanhã. Beijo, e obrigado por vir ajudar a Dona Cida, a senhora é uma santa ecumênica.
+     카이우: 약속해요, 엄마. 오늘 한 조각, 나머지는 내일. 뽀뽀하고, 시다 부인을 도우러 와 주셔서 고마워요, 엄마는 초교파적 성인이세요.
 
 092. NEIDE: Que menino exagerado. Vai com Deus, e liga hoje à noite.
      네이지: 말을 참 과장하는 아이로구나. 하느님과 함께 가고 오늘 밤 전화해라.

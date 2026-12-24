@@ -36,8 +36,8 @@
 004. KAIO: Boa. Então me explica de novo quem eu sou, porque ontem à noite eu fiquei repetindo na frente do espelho e, em vez de um consultor, o que apareceu foi um carioca com sono.
      카이우: 좋아. 그럼 내가 누군지 다시 설명해 줘. 어젯밤에 거울 앞에서 계속 외웠더니 컨설턴트는 안 나오고 졸린 리우 사람만 나왔어.
 
-005. TADEU: Você é Caio Moreira, quarenta anos, nascido em Niterói, consultor de logística de exportação. Sócio de uma empresa pequena, a Moreira & Pontes Consultoria, que ajuda produtor de café especial a achar rota mais barata pra mandar carga pro exterior.
-     타데우: 넌 카이우 모레이라, 마흔 살, 니테로이 출생, 수출 물류 컨설턴트야. 작은 회사 모레이라 & 폰치스 컨설팅의 공동 대표고, 스페셜티 커피 생산자들이 해외로 화물을 보낼 더 싼 경로를 찾도록 돕지.
+005. TADEU: Você é Caio Moreira, trinta e quatro anos, nascido em Niterói, consultor de logística de exportação. Sócio de uma empresa pequena, a Moreira & Pontes Consultoria, que ajuda produtor de café especial a achar rota mais barata pra mandar carga pro exterior.
+     타데우: 넌 카이우 모레이라, 서른네 살, 니테로이 출생, 수출 물류 컨설턴트야. 작은 회사 모레이라 & 폰치스 컨설팅의 공동 대표고, 스페셜티 커피 생산자들이 해외로 화물을 보낼 더 싼 경로를 찾도록 돕지.
 
 006. KAIO: Niterói é perto o suficiente de onde eu nasci pra eu não me confundir quando alguém perguntar do trânsito da ponte. Isso foi ideia sua, né?
      카이우: 니테로이는 내가 태어난 곳과 충분히 가까워서, 누가 다리 교통 얘기를 물어도 헷갈릴 일이 없겠네. 네 아이디어지?
@@ -60,11 +60,11 @@
 012. KAIO: Churrasco de laje, imagino. Se tiver foto minha com a camisa do Azulão da Tijuca, eu aviso que o contrato de sigilo vai pro espaço.
      카이우: 옥상 바비큐겠지. 내가 아줄랑 다 치주카 셔츠 입은 사진이 있으면, 비밀 유지 계약은 날아간다고 미리 말해 둔다.
 
-013. TADEU: Não tem camisa de time, calma. A Helena disse que torcer pro mesmo time é o tipo de coisa que dá pra provar e dá pra confundir, então ela mandou tirar. Você agora é guanabarino de ocasião, tá bom?
-     타데우: 팀 셔츠는 없으니 진정해. 엘레나 님이 같은 팀을 응원하는 건 증명도 되고 헷갈리게도 하는 거라서 뺐대. 이제 넌 그때그때 과나바라 FC 팬이야, 알겠지?
+013. TADEU: Não tem camisa de time, calma. A Helena disse que torcer pro mesmo time é o tipo de coisa que dá pra provar e dá pra confundir, então ela mandou tirar. Você agora é torcedor de ocasião, daqueles que só aparecem em final de campeonato, tá bom?
+     타데우: 팀 셔츠는 없으니 진정해. 엘레나 님이 같은 팀을 응원하는 건 증명도 되고 헷갈리게도 하는 거라서 뺐대. 이제 넌 결승전 때만 나타나는 그때그때 응원 팬이야, 알겠지?
 
-014. KAIO: Flamenguista de ocasião é a coisa mais triste que alguém já me falou, mas tá bom. Eu aguento por uma boa causa. Me manda o dossiê completo por esse canal, que eu vou ler de cabo a rabo antes das nove.
-     카이우: 그때그때 과나바라 FC 팬이라니 지금까지 들은 말 중에 제일 슬프지만, 좋아. 좋은 일을 위해서니 참을게. 이 채널로 자료 전체를 보내 줘, 9시 전에 처음부터 끝까지 읽을 테니까.
+014. KAIO: Torcedor de ocasião é a coisa mais triste que alguém já me falou, mas tá bom. Eu aguento por uma boa causa. Me manda o dossiê completo por esse canal, que eu vou ler de cabo a rabo antes das nove.
+     카이우: 그때그때 응원하는 팬이라니 지금까지 들은 말 중에 제일 슬프지만, 좋아. 좋은 일을 위해서니 참을게. 이 채널로 자료 전체를 보내 줘, 9시 전에 처음부터 끝까지 읽을 테니까.
 
 ### 장면 2 — 보고타, 호텔 로비 구석, 오전 8시 반 (어머니 네이지 부인이 매일 거는 전화)
 015. NEIDE: Meu filho, você comeu? Eu acordei hoje com o coração apertado, sonhei que você estava passando fome num lugar frio, de montanha. Será que é verdade que esse lugar onde você tá é frio?
@@ -154,49 +154,49 @@
 
 ### 장면 4 — 보고타, 안전가옥 지하 회의실, 오전 11시 (엘레나가 커버를 두 번 더 검증한다)
 043. HELENA: Kaio, bom dia. Eu li o dossiê da sua cobertura duas vezes, e na segunda leitura achei três pontos que não me agradam. Antes de eu falar, me diz você: onde acha que a história tem furo?
-     엘레나: 카이우, 좋은 아침. 네 커버 문서를 두 번 읽었는데, 두 번째 읽을 때 마음에 안 드는 점 세 개를 찾았어. 내가 말하기 전에 네가 말해 봐, 이야기의 어디에 허점이 있다고 보지?
+     엘레나: 카이우, 좋은 아침이에요. 커버 문서를 두 번 읽었는데, 두 번째 읽을 때 마음에 안 드는 점 세 개를 찾았어요. 제가 말하기 전에 먼저 말해 봐요, 이야기의 어디에 허점이 있다고 보나요?
 
 044. KAIO: Pelo que eu vejo, o primeiro é o histórico de viagens. Um consultor de logística de café deveria ter carimbo de Colômbia, de Brasil e de pelo menos um porto europeu, e o meu passaporte de apoio só tem dois países.
      카이우: 제가 보기엔 첫째는 여행 이력입니다. 커피 물류 컨설턴트라면 콜롬비아, 브라질, 최소 유럽 항구 한 곳의 도장이 있어야 하는데, 지원용 여권에는 두 나라뿐이에요.
 
 045. HELENA: Isso. Eu já pedi pro Tadeu inserir um registro de entrada em Rotterdã de dois anos atrás. Nada de coisa nova demais, uai. Passaporte novo com muito carimbo é tão suspeito quanto passaporte vazio.
-     엘레나: 맞아. 이미 타데우한테 2년 전 로테르담 입국 기록을 넣으라고 했어. 너무 새로운 건 안 돼, 참나. 도장이 많은 새 여권은 텅 빈 여권만큼 수상하니까.
+     엘레나: 맞아요. 이미 타데우한테 2년 전 로테르담 입국 기록을 넣으라고 했어요. 너무 새로운 건 안 돼요, 참나. 도장이 많은 새 여권은 텅 빈 여권만큼 수상하니까요.
 
 046. KAIO: O segundo ponto é a empresa. Se alguém procurar a Moreira & Pontes num cadastro, vai achar um endereço, um telefone e um site. Mas faltam clientes. Uma consultoria pequena sempre tem, no mínimo, um cliente que reclama no buscador.
      카이우: 둘째는 회사입니다. 누가 모레이라 & 폰치스를 등록부에서 찾으면 주소, 전화, 웹사이트는 나오지만 고객이 없어요. 작은 컨설팅 회사라면 검색 사이트에 불평하는 고객이 최소 한 명은 있죠.
 
 047. HELENA: Bem observado. Eu tenho um produtor de café de Minas, o seu Geraldo, que aceitou aparecer como cliente de verdade. Ele nem sabe o motivo, só sabe que é um favor pra um conhecido meu. Lá em Minas, favor é moeda mais forte que o dólar.
-     엘레나: 잘 짚었어. 미나스의 커피 농부 제랄두 씨가 실제 고객으로 나와 주기로 했어. 이유는 모르고 내 지인을 위한 부탁이라고만 알아. 미나스에서는 부탁이 달러보다 센 화폐야.
+     엘레나: 잘 짚었어요. 미나스의 커피 농부 제랄두 씨가 실제 고객으로 나와 주기로 했어요. 이유는 모르고 제 지인을 위한 부탁이라고만 알아요. 미나스에서는 부탁이 달러보다 센 화폐예요.
 
 048. KAIO: Isso me tranquiliza. E o terceiro ponto, que eu não sei se a senhora viu, é a minha cara. Em Bogotá tem muito brasileiro, mas "Caio Moreira" não tem nenhuma foto na internet, e hoje todo mundo tem foto, nem que seja de um churrasco.
      카이우: 마음이 놓이네요. 셋째는, 보셨는지 모르겠지만 제 얼굴입니다. 보고타에는 브라질 사람이 많지만 "카이우 모레이라"는 인터넷에 사진이 한 장도 없어요. 요즘은 바비큐 사진이라도 다 있잖아요.
 
 049. HELENA: Esse eu vi, e é o que mais me preocupa. O Tadeu criou um perfil com foto antiga, mas eu quero que você mesmo treine uma frase de efeito pra quando perguntarem. Qual a resposta de quem não gosta de rede social?
-     엘레나: 그건 봤고 제일 걱정되는 부분이야. 타데우가 오래된 사진으로 계정을 만들었지만, 누가 물으면 쓸 한마디는 네가 직접 연습했으면 해. SNS를 싫어하는 사람의 대답은 뭐지?
+     엘레나: 그건 봤고 제일 걱정되는 부분이에요. 타데우가 오래된 사진으로 계정을 만들었지만, 누가 물으면 쓸 한마디는 직접 연습했으면 해요. SNS를 싫어하는 사람의 대답은 뭘까요?
 
 050. KAIO: "Prefiro tratar de negócio pessoalmente, porque a internet esquece do contexto". É uma frase boa, e eu acho que sou o tipo de cara que diria isso depois de levar um golpe de um cliente.
      카이우: "사업은 직접 만나서 하는 편이에요, 인터넷은 맥락을 잊어버리거든요." 좋은 문장이고, 고객한테 사기를 한 번 당한 뒤에 그런 말을 할 법한 사람이 저라고 생각해요.
 
 051. HELENA: Ótimo. Isso é um detalhe emocional, e detalhe emocional gruda na memória do interlocutor. Mas olha, Kaio, eu preciso te avisar: cobertura boa não é aquela que você decora, é aquela que você vive. Se você acordar às três da manhã e disser quem é, tem que sair o nome certo.
-     엘레나: 훌륭해. 그건 감정적인 세부 사항이고, 감정적인 세부는 상대의 기억에 달라붙어. 하지만 카이우, 경고해야겠어. 좋은 커버는 외우는 게 아니라 사는 거야. 새벽 3시에 깨서 네가 누구냐고 물으면 정확한 이름이 나와야 해.
+     엘레나: 훌륭해요. 그건 감정적인 세부 사항이고, 감정적인 세부는 상대의 기억에 달라붙어요. 하지만 카이우, 경고해야겠어요. 좋은 커버는 외우는 게 아니라 사는 거예요. 새벽 3시에 깨서 누구냐고 물으면 정확한 이름이 나와야 해요.
 
 052. KAIO: Eu já estou sonhando com a Niterói falsa, doutora. Ontem sonhei que a minha mãe me chamava de Caio e eu respondia.
      카이우: 벌써 가짜 니테로이 꿈을 꾸고 있어요, 팀장님. 어제는 어머니가 저를 카이우라고 부르시고 제가 대답하는 꿈을 꿨습니다.
 
 053. HELENA: Então está funcionando. Agora, a regra da cebola: cada camada de pergunta tem que ter uma resposta que bata com a anterior. Quem pergunta primeiro a profissão, depois a empresa, depois a cidade onde você mora, depois o nome do seu pai. Você aguenta até a quarta camada?
-     엘레나: 그럼 효과가 있는 거네. 이제 양파 규칙이야. 질문의 각 층마다 앞 층과 들어맞는 대답이 있어야 해. 먼저 직업, 그다음 회사, 사는 도시, 그다음 아버지 이름까지 묻는 사람이 있지. 네 번째 층까지 버티겠어?
+     엘레나: 그럼 효과가 있는 거네요. 이제 양파 규칙이에요. 질문의 각 층마다 앞 층과 들어맞는 대답이 있어야 해요. 먼저 직업, 그다음 회사, 사는 도시, 그다음 아버지 이름까지 묻는 사람이 있죠. 네 번째 층까지 버티겠어요?
 
 054. KAIO: Aguento. Pai, Orlando, falecido faz cinco anos, trabalhou no porto de Niterói. A parte do porto é inventada, mas a morte do meu pai é verdadeira, e eu uso a verdade como cola.
      카이우: 버팁니다. 아버지는 올란두, 5년 전에 돌아가셨고 니테로이 항구에서 일하셨습니다. 항구 부분은 지어낸 거지만 아버지의 죽음은 사실이고, 저는 사실을 풀로 씁니다.
 
 055. HELENA: Tem que tomar cuidado com isso. Usar a dor verdadeira como detalhe de cobertura funciona, mas cobra um preço depois. Se for necessário, mude o nome do pai, não o sentimento. Combinado?
-     엘레나: 그건 조심해야 해. 진짜 아픔을 커버의 세부로 쓰면 통하지만 나중에 대가를 치러. 필요하면 아버지 이름은 바꾸되 감정은 바꾸지 마. 알겠지?
+     엘레나: 그건 조심해야 해요. 진짜 아픔을 커버의 세부로 쓰면 통하지만 나중에 대가를 치러요. 필요하면 아버지 이름은 바꾸되 감정은 바꾸지 마요. 알겠죠?
 
 056. KAIO: Combinado, doutora. Eu troco o nome, mas guardo o sentimento num bolso separado.
      카이우: 알겠습니다, 팀장님. 이름은 바꾸고 감정은 따로 주머니에 보관하겠습니다.
 
 057. HELENA: Bom. Agora vai, que a Camila está esperando e eu tenho reunião às onze e meia. Não vai pisar na bola, que eu estou te vendo, mesmo daqui.
-     엘레나: 좋아. 이제 가, 카밀라가 기다리고 있고 나는 11시 반에 회의가 있어. 실수하지 마, 여기서도 널 보고 있으니까.
+     엘레나: 좋아요. 이제 가요, 카밀라가 기다리고 있고 저는 11시 반에 회의가 있어요. 실수하지 마요, 여기서도 지켜보고 있으니까요.
 
 ### 장면 5 — 보고타, 칸델라리아 식당, 낮 12시 (아히아코 점심, 카밀라가 일부러 주문과 대화로 커버를 시험한다)
 058. CAMILA: Aqui o prato que você tem que pedir é o ajiaco. É uma sopa de três tipos de batata, frango, milho e uma erva chamada guasca, e vem com alcaparra e creme de leite. Quem vai a Bogotá e não toma ajiaco é como quem vai ao Rio e não molha o pé no mar.

@@ -361,8 +361,8 @@
 109. ANÍBAL: Eu agradeço, meu amigo, pero tem uma coisa mais importante. O senhor reconheceu o nome "Tapiraí" só porque eu escrevi, ou já tinha ouvido antes?
      아니바우: 고맙소, 친구여, 하지만 더 중요한 게 있소. 내가 적어서 '타피라이'를 알아본 거요, 아니면 전에 그 이름을 들어 봤소?
 
-110. KAIO: Eu escutei esse nome uma vez em Brasília, num relatório antigo. Falava de uma comunidade do alto rio, com gente que guarda a memória do que acontece na região. Mas eu nunca tinha pensado que isso teria a ver com o caso.
-     카이우: 브라질리아의 오래된 보고서에서 한 번 들었어요. 그 지역에서 일어난 일을 기억으로 간직하는 사람들이 사는 상류의 공동체라고요. 하지만 이번 사건과 관련 있을 거라곤 생각 못 했습니다.
+110. KAIO: Eu estive lá na sexta passada, Don Aníbal. Conversei com a anciã e com o neto dela, mas ninguém me falou de dois homens numa canoa, e eu nunca imaginei que o nome fosse aparecer num código seu.
+     카이우: 지난 금요일에 거기 다녀왔어요, 아니바우 씨. 어른과 그 손자와 얘기했는데 카누에 탄 두 남자 얘기는 아무도 안 했고, 그 이름이 당신 암호에 나올 줄은 상상도 못 했습니다.
 
 111. ANÍBAL: Pois tem. Os dois homens que subiram na canoa passaram por lá na véspera. Os mais velhos de Tapiraí viram, anotaram e talvez guardaram até a hora. Lá, ninguém passa sem que um olho de avó tome nota.
      아니바우: 있소. 카누에 탄 두 사람이 전날 그곳을 지나갔소. 타피라이 어른들이 보았고, 적었고, 어쩌면 시각까지 보관했을지도 모르오. 거기선 할머니의 눈이 기록하지 않고 지나가는 사람은 없소.
@@ -370,8 +370,8 @@
 112. KAIO: Então o registro que a gente procura pode estar com eles, e não numa câmera nem num arquivo digital?
      카이우: 그럼 우리가 찾는 기록은 카메라나 디지털 파일이 아니라 그분들에게 있을 수 있다는 건가요?
 
-113. ANÍBAL: Pode ser. Eu não prometo nada, mas se o senhor for, vá com respeito e sem pressa. Aquela gente tem memória longa e paciência curta com quem chega mentindo.
-     아니바우: 그럴 수 있소. 약속은 못 하지만, 가려거든 존중하는 마음으로 서두르지 말고 가시오. 그분들은 기억이 길고, 거짓말하며 오는 사람에겐 참을성이 짧소.
+113. ANÍBAL: Pode ser. Eu não prometo nada, mas se o senhor voltar, vá com respeito e sem pressa. Aquela gente tem memória longa e paciência curta com quem chega mentindo.
+     아니바우: 그럴 수 있소. 약속은 못 하지만, 다시 가려거든 존중하는 마음으로 서두르지 말고 가시오. 그분들은 기억이 길고, 거짓말하며 오는 사람에겐 참을성이 짧소.
 
 114. KAIO: Eu entendo. Obrigado, Don Aníbal. Cuide-se, e se precisar de mim, o sinal continua o mesmo, com a fita no mesmo ferro da grade.
      카이우: 알겠습니다. 감사합니다, 아니바우 씨. 몸조심하시고, 필요하시면 신호는 같습니다. 같은 철봉에 리본이요.
@@ -407,17 +407,17 @@
 124. HELENA: Sotaque de quartel é uma pista, mas não é prova. Há gente que fala assim por ter passado a vida no Exército, e há quem imite porque quer que a gente pense que é militar. Continue.
      엘레나: 군대식 억양은 단서지만 증거는 아니에요. 평생 육군에 있어서 그렇게 말하는 사람도 있고, 우리가 군인이라고 생각하게 하려고 흉내 내는 사람도 있어요. 계속해요.
 
-125. KAIO: Três: a canoa com os dois estranhos passou na véspera por uma comunidade chamada Tapiraí, no alto rio. O Aníbal acha que os mais velhos de lá viram e anotaram tudo, e que esse registro pode ser o que a gente procura.
-     카이우: 셋, 낯선 두 사람이 탄 카누가 전날 상류의 타피라이라는 공동체를 지났습니다. 아니바우는 그곳 어른들이 모든 걸 보고 적었으며, 그 기록이 우리가 찾는 것일 수 있다고 봅니다.
+125. KAIO: Três: a canoa com os dois estranhos passou na véspera por Tapiraí, a comunidade do alto rio que eu visitei na sexta. O Aníbal acha que os mais velhos de lá viram e anotaram tudo, e que esse registro pode ser o que a gente procura.
+     카이우: 셋, 낯선 두 사람이 탄 카누가 전날 제가 금요일에 방문한 상류 공동체 타피라이를 지났습니다. 아니바우는 그곳 어른들이 모든 걸 보고 적었으며, 그 기록이 우리가 찾는 것일 수 있다고 봅니다.
 
-126. HELENA: Tapiraí. Eu conheço o nome de um relatório de campo de dez anos atrás, e lembro que o texto dizia que era uma comunidade fechada, desconfiada de gente do governo. Com razão, aliás, pela história que eles têm.
-     엘레나: 타피라이. 10년 전 현장 보고서에서 그 이름을 알아요. 정부 사람을 경계하는 폐쇄적 공동체라고 적혀 있었어요. 그들이 겪은 역사를 생각하면 이유 있는 경계죠.
+126. HELENA: Tapiraí outra vez. A anciã conversou com você, mas guardou o que mais importava, e ela tem razão de desconfiar de gente do governo, pela história que eles têm. Se a canoa passou por lá, ela viu mais do que contou.
+     엘레나: 또 타피라이군요. 어른이 당신과 얘기는 했지만 가장 중요한 건 간직했고, 그들이 겪은 역사를 생각하면 정부 사람을 의심하는 게 당연해요. 카누가 거기를 지났다면 말한 것보다 더 많이 봤을 거예요.
 
 127. KAIO: E o quarto ponto: o Tadeu confirmou que alguém consultou o meu nome falso no posto de fronteira três vezes. Se me consultaram, também podem estar de olho em quem eu procuro depois.
      카이우: 그리고 네 번째로, 타데우가 검문소에서 누가 제 위장 이름을 세 번 조회했다고 확인했습니다. 저를 조회했다면 제가 다음에 찾는 사람도 지켜볼 수 있습니다.
 
-128. HELENA: Por isso eu quero que você pense em Tapiraí como uma entrada por respeito, e não por pressa. Eu vou ligar para o Tadeu para ver se existe um intérprete ou intermediário disponível. Gente de fora não entra lá sem convite.
-     엘레나: 그래서 타피라이는 서두르지 말고 존중으로 들어가야 해요. 타데우에게 연락해서 통역이나 중개자가 있는지 알아볼게요. 외부인은 초대 없이 거기 못 들어가요.
+128. HELENA: Por isso eu quero que você volte por respeito, e não por pressa. Eu vou ligar para o Tadeu para ver se o Bira aceita abrir a porta de novo, porque gente de fora não volta lá sem o convite de alguém de dentro.
+     엘레나: 그래서 서두르지 말고 존중으로 다시 가야 해요. 타데우에게 연락해서 비라가 다시 문을 열어 줄지 알아볼게요. 외부인은 안쪽 사람의 초대 없이는 거기 다시 못 가요.
 
 129. KAIO: Entendi. E a entrevista do general Aragão, ela já foi ao ar?
      카이우: 알겠습니다. 그리고 아라가웅 장군 인터뷰는 이미 방송됐습니까?
@@ -425,12 +425,12 @@
 130. HELENA: Foi ontem à noite, e foi pior do que eu imaginava. Ele não citou o país vizinho, mas disse que "toda tolerância tem um limite" e que o governo deve "estar pronto para atravessar a linha vermelha, se necessário". Eu ouvi duas vezes para ter certeza.
      엘레나: 어젯밤 방영됐고 상상보다 나빴어요. 이웃 나라를 지목하진 않았지만 '모든 관용엔 한계가 있다'고, 정부가 '필요하다면 레드라인을 넘을 준비가 돼 있어야 한다'고 말했어요. 확실히 하려고 두 번 들었어요.
 
-131. KAIO: Linha vermelha. Então eles já escolheram o nome do jogo. A gente tem que chegar a Tapiraí antes que o general escolha a hora.
-     카이우: 레드라인이라. 그러니 그들은 이미 게임의 이름을 골랐군요. 장군이 시간을 고르기 전에 우리가 타피라이에 도착해야 합니다.
+131. KAIO: Linha vermelha. Então eles já escolheram o nome do jogo. A gente tem que voltar a Tapiraí antes que o general escolha a hora.
+     카이우: 레드라인이라. 그러니 그들은 이미 게임의 이름을 골랐군요. 장군이 시간을 고르기 전에 우리가 타피라이로 돌아가야 합니다.
 
-132. HELENA: Exatamente. Durma um pouco, que amanhã o Tadeu vai ter um nome para você. E, Kaio, trate de não pagar o pato por causa de ninguém, nem por causa de mim.
-     엘레나: 맞아요. 좀 자요, 내일 타데우가 이름 하나를 줄 거예요. 그리고 카이우, 누구 때문에도, 저 때문에도 대신 벌받는 일은 없도록 해요.
+132. HELENA: Exatamente. Durma um pouco, que amanhã o Tadeu vai ter um recado do Bira para você. E, Kaio, trate de não pagar o pato por causa de ninguém, nem por causa de mim.
+     엘레나: 맞아요. 좀 자요, 내일 타데우가 비라의 전갈을 전해 줄 거예요. 그리고 카이우, 누구 때문에도, 저 때문에도 대신 벌받는 일은 없도록 해요.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: (1) 영상 업로더 '마를롱'(가명 가능성)과 정장 두 남자(스페인어 사무풍·군대식 억양 포르투갈어). (2) 카누가 전날 타피라이를 지나갔음 — 공동체의 구술·필사 기록이 열쇠일 수 있음. (3) 아라가웅 인터뷰의 '레드라인을 넘을 준비' 발언. (4) 검문소 조회 3회로 감시망 존재.
-- 다음 화로 이어지는 끈: 카이우가 타피라이로 가려 하며, 타데우가 외부인 입장을 도울 통역·중개자(비라)를 찾는다. 2막 진입: 위장 신분(수심 조사 컨설턴트)과 존중의 접근이 6화의 과제.
+- 다음 화로 이어지는 끈: 카이우가 타피라이로 돌아가려 하며, 타데우가 비라에게 재방문 허락을 구한다. 2막 진입: 위장 신분(수심 조사 컨설턴트)과 존중의 접근이 6화의 과제.

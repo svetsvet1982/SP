@@ -153,11 +153,11 @@
 042. KAIO: Rotina é a melhor amiga de quem observa. Mas também é uma armadilha: se eu aparecer sentado na mesa ao lado, num dia em que ele nunca viu ninguém, ele vai notar. Quero chegar de um jeito que pareça acaso.
      카이우: 루틴은 관찰하는 사람의 가장 좋은 친구예요. 하지만 함정이기도 해요. 그가 아무도 본 적 없는 날 옆자리에 제가 앉아 있으면 알아챌 거예요. 우연처럼 보이는 방식으로 다가가고 싶어요.
 
-043. TADEU: Então usa a colega do curso. Eu mando um e-mail para o Tião amanhã de manhã, com uma apresentação curta, dizendo que um consultor quer agendar vinte minutos. É mais honesto e menos assustador.
-     타데우: 그럼 교육 과정 동료를 활용하세요. 제가 내일 아침 티앙에게 컨설턴트가 이십 분 약속을 잡고 싶어 한다는 짧은 소개 메일을 보낼게요. 더 정직하고 덜 무서워요.
+043. TADEU: Então usa a rotina dele a seu favor. Amanhã, às doze e cinquenta, você entra na fila do restaurante logo atrás dele, como qualquer funcionário atrasado. Nada de e-mail nem de mensagem, que deixam rastro. A fila é o lugar mais natural do mundo.
+     타데우: 그럼 그의 일과를 이용해요. 내일 12시 50분에 식당 줄에서 그 바로 뒤에 지각한 직원처럼 서세요. 메일도 메시지도 안 돼요, 흔적이 남으니까요. 줄은 세상에서 가장 자연스러운 장소예요.
 
-044. KAIO: Concordo, assim ele escolhe o dia e o lugar. Gente com medo precisa sentir que mandou em alguma coisa. Quando a pessoa manda, ela confia mais.
-     카이우: 동의해요, 그러면 그가 날짜와 장소를 고르죠. 두려운 사람은 뭔가를 자기가 주도했다고 느껴야 해요. 스스로 정하면 더 신뢰하거든요.
+044. KAIO: Concordo, sem e-mail e sem mensagem, nada que fique registrado. Gente com medo precisa de uma coisa simples e sem rastro. Se ele me vir só como mais um na fila, ele não precisa fingir nada.
+     카이우: 동의해요, 메일도 메시지도 없이 기록으로 남는 건 하나도 없게요. 두려운 사람에게는 단순하고 흔적 없는 방식이 필요해요. 그가 저를 줄 속 한 명으로만 본다면 아무것도 연기할 필요가 없죠.
 
 045. TADEU: Você é bom nisso, viu? Fala devagar, escuta, e o povo conta a vida inteira. Eu sou ao contrário, só falo e ninguém me escuta. A conta é minha, por conta do frango engraçado.
      타데우: 당신은 그걸 잘해요, 알죠? 천천히 말하고 듣고 있으면 사람들이 평생을 이야기해요. 저는 반대로 말만 하고 아무도 안 들어요. 계산은 제가 할게요, 웃긴 닭 농담 값으로요.

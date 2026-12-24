@@ -1,7 +1,7 @@
 # 6부 3화 — Letra miúda (깨알 같은 글씨)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아 ABIN 작은 방, 공항, 리우 센트루의 카페와 식당, 치주카의 바, 네이지 부인의 아파트 · 시점/날짜: 3월 첫째 주 토요일~일요일, 2화 직후 · 현재
+> - 무대: 브라질리아 ABIN 작은 방, 공항, 리우 센트루의 카페와 식당, 치주카의 바, 네이지 부인의 아파트 · 시점/날짜: 5월 첫째 주 토요일~일요일, 2화 직후 · 현재
 > - 등장인물: KAIO, HELENA, TADEU, JÚLIA, BRUNO, MARCOS VELOSO(내부고발 엔지니어, 41세), DONA NEIDE, SEU ZECA(바 주인, 60세), REINALDO PACHECO(알보라다 임원, 얼굴만 등장), 통역사와 외국인 수행원(침묵 역)
 > - 난이도: B1~B2 · 첩보 기술: 관찰·기억 보고(relatório de observação) — 사람·장소·시간·행동을 순서대로 외워 문서 없이 정확히 재구성하는 훈련 · 일상 대화 장면: 장면 3(축구 중계 논쟁, 바), 장면 8(어머니 집 저녁, 정치 농담·종교 일화)
 > - 말투·방언 포인트: 카이우와 제카는 리우식(s를 쉬 소리로, caraca, mermão, pô), 브루누는 고이아스식, 마르쿠스는 조심스러운 내륙 억양의 기술자 어투, 엘레나는 미나스식, 타데우는 페르남부쿠식
@@ -296,8 +296,8 @@
      카이우: 서명하셨고 이제 바로잡고 싶다는 말씀이네요. 용기가 필요한 일입니다, 마르쿠스. 판단하지 않을 거고 제 역할은 듣는 것과 건네주신 걸 보호하는 거예요.
 
 
-068. MARCOS: Eu perdi o emprego, o meu casamento está por um fio e a minha filha, que tem doze anos, perguntou ontem por que a gente mora longe da mãe dela. Eu não tenho mais nada a perder, só o que eu ainda posso consertar.
-     마르쿠스: 직장을 잃었고 결혼은 실낱같고 열두 살 딸이 어제 왜 엄마와 멀리 사냐고 물었어요. 더 잃을 건 없고 바로잡을 수 있는 것만 남았습니다.
+068. MARCOS: Eu perdi o emprego, o meu casamento está por um fio, a minha mulher já falou em mudar de cidade, e a minha filha, que tem doze anos, perguntou ontem por que a gente anda tão calado dentro de casa. Eu não tenho mais nada a perder, só o que eu ainda posso consertar.
+     마르쿠스: 직장을 잃었고 결혼은 실낱같고 아내는 이미 다른 도시로 옮기자는 말까지 꺼냈고 열두 살 딸이 어제 왜 우리가 집에서 이렇게 말이 없냐고 물었어요. 더 잃을 건 없고 바로잡을 수 있는 것만 남았습니다.
 
 
 069. KAIO: Sinto muito. Eu vou ser sincero: eu não posso prometer que tudo vai ficar bem, mas posso prometer que ninguém vai ficar sabendo do senhor pela minha boca. O que o senhor tem, e como a gente pega?
@@ -365,8 +365,8 @@
      카이우: 아주 좋아요. 다섯, 통역사까지 여섯으로 셀게요. 별실 문이 닫혔지만 틈이 있고 카운터 뒤 거울로 테이블이 옆에서 보여요. 고개 돌리지 말고 거울로만 봐요.
 
 
-085. BRUNO: Estou vendo. Eles trouxeram uma pasta e abriram em cima da mesa. O dono da Pilar passa uma folha pro Pacheco, que lê, devagar, com o dedo na linha, igual ao engenheiro, e depois balança a cabeça.
-     브루누: 보입니다. 서류철을 가져와 테이블 위에 펼쳤어요. 필라르 사장이 파셰쿠에게 한 장을 건네고 그가 엔지니어처럼 손가락을 줄에 대고 천천히 읽다가 고개를 끄덕여요.
+085. BRUNO: Estou vendo. Eles trouxeram uma pasta e abriram em cima da mesa. O dono da Pilar passa uma folha pro Pacheco, que lê, devagar, com o dedo na linha, igual a quem lê letra miúda, e depois balança a cabeça.
+     브루누: 보입니다. 서류철을 가져와 테이블 위에 펼쳤어요. 필라르 사장이 파셰쿠에게 한 장을 건네고 그가 깨알 같은 글씨를 읽는 사람처럼 손가락을 줄에 대고 천천히 읽다가 고개를 끄덕여요.
 
 
 086. KAIO: Anota de cabeça: doze e vinte e cinco, primeira folha passa pro Pacheco. Doze e vinte e oito, o homem de linho assina uma segunda folha, com uma caneta preta grossa, e a intérprete traduz alguma coisa, e ele ri.

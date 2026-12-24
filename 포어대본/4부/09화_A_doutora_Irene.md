@@ -312,7 +312,7 @@
      이레니: 여보세요? 네, 저예요. 아니요, 지금은 안 돼요, 환자가 있어요. 작게 말해요, 문이 보기보다 얇아요.
 
 092. IRENE: Sim, os quarenta kits chegaram bem, eu conferi tudo, e a qualidade está boa. Quanto ao Gustavo, ele me contou que um brasileiro puxou conversa na loja, em Palermo.
-     이레니: 네, 키트 마흔 개 잘 도착했고 전부 확인했어요, 품질도 좋아요. 그링고 얘기는요, 팔레르모 가게에서 어떤 브라질 사람이 말을 걸었다고 하더군요.
+     이레니: 네, 키트 마흔 개 잘 도착했고 전부 확인했어요, 품질도 좋아요. 구스타보 얘기는요, 팔레르모 가게에서 어떤 브라질 사람이 말을 걸었다고 하더군요.
 
 093. IRENE: Eu não disse que era problema, eu só disse que eu quero saber. Se o homem voltar a aparecer, eu quero ser a primeira a ser avisada. Entendeu bem?
      이레니: 문제라고 한 게 아니에요, 알고 싶다고 했을 뿐이에요. 그 남자가 다시 나타나면 제가 제일 먼저 알려 달라는 거예요. 알아들었어요?

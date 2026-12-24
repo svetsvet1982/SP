@@ -1,8 +1,8 @@
 # 8부 7화 — A rota que ninguém vê (아무도 보지 못하는 길)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 루안다(앙골라) — 호텔, 시내 거리, 해안 식당, 호텔 방  · 시점/날짜: 8부 넷째 주 화요일 오전부터 밤까지(마푸투 일정 뒤 루안다로 돌아온 카이우가 4화에서 신호가 노출된 뒤 성물실 채널로 음발라와 약속을 잡은 직후, 4화에서 노출된 쿠투 대신 리스본에서 쓴 "Renato Camargo"를 재사용)
-> - 등장인물: KAIO(커버 이름 "Renato Camargo", 통상 컨설턴트), HELENA, TADEU, NEIDE, JOAQUIM MBALA, SEU BENTO(택시 기사, 단역)
+> - 무대: 루안다(앙골라) — 호텔, 시내 거리, 해안 식당, 호텔 방  · 시점/날짜: 8부 넷째 주 화요일 오전부터 밤까지(마푸투 일정 뒤 루안다로 돌아온 카이우가 4화에서 신호가 노출된 뒤 성물실 채널로 음발라와 약속을 잡은 직후, 4화에서 노출된 쿠투 대신 5·6화에서 노출된 카마르구와도 다른 새 커버 "Otávio Lacerda"를 사용)
+> - 등장인물: KAIO(커버 이름 "Otávio Lacerda", 통상 컨설턴트), HELENA, TADEU, NEIDE, JOAQUIM MBALA, SEU BENTO(택시 기사, 단역)
 > - 난이도: B1 · 첩보 기술: 정보원 관리(gestão de fonte) — 정보원의 동기를 파악하고 연락 리듬과 채널을 정하며, 지킬 수 있는 약속만 하고, 검증과 기록을 남겨 사람으로서 보호하는 기법 · 일상 대화 장면: 장면 4(어머니 전화: 구어체 리듬·축구·종교 일화)
 > - 말투·방언 포인트: 앙골라 인물(음발라, 벤투)은 기본 PT-BR 대사에 "pá", "bué", "kota" 정도의 약한 지역색만 섞는다. 엘레나는 "uai/trem", 타데우는 "oxente/visse", 카이우는 "caraca/pô/bora".
 
@@ -45,8 +45,8 @@
 006. HELENA: É por isso que eu quero falar de como você vai tratar esse homem. Ele não é um documento, é uma pessoa com medo. Cuidar de uma fonte é combinar ritmo, segurança e promessas pequenas que você consegue cumprir.
      엘레나: 그래서 이 사람을 어떻게 대할지 이야기하고 싶어. 그는 서류가 아니라 겁먹은 사람이야. 정보원을 관리한다는 건 속도, 안전, 지킬 수 있는 작은 약속을 맞추는 일이야.
 
-007. KAIO: Entendido. O nome de cobertura agora é Renato Camargo, mas com ele eu sou eu, só que sem sigla. E, pelo que ele mostrou até aqui, a fonte quer segurança antes de dinheiro.
-     카이우: 알겠어요. 이제 위장 이름은 헤나투 카마르구지만 그와는 저 자신으로 대하되 소속 약칭만 빼겠어요. 지금까지 보인 걸로는 정보원이 돈보다 안전을 원하고요.
+007. KAIO: Entendido. O nome de cobertura agora é Otávio Lacerda, mas com ele eu sou eu, só que sem sigla. E, pelo que ele mostrou até aqui, a fonte quer segurança antes de dinheiro.
+     카이우: 알겠어요. 이제 위장 이름은 오타비우 라세르다지만 그와는 저 자신으로 대하되 소속 약칭만 빼겠어요. 지금까지 보인 걸로는 정보원이 돈보다 안전을 원하고요.
 
 008. HELENA: Isso. E nunca prometa o que não depende de você, como proteção formal ou visto. Promessa que não se cumpre é dívida com juros, e fonte que se sente enganada fala com a pessoa errada.
      엘레나: 맞아. 네 소관이 아닌 건 절대 약속하지 마, 공식 보호나 비자 같은 거. 못 지킨 약속은 이자 붙은 빚이고, 속았다고 느낀 정보원은 엉뚱한 사람에게 말해.
@@ -288,8 +288,8 @@
      카이우: 걱정 마. 나는 첫걸음은 뒤를 보며, 둘째 걸음은 앞을 보며 걷는 사람이야. 오십 분 후에 도착해.
 
 ### 장면 7 — 해안 식당 안쪽 테이블, 오후 다섯 시 (음발라가 검은 책의 구조를 설명하고 속내를 털어놓는다)
-086. MBALA: O senhor chegou tarde, senhor Camargo. Eu estava quase indo embora, e o senhor sabe que a minha paciência, nesta semana, está do tamanho de um grão de areia.
-     음발라: 늦으셨군요, 카마르구 씨. 저는 거의 갈 뻔했습니다. 이번 주 제 인내심은 모래알만 합니다.
+086. MBALA: O senhor chegou tarde, senhor Lacerda. Eu estava quase indo embora, e o senhor sabe que a minha paciência, nesta semana, está do tamanho de um grão de areia.
+     음발라: 늦으셨군요, 라세르다 씨. 저는 거의 갈 뻔했습니다. 이번 주 제 인내심은 모래알만 합니다.
 
 087. KAIO: Peço desculpas. Tive um problema de trânsito, e peço que o senhor me perdoe se parecer rude, mas eu preciso ser direto: o senhor sabe que alguém está me seguindo desde cedo?
      카이우: 사과드립니다. 교통 문제가 있었고, 무례하게 들려도 용서하세요. 하지만 솔직히 말해야겠습니다. 아침부터 누가 저를 미행한다는 걸 아십니까?
@@ -300,14 +300,14 @@
 089. KAIO: Eu acredito. Mas agora que estamos os dois na mesma mesa, vamos pôr as cartas na mesa: o que há exatamente na parte do livro negro que está com o senhor, e por que aceitou me ver de novo sob outro nome?
      카이우: 믿습니다. 하지만 이제 같은 식탁에 있으니 카드를 다 내놓읍시다. 선생님이 가지고 계신 검은 책 부분에 정확히 무엇이 있고, 왜 다른 이름으로 온 저를 다시 만나기로 하셨습니까?
 
-090. MBALA: Eu abro o jogo, então. O livro negro é um caderno de capa preta, de duzentas páginas, onde eu anotei durante onze anos todo pagamento que passou pelas contas que eu administro.
-     음발라: 그럼 솔직히 말씀드리죠. 검은 책은 검은 표지의 이백 쪽짜리 공책이고, 십일 년 동안 제가 관리한 계좌를 지나간 모든 지급을 적어 놓았습니다.
+090. MBALA: Eu abro o jogo, então. O livro negro não é um caderno só: são quarenta e um cadernos de capa preta, de duzentas páginas cada um, onde eu anotei durante onze anos todo pagamento que passou pelas contas que eu administro.
+     음발라: 그럼 솔직히 말씀드리죠. 검은 책은 공책 한 권이 아니라 검은 표지의 이백 쪽짜리 공책 마흔한 권이고, 십일 년 동안 제가 관리한 계좌를 지나간 모든 지급을 적어 놓았습니다.
 
-091. KAIO: Nove anos de pagamentos. E o senhor anotou de onde veio o dinheiro, para onde foi, e quem mandou?
+091. KAIO: Onze anos de pagamentos. E o senhor anotou de onde veio o dinheiro, para onde foi, e quem mandou?
      카이우: 십일 년 치 지급이군요. 돈이 어디서 와서 어디로 갔고 누가 지시했는지까지 적으셨습니까?
 
-092. MBALA: Anotei tudo, senhor Camargo. A origem aparece em código, o destino aparece em código, mas a ordem de pagamento sempre tem as iniciais de quem mandou. Eu fui esperto: nunca escrevi nomes, só letras.
-     음발라: 전부 적었습니다, 카마르구 씨. 출처도 암호, 목적지도 암호지만 지급 지시에는 늘 지시한 사람의 이니셜이 있어요. 저는 영리했죠. 이름은 쓰지 않고 글자만 썼습니다.
+092. MBALA: Anotei tudo, senhor Lacerda. A origem aparece em código, o destino aparece em código, mas a ordem de pagamento sempre tem as iniciais de quem mandou. Eu fui esperto: nunca escrevi nomes, só letras.
+     음발라: 전부 적었습니다, 라세르다 씨. 출처도 암호, 목적지도 암호지만 지급 지시에는 늘 지시한 사람의 이니셜이 있어요. 저는 영리했죠. 이름은 쓰지 않고 글자만 썼습니다.
 
 093. KAIO: E essas iniciais apontam para o coronel Zacarias, não é? Eu li o nome dele em um relatório, e agora preciso ouvir de quem viu os números com os próprios olhos.
      카이우: 그 이니셜이 자카리아스 대령을 가리키는 거죠? 보고서에서 그 이름을 읽었고, 이제 숫자를 직접 본 분에게 들어야 합니다.
@@ -349,8 +349,8 @@
 105. HELENA: E o que tinha na gaveta e na maleta? Me diz com sinceridade, porque o que eu vou decidir daqui a pouco depende exatamente disso.
      엘레나: 서랍과 가방에는 뭐가 있었어? 솔직히 말해, 곧 내릴 결정이 정확히 그것에 달려 있으니까.
 
-106. KAIO: O passaporte do Renato Camargo, um caderno com anotações de comércio e uma pasta de contratos falsos. Nada com o meu nome verdadeiro, e o telefone de trabalho estava comigo o dia todo.
-     카이우: 헤나투 카마르구의 여권, 통상 메모가 있는 공책, 가짜 계약서 폴더요. 제 진짜 이름이 들어간 것은 없고 업무용 전화는 하루 종일 몸에 지니고 있었습니다.
+106. KAIO: O passaporte do Otávio Lacerda, um caderno com anotações de comércio e uma pasta de contratos falsos. Nada com o meu nome verdadeiro, e o telefone de trabalho estava comigo o dia todo.
+     카이우: 오타비우 라세르다의 여권, 통상 메모가 있는 공책, 가짜 계약서 폴더요. 제 진짜 이름이 들어간 것은 없고 업무용 전화는 하루 종일 몸에 지니고 있었습니다.
 
 107. TADEU: Eu falei com o gerente do hotel pela conta de turismo, e ele disse que a camareira do andar saiu mais cedo e que um homem de terno pediu a chave "porque era do escritório de segurança do governo".
      타데우: 관광 계정으로 호텔 지배인과 얘기했는데, 그 층 객실 담당자가 일찍 퇴근했고 정장 입은 남자가 "정부 보안 사무소 소속"이라며 열쇠를 달라고 했대.

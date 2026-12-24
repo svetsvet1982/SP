@@ -41,8 +41,8 @@
 005. KAIO: É um método ótimo, porque música gruda na cabeça e ninguém desconfia de cantiga. Seu Odilon, o senhor viaja entre a vila e Tabatinga há quantos anos, e já viu a lancha de camisa azul antes?
      카이우: 아주 좋은 방법이에요, 노래는 머리에 붙고 동요는 아무도 의심 안 하니까요. 오딜롱 씨, 마을과 타바팅가 사이를 몇 해째 다니시고 파란 셔츠 쾌속정을 전에 본 적 있으세요?
 
-006. ODILON: Faz uns trinta anos que eu viajo, e essa lancha eu só vi há três semanas. É nova, motor de duzentos cavalos, e o piloto não conhece o rio, bate o casco em toda pedra e nem pede desculpa.
-     오딜롱: 삼십 년쯤 다녔는데 그 쾌속정은 삼 주 전에야 봤소. 새것이고 이백 마력 엔진인데 조종사가 강을 몰라서 바위마다 선체를 부딪치고 사과도 안 하오.
+006. ODILON: Faz uns trinta anos que eu viajo, e essa lancha eu só vi há umas duas semanas e meia. É nova, motor de duzentos cavalos, e o piloto não conhece o rio, bate o casco em toda pedra e nem pede desculpa.
+     오딜롱: 삼십 년쯤 다녔는데 그 쾌속정은 이 주 반 전에야 봤소. 새것이고 이백 마력 엔진인데 조종사가 강을 몰라서 바위마다 선체를 부딪치고 사과도 안 하오.
 
 007. KAIO: Então o dono dessa lancha não é gente do rio. E o senhor sabe de que empresa ela é? Porque o Tadeu, meu colega, descobriu que ela pertence a uma agência de turismo de Tabatinga.
      카이우: 그럼 그 쾌속정 주인은 강 사람이 아니군요. 어느 회사 것인지 아세요? 제 동료 타데우가 타바팅가의 관광 대행사 소유라는 걸 알아냈거든요.
@@ -135,11 +135,11 @@
 035. KAIO: Dá pra imaginar. Então a senhora é quem faz as reservas, os recibos e controla as lanchas. Qual é a tabela de preços da lancha grande, a nova, de duzentos cavalos que vi no cais?
      카이우: 짐작이 가요. 그럼 예약과 영수증을 만들고 쾌속정을 관리하시는 분이 부인이군요. 선착장에서 본 이백 마력 새 대형 쾌속정의 가격표는 어떻게 돼요?
 
-036. MARILDA: A "Piraíba Segunda"? Linda, né? Mas está reservada. Tem três semanas que alguém aluga essa lancha por dia, sempre às cinco da manhã e sempre devolve às cinco da tarde, com o tanque quase vazio.
-     마릴다: "피라이바 세군다"요? 예쁘죠? 하지만 예약돼 있어요. 삼 주째 누군가 매일 새벽 다섯 시에 빌려 가서 오후 다섯 시에 연료통을 거의 비워 돌려줘요.
+036. MARILDA: A "Piraíba Segunda"? Linda, né? Mas está reservada. Tem dezessete dias que alguém aluga essa lancha por dia, sempre às cinco da manhã e sempre devolve às cinco da tarde, com o tanque quase vazio.
+     마릴다: "피라이바 세군다"요? 예쁘죠? 하지만 예약돼 있어요. 17일째 누군가 매일 새벽 다섯 시에 빌려 가서 오후 다섯 시에 연료통을 거의 비워 돌려줘요.
 
-037. KAIO: Três semanas seguidas? Que cliente fiel. Deve ser uma empresa grande, ou então um pesquisador igual a mim, que também mede alguma coisa do rio. Será que eu posso dividir a lancha com ele?
-     카이우: 삼 주 연속이라니 충실한 고객이네요. 큰 회사거나 저처럼 강에서 뭔가 재는 연구자일 거예요. 제가 그분과 쾌속정을 나눠 써도 될까요?
+037. KAIO: Dezessete dias seguidos? Que cliente fiel. Deve ser uma empresa grande, ou então um pesquisador igual a mim, que também mede alguma coisa do rio. Será que eu posso dividir a lancha com ele?
+     카이우: 17일 연속이라니 충실한 고객이네요. 큰 회사거나 저처럼 강에서 뭔가 재는 연구자일 거예요. 제가 그분과 쾌속정을 나눠 써도 될까요?
 
 038. MARILDA: Ai, não, meu filho, esse cliente não gosta de dividir nada, e eu prefiro não incomodar. É um moço educado, de bota preta, que não diz o nome e paga sempre adiantado. Eu nem sei como ele se chama.
      마릴다: 아이고, 안 돼요, 젊은이, 그 손님은 아무것도 나누기 싫어하고 저도 귀찮게 하고 싶지 않아요. 검은 부츠를 신은 예의 바른 청년인데 이름은 안 밝히고 늘 선불로 내요. 이름도 몰라요.
@@ -258,8 +258,8 @@
 074. TADEU: Dezessete vezes mil e quatrocentos dá vinte e três mil e oitocentos reais. Mais o combustível, que o seu Leôncio disse que é pago em dinheiro vivo. Eu estimo uns quarenta mil no total, entre barco, gasolina e gente.
      타데우: 천사백 곱하기 십칠은 이만 삼천팔백 헤알이에요. 거기에 레옹시우 씨가 현금으로 낸다고 한 연료비가 있고요. 배, 휘발유, 사람 값을 합쳐 총 사만 정도로 추산해요.
 
-075. KAIO: Quarenta mil em três semanas, só pra acompanhar uma vila do rio. É muito dinheiro pra vigiar gente que quase nem tem telefone. A conta não fecha com um simples interesse turístico.
-     카이우: 삼 주에 사만이라니, 강 마을 하나를 따라붙으려고요. 전화도 거의 없는 사람들을 감시하기엔 큰돈이에요. 단순한 관광 관심으로는 계산이 안 맞아요.
+075. KAIO: Quarenta mil em dezessete dias, só pra acompanhar uma vila do rio. É muito dinheiro pra vigiar gente que quase nem tem telefone. A conta não fecha com um simples interesse turístico.
+     카이우: 17일에 사만이라니, 강 마을 하나를 따라붙으려고요. 전화도 거의 없는 사람들을 감시하기엔 큰돈이에요. 단순한 관광 관심으로는 계산이 안 맞아요.
 
 076. HELENA: E a pista da cinta ajuda: o carimbo de Manaus, oito dias atrás, indica um saque de banco numa agência de cliente empresarial. Se for a Norte Alfa, a empresa tem conta lá, e a conta mostra de onde vem o dinheiro.
      엘레나: 띠지 단서도 도움이 돼요. 팔 일 전 마나우스 도장은 기업 고객 지점의 은행 인출을 가리켜요. 노르치 알파라면 거기 계좌가 있고 계좌는 돈이 어디서 오는지 보여 줘요.

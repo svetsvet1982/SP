@@ -35,8 +35,8 @@
 003. HELENA: Seria, exatamente. Eu escolhi bem o verbo, Kaio. Uma prova que ninguém verificou ainda é só uma história bonita contada em alta resolução.
      엘레나: 맞아요, 조건법 그대로요. 동사를 일부러 골랐어요, 카이우. 아직 아무도 검증하지 않은 증거는 그냥 고해상도로 찍은 그럴싸한 이야기일 뿐이에요.
 
-004. TADEU: Oxente, e olha que o vídeo tem mais de dois milhões de visualizações, visse? Tem general na televisão pedindo vingança com base em trinta segundos de imagem tremida.
-     타데우: 아이고, 그 영상 조회수가 200만이 넘어요, 알겠죠? 흔들리는 30초짜리 화면 하나 가지고 텔레비전에 나와서 보복하자는 장군도 있다니까요.
+004. TADEU: Oxente, e olha que o vídeo tem mais de nove milhões de visualizações, visse? Tem general na televisão pedindo vingança com base em três minutos de imagem tremida.
+     타데우: 아이고, 그 영상 조회수가 900만이 넘어요, 알겠죠? 흔들리는 3분짜리 화면 하나 가지고 텔레비전에 나와서 보복하자는 장군도 있다니까요.
 
 005. HELENA: O general Aragão não pediu vingança, Tadeu. Ele pediu "firmeza". Em Brasília, a palavra firmeza costuma ser o primeiro degrau de uma escada que ninguém sabe onde termina.
      엘레나: 아라가웅 장군은 보복을 요구한 게 아니에요, 타데우. '단호함'을 요구했죠. 브라질리아에서 단호함이란 말은 끝이 어딘지 아무도 모르는 계단의 첫 단입니다.
@@ -241,11 +241,11 @@
 070. KAIO: Então eu vou tentar ser diferente: em vez de perguntar o que aconteceu, eu queria que o senhor me contasse a sua rotina naquela manhã, hora por hora, do jeito que lembrar.
      카이우: 그럼 저는 다르게 해 보겠습니다. 무슨 일이 있었는지 묻는 대신, 그날 아침 대위님의 일과를 시간대별로 기억나는 대로 말씀해 주십시오.
 
-071. DAMASCENO: Isso eu posso fazer. Acordei às cinco, tomei café, conferi o rádio. A lancha saiu às oito e pouco para a ronda de rotina. Às nove e meia o rádio dela ficou mudo por uns dez minutos, e depois ela voltou sozinha, sem ninguém ferido.
-     다마세누: 그건 할 수 있습니다. 5시에 일어나 커피를 마시고 무전기를 점검했습니다. 순찰정은 8시 조금 넘어 정기 순찰을 나갔고요. 9시 반쯤 무전이 한 십 분 끊겼다가, 혼자서 부상자 하나 없이 돌아왔습니다.
+071. DAMASCENO: Isso eu posso fazer. Acordei às cinco, tomei café, conferi o rádio. A lancha saiu às oito e pouco para a ronda de rotina. Às nove e meia o rádio dela ficou mudo por uns dez minutos, e depois ela voltou sozinha, com dois soldados machucados de tombo no convés, nada de bala, que o enfermeiro do posto tratou.
+     다마세누: 그건 할 수 있습니다. 5시에 일어나 커피를 마시고 무전기를 점검했습니다. 순찰정은 8시 조금 넘어 정기 순찰을 나갔고요. 9시 반쯤 무전이 한 십 분 끊겼다가, 갑판에서 넘어져 다친 병사 둘, 총상은 아니고, 초소 위생병이 치료한 상태로 혼자 돌아왔습니다.
 
-072. KAIO: Sem ninguém ferido, mas o relatório que eu li fala em "ataque com disparos a partir da margem oposta". Quem escreveu isso?
-     카이우: 부상자는 없었는데, 제가 읽은 보고서에는 '맞은편 강둑에서의 발포 공격'이라고 되어 있습니다. 누가 그렇게 썼습니까?
+072. KAIO: Dois feridos, mas de tombo e não de tiro, e o relatório que eu li fala em "ataque com disparos a partir da margem oposta". Quem escreveu isso?
+     카이우: 부상자 둘이지만 총상이 아니라 넘어진 거였는데, 제가 읽은 보고서에는 '맞은편 강둑에서의 발포 공격'이라고 되어 있습니다. 누가 그렇게 썼습니까?
 
 073. DAMASCENO: Foi redigido em Brasília, não aqui. Eu mandei o meu relato original, simples, e depois chegou um texto "revisado" com palavras bem mais fortes. Eu assinei porque a ordem veio de cima.
      다마세누: 브라질리아에서 작성됐습니다, 여기서가 아니라요. 저는 단순한 원본 보고를 보냈는데, 나중에 훨씬 센 표현이 들어간 '수정본'이 왔습니다. 위에서 내려온 명령이라 서명했습니다.

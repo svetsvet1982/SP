@@ -50,8 +50,8 @@
 007. KAIO: Eu perco sorrindo, como um amigo me ensinou. Capitão, qual é o nome do barco? Eu li no cais, mas esqueci, de tanto sono.
      카이우: 웃으면서 질게요, 어느 친구가 가르쳐 준 대로요. 선장님, 배 이름이 뭐예요? 부두에서 읽었는데 졸려서 잊었어요.
 
-008. BETO: Chama-se "Nossa Senhora do Caminho". Foi o nome que a minha mãe escolheu, e eu nunca tive coragem de mudar. Um barco com nome de santa tem dois seguros, o da lei e o do céu.
-     베투: "길의 성모호"야. 어머니가 고른 이름인데 바꿀 용기가 없었어. 성녀 이름을 단 배는 보험이 둘이야, 법의 보험과 하늘의 보험.
+008. BETO: Chama-se "Dona Cacilda". Foi o nome da minha mãe, e eu nunca tive coragem de mudar. Um barco com nome de mãe tem dois seguros, o da lei e o do céu.
+     베투: "도나 카실다호"야. 어머니 이름인데 바꿀 용기가 없었어. 어머니 이름을 단 배는 보험이 둘이야, 법의 보험과 하늘의 보험.
 
 009. KAIO: Gostei da lógica. Eu também tenho uma mãe que reza por mim todo dia, e acho que ela me protege mais do que qualquer seguro. Posso embarcar?
      카이우: 논리가 마음에 들어요. 저도 매일 저를 위해 기도하는 어머니가 계신데, 어떤 보험보다 더 지켜 주시는 것 같아요. 승선해도 될까요?
@@ -238,8 +238,8 @@
 067. BETO: Garça-branca, e é muito bonita. Boa ideia. Agora quando eles chegarem, deixa que eu falo, e o senhor só ri e concorda com a cabeça.
      베투: 흰 왜가리군, 아주 예뻐. 좋은 생각이야. 그들이 오면 내가 말하겠네, 자네는 웃으면서 고개만 끄덕이게.
 
-068. FISCAL: Atenção, embarcação Nossa Senhora do Caminho! Aqui é a fiscalização do rio. Redução de velocidade, por favor. Vamos fazer uma abordagem de rotina, e peço que mantenham as mãos à vista.
-     감시관: 길의 성모호 주의하십시오! 강 감시대입니다. 속도를 줄여 주십시오. 정기 점검을 하겠으니 손을 보이는 곳에 두세요.
+068. FISCAL: Atenção, embarcação Dona Cacilda! Aqui é a fiscalização do rio. Redução de velocidade, por favor. Vamos fazer uma abordagem de rotina, e peço que mantenham as mãos à vista.
+     감시관: 도나 카실다호 주의하십시오! 강 감시대입니다. 속도를 줄여 주십시오. 정기 점검을 하겠으니 손을 보이는 곳에 두세요.
 
 069. BETO: Bom dia, senhores! Pode subir, pode subir, a casa é de vocês. Eu não tenho nada a esconder, graças a Deus. Só trago aqui um passageiro, um fotógrafo de pássaros, e o meu ajudante, que é um bom menino.
      베투: 좋은 아침입니다, 여러분! 올라오세요, 집이다 생각하세요. 숨길 것은 없어요, 하느님 덕분에. 승객 한 명, 새 사진작가와 착한 소년인 내 조수뿐이에요.

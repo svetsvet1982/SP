@@ -224,11 +224,11 @@
 
 
 ### 장면 5 — 마나우스 근교 비행장 카페, 오후 2시 (조종사 니우송)
-063. NILSON: Você deve ser o consultor de logística que o Zé do Rio indicou. Eu sou o Nilson, piloto e dono deste avião velho que você está vendo aí na pista. Pode ficar tranquilo, ele voa melhor do que parece.
-     니우송: 당신이 제 두 히우가 소개한 물류 컨설턴트군요. 저는 니우송, 조종사이고 저기 활주로에 보이는 낡은 비행기 주인이에요. 안심하세요, 보기보다 잘 날아요.
+063. NILSON: Olha só, o carioca de novo! A chefe me avisou que agora o nome da vez é Caio Almeida, consultor de logística que o Zé do Rio indicou. Tem gente ouvindo aqui no café, então a gente representa direitinho, tá? Eu sou o Nilson, piloto e dono deste avião velho que você vê na pista.
+     니우송: 어이쿠, 리우 양반 또 보네요! 팀장님이 이제 이름이 카이우 알메이다, 제 두 히우가 소개한 물류 컨설턴트라고 알려 주셨어요. 카페에 듣는 사람들이 있으니 제대로 연기하는 거예요, 알았죠? 저는 니우송, 저기 활주로에 보이는 낡은 비행기 주인이자 조종사예요.
 
-064. KAIO: Prazer, seu Nilson. Eu sou o Caio. Eu queria contratar um voo de reconhecimento sobre o rio, na quinta-feira de manhã, pra avaliar os pontos de embarque de carga e as pistas pequenas da região.
-     카이우: 반갑습니다, 니우송 씨. 저는 카이우예요. 목요일 아침에 강 위를 정찰 비행하는 걸 계약하고 싶어요. 화물 선적 지점과 지역의 작은 활주로를 평가하려고요.
+064. KAIO: Prazer em rever o senhor, seu Nilson, mas aqui eu sou o Caio, tá? Eu queria contratar um voo de reconhecimento sobre o rio, na quinta-feira de manhã, pra avaliar os pontos de embarque de carga e as pistas pequenas da região.
+     카이우: 다시 뵈어 반갑습니다, 니우송 씨. 하지만 여기선 제가 카이우예요, 아시죠? 목요일 아침에 강 위를 정찰 비행하는 걸 계약하고 싶어요. 화물 선적 지점과 지역의 작은 활주로를 평가하려고요.
 
 065. NILSON: Combinado, mas eu faço questão de avisar: o avião é velho, e quem sobe nele tem que gostar de turbulência. Eu cobro por hora, e não cobro extra pelo susto, que já está incluído.
      니우송: 좋아요, 하지만 꼭 말씀드릴게요: 비행기는 오래됐고 타는 사람은 난기류를 좋아해야 해요. 시간당으로 받고 놀라는 값은 따로 안 받아요, 이미 포함돼 있거든요.

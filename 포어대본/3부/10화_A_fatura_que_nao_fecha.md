@@ -302,10 +302,10 @@
 090. VERA: Num banco com agência em Manaus. O Tadeu disse que a conta foi aberta com um documento de identidade que tem, como testemunha, a assinatura do Cássio Rangel, de quando ele ainda era gerente da agência de Manaus, quatro anos atrás.
      베라: 마나우스에 지점이 있는 은행이에요. 타데우 말로는 4년 전 카시우 항겔이 마나우스 지점장이던 때 그가 증인으로 서명한 신분증으로 계좌가 개설됐대요.
 
-091. KAIO: O nosso Cássio. Então a assinatura dele está no começo do fio, bem antes de ele ser pressionado, e é por isso que ele tem tanto medo de que alguém ligue os pontos. A auditoria da matriz mandou ele de volta pra Manaus esta semana, não foi?
-     카이우: 우리 카시우군요. 그럼 그의 서명이 실의 시작에 있는 거네요, 압박을 받기 훨씬 전에요. 그래서 누가 점을 이을까 그렇게 겁내는 거고요. 이번 주에 본사 감사 때문에 마나우스로 돌려보내졌죠?
+091. KAIO: O nosso Cássio. Então a assinatura dele está no começo do fio, bem antes de ele ser pressionado, e é por isso que ele tem tanto medo de que alguém ligue os pontos. A auditoria da matriz chamou ele pra Manaus esta semana, não foi?
+     카이우: 우리 카시우군요. 그럼 그의 서명이 실의 시작에 있는 거네요, 압박을 받기 훨씬 전에요. 그래서 누가 점을 이을까 그렇게 겁내는 거고요. 이번 주에 본사 감사 때문에 마나우스로 불려 갔죠?
 
-092. VERA: Mandou, sim. E no relatório da semana passada, página onze, a gente marcou o nome dele como "possível ponto de apoio", porque ele pediu uma conversa informal com a Marlene. Se ele assinou como testemunha, ou ele é cúmplice, ou é um homem que sabe demais.
+092. VERA: Chamou, sim. E no relatório da semana passada, página onze, a gente marcou o nome dele como "possível ponto de apoio", porque ele pediu uma conversa informal com a Marlene. Se ele assinou como testemunha, ou ele é cúmplice, ou é um homem que sabe demais.
      베라: 맞아요. 그리고 지난주 보고서 11쪽에서 그의 이름을 "잠재적 협력 지점"으로 표시했어요. 마를레니 검사와 비공식 대화를 요청했으니까요. 증인으로 서명했다면 공범이거나 너무 많이 아는 사람이죠.
 
 093. KAIO: Os dois casos são perigosos. Um cúmplice vai querer apagar vestígio, e um homem que sabe demais vai querer fugir. Qualquer um dos dois faz barulho.

@@ -402,8 +402,8 @@
 122. KAIO: A senhora fala como quem já carregou. Eu não pergunto, mas agradeço a delicadeza. Às vezes a gente só precisa que alguém reconheça o peso, sem tentar tirá-lo das nossas costas.
      카이우: 짐을 져 본 사람처럼 말씀하시네요. 묻지는 않겠지만 배려에 감사합니다. 가끔은 누가 그 무게를 덜어 주려 하지 않고 그저 알아봐 주길 바라니까요.
 
-123. TERESA: Dormi mal durante um ano por causa de um irmão meu, e no fim descobri que ele era inocente, e que o meu medo tinha sido a única coisa culpada. Por isso te peço calma, nem acusa, nem absolve até teres papel na mão.
-     테레자: 오빠 때문에 일 년 동안 잠을 설쳤는데 결국 그가 결백하고 유일하게 유죄였던 건 제 두려움이었다는 걸 알았어요. 그래서 침착하라고 부탁해요, 서류를 손에 쥐기 전엔 고발도 사면도 하지 마요.
+123. TERESA: Dormi mal durante um ano por causa de um colega meu da Judiciária, e no fim descobri que ele era inocente, e que o meu medo tinha sido a única coisa culpada. Por isso te peço calma, nem acusa, nem absolve até teres papel na mão.
+     테레자: 사법경찰 동료 때문에 일 년 동안 잠을 설쳤는데 결국 그가 결백하고 유일하게 유죄였던 건 제 두려움이었다는 걸 알았어요. 그래서 침착하라고 부탁해요, 서류를 손에 쥐기 전엔 고발도 사면도 하지 마요.
 
 124. KAIO: Vou guardar isso, inspetora. Calma, papel e uma vela na igreja. Parece um bom plano para uma quinta-feira em Lisboa, e talvez para o resto da vida.
      카이우: 새겨 둘게요, 경감님. 침착, 서류, 그리고 성당의 초 한 자루. 리스본의 목요일에, 어쩌면 남은 평생에 좋은 계획 같아요.

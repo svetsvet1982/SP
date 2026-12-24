@@ -1,10 +1,10 @@
 # 11부 15화 — O último carimbo (마지막 도장)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아(ABIN 청장실, 복도 카페, 카이우의 아파트, 격납고 작전실, 술집) · 마나우스(IFAN 지역 본부 현장, 전화·화상으로만) · 제네바(켈러, 화상) · 시점/날짜: 화요일 아침부터 수요일 밤까지 (시즌 11 피날레)
-> - 등장인물: KAIO, HELENA, TADEU, DRA. MARLENE QUINTÃO, BIRA, DR. MATTHIAS KELLER(화상), ÁLVARO TEIXEIRA DE MENEZES(전화), DONA NEIDE, LUÍZA, ÍCARO, 새 단역: DR. OSMAR LACERDA(ABIN 청장, 59세)
+> - 무대: 브라질리아(ABIN 국장실, 복도 카페, 카이우의 아파트, 격납고 작전실, 술집) · 마나우스(IFAN 지역 본부 현장, 전화·화상으로만) · 제네바(켈러, 화상) · 시점/날짜: 화요일 아침부터 수요일 밤까지 (시즌 11 피날레)
+> - 등장인물: KAIO, HELENA, TADEU, DRA. MARLENE QUINTÃO, BIRA, DR. MATTHIAS KELLER(화상), ÁLVARO TEIXEIRA DE MENEZES(전화), DONA NEIDE, LUÍZA, ÍCARO, 새 단역: DR. OSMAR LACERDA(ABIN 국장, 59세)
 > - 난이도: B2 · 첩보 기술: 통신 보안(segurança de comunicações) — 공개 자료를 서로 독립된 세 경로로 나눠 보내고, 해시 값으로 무결성을 증명하며, 정해진 시각까지 확인 신호가 없으면 자동 발송되는 데드맨 스위치를 쓰는 기술 · 일상 대화 장면: 장면 3 (네이지 부인과 전화: 종교·정치 수다·음식), 장면 9 (동료들과 술집: 축구·농담)
-> - 말투·방언 포인트: 엘레나 "uai/nó/trem", 타데우 "oxente/visse?", 카이우 "pô/mermão/tá ligado/bora", 네이지 "meu filho, você comeu?", 청장은 점잖은 관료체. 아우바루는 전화로만 등장, 느리고 정중한 어조.
+> - 말투·방언 포인트: 엘레나 "uai/nó/trem", 타데우 "oxente/visse?", 카이우 "pô/mermão/tá ligado/bora", 네이지 "meu filho, você comeu?", 국장은 점잖은 관료체. 아우바루는 전화로만 등장, 느리고 정중한 어조.
 
 ## 핵심 표현
 - **ir até o fim** — 끝까지 가다
@@ -26,54 +26,54 @@
 
 ## 대본
 
-### 장면 1 — 브라질리아, ABIN 청장실, 화요일 08시 (청장의 "안전한 거래" 압박)
+### 장면 1 — 브라질리아, ABIN 국장실, 화요일 08시 (국장의 "안전한 거래" 압박)
 001. OSMAR: Senhor Mendonça, sente-se. Eu li o seu relatório de Manaus duas vezes, e preciso dizer que o senhor tem coragem, embora não necessariamente o mesmo critério de oportunidade. A conversa com o senhor Menezes não foi autorizada por escrito, e isso me incomoda.
      오스마르: 멘돈사 요원, 앉게. 마나우스 보고서를 두 번 읽었고 자네가 용기는 있되 시기 판단의 기준은 꼭 같지 않다고 말해야겠네. 메네자스 씨와의 대화는 서면 승인이 없었고 그게 나를 불편하게 하네.
 
 002. HELENA: Diretor, eu dei a aprovação verbal na quinta-feira passada, e consta do meu diário de operações, com data e hora. O Kaio agiu dentro do protocolo, e a gravação foi feita pelo próprio interlocutor, o que a lei permite. Eu assumo a responsabilidade.
-     엘레나: 청장님, 제가 지난 목요일에 구두 승인을 했고 운영 일지에 날짜와 시간이 기록돼 있습니다. 카이우는 규정 안에서 행동했고 녹음은 대화 당사자 본인이 한 것이라 법이 허용합니다. 책임은 제가 지겠습니다.
+     엘레나: 국장님, 제가 지난 목요일에 구두 승인을 했고 운영 일지에 날짜와 시간이 기록돼 있습니다. 카이우는 규정 안에서 행동했고 녹음은 대화 당사자 본인이 한 것이라 법이 허용합니다. 책임은 제가 지겠습니다.
 
 003. OSMAR: Eu aprecio a lealdade, Helena, mas deixe-me chegar ao ponto. A proposta do senhor Menezes é, no mínimo, interessante. Ele entrega o general Vasconcelos, os arquivos, os parentes, e a instituição fecha o caso com um resultado limpo, rápido e sem constrangimentos políticos.
      오스마르: 충성은 고맙네, 엘레나, 하지만 요점으로 가겠네. 메네자스 씨의 제안은 적어도 흥미롭네. 그가 바스콘셀루스 장군과 문서, 친척들을 넘기면 기관은 깔끔하고 빠르게, 정치적 부담 없이 사건을 닫는 결과를 얻네.
 
 004. KAIO: Com todo o respeito, diretor, o que o senhor chama de resultado limpo é a Terra Nova inteira em pé, só que com outro nome na porta. O Álvaro entregaria um general de sessenta e oito anos e ficaria com o mapa, com a rede de contas e com os amigos.
-     카이우: 청장님께 최대한 경의를 표하며 말씀드리면, 깔끔한 결과라고 하시는 건 문패만 바뀐 채 서 있는 테라 노바 전체입니다. 아우바루는 예순여덟 살 장군 하나를 넘기고 지도와 계좌망과 친구들을 그대로 가질 겁니다.
+     카이우: 국장님께 최대한 경의를 표하며 말씀드리면, 깔끔한 결과라고 하시는 건 문패만 바뀐 채 서 있는 테라 노바 전체입니다. 아우바루는 예순여덟 살 장군 하나를 넘기고 지도와 계좌망과 친구들을 그대로 가질 겁니다.
 
 005. OSMAR: Esse é um ponto de vista. O meu é que a instituição precisa escolher as suas batalhas. Se enfrentarmos o senhor Menezes de frente, vamos mexer com ministros, empreiteiros, senadores. Podemos pagar o pato de uma guerra que não é nossa, e o senhor sabe quem sempre acaba pagando.
      오스마르: 그것도 하나의 관점이지. 내 관점은 기관이 싸울 전투를 골라야 한다는 거네. 메네자스 씨와 정면으로 맞서면 장관, 건설업자, 상원의원을 건드리게 되네. 우리 것이 아닌 전쟁의 책임을 억울하게 떠안을 수 있고 누가 늘 그 값을 치르는지는 자네도 알지.
 
 006. HELENA: Quem paga é o pé de chinelo, diretor, o analista, o motorista, o agente de campo. Nunca o ministro. Mas é justamente por isso que a gente não pode abrir mão do caso. Uma instituição que desiste na primeira ameaça deixa de ser instituição e vira cartório.
-     엘레나: 값을 치르는 건 말단입니다, 청장님, 분석관, 운전기사, 현장 요원이요. 장관은 절대 아니고요. 하지만 바로 그 때문에 이 사건을 포기하면 안 됩니다. 첫 위협에 물러서는 기관은 기관 구실을 그만두고 공증 사무소가 됩니다.
+     엘레나: 값을 치르는 건 말단입니다, 국장님, 분석관, 운전기사, 현장 요원이요. 장관은 절대 아니고요. 하지만 바로 그 때문에 이 사건을 포기하면 안 됩니다. 첫 위협에 물러서는 기관은 기관 구실을 그만두고 공증 사무소가 됩니다.
 
 007. OSMAR: Helena, a sua franqueza é conhecida, mas eu não pedi um sermão. Pedi uma avaliação. O senhor Mendonça, o que o senhor responderia ao Menezes se a decisão dependesse apenas do senhor? E responda com sinceridade, porque eu vou considerar.
      오스마르: 엘레나, 자네의 솔직함은 유명하지만 설교를 청한 게 아니네. 평가를 청했네. 멘돈사 요원, 결정이 오로지 자네에게 달렸다면 메네자스에게 뭐라고 답하겠나? 진심으로 답하게, 고려할 테니.
 
 008. KAIO: Eu responderia que não, diretor, e responderia por escrito. Mas antes disso, eu gostaria de perguntar uma coisa. Se a instituição aceitar o acordo, quem vai explicar à comunidade de Tapiraí que a terra deles foi tratada como moeda de troca num gabinete em Brasília?
-     카이우: 아니라고 답하겠습니다, 청장님, 그것도 서면으로요. 하지만 그 전에 하나 여쭙고 싶습니다. 기관이 합의를 받아들이면 타피라이 공동체의 땅이 브라질리아 사무실에서 교환 화폐로 취급됐다고 누가 그들에게 설명합니까?
+     카이우: 아니라고 답하겠습니다, 국장님, 그것도 서면으로요. 하지만 그 전에 하나 여쭙고 싶습니다. 기관이 합의를 받아들이면 타피라이 공동체의 땅이 브라질리아 사무실에서 교환 화폐로 취급됐다고 누가 그들에게 설명합니까?
 
 009. OSMAR: A pergunta é retórica, e eu a respeito. Mas o senhor sabe que há uma saída honrosa: ofereço ao senhor a chefia da Divisão de Operações Especiais, em Brasília, com adicional de função e um posto diplomático em dois anos. Basta o senhor aceitar a versão que o Menezes propôs.
      오스마르: 수사적 질문이지만 존중하네. 하지만 명예로운 출구가 있다는 걸 알 걸세. 브라질리아 특수작전과 과장직에 직무수당과 2년 뒤 외교 직위를 제안하네. 메네자스가 제안한 버전만 받아들이면 되네.
 
 010. KAIO: Diretor, o senhor me desculpe, mas essa é a mesma oferta que o Álvaro fez ontem em Manaus, só que dita com mais educação e em papel timbrado. Se eu aceitar, o meu cargo vira o preço, e eu não vendo o que eu não sou dono.
-     카이우: 청장님, 죄송하지만 그건 어제 아우바루가 마나우스에서 한 제안과 같은 제안이고, 다만 더 예의 바르게 공문 용지에 담아 말씀하시는 것뿐입니다. 제가 받아들이면 제 직책이 값이 되고 저는 제 소유가 아닌 걸 팔지 않습니다.
+     카이우: 국장님, 죄송하지만 그건 어제 아우바루가 마나우스에서 한 제안과 같은 제안이고, 다만 더 예의 바르게 공문 용지에 담아 말씀하시는 것뿐입니다. 제가 받아들이면 제 직책이 값이 되고 저는 제 소유가 아닌 걸 팔지 않습니다.
 
 011. OSMAR: Cuidado com o tom, rapaz. O senhor está falando com o diretor-geral. A instituição lhe deu o crachá, o treinamento e a proteção. Pense bem antes de dar a cara a tapa contra alguém que a conhece melhor do que o senhor.
-     오스마르: 어조를 조심하게, 젊은이. 청장에게 말하고 있네. 기관이 자네에게 신분증, 훈련, 보호를 줬네. 자네보다 이곳을 더 잘 아는 사람에게 맞서 위험을 무릅쓰기 전에 잘 생각하게.
+     오스마르: 어조를 조심하게, 젊은이. 국장에게 말하고 있네. 기관이 자네에게 신분증, 훈련, 보호를 줬네. 자네보다 이곳을 더 잘 아는 사람에게 맞서 위험을 무릅쓰기 전에 잘 생각하게.
 
 012. HELENA: Diretor, se me permite, o Kaio não está dando a cara a tapa contra a instituição. Ele está dando a cara a tapa por ela. A diferença é que alguém precisa fazer isso antes que o jornal faça, e o jornal sempre faz pior.
-     엘레나: 청장님, 허락하신다면 카이우는 기관에 맞서 위험을 무릅쓰는 게 아니라 기관을 위해 그러는 겁니다. 차이는 신문이 하기 전에 누군가 해야 한다는 건데, 신문은 늘 더 나쁘게 합니다.
+     엘레나: 국장님, 허락하신다면 카이우는 기관에 맞서 위험을 무릅쓰는 게 아니라 기관을 위해 그러는 겁니다. 차이는 신문이 하기 전에 누군가 해야 한다는 건데, 신문은 늘 더 나쁘게 합니다.
 
 013. OSMAR: Vocês dois me deixam numa posição desconfortável, e isso é de propósito, imagino. Está bem. Eu não vou ficar em cima do muro, porque esse costume não combina com a minha idade. Vou lhes dar até amanhã às oito e meia da manhã para trazerem uma alternativa que eu possa defender.
      오스마르: 두 사람이 나를 불편한 입장에 빠뜨리는군, 일부러 그런 것이겠지. 좋네. 담벼락 위에 앉아 있지는 않겠네, 그런 버릇은 내 나이에 안 맞으니까. 내가 옹호할 수 있는 대안을 가져오도록 내일 아침 8시 반까지 시간을 주겠네.
 
 014. HELENA: Oito e meia, diretor. Obrigada pela janela de tempo, que eu sei que não foi fácil conseguir. O Tadeu e o Kaio vão pôr a mão na massa agora mesmo, e o senhor vai receber um dossiê impecável antes de o juiz terminar o café.
-     엘레나: 8시 반이군요, 청장님. 쉽지 않았을 시간을 주셔서 감사합니다. 타데우와 카이우가 지금 당장 팔 걷고 일할 것이고 판사가 커피를 마시기 전에 흠잡을 데 없는 자료를 받으실 겁니다.
+     엘레나: 8시 반이군요, 국장님. 쉽지 않았을 시간을 주셔서 감사합니다. 타데우와 카이우가 지금 당장 팔 걷고 일할 것이고 판사가 커피를 마시기 전에 흠잡을 데 없는 자료를 받으실 겁니다.
 
 015. OSMAR: Uma observação final, Mendonça. Se a sua alternativa der errado, eu não vou segurar o senhor, e a assinatura que consta na ordem de serviço é a minha. Eu sou obrigado a me proteger. Entendeu?
      오스마르: 마지막으로 하나, 멘돈사. 자네의 대안이 실패하면 자네를 붙잡아 주지 않을 것이고 근무 명령서의 서명은 내 것이네. 나는 나를 보호해야 하네. 이해했나?
 
 016. KAIO: Entendi perfeitamente, diretor. E eu agradeço a sinceridade. Se a minha alternativa der errado, eu aceito a responsabilidade, e se der certo, o crédito é da instituição, que é o que a minha mãe diria que um bom funcionário deve fazer.
-     카이우: 완벽히 이해했습니다, 청장님. 솔직함에 감사드립니다. 제 대안이 실패하면 책임은 제가 받아들이고 성공하면 공은 기관의 것입니다, 저희 어머니가 좋은 공무원이 해야 할 일이라고 하실 일이죠.
+     카이우: 완벽히 이해했습니다, 국장님. 솔직함에 감사드립니다. 제 대안이 실패하면 책임은 제가 받아들이고 성공하면 공은 기관의 것입니다, 저희 어머니가 좋은 공무원이 해야 할 일이라고 하실 일이죠.
 
 017. OSMAR: Sua mãe parece uma mulher sensata. Podem ir. E, Helena, deixe a porta aberta ao sair, que o ar-condicionado desta sala está me deixando sem ideias, e eu tenho muito o que pensar até as oito e meia de amanhã.
      오스마르: 자네 어머님은 현명한 분 같군. 가도 좋네. 그리고 엘레나, 나가면서 문을 열어 두게, 이 방 에어컨 때문에 아이디어가 안 떠오르는데 내일 8시 반까지 생각할 게 많네.
@@ -83,31 +83,31 @@
      엘레나: 숨 쉬어, 카이우. 내가 기대한 것보다 말을 잘했어, 난 늘 기대가 큰데도. 오스마르는 나쁜 사람이 아니라 두려움이 있는 사람이고 그 두려움에는 주소가 있어, 대통령궁, 의회, 그리고 자기 퇴직금, 이 순서로.
 
 019. KAIO: Eu percebi, chefa. Quando ele fala "a instituição", na verdade quer dizer "eu". Mas me diz uma coisa, a senhora colocaria a mão no fogo por mim, se o jornal publicasse amanhã que eu gravei um empresário sem ordem escrita?
-     카이우: 알아챘어요, 반장님. "기관"이라고 말할 때 사실은 "나"를 뜻하더군요. 그런데 하나 말씀해 주세요, 내일 신문이 제가 서면 명령 없이 사업가를 녹음했다고 보도하면 반장님은 저를 위해 손을 불에 넣어 장담하시겠어요?
+     카이우: 알아챘어요, 팀장님. "기관"이라고 말할 때 사실은 "나"를 뜻하더군요. 그런데 하나 말씀해 주세요, 내일 신문이 제가 서면 명령 없이 사업가를 녹음했다고 보도하면 팀장님은 저를 위해 손을 불에 넣어 장담하시겠어요?
 
 020. HELENA: Eu coloco a mão no fogo, o braço, e até o café, se for preciso. Mas vou te contar uma coisa que eu nunca contei a ninguém aqui dentro. Há vinte anos, eu fiz um acordo parecido, num caso de licitação no Centro-Oeste. Aceitei porque me disseram que era o possível.
      엘레나: 손도 팔도 필요하면 커피까지 불에 넣어 장담할게. 하지만 여기서 아무에게도 말한 적 없는 걸 말해 줄게. 20년 전 중서부 입찰 사건에서 비슷한 합의를 했어. 가능한 선이라는 말에 받아들였지.
 
 021. KAIO: E o que aconteceu, chefa? Isso eu nunca soube. A senhora sempre fala do passado como se fosse um manual de procedimentos, nunca como se fosse uma cicatriz.
-     카이우: 어떻게 됐어요, 반장님? 그건 몰랐어요. 반장님은 늘 과거를 절차 매뉴얼처럼 말하시지, 흉터처럼 말하신 적이 없어요.
+     카이우: 어떻게 됐어요, 팀장님? 그건 몰랐어요. 팀장님은 늘 과거를 절차 매뉴얼처럼 말하시지, 흉터처럼 말하신 적이 없어요.
 
 022. HELENA: O caso foi arquivado, três funcionários pegaram dois anos de afastamento, e o empresário voltou pra fazer a mesma coisa em outro estado. Eu fui promovida seis meses depois. Desde então eu confiro cada promoção com um olho meio fechado, uai.
      엘레나: 사건은 종결 처리됐고 직원 세 명은 2년 정직을 받았고 사업가는 다른 주에서 같은 일을 하러 돌아왔어. 나는 6개월 뒤에 승진했지. 그 뒤로 승진할 때마다 한쪽 눈을 반쯤 감고 확인해.
 
 023. KAIO: Não sabia, chefa. Isso explica por que a senhora é tão chata com a cadeia de custódia, e por que insiste em registrar até o horário em que a gente bebe água. A senhora está fazendo um tipo de penitência com planilha.
-     카이우: 몰랐어요, 반장님. 그래서 증거 보관 기록에 그렇게 까다로우시고 물 마시는 시간까지 기록하라고 하시는군요. 스프레드시트로 하는 일종의 참회를 하고 계신 거예요.
+     카이우: 몰랐어요, 팀장님. 그래서 증거 보관 기록에 그렇게 까다로우시고 물 마시는 시간까지 기록하라고 하시는군요. 스프레드시트로 하는 일종의 참회를 하고 계신 거예요.
 
 024. HELENA: Que bonita a sua leitura, e que irritante ela ser tão correta. Escuta bem: eu não posso te ordenar a recusar o acordo, nem posso te impedir de aceitá-lo. O que eu posso é dizer que, se você for até o fim, eu vou estar na sua primeira fila.
      엘레나: 해석이 참 아름답고 그렇게 정확하다는 게 짜증나네. 잘 들어, 합의를 거부하라고 명령할 수 없고 받아들이는 걸 막을 수도 없어. 내가 할 수 있는 건 네가 끝까지 가면 맨 앞줄에서 함께하겠다는 말이야.
 
 025. KAIO: Isso me basta, chefa. E eu vou ao fim, não por heroísmo, que a senhora me proibiu, mas porque eu acordei hoje com uma ideia fixa: eu não vou conseguir olhar pra dona Iracema se eu assinar aquele papel. Simples assim.
-     카이우: 그거면 충분합니다, 반장님. 끝까지 가겠습니다, 반장님이 금하신 영웅심이 아니라 오늘 아침에 확고한 생각이 들어서요, 그 종이에 서명하면 이라세마 할머니를 쳐다볼 수 없다는 거요. 그렇게 간단해요.
+     카이우: 그거면 충분합니다, 팀장님. 끝까지 가겠습니다, 팀장님이 금하신 영웅심이 아니라 오늘 아침에 확고한 생각이 들어서요, 그 종이에 서명하면 이라세마 할머니를 쳐다볼 수 없다는 거요. 그렇게 간단해요.
 
 026. HELENA: Então vamos pôr a mão na massa. Você liga pra sua mãe, que eu sei que ela ligou três vezes desde as oito, e eu quero você inteiro de coração. Daqui a duas horas a gente se encontra no hangar, e o Tadeu já está lá.
      엘레나: 그럼 팔 걷고 일하자. 어머니께 전화해, 8시부터 세 번 전화하셨다는 거 알아, 마음이 온전한 네가 필요해. 두 시간 뒤에 격납고에서 보자, 타데우는 이미 가 있어.
 
 027. KAIO: Já estou indo. Chefa, só uma coisa. A senhora disse "se você for até o fim". O fim é a quarta-feira, ou o fim é outra coisa, que a gente ainda não está vendo?
-     카이우: 벌써 가고 있어요. 반장님, 한 가지만요. "끝까지 간다면"이라고 하셨는데, 그 끝이 수요일입니까, 아니면 우리가 아직 보지 못하는 다른 무언가입니까?
+     카이우: 벌써 가고 있어요. 팀장님, 한 가지만요. "끝까지 간다면"이라고 하셨는데, 그 끝이 수요일입니까, 아니면 우리가 아직 보지 못하는 다른 무언가입니까?
 
 028. HELENA: Boa pergunta, e eu não sei. Mas o meu instinto diz que o selo daquela licença final conta uma história maior do que Manaus, do que o Brasil, do que o Álvaro. Eu espero estar errada, Kaio, mas raramente estou.
      엘레나: 좋은 질문이고 난 몰라. 하지만 내 직감은 그 최종 허가서의 인장이 마나우스보다, 브라질보다, 아우바루보다 더 큰 이야기를 한다고 말해. 틀렸으면 좋겠지만, 카이우, 거의 틀린 적이 없어.
@@ -157,7 +157,7 @@
      루이자: 드디어 왔네. 채소 수프를 만들었고 이카루는 소파에서 안 듣는 척하고 있어. 앉아, 카이우, 조금 먹고 말하고 싶은 만큼 말해. 내가 1심이 되겠다고 약속했고 약속은 지켜.
 
 043. ÍCARO: Eu estou ouvindo, sim, e não adianta eu disfarçar. Cunhado, a Helena me falou o essencial. Eu só quero que você saiba que, se o preço de dizer a verdade for eu responder pelo que fiz, eu respondo. Eu já dormi demais no ponto na minha vida.
-     이카루: 듣고 있어요, 숨길 필요 없죠. 매형, 엘레나 반장님이 핵심은 말해 줬어요. 진실을 말하는 값이 내가 한 일에 책임지는 거라면 책임지겠다는 것만 알아 두세요. 인생에서 이미 너무 많이 방심하고 살았어요.
+     이카루: 듣고 있어요, 숨길 필요 없죠. 매형, 엘레나 팀장님이 핵심은 말해 줬어요. 진실을 말하는 값이 내가 한 일에 책임지는 거라면 책임지겠다는 것만 알아 두세요. 인생에서 이미 너무 많이 방심하고 살았어요.
 
 044. KAIO: Ícaro, eu respeito isso, mas deixa eu dizer o que eu penso. Se eu aceitar o acordo, o seu arquivo some e a minha carreira sobe, e a gente fica em paz por uns anos. Só que a paz seria feita de um silêncio que eu teria que sustentar todos os dias.
      카이우: 이카루, 존중하지만 내 생각을 말할게. 합의를 받아들이면 네 서류철이 사라지고 내 경력이 올라가고 우리는 몇 해 평화로울 거야. 다만 그 평화는 내가 매일 유지해야 하는 침묵으로 만들어질 거야.
@@ -166,7 +166,7 @@
      루이자: 그리고 난 당신을 알아, 카이우. 당신은 믿는 바와 모순되는 침묵을 유지하지 못해. 해가 갈수록 점점 말이 줄어들다가 어느 날 내가 보면 집을 돌보지만 더 이상 당신이 아닌 남자를 보게 될 거야.
 
 046. KAIO: Foi o que eu senti hoje de manhã, na sala do diretor. Quando ele me ofereceu o cargo, eu enxerguei o meu futuro, um escritório de vidro, uma mesa grande e uma pessoa vazia sentada atrás dela. Foi a imagem mais assustadora que eu já vi.
-     카이우: 오늘 아침 청장실에서 그걸 느꼈어. 그가 직책을 제안했을 때 내 미래가 보였어, 유리 사무실, 큰 책상, 그 뒤에 앉은 텅 빈 사람. 내가 본 가장 무서운 이미지였어.
+     카이우: 오늘 아침 국장실에서 그걸 느꼈어. 그가 직책을 제안했을 때 내 미래가 보였어, 유리 사무실, 큰 책상, 그 뒤에 앉은 텅 빈 사람. 내가 본 가장 무서운 이미지였어.
 
 047. ÍCARO: Cara, essa sua frase merecia ser bordada numa almofada. Mas falando sério, você sabe que a decisão de ir até o fim traz consequências pra todo mundo desta sala. Eu e a Luíza podemos perder amigos, empregos, e talvez até a tranquilidade do bairro.
      이카루: 매형, 그 문장은 쿠션에 수놓아야 해. 하지만 진지하게, 끝까지 가는 결정은 이 방에 있는 모두에게 결과를 가져온다는 거 알잖아요. 나와 누나는 친구, 직장, 어쩌면 동네의 평온까지 잃을 수 있어요.
@@ -212,7 +212,7 @@
      엘레나: 마음에 들어. 판사가 눈치채지 못하게 지문을 위조할 수 없다면 변호인단은 가장 값싼 논거를 잃어. 그리고 세 번째 경로는, 타데우? 서스펜스를 좋아해서 가장 정교한 걸 마지막에 남겼겠지.
 
 061. TADEU: O terceiro é o interruptor do homem morto, chefa, o dead man's switch, mas em português mais bonito: "gatilho de segurança por ausência". Eu configurei um servidor em outro país que envia tudo pra duzentas pessoas e organizações se ninguém confirmar a senha até as nove da manhã.
-     타데우: 세 번째는 죽은 사람 스위치예요, 반장님, 데드맨 스위치인데 포르투갈어로 예쁘게 하면 "부재 시 안전 방아쇠"예요. 다른 나라에 서버를 설정해서 아침 9시까지 아무도 비밀번호를 확인하지 않으면 200명의 사람과 단체에 전부 전송돼요.
+     타데우: 세 번째는 죽은 사람 스위치예요, 팀장님, 데드맨 스위치인데 포르투갈어로 예쁘게 하면 "부재 시 안전 방아쇠"예요. 다른 나라에 서버를 설정해서 아침 9시까지 아무도 비밀번호를 확인하지 않으면 200명의 사람과 단체에 전부 전송돼요.
 
 062. MARLENE: Duzentas pessoas e organizações? Quem são? Eu preciso saber, porque, se o material chegar a algum extremista, eu viro cúmplice de uma vazamento irresponsável. Quero ver essa lista antes de qualquer coisa, Tadeu.
      마를레니: 200명의 사람과 단체요? 누구예요? 알아야 해요, 자료가 어떤 극단주의자에게 가면 내가 무책임한 유출의 공범이 되니까요. 무엇보다 먼저 그 명단을 보고 싶어요, 타데우.
@@ -227,19 +227,19 @@
      카이우: 비라, 아름답네. 그리고 타데우, 모든 게 잘 흘러가면 발송을 막으려고 비밀번호를 누가 확인해? 시간 전에 자료를 보내서 아우바루에게 신문에서 방어할 하루를 주는 사고를 피하고 싶어.
 
 066. TADEU: Eu confirmo a cada doze horas, com uma senha de vinte caracteres que só eu e a chefa conhecemos, cada um com metade. Se alguém me sequestrar, a metade que eu sei não adianta sozinha. Se o servidor cair, o plano B, que é a doutora Marlene, protocola de qualquer jeito.
-     타데우: 제가 12시간마다 확인하고 20자 비밀번호는 저와 반장님만 반씩 알아요. 누가 저를 납치해도 제가 아는 반쪽만으로는 소용없어요. 서버가 다운되면 B 계획인 마를레니 검사님이 어떻게든 제출해요.
+     타데우: 제가 12시간마다 확인하고 20자 비밀번호는 저와 팀장님만 반씩 알아요. 누가 저를 납치해도 제가 아는 반쪽만으로는 소용없어요. 서버가 다운되면 B 계획인 마를레니 검사님이 어떻게든 제출해요.
 
 067. HELENA: E eu confirmo a minha metade às oito e quarenta, depois de ouvir o Kaio no telefone. Tem mais um detalhe que eu quero reforçar: ninguém aqui fala dessa arquitetura em celular comum, nem em casa, nem no táxi. Ela existe só nesta sala, e apagamos o quadro quando sairmos.
      엘레나: 나는 8시 40분에 카이우의 전화를 듣고 내 반쪽을 확인해. 강조할 게 하나 더 있어, 아무도 이 구조를 일반 휴대폰으로, 집에서나 택시에서 말하지 않아. 이 방에서만 존재하고 나갈 때 화이트보드를 지워.
 
-068. KAIO: Entendido, chefa. E o ponto central: se a gente tem três canais independentes, o Osmar pode me tirar da operação, o Álvaro pode comprar um jornalista, o juiz pode demorar, e mesmo assim a verdade vem à tona. Ninguém precisa jogar a toalha antes da hora.
-     카이우: 알겠습니다, 반장님. 핵심은 이거예요, 독립된 경로가 세 개 있으면 오스마르가 날 작전에서 빼고, 아우바루가 기자 한 명을 매수하고, 판사가 지체해도 진실은 드러난다는 거죠. 아무도 때가 되기 전에 포기할 필요가 없어요.
+068. KAIO: Entendido, chefa. E o ponto central: se a gente tem três canais independentes, o Osmar pode me tirar da operação, o Álvaro pode comprar um jornalista, o juiz pode demorar, e mesmo assim a verdade vem à tona. Ninguém precisa jogar a toalha antes da hora. Então bora montar os três canais.
+     카이우: 알겠습니다, 팀장님. 핵심은 이거예요, 독립된 경로가 세 개 있으면 오스마르가 날 작전에서 빼고, 아우바루가 기자 한 명을 매수하고, 판사가 지체해도 진실은 드러난다는 거죠. 아무도 때가 되기 전에 포기할 필요가 없어요. 그러니 자, 세 경로를 같이 만들어 봐요.
 
 069. MARLENE: Exatamente. E um ponto jurídico que eu quero deixar registrado: o conteúdo é publicado pelo processo, e não vazado. Tudo o que vai à imprensa já consta nos autos, e o sigilo só cai quando o juiz decide. Isso protege vocês, e protege o Keller.
      마를레니: 정확해요. 법적으로 기록해 두고 싶은 점이 있어요, 내용은 유출이 아니라 소송 절차로 공개되는 거예요. 언론에 가는 것은 모두 이미 기록에 들어 있고 비밀 해제는 판사가 결정할 때만 이뤄져요. 이건 여러분과 켈러를 보호해요.
 
 070. TADEU: Última verificação do kit: três pen drives lacrados com o hash, um com a doutora, um com a chefa, um comigo. Se um cair, os outros dois continuam. A senha do servidor está fragmentada em duas metades. O cronômetro marca nove da manhã. Estamos prontos.
-     타데우: 키트 마지막 점검이에요, 해시가 적힌 봉인된 USB 세 개, 검사님과 반장님과 제가 각각 하나씩. 하나가 떨어져도 두 개가 남아요. 서버 비밀번호는 두 반쪽으로 나뉘어 있고 타이머는 아침 9시예요. 준비됐어요.
+     타데우: 키트 마지막 점검이에요, 해시가 적힌 봉인된 USB 세 개, 검사님과 팀장님과 제가 각각 하나씩. 하나가 떨어져도 두 개가 남아요. 서버 비밀번호는 두 반쪽으로 나뉘어 있고 타이머는 아침 9시예요. 준비됐어요.
 
 ### 장면 6 — 브라질리아, 카이우의 집 발코니(일회용 단말), 수요일 05시 (아우바루에게 답하다)
 071. KAIO: Doutor Álvaro, aqui é Kaio Mendonça. Desculpe ligar tão cedo, mas o senhor me deu até o meio-dia, e eu prefiro responder agora, antes que o dia comece a me convencer do contrário. O senhor está me ouvindo bem?
@@ -289,7 +289,7 @@
      지역 본부장: 전부 아래 서랍에 있고 잠겨 있습니다. 열쇠는 방금 도착한 비서가 갖고 있어요. 그리고 말씀드릴 게 있습니다, 어젯밤 긴급하다며 8시 전에 서명하라고 지시하는 전화를 받았고 번호를 적어 뒀습니다.
 
 086. TADEU: Chefa, esse número é ouro. Se a doutora conseguir a quebra de sigilo da linha, a gente liga o telefonema ao Álvaro por duas camadas, e a defesa não tem como dizer que foi coincidência. Eu já estou rastreando o prefixo, e pelo meu palpite é de Manaus mesmo.
-     타데우: 반장님, 그 번호는 금이에요. 검사님이 회선 비밀 해제를 받으면 전화를 아우바루에게 두 겹으로 연결할 수 있고 변호인단은 우연이라고 말할 수 없어요. 접두번호를 추적 중인데 제 짐작엔 마나우스가 맞아요.
+     타데우: 팀장님, 그 번호는 금이에요. 검사님이 회선 비밀 해제를 받으면 전화를 아우바루에게 두 겹으로 연결할 수 있고 변호인단은 우연이라고 말할 수 없어요. 접두번호를 추적 중인데 제 짐작엔 마나우스가 맞아요.
 
 087. MARLENE: Senhor diretor, obrigada pela colaboração, e eu peço que o senhor anote tudo por escrito, com data e hora, e assine a declaração. Quanto à licença, ela está suspensa por decisão judicial, que o oficial vai ler em voz alta agora, à sua frente.
      마를레니: 본부장님, 협조에 감사드리며 모든 걸 날짜와 시간과 함께 서면으로 적고 진술서에 서명해 달라고 요청합니다. 허가서는 법원 결정으로 정지되었고 집행관이 지금 앞에서 소리 내어 읽을 겁니다.
@@ -309,18 +309,18 @@
 092. KAIO: Dona Iracema, eu agradeço de coração. A senhora guardou o mapa e a hora em que ele foi roubado. Hoje a hora virou prova, e a senhora virou a testemunha mais importante desta história. Eu prometo cuidar do seu papel até o último dia.
      카이우: 이라세마 할머니, 진심으로 감사드립니다. 할머니는 지도와 그것이 도난당한 시간을 보관하셨습니다. 오늘 그 시간이 증거가 되었고 할머니는 이 이야기에서 가장 중요한 증인이 되셨습니다. 마지막 날까지 할머니의 종이를 돌보겠다고 약속드립니다.
 
-### 장면 8 — 브라질리아, ABIN 청장실 앞 복도, 수요일 12시 30분 (청장의 뒤늦은 말과 아우바루 소식)
+### 장면 8 — 브라질리아, ABIN 국장실 앞 복도, 수요일 12시 30분 (국장의 뒤늦은 말과 아우바루 소식)
 093. OSMAR: Mendonça, um minuto. Eu acabei de receber a notícia de que a Polícia Federal cumpriu um mandado na casa do senhor Menezes, em Manaus, sem nenhum incidente. Ele foi levado para prestar depoimento, acompanhado de três advogados, e o rosto dele estava calmo, segundo me disseram.
      오스마르: 멘돈사, 잠깐. 방금 연방경찰이 마나우스의 메네자스 씨 집에서 아무 사고 없이 영장을 집행했다는 소식을 받았네. 변호사 세 명과 함께 진술하러 연행됐고 얼굴은 평온했다고 하더군.
 
 094. KAIO: Calmo, diretor? Isso me parece mais um aviso do que um alívio. Um homem que perde o mapa e continua calmo costuma ter outro mapa guardado numa gaveta que a gente ainda não abriu. O senhor concorda, ou eu estou vendo fantasma?
-     카이우: 평온했다고요, 청장님? 안심보다는 경고처럼 들립니다. 지도를 잃고도 평온한 사람은 우리가 아직 열지 않은 서랍에 다른 지도를 갖고 있는 경우가 많습니다. 동의하십니까, 아니면 제가 유령을 보는 겁니까?
+     카이우: 평온했다고요, 국장님? 안심보다는 경고처럼 들립니다. 지도를 잃고도 평온한 사람은 우리가 아직 열지 않은 서랍에 다른 지도를 갖고 있는 경우가 많습니다. 동의하십니까, 아니면 제가 유령을 보는 겁니까?
 
 095. OSMAR: Eu concordo, e foi por isso que eu vim até aqui, em vez de mandar um memorando. Mendonça, eu errei esta manhã. Eu tentei proteger a instituição fugindo da briga, e a instituição só se protege quando entra nela. Eu não costumo dar o braço a torcer, mas aqui estou.
      오스마르: 동의하네, 그래서 메모를 보내지 않고 직접 왔네. 멘돈사, 오늘 아침 내가 틀렸네. 싸움에서 도망쳐 기관을 지키려 했는데 기관은 싸움에 들어갈 때만 스스로를 지키네. 나는 잘 인정하지 않는 사람이지만 이렇게 와 있네.
 
 096. KAIO: Diretor, eu agradeço a coragem de dizer isso na frente do corredor inteiro. Eu não quero um pedido de desculpas, eu quero apoio para o que vem depois, porque a defesa do Menezes vai atacar a gravação, a cadeia de custódia e o meu nome em todos os jornais.
-     카이우: 청장님, 복도 전체 앞에서 그렇게 말씀하는 용기에 감사드립니다. 사과를 원하는 게 아니라 다음에 오는 일에 대한 지원을 원합니다, 메네자스 측 변호인단이 녹음, 증거 보관 기록, 제 이름을 모든 신문에서 공격할 테니까요.
+     카이우: 국장님, 복도 전체 앞에서 그렇게 말씀하는 용기에 감사드립니다. 사과를 원하는 게 아니라 다음에 오는 일에 대한 지원을 원합니다, 메네자스 측 변호인단이 녹음, 증거 보관 기록, 제 이름을 모든 신문에서 공격할 테니까요.
 
 097. OSMAR: Terá o meu apoio por escrito, com a minha assinatura, que eu mesmo vou levar ao Judiciário hoje à tarde. E mais: estou autorizando a criação de uma força-tarefa, comandada pela Helena, para investigar a ponta externa que o senhor mencionou ontem à noite no relatório.
      오스마르: 내 서명이 담긴 서면 지원을 받을 것이고 오늘 오후에 내가 직접 사법부에 가져가겠네. 그리고 어젯밤 보고서에서 자네가 언급한 대외 연결 고리를 조사하도록 엘레나가 지휘하는 태스크포스 창설을 승인하네.
@@ -332,7 +332,7 @@
      오스마르: 직감이고 어제 다른 나라 다른 기관의 동료와 나눈 통화 때문이네, 내가 그 얘기를 꺼내지 않았는데도 브라질이 나침반을 봤느냐고 묻더군. 나는 답하지 않았고 그는 끊었네. 생각해 볼 만한 일이야.
 
 100. KAIO: Vou pensar, diretor, e vou levar essa informação à Helena ainda hoje. Obrigado por ter dito. Pode ser que a bússola seja a pista que a gente procura, e que aponte pra algum lugar bem além do Amazonas.
-     카이우: 생각해 보겠습니다, 청장님, 오늘 중으로 엘레나 반장님께 전하겠습니다. 말씀해 주셔서 감사합니다. 그 나침반이 우리가 찾는 단서이고 아마존 훨씬 너머 어딘가를 가리킬 수도 있겠네요.
+     카이우: 생각해 보겠습니다, 국장님, 오늘 중으로 엘레나 팀장님께 전하겠습니다. 말씀해 주셔서 감사합니다. 그 나침반이 우리가 찾는 단서이고 아마존 훨씬 너머 어딘가를 가리킬 수도 있겠네요.
 
 ### 장면 9 — 브라질리아, 연방법원 로비와 기자회견장, 수요일 16시 (공개와 켈러의 화상 진술)
 101. MARLENE: Boa tarde a todos. Eu sou a procuradora Marlene Quintão, e antes de passar a palavra aos meus colegas, quero ler uma frase curta: "Hoje foram suspensos os efeitos de uma licença de quarenta e dois mil hectares, obtida mediante documentos falsificados e pressão sobre servidores públicos".
@@ -370,13 +370,13 @@
 
 ### 장면 10 — 브라질리아, 시내 술집 "Bar do Zé Mineiro", 수요일 21시 (마지막 허가서와 영어판 도장)
 112. TADEU: Gente, atenção, atenção! A cerveja sem álcool da chefe chegou, o chope do Kaio está tirando colarinho, e a minha porção de pastel de feira está vindo. Peço que, antes de comer, a gente faça um minuto de silêncio pelos meus antigos pés, que andaram dezessete horas.
-     타데우: 여러분, 주목해 주세요! 반장님의 무알코올 맥주가 왔고 카이우의 생맥주는 거품이 올라오고 제 장터 파스텔이 나오고 있어요. 먹기 전에 열일곱 시간을 걸은 제 옛 발을 위해 1분 묵념을 부탁드려요.
+     타데우: 여러분, 주목해 주세요! 팀장님의 무알코올 맥주가 왔고 카이우의 생맥주는 거품이 올라오고 제 장터 파스텔이 나오고 있어요. 먹기 전에 열일곱 시간을 걸은 제 옛 발을 위해 1분 묵념을 부탁드려요.
 
 113. HELENA: Eu aprovo o minuto de silêncio, desde que seja de verdade, e não "Tadeu fingindo que está calado". Aliás, o diretor Osmar me ligou às seis. Ele disse que o dossiê chegou às oito e meia da manhã, com dois minutos de atraso, e que ele ia perdoar por causa do resultado.
-     엘레나: 묵념은 찬성이야, 진짜여야지 "침묵하는 척하는 타데우"가 아니라. 그런데 오스마르 청장이 6시에 전화했어. 자료가 아침 8시 반에 2분 늦게 도착했지만 결과를 봐서 용서한다고 했어.
+     엘레나: 묵념은 찬성이야, 진짜여야지 "침묵하는 척하는 타데우"가 아니라. 그런데 오스마르 국장이 6시에 전화했어. 자료가 아침 8시 반에 2분 늦게 도착했지만 결과를 봐서 용서한다고 했어.
 
-114. KAIO: Dois minutos de atraso foi o tempo que o Tadeu levou pra encontrar o pen drive no fundo da mochila. Mas o diretor me ligou também, e disse uma coisa que eu não esperava: "Mendonça, às vezes é necessário que alguém corte na carne da instituição pra ela não apodrecer".
-     카이우: 2분 지각은 타데우가 배낭 바닥에서 USB를 찾는 데 걸린 시간이에요. 그런데 청장님이 저한테도 전화해서 뜻밖의 말을 했어요, "멘돈사, 때로는 기관이 썩지 않도록 누군가 기관의 살을 베어야 하네".
+114. KAIO: Dois minutos de atraso foi o tempo que o Tadeu levou pra encontrar o pen drive no fundo da mochila. Mas o diretor me ligou também, e disse uma coisa que eu não esperava: "Mendonça, às vezes é necessário que alguém corte na carne da instituição pra ela não apodrecer". Fiquei mudo no telefone, tá ligado? Eu não sabia se era elogio ou aviso.
+     카이우: 2분 지각은 타데우가 배낭 바닥에서 USB를 찾는 데 걸린 시간이에요. 그런데 국장님이 저한테도 전화해서 뜻밖의 말을 했어요, "멘돈사, 때로는 기관이 썩지 않도록 누군가 기관의 살을 베어야 하네". 전화기에 대고 말문이 막혔어요, 알죠? 칭찬인지 경고인지 몰랐거든요.
 
 115. HELENA: O Osmar fala bem, mas só depois que o placar está definido. Conheço bem esse tipo. Mesmo assim, ele abriu a porta pro Judiciário, e isso é mais do que muita gente teria feito. Brindemos, então, a uma instituição que tem os seus defeitos, mas aprende devagar.
      엘레나: 오스마르는 말을 잘하지만 점수가 정해진 뒤에야 해. 그런 유형을 잘 알아. 그래도 사법부에 문을 열어 줬고 많은 사람이 하지 않았을 일이야. 그러니 결함은 있지만 천천히 배우는 기관을 위해 건배하자.
@@ -391,7 +391,7 @@
      엘레나: 카이우, 소식 하나를 전해야 하는데 차분히 말하고 싶어. 마를레니 검사님이 두 시간 전에 지역 본부장 아래 서랍에 있던 최종 허가서 초안 원본 사진을 보냈어. 타데우, 노트북에서 그 파일을 열어.
 
 119. TADEU: Aberto, chefa. Foi a primeira vez que a gente vê as duas versões com a luz certa, em alta resolução, sem a sombra da foto de ontem. Aqui a versão em português, com o selo da Terra Nova, bússola e gótico. Aqui a versão em inglês, ao lado.
-     타데우: 열었어요, 반장님. 어제 사진의 그림자 없이 올바른 빛과 고해상도로 두 버전을 처음 보는 거예요. 여기 테라 노바 인장, 나침반과 고딕체가 있는 포르투갈어판이고 옆에 영어판이에요.
+     타데우: 열었어요, 팀장님. 어제 사진의 그림자 없이 올바른 빛과 고해상도로 두 버전을 처음 보는 거예요. 여기 테라 노바 인장, 나침반과 고딕체가 있는 포르투갈어판이고 옆에 영어판이에요.
 
 120. KAIO: Dá um zoom no selo da versão em inglês, Tadeu. Eu quero ver a palavra do centro, que em Genebra estava apagada, e que ontem estava só na metade. Se a foto está boa, a gente tem a resposta inteira, de uma vez só.
      카이우: 영어판 인장을 확대해 줘, 타데우. 가운데 단어를 보고 싶어, 제네바에서는 지워져 있었고 어제는 반만 있던 거. 사진이 좋으면 한꺼번에 완전한 답을 얻을 거야.
@@ -403,22 +403,22 @@
      엘레나: 아래쪽을 봐, 타데우, 더 작은 공증인 도장 말이야. 관할 코드이고 날짜는 4개월 전이야. 브라질 밖의 누군가가 이 허가서가 여기서 서명되기도 전에 이미 인정했다는 뜻이야. 몇 달 전부터 모든 걸 계획했어.
 
 123. KAIO: Então a Terra Nova não era o fim da linha, era só uma filial. Chefa, eu me lembro do que a senhora disse na terça de manhã: que o selo contaria uma história maior do que Manaus, do que o Brasil, do que o Álvaro. A senhora estava certa.
-     카이우: 그러니까 테라 노바는 종착점이 아니라 지점에 불과했군요. 반장님, 화요일 아침에 반장님이 하신 말이 기억나요, 인장이 마나우스보다, 브라질보다, 아우바루보다 더 큰 이야기를 들려줄 거라고요. 반장님이 맞았어요.
+     카이우: 그러니까 테라 노바는 종착점이 아니라 지점에 불과했군요. 팀장님, 화요일 아침에 팀장님이 하신 말이 기억나요, 인장이 마나우스보다, 브라질보다, 아우바루보다 더 큰 이야기를 들려줄 거라고요. 팀장님이 맞았어요.
 
 124. HELENA: Eu odeio estar certa nessas horas, Kaio. E, olha, preciso te dizer, em voz baixa, para que só os três ouçam: em outra língua, num outro continente, alguém carimbou o mesmo selo: MERIDIAN. O que a gente derrubou hoje foi o braço brasileiro de uma coisa que nem sabemos o tamanho.
      엘레나: 이럴 때 맞는 게 싫어, 카이우. 그리고 세 사람만 듣도록 낮은 목소리로 말해야겠어, 다른 언어로, 다른 대륙에서, 누군가 같은 인장에 도장을 찍었어, MERIDIAN. 오늘 우리가 무너뜨린 건 크기도 모르는 어떤 것의 브라질 지부였어.
 
 125. TADEU: Meridian. É um nome bonito pra uma coisa tão feia. Chefa, eu posso começar a rastrear já amanhã. Eu tenho o código do tabelião, a data, e o formato do selo, e eu aposto que existe outro cofre em outra Genebra, esperando alguém abrir.
-     타데우: 메리디안. 이렇게 추한 것치고는 예쁜 이름이네요. 반장님, 당장 내일부터 추적을 시작할 수 있어요. 공증인 코드, 날짜, 인장 형식이 있고 다른 제네바에 열어 줄 사람을 기다리는 또 다른 금고가 있을 거라고 장담해요.
+     타데우: 메리디안. 이렇게 추한 것치고는 예쁜 이름이네요. 팀장님, 당장 내일부터 추적을 시작할 수 있어요. 공증인 코드, 날짜, 인장 형식이 있고 다른 제네바에 열어 줄 사람을 기다리는 또 다른 금고가 있을 거라고 장담해요.
 
 126. KAIO: Então a gente vai atrás. Mas hoje não, Tadeu. Hoje eu quero fechar com chave de ouro: cerveja, pastel, e um telefonema pra minha mãe, que deve estar rezando o terço no sofá, esperando eu dizer que comi. Chefa, a senhora aguenta me ver chorar?
-     카이우: 그럼 쫓아가자. 하지만 오늘은 아니야, 타데우. 오늘은 맥주, 파스텔, 그리고 소파에서 묵주기도를 하며 내가 먹었다고 말해 주길 기다리실 엄마에게 전화로 멋지게 마무리하고 싶어. 반장님, 제가 우는 걸 보셔도 괜찮으세요?
+     카이우: 그럼 쫓아가자. 하지만 오늘은 아니야, 타데우. 오늘은 맥주, 파스텔, 그리고 소파에서 묵주기도를 하며 내가 먹었다고 말해 주길 기다리실 엄마에게 전화로 멋지게 마무리하고 싶어. 팀장님, 제가 우는 걸 보셔도 괜찮으세요?
 
 127. HELENA: Eu aguento, e eu mesma estou segurando a onda com a ponta dos dedos. Faz a ligação, e depois a gente vê o que o futuro nos reserva. Mas, Kaio, uma última coisa antes que você ligue. Eu fico orgulhosa de ter você na minha equipe.
      엘레나: 견딜 수 있어, 나도 손끝으로 간신히 버티고 있어. 전화해, 그 뒤에 미래가 우리에게 뭘 마련했는지 보자. 하지만 카이우, 전화하기 전에 마지막으로, 너를 우리 팀에 둔 게 자랑스러워.
 
 128. KAIO: Obrigado, chefa. A senhora me ensinou que heroísmo não tem cadeia de custódia, mas a gente fez a coisa certa com todos os papéis em ordem, e eu acho que isso é mais bonito. Agora, vou ligar. Alô, mãe? É o seu filho, e eu comi.
-     카이우: 감사합니다, 반장님. 영웅심에는 증거 보관 기록이 없다고 가르쳐 주셨지만 우리는 모든 서류를 순서대로 갖추고 옳은 일을 했고 그게 더 아름답다고 생각해요. 이제 전화할게요. 여보세요, 엄마? 아들이에요, 밥 먹었어요.
+     카이우: 감사합니다, 팀장님. 영웅심에는 증거 보관 기록이 없다고 가르쳐 주셨지만 우리는 모든 서류를 순서대로 갖추고 옳은 일을 했고 그게 더 아름답다고 생각해요. 이제 전화할게요. 여보세요, 엄마? 아들이에요, 밥 먹었어요.
 
 129. NEIDE: Graças a Deus, meu filho! Eu estava com o terço na mão, e já ia pro sétimo mistério. Vi o noticiário, e quase não acreditei, mas vi você passando atrás da doutora, de óculos escuros, igualzinho ao que você disse. Eu chorei na frente da vizinha inteira!
      네이지: 하느님 감사합니다, 얘야! 손에 묵주를 쥐고 있었고 벌써 일곱 번째 신비로 가던 참이었어. 뉴스를 봤는데 믿기 어려웠지만 네 말대로 선글라스를 쓴 네가 검사님 뒤로 지나가는 걸 봤어. 이웃 전체 앞에서 울었단다!
@@ -439,5 +439,5 @@
      카이우: 엄마, 내일 또 얘기해요, 이제 맥주잔을 들게요. 진실을 위하여, 이라세마 할머니를 위하여, 루이자를 위하여, 치주카 아틀레치쿠를 위하여, 그리고 모르는 채 내 인생 최고의 요원이었던 엄마를 위하여. 가자, 여러분, 건배, 내일 다시 시작하자.
 
 ## 이번 화 메모 (낭독하지 않음)
-- 복선: 영어판 허가서의 공증 인장 "MERIDIAN"(테라 노바 인장과 같은 도안, 4개월 전 외국 관할 공증), 아우바루가 걸었던 수요일 아침 서명 전화의 발신 번호(마나우스), 이카루의 "남쪽" 진술서, 켈러의 공개 진술, 청장 오스마르의 방관적 태도, 타데우의 "또 다른 금고" 추적 의지.
+- 복선: 영어판 허가서의 공증 인장 "MERIDIAN"(테라 노바 인장과 같은 도안, 4개월 전 외국 관할 공증), 아우바루가 걸었던 수요일 아침 서명 전화의 발신 번호(마나우스), 이카루의 "남쪽" 진술서, 켈러의 공개 진술, 국장 오스마르의 방관적 태도, 타데우의 "또 다른 금고" 추적 의지.
 - 다음 화로 이어지는 끈: 시즌 11 최종화(시리즈 피날레). 카이우는 진실을 택했고 테라 노바의 브라질 지부는 해체 국면에 들어갔다. 메리디안은 국경 너머의 더 큰 구조를 암시한다.

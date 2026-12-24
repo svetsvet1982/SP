@@ -71,8 +71,8 @@
      카이우: 31개 회사가 계좌 하나로요? 그건 우연이 아니라 깔때기네요. 합계가 얼마였어요?
 
 
-012. TADEU: Quatro milhões e duzentos mil dólares, em parcelas pequenas, nenhuma passa de cento e trinta mil, pra não acender o alarme dos bancos. O banco se chama Keller & Cie.
-     타데우: 420만 달러예요. 은행 경보가 울리지 않게 작은 단위로 쪼갰고, 13만을 넘는 건 없어요. 은행 이름은 켈러 앤 시에예요.
+012. TADEU: Quatro milhões e duzentos mil dólares, em parcelas pequenas, nenhuma passa de cento e cinquenta mil, pra não acender o alarme dos bancos. O banco se chama Keller & Cie.
+     타데우: 420만 달러예요. 은행 경보가 울리지 않게 작은 단위로 쪼갰고, 15만을 넘는 건 없어요. 은행 이름은 켈러 앤 시에예요.
 
 
 013. HELENA: O dono é o doutor Matthias Keller, cinquenta e sete anos, muito educado, muito discreto. Nunca foi acusado de nada, e é por isso mesmo que ele é perigoso.

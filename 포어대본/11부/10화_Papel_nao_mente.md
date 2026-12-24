@@ -168,11 +168,11 @@
 046. MARLENE: Sábado. Órgão público não emite licença de lavra em sábado, pelo menos não com protocolo normal. Anota como observação um.
      마를레니: 토요일이라. 공공기관은 토요일에 채굴 허가서를 발급하지 않아요, 적어도 정상 절차로는요. 관찰 1로 적어요.
 
-047. KAIO: Segunda observação: a licença é assinada por um diretor chamado Hamilton Lessa, só que o nome aparece com acento no cabeçalho e sem acento na linha da assinatura. Quem escreve o próprio nome não erra assim.
-     카이우: 두 번째 관찰은 허가서가 해밀턴 레사라는 국장 이름으로 서명됐는데 머리글에는 악센트가 있고 서명란에는 없다는 거예요. 자기 이름을 쓰는 사람은 그렇게 틀리지 않죠.
+047. KAIO: Segunda observação: a licença é assinada por um diretor chamado Jerônimo Lessa, só que o nome aparece com acento no cabeçalho, "Jerônimo", e sem acento na linha da assinatura, "Jeronimo". Quem escreve o próprio nome não erra assim.
+     카이우: 두 번째 관찰은 허가서가 제로니무 레사라는 국장 이름으로 서명됐는데 머리글에는 악센트가 있는 "Jerônimo"로, 서명란에는 악센트 없는 "Jeronimo"로 적혀 있다는 거예요. 자기 이름을 쓰는 사람은 그렇게 틀리지 않죠.
 
-048. MARLENE: Esse Hamilton existe. Foi diretor do órgão até o ano passado, e eu o conheci num inquérito. Um homem cuidadoso, quase chato, que conferia vírgula. Eu poria a mão no fogo por ele em questão de zelo com o papel.
-     마를레니: 그 해밀턴은 실제 인물이에요. 작년까지 기관 국장이었고 한 수사에서 만났어요. 쉼표까지 확인하던 조심스럽고 거의 까다로운 사람이었죠. 서류를 다루는 꼼꼼함만큼은 제가 보증해요.
+048. MARLENE: Esse Jerônimo existe. Foi diretor do órgão até o ano passado, e eu o conheci num inquérito. Um homem cuidadoso, quase chato, que conferia vírgula. Eu poria a mão no fogo por ele em questão de zelo com o papel.
+     마를레니: 그 제로니무는 허가 기관에 실제로 있던 사람이에요. 작년까지 기관 국장이었고 한 수사에서 만났어요. 쉼표까지 확인하던 조심스럽고 거의 까다로운 사람이었죠. 서류를 다루는 꼼꼼함만큼은 제가 보증해요.
 
 049. KAIO: Terceira: o círculo do carimbo tem a tinta idêntica em toda a volta, sem borda mais forte, e não encosta na assinatura. Parece mais uma imagem aplicada depois do que um carimbo batido na hora. No termo eu escrevo "parece", e a perícia diz se é.
      카이우: 세 번째는 도장 원의 잉크가 전체에 똑같고 가장자리가 진하지 않으며 서명에 닿지도 않는다는 거예요. 그 자리에서 찍은 도장보다는 나중에 덧붙인 이미지처럼 보여요. 조서에는 "보임"이라고 쓰고 맞는지는 감정이 말해 줘요.

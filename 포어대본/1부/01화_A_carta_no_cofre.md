@@ -97,8 +97,8 @@
 022. KAIO: Mãe, rezar um terço por causa de futebol é demais. Se Deus resolver ajudar o time, ele vai ter que cuidar de muita coisa antes.
      카이우: 엄마, 축구 때문에 묵주기도를 하는 건 너무하세요. 하느님이 우리 팀을 도와주시려면 그 전에 돌볼 게 엄청 많으실 거예요.
 
-023. NEIDE: Não fala assim, menino! Dona Cida, da igreja, rezou também, e a vizinha evangélica, a irmã Lúcia, disse que ia orar por nós. Todo mundo junto.
-     네이지: 그렇게 말하지 마, 이 녀석아! 성당의 시다 부인도 기도했고, 개신교 이웃인 루시아 자매는 우리를 위해 기도하겠다고 했어. 다 같이 한 거야.
+023. NEIDE: Não fala assim, menino! Dona Cida, da igreja, rezou também, e a vizinha evangélica, a irmã Marlí, disse que ia orar por nós. Todo mundo junto.
+     네이지: 그렇게 말하지 마, 이 녀석아! 성당의 시다 부인도 기도했고, 개신교 이웃인 말리 자매는 우리를 위해 기도하겠다고 했어. 다 같이 한 거야.
 
 024. KAIO: Olha só, o Azulão unindo católicos e evangélicos. Isso nem a política consegue fazer, mãe. É um milagre de verdade.
      카이우: 이것 좀 봐, 아줄랑이 가톨릭 신자와 개신교 신자를 하나로 만드네요. 그건 정치도 못 하는 일이에요, 엄마. 진짜 기적이네요.

@@ -131,8 +131,8 @@
 034. SIMONE: Aluno aplicado. Mas olha o detalhe da porta: tem uma câmera nova no canto de cima e uma segunda, bem escondida, dentro de um vaso de planta. Eu já fotografei as duas. Se o homem gostar de câmera, ele gosta de ficar vendo quem entra.
      시모니: 성실한 학생이네요. 하지만 문의 세부를 보세요. 위쪽 모서리에 새 카메라가 있고 화분 속에 잘 숨긴 두 번째가 있어요. 둘 다 찍어 놨어요. 이 남자가 카메라를 좋아한다면 누가 들어오는지 보는 걸 좋아한다는 뜻이죠.
 
-035. KAIO: Então eu vou entrar sorrindo, de cabeça levantada, como um comprador que não tem nada a esconder. Eu estou com a mala de dinheiro, com o documento do cavalheiro Mendonça, e com o estômago cheio de tacacá.
-     카이우: 그럼 숨길 것 없는 구매자처럼 웃으면서 고개를 들고 들어갈게요. 돈가방, 멘돈사 신사의 신분증, 그리고 타카카로 가득 찬 배를 갖고 있어요.
+035. KAIO: Então eu vou entrar sorrindo, de cabeça levantada, como um comprador que não tem nada a esconder. Eu estou com a mala de dinheiro, com o documento do cavalheiro Matos, e com o estômago cheio de tacacá.
+     카이우: 그럼 숨길 것 없는 구매자처럼 웃으면서 고개를 들고 들어갈게요. 돈가방, 마투스 신사의 신분증, 그리고 타카카로 가득 찬 배를 갖고 있어요.
 
 036. SIMONE: Uma última dica de quem já vigiou muita porta: não olhe pra câmera, nem pra cima, nem pra trás. Quem olha demais pra câmera parece culpado. Olhe só pra frente, como quem tem pressa de resolver a vida.
      시모니: 많은 문을 감시해 본 사람의 마지막 조언이에요. 카메라, 위, 뒤를 보지 마세요. 카메라를 너무 보는 사람은 죄지은 것처럼 보여요. 삶을 얼른 해결하려는 사람처럼 앞만 보세요.
@@ -151,11 +151,11 @@
 
 
 ### 장면 4 — 환전소 객장, 오후 (완데를레이가 카이우를 반갑게 맞이하고 사무실로 안내한다)
-041. WANDERLEI: Seja bem-vindo, meu amigo! Você deve ser o senhor Mendonça, o comprador do Rio. O Celso me ligou ontem falando maravilhas de você. Entre, entre, o café acabou de ficar pronto.
-     완데를레이: 어서 오세요, 친구! 멘돈사 씨, 리우에서 온 구매자시죠. 세우수가 어제 전화로 당신 칭찬을 하더군요. 들어오세요, 커피가 막 나왔어요.
+041. WANDERLEI: Seja bem-vindo, meu amigo! Você deve ser o senhor Matos, o comprador do Rio. O Celso me ligou ontem falando maravilhas de você. Engraçado, o senhor me lembra um consultor que o Capitão Beto levou ao cais esses dias, mas o Rio deve estar cheio de gente de cara parecida. Entre, entre, o café acabou de ficar pronto.
+     완데를레이: 어서 오세요, 친구! 마투스 씨, 리우에서 온 구매자시죠. 세우수가 어제 전화로 당신 칭찬을 하더군요. 그런데 며칠 전 부두에서 베투 선장이 데려온 컨설턴트가 생각나는군요. 리우엔 닮은 얼굴이 많은가 봅니다. 들어오세요, 커피가 막 나왔어요.
 
-042. KAIO: Muito prazer, seu Wanderlei. O senhor tem uma casa muito bonita. Eu vim de longe e confesso que estava com receio, porque nunca fiz negócio em Santarém.
-     카이우: 만나서 반갑습니다, 완데를레이 씨. 가게가 정말 멋지네요. 먼 길을 왔고 산타렝에서 거래해 본 적이 없어서 솔직히 걱정했어요.
+042. KAIO: Consultor? Já me confundiram com jogador de vôlei e com cantor de samba, seu Wanderlei, então eu aceito o elogio. Muito prazer, seu Wanderlei. O senhor tem uma casa muito bonita. Eu vim de longe e confesso que estava com receio, porque nunca fiz negócio em Santarém.
+     카이우: 컨설턴트요? 배구 선수와 삼바 가수로 오해받은 적도 있어요, 완데를레이 씨, 칭찬으로 받을게요. 만나서 반갑습니다, 완데를레이 씨. 가게가 정말 멋지네요. 먼 길을 왔고 산타렝에서 거래해 본 적이 없어서 솔직히 걱정했어요.
 
 043. WANDERLEI: Receio nenhum! Aqui todo mundo é de casa. Veja, a minha loja se chama Gomes e Filhos porque o meu pai começou, depois eu continuei, e agora os meus dois filhos trabalham comigo. Aquela foto na parede é do meu pai, nos anos oitenta.
      완데를레이: 걱정 마세요! 여기선 모두가 한 식구죠. 보세요, 가게 이름이 고메스 이 필류스인 건 아버지가 시작하고 내가 이었고 지금은 두 아들이 같이 일해서예요. 벽의 사진은 팔십 년대의 아버지고요.
@@ -163,11 +163,11 @@
 044. KAIO: Que bonito, uma empresa de família. Na minha família, o meu pai tinha uma loja de ferragens no subúrbio do Rio, e eu aprendi com ele que o nome da firma é a palavra do dono.
      카이우: 멋지네요, 가족 기업이라니. 우리 아버지는 리우 변두리에 철물점이 있었고 거기서 상호가 곧 주인의 약속이라는 걸 배웠어요.
 
-045. WANDERLEI: Pois é, a palavra do dono! Quem fala assim entende de negócio. Sente aqui, meu filho. Dona Fátima, traz o café e o pão de queijo. O senhor Mendonça veio de longe e precisa se sentir em casa.
-     완데를레이: 그렇죠, 주인의 약속! 그렇게 말하는 사람은 장사를 압니다. 여기 앉아요, 젊은이. 파치마 부인, 커피랑 치즈빵을 가져와요. 멘돈사 씨가 먼 길을 왔으니 편해야죠.
+045. WANDERLEI: Pois é, a palavra do dono! Quem fala assim entende de negócio. Sente aqui, meu filho. Dona Fátima, traz o café e o pão de queijo. O senhor Matos veio de longe e precisa se sentir em casa.
+     완데를레이: 그렇죠, 주인의 약속! 그렇게 말하는 사람은 장사를 압니다. 여기 앉아요, 젊은이. 파치마 부인, 커피랑 치즈빵을 가져와요. 마투스 씨가 먼 길을 왔으니 편해야죠.
 
-046. FÁTIMA: Pois não, seu Wanderlei. Bom dia, senhor Mendonça. O café está quente, e o pão de queijo é de ontem, mas eu esquentei no forno. Qualquer coisa, é só chamar.
-     파치마: 네, 완데를레이 씨. 안녕하세요, 멘돈사 씨. 커피는 뜨겁고 치즈빵은 어제 건데 오븐에 데웠어요. 필요하면 부르세요.
+046. FÁTIMA: Pois não, seu Wanderlei. Bom dia, senhor Matos. O café está quente, e o pão de queijo é de ontem, mas eu esquentei no forno. Qualquer coisa, é só chamar.
+     파치마: 네, 완데를레이 씨. 안녕하세요, 마투스 씨. 커피는 뜨겁고 치즈빵은 어제 건데 오븐에 데웠어요. 필요하면 부르세요.
 
 047. WANDERLEI: Dona Fátima é a minha mão direita. Trinta anos de casa, nunca errou uma conta. Se ela diz que o saldo é esse, é esse. Mas vamos jogar conversa fora um pouquinho antes do negócio, que negócio de estômago vazio dá azar.
      완데를레이: 파치마 부인은 제 오른팔이에요. 삼십 년 근속에 계산을 틀린 적이 없죠. 잔액이 이렇다고 하면 그런 거예요. 하지만 장사 전에 수다 좀 떨죠, 빈속 장사는 불운하거든요.
@@ -219,8 +219,8 @@
 062. KAIO: Claro, claro, e eu respeito. Eu só pergunto porque eu quero entender a que ponto eu estaria me expondo. Se eu vou comprar máquina de um fornecedor que o senhor conhece, eu preciso saber se o dinheiro é limpo.
      카이우: 물론이죠, 존중합니다. 제가 어느 정도로 노출될지 알고 싶어서 묻는 거예요. 선생님이 아는 공급업체의 기계를 사려면 돈이 깨끗한지 알아야 하거든요.
 
-063. WANDERLEI: Limpo como água de nascente! O senhor Mendonça vai pagar e eu vou emitir um recibo bonito, com carimbo e tudo. A gente trabalha com as melhores empresas do país, e também com alguns sócios do exterior que preferem ficar na sombra.
-     완데를레이: 샘물처럼 깨끗해요! 멘돈사 씨가 내시면 도장 찍힌 예쁜 영수증을 발행해 드립니다. 우리는 이 나라 최고 회사들과, 그림자에 머물기를 선호하는 몇몇 해외 파트너와 일해요.
+063. WANDERLEI: Limpo como água de nascente! O senhor Matos vai pagar e eu vou emitir um recibo bonito, com carimbo e tudo. A gente trabalha com as melhores empresas do país, e também com alguns sócios do exterior que preferem ficar na sombra.
+     완데를레이: 샘물처럼 깨끗해요! 마투스 씨가 내시면 도장 찍힌 예쁜 영수증을 발행해 드립니다. 우리는 이 나라 최고 회사들과, 그림자에 머물기를 선호하는 몇몇 해외 파트너와 일해요.
 
 064. KAIO: Sócios do exterior que preferem ficar na sombra. Interessante. Pra mim isso soa como um negócio grande, seu Wanderlei, e eu gosto de gente que pensa grande.
      카이우: 그림자에 머물기를 선호하는 해외 파트너라. 흥미롭네요. 제겐 큰 사업처럼 들려요, 완데를레이 씨, 저는 크게 생각하는 사람이 좋습니다.
@@ -236,11 +236,11 @@
 
 
 ### 장면 6 — 환전소 사무실, 이어서 (카이우가 돈다발의 띠지를 눈여겨보고 지구본 모양 표식을 발견한다)
-068. FÁTIMA: Aqui está, seu Wanderlei. A máquina nova, que conta mil notas por minuto. Posso começar com o maço do senhor Mendonça, ou o senhor prefere que eu comece pelo maço do depósito?
-     파치마: 여기 있어요, 완데를레이 씨. 분당 천 장을 세는 새 기계예요. 멘돈사 씨 다발부터 시작할까요, 아니면 입금 다발부터 할까요?
+068. FÁTIMA: Aqui está, seu Wanderlei. A máquina nova, que conta mil notas por minuto. Posso começar com o maço do senhor Matos, ou o senhor prefere que eu comece pelo maço do depósito?
+     파치마: 여기 있어요, 완데를레이 씨. 분당 천 장을 세는 새 기계예요. 마투스 씨 다발부터 시작할까요, 아니면 입금 다발부터 할까요?
 
-069. WANDERLEI: Comece pelo do depósito, que é de um cliente impaciente. Senhor Mendonça, olhe a velocidade. Isso aqui é a modernidade chegando no norte, e eu sou um homem que investe em tecnologia.
-     완데를레이: 입금 다발부터 하세요, 성급한 고객 거예요. 멘돈사 씨, 속도를 보세요. 북부에 오는 현대화예요, 저는 기술에 투자하는 사람이거든요.
+069. WANDERLEI: Comece pelo do depósito, que é de um cliente impaciente. Senhor Matos, olhe a velocidade. Isso aqui é a modernidade chegando no norte, e eu sou um homem que investe em tecnologia.
+     완데를레이: 입금 다발부터 하세요, 성급한 고객 거예요. 마투스 씨, 속도를 보세요. 북부에 오는 현대화예요, 저는 기술에 투자하는 사람이거든요.
 
 070. KAIO: Impressionante. A máquina parece uma metralhadora de papel. Dona Fátima, a senhora tem boa mão, nem olhou pra tela. Eu confesso que fico hipnotizado com isso.
      카이우: 인상적이네요. 기계가 종이 기관총 같아요. 파치마 부인, 솜씨가 좋으세요, 화면도 안 보셨네요. 이런 건 보고 있으면 최면에 걸려요.
@@ -257,8 +257,8 @@
 074. KAIO: Um globo com duas letras. Um T e um N, bem pequenininhos. Engraçado, o desenho parece de uma marca de papel, mas eu nunca vi igual em nenhum banco. Esse carimbo é de algum banco da região?
      카이우: 글자 두 개가 든 지구본이요. T와 N이 아주 작게 있네요. 재미있게도 종이 상표 같은데 어떤 은행에서도 이런 건 못 봤어요. 이 도장은 이 지역 은행 건가요?
 
-075. WANDERLEI: Ah, isso é um detalhe antigo. A cinta vem de um fornecedor de São Paulo, e o desenho foi escolha dele. Eu nem presto atenção, senhor Mendonça. Dona Fátima, guarde essa cinta com os outros maços, por favor.
-     완데를레이: 아, 그건 오래된 세부예요. 띠지는 상파울루 공급업체에서 오는데 그림은 그쪽 선택이죠. 저는 신경도 안 써요, 멘돈사 씨. 파치마 부인, 그 띠지를 다른 다발과 함께 보관해 주세요.
+075. WANDERLEI: Ah, isso é um detalhe antigo. A cinta vem de um fornecedor de São Paulo, e o desenho foi escolha dele. Eu nem presto atenção, senhor Matos. Dona Fátima, guarde essa cinta com os outros maços, por favor.
+     완데를레이: 아, 그건 오래된 세부예요. 띠지는 상파울루 공급업체에서 오는데 그림은 그쪽 선택이죠. 저는 신경도 안 써요, 마투스 씨. 파치마 부인, 그 띠지를 다른 다발과 함께 보관해 주세요.
 
 076. KAIO: Claro, claro. Foi só curiosidade de comprador, eu olho tudo, tenho essa mania. Minha mulher diz que eu leio até rótulo de xampu no banho.
      카이우: 물론이죠. 구매자의 호기심일 뿐이에요, 뭐든 보는 버릇이 있어서요. 아내는 제가 샤워하면서 샴푸 라벨까지 읽는다고 해요.
@@ -298,8 +298,8 @@
 087. KAIO: Claro. Aqui está a mala. Cem mil reais em notas de cem, com a cinta do banco, como o senhor pediu. Eu só peço que o senhor confirme na máquina na minha frente, pra evitar mal-entendido depois.
      카이우: 물론이죠. 여기 가방입니다. 요청하신 대로 은행 띠지가 둘린 백 헤알권 십만 헤알이에요. 나중에 오해가 없게 제 앞에서 기계로 확인해 주시길 부탁해요.
 
-088. WANDERLEI: Excelente cuidado. Dona Fátima, conte o dinheiro do senhor Mendonça na frente dele. E depois, o senhor me assina esta ficha de cadastro, só pra a casa ficar em ordem. Tem nome, CPF e endereço.
-     완데를레이: 훌륭한 신중함이에요. 파치마 부인, 멘돈사 씨 돈을 그분 앞에서 세어 주세요. 그리고 이 가입 카드에 서명해 주세요, 가게가 질서를 갖추도록요. 이름, CPF, 주소가 있어요.
+088. WANDERLEI: Excelente cuidado. Dona Fátima, conte o dinheiro do senhor Matos na frente dele. E depois, o senhor me assina esta ficha de cadastro, só pra a casa ficar em ordem. Tem nome, CPF e endereço.
+     완데를레이: 훌륭한 신중함이에요. 파치마 부인, 마투스 씨 돈을 그분 앞에서 세어 주세요. 그리고 이 가입 카드에 서명해 주세요, 가게가 질서를 갖추도록요. 이름, CPF, 주소가 있어요.
 
 089. KAIO: Sem problema, mas o meu endereço no Rio é de escritório, porque eu moro de aluguel e mudo muito. Pode ser o do meu sócio, que é fixo?
      카이우: 문제없어요, 하지만 리우 주소는 사무실 거예요, 세 들어 살아서 자주 옮기거든요. 고정된 동업자 주소를 써도 될까요?
@@ -318,8 +318,8 @@
 
 
 ### 장면 8 — 환전소 문 앞과 카페, 오후 늦게 (면담을 마친 카이우가 시모니와 만나 관찰한 것을 정리한다)
-094. WANDERLEI: Foi um prazer, senhor Mendonça. Volte na quinta, com a proposta pronta, e eu te apresento a um amigo que entende muito de equipamento. Leve um pãozinho pra viagem, que o pão de queijo daqui é o melhor da cidade.
-     완데를레이: 즐거웠습니다, 멘돈사 씨. 목요일에 제안서를 준비해서 다시 오세요, 장비를 잘 아는 친구를 소개해 드리죠. 여행 가시면서 먹을 빵을 가져가세요, 이 집 치즈빵이 시에서 제일 맛있어요.
+094. WANDERLEI: Foi um prazer, senhor Matos. Volte na quinta, com a proposta pronta, e eu te apresento a um amigo que entende muito de equipamento. Leve um pãozinho pra viagem, que o pão de queijo daqui é o melhor da cidade.
+     완데를레이: 즐거웠습니다, 마투스 씨. 목요일에 제안서를 준비해서 다시 오세요, 장비를 잘 아는 친구를 소개해 드리죠. 여행 가시면서 먹을 빵을 가져가세요, 이 집 치즈빵이 시에서 제일 맛있어요.
 
 095. KAIO: Muito obrigado, seu Wanderlei. Eu volto na quinta. Fica com Deus, e dá um abraço na Dona Fátima por mim.
      카이우: 정말 감사합니다, 완데를레이 씨. 목요일에 다시 올게요. 하느님과 함께하시고, 파치마 부인께 제 안부 전해 주세요.
@@ -412,14 +412,14 @@
 123. KAIO: Uma agência de modelos recebendo dinheiro de um câmbio do Pará. Eu confesso que não consigo imaginar a ligação, mas eu consigo imaginar um jeito de descobrir: chegar perto, como cliente, com uma história boa.
      카이우: 파라 환전소에서 돈을 받는 모델 에이전시라니. 어떤 연결인지 상상이 안 되지만 알아낼 방법은 상상돼요. 구미가 당기는 이야기를 가진 고객으로 가까이 가는 거죠.
 
-124. HELENA: A gente vai chegar perto, mas com outro nome. Hoje você viaja pra São Paulo, e o Tadeu monta a sua história de cobertura enquanto você voa. Você não entra lá como Mendonça, e nem como funcionário de ninguém.
-     엘레나: 가까이 갈 거예요, 하지만 다른 이름으로요. 오늘 상파울루로 가고, 비행 중에 타데우가 당신의 위장 이야기를 만들 거예요. 멘돈사로도, 누구의 직원으로도 들어가지 않아요.
+124. HELENA: A gente vai chegar perto, mas com outro nome. Hoje você viaja pra São Paulo, e o Tadeu monta a sua história de cobertura enquanto você voa. Você não entra lá como Matos, e nem como funcionário de ninguém.
+     엘레나: 가까이 갈 거예요, 하지만 다른 이름으로요. 오늘 상파울루로 가고, 비행 중에 타데우가 당신의 위장 이야기를 만들 거예요. 마투스로도, 누구의 직원으로도 들어가지 않아요.
 
 125. KAIO: Entendido. E a quinta-feira, com o Wanderlei? A gente cancela? Eu prometi que voltaria com a proposta, e ele é um homem que não esquece promessa.
      카이우: 알겠습니다. 완데를레이와의 목요일은요? 취소하나요? 제안서를 들고 다시 오겠다고 약속했고 그는 약속을 잊지 않는 사람이에요.
 
-126. HELENA: Não cancela, mas quem vai é a delegada Simone, com um agente à paisana, se passando por assistente do senhor Mendonça. Você precisa sair de cena antes de ele fazer perguntas demais sobre o seu passado.
-     엘레나: 취소하지 않지만 시모니 경감님이 사복 요원과 함께 멘돈사 씨의 비서 역할로 가요. 그가 당신의 과거에 대해 질문을 너무 많이 하기 전에 당신은 무대에서 빠져야 해요.
+126. HELENA: Não cancela, mas quem vai é a delegada Simone, com um agente à paisana, se passando por assistente do senhor Matos. Você precisa sair de cena antes de ele fazer perguntas demais sobre o seu passado.
+     엘레나: 취소하지 않지만 시모니 경감님이 사복 요원과 함께 마투스 씨의 비서 역할로 가요. 그가 당신의 과거에 대해 질문을 너무 많이 하기 전에 당신은 무대에서 빠져야 해요.
 
 127. KAIO: Faz sentido. Eu me despeço do Capitão Beto agora, e vou pro aeroporto, rumo a São Paulo, com a mala vazia e a cabeça cheia. Ele me deu uma bota de presente, e eu quero devolver com um bilhete.
      카이우: 말이 되네요. 지금 베투 선장님께 작별 인사를 하고 가방은 비고 머릿속은 가득 찬 채로 상파울루행 공항으로 갈게요. 장화를 선물로 받았는데 쪽지를 써서 돌려드리고 싶어요.

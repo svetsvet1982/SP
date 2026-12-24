@@ -375,8 +375,8 @@
 114. LUÍZA: Entendido. Eu vou dizer que ele está bem, que não é mentira, e que liga quando puder, que é a parte que eu mais quero que seja verdade. Boa noite, Dona Helena.
      루이자: 알겠어요. 잘 있다고 하겠어요, 거짓말이 아니니까요, 그리고 가능할 때 전화한다고, 그 부분이 가장 진짜이길 바라는 말이에요. 안녕히 주무세요, 팀장님.
 
-115. TADEU: Chefa, tô aqui com o relógio do interruptor. Faltam treze horas pra primeira camada vencer. Eu simulei três cenários, e em dois deles a gente tem que decidir até segunda-feira à meia-noite. Quero saber a sua posição antes de ir dormir um pouco.
-     타데우: 팀장님, 스위치 시계를 보고 있어요. 첫 번째 층이 만료될 때까지 13시간 남았어요. 세 가지 시나리오를 돌렸는데 둘은 월요일 자정까지 결정해야 해요. 잠깐 자러 가기 전에 팀장님 입장을 알고 싶어요.
+115. TADEU: Chefa, tô aqui com o relógio do interruptor. Faltam onze horas, no horário de Brasília, pra primeira camada vencer. Eu simulei três cenários, e em dois deles a gente tem que decidir até segunda-feira à meia-noite. Quero saber a sua posição antes de ir dormir um pouco.
+     타데우: 팀장님, 스위치 시계를 보고 있어요. 첫 번째 층이 만료될 때까지 브라질리아 시간으로 11시간 남았어요. 세 가지 시나리오를 돌렸는데 둘은 월요일 자정까지 결정해야 해요. 잠깐 자러 가기 전에 팀장님 입장을 알고 싶어요.
 
 116. HELENA: A minha posição é que a gente não vai liberar nada enquanto o Kaio estiver sob guarda dele. Mas eu também não quero que o relógio passe sem plano. Prepara uma versão do pacote com as páginas mais fracas, as que não incriminam ninguém e não identificam o Mbala.
      엘레나: 제 입장은 카이우가 그의 감시 아래 있는 동안 아무것도 공개하지 않는다는 거예요. 하지만 계획 없이 시계가 지나가는 것도 원치 않아요. 가장 약한 쪽들, 아무도 연루시키지 않고 음발라를 식별하지 못하는 쪽들로 패키지 한 판을 준비해요.
@@ -433,14 +433,14 @@
 133. KAIO: Uma pessoa que eu conheço? Sargento, o senhor acabou de dizer uma coisa que não era pra dizer. Eu vou fingir que não ouvi, mas vou dormir pensando nisso.
      카이우: 제가 아는 사람이요? 하사님, 방금 하지 말아야 할 말을 하셨어요. 못 들은 척하겠지만 그 생각을 하며 잘 겁니다.
 
-134. FILOMENO: Faça de conta que eu só trouxe a manta, senhor. Boa noite, e que Deus lhe guarde, mesmo nesta casa sem brasão.
-     필로메누: 담요만 가져온 걸로 하세요, 선생님. 안녕히 주무세요, 이 문장 없는 집에서도 하느님이 지켜 주시기를.
+134. FILOMENO: Faça de conta que eu só trouxe a manta, senhor. O hino chama-se "Guarda a Porta", e cantam-no nas igrejas daqui desde antes da guerra. Boa noite, e que Deus lhe guarde, mesmo nesta casa sem brasão.
+     필로메누: 담요만 가져온 걸로 하세요, 선생님. 그 찬송가 이름은 '문을 지켜라'이고 전쟁 전부터 이곳 교회에서 불러 왔습니다. 안녕히 주무세요, 이 문장 없는 집에서도 하느님이 지켜 주시기를.
 
 135. KAIO: Boa noite, Filomeno. E obrigado pelo nome do hino, mesmo que eu nunca o tenha ouvido antes desta noite.
      카이우: 안녕히 주무세요, 필로메누. 찬송가 이름을 알려 줘서 고마워요, 오늘 밤 이전엔 들어 본 적이 없더라도요.
 
-136. KAIO: Terça-feira, dezoito. Faltam dez horas pro interruptor. A minha mãe está a rezar, a Luíza está a falar de História com o Ícaro, e o coronel está a esperar que eu quebre. Eu não vou quebrar, nem que seja por teimosia.
-     카이우: 화요일, 18일이 다가온다. 스위치까지 10시간 남았다. 어머니는 기도하고 계시고, 루이자는 이카루와 역사 이야기를 하고, 대령은 내가 꺾이길 기다린다. 나는 꺾이지 않을 거야, 고집 때문이라도.
+136. KAIO: Terça-feira, dezoito, duas da manhã aqui. Pelo horário de Brasília, que é quatro horas atrás, faltam dez horas pro interruptor. A minha mãe está a rezar, a Luíza está a falar de História com o Ícaro, e o coronel está a esperar que eu quebre. Eu não vou quebrar, nem que seja por teimosia.
+     카이우: 화요일, 18일 새벽 두 시. 여기보다 네 시간 늦은 브라질리아 시간으로 스위치까지 10시간 남았다. 어머니는 기도하고 계시고, 루이자는 이카루와 역사 이야기를 하고, 대령은 내가 꺾이길 기다린다. 나는 꺾이지 않을 거야, 고집 때문이라도.
 
 ## 이번 화 메모 (낭독하지 않음)
 - 복선: 간수 필로메누의 "문장 없는 제복, 4년 근속, 소속을 밝히지 않는 시설"과 이네스가 확인한 "공식 교정시설 목록에 없는 주소"(시설의 소유 주체는 아직 확정하지 않음). 자카리아스가 이네스의 말실수로 "멘돈사" 신원을 확정했다고 주장(진위 미확인)하고, 리스본 호텔 403호·헤나투 카마르구 예약·알파마 카페 만남을 서류로 안다는 점(누출 경로 미확정, 레안드루 페라스 신분 노출과 함께 조사 대상). 오레스치스가 엘레나와 비상계획을 함께 검토하는 위치, 이카루가 루이자 곁에 와 있는 점(가족 장면, 가벼운 언급). 필로메누의 "내일 이네스가 카이우가 아는 사람을 데려온다"는 누설.

@@ -299,8 +299,8 @@
 088. KAIO: Então o boletim diz que o serviço estava cem por cento pronto e o senhor viu a obra a zero por cento. É uma diferença que se paga com dinheiro público.
      카이우: 그러니까 보고서는 공정이 100퍼센트 끝났다고 하는데 마르쿠스 씨는 현장이 0퍼센트인 걸 보셨군요. 그 차이는 공금으로 지불됩니다.
 
-089. MARCOS: Exatamente. E tem mais um detalhe, que é o que realmente me tirou o sono. Uma das minutas fala de uma reunião em Riad na semana que vem, com um sócio saudita chamado Karim.
-     마르쿠스: 정확해요. 그리고 제 잠을 정말 앗아 간 세부 사항이 하나 더 있어요. 한 계약 초안에 다음 주 리야드 회의가 언급돼 있는데, 카림이라는 사우디 파트너와 하는 거예요.
+089. MARCOS: Exatamente. E tem mais um detalhe, que é o que realmente me tirou o sono. Uma das minutas fala de uma reunião em Riad na semana que vem, com o tal Karim, o sócio saudita que apareceu na videoconferência de sexta.
+     마르쿠스: 정확해요. 그리고 제 잠을 정말 앗아 간 세부 사항이 하나 더 있어요. 한 계약 초안에 다음 주 리야드 회의가 언급돼 있는데, 지난 금요일 화상 회의에 나온 그 사우디 파트너 카림과 하는 거예요.
 
 090. KAIO: Obrigado por contar. Agora guarde o celular e vá pra casa pelo caminho de sempre, com a pasta preta. Em duas horas eu mando uma mensagem comum, falando de futebol, e você responde normalmente.
      카이우: 말씀 고맙습니다. 이제 휴대전화는 넣고 늘 가던 길로, 검은 가방 들고 집에 가세요. 두 시간 뒤에 축구 얘기를 하는 평범한 메시지를 보낼 테니 평소처럼 답하세요.
@@ -334,11 +334,11 @@
 099. HELENA: Ótimo trabalho, Júlia. Agora escutem com atenção: nós temos indícios fortes, mas ainda não temos o elo que liga o papel falso a uma pessoa com nome e sobrenome. Sem esse elo, é só um arquivo suspeito.
      엘레나: 잘했어요, 줄리아. 이제 잘 들어요. 강한 정황은 있지만 위조 문서를 이름과 성이 있는 사람과 잇는 고리는 아직 없습니다. 그 고리 없이는 의심스러운 파일일 뿐이에요.
 
-100. KAIO: O elo pode estar em Riad. O Marcos disse que a minuta fala de uma reunião com um sócio saudita chamado Karim, e que a Alvorada vai mandar um diretor pra assinar alguma coisa.
-     카이우: 고리는 리야드에 있을 수 있어요. 마르쿠스가 초안에 카림이라는 사우디 파트너와의 회의가 나온다고 했고, 알보라다가 서명하러 이사 한 명을 보낸다고 했어요.
+100. KAIO: O elo pode estar em Riad. O Marcos disse que a minuta fala de uma reunião com o Karim, aquele da videoconferência, e que a Alvorada vai mandar um diretor pra assinar alguma coisa.
+     카이우: 고리는 리야드에 있을 수 있어요. 마르쿠스가 초안에 화상 회의에 나왔던 그 카림과의 회의가 나온다고 했고, 알보라다가 서명하러 이사 한 명을 보낸다고 했어요.
 
-101. TADEU: Karim Al-Nasser, cinquenta anos, empresário de Riad. Eu já olhei, ele aparece em dois consórcios de infraestrutura e numa empresa de fachada em Dubai. Tudo muito bem arrumado, bem demais.
-     타데우: 카림 알나세르, 50세, 리야드 사업가예요. 이미 찾아봤는데 인프라 컨소시엄 두 곳과 두바이의 껍데기 회사에 이름이 올라 있어요. 전부 너무 말끔하게, 지나치게 정리돼 있어요.
+101. TADEU: Karim Al-Nasser, cinquenta anos, empresário de Riad. Desde a videoconferência eu venho olhando, ele aparece em dois consórcios de infraestrutura e numa empresa de fachada em Dubai. Tudo muito bem arrumado, bem demais.
+     타데우: 카림 알나세르, 50세, 리야드 사업가예요. 화상 회의 뒤로 계속 살펴봤는데 인프라 컨소시엄 두 곳과 두바이의 껍데기 회사에 이름이 올라 있어요. 전부 너무 말끔하게, 지나치게 정리돼 있어요.
 
 102. HELENA: Bem arrumado demais, igual a uma mesa sem migalha. Eu gosto da imagem, Tadeu. Vou ligar pra Brasília central e pedir autorização, porque se o Kaio for a Riad, ele não vai como Kaio.
      엘레나: 너무 말끔하다, 부스러기 없는 식탁처럼. 그 비유 마음에 드네요, 타데우. 본부에 전화해서 승인을 요청할게요. 카이우가 리야드에 간다면 카이우로 가진 않을 테니까요.

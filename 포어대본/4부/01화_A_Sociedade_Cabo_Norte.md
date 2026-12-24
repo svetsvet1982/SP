@@ -88,8 +88,8 @@
 020. TADEU: Sem sombra de dúvida. E tem mais: o sócio se chama Reginaldo Pacheco, setenta e um anos, aposentado, mora numa casa simples em Ceilândia e nunca declarou renda alta.
      타데우: 의심의 여지가 없지. 더 있어. 대표 이름은 헤지나우두 파셰쿠, 일흔한 살, 은퇴자, 세일란지아의 소박한 집에 살고 소득을 많이 신고한 적도 없어.
 
-021. KAIO: Um aposentado de setenta e um anos como único administrador de uma empresa de segurança. Parece que alguém emprestou o nome dele.
-     카이우: 일흔한 살 은퇴자가 경호 회사의 단독 대표라니. 누가 그분 이름을 빌린 것 같네.
+021. KAIO: Um aposentado de setenta e um anos como único administrador de uma sociedade que movimenta tanto dinheiro. Parece que alguém emprestou o nome dele.
+     카이우: 일흔한 살 은퇴자가 그렇게 큰돈이 오가는 회사의 단독 대표라니. 누가 그분 이름을 빌린 것 같네.
 
 022. TADEU: É o que a gente chama de "laranja", e o mais bonito é que ele provavelmente nem sabe. Assinatura de gente assim costuma ser pedida em troca de um favor pequeno.
      타데우: 그게 이른바 '명의 대여자'지. 제일 기가 막힌 건 본인은 아마 모른다는 거고. 이런 사람들 서명은 보통 작은 부탁의 대가로 받아 내거든.

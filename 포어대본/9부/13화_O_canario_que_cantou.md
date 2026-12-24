@@ -1,7 +1,7 @@
 # 9부 13화 — O canário que cantou (카나리아 함정)
 
 > **표기 정보 (낭독하지 않음)**
-> - 무대: 브라질리아 ABIN 본부 4번 회의실·구내 카페·옥상·카이우의 숙소(전화) · 시점/날짜: 9부 3막 시작, 거점 붕괴 후 열흘째 되는 주의 월~수요일
+> - 무대: 브라질리아 ABIN 본부 4번 회의실·구내 카페·옥상·카이우의 숙소(전화) · 시점/날짜: 9부 3막 시작, 거점 붕괴 후 몇 주째 되는 주의 월~수요일
 > - 등장인물: KAIO, HELENA, TADEU, JÚLIA, DR. FAUSTO BRANDÃO, ORESTES, DONA NEIDE(전화), 단역 ROGÉRIO LACERDA(문서보관과장), CLEIDE MOURA(부국장)
 > - 난이도: B1~B2 · 첩보 기술: 카나리아 함정(canary trap) — 같은 문서를 수신자마다 단어 하나씩 다르게 만들어 두고, 유출된 문구로 누가 새었는지 가려낸다 · 일상 대화 장면: 장면 3(구내 점심, 구어체 리듬·정치 농담), 장면 7(어머니와 전화, 축구·종교)
 > - 말투·방언 포인트: 엘레나는 미나스 말투(uai, trem, nó), 타데우는 페르남부쿠 말투(oxente, visse?, arretado), 카이우는 카리오카(caraca, pô, bora, tá ligado). 파우스투는 격식체, 오레스치스는 온화한 격언조.
@@ -25,9 +25,9 @@
 
 ## 대본
 
-### 장면 1 — 브라질리아 ABIN 본부, 4번 회의실, 월요일 아침 (거점이 무너진 뒤 열흘, 엘레나가 팀을 소집한다)
-001. HELENA: Bom dia. Fechem a porta, desliguem os celulares e deixem tudo dentro da caixa. Faz dez dias que a Casa de Vidro, no Lago Norte, caiu, e até hoje ninguém me explicou como a Terra Nova chegou lá antes da gente. E antes de tudo: sim, eu estou de volta à minha cadeira.
-     엘레나: 좋은 아침. 문 닫고, 휴대폰은 전부 꺼서 상자에 넣어요. 라구 노르치의 유리 집이 무너진 지 열흘인데, 테라 노바가 우리보다 먼저 거기 도착한 이유를 아직 아무도 설명 못 했어요. 그리고 먼저 말해 두죠. 네, 저는 제 자리로 돌아왔어요.
+### 장면 1 — 브라질리아 ABIN 본부, 4번 회의실, 월요일 아침 (거점이 무너진 지 몇 주, 엘레나가 팀을 소집한다)
+001. HELENA: Bom dia. Fechem a porta, desliguem os celulares e deixem tudo dentro da caixa. Faz semanas que a Casa de Vidro, no Lago Norte, caiu, e até hoje ninguém me explicou como a Terra Nova chegou lá antes da gente. E antes de tudo: sim, eu estou de volta à minha cadeira.
+     엘레나: 좋은 아침. 문 닫고, 휴대폰은 전부 꺼서 상자에 넣어요. 라구 노르치의 유리 집이 무너진 지 몇 주가 지났는데, 테라 노바가 우리보다 먼저 거기 도착한 이유를 아직 아무도 설명 못 했어요. 그리고 먼저 말해 두죠. 네, 저는 제 자리로 돌아왔어요.
 
 002. KAIO: Dona Helena, a senhora não imagina o alívio. Em Londres, quando o doutor Fausto abriu o envelope e disse que a versão B era da sua mesa, eu pensei que a gente tinha perdido a chefe justamente quando mais precisava dela.
      카이우: 엘레나 팀장님, 얼마나 안심되는지 모르실 거예요. 런던에서 파우스투 박사가 봉투를 열고 B 버전이 팀장님 책상 것이라고 했을 때, 가장 필요한 순간에 팀장님을 잃었다고 생각했어요.
@@ -241,8 +241,8 @@
 070. ORESTES: Meu filho, não faça essa cara de funeral. Eu estou há trinta e cinco anos neste prédio e já vi mais memorandos do que passarinhos na Esplanada. Lê com calma, que a pressa é inimiga da perfeição e amiga do erro de digitação.
      오레스치스: 얘야, 장례식 같은 표정 짓지 마라. 이 건물에서 삼십오 년을 보내면서 에스플라나다의 새보다 많은 메모를 봤단다. 천천히 읽어라, 서두름은 완벽의 적이고 오타의 친구야.
 
-071. KAIO: Sim, senhor Orestes. Eu estava só pensando que esta é a primeira vez em dez dias que a gente se reúne com todo mundo na mesma sala, e que isso já seria uma boa notícia se não fosse uma reunião de segurança.
-     카이우: 네, 오레스치스 선배님. 열흘 만에 처음으로 모두 같은 방에 모였다는 걸 생각하고 있었어요. 보안 회의만 아니었다면 그것만으로도 좋은 소식이었을 텐데요.
+071. KAIO: Sim, senhor Orestes. Eu estava só pensando que esta é a primeira vez em semanas que a gente se reúne com todo mundo na mesma sala, e que isso já seria uma boa notícia se não fosse uma reunião de segurança.
+     카이우: 네, 오레스치스 선배님. 몇 주 만에 처음으로 모두 같은 방에 모였다는 걸 생각하고 있었어요. 보안 회의만 아니었다면 그것만으로도 좋은 소식이었을 텐데요.
 
 072. ROGÉRIO: Pronto, li o documento e assinei. Só quero registrar que eu acho estranho um memorando falar de um depósito, ou um armazém, ou sei lá o que, como se a gente estivesse montando uma loja de material de construção.
      호제리우: 됐습니다, 읽고 서명했어요. 다만 메모가 창고인지 보관소인지 뭔지를 이야기하는 게 건축자재상을 차리는 것 같아 이상하다는 건 기록해 두겠습니다.

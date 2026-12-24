@@ -133,17 +133,17 @@
 035. KAIO: Mãe, eu acordei por trabalho, sem nenhum amor envolvido, além do que eu tenho pela Luíza. Comi uma banana e um pão com queijo, e a senhora acordou por quê? A pressão está boa?
      카이우: 엄마, 일 때문에 일어났어요, 루이자에 대한 사랑 말고는 사랑이 낀 건 없어요. 바나나랑 치즈 빵을 먹었고요. 엄마는 왜 일찍 일어났어요? 혈압은 괜찮아요?
 
-036. NEIDE: A pressão está ótima, graças a Deus. Eu acordei por causa do rádio. Ontem à noite a Dona Lourdes bateu na minha porta de novo, muito assustada, com um áudio no celular dizendo que o candidato Heitor aceitou dinheiro de empresa.
-     네이지: 혈압은 좋아, 하느님 덕분에. 라디오 때문에 일어났어. 어제 밤에 로우르지스 부인이 또 놀라서 우리 집 문을 두드렸어. 휴대폰에 후보 에이토르가 기업 돈을 받았다는 음성이 있다고.
+036. NEIDE: A pressão está ótima, graças a Deus. Eu acordei por causa do rádio. Ontem à noite a Dona Cida bateu na minha porta de novo, muito assustada, com um áudio no celular dizendo que o candidato Heitor aceitou dinheiro de empresa.
+     네이지: 혈압은 좋아, 하느님 덕분에. 라디오 때문에 일어났어. 어제 밤에 시다 부인이 또 놀라서 우리 집 문을 두드렸어. 휴대폰에 후보 에이토르가 기업 돈을 받았다는 음성이 있다고.
 
 037. KAIO: Eu imaginava. Esse áudio tem circulado, e posso lhe dizer, mãe, com a tranquilidade de quem trabalha com isso, que não existe motivo para a senhora acreditar. Ele ainda está sendo analisado, mas há indícios fortes de que é falso.
      카이우: 짐작했어요. 그 음성이 돌고 있고, 이 일을 하는 사람으로서 말하는데 엄마가 믿을 이유는 없어요. 아직 분석 중이지만 가짜라는 강한 정황이 있어요.
 
-038. NEIDE: Foi o que eu disse a ela! Eu falei: "Lourdes, escuta, o meu filho, que é do governo e entende dessas coisas de comércio, me falou que muita coisa que a gente recebe é invenção." Eu usei o seu nome, desculpa, mas era para acalmar.
-     네이지: 내가 그렇게 말했어! "로우르지스, 들어요, 정부에서 일하고 상업 쪽을 아는 내 아들이 우리가 받는 많은 게 지어낸 거라고 했어요." 네 이름을 썼어, 미안, 하지만 진정시키려고 한 거야.
+038. NEIDE: Foi o que eu disse a ela! Eu falei: "Cida, escuta, o meu filho, que é do governo e entende dessas coisas de comércio, me falou que muita coisa que a gente recebe é invenção." Eu usei o seu nome, desculpa, mas era para acalmar.
+     네이지: 내가 그렇게 말했어! "시다, 들어요, 정부에서 일하고 상업 쪽을 아는 내 아들이 우리가 받는 많은 게 지어낸 거라고 했어요." 네 이름을 썼어, 미안, 하지만 진정시키려고 한 거야.
 
-039. KAIO: Tudo bem, mãe, só não conta mais nada sobre o meu trabalho, tá? E o que a Dona Lourdes disse depois disso? Ela ainda estava com medo?
-     카이우: 괜찮아요, 엄마, 다만 내 일에 대해 더 말하지는 마세요, 아시죠? 그리고 로우르지스 부인은 그 뒤에 뭐라고 했어요? 아직 무서워했어요?
+039. KAIO: Tudo bem, mãe, só não conta mais nada sobre o meu trabalho, tá? E o que a Dona Cida disse depois disso? Ela ainda estava com medo?
+     카이우: 괜찮아요, 엄마, 다만 내 일에 대해 더 말하지는 마세요, 아시죠? 그리고 시다 부인은 그 뒤에 뭐라고 했어요? 아직 무서워했어요?
 
 040. NEIDE: Um pouco. Mas ela me disse uma coisa linda. Disse que o pastor dela, que é um homem muito bom, falou no culto de domingo que antes de repassar qualquer mensagem a gente deve respirar e perguntar: "Isso é verdade? É bom? É necessário?"
      네이지: 조금은. 그런데 아름다운 말을 했어. 아주 좋은 분인 그분 목사님이 일요일 예배에서 메시지를 전달하기 전에 숨을 쉬고 "이게 사실인가? 선한가? 필요한가?"를 물으라고 했대.
@@ -151,14 +151,14 @@
 041. KAIO: Esse pastor disse isso? Que beleza, mãe. Qual é o nome dele? A igreja é aqui perto, no seu bairro, ou fica em outra parte do Rio?
      카이우: 그 목사님이 그렇게 말했다고요? 멋지네요, 엄마. 이름이 뭐예요? 교회는 가까이, 엄마 동네에 있어요, 아니면 리우의 다른 곳에 있어요?
 
-042. NEIDE: Fica na rua de trás, uma igrejinha pequena. Eu não sei o nome do pastor, mas a Lourdes disse que a mensagem veio de uma rede de pastores, e que o dele resolveu parar de repassar. Parece que existem muitos pastores assim, meu filho.
-     네이지: 뒷길에 있는 작은 교회야. 목사님 이름은 모르지만 로우르지스 말로는 메시지가 목사 네트워크에서 왔고 그 목사님은 전달을 멈추기로 했대. 그런 목사님들이 많은 것 같아, 아들.
+042. NEIDE: Fica na rua de trás, uma igrejinha pequena. Eu não sei o nome do pastor, mas a Cida disse que a mensagem veio de uma rede de pastores, e que o dele resolveu parar de repassar. Parece que existem muitos pastores assim, meu filho.
+     네이지: 뒷길에 있는 작은 교회야. 목사님 이름은 모르지만 시다 말로는 메시지가 목사 네트워크에서 왔고 그 목사님은 전달을 멈추기로 했대. 그런 목사님들이 많은 것 같아, 아들.
 
 043. KAIO: Isso me alegra, mãe, porque às vezes a gente só ouve falar de quem erra e esquece de quem acerta. A senhora vai à missa hoje? Segunda não tem missa, mas tem novena, né?
      카이우: 기쁜 소식이네요, 엄마. 가끔 잘못하는 사람 얘기만 듣고 잘하는 사람은 잊거든요. 오늘 미사 가세요? 월요일엔 미사는 없지만 구일기도는 있잖아요?
 
-044. NEIDE: Tem novena às sete da noite, e eu levo um bolo de laranja para a Lourdes, que está precisando. A fé da gente é diferente, mas o café é o mesmo. Eu rezo por você, por essa eleição e pelo Azulão, nessa ordem.
-     네이지: 저녁 7시에 구일기도가 있고 로우르지스한테 오렌지 케이크를 가져가려고 해. 믿음은 다르지만 커피는 같지. 널 위해, 이번 선거를 위해, 아줄랑을 위해 그 순서로 기도할게.
+044. NEIDE: Tem novena às sete da noite, e eu levo um bolo de laranja para a Cida, que está precisando. A fé da gente é diferente, mas o café é o mesmo. Eu rezo por você, por essa eleição e pelo Azulão, nessa ordem.
+     네이지: 저녁 7시에 구일기도가 있고 시다한테 오렌지 케이크를 가져가려고 해. 믿음은 다르지만 커피는 같지. 널 위해, 이번 선거를 위해, 아줄랑을 위해 그 순서로 기도할게.
 
 045. KAIO: Eu fico honrado de estar antes do Azulão, mãe. Mas, falando sério, não deixa a senhora meter os pés pelas mãos com essas mensagens, tá? Antes de repassar qualquer coisa, me liga, e eu confirmo.
      카이우: 아줄랑보다 앞이라니 영광이에요, 엄마. 하지만 진지하게 말하는데 이런 메시지로 엄마가 일을 서두르다 망치지 않게 하세요, 아시겠죠? 뭐든 전달하기 전에 전화하시면 제가 확인해 줄게요.

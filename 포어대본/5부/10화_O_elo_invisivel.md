@@ -79,8 +79,8 @@
 018. KAIO: Comi, mãe, comi sim. Tomei café com pão na chapa e um suco, e agora estou indo para o aeroporto, que a viagem de trabalho começa hoje. A senhora já tomou o remédio da pressão?
      카이우: 먹었어요, 엄마, 먹었다니까요. 빵 구운 거에 커피랑 주스 마셨고, 지금 공항 가는 길이에요. 출장이 오늘 시작이거든요. 엄마는 혈압약 드셨어요?
 
-019. NEIDE: Tomei, tomei. Mas escuta, eu preciso te contar uma coisa que me deixou chateada. A Dona Lourdes, minha vizinha da igreja evangélica aqui do lado, aquela que me traz bolo de fubá, chegou ontem chorando na minha porta.
-     네이지: 먹었어, 먹었어. 그런데 들어 봐, 속상한 얘기가 있어. 옆집 개신교회 다니는 로우르지스 부인, 옥수수 케이크 갖다 주던 그 이웃 있잖니. 어제 우리 집 문 앞에서 울면서 오더라.
+019. NEIDE: Tomei, tomei. Mas escuta, eu preciso te contar uma coisa que me deixou chateada. A Dona Cida, minha vizinha da igreja evangélica aqui do lado, aquela que me traz bolo de fubá, chegou ontem chorando na minha porta.
+     네이지: 먹었어, 먹었어. 그런데 들어 봐, 속상한 얘기가 있어. 옆집 개신교회 다니는 시다 부인, 옥수수 케이크 갖다 주던 그 이웃 있잖니. 어제 우리 집 문 앞에서 울면서 오더라.
 
 020. KAIO: Chorando por quê, mãe? Aconteceu alguma coisa com ela ou com a família dela? Pode me contar tudo, eu ainda tenho uns quarenta minutos de trânsito pela frente.
      카이우: 왜 울었는데요, 엄마? 그분이나 가족한테 무슨 일 있었어요? 다 말씀해 보세요. 가는 길에 교통 체증으로 아직 사십 분은 남았어요.
@@ -91,8 +91,8 @@
 022. KAIO: Caraca, mãe, isso não tem pé nem cabeça. Nenhum candidato fecha igreja nenhuma. Mas eu entendo o susto dela, porque a mensagem vem com tanta certeza que a pessoa nem pensa em duvidar.
      카이우: 세상에, 엄마, 그건 말이 안 돼요. 어떤 후보도 교회를 닫지 못해요. 그래도 놀란 마음은 이해해요. 메시지가 워낙 확신에 차 있어서 의심할 생각도 못 하게 되거든요.
 
-023. NEIDE: Foi o que eu falei. Eu convidei ela para sentar, tomamos um café, e eu disse: "Lourdes, eu vou à missa no domingo e o padre Juvenal nunca falou que ninguém ia fechar a minha igreja, então por que fecharia a sua?"
-     네이지: 내가 그렇게 말했지. 앉으라고 해서 커피를 같이 마셨고, 이렇게 말했어. "로우르지스, 난 일요일마다 미사에 가는데 신부님이 우리 성당 닫는다는 말은 한 번도 안 하셨어요. 그런데 왜 댁 교회를 닫겠어요?"
+023. NEIDE: Foi o que eu falei. Eu convidei ela para sentar, tomamos um café, e eu disse: "Cida, eu vou à missa no domingo e o padre Juvenal nunca falou que ninguém ia fechar a minha igreja, então por que fecharia a sua?"
+     네이지: 내가 그렇게 말했지. 앉으라고 해서 커피를 같이 마셨고, 이렇게 말했어. "시다, 난 일요일마다 미사에 가는데 신부님이 우리 성당 닫는다는 말은 한 번도 안 하셨어요. 그런데 왜 댁 교회를 닫겠어요?"
 
 024. KAIO: Isso foi muito bonito, mãe. A senhora tem mais jeito para esse trabalho do que muito agente que eu conheço. Ela se acalmou depois?
      카이우: 정말 훌륭했어요, 엄마. 엄마는 제가 아는 웬만한 요원보다 이 일에 소질이 있네요. 그분은 그 뒤에 진정됐어요?
