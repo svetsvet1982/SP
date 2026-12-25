@@ -5,7 +5,7 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 5화 · 서사 기능: 정치권 연결
 > - 배경: 2025년 6월 · 마라냥 내륙, 인구 9천 명의 가상 소도시 São Lázaro do Itapecuru — 「완공된」 시립병원 부지(오후 2시) → 시청 시장실(오후 4시) → 병원 부지의 경비 초소(밤 21시) → 같은 초소, Henrique의 휴대폰 통화(밤 22시) → 시내 유일한 여관 「Pousada Itapecuru」 방(밤 23시)
-> - 등장인물: Raimundo(오토바이 택시 기사, 가상), Henrique, Valdomiro(시장, 가상), Bento(공사 현장 경비원, 가상), Flávio Mesquita(브라질리아 로비스트, 전화, 가상), Débora(플립폰), Nanda(전화)
+> - 등장인물: Josué(오토바이 택시 기사, 가상), Henrique, Valdomiro(시장, 가상), Bento(공사 현장 경비원, 가상), Flávio Mesquita(브라질리아 로비스트, 전화, 가상), Débora(플립폰), Nanda(전화)
 > - 반영 현안: P3 (「Emendas Pix」 — 사업계획·감독 없이 지자체 계좌로 직접 꽂히는 의원 예산 · 비밀 예산의 후신)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내(낭독 예외 2회: 04·77번 턴). 낭독 턴은 30단어 이내.
@@ -21,50 +21,50 @@
 
 ### 도입 — São Lázaro do Itapecuru, 시립병원 부지, 오후 2시
 
-01. RAIMUNDO: Chegou, doutor. O hospital é aqui.
-    하이문두: 도착했어요, 선생님. 병원이 여기예요.
+01. JOSUÉ: Chegou, doutor. O hospital é aqui.
+    조주에: 도착했어요, 선생님. 병원이 여기예요.
 
 02. HENRIQUE: Aqui onde? Isso é um terreno baldio.
     엔히키: 여기 어디요? 그냥 공터잖아요.
 
-03. RAIMUNDO: É o hospital, rapaz. Olha a placa.
-    하이문두: 병원 맞다니까요. 저 간판 보세요.
+03. JOSUÉ: É o hospital, rapaz. Olha a placa.
+    조주에: 병원 맞다니까요. 저 간판 보세요.
 
 04. HENRIQUE: (lendo) "Hospital Municipal de São Lázaro do Itapecuru. Obra concluída. Emenda 2024/917. Oito vírgula quatro milhões de reais."
     엔히키: (읽으며) "상라자루두이타페쿠루 시립병원. 공사 완료. 의원 예산 2024/917호. 840만 헤알."
 
-05. RAIMUNDO: Concluída. Tá escrito. Placa não mente.
-    하이문두: 완료. 쓰여 있잖아요. 간판은 거짓말 안 해요.
+05. JOSUÉ: Concluída. Tá escrito. Placa não mente.
+    조주에: 완료. 쓰여 있잖아요. 간판은 거짓말 안 해요.
 
 06. HENRIQUE: A placa não mente. Quem pinta a placa, sim.
     엔히키: 간판은 거짓말 안 하죠. 간판 칠한 사람이 하지.
 
-07. RAIMUNDO: Ó as cabras do Seu Bento. São as únicas pacientes.
-    하이문두: 저기 벤투 아저씨네 염소들. 유일한 환자들이에요.
+07. JOSUÉ: Ó as cabras do Seu Bento. São as únicas pacientes.
+    조주에: 저기 벤투 아저씨네 염소들. 유일한 환자들이에요.
 
 08. HENRIQUE: Quantas pessoas moram em São Lázaro?
     엔히키: 상라자루엔 몇 명이 살아요?
 
-09. RAIMUNDO: Nove mil e pouco. Contando os que foram pra São Paulo.
-    하이문두: 9천 조금 넘어요. 상파울루로 떠난 사람까지 쳐서.
+09. JOSUÉ: Nove mil e pouco. Contando os que foram pra São Paulo.
+    조주에: 9천 조금 넘어요. 상파울루로 떠난 사람까지 쳐서.
 
 10. HENRIQUE: E quando alguém adoece, vai pra onde?
     엔히키: 누가 아프면 어디로 가요?
 
-11. RAIMUNDO: Pra Codó. Duas horas de estrada, se a estrada deixar e se chover pouco.
-    하이문두: 코도로요. 길이 허락하고 비가 덜 오면 두 시간 걸려요.
+11. JOSUÉ: Pra Codó. Duas horas de estrada, se a estrada deixar e se chover pouco.
+    조주에: 코도로요. 길이 허락하고 비가 덜 오면 두 시간 걸려요.
 
 12. HENRIQUE: E se não der tempo?
     엔히키: 시간이 모자라면요?
 
-13. RAIMUNDO: Aí vai pro cemitério. Esse ficou pronto. Inauguraram ano passado.
-    하이문두: 그럼 묘지로 가죠. 그건 다 지었어요. 작년에 개장했고.
+13. JOSUÉ: Aí vai pro cemitério. Esse ficou pronto. Inauguraram ano passado.
+    조주에: 그럼 묘지로 가죠. 그건 다 지었어요. 작년에 개장했고.
 
 14. HENRIQUE: Também com emenda?
     엔히키: 그것도 의원 예산으로요?
 
-15. RAIMUNDO: Com emenda, com banda e com o deputado cortando a fita.
-    하이문두: 예산에, 밴드에, 테이프 자르는 의원님까지 다 있었죠.
+15. JOSUÉ: Com emenda, com banda e com o deputado cortando a fita.
+    조주에: 예산에, 밴드에, 테이프 자르는 의원님까지 다 있었죠.
 
 ### 장면 1 — 시청 시장실, 오후 4시
 
@@ -178,8 +178,8 @@
 51. BENTO: Quem vem lá? Aqui é propriedade da Alvorada!
     벤투: 거기 누구요? 여긴 알보라다 땅이오!
 
-52. HENRIQUE: Calma, Seu Bento. Sou o paulista. O Raimundo me trouxe.
-    엔히키: 진정하세요, 벤투 씨. 상파울루에서 온 사람이에요. 하이문두가 데려다줬어요.
+52. HENRIQUE: Calma, Seu Bento. Sou o paulista. O Josué me trouxe.
+    엔히키: 진정하세요, 벤투 씨. 상파울루에서 온 사람이에요. 조주에가 데려다줬어요.
 
 53. BENTO: O do fundo? Que comprou a firma?
     벤투: 그 펀드 양반? 회사 산다는?

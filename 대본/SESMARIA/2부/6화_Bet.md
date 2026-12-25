@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 6화 · 서사 기능: 기자 아군 재합류 · 대중문화 축
-> - 배경: 2025년 6월 하순 · Higienópolis, Marcela의 아파트 현관(토요일 오전) → Avenida Brigadeiro Faria Lima, Sesmaria Capital 타워 앞 인도(월요일 낮 12시) → Vila Leopoldina, 인플루언서 Dudu Lance의 스튜디오(오후 4시) → 같은 스튜디오, 매니저 난입(오후 5시) → Luísa의 차 안(저녁 7시) → Mooca, Henrique의 아파트(밤 22시)
+> - 배경: 2025년 6월 둘째 주 · Higienópolis, Marcela의 아파트 현관(토요일 오전) → Avenida Brigadeiro Faria Lima, Sesmaria Capital 타워 앞 인도(월요일 낮 12시) → Vila Leopoldina, 인플루언서 Dudu Lance의 스튜디오(오후 4시) → 같은 스튜디오, 매니저 난입(오후 5시) → Luísa의 차 안(저녁 7시) → Mooca, Henrique의 아파트(밤 22시)
 > - 등장인물: Dudu Lance(베팅 인플루언서, 가상), Henrique, Bia, Luísa, Paty(Dudu의 매니저, 가상)
 > - 반영 현안: P14 (온라인 베팅 붐 · 미성년자 베팅 · 인플루언서 「제휴」 계약과 자금세탁 의혹)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)

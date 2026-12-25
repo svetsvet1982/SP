@@ -106,7 +106,7 @@
 28. NANDA: Ficou quieto? Então é mais. Trinta e cinco.
     난다: 조용해졌네? 그럼 더 비싼 거네. 3만 5천.
 
-29. HENRIQUE: Quinze. E eu te devo um favor, caso tu precise de um araponga.
+29. HENRIQUE: Quinze. E eu te devo um favor, caso você precise de um araponga.
     엔히키: 만 5천. 그리고 네가 첩보원이 필요할 때를 위해 빚 하나 지는 걸로.
 
 30. NANDA: Favor de araponga vale quanto no mercado?

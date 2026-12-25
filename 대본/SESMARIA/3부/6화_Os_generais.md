@@ -221,8 +221,8 @@
 66. HÉLIO: País dividido pede ordem. E quem traz a ordem, com ou sem liminar, decide a eleição.
     엘리우: 갈라진 나라는 질서를 원하네. 그리고 질서를 가져오는 자가, 가처분이 있든 없든, 선거를 결정하지.
 
-67. PAIVA: Bah, Hélio. Isso é loucura. Se descobrirem, nós vamos ser julgados por isso também.
-    파이바: 바, 엘리우. 미친 짓이야. 들키면 우린 이것 때문에도 재판받을 거라고.
+67. PAIVA: Meu Deus, Hélio. Isso é loucura. Se descobrirem, nós vamos ser julgados por isso também.
+    파이바: 맙소사, 엘리우. 미친 짓이야. 들키면 우린 이것 때문에도 재판받을 거라고.
 
 68. HÉLIO: Nós já estamos sendo julgados. Que diferença faria mais um processo?
     엘리우: 우린 이미 재판받고 있네. 재판 하나 더 늘어난다고 무슨 차이가 있겠나?

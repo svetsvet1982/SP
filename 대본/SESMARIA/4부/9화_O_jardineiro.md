@@ -418,7 +418,7 @@
      엔히키: 또 조용해지셨네요.
 
 130. OTÁVIO: Não é um sim. É pena. Você ainda acha que eu tenho o botão, como se fosse um homem só.
-     오타비우: 긍정이 아니야. 연민이지. 넌 아직 내가 버튼을 쥐고 있다고 생각하는구나. 혼자인 사람인 것처럼.
+     오타비우: "그렇다"는 게 아니야. 연민이지. 넌 아직 내가 버튼을 쥐고 있다고 생각하는구나. 혼자인 사람인 것처럼.
 
 131. HENRIQUE: Quem tem?
      엔히키: 그럼 누가 쥐고 있죠?
