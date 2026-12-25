@@ -90,7 +90,7 @@
     데보라: 오타비우가 세스마리아를 지휘한다고 확인했죠. 녹음 있어요? 아니면 판사가 받아 줄 만한 거라도?
 
 23. HENRIQUE: Não. Celular desligado. E ele sabia que estava desligado; se eu tivesse gravado, ele teria falado outra coisa.
-    엔히키: 아니. 휴대폰은 꺼져 있었어. 그 사람도 알고 있었지. 내가 녹음했으면 다른 말을 했을 거야.
+    엔히키: 아니요. 휴대폰은 꺼져 있었어요. 그 사람도 알고 있었죠. 내가 녹음했으면 다른 말을 했을 거예요.
 
 24. DÉBORA: Então, pra justiça, é conversa de parque. Sem isso, nenhum juiz me daria mandado.
     데보라: 그럼 법적으로는 공원 잡담이에요. 그것 없이는 어떤 판사도 영장을 안 내줘요.
@@ -168,7 +168,7 @@
     데보라: 거의라고 했잖아요. 그래서요? 시위를 취소시켜요? 아니면 누구 더 좋은 생각 있어요?
 
 49. HENRIQUE: A gente pede. Ela não vai aceitar, mesmo que a gente mostre o vídeo.
-    엔히키: 부탁은 해 보자. 영상을 보여 줘도 그분은 안 받아들일 거야.
+    엔히키: 부탁은 해 보죠. 영상을 보여 줘도 그분은 안 받아들일 거예요.
 
 50. DÉBORA: Então pede de um jeito que ela aceite. Prazo: meio-dia.
     데보라: 그럼 받아들이게 부탁해요. 기한: 정오.
@@ -286,13 +286,13 @@
     데보라: 창고는 비었어요. 휘발유 냄새랑 새 페인트 냄새. 어제 뭘 칠한 것처럼.
 
 87. HENRIQUE: Tinta de quê?
-    엔히키: 무슨 페인트?
+    엔히키: 무슨 페인트요?
 
 88. DÉBORA: Vermelho urucum, preto jenipapo, em lata de spray. Pintura indígena de fábrica, pra enganar quem olha de longe.
     데보라: 우루쿰 빨강, 제니파푸 검정. 스프레이 캔이에요. 공장제 원주민 문양. 멀리서 보는 사람 속이려고.
 
 89. HENRIQUE: E esse senhor na rede?
-    엔히키: 그럼 해먹에 누워 있는 저 양반은?
+    엔히키: 그럼 해먹에 누워 있는 저 양반은요?
 
 90. RAIMUNDO: Ninguém tá dormindo, não. Eu sou o vigia. Quem são vocês?
     하이문두: 자는 사람 없어요. 내가 경비예요. 당신들 누구요?
@@ -447,16 +447,16 @@
      루이자: 난 도카스에 있을게, 카메라 들고. 무슨 일이 생기면 그 영상이 나가기 전에 누가 했는지 보여 줄게.
 
 140. NANDA: Eu tô no perfil agendado. Se postar um segundo antes, eu derrubo, mesmo que eles percebam.
-     난다: 난 예약 계정 붙잡고 있을게. 1초라도 먼저 올라오면 내려 버릴 거야. 눈치채더라도.
+     난다: 난 예약 계정 붙잡고 있을게요. 1초라도 먼저 올라오면 내려 버릴 거예요. 눈치채더라도.
 
 141. HENRIQUE: E eu fico na Docas, onde o Ivan vai querer assistir, porque ele sempre assiste.
-     엔히키: 그리고 난 도카스에 있을게. 이반이 구경하고 싶어 할 곳. 그놈은 늘 구경하거든.
+     엔히키: 그리고 난 도카스에 있을게요. 이반이 구경하고 싶어 할 곳. 그놈은 늘 구경하거든요.
 
 142. DÉBORA: Ninguém confirmou que o Ivan vai estar lá.
      데보라: 이반이 거기 온다고 확인된 건 없어요.
 
 143. HENRIQUE: Ele sempre fica pra ver. O peixeiro viu ele no cais, esperando, sem pressa. Ninguém espera se não quiser ver o final.
-     엔히키: 그놈은 늘 남아서 봐. 생선 장수가 봤잖아. 부두에서 서두르지도 않고 기다리던 걸. 결말을 보고 싶지 않으면 아무도 안 기다려.
+     엔히키: 그놈은 늘 남아서 봐요. 생선 장수가 봤잖아요. 부두에서 서두르지도 않고 기다리던 걸. 결말을 보고 싶지 않으면 아무도 안 기다려요.
 
 144. NANDA: Tio... espera. Uma coisa não fecha. O peso.
      난다: 아저씨…… 잠깐만. 하나가 안 맞아. 무게.

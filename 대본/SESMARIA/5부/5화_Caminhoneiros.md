@@ -444,7 +444,7 @@
      데보라: 엔히키, 번호판. 클레베르 단타스 명의예요. 상파울루주 경찰 전 중사.
 
 138. HENRIQUE: Unidade?
-     엔히키: 소속은?
+     엔히키: 소속은요?
 
 139. DÉBORA: ROTA. Foi expulso em 2015, depois de três inquéritos. Apelido: Cobra.
      데보라: ROTA. 수사 세 건 끝에 2015년에 쫓겨났어요. 별명: 코브라.

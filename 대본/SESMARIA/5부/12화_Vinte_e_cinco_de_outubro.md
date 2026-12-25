@@ -449,7 +449,7 @@
      데보라: 대법관이 당신 협조를 받아들였어요. 재판은 3월로 잡혔어요.
 
 141. HENRIQUE: Março. Sempre março. Parece que esse mês me persegue.
-     엔히키: 3월이라. 늘 3월이네. 그 달이 날 쫓아다니는 것 같아.
+     엔히키: 3월이라. 늘 3월이네요. 그 달이 날 쫓아다니는 것 같아요.
 
 142. DONA KEIKO: Delegada, fica pra jantar. Tem missoshiru e peixe, e seria falta de educação recusar.
      도나 케이코: 수사관님, 저녁 먹고 가요. 된장국이랑 생선 있어요. 거절하면 실례예요.

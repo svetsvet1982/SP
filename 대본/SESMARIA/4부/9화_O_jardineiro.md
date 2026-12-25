@@ -26,31 +26,31 @@
     데보라: 혼자 들어가겠다는 거죠. 사실이에요?
 
 02. HENRIQUE: Fato. A mensagem dizia "sozinho". E dizia "meu filho", como se nada tivesse acontecido nesses anos todos.
-    엔히키: 팩트. 메시지에 "혼자"라고 했어. 그리고 "얘야"라고. 그동안 아무 일도 없었던 것처럼.
+    엔히키: 팩트. 메시지에 "혼자"라고 했어요. 그리고 "얘야"라고요. 그동안 아무 일도 없었던 것처럼.
 
 03. DÉBORA: Só uma pessoa te chama assim.
     데보라: 당신을 그렇게 부르는 사람은 한 명뿐이죠.
 
 04. HENRIQUE: Só uma pessoa me chamou assim a vida inteira, mesmo quando eu preferia que não chamasse.
-    엔히키: 평생 나를 그렇게 부른 사람은 하나뿐이야. 내가 그러지 않기를 바랄 때도.
+    엔히키: 평생 나를 그렇게 부른 사람은 하나뿐이에요. 내가 그러지 않기를 바랄 때도.
 
 05. DÉBORA: Eu tenho dois agentes na Cidade Velha, a dez minutos daí, caso você precise de alguém.
     데보라: 시다지 벨랴에 요원 둘 있어요. 거기서 10분 거리. 혹시 누가 필요하면.
 
 06. HENRIQUE: Ele sabe disso. Deve saber até o nome dos dois, e o que eles comeram no almoço.
-    엔히키: 그 사람도 알아. 둘 이름까지 알걸. 점심에 뭘 먹었는지도.
+    엔히키: 그 사람도 알아요. 둘 이름까지 알걸요. 점심에 뭘 먹었는지도.
 
 07. DÉBORA: Então pra que ir?
     데보라: 그럼 왜 가요?
 
 08. HENRIQUE: Porque ele quer falar. E quem quer falar sempre entrega alguma coisa, por mais que tente esconder.
-    엔히키: 그 사람이 말하고 싶어 하니까. 말하고 싶은 사람은 아무리 숨기려 해도 늘 뭔가를 흘려.
+    엔히키: 그 사람이 말하고 싶어 하니까요. 말하고 싶은 사람은 아무리 숨기려 해도 늘 뭔가를 흘려요.
 
 09. DÉBORA: Ou quer te tirar do tabuleiro. Prova: o vídeo da sua filha, que alguém fez questão de espalhar.
     데보라: 아니면 당신을 판에서 치우려는 거거나. 증거: 누군가 굳이 퍼뜨린 당신 딸 영상.
 
 10. HENRIQUE: O vídeo é o convite, Débora. Ninguém manda convite pra matar; se quisesse, já teria feito.
-    엔히키: 그 영상이 초대장이야, 데보라. 죽이려는 사람은 초대장 안 보내. 그럴 생각이었으면 벌써 했겠지.
+    엔히키: 그 영상이 초대장이에요, 데보라. 죽이려는 사람은 초대장 안 보내요. 그럴 생각이었으면 벌써 했겠죠.
 
 11. DÉBORA: Prazo: uma hora. Depois eu entro, com ou sem mandado, e não quero que você me impeça.
     데보라: 기한: 한 시간. 그 뒤엔 영장이 있든 없든 들어가요. 날 막지 말아요.
@@ -62,7 +62,7 @@
     데보라: 당신은 "포지치부"라는 말 절대 안 쓰잖아요.
 
 14. HENRIQUE: Hoje eu tô precisando de companhia, ainda que seja só uma palavra no rádio.
-    엔히키: 오늘은 동료가 필요하거든. 무전기 속 한 단어뿐이라도.
+    엔히키: 오늘은 동료가 필요하거든요. 무전기 속 한 단어뿐이라도.
 
 15. OTÁVIO: Meu filho. Você veio.
     오타비우: 얘야. 왔군.

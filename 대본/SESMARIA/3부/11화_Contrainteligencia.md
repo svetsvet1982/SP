@@ -368,10 +368,10 @@
      난다: 타바칭가에? 거기 신호가 잡힐까?
 
 115. DÉBORA: Tem sinal, tem mosquito e tem tráfico. Fala rápido, Henrique.
-     데보라: 신호도 있고, 모기도 있고, 마약 밀매도 있어. 빨리 말해, 엔히키.
+     데보라: 신호도 있고, 모기도 있고, 마약 밀매도 있어요. 빨리 말해요, 엔히키.
 
 116. HENRIQUE: O servidor dois do Farol, depois da apreensão. Eu queria saber pra onde foi.
-     엔히키: 파롤 2번 서버, 압수 이후에. 어디로 갔는지 알고 싶어.
+     엔히키: 파롤 2번 서버, 압수 이후에. 어디로 갔는지 알고 싶어요.
 
 117. DÉBORA: (lendo) "Transferência administrativa do equipamento ao Gabinete de Segurança Institucional, para perícia complementar. Autorizado por O. L. Vaz."
      데보라: (낭독) "추가 감정을 위해 해당 장비를 대통령 안보실로 행정 이관함. 승인: O. L. 바스."
@@ -380,25 +380,25 @@
      엔히키: 추가 감정이라.
 
 119. DÉBORA: Ninguém faz perícia no Planalto, visse? Lá não tem laboratório, nem teria por quê.
-     데보라: 대통령궁에서 감정하는 사람은 없어, 알지? 거긴 실험실도 없고, 있을 이유도 없어.
+     데보라: 대통령궁에서 감정하는 사람은 없어요, 알죠? 거긴 실험실도 없고, 있을 이유도 없어요.
 
 120. HENRIQUE: Mas tem tomada, internet e muita gente que prefere não perguntar nada.
-     엔히키: 근데 콘센트는 있지. 인터넷도. 아무것도 안 묻는 편을 택하는 사람들도 잔뜩.
+     엔히키: 근데 콘센트는 있죠. 인터넷도. 아무것도 안 묻는 편을 택하는 사람들도 잔뜩이고요.
 
 121. DÉBORA: Fato: o servidor saiu da PF. Prova: o ofício. Prazo: o seu, não o meu.
-     데보라: 사실: 서버가 PF를 떠났다. 증거: 공문. 기한: 내 게 아니라 네 거.
+     데보라: 사실: 서버가 PF를 떠났다. 증거: 공문. 기한: 내 게 아니라 당신 거예요.
 
 122. HENRIQUE: Obrigado, Débora.
-     엔히키: 고마워, 데보라.
+     엔히키: 고마워요, 데보라.
 
 123. DÉBORA: Não agradece. Eu soube do Tatu. Ele me chamava de "doutora brava", embora eu não fosse doutora.
-     데보라: 고마워하지 마. 타투 소식 들었어. 박사도 아닌데 날 "깐깐한 박사님"이라고 불렀지.
+     데보라: 고마워하지 마요. 타투 소식 들었어요. 박사도 아닌데 날 "깐깐한 박사님"이라고 불렀죠.
 
 124. HENRIQUE: Ele chamava todo mundo de alguma coisa.
-     엔히키: 그 친구는 누구한테든 별명을 붙였어.
+     엔히키: 그 친구는 누구한테든 별명을 붙였어요.
 
 125. DÉBORA: Menos ele mesmo. Cuida do enterro. Se eu pudesse, iria. Desculpa.
-     데보라: 자기 자신만 빼고. 장례 잘 챙겨. 갈 수만 있으면 갈 텐데. 미안해.
+     데보라: 자기 자신만 빼고요. 장례 잘 챙겨요. 갈 수만 있으면 갈 텐데. 미안해요.
 
 ### 마무리 — 같은 밤, Tatu의 집 현관
 

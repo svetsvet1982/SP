@@ -25,7 +25,7 @@
     데보라: 8시예요. 나, 당신, 그리고 2019년. 하드 켜요.
 
 02. HENRIQUE: Antes do HD, eu. Se você ouvir pela máquina, nunca vai saber se eu teria contado sozinho.
-    엔히키: 하드보다 먼저, 나부터. 기계로 들으면, 내가 스스로 말했을지 당신은 영영 모를 테니까.
+    엔히키: 하드보다 먼저, 나부터요. 기계로 들으면, 내가 스스로 말했을지 당신은 영영 모를 테니까요.
 
 03. DÉBORA: ...
     데보라: ……

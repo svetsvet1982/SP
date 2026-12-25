@@ -176,37 +176,37 @@
 ### 장면 2 — 블루존 외곽, 연방경찰 임시 초소, 오전 10시
 
 51. DÉBORA: Henrique. Ainda atraindo problema por onde passa, visse?
-    데보라: 엔히키. 가는 데마다 아직도 문제를 몰고 다니네, 응?
+    데보라: 엔히키. 가는 데마다 아직도 문제를 몰고 다니네요, 그렇죠?
 
 52. HENRIQUE: Débora. Eu achava que você estivesse em Tabatinga, contando mosquito.
-    엔히키: 데보라. 타바칭가에서 모기나 세고 있는 줄 알았는데.
+    엔히키: 데보라. 타바칭가에서 모기나 세고 있는 줄 알았는데요.
 
 53. DÉBORA: Estava. Seis semanas de fronteira e mosquito, até que me chamaram de volta.
-    데보라: 그랬지. 국경이랑 모기랑 6주. 그러다 다시 불려 왔어.
+    데보라: 그랬죠. 국경이랑 모기랑 6주. 그러다 다시 불려 왔어요.
 
 54. HENRIQUE: Quem chamou você, e por quê?
-    엔히키: 누가 불렀어? 왜?
+    엔히키: 누가 불렀어요? 왜요?
 
 55. DÉBORA: A cúpula. Precisavam de gente que falasse inglês e não tivesse medo de deputado.
-    데보라: 정상회의가. 영어 할 줄 알고 국회의원 안 무서워하는 사람이 필요했대.
+    데보라: 정상회의가요. 영어 할 줄 알고 국회의원 안 무서워하는 사람이 필요했대요.
 
 56. HENRIQUE: E você tem as duas coisas, pelo que eu lembro.
-    엔히키: 내 기억으론 넌 둘 다 갖췄지.
+    엔히키: 내 기억으론 당신은 둘 다 갖췄죠.
 
 57. DÉBORA: Uma. Inglês, mais ou menos. Agora estou na coordenação de inteligência da PF, aqui na COP.
-    데보라: 하나만. 영어는 그럭저럭. 지금은 여기 COP에서 연방경찰 정보 조정을 맡고 있어.
+    데보라: 하나만요. 영어는 그럭저럭. 지금은 여기 COP에서 연방경찰 정보 조정을 맡고 있어요.
 
 58. HENRIQUE: E você já sabia que eu estava aqui, antes de me ver?
-    엔히키: 날 보기 전부터 내가 여기 있는 걸 알았어?
+    엔히키: 날 보기 전부터 내가 여기 있는 걸 알았어요?
 
 59. DÉBORA: Sabia que tinham atirado em você no Tapajós. A Luísa me contou, como sempre, antes de você.
-    데보라: 타파조스에서 너한테 총을 쐈다는 건 알았지. 늘 그렇듯 너보다 루이자가 먼저 말해 줬어.
+    데보라: 타파조스에서 당신한테 총을 쐈다는 건 알았죠. 늘 그렇듯 당신보다 루이자가 먼저 말해 줬어요.
 
 60. HENRIQUE: Ninguém se feriu muito. O Bira levou um raspão no ombro, mas podia ter sido pior.
-    엔히키: 크게 다친 사람은 없어. 비라가 어깨를 스쳤는데, 더 나빴을 수도 있었지.
+    엔히키: 크게 다친 사람은 없어요. 비라가 어깨를 스쳤는데, 더 나빴을 수도 있었죠.
 
 61. DÉBORA: O garimpeiro. Ele está aqui, com a dona Jandira, e quer falar antes que mude de ideia.
-    데보라: 그 채굴꾼. 지금 여기 잔지라 씨랑 같이 있어. 마음 바뀌기 전에 말하고 싶대.
+    데보라: 그 채굴꾼. 지금 여기 잔지라 씨랑 같이 있어요. 마음 바뀌기 전에 말하고 싶대요.
 
 62. BIRA: Doutora... a senhora é a delegada que não come peixe de graça, como ele disse?
     비라: 수사관님…… 이 사람 말대로 공짜 생선 안 먹는 그 수사관이세요?
@@ -307,13 +307,13 @@
     나오미: 개최국 연락관이요. 오늘 아침 그의 출입증을 취소한 바로 그 집무실.
 
 94. HENRIQUE: Imprimiram uma cópia ontem e cancelaram o original hoje, antes que eu chegasse.
-    엔히키: 어제 사본을 찍고, 오늘 제가 도착하기 전에 원본을 취소했군.
+    엔히키: 어제 사본을 찍고, 오늘 제가 도착하기 전에 원본을 취소했군요.
 
 95. DÉBORA: Assim só sobra uma pessoa com o seu nome lá dentro, e ninguém desconfia.
-    데보라: 그러면 안에 네 이름을 단 사람은 하나만 남지. 아무도 의심 안 하고.
+    데보라: 그러면 안에 당신 이름을 단 사람은 하나만 남죠. 아무도 의심 안 하고요.
 
 96. HENRIQUE: E essa pessoa não sou eu.
-    엔히키: 그리고 그건 내가 아니고.
+    엔히키: 그리고 그건 내가 아니고요.
 
 97. NAOMI: Wait. Wait. The replacement... está ativa. Foi lida hoje de manhã, várias vezes.
     나오미: 잠깐, 잠깐. 재발급본이…… 활성 상태예요. 오늘 아침에 여러 번 찍혔어요.
@@ -328,13 +328,13 @@
      엔히키: 8시 47분엔 저는 B 게이트 줄에 있었어요. 당신이 저를 만난 바로 거기.
 
 101. DÉBORA: Com duzentas e oito testemunhas, imagino, que você deve ter contado.
-     데보라: 네가 다 세었을 이백여덟 명의 증인이랑 같이였겠지.
+     데보라: 당신이 다 세었을 이백여덟 명의 증인이랑 같이였겠죠.
 
 102. HENRIQUE: Duzentas e oito. Eu contei, e lembro de quase todas.
-     엔히키: 이백여덟. 셌어. 거의 다 기억나.
+     엔히키: 이백여덟. 셌어요. 거의 다 기억나요.
 
 103. DÉBORA: Claro que contou. Você contaria até os azulejos do banheiro.
-     데보라: 당연히 셌겠지. 넌 화장실 타일까지 셀 사람이야.
+     데보라: 당연히 셌겠죠. 당신은 화장실 타일까지 셀 사람이에요.
 
 104. NAOMI: There's a camera at Gate A. Um segundo, que eu vou puxar a imagem... aqui.
      나오미: A 게이트에 카메라가 있어요. 잠깐만요, 영상 불러올게요…… 여기.
@@ -352,7 +352,7 @@
      엔히키: 이반은 아니에요. 이반은 누구한테도, 카메라한테도 고개 안 숙여요.
 
 109. DÉBORA: Então é alguém que obedece mais, e pensa menos.
-     데보라: 그럼 더 잘 복종하고 덜 생각하는 놈이겠네.
+     데보라: 그럼 더 잘 복종하고 덜 생각하는 놈이겠네요.
 
 110. NAOMI: The photo on the replacement badge. Olhem a foto da segunda via.
      나오미: 재발급 출입증 사진이요. 재발급본 사진 좀 보세요.
@@ -361,13 +361,13 @@
      엔히키: 제 사진이에요. 여권 사진. 2023년에 찍은 거죠.
 
 112. DÉBORA: Quem teria acesso à foto do seu passaporte?
-     데보라: 네 여권 사진에 접근할 수 있는 건 누구야?
+     데보라: 당신 여권 사진에 접근할 수 있는 건 누구예요?
 
 113. HENRIQUE: A Polícia Federal, o Itamaraty e a Abin. Só quem tivesse acesso aos sistemas do Estado.
      엔히키: 연방경찰, 외교부, 그리고 정보청. 국가 시스템에 접근할 수 있는 사람만.
 
 114. DÉBORA: E o Planalto, se pedir com educação a qualquer um deles.
-     데보라: 그리고 대통령궁. 그중 아무한테나 정중히 부탁하면.
+     데보라: 그리고 대통령궁. 그중 아무한테나 정중히 부탁하면요.
 
 115. NAOMI: The request code from the host country. O senhor quer que eu leia?
      나오미: 개최국 요청 코드요. 읽어 드릴까요?
@@ -379,22 +379,22 @@
      나오미: "AE-PR-01". 두 분한테 무슨 의미가 있나요?
 
 118. DÉBORA: AE: Assessoria Especial. PR: Presidência da República. Um gabinete cujo dono tem a chave de tudo.
-     데보라: AE는 특별보좌관실, PR은 대통령실. 모든 것의 열쇠를 쥔 사람의 집무실이지.
+     데보라: AE는 특별보좌관실, PR은 대통령실. 모든 것의 열쇠를 쥔 사람의 집무실이죠.
 
 119. HENRIQUE: ...
      엔히키: ……
 
 120. DÉBORA: Ficou calado. Você conhece algum assessor especial que fizesse uma coisa dessas?
-     데보라: 조용해졌네. 이런 짓을 할 만한 특별보좌관을 알아?
+     데보라: 조용해졌네요. 이런 짓을 할 만한 특별보좌관을 알아요?
 
 121. HENRIQUE: Conheço um. Foi ele que me ensinou a nunca deixar digital, em lugar nenhum.
-     엔히키: 한 명 알아. 어디에도 지문을 남기지 말라고 가르쳐 준 게 그 사람이야.
+     엔히키: 한 명 알아요. 어디에도 지문을 남기지 말라고 가르쳐 준 게 그 사람이에요.
 
 122. DÉBORA: E ele teria deixado uma agora? Logo ele?
-     데보라: 그런데 그 사람이 이번에 남겼다고? 하필 그 사람이?
+     데보라: 그런데 그 사람이 이번에 남겼다고요? 하필 그 사람이?
 
 123. HENRIQUE: Não deixou digital. Deixou assinatura. Ele quer que eu saiba quem está do outro lado.
-     엔히키: 지문이 아니야. 서명을 남긴 거지. 반대편에 누가 있는지 내가 알길 원하는 거야.
+     엔히키: 지문이 아니에요. 서명을 남긴 거죠. 반대편에 누가 있는지 내가 알길 원하는 거예요.
 
 124. NAOMI: I don't know who you're talking about. E eu preferiria continuar sem saber.
      나오미: 누구 얘기인지 모르겠네요. 그리고 계속 모르는 편이 좋겠어요.
@@ -423,10 +423,10 @@
      엔히키: ……
 
 132. DÉBORA: Que foi? Ficou branco.
-     데보라: 왜 그래? 얼굴이 하얘.
+     데보라: 왜 그래요? 얼굴이 하얘요.
 
 133. HENRIQUE: Nada. Uma palavra. Um amigo falava assim, antes de morrer.
-     엔히키: 아무것도. 한 단어. 친구 하나가 그렇게 말했거든. 죽기 전에.
+     엔히키: 아무것도 아니에요. 한 단어. 친구 하나가 그렇게 말했거든요. 죽기 전에.
 
 134. DÉBORA: O Tatu.
      데보라: 타투.
@@ -435,7 +435,7 @@
      엔히키: 타투.
 
 136. DÉBORA: Depois a gente chora, visse? Agora a gente pega o homem antes que ele suma.
-     데보라: 우는 건 나중에, 응? 지금은 그놈이 사라지기 전에 잡아야 해.
+     데보라: 우는 건 나중에요, 네? 지금은 그놈이 사라지기 전에 잡아야 해요.
 
 137. HENRIQUE: Senhora Clarke, daria para bloquear o crachá agora mesmo?
      엔히키: 클라크 씨, 지금 당장 출입증을 막을 수 있을까요?
@@ -468,16 +468,16 @@
      나오미: 브라질 파빌리온. 정문.
 
 147. DÉBORA: No pavilhão do Brasil. Em casa.
-     데보라: 브라질관이라. 자기 집 안방이네.
+     데보라: 브라질관이라. 자기 집 안방이네요.
 
 148. HENRIQUE: Ele não está se escondendo, Débora. Ele quer ser visto.
-     엔히키: 숨는 게 아니야, 데보라. 눈에 띄고 싶은 거야.
+     엔히키: 숨는 게 아니에요, 데보라. 눈에 띄고 싶은 거예요.
 
 149. DÉBORA: Visto como quem?
-     데보라: 누구로 보이고 싶은데?
+     데보라: 누구로 보이고 싶은데요?
 
 150. HENRIQUE: Como eu. Neste momento, eu estou lá dentro.
-     엔히키: 나로. 지금 이 순간, 나는 저 안에 있어.
+     엔히키: 나로요. 지금 이 순간, 나는 저 안에 있어요.
 
 ---
 

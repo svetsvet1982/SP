@@ -124,13 +124,13 @@
     오타비우: 좋군. 그 말 간직하겠소. 어디에 갇히든 문장들을 떠올릴 시간은 많을 테니.
 
 34. HENRIQUE: Débora, as notícias. O que saiu desde que a gente decolou?
-    엔히키: 데보라, 뉴스. 우리가 이륙한 뒤로 뭐가 나왔어?
+    엔히키: 데보라, 뉴스. 우리가 이륙한 뒤로 뭐가 나왔어요?
 
 35. DÉBORA: A certificadora suspendeu o certificado da Floresta Viva às duas da tarde, como se nunca tivesse assinado.
     데보라: 인증기관이 오후 2시에 플로레스타 비바 인증을 정지했어요. 서명한 적도 없다는 듯이.
 
 36. HENRIQUE: E o senador? Ele já soltou alguma nota?
-    엔히키: 그럼 상원의원은? 벌써 성명 냈어?
+    엔히키: 그럼 상원의원은요? 벌써 성명 냈어요?
 
 37. DÉBORA: (lendo) "O senador Augusto Brandão Leme desconhece qualquer vínculo com o senhor Otávio Lacerda Vaz e apoia integralmente as investigações, que devem seguir com total transparência."
     데보라: (낭독) "아우구스투 브랑당 레미 상원의원은 오타비우 라세르다 바스 씨와의 어떠한 관계도 알지 못하며, 완전한 투명성 속에 진행되어야 할 수사를 전적으로 지지합니다."
@@ -139,7 +139,7 @@
     오타비우: …… 알지 못한다라. 40년 동안 저녁을 같이 먹었는데 알지 못한대. 내가 웨이터라도 되는 것처럼.
 
 39. HENRIQUE: E a Vitória? Ela vai continuar fingindo que não sabia?
-    엔히키: 그럼 비토리아는? 계속 몰랐던 척할 건가?
+    엔히키: 그럼 비토리아는요? 계속 몰랐던 척할 건가요?
 
 40. DÉBORA: Nota da Sesmaria Capital: "Fomos vítimas de fraude de terceiros e de laranjas." Ela tá no Itaim. Tranquila.
     데보라: 세스마리아 캐피털 성명: "제3자와 차명인들의 사기 피해자입니다." 본인은 이타잉에 있어요. 태평하게.
@@ -252,7 +252,7 @@
     데보라: ……
 
 76. HENRIQUE: Débora. Deixa. Se ele quiser falar comigo, que fale.
-    엔히키: 데보라. 놔둬. 나랑 얘기하고 싶다면 하라고 해.
+    엔히키: 데보라. 놔둬요. 나랑 얘기하고 싶다면 하라고 해요.
 
 77. DÉBORA: Gravação ligada. Câmera ligada. E eu do outro lado do vidro, caso alguém precise de mim.
     데보라: 녹음 켜짐. 카메라 켜짐. 난 유리 너머에 있을게요. 누가 날 필요로 하면.

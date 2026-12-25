@@ -27,25 +27,25 @@
     엔히키: 수사관님도 좋은 밤 되세요.
 
 03. DÉBORA: Onde você está? Tem barulho de moto.
-    데보라: 어디야? 오토바이 소리 나는데.
+    데보라: 어디예요? 오토바이 소리 나는데요.
 
 04. HENRIQUE: Zona Sul de São Paulo. Visitando uma especialista que talvez me ajude.
     엔히키: 상파울루 남부예요. 도와줄지도 모르는 전문가를 만나러 가는 중이에요.
 
 05. DÉBORA: Especialista em quê?
-    데보라: 무슨 전문가?
+    데보라: 무슨 전문가요?
 
 06. HENRIQUE: Em abrir o que não quer ser aberto.
     엔히키: 열리기 싫어하는 걸 여는 전문가요.
 
 07. DÉBORA: Ela tem ficha?
-    데보라: 전과 있어?
+    데보라: 전과 있어요?
 
 08. HENRIQUE: Tem. Por isso é boa.
     엔히키: 있죠. 그래서 실력이 좋아요.
 
 09. DÉBORA: Maravilha. Minha prova na mão de uma criminosa que eu nem conheço.
-    데보라: 훌륭하네. 내 증거가 얼굴도 모르는 범죄자 손에 들어가겠군.
+    데보라: 훌륭하네요. 내 증거가 얼굴도 모르는 범죄자 손에 들어가겠군요.
 
 10. HENRIQUE: Ex-criminosa. Ela cumpriu a pena. Eu ligo de manhã, assim que puder.
     엔히키: 전직 범죄자요. 형기는 다 채웠어요. 아침에 되는 대로 바로 전화할게요.
@@ -277,7 +277,7 @@
     데보라: 택시기사한테요. 안녕히 가세요, 국장님.
 
 85. DÉBORA: Henrique, sou eu. Menos de um dia, e a Abin já perguntou por você. Corre.
-    데보라: 엔히키, 나야. 하루도 안 남았어. 그리고 아빈이 벌써 당신을 캐물었어. 서둘러.
+    데보라: 엔히키, 나예요. 하루도 안 남았어요. 그리고 아빈이 벌써 당신을 캐물었어요. 서둘러요.
 
 ### 절정 — 자정 넘어, Nanda의 방
 

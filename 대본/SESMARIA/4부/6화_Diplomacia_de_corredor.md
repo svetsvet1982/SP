@@ -29,43 +29,43 @@
     무전: 브라질관입니다. 여기엔 그런 인상착의 없습니다, 수사관님.
 
 03. HENRIQUE: Ele passou por aqui há três minutos. Pede as câmeras do pavilhão antes que alguém apague.
-    엔히키: 3분 전에 여기를 지나갔어. 누가 지우기 전에 파빌리온 카메라 영상을 요청해.
+    엔히키: 3분 전에 여기를 지나갔어요. 누가 지우기 전에 파빌리온 카메라 영상을 요청해요.
 
 04. DÉBORA: Câmera de pavilhão é do expositor. Sem pedido formal, eles não entregariam nem a pau.
-    데보라: 파빌리온 카메라는 전시업체 소관이야. 정식 요청 없인 죽어도 안 내줄걸.
+    데보라: 파빌리온 카메라는 전시업체 소관이에요. 정식 요청 없인 죽어도 안 내줄걸요.
 
 05. HENRIQUE: Então pede. Enquanto isso, eu procuro no lixo.
-    엔히키: 그럼 요청해. 그동안 난 쓰레기통을 뒤질게.
+    엔히키: 그럼 요청해요. 그동안 난 쓰레기통을 뒤질게요.
 
 06. DÉBORA: No lixo?
-    데보라: 쓰레기통?
+    데보라: 쓰레기통이요?
 
 07. HENRIQUE: Quem quer ser visto entra. Quem já foi visto joga o disfarce fora, antes que alguém o reconheça.
-    엔히키: 눈에 띄고 싶은 놈은 들어가. 이미 눈에 띈 놈은 누가 알아보기 전에 변장을 버리지.
+    엔히키: 눈에 띄고 싶은 놈은 들어가요. 이미 눈에 띈 놈은 누가 알아보기 전에 변장을 버리죠.
 
 08. DÉBORA: Lixeira da esquerda. Reciclável. Mexe com cuidado, Sakamoto.
-    데보라: 왼쪽 쓰레기통. 재활용. 조심해서 뒤져, 사카모투.
+    데보라: 왼쪽 쓰레기통. 재활용. 조심해서 뒤져요, 사카모투.
 
 09. HENRIQUE: Copo de café, guardanapo e um boné azul, ainda quente.
-    엔히키: 커피 컵, 냅킨, 그리고 파란 모자. 아직 따뜻해.
+    엔히키: 커피 컵, 냅킨, 그리고 파란 모자. 아직 따뜻해요.
 
 10. DÉBORA: E?
-    데보라: 그리고?
+    데보라: 그리고요?
 
 11. HENRIQUE: E isto. Cortado em dois.
-    엔히키: 그리고 이거. 반으로 잘린.
+    엔히키: 그리고 이거요. 반으로 잘린.
 
 12. DÉBORA: O crachá. Com a sua cara, cortado ao meio.
-    데보라: 출입증이네. 네 얼굴 박힌 채로 반으로 잘렸어.
+    데보라: 출입증이네요. 당신 얼굴 박힌 채로 반으로 잘렸어요.
 
 13. HENRIQUE: Com a minha cara e o meu nome, jogados no lugar errado.
-    엔히키: 내 얼굴이랑 내 이름이 엉뚱한 데 버려져 있네.
+    엔히키: 내 얼굴이랑 내 이름이 엉뚱한 데 버려져 있네요.
 
 14. DÉBORA: Ou no lugar certo. Depende de quem leia o registro, e de quando.
-    데보라: 아니면 제자리에 있는 거거나. 누가, 언제 기록을 읽느냐에 달렸지.
+    데보라: 아니면 제자리에 있는 거거나요. 누가, 언제 기록을 읽느냐에 달렸죠.
 
 15. HENRIQUE: Alguém já leu. Senão ele não teria jogado fora.
-    엔히키: 누가 벌써 읽었어. 아니면 버리지 않았겠지.
+    엔히키: 누가 벌써 읽었어요. 아니면 버리지 않았겠죠.
 
 ### 장면 1 — 오후 3시, 블루존 커피 코너 「Café da Amazônia」
 
@@ -85,7 +85,7 @@
     남미 협상가: 약속은 아름답죠. 돈은 저녁 먹고 나서, 남으면요.
 
 21. HENRIQUE: Débora. Mesa da esquerda. Escuta sem que eles percebam.
-    엔히키: 데보라. 왼쪽 테이블. 눈치 못 채게 들어 봐.
+    엔히키: 데보라. 왼쪽 테이블. 눈치 못 채게 들어 봐요.
 
 22. LOBISTA: O senador chega amanhã. A assinatura da Floresta Viva está mantida, aconteça o que acontecer.
     로비스트: 의원님은 내일 도착해요. 무슨 일이 있어도 플로레스타 비바 서명은 그대로 갑니다.
@@ -97,10 +97,10 @@
     로비스트: 노르웨이 사람들은 망설이다가 서명해요. 문화예요. 양심 때문에 탄소배출권 안 사는 사람은 없어요.
 
 25. DÉBORA: Encantador. Eu queria que um juiz estivesse ouvindo isso.
-    데보라: 매력적이네. 판사가 이걸 듣고 있으면 좋을 텐데.
+    데보라: 매력적이네요. 판사가 이걸 듣고 있으면 좋을 텐데요.
 
 26. HENRIQUE: É o mercado. Fala de floresta do mesmo jeito que fala de soja, como se fosse mercadoria.
-    엔히키: 그게 시장이야. 숲 얘기를 콩 얘기하듯 해. 상품인 것처럼.
+    엔히키: 그게 시장이에요. 숲 얘기를 콩 얘기하듯 해요. 상품인 것처럼.
 
 27. JOVEM ATIVISTA: Licença, tem tomada aqui? Meu celular morreu no meio da plenária.
     청년 활동가: 실례지만, 여기 콘센트 있어요? 본회의 도중에 폰이 꺼졌어요.
@@ -130,10 +130,10 @@
     아시아 대표: 땅을 가진 사람이요. 아니면 땅 서류를 가진 사람이거나. 늘 같은 사람은 아니죠.
 
 36. HENRIQUE: Ouviu isso? O papel da terra.
-    엔히키: 들었어? 땅 서류.
+    엔히키: 들었어요? 땅 서류.
 
 37. DÉBORA: Ouvi. Parece que leram o seu caderno, ou que andaram grampeando a gente.
-    데보라: 들었어. 네 수첩을 읽었거나, 우리를 도청했거나.
+    데보라: 들었어요. 당신 수첩을 읽었거나, 우리를 도청했거나.
 
 38. LOBISTA: ... o subsolo não entra no crédito. Fica separado, para outro comprador, que pague mais.
     로비스트: ……지하는 배출권에 안 들어가요. 따로 떼어 놔요. 더 많이 낼 다른 구매자한테.
@@ -145,10 +145,10 @@
     로비스트: 먼저 내는 쪽이요. 되면 둘 다. 세스마리아는 국기도 주권도 없어요.
 
 41. HENRIQUE: Crédito em cima, minério embaixo. Eles vendem a mesma terra duas vezes, sem que ninguém perceba.
-    엔히키: 위로는 배출권, 아래로는 광물. 아무도 모르게 같은 땅을 두 번 파는 거야.
+    엔히키: 위로는 배출권, 아래로는 광물. 아무도 모르게 같은 땅을 두 번 파는 거예요.
 
 42. DÉBORA: Três. Se você contar o ouro do garimpo, são três vezes.
-    데보라: 세 번. 금광 금까지 치면 세 번이지.
+    데보라: 세 번. 금광 금까지 치면 세 번이죠.
 
 43. GARÇOM: O senhor quer mais café? Tem um gringo pagando pro senhor, lá do balcão.
     종업원: 커피 더 드릴까요? 저기 카운터에서 외국 양반이 대신 계산하셨어요.
@@ -160,13 +160,13 @@
     종업원: 저 키 큰 분, 밝은 양복 입은. 계산하고는 "사카모투 씨에게"라고 전해 달래요.
 
 46. DÉBORA: Ele sabe o seu nome. O Sakamoto, que aqui só eu uso.
-    데보라: 네 이름을 알아. 여기선 나만 쓰는 '사카모투'를.
+    데보라: 당신 이름을 알아요. 여기선 나만 쓰는 '사카모투'를.
 
 47. HENRIQUE: Ele sempre soube. Fica aqui, Débora, e me cobre.
-    엔히키: 그는 늘 알았어. 여기 있어, 데보라. 엄호해 줘.
+    엔히키: 그는 늘 알았어요. 여기 있어요, 데보라. 엄호해 줘요.
 
 48. DÉBORA: Eu fico. Mas o meu ouvido vai junto, quer você queira ou não.
-    데보라: 있을게. 근데 네가 원하든 말든 내 귀는 따라간다.
+    데보라: 있을게요. 근데 당신이 원하든 말든 내 귀는 따라가요.
 
 49. JACK: Senhor Sakamoto. O café de Belém é muito forte. Como o senhor, se me permite.
     잭: 사카모투 씨. 벨렝 커피는 아주 진하네요. 실례지만 당신처럼.
@@ -451,13 +451,13 @@
      린: 그것도 이미 알고 계셨죠.
 
 141. DÉBORA: Henrique. A Luísa achou o dono dos seis barcos comprados em dinheiro.
-     데보라: 엔히키. 루이자가 현금으로 산 배 여섯 척의 주인을 찾았어.
+     데보라: 엔히키. 루이자가 현금으로 산 배 여섯 척의 주인을 찾았어요.
 
 142. HENRIQUE: Quem? Alguém que a gente conheça?
-     엔히키: 누구? 우리가 아는 사람이야?
+     엔히키: 누구요? 우리가 아는 사람이에요?
 
 143. DÉBORA: Uma empresa de Itaituba, cujo endereço é o mesmo da Aurum Tapajós.
-     데보라: 이타이투바 회사야. 주소가 아우룸 타파조스랑 같아.
+     데보라: 이타이투바 회사예요. 주소가 아우룸 타파조스랑 같아요.
 
 144. LIN: Boa noite, senhor Sakamoto. Não se esqueça do meu chá.
      린: 안녕히 가세요, 사카모투 씨. 제 차는 잊지 마시고요.

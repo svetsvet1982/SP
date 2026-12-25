@@ -21,37 +21,37 @@
 ### 도입 — 월요일 아침 7시, Mooca
 
 01. DÉBORA: Recebi. Mil e oitocentos nomes. Não dormi.
-    데보라: 받았어. 1,800명. 한숨도 못 잤어.
+    데보라: 받았어요. 1,800명. 한숨도 못 잤어요.
 
 02. HENRIQUE: Bem-vinda ao clube.
     엔히키: 클럽에 오신 걸 환영해요.
 
 03. DÉBORA: O meu chefe não sabe. E não vai saber. Por enquanto.
-    데보라: 우리 국장은 몰라. 앞으로도 모를 거고. 당분간은.
+    데보라: 우리 국장은 몰라요. 앞으로도 모를 거고요. 당분간은.
 
 04. HENRIQUE: Fonseca? Ele quer o caso fechado como suicídio.
     엔히키: 폰세카요? 자살로 사건 덮고 싶어 하잖아요.
 
 05. DÉBORA: Como você sabe o nome dele?
-    데보라: 그 사람 이름은 어떻게 알아?
+    데보라: 그 사람 이름은 어떻게 알아요?
 
 06. HENRIQUE: A senhora me ligou de madrugada falando dele. Três vezes.
     엔히키: 새벽에 그 사람 얘기하면서 저한테 세 번 전화하셨잖아요.
 
 07. DÉBORA: ... Esquece. Vi o número 1412. Sinto muito.
-    데보라: …… 잊어. 1412번 봤어. 유감이야.
+    데보라: …… 잊어요. 1412번 봤어요. 유감이에요.
 
 08. HENRIQUE: Obrigado. Hoje eu vou falar com o número 233.
     엔히키: 고마워요. 오늘은 233번이랑 얘기할 거예요.
 
 09. DÉBORA: A jornalista? Ficou doido? Jornalista é vazamento com crachá.
-    데보라: 그 기자? 미쳤어? 기자는 기자증 단 유출이야.
+    데보라: 그 기자요? 미쳤어요? 기자는 기자증 단 유출이에요.
 
 10. HENRIQUE: Ela está sendo seguida há dois meses. Tem o direito de saber.
     엔히키: 그 사람은 두 달째 미행당하고 있어요. 알 권리가 있죠.
 
 11. DÉBORA: Direito, não. Fato, prova, prazo. Ela publica, queima a fonte e queima a gente.
-    데보라: 권리는 무슨. 사실, 증거, 기한. 그 여자가 보도하면 정보원도 날아가고 우리도 날아가.
+    데보라: 권리는 무슨. 사실, 증거, 기한. 그 여자가 보도하면 정보원도 날아가고 우리도 날아가요.
 
 12. HENRIQUE: Ou talvez seja a única que acredite na gente.
     엔히키: 아니면 우리를 믿어 줄 유일한 사람일지도 모르죠.

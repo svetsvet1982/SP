@@ -247,7 +247,7 @@
     엔히키: 그리고 선물을 남길 시간도요. 저기, 벽에.
 
 75. DÉBORA: Um papel. Colado com fita.
-    데보라: 종이네. 테이프로 붙어 있어.
+    데보라: 종이네요. 테이프로 붙어 있어요.
 
 76. HENRIQUE: Não toca. Fausto, luvas e foto.
     엔히키: 만지지 마요. 파우스투, 장갑이랑 사진.

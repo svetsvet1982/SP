@@ -95,7 +95,7 @@
     엔히키: 못 해. 그래서 네가 운전하는 동안 연습해야 돼.
 
 25. NANDA: Henrique! Tá ouvindo? Dinheiro saindo da conta-bolsão agora, enquanto a PF entra.
-    난다: 엔히키! 들려? 연방경찰 들어가는 동안 통합계좌에서 돈이 빠져나가고 있어. 지금.
+    난다: 아저씨! 들려? 연방경찰 들어가는 동안 통합계좌에서 돈이 빠져나가고 있어. 지금.
 
 26. HENRIQUE: Quanto?
     엔히키: 얼마나?
@@ -125,7 +125,7 @@
     데보라: 법원 동결 명령은 금융정보 공개 포함해서 이미 서명됐어. 지금 중앙은행에 보낼게.
 
 35. NANDA: Seis e seis. Mais quarenta saindo.
-    난다: 6시 6분. 4천만 더 빠져나가.
+    난다: 6시 6분. 4천만 더 빠져나가요.
 
 36. HENRIQUE: Quem está apertando, se o Lourenço está preso?
     엔히키: 로렌수가 잡혀 있는데 누가 누르는 거야?
@@ -143,13 +143,13 @@
     엔히키: 아니면 대신 눌러 줄 자금책한테 돈 주는 사람들 동네거나.
 
 41. NANDA: Seis e oito. Parou. Parou tudo! Bloqueio pegou!
-    난다: 6시 8분. 멈췄어. 다 멈췄어! 동결 먹혔어!
+    난다: 6시 8분. 멈췄어요. 다 멈췄어요! 동결 먹혔어요!
 
 42. DÉBORA: Quanto saiu?
     데보라: 얼마나 나갔어?
 
 43. NANDA: Vinte e sete milhões passaram. O resto ficou preso. Um bilhão e cem.
-    난다: 2,700만은 넘어갔어. 나머진 묶였고. 11억.
+    난다: 2,700만은 넘어갔어요. 나머진 묶였고요. 11억.
 
 44. DÉBORA: Um bilhão e cem bloqueados. Câmbio, equipes. Isso é bom, mas ainda não acabou.
     데보라: 11억 동결. 이상, 각 팀. 좋은 소식이지만 아직 안 끝났다.
@@ -419,7 +419,7 @@
      데보라: 당신이랑 같은 이유요. 주유소는 잡았는데. 주인은 못 잡았어요.
 
 131. NANDA: Henrique, os vinte e sete milhões chegaram no Paraguai e sumiram, como se nunca tivessem existido.
-     난다: 엔히키, 2,700만이 파라과이에 도착해서 사라졌어. 처음부터 없었던 것처럼.
+     난다: 아저씨, 2,700만이 파라과이에 도착해서 사라졌어. 처음부터 없었던 것처럼.
 
 132. HENRIQUE: Sumiram como?
      엔히키: 어떻게 사라졌는데?

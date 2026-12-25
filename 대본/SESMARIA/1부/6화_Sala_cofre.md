@@ -282,31 +282,31 @@
 ### 절정 — 지하 2층, 금고실
 
 86. DÉBORA: Henrique. Você está onde?
-    데보라: 엔히키. 어디야?
+    데보라: 엔히키. 어디예요?
 
 87. HENRIQUE: Delegada, agora não.
     엔히키: 수사관님, 지금은 안 돼요.
 
 88. DÉBORA: Fonseca marcou uma reunião às dez e meia. Quer que eu leve o inquérito.
-    데보라: 폰세카가 10시 반 회의에 날 불렀어. 수사 기록을 가져오래.
+    데보라: 폰세카가 10시 반 회의에 날 불렀어요. 수사 기록을 가져오래요.
 
 89. HENRIQUE: Às dez e meia da noite?
     엔히키: 밤 10시 반에요?
 
 90. DÉBORA: Às dez e meia. Ele perguntou de você de novo, e se existe mandado.
-    데보라: 10시 반. 또 당신에 대해 물었어. 영장이 있냐고.
+    데보라: 10시 반. 또 당신에 대해 물었어요. 영장이 있냐고요.
 
 91. HENRIQUE: O que a senhora disse?
     엔히키: 뭐라고 하셨어요?
 
 92. DÉBORA: Que você está em São Paulo. Espero que seja verdade. É fato?
-    데보라: 당신이 상파울루에 있다고. 사실이길 바라. 사실이야?
+    데보라: 당신이 상파울루에 있다고요. 사실이길 바라요. 사실이에요?
 
 93. HENRIQUE: Não pergunte o que não quer ouvir.
     엔히키: 듣기 싫은 건 묻지 마세요.
 
 94. DÉBORA: Eu não ouvi esse plano. Nunca. E se isso vazar, eu nego. Desligando.
-    데보라: 난 그 계획 못 들었어. 절대. 새어 나가면 난 부인할 거야. 끊는다.
+    데보라: 난 그 계획 못 들었어요. 절대. 새어 나가면 난 부인할 거예요. 끊어요.
 
 95. NANDA: Vinte e oito por cento. Tio, porta abrindo no corredor.
     난다: 28퍼센트. 아저씨, 복도에서 문 열려.

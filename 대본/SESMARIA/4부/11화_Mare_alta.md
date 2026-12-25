@@ -40,7 +40,7 @@
     데보라: 엔히키?
 
 07. HENRIQUE: Na Docas. Armazém dois. Nenhum sinal do Ivan, o que me preocupa mais do que se ele estivesse aqui.
-    엔히키: 도카스. 2번 창고. 이반 흔적 없음. 그놈이 여기 있는 것보다 그게 더 걱정이야.
+    엔히키: 도카스. 2번 창고. 이반 흔적 없음. 그놈이 여기 있는 것보다 그게 더 걱정이에요.
 
 08. DÉBORA: E a segunda carga? Se ela não estiver nos armazéns, eu não sei onde procurar.
     데보라: 두 번째 화물은요? 창고에 없으면 어디서 찾아야 할지 모르겠어요.
@@ -49,7 +49,7 @@
     로바투: 음성. 창고 세 곳이랑 관광 바지선 화물칸까지 훑었어요. 없습니다.
 
 10. HENRIQUE: Então não está em terra. Está na água, onde ninguém revista nada.
-    엔히키: 그럼 땅에 있는 게 아니야. 물 위에 있어. 아무도 검문 안 하는 곳.
+    엔히키: 그럼 땅에 있는 게 아니에요. 물 위에 있어요. 아무도 검문 안 하는 곳.
 
 11. DÉBORA: Duzentas embarcações, Henrique. Nem se eu tivesse um batalhão inteiro, conseguiria revistar todas.
     데보라: 배가 200척이에요, 엔히키. 1개 대대가 있어도 다 뒤질 순 없어요.
@@ -64,7 +64,7 @@
     로바투: 밀물 들어오는 중. 만조는 10시 28분. 그 뒤엔 물이 선착장을 통째로 덮어요.
 
 15. HENRIQUE: Então tudo acontece na maré alta, quando ninguém conseguiria chegar a pé no trapiche.
-    엔히키: 그럼 모든 게 만조 때 일어나는 거야. 아무도 걸어서 선착장에 못 갈 때.
+    엔히키: 그럼 모든 게 만조 때 일어나는 거예요. 아무도 걸어서 선착장에 못 갈 때.
 
 ### 장면 1 — 10시 05분, 선단 행진 한가운데 ↔ 도카스 부두
 
@@ -168,10 +168,10 @@
     데보라: 엔히키, 우리 팀 기다려요. 2분. 혼자 내려가지 마요.
 
 49. HENRIQUE: Ele tem o botão. Em dois minutos, a maré leva o barco até a Bia.
-    엔히키: 그놈한테 버튼이 있어. 2분이면 물살이 배를 비아한테 데려가.
+    엔히키: 그놈한테 버튼이 있어요. 2분이면 물살이 배를 비아한테 데려가요.
 
 50. HENRIQUE: Dezesseis degraus até o trapiche. Descendo.
-    엔히키: 선착장까지 계단 열여섯 개. 내려간다.
+    엔히키: 선착장까지 계단 열여섯 개. 내려가요.
 
 ### 장면 2 — 10시 15분, 도카스 밑 선착장과 교각
 
@@ -242,13 +242,13 @@
     이반: 넌 시킬 수 없어.
 
 73. HENRIQUE: Débora, trapiche, agora! Ele não vai largar!
-    엔히키: 데보라, 선착장, 지금! 이놈 안 놔!
+    엔히키: 데보라, 선착장, 지금요! 이놈 안 놔요!
 
 74. DÉBORA: Henrique? Henrique, responde! Se você estiver me ouvindo, faz qualquer barulho!
     데보라: 엔히키? 엔히키, 대답해요! 내 말 들리면 아무 소리라도 내요!
 
 75. HENRIQUE: ... Ele me acertou. Corda de náilon. Tô amarrado num pilar, com a água subindo.
-    엔히키: …… 맞았어. 나일론 밧줄. 기둥에 묶였어. 물이 차오르고 있어.
+    엔히키: …… 맞았어요. 나일론 밧줄. 기둥에 묶였어요. 물이 차오르고 있어요.
 
 76. IVAN: Maré sobe.
     이반: 물이 차오른다.
@@ -266,19 +266,19 @@
     데보라: 엔히키, 그놈 어디로 갔어요? 방향만 말해요, 사람 보낼게요.
 
 81. HENRIQUE: Escada acima. Pro deque da Docas. Ele quer ver de cima, como se fosse um espetáculo.
-    엔히키: 계단 위로. 도카스 데크로. 위에서 보고 싶은 거야. 무슨 공연이라도 되는 것처럼.
+    엔히키: 계단 위로요. 도카스 데크로. 위에서 보고 싶은 거예요. 무슨 공연이라도 되는 것처럼.
 
 82. DÉBORA: Minha equipe tá no portão três. Trinta segundos, se ninguém travar a passagem.
     데보라: 우리 팀이 3번 게이트에 있어요. 아무도 길을 막지 않으면 30초.
 
 83. HENRIQUE: Não vem pra mim. Vai atrás dele. O celular, Débora! Se ele apertar, nada disso vai ter servido.
-    엔히키: 나한테 오지 마. 그놈 쫓아. 휴대폰, 데보라! 그놈이 누르면 이 모든 게 헛일이야.
+    엔히키: 나한테 오지 마요. 그놈 쫓아요. 휴대폰, 데보라! 그놈이 누르면 이 모든 게 헛일이에요.
 
 84. DÉBORA: E você? Eu não vou deixar que você se afogue aí.
     데보라: 당신은요? 거기서 빠져 죽게 두진 않을 거예요.
 
 85. HENRIQUE: A água tá no meu peito. Eu me viro, nem que eu tenha que roer a corda.
-    엔히키: 물이 가슴까지 왔어. 내가 알아서 할게. 밧줄을 이로 끊어야 하더라도.
+    엔히키: 물이 가슴까지 왔어요. 내가 알아서 할게요. 밧줄을 이로 끊어야 하더라도.
 
 ### 절정 — 10시 22분, 만조의 교각 · 표류하는 지원선 · 도카스 산책로
 
@@ -307,7 +307,7 @@
     카우앙: 비아, 시위대에서 멀어졌어. 300미터. 여기서 터지면 우리만 다쳐.
 
 94. HENRIQUE: A água chegou no pescoço. Quarenta centímetros por minuto. Vinte, se eu contar devagar.
-    엔히키: 물이 목까지 왔어. 분당 40센티미터. 천천히 세면 20.
+    엔히키: 물이 목까지 왔어요. 분당 40센티미터. 천천히 세면 20.
 
 95. DÉBORA: Henrique, aguenta! Tô subindo atrás dele! Não ouse morrer antes que eu chegue!
     데보라: 엔히키, 버텨요! 그놈 쫓아 올라가고 있어요! 내가 가기 전에 감히 죽지 마요!
@@ -328,13 +328,13 @@
      비아: 테이프 자르는 중. 테이프만. 전선은 하나도 안 건드려, 맹세해.
 
 101. HENRIQUE: Tesoura. A tesoura da minha mãe. No bolso. Se a Bia não tivesse me dado, eu já teria me afogado.
-     엔히키: 가위. 우리 어머니 가위. 주머니에. 비아가 안 줬으면 난 벌써 빠져 죽었을 거야.
+     엔히키: 가위. 우리 어머니 가위. 주머니에. 비아가 안 줬으면 난 벌써 빠져 죽었을 거예요.
 
 102. DÉBORA: Henrique, que tesoura? Você tá delirando?
      데보라: 엔히키, 무슨 가위요? 헛소리하는 거예요?
 
 103. HENRIQUE: A Bia me deu ontem, pra dar sorte. Minha mão alcança, se eu girar o ombro.
-     엔히키: 비아가 어제 줬어. 행운을 빈다고. 어깨를 돌리면 손이 닿아.
+     엔히키: 비아가 어제 줬어요. 행운을 빈다고. 어깨를 돌리면 손이 닿아요.
 
 104. HENRIQUE: Corda de náilon. Grossa. Corta, Dona Keiko. Corta.
      엔히키: 나일론 밧줄. 두꺼워. 잘라 줘요, 도나 케이코. 잘라 줘요.
@@ -453,7 +453,7 @@
      데보라: 엔히키. 이반이 한마디도 안 해요. 사법거래 얘기를 꺼내도요.
 
 142. HENRIQUE: Nem vai dizer. Ele só faz o que mandam. A pergunta é quem manda, e de onde.
-     엔히키: 앞으로도 안 할 거야. 그놈은 시키는 것만 해. 문제는 누가, 어디서 시키느냐지.
+     엔히키: 앞으로도 안 할 거예요. 그놈은 시키는 것만 해요. 문제는 누가, 어디서 시키느냐죠.
 
 143. NANDA: Tio. O celular do Ivan recebeu uma ligação às dez e quarenta e um, logo depois que eu derrubei o perfil.
      난다: 아저씨. 이반 휴대폰에 10시 41분에 전화가 왔어. 내가 계정을 내린 바로 직후에.
@@ -474,7 +474,7 @@
      데보라: 단발기 한 대. 20분 전에 이륙. 비행 계획서상 목적지는 마카파.
 
 149. HENRIQUE: Macapá, não. Ele vai pro norte. Pra fronteira.
-     엔히키: 마카파가 아니야. 북쪽으로 가는 거야. 국경으로.
+     엔히키: 마카파가 아니에요. 북쪽으로 가는 거예요. 국경으로.
 
 150. DÉBORA: Oiapoque. O Otávio está fugindo do Brasil.
      데보라: 오이아포키. 오타비우가 브라질을 빠져나가려 하고 있어요.

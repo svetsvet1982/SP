@@ -441,7 +441,7 @@
      데보라: 정리 잘하는 사람도 있어요, 올리베이라. 놀랍겠지만 범죄판에도요.
 
 137. NANDA: Organizada demais. E as placas de vídeo estavam frias, mano. Frias, como se nunca tivessem rodado.
-     난다: 너무 정리돼 있었어요. 그리고 그래픽카드가 차가웠어, 형. 한 번도 안 돌아간 것처럼 차가웠다고.
+     난다: 너무 정리돼 있었어요. 그리고 그래픽카드가 차가웠어, 아저씨. 한 번도 안 돌아간 것처럼 차가웠다고.
 
 138. HENRIQUE: Na sala fria tudo é frio.
      엔히키: 냉방실에선 다 차갑지.
@@ -459,7 +459,7 @@
      데보라: 대본은요?
 
 143. NANDA: Arquivo criado ontem, vinte e três e catorze. Com data, hora e pasta bonitinha.
-     난다: 어제 23시 14분에 만든 파일이야. 날짜, 시간, 예쁜 폴더까지.
+     난다: 어제 23시 14분에 만든 파일이에요. 날짜, 시간, 예쁜 폴더까지.
 
 144. HENRIQUE: Vinte e três e catorze.
      엔히키: 23시 14분.
@@ -477,7 +477,7 @@
      엔히키: 그들이 우리가 압수하길 원했던 거요.
 
 149. NANDA: Mano, isso aqui é isca.
-     난다: 형, 이건 미끼야.
+     난다: 아저씨, 이건 미끼야.
 
 150. NANDA: A fazenda de verdade não tem endereço.
      난다: 진짜 농장은 주소가 없어.

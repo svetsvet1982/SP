@@ -167,7 +167,7 @@
     타투: 알았죠. 똑같은 걸 서른 개쯤 달았어요. 2022년에.
 
 49. HENRIQUE: E no apartamento do Renato você ficou calado, na frente da delegada. Por quê?
-    엔히키: 그런데 헤나투 아파트에선 입 다물고 있었지. 수사관 앞에서. 왜?
+    엔히키: 그런데 헤나투 아파트에선 입 다물고 있었지. 수사관님 앞에서. 왜?
 
 50. TATU: O que o senhor queria? "Oi, doutora, eu era araponga de aluguel"?
     타투: 뭘 바랐어요? "안녕하세요, 수사관님, 저 청부 첩보원이었어요"?

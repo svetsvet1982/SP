@@ -63,7 +63,7 @@
     클라우지아: 창문 조심해요. 제발.
 
 15. DÉBORA: Polícia Federal. Mãos na parede. Devagar.
-    데보라: 연방경찰. 손 벽에 대. 천천히.
+    데보라: 연방경찰. 손 벽에 대요. 천천히.
 
 ### 장면 1 — Renato의 아파트, 거실
 
@@ -71,7 +71,7 @@
     엔히키: 안녕하세요, 수사관님. 필요하시면 열쇠는 있어요.
 
 17. DÉBORA: Não preciso. Eu tenho uma arma e um mandado. Nome.
-    데보라: 필요 없어. 난 총이랑 영장이 있거든. 이름.
+    데보라: 필요 없어요. 난 총이랑 영장이 있거든요. 이름.
 
 18. HENRIQUE: Henrique Sakamoto Prado.
     엔히키: 엔히키 사카모투 프라두.
@@ -89,73 +89,73 @@
     엔히키: 이미 아시잖아요. 아니면 그런 표정으로 그렇게 묻진 않으시겠죠.
 
 23. DÉBORA: Responda. Antes disso.
-    데보라: 대답해. 그 전에.
+    데보라: 대답해요. 그 전에.
 
 24. HENRIQUE: Oficial de inteligência da Abin, durante dezesseis anos. Contrainteligência e sinais.
     엔히키: 아빈 정보관이요, 16년 동안. 방첩이랑 신호정보.
 
 25. DÉBORA: Saiu por quê?
-    데보라: 왜 나왔지?
+    데보라: 왜 나왔죠?
 
 26. HENRIQUE: Divergência de método com a direção, digamos assim.
     엔히키: 지휘부와의 방법론상 이견이라고 해 두죠.
 
 27. DÉBORA: Bonito. Frase de currículo. Saiu por quê?
-    데보라: 근사하네. 이력서 문장이야. 왜 나왔지?
+    데보라: 근사하네요. 이력서 문장이에요. 왜 나왔죠?
 
 28. HENRIQUE: Mandaram que eu fizesse uma coisa errada. Eu não fiz e saí.
     엔히키: 잘못된 걸 하라고 시켰어요. 전 안 했고, 나왔죠.
 
 29. DÉBORA: E o Renato fez?
-    데보라: 그럼 헤나투는 했나?
+    데보라: 그럼 헤나투는 했나요?
 
 30. HENRIQUE: Pergunte a ele.
     엔히키: 그 사람한테 물어보세요.
 
 31. DÉBORA: Engraçado, visse? Ele está morto. E você rompeu um lacre federal, que é crime.
-    데보라: 웃기네, 그치? 그 사람은 죽었어. 그리고 당신은 연방 봉인을 뜯었고. 그건 범죄야.
+    데보라: 웃기네요, 그렇죠? 그 사람은 죽었어요. 그리고 당신은 연방 봉인을 뜯었고요. 그건 범죄예요.
 
 32. HENRIQUE: Eu descolei um adesivo. Posso abaixar as mãos?
     엔히키: 스티커 하나 뗐을 뿐이에요. 손 내려도 될까요?
 
 33. DÉBORA: Pode. Devagar. Onde você estava na terça, às 23h40?
-    데보라: 내려. 천천히. 화요일 밤 11시 40분에 어디 있었지?
+    데보라: 내려요. 천천히. 화요일 밤 11시 40분에 어디 있었죠?
 
 34. HENRIQUE: Em casa, na Mooca, dormindo. Sozinho, infelizmente, o que não ajuda o meu álibi.
     엔히키: 집이요, 모오카에서 자고 있었어요. 안타깝게도 혼자서요. 알리바이엔 도움이 안 되겠네요.
 
 35. DÉBORA: E esta madrugada, às duas, você trocou de hotel. Por quê?
-    데보라: 그리고 오늘 새벽 2시에 호텔을 바꿨지. 왜?
+    데보라: 그리고 오늘 새벽 2시에 호텔을 바꿨죠. 왜요?
 
 36. HENRIQUE: A senhora está me seguindo desde ontem? Isso tem mandado?
     엔히키: 어제부터 절 미행하신 거예요? 영장은 있고요?
 
 37. DÉBORA: Pergunta minha primeiro. Por quê?
-    데보라: 내 질문이 먼저야. 왜?
+    데보라: 내 질문이 먼저예요. 왜요?
 
 38. HENRIQUE: Recebi uma mensagem com as coordenadas exatas do meu quarto, inclusive o andar.
     엔히키: 제 방의 정확한 좌표가 담긴 메시지를 받았거든요. 층수까지.
 
 39. DÉBORA: E saiu correndo.
-    데보라: 그래서 도망쳤고.
+    데보라: 그래서 도망쳤고요.
 
 40. HENRIQUE: Saí andando rápido. É diferente, embora pareça a mesma coisa.
     엔히키: 빨리 걸어 나갔죠. 똑같아 보여도 그건 달라요.
 
 41. DÉBORA: Quem mandaria as suas coordenadas para você mesmo, no meio da noite?
-    데보라: 누가 한밤중에 당신 좌표를 당신한테 보내겠어?
+    데보라: 누가 한밤중에 당신 좌표를 당신한테 보내겠어요?
 
 42. HENRIQUE: Alguém que quer que eu saiba que está olhando.
     엔히키: 자기가 보고 있다는 걸 내가 알길 바라는 누군가요.
 
 43. DÉBORA: Ou alguém que você inventou agora. Sou de Recife e não nasci ontem.
-    데보라: 아니면 방금 지어낸 누군가거나. 난 헤시피 출신이고, 어제 태어난 사람도 아니야.
+    데보라: 아니면 방금 지어낸 누군가거나요. 난 헤시피 출신이고, 어제 태어난 사람도 아니에요.
 
 44. HENRIQUE: Então me diga uma coisa: por que a Federal abriu inquérito num suicídio?
     엔히키: 그럼 하나만 말해 주세요. 자살 사건에 왜 연방경찰이 수사를 개시했죠?
 
 45. DÉBORA: Quem faz as perguntas aqui sou eu, e o inquérito está sob sigilo.
-    데보라: 여기서 질문은 내가 해. 그리고 수사는 비공개야.
+    데보라: 여기서 질문은 내가 해요. 그리고 수사는 비공개예요.
 
 46. HENRIQUE: E por que a senhora está aqui às seis da manhã? Sozinha?
     엔히키: 그리고 왜 아침 6시에 여기 계시죠? 혼자서?
@@ -167,7 +167,7 @@
     엔히키: 조용해지셨네요. 헤나투가 죽기 전에 연방경찰을 찾아갔죠, 그렇죠?
 
 49. DÉBORA: Fato: duas semanas atrás, queria depor. Prova: nenhuma. Prazo: acabou na terça.
-    데보라: 사실, 2주 전에 증언하고 싶다고 했어. 증거, 없음. 기한, 화요일에 끝났지.
+    데보라: 사실, 2주 전에 증언하고 싶다고 했어요. 증거, 없음. 기한, 화요일에 끝났죠.
 
 50. HENRIQUE: Então a senhora não acha que fui eu. Acha que eu sei quem foi.
     엔히키: 그럼 제가 했다고 생각하는 게 아니군요. 누가 했는지 안다고 생각하는 거죠.
@@ -178,7 +178,7 @@
     타투: 실례, 실례합니다. 히베이루 부사관, 통신병과. 예비역이죠, 다행히도.
 
 52. DÉBORA: Quem chamou esse senhor?
-    데보라: 이 아저씨는 누가 불렀어?
+    데보라: 이 아저씨는 누가 불렀어요?
 
 53. HENRIQUE: Eu. Walter Ribeiro, o Tatu, que é meu motorista quando estou em Brasília.
     엔히키: 제가요. 발테르 히베이루, 타투. 제가 브라질리아에 올 때 기사예요.
@@ -256,7 +256,7 @@
     엔히키: 그럼 저쪽에 있는 누군가가 수사관님 심문을 처음부터 끝까지 들었겠네요.
 
 78. DÉBORA: Ouviu o meu nome. E ouviu o seu.
-    데보라: 내 이름을 들었지. 당신 이름도.
+    데보라: 내 이름을 들었겠죠. 당신 이름도요.
 
 79. HENRIQUE: E ouviu que eu não sei de nada. Isso é bom, desde que continue assim.
     엔히키: 그리고 제가 아무것도 모른다는 것도요. 계속 그렇게 믿는다면 좋은 거죠.
@@ -271,13 +271,13 @@
     타투: 어디선가요. 부대 시절 옛날 일이라. 나중에 생각날 거예요.
 
 83. DÉBORA: Eu arranco esse aparelho e mando para a perícia antes que alguém apague os dados.
-    데보라: 누가 데이터를 지우기 전에 저 장치 뜯어서 감식반에 보낼 거야.
+    데보라: 누가 데이터를 지우기 전에 저 장치 뜯어서 감식반에 보낼 거예요.
 
 84. HENRIQUE: Não. Se a senhora arrancar, eles vão saber que a gente sabe.
     엔히키: 안 돼요. 뜯으시면 우리가 안다는 걸 그쪽이 알게 돼요.
 
 85. DÉBORA: Então o quê? A gente faz teatro para os arapongas?
-    데보라: 그럼 뭐? 첩보원 놈들 앞에서 연극이라도 해?
+    데보라: 그럼 뭐요? 첩보원 놈들 앞에서 연극이라도 해요?
 
 ### 절정 — 다시 Renato의 아파트 → Tatu의 택시 안
 
@@ -285,7 +285,7 @@
     엔히키: 바로 그거예요. 그쪽이 계속 듣게 두는 게 나아요. 연기할 줄 아세요?
 
 87. DÉBORA: Em Recife eu dancei quadrilha junina. Serve?
-    데보라: 헤시피에서 6월 축제 춤은 춰 봤어. 그거면 돼?
+    데보라: 헤시피에서 6월 축제 춤은 춰 봤어요. 그거면 돼요?
 
 88. HENRIQUE: Serve. Eu falo do violão. A senhora reclama de mim sem parar.
     엔히키: 충분해요. 전 기타 얘기를 할게요. 수사관님은 저한테 계속 짜증 내시고요.
@@ -300,7 +300,7 @@
     타투: 그건 공짜로도 해 드리죠.
 
 92. DÉBORA: Pronto, seu Henrique. O apartamento está limpo. Perdeu a viagem.
-    데보라: 됐어요, 엔히키 씨. 아파트는 깨끗해요. 헛걸음하셨네.
+    데보라: 됐어요, 엔히키 씨. 아파트는 깨끗해요. 헛걸음하셨네요.
 
 93. HENRIQUE: Eu só vim buscar uma lembrança para a viúva, antes que joguem tudo fora.
     엔히키: 전 그냥 다 버리기 전에 미망인한테 줄 유품 하나 가지러 온 거예요.
@@ -351,19 +351,19 @@
      데보라: 당신도요. 그리고 다시는 여기 오지 마요.
 
 109. DÉBORA: Agora fala. O que tinha embaixo do forro?
-     데보라: 이제 말해. 안감 밑에 뭐가 있었어?
+     데보라: 이제 말해요. 안감 밑에 뭐가 있었어요?
 
 110. HENRIQUE: Um pen drive preto, sem marca. E um bilhete dobrado.
      엔히키: 상표 없는 검은 USB요. 그리고 접힌 쪽지 하나.
 
 111. DÉBORA: Lê.
-     데보라: 읽어.
+     데보라: 읽어요.
 
 112. HENRIQUE: (lendo) "Para o H. A senha é a música que eu tocava mal. Você sempre reclamava."
      엔히키: (읽으며) "H에게. 비밀번호는 내가 엉망으로 치던 노래야. 넌 늘 투덜댔지."
 
 113. DÉBORA: Isso é prova num inquérito federal. Me entrega. Agora.
-     데보라: 그건 연방 수사의 증거야. 넘겨. 지금.
+     데보라: 그건 연방 수사의 증거예요. 넘겨요. 지금.
 
 114. HENRIQUE: O Renato procurou a PF. Duas semanas depois, caiu da janela. Coincidência?
      엔히키: 헤나투가 연방경찰을 찾아갔죠. 2주 뒤에 창밖으로 떨어졌고요. 우연일까요?
@@ -375,31 +375,31 @@
      타투: 전 운전만 하고 있어요. 아무것도 못 들었습니다. 확인.
 
 117. DÉBORA: Você está dizendo que tem vazamento dentro da Federal? Que alguém da minha equipe falou?
-     데보라: 연방경찰 안에 유출이 있다는 거야? 우리 팀 누가 입을 놀렸다고?
+     데보라: 연방경찰 안에 유출이 있다는 거예요? 우리 팀 누가 입을 놀렸다고요?
 
 118. HENRIQUE: Estou dizendo que alguém sabia da visita dele. Talvez pelos metadados do celular.
      엔히키: 누군가 그 사람 방문을 알고 있었다는 거예요. 어쩌면 휴대폰 메타데이터로.
 
 119. DÉBORA: Então faz uma proposta. Rápido, antes que eu mude de ideia.
-     데보라: 그럼 제안해 봐. 빨리, 내 마음 바뀌기 전에.
+     데보라: 그럼 제안해 봐요. 빨리, 내 마음 바뀌기 전에.
 
 120. HENRIQUE: Eu abro o pen drive e, em quarenta e oito horas, entrego o que tiver.
      엔히키: 제가 USB를 열고, 48시간 안에 들어 있는 건 다 넘겨 드리죠.
 
 121. DÉBORA: Vinte e quatro. E você atende quando eu ligar.
-     데보라: 24시간. 그리고 내가 전화하면 받아.
+     데보라: 24시간. 그리고 내가 전화하면 받아요.
 
 122. HENRIQUE: ...
      엔히키: ……
 
 123. DÉBORA: Ficou quieto. Isso não é um sim, visse?
-     데보라: 조용하네. 그건 '네'가 아니야, 알지?
+     데보라: 조용하네요. 그건 '네'가 아니에요, 알죠?
 
 124. HENRIQUE: Trinta e seis horas. E isso fica fora da PF, sem relatório e sem monitoramento.
      엔히키: 36시간. 그리고 이건 연방경찰 밖에서만. 보고서도, 감시도 없이.
 
 125. DÉBORA: Fechado. Fato, prova, prazo. Passou do prazo, eu te prendo.
-     데보라: 좋아. 사실, 증거, 기한. 기한 넘기면 잡아넣을 거야.
+     데보라: 좋아요. 사실, 증거, 기한. 기한 넘기면 잡아넣을 거예요.
 
 ### 마무리 — 오후 3시, Sudoeste, Cláudia 언니의 아파트 문 앞
 

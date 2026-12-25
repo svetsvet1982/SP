@@ -184,7 +184,7 @@
     데보라: 알부케르키 대법관이 발부한 체포영장이에요. 당신이 말하는 동안, 8시 31분에.
 
 54. HENRIQUE: Durante a entrevista. Então ele estava assistindo, como eu esperava que estivesse.
-    엔히키: 인터뷰 도중에요. 그럼 내가 바란 대로 보고 계셨군.
+    엔히키: 인터뷰 도중에요. 그럼 내가 바란 대로 보고 계셨군요.
 
 55. DÉBORA: O país inteiro estava. Interceptação ilegal, abuso de autoridade, organização criminosa. Mãos.
     데보라: 온 나라가 보고 있었죠. 불법 감청, 직권남용, 범죄단체. 손 내밀어요.
@@ -202,7 +202,7 @@
     데보라: 카메라 앞이니까 더더욱이요. 나중에 아무도 짜고 한 거라곤 못 하게.
 
 60. HENRIQUE: Ela tem razão, Luísa. Deixa gravar. Se fosse diferente, eu mesmo pediria.
-    엔히키: 수사관 말이 맞아, 루이자. 찍게 둬. 안 그랬으면 내가 먼저 부탁했을 거야.
+    엔히키: 수사관님 말이 맞아, 루이자. 찍게 둬. 안 그랬으면 내가 먼저 부탁했을 거야.
 
 61. MOTTA: Delegada, o preso deveria ir direto pra carceragem, sem visita e sem telefone, conforme o protocolo.
     모타: 수사관님, 규정상 피의자는 바로 유치장으로 가야 합니다. 면회도 전화도 없이.
@@ -366,7 +366,7 @@
      데보라: 그럼 검문소는 우베라바 전에, 새벽에요. 내가 직접 지휘해요.
 
 114. HENRIQUE: Sem sirene e sem helicóptero, porque eles têm rádio de caminhoneiro e avisariam uns aos outros.
-     엔히키: 사이렌 없이, 헬기 없이. 놈들은 트럭 무전이 있어서 서로 알려 줄 테니까.
+     엔히키: 사이렌 없이, 헬기 없이. 놈들은 트럭 무전이 있어서 서로 알려 줄 테니까요.
 
 115. DÉBORA: Você vai me ensinar a fazer barreira agora, de dentro de uma cela?
      데보라: 이제 감방 안에서 나한테 검문소 세우는 법까지 가르치게요?
@@ -387,7 +387,7 @@
      루이자: 아무도 몰라. 비행 계획서가 아직 등록 안 됐거든.
 
 121. HENRIQUE: Vai ser depois das oito da noite. Ela quer ver o produto lançado antes de ir embora.
-     엔히키: 밤 8시 이후일 거야. 떠나기 전에 제품이 출시되는 건 보고 싶을 테니까.
+     엔히키: 밤 8시 이후일 거예요. 떠나기 전에 제품이 출시되는 건 보고 싶을 테니까요.
 
 122. DÉBORA: E ela não vota?
      데보라: 그 여자는 투표 안 해요?
@@ -461,7 +461,7 @@
      비아: 안녕, 아빠. 자. 잘 수 있으면.
 
 145. NANDA: Tio! Delegada! Vem ver. A pasta mudou de novo, agora mesmo.
-     난다: 아저씨! 수사관님! 와 봐요. 폴더가 또 바뀌었어, 지금 막.
+     난다: 아저씨! 수사관님! 와 봐요. 폴더가 또 바뀌었어요, 지금 막.
 
 146. DÉBORA: Fala.
      데보라: 말해요.

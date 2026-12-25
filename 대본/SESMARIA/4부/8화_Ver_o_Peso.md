@@ -25,7 +25,7 @@
     마네쿠: 아사이 나갑니다! 길 좀 비켜요, 형씨, 바구니 무거워요!
 
 02. HENRIQUE: Cinco da manhã e já tem mil pessoas aqui. Se a Bia passou por aqui, alguém deve ter visto.
-    엔히키: 새벽 5시인데 벌써 천 명은 있네. 비아가 여기 지나갔다면 누군가는 봤을 거야.
+    엔히키: 새벽 5시인데 벌써 천 명은 있네요. 비아가 여기 지나갔다면 누군가는 봤을 거예요.
 
 03. DÉBORA: Feira do açaí. Começa de madrugada, quando os barcos dos ribeirinhos chegam, e termina quando o sol esquenta.
     데보라: 아사이 시장이에요. 강변 주민들 배가 들어오는 새벽에 시작해서 해가 뜨거워지면 끝나요.
@@ -43,13 +43,13 @@
     데보라: 엔히키, 순찰차 두 대 있어요. 영장도, 공식 신고도, 내가 서명할 수 있는 건 아무것도 없어요.
 
 08. HENRIQUE: Ela é menor de idade e sumiu no meio da madrugada. Isso não basta?
-    엔히키: 미성년자가 한밤중에 사라졌어. 그걸로 부족해?
+    엔히키: 미성년자가 한밤중에 사라졌어요. 그걸로 부족해요?
 
 09. DÉBORA: Pra mim, basta. Menor desaparecido é busca imediata. Mas ninguém se mexe, a não ser que alguém registre a ocorrência.
     데보라: 나한텐 충분해요. 미성년자 실종은 즉시 수색 대상이에요. 하지만 누가 신고를 접수하지 않는 한 아무도 안 움직여요.
 
 10. HENRIQUE: Então a gente pergunta. Do jeito antigo, como se a gente ainda trabalhasse sem satélite.
-    엔히키: 그럼 물어보자. 옛날 방식으로. 위성 없이 일하던 시절처럼.
+    엔히키: 그럼 물어보죠. 옛날 방식으로. 위성 없이 일하던 시절처럼.
 
 11. DÉBORA: Você pergunta. Eu olho quem não quer responder, que é sempre quem sabe mais.
     데보라: 당신이 물어요. 난 대답하기 싫어하는 사람을 볼게요. 그런 사람이 늘 제일 많이 알거든요.
@@ -263,7 +263,7 @@
     데보라: 좋은 은신처네. 지금 당장 사본이 필요해. 누가 이 배를 가라앉히기로 하기 전에.
 
 80. HENRIQUE: E a Bia volta pra São Paulo hoje. Eu não aceito que ela fique mais um dia aqui.
-    엔히키: 그리고 비아는 오늘 상파울루로 돌아가. 하루라도 여기 더 있는 건 못 받아들여.
+    엔히키: 그리고 비아는 오늘 상파울루로 돌아가요. 하루라도 여기 더 있는 건 못 받아들여요.
 
 81. BIA: Não. Hoje tem o painel. Eu não vou fugir, nem que você me carregue até o aeroporto.
     비아: 싫어. 오늘 패널 있어. 안 도망가. 아빠가 공항까지 날 들고 간다 해도.
@@ -355,7 +355,7 @@
      데보라: 빌렸어요. 당신은 당분간 안 쓸 것 같아서. 대답해요.
 
 110. HENRIQUE: Vou perguntar pra quem sabe. ... Vitória.
-     엔히키: 아는 사람한테 물어봐야지. …… 비토리아.
+     엔히키: 아는 사람한테 물어봐야죠. …… 비토리아.
 
 111. VITÓRIA: Henrique! Que horror esse vídeo. Eu tô chocada, de verdade, como se tivessem feito comigo.
      비토리아: 엔히키! 그 영상 끔찍하더라. 정말 충격받았어. 나한테 그런 것처럼.
@@ -459,13 +459,13 @@
      데보라: 엔히키. 영상을 처음 봤을 때부터 한 가지가 마음에 걸려요.
 
 144. HENRIQUE: Só uma?
-     엔히키: 하나뿐이야?
+     엔히키: 하나뿐이에요?
 
 145. DÉBORA: O vídeo fala de armas antes que qualquer coisa tenha acontecido. Por quê?
      데보라: 영상이 아무 일도 일어나기 전에 무기 얘기를 해요. 왜죠?
 
 146. HENRIQUE: Porque estão preparando o público. Pra algo que ainda vai acontecer.
-     엔히키: 사람들을 준비시키는 거야. 아직 일어나지 않은 무언가를 위해.
+     엔히키: 사람들을 준비시키는 거예요. 아직 일어나지 않은 무언가를 위해.
 
 147. NANDA: Tio... saiu uma segunda parte. Agora. Do mesmo perfil.
      난다: 아저씨…… 2편이 올라왔어. 방금. 같은 계정에서.

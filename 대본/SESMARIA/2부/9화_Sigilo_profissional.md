@@ -42,7 +42,7 @@
     마르셀라: 난 「제3의 인물」 구속을 요청했지. 그게 당신인 줄 몰랐어.
 
 08. HENRIQUE: Você disse que sabia. Na frente da delegada.
-    엔히키: 알았다고 했잖아. 수사관 앞에서.
+    엔히키: 알았다고 했잖아. 수사관님 앞에서.
 
 09. MARCELA: Eu disse aquilo para a delegada. Não para você. Se fosse pra você, eu teria dito outra coisa.
     마르셀라: 그건 수사관한테 한 말이야. 당신한테가 아니라. 당신한테였으면 다른 말을 했겠지.
@@ -452,7 +452,7 @@
      난다: 끊었어.
 
 142. HENRIQUE: Débora. Atende. Atende, Débora.
-     엔히키: 데보라. 받아. 받으라고, 데보라.
+     엔히키: 데보라. 받아요. 받으라고요, 데보라.
 
 143. DÉBORA: Eu imaginei que você ia ligar.
      데보라: 전화할 줄 알았어요.
