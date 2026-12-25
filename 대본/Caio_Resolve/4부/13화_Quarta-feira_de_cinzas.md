@@ -22,7 +22,7 @@
 01. RENATA: Caio! Aqui. Mesmo balcão. Dois pingados e dois pães na chapa.
     헤나타: 카이우! 여기. 같은 카운터. 밀크커피 두 잔이랑 철판 토스트 두 개.
 
-02. CAIO: Rê. Quarta-feira de cinzas, nove da manhã. Você não pulou Carnaval?
+02. CAIO: Rê. Quarta-feira de cinzas, nove da manhã. Você não pulou o Carnaval?
     카이우: 헤. 재의 수요일 아침 아홉 시. 카니발에 안 놀았어?
 
 03. RENATA: Pulei. Até ontem. Hoje é cinza. E trabalho.
@@ -44,7 +44,7 @@
     카이우: 인공지능... 감독 코디네이터?
 
 09. RENATA: A robozinha cresceu. Agora tem cinco assistentes. No banco inteiro. E erram muito.
-    헤나타: 꼬마 로봇이 컸어. 이제 비서가 다섯이야. 은행 전체에. 그리고 엄청 틀려.
+    헤나타: 꼬마 로봇이 컸어. 이제 AI 비서가 다섯 개야. 은행 전체에. 그리고 엄청 틀려.
 
 10. CAIO: Ainda inventam resposta?
     카이우: 아직도 답을 지어내?
@@ -55,7 +55,7 @@
 12. CAIO: Lembram do cara que foi demitido em sete minutos.
     카이우: 7분 만에 잘린 사람으로 기억하겠지.
 
-13. RENATA: Lembram de quem ensinou a robozinha a dizer "não sei". Quanto acha que paga?
+13. RENATA: Lembram de quem ensinou a robozinha a dizer "não sei". Quanto você acha que paga?
     헤나타: 꼬마 로봇한테 "모르겠습니다"를 가르친 사람으로 기억해. 얼마 줄 것 같아?
 
 14. CAIO: Não sei. Seis? Igual antes?
@@ -146,7 +146,7 @@
     카이우: 재의 수요일이잖아요, 피르미누.
 
 43. FIRMINO: Mas a cara é de outra coisa. Eu conheço as caras, visse?
-    피르미누: 근데 얼굴은 다른 거예요. 전 얼굴은 다 알잖아요, 아시겠죠?
+    피르미누: 근데 얼굴은 다른 일이에요. 전 얼굴 보면 다 알아요, 아시겠죠?
 
 44. CAIO: O banco me ofereceu um emprego. Carteira assinada. Catorze mil.
     카이우: 은행이 일자리를 제안했어요. 정규직이요. 1만 4천.
@@ -158,13 +158,13 @@
     카이우: 예전의 두 배 넘어요.
 
 47. FIRMINO: Carteira assinada é segurança. Eu sei o que eu tô falando. Dezoito anos.
-    피르미누: 정규직은 안전이에요. 제가 뭘 말하는지 알아요. 18년이에요.
+    피르미누: 정규직은 안정이에요. 제가 겪어 봐서 하는 말이에요. 18년이에요.
 
 48. CAIO: O senhor aceitaria?
     카이우: 아저씨라면 받아들이시겠어요?
 
 49. FIRMINO: Eu? Com uma filha na faculdade e dívida de aluguel? Eu aceitava ontem.
-    피르미누: 저요? 대학생 딸에 밀린 월세에? 어제 받아들였죠.
+    피르미누: 저요? 대학생 딸에 밀린 월세에? 당장 받아들였죠.
 
 50. CAIO: E se o senhor fosse eu?
     카이우: 아저씨가 저라면요?
@@ -193,8 +193,8 @@
 58. CAIO: Rápido assim?
     카이우: 그렇게 빨리?
 
-59. RODRIGO: Eu aprendi uma coisa esse ano. Dinheiro firme é melhor que dinheiro milagroso.
-    호드리구: 올해 배운 게 하나 있어. 확실한 돈이 기적의 돈보다 나아.
+59. RODRIGO: Eu aprendi uma coisa no último ano. Dinheiro firme é melhor que dinheiro milagroso.
+    호드리구: 지난 1년 동안 배운 게 하나 있어. 확실한 돈이 기적의 돈보다 나아.
 
 60. RODRIGO: Catorze mil com carteira é firme. Eu perdi tudo procurando milagre.
     호드리구: 정규직 1만 4천은 확실한 거야. 난 기적을 찾다가 다 잃었어.
@@ -206,7 +206,7 @@
     카이우: 받지 말라고?
 
 63. JEFF: E o Caio Resolve? Tô com seis pedidos seus. O Seu Mário quer outra peça.
-    제프: 그럼 카이우 해결은? 네 의뢰 여섯 건이 나한테 있어. 마리우 씨가 부품 또 원해.
+    제프: 그럼 카이우 해결은? 형 의뢰 여섯 건이 나한테 있어. 마리우 씨가 부품 또 원해.
 
 64. RODRIGO: O Jefferson pode continuar.
     호드리구: 제페르송이 계속하면 되지.
@@ -301,11 +301,11 @@
 94. VERA: E eu seria a síndica com a pasta oito.
     베라: 그리고 전 여덟 번째 서류철을 든 관리인이고요.
 
-95. BIA: Então a sua pergunta não é sobre dinheiro.
-    비아: 그럼 당신 질문은 돈에 관한 게 아니네요.
+95. BIA: Então a sua dúvida não é sobre dinheiro.
+    비아: 그럼 카이우 고민은 돈 문제가 아니네요.
 
 96. CAIO: Não. É sobre de que lado da mesa eu quero sentar.
-    카이우: 네. 테이블 어느 쪽에 앉고 싶은지에 관한 거예요.
+    카이우: 네. 테이블 어느 쪽에 앉고 싶은지의 문제예요.
 
 97. ALDO: Caio, uma pergunta minha também.
     알두: 카이우, 나도 질문 하나.
@@ -374,7 +374,7 @@
     카이우: 그럼 다 알고 나서 상자를 열죠. 할아버지도 그걸 원하셨을 거예요.
 
 119. BIA: Você mudou, Caio. Em março, você ia abrir agora. Pra resolver logo.
-    비아: 당신 변했어요, 카이우. 3월이었으면 지금 열었을 거예요. 빨리 해결하려고.
+    비아: 변했어요, 카이우. 3월이었으면 지금 열었을 거예요. 빨리 해결하려고.
 
 120. CAIO: Em março, eu achava que resolver era fazer sozinho. Boa noite, vô. Até amanhã.
     카이우: 3월엔 해결이 혼자 하는 거라고 생각했어요. 잘 자요, 할아버지. 내일 봐요.

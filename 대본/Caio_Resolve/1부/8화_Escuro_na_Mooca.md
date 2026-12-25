@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 8화 · 서사 기능: 공동체 결속 · Firmino 가치의 증거
-> - 배경: 경비실·엘리베이터 문 앞(폭풍의 밤) → 7층 Lu 집 부엌(다음 날 오후) → 경비실(이틀째 밤), 4월 중순 화요일 밤~목요일 새벽
+> - 배경: 경비실·엘리베이터 문 앞(폭풍의 밤) → 7층 Lu 집 부엌(다음 날 오후~저녁) → 7층 Lu 집(셋째 날 오전, 전기 복구), 4월 하순 화요일 밤~목요일 오전
 > - 등장인물: Caio, Seu Firmino, Seu Aldo, Lúcia "Lu" Tanaka, Dona Neide, Jeff
 > - 반영 현안: H07 (정전·전력회사 대응) · H24 (폭우·가로수 붕괴)
 > - 난이도: B1− · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -78,7 +78,7 @@
     카이우: 왜요? 문 가까이 계시잖아요.
 
 21. FIRMINO: Se o elevador mexe, a pessoa cai no poço. Já vi acontecer.
-    피르미누: 엘리베이터가 움직이면 사람이 통로로 떨어져요. 그런 일 봤어요.
+    피르미누: 엘리베이터가 움직이면 사람이 승강로로 떨어져요. 그런 일 봤어요.
 
 22. CAIO: Então o que a gente faz?
     카이우: 그럼 어떻게 해요?
@@ -170,7 +170,7 @@
 51. ALDO: Essa eu conheço! Meu pai cantava em italiano, mas eu sei essa.
     알두: 그거 알아! 우리 아버지는 이탈리아어로 노래했지만 그건 알아.
 
-52. CAIO: Ouve, o barulho da moto. O Jeff voltou!
+52. CAIO: Ouve o barulho da moto. O Jeff voltou!
     카이우: 들어 보세요, 오토바이 소리요. 제프가 돌아왔어요!
 
 53. JEFF: Trouxe o técnico! Ele veio na garupa, todo molhado.
@@ -368,11 +368,11 @@
 117. LU: O prédio inteiro sabe. Aqui nada é segredo.
     루: 건물 전체가 다 알아. 여기선 비밀이 없어.
 
-118. FIRMINO: Boa noite, gente. Meu turno acabou há trinta horas.
-    피르미누: 안녕히 주무세요, 여러분. 제 근무는 30시간 전에 끝났어요.
+118. FIRMINO: Vou dormir, gente. Meu turno acabou há quarenta horas.
+    피르미누: 저 자러 갈게요, 여러분. 제 근무는 40시간 전에 끝났어요.
 
-119. CAIO: Vai descansar, Firmino. Amanhã eu cubro a manhã.
-    카이우: 가서 쉬세요, 피르미누. 내일 아침은 제가 맡을게요.
+119. CAIO: Vai descansar, Firmino. Hoje eu cubro a portaria.
+    카이우: 가서 쉬세요, 피르미누. 오늘은 제가 경비실 맡을게요.
 
 120. FIRMINO: O síndico na portaria? Essa eu quero ver, visse?
     피르미누: 관리인이 경비실에요? 그건 꼭 봐야겠네요, 아시겠죠?

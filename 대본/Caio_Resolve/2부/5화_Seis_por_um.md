@@ -129,8 +129,8 @@
 37. CAIO: Firmino, o senhor é doze por trinta e seis agora, né?
     카이우: 피르미누, 이제 12시간 근무 36시간 휴무시죠?
 
-38. FIRMINO: Desde o mês passado. Doze horas de trabalho, trinta e seis de descanso.
-    피르미누: 지난달부터요. 12시간 일하고 36시간 쉬어요.
+38. FIRMINO: Desde junho. Revezo com um folguista. Doze de trabalho, trinta e seis de folga.
+    피르미누: 6월부터요. 교대 근무자랑 번갈아 해요. 12시간 일하고 36시간 쉬어요.
 
 39. TONHÃO: E é bom?
     토냥: 그거 좋아?
@@ -183,8 +183,8 @@
 55. JEFF: Dez da manhã. Vou até as duas. Ou três.
     제프: 아침 열 시. 새벽 두 시까지 해. 아니면 세 시.
 
-56. TONHÃO: Dezesseis horas? Isso é dois turnos e meio.
-    토냥: 열여섯 시간? 그건 교대 두 번 반이야.
+56. TONHÃO: Dezesseis horas? Isso é dois turnos inteiros.
+    토냥: 열여섯 시간? 그건 교대 근무 두 번이야.
 
 57. JEFF: Aplicativo não tem turno, Tonhão. Tem meta.
     제프: 앱엔 교대가 없어요, 토냥. 목표만 있지.
@@ -211,7 +211,7 @@
     비아: 몇 시간 자요?
 
 65. JEFF: Umas cinco. Às vezes quatro. Tô acostumado.
-    제프: 다섯 시간쯤요. 가끔 네 시간. 익숙해요.
+    제프: 다섯 시간쯤이요. 가끔 네 시간. 익숙해요.
 
 66. BIA: Ninguém se acostuma a dormir quatro horas. A gente só não percebe o cansaço.
     비아: 네 시간 자는 데 익숙해지는 사람은 없어요. 피곤한 걸 모를 뿐이죠.
@@ -226,7 +226,7 @@
     제프: 둘이 짰지?
 
 70. OSVALDO: Pelo menos você escolhe quando trabalha, Jefferson. Eu não escolho nada.
-    오스발두: 그래도 당신은 언제 일할지 고르잖아요, 제페르송. 난 아무것도 못 골라요.
+    오스발두: 그래도 그쪽은 언제 일할지 고르잖아요, 제페르송. 난 아무것도 못 골라요.
 
 71. JEFF: Escolho? Se eu não trabalho na hora do pico, eu não pago o aluguel.
     제프: 고른다고요? 피크 시간에 안 하면 월세를 못 내요.
@@ -235,10 +235,10 @@
     제프: 그리고 오토바이에서 떨어지면 아무도 안 줘요. 휴가비도, 13월급도.
 
 73. OSVALDO: Então você tá pior que eu.
-    오스발두: 그럼 당신이 나보다 더 안 좋네요.
+    오스발두: 그럼 그쪽이 나보다 더 안 좋네요.
 
 74. JEFF: Não tô pior. Tô diferente. Eu sou livre, mano.
-    제프: 더 안 좋은 게 아니에요. 다른 거죠. 난 자유로워요, 형.
+    제프: 더 안 좋은 게 아니에요. 다른 거죠. 난 자유로워요.
 
 75. TONHÃO: Livre pra trabalhar dezesseis horas.
     토냥: 열여섯 시간 일할 자유.
@@ -279,8 +279,8 @@
 87. BIA: A escola dele tem período integral?
     비아: 그 애 학교에 종일반 있어요?
 
-88. OSVALDO: Não. Só de manhã. Integral é em outra escola, longe.
-    오스발두: 아뇨. 오전만요. 종일반은 다른 학교에 있어요, 멀리요.
+88. OSVALDO: Não. Só meio período. Integral é em outra escola, longe.
+    오스발두: 아뇨. 반나절만요. 종일반은 다른 학교에 있어요, 멀리요.
 
 89. BIA: Na minha escola tem atividade de contraturno. Futebol, leitura, reforço. Até as seis.
     비아: 우리 학교엔 방과 후 활동이 있어요. 축구, 독서, 보충수업. 여섯 시까지.
@@ -294,14 +294,14 @@
 92. CAIO: E das seis às onze?
     카이우: 여섯 시부터 열한 시까지는요?
 
-93. FIRMINO: Dia sim, dia não, tô de folga à noite. Mas babá não sou, visse?
-    피르미누: 이틀에 한 번은 저녁에 쉬어요. 근데 보모는 못 해요, 아시겠죠?
+93. FIRMINO: Dia sim, dia não, eu tô de folga. Mas babá não sou, visse?
+    피르미누: 이틀에 한 번은 쉬어요. 근데 보모는 못 해요, 아시겠죠?
 
 94. LU: Eu também não posso. Mas a Dona Neide pode.
     루: 나도 못 해. 근데 네이지 여사님은 되지.
 
 95. CAIO: Minha mãe? Ela já fica com a Duda à tarde. Mais um, tanto faz.
-    카이우: 우리 엄마요? 오후엔 두다랑 계세요. 한 명 더 있다고 달라지진 않으세요.
+    카이우: 우리 엄마요? 오후엔 두다랑 계세요. 한 명 더 는다고 별 차이 없을 거예요.
 
 96. OSVALDO: Eu não posso pedir isso pra sua mãe.
     오스발두: 어머님께 그런 부탁은 못 해요.
@@ -313,10 +313,10 @@
     제프: 그렇다고 하실 거야. 늘 그렇다고 하셔. 그다음엔 밥 주시고.
 
 99. OSVALDO: Eu pago. Com o que eu puder.
-    오스발두: 제가 낼게요. 제가 할 수 있는 만큼요.
+    오스발두: 제가 낼게요. 제가 할 수 있는 만큼이요.
 
 100. CAIO: Ela vai aceitar pagamento em compras do supermercado. Com desconto de funcionário.
-    카이우: 마트 장보기로 받으실걸요. 직원 할인으로요.
+    카이우: 마트 물건으로 받으실걸요. 직원 할인 받아서요.
 
 101. OSVALDO: Isso eu consigo. Isso eu consigo!
     오스발두: 그건 할 수 있어요. 그건 할 수 있어요!
@@ -333,11 +333,11 @@
 105. BIA: Viu? Às vezes o pequeno resolve antes do grande.
     비아: 봤죠? 가끔은 작은 쪽이 큰 쪽보다 먼저 해결해요.
 
-106. LU: Pergunta pra todo mundo. Se tivesse mais um dia de folga, o que vocês fariam?
-    루: 다들한테 물어볼게. 쉬는 날이 하루 더 있으면 뭐 할 거야?
+106. LU: Uma pergunta pra todos. Com mais um dia de folga, o que vocês fariam?
+    루: 다들한테 하나 물어볼게. 쉬는 날이 하루 더 있으면 뭐 할 거야?
 
 107. OSVALDO: Eu levaria o Davi no jogo do Juventus. Na Rua Javari. Ele nunca foi.
-    오스발두: 다비 데리고 주벤투스 경기 보러 갈래요. 자바리 거리에서요. 한 번도 안 가 봤어요.
+    오스발두: 다비 데리고 주벤투스 경기 보러 갈래요. 자바리 거리에서요. 애가 한 번도 안 가 봤어요.
 
 108. FIRMINO: Eu dormiria. E depois dormiria de novo.
     피르미누: 전 잘래요. 그러고 또 잘래요.

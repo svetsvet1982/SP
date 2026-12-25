@@ -79,7 +79,7 @@
 20. CAIO: Lanterna. Firmino, me dá a lanterna. Vou olhar a bomba da escada.
     카이우: 손전등. 피르미누, 손전등 주세요. 계단에서 펌프를 볼게요.
 
-21. FIRMINO: Cuidado. A escada tá escorregando.
+21. FIRMINO: Cuidado. A escada tá escorregadia.
     피르미누: 조심하세요. 계단이 미끄러워요.
 
 22. CAIO: A água tá no joelho. A bomba fica no fundo. Num poço.
@@ -122,13 +122,13 @@
     카이우: 전화해 주세요. 지금요.
 
 35. BATISTA: Alô? Firmino? Que barulho é esse? Chuva?
-    바치스타: 여보세요? 피르미누? 이게 무슨 소리야? 비?
+    바치스타: 여보세요? 피르미누? 이게 무슨 소리예요? 비요?
 
 36. FIRMINO: Seu Batista, a garagem alagou. A bomba não ligou. A boia prendeu.
     피르미누: 바치스타 씨, 차고가 잠겼어요. 펌프가 안 켜졌어요. 플로트가 걸렸어요.
 
 37. BATISTA: A energia tá desligada?
-    바치스타: 전기는 꺼져 있어?
+    바치스타: 전기는 꺼져 있어요?
 
 38. CAIO: Desliguei, Seu Batista. Tá tudo desligado.
     카이우: 껐어요, 바치스타 씨. 다 꺼져 있어요.
@@ -139,11 +139,11 @@
 40. JEFF: Da Penha até aqui? Com a rua alagada?
     제프: 펭냐에서 여기까지요? 길이 잠겼는데요?
 
-41. BATISTA: Tem um caminho alto. Pela Radial. Eu conheço. Vinte anos dirigindo ônibus na chuva.
-    바치스타: 높은 길이 있어요. 하지아우 대로로. 알아요. 빗속에서 20년 버스를 몰았거든요.
+41. BATISTA: Tem caminho alto. Pela Radial. Eu conheço. Vinte e cinco anos de garagem de ônibus.
+    바치스타: 높은 길이 있어요. 하지아우 대로로. 알아요. 버스 차고지에서 25년이에요.
 
 42. LU: A água parou de subir?
-    루: 물이 그만 차올라?
+    루: 물 이제 안 차올라?
 
 43. FIRMINO: Parou. A chuva diminuiu. Mas já tem meio metro na garagem.
     피르미누: 멈췄어요. 비가 약해졌어요. 근데 차고에 벌써 반 미터예요.
@@ -157,7 +157,7 @@
 46. JEFF: Faltam quatro parcelas. Quatro. Eu ia quitar em maio.
     제프: 네 번 남았어. 네 번. 5월에 다 갚으려고 했는데.
 
-47. LU: A minha Kombi tem o motor atrás. Lá em cima. Talvez a água não chegou.
+47. LU: Minha Kombi tem o motor atrás. Lá em cima. Talvez a água não tenha chegado.
     루: 내 콤비는 엔진이 뒤에 있어. 위쪽에. 물이 안 닿았을 수도 있어.
 
 48. CAIO: Talvez. A gente vê quando a água baixar.
@@ -308,7 +308,7 @@
     카이우: 비닐봉지 하나랑 100밀리 비 때문에 잠긴 거예요. 아저씨 때문이 아니라.
 
 97. FIRMINO: E o clube. E o aluguel. E a Jéssica com quatro conduções.
-    피르미누: 그리고 클럽. 그리고 월세. 그리고 네 번 갈아타는 제시카.
+    피르미누: 그리고 클럽. 그리고 월세. 그리고 하루에 차를 네 번 타는 제시카.
 
 98. CAIO: Eu sei.
     카이우: 알아요.

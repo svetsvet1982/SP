@@ -10,7 +10,7 @@
 > - 난이도: B1 · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(재난 문자 낭독 예외 1회, 06번 턴).
 > - 언어 메모: 기상 어휘 — umidade relativa do ar, queimada, fuligem(그을음), qualidade do ar, Defesa Civil. 「bombinha」(흡입기, 구어), 「espaçador」.
-> - 이번 화의 복선 설치: Bia 「Todo ano é atípico」(→3부 12화 폭염) · 카이우-Bia 옥상 첫 커피(→3부 15화 옥상 고백) · Rodrigo가 흡입기 리필을 잊은 이유 「o clube」(→4부 4화) · Duda 뎅기 백신 예약(회수) · DIY 공기청정기(→3부 12화)
+> - 이번 화의 복선 설치: Bia 「Todo ano é atípico」(→3부 12화 폭염) · 카이우-Bia 옥상 첫 커피(→3부 15화 옥상 고백) · Rodrigo가 흡입기 리필을 잊은 이유 「o clube」(→4부 4화) · Duda 뎅기 백신 10월 말 예약(뎅기 후 6개월 대기) · DIY 공기청정기(→3부 12화)
 > - 이번 화 회수: 2부 8화 Bia의 학교 컴퓨터실 의뢰 · 2부 8화 「Esse café eu pago」 · 1부 9화 Duda의 뎅기 백신 누락
 > - 사실 확인 메모: 대기질 경보 기준·학교 야외 활동 중단 지침, 무상 의약품 프로그램의 천식약 포함 여부는 집필 시점 재확인.
 
@@ -43,7 +43,7 @@
     카이우: 그리고 우린 여기서 토요일에 컴퓨터를 고치고 있고요.
 
 09. BIA: Você que escolheu sábado. Por causa do seu emprego de robô.
-    비아: 토요일은 당신이 골랐잖아요. 로봇 일 때문에요.
+    비아: 토요일은 카이우가 골랐잖아요. 로봇 일 때문에요.
 
 10. CAIO: Emprego de três semanas. Faltam dez dias.
     카이우: 3주짜리 일이에요. 열흘 남았어요.
@@ -67,7 +67,7 @@
     카이우: 벌써 했네요. 미안해요. 따뜻한 본체 안에서 행복하게 죽었어요.
 
 17. BIA: Você e as suas piadas.
-    비아: 당신이랑 그 농담들.
+    비아: 카이우는 맨날 농담이에요.
 
 18. CAIO: Tô nervoso. Você sabe.
     카이우: 긴장했어요. 알잖아요.
@@ -118,7 +118,7 @@
     비아: 매년 이례적이에요. 그럼 더는 이례적인 게 아니잖아요?
 
 34. CAIO: Faz sentido. Você devia escrever isso na lousa.
-    카이우: 일리 있네요. 칠판에 써야겠어요.
+    카이우: 일리 있네요. 그거 칠판에 써 두면 좋겠어요.
 
 35. BIA: Eu escrevo. Toda semana.
     비아: 써요. 매주요.
@@ -145,7 +145,7 @@
     카이우: 네. 400. 딱 맞네요. 고마워요.
 
 43. BIA: Agora o café. Você prometeu. Com o seu dinheiro.
-    비아: 이제 커피요. 약속했잖아요. 당신 돈으로.
+    비아: 이제 커피요. 약속했잖아요. 카이우 돈으로요.
 
 44. CAIO: Com o meu dinheiro. Que acabou de chegar.
     카이우: 제 돈으로요. 방금 들어온.
@@ -219,7 +219,7 @@
 67. CAIO: Voltei! Bombinha nova. E o espaçador.
     카이우: 왔어요! 새 흡입기. 그리고 보조 흡입 통이요.
 
-68. BIA: Duda, duas puffs. Com o espaçador. Devagar. Você sabe fazer.
+68. BIA: Duda, dois jatos. Com o espaçador. Devagar. Você sabe fazer.
     비아: 두다, 두 번 뿌려. 보조 통으로. 천천히. 할 줄 알지.
 
 69. DUDA: Sei... Pronto.
@@ -241,7 +241,7 @@
     비아: 구한 건 네 삼촌이지. 약국까지 뛰어간.
 
 75. CAIO: E você, que ficou contando até quatro.
-    카이우: 그리고 넷까지 같이 세어 준 당신이고요.
+    카이우: 그리고 넷까지 같이 세어 준 베아트리스고요.
 
 76. RODRIGO: Cheguei! Mãe, que aconteceu? A Duda tá bem?
     호드리구: 왔어요! 엄마, 무슨 일이에요? 두다 괜찮아요?
@@ -262,7 +262,7 @@
     카이우: 그리고 딸 흡입기는 잊었고.
 
 82. RODRIGO: Não me julga. Eu trabalho pra ela.
-    호드리구: 날 판단하지 마. 난 쟤 위해서 일하는 거야.
+    호드리구: 나한테 뭐라 하지 마. 난 쟤 위해서 일하는 거야.
 
 83. BIA: Senhor Rodrigo, posso falar uma coisa?
     비아: 호드리구 씨, 한마디 해도 될까요?
@@ -276,8 +276,8 @@
 86. RODRIGO: A vacina... Eu ia levar. Depois que ela melhorou.
     호드리구: 백신... 데려가려고 했죠. 다 나은 다음에.
 
-87. BIA: Ela melhorou em maio. Estamos em agosto.
-    비아: 5월에 나았잖아요. 지금 8월이에요.
+87. BIA: Ela melhorou em maio. Estamos em agosto. E nem marcou?
+    비아: 5월에 나았잖아요. 지금 8월이에요. 예약도 안 하셨어요?
 
 88. RODRIGO: Eu sei. Eu sei.
     호드리구: 알아요. 안다고요.
@@ -286,19 +286,19 @@
     두다: 아빠, 괜찮아. 바쁘잖아.
 
 90. RODRIGO: Não, filha. Não tá tudo bem. Me dá o celular. Vou marcar agora.
-    호드리구: 아니, 딸. 안 괜찮아. 휴대폰 줘. 지금 예약할게.
+    호드리구: 아니야, 우리 딸. 안 괜찮아. 휴대폰 줘. 지금 예약할게.
 
 91. NEIDE: Agora, Rodrigo. Na minha frente.
     네이지: 지금, 호드리구. 내 앞에서.
 
-92. RODRIGO: Agendado. Terça, às nove. No posto da Mooca. Eu levo. Prometo.
-    호드리구: 예약했어요. 화요일 9시. 모오카 보건소. 제가 데려갈게요. 약속해요.
+92. RODRIGO: Marcado. Fim de outubro, seis meses depois da dengue. Eu levo. Prometo.
+    호드리구: 잡았어요. 10월 말, 뎅기 걸리고 6개월 뒤로요. 제가 데려갈게요. 약속해요.
 
 93. DUDA: Promessa de pai.
     두다: 아빠 약속이라.
 
 94. RODRIGO: Promessa de pai que vai cumprir.
-    호드리구: 지킬 아빠 약속이야.
+    호드리구: 이번엔 지키는 아빠 약속이야.
 
 95. CAIO: E agora o ar da casa. Com essa fumaça, a Duda precisa de ar limpo.
     카이우: 이제 집 공기요. 이 연기에 두다는 깨끗한 공기가 필요해요.
@@ -319,13 +319,13 @@
     두다: 나도 도울래! 테이프 붙일게.
 
 101. BIA: Você descansa. Eu passo a fita. Você aponta onde.
-    비아: 넌 쉬어. 테이프는 내가 붙일게. 넌 어디인지 가리켜.
+    비아: 넌 쉬어. 테이프는 내가 붙일게. 넌 어디 붙일지 가리켜 줘.
 
 102. RODRIGO: Eu compro os filtros. Agora. Quantos?
     호드리구: 필터는 내가 살게. 지금. 몇 개?
 
 103. CAIO: Quatro. E compra também uns galões de água. Pro prédio.
-    카이우: 네 개. 그리고 물통도 몇 개 사 와. 건물용으로.
+    카이우: 네 개. 그리고 생수통도 몇 개 사 와. 건물용으로.
 
 104. RODRIGO: Pro prédio?
     호드리구: 건물용?
@@ -373,10 +373,10 @@
     비아: 그리고 가장 슬픈 노을이죠. 연기 때문에 예쁜 거니까요.
 
 119. CAIO: Você estraga tudo com a verdade, sabia?
-    카이우: 당신은 진실로 다 망쳐요, 알아요?
+    카이우: 베아트리스는 진실로 다 망쳐요, 알아요?
 
 120. BIA: E você conserta tudo com piada. A gente se completa, então.
-    비아: 그리고 당신은 농담으로 다 고치죠. 그럼 우린 서로를 채우는 거네요.
+    비아: 그리고 카이우는 농담으로 다 고치죠. 그럼 우린 서로 채워 주는 사이네요.
 
 ---
 

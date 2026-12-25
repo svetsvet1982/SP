@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 13화 · 서사 기능: 독립 에피소드 · Marisol 첫 등장(3부 착취 사건 씨앗) · Bia 로맨스 진전
-> - 배경: Rua Taquari 화요일 장터 「Pastel da Lu」 노점, 5월 하순 화요일 아침 6시 반~오후 1시(파장 xepa)
+> - 배경: Rua Taquari 화요일 장터 「Pastel da Lu」 노점, 5월 중순 화요일 아침 6시 반~오후 1시(파장 xepa)
 > - 등장인물: Caio, Lu, Marisol, Bia, Dona Neide, Freguesa(단골손님 Dona Cotinha·가상)
 > - 반영 현안: H13 (식료품 물가·커피값 급등) · 부차: 용량 축소 꼼수(reduflação) · H22 씨앗(이주민 야간 봉제 노동)
 > - 난이도: B1 · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -108,7 +108,7 @@
     카이우: 반죽은요? 기름은요? 노점, 가스, 마리솔 임금은요?
 
 31. MARISOL: E a taxa da feira. Pra prefeitura.
-    마리솔: 장터 사용료도요. 구청에 내는 거.
+    마리솔: 장터 사용료도요. 시청에 내는 거.
 
 32. CAIO: Tudo junto... dá uns nove reais por pastel.
     카이우: 다 합치면... 파스텔 하나에 9헤알쯤 나와요.
@@ -140,7 +140,7 @@
 41. CAIO: Sou o ajudante. Temporário. Pago em pastel.
     카이우: 보조예요. 임시로요. 파스텔로 월급 받아요.
 
-42. FREGUESA: Pagamento bom. Melhor que o meu aposentado.
+42. FREGUESA: Pagamento bom. Melhor que a minha aposentadoria.
     손님: 좋은 월급이네. 내 연금보다 낫다.
 
 43. LU: Dona Cotinha, uma pergunta. Se o pastel subir pra quinze, a senhora continua vindo?
@@ -222,13 +222,13 @@
     루: 계산도 수리도 잘해. 농담만 못하지.
 
 69. BIA: Isso eu já percebi.
-    비아: 그건 저도 이미 알아요.
+    비아: 그건 저도 벌써 눈치챘어요.
 
 70. CAIO: Ei! Eu tô aqui ouvindo.
     카이우: 저기요! 저 여기서 듣고 있어요.
 
 71. NEIDE: Bom dia, gente! Lu, me vê três de palmito. Caio, você aqui?
-    네이지: 안녕, 다들! 루, 팔미토 세 개 줘. 카이우, 너 여기 있었니?
+    네이지: 다들 좋은 아침! 루, 팔미토 세 개 줘. 카이우, 너 여기 있었니?
 
 72. CAIO: Ajudando, mãe. Pagamento em pastel.
     카이우: 돕고 있어요, 엄마. 파스텔로 월급 받아요.
@@ -272,14 +272,14 @@
 85. NEIDE: Trabalha demais, eu acho. Olha os olhos dela.
     네이지: 너무 많이 하는 것 같아. 저 눈 좀 봐.
 
-86. LU: Às vezes ela erra a conta, quando tá cansada. Ela nunca erra.
-    루: 피곤하면 가끔 계산을 틀려. 원래 절대 안 틀리는 앤데.
+86. LU: Ela erra a conta quando tá cansada. E normalmente ela nunca erra.
+    루: 피곤하면 계산을 틀려. 평소엔 절대 안 틀리는 앤데.
 
 87. CAIO: A senhora acha que tem algum problema, mãe?
     카이우: 엄마는 뭔가 문제가 있다고 보세요?
 
 88. NEIDE: Eu acho que eu já fui essa menina. Em 1983.
-    네이지: 내가 그 아이였던 것 같아. 1983년에.
+    네이지: 나도 저 아이 같았던 적이 있어. 1983년에.
 
 89. CAIO: Mãe...
     카이우: 엄마...
@@ -291,7 +291,7 @@
     루: 카이우, 새 간판 좀 도와줘. 글씨 크게.
 
 92. BIA: Deixa que eu escrevo. Professora tem letra de lousa.
-    비아: 제가 쓸게요. 선생님은 칠판 글씨가 있잖아요.
+    비아: 제가 쓸게요. 선생님은 칠판 글씨체잖아요.
 
 93. CAIO: Por favor. A minha letra parece de médico.
     카이우: 부탁해요. 제 글씨는 의사 글씨 같아요.
@@ -353,11 +353,11 @@
 112. BIA: Eu vou indo. A aula das nove virou aula das duas. Reposição.
     비아: 전 가 볼게요. 9시 수업이 2시 수업이 됐어요. 보충 수업이요.
 
-113. CAIO: Beatriz, uma coisa. Você foi no sábado conferir os pratinhos?
-    카이우: 베아트리스, 하나만요. 토요일에 화분 받침 확인하러 왔었어요?
+113. CAIO: Beatriz, uma coisa. Você foi naquele sábado conferir os pratinhos?
+    카이우: 베아트리스, 하나만요. 그 토요일에 화분 받침 확인하러 왔었어요?
 
 114. BIA: Fui. Todos com areia. Até os da Dona Vera. Você não tava.
-    비아: 갔죠. 전부 모래가 채워져 있었어요. 베라 여사님 것까지요. 당신은 없더라고요.
+    비아: 갔죠. 전부 모래가 채워져 있었어요. 베라 여사님 것까지요. 카이우 씨는 없더라고요.
 
 115. CAIO: Eu tava no salão. Fazendo plantão do INSS pros aposentados.
     카이우: 연회실에 있었어요. 은퇴하신 분들 연금 상담 창구 하느라고요.

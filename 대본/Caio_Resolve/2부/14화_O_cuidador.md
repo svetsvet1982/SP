@@ -22,7 +22,7 @@
     알두: 천천히, 제페르송. 난 계란 상자가 아니야.
 
 02. JEFF: Desculpa, Seu Aldo. Mais um degrau. Pronto. Em casa.
-    제프: 죄송해요, 알두 어르신. 한 칸 더. 됐어요. 집이에요.
+    제프: 죄송해요, 알두 어르신. 한 계단 더. 됐어요. 집이에요.
 
 03. ALDO: Em casa. Finalmente. Hospital tem cheiro de hospital.
     알두: 집이다. 드디어. 병원엔 병원 냄새가 나.
@@ -76,10 +76,10 @@
     알두: 샤워? 누가 날 씻겨?
 
 20. NEIDE: Eu não. Isso eu não faço, Aldo. Com todo respeito.
-    네이지: 난 아니야. 그건 못 해, 알두. 실례지만.
+    네이지: 난 아니야. 그건 못 해, 알두. 미안하지만.
 
 21. JEFF: Eu também não, Seu Aldo. Com todo respeito em dobro.
-    제프: 저도 안 돼요, 알두 어르신. 두 배로 실례지만요.
+    제프: 저도 안 돼요, 알두 어르신. 두 배로 죄송하지만요.
 
 22. CAIO: Por isso precisa de um cuidador. Pelo menos algumas vezes por semana.
     카이우: 그래서 돌보미가 필요해요. 적어도 일주일에 몇 번은요.
@@ -174,8 +174,8 @@
 52. ALDO: Nicola? Nicola Russo? Da Metalúrgica?
     알두: 니콜라? 니콜라 후수? 금속 공장의?
 
-53. NICOLA: Aldo Ferrante? Não acredito! O Aldo da fresa!
-    니콜라: 알두 페란치? 말도 안 돼! 밀링 담당 알두!
+53. NICOLA: Aldo Ferrante? Não acredito! O Aldo do torno!
+    니콜라: 알두 페란치? 말도 안 돼! 선반 잡던 알두!
 
 54. ALDO: Nicola! Você tá vivo!
     알두: 니콜라! 너 살아 있었구나!
@@ -184,7 +184,7 @@
     니콜라: 살아서 나무 켜고 있지. 40년이야, 알두. 40년.
 
 56. ALDO: Desde que a fábrica fechou. Você foi pro ABC, não foi?
-    알두: 공장 문 닫고부터지. 넌 ABC 공단으로 갔잖아, 아니야?
+    알두: 공장 문 닫고부터지. 넌 ABC 공단으로 갔잖아, 그렇지?
 
 57. NICOLA: Fui. Trabalhei até os setenta. Agora venho aqui três vezes por semana.
     니콜라: 갔지. 일흔까지 일했어. 이젠 일주일에 세 번 여기 와.
@@ -247,7 +247,7 @@
     알두: 와도 돼. 근데 여긴 규칙이 있어. 첫째: 보호안경.
 
 77. DAVI: Óculos? Igual cientista?
-    다비: 안경요? 과학자처럼요?
+    다비: 안경이요? 과학자처럼요?
 
 78. ALDO: Igual torneiro. Que é melhor que cientista.
     알두: 선반공처럼. 과학자보다 나은 거지.
@@ -274,7 +274,7 @@
     알두: 제페르송한테 물어봐. 이제 저 사람이 선생이야.
 
 86. JEFF: Eu? Mestre? Eu aprendi semana passada.
-    제프: 제가요? 선생요? 저 지난주에 배웠는데요.
+    제프: 제가요? 선생이요? 저 지난주에 배웠는데요.
 
 87. ALDO: O Bepe me ensinou. Eu te ensino. Você ensina ele. É assim que funciona.
     알두: 베피가 날 가르쳤고. 내가 널 가르치고. 네가 저 애를 가르치는 거야. 원래 그래.
@@ -300,7 +300,7 @@
 94. JEFF: Trabalho? Com o senhor?
     제프: 일요? 어르신이랑요?
 
-95. ALDO: A padaria do Seu Mário. A máquina de pão quebrou uma peça. Não fabricam mais.
+95. ALDO: A padaria do Seu Mário. Quebrou uma peça da máquina de pão. Não fabricam mais.
     알두: 마리우 씨 빵집. 제빵기 부품 하나가 부러졌어. 이젠 생산을 안 해.
 
 96. CAIO: E o senhor sabe fazer a peça?
@@ -346,7 +346,7 @@
     네이지: 주말: 아침엔 네이지, 오후엔 카이우, 선반엔 제페르송이랑 다비.
 
 110. ALDO: Isso é mais complicado que torno de comando numérico.
-    알두: 이건 자동 수치제어 선반보다 복잡하네.
+    알두: 이건 CNC 선반보다 복잡하네.
 
 111. NEIDE: É mais complicado. Porque é gente. Não é máquina.
     네이지: 더 복잡하지. 사람이니까. 기계가 아니고.

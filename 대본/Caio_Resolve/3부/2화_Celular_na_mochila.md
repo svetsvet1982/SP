@@ -10,8 +10,8 @@
 > - 난이도: B1+ · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내.
 > - 언어 메모: 접속법 현재 — 「A lei exige que o celular fique na mochila」「Quero que você entenda」. 학교 어휘: recreio, diretoria, responsável, advertência, ficha.
-> - 이번 화의 복선 설치: '저녁 1시간 휴대폰 금지' 가족 규칙(→3부 8화 Duda가 아빠에게 털어놓는 계기) · 카이우가 처음 「Bia」라고 부름(→3부 15화) · Bia 「Ainda tô decidindo」(→3부 15화 고백) · Rodrigo의 클럽 회의로 인한 부재 반복(→4부 4화)
-> - 이번 화 회수: 2부 12화 Rodrigo 「Promessa de pai que vai cumprir」(또 잊음) · 2부 12화 뎅기 백신 예약 · 1부 9화 Rodrigo-Bia 첫 만남
+> - 이번 화의 복선 설치: '저녁 1시간 휴대폰 금지' 가족 규칙(→3부 8화 Duda가 아빠에게 털어놓는 계기) · 카이우가 처음 「Bia」라고 부름(→3부 15화) · 카이우 「E eu sou o quê?」(→3부 3화 Bia 「Ainda tô decidindo」, 3부 15화 고백) · Rodrigo의 클럽 회의로 인한 부재 반복(→4부 4화)
+> - 이번 화 회수: 2부 12화 Rodrigo 「Promessa de pai que vai cumprir」(또 잊음) · 2부 12화 Duda의 천식(이번엔 독감 백신 약속) · 1부 9화 Rodrigo-Bia 첫 만남
 > - 사실 확인 메모: 학교 휴대폰 제한법(2025)의 예외 조항(교육 목적·건강·접근성·응급)과 학교별 보관 방식은 집필 시점 재확인.
 
 ---
@@ -49,7 +49,7 @@
     카이우: 두다는요? 속상해해요?
 
 11. SECRETÁRIA: Tá sentada na diretoria. Com cara de quem perdeu um braço.
-    행정실 직원: 교무실에 앉아 있어요. 팔 하나 잃은 얼굴로요.
+    행정실 직원: 교장실에 앉아 있어요. 팔 하나 잃은 얼굴로요.
 
 12. CAIO: Imagino. Celular pra ela é braço mesmo.
     카이우: 그럴 거예요. 걔한텐 휴대폰이 진짜 팔이에요.
@@ -84,14 +84,14 @@
 22. DUDA: Era só um minuto!
     두다: 딱 1분이었어요!
 
-23. BIA: Duda, você conhece a lei. É o segundo ano.
+23. BIA: Duda, você conhece a lei. Já é o segundo ano.
     비아: 두다, 법 알잖아. 벌써 2년째야.
 
 24. CAIO: A lei do celular nas escolas. Eu vi no jornal no ano passado.
     카이우: 학교 휴대폰법이요. 작년에 신문에서 봤어요.
 
-25. BIA: Na aula, no recreio e no intervalo, o celular fica guardado. Desligado.
-    비아: 수업, 쉬는 시간, 휴식 시간엔 휴대폰을 보관해요. 꺼서요.
+25. BIA: Na aula, no recreio e entre as aulas, o celular fica guardado. Desligado.
+    비아: 수업 시간에도, 쉬는 시간에도, 교시 사이에도 휴대폰은 꺼서 보관해요.
 
 26. CAIO: Nem no recreio?
     카이우: 쉬는 시간에도요?
@@ -102,10 +102,10 @@
 28. DUDA: Brincar? Eu tenho catorze anos, professora. Ninguém brinca.
     두다: 놀아요? 저 열네 살이에요, 선생님. 아무도 안 놀아요.
 
-29. BIA: No ano passado, ninguém brincava. Esse ano, tem campeonato de dama no pátio.
+29. BIA: No ano passado, ninguém brincava. Esse ano, tem campeonato de damas no pátio.
     비아: 작년엔 아무도 안 놀았지. 올해는 운동장에서 체커 대회가 있어.
 
-30. CAIO: Dama? Sério?
+30. CAIO: Damas? Sério?
     카이우: 체커요? 진짜요?
 
 31. BIA: Sério. E de vôlei. E as brigas no recreio diminuíram muito.
@@ -132,8 +132,8 @@
 38. DUDA: Hoje é terça. Onze horas.
     두다: 오늘 화요일이잖아. 열한 시.
 
-39. CAIO: Terça, onze horas... A vacina da dengue?
-    카이우: 화요일 열한 시... 뎅기 백신?
+39. CAIO: Terça, onze horas... A vacina da gripe? Por causa da asma?
+    카이우: 화요일 열한 시... 독감 백신? 천식 때문에?
 
 40. DUDA: Meu pai remarcou pra hoje. Ele disse que vinha me buscar às dez e meia.
     두다: 아빠가 오늘로 다시 잡았어. 10시 반에 데리러 온다고 했어.
@@ -166,7 +166,7 @@
     교장: 안녕하세요. 교장 헤지나예요. 학생 아버님이 오셨어요. 안내실에 계세요.
 
 50. CAIO: Ele chegou? Agora?
-    카이우: 오셨어요? 지금요?
+    카이우: 형이 왔어요? 지금요?
 
 51. RODRIGO: Cadê o celular da minha filha? Quem pegou?
     호드리구: 우리 딸 휴대폰 어디 있어요? 누가 가져갔어요?
@@ -340,10 +340,10 @@
     비아: 전 아무것도 안 풀었어요. 두다가 풀었죠. 진실을 말했잖아요.
 
 108. CAIO: Ela aprendeu com você. "Ninguém se acostuma. A gente só finge."
-    카이우: 당신한테 배웠죠. "익숙해지는 사람은 없다. 그런 척할 뿐."
+    카이우: 베아트리스한테 배웠죠. "익숙해지는 사람은 없다. 그런 척할 뿐."
 
 109. BIA: Você também finge muito, Caio. Com as piadas.
-    비아: 당신도 많이 그런 척해요, 카이우. 농담으로.
+    비아: 카이우도 많이 그런 척해요. 농담으로.
 
 110. CAIO: Hoje eu não fiz nenhuma. Você percebeu?
     카이우: 오늘은 하나도 안 했어요. 알아챘어요?
@@ -352,13 +352,13 @@
     비아: 알아챘죠. 이상했어요. 거의 그리울 뻔했어요.
 
 112. CAIO: Então eu faço uma agora. Pra senhora não sentir falta.
-    카이우: 그럼 지금 하나 할게요. 선생님이 그리워하지 않게.
+    카이우: 그럼 지금 하나 할게요. 여사님이 그리워하지 않게.
 
 113. BIA: Senhora? Eu tenho trinta e três anos.
-    비아: 선생님이요? 저 서른셋이에요.
+    비아: 여사님이요? 저 서른셋이에요.
 
 114. CAIO: Desculpa. Pra você não sentir falta... Bia.
-    카이우: 미안해요. 당신이 그리워하지 않게... 비아.
+    카이우: 미안해요. 그리워하지 않게... 비아.
 
 115. BIA: Bia? Você nunca me chamou de Bia.
     비아: 비아? 한 번도 비아라고 안 불렀잖아요.
@@ -373,7 +373,7 @@
     카이우: 이제는 모르겠어요. 비아라고 불러도 돼요?
 
 119. BIA: Só os meus amigos me chamam de Bia.
-    비아: 비아는 제 친구들만 그렇게 불러요.
+    비아: 비아라고는 제 친구들만 불러요.
 
 120. CAIO: E eu sou o quê?
     카이우: 그럼 전 뭐예요?

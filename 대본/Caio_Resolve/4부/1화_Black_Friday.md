@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 1화 · 서사 기능: 4부 도입 · 여름 시작 · Rodrigo 투자클럽과 사기 조직의 연결 첫 단서
-> - 배경: 3층 Aldo 집(화요일 오전) → 경비실(같은 날 오후, Zezé의 문자) → Aldo 집(저녁, Rodrigo 방문), 12월 1일 화요일
+> - 배경: 3층 Aldo 집(화요일 오전) → 경비실(곧이어, Zezé의 문자) → Aldo 집(Zezé의 케이크 → 저녁, Rodrigo 방문), 12월 1일 화요일
 > - 등장인물: Caio, Seu Aldo, Seu Firmino, Dona Zezé, Rodrigo, Duda
 > - 반영 현안: H28 (블랙프라이데이 가짜 쇼핑몰·택배 사칭 문자) · H03 (Pix 반환 절차 재등장)
 > - 난이도: B2− · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -36,7 +36,7 @@
 06. CAIO: Novecentos por uma televisão de cinquenta polegadas?
     카이우: 50인치 텔레비전이 900이요?
 
-07. ALDO: Barato, né? A minha velha tá com a tela manchada. Quero o Palmeiras grande.
+07. ALDO: Barato, né? A antiga tá com a tela manchada. Quero o Palmeiras grande.
     알두: 싸지? 옛날 거는 화면에 얼룩이 생겼어. 파우메이라스를 크게 보고 싶었거든.
 
 08. CAIO: Onde o senhor comprou?
@@ -48,8 +48,8 @@
 10. CAIO: E o prazo de entrega?
     카이우: 배송 기한은요?
 
-11. ALDO: Três dias úteis. Hoje é terça. Já devia ter chegado ontem.
-    알두: 영업일 사흘. 오늘이 화요일이야. 어제 왔어야 해.
+11. ALDO: Entrega expressa. Um dia útil. Hoje é terça. Devia ter chegado ontem.
+    알두: 빠른 배송. 영업일 하루. 오늘이 화요일이야. 어제 왔어야 해.
 
 12. CAIO: Tem código de rastreio?
     카이우: 운송장 번호 있어요?
@@ -174,8 +174,8 @@
 52. ZEZÉ: Vi! A Neide me ensinou. Olhar devagar. Igual a boca do candidato.
     제제: 봤지! 네이지가 가르쳐 줬어. 천천히 보라고. 후보 입처럼.
 
-53. CAIO: Março a senhora perdeu dois mil. Dezembro a senhora não perdeu nem nove e noventa.
-    카이우: 3월엔 2천을 잃으셨는데. 12월엔 9.90도 안 잃으셨네요.
+53. CAIO: Em março, perdeu dois mil. Hoje, a senhora não perdeu nem nove e noventa.
+    카이우: 3월엔 2천을 잃으셨는데. 오늘은 9.90도 안 잃으셨네요.
 
 54. ZEZÉ: Eu disse. Da próxima vez, eu não caio.
     제제: 내가 말했잖아. 다음번엔 안 넘어간다고.
@@ -219,8 +219,8 @@
 67. FIRMINO: Loja de verdade. Com dono que tem nome.
     피르미누: 진짜 가게네요. 이름 있는 주인이 있는.
 
-68. CAIO: É a regra quatro. Vou colar no elevador hoje.
-    카이우: 그게 규칙 넷이에요. 오늘 엘리베이터에 붙일게요.
+68. CAIO: É a regra cinco. Vou colar no elevador hoje.
+    카이우: 그게 규칙 다섯이에요. 오늘 엘리베이터에 붙일게요.
 
 69. FIRMINO: Qual?
     피르미누: 뭐요?
@@ -331,13 +331,13 @@
     호드리구: 그 회사를 다른 일에도 쓰는 걸 수도 있지. 그렇다고 해서...
 
 105. ALDO: Rodrigo. Eu tenho setenta e oito anos. Quer dizer, sim.
-    알두: 호드리구. 난 일흔여덟이야. 그렇다는 뜻이야.
+    알두: 호드리구. 난 일흔여덟 살이야. 그런 뜻 맞아.
 
 106. RODRIGO: O clube paga. Todo mês. Faz um ano e meio. Eu recebo.
-    호드리구: 클럽은 줘요. 매달. 1년 반째. 나 받고 있어요.
+    호드리구: 클럽은 돈 줘요. 매달. 1년 반째. 저 받고 있어요.
 
-107. CAIO: Recebe de onde vem o dinheiro?
-    카이우: 그 돈이 어디서 오는지 알고 받아?
+107. CAIO: E você sabe de onde vem esse dinheiro?
+    카이우: 그 돈이 어디서 오는지는 알아?
 
 108. RODRIGO: Do investimento. Do mercado. O Leandro explica nas reuniões.
     호드리구: 투자에서. 시장에서. 레안드루가 회의 때 설명해.
@@ -375,8 +375,8 @@
 119. RODRIGO: A vó não coloca nada. Ninguém coloca nada. Até eu entender.
     호드리구: 할머니는 아무것도 안 넣어. 아무도 아무것도 안 넣어. 내가 이해할 때까지.
 
-120. ALDO: Caio, regra cinco pro elevador: "Dois por cento ao mês? Também desconfia."
-    알두: 카이우, 엘리베이터 규칙 다섯: "매달 2퍼센트? 그것도 의심하라."
+120. ALDO: Caio, regra seis pro elevador: "Dois por cento ao mês? Também desconfia."
+    알두: 카이우, 엘리베이터 규칙 여섯: "매달 2퍼센트? 그것도 의심하라."
 
 ---
 

@@ -22,7 +22,7 @@
     카이우: 여보세요? 네, 카이우 해결이에요. 화면이 안 나와요? 적었어요. 12시까지요.
 
 02. JEFF: Mano, seu celular não para. Parece central de atendimento.
-    제프: 형, 네 휴대폰 안 멈춘다. 콜센터 같아.
+    제프: 형, 휴대폰이 쉬질 않네. 콜센터 같아.
 
 03. CAIO: É dia de jogo do Brasil. Todo mundo descobriu hoje que a televisão tá ruim.
     카이우: 브라질 경기 날이잖아. 다들 오늘에서야 TV가 고장 난 걸 알았어.
@@ -52,13 +52,13 @@
     카이우: 너 경기 중에 일해?
 
 12. JEFF: No intervalo, sim. Dia de jogo, pedido de cerveja triplica. Taxa dinâmica.
-    제프: 쉬는 시간엔 하지. 경기 날엔 맥주 주문이 세 배야. 할증 요금이고.
+    제프: 하프타임엔 하지. 경기 날엔 맥주 주문이 세 배야. 할증 요금이고.
 
 13. CAIO: E você vai ver o jogo onde?
     카이우: 그럼 경기는 어디서 봐?
 
 14. JEFF: No celular. No suporte do guidão. Aquele que você me deu.
-    제프: 휴대폰으로. 핸들 거치대에서. 네가 준 거.
+    제프: 휴대폰으로. 핸들 거치대에서. 형이 준 거.
 
 15. CAIO: Não foi pra isso que eu te dei, Jeff.
     카이우: 그러라고 준 거 아니야, 제프.
@@ -72,10 +72,10 @@
 18. ZEZÉ: Atualizando? Hoje? Ela não sabe que tem jogo?
     제제: 업데이트? 오늘? 경기 있는 거 모르나?
 
-19. CAIO: Ela não sabe nada, Dona Zezé. Ela só obedece a fábrica.
-    카이우: 아무것도 몰라요, 할머니. 공장 말만 들어요.
+19. CAIO: Ela não sabe nada, Dona Zezé. Ela só obedece à fábrica.
+    카이우: 아무것도 몰라요, 할머니. 제조사 말만 들어요.
 
-20. ZEZÉ: Igual meu falecido marido. Obedecia a mãe dele.
+20. ZEZÉ: Igual meu falecido marido. Obedecia à mãe dele.
     제제: 죽은 우리 영감처럼. 자기 엄마 말만 들었지.
 
 21. CAIO: A internet da senhora tá fraca. Por isso travou. Vou ligar no cabo.
@@ -91,7 +91,7 @@
     제프: 차고 발전기처럼. 이 건물은 뭐든 보관해.
 
 25. CAIO: Pronto. Cem por cento. Reiniciando... Funcionou.
-    카이우: 됐어요. 100퍼센트. 재시작 중... 됐어요.
+    카이우: 됐어요. 100퍼센트. 재시작 중... 작동하네요.
 
 26. ZEZÉ: Ai, que alívio. Quanto é, meu filho?
     제제: 아이고, 살았다. 얼마니, 얘야?
@@ -202,7 +202,7 @@
     카이우: 그거 멋지네요, 베아트리스.
 
 62. BIA: Bonito seria se ninguém precisasse disso. Mas pelo menos é alguma coisa.
-    비아: 아무도 이게 필요 없으면 멋진 거겠죠. 그래도 뭐라도 하는 거예요.
+    비아: 이런 게 아무도 필요 없어야 멋진 거죠. 그래도 뭐라도 하는 거예요.
 
 63. CAIO: Vamos ver o projetor. A lâmpada tá boa. O cabo... tá quebrado.
     카이우: 프로젝터 봐요. 램프는 멀쩡해요. 케이블이... 끊어졌네요.
@@ -213,8 +213,8 @@
 65. CAIO: É sempre o cabo. Ou o gato.
     카이우: 항상 케이블이에요. 아니면 고양이고요.
 
-66. DUDA: O gato do Tonhão comeu o cabo dele. A Mussarela.
-    두다: 토냥 아저씨 고양이가 케이블 먹었대. 무사렐라.
+66. DUDA: O gato do Tonhão comeu o cabo dele. O Mussarela.
+    두다: 토냥 아저씨 고양이가 케이블을 씹었대. 무사렐라.
 
 67. BIA: Vocês têm muita história com cabo nesse bairro.
     비아: 이 동네는 케이블 얘기가 참 많네요.
@@ -247,13 +247,13 @@
     카이우: 차고 스크린을 제때 고치면.
 
 77. BIA: Telão na garagem? Que chique.
-    비아: 차고에 대형 스크린요? 멋지네요.
+    비아: 차고에 대형 스크린이요? 멋지네요.
 
 78. DUDA: É o prêmio do meu bolão, professora. Vem!
     두다: 제 승부 예측판 상품이에요, 선생님. 오세요!
 
 79. BIA: Eu tenho que ficar com os alunos. Mas no segundo jogo, quem sabe.
-    비아: 전 학생들이랑 있어야 해. 근데 두 번째 경기 땐, 혹시 모르지.
+    비아: 난 학생들이랑 있어야 해. 근데 두 번째 경기 땐, 혹시 모르지.
 
 80. CAIO: No segundo jogo, então. O telão vai estar funcionando.
     카이우: 그럼 두 번째 경기 때요. 스크린 작동하고 있을 거예요.
@@ -325,7 +325,7 @@
     제프: 국가까지 1분이야, 형. 1분!
 
 103. CAIO: Cinco televisões. Oito horas. Um metrô lotado.
-    카이우: TV 다섯 대. 여덟 시간. 꽉 찬 지하철 한 번.
+    카이우: TV 다섯 대. 여덟 시간. 만원 지하철 한 번.
 
 104. ALDO: E nenhuma perdida. O Bepe ficaria orgulhoso.
     알두: 하나도 안 놓쳤지. 베피가 자랑스러워했을 거야.

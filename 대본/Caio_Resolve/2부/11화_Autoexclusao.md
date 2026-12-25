@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 11화 · 서사 기능: Jeff 회복 첫걸음 · Aldo-Jeff 사제 관계 시작
-> - 배경: 카이우 집 부엌 식탁(PJ 근무 점심시간 12시) → CAPS 정신건강센터 접수 상담실(저녁 6시) → 3층 Aldo 집 작업 구석(밤 9시), 8월 초 수요일
+> - 배경: 카이우 집 부엌 식탁(PJ 근무 점심시간 12시) → CAPS 정신건강센터 접수 상담실(저녁 6시) → 3층 Aldo 집 작업 구석(밤 9시), 8월 5일 수요일
 > - 등장인물: Caio, Jeff, Psicóloga(CAPS 심리상담사 Dra. Helena·가상), Seu Aldo, Dona Cida(전화)
 > - 반영 현안: H16 (도박 자기 차단·도박 결제 차단·공공 정신건강 서비스)
 > - 난이도: B1 · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -23,19 +23,19 @@
     카이우: 12시. 점심시간 한 시간 있어. 어디 있어, 제프?
 
 02. JEFF: Na sua cozinha, mano. Faz trinta minutos. Olhando pra essa tela.
-    제프: 네 부엌에, 형. 30분째. 이 화면만 보고 있어.
+    제프: 형네 부엌이지. 30분째. 이 화면만 보고 있어.
 
 03. CAIO: Trinta minutos? Você chegou às onze e meia?
     카이우: 30분? 11시 반에 왔어?
 
 04. JEFF: Cheguei. Você tava na reunião. Falando com a robozinha.
-    제프: 왔지. 넌 회의 중이었고. 꼬마 로봇이랑 얘기하면서.
+    제프: 왔지. 형은 회의 중이었고. 꼬마 로봇이랑 얘기하면서.
 
 05. CAIO: E o que tem na tela?
     카이우: 화면엔 뭐가 있는데?
 
 06. JEFF: A plataforma do governo. De autoexclusão. Você me mandou o link.
-    제프: 정부 플랫폼. 자기 차단. 네가 링크 보내 줬잖아.
+    제프: 정부 플랫폼. 자기 차단. 형이 링크 보내 줬잖아.
 
 07. CAIO: E você ainda não apertou?
     카이우: 그리고 아직 안 눌렀어?
@@ -59,7 +59,7 @@
     카이우: 안심폰 버튼은 도둑한테서 널 지켰지.
 
 14. JEFF: E esse protege do quê?
-    제프: 그럼 이건 뭐로부터 지켜?
+    제프: 그럼 이건 뭐한테서 지켜 줘?
 
 15. CAIO: De você mesmo. Às onze da noite.
     카이우: 너 자신한테서. 밤 열한 시의 너.
@@ -109,11 +109,11 @@
 30. JEFF: Como assim?
     제프: 무슨 말이야?
 
-31. CAIO: Quando a gente tinha quinze anos, você apostava?
-    카이우: 우리 열다섯 살 때 너 도박했어?
+31. CAIO: Quando você tinha quinze anos, você apostava?
+    카이우: 너 열다섯 살 때 도박했어?
 
-32. JEFF: Não. A gente não tinha nem dinheiro pro ônibus.
-    제프: 아니. 버스비도 없었잖아.
+32. JEFF: Não. Eu não tinha nem dinheiro pro ônibus.
+    제프: 아니. 버스비도 없었어.
 
 33. CAIO: E o jogo era sem graça?
     카이우: 그럼 경기가 재미없었어?
@@ -140,7 +140,7 @@
     제프: 눌렀어.
 
 41. CAIO: "Autoexclusão confirmada. Seu CPF foi excluído das plataformas autorizadas."
-    카이우: "자기 차단 완료. 귀하의 CPF가 허가 플랫폼에서 제외되었습니다."
+    카이우: "자기 차단 완료. 귀하의 CPF가 허가된 플랫폼에서 제외되었습니다."
 
 42. JEFF: Só isso? Achei que ia tocar música.
     제프: 그게 다야? 음악이라도 나올 줄 알았네.
@@ -197,13 +197,13 @@
     카이우: 두다는 자랑스러워할걸. 걔가 직접 말했잖아: 하우스가 늘 이긴다고.
 
 60. JEFF: Uma hora. Você vai perder o almoço.
-    제프: 한 시간 다 됐어. 너 점심 못 먹겠다.
+    제프: 한 시간 다 됐어. 형 점심 못 먹겠다.
 
 61. CAIO: Perdi o almoço. Ganhei outra coisa. Seis horas, no CAPS. Eu te encontro lá.
     카이우: 점심은 놓쳤지. 다른 걸 얻었어. 6시에 정신건강센터. 거기서 보자.
 
 62. JEFF: Você vai também?
-    제프: 너도 가?
+    제프: 형도 가?
 
 63. CAIO: Eu falei. Pra onde precisar.
     카이우: 말했잖아. 필요한 데 어디든.
@@ -221,7 +221,7 @@
     상담사: 자, 제페르송 씨. 오늘 왜 오셨는지 말해 주세요.
 
 68. JEFF: Por causa de aposta. Eu perdi muito dinheiro. E menti pra todo mundo.
-    제프: 도박 때문에요. 돈을 많이 잃었어요. 그리고 다들한테 거짓말했어요.
+    제프: 도박 때문에요. 돈을 많이 잃었어요. 그리고 모두한테 거짓말했어요.
 
 69. PSICÓLOGA: Obrigada por contar. Isso não é fácil. Quando começou?
     상담사: 말해 줘서 고마워요. 쉽지 않죠. 언제 시작됐어요?
@@ -263,7 +263,7 @@
     상담사: 여기서 2주마다 상담. 그리고 화요일마다 모임. 다른 사람들이랑요.
 
 82. JEFF: Grupo? Falar na frente de estranhos?
-    제프: 모임요? 모르는 사람들 앞에서 말해요?
+    제프: 모임이요? 모르는 사람들 앞에서 말해요?
 
 83. PSICÓLOGA: Eles não vão ser estranhos por muito tempo. Todos passaram pelo mesmo.
     상담사: 오래 모르는 사람으로 남진 않을 거예요. 다들 같은 걸 겪었으니까요.
@@ -272,22 +272,22 @@
     제프: 다시 도박하면요? 실패하면요?
 
 85. PSICÓLOGA: Recaída faz parte, às vezes. Não é o fim. É informação.
-    상담사: 재발은 가끔 과정의 일부예요. 끝이 아니에요. 정보예요.
+    상담사: 재발도 회복 과정의 일부일 수 있어요. 끝이 아니에요. 정보예요.
 
 86. JEFF: Informação?
     제프: 정보요?
 
 87. PSICÓLOGA: Pra saber o que deu errado. E tentar diferente. Um dia de cada vez.
-    상담사: 뭐가 잘못됐는지 알려 주니까요. 그리고 다르게 해 보는 거죠. 하루에 하나씩.
+    상담사: 뭐가 잘못됐는지 알려 주니까요. 그리고 다르게 해 보는 거죠. 하루씩 가는 거예요.
 
 88. JEFF: Um dia de cada vez. Igual entrega. Uma de cada vez.
-    제프: 하루에 하나씩. 배달처럼. 한 건씩.
+    제프: 하루씩. 배달처럼요. 한 건씩.
 
 89. PSICÓLOGA: Exato. Seu amigo pode entrar agora, se você quiser.
     상담사: 바로 그거예요. 원하시면 이제 친구분 들어오셔도 돼요.
 
 90. JEFF: Quero. Caio, entra.
-    제프: 원해요. 카이우, 들어와.
+    제프: 네. 카이우, 들어와.
 
 91. PSICÓLOGA: Caio, uma dica pra você. Não vire o fiscal dele.
     상담사: 카이우 씨, 하나 조언할게요. 친구의 감시자가 되진 마세요.
@@ -311,7 +311,7 @@
     카이우: 어디야?
 
 98. JEFF: Na portaria do seu prédio. Sentado. O Firmino me deu café.
-    제프: 너희 건물 경비실. 앉아 있어. 피르미누 아저씨가 커피 줬어.
+    제프: 형네 건물 경비실. 앉아 있어. 피르미누 아저씨가 커피 줬어.
 
 99. CAIO: "Ocupe as mãos." Sobe pro terceiro. Eu te encontro na porta do Seu Aldo.
     카이우: "손을 바쁘게." 3층으로 올라와. 알두 어르신 문 앞에서 보자.
@@ -371,7 +371,7 @@
     시다: 하느님 감사합니다. 자랑스럽다고 전해 줘. 근데 내가 울었다는 말은 하지 마.
 
 118. JEFF: Mano, eu comprei uma coisa pra você hoje. Com o dinheiro da entrega.
-    제프: 형, 오늘 너 주려고 뭐 샀어. 배달비로.
+    제프: 형, 오늘 형 주려고 뭐 샀어. 배달비로.
 
 119. CAIO: Meio jogo de chaves? Só a metade?
     카이우: 렌치 세트 반쪽? 반만?

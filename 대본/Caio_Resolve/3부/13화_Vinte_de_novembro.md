@@ -71,7 +71,7 @@
     비아: 완벽해요. 저 안쪽에서 뚜껑 색 좀 볼게요.
 
 18. CAIO: Eu fico aqui comparando o preço.
-    카이우: 전 여기서 가격 비교할게요.
+    카이우: 난 여기서 가격 비교할게요.
 
 19. BIA: Caio. Vem cá. Devagar. Não olha agora.
     비아: 카이우. 이리 와요. 천천히. 지금 쳐다보지 말고요.
@@ -83,7 +83,7 @@
     비아: 경비원이요. 파란 셔츠. 들어왔을 때부터 내 뒤에 있어요.
 
 22. CAIO: Atrás de você? Ele deve tá só andando.
-    카이우: 당신 뒤에요? 그냥 돌아다니는 거겠죠.
+    카이우: 비아 뒤에요? 그냥 돌아다니는 거겠죠.
 
 23. BIA: Eu fui pras tampas. Ele foi pras tampas. Eu voltei. Ele voltou.
     비아: 내가 뚜껑 쪽으로 가니까 그 사람도 갔어요. 내가 돌아오니까 그 사람도 왔고요.
@@ -91,14 +91,14 @@
 24. CAIO: Pode ser coincidência.
     카이우: 우연일 수도 있잖아요.
 
-25. BIA: Faz trinta e três anos que é coincidência, Caio.
-    비아: 33년째 우연이에요, 카이우.
+25. BIA: Faz vinte e um anos que é coincidência, Caio.
+    비아: 21년째 우연이에요, 카이우.
 
 26. CAIO: ...
     카이우: ...
 
 27. BIA: Você não viu porque ninguém nunca te seguiu numa loja.
-    비아: 당신은 못 봤죠. 아무도 가게에서 당신을 따라다닌 적이 없으니까.
+    비아: 카이우는 못 봤죠. 가게에서 카이우를 따라다닌 사람이 아무도 없었으니까.
 
 28. CAIO: É verdade. Ninguém nunca me seguiu.
     카이우: 맞아요. 아무도 날 따라다닌 적 없어요.
@@ -107,7 +107,7 @@
     비아: 이제 봐요. 몰래. 프라이팬 진열대 뒤에.
 
 30. CAIO: Ele só olha pra você. Eu tô do seu lado e ele não me olha.
-    카이우: 당신만 봐요. 옆에 있는 난 안 보고.
+    카이우: 비아만 봐요. 옆에 있는 난 안 보고.
 
 31. BIA: Exato.
     비아: 바로 그거예요.
@@ -122,7 +122,7 @@
     경비원: 손님, 실례합니다. 가방 좀 볼 수 있을까요?
 
 35. BIA: A minha bolsa? Por quê?
-    비아: 제 가방요? 왜요?
+    비아: 제 가방이요? 왜요?
 
 36. SEGURANÇA: Procedimento da loja.
     경비원: 매장 절차입니다.
@@ -131,13 +131,13 @@
     카이우: 절차요? 오늘 다른 사람 가방도 보셨어요?
 
 38. BIA: Caio. Por favor. Deixa que eu falo.
-    비아: 카이우. 부탁해요. 제가 말할게요.
+    비아: 카이우. 부탁해요. 내가 말할게요.
 
 39. CAIO: Mas ele...
     카이우: 근데 저 사람이...
 
 40. BIA: Eu sei o que ele tá fazendo. Eu sei melhor que você. Me deixa falar.
-    비아: 저 사람이 뭘 하는지 알아요. 당신보다 잘 알아요. 제가 말하게 해 줘요.
+    비아: 저 사람이 뭘 하는지 알아요. 카이우보다 잘 알아요. 내가 말하게 해 줘요.
 
 41. CAIO: Tá. Tá bom. Tô aqui.
     카이우: 알았어요. 알았어요. 여기 있을게요.
@@ -146,7 +146,7 @@
     비아: 성함이 어떻게 되세요?
 
 43. SEGURANÇA: Meu nome? Por quê?
-    경비원: 제 이름요? 왜요?
+    경비원: 제 이름이요? 왜요?
 
 44. BIA: Porque eu vou registrar o que tá acontecendo. Com nome e horário.
     비아: 지금 일어나는 일을 기록할 거니까요. 이름이랑 시간까지.
@@ -164,10 +164,10 @@
     비아: 고마워요, 헤지날두 씨. 이제 매니저와 얘기하고 싶어요. 부탁드려요.
 
 49. SEGURANÇA: Não precisa disso. Pode ir, senhora. Tá liberada.
-    경비원: 그럴 필요 없어요. 가셔도 돼요, 손님. 가셔도 됩니다.
+    경비원: 그럴 필요 없어요. 가셔도 돼요, 손님. 보내 드릴게요.
 
 50. BIA: Liberada? Eu não estava presa. Eu quero o gerente.
-    비아: 가도 된다고요? 전 붙잡혀 있지 않았는데요. 매니저 불러 주세요.
+    비아: 보내 준다고요? 전 붙잡혀 있지도 않았는데요. 매니저 불러 주세요.
 
 51. GERENTE: Bom dia. Algum problema? Eu sou o gerente.
     매니저: 안녕하세요. 무슨 문제 있으세요? 제가 매니저입니다.
@@ -185,7 +185,7 @@
     매니저: 손님, 저희 매장은 어떤 차별도 하지 않습니다.
 
 56. BIA: Então me explica o procedimento. Por escrito. Quem é seguido e por quê.
-    비아: 그럼 그 절차를 설명해 주세요. 서면으로요. 누가 왜 따라다녀지는지.
+    비아: 그럼 그 절차를 설명해 주세요. 서면으로요. 누구를 왜 따라다니는지.
 
 57. GERENTE: Por escrito? Não tem nada escrito.
     매니저: 서면이요? 쓰인 건 없어요.
@@ -203,7 +203,7 @@
     매니저: 그렇게까지 해야 하나요?
 
 62. BIA: Precisa. Pra próxima mulher negra que entrar aqui não ser seguida.
-    비아: 해야죠. 다음에 여기 들어오는 흑인 여성이 따라다녀지지 않게요.
+    비아: 해야죠. 다음에 여기 들어오는 흑인 여성은 미행당하지 않게요.
 
 63. CAIO: ...
     카이우: ...
@@ -235,8 +235,8 @@
 72. CAIO: Você escreve como quem já escreveu isso antes.
     카이우: 전에도 써 본 사람처럼 쓰네요.
 
-73. BIA: É a quarta reclamação da minha vida. Em shopping diferente.
-    비아: 제 인생 네 번째 민원이에요. 다른 쇼핑몰마다.
+73. BIA: É a quarta reclamação da minha vida. Cada uma num shopping diferente.
+    비아: 내 인생 네 번째 민원이에요. 매번 다른 쇼핑몰에서요.
 
 74. CAIO: Quarta?
     카이우: 네 번째요?
@@ -275,7 +275,7 @@
     카이우: 왜 못 하게 했어요?
 
 86. BIA: Se você grita, ele vira vítima. E eu viro "a namorada do cara que gritou".
-    비아: 당신이 소리 지르면 그 사람이 피해자가 돼요. 그리고 난 "소리 지른 남자의 여자 친구"가 되고요.
+    비아: 카이우가 소리 지르면 그 사람이 피해자가 돼요. 그리고 난 "소리 지른 남자의 여자 친구"가 되고요.
 
 87. CAIO: Namorada?
     카이우: 여자 친구요?
@@ -290,7 +290,7 @@
     비아: 나도 소리 질러 봤어요. 한 번. 스무 살 때. 경비 호위 받으며 쫓겨난 건 나였어요.
 
 91. CAIO: Você?
-    카이우: 당신이요?
+    카이우: 비아가요?
 
 92. BIA: Eu. "Barraqueira". A mulher negra que grita. Ninguém lembrou do segurança.
     비아: 나요. "난동꾼". 소리 지르는 흑인 여자. 아무도 경비원은 기억 못 했어요.

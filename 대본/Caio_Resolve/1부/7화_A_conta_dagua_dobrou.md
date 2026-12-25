@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 7화 · 서사 기능: 관리인 첫 시험 · Vera와의 첫 협력
-> - 배경: 경비실(오후) → 1층 연회실 → 지하 계량기실·차고(밤 12시~새벽 5시), 4월 초 목요일~금요일 새벽
+> - 배경: 경비실(오후) → 1층 연회실 → 지하 계량기실·차고(밤 12시~새벽 5시), 4월 중순 목요일(4월 16일) 오후~금요일 아침
 > - 등장인물: Caio, Seu Firmino, Dona Vera, Jeff, Seu Aldo (Dona Neide는 단톡방 메시지로만 언급)
 > - 반영 현안: H06 (수도 민영화 이후 요금) · 부차: 노후 건물 배관
 > - 난이도: B1− · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -18,7 +18,7 @@
 ## 대본
 
 01. FIRMINO: Seu Caio, chegou a conta d'água do condomínio. O senhor senta antes de abrir.
-    피르미누: 카이우 씨, 관리비 수도 고지서 왔어요. 앉고 나서 여세요.
+    피르미누: 카이우 씨, 건물 수도 고지서 왔어요. 앉고 나서 여세요.
 
 02. CAIO: Sentar por quê? É só uma conta.
     카이우: 왜 앉아요? 그냥 고지서인데요.
@@ -53,8 +53,8 @@
 12. CAIO: A Dona Zezé fotografou? Ela aprendeu a usar a câmera?
     카이우: 제제 할머니가 사진을 찍으셨다고요? 카메라 쓰는 법 배우셨어요?
 
-13. FIRMINO: Aprendeu semana passada. Com o senhor, no plantão do sábado.
-    피르미누: 지난주에 배우셨어요. 토요일 상담 창구에서 카이우 씨한테요.
+13. FIRMINO: Aprendeu no sábado. Com o senhor, no plantão.
+    피르미누: 토요일에 배우셨어요. 상담 창구에서 카이우 씨한테요.
 
 14. CAIO: Eu criei um monstro.
     카이우: 제가 괴물을 만들었네요.
@@ -162,7 +162,7 @@
     베라: 전 안 남아요. 열 시에 자요. 8년 못 잔 걸로 충분해요.
 
 49. CAIO: Justo. Obrigado, Dona Vera. De verdade.
-    카이우: 공평하네요. 고마워요, 베라 여사님. 진심이에요.
+    카이우: 그럴 만하죠. 고마워요, 베라 여사님. 진심이에요.
 
 50. VERA: Não agradeça ainda. Primeiro encontre o vazamento.
     베라: 아직 고마워하지 마세요. 먼저 누수부터 찾으세요.
@@ -185,10 +185,10 @@
 56. JEFF: Quinta-feira, meia-noite. Quem toma banho agora?
     제프: 목요일 자정이야. 지금 누가 샤워를 해?
 
-57. FIRMINO: Enfermeira do quarto, que chega do plantão. E o 601.
-    피르미누: 4층 간호사요, 당직 끝나고 오시거든요. 그리고 601호요.
+57. FIRMINO: Enfermeira do quarto andar, que chega do plantão. E o 601.
+    피르미누: 4층 간호사지, 당직 끝나고 오거든. 그리고 601호.
 
-58. JEFF: Você sabe tudo de todo mundo, Firmino.
+58. JEFF: O senhor sabe tudo de todo mundo, Firmino.
     제프: 모든 사람 일을 다 아시네요, 피르미누.
 
 59. FIRMINO: Dezoito anos, rapaz. Eu sei até quem ronca.
@@ -375,10 +375,10 @@
     카이우: 고마워요, 베라 여사님. 여사님 아니었으면 아직 단가만 보고 있었을 거예요.
 
 120. VERA: Obrigada, síndico. Pela madrugada. Agora vá dormir.
-    베라: 고마워요, 관리인님. 밤새 애쓴 거요. 이제 가서 주무세요.
+    베라: 고마워요, 관리인님. 밤새 애써 주셔서요. 이제 가서 주무세요.
 
 ---
 
 ## 다음 화 예고
 
-1부 8화 — «Escuro na Mooca»(모오카의 어둠) — 폭우 뒤 40시간 정전. Lu의 냉동고 속 파스텔 재료가 상하고, Seu Aldo는 멈춘 엘리베이터에 갇힌다. 어둠 속에서 그를 버티게 한 건 Firmino의 목소리였다.
+1부 8화 — «Escuro na Mooca»(모오카의 어둠) — 폭우 뒤 38시간 정전. Lu의 냉동고 속 파스텔 재료가 상하고, Seu Aldo는 멈춘 엘리베이터에 갇힌다. 어둠 속에서 그를 버티게 한 건 Firmino의 목소리였다.

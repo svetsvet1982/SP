@@ -97,7 +97,7 @@
 26. CAIO: O gerador do Batista! A luz da portaria voltou.
     카이우: 바치스타 씨 발전기! 경비실 불이 다시 들어왔어요.
 
-27. FIRMINO: E o elevador. E as câmeras. Toda semana eu liguei dez minutos, visse?
+27. FIRMINO: E o elevador. E as câmeras. Toda semana eu ligava ele dez minutos, visse?
     피르미누: 엘리베이터도요. 카메라도요. 매주 10분씩 돌렸잖아요, 아시겠죠?
 
 28. MARISOL: O prédio é o único com luz na rua.
@@ -118,10 +118,10 @@
 33. FIRMINO: O aplicativo diz: "Ocorrência registrada. Sem previsão."
     피르미누: 앱엔 이렇게 나와요: "신고 접수됨. 복구 예정 없음."
 
-34. LU: "Sem previsão". De novo. Igual abril.
+34. LU: "Sem previsão". De novo. Igual em abril.
     루: "예정 없음". 또. 4월처럼.
 
-35. CAIO: Igual abril. Mas dessa vez, a gente tem gerador.
+35. CAIO: Igual em abril. Mas dessa vez, a gente tem gerador.
     카이우: 4월처럼요. 근데 이번엔 발전기가 있어요.
 
 36. JEFF: Caio! Que barulho foi esse? Eu tava na esquina!
@@ -158,13 +158,13 @@
     피르미누: 있어요. 근데 어르신 휴대폰도 꺼져 가요.
 
 47. CAIO: Então a gente abre o salão de festas. O gerador alimenta as tomadas de lá.
-    카이우: 그럼 연회실 열어요. 발전기로 거기 콘센트가 돼요.
+    카이우: 그럼 연회실 열어요. 발전기가 거기 콘센트에도 전기를 대요.
 
 48. FIRMINO: Um ponto de recarga. Pra todo mundo?
-    피르미누: 충전소요. 모두를 위한?
+    피르미누: 충전소요? 모두 쓰게요?
 
 49. CAIO: Pra todo mundo. Do prédio e da rua. Ninguém fica sem celular hoje.
-    카이우: 모두요. 건물 사람도 동네 사람도. 오늘은 아무도 휴대폰 없이 안 지내요.
+    카이우: 모두요. 건물 사람도 동네 사람도. 오늘은 휴대폰 꺼진 사람 하나도 없게 해요.
 
 50. JEFF: Eu vou de moto buscar gelo. Pro freezer da Lu e pros remédios.
     제프: 오토바이로 얼음 사 올게. 루 냉동고랑 약 보관하려고.
@@ -194,7 +194,7 @@
     카이우: 베라 여사님, 그 접수증 아직 갖고 계세요?
 
 59. VERA: Que pergunta, síndico. Pasta quatro. Manutenção. Ordem cronológica.
-    베라: 무슨 질문을요, 관리인님. 네 번째 서류철. 유지보수. 시간순이요.
+    베라: 질문도 참, 관리인님. 네 번째 서류철. 유지보수. 시간순이요.
 
 60. LU: E isso ajuda em quê?
     루: 그게 무슨 도움이 돼요?
@@ -239,7 +239,7 @@
     카이우: 베라 여사님. 오늘요?
 
 74. VERA: Hoje o regimento fica na pasta. Pode entrar. Com nome na lista.
-    베라: 오늘은 규약은 서류철에 있어도 돼요. 들어오라고 하세요. 명단에 이름 쓰고요.
+    베라: 오늘은 규약은 서류철에 넣어 두죠. 들어오라고 하세요. 명단에 이름 쓰고요.
 
 75. ALDO: A Vera deixando estranho entrar. O mundo acabou mesmo.
     알두: 베라가 외부인을 들여보내다니. 진짜 세상이 끝났네.
@@ -253,11 +253,11 @@
 78. LU: Jefferson, você é um anjo de moto.
     루: 제페르송, 넌 오토바이 탄 천사야.
 
-79. JEFF: Anjo com oitenta e três dias sem apostar, Dona Lu.
-    제프: 도박 안 한 지 83일째인 천사예요, 루 아주머니.
+79. JEFF: Anjo com oitenta e quatro dias sem apostar, Dona Lu.
+    제프: 도박 안 한 지 84일째인 천사예요, 루 아주머니.
 
-80. ALDO: Oitenta e três! A de sessenta tá no seu bolso. A de noventa, no torno.
-    알두: 83일! 60일 동전은 네 주머니에 있지. 90일 건 선반에 있어.
+80. ALDO: Oitenta e quatro! A de sessenta tá no seu bolso. A de noventa, no torno.
+    알두: 84일! 60일 동전은 네 주머니에 있지. 90일 건 선반에 있어.
 
 81. CAIO: Quarta de manhã. Ainda sem luz na rua. Dia dois.
     카이우: 수요일 아침. 거리엔 아직 전기가 없어요. 이틀째.
@@ -307,7 +307,7 @@
 96. LU: Vivo?
     루: 살아 있어요?
 
-97. BATISTA: Motor de Kombi é teimoso. Igual a dona. Funilaria resolve o resto.
+97. BATISTA: Motor de Kombi é teimoso. Igual à dona. Funilaria resolve o resto.
     바치스타: 콤비 엔진은 고집이 세요. 주인처럼요. 나머진 판금이 해결하죠.
 
 98. FIRMINO: Meu primo tem funilaria em Guaianases. Faz preço de família.
@@ -353,7 +353,7 @@
     알두: 잠깐. 젊은이! 전기톱 젊은이!
 
 112. JEFF: Seu Aldo, o que o senhor quer com eles?
-    제프: 알두 어르신, 저 사람들한테 뭘 원하세요?
+    제프: 알두 어르신, 저 사람들한테 뭘 하시려고요?
 
 113. ALDO: Um pedaço do tronco. Um bom pedaço. Desse tamanho.
     알두: 둥치 한 조각. 큼직한 거. 이만한 크기로.
@@ -368,7 +368,7 @@
     제프: 그래서 간직하고 싶으세요?
 
 117. ALDO: Transformar. Desse tronco sai um banco. Você e eu, Jefferson. Torno e serrote.
-    알두: 바꾸고 싶어. 이 둥치에서 벤치가 나와. 너랑 나, 제페르송. 선반이랑 톱으로.
+    알두: 다른 걸로 만들 거야. 이 둥치에서 벤치가 나와. 너랑 나, 제페르송. 선반이랑 톱으로.
 
 118. LU: Um banco? Da árvore que matou a minha Kombi?
     루: 벤치요? 제 콤비를 죽인 나무로요?

@@ -33,7 +33,7 @@
 05. FIRMINO: Todo dia, às sete. Faz dezoito anos. Pão francês e jornal.
     피르미누: 매일 일곱 시에요. 18년째요. 프랑스빵이랑 신문.
 
-06. CAIO: Ontem foi domingo. Talvez ele dormiu mais.
+06. CAIO: Ontem foi domingo. Vai ver ele dormiu mais.
     카이우: 어제는 일요일이었잖아요. 늦잠 주무셨겠죠.
 
 07. FIRMINO: Domingo ele desce mais cedo. Pra comprar o jornal de esporte.
@@ -99,8 +99,8 @@
 27. NEIDE: Espera! Eu tenho a chave. Ele me deu, quando seu avô morreu.
     네이지: 기다려! 나한테 열쇠 있어. 네 할아버지 돌아가셨을 때 줬어.
 
-28. CAIO: A senhora tem a chave do Seu Aldo? Faz quinze anos?
-    카이우: 알두 어르신 열쇠를 갖고 계세요? 15년 전부터요?
+28. CAIO: A senhora tem a chave do Seu Aldo? Faz dezesseis anos?
+    카이우: 알두 어르신 열쇠를 갖고 계세요? 16년 전부터요?
 
 29. NEIDE: Ele disse: "Se um dia eu não descer, você entra." Eu guardei. Tá aqui.
     네이지: 그랬어: "내가 언젠가 안 내려오면 네가 들어와." 간직했지. 여기 있어.
@@ -133,13 +133,13 @@
     상담원: 의식 있으세요? 대답하세요?
 
 39. CAIO: Tá. Fala devagar. Mas fala.
-    카이우: 네. 천천히요. 그래도 말씀하세요.
+    카이우: 네. 느리긴 해도 말씀은 하세요.
 
 40. ATENDENTE: Não tentem levantar ele. Pode ter fratura. Ele sente dor onde?
     상담원: 일으키려 하지 마세요. 골절일 수 있어요. 어디가 아프시대요?
 
 41. CAIO: Seu Aldo, dói onde?
-    카이우: 알두 어르신, 어디가 아파요?
+    카이우: 알두 어르신, 어디가 아프세요?
 
 42. ALDO: No quadril. Do lado direito. E a boca tá seca.
     알두: 엉덩이. 오른쪽. 그리고 입이 바싹 말랐어.
@@ -166,7 +166,7 @@
     피르미누: 구급차 왔어요! 사이렌 소리 들려요.
 
 50. CAIO: Vou descer e trazer eles. O elevador funciona, graças a Deus.
-    카이우: 내려가서 데려올게요. 엘리베이터 되네요, 다행이다.
+    카이우: 내려가서 데려올게요. 다행히 엘리베이터는 되네요.
 
 51. CAIO: O médico disse que não quebrou nada. Só um hematoma grande no quadril.
     카이우: 의사 선생님이 부러진 데는 없대요. 엉덩이에 큰 멍만 들었대요.
@@ -199,7 +199,7 @@
     알두: 알았어. 걸어. 근데 난 양로원 안 가.
 
 61. MARCELO: Caio? É você? Meu pai tá bem? O que aconteceu?
-    마르셀루: 카이우? 당신이에요? 아버지 괜찮으세요? 무슨 일이에요?
+    마르셀루: 카이우 씨? 카이우 씨예요? 아버지 괜찮으세요? 무슨 일이에요?
 
 62. CAIO: Ele tá bem, Marcelo. Tá aqui do meu lado. Mas ele caiu.
     카이우: 괜찮으세요, 마르셀루 씨. 제 옆에 계세요. 근데 넘어지셨어요.
@@ -274,7 +274,7 @@
     마르셀루: 해결 안 됐어요, 아버지. 또 넘어지시면요?
 
 86. CAIO: Marcelo, e se tiver um meio-termo? Ele fica, mas não sozinho.
-    카이우: 마르셀루 씨, 중간은 어때요? 남으시되 혼자가 아니게요.
+    카이우: 마르셀루 씨, 절충안은 어때요? 남으시되 혼자가 아니게요.
 
 87. MARCELO: Como assim?
     마르셀루: 무슨 뜻이에요?
@@ -315,8 +315,8 @@
 99. NEIDE: Marcelo, a gente já faz isso há anos. Só não tinha nome.
     네이지: 마르셀루, 우린 몇 년째 그러고 있어. 이름만 없었을 뿐이지.
 
-100. CAIO: E o Davi, do Seu Osvaldo, fica lá em casa à tarde. Pode passar aqui.
-    카이우: 그리고 오스발두 씨 아들 다비가 오후에 저희 집에 있어요. 여기 들를 수 있어요.
+100. CAIO: E o Davi, do Seu Osvaldo, fica com minha mãe à tarde. Pode passar aqui.
+    카이우: 그리고 오스발두 씨 아들 다비가 오후엔 저희 엄마 집에 있어요. 여기 들를 수 있어요.
 
 101. ALDO: O menino? Ele vem me ver?
     알두: 그 꼬마가? 날 보러 와?
@@ -354,14 +354,14 @@
 112. NEIDE: Primeira mensagem: "Bom dia, Corrente!" Enviado.
     네이지: 첫 메시지: "좋은 아침, 릴레이!" 보냈다.
 
-113. ZEZÉ: "Bom dia! Viva!" Ela mandou com um coração.
-    제제: "좋은 아침! 살아 있어!" 하트까지 붙여서 보냈네.
+113. ZEZÉ: "Bom dia! Viva!" Mandei com um coração.
+    제제: "좋은 아침! 살아 있어!" 하트까지 붙여서 보냈어.
 
 114. CAIO: A Dona Zezé escreve rápido agora.
     카이우: 제제 할머니 이제 글 빨리 쓰시네요.
 
-115. NEIDE: Firmino: "Bom dia. Na portaria desde as seis." Lu: "Bom dia, feira amanhã!"
-    네이지: 피르미누: "좋은 아침. 여섯 시부터 경비실." 루: "좋은 아침, 내일 장 서요!"
+115. NEIDE: Firmino: "Bom dia. Na portaria desde as seis." Lu: "Bom dia, hoje tem feira!"
+    네이지: 피르미누: "좋은 아침. 여섯 시부터 경비실." 루: "좋은 아침, 오늘 장 서요!"
 
 116. CAIO: E o Seu Aldo? Ele tá no hospital ainda.
     카이우: 알두 어르신은요? 아직 병원에 계시잖아요.

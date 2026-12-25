@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 4화 · 서사 기능: 독립 에피소드 · 이웃 확장
-> - 배경: 카이우 집(오전) → 경비실 → 4층 Dona Zezé 집 → 엘리베이터, 3월 중순 토요일
+> - 배경: 카이우 집(오전) → 경비실(정오 무렵) → 엘리베이터(오후), 3화 이틀 뒤 토요일(3월 7일)
 > - 등장인물: Caio, Dona Neide, Seu Firmino, Dona Zezé, Seu Aldo, Atendente(은행 상담원·가상)
 > - 반영 현안: H03 (WhatsApp 가짜 자녀 사기 · Pix 반환 절차 MED)
 > - 난이도: A2+ · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -74,7 +74,7 @@
     네이지: 너랑 똑같이 썼어. "엄마, 나 좀 곤란해."
 
 20. CAIO: Eu nunca escrevo "enrolado". Eu escrevo "tô ferrado".
-    카이우: 전 "곤란해"라고 안 써요. "망했어"라고 쓰지.
+    카이우: 전 "곤란해"라고 안 써요. "망했어"라고 쓰죠.
 
 21. NEIDE: Não brinca agora, Caio. Eu tô me sentindo uma boba.
     네이지: 지금 장난치지 마, 카이우. 나 바보가 된 기분이야.
@@ -127,7 +127,7 @@
 37. NEIDE: Não quero. Quero apagar aquele post do Facebook.
     네이지: 싫어. 페이스북 그 글이나 지우고 싶어.
 
-38. CAIO: Não precisa apagar. Só deixa só pros amigos, não pra todo mundo.
+38. CAIO: Não precisa apagar. Deixa só pros amigos, não pra todo mundo.
     카이우: 지우실 필요는 없어요. 전체 공개 말고 친구 공개로만 하세요.
 
 39. NEIDE: Tá. Mas eu tinha tanto orgulho daquele post.
@@ -194,7 +194,7 @@
     제제: 2천 헤알. 열 시에. 픽스로.
 
 60. CAIO: Dez horas. Faz duas horas. Tem comprovante?
-    카이우: 열 시면 두 시간 전이네요. 영수증 있으세요?
+    카이우: 열 시면 두 시간 전이네요. 이체 확인증 있으세요?
 
 61. FIRMINO: Tem. Eu pedi pra ela tirar print. Tá aqui, ó.
     피르미누: 있어요. 제가 캡처하시라고 했어요. 여기요.
@@ -227,7 +227,7 @@
     제제: 메드? 약? 나 하루에 약 여섯 개 먹어.
 
 71. CAIO: Não, não. Mecanismo Especial de Devolução. Do Pix.
-    카이우: 아니, 아니요. 특별 반환 장치요. 픽스 거예요.
+    카이우: 아니, 아니요. 특별 반환 제도요. 픽스 거예요.
 
 72. NEIDE: Explica direito, filho. Devagar.
     네이지: 제대로 설명해, 아들. 천천히.
@@ -350,7 +350,7 @@
     알두: 규칙 하나가 빠졌어. 펜 좀 줘.
 
 112. CAIO: Que regra, Seu Aldo?
-    카이우: 무슨 규칙요, 어르신?
+    카이우: 무슨 규칙이요, 어르신?
 
 113. ALDO: "Quatro: na dúvida, chama o Caio. Apartamento 22."
     알두: "넷: 헷갈리면 카이우를 부르세요. 22호."
@@ -382,4 +382,4 @@
 
 1부 5화 — «A assembleia que ninguém queria»(아무도 원치 않은 총회) — 관리인 Vera가 임기 만료로 물러나고 후보는 0명. 20분 늦게 들어온 카이우가 "늦은 사람이 하기" 규칙으로 당선된다. Vera가 남긴 서류철 속에는 '원격 경비 견적서'가 있었다.
 
-> ※ 언어 메모: 「cair」(넘어지다·속다) — 「cair no golpe」(사기에 넘어가다)와 이름 Caio(까이우)의 발음 유사성을 이용한 말장난(118~120턴).
+> ※ 언어 메모: 「cair」(넘어지다·속다) — 「cair no golpe」(사기에 넘어가다)와 이름 Caio(카이우)의 발음 유사성을 이용한 말장난(118~120턴).

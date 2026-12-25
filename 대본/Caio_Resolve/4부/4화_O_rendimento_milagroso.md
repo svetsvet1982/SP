@@ -8,7 +8,7 @@
 > - 등장인물: Caio, Dona Neide, Dona Vera, Jeff, Rodrigo
 > - 반영 현안: H30 (고수익 보장 투자클럽·폰지/피라미드 구조·금융당국 경고) 
 > - 난이도: B2 · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
-> - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(규정·경고문 낭독 예외 2회, 27·46번 턴).
+> - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(규정 낭독 예외 1회, 27번 턴).
 > - **Vera 말투 주의**: 「nós」.
 > - 언어 메모: 금융 어휘 — rendimento garantido, captação, bônus por indicação, nível diamante, pirâmide financeira, esquema Ponzi, CVM(증권거래위원회), alerta/stop order, cúmplice. 접속법 미래 「Quando não entrar mais gente…」「Se ninguém mais depositar…」.
 > - 이번 화의 복선 설치: Rodrigo 「Até janeiro. Se não normalizar, eu denuncio」(→4부 6·9화) · 금융당국 경고 목록 등재(→4부 9화) · Rodrigo 추천 보너스 장부(가입자 40명)(→4부 9화 피해자 명단) · Neide 「Eu quero meu filho dormindo em paz」
@@ -40,8 +40,8 @@
 07. NEIDE: Lembro. Mas o Rodrigo disse que é outra coisa. Que tem explicação.
     네이지: 기억나지. 근데 호드리구가 다른 거래. 설명이 있대.
 
-08. CAIO: Ele disse isso semana passada. A explicação ainda não chegou.
-    카이우: 지난주에도 그렇게 말했어요. 설명은 아직 안 왔고요.
+08. CAIO: Ele disse isso duas semanas atrás. A explicação ainda não chegou.
+    카이우: 2주 전에도 그렇게 말했어요. 설명은 아직 안 왔고요.
 
 09. NEIDE: Ele é seu irmão, Caio. Ele não ia enganar a própria mãe.
     네이지: 네 형이야, 카이우. 자기 엄마를 속일 리가 없어.
@@ -98,7 +98,7 @@
     제프: 배당률처럼요. 배당이 너무 좋으면 반대편에서 누가 잃고 있는 거예요.
 
 27. VERA: Página três. "O membro que indicar novos membros recebe dez por cento do valor depositado pelo indicado."
-    베라: 3쪽. "신규 회원을 추천한 회원은 추천인이 입금한 금액의 10퍼센트를 받는다."
+    베라: 3쪽. "신규 회원을 추천한 회원은 추천받은 사람이 입금한 금액의 10퍼센트를 받는다."
 
 28. CAIO: Dez por cento de quem ele trouxer.
     카이우: 데려온 사람 돈의 10퍼센트.
@@ -137,7 +137,7 @@
     카이우: 근데 형은 코인 투자래요. 트레이딩.
 
 40. VERA: Então cadê o extrato da corretora? Do trading? Nenhuma página fala disso.
-    베라: 그럼 거래소 내역은 어디 있죠? 트레이딩 내역요? 그 얘긴 한 쪽도 없어요.
+    베라: 그럼 거래소 내역은 어디 있죠? 트레이딩 내역이요? 그 얘긴 한 쪽도 없어요.
 
 41. JEFF: Só tem foto do Leandro em Dubai. Com carro amarelo.
     제프: 두바이에서 찍은 레안드루 사진만 있네요. 노란 차랑요.
@@ -161,7 +161,7 @@
     카이우: 찾았어요. 지난주 게시. "경고: 불법 투자 권유. 중단 명령."
 
 48. JEFF: Semana passada? E o Rodrigo não viu?
-    제프: 지난주요? 근데 형은 못 봤어요?
+    제프: 지난주요? 근데 호드리구 형은 못 봤어요?
 
 49. CAIO: Ou viu e não quis ver.
     카이우: 아니면 봤는데 안 보고 싶었거나.
@@ -254,13 +254,13 @@
     호드리구: 투자금이죠. 레안드루 거요.
 
 79. VERA: Não. O seu rendimento de dezembro é o décimo terceiro do Firmino.
-    베라: 아니요. 당신의 12월 수익은 피르미누의 13월급이에요.
+    베라: 아니요. 호드리구 씨의 12월 수익은 피르미누의 13월급이에요.
 
 80. RODRIGO: O quê?
     호드리구: 네?
 
 81. VERA: Ele depositou dia vinte e seis. Dia vinte e sete, o senhor recebeu o bônus.
-    베라: 그분이 26일에 입금했어요. 27일에 당신이 보너스를 받았고요.
+    베라: 그분이 26일에 입금했어요. 27일에 호드리구 씨가 보너스를 받았고요.
 
 82. RODRIGO: Cento e cinquenta reais...
     호드리구: 150헤알...
@@ -326,7 +326,7 @@
     호드리구: 기다릴 거야. 레안드루가 1월엔 정상화된대.
 
 103. VERA: E os quarenta que o senhor trouxe? Vão esperar sem saber?
-    베라: 그럼 당신이 데려온 40명은요? 모르는 채로 기다려요?
+    베라: 그럼 호드리구 씨가 데려온 40명은요? 모르는 채로 기다려요?
 
 104. RODRIGO: Se eu contar, todo mundo vai querer sacar. E aí trava tudo. Eu perco tudo.
     호드리구: 말하면 다들 빼려고 할 거예요. 그럼 다 멈춰요. 전 다 잃고요.

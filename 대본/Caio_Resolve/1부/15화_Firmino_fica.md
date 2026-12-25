@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 15화 · 서사 기능: 1부 피날레 · 중심 사건 해결 · 2부 복선
-> - 배경: 경비실(토요일 오전 9시) → 1층 연회실 임시 총회(10시~12시) → 지하 차고 축하 자리(오후), 5월 31일 토요일
+> - 배경: 경비실(토요일 오전 9시) → 1층 연회실 임시 총회(10시~12시) → 지하 차고 축하 자리(오후), 5월 30일 토요일
 > - 등장인물: Caio, Seu Firmino, Dona Vera, Seu Osvaldo(802호 주민·가상), Seu Aldo, Dona Zezé, Lu, Dona Neide, Jeff
 > - 반영 현안: H08 (원격 경비·경비원 일자리) · 부차: 관리비 연체·실직
 > - 난이도: B1 · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -20,7 +20,7 @@
     피르미누: 좋은 아침이에요, 카이우 씨. 총회 날이에요. 연회실 정리해 놨어요.
 
 02. CAIO: Bom dia, Firmino. O senhor arrumou o salão da sua própria votação?
-    카이우: 좋은 아침이에요, 피르미누. 아저씨 일을 투표하는 연회실을 직접 정리하셨어요?
+    카이우: 좋은 아침이에요, 피르미누. 아저씨 거취를 정하는 투표인데, 연회실을 직접 정리하셨어요?
 
 03. FIRMINO: Cadeira não tem culpa, visse? E o microfone tá funcionando.
     피르미누: 의자는 잘못이 없잖아요, 아시겠죠? 그리고 마이크도 돼요.
@@ -109,11 +109,11 @@
 31. OSVALDO: Quanto?
     오스발두: 얼마나요?
 
-32. CAIO: Uns dezoito por cento. Uns cinquenta reais por apartamento.
-    카이우: 18퍼센트쯤이요. 세대당 50헤알쯤이요.
+32. CAIO: Uns dezoito por cento. Uns cem reais por apartamento.
+    카이우: 18퍼센트쯤이요. 세대당 100헤알쯤이요.
 
-33. OSVALDO: Cinquenta. E a proposta A, depois de três anos?
-    오스발두: 50이라. 그럼 A안은 3년 뒤엔요?
+33. OSVALDO: Cem. E a proposta A, depois de três anos?
+    오스발두: 100이라. 그럼 A안은 3년 뒤엔요?
 
 34. VERA: Depois de três anos, A economiza mais. Uns trinta por cento.
     베라: 3년 뒤엔 A안이 더 절감돼요. 30퍼센트쯤이요.
@@ -137,7 +137,7 @@
     카이우: 이해해요. 저도 잃었어요. 3월에요.
 
 41. OSVALDO: Você? O síndico?
-    오스발두: 당신이요? 관리인이요?
+    오스발두: 카이우 씨가요? 관리인이요?
 
 42. CAIO: Por videochamada. Sete minutos. Trocado por inteligência artificial.
     카이우: 화상통화로요. 7분 만에. 인공지능으로 교체됐어요.
@@ -214,8 +214,8 @@
 66. NEIDE: Ele viu meu filho passar no vestibular. Viu ele chorar no primeiro emprego.
     네이지: 내 아들 대학 붙는 것도 봤고. 첫 직장 다니며 우는 것도 봤지.
 
-67. NEIDE: Viu meu pai, o Bepe, sair daqui pela última vez. Ele carregou a caixa.
-    네이지: 우리 아버지 베피가 마지막으로 여기서 나가시는 것도 봤어. 그 상자를 옮겼지.
+67. NEIDE: Viu o Bepe, meu sogro, sair daqui pela última vez. Ele carregou a caixa.
+    네이지: 우리 시아버지 베피 어르신이 마지막으로 여기서 나가시는 것도 봤어. 그 상자를 옮겨 드렸지.
 
 68. NEIDE: Uma câmera vê tudo isso também. Mas não lembra de nada.
     네이지: 카메라도 그걸 다 보긴 하겠지. 근데 아무것도 기억 못 해.
@@ -271,8 +271,8 @@
 85. VERA: Nove votos para A. Seu Osvaldo, o senhor não levantou.
     베라: A안 아홉 표. 오스발두 씨, 손 안 드셨네요.
 
-86. OSVALDO: Não. Eu mudei de ideia. Cinquenta reais já me ajudam.
-    오스발두: 네. 마음이 바뀌었어요. 50헤알이면 이미 도움이 돼요.
+86. OSVALDO: Não. Eu mudei de ideia. Cem reais já me ajudam.
+    오스발두: 네. 마음이 바뀌었어요. 100헤알이면 이미 도움이 돼요.
 
 87. VERA: Quem vota pela proposta B, do síndico?
     베라: B안, 관리인 안에 찬성하시는 분?
@@ -335,7 +335,7 @@
     루: 다들 파스텔 드세요! 차고에서요. 특별판: "피르미누는 남는다".
 
 107. JEFF: Mano, conseguimos. Você conseguiu.
-    제프: 형, 해냈다. 네가 해냈어.
+    제프: 형, 해냈다. 형이 해냈어.
 
 108. CAIO: A gente conseguiu. Eu só fiz a conta.
     카이우: 우리가 해낸 거야. 난 계산만 했어.
@@ -364,8 +364,8 @@
 116. NEIDE: Seu avô também começou no vermelho. Igual à caixa.
     네이지: 네 할아버지도 적자로 시작하셨어. 그 상자처럼 빨갛게.
 
-117. JEFF: Ei, gente! Faltam onze dias pra Copa! Bolão no prédio, hein?
-    제프: 저기, 여러분! 월드컵까지 11일 남았어요! 건물에서 승부 예측 내기 해요?
+117. JEFF: Ei, gente! Faltam doze dias pra Copa! Bolão no prédio, hein?
+    제프: 저기, 여러분! 월드컵까지 12일 남았어요! 건물에서 승부 예측 내기 해요?
 
 118. CAIO: Jeff, seu celular vibrou. Tá aqui na mesa.
     카이우: 제프, 휴대폰 울렸어. 여기 탁자에 있어.

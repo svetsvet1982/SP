@@ -10,7 +10,7 @@
 > - 난이도: B2 · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(클럽 공지 낭독 예외 1회, 111번 턴).
 > - 언어 메모: 새해 풍습 어휘 — roupa branca, calcinha amarela(볼리비아·남미 풍습), doze uvas, romã na carteira, lentilha, contagem regressiva, «Feliz Ano-Novo». 접속법 미래 「Se alguém se perder…」「Quando der meia-noite…」.
-> - 이번 화의 복선 설치: Rodrigo 「Dia dois eu vou na delegacia」(→4부 9화) · 카이우-Bia 첫 키스 · Marisol이 직접 지은 노란 원피스(→4부 12화 블록 의상 주문) · Lu의 신년 소원 「Kombi nova」(→4부 8화)
+> - 이번 화의 복선 설치: Rodrigo 「Amanhã eu vou na delegacia」(1월 2일)(→4부 9화) · 카이우-Bia 첫 키스 · Marisol이 직접 지은 노란 원피스(→4부 12화 블록 의상 주문) · Lu의 신년 소원 「Kombi nova」(→4부 8화)
 > - 이번 화 회수: 1부 12화 「Se der ruim, Bar do Tonhão」 집결 규칙 · 1부 12화 휴대폰 거치대·야간 이체 한도 · 3부 5화 Marisol 「Um dia vou costurar pra mim. Um vestido.」 · 4부 4화 「Até janeiro」 · 2부 12화 「Promessa de pai」
 > - 사실 확인 메모: 파울리스타 대로 새해 행사 운영 방식, 새해 전야 지하철 운행 시간은 집필 시점 재확인.
 
@@ -51,8 +51,8 @@
 11. JEFF: Regra três, a mais importante. Ponto de encontro. Se alguém se perder.
     제프: 규칙 3번, 제일 중요한 거. 집결 장소. 누가 길을 잃으면.
 
-12. CAIO: Igual a nossa regra da escola. "Se der ruim, Bar do Tonhão."
-    카이우: 우리 학교 때 규칙처럼. "일 꼬이면 토냥 바."
+12. CAIO: Igual a nossa regra da quadra. "Se der ruim, Bar do Tonhão."
+    카이우: 우리 풋살장 시절 규칙처럼. "일 꼬이면 토냥 바."
 
 13. JEFF: Só que o Tonhão é longe. Então: a banca da esquina com a Brigadeiro.
     제프: 근데 토냥 바는 멀잖아. 그러니까: 브리가데이루 모퉁이 가판대.
@@ -118,7 +118,7 @@
     비아: 카이우, 긴장했네요. 보여요.
 
 34. CAIO: Multidão me deixa nervoso. E... meia-noite também.
-    카이우: 인파는 날 긴장하게 해요. 그리고... 자정도요.
+    카이우: 사람 많은 데선 긴장돼요. 그리고... 자정도요.
 
 35. BIA: Meia-noite? Por quê?
     비아: 자정이요? 왜요?
@@ -130,7 +130,7 @@
     루: 저 대로 좀 봐! 파울리스타가 이런 거 처음 봐. 끝에서 끝까지 하얘.
 
 38. JEFF: Ficamos aqui. Perto da banca. Assim ninguém se perde.
-    제프: 여기 있어요. 가판대 근처에. 그래야 아무도 안 길을 잃죠.
+    제프: 여기 있어요. 가판대 근처에. 그래야 아무도 길을 안 잃죠.
 
 39. DUDA: Que horas são?
     두다: 몇 시예요?
@@ -216,7 +216,7 @@
 66. LU: E eu e a Marisol, pro posto da polícia. Ali na frente. Pra avisar.
     루: 나랑 마리솔은 경찰 초소로. 저 앞에. 알리러.
 
-67. MARISOL: Eu falo: menina de catorze anos. Branca de roupa, cabelo preso, bombinha no bolso.
+67. MARISOL: Eu falo: menina de catorze anos. Roupa branca, cabelo preso, bombinha no bolso.
     마리솔: 제가 말할게요: 열네 살 여자애. 흰 옷, 머리 묶고, 주머니에 흡입기.
 
 68. RODRIGO: A bombinha! E se ela tiver crise? No meio dessa gente?
@@ -301,7 +301,7 @@
     비아: 삼... 카이우. 자정이요. 설명한다고 했잖아요.
 
 95. CAIO: Dois... Eu fico nervoso com meia-noite porque...
-    카이우: 이... 제가 자정에 긴장하는 건...
+    카이우: 이... 내가 자정에 긴장하는 건...
 
 96. BIA: Um...
     비아: 일...
@@ -364,7 +364,7 @@
     카이우: 안 끝났어. 시작됐지. 한 해가. 그리고 우리 같이 가.
 
 116. RODRIGO: Eu prometi. Até janeiro. Janeiro começou há três minutos.
-    호드리구: 약속했잖아. 1월까지라고. 1월은 3분 전에 시작됐어.
+    호드리구: 약속했어. 1월까지라고. 1월은 3분 전에 시작됐어.
 
 117. DUDA: Pai, qual é o seu pedido? Do ano?
     두다: 아빠, 소원이 뭐야? 올해?

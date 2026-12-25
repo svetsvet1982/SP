@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 8화 · 서사 기능: Duda 아크 정점 · Rodrigo의 '진짜 아빠 얼굴'
-> - 배경: 카이우 집(오전 10시) → 같은 곳 Bia와 영상통화 → 2층 Neide 집 점심 식탁 → 같은 곳 저녁 7시 '휴대폰 없는 한 시간', 10월 12일 월요일(어린이날·성모 아파레시다 축일 공휴일)
+> - 배경: 2층 Neide 집(오전) → 카이우 집(오전 10시) → 같은 곳 Bia와 영상통화 → 2층 Neide 집 점심 식탁 → 같은 곳 저녁 7시 '휴대폰 없는 한 시간', 10월 12일 월요일(어린이날·성모 아파레시다 축일 공휴일)
 > - 등장인물: Caio, Duda, Bia(영상통화), Dona Neide, Rodrigo
 > - 반영 현안: H21 (청소년 온라인 보호·디지털 아동보호법·온라인 그루밍) 
 > - 난이도: B1+ · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -130,7 +130,7 @@
 37. CAIO: Ele dá presente pra depois cobrar. É assim que essas pessoas fazem.
     카이우: 나중에 받아 내려고 선물을 주는 거야. 그런 사람들은 그렇게 해.
 
-38. DUDA: "Essas pessoas"? Ele tem quinze anos. Igual eu.
+38. DUDA: "Essas pessoas"? Ele tem quinze anos. Quase igual eu.
     두다: "그런 사람들"? 걔 열다섯 살이야. 나랑 비슷해.
 
 39. CAIO: Ele disse que tem quinze. Você já viu o rosto dele? A voz?
@@ -182,7 +182,7 @@
     두다: ...허락해. 선생님은 화 안 내. "숨 쉬어"라고만 하지.
 
 55. BIA: Oi, Caio. Oi, Duda. Feliz feriado. O que aconteceu?
-    비아: 안녕, 카이우. 안녕, 두다. 즐거운 공휴일. 무슨 일이에요?
+    비아: 안녕하세요, 카이우. 안녕, 두다. 즐거운 공휴일 보내요. 무슨 일이에요?
 
 56. CAIO: A Duda vai contar. Se ela quiser.
     카이우: 두다가 말할 거예요. 원하면요.

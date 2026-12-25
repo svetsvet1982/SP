@@ -70,7 +70,7 @@
     마리솔: 저요. 제가 먼저 할게요. 부끄러워지기 전에요.
 
 18. FIRMINO: Então fala. Como é o seu amigo secreto?
-    피르미누: 그럼 말해 봐요. 비밀 산타가 어떤 사람이에요?
+    피르미누: 그럼 말해 봐요. 뽑은 사람이 어떤 사람이에요?
 
 19. MARISOL: É uma pessoa que abre a porta todo dia. Que conhece todo mundo pelo nome.
     마리솔: 매일 문을 열어 주는 사람이에요. 모두를 이름으로 알아요.
@@ -82,7 +82,7 @@
     마리솔: 그리고 제가 가방 하나 들고 여기 온 첫날, 뜨거운 커피를 줬어요.
 
 22. FIRMINO: Eu? Eu sou o seu amigo secreto?
-    피르미누: 저요? 제가 비밀 산타예요?
+    피르미누: 저요? 저를 뽑았어요?
 
 23. MARISOL: É. Toma. Eu costurei.
     마리솔: 네. 받으세요. 제가 바느질했어요.
@@ -94,7 +94,7 @@
     루: 밤에 수놓았어? 마리솔!
 
 26. MARISOL: À tarde, Lu. Agora eu durmo de noite. Prometi.
-    마리솔: 오후에요, 루. 이젠 밤엔 자요. 약속했잖아요.
+    마리솔: 오후에요, 루. 이젠 밤엔 자요. 약속했거든요.
 
 27. FIRMINO: Dezoito anos de portaria. Ninguém nunca escreveu meu nome assim.
     피르미누: 경비 18년. 아무도 제 이름을 이렇게 써 준 적 없어요.
@@ -103,12 +103,12 @@
     베라: 아주 잘 어울려요, 피르미누. 제복이랑도 맞고요.
 
 29. FIRMINO: Agora eu. O meu amigo secreto é uma pessoa que já caiu. E levantou.
-    피르미누: 이제 제 차례요. 제 비밀 산타는 넘어졌다가 일어난 사람이에요.
+    피르미누: 이제 제 차례요. 제가 뽑은 사람은 넘어졌다가 일어난 사람이에요.
 
 30. ALDO: Eu? Eu caí no banheiro.
     알두: 나? 난 욕실에서 넘어졌잖아.
 
-31. FIRMINO: Não, Seu Aldo. Outro cair. Alguém que caiu num golpe. E depois não caiu mais.
+31. FIRMINO: Não, Seu Aldo. Outra queda. Alguém que caiu num golpe. E depois não caiu mais.
     피르미누: 아니요, 알두 어르신. 다른 넘어짐이요. 사기에 넘어갔다가 다신 안 넘어간 사람.
 
 32. ZEZÉ: Sou eu! Sou eu!
@@ -139,7 +139,7 @@
     네이지: "밀"이랑 "아르질"을 운 맞췄네. 진짜 코르델이야.
 
 41. ZEZÉ: Agora eu. Meu amigo secreto faz o melhor pastel da Mooca.
-    제제: 이제 나. 내 비밀 산타는 모오카에서 제일 맛있는 파스텔을 만들어.
+    제제: 이제 나. 내가 뽑은 사람은 모오카에서 제일 맛있는 파스텔을 만들어.
 
 42. LU: Eu?
     루: 저요?
@@ -157,7 +157,7 @@
     루: 제제 할머니... 우리 할머니도 이렇게 공책에 레시피를 쓰셨어요.
 
 47. LU: Agora eu. Meu amigo secreto trabalha seis por um. E aprendeu a ser pai sozinho.
-    루: 이제 제 차례. 제 비밀 산타는 6일 일하고 하루 쉬어요. 혼자 아빠 노릇을 배웠죠.
+    루: 이제 제 차례. 제가 뽑은 사람은 6일 일하고 하루 쉬어요. 혼자 아빠 노릇을 배웠죠.
 
 48. OSVALDO: Eu?
     오스발두: 저요?
@@ -166,7 +166,7 @@
     루: 교환권이요. "12개월 파스텔 무료. 매주 화요일. 오스발두 씨랑 다비 거."
 
 50. DAVI: Doze meses? Pastel toda terça?
-    다비: 12개월이요? 화요일마다 파스텔요?
+    다비: 12개월이요? 화요일마다 파스텔이요?
 
 51. OSVALDO: Lu, isso é demais.
     오스발두: 루, 이건 너무 과해요.
@@ -175,7 +175,7 @@
     루: 과하지 않아요. 공사 분담금 내고 있잖아요. 빠듯한 거 알아요.
 
 53. OSVALDO: Agora eu. O meu amigo secreto é a Dona Neide.
-    오스발두: 이제 제 차례. 제 비밀 산타는 네이지 여사님이에요.
+    오스발두: 이제 제 차례. 제가 뽑은 사람은 네이지 여사님이에요.
 
 54. NEIDE: Já falou o nome? Sem suspense?
     네이지: 벌써 이름을 말해? 뜸도 안 들이고?
@@ -199,7 +199,7 @@
     네이지: 아이고, 오스발두. 이건 냄비보다 값져.
 
 61. NEIDE: Agora eu. Meu amigo secreto é meu filho. Eu tirei o Caio. Que sorte.
-    네이지: 이제 내 차례. 내 비밀 산타는 내 아들이야. 카이우를 뽑았어. 운도 좋지.
+    네이지: 이제 내 차례. 내가 뽑은 사람은 내 아들이야. 카이우가 나왔어. 운도 좋지.
 
 62. CAIO: Mãe! A senhora tirou eu?
     카이우: 엄마! 저를 뽑으셨어요?
@@ -223,7 +223,7 @@
     알두: 그 앞치마 기억나. 베피가 거기다 손을 닦았지. 바지에도.
 
 69. VERA: Agora eu. Meu amigo secreto é uma pessoa teimosa. Torcedor do Palmeiras.
-    베라: 이제 제 차례요. 제 비밀 산타는 고집 센 사람이에요. 파우메이라스 팬.
+    베라: 이제 제 차례요. 제가 뽑은 사람은 고집 센 사람이에요. 파우메이라스 팬.
 
 70. ALDO: Eu? Você me tirou, Vera? De novo? Primeiro o casamento, agora isso?
     알두: 나? 날 뽑았어, 베라? 또? 처음엔 결혼식, 이제 이거?
@@ -240,16 +240,16 @@
 74. VERA: Não sei nada de futebol. Mas sei que o senhor sente frio no Centro-Dia.
     베라: 전 축구는 하나도 몰라요. 근데 낮 보호센터에서 추워하시는 건 알아요.
 
-75. ALDO: Vera... Isso é o presente mais bonito que eu recebo desde a Carmela.
+75. ALDO: Vera... Isso é o presente mais bonito que eu recebi desde a Carmela.
     알두: 베라... 카르멜라 이후로 받은 선물 중에 제일 예쁘다.
 
 76. VERA: Não exagere. É só lã.
     베라: 과장하지 마세요. 그냥 털실이에요.
 
 77. ALDO: E o meu amigo secreto... também é você, Vera.
-    알두: 그리고 내 비밀 산타는... 너야, 베라.
+    알두: 그리고 내가 뽑은 사람은... 너야, 베라.
 
-78. VERA: Eu? Os dois tiramos um ao outro?
+78. VERA: Eu? Nós dois tiramos um ao outro?
     베라: 저요? 우리 둘이 서로를 뽑았다고요?
 
 79. ZEZÉ: Isso não é sorteio. Isso é novela!
@@ -274,7 +274,7 @@
     베라: 더워서 그래, 네이지. 말하지 마.
 
 86. CAIO: Agora eu. Meu amigo secreto não mora no prédio. Mas veio como convidada.
-    카이우: 이제 제 차례요. 제 비밀 산타는 이 건물에 안 살아요. 근데 손님으로 왔어요.
+    카이우: 이제 제 차례요. 제가 뽑은 사람은 이 건물에 안 살아요. 근데 손님으로 왔어요.
 
 87. BIA: Eu? Eu entrei no sorteio?
     비아: 저요? 제가 추첨에 들어갔어요?
@@ -283,7 +283,7 @@
     베라: 규약에 따라 주민의 손님은 참여할 수 있어요. 30조.
 
 89. CAIO: Na sua casa, no Grajaú, tinha um rádio velho. Em cima da geladeira.
-    카이우: 그라자우 당신 집에 낡은 라디오가 있었죠. 냉장고 위에요.
+    카이우: 그라자우 비아네 집에 낡은 라디오가 있었죠. 냉장고 위에요.
 
 90. BIA: O rádio do meu pai. Quebrado desde que ele morreu. Doze anos.
     비아: 우리 아빠 라디오요. 아빠 돌아가시고부터 고장 났어요. 12년.
@@ -310,7 +310,7 @@
     카이우: 오후 한나절에요. 일주일은 줄 용기를 내는 데 걸렸어요.
 
 98. BIA: E o meu amigo secreto? Eu tirei o Davi.
-    비아: 그럼 제 비밀 산타는요? 전 다비를 뽑았어요.
+    비아: 그럼 제가 뽑은 사람은요? 전 다비를 뽑았어요.
 
 99. DAVI: Eu? A professora tirou eu?
     다비: 저요? 선생님이 절 뽑았어요?
@@ -328,7 +328,7 @@
     다비: 감사합니다. 근데 화요일 파스텔도 좋아요.
 
 104. RODRIGO: Boa noite, gente! Desculpa o atraso! Trouxe champanhe! Francês!
-    호드리구: 안녕, 여러분! 늦어서 미안! 샴페인 가져왔어! 프랑스산!
+    호드리구: 안녕하세요, 여러분! 늦어서 죄송해요! 샴페인 가져왔어요! 프랑스산!
 
 105. VERA: Senhor Rodrigo, o amigo secreto deste ano é sem compra.
     베라: 호드리구 씨, 올해 비밀 산타는 구매 금지예요.

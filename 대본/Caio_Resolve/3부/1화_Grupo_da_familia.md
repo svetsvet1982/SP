@@ -65,7 +65,7 @@
     네이지: 세 군데만. 재봉사, 교회, 그리고 건물 단톡방.
 
 16. CAIO: Deixa eu ver o grupo. "Família Bertolini Santos". Oitenta e sete mensagens.
-    카이우: 단톡방 좀 봐요. "베르톨리니 산투스 가족". 메시지 87개.
+    카이우: 단톡방 좀 볼게요. "베르톨리니 산투스 가족". 메시지 87개.
 
 17. NEIDE: Primeiro tem o vídeo. Depois a briga.
     네이지: 먼저 영상이 있고. 그다음에 싸움이야.
@@ -77,7 +77,7 @@
     네이지: 봤지? 말했잖아. 자기 입으로.
 
 20. CAIO: Com uma boca. Não sei se é a dele. Depois eu explico.
-    카이우: 입으로요. 그분 입인지는 모르겠어요. 나중에 설명할게요.
+    카이우: 어떤 입으로요. 그분 입인지는 모르겠어요. 나중에 설명할게요.
 
 21. NEIDE: Agora lê a briga.
     네이지: 이제 싸움 읽어 봐.
@@ -130,7 +130,7 @@
 37. CAIO: E a tia Nena colocou ele de volta às seis e quarenta e um.
     카이우: 그리고 네나 이모가 6시 41분에 다시 초대했고요.
 
-38. NEIDE: Família ninguém sai. Regra da Bahia.
+38. NEIDE: Da família ninguém sai. Regra da Bahia.
     네이지: 가족에서 나가는 사람은 없어. 바이아 규칙이야.
 
 39. CAIO: Mãe, a senhora acredita no vídeo?
@@ -307,10 +307,10 @@
 96. CAIO: "Um: política, só com fonte. Dois: antes de encaminhar, espera uma hora. Três: quem errar, pede desculpa no grupo."
     카이우: "하나: 정치 얘기는 출처와 함께만. 둘: 전달하기 전에 한 시간 기다리기. 셋: 틀린 사람은 단톡방에서 사과하기."
 
-97. DUDA: Quatro: áudio de mais de três minutos é proibido. Pela tia Nena.
+97. DUDA: Quatro: áudio de mais de três minutos é proibido. Por causa da tia Nena.
     두다: 넷: 3분 넘는 음성 메시지 금지. 네나 이모 때문에.
 
-98. NEIDE: Cinco: bom-dia com foto de flor é liberado. Isso não se mexe.
+98. NEIDE: Cinco: bom-dia com foto de flor é liberado. Nisso ninguém mexe.
     네이지: 다섯: 꽃 사진 아침 인사는 허용. 그건 못 건드려.
 
 99. RODRIGO: Isso é censura. Eu tenho direito de compartilhar o que eu quiser.

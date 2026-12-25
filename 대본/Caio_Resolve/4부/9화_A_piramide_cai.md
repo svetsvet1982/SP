@@ -13,7 +13,7 @@
 > - 집필 원칙: Rodrigo를 악인으로도, 순수 피해자로도 그리지 않음. 책임(보너스 반환·자료 제출)과 회복의 시작을 중심으로.
 > - 언어 메모: 수사 어휘 — inquérito, depoimento, testemunha, investigado, colaboração, bloqueio de bens, ação coletiva, Defensoria Pública. 접속법 과거 「Se eu tivesse ouvido você…」「Mesmo que eu devolva tudo…」.
 > - 이번 화의 복선 설치: Rodrigo가 보너스 6천 반환 약속(→4부 14화) · 아파트 매각·Neide 집 이사(→4부 10화) · Rodrigo 「Me ensina a consertar alguma coisa?」(→4부 14화 협동조합 회계) · 피해자 공동 소송(→4부 15화)
-> - 이번 화 회수: 4부 7화 Leandro 잠적 · 4부 6화 「Dia dois eu vou na delegacia」 · 4부 4화 Vera 「Quem sabe e fica calado vira cúmplice」 · 4부 8화 Zé Carlos 「ladrão」 · 4부 5화 Duda 「할머니 집 카이우 어릴 적 방」 · 3부 9화 Neide 「1983년 가방 하나」
+> - 이번 화 회수: 4부 7화 Leandro 잠적 · 4부 6화 「Amanhã eu vou na delegacia」 · 4부 4화 Vera 「Quem sabe e fica calado vira cúmplice」 · 4부 8화 Zé Carlos 「ladrão」 · 4부 5화 Duda 「할머니 집 카이우 어릴 적 방」 · 3부 9화 Neide 「1983년 가방 하나」
 > - 사실 확인 메모: 금융 피라미드 사건 수사·재산 동결·피해 회복 절차, 공공변호인 지원 범위, 담보 대출 연체 시 처리 절차는 집필 시점 재확인. 인물·단체·사건은 모두 가상.
 
 ---
@@ -30,7 +30,7 @@
     네이지: 클루비 발렌치. 호드리구 클럽이야.
 
 04. CAIO: "Estima-se que três mil pessoas tenham depositado dinheiro. Prejuízo de vinte milhões."
-    카이우: "약 3천 명이 돈을 입금한 것으로 추정. 피해액 2천만."
+    카이우: "약 3천 명이 돈을 입금한 것으로 추정. 피해액 2천만 헤알."
 
 05. NEIDE: Três mil? O Rodrigo disse que eram quinhentos.
     네이지: 3천 명? 호드리구는 500명이라고 했는데.
@@ -41,7 +41,7 @@
 07. NEIDE: E o Leandro? Fugiu pra onde?
     네이지: 레안드루는? 어디로 도망갔대?
 
-08. CAIO: Dizem que pra Dubai. Onde tinha as fotos com carro amarelo.
+08. CAIO: Dizem que pra Dubai. Onde ele tirou as fotos com o carro amarelo.
     카이우: 두바이래요. 노란 차 사진 찍었던 데요.
 
 09. NEIDE: Seu irmão chegou. Às seis e meia. Tá na cozinha.
@@ -110,11 +110,11 @@
 30. DUDA: Eu já falei. Se precisar, moro aqui com a vó. No quarto do tio.
     두다: 말했잖아. 필요하면 여기 할머니랑 살면 돼. 삼촌 방에서.
 
-31. RODRIGO: O seu celular... toca sem parar desde as cinco.
-    호드리구: 네 휴대폰... 다섯 시부터 계속 울리네.
+31. RODRIGO: Tá ouvindo esse celular? Toca sem parar desde as cinco.
+    호드리구: 이 휴대폰 소리 들려? 다섯 시부터 계속 울려.
 
-32. RODRIGO: Não é o dela. É o meu. Mensagem dos quarenta.
-    호드리구: 아니, 내 거야. 40명한테서 온 메시지.
+32. RODRIGO: Não é o seu, filha. É o meu. Mensagem dos quarenta.
+    호드리구: 네 거 아니야, 딸. 내 거야. 40명한테서 온 메시지.
 
 33. CAIO: O que eles dizem?
     카이우: 뭐라고 해?
@@ -195,7 +195,7 @@
     호드리구: 베라 여사님... 경고하셨죠. "2퍼센트는 꿈이나 사기에만 있다."
 
 59. VERA: Avisei. E o senhor não ouviu. Isso já passou. Agora, nós trabalhamos.
-    베라: 경고했죠. 그리고 당신은 안 들었고요. 그건 지났어요. 이제 우리는 일해요.
+    베라: 경고했죠. 그리고 호드리구 씨는 안 들었고요. 그건 지난 일이에요. 이제 우리는 일해요.
 
 60. VERA: O senhor tem a planilha dos indicados? Com os bônus?
     베라: 추천인 표 있어요? 보너스까지?
@@ -228,13 +228,13 @@
     제 카를루스: 2천이요. 내 13월급에서. 피르미누가 날 소개했고. 당신이 피르미누를 소개했지.
 
 70. RODRIGO: Eu sei. Eu tenho seu nome na planilha. Linha vinte e três.
-    호드리구: 알아요. 표에 당신 이름 있어요. 23번 줄.
+    호드리구: 알아요. 표에 성함 있어요. 23번 줄.
 
 71. ZÉ CARLOS: Linha vinte e três. Eu sou uma linha pra você.
     제 카를루스: 23번 줄이라. 당신한텐 내가 줄 하나네.
 
 72. RODRIGO: Não. O senhor é o Zé Carlos. Porteiro do 340. Neta de dois anos.
-    호드리구: 아니요. 당신은 제 카를루스 씨예요. 340번지 경비원. 두 살 손녀가 있는.
+    호드리구: 아니요. 제 카를루스 씨죠. 340번지 경비원. 두 살 손녀가 있고요.
 
 73. ZÉ CARLOS: Como você sabe da minha neta?
     제 카를루스: 내 손녀는 어떻게 알아요?
@@ -264,7 +264,7 @@
     제 카를루스: 200으로 2천은 못 갚지.
 
 82. RODRIGO: Não paga. Mas é o que eu tirei do senhor. O resto, foi o Leandro.
-    호드리구: 못 갚죠. 근데 그게 제가 당신한테서 가져간 거예요. 나머진 레안드루가 가져갔고요.
+    호드리구: 못 갚죠. 근데 그게 제가 가져간 몫이에요. 나머진 레안드루가 가져갔고요.
 
 83. FIRMINO: Zé, ele também perdeu. A casa da filha dele.
     피르미누: 제, 이 사람도 잃었어. 딸 집을.
@@ -288,7 +288,7 @@
     호드리구: 말씀하세요, 서장님.
 
 90. DELEGADA: O senhor divulgou o clube e recebeu comissão. Pode ser investigado também.
-    경찰서장: 당신은 클럽을 홍보하고 수수료를 받았어요. 당신도 수사받을 수 있어요.
+    경찰서장: 호드리구 씨는 클럽을 홍보하고 수수료를 받았어요. 수사 대상이 될 수도 있어요.
 
 91. RODRIGO: Eu sei. O meu irmão me avisou.
     호드리구: 알아요. 동생이 말해 줬어요.
@@ -306,7 +306,7 @@
     경찰서장: 그런데 왜 안 지웠어요?
 
 96. RODRIGO: Minha filha sabe recolher celular. E minha mãe sabe olhar a boca de quem mente.
-    호드리구: 내 딸은 휴대폰 압수할 줄 알고요. 우리 엄마는 거짓말하는 사람 입을 볼 줄 알아요.
+    호드리구: 제 딸은 휴대폰을 압수할 줄 알고요. 저희 엄마는 거짓말하는 사람 입을 볼 줄 알거든요.
 
 97. DELEGADA: Entendi. A colaboração vai constar no inquérito. Isso pesa a favor.
     경찰서장: 알겠어요. 협조 사실은 수사 기록에 남을 거예요. 유리하게 작용해요.
@@ -330,7 +330,7 @@
     경찰서장: 피해자마다 신고를 해야 해요. 그리고 집단 소송은 공공변호인 사무소를 찾으세요.
 
 104. VERA: Nós já começamos. Pasta doze. Quarenta nomes. Em ordem alfabética.
-    베라: 이미 시작했어요. 열두 번째 서류철. 40명. 가나다순으로요.
+    베라: 이미 시작했어요. 열두 번째 서류철. 40명. 알파벳순으로요.
 
 105. DELEGADA: A senhora é advogada?
     경찰서장: 변호사세요?
@@ -366,7 +366,7 @@
     네이지: 서른아홉이지. 난 스무 살에 가방 하나로 왔어. 넌 딸, 엄마, 동생이 있잖아.
 
 116. DUDA: E uma diretora de jantar sem celular. Eu.
-    두다: 그리고 휴대폰 없는 저녁의 교장도. 나.
+    두다: 그리고 '휴대폰 없는 저녁' 교장도 있지. 나.
 
 117. RODRIGO: Recomeçar do zero. Aos trinta e nove.
     호드리구: 처음부터 다시. 서른아홉에.

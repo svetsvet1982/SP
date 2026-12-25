@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 7화 · 서사 기능: 연초 생활비 압박 · 조세개혁 본격 시행 체감 · Firmino 위기 · 작은 승리들
-> - 배경: 경비실(1월 7일 목요일 오전) → 501호 Vera 집 식탁(오후, 2027 예산) → 화요일 장터(1월 12일) → 경비실(저녁)
+> - 배경: 경비실(1월 7일 목요일 오전) → 501호 Vera 집 식탁(오후, 2027 예산) → 화요일 장터(1월 12일) → 경비실(같은 날 저녁)
 > - 등장인물: Caio, Seu Firmino, Seu Osvaldo, Dona Vera, Seu Aldo, Lu, Marisol, Rodrigo(전화)
 > - 반영 현안: H29 (연초 세금 — 재산세·자동차세·관리비 인상·최저임금 인상) · H23 (조세개혁 2027 — 연방 부가세 본격 시행) · H07 후속(전력회사 배상 결정)
 > - 난이도: B2 · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -113,7 +113,7 @@
     카이우: 한 달에 300쯤이요. 설치는 제가 할게요. 공짜로요. 관리인이니까요.
 
 32. VERA: De graça não. O condomínio paga o material. O senhor doa o trabalho.
-    베라: 공짜는 아니죠. 자재는 관리비로 내요. 당신은 노동만 기부하는 거예요.
+    베라: 공짜는 아니죠. 자재는 관리비로 내요. 관리인님은 노동만 기부하는 거예요.
 
 33. CAIO: Tá. Então seiscentos e oitenta e dois. Oito reais a menos.
     카이우: 네. 그럼 682. 8헤알 줄었어요.
@@ -167,10 +167,10 @@
     알두: gov.br로? 여섯 시간짜리?
 
 50. CAIO: O seu é ouro, Seu Aldo. O Marcelo fez. Cinco minutos. De verdade.
-    카이우: 어르신 건 금색이에요, 알두 어르신. 마르셀루 씨가 만들었잖아요. 5분이요. 진짜로요.
+    카이우: 알두 어르신 건 금색 등급이에요. 마르셀루 씨가 만들었잖아요. 5분이요. 진짜로요.
 
-51. LU: Terça. Primeira feira de 2027. E olha a nota do moinho, Caio.
-    루: 화요일. 2027년 첫 장날. 그리고 제분소 영수증 좀 봐, 카이우.
+51. LU: Terça. Volta das férias. Primeira feira de 2027. Olha a nota do moinho, Caio.
+    루: 화요일. 휴가 끝. 2027년 첫 장사야. 제분소 영수증 좀 봐, 카이우.
 
 52. CAIO: Mudou alguma coisa?
     카이우: 뭐가 바뀌었어요?
@@ -299,19 +299,19 @@
     카이우: 제시카는요?
 
 94. FIRMINO: O estágio começou. Ela precisa de passagem. Quatro conduções por dia.
-    피르미누: 실습 시작했어요. 교통비가 필요해요. 하루에 네 번 갈아타요.
+    피르미누: 실습 시작했어요. 교통비가 필요해요. 하루에 차를 네 번 타요.
 
 95. CAIO: Firmino, deixa eu te ajudar. A gente...
     카이우: 피르미누, 제가 도와드릴게요. 우리가...
 
 96. FIRMINO: Não. Eu não peço dinheiro pra ninguém. Nunca pedi. Dezoito anos.
-    피르미누: 아니요. 전 아무한테도 돈 안 빌려요. 한 번도 안 그랬어요. 18년이요.
+    피르미누: 아니요. 전 누구한테도 돈 부탁 안 해요. 한 번도 안 그랬어요. 18년이요.
 
 97. CAIO: Não é pedir. É...
-    카이우: 빌리는 게 아니라...
+    카이우: 부탁하는 게 아니라...
 
 98. FIRMINO: É, sim. Não quero que o prédio me veja assim. Porteiro precisando de ajuda.
-    피르미누: 맞아요. 그리고 건물 사람들이 절 이렇게 보는 거 싫어요. 도움이 필요한 경비원이라니.
+    피르미누: 부탁 맞아요. 건물 사람들이 절 이렇게 보는 거 싫어요. 도움이 필요한 경비원이라니.
 
 99. VERA: Boa noite. Desculpem. Eu desci pra pegar o jornal. E ouvi.
     베라: 안녕하세요. 미안해요. 신문 가지러 내려왔다가 들었어요.
@@ -332,10 +332,10 @@
     피르미누: 권리요?
 
 105. VERA: Adiantamento salarial. O condomínio é o seu empregador. A convenção da categoria permite.
-    베라: 급여 가불이요. 관리사무소가 당신 고용주잖아요. 업종 협약이 허용해요.
+    베라: 급여 가불이요. 관리사무소가 피르미누 고용주잖아요. 업종 협약이 허용해요.
 
 106. CAIO: Adiantamento? Como funciona?
-    카이우: 가불요? 어떻게 해요?
+    카이우: 가불이요? 어떻게 해요?
 
 107. VERA: Ele recebe agora parte do salário de janeiro. Desconta no fim do mês. Sem juros.
     베라: 지금 1월 급여 일부를 받고요. 월말에 공제해요. 이자 없이.
@@ -343,19 +343,19 @@
 108. FIRMINO: É o meu salário. Não é esmola.
     피르미누: 제 월급이네요. 적선이 아니라.
 
-109. VERA: É o seu salário. Já trabalhado. Sete dias de janeiro. Mais hora extra.
-    베라: 당신 월급이에요. 이미 일하신. 1월 7일 치. 연장 근무까지.
+109. VERA: É o seu salário. Já trabalhado. Doze dias de janeiro. Mais hora extra.
+    베라: 피르미누 월급이에요. 이미 일하신. 1월 12일 치. 연장 근무까지.
 
 110. CAIO: E quem autoriza?
     카이우: 누가 승인해요?
 
 111. VERA: O síndico. Que é o senhor. Assine aqui. Eu já redigi.
-    베라: 관리인이요. 그러니까 당신이요. 여기 서명하세요. 제가 이미 작성했어요.
+    베라: 관리인이요. 그러니까 관리인님이요. 여기 서명하세요. 제가 이미 작성했어요.
 
 112. CAIO: A senhora já redigiu? Quando?
     카이우: 벌써 작성하셨어요? 언제요?
 
-113. VERA: Agora. Enquanto o Firmino falava. Eu escrevo rápido quando tô certa.
+113. VERA: Agora. Enquanto o Firmino falava. Eu escrevo rápido quando estou certa.
     베라: 방금요. 피르미누가 말하는 동안이요. 전 옳을 땐 빨리 써요.
 
 114. FIRMINO: Adiantamento eu aceito. É meu trabalho, não é esmola, visse?

@@ -43,8 +43,8 @@
 08. LU: Marisol, você sabe alguma coisa de imposto?
     루: 마리솔, 세금에 대해 뭐 아는 거 있어?
 
-09. MARISOL: Eu sei que agora pago INSS. Tá no meu primeiro holerite.
-    마리솔: 이제 제가 연금 보험료 낸다는 건 알아요. 첫 급여명세서에 있어요.
+09. MARISOL: Eu sei que vou pagar INSS. A senhora fez a conta no rascunho do holerite.
+    마리솔: 제가 연금 보험료 낸다는 건 알아요. 급여명세서 초안에 계산해 주셨잖아요.
 
 10. LU: Seu holerite! Que eu nem sei fazer direito.
     루: 네 급여명세서! 나도 제대로 할 줄 모르는데.
@@ -128,7 +128,7 @@
     카이우: 세금은 "만약"으로 이뤄져 있어요. 그리고 캐시백도 있어요.
 
 37. MARISOL: Cashback? Igual aplicativo?
-    마리솔: 캐시백요? 앱처럼요?
+    마리솔: 캐시백이요? 앱처럼요?
 
 38. CAIO: Mais ou menos. Família de baixa renda vai receber uma parte do imposto de volta.
     카이우: 대충요. 저소득 가정은 세금 일부를 돌려받아요.
@@ -203,7 +203,7 @@
     베라: 안녕하세요. 계산기 가져왔어요. 그리고 규약도요. 습관이라서요.
 
 62. LU: Obrigada por vir, Dona Vera. Eu tô perdida.
-    루: 와 주셔서 고마워요, 베라 여사님. 저 길을 잃었어요.
+    루: 와 주셔서 고마워요, 베라 여사님. 전 하나도 모르겠어요.
 
 63. VERA: Primeiro, uma notícia boa. Pra MEI, quase nada muda agora.
     베라: 먼저 좋은 소식이요. MEI는 지금 거의 아무것도 안 바뀌어요.
@@ -242,7 +242,7 @@
     마리솔: 저요?
 
 75. VERA: Você é a primeira funcionária da Lu. Isso tem obrigação. Todo mês.
-    베라: 당신은 루 씨의 첫 직원이에요. 그건 의무가 따라요. 매달.
+    베라: 마리솔 씨는 루 씨의 첫 직원이에요. 그건 의무가 따라요. 매달.
 
 76. LU: Que obrigação?
     루: 무슨 의무요?
@@ -334,14 +334,14 @@
 105. MARISOL: Agora eu tenho aposentadoria no Brasil? Um dia?
     마리솔: 이제 저도 브라질 연금이 생겨요? 언젠가?
 
-106. VERA: Um dia. Se continuar contribuindo. Daqui a uns trinta e cinco anos.
-    베라: 언젠가요. 계속 보험료를 내면요. 35년쯤 후에요.
+106. VERA: Um dia. Se continuar contribuindo. Daqui a uns trinta e seis anos.
+    베라: 언젠가요. 계속 보험료를 내면요. 36년쯤 후에요.
 
-107. MARISOL: Trinta e cinco anos. Eu vou ter sessenta e um.
-    마리솔: 35년이요. 그럼 전 예순하나가 돼요.
+107. MARISOL: Trinta e seis anos. Eu vou ter sessenta e dois.
+    마리솔: 36년이요. 그럼 전 예순둘이 돼요.
 
-108. LU: E eu, oitenta e dois. E ainda vou fazer pastel.
-    루: 그리고 난 여든둘이고. 그래도 파스텔 만들고 있을 거야.
+108. LU: E eu, oitenta e três. E ainda vou fazer pastel.
+    루: 그리고 난 여든셋이고. 그래도 파스텔 만들고 있을 거야.
 
 109. FREGUESA: Lu! E aí? Descobriu? O pastel vai ficar mais caro?
     손님: 루! 그래서? 알아냈어? 파스텔 비싸져?
@@ -371,10 +371,10 @@
     베라: 아니요. 낼게요. 그리고 영수증 주세요.
 
 118. LU: Nota fiscal? De um pastel?
-    루: 영수증요? 파스텔 하나에요?
+    루: 영수증이요? 파스텔 하나에요?
 
-119. VERA: De um pastel. Cliente que pede, recebe. Conforme a legislação.
-    베라: 파스텔 하나에요. 요청하는 손님은 받아야죠. 법에 따라서요.
+119. VERA: De um pastel. Pra MEI não é obrigatório. Mas eu gosto de tudo documentado.
+    베라: 파스텔 하나에요. MEI는 의무가 아니죠. 그래도 전 뭐든 기록으로 남기는 게 좋아요.
 
 120. LU: Marisol, abre o aplicativo. Nota número um da Pastel da Lu. Pra Dona Vera.
     루: 마리솔, 앱 열어. 루네 파스텔 1번 영수증. 베라 여사님께.

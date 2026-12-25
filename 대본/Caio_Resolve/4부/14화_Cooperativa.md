@@ -4,14 +4,14 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 14화 · 서사 기능: 1년간 '고침'을 받은 사람들이 카이우에게 내미는 대안 · 피날레 직전
-> - 배경: 1층 연회실 '발표회'(2월 11일 목요일 저녁 7시~9시) → 건물 1층 빈 공간(옛 관리인실) 앞
+> - 배경: 1층 연회실 '발표회'(2월 11일 목요일 저녁 7시~9시) → 건물 1층 빈 공간(옛 관리원실) 앞
 > - 등장인물: Caio, Jeff, Marisol, Seu Batista, Duda, Rodrigo, Dona Vera, Dona Neide, Seu Aldo, Seu Osvaldo, Bia, Seu Firmino
 > - 반영 현안: H02 (자영업의 고립을 넘는 노동자 협동조합) · H33 (재개발 압력·공용 공간) · 부차: 4부 전체 회수(수리·재사용·신뢰 회복)
 > - 난이도: B2 · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(규약 낭독 예외 1회, 76번 턴).
 > - **Vera 말투 주의**: 「nós」.
 > - 언어 메모: 협동조합 어휘 — cooperativa de trabalho, cooperado, cota-parte, tesoureiro, conselho fiscal, assembleia geral, estatuto, sobra(잉여). 제안·설득 표현 「A nossa proposta é que…」「Imagina se…」「E se, em vez de…」.
-> - 이번 화의 복선 설치: 협동조합 「Resolve Mooca」 창립(→4부 15화 개업) · 옛 관리인실 = 공용 공간(재개발업자 매입 시도 무효)(→4부 15화) · 카이우 「Hoje eu abro a caixa」(→4부 15화)
+> - 이번 화의 복선 설치: 협동조합 「Resolve Mooca」 창립(→4부 15화 개업) · 옛 관리원실 = 공용 공간(재개발업자 매입 시도 무효)(→4부 15화) · 카이우 「Hoje eu abro a caixa」(→4부 15화)
 > - 이번 화 회수: 1부 2화 Jeff의 냅킨 로고 · 2부 14화 「O Bepe me ensinou, eu te ensino」 · 3부 14화 「Divide o trabalho」·영업시간 · 4부 3화 'Caio Resolve' 앞치마 · 4부 9화 Rodrigo 「Me ensina a consertar」·보너스 반환 · 4부 10화 Duda 「consertar e ensinar」·나눔 상자 · 4부 12화 Marisol MEI · 1부 5화 Vera 서류철(1974년 규약)
 > - 사실 확인 메모: 노동자 협동조합 설립 최소 인원(7인)·등록 절차, 아파트 공용 공간 임대 의결 요건은 집필 시점 재확인.
 
@@ -62,7 +62,7 @@
     호드리구: "카이우 해결은 뭐든 해결한다. 근데 카이우는 하나뿐이다."
 
 15. BIA: Esse slide é verdade. Eu assino embaixo.
-    비아: 그 슬라이드는 사실이에요. 저도 밑에 서명할게요.
+    비아: 그 슬라이드는 사실이에요. 제가 보증해요.
 
 16. JEFF: Terceiro slide. A solução. Cada um faz o que sabe. Juntos.
     제프: 세 번째 슬라이드. 해결책. 각자 아는 걸 해요. 함께.
@@ -86,13 +86,13 @@
     마리솔: 어제 MEI 만들었어요. 여섯 시간이요. 카이우처럼요.
 
 23. CAIO: Seis horas também?
-    카이우: 너도 여섯 시간?
+    카이우: 마리솔도 여섯 시간이요?
 
-24. MARISOL: O gov.br não reconheceu meu rosto. A foto do passaporte é de dezenove anos.
+24. MARISOL: O gov.br não reconheceu meu rosto. A foto do passaporte é dos meus dezenove anos.
     마리솔: gov.br가 제 얼굴을 못 알아봤어요. 여권 사진이 열아홉 살 때 거라서요.
 
 25. CAIO: É sempre a foto velha.
-    카이우: 늘 오래된 사진이 문제지.
+    카이우: 늘 오래된 사진이 문제죠.
 
 26. RODRIGO: Documento, aplicativo e golpe: plantão com a Dona Neide e a Dona Zezé. Pros idosos.
     호드리구: 서류·앱·사기: 네이지 여사님이랑 제제 할머니의 상담 창구. 어르신들을 위해서.
@@ -176,7 +176,7 @@
     카이우: 여섯. 한 명 모자라네.
 
 53. JEFF: Falta você, mano. O sétimo. Quer dizer, o primeiro.
-    제프: 네가 빠졌어, 형. 일곱 번째. 아니, 첫 번째.
+    제프: 형이 빠졌잖아. 일곱 번째. 아니, 첫 번째.
 
 54. CAIO: E o Rodrigo? Ele vai fazer o quê?
     카이우: 그럼 형은? 뭘 하는데?
@@ -208,7 +208,7 @@
 63. RODRIGO: Aceito. Com prazer. Eu preciso de alguém olhando.
     호드리구: 받아들일게요. 기꺼이요. 누가 지켜봐 줘야 해요.
 
-64. CAIO: E onde funciona? Na mesa da minha cozinha não cabe sete pessoas.
+64. CAIO: E onde funciona? Na mesa da minha cozinha não cabem sete pessoas.
     카이우: 그럼 어디서 해? 내 부엌 식탁엔 일곱 명이 못 앉아.
 
 65. JEFF: Último slide. Rodrigo.
@@ -217,8 +217,8 @@
 66. RODRIGO: "A sala do térreo." A que tá vazia desde 2019. Do lado da portaria.
     호드리구: "1층 공간." 2019년부터 비어 있는 거요. 경비실 옆에.
 
-67. FIRMINO: A antiga zeladoria. Onde o zelador morava. Antes de mim.
-    피르미누: 옛 관리인실이요. 관리인이 살던 곳이요. 저보다 전에.
+67. FIRMINO: A antiga zeladoria. Onde o zelador morava. Até 2019.
+    피르미누: 옛 관리원실이요. 관리원이 살던 곳이요. 2019년까지요.
 
 68. CAIO: Mas essa sala tem dono?
     카이우: 근데 그 공간 주인이 있어요?
@@ -245,7 +245,7 @@
     베라: 원하죠. 근데 못 사요. 첫 번째 서류철. 1974년 규약. 읽어요, 카이우. 7조.
 
 76. CAIO: "A sala térrea destinada à zeladoria constitui área comum do condomínio, não podendo ser alienada."
-    카이우: "관리인실 용도의 1층 공간은 건물의 공용 공간이며, 양도할 수 없다."
+    카이우: "관리원실 용도의 1층 공간은 건물의 공용 공간이며, 양도할 수 없다."
 
 77. VERA: Área comum. Não é de ninguém. É de todos. Não se vende.
     베라: 공용 공간. 누구 것도 아니에요. 모두의 것이죠. 팔 수 없어요.
@@ -260,7 +260,7 @@
     오스발두: 수리 협동조합이 건물에 이익이 돼요?
 
 81. VERA: O aluguel entra no caixa. A taxa de todo mundo cai. Uns vinte reais.
-    베라: 임대료가 금고로 들어가요. 모두의 관리비가 내려가요. 20헤알쯤요.
+    베라: 임대료가 금고로 들어가요. 모두의 관리비가 내려가요. 20헤알쯤이요.
 
 82. OSVALDO: Vinte reais a menos? Isso é um quilo de carne.
     오스발두: 20헤알 덜? 그거면 고기 1킬로예요.
@@ -311,13 +311,13 @@
     베라: 저 사람 계산 확인했어요. 맞아요. 처음으로.
 
 98. RODRIGO: Obrigado, Dona Vera. Eu acho.
-    호드리구: 고마워요, 베라 여사님. 그런 것 같아요.
+    호드리구: 고마워요, 베라 여사님. 아마도요.
 
 99. CAIO: Três mil e quinhentos. Contra dezoito mil.
-    카이우: 3,500. 1만 8천 대비.
+    카이우: 3,500. 1만 8천이랑 비교하면.
 
 100. NEIDE: E contra uma lista de quem vai ser demitido.
-    네이지: 그리고 누가 잘릴지 정하는 명단 대비.
+    네이지: 그리고 누가 잘릴지 정하는 명단이랑도 비교해 봐.
 
 101. CAIO: Mãe...
     카이우: 엄마...
@@ -329,13 +329,13 @@
     제프: 형, 우리 동정해서 우릴 고르는 건 원하지 않아.
 
 104. MARISOL: Nem por dívida. Ninguém aqui te cobra nada.
-    마리솔: 빚 때문에도요. 여기 누구도 당신한테 빚 갚으라고 안 해요.
+    마리솔: 빚 때문에도요. 여기 누구도 빚 갚으라고 안 해요.
 
 105. BATISTA: Se você for pro banco, abrimos com outro sétimo. O Kleber, dos motoboys.
-    바치스타: 은행 가면 다른 일곱 번째로 시작할게요. 배달 기사 클레베르로요.
+    바치스타: 은행에 가면 다른 사람을 일곱 번째로 해서 시작할게요. 배달 기사 클레베르요.
 
 106. JEFF: Mas a gente queria você. Porque foi você que começou. Com uma caixa vermelha.
-    제프: 근데 우린 네가 좋았어. 네가 시작했으니까. 빨간 상자 하나로.
+    제프: 근데 우린 형이 함께하길 바랐어. 형이 시작했으니까. 빨간 상자 하나로.
 
 107. CAIO: A Renata liga amanhã. Cinco da tarde.
     카이우: 헤나타가 내일 전화해. 오후 다섯 시.
@@ -356,7 +356,7 @@
     카이우: 공간이 깜깜해요, 알두 어르신.
 
 113. ALDO: Eu sei. Em 1974, quando o prédio abriu, o zelador era italiano. Seu Gino.
-    알두: 알아. 1974년 건물 처음 열었을 때 관리인이 이탈리아 사람이었어. 지누 씨.
+    알두: 알아. 1974년 건물 처음 열었을 때 관리원이 이탈리아 사람이었어. 지누 씨.
 
 114. CAIO: O senhor lembra?
     카이우: 기억하세요?
@@ -367,8 +367,8 @@
 116. CAIO: O meu avô trabalhou aqui? Nessa sala?
     카이우: 우리 할아버지가 여기서 일하셨어요? 이 공간에서요?
 
-117. ALDO: Nos sábados. Depois que a fábrica fechou. Ele chamava de "oficina do prédio".
-    알두: 토요일마다. 공장 문 닫은 뒤로. "건물 공방"이라고 불렀지.
+117. ALDO: Nos sábados. Depois que ele saiu da fábrica. Ele chamava de "oficina do prédio".
+    알두: 토요일마다. 공장을 나온 뒤로. "건물 공방"이라고 불렀지.
 
 118. CAIO: Oficina do prédio...
     카이우: 건물 공방이라...

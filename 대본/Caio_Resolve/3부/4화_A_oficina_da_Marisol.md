@@ -25,8 +25,8 @@
 02. CAIO: Quarenta e três? A senhora veio direto da Bahia pro Brás?
     카이우: 43년이요? 바이아에서 곧장 브라스로 오셨어요?
 
-03. NEIDE: De ônibus até o Tietê. Depois de trem. Com uma mala e uma carta.
-    네이지: 치에테 터미널까지 버스로. 그다음 기차로. 가방 하나랑 편지 한 장 들고.
+03. NEIDE: De ônibus até o Tietê. Depois de metrô. Com uma mala e uma carta.
+    네이지: 치에테 터미널까지 버스로. 그다음 지하철로. 가방 하나랑 편지 한 장 들고.
 
 04. CAIO: Carta de quem?
     카이우: 누구 편지요?
@@ -94,7 +94,7 @@
 25. CAIO: Um e cinquenta? De noventa?
     카이우: 1.50이요? 90 중에요?
 
-26. SOCORRO: A marca paga a confecção. A confecção paga a oficina. A oficina, a costureira.
+26. SOCORRO: A marca paga à confecção. A confecção paga à oficina. A oficina, à costureira.
     소코후: 브랜드가 업체에 주고. 업체가 작업장에 주고. 작업장이 재봉사한테 주지.
 
 27. NEIDE: E em cada degrau, alguém tira um pedaço.
@@ -200,7 +200,7 @@
     반데를레이: 커튼은 하죠. 근데 빨리요. 여기 문 앞에 있으면 안 돼요.
 
 61. NEIDE: Posso ver as máquinas? Eu fui costureira. Quero ver a qualidade.
-    네이지: 재봉틀 좀 봐도 돼요? 나 재봉사였어요. 품질을 보고 싶어서요.
+    네이지: 재봉틀 좀 봐도 돼요? 제가 재봉사였거든요. 품질을 보고 싶어서요.
 
 62. WANDERLEY: Rapidinho. Lá dentro tá cheio.
     반데를레이: 잠깐만요. 안은 꽉 찼어요.
@@ -349,8 +349,8 @@
 110. CAIO: Ela decide. Não a gente.
     카이우: 그 사람이 결정한다. 우리가 아니라.
 
-111. NEIDE: Ela decide. Ninguém decidiu por mim em 1983. Foi a pior parte.
-    네이지: 그 애가 결정해야지. 1983년엔 아무도 날 대신 결정 안 해 줬어. 근데 그게 최악이었지.
+111. NEIDE: Ela decide. Em 1983, todo mundo decidia por mim. Foi a pior parte.
+    네이지: 그 애가 결정해야지. 1983년엔 다들 나 대신 결정했어. 그게 제일 힘들었지.
 
 112. LU: Alô, Caio? A Marisol errou a conta de novo hoje. Cinquenta reais. Ela chorou.
     루: 여보세요, 카이우? 마리솔이 오늘 또 계산을 틀렸어. 50헤알. 울더라.

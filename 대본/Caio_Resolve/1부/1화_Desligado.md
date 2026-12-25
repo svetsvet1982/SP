@@ -4,8 +4,8 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 1화 · 서사 기능: 시리즈 도입 · 주인공 위기
-> - 배경: 카이우 집 거실(화상회의) → Edifício Bella Mooca 경비실 → 2층 Neide 집 → 지하 창고, 3월 초 화요일 오후~밤
-> - 등장인물: Caio, Renata, Jeff(전화), Seu Firmino, Dona Neide
+> - 배경: 카이우 집 거실(화상회의) → Edifício Bella Mooca 경비실 → 2층 Neide 집 → 지하 창고 → 카이우 집, 3월 초 화요일(3월 3일) 오후~밤
+> - 등장인물: Caio, Renata, Jeff(전화 → 방문), Seu Firmino, Dona Neide
 > - 반영 현안: H01 (AI·자동화로 인한 화이트칼라 해고)
 > - 난이도: A2+ · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(문서 낭독 예외 1회, 09번 턴).
@@ -18,14 +18,14 @@
 01. RENATA: Oi, Caio. Tá me ouvindo? Você tem cinco minutinhos?
     헤나타: 안녕, 카이우. 내 말 들려? 5분만 시간 돼?
 
-02. CAIO: Oi, Rê. Tô ouvindo. Cinco minutinhos de quem? Seu ou do RH?
+02. CAIO: Oi, Rê. Tô ouvindo. Cinco minutinhos de quem? Seus ou do RH?
     카이우: 안녕, 헤. 들려. 누구의 5분인데? 네 거야, 인사팀 거야?
 
 03. RENATA: Do RH. A moça do RH já vai entrar na chamada.
     헤나타: 인사팀 거야. 인사팀 직원이 곧 통화에 들어올 거야.
 
 04. CAIO: Orra, meu. Câmera ligada, gravata nenhuma. Péssimo dia pra isso.
-    카이우: 아이고, 이런. 카메라는 켜져 있는데 넥타이도 안 맸네. 최악의 날이야.
+    카이우: 아이고, 이런. 카메라는 켜져 있는데 넥타이도 안 맸네. 이러기엔 최악의 날이네.
 
 05. RENATA: Caio, eu queria falar antes dela. Desculpa, de verdade.
     헤나타: 카이우, 그 사람보다 내가 먼저 말하고 싶었어. 정말 미안해.
@@ -61,7 +61,7 @@
     헤나타: 난 남아. 시스템 관리하려고. 이게 운인지는 모르겠어.
 
 16. CAIO: É sorte, sim. Não precisa ficar com vergonha.
-    카이우: 운 맞아. 미안해할 필요 없어.
+    카이우: 운 맞아. 민망해할 필요 없어.
 
 17. RENATA: A moça do RH entrou. Ela vai explicar a rescisão.
     헤나타: 인사팀 직원 들어왔어. 퇴직 정산을 설명해 줄 거야.
@@ -109,7 +109,7 @@
     카이우: 화상통화로. 7분. 바지 입을 필요도 없었어.
 
 32. JEFF: Que absurdo, mano. Mas por quê? Você é o melhor lá.
-    제프: 말도 안 돼, 형. 근데 왜? 거기서 네가 제일 잘하잖아.
+    제프: 말도 안 돼, 형. 근데 왜? 거기서 형이 제일 잘하잖아.
 
 33. CAIO: Inteligência artificial. O robô ficou com meu lugar.
     카이우: 인공지능. 로봇이 내 자리를 가져갔어.
@@ -133,7 +133,7 @@
     카이우: 아니. 오늘은 모르실 거야. 엄마는 금방 불안해하셔.
 
 40. JEFF: Caio, sua mãe descobre tudo. Ela é tipo detetive.
-    제프: 카이우, 너희 엄마는 다 알아내셔. 거의 탐정이시잖아.
+    제프: 카이우, 형네 엄마는 다 알아내셔. 거의 탐정이시잖아.
 
 41. CAIO: Eu sei. Por isso preciso de um plano antes.
     카이우: 알아. 그래서 그 전에 계획이 필요해.
@@ -313,7 +313,7 @@
     카이우: 말씀 안 드렸어요. 걱정하실 거예요. 그건 싫어요.
 
 100. FIRMINO: Seu Caio, mãe sempre fica preocupada. Contando ou não.
-    피르미누: 카이우 씨, 엄마는 늘 걱정하세요. 말하든 안 하든.
+    피르미누: 카이우 씨, 어머니들은 늘 걱정하세요. 말하든 안 하든.
 
 101. CAIO: Eu sei. Mas eu queria contar com um plano pronto.
     카이우: 알아요. 그래도 계획을 다 세워 놓고 말씀드리고 싶었어요.
@@ -351,11 +351,11 @@
 112. CAIO: Como assim, mãe?
     카이우: 무슨 말씀이세요, 엄마?
 
-113. NEIDE: Quando a fábrica fechou, ele dizia isso. E saía com a caixa.
-    네이지: 공장이 문 닫았을 때 그렇게 말하셨어. 그러고는 상자 들고 나가셨지.
+113. NEIDE: Quando ele saiu da fábrica, dizia isso. E saía com a caixa.
+    네이지: 공장을 그만두셨을 때 그렇게 말하셨어. 그러고는 상자 들고 나가셨지.
 
-114. CAIO: A fábrica fechou? Eu não sabia dessa história.
-    카이우: 공장이 문을 닫았어요? 그 얘기는 몰랐어요.
+114. CAIO: Ele saiu da fábrica? Eu não sabia dessa história.
+    카이우: 공장을 그만두셨어요? 그 얘기는 몰랐어요.
 
 115. NEIDE: Tem muita história que você não sabe. Vai dormir, filho.
     네이지: 네가 모르는 얘기 많아. 가서 자, 아들.
@@ -379,4 +379,4 @@
 
 ## 다음 화 예고
 
-1부 2화 — «O primeiro cliente»(첫 손님) — Palmeiras 경기 30분 전, 3층 Seu Aldo의 TV가 꺼진다. 카이우가 할아버지 공구함을 들고 올라가자 Aldo가 상자를 알아본다: "이건 Bepe 거잖아." 바에서 Jeff가 이름을 지어 준다 — 「Caio Resolve」.
+1부 2화 — «O primeiro cliente»(첫 손님) — Palmeiras 경기가 있는 날 아침, 3층 Seu Aldo의 TV가 꺼진다. 카이우가 할아버지 공구함을 들고 올라가자 Aldo가 상자를 알아본다: "이건 Bepe 거잖아." 바에서 Jeff가 이름을 지어 준다 — 「Caio Resolve」.

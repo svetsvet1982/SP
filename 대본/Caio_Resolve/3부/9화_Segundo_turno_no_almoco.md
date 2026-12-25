@@ -37,8 +37,8 @@
 06. JÚNIOR: Oi, primo. Faz quanto tempo? Cinco anos?
     주니오르: 안녕, 사촌. 얼마 만이야? 5년?
 
-07. CAIO: Seis. Desde o casamento da Duda... quer dizer, do batizado.
-    카이우: 6년. 두다 결혼식... 아니, 세례식 이후로.
+07. CAIO: Seis. Desde o casamento da Duda... quer dizer, da primeira comunhão.
+    카이우: 6년. 두다 결혼식... 아니, 첫영성체 이후로.
 
 08. DUDA: Tio, eu tenho catorze anos. Não casei.
     두다: 삼촌, 나 열네 살이야. 결혼 안 했어.
@@ -55,7 +55,7 @@
 12. NEIDE: Sentem. A moqueca esfria. E moqueca fria é pecado.
     네이지: 앉아. 모케카 식어. 식은 모케카는 죄야.
 
-13. TIA NENA: Igual a da nossa mãe, Neide. Com coentro e leite de coco.
+13. TIA NENA: Igual à da nossa mãe, Neide. Com coentro e leite de coco.
     네나 이모: 우리 엄마 거랑 똑같다, 네이지. 고수랑 코코넛 밀크 넣고.
 
 14. NEIDE: A nossa mãe colocava mais pimenta.
@@ -73,7 +73,7 @@
 18. RODRIGO: Pimenta, sim. Mas pouca. Paulistano não aguenta muito.
     호드리구: 고추는 먹지. 근데 조금. 상파울루 사람은 많이 못 먹어.
 
-19. TIA NENA: Você nasceu aqui, mas é baiano por dentro. Igual a mãe.
+19. TIA NENA: Você nasceu aqui, mas é baiano por dentro. Igual à mãe.
     네나 이모: 넌 여기서 태어났어도 속은 바이아 사람이야. 네 엄마처럼.
 
 20. CAIO: Dez minutos de almoço. E ninguém falou de política. Recorde.
@@ -112,8 +112,8 @@
 31. RODRIGO: Eu vi muita coisa. Eu trabalho desde os dezoito.
     호드리구: 나도 많이 봤어. 열여덟 살부터 일했다고.
 
-32. JÚNIOR: Em São Paulo. Com a avó dando apartamento.
-    주니오르: 상파울루에서. 할머니가 아파트 주시고.
+32. JÚNIOR: Em São Paulo. Com o avô dando apartamento.
+    주니오르: 상파울루에서. 할아버지가 아파트 주시고.
 
 33. CAIO: O apartamento era do vô Bepe. E ficou pra mim, não pro Rodrigo.
     카이우: 그 아파트는 베피 할아버지 거였어. 그리고 나한테 왔지, 형한테가 아니라.
@@ -235,10 +235,10 @@
 72. NEIDE: Não terminei. Costurei numa oficina no Brás. Dormia no chão. Do lado da máquina.
     네이지: 아직 안 끝났어. 브라스 작업장에서 재봉했어. 바닥에서 잤지. 재봉틀 옆에서.
 
-73. CAIO: Igual a Marisol.
+73. CAIO: Igual à Marisol.
     카이우: 마리솔처럼요.
 
-74. NEIDE: Igual a Marisol. Quarenta anos antes. Doze horas por dia.
+74. NEIDE: Igual à Marisol. Quarenta anos antes. Doze horas por dia.
     네이지: 마리솔처럼. 40년 전에. 하루 열두 시간.
 
 75. NEIDE: Um dia, um senhor foi consertar as máquinas da oficina. Italiano. Da Mooca.
@@ -286,7 +286,7 @@
 89. TIA NENA: Eu sabia. Toda carta dela dizia "tá tudo bem". Até chegar o Bepe.
     네나 이모: 난 알았어. 편지마다 "다 괜찮아"였지. 베피가 나타나기 전까진.
 
-90. DUDA: Vó... a senhora é igual a Marisol. E o vô Bepe, igual ao tio Caio.
+90. DUDA: Vó... a senhora é igual à Marisol. E o vô Bepe, igual ao tio Caio.
     두다: 할머니... 할머니는 마리솔이랑 똑같아. 그리고 베피 할아버지는 카이우 삼촌이랑 똑같고.
 
 91. NEIDE: É isso que eu queria dizer. Escutem bem, os dois.
@@ -310,7 +310,7 @@
 97. RODRIGO: Júnior, desculpa. O que eu disse foi preconceito. Eu repeti coisa de grupo.
     호드리구: 주니오르, 미안. 내가 한 말은 편견이었어. 단톡방에서 본 말을 따라 했어.
 
-98. JÚNIOR: E eu desculpa pela fome. Você trabalha desde os dezoito. Eu sei.
+98. JÚNIOR: E eu peço desculpa pela fome. Você trabalha desde os dezoito. Eu sei.
     주니오르: 나도 배고픔 얘기 미안. 너 열여덟 살부터 일한 거 알아.
 
 99. RODRIGO: A gente continua discordando, né?
@@ -368,13 +368,13 @@
     카이우: 엄마, 하나만요. 할아버지는 엄마가 그 아들이랑 결혼할 줄 아셨어요?
 
 117. NEIDE: Ele que apresentou. Disse: "Meu filho é meio torto. Mas tem conserto."
-    네이지: 그분이 소개해 주셨어. 그러셨지: "내 아들이 좀 삐뚤어. 근데 고칠 수 있어."
+    네이지: 그분이 소개해 주셨어. 그러셨지: "내 아들이 좀 삐뚤어졌어. 근데 고칠 수 있어."
 
 118. TIA NENA: E não tinha conserto. Mas deu dois netos.
     네나 이모: 근데 못 고쳤지. 대신 손자 둘을 줬어.
 
 119. CAIO: E a caixa vermelha? Ela tava lá? Naquele dia?
-    카이우: 그럼 빨간 상자는요? 그날 거기 있었어요?
+    카이우: 그럼 빨간 공구함은요? 그날 거기 있었어요?
 
 120. NEIDE: Tava. Na mão direita dele. Do mesmo jeito que tá na sua agora.
     네이지: 있었지. 그분 오른손에. 지금 네 손에 있는 것처럼.

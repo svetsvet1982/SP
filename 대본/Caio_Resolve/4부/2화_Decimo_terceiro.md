@@ -18,8 +18,8 @@
 
 ## 대본
 
-01. FIRMINO: Seu Caio, olha o holerite. Primeira parcela do décimo terceiro. Caiu domingo.
-    피르미누: 카이우 씨, 급여명세서 보세요. 13월급 첫 번째 분할분이요. 일요일에 들어왔어요.
+01. FIRMINO: Seu Caio, olha o holerite. O décimo terceiro inteiro, de uma vez. Caiu quarta passada.
+    피르미누: 카이우 씨, 급여명세서 보세요. 13월급이 한 번에 다 나왔어요. 지난주 수요일에 들어왔어요.
 
 02. CAIO: Parabéns, Firmino. Décimo terceiro é sagrado.
     카이우: 축하해요, 피르미누. 13월급은 신성하죠.
@@ -171,11 +171,11 @@
 51. JEFF: Mano! Hoje é o dia! Oito da noite! Bar do Tonhão!
     제프: 형! 오늘이 그날이야! 저녁 여덟 시! 토냥 바!
 
-52. CAIO: Tô indo, Jeff. O Firmino vai junto.
-    카이우: 가고 있어, 제프. 피르미누 아저씨도 같이 가.
+52. CAIO: Eu vou, Jeff. O Firmino vai junto.
+    카이우: 갈게, 제프. 피르미누 아저씨도 같이 가.
 
 53. TONHÃO: Bem-vindos à formatura! Primeira formatura de dívida da história do bar.
-    토냥: 졸업식에 오신 걸 환영합니다! 이 바 역사상 첫 빚 졸업식이야.
+    토냥: 졸업식에 온 걸 환영해! 이 바 역사상 첫 빚 졸업식이야.
 
 54. CIDA: Eu trouxe beca. Do salão. Uma capa preta de cortar cabelo. Serve?
     시다: 졸업 가운 가져왔어. 미용실 거. 머리 자를 때 쓰는 검은 망토. 될까?
@@ -195,17 +195,17 @@
 59. JEFF: Marisol... você bordou isso?
     제프: 마리솔... 이걸 수놓았어?
 
-60. MARISOL: Em três noites. Mas agora eu durmo de noite. Bordei de tarde.
-    마리솔: 사흘 밤에요. 근데 이젠 밤엔 자요. 오후에 수놓았어요.
+60. MARISOL: Em três dias. Mas agora eu durmo de noite. Bordei de tarde.
+    마리솔: 사흘 걸렸어요. 근데 이젠 밤엔 자요. 오후에 수놓았어요.
 
 61. TONHÃO: Então, Jefferson. Discurso. Conta pra todo mundo.
-    토냥: 자, 제페르송. 연설해. 다들한테 말해 봐.
+    토냥: 자, 제페르송. 연설해. 다들 앞에서 얘기해 봐.
 
 62. JEFF: Tá bom. Em julho, meu nome foi pro Serasa. Eu devia catorze mil e seiscentos.
     제프: 알았어요. 7월에 제 이름이 신용불량에 올랐어요. 1만 4,600을 빚졌죠.
 
 63. JEFF: O Marquinhos, a minha mãe resolveu. Com tesoura e moral.
-    제프: 마르키뉴스는 우리 엄마가 해결했어요. 가위랑 기개로요.
+    제프: 마르키뉴스는 우리 엄마가 해결했어요. 가위랑 위엄으로요.
 
 64. CIDA: E com a mãe dele, que é minha cliente.
     시다: 그리고 걔 엄마가 내 단골이라서.
@@ -225,8 +225,8 @@
 69. TONHÃO: Viva o nome limpo!
     토냥: 신용 회복 만세!
 
-70. JEFF: E tem mais uma coisa. Ontem também fez cento e vinte dias. Sem apostar.
-    제프: 그리고 하나 더 있어요. 어제로 120일이에요. 도박 안 한 지.
+70. JEFF: E tem mais uma coisa. Anteontem fez cento e vinte dias. Sem apostar.
+    제프: 그리고 하나 더 있어요. 그저께로 120일이에요. 도박 안 한 지.
 
 71. ALDO: Cento e vinte! E eu tenho uma coisa pra você.
     알두: 120! 그리고 너한테 줄 게 있다.
@@ -286,19 +286,19 @@
     제프: 클럽에요? 호드리구 형 거?
 
 90. FIRMINO: Metade. Mil e quinhentos. Na semana passada. E agora não dá pra sacar. Noventa dias.
-    피르미누: 반이요. 1,500. 지난주에요. 근데 이제 못 빼요. 90일이래요.
+    피르미누: 반. 1,500. 지난주에. 근데 이제 못 빼. 90일이래.
 
 91. JEFF: Noventa dias de carência? Pra sacar o seu próprio dinheiro?
     제프: 출금에 90일 거치요? 자기 돈을 빼는 데?
 
 92. FIRMINO: Foi o que disseram.
-    피르미누: 그렇게 말하더라고요.
+    피르미누: 그렇게 말하더라고.
 
 93. JEFF: Seu Firmino, posso falar uma coisa? De quem já perdeu muito?
     제프: 피르미누 아저씨, 한마디 해도 돼요? 많이 잃어 본 사람으로서요?
 
 94. FIRMINO: Pode.
-    피르미누: 해요.
+    피르미누: 해 봐.
 
 95. JEFF: Dois por cento sem risco é igual odd de dez. Só que de gravata.
     제프: 매달 2퍼센트에 위험 없다는 건 배당 10배랑 똑같아요. 넥타이를 맸을 뿐이죠.
@@ -358,7 +358,7 @@
     피르미누: 돈이 안 돌아오면요?
 
 114. NEIDE: Se não voltar, a gente senta junto e faz a conta. Igual com o Jefferson.
-    네이지: 안 돌아오면 같이 앉아. 그리고 계산해. 제페르송 때처럼.
+    네이지: 안 돌아오면 같이 앉아서 계산하면 돼. 제페르송 때처럼.
 
 115. JEFF: Igual fez comigo. Na mesa da manicure.
     제프: 저 때처럼요. 네일 탁자에서요.

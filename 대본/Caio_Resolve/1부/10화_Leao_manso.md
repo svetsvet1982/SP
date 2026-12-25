@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 10화 · 서사 기능: 독립 에피소드 · Rodrigo 투자클럽 아크 씨앗
-> - 배경: 경비실(5월 초 아침) → 2층 Neide 집 거실(같은 날 저녁) → 501호 Vera 집(3주 뒤 신고 마감일 밤 11시)
+> - 배경: 경비실(5월 초 아침) → 2층 Neide 집 거실(같은 날 저녁) → 501호 Vera 집(3주 뒤 신고 마감일 밤 11시) → 경비실(1차 환급 지급일)
 > - 등장인물: Caio, Seu Firmino, Rodrigo, Dona Vera, Dona Neide, Duda
 > - 반영 현안: H05 (월 R$5,000 이하 소득세 면제 2026 시행 · 연례 소득세 신고)
 > - 난이도: B1− · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -58,7 +58,7 @@
     피르미누: 한 달에 140. 그거면 제시카 책값이에요.
 
 14. CAIO: Ou o jaleco da faculdade.
-    카이우: 아니면 실습 가운이요.
+    카이우: 아니면 대학 실습 가운이요.
 
 15. FIRMINO: O jaleco! Ela pediu em março. Eu disse "mês que vem".
     피르미누: 실습 가운! 3월에 사 달라고 했어요. 제가 "다음 달에"라고 했죠.
@@ -121,7 +121,7 @@
     카이우: 지금요. 비밀번호는 직접 누르세요. 안 볼게요.
 
 35. FIRMINO: Pode olhar. Não é aniversário de ninguém.
-    피르미누: 보셔도 돼요. 누구 생일 아니에요.
+    피르미누: 보셔도 돼요. 누구 생일도 아니에요.
 
 36. CAIO: Que bom. Já é melhor que a minha mãe. Pronto, prata.
     카이우: 다행이에요. 벌써 우리 엄마보다 낫네요. 됐어요, 은색.
@@ -147,7 +147,7 @@
 43. FIRMINO: Meu cunhado nunca conseguiu restituição pra mim. Nunca.
     피르미누: 처남은 한 번도 환급 못 받아 줬는데요. 한 번도.
 
-44. CAIO: Talvez ele esquecia alguma coisa. Tipo despesa médica.
+44. CAIO: Vai ver ele esquecia alguma coisa. Tipo despesa médica.
     카이우: 뭘 빠뜨렸나 봐요. 의료비 같은 거요.
 
 45. FIRMINO: Ou cobrava os cem e não fazia direito, visse?
@@ -172,7 +172,7 @@
     호드리구: 카이우! 여기 있어서 다행이다. 너 좀 필요해.
 
 52. CAIO: Boa noite pra você também, Rodrigo. O que foi?
-    카이우: 형도 좋은 저녁. 무슨 일이야?
+    카이우: 나도 반갑네, 형. 무슨 일이야?
 
 53. DUDA: O papai tá com problema com o Leão. Real.
     두다: 아빠가 사자랑 문제 생겼어. 진짜.
@@ -180,7 +180,7 @@
 54. NEIDE: Que Leão? Do zoológico?
     네이지: 무슨 사자? 동물원 거?
 
-55. CAIO: Do imposto de renda, mãe. O senhor também precisa declarar, Rodrigo?
+55. CAIO: Do imposto de renda, mãe. Você também precisa declarar, Rodrigo?
     카이우: 소득세요, 엄마. 형도 신고해야 돼?
 
 56. RODRIGO: Preciso. Mas esse ano é complicado. Tem cripto.
@@ -330,8 +330,8 @@
 104. RODRIGO: Você tem medo de tudo, Caio. Mindset de escassez.
     호드리구: 넌 뭐든 무서워해, 카이우. 결핍의 마인드셋이야.
 
-105. VERA: Onze e cinquenta e dois. Assine aqui. Enviado. Sobre o clube, depois conversamos.
-    베라: 11시 52분. 여기 서명하세요. 제출 완료. 클럽 얘기는 나중에 해요.
+105. VERA: Onze e cinquenta e dois. Confira aqui. Enviado. Sobre o clube, depois conversamos.
+    베라: 11시 52분. 여기 확인하세요. 제출 완료. 클럽 얘기는 나중에 해요.
 
 106. FIRMINO: Seu Caio, caiu! Primeiro lote! Seiscentos e doze reais na conta!
     피르미누: 카이우 씨, 들어왔어요! 1차 지급이에요! 계좌에 612헤알이요!
@@ -373,10 +373,10 @@
     베라: 생각은 공짜죠. 문제는 생각 다음에 오는 거예요.
 
 119. RODRIGO: A senhora também quer entrar, Dona Vera? Tem vaga.
-    호드리구: 여사님도 들어오실래요, 베라 여사님? 자리 있어요.
+    호드리구: 베라 여사님도 들어오실래요? 자리 있어요.
 
 120. VERA: Dois por cento garantido só existe em dois lugares: no sonho e no golpe.
-    베라: 2퍼센트 보장은 딱 두 군데에만 있어요: 꿈속하고 사기 속.
+    베라: 2퍼센트 보장은 딱 두 군데에만 있어요: 꿈속하고 사기판.
 
 ---
 

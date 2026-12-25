@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 5화 · 서사 기능: 관리인 취임 · 1부 중심 사건(원격 경비) 씨앗
-> - 배경: Edifício Bella Mooca 1층 연회실(salão de festas) → 경비실, 3월 말 수요일 저녁 7시~밤 10시
+> - 배경: Edifício Bella Mooca 1층 연회실(salão de festas) → 경비실, 3월 중순 수요일(3월 11일, 4화 나흘 뒤) 저녁 7시~밤 10시
 > - 등장인물: Caio, Dona Vera, Seu Firmino, Seu Aldo, Dona Neide, Dona Zezé
 > - 반영 현안: H08 (원격 경비·경비원 일자리) · 부차: 관리비 연체·관리비 상승
 > - 난이도: B1− · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -35,7 +35,7 @@
     카이우: 케이블이 끊어졌어요. 새 게 필요해요. 아직 문 연 가게 있어요?
 
 07. FIRMINO: A loja do Seu Kenji, na Rua da Mooca. Fecha às sete e meia.
-    피르미누: 무오카 거리 켄지 씨 가게요. 일곱 시 반에 닫아요.
+    피르미누: 모오카 거리 켄지 씨 가게요. 일곱 시 반에 닫아요.
 
 08. CAIO: Então eu corro. Volto em dez minutos.
     카이우: 그럼 뛰어갈게요. 10분 안에 올게요.
@@ -46,7 +46,7 @@
 10. CAIO: Vou chegar no fim. Eleição de síndico não é comigo.
     카이우: 끝날 때쯤 갈게요. 관리인 선거는 저랑 상관없어요.
 
-11. FIRMINO: Cuidado. Quem não vai, é escolhido. Isso é lei de condomínio.
+11. FIRMINO: Cuidado. Quem não vai é escolhido. Isso é lei de condomínio.
     피르미누: 조심하세요. 안 오는 사람이 뽑혀요. 그게 아파트의 법칙이에요.
 
 12. CAIO: Que lei é essa? Não tá no regimento.
@@ -80,7 +80,7 @@
     네이지: 그럼 빨리 해, 베라. 아홉 시에 드라마 해.
 
 22. VERA: Prestação de contas. O condomínio fechou o ano com déficit.
-    베라: 회계 보고입니다. 관리비가 연말에 적자로 마감됐습니다.
+    베라: 회계 보고입니다. 건물 회계가 지난해를 적자로 마감했습니다.
 
 23. ALDO: Déficit? De quanto?
     알두: 적자? 얼마나?
@@ -154,8 +154,8 @@
 46. ZEZÉ: Então a taxa vai subir de novo?
     제제: 그럼 관리비가 또 오르는 거야?
 
-47. VERA: Vai. Uns cento e vinte reais por apartamento.
-    베라: 올라요. 세대당 120헤알 정도요.
+47. VERA: Vai. Uns setenta e cinco reais por apartamento.
+    베라: 올라요. 세대당 75헤알 정도요.
 
 48. ALDO: Ma che! Então alguém daqui tem que aceitar.
     알두: 이런! 그럼 여기 누군가가 맡아야지.
@@ -229,11 +229,11 @@
 71. VERA: Dormi pouco. Por oito anos. Não recomendo.
     베라: 잠을 줄였죠. 8년 동안. 추천은 안 해요.
 
-72. NEIDE: Filho, se ninguém aceitar, a taxa sobe cento e vinte.
-    네이지: 아들, 아무도 안 맡으면 관리비가 120 올라.
+72. NEIDE: Filho, se ninguém aceitar, a taxa sobe setenta e cinco.
+    네이지: 아들, 아무도 안 맡으면 관리비가 75 올라.
 
-73. CAIO: Cento e vinte? Por mês? Pra cada um?
-    카이우: 120이요? 매달요? 세대마다요?
+73. CAIO: Setenta e cinco? Por mês? Pra cada um?
+    카이우: 75요? 매달요? 세대마다요?
 
 74. ZEZÉ: Pra mim, isso é o remédio da pressão.
     제제: 나한텐 그게 혈압약값이야.
@@ -241,7 +241,7 @@
 75. CAIO: Tá bom. Tá bom. Eu aceito. Com uma condição.
     카이우: 알았어요. 알았어요. 할게요. 조건 하나 있어요.
 
-76. VERA: Qual condição? Fale para a ata.
+76. VERA: Qual condição? Diga, para constar em ata.
     베라: 무슨 조건이요? 회의록에 남게 말씀하세요.
 
 77. CAIO: Um ano só. E todo mundo ajuda. Ninguém some.
@@ -253,8 +253,8 @@
 79. VERA: Votação. Quem aprova o Seu Caio como síndico? Unanimidade. Está eleito.
     베라: 표결합니다. 카이우 씨를 관리인으로 찬성하시는 분? 만장일치. 당선됐습니다.
 
-80. NEIDE: Meu filho! Empresário e síndico na mesma semana!
-    네이지: 우리 아들! 같은 주에 사장에 관리인까지!
+80. NEIDE: Meu filho! Empresário e síndico em menos de uma semana!
+    네이지: 우리 아들! 일주일도 안 돼서 사장에 관리인까지!
 
 81. VERA: Algumas palavras do novo síndico? Agora com microfone, se funcionar.
     베라: 새 관리인의 한마디? 이제 마이크로요, 된다면요.
@@ -278,7 +278,7 @@
     베라: 카이우 씨, 잠깐만요. 서류철을 넘겨드려야 해요.
 
 88. CAIO: Pastas? Quantas pastas?
-    카이우: 서류철요? 몇 개나요?
+    카이우: 서류철이요? 몇 개나요?
 
 89. VERA: Sete. Contas, contratos, funcionários, manutenção, seguro, atas e chaves.
     베라: 일곱 개요. 회계, 계약, 직원, 유지보수, 보험, 회의록, 열쇠.
@@ -286,8 +286,8 @@
 90. CAIO: Sete pastas. Oito anos da sua vida.
     카이우: 서류철 일곱 개. 여사님 인생 8년이네요.
 
-91. VERA: Tudo organizado. Em ordem alfabética. Por favor, mantenha assim.
-    베라: 전부 정리돼 있어요. 가나다순으로요. 그대로 유지해 주세요.
+91. VERA: Tudo organizado. Numerado, de um a sete. Por favor, mantenha assim.
+    베라: 전부 정리돼 있어요. 1번부터 7번까지 번호를 매겼어요. 그대로 유지해 주세요.
 
 92. CAIO: E essa oitava pasta aqui? "Portaria remota — orçamento"?
     카이우: 그럼 이 여덟 번째는요? "원격 경비 — 견적서"?

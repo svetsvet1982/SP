@@ -20,7 +20,7 @@
 ## 대본
 
 01. CÉLIA: Bom dia. Você é o Caio? O mesário novo?
-    셀리아: 좋은 아침이에요. 카이우 씨죠? 새 사무원?
+    셀리아: 좋은 아침이에요. 카이우 씨죠? 새로 온 사무원이요?
 
 02. CAIO: Sou eu. Seis e meia da manhã. Num domingo. Fui convocado.
     카이우: 네, 저예요. 아침 여섯 시 반. 일요일에. 소집됐어요.
@@ -44,7 +44,7 @@
     카이우: 제레지마요? 그게 무슨 단어예요?
 
 09. CÉLIA: Um papel que prova que a urna começa com zero votos. Pra todos.
-    셀리아: 투표기가 0표로 시작한다는 걸 증명하는 종이예요. 모든 후보 다.
+    셀리아: 투표기가 0표로 시작한다는 걸 증명하는 종이예요. 모든 후보가요.
 
 10. CAIO: Zero pra todo mundo. Que justo.
     카이우: 모두 0표. 공평하네요.
@@ -143,13 +143,13 @@
     셀리아: 우선입니다. 앞으로 오세요. 칸막이 안에서 도움 필요하세요?
 
 42. ALDO: Ajuda? Pra apertar botão? Eu fui torneiro. Aperto botão desde 1962.
-    알두: 도움? 버튼 누르는 데? 나 선반공이었어요. 1962년부터 버튼 눌렀지.
+    알두: 도움? 버튼 누르는 데? 난 선반공이었어요. 1962년부터 버튼 눌렀다고요.
 
 43. CÉLIA: Desculpe. É que o senhor tá de bengala. A lei permite um acompanhante.
     셀리아: 죄송해요. 지팡이를 짚으셔서요. 법적으로 동행인 한 명이 가능해요.
 
 44. ALDO: Não precisa. Só preciso de uma cadeira do lado. Pro joelho.
-    알두: 필요 없어요. 옆에 의자 하나만 있으면 돼. 무릎 때문에.
+    알두: 필요 없어요. 옆에 의자 하나만 있으면 돼요. 무릎 때문에요.
 
 45. CAIO: Eu coloco a cadeira, Seu Aldo.
     카이우: 제가 의자 놔 드릴게요, 알두 어르신.
@@ -239,7 +239,7 @@
     셀리아: 두 분 아는 사이예요?
 
 74. CAIO: Mais ou menos. Ela ainda tá decidindo.
-    카이우: 반쯤요. 이분이 아직 정하는 중이라서요.
+    카이우: 반쯤이요. 이분이 아직 정하는 중이라서요.
 
 75. BIA: Decidindo o voto?
     비아: 투표를 정하는 중이냐고요?
@@ -275,7 +275,7 @@
     라리사: 캠페인을 하셨어요. 후보 캠페인 말고요. "선거인증 만들자" 캠페인이요.
 
 86. CÉLIA: Pronto, Larissa. Pode votar. A cabine é sua.
-    셀리아: 됐어요, 라리사. 투표하세요. 칸막이는 당신 거예요.
+    셀리아: 됐어요, 라리사. 투표하세요. 이제 칸막이는 라리사 거예요.
 
 87. LARISSA: Pi-pi-pi-pi! Eu votei! Minha mãe vai chorar.
     라리사: 삐삐삐삐! 투표했어요! 우리 엄마 울겠다.
@@ -350,7 +350,7 @@
     카이우: 지팡이 짚은 알두 어르신한테도요. 열여섯 살 라리사한테도요.
 
 111. CÉLIA: E você, no ano que vem? Quer ser voluntário?
-    셀리아: 그럼 당신은, 내년엔? 자원할래요?
+    셀리아: 카이우 씨는요, 내년에? 자원할래요?
 
 112. CAIO: Vou pensar. Mas acho que sim.
     카이우: 생각해 볼게요. 근데 할 것 같아요.

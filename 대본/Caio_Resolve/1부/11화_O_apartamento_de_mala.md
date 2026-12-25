@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 11화 · 서사 기능: 독립 에피소드 · 3부 딥페이크 사건 씨앗(Dr. Augusto)
-> - 배경: 6층 601호 문 앞(금요일 새벽 1시) → 501호 Vera 집(토요일 오전) → 경비실(같은 날 오후, 화상통화), 5월 중순
+> - 배경: 6층 601호 문 앞(토요일 새벽 1시) → 501호 Vera 집(같은 날 오전 9시, 화상통화) → 경비실(같은 날), 5월 초
 > - 등장인물: Caio, Dona Vera, Hóspede(아르헨티나인 투숙객 Martín·가상), Seu Firmino, Rodrigo, Augusto(601호 소유주 'Doutor Augusto'·화상통화)
 > - 반영 현안: H09 (아파트 단기임대 갈등) · H33 (임대료 상승·젠트리피케이션)
 > - 난이도: B1 · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -48,8 +48,8 @@
 10. CAIO: Mas tem cara de sono. Às vezes funciona.
     카이우: 대신 졸린 얼굴이죠. 가끔은 통해요.
 
-11. FIRMINO: Seu Caio? O senhor tá descendo?
-    피르미누: 카이우 씨? 내려오세요?
+11. FIRMINO: Seu Caio? Hoje eu tô dobrando, cobrindo a folga do Valdir. O senhor tá descendo?
+    피르미누: 카이우 씨? 오늘은 제가 발지르 씨 쉬는 날이라 연달아 근무해요. 내려오세요?
 
 12. CAIO: Subindo, Firmino. Pro sexto. Você viu quem entrou no 601?
     카이우: 올라가요, 피르미누. 6층으로요. 601호에 누가 들어갔는지 보셨어요?
@@ -106,10 +106,10 @@
     투숙객: 열둘. 뭐, 공식적으론 넷. 근데 우린 열둘이야.
 
 30. CAIO: Doze pessoas, dois quartos e uma senhora dormindo embaixo.
-    카이우: 열두 명, 방 두 개, 그리고 아래층에 주무시는 할머니 한 분.
+    카이우: 열두 명, 방 두 개, 그리고 아래층에 주무시는 아주머니 한 분.
 
 31. HÓSPEDE: Una señora? Embaixo? Ay, no. Perdón.
-    투숙객: 할머니? 아래층에? 아이고, 이런. 미안해.
+    투숙객: 아주머니? 아래층에? 아이고, 이런. 미안해.
 
 32. CAIO: Ela tem cinquenta e nove anos. E muito regimento interno.
     카이우: 쉰아홉이세요. 그리고 규약을 아주 많이 갖고 계세요.
@@ -277,7 +277,7 @@
     카이우: 안녕하세요, 아우구스투 박사님. 새 관리인 카이우예요.
 
 87. AUGUSTO: Síndico novo. A velha saiu, finalmente?
-    아우구스투: 새 관리인이라. 그 노인네가 드디어 나갔나?
+    아우구스투: 새 관리인이라. 그 노인네가 드디어 물러났나?
 
 88. VERA: A velha tá aqui do lado, Doutor. Ouvindo tudo.
     베라: 그 노인네 여기 옆에 있어요, 박사님. 다 듣고 있어요.
@@ -331,7 +331,7 @@
     카이우: 규약을 읽는 사람이 저분뿐이에요, 박사님. 테니스 잘 치세요.
 
 105. VERA: "Não larga o osso." Ele me chamou de cachorro.
-    베라: "물면 안 놓는다"라니. 날 개라고 한 거예요.
+    베라: "물면 안 놓는다"라니. 저를 개라고 한 거예요.
 
 106. HÓSPEDE: Síndico! Señora! Estamos indo embora. Queríamos pedir desculpas.
     투숙객: 신지쿠! 세뇨라! 우리 이제 가. 사과하고 싶었어.
@@ -355,7 +355,7 @@
     투숙객: 토냥. 적었어. 차우, 신지쿠! 차우, 세뇨라!
 
 113. VERA: Simpáticos, no fim. O problema não são eles. É o anúncio.
-    베라: 결국 다정한 사람들이네요. 문제는 그 사람들이 아니에요. 광고지.
+    베라: 알고 보니 괜찮은 사람들이네요. 문제는 그 사람들이 아니라 광고예요.
 
 114. FIRMINO: E agora eles param na portaria, né? Pelo menos isso.
     피르미누: 이제 경비실에 들르는 거죠? 그거라도 다행이에요.

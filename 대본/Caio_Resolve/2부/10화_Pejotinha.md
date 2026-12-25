@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 10화 · 서사 기능: 카이우의 진로 갈등 1차 · 4부 은행 복귀 제안 씨앗
-> - 배경: 모오카 빵집(padaria) 카운터(월요일 아침) → 경비실(오후) → 2층 Neide 집 저녁 식탁 → 카이우 집(3주 시험 계약 첫날 아침), 8월 초
+> - 배경: 모오카 빵집(padaria) 카운터(월요일 아침) → 경비실(오후) → 2층 Neide 집 저녁 식탁(같은 날) → 카이우 집(3주 시험 계약 첫날, 다음 날 화요일 아침), 8월 3일 월요일~4일 화요일
 > - 등장인물: Caio, Renata, Seu Firmino, Dona Vera, Dona Neide, Jeff
 > - 반영 현안: H02 (위장 프리랜서 계약 'pejotização'·CLT 대 PJ 논쟁) · 부차: H01(AI 상담 시스템의 한계), MEI 업종·매출 한도
 > - 난이도: B1 · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -55,10 +55,10 @@
     카이우: 어떤 문제?
 
 13. RENATA: Ela inventa resposta quando não sabe. A gente diz que ela "alucina".
-    헤나타: 모르면 답을 지어내. 우리는 "환각"한다고 해.
+    헤나타: 모르면 답을 지어내. 우리는 "환각"을 일으킨다고 해.
 
 14. CAIO: Alucina. Que nem o Seu Aldo quando tá com febre.
-    카이우: 환각이라. 열날 때 알두 어르신처럼.
+    카이우: 환각이라. 알두 어르신이 열날 때처럼.
 
 15. RENATA: Pior. Semana passada, ela disse pra uma agência que o sistema de Pix tava desligado.
     헤나타: 더 심해. 지난주엔 한 지점에 픽스 시스템이 꺼졌다고 했어.
@@ -169,7 +169,7 @@
     카이우: 알아, 헤. 고마워. 진심이야. 금요일까지 답할게.
 
 51. FIRMINO: Sete mil e quinhentos? Seu Caio, isso é dinheiro de doutor.
-    피르미누: 7,500이요? 카이우 씨, 그건 박사님 월급이에요.
+    피르미누: 7,500이요? 카이우 씨, 그건 높으신 분들 월급이에요.
 
 52. CAIO: Sem carteira assinada, Firmino. Sem férias. Sem décimo terceiro.
     카이우: 정규직이 아니에요, 피르미누. 휴가 없고. 13월급 없고.
@@ -217,7 +217,7 @@
     카이우: 그래도 은행에서 받던 것보다 많네요.
 
 67. VERA: Espere. No banco, o senhor tinha férias, décimo terceiro e FGTS.
-    베라: 기다려요. 은행에선 휴가비, 13월급, 근속 기금이 있었잖아요.
+    베라: 잠깐만요. 은행에선 휴가비, 13월급, 근속 기금이 있었잖아요.
 
 68. VERA: Isso dá mais ou menos um terço a mais por ano. Escondido no salário.
     베라: 그게 1년에 대략 3분의 1을 더 받는 셈이에요. 월급 속에 숨어서.
@@ -231,8 +231,8 @@
 71. CAIO: E a proposta PJ, seis mil e cem.
     카이우: 그리고 PJ 제안은 6,100이고요.
 
-72. VERA: Menos do que o senhor ganhava. Com a mesma chefe. E sem segurança.
-    베라: 예전보다 적게 버는 거예요. 같은 상사 밑에서. 안전장치도 없이.
+72. VERA: Menos do que o senhor ganhava. Com chefe e horário. E sem segurança.
+    베라: 예전보다 적게 버는 거예요. 상사도 근무 시간도 있는데. 안전장치는 없이.
 
 73. FIRMINO: Viu? A Dona Vera fez a conta que ninguém faz.
     피르미누: 보셨죠? 베라 여사님이 아무도 안 하는 계산을 하셨어요.
@@ -250,7 +250,7 @@
     카이우: 그럼 받아들일까요?
 
 78. VERA: Eu fiz a conta. A decisão é sua. É assim que funciona.
-    베라: 전 계산을 했어요. 결정은 당신 몫이에요. 원래 그런 거죠.
+    베라: 전 계산을 했어요. 결정은 카이우 씨 몫이에요. 원래 그런 거죠.
 
 79. FIRMINO: Pergunta pra sua mãe. Ela sempre sabe.
     피르미누: 어머님께 여쭤보세요. 늘 아시잖아요.
@@ -268,10 +268,10 @@
     네이지: 그런 말 안 했어. 이렇게는 받아들이지 말라고. 눈 감고는.
 
 84. JEFF: Dona Neide, é sete mil e quinhentos! Eu aceitava ontem!
-    제프: 네이지 아주머니, 7,500이에요! 난 어제 받아들였을 거예요!
+    제프: 네이지 아주머니, 7,500이에요! 저 같으면 벌써 받았어요!
 
 85. NEIDE: Você também aceitou empréstimo de agiota, Jefferson.
-    네이지: 넌 사채도 받아들였잖아, 제페르송.
+    네이지: 넌 사채도 덥석 받았잖아, 제페르송.
 
 86. JEFF: Golpe baixo, Dona Neide.
     제프: 반칙이에요, 네이지 아주머니.
@@ -295,7 +295,7 @@
     제프: 봤지, 형? 빨간 상자 남긴 할아버지. 그리고 아파트까지.
 
 93. CAIO: Tá bom, tá bom. Então qual é o meio do caminho?
-    카이우: 알았어요, 알았어. 그럼 중간 지점이 뭐예요?
+    카이우: 알았어요, 알았어요. 그럼 중간 지점이 뭐예요?
 
 94. NEIDE: Você é o homem dos consertos. Inventa um.
     네이지: 넌 고치는 사람이잖아. 하나 만들어 봐.
@@ -330,11 +330,11 @@
 104. CAIO: Rê? Sou eu. Eu topo. Mas um teste de três semanas.
     카이우: 헤? 나야. 할게. 근데 3주 시험 기간으로.
 
-105. RENATA: Três semanas? Tá bom. Começa segunda. E Caio... obrigada.
-    헤나타: 3주? 좋아. 월요일부터 시작해. 그리고 카이우... 고마워.
+105. RENATA: Três semanas? Tá bom. Começa amanhã. E Caio... obrigada.
+    헤나타: 3주? 좋아. 내일부터 시작해. 그리고 카이우... 고마워.
 
-106. CAIO: Segunda de manhã. Nove horas. Café, computador, reunião.
-    카이우: 월요일 아침. 9시. 커피, 컴퓨터, 회의.
+106. CAIO: Terça de manhã. Nove horas. Café, computador, reunião.
+    카이우: 화요일 아침. 9시. 커피, 컴퓨터, 회의.
 
 107. RENATA: Bom dia, Caio! Bem-vindo de volta. Mais ou menos.
     헤나타: 좋은 아침, 카이우! 돌아온 걸 환영해. 반쯤은.

@@ -25,8 +25,8 @@
 02. NEIDE: Das sete da noite às três da manhã. Dormindo do lado da máquina.
     네이지: 저녁 일곱 시부터 새벽 세 시까지. 재봉틀 옆에서 자면서.
 
-03. LU: E eu não vi nada. Seis meses do meu lado. E eu não vi.
-    루: 그리고 난 아무것도 못 봤어. 6개월을 내 옆에 있었는데. 못 봤어.
+03. LU: E eu não vi nada. Quase um ano do meu lado. E eu não vi.
+    루: 그리고 난 아무것도 못 봤어. 거의 1년을 내 옆에 있었는데. 못 봤어.
 
 04. CAIO: Você viu, Lu. Você disse que ela errava a conta. Que chorava.
     카이우: 보셨어요, 루. 계산을 틀린다고 하셨잖아요. 운다고요.
@@ -229,8 +229,8 @@
 70. MARISOL: É verdade? O Caio falou, mas eu achei que era só pra me acalmar.
     마리솔: 진짜예요? 카이우가 말했지만 절 진정시키려는 말인 줄 알았어요.
 
-71. CAIO: É verdade, Marisol. A gente ligou ontem. Pro centro de apoio.
-    카이우: 진짜예요, 마리솔. 어제 전화했어요. 지원 센터에요.
+71. CAIO: É verdade, Marisol. A gente ligou na sexta. Pro centro de apoio.
+    카이우: 진짜예요, 마리솔. 금요일에 전화했어요. 지원 센터에요.
 
 72. LU: Segundo: tem um quarto vazio no meu apartamento. Era da minha batchan.
     루: 둘째: 우리 집에 빈방이 있어. 우리 할머니 방이었어.
@@ -281,7 +281,7 @@
     카이우: 엄마, 위험하지 않아요?
 
 88. NEIDE: Duas senhoras, uma dona de barraca e um síndico. Em plena luz do dia.
-    네이지: 할머니 둘, 노점 주인 하나, 관리인 하나. 대낮에.
+    네이지: 아줌마 둘, 노점 주인 하나, 관리인 하나. 대낮에.
 
 89. SOCORRO: Wanderley! Abre! É a Socorro. Com amigos.
     소코후: 반데를레이! 열어! 소코후야. 친구들이랑.
@@ -353,7 +353,7 @@
     마리솔: 다른 사람들은요? 호자, 후안, 엘레나 아주머니는요?
 
 112. CAIO: A Fernanda disse que a fiscalização prioriza casos com documento retido. Logo.
-    카이우: 페르난다 씨가 서류 압수 사건은 감독이 우선이래요. 곧이요.
+    카이우: 페르난다 씨 말로는 서류를 압수한 사건엔 감독관이 먼저 나간대요. 곧이요.
 
 113. LU: Aqui. O contrato. Eu imprimi na papelaria. Carteira assinada a partir de segunda.
     루: 여기. 계약서. 문구점에서 출력했어. 월요일부터 정규직이야.
@@ -383,4 +383,4 @@
 
 ## 다음 화 예고
 
-3부 6화 — «Mesário»(투표소 사무원) — 선거관리위원회 소집 통지로 카이우가 투표소 사무원이 된다. 10월 4일 1차 투표일, 새벽 6시. 생체 인식 오류, 휠체어를 탄 Aldo, 투표기 앞에서 머뭇거리는 노인들. 결과 대신 남는 건 줄 서서 기다려 준 사람들의 얼굴이다.
+3부 6화 — «Mesário»(투표소 사무원) — 선거관리위원회 소집 통지로 카이우가 투표소 사무원이 된다. 10월 4일 1차 투표일, 새벽 6시 반. 생체 인식 오류, 지팡이를 짚은 Aldo, 투표기 앞에서 머뭇거리는 노인들. 결과 대신 남는 건 줄 서서 기다려 준 사람들의 얼굴이다.

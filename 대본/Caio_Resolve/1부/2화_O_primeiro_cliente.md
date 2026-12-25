@@ -4,12 +4,12 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 2화 · 서사 기능: 창업 계기 · 이름 탄생
-> - 배경: 2층 Neide 집(아침) → 경비실 → 3층 Seu Aldo 집 → Bar do Tonhão, 1화 다음 날 수요일 아침~밤
+> - 배경: 2층 Neide 집(아침) → 경비실 → 3층 Seu Aldo 집 → Bar do Tonhão, 1화 다음 날 수요일(3월 4일) 아침~밤
 > - 등장인물: Caio, Dona Neide, Seu Firmino, Seu Aldo, Jeff, Tonhão(바 사장)
 > - 반영 현안: H02 (자영업 전환) · 부차: 축구 중계의 스트리밍 전환
 > - 난이도: A2+ · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내.
-> - 이번 화의 복선 설치: Aldo 「Essa caixa é do Bepe」(→2부 13화, 3부 11화, 4부 13·15화) · Aldo가 해고 사실을 알고 비밀 약속(→1부 6화) · 냅킨 로고(→4부 14화 상가 간판) · Tonhão의 바 TV(→1부 3화 두 번째 손님) · Jeff 「CNPJ é cinco minutos」(→1부 3화)
+> - 이번 화의 복선 설치: Aldo 「Essa caixa é do Bepe」(→2부 13화, 3부 11화, 4부 13·15화) · Aldo가 해고 사실을 알고 비밀 약속(→1부 6화) · 냅킨 로고(→4부 14화 상가 간판) · Tonhão의 바 TV(→1부 3화 두 번째 손님) · Caio 「Dizem que é cinco minutos」(→1부 3화)
 > - 이번 화 회수: 1화 Neide 재봉틀 부탁 · 1화 Jeff 「Começa o quê?」
 
 ---
@@ -59,7 +59,7 @@
     카이우: 저한테 맡기시라니까요. 얼마 주실 거예요?
 
 15. NEIDE: Pago com almoço. E com uma pergunta: você não vai trabalhar hoje?
-    네이지: 점심으로 낼게. 그리고 질문 하나로: 오늘은 일하러 안 가니?
+    네이지: 점심으로 낼게. 질문 하나도 같이: 오늘은 일하러 안 가니?
 
 16. CAIO: Vou... dar uma volta, mãe. Já volto.
     카이우: 저는... 좀 돌아다니다 올게요, 엄마. 금방 와요.
@@ -139,14 +139,14 @@
 41. CAIO: Vocês trabalhavam juntos, né? Na fábrica.
     카이우: 두 분 같이 일하셨죠? 공장에서요.
 
-42. ALDO: Vinte e dois anos, lado a lado. Ele no torno, eu na fresa.
-    알두: 22년을 나란히. 그 사람은 선반, 나는 밀링.
+42. ALDO: Vinte anos, lado a lado. Ele no torno, eu na fresa.
+    알두: 20년을 나란히. 그 사람은 선반, 나는 밀링.
 
-43. CAIO: Minha mãe falou ontem que a fábrica fechou.
-    카이우: 엄마가 어제 공장이 문 닫았다고 하시더라고요.
+43. CAIO: Minha mãe falou ontem que ele saiu da fábrica.
+    카이우: 엄마가 어제 할아버지가 공장을 그만두셨다고 하시더라고요.
 
-44. ALDO: Fechou. Mas isso é outra história. Primeiro, a televisão!
-    알두: 닫았지. 근데 그건 다른 얘기고. 우선 텔레비전부터!
+44. ALDO: Saiu. Mas isso é outra história. Primeiro, a televisão!
+    알두: 그만뒀지. 근데 그건 다른 얘기고. 우선 텔레비전부터!
 
 45. CAIO: Primeiro, a televisão. O senhor sentiu cheiro de queimado?
     카이우: 우선 텔레비전이요. 탄 냄새 맡으셨어요?
@@ -175,7 +175,7 @@
 53. CAIO: Ligou! Viu? A luzinha vermelha acendeu.
     카이우: 켜졌어요! 보셨죠? 빨간 불이 들어왔어요.
 
-54. ALDO: Belo! Mas a tela tá escrita "sem sinal". O que é isso?
+54. ALDO: Belo! Mas na tela tá escrito "sem sinal". O que é isso?
     알두: 좋아! 근데 화면에 "신호 없음"이라고 써 있어. 이게 뭐야?
 
 55. CAIO: É a entrada errada. O senhor apertou algum botão?
@@ -281,16 +281,16 @@
     알두: 그럼 50헤알은 받고 나머지는 빚진 걸로 해.
 
 89. CAIO: Tá bom. Obrigado. É o meu primeiro dinheiro... da semana.
-    카이우: 알겠어요. 고맙습니다. 제 첫 수입이에요... 이번 주.
+    카이우: 알겠어요. 고맙습니다. 제 첫 수입이에요... 이번 주 들어서요.
 
-90. ALDO: Da semana, é? Caio, você não foi pro banco ontem.
-    알두: 이번 주라고? 카이우, 너 어제 은행 안 갔잖아.
+90. ALDO: Da semana, é? Caio, você não trabalhou ontem.
+    알두: 이번 주라고? 카이우, 너 어제 일 안 했지.
 
 91. CAIO: Como o senhor sabe? Todo mundo neste prédio é detetive?
     카이우: 어떻게 아세요? 이 건물 사람들은 다 탐정이에요?
 
-92. ALDO: Velho não dorme, fica na janela. Vi você o dia todo aqui.
-    알두: 늙은이는 잠을 안 자고 창가에 있지. 너 하루 종일 여기 있더라.
+92. ALDO: Velho não dorme, fica na janela. Vi você na rua no meio da tarde.
+    알두: 늙은이는 잠을 안 자고 창가에 있지. 대낮에 길에 나와 있는 너를 봤어.
 
 93. CAIO: Fui demitido, Seu Aldo. A empresa trocou a gente por robô.
     카이우: 해고됐어요, 어르신. 회사가 우리를 로봇으로 바꿨어요.
@@ -298,8 +298,8 @@
 94. ALDO: Robô. Com o Bepe foi igual, sabia?
     알두: 로봇이라. 베피도 똑같았어, 알아?
 
-95. CAIO: Igual como? Em 1980 não tinha inteligência artificial.
-    카이우: 어떻게 똑같아요? 1980년엔 인공지능이 없었잖아요.
+95. CAIO: Igual como? Nos anos oitenta não tinha inteligência artificial.
+    카이우: 어떻게 똑같아요? 80년대엔 인공지능이 없었잖아요.
 
 96. ALDO: Não tinha. Mas tinha máquina nova da Alemanha. Fazia o trabalho de dez.
     알두: 없었지. 근데 독일에서 온 새 기계가 있었어. 열 명 몫을 했지.
@@ -346,8 +346,8 @@
 110. CAIO: Do Seu Aldo. Consertei a televisão dele. Meu primeiro cliente.
     카이우: 알두 어르신한테서. 텔레비전 고쳐 드렸어. 내 첫 손님이야.
 
-111. JEFF: Primeiro cliente! Então ontem você começou isso, né?
-    제프: 첫 손님! 그럼 어제 시작한다는 게 이거였구나?
+111. JEFF: Primeiro cliente! Então era isso que você ia começar, né?
+    제프: 첫 손님! 그럼 형이 시작한다던 게 이거였구나?
 
 112. CAIO: Acho que sim. Meu avô fazia isso. Agora eu faço.
     카이우: 그런 것 같아. 할아버지가 하시던 일이야. 이제 내가 해.

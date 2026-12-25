@@ -11,8 +11,8 @@
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(경찰 회신 낭독 예외 1회, 54번 턴).
 > - **Vera 말투 주의**: 「nós」 — 단, 마지막에 처음으로 카이우를 이름으로 부름.
 > - 언어 메모: 회의 화법 — 「Peço a palavra」「Questão de ordem」「Proponho que…」「Em votação」. 접속법 — 「Mesmo que o senhor tenha advogados…」「Antes que alguém vote…」.
-> - 이번 화의 복선 설치: Neide INSS 환급 입금 + Rodrigo 클럽 고민 「Pensar não custa nada」(→4부 4화) · Augusto 「Meus advogados vão ligar」(→4부 9화 투자클럽 연결) · Rodrigo가 Augusto와 결별(→4부 4화 클럽 자금줄) · Vera가 카이우를 처음 「Caio」로 부름
-> - 이번 화 회수: 3부 3화 번호 끝 0601·테니스공 소리·「Quem fez isso conhece a minha voz」 · 1부 11화 Augusto 「Cuidado com aquela senhora do 501」·단기임대 안건 상정 약속 · 3부 2화 「E eu sou o quê?」→ Bia의 대답 · 3부 13화 「Obrigada por não falar por mim」 · 3부 6화 「Ainda tô decidindo」 · 1부 6화 Neide INSS 「Em análise」
+> - 이번 화의 복선 설치: Neide INSS 환급 입금 + Neide 「O clube do Rodrigo dá dois por cento...」(→4부 4화) · Augusto 「Meus advogados vão ligar」(→4부 9화 투자클럽 연결) · Rodrigo가 Augusto와 결별(→4부 4화 클럽 자금줄) · Vera가 카이우를 처음 「Caio」로 부름
+> - 이번 화 회수: 3부 3화 번호 끝 0601·테니스공 소리·「Quem fez isso conhece a minha voz」 · 1부 11화 Augusto 「Cuidado com aquela senhora do 501」·단기임대 안건 상정 약속 · 3부 2화 「E eu sou o quê?」→ Bia의 대답 · 3부 13화 「Obrigada por não falar por mim」 · 3부 3화·6화 「Ainda tô decidindo」 · 1부 6화 Neide INSS 「Em análise」
 > - 사실 확인 메모: 관리인 해임 정족수(민법), 규약 개정 3분의 2, 수사기관의 통신 가입자 정보 회신 절차는 집필 시점 재확인. 대본은 극적 단순화.
 
 ---
@@ -38,7 +38,7 @@
     카이우: "하나: 관리인 해임. 둘: 단기임대 허용."
 
 07. FIRMINO: Querem tirar o senhor. E abrir o prédio pros aplicativos.
-    피르미누: 카이우 씨를 내보내고. 건물을 앱에 열려는 거예요.
+    피르미누: 카이우 씨를 내보내고. 건물을 숙박 앱에 열어 주려는 거예요.
 
 08. CAIO: Eu sei. Eu li três vezes ontem.
     카이우: 알아요. 어제 세 번 읽었어요.
@@ -47,7 +47,7 @@
     피르미누: 그런데 차분하시네요?
 
 10. CAIO: Calmo não. Preparado. A Dona Vera passou a semana comigo.
-    카이우: 차분한 게 아니라 준비된 거예요. 베라 여사님이 일주일 내내 같이 있었어요.
+    카이우: 차분한 게 아니라 준비된 거예요. 베라 여사님이 일주일 내내 저랑 준비했어요.
 
 11. VERA: Bom dia, síndico. Trouxe a pasta nove.
     베라: 좋은 아침이에요, 관리인님. 아홉 번째 서류철 가져왔어요.
@@ -185,7 +185,7 @@
     제제: 프라두? 프라두가 누구야?
 
 56. LU: Augusto Prado. Tá no cartão de visita dele. Ele deu pra todo mundo em maio.
-    루: 아우구스투 프라두. 5월에 다들한테 준 명함에 쓰여 있어요.
+    루: 아우구스투 프라두. 5월에 모두한테 돌린 명함에 쓰여 있어요.
 
 57. OSVALDO: A empresa dele. O chip era da empresa dele.
     오스발두: 그 사람 회사. 유심이 그 사람 회사 거였어요.
@@ -200,7 +200,7 @@
     아우구스투: 그건 아무것도 증명 못 하오.
 
 61. VERA: Não prova sozinho. Junto, prova bastante. A delegada vai chamar o senhor pra depor.
-    베라: 혼자로는 아니죠. 다 합치면 충분해요. 경찰서장이 박사님을 소환해 진술 들을 거예요.
+    베라: 그것만으론 아니죠. 다 합치면 충분해요. 담당 수사관이 박사님을 불러 진술을 받을 거예요.
 
 62. AUGUSTO: Meus advogados vão cuidar disso.
     아우구스투: 내 변호사들이 처리할 거요.
@@ -293,7 +293,7 @@
     베라: 어젯밤에요. 제가 옳을 땐 잠을 별로 안 자요.
 
 92. VERA: Proponho alterar a convenção. Aluguel só a partir de trinta dias. Com cadastro na portaria.
-    베라: 규약 개정을 제안합니다. 단기임대는 30일 이상만. 경비실 등록 필수.
+    베라: 규약 개정을 제안합니다. 임대는 30일 이상만 허용. 경비실 등록 필수.
 
 93. OSVALDO: Trinta dias. Então não tem mais festa de fim de semana.
     오스발두: 30일이라. 그럼 주말 파티는 더 없겠네요.
@@ -314,16 +314,16 @@
     카이우: 베라 여사님. 고마워요. 제 임기를 구해 주셨어요.
 
 99. VERA: Eu salvei o prédio. O seu mandato veio junto.
-    베라: 전 건물을 구한 거예요. 당신 임기는 따라온 거고요.
+    베라: 전 건물을 구한 거예요. 관리인님 임기는 따라온 거고요.
 
 100. CAIO: E a sua voz.
     카이우: 그리고 여사님 목소리도요.
 
 101. VERA: A minha voz eu salvei sozinha. Com a sua ajuda... Caio.
-    베라: 제 목소리는 제가 구했죠. 당신 도움으로요... 카이우.
+    베라: 제 목소리는 제가 구했죠. 도와주시긴 했지만요... 카이우.
 
 102. CAIO: A senhora me chamou de Caio?
-    카이우: 지금 저를 카이우라고 부르셨어요?
+    카이우: 지금 제 이름 부르셨어요?
 
 103. VERA: Uma vez. Não se acostume, síndico.
     베라: 한 번이요. 익숙해지지 마세요, 관리인님.
@@ -359,13 +359,13 @@
     카이우: 그리고 아직 정하는 중이라고 했죠.
 
 114. BIA: Decidi. Na ouvidoria do shopping. No posto de saúde. E no sofá da sua mãe.
-    비아: 정했어요. 쇼핑몰 고객센터에서. 보건소에서. 그리고 당신 어머니 소파에서.
+    비아: 정했어요. 쇼핑몰 고객센터에서. 보건소에서. 그리고 카이우 어머니 소파에서.
 
 115. CAIO: E então? Eu sou o quê?
-    카이우: 그래서요? 전 뭐예요?
+    카이우: 그래서요? 난 뭐예요?
 
 116. BIA: Você é a pessoa que pergunta duas vezes. E que não fala por mim.
-    비아: 당신은 두 번 묻는 사람이에요. 그리고 나 대신 말하지 않는 사람이고요.
+    비아: 카이우는 두 번 묻는 사람이에요. 그리고 나 대신 말하지 않는 사람이고요.
 
 117. CAIO: Isso é um sim?
     카이우: 그건 '네'라는 거예요?

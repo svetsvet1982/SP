@@ -39,8 +39,8 @@
 07. NEIDE: Faz doze anos, Aldo? Da Carmela?
     네이지: 12년 됐지, 알두? 카르멜라 간 지?
 
-08. ALDO: Doze anos em março. E ela ainda me corrige. Na minha cabeça.
-    알두: 3월이면 12년. 그래도 아직 날 고쳐. 내 머릿속에서.
+08. ALDO: Treze anos em março. E ela ainda me corrige. Na minha cabeça.
+    알두: 3월이면 13년. 그래도 아직 날 고쳐. 내 머릿속에서.
 
 09. CAIO: Corrige como?
     카이우: 어떻게 고치세요?
@@ -81,7 +81,7 @@
 21. CAIO: Taxa pra quem?
     카이우: 누구한테요?
 
-22. FLORISTA: Pra empresa. Desde que o cemitério virou de empresa, tudo tem taxa.
+22. FLORISTA: Pra empresa. Desde que o cemitério passou pra empresa, tudo tem taxa.
     꽃 상인: 회사한테요. 묘지가 회사 손에 넘어간 뒤로 다 수수료가 있어요.
 
 23. ALDO: Me dá um maço. Pela Carmela, eu pago.
@@ -168,8 +168,8 @@
 50. ALDO: Parcelamento. Até pra túmulo tem parcela agora.
     알두: 분납이라. 이제 무덤에도 할부가 있네.
 
-51. CAIO: Quarta-feira eu levo o senhor no CRAS. Pra fazer o cadastro.
-    카이우: 수요일에 복지관에 모시고 갈게요. 명부 등록하러요.
+51. CAIO: Terça-feira eu levo o senhor no CRAS. Pra fazer o cadastro.
+    카이우: 화요일에 복지관에 모시고 갈게요. 명부 등록하러요.
 
 52. ATENDENTE: E eu já registro o pedido de parcelamento. Até o cadastro sair. Assina aqui.
     직원: 그리고 분납 신청은 지금 접수해 둘게요. 등록될 때까지요. 여기 서명하세요.
@@ -204,8 +204,8 @@
 62. CAIO: Mãe, a senhora conheceu a Dona Carmela?
     카이우: 엄마, 카르멜라 아주머니 아셨어요?
 
-63. NEIDE: Ela que fez o meu vestido de noiva. Em 1987. Com renda italiana.
-    네이지: 내 웨딩드레스를 만들어 줬어. 1987년에. 이탈리아 레이스로.
+63. NEIDE: Ela que fez o meu vestido de noiva. Em 1986. Com renda italiana.
+    네이지: 내 웨딩드레스를 만들어 줬어. 1986년에. 이탈리아 레이스로.
 
 64. ALDO: Ela costurava melhor que qualquer fábrica. E cobrava menos.
     알두: 어느 공장보다 바느질을 잘했지. 그리고 덜 받았고.
@@ -216,8 +216,8 @@
 66. ALDO: Por isso eles eram amigos. Os dois mais teimosos da Mooca.
     알두: 그래서 둘이 친구였지. 모오카에서 제일 고집 센 두 사람.
 
-67. NEIDE: Eu vou limpar o túmulo do seu avô. Ali, na fileira de trás.
-    네이지: 난 네 할아버지 묘 청소할게. 저기, 뒷줄에.
+67. NEIDE: Eu vou limpar o túmulo do seu avô. Ali do lado.
+    네이지: 난 네 할아버지 묘 청소할게. 저기 옆에.
 
 68. CAIO: Eu vou com a senhora daqui a pouco.
     카이우: 조금 있다 같이 갈게요.
@@ -262,7 +262,7 @@
     알두: 그랬지. 마르셀루가 두 살이었어. 카르멜라는 아팠고. 무서웠어.
 
 82. ALDO: E o Bepe saiu. Com a caixa vermelha. Pra rua.
-    알두: 그리고 베피는 나갔지. 빨간 상자를 들고. 길거리로.
+    알두: 그리고 베피는 나갔지. 빨간 공구함을 들고. 길거리로.
 
 83. CAIO: O senhor ficou no lugar dele.
     카이우: 할아버지 자리에 남으신 거네요.
@@ -364,7 +364,7 @@
     알두: 그럼 기다려. 베피는 고집쟁이였어. 고집쟁이 말은 들어 줘야지.
 
 116. NEIDE: Ele tá certo, filho. Seu avô nunca fazia nada sem motivo.
-    네이지: 알두 말이 맞아, 아들. 할아버지는 이유 없이 뭘 하신 적이 없어.
+    네이지: 알두 말이 맞아, 얘야. 할아버지는 이유 없이 뭘 하신 적이 없어.
 
 117. CAIO: E se eu nunca precisar decidir nada grande?
     카이우: 제가 큰 결정을 할 일이 영영 없으면요?

@@ -50,11 +50,11 @@
 11. CAIO: E como você me achou? Sem celular?
     카이우: 근데 날 어떻게 찾았어? 휴대폰도 없이?
 
-12. JEFF: Lembrei da regra. A da escola. "Se der ruim, Bar do Tonhão."
-    제프: 규칙이 생각났어. 학교 때 그거. "일 꼬이면 토냥 바."
+12. JEFF: Lembrei da regra. A da quadra. "Se der ruim, Bar do Tonhão."
+    제프: 규칙이 생각났어. 동네 풋살장 시절 그거. "일 꼬이면 토냥 바."
 
-13. TONHÃO: Essa regra é de quinze anos atrás!
-    토냥: 그 규칙 15년 전 거잖아!
+13. TONHÃO: Essa regra é de dez anos atrás!
+    토냥: 그 규칙 10년 전 거잖아!
 
 14. CAIO: E ainda funciona. Boa, Jeff.
     카이우: 그래도 아직 통하네. 잘했어, 제프.
@@ -66,7 +66,7 @@
     카이우: 진정해, 방법 있어. 안심폰 기억나? 작년에 한 거?
 
 17. JEFF: Aquele aplicativo do governo? Que você me obrigou a instalar?
-    제프: 그 정부 앱? 네가 억지로 깔게 한 거?
+    제프: 그 정부 앱? 형이 억지로 깔게 한 거?
 
 18. CAIO: Esse. E me colocou como pessoa de confiança.
     카이우: 그거. 그리고 날 신뢰인으로 등록했잖아.
@@ -126,7 +126,7 @@
     카이우: 근데 야간 한도가 살렸네. 네가 낮춰 놔서 다행이다.
 
 37. JEFF: Você me obrigou a baixar também.
-    제프: 그것도 네가 억지로 낮추게 했잖아.
+    제프: 그것도 형이 억지로 낮추게 했잖아.
 
 38. CAIO: Eu sou muito chato. Agora a operadora. Pra bloquear o chip.
     카이우: 내가 좀 귀찮게 하지. 이제 통신사. 칩 막아야 돼.
@@ -207,7 +207,7 @@
     카이우: 휴대폰 할부. 오토바이 할부. 월세는 10일.
 
 64. JEFF: Você fala igual minha mãe.
-    제프: 너 우리 엄마처럼 말한다.
+    제프: 형, 꼭 우리 엄마처럼 말한다.
 
 65. CAIO: Sua mãe é inteligente.
     카이우: 너희 엄마 똑똑하시잖아.
@@ -297,7 +297,7 @@
     카이우: 눈 깜빡여. 고개 돌려. 됐다. 승인.
 
 94. JEFF: Aprovado! Mais fácil que o seu gov.br, hein?
-    제프: 승인! 네 gov.br보다 쉽네?
+    제프: 승인! 형 gov.br보다 쉽네?
 
 95. CAIO: Não me lembra do gov.br. Agora o aplicativo de entrega.
     카이우: gov.br 얘기는 꺼내지 마. 이제 배달 앱.
@@ -309,7 +309,7 @@
     카이우: 정각 열두 시. 점심때 다시 일하네.
 
 98. JEFF: Mano, você salvou meu dia. Minha semana.
-    제프: 형, 네가 내 하루를 살렸어. 일주일을.
+    제프: 형이 내 하루를 살렸어. 일주일을.
 
 99. CAIO: Uma regra nova: celular na mão, só parado na calçada. Nunca no farol.
     카이우: 새 규칙 하나: 휴대폰은 인도에 멈춰서만. 신호등에선 절대 안 돼.
@@ -357,13 +357,13 @@
     카이우: 그래. 조심만 해.
 
 114. JEFF: Relaxa. Eu sei o que eu tô fazendo.
-    제프: 걱정 마. 나 내가 뭐 하는지 알아.
+    제프: 걱정 마. 내가 뭐 하는지 알아.
 
-115. CAIO: Foi o que o Rodrigo disse sobre o clube dele.
-    카이우: 호드리구 형도 자기 클럽 얘기할 때 그렇게 말했어.
+115. CAIO: Foi o que o Rodrigo disse sobre a cripto dele.
+    카이우: 호드리구 형도 자기 코인 얘기할 때 그렇게 말했어.
 
 116. JEFF: Não me compara com o seu irmão, mano. Isso é ofensa.
-    제프: 너희 형이랑 비교하지 마, 형. 그건 모욕이야.
+    제프: 호드리구 형이랑 비교하지 마, 형. 그건 모욕이야.
 
 117. CAIO: Tá bom. Vai trabalhar. A Rua Javari tá te esperando.
     카이우: 알았어. 일하러 가. 자바리 거리가 기다린다.

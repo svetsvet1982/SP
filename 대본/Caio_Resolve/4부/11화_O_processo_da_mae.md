@@ -26,7 +26,7 @@
     카이우: 예뻐요, 엄마. 노란색은 엄마 색이잖아요.
 
 03. NEIDE: Igual o vestido dos meus vinte e três anos. Que eu costurei pra mim.
-    네이지: 내 스물세 살 원피스처럼. 날 위해 만든 그거.
+    네이지: 내 스물세 살 때 원피스처럼. 나 입으려고 직접 지은 그거.
 
 04. RODRIGO: Mãe, o Uber chegou. Eu vou junto. Eu pago.
     호드리구: 엄마, 우버 왔어요. 같이 갈게요. 제가 낼게요.
@@ -38,7 +38,7 @@
     호드리구: 우버 한 번 탈 돈으로요. 그 정도는 아직 있어요.
 
 07. NEIDE: Sessenta e quatro anos. E eu vou falar com juiz. Na minha idade.
-    네이지: 예순넷. 그리고 판사랑 얘기를 하러 가. 이 나이에.
+    네이지: 예순넷에 판사랑 얘기하러 가다니. 이 나이에.
 
 08. CAIO: Não é juiz, mãe. Hoje é conciliação. Com um conciliador.
     카이우: 판사가 아니에요, 엄마. 오늘은 조정이에요. 조정관이랑요.
@@ -88,13 +88,13 @@
 23. BENEDITO: E a senhora pediu o dinheiro de volta pelo aplicativo?
     베네지투: 그럼 앱으로 돈 돌려 달라고 하셨어요?
 
-24. NEIDE: Pedi. Em abril. Voltou em novembro. Mil e trezentos.
-    네이지: 했어요. 4월에. 11월에 돌아왔어요. 1,300.
+24. NEIDE: Pedi. Em abril. Voltou em novembro. Corrigido. Mil e trezentos.
+    네이지: 했어요. 4월에. 11월에 돌아왔어요. 물가 반영해서 1,300.
 
 25. BENEDITO: E por que veio aqui, se o dinheiro voltou?
     베네지투: 돈이 돌아왔는데 왜 여기 오셨어요?
 
-26. NEIDE: Porque dinheiro voltou. Mas a vergonha, não.
+26. NEIDE: Porque o dinheiro voltou. Mas a vergonha, não.
     네이지: 돈은 돌아왔죠. 근데 창피함은 안 돌아왔거든요.
 
 27. BENEDITO: A vergonha... É. Eu senti também.
@@ -113,7 +113,7 @@
     베네지투: 혼자는 무서워요.
 
 32. NEIDE: Eu também tava. Por isso eu trouxe dois filhos e uma contadora.
-    네이지: 나도 그랬어요. 그래서 아들 둘이랑 회계사 하나를 데려왔죠.
+    네이지: 저도 그랬어요. 그래서 아들 둘이랑 회계사 한 명을 데려왔죠.
 
 33. BENEDITO: Contadora?
     베네지투: 회계사요?
@@ -128,13 +128,13 @@
     베네지투: 주세요.
 
 37. NEIDE: Leva o extrato. Todos os meses. E o print do "não autorizei". É a prova.
-    네이지: 명세서 가져가세요. 전부 다. 그리고 "승인 안 함" 캡처도요. 그게 증거예요.
+    네이지: 명세서 가져가세요. 매달 치 전부요. 그리고 "승인 안 함" 캡처도요. 그게 증거예요.
 
 38. BENEDITO: Eu tenho. A minha neta imprimiu. Tá aqui na pasta.
     베네지투: 있어요. 손녀가 출력해 줬어요. 여기 서류철에 있어요.
 
 39. NEIDE: Então o senhor tá pronto. Mais pronto que eu tava.
-    네이지: 그럼 준비되셨네요. 나보다 더요.
+    네이지: 그럼 준비되셨네요. 저보다 더요.
 
 40. BENEDITO: A senhora parece advogada.
     베네지투: 여사님 변호사 같아요.
@@ -151,7 +151,7 @@
 44. CAIO: Lembro. A senhora pagava em bolo de fubá.
     카이우: 기억나요. 엄마가 옥수수 케이크로 갚으셨죠.
 
-45. BENEDITO: Senha trinta. É a minha. Deseja sorte, senhora.
+45. BENEDITO: Senha trinta. É a minha. Me deseja sorte, senhora.
     베네지투: 30번. 내 차례네. 행운을 빌어 주세요, 여사님.
 
 46. NEIDE: Boa sorte, Seu Benedito. Olha nos olhos deles. E não abaixa a cabeça.
@@ -214,8 +214,8 @@
 65. CONCILIADORA: Como a senhora assina?
     조정관: 어떻게 서명하세요?
 
-66. NEIDE: "Neide Aparecida dos Santos Bertolini." Completo. Desde que casei. Em 1987.
-    네이지: "네이지 아파레시다 두스 산투스 베르톨리니." 전부요. 결혼하고부터요. 1987년.
+66. NEIDE: "Neide Aparecida dos Santos Bertolini." Completo. Desde que casei. Em 1986.
+    네이지: "네이지 아파레시다 두스 산투스 베르톨리니." 전부요. 결혼하고부터요. 1986년.
 
 67. VERA: Doutora, eu trouxe documentos assinados pela autora. Dos últimos dez anos.
     베라: 조정관님, 원고가 서명한 서류를 가져왔어요. 최근 10년 치요.
@@ -358,11 +358,11 @@
 113. CAIO: A senhora nunca foi boba. A senhora guardou uma passagem de ônibus por dois anos.
     카이우: 엄마는 바보였던 적이 없어요. 버스표를 2년이나 보관하셨잖아요.
 
-114. FIRMINO: Dona Neide! Como foi? A Vera mandou mensagem. "Ganhamos."
+114. FIRMINO: Dona Neide! Como foi? A Dona Vera mandou mensagem. "Ganhamos."
     피르미누: 네이지 여사님! 어떻게 됐어요? 베라 여사님이 문자 보냈어요. "이겼어요."
 
 115. NEIDE: Ganhamos, Firmino. Três mil e oitocentos. E a verdade, no papel.
-    네이지: 이겼어, 피르미누. 3,800. 그리고 진실을 종이에.
+    네이지: 이겼어, 피르미누. 3,800. 그리고 진실도 종이에 남겼어.
 
 116. NEIDE: E quero te dar uma parte. Mil e cem. O aluguel de fevereiro.
     네이지: 그리고 너한테 일부를 주고 싶어. 1,100. 2월 월세.
@@ -383,4 +383,4 @@
 
 ## 다음 화 예고
 
-4부 12화 — «Bloco na rua»(거리의 블록) — 카니발. 건물 앞 골목을 지나는 블록 행렬, 소음 민원과 동네 축제 사이. Lu와 Marisol은 정식 노점 허가로 장사를 하고, Marisol이 만든 블록 의상에 첫 주문 열 벌이 들어온다. 그리고 포르투알레그리에서, Marcelo가 도착한다.
+4부 12화 — «Bloco na rua»(거리의 블록) — 카니발. 건물 앞 골목을 지나는 블록 행렬, 소음 민원과 동네 축제 사이. Lu와 Marisol은 정식 노점 허가로 장사를 하고, Marisol이 만든 블록 의상에 첫 주문 열두 벌이 들어온다. 그리고 포르투알레그리에서, Marcelo가 도착한다.

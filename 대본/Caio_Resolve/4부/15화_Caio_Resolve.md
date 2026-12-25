@@ -11,7 +11,7 @@
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(쪽지 낭독 예외 3회, 08·09·10번 턴).
 > - **Vera 말투 주의**: 「nós」.
 > - 언어 메모: 시리즈 총정리 — 「Deixa comigo」(1부)→「Deixa com a gente」(최종화). 「Quem tem ofício, tem benefício」 + 「Quem tem vizinho, não fica sozinho」.
-> - **회수(시리즈 전체)**: 1부 1화 빨간 공구함·Firmino 보온병 커피·「Sete minutos」 · 1부 2화 「Essa caixa é do Bepe」·「1970년산 나사」·냅킨 로고 · 1부 5화 「Boa noite, síndico」 · 2부 10화·4부 13화 Renata 「A porta fica aberta」 · 3부 10화 티푸아나 벤치·구청 배상 · 3부 11화 「큰 결정 때만 열어라」 · 4부 12화 「특별한 나사 하나」 · 4부 14화 협동조합 7인·옛 관리인실 · 3부 15화 Bia 「두 번 묻는 사람」
+> - **회수(시리즈 전체)**: 1부 1화 빨간 공구함·Firmino 보온병 커피·「Sete minutos」 · 1부 2화 「Essa caixa é do Bepe」·「1970년산 나사」·냅킨 로고 · 1부 5화 「Boa noite, síndico」 · 2부 10화·4부 13화 Renata 「A porta fica aberta」 · 3부 10화 티푸아나 벤치·구청 배상 · 3부 11화 「큰 결정 때만 열어라」 · 4부 12화 「특별한 나사 하나」 · 4부 14화 협동조합 7인·옛 관리원실 · 3부 15화 Bia 「두 번 묻는 사람」
 
 ---
 
@@ -183,7 +183,7 @@
     헤나타: 이런 식으로는? 다른 방법이 있어?
 
 56. CAIO: Tem. Uma contraproposta. Eu aprendi com uma contadora do quinto andar.
-    카이우: 있어. 대안이야. 5층 회계사님한테 배웠어.
+    카이우: 있어. 역제안이야. 5층 회계사님한테 배웠어.
 
 57. RENATA: Fala.
     헤나타: 말해 봐.
@@ -204,7 +204,7 @@
     카이우: 수리. 일곱 명: 배달 기사, 재봉사, 정비공, 우리 엄마, 선반공, 우리 형. 그리고 나.
 
 63. RENATA: E o banco paga você como?
-    헤나타: 그럼 은행은 너한테 어떻게 줘?
+    헤나타: 그럼 은행은 너한테 돈을 어떻게 줘?
 
 64. CAIO: Pela cooperativa. Com nota fiscal. Serviço de treinamento.
     카이우: 협동조합 통해서. 영수증 발행하고. 교육 용역으로.
@@ -261,10 +261,10 @@
     헤나타: 괜찮아. 이제 매주 목요일엔 얘기할 사람이 생겼잖아. 나한테 "모르겠어"라고 말해 줄 사람도.
 
 82. VERA: Assembleia extraordinária. Sábado, nove da manhã. Pauta única: locação da antiga zeladoria.
-    베라: 임시 총회. 토요일 오전 아홉 시. 단일 안건: 옛 관리인실 임대.
+    베라: 임시 총회. 토요일 오전 아홉 시. 단일 안건: 옛 관리원실 임대.
 
 83. CAIO: Quem aprova a locação para a cooperativa Resolve Mooca? Mãos levantadas.
-    카이우: 헤졸비 모오카 협동조합에 대한 임대에 찬성하시는 분? 손 들어 주세요.
+    카이우: 헤졸비 모오카 협동조합에 임대하는 데 찬성하시는 분? 손 들어 주세요.
 
 84. FIRMINO: Eu não voto. Mas eu conto. Trinta e seis. Contra: nenhum.
     피르미누: 전 투표 못 해요. 근데 세죠. 서른여섯. 반대: 없음.
@@ -351,7 +351,7 @@
     카이우: 긴 얘기예요. 앉아요. 뭘 할 줄 알아요?
 
 112. RAPAZ: Sei falar com cliente bravo. Oito horas por dia. Durante cinco anos.
-    청년: 화난 손님이랑 얘기할 줄 알아요. 하루 여덟 시간. 5년 동안요.
+    청년: 화난 손님이랑 얘기할 줄 알아요. 하루 여덟 시간. 5년 동안이요.
 
 113. JEFF: Cliente bravo? Mano, a gente precisa disso. Eu não sei falar com a Dona Vera.
     제프: 화난 손님? 형, 우리 그거 필요해. 난 베라 여사님이랑 얘기를 못 해.
@@ -365,8 +365,8 @@
 116. FIRMINO: E café. Da garrafa térmica. Ainda quente.
     피르미누: 그리고 커피도요. 보온병 거요. 아직 따뜻해요.
 
-117. CAIO: Deixa que hoje eu sirvo, Firmino. Senta. O senhor também.
-    카이우: 오늘은 제가 따를게요, 피르미누. 앉으세요. 아저씨도요.
+117. CAIO: Deixa que hoje eu sirvo, Firmino. Senta no banco. Com a gente.
+    카이우: 오늘은 제가 따를게요, 피르미누. 벤치에 앉으세요. 저희랑 같이요.
 
 118. FIRMINO: O síndico servindo café pro porteiro. Dezoito anos e eu nunca vi, visse?
     피르미누: 관리인이 경비원한테 커피를 따르다니. 18년 동안 처음 봐요, 아시겠죠?

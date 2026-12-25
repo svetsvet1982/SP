@@ -5,7 +5,7 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 15화 · 서사 기능: 2부 피날레 · Jeff 30일 · 카이우 진로 1차 결정 · 3부(선거철) 복선
 > - 배경: 카이우 집(오전, Renata 통화) → 지하 차고 '8월 생존 파티'(저녁 7시~9시), 9월 3일 목요일
-> - 등장인물: Caio, Renata(전화), Dona Neide, Seu Aldo, Seu Firmino, Lu, Jeff, Dona Cida, Bia, Duda, Seu Batista, Dona Vera, Rodrigo
+> - 등장인물: Caio, Renata(전화), Dona Neide, Seu Aldo, Seu Firmino, Lu, Jeff, Dona Cida, Bia, Duda, Seu Batista, Dona Vera, Rodrigo, Davi(Osvaldo의 아들·10세)
 > - 반영 현안: H16·H18·H02 종합 · 3부 씨앗 H20(선거철 영상)
 > - 난이도: B1 · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내.
@@ -17,8 +17,8 @@
 
 ## 대본
 
-01. RENATA: Caio, as três semanas acabaram segunda. E aí? Fica com a gente?
-    헤나타: 카이우, 3주가 월요일에 끝났어. 그래서? 우리랑 계속할 거야?
+01. RENATA: Caio, as três semanas acabaram. Você pediu um tempo. E aí? Fica com a gente?
+    헤나타: 카이우, 3주 끝났잖아. 시간 좀 달라고 했지. 그래서? 우리랑 계속할 거야?
 
 02. CAIO: Rê, eu pensei muito. Eu não vou continuar.
     카이우: 헤, 많이 생각했어. 계속 안 할게.
@@ -182,7 +182,7 @@
 55. DAVI: Não. Com massinha. Mas eu disse que era latão.
     다비: 아니요. 찰흙으로요. 근데 놋쇠라고 했어요.
 
-56. NEIDE: Dona Cida, que bom te ver. E o Jefferson? Como tá?
+56. NEIDE: Cida, que bom te ver. E o Jefferson? Como tá?
     네이지: 시다, 반가워. 제페르송은? 어때?
 
 57. CIDA: Hoje faz trinta dias, Neide. Trinta dias sem apostar.
@@ -198,7 +198,7 @@
     카이우: 그럼 어떻게 했어?
 
 61. JEFF: Ia pro terceiro andar. Limar latão. Ou ligava pra você.
-    제프: 3층에 갔지. 놋쇠 갈러. 아니면 너한테 전화하고.
+    제프: 3층에 갔지. 놋쇠 갈러. 아니면 형한테 전화하고.
 
 62. CAIO: Onze ligações. Eu contei.
     카이우: 전화 열한 통. 세어 봤어.
@@ -306,7 +306,7 @@
     카이우: 바치스타 씨! 모토르도요!
 
 97. VERA: Com o meu cachecol. Ainda. Em setembro.
-    베라: 내 목도리를 하고. 아직도. 9월인데.
+    베라: 제 목도리를 하고요. 아직도. 9월인데.
 
 98. BATISTA: Ele não tira, Dona Vera. Dorme com ele.
     바치스타: 안 빼려고 해요, 베라 여사님. 그거 하고 자요.
@@ -327,7 +327,7 @@
     바치스타: 그리고 또 있어요. 교육 과정에 들어갔어요. 전기 버스 정비.
 
 104. ALDO: Ônibus elétrico? A máquina que te tirou o emprego?
-    알두: 전기 버스? 당신 일자리를 뺏어 간 그 기계?
+    알두: 전기 버스? 자네 일자리를 뺏어 간 그 기계?
 
 105. BATISTA: Essa mesma. Se a máquina nova chegou, eu aprendo a consertar ela.
     바치스타: 바로 그거요. 새 기계가 왔으면 그걸 고치는 법을 배우면 되죠.

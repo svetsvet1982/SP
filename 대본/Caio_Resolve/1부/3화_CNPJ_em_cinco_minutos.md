@@ -4,13 +4,13 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 3화 · 서사 기능: 창업 절차 · 비밀 해소
-> - 배경: 카이우 집 부엌 식탁(아침~오후) → Bar do Tonhão(저녁) → 2층 Neide 집(밤), 2화 다음 날 목요일
+> - 배경: 카이우 집 부엌 식탁(아침~오후) → Bar do Tonhão(저녁) → 카이우 집(밤, Neide 방문), 2화 다음 날 목요일(3월 5일)
 > - 등장인물: Caio, Jeff, Seu Firmino, Tonhão, Dona Neide
 > - 반영 현안: H02 (MEI 창업) · H12 (gov.br 계정 등급·신분증 CIN 전환)
 > - 난이도: A2+ · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(화면 문구 낭독 예외 1회, 85번 턴).
 > - 이번 화의 복선 설치: Neide 「Agora faz o meu gov.br também」(→1부 6화) · Neide CIN 예약(→1부 6화) · 국가 전자영수증(NFS-e) 첫 발행(→3부 7화) · Neide 「Seu avô também começou numa quinta-feira」
-> - 이번 화 회수: 2화 Jeff 「CNPJ é cinco minutos」 · 2화 Tonhão의 바 TV(두 번째 손님) · 1화부터의 '엄마에게 숨김'(Neide가 스스로 알아냄)
+> - 이번 화 회수: 2화 「Dizem que é cinco minutos」 · 2화 Tonhão의 바 TV(두 번째 손님) · 1화부터의 '엄마에게 숨김'(Neide가 스스로 알아냄)
 
 ---
 
@@ -41,7 +41,7 @@
     카이우: 눌렀어. 이제 이렇게 나와: "gov.br로 로그인하세요".
 
 09. JEFF: Você tem gov.br, né? Todo mundo tem.
-    제프: 너 gov.br 있지? 다들 있잖아.
+    제프: 형 gov.br 있지? 다들 있잖아.
 
 10. CAIO: Tenho. Criei na pandemia. Pra ver a vacina.
     카이우: 있지. 팬데믹 때 만들었어. 백신 확인하려고.
@@ -53,7 +53,7 @@
     카이우: 비밀번호도 팬데믹에 두고 왔어.
 
 13. JEFF: Pô, Caio. Você é o cara da tecnologia!
-    제프: 아이고, 카이우. 네가 기술 담당이잖아!
+    제프: 아이고, 카이우. 형이 기술 담당이잖아!
 
 14. CAIO: Cara da tecnologia dos outros. A minha senha eu nunca lembro.
     카이우: 남의 기술 담당이지. 내 비밀번호는 기억 못 해.
@@ -101,13 +101,13 @@
     카이우: "인증할 수 없습니다." 아주 훌륭하네.
 
 29. JEFF: Por quê? Você é você, ué.
-    제프: 왜? 넌 너잖아.
+    제프: 왜? 형은 형이잖아.
 
 30. CAIO: Ele compara com a foto do documento. Minha foto da CNH é de 2016.
     카이우: 신분증 사진이랑 비교하거든. 내 운전면허 사진이 2016년 거야.
 
 31. JEFF: 2016? Você tinha cabelo naquela época.
-    제프: 2016년? 그때 너 머리숱 있었잖아.
+    제프: 2016년? 그때 형 머리숱 있었잖아.
 
 32. CAIO: Obrigado pelo apoio, Jeff. Muito obrigado.
     카이우: 응원 고맙다, 제프. 정말 고마워.
@@ -143,7 +143,7 @@
     카이우: 대단한 논리네. 뭐, MEI 되려고 하는 중이에요.
 
 43. FIRMINO: Meu sobrinho é MEI. Vende bolo de pote.
-    피르미누: 제 조카가 MEI예요. 컵 케이크 팔아요.
+    피르미누: 제 조카가 MEI예요. 컵케이크 팔아요.
 
 44. JEFF: E ele conseguiu entrar no gov.br?
     제프: 그분은 gov.br 들어갔대요?
@@ -221,7 +221,7 @@
     카이우: "카이우 해결." 입력했다. 주소: 바로 여기, 22호.
 
 69. FIRMINO: Empresa no prédio. Vou ter que anotar na portaria?
-    피르미누: 건물에 회사가 생기네. 경비실에 적어 둬야 하나요?
+    피르미누: 건물에 회사가 생기네요. 경비실에 적어 둬야 하나요?
 
 70. CAIO: Não precisa. Mas, se alguém perguntar, o escritório é no segundo.
     카이우: 그럴 필요는 없어요. 근데 누가 물으면 사무실은 2층이에요.
@@ -311,7 +311,7 @@
     토냥: 아, 무사렐라! 또? 새 케이블 있어?
 
 99. CAIO: Tenho na caixa. Meu avô não, mas eu tenho. Pronto, funcionando.
-    카이우: 상자에 있어요. 할아버지 건 아니고 제 거요. 됐다, 나와요.
+    카이우: 상자에 있어요. 할아버지는 이런 거 없으셨지만 저는 있죠. 됐다, 나와요.
 
 100. TONHÃO: Beleza! Quanto é? E me dá nota fiscal, que eu tenho contador.
     토냥: 좋아! 얼마야? 그리고 영수증 줘, 나 회계사 있거든.

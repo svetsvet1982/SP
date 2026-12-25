@@ -36,8 +36,8 @@
 06. DUDA: Tio, até o Motor escreve melhor que você. Real.
     두다: 삼촌, 모토르도 삼촌보다 잘 쓸걸. 진짜.
 
-07. FIRMINO: O Motor tá bem? O Seu Batista ligou do abrigo ontem.
-    피르미누: 모토르 잘 있대요? 바치스타 씨가 어제 쉼터에서 전화하셨어요.
+07. FIRMINO: O Motor tá bem? O Seu Batista ligou pro senhor ontem, do abrigo?
+    피르미누: 모토르는 잘 있대요? 바치스타 씨가 어제 쉼터에서 카이우 씨한테 전화하셨죠?
 
 08. CAIO: Tá. Disse que o Motor usa o cachecol da Dona Vera todo dia.
     카이우: 잘 있대요. 모토르가 매일 베라 여사님 목도리를 한대요.
@@ -61,7 +61,7 @@
     카이우: 다들 평생 그 얘기 할 거야?
 
 15. FIRMINO: Pra sempre, visse?
-    피르미누: 평생요, 아시겠죠?
+    피르미누: 평생이요, 아시겠죠?
 
 16. ALDO: Que cartolina é essa? Bolão? Eu quero.
     알두: 이 도화지는 뭐야? 승부 예측? 나도 할래.
@@ -78,8 +78,8 @@
 20. ALDO: Pessimista não. Experiente. Eu vi a Copa de 1970. Aquilo era futebol.
     알두: 비관 말고. 경험이야. 1970년 월드컵을 봤거든. 그게 축구였지.
 
-21. DUDA: 1970? Tinha televisão colorida?
-    두다: 1970년이요? 컬러 텔레비전 있었어요?
+21. DUDA: 1970? Já tinha televisão?
+    두다: 1970년이요? 그때도 텔레비전이 있었어요?
 
 22. ALDO: Na casa do Bepe, tinha. A única da rua. A rua inteira assistia lá.
     알두: 베피네 집엔 있었지. 길에서 하나뿐이었어. 온 동네가 거기서 봤어.
@@ -145,16 +145,16 @@
     카이우: 어떻게? 앱이 신분증을 요구하잖아.
 
 43. DUDA: Com a conta da mãe. Ou do irmão mais velho. Todo mundo faz.
-    두다: 엄마 계정으로요. 아니면 형 계정으로요. 다들 그래요.
+    두다: 엄마 계정으로요. 아니면 형이나 오빠 계정으로요. 다들 그래요.
 
 44. FIRMINO: Na escola? Com catorze anos?
     피르미누: 학교에서요? 열네 살이요?
 
 45. DUDA: Com treze, até. O Pedrinho perdeu a mesada inteira no tigrinho.
-    두다: 열세 살도요. 페드리뉴는 슬롯 게임에서 용돈을 다 날렸어요.
+    두다: 열세 살도요. 페드리뉴는 '호랑이 게임'에서 용돈을 다 날렸어요.
 
 46. ALDO: Tigrinho? Que bicho é esse?
-    알두: 호랑이? 그건 무슨 짐승이야?
+    알두: 호랑이 게임? 그건 무슨 짐승이야?
 
 47. CAIO: Joguinho de cassino no celular, Seu Aldo. Com um tigre desenhado.
     카이우: 휴대폰 카지노 게임이에요, 어르신. 호랑이 그림 있는 거요.
@@ -169,7 +169,7 @@
     두다: 그래서 제가 승부 예측판 만든 거예요. 우리끼리만 하려고.
 
 51. TONHÃO: Olha a propaganda de novo. É a quinta no intervalo.
-    토냥: 또 광고다. 쉬는 시간에 다섯 번째야.
+    토냥: 또 광고다. 이번 광고 시간에만 다섯 번째야.
 
 52. CAIO: Tudo de aposta. Uma atrás da outra.
     카이우: 전부 도박 광고네요. 하나 끝나면 또 하나.
@@ -292,7 +292,7 @@
     두다: 하우스가 늘 이긴다. 영화 속 카지노처럼.
 
 92. CAIO: Exato. Se a casa perdesse, não tinha propaganda em todo intervalo.
-    카이우: 바로 그거야. 회사가 졌다면 쉬는 시간마다 광고를 못 하겠지.
+    카이우: 바로 그거야. 회사가 진다면 광고 시간마다 광고를 못 하겠지.
 
 93. DUDA: Faz sentido. A propaganda é paga com o dinheiro de quem perde.
     두다: 말 되네. 광고비는 잃은 사람들 돈으로 내는 거구나.
@@ -322,7 +322,7 @@
     카이우: 얼마?
 
 102. JEFF: Não sei de cabeça. Eu entendo de futebol. Não é sorte.
-    제프: 머릿속으론 몰라. 난 축구를 알아. 운이 아니라고.
+    제프: 정확히는 기억 안 나. 난 축구를 알아. 운이 아니라고.
 
 103. TONHÃO: Todo mundo que perde diz que entende de futebol.
     토냥: 잃는 사람은 다 축구를 안다고 하지.

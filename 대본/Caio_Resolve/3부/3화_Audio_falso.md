@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 3화 · 서사 기능: 3부 중심 사건 ① 딥페이크 음성 · 카이우-Vera 동맹
-> - 배경: 카이우 집(수요일 아침) → 경비실 → 501호 Vera 집 문 앞·거실 → 경비실(저녁), 9월 중순
+> - 배경: 카이우 집(수요일 아침) → 경비실 → 501호 Vera 집 문 앞·거실 → 경비실(같은 날 오전), 9월 중순
 > - 등장인물: Caio, Bia(문자), Seu Firmino, Seu Osvaldo, Dona Zezé, Dona Neide, Dona Vera, Lu
 > - 반영 현안: H20 (AI 음성 합성·명예훼손·단톡방 여론 재판)
 > - 난이도: B1+ · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -19,7 +19,7 @@
 ## 대본
 
 01. CAIO: Mensagem da Bia. Sete da manhã. "Sobre a sua pergunta de ontem..."
-    카이우: 비아한테 문자 왔다. 아침 일곱 시. "어제 당신 질문 말인데요..."
+    카이우: 비아한테 문자 왔다. 아침 일곱 시. "어제 한 질문 말인데요..."
 
 02. CAIO: "...ainda tô decidindo. Bom dia, síndico." Ainda tá decidindo.
     카이우: "...아직 정하는 중이에요. 좋은 아침, 관리인님." 아직 정하는 중이래.
@@ -42,8 +42,8 @@
 08. FIRMINO: Não. Um número estranho. Entrou no grupo às cinco da manhã. Mandou e saiu.
     피르미누: 아니요. 이상한 번호요. 새벽 다섯 시에 들어와서 보내고 나갔어요.
 
-09. CAIO: Coloca aí: "A gente pegou quatro mil do fundo de reserva. Ninguém percebe. Ninguém lê as contas."
-    카이우: 틀어 보세요: "우리가 예비 기금에서 4천 꺼냈어. 아무도 몰라. 아무도 장부 안 읽어."
+09. CAIO: Achei aqui: "A gente pegou quatro mil do fundo de reserva. Ninguém percebe. Ninguém lê as contas."
+    카이우: 여기 있네요: "우리가 예비 기금에서 4천 꺼냈어. 아무도 몰라. 아무도 장부 안 읽어."
 
 10. FIRMINO: É a voz dela. Igualzinha.
     피르미누: 그분 목소리예요. 똑같아요.
@@ -82,7 +82,7 @@
     제제: 난 안 믿어. 베라는 깐깐하지. 근데 도둑?
 
 22. OSVALDO: Todo mundo parece honesto. Até não ser.
-    오스발두: 다들 정직해 보여요. 아니게 될 때까진요.
+    오스발두: 다들 정직해 보여요. 아닌 게 드러나기 전까진요.
 
 23. NEIDE: Bom dia. Eu ouvi o áudio três vezes. Tem alguma coisa errada.
     네이지: 좋은 아침. 그 음성 세 번 들었어. 뭔가 이상해.
@@ -165,7 +165,7 @@
 49. CAIO: Abre, Dona Vera. O café tá esfriando.
     카이우: 여세요, 베라 여사님. 커피 식어요.
 
-50. VERA: Entre. Não repare a bagunça. Faz dois dias que eu não arrumo.
+50. VERA: Entre. Não repare na bagunça. Faz dois dias que eu não arrumo.
     베라: 들어오세요. 어지러운 건 신경 쓰지 마세요. 이틀째 정리를 못 했어요.
 
 51. CAIO: Bagunça? Tá tudo em ordem alfabética, Dona Vera.
@@ -289,7 +289,7 @@
     카이우: "좋은 아침입니다. 오늘 음성은 가짜입니다. 인공지능으로 만든 것입니다."
 
 91. CAIO: "Seguem três provas. Um: extrato do fundo, sem nenhuma saída. Anexo."
-    카이우: "증거 세 가지를 첨부합니다. 하나: 기금 내역, 출금 없음. 첨부."
+    카이우: "증거는 세 가지입니다. 하나: 기금 내역, 출금 없음. 첨부."
 
 92. CAIO: "Dois: desde março, a Dona Vera não tem acesso à conta. Quem assina sou eu."
     카이우: "둘: 3월부터 베라 여사님은 계좌 권한이 없습니다. 서명은 제가 합니다."
@@ -316,7 +316,7 @@
     베라: 저랑요?
 
 100. FIRMINO: Ele disse: "Fala que eu peço desculpa. Pessoalmente."
-    피르미누: 그러셨어요: "사과한다고 전해 줘요. 직접요."
+    피르미누: 이렇게 말씀하셨어요: "사과한다고 전해 줘요. 직접요."
 
 101. VERA: Diga que eu desço. Em dez minutos. Depois de arrumar o cabelo.
     베라: 내려간다고 전해 주세요. 10분 후에요. 머리 정리하고요.

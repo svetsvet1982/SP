@@ -27,8 +27,8 @@
 03. FIRMINO: A Dona Vera colou às seis. Eu li. Duas vezes.
     피르미누: 베라 여사님이 여섯 시에 붙이셨어요. 읽었어요. 두 번이요.
 
-04. CAIO: "Edital de convocação. Assembleia extraordinária. Sábado, trinta e um. Pauta única: implantação de portaria remota."
-    카이우: "소집 공고. 임시 총회. 31일 토요일. 단일 안건: 원격 경비 도입."
+04. CAIO: "Edital de convocação. Assembleia extraordinária. Sábado, trinta. Pauta única: implantação de portaria remota."
+    카이우: "소집 공고. 임시 총회. 30일 토요일. 단일 안건: 원격 경비 도입."
 
 05. FIRMINO: Pauta única. Igual a sentença.
     피르미누: 단일 안건이라. 판결문 같네요.
@@ -54,8 +54,8 @@
 12. CAIO: E o senhor? Tá bem?
     카이우: 그럼 아저씨는요? 괜찮으세요?
 
-13. FIRMINO: Tô ótimo. Rádio ligado, café quente. Jogo do Brasil daqui a duas semanas.
-    피르미누: 아주 좋아요. 라디오 켰고, 커피 따뜻하고. 브라질 경기도 2주 남았고요.
+13. FIRMINO: Tô ótimo. Rádio ligado, café quente. Copa daqui a duas semanas e pouco.
+    피르미누: 아주 좋아요. 라디오 켰고, 커피 따뜻하고. 월드컵도 2주 조금 넘게 남았고요.
 
 14. CAIO: Firmino...
     카이우: 피르미누...
@@ -90,8 +90,8 @@
 24. VENDEDOR: Armário inteligente na garagem. O entregador coloca, a senhora recebe um código.
     영업사원: 차고에 스마트 보관함이 있어요. 기사가 넣으면 고객님께 코드가 가요.
 
-25. LU: Vinte quilos de carne no armário? E se o freezer da casa tá cheio?
-    루: 고기 20킬로를 보관함에요? 집 냉동고가 꽉 찼으면요?
+25. LU: Vinte quilos de carne no armário? O armário tem freezer?
+    루: 고기 20킬로를 보관함에요? 보관함에 냉동고라도 있어요?
 
 26. VENDEDOR: É... aí a senhora agenda a entrega. Pelo aplicativo.
     영업사원: 그건... 그땐 앱으로 배송 시간을 예약하시면 돼요.
@@ -133,7 +133,7 @@
     카이우: 어디로 재배치요? 그쪽 회사가 경비원을 고용해요?
 
 39. VENDEDOR: Nós não. Mas o condomínio pode manter como zelador. Se quiser.
-    영업사원: 저희는 아니고요. 원하시면 관리비로 관리원으로 두실 수는 있죠.
+    영업사원: 저희는 아니고요. 원하시면 건물에서 관리원으로 계속 두실 수는 있죠.
 
 40. ALDO: Então a economia some. Que conta é essa?
     알두: 그럼 절감이 없어지잖아. 그게 무슨 계산이야?
@@ -166,7 +166,7 @@
     베라: 알두 씨, 피르미누를 의심하는 사람은 없어요. 근데 건물이 관리비를 못 버텨요.
 
 50. VENDEDOR: Bom, eu deixo o contrato com a síndica. Quer dizer, com o síndico.
-    영업사원: 그럼 계약서는 관리인님께 드릴게요. 아니, 남자 관리인님께요.
+    영업사원: 그럼 계약서는 여자 관리인님께... 아니, 남자 관리인님께 드릴게요.
 
 51. NEIDE: Vera, você quer mesmo tirar o Firmino?
     네이지: 베라, 너 정말 피르미누를 내보내고 싶어?
@@ -180,8 +180,8 @@
 54. NEIDE: Zezé! Por que você não me falou?
     네이지: 제제! 왜 나한테 말 안 했어?
 
-55. ZEZÉ: Porque é vergonha, Neide. Velha que não paga as contas.
-    제제: 창피하니까, 네이지. 고지서도 못 내는 늙은이라니.
+55. ZEZÉ: Porque é vergonha, Neide. Velha que mal paga as contas.
+    제제: 창피하니까, 네이지. 고지서도 겨우 내는 늙은이라니.
 
 56. VERA: Sete apartamentos atrasados. Se a taxa não cair, serão dez. Depois, quinze.
     베라: 일곱 세대가 밀렸어요. 관리비가 안 내려가면 열 세대가 되고. 그다음엔 열다섯.
@@ -196,13 +196,13 @@
     카이우: 알아요, 베라 여사님. 관리비 얘기는 여사님 말씀이 맞아요.
 
 60. NEIDE: Caio! Você tá do lado dela?
-    네이지: 카이우! 너 쟤 편이니?
+    네이지: 카이우! 너 베라 편이니?
 
 61. CAIO: Eu tô do lado da conta certa, mãe. E essa conta ainda tá incompleta.
     카이우: 전 맞는 계산 편이에요, 엄마. 그리고 그 계산은 아직 덜 됐어요.
 
 62. VERA: Incompleta como? O orçamento tá aí, preto no branco.
-    베라: 어떻게 덜 됐어요? 견적서가 저기 있잖아요, 명명백백하게.
+    베라: 어떻게 덜 됐어요? 견적서가 저기 있잖아요, 문서로 똑똑히.
 
 63. CAIO: O orçamento da empresa. Não o orçamento do prédio.
     카이우: 업체 견적서죠. 건물 견적서가 아니에요.
@@ -244,7 +244,7 @@
     베라: 그럼 카이우 씨가 들으셔야죠. 원래 그런 거예요.
 
 76. NEIDE: Ela é dura, mas é justa. Isso eu tenho que admitir.
-    네이지: 쟤가 엄하긴 해도 공정하긴 하지. 그건 인정해야겠다.
+    네이지: 베라가 엄하긴 해도 공정하긴 하지. 그건 인정해야겠다.
 
 77. LU: Caio, você vai fazer essa conta sozinho?
     루: 카이우, 그 계산 혼자 할 거야?

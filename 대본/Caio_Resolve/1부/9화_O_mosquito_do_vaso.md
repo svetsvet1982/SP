@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 9화 · 서사 기능: Bia·Duda·Rodrigo 첫 등장 · 로맨스 아크 시작
-> - 배경: 2층 Neide 집 거실 → 건물 순회(카이우 집 베란다·옥상·501호 Vera 집) → 1층 현관, 4월 말 목요일 오후
+> - 배경: 2층 Neide 집 거실 → 건물 순회(카이우 집 베란다·옥상·501호 Vera 집) → 다시 2층 Neide 집 거실, 4월 말 목요일 오후
 > - 등장인물: Caio, Duda, Rodrigo, Bia, Seu Firmino, Dona Vera
 > - 반영 현안: H10 (뎅기열 · 10~14세 SUS 백신)
 > - 난이도: B1− · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -18,7 +18,7 @@
 ## 대본
 
 01. CAIO: Trouxe soro e água de coco. Como tá a doente?
-    카이우: 수액이랑 코코넛 워터 가져왔어. 환자분 상태는 어때?
+    카이우: 수분 보충액이랑 코코넛 워터 가져왔어. 환자분 상태는 어때?
 
 02. DUDA: Morrendo, tio. Real. Meu corpo inteiro dói.
     두다: 죽어 가는 중이야, 삼촌. 진짜. 온몸이 아파.
@@ -30,13 +30,13 @@
     두다: 헐. 머리카락까지? 무슨 병이 이렇게 오버야.
 
 05. CAIO: Igual a você. Bebe o soro. Muita água. Ordem do médico.
-    카이우: 너처럼. 수액 마셔. 물 많이. 의사 선생님 지시야.
+    카이우: 너처럼. 보충액 마셔. 물 많이. 의사 선생님 지시야.
 
 06. RODRIGO: Fala, Caio! Valeu por cuidar dela. Tô numa call, já te dou atenção.
     호드리구: 어, 카이우! 애 봐 줘서 고맙다. 나 지금 통화 중이야, 곧 상대해 줄게.
 
 07. CAIO: Call de quê, Rodrigo? Você tá na sala da mãe.
-    카이우: 무슨 통화, 호드리구? 형 지금 엄마 거실이잖아.
+    카이우: 무슨 통화, 호드리구? 형 지금 엄마 집 거실에 있잖아.
 
 08. RODRIGO: Call de negócios. Mindset de quem não para, irmão.
     호드리구: 사업 통화. 쉬지 않는 사람의 마인드셋이지, 동생.
@@ -111,7 +111,7 @@
     카이우: 그럼 두다가 여기서 걸렸으면 모기가 여기 사는 거네요.
 
 32. BIA: Exatamente. Neste prédio ou no vizinho. E o senhor é...?
-    비아: 정확해요. 이 건물이나 옆 건물에요. 그런데 선생님은...?
+    비아: 정확해요. 이 건물이나 옆 건물에요. 그런데 그쪽은...?
 
 33. DUDA: Ele é o síndico, professora. Foi eleito porque chegou atrasado.
     두다: 삼촌이 관리인이에요, 선생님. 지각해서 뽑혔어요.
@@ -135,7 +135,7 @@
     카이우: 좋아요. 내기해요. 만약 모기 서식지가 없으면, 선생님은...
 
 40. BIA: "Você". Pode me chamar de você. Eu tenho trinta e três anos.
-    비아: "너"라고 해요. 편하게 부르세요. 저 서른셋이에요.
+    비아: '선생님' 같은 존칭은 빼고 편하게 불러요. 저 서른셋이에요.
 
 41. CAIO: Tá. Se não tiver foco, você aceita um café.
     카이우: 그래요. 서식지가 없으면 커피 한 잔 받아 주기.
@@ -144,7 +144,7 @@
     비아: 있으면요?
 
 43. CAIO: Se tiver, eu limpo o prédio inteiro. Com você olhando.
-    카이우: 있으면 제가 건물 전체를 청소할게요. 선생님 보는 앞에서.
+    카이우: 있으면 제가 건물 전체를 청소할게요. 베아트리스 씨 보는 앞에서.
 
 44. BIA: Combinado. Mas eu não aposto. Eu só confiro.
     비아: 좋아요. 근데 전 내기는 안 해요. 확인만 하죠.
@@ -164,8 +164,8 @@
 49. BIA: E o ovo do mosquito?
     비아: 그럼 모기알은?
 
-50. DUDA: Fica seco até um ano. Quando chove, nasce. Sinistro.
-    두다: 1년까지 말라 있어요. 비 오면 깨어나요. 소름.
+50. DUDA: Aguenta até um ano no seco. Quando chove, nasce. Sinistro.
+    두다: 마른 데서 1년까지 버텨요. 비 오면 깨어나요. 소름.
 
 51. FIRMINO: Seu Caio, o senhor chamou? Vistoria?
     피르미누: 카이우 씨, 부르셨어요? 점검이요?
@@ -191,20 +191,20 @@
 58. CAIO: Claro. Só tem uma bicicleta e um balde.
     카이우: 그럼요. 자전거 하나랑 양동이 하나밖에 없어요.
 
-59. BIA: Um balde. Com água da chuva de semana passada.
+59. BIA: Um balde. Com água da chuva da semana passada.
     비아: 양동이 하나. 지난주 빗물이 담긴.
 
 60. FIRMINO: Vixe. Olha os bichinhos nadando.
     피르미누: 저런. 벌레들 헤엄치는 것 좀 보세요.
 
 61. BIA: Larvas. Do Aedes. No balde do síndico.
-    비아: 유충이에요. 이집트숲모기. 관리인 양동이에서.
+    비아: 유충이에요. 이집트숲모기 유충. 관리인 양동이에서.
 
 62. CAIO: Eu... usei esse balde no vazamento da garagem. E esqueci.
     카이우: 저... 차고 누수 때 이 양동이를 썼어요. 그리고 잊어버렸어요.
 
 63. BIA: Todo mundo esquece. Por isso são dez minutos por semana.
-    비아: 다들 잊어요. 그래서 일주일에 10분이에요.
+    비아: 다들 잊어요. 그래서 일주일에 10분씩 점검하라는 거예요.
 
 64. CAIO: Pronto. Virei o balde e esfreguei. Perdi a aposta.
     카이우: 됐어요. 양동이 비우고 문질렀어요. 내기는 졌네요.
@@ -336,10 +336,10 @@
     비아: 두다, 질문 하나. 뎅기 백신 맞았어?
 
 107. DUDA: Vacina? Tem vacina?
-    두다: 백신요? 백신이 있어요?
+    두다: 백신이요? 백신이 있어요?
 
 108. BIA: No posto de saúde. Pra quem tem de dez a catorze anos. Você tem catorze.
-    비아: 보건소에요. 열 살에서 열네 살까지 맞을 수 있어. 넌 열네 살이잖아.
+    비아: 보건소에서. 열 살에서 열네 살까지 맞을 수 있어. 넌 열네 살이잖아.
 
 109. RODRIGO: Ninguém me avisou disso, professora.
     호드리구: 아무도 그런 말 안 해 줬어요, 선생님.
@@ -353,8 +353,8 @@
 112. RODRIGO: Quando ela melhorar, eu levo. Prometo. Foco total.
     호드리구: 나으면 제가 데려갈게요. 약속해요. 완전 집중해서.
 
-113. BIA: O médico vai dizer quando pode. Depois da dengue, tem que esperar um pouco.
-    비아: 언제 맞을 수 있는지는 의사가 알려 줄 거예요. 뎅기 후엔 좀 기다려야 해요.
+113. BIA: O médico vai dizer quando pode. Depois da dengue, tem que esperar seis meses.
+    비아: 언제 맞을 수 있는지는 의사가 알려 줄 거예요. 뎅기 후엔 6개월 기다려야 해요.
 
 114. RODRIGO: Professora, se quiser, eu posso te passar meu contato. Pra qualquer coisa.
     호드리구: 선생님, 원하시면 제 연락처 드릴게요. 무슨 일이든요.
@@ -372,10 +372,10 @@
     카이우: 10분. 적었어요. 확인하러 다시 오세요?
 
 119. BIA: Sábado eu volto pra conferir. Os pratinhos. Não você.
-    비아: 토요일에 확인하러 올게요. 화분 받침을요. 당신 말고요.
+    비아: 토요일에 확인하러 올게요. 화분 받침을요. 카이우 씨 말고요.
 
-120. DUDA: Tio, a professora Bia te achou chato. Mas voltou. Real.
-    두다: 삼촌, 비아 선생님이 삼촌 별로래. 근데 다시 온대. 진짜.
+120. DUDA: Tio, a professora Bia te achou chato. Mas vai voltar. Real.
+    두다: 삼촌, 비아 선생님이 삼촌 별로래. 근데 또 온대. 진짜.
 
 ---
 

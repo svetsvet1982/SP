@@ -115,7 +115,7 @@
     베라: 세상은 그대로예요. 물가가 변했죠.
 
 33. BIA: Boa noite, gente. Feliz Natal. Essa é a minha mãe. Dona Iracema.
-    비아: 안녕하세요, 여러분. 메리 크리스마스. 우리 엄마예요. 이라세마 여사님.
+    비아: 안녕하세요, 여러분. 메리 크리스마스. 우리 엄마예요. 이라세마예요.
 
 34. IRACEMA: Boa noite. Trouxe pernil. Feito na panela de pressão nova. A que eu ganhei.
     이라세마: 안녕하세요. 돼지 넓적다리 구이 가져왔어요. 선물 받은 새 압력솥으로 했어요.
@@ -127,7 +127,7 @@
     이라세마: 네이지 여사님. 들을 줄 아는 청년의 어머님.
 
 37. NEIDE: E a senhora é a mãe da moça que não deixa ele falar por ela.
-    네이지: 그리고 여사님은 그 애가 대신 말 못 하게 하는 아가씨의 어머님이시고요.
+    네이지: 그리고 여사님은 우리 애가 자기 대신 말하게 두지 않는 아가씨의 어머님이시고요.
 
 38. IRACEMA: Então a gente vai se dar bem.
     이라세마: 그럼 우리 잘 지내겠네요.
@@ -148,7 +148,7 @@
     바치스타: 끝냈어요. 그리고 실습 시작했어요. 펭냐 차고지에서요. 예전 그곳이요.
 
 44. ALDO: A mesma garagem que te mandou embora?
-    알두: 당신을 내보낸 그 차고지에서?
+    알두: 자넬 내보낸 그 차고지에서?
 
 45. BATISTA: A mesma. O chefe me reconheceu. Disse: "Batista? Voltou pra consertar o futuro?"
     바치스타: 같은 데요. 반장이 알아봤어요. 그러더라고요: "바치스타? 미래 고치러 돌아왔어?"
@@ -199,10 +199,10 @@
     알두: 마르셀루! 보인다. 너 말랐구나.
 
 61. MARCELO: Trabalhando muito. Pai, desculpa. Esse ano eu não consegui ir.
-    마르셀루: 일을 많이 해서요. 아버지, 죄송해요. 올해는 못 갔어요.
+    마르셀루: 일을 많이 해서요. 아버지, 죄송해요. 올해는 못 가게 됐어요.
 
 62. ALDO: Eu sei. A passagem tá cara. E a sua casa ainda tá em obra.
-    알두: 안다. 차표가 비싸지. 그리고 네 집은 아직 공사 중이고.
+    알두: 안다. 비행기표가 비싸지. 그리고 네 집은 아직 공사 중이고.
 
 63. MARCELO: Ainda. O chão que a enchente levou. Mas em fevereiro eu vou. No Carnaval. Prometo.
     마르셀루: 아직요. 홍수에 쓸려 간 바닥이요. 근데 2월엔 갈게요. 카니발에요. 약속해요.
@@ -220,7 +220,7 @@
     마르셀루: 그럼 가서 마무리 도울게요. 아버지, 초록 목도리 하셨어요?
 
 68. ALDO: Tô. A Vera tricotou. No amigo secreto.
-    알두: 했지. 베라가 떴어. 비밀 산타로.
+    알두: 했지. 베라가 떴어. 비밀 산타 선물로.
 
 69. MARCELO: A Vera? A síndica brava?
     마르셀루: 베라요? 그 무서운 관리인요?
@@ -250,7 +250,7 @@
     이라세마: 압력솥 고기는 금방 안 식어요. 스테인리스거든요.
 
 78. BIA: Mãe, você fala dessa panela pra todo mundo.
-    비아: 엄마, 그 압력솥 얘기 다들한테 하네.
+    비아: 엄마, 그 압력솥 얘기 만나는 사람마다 하네.
 
 79. IRACEMA: Falo. Foi a minha filha que pagou. Com o dinheiro dela. Na frente do segurança.
     이라세마: 하지. 내 딸이 냈어. 자기 돈으로. 경비원 앞에서.
@@ -340,7 +340,7 @@
     호드리구: 앉아. 원하면.
 
 108. CAIO: Eu tô bravo com você, Rodrigo. Muito bravo.
-    카이우: 나 형한테 화났어, 형. 엄청 많이.
+    카이우: 나 형한테 화났어. 엄청 많이.
 
 109. RODRIGO: Eu sei.
     호드리구: 알아.
@@ -373,7 +373,7 @@
     이라세마: 네이지, 가족이 많네요.
 
 119. NEIDE: Não é minha. É do prédio. E agora é sua também, Iracema.
-    네이지: 내 가족이 아니에요. 건물 가족이죠. 그리고 이제 당신 가족이기도 해요, 이라세마.
+    네이지: 내 가족이 아니에요. 건물 가족이죠. 그리고 이제 이라세마 가족이기도 해요.
 
 120. NEIDE: E aqui, família ninguém sai. Regra da Bahia. Regra da Mooca.
     네이지: 그리고 여기선 가족에서 아무도 안 나가요. 바이아 규칙. 모오카 규칙.

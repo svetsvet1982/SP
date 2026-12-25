@@ -61,13 +61,13 @@
     카이우: 그런 로봇을 10년 동안 훈련시켰어. 걔네 방식을 알아.
 
 15. JEFF: Então fala com ele. Na língua dele.
-    제프: 그럼 네가 말해. 걔 언어로.
+    제프: 그럼 형이 말해. 걔 언어로.
 
 16. CAIO: Abri o suporte. "Olá! Sou a assistente virtual. Como posso ajudar?"
     카이우: 고객지원 열었어. "안녕하세요! 가상 비서입니다. 무엇을 도와드릴까요?"
 
 17. JEFF: "Como posso ajudar." Igual o do seu banco.
-    제프: "무엇을 도와드릴까요." 너희 은행 거랑 똑같네.
+    제프: "무엇을 도와드릴까요." 형이 다니던 은행 거랑 똑같네.
 
 18. CAIO: Igualzinho. Talvez seja da mesma empresa. Vou escrever: "Minha conta foi desativada."
     카이우: 완전 똑같아. 같은 회사 거일 수도 있어. 쓸게: "제 계정이 비활성화됐어요."
@@ -82,7 +82,7 @@
     카이우: 그게 1번 문장이야. 나도 2019년에 비슷한 걸 썼어.
 
 22. JEFF: Você escreveu essa frase?
-    제프: 네가 그 문장을 썼다고?
+    제프: 형이 그 문장을 썼다고?
 
 23. CAIO: Uma parecida. Agora eu sei o próximo passo. "Quero falar com um atendente humano."
     카이우: 비슷한 걸. 그래서 다음 단계를 알아. "사람 상담원과 이야기하고 싶어요."
@@ -178,7 +178,7 @@
     클레베르: 전형적이네. 우리 단톡방엔 매일 한 명씩 정지돼.
 
 54. CAIO: Grupo? Que grupo?
-    카이우: 단톡방요? 무슨 단톡방요?
+    카이우: 단톡방이요? 무슨 단톡방이요?
 
 55. KLEBER: Grupo dos entregadores da Zona Leste. Mil e duzentas pessoas.
     클레베르: 동부 배달 기사 단톡방이요. 1,200명이요.
@@ -253,7 +253,7 @@
     카이우: 모든 회사엔 개인정보 담당자가 있어. 개인정보 처리방침에 이메일이 있어.
 
 79. KLEBER: Política de privacidade? Ninguém lê isso.
-    클레베르: 개인정보 처리방침요? 그거 아무도 안 읽어요.
+    클레베르: 개인정보 처리방침이요? 그거 아무도 안 읽어요.
 
 80. CAIO: Hoje a gente lê.
     카이우: 오늘은 우리가 읽어요.
@@ -283,7 +283,7 @@
     카이우: 강도 신고서. 휴대폰 영수증. 안심폰 경보 기록.
 
 89. JEFF: Tá tudo no meu e-mail. Você me obrigou a guardar.
-    제프: 다 내 이메일에 있어. 네가 저장하라고 시켰잖아.
+    제프: 다 내 이메일에 있어. 형이 저장하라고 시켰잖아.
 
 90. CAIO: Eu sou muito chato. Já falei.
     카이우: 나 엄청 귀찮게 하잖아. 말했지.
@@ -298,7 +298,7 @@
     카이우: 내가 쓸게. 넌 서명해. 들어 봐.
 
 94. KLEBER: Lê alto. Eu quero copiar pro grupo depois.
-    클레베르: 크게 읽어 줘요. 나중에 단톡방에 복사해 올리게.
+    클레베르: 크게 읽어 줘요. 나중에 단톡방에 복사해 올리게요.
 
 95. CAIO: "Venho solicitar a revisão da decisão automatizada que desativou minha conta, conforme a lei de dados, e a explicação dos critérios utilizados."
     카이우: "개인정보법에 따라 제 계정을 비활성화한 자동화된 결정의 재검토와 사용된 기준에 대한 설명을 요청합니다."

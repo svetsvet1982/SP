@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 1화 · 서사 기능: 2부 도입 · 계절 전환(겨울) · Seu Batista 첫 등장
-> - 배경: 경비실(월요일 아침 7시, 기온 6도) → 건물 현관 처마 밑 → 지하 차고 발전기실(같은 날 밤), 6월 초
+> - 배경: 경비실(월요일 아침 7시, 기온 6도) → 건물 현관 처마 밑 → 지하 차고 발전기실(같은 날 오후), 6월 초
 > - 등장인물: Caio, Seu Firmino, Seu Batista(건물 앞 노숙인·전직 버스 정비공·가상), Dona Vera, Dona Neide, Atendente(시 민원전화 156 상담원·가상)
 > - 반영 현안: H17 (한파와 노숙인 · 반려동물 동반 쉼터 부족) · 부차: H08 후속(야간 원격 경비 첫 주)
 > - 난이도: B1 · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -100,7 +100,7 @@
     피르미누: 같이 갈게요. 저를 믿어요. 조금은요.
 
 28. BATISTA: Bom dia, Firmino. Já vou sair. Não quero problema com ninguém.
-    바치스타: 좋은 아침이오, 피르미누. 곧 갈게요. 누구랑도 문제 일으키기 싫어요.
+    바치스타: 좋은 아침이에요, 피르미누. 곧 갈게요. 누구랑도 문제 일으키기 싫어요.
 
 29. FIRMINO: Calma, Seu Batista. Esse é o Caio. O síndico. Gente boa.
     피르미누: 진정하세요, 바치스타 씨. 이쪽은 카이우예요. 관리인이고요. 좋은 사람이에요.
@@ -151,13 +151,13 @@
     카이우: 새 기계로 바꿨군요. 우리 할아버지처럼. 저처럼.
 
 45. BATISTA: Você também?
-    바치스타: 당신도요?
+    바치스타: 그쪽도요?
 
 46. CAIO: Eu fui trocado por inteligência artificial. Em março.
     카이우: 전 인공지능으로 교체됐어요. 3월에요.
 
 47. BATISTA: Pelo menos você tem casa.
-    바치스타: 그래도 당신은 집이 있잖아요.
+    바치스타: 그래도 그쪽은 집이 있잖아요.
 
 48. CAIO: Tenho. E tenho mãe no segundo andar. Isso ajuda muito.
     카이우: 있죠. 2층엔 엄마도 계시고요. 그게 큰 도움이 돼요.

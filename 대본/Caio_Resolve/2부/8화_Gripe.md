@@ -11,7 +11,7 @@
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내.
 > - 언어 메모: 의료 어휘 — febre, tosse, falta de ar, triagem(분류), classificação de risco(위험도 색상 분류), caderneta de vacinação(접종 수첩), atestado. 재귀동사 「me sinto」「se cuida」.
 > - 이번 화의 복선 설치: Aldo-Kauã 「Daqui a duas semanas, nós dois」 접종 약속(→2부 13화) · Aldo 「Ninguém precisa saber que eu tô doente」(→2부 13화 낙상 후 이틀 고립) · Bia의 학교 컴퓨터실 의뢰(→2부 12화) · 카이우-Bia 첫 '커피 약속' · Jeff 집주인과 한 달 유예(→2부 9화)
-> - 이번 화 회수: 2부 7화 「Vou junto」(Jeff 집주인 협상에 동행했음을 언급) · 2부 3화 Kauã 엄마는 마트 계산원 · 1부 9화 Duda 뎅기 백신
+> - 이번 화 회수: 2부 7화 「Vou junto」(Jeff 집주인 협상에 동행했음을 언급) · 2부 3화 Kauã(엄마가 마트 계산원인 학생) 재등장
 > - 사실 확인 메모: 독감 백신 대상군·SUS 위험도 분류 색상 체계·항바이러스제 처방 기준은 집필 시점 보건부 지침으로 재확인.
 
 ---
@@ -73,7 +73,7 @@
     간호사: 알두 페란치 님? 오세요. 혈압이랑 체온 잴게요.
 
 19. ALDO: Pode medir. Mas eu tô ótimo.
-    알두: 재 봐요. 근데 난 멀쩡해.
+    알두: 재 봐요. 근데 난 멀쩡해요.
 
 20. ENFERMEIRA: Trinta e oito e sete. Saturação noventa e quatro. O senhor não tá ótimo.
     간호사: 38.7도. 산소포화도 94. 멀쩡하지 않으세요.
@@ -106,7 +106,7 @@
     비아: 카이우? 여기서 뭐 해요?
 
 30. CAIO: Beatriz! Eu trouxe o Seu Aldo. Gripe. E você?
-    카이우: 베아트리스! 알두 어르신 모시고 왔어요. 독감이요. 당신은요?
+    카이우: 베아트리스! 알두 어르신 모시고 왔어요. 독감이요. 베아트리스는요?
 
 31. BIA: Vacinação da escola. Trouxe quinze alunos pra atualizar a caderneta.
     비아: 학교 단체 접종이요. 학생 열다섯 명 데려왔어요, 접종 수첩 갱신하려고요.
@@ -117,14 +117,14 @@
 33. BIA: Coragem é deles. Metade tem medo de agulha.
     비아: 용감한 건 애들이죠. 절반은 주사를 무서워해요.
 
-34. ALDO: Bom dia, professora. Lembra de mim? Da festa junina.
-    알두: 안녕하세요, 선생님. 나 기억해요? 준니나 축제 때.
+34. ALDO: Bom dia, professora. A senhora que é a famosa professora da Duda?
+    알두: 안녕하세요, 선생님. 두다가 말하던 그 선생님이에요?
 
-35. BIA: Bom dia, Seu Aldo! O noivo da Dona Vera. Como esquecer?
-    비아: 안녕하세요, 알두 어르신! 베라 여사님 신랑. 어떻게 잊어요?
+35. BIA: Sou. E o senhor é o noivo da Dona Vera! Vi a foto.
+    비아: 네. 그리고 어르신은 베라 여사님 신랑이시죠! 사진 봤어요.
 
 36. ALDO: Casamento de mentira. Já me divorciei.
-    알두: 가짜 결혼이었어요. 벌써 이혼했지.
+    알두: 가짜 결혼이었어요. 벌써 이혼했고요.
 
 37. BIA: O senhor tá com uma cara cansada.
     비아: 피곤해 보이세요.
@@ -145,7 +145,7 @@
     카이우: 어떻게 알아요?
 
 43. BIA: A Duda contou. Ela ouviu a sua mãe no telefone.
-    비아: 두다가 말했어요. 할머니 통화하는 걸 들었대요.
+    비아: 두다가 말했어요. 어머님이 통화하시는 걸 들었대요.
 
 44. CAIO: Esse prédio... Nada é segredo.
     카이우: 이 건물은... 비밀이 하나도 없네요.
@@ -292,10 +292,10 @@
     알두: 누가 지켜봐? 난 혼자 사는데.
 
 92. CAIO: Eu sei. Por isso a gente vai organizar.
-    카이우: 알아요. 그래서 저희가 정할 거예요.
+    카이우: 알아요. 그래서 저희가 당번을 짤 거예요.
 
 93. ALDO: Organizar o quê?
-    알두: 뭘 정해?
+    알두: 무슨 당번?
 
 94. CAIO: Quem passa no seu apartamento. Manhã, tarde e noite. Por cinco dias.
     카이우: 누가 어르신 댁에 들를지요. 아침, 오후, 저녁. 5일 동안.
@@ -312,7 +312,7 @@
 98. CAIO: Seu Aldo, ele é seu filho.
     카이우: 알두 어르신, 아드님이잖아요.
 
-99. ALDO: Por isso mesmo. Ele vai mandar eu pro asilo. Eu conheço meu filho.
+99. ALDO: Por isso mesmo. Ele vai me mandar pro asilo. Eu conheço meu filho.
     알두: 그러니까. 날 양로원에 보내려고 할 거야. 난 내 아들을 알아.
 
 100. CAIO: Tá bom. Por enquanto, eu não conto. Mas o senhor aceita as visitas.
@@ -331,7 +331,7 @@
     네이지: 아침엔 내가 갈게. 오후엔 제제. 저녁엔 피르미누나 너.
 
 105. CAIO: A senhora já organizou tudo em dez segundos.
-    카이우: 10초 만에 다 정하셨네요.
+    카이우: 10초 만에 다 짜셨네요.
 
 106. BIA: Caio, espera. Antes de você ir.
     비아: 카이우, 잠깐요. 가기 전에요.
@@ -346,7 +346,7 @@
     카이우: 시간요? 뭐 하려고요?
 
 110. BIA: A sala de informática da escola. Doze computadores. Seis não ligam.
-    비아: 학교 컴퓨터실요. 컴퓨터 열두 대. 여섯 대가 안 켜져요.
+    비아: 학교 컴퓨터실이요. 컴퓨터 열두 대. 여섯 대가 안 켜져요.
 
 111. CAIO: Ah. Computador. Claro. É serviço.
     카이우: 아. 컴퓨터. 그렇죠. 일이네요.

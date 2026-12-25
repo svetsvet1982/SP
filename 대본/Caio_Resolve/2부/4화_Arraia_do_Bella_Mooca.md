@@ -11,7 +11,7 @@
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내.
 > - 언어 메모: 지역 어휘 차이 — 상파울루의 「canjica」(흰 옥수수 우유죽) = 북동부의 「mungunzá」, 북동부의 「canjica」 = 상파울루의 「curau」. 콰드릴랴(quadrilha) 구령 「Anarriê!」「Balancê!」「Olha a chuva! — É mentira!」(프랑스어 기원).
 > - 이번 화의 복선 설치: Firmino의 향수(캄피나그란지 São João)(→4부 2화 13월급 사용처) · Rodrigo 「Meu amigo do alambique」(→4부 4화 투자클럽의 '친구 네트워크') · 축제 사진 속 휴대폰만 보는 Jeff(→2부 7화) · Vera-Aldo '시골 결혼식' 짝(→4부 3화 비밀 산타)
-> - 이번 화 회수: 1부 5화 Neide 「Tem novela às nove」(축제 일정 충돌 개그) · 2부 1화 Vera의 규약과 마음
+> - 이번 화 회수: 2부 1화 Vera의 규약과 마음
 > - 사실 확인 메모: 2025년 메탄올 중독 사건의 피해 규모·당국 권고 사항은 대본에서 수치 없이 「teve gente que morreu, gente que ficou cega」 수준으로만 언급. 주류 정식 등록 표시 방식은 집필 시점 재확인.
 
 ---
@@ -112,7 +112,7 @@
     피르미누: 한 달 내내 축제야. 밤새 포호. 온 도시가 춤춰.
 
 32. CAIO: O senhor sente falta?
-    카이우: 그립으세요?
+    카이우: 그리우세요?
 
 33. FIRMINO: Todo junho. Faz sete anos que eu não vou. A passagem é cara.
     피르미누: 6월마다요. 안 간 지 7년 됐어요. 차표가 비싸서요.
@@ -138,8 +138,8 @@
 40. CAIO: A senhora fala francês, Dona Vera?
     카이우: 프랑스어 하세요, 베라 여사님?
 
-41. VERA: Eu dançava quadrilha no colégio de freiras. Sessenta e oito.
-    베라: 수녀원 학교에서 콰드릴랴를 췄어요. 68년도에.
+41. VERA: Eu dançava quadrilha no colégio de freiras. Setenta e oito.
+    베라: 수녀원 학교에서 콰드릴랴를 췄어요. 78년도에.
 
 42. ALDO: Vera dançando quadrilha? Isso eu pago pra ver.
     알두: 베라가 콰드릴랴를? 그건 돈 내고라도 봐야겠다.
@@ -235,7 +235,7 @@
     카이우: 즉, 제 책임이네요.
 
 73. VERA: Ou seja, sua, síndico.
-    베라: 즉, 당신 책임이죠, 관리인님.
+    베라: 즉, 관리인님 책임이죠.
 
 74. RODRIGO: Vocês tão exagerando. Meu amigo é gente boa.
     호드리구: 다들 오버야. 내 친구 좋은 사람이야.
@@ -295,7 +295,7 @@
     네이지: 포도 주스 켄탕. 생강이랑 정향 넣고. 알코올 없이.
 
 93. DUDA: Eu tenho catorze, vó. Não sou criança.
-    두다: 저 열네 살이야, 할머니. 애 아니야.
+    두다: 나 열네 살이야, 할머니. 애 아니야.
 
 94. NEIDE: Pra cachaça, até os dezoito você é criança.
     네이지: 카샤사엔 열여덟 살까진 애야.
@@ -382,4 +382,4 @@
 
 ## 다음 화 예고
 
-2부 5화 — «Seis por um»(6일 일하고 하루 쉬고) — Bar do Tonhão에서 6x1 근무제 논쟁이 붙는다. 마트에 취직한 Osvaldo는 "일요일이 두 번이면 아이를 볼 수 있다", 바 사장 Tonhão은 "그러면 문 닫는다". 그리고 Jeff는 말한다. "난 쉬는 날이 없어. 쉬면 손해야."
+2부 5화 — «Seis por um»(6일 일하고 하루 쉬고) — Bar do Tonhão에서 6x1 근무제 논쟁이 붙는다. 마트에 취직한 Osvaldo는 "이틀을 쉬면 하루는 아들과 보낼 수 있다", 바 사장 Tonhão은 "그러면 문 닫는다". 그리고 Jeff는 말한다. "난 쉬는 날이 없어. 쉬면 손해야."

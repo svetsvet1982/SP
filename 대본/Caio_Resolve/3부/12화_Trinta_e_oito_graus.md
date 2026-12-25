@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 12화 · 서사 기능: 기후 적응 · Vera가 처음으로 카이우 안을 공개 지지 · 카이우-Bia 진전
-> - 배경: 경비실(목요일 오후 3시) → 정전된 건물 복도·전기실(저녁 7시) → 지하 차고 긴급 총회(금요일 저녁) → 옥상 흰 페인트칠(토요일 새벽 5시), 11월 중순
+> - 배경: 경비실(목요일 오후 3시) → 정전된 건물 복도·전기실(저녁 7시) → 지하 차고 긴급 총회(금요일 저녁) → 옥상 흰 페인트칠(토요일 새벽 5시), 11월 중순(11/12 목요일~11/14 토요일)
 > - 등장인물: Caio, Seu Firmino, Eletricista(전기 기사 Seu Toninho·가상), Dona Zezé, Bia, Duda, Dona Vera, Seu Osvaldo, Jeff, Seu Aldo
 > - 반영 현안: H25 (폭염·기후 적응·노후 건물 전력 용량) · 부차: 냉방 없는 공립학교, 옥상 흰색 도장(쿨루프)
 > - 난이도: B1+ · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -158,7 +158,7 @@
     제제: 카이우... 나 몸이 안 좋아. 집이 오븐 같아.
 
 47. CAIO: Dona Zezé! Senta. Firmino, água gelada!
-    카이우: 제제 할머니! 앉으세요. 피르미누, 찬물요!
+    카이우: 제제 할머니! 앉으세요. 피르미누, 찬물이요!
 
 48. ZEZÉ: Eu moro no quarto andar. De frente pro sol da tarde.
     제제: 난 4층 살잖아. 오후 해 정면으로.
@@ -209,7 +209,7 @@
     비아: 그리고 그 선풍기 공기청정기 있어요? 연기 때 만든 거요?
 
 64. CAIO: Tenho. Com o filtro, não. Mas com gelo na frente, refresca.
-    카이우: 있어요. 필터 말고요. 근데 앞에 얼음 놓으면 시원해져요.
+    카이우: 있어요. 필터는 없지만요. 앞에 얼음 놓으면 시원해져요.
 
 65. DUDA: Ventilador com gelo? Isso funciona?
     두다: 얼음 놓은 선풍기? 그게 돼?
@@ -227,12 +227,12 @@
     알두: 데리러 올 필요 없어. 벌써 내려가는 중이야. 천천히. 거북이처럼.
 
 70. BIA: Seu Aldo! O senhor desceu três andares de bengala?
-    비아: 알두 어르신! 지팡이로 3층을 내려오셨어요?
+    비아: 알두 어르신! 지팡이 짚고 세 층을 내려오셨어요?
 
-71. ALDO: Desci. O Corrente do Bom Dia mandou mensagem: "Sala fresca no salão."
+71. ALDO: Desci. A Corrente do Bom Dia mandou mensagem: "Sala fresca no salão."
     알두: 내려왔지. 아침 인사 릴레이에 메시지 왔어: "연회실에 시원한 방."
 
-72. ZEZÉ: Foi eu que mandei. Em letra maiúscula.
+72. ZEZÉ: Fui eu que mandei. Em letra maiúscula.
     제제: 내가 보냈어. 대문자로.
 
 73. CAIO: Bia, você fica? Pra ajudar na sala fresca?
@@ -241,8 +241,8 @@
 74. BIA: Eu fico. Mas amanhã você me conta como vai resolver esse prédio.
     비아: 있을게요. 근데 내일 이 건물 어떻게 해결할지 말해 줘요.
 
-75. CAIO: Amanhã tem assembleia extraordinária. Na garagem. É o único lugar fresco.
-    카이우: 내일 임시 총회가 있어요. 차고에서요. 유일하게 서늘한 곳이에요.
+75. CAIO: Amanhã tem assembleia extraordinária. Na garagem. Lá embaixo é mais fresco.
+    카이우: 내일 임시 총회가 있어요. 차고에서요. 거긴 지하라 더 서늘해요.
 
 76. VERA: Eu já convoquei. Pelo grupo. Com as assinaturas. Está tudo conforme o regimento.
     베라: 제가 이미 소집했어요. 단톡방으로. 서명까지 받아서요. 다 규약대로예요.
@@ -347,7 +347,7 @@
     카이우: 열 시면 벌써 35도야. 칠을 못 해.
 
 110. BIA: Bom dia, pintores. Trouxe café gelado. E mais um rolo de pintura.
-    비아: 좋은 아침, 페인트공들. 아이스커피 가져왔어요. 롤러 하나 더하고요.
+    비아: 좋은 아침, 페인트공들. 아이스커피 가져왔어요. 롤러도 하나 더요.
 
 111. JEFF: A professora veio pintar telhado num sábado? Às cinco da manhã?
     제프: 선생님이 토요일에 옥상 칠하러 오셨어요? 새벽 다섯 시에?
@@ -365,10 +365,10 @@
     카이우: 있었죠. 오늘이 첫날이에요.
 
 116. BIA: Essa é a sua folga? Pintar telhado às cinco da manhã?
-    비아: 이게 당신 휴가예요? 새벽 다섯 시에 옥상 칠하기?
+    비아: 이게 카이우 휴가예요? 새벽 다섯 시에 옥상 칠하기?
 
 117. CAIO: É. Com você aqui, é folga.
-    카이우: 네. 당신이 여기 있으니까 휴가예요.
+    카이우: 네. 비아가 여기 있으니까 휴가예요.
 
 118. JEFF: Mano. Eu tô ouvindo. Eu tô bem aqui do lado.
     제프: 형. 다 들려. 나 바로 옆에 있어.

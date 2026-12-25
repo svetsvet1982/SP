@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 6화 · 서사 기능: 독립 에피소드 · Neide 아크 시작
-> - 배경: Poupatempo(시민 민원센터) 대기 줄 → 2층 Neide 집 거실 → 경비실, 4월 초 월요일 오전~오후
+> - 배경: Poupatempo(시민 민원센터) 대기 줄 → 2층 Neide 집 거실(Aldo·Firmino 방문), 4월 초 월요일(4월 6일) 오전~오후
 > - 등장인물: Caio, Dona Neide, Atendente(Poupatempo 직원·가상), Seu Aldo, Seu Firmino
 > - 반영 현안: H04 (INSS 연금 무단 공제) · H12 (신분증 CIN 전환·gov.br 등급)
 > - 난이도: B1− · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -59,10 +59,10 @@
 14. CAIO: E quando fica pronta?
     카이우: 언제 나와요?
 
-15. ATENDENTE: Em alguns dias. Chega uma mensagem. A digital fica no celular também.
+15. ATENDENTE: Em alguns dias. Chega uma mensagem. A versão digital fica no celular também.
     직원: 며칠 후에요. 문자가 갈 거예요. 휴대폰에 디지털 버전도 생겨요.
 
-16. CAIO: Agora, o seu gov.br, mãe. Ela tá no nível bronze.
+16. CAIO: Agora, o seu gov.br, mãe. Tá no nível bronze.
     카이우: 이제 엄마 gov.br요. 동색 등급이에요.
 
 17. NEIDE: Bronze. Igual medalha de terceiro lugar.
@@ -191,8 +191,8 @@
 58. CAIO: Essa é a minha cara normal. Cara de segunda-feira.
     카이우: 이게 제 평소 얼굴이에요. 월요일 얼굴.
 
-59. NEIDE: Sábado foi o golpe do Pix. Hoje isso. Eu tô ficando velha, filho.
-    네이지: 토요일엔 픽스 사기. 오늘은 이거. 나 늙어 가나 봐, 아들.
+59. NEIDE: Mês passado foi o golpe do Pix. Hoje isso. Eu tô ficando velha, filho.
+    네이지: 지난달엔 픽스 사기. 오늘은 이거. 나 늙어 가나 봐, 아들.
 
 60. ALDO: Licença! A porta tava aberta. Neide, trouxe o pote do bolo.
     알두: 실례! 문이 열려 있더라. 네이지, 케이크 그릇 가져왔어.

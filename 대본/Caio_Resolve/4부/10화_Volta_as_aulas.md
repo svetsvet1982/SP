@@ -58,13 +58,13 @@
     카이우: 차는?
 
 14. RODRIGO: Vendi também. Os seis mil e duzentos. Já devolvi trinta e oito dos quarenta.
-    호드리구: 그것도 팔았어. 6,200. 40명 중 38명한테 벌써 돌려줬어.
+    호드리구: 그것도 팔았어. 보너스 6,200 말이야. 40명 중 38명한테 벌써 돌려줬어.
 
 15. NEIDE: E os outros dois?
     네이지: 나머지 두 명은?
 
 16. RODRIGO: Não atendem. Bloquearam meu número. Eu deixo guardado. Pra quando quiserem.
-    호드리구: 전화를 안 받아요. 제 번호를 차단했어요. 따로 보관해 둘게요. 원할 때를 위해서.
+    호드리구: 전화를 안 받아요. 제 번호를 차단했어요. 따로 보관해 둘게요. 원할 때 드리려고요.
 
 17. OSVALDO: Síndico, posso falar uma coisa? A lista de material do Davi chegou.
     오스발두: 관리인님, 한마디 해도 돼요? 다비 학용품 목록이 왔어요.
@@ -78,7 +78,7 @@
 20. NEIDE: Seiscentos? Pra criança de onze anos?
     네이지: 600? 열한 살 애한테?
 
-21. OSVALDO: Ele mudou pro sexto ano. Agora tem dez matérias. Dez cadernos.
+21. OSVALDO: Ele passou pro sexto ano. Agora tem dez matérias. Dez cadernos.
     오스발두: 6학년으로 올라갔어요. 이제 과목이 열 개예요. 공책 열 권.
 
 22. DAVI: E um dicionário. E uma calculadora. E uma flauta.
@@ -94,7 +94,7 @@
     두다: 줄게. 사전도. 나 두 개 있어. 하나는 아빠 거. 한 번도 안 펼친.
 
 26. OSVALDO: Olha a lista: "Dez cadernos, dicionário, calculadora, flauta, régua, compasso, tesoura, cola, lápis de cor, mochila."
-    오스발두: 목록 보세요: "공책 10, 사전, 계산기, 리코더, 자, 컴퍼스, 가위, 풀, 색연필, 가방."
+    오스발두: 목록 보세요: "공책 10권, 사전, 계산기, 리코더, 자, 컴퍼스, 가위, 풀, 색연필, 가방."
 
 27. CAIO: Mãe, e se a gente fizer uma caixa? No salão. De troca.
     카이우: 엄마, 상자를 하나 만들면 어때요? 연회실에요. 나눔 상자요.
@@ -141,8 +141,8 @@
 41. DUDA: Tio, por que a professora Bia não veio no almoço?
     두다: 삼촌, 비아 선생님은 왜 점심에 안 왔어?
 
-42. CAIO: Hoje é a atribuição de aulas. Ela vai saber em qual escola trabalha esse ano.
-    카이우: 오늘 수업 배정 날이야. 올해 어느 학교에서 일할지 알게 돼.
+42. CAIO: Ela tá nervosa. Amanhã sai o resultado da atribuição de aulas.
+    카이우: 긴장해서 그래. 내일 수업 배정 결과가 나오거든.
 
 43. DUDA: Como assim? Ela não fica na nossa escola?
     두다: 무슨 말이야? 우리 학교에 안 남아?
@@ -162,14 +162,14 @@
 48. CAIO: Eu sei.
     카이우: 알아.
 
-49. NEIDE: Caio, o celular. É ela.
-    네이지: 카이우, 휴대폰. 비아야.
+49. NEIDE: Caio, trouxe sua janta. O celular tá tocando. É ela.
+    네이지: 카이우, 저녁 가져왔어. 휴대폰 울린다. 비아야.
 
 50. BIA: Caio. Posso passar aí? Agora?
     비아: 카이우. 거기 가도 돼요? 지금요?
 
-51. CAIO: Pode. Tô em casa. Já em casa.
-    카이우: 그럼요. 집이에요. 이미 집이에요.
+51. CAIO: Pode. Tô em casa. Te espero.
+    카이우: 그럼요. 집이에요. 기다릴게요.
 
 52. BIA: Doze aulas. Só doze. Numa escola do Grajaú.
     비아: 12시간이요. 딱 12시간. 그라자우에 있는 학교에서요.
@@ -189,8 +189,8 @@
 57. CAIO: Menos da metade...
     카이우: 절반도 안 된다니...
 
-58. BIA: Sete anos. Sete anos de temporária. E todo janeiro eu volto pro começo da fila.
-    비아: 7년이에요. 7년째 임시직. 매년 1월이면 줄 맨 앞으로 다시 돌아가요.
+58. BIA: Sete anos. Sete anos de temporária. E todo janeiro eu volto pra estaca zero.
+    비아: 7년이에요. 7년째 임시직. 그리고 매년 1월이면 원점으로 돌아가요.
 
 59. CAIO: E o concurso? Pra virar efetiva?
     카이우: 공채 시험은요? 정규직 되려면요?
@@ -220,7 +220,7 @@
     카이우: 알았어요.
 
 68. BIA: Eu sei que você quer. Abrir a caixa vermelha e consertar a minha vida.
-    비아: 당신이 그러고 싶은 거 알아요. 빨간 상자 열어서 내 인생을 고치고 싶은 거.
+    비아: 카이우가 그러고 싶은 거 알아요. 빨간 공구함 열어서 내 인생을 고치고 싶은 거.
 
 69. CAIO: Quero. Muito.
     카이우: 그래요. 엄청.
@@ -253,16 +253,16 @@
     비아: 그리고 나아지고 있었어요. 상담. "아니요". 전부요.
 
 79. CAIO: Você ainda tá melhorando. Isso ninguém atribui. Nem tira.
-    카이우: 당신은 여전히 나아지고 있어요. 그건 아무도 배정하지도 빼앗지도 못해요.
+    카이우: 비아는 여전히 나아지고 있어요. 그건 아무도 배정하지도 빼앗지도 못해요.
 
 80. BIA: Isso foi uma tentativa de conserto?
     비아: 그거 고치려는 시도였어요?
 
 81. CAIO: Foi. Desculpa. Escapou.
-    카이우: 그랬네요. 미안해요. 새어 나왔어요.
+    카이우: 그랬네요. 미안해요. 나도 모르게 나왔어요.
 
 82. BIA: Tá perdoado. Foi um conserto bom.
-    비아: 용서할게요. 좋은 고침이었어요.
+    비아: 용서할게요. 괜찮은 수리였어요.
 
 83. DUDA: Primeiro dia de aula. Seis e cinquenta. Tio, você não precisava me trazer.
     두다: 개학 첫날. 6시 50분. 삼촌, 안 데려다줘도 됐는데.
@@ -291,8 +291,8 @@
 91. DUDA: Do Grajaú? Às seis e cinquenta?
     두다: 그라자우에서요? 6시 50분에요?
 
-92. BIA: Minha aula nova é à tarde. Dá tempo. Uma hora e meia de ônibus. Valeu.
-    비아: 새 학교 수업은 오후에만 있어. 시간 돼. 버스로 한 시간 반. 그럴 가치 있었어.
+92. BIA: Minha aula é à tarde. Dá tempo. Hora e meia de ônibus. Valeu a pena.
+    비아: 내 수업은 오후야. 시간 돼. 버스로 한 시간 반. 올 만했어.
 
 93. DUDA: Você não vai mais ser minha professora?
     두다: 이제 제 선생님 아니에요?

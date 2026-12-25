@@ -19,16 +19,16 @@
 ## 대본
 
 01. CIDA: Olha só quem apareceu! Meu filho e o Caio. Num sábado.
-    시다: 누가 왔나 봐! 우리 아들이랑 카이우. 토요일에.
+    시다: 아니 이게 누구야! 우리 아들이랑 카이우. 토요일에.
 
 02. CAIO: Boa tarde, Dona Cida. Tudo bem?
     카이우: 안녕하세요, 시다 아주머니. 잘 지내셨어요?
 
 03. CIDA: Tudo ótimo. Senta aí, que eu termino a escova da Dona Fátima.
-    시다: 아주 좋아. 거기 앉아, 파치마 여사 드라이 끝내고.
+    시다: 아주 좋지. 거기 앉아 있어, 파치마 여사 드라이 마저 끝내고.
 
 04. CLIENTE: Esse é o Jefferson? Nossa, como cresceu. Lembro dele pequenininho.
-    손님: 얘가 제페르송이야? 세상에, 많이 컸네. 쪼끄말 때 기억나는데.
+    손님: 얘가 제페르송이야? 세상에, 많이 컸네. 쪼끄마할 때 기억나는데.
 
 05. JEFF: Boa tarde, Dona Fátima.
     제프: 안녕하세요, 파치마 아주머니.
@@ -136,7 +136,7 @@
     시다: 아닌 거 알아. 그래서 무서운 거야. 널 사랑하니까.
 
 40. JEFF: Desculpa, mãe. Eu menti pra todo mundo.
-    제프: 미안해, 엄마. 다들한테 거짓말했어.
+    제프: 미안해, 엄마. 모두한테 거짓말했어.
 
 41. CIDA: Pra mim também. "Tá tudo bem, mãe." Todo áudio.
     시다: 나한테도. "다 괜찮아, 엄마." 음성 메시지마다.
@@ -165,7 +165,7 @@
 49. CIDA: A Neide? Vindo de metrô até Itaquera? Com sessenta e três anos?
     시다: 네이지가? 지하철 타고 이타케라까지? 예순셋에?
 
-50. CAIO: Linha Vermelha inteira. Ela disse que não perde essa conversa.
+50. CAIO: Até o fim da Linha Vermelha. Ela disse que não perde essa conversa.
     카이우: 빨간 노선 끝까지요. 이 대화는 절대 못 놓친대요.
 
 51. NEIDE: Cida! Que saudade, mulher!
@@ -204,11 +204,11 @@
 62. CAIO: Terceiro: cartão de crédito, rotativo. Quatro mil e cem. Crescendo.
     카이우: 셋째: 신용카드, 리볼빙. 4,100. 계속 늘고 있어요.
 
-63. CAIO: Quarto: aluguel atrasado. Dois mil e duzentos.
-    카이우: 넷째: 밀린 월세. 2,200.
+63. CAIO: Quarto: aluguel atrasado, dois meses. Dois mil e duzentos, com multa.
+    카이우: 넷째: 밀린 월세, 두 달 치. 연체료 포함 2,200.
 
-64. CAIO: Quinto: parcelas da moto. Mil e oitocentos.
-    카이우: 다섯째: 오토바이 할부. 1,800.
+64. CAIO: Quinto: moto, o que falta pagar. Mil e oitocentos.
+    카이우: 다섯째: 오토바이 할부 잔액. 1,800.
 
 65. CAIO: Sexto: o Marquinhos. Dois mil e trezentos. Vinte por cento ao mês.
     카이우: 여섯째: 마르키뉴스. 2,300. 매달 20퍼센트.
@@ -310,7 +310,7 @@
     카이우: 도박 광고가 법 광고보다 돈을 더 많이 내니까.
 
 98. CAIO: Segunda eu vou com você no Procon. Eles ajudam a pedir.
-    카이우: 월요일에 소비자보호원에 같이 가자. 신청을 도와줘.
+    카이우: 월요일에 소비자보호원에 같이 가자. 거기서 신청하는 걸 도와주거든.
 
 99. CIDA: E a aposta? Quem garante que ele não volta?
     시다: 그럼 도박은? 다시 안 한다는 걸 누가 보장해?
@@ -328,7 +328,7 @@
     시다: 매달. 내 네일 탁자에서.
 
 104. JEFF: Combinado. Todo mês.
-    제프: 약속해. 매달.
+    제프: 좋아. 매달.
 
 105. NEIDE: E tem mais uma coisa. Que eu nunca contei pro Caio.
     네이지: 그리고 하나 더 있어. 카이우한테 한 번도 말 안 한 거.
@@ -343,7 +343,7 @@
     카이우: 엄마가요? 신용불량이요?
 
 109. NEIDE: Seu pai foi embora. Deixou três carnês de loja no meu nome.
-    네이지: 네 아빠가 떠났지. 내 이름으로 된 가게 할부 고지서 세 장을 남기고.
+    네이지: 네 아빠가 떠났지. 내 이름으로 된 가게 할부금 세 건을 남기고.
 
 110. NEIDE: Eu tinha uma máquina de costura nova. Levaram ela. Pela dívida.
     네이지: 새 재봉틀이 있었어. 빚 때문에 가져가 버렸지.
@@ -357,7 +357,7 @@
 113. JEFF: Dona Neide...
     제프: 네이지 아주머니...
 
-114. NEIDE: Por isso eu vim de Itaquera de metrô, Jefferson. Dá pra sair. Eu saí.
+114. NEIDE: Por isso eu vim de metrô até Itaquera, Jefferson. Dá pra sair. Eu saí.
     네이지: 그래서 지하철 타고 이타케라까지 온 거야, 제페르송. 빠져나올 수 있어. 난 빠져나왔어.
 
 115. CIDA: Viu, filho? Duas mães. Uma de cada lado. Não tem como fugir.

@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 7화 · 서사 기능: 2부 중심 사건 폭로 · 카이우-Jeff 첫 갈등
-> - 배경: 경비실(밤 10시) → 카이우 집 부엌 식탁(밤 10시 반~11시 반) → 경비실(자정, Firmino 야근 대타) → 문 닫힌 Bar do Tonhão 앞 인도(새벽 1시), 7월 중순 목요일
+> - 배경: 경비실(밤 10시) → 카이우 집 부엌 식탁(밤 10시 반~11시 반) → 경비실(자정 무렵~새벽 1시, Firmino 야근 대타) → 문 닫힌 Bar do Tonhão 앞 인도(새벽 1시), 7월 중순 목요일
 > - 등장인물: Caio, Jeff, Seu Firmino, Dona Neide
 > - 반영 현안: H16 (온라인 도박 중독 · 대출 돌려막기 · 사채) · 부차: H36(신용불량 직전)
 > - 난이도: B1 · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
@@ -100,8 +100,8 @@
 27. JEFF: Tá bom. Toma. Olha. Pode olhar tudo.
     제프: 알았어. 자. 봐. 다 봐도 돼.
 
-28. CAIO: Empréstimo pessoal. Dois mil. Em abril.
-    카이우: 개인 대출. 2천. 4월.
+28. CAIO: Empréstimo pessoal. Dois mil. Em maio.
+    카이우: 개인 대출. 2천. 5월.
 
 29. JEFF: Foi pra pagar o celular roubado. Lembra?
     제프: 털린 휴대폰 갚으려고. 기억나?
@@ -206,7 +206,7 @@
     카이우: 그럼 도박하니까 됐어?
 
 63. JEFF: Não deu. Pronto. Não deu. Você queria ouvir isso?
-    제프: 안 됐어. 됐냐. 안 됐다고. 그 말 듣고 싶었어?
+    제프: 안 됐어. 그래, 안 됐다고. 그 말 듣고 싶었어?
 
 64. CAIO: Eu queria que você não precisasse dizer isso.
     카이우: 네가 그 말을 할 필요가 없었으면 했지.
@@ -262,8 +262,8 @@
 81. FIRMINO: Ele saiu de moto. Rápido demais. Sem fechar o capacete.
     피르미누: 오토바이 타고 나갔어요. 너무 빨리요. 헬멧도 안 잠그고요.
 
-82. CAIO: Firmino? O senhor ainda tá aqui? Hoje é dia do remoto.
-    카이우: 피르미누? 아직 계세요? 오늘은 원격 경비 날이잖아요.
+82. CAIO: Firmino? O senhor ainda tá aqui? De noite é o remoto.
+    카이우: 피르미누? 아직 계세요? 밤엔 원격 경비잖아요.
 
 83. FIRMINO: A central caiu. Eu fiquei até voltar. E ouvi a briga pela janela.
     피르미누: 관제센터가 다운됐어요. 복구될 때까지 남았죠. 창문으로 싸우는 소리 들었어요.
@@ -304,7 +304,7 @@
 95. NEIDE: Caio? Eu ouvi. O Jefferson foi embora?
     네이지: 카이우? 들었어. 제페르송 갔니?
 
-96. CAIO: Foi, mãe. Brigado comigo.
+96. CAIO: Foi, mãe. Brigou comigo.
     카이우: 갔어요, 엄마. 저랑 싸우고요.
 
 97. NEIDE: Você não emprestou o dinheiro.
@@ -332,7 +332,7 @@
     피르미누: 찾아보세요. 기술 담당이시잖아요.
 
 105. CAIO: Tem o CAPS, do SUS. Atende problema com jogo. E tem grupo de apoio.
-    카이우: 보건소 산하 정신건강센터가 있어요. 도박 문제도 봐 준대요. 자조 모임도 있고요.
+    카이우: SUS 정신건강센터, CAPS가 있어요. 도박 문제도 봐 준대요. 자조 모임도 있고요.
 
 106. NEIDE: Então vai atrás dele. Agora. Antes que ele faça besteira.
     네이지: 그럼 쫓아가. 지금. 걔가 사고 치기 전에.
@@ -359,7 +359,7 @@
     카이우: 규칙엔 바가 열려 있어야 한다는 말 없잖아.
 
 114. JEFF: Desculpa, mano. Eu menti pra você. O mês todo.
-    제프: 미안해, 형. 너한테 거짓말했어. 한 달 내내.
+    제프: 미안해, 형. 형한테 거짓말했어. 한 달 내내.
 
 115. CAIO: Eu sei. Eu também gritei. Desculpa.
     카이우: 알아. 나도 소리 질렀어. 미안.

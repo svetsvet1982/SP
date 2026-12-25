@@ -5,7 +5,7 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 12화 · 서사 기능: 축제와 공존 협상 · Marisol의 첫 '자기 일' · Marcelo 귀향
 > - 배경: 경비실(카니발 토요일 오전) → 건물 앞 인도(블록 주최자와 협상) → 골목 행렬(오후 2시~4시) → 3층 Aldo 집 창가·건물 현관 → 청소된 골목(저녁), 2월 6일 토요일
-> - 등장인물: Caio, Seu Osvaldo, Dona Vera, Fafá(동네 블록 'Saudade da Mooca' 주최자·가상), Lu, Marisol, Bia, Seu Aldo, Marcelo, Jeff, Davi, Seu Firmino
+> - 등장인물: Caio, Seu Osvaldo, Dona Vera, Fafá(동네 블록 'Saudade da Mooca' 주최자·가상), Lu, Marisol, Bia, Tonhão, Seu Aldo, Marcelo, Jeff, Davi, Seu Firmino
 > - 반영 현안: 부차 H33(도시 공공 공간의 공존) · 거리 카니발 운영(블록 등록·공인 노점·쓰레기·소음) · H02(이주민의 MEI 창업)
 > - 난이도: B2 · 턴 수: 120 (도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내.
@@ -34,14 +34,14 @@
 05. FIRMINO: Tá no site da prefeitura. Percurso oficial. Com mapa.
     피르미누: 시청 사이트에 있어요. 공식 경로요. 지도까지요.
 
-06. OSVALDO: Síndico, eu trabalho hoje. Até as dez. E o Davi fica sozinho com barulho?
-    오스발두: 관리인님, 저 오늘 일해요. 열 시까지요. 다비는 소음 속에 혼자 있어요?
+06. OSVALDO: Síndico, eu trabalho hoje. Até as seis. E o Davi fica sozinho com barulho?
+    오스발두: 관리인님, 저 오늘 일해요. 여섯 시까지요. 다비는 소음 속에 혼자 있어요?
 
 07. CAIO: O Davi fica com a minha mãe, Seu Osvaldo. Como sempre.
     카이우: 다비는 우리 엄마랑 있어요, 오스발두 씨. 늘 그렇듯이요.
 
 08. OSVALDO: E o lixo? Ano passado, outro bloco deixou a calçada cheia de lata.
-    오스발두: 쓰레기는요? 작년에 다른 블록이 인도를 캔으로 가득 채웠어요.
+    오스발두: 쓰레기는요? 작년에 다른 블록이 인도에 캔을 잔뜩 버리고 갔어요.
 
 09. VERA: E o xixi. Na nossa parede. Eu fotografei. Pasta seis.
     베라: 그리고 소변. 우리 벽에요. 사진 찍어 놨어요. 여섯 번째 서류철.
@@ -94,7 +94,7 @@
 25. FIRMINO: Eu fico. Hora extra, visse? Mas eu fico.
     피르미누: 제가 있을게요. 연장 근무죠, 아시겠죠? 근데 있을게요.
 
-26. FAFÁ: Banheiro aberto? Isso é um presente pra bloco.
+26. FAFÁ: Banheiro aberto? Isso é um presente pro bloco.
     파파: 화장실 개방이요? 블록한텐 선물이네요.
 
 27. VERA: Não é presente. É troca. Vocês passam às duas. Não às dez da noite.
@@ -178,8 +178,8 @@
 53. FAFÁ: Pro Carnaval do ano que vem. Ou pro ensaio de junho. Eu pago. Por peça.
     파파: 내년 카니발까지요. 아니면 6월 연습 때까지. 돈은 드려요. 한 벌당.
 
-54. MARISOL: Eu... nunca costurei por encomenda pra mim. Só pros outros. Pro patrão.
-    마리솔: 저... 저를 위해 주문 받은 적이 없어요. 남을 위해서만요. 사장을 위해서요.
+54. MARISOL: Pra mim, só o vestido amarelo. Encomenda minha, nunca. Só pro patrão.
+    마리솔: 저를 위해 만든 건 노란 원피스뿐이에요. 제 이름으로 주문받은 적은 없어요. 사장을 위해서만요.
 
 55. LU: Agora é pra você. O dinheiro é seu.
     루: 이젠 너를 위한 거야. 돈도 네 거고.
@@ -191,7 +191,7 @@
     루: 카이우한테 물어봐. 드디어 돈 받는 법을 배웠거든.
 
 58. CAIO: Tecido, linha, horas de trabalho. E um lucro. Faz a conta. Igual o pastelzinho.
-    카이우: 원단, 실, 작업 시간. 그리고 이익. 계산해 봐요. 파스텔지뉴처럼요.
+    카이우: 원단, 실, 작업 시간. 그리고 이익. 계산해 봐요. 미니 파스텔 값 정할 때처럼요.
 
 59. MARISOL: Oitenta reais cada. É muito?
     마리솔: 한 벌에 80헤알. 많아요?
@@ -227,7 +227,7 @@
     비아: 카이우! 왔어요. 그건 무슨 의상이에요?
 
 70. CAIO: De síndico. Com o avental da minha mãe. E uma prancheta.
-    카이우: 관리인이요. 엄마가 만든 앞치마에. 클립보드까지.
+    카이우: 관리인이요. 엄마 앞치마에. 클립보드까지.
 
 71. BIA: Você não tem outra fantasia? Que não seja você mesmo?
     비아: 다른 의상은 없어요? 자기 자신 말고?
@@ -236,7 +236,7 @@
     카이우: 이게 제일 어려워요. 나로 사는 게 일이에요.
 
 73. BIA: E a minha? Eu vim de professora de cabelo colorido.
-    비아: 그럼 내 거는요? 전 머리 염색한 선생님으로 왔어요.
+    비아: 그럼 내 거는요? 난 머리 염색한 선생님으로 왔어요.
 
 74. CAIO: Você tá linda. Sem piada.
     카이우: 예뻐요. 농담 아니에요.
@@ -250,11 +250,11 @@
 77. JEFF: Tonhão, você fecha segunda. Não sábado.
     제프: 토냥, 아저씨는 월요일에 닫잖아요. 토요일 말고요.
 
-78. TONHÃO: Segunda de Carnaval eu fecho também. O Zé merece.
-    토냥: 카니발 월요일엔 나도 닫아. 제는 쉴 자격이 있지.
+78. TONHÃO: Segunda de Carnaval eu fecho, como sempre. O Zé merece.
+    토냥: 카니발 월요일엔 늘 그렇듯 닫지. 제도 쉬어야지.
 
-79. JEFF: Cento e oitenta e cinco dias, Tonhão. Sem apostar. Num Carnaval.
-    제프: 185일이에요, 토냥. 도박 안 한 지. 카니발에.
+79. JEFF: Cento e oitenta e seis dias, Tonhão. Sem apostar. Num Carnaval.
+    제프: 186일이에요, 토냥. 도박 안 한 지. 카니발에.
 
 80. TONHÃO: Então hoje é só samba. Sem odd.
     토냥: 그럼 오늘은 삼바만. 배당 없이.
@@ -308,7 +308,7 @@
     알두: 파우메이라스 거야. 안 벗어. 베라가 만들었어.
 
 97. VERA: Bem-vindo, Marcelo. O seu pai fala de você todo dia. No grupo do bom-dia.
-    베라: 어서 와요, 마르셀루 씨. 아버님이 매일 당신 얘기를 해요. 아침 인사 단톡방에서요.
+    베라: 어서 와요, 마르셀루 씨. 아버님이 매일 마르셀루 씨 얘기를 하세요. 아침 인사 단톡방에서요.
 
 98. MARCELO: Todo dia?
     마르셀루: 매일요?
@@ -383,4 +383,4 @@
 
 ## 다음 화 예고
 
-4부 13화 — «Quarta-feira de cinzas»(재의 수요일) — 카니발 다음 날, Renata의 전화. 은행이 'AI 시스템 감독 책임자'를 찾는다. 연봉은 해고 전의 두 배, 정규직. 자신을 잘랐던 바로 그 AI를 감독하는 자리. 그리고 Aldo가 묻는다. "공구함 바닥, 열어 봤니?"
+4부 13화 — «Quarta-feira de cinzas»(재의 수요일) — 카니발 다음 날, Renata의 전화. 은행이 'AI 시스템 감독 책임자'를 찾는다. 월급은 해고 전의 두 배가 넘고, 정규직. 자신을 잘랐던 바로 그 AI를 감독하는 자리. 그리고 Aldo가 묻는다. "공구함 바닥, 열어 봤니?"
