@@ -295,7 +295,7 @@
     엘레나: 그래요. 조합원이세요?
 
 88. COOPERADO: Há quarenta anos, com cinco hectares de café, e o seu Osvaldo é meu compadre de batismo.
-    조합원: 40년째요. 커피 5헥타르. 세우 오스발두는 내 아이 대부요.
+    조합원: 40년째요. 커피 5헥타르. 세우 오스발두와는 대부로 맺어진 사이요.
 
 89. HELENA: E o que o senhor acha da cooperativa hoje em dia?
     엘레나: 요즘 조합에 대해 어떻게 생각하세요?
