@@ -27,7 +27,7 @@
 ### O TURNO DA NOITE (야간 교대)
 
 01. NEUSA: Dona Helena, de uniforme e às dez da noite? Eu achei que fosse alguma visita perdida na fábrica.
-    네우자: 엘레나 대표님, 작업복 입고 밤 열 시에요? 공장에서 길 잃은 손님인 줄 알았어요.
+    네우자: 엘레나 대표님, 작업복 입고 밤 열 시예요? 공장에서 길 잃은 손님인 줄 알았어요.
 
 02. HELENA: Eu prometi passar um turno por semana na linha, e hoje resolvi que ia ser o da noite.
     엘레나: 매주 라인에서 한 교대씩 보내겠다고 약속했잖아요. 오늘은 야간조로 하기로 했어요.
@@ -39,13 +39,13 @@
     엘레나: 이러면 나아요?
 
 05. NEUSA: Agora está melhor, e a senhora até parece gente da casa.
-    네우자: 이제 나아요. 이제 좀 이 회사 사람 같네요.
+    네우자: 이제 됐어요. 좀 이 회사 사람 같네요.
 
 06. HELENA: Aqui na linha, me chama de você, Neusa, porque aqui eu sou só mais uma no turno.
     엘레나: 라인에선 그냥 편하게 불러요, 네우자. 여기선 나도 교대 근무자 중 한 명일 뿐이니까요.
 
 07. NEUSA: Não consigo, porque foram trinta anos chamando chefe de "senhora", mas eu vou tentar.
-    네우자: 못 하겠어요. 30년 동안 대표님한텐 "세뇨라"라고 했거든요. 그래도 노력해 볼게요.
+    네우자: 못 하겠어요. 30년 동안 윗사람한텐 "세뇨라"라고 했거든요. 그래도 노력해 볼게요.
 
 08. HELENA: E por que você trabalha no turno da noite, se você é a chefe da produção?
     엘레나: 근데 생산반장인데 왜 야간조에서 일해요?
@@ -118,7 +118,7 @@
 30. ROGÉRIO: Olha esta peça: esse canto devia ser reto, mas está dobrado para dentro.
     호제리우: 이 부품 보세요. 이 모서리는 곧아야 하는데, 안쪽으로 휘었죠.
 
-31. HELENA: É pouco, porque quase não dá para ver a diferença a olho nu.
+31. HELENA: É pouco. Quase não dá para ver a diferença a olho nu.
     엘레나: 조금이네요. 맨눈으로는 차이가 거의 안 보여요.
 
 32. ROGÉRIO: Para os olhos é pouco, mas para um freio de carro isso é perigoso.
@@ -133,8 +133,8 @@
 35. HELENA: Seis meses? E durante todo esse tempo ninguém fez nada?
     엘레나: 6개월이요? 그동안 아무도 아무것도 안 했어요?
 
-36. ROGÉRIO: Eu fiz, porque mandei relatório para a diretoria três vezes, e as três estão arquivadas.
-    호제리우: 저는 했어요. 경영진에 보고서를 세 번이나 보냈고, 세 개 다 보관돼 있어요.
+36. ROGÉRIO: Eu fiz: mandei relatório para a diretoria três vezes, e os três foram arquivados.
+    호제리우: 저는 했어요. 경영진에 보고서를 세 번이나 보냈는데, 세 건 다 서랍에 묻혔어요.
 
 37. HELENA: E o que foi que a diretoria respondeu?
     엘레나: 경영진은 뭐라고 답했어요?
@@ -173,7 +173,7 @@
     엘레나: 교대는 새벽 네 시까지니까 시간은 충분해요.
 
 49. KAUÃ: Desculpa atrapalhar... dona Neusa, a prensa dois parou de novo agora há pouco.
-    카우앙: 방해해서 죄송한데요... 도나 네우자, 2번 프레스가 방금 또 멈췄어요.
+    카우앙: 방해해서 죄송한데요... 네우자 반장님, 2번 프레스가 방금 또 멈췄어요.
 
 50. NEUSA: Kauã, vem cá, que essa aqui é a dona Helena, a presidente da empresa.
     네우자: 카우앙, 이리 와. 이분이 엘레나 대표님이셔. 회사 사장님.
@@ -187,7 +187,7 @@
     카우앙: 석 달 됐어요. SENAI(기술학교)에서 왔고, 여기가 제 첫 직장이에요.
 
 53. HELENA: Então hoje você vai aprender uma coisa comigo, e eu também vou aprender com você.
-    엘레나: 그럼 오늘 나한테 하나 배우게 될 거예요. 나도 당신한테 배울 거고요.
+    엘레나: 그럼 오늘 나한테 하나 배우게 될 거예요. 나도 카우앙한테 배울 거고요.
 
 54. HELENA: Chama-se "cinco porquês", e funciona assim: a gente pergunta "por quê" até chegar na raiz do problema.
     엘레나: "다섯 번의 왜"라는 건데, 문제의 뿌리에 닿을 때까지 "왜"를 계속 묻는 거예요.
@@ -228,8 +228,8 @@
 66. KAUÃ: Então quer dizer que a culpa não é nossa?
     카우앙: 그럼 우리 잘못이 아니라는 거예요?
 
-67. HELENA: Não, Kauã, vocês estão pagando por uma decisão que foi tomada numa sala de reunião.
-    엘레나: 아니에요, 카우앙. 여러분은 회의실에서 내려진 결정의 대가를 치르고 있는 거예요.
+67. HELENA: Não é, Kauã. Vocês estão pagando por uma decisão que foi tomada numa sala de reunião.
+    엘레나: 맞아요, 카우앙. 여러분은 회의실에서 내려진 결정의 대가를 치르고 있는 거예요.
 
 68. ROGÉRIO: Eu escrevi isso nos três relatórios, dona Helena, com essas mesmas palavras.
     호제리우: 세 번의 보고서에 다 그렇게 썼어요, 대표님. 바로 그 말 그대로요.
@@ -246,7 +246,7 @@
 72. HELENA: Três semanas é muito tempo para quem já está com a Solaris reclamando.
     엘레나: 3주는 솔라리스가 이미 불만을 제기한 마당에 너무 긴 시간이에요.
 
-73. NEUSA: Tem a ferramenta reserva, lá no fundo do almoxarifado, que ninguém mais lembra que existe.
+73. NEUSA: Tem uma ferramenta reserva, lá no fundo do almoxarifado, que ninguém mais lembra que existe.
     네우자: 예비 공구가 있어요. 자재 창고 안쪽에요. 그게 있다는 걸 이젠 아무도 기억 못 해요.
 
 74. HELENA: Uma reserva? E você acha que ela ainda funciona?
@@ -261,8 +261,8 @@
 77. ROGÉRIO: Sem passar pelo conselho?
     호제리우: 이사회를 거치지 않고요?
 
-78. HELENA: Oitenta mil é menos que uma multa da Solaris, então o conselho vai entender.
-    엘레나: 8만 헤알은 솔라리스 위약금 하나보다 적어요. 그러니 이사회도 이해할 거예요.
+78. HELENA: Dois temporários custam menos que uma multa da Solaris, então o conselho vai entender.
+    엘레나: 임시 정비공 둘은 솔라리스 위약금 한 번보다 싸요. 그러니 이사회도 이해할 거예요.
 
 79. NEUSA: O seu Marcelo nunca assinou nada aqui embaixo, dona Helena, nem uma vez sequer.
     네우자: 마르셀루 씨는 여기 아래서 한 번도 서명한 적이 없어요, 대표님. 단 한 번도요.
@@ -275,7 +275,7 @@
 81. KAUÃ: Dona Helena, posso mostrar uma ideia que eu tive? Talvez seja besteira, mas eu queria mostrar.
     카우앙: 엘레나 대표님, 제가 생각한 아이디어 하나 보여 드려도 돼요? 바보 같을 수도 있는데, 보여 드리고 싶어서요.
 
-82. HELENA: Aqui ninguém tem ideia besteira, Kauã, então pode mostrar sem medo.
+82. HELENA: Aqui não tem ideia boba, Kauã, então pode mostrar sem medo.
     엘레나: 여기엔 바보 같은 아이디어 없어요, 카우앙. 그러니까 겁내지 말고 보여 줘요.
 
 83. KAUÃ: Eu desenhei no meu caderno um gabarito simples, para testar cada peça logo na saída da prensa.
@@ -315,7 +315,7 @@
     카우앙: 정말요? 정말 감사합니다, 엘레나 대표님. 실망시켜 드리지 않을게요!
 
 95. NEUSA: Dona Helena, será que eu posso mostrar uma coisa para a senhora também?
-    네우자: 엘레나 대표님, 나도 하나 보여 드려도 될까요?
+    네우자: 엘레나 대표님, 저도 하나 보여 드려도 될까요?
 
 96. HELENA: Claro, Neusa.
     엘레나: 물론이죠, 네우자.
@@ -355,7 +355,7 @@
 107. ROGÉRIO: "Em caso de reprovação, o contrato de fornecimento será encerrado."
     호제리우: "불합격 시, 공급 계약은 해지됩니다."
 
-108. ROGÉRIO: "Assina: Ingrid Bauer, diretora de qualidade."
+108. ROGÉRIO: "Assinado: Ingrid Bauer, diretora de qualidade."
     호제리우: "서명: 잉그리드 바우어, 품질 이사."
 
 109. NEUSA: A Ingrid Bauer, aquela alemã, que é a auditora mais dura que tem no Brasil.

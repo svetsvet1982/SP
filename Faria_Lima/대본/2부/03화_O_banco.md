@@ -130,7 +130,7 @@
     오타비우: EBITDA가 0인 회사에 18개월 유예를 달라고요?
 
 35. HELENA: Para uma empresa que vai ter EBITDA positivo daqui a seis meses, se fizer o que precisa ser feito.
-    엘레나: 해야 할 일을 하면, 6개월 안에 EBITDA가 플러스가 될 회사에요.
+    엘레나: 해야 할 일을 하면, 6개월 안에 EBITDA가 플러스가 될 회사예요.
 
 36. OTÁVIO: Todo cliente em crise diz isso, senhora Helena, e é a frase mais comum que eu escuto nesta sala.
     오타비우: 위기에 빠진 고객은 다 그렇게 말해요, 엘레나 씨. 이 방에서 제가 제일 자주 듣는 말이죠.
@@ -156,7 +156,7 @@
 43. THIAGO: São cinquenta milhões por ano, o que é mais que o dobro do prejuízo da empresa.
     치아구: 1년에 5천만이에요. 회사 적자의 두 배가 넘죠.
 
-44. OTÁVIO: E por que o diretor anterior não resolveu isso, se o problema era tão claro?
+44. OTÁVIO: E por que o presidente anterior não resolveu isso, se o problema era tão claro?
     오타비우: 문제가 그렇게 뻔했다면, 전임 대표는 왜 해결 안 했죠?
 
 45. HELENA: Porque ele cortou a manutenção para economizar, e o resultado foi que o desperdício só cresceu.
@@ -194,14 +194,14 @@
 55. MÁRCIA: Segunda pergunta: a Solaris representa quarenta por cento da receita de vocês, correto?
     마르시아: 두 번째 질문입니다. 솔라리스가 매출의 40%를 차지하죠, 맞나요?
 
-56. MÁRCIA: E a Solaris está reclamando da qualidade das peças, o que também está correto?
+56. MÁRCIA: E a Solaris está reclamando da qualidade das peças, isso também está correto?
     마르시아: 그리고 솔라리스가 부품 품질에 불만을 제기하고 있다는 것도 맞죠?
 
-57. HELENA: Também.
-    엘레나: 그것도 맞아요.
+57. HELENA: As duas coisas estão corretas.
+    엘레나: 둘 다 맞아요.
 
 58. MÁRCIA: Então, se a Solaris cancelar o contrato amanhã, o que acontece com o seu plano?
-    마르시아: 그럼 솔라리스가 내일 계약을 해지하면, 당신 계획은 어떻게 되죠?
+    마르시아: 그럼 솔라리스가 내일 계약을 해지하면, 그 계획은 어떻게 되죠?
 
 59. HELENA: Se a Solaris cancelar...
     엘레나: 솔라리스가 해지하면...
@@ -221,7 +221,7 @@
 64. OTÁVIO: Isso é muito grave, senhora Helena, ainda mais vindo da própria CEO.
     오타비우: 그건 아주 심각합니다, 엘레나 씨. 그것도 CEO 본인 입에서 나온 말이라니.
 
-65. MÁRCIA: Pelo contrário, Otávio, porque essa é a primeira resposta honesta que eu ouço sobre a Moretti.
+65. MÁRCIA: Pelo contrário, Otávio, porque essa é a primeira resposta honesta que eu ouvi sobre a Moretti.
     마르시아: 그 반대예요, 오타비우. 모레치에 대해 내가 처음 듣는 솔직한 대답이니까요.
 
 66. HELENA: Mas eu posso dizer o que a gente está fazendo para não perder a Solaris.
@@ -236,7 +236,7 @@
 69. HELENA: A causa do defeito já foi encontrada: é ferramenta gasta, que vem da falta de manutenção.
     엘레나: 불량 원인은 이미 찾았어요. 닳은 공구인데, 정비 부족에서 온 거죠.
 
-70. MÁRCIA: Encontrar a causa é fácil, senhora Helena, porque o que realmente custa é corrigir.
+70. MÁRCIA: Encontrar a causa é fácil, senhora Helena. O que realmente custa é corrigir.
     마르시아: 원인을 찾는 건 쉬워요, 엘레나 씨. 정말 어려운 건 고치는 거죠.
 
 71. HELENA: Por isso a gente precisa dos dezoito meses, para corrigir tudo sem quebrar no meio do caminho.
@@ -252,7 +252,7 @@
     마르시아: 그럼 일어날 수도 있겠네요.
 
 75. THIAGO: Pode, sim, e seria mentira da minha parte dizer que não.
-    치아구: 그럴 수 있죠. 아니라고 하면 제 쪽에서 거짓말하는 거예요.
+    치아구: 그럴 수 있죠. 아니라고 하면 거짓말이에요.
 
 76. MÁRCIA: Vocês dois mentem muito mal, o que é uma coisa bem rara nesta sala.
     마르시아: 두 분 다 거짓말을 정말 못하시네요. 이 방에선 아주 드문 일이에요.
@@ -261,7 +261,7 @@
     오타비우: 박사님, 외람되지만 솔직함으로 5천만 원금을 갚을 순 없어요.
 
 78. MÁRCIA: Não paga, mas a mentira custa muito mais caro, e eu vi isso de perto com o Marcelo.
-    마르시아: 못 갚죠. 하지만 거짓말은 훨씬 비싸요. 마르셀루 때 내가 바로 옆에서 봤잖아요.
+    마르시아: 못 갚죠. 하지만 거짓말은 훨씬 비싸요. 마르셀루 때 내가 바로 옆에서 봤거든요.
 
 79. HELENA: A senhora disse que ia ouvir mais do que falar, se eu me lembro bem.
     엘레나: 제 기억이 맞다면, 말하기보다 듣겠다고 하셨잖아요.
@@ -275,7 +275,7 @@
     치아구: 여기 있습니다. 어제 아수스 푸르타두와 서명한 계약서예요.
 
 82. OTÁVIO: A Aços Furtado? Mas o Furtado não dá prazo para ninguém, e eu conheço ele há muitos anos.
-    오타비우: 아수스 푸르타두요? 푸르타두는 누구한테도 기한 안 줘요. 내가 그 사람을 몇 년째 알아요.
+    오타비우: 아수스 푸르타두요? 푸르타두는 누구한테도 기한 안 줘요. 제가 그 사람을 오래전부터 알거든요.
 
 83. THIAGO: Pois ele deu sessenta dias e ainda aceitou dez milhões em aço de volta.
     치아구: 그런데 60일을 줬어요. 게다가 철강 1천만 치를 도로 받아 줬고요.
@@ -299,7 +299,7 @@
     오타비우: 현금 130일이라... 그걸 신규 대출 하나 없이요?
 
 90. THIAGO: Sem um real novo, porque a gente só tirou o dinheiro que estava parado no armazém.
-    치아구: 새 돈 한 푼 없이요. 창고에 서 있던 돈을 꺼냈을 뿐이에요.
+    치아구: 새 돈 한 푼 없이요. 창고에 묶여 있던 돈을 꺼냈을 뿐이에요.
 
 91. MÁRCIA: Otávio, isso é o que eu chamo de sinal, e sinal é o que o comitê precisa ver.
     마르시아: 오타비우, 이게 내가 말하는 신호예요. 위원회가 봐야 하는 게 바로 신호고요.
@@ -340,7 +340,7 @@
 103. MÁRCIA: E eu vou recomendar a aprovação, e vou fazer isso por escrito.
     마르시아: 그리고 나는 승인을 권고할게요. 서면으로요.
 
-104. OTÁVIO: A doutora Márcia nunca recomenda nada por escrito, em vinte anos eu nunca vi isso.
+104. OTÁVIO: A doutora Márcia nunca recomenda nada por escrito. Em vinte anos, eu nunca vi isso.
     오타비우: 마르시아 박사님은 절대 서면으로 권고 안 하세요. 20년 동안 그런 거 한 번도 못 봤어요.
 
 105. MÁRCIA: É que eu nunca tive motivo para isso, e hoje eu tenho.
@@ -348,14 +348,14 @@
 
 ### O RECADO DO OTÁVIO (오타비우의 귀띔)
 
-106. OTÁVIO: Senhora Helena, um minuto aqui no corredor, por favor, e fora da ata.
-    오타비우: 엘레나 씨, 여기 복도에서 잠깐만요. 회의록 밖에서요.
+106. OTÁVIO: Senhora Helena, um minuto aqui no hall do elevador, por favor, e fora da ata.
+    오타비우: 엘레나 씨, 여기 엘리베이터 홀에서 잠깐만요. 회의록 밖에서요.
 
 107. HELENA: Pode falar.
     엘레나: 말씀하세요.
 
-108. OTÁVIO: Vocês não são os únicos que estão interessados na dívida da Moretti.
-    오타비우: 모레치 부채에 관심 있는 건 두 분만이 아니에요.
+108. OTÁVIO: Não são só vocês e o banco que estão de olho na dívida da Moretti.
+    오타비우: 모레치 부채를 지켜보는 게 두 분과 은행만은 아니에요.
 
 109. HELENA: Como assim?
     엘레나: 무슨 뜻이에요?

@@ -90,13 +90,13 @@
     잉그리드: 당신은 누구에게 보고하죠?
 
 21. ROGÉRIO: Até a semana passada, ao diretor industrial, mas desde segunda eu respondo direto à presidente.
-    호제리우: 지난주까지는 생산이사였는데, 월요일부터는 대표님께 직접 보고해요.
+    호제리우: 지난주까지는 생산이사에게 보고했는데, 월요일부터는 대표님께 직접 보고해요.
 
-22. INGRID: Mudou na semana passada? E por que mudou justo agora?
-    잉그리드: 지난주에 바뀌었다고요? 왜 하필 지금 바뀌었죠?
+22. INGRID: Mudou nesta semana? E por que mudou justo agora?
+    잉그리드: 이번 주에 바뀌었다고요? 왜 하필 지금 바뀌었죠?
 
 23. HELENA: Porque três relatórios dele sobre a prensa dois ficaram parados numa gaveta, sem que ninguém lesse.
-    엘레나: 2번 프레스에 관한 그의 보고서 세 건이 아무도 안 읽은 채 서랍 속에 묻혀 있었거든요.
+    엘레나: 2번 프레스에 관한 호제리우의 보고서 세 건이 아무도 안 읽은 채 서랍 속에 묻혀 있었거든요.
 
 24. INGRID: Interessante. A senhora admite uma coisa dessas no meio de uma auditoria?
     잉그리드: 흥미롭네요. 감사 도중에 그런 걸 인정하시는 건가요?
@@ -107,7 +107,7 @@
 26. INGRID: Item dois, indicadores de qualidade: quero ver os números dos últimos seis meses.
     잉그리드: 2번 항목, 품질 지표입니다. 최근 6개월 숫자를 보고 싶어요.
 
-27. THIAGO: Aqui está o defeito por mês, que subiu de meio por cento para quatro vírgula dois.
+27. THIAGO: Aqui está o índice de defeito por mês, que subiu de meio por cento para quatro vírgula dois.
     치아구: 여기 월별 불량률이에요. 0.5%에서 4.2%까지 올랐어요.
 
 28. INGRID: E esta última semana?
@@ -223,7 +223,7 @@
 64. INGRID: A senhora não vai nem tentar se defender?
     잉그리드: 변명조차 안 하실 건가요?
 
-65. HELENA: Não, porque a peça está torta e a rastreabilidade não existe, e isso são fatos.
+65. HELENA: Não, porque a peça está torta e a rastreabilidade não existe. São fatos.
     엘레나: 안 해요. 부품은 휘었고 추적성은 없어요. 그건 사실이니까요.
 
 66. INGRID: Então me diga por que eu não deveria reprovar vocês.
@@ -247,13 +247,13 @@
 72. THIAGO: Rogério, respira fundo, porque isso aqui ainda não acabou.
     치아구: 호제리우, 숨 깊이 쉬어요. 아직 안 끝났어요.
 
-73. ROGÉRIO: Thiago, a culpa foi minha, porque eu devia ter feito a rastreabilidade há anos.
+73. ROGÉRIO: Thiago, a culpa foi minha: eu devia ter feito a rastreabilidade há anos.
     호제리우: 치아구, 내 잘못이에요. 몇 년 전에 추적 시스템을 만들었어야 했어요.
 
 74. THIAGO: E você chegou a pedir verba para isso?
     치아구: 그걸 위해 예산을 요청한 적은 있어요?
 
-75. ROGÉRIO: Pedi duas vezes, e as duas vezes a diretoria recusou.
+75. ROGÉRIO: Pedi duas vezes, e nas duas vezes a diretoria recusou.
     호제리우: 두 번 요청했죠. 두 번 다 경영진이 거절했어요.
 
 76. THIAGO: Então a culpa não foi só sua, e é melhor você anotar isso no relatório.
@@ -269,7 +269,7 @@
     카우앙: 지금요? 그 독일 사람한테 보여 주려고요?
 
 80. HELENA: Agora, e quem vai mostrar é você, porque a ideia é sua.
-    엘레나: 지금요. 그리고 당신이 직접 보여 줘요. 당신 아이디어니까요.
+    엘레나: 지금요. 그리고 카우앙이 직접 보여 줘요. 카우앙 아이디어니까요.
 
 ### A IDEIA FOI DELE (그의 아이디어였어요)
 
@@ -288,8 +288,8 @@
 85. KAUÃ: Eu nem sabia que isso tinha nome, eu só desenhei no meu caderno.
     카우앙: 이름이 있는 줄도 몰랐어요. 그냥 제 공책에 그렸을 뿐이에요.
 
-86. INGRID: E quem desenhou isto, foi a engenharia de vocês?
-    잉그리드: 이건 누가 설계했죠? 엔지니어링 팀인가요?
+86. INGRID: Desenhar é uma coisa, projetar é outra. Quem projetou isto, a engenharia de vocês?
+    잉그리드: 그리는 것과 설계하는 건 다르죠. 이건 누가 설계했어요? 엔지니어링 팀인가요?
 
 87. HELENA: Não. A ideia foi dele, do Kauã, que tem três meses de fábrica e está no primeiro emprego.
     엘레나: 아니요. 그의 아이디어였어요. 카우앙이요. 입사 석 달 된, 첫 직장인 친구예요.
@@ -316,9 +316,9 @@
     호제리우: 다 들어 있어요. 추적성은 30일 안에 하는 신규 조치로 들어가고요.
 
 95. HELENA: E a gente tem um ciclo semanal toda sexta. Planejar, fazer, checar, agir.
-    엘레나: 그리고 매주 금요일마다 주간 사이클이 있어요. 계획, 실행, 점검, 조치.
+    엘레나: 그리고 매주 금요일에 도는 사이클이 있어요. 계획, 실행, 점검, 조치.
 
-96. INGRID: PDCA, que todo mundo fala, mas pouca gente faz de verdade toda semana.
+96. INGRID: PDCA. Todo mundo fala disso, mas pouca gente faz de verdade toda semana.
     잉그리드: PDCA죠. 다들 말은 하지만, 진짜로 매주 하는 곳은 드물어요.
 
 97. NEUSA: Tem mais uma coisa, senhora, que é o mural das ideias lá no refeitório.
@@ -342,7 +342,7 @@
 103. HELENA: Não sei.
     엘레나: 모르겠어요.
 
-104. INGRID: Se as pessoas escondem os problemas ou se mostram, e aqui elas mostram.
+104. INGRID: Se as pessoas escondem os problemas ou os mostram. E aqui elas mostram.
     잉그리드: 사람들이 문제를 숨기는지, 보여 주는지요. 그리고 여기선 보여 주네요.
 
 105. INGRID: Isso não está nos cento e vinte itens, mas é o mais importante de todos.
@@ -351,7 +351,7 @@
 ### APROVADO COM RESSALVAS (조건부 합격)
 
 106. INGRID: Esta é a minha decisão, depois de tudo o que eu vi hoje. Aprovado com ressalvas.
-    잉그리드: 오늘 본 모든 걸 바탕으로 결정하겠습니다. 조건부 합격.
+    잉그리드: 오늘 본 모든 걸 바탕으로 한 제 결정입니다. 조건부 합격.
 
 107. NEUSA: Aprovado! Gente, aprovado!
     네우자: 합격! 여러분, 합격이에요!
@@ -359,19 +359,19 @@
 108. INGRID: Com ressalvas, senhora Neusa, porque são três condições.
     잉그리드: 조건부예요, 네우자 씨. 조건이 세 가지 있으니까요.
 
-109. INGRID: Rastreabilidade em trinta dias, defeito abaixo de meio por cento em noventa e uma nova auditoria.
-    잉그리드: 30일 안에 추적성, 90일 안에 불량률 0.5% 미만, 그리고 재감사예요.
+109. INGRID: Rastreabilidade em trinta dias, defeito abaixo de meio por cento e uma nova auditoria em noventa dias.
+    잉그리드: 30일 안에 추적성, 90일 안에 불량률 0.5% 미만, 그리고 90일 뒤 재감사예요.
 
 110. HELENA: Aceitamos as três.
     엘레나: 세 가지 다 받아들입니다.
 
-111. INGRID: E o gabarito precisa estar em todas as linhas, não só na prensa dois.
-    잉그리드: 그리고 지그는 2번 프레스만이 아니라 모든 라인에 있어야 해요.
+111. INGRID: E uma recomendação: o gabarito precisa estar em todas as linhas, não só na prensa dois.
+    잉그리드: 그리고 권고 하나. 지그는 2번 프레스만이 아니라 모든 라인에 있어야 해요.
 
 112. KAUÃ: Em todas as linhas? Eu faço, eu faço todos eles!
     카우앙: 모든 라인이요? 제가 만들게요, 전부 만들게요!
 
-113. INGRID: Dá para ver que as pessoas mudaram, porque uma semana não muda uma fábrica, mas muda pessoas.
+113. INGRID: Dá para ver que as pessoas mudaram. Uma semana não muda uma fábrica, mas muda pessoas.
     잉그리드: 사람들이 바뀐 게 보이네요. 일주일로 공장은 안 바뀌어도, 사람은 바뀌는군요.
 
 114. HELENA: E agora, a senhora aceita o café?
@@ -383,7 +383,7 @@
 116. HELENA: Claro.
     엘레나: 물론이죠.
 
-117. INGRID: A Solaris vai para os elétricos em dois anos, e muitas das peças de hoje vão sumir.
+117. INGRID: A Solaris vai migrar para os elétricos em dois anos, e muitas das peças de hoje vão sumir.
     잉그리드: 솔라리스는 2년 안에 전기차로 가요. 지금 부품 중 상당수가 사라질 거예요.
 
 118. THIAGO: Inclusive o suporte do freio?

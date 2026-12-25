@@ -31,12 +31,12 @@
     산드라: 좋은 아침이에요, 치아구 이사님. 커피 드릴까요? 전임 CFO는 설탕 없이 드셨는데, 이사님은 어떻게 드시는지 몰라서요.
 
 02. THIAGO: Por que doutor e senhor, Sandra? Eu tenho trinta e três anos, então pode me chamar só de Thiago.
-    치아구: 왜 이사님에 세뇨르예요, 산드라? 나 서른세 살이에요. 그러니까 그냥 치아구라고 불러 줘요.
+    치아구: 왜 '도토르'에 '세뇨르'까지 붙여요, 산드라? 나 서른세 살이에요. 그러니까 그냥 치아구라고 불러 줘요.
 
 03. SANDRA: Desculpa, mas aqui na Moretti o CFO sempre foi "senhor", é um costume antigo da casa.
     산드라: 죄송하지만 여기 모레치에선 CFO를 늘 "세뇨르"라고 불렀어요. 오래된 회사 관습이에요.
 
-04. HELENA: Ela tem razão, Thiago, porque agora você é diretor desta empresa, então é melhor ir se acostumando.
+04. HELENA: Ela tem razão, Thiago. Agora você é diretor desta empresa, então é melhor ir se acostumando.
     엘레나: 산드라 말이 맞아요, 치아구. 이제 당신은 이 회사 이사니까, 익숙해지는 게 좋을 거예요.
 
 05. THIAGO: Eu prefiro planilha a título.
@@ -52,7 +52,7 @@
     산드라: 13주요? 왜 다들 하는 것처럼 석 달로 안 하고요?
 
 09. THIAGO: Porque o mês esconde coisa e a semana não, já que toda sexta a gente sabe exatamente o que entrou e o que saiu.
-    치아구: 월 단위는 뭔가를 숨기지만 주 단위는 안 그래요. 매주 금요일마다 뭐가 들어오고 나갔는지 정확히 알 수 있거든요.
+    치아구: 월 단위는 뭔가를 숨기지만 주 단위는 안 그래요. 금요일마다 뭐가 들어오고 나갔는지 정확히 알 수 있거든요.
 
 10. HELENA: E com essa tabela na mão, a gente decide o quê, exatamente?
     엘레나: 그 표를 손에 쥐면, 정확히 뭘 결정하는 거죠?
@@ -96,7 +96,7 @@
     에지송: 6천만 헤알 정도요.
 
 23. THIAGO: São sessenta milhões parados aqui dentro, enquanto no banco a gente só tem trinta.
-    치아구: 여기 안에 6천만이 서 있는데, 은행엔 3천만밖에 없어요.
+    치아구: 여기 안에 6천만이 묶여 있는데, 은행엔 3천만밖에 없어요.
 
 24. HELENA: Então tem o dobro do nosso caixa dentro deste armazém, só esperando alguém usar.
     엘레나: 그럼 우리 현금의 두 배가 이 창고 안에서 누가 써 주기만 기다리고 있는 거네요.
@@ -117,7 +117,7 @@
     에지송: 보관이요? 창고는 이미 우리 거니까, 철강을 여기 둬도 돈 안 들어요.
 
 30. THIAGO: Custa o juro do empréstimo que pagou a compra, custa o seguro e custa a ferrugem, que não perdoa ninguém.
-    치아구: 구매 대금으로 받은 대출 이자가 들고, 보험료가 들고, 누구도 봐주지 않는 녹도 슬어요.
+    치아구: 구매 대금을 치른 대출의 이자가 들고, 보험료가 들고, 누구도 봐주지 않는 녹도 슬어요.
 
 31. EDSON: Ninguém nunca me cobrou isso, porque o seu Marcelo gostava de ver o armazém sempre cheio.
     에지송: 아무도 그걸 따진 적이 없어요. 마르셀루 씨는 창고가 늘 꽉 찬 걸 좋아하셨거든요.
@@ -208,7 +208,7 @@
 59. HELENA: Duzentos e quarenta dias, ou seja, o dinheiro demora oito meses para voltar para casa.
     엘레나: 240일. 그러니까 돈이 집에 돌아오는 데 여덟 달이 걸린다는 거네요.
 
-60. THIAGO: Exato, isso é o ciclo de caixa, e o nosso é o pior que eu já vi na vida.
+60. THIAGO: Exato, esse é o ciclo de caixa, e o nosso é o pior que eu já vi na vida.
     치아구: 맞아요. 그게 현금전환주기예요. 우리 건 내 평생 본 것 중 최악이고요.
 
 61. HELENA: E se a gente conseguir encurtar essa volta?
@@ -224,7 +224,7 @@
     치아구: 파비우, 솔라리스가 90일 뒤에 지불하잖아요. 그 기한을 줄일 수 있을까요?
 
 65. FÁBIO: Encurtar, com a Solaris reclamando da qualidade? Se eu pedir isso agora, eles riem da minha cara.
-    파비우: 솔라리스가 품질 불만을 하고 있는데 줄이자고요? 지금 그런 말 꺼내면 내 얼굴 보고 웃을걸요.
+    파비우: 솔라리스가 품질 불만을 제기하고 있는데 줄이자고요? 지금 그런 말 꺼내면 대놓고 비웃을걸요.
 
 66. HELENA: Então agora não dá, porque primeiro a gente resolve a qualidade e só depois fala de prazo.
     엘레나: 그럼 지금은 안 되겠네요. 품질부터 해결하고, 기한 얘기는 그다음에 해요.
@@ -248,7 +248,7 @@
     엘레나: 그 사람한테 제안하려는 교환이 뭔데요?
 
 73. THIAGO: São três coisas, e a primeira é que a gente devolve as bobinas lacradas, que viram crédito.
-    치아구: 세 가지예요. 첫째, 밀봉된 코일을 반납해서 그걸 신용으로 돌려받는 거예요.
+    치아구: 세 가지예요. 첫째, 밀봉된 코일을 반납하고, 그 금액을 대금에서 공제받는 거예요.
 
 74. THIAGO: A segunda é um contrato de dois anos em que a gente só compra dele, com exclusividade.
     치아구: 둘째는 2년 계약이에요. 그 사람한테서만 사는 독점 계약이요.
@@ -276,8 +276,8 @@
 81. FURTADO: A nova presidente e o novo financeiro. Aposto que vieram aqui me pedir prazo, como todo mundo.
     푸르타두: 새 대표에 새 재무 담당이라. 남들처럼 기한 달라고 왔겠지, 장담하오.
 
-82. THIAGO: Bom dia, senhor Furtado. Na verdade, a gente veio propor um negócio para o senhor.
-    치아구: 좋은 아침입니다, 푸르타두 씨. 사실 저희는 거래를 제안하러 왔습니다.
+82. THIAGO: Bom dia, senhor Furtado. Eu sou o CFO da Moretti, e a gente veio propor um negócio para o senhor.
+    치아구: 좋은 아침입니다, 푸르타두 씨. 저는 모레치 CFO입니다. 저희는 거래를 제안하러 왔습니다.
 
 83. FURTADO: Negócio ou prazo, quando o cliente está quebrado, é tudo a mesma coisa, meu jovem.
     푸르타두: 거래든 기한이든, 고객이 망해 갈 땐 다 같은 얘기요, 젊은이.
@@ -301,7 +301,7 @@
     치아구: 바로 그거예요. 우리한테 판 값보다 비싸게 되파시니까 결국 두 번 버시는 거죠.
 
 90. FURTADO: Hum. Continua.
-    푸르타두: 흠. 계속해 봐요.
+    푸르타두: 흠. 계속해 보시오.
 
 91. THIAGO: O segundo ponto é um contrato de dois anos em que a Moretti compra só da Aços Furtado.
     치아구: 둘째는 2년 계약입니다. 모레치가 아수스 푸르타두에서만 사는 거죠.
@@ -350,7 +350,7 @@
 
 ### OS NÚMEROS RESPIRAM (숫자가 숨을 쉰다)
 
-106. THIAGO: Sessenta dias não é noventa, mas é o dobro do que a gente tinha antes de entrar naquela sala.
+106. THIAGO: Sessenta dias não são noventa, mas é o dobro do que a gente tinha antes de entrar naquela sala.
     치아구: 60일이 90일은 아니지만, 그 방에 들어가기 전보다 두 배예요.
 
 107. HELENA: E as bobinas?
@@ -378,12 +378,12 @@
     엘레나: 130일. 숫자가 숨을 쉬기 시작했네요.
 
 115. THIAGO: Respirando com ajuda de aparelho, é verdade, mas respirando.
-    치아구: 산소호흡기 달고 있긴 하지만요. 그래도 숨은 쉬죠.
+    치아구: 인공호흡기를 달고 있긴 하지만요. 그래도 숨은 쉬죠.
 
 116. HELENA: Thiago, o que você acha que o Furtado quis dizer com "outro tipo de conversa"?
     엘레나: 치아구, 푸르타두가 말한 "다른 종류의 대화"는 무슨 뜻이었을 것 같아요?
 
-117. THIAGO: Eu tenho uma suspeita, porque fornecedor que fala assim normalmente está falando de comissão por fora.
+117. THIAGO: Eu tenho uma suspeita: fornecedor que fala assim normalmente está falando de comissão por fora.
     치아구: 의심 가는 게 하나 있어요. 공급업체가 그렇게 말할 땐 보통 뒷돈 얘기거든요.
 
 118. HELENA: Comissão para quem?
