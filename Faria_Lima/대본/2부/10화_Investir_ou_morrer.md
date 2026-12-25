@@ -55,7 +55,7 @@
 09. HELENA: Quanto negativo?
     엘레나: 얼마나 마이너스예요?
 
-10. THIAGO: Menos vinte e cinco milhões, que é um buraco que a empresa simplesmente não aguenta.
+10. THIAGO: Menos vinte e cinco milhões, um buraco que a empresa simplesmente não aguenta.
     치아구: 마이너스 2천5백만이요. 회사가 도저히 못 버티는 구멍이에요.
 
 11. HELENA: Então o que você recomenda?
@@ -99,7 +99,7 @@
 23. THIAGO: Treze por cento, que é exatamente o nosso custo de capital, então a gente nem ganha nem perde.
     치아구: 13%요. 딱 우리 자본비용이라서 벌지도 잃지도 않아요.
 
-24. HELENA: Agora me mostra o número de outro cenário, que é o de não fazer nada.
+24. HELENA: Agora me mostra o número de outro cenário: o de não fazer nada.
     엘레나: 이제 다른 시나리오 숫자도 보여 줘요. 아무것도 안 하는 경우요.
 
 25. THIAGO: Mas não fazer nada não tem investimento nenhum, então o valor presente é zero.
@@ -144,7 +144,7 @@
 38. THIAGO: Entendo, mas e o meu? Se der errado, mil e duzentas pessoas perdem o emprego.
     치아구: 알아요. 그럼 내 말은요? 잘못되면 1,200명이 일자리를 잃어요.
 
-39. THIAGO: E vai ser por nossa causa, Helena, por uma decisão que fomos nós que tomamos.
+39. THIAGO: E vai ser por nossa causa, Helena, por uma decisão que nós mesmos tomamos.
     치아구: 그것도 우리 때문에요, 엘레나. 우리가 내린 결정 때문에.
 
 40. HELENA: E se não fizermos nada, elas perdem do mesmo jeito, só que mais devagar.
@@ -174,8 +174,8 @@
 48. HELENA: Eu sei, e é exatamente por isso que eu preciso de você.
     엘레나: 알아요. 바로 그래서 당신이 필요한 거고요.
 
-49. THIAGO: Amanhã eu trago três cenários, inclusive o seu, o de não fazer nada.
-    치아구: 내일 시나리오 세 개 가져올게요. 당신이 말한 아무것도 안 하는 경우까지.
+49. THIAGO: Amanhã eu trago os três cenários e mais o seu, o de não fazer nada.
+    치아구: 치아구: 내일 시나리오 세 개 가져올게요. 당신이 말한 아무것도 안 하는 경우도 따로 넣고요.
 
 50. HELENA: E eu trago uma pergunta: e se a gente não precisar decidir tudo de uma vez?
     엘레나: 그리고 나는 질문 하나 가져올게요. 한 번에 다 결정할 필요가 없다면요?
@@ -251,7 +251,7 @@
 73. THIAGO: Para a fase dois, o BNDES tem uma linha de inovação com juro bem menor que o do mercado.
     치아구: 2단계라면 BNDES에 시장보다 금리가 훨씬 낮은 혁신 자금 라인이 있어요.
 
-74. THIAGO: Com esse juro, o custo de capital cai, e aí a fase dois passa a ficar positiva.
+74. THIAGO: Com esse juro, o custo de capital cai, e aí a fase dois fica positiva.
     치아구: 그 금리면 자본비용이 떨어지고, 그러면 2단계가 플러스로 돌아서요.
 
 75. THIAGO: Então eu recomendo a fase um, e a dois só com o protótipo aprovado e o BNDES garantido.
@@ -260,8 +260,8 @@
 76. HELENA: Então a gente concorda?
     엘레나: 그럼 우리 동의하는 거예요?
 
-77. THIAGO: Na fase um, sim, mas na dois eu ainda discordo de como você conta o futuro.
-    치아구: 1단계는 동의해요. 근데 2단계는 당신이 미래를 계산하는 방식에 여전히 반대예요.
+77. THIAGO: Na fase um, sim, mas na dois eu ainda discordo do jeito que você projeta o futuro.
+    치아구: 치아구: 1단계는 동의해요. 근데 2단계는 당신이 미래를 예측하는 방식에 여전히 반대예요.
 
 78. HELENA: Então registra isso no conselho, por escrito, para ficar na ata.
     엘레나: 그럼 그걸 이사회에 서면으로 남겨요. 회의록에 남도록.
@@ -274,7 +274,7 @@
 
 ### O CONSELHO (이사회)
 
-81. ÂNGELO: Reunião aberta. Temos um conselheiro novo, o doutor Ernesto Salgado, que é independente.
+81. ÂNGELO: Reunião aberta. Temos um conselheiro novo, o doutor Ernesto Salgado, conselheiro independente.
     앙젤루: 회의를 시작하겠소. 새 이사가 있소. 독립이사인 에르네스투 살가두 박사요.
 
 82. ERNESTO: Boa tarde. Foram quarenta anos de auditoria, e estou aposentado, mas pelo visto não muito.
@@ -313,8 +313,8 @@
 93. THIAGO: Fui eu, o CFO.
     치아구: 제가 했습니다. CFO입니다.
 
-94. ERNESTO: E o senhor recomenda?
-    에르네스투: 그래서 권하시오?
+94. ERNESTO: E o que o senhor recomenda?
+    에르네스투: 에르네스투: 그래서 무엇을 권하시오?
 
 95. THIAGO: Recomendo a fase um, mas sobre a fase dois eu discordo, e quero isso na ata.
     치아구: 1단계는 권합니다. 하지만 2단계는 반대하고, 그걸 회의록에 남기고 싶습니다.
@@ -326,10 +326,10 @@
     에르네스투: 마르셀루 씨, 그건 균열이 아니오. 내부통제가 작동하는 거요.
 
 98. ERNESTO: Vi muitas empresas quebrarem, e quase todas tinham um CFO que concordava com tudo.
-    에르네스투: 망하는 회사를 많이 봤소. 거의 다 모든 걸 동의하는 CFO가 있었지.
+    에르네스투: 에르네스투: 망하는 회사를 많이 봤소. 거의 다 모든 것에 동의하는 CFO가 있었지.
 
-99. THIAGO: Eu discordo, mas registro. A fase dois só deve ser votada com o protótipo aprovado e o BNDES.
-    치아구: 반대합니다만, 기록합니다. 2단계는 시제품 승인과 BNDES가 있을 때만 표결해야 합니다.
+99. THIAGO: Eu discordo, mas registro. A fase dois só deve ser votada com o protótipo aprovado e o BNDES garantido.
+    치아구: 치아구: 반대합니다만, 기록합니다. 2단계는 시제품 승인과 BNDES 자금이 확보됐을 때만 표결해야 합니다.
 
 100. HELENA: A diretoria aceita a condição do CFO, e ela passa a fazer parte da proposta.
     엘레나: 경영진은 CFO의 조건을 받아들이고, 그 조건을 제안에 포함시키겠습니다.
@@ -363,7 +363,7 @@
 109. THIAGO: E a fase dois ficou mais segura por causa da sua teimosia.
     치아구: 그리고 2단계는 당신 고집 덕분에 더 안전해졌고요.
 
-110. ERNESTO: Os dois, me permitam um conselho de quem já viu muita coisa nesta vida.
+110. ERNESTO: Vocês dois, me permitam um conselho de quem já viu muita coisa nesta vida.
     에르네스투: 두 분, 세상 일 많이 본 사람의 조언 하나 하겠소.
 
 111. ERNESTO: Auditor não tem amigo, tem evidência. Vocês dois trabalham assim, então não percam isso.
@@ -372,8 +372,8 @@
 112. HELENA: Obrigada, doutor Ernesto, e seja muito bem-vindo à Moretti.
     엘레나: 고맙습니다, 에르네스투 박사님. 모레치에 오신 걸 진심으로 환영해요.
 
-113. SANDRA: Dona Helena, a senhora tem um minuto? Mas com a porta fechada.
-    산드라: 엘레나 대표님, 잠깐 시간 되세요? 문은 닫고요.
+113. SANDRA: Dona Helena, a senhora tem um minuto? De porta fechada, de preferência.
+    산드라: 산드라: 엘레나 대표님, 잠깐 시간 되세요? 되도록 문은 닫고요.
 
 114. HELENA: O que foi, Sandra?
     엘레나: 무슨 일이에요, 산드라?

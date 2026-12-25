@@ -125,7 +125,7 @@
     엘레나: 현명한 사람들도 13%랑 백만 단위까지 우연히 맞히진 않아요, 레오나르두 씨.
 
 32. LEONARDO: Helena, você está me acusando de alguma coisa?
-    레오나르두: 엘레나, 지금 나를 뭔가로 고발하는 거예요?
+    레오나르두: 레오나르두: 엘레나, 지금 나한테 뭔가 혐의를 씌우는 거예요?
 
 33. HELENA: Estou perguntando, como fiz na TransVale, e o senhor gostou das minhas perguntas, lembra?
     엘레나: 묻는 거예요, TransVale 때처럼요. 제 질문을 좋아하셨잖아요, 기억나세요?
@@ -219,7 +219,7 @@
 62. MARCELO: E estou dizendo a verdade agora: a Prisma deve muito dinheiro para a Lumen.
     마르셀루: 지금 진실을 말하고 있잖아요. 프리즈마가 루멘에 큰 빚을 지고 있어요.
 
-63. MARCELO: E a Lumen cobra de um jeito que eu simplesmente não consigo dizer não.
+63. MARCELO: E a Lumen cobra de um jeito que eu simplesmente não consigo recusar.
     마르셀루: 그리고 루멘은 내가 도저히 거절할 수 없는 방식으로 받아 내요.
 
 64. HELENA: Quem é a Lumen, Marcelo?
@@ -252,13 +252,13 @@
 73. HELENA: Mas no preço eu posso ajudar. Isso não está à venda por esse preço.
     엘레나: 하지만 가격에 대해선 도울 수 있어요. 이 회사는 그 가격에 팔 물건이 아니에요.
 
-74. THIAGO: Cento e oitenta é o cenário pessimista, que supõe a fase um falhando.
+74. THIAGO: Cento e oitenta é o cenário pessimista, que supõe que a fase um falhe.
     치아구: 1억 8천은 1단계가 실패한다고 가정한 비관 시나리오예요.
 
 75. THIAGO: Só que a fase um não falhou, porque o protótipo foi aprovado semana passada, com assinatura da Ingrid.
     치아구: 근데 1단계는 실패하지 않았어요. 지난주에 시제품이 승인됐거든요. 잉그리드가 서명했고요.
 
-76. ÂNGELO: Então a Ipê ofertou com números velhos, números do medo, e não da fábrica de hoje.
+76. ÂNGELO: Então a Ipê fez a oferta com números velhos, números do medo, e não da fábrica de hoje.
     앙젤루: 그럼 이페는 옛날 숫자로 제안한 거군. 오늘의 공장이 아니라 두려움의 숫자로.
 
 77. HELENA: Exato, e a fábrica de hoje vale muito mais do que isso.
@@ -275,7 +275,7 @@
 
 ### O PREÇO CERTO (제대로 된 가격)
 
-81. LEONARDO: Vocês voltaram rápido, e imagino que com uma contraproposta.
+81. LEONARDO: Vocês voltaram rápido, e imagino que tenham trazido uma contraproposta.
     레오나르두: 빨리 돌아왔네요. 역제안을 가지고 왔겠죠.
 
 82. HELENA: Com números novos, porque a Solaris aprovou o protótipo semana passada. O senhor sabia?
@@ -285,7 +285,7 @@
     레오나르두: 아니요, 그건 내 정보원한테 없었어요.
 
 84. HELENA: Porque a carta chegou depois que as suas fontes copiaram os papéis.
-    엘레나: 서신이 당신 정보원이 서류를 복사한 뒤에 왔으니까요.
+    엘레나: 엘레나: 서신이 레오나르두 씨 정보원이 서류를 복사한 뒤에 왔으니까요.
 
 85. LEONARDO: Vamos aos números, Helena.
     레오나르두: 숫자 얘기로 가죠, 엘레나.
@@ -293,17 +293,17 @@
 86. THIAGO: Com o contrato de baterias, o fluxo de caixa dobra em cinco anos.
     치아구: 배터리 계약이 있으면 현금흐름이 5년 안에 두 배가 돼요.
 
-87. THIAGO: Descontada a treze por cento, a empresa vale trezentos e vinte milhões, e daí a gente tira a dívida.
+87. THIAGO: Descontando a treze por cento, a empresa vale trezentos e vinte milhões, e daí a gente tira a dívida.
     치아구: 13%로 할인하면 기업가치가 3억 2천만이에요. 거기서 부채를 빼면 되고요.
 
 88. THIAGO: O que sobra é o valor das ações: duzentos e sessenta, e não cento e oitenta.
     치아구: 남는 게 지분가치예요. 1억 8천이 아니라 2억 6천.
 
-89. LEONARDO: Duzentos e sessenta? Isso é quarenta e cinco por cento a mais!
-    레오나르두: 2억 6천? 45%나 더 높잖아요!
+89. LEONARDO: Duzentos e sessenta? Isso é quase quarenta e cinco por cento a mais!
+    레오나르두: 레오나르두: 2억 6천? 거의 45%나 더 높잖아요!
 
 90. HELENA: E tem mais, porque o senhor quer o controle total, e controle tem prêmio.
-    엘레나: 그리고 더 있어요. 당신은 경영권 전부를 원하는데, 경영권엔 프리미엄이 붙거든요.
+    엘레나: 엘레나: 그리고 더 있어요. 레오나르두 씨는 경영권 전부를 원하는데, 경영권엔 프리미엄이 붙거든요.
 
 91. LEONARDO: Prêmio, num momento de crise como este?
     레오나르두: 이런 위기 상황에 프리미엄이라고요?
@@ -341,7 +341,7 @@
 102. LEONARDO: O nome? Por que o nome importa tanto para você?
     레오나르두: 이름이요? 이름이 당신한테 왜 그렇게 중요해요?
 
-103. HELENA: Não importa para mim, mas para um senhor que regou tomate a vida inteira.
+103. HELENA: Não é para mim que importa, é para um senhor que regou tomate a vida inteira.
     엘레나: 저한테 중요한 게 아니에요. 평생 토마토에 물을 준 어르신께 중요하죠.
 
 104. LEONARDO: Duzentos e cinquenta, com as três condições, e essa é a minha última oferta.

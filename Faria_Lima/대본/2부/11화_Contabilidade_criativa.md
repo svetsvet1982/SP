@@ -75,7 +75,7 @@
 
 ### O QUE TINHA LÁ DENTRO (그 안에 있던 것)
 
-16. THIAGO: Documento um é um contrato com a Prisma Gestão, o mesmo que eu achei na contabilidade.
+16. THIAGO: O documento um é um contrato com a Prisma Gestão, o mesmo que eu achei na contabilidade.
     치아구: 1번 서류는 프리즈마 제스탕과의 계약서예요. 회계에서 찾은 것과 같은 거예요.
 
 17. THIAGO: O documento dois é outro contrato com a Prisma, só que este é diferente.
@@ -87,7 +87,7 @@
 19. THIAGO: Este não é de consultoria, é um "acordo de intermediação comercial" com os fornecedores.
     치아구: 이건 컨설팅이 아니라 공급업체들과의 "상업 중개 계약"이에요.
 
-20. GIOVANA: Intermediação? Se a Moretti compra direto dos fornecedores, para que precisaria de um intermediário?
+20. GIOVANA: Intermediação? Se a Moretti compra direto dos fornecedores, para que ela precisa de um intermediário?
     지오바나: 중개요? 모레치는 공급업체에서 직접 사는데, 중개인이 왜 필요해요?
 
 21. THIAGO: Olha a cláusula três: o fornecedor paga três por cento de cada compra para a Prisma.
@@ -117,7 +117,7 @@
 29. SANDRA: Nota fria, e até eu sei disso.
     산드라: 허위 세금계산서요. 그건 저도 알아요.
 
-30. ERNESTO: Isso aqui é nota fria. E tem uma consequência fiscal que é grave.
+30. ERNESTO: Isso aqui é nota fria. E isso tem uma consequência fiscal grave.
     에르네스투: 이건 허위 세금계산서요. 그리고 세무상 결과가 심각하오.
 
 31. GIOVANA: O documento quatro é o contrato social da Prisma. Quem são os sócios?
@@ -132,7 +132,7 @@
 34. HELENA: Sinto muito, Giovana.
     엘레나: 정말 유감이에요, 지오바나.
 
-35. GIOVANA: Não sinta, porque no fundo eu já sabia. Continua, Thiago.
+35. GIOVANA: Não precisa, porque no fundo eu já sabia. Continua, Thiago.
     지오바나: 유감스러워하지 마요. 마음속으론 이미 알고 있었으니까. 계속해요, 치아구.
 
 36. THIAGO: O sócio dois é a Lumen Participações Ltda., que tem sessenta por cento.
@@ -160,7 +160,7 @@
     치아구: 엘레나, TransVale의 숨겨진 시트 기억나요? 거기에도 "R.V."라고 적혀 있었어요.
 
 44. HELENA: Pode ser coincidência, porque tem muito Vasconcelos neste Brasil.
-    엘레나: 우연일 수도 있어요. 이 브라질엔 바스콘셀루스가 많으니까요.
+    엘레나: 엘레나: 우연일 수도 있어요. 브라질엔 바스콘셀루스가 흔하니까요.
 
 45. ERNESTO: Pode, e é por isso que a gente não conclui nada hoje, a gente só documenta.
     에르네스투: 그럴 수 있소. 그래서 오늘은 아무것도 결론 내리지 않고 기록만 하는 거요.
@@ -245,7 +245,7 @@
 71. THIAGO: Seis milhões, logo agora que o caixa estava começando a respirar.
     치아구: 6백만이라니, 현금이 막 숨을 쉬기 시작한 참인데.
 
-72. HAROLDO: E existe a outra opção, que é a que muita gente acaba escolhendo.
+72. HAROLDO: E existe a outra opção, aquela que muita gente acaba escolhendo.
     아롤두: 그리고 다른 선택지도 있어요. 많은 사람이 결국 고르는 거죠.
 
 73. HELENA: Ficar quieto.
@@ -289,8 +289,8 @@
 85. THIAGO: Aí a gente perde a proteção e acaba pagando a multa inteira.
     치아구: 그럼 보호를 잃고 결국 가산세를 다 내야죠.
 
-86. HELENA: E tem mais uma coisa, Thiago, que é o fato de que agora a gente sabe.
-    엘레나: 그리고 하나 더 있어요, 치아구. 이제 우리가 안다는 거예요.
+86. HELENA: E tem mais uma coisa, Thiago: agora a gente sabe de tudo.
+    엘레나: 엘레나: 그리고 하나 더 있어요, 치아구. 이제 우리가 다 안다는 거예요.
 
 87. THIAGO: Sabe o quê?
     치아구: 뭘 알아요?
@@ -334,7 +334,7 @@
 100. THIAGO: Três por cento de cada compra, pagos pelo fornecedor, não é relacionamento, Marcelo.
     치아구: 구매액마다 3%를 공급업체가 내는 건 관계 관리가 아니에요, 마르셀루.
 
-101. MARCELO: Vocês não entendem como o mercado funciona, porque todo mundo faz isso.
+101. MARCELO: Vocês não entendem como o mercado funciona. Todo mundo faz isso.
     마르셀루: 당신들은 시장이 어떻게 돌아가는지 몰라. 다들 그렇게 한다고.
 
 102. GIOVANA: Nem todo mundo, Marcelo, porque o pai nunca fez.
@@ -346,8 +346,8 @@
 104. HELENA: E a Lumen, Marcelo? Quem é esse R. Vasconcelos?
     엘레나: 그럼 루멘은요, 마르셀루? 그 R. 바스콘셀루스는 누구예요?
 
-105. MARCELO: Isso não é assunto seu. E eu não fiz nada sozinho, então lembre bem disso.
-    마르셀루: 그건 당신이 알 바 아니에요. 그리고 나 혼자 한 게 아니야. 그거 잘 기억해 둬요.
+105. MARCELO: Isso não é assunto seu. E eu não fiz nada sozinho, guarde bem isso.
+    마르셀루: 마르셀루: 그건 당신이 알 바 아니야. 그리고 나 혼자 한 게 아니야. 그거 잘 기억해 둬.
 
 ### A IRMÃ (여동생)
 

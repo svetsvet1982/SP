@@ -46,12 +46,12 @@
     지오바나: 케네디 대로에 있는 병원이요. 여기 상베르나르두에 있는.
 
 07. HELENA: Estou indo agora. Respira, Giovana, porque você não está sozinha nisso.
-    엘레나: 지금 갈게요. 숨 쉬어요, 지오바나. 이 일에 당신 혼자가 아니에요.
+    엘레나: 엘레나: 지금 갈게요. 숨 쉬어요, 지오바나. 이 일, 당신 혼자 겪는 거 아니에요.
 
 08. GIOVANA: Eu contei tudo para ele, Helena: a Prisma, as notas e o que o Marcelo fez.
     지오바나: 다 말씀드렸어요, 엘레나. 프리즈마, 계산서, 그리고 마르셀루가 한 일까지.
 
-09. GIOVANA: Ele ouviu tudo calado e depois só disse "o meu filho", e logo em seguida caiu.
+09. GIOVANA: Ele ouviu tudo calado, depois só disse "o meu filho" e logo em seguida caiu.
     지오바나: 조용히 다 들으시더니 "내 아들이" 한마디만 하시고는 바로 쓰러지셨어요.
 
 10. HELENA: Não foi culpa sua, Giovana. Você fez o que precisava ser feito.
@@ -69,7 +69,7 @@
 14. HELENA: Aviso, sim, porque ele tem o direito de estar lá.
     엘레나: 알릴게요. 그분도 거기 있을 권리가 있으니까요.
 
-15. GIOVANA: Tem, mesmo depois de tudo, porque ele ainda é filho.
+15. GIOVANA: Tem, mesmo depois de tudo, porque ele ainda é filho dele.
     지오바나: 있죠. 이 모든 일이 있었어도, 아직 아들이니까요.
 
 ### O HOSPITAL (병원)
@@ -78,9 +78,9 @@
     엘레나: 지오바나, 무슨 소식 있어요?
 
 17. GIOVANA: Foi um derrame leve, e o médico disse que ele chegou a tempo, então ele vai sobreviver.
-    지오바나: 가벼운 뇌졸중이래요. 의사가 제때 왔다고 했으니까 살아나실 거예요.
+    지오바나: 지오바나: 가벼운 뇌졸중이래요. 의사 말로는 제때 도착하셔서 살아나실 거래요.
 
-18. HELENA: Graças a Deus, e o braço?
+18. HELENA: Graças a Deus. E o braço?
     엘레나: 다행이에요. 팔은요?
 
 19. GIOVANA: Vai precisar de fisioterapia, talvez por meses, e pode ser que não volte tudo.
@@ -113,7 +113,7 @@
 28. GIOVANA: Você teve três anos para contar, Marcelo, três anos inteiros.
     지오바나: 오빠는 말할 시간이 3년이나 있었어. 꼬박 3년.
 
-29. HELENA: Por favor, os dois, aqui não é lugar para isso.
+29. HELENA: Por favor, vocês dois, aqui não é lugar para isso.
     엘레나: 제발요, 두 분 다. 여기는 그럴 자리가 아니에요.
 
 30. MARCELO: Você também está aqui? A presidente que mandou abrir a minha gaveta?
@@ -128,8 +128,8 @@
 33. HELENA: Eu não disse isso.
     엘레나: 그런 말 안 했어요.
 
-34. MARCELO: Nem precisava, porque já está no jornal, na gaveta e na ata do conselho.
-    마르셀루: 할 필요도 없죠. 이미 신문에도, 서랍에도, 이사회 회의록에도 있으니까.
+34. MARCELO: Nem precisava, porque já está na gaveta, na ata do conselho, e logo vai estar no jornal.
+    마르셀루: 마르셀루: 할 필요도 없죠. 이미 서랍에도, 이사회 회의록에도 있고, 곧 신문에도 날 테니까.
 
 35. GIOVANA: Marcelo, senta um pouco, que você está tremendo.
     지오바나: 오빠, 좀 앉아. 떨고 있잖아.
@@ -137,7 +137,7 @@
 36. MARCELO: Eu não estou tremendo.
     마르셀루: 안 떨어.
 
-37. GIOVANA: Está, sim, igual quando você tinha dez anos e quebrou a vitrine da fábrica.
+37. GIOVANA: Está, sim, igual a quando você tinha dez anos e quebrou a vitrine da fábrica.
     지오바나: 떨고 있어. 열 살 때 공장 진열장 깨뜨렸을 때랑 똑같이.
 
 38. MARCELO: E o pai me fez pagar com a mesada durante seis meses, lembra?
@@ -208,7 +208,7 @@
 59. MARCELO: Eu tinha tudo, menos o senhor.
     마르셀루: 다 가졌죠. 아버지만 빼고요.
 
-60. ÂNGELO: Menos eu, se eu estava na fábrica todos os dias.
+60. ÂNGELO: Menos eu? Mas eu estava na fábrica todos os dias.
     앙젤루: 나만 빼고? 난 매일 공장에 있었는데.
 
 61. MARCELO: Na fábrica, com a Neusa e com as máquinas, enquanto eu ficava na sala de reunião, sozinho.
@@ -245,7 +245,7 @@
     마르셀루: 어쩌면요. 하지만 잘못은 제 거예요, 아버지. 아버지 탓이 아니라.
 
 72. ÂNGELO: A culpa é dos dois, mas a conta é sua, e você vai pagar, como pagou a vitrine.
-    앙젤루: 잘못은 둘 다에게 있지만 값은 네가 치러야 한다. 그 진열장 값을 치렀듯이.
+    앙젤루: 앙젤루: 잘못은 우리 둘 다에게 있지만 값은 네가 치러야 한다. 그 진열장 값을 치렀듯이.
 
 73. MARCELO: Eu vou pagar cada real, e vendo a minha casa, se for preciso.
     마르셀루: 1헤알도 빠짐없이 갚을게요. 필요하면 집도 팔게요.
@@ -259,7 +259,7 @@
 76. ÂNGELO: Por isso mesmo, porque quem esconde gente perigosa acaba virando refém dela.
     앙젤루: 그러니까 더더욱 그래야지. 위험한 사람을 숨겨 주면 결국 그 사람의 인질이 되는 법이다.
 
-77. ÂNGELO: Fale com um advogado, se precisar, até eu sair daqui, e depois a verdade. Promete?
+77. ÂNGELO: Fala com um advogado, se precisar, até eu sair daqui, e depois a verdade. Promete?
     앙젤루: 필요하면 내가 여기서 나갈 때까지 변호사와 얘기해라. 그다음엔 진실이다. 약속하느냐?
 
 78. MARCELO: Prometo, pai.
@@ -339,7 +339,7 @@
 102. ÂNGELO: Eu faria diferente. Se pudesse voltar, teria feito isso há vinte anos.
     앙젤루: 나라면 다르게 하겠소. 돌아갈 수 있다면 20년 전에 그걸 했을 거요.
 
-103. HELENA: O senhor ainda pode fazer, hoje mesmo, com os dois filhos sentados na mesa.
+103. HELENA: O senhor ainda pode fazer, hoje mesmo, com os dois filhos sentados à mesa.
     엘레나: 아직 하실 수 있어요. 오늘이라도, 두 자녀를 한자리에 앉히고요.
 
 104. ÂNGELO: Com o Marcelo também, mesmo depois da Prisma?
@@ -351,7 +351,7 @@
 ### O ACORDO DE ACIONISTAS (주주간 계약)
 
 106. GIOVANA: Pai, a Helena me falou do acordo, e eu mesma redijo, já que sou advogada.
-    지오바나: 아버지, 엘레나한테 계약 얘기 들었어요. 내가 변호사니까 초안은 직접 쓸게요.
+    지오바나: 지오바나: 아버지, 엘레나한테 계약 얘기 들었어요. 제가 변호사니까 초안은 직접 쓸게요.
 
 107. ÂNGELO: E o Marcelo?
     앙젤루: 마르셀루는?
@@ -360,7 +360,7 @@
     지오바나: 얘기해 보겠대요. 처음으로 싸우지 않고 "응"이라고 했어요.
 
 109. THIAGO: Eu trago os números de quanto vale cada ação, para que ninguém discuta valor depois.
-    치아구: 주식 한 주가 얼마인지 숫자는 내가 가져올게요. 나중에 아무도 가치로 다투지 않게요.
+    치아구: 치아구: 주식 한 주가 얼마인지 숫자는 제가 가져올게요. 나중에 아무도 가치로 다투지 않게요.
 
 110. NEUSA: Seu Ângelo! Com licença, eu trouxe uma coisa lá da fábrica para o senhor.
     네우자: 세우 앙젤루! 실례할게요. 공장에서 드릴 게 있어서 가져왔어요.
@@ -374,8 +374,8 @@
 113. ÂNGELO: Mil e duzentas assinaturas? Todos eles?
     앙젤루: 1,200명이? 전부 다?
 
-114. NEUSA: Todos, e até o Kauã desenhou uma prensa com o braço engessado.
-    네우자: 전부요. 카우앙은 팔에 깁스한 프레스까지 그렸어요.
+114. NEUSA: Todos, e até o Kauã, com o braço engessado, desenhou uma prensa.
+    네우자: 네우자: 전부요. 카우앙은 깁스한 팔로 프레스 그림까지 그렸어요.
 
 115. ÂNGELO: Fábrica é gente, Helena, está vendo?
     앙젤루: 공장은 사람이오, 엘레나. 보이오?
@@ -392,7 +392,7 @@
 119. ÂNGELO: Com esse salame todo, eu duvido muito, mas obrigado mesmo assim.
     앙젤루: 그 살라미를 다 먹고서? 글쎄올시다. 그래도 고맙소.
 
-120. THIAGO: Helena, a Bia ainda não respondeu a sua mensagem, e já faz duas semanas.
+120. THIAGO: Helena, a Bia ainda não respondeu à sua mensagem, e já faz duas semanas.
     치아구: 엘레나, 비아가 아직 당신 문자에 답이 없어요. 벌써 2주째예요.
 
 ---
