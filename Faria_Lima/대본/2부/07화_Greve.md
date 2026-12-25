@@ -42,8 +42,8 @@
 05. HELENA: Um caminhão de som? Por quê?
     엘레나: 방송 트럭이요? 왜요?
 
-06. NEUSA: Por causa da PLR. Escuta só, porque dá para ouvir daqui de casa.
-    네우자: PLR 때문이에요. 들어 봐요. 우리 집에서도 들리거든요.
+06. NEUSA: Por causa da PLR. Escute só, porque dá para ouvir até pelo telefone.
+    네우자: PLR 때문이에요. 들어 보세요. 전화로도 들리거든요.
 
 07. OPERÁRIO: Sem PLR, sem trabalho! Sem PLR, sem trabalho!
     노동자: PLR 없이는 일도 없다! PLR 없이는 일도 없다!
@@ -69,7 +69,7 @@
 14. HELENA: Estou preocupada, o que é diferente de estar brava. Chego aí em quarenta minutos.
     엘레나: 걱정되는 거예요. 화난 거랑은 다르죠. 40분 안에 갈게요.
 
-15. NEUSA: Então vem de bota, porque o chão está cheio de panfleto.
+15. NEUSA: Então venha de bota, porque o chão está cheio de panfleto.
     네우자: 그럼 작업화 신고 오세요. 바닥에 전단지가 가득하거든요.
 
 ### O PORTÃO FECHADO (닫힌 정문)
@@ -81,7 +81,7 @@
     엘레나: 좋은 아침이에요, 발지르. 우리 사이에 합의가 있는 줄 알았는데요.
 
 18. VALDIR: Tinha, sobre demissão, e como ninguém foi demitido, isso eu respeito.
-    발지르: 있었지, 해고에 관해서. 아무도 해고 안 됐으니 그건 존중하오.
+    발지르: 있었소, 해고에 관해서. 아무도 해고 안 됐으니 그건 존중하오.
 
 19. HELENA: Então por que a greve?
     엘레나: 그럼 왜 파업이에요?
@@ -107,11 +107,11 @@
 26. HELENA: Thiago, quanto é isso?
     엘레나: 치아구, 그게 얼마예요?
 
-27. THIAGO: Pelo acordo antigo, dá uns quinze milhões, mais ou menos.
-    치아구: 예전 합의대로면 대략 1천5백만 정도요.
+27. THIAGO: Pelo acordo antigo, dá uns quinze milhões de reais.
+    치아구: 예전 합의대로면 대략 1천5백만 헤알이에요.
 
 28. VALDIR: E isso fora a correção, porque três anos é muito tempo.
-    발지르: 그것도 물가 보정은 빼고요. 3년은 긴 시간이니까.
+    발지르: 그것도 물가 보정은 뺀 거요. 3년은 긴 시간이니까.
 
 29. HELENA: Quinze milhões até o fim do mês...
     엘레나: 이달 말까지 1천5백만이라...
@@ -146,8 +146,8 @@
 39. HELENA: Eu sei, Valdir. Me deixa ver os números de novo, com calma, antes de responder.
     엘레나: 알아요, 발지르. 대답하기 전에 숫자를 차분하게 다시 보게 해 주세요.
 
-40. VALDIR: A senhora tem até o fim do dia, e depois disso o turno da tarde também para.
-    발지르: 오늘 하루 드리겠소. 그다음엔 오후조도 멈추오.
+40. VALDIR: Se não tiver resposta hoje, o turno da tarde também para.
+    발지르: 오늘 안에 답이 없으면 오후조도 멈추오.
 
 41. OPERÁRIA: E amanhã, o da noite!
     여성 노동자: 그리고 내일은 야간조도!
@@ -184,7 +184,7 @@
 51. HELENA: Thiago, qual é a nossa alternativa?
     엘레나: 치아구, 우리 대안이 뭐예요?
 
-52. THIAGO: Ou a gente paga e quebra com o banco, ou não paga e enfrenta a greve.
+52. THIAGO: Ou a gente paga e rompe com o banco, ou não paga e enfrenta a greve.
     치아구: 지급하고 은행과 틀어지거나, 안 주고 파업을 맞거나 둘 중 하나예요.
 
 53. HELENA: E as duas acabam no mesmo lugar, que é a empresa fechando as portas.
@@ -297,7 +297,7 @@
 88. VALDIR: Ver o quê?
     발지르: 뭘 보라는 거요?
 
-89. HELENA: Os números, todos os dos últimos três anos, mostrando para onde foi cada real.
+89. HELENA: Os números, todos eles, dos últimos três anos, mostrando para onde foi cada real.
     엘레나: 숫자요. 지난 3년 치 전부요. 1헤알 하나하나가 어디로 갔는지 보여 주는.
 
 90. CRISTINA: A empresa vai mesmo abrir as contas para o sindicato?
@@ -321,7 +321,7 @@
 96. HELENA: Com a minha assinatura e também com a do seu Ângelo.
     엘레나: 제 서명과, 세우 앙젤루의 서명까지요.
 
-97. VALDIR: E quanto tempo a senhora precisa para preparar tudo isso?
+97. VALDIR: E de quanto tempo a senhora precisa para preparar tudo isso?
     발지르: 그걸 다 준비하려면 시간이 얼마나 필요하오?
 
 98. HELENA: Me dá quarenta e oito horas, para eu preparar as contas e sentar com vocês.
@@ -336,7 +336,7 @@
 101. VALDIR: Em quarenta anos, nenhum patrão subiu neste caminhão, nem para falar, nem para pedir desculpas.
     발지르: 40년 동안 어떤 사장도 이 트럭에 올라온 적 없소. 말하러도, 사과하러도.
 
-102. HELENA: Eu não sou patrão, Valdir. Eu também sou empregada da fábrica, igual a vocês.
+102. HELENA: Eu não sou patroa, Valdir. Eu também sou empregada da fábrica, igual a vocês.
     엘레나: 저는 사장이 아니에요, 발지르. 저도 여러분과 똑같이 이 공장의 직원이에요.
 
 103. VALDIR: Pessoal, assembleia! Quem aceita as quarenta e oito horas, levanta a mão!
@@ -356,7 +356,7 @@
 107. HELENA: Obrigada, Valdir.
     엘레나: 고마워요, 발지르.
 
-108. VALDIR: Não agradece ainda, porque sem números em quarenta e oito horas, a greve volta, e maior.
+108. VALDIR: Não agradeça ainda, porque sem números em quarenta e oito horas, a greve volta, e maior.
     발지르: 아직 고마워하지 마시오. 48시간 안에 숫자가 없으면 파업은 돌아오오. 더 크게.
 
 109. HELENA: Vai ter números, todos eles.
@@ -372,7 +372,7 @@
     크리스치나: 그리고 하나 알고 싶어요. 3년 동안 이익이 없었다면, 돈은 어디로 간 거죠?
 
 113. HELENA: É exatamente o que eu também quero saber, Cristina.
-    엘레나: 그게 바로 나도 알고 싶은 거예요, 크리스치나.
+    엘레나: 그게 바로 저도 알고 싶은 거예요, 크리스치나.
 
 114. VALDIR: Helena, o meu neto tem oito anos e quer ser engenheiro, aqui mesmo, na Moretti.
     발지르: 엘레나, 내 손자가 여덟 살이오. 엔지니어가 되고 싶어 하지. 바로 여기, 모레치에서.
@@ -389,8 +389,8 @@
 118. THIAGO: E a gaveta trancada, com os papéis do Marcelo?
     치아구: 잠긴 서랍은요? 마르셀루 서류가 든 거요.
 
-119. HELENA: A gente começa pelo que está aberto, e a gaveta fica como a última porta.
-    엘레나: 열린 것부터 시작해요. 서랍은 마지막 문으로 남겨 두고요.
+119. HELENA: A gente começa pelo que está aberto, e a gaveta fica para o fim, como a última porta.
+    엘레나: 열린 것부터 시작해요. 서랍은 마지막 문으로 맨 끝에 남겨 두고요.
 
 120. NEUSA: Dona Helena, a senhora subiu no caminhão, e a fábrica inteira vai falar disso por anos.
     네우자: 엘레나 대표님, 트럭에 올라가셨잖아요. 공장 전체가 몇 년 동안 그 얘길 할 거예요.

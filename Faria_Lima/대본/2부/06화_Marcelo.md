@@ -59,7 +59,7 @@
     엘레나: 무슨 얘기예요?
 
 11. THIAGO: No terceiro parágrafo eles publicaram o valor exato da dívida com o banco e até a data da parcela.
-    치아구: 셋째 문단에 은행 부채 정확한 금액이랑 원금 만기일까지 실었어요.
+    치아구: 셋째 문단에 은행 부채 정확한 금액이랑 다음 상환일까지 실었어요.
 
 12. HELENA: Mas isso só estava na apresentação que eu fiz para o conselho.
     엘레나: 하지만 그건 내가 이사회에 한 발표 자료에만 있었어요.
@@ -87,7 +87,7 @@
 19. FURTADO: Mas o jornal não diz nada disso.
     푸르타두: 하지만 신문엔 그런 말이 전혀 없던데.
 
-20. HELENA: O jornal usou números velhos, e o senhor recebe o fluxo toda sexta. Já conferiu?
+20. HELENA: O jornal usou números velhos, e o senhor recebe o fluxo de caixa toda sexta. Já conferiu?
     엘레나: 신문은 옛날 숫자를 썼어요. 금요일마다 현금흐름표 받으시잖아요. 확인해 보셨어요?
 
 21. FURTADO: Conferi, sim, e lá estão cento e trinta e dois dias.
@@ -102,7 +102,7 @@
 24. HELENA: Combinado, o senhor vai saber antes de qualquer jornal.
     엘레나: 약속해요. 어떤 신문보다도 먼저 아시게 될 거예요.
 
-25. THIAGO: Viu? A transparência que a gente teve com o Furtado salvou a gente agora.
+25. THIAGO: Viu? A transparência que a gente teve com o Furtado nos salvou agora.
     치아구: 봤죠? 우리가 푸르타두한테 투명하게 한 게 지금 우릴 살렸어요.
 
 26. HELENA: Salvou com ele, mas e os outros fornecedores, os clientes e a Solaris?
@@ -178,7 +178,7 @@
     엘레나: 그 전에 마르셀루 씨와 단둘이 얘기해야 해요.
 
 50. GIOVANA: Boa sorte, e não deixa ele te fazer sentir culpada, porque ele é ótimo nisso.
-    지오바나: 행운을 빌어요. 그리고 오빠가 죄책감 느끼게 만들지 못하게 해요. 그런 데 아주 능하거든요.
+    지오바나: 행운을 빌어요. 그리고 오빠 때문에 죄책감 느끼지 마요. 그런 데 아주 능하거든요.
 
 ### FRENTE A FRENTE (단둘이 마주 앉아)
 
@@ -195,7 +195,7 @@
     엘레나: 금요일 오후에 기자랑 통화했어요?
 
 55. MARCELO: E se eu falei? Conselheiro pode conversar com quem quiser, que eu saiba.
-    마르셀루: 했으면요? 내가 알기로 이사는 누구랑든 얘기할 수 있어요.
+    마르셀루: 했으면요? 내가 알기로 이사는 누구와든 얘기할 수 있어요.
 
 56. HELENA: Pode, mas não pode passar números confidenciais do conselho para a imprensa.
     엘레나: 할 수 있죠. 하지만 이사회 기밀 숫자를 언론에 넘기면 안 되죠.
@@ -254,10 +254,10 @@
 74. HELENA: O seu voto vale, sim, mas não pode valer mais que a empresa inteira.
     엘레나: 당신 표엔 분명히 가치가 있어요. 하지만 회사 전체보다 더 가치 있을 순 없어요.
 
-75. HELENA: Marcelo, eu não sou sua inimiga. Eu preciso que esta empresa sobreviva, exatamente igual a você.
-    엘레나: 마르셀루, 나는 당신 적이 아니에요. 나도 이 회사가 살아남아야 해요, 당신과 똑같이요.
+75. HELENA: Marcelo, eu não sou sua inimiga. Eu preciso que esta empresa sobreviva, tanto quanto você.
+    엘레나: 마르셀루, 나는 당신 적이 아니에요. 나도 이 회사가 살아남아야 해요, 당신만큼이나요.
 
-76. MARCELO: Duvido que você saiba o que eu preciso de verdade.
+76. MARCELO: Duvido que você saiba do que eu preciso de verdade.
     마르셀루: 내가 진짜 뭐가 필요한지 당신이 알지 의심스럽네요.
 
 77. HELENA: Se você tivesse falado comigo antes de falar com o jornal, talvez eu soubesse.
@@ -266,7 +266,7 @@
 78. MARCELO: Acabou? Eu tenho trabalho.
     마르셀루: 끝났어요? 나 일 있어요.
 
-79. HELENA: Acabou, mas às três tem conselho extraordinário, que a Giovana convocou hoje cedo.
+79. HELENA: Acabou, mas às três tem reunião extraordinária do conselho, que a Giovana convocou hoje cedo.
     엘레나: 끝났어요. 그런데 세 시에 임시 이사회가 있어요. 지오바나가 오늘 아침에 소집했어요.
 
 80. MARCELO: E não mexa na minha gaveta, aquela que ficou na sua sala, porque ela ainda é minha.
@@ -305,7 +305,7 @@
     엘레나: 그리고 은행은 우리가 협상한 유예를 유지하려면 독립이사 최소 한 명을 요구하고 있어요.
 
 91. ÂNGELO: E quem seriam esses independentes que você tem em mente?
-    앙젤루: 그대가 생각하는 그 독립이사들은 누구요?
+    앙젤루: 생각해 둔 그 독립이사들은 누구요?
 
 92. GIOVANA: Eu tenho uma lista, com um ex-diretor de montadora e um auditor aposentado que é muito respeitado.
     지오바나: 명단이 있어요. 완성차 회사 전직 임원 한 명, 그리고 아주 존경받는 은퇴 감사인 한 명이요.
@@ -328,7 +328,7 @@
 98. HELENA: Eu também aprovo.
     엘레나: 저도 찬성합니다.
 
-99. MARCELO: Eu sou contra, e contra as três.
+99. MARCELO: Eu sou contra, e contra todas as três.
     마르셀루: 반대합니다. 세 가지 다.
 
 100. ÂNGELO: Dois a um, e ainda falta o meu voto.
@@ -337,7 +337,7 @@
 101. HELENA: Seu Ângelo, o senhor não precisa decidir hoje, e, se quiser, a gente adia a votação.
     엘레나: 세우 앙젤루, 오늘 결정하지 않으셔도 돼요. 원하시면 표결을 미루죠.
 
-102. MARCELO: Pai, pensa bem antes de votar, porque é a nossa família que está em jogo.
+102. MARCELO: Pai, pense bem antes de votar, porque é a nossa família que está em jogo.
     마르셀루: 아버지, 표 던지기 전에 잘 생각하세요. 걸려 있는 건 우리 가족이에요.
 
 103. ÂNGELO: Eu pensei a noite inteira, Marcelo, desde que li o jornal.
@@ -370,7 +370,7 @@
     앙젤루: 그건 사실이 아니다.
 
 112. MARCELO: Então por que o senhor nunca me deu a chave da primeira prensa, mas deu para a Neusa?
-    마르셀루: 그럼 왜 첫 번째 프레스 열쇠를 저한텐 한 번도 안 주시고, 네우자한텐 주셨어요?
+    마르셀루: 그럼 왜 첫 번째 프레스 열쇠를 나한텐 한 번도 안 주시고, 네우자한텐 주셨어요?
 
 113. ÂNGELO: Porque a Neusa sabia usar a prensa, e você só queria usar o cargo.
     앙젤루: 네우자는 프레스를 쓸 줄 알았으니까. 너는 직함만 쓰고 싶어 했고.
@@ -384,11 +384,11 @@
 116. ÂNGELO: Não, filha, porque ganhar contra um filho não é ganhar.
     앙젤루: 아니다, 얘야. 자식을 이기는 건 이기는 게 아니란다.
 
-117. HELENA: Seu Ângelo, eu sinto muito, porque não era isso que eu queria.
-    엘레나: 세우 앙젤루, 정말 죄송해요. 이걸 원한 건 아니었어요.
+117. HELENA: Seu Ângelo, eu sinto muito, mas não era isso que eu queria.
+    엘레나: 세우 앙젤루, 정말 죄송해요. 하지만 이걸 원한 건 아니었어요.
 
 118. ÂNGELO: Eu sei. Você queria a fábrica viva, e eu também, mas isso tem um preço.
-    앙젤루: 알아요. 당신은 공장이 살아 있길 원했고, 나도 그랬소. 하지만 거기엔 대가가 있소.
+    앙젤루: 알고 있소. 당신은 공장이 살아 있길 원했고, 나도 그랬소. 하지만 거기엔 대가가 있소.
 
 119. THIAGO: Helena, e a gaveta? Ele falou dela de novo, como se escondesse alguma coisa lá dentro.
     치아구: 엘레나, 그 서랍은요? 또 그 얘길 했잖아요. 안에 뭔가 숨긴 것처럼요.

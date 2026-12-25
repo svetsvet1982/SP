@@ -30,8 +30,8 @@
 01. FÁBIO: Dona Helena, chegou um e-mail da Solaris, e não é da qualidade, é do setor de compras.
     파비우: 엘레나 대표님, 솔라리스에서 이메일이 왔어요. 품질 쪽이 아니라 구매부에서요.
 
-02. HELENA: Mais reclamação de qualidade?
-    엘레나: 또 품질 클레임이에요?
+02. HELENA: Do setor de compras? Mais uma reclamação?
+    엘레나: 구매부요? 또 클레임이에요?
 
 03. FÁBIO: Não, é pior, porque é sobre preço.
     파비우: 아니요, 더 나빠요. 가격 얘기거든요.
@@ -131,7 +131,7 @@
 34. HELENA: Pode, mas a Solaris quer apostar no câmbio ou fabricar carros?
     엘레나: 그럴 수 있죠. 하지만 솔라리스는 환율에 베팅하고 싶은 거예요, 차를 만들고 싶은 거예요?
 
-35. LOPES: Muito esperta, mas mesmo assim ainda sobra uma diferença grande.
+35. LOPES: Muito esperta, mas mesmo assim sobra uma diferença grande.
     로피스: 아주 영리하네요. 그래도 여전히 차이가 크게 남아요.
 
 36. HELENA: E se a peça chinesa chegasse com defeito, o que aconteceria?
@@ -259,7 +259,7 @@
 76. HELENA: Não, numa peça nova e difícil, que muda toda hora.
     엘레나: 아니요. 새롭고 어렵고, 수시로 바뀌는 부품에서요.
 
-77. ROGÉRIO: Como as peças do carro elétrico, que ninguém ainda sabe fazer direito.
+77. ROGÉRIO: Como as peças do carro elétrico, que ainda ninguém sabe fazer direito.
     호제리우: 전기차 부품처럼요. 아직 아무도 제대로 만들 줄 모르는 거요.
 
 78. HELENA: Exatamente, e é assim que a ameaça da quarta força pode virar a nossa saída.
@@ -273,8 +273,8 @@
 
 ### MUDAR O JOGO (판을 바꾸다)
 
-81. INGRID: Senhora Helena, o Lopes me contou da reunião e ficou impressionado, mas não conta para ele.
-    잉그리드: 엘레나 씨, 로피스가 회의 얘기를 해 줬어요. 감명받았더군요. 그한텐 말하지 마요.
+81. INGRID: Senhora Helena, o Lopes me contou da reunião e ficou impressionado, mas não conte para ele que eu disse isso.
+    잉그리드: 엘레나 씨, 로피스가 회의 얘기를 해 줬어요. 감명받았더군요. 내가 말했다고는 하지 마요.
 
 82. HELENA: Não conto, mas eu vim falar de outra coisa, que é o carro elétrico.
     엘레나: 안 할게요. 그런데 다른 얘기를 하러 왔어요. 전기차요.
@@ -324,7 +324,7 @@
 97. THIAGO: Pela estimativa inicial, uns quarenta milhões, talvez com financiamento do BNDES.
     치아구: 초기 추정치로 4천만 정도요. BNDES 융자를 받을 수도 있고요.
 
-98. INGRID: Quarenta milhões numa empresa que estava quebrando há dois meses?
+98. INGRID: Quarenta milhões numa empresa que estava quase quebrando dois meses atrás?
     잉그리드: 두 달 전만 해도 망해 가던 회사에 4천만이라고요?
 
 99. HELENA: Que ainda está se recuperando, e é por isso que eu vim perguntar antes de investir.
@@ -345,8 +345,8 @@
 104. FÁBIO: E o suporte de freio, com os vinte e cinco por cento?
     파비우: 그럼 브레이크 브래킷은요, 그 25%는요?
 
-105. INGRID: Isso eu resolvo com o Lopes, que vai aceitar menos, pelo menos por enquanto.
-    잉그리드: 그건 내가 로피스랑 해결할게요. 적어도 당분간은 덜 받아들이게 할게요.
+105. INGRID: Isso eu resolvo com o Lopes, que vai aceitar uma redução menor, pelo menos por enquanto.
+    잉그리드: 그건 내가 로피스랑 해결할게요. 적어도 당분간은 더 작은 인하로 만족하게 할게요.
 
 ### SEIS MESES (6개월)
 
@@ -363,7 +363,7 @@
     엘레나: 알아요. 그리고 6개월 뒤엔 우린 다른 판에 있고 싶어요.
 
 110. LOPES: E um conselho, fora da ata: não são só os chineses que estão olhando a Moretti.
-    로피스: 그리고 회의록 밖에서 충고 하나. 모레치를 보고 있는 건 중국 업체만이 아니에요.
+    로피스: 그리고 회의록엔 안 남길 충고 하나 하죠. 모레치를 보고 있는 건 중국 업체만이 아니에요.
 
 111. HELENA: Como assim?
     엘레나: 무슨 뜻이에요?
@@ -392,7 +392,7 @@
 119. THIAGO: Pode deixar: vou discordar muito.
     치아구: 걱정 마요. 아주 많이 반대할 거예요.
 
-120. HELENA: Ótimo, porque é assim que se decide quarenta milhões: com briga e com número.
+120. HELENA: Ótimo, porque é assim que se decidem quarenta milhões: com briga e com número.
     엘레나: 좋아요. 4천만은 그렇게 결정하는 거니까요. 싸워 가면서, 숫자를 가지고.
 
 ---

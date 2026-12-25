@@ -38,11 +38,11 @@
 04. CRISTINA: O sindicato gosta de número, e a pizza vem depois.
     크리스치나: 노조는 숫자를 좋아해요. 피자는 그다음이고요.
 
-05. NEUSA: Fala por você, Cristina, porque eu gosto de pizza é agora.
-    네우자: 너나 그렇지, 크리스치나. 난 피자가 지금 좋거든.
+05. NEUSA: Fala por você, Cristina, porque pizza eu quero é agora.
+    네우자: 너나 그렇지, 크리스치나. 난 피자를 지금 먹고 싶거든.
 
 06. VALDIR: Senta, Neusa, que hoje você está do nosso lado da mesa.
-    발지르: 앉아, 네우자. 오늘은 우리 쪽 자리야.
+    발지르: 앉으시오, 네우자. 오늘은 우리 쪽 자리요.
 
 07. NEUSA: Eu sento no meio, porque esse é o meu lugar.
     네우자: 난 가운데 앉을게. 거기가 내 자리니까.
@@ -53,7 +53,7 @@
 09. HELENA: Se vocês acharem algum erro, a gente corrige na hora, na frente de todos.
     엘레나: 오류를 찾으시면 그 자리에서, 모두 앞에서 고칠게요.
 
-10. VALDIR: E a nossa regra é esta: o que for dito aqui, fica aqui até o acordo.
+10. VALDIR: E a nossa regra é esta: o que for dito aqui fica aqui até o acordo.
     발지르: 그리고 우리 규칙은 이거요. 여기서 한 말은 합의 전까지 여기 남소.
 
 11. HELENA: Combinado.
@@ -100,11 +100,11 @@
 24. CRISTINA: Espera, volta para o segundo ano, naquela linha de "serviços de terceiros".
     크리스치나: 잠깐, 둘째 해로 돌아가요. 그 "외부 용역" 항목이요.
 
-25. THIAGO: Serviços de terceiros inclui limpeza, segurança, transporte e consultoria.
+25. THIAGO: A linha de serviços de terceiros inclui limpeza, segurança, transporte e consultoria.
     치아구: 외부 용역에는 청소, 경비, 운송, 컨설팅이 들어가요.
 
-26. CRISTINA: Essa linha subiu de cinco para nove milhões, e justamente num ano de prejuízo.
-    크리스치나: 그 항목이 5백만에서 9백만으로 올랐어요. 하필 적자인 해에요.
+26. CRISTINA: Essa linha está em nove milhões justamente num ano de prejuízo, e antes era cinco.
+    크리스치나: 하필 적자인 해에 그 항목이 9백만이에요. 전엔 5백만이었는데요.
 
 27. THIAGO: Você tem razão. Deixa eu abrir o detalhe para a gente ver.
     치아구: 맞아요. 세부 내역을 열어서 같이 보죠.
@@ -146,7 +146,7 @@
     크리스치나: 보고서 없는 컨설팅이라... 공장에선 그걸 다른 이름으로 불러요.
 
 40. VALDIR: Calma, Cristina, que a gente ainda não sabe de nada.
-    발지르: 진정해, 크리스치나. 아직 아무것도 모르잖아.
+    발지르: 진정하시오, 크리스치나. 아직 아무것도 모르잖소.
 
 41. CRISTINA: Eu sei o que eu vejo, Valdir.
     크리스치나: 난 내가 보는 걸 알아요, 발지르.
@@ -163,8 +163,8 @@
 45. HELENA: E ainda tem o estoque, com seis meses de aço quando bastavam dois.
     엘레나: 그리고 재고도 있어요. 두 달 치면 될 걸 6개월 치 철강을 쌓아 뒀죠.
 
-46. THIAGO: Que, aliás, ainda tem aquela história mal contada do Furtado.
-    치아구: 게다가 거기엔 아직 푸르타두의 애매한 얘기도 남아 있고요.
+46. THIAGO: E, aliás, nesse estoque ainda tem aquela história mal contada do Furtado.
+    치아구: 게다가 그 재고엔 아직 푸르타두의 애매한 얘기도 남아 있고요.
 
 47. VALDIR: Então a empresa dizia que "não tem lucro", mas tinha dinheiro para isso tudo.
     발지르: 그러니까 회사는 "이익이 없다"면서, 이 모든 데 쓸 돈은 있었구먼.
@@ -184,7 +184,7 @@
     크리스치나: 숫자를 보니 더 화가 나요. 돈은 어디로 간 거예요?
 
 52. HELENA: Uma parte a gente sabe, porque foi máquina parada e aço no lixo, o que é puro desperdício.
-    엘레나: 일부는 알아요. 서 있는 기계, 버려진 철강이죠. 순전한 낭비예요.
+    엘레나: 일부는 알아요. 멈춰 선 기계, 버려진 철강이죠. 순전한 낭비예요.
 
 53. CRISTINA: E a Prisma? E os carros?
     크리스치나: 프리즈마는요? 차들은요?
@@ -217,13 +217,13 @@
     크리스치나: 알아요, 네우자. 그래서 아직 여기 앉아 있는 거예요.
 
 63. VALDIR: Está bem, a investigação fica com a senhora. Mas e a PLR, os quinze milhões?
-    발지르: 좋소, 조사는 당신 몫이오. 하지만 PLR은, 1천5백만은?
+    발지르: 좋소, 조사는 대표께 맡기겠소. 하지만 PLR은, 1천5백만은?
 
 64. THIAGO: Hoje temos cento e trinta e cinco dias de caixa, e pagando tudo, caímos para noventa.
     치아구: 지금 현금은 135일 치예요. 다 지급하면 90일로 떨어지고요.
 
 65. THIAGO: Aí o banco cancela a carência, a parcela de cinquenta milhões vence, e acabou.
-    치아구: 그럼 은행이 유예를 취소하고, 5천만 원금이 만기가 돼요. 그걸로 끝이에요.
+    치아구: 그럼 은행이 유예를 취소하고, 5천만짜리 상환분이 바로 만기가 돼요. 그걸로 끝이에요.
 
 66. VALDIR: Então vocês querem que a gente espere mais, depois de três anos esperando?
     발지르: 그럼 3년이나 기다렸는데, 우리더러 더 기다리라는 거요?
@@ -237,7 +237,7 @@
 69. HELENA: São duas partes, a PLR atrasada e a PLR nova, e a gente vai separar uma da outra.
     엘레나: 두 부분이에요. 밀린 PLR과 새 PLR. 이 둘을 나눠서 보죠.
 
-70. CRISTINA: Então começa pela atrasada, porque aquilo é dívida.
+70. CRISTINA: Então comece pela atrasada, porque aquilo é dívida.
     크리스치나: 그럼 밀린 것부터 해요. 그건 빚이니까.
 
 71. HELENA: É dívida, e dívida se paga. A proposta são seis parcelas, a primeira em trinta dias.
