@@ -86,7 +86,7 @@
     루이자: ……
 
 22. LUÍSA: Pronto. Guardado. Armário 47. Satisfeito, araponga?
-    루이자: 됐어. 보관했어. 47번 함. 만족해, 첩보원 양반?
+    루이자: 됐어. 보관했어. 47번 보관함. 만족해, 첩보원 양반?
 
 23. HENRIQUE: Como você sabe que eu sou araponga?
     엔히키: 제가 첩보원인 건 어떻게 알아요?
@@ -148,7 +148,7 @@
 42. LUÍSA: ... Tá. Ele parou. Está comprando água de coco.
     루이자: …… 알았어. 멈췄어. 코코넛 워터 사고 있어.
 
-43. HENRIQUE: Então era só sede. Ótimo. Senta. Leia isso.
+43. HENRIQUE: Então era só sede. Ótimo. Senta. Lê isso.
     엔히키: 그럼 그냥 목말랐던 거네요. 잘됐어요. 앉아요. 이거 읽어요.
 
 44. LUÍSA: (lendo) "Alvo 233. Luísa Ferraz. Quinta, 21h10: Asa Sul, Brasília. Sexta, 7h: mesmo endereço. Fonte provável identificada."

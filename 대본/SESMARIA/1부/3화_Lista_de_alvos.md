@@ -145,11 +145,11 @@
 41. NANDA: Então errava o quê?
     난다: 그럼 뭘 틀렸는데?
 
-42. HENRIQUE: A segunda linha. Sempre o mesmo acorde. Eu reclamava toda vez.
-    엔히키: 둘째 줄이야. 늘 같은 코드에서. 내가 매번 투덜댔지.
+42. HENRIQUE: A primeira linha. Sempre o mesmo acorde. Eu reclamava toda vez.
+    엔히키: 첫 줄이야. 늘 같은 코드에서. 내가 매번 투덜댔지.
 
-43. NANDA: Qual é a segunda linha?
-    난다: 둘째 줄이 뭔데?
+43. NANDA: Qual é a primeira linha?
+    난다: 첫 줄이 뭔데?
 
 44. HENRIQUE: "Nada do que foi será." Sem espaço. Sem acento.
     엔히키: "지나간 건 그대로 돌아오지 않아." 띄어쓰기 없이. 악센트 없이.
@@ -160,8 +160,8 @@
 46. HENRIQUE: Toda fonte mente um pouco. Mas o Renato não mentia sobre música.
     엔히키: 모든 소스는 조금씩 거짓말해. 근데 헤나투는 음악으로는 거짓말 안 했어.
 
-47. NANDA: Digitando. N-A-D-A... foi... será.
-    난다: 입력 중. N-A-D-A…… foi…… será.
+47. NANDA: Digitando. N-A-D-A... foi... sera.
+    난다: 입력 중. N-A-D-A…… foi…… sera.
 
 48. NANDA: ...
     난다: ……
@@ -178,7 +178,7 @@
     폰세카: 나시멘투. 토요일 밤에 청사에? 가족도 없나?
 
 52. DÉBORA: Tenho um gato, doutor. Ele entende.
-    데보라: 고양이 한 마리 있어요, 국장님. 이해해 줘요.
+    데보라: 고양이 한 마리 있어요, 국장님. 걔는 이해해 줘요.
 
 53. FONSECA: Senta. É sobre o caso do Renato Duarte, e quero que você escute.
     폰세카: 앉아. 헤나투 두아르치 사건 얘기야. 잘 들어.
@@ -392,8 +392,8 @@
 122. NANDA: Tio, tu ficou pálido. Tá passando mal?
      난다: 아저씨, 얼굴 하얘졌어. 어디 안 좋아?
 
-123. HENRIQUE: Fome. Eu não janto desde que saí de Brasília.
-     엔히키: 배고파서. 브라질리아를 떠난 뒤로 저녁을 못 먹었어.
+123. HENRIQUE: Fome. Não comi nada desde que saí de Brasília.
+     엔히키: 배고파서. 브라질리아를 떠난 뒤로 아무것도 못 먹었어.
 
 124. NANDA: Tem miojo na cozinha. Mentiroso, mas tem miojo.
      난다: 부엌에 라면 있어. 거짓말쟁이지만, 라면은 있어.
@@ -469,8 +469,8 @@
 147. HENRIQUE: Nanda. O quarto nome.
      엔히키: 난다. 네 번째 이름.
 
-148. NANDA: (lendo) "Alvo 1412. Beatriz Sakamoto Prado. Dezessete anos. Ontem, 17h02: saída do Colégio Santa Amália. Trajeto a pé até a Rua Maranhão."
-     난다: (읽으며) "표적 1412. 베아트리스 사카모투 프라두. 17세. 어제 17시 02분: 산타 아말리아 학교 출발. 마라냥 거리까지 도보 이동."
+148. NANDA: (lendo) "Alvo 1412. Beatriz Sakamoto Prado. Dezessete anos. Sexta, 17h02: saída do Colégio Santa Amália. Trajeto a pé até a Rua Maranhão."
+     난다: (읽으며) "표적 1412. 베아트리스 사카모투 프라두. 17세. 금요일 17시 02분: 산타 아말리아 학교 출발. 마라냥 거리까지 도보 이동."
 
 149. HENRIQUE: Rua Maranhão. É a casa da mãe dela.
      엔히키: 마라냥 거리. 그 애 엄마 집이야.

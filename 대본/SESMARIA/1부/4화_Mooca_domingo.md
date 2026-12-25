@@ -9,7 +9,7 @@
 > - 반영 현안: P1 (불법 감시 「Abin paralela」) · 배경: 청년 기후운동 · 독재기(1980 ABC 파업) 감시의 기억
 > - 난이도: B1+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 없음).
-> - 문법 초점: presente do subjuntivo (quero que / não quero que / antes que / até que / desde que / a não ser que / embora / talvez / para que + 접속법 현재) · 접속법 과거(como se eu fosse, embora dissesse, para que não passasse) · 미래 접속법(se der, o que você quiser)
+> - 문법 초점: presente do subjuntivo (quero que / não quero que / antes que / até que / desde que / a não ser que / embora / talvez / para que + 접속법 현재) · 접속법 과거(como se eu fosse, embora dissesse, para que não passasse) · 미래 접속법(se der, no horário que você quiser)
 > - 핵심 어휘: rastrear · metadado · ponto de encontro · cobertura
 > - 이번 화의 복선 설치: **F2 Dona Keiko의 낡은 재봉가위**(「천, 실, 빨랫줄까지 자른다」 → 4부 11화 밧줄 절단, 5부 12화) · Bia의 기후 시위·COP 꿈(→4부) · Marcela와의 냉전(→2부 PagLivre 대리) · Henrique 아버지가 1980년 파업 때 감시당했던 기억 · 은색 SUV
 > - 이번 화의 복선 회수: 3화 표적 1412번 Bia · 1화 Bia의 「할머니가 스토리를 더 올린다」(→위치 노출의 또 다른 통로)
@@ -106,8 +106,8 @@
 28. HENRIQUE: Voltaram como? De metrô?
     엔히키: 어떻게 돌아왔어? 지하철?
 
-29. BIA: De metrô até a Consolação. Depois a gente veio a pé, conversando.
-    비아: 콘솔라상까지 지하철. 그다음엔 수다 떨면서 걸어왔어.
+29. BIA: De metrô até a Consolação. Depois a gente foi a pé, conversando.
+    비아: 콘솔라상까지 지하철. 그다음엔 수다 떨면서 걸어갔어.
 
 30. HENRIQUE: Pela Angélica ou pela Augusta?
     엔히키: 안젤리카 길로, 아니면 아우구스타 길로?
@@ -180,11 +180,11 @@
 52. HENRIQUE: Nada. Eu estou lavando a louça, como qualquer filho educado.
     엔히키: 아무 일도. 착한 아들답게 설거지하고 있잖아.
 
-53. MARCELA: Você nunca lava a louça, a não ser que queira falar sozinho comigo. Fala.
+53. MARCELA: Você nunca lava a louça, a não ser que queira falar a sós comigo. Fala.
     마르셀라: 당신 나랑 단둘이 얘기하고 싶을 때 아니면 설거지 안 하잖아. 말해.
 
-54. HENRIQUE: Quero que a Bia durma aqui na mãe por uns dias.
-    엔히키: 비아가 며칠 엄마 집에서 잤으면 해.
+54. HENRIQUE: Quero que a Bia durma aqui na minha mãe por uns dias.
+    엔히키: 비아가 며칠 우리 엄마 집에서 잤으면 해.
 
 55. MARCELA: Aqui? Por quê? A escola dela é em Higienópolis, do outro lado da cidade.
     마르셀라: 여기서? 왜? 얘 학교는 도시 반대편 이지에노폴리스인데.
@@ -395,7 +395,7 @@
 123. MARCELA: Olhando a nossa filha?
      마르셀라: 우리 딸을 보고 있다고?
 
-124. HENRIQUE: Olhando a mim. Ela está perto de mim, e por isso eu peço três dias.
+124. HENRIQUE: Olhando para mim. Ela está perto de mim, e por isso eu peço três dias.
      엔히키: 나를 보는 거야. 얘가 내 곁에 있으니까. 그래서 사흘을 달라는 거고.
 
 125. BIA: Pai... você está mentindo um pouco, né? Só um pouco.

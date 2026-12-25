@@ -135,8 +135,8 @@
 38. PAULA: Parabéns. Você acabou de perder um cliente que pagava dois milhões por ano.
     파울라: 축하해. 방금 1년에 200만 내던 고객을 날렸어.
 
-39. HENRIQUE: Eu salvei o fundo de comprar uma lavanderia de quarenta milhões.
-    엔히키: 전 펀드가 4천만짜리 세탁소를 사는 걸 막았고요.
+39. HENRIQUE: E eu impedi o fundo de comprar uma lavanderia de quarenta milhões.
+    엔히키: 그리고 전 펀드가 4천만짜리 세탁소를 사는 걸 막았고요.
 
 40. PAULA: Você sempre precisa ter razão desse jeito, na frente do cliente?
     파울라: 꼭 고객 앞에서 그런 식으로 옳아야 돼?

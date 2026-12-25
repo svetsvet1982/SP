@@ -142,14 +142,14 @@
 40. HENRIQUE: Saí andando rápido. É diferente, embora pareça a mesma coisa.
     엔히키: 빨리 걸어 나갔죠. 똑같아 보여도 그건 달라요.
 
-41. DÉBORA: Quem mandaria as suas coordenadas para você mesmo, de madrugada?
-    데보라: 누가 새벽에 당신 좌표를 당신한테 보내겠어?
+41. DÉBORA: Quem mandaria as suas coordenadas para você mesmo, no meio da noite?
+    데보라: 누가 한밤중에 당신 좌표를 당신한테 보내겠어?
 
 42. HENRIQUE: Alguém que quer que eu saiba que está olhando.
     엔히키: 자기가 보고 있다는 걸 내가 알길 바라는 누군가요.
 
-43. DÉBORA: Ou alguém que você inventou agora. Eu sou de Recife, não de ontem.
-    데보라: 아니면 방금 지어낸 누군가거나. 난 헤시피 출신이지, 어제 태어난 게 아니야.
+43. DÉBORA: Ou alguém que você inventou agora. Sou de Recife e não nasci ontem.
+    데보라: 아니면 방금 지어낸 누군가거나. 난 헤시피 출신이고, 어제 태어난 사람도 아니야.
 
 44. HENRIQUE: Então me diga uma coisa: por que a Federal abriu inquérito num suicídio?
     엔히키: 그럼 하나만 말해 주세요. 자살 사건에 왜 연방경찰이 수사를 개시했죠?
