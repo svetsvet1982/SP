@@ -39,7 +39,7 @@
 04. THIAGO: Obrigado.
     치아구: 고마워요.
 
-05. LUCAS: Por isso eu quero te fazer uma proposta: venha para a PagFácil como o nosso CFO.
+05. LUCAS: Por isso eu quero te fazer uma proposta: vem pra PagFácil como o nosso CFO.
     루카스: 그래서 제안 하나 하고 싶어요. 파그파실로 와요. 우리 CFO로.
 
 06. THIAGO: Eu já tenho uma empresa, Lucas, que é a Lupa.
@@ -51,7 +51,7 @@
 08. THIAGO: Meio por cento?
     치아구: 0.5%요?
 
-09. LUCAS: Se a gente virar unicórnio, esse meio por cento vale cinco milhões de dólares.
+09. LUCAS: Se a gente virar unicórnio, esse meio por cento vai valer cinco milhões de dólares.
     루카스: 우리가 유니콘이 되면 그 0.5%가 5백만 달러예요.
 
 10. THIAGO: E o que é que eu teria que fazer em troca?
@@ -81,7 +81,7 @@
     엘레나: 그리고 거절했죠.
 
 18. THIAGO: Disse, mas não vou mentir para você: por dois segundos, eu pensei no assunto.
-    치아구: 했어요. 하지만 거짓말은 안 할게요. 2초 동안은 진지하게 생각했어요.
+    치아구: 했어요. 하지만 거짓말은 안 할게요. 2초 동안은 생각해 봤어요.
 
 19. HELENA: Dois segundos é humano, Thiago, e o que importa mesmo é o terceiro.
     엘레나: 2초는 인간적인 거예요, 치아구. 진짜 중요한 건 세 번째 초죠.
@@ -256,11 +256,11 @@
 75. INVESTIDOR: Fernanda, qual é a sua recomendação?
     투자위원: 페르난다, 권고는 무엇입니까?
 
-76. FERNANDA: Há duas semanas, eu recomendaria investir os cinquenta milhões sem pensar duas vezes.
+76. FERNANDA: Há duas semanas, eu teria recomendado investir os cinquenta milhões sem pensar duas vezes.
     페르난다: 2주 전이었다면 두 번 생각하지 않고 5천만 투자를 권고했을 겁니다.
 
 77. FERNANDA: Hoje, eu recomendo não investir agora, ou então investir com condições.
-    페르난다: 오늘은 지금은 투자하지 말 것을, 아니면 조건부로 투자할 것을 권고합니다.
+    페르난다: 오늘은 당장은 투자하지 말거나, 아니면 조건부로 투자할 것을 권고합니다.
 
 78. INVESTIDOR: Que condições?
     투자위원: 어떤 조건이요?
@@ -339,7 +339,7 @@
 102. THIAGO: Para o Rodrigo.
     치아구: 호드리구한테요.
 
-103. INVESTIDOR: Excelente trabalho, senhora Helena, e a Aurora vai indicar a Lupa a outros fundos.
+103. INVESTIDOR: Excelente trabalho, dona Helena, e a Aurora vai indicar a Lupa a outros fundos.
     투자위원: 엘레나 씨, 아주 훌륭한 일이었습니다. 오로라가 다른 펀드에 루파를 추천하겠습니다.
 
 104. HELENA: Obrigada, mas peço que, depois do comitê, ninguém comente o anexo, porque ele é confidencial.

@@ -49,8 +49,8 @@
 08. DONA SOCORRO: Finalmente! A Bia fala de vocês todo dia: "A Helena disse, o Thiago fez."
     도나 소코후: 드디어! 비아가 매일 두 분 얘기를 해요. "엘레나가 그랬어, 치아구가 그랬어."
 
-09. HELENA: Ela fala da senhora também, do feijão e da matemática que a senhora ensinava com feijão.
-    엘레나: 비아도 어머님 얘기를 해요. 콩이랑, 콩으로 가르쳐 주신 수학 얘기요.
+09. HELENA: Ela fala da senhora também, e da matemática que a senhora ensinava com feijão.
+    엘레나: 비아도 어머님 얘기를 해요. 콩으로 가르쳐 주신 수학 얘기요.
 
 10. DONA SOCORRO: Era o que eu tinha em casa, minha filha: feijão e paciência.
     도나 소코후: 그게 집에 있는 전부였어요. 콩이랑 인내심.
@@ -65,21 +65,21 @@
     치아구: 저는 리베르다지 출신 일본계 브라질인이에요, 도나 소코후. 거기선 페이조아다를 젓가락으로 먹어요.
 
 14. DONA SOCORRO: Aqui não, que aqui é de colher, e todo mundo repete duas vezes.
-    도나 소코후: 여기선 안 돼요. 여긴 숟가락이고, 다들 두 번 더 먹어요.
+    도나 소코후: 여기선 안 돼요. 여긴 숟가락이고, 다들 두 번은 먹어요.
 
 15. BIA: Lá na quebrada a gente chama isso de "regra da casa", e ninguém discute.
     비아: 우리 동네에선 그걸 "집안 규칙"이라고 해요. 아무도 토 안 달아요.
 
 ### O JANTAR (저녁 식사)
 
-16. DONA SOCORRO: Senta, Helena, que a cadeira boa é sua, porque é a única que não balança.
-    도나 소코후: 앉아요, 엘레나. 좋은 의자는 당신 거예요. 유일하게 안 흔들리는 거라서.
+16. DONA SOCORRO: Senta, Helena, a cadeira boa é sua, porque é a única que não balança.
+    도나 소코후: 앉아요, 엘레나. 좋은 의자는 엘레나 몫이에요. 유일하게 안 흔들리는 거라서.
 
 17. HELENA: Obrigada, dona Socorro. A Bia me contou que a senhora é costureira.
     엘레나: 고마워요, 도나 소코후. 재봉사시라고 비아가 그랬어요.
 
 18. DONA SOCORRO: Faz trinta anos, primeiro numa fábrica no Brás e depois em casa, e essa máquina pagou a faculdade.
-    도나 소코후: 30년 됐어요. 처음엔 브라스의 공장에서, 그다음엔 집에서요. 저 재봉틀이 대학 등록금을 냈죠.
+    도나 소코후: 30년 됐어요. 처음엔 브라스의 공장에서, 그다음엔 집에서요. 저 재봉틀이 대학을 보냈죠.
 
 19. THIAGO: A Bia estudou na USP com bolsa, não foi?
     치아구: 비아는 장학금 받고 USP 다녔잖아요?
@@ -114,7 +114,7 @@
 29. BIA: Eu disse que alguém tinha que ficar de olho, e isso era verdade.
     비아: 누군가는 지켜봐야 한다고 했잖아요. 그건 사실이었어요.
 
-30. BIA: Mas tinha outra coisa, porque foi a dona Zuleica que me pediu para ficar.
+30. BIA: Mas tinha outra coisa: foi a dona Zuleica que me pediu para ficar.
     비아: 하지만 다른 이유도 있었어요. 조이레이카 여사님이 남으라고 부탁하셨거든요.
 
 31. HELENA: A dona Zuleica? E ela pediu o quê, exatamente?
@@ -129,7 +129,7 @@
 34. THIAGO: "Eles" quem?
     치아구: "그들"이 누군데요?
 
-35. BIA: Ela não disse, mas eu acho que era vocês dois.
+35. BIA: Ela não disse, mas eu acho que eram vocês dois.
     비아: 말씀 안 하셨어요. 하지만 두 분이었던 것 같아요.
 
 36. HELENA: E o que foi que você viu, Bia, em todo esse tempo lá dentro?
@@ -150,7 +150,7 @@
 41. BIA: Eu sei, e foi exatamente o que eu pensei, até eu ver a lista.
     비아: 알아요. 저도 딱 그렇게 생각했어요. 그 목록을 보기 전까진요.
 
-42. DONA SOCORRO: Vocês vão falar de trabalho agora? Então comem primeiro, e a preocupação fica pra depois.
+42. DONA SOCORRO: Vocês vão falar de trabalho agora? Então comam primeiro, e a preocupação fica pra depois.
     도나 소코후: 이제 일 얘기 할 거예요? 그럼 먼저 먹어요. 걱정은 나중에 하고.
 
 43. THIAGO: A senhora parece a dona Zuleica falando. "Café primeiro, crise depois."
@@ -171,7 +171,7 @@
 48. DONA SOCORRO: A regra é duas vezes, meu filho, e a terceira já é carinho.
     도나 소코후: 규칙은 두 번이에요, 얘야. 세 번째는 정이고.
 
-49. BIA: Mãe, a gente vai pro meu quarto, porque a gente precisa do computador.
+49. BIA: Mãe, a gente vai pro meu quarto, que eu preciso do computador.
     비아: 엄마, 우리 제 방으로 갈게요. 컴퓨터가 필요해서요.
 
 50. DONA SOCORRO: Vai, que eu levo o café, mas não fiquem até tarde, porque amanhã é domingo e tem missa.
@@ -239,7 +239,7 @@
 70. THIAGO: Mas ainda falta o principal.
     치아구: 하지만 아직 제일 중요한 게 빠졌어요.
 
-71. THIAGO: O dinheiro, porque por que a VLA faria isso, se ela não ganha nada com a Ipê comprando?
+71. THIAGO: O dinheiro. Por que a VLA faria isso, se ela não ganha nada com a Ipê comprando?
     치아구: 돈이요. 이페가 산다고 VLA가 버는 것도 없는데, VLA가 왜 그러겠어요?
 
 72. HELENA: A VLA não ganha, mas a Lumen, talvez, ganhe.
@@ -275,7 +275,7 @@
     엘레나: 비아, 그릴 종이 있어요?
 
 82. BIA: Tem o caderno de costura da minha mãe, se servir. Pode ser?
-    비아: 엄마 재봉 공책이 있는데, 괜찮으면요. 써도 돼요?
+    비아: 엄마 재봉 공책이 있는데, 그거라도 될까요?
 
 83. HELENA: Pode. No meio fica a VLA, que entra nas empresas como consultoria.
     엘레나: 돼요. 가운데에 VLA를 둬요. 컨설팅으로 회사에 들어가는 거죠.
@@ -283,7 +283,7 @@
 84. THIAGO: E ela vê tudo: os números reais, as fraquezas e o preço mínimo que a família aceitaria.
     치아구: 그리고 모든 걸 보죠. 실제 숫자, 약점, 가족이 받아들일 최저 가격까지.
 
-85. HELENA: Com uma seta para a direita, a Ipê, que recebe essa informação pela sala da Lumen.
+85. HELENA: Numa seta para a direita fica a Ipê, que recebe essa informação pela sala da Lumen.
     엘레나: 오른쪽 화살표는 이페예요. 루멘 방을 통해서 그 정보를 받아요.
 
 86. BIA: E faz uma oferta perfeita, baixa, mas que a família aceita, porque está com medo.
@@ -382,7 +382,7 @@
     비아: 22년 동안 커피를 내리고, 비밀도 지켜 온 분을 만나려고요.
 
 117. DONA SOCORRO: Então leva bolo de fubá para ela, porque ninguém fala de segredo com a boca vazia.
-    도나 소코후: 그럼 그분한테 옥수수 케이크 갖다드려. 빈입으로 비밀 얘기 하는 사람은 없으니까.
+    도나 소코후: 그럼 그분한테 옥수수 케이크 갖다드려. 빈 입으로 비밀 얘기 하는 사람은 없으니까.
 
 118. HELENA: Dona Socorro, a senhora é a melhor estrategista que eu já conheci.
     엘레나: 도나 소코후, 어머님이 제가 만나 본 최고의 전략가세요.

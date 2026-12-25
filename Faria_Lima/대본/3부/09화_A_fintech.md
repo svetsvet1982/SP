@@ -143,7 +143,7 @@
 38. LUCAS: Claro, claro! Rafa, vem cá e mostra os dados para eles, tudo o que pedirem.
     루카스: 물론이죠, 물론! 하파, 이리 와서 이분들께 데이터 보여 드려. 요청하는 건 다.
 
-39. ANALISTA: Oi, pode me chamar de Rafa, que eu cuido dos painéis aqui.
+39. ANALISTA: Oi, pode me chamar de Rafa. Eu cuido dos painéis aqui.
     애널리스트: 안녕하세요, 하파라고 부르세요. 여기 대시보드 담당이에요.
 
 40. LUCAS: E antes que eu esqueça, a nossa estratégia de crescimento foi feita pela VLA.
@@ -174,7 +174,7 @@
     루카스: 중요하다고 생각 안 했어요. 컨설팅은 사소한 거고, 진짜 중요한 건 성장이니까요.
 
 49. BIA: Lá na quebrada a gente chama isso de "o detalhe que vira o assunto", sabia?
-    비아: 우리 동네에선 그걸 "화제가 되는 사소한 것"이라고 해요, 알아요?
+    비아: 우리 동네에선 그걸 "본론이 되어 버리는 사소한 것"이라고 해요, 알아요?
 
 50. LUCAS: Gostei, e vou usar isso no meu próximo pitch.
     루카스: 좋네요. 다음 피치에서 써먹어야지.
@@ -238,8 +238,8 @@
 69. THIAGO: Ótima pergunta. Rafa, você consegue fazer uma análise de coorte com esses dados?
     치아구: 좋은 질문이에요. 하파, 이 데이터로 코호트 분석 할 수 있어요?
 
-70. THIAGO: Isso, a ideia é ver quem entrou em janeiro e quantos ainda usam em fevereiro, março e abril.
-    치아구: 맞아요. 1월에 들어온 사람 중 2월, 3월, 4월에 몇 명이 아직 쓰는지 보는 거예요.
+70. THIAGO: A ideia é ver quem entrou em janeiro e quantos ainda usam em fevereiro, março e abril.
+    치아구: 1월에 들어온 사람 중 2월, 3월, 4월에 몇 명이 아직 쓰는지 보는 거예요.
 
 71. BIA: Coorte é tipo turma de escola?
     비아: 코호트는 학교 반 같은 거예요?
@@ -257,9 +257,9 @@
     비아: 1년 만에 만 명에서 8백 명으로.
 
 76. THIAGO: Oito por cento ficam e noventa e dois vão embora, e isso se chama churn, que é abandono.
-    치아구: 8%가 남고 92%가 떠나요. 그걸 처언, 그러니까 이탈이라고 해요.
+    치아구: 8%가 남고 92%가 떠나요. 그걸 천(churn), 그러니까 이탈이라고 해요.
 
-77. HELENA: Então a PagFácil cresce porque entra muita gente, e não porque a gente fica.
+77. HELENA: Então a PagFácil cresce porque entra muita gente, e não porque o pessoal fica.
     엘레나: 그럼 파그파실은 사람이 많이 들어와서 크는 거지, 남아서 크는 게 아니네요.
 
 78. THIAGO: É um balde furado, que eles enchem por cima mais rápido do que vaza embaixo, pelo menos por enquanto.
@@ -309,7 +309,7 @@
 92. ANALISTA: Mais ou menos metade da taxa, entre banco, servidor e fraude.
     애널리스트: 수수료의 절반 정도요. 은행, 서버, 사기 방지 비용까지 해서요.
 
-93. THIAGO: Então sobram quinze reais por mês, que vezes dois meses dá um LTV de trinta reais.
+93. THIAGO: Então sobram quinze reais por mês, e vezes dois meses dá um LTV de trinta reais.
     치아구: 그럼 한 달에 15헤알이 남고, 곱하기 두 달이면 LTV는 30헤알이에요.
 
 94. BIA: Quer dizer que eles gastam noventa para trazer e ganham trinta.
@@ -383,7 +383,7 @@
 116. HELENA: Ele disse "o principal", e o principal sócio da VLA é o Rodrigo.
     엘레나: "제일 높은 분"이라고 했죠. 그리고 VLA의 제일 높은 파트너는 호드리구예요.
 
-117. THIAGO: A VLA faz a estratégia, os números ficam bonitos e um fundo investe, que é sempre o mesmo padrão.
+117. THIAGO: A VLA faz a estratégia, os números ficam bonitos e um fundo investe: é sempre o mesmo padrão.
     치아구: VLA가 전략을 짜고, 숫자가 예뻐지고, 펀드가 투자하고. 늘 같은 패턴이에요.
 
 118. FERNANDA: Que padrão?

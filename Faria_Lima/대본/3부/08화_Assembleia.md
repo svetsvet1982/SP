@@ -35,8 +35,8 @@
 02. THIAGO: Sem projetor e sem nenhum slide, Bia? Você vai encarar uma assembleia inteira só com isso?
     치아구: 프로젝터도 슬라이드도 없이요, 비아? 총회 전체를 이것만 갖고 상대하겠다고요?
 
-03. BIA: Sem nada, só grão, porque todo mundo aqui sabe contar grão melhor do que qualquer gráfico.
-    비아: 아무것도 없이 콩만요. 여기 사람들은 다 어떤 그래프보다 콩을 더 잘 세거든요.
+03. BIA: Sem nada, só grão, porque todo mundo aqui entende grão melhor do que qualquer gráfico.
+    비아: 아무것도 없이 콩만요. 여기 사람들은 다 어떤 그래프보다 콩을 더 잘 알거든요.
 
 04. HELENA: Quantos vieram, Mariana?
     엘레나: 몇 명 왔어요, 마리아나?
@@ -68,7 +68,7 @@
 13. OSVALDO: Bom dia a vocês, então vão mesmo fazer isso na frente da cooperativa inteira?
     오스발두: 좋은 아침이오. 그래, 정말 조합 전체 앞에서 이걸 할 거요?
 
-14. HELENA: Vamos, seu Osvaldo, e depois o senhor fala por todo o tempo que quiser, sem ninguém interromper.
+14. HELENA: Vamos, seu Osvaldo, e depois o senhor fala o tempo que quiser, sem ninguém interromper.
     엘레나: 할 거예요, 세우 오스발두. 그다음엔 원하시는 만큼, 아무도 끼어들지 않게 발언하세요.
 
 15. OSVALDO: Eu não preciso da permissão de ninguém para falar na minha própria cooperativa, moça.
@@ -91,7 +91,7 @@
 20. BIA: É de mentira, dona, cada grão é só um pedacinho, e a gente vai ver para onde cada um vai.
     비아: 비유예요, 아주머니. 콩 한 알은 한 조각일 뿐이에요. 하나하나 어디로 가는지 같이 봐요.
 
-21. BIA: Primeiro, sessenta grãos são o custo de vocês, que é o adubo, o diesel e a gente na colheita.
+21. BIA: Primeiro, sessenta grãos são o custo de vocês, que é o adubo, o diesel e o pessoal da colheita.
     비아: 첫째, 60알은 여러분 비용이에요. 비료, 경유, 수확 인력이요.
 
 22. TONICO: Sessenta é isso mesmo, viu, porque hoje em dia tá caro demais produzir.
@@ -178,7 +178,7 @@
 49. MARIANA: Obrigada, Bia, e agora a palavra é do presidente da cooperativa.
     마리아나: 고마워요, 비아. 이제 조합장님 발언 차례입니다.
 
-50. OSVALDO: Obrigado, Mariana, e obrigado à moça do feijão, que foi bonito, mas agora é a minha vez.
+50. OSVALDO: Obrigado, Mariana, e obrigado à moça do feijão, foi bonito, mas agora é a minha vez.
     오스발두: 고맙소, 마리아나. 콩 아가씨도 고맙소, 멋졌소. 하지만 이제 내 차례요.
 
 ### O PRESIDENTE FALA (조합장이 말하다)
@@ -199,12 +199,12 @@
     오스발두: 난 이 조합에 인생과 젊음을 바쳤소. 조합 때문에 결혼이 깨질 뻔했지.
 
 56. OSVALDO: E agora vêm três da capital, com grão de café, dizer que eu roubei vocês?
-    오스발두: 그런데 이제 수도에서 세 사람이 커피콩을 들고 와서 내가 당신들 걸 훔쳤다고 하는 거요?
+    오스발두: 그런데 이제 주도(州都)에서 세 사람이 커피콩을 들고 와서 내가 당신들 걸 훔쳤다고 하는 거요?
 
 57. COOPERADA: Ninguém aqui falou em roubo, Osvaldo.
     여성 조합원: 여기 아무도 도둑질이라고 안 했어, 오스발두.
 
-58. OSVALDO: Não falaram com essa palavra, mas todo mundo entendeu do mesmo jeito.
+58. OSVALDO: Não usaram essa palavra, mas todo mundo entendeu do mesmo jeito.
     오스발두: 그 말을 하진 않았지. 하지만 다들 똑같이 알아들었잖소.
 
 59. OSVALDO: O armazém do meu filho guardou o café de vocês durante dez anos sem perder um grão.
@@ -270,8 +270,8 @@
 79. OSVALDO: Tonico... até você?
     오스발두: 토니쿠... 너까지?
 
-80. TONICO: Principalmente eu, compadre, que batizei o teu filho, e é por isso que eu posso dizer que está errado.
-    토니쿠: 특히 나지, 대부. 내가 네 아들 세례를 줬잖아. 그러니까 내가 말할 수 있는 거야. 잘못됐어.
+80. TONICO: Principalmente eu, compadre, que batizei o seu filho, e é por isso que eu posso dizer que está errado.
+    토니쿠: 특히 나지, 이 사람아. 내가 네 아들 세례를 줬잖아. 그러니까 내가 말할 수 있는 거야. 잘못됐어.
 
 ### AS REGRAS (규칙)
 
@@ -303,7 +303,7 @@
     오스발두: 내 아들이 이기면?
 
 90. HELENA: Então ele fica, com o preço justo, e ninguém mais vai poder dizer nada.
-    엘레나: 그럼 계속 하시는 거죠, 적정 가격으로요. 그러면 아무도 더는 뭐라 할 수 없고요.
+    엘레나: 그럼 계속하시는 거죠, 적정 가격으로요. 그러면 아무도 더는 뭐라 할 수 없고요.
 
 91. HELENA: A quarta: quem tem parente em contrato com a cooperativa não vota nesse contrato.
     엘레나: 넷째, 조합과 계약한 친척이 있는 사람은 그 계약 표결에 참여하지 않아요.
