@@ -22,19 +22,19 @@
 ### 도입 — 새벽 3시, 상파울루 ↔ 벨렝, 전화
 
 01. NANDA: Tio. Acorda. Achei uma parada que não devia existir.
-    난다: 아저씨. 일어나요. 있으면 안 되는 걸 찾았어요.
+    난다: 아저씨. 일어나. 있으면 안 되는 걸 찾았어.
 
 02. HENRIQUE: Três da manhã, Nanda. Fala.
     엔히키: 새벽 세 시야, 난다. 말해.
 
 03. NANDA: O perfil do vídeo da Bia tem um post agendado, que alguém deixou pronto pra amanhã, 10h40.
-    난다: 비아 영상 올린 계정에 예약 게시물이 있어요. 누가 내일 10시 40분으로 준비해 놨어요.
+    난다: 비아 영상 올린 계정에 예약 게시물이 있어. 누가 내일 10시 40분으로 준비해 놨어.
 
 04. HENRIQUE: Agendado? Post de quê?
     엔히키: 예약? 무슨 게시물인데?
 
 05. NANDA: Outro deepfake. Não é a Bia. É o Kauã. Vou dar o play, mas eu queria que você estivesse sentado.
-    난다: 또 딥페이크예요. 비아가 아니에요. 카우앙이에요. 재생할게요. 근데 아저씨가 앉아 계셨으면 좋겠어요.
+    난다: 또 딥페이크야. 비아가 아니야. 카우앙이야. 재생할게. 근데 아저씨가 앉아 있었으면 좋겠어.
 
 06. KAUÃ (DEEPFAKE): (vídeo) "Fomos nós. A floresta não pede licença. Hoje, na Docas, ela se defendeu. E vai se defender de novo."
     「카우앙」(딥페이크): (영상) "우리가 했다. 숲은 허락을 구하지 않는다. 오늘, 도카스에서 숲은 스스로를 지켰다. 그리고 또 지킬 것이다."
@@ -43,25 +43,25 @@
     엔히키: "지켰다." 과거형이야.
 
 08. NANDA: Tá ligado? É uma confissão de uma coisa que ainda não aconteceu, como se alguém já tivesse escrito o final.
-    난다: 무슨 말인지 알죠? 아직 일어나지도 않은 일에 대한 자백이에요. 누가 결말을 이미 써 놓은 것처럼.
+    난다: 무슨 말인지 알지? 아직 일어나지도 않은 일에 대한 자백이야. 누가 결말을 이미 써 놓은 것처럼.
 
 09. HENRIQUE: A barqueata passa na frente da Docas às dez e meia, quando todas as câmeras da cúpula estiverem lá.
     엔히키: 선박 시위대가 10시 반에 도카스 앞을 지나가. 정상회의 카메라가 전부 거기 몰려 있을 때.
 
 10. NANDA: Dez minutos depois, o vídeo. Mano, eles já escreveram o jornal de amanhã, só falta a foto.
-    난다: 10분 뒤에 영상. 아저씨, 그놈들은 벌써 내일 신문을 다 써 놨어요. 사진만 빠졌을 뿐.
+    난다: 10분 뒤에 영상. 아저씨, 그놈들은 벌써 내일 신문을 다 써 놨어. 사진만 빠졌을 뿐.
 
 11. HENRIQUE: Você consegue apagar o agendamento?
     엔히키: 예약 지울 수 있어?
 
 12. NANDA: Consigo. E eles percebem em dois minutos e mudam o plano, a não ser que a gente seja mais esperto.
-    난다: 할 수 있어요. 근데 2분이면 눈치채고 계획을 바꿀걸요. 우리가 더 영리하지 않으면요.
+    난다: 할 수 있어. 근데 2분이면 눈치채고 계획을 바꿀걸. 우리가 더 영리하지 않으면.
 
 13. HENRIQUE: Então não apaga. Deixa eles acharem que o roteiro está de pé, como se ninguém tivesse visto.
     엔히키: 그럼 지우지 마. 대본이 그대로라고 믿게 둬. 아무도 못 본 것처럼.
 
 14. NANDA: Tio, isso é frio demais.
-    난다: 아저씨, 그건 너무 냉정해요.
+    난다: 아저씨, 그건 너무 냉정해.
 
 15. HENRIQUE: É o único jeito de saber onde fica o palco antes que eles acendam a luz.
     엔히키: 그놈들이 불을 켜기 전에 무대가 어딘지 알아낼 유일한 방법이야.
@@ -75,7 +75,7 @@
     루이자: 바, 데보라, 너 꼭 엑셀 시트처럼 말한다.
 
 18. DÉBORA: Planilha não vaza. Gente vaza. Por isso estamos num quarto de pousada, e não na Superintendência.
-    데보라: 스프레드시트는 안 새요. 사람이 새지. 그래서 우리가 지방청이 아니라 민박 방에 있는 거고.
+    데보라: 스프레드시트는 안 새요. 새는 건 사람이죠. 그래서 우리가 지방청이 아니라 민박 방에 있는 거고요.
 
 19. HENRIQUE: Ontem o Otávio me ofereceu dois lugares num voo, pra mim e pra Bia, desde que eu entregasse as fotos.
     엔히키: 어제 오타비우가 비행기 두 자리를 제안했어. 나랑 비아. 내가 사진을 넘긴다는 조건으로.
@@ -111,25 +111,25 @@
     엔히키: 합법 금 영수증을 파는 그 증권사에서. 수은도 다른 이름 붙여서 팔고.
 
 30. NANDA: A mesma. Nota fiscal de "material de desmonte", em nome de um laranja. Duzentos quilos, mês passado.
-    난다: 같은 데요. "발파 자재" 세금계산서, 명의는 차명인. 지난달 200킬로.
+    난다: 같은 데야. "발파 자재" 세금계산서, 명의는 차명인. 지난달 200킬로.
 
 31. DÉBORA: Garimpo ilegal comprando explosivo com nota fiscal, como se tivesse licença ambiental.
     데보라: 불법 가림푸가 세금계산서까지 끊고 폭발물을 사네요. 환경 허가라도 있는 것처럼.
 
 32. NANDA: O ilegal ama uma nota fiscal, delegada. É o perfume dele.
-    난다: 불법은 세금계산서를 사랑해요, 수사관님. 그게 그쪽 향수거든요.
+    난다: 불법은 세금계산서를 사랑해요, 수사관님. 그게 불법의 향수거든요.
 
 33. LUÍSA: E pra onde foi a carga, depois que saiu da loja?
     루이자: 그 화물은 가게에서 나간 뒤 어디로 갔어?
 
 34. NANDA: Desceu o Tapajós de balsa, escondida entre caixas de açaí. Chegou em Belém dia doze.
-    난다: 아사이 상자들 사이에 숨겨서 바지선으로 타파조스강을 내려왔어요. 12일에 벨렝 도착.
+    난다: 아사이 상자들 사이에 숨겨서 바지선으로 타파조스강을 내려왔어. 12일에 벨렝 도착.
 
 35. HENRIQUE: Entregue onde?
     엔히키: 어디로 배달됐지?
 
 36. NANDA: Galpão em Icoaraci. De uma empresa de turismo fluvial, cujo dono ninguém conhece.
-    난다: 이코아라시 창고요. 하천 관광 회사 건데, 사장이 누군지 아무도 몰라요.
+    난다: 이코아라시 창고. 하천 관광 회사 건데, 사장이 누군지 아무도 몰라.
 
 37. DÉBORA: Turismo fluvial. Quer dizer voadeiras, e uma empresa de fachada perfeita.
     데보라: 하천 관광이라. 고속보트란 얘기고, 완벽한 페이퍼컴퍼니란 얘기죠.
@@ -138,7 +138,7 @@
     루이자: 선박 시위대엔 강변 주민이랑 원주민 배가 200척이야. 한 척 더 있다고 누가 알아채겠어?
 
 39. HENRIQUE: Uma voadeira com pintura indígena, que explode na frente da Docas como se fosse um ataque deles.
-    엔히키: 원주민 문양을 칠한 고속보트가 도카스 앞에서 터지는 거야. 그들이 공격한 것처럼.
+    엔히키: 원주민 문양을 칠한 고속보트가 도카스 앞에서 터지는 거야. 원주민들이 공격한 것처럼.
 
 40. DÉBORA: E às dez e quarenta, o vídeo do Kauã.
     데보라: 그리고 10시 40분에 카우앙 영상.
@@ -153,7 +153,7 @@
     데보라: 그러면 플로레스타 비바가 탄소배출권 투자에 "안전한" 유일한 숲이 되는 거죠.
 
 44. NANDA: E a Jandira vira terrorista. E as fotos dos marcos, que provam a grilagem, viram lixo.
-    난다: 그리고 잔지라는 테러리스트가 되고. 토지 강탈을 증명하는 경계 표지 사진들은 쓰레기가 되고요.
+    난다: 그리고 잔지라는 테러리스트가 되고. 토지 강탈을 증명하는 경계 표지 사진들은 쓰레기가 되고.
 
 45. HENRIQUE: Ninguém precisa roubar o celular dela. Basta que ela vire criminosa na frente das câmeras.
     엔히키: 그분 휴대폰을 훔칠 필요도 없어. 카메라 앞에서 범죄자가 되기만 하면 돼.
@@ -286,13 +286,13 @@
     데보라: 창고는 비었어요. 휘발유 냄새랑 새 페인트 냄새. 어제 뭘 칠한 것처럼.
 
 87. HENRIQUE: Tinta de quê?
-    엔히키: 무슨 페인트요?
+    엔히키: 무슨 페인트?
 
 88. DÉBORA: Vermelho urucum, preto jenipapo, em lata de spray. Pintura indígena de fábrica, pra enganar quem olha de longe.
     데보라: 우루쿰 빨강, 제니파푸 검정. 스프레이 캔이에요. 공장제 원주민 문양. 멀리서 보는 사람 속이려고.
 
 89. HENRIQUE: E esse senhor na rede?
-    엔히키: 그럼 해먹에 누워 있는 저 양반은요?
+    엔히키: 그럼 해먹에 누워 있는 저 양반은?
 
 90. RAIMUNDO: Ninguém tá dormindo, não. Eu sou o vigia. Quem são vocês?
     하이문두: 자는 사람 없어요. 내가 경비예요. 당신들 누구요?
@@ -447,7 +447,7 @@
      루이자: 난 도카스에 있을게, 카메라 들고. 무슨 일이 생기면 그 영상이 나가기 전에 누가 했는지 보여 줄게.
 
 140. NANDA: Eu tô no perfil agendado. Se postar um segundo antes, eu derrubo, mesmo que eles percebam.
-     난다: 전 예약 계정 붙잡고 있을게요. 1초라도 먼저 올라오면 내려 버려요. 눈치채더라도.
+     난다: 난 예약 계정 붙잡고 있을게. 1초라도 먼저 올라오면 내려 버릴 거야. 눈치채더라도.
 
 141. HENRIQUE: E eu fico na Docas, onde o Ivan vai querer assistir, porque ele sempre assiste.
      엔히키: 그리고 난 도카스에 있을게. 이반이 구경하고 싶어 할 곳. 그놈은 늘 구경하거든.
@@ -459,13 +459,13 @@
      엔히키: 그놈은 늘 남아서 봐. 생선 장수가 봤잖아. 부두에서 서두르지도 않고 기다리던 걸. 결말을 보고 싶지 않으면 아무도 안 기다려.
 
 144. NANDA: Tio... espera. Uma coisa não fecha. O peso.
-     난다: 아저씨…… 잠깐만요. 하나가 안 맞아요. 무게요.
+     난다: 아저씨…… 잠깐만. 하나가 안 맞아. 무게.
 
 145. HENRIQUE: Que peso?
      엔히키: 무슨 무게?
 
 146. NANDA: Saíram duzentos quilos de Itaituba. A perícia achou as embalagens no galpão.
-     난다: 이타이투바에서 200킬로가 나갔어요. 감식반이 창고에서 포장재를 찾았고요.
+     난다: 이타이투바에서 200킬로가 나갔어. 감식반이 창고에서 포장재를 찾았고.
 
 147. DÉBORA: E?
      데보라: 그래서?

@@ -9,10 +9,10 @@
 > - 반영 현안: P9 (COP30·탄소배출권 「고결성」 논쟁) · P8 (가림푸의 완곡어법) · P10 (카메라 테스트 → 다음 화 딥페이크의 원료)
 > - 난이도: B2+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 22단어 이내(낭독 턴은 화당 3회까지 30단어).
-> - 문법 초점: 과거 반사실 가정(se eu tivesse sabido, nunca teria…; se eu soubesse…, nem teria vindo) · 접속법 과거(como se fosse, queria que entendesse, pediu que passasse) · 양보·목적절(por mais que, mesmo que, antes que, pra que, sem que) · 관계절(cujos nomes, onde, o que) · 대과거(tinha fechado, tinham mandado)
+> - 문법 초점: 과거 반사실 가정(se eu tivesse sabido, nunca teria…; se eu soubesse…, nem teria vindo) · 접속법 과거(como se alguém fosse, queria que você entendesse, pediu que você passasse) · 양보·목적절(por mais que, mesmo que, antes que, pra que, sem que) · 관계절(cujos nomes, onde, o que) · 대과거(tinha fechado, tinham mandado)
 > - 핵심 어휘: garimpo · mercúrio · desmatamento · cúpula · crédito de carbono · grileiro · balsa · igarapé · cartório · demarcação · terra indígena (재등장: inquérito, fonte)
 > - 언어 포인트: 10대 속어(tipo assim, mano, pai, sério?) vs 외교 화법(linguagem acordada, colchetes, alta integridade) vs 파라 말투(égua, pai d'égua, maninha, tu + 2인칭 동사) vs Faria Lima 화법(alinhar, tipo, zero)
-> - 이번 화의 복선 설치: Bia가 Vitória 재단 「Instituto Floresta Viva」의 실체를 알게 됨(1화 잎사귀 로고, 3화 Luísa의 확인) · Camila의 카메라 테스트 「Oi, eu sou a Bia, de São Paulo」(→8화 딥페이크) · Bia가 가져온 Dona Keiko의 재봉가위(F2 → 10화 인계, 11화 회수) · 「Ficou quieto. Isso é um sim.」의 딸 버전 · Bia의 「Quem paga a conta?」(→12화 마지막)
+> - 이번 화의 복선 설치: Bia가 Vitória 재단 「Instituto Floresta Viva」의 실체를 알게 됨(1화 잎사귀 로고, 3화 Luísa의 확인) · Camila의 카메라 테스트 「Oi, gente. Eu sou a Bia, de São Paulo.」(→8화 딥페이크) · Bia가 가져온 Dona Keiko의 재봉가위(F2 → 10화 인계, 11화 회수) · 「Ficou quieto. Isso é um sim.」의 딸 버전 · Bia의 「Quem paga a conta?」(→12화 마지막)
 > - 회수: 1화 협박 사진(Jandira와 함께 찍힌 Bia) · 1화 「A vó diz que isso é um sim」 변주(122번 턴) · 2부 「Araponga de Faria Lima」 노출의 상처 · 2부 9화 Bia의 「거짓말」 원망
 
 ---
@@ -162,7 +162,7 @@
     비아: 저한테 묻지도 않고 제 이름을 넣으셨어요? 제가 다른 일정이 있었으면요?
 
 47. RAQUEL: Provisoriamente. É uma honra, Beatriz. Uma vitrine que muita gente da sua idade adoraria ter.
-    하켈: 임시로요. 영광스러운 일이에요, 베아트리스. 네 또래라면 누구나 갖고 싶어 할 쇼윈도죠.
+    하켈: 임시로요. 영광스러운 일이에요, 베아트리스. 또래라면 누구나 갖고 싶어 할 쇼윈도죠.
 
 48. TAÍS: Vitrine pra quem, maninha? Pra ti ou pra eles, que precisam de uma cara jovem pra vender floresta?
     타이스: 누구 쇼윈도인데, 얘? 너 거야, 숲을 팔려고 젊은 얼굴이 필요한 그 사람들 거야?
@@ -191,7 +191,7 @@
     비토리아: 나랑 일했었지. 석 달 동안. 그동안 난 이 나라 최고의 분석가를 찾았다고 생각했어. 아빠가 얘기해 줬어?
 
 56. BIA: O Brasil inteiro me contou. Tava em todo jornal, antes mesmo que ele tivesse coragem de me ligar.
-    비아: 브라질 전체가 얘기해 줬어요. 아빠가 나한테 전화할 용기를 내기도 전에 모든 뉴스에 나왔으니까.
+    비아: 브라질 전체가 얘기해 줬어요. 아빠가 저한테 전화할 용기를 내기도 전에 모든 뉴스에 나왔으니까요.
 
 57. VITÓRIA: Pois é. E, mesmo que tivesse motivo, eu não guardaria rancor. Tipo, zero.
     비토리아: 그렇지. 그리고 이유가 있다 해도 난 원한 같은 거 안 품어. 진짜, 하나도.
@@ -250,7 +250,7 @@
 75. BIA: Eu não disse que vou no painel, e não vou antes que alguém me explique quem paga.
     비아: 패널에 나간다고 안 했어요. 누가 돈을 대는지 설명해 주기 전엔 안 나가요.
 
-76. VITÓRIA: Seu pai disse que você não deve ir, né? Que seria perigoso, que eu usaria você.
+76. VITÓRIA: Seu pai disse que você não devia ir, né? Que seria perigoso, que eu usaria você.
     비토리아: 아빠가 가지 말라고 했지, 그렇지? 위험할 거라고, 내가 널 이용할 거라고.
 
 77. BIA: Como você sabe?
@@ -417,7 +417,7 @@
      루이자: 바. 그걸 허락했어? 내 딸이었으면 방에 가둬 버렸을 거야.
 
 130. HENRIQUE: Ela tem dezessete anos. Ninguém deixa nada, e se eu tentasse proibir, seria pior.
-     엔히키: 열일곱 살이야. 허락이고 뭐고 없어. 금지하려고 했으면 더 나빠졌을 거야.
+     엔히키: 열일곱 살이야. 허락이고 뭐고 없어. 금지하려고 하면 더 나빠질 거야.
 
 131. LUÍSA: Pode ser bom. Ela fala, eu publico o resto: a história do cemitério e do cartório que registrou a área.
      루이자: 잘될 수도 있어. 걔가 말하면 나머진 내가 보도할게. 묘지 이야기랑 그 땅을 등록해 준 등기소 이야기.
@@ -474,7 +474,7 @@
      라리사: 말 안 했어요. 휴대폰이랑 할머니 가위만 챙겨 갔어요.
 
 149. NANDA: Tio, o celular da Bia apagou às 2h41. Último ponto: beira do rio.
-     난다: 아저씨, 비아 휴대폰이 새벽 2시 41분에 꺼졌어요. 마지막 위치는 강가.
+     난다: 아저씨, 비아 휴대폰이 새벽 2시 41분에 꺼졌어. 마지막 위치는 강가.
 
 150. HENRIQUE: A Bia nunca desliga o celular. Nunca.
      엔히키: 비아는 절대 휴대폰을 안 꺼. 절대.

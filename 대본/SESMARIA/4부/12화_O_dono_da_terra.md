@@ -13,7 +13,7 @@
 > - 핵심 어휘: garimpo/garimpeiro · crédito de carbono · cartório · grilagem · terra indígena · demarcação · licença ambiental · cúpula · mercúrio · desmatamento · ribeirinho (재등장: delação premiada, lavagem de dinheiro, laranja, sigilo)
 > - **4부작 단독 엔딩 설계**: 149번 턴(HENRIQUE: «Hoje? Ninguém. Hoje a gente só olha o rio.»)에서 4부작이 닫힌다. **150번 턴은 5부 연결 훅** — 확장 시즌을 보지 않는 시청자에게는 「끝나지 않은 세계」의 여운으로만 작동하도록 한 줄로 둔다.
 > - 언어 포인트: 체포·심문 어휘(voz de prisão, direito de permanecer calado, advogado, depoimento, flagrante) · Otávio의 마지막 은유(정원사·정원·주인) · 폐막 연설의 시적 문장
-> - 복선 회수: **F9 설치** 「Eu sou só o jardineiro. O dono da terra você nunca vai tocar.」(117번 턴 → 5부 10화) · 9화 「정원사」 은유의 완결 · 4화 「Vocês contam a terra em hectare. A gente conta em avós.」·Jandira의 「진짜 지도」(130번 턴) · 3화 감사보고서 1차본(증거) · 2화 증인 Bira · 1화 Fundo Nordlys의 22일 기한 · 7화 「Quem paga a conta?」 Bia 버전 → 마지막 장면 · 1부 1화 「Meu filho. Você veio.」의 역전(02번 턴) · Henrique의 계단 세기의 마지막 변주(135번 턴)
+> - 복선 회수: **F9 설치** 「Eu sou só o jardineiro. O dono da terra você nunca vai tocar.」(117번 턴 → 5부 10화) · 9화 「정원사」 은유의 완결 · 4화 「Vocês contam a terra em hectare. A gente conta em avós.」·Jandira의 「진짜 지도」(130번 턴) · 3화 감사보고서 1차본(증거) · 2화 증인 Bira · 1화 Fundo Nordlys의 22일 기한 · 7화 「Quem paga a conta?」 Bia 버전 → 마지막 장면 · 1부 1화 「Meu filho. Você veio.」의 역전(15번 턴) · Henrique의 계단 세기의 마지막 변주(135번 턴)
 > - 5부를 향한 복선: Otávio 「Um dia você vai ler tudo. Inclusive a primeira página.」(122번 턴 → 5부 8화 아카이브·5부 9화 HSP-01) · 「Ninguém desliga um farol de dentro de uma cela.」(Farol은 살아 있다) · 발신자 없는 문자(150번 턴)
 
 ---
@@ -23,10 +23,10 @@
 ### 도입 — Oiapoque 외곽 비포장 활주로, 오후 1시
 
 01. OTÁVIO: Atrasaram, delegada. Se o rádio do aeroclube funcionasse, vocês teriam chegado às doze e meia.
-    오타비우: 늦었군요, 수사관. 비행클럽 무전기가 제대로 됐으면 12시 반엔 왔을 텐데.
+    오타비우: 늦었소, 수사관. 비행클럽 무전기가 제대로 됐으면 12시 반엔 왔을 텐데.
 
 02. HENRIQUE: E eu esperava o senhor do outro lado do rio, na Guiana, tomando café francês.
-    엔히키: 저는 선생님이 강 건너 프랑스령 기아나에서 프랑스 커피를 드시고 계실 줄 알았죠.
+    엔히키: 저는 국장님이 강 건너 프랑스령 기아나에서 프랑스 커피를 드시고 계실 줄 알았죠.
 
 03. OTÁVIO: Eu também. Se o barqueiro francês tivesse vindo, eu estaria lá. Dinheiro também tem fronteira.
     오타비우: 나도 그랬지. 프랑스 뱃사공이 왔더라면 난 거기 있었을 거야. 돈에도 국경이 있더군.
@@ -106,7 +106,7 @@
     오타비우: 드디어 입을 열었군. 말하는 법을 잊어버렸을까 봐 걱정했는데.
 
 28. HENRIQUE: O senhor pediu que eu escolhesse. Eu escolhi, no farol, antes mesmo que o senhor terminasse a frase.
-    엔히키: 선생님이 고르라고 하셨죠. 전 골랐어요. 등대에서, 선생님이 말을 끝내시기도 전에.
+    엔히키: 국장님이 고르라고 하셨죠. 전 골랐어요. 등대에서, 국장님이 말을 끝내시기도 전에.
 
 29. OTÁVIO: Escolheu bem. Eu teria escolhido igual, aos quarenta e seis anos, se ainda tivesse coragem.
     오타비우: 잘 골랐어. 나라도 똑같이 골랐을 걸세. 마흔여섯 살 때, 아직 용기가 있었다면.
@@ -115,7 +115,7 @@
     데보라: 기한: 두 시간 안에 벨렝. 내일 아침 일찍 구속 적부 심문. 당신이 고르지 않은 판사 앞에서요.
 
 31. OTÁVIO: A senhora fala como um telegrama, delegada.
-    오타비우: 수사관께선 전보처럼 말씀하시는군.
+    오타비우: 수사관은 전보처럼 말하는구려.
 
 32. DÉBORA: Telegrama não mente. Não tem espaço.
     데보라: 전보는 거짓말을 안 해요. 그럴 자리가 없거든요.
@@ -145,19 +145,19 @@
     데보라: 세스마리아 캐피털 성명: "제3자와 차명인들의 사기 피해자입니다." 본인은 이타잉에 있어요. 태평하게.
 
 41. OTÁVIO: Claro. Vítima. Ela sempre foi boa aluna, embora nunca tenha feito a lição sozinha.
-    오타비우: 물론이지. 피해자. 그 애는 늘 우등생이었소. 숙제를 혼자 한 적은 한 번도 없지만.
+    오타비우: 물론이지. 피해자. 그 애는 늘 우등생이었지. 숙제를 혼자 한 적은 한 번도 없지만.
 
 42. HENRIQUE: Aluna de quem?
     엔히키: 누구의 학생이요?
 
 43. OTÁVIO: Essa é uma ótima pergunta para outro dia, quando eu tiver um advogado melhor.
-    오타비우: 그건 다른 날 할 아주 좋은 질문이오. 내게 더 나은 변호사가 생기면.
+    오타비우: 그건 다른 날 하기 좋은 질문일세. 내게 더 나은 변호사가 생기면.
 
 44. HENRIQUE: O fundo norueguês não assinou. O prazo era hoje, durante a cúpula, e ninguém apareceu na mesa.
     엔히키: 노르웨이 펀드는 서명 안 했어요. 기한이 오늘, 정상회의 중이었는데, 아무도 테이블에 안 나왔죠.
 
 45. OTÁVIO: Os noruegueses vão comprar outra floresta, com outro crédito de carbono. Sempre tem outra.
-    오타비우: 노르웨이 사람들은 다른 숲을 살 거요. 다른 탄소배출권으로. 언제나 다른 게 있지.
+    오타비우: 노르웨이 사람들은 다른 숲을 살 걸세. 다른 탄소배출권으로. 언제나 다른 게 있지.
 
 46. HENRIQUE: Não com essa terra. O registro no CAR foi cancelado, e o cartório de Itaituba está sob investigação.
     엔히키: 이 땅으로는 안 돼요. 농촌환경등록은 취소됐고, 이타이투바 등기소는 조사를 받고 있어요.
@@ -246,7 +246,7 @@
     데보라: 여긴 식당이 아니에요. 당신이 아무리 점잖아도 웨이터를 고를 순 없어요.
 
 74. OTÁVIO: Então a senhora vai sair daqui sem nada. Fato, prova, prazo. Sem o que eu sei, nada fecha.
-    오타비우: 그럼 당신은 빈손으로 나가겠지. 팩트, 증거, 기한. 내가 아는 것 없이는 아무것도 안 맞아떨어져.
+    오타비우: 그럼 빈손으로 나가게 될 거요. 팩트, 증거, 기한. 내가 아는 것 없이는 아무것도 맞아떨어지지 않소.
 
 75. DÉBORA: ...
     데보라: ……
@@ -267,7 +267,7 @@
     오타비우: 먼저 앉게. 내 앞에. 2006년 첫날처럼. 자네 머리가 아직 새까맣던 때.
 
 81. HENRIQUE: Naquele dia o senhor me perguntou por que eu queria entrar na Abin, como se já soubesse a resposta.
-    엔히키: 그날 선생님은 제가 왜 아빈에 들어오고 싶은지 물으셨죠. 답을 이미 아시는 것처럼.
+    엔히키: 그날 국장님은 제가 왜 아빈에 들어오고 싶은지 물으셨죠. 답을 이미 아시는 것처럼.
 
 82. OTÁVIO: E você disse: "Pra saber quem manda de verdade." Ninguém tinha respondido assim antes.
     오타비우: 그리고 자넨 말했지. "진짜로 누가 지배하는지 알려고요." 그렇게 대답한 사람은 그전에 없었어.
@@ -293,7 +293,7 @@
     오타비우: ……
 
 89. HENRIQUE: O senhor ficou quieto. Pela primeira vez, não sei o que significa.
-    엔히키: 선생님이 조용해지셨네요. 처음으로, 그게 무슨 뜻인지 모르겠어요.
+    엔히키: 국장님이 조용해지셨네요. 처음으로, 그게 무슨 뜻인지 모르겠어요.
 
 90. OTÁVIO: Significa que ninguém nunca me fez essa pergunta. Em quarenta anos, nem a minha mulher, enquanto viveu.
     오타비우: 아무도 그 질문을 한 적이 없다는 뜻이야. 40년 동안. 살아 있을 때의 내 아내조차.
@@ -356,7 +356,7 @@
      엔히키: 주인이 누굽니까, 오타비우?
 
 110. OTÁVIO: "Otávio." Sem "senhor". Finalmente. Eu achei que nunca ouviria isso.
-     오타비우: "오타비우." "선생님" 없이. 드디어. 평생 못 들을 줄 알았는데.
+     오타비우: "오타비우." "국장님" 없이. 드디어. 평생 못 들을 줄 알았는데.
 
 111. HENRIQUE: Responde. O Augusto? Foi ele que mandou o cartório registrar a terra?
      엔히키: 대답해요. 아우구스투? 그 사람이 등기소더러 그 땅을 등록하라고 시킨 거예요?

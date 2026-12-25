@@ -70,7 +70,7 @@
 ### 장면 1 — 백로 연못과 맹그로브 산책로, 오후 5시
 
 16. HENRIQUE: O senhor sempre diz isso. Como se eu tivesse escolha, como se não tivesse mandado o convite.
-    엔히키: 선생님은 늘 그렇게 말씀하시죠. 제게 선택권이 있는 것처럼. 초대장을 안 보내신 것처럼.
+    엔히키: 국장님은 늘 그렇게 말씀하시죠. 제게 선택권이 있는 것처럼. 초대장을 안 보내신 것처럼.
 
 17. OTÁVIO: Você sempre tem escolha. Por isso vem. Olhe as garças, antes que o sol vá embora.
     오타비우: 자넨 언제나 선택권이 있네. 그래서 오는 거지. 해가 지기 전에 백로들을 보게.
@@ -112,7 +112,7 @@
     오타비우: 그건 질문이 아니야, 엔히키.
 
 30. HENRIQUE: Não. É uma constatação. O senhor me ensinou a diferença na primeira semana em que eu pisei na Agência.
-    엔히키: 아니요. 확인이에요. 제가 기관에 발 들인 첫 주에 선생님이 그 차이를 가르쳐 주셨죠.
+    엔히키: 아니요. 확인이에요. 제가 기관에 발 들인 첫 주에 국장님이 그 차이를 가르쳐 주셨죠.
 
 31. OTÁVIO: Ensinei. Constatação se sustenta com prova, e prova que não passa por um inquérito não vale nada. Você tem?
     오타비우: 가르쳤지. 확인은 증거로 버티는 거야. 수사를 통과하지 못하는 증거는 아무 가치도 없고. 자네한텐 있나?
@@ -142,7 +142,7 @@
     오타비우: 내 말을 나한테 되쓰는군. 아름답네. 뻔하고. 나라도 그랬을 거야.
 
 40. HENRIQUE: Eu só tenho as suas frases. O senhor me deu todas, antes que eu aprendesse a escrever as minhas.
-    엔히키: 제겐 선생님 말밖에 없어요. 제가 제 말을 쓰는 법을 배우기도 전에 다 주셨으니까.
+    엔히키: 제겐 국장님 말밖에 없어요. 제가 제 말을 쓰는 법을 배우기도 전에 다 주셨으니까.
 
 41. OTÁVIO: Nem todas. Uma você trouxe da Mooca. "Quem paga a conta?"
     오타비우: 전부는 아니지. 하나는 모오카에서 가져왔잖나. "계산은 누가 하지?"
@@ -160,7 +160,7 @@
     오타비우: 난 뭐든 말해, 엔히키. 두려움을 잃은 사람의 특권이지. 아니면 너무 잘 꾸며서 잊어버린 사람의.
 
 46. HENRIQUE: O senhor tem medo, sim. Se não tivesse, não teria vindo até Belém.
-    엔히키: 선생님은 두려워하세요. 아니었으면 벨렝까지 오지 않으셨겠죠.
+    엔히키: 국장님은 두려워하세요. 아니었으면 벨렝까지 오지 않으셨겠죠.
 
 47. OTÁVIO: Eu vim pela COP. O mundo inteiro veio, como se a floresta fosse um palco. Até a sua filha.
     오타비우: 난 COP 때문에 왔어. 온 세상이 왔지. 숲이 무대라도 되는 것처럼. 자네 딸까지.
@@ -338,10 +338,10 @@
      엔히키: 그늘이요?
 
 104. OTÁVIO: Lembra do nosso café em Brasília? "Quem planta árvore não colhe a sombra." Você tinha acabado de entrar.
-     오타비우: 브라질리아에서 마신 커피 기억나나? "나무를 심는 자는 그늘을 거두지 못한다." 자넨 막 들어온 참이었지.
+     오타비우: 브라질리아에서 마신 커피 기억나나? "나무를 심는 자는 그늘을 거두지 못한다." 자넨 막 몰래 들어온 참이었지.
 
 105. HENRIQUE: Lembro. O senhor falava de sacrifício, e eu achei que fosse o seu.
-     엔히키: 기억해요. 선생님은 희생을 말씀하셨죠. 저는 그게 선생님 희생인 줄 알았어요.
+     엔히키: 기억해요. 국장님은 희생을 말씀하셨죠. 저는 그게 국장님 희생인 줄 알았어요.
 
 106. OTÁVIO: Você entendeu assim. Era um aviso. Eu plantei a árvore. Você é a sombra, Henrique.
      오타비우: 자네가 그렇게 이해했을 뿐이야. 그건 경고였네. 나무는 내가 심었지. 자네가 그 그늘이야, 엔히키.
@@ -365,7 +365,7 @@
      오타비우: 타투는 계획에 없었어. 그건 장군들 짓이었지. 유감이야. 알았더라면 막았을 걸세.
 
 113. HENRIQUE: O senhor pediu trégua "pelo Tatu", na porta da minha casa, como se a morte dele fosse moeda.
-     엔히키: 선생님은 "타투를 위해" 휴전을 청하셨죠. 제 집 문 앞에서. 그의 죽음이 화폐라도 되는 것처럼.
+     엔히키: 국장님은 "타투를 위해" 휴전을 청하셨죠. 제 집 문 앞에서. 타투의 죽음이 화폐라도 되는 것처럼.
 
 114. OTÁVIO: E cumpri. Dois meses sem tocar em você, embora tivesse todos os motivos.
      오타비우: 그리고 지켰지. 두 달 동안 자네를 건드리지 않았어. 이유는 차고 넘쳤는데도.
@@ -409,7 +409,7 @@
      오타비우: 가까이서 지켜보게 되겠지. 그리고 평생 생각하겠지. 그때 받아들였더라면 아무도 죽지 않았을 거라고.
 
 127. HENRIQUE: Contraproposta. O senhor apaga o que está escrito, e eu esqueço que este farol existiu.
-     엔히키: 역제안이요. 선생님이 쓰인 걸 지우세요. 그럼 저는 이 등대가 있었다는 걸 잊을게요.
+     엔히키: 역제안이요. 국장님이 쓰인 걸 지우세요. 그럼 저는 이 등대가 있었다는 걸 잊을게요.
 
 128. OTÁVIO: ...
      오타비우: ……
@@ -445,7 +445,7 @@
      오타비우: 질문하는 사람을 만들었지. 그런 건 브라질이 더 이상 못 만들어. 달러로 준대도.
 
 139. HENRIQUE: A Débora entra a qualquer minuto. O senhor sai algemado, e o seu dossiê vai junto.
-     엔히키: 데보라가 곧 들어와요. 선생님은 수갑 차고 나가실 거고, 선생님 서류철도 같이 가요.
+     엔히키: 데보라가 곧 들어와요. 국장님은 수갑 차고 나가실 거고, 국장님 서류철도 같이 가요.
 
 140. OTÁVIO: Com base em quê? Numa conversa sem gravação, cuja única testemunha é uma garça?
      오타비우: 무슨 근거로? 녹음도 없는 대화, 증인이라곤 백로 한 마리뿐인데?
@@ -484,4 +484,4 @@
 
 ## 다음 화 예고
 
-4부 10화 — «Barcas» — 새벽 3시, Nanda가 예약 게시된 두 번째 딥페이크를 찾아낸다. 이번엔 Kauã의 얼굴로 하는 「자백」— 아직 일어나지 않은 폭발에 대한. 정상회의 마지막 날, 원주민 선단 행진이 Estação das Docas 앞을 지나간다. Henrique는 Jandira에게 행진을 취소해 달라고 부탁하지만, 그녀는 강에는 길이 하나뿐이라고 답한다.
+4부 10화 — «Barcas» — 새벽 3시, Nanda가 예약 게시된 두 번째 딥페이크를 찾아낸다. 이번엔 Kauã의 얼굴로 하는 「자백」— 아직 일어나지 않은 폭발에 대한. 다음 날, 정상회의 마지막 날에는 원주민 선단 행진이 Estação das Docas 앞을 지나갈 예정이다. Henrique는 Jandira에게 행진을 취소해 달라고 부탁하지만, 그녀는 강에는 길이 하나뿐이라고 답한다.

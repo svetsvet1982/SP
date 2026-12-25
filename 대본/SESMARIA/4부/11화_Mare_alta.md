@@ -5,7 +5,7 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 11화 · 서사 기능: 4부 액션 정점
 > - 배경: 2025년 11월 21일, COP30 마지막 날. 오전 9시 55분, 과자라 만 일대 무전 교차 → 10시 05분, 원주민 선단 행진(barqueata) 한가운데 Jandira의 배 ↔ Estação das Docas 부두 → 10시 15분, 도카스 밑 선착장(trapiche)과 교각 → 10시 22분, 만조의 교각 · 표류하는 지원선 · 도카스 산책로 → 10시 50분 이후, 도카스 부두
-> - 등장인물: Débora, Henrique, Luísa, Nanda, Raimundo, Lobato(연방경찰 폭발물처리반 부사관), Bia, Kauã, Jandira, Ivan
+> - 등장인물: Débora, Henrique, Luísa, Nanda, Raimundo, Lobato(연방경찰 폭발물처리반 요원), Bia, Kauã, Jandira, Ivan
 > - 반영 현안: P8 (가림푸 폭약) · P9 (COP30 원주민 선단 행진) · P10 (예약 게시된 「자백」 영상의 차단)
 > - 난이도: B2+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 22단어 이내(낭독 예외 없음). **Ivan의 대사는 모두 5단어 이하, 단 한 번 6단어(70번 턴 — 그의 생애 가장 긴 대사).**
@@ -24,11 +24,11 @@
 01. DÉBORA: Posições. Responde um por um, e ninguém fala por cima de ninguém.
     데보라: 위치 보고. 한 명씩 답해. 아무도 남의 말 끊지 말고.
 
-02. LOBATO: Antibombas no trapiche. Voadeira pintada amarrada. Isopor trocado, como a gente tinha combinado. Negativo pra carga.
-    로바투: 폭발물처리반 선착장 위치. 칠한 보트 계류 완료. 계획대로 스티로폼 교체. 화물 음성.
+02. LOBATO: Antibombas no trapiche. Isopor trocado na voadeira pintada, como a gente tinha combinado. Negativo pra carga.
+    로바투: 폭발물처리반 선착장 위치. 계획대로 칠한 보트 스티로폼 교체 완료. 화물 음성.
 
-03. RAIMUNDO: Raimundo na voadeira de volta. Égua, esse colete pesa mais que eu, e eu nem queria que meus filhos me vissem assim.
-    하이문두: 하이문두, 귀환용 보트에 있어요. 에구아, 이 조끼가 나보다 무거워요. 애들이 이런 내 모습을 안 봤으면 좋겠네.
+03. RAIMUNDO: Raimundo saindo na pintada. Égua, esse colete pesa mais que eu, e eu nem queria que meus filhos me vissem assim.
+    하이문두: 하이문두, 칠한 보트로 출발해요. 에구아, 이 조끼가 나보다 무거워요. 애들이 이런 내 모습을 안 봤으면 좋겠네.
 
 04. LUÍSA: Luísa na Docas. Câmera ligada. Transmissão ao vivo pronta, caso alguém tente apagar a história depois.
     루이자: 루이자, 도카스. 카메라 켜짐. 생중계 준비 완료. 나중에 누가 이 이야기를 지우려 할 경우를 대비해서.
@@ -263,7 +263,7 @@
     엔히키: 이반!
 
 80. DÉBORA: Henrique, pra onde ele foi? Me diz pra onde, que eu mando gente.
-    데보라: 엔히키, 그놈 어디로 갔어요? 방향만 말해요, 사람 보낼게.
+    데보라: 엔히키, 그놈 어디로 갔어요? 방향만 말해요, 사람 보낼게요.
 
 81. HENRIQUE: Escada acima. Pro deque da Docas. Ele quer ver de cima, como se fosse um espetáculo.
     엔히키: 계단 위로. 도카스 데크로. 위에서 보고 싶은 거야. 무슨 공연이라도 되는 것처럼.
@@ -282,8 +282,8 @@
 
 ### 절정 — 10시 22분, 만조의 교각 · 표류하는 지원선 · 도카스 산책로
 
-86. LOBATO: Bia, é o sargento Lobato. Tô no viva-voz do teu pai. Respira, e faz só o que eu disser.
-    로바투: 비아, 로바투 중사야. 아빠 전화 스피커로 듣고 있어. 숨 쉬고, 내가 말하는 것만 해.
+86. LOBATO: Bia, é o agente Lobato. Tô no viva-voz do teu pai. Respira, e faz só o que eu disser.
+    로바투: 비아, 로바투 요원이야. 아빠 전화 스피커로 듣고 있어. 숨 쉬고, 내가 말하는 것만 해.
 
 87. BIA: Tô respirando. Mais ou menos. Se eu soubesse que ia ser assim, tinha prestado atenção em química.
     비아: 숨 쉬고 있어요. 그럭저럭. 이렇게 될 줄 알았으면 화학 시간에 집중할 걸 그랬어요.
@@ -337,7 +337,7 @@
      엔히키: 비아가 어제 줬어. 행운을 빈다고. 어깨를 돌리면 손이 닿아.
 
 104. HENRIQUE: Corda de náilon. Grossa. Corta, Dona Keiko. Corta.
-     엔히키: 나일론 밧줄. 두꺼워. 잘라 줘요, 어머니. 잘라 줘요.
+     엔히키: 나일론 밧줄. 두꺼워. 잘라 줘요, 도나 케이코. 잘라 줘요.
 
 105. HENRIQUE: ... Uma volta. Duas.
      엔히키: …… 한 바퀴. 두 바퀴.
@@ -456,13 +456,13 @@
      엔히키: 앞으로도 안 할 거야. 그놈은 시키는 것만 해. 문제는 누가, 어디서 시키느냐지.
 
 143. NANDA: Tio. O celular do Ivan recebeu uma ligação às dez e quarenta e um, logo depois que eu derrubei o perfil.
-     난다: 아저씨. 이반 휴대폰에 10시 41분에 전화가 왔어요. 제가 계정을 내린 바로 직후에요.
+     난다: 아저씨. 이반 휴대폰에 10시 41분에 전화가 왔어. 내가 계정을 내린 바로 직후에.
 
 144. HENRIQUE: De quem?
      엔히키: 누구한테서?
 
 145. NANDA: Número de Brasília. O mesmo que mandou a mensagem do Mangal, cuja geolocalização eu tinha salvado.
-     난다: 브라질리아 번호요. 망가우에서 메시지 보낸 그 번호. 위치 정보는 제가 저장해 뒀었어요.
+     난다: 브라질리아 번호. 망가우로 부른 메시지를 보낸 그 번호. 위치 정보는 내가 저장해 뒀었어.
 
 146. DÉBORA: Rastreia agora.
      데보라: 지금 바로 추적해.

@@ -31,13 +31,13 @@
     데보라: 아사이 시장이에요. 강변 주민들 배가 들어오는 새벽에 시작해서 해가 뜨거워지면 끝나요.
 
 04. NANDA: Tio, o último sinal foi aqui, duzentos metros pro lado do rio, antes que o celular apagasse.
-    난다: 아저씨, 마지막 신호가 여기였어요. 휴대폰이 꺼지기 전, 강 쪽으로 200미터.
+    난다: 아저씨, 마지막 신호가 여기였어. 휴대폰이 꺼지기 전, 강 쪽으로 200미터.
 
 05. HENRIQUE: Duzentos metros de barco, peixe e gente. Eu precisaria de algo mais preciso, Nanda.
     엔히키: 배랑 생선이랑 사람으로 꽉 찬 200미터잖아. 좀 더 정확한 게 필요해, 난다.
 
 06. NANDA: Mano, eu sou hacker. Não sou santa. Se o celular estivesse ligado, eu te dava o metro exato.
-    난다: 아저씨, 저 해커예요. 성녀가 아니라. 휴대폰이 켜져 있었으면 정확한 미터까지 알려 드렸죠.
+    난다: 아저씨, 나 해커야. 성녀가 아니라. 휴대폰이 켜져 있었으면 정확한 미터까지 알려 줬지.
 
 07. DÉBORA: Henrique, eu tenho duas viaturas. Sem mandado, sem ocorrência oficial, sem nada que eu possa assinar.
     데보라: 엔히키, 순찰차 두 대 있어요. 영장도, 공식 신고도, 내가 서명할 수 있는 건 아무것도 없어요.
@@ -107,7 +107,7 @@
 28. HENRIQUE: Ela mesma. A senhora viu?
     엔히키: 바로 걔예요. 보셨어요?
 
-29. DONA ROSA: Vi. Ela me pediu que eu escondesse um celular na barraca. Eu disse não.
+29. DONA ROSA: Vi. Ela me pediu que escondesse um celular na barraca. Eu disse não.
     도나 호자: 봤지. 노점에 휴대폰 하나 숨겨 달라고 하더라. 난 싫다고 했어.
 
 30. DÉBORA: Por que não? A senhora teria ajudado, se fosse outro dia?
@@ -292,7 +292,7 @@
     루이자: 영상이야. 8시부터 사방에 깔렸어. 누가 버튼이라도 누른 것처럼. 걔 얼굴로.
 
 89. NANDA: Tio, tá viral. Oitocentas mil visualizações em uma hora.
-    난다: 아저씨, 완전 퍼졌어요. 한 시간 만에 조회수 80만.
+    난다: 아저씨, 완전 퍼졌어. 한 시간 만에 조회수 80만.
 
 90. HENRIQUE: Põe pra rodar.
     엔히키: 틀어 봐.
@@ -343,7 +343,7 @@
      엔히키: 누가 처음 올렸어? 누가 흔적을 지우기 전에, 누가 버튼을 눌렀는지 알고 싶어.
 
 106. NANDA: Perfil novo, criado anteontem. Depois quinhentos perfis compartilhando juntos. Disparo coordenado.
-     난다: 그저께 만든 새 계정. 그다음 계정 500개가 동시에 공유했어요. 조직적 유포예요.
+     난다: 그저께 만든 새 계정. 그다음 계정 500개가 동시에 공유했어. 조직적 유포야.
 
 107. DÉBORA: Quem paga a conta?
      데보라: 계산은 누가 하죠?
@@ -355,7 +355,7 @@
      데보라: 빌렸어요. 당신은 당분간 안 쓸 것 같아서. 대답해요.
 
 110. HENRIQUE: Vou perguntar pra quem sabe. ... Vitória.
-     엔히키: 아는 사람한테 물어보죠. …… 비토리아.
+     엔히키: 아는 사람한테 물어봐야지. …… 비토리아.
 
 111. VITÓRIA: Henrique! Que horror esse vídeo. Eu tô chocada, de verdade, como se tivessem feito comigo.
      비토리아: 엔히키! 그 영상 끔찍하더라. 정말 충격받았어. 나한테 그런 것처럼.
@@ -379,7 +379,7 @@
      비토리아: 7시에. 안전 때문에. 인터넷 분위기가 이런데, 그 애를 무대에 올리는 건 무책임한 일이지.
 
 118. HENRIQUE: Proteger do vídeo que você soltou?
-     엔히키: 당신이 풀어 놓은 영상으로부터?
+     엔히키: 당신이 풀어 놓은 영상으로부터 지킨다고?
 
 119. VITÓRIA: Cuidado, Henrique. Isso é acusação, e meu advogado adoraria que você repetisse isso em público.
      비토리아: 조심해, 엔히키. 그건 고발이야. 내 변호사는 네가 그 말을 공개적으로 다시 해 주길 아주 바랄 거고.
@@ -459,16 +459,16 @@
      데보라: 엔히키. 영상을 처음 봤을 때부터 한 가지가 마음에 걸려요.
 
 144. HENRIQUE: Só uma?
-     엔히키: 하나뿐이에요?
+     엔히키: 하나뿐이야?
 
 145. DÉBORA: O vídeo fala de armas antes que qualquer coisa tenha acontecido. Por quê?
      데보라: 영상이 아무 일도 일어나기 전에 무기 얘기를 해요. 왜죠?
 
 146. HENRIQUE: Porque estão preparando o público. Pra algo que ainda vai acontecer.
-     엔히키: 사람들을 준비시키는 거죠. 아직 일어나지 않은 무언가를 위해.
+     엔히키: 사람들을 준비시키는 거야. 아직 일어나지 않은 무언가를 위해.
 
 147. NANDA: Tio... saiu uma segunda parte. Agora. Do mesmo perfil.
-     난다: 아저씨…… 2편이 올라왔어요. 방금. 같은 계정에서.
+     난다: 아저씨…… 2편이 올라왔어. 방금. 같은 계정에서.
 
 148. BIA: Não abre, pai. Por favor.
      비아: 열지 마, 아빠. 제발.
