@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 8화 · 서사 기능: 최대 위기 1 — 딥페이크
-> - 배경: 캠프 상황실(war room), 화요일 새벽 3시 → 오전 9시 → 정오 생방송 → 오후 6시
+> - 배경: 캠프 상황실(war room), 화요일 새벽 3시 → 오전 9시 → 오전 10시 생방송 → 오후 2시~6시
 > - 등장인물: Renata, Helena, Bia, Thiago, Fred, Lúcia, Simone, Nelson, Paula(전화)
 > - 경영 개념: 위기관리 프로토콜(확인–차단–해명–증거), 대응 속도, 원본 증거 보존의 가치, 선거법상 삭제 요청, 팩트체크와 출처 추적
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2~C1 · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
@@ -77,7 +77,7 @@
 
 ### SEIS HORAS (여섯 시간)
 
-16. BIA: Cheguei, vim de táxi, porque o áudio chegou até no grupo da minha mãe.
+16. BIA: Cheguei, vim de táxi, porque o áudio chegou até o grupo da minha mãe.
     비아: 왔어요, 택시 타고요. 그 음성이 우리 엄마 단체방에까지 왔거든요.
 
 17. HELENA: No grupo da dona Socorro?
@@ -146,7 +146,7 @@
 38. LÚCIA: Eu ouço "pobre" e "precisa", mas o que é que tem de estranho nisso?
     루시아: "가난한", "필요"... 들리긴 하는데, 그게 뭐가 이상해요?
 
-39. BIA: A senhora fala "precisa" na tomada doze, quando diz "Ela precisava de UTI", com o mesmo tom.
+39. BIA: A senhora fala "precisa" na tomada doze, quando diz "Ele precisava de UTI", com o mesmo tom.
     비아: 박사님이 테이크 12에서 "필요"라고 말하잖아요. "중환자실이 필요했어요"라고 할 때요. 톤이 똑같아요.
 
 40. FRED: Meu Deus, eles cortaram pedaços do nosso próprio comercial.
@@ -162,7 +162,7 @@
     시모니: 원본이 날짜와 시간까지 있다면 강한 증거예요. 정말 아주 강해요.
 
 44. HELENA: Fred, manda o arquivo bruto para a perícia agora mesmo.
-    엘레나: 프레드, 원본 파일 지금 바로 감정 보내요.
+    엘레나: 프레드, 원본 파일 지금 바로 감정 의뢰해요.
 
 45. FRED: Já estou mandando para um perito que eu conheço e que trabalha para a polícia.
     프레드: 벌써 보내는 중이에요. 경찰 일을 하는 아는 감정사가 있거든요.
@@ -199,8 +199,8 @@
 55. LÚCIA: E o que é que eu falo, então?
     루시아: 그럼 나는 뭘 말해요?
 
-56. HELENA: A verdade, que não é a senhora, e depois mostra como aquilo foi feito.
-    엘레나: 진실이요. 그게 박사님이 아니라는 거요. 그다음에 어떻게 만들어졌는지 보여 주세요.
+56. HELENA: A verdade: que aquela voz não é a senhora. Depois mostra como aquilo foi feito.
+    엘레나: 진실이요. 그 목소리가 박사님이 아니라는 거요. 그다음에 어떻게 만들어졌는지 보여 주세요.
 
 57. BIA: Eu monto as duas falas lado a lado, a do comercial e a do áudio falso.
     비아: 제가 두 개를 나란히 붙일게요. 광고 속 말이랑 가짜 음성 속 말을요.
@@ -232,7 +232,7 @@
 66. LÚCIA: Esse áudio é uma montagem, feita com pedaços do meu próprio comercial. Olhem.
     루시아: 이 음성은 제 광고 조각들로 만든 조작입니다. 보십시오.
 
-67. BIA: Agora vem a palavra "precisa", que no comercial aparece assim: "Ela precisava de UTI."
+67. BIA: Agora vem a palavra "precisa", que no comercial aparece assim: "Ele precisava de UTI."
     비아: 지금 나와요. "필요"라는 단어요. 광고에선 이렇게 나오죠. "중환자실이 필요했어요."
 
 68. LÚCIA: E, no áudio falso, a mesma palavra, com o mesmo tom, aparece colada em outra frase.
@@ -265,7 +265,7 @@
 77. HELENA: Perfeito, doutora: nenhum nome, nenhum ataque, só fatos.
     엘레나: 완벽했어요, 박사님. 이름도, 공격도 없이 사실만요.
 
-78. NELSON: Ela pediu para o eleitor fazer o trabalho de distribuição, o que é brilhante, ou então é loucura.
+78. NELSON: Ela pediu para o eleitor fazer o trabalho de distribuição. Ou isso é brilhante, ou é loucura.
     넬송: 유권자한테 배포를 맡겼구먼. 천재적이거나, 아니면 미쳤거나.
 
 79. BIA: Lá na quebrada a gente chama isso de "corrente do bem".
@@ -279,7 +279,7 @@
 81. THIAGO: São duas da tarde, e o vídeo da Lúcia já passou de três milhões.
     치아구: 오후 두 시인데, 루시아 영상이 벌써 300만을 넘었어요.
 
-82. FRED: Três milhões em quatro horas, que é mais rápido que o áudio.
+82. FRED: Três milhões em quatro horas, o que é mais rápido que o áudio.
     프레드: 네 시간에 300만이면 음성보다 빨라요.
 
 83. BIA: E como será que está o grupo das costureiras do Capão?
@@ -383,7 +383,7 @@
 115. SIMONE: Isso ainda não prova que a campanha mandou fazer, porque pode ser terceirizado do terceirizado.
     시모니: 그것만으론 캠프가 시켰다는 증거가 안 돼요. 하청의 하청일 수도 있으니까요.
 
-116. PAULA: Por isso eu ainda não publico, porque preciso do pagamento, de quem para quem.
+116. PAULA: Por isso eu ainda não publico: preciso do comprovante de pagamento, de quem para quem.
     파울라: 그래서 아직 기사를 안 내는 거예요. 누가 누구에게 돈을 줬는지, 지급 기록이 필요해요.
 
 117. HELENA: Siga o dinheiro, Paula, porque toda fraude termina num extrato.

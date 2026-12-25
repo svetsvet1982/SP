@@ -37,7 +37,7 @@
 02. RENATA: Silêncio, todo mundo, silêncio!
     헤나타: 조용, 다들 조용히 해요!
 
-03. NELSON: Eu não aguento, porque já são oito eleições e eu ainda não aguento esse momento.
+03. NELSON: Já são oito eleições, e até hoje eu não aguento esse momento, nem um pouco.
     넬송: 못 견디겠군. 선거를 여덟 번이나 치렀는데도 이 순간만큼은 못 견디겠어.
 
 04. APRESENTADOR: Em primeiro lugar aparece o prefeito Augusto Cardim, com trinta e oito por cento das intenções de voto.
@@ -96,8 +96,8 @@
 21. THIAGO: Também estão entre seis e doze, então é empate técnico, e ninguém está na frente de ninguém.
     치아구: 그 사람들도 6에서 12 사이예요. 통계적 동률이라, 누구도 누구를 앞서지 않아요.
 
-22. NELSON: Com esse empate técnico, você é um balde de água fria, rapaz.
-    넬송: 통계적 동률이라니, 자네 찬물 한 바가지구먼, 젊은이.
+22. NELSON: Com esse papo de empate técnico, você é um balde de água fria, rapaz.
+    넬송: 통계적 동률 타령이라니, 자네 찬물 한 바가지구먼, 젊은이.
 
 23. THIAGO: Eu sou um balde de realidade, seu Nelson, que é bem diferente de água fria.
     치아구: 저는 현실 한 바가지예요, 넬송 씨. 찬물하고는 전혀 다르죠.
@@ -123,7 +123,7 @@
 30. RENATA: E o filme da Lúcia está subindo.
     헤나타: 그리고 루시아의 영화는 올라가고 있고요.
 
-31. GIL: E tem mais: olha a rejeição, que é quem diz "não voto nela de jeito nenhum".
+31. GIL: E tem mais: olha a rejeição, que mede quem diz "não voto nela de jeito nenhum".
     질: 그리고 더 있어요. 비호감도를 봐요. "절대 안 찍는다"고 하는 사람들 말이에요.
 
 32. GIL: O Cardim tem quarenta e um por cento de rejeição, enquanto a Lúcia tem só doze.
@@ -153,10 +153,10 @@
 40. GIL: Estou falando de matemática, seu Nelson, e não de esperança.
     질: 수학 얘기를 하는 거예요, 넬송 씨. 희망 얘기가 아니라요.
 
-41. HELENA: E de quanto a gente precisa para chegar ao segundo turno?
-    엘레나: 결선에 가려면 얼마나 필요해요?
+41. HELENA: E do que a gente precisa para chegar ao segundo turno?
+    엘레나: 결선에 가려면 뭐가 필요해요?
 
-42. GIL: Do segundo lugar, e hoje quem tem é o deputado Teles, com quinze, então ela precisa passar dele.
+42. GIL: Do segundo lugar, e hoje quem está lá é o deputado Teles, com quinze, então ela precisa passar dele.
     질: 2위가 필요해요. 지금은 텔리스 의원이 15%로 2위니까, 그 사람을 넘어야 하죠.
 
 43. THIAGO: São seis pontos em quatro semanas, o que, com a tendência atual, é possível. Não provável, mas possível.
@@ -180,7 +180,7 @@
 49. NELSON: Hoje a gente pode olhar para baixo por cinco minutos, só para comemorar. Abre o vinho barato!
     넬송: 오늘은 5분쯤 아래를 봐도 되지, 축하하는 거니까. 와인 따. 싼 걸로!
 
-50. HELENA: Pode abrir, que eu vou ao terraço, porque o meu telefone está tocando com um número desconhecido.
+50. HELENA: Pode abrir. Eu vou ao terraço, porque o meu telefone está tocando com um número desconhecido.
     엘레나: 따세요. 나는 옥상에 좀 갈게요. 모르는 번호로 전화가 와서요.
 
 ### O TELEFONEMA DO CAIO (카이우의 전화)
@@ -307,7 +307,7 @@
 90. FRED: Tenho uma ideia: um comercial com a ficha do Cardim, cheio de escândalos e obras paradas.
     프레드: 아이디어가 있어요. 카르딩의 전력을 보여 주는 광고요. 스캔들이랑 멈춘 공사들로 가득 채워서.
 
-91. NELSON: Isso! Ataque contra ataque, que é assim que se faz política.
+91. NELSON: Isso! Ataque se responde com ataque, é assim que se faz política.
     넬송: 그거야! 공격엔 공격으로. 정치는 그렇게 하는 거지.
 
 92. HELENA: Não.
@@ -349,8 +349,8 @@
 104. HELENA: Não só a Kátia. Doutora, quantas pessoas a planilha de leitos salvou?
     엘레나: 카치아만이 아니에요. 박사님, 그 병상 스프레드시트가 몇 명을 살렸어요?
 
-105. LÚCIA: Nunca contei direito, mas foram milhares, porque a ambulância caiu de três horas para vinte minutos, para todo mundo.
-    루시아: 제대로 세 본 적은 없지만 수천 명이에요. 모두에게 구급차 시간이 세 시간에서 20분으로 줄었으니까요.
+105. LÚCIA: Nunca contei direito, mas foram milhares, porque a espera da ambulância caiu de três horas para vinte minutos, para todo mundo.
+    루시아: 제대로 세 본 적은 없지만 수천 명이에요. 모두의 구급차 대기 시간이 세 시간에서 20분으로 줄었으니까요.
 
 ### NÃO NO MESMO TOM (같은 어조로가 아니라)
 
@@ -393,10 +393,10 @@
 118. HELENA: O relatório da Moretti, das quatrocentas demissões, com o meu nome na capa.
     엘레나: 모레치 보고서요. 해고 400명짜리, 표지에 내 이름이 박힌 거.
 
-119. THIAGO: O mesmo que ele trocou às vinte e três e cinquenta e dois, e eu ainda tenho o histórico até hoje.
+119. THIAGO: O mesmo que ele trocou às vinte e três e cinquenta e dois, e eu guardo o histórico até hoje.
     치아구: 그가 23시 52분에 바꿔치기한 바로 그거요. 그 기록, 저 지금까지 갖고 있어요.
 
-120. LÚCIA: Se ele atacar você, a gente enfrenta junta, e a terceira condição fica para esse dia.
+120. LÚCIA: Se ele atacar você, a gente enfrenta juntas, e a terceira condição fica para esse dia.
     루시아: 그가 당신을 공격하면 같이 맞서요. 셋째 조건은 그날 가서 얘기하기로 했잖아요.
 
 ---

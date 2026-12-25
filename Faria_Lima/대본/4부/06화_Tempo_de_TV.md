@@ -57,7 +57,7 @@
     프레드: 지치고 배고프고, 리모컨을 손에 쥔 채 언제든 채널을 돌릴 준비가 된 사람이죠.
 
 10. LÚCIA: Que pressão.
-    루시아: 부담 되네요.
+    루시아: 부담되네요.
 
 11. FRED: A senhora tem três segundos para ele não trocar, e o resto do tempo é para ele lembrar.
     프레드: 채널을 안 돌리게 하는 데 3초 있어요. 나머지 시간은 기억하게 만드는 데 쓰는 거고요.
@@ -86,7 +86,7 @@
     프레드: 컷! 다시. 읽고 계시잖아요. 눈이 왼쪽 오른쪽으로 움직이는 게 다 보여요.
 
 19. LÚCIA: Mas é para ler, porque está tudo escrito ali na minha frente.
-    루시아: 하지만 읽으라는 거잖아요. 내 앞에 다 써 있는데.
+    루시아: 하지만 읽으라는 거잖아요. 내 앞에 다 쓰여 있는데.
 
 20. FRED: É para ler sem parecer que está lendo, doutora. Vamos para a tomada dois.
     프레드: 읽는 것처럼 안 보이게 읽으시라는 거예요, 박사님. 테이크 2 갑니다.
@@ -100,7 +100,7 @@
 23. LÚCIA: Sorrir, falando de uma criança que estava quase morrendo?
     루시아: 웃으라고요? 죽어 가던 아이 얘기를 하면서?
 
-24. FRED: Um sorriso de esperança, não de alegria, que é bem diferente, e vamos para a tomada três.
+24. FRED: Um sorriso de esperança, não de alegria, que é bem diferente. Agora vamos para a tomada três.
     프레드: 기쁨의 웃음 말고 희망의 웃음이요. 그건 완전히 다르죠. 테이크 3 갑니다.
 
 25. TATI: Tomada sete, doutora: os ombros estão lá em cima, então respira.
@@ -180,7 +180,7 @@
 
 ### ESQUECE O TEXTO (원고는 잊어요)
 
-50. KÁTIA: Doutora Lúcia! Faz três anos que eu não te vejo pessoalmente.
+50. KÁTIA: Doutora Lúcia! Faz três anos que eu não vejo a senhora pessoalmente.
     카치아: 루시아 박사님! 직접 뵙는 건 3년 만이에요.
 
 51. LÚCIA: Kátia, que bom te ver! E o Davi, meu Deus, como você cresceu.
@@ -193,7 +193,7 @@
     루시아: 코린치앙스? 난 파우메이라스 팬인데, 다비. 우리 얘기 좀 해야겠다.
 
 54. DAVI: Minha mãe disse que a senhora salvou a minha vida. É verdade?
-    다비: 엄마가 박사님이 제 목숨을 구해 줬대요. 진짜예요?
+    다비: 엄마가 박사님이 제 목숨을 구해 주셨대요. 진짜예요?
 
 55. LÚCIA: Não fui eu, Davi. Foram os médicos da UTI, e você também, que foi muito forte.
     루시아: 내가 아니야, 다비. 중환자실 의사 선생님들이랑, 아주 씩씩하게 버틴 너 덕분이야.
@@ -222,7 +222,7 @@
 63. LÚCIA: O quê?
     루시아: 뭐가요?
 
-64. HELENA: Essa voz, esse jeito que a senhora tem falando com a Kátia, sem teleprompter nenhum.
+64. HELENA: Essa voz, esse jeito como a senhora fala com a Kátia, sem teleprompter nenhum.
     엘레나: 그 목소리, 카치아한테 말할 때 그 말투요. 프롬프터 하나 없이요.
 
 65. LÚCIA: Mas eu só estou conversando com ela.
@@ -293,16 +293,16 @@
 86. LÚCIA: Naquela noite, a planilha achou uma cama para o Davi em doze minutos.
     루시아: 그날 밤, 그 스프레드시트가 12분 만에 다비의 침대를 찾았어요.
 
-87. LÚCIA: Doze minutos, Kátia, e não três horas, que foi a diferença entre perder o Davi e tê-lo aqui.
+87. LÚCIA: Doze minutos, Kátia, e não três horas. Essa foi a diferença entre perder o Davi e tê-lo aqui.
     루시아: 세 시간이 아니라 12분이었어요, 카치아. 그게 다비를 잃느냐, 여기 있느냐의 차이였죠.
 
 88. LÚCIA: Eu não sou atriz, eu sou médica, e naquela noite eu aprendi uma coisa.
     루시아: 나는 배우가 아니라 의사예요. 그리고 그날 밤 하나를 배웠어요.
 
-89. LÚCIA: Que o tempo é o bem mais precioso que a gente tem, e a cidade rouba o de vocês.
+89. LÚCIA: Que o tempo é o bem mais precioso que a gente tem, e a cidade rouba o tempo de vocês.
     루시아: 시간이 우리가 가진 가장 소중한 것이라는 걸요. 그런데 이 도시가 여러분의 시간을 빼앗고 있어요.
 
-90. LÚCIA: São três horas na fila do posto, seis horas no ônibus, uma vida inteira passando na janela.
+90. LÚCIA: São três horas na fila do posto, seis horas no ônibus, uma vida inteira passando pela janela.
     루시아: 보건소 줄에서 세 시간, 버스에서 여섯 시간, 창밖으로 지나가 버리는 인생 전체요.
 
 91. LÚCIA: Eu vou devolver o tempo das pessoas, com conta feita, do mesmo jeito que achei aquela cama.
@@ -329,7 +329,7 @@
 98. FRED: Deu um minuto e quarenta, que é longo demais, mas eu não sei o que cortar.
     프레드: 1분 40초 나왔어요. 너무 긴데, 뭘 잘라야 할지 모르겠어요.
 
-99. TATI: Eu sei: nada. A gente faz quarenta e oito segundos para a TV e põe a inteira na internet.
+99. TATI: Eu sei: nada. A gente faz quarenta e oito segundos para a TV e põe a versão inteira na internet.
     타치: 난 알아요. 아무것도 안 자르는 거요. TV용 48초 버전을 만들고, 인터넷엔 전체를 올려요.
 
 100. FRED: Onze tomadas com teleprompter, e a melhor acabou sendo a única sem texto.

@@ -10,9 +10,9 @@
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2~C1 · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
 > - 문법 포인트: 토론 화법 *Concordo em parte, mas...*, *O senhor não respondeu...*, 수사 의문문, 대조 구문
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
-> - 핵심 표현: *O senhor não respondeu à pergunta.* / *Está aqui. Cadê o seu?* / *Concordo em parte, mas...*
+> - 핵심 표현: *O senhor não respondeu à pergunta.* / *Está aqui a minha. Cadê a sua?* / *Concordo em parte, mas...*
 > - 복선 회수: 3화 「언젠가 토론에서 누군가 묻겠죠. 당신 계산서는 어디 있어요?」 · 7화 「실험실 의사」 광고 · 4화 「버스를 타 본 적 없다」
-> - 복선 설치: 카이우의 복도 박수(→13화) · 카르딩의 「당신 전략가의 과거나 걱정하라」(→13화)
+> - 복선 설치: 카이우의 복도 박수(→13화) · 카르딩이 엘레나에게 「당신 과거나 걱정하시오」(→13화)
 
 ### 등장인물
 - HELENA — PRP 캠프 전략 총괄, 39세 (주인공)
@@ -45,12 +45,12 @@
     치아구: 봤죠? 화를 내잖아요. 그게 바로 카르딩이 바라는 거예요.
 
 06. LÚCIA: Thiago, você é bom demais nisso, e eu estou com raiva de você de verdade.
-    루시아: 치아구, 이거 너무 잘한다. 나 진짜로 당신한테 화났어요.
+    루시아: 치아구, 이거 너무 잘하네요. 나 진짜로 당신한테 화났어요.
 
 07. THIAGO: Desculpa, doutora, mas eu estudei todos os debates dele, oito anos de vídeo.
     치아구: 죄송해요, 박사님. 그 사람 토론을 다 공부했거든요. 8년 치 영상을요.
 
-08. HELENA: Por isso ele faz o Cardim, porque é melhor sofrer aqui do que lá.
+08. HELENA: Ele faz o Cardim justamente porque é melhor sofrer aqui do que lá.
     엘레나: 그래서 치아구가 카르딩 역을 하는 거예요. 거기서보다 여기서 고생하는 게 나으니까요.
 
 09. FRED: Esse é o ensaio número quatro, e ela perdeu os quatro, um atrás do outro.
@@ -125,7 +125,7 @@
     엘레나: 카르딩도 없을 거예요. 이제 가장 어려운 질문으로 가요.
 
 32. THIAGO: Doutora, as suas propostas são lindas, mas não têm dinheiro. De onde vem?
-    치아구: 박사, 당신 공약은 아름답소. 하지만 돈이 없지. 어디서 나오오?
+    치아구: 박사, 당신 공약은 아름답소. 하지만 돈이 없지. 어디서 나온단 말이오?
 
 33. LÚCIA: Vem do corte da publicidade da prefeitura e da renegociação dos contratos de lixo.
     루시아: 시청 홍보비 삭감, 그리고 쓰레기 계약 재협상에서 나와요.
@@ -163,7 +163,7 @@
 44. LÚCIA: Eu tenho o meu bilhete único de estudante, da faculdade, que está guardado até hoje.
     루시아: 대학 때 쓰던 학생 교통카드가 있어요. 지금까지 간직하고 있죠.
 
-45. FRED: Você guardou o bilhete único da faculdade?
+45. FRED: A senhora guardou o bilhete único da faculdade?
     프레드: 대학 때 교통카드를 간직했다고요?
 
 46. LÚCIA: Minha mãe guardou, porque ela guardava tudo, e eu nunca joguei fora.
@@ -192,7 +192,7 @@
 53. CARDIM: Boa noite, doutora. A senhora prometeu corredor, UBS e moradia, tudo muito lindo.
     카르딩: 안녕하시오, 박사. 당신은 전용차로, 보건소, 주거를 약속했지. 다 참 아름답소.
 
-54. CARDIM: Mas eu governo esta cidade há oito anos e sei quanto custa, e a senhora não tem dinheiro.
+54. CARDIM: Mas eu governo esta cidade há oito anos e sei quanto custa: a senhora não tem dinheiro.
     카르딩: 하지만 난 이 도시를 8년 동안 운영해서 얼마가 드는지 아오. 당신한텐 돈이 없소.
 
 55. CARDIM: Como é que a senhora vai pagar, com planilha?
@@ -210,7 +210,7 @@
 59. LÚCIA: E o dinheiro vem do corte de publicidade e da renegociação dos contratos de lixo.
     루시아: 그리고 그 돈은 홍보비 삭감과 쓰레기 계약 재협상에서 나옵니다.
 
-60. LÚCIA: E não é planilha da minha cabeça, porque está aqui, impressa, página por página.
+60. LÚCIA: E não é uma planilha da minha cabeça: está aqui, impressa, página por página.
     루시아: 제 머릿속 스프레드시트가 아닙니다. 여기 있습니다. 출력해서, 한 장 한 장.
 
 61. MEDIADOR: A candidata está mostrando um documento. Câmera dois, por favor.
@@ -225,7 +225,7 @@
 64. LÚCIA: Aceita, e por isso eu publiquei, para alguém achar o erro, mas ninguém achou ainda.
     루시아: 받아 주죠. 그래서 공개했습니다. 누군가 오류를 찾으라고요. 그런데 아직 아무도 못 찾았습니다.
 
-65. MEDIADOR: Tréplica do prefeito.
+65. MEDIADOR: Réplica do prefeito.
     사회자: 시장의 재반론입니다.
 
 66. CARDIM: A senhora fala de corte de publicidade, mas publicidade é informação para o cidadão.
@@ -270,7 +270,7 @@
 79. CARDIM: A senhora não entende de obra pública, porque isso não é um posto de saúde.
     카르딩: 당신은 공공사업을 모르오. 이건 보건소가 아니란 말이오.
 
-80. LÚCIA: Não é, é muito maior, e por isso precisava ter conta há oito anos.
+80. LÚCIA: Não é, é muito maior, e por isso já devia ter conta há oito anos.
     루시아: 아니죠, 훨씬 크죠. 그러니까 8년 전부터 계산서가 있었어야 했습니다.
 
 ### O ÔNIBUS (버스)
@@ -358,7 +358,7 @@
 107. HELENA: Caio.
     엘레나: 카이우.
 
-108. CAIO: Parabéns pelo "Cadê a sua?", porque eu não teria escrito uma frase melhor.
+108. CAIO: Parabéns pelo "Cadê a sua?". Nem eu teria escrito uma frase melhor.
     카이우: "당신 건 어디 있죠?" 축하해요. 나라도 그보다 잘 쓰진 못했을 거예요.
 
 109. HELENA: Ninguém escreveu, foi a Lúcia que perguntou.
@@ -371,9 +371,9 @@
     엘레나: 즉흥이었어요. 그분 어머니가 간직하셨던 거고요. 안 믿겠지만 사실이에요.
 
 112. CAIO: O problema, Helena, é que eu acredito, e é isso que me preocupa.
-    카이우: 문제는요, 엘레나, 내가 믿는다는 거예요. 그게 날 걱정시키죠.
+    카이우: 문제는요, 엘레나, 내가 믿는다는 거예요. 그게 걱정이죠.
 
-113. CAIO: Candidata que diz a verdade é o mais perigoso que existe numa eleição, para os outros.
+113. CAIO: Candidata que diz a verdade é o que existe de mais perigoso numa eleição, para os outros.
     카이우: 진실을 말하는 후보는 선거에서 제일 위험한 존재예요. 다른 사람들한테는요.
 
 114. HELENA: E o áudio falso, também foi espontâneo?
