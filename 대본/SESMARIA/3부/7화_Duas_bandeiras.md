@@ -358,7 +358,7 @@
 111. HENRIQUE: O arquivo do Rui tinha assinatura do Farol. Eu queria saber se o da minha avó também tem.
      엔히키: 후이 판사 파일엔 파롤 서명이 있었어. 우리 할머니 것에도 있는지 알고 싶어.
 
-112. NANDA: Não sei, eu não vi o arquivo dela. Mas no sábado eu vi outra coisa que cê ia gostar de saber.
+112. NANDA: Não sei, eu não vi o arquivo dela. Mas sábado eu vi outra coisa que cê ia gostar de saber.
      난다: 몰라, 그 파일은 못 봤어. 근데 토요일에 아저씨가 알고 싶어 할 만한 다른 걸 봤어.
 
 113. HENRIQUE: O quê?

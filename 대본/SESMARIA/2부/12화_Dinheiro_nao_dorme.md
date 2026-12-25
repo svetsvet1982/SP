@@ -29,8 +29,8 @@
 03. MARCELA: Ia sim. Você levanta o ombro esquerdo antes. Doze anos, Henrique.
     마르셀라: 그러려고 했잖아. 당신은 안기 전에 왼쪽 어깨를 들어. 12년이야, 엔히키.
 
-04. HENRIQUE: Como você saiu? A temporária prorrogada vencia hoje às oito, e ninguém me avisou de nada.
-    엔히키: 어떻게 나왔어? 연장된 임시 구금은 오늘 여덟 시에 끝날 예정이었는데, 아무도 나한테 안 알려 줬어.
+04. HENRIQUE: Como você saiu? A temporária tinha virado preventiva, e ninguém me avisou de nada.
+    엔히키: 어떻게 나왔어? 임시 구금이 예방적 구금으로 바뀌었었잖아. 그런데 아무도 나한테 안 알려 줬어.
 
 05. MARCELA: O Supremo homologou a delação premiada ontem à noite, sob sigilo, antes que vazasse.
     마르셀라: 대법원이 어젯밤에 사법거래를 승인했어. 유출되기 전에, 비공개로.
