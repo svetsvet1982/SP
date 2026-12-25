@@ -9,7 +9,7 @@
 > - 반영 현안: P2(쿠데타 모의 장성들의 STF 재판) · P6(재판을 둘러싼 국제 압력)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 20단어 이내(낭독 턴은 30단어 이내, 예외 3회: 41·86·118번 턴 — 법정 판결 낭독 음성).
-> - 문법 초점: imperfeito do subjuntivo (se eu fosse eles, se tivessem avisado, nem que pagassem, pra que pareça) · condicional (escolheria, inventaria, chegaria gritando) · 과거 반사실 (se ele tivesse usado o velho, estaria vivo) · futuro do subjuntivo (assim que terminar, quem estiver embaixo) · caso/por mais que
+> - 문법 초점: imperfeito do subjuntivo (se eu fosse eles, se tivessem avisado, nem que paguem, pra que pareça) · condicional (escolheria, inventaria, chegaria gritando) · 과거 반사실 (se ele tivesse usado o velho, estaria vivo) · futuro do subjuntivo (assim que terminar, quem estiver embaixo) · caso/por mais que
 > - 핵심 어휘: relator, golpe/golpista (재활용: araponga, alvo, fonte)
 > - 이번 화의 복선: Plano Bandeira 실행(3부 6화 명단 회수) · Henrique의 계단 세기(옥상까지 「Cento e doze degraus」) · Tatu의 아날로그 군용 무전기 「a velha senhora」(→ 3부 10화 병실, 4부 11화) · Ivan의 한 단어 「Agora.」(1부 12화 「Ainda não.」의 짝) · Diego가 말한 「o homem do Planalto」(→ 3부 11화 Otávio)
 
@@ -59,7 +59,7 @@
     타투: 정오쯤이요. 경사로로요, 기자들이 전부 그분한테 몰려 있을 때.
 
 14. HENRIQUE: Um mártir precisa de plateia. Se eu fosse eles, escolheria exatamente essa hora.
-    엔히키: 순교자에겐 관객이 필요해. 내가 그들이라도 딱 그 시간을 골랐을 거야.
+    엔히키: 순교자에겐 관객이 필요해. 내가 그들이라면 딱 그 시간을 고르겠지.
 
 15. TATU: Então a gente estraga a festa, chefe. Câmbio.
     타투: 그럼 우리가 잔치를 망쳐야죠, 대장. 이상.
@@ -123,8 +123,8 @@
 34. HENRIQUE: É. E a lista de alvos também era militar, de generais golpistas. A senhora viu?
     엔히키: 네. 그리고 표적 명단도 군 쪽, 쿠데타 장군들 거였죠. 보셨어요?
 
-35. CAPITÃ LORENA: Eu vi um relatório anônimo, que eu devia ignorar, segundo meu chefe, como se fosse boato.
-    로레나 대위: 익명 보고서는 봤어요. 상관 말로는 헛소문인 양 무시해야 한다던.
+35. CAPITÃ LORENA: Eu vi um relatório anônimo. Meu chefe mandou ignorar, como se fosse boato.
+    로레나 대위: 익명 보고서는 봤어요. 상관이 헛소문인 양 무시하라고 했죠.
 
 36. HENRIQUE: Seu chefe recebe ordem de quem?
     엔히키: 그 상관은 누구한테 지시를 받는데요?
@@ -144,13 +144,13 @@
 41. RUI: (áudio) "Senhora presidente, eminentes pares. Este processo não julga ideias. Julga atos. Atos contra a ordem democrática e contra a Constituição."
     후이: (음성) "재판장님, 존경하는 동료 재판관 여러분. 본 사건은 사상을 재판하지 않습니다. 행위를 재판합니다. 민주 질서와 헌법에 반하는 행위를."
 
-42. CAPITÃ LORENA: Começou. Agora ele só para depois de duas horas.
+42. CAPITÃ LORENA: Começou. Agora ele só para daqui a duas horas.
     로레나 대위: 시작했어요. 이제 두 시간은 안 멈춰요.
 
 43. HENRIQUE: Duas horas é o nosso prazo. Seria bom se eu tivesse um rádio da segurança.
     엔히키: 두 시간이 우리 기한이에요. 경비대 무전기가 하나 있으면 좋겠는데요.
 
-44. CAPITÃ LORENA: Não posso dar rádio pra civil, por mais que eu quisesse ajudar.
+44. CAPITÃ LORENA: Não posso dar rádio pra civil, por mais que eu queira ajudar.
     로레나 대위: 아무리 돕고 싶어도 민간인한테 무전기는 못 드려요.
 
 45. TATU: Tudo bem, capitã. A gente tem o nosso, que é mais velho que a senhora.
@@ -168,7 +168,7 @@
 49. HENRIQUE: Fica aí, longe da rampa. Não sai pra foto de jeito nenhum, mesmo que todo mundo saia.
     엔히키: 거기 있어, 경사로에서 멀리. 다들 나가도 사진 찍으러 절대 나가지 마.
 
-50. LUÍSA: Tu sabes que eu sou jornalista, né? Se eu não saísse pra foto, eu nem estaria aqui.
+50. LUÍSA: Tu sabe que eu sou jornalista, né? Se eu não saísse pra foto, eu nem estaria aqui.
     루이자: 나 기자인 거 알지? 사진 찍으러 안 나갈 거면 여기 오지도 않았지.
 
 ### 장면 2 — 택시 안, 통신 교란, 오전 10시 50분
@@ -222,7 +222,7 @@
     엔히키: 대위님, 재밍이 그들의 신호예요. 판결문이 끝나자마자 몇 분 안에 드론이 떠요.
 
 67. CAPITÃ LORENA: O ministro ainda está lendo. Se for preciso, eu consigo segurar a sessão.
-    로레나 대위: 판사님은 아직 낭독 중이에요. 필요하면 회의는 붙잡아 둘 수 있어요.
+    로레나 대위: 판사님은 아직 낭독 중이에요. 필요하면 재판 진행은 붙잡아 둘 수 있어요.
 
 68. HENRIQUE: Segura. E põe gente nos telhados do lado sul.
     엔히키: 붙잡으세요. 그리고 남쪽 지붕에 사람 배치하세요.
@@ -236,7 +236,7 @@
 71. HENRIQUE: Você consegue achar o bloqueador?
     엔히키: 재머 찾을 수 있어?
 
-72. TATU: Com a antena direcional da velha senhora. Mas só se o senhor dirigisse.
+72. TATU: Com a antena direcional da velha senhora. Mas só se o senhor dirigir.
     타투: 할머니 지향성 안테나로요. 근데 대장이 운전해 줘야 해요.
 
 73. HENRIQUE: Eu não dirijo em Brasília. Aqui não tem esquina, como se a cidade tivesse sido feita pra avião.
@@ -373,11 +373,11 @@
 116. DIEGO: Eu tenho uma filha de dois anos, e eles têm o endereço dela. Se eu recusasse...
      디에구: 두 살짜리 딸이 있는데, 그 사람들이 딸 주소를 알아요. 제가 거절했다면……
 
-117. TATU: Escuta, Diego. Soldado do Sexto não mata juiz na frente de criança, nem que pagassem o dobro.
+117. TATU: Escuta, Diego. Soldado do Sexto não mata juiz na frente de criança, nem que paguem o dobro.
      타투: 들어, 디에구. 6대대 병사는 두 배를 준다 해도 애들 앞에서 판사를 안 죽여.
 
 118. PRESIDENTE DA TURMA: (áudio) "Proclamo o resultado: condenação, por maioria. Encerrada a sessão. Os ministros se retiram. A imprensa aguarda na rampa principal."
-     재판부 재판장: (음성) "결과를 선고합니다. 다수 의견으로 유죄. 회의를 종료합니다. 재판관들이 퇴장합니다. 기자단은 주 경사로에서 대기합니다."
+     재판부 재판장: (음성) "결과를 선고합니다. 다수 의견으로 유죄. 이상으로 재판을 마칩니다. 재판관들이 퇴장합니다. 기자단은 주 경사로에서 대기합니다."
 
 119. HENRIQUE: A sessão acabou. Ele vai sair. Diego, pousa os três. Agora.
      엔히키: 재판 끝났다. 판사님 나온다. 디에구, 세 대 다 착륙시켜. 지금.
@@ -432,7 +432,7 @@
 135. HENRIQUE: Foi um rádio de 1987. E um sargento teimoso.
      엔히키: 1987년식 무전기였어. 그리고 고집 센 중사 한 명.
 
-136. LUÍSA: Bah. Se tu me deixasses escrever, seria a melhor matéria da minha vida.
+136. LUÍSA: Bah. Se tu me deixasse escrever, seria a melhor matéria da minha vida.
      루이자: 바. 쓰게만 해 주면 이건 내 인생 최고의 기사가 될 거야.
 
 137. HENRIQUE: Ainda não. Não escreve nada até que eu fale, Luísa.
@@ -465,7 +465,7 @@
 146. HENRIQUE: Você está sangrando. Tatu, olha pra mim.
      엔히키: 피 흘리고 있어. 타투, 나 봐.
 
-147. TATU: Eu sei, chefe. Ele não errou a mim.
+147. TATU: Eu sei, chefe. A mim ele não errou.
      타투: 알아요, 대장. 저는 안 빗나갔네요.
 
 148. HENRIQUE: Capitã! Ambulância! Agora! Um homem baleado!

@@ -34,7 +34,7 @@
 05. HENRIQUE: Na Praça, ele obedeceu a quem?
     엔히키: 광장에서는 누구한테 복종했죠?
 
-06. OTÁVIO: A pergunta certa, meu filho, é quem ele desobedeceu.
+06. OTÁVIO: A pergunta certa, meu filho, é a quem ele desobedeceu.
     오타비우: 맞는 질문은 말이야, 얘야, 그자가 누구 말을 어겼느냐지.
 
 07. HENRIQUE: O senhor quer que eu acredite que perdeu o controle do seu próprio cachorro.
@@ -66,7 +66,7 @@
 
 ### 장면 1 — 다음 날 오전, Setor de Embaixadas Sul, Jack의 차 안
 
-16. JACK: Entra. Aqui dentro o carro é território da embaixada americana. Mais ou menos.
+16. JACK: Entre. Aqui dentro o carro é território da embaixada americana. Mais ou menos.
     잭: 타세요. 이 차 안은 미국 대사관 영토예요. 대충은요.
 
 17. HENRIQUE: Mais ou menos é o tamanho da soberania hoje em dia.
@@ -75,7 +75,7 @@
 18. JACK: O senhor está irônico, o que é bom sinal. O senhor conseguiu dormir?
     잭: 비꼬시네요, 좋은 신호예요. 주무시긴 했어요?
 
-19. HENRIQUE: Duas horas. Trouxe uma coisa que eu gostaria que você lesse com calma.
+19. HENRIQUE: Duas horas. Trouxe uma coisa que eu gostaria que o senhor lesse com calma.
     엔히키: 두 시간. 천천히 읽어 줬으면 하는 걸 가져왔어요.
 
 20. JACK: O relatório do canário. Eu só entendi depois, e o meu analista riu de mim.
@@ -87,7 +87,7 @@
 22. JACK: Não fui eu que vendi. Se eu tivesse vendido, não estaria aqui.
     잭: 제가 판 게 아니에요. 제가 팔았다면 여기 있지 않겠죠.
 
-23. HENRIQUE: Eu sei. Ninguém vendeu. Roubaram da sua linha sete sem que você percebesse.
+23. HENRIQUE: Eu sei. Ninguém vendeu. Roubaram da sua linha sete sem que o senhor percebesse.
     엔히키: 알아요. 아무도 안 팔았어요. 당신도 모르게 7번 회선에서 훔쳐 간 거죠.
 
 24. JACK: Roubaram como?
@@ -99,7 +99,7 @@
 26. JACK: O FRL-BSB-02. Meu pessoal disse que seria uma assinatura falsa.
     잭: FRL-BSB-02. 우리 쪽에선 위조 서명일 거라던데요.
 
-27. HENRIQUE: Seu pessoal disse o que era útil dizer. Olha a página três, antes que alguém te mande parar.
+27. HENRIQUE: Seu pessoal disse o que era útil dizer. Olhe a página três, antes que alguém mande o senhor parar.
     엔히키: 당신 쪽은 말하기 편한 걸 말했죠. 누가 그만하라고 하기 전에 3페이지 보세요.
 
 28. JACK: Uma conta em Delaware. "Terra Firme Holdings". Isso é americano.
@@ -129,7 +129,7 @@
 36. JACK: O contribuinte americano. E agora eu sei pra quem ele pagou.
     잭: 미국 납세자요. 그리고 이제 누구한테 냈는지 알겠군요.
 
-37. HENRIQUE: Então leva isso pra cima, pra Washington, hoje, antes que a Sesmaria apague os rastros.
+37. HENRIQUE: Então leve isso pra cima, pra Washington, hoje, antes que a Sesmaria apague os rastros.
     엔히키: 그럼 세스마리아가 흔적을 지우기 전에 오늘 이걸 위로, 워싱턴으로 올려요.
 
 38. JACK: Eu já levei ontem à noite, logo depois do canário. Achei que eles fossem agir.
@@ -173,7 +173,7 @@
 
 ### 장면 2 — 같은 날 오후, Asa Sul 호텔 방(Luísa의 임시 편집실)
 
-51. LUÍSA: Bah. Tu me deste uma bomba e um fósforo molhado.
+51. LUÍSA: Bah. Tu me deu uma bomba e um fósforo molhado.
     루이자: 바. 폭탄 하나에 젖은 성냥을 줬네.
 
 52. HENRIQUE: O material está todo aí. Farol, Delaware, Sesmaria, linha sete.
@@ -201,7 +201,7 @@
     엔히키: 기사가 세스마리아를 언급하면 난다는 저녁 전에 감옥으로 돌아가.
 
 60. ANA BEATRIZ: E a Ponto Cego fecha, com um processo de cem milhões. A Sesmaria tem advogado bom.
-    아나 베아트리스: 그리고 퐁투 세구는 1억짜리 소송으로 문 닫죠. 세스마리아 변호사는 유능해요.
+    아나 베아트리스: 그리고 폰투 세구는 1억짜리 소송으로 문 닫죠. 세스마리아 변호사는 유능해요.
 
 61. LUÍSA: Que advogado?
     루이자: 어떤 변호사?
@@ -233,11 +233,11 @@
 70. HENRIQUE: Sem nome. Por enquanto.
     엔히키: 이름 없이. 당분간은.
 
-71. LUÍSA: Tu sabes quantas vezes eu ouvi "por enquanto" de homem?
+71. LUÍSA: Tu sabe quantas vezes eu ouvi "por enquanto" de homem?
     루이자: 남자들한테 "당분간은"을 몇 번이나 들었는지 알아?
 
 72. HENRIQUE: Desta vez tem prazo. Se a Débora estivesse aqui, ela exigiria.
-    엔히키: 이번엔 기한이 있어. 데보라가 여기 있었다면 요구했을 거야.
+    엔히키: 이번엔 기한이 있어. 데보라가 여기 있다면 기한부터 요구하겠지.
 
 73. LUÍSA: Que prazo?
     루이자: 무슨 기한?
@@ -257,13 +257,13 @@
 78. HENRIQUE: O mantra do meu pai, que falava isso nas greves do ABC.
     엔히키: ABC 파업 때 그 말을 하던 우리 아버지 주문이야.
 
-79. LUÍSA: Tá bom. Lê o lide comigo, Ana. Se passar, eu solto às seis, antes que alguém peça retaliação.
-    루이자: 알았어. 아나, 리드 같이 읽어 줘. 통과하면 누가 보복을 요구하기 전에 6시에 내보낼게.
+79. LUÍSA: Tá bom. Lê o lide comigo, Ana. Se passar, eu solto às seis, antes que alguém peça uma liminar.
+    루이자: 알았어. 아나, 리드 같이 읽어 줘. 통과하면 누가 가처분을 신청하기 전에 6시에 내보낼게.
 
 80. LUÍSA: (lendo) "Servidor do Farol apreendido pela PF foi transferido ao Planalto e voltou a exportar dados de autoridades brasileiras a clientes estrangeiros, indicam documentos."
     루이자: (낭독) "PF가 압수한 파롤 서버가 대통령궁으로 이관된 뒤 브라질 고위 인사 자료를 외국 고객에게 다시 내보낸 것으로 문서상 드러났다."
 
-81. ANA BEATRIZ: Passa. "Indicam documentos" no final. Perfeito. Aprendeste.
+81. ANA BEATRIZ: Passa. "Indicam documentos" no final. Perfeito. Aprendeu.
     아나 베아트리스: 통과. 끝에 "문서상 드러났다." 완벽해요. 배웠네요.
 
 82. LUÍSA: Aprendi a escrever com a mão amarrada. Bah, que orgulho.
@@ -272,7 +272,7 @@
 83. HENRIQUE: É metade da verdade, mas é a metade que ninguém derrubaria.
     엔히키: 진실의 절반이야. 근데 아무도 못 무너뜨릴 절반이지.
 
-84. LUÍSA: Tu vais ao enterro amanhã?
+84. LUÍSA: Tu vai ao enterro amanhã?
     루이자: 내일 장례식 가?
 
 85. HENRIQUE: Eu prometi levar a filha dele, pessoalmente, mesmo que ela não quisesse.
@@ -332,7 +332,7 @@
      네이지 아주머니: 제시카, 얘야. 푸딩 가져왔어. 매주 목요일마다 먹던 거.
 
 103. JÉSSICA: Dona Neide... a senhora ainda faz pudim pra ele?
-     제시카: 네이지 아주머니…… 아직도 아빠한테 푸딩 만들어 주셨어요?
+     제시카: 네이지 아주머니…… 아직도 아빠한테 푸딩을 만들어 주시는 거예요?
 
 104. DONA NEIDE: Fazia. Agora eu faço pra você. Ele pediu, uma vez, bêbado.
      네이지 아주머니: 만들어 줬지. 이제 너한테 만들어 줄게. 그 양반이 한 번 취해서 부탁했어.
@@ -371,7 +371,7 @@
      엔히키: 누가 보낸 거야?
 
 116. NANDA: A faixa diz: "Ao sargento Walter Ribeiro. A Pátria agradece. O. L. V."
-     난다: 리본에 이렇게 써 있어. "발테르 히베이루 중사에게. 조국이 감사드립니다. O. L. V."
+     난다: 리본에 이렇게 쓰여 있어. "발테르 히베이루 중사에게. 조국이 감사드립니다. O. L. V."
 
 117. JÉSSICA: Quem é O. L. V.?
      제시카: O. L. V.가 누구예요?
@@ -385,7 +385,7 @@
 120. HENRIQUE: Não. Deixa. A trégua acaba quando a terra cobrir o caixão.
      엔히키: 아니. 둬. 휴전은 흙이 관을 덮을 때 끝나.
 
-121. LUÍSA: Henrique. Tu estás chorando.
+121. LUÍSA: Henrique. Tu está chorando.
      루이자: 엔히키. 너 울고 있어.
 
 122. HENRIQUE: Não estou.

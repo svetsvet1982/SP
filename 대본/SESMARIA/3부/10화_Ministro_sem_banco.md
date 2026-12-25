@@ -9,7 +9,7 @@
 > - 반영 현안: P6(Magnitsky 제재 — 판사의 카드가 자판기에서도 거부된다) · P2(재판 다음 날의 정국)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 20단어 이내(낭독 턴은 30단어 이내, 예외 2회: 113·114번 턴 — 음성사서함 안내와 Tatu의 음성메시지).
-> - 문법 초점: imperfeito do subjuntivo (como se fosse, nem que a Globo pedisse, desde que fossem, sem que ele visse, caso houvesse) · condicional (seria, saberia, pediria) · 과거 반사실 (se tivesse chegado antes, teria economizado) · 판결문식 격식체 · por mais que / embora
+> - 문법 초점: imperfeito do subjuntivo (como se fosse, nem que a Globo peça, desde que fossem, sem que ele visse, caso houvesse) · condicional (seria, saberia, pediria) · 과거 반사실 (se tivesse chegado antes, teria economizado) · 판결문식 격식체 · por mais que / embora
 > - 핵심 어휘: sanção, soberania, Itamaraty, acórdão, golpista (재활용: propina)
 > - 이번 화의 복선: **F8 설치** TATU 「Positivo, chefe.」(→ 4부 11화 「Positivo, Tatu.」, 5부 12화) · Henrique의 고백 미수 「Fui eu que escrevi...」(→ 5부 9화 HSP-01) · RUI 「Os mártires de verdade nunca são os que eles escolhem.」 · Tatu의 10헤알 지폐(→ 3부 12화 장례식) · 「a velha senhora」 무전기의 상속(→ 4부 11화)
 
@@ -25,8 +25,8 @@
 02. HENRIQUE: Sou o que ele tem aqui, já que a filha não fala com ele. Como ele está?
     엔히키: 딸이 그 사람이랑 말을 안 하니, 여기선 제가 그 사람한테 있는 전부예요. 상태가 어떤가요?
 
-03. DRA. PATRÍCIA: A bala atravessou o fígado. Ele perdeu muito sangue antes de chegar, mais do que deveria.
-    파트리시아 박사: 총알이 간을 관통했어요. 도착 전에 피를 너무 많이, 감당할 수 있는 것 이상으로 흘렸고요.
+03. DRA. PATRÍCIA: A bala atravessou o fígado. Ele perdeu muito sangue antes de chegar, mais do que o corpo aguenta.
+    파트리시아 박사: 총알이 간을 관통했어요. 도착 전에 피를 너무 많이, 몸이 감당할 수 있는 것 이상으로 흘렸고요.
 
 04. HENRIQUE: A senhora operou. Deu certo, ou seria melhor eu não perguntar?
     엔히키: 수술하셨잖아요. 잘됐나요, 아니면 안 묻는 게 나을까요?
@@ -73,7 +73,7 @@
     엔히키: 네가 날 밀었고, 난 연석에 얼굴부터 떨어졌지. 네가 안 밀었으면……
 
 18. TATU: De nada. Meio-fio cura. Bala é mais chata, embora seja mais rápida.
-    타투: 천만에요. 연석은 나아요. 총알이 더 성가시죠, 더 빠르긴 하지만.
+    타투: 천만에요. 연석에 까진 건 나아요. 총알이 더 성가시죠, 더 빠르긴 하지만.
 
 19. HENRIQUE: Como você está?
     엔히키: 좀 어때?
@@ -108,7 +108,7 @@
 29. HENRIQUE: Falam de "pane técnica". Ninguém sabe da velha senhora, e é melhor que não saibam.
     엔히키: "기술 결함"이래. 할머니는 아무도 몰라, 모르는 게 낫고.
 
-30. TATU: Melhor assim. Heroína de verdade não dá entrevista, nem que a Globo pedisse.
+30. TATU: Melhor assim. Heroína de verdade não dá entrevista, nem que a Globo peça.
     타투: 그게 나아요. 진짜 영웅은 글로부가 부탁해도 인터뷰 안 해요.
 
 31. HENRIQUE: Ela está no porta-malas. Eu não deixei cair, como você pediu.
@@ -239,11 +239,11 @@
 72. HENRIQUE: Ministro, o senhor está tremendo.
     엔히키: 판사님, 떨고 계세요.
 
-73. RUI: Estou, há três horas. Desde a rampa, como se o corpo só agora tivesse entendido.
-    후이: 그렇소, 세 시간째. 경사로 이후로. 이제야 몸이 이해한 것처럼.
+73. RUI: Estou. Comecei há três horas, como se o corpo só agora tivesse entendido a rampa.
+    후이: 그렇소. 세 시간 전부터. 이제야 몸이 경사로 일을 이해한 것처럼.
 
-74. HENRIQUE: O senhor sabia que eles iam tentar, mesmo assim subiu na rampa.
-    엔히키: 그들이 시도할 줄 알고 계셨죠. 그런데도 경사로에 서셨고요.
+74. HENRIQUE: O senhor sabia que eles iam tentar e, mesmo assim, saiu pela rampa.
+    엔히키: 그들이 시도할 줄 알고 계셨죠. 그런데도 경사로로 나오셨고요.
 
 75. RUI: Eu disse ao senhor que eles queriam um mártir, de qualquer lado. Qualquer cadáver serviria.
     후이: 그들은 순교자를 원한다고 내가 말했잖소. 어느 쪽이든. 어떤 시신이든 쓸모가 있었을 거요.

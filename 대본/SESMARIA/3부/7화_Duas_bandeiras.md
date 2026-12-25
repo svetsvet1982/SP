@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 7화 · 서사 기능: 이중 스파이 절정
-> - 배경: 상파울루 Mooca, Henrique의 아파트(새벽 5시 50분) → Parque Ibirapuera 조깅 코스(오전 7시) → Liberdade 찻집(오후 3시) → Mooca 아파트(저녁) → 같은 곳(밤 9시)
+> - 배경: 상파울루 Mooca, Henrique의 아파트(8월 25일 새벽 5시 50분) → Parque Ibirapuera 조깅 코스(오전 7시) → Liberdade 찻집(오후 3시) → Mooca 아파트(저녁) → 같은 곳(밤 9시)
 > - 등장인물: Henrique, Nanda, Jack, Lin, Agente Morais(PF), Agente Sílvia(PF)
 > - 반영 현안: P7(희토류·핵심광물, 미·중 경쟁) · P6(50% 관세 협상 카드) · P13(디지털 주권)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
@@ -66,8 +66,8 @@
 
 ### 장면 1 — Parque Ibirapuera, 조깅 코스, 오전 7시
 
-16. JACK: Bom dia, Senhor Sakamoto. Se eu não soubesse quem o senhor é, diria que corre como analista.
-    잭: 좋은 아침입니다, 사카모토 씨. 당신이 누군지 몰랐다면, 분석가처럼 뛴다고 말했을 겁니다.
+16. JACK: Bom dia, Senhor Sakamoto. Mesmo que eu não soubesse quem o senhor é, diria que corre como analista.
+    잭: 좋은 아침입니다, 사카모토 씨. 당신이 누군지 몰랐더라도, 분석가처럼 뛴다는 건 알아봤을 겁니다.
 
 17. HENRIQUE: Como é que analista corre?
     엔히키: 분석가는 어떻게 뛰는데요?
@@ -102,13 +102,13 @@
 27. HENRIQUE: Relatório some, geóloga é demitida e ninguém pergunta por quê. Brasil é assim.
     엔히키: 보고서는 사라지고, 지질학자는 잘리고, 아무도 이유를 안 묻죠. 브라질이 원래 그래요.
 
-28. JACK: A geóloga não esqueceu nada. Ela falou com o senhor perto da pedreira velha, onde não tem sinal.
-    잭: 그 지질학자는 아무것도 안 잊었어요. 신호도 안 잡히는 옛 채석장 근처에서 당신이랑 얘기했죠.
+28. JACK: A geóloga não ficou calada. Ela falou com o senhor perto da pedreira velha, onde não há sinal.
+    잭: 그 지질학자는 입을 다물지 않았어요. 신호도 안 잡히는 옛 채석장 근처에서 당신이랑 얘기했죠.
 
 29. HENRIQUE: O senhor tem gente em Minaçu também?
     엔히키: 미나수에도 사람이 있어요?
 
-30. JACK: Nós temos gente onde tem disprósio, Senhor Sakamoto. Seria estranho se não tivéssemos.
+30. JACK: Nós temos gente onde há disprósio, Senhor Sakamoto. Seria estranho se não tivéssemos.
     잭: 디스프로슘이 있는 곳엔 우리 사람이 있습니다, 사카모토 씨. 없다면 오히려 이상하겠죠.
 
 31. HENRIQUE: Bonito. Isso vai num cartão de Natal?
@@ -165,7 +165,7 @@
 48. JACK: Talvez. Ou talvez o senhor esteja mentindo para mim, o que seria uma pena. Eu vou verificar.
     잭: 어쩌면요. 아니면 당신이 제게 거짓말을 하고 있거나요. 그렇다면 유감이겠죠. 확인해 보겠습니다.
 
-49. HENRIQUE: Verifica. Eu continuo correndo.
+49. HENRIQUE: Verifique. Eu continuo correndo.
     엔히키: 확인하세요. 전 계속 뛸 테니까.
 
 50. JACK: Cuidado à tarde, Senhor Sakamoto. Se eu fosse o senhor, não tomaria chá chinês. É muito quente.
@@ -206,8 +206,8 @@
 61. LIN: Eu morei aqui doze anos, na rua Galvão Bueno, em cima de uma pastelaria cujo dono me ensinou português.
     린: 여기서 12년 살았어요. 갈방 부에누 거리, 주인이 제게 포르투갈어를 가르쳐 준 파스텔 가게 위층에서요.
 
-62. HENRIQUE: E a minha família a senhora conhece também. Isso ficou claro no seu bilhete.
-    엔히키: 그리고 우리 가족도 아시죠. 보내신 쪽지에서 그건 분명해졌고요.
+62. HENRIQUE: E a minha família a senhora conhece também. Isso ficou claro em Goiás.
+    엔히키: 그리고 우리 가족도 아시죠. 고이아스에서 그건 분명해졌고요.
 
 63. LIN: (lendo) "Kamado Sakamoto, nascida em Naha, 1931. Chegou a Santos em 1953. Costureira. Dizia sempre: nuchi du takara."
     린: (낭독) "사카모토 카마도, 1931년 나하 출생. 1953년 산투스 도착. 재봉사. 늘 말하길: 누치 두 타카라."
@@ -221,14 +221,14 @@
 66. HENRIQUE: Minha mãe nunca disse essa frase fora de casa.
     엔히키: 우리 어머니는 그 말을 집 밖에서 한 적이 없어요.
 
-67. LIN: Não foi sua mãe. Foi um arquivo brasileiro, muito bem organizado, como se alguém tivesse ouvido a sua casa.
-    린: 어머니가 아니에요. 브라질 파일이었죠. 아주 잘 정리된, 누가 당신 집을 엿듣기라도 한 것 같은.
+67. LIN: Não foi sua mãe. Foi um arquivo brasileiro, muito bem organizado, como se alguém tivesse grampeado a sua casa.
+    린: 어머니가 아니에요. 브라질 파일이었죠. 아주 잘 정리된, 누가 당신 집을 도청하기라도 한 것 같은.
 
 68. HENRIQUE: Que arquivo?
     엔히키: 무슨 파일이요?
 
-69. LIN: O mesmo tipo de arquivo que o senhor Halvorsen mostrou sobre o ministro Rui, antes da sanção.
-    린: 할보르센 씨가 제재 전에 후이 판사에 관해 보여 준 것과 같은 종류의 파일이요.
+69. LIN: O mesmo tipo de arquivo que o senhor Halvorsen lhe mostrou sobre o ministro Rui, antes da sanção.
+    린: 할보르센 씨가 제재 전에 후이 판사에 관해 당신에게 보여 준 것과 같은 종류의 파일이요.
 
 70. HENRIQUE: A senhora comprou um arquivo sobre a minha família?
     엔히키: 우리 가족에 대한 파일을 사셨다고요?
@@ -272,7 +272,7 @@
 83. LIN: Então o senhor veio aqui me vender uma coisa usada, que já não valeria nada.
     린: 그럼 이제 아무 가치도 없을 중고 물건을 팔러 오셨군요.
 
-84. HENRIQUE: Eu vim tomar chá. A senhora que falou de cheque.
+84. HENRIQUE: Eu vim tomar chá. Foi a senhora que falou de cheque.
     엔히키: 전 차 마시러 왔어요. 수표 얘기는 그쪽이 꺼냈죠.
 
 85. LIN: O senhor mente com educação, senhor Sakamoto. Se sua avó o visse, ficaria orgulhosa.
@@ -331,8 +331,8 @@
 102. NANDA: E o que ela pode fazer?
      난다: 그 여자가 뭘 할 수 있는데?
 
-103. HENRIQUE: Procurar o vendedor dela, o mesmo que vendeu o arquivo da minha avó como se fosse amostra.
-     엔히키: 자기 판매자를 찾아가겠지. 우리 할머니 파일을 샘플처럼 판 그 사람.
+103. HENRIQUE: Procurar o vendedor dela, o mesmo que mandou o arquivo da minha avó como amostra grátis.
+     엔히키: 자기 판매자를 찾아가겠지. 우리 할머니 파일을 무료 샘플로 보낸 그 사람.
 
 104. NANDA: Pera. Que arquivo da sua avó?
      난다: 잠깐. 할머니 파일이라니?
@@ -405,8 +405,8 @@
 126. NANDA: Tio, a pizza chegou. Abre aí que eu tô sem roupa de gente.
      난다: 삼촌, 피자 왔어. 문 좀 열어, 나 사람 꼴이 아니야.
 
-127. HENRIQUE: Pizzaria não manda quatro homens. Nanda, o HD. Agora.
-     엔히키: 피자집은 남자 넷을 안 보내. 난다, 하드. 지금.
+127. HENRIQUE: Pizzaria não manda quatro entregadores. Nanda, o HD. Agora.
+     엔히키: 피자집은 배달원을 넷이나 안 보내. 난다, 하드. 지금.
 
 128. AGENTE MORAIS: Polícia Federal! Abre a porta!
      모라이스 요원: 연방경찰이다! 문 열어!

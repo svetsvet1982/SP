@@ -9,7 +9,7 @@
 > - 반영 현안: P7(희토류 정보전) · P6(미·중 사이 정보 매매) · P1(Farol 2번 서버의 「행정 이관」)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 20단어 이내(낭독 턴은 30단어 이내, 예외 3회: 33·98·117번 턴).
-> - 문법 초점: imperfeito do subjuntivo (como se tivesse visto, se o Tatu estivesse aqui, sem que soubessem, caso te prendam) · condicional (viria, ficariam, seria, perceberia) · 반사실 (se eu pudesse ter evitado, preferia que você tivesse sabido) · embora / quer queira, quer não · 관계절 (que seja invisível, onde trabalha)
+> - 문법 초점: imperfeito do subjuntivo (como se tivesse visto, se o Tatu estivesse aqui, sem que soubessem) · caso + 접속법 현재 (caso te prendam) · condicional (viria, ficariam, seria, perceberia) · 반사실 (se eu pudesse ter evitado, preferia que você tivesse sabido) · embora / quer queira, quer não · 관계절 (que seja invisível, onde trabalha)
 > - 핵심 어휘: contrainteligência, agente duplo, embaixada, chanceler, jazida, terras raras, retaliação, sanção, soberania, Itamaraty (재활용: mandado, metadado, queimar)
 > - 이번 화의 복선 회수/설치: **F6 회수** Jack 명함 뒷면 숫자 7 = 「일곱 번째 연락선(Linha Sete)」 — 미 대사관의 비공식 브라질 채널 · **F7 재회수** Lin이 오키나와 할머니를 다시 언급(「Nuchi du takara」 → 5부 6화) · 가짜 보고서 두 벌(카나리아 함정 — 3부 3화 「두 대의 트럭」, 7화 「두 개의 거짓말」의 완성) · 「Quem paga a conta?」 · 「O. L. Vaz」 서명(3부 4화 회수 → 4부) · Otávio의 휴전 제안(→ 3부 12화 장례식)
 
@@ -49,8 +49,8 @@
 10. NANDA: Contou o quê?
     난다: 뭘요?
 
-11. MARCELA: O Tatu levou um tiro na saída do Supremo. Morreu ontem de manhã.
-    마르셀라: 타투가 대법원 앞에서 총을 맞았어. 어제 아침에 세상을 떴어.
+11. MARCELA: O Tatu levou um tiro no dia do julgamento. Morreu ontem de manhã.
+    마르셀라: 타투가 재판 날 총을 맞았어. 어제 아침에 세상을 떴어.
 
 12. NANDA: Não. Não, não. O Tatu não. Ele ia me levar pra comer pastel, mano.
     난다: 아니. 아니, 아니야. 타투는 아니야. 나 나오면 파스텔 사 준다고 했는데.
@@ -185,7 +185,7 @@
 54. HENRIQUE: Eu trouxe uma coisa que o senhor queria muito: o relatório da Serra Dourada.
     엔히키: 당신이 몹시 원하던 걸 가져왔어요. 세하 도우라다 보고서.
 
-55. JACK: O senhor disse que estava num cofre da PF. Eu achei que tivesse mentido.
+55. JACK: O senhor disse que estava num cofre da PF. Eu achei que o senhor tivesse mentido.
     잭: PF 금고에 있다고 하셨잖아요. 거짓말하신 줄 알았는데요.
 
 56. HENRIQUE: E menti. Agora está, mas uma cópia ficou comigo. O senhor verificou, não foi?
@@ -194,8 +194,8 @@
 57. JACK: Eu perguntei, sim. Mas não fui eu que mandei prender a sua amiga, acredite.
     잭: 물어보긴 했어요. 근데 당신 친구 체포하라고 한 건 제가 아니에요, 믿어 주세요.
 
-58. HENRIQUE: Mas alguém ouviu a sua pergunta e respondeu com um mandado, dois dias antes do crime.
-    엔히키: 근데 누군가 당신 질문을 들었고, 범죄 이틀 전에 영장으로 답했죠.
+58. HENRIQUE: Mas alguém ouviu a sua pergunta e respondeu com um mandado, baseado numa denúncia anterior ao crime.
+    엔히키: 근데 누군가 당신 질문을 들었고, 범죄보다 먼저 들어온 신고를 근거로 영장으로 답했죠.
 
 59. JACK: Isso me preocupa também, mais do que o senhor imagina. Seria um problema na minha embaixada.
     잭: 그건 저도 걱정입니다. 생각하시는 것보다 더. 우리 대사관 안의 문제일 테니까요.
@@ -236,7 +236,7 @@
 71. JACK: Porque o senhor também é privado: desempregado, sem governo, sem chanceler. Faz sentido?
     잭: 당신도 민간이니까요. 실직자, 정부 없음, 외교 수장도 없음. 이해되세요?
 
-72. HENRIQUE: Faz. Toma, é seu. Cuida bem do canário, como se fosse da família.
+72. HENRIQUE: Faz. Tome, é seu. Cuide bem do canário, como se fosse da família.
     엔히키: 돼요. 받아요, 당신 거예요. 가족처럼 카나리아 잘 돌봐요.
 
 73. NANDA: Canário? Cê falou "canário" pro gringo?
@@ -248,7 +248,7 @@
 75. LIN: Senhor Sakamoto. Meus sentimentos pelo senhor Walter. De coração.
     린: 사카모토 씨. 발테르 씨 일 삼가 조의를 표합니다. 진심으로.
 
-76. HENRIQUE: A senhora sabia o nome verdadeiro dele. Eu nunca o disse.
+76. HENRIQUE: A senhora sabia o nome verdadeiro dele. Eu nunca falei.
     엔히키: 그 사람 본명을 아시네요. 전 말한 적이 없는데.
 
 77. LIN: Eu sei o nome de todos que importam para o senhor. Preferiria não saber, infelizmente.
@@ -412,7 +412,7 @@
      난다: 그럼 삼촌이 이거 한 걸 그 사람은 처음부터 알았겠네.
 
 129. HENRIQUE: Sabe desde o primeiro relatório, porque professor reconhece a letra do aluno.
-     엔히키: 첫 보고서 때부터 알았지. 스승은 제자 글씨를 알아보니까.
+     엔히키: 첫 보고서 때부터 알고 있어. 스승은 제자 글씨를 알아보니까.
 
 130. NANDA: E deixou passar? Por quê?
      난다: 근데 그냥 뒀다고? 왜?

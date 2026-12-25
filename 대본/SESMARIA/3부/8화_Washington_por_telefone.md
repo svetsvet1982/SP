@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 8화 · 서사 기능: 국제 로비 · 여론전
-> - 배경: 상파울루 Mooca, Henrique의 아파트(새벽 6시, 워싱턴발 국제전화) → 같은 통화 계속 → Bela Vista, 「Ponto Cego」 편집실(오후 2시 보도 회의) → 같은 곳(저녁 6시, 기사 발행과 봇 공격) → 밤 10시, 편집실과 Luísa의 아파트 사이 통화
+> - 배경: 상파울루 Mooca, Henrique의 아파트(8월 26일 새벽 6시, 워싱턴발 국제전화) → 같은 통화 계속 → Bela Vista, 「Ponto Cego」 편집실(오후 2시 보도 회의) → 같은 곳(저녁 6시, 기사 발행과 봇 공격) → 밤 10시, 편집실과 Luísa의 아파트 사이 통화
 > - 등장인물: Rodrigo Valadares(워싱턴 주재 로비스트, 정치인 측근), Henrique, Luísa, Gustavo(Ponto Cego 데이터 에디터), Ana Beatriz(Ponto Cego 법률 자문), Marcela(전화)
 > - 반영 현안: P6(제재 로비·50% 관세) · P10(봇 공격·집단 신고) · P13(「soberania」 프레임 전쟁)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
@@ -67,7 +67,7 @@
 ### 장면 1 — 같은 통화, 계속
 
 16. RODRIGO: De uma reportagem que eu preferiria que não saísse hoje. A da sua amiga gaúcha.
-    호드리구: 오늘 안 나왔으면 하는 기사 하나에요. 당신 가우슈 친구 기사.
+    호드리구: 오늘 안 나왔으면 하는 기사 하나요. 당신 가우샤 친구 기사.
 
 17. HENRIQUE: A Luísa não é minha funcionária. Ela publica o que quiser, quando quiser.
     엔히키: 루이자는 제 직원이 아니에요. 원하는 걸, 원할 때 보도하죠.
@@ -115,7 +115,7 @@
     엔히키: 적어도 새벽 6시엔 솔직하시네요.
 
 32. RODRIGO: Às seis da manhã eu ainda não tomei o remédio da hipocrisia. Depois do café, eu mentiria melhor.
-    호드리구: 새벽 6시엔 아직 위선 약을 안 먹었거든요. 커피 마신 뒤라면 더 잘 거짓말했을 거예요.
+    호드리구: 새벽 6시엔 아직 위선 약을 안 먹었거든요. 커피 마신 뒤라면 거짓말을 더 잘할 텐데요.
 
 33. HENRIQUE: Uma pergunta simples, Rodrigo. Quem paga a conta?
     엔히키: 간단한 질문 하나요, 호드리구. 계산은 누가 하죠?
@@ -173,7 +173,7 @@
 
 ### 장면 2 — Bela Vista, 「Ponto Cego」 편집실, 오후 2시
 
-51. LUÍSA: Bah, tu chegaste com cara de enterro. Quem morreu?
+51. LUÍSA: Bah, tu chegou com cara de enterro. Quem morreu?
     루이자: 바, 장례식 얼굴로 왔네. 누가 죽었어?
 
 52. HENRIQUE: Ainda ninguém. Me ligaram de Washington às seis da manhã.
@@ -185,10 +185,10 @@
 54. HENRIQUE: Ele quer que a matéria não saia hoje. Em troca, ele faria a Nanda sair da cadeia.
     엔히키: 기사가 오늘 안 나오길 원해. 대가로 난다를 감옥에서 꺼내 주겠대.
 
-55. LUÍSA: E tu acreditaste?
+55. LUÍSA: E tu acreditou?
     루이자: 그래서 믿었어?
 
-56. HENRIQUE: Acreditei que ele soubesse da prisão antes do próprio advogado dela. Isso eu acreditei.
+56. HENRIQUE: Acreditei que ele sabia da prisão antes do próprio advogado dela. Isso eu acreditei.
     엔히키: 그 사람이 난다 변호사보다도 먼저 체포를 알았다는 건 믿었지. 그건 믿었어.
 
 57. ANA BEATRIZ: Isso pode ser crime, coação. Se o senhor tiver a gravação, eu consigo usar.
@@ -224,7 +224,7 @@
 67. HENRIQUE: Ela tem razão. "Documentos indicam" protegeria vocês e a prova ao mesmo tempo.
     엔히키: 저분 말이 맞아. "문서에 따르면"이 너희랑 증거를 동시에 지켜 줄 거야.
 
-68. LUÍSA: Tu agora és editor também? Bah, que dia.
+68. LUÍSA: Tu agora é editor também? Bah, que dia.
     루이자: 이제 편집자까지 하게? 바, 무슨 날이야.
 
 69. HENRIQUE: Eu sou o cara que está numa lista com você, a do Plano Bandeira, cujo autor ainda está solto.
@@ -236,14 +236,14 @@
 71. HENRIQUE: Ordem de prioridade. Primeiro o juiz, que é o relator do caso. Depois a jornalista.
     엔히키: 우선순위 순이야. 먼저 사건 주심인 판사. 그다음이 기자.
 
-72. LUÍSA: E depois o araponga. Pelo menos tu ficaste em terceiro.
+72. LUÍSA: E depois o araponga. Pelo menos tu ficou em terceiro.
     루이자: 그다음이 스파이. 적어도 넌 3등은 했네.
 
 73. GUSTAVO: Pessoal, a parte técnica. O servidor FRL-BSB-02. Eu explico como?
     구스타부: 다들, 기술 파트. FRL-BSB-02 서버. 이걸 어떻게 설명하지?
 
 74. HENRIQUE: Simples. A assinatura digital do Farol estava no arquivo que a embaixada repassou ao Tesouro.
-    엔히키: 간단해. 파롤의 디지털 서명이 대사관이 재무부에 넘긴 파일에 있었다.
+    엔히키: 간단해. "대사관이 재무부에 넘긴 파일에 파롤의 디지털 서명이 있었다." 이렇게.
 
 75. GUSTAVO: E quem garante que não é montagem?
     구스타부: 조작이 아니란 건 누가 보장해?
@@ -304,8 +304,8 @@
 93. LUÍSA: Por que seis e quatro?
     루이자: 왜 6시 4분이야?
 
-94. HENRIQUE: Quatro minutos, o intervalo do Farol. Velho hábito de quem fez o sistema, como se não soubessem esperar.
-    엔히키: 4분, 파롤의 간격이야. 기다릴 줄 모르는 것처럼, 시스템 만든 사람들의 오래된 버릇이지.
+94. HENRIQUE: Quatro minutos, o intervalo do Farol. Velho hábito de quem fez o sistema, como se não soubesse esperar.
+    엔히키: 4분, 파롤의 간격이야. 시스템 만든 사람의 오래된 버릇이지. 기다릴 줄 모르는 사람처럼.
 
 95. GUSTAVO: Caramba. Seis e quatro. Duzentos comentários em um minuto.
     구스타부: 세상에. 6시 4분. 1분에 댓글 200개.
@@ -317,13 +317,13 @@
     루이자: 하나 읽어 봐. 아무거나.
 
 98. GUSTAVO: (lendo) "Jornalista gaúcha financiada pela China quer proteger ministro corrupto. Ponto Cego é Ponto Vermelho. Denunciem!"
-    구스타부: (낭독) "중국 돈 받은 가우슈 기자가 부패 판사를 감싸려 한다. 퐁투 세구는 퐁투 베르멜류(빨갱이 지점)다. 신고하라!"
+    구스타부: (낭독) "중국 돈 받은 가우샤 기자가 부패 판사를 감싸려 한다. 폰투 세구는 폰투 베르멜류(빨간 점)다. 신고하라!"
 
 99. LUÍSA: China? Eu? Eu nunca fui nem a Buenos Aires!
     루이자: 중국? 내가? 난 부에노스아이레스도 안 가 봤어!
 
 100. HENRIQUE: Não importa. Eles não precisam de verdade, precisam de volume. Se tivessem a verdade, nem ligariam.
-     엔히키: 상관없어. 그들은 진실이 필요 없어, 양이 필요하지. 진실이 있었다면 신경도 안 썼을 거야.
+     엔히키: 상관없어. 그들은 진실이 필요 없어, 양이 필요하지. 진실이 있다면 이런 데 신경도 안 쓰겠지.
 
 101. GUSTAVO: Mil e quinhentos comentários, quase todos iguais, como se alguém tivesse trocado só uma palavra.
      구스타부: 댓글 1,500개, 누가 단어 하나만 바꾼 것처럼 거의 다 똑같아.
@@ -376,11 +376,11 @@
 117. HENRIQUE: Mal escrito como?
      엔히키: 어떻게 엉망인데?
 
-118. MARCELA: A denúncia anônima chegou às três da manhã do dia catorze, como se alguém já soubesse.
-     마르셀라: 익명 제보가 14일 새벽 3시에 들어왔어. 누가 이미 알고 있었던 것처럼.
+118. MARCELA: A denúncia anônima chegou às três da manhã do dia vinte e três, como se alguém já soubesse.
+     마르셀라: 익명 제보가 23일 새벽 3시에 들어왔어. 누가 이미 알고 있었던 것처럼.
 
-119. HENRIQUE: Catorze? A Nanda só entrou no servidor no dia dezesseis.
-     엔히키: 14일? 난다는 16일에야 서버에 들어갔는데.
+119. HENRIQUE: Vinte e três? A Nanda só entrou no servidor no dia vinte e cinco.
+     엔히키: 23일? 난다는 25일에야 서버에 들어갔는데.
 
 120. MARCELA: Exato. Alguém denunciou um crime dois dias antes que ele acontecesse.
      마르셀라: 그거야. 누군가 범죄가 일어나기 이틀 전에 신고를 한 거지.
@@ -388,8 +388,8 @@
 121. HENRIQUE: Então eles sabiam que ela ia entrar. Queriam que ela entrasse. Era uma armadilha.
      엔히키: 그럼 난다가 들어갈 걸 알았던 거네. 들어가길 원했던 거야. 함정이었어.
 
-122. MARCELA: Isso é com você. Comigo é a audiência de custódia, amanhã às nove, se o juiz não adiar.
-     마르셀라: 그건 네 일이고. 내 일은 구속적부심이야. 판사가 미루지 않으면 내일 9시.
+122. MARCELA: Isso é com você. Comigo é a audiência de custódia, hoje às oito da noite, se o juiz não adiar.
+     마르셀라: 그건 네 일이고. 내 일은 구속 심문이야. 판사가 미루지 않으면 오늘 밤 8시.
 
 123. HENRIQUE: Obrigado, Marcela.
      엔히키: 고마워, 마르셀라.
@@ -423,7 +423,7 @@
 132. HENRIQUE: Você está numa lista de alvos. Se fosse uma quadra, eu já acharia muito.
      엔히키: 넌 표적 명단에 있어. 한 블록이라도 난 멀다고 생각할 거야.
 
-133. LUÍSA: Tu falas como o meu pai na enchente, quando ele gritava: "Sai de casa, guria."
+133. LUÍSA: Tu fala como o meu pai na enchente, quando ele gritava: "Sai de casa, guria."
      루이자: 홍수 때 우리 아빠처럼 말하네. "집에서 나와, 얘야" 하고 소리치던.
 
 134. HENRIQUE: E ele tinha razão?
@@ -442,7 +442,7 @@
      엔히키: 루이자, 기다리라고 했잖아.
 
 139. LUÍSA: Eu sei, eu sou teimosa, gaúcha. Mas tranquei tudo, duas voltas, como se fosse enchente.
-     루이자: 알아, 고집쟁이야, 가우슈라서. 근데 홍수 때처럼 다 잠갔어. 두 바퀴.
+     루이자: 알아, 고집쟁이야, 가우샤라서. 근데 홍수 때처럼 다 잠갔어. 두 바퀴.
 
 140. HENRIQUE: Tem alguma coisa estranha no prédio? Algum carro parado na rua que não estivesse lá antes?
      엔히키: 건물에 뭐 이상한 거 있어? 전엔 없던 차가 길에 서 있다든가?
