@@ -197,8 +197,8 @@
 57. HENRIQUE: Obrigado.
     엔히키: 감사합니다.
 
-58. OTÁVIO: Você perguntou "como assim". Como a Bia entrou nisso, antes mesmo que você saísse da Agência.
-    오타비우: 자넨 "무슨 뜻이냐"고 물었지. 비아가 어떻게 여기 들어왔는지. 자네가 기관을 떠나기도 전에.
+58. OTÁVIO: Você perguntou "como assim". Como a Bia entrou nisso, três anos depois que você saiu da Agência.
+    오타비우: 자넨 "무슨 뜻이냐"고 물었지. 비아가 어떻게 여기 들어왔는지. 자네가 기관을 떠나고 3년이나 지나서.
 
 59. HENRIQUE: Perguntei.
     엔히키: 물었습니다.
