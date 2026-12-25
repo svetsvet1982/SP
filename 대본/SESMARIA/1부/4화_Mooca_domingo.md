@@ -92,7 +92,7 @@
     도나 케이코: 잘 먹겠습니다. 그리고 내 식탁에선 아무도 싸우지 마.
 
 24. HENRIQUE: E o ato de ontem, filha? Como foi lá na Paulista?
-    엔히키: 어제 집회는 어땠어, 딸? 파울리스타는 어땠어?
+    엔히키: 어제 집회는, 딸? 파울리스타에서 어땠어?
 
 25. BIA: Foi incrível, pai. Tipo assim, umas cinco mil pessoas.
     비아: 대박이었어, 아빠. 그러니까, 한 오천 명쯤.
@@ -136,17 +136,17 @@
 38. HENRIQUE: Ninguém liga. E é exatamente por isso que eu reparo.
     엔히키: 아무도 상관 안 하지. 그래서 아빠가 보는 거야.
 
-39. DONA KEIKO: A Bia vai para Brasília em novembro, embora a Marcela não goste. Conta, Bia.
-    도나 케이코: 비아가 11월에 브라질리아 간대. 마르셀라는 탐탁지 않아 하지만. 말해 봐, 비아.
+39. DONA KEIKO: A Bia quer ir para Belém em novembro, embora a Marcela não goste. Conta, Bia.
+    도나 케이코: 비아가 11월에 벨렝에 가고 싶대. 마르셀라는 탐탁지 않아 하지만. 말해 봐, 비아.
 
-40. HENRIQUE: Brasília?
-    엔히키: 브라질리아?
+40. HENRIQUE: Belém?
+    엔히키: 벨렝?
 
-41. BIA: Encontro de jovens do clima. Talvez eu vá para a COP, em Belém.
-    비아: 청소년 기후 모임. 어쩌면 벨렝 COP에도 갈지 몰라.
+41. BIA: A COP, pai. Tem seleção pra delegação jovem. Talvez eu seja escolhida.
+    비아: COP 말이야, 아빠. 청년대표단 선발이 있어. 어쩌면 내가 뽑힐지도 몰라.
 
-42. MARCELA: Talvez. Depois do vestibular, e desde que as notas sejam boas. Sem negociação.
-    마르셀라: 어쩌면. 수능 끝나고, 성적이 좋으면. 협상 없음.
+42. MARCELA: Talvez. Primeiro o vestibular, e desde que as notas sejam boas. Sem negociação.
+    마르셀라: 어쩌면. 수능이 먼저야. 그리고 성적이 좋다는 조건으로. 협상 없음.
 
 43. BIA: A mãe acha que o planeta vai esperar o vestibular passar.
     비아: 엄마는 지구가 수능 끝날 때까지 기다려 줄 줄 알아.
@@ -183,8 +183,8 @@
 53. MARCELA: Você nunca lava a louça, a não ser que queira falar sozinho comigo. Fala.
     마르셀라: 당신 나랑 단둘이 얘기하고 싶을 때 아니면 설거지 안 하잖아. 말해.
 
-54. HENRIQUE: Quero que a Bia durma aqui na mãe esta semana.
-    엔히키: 비아가 이번 주는 엄마 집에서 잤으면 해.
+54. HENRIQUE: Quero que a Bia durma aqui na mãe por uns dias.
+    엔히키: 비아가 며칠 엄마 집에서 잤으면 해.
 
 55. MARCELA: Aqui? Por quê? A escola dela é em Higienópolis, do outro lado da cidade.
     마르셀라: 여기서? 왜? 얘 학교는 도시 반대편 이지에노폴리스인데.

@@ -9,7 +9,7 @@
 > - 반영 현안: P1 (불법 감시) · P10 (언론 감시) · P11 (2024 히우그란지두술 대홍수)
 > - 난이도: B1+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 1회: 44번 턴).
-> - 문법 초점: 접속법 과거 + 조건법(se ela fosse queimada, você saberia / ela estaria morta) · presente do subjuntivo (talvez seja / para que / por mais que / que eu saiba + 접속법 현재) · 접속법 과거(esperava que eu viesse, não quis que eu levasse) · 미래 접속법(o que quiser, quando agir) · 관계부사 onde
+> - 문법 초점: 접속법 과거 + 조건법(se ela já estivesse queimada, você saberia / ela estaria morta) · presente do subjuntivo (talvez seja / para que / por mais que / que eu saiba + 접속법 현재) · 접속법 과거(esperava que eu viesse, não quis que eu levasse) · 미래 접속법(o que quiser, quando agir) · 관계부사 onde
 > - 핵심 어휘: fonte · queimar a fonte · ponto de encontro · sigilo · cobertura · dossiê · monitoramento · geolocalização · rastrear · araponga · vazar · alvo
 > - 이번 화의 복선 설치: Luísa의 남부식 「tu」·「bah」 첫 등장 · 그녀가 이미 추적 중이던 「Lumen Serviços」의 정부 계약(→1부 6·11화) · 「queimar a fonte」 · 「Ponto Cego」의 최대 후원 펀드(→2부 Faria Lima) · 홍수로 잃은 취재수첩(P11, 전 부)
 > - 이번 화의 복선 회수: 3화 명단 속 Luísa Ferraz · 3화 「Lumen Serviços」 · 4화 Marcela와의 「사흘」 약속(등굣길)
@@ -74,13 +74,13 @@
     루이자: 휴대폰도 없이 미친 사람 만나러 올 줄 알았어?
 
 18. HENRIQUE: Esperava. Deixa no guarda-volumes da Oca, para que não rastreiem a gente.
-    엔히키: 바랐지. 우리가 추적당하지 않게 오카 물품보관소에 맡겨.
+    엔히키: 바랐죠. 우리가 추적당하지 않게 오카 물품보관소에 맡겨요.
 
 19. LUÍSA: E se eu não deixar?
     루이자: 안 두면?
 
 20. HENRIQUE: Então eu vou embora, e você continua sem saber quem te vigia.
-    엔히키: 그럼 난 가고, 당신은 누가 당신을 감시하는지 계속 모르는 거지.
+    엔히키: 그럼 전 가고, 당신은 누가 당신을 감시하는지 계속 모르는 거죠.
 
 21. LUÍSA: ...
     루이자: ……
@@ -101,7 +101,7 @@
     루이자: 왜 마르키즈야?
 
 27. HENRIQUE: Teto baixo e muita gente de patins, o que atrapalha câmera de drone.
-    엔히키: 천장이 낮고 롤러스케이트 타는 사람이 많아서 드론 카메라가 방해를 받아.
+    엔히키: 천장이 낮고 롤러스케이트 타는 사람이 많아서 드론 카메라가 방해를 받거든요.
 
 28. LUÍSA: Tu fala como se isso fosse normal.
     루이자: 그게 정상인 것처럼 말하네.
@@ -163,8 +163,8 @@
 47. LUÍSA: Então eu queimei a fonte. Sem saber. Bah, que burra.
     루이자: 그럼 내가 정보원을 노출시킨 거네. 모르고. 바, 바보같이.
 
-48. HENRIQUE: Ainda não. Se ela fosse queimada, você saberia.
-    엔히키: 아직은 아니에요. 태워졌다면 당신이 알았을 거예요.
+48. HENRIQUE: Ainda não. Se ela já estivesse queimada, você saberia.
+    엔히키: 아직은 아니에요. 이미 노출됐다면 당신이 알았을 거예요.
 
 49. LUÍSA: Como?
     루이자: 어떻게?
@@ -240,8 +240,8 @@
 72. LUÍSA: E daí?
     루이자: 그래서?
 
-73. ROGÉRIO: E daí que sem eles a gente fecha em março. Sete pessoas.
-    호제리우: 그래서 그쪽 없으면 3월에 문 닫아. 직원 일곱 명.
+73. ROGÉRIO: E daí que sem eles a gente fecha no mês que vem. Sete pessoas.
+    호제리우: 그래서 그쪽 없으면 다음 달에 문 닫아. 직원 일곱 명.
 
 74. LUÍSA: O que o fundo Horizonte tem a ver com a Lumen?
     루이자: 오리존치 펀드가 루멘이랑 무슨 상관인데?
@@ -315,7 +315,7 @@
     루이자: 조용해졌네. 좋아. 이제 관심 생겼구나.
 
 97. HENRIQUE: Eu te dou os jornalistas, só os jornalistas, para que você avise cada um.
-    엔히키: 기자들은 줄게. 기자들만. 네가 한 명 한 명 알려 줄 수 있게.
+    엔히키: 기자들은 드릴게요. 기자들만. 당신이 한 명 한 명 알려 줄 수 있게요.
 
 98. LUÍSA: E os juízes? Os deputados?
     루이자: 판사는? 의원은?
@@ -401,7 +401,7 @@
 125. HENRIQUE: Como você sabe disso?
      엔히키: 그걸 어떻게 알아요?
 
-### 마무리 — 파스텔 가게(계속) → 화요일 아침 7시, Henrique의 차 안
+### 마무리 — 파스텔 가게(계속) → 화요일 아침 7시 반, Henrique의 차 안
 
 126. LUÍSA: Na escada da Oca. Tu contou baixinho. Vinte e oito. Boa noite, araponga.
      루이자: 오카 계단에서. 작게 셌잖아. 스물여덟. 잘 자, 첩보원 양반.
@@ -446,7 +446,7 @@
      루이자: 이메일엔 "편집 방침에 맞지 않는 행위"래. 무슨 방침?
 
 140. HENRIQUE: Você contou para alguém do nosso ponto de encontro?
-     엔히키: 우리가 만난 장소 누구한테 말했어?
+     엔히키: 우리 만날 장소, 누구한테 말했어요?
 
 141. LUÍSA: Só para o Rogério. Na sala. Com a porta fechada.
      루이자: 호제리우한테만. 사무실에서. 문 닫고.

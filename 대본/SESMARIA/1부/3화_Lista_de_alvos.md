@@ -20,8 +20,8 @@
 
 ### 도입 — 토요일 밤 9시, 상파울루 Capão Redondo
 
-01. DÉBORA: Trinta horas.
-    데보라: 30시간.
+01. DÉBORA: Vinte e duas horas.
+    데보라: 22시간.
 
 02. HENRIQUE: Boa noite para a senhora também, delegada.
     엔히키: 수사관님도 좋은 밤 되세요.
@@ -228,10 +228,10 @@
 68. DÉBORA: Basta para o senhor. Para mim, é um nome a menos.
     데보라: 국장님한텐 됐겠죠. 저한텐 이름 하나가 빠진 거고요.
 
-69. FONSECA: E o tal do Henrique Prado? A ABIN mandou perguntar por ele, discretamente.
+69. FONSECA: E o tal do Henrique Prado? A Abin mandou perguntar por ele, discretamente.
     폰세카: 그 엔히키 프라두란 자는? 아빈에서 조용히 그자에 대해 물어보라던데.
 
-70. DÉBORA: A ABIN mandou perguntar para a Federal? Desde quando?
+70. DÉBORA: A Abin mandou perguntar para a Federal? Desde quando?
     데보라: 아빈이 연방경찰한테 물어보라고 했다고요? 언제부터요?
 
 71. FONSECA: Desde que um ex-funcionário deles invadiu uma cena lacrada em Brasília.
@@ -243,7 +243,7 @@
 73. FONSECA: Você ficou quieta. Então você sabe disso.
     폰세카: 조용해졌군. 그럼 알고 있었다는 거네.
 
-74. DÉBORA: Eu sei que ninguém registrou boletim. Então como a ABIN soube tão rápido?
+74. DÉBORA: Eu sei que ninguém registrou boletim. Então como a Abin soube tão rápido?
     데보라: 아무도 신고 안 한 건 알아요. 그럼 아빈은 어떻게 그렇게 빨리 알았죠?
 
 75. FONSECA: Isso não é pergunta para mim.
@@ -276,8 +276,8 @@
 84. DÉBORA: Com um taxista. Boa noite, doutor.
     데보라: 택시기사한테요. 안녕히 가세요, 국장님.
 
-85. DÉBORA: Henrique, sou eu. Vinte e quatro horas, e a Abin já perguntou por você. Corre.
-    데보라: 엔히키, 나야. 24시간 남았어. 그리고 아빈이 벌써 당신을 캐물었어. 서둘러.
+85. DÉBORA: Henrique, sou eu. Menos de um dia, e a Abin já perguntou por você. Corre.
+    데보라: 엔히키, 나야. 하루도 안 남았어. 그리고 아빈이 벌써 당신을 캐물었어. 서둘러.
 
 ### 절정 — 자정 넘어, Nanda의 방
 
@@ -344,7 +344,7 @@
 106. HENRIQUE: Interessante. Ela investiga o caso, mas não está sendo monitorada.
      엔히키: 흥미롭네. 사건을 수사하는 사람인데 감시는 안 받고 있어.
 
-107. NANDA: Ou ela é sortuda, ou ela é deles. Talvez seja as duas coisas.
+107. NANDA: Ou ela é sortuda, ou ela é deles. Talvez sejam as duas coisas.
      난다: 운이 좋은 거거나, 아니면 그쪽 사람이거나. 둘 다일지도 모르고.
 
 108. HENRIQUE: Ou ainda não chegou a vez dela. Quem mantém o servidor?

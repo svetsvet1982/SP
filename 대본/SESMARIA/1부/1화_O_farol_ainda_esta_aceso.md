@@ -11,7 +11,7 @@
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 30단어 이내, 화당 최대 3회: 48·49번 턴).
 > - 문법 초점: presente do subjuntivo (quero que / é melhor que / antes que / a não ser que / embora / por mais que / sem que + 접속법 현재) · 관계절의 접속법(construtora que não contrate) · 조건법(gostaria, receberia, viria) · se + 접속법 과거(se alguma coisa acontecesse)
 > - 핵심 어휘: grampear · escuta · araponga · rastrear · inquérito · sigilo · geolocalização
-> - 이번 화의 복선 설치: F1 「O farol ainda está aceso.」(→5부 8화) · Henrique의 계단 세기(반복 장치) · Renato가 다시 친 기타(→1부 2화 USB) · Otávio의 「Meu filho」(→4부 9화) · 「Quem paga a conta?」 첫 등장
+> - 이번 화의 복선 설치: F1 「O farol ainda está aceso.」(→5부 8화) · Henrique의 계단 세기(반복 장치) · Renato가 다시 친 기타(→1부 2화 USB) · Otávio의 「Meu filho」(→4부 9화) · 「Quem paga a conta?」 첫 등장 · 「Toda fonte mente um pouco. O trabalho é saber quanto.」 원형 첫 등장(41번 턴 → 3부 6화, 5부 12화)
 
 ---
 
@@ -93,7 +93,7 @@
 24. HENRIQUE: Essa consultoria foi aberta seis dias antes do primeiro pagamento.
     엔히키: 그 컨설팅 회사는 첫 지급 엿새 전에 설립됐어요.
 
-25. AMARAL: Empresa nova também trabalha, por mais que isso pareça estranho ao senhor.
+25. AMARAL: Empresa nova também trabalha, por mais que isso pareça estranho a você.
     아마랄: 신생 회사도 일은 해요. 당신한테는 이상해 보이겠지만.
 
 26. HENRIQUE: Ela não tem nenhum funcionário. O endereço registrado é uma padaria em Osasco.
@@ -141,8 +141,8 @@
 40. PAULA: Você sempre precisa ter razão desse jeito, na frente do cliente?
     파울라: 꼭 고객 앞에서 그런 식으로 옳아야 돼?
 
-41. HENRIQUE: Não. Mas é o único jeito que eu conheço, por mais que custe caro.
-    엔히키: 아니요. 근데 비싸게 먹히더라도 제가 아는 방식은 그것뿐이에요.
+41. HENRIQUE: Não. Toda fonte mente um pouco, Paula. O trabalho é saber quanto.
+    엔히키: 아니요. 모든 소스는 조금씩 거짓말을 해요, 파울라. 일은 그 양을 재는 거고요.
 
 42. PAULA: Seu celular está vibrando há meia hora, e você nem olhou.
     파울라: 네 휴대폰이 30분째 울리는데 쳐다보지도 않네.
@@ -197,8 +197,8 @@
 58. HENRIQUE: Como ele morreu?
     엔히키: 그 사람 어떻게 죽었습니까?
 
-59. OTÁVIO: Caiu do sétimo andar, de madrugada. A polícia diz que foi suicídio.
-    오타비우: 새벽에 7층에서 떨어졌어. 경찰은 자살이라고 하네.
+59. OTÁVIO: Caiu do sétimo andar, quase à meia-noite. A polícia diz que foi suicídio.
+    오타비우: 자정 무렵에 7층에서 떨어졌어. 경찰은 자살이라고 하네.
 
 60. HENRIQUE: E o senhor? O que o senhor diz?
     엔히키: 국장님은요? 국장님은 뭐라고 하시는데요?
@@ -400,7 +400,7 @@
 125. HENRIQUE: O que ele falava?
      엔히키: 뭐라고 했는데요?
 
-### 마무리 — 밤, Setor Hoteleiro Norte 호텔 방
+### 마무리 — Cláudia 언니의 아파트(계속) → 밤, Setor Hoteleiro Norte 호텔 방
 
 126. CLÁUDIA: Amanhã eu te conto, prometo. Hoje eu não consigo. Vai embora, por favor.
      클라우지아: 내일 말해 줄게요, 약속해요. 오늘은 못 하겠어요. 제발 가 줘요.
@@ -420,8 +420,8 @@
 131. HENRIQUE: Então hoje é a primeira vez.
      엔히키: 그럼 오늘이 처음이네.
 
-132. BIA: Você está em Brasília. Eu vi no story que a vó postou hoje cedo.
-     비아: 아빠 브라질리아에 있잖아. 할머니가 오늘 아침에 올린 스토리에서 봤어.
+132. BIA: Você está em Brasília. Eu vi no story que a vó postou hoje à tarde.
+     비아: 아빠 브라질리아에 있잖아. 할머니가 오늘 오후에 올린 스토리에서 봤어.
 
 133. HENRIQUE: A vó posta story agora?
      엔히키: 할머니가 이제 스토리도 올리셔?
@@ -429,8 +429,8 @@
 134. BIA: Pai, sério? A vó posta mais do que eu.
      비아: 아빠, 진짜? 할머니가 나보다 더 많이 올려.
 
-135. HENRIQUE: Escuta. Amanhã eu quero que você vá da escola direto para casa.
-     엔히키: 들어 봐. 내일은 학교 끝나면 곧장 집으로 갔으면 좋겠어.
+135. HENRIQUE: Escuta. Amanhã eu quero que você fique em casa, com a sua mãe.
+     엔히키: 들어 봐. 내일은 엄마랑 집에 있었으면 좋겠어.
 
 136. BIA: Amanhã tem ato pelo clima na Paulista. Eu vou, quer você goste ou não.
      비아: 내일 파울리스타에서 기후 집회 있어. 아빠가 좋든 싫든 나 갈 거야.

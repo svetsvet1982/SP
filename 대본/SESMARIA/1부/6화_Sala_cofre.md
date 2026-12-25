@@ -199,7 +199,7 @@
     타투: 너 질문하는 게 대장이랑 똑같다. 피곤하게, 얘는.
 
 59. NANDA: Então quero que tu responda igual a ele, véio.
-    난다: 그럼 대답도 대장처럼 해 봐, 아저씨.
+    난다: 그럼 대답도 대장처럼 해 봐, 아재.
 
 60. TATU: ...
     타투: ……
@@ -243,8 +243,8 @@
 73. NANDA: Te ouvindo cortado. Descreve.
     난다: 끊겨서 들려. 설명해 봐.
 
-74. HENRIQUE: Doze racks. Um tem etiqueta da Lumen, cuja luz verde está piscando.
-    엔히키: 랙 열두 개. 하나에 루멘 라벨이 붙어 있고, 거기 초록불이 깜빡여.
+74. HENRIQUE: Doze racks. Um deles, cuja etiqueta é da Lumen, pisca uma luz verde.
+    엔히키: 랙 열두 개. 그중 루멘 라벨이 붙은 하나가 초록불을 깜빡이고 있어.
 
 75. TATU: O rack do fundo, chefe. Lado esquerdo. Porta com chave tubular.
     타투: 맨 안쪽 랙이에요, 대장. 왼쪽. 원통형 열쇠 문.
@@ -287,14 +287,14 @@
 87. HENRIQUE: Delegada, agora não.
     엔히키: 수사관님, 지금은 안 돼요.
 
-88. DÉBORA: Fonseca me chamou para uma reunião às dez. Quer que eu leve o inquérito.
-    데보라: 폰세카가 10시 회의에 날 불렀어. 수사 기록을 가져오래.
+88. DÉBORA: Fonseca marcou uma reunião às dez e meia. Quer que eu leve o inquérito.
+    데보라: 폰세카가 10시 반 회의에 날 불렀어. 수사 기록을 가져오래.
 
-89. HENRIQUE: Às dez da noite?
-    엔히키: 밤 10시에요?
+89. HENRIQUE: Às dez e meia da noite?
+    엔히키: 밤 10시 반에요?
 
-90. DÉBORA: Às dez da noite. Ele perguntou de você de novo, e se existe mandado.
-    데보라: 밤 10시. 또 당신에 대해 물었어. 영장이 있냐고.
+90. DÉBORA: Às dez e meia. Ele perguntou de você de novo, e se existe mandado.
+    데보라: 10시 반. 또 당신에 대해 물었어. 영장이 있냐고.
 
 91. HENRIQUE: O que a senhora disse?
     엔히키: 뭐라고 하셨어요?
@@ -342,7 +342,7 @@
      엔히키: 알아. 장례식에 갔었어. 넌 안 왔더라.
 
 106. CÉLIA: Eu não fui porque tive medo de que me vissem lá. Ele também veio aqui.
-     셀리아: 누가 날 거기서 볼까 봐 무서워서 안 갔어요. 그 사람도 여기 왔었어요.
+     셀리아: 누가 날 거기서 볼까 봐 무서워서 안 갔어. 그 사람도 여기 왔었어.
 
 107. HENRIQUE: Quando?
      엔히키: 언제?
@@ -354,7 +354,7 @@
      엔히키: 그래서 뭘 했는데?
 
 110. CÉLIA: O mesmo que você. Plugou algo naquele rack, como se fosse dono da sala.
-     셀리아: 당신이랑 똑같은 거요. 자기 방인 것처럼 저 랙에 뭔가를 꽂았어요.
+     셀리아: 너랑 똑같은 거. 자기 방인 것처럼 저 랙에 뭔가를 꽂았어.
 
 111. NANDA: Cinquenta e cinco. Tio, pergunta se ela vai chamar a segurança.
      난다: 55. 아저씨, 경비 부를 건지 물어봐.
@@ -363,7 +363,7 @@
      엔히키: 경비 부를 거야, 셀리아?
 
 113. CÉLIA: Eu deveria, e você sabe por quê. Eu tenho um filho na faculdade.
-     셀리아: 그래야겠죠. 이유는 당신도 알잖아요. 대학 다니는 아들이 있어요.
+     셀리아: 그래야지. 이유는 너도 알잖아. 대학 다니는 아들이 있어.
 
 114. HENRIQUE: Eu sei. O Lucas. Engenharia, na UnB.
      엔히키: 알아. 루카스. UnB 공대.
@@ -381,25 +381,25 @@
      난다: 71. 아저씨, 이 여자 숨 멈췄어?
 
 119. CÉLIA: O Renato disse uma coisa naquela noite: que alguém viria depois dele.
-     셀리아: 그날 밤 헤나투가 한마디 했어요. 자기 다음에 누가 올 거라고.
+     셀리아: 그날 밤 헤나투가 한마디 했어. 자기 다음에 누가 올 거라고.
 
 120. HENRIQUE: E você acreditou?
      엔히키: 그래서 믿었어?
 
 121. CÉLIA: Não. Achei que ele estivesse bêbado. Mas ele não estava.
-     셀리아: 아니요. 취한 줄 알았어요. 근데 안 취했더라고요.
+     셀리아: 아니. 취한 줄 알았어. 근데 안 취했더라.
 
 122. NANDA: Oitenta e um. Dois minutos para a sincronização, tio.
      난다: 81. 동기화까지 2분, 아저씨.
 
 123. CÉLIA: Eu vou subir. E vou demorar cinco minutos para ligar para a guarita.
-     셀리아: 난 올라갈게요. 그리고 경비실에 전화하는 데 5분 걸릴 거예요.
+     셀리아: 난 올라갈게. 그리고 경비실에 전화하는 데 5분 걸릴 거야.
 
 124. HENRIQUE: Obrigado, Célia.
      엔히키: 고마워, 셀리아.
 
 125. CÉLIA: Não me agradece. Ele também me agradeceu, e olha onde ele está.
-     셀리아: 고마워하지 마요. 그 사람도 고맙다고 했어요. 그리고 지금 어디 있는지 봐요.
+     셀리아: 고마워하지 마. 그 사람도 고맙다고 했어. 그리고 지금 어디 있는지 봐.
 
 ### 마무리 — 22시 11분, 정전된 금고실 → 비상계단 → 1층 복도
 
@@ -473,13 +473,13 @@
      타투: 대장, 돌아가요. 계단으로 돌아가요.
 
 149. HENRIQUE: Tarde demais. Ele está segurando duas xícaras.
-     엔히키: 너무 늦었어. 손에 찻잔 두 개를 들고 있어.
+     엔히키: 너무 늦었어. 손에 커피잔 두 개를 들고 있어.
 
 150. OTÁVIO: Henrique. Vem tomar um café comigo.
-     오타비우: 엔히키. 나랑 커피 한잔하지.
+     오타비우: 엔히키. 나랑 커피 한잔하세.
 
 ---
 
 ## 다음 화 예고
 
-1부 7화 — «Café com o mentor» — 정전된 ABIN 본부의 빈 사무실, 식어 가는 커피 두 잔. 스승과 제자, 단둘의 대화가 시작된다. Otávio는 Farol이 「전 정권의 일부 일탈자」의 소행이라 말하며 복직을 제안하고, 「Quem planta árvore não colhe a sombra」라는 오래된 교훈을 꺼낸다. 위협 없는 위협이 끝날 무렵, 그는 지나가듯 딸이 다니는 학교 이름을 입에 올린다.
+1부 7화 — «Café com o mentor» — 정전된 ABIN 본부 지하의 옛 탕비실, 식어 가는 커피 두 잔. 스승과 제자, 단둘의 대화가 시작된다. Otávio는 Farol이 「전 정권의 일부 일탈자」의 소행이라 말하며 복직을 제안하고, 「Quem planta árvore não colhe a sombra」라는 오래된 교훈을 꺼낸다. 위협 없는 위협이 끝날 무렵, 그는 지나가듯 딸이 다니는 학교 이름을 입에 올린다.

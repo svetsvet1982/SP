@@ -124,8 +124,8 @@
 34. HENRIQUE: Em casa, na Mooca, dormindo. Sozinho, infelizmente, o que não ajuda o meu álibi.
     엔히키: 집이요, 모오카에서 자고 있었어요. 안타깝게도 혼자서요. 알리바이엔 도움이 안 되겠네요.
 
-35. DÉBORA: E ontem, às duas da manhã, você trocou de hotel. Por quê?
-    데보라: 그리고 어젯밤 새벽 2시에 호텔을 바꿨지. 왜?
+35. DÉBORA: E esta madrugada, às duas, você trocou de hotel. Por quê?
+    데보라: 그리고 오늘 새벽 2시에 호텔을 바꿨지. 왜?
 
 36. HENRIQUE: A senhora está me seguindo desde ontem? Isso tem mandado?
     엔히키: 어제부터 절 미행하신 거예요? 영장은 있고요?
@@ -184,13 +184,13 @@
     엔히키: 제가요. 발테르 히베이루, 타투. 제가 브라질리아에 올 때 기사예요.
 
 54. TATU: Taxista, doutora. Mas com formação técnica. Vinte e oito anos de Exército.
-    타투: 택시기사입니다, 아가씨. 근데 기술자 출신이에요. 군 생활 28년.
+    타투: 택시기사입니다, 수사관님. 근데 기술자 출신이에요. 군 생활 28년.
 
 55. DÉBORA: E por que um taxista entra numa cena de crime que está lacrada?
     데보라: 그런데 택시기사가 왜 봉인된 사건 현장에 들어와?
 
 56. TATU: Porque o chefe pagou ida e volta. E porque eu sou curioso, doutora.
-    타투: 대장이 왕복 요금을 냈거든요. 그리고 제가 호기심이 많아서요, 아가씨.
+    타투: 대장이 왕복 요금을 냈거든요. 그리고 제가 호기심이 많아서요, 수사관님.
 
 57. HENRIQUE: O Tatu já achava escuta e grampo antes de existir celular.
     엔히키: 타투는 휴대폰이 생기기도 전부터 도청기랑 도청선을 찾던 사람이에요.
@@ -202,7 +202,7 @@
     데보라: 감식반이 수요일에 이 아파트 전체를 이미 훑었어.
 
 60. TATU: Varreu com o quê, doutora? Com vassoura?
-    타투: 뭘로 훑었는데요, 아가씨? 빗자루로요?
+    타투: 뭘로 훑었는데요, 수사관님? 빗자루로요?
 
 61. DÉBORA: Cuidado, seu Walter.
     데보라: 말조심해요, 발테르 씨.
@@ -404,7 +404,7 @@
 ### 마무리 — 오후 3시, Sudoeste, Cláudia 언니의 아파트 문 앞
 
 126. TATU: A doutora desceu no Setor Policial com cara de poucos amigos. E agora, chefe?
-     타투: 아가씨는 잔뜩 굳은 얼굴로 경찰청 지구에서 내렸어요. 이제 어디로, 대장?
+     타투: 수사관님은 잔뜩 굳은 얼굴로 경찰청 지구에서 내렸어요. 이제 어디로, 대장?
 
 127. HENRIQUE: Sudoeste. Vou devolver um violão.
      엔히키: 수도에스치. 기타 돌려주러 가.
