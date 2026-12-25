@@ -44,8 +44,8 @@
 08. HENRIQUE: Umas vinte vezes. "Sesmaria Capital. Convite para uma conversa."
     엔히키: 스무 번쯤요. "세스마리아 캐피털. 대화 초청."
 
-09. DÉBORA: Chegou quatro semanas depois do seu depoimento no STF. Você acha que foi coincidência?
-    데보라: 당신이 대법원에서 증언하고 딱 4주 뒤에 왔어요. 그게 우연이라고 봐요?
+09. DÉBORA: Chegou na mesma noite do seu depoimento no STF. Você acha que foi coincidência?
+    데보라: 당신이 대법원에서 증언한 바로 그날 밤에 왔어요. 그게 우연이라고 봐요?
 
 10. HENRIQUE: Com esse nome, não existe coincidência.
     엔히키: 그 이름이라면 우연 같은 건 없어요.
