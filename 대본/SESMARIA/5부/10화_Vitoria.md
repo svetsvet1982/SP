@@ -9,7 +9,7 @@
 > - 반영 현안: P12(결선 불복 서사 — 「부정선거 증거」 패키지) · P10(딥페이크 「후회하는 참관인」 영상) · P1(Farol 아카이브의 「거울」 사본) · P2(선거 불복과 도로 봉쇄)
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 30단어 예외 3회: 37·61·111번 턴).
-> - 문법 초점: 접속법 과거(se você não descesse, como se, caso), 조건법(seria, pediria, valeria), 접속법 현재(antes que, a não ser que, por mais que), 수동태(foi editada, seria assinada), 간접화법(ele disse que…), 격식체 협상 화법
+> - 문법 초점: 접속법 과거(se fosse condenado, como se, caso), 조건법(seria, ficaria, valeria), 접속법 현재(antes que, a não ser que, por mais que), 수동태(foi gravada, seria assinada, vão ser publicados), 간접화법(Ele te disse isso…), 격식체 협상 화법
 > - 핵심 어휘: urna, apuração, segundo turno, deepfake, boletim de urna, TSE, desinformação, mesário, pesquisa eleitoral, inelegível, totalização, impugnação (복습: escuta, vazar/vazamento, mandado, dossiê, laranja, offshore, empresa de fachada, operador financeiro, contrainteligência, cartório)
 > - 이번 화의 복선 회수: **F4** 「Viva a Sesmaria」(1부 12화) — 원본 녹음 두 번째 트랙의 목소리는 Vitória · **F5** 「O Brasil sempre foi das sesmarias」(2부 7화) · **F9** 「O dono da terra você nunca vai tocar」(4부 12화) → «Meu pai acha que é o dono da terra. Eu sou dona do cartório.» · 5부 2화 「cartório」와 「todo sistema tem um espelho」 · 5부 4화 「fiscais arrependidos」·「Minha filha cuida dos números」 · 5부 6화 Nanda 계정 침입 기록 · 5부 8화 SC Participações와 「6시의 변호사」
 > - 이번 화의 복선 설치: 기한 「dia 24, meio-dia」(→5부 11화) · 패키지의 실물 — 서명된 원본 하드 드라이브(→5부 11·12화 운송 차량) · Vitória의 이륙 예정 「Guarulhos, dia 25」(→5부 12화)
@@ -82,8 +82,8 @@
 20. VITÓRIA: Eu não sou dona do prédio. Eu sou dona do fundo que é dono, o que é bem diferente juridicamente.
     비토리아: 난 건물 주인이 아니에요. 건물을 소유한 펀드의 주인이죠. 법적으로는 완전히 달라요.
 
-21. HENRIQUE: SC Participações? Aquela que tem sede numa offshore e quarenta cotistas sem rosto?
-    엔히키: SC 파르치시파송이스요? 본사는 역외에 있고 얼굴 없는 투자자 마흔 명이 있는 그거?
+21. HENRIQUE: SC Participações? Aquela que é controlada por uma offshore e tem quarenta cotistas sem rosto?
+    엔히키: SC 파르치시파송이스요? 역외회사가 지배하고 얼굴 없는 투자자가 마흔 명인 그거?
 
 22. VITÓRIA: Olha só. Você fez a lição de casa. Aceita um vinho, já que veio até aqui?
     비토리아: 어머. 숙제 해 왔네요. 여기까지 왔으니 와인 한잔 할래요?
@@ -100,8 +100,8 @@
 26. VITÓRIA: O Renato. Sinto muito, de verdade. Eu gostaria que tivesse sido diferente.
     비토리아: 헤나투요. 진심으로 유감이에요. 다르게 끝났으면 좋았을 텐데.
 
-27. HENRIQUE: Todo mundo sente muito. Mas ninguém pergunta quem estava no carro com ele.
-    엔히키: 다들 유감이래요. 그런데 아무도 그 차에 누가 같이 있었는지는 안 물어요.
+27. HENRIQUE: Todo mundo sente muito. Mas ninguém pergunta quem estava no apartamento com ele.
+    엔히키: 다들 유감이래요. 그런데 아무도 그 아파트에 누가 같이 있었는지는 안 물어요.
 
 28. VITÓRIA: Então pergunta você. Foi pra isso que subiu quarenta degraus, não foi?
     비토리아: 그럼 당신이 물어봐요. 그러려고 계단 마흔 개를 올라온 거잖아요?
@@ -137,10 +137,10 @@
     비토리아: "그렇지, 우리 딸." 우리 아빠는 늘 타이밍이 나빠요. 가만히 있었으면 아무도 몰랐을 텐데.
 
 39. HENRIQUE: A senhora apagou essa faixa da versão que vazou, pra que o Otávio levasse a culpa sozinho.
-    엔히키: 오타비우 혼자 뒤집어쓰도록 유출된 버전에서 그 트랙을 지운 건 당신이었군요.
+    엔히키: 오타비우 혼자 뒤집어쓰도록 유출된 버전에서 그 트랙을 지운 건 사모님이었군요.
 
 40. VITÓRIA: Senhora, não. Eu tenho quarenta anos. E eu não apaguei nada, Henrique. Eu editei.
-    비토리아: 당신이라고는 하지 마요. 나 마흔이에요. 그리고 아무것도 안 지웠어요, 엔히키. 편집했죠.
+    비토리아: 사모님은 무슨. 나 마흔이에요. 그리고 아무것도 안 지웠어요, 엔히키. 편집했죠.
 
 41. HENRIQUE: Qual é a diferença?
     엔히키: 무슨 차이죠?
@@ -170,7 +170,7 @@
     엔히키: 디기톡신이랑, 페이퍼컴퍼니가 계약한 11분간 꺼진 카메라로요.
 
 50. VITÓRIA: Eu não sei do que você está falando. E, caso esteja tentando me gravar, saiba que não está.
-    비토리아: 무슨 말인지 모르겠네요. 그리고 혹시 녹음하려는 거라면, 당신은 녹음 중이 아니에요.
+    비토리아: 무슨 말인지 모르겠네요. 그리고 혹시 녹음하려는 거라면, 녹음 안 되고 있다는 것만 알아 둬요.
 
 ### 장면 2 — 같은 테라스, 저녁 7시 50분
 
@@ -201,7 +201,7 @@
 59. HENRIQUE: Os "fiscais arrependidos" do Fábio Cardim. Ele falou disso no debate, embora ninguém tivesse visto um só vídeo.
     엔히키: 파비우 카르징의 "후회하는 참관인들". 아무도 영상 하나 못 봤는데 토론에서 그 얘길 했죠.
 
-60. VITÓRIA: O Fábio fala antes da hora, é o charme dele. Assiste um e me diz se não é convincente.
+60. VITÓRIA: O Fábio fala antes da hora, é o charme dele. Assiste a um e me diz se não é convincente.
     비토리아: 파비우는 때가 되기도 전에 말해요. 그게 매력이죠. 하나 보고 설득력 없는지 말해 봐요.
 
 61. FISCAL DO VÍDEO: (vídeo) "Eu vi o mesário trocar o boletim. Me pagaram para calar. Hoje eu não durmo mais."
@@ -216,8 +216,8 @@
 64. HENRIQUE: Segunda camada.
     엔히키: 두 번째 겹.
 
-65. VITÓRIA: Dois mil e trezentos boletins de urna, com números diferentes dos que foram publicados pelo TSE.
-    비토리아: 투표소 보고서 2,300장. TSE가 공개한 것과 다른 숫자로.
+65. VITÓRIA: Dois mil e trezentos boletins de urna, com números diferentes dos que vão ser publicados pelo TSE.
+    비토리아: 투표소 보고서 2,300장. TSE가 공개할 것과 다른 숫자로.
 
 66. HENRIQUE: Boletim de urna tem QR code e assinatura digital. Qualquer pessoa confere em dois minutos.
     엔히키: 투표소 보고서엔 QR코드랑 전자서명이 있어요. 누구나 2분이면 확인하죠.
@@ -287,8 +287,8 @@
 87. VITÓRIA: O meu pai acha que é o dono da terra. Eu sou dona do cartório, onde se decide de quem a terra é.
     비토리아: 우리 아빠는 자기가 땅 주인인 줄 알아요. 난 땅이 누구 건지 정하는 등기소 주인이고요.
 
-88. HENRIQUE: "O dono da terra você nunca vai tocar." Ele me disse isso na Papuda. O Otávio falava de você.
-    엔히키: "땅 주인은 자넨 절대 못 건드려." 파푸다에서 그렇게 말했죠. 오타비우가 당신 얘길 한 거였군요.
+88. HENRIQUE: "O dono da terra você nunca vai tocar." Ele me disse isso no Oiapoque, algemado. O Otávio falava de você.
+    엔히키: "땅 주인은 자넨 절대 못 건드려." 오이아포키에서, 수갑 찬 채로 그렇게 말했죠. 오타비우가 당신 얘길 한 거였군요.
 
 89. VITÓRIA: O Otávio falava demais no fim. Por isso o legado foi descontinuado, como eu disse.
     비토리아: 오타비우는 말년에 말이 너무 많았어요. 그래서 말했듯이 레거시가 단종된 거죠.
@@ -359,8 +359,8 @@
 111. VITÓRIA: (lendo) "Nota técnica: o Núcleo identificou acesso indevido à totalização. Não é possível garantir a integridade do resultado do segundo turno."
      비토리아: (낭독) "기술 검증서: 본 센터는 집계 시스템에 대한 부당 접근을 확인함. 결선 투표 결과의 무결성을 보장할 수 없음."
 
-112. HENRIQUE: Duas frases, pra derrubar cento e cinquenta milhões de votos. É isso que você chama de produto?
-     엔히키: 두 문장으로 1억 5천만 표를 무너뜨린다. 그걸 제품이라고 부르는 거예요?
+112. HENRIQUE: Duas frases, pra derrubar mais de cem milhões de votos. É isso que você chama de produto?
+     엔히키: 두 문장으로 1억 표가 넘는 표를 무너뜨린다. 그걸 제품이라고 부르는 거예요?
 
 113. VITÓRIA: Duas frases e uma assinatura certa. É assim que se muda um país, desde sempre.
      비토리아: 두 문장이랑 제대로 된 서명 하나. 나라는 예로부터 그렇게 바뀌어요.
@@ -412,7 +412,7 @@
 128. HENRIQUE: E amanhã?
      엔히키: 내일은요?
 
-129. VITÓRIA: Amanhã depende de você. O prazo é dia vinte e quatro, meio-dia, e não seria prorrogado.
+129. VITÓRIA: Amanhã depende de você. O prazo é dia vinte e quatro, meio-dia, e não vai ser prorrogado.
      비토리아: 내일은 당신한테 달렸어요. 기한은 24일 정오, 연장은 없어요.
 
 130. HENRIQUE: Por que meio-dia?
@@ -424,8 +424,8 @@
 132. HENRIQUE: Você pensa em tudo.
      엔히키: 다 생각해 뒀군요.
 
-133. VITÓRIA: Eu penso em você há dois anos, desde a entrevista de emprego, quando você nem desconfiava.
-     비토리아: 난 당신 생각을 2년째 해요. 당신이 짐작도 못 하던 채용 면접 때부터.
+133. VITÓRIA: Eu penso em você há um ano e meio, desde a entrevista de emprego, quando você nem desconfiava.
+     비토리아: 난 당신 생각을 1년 반째 해요. 당신이 짐작도 못 하던 채용 면접 때부터.
 
 134. HENRIQUE: Você me contratou pra isso?
      엔히키: 이것 때문에 날 채용했어요?

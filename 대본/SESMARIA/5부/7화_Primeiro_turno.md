@@ -70,13 +70,13 @@
 16. DÉBORA: Chegou tarde. Se eu não te conhecesse, diria que tinha desistido da gente. Votou, pelo menos?
     데보라: 늦었네요. 당신을 몰랐으면 우릴 포기한 줄 알았을 거예요. 투표는 했어요?
 
-17. HENRIQUE: Votei. A minha filha também, pela primeira vez, embora tenha segurado o documento como se fosse uma granada.
+17. HENRIQUE: Votei. A minha filha também, pela primeira vez. Segurou o documento como se fosse uma granada.
     엔히키: 했어요. 딸도요. 처음이었는데, 신분증을 수류탄이라도 되는 것처럼 쥐고 있더라고요.
 
 18. DÉBORA: Parabéns. Agora senta, porque a Nanda não para de falar desde que o primeiro alerta apareceu na tela.
     데보라: 축하해요. 이제 앉아요. 첫 경보가 화면에 뜬 뒤로 난다가 입을 안 다물어요.
 
-19. NANDA: Porque ninguém me escuta, delegada. E, por mais que vocês duvidem, os chips tão quietos de novo.
+19. NANDA: Porque ninguém me escuta, delegada. E, acreditem ou não, os chips tão quietos de novo.
     난다: 아무도 내 말을 안 들으니까요, 반장님. 그리고 믿든 말든, 유심들은 다시 조용해졌어요.
 
 20. HENRIQUE: Quietos desde quando?
@@ -85,31 +85,31 @@
 21. NANDA: Desde as oito e dois. Acordaram, mandaram um "oi" pra um número qualquer e dormiram, como se nada tivesse acontecido.
     난다: 8시 2분부터. 깨어나서 아무 번호에나 "안녕" 한 번 보내고, 아무 일 없었다는 듯 다시 잤어.
 
-22. HENRIQUE: Isso foi um teste de disparo em massa. Antes que a gente perceba, eles querem saber o tamanho real da rede.
+22. HENRIQUE: Isso foi um teste de disparo em massa. Eles querem saber o tamanho real da rede antes que a gente perceba.
     엔히키: 그건 대량 발송 테스트야. 우리가 눈치채기 전에 네트워크의 실제 크기를 알고 싶은 거지.
 
 23. DÉBORA: Fato: três mil números ativos. Prova: nenhuma mensagem ilegal. Prazo: até as cinco.
     데보라: 사실, 활성 번호 3천 개. 증거, 불법 메시지는 하나도 없음. 기한, 5시까지.
 
-24. NANDA: E eu aqui de tornozeleira, com um agente respirando no meu pescoço, como se eu fosse a dona da fazenda.
-    난다: 그리고 난 전자발찌 차고, 요원이 목덜미에 숨 쉬는 중이야. 내가 무슨 농장 주인이라도 되는 것처럼.
+24. NANDA: E eu aqui de tornozeleira, com um agente respirando no meu cangote, como se eu fosse a dona da fazenda.
+    난다: 그리고 난 전자발찌 차고, 요원이 바로 뒤에 붙어서 감시하는 중이야. 내가 무슨 농장 주인이라도 되는 것처럼.
 
 25. DÉBORA: A conta que invadiu o sistema do TSE está no seu nome, Nanda. Até que alguém prove o contrário, você é suspeita.
     데보라: TSE 시스템에 침입한 계정은 당신 명의예요, 난다. 누군가 반대를 증명할 때까지 당신은 용의자고요.
 
-26. NANDA: Mano, se eu invadisse, a senhora nunca ia saber. Tá ligada?
+26. NANDA: Mano, se eu tivesse invadido, a senhora nunca ia saber. Tá ligada?
     난다: 와, 내가 침입했으면 반장님은 절대 몰랐을걸요. 알아요?
 
 27. HENRIQUE: Isso não ajuda, Nanda.
     엔히키: 그건 도움이 안 돼, 난다.
 
 28. NANDA: Ajuda sim. Quem fez isso queria ser visto, queria que a polícia chegasse em mim. Eu nunca deixo rastro, mano.
-    난다: 돼요. 그거 한 놈은 들키고 싶었던 거야. 경찰이 나한테 오길 바랐던 거지. 난 절대 흔적 안 남겨.
+    난다: 돼. 그거 한 놈은 들키고 싶었던 거야. 경찰이 나한테 오길 바랐던 거지. 난 절대 흔적 안 남겨.
 
 29. CAIO: Chefe, a doutora Sílvia, do TSE. Videochamada.
     카이우: 팀장님, TSE의 실비아 국장님입니다. 화상통화요.
 
-30. SÍLVIA: Boa tarde, Henrique. Abstenção dentro do normal, e nenhuma urna apresentou problema grave até agora, segundo os mesários.
+30. SÍLVIA: Bom dia, Henrique. Abstenção dentro do normal, e nenhuma urna apresentou problema grave até agora, segundo os mesários.
     실비아: 안녕하세요, 엔히키. 기권율 정상이고, 투표 관리원들 말로는 지금까지 심각한 문제를 일으킨 투표기는 없어요.
 
 31. HENRIQUE: E as substituições de urna? Se houvesse um padrão regional, a senhora já teria me avisado?
@@ -133,8 +133,8 @@
 37. HENRIQUE: Cinco horas é uma eternidade no WhatsApp, doutora. Uma mentira dá a volta no país antes que a senhora termine o café.
     엔히키: 왓츠앱에서 다섯 시간은 영원이에요, 국장님. 국장님이 커피를 다 마시기도 전에 거짓말은 전국을 한 바퀴 돌아요.
 
-38. CAIO: Chefe! Os chips acordaram de novo. Todos. Agora é pra valer.
-    카이우: 팀장님! 유심들이 또 깨어났습니다. 전부요. 이번엔 진짜예요.
+38. CAIO: Chefe! Três da tarde em ponto, e os chips acordaram de novo. Todos. Agora é pra valer.
+    카이우: 팀장님! 오후 3시 정각, 유심들이 또 깨어났습니다. 전부요. 이번엔 진짜예요.
 
 39. NANDA: Tão disparando vídeo de quarenta segundos em grupo de família, de igreja, de condomínio, onde nenhuma pesquisa eleitoral consegue medir nada.
     난다: 40초짜리 영상을 쏘고 있어. 가족방, 교회방, 아파트 주민방. 어떤 여론조사도 아무것도 잴 수 없는 곳들이야.
@@ -169,8 +169,8 @@
 49. DÉBORA: Quantas pessoas já viram?
     데보라: 벌써 몇 명이나 봤어요?
 
-50. NANDA: Em seis minutos? Um milhão e pouco, e subindo. Se ninguém fizer nada, até as três vão ser dez milhões.
-    난다: 6분 만에요? 백만 조금 넘게, 계속 올라가요. 아무도 손 안 쓰면 3시까지 천만 될 거예요.
+50. NANDA: Em seis minutos? Um milhão e pouco, e subindo. Se ninguém fizer nada, em uma hora vão ser dez milhões.
+    난다: 6분 만에요? 백만 조금 넘게, 계속 올라가요. 아무도 손 안 쓰면 한 시간 안에 천만 될 거예요.
 
 ### 장면 2 — 같은 방, 오후 3시 10분 · 방송국과 Teresa 캠프 연결
 
@@ -240,14 +240,14 @@
 72. DÉBORA: Henrique, a doutora Sílvia quer derrubar o vídeo nas plataformas antes que ele chegue aos grupos fechados.
     데보라: 엔히키, 실비아 국장이 영상이 비공개 단톡방까지 퍼지기 전에 플랫폼에서 내리겠대요.
 
-73. SÍLVIA: Eu assino a ordem agora. A remoção deve ser cumprida em uma hora, sob pena de multa.
-    실비아: 지금 명령서에 서명할게요. 한 시간 안에 삭제가 이행돼야 하고, 안 그러면 벌금이에요.
+73. SÍLVIA: O ministro assina a ordem agora. A remoção deve ser cumprida em uma hora, sob pena de multa.
+    실비아: 재판관님이 지금 명령서에 서명하실 거예요. 한 시간 안에 삭제가 이행돼야 하고, 안 그러면 벌금이에요.
 
 74. HENRIQUE: Uma hora é tarde. E, se a remoção vier sozinha, no grupo ela vira "censura" e a desinformação ganha um mártir.
     엔히키: 한 시간은 늦어요. 그리고 삭제만 하면 단톡방에선 "검열"이 되고, 허위정보는 순교자를 얻게 돼요.
 
-75. SÍLVIA: Você quer que eu não remova? Isso seria prevaricação, Henrique. Divulgar fato inverídico é crime eleitoral.
-    실비아: 삭제하지 말라는 거예요? 그건 직무유기예요, 엔히키. 허위 사실 유포는 선거범죄라고요.
+75. SÍLVIA: Você quer que o TSE não remova? Isso seria prevaricação, Henrique. Divulgar fato inverídico é crime eleitoral.
+    실비아: TSE더러 삭제하지 말라는 거예요? 그건 직무유기예요, 엔히키. 허위 사실 유포는 선거범죄라고요.
 
 76. HENRIQUE: Remove. Mas eu gostaria que, junto, saísse uma nota oficial com o horário de criação do arquivo.
     엔히키: 삭제하세요. 대신 공식 발표가 같이 나갔으면 해요. 파일 생성 시각을 넣어서요.
@@ -318,16 +318,16 @@
     데보라: 난 증거를 봐요, 난다. 눈빛 말고.
 
 98. HENRIQUE: Débora, dá a ela acesso ao lote de Ribeirão, com log e com você vendo cada tecla que ela apertar.
-    엔히키: 데보라, 히베이랑 묶음 접근권을 줘요. 로그 남기고, 그녀가 누르는 키 하나하나 당신이 지켜보는 데서.
+    엔히키: 데보라, 히베이랑 묶음 접근권을 줘요. 로그 남기고, 난다가 누르는 키 하나하나 당신이 지켜보는 데서.
 
 99. DÉBORA: Tudo bem. Mas, se ela apagar uma vírgula, eu prendo vocês dois, e não vai ter delação premiada que salve.
     데보라: 좋아요. 대신 쉼표 하나라도 지우면 둘 다 잡아넣을 거고, 어떤 플리바게닝도 구해 주지 못할 거예요.
 
 100. HENRIQUE: Positivo.
-     엔히키: 확인.
+     엔히키: 알겠습니다.
 
 101. DÉBORA: Não faz isso. Não usa o "positivo" dele comigo.
-     데보라: 그러지 마요. 그 사람의 "확인"을 나한테 쓰지 마요.
+     데보라: 그러지 마요. 그 사람의 "알겠습니다"를 나한테 쓰지 마요.
 
 102. HENRIQUE: Desculpa. Saiu sozinho.
      엔히키: 미안해요. 저절로 나왔어요.
@@ -392,7 +392,7 @@
 122. CAIO: O Fábio Cardim, candidato do senador Augusto, ficou em terceiro por um ponto e meio, embora as pesquisas o colocassem em segundo.
      카이우: 아우구스투 상원의원 쪽 후보 파비우 카르징은 1.5포인트 차로 3위입니다. 여론조사에선 2위였는데도요.
 
-123. DÉBORA: Agora o senador vende o apoio dele para quem pagar mais. Seria a cara dele.
+123. DÉBORA: Agora o senador vai vender o apoio dele para quem pagar mais. É a cara dele.
      데보라: 이제 상원의원이 지지를 제일 비싸게 부르는 쪽에 팔겠네요. 딱 그 사람답죠.
 
 124. HENRIQUE: Ele não vende, Débora. Ele aluga. Toma lá, dá cá.
@@ -460,8 +460,8 @@
 144. HENRIQUE: Na cozinha da minha mãe. Fala logo.
      엔히키: 엄마 부엌에요. 빨리 말해요.
 
-145. DÉBORA: É o Otávio. Os agentes encontraram ele na cela da Papuda, às dez e quarenta.
-     데보라: 오타비우예요. 요원들이 10시 40분에 파푸다 감방에서 그를 발견했어요.
+145. DÉBORA: É o Otávio. Os policiais penais o encontraram na cela da Papuda, às dez e quarenta.
+     데보라: 오타비우예요. 교도관들이 10시 40분에 파푸다 감방에서 그를 발견했어요.
 
 146. HENRIQUE: Encontraram como?
      엔히키: 발견됐다니, 어떻게요?
@@ -482,4 +482,4 @@
 
 ## 다음 화 예고
 
-5부 8화 — «Arquivo morto» — Otávio가 죽은 지 사흘째 새벽, 그가 생전에 걸어 둔 자동 공개 장치가 작동해 Henrique의 메일함에 Farol 전체 아카이브가 도착한다. 비밀번호는 Renato의 마지막 말. Débora와 함께 Papuda의 꺼진 11분을 추적하던 Henrique는, 수백만 건의 기록 끝에서 2019년 첫 운영 프로토콜의 서명란을 연다.
+5부 8화 — «Arquivo morto» — Otávio가 죽은 지 정확히 72시간 뒤인 밤, 그가 생전에 걸어 둔 자동 공개 장치가 작동해 Henrique의 메일함에 Farol 전체 아카이브가 도착한다. 비밀번호는 Renato의 마지막 말. Débora와 함께 Papuda의 꺼진 11분을 추적하던 Henrique는, 수백만 건의 기록 끝에서 2019년 첫 운영 프로토콜의 서명란을 연다.

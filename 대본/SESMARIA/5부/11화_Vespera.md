@@ -9,7 +9,7 @@
 > - 반영 현안: P12(결선 전날 — 「사전 반박(prebunking)」) · P10(딥페이크 「후회하는 참관인」) · P1(Farol 프로토콜 작성자의 공개 자백) · P2(선거 불복 · 도로 봉쇄)
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 30단어 예외 3회: 33·91·108번 턴).
-> - 문법 초점: 접속법 과거(se você desistisse, como se, caso), 조건법(seria, deveria, faria), 과거 반사실(se eu tivesse lido…, teria…), 수동태(foi expedido, foi registrado, foram fabricados), 간접화법(o ministro disse que…), 격식체 인터뷰 화법
+> - 문법 초점: 접속법 과거(se tu desistisse, como se, caso), 조건법(seria, deveria, pediria), 과거 반사실(se tivesse lido…, teria ficado…), 수동태(foi assinada, foi registrado, foram fabricados), 간접화법(Ele disse que já esperava…), 격식체 인터뷰 화법
 > - 핵심 어휘: urna, apuração, segundo turno, deepfake, disparo em massa, boletim de urna, TSE, desinformação, mesário, totalização (복습: fonte, queimar a fonte, mandado, inquérito, contrainteligência, cartório)
 > - 이번 화의 복선 회수: Otávio의 셋째 날짜 「24 de outubro」(5부 2화) · Vitória의 기한 「dia 24, meio-dia」(5부 10화) — 네 시간 먼저 도착한 자백 · 5부 7화 폴더 「Vinte e cinco」와 「그들은 우리의 반응 시간을 쟀다」 · 5부 3화 「A fazenda de verdade não tem endereço」(이동식 서버 트럭) · 5부 4화 Augusto의 「Diretor-geral」 제안 공개 거절 · 5부 9화 Bia의 「줄리아 이름도 말해」 · Nanda의 누명 해소
 > - 이번 화의 복선 설치: 운송 차량 두 대 — 서버 트럭과 구급차(→5부 12화 국도 작전) · Vitória의 Guarulhos 출국편(→5부 12화) · Bia의 「내일 투표하고 바로 올게」(→5부 12화)
@@ -76,8 +76,8 @@
 18. LUÍSA: Por que um espião, cujo trabalho é ficar invisível, aparece na televisão na véspera de uma eleição?
     루이자: 보이지 않는 게 일인 스파이가 왜 선거 전날 TV에 나옵니까?
 
-19. HENRIQUE: Porque amanhã pretendem usar o meu segredo contra a sua eleição. Eu preferi contá-lo antes.
-    엔히키: 내일 제 비밀을 여러분의 선거를 공격하는 데 쓰려고 하니까요. 그 전에 제가 먼저 말하기로 했습니다.
+19. HENRIQUE: Porque hoje pretendem usar o meu segredo contra a sua eleição. Eu preferi contá-lo antes.
+    엔히키: 오늘 제 비밀을 여러분의 선거를 공격하는 데 쓰려고 하니까요. 그 전에 제가 먼저 말하기로 했습니다.
 
 20. LUÍSA: E qual seria esse segredo, que o senhor guardou por tanto tempo?
     루이자: 그토록 오래 간직한 그 비밀이 뭡니까?
@@ -118,8 +118,8 @@
 32. LUÍSA: A minha mãe estava nesse sistema, com as conversas dela gravadas. O senhor sabia disso?
     루이자: 제 어머니도 그 시스템 안에 있었습니다. 통화가 녹음된 채로요. 알고 계셨습니까?
 
-33. HENRIQUE: (lendo) "Eu escrevi as regras. Vi meu código em 2025 e calei. Peço desculpas à senhora, à sua mãe, e à Júlia, de dezessete anos."
-    엔히키: (낭독) "규칙은 제가 썼습니다. 2025년에 제 코드를 보고도 침묵했습니다. 당신께, 당신 어머니께, 그리고 열일곱 살이던 줄리아에게 사과드립니다."
+33. HENRIQUE: (lendo) "Eu escrevi as regras. Vi meu código em 2025 e calei. Peço desculpas à senhora, à sua mãe, e à Júlia, de dezesseis anos."
+    엔히키: (낭독) "규칙은 제가 썼습니다. 2025년에 제 코드를 보고도 침묵했습니다. 당신께, 당신 어머니께, 그리고 열여섯 살이던 줄리아에게 사과드립니다."
 
 34. LUÍSA: Júlia? Quem seria Júlia?
     루이자: 줄리아요? 줄리아가 누구죠?
@@ -177,7 +177,7 @@
 51. DÉBORA: Henrique Sakamoto Prado.
     데보라: 엔히키 사카모투 프라두.
 
-52. HENRIQUE: Delegada. Pontual, como sempre. Eu teria ficado decepcionado se você se atrasasse.
+52. HENRIQUE: Delegada. Pontual, como sempre. Eu teria ficado decepcionado se você tivesse se atrasado.
     엔히키: 반장님. 늘 그렇듯 시간 딱 맞추시네요. 늦었으면 실망했을 거예요.
 
 53. DÉBORA: Mandado de prisão expedido pelo ministro Albuquerque às oito e trinta e um, enquanto você falava.
@@ -225,8 +225,8 @@
 67. HENRIQUE: Você pediu isso a ele antes da entrevista. Como se soubesse exatamente o que eu ia dizer.
     엔히키: 인터뷰 전에 미리 요청했군요. 내가 뭘 말할지 정확히 알고 있었던 것처럼.
 
-68. DÉBORA: Eu disse que começava amanhã. Hoje é amanhã. E, embora você esteja preso, hoje eu ainda preciso de você.
-    데보라: 내일부터라고 했잖아요. 오늘이 그 내일이에요. 그리고 당신이 체포됐어도, 오늘도 당신이 필요해요.
+68. DÉBORA: Você disse que começava amanhã. Hoje é amanhã. E, embora você esteja preso, hoje sou eu que preciso de você.
+    데보라: 내일부터라고 당신이 그랬잖아요. 오늘이 그 내일이에요. 그리고 당신이 체포됐어도, 오늘은 내가 당신이 필요해요.
 
 69. HENRIQUE: Duas coisas ao mesmo tempo. Seria impossível pra qualquer outra pessoa.
     엔히키: 두 가지를 동시에. 다른 사람이었으면 불가능했을 거예요.
@@ -246,8 +246,8 @@
 74. HENRIQUE: Não. Deveria te deixar atento, o que é bem melhor.
     엔히키: 아니요. 경계하게 만들어야죠. 그게 훨씬 나아요.
 
-75. DÉBORA: Motta, uma última coisa. Chama o juiz da execução da Nanda, antes que ele saia pro almoço.
-    데보라: 모타, 마지막으로 하나. 난다 사건 집행판사가 점심 먹으러 나가기 전에 연락해요.
+75. DÉBORA: Motta, uma última coisa. Chama o juiz do caso da Nanda, antes que ele saia pro almoço.
+    데보라: 모타, 마지막으로 하나. 난다 사건 담당 판사가 점심 먹으러 나가기 전에 연락해요.
 
 76. MOTTA: Pra quê?
     모타: 뭐 하러요?
@@ -293,8 +293,8 @@
 89. HENRIQUE: Contar é a única coisa que eu faço agora. Já não sei guardar segredo.
     엔히키: 이제 내가 하는 일이라곤 말하는 것뿐이야. 비밀 지키는 법을 잊어버렸어.
 
-90. LUÍSA: Henrique, meio-dia em ponto. A Vitória soltou o vídeo, como prometido. Vou te mostrar.
-    루이자: 엔히키, 정오 정각. 비토리아가 약속대로 영상을 풀었어. 보여 줄게.
+90. LUÍSA: Henrique, a Vitória soltou o vídeo ao meio-dia em ponto, como prometido. Vou te mostrar.
+    루이자: 엔히키, 비토리아가 약속대로 정오 정각에 영상을 풀었어. 보여 줄게.
 
 91. VITÓRIA: (vídeo) "O chefe da contrainteligência da Abin criou o Farol. Pode-se confiar numa eleição vigiada por ele?"
     비토리아: (영상) "아빈의 방첩 책임자가 파롤을 만들었습니다. 그가 감시하는 선거를 믿을 수 있습니까?"
@@ -311,8 +311,8 @@
 95. NANDA: Mano, a mulher pagou milhões e chegou depois do meme. Se eu fosse ela, pediria reembolso.
     난다: 와, 그 여자 수백만 들이고 밈보다 늦게 도착했네. 나라면 환불 요청하겠다.
 
-96. HENRIQUE: Ela perdeu a primeira camada. Ainda tem as outras duas, e a estrada.
-    엔히키: 첫 번째 겹은 잃었어. 아직 두 겹이 남았지. 그리고 도로도.
+96. HENRIQUE: Ela perdeu a chantagem. Ainda tem o kit, e a estrada.
+    엔히키: 협박 카드는 잃었어. 아직 키트가 남았지. 그리고 도로도.
 
 97. DÉBORA: Então fala da estrada. A PRF quer saber onde montar a barreira, antes que escureça.
     데보라: 그럼 도로 얘기 해요. 고속도로경찰이 해 지기 전에 검문소를 어디 세울지 알고 싶어 해요.
@@ -350,8 +350,8 @@
 108. NANDA: (lendo) "Saída 22h, Ribeirão. Entrega 9h, Brasília, advogados do partido. Liberação simultânea dos vídeos às 20h01 do dia 25."
      난다: (낭독) "22시 히베이랑 출발. 9시 브라질리아 도착, 당 변호인단에 전달. 25일 20시 1분 영상 동시 공개."
 
-109. DÉBORA: Vinte horas e um minuto. Um minuto depois do primeiro resultado da totalização.
-     데보라: 20시 1분. 집계 첫 결과 발표 1분 뒤.
+109. DÉBORA: Vinte horas e um minuto. Um minuto depois da hora em que a totalização deve apontar o vencedor.
+     데보라: 20시 1분. 집계로 당선자가 가려질 무렵에서 딱 1분 뒤.
 
 110. HENRIQUE: Eles mediram o nosso tempo de reação no primeiro turno. Agora vão usar a medida contra nós.
      엔히키: 1차 투표 때 우리 반응 시간을 쟀잖아요. 이제 그걸 우리한테 써먹으려는 거죠.
@@ -442,7 +442,7 @@
 138. BIA: Pai, sério? Você tá preso e ainda manda em mim?
      비아: 아빠, 진짜? 갇혀 있으면서도 나한테 명령해?
 
-139. HENRIQUE: Tentando. Nunca funcionou, mas eu continuaria tentando mesmo assim.
+139. HENRIQUE: Tentando. Nunca funcionou, mas eu vou continuar tentando mesmo assim.
      엔히키: 해 보는 거지. 한 번도 통한 적 없지만, 그래도 계속 해 볼 거야.
 
 140. BIA: O broche do vô vai comigo, na lapela, igual ele usava quando ia votar.

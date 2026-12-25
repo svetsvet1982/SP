@@ -5,11 +5,11 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 5부 12화 · 서사 기능: **시리즈 피날레**
 > - 배경: 2026년 10월 25일(결선 투표일) — 앙향게라 고속도로(SP-330)와 BR-050, 연방고속도로경찰 검문소 / 연방경찰 상파울루 지부 3번 방(새벽 4시 10분~6시) → Mooca 투표소(오전 8시) → 지부 3번 방(저녁 8시) → 과룰류스 국제공항 전세기 라운지(저녁 8시 50분) → 지부 유치장(밤 11시) → 브라질리아 상원 위원회 공청회(10월 29일) → Mooca, Dona Keiko의 부엌(10월 31일, 저녁)
-> - 등장인물: Débora, Henrique, Nanda, Agente da PRF(고속도로경찰), Motorista(구급차 운전사), Bia, Dona Keiko, Sílvia(TSE, 화상), Caio, Vitória, Augusto, Presidente da comissão(위원장)
+> - 등장인물: Débora, Henrique, Nanda, Agente da PRF(고속도로경찰), Motorista(구급차 운전사), Mesário(투표 관리원), Bia, Dona Keiko, Sílvia(TSE, 화상), Caio, Vitória, Augusto, Presidente da comissão(위원장)
 > - 반영 현안: P12(결선 투표 — 결과는 화면 밖, 「apuração concluída」로만) · P10(딥페이크 패키지 압수) · P1(Farol 작성자의 증언) · P2(불발된 도로 봉쇄)
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 30단어 예외 2회: 70·133번 턴). 당선자는 이름도 득표도 말하지 않는다.
-> - 문법 초점: 접속법 과거(se fosse paciente, como se, caso), 조건법(teria, seria, valeria), 과거 반사실(se você tivesse assinado…, eu teria…), 수동태(foi apreendida, foi cancelado, foi proclamado), 간접화법(ele disse que…), 격식체 청문회 화법
+> - 문법 초점: 접속법 과거(se fosse paciente, como se, se estivesse vivo), 조건법(teria, seria, adoraria), 과거 반사실(se você tivesse assinado…, eu teria…), 수동태(foi apreendida, foi cancelado, foi proclamado), 간접화법(ele disse que…), 격식체 청문회 화법
 > - 핵심 어휘: urna, apuração, deepfake, disparo em massa, boletim de urna, TSE, desinformação, mesário, pesquisa eleitoral, inelegível, totalização, impugnação (복습: fonte, mandado, dossiê, inquérito, lavagem de dinheiro, delação premiada, desvio, cartório)
 > - 이번 화의 복선 회수: **F2** Dona Keiko의 재봉가위(부엌 벽 — 5부 1화) · **F8** 「Positivo, chefe.」(Débora가 처음으로 그 말을 받아들임) · 「Toda fonte mente um pouco」 최종 변주(133번 턴) · 「Quem paga a conta?」 최종 답(149~150번 턴: 돈의 흐름 → 책임) · 할아버지의 1989년 금속노조 배지(5부 1화·9화·11화) · 5부 7화 구급차 딥페이크(→진짜 운반 차량) · 5부 10화 Vitória의 과룰류스 전세기 · 5부 11화 「둘 중 하나는 미끼」 · 5부 9화 Bia의 「사과 목록」
 > - 마지막 5턴(146~150)은 기획안 대사를 그대로 사용.
@@ -133,8 +133,8 @@
 37. HENRIQUE: É o original: os boletins de urna impressos e o HD assinado, que seriam entregues aos advogados do partido.
     엔히키: 원본이에요. 인쇄된 투표소 보고서들이랑 서명된 하드. 당 변호인단한테 전달될 예정이었던.
 
-38. DÉBORA: Fato: apreendido. Prova: está na minha mão. Prazo: dezesseis horas até as oito da noite.
-    데보라: 사실, 압수. 증거, 내 손에 있음. 기한, 밤 8시까지 16시간.
+38. DÉBORA: Fato: apreendido. Prova: está na minha mão. Prazo: quinze horas e pouco até as oito da noite.
+    데보라: 사실, 압수. 증거, 내 손에 있음. 기한, 밤 8시까지 15시간 남짓.
 
 39. NANDA: Sem esse servidor, o disparo em massa das 20h01 não tem de onde sair. A não ser que exista outro.
     난다: 이 서버 없으면 20시 1분 대량 발송은 나갈 데가 없어. 다른 게 또 있지 않은 한.
@@ -163,14 +163,14 @@
 47. DÉBORA: Ex-ROTA, com tatuagem no braço. É da turma do Ivan, sem dúvida.
     데보라: 전직 로타. 팔에 문신. 틀림없이 이반 패거리예요.
 
-48. HENRIQUE: O Ivan disse a mesma frase em Belém, palavra por palavra, antes de ser preso.
-    엔히키: 이반도 벨렝에서 체포되기 전에 똑같은 말을 했어요. 한 글자도 안 틀리고.
+48. HENRIQUE: O Ivan disse quase a mesma frase em Belém, antes de ser preso: "Eu só faço o que mandam."
+    엔히키: 이반도 벨렝에서 체포되기 전에 거의 똑같은 말을 했어요. "난 시키는 일만 해."
 
 49. DÉBORA: Henrique. Eu vou dizer uma coisa uma vez só, e não quero que você comente.
     데보라: 엔히키. 한 번만 말할게요. 그리고 아무 말도 하지 않았으면 해요.
 
 50. DÉBORA: Positivo, chefe. Pelo Tatu.
-    데보라: 확인, 팀장님. 타투를 위해서.
+    데보라: 알겠습니다, 대장. 타투를 위해서.
 
 ### 장면 2 — Mooca 투표소(오전 8시) → 지부 3번 방(저녁 8시) → 과룰류스 공항(저녁 8시 50분)
 
@@ -204,8 +204,8 @@
 60. BIA: Vó, guarda o comprovante. É pro meu pai, que coleciona papel como se fosse figurinha.
     비아: 할머니, 영수증 챙겨 줘. 아빠 줄 거야. 아빠는 스티커 모으듯 종이를 모으잖아.
 
-61. CAIO: Vinte horas. Primeiro boletim totalizado pelo TSE. Chefe, está me ouvindo daí?
-    카이우: 20시. TSE에서 첫 보고서 집계됐습니다. 팀장님, 거기서 들리세요?
+61. CAIO: Vinte horas. A totalização do TSE já passou de noventa por cento. Chefe, está me ouvindo daí?
+    카이우: 20시. TSE 집계가 벌써 90퍼센트를 넘었습니다. 팀장님, 거기서 들리세요?
 
 62. HENRIQUE: Ouvindo, Caio. Nanda, fica de olho no relógio.
     엔히키: 들려, 카이우. 난다, 시계 잘 봐.
@@ -368,7 +368,7 @@
 114. HENRIQUE: Quem paga a conta, Vitória? O que está escrito na sua página doze?
      엔히키: 계산은 누가 하죠, 비토리아? 당신 파일 12페이지엔 뭐라고 쓰여 있죠?
 
-115. VITÓRIA: Quem perde. Eu já disse, e continuaria dizendo.
+115. VITÓRIA: Quem perde. Eu já disse, e vou continuar dizendo.
      비토리아: 지는 쪽. 이미 말했고, 앞으로도 그렇게 말할 거예요.
 
 116. HENRIQUE: Então hoje, pela primeira vez, foi você que pagou.
@@ -409,8 +409,8 @@
 127. HENRIQUE: Confirmo, senhor presidente, e peço que tudo o que eu disser seja registrado.
      엔히키: 확인합니다, 위원장님. 제가 하는 모든 말이 기록되길 요청합니다.
 
-128. AUGUSTO: O senhor confessa assim, sem advogado, uai? Eu nunca vi coisa parecida nesta Casa.
-     아우구스투: 변호사도 없이 그렇게 자백하는 거요, 우아이? 이 의회에서 이런 건 본 적이 없소.
+128. AUGUSTO: O senhor confessa assim, sem advogado, uai? Nunca vi tanta coragem nesta Casa.
+     아우구스투: 변호사도 없이 그렇게 자백하는 거요, 우아이? 이 의회에서 이런 용기는 본 적이 없소.
 
 129. HENRIQUE: Coragem, não, senador. Atraso. Sete anos de atraso, que eu não teria como recuperar.
      엔히키: 용기가 아닙니다, 의원님. 지각이죠. 되돌릴 수 없는 7년 지각.

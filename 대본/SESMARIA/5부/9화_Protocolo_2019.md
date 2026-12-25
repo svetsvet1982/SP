@@ -9,7 +9,7 @@
 > - 반영 현안: P1(Farol의 기원 — 「테러 대응」 프로토콜의 변질) · P12(결선을 보름 앞둔 시점) · P10(딥페이크 음성 대조)
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 30단어 예외 2회: 101·146번 턴).
-> - 문법 초점: 접속법 과거(se eu falasse, como se, quisesse que), 조건법(parariam, seria, teria), 과거 반사실(se tivesse lido…, teria…), 대과거(tinha escrito, tinha assinado), 간접화법(você disse que…), 수동태(foi escrito, foram usadas)
+> - 문법 초점: 접속법 과거(se eu falasse, como se, nem se eu quisesse), 조건법(parariam, seria, teria), 과거 반사실(se tivesse lido…, teria…), 대과거(tinha escrito, tinha saído), 간접화법(você disse que…), 수동태(foi usado, foi machucada)
 > - 핵심 어휘: segundo turno, deepfake, disparo em massa, TSE, desinformação, pesquisa eleitoral (복습: araponga, mandado, dossiê, alvo, delação premiada)
 > - 이번 화의 복선 회수: **F10** 「HSP-01」(1부 3화 Nanda의 화면 → 5부 8화 서명란) — Henrique 본인의 고백 · 5부 2화 「12 de março? Não faço a menor ideia.」의 거짓말 · 3부 10화 Tatu의 병실에서 멈춘 고백 · 1부 1화 Bia의 기후 집회 · 1부 7화 Colégio Santa Amália · 5부 1화 「protocolo sem dono」 · 5부 8화 Débora의 「HD 말고 당신한테」
 > - 이번 화의 복선 설치: 할아버지의 1989년 금속노조 배지를 결선날 달겠다는 Bia(→5부 12화) · 공개 날짜 「24 de outubro」— Otávio의 셋째 날짜와 겹침(→5부 11화) · 「lago」 녹음 속 여자 목소리 대조 결과 97%(→5부 10화)
@@ -77,11 +77,11 @@
 18. DÉBORA: Ameaça real, ou daquelas que aparecem quando alguém precisa de orçamento?
     데보라: 실제 위협이었어요, 아니면 누가 예산이 필요할 때 나타나는 그런 거였어요?
 
-19. HENRIQUE: Real. Um grupo com explosivo e endereço. A gente chegou tarde por um dia, e se tivesse chegado antes, três pessoas estariam vivas.
+19. HENRIQUE: Real. Um grupo com explosivo e endereço. A gente chegou um dia atrasado, e, se tivesse chegado antes, três pessoas estariam vivas.
     엔히키: 실제였어요. 폭발물과 주소를 가진 조직. 우린 하루 늦었죠. 먼저 갔으면 세 사람이 살아 있었을 거예요.
 
 20. DÉBORA: E aí você desenhou uma ferramenta para que a Abin nunca mais chegasse atrasada.
-    데보라: 그래서 아빈이 다시는 늦지 않도록 도구를 설계했다.
+    데보라: 그래서 아빈이 다시는 늦지 않도록 도구를 설계했군요.
 
 21. HENRIQUE: Desenhei as regras da ferramenta: quem podia ser alvo, quando, e com que ordem.
     엔히키: 도구의 규칙을 설계했어요. 누가 표적이 될 수 있는지, 언제, 어떤 명령으로.
@@ -119,8 +119,8 @@
 32. DÉBORA: E em 2022 você saiu. Na versão oficial, porque teria recusado uma ordem.
     데보라: 그리고 2022년에 나갔죠. 공식 버전으로는 명령을 거부했다는 이유로.
 
-33. HENRIQUE: Mandaram que eu apagasse os logs de um alvo. Eu vi o nome, e era um juiz do TSE.
-    엔히키: 어떤 표적의 로그를 지우라고 했어요. 이름을 봤는데, TSE 판사였어요.
+33. HENRIQUE: Mandaram que eu apagasse os logs de um alvo. Eu vi o nome, e era um ministro do TSE.
+    엔히키: 어떤 표적의 로그를 지우라고 했어요. 이름을 봤는데, TSE 재판관이었어요.
 
 34. DÉBORA: E aí você entendeu o que tinha ajudado a construir.
     데보라: 그때 당신이 뭘 만드는 걸 도왔는지 깨달았군요.
@@ -146,8 +146,8 @@
 41. HENRIQUE: Se eu falasse, vocês parariam de me ouvir, e o Farol ainda estava aceso. Eu precisava que confiassem em mim.
     엔히키: 말했으면 당신들은 내 말을 더 안 들었을 거예요. 파롤은 아직 켜져 있었고요. 날 믿어 줘야 했어요.
 
-42. DÉBORA: Doze de março. Na Papuda, você me disse que não fazia ideia de quem seria o HSP-01.
-    데보라: 3월 12일. 파푸다에서 당신은 HSP-01이 누군지 전혀 모르겠다고 했죠.
+42. DÉBORA: Doze de março. Na Papuda, você me disse que não fazia a menor ideia do que essa data significava.
+    데보라: 3월 12일. 파푸다에서 당신은 그 날짜가 무슨 의미인지 전혀 모르겠다고 했죠.
 
 43. HENRIQUE: Menti, Débora. E eu faria de novo, se fosse pra chegar até aqui.
     엔히키: 거짓말했어요, 데보라. 여기까지 오기 위해서라면 또 그랬을 거예요.
@@ -300,7 +300,7 @@
 91. HENRIQUE: Eu preciso te contar uma coisa antes que outra pessoa conte, e conte do jeito errado.
     엔히키: 다른 사람이 말하기 전에, 그것도 엉뚱하게 말하기 전에 내가 먼저 말해야 할 게 있어.
 
-92. BIA: Isso é a frase mais assustadora do mundo, sabia? Ninguém fala isso pra contar coisa boa.
+92. BIA: Essa é a frase mais assustadora do mundo, sabia? Ninguém fala isso pra contar coisa boa.
     비아: 그게 세상에서 제일 무서운 말인 거 알아? 좋은 일 말하려고 그런 말 하는 사람 없어.
 
 93. HENRIQUE: Sabia. Lembra do Farol? Do sistema que te seguia em 2025, quando você ia pras manifestações?
@@ -333,8 +333,8 @@
 102. BIA: ... A Júlia também? Eles botaram a Júlia também? Ela tinha dezesseis anos!
      비아: …… 줄리아도? 줄리아까지 넣었다고? 걔 열여섯 살이었어!
 
-103. HENRIQUE: Eu escrevi as regras para caçar terroristas. Elas foram usadas para caçar vocês, e eu deixei.
-     엔히키: 아빠는 테러리스트를 잡으려고 규칙을 썼어. 그게 너희를 잡는 데 쓰였고, 아빠는 그걸 내버려 뒀어.
+103. HENRIQUE: Eu escrevi as regras para caçar terroristas. Eles usaram para caçar vocês. E eu deixei.
+     엔히키: 아빠는 테러리스트를 잡으려고 규칙을 썼어. 그들은 그걸 너희를 잡는 데 썼고, 아빠는 그걸 내버려 뒀어.
 
 104. BIA: Espera. Como assim, você escreveu? Você disse que tinha saído da Abin por causa disso.
      비아: 잠깐. 아빠가 썼다니, 무슨 소리야? 그것 때문에 아빈을 나왔다고 했잖아.
@@ -381,8 +381,8 @@
 118. BIA: Vão te prender? Tipo, de verdade, com algema e tudo?
      비아: 아빠 잡혀가? 그러니까, 진짜로, 수갑 차고?
 
-119. HENRIQUE: Provavelmente. A não ser que alguém prefira me usar numa delação premiada.
-     엔히키: 아마도. 누가 날 플리바게닝에 써먹고 싶어 하지 않는 한.
+119. HENRIQUE: Provavelmente. A não ser que alguém prefira me oferecer uma delação premiada.
+     엔히키: 아마도. 누가 나한테 플리바게닝을 제안하는 쪽을 택하지 않는 한.
 
 120. BIA: E eu fico com o quê? Com um pai preso e um voto que eu nem sei se vale?
      비아: 그럼 난 뭐가 남는데? 감옥 간 아빠랑, 의미가 있는지도 모르는 표 한 장?
@@ -422,7 +422,7 @@
 131. HENRIQUE: Sobre o Farol. E sobre quem escreveu o primeiro protocolo, que foi usado contra vocês.
      엔히키: 파롤에 대해. 그리고 너희한테 쓰인 첫 프로토콜을 누가 썼는지.
 
-132. LUÍSA: ...Tu sabes quem foi?
+132. LUÍSA: ...Tu sabe quem foi?
      루이자: ……누군지 알아?
 
 133. HENRIQUE: Sei. Ele está falando com você agora, e não pretende desligar.
@@ -431,10 +431,10 @@
 134. LUÍSA: Não. Não, não, não, Henrique. A voz da minha mãe estava naquele sistema, as ligações dela pra mim.
      루이자: 아니. 아니야, 아니야, 엔히키. 우리 엄마 목소리가 그 시스템 안에 있었어. 나한테 건 통화들이.
 
-135. HENRIQUE: Eu sei, desde 2021. Eu não gravei, mas fui eu que abri a porta pra quem gravou.
-     엔히키: 알아, 2021년부터. 내가 녹음한 건 아니야. 하지만 녹음한 놈들한테 문을 열어 준 건 나야.
+135. HENRIQUE: Eu sei. Desde 2021. Eu não gravei, mas fui eu que abri a porta pra quem gravou.
+     엔히키: 알아. 2021년부터였지. 내가 녹음한 건 아니야. 하지만 녹음한 놈들한테 문을 열어 준 건 나야.
 
-136. LUÍSA: E tu queres que eu, logo eu, faça essa entrevista, como se fosse uma pauta qualquer?
+136. LUÍSA: E tu quer que eu, logo eu, faça essa entrevista, como se fosse uma pauta qualquer?
      루이자: 그런데 그 인터뷰를 하필 나보고 하라고? 무슨 평범한 취재인 것처럼?
 
 137. HENRIQUE: Logo você. Ninguém vai poder dizer que você foi gentil comigo, por mais que eu apanhe.
@@ -446,19 +446,19 @@
 139. HENRIQUE: Dia vinte e quatro, na véspera do segundo turno, quando o país inteiro estiver olhando.
      엔히키: 24일. 결선 전날. 온 나라가 지켜보고 있을 때.
 
-140. LUÍSA: Por que logo na véspera? Tu sabes o barulho que isso faz? Vão dizer que é disparo em massa contra alguém.
-     루이자: 왜 하필 전날이야? 그게 얼마나 큰 소란인지 알아? 누굴 겨냥한 대량 살포라고 할 거야.
+140. LUÍSA: Por que logo na véspera? Tu sabe o barulho que isso faz? Vão dizer que é disparo em massa contra alguém.
+     루이자: 왜 하필 전날이야? 그게 얼마나 큰 소란인지 알아? 누굴 겨냥한 대량 발송이라고 할 거야.
 
 141. HENRIQUE: Porque no dia vinte e quatro alguém vai publicar um dossiê sobre mim. Eu prefiro chegar antes.
      엔히키: 24일에 누군가 나에 대한 신상 파일을 터뜨릴 거니까. 그보다 먼저 가고 싶어.
 
-142. LUÍSA: ... Eu vou fazer. Mas eu vou perguntar tudo, sem combinar nada, e tu vais responder.
+142. LUÍSA: ... Eu vou fazer. Mas eu vou perguntar tudo, sem combinar nada, e tu vai responder.
      루이자: …… 할게. 하지만 아무것도 안 맞추고 다 물어볼 거고, 넌 대답해야 해.
 
 143. HENRIQUE: É assim que eu quero. Se fosse de outro jeito, não valeria nada.
      엔히키: 나도 그걸 원해. 다른 식이면 아무 의미 없을 테니까.
 
-144. LUÍSA: Tu és um desgraçado, Henrique. E eu vou dormir pensando nisso, se é que vou dormir.
+144. LUÍSA: Tu é um desgraçado, Henrique. E eu vou dormir pensando nisso, se é que vou dormir.
      루이자: 넌 망할 놈이야, 엔히키. 그 생각하면서 잠들 거야. 잠이나 잘 수 있다면.
 
 145. DONA KEIKO: Henrique, entra. O seu celular apitou duas vezes em cima da mesa, e a Bia ficou olhando.

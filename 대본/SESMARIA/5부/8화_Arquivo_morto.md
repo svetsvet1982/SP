@@ -9,7 +9,7 @@
 > - 반영 현안: P1(Farol 아카이브) · P10(딥페이크 학습 데이터) · P12(결선을 앞둔 시간 압박)
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 30단어 예외 3회: 11·137·145번 턴).
-> - 문법 초점: 접속법 과거(se ele não fizesse, como se, caso), 조건법(seria, deveria, poderia), 과거 반사실(se tivesse…, teria…), 수동태(foi lacrado, foram copiadas, foi assinado), 간접화법(ele disse que…), 관계사(cujo, onde)
+> - 문법 초점: 접속법 과거(se ninguém fizesse, como se), 조건법(seria, deveria, preferiria), 과거 반사실(se tivesse…, teria…), 수동태(foi lacrado, foram copiadas, foi assinado), 간접화법(ele disse que…), 관계사(cujo, onde)
 > - 핵심 어휘: segundo turno, TSE, mesário, impugnação (복습: monitoramento, vazar/vazamento, rastrear, sigilo, mandado, alvo, inquérito, lavagem de dinheiro, empresa de fachada, operador financeiro)
 > - 이번 화의 복선 회수: **F1** 「O farol ainda está aceso.」→ 아카이브 비밀번호 「oFarolAindaEstaAceso」 · Renato의 「Não confie no café.」(1부 1화 → Papuda 교도관의 커피) · Nanda 누명의 실마리(5부 6화 — 2025년 압수 노트북에서 복제된 자격증명) · 꺼진 복도 카메라 11분(5부 7화)
 > - 이번 화의 복선 설치: 「Viva a Sesmaria」 원본 녹음의 두 번째 트랙, 여자 목소리(→5부 10화 F4) · 페이퍼컴퍼니 「SC Participações」(→5부 10화) · Débora의 「거기 뭔가 있으면 HD 말고 당신한테 듣고 싶어요」(→5부 9화) · **F10** 「HSP-01」의 정체 — 서명란 공개(→5부 9화 고백) · 서명일 「12 de março de 2019」= Otávio의 첫째 날짜(5부 2화)
@@ -30,13 +30,13 @@
     엔히키: 방금 메일이 왔어. 발신인, o.lacerda.vaz.
 
 04. NANDA: O velho? Mano, ele morreu domingo. Seria muito doido se ele estivesse escrevendo do além.
-    난다: 그 영감? 아저씨, 그 사람 일요일에 죽었잖아. 저세상에서 메일 쓰는 거면 진짜 미친 거고.
+    난다: 그 영감? 와, 그 사람 일요일에 죽었잖아. 저세상에서 메일 쓰는 거면 진짜 미친 거고.
 
 05. HENRIQUE: Setenta e duas horas depois da morte, quase no minuto, como se ele tivesse programado o próprio velório.
     엔히키: 죽고 나서 72시간 뒤에. 거의 분 단위까지. 자기 장례식을 예약이라도 해 둔 것처럼.
 
-06. NANDA: Gatilho de homem morto. Se ele não fizesse login a cada três dias, a máquina mandaria tudo sozinha.
-    난다: 사망자 스위치네. 사흘마다 본인이 접속 안 하면 기계가 알아서 다 보내게 해 둔 거야.
+06. NANDA: Gatilho de homem morto. Se ninguém fizesse login por ele a cada três dias, a máquina mandaria tudo sozinha.
+    난다: 사망자 스위치네. 사흘마다 누가 대신 접속 안 하면 기계가 알아서 다 보내게 해 둔 거야.
 
 07. HENRIQUE: Tem um link e um arquivo de quarenta e dois gigas, cujo nome é só uma data: dois mil e dezenove.
     엔히키: 링크 하나랑 42기가짜리 파일 하나야. 파일 이름은 날짜 하나뿐이고. 2019.
@@ -56,8 +56,8 @@
 12. NANDA: O Renato? O cara do áudio, lá de 2025?
     난다: 헤나투? 2025년 그 음성메시지 아저씨?
 
-13. HENRIQUE: Foi a última coisa que ele me disse na vida, dois dias antes de o encontrarem no carro.
-    엔히키: 그 친구가 살아서 나한테 한 마지막 말이야. 차 안에서 발견되기 이틀 전에.
+13. HENRIQUE: Foi a última coisa que ele me disse, num áudio que só chegou três dias depois da queda.
+    엔히키: 그 친구가 나한테 남긴 마지막 말이야. 추락하고 사흘 뒤에야 도착한 음성메시지로.
 
 14. NANDA: Tenta tudo junto, sem espaço e sem acento. O velho nunca usaria acento numa senha.
     난다: 다 붙여서 쳐 봐. 띄어쓰기 없이, 악센트 없이. 그 영감이 비밀번호에 악센트를 쓸 리 없어.
@@ -73,10 +73,10 @@
 17. HENRIQUE: Três. Põe a Nanda no registro também, remota, pra que ninguém diga depois que ela mexeu escondida.
     엔히키: 세 명. 난다도 기록에 넣어요. 원격으로. 나중에 몰래 손댔다는 말이 안 나오게.
 
-18. SÔNIA: Uma investigada dentro do registro oficial? Uai, Henrique, se a corregedoria souber disso, a gente estaria frito.
+18. SÔNIA: Uma investigada dentro do registro oficial? Uai, Henrique, se a corregedoria souber disso, a gente está frito.
     소니아: 피의자를 공식 기록에 넣는다고요? 우아이, 엔히키. 감찰이 알면 우린 끝장이에요.
 
-19. HENRIQUE: Investigada, sim, e a única que sabe abrir isso sem quebrar. Eu preferiria explicar isso à corregedoria do que perder o arquivo.
+19. HENRIQUE: Investigada, sim, e a única que sabe abrir isso sem quebrar. Eu preferiria explicar isso à corregedoria a perder o arquivo.
     엔히키: 피의자죠. 그리고 이걸 안 깨뜨리고 열 줄 아는 유일한 사람이고요. 파일을 날리느니 감찰에 해명하는 게 낫겠어요.
 
 20. CAIO: São quarenta e dois gigas compactados. Descompactado, deve dar quase dois teras, se a minha conta estiver certa.
@@ -208,7 +208,7 @@
     엔히키: 어느 업체요?
 
 62. ROBSON: Vigilare. Ou Vigilante. Não lembro direito, doutor, juro que, se lembrasse, eu diria.
-    호브송: 비질라리였나. 비질란치였나. 잘 기억이 안 나요, 선생님. 기억나면 말씀드리겠다고 맹세해요.
+    호브송: 비질라리였나. 비질란치였나. 잘 기억이 안 나요, 선생님. 맹세코 기억났으면 말씀드렸을 거예요.
 
 63. DÉBORA: Vigilare Segurança Eletrônica. Contrato emergencial assinado em agosto, sem licitação, por uma empresa de fachada.
     데보라: 비질라리 전자보안. 8월에 입찰 없이 체결된 긴급 계약이에요. 페이퍼컴퍼니가 따냈죠.
@@ -253,7 +253,7 @@
     엔히키: 그 커피 누가 줬죠?
 
 77. ROBSON: O técnico. Trouxe uma garrafa térmica e ofereceu pra todo mundo. Simpático, o cara.
-    호브송: 그 기사요. 보온병을 가져와서 다들한테 돌렸어요. 사람 좋던데.
+    호브송: 그 기사요. 보온병을 가져와서 모두한테 돌렸어요. 사람 좋던데.
 
 78. HENRIQUE: ... Não confie no café.
     엔히키: …… 커피는 믿지 마.
@@ -261,8 +261,8 @@
 79. DÉBORA: O quê?
     데보라: 뭐라고요?
 
-80. HENRIQUE: Uma coisa que o Renato me disse, faz um ano e meio. Ele disse que, se um dia me oferecessem café, eu deveria recusar.
-    엔히키: 헤나투가 한 말이에요, 1년 반 전에. 언젠가 누가 커피를 권하면 거절하라고 했죠.
+80. HENRIQUE: Uma coisa que o Renato me disse, faz um ano e meio. Ele disse que eu não deveria confiar no café.
+    엔히키: 헤나투가 한 말이에요, 1년 반 전에. 커피는 믿지 말라고 했죠.
 
 81. DÉBORA: O legista achou digitoxina no sangue do Otávio, embora ele nunca tivesse tomado esse remédio.
     데보라: 검시관이 오타비우 혈액에서 디기톡신을 찾았어요. 그 약은 한 번도 먹은 적이 없는데요.
@@ -299,7 +299,7 @@
 91. CAIO: A pasta "Clientes" abriu. A Nanda quebrou a senha em menos de uma hora.
     카이우: "고객" 폴더 열렸어요. 난다가 한 시간도 안 돼서 비밀번호를 풀었어요.
 
-92. NANDA: Era o aniversário da neta dele, ao contrário. Bicho de hábito, eu falei que ele seria.
+92. NANDA: Era o aniversário da neta dele, ao contrário. Bicho de hábito, eu não falei?
     난다: 손녀 생일을 거꾸로 쓴 거였어. 습관의 동물일 거라고 했잖아.
 
 93. HENRIQUE: Quem paga a conta, Caio?
