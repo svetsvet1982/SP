@@ -83,8 +83,8 @@
 17. THIAGO: De quem?
     치아구: 누구한테서요?
 
-18. BIA: De empresas pedindo auditoria: três fundos, duas prefeituras e até um time de vôlei.
-    비아: 감사를 요청하는 회사들이요. 펀드 세 곳, 시청 두 곳, 심지어 배구팀 하나까지.
+18. BIA: De todo tipo de gente pedindo auditoria: três fundos, duas prefeituras e até um time de vôlei.
+    비아: 감사를 요청하는 곳들이요. 펀드 세 곳, 시청 두 곳, 심지어 배구팀 하나까지.
 
 19. HELENA: Um time de vôlei?
     엘레나: 배구팀이요?
@@ -152,7 +152,7 @@
 40. HELENA: E o Caio?
     엘레나: 그럼 카이우는요?
 
-41. PAULA: Ele fechou colaboração com o Ministério Público ontem à tarde e pediu desligamento da VLA.
+41. PAULA: Ele fechou um acordo de colaboração com o Ministério Público ontem à tarde e pediu desligamento da VLA.
     파울라: 어제 오후에 검찰과 협조 합의를 하고, VLA에 퇴사를 신청했어요.
 
 42. HELENA: Obrigada, Paula, por tudo.
@@ -374,8 +374,8 @@
 112. THIAGO: "Talvez em lados opostos", foi o que ele disse no restaurante.
     치아구: "어쩌면 반대편에서." 레스토랑에서 그렇게 말했죠.
 
-113. ERNESTO: Ele não perdeu tempo: um dia na Faria Lima, no outro na prefeitura.
-    에르네스투: 시간 낭비 안 하는군. 하루는 파리아 리마, 다음 날은 시청이라니.
+113. ERNESTO: Ele não perdeu tempo: um dia na Faria Lima, no outro no palanque do prefeito.
+    에르네스투: 시간 낭비 안 하는군. 하루는 파리아 리마, 다음 날은 시장 유세장이라니.
 
 114. HELENA: O Caio vai ajudar o prefeito a vender certeza, já que ele diz que é o mesmo produto.
     엘레나: 카이우는 시장이 확신을 파는 걸 돕겠죠. 같은 상품이라고 했으니까.

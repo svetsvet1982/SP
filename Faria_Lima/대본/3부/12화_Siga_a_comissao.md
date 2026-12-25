@@ -67,7 +67,7 @@
 13. HELENA: Então a gente vai precisar de prova, e não de qualquer prova, mas da boa.
     엘레나: 그럼 증거가 필요해요. 아무 증거나 말고, 확실한 걸로요.
 
-14. THIAGO: Quando chega carta de advogado no meio do caminho, o doutor Ernesto diria que é bom sinal.
+14. THIAGO: Quando chega carta de advogado no meio do caminho, o doutor Ernesto vai dizer que é bom sinal.
     치아구: 일하는 도중에 변호사 서한이 날아들면, 에르네스투 박사님은 좋은 신호라고 하시겠죠.
 
 15. HELENA: Vai dizer, e depois vai dizer que estamos em perigo, e as duas coisas são verdade.
@@ -88,7 +88,7 @@
     비아: 우리 엄마가 여사님 드리라고 옥수수 케이크를 보냈어요. 오늘 새벽에 구운 거예요.
 
 20. ZULEICA: A sua mãe é sábia, porque ninguém fala de segredo com a boca vazia.
-    조이레이카: 네 엄마는 지혜로운 분이구나. 빈입으로 비밀 얘기 하는 사람은 없으니까.
+    조이레이카: 네 엄마는 지혜로운 분이구나. 빈 입으로 비밀 얘기 하는 사람은 없으니까.
 
 21. HELENA: Foi exatamente o que ela disse.
     엘레나: 딱 그렇게 말씀하셨어요.
@@ -156,7 +156,7 @@
 42. HELENA: E o que mudou?
     엘레나: 그럼 뭐가 바뀌었어요?
 
-43. ZULEICA: A Moretti, com as suas mil e duzentas pessoas, e a sua cara no dia da sua demissão.
+43. ZULEICA: A Moretti, com aquelas mil e duzentas pessoas, e a sua cara no dia em que você pediu demissão.
     조이레이카: 모레치. 1,200명이나 되는 사람들. 그리고 당신이 사표 낸 날의 그 얼굴.
 
 44. ZULEICA: Eu pensei: essa menina saiu por uma coisa que eu sei há quinze anos, e eu aqui, calada.
@@ -221,7 +221,7 @@
 63. ZULEICA: O Rodrigo ficou uma semana sem falar com ninguém depois daquilo.
     조이레이카: 그 뒤로 호드리구는 일주일 동안 아무하고도 말을 안 했어요.
 
-64. THIAGO: Página vinte e dois, a Moretti: "Taxa de três milhões e setecentos e cinquenta mil."
+64. THIAGO: Página vinte e dois, a Moretti: "Taxa de três milhões setecentos e cinquenta mil."
     치아구: 22쪽, 모레치. "수수료 3백75만."
 
 65. THIAGO: Isso é um e meio por cento de duzentos e cinquenta milhões, exatamente.
@@ -255,7 +255,7 @@
     조이레이카: 그래요. 인증 번호까지 있어서 은행에서 하나하나 확인할 수 있어요.
 
 75. ERNESTO: Então isso não é suspeita nem padrão, é prova documental, com cadeia de custódia.
-    에르네스투: 그럼 이건 의심도 패턴도 아니오. 보관의 연쇄까지 갖춘 문서 증거요.
+    에르네스투: 그럼 이건 의심도 패턴도 아니오. 보관 경위까지 입증되는 문서 증거요.
 
 76. THIAGO: A seta de volta daquele desenho, a que faltava, está aqui.
     치아구: 그 그림에서 비어 있던 돌아오는 화살표가 여기 있네요.
@@ -293,7 +293,7 @@
     치아구: 증거가 없으면 말하지 않는다. 그럼 이제 증거가 생겼는데요?
 
 87. ERNESTO: Agora a gente fala no lugar certo. Primeiro o órgão regulador. O resto vem depois, no tempo dele.
-    에르네스투: 이제는 제자리에서 말하는 거요. 먼저 규제기관. 나머지는 때가 되면 그다음이오.
+    에르네스투: 이제는 맞는 곳에 가서 말하는 거요. 먼저 규제기관. 나머지는 때가 되면 그다음이오.
 
 88. HELENA: A CVM, já que a Ipê é gestora de fundos e quem fiscaliza é a CVM.
     엘레나: CVM이요. 이페는 펀드 운용사고, 감독은 CVM이 하니까요.

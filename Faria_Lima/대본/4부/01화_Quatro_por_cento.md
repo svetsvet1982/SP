@@ -118,7 +118,7 @@
 29. HELENA: Depois eu volto, se a Lupa me aceitar de volta.
     엘레나: 그다음엔 돌아와요. 루파가 다시 받아 준다면요.
 
-30. THIAGO: E por que você quer ir, de verdade, sem estratégia nenhuma?
+30. THIAGO: E por que você quer ir de verdade, deixando a estratégia de lado?
     치아구: 그런데 왜 가고 싶은 거예요? 전략 말고, 진짜 이유요.
 
 31. HELENA: Porque o Caio está do outro lado, vendendo certeza.
@@ -128,10 +128,10 @@
     치아구: 그건 복수예요.
 
 33. HELENA: Não é. Eu vi o que ele faz com número, na Moretti e no Bom Preço.
-    엘레나: 아니에요. 그가 숫자로 뭘 하는지 봤잖아요. 모레치에서도, 봉 프레수에서도.
+    엘레나: 아니에요. 그가 숫자로 뭘 하는지 내가 봤어요. 모레치에서도, 봉 프레수에서도.
 
 34. HELENA: E agora ele vai fazer isso com doze milhões de pessoas, com a cidade inteira.
-    엘레나: 이제 그걸 천2백만 명에게, 도시 전체에 하려는 거예요.
+    엘레나: 이제 그걸 1,200만 명에게, 도시 전체에 하려는 거예요.
 
 35. BIA: E se a doutora Lúcia também mentir? Político mente, e todo mundo sabe disso, Helena.
     비아: 루시아 박사님도 거짓말하면요? 정치인은 거짓말하잖아요, 엘레나. 다들 알아요.
@@ -160,7 +160,7 @@
 43. BIA: Se alguém vai explicar a cidade para essa candidata, tem que ser alguém da periferia.
     비아: 누군가 이 후보에게 도시를 설명해야 한다면, 변두리 출신이어야 해요.
 
-44. ERNESTO: Ela tem razão, Helena, e você vai precisar de alguém que conheça a quebrada.
+44. ERNESTO: Ela tem razão, Helena, e a senhora vai precisar de alguém que conheça a quebrada.
     에르네스투: 그 아가씨 말이 맞소, 엘레나. 당신한텐 그 동네를 아는 사람이 필요할 거요.
 
 45. HELENA: Doutor Ernesto, o senhor acha que eu devo ir?
@@ -204,8 +204,8 @@
 57. BIA: Sete de oito?
     비아: 여덟 번 중에 일곱 번이요?
 
-58. NELSON: A oitava foi para vereador, em noventa e dois, e ganhei por trezentos votos.
-    넬송: 여덟 번째는 92년 시의원 선거였는데, 300표 차로 이겼소.
+58. NELSON: A que eu ganhei foi para vereador, em noventa e dois, por trezentos votos.
+    넬송: 이긴 한 번은 92년 시의원 선거였소. 300표 차였지.
 
 59. NELSON: Então vou ser honesto, já que você gosta disso, e a situação é a seguinte.
     넬송: 그럼 솔직하게 말하지. 당신이 그런 걸 좋아한다니까. 상황은 이렇소.
@@ -237,7 +237,7 @@
 68. NELSON: Porque consultor não ganha eleição, consultor faz planilha, e eleição se ganha com aliança.
     넬송: 컨설턴트는 선거를 못 이기니까. 컨설턴트는 스프레드시트를 만들고, 선거는 연대로 이기는 거요.
 
-69. NELSON: Política é soma, moça: você junta gente, mesmo a gente de que você não gosta.
+69. NELSON: Política é soma, moça: você junta gente, até gente de quem você não gosta.
     넬송: 정치는 덧셈이오, 아가씨. 사람을 모으는 거지. 싫은 사람까지도.
 
 70. HELENA: E até onde vai essa soma?
@@ -255,8 +255,8 @@
 74. BIA: Seu Nelson, por que o senhor ainda está aqui, depois de perder sete vezes?
     비아: 넬송 씨, 일곱 번이나 지고도 왜 아직 여기 계세요?
 
-75. NELSON: Porque na oitava vez eu ganhei, e aquela vitória mudou um bairro inteiro.
-    넬송: 여덟 번째엔 이겼으니까. 그리고 그 승리가 동네 하나를 통째로 바꿨지.
+75. NELSON: Porque uma vez eu ganhei, e aquela vitória mudou um bairro inteiro.
+    넬송: 한 번은 이겼으니까. 그리고 그 승리가 동네 하나를 통째로 바꿨지.
 
 76. NELSON: Uma vitória paga sete derrotas, menina, porque na política a conta é assim.
     넬송: 한 번 이기면 일곱 번 진 걸 갚는 거요, 아가씨. 정치에선 계산이 그렇소.
@@ -276,7 +276,7 @@
 ### A HISTÓRIA DA LÚCIA (루시아의 이야기)
 
 81. LÚCIA: Daqui dá para ver o centro inteiro: o Martinelli, a Sé, o Copan.
-    루시아: 여기서 시내가 다 보여요. 마르치넬리, 세 성당, 코판.
+    루시아: 여기서 시내가 다 보여요. 마르치넬리 빌딩, 대성당, 코판.
 
 82. HELENA: É bonito à noite, mas de dia é outra cidade.
     엘레나: 밤엔 아름답네요. 낮엔 전혀 다른 도시지만요.
@@ -348,7 +348,7 @@
     루시아: 받아들여요. 그 때문에 선거를 잃더라도.
 
 105. HELENA: Terceira: se um dia eu virar o problema da campanha, eu saio, sem discussão.
-    엘레나: 셋째: 언젠가 제가 캠프의 문제가 되면, 저는 나가요. 토론 없이.
+    엘레나: 셋째: 언젠가 제가 캠프의 문제가 되면, 저는 나가요. 두말없이.
 
 ### BEM-VINDA À POLÍTICA (정치에 온 걸 환영해요)
 

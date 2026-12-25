@@ -47,7 +47,7 @@
 07. CAIO: Em troca de uma coisa só, que é deixar o meu nome fora da denúncia.
     카이우: 대가는 딱 하나예요. 신고에서 내 이름을 빼 주는 거.
 
-08. HELENA: Você assinava pela Lumen, Caio?
+08. HELENA: Você chegou a assinar pela Lumen, Caio?
     엘레나: 당신이 루멘 쪽 서명을 했어요, 카이우?
 
 09. CAIO: Assinei duas vezes desde que virei sócio, e a Moretti foi uma delas.
@@ -86,7 +86,7 @@
     호드리구: 이제 술 안 마시오?
 
 20. HELENA: Hoje não, porque hoje eu preciso lembrar de tudo.
-    엘레나: 오늘은요. 오늘은 전부 기억해야 하거든요.
+    엘레나: 오늘은 안 마셔요. 오늘은 전부 기억해야 하거든요.
 
 21. RODRIGO: Sempre a mais cuidadosa da sala, e isso também fui eu que te ensinei.
     호드리구: 늘 그 방에서 제일 신중하군. 그것도 내가 가르친 거지.
@@ -139,7 +139,7 @@
 37. RODRIGO: Veio a Lumen, uma forma de a VLA participar do valor que ela mesma descobria.
     호드리구: 루멘이 생겼지. VLA가 스스로 찾아낸 가치에 참여하는 방법으로.
 
-38. HELENA: O valor que ela descobria dentro dos clientes, que pagavam a VLA justamente para cuidar deles.
+38. HELENA: O valor que ela descobria dentro dos clientes, que pagavam à VLA justamente para cuidar deles.
     엘레나: 고객들 안에서 찾아낸 가치죠. 바로 자기를 돌봐 달라고 VLA에 돈을 낸 고객들이요.
 
 39. RODRIGO: Que pagavam para ouvir a verdade, e a verdade que a VLA dizia era que as empresas estavam doentes.
@@ -219,8 +219,8 @@
 63. RODRIGO: Pensa bem: se você ficasse calada, todo mundo ganharia, e a Zuleica manteria o emprego.
     호드리구: 잘 생각해요. 당신이 입을 다물면 모두가 이기오. 조이레이카는 일자리를 지키고.
 
-64. RODRIGO: O filho dela manteria o plano, seus sócios enriqueceriam e você viraria a sócia mais jovem da história da VLA.
-    호드리구: 그 아들은 건강보험을 지키고, 당신 동업자들은 부자가 되고, 당신은 VLA 역사상 최연소 파트너가 되지.
+64. RODRIGO: O filho dela manteria o plano, seus sócios enriqueceriam e você seria sócia da VLA, voltando por cima.
+    호드리구: 그 아들은 건강보험을 지키고, 당신 동업자들은 부자가 되고, 당신은 VLA 파트너로 당당히 돌아오는 거지.
 
 65. HELENA: E o seu Ângelo? E a dona Neide, que ainda mora no Jardim Ângela? E as próximas vinte e três empresas?
     엘레나: 그럼 세우 앙젤루는요? 아직 자르징 앙젤라에 사는 도나 네이지는요? 다음 스물세 개 회사는요?
@@ -232,7 +232,7 @@
     엘레나: 당신이 아는 사람은 아니에요. 바로 그게 문제예요.
 
 68. RODRIGO: Helena, eu vou perguntar pela última vez: sim ou não?
-    호드리구: 엘레나, 마지막으로 묻겠소. 예요, 아니오요?
+    호드리구: 엘레나, 마지막으로 묻겠소. 예, 아니오?
 
 69. HELENA: Não. Eu não estou à venda, nem por trinta por cento, nem pelo dobro da Lupa.
     엘레나: 아니요. 저는 팔 물건이 아니에요. 30%에도, 루파의 두 배 가격에도요.
@@ -278,7 +278,7 @@
 82. RODRIGO: Caio? O que você está fazendo aqui?
     호드리구: 카이우? 여기서 뭐 하는 거야?
 
-83. CAIO: Eu sabia que vocês viriam aqui, na sua mesa de sempre, desde que eu entrei na VLA.
+83. CAIO: Eu sabia que vocês viriam aqui, à mesa onde você senta desde que eu entrei na VLA.
     카이우: 두 분이 여기 올 줄 알았어요. 제가 VLA에 들어온 뒤로 쭉 앉으시던 자리잖아요.
 
 84. RODRIGO: Senta, que a Helena já está indo embora.
@@ -317,7 +317,7 @@
 95. HELENA: E depois, Caio, o que você vai fazer da vida?
     엘레나: 그다음엔요, 카이우? 앞으로 뭘 할 거예요?
 
-96. CAIO: Recomeçar longe da Faria Lima, porque eu recebi um convite da política, para uma campanha.
+96. CAIO: Recomeçar longe da Faria Lima, porque recebi um convite para trabalhar numa campanha política.
     카이우: 파리아 리마에서 멀리 떨어져 다시 시작해야죠. 정치 쪽에서 제안을 받았거든요. 선거 캠프요.
 
 97. HELENA: Política? Você?
@@ -341,7 +341,7 @@
 103. HELENA: O quê?
     엘레나: 뭔데요?
 
-104. RODRIGO: Que você sempre foi a melhor que eu formei, de todos esses anos.
+104. RODRIGO: Que, em todos esses anos, você sempre foi a melhor que eu formei.
     호드리구: 그 오랜 세월 동안, 당신이 언제나 내가 키운 사람 중 최고였다는 거요.
 
 105. HELENA: Foi por isso que eu saí.
@@ -356,7 +356,7 @@
     엘레나: 두 시간 동안 여기 밖에서 기다린 거예요?
 
 108. THIAGO: Foi o doutor Ernesto que mandou: "Ninguém vai sozinho a um jantar desses."
-    치아구: 에르네스투 박사님이 시키셨어요. "그런 저녁 자리엔 아무도 혼자 보내지 마시오."
+    치아구: 에르네스투 박사님이 시키셨어요. "그런 저녁 자리엔 누구도 혼자 가는 게 아니오."
 
 109. HELENA: Ele ofereceu trinta por cento da VLA e ainda quer comprar a Lupa pelo dobro.
     엘레나: 그분이 VLA 지분 30%를 제안했어요. 게다가 루파를 두 배 가격에 사겠대요.
