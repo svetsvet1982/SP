@@ -34,7 +34,7 @@
 02. HELENA: Fred, quantas pessoas vieram?
     엘레나: 프레드, 몇 명이나 왔어요?
 
-03. FRED: Oitocentas, mas na câmera parece que são três mil, e isso é tudo enquadramento.
+03. FRED: Oitocentas, mas na câmera parece que são três mil, e é tudo enquadramento.
     프레드: 8백 명이요. 근데 카메라엔 3천 명처럼 보여요. 다 구도 덕분이죠.
 
 04. HELENA: Isso não é teatro?
@@ -49,10 +49,10 @@
 07. FRED: São militantes que o partido trouxe de ônibus, do Brás, da Penha e de Guaianases.
     프레드: 정당이 브라스, 페냐, 과이아나지스에서 버스로 데려온 당원들이에요.
 
-08. LÚCIA: Helena, eu nunca falei para tanta gente, porque eu falo para mães, em sala de espera.
+08. LÚCIA: Helena, eu nunca falei para tanta gente; eu falo é para mães, em sala de espera.
     루시아: 엘레나, 이렇게 많은 사람 앞에서 말해 본 적이 없어요. 저는 대기실에서 엄마들한테 말하던 사람이잖아요.
 
-09. HELENA: Então faz igual e imagina que é uma sala de espera, só que muito grande.
+09. HELENA: Então faça igual e imagine que é uma sala de espera, só que muito grande.
     엘레나: 그럼 똑같이 하세요. 대기실이라고 생각하시면 돼요, 아주 큰 대기실.
 
 10. LÚCIA: Com oitocentas pessoas gritando?
@@ -67,7 +67,7 @@
 13. NELSON: A doutora Lúcia Arantes!
     넬송: 루시아 아란치스 박사!
 
-14. LÚCIA: Boa tarde, e eu serei breve. Fui médica de criança, e agora quero cuidar do tempo de vocês.
+14. LÚCIA: Boa tarde, e vou ser breve. Fui médica de criança, e agora quero cuidar do tempo de vocês.
     루시아: 안녕하세요, 짧게 할게요. 저는 소아과 의사였고, 이제는 여러분의 시간을 돌보고 싶습니다.
 
 15. LÚCIA: São três promessas, todas com conta feita, porque eu não vou prometer o que não posso cumprir.
@@ -129,7 +129,7 @@
 33. HELENA: Deputado, os corredores de ônibus são justamente a promessa número um da Lúcia.
     엘레나: 의원님, 버스 전용차로가 바로 루시아의 1번 공약이에요.
 
-34. JURANDIR: Eu sei, e é por isso que eu quero transportes, porque é a secretaria que vai ter dinheiro.
+34. JURANDIR: Eu sei, e é por isso que eu quero transportes: é a secretaria que vai ter dinheiro.
     주란지르: 알지. 그래서 교통국을 원하는 거요. 돈이 몰릴 국이니까.
 
 35. HELENA: Seis bilhões em quatro anos. O senhor quer o lugar para onde vai o dinheiro.
@@ -224,7 +224,7 @@
 64. LÚCIA: E o que você acha, Helena?
     루시아: 엘레나, 당신 생각은 어때요?
 
-65. HELENA: Antes, a senhora precisa responder uma pergunta. Qual é a sua linha vermelha?
+65. HELENA: Antes, a senhora precisa responder a uma pergunta. Qual é a sua linha vermelha?
     엘레나: 그 전에 박사님이 질문 하나에 답하셔야 해요. 박사님의 레드라인이 뭐예요?
 
 66. LÚCIA: Linha vermelha?
@@ -254,7 +254,7 @@
 74. HELENA: No fundo, ele quer o que o cargo dá: visibilidade, poder mostrar à base que trouxe algo.
     엘레나: 결국 그 사람은 자리가 주는 걸 원하는 거예요. 존재감, 지지층한테 뭔가 가져왔다고 보여 줄 수 있는 거요.
 
-75. FRED: Isso é verdade, porque base quer obra, não quer sobrinho, e sobrinho é coisa do deputado.
+75. FRED: É verdade: base quer obra, não quer sobrinho, e sobrinho é coisa do deputado.
     프레드: 그건 맞아요. 지지층은 공사를 원하지 조카를 원하지 않거든요. 조카는 의원 개인 일이죠.
 
 76. HELENA: Então o que a base do PTB quer, lá na zona leste?
@@ -269,8 +269,8 @@
 79. HELENA: O Thiago calculou as trinta e nove propostas do plano. Tem alguma de emprego jovem?
     엘레나: 치아구가 공약 서른아홉 개를 계산했잖아요. 청년 일자리 공약이 있어요?
 
-80. RENATA: Tem, a proposta vinte e três, "Jovem aprendiz municipal", que custa quinhentos milhões em quatro anos.
-    헤나타: 있어요. 23번 공약, "시 청년 견습생". 4년간 5억이 들어요.
+80. RENATA: Tem, a proposta vinte e três, "Primeiro emprego municipal", que custa quinhentos milhões em quatro anos.
+    헤나타: 있어요. 23번 공약, "시 첫 일자리". 4년간 5억이 들어요.
 
 81. HELENA: Então cabe nos onze bilhões que sobraram.
     엘레나: 그럼 남은 110억 안에 들어가네요.
@@ -286,7 +286,7 @@
 84. JURANDIR: Então não tem aliança. Foi um prazer.
     주란지르: 그럼 연대는 없소. 만나서 반가웠소.
 
-85. HELENA: Espera, porque eu tenho uma contraproposta, e só preciso de cinco minutos.
+85. HELENA: Espere, deputado, porque eu tenho uma contraproposta, e só preciso de cinco minutos.
     엘레나: 잠깐만요. 역제안이 있어요. 5분이면 돼요.
 
 86. JURANDIR: Cinco minutos, por educação.
@@ -302,7 +302,7 @@
     엘레나: 4년간 5억이에요. 저희가 계산해 봤는데, 예산 안에 들어가요.
 
 90. JURANDIR: Vocês fizeram a conta da minha proposta?
-    주란지르: 내 공약을 계산해 봤다고?
+    주란지르: 내 공약을 계산해 봤단 말이오?
 
 91. HELENA: Fizemos, e ela entra no plano da Lúcia, com o nome do PTB e a conta publicada.
     엘레나: 해 봤어요. 그리고 그 공약이 루시아의 공약에 들어가요. PTB 이름을 달고, 계산서도 공개해서요.
@@ -320,9 +320,9 @@
     엘레나: 공개 채용으로 뽑은 전문가요. 하지만 PTB는 그걸 감시하는 위원회에 한 자리를 가져요.
 
 96. JURANDIR: Fiscaliza? Vocês querem que eu fiscalize?
-    주란지르: 감시? 나더러 감시를 하라고?
+    주란지르: 감시? 나더러 감시를 하라는 거요?
 
-97. HELENA: Quero, porque quem propôs tem interesse que funcione, e esse é o melhor fiscal que existe.
+97. HELENA: Quero, porque quem propôs tem interesse em que funcione, e esse é o melhor fiscal que existe.
     엘레나: 네. 제안한 사람은 그게 잘되길 바라니까요. 그보다 나은 감시자는 없어요.
 
 98. JURANDIR: E o meu sobrinho?
@@ -361,13 +361,13 @@
     주란지르: 월요일까지 생각해 보겠소. 지지층이랑 얘기해 보지. 조카 말고.
 
 109. NELSON: Ele não disse não, e em quarenta anos eu nunca vi o Jurandir aceitar quem nega cargo.
-    넬송: 거절을 안 했어. 40년 동안 자리를 거절한 사람한테 주란지르가 거절 안 하는 건 처음 봐.
+    넬송: 거절은 안 했어. 주란지르가 자리를 마다한 사람을 받아 주는 건 40년 만에 처음 봐.
 
 110. HELENA: E se ele for com o Cardim?
     엘레나: 그 사람이 카르딩 쪽으로 가면요?
 
-111. NELSON: Então perdemos quarenta e quatro segundos, e você vai ter que me provar que estava certa.
-    넬송: 그럼 44초를 잃는 거지. 그리고 당신은 당신이 옳았다는 걸 나한테 증명해야 하고.
+111. NELSON: Então perdemos cinquenta e dois segundos, e você vai ter que me provar que estava certa.
+    넬송: 그럼 52초를 잃는 거지. 그리고 당신은 당신이 옳았다는 걸 나한테 증명해야 하고.
 
 112. HELENA: Combinado, seu Nelson.
     엘레나: 좋아요, 넬송 씨.
@@ -378,7 +378,7 @@
 114. HELENA: E o que aconteceu?
     엘레나: 그래서 어떻게 됐어요?
 
-115. NELSON: Perdi sete eleições e aprendi a dizer sim, mas depois disso nunca mais ganhei nada que valesse.
+115. NELSON: Perdi sete eleições e aprendi a dizer sim, mas depois disso nunca mais ganhei nada que valesse a pena.
     넬송: 선거 일곱 번을 지고서 "예"라고 하는 법을 배웠소. 근데 그 뒤론 가치 있는 건 하나도 못 얻었지.
 
 116. LÚCIA: Nelson... você nunca me contou isso.

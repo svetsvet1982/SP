@@ -5,7 +5,7 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 2화 · 서사 기능: 분석 착수 · 메시지의 탄생
 > - 배경: Pinheiros의 조사업체 포커스 그룹실(일방경, 수요일 저녁 7시) → Capão Redondo 주민센터(토요일 오후 3시) → 캠프 본부(토요일 밤)
-> - 등장인물: Gil, Helena, Renata, Lúcia, Homem, Mulher, Bia, Ivone, Jefferson
+> - 등장인물: Gil, Helena, Renata, Lúcia, Homem, Mulher, Bia, Ivone, Jefferson, Nelson
 > - 경영 개념: 유권자 세분화, 정성조사(포커스 그룹: 진행자·대본·관찰)와 정량조사(표본·오차범위)의 차이, 인지도와 지지도, 핵심 메시지 도출
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2~C1 · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
 > - 문법 포인트: 간접화법(관찰 보고), 무인칭 *A gente nota que...*, 구어(*tipo*, *sei lá*, *mano*)
@@ -54,10 +54,10 @@
 08. LÚCIA: Por que não falam de mim logo?
     루시아: 왜 바로 제 얘길 안 해요?
 
-09. GIL: Porque, se perguntamos de você primeiro, eles respondem o que acham que você quer ouvir.
-    질: 먼저 당신 얘길 물으면, 당신이 듣고 싶어 할 거라 생각하는 걸 대답하거든요.
+09. GIL: Porque, se perguntamos da senhora primeiro, eles respondem o que acham que a senhora quer ouvir.
+    질: 박사님 얘길 먼저 물으면, 박사님이 듣고 싶어 할 거라 생각하는 걸 대답하거든요.
 
-10. HELENA: É igual numa auditoria, porque a gente não pergunta "você rouba?", a gente pergunta "como funciona?".
+10. HELENA: É como numa auditoria: a gente não pergunta "você rouba?", a gente pergunta "como funciona?".
     엘레나: 감사랑 똑같네요. "훔치세요?"라고 묻지 않고 "어떻게 돌아가요?"라고 묻잖아요.
 
 11. GIL: Exatamente, e dá pra ver que a senhora entende de pesquisa.
@@ -131,8 +131,8 @@
 33. LÚCIA: Ele lembrou...
     루시아: 기억하네요...
 
-34. MULHER: Eu lembro dela na TV, falando com número, e ela era a única que não enrolava.
-    여성 참가자: TV에서 본 기억 나요. 숫자로 말했는데, 말 돌리지 않는 유일한 사람이었어요.
+34. MULHER: Eu lembro dela na TV, falando com números, e ela era a única que não enrolava.
+    여성 참가자: TV에서 본 기억이 나요. 숫자로 말했는데, 말 돌리지 않는 유일한 사람이었어요.
 
 35. HOMEM: Mas ela não tem chance, né? Ninguém conhece, e o partido é pequeno.
     남성 참가자: 근데 가능성은 없잖아요? 아무도 모르고, 정당도 작고.
@@ -146,7 +146,7 @@
 38. HELENA: Então temos dois problemas. Ninguém sabe quem ela é, e quem sabe acha que ela não ganha.
     엘레나: 그럼 문제가 두 개네요. 아무도 그녀가 누군지 모르고, 아는 사람은 이길 수 없다고 생각해요.
 
-39. GIL: Exato, mas tem uma coisa boa nisso tudo, que é o fato de que quem lembra dela lembra bem.
+39. GIL: Exato, mas tem uma coisa boa nisso tudo: quem lembra dela lembra bem, e isso conta muito.
     질: 맞아요. 그래도 좋은 게 하나 있는데, 기억하는 사람은 좋게 기억한다는 거예요.
 
 40. LÚCIA: Isso é bom?
@@ -155,7 +155,7 @@
 41. GIL: É ótimo, porque é mais fácil fazer alguém conhecer do que fazer alguém mudar de opinião.
     질: 아주 좋죠. 누군가를 알게 하는 게 생각을 바꾸게 하는 것보다 훨씬 쉬우니까요.
 
-42. RENATA: E na pesquisa quantitativa, quanto da cidade conhece a Lúcia?
+42. RENATA: E na pesquisa quantitativa, quantos por cento da cidade conhecem a Lúcia?
     헤나타: 그럼 정량조사에선 도시의 몇 퍼센트가 루시아를 알아요?
 
 43. GIL: Doze por cento, com margem de erro de dois pontos, para mais ou para menos.
@@ -190,7 +190,7 @@
 52. IVONE: Você é a filha da Socorro? A costureira?
     이보니: 소코후 딸이에요? 그 재봉사?
 
-53. BIA: Sou eu mesma! A senhora conhece a minha mãe?
+53. BIA: Sou, sim! A senhora conhece a minha mãe?
     비아: 네, 맞아요! 우리 엄마 아세요?
 
 54. IVONE: Ela fez o vestido de casamento da minha filha, porque aqui a gente conhece todo mundo.
@@ -202,13 +202,13 @@
 56. JEFFERSON: E depois vocês vão fazer o quê com isso?
     제페르송: 그다음엔 이걸로 뭘 할 건데요?
 
-57. BIA: Vou levar para uma candidata, para que ela saiba o que vocês precisam de verdade.
+57. BIA: Vou levar para uma candidata, para que ela saiba do que vocês precisam de verdade.
     비아: 후보한테 가져갈 거예요. 여러분한테 진짜 필요한 게 뭔지 알게 하려고요.
 
 58. JEFFERSON: Todo candidato vem aqui na eleição e depois some, e a gente passa quatro anos sem ver ninguém.
     제페르송: 선거 때면 후보들이 다 여기 왔다가 사라져요. 그러고 4년 동안 아무도 안 보이죠.
 
-59. BIA: Eu sei, Jefferson, porque eu também cresci vendo isso, e foi por isso que eu vim.
+59. BIA: Eu sei, Jefferson. Eu também cresci vendo isso, e foi por isso que eu vim.
     비아: 알아요, 제페르송. 저도 그걸 보면서 컸으니까요. 그래서 온 거예요.
 
 60. BIA: Me conta como é o seu dia, desde a hora que você acorda.
@@ -220,11 +220,11 @@
 62. BIA: E a sua mãe? Você disse que mora com ela.
     비아: 어머니는요? 같이 산다고 했잖아요.
 
-63. JEFFERSON: Ela trabalha de faxineira em Moema, e são três horas de ônibus para ir e três para voltar.
-    제페르송: 모에마에서 청소 일 하세요. 버스로 가는 데 세 시간, 오는 데 세 시간이에요.
+63. JEFFERSON: Ela é faxineira em Moema: são três horas de ônibus para ir e três para voltar, isso quando o ônibus vem.
+    제페르송: 모에마에서 청소 일 하세요. 버스로 가는 데 세 시간, 오는 데 세 시간이에요. 그것도 버스가 와야 말이죠.
 
-64. JEFFERSON: São seis horas, mano. Ela trabalha oito e viaja seis, de modo que não sobra vida nenhuma.
-    제페르송: 여섯 시간이에요, 형. 여덟 시간 일하고 여섯 시간 이동하니까 삶이 하나도 안 남아요.
+64. JEFFERSON: São seis horas, mano. Ela trabalha oito e viaja seis, aí não sobra vida nenhuma.
+    제페르송: 여섯 시간이라고요, 진짜. 여덟 시간 일하고 여섯 시간 이동하니까 삶이 하나도 안 남아요.
 
 65. IVONE: E quando o ônibus não passa é pior, porque o da linha seis, no domingo, nem passa.
     이보니: 버스가 안 오면 더 나빠. 6번 노선은 일요일엔 아예 안 오거든.
@@ -266,7 +266,7 @@
     비아: 그거 그 말 그대로 적어 둘게요. 하나도 놓치지 않게요.
 
 78. JEFFERSON: E a sua candidata, ela é quem, afinal?
-    제페르송: 그럼 당신 후보는 대체 누군데요?
+    제페르송: 그럼 그쪽 후보는 대체 누군데요?
 
 79. BIA: É a Lúcia Arantes, aquela do mapa dos leitos na pandemia.
     비아: 루시아 아란치스요. 팬데믹 때 병상 지도 만든 그 사람이요.
@@ -301,7 +301,7 @@
     엘레나: 아무도 이념 얘기를 안 했어요. 정당 얘기도 안 했고요.
 
 89. GIL: Faz trinta anos que eu vejo isso: eleitor não pensa em esquerda ou direita, pensa no dia dele.
-    질: 내가 30년째 보는 거예요. 유권자는 좌파 우파를 생각하지 않아요. 자기 하루를 생각하죠.
+    질: 제가 30년째 보는 거예요. 유권자는 좌파 우파를 생각하지 않아요. 자기 하루를 생각하죠.
 
 90. HELENA: O eleitor quer tempo. Ele quer de volta o tempo de vida que a cidade está roubando dele.
     엘레나: 유권자는 시간을 원해요. 도시가 빼앗고 있는 삶의 시간을 되찾고 싶은 거예요.
@@ -348,7 +348,7 @@
 104. HELENA: Com propostas que caibam no orçamento e com a conta feita, e esse é o nosso próximo passo.
     엘레나: 예산 안에 들어가고 계산이 끝난 공약으로요. 그게 우리 다음 단계예요.
 
-105. LÚCIA: O plano de governo já está pronto, porque o professor Aurélio escreveu, e são cento e oitenta páginas.
+105. LÚCIA: O plano de governo já está pronto: o professor Aurélio escreveu, e são cento e oitenta páginas.
     루시아: 정책 공약은 이미 준비돼 있어요. 아우렐리우 교수님이 쓰셨는데, 180쪽이에요.
 
 ### DEVOLVER O TEMPO (시간을 돌려준다)
@@ -396,7 +396,7 @@
     비아: 우리 동네에선 그걸 "해 본 적이 없다"고 해요.
 
 120. GIL: Eu gosto dessa menina. Você não quer um emprego no instituto depois da eleição?
-    질: 난 이 아가씨가 마음에 드는군. 선거 끝나고 우리 연구소에서 일해 볼래요?
+    질: 이 아가씨 마음에 드네요. 선거 끝나고 우리 회사에서 일해 볼래요?
 
 ---
 

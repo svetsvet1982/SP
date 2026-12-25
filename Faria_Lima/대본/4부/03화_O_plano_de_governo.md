@@ -75,10 +75,10 @@
 
 ### O PROFESSOR (교수)
 
-16. AURÉLIO: Escute, cada uma dessas propostas foi estudada com dados e com especialistas, uma por uma.
-    아우렐리우: 들어 봐요. 이 공약 하나하나가 데이터와 전문가들과 함께 연구된 거예요, 하나씩 다.
+16. AURÉLIO: Escute: cada uma dessas propostas foi estudada com dados e discutida com especialistas.
+    아우렐리우: 들어 봐요. 이 공약 하나하나를 데이터로 연구하고 전문가들과 논의한 거예요.
 
-17. AURÉLIO: A proposta dezessete, por exemplo, abre as bibliotecas até meia-noite, e ela é linda.
+17. AURÉLIO: A proposta dezessete, por exemplo, deixa as bibliotecas abertas até meia-noite, e é linda.
     아우렐리우: 예를 들어 17번 공약은 도서관을 자정까지 여는 건데, 아름답잖아요.
 
 18. HELENA: É linda, sim. E quanto custa?
@@ -90,7 +90,7 @@
 20. HELENA: Acha?
     엘레나: 아마도요?
 
-21. AURÉLIO: O custo não era a prioridade, porque a prioridade era a visão de cidade.
+21. AURÉLIO: O custo não era a prioridade; a prioridade era a visão de cidade.
     아우렐리우: 비용은 우선순위가 아니었어요. 우선순위는 도시의 비전이었으니까요.
 
 22. HELENA: Professor, eu respeito a visão, mas quem paga a visão, no fim das contas, é o orçamento.
@@ -102,7 +102,7 @@
 24. HELENA: Eu falo como quem viu muita empresa quebrar justamente por prometer tudo para todo mundo.
     엘레나: 저는 모두에게 다 약속했다가 망한 회사를 많이 본 사람으로서 말하는 거예요.
 
-25. LÚCIA: Aurélio, ela tem razão numa coisa, porque eu fui secretária e sei como é o orçamento.
+25. LÚCIA: Aurélio, numa coisa ela tem razão: eu fui secretária e sei como é o orçamento.
     루시아: 아우렐리우, 이 사람 말이 하나는 맞아요. 저는 국장이었으니까 예산이 어떤지 알아요.
 
 26. AURÉLIO: Lúcia, você também, depois de dois anos trabalhando juntos?
@@ -111,7 +111,7 @@
 27. LÚCIA: Eu não estou contra o plano, estou contra prometer o que eu não vou conseguir cumprir.
     루시아: 공약에 반대하는 게 아니에요. 지키지 못할 걸 약속하는 데 반대하는 거죠.
 
-28. AURÉLIO: Então como vocês escolhem três? Pelo que dá voto? Porque isso é marketing.
+28. AURÉLIO: Então como vocês escolhem três? Pelo que dá voto? Isso é marketing.
     아우렐리우: 그럼 셋은 어떻게 고르죠? 표가 되는 걸로? 그건 마케팅이잖아요.
 
 29. HELENA: Não, a gente escolhe por três critérios, que são impacto, custo e prazo.
@@ -188,7 +188,7 @@
 52. HELENA: E o que resolve?
     엘레나: 그럼 뭐가 해결해요?
 
-53. ERNESTO: Transparência. Ele trabalha na campanha e declara isso publicamente, no site da campanha.
+53. ERNESTO: Transparência. Ele trabalha na campanha e declara isso publicamente, no site.
     에르네스투: 투명성이오. 캠프에서 일하되, 그 사실을 캠프 웹사이트에 공개적으로 밝히는 거요.
 
 54. ERNESTO: E, enquanto durar a campanha, a Lupa não aceita cliente da prefeitura nem fornecedor dela.
@@ -218,7 +218,7 @@
 62. AURÉLIO: Mas a gente pode buscar dinheiro federal, fazer parcerias, pegar empréstimos.
     아우렐리우: 하지만 연방 자금을 끌어올 수도 있고, 협력 사업이나 대출도 있잖아요.
 
-63. THIAGO: Pode, mas prometer com dinheiro que não existe é como vender um estoque que a empresa não tem.
+63. THIAGO: Pode, mas prometer contando com dinheiro que não existe é como vender um estoque que a empresa não tem.
     치아구: 그럴 수 있죠. 하지만 없는 돈으로 약속하는 건, 회사가 없는 재고를 파는 거나 마찬가지예요.
 
 64. HELENA: E quando o dinheiro não vem, a promessa vira mentira, e o eleitor lembra.
@@ -227,7 +227,7 @@
 65. AURÉLIO: Então metade do meu plano é impossível.
     아우렐리우: 그럼 내 공약의 절반은 불가능하네요.
 
-66. THIAGO: Metade é impossível em quatro anos, e não para sempre, o que é bem diferente.
+66. THIAGO: Metade é impossível em quatro anos, não para sempre, o que é bem diferente.
     치아구: 4년 안에 불가능한 거지, 영원히 불가능한 건 아니에요. 그건 많이 달라요.
 
 67. AURÉLIO: Obrigado pelo consolo, rapaz.
@@ -242,7 +242,7 @@
 70. AURÉLIO: Pelo impacto, são os corredores de ônibus, a UBS ampliada, a moradia no centro, o metrô novo e as creches.
     아우렐리우: 영향으로 보면 버스 전용차로, 보건소 확대, 도심 주거, 새 지하철, 어린이집이에요.
 
-71. THIAGO: O metrô novo custa quarenta bilhões, que sozinho já passa de tudo o que tem. Fora.
+71. THIAGO: O metrô novo custa quarenta bilhões e, sozinho, já passa de tudo o que a gente tem. Fora.
     치아구: 새 지하철은 400억이에요. 그것 하나가 가진 돈 전부보다 많아요. 탈락.
 
 72. LÚCIA: Fica para um segundo mandato, Aurélio, se a gente fizer o primeiro direito.
@@ -255,12 +255,12 @@
     엘레나: 시간을 얼마나 돌려줘요?
 
 75. AURÉLIO: Na periferia, quarenta minutos por dia, por pessoa, para três milhões de pessoas.
-    아우렐리우: 변두리에선 1인당 하루 40분이에요. 3백만 명한테요.
+    아우렐리우: 변두리에선 1인당 하루 40분이에요. 300만 명한테요.
 
 76. THIAGO: UBS ampliada: trinta unidades abertas vinte e quatro horas, com consulta marcada pelo celular, por cinco bilhões.
     치아구: 보건소 확대: 30곳을 24시간 운영하고 휴대폰 진료 예약까지 해서 50억이에요.
 
-77. AURÉLIO: Isso tira a fila de cinco horas, que vira uma espera de quarenta minutos com hora marcada.
+77. AURÉLIO: Isso acaba com a fila de cinco horas, que vira uma espera de quarenta minutos com hora marcada.
     아우렐리우: 그러면 다섯 시간 줄이 없어지고, 예약제로 40분 대기가 되죠.
 
 78. THIAGO: Moradia no centro: transformar prédios vazios em moradia popular perto do trabalho, por oito bilhões.
@@ -298,13 +298,13 @@
 88. LÚCIA: Ela não vai mais perder um dia de salário para uma consulta de dez minutos.
     루시아: 그분은 이제 10분 진료 때문에 하루 일당을 잃지 않을 거예요.
 
-89. LÚCIA: Terceira: moradia nos prédios vazios do centro, para quem trabalha aqui e mora longe.
-    루시아: 셋째: 도심 빈 건물에 주거를. 여기서 일하면서 멀리 사는 사람들을 위해서요.
+89. LÚCIA: Terceira: moradia nos prédios vazios do centro, para quem trabalha no centro e mora longe.
+    루시아: 셋째: 도심 빈 건물에 주거를. 도심에서 일하면서 멀리 사는 사람들을 위해서요.
 
 90. AURÉLIO: Lúcia, a moradia é a mais difícil, porque prédio vazio tem dono, tem processo e tem briga.
     아우렐리우: 루시아, 주거가 제일 어려워요. 빈 건물엔 주인도 있고, 소송도 있고, 다툼도 있으니까요.
 
-91. LÚCIA: Eu sei, e é por isso que eu quero, porque se fosse fácil alguém já teria feito.
+91. LÚCIA: Eu sei, e é por isso que eu quero: se fosse fácil, alguém já teria feito.
     루시아: 알아요. 그래서 하고 싶은 거예요. 쉬웠다면 누군가 이미 했겠죠.
 
 92. HELENA: Professor, o senhor concorda com as três?
@@ -352,7 +352,7 @@
 ### CONTA FEITA (계산 끝)
 
 106. NELSON: Eu ouvi. Três promessas? Só três, numa cidade de doze milhões de habitantes?
-    넬송: 들었소. 공약 세 개? 고작 셋이오, 인구 천2백만 도시에서?
+    넬송: 들었소. 공약 세 개? 고작 셋이오, 인구 1,200만 도시에서?
 
 107. HELENA: Três que podemos cumprir, seu Nelson, o que é melhor do que quarenta que não podemos.
     엘레나: 지킬 수 있는 세 개요, 넬송 씨. 못 지킬 마흔 개보다는 낫죠.
@@ -366,7 +366,7 @@
 110. NELSON: E publicar a conta? O Cardim vai usar isso contra nós e caçar erro em cada linha.
     넬송: 그리고 계산서 공개? 카르딩이 그걸로 우리를 공격하고, 줄마다 오류를 찾아낼 거요.
 
-111. THIAGO: Que procure, porque se ele achar erro, a gente corrige em público, o que é melhor que esconder.
+111. THIAGO: Que procure. Se ele achar erro, a gente corrige em público, o que é melhor que esconder.
     치아구: 찾으라고 해요. 오류를 찾으면 공개적으로 고치면 되니까요. 숨기는 것보단 나아요.
 
 112. NELSON: Vocês são loucos. Os dois.
@@ -382,7 +382,7 @@
     치아구: 카르딩은 계산서를 한 번도 공개한 적이 없어요. 지하철 것도요.
 
 116. HELENA: Então um dia, num debate, alguém vai olhar pra ele e perguntar: "Cadê a sua conta?"
-    엘레나: 그럼 언젠가 토론에서 누군가 그를 보고 묻겠죠. "당신 계산서는 어디 있어요?"
+    엘레나: 그럼 언젠가 토론에서 누군가 그 사람을 보고 묻겠죠. "당신 계산서는 어디 있어요?"
 
 117. NELSON: E esse alguém vai ser a Lúcia?
     넬송: 그 누군가가 루시아요?

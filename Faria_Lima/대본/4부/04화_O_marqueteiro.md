@@ -58,11 +58,11 @@
 10. HELENA: E eu acho que se ganha com verdade, então vamos ver quem tem razão.
     엘레나: 그리고 난 진실로 이긴다고 생각해요. 그러니까 누가 옳은지 두고 보죠.
 
-11. FRED: Você viu as suas três propostas, o corredor, a UBS e a moradia, com planilha e tudo?
-    프레드: 당신의 세 가지 공약 봤어요? 전용차로, 보건소, 주거, 스프레드시트까지 붙인 거?
+11. FRED: Eu li as suas três propostas, o corredor, a UBS e a moradia, com planilha e tudo.
+    프레드: 당신네 세 가지 공약 읽어 봤어요. 전용차로, 보건소, 주거, 스프레드시트까지 붙인 거요.
 
-12. HELENA: Vi, até porque eu ajudei a fazer.
-    엘레나: 봤죠. 내가 같이 만들었으니까요.
+12. HELENA: Que bom, até porque eu ajudei a fazer.
+    엘레나: 다행이네요. 내가 같이 만든 거라서요.
 
 13. FRED: São ótimas, e mesmo assim ninguém vai ligar.
     프레드: 훌륭해요. 그런데도 아무도 신경 안 쓸 거예요.
@@ -123,23 +123,23 @@
 31. FRED: Mãe, porque o eleitor confia em mãe: mãe cuida, mãe protege e mãe não mente.
     프레드: 엄마요. 유권자는 엄마를 믿거든요. 엄마는 돌보고, 지키고, 거짓말을 안 하죠.
 
-32. LÚCIA: Fred, eu não sou mãe, porque não tenho filhos.
-    루시아: 프레드, 나는 엄마가 아니에요. 아이가 없어요.
+32. LÚCIA: Fred, eu não sou mãe: eu não tenho filhos.
+    루시아: 프레드, 저는 엄마가 아니에요. 아이가 없어요.
 
 33. FRED: Ninguém precisa saber disso, porque é só uma metáfora, a mãe da cidade.
     프레드: 그걸 아무도 알 필요 없어요. 그냥 비유니까요. 도시의 엄마.
 
 34. LÚCIA: Eu atendi doze mil crianças como pediatra, e nenhuma delas me chamou de mãe.
-    루시아: 나는 소아과 의사로 아이 만 2천 명을 진료했는데, 그중 아무도 나를 엄마라고 부르지 않았어요.
+    루시아: 저는 소아과 의사로 아이 1만 2천 명을 진료했는데, 그중 아무도 저를 엄마라고 부르지 않았어요.
 
 35. LÚCIA: Elas me chamavam de doutora, porque eu era médica, e é isso que eu sou.
-    루시아: 다들 나를 선생님이라고 불렀어요. 의사였으니까요. 그게 바로 나예요.
+    루시아: 다들 저를 선생님이라고 불렀어요. 의사였으니까요. 그게 바로 저예요.
 
 36. FRED: Só que doutora não emociona, doutora é fria, doutora é jaleco e receita.
     프레드: 근데 의사는 감동을 못 줘요. 의사는 차갑고, 가운이랑 처방전일 뿐이에요.
 
 37. LÚCIA: Eu não quero ser mãe da cidade, eu quero ser prefeita, e isso é bem diferente.
-    루시아: 나는 도시의 엄마가 되고 싶지 않아요. 시장이 되고 싶은 거지. 그건 전혀 달라요.
+    루시아: 저는 도시의 엄마가 되고 싶지 않아요. 시장이 되고 싶은 거죠. 그건 전혀 달라요.
 
 38. FRED: Doutora, com todo respeito, prefeita que ninguém conhece não vira prefeita.
     프레드: 박사님, 외람되지만, 아무도 모르는 시장 후보는 시장이 못 돼요.
@@ -148,15 +148,15 @@
     루시아: 그리고 자기가 아닌 걸 연기하는 시장 후보는 카르딩이 되죠.
 
 40. RENATA: Gente, calma. Fred, a doutora tem razão sobre a mãe, porque ia parecer falso.
-    헤나타: 다들 진정해요. 프레드, 엄마 얘기는 박사님 말이 맞아요. 가짜처럼 보였을 거예요.
+    헤나타: 다들 진정해요. 프레드, 엄마 얘기는 박사님 말이 맞아요. 가짜처럼 보일 거예요.
 
 41. FRED: E a Helena tem uma ideia melhor, com planilha e gráfico de pizza?
     프레드: 그럼 엘레나는 더 좋은 생각이 있어요? 스프레드시트에 원형 그래프 붙여서?
 
 42. HELENA: Não, a sua ideia é boa, Fred. A história tem que ser verdadeira, e só isso muda.
-    엘레나: 아니요, 당신 아이디어는 좋아요, 프레드. 이야기가 진짜여야 한다는 것, 바뀌는 건 그것뿐이에요.
+    엘레나: 아니요, 당신 아이디어는 좋아요, 프레드. 바꿀 건 하나뿐이에요. 이야기가 진짜여야 한다는 거.
 
-43. FRED: Verdadeira? E onde é que eu acho uma história verdadeira que emocione em quatro dias?
+43. FRED: Verdadeira? E onde é que eu acho, em quatro dias, uma história verdadeira que emocione?
     프레드: 진짜요? 나흘 만에 감동적인 진짜 이야기를 대체 어디서 찾아요?
 
 44. HELENA: Na própria Lúcia, que salvou gente de verdade na pandemia, com uma planilha.
@@ -183,7 +183,7 @@
 ### A HISTÓRIA VERDADEIRA (진짜 이야기)
 
 51. LÚCIA: Foi em abril de vinte e um, o pior mês da pandemia, e eu estava na UBS da Brasilândia.
-    루시아: 2021년 4월, 팬데믹 최악의 달이었어요. 나는 브라질란지아 보건소에 있었죠.
+    루시아: 2021년 4월, 팬데믹 최악의 달이었어요. 저는 브라질란지아 보건소에 있었죠.
 
 52. FRED: A senhora? A secretária, numa UBS?
     프레드: 박사님이요? 국장이 보건소에?
@@ -201,7 +201,7 @@
     루시아: 심각했어요. 바로 중환자실이 필요했는데, 엄마는 이미 병원 세 곳을 돌았고 다 꽉 차 있었죠.
 
 57. LÚCIA: Era uma da manhã quando eu abri a planilha no celular, atualizada à meia-noite e cinquenta.
-    루시아: 새벽 한 시에 휴대폰으로 스프레드시트를 열었어요. 자정 50분에 업데이트된 거였죠.
+    루시아: 새벽 한 시에 휴대폰으로 스프레드시트를 열었어요. 0시 50분에 업데이트된 거였죠.
 
 58. LÚCIA: Tinha um leito pediátrico livre no Hospital da Vila Penteado, que ficava a doze minutos dali.
     루시아: 빌라 펜테아두 병원에 소아 병상이 하나 비어 있었어요. 거기서 12분 거리였죠.
@@ -258,7 +258,7 @@
     엘레나: 그럼 여쭤보세요, 압박 없이. 거절하면 존중하면 돼요.
 
 76. FRED: E se ela disser não, eu volto para os atores.
-    프레드: 그리고 거절하면 난 배우로 돌아갈 거예요.
+    프레드: 그리고 거절하면 난 배우 쓰는 걸로 돌아갈 거예요.
 
 77. HELENA: Se ela disser não, a doutora conta a história sozinha, olhando para a câmera.
     엘레나: 거절하면 박사님이 혼자서 카메라를 보며 직접 이야기하시면 돼요.
@@ -287,7 +287,7 @@
     프레드: 2번 장면: 병원에 있던 여덟 살 다비의 실제 사진. 엄마가 허락한다면요.
 
 85. FRED: Cena três: o Davi hoje, com onze anos, jogando bola e rindo.
-    프레드: 3번 장면: 오늘의 다비. 열한 살, 공을 차며 웃는 모습.
+    프레드: 3번 장면: 지금의 다비. 열한 살, 공을 차며 웃는 모습.
 
 86. HELENA: E o número?
     엘레나: 숫자는요?
@@ -331,10 +331,10 @@
 99. HELENA: E se alguém duvidar, o Davi está lá, jogando bola, e é difícil desmentir uma criança viva.
     엘레나: 그리고 누가 의심하면, 다비가 거기서 공을 차고 있어요. 살아 있는 아이를 반박하긴 어렵죠.
 
-100. FRED: Helena, eu te subestimei, porque você não é só planilha.
+100. FRED: Helena, eu te subestimei: você não é só planilha.
     프레드: 엘레나, 내가 당신을 과소평가했네요. 당신은 스프레드시트만이 아니군요.
 
-101. HELENA: Eu também te subestimei, porque você não é só música.
+101. HELENA: Eu também te subestimei: você não é só música.
     엘레나: 나도 당신을 과소평가했어요. 당신도 음악만이 아니고요.
 
 102. BIA: Lá na quebrada a gente chama isso de "o casamento do arroz com o feijão".
@@ -351,14 +351,14 @@
 
 ### O PRIMEIRO ATAQUE (첫 번째 공격)
 
-106. NELSON: Pessoal, liga a TV no canal quatro, que o Cardim estreou o horário eleitoral!
-    넬송: 다들, 4번 채널 TV 켜 봐. 카르딩이 선거 방송을 시작했어!
+106. NELSON: Pessoal, liga a TV no canal quatro, que o jornal está passando o comercial novo do Cardim!
+    넬송: 다들, 4번 채널 켜 봐. 뉴스에서 카르딩 새 광고를 틀어 주고 있어!
 
 107. RENATA: Agora? Mas ainda faltam dez dias para o horário oficial.
     헤나타: 지금요? 공식 방송까지 아직 열흘이나 남았잖아요.
 
-108. NELSON: É propaganda na internet, mas já está em todos os sites. Olha só.
-    넬송: 인터넷 광고야. 근데 벌써 모든 사이트에 깔렸어. 봐 봐.
+108. NELSON: É propaganda de internet, mas o jornal está repetindo, e já está em todos os sites. Olha só.
+    넬송: 인터넷 광고야. 근데 뉴스에서도 틀어 주고, 벌써 모든 사이트에 깔렸어. 봐 봐.
 
 109. APRESENTADOR: "São Paulo não pode parar. Não pode cair na mão de quem nunca governou."
     앵커: "상파울루는 멈출 수 없습니다. 한 번도 통치해 본 적 없는 사람의 손에 넘어가선 안 됩니다."
@@ -370,22 +370,22 @@
     비아: "한 번도 통치해 본 적 없는 사람." 이거 루시아 박사님 얘기잖아요.
 
 112. LÚCIA: Mas eu fui secretária de saúde, e do governo dele!
-    루시아: 그런데 나는 보건국장이었어요, 그것도 그 사람 정부의!
+    루시아: 그런데 저는 보건국장이었어요, 그것도 그 사람 정부의!
 
-113. HELENA: E foi demitida quando os números ficaram ruins para ele, uma parte que ele não vai contar.
-    엘레나: 그리고 숫자가 그에게 불리해지자 해임됐죠. 그 부분은 그가 절대 말하지 않을 거예요.
+113. HELENA: E foi demitida quando os números ficaram ruins para ele, e essa parte ele não vai contar.
+    엘레나: 그리고 숫자가 그 사람한테 불리해지자 해임됐죠. 그 부분은 절대 말하지 않을 거예요.
 
 114. FRED: Esse comercial é bom, muito bom, porque é simples, usa o medo e repete.
     프레드: 이 광고 잘 만들었네, 아주 잘. 단순하고, 공포를 쓰고, 반복하니까.
 
-115. NELSON: E vocês sabem quem fez? A campanha anunciou hoje o novo estrategista.
-    넬송: 누가 만들었는지 알아요? 캠프가 오늘 새 전략가를 발표했어요.
+115. NELSON: E vocês sabem quem fez? A campanha dele anunciou hoje o novo estrategista.
+    넬송: 누가 만들었는지 아시오? 그쪽 캠프가 오늘 새 전략가를 발표했소.
 
 116. HELENA: O Caio Lemos.
     엘레나: 카이우 레무스.
 
 117. NELSON: Você conhece?
-    넬송: 알아요?
+    넬송: 아는 사람이오?
 
 118. HELENA: Eu trabalhei seis anos com ele, e ele trocava os meus arquivos de madrugada.
     엘레나: 6년 같이 일했어요. 새벽에 내 파일을 바꿔치기하던 사람이에요.
