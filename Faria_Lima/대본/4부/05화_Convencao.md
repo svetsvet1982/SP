@@ -216,7 +216,7 @@
     엘레나: 대가로 교통국을 조카한테 달래요.
 
 62. LÚCIA: Transportes? Os corredores? A minha promessa número um?
-    루시아: 교통국이요? 전용차로요? 내 1번 공약이요?
+    루시아: 교통국이요? 전용차로요? 제 1번 공약이요?
 
 63. NELSON: Lúcia, é assim que funciona, e o Cardim ofereceu duas secretarias para ele.
     넬송: 루시아, 원래 그렇게 돌아가요. 카르딩은 그 사람한테 국을 두 개나 제안했다고.

@@ -367,7 +367,7 @@
 110. LÚCIA: Fechado. Então você aceita?
     루시아: 좋아요. 그럼 수락하는 거예요?
 
-111. HELENA: Aceito, como coordenadora de estratégia e de licença da Lupa, a partir de amanhã.
+111. HELENA: Aceito, como coordenadora de estratégia, de licença da Lupa, a partir de amanhã.
     엘레나: 수락해요. 루파는 휴직하고, 전략 총괄로요. 내일부터.
 
 112. LÚCIA: Obrigada, Helena, de verdade.

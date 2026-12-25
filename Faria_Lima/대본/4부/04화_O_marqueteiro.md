@@ -47,7 +47,7 @@
     비아: 이분은 뭐든 광고로 만들어요?
 
 07. FRED: Tudo, menina, porque esse é o meu trabalho. Eu fiz onze campanhas e ganhei sete.
-    프레드: 뭐든요, 아가씨. 그게 내 일이니까. 캠프를 열한 번 했고, 일곱 번 이겼죠.
+    프레드: 뭐든요, 아가씨. 그게 내 일이니까. 선거를 열한 번 치렀고, 일곱 번 이겼죠.
 
 08. HELENA: Melhor que o seu Nelson.
     엘레나: 넬송 씨보다 낫네요.
@@ -305,7 +305,7 @@
     루시아: 어떤 문장이요?
 
 91. HELENA: "Eu vou devolver o tempo das pessoas", com o corredor, a UBS e a moradia.
-    엘레나: "나는 사람들의 시간을 돌려주겠습니다." 전용차로, 보건소, 주거와 함께요.
+    엘레나: "저는 사람들의 시간을 돌려드리겠습니다." 전용차로, 보건소, 주거와 함께요.
 
 92. FRED: Sem lista, só a frase, porque em quarenta e oito segundos não cabe lista.
     프레드: 목록은 빼요, 문장만. 48초엔 목록이 안 들어가거든요.

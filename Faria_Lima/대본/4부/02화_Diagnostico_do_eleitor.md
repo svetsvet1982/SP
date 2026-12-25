@@ -144,10 +144,10 @@
     질: 그게 두 번째 적, 전략적 투표예요. 아무도 자기 표를 버리고 싶어 하지 않거든요.
 
 38. HELENA: Então temos dois problemas. Ninguém sabe quem ela é, e quem sabe acha que ela não ganha.
-    엘레나: 그럼 문제가 두 개네요. 아무도 그녀가 누군지 모르고, 아는 사람은 이길 수 없다고 생각해요.
+    엘레나: 그럼 문제가 두 개네요. 아무도 루시아가 누군지 모르고, 아는 사람은 이길 수 없다고 생각해요.
 
 39. GIL: Exato, mas tem uma coisa boa nisso tudo: quem lembra dela lembra bem, e isso conta muito.
-    질: 맞아요. 그래도 좋은 게 하나 있는데, 기억하는 사람은 좋게 기억한다는 거예요.
+    질: 맞아요. 그래도 좋은 게 하나 있는데, 기억하는 사람은 좋게 기억한다는 거예요. 그게 크게 작용하죠.
 
 40. LÚCIA: Isso é bom?
     루시아: 그게 좋은 거예요?
@@ -365,8 +365,8 @@
 109. BIA: Helena, a dona Ivone disse que só acredita se a Lúcia for na fila às seis, sem fotógrafo.
     비아: 엘레나, 이보니 아주머니가 루시아 박사님이 여섯 시에 사진사 없이 줄에 서야만 믿겠대요.
 
-110. LÚCIA: Eu vou. Amanhã, às seis.
-    루시아: 갈게요. 내일, 여섯 시에.
+110. LÚCIA: Eu vou. Segunda, às seis.
+    루시아: 갈게요. 월요일 여섯 시에.
 
 111. RENATA: Sem fotógrafo? Doutora, isso é campanha, e a gente precisa de imagem.
     헤나타: 사진사 없이요? 박사님, 이건 선거예요. 이미지가 필요하다고요.

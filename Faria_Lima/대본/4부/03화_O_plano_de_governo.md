@@ -180,7 +180,7 @@
 ### QUANTO CUSTA (얼마가 드는가)
 
 50. THIAGO: Pedi duas semanas de férias, e a Zuleica aprovou, mas o doutor Ernesto não.
-    치아구: 2주 휴가를 신청했는데, 조이레이카 여사님은 승인했고 에르네스투 박사님은 아니었어요.
+    치아구: 2주 휴가를 신청했는데, 조이레이카 여사님은 승인했지만 에르네스투 박사님이 안 해 주셨어요.
 
 51. ERNESTO: Não aprovei porque férias não resolvem conflito de interesse, só escondem.
     에르네스투: 휴가로는 이해상충이 해결되지 않으니까 승인 안 했소. 숨길 뿐이지.
@@ -373,7 +373,7 @@
     넬송: 당신들 미쳤구먼. 둘 다.
 
 113. LÚCIA: Eu também sou, Nelson, e foi por isso que eu contratei os dois.
-    루시아: 나도 그래요, 넬송. 그래서 둘 다 데려온 거예요.
+    루시아: 저도 그래요, 넬송. 그래서 둘 다 데려온 거예요.
 
 114. NELSON: E qual é a conta do Cardim, então? Ele promete metrô novo há quatro anos.
     넬송: 그럼 카르딩의 계산서는 뭐요? 4년째 새 지하철을 약속하고 있는데.

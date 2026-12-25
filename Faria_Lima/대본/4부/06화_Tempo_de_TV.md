@@ -86,7 +86,7 @@
     프레드: 컷! 다시. 읽고 계시잖아요. 눈이 왼쪽 오른쪽으로 움직이는 게 다 보여요.
 
 19. LÚCIA: Mas é para ler, porque está tudo escrito ali na minha frente.
-    루시아: 하지만 읽으라는 거잖아요. 내 앞에 다 쓰여 있는데.
+    루시아: 하지만 읽으라는 거잖아요. 제 앞에 다 쓰여 있는데.
 
 20. FRED: É para ler sem parecer que está lendo, doutora. Vamos para a tomada dois.
     프레드: 읽는 것처럼 안 보이게 읽으시라는 거예요, 박사님. 테이크 2 갑니다.
@@ -137,13 +137,13 @@
     프레드: 컷, 컷. 박사님, 이번 건 첫 번째보다 더 나빠요.
 
 36. LÚCIA: Eu sei, eu sei que está pior.
-    루시아: 알아요, 더 나빠진 거 나도 알아요.
+    루시아: 알아요, 더 나빠진 거 저도 알아요.
 
 37. FRED: Foram onze tomadas e três horas de estúdio, e não tem nada que eu possa usar.
     프레드: 테이크 열한 번에 스튜디오 세 시간인데, 쓸 수 있는 게 하나도 없어요.
 
 38. LÚCIA: Desculpa, Fred, mas eu não sou atriz.
-    루시아: 미안해요, 프레드. 하지만 나는 배우가 아니에요.
+    루시아: 미안해요, 프레드. 하지만 저는 배우가 아니에요.
 
 39. FRED: Ninguém pediu atriz! Eu pedi uma médica que falasse com naturalidade, só isso!
     프레드: 아무도 배우를 원하지 않았어요! 자연스럽게 말하는 의사를 원했을 뿐이라고요!
@@ -297,7 +297,7 @@
     루시아: 세 시간이 아니라 12분이었어요, 카치아. 그게 다비를 잃느냐, 여기 있느냐의 차이였죠.
 
 88. LÚCIA: Eu não sou atriz, eu sou médica, e naquela noite eu aprendi uma coisa.
-    루시아: 나는 배우가 아니라 의사예요. 그리고 그날 밤 하나를 배웠어요.
+    루시아: 저는 배우가 아니라 의사예요. 그리고 그날 밤 하나를 배웠어요.
 
 89. LÚCIA: Que o tempo é o bem mais precioso que a gente tem, e a cidade rouba o tempo de vocês.
     루시아: 시간이 우리가 가진 가장 소중한 것이라는 걸요. 그런데 이 도시가 여러분의 시간을 빼앗고 있어요.
@@ -306,7 +306,7 @@
     루시아: 보건소 줄에서 다섯 시간, 버스에서 여섯 시간, 창밖으로 지나가 버리는 인생 전체요.
 
 91. LÚCIA: Eu vou devolver o tempo das pessoas, com conta feita, do mesmo jeito que achei aquela cama.
-    루시아: 나는 사람들의 시간을 돌려드리겠습니다. 계산을 끝낸 채로, 그 침대를 찾았던 것처럼요.
+    루시아: 저는 사람들의 시간을 돌려드리겠습니다. 계산을 끝낸 채로, 그 침대를 찾았던 것처럼요.
 
 92. TATI: ...
     타치: ...
@@ -345,7 +345,7 @@
     엘레나: 왜요?
 
 104. FRED: É instinto de quinze anos de campanha, porque material bom sempre vira alvo.
-    프레드: 캠프 15년 차의 직감이죠. 좋은 소재는 늘 표적이 되거든요.
+    프레드: 선거판 15년 차의 직감이죠. 좋은 소재는 늘 표적이 되거든요.
 
 105. DAVI: Doutora, eu posso pedir uma coisa? A senhora assina a minha bola?
     다비: 박사님, 하나 부탁해도 돼요? 제 공에 사인해 주실래요?

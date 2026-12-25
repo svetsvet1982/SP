@@ -38,7 +38,7 @@
     헤나타: 조용, 다들 조용히 해요!
 
 03. NELSON: Já são oito eleições, e até hoje eu não aguento esse momento, nem um pouco.
-    넬송: 못 견디겠군. 선거를 여덟 번이나 치렀는데도 이 순간만큼은 못 견디겠어.
+    넬송: 선거를 여덟 번이나 치렀는데, 아직도 이 순간만큼은 조금도 못 견디겠어.
 
 04. APRESENTADOR: Em primeiro lugar aparece o prefeito Augusto Cardim, com trinta e oito por cento das intenções de voto.
     앵커: 1위는 아우구스투 카르딩 시장으로, 지지율 38%입니다.
@@ -130,7 +130,7 @@
     질: 카르딩은 비호감도가 41%인데, 루시아는 12%밖에 안 돼요.
 
 33. LÚCIA: Doze por cento não gostam de mim? Mas se ninguém nem me conhece ainda!
-    루시아: 12%가 나를 싫어한다고요? 아직 아무도 나를 모르는데요!
+    루시아: 12%가 저를 싫어한다고요? 아직 아무도 저를 모르는데요!
 
 34. GIL: Esses doze por cento não votam em mulher, em médica ou em partido pequeno, seja quem for.
     질: 그 12%는 누가 나오든 여성이나 의사나 작은 정당은 안 찍는 사람들이에요.
@@ -293,7 +293,7 @@
     비아: "버스를 타 본 적도 없다"고요? 이건 거짓말이잖아요!
 
 86. LÚCIA: Eu andei de ônibus até os trinta anos, da Vila Formosa até a faculdade, duas horas de viagem.
-    루시아: 나 서른 살까지 버스 탔어요. 빌라 포르모자에서 대학까지 두 시간씩이요.
+    루시아: 저 서른 살까지 버스 탔어요. 빌라 포르모자에서 대학까지 두 시간씩이요.
 
 87. NELSON: Isso é coisa do Caio, que pegou o nosso comercial e virou do avesso.
     넬송: 카이우 짓이야. 우리 광고를 가져다 홀랑 뒤집어 놨군.
