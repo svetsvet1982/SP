@@ -60,8 +60,8 @@
 10. NELSON: O partido mandou tudo que tinha, mas o fundo eleitoral do PRP é pequeno, porque nós somos pequenos.
     넬송: 정당은 있는 걸 다 보냈어. 하지만 PRP 선거 기금은 작아. 우리가 작으니까.
 
-11. THIAGO: E as doações?
-    치아구: 기부는요?
+11. THIAGO: E as doações? Eu respondo.
+    치아구: 기부요? 제가 말씀드리죠.
 
 12. THIAGO: Pouca coisa: duzentos mil de quarenta pessoas, e a maioria é médico amigo da Lúcia.
     치아구: 별로 없어요. 40명한테서 20만인데, 대부분 루시아 친구 의사들이에요.
@@ -119,8 +119,8 @@
 29. HELENA: E o senhor ganha o quê com isso?
     엘레나: 그럼 사장님은 그걸로 뭘 얻으세요?
 
-30. DURVAL: Por enquanto, nada. Só uma conversa depois, se ela ganhar.
-    두르바우: 지금은 아무것도. 그 사람이 이기면, 나중에 대화 한 번이면 되오.
+30. DURVAL: Por enquanto, nada. Seria só uma conversa depois, se ela ganhar.
+    두르바우: 지금은 아무것도. 박사가 이기면, 나중에 대화 한 번 하자는 거요.
 
 31. HELENA: Uma conversa sobre o quê, exatamente?
     엘레나: 정확히 무엇에 관한 대화요?
@@ -146,8 +146,8 @@
 38. DURVAL: Que palavra feia. Eu prefiro chamar de ajuda entre amigos.
     두르바우: 표현이 고약하네. 난 친구끼리 돕는 거라고 부르고 싶은데.
 
-39. HELENA: E em troca dessa ajuda, a promessa número três da conta pública fica comprometida.
-    엘레나: 그리고 그 도움의 대가로, 공개 계산서의 세 번째 공약이 흔들리게 되죠.
+39. HELENA: E, em troca dessa ajuda, a renegociação do lixo, que está na conta pública, fica comprometida.
+    엘레나: 그리고 그 도움의 대가로, 공개 계산서에 들어 있는 쓰레기 계약 재협상이 흔들리게 되죠.
 
 40. DURVAL: Ninguém precisa saber dessa troca.
     두르바우: 그 거래는 아무도 알 필요 없소.
@@ -164,7 +164,7 @@
 44. DURVAL: Assim, tão rápido, sem nem falar com a candidata?
     두르바우: 이렇게 빨리? 후보랑 상의도 안 해 보고?
 
-45. HELENA: Ela decidiu no primeiro dia, porque essa foi a minha segunda condição, e ela aceitou na hora.
+45. HELENA: Ela decidiu isso no primeiro dia: foi a minha segunda condição, e ela aceitou na hora.
     엘레나: 그분은 첫날에 이미 결정했어요. 그게 제 두 번째 조건이었고, 그분이 바로 받아들였거든요.
 
 46. DURVAL: Nelson, você me trouxe uma santa aqui para a minha suíte.
@@ -176,7 +176,7 @@
 48. DURVAL: Então eu vou ver se o Cardim também é santo. Boa noite.
     두르바우: 그럼 카르딩도 성인인지 가서 봐야겠군. 잘 가시오.
 
-49. THIAGO: Ele vai direto para o Cardim, e é hoje mesmo.
+49. THIAGO: Ele vai direto para o Cardim, hoje mesmo.
     치아구: 카르딩한테 곧장 가겠네요, 오늘 당장.
 
 50. HELENA: Que vá, porque antes lá do que aqui.
@@ -205,8 +205,8 @@
 57. NELSON: Talvez não, porque o Durval sabe fazer, e faz isso há trinta anos.
     넬송: 아마 안 걸리겠지. 두르바우는 할 줄 알거든, 30년째 해 왔으니까.
 
-58. HELENA: E sem ser pega, ela governa devendo ao Durval, com o contrato de lixo na mão dele.
-    엘레나: 안 걸리면 그분은 두르바우한테 빚진 채로 통치하게 돼요. 쓰레기 계약을 그 사람 손에 쥐여 준 채로요.
+58. HELENA: Se a gente aceitasse e ninguém pegasse, ela governaria devendo ao Durval, com o contrato de lixo na mão dele.
+    엘레나: 우리가 받아서 안 걸린다 해도, 그분은 두르바우한테 빚진 채로 통치하게 돼요. 쓰레기 계약을 그 사람 손에 쥐여 준 채로요.
 
 59. NELSON: E se ela perder, não governa nada nem ajuda ninguém! Nem a dona Cida!
     넬송: 그리고 지면 아무것도 통치 못 하고 아무도 못 도와! 도나 시다도!
@@ -277,7 +277,7 @@
 ### MUITA GENTE COM POUCO (적은 돈, 많은 사람)
 
 81. THIAGO: A página de doação está pronta, com Pix e CPF, no limite legal, e cada doação aparece no site.
-    치아구: 기부 페이지 준비됐어요. 납세번호로 픽스 송금, 법정 한도 내고요, 기부 하나하나가 사이트에 올라가요.
+    치아구: 기부 페이지 준비됐어요. 픽스로, CPF를 확인해서 법정 한도 안에서 받고, 기부 하나하나가 사이트에 올라가요.
 
 82. SIMONE: Com nome? A lei não exige mostrar o nome no site.
     시모니: 이름까지요? 법은 사이트에 이름 공개까진 요구하지 않아요.
@@ -294,13 +294,13 @@
 86. HELENA: Mas sem citar ninguém, nem o Durval, nem a palavra caixa dois.
     엘레나: 하지만 아무도 언급하지 말고요. 두르바우도, 비자금이란 말도요.
 
-87. FRED: Sem citar. Só a doutora olhando para a câmera durante trinta segundos.
+87. FRED: Sem citar. Só a doutora olhando para a câmera por trinta segundos.
     프레드: 언급 없이요. 박사님이 30초 동안 카메라를 바라보기만 하는 거예요.
 
 88. LÚCIA: E o que eu digo?
     루시아: 그럼 난 뭐라고 해요?
 
-89. HELENA: A verdade, que a campanha precisa de um milhão e meio até quinta-feira.
+89. HELENA: A verdade: que a campanha precisa de um milhão e meio até quinta-feira.
     엘레나: 진실이요. 목요일까지 캠프에 150만이 필요하다고요.
 
 90. HELENA: E que ela não aceita dinheiro com condição, venha de quem vier.
@@ -310,7 +310,7 @@
     루시아: "제 캠프엔 주인이 없습니다. 있다면, 그건 당신이 될 겁니다."
 
 92. FRED: Isso! Isso é o comercial, e ele já está escrito.
-    프레드: 그거요! 그게 광고예요. 벌써 다 쓰였네요.
+    프레드: 그거요! 그게 광고예요. 대본은 벌써 다 나왔네요.
 
 93. BIA: Eu mando para os grupos do Capão, e a minha mãe manda para as costureiras dela.
     비아: 제가 카팡 단체방에 보낼게요. 우리 엄마는 같이 일하는 재봉사들한테 보내고요.
@@ -362,14 +362,14 @@
 108. THIAGO: Um milhão e setecentos mil reais, de trinta e quatro mil pessoas, com média de cinquenta reais.
     치아구: 170만 헤알이에요. 3만 4천 명이, 평균 50헤알씩 냈어요.
 
-109. NELSON: Um milhão e setecentos... É mais do que o Durval ia dar, e em dinheiro limpo.
-    넬송: 170만이라... 두르바우가 주겠다던 것보다 많네. 그것도 깨끗한 돈으로.
+109. NELSON: Um milhão e setecentos... É mais do que a TV custa, e em dinheiro limpo.
+    넬송: 170만이라... TV 비용보다 많네. 그것도 깨끗한 돈으로.
 
 110. SIMONE: E cada real foi declarado com CPF, então não tem nenhum problema com a Justiça Eleitoral.
     시모니: 게다가 1헤알 하나하나 납세번호로 신고돼서, 선거법원과 아무 문제가 없어요.
 
 111. BIA: Muita gente com pouco. Lá na quebrada a gente chama isso de "vaquinha".
-    비아: 적은 돈, 많은 사람. 우리 동네에선 그걸 "십시일반"이라고 해요.
+    비아: 많은 사람이 조금씩. 우리 동네에선 그걸 "십시일반"이라고 해요.
 
 112. HELENA: A TV das duas últimas semanas está paga, e ainda sobrou dinheiro.
     엘레나: 마지막 2주 TV 비용은 냈고, 돈이 남기까지 했어요.
@@ -386,7 +386,7 @@
 116. HELENA: Só desta vez?
     엘레나: 이번에만요?
 
-117. NELSON: Só desta vez, e não vai se acostumar, hein.
+117. NELSON: Só desta vez, então vê se não se acostuma, hein.
     넬송: 이번에만. 그러니 익숙해지진 마시오.
 
 118. FRED: Tem notícia: o Durval apareceu ontem num jantar do Cardim, e saiu foto em coluna social.

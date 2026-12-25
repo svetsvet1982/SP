@@ -100,7 +100,7 @@
 19. NELSON: Seis pontos atrás.
     넬송: 6%포인트 뒤졌어.
 
-20. GIL: Calma, porque centro e zona oeste vêm primeiro, igual no primeiro turno.
+20. GIL: Calma, porque centro e zona oeste vêm primeiro, como no primeiro turno.
     질: 진정해요. 1차 때처럼 시내와 서부가 먼저 나오는 거예요.
 
 21. APRESENTADOR: Com quarenta por cento apurado, Cardim tem cinquenta e dois, e Lúcia, quarenta e oito.
@@ -128,7 +128,7 @@
     질: 모르겠어요. 경력 통틀어 이런 말 하는 건 처음이에요.
 
 29. BIA: Meu celular está tocando, é a dona Cida, coloca no viva-voz!
-    비아: 내 휴대폰 울려요, 도나 시다예요, 스피커폰으로 돌려요!
+    비아: 제 휴대폰 울려요, 도나 시다예요, 스피커폰으로 돌려요!
 
 30. DONA CIDA: Bia? Fala para a doutora que a Paraisópolis acabou de contar.
     도나 시다: 비아? 박사님한테 전해. 파라이조폴리스 개표 방금 끝났어.
@@ -137,7 +137,7 @@
     루시아: 도나 시다, 저예요. 얼마예요?
 
 32. DONA CIDA: Oitenta e quatro por cento, doutora, que é melhor do que no primeiro turno.
-    도나 시다: 84%야, 박사님. 1차 때보다 더 좋아.
+    도나 시다: 84%예요, 박사님. 1차 때보다 더 좋아.
 
 33. DONA CIDA: E a fila na escola foi até a esquina, cheia de gente que nunca tinha votado.
     도나 시다: 학교 앞 줄이 모퉁이까지 갔어. 투표 한 번 안 해 본 사람들로 꽉 찼지.
@@ -146,13 +146,13 @@
     루시아: 투표 안 해 본 사람들이요? 왜 이번에요?
 
 35. DONA CIDA: Porque a senhora sentou na cadeira e voltou, enquanto os outros vinte nunca voltaram.
-    도나 시다: 박사님은 그 의자에 앉았다가 다시 왔잖아. 다른 스무 명은 다시 안 왔고.
+    도나 시다: 박사님은 그 의자에 앉았다가 다시 왔잖아요. 다른 스무 명은 다시 안 왔고.
 
 36. LÚCIA: Dona Cida... eu volto depois de amanhã, ganhando ou perdendo.
     루시아: 도나 시다... 모레 다시 갈게요. 이기든 지든.
 
 37. DONA CIDA: Eu sei, e por isso votaram. Agora desliga, que eu quero ver a televisão.
-    도나 시다: 알아. 그래서 찍은 거야. 이제 끊어, 텔레비전 봐야 하니까.
+    도나 시다: 알아요. 그래서 찍은 거지. 이제 끊어요, 텔레비전 봐야 하니까.
 
 38. APRESENTADOR: Oitenta por cento apurado: Cardim, cinquenta vírgula quatro, e Lúcia, quarenta e nove vírgula seis.
     앵커: 개표율 80%, 카르딩 50.4%, 루시아 49.6%입니다.
@@ -160,7 +160,7 @@
 39. NELSON: Oito décimas, Helena, são só oito décimas de diferença.
     넬송: 0.8%포인트야, 엘레나. 차이가 겨우 0.8이라고.
 
-40. HELENA: Eu sei, seu Nelson. Respira.
+40. HELENA: Eu sei, seu Nelson. Respire.
     엘레나: 알아요, 넬송 씨. 숨 쉬세요.
 
 41. NELSON: Eu esperei quarenta anos por isso, moça, e não respiro direito há quarenta anos.
@@ -241,9 +241,9 @@
     루시아: 아직 그렇게 부르지 마요. 적어도 하루만 더 박사라고 불러 줘요.
 
 66. HELENA: Parabéns, doutora. E a senhora tremeu por dentro?
-    엘레나: 축하해요, 박사님. 속으로 떨었어요?
+    엘레나: 축하해요, 박사님. 속으로 떠셨어요?
 
-67. LÚCIA: O tempo todo, igualzinho na emergência, mas ninguém viu.
+67. LÚCIA: O tempo todo, como na emergência, mas ninguém viu.
     루시아: 내내요. 응급실에서랑 똑같이요. 그래도 아무도 못 봤죠.
 
 68. PAULA: Helena, é a Paula, e antes da festa eu tenho uma notícia.
@@ -315,10 +315,10 @@
     주란지르: 이 도시에서 제일 까다로운 감시자. 약속한 대로요.
 
 90. THIAGO: Ninguém me consultou, hein.
-    치아구: 전 의견도 안 물어봤잖아요.
+    치아구: 아무도 제 의견은 안 물어봤잖아요.
 
-91. HELENA: Agora foi. Quer?
-    엘레나: 지금 묻는 거야. 할래?
+91. HELENA: Estou consultando agora. Quer?
+    엘레나: 지금 묻는 거예요. 할래요?
 
 92. THIAGO: Seis meses, só para montar o orçamento, e depois eu volto para a Lupa.
     치아구: 6개월이요. 예산 짤 동안만이고, 그다음엔 루파로 돌아올게요.
@@ -350,7 +350,7 @@
 101. LÚCIA: E se eu precisar de uma consultora daqui a um ano, faço o quê?
     루시아: 그럼 1년 뒤에 컨설턴트가 필요하면 어떡해요?
 
-102. HELENA: Liga para a Lupa, que a Zuleica atende, e a fila de espera é de duas semanas.
+102. HELENA: Ligue para a Lupa, que a Zuleica atende, e a fila de espera é de duas semanas.
     엘레나: 루파에 전화하세요. 조이레이카가 받을 거고, 대기는 2주예요.
 
 103. ZULEICA: São três semanas para prefeita, para não parecer favor.

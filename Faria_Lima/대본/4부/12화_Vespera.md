@@ -67,14 +67,14 @@
 12. NELSON: Justamente a base do Jurandir, que foi para o Cardim.
     넬송: 하필 카르딩한테 간 주란지르의 지지 기반이군.
 
-13. THIAGO: A gente nem sabe se ele foi mesmo, porque ele nunca respondeu a nossa proposta.
+13. THIAGO: A gente nem sabe se ele foi mesmo, porque ele nunca respondeu à nossa proposta.
     치아구: 간 건지도 몰라요. 그분은 우리 제안에 한 번도 답하지 않았잖아요.
 
 14. NELSON: Silêncio de deputado é resposta, meu rapaz, e sempre foi assim.
     넬송: 의원의 침묵은 대답이야, 젊은이. 늘 그래 왔어.
 
-15. LÚCIA: Então eu vou passar os três dias na zona leste, e vou de ônibus.
-    루시아: 그럼 사흘 내내 동부에서 지낼게요. 버스 타고 가고요.
+15. LÚCIA: Então eu vou passar os três dias na zona leste, de ônibus, ainda que percamos tempo no trânsito.
+    루시아: 그럼 사흘 내내 동부에서 지낼게요. 길에서 시간을 버리더라도 버스로 다니고요.
 
 ### O DEPUTADO VOLTA (의원이 돌아오다)
 
@@ -94,7 +94,7 @@
     엘레나: 좋은 아침이에요, 의원님. 드디어 답을 주러 오셨어요?
 
 21. JURANDIR: Vim, e trouxe câmera para que ninguém tenha dúvida do que eu vou dizer.
-    주란지르: 왔소. 내가 할 말에 아무도 의심이 없도록 카메라도 데려왔지.
+    주란지르: 왔소. 내가 할 말에 아무도 의심이 없도록 카메라까지 불렀지.
 
 22. JURANDIR: O PTB anuncia hoje, publicamente, o apoio à doutora Lúcia Arantes para prefeita de São Paulo.
     주란지르: PTB는 오늘 상파울루 시장 후보 루시아 아란치스 박사 지지를 공식 선언합니다.
@@ -103,7 +103,7 @@
     넬송: 뭐라고?
 
 24. JURANDIR: Sem cargo. Sem secretaria. Sem condição nenhuma.
-    주란지르: 자리 없이. 국 없이. 아무 조건 없이.
+    주란지르: 자리 없이. 국장 자리 없이. 아무 조건 없이.
 
 25. LÚCIA: Sem condição nenhuma? E por que, deputado, se todo mundo pede alguma coisa?
     루시아: 아무 조건 없이요? 왜요, 의원님? 다들 뭔가를 요구하잖아요.
@@ -120,7 +120,7 @@
 29. HELENA: E o que eles disseram?
     엘레나: 그분들이 뭐라고 했어요?
 
-30. JURANDIR: Uma senhora levantou e perguntou: "O sobrinho dá emprego para o meu neto?"
+30. JURANDIR: Uma senhora se levantou e perguntou: "O sobrinho dá emprego para o meu neto?"
     주란지르: 한 할머니가 일어나서 묻더군. "조카가 내 손자한테 일자리를 주나?"
 
 31. JURANDIR: E eu não soube responder, o que foi a primeira vez em trinta anos de política.
@@ -194,8 +194,8 @@
 53. NELSON: Atrás, a gente está atrás de novo.
     넬송: 뒤져 있어. 우리가 뒤져 있다고.
 
-54. THIAGO: Calma, porque antes de entrar em pânico a gente precisa saber quais urnas foram apuradas primeiro.
-    치아구: 진정해요. 겁먹기 전에 어느 투표함이 먼저 개표됐는지부터 알아야 해요.
+54. THIAGO: Calma, até as oito teremos apurado tudo, mas antes a gente precisa saber quais urnas vieram primeiro.
+    치아구: 진정해요. 여덟 시면 다 개표돼 있을 거예요. 그 전에 어느 투표함이 먼저 개표됐는지부터 알아야 해요.
 
 55. GIL: Centro e zona oeste, onde o Teles é forte, porque a periferia sempre vem depois.
     질: 시내와 서부요, 텔리스가 강한 곳. 변두리는 늘 나중에 오거든요.
@@ -227,11 +227,11 @@
 64. LÚCIA: Helena, eu não consigo olhar.
     루시아: 엘레나, 못 보겠어요.
 
-65. HELENA: Então não olha, só respira. A senhora mesma me ensinou que médico treme por dentro.
+65. HELENA: Então não olhe, só respire. A senhora mesma me ensinou que médico treme por dentro.
     엘레나: 그럼 보지 말고 숨만 쉬세요. 의사는 속으로 떤다고 박사님이 직접 가르쳐 주셨잖아요.
 
 66. BIA: O meu celular está tocando, e é a dona Cida.
-    비아: 내 휴대폰이 울려요, 도나 시다예요.
+    비아: 제 휴대폰이 울려요, 도나 시다예요.
 
 67. BIA: Ela diz que as urnas da Paraisópolis acabaram de fechar a contagem.
     비아: 파라이조폴리스 투표함 집계가 방금 끝났대요.

@@ -76,7 +76,7 @@
     비아: 3%포인트요. 그것도 전부 거짓말 하나 때문에.
 
 14. HELENA: É por isso que funciona: é meia verdade, e meia verdade é a mentira mais forte que existe.
-    엘레나: 그래서 먹히는 거야. 반쪽짜리 진실이거든. 반쪽 진실이야말로 가장 강한 거짓말이야.
+    엘레나: 그래서 먹히는 거예요. 반쪽짜리 진실이거든요. 반쪽 진실이야말로 가장 강한 거짓말이에요.
 
 15. NELSON: E o alvo não é a Lúcia, moça. O alvo é você.
     넬송: 그리고 표적은 루시아가 아니야, 아가씨. 당신이지.
@@ -90,10 +90,10 @@
     치아구: 문제는 캠프가 당신 얘기만 하고 있다는 거예요. 보건도 교통도 아니고요.
 
 18. HELENA: Exato. Eu virei o assunto, e um risco pessoal virou risco da organização inteira.
-    엘레나: 맞아. 내가 화제가 됐어. 개인 리스크가 조직 전체의 리스크가 된 거지.
+    엘레나: 맞아요. 제가 화제가 됐어요. 개인 리스크가 조직 전체의 리스크가 된 거죠.
 
 19. HELENA: E um risco desse tamanho a gente isola, cortando a fonte antes que se espalhe.
-    엘레나: 그리고 이 정도 리스크는 번지기 전에 원인을 잘라서 격리해야 해.
+    엘레나: 그리고 이 정도 리스크는 번지기 전에 원인을 잘라서 격리해야 해요.
 
 20. BIA: Helena, não. Não fala isso.
     비아: 엘레나, 안 돼요. 그 말 하지 마요.
@@ -114,7 +114,7 @@
     루시아: 당신이 지금 나가면 카르딩이 이야기를 가져가요. 다들 그러겠죠. "봤죠? 유죄였잖아요."
 
 26. LÚCIA: E eu viro a candidata que abandona as pessoas quando a situação aperta.
-    루시아: 그리고 저는 상황이 어려워지면 사람을 버리는 후보가 되고요.
+    루시아: 그리고 나는 상황이 어려워지면 사람을 버리는 후보가 되고요.
 
 27. NELSON: Ela tem razão, Helena, porque saída em segundo turno é confissão, e o eleitor lê assim.
     넬송: 박사 말이 맞아, 엘레나. 결선 중에 나가는 건 자백이고, 유권자는 그렇게 읽어.
@@ -123,7 +123,7 @@
     엘레나: 넬송 씨, 정치에선 대체 불가능한 사람은 없다고 늘 그러셨잖아요.
 
 29. NELSON: E é verdade, mas você não é uma pessoa qualquer aqui. Você é a regra.
-    넬송: 맞는 말이지. 하지만 여기서 당신은 그냥 사람이 아니야. 당신은 원칙이야.
+    넬송: 맞는 말이지. 하지만 여기서 당신은 아무나가 아니야. 당신이 원칙이야.
 
 30. NELSON: E se a regra sai, a nossa campanha fica igualzinha à deles.
     넬송: 그리고 원칙이 나가면 우리 캠프는 저쪽이랑 똑같아져.
@@ -137,7 +137,7 @@
 33. LÚCIA: Viu? Se você sai, sai todo mundo atrás, e esse é o seu risco de verdade.
     루시아: 봤죠? 당신이 나가면 다들 따라 나가요. 그게 당신의 진짜 리스크예요.
 
-34. HELENA: Então o que a gente faz? Fica parada apanhando?
+34. HELENA: Então o que a gente faz? Fica parado apanhando?
     엘레나: 그럼 어떻게 해요? 가만히 서서 맞고만 있어요?
 
 35. THIAGO: Não, a gente responde com documento, como sempre fez.
@@ -268,11 +268,11 @@
 76. HELENA: E é para você saber que acabou, que a ameaça do áudio acabou aqui.
     엘레나: 그리고 네가 알았으면 해. 끝났다는 걸. 음성 파일 협박은 여기서 끝났어.
 
-77. CAIO: Você vai perder, Helena, porque sete pontos não se tiram em uma semana.
-    카이우: 넌 질 거야, 엘레나. 일주일 안에 7%포인트는 못 뒤집으니까.
+77. CAIO: Você vai perder, Helena, porque dez pontos não se tiram em uma semana.
+    카이우: 넌 질 거야, 엘레나. 일주일 안에 10%포인트는 못 뒤집으니까.
 
-78. HELENA: Pode ser, mas eu perco sem ter tomado esse café. Paga o seu.
-    엘레나: 그럴 수도. 하지만 질 때 지더라도 이 커피는 안 마신 채로 질 거야. 네 건 네가 내.
+78. HELENA: Pode ser, mas eu perco sem ter aceitado o seu café. Paga o seu.
+    엘레나: 그럴 수도. 하지만 지더라도 네 커피는 안 받고 질 거야. 네 건 네가 내.
 
 79. GARÇOM: Moça, e o pão na chapa?
     웨이터: 아가씨, 버터 토스트는요?
@@ -340,7 +340,7 @@
     카르딩: 저는... 그런 암시에는 대답하지 않겠습니다.
 
 100. MEDIADOR: Tempo esgotado.
-    사회자: 시간이 끝났습니다.
+    사회자: 시간 종료입니다.
 
 101. FRED: "Eu não vou responder." Ele disse isso ao vivo, em rede nacional!
     프레드: "대답하지 않겠다." 그걸 전국 생방송에서 말했어요!
@@ -355,7 +355,7 @@
     비아: 엘레나, 울어요?
 
 105. HELENA: Não, é o ar-condicionado do estúdio, que é forte demais.
-    엘레나: 아니. 스튜디오 에어컨 때문이야. 너무 세거든.
+    엘레나: 아니에요. 스튜디오 에어컨 때문이에요. 너무 세거든요.
 
 ### A MATÉRIA (보도)
 
@@ -371,7 +371,7 @@
 109. PAULA: E a agência recebe ordem de uma pessoa só, que é Caio Lemos.
     파울라: 그리고 그 대행사는 딱 한 사람한테서 지시를 받아요. 카이우 레무스요.
 
-110. NELSON: É o fim de linha para ele.
+110. NELSON: É o fim da linha para ele.
     넬송: 그 친구는 끝이군.
 
 111. RENATA: Saiu nota da campanha do Cardim: "Caio Lemos deixa a coordenação por motivos pessoais."
@@ -393,7 +393,7 @@
     비아: 답장할 거예요?
 
 117. HELENA: Não, mas ele tem razão numa coisa: a gente era parecido.
-    엘레나: 아니. 하지만 한 가지는 맞는 말이야. 우린 닮았었지.
+    엘레나: 아니요. 하지만 한 가지는 맞는 말이에요. 우린 닮았었죠.
 
 118. HELENA: A diferença é uma escolha que se faz todo dia, num café, numa padaria qualquer.
     엘레나: 차이는 매일 하는 선택 하나야. 커피 한 잔, 어느 빵집에서든.
@@ -402,7 +402,7 @@
     질: 마지막 조사에서 카르딩 48%, 루시아 47%예요. 오차범위 안이에요.
 
 120. HELENA: Domingo tem café às oito e meia, e depois disso ninguém respira.
-    엘레나: 일요일엔 여덟 시 반에 커피, 그다음엔 아무도 숨 쉬지 마.
+    엘레나: 일요일엔 여덟 시 반에 커피예요. 그다음엔 다들 숨죽이는 거고요.
 
 ---
 

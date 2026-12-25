@@ -100,7 +100,7 @@
 23. DONA CIDA: O caminhão de som, que aparece de quatro em quatro anos e depois some.
     도나 시다: 확성기 트럭이요. 4년마다 나타났다가 사라지는 거.
 
-24. LÚCIA: Eu não vim prometer tudo, dona Cida. Eu tenho só três propostas, e posso explicar cada uma?
+24. LÚCIA: Eu não vim prometer tudo, dona Cida. Tenho só três propostas. Posso explicar cada uma?
     루시아: 저는 다 약속하러 온 게 아니에요, 도나 시다. 공약이 딱 세 개 있는데, 하나씩 설명해도 될까요?
 
 25. DONA CIDA: Pode, mas rápido, que eu tenho feijão no fogo.
@@ -169,8 +169,8 @@
 46. DONA CIDA: Acontece toda semana, doutora. Toda semana.
     도나 시다: 매주 일어나요, 박사님. 매주.
 
-47. HELENA: Dona Cida, quem é que entende de ônibus aqui, de verdade, por dentro?
-    엘레나: 도나 시다, 여기서 버스를 진짜로, 속속들이 아는 사람은 누구예요?
+47. HELENA: Dona Cida, será que a senhora podia me dizer quem entende de ônibus aqui, de verdade, por dentro?
+    엘레나: 도나 시다, 여기서 버스를 진짜로, 속속들이 아는 사람이 누군지 좀 알려 주실 수 있을까요?
 
 48. DONA CIDA: O Raimundo, que é motorista da linha que termina aqui e tem vinte e cinco anos de volante.
     도나 시다: 하이문두요. 여기서 끝나는 노선 기사인데, 운전대 잡은 지 25년 됐어요.
@@ -178,13 +178,13 @@
 49. BIA: E onde ele está agora?
     비아: 그분은 지금 어디 계세요?
 
-50. DONA CIDA: No ponto final, lá embaixo, onde às quatro ele faz a pausa do almoço, sempre atrasado.
+50. DONA CIDA: No ponto final, lá embaixo, onde ele para às quatro para um almoço sempre atrasado.
     도나 시다: 저 아래 종점에요. 네 시에 거기서 점심 쉬는 시간을 갖는데, 늘 늦은 점심이지.
 
 ### O PONTO FINAL (종점)
 
 51. RAIMUNDO: A senhora é a candidata do bilhete de estudante?
-    하이문두: 당신이 그 학생 교통카드 후보요?
+    하이문두: 댁이 그 학생 교통카드 후보요?
 
 52. LÚCIA: Sou eu, sim. O senhor chegou a ver o debate?
     루시아: 네, 저예요. 토론 보셨어요?
@@ -293,13 +293,13 @@
 86. DONA CIDA: Razão em quê?
     도나 시다: 뭐가 맞았는데요?
 
-87. LÚCIA: Uma UBS de vinte e quatro horas sem ônibus não serve para vocês, por mais moderna que seja.
-    루시아: 버스 없는 24시간 보건소는 아무리 최신식이어도 여러분께 쓸모가 없어요.
+87. LÚCIA: Mesmo que a UBS abra vinte e quatro horas, sem ônibus ela não serve para vocês, por mais moderna que seja.
+    루시아: 보건소가 24시간 문을 연다 해도, 버스가 없으면 아무리 최신식이어도 여러분께 쓸모가 없어요.
 
 88. LÚCIA: Então a proposta mudou, e cada UBS vai ter a sua própria linha noturna de micro-ônibus.
     루시아: 그래서 공약을 바꿨어요. 보건소마다 마이크로버스 심야 노선이 하나씩 생겨요.
 
-89. LÚCIA: Ela vai passar a cada meia hora, da meia-noite às seis, entrando dentro da comunidade.
+89. LÚCIA: Ela vai passar a cada meia hora, da meia-noite às seis, e vai entrar na comunidade.
     루시아: 30분마다, 자정부터 여섯 시까지 다니고, 동네 안으로 들어와요.
 
 90. DONA CIDA: Dentro da comunidade? E micro-ônibus lá entra em viela?
@@ -311,7 +311,7 @@
 92. ELEITORA: Cinco minutos, em vez de uma hora com o menino no colo?
     여성 유권자: 애를 안고 한 시간 대신에 5분이요?
 
-93. LÚCIA: Cinco minutos. A conta já está feita e cabe no orçamento, e hoje mesmo vai para o site.
+93. LÚCIA: Cinco minutos. A conta já está feita, cabe no orçamento e hoje mesmo vai para o site.
     루시아: 5분이요. 계산은 이미 끝났고 예산 안에 들어가요. 오늘 바로 사이트에 올라갈 거예요.
 
 94. DONA CIDA: Hoje?
@@ -321,10 +321,10 @@
     루시아: 오늘요. 파라이조폴리스 이름을 넣어서요. 아이디어가 여기서 나왔으니까요.
 
 96. ELEITOR: E quem garante que isso não é só mais uma promessa?
-    유권자: 그게 또 하나의 약속일 뿐이 아니란 걸 누가 보장해요?
+    유권자: 그게 그냥 또 하나의 약속이 아니라는 걸 누가 보장해요?
 
-97. LÚCIA: Ninguém garante, mas a conta é pública, e se eu não cumprir, vocês vão saber exatamente o quê.
-    루시아: 아무도 보장 못 해요. 하지만 계산서는 공개돼 있으니, 제가 안 지키면 여러분은 정확히 뭘 안 지켰는지 알게 돼요.
+97. LÚCIA: Ninguém garante, mas a conta é pública, e se eu não cumprir, vocês vão saber exatamente o que ficou faltando.
+    루시아: 아무도 보장 못 해요. 하지만 계산서는 공개돼 있으니, 제가 안 지키면 여러분은 정확히 뭐가 빠졌는지 알게 돼요.
 
 98. DONA CIDA: Doutora, me dá esse caderno aí da sua assessora.
     도나 시다: 박사님, 보좌관 그 공책 좀 줘 봐요.
@@ -342,7 +342,7 @@
     루시아: 적어 둬요, 헤나타. 도나 시다 전화번호를 공책 맨 첫 장에요.
 
 103. DONA CIDA: Trinta anos, e é a primeira vez que um político anota o que a gente fala.
-    도나 시다: 30년 만에, 정치인이 우리 하는 말을 받아 적는 건 처음이네.
+    도나 시다: 30년 동안 정치인이 우리 말을 받아 적는 건 처음이네.
 
 104. HELENA: Ela não é política, dona Cida, ela é médica, e médica anota tudo.
     엘레나: 그분은 정치인이 아니에요, 도나 시다. 의사예요. 의사는 다 적어요.
@@ -391,7 +391,7 @@
 118. HELENA: Por quê?
     엘레나: 왜요?
 
-119. RENATA: Ele diz que acabou o dinheiro e que a TV da última semana está sem pagamento.
+119. RENATA: Ele diz que acabou o dinheiro e que a TV da última semana ainda não foi paga.
     헤나타: 돈이 바닥났대요. 마지막 주 TV 비용을 아직 못 냈대요.
 
 120. LÚCIA: Sem dinheiro? A gente está subindo nas pesquisas e não tem dinheiro?
