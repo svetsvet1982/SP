@@ -78,7 +78,7 @@
     레오나르두: 엘레나 두아르치. 호드리구가 당신 칭찬을 많이 해요, 알아요?
 
 17. HELENA: Obrigada. Ele também fala muito bem do senhor.
-    엘레나: 감사합니다. 그분도 당신 칭찬을 많이 하세요.
+    엘레나: 감사합니다. 호드리구도 레오나르두 씨 칭찬을 많이 해요.
 
 18. LEONARDO: Somos amigos desde a faculdade, e lá se vão trinta e cinco anos.
     레오나르두: 우린 대학 때부터 친구예요. 벌써 35년이 됐네요.
@@ -221,7 +221,7 @@
     비아: 여기 운전기사예요?
 
 64. JUNIOR: Há quinze anos, mas hoje estou parado, igual ao meu caminhão.
-    주니오르: 15년째요. 근데 오늘은 내 트럭처럼 서 있지만요.
+    주니오르: 15년째요. 근데 오늘은 내 트럭처럼 서 있어요.
 
 65. BIA: Por que parado? É a tal manutenção preventiva?
     비아: 왜 서 있어요? 그 예방 정비라는 거예요?
@@ -266,7 +266,7 @@
     주니오르: 아가씨, 안 그런 사람이 어디 있어요? 올해만 벌써 기사 서른 명을 잘랐어요.
 
 79. BIA: Obrigada pela sinceridade, Junior, e pode ficar tranquilo, porque ninguém vai saber que foi você.
-    비아: 솔직하게 말해 줘서 고마워요, 주니오르. 걱정 마요, 당신이 말한 건 아무도 모를 거예요.
+    비아: 솔직하게 말해 줘서 고마워요, 주니오르. 걱정 마요, 주니오르가 말한 건 아무도 모를 거예요.
 
 80. JUNIOR: Tanto faz, porque se o fundo comprar, eles vão saber de tudo mesmo.
     주니오르: 상관없어요. 펀드가 사면 어차피 다 알게 될 텐데요.
@@ -306,7 +306,7 @@
 91. HELENA: Cadê o resto dos documentos? O senhor sabe que a gente não consegue trabalhar sem eles.
     엘레나: 나머지 서류는 어디 있나요? 그게 없으면 저희가 일을 못 한다는 거 아시잖아요.
 
-92. RICARDO: Calma, moça, porque due diligence não é investigação de polícia.
+92. RICARDO: Calma, moça, que due diligence não é investigação de polícia.
     히카르두: 진정해요, 아가씨. 실사가 경찰 수사는 아니잖아요.
 
 93. HELENA: Não é, mas sem documentos não existe due diligence nenhuma.
@@ -333,16 +333,16 @@
 100. HELENA: Senhor Ricardo, onde está o balanço deste ano?
     엘레나: 히카르두 씨, 올해 재무제표는 어디 있나요?
 
-101. RICARDO: Ainda não fechou, já que o contador está de férias, você entende.
-    히카르두: 아직 마감 안 됐어요. 회계사가 휴가 중이라서요, 이해하시죠.
+101. RICARDO: Ainda não fechou, porque o contador está de férias, sabe como é.
+    히카르두: 아직 마감 안 됐어요. 회계사가 휴가 중이라서요, 아시잖아요.
 
-102. THIAGO: Se o maior cliente saiu em janeiro, o EBITDA deste ano deve ser muito menor.
-    치아구: 최대 고객이 1월에 떠났다면, 올해 EBITDA는 훨씬 작을 거예요.
+102. THIAGO: Se o maior cliente saiu no começo do ano, o EBITDA deste ano deve ser muito menor.
+    치아구: 최대 고객이 연초에 떠났다면, 올해 EBITDA는 훨씬 작을 거예요.
 
 103. RICARDO: Quem disse que o cliente saiu?
     히카르두: 고객이 떠났다고 누가 그래요?
 
-104. HELENA: O pátio disse, senhor Ricardo, porque cento e poucos caminhões parados falam muito mais alto que balanço.
+104. HELENA: O pátio disse, senhor Ricardo, porque cento e poucos caminhões parados falam muito mais alto que qualquer balanço.
     엘레나: 차고가 말해 줬어요, 히카르두 씨. 서 있는 트럭 백여 대는 재무제표보다 훨씬 크게 말하거든요.
 
 105. RICARDO: Eu vou ligar para o Leonardo, porque vocês estão atrapalhando o negócio.
@@ -354,7 +354,7 @@
     호드리구: 엘레나, 히카르두가 레오나르두한테 전화했고, 레오나르두가 나한테 전화했어요.
 
 107. HELENA: Imaginei. Ele não quer mostrar os documentos, Rodrigo, e isso, por si só, já diz muita coisa.
-    엘레나: 그럴 줄 알았어요. 그 사람 서류를 안 보여 주려고 해요, 호드리구. 그 자체만으로도 많은 걸 말해 주죠.
+    엘레나: 그럴 줄 알았어요. 그 사람이 서류를 안 보여 주려고 해요, 호드리구. 그 자체만으로도 많은 걸 말해 주죠.
 
 108. RODRIGO: Seja mais diplomática, porque é um processo de venda, não um interrogatório.
     호드리구: 좀 더 외교적으로 해요. 매각 절차지, 심문이 아니잖아요.
@@ -365,8 +365,8 @@
 110. RODRIGO: Muita gente já trabalhou com a VLA, Helena. Foque no trabalho.
     호드리구: VLA랑 일해 본 사람은 많아요, 엘레나. 일에 집중해요.
 
-111. BIA: Helena, Thiago, eu contei os caminhões que estão no pátio, um por um.
-    비아: 엘레나, 치아구, 제가 차고에 있는 트럭을 한 대 한 대 셌어요.
+111. BIA: Helena, Thiago, eu contei os caminhões da TransVale, um por um.
+    비아: 엘레나, 치아구, 제가 TransVale 트럭을 한 대 한 대 셌어요.
 
 112. THIAGO: Contou? Como?
     치아구: 셌다고요? 어떻게요?

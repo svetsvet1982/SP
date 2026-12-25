@@ -26,7 +26,7 @@
 ### UM CLIENTE PEQUENO (작은 고객)
 
 01. RODRIGO: Helena, tenho um projeto novo para a sua equipe, e acho que vocês vão gostar dele.
-    호드리구: 엘레나, 당신 팀에 줄 새 프로젝트가 있는데, 다들 마음에 들 것 같아요.
+    호드리구: 엘레나, 팀에 맡길 새 프로젝트가 있는데, 다들 마음에 들 것 같아요.
 
 02. HELENA: Logo depois do Bom Preço? Que bom, a equipe está animada. Qual é o cliente?
     엘레나: 봉 프레수 끝나자마자요? 좋네요, 팀 분위기도 좋거든요. 고객이 누군데요?
@@ -61,7 +61,7 @@
 12. BIA: Bom Retiro? Eu nunca fui lá, acredita?
     비아: 봉헤치루요? 저 한 번도 안 가 봤어요, 믿어지세요?
 
-13. THIAGO: Nunca? Mas fica a só vinte minutos daqui de metrô, Bia.
+13. THIAGO: Nunca? Mas fica só a vinte minutos daqui de metrô, Bia.
     치아구: 한 번도요? 여기서 지하철로 겨우 20분인데요, 비아.
 
 14. BIA: Daqui, sim, mas do Capão fica a duas horas, porque tudo fica a duas horas do Capão.
@@ -136,7 +136,7 @@
     김 여사: 지금은 가게 세 개에, 재봉사 마흔 명이 일하는 공방 하나.
 
 37. HELENA: E quem compra as suas roupas, dona Kim? Quem é que sustenta o negócio?
-    엘레나: 그럼 누가 여사님 옷을 사요, 김 여사님? 누가 이 사업을 먹여 살리나요?
+    엘레나: 그럼 옷은 누가 사 가요, 김 여사님? 누가 이 사업을 먹여 살리나요?
 
 38. KIM: Lojistas, gente que tem loja no interior, no Nordeste e no Sul.
     김 여사: 소매상들이요. 내륙이나 북동부, 남부에 가게 가진 사람들.
@@ -144,7 +144,7 @@
 39. DANIEL: E é exatamente esse o problema, mãe, e a senhora sabe disso.
     다니엘: 바로 그게 문제예요, 엄마. 엄마도 알잖아요.
 
-40. KIM: Problema? Esses clientes pagaram a sua faculdade, Daniel, cada semestre dela.
+40. KIM: Problema? Esses clientes pagaram a sua faculdade, Daniel, semestre por semestre.
     김 여사: 문제라고? 그 손님들이 네 대학 등록금 냈어, 다니엘. 한 학기도 빠짐없이.
 
 41. DANIEL: Eu sei, mãe, mas eles estão vindo cada vez menos, e isso não é culpa de ninguém.
@@ -200,7 +200,7 @@
 57. THIAGO: Ótimo. Com isso, eu consigo separar os clientes em grupos.
     치아구: 좋아요. 이걸로 고객을 그룹으로 나눌 수 있어요.
 
-58. THIAGO: Eu separo pelo jeito que eles compram, e isso se chama segmentação.
+58. THIAGO: Eu agrupo pelo jeito que eles compram, e isso se chama segmentação.
     치아구: 사는 방식에 따라 나누는 건데, 그걸 세분화라고 해요.
 
 59. THIAGO: O primeiro grupo é quem vem de excursão, que compra muito, mas poucas vezes no ano.
@@ -221,7 +221,7 @@
 64. THIAGO: Esse grupo cresceu quarenta por cento, e o mais importante é que compra todo mês.
     치아구: 이 그룹은 40% 늘었어요. 더 중요한 건 매달 산다는 거예요.
 
-65. DANIEL: Sério, mãe? Você nunca me contou isso, nem uma vez.
+65. DANIEL: Sério, mãe? A senhora nunca me contou isso, nem uma vez.
     다니엘: 정말요, 엄마? 한 번도 말 안 했잖아요, 단 한 번도.
 
 66. KIM: Você nunca perguntou, porque você só fala de Instagram.
@@ -230,7 +230,7 @@
 67. THIAGO: O terceiro grupo é o consumidor final, gente que compra uma ou duas peças de cada vez.
     치아구: 세 번째 그룹은 최종 소비자예요. 한 번에 한두 벌씩 사는 사람들이요.
 
-68. THIAGO: Hoje ele representa só oito por cento da venda, e a margem ainda é baixa.
+68. THIAGO: Hoje ele representa só oito por cento das vendas, e a margem ainda é baixa.
     치아구: 지금은 매출의 8%뿐이고, 이익률도 낮아요.
 
 69. DANIEL: Mas pode crescer! Online, ele pode crescer muito, e rápido!
@@ -381,7 +381,7 @@
 116. KIM: Nome, cidade, telefone, aniversário e o que cada um gosta de comprar.
     김 여사: 이름, 도시, 전화번호, 생일, 그리고 각자 뭘 사기 좋아하는지.
 
-117. DANIEL: Mãe, isso nem eu nunca vi, e olha que eu cresci dentro desta loja.
+117. DANIEL: Mãe, nem eu conhecia isso, e olha que eu cresci dentro desta loja.
     다니엘: 엄마, 그건 나도 한 번도 못 봤어요. 이 가게에서 자랐는데도요.
 
 118. KIM: Ainda não é hora. Primeiro, vocês provam que merecem.
@@ -390,7 +390,7 @@
 119. THIAGO: Helena, esse caderno vale mais que qualquer site que o Daniel possa construir.
     치아구: 엘레나, 저 공책은 다니엘이 만들 수 있는 어떤 사이트보다 더 가치 있어요.
 
-120. HELENA: Eu sei, e ela também sabe, e é justamente por isso que ainda não mostra.
+120. HELENA: Eu sei, e ela também sabe. É justamente por isso que ela ainda não mostrou.
     엘레나: 알아요. 그리고 저분도 알아요. 바로 그래서 아직 안 보여 주시는 거고요.
 
 ---

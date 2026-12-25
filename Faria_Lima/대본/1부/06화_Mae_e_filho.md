@@ -49,14 +49,14 @@
 08. DANIEL: Mãe, eu ia contar pra senhora hoje mesmo, eu juro.
     다니엘: 엄마, 오늘 바로 말하려고 했어요, 진짜예요.
 
-09. KIM: Ia contar depois de assinar, e isso não é contar, é avisar.
+09. KIM: Ia contar depois de assinar, e isso não é perguntar, é avisar.
     김 여사: 서명하고 나서 말하려고 했겠지. 그건 상의가 아니라 통보야.
 
 10. DANIEL: Se eu perguntasse antes, a senhora ia dizer não, como sempre diz.
     다니엘: 먼저 물어봤으면 엄마는 안 된다고 했을 거잖아요. 늘 그렇듯이.
 
-11. KIM: Então você decidiu sozinho, igualzinho ao que o seu pai fazia.
-    김 여사: 그래서 혼자 결정했구나. 네 아빠가 하던 것하고 똑같이.
+11. KIM: Então você decidiu sozinho, igualzinho ao seu pai.
+    김 여사: 그래서 혼자 결정했구나. 네 아빠랑 똑같이.
 
 12. DANIEL: Não fala do pai agora, mãe.
     다니엘: 지금 아빠 얘기는 하지 마요, 엄마.
@@ -72,7 +72,7 @@
 
 ### O LADO DO FILHO (아들의 입장)
 
-16. DANIEL: Desculpa a cena lá dentro, mas lá em casa é sempre assim.
+16. DANIEL: Desculpa a cena lá dentro, é que lá em casa é sempre assim.
     다니엘: 안에서 소란 피워서 죄송해요. 우리 집은 늘 이래요.
 
 17. HELENA: Não precisa pedir desculpa, porque família que briga é família que se importa.
@@ -91,7 +91,7 @@
     다니엘: 아무것도요. 제 직함은 이사지만, 진짜 결정하는 사람은 엄마예요.
 
 22. HELENA: E o contrato foi um jeito de mostrar que você também manda, não foi?
-    엘레나: 그리고 그 계약은 당신도 결정한다는 걸 보여 주는 방법이었고요, 그렇죠?
+    엘레나: 그리고 그 계약은 다니엘도 결정할 수 있다는 걸 보여 주는 방법이었고요, 그렇죠?
 
 23. DANIEL: Talvez. Eu não pensei assim na hora, mas talvez tenha sido isso.
     다니엘: 그럴지도요. 그땐 그렇게 생각 안 했지만, 그랬을지도 모르겠네요.
@@ -102,14 +102,14 @@
 25. DANIEL: Pode. Vai, fala logo que eu errei.
     다니엘: 해요. 어서, 내가 틀렸다고 빨리 말해요.
 
-26. THIAGO: Você não errou tudo, porque o contrato tem cancelamento grátis em trinta dias.
+26. THIAGO: Você não errou tudo, porque o contrato tem cancelamento grátis em até trinta dias.
     치아구: 다 틀린 건 아니에요. 계약서에 30일 안에는 무료로 해지할 수 있다고 돼 있거든요.
 
 27. DANIEL: Sério? Eu nem li essa parte quando assinei.
     다니엘: 정말요? 서명할 때 그 부분은 읽지도 않았어요.
 
 28. THIAGO: Ninguém lê, mas é essa cláusula que salva você agora.
-    치아구: 아무도 안 읽죠. 하지만 지금 당신을 살려 주는 게 바로 그 조항이에요.
+    치아구: 아무도 안 읽죠. 하지만 지금 다니엘을 살려 주는 게 바로 그 조항이에요.
 
 29. HELENA: Bia, você lembra do mapa de stakeholders que a gente estudou?
     엘레나: 비아, 우리가 공부했던 이해관계자 지도 기억나요?
@@ -194,14 +194,14 @@
 55. HELENA: Ele trabalhava aqui com a senhora?
     엘레나: 남편분도 여기서 같이 일하셨어요?
 
-56. KIM: Ele vendia e eu costurava. Foram trinta anos assim.
-    김 여사: 그이는 팔고, 나는 꿰맸어요. 30년을 그렇게 했지.
+56. KIM: Ele vendia e eu costurava. Foram quase trinta anos assim.
+    김 여사: 그이는 팔고, 나는 꿰맸어요. 거의 30년을 그렇게 했지.
 
 57. HELENA: E hoje?
     엘레나: 지금은요?
 
 58. KIM: Ele morreu há cinco anos, e desde então eu faço as duas coisas.
-    김 여사: 5년 전에 죽었어요. 그 뒤로 내가 둘 다 해요.
+    김 여사: 5년 전에 세상을 떠났어요. 그 뒤로 내가 둘 다 해요.
 
 59. HELENA: Sinto muito, dona Kim.
     엘레나: 정말 안타까워요, 김 여사님.
@@ -234,7 +234,7 @@
     김 여사: 그럼 난 빈 가게에 앉아 있는 늙은이일 뿐이지.
 
 69. HELENA: Então o seu medo não é da internet, dona Kim.
-    엘레나: 그러니까 여사님이 두려운 건 인터넷이 아니네요, 김 여사님.
+    엘레나: 그러니까 두려우신 건 인터넷이 아니네요, 김 여사님.
 
 70. KIM: Não é. É de não servir mais para nada.
     김 여사: 아니에요. 더 이상 아무 쓸모가 없어지는 게 두려워요.
@@ -254,7 +254,7 @@
 75. KIM: E o que aconteceu com ela?
     김 여사: 그래서 어떻게 됐어요?
 
-76. HELENA: Abriu um supermercado na esquina, ela não quis mudar nada, e a padaria fechou em dois anos.
+76. HELENA: Abriu um supermercado na esquina, mas ela não quis mudar nada, e a padaria fechou em dois anos.
     엘레나: 길모퉁이에 슈퍼마켓이 생겼는데, 엄마는 아무것도 안 바꾸려 하셨어요. 빵집은 2년 만에 문을 닫았고요.
 
 77. KIM: E ela?
@@ -271,7 +271,7 @@
 80. DANIEL: Mãe, a Helena disse que a senhora queria falar comigo aqui atrás.
     다니엘: 엄마, 엘레나가 그러는데 엄마가 여기 뒷방에서 나랑 얘기하고 싶어 한대요.
 
-81. KIM: Senta e come. Fiz kimchi jjigae, que era o que você gostava quando era pequeno.
+81. KIM: Senta e come. Fiz kimchi jjigae, que você adorava quando era pequeno.
     김 여사: 앉아서 먹어. 김치찌개 했어. 너 어렸을 때 좋아하던 거.
 
 82. DANIEL: Faz anos que a senhora não faz isso pra mim.
@@ -343,7 +343,7 @@
 104. HELENA: A senhora acabou de explicar o projeto melhor do que eu conseguiria explicar.
     엘레나: 방금 여사님이 제가 할 수 있는 것보다 프로젝트를 더 잘 설명하셨어요.
 
-105. KIM: Eu sou comerciante há trinta e dois anos, e não esquece isso.
+105. KIM: Eu sou comerciante há trinta e dois anos, não esquece disso.
     김 여사: 난 32년째 장사꾼이에요. 그거 잊지 마요.
 
 ### O CADERNO VERMELHO (빨간 공책)
@@ -351,7 +351,7 @@
 106. KIM: Daniel, pega aquele caderno vermelho que está na gaveta.
     김 여사: 다니엘, 서랍에 있는 저 빨간 공책 가져와.
 
-107. DANIEL: O caderno? Mãe, a senhora nunca deixou ninguém pegar nele, nem eu.
+107. DANIEL: O caderno? Mãe, a senhora nunca deixou ninguém pegar nele, nem a mim.
     다니엘: 그 공책이요? 엄마, 아무도 못 만지게 하셨잖아요. 저도요.
 
 108. KIM: Agora eu deixo. Abre na primeira página e lê.
@@ -388,7 +388,7 @@
     김 여사: 엘레나. 어머니는... 아직 살아 계세요?
 
 119. HELENA: Está, em Campinas, mas faz tempo que eu não vou visitar.
-    엘레나: 살아 계세요, 캄피나스에요. 그런데 찾아뵌 지 오래됐어요.
+    엘레나: 네, 캄피나스에 계세요. 그런데 찾아뵌 지 오래됐어요.
 
 120. KIM: Então visita logo e leva pão quentinho, porque ela vai gostar, mesmo que não diga.
     김 여사: 그럼 얼른 찾아가요. 따끈한 빵 사 들고. 말은 안 해도 좋아하실 거예요.

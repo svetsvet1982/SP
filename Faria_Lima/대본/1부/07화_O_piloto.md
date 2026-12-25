@@ -108,7 +108,7 @@
 25. LURDES: Claro, minha filha, ela me manda a foto da peça, e eu digo quantas eu quero.
     루르지스: 그럼, 얘야. 김 여사가 옷 사진을 보내 주면, 내가 몇 장 원하는지 말하지.
 
-26. BIA: Muito obrigada, dona Lurdes, porque a senhora ajudou muito mais do que imagina.
+26. BIA: Muito obrigada, dona Lurdes. A senhora ajudou muito mais do que imagina.
     비아: 정말 감사해요, 도나 루르지스. 생각하시는 것보다 훨씬 큰 도움이 됐어요.
 
 27. LURDES: Manda um beijo para ela, e diz que eu quero aquela blusa azul.
@@ -139,7 +139,7 @@
     비아: 충분히 그럴 만하네요, 이스페지투 씨. 메시지가 김 여사님한테서 직접 왔다면 여셨을까요?
 
 36. EXPEDITO: Aí eu abria, porque eu conheço a voz dela há vinte anos.
-    이스페지투: 그럼 열었죠. 그 목소리를 20년 동안 알았는데.
+    이스페지투: 그럼 열었죠. 그 목소리를 20년째 아는데.
 
 37. BIA: A voz?
     비아: 목소리요?
@@ -147,11 +147,11 @@
 38. EXPEDITO: Ela me manda áudio: "Expedito, chegou tecido novo." Quando escuto, eu já sei que é coisa boa.
     이스페지투: 음성 메시지를 보내 줘요. "이스페지투, 새 원단 왔어요." 그걸 들으면 좋은 물건인 걸 바로 알죠.
 
-39. BIA: Obrigada, seu Expedito, porque isso é muito importante pra gente.
+39. BIA: Obrigada, seu Expedito. Isso é muito importante pra gente.
     비아: 감사해요, 이스페지투 씨. 저희한테 정말 중요한 얘기예요.
 
-40. BIA: A última é a Tatiane, de Londrina, que é jovem e tem vinte e cinco anos.
-    비아: 마지막은 론드리나의 타치아니예요. 젊은 분이고, 스물다섯 살이에요.
+40. BIA: A última é a Tatiane, de Londrina, uma lojista jovem de vinte e cinco anos.
+    비아: 마지막은 론드리나의 타치아니예요. 스물다섯 살 젊은 소매상이에요.
 
 41. TATIANE: Oi! O site é lindo, mas no celular ele não funciona direito.
     타치아니: 안녕하세요! 사이트는 예쁜데, 휴대폰에서는 제대로 안 돼요.
@@ -221,8 +221,8 @@
 62. THIAGO: Três coisas: o número de pedidos, o valor médio de cada pedido e quem compra de novo.
     치아구: 세 가지요. 주문 수, 주문당 평균 금액, 그리고 누가 다시 사는지.
 
-63. BIA: Mas por que quem compra de novo?
-    비아: 근데 왜 다시 사는 사람이에요?
+63. BIA: Mas por que importa quem compra de novo?
+    비아: 근데 다시 사는 사람이 왜 중요해요?
 
 64. THIAGO: Porque o primeiro pedido pode ser só curiosidade, enquanto o segundo já é confiança.
     치아구: 첫 주문은 그냥 호기심일 수 있지만, 두 번째는 이미 신뢰거든요.
@@ -248,7 +248,7 @@
 71. DANIEL: Prejuízo? Com vinte vendas?
     다니엘: 손해요? 스무 장을 팔았는데?
 
-72. THIAGO: Tem a taxa da plataforma, o frete grátis e o anúncio, então cada blusa custa mais do que dá.
+72. THIAGO: Tem a taxa da plataforma, o frete grátis e o anúncio, então cada blusa custa mais do que rende.
     치아구: 플랫폼 수수료, 무료 배송, 광고비가 있으니까 블라우스마다 버는 것보다 더 들어요.
 
 73. DANIEL: Então eu cancelo hoje, e dessa vez eu mesmo decido.
@@ -299,7 +299,7 @@
     엘레나: 다시 사는 사람은요? 그게 모든 숫자 중에 제일 중요해요.
 
 88. THIAGO: Sessenta por cento dos clientes da segunda semana compraram de novo nas semanas seguintes.
-    치아구: 2주차 고객의 60%가 그다음 주에 다시 샀어요.
+    치아구: 2주차 고객의 60%가 그 뒤 몇 주 사이에 다시 샀어요.
 
 89. HELENA: Sessenta por cento. Isso, dona Kim, é o que a gente chama de confiança.
     엘레나: 60%. 김 여사님, 그게 바로 우리가 신뢰라고 부르는 거예요.
@@ -334,8 +334,8 @@
 99. MARLENE: E nós, o que vai ser das costureiras?
     마를레니: 그럼 우리는, 재봉사들은 어떻게 돼요?
 
-100. DANIEL: Vocês vão ter mais trabalho, porque os pedidos dobraram em um mês.
-    다니엘: 일이 더 많아질 거예요. 한 달 만에 주문이 두 배가 됐거든요.
+100. DANIEL: Vocês vão ter mais trabalho, porque os pedidos triplicaram em três semanas.
+    다니엘: 일이 더 많아질 거예요. 3주 만에 주문이 세 배가 됐거든요.
 
 101. KIM: Eu preciso de mais costureira, Marlene. Você conhece alguém que seja boa?
     김 여사: 재봉사가 더 필요해, 마를레니. 잘하는 사람 알아?
@@ -354,7 +354,7 @@
 
 ### O AMULETO (복주머니)
 
-106. KIM: Helena, vem cá, porque isto aqui é para você.
+106. KIM: Helena, vem cá, que isto aqui é para você.
     김 여사: 엘레나, 이리 와요. 이거 당신 거예요.
 
 107. HELENA: Que bonito. O que é?
@@ -366,7 +366,7 @@
 109. HELENA: Dona Kim, eu não posso aceitar, porque isso é da sua mãe.
     엘레나: 김 여사님, 이건 못 받아요. 어머님 거잖아요.
 
-110. KIM: Pode, sim, porque ela me trouxe sorte, e agora eu não preciso mais, mas você vai precisar.
+110. KIM: Pode, sim. Ela me trouxe sorte, e agora eu não preciso mais dela, mas você vai precisar.
     김 여사: 받아요. 나한테 행운을 줬고, 이제 난 필요 없으니까. 근데 당신은 필요할 거예요.
 
 111. HELENA: Por que a senhora acha isso?
@@ -376,7 +376,7 @@
     김 여사: 당신은 진실을 말하니까. 진실을 말하는 사람은 늘 행운이 필요해요.
 
 113. THIAGO: Bia, foi você que achou a resposta naquelas ligações, e fez um trabalho muito bom.
-    치아구: 비아, 그 전화들에서 답을 찾은 건 당신이에요. 아주 잘했어요.
+    치아구: 비아, 그 전화들에서 답을 찾은 건 비아예요. 아주 잘했어요.
 
 114. BIA: O Thiago me elogiou? Alguém grava isso, pelo amor de Deus!
     비아: 치아구가 칭찬했어요? 제발 누가 이것 좀 녹음해 줘요!
@@ -396,7 +396,7 @@
 119. RODRIGO: Ele mesmo, e é um cliente grande, então eu não quero surpresa. Amanhã, às oito horas.
     호드리구: 바로 그 사람. 큰 고객이니까 돌발 상황은 원치 않아요. 내일 여덟 시.
 
-120. ZULEICA: O trabalho da Ipê é sempre o Rodrigo que cuida pessoalmente. Sempre.
+120. ZULEICA: Do trabalho da Ipê, é sempre o Rodrigo que cuida pessoalmente. Sempre.
     조이레이카: 이페 일은 늘 호드리구가 직접 챙겨요. 늘.
 
 ---
