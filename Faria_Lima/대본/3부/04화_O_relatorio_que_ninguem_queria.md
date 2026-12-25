@@ -89,8 +89,8 @@
 18. VALÉRIA: Bom dia, e desculpem vir sem avisar, mas é que eu não consegui dormir a noite inteira.
     발레리아: 안녕하세요. 연락도 없이 와서 죄송해요. 밤새 한숨도 못 잤거든요.
 
-19. VALÉRIA: Na quinta à noite, eu piquei muitos documentos, e a moça da auditoria me viu fazendo isso.
-    발레리아: 목요일 밤에 서류를 아주 많이 파쇄했어요. 감사하는 아가씨가 그걸 봤고요.
+19. VALÉRIA: Na quarta à noite, eu piquei muitos documentos, e a moça da auditoria me viu fazendo isso.
+    발레리아: 수요일 밤에 서류를 아주 많이 파쇄했어요. 감사하는 아가씨가 그걸 봤고요.
 
 20. BIA: Vi, a senhora chorava.
     비아: 봤어요. 울고 계셨죠.
@@ -217,8 +217,8 @@
 60. BIA: Efeito é o que custou: luvas três vezes mais caras e quatrocentas caixas de remédio vencido no estoque.
     비아: 영향은 치른 대가죠. 세 배 비싼 장갑, 그리고 창고에 쌓인 만료된 약 400상자요.
 
-61. THIAGO: Em dinheiro, são seis milhões a mais em três anos, e isso só nos dez itens principais.
-    치아구: 돈으로 치면 3년간 6백만이 더 나갔어요. 그것도 주요 10개 품목만으로요.
+61. THIAGO: Em dinheiro, são quinze milhões a mais em três anos, e isso só nos dez itens principais.
+    치아구: 돈으로 치면 3년간 1,500만이 더 나갔어요. 그것도 주요 10개 품목만으로요.
 
 62. HELENA: E a dona Maria esperando o soro que não chegava, o que também é efeito.
     엘레나: 그리고 오지 않는 수액을 기다리던 도나 마리아. 그것도 영향이에요.
@@ -254,7 +254,7 @@
     에르네스투: 그리고 마지막, 가장 중요한 건?
 
 73. HELENA: Recomendamos um canal de denúncia anônimo, para que a próxima Débora não precise de café.
-    엘레나: 익명 신고 채널을 권고한다. 다음 데보라가 커피를 이용할 필요가 없도록.
+    엘레나: 익명 신고 채널을 권고한다. 다음 데보라가 커피로 위장할 필요가 없도록.
 
 74. ERNESTO: Tire "Débora" e "café", porque o resto está perfeito.
     에르네스투: "데보라"와 "커피"는 빼시오. 나머진 완벽하오.
@@ -286,7 +286,7 @@
     엔히키: 그 전에 의사진행 발언 하나 하죠. 제 변호사가 와 있으니까요.
 
 83. ADVOGADO: Bom dia. Registramos que qualquer acusação sem prova terá consequências.
-    변호사: 좋은 아침입니다. 증거 없는 어떤 고발도 법적 결과가 따른다는 점을 기록해 둡니다.
+    변호사: 안녕하십니까. 증거 없는 어떤 고발도 법적 결과가 따른다는 점을 기록해 둡니다.
 
 84. AUGUSTO: Registrado. Senhora Helena, pode começar quando quiser.
     아우구스투: 기록됐습니다. 엘레나 씨, 준비되면 시작하세요.
@@ -321,8 +321,8 @@
 94. THIAGO: Não é papel. São cento e cinquenta e seis e-mails enviados da conta pessoal do diretor.
     치아구: 종이가 아닙니다. 원장 개인 계정에서 보낸 이메일 156통입니다.
 
-95. THIAGO: E tem o registro da impressora, que mostra a última impressão das listas: quinta, às nove e dez da noite.
-    치아구: 그리고 프린터 기록도 있습니다. 목록의 마지막 출력은 목요일 밤 아홉 시 십 분입니다.
+95. THIAGO: E tem o registro da impressora, que mostra a última impressão das listas: quarta, às nove e dez da noite.
+    치아구: 그리고 프린터 기록도 있습니다. 목록의 마지막 출력은 수요일 밤 아홉 시 십 분입니다.
 
 96. HELENA: Vinte minutos depois, a fragmentadora do setor de compras foi ligada, e há testemunha disso.
     엘레나: 20분 뒤 구매부 파쇄기가 켜졌고, 거기엔 증인이 있습니다.
@@ -339,8 +339,8 @@
 100. WAGNER: Quanto dinheiro o hospital perdeu com tudo isso, senhor Thiago?
     와그너: 이 모든 일로 병원이 얼마를 잃었습니까, 치아구 씨?
 
-101. THIAGO: Seis milhões em três anos, só nos dez itens principais, sem contar o remédio vencido.
-    치아구: 3년간 주요 10개 품목만으로 6백만입니다. 만료된 약은 빼고요.
+101. THIAGO: Quinze milhões em três anos, só nos dez itens principais, sem contar o remédio vencido.
+    치아구: 3년간 주요 10개 품목만으로 1,500만 헤알입니다. 만료된 약은 빼고요.
 
 102. HELENA: Recomendamos afastar o diretor durante a apuração, e há mais três medidas na página onze.
     엘레나: 조사 기간 동안 원장을 직무에서 배제할 것을 권고합니다. 11쪽에 세 가지 조치가 더 있습니다.

@@ -7,7 +7,7 @@
 > - 배경: Liberdade의 자선병원 Hospital São Lucas — 응급실 대기실(오전 7시) → 이사회실 → 구매부 → 지하 약품 창고 → 응급실 복도(밤)
 > - 등장인물: Helena, Dona Maria, Bia, Thiago, Augusto, Wagner, Henrique, Valéria, Farmacêutico, Débora
 > - 경영 개념: 경영감사 vs 회계감사, 감사 범위(escopo) 설정, 감사 계약서, 재고 회전과 유통기한 관리, 벤치마크 가격 비교
-> - 난이도 · 턴 수: 대사 120턴 · 난이도 B2 · 도입 15 · 장면1 33 · 장면2 32
+> - 난이도 · 턴 수: 대사 120턴 · 난이도 B2 · 도입 15 · 장면1 33 · 장면2 32 · 절정·전환 25 · 마무리 15
 > - 문법 포인트: 수동태 *Foram compradas...*, *Isso foi feito por...*, 비인칭 *Constatou-se que...*, 접속법 *Ainda que...*
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *O escopo da auditoria é...* / *Ninguém está acusando ninguém.* / *Isso foi comprado por quanto?*
@@ -41,7 +41,7 @@
     엘레나: 새벽 네 시부터요? 벌써 일곱 시인데요!
 
 04. DONA MARIA: Aqui é sempre assim, mas o atendimento é bom, quando finalmente chega a vez da gente.
-    도나 마리아: 여긴 늘 이래요. 그래도 진료는 좋아요, 결국 차례가 오기만 하면요.
+    도나 마리아: 여긴 늘 이래요. 그래도 일단 차례가 오면 진료는 좋아요.
 
 05. HELENA: E por que a senhora vem aqui, e não vai a outro hospital mais perto de casa?
     엘레나: 그런데 왜 집에서 더 가까운 다른 병원 말고 여기로 오세요?
@@ -246,7 +246,7 @@
     엘레나: 말이 되네요. 1년에 긴급 구매를 대략 몇 번이나 해요?
 
 71. VALÉRIA: Algumas, mas eu não sei de cabeça.
-    발레리아: 몇 번요. 정확히는 기억이 안 나요.
+    발레리아: 몇 번 있어요. 정확히는 기억이 안 나요.
 
 72. HELENA: Pode me mostrar a pasta?
     엘레나: 서류철 보여 줄 수 있어요?

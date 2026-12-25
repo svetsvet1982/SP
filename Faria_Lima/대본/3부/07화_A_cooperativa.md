@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 7화 · 서사 기능: 케이스 G 도입
-> - 배경: 상파울루 → Ribeirão Preto행 버스(새벽) → 내륙의 사탕수수·커피 협동조합 Coopervale 본부와 저장고 → 조합원 마리아나의 커피 농장(저녁)
+> - 배경: 상파울루 → Ribeirão Preto행 버스(새벽) → 내륙의 사탕수수·커피 협동조합 Coopervale 본부 → 조합원 마리아나의 커피 농장(저녁) → Coopervale 저장고(다음 날)
 > - 등장인물: Bia, Helena, Thiago, Osvaldo, Mariana, Cooperado
 > - 경영 개념: 협동조합의 지배구조(1인 1표, 조합원이 주인), 대리인 문제(agente vs principal), 특수관계인 계약, 시장가 비교
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2 · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
@@ -104,8 +104,8 @@
 25. HELENA: E quantos cooperados são hoje?
     엘레나: 지금 조합원은 몇 명이에요?
 
-26. OSVALDO: Trezentos e dez, todos pequenos e médios produtores de cana e de café.
-    오스발두: 310명이오. 다 사탕수수랑 커피를 하는 중소 생산자들이지.
+26. OSVALDO: Trezentos e dez, quase todos pequenos e médios produtores de cana e de café.
+    오스발두: 310명이오. 거의 다 사탕수수랑 커피를 하는 중소 생산자들이지.
 
 27. THIAGO: E como anda o resultado? Como estão as sobras dos últimos anos?
     치아구: 실적은 어때요? 최근 몇 년 잉여금은요?

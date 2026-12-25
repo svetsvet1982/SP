@@ -184,11 +184,11 @@
 51. THIAGO: Pronto, saiu na Junta Comercial: a Vitalmed tem um sócio só, o Paulo Teixeira Brandão.
     치아구: 됐어요, 상업등기소에 나왔어요. 비탈메드는 소유주가 한 명뿐이에요. 파울루 테이셰이라 브랑당.
 
-52. HELENA: Sá, como o doutor Henrique Sá.
-    엘레나: 사. 엔히키 사 박사처럼.
+52. HELENA: Brandão? Esse nome não me diz nada.
+    엘레나: 브랑당이요? 처음 듣는 이름이네요.
 
-53. THIAGO: E não é acaso, porque é o irmão da esposa dele. Tem foto no Instagram, numa festa de família.
-    치아구: 우연이 아니에요. 원장 부인의 남동생이거든요. 인스타그램에 가족 파티 사진이 있어요.
+53. THIAGO: Mas devia dizer, porque é o irmão da esposa do doutor Henrique. Tem foto no Instagram, numa festa de família.
+    치아구: 알아 둬야 할 이름이에요. 원장 부인의 남동생이거든요. 인스타그램에 가족 파티 사진이 있어요.
 
 54. THIAGO: E a Medsul é da esposa do Paulo, enquanto a Farmabem é de um primo.
     치아구: 그리고 메드술은 파울루의 부인 거고, 파르마벵은 사촌 거예요.
@@ -336,8 +336,8 @@
 101. DÉBORA: E se eles destruírem as listas antes?
     데보라: 그 전에 목록을 없애 버리면요?
 
-102. BIA: Então as suas três cópias viram prova, e o doutor Ernesto sabe como proteger você.
-    비아: 그럼 당신의 사본 세 장이 증거가 되죠. 그리고 에르네스투 박사님이 당신을 보호하는 법을 알아요.
+102. BIA: Então as suas três listas viram prova, e o doutor Ernesto sabe como proteger você.
+    비아: 그럼 당신이 가진 목록 세 장이 증거가 되죠. 그리고 에르네스투 박사님이 당신을 보호하는 법을 알아요.
 
 103. DÉBORA: Por que você está fazendo isso, se nem trabalha aqui?
     데보라: 여기서 일하지도 않으면서 왜 이런 일을 해요?

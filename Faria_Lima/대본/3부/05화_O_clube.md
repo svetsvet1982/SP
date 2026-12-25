@@ -90,7 +90,7 @@
     니콜라: 팬이라고? 그럼 벌써 가족이구먼.
 
 21. HELENA: Por isso o trabalho dele vai ser revisado por um auditor independente, como está no contrato.
-    엘레나: 그래서 그의 작업은 독립 감사인이 검토할 거예요. 계약서에 그렇게 돼 있어요.
+    엘레나: 그래서 치아구의 작업은 독립 감사인이 검토할 거예요. 계약서에 그렇게 돼 있어요.
 
 22. WELLINGTON: Wellington, diretor de futebol, e já estou aqui há doze anos.
     웰링톤: 웰링톤, 축구 담당 단장입니다. 여기서 벌써 12년째죠.

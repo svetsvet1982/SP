@@ -254,7 +254,7 @@
     치아구: 그건 패턴이에요, 비아. 절대 우연이 아니에요.
 
 75. BIA: É só um padrão, feito de datas e nomes. Ainda não dá pra provar nada.
-    비아: 패턴일 뿐이에요. 날짜랑 이름뿐이라서요. 아직 아무것도 증명할 수 없어요.
+    비아: 날짜랑 이름으로 된 패턴일 뿐이에요. 아직 아무것도 증명할 수 없어요.
 
 76. HELENA: Ela tem razão, porque um padrão levanta suspeita, mas não prova crime nenhum.
     엘레나: 비아 말이 맞아요. 패턴은 의심을 불러일으키지만 범죄를 증명하진 못해요.
@@ -285,8 +285,8 @@
 84. BIA: O senhor é o auditor da Moretti? A Helena me falou muito do senhor.
     비아: 모레치 감사인이시죠? 엘레나가 박사님 얘기 많이 했어요.
 
-85. ERNESTO: Ex-auditor. E a senhorita é a do pen drive. Ouvi tudo da porta, porque a parede é fina.
-    에르네스투: 전직 감사인이오. 그리고 아가씨가 그 USB 주인이군. 벽이 얇아서 문밖에서 다 들었소.
+85. ERNESTO: Ex-auditor. E a senhorita é a do pen drive. A parede é fina, e eu ouvi da porta.
+    에르네스투: 전직 감사인이오. 그리고 아가씨가 그 USB 주인이군. 벽이 얇아서 문밖에서 들었소.
 
 86. HELENA: Então o senhor ouviu tudo. O que acha disso?
     엘레나: 그럼 다 들으셨겠네요. 어떻게 생각하세요?
