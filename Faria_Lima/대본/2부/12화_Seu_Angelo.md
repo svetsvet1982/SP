@@ -8,7 +8,7 @@
 > - 등장인물: Giovana, Helena, Marcelo, Ângelo, Neusa, Thiago
 > - 경영 개념: 가족기업 승계, 주주간 계약(acordo de acionistas: 의결 규칙·교착 해소·지분 매각 조항), 소유와 경영의 분리
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2 · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
-> - 문법 포인트: 접속법 과거 *Espero que ele tenha entendido...*, 접속법 불완료+조건법 *Se eu tivesse sido mais duro...*, 명령법(병원 장면)
+> - 문법 포인트: 접속법 과거완료 *Se eu tivesse perguntado antes, talvez nada disso tivesse acontecido.*, 접속법 불완료+조건법 *Se pudesse voltar, teria feito...*, 명령법(병원 장면)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *O que o senhor quer deixar?* / *Família e empresa não se misturam.* / *Eu faria diferente.*
 > - 복선 회수: 1부 6화 엘레나의 어머니와 캄피나스의 빵집 · 6화 마르셀루 「아버지는 늘 남을 더 믿었다」와 첫 프레스 열쇠 · 11화 「나 혼자 한 게 아니야」
@@ -366,7 +366,7 @@
     네우자: 세우 앙젤루! 실례할게요. 공장에서 드릴 게 있어서 가져왔어요.
 
 111. ÂNGELO: Neusa! O que é isso, um cartão gigante?
-    앙젤루: 네우자! 그게 뭐냐, 엄청 큰 카드냐?
+    앙젤루: 네우자! 그게 뭐요, 엄청 큰 카드요?
 
 112. NEUSA: São mil e duzentas assinaturas, do turno da manhã, da tarde e da noite.
     네우자: 서명 1,200개예요. 오전조, 오후조, 야간조까지 다요.
@@ -374,8 +374,8 @@
 113. ÂNGELO: Mil e duzentas assinaturas? Todos eles?
     앙젤루: 1,200명이? 전부 다?
 
-114. NEUSA: Todos, e até o Kauã, com o braço engessado, desenhou uma prensa.
-    네우자: 전부요. 카우앙은 깁스한 팔로 프레스 그림까지 그렸어요.
+114. NEUSA: Todos, e o Kauã ainda desenhou uma prensa de braço enfaixado, para fazer companhia ao senhor.
+    네우자: 전부요. 카우앙은 세우 앙젤루랑 짝 맞추라고 팔에 붕대 감은 프레스까지 그렸어요.
 
 115. ÂNGELO: Fábrica é gente, Helena, está vendo?
     앙젤루: 공장은 사람이오, 엘레나. 보이오?

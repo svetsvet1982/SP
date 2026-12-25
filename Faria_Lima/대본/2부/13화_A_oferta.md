@@ -8,7 +8,7 @@
 > - 등장인물: Otávio(전화), Helena, Thiago, Leonardo, Giovana, Marcelo, Ângelo, Ernesto
 > - 경영 개념: 현금흐름할인법(DCF), 기업가치 vs 지분가치, 경영권 프리미엄, 매각 협상 조건(고용 유지·브랜드·공장 존속), 채권 매입을 통한 압박, 정보 비대칭
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2 · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
-> - 문법 포인트: 접속법 *Por mais que...*, *A não ser que...*, 인칭부정사 *Para vocês saberem...*, 간접화법
+> - 문법 포인트: 접속법 *por menor que seja*, *Talvez as duas análises tenham chegado...*, *para que a minha família tivesse...*, 간접화법 *Ele me disse que um dia ia precisar de mim*
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Como vocês sabem esse número?* / *Isso não está à venda por esse preço.* / *Cláusula de manutenção de empregos.*
 > - 복선 회수: 1부 10화 레오나르두 「언젠가 당신이 필요할 거예요」 · 3화 오타비우 「이페가 채권에 관심」 · 10화 마르셀루의 서류 복사와 「가격은 떨어질 거야」 · 12화 주주 구조 50/25/25
@@ -264,8 +264,8 @@
 77. HELENA: Exato, e a fábrica de hoje vale muito mais do que isso.
     엘레나: 맞아요. 오늘의 공장은 그보다 훨씬 더 가치가 있어요.
 
-78. HELENA: Me dá dois dias com o Thiago, e eu trago um preço, o preço certo.
-    엘레나: 치아구와 이틀만 주세요. 가격을 가져올게요. 제대로 된 가격을요.
+78. HELENA: Me dá só até amanhã com o Thiago, e eu trago um preço, o preço certo.
+    엘레나: 치아구와 내일까지만 시간을 주세요. 가격을 가져올게요. 제대로 된 가격을요.
 
 79. ÂNGELO: E se a gente não vender?
     앙젤루: 팔지 않으면?

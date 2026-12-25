@@ -8,7 +8,7 @@
 > - 등장인물: Giovana, Ernesto, Helena, Thiago, Sandra, Haroldo, Marcelo
 > - 경영 개념: 회계 부정의 유형(허위 세금계산서·비용 부풀리기·리베이트), 특수관계인 거래, 세무 리스크(ICMS 부당 공제), 자진신고(denúncia espontânea), 증거 보전 절차
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2 · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
-> - 문법 포인트: 수동태 *As notas foram emitidas...*, *O contrato foi assinado por...*, 접속법 과거 *Caso tenham sido usadas...*, 비인칭 *Trata-se de...*
+> - 문법 포인트: 수동태 *Ele foi avisado?*, *um serviço que nunca foi prestado*, *algumas notas foram usadas...*, 접속법 과거 *alguém que tenha ficado de olho...*
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Isso aqui é nota fria.* / *Se a gente esconder, vira cúmplice.* / *Denúncia espontânea.*
 > - 복선 회수: 1화 잠긴 서랍 · 2화 푸르타두의 「다른 종류의 대화」와 6개월 치 재고 · 8화 프리즈마 제스탕(1천2백만, 파리아 리마 18층) · 1부 9화 숨김 시트의 「R.V.」
@@ -251,8 +251,8 @@
 73. HELENA: Ficar quieto.
     엘레나: 가만히 있는 거요.
 
-74. HAROLDO: Ficar quieto, isso. A prescrição é de cinco anos, e as notas antigas já estão quase lá.
-    아롤두: 가만히 있는 거죠. 시효가 5년인데, 오래된 계산서는 거의 다 됐어요.
+74. HAROLDO: Ficar quieto, isso. A prescrição é de cinco anos, e as notas mais antigas já passaram da metade do prazo.
+    아롤두: 가만히 있는 거죠. 시효가 5년인데, 제일 오래된 계산서는 벌써 절반 넘게 지났어요.
 
 75. GIOVANA: E as novas, as do ano passado?
     지오바나: 새로운 건요, 작년 거요?

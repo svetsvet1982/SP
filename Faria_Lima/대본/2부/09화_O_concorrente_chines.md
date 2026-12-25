@@ -8,7 +8,7 @@
 > - 등장인물: Fábio, Helena, Thiago, Lopes, Rogério, Ingrid
 > - 경영 개념: 포터의 5 Forces(구매자 교섭력·공급자 교섭력·신규 진입자·대체재·기존 경쟁), 원가우위 vs 차별화, 가치사슬, 총소유비용(TCO)
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B1+ · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
-> - 문법 포인트: 조건법 *Nós poderíamos...*, *Seria melhor...*, 접속법 불완료 *Se a peça chegasse atrasada...*
+> - 문법 포인트: 조건법 *a Solaris precisaria de...*, *o que aconteceria?*, 접속법 불완료 *E se a peça chinesa chegasse com defeito...*
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Guerra de preço a gente perde.* / *Vamos mudar o jogo.* / *Onde a gente gera valor?*
 > - 복선 회수: 5화 잉그리드 「솔라리스는 2년 안에 전기차로」 · 1화 파비우의 솔라리스 걱정 · 2화 푸르타두 독점 계약
@@ -190,8 +190,8 @@
 53. THIAGO: E no ano que vem o chinês baixa mais, porque eles têm escala e a gente não tem.
     치아구: 그리고 내년엔 중국이 더 내릴 거예요. 그쪽은 규모가 있고 우린 없으니까요.
 
-54. HELENA: Então vamos pensar com método. Rogério, você conhece as cinco forças de Porter?
-    엘레나: 그럼 체계적으로 생각해 봐요. 호제리우, 포터의 다섯 가지 힘 알아요?
+54. HELENA: Então vamos pensar com método, Rogério, e para isso eu vou usar as cinco forças de Porter.
+    엘레나: 그럼 체계적으로 생각해 봐요, 호제리우. 포터의 다섯 가지 힘으로 따져 볼게요.
 
 55. HELENA: A primeira força é o poder do comprador, que no nosso caso é a Solaris.
     엘레나: 첫 번째 힘은 구매자의 교섭력이에요. 우리 경우엔 솔라리스죠.
@@ -309,8 +309,8 @@
 92. INGRID: Com um fornecedor do outro lado do mundo, cada mudança leva três meses.
     잉그리드: 지구 반대편 공급업체랑은 변경 하나에 석 달이 걸려요.
 
-93. HELENA: E com a Moretti, que fica a uma hora daqui, leva uma semana.
-    엘레나: 그리고 여기서 한 시간 거리인 모레치랑은 일주일이죠.
+93. HELENA: E com a Moretti, que fica a pouco mais de uma hora daqui, leva uma semana.
+    엘레나: 그리고 여기서 한 시간 남짓 거리인 모레치랑은 일주일이죠.
 
 94. INGRID: Mas vocês nunca fizeram uma caixa de bateria.
     잉그리드: 하지만 배터리 하우징을 만들어 본 적이 없잖아요.

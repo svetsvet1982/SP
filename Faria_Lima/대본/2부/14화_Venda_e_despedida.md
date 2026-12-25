@@ -8,7 +8,7 @@
 > - 등장인물: Leonardo, Helena, Thiago, Sandra, Neusa, Kauã, Valdir, Cristina, Ernesto, Ângelo, Giovana, Operário, Operária
 > - 경영 개념: 리더십 이양과 인수인계, 조직 문화의 지속성, 외부 감시(독립 감사)의 필요성, 평판 자본
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2 · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
-> - 문법 포인트: 접속법 과거 *Espero que tenham aprendido...*, 미래완료 *Quando vocês voltarem, terei...*, 감탄 구문
+> - 문법 포인트: 관계절 접속법 *Uma empresa que faça para as outras...*, 미래 접속법 *Quando tiverem uma sala, me liguem.*, 감탄 구문
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Missão cumprida?* / *Quem fiscaliza essa gente?* / *Vamos abrir a nossa.*
 > - 복선 회수: 13화 「왜 요구 안 했어요?」 · 1부 12화·2부 8화 발지르의 약속 · 4~5화 카우앙 · 12화 「O nome Moretti vale mais que a fábrica」 · 11화 비아에게 보낸 문자
@@ -235,8 +235,8 @@
 66. VALDIR: E as três foram cumpridas, coisa que eu nunca tinha visto um patrão fazer nesta fábrica.
     발지르: 세 가지 다 지켜졌소. 이 공장에서 사장이 그러는 건 처음 봤소.
 
-67. CRISTINA: E a primeira parcela da PLR atrasada caiu ontem na conta, exatamente no dia combinado.
-    크리스치나: 그리고 밀린 PLR 첫 분할금이 어제 통장에 들어왔어요. 정확히 약속한 날에요.
+67. CRISTINA: E mais uma parcela da PLR atrasada caiu ontem na conta, no dia combinado, como todas as outras.
+    크리스치나: 그리고 밀린 PLR 분할금이 어제 또 통장에 들어왔어요. 지난 회차들처럼 정확히 약속한 날에요.
 
 68. VALDIR: E a PLR nova, do trimestre? Pelo que me disseram, as três metas foram batidas.
     발지르: 이번 분기 새 PLR은? 듣자 하니 목표 세 개를 다 달성했다던데.
