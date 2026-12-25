@@ -147,7 +147,7 @@
     마르셀라: 할머니 닮았지. 이 집에서 누가 대장인지 다 알잖아.
 
 42. DONA KEIKO: Eu mando. E mando o Henrique cortar o bolo.
-    도나 케이코: 내가 대장이지. 그리고 엔히키한테 케이크 자르라고 명령한다.
+    도나 케이코: 내가 대장이지. 그러니 대장이 명령한다. 엔히키, 케이크 잘라.
 
 43. HENRIQUE: Cadê a faca, mãe?
     엔히키: 칼 어딨어요, 엄마?
@@ -179,7 +179,7 @@
 51. SÔNIA: Bem-vindo de volta, Henrique. A sala ainda cheira a tinta, embora a gente já esteja aqui há três semanas.
     소니아: 돌아온 걸 환영해요, 엔히키. 우리가 여기 온 지 3주나 됐는데도 방에서 아직 페인트 냄새가 나죠.
 
-52. HENRIQUE: Sônia. Você foi a única que não saiu em 2022, mesmo que tivessem te oferecido coisa melhor.
+52. HENRIQUE: Sônia. Você foi a única que não saiu em 2022, embora tivessem te oferecido coisa melhor.
     엔히키: 소니아. 더 좋은 자리를 제안받았는데도 2022년에 안 나간 사람은 당신뿐이었죠.
 
 53. SÔNIA: Alguém tinha que regar as plantas, uai. Este é o Caio.
@@ -237,7 +237,7 @@
     카이우: 오늘 아침에 공문 보냈어요. 근데 아무리 영상 하나를 내려도 그 자리에 열 개가 생겨요.
 
 71. HENRIQUE: E o disparo em massa? Ainda não começou, ou vocês só não detectaram?
-    엔히키: 대량 발송은? 아직 시작 안 한 거야, 아니면 너희가 못 잡은 거야?
+    엔히키: 대량 발송은? 아직 시작 안 한 거야, 아니면 못 잡아낸 거야?
 
 72. CAIO: Ainda não. Isso aqui é teste de mercado: eles estão medindo a reação antes que a campanha esquente.
     카이우: 아직이요. 이건 시장 테스트예요. 선거전이 달아오르기 전에 반응을 재고 있는 거죠.
@@ -300,7 +300,7 @@
     카이우: 네. 근데 제가 요청한 자료실은 작전이 종료된 뒤로 법원 봉인 상태예요.
 
 91. HENRIQUE: Porque é o acervo do Farol.
-    엔히키: 그게 Farol 자료실이니까.
+    엔히키: 그게 파롤 자료실이니까.
 
 92. SÔNIA: Você está dizendo que a fábrica aprendeu com os grampos que nós mesmos tínhamos feito?
     소니아: 그 공장이 우리가 직접 했던 도청 녹음으로 학습했다는 거예요?
@@ -384,7 +384,7 @@
      카이우: 그녀만이 아니에요. 같은 명단에서 열한 명이 더 있어요. 전부 도청당했던 사람들이에요.
 
 119. HENRIQUE: Então alguém tirou o acervo do Farol antes que o lacre fosse colocado.
-     엔히키: 그럼 누군가 봉인되기 전에 Farol 자료실을 빼냈다는 거야.
+     엔히키: 그럼 누군가 봉인되기 전에 파롤 자료실을 빼냈다는 거야.
 
 120. SÔNIA: Ou depois, Henrique. Lacre é papel, e papel nunca impediu ninguém que tivesse a chave.
      소니아: 아니면 봉인 후에요, 엔히키. 봉인은 종이일 뿐이고, 종이는 열쇠 가진 사람을 막은 적이 없어요.
@@ -413,8 +413,8 @@
 127. HENRIQUE: Eu sei. Eu queria ser o último a te dar parabéns, mesmo que fosse com dois dias de atraso.
      엔히키: 알아. 이틀 늦더라도 마지막으로 축하해 주는 사람이 되고 싶었어.
 
-128. BIA: A Luísa foi a última. Hoje à tarde ela mandou um áudio cantando. Horrível.
-     비아: 루이자 언니가 마지막이었어. 오늘 오후에 노래하는 음성 보냈어. 끔찍해.
+128. BIA: Conseguiu. A Luísa quase te passou: hoje à tarde ela mandou um áudio cantando. Horrível.
+     비아: 성공했네. 루이자 언니가 거의 이길 뻔했어. 오늘 오후에 노래하는 음성 보냈거든. 끔찍해.
 
 129. HENRIQUE: Guarda esse áudio, Bia. Não apaga, mesmo que ela peça.
      엔히키: 그 음성 간직해, 비아. 언니가 부탁해도 지우지 마.
@@ -464,8 +464,8 @@
 144. DÉBORA: Desta vez tem condição. Só você. Sem advogado, sem PF, sem gravação.
      데보라: 이번엔 조건이 있어요. 당신만. 변호사도, 경찰도, 녹음도 없이.
 
-145. HENRIQUE: Sem gravação numa penitenciária federal? Impossível.
-     엔히키: 연방교도소에서 녹음 없이? 불가능해요.
+145. HENRIQUE: Sem gravação, dentro da Papuda? Impossível.
+     엔히키: 파푸다 안에서 녹음 없이? 불가능해요.
 
 146. DÉBORA: O juiz da execução já autorizou. Hoje à tarde. Fato.
      데보라: 형집행 판사가 이미 허가했어요. 오늘 오후에. 사실이에요.

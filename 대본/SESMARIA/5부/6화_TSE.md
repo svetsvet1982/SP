@@ -6,7 +6,7 @@
 > - 부/화: 5부 6화 · 서사 기능: 제도의 방어선
 > - 배경: 브라질리아 TSE 본부 사이버보안 관제실(9월 하순, 1차 투표 8일 전, 새벽 3시 → 오전) → 같은 건물 기술국 회의실 → Parque da Cidade 호숫가 벤치(오후, Lin과의 만남) → 관제실(밤)
 > - 등장인물: Sílvia(TSE 기술담당 국장), Henrique, Caio, Lin, Débora, Nanda(전화)
-> - 반영 현안: P12 (2026 대선 — 전자투표기 urna eletrônica, 투표소 보고서 boletim de urna, 집계 totalização, 결과 발표 화면) · P10 (조작된 「화면 캡처」를 부정선거 증거로 쓰는 수법) · P1 (Farol식 시그니처)
+> - 반영 현안: P12 (2026 대선 — 전자투표기 urna eletrônica, 투표소 집계표 boletim de urna, 집계 totalização, 결과 발표 화면) · P10 (조작된 「화면 캡처」를 부정선거 증거로 쓰는 수법) · P1 (Farol식 시그니처)
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 예외 30단어 이내 1회: 79번 턴).
 > - 이번 화의 복선 설치/회수: F7 재회수 — Lin 「Eu também tenho família aqui.」(3부 3화 「Sua avó era de Okinawa」의 거울) · 「발표 화면」 침입(→5부 7화 Sílvia 「Isolada」) · 「Eles não querem mudar o resultado. Querem um print.」(→5부 10화 「부정선거 증거」 패키지) · 23시 14분 시그니처의 세 번째 등장(1부 1화 → 5부 3화 → 6화) · Nanda 누명(→5부 7화 전자발찌·감시 하의 근무)
@@ -90,7 +90,7 @@
     실비아: 투표기가 투표소 집계표를 다섯 부 출력해요. 어떤 데이터든 전송되기 전에요.
 
 23. CAIO: E o mesário assina. E os fiscais dos partidos assinam, desde que estejam presentes.
-    카이우: 그리고 투표사무원이 서명하죠. 정당 참관인들도 그 자리에 있으면 서명하고요.
+    카이우: 그리고 투표 관리원이 서명하죠. 정당 참관인들도 그 자리에 있으면 서명하고요.
 
 24. SÍLVIA: E uma via fica colada na porta da seção, para que qualquer cidadão possa fotografar.
     실비아: 그리고 한 부는 투표소 문에 붙어요. 어떤 시민이든 사진 찍을 수 있도록.
@@ -170,8 +170,8 @@
 49. SÍLVIA: Ainda não sei. Está mascarada, com três camadas de redirecionamento, para que ninguém a rastreie.
     실비아: 아직 몰라요. 가려져 있어요. 아무도 추적 못 하게 우회 경로가 세 겹이에요.
 
-50. HENRIQUE: Então vamos tirar as camadas, uma por uma, antes que amanheça.
-    엔히키: 그럼 날이 밝기 전에 한 겹씩 벗겨 봅시다.
+50. HENRIQUE: Então vamos tirar as camadas, uma por uma, antes que anoiteça.
+    엔히키: 그럼 해가 지기 전에 한 겹씩 벗겨 봅시다.
 
 
 ### 장면 2 — 관제실, 침입 흔적 추적
@@ -261,7 +261,7 @@
     실비아: …… 알았어요. 짧은 기술 공지. 지금 내가 직접 쓸게요.
 
 79. SÍLVIA: (lendo) "O TSE identificou e bloqueou tentativa de acesso indevido a ambiente de teste. Nenhum dado de votação foi afetado. Os boletins de urna seguem auditáveis."
-    실비아: (읽으며) "TSE는 테스트 환경에 대한 부당 접근 시도를 식별하고 차단했습니다. 투표 데이터는 영향받지 않았습니다. 투표소 보고서는 계속 감사 가능합니다."
+    실비아: (읽으며) "선거고등법원은 테스트 환경에 대한 부당 접근 시도를 식별하고 차단했습니다. 투표 데이터는 영향받지 않았습니다. 투표소 집계표는 계속 감사 가능합니다."
 
 80. HENRIQUE: Perfeito. Seco, verdadeiro e chato. Ninguém compartilha, mas fica registrado, caso alguém pergunte depois.
     엔히키: 완벽해요. 건조하고, 사실이고, 지루하고. 아무도 공유 안 하겠지만 나중에 누가 물을 경우를 위해 기록으로 남죠.
@@ -480,11 +480,11 @@
      엔히키: 난다를 체포할 거예요?
 
 150. NANDA: Tio... tem polícia na minha porta. Dizem que eu invadi o TSE.
-     난다: 아저씨…… 우리 집 문 앞에 경찰이 있어. 내가 TSE에 침입했대.
+     난다: 아저씨…… 우리 집 문 앞에 경찰이 있어. 내가 선거고등법원에 침입했대.
 
 
 ---
 
 ## 다음 화 예고
 
-5부 7화 — «Primeiro turno» — 10월 4일, 오전 8시부터 오후 8시까지. 모오카의 투표소에서 Bia가 생애 첫 버튼을 누르는 동안, 전자발찌를 찬 Nanda는 감시 속에서 위기상황실로 복귀한다. 오후 3시, 선두 후보가 병원에 실려 갔다는 딥페이크가 퍼지고, 개표 방송이 결선을 확정한 그 밤 — Papuda의 감방에서 소식이 온다.
+5부 7화 — «Primeiro turno» — 10월 4일, 투표소가 문을 여는 아침부터 자정 직전까지. 모오카의 투표소에서 Bia가 생애 첫 버튼을 누르는 동안, 전자발찌를 찬 Nanda는 감시 속에서 위기상황실로 복귀한다. 오후 3시, 선두 후보가 병원에 실려 갔다는 딥페이크가 퍼지고, 개표 방송이 결선을 확정한 그 밤 — Papuda의 감방에서 소식이 온다.

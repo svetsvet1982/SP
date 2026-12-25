@@ -140,17 +140,17 @@
 39. NEIDE: Eu tenho neta com bronquite. Remédio não espera greve, nem que o Comandante mande.
     네이지: 기관지염 앓는 손녀가 있어. 사령관이 시켜도 약은 파업을 안 기다려.
 
-40. GAÚCHO: Mas tu vota, Neide. Tu sabe que tá tudo comprado, da urna até a apuração.
-    가우슈: 근데 넌 투표하잖아, 네이지. 투표기부터 개표까지 다 매수된 거 알잖아.
+40. GAÚCHO: Tu vota pra quê, Neide? Tu sabe que tá tudo comprado, da urna até a apuração.
+    가우슈: 투표는 뭐 하러 해, 네이지? 투표기부터 개표까지 다 매수된 거 알잖아.
 
 41. NEIDE: Eu sei que eu voto, e que o mesário da minha seção é o filho da vizinha. O resto é conversa de áudio.
-    네이지: 내가 아는 건 내가 투표한다는 거, 우리 투표소 사무원이 옆집 아들이라는 거. 나머진 음성 메시지 잡담이야.
+    네이지: 내가 아는 건 내가 투표한다는 거, 우리 투표소 관리원이 옆집 아들이라는 거. 나머진 음성 메시지 잡담이야.
 
 42. HENRIQUE: E esses vídeos de fiscal confessando fraude, chorando como se tivesse visto o diabo? Vocês viram?
     엔히키: 그 참관인이 부정선거 자백하는 영상들, 악마라도 본 것처럼 우는 거요. 보셨어요?
 
 43. GAÚCHO: Vi ontem. O cara chorando, dizendo que tinham trocado os boletins. Pediu perdão ao Brasil.
-    가우슈: 어제 봤어. 그 남자가 울면서 집계표를 바꿔치기했다고 하더라. 브라질에 용서를 빌었어.
+    가우슈: 어제 봤어. 그 남자가 울면서 집계표가 바꿔치기됐다고 하더라. 브라질에 용서를 빌었어.
 
 44. HENRIQUE: Ontem? Já começaram o disparo em massa, antes mesmo do primeiro turno?
     엔히키: 어제요? 1차 투표 전인데 벌써 대량 발송을 시작했어요?
@@ -207,7 +207,7 @@
     난다: 그리고 말버릇이 있어요. 내가 뭐라 하기 전에 8월 음성 들어 봐요.
 
 61. COBRA: (áudio) "QAP, irmãos. Recebi as coordenadas do bloqueio. Viatura não passa, só ambulância. Disciplina total. Quem furar, a gente resolve. Positivo."
-    코브라: (음성) "대기 중, 형제들. 봉쇄 좌표 받았다. 순찰차 통과 불가, 구급차만 허용. 완전한 규율. 이탈자는 우리가 처리한다. 알겠나."
+    코브라: (음성) "대기 중, 형제들. 봉쇄 좌표 받았다. 순찰차 통과 불가, 구급차만 허용. 완전한 규율. 이탈자는 우리가 처리한다. 확인."
 
 62. DÉBORA: QAP. Viatura. Disciplina. Isso é rádio de polícia, ninguém aprende isso dirigindo caminhão.
     데보라: QAP. 순찰차. 규율. 이건 경찰 무전이에요. 트럭 몰면서 배우는 말이 아니죠.
@@ -306,7 +306,7 @@
     엔히키: 그 지원금은 누가 내는 거예요, 사령관님?
 
 93. COBRA: E você, quem é?
-    코브라: 넌 누구야?
+    코브라: 자넨 누구야?
 
 94. ZÉ CARLOS: Meu aprendiz. Japa. Gente boa, que paga a janta sem reclamar.
     제 카를루스: 내 견습생이에요. 자파. 군말 없이 저녁 사는 좋은 사람이에요.
@@ -480,11 +480,11 @@
      엔히키: ……
 
 150. COBRA: O Ivan mandou perguntar se a sua mãe ainda guarda aquela tesoura.
-     코브라: 이반이 물어보라더군. 네 엄마가 아직 그 가위를 갖고 있는지.
+     코브라: 이반이 물어보라더군. 자네 어머니가 아직 그 가위를 갖고 있는지.
 
 
 ---
 
 ## 다음 화 예고
 
-5부 6화 — «TSE» — 선거고등법원 사이버보안실. 기술국장 Sílvia는 전자투표기와 투표소 보고서(boletim de urna)가 왜 조작하기 어려운지 설명한다. 그러나 침입자가 노리는 것은 개표 결과의 「전송」이 아니라 국민이 보는 「발표 화면」이다. 뜻밖에 Lin이 제보를 들고 찾아오고, 침입 흔적의 끝에서 낯익은 이름이 떠오른다.
+5부 6화 — «TSE» — 선거고등법원 사이버보안실. 기술국장 Sílvia는 전자투표기와 투표소 집계표(boletim de urna)가 왜 조작하기 어려운지 설명한다. 그러나 침입자가 노리는 것은 개표 결과의 「전송」이 아니라 국민이 보는 「발표 화면」이다. 뜻밖에 Lin이 제보를 들고 찾아오고, 침입 흔적의 끝에서 낯익은 이름이 떠오른다.

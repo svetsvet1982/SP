@@ -9,7 +9,7 @@
 > - 반영 현안: P12 (2026 대선 — 후보 전원 가상, 여론조사·TV 토론·연합 협상 「toma lá dá cá」) · P10 (딥페이크의 선택적 표적)
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 예외 30단어 이내 3회: 03·70·84번 턴).
-> - 문법 초점: 반사실 가정(se tivesse..., teria...) · 조건법의 완곡 화법(eu diria, seria bom) · 접속법 현재·반과거(quer que, como se, por mais que) · 수동태(divulgada, sendo trocados, será transmitido, já foi investigada) · 간접화법(ele disse que...) · 방송 격식체
+> - 문법 초점: 반사실 가정(se eu tivesse falado, talvez você estivesse) · 조건법의 완곡 화법(o que seria crime eleitoral, o que eu faria) · 접속법 현재·반과거(não quero que, como se, por mais que) · 수동태(divulgada, sendo trocados, será transmitido, já foi investigada) · 간접화법(ele disse que...) · 방송 격식체
 > - 핵심 어휘: pesquisa eleitoral, urna, TSE, segundo turno, deepfake, inelegível, totalização, apuração (재등장: vazar, caixa dois, propina, emenda parlamentar, cartório)
 > - 이번 화의 복선 설치/회수: Fábio의 실언 「fiscais arrependidos」(→3화 미끼 서버 속 대본과 일치) · Augusto 「Minha filha cuida dos números」(→5부 10화, Augusto는 자신이 주인이라 믿음) · Augusto의 제안 「Diretor-geral」(→5부 11화 공개 자백의 대가) · 「Quem paga a conta?」 5부 첫 정면 사용(Augusto가 되받음)
 
@@ -43,8 +43,8 @@
 08. PRODUTORA: Corta. Perfeito. Tem um cara de crachá azul te esperando, e ele disse que não sairia daqui sem te ver.
     프로듀서: 컷. 완벽해. 파란 출입증 단 남자가 기다리고 있어. 너 안 보면 안 가겠대.
 
-09. LUÍSA: Crachá azul? Governo. E ele está com cara de enterro, se é que tu reparou?
-    루이자: 파란 출입증? 정부네. 혹시 봤어? 초상집 같은 얼굴이야?
+09. LUÍSA: Crachá azul? Governo. E tu reparou se ele está com cara de enterro?
+    루이자: 파란 출입증? 정부네. 혹시 초상집 같은 얼굴 하고 있었어?
 
 10. PRODUTORA: Cara de quem não dorme há uma semana. Japonês, alto, terno amassado, como se tivesse dormido nele.
     프로듀서: 일주일째 못 잔 얼굴. 일본계, 키 크고, 양복이 구겨졌어. 그걸 입고 잔 것처럼.
@@ -73,7 +73,7 @@
 17. LUÍSA: Três institutos dizem o mesmo, embora usem métodos diferentes. Não é erro. É onda.
     루이자: 조사기관 세 곳이 방법은 달라도 같은 결과를 내놨어. 오류가 아니야. 바람이야.
 
-18. HENRIQUE: Onda tem vento. De onde vem o vento do Fábio, se um ano atrás ele nem tinha partido?
+18. HENRIQUE: Onda tem vento. De onde vem o vento do Fábio, se um ano atrás ele nem partido tinha?
     엔히키: 바람엔 원천이 있지. 1년 전엔 정당도 없던 파비우의 바람은 어디서 불어오는 거야?
 
 19. LUÍSA: Dos vídeos falsos, dos deepfakes. Mas não do jeito que tu pensa.
@@ -110,13 +110,13 @@
     루이자: 조용해졌네. 내가 몰랐으면 하는 걸 뭔가 알고 있구나.
 
 30. HENRIQUE: Sei que estão usando vozes reais para treinar as falsas, gravações que o Farol tinha feito. A sua também.
-    엔히키: 진짜 목소리로 가짜를 학습시키고 있다는 걸 알아. Farol이 했던 녹음들로. 네 것도.
+    엔히키: 진짜 목소리로 가짜를 학습시키고 있다는 걸 알아. 파롤이 했던 녹음들로. 네 것도.
 
 31. LUÍSA: A minha? De onde, se eu nunca dei entrevista para essa gente?
     루이자: 내 거? 그 사람들한테 인터뷰 한 번 한 적 없는데 어디서?
 
 32. HENRIQUE: De 2021. Do Farol. Uma ligação sua para a sua mãe, grampeada sem mandado.
-    엔히키: 2021년. Farol에서. 너희 어머니한테 건 통화야. 영장 없이 도청된.
+    엔히키: 2021년. 파롤에서. 너희 어머니한테 건 통화야. 영장 없이 도청된.
 
 33. LUÍSA: A ligação da enchente... não, aquela foi depois. A da dívida, quando eu chorei como se fosse criança.
     루이자: 홍수 때 통화…… 아니, 그건 나중이야. 빚 얘기 한 거. 내가 애처럼 울었던.
@@ -290,7 +290,7 @@
     엔히키: 아뇨, 괜찮습니다, 의원님. 감사하지만 고이아스산이라도 안 마시겠습니다.
 
 88. AUGUSTO: Ah, verdade. O senhor não toma café com gente da política. Me contaram, e eu achei bonito.
-    아우구스투: 아, 맞다. 정치하는 사람들하곤 커피 안 마신다지. 들었네. 멋지다고 생각했지.
+    아우구스투: 아, 그렇지. 정치하는 사람들하곤 커피 안 마신다지. 들었네. 멋지다고 생각했지.
 
 89. HENRIQUE: Com gente nenhuma, senador. É uma mania antiga, que não tem nada a ver com o senhor.
     엔히키: 누구하고도요, 의원님. 오래된 버릇이고, 의원님하곤 상관없습니다.
@@ -319,7 +319,7 @@
 97. HENRIQUE: Ele falou em fiscais arrependidos, uma expressão que só aparece num servidor apreendido. De onde ele tirou isso?
     엔히키: 후회하는 참관인들이라고 했어요. 압수된 서버에만 나오는 표현이죠. 그걸 어디서 가져왔을까요?
 
-98. AUGUSTO: Da equipe dele, imagino. Eu não escrevo discurso de ninguém, nem que me pagassem.
+98. AUGUSTO: Da equipe dele, imagino. Eu não escrevo discurso de ninguém, nem que me paguem.
     아우구스투: 자기 팀이겠지. 난 남의 연설문 안 쓰네. 돈을 준대도.
 
 99. HENRIQUE: Mas o senhor paga quem escreve, e quem paga costuma escolher as palavras.
@@ -365,7 +365,7 @@
      아우구스투: 아, 그 유명한 질문. 대답해 주지. 내는 건 나야. 자네가 태어나기 전부터 늘 그랬어.
 
 113. HENRIQUE: Pagou o Otávio também, enquanto ele montava o Farol?
-     엔히키: 오타비우가 Farol을 세우는 동안 그 사람한테도 돈을 주셨나요?
+     엔히키: 오타비우가 파롤을 세우는 동안 그 사람한테도 돈을 주셨나요?
 
 114. AUGUSTO: ...
      아우구스투: ……

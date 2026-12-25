@@ -30,7 +30,7 @@
     헤난: 고르두는 말이 너무 많아. 언젠가 그것 땜에 일 터질 거야. 어디서들 왔어?
 
 04. NANDA: Da capital, mano. Zona sul. A gente tem uma agência de marketing político que cuida de disparo em massa.
-    난다: 수도에서요, 형. 남부 쪽. 대량 발송 맡는 정치 마케팅 에이전시 해요.
+    난다: 상파울루 시내에서요, 형. 남쪽 동네. 대량 발송 맡는 정치 마케팅 에이전시 해요.
 
 05. RENAN: Marketing político. Todo mundo agora é marketing político, como se a eleição fosse feira de rolo.
     헤난: 정치 마케팅이라. 요즘은 다들 정치 마케팅이지. 선거가 무슨 벼룩시장이라도 되는 것처럼.
@@ -48,13 +48,13 @@
     데보라: 들려요. 신호는 약하지만 들려요. 끊기면 10분 안에 들어갈게요.
 
 10. RENAN: Cê tá falando sozinho, Ricardo?
-    헤난: 혼자 중얼거려요, 히카르두?
+    헤난: 혼자 중얼거리는 거야, 히카르두?
 
 11. HENRIQUE: Rezando. Minha mãe manda que eu reze antes de fechar qualquer negócio.
     엔히키: 기도하는 거요. 우리 어머니가 거래 맺기 전엔 꼭 기도하라고 하시거든요.
 
 12. RENAN: Mãe japonesa reza?
-    헤난: 일본 엄마도 기도해요?
+    헤난: 일본 엄마도 기도해?
 
 13. HENRIQUE: Reza em dois idiomas. Por garantia, caso Deus não entenda português.
     엔히키: 두 개 언어로 기도하세요. 혹시 하느님이 포르투갈어를 못 알아들으실 경우를 대비해서요.
@@ -104,7 +104,7 @@
 27. HENRIQUE: Base segmentada ou base fria? Não adianta mandar vídeo para quem não vai acreditar.
     엔히키: 세분화된 명단이에요, 아니면 아무 명단이에요? 안 믿을 사람한테 영상 보내 봐야 소용없거든요.
 
-28. RENAN: Segmentada. Bairro, igreja, time de futebol, dívida no banco, até em quem a pessoa disse que vota na pesquisa eleitoral.
+28. RENAN: Segmentada. Bairro, igreja, time de futebol, dívida no banco, até em quem a pessoa disse que ia votar na pesquisa eleitoral.
     헤난: 세분화된 거. 동네, 교회, 축구팀, 은행 빚, 심지어 여론조사에서 누굴 찍겠다고 했는지까지.
 
 29. NANDA: Dívida no banco? Como cês sabem disso sem que o banco perceba?
@@ -117,7 +117,7 @@
     엔히키: 영상이 필요해요. 많이요. 선거전이 제대로 달아오르는 9월부터요.
 
 32. RENAN: Vídeo seu ou vídeo nosso?
-    헤난: 당신네 영상이요, 우리 영상이요?
+    헤난: 당신네 영상이야, 우리 영상이야?
 
 33. HENRIQUE: E qual seria a diferença, no preço e no risco?
     엔히키: 가격이랑 위험 면에서 무슨 차이가 있죠?
@@ -183,7 +183,7 @@
     난다: 카이우, 들려? 들어왔어. 여기 미친 듯이 추워.
 
 53. CAIO: Ouvindo. Conecta o cabo na porta de serviço do rack da esquerda, antes que alguém apareça.
-    카이우: 들려요. 누가 오기 전에 왼쪽 랙 서비스 포트에 케이블 꽂아요.
+    카이우: 들려. 누가 오기 전에 왼쪽 랙 서비스 포트에 케이블 꽂아.
 
 54. NANDA: Conectei. Mano, oito placas de vídeo por máquina. Isso é render pesado, coisa que nem estúdio de cinema tem.
     난다: 꽂았어. 형, 기계당 그래픽카드가 여덟 개야. 영화 스튜디오에도 없을 만큼 무거운 렌더링이야.
@@ -230,8 +230,8 @@
 68. NANDA: (lendo) "Quatro de outubro, quinze horas. Âncora de telejornal: Urgente. A candidata Teresa Moraes Lins foi internada às pressas. Estado grave."
     난다: (읽으며) "10월 4일 15시. 뉴스 앵커: 긴급. 테레자 모라이스 린스 후보가 긴급 입원했습니다. 위중한 상태입니다."
 
-69. CAIO: Três da tarde do primeiro turno. Cinco horas antes de fechar a votação, quando ninguém tiver tempo de desmentir.
-    카이우: 1차 투표일 오후 3시. 투표 마감 다섯 시간 전, 아무도 반박할 시간이 없을 때.
+69. CAIO: Três da tarde do primeiro turno. Duas horas antes de fechar a votação, quando ninguém tiver tempo de desmentir.
+    카이우: 1차 투표일 오후 3시. 투표 마감 두 시간 전, 아무도 반박할 시간이 없을 때.
 
 70. NANDA: E tem mais. Tem uma pasta só de "fiscal arrependido", como se fosse uma série.
     난다: 더 있어. 「후회하는 참관인」만 모은 폴더가 있어. 무슨 시리즈처럼.
@@ -246,10 +246,10 @@
     헤난: 우리 아버지도 그랬어. 바로 옆에서 사탕수수 베다가 죽었지. 아무도 도와주지 않았고.
 
 74. NANDA: (lendo) "Segundo turno, noite. Homem de colete de fiscal: Eu vi trocarem os boletins de urna. Me pagaram. Peço perdão ao Brasil."
-    난다: (읽으며) "결선 밤. 참관인 조끼를 입은 남자: 투표소 보고서를 바꿔치는 걸 봤습니다. 돈을 받았습니다. 국민께 용서를 빕니다."
+    난다: (읽으며) "결선 밤. 참관인 조끼를 입은 남자: 투표소 집계표를 바꿔치는 걸 봤습니다. 돈을 받았습니다. 국민께 용서를 빕니다."
 
 75. CAIO: Boletim de urna. Eles querem atacar o papel que comprova o resultado, o que cada mesário assina.
-    카이우: 투표소 집계표. 결과를 증명하는 종이를 공격하려는 거야. 투표사무원 하나하나가 서명하는 그거.
+    카이우: 투표소 집계표. 결과를 증명하는 종이를 공격하려는 거야. 투표 관리원 하나하나가 서명하는 그거.
 
 76. NANDA: Mano, isso aqui não é campanha. Isso aqui é golpe com legenda, feito pra que ninguém confie na apuração.
     난다: 형, 이건 선거운동이 아니야. 자막 달린 쿠데타지. 아무도 개표를 못 믿게 만들려고.
@@ -258,7 +258,7 @@
     카이우: 마지막 폴더. 「보조 자료. 발송 금지.」 열어. 근데 내가 확인하기 전엔 아무것도 복사하지 마.
 
 78. NANDA: (lendo) "Pacote de provas: quarenta boletins de urna adulterados, fotos, planilhas. Entrega em mãos. Vinte e quatro de outubro."
-    난다: (읽으며) "증거 패키지: 조작된 투표소 보고서 40장, 사진, 스프레드시트. 직접 전달. 10월 24일."
+    난다: (읽으며) "증거 패키지: 조작된 투표소 집계표 40장, 사진, 스프레드시트. 직접 전달. 10월 24일."
 
 79. HENRIQUE: ...
     엔히키: ……

@@ -70,7 +70,7 @@
 ### 장면 1 — 면회실, 감옥 생활의 위트
 
 16. HENRIQUE: Recebi sua mensagem em novembro, horas depois que o senhor foi preso. "Outubro de 2026. Te espero."
-    엔히키: 11월에 메시지 받았어요. 체포되시고 몇 시간 뒤에요. "2026년 10월. 기다리마."
+    엔히키: 11월에 메시지 받았어요. 체포되시고 몇 시간 뒤에요. "2026년 10월. 기다리고 있겠네."
 
 17. OTÁVIO: Pontualidade é a última vaidade de um velho, ainda que ele não tenha mais relógio.
     오타비우: 시간 엄수는 늙은이의 마지막 허영이지. 이제 시계가 없어도 말이야.
@@ -213,8 +213,8 @@
 62. HENRIQUE: Eu não tenho paciência, Professor. Tenho noventa dias até o segundo turno, e a fábrica não espera.
     엔히키: 저는 인내심이 없어요, 교수님. 결선까지 90일이 남았고, 그 공장은 기다려 주지 않아요.
 
-63. OTÁVIO: Noventa e sete, para ser exato. Você sempre arredondou mal, mesmo quando eu corrigia os seus relatórios.
-    오타비우: 정확히는 97일. 자네는 내가 보고서를 고쳐 줄 때도 늘 반올림을 못 했지.
+63. OTÁVIO: Noventa e seis, para ser exato. Você sempre arredondou mal, mesmo quando eu corrigia os seus relatórios.
+    오타비우: 정확히는 96일. 자네는 내가 보고서를 고쳐 줄 때도 늘 반올림을 못 했지.
 
 64. HENRIQUE: O que não morre no Brasil, Professor?
     엔히키: 브라질에서 죽지 않는 게 뭡니까, 교수님?
@@ -271,7 +271,7 @@
     오타비우: 이길 필요가 없는 자에게. 아무도 통치하지 못하고, 나라가 집계 결과를 더는 믿지 않으면 그걸로 충분한 자.
 
 82. HENRIQUE: O senhor sabia que estão treinando as vozes com gravações que o Farol fez?
-    엔히키: Farol이 만든 녹음으로 목소리를 학습시키고 있다는 거 알고 계셨어요?
+    엔히키: 파롤이 만든 녹음으로 목소리를 학습시키고 있다는 거 알고 계셨어요?
 
 83. OTÁVIO: ...
     오타비우: ……
@@ -324,8 +324,8 @@
 98. HENRIQUE: Não esqueci. Me arrependo, e bem que eu queria ter escolhido outro padrinho.
     엔히키: 안 잊었어요. 후회해요. 다른 대부를 골랐으면 좋았을 텐데.
 
-99. OTÁVIO: Arrependimento é luxo de quem ainda tem tempo, e eu não sei quanto ainda me resta.
-    오타비우: 후회는 아직 시간이 있는 사람의 사치야. 난 얼마나 남았는지 모르겠고.
+99. OTÁVIO: Arrependimento é luxo de quem ainda tem muito tempo pela frente.
+    오타비우: 후회는 아직 시간이 많이 남은 사람의 사치야.
 
 100. HENRIQUE: E o senhor não tem?
      엔히키: 국장님은 없으세요?
@@ -385,7 +385,7 @@
      엔히키: 말씀하세요.
 
 119. OTÁVIO: Que você não conte a ninguém o que eu vou dizer. Nem à sua delegada, nem à sua jornalista.
-     오타비우: 내가 할 말을 아무한테도 하지 않는 것. 자네 경찰 수사관한테도, 자네 기자한테도.
+     오타비우: 내가 할 말을 아무한테도 하지 않는 것. 자네 그 수사관한테도, 자네 기자한테도.
 
 120. HENRIQUE: Não posso prometer isso, e o senhor sabe que eu estaria mentindo se prometesse.
      엔히키: 그건 약속 못 해요. 약속하면 거짓말이 된다는 거, 국장님도 아시잖아요.
@@ -399,7 +399,7 @@
 123. OTÁVIO: Sei. Por isso confio. Quem promete fácil mente fácil, e você nunca foi de prometer.
      오타비우: 알지. 그래서 믿는 거야. 쉽게 약속하는 자는 쉽게 거짓말하지. 자네는 약속하는 사람이 아니었어.
 
-124. HENRIQUE: Então fala, Professor.
+124. HENRIQUE: Então fale, Professor.
      엔히키: 그럼 말씀하세요, 교수님.
 
 125. OTÁVIO: Três datas. Escute uma vez só. Não repito e não escrevo.
@@ -488,4 +488,4 @@
 
 ## 다음 화 예고
 
-5부 3화 — «Fazenda de cliques» — 리베이랑프레투 외곽의 사탕수수밭 사이 창고. 수천 대의 휴대폰이 벽을 메우고 AI 서버가 밤새 돌아간다. 현장 지원으로 돌아온 Nanda와 함께 대량 발송 업자로 위장해 잠입한 Henrique는 서버 속에서 결선을 겨냥한 딥페이크 대본을 발견한다. 그러나 너무 쉽게 성공한 작전 끝에 Nanda가 중얼거린다. 「이건 미끼야.」
+5부 3화 — «Fazenda de cliques» — 리베이랑프레투 외곽의 사탕수수밭 사이 창고. 수천 대의 휴대폰이 벽을 메우고 AI 서버가 밤새 돌아간다. 현장 지원으로 돌아온 Nanda와 함께 대량 발송 의뢰인으로 위장해 잠입한 Henrique는 서버 속에서 결선을 겨냥한 딥페이크 대본을 발견한다. 그러나 너무 쉽게 성공한 작전 끝에 Nanda가 중얼거린다. 「이건 미끼야.」
