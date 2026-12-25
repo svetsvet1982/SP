@@ -165,8 +165,8 @@
 47. OTÁVIO: Não. Chamei para te dar parabéns pelo novo emprego. Quem diria que voltariam a confiar em você.
     오타비우: 아니. 새 직장 축하해 주려고 불렀지. 그들이 자네를 다시 믿게 될 줄 누가 알았겠나.
 
-48. HENRIQUE: Até isso chega aqui dentro, antes mesmo que eu tenha assinado o termo de posse?
-    엔히키: 제가 임명 서류에 서명하기도 전에 그런 소식까지 여기 들어와요?
+48. HENRIQUE: Até isso chega aqui dentro, antes mesmo que eu tenha esquentado a cadeira?
+    엔히키: 제 자리가 데워지기도 전에 그런 소식까지 여기 들어와요?
 
 49. OTÁVIO: Saiu no Diário Oficial. Eu leio o Diário Oficial como quem lê romance, procurando o assassino.
     오타비우: 관보에 났잖아. 난 관보를 소설 읽듯이 읽어. 범인을 찾으면서.
@@ -205,7 +205,7 @@
     오타비우: 정당은 선거 때마다 이름을 바꾸고, 가끔 후보는 도중에 피선거권을 잃지. 더 멀어졌어.
 
 60. HENRIQUE: O senhor está brincando de quente e frio comigo.
-    엔히키: 저랑 숨바꼭질 놀이를 하시네요.
+    엔히키: 저랑 「뜨거워, 차가워」 놀이를 하시네요.
 
 61. OTÁVIO: Estou te dando uma aula. Os outros pagam com remição de pena. Você paga com paciência.
     오타비우: 수업을 해 주는 거야. 다른 학생들은 감형으로 수업료를 내지. 자네는 인내심으로 내고.
@@ -219,14 +219,14 @@
 64. HENRIQUE: O que não morre no Brasil, Professor?
     엔히키: 브라질에서 죽지 않는 게 뭡니까, 교수님?
 
-65. OTÁVIO: O cartório, meu filho. O carimbo. O papel que diz de quem é a terra, seja quem for que a trabalhe.
+65. OTÁVIO: O cartório, meu filho. O carimbo. O papel que diz de quem é a terra, seja quem for que trabalhe nela.
     오타비우: 등기소야, 얘야. 도장. 누가 그 땅을 일구든, 땅이 누구 것인지 말해 주는 종이.
 
 66. HENRIQUE: Ou seja, quem tem o carimbo tem o país, não importa quem ganhe a eleição.
     엔히키: 그러니까 누가 선거에서 이기든, 도장을 가진 사람이 나라를 가진다는 거군요.
 
 67. OTÁVIO: Desde as capitanias. Quem escrevia o registro mandava mais que o rei, embora nunca aparecesse no retrato.
-    오타비우: 분봉 영지 시절부터. 기록을 쓰는 자가 왕보다 더 큰 권력을 가졌지. 초상화엔 한 번도 안 나왔지만.
+    오타비우: 세습 카피타니아 시절부터. 기록을 쓰는 자가 왕보다 더 큰 권력을 가졌지. 초상화엔 한 번도 안 나왔지만.
 
 68. HENRIQUE: E hoje? Quem escreve o registro?
     엔히키: 그럼 지금은요? 누가 등기를 쓰죠?
@@ -301,7 +301,7 @@
     엔히키: 전 분석관이었어요. 아무리 저를 그 방에 앉히고 싶으셔도, 전 어떤 시스템도 설계하지 않았어요.
 
 91. OTÁVIO: Não? Tem certeza do que vai dizer agora, meu filho? Pense antes que seja tarde para desdizer.
-    오타비우: 아니라고? 지금 하려는 말에 확신이 있나, 얘야? 말을 물리기엔 늦기 전에 생각해 봐.
+    오타비우: 아니라고? 지금 하려는 말에 확신이 있나, 얘야? 말을 물릴 수 없게 되기 전에 생각해 봐.
 
 92. HENRIQUE: Tenho.
     엔히키: 확실합니다.

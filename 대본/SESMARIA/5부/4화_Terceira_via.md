@@ -9,8 +9,8 @@
 > - 반영 현안: P12 (2026 대선 — 후보 전원 가상, 여론조사·TV 토론·연합 협상 「toma lá dá cá」) · P10 (딥페이크의 선택적 표적)
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 예외 30단어 이내 3회: 03·70·84번 턴).
-> - 문법 초점: 반사실 가정(se tivesse..., teria...) · 조건법의 완곡 화법(eu diria, seria bom) · 접속법 현재·반과거(quer que, como se, por mais que) · 수동태(foi divulgada, foram trocados) · 간접화법(ele disse que...) · 방송 격식체
-> - 핵심 어휘: pesquisa eleitoral, urna, TSE, segundo turno, deepfake, impugnação, inelegível, totalização, apuração (재등장: vazar, caixa dois, propina, emenda parlamentar, fonte, cartório)
+> - 문법 초점: 반사실 가정(se tivesse..., teria...) · 조건법의 완곡 화법(eu diria, seria bom) · 접속법 현재·반과거(quer que, como se, por mais que) · 수동태(divulgada, sendo trocados, será transmitido, já foi investigada) · 간접화법(ele disse que...) · 방송 격식체
+> - 핵심 어휘: pesquisa eleitoral, urna, TSE, segundo turno, deepfake, inelegível, totalização, apuração (재등장: vazar, caixa dois, propina, emenda parlamentar, cartório)
 > - 이번 화의 복선 설치/회수: Fábio의 실언 「fiscais arrependidos」(→3화 미끼 서버 속 대본과 일치) · Augusto 「Minha filha cuida dos números」(→5부 10화, Augusto는 자신이 주인이라 믿음) · Augusto의 제안 「Diretor-geral」(→5부 11화 공개 자백의 대가) · 「Quem paga a conta?」 5부 첫 정면 사용(Augusto가 되받음)
 
 ---
@@ -22,8 +22,8 @@
 01. PRODUTORA: Luísa, um minuto. Respira.
     프로듀서: 루이자, 1분 전. 숨 쉬어.
 
-02. LUÍSA: Bah, eu respiro desde 1992. Pode contar, que até hoje ninguém me ensinou a respirar no ar.
-    루이자: 어휴, 난 1992년부터 숨 쉬었어. 세어 봐, 지금까지 생방송에서 숨 쉬는 법은 아무도 안 가르쳐 줬지만.
+02. LUÍSA: Bah, eu respiro desde 1991. Pode acreditar, que até hoje ninguém me ensinou a respirar no ar.
+    루이자: 어휴, 난 1991년부터 숨 쉬었어. 진짜야, 근데 생방송에서 숨 쉬는 법은 지금까지 아무도 안 가르쳐 줬어.
 
 03. LUÍSA: (lendo) "Boa noite. Faltam quarenta dias para o primeiro turno, e uma pesquisa eleitoral divulgada hoje embaralhou a corrida presidencial."
     루이자: (읽으며) "안녕하십니까. 1차 투표까지 40일 남았습니다. 그리고 오늘 발표된 여론조사가 대선 판도를 뒤흔들었습니다."
@@ -43,8 +43,8 @@
 08. PRODUTORA: Corta. Perfeito. Tem um cara de crachá azul te esperando, e ele disse que não sairia daqui sem te ver.
     프로듀서: 컷. 완벽해. 파란 출입증 단 남자가 기다리고 있어. 너 안 보면 안 가겠대.
 
-09. LUÍSA: Crachá azul? Governo. E que cara de enterro ele tem, se é que tu reparaste?
-    루이자: 파란 출입증? 정부네. 혹시 봤으면, 장례식 표정은 어떤 표정이야?
+09. LUÍSA: Crachá azul? Governo. E ele está com cara de enterro, se é que tu reparou?
+    루이자: 파란 출입증? 정부네. 혹시 봤어? 초상집 같은 얼굴이야?
 
 10. PRODUTORA: Cara de quem não dorme há uma semana. Japonês, alto, terno amassado, como se tivesse dormido nele.
     프로듀서: 일주일째 못 잔 얼굴. 일본계, 키 크고, 양복이 구겨졌어. 그걸 입고 잔 것처럼.
@@ -61,7 +61,7 @@
 14. HENRIQUE: Ver televisão com uma amiga, como qualquer eleitor faria.
     엔히키: 친구랑 TV 보러. 여느 유권자처럼.
 
-15. LUÍSA: Tu nunca vês televisão. Tu vês gente mentindo na televisão, que é bem diferente.
+15. LUÍSA: Tu nunca vê televisão. Tu vê gente mentindo na televisão, que é bem diferente.
     루이자: 넌 TV 안 보잖아. TV에서 거짓말하는 사람들을 보지. 그건 완전히 다르고.
 
 
@@ -73,10 +73,10 @@
 17. LUÍSA: Três institutos dizem o mesmo, embora usem métodos diferentes. Não é erro. É onda.
     루이자: 조사기관 세 곳이 방법은 달라도 같은 결과를 내놨어. 오류가 아니야. 바람이야.
 
-18. HENRIQUE: Onda tem vento. De onde vem o vento do Fábio, se ele nem tinha partido há um ano?
+18. HENRIQUE: Onda tem vento. De onde vem o vento do Fábio, se um ano atrás ele nem tinha partido?
     엔히키: 바람엔 원천이 있지. 1년 전엔 정당도 없던 파비우의 바람은 어디서 불어오는 거야?
 
-19. LUÍSA: Dos vídeos falsos, dos deepfakes. Mas não do jeito que tu pensas.
+19. LUÍSA: Dos vídeos falsos, dos deepfakes. Mas não do jeito que tu pensa.
     루이자: 가짜 영상, 딥페이크에서. 근데 네가 생각하는 방식은 아니야.
 
 20. HENRIQUE: Explica, como se eu não entendesse nada de rede social.
@@ -106,7 +106,7 @@
 28. HENRIQUE: ...
     엔히키: ……
 
-29. LUÍSA: Tu ficaste quieto. Tu sabes alguma coisa que não queres que eu saiba.
+29. LUÍSA: Tu ficou quieto. Tu sabe alguma coisa que não quer que eu saiba.
     루이자: 조용해졌네. 내가 몰랐으면 하는 걸 뭔가 알고 있구나.
 
 30. HENRIQUE: Sei que estão usando vozes reais para treinar as falsas, gravações que o Farol tinha feito. A sua também.
@@ -118,19 +118,19 @@
 32. HENRIQUE: De 2021. Do Farol. Uma ligação sua para a sua mãe, grampeada sem mandado.
     엔히키: 2021년. Farol에서. 너희 어머니한테 건 통화야. 영장 없이 도청된.
 
-33. LUÍSA: A ligação da enchente... não, aquela foi antes. A da dívida, quando eu chorei como se fosse criança.
-    루이자: 홍수 때 통화…… 아니, 그건 그 전이야. 빚 얘기 한 거. 내가 애처럼 울었던.
+33. LUÍSA: A ligação da enchente... não, aquela foi depois. A da dívida, quando eu chorei como se fosse criança.
+    루이자: 홍수 때 통화…… 아니, 그건 나중이야. 빚 얘기 한 거. 내가 애처럼 울었던.
 
 34. HENRIQUE: Eu queria ter te contado antes. Se eu tivesse falado, talvez você estivesse mais protegida. Pedi um mês.
     엔히키: 더 일찍 말하고 싶었어. 내가 말했다면 넌 더 안전했을지도 몰라. 한 달만 달라고 했어.
 
-35. LUÍSA: Um mês? Tu e os teus prazos. Agora, já que me deves isso, me dá uma pauta.
+35. LUÍSA: Um mês? Tu e os teus prazos. Agora, já que me deve isso, me dá uma pauta.
     루이자: 한 달? 너랑 네 기한이란. 이제 나한테 빚졌으니 기삿거리나 하나 줘.
 
 36. HENRIQUE: Ainda não. Se vazar agora, eles trocam de fábrica antes que a gente chegue perto.
     엔히키: 아직은 안 돼. 지금 새어 나가면 우리가 다가가기도 전에 공장을 바꿀 거야.
 
-37. LUÍSA: Eles já trocaram. Tu mesmo me disseste que a de Ribeirão era isca, lembras?
+37. LUÍSA: Eles já trocaram. Tu mesmo me disse que a de Ribeirão era isca, lembra?
     루이자: 벌써 바꿨잖아. 히베이랑 건 미끼였다고 네가 말했잖아, 기억 안 나?
 
 38. HENRIQUE: Então me diz quem financia o Fábio, já que você sempre sabe quem paga.
@@ -148,7 +148,7 @@
 42. HENRIQUE: Augusto Brandão Leme.
     엔히키: 아우구스투 브랑덩 레미.
 
-43. LUÍSA: Ele chega hoje, no camarote do patrocinador. Tu vais falar com ele, ou preferes que eu vá?
+43. LUÍSA: Ele chega hoje, no camarote do patrocinador. Tu vai falar com ele, ou prefere que eu vá?
     루이자: 오늘 와. 후원사 특별석에. 네가 얘기할 거야, 아니면 내가 갈까?
 
 44. HENRIQUE: Ele vai falar comigo. Ele sempre escolhe a hora, como se o relógio fosse dele.
@@ -158,7 +158,7 @@
     루이자: 티 내지 마. 후보가 오고 있어. 널 알아보면 곤란해.
 
 46. FÁBIO: Com licença. Luísa Ferraz? Adoro o seu trabalho, embora a senhora não goste muito do meu.
-    파비우: 실례합니다. 루이자 페하스 씨? 당신 일을 좋아합니다. 당신은 제 일을 별로 안 좋아하시겠지만요.
+    파비우: 실례합니다. 루이자 페하스 기자님? 기자님 기사 정말 좋아합니다. 기자님은 제 일을 별로 안 좋아하시겠지만요.
 
 47. LUÍSA: Candidato. Obrigada. O senhor está nervoso, faltando dez minutos para o debate?
     루이자: 후보님. 감사합니다. 토론 10분 전인데 긴장되세요?
@@ -190,8 +190,8 @@
 55. PAULO: Estão nas ruas, candidata. Ao contrário dos seus hospitais, que só existem no papel e na emenda parlamentar.
     파울루: 거리에 있습니다, 후보님. 종이와 의원 예산 수정안 속에만 있는 후보님 병원들과는 달리요.
 
-56. LUÍSA: Começaram com sangue. Ótimo para a audiência, embora seja triste para quem está em casa.
-    루이자: 피 튀기며 시작했네. 집에서 보는 사람들한텐 슬프지만 시청률엔 최고야.
+56. LUÍSA: Começaram com sangue. Ótimo para a audiência, embora seja triste de assistir.
+    루이자: 피 튀기며 시작했네. 보기엔 씁쓸해도 시청률엔 최고야.
 
 57. HENRIQUE: Péssimo para o país. E repara que, enquanto eles brigam, o Fábio sorri.
     엔히키: 나라한텐 최악이지. 그리고 봐, 둘이 싸우는 동안 파비우는 웃고 있어.
@@ -211,7 +211,7 @@
 62. HENRIQUE: Gente de verdade, ou chip aquecido num galpão do interior?
     엔히키: 진짜 사람이야, 아니면 내륙 어느 창고에서 데운 칩이야?
 
-63. LUÍSA: Tu és paranoico.
+63. LUÍSA: Tu é paranoico.
     루이자: 너 편집증이야.
 
 64. HENRIQUE: Eu sou pago para ser, e ainda acho que ganho pouco.
@@ -238,7 +238,7 @@
 71. HENRIQUE: ...
     엔히키: ……
 
-72. LUÍSA: Henrique? Tu ficaste branco, como se tivesses visto um fantasma.
+72. LUÍSA: Henrique? Tu ficou branco, como se tivesse visto um fantasma.
     루이자: 엔히키? 얼굴이 하얘졌어. 유령이라도 본 것처럼.
 
 73. HENRIQUE: "Fiscais arrependidos." Foi exatamente isso que ele disse, com essas palavras?
@@ -265,8 +265,8 @@
 80. LUÍSA: Isso é matéria de capa, Henrique. Se eu publicasse amanhã, derrubava o debate inteiro.
     루이자: 이건 1면 기사야, 엔히키. 내일 내보내면 토론 전체가 무너질 거야.
 
-81. HENRIQUE: Isso é uma frase. Frase não é prova, e sem prova ele pede impugnação contra você. Ainda.
-    엔히키: 이건 문장일 뿐이야. 문장은 증거가 아니고, 증거 없으면 그가 너한테 이의를 제기할 거야. 아직은.
+81. HENRIQUE: Isso é uma frase. Frase não é prova, e sem prova ele te processa amanhã mesmo. Ainda não.
+    엔히키: 이건 문장일 뿐이야. 문장은 증거가 아니고, 증거 없으면 그가 당장 내일 널 고소할 거야. 아직은 안 돼.
 
 82. MEDIADOR: Candidata Teresa, direito de resposta. A senhora tem trinta segundos.
     사회자: 테레자 후보, 반론권입니다. 30초 드리겠습니다.
@@ -278,19 +278,19 @@
     테레자: (읽으며) "저 후보는 자기가 이겨야만 유효한 선거를 원합니다. 그건 이름이 있습니다. 민주주의는 아닙니다."
 
 85. PRODUTORA: Luísa, o senador chegou. Camarote três. Pediu que levassem até ele "o moço novo da Abin".
-    프로듀서: 루이자, 상원의원 도착했어. 3번 특별석. 「아빈의 새 젊은이」를 데려와 달래.
+    프로듀서: 루이자, 상원의원 도착했어. 3번 특별석. 「아빈에 새로 온 젊은 친구」를 데려와 달래.
 
 
 ### 절정 — 토론 후, 방송국 VIP 라운지
 
 86. AUGUSTO: Senta, moço. Aceita um cafezinho? Coado na hora, uai, como se fazia na fazenda do meu pai.
-    아우구스투: 앉아요, 젊은이. 커피 한잔할래요? 갓 내린 거요. 우리 아버지 농장에서 내리던 식으로.
+    아우구스투: 앉게, 젊은이. 커피 한잔하겠나? 갓 내린 걸세. 우리 아버지 농장에서 내리던 식으로.
 
 87. HENRIQUE: Não, obrigado, senador. Agradeço, mas eu não tomaria nem que fosse de Goiás.
     엔히키: 아뇨, 괜찮습니다, 의원님. 감사하지만 고이아스산이라도 안 마시겠습니다.
 
 88. AUGUSTO: Ah, verdade. O senhor não toma café com gente da política. Me contaram, e eu achei bonito.
-    아우구스투: 아, 맞다. 정치하는 사람들하곤 커피 안 마신다고. 들었어요. 멋지다고 생각했지.
+    아우구스투: 아, 맞다. 정치하는 사람들하곤 커피 안 마신다지. 들었네. 멋지다고 생각했지.
 
 89. HENRIQUE: Com gente nenhuma, senador. É uma mania antiga, que não tem nada a ver com o senhor.
     엔히키: 누구하고도요, 의원님. 오래된 버릇이고, 의원님하곤 상관없습니다.
@@ -314,25 +314,25 @@
     엔히키: 그래도 물던데요. 오늘 2천만 명 앞에서 전자투표기를 물었어요.
 
 96. AUGUSTO: Mordeu? Ele só disse que o povo tem dúvida. O povo tem, uai, e não é crime duvidar.
-    아우구스투: 물었다고? 국민이 의문을 갖고 있다고만 했지. 국민은 의문이 있어요. 의심하는 건 죄가 아니고.
+    아우구스투: 물었다고? 국민이 의문을 갖고 있다고만 했지. 국민은 의문이 있어. 의심하는 건 죄가 아니고.
 
 97. HENRIQUE: Ele falou em fiscais arrependidos, uma expressão que só aparece num servidor apreendido. De onde ele tirou isso?
     엔히키: 후회하는 참관인들이라고 했어요. 압수된 서버에만 나오는 표현이죠. 그걸 어디서 가져왔을까요?
 
 98. AUGUSTO: Da equipe dele, imagino. Eu não escrevo discurso de ninguém, nem que me pagassem.
-    아우구스투: 자기 팀이겠지. 난 남의 연설문 안 써요. 돈을 준대도.
+    아우구스투: 자기 팀이겠지. 난 남의 연설문 안 쓰네. 돈을 준대도.
 
 99. HENRIQUE: Mas o senhor paga quem escreve, e quem paga costuma escolher as palavras.
     엔히키: 하지만 쓰는 사람한테 돈을 주시잖아요. 돈 내는 사람이 보통 단어도 고르죠.
 
 100. AUGUSTO: Eu pago muita gente, moço. Pago peão, pago veterinário, pago padre, pago até quem reza por mim.
-     아우구스투: 난 많은 사람한테 돈 줘요, 젊은이. 일꾼, 수의사, 신부, 날 위해 기도해 주는 사람까지.
+     아우구스투: 난 많은 사람한테 돈을 주네, 젊은이. 일꾼, 수의사, 신부, 날 위해 기도해 주는 사람까지.
 
 101. HENRIQUE: E fábrica de vídeo falso, também entra nessa lista?
      엔히키: 가짜 영상 공장도 그 명단에 들어가요?
 
 102. AUGUSTO: Isso é trem de computador, moço. Eu mal sei mandar mensagem sem que minha neta me ajude.
-     아우구스투: 그건 컴퓨터 물건이야, 젊은이. 난 손녀가 안 도와주면 문자도 겨우 보내요.
+     아우구스투: 그건 컴퓨터 물건이야, 젊은이. 난 손녀가 안 도와주면 문자도 겨우 보내네.
 
 103. HENRIQUE: Mas sabe quem sabe, e sabe onde essa pessoa mora.
      엔히키: 하지만 누가 아는지는 아시죠. 그 사람이 어디 사는지도.
@@ -346,8 +346,8 @@
 106. AUGUSTO: Cuida dos dela. Ela tem o fundo dela, a vida dela. Moça moderna, que não pede bênção a ninguém.
      아우구스투: 자기 숫자를 관리하지. 자기 펀드, 자기 인생이 있어. 누구한테도 축복을 구하지 않는 요즘 애야.
 
-107. HENRIQUE: Ela me contratou uma vez, em 2025, antes que soubesse quem eu era.
-     엔히키: 그녀가 한 번 저를 고용했었죠. 2025년에, 제가 누군지 알기 전에요.
+107. HENRIQUE: Ela me contratou uma vez, em 2025, fingindo que não sabia quem eu era.
+     엔히키: 그녀가 2025년에 한 번 저를 고용했었죠. 제가 누군지 모르는 척하면서요.
 
 108. AUGUSTO: E o senhor espionou ela. Ela não guarda rancor, mas eu, se fosse o senhor, não contaria com isso.
      아우구스투: 그리고 자네는 그 애를 염탐했지. 그 애는 원한을 안 품지만, 내가 자네라면 그걸 믿진 않겠어.
@@ -455,31 +455,31 @@
      엔히키: 누구한테 명령하는데요?
 
 142. AUGUSTO: Em todo mundo que hoje manda no senhor.
-     아우구스투: 지금 당신한테 명령하는 모든 사람한테.
+     아우구스투: 지금 자네한테 명령하는 모든 사람한테.
 
-143. HENRIQUE: O senhor está me oferecendo um cargo dentro de uma TV, com o debate ainda ao vivo?
-     엔히키: 토론이 아직 생방송 중인데, 방송국 안에서 저한테 자리를 제안하시는 거예요?
+143. HENRIQUE: O senhor está me oferecendo um cargo dentro de uma emissora, com as câmeras ainda quentes?
+     엔히키: 카메라가 아직 식지도 않았는데, 방송국 안에서 저한테 자리를 제안하시는 거예요?
 
 144. AUGUSTO: A TV já desligou, moço. Aqui só tem nós dois e o café frio.
-     아우구스투: 방송은 벌써 꺼졌소, 젊은이. 여기엔 우리 둘과 식은 커피뿐이오.
+     아우구스투: 방송은 벌써 꺼졌네, 젊은이. 여기엔 우리 둘과 식은 커피뿐이야.
 
 145. HENRIQUE: E se eu disser não?
      엔히키: 제가 거절하면요?
 
 146. AUGUSTO: Ninguém diz não para mim antes de ouvir o cargo inteiro.
-     아우구스투: 자리가 뭔지 다 듣기도 전에 나한테 거절하는 사람은 없소.
+     아우구스투: 자리가 뭔지 다 듣기도 전에 나한테 거절하는 사람은 없네.
 
 147. HENRIQUE: Então diga o cargo inteiro.
      엔히키: 그럼 자리를 다 말씀해 보시죠.
 
 148. AUGUSTO: O Otávio levou vinte anos para chegar lá. O senhor chega em quatro.
-     아우구스투: 오타비우는 거기까지 20년 걸렸소. 당신은 4년이면 되지.
+     아우구스투: 오타비우는 거기까지 20년 걸렸지. 자네는 4년이면 돼.
 
 149. HENRIQUE: Chegar onde?
      엔히키: 어디까지요?
 
 150. AUGUSTO: Se o meu candidato ganhar, a Abin é sua, uai. Diretor-geral.
-     아우구스투: 내 후보가 이기면 아빈은 당신 거요. 국장 자리.
+     아우구스투: 내 후보가 이기면 아빈은 자네 거야. 국장 자리.
 
 
 ---

@@ -4,15 +4,15 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 5부 5화 · 서사 기능: 거리의 위협
-> - 배경: BR-116(Régis Bittencourt) 225km 지점, 가상 휴게소 「Posto Estrela do Vale」(9월 중순, 밤 21시~새벽 2시) — 트럭 운전석 → 휴게소 식당 → 휴게소 뒤편 PF 감시 차량 → 주차장 「pátio」 → 트럭 운전석
+> - 배경: BR-116(Régis Bittencourt) 상파울루–헤지스트루 구간, 가상 휴게소 「Posto Estrela do Vale」(9월 중순, 밤 21시~새벽 2시) — 트럭 운전석 → 휴게소 식당 → 휴게소 뒤편 PF 감시 차량 → 주차장 「pátio」 → 트럭 운전석
 > - 등장인물: Henrique(위장명 「Japa」, 견습 운전사), Zé Carlos(베테랑 운전사, 파라나 출신), Neide(여성 운전사), Gaúcho(젊은 운전사), Débora, Nanda, Cobra(조직자, Cleber Dantas — 전직 ROTA)
 > - 반영 현안: P12 (결선 직후 「도로 봉쇄」를 조직하는 메신저 그룹) · P2 (선거 불복 서사) · 경유값·운임 하한표·화물차 할부 등 운전사들의 실제 경제적 분노
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 예외 30단어 이내 2회: 01·61번 턴).
 > - 이번 화의 복선 설치/회수: 「Positivo」 — 적의 입에서 나오는 Tatu의 말(F8 변주, 4부 11화 이후) · 진짜 목소리의 「잘못된 숨」(1화 딥페이크 숨소리 서명의 반전) · Ivan과 재봉가위(F2, 4부 11화 회수 → 5부 12화) · 「dia vinte e seis」(결선 다음 날 → 5부 11·12화)
 > - 신규 어휘(운전사 은어): frete, tabela do piso, rebite, parcela, pátio, chapa, boleia, trecho, carga seca, QAP/QSL(무전 은어)
-> - 문법 초점: 미래 접속법(se o resultado vier, quando cair) · 접속법 현재(antes que, desde que, a não ser que, por mais que) · 접속법 반과거·조건법(se eu soubesse..., eu pararia) · 수동태(foi ativado, foi expulso) · 간접화법(ele disse que...)
-> - 핵심 어휘: segundo turno, apuração, urna, mesário, disparo em massa, deepfake, TSE, desinformação, pesquisa eleitoral (재등장: escuta, monitoramento, rastrear, laranja, mandado, alvo)
+> - 문법 초점: 미래 접속법(se o resultado vier, depois que sair, se pagar) · 접속법 현재(antes que, desde que, a não ser que, por mais que) · 접속법 반과거·조건법(se o senhor tivesse que chutar, nenhuma máquina respiraria) · 수동태(foi ativado, foi expulso) · 간접화법(ele disse que...)
+> - 핵심 어휘: segundo turno, apuração, urna, mesário, disparo em massa, deepfake, TSE, desinformação, pesquisa eleitoral (재등장: escuta, monitorar, rastrear, laranja, mandado, inquérito)
 
 ---
 
@@ -132,7 +132,7 @@
     가우슈: 2018년엔 들어 줬어. 일주일 만에 경유값을 내렸지. 아무도 가능하다고 생각 안 했는데.
 
 37. NEIDE: E depois subiu tudo de novo, como se nada tivesse acontecido. Eu lembro, Gaúcho.
-    네이지: 그러고 나서 아무 일 없었다는 듯이 다 다시 올랐지. 난 기억해, 가우쇼.
+    네이지: 그러고 나서 아무 일 없었다는 듯이 다 다시 올랐지. 난 기억해, 가우슈.
 
 38. HENRIQUE: A senhora não vai parar, Neide, mesmo que o grupo inteiro pare?
     엔히키: 그룹 전체가 멈춰도 네이지는 안 멈추실 거예요?
@@ -195,7 +195,7 @@
     난다: 아니요. 이건 진짜예요. 숨을 틀리게 쉬어요, 알죠? 어떤 기계도 그렇게 숨 쉬진 않을 거예요.
 
 57. DÉBORA: Errado como?
-    데보라: 어떻게 엉망인데요?
+    데보라: 어떻게 틀리는데요?
 
 58. NANDA: Respira no meio da palavra. Tosse. Fumante. Máquina não erra assim, a não ser que mandem.
     난다: 단어 중간에 숨을 쉬어요. 기침도 하고. 흡연자예요. 시키지 않는 한 기계는 그렇게 안 틀려요.
@@ -222,7 +222,7 @@
     난다: 그리고 끝에 「확인」. 타투가 그렇게 말했잖아요, 기억나요?
 
 66. DÉBORA: O Tatu era Exército. Isso aqui é PM, mais seco, mais acostumado a mandar.
-    데보라: 타투는 육군이었어요. 이건 주 경찰이에요. 더 건조하고, 명령하는 데 더 익숙한.
+    데보라: 타투는 육군이었어요. 이건 PM, 주 군경이에요. 더 건조하고, 명령하는 데 더 익숙한.
 
 67. NANDA: Tanto faz. Me dá um nó na garganta ouvir essa palavra na boca desse cara.
     난다: 상관없어요. 그 단어가 저 사람 입에서 나오니까 목이 메어요.
@@ -278,8 +278,8 @@
 84. HENRIQUE: Ouvi. Neide, hoje eu abro exceção, já que a noite vai ser longa. Tem cafezinho?
     엔히키: 들었어. 네이지, 밤이 길 것 같으니 오늘은 예외로 할게요. 커피 있어요?
 
-85. NEIDE: Tem. Tu não tomava café? Bom, café de posto é sagrado, até para quem não toma.
-    네이지: 있지. 너 커피 안 마시지 않았어? 뭐, 휴게소 커피는 안 마시는 사람한테도 신성하지.
+85. NEIDE: Tem. Tu não tinha cara de quem toma café. Bom, café de posto é sagrado, até para quem não toma.
+    네이지: 있지. 커피 마실 얼굴은 아니던데. 뭐, 휴게소 커피는 안 마시는 사람한테도 신성하지.
 
 
 ### 절정 — 휴게소 주차장 「pátio」, 자정
@@ -293,7 +293,7 @@
 88. ZÉ CARLOS: Eu, Comandante. Zé Carlos. Quarenta caminhões no meu grupo, se ninguém desistir até lá.
     제 카를루스: 저요, 사령관님. 제 카를루스. 그때까지 아무도 안 빠지면 우리 그룹에 트럭 40대예요.
 
-89. COBRA: Positivo. Aqui o seu kit: mil por caminhão, no Pix, hoje, desde que a lista de placas chegue.
+89. COBRA: Positivo. Aqui está o seu kit: mil por caminhão, no Pix, hoje, desde que a lista de placas chegue.
     코브라: 확인. 여기 당신 키트. 트럭당 천, 오늘 픽스로. 번호판 명단만 들어오면.
 
 90. NEIDE: Mil? Para não trabalhar?
@@ -335,7 +335,7 @@
 102. HENRIQUE: De um banco, na Faria Lima. Me trocaram por um aplicativo que nem sabe somar.
      엔히키: 파리아 리마의 은행이요. 덧셈도 못 하는 앱으로 저를 바꿨어요.
 
-103. COBRA: Faria Lima. Então você sabe que tudo isso é comprado, da pesquisa até o resultado.
+103. COBRA: Faria Lima. Então você sabe que tudo isso é comprado, da pesquisa eleitoral até o resultado.
      코브라: 파리아 리마라. 그럼 여론조사부터 결과까지 전부 매수된 거라는 거 알겠네.
 
 104. HENRIQUE: Sei que tudo tem preço. Por isso perguntei quem paga, já que ninguém dá mil reais de graça.
@@ -350,8 +350,8 @@
 107. HENRIQUE: Pagando quanto, e pago por quem?
      엔히키: 얼마 주는데요, 그리고 누가요?
 
-108. COBRA: Três mil, mais o kit. Você organiza a saída do posto dia vinte e seis, quando sair o resultado.
-     코브라: 3천에 키트 따로. 결과 나오는 26일에 휴게소 출발을 자네가 맡아.
+108. COBRA: Três mil, mais o kit. Você organiza a saída do posto dia vinte e seis, depois que sair o resultado.
+     코브라: 3천에 키트 따로. 결과가 나온 다음 날인 26일에 휴게소 출발을 자네가 맡아.
 
 109. HENRIQUE: E se o resultado não vier roubado? Se o TSE confirmar tudo?
      엔히키: 결과가 도둑맞은 게 아니면요? 선거고등법원이 다 확인해 주면요?
@@ -380,8 +380,8 @@
 117. DÉBORA: Henrique, recua. Agora. Não força, a não ser que queira estragar tudo.
      데보라: 엔히키, 물러나요. 지금. 다 망치고 싶은 게 아니면 밀어붙이지 마요.
 
-118. HENRIQUE: Desculpa, Comandante. Força de expressão, como a da senhora ali.
-     엔히키: 죄송합니다, 사령관님. 저기 아주머니처럼, 말이 그렇다는 거예요.
+118. HENRIQUE: Desculpa, Comandante. Força de expressão, como a sua com a dona ali.
+     엔히키: 죄송합니다, 사령관님. 아까 저 아주머니한테 하신 것처럼, 말이 그렇다는 거예요.
 
 119. COBRA: Positivo. Zé Carlos, o Pix cai em uma hora. Quero a lista de placas até domingo, sem falta.
      코브라: 확인. 제 카를루스, 픽스는 한 시간 안에 들어가. 번호판 명단은 일요일까지 꼭.
@@ -487,4 +487,4 @@
 
 ## 다음 화 예고
 
-5부 6화 — «TSE» — 선거고등법원 사이버보안실. 기술자 Mirela는 전자투표기와 투표소 보고서(boletim de urna)가 왜 조작하기 어려운지 설명한다. 그러나 침입자가 노리는 것은 개표 결과의 「전송」이 아니라 국민이 보는 「발표 화면」이다. 뜻밖에 Lin이 제보를 들고 찾아오고, 침입 흔적의 끝에서 낯익은 이름이 떠오른다.
+5부 6화 — «TSE» — 선거고등법원 사이버보안실. 기술국장 Sílvia는 전자투표기와 투표소 보고서(boletim de urna)가 왜 조작하기 어려운지 설명한다. 그러나 침입자가 노리는 것은 개표 결과의 「전송」이 아니라 국민이 보는 「발표 화면」이다. 뜻밖에 Lin이 제보를 들고 찾아오고, 침입 흔적의 끝에서 낯익은 이름이 떠오른다.

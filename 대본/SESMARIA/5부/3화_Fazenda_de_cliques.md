@@ -9,10 +9,10 @@
 > - 반영 현안: P10 (AI 딥페이크·대량 메시지 발송 「disparo em massa」) · P12 (2026 대선, 가상 후보 Teresa Moraes Lins)
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 예외 30단어 이내 3회: 68·74·78번 턴).
-> - 이번 화의 복선 설치/회수: 딥페이크 대본 「Teresa internada」(→5부 7화 오후 3시 딥페이크) · 「boletim de urna adulterado」(→5부 6화 TSE, 5부 10화 부정선거 증거 패키지) · Nanda 복귀(3부 7화 체포 이후 전자발찌 생활) · 「isca」(→5부 11화 미끼 차량 두 대의 거울 구조) · 1부 1화 2부 12화 「Araponga de Faria Lima」 뉴스 사진의 재등장
+> - 이번 화의 복선 설치/회수: 딥페이크 대본 「Teresa internada」(→5부 7화 오후 3시 딥페이크) · 「boletim de urna adulterado」(→5부 6화 TSE, 5부 10화 부정선거 증거 패키지) · Nanda 복귀(3부 7화 체포 → 3부 11화 가석방 후 재판 대기 → 이번 화 전날 사건 종결) · 「isca」(→5부 11화 미끼 차량 두 대의 거울 구조) · 2부 12화 「Araponga de Faria Lima」 뉴스 사진의 재등장
 > - 신규 어휘(발송 업자 은어): chip, aquecer chip, base segmentada, disparo, banimento, robô, conta laranja, render, lote
-> - 문법 초점: 미래 접속법(se cê quiser, quando chegar) · 접속법 현재(desde que, a não ser que, antes que) · 접속법 반과거+조건법(se fosse..., eu cobraria) · 수동태(foi internada, foram criados) · 간접화법(ele disse que você era...)
-> - 핵심 어휘: disparo em massa, deepfake, boletim de urna, urna, mesário, apuração, desinformação, pesquisa eleitoral, TSE, segundo turno (재등장: laranja, araponga, delação premiada, mandado, alvo, lavagem de dinheiro)
+> - 문법 초점: 미래 접속법(se cê deixar, se eu quiser, quando a campanha esquentar) · 접속법 현재(desde que, a não ser que, antes que) · 접속법 반과거+조건법(se fosse..., eu cobraria) · 수동태(foi internada, foram feitos) · 간접화법(ele disse que você era...)
+> - 핵심 어휘: disparo em massa, deepfake, boletim de urna, urna, mesário, apuração, desinformação, pesquisa eleitoral, TSE, segundo turno (재등장: laranja, araponga, delação premiada, mandado, rastrear)
 
 ---
 
@@ -77,7 +77,7 @@
 18. RENAN: Bomba é a conta de luz. Seis mil por mês, por mais que eu desligue o ar.
     헤난: 폭탄은 전기요금이지. 에어컨을 아무리 꺼도 한 달에 6천이야.
 
-19. HENRIQUE: E os chips? São de laranja, ou o senhor tem outro jeito de cadastrar?
+19. HENRIQUE: E os chips? São de laranja, ou você tem outro jeito de cadastrar?
     엔히키: 칩은요? 차명이에요, 아니면 등록하는 다른 방법이 있어요?
 
 20. RENAN: Laranja não, que laranja fala. CPF de gente morta. Morto não reclama de banimento.
@@ -104,8 +104,8 @@
 27. HENRIQUE: Base segmentada ou base fria? Não adianta mandar vídeo para quem não vai acreditar.
     엔히키: 세분화된 명단이에요, 아니면 아무 명단이에요? 안 믿을 사람한테 영상 보내 봐야 소용없거든요.
 
-28. RENAN: Segmentada. Bairro, igreja, time de futebol, dívida no banco, até quem ela marcou na pesquisa eleitoral.
-    헤난: 세분화된 거. 동네, 교회, 축구팀, 은행 빚, 심지어 여론조사에서 누굴 찍었는지까지.
+28. RENAN: Segmentada. Bairro, igreja, time de futebol, dívida no banco, até em quem a pessoa disse que vota na pesquisa eleitoral.
+    헤난: 세분화된 거. 동네, 교회, 축구팀, 은행 빚, 심지어 여론조사에서 누굴 찍겠다고 했는지까지.
 
 29. NANDA: Dívida no banco? Como cês sabem disso sem que o banco perceba?
     난다: 은행 빚이요? 은행이 눈치 못 채게 그걸 어떻게 알아요?
@@ -131,7 +131,7 @@
 36. RENAN: Quarenta mil? Isso é pedido de gente grande. Se fosse outro cliente, eu cobraria três. Pra vocês, dois milhões.
     헤난: 4만 개? 큰손 주문이네. 다른 손님이면 3백만 받을 거야. 당신들한텐 2백만.
 
-37. HENRIQUE: Um milhão e duzentos, à vista, antes que o senhor mude de ideia.
+37. HENRIQUE: Um milhão e duzentos, à vista, antes que você mude de ideia.
     엔히키: 120만이요. 마음 바뀌기 전에 현금 일시불로.
 
 38. RENAN: ...
@@ -239,8 +239,8 @@
 71. RENAN: Cê tá suando, Ricardo. A sala não tá tão quente assim pra que cê sue desse jeito.
     헤난: 땀 흘리네, 히카르두. 방이 그렇게 땀 흘릴 만큼 덥진 않은데.
 
-72. HENRIQUE: Pressão alta, herança do meu pai, que morreu antes que eu fizesse trinta.
-    엔히키: 고혈압이에요. 내가 서른 되기 전에 돌아가신 아버지 유산이죠.
+72. HENRIQUE: Pressão alta, herança do meu pai, que nunca deixou que um médico o examinasse.
+    엔히키: 고혈압이에요. 의사한테 한 번도 진찰을 안 받으신 아버지한테 물려받은 거죠.
 
 73. RENAN: O meu também tinha. Morreu cortando cana, aqui do lado, sem que ninguém socorresse.
     헤난: 우리 아버지도 그랬어. 바로 옆에서 사탕수수 베다가 죽었지. 아무도 도와주지 않았고.
@@ -263,8 +263,8 @@
 79. HENRIQUE: ...
     엔히키: ……
 
-80. DÉBORA: Vinte e quatro de outubro. A segunda data que o Otávio te deu, Henrique.
-    데보라: 10월 24일. 오타비우가 당신한테 준 두 번째 날짜예요, 엔히키.
+80. DÉBORA: Vinte e quatro de outubro. Uma das datas que o Otávio te deu, Henrique.
+    데보라: 10월 24일. 오타비우가 당신한테 준 날짜 중 하나예요, 엔히키.
 
 81. RENAN: Cê não respondeu, Ricardo. Cê tá me ouvindo, ou tá pensando em outra coisa?
     헤난: 대답 안 했잖아, 히카르두. 듣고 있는 거야, 딴생각하는 거야?
@@ -311,7 +311,7 @@
 94. RENAN: O cliente principal. Aquele sem nome, que sempre sabe das coisas antes que elas aconteçam.
     헤난: 큰손. 이름 없는 그 사람. 일이 생기기도 전에 늘 알고 있는.
 
-95. DÉBORA: Henrique, saio em trinta segundos. Mantém ele sentado, custe o que custar.
+95. DÉBORA: Henrique, entro em trinta segundos. Mantém ele sentado, custe o que custar.
     데보라: 엔히키, 30초 후에 들어가요. 무슨 수를 써서든 앉혀 둬요.
 
 96. RENAN: Com quem cê tá falando? Tira esse fone. Agora.
@@ -339,7 +339,7 @@
      엔히키: 파트너는 미리 경고를 받죠. 당신은 이미 도망칠 수 없을 때 사진을 받았고요.
 
 104. RENAN: Eu tenho uma arma na gaveta, Ricardo.
-     헤난: 서랍에 총 있어요, 히카르두.
+     헤난: 서랍에 총 있어, 히카르두.
 
 105. HENRIQUE: E eu tenho uma delegada na porta, com mandado. Qual dos dois chega primeiro?
      엔히키: 그리고 난 문 앞에 영장 든 경찰 수사관이 있죠. 둘 중 누가 먼저 도착할까요?
@@ -363,7 +363,7 @@
      헤난: 태양광 회사요. 아마 유령회사겠죠. 아무도 본 적 없어요. 픽스 송금만요.
 
 112. DÉBORA: Pix de onde?
-     데보라: 어디서 송금이 오는데?
+     데보라: 어디서 온 픽스예요?
 
 113. RENAN: Cada mês de um banco digital diferente, como se alguém quisesse que ninguém rastreasse. Eu juro.
      헤난: 매달 다른 디지털 은행에서요. 누가 추적 못 하게 하려는 것처럼. 맹세해요.
@@ -419,14 +419,14 @@
 129. NANDA: Tá. Agora fala de novo, que eu quero gravar.
      난다: 됐어. 이제 한 번 더 말해 봐, 녹음하게.
 
-130. DÉBORA: Três meses de tornozeleira e você continua a mesma, como se nada tivesse acontecido.
-     데보라: 전자발찌 석 달 차고도 아무 일 없었던 것처럼 여전하네요.
+130. DÉBORA: Quase um ano respondendo a processo e você continua a mesma, como se nada tivesse acontecido.
+     데보라: 거의 1년 재판을 받고도 아무 일 없었던 것처럼 여전하네요.
 
-131. NANDA: Tornozeleira tirou ontem, doutora. Esse aqui é meu primeiro dia livre.
-     난다: 발찌는 어제 풀었어요, 수사관님. 오늘이 자유 첫날이에요.
+131. NANDA: O processo foi arquivado ontem, doutora. Esse aqui é meu primeiro dia livre.
+     난다: 사건은 어제 종결됐어요, 수사관님. 오늘이 자유 첫날이에요.
 
-132. HENRIQUE: E já entrou numa fábrica de mentira, antes mesmo que a tinta da soltura secasse.
-     엔히키: 석방 잉크도 마르기 전에 벌써 거짓말 공장에 들어왔네.
+132. HENRIQUE: E já entrou numa fábrica de mentira, antes mesmo que a tinta do arquivamento secasse.
+     엔히키: 종결 서류 잉크도 마르기 전에 벌써 거짓말 공장에 들어왔네.
 
 133. NANDA: Pode pá. Mas tem uma parada me incomodando, chefe, e eu queria que cê ouvisse.
      난다: 그렇지. 근데 뭐 하나 걸리는 게 있어, 대장. 들어 줬으면 해.
@@ -468,7 +468,7 @@
      데보라: 헤나투 음성 메시지 시간이네요.
 
 146. HENRIQUE: Alguém está assinando para mim.
-     엔히키: 누군가 나를 위해 서명을 남기고 있어요.
+     엔히키: 누군가 나 보라고 서명을 남기고 있어요.
 
 147. DÉBORA: Então o que a gente apreendeu hoje?
      데보라: 그럼 오늘 우리가 압수한 건 뭐예요?

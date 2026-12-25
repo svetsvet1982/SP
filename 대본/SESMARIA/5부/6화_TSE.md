@@ -11,8 +11,8 @@
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 예외 30단어 이내 1회: 79번 턴).
 > - 이번 화의 복선 설치/회수: F7 재회수 — Lin 「Eu também tenho família aqui.」(3부 3화 「Sua avó era de Okinawa」의 거울) · 「발표 화면」 침입(→5부 7화 Sílvia 「Isolada」) · 「Eles não querem mudar o resultado. Querem um print.」(→5부 10화 「부정선거 증거」 패키지) · 23시 14분 시그니처의 세 번째 등장(1부 1화 → 5부 3화 → 6화) · Nanda 누명(→5부 7화 전자발찌·감시 하의 근무)
 > - 신규 어휘: totalização, boletim de urna, QR code do boletim, hash, assinatura digital, teste público de segurança, ambiente de homologação, credencial, log de acesso
-> - 문법 초점: 수동태(foi afetado, foi carregado, é impresso) · 접속법 현재·반과거(antes que, a não ser que, como se) · 조건법·비현실 가정(se tivessem mexido, o hash não bateria) · 미래 접속법(quando o print viralizar) · 간접화법 · 기술 보고 격식체
-> - 핵심 어휘: totalização, apuração, urna, boletim de urna, mesário, TSE, segundo turno, desinformação, impugnação, disparo em massa, deepfake, pesquisa eleitoral (재등장: fonte, mandado, dossiê, inquérito, rastrear, sigilo)
+> - 문법 초점: 수동태(foi afetado, foi carregado, foi projetada) · 접속법 현재·반과거(antes que, a não ser que, como se) · 조건법·비현실 가정(se alguém mudasse um voto, o hash não bateria) · 미래 접속법(quando o print viralizar) · 간접화법 · 기술 보고 격식체
+> - 핵심 어휘: totalização, apuração, urna, boletim de urna, mesário, TSE, segundo turno, desinformação, impugnação, disparo em massa, deepfake (재등장: fonte, mandado, dossiê, inquérito, rastrear)
 
 ---
 
@@ -51,13 +51,13 @@
     엔히키: 무슨 숫자요?
 
 11. SÍLVIA: Um resultado invertido: o segundo colocado na frente, com noventa por cento das urnas apuradas.
-    실비아: 뒤집힌 결과요. 투표함 90퍼센트 개표 시점에 2위가 앞서는.
+    실비아: 뒤집힌 결과요. 투표기 90퍼센트가 개표된 시점에 2위가 앞서는.
 
 12. HENRIQUE: Mas foi em teste. Ninguém viu, a não ser vocês.
     엔히키: 그래도 테스트였잖아요. 여러분 말고는 아무도 못 봤고요.
 
-13. SÍLVIA: Alguém viu. O invasor tirou uma foto da tela, e isso ficou registrado no log de acesso.
-    실비아: 누군가는 봤어요. 침입자가 화면을 찍었고, 그게 접속 기록에 남았어요.
+13. SÍLVIA: Alguém viu. O invasor fez uma captura da tela, e isso ficou registrado no log de acesso.
+    실비아: 누군가는 봤어요. 침입자가 화면을 캡처했고, 그게 접속 기록에 남았어요.
 
 14. HENRIQUE: Qual foi o horário exato da invasão?
     엔히키: 침입 정확한 시각이 언제였어요?
@@ -69,10 +69,10 @@
 ### 장면 1 — 오전 9시, TSE 기술국 회의실
 
 16. CAIO: Chefe, eu preciso confessar. Eu nunca tinha entrado no TSE. Estou emocionado, como se fosse criança na Disney.
-    카이우: 부서장님, 고백할 게 있어요. 선거고등법원엔 처음 와 봐요. 디즈니에 간 애처럼 감격스러워요.
+    카이우: 팀장님, 고백할 게 있어요. 선거고등법원엔 처음 와 봐요. 디즈니에 간 애처럼 감격스러워요.
 
 17. HENRIQUE: Controla a emoção, Caio. A doutora Sílvia tem dez minutos, e não quero que ela perca nenhum.
-    엔히키: 감정 좀 누르라고, 카이우. 실비아 국장님은 10분밖에 없어. 1분도 낭비하지 않게 해.
+    엔히키: 감정 좀 눌러, 카이우. 실비아 국장님은 10분밖에 없으셔. 1분도 허비하시게 하고 싶지 않아.
 
 18. SÍLVIA: Tenho oito. E vou usar dois explicando o básico, para que o rapaz não se perca.
     실비아: 8분이요. 그리고 이 젊은 친구가 헤매지 않게 2분은 기초 설명에 쓸게요.
@@ -146,7 +146,7 @@
 41. SÍLVIA: Que depois vira "prova". "A tela mostrou, depois mudaram", e pronto, está feita a desinformação.
     실비아: 그게 나중에 「증거」가 되죠. 「화면에 나왔는데 나중에 바꿨다」. 그러면 허위정보 완성이에요.
 
-42. HENRIQUE: E nenhum boletim do mundo apaga um print que já viralizou, por mais que seja auditado.
+42. HENRIQUE: E nenhum boletim do mundo apaga um print que já viralizou, por mais auditado que seja.
     엔히키: 그리고 아무리 검증해도, 이미 퍼진 캡처를 지우는 집계표는 세상에 없죠.
 
 43. SÍLVIA: O boletim apaga, mas devagar. A mentira corre, enquanto a verdade audita.
@@ -198,16 +198,16 @@
     실비아: 난다가 누구예요? 그리고 왜 우리보다 먼저 그걸 알았죠?
 
 58. HENRIQUE: Uma colaboradora. A melhor que eu já tive, embora tenha um passado complicado.
-    엔히키: 협력자예요. 과거가 복잡하긴 해도 제가 둔 최고의 협력자예요.
+    엔히키: 협력자예요. 과거가 복잡하긴 해도 제가 함께 일해 본 최고의 협력자예요.
 
 59. CAIO: A terceira camada vai demorar. Está criptografada com uma chave pessoal, que alguém teria que ter guardado.
     카이우: 세 번째 겹은 오래 걸릴 거예요. 개인 키로 암호화돼 있어요. 누군가 보관하고 있었어야 할 키요.
 
-60. SÍLVIA: Pessoal? Invasor profissional não usa chave pessoal, a não ser que seja amador.
-    실비아: 개인 키요? 전문 침입자는 개인 키 안 써요. 아마추어가 아니라면.
+60. SÍLVIA: Pessoal? Ninguém usa chave pessoal numa invasão, a não ser que seja amador.
+    실비아: 개인 키요? 아마추어가 아니고서야 침입에 개인 키를 쓰는 사람은 없어요.
 
 61. HENRIQUE: A não ser que queira ser encontrado, ou que queira que outra pessoa seja.
-    엔히키: 찾히고 싶은 게 아니라면요. 아니면 다른 사람이 찾히길 바라거나.
+    엔히키: 발견되고 싶은 게 아니라면요. 아니면 다른 사람이 발견되길 바라거나.
 
 62. SÍLVIA: Ou que seja arrogante. Já vi muito hacker arrogante no teste público, achando que ninguém o pegaria.
     실비아: 아니면 오만하거나. 공개 테스트에서 아무도 자기를 못 잡을 거라 믿는 오만한 해커를 많이 봤어요.
@@ -215,8 +215,8 @@
 63. HENRIQUE: O teste público de segurança, em que vocês convidam gente para atacar a urna.
     엔히키: 공개 보안 테스트요. 투표기를 공격하라고 사람들을 초대하는.
 
-64. SÍLVIA: Todo ano antes da eleição. Quem acha falha ganha crédito, e a gente corrige antes que seja usada.
-    실비아: 선거 전 매년이요. 결함을 찾으면 공로를 인정받고, 우린 그게 악용되기 전에 고쳐요.
+64. SÍLVIA: Antes de toda eleição. Quem acha falha ganha crédito, e a gente corrige antes que seja usada.
+    실비아: 선거 때마다 미리 해요. 결함을 찾으면 공로를 인정받고, 우린 그게 악용되기 전에 고쳐요.
 
 65. CAIO: E quem nunca achou nada, o que faz depois?
     카이우: 그럼 아무것도 못 찾은 사람은 나중에 뭘 해요?
@@ -267,7 +267,7 @@
     엔히키: 완벽해요. 건조하고, 사실이고, 지루하고. 아무도 공유 안 하겠지만 나중에 누가 물을 경우를 위해 기록으로 남죠.
 
 81. CAIO: Chefe, seu celular está tocando. Número com código internacional.
-    카이우: 부서장님, 휴대폰 울려요. 국제 번호예요.
+    카이우: 팀장님, 휴대폰 울려요. 국제 번호예요.
 
 82. HENRIQUE: Alô.
     엔히키: 여보세요.
@@ -279,7 +279,7 @@
     엔히키: 린 여사. 늘 엉뚱한 때 전화하시네요. 제가 바쁜 때를 아시는 것처럼.
 
 85. LIN: Ligo na hora certa. O senhor é que vive ocupado. Parque da Cidade, às quatro, se puder vir sozinho.
-    린: 제때 거는 거예요. 당신이 늘 바쁜 거죠. 시티 파크, 4시. 혼자 오실 수 있다면요.
+    린: 제때 거는 거예요. 당신이 늘 바쁜 거죠. 파르키 다 시다지, 4시. 혼자 오실 수 있다면요.
 
 
 ### 절정 — 오후 4시, Parque da Cidade 호숫가 벤치
@@ -327,7 +327,7 @@
     엔히키: 여기 가족이 있으세요? 늘 상하이에 있는 줄 알았는데요.
 
 100. LIN: Eu também tenho família aqui, senhor Sakamoto.
-     린: 저도 여기 가족이 있어요, 사카모토 선생님.
+     린: 저도 여기 가족이 있어요, 사카모투 씨.
 
 101. HENRIQUE: Desde quando, se não for pedir demais?
      엔히키: 무리한 질문이 아니라면, 언제부터요?
@@ -350,8 +350,8 @@
 107. HENRIQUE: Aí está. A família e o contrato, sempre juntos na mesma frase.
      엔히키: 거기 있네요. 가족과 계약. 늘 한 문장 안에 같이.
 
-108. LIN: Os dois são verdade. Toda fonte mente um pouco, não é o que o senhor costuma dizer?
-     린: 둘 다 사실이에요. 모든 정보원은 조금씩 거짓말한다, 당신이 늘 하는 말 아닌가요?
+108. LIN: Os dois são verdade. Fonte sempre mente um pouquinho, não é o que o senhor costuma dizer?
+     린: 둘 다 사실이에요. 정보원은 늘 조금씩 거짓말한다, 당신이 늘 하는 말 아닌가요?
 
 109. HENRIQUE: E quanto a senhora está mentindo agora, se é que posso perguntar?
      엔히키: 그럼 지금은 얼마나 거짓말하고 계세요, 여쭤봐도 된다면?
@@ -366,7 +366,7 @@
      엔히키: 정보가 뭡니까?
 
 113. LIN: A nossa segurança mapeou o servidor de Assunção antes que o senhor soubesse que ele existia.
-     린: 저희 보안팀이 아순시온 서버를 지도에 올렸어요. 당신이 그게 있는 줄 알기도 전에.
+     린: 저희 보안팀이 아순시온 서버를 추적해 냈어요. 당신이 그게 있는 줄 알기도 전에.
 
 114. HENRIQUE: Por quê? Vocês não costumam ajudar ninguém de graça.
      엔히키: 왜요? 여러분은 보통 공짜로 누굴 돕지 않잖아요.
@@ -405,13 +405,13 @@
      린: 알아요. 저도 연방경찰 보고서를 읽거든요. 2025년부터요. 아무도 보내 주진 않지만.
 
 
-### 마무리 — 밤, TSE 관제실
+### 마무리 — 호숫가 벤치에서 밤의 TSE 관제실로
 
 126. LIN: Coma o pão de queijo, senhor Sakamoto. Vai precisar de forças antes que a noite acabe.
      린: 치즈빵 드세요, 사카모투 씨. 밤이 끝나기 전에 힘이 필요하실 거예요.
 
 127. CAIO: Chefe, terceira camada aberta. Demorou, mas abriu, e eu nem acredito no que estou vendo.
-     카이우: 부서장님, 세 번째 겹 열렸어요. 오래 걸렸는데 열렸어요. 보고 있는 게 믿기지 않아요.
+     카이우: 팀장님, 세 번째 겹 열렸어요. 오래 걸렸는데 열렸어요. 보고 있는 게 믿기지 않아요.
 
 128. HENRIQUE: Antes que você leia em voz alta: eu tenho um guardanapo no bolso.
      엔히키: 네가 소리 내서 읽기 전에. 내 주머니에 냅킨이 하나 있어.
@@ -447,16 +447,16 @@
      실비아: 엔히키, 페르난다 올리베이라가 당신한테 누구예요? 왜 얼굴이 그렇게 변했어요?
 
 139. HENRIQUE: É a Nanda. A colaboradora de quem eu falei. A melhor que eu já tive.
-     엔히키: 난다예요. 제가 말한 그 협력자. 제가 둔 최고의 협력자.
+     엔히키: 난다예요. 제가 말한 그 협력자. 제가 함께 일해 본 최고의 협력자.
 
-140. CAIO: Mas ela estava com a gente em Ribeirão. Foi ela que derrubou a isca, como ela poderia estar do outro lado?
-     카이우: 근데 히베이랑에서 우리랑 같이 있었잖아요. 미끼를 무너뜨린 게 그 사람인데, 어떻게 반대편일 수 있어요?
+140. CAIO: Mas ela estava com a gente em Ribeirão. Foi ela que desmascarou a isca, como ela poderia estar do outro lado?
+     카이우: 근데 히베이랑에서 우리랑 같이 있었잖아요. 미끼를 간파한 게 그 사람인데, 어떻게 반대편일 수 있어요?
 
 141. HENRIQUE: E a invasão foi às vinte e três e catorze, ontem. Onde ela estava a essa hora?
      엔히키: 그리고 침입은 어제 23시 14분이었어. 그 시간에 그 애가 어디 있었지?
 
-142. CAIO: Não sei. Em casa, eu imagino, já que ainda está sendo monitorada?
-     카이우: 모르겠어요. 아직 감시받는 중이니 집에 있었겠죠?
+142. CAIO: Não sei. Em casa, eu imagino. Ela mora sozinha, não mora?
+     카이우: 모르겠어요. 집에 있었겠죠. 혼자 살잖아요, 아니에요?
 
 143. HENRIQUE: Sozinha, em casa, com o computador, sem álibi. Perfeito para eles, como se tivessem escolhido a hora.
      엔히키: 혼자, 집에서, 컴퓨터랑, 알리바이도 없이. 그들한텐 완벽하지. 시간을 골라 놓은 것처럼.
@@ -464,8 +464,8 @@
 144. SÍLVIA: Ou perfeito para ela. Eu tenho que mandar isso à PF, Henrique. É lei, e eu não posso abrir exceção.
      실비아: 아니면 그 사람한테 완벽하거나. 이걸 연방경찰에 보내야 해요, 엔히키. 법이고, 예외는 못 둬요.
 
-145. HENRIQUE: Eu sei. Manda. Eu não peço que a senhora esconda nada, só que leia o inquérito com cuidado.
-     엔히키: 알아요. 보내세요. 아무것도 숨기라는 게 아니에요. 수사 기록을 신중히 읽어 달라는 것뿐이에요.
+145. HENRIQUE: Eu sei. Mande. Não peço que a senhora esconda nada, só que mande as três camadas, para que o inquérito não comece pela metade.
+     엔히키: 알아요. 보내세요. 아무것도 숨기라는 게 아니에요. 수사가 반쪽짜리로 시작되지 않게 세 겹 전부 보내 달라는 것뿐이에요.
 
 146. DÉBORA: Já chegou, Sílvia. Eu estou aqui. Recebi há dez minutos, antes que você terminasse de digitar.
      데보라: 벌써 도착했어요, 실비아. 나 여기 있어요. 당신이 타이핑 끝내기도 전에, 10분 전에 받았어요.

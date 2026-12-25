@@ -23,7 +23,7 @@
 01. OPERADOR: Pronto. Modelo carregado. Quer testar?
     운영자: 됐습니다. 모델 올렸어요. 테스트해 보실래요?
 
-02. CLIENTE: Quero. Faça ela dizer que desiste.
+02. CLIENTE: Quero. Faz ela dizer que desiste.
     의뢰인: 그래. 그 여자가 사퇴한다고 말하게 해 봐.
 
 03. OPERADOR: Só isso? Nenhuma emoção?
@@ -117,7 +117,7 @@
     엔히키: 29년 만의 첫 직선제였지. 월드컵이라도 이긴 것처럼 줄 서서 울었대.
 
 32. BIA: O vô chorou? O vô que gritava com o juiz no Itaquerão?
-    비아: 할아버지가 울었어? 경기장에서 심판한테 소리 지르던 그 할아버지가?
+    비아: 할아버지가 울었어? 이타케랑 경기장에서 심판한테 소리 지르던 그 할아버지가?
 
 33. DONA KEIKO: O mesmo. Homem que grita muito também chora muito, por mais que finja que não.
     도나 케이코: 바로 그 사람. 많이 소리 지르는 남자가 많이 울기도 해. 아닌 척은 해도.
@@ -125,8 +125,8 @@
 34. MARCELA: Que presente bonito, Henrique. Quase me faz esquecer a pensão que deveria ter caído na sexta.
     마르셀라: 예쁜 선물이네, 엔히키. 금요일에 들어왔어야 할 양육비를 잊어버릴 뻔했어.
 
-35. HENRIQUE: Atrasada dois dias, Marcela. E, caso você não tenha reparado, a Bia agora é maior de idade.
-    엔히키: 이틀 밀린 거야, 마르셀라. 그리고 혹시 못 봤을까 봐 하는 말인데, 비아는 이제 성인이야.
+35. HENRIQUE: Atrasada um dia, Marcela. E, caso você não tenha reparado, a Bia agora é maior de idade.
+    엔히키: 하루 밀린 거야, 마르셀라. 그리고 혹시 못 봤을까 봐 하는 말인데, 비아는 이제 성인이야.
 
 36. MARCELA: Maior de idade com faculdade para pagar. Bela tentativa, doutor.
     마르셀라: 대학 등록금 낼 성인이지. 좋은 시도였어, 박사님.
@@ -134,7 +134,7 @@
 37. BIA: Vocês dois, sério. Hoje não. Meu aniversário, minhas regras.
     비아: 두 사람, 진짜. 오늘은 안 돼. 내 생일, 내 규칙.
 
-38. LUÍSA: E em quem tu vais votar, aniversariante? Se a pesquisa eleitoral estiver certa, o país está rachado ao meio.
+38. LUÍSA: E em quem tu vai votar, aniversariante? Se a pesquisa eleitoral estiver certa, o país está rachado ao meio.
     루이자: 그래서 누구 찍을 거야, 생일자? 여론조사가 맞다면 나라가 딱 반으로 갈라져 있던데.
 
 39. BIA: Voto é secreto. Até para jornalista. Principalmente para jornalista.
@@ -189,7 +189,7 @@
     카이우: 반갑습니다. 데이터 과학자예요. 군대가 아니라 대학에서 왔어요. 그게 무슨 차이가 있다면요.
 
 55. HENRIQUE: Faz, e é melhor assim. A caserna já tinha feito estrago suficiente nesta casa quando eu saí.
-    엔히키: 있지, 그게 나아. 내가 나갈 때쯤 이 집은 군대가 이미 충분히 망쳐 놨으니까.
+    엔히키: 차이 있지. 그게 나아. 내가 나갈 때쯤 이 집은 군대가 이미 충분히 망쳐 놨으니까.
 
 56. SÔNIA: Regras primeiro. Nada de monitoramento de cidadão. Só ameaça estrangeira e operação coordenada, que é o que a lei permite.
     소니아: 규칙부터요. 시민 감시는 금지. 법이 허용하는 해외 위협과 조직적 작전만 다뤄요.
@@ -198,7 +198,7 @@
     엔히키: 전부 영장, 보고서, 회의록과 함께. 내 서명 없이는 어떤 서류도 여기서 나가지 않게 해 줘요.
 
 58. CAIO: O senhor assina pessoalmente? Eu imaginava que um diretor só delegasse e cobrasse depois.
-    카이우: 직접 서명하세요? 부서장은 위임만 하고 나중에 챙기는 줄 알았는데요.
+    카이우: 직접 서명하세요? 팀장은 위임만 하고 나중에 챙기는 줄 알았는데요.
 
 59. HENRIQUE: Eu aprendi da pior maneira o que acontece com um protocolo sem dono, quando ninguém responde por ele.
     엔히키: 아무도 책임지지 않는 주인 없는 프로토콜이 어떻게 되는지, 난 최악의 방식으로 배웠어.
@@ -230,7 +230,7 @@
 68. HENRIQUE: Para que ninguém acredite no resultado. Nem na urna, nem na apuração, nem no boletim de urna colado na porta.
     엔히키: 아무도 결과를 믿지 않게 하려는 거지. 투표기도, 개표도, 문에 붙은 투표소 집계표도.
 
-69. SÔNIA: O TSE já sabe, ou a gente vai ser a última a contar?
+69. SÔNIA: O TSE já sabe, ou a gente vai ser os últimos a avisar?
     소니아: 선거고등법원도 알아요, 아니면 우리가 맨 마지막에 알리게 되는 거예요?
 
 70. CAIO: Mandei ofício hoje cedo. Só que, por mais que eles derrubem um vídeo, nascem dez no lugar.
@@ -270,7 +270,7 @@
     엔히키: 결선 때쯤이면 우리가 하는 말도 다 가짜처럼 들릴 거야.
 
 82. CAIO: Por isso eu queria pedir uma coisa ao senhor, embora saiba que talvez o senhor não goste.
-    카이우: 그래서 부서장님께 부탁드리고 싶은 게 있어요. 별로 안 좋아하실 수도 있다는 건 알지만요.
+    카이우: 그래서 팀장님께 부탁드리고 싶은 게 있어요. 별로 안 좋아하실 수도 있다는 건 알지만요.
 
 83. HENRIQUE: Para de me chamar de senhor. Pede.
     엔히키: "님" 소리 그만해. 부탁해 봐.
@@ -305,7 +305,7 @@
 92. SÔNIA: Você está dizendo que a fábrica aprendeu com os grampos que nós mesmos tínhamos feito?
     소니아: 그 공장이 우리가 직접 했던 도청 녹음으로 학습했다는 거예요?
 
-93. HENRIQUE: Estou perguntando. Perguntar e afirmar ainda não são a mesma coisa, embora pareçam nesta casa.
+93. HENRIQUE: Estou perguntando. Perguntar e afirmar ainda não são a mesma coisa, embora pareçam ser, nesta casa.
     엔히키: 묻고 있는 거예요. 이 집에선 비슷해 보여도, 묻는 거랑 단정하는 건 아직 같지 않아요.
 
 94. CAIO: Não preciso do acervo inteiro. Bastaria uma amostra pequena para que eu pudesse comparar as pausas.
@@ -368,8 +368,8 @@
 113. CAIO: Arquivo 1.388. Alvo civil, monitorado sem mandado. Telefonema de março de 2021.
      카이우: 파일 1,388번. 영장 없이 감시된 민간인 표적. 2021년 3월 통화.
 
-114. CAIO: (lendo) "Alvo: jornalista, Porto Alegre. Interlocutora: mãe. Assunto: dívida, enchente, filha não volta para casa."
-     카이우: (읽으며) "표적: 기자, 포르투알레그리. 통화 상대: 어머니. 내용: 빚, 홍수, 딸이 집에 안 돌아옴."
+114. CAIO: (lendo) "Alvo: jornalista, Porto Alegre. Interlocutora: mãe. Assunto: dívida, aluguel, filha não volta para casa."
+     카이우: (읽으며) "표적: 기자, 포르투알레그리. 통화 상대: 어머니. 내용: 빚, 월세, 딸이 집에 안 돌아옴."
 
 115. HENRIQUE: A Luísa.
      엔히키: 루이자다.
@@ -407,14 +407,14 @@
 
 ### 마무리 — 자정 무렵, Henrique의 브라질리아 아파트
 
-126. BIA: Pai? Meu aniversário acabou faz duas horas.
-     비아: 아빠? 내 생일 두 시간 전에 끝났어.
+126. BIA: Pai? Meu aniversário foi sábado. Já é quase terça.
+     비아: 아빠? 내 생일 토요일이었어. 벌써 화요일 다 돼 가.
 
-127. HENRIQUE: Eu sei. Liguei atrasado de propósito, para que eu fosse o último a te dar parabéns.
-     엔히키: 알아. 일부러 늦게 걸었어. 마지막으로 축하해 주는 사람이 되려고.
+127. HENRIQUE: Eu sei. Eu queria ser o último a te dar parabéns, mesmo que fosse com dois dias de atraso.
+     엔히키: 알아. 이틀 늦더라도 마지막으로 축하해 주는 사람이 되고 싶었어.
 
-128. BIA: A Luísa foi a última. Ela mandou um áudio cantando. Horrível.
-     비아: 루이자 언니가 마지막이었어. 노래하는 음성 보냈어. 끔찍해.
+128. BIA: A Luísa foi a última. Hoje à tarde ela mandou um áudio cantando. Horrível.
+     비아: 루이자 언니가 마지막이었어. 오늘 오후에 노래하는 음성 보냈어. 끔찍해.
 
 129. HENRIQUE: Guarda esse áudio, Bia. Não apaga, mesmo que ela peça.
      엔히키: 그 음성 간직해, 비아. 언니가 부탁해도 지우지 마.
@@ -422,7 +422,7 @@
 130. BIA: Pai, sério? É só ela desafinando.
      비아: 아빠, 진짜? 그냥 언니가 음치로 부르는 건데.
 
-131. HENRIQUE: Por isso mesmo. É a voz de verdade dela, e daqui a pouco isso vai valer ouro.
+131. HENRIQUE: Por isso mesmo. É a voz dela de verdade, e daqui a pouco isso vai valer ouro.
      엔히키: 그래서야. 그게 진짜 그녀 목소리고, 머지않아 그게 금값이 될 거야.
 
 132. BIA: Você está estranho de novo. Novo emprego, velho pai, como se nada tivesse mudado.
@@ -444,7 +444,7 @@
      엔히키: 필요하면 온 세상을 조사할 거야, 딸. 그게 내 새 직장이야.
 
 138. BIA: Boa noite, funcionário público.
-     비아: 잘 자요, 공무원 아저씨.
+     비아: 잘 자, 공무원 아저씨.
 
 139. HENRIQUE: Boa noite, eleitora.
      엔히키: 잘 자, 유권자님.
