@@ -5,14 +5,14 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 14화 · 서사 기능: 2부 결말 · 3부로의 전환
 > - 배경: Moretti CEO실(월요일, 레오나르두 방문) → 인수인계 주간 → 금요일 공장 식당 송별회 → 공장 마당 → 정문
-> - 등장인물: Leonardo, Helena, Thiago, Sandra, Neusa, Kauã, Valdir, Cristina, Ernesto, Ângelo, Giovana
+> - 등장인물: Leonardo, Helena, Thiago, Sandra, Neusa, Kauã, Valdir, Cristina, Ernesto, Ângelo, Giovana, Operário, Operária
 > - 경영 개념: 리더십 이양과 인수인계, 조직 문화의 지속성, 외부 감시(독립 감사)의 필요성, 평판 자본
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2 · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
 > - 문법 포인트: 접속법 과거 *Espero que tenham aprendido...*, 미래완료 *Quando vocês voltarem, terei...*, 감탄 구문
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Missão cumprida?* / *Quem fiscaliza essa gente?* / *Vamos abrir a nossa.*
 > - 복선 회수: 13화 「왜 요구 안 했어요?」 · 1부 12화·2부 8화 발지르의 약속 · 4~5화 카우앙 · 12화 「O nome Moretti vale mais que a fábrica」 · 11화 비아에게 보낸 문자
-> - 복선 설치: Lupa 창업(→3부 1화) · 에르네스투 「사무실이 생기면 전화하시오」(→3부 1화) · 비아의 문자 「Preciso falar com vocês. Não aqui. É sobre a Lumen.」(→3부 1화, 11화)
+> - 복선 설치: Lupa 창업(→3부 1화) · 에르네스투 「사무실이 생기면 전화하시오」(→3부 1화) · 비아의 문자 「Preciso falar com vocês. Não aqui. Não por telefone.」 「É sobre a Lumen. E sobre o Rodrigo.」(→3부 1화, 11화)
 
 ### 등장인물
 - HELENA — Indústria Moretti CEO, 38세 (주인공)
@@ -21,7 +21,7 @@
 - SANDRA — CEO 비서, 20년 근속
 - NEUSA — 네우자 히베이루, 생산반장, 57세
 - KAUÃ — 카우앙, 작업자, 19세
-- VALDIR — 발지르 소우자, ABC 금속노조 대표, 54세
+- VALDIR — 발지르 소우자, ABC 금속노조 대표, 61세
 - CRISTINA — 크리스치나, 노조 간부, 41세
 - ERNESTO — 에르네스투 살가두 박사, 독립이사, 67세
 - ÂNGELO — 세우 앙젤루 모레치, 창업주, 78세
@@ -392,8 +392,8 @@
 117. HELENA: É uma mensagem da Bia.
     엘레나: 비아한테서 온 문자예요.
 
-118. THIAGO: Finalmente, depois de três semanas de silêncio! O que ela diz?
-    치아구: 3주 동안 연락이 없더니 드디어! 뭐래요?
+118. THIAGO: Finalmente, depois de quase um mês de silêncio! O que ela diz?
+    치아구: 거의 한 달 동안 연락이 없더니 드디어! 뭐래요?
 
 119. HELENA: "Preciso falar com vocês. Não aqui. Não por telefone."
     엘레나: "두 분이랑 얘기해야 해요. 여기서는 안 돼요. 전화로도 안 되고요."

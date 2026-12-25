@@ -300,8 +300,8 @@
 87. HELENA: Constatação dois: noventa por cento delas foram feitas com três empresas da mesma família.
     엘레나: 발견사항 2: 그중 90%가 같은 가족 소유의 세 회사와 이뤄졌습니다.
 
-88. HELENA: Constatação três: a principal delas pertence a Paulo Teixeira Sá, que é cunhado do diretor.
-    엘레나: 발견사항 3: 그중 주 거래처의 소유주는 원장의 처남인 파울루 테이셰이라 사입니다.
+88. HELENA: Constatação três: a principal delas pertence a Paulo Teixeira Brandão, que é cunhado do diretor.
+    엘레나: 발견사항 3: 그중 주 거래처의 소유주는 원장의 처남인 파울루 테이셰이라 브랑당입니다.
 
 89. HENRIQUE: Isso é um absurdo! Esses consultores não entendem nada de medicina!
     엔히키: 말도 안 됩니다! 이 컨설턴트들은 의학을 하나도 몰라요!
@@ -354,7 +354,7 @@
 105. AUGUSTO: Aprovado por unanimidade. A sessão está encerrada.
     아우구스투: 만장일치로 가결됐습니다. 회의를 마칩니다.
 
-### A ALA INFANTIL (소아병동)
+### DE VOLTA À EMERGÊNCIA (다시 응급실)
 
 106. DÉBORA: Dona Maria! Hoje tem soro novinho, e dentro da validade, olha só.
     데보라: 도나 마리아! 오늘은 새 수액 있어요. 유통기한도 안 지난 거예요, 보세요.

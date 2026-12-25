@@ -52,8 +52,8 @@
 07. THIAGO: Avisou, dona Kim, e está tudo registrado, não se preocupe.
     치아구: 말씀하셨죠, 김 여사님. 다 기록돼 있으니 걱정 마세요.
 
-08. DANIEL: E eu gastei duas semanas fazendo o site, com fotos, preços e tudo bonito.
-    다니엘: 사이트 만드는 데 2주를 썼어요. 사진이며 가격이며 다 예쁘게 해서요.
+08. DANIEL: E eu passei noites fazendo o site, com fotos, preços e tudo bonito.
+    다니엘: 사이트 만드느라 며칠 밤을 새웠어요. 사진이며 가격이며 다 예쁘게 해서요.
 
 09. HELENA: Deu errado, e agora? Essa é a pergunta mais importante de um piloto, e a gente precisa responder com calma.
     엘레나: 실패했어요, 이제 어떡하죠? 그게 파일럿에서 제일 중요한 질문이고, 차분하게 답해야 해요.
@@ -403,4 +403,4 @@
 
 ## 다음 화 예고
 
-1부 8화 — «Due diligence»(실사) — 호드리구가 말한다. "2주. 결론은 '사도 된다'여야 해." 이페 캐피털의 레오나르두는 기대수익을 늘어놓고, 치아구는 가격이 너무 높다고 본다. 과룰류스의 TransVale 차고에 가 보니 트럭 절반이 멈춰 서 있다.
+1부 8화 — «Due diligence»(실사) — 호드리구가 말한다. "2주. 결론은 '사도 된다'여야 해." 이페 캐피털의 레오나르두는 기대수익을 늘어놓고, 치아구는 가격이 너무 높다고 본다. 과룰류스의 TransVale 차고에 가 보니 트럭 백여 대가 멈춰 서 있다.

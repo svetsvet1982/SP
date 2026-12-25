@@ -375,8 +375,8 @@
 113. LÚCIA: Eu também sou, Nelson, e foi por isso que eu contratei os dois.
     루시아: 나도 그래요, 넬송. 그래서 둘 다 데려온 거예요.
 
-114. NELSON: E qual é a conta do Cardim, então? Ele promete metrô novo há oito anos.
-    넬송: 그럼 카르딩의 계산서는 뭐요? 8년째 새 지하철을 약속하고 있는데.
+114. NELSON: E qual é a conta do Cardim, então? Ele promete metrô novo há quatro anos.
+    넬송: 그럼 카르딩의 계산서는 뭐요? 4년째 새 지하철을 약속하고 있는데.
 
 115. THIAGO: O Cardim nunca publicou conta nenhuma, nem a do metrô.
     치아구: 카르딩은 계산서를 한 번도 공개한 적이 없어요. 지하철 것도요.

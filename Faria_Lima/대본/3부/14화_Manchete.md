@@ -12,13 +12,13 @@
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Isso vai sair amanhã.* / *Fama é o maior risco.* / *Por isso mesmo é você.*
 > - 복선 회수: 12화 파울라와의 합의(규제기관 먼저, 단독 보도는 다음 날) · 조이레이카에게 약속한 네 번째 의자 · 13화 카이우의 「정치 쪽 제안」
-> - 복선 설치: 시장 후보 루시아 아란치스(→4부 1화) · 현직 시장 카르딩 캠프의 새 전략가 카이우(→4부) · 에르네스투 「유명해진 감사인은 표적이 된다」(→4부 13화)
+> - 복선 설치: 시장 후보 루시아 아란치스(→4부 1화) · 현직 시장 카르딩 캠프의 새 전략가 카이우(→4부) · 에르네스투 「유명해진 감사인은 표적이 된다」(→4부 13화, 엘레나 겨냥 공세로 실현)
 
 ### 등장인물
 - HELENA — Lupa 공동 창업자, 39세 (주인공)
 - THIAGO — Lupa 공동 창업자, 34세
 - BIA — Lupa 공동 창업자, 27세
-- ZULEICA — 조이레이카, 전 VLA 비서실장, Lupa 합류, 63세
+- ZULEICA — 조이레이카, 전 VLA 비서실장, Lupa 합류, 62세
 - ERNESTO — 에르네스투 살가두 박사, Lupa 고문, 68세
 - PAULA — 파울라 페하스, 『Jornal Paulistano』 탐사기자 (전화)
 - LÚCIA — 루시아 아란치스 박사, 소아과 의사 출신 전 시 보건국장, 상파울루 시장 후보, 52세
@@ -51,8 +51,8 @@
 07. BIA: E embaixo, o que diz o subtítulo?
     비아: 그 밑에는요? 부제는 뭐래요?
 
-08. HELENA: "Esquema de quinze anos teria movimentado cento e oito milhões. CVM e MP abrem investigação."
-    엘레나: "15년간 이어진 구조로 1억 8백만이 오간 것으로 추정. CVM과 검찰 조사 착수."
+08. HELENA: "Esquema de quinze anos teria movimentado cento e oito milhões. Foi aberto um inquérito, e a CVM também investiga."
+    엘레나: "15년간 이어진 구조로 1억 8백만이 오간 것으로 추정. 수사가 개시됐고, CVM도 조사 중."
 
 09. JORNALEIRO: Cento e oito milhões... E vocês têm alguma coisa a ver com isso?
     신문 가판대 주인: 1억 8백만이라... 그거 당신들이랑 무슨 관련 있어요?
@@ -146,8 +146,8 @@
 38. THIAGO: Afastaram o Rodrigo, cujo nome ficou na fachada por vinte e oito anos.
     치아구: 호드리구를 배제했대요. 28년 동안 건물에 걸려 있던 이름인데.
 
-39. PAULA: E a Ipê suspendeu o Leonardo, enquanto a CVM já pediu os papéis de vinte e três negócios.
-    파울라: 그리고 이페는 레오나르두를 정직시켰고, CVM은 벌써 거래 스물세 건의 서류를 요청했어요.
+39. PAULA: E a Ipê suspendeu o Leonardo, e a CVM já pediu os papéis de vinte e três negócios. Isso vai sair amanhã.
+    파울라: 그리고 이페는 레오나르두를 정직시켰고, CVM은 벌써 거래 스물세 건의 서류를 요청했어요. 그건 내일 나가요.
 
 40. HELENA: E o Caio?
     엘레나: 그럼 카이우는요?
@@ -208,8 +208,8 @@
 58. HELENA: Então a gente precisa de regras novas para escolher os clientes.
     엘레나: 그럼 고객을 고를 새 규칙이 필요하겠네요.
 
-59. ERNESTO: Exato, e escrevam antes de abrir os e-mails, porque depois a vaidade escreve por vocês.
-    에르네스투: 맞소. 그리고 이메일을 열기 전에 쓰시오. 그 뒤엔 허영이 대신 써 버리니까.
+59. ERNESTO: Exato, e escrevam antes que a fama suba à cabeça, porque depois a vaidade escreve por vocês.
+    에르네스투: 맞소. 명성이 머리끝까지 오르기 전에 써 두시오. 그 뒤엔 허영이 대신 써 버리니까.
 
 60. THIAGO: Regra um: quem contrata é o conselho ou o dono, nunca um lado contra o outro.
     치아구: 규칙 하나: 의뢰인은 이사회나 소유주다. 한쪽이 다른 쪽을 상대로 의뢰하는 건 절대 안 된다.
@@ -250,8 +250,8 @@
 72. ZULEICA: Hum, regra que a gente escreve no dia da fama costuma durar pouco.
     조이레이카: 흠, 유명해진 날 쓴 규칙은 대개 오래 못 가요.
 
-73. ZULEICA: Eu servi café por vinte e dois anos e vi muita regra virar exceção.
-    조이레이카: 난 22년 동안 커피를 내리면서 규칙이 예외가 되는 걸 많이 봤어요.
+73. ZULEICA: Eu servi café por vinte e três anos e vi muita regra virar exceção.
+    조이레이카: 난 23년 동안 커피를 내리면서 규칙이 예외가 되는 걸 많이 봤어요.
 
 74. ERNESTO: Ela tem razão, mas uma regra escrita é melhor que nenhuma, então escrevam na parede.
     에르네스투: 그 말이 맞소. 하지만 써 둔 규칙이 없는 것보단 나으니, 벽에 써 두시오.

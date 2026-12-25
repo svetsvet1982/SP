@@ -239,11 +239,11 @@
 69. FRED: Três horas. E com a planilha?
     프레드: 세 시간. 그럼 스프레드시트로는요?
 
-70. LÚCIA: Vinte minutos, e na noite do Davi foram doze.
-    루시아: 20분이요. 다비가 왔던 밤엔 12분이었고요.
+70. LÚCIA: Vinte minutos, em média. Na noite do Davi, achei na hora, e em doze minutos ele estava no leito.
+    루시아: 평균 20분이요. 다비가 왔던 밤엔 바로 찾았고, 12분 뒤엔 병상에 누워 있었어요.
 
-71. FRED: De três horas para doze minutos. Isso é...
-    프레드: 세 시간에서 12분으로. 그건...
+71. FRED: De três horas rodando para doze minutos até o leito. Isso é...
+    프레드: 세 시간을 헤매던 게, 병상까지 12분으로. 그건...
 
 72. HELENA: Isso é devolver o tempo das pessoas, e no caso do Davi, devolver o tempo de vida dele.
     엘레나: 그건 사람들에게 시간을 돌려준 거예요. 다비의 경우엔, 삶의 시간을 돌려준 거고요.
@@ -292,8 +292,8 @@
 86. HELENA: E o número?
     엘레나: 숫자는요?
 
-87. FRED: Fica na tela, bem simples: "Antes: três horas para achar um leito. Com a Lúcia: doze minutos."
-    프레드: 화면에 아주 간단하게요. "전: 병상 찾는 데 세 시간. 루시아와 함께: 12분."
+87. FRED: Fica na tela, bem simples: "Antes: três horas rodando atrás de um leito. Com a Lúcia: doze minutos até o leito."
+    프레드: 화면에 아주 간단하게요. "전: 병상 찾아 세 시간을 헤맴. 루시아와 함께: 병상까지 12분."
 
 88. LÚCIA: E depois?
     루시아: 그다음엔요?

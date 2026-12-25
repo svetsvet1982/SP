@@ -19,7 +19,7 @@
 - THIAGO — Lupa 공동 창업자, 34세
 - BIA — Lupa 공동 창업자, 27세
 - ERNESTO — 에르네스투 살가두 박사, Lupa 고문, 68세
-- ZULEICA — 조이레이카, VLA 비서실장, 63세
+- ZULEICA — 조이레이카, VLA 비서실장, 62세
 - PAULA — 파울라 페하스, 『Jornal Paulistano』 탐사기자, 40세
 - SEU JAIR — Lupa 건물 관리인
 
@@ -97,7 +97,7 @@
     조이레이카: 모퉁이 빵집으로 가요. VLA 사람은 미사에 아무도 안 오고, 빵집에는 더 안 오니까.
 
 23. ZULEICA: Café primeiro, crise depois. Um com leite e um pão na chapa, e só então a gente conversa.
-    조이레이카: 커피 먼저, 위기는 나중. 우유 넣은 커피에 구운 빵 하나씩 먹고, 그다음에 얘기해요.
+    조이레이카: 커피 먼저, 위기는 나중에. 우유 넣은 커피에 구운 빵 하나씩 먹고, 그다음에 얘기해요.
 
 24. HELENA: A senhora sabe por que a gente veio.
     엘레나: 저희가 왜 왔는지 아시죠.
@@ -319,8 +319,8 @@
 95. HELENA: E, se a senhora precisar, a Lupa tem uma vaga: agora são quatro cadeiras, e uma é sua.
     엘레나: 그리고 필요하시면 루파에 자리가 있어요. 이제 의자가 넷인데, 하나는 여사님 거예요.
 
-96. ZULEICA: Uma vaga? Para uma velha de sessenta e três anos?
-    조이레이카: 자리? 예순셋 먹은 늙은이한테?
+96. ZULEICA: Uma vaga? Para uma velha de sessenta e dois anos?
+    조이레이카: 자리? 예순둘 먹은 늙은이한테?
 
 97. THIAGO: Para a melhor organizadora de documentos de São Paulo, como o próprio doutor Ernesto disse.
     치아구: 상파울루 최고의 서류 정리 전문가한테요. 에르네스투 박사님이 직접 그러셨잖아요.

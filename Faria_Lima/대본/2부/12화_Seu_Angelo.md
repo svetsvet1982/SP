@@ -46,7 +46,7 @@
     지오바나: 케네디 대로에 있는 병원이요. 여기 상베르나르두에 있는.
 
 07. HELENA: Estou indo agora. Respira, Giovana, porque você não está sozinha nisso.
-    엘레나: 엘레나: 지금 갈게요. 숨 쉬어요, 지오바나. 이 일, 당신 혼자 겪는 거 아니에요.
+    엘레나: 지금 갈게요. 숨 쉬어요, 지오바나. 이 일, 당신 혼자 겪는 거 아니에요.
 
 08. GIOVANA: Eu contei tudo para ele, Helena: a Prisma, as notas e o que o Marcelo fez.
     지오바나: 다 말씀드렸어요, 엘레나. 프리즈마, 계산서, 그리고 마르셀루가 한 일까지.
@@ -78,7 +78,7 @@
     엘레나: 지오바나, 무슨 소식 있어요?
 
 17. GIOVANA: Foi um derrame leve, e o médico disse que ele chegou a tempo, então ele vai sobreviver.
-    지오바나: 지오바나: 가벼운 뇌졸중이래요. 의사 말로는 제때 도착하셔서 살아나실 거래요.
+    지오바나: 가벼운 뇌졸중이래요. 의사 말로는 제때 도착하셔서 살아나실 거래요.
 
 18. HELENA: Graças a Deus. E o braço?
     엘레나: 다행이에요. 팔은요?
@@ -129,7 +129,7 @@
     엘레나: 그런 말 안 했어요.
 
 34. MARCELO: Nem precisava, porque já está na gaveta, na ata do conselho, e logo vai estar no jornal.
-    마르셀루: 마르셀루: 할 필요도 없죠. 이미 서랍에도, 이사회 회의록에도 있고, 곧 신문에도 날 테니까.
+    마르셀루: 할 필요도 없죠. 이미 서랍에도, 이사회 회의록에도 있고, 곧 신문에도 날 테니까.
 
 35. GIOVANA: Marcelo, senta um pouco, que você está tremendo.
     지오바나: 오빠, 좀 앉아. 떨고 있잖아.
@@ -245,7 +245,7 @@
     마르셀루: 어쩌면요. 하지만 잘못은 제 거예요, 아버지. 아버지 탓이 아니라.
 
 72. ÂNGELO: A culpa é dos dois, mas a conta é sua, e você vai pagar, como pagou a vitrine.
-    앙젤루: 앙젤루: 잘못은 우리 둘 다에게 있지만 값은 네가 치러야 한다. 그 진열장 값을 치렀듯이.
+    앙젤루: 잘못은 우리 둘 다에게 있지만 값은 네가 치러야 한다. 그 진열장 값을 치렀듯이.
 
 73. MARCELO: Eu vou pagar cada real, e vendo a minha casa, se for preciso.
     마르셀루: 1헤알도 빠짐없이 갚을게요. 필요하면 집도 팔게요.
@@ -351,7 +351,7 @@
 ### O ACORDO DE ACIONISTAS (주주간 계약)
 
 106. GIOVANA: Pai, a Helena me falou do acordo, e eu mesma redijo, já que sou advogada.
-    지오바나: 지오바나: 아버지, 엘레나한테 계약 얘기 들었어요. 제가 변호사니까 초안은 직접 쓸게요.
+    지오바나: 아버지, 엘레나한테 계약 얘기 들었어요. 제가 변호사니까 초안은 직접 쓸게요.
 
 107. ÂNGELO: E o Marcelo?
     앙젤루: 마르셀루는?
@@ -360,7 +360,7 @@
     지오바나: 얘기해 보겠대요. 처음으로 싸우지 않고 "응"이라고 했어요.
 
 109. THIAGO: Eu trago os números de quanto vale cada ação, para que ninguém discuta valor depois.
-    치아구: 치아구: 주식 한 주가 얼마인지 숫자는 제가 가져올게요. 나중에 아무도 가치로 다투지 않게요.
+    치아구: 주식 한 주가 얼마인지 숫자는 제가 가져올게요. 나중에 아무도 가치로 다투지 않게요.
 
 110. NEUSA: Seu Ângelo! Com licença, eu trouxe uma coisa lá da fábrica para o senhor.
     네우자: 세우 앙젤루! 실례할게요. 공장에서 드릴 게 있어서 가져왔어요.
@@ -375,7 +375,7 @@
     앙젤루: 1,200명이? 전부 다?
 
 114. NEUSA: Todos, e até o Kauã, com o braço engessado, desenhou uma prensa.
-    네우자: 네우자: 전부요. 카우앙은 깁스한 팔로 프레스 그림까지 그렸어요.
+    네우자: 전부요. 카우앙은 깁스한 팔로 프레스 그림까지 그렸어요.
 
 115. ÂNGELO: Fábrica é gente, Helena, está vendo?
     앙젤루: 공장은 사람이오, 엘레나. 보이오?

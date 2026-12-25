@@ -175,7 +175,7 @@
     엘레나: 알아요. 바로 그래서 당신이 필요한 거고요.
 
 49. THIAGO: Amanhã eu trago os três cenários e mais o seu, o de não fazer nada.
-    치아구: 치아구: 내일 시나리오 세 개 가져올게요. 당신이 말한 아무것도 안 하는 경우도 따로 넣고요.
+    치아구: 내일 시나리오 세 개 가져올게요. 당신이 말한 아무것도 안 하는 경우도 따로 넣고요.
 
 50. HELENA: E eu trago uma pergunta: e se a gente não precisar decidir tudo de uma vez?
     엘레나: 그리고 나는 질문 하나 가져올게요. 한 번에 다 결정할 필요가 없다면요?
@@ -261,7 +261,7 @@
     엘레나: 그럼 우리 동의하는 거예요?
 
 77. THIAGO: Na fase um, sim, mas na dois eu ainda discordo do jeito que você projeta o futuro.
-    치아구: 치아구: 1단계는 동의해요. 근데 2단계는 당신이 미래를 예측하는 방식에 여전히 반대예요.
+    치아구: 1단계는 동의해요. 근데 2단계는 당신이 미래를 예측하는 방식에 여전히 반대예요.
 
 78. HELENA: Então registra isso no conselho, por escrito, para ficar na ata.
     엘레나: 그럼 그걸 이사회에 서면으로 남겨요. 회의록에 남도록.
@@ -314,7 +314,7 @@
     치아구: 제가 했습니다. CFO입니다.
 
 94. ERNESTO: E o que o senhor recomenda?
-    에르네스투: 에르네스투: 그래서 무엇을 권하시오?
+    에르네스투: 그래서 무엇을 권하시오?
 
 95. THIAGO: Recomendo a fase um, mas sobre a fase dois eu discordo, e quero isso na ata.
     치아구: 1단계는 권합니다. 하지만 2단계는 반대하고, 그걸 회의록에 남기고 싶습니다.
@@ -326,10 +326,10 @@
     에르네스투: 마르셀루 씨, 그건 균열이 아니오. 내부통제가 작동하는 거요.
 
 98. ERNESTO: Vi muitas empresas quebrarem, e quase todas tinham um CFO que concordava com tudo.
-    에르네스투: 에르네스투: 망하는 회사를 많이 봤소. 거의 다 모든 것에 동의하는 CFO가 있었지.
+    에르네스투: 망하는 회사를 많이 봤소. 거의 다 모든 것에 동의하는 CFO가 있었지.
 
 99. THIAGO: Eu discordo, mas registro. A fase dois só deve ser votada com o protótipo aprovado e o BNDES garantido.
-    치아구: 치아구: 반대합니다만, 기록합니다. 2단계는 시제품 승인과 BNDES 자금이 확보됐을 때만 표결해야 합니다.
+    치아구: 반대합니다만, 기록합니다. 2단계는 시제품 승인과 BNDES 자금이 확보됐을 때만 표결해야 합니다.
 
 100. HELENA: A diretoria aceita a condição do CFO, e ela passa a fazer parte da proposta.
     엘레나: 경영진은 CFO의 조건을 받아들이고, 그 조건을 제안에 포함시키겠습니다.
@@ -373,7 +373,7 @@
     엘레나: 고맙습니다, 에르네스투 박사님. 모레치에 오신 걸 진심으로 환영해요.
 
 113. SANDRA: Dona Helena, a senhora tem um minuto? De porta fechada, de preferência.
-    산드라: 산드라: 엘레나 대표님, 잠깐 시간 되세요? 되도록 문은 닫고요.
+    산드라: 엘레나 대표님, 잠깐 시간 되세요? 되도록 문은 닫고요.
 
 114. HELENA: O que foi, Sandra?
     엘레나: 무슨 일이에요, 산드라?

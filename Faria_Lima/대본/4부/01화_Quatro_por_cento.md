@@ -18,7 +18,7 @@
 - HELENA — Lupa 공동 창업자, 39세 (주인공)
 - THIAGO — Lupa 공동 창업자, 34세
 - BIA — Lupa 공동 창업자, 27세
-- ZULEICA — 조이레이카, Lupa 사무 총괄, 63세
+- ZULEICA — 조이레이카, Lupa 사무 총괄, 62세
 - ERNESTO — 에르네스투 살가두 박사, Lupa 고문, 68세
 - LÚCIA — 루시아 아란치스 박사, PRP 상파울루 시장 후보, 52세
 - NELSON — 넬송 파이바, PRP 원로·선거대책위원장, 66세
@@ -91,8 +91,8 @@
 20. HELENA: A regra cinco é da Lupa, e quem não audita política é a Lupa, não eu.
     엘레나: 규칙 다섯은 루파의 규칙이에요. 정치를 감사하지 않는 건 루파지, 내가 아니고요.
 
-21. ERNESTO: E a senhora é a Lupa, senhora Helena, já que o seu nome está na manchete.
-    에르네스투: 그리고 당신이 루파요, 엘레나 씨. 당신 이름이 헤드라인에 있으니까.
+21. ERNESTO: E a senhora é a Lupa, senhora Helena, já que o seu nome saiu em todo jornal junto com o da Lupa.
+    에르네스투: 그리고 당신이 루파요, 엘레나 씨. 신문마다 루파와 함께 당신 이름이 나왔으니까.
 
 22. HELENA: Por isso eu pensei numa saída: se eu for, eu saio da Lupa, com licença total.
     엘레나: 그래서 출구를 생각했어요. 간다면 루파를 떠날 거예요. 완전 휴직으로요.

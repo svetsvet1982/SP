@@ -141,8 +141,8 @@
 38. THIAGO: O Leonardo, da Ipê, dentro da VLA uma vez por mês?
     치아구: 이페의 레오나르두가 한 달에 한 번 VLA 안에?
 
-39. BIA: Uma vez por mês, sempre depois do expediente, e a dona Zuleica servia o café e saía.
-    비아: 한 달에 한 번, 늘 퇴근 시간 이후에요. 조이레이카 여사님이 커피를 내드리고 나가셨어요.
+39. BIA: Uma vez por mês, depois do expediente. A dona Zuleica servia o café, anotava num caderno preto e saía.
+    비아: 한 달에 한 번, 퇴근 후에요. 조이레이카 여사님이 커피를 내드리고, 검은 공책에 뭔가 적은 다음 나가셨어요.
 
 40. HELENA: Mas dois amigos de faculdade tomando café não é crime, Bia.
     엘레나: 하지만 대학 친구 둘이 커피 마시는 건 범죄가 아니에요, 비아.
@@ -159,8 +159,8 @@
 44. DONA SOCORRO: Toda mãe fala igual, seja em português ou em qualquer outra língua.
     도나 소코후: 엄마들은 다 똑같이 말해요. 포르투갈어든 다른 어떤 언어든.
 
-45. HELENA: Uma senhora coreana me disse a mesma coisa há dois anos, com essas mesmas palavras.
-    엘레나: 한국 아주머니 한 분도 2년 전에 똑같이 말씀하셨어요. 바로 그 말로요.
+45. HELENA: Uma senhora coreana me disse a mesma coisa há mais de um ano, com essas mesmas palavras.
+    엘레나: 한국 아주머니 한 분도 1년도 더 전에 똑같이 말씀하셨어요. 바로 그 말로요.
 
 46. DONA SOCORRO: Então ela é uma mulher sábia. Quer mais feijão, Thiago?
     도나 소코후: 그럼 그분은 지혜로운 분이네요. 콩 더 줄까요, 치아구?
@@ -343,13 +343,13 @@
 104. BIA: E quem tem esse extrato?
     비아: 그럼 그 내역서는 누가 갖고 있어요?
 
-105. HELENA: Quem serve o café na sala da Lumen há vinte e dois anos.
-    엘레나: 22년째 루멘 방에서 커피를 내리는 사람이요.
+105. HELENA: Quem serve o café na sala da Lumen há quinze anos, desde que ela abriu.
+    엘레나: 루멘 방이 생긴 뒤로 15년째 거기서 커피를 내리는 사람이요.
 
 ### SIGA O DINHEIRO (돈을 따라가라)
 
-106. THIAGO: A dona Zuleica? Mas será que ela vai querer falar, se com sessenta e três anos pode perder tudo?
-    치아구: 조이레이카 여사님이요? 하지만 말하려고 하실까요? 예순셋에 다 잃을 수도 있는데.
+106. THIAGO: A dona Zuleica? Mas será que ela vai querer falar, se com sessenta e dois anos pode perder tudo?
+    치아구: 조이레이카 여사님이요? 하지만 말하려고 하실까요? 예순둘에 다 잃을 수도 있는데.
 
 107. HELENA: Ela já falou duas vezes, comigo e com a Bia, no meu último dia na VLA.
     엘레나: 이미 두 번 말씀하셨어요. VLA에서의 내 마지막 날, 나한테 그리고 비아한테.
@@ -378,8 +378,8 @@
 115. DONA SOCORRO: Tão longe? Por quê?
     도나 소코후: 그렇게 멀리? 왜?
 
-116. BIA: Pra encontrar uma senhora que serve café há vinte e dois anos e que também guarda segredo.
-    비아: 22년 동안 커피를 내리고, 비밀도 지켜 온 분을 만나려고요.
+116. BIA: Pra encontrar uma senhora que serve café há vinte e três anos e que também guarda segredo.
+    비아: 23년 동안 커피를 내리고, 비밀도 지켜 온 분을 만나려고요.
 
 117. DONA SOCORRO: Então leva bolo de fubá para ela, porque ninguém fala de segredo com a boca vazia.
     도나 소코후: 그럼 그분한테 옥수수 케이크 갖다드려. 빈 입으로 비밀 얘기 하는 사람은 없으니까.

@@ -12,7 +12,7 @@
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Auditor não tem amigo, tem evidência.* / *Quanto a gente cobra?* / *Ainda não dá pra provar.*
 > - 복선 회수: 2부 14화 비아의 문자 · 에르네스투 「사무실이 생기면 전화하시오」 · 1부 4화 와그너의 명함 「언젠가 필요하면 전화해요」
-> - 복선 설치: 비아의 USB(VLA 자료 일부 →11화) · 비아가 본 조이레이카의 「검은 공책」(→12화) · 와그너가 이사로 있는 자선병원(→2화)
+> - 복선 설치: 비아의 USB(VLA 자료 일부 →11화) · 와그너가 이사로 있는 자선병원(→2화)
 
 ### 등장인물
 - HELENA — Lupa Auditoria de Gestão 공동 창업자, 39세 (주인공)
@@ -149,8 +149,8 @@
 40. HELENA: Ganha menos, mas dorme melhor.
     엘레나: 덜 벌죠. 대신 더 잘 자고요.
 
-41. THIAGO: Dormir não paga aluguel. Eram cento e quarenta dias de reserva, e agora só sobram cento e vinte.
-    치아구: 잠이 월세를 내 주진 않아요. 비상금이 140일 치였는데 벌써 120일밖에 안 남았어요.
+41. THIAGO: Dormir não paga aluguel. Eram cento e quarenta dias de reserva; com caução e tinta, sobram cento e vinte.
+    치아구: 잠이 월세를 내 주진 않아요. 비상금이 140일 치였는데, 보증금이랑 페인트값을 내고 나니 120일밖에 안 남았어요.
 
 42. HELENA: Então temos cento e vinte dias para achar o primeiro cliente, e nada de pânico.
     엘레나: 그럼 첫 고객을 찾을 시간이 120일 있는 거예요. 당황하지 말아요.
@@ -176,8 +176,8 @@
 49. HELENA: A Bia! Manda subir, seu Jair!
     엘레나: 비아! 올려 보내 주세요, 세우 자이르!
 
-50. THIAGO: Finalmente, depois de três semanas de silêncio.
-    치아구: 3주 동안 연락이 없더니 드디어네요.
+50. THIAGO: Finalmente, depois de duas semanas esperando.
+    치아구: 2주나 기다리게 하더니 드디어네요.
 
 ### A BIA (비아)
 

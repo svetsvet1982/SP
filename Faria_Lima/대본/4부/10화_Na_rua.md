@@ -249,7 +249,7 @@
 72. HELENA: Bia, liga para o Thiago e pergunta quanto custaria uma coisa dessas.
     엘레나: 비아, 치아구한테 전화해서 이런 게 얼마나 드는지 물어봐요.
 
-73. BIA: Thiago? É a Bia, e é só uma pergunta: quanto custa uma linha noturna de micro-ônibus?
+73. BIA: Thiago? É a Bia, mano, e é só uma pergunta: quanto custa uma linha noturna de micro-ônibus?
     비아: 치아구? 비아예요. 질문 하나만요. 마이크로버스 심야 노선 하나에 얼마 들어요?
 
 74. THIAGO: Uma só? Uns dez milhões por ano, contando motorista, combustível e manutenção.
@@ -320,8 +320,8 @@
 95. LÚCIA: Hoje, e com o nome da Paraisópolis, porque foi daqui que veio a ideia.
     루시아: 오늘요. 파라이조폴리스 이름을 넣어서요. 아이디어가 여기서 나왔으니까요.
 
-96. ELEITOR: E quem garante que isso não é só mais uma promessa?
-    유권자: 그게 그냥 또 하나의 약속이 아니라는 걸 누가 보장해요?
+96. ELEITOR: Aí, véi, quem garante que isso não é só mais uma promessa, tá ligado?
+    유권자: 근데요, 그게 또 빈말이 아니라는 걸 누가 보장해요? 무슨 말인지 알죠?
 
 97. LÚCIA: Ninguém garante, mas a conta é pública, e se eu não cumprir, vocês vão saber exatamente o que ficou faltando.
     루시아: 아무도 보장 못 해요. 하지만 계산서는 공개돼 있으니, 제가 안 지키면 여러분은 정확히 뭐가 빠졌는지 알게 돼요.
@@ -376,7 +376,7 @@
 113. LÚCIA: Eu errei, porque a UBS sem ônibus era um erro, e pior do que errar seria esconder.
     루시아: 제가 실수한 거예요. 버스 없는 보건소는 실수였고, 실수보다 더 나쁜 건 숨기는 거죠.
 
-114. BIA: Na quebrada se diz que quem conserta o telhado na frente da vizinha ganha a vizinha.
+114. BIA: Lá na quebrada a gente diz que quem conserta o telhado na frente da vizinha ganha a vizinha.
     비아: 우리 동네에선 이웃 앞에서 지붕을 고치는 사람이 이웃을 얻는다고 해요.
 
 115. LÚCIA: Bia, você tem um ditado para tudo, hein.

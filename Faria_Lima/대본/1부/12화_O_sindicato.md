@@ -5,20 +5,20 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 12화 · 서사 기능: 대안 모색 · 두 개의 보고서
 > - 배경: VLA 작업실(아침) → São Bernardo do Campo, ABC 금속노조 사무실 → Moretti 공장 식당(점심), 화요일
-> - 등장인물: Helena, Thiago, Bia, Valdir, Neusa, Caio
+> - 등장인물: Helena, Thiago, Bia, Valdir, Neusa, Caio, Operário
 > - 경영 개념: 린 생산(produção enxuta), 카이젠(melhoria contínua), TPM(전사적 생산보전), 투명성으로 신뢰 쌓기, 이해관계자 협상
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B1 · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *A gente não veio demitir ninguém.* / *Vamos olhar os números juntos.* / *Tem outro caminho.*
 > - 복선 회수: 11화 엘레나의 침묵 · 정비공 6명 감축 · 네우자의 「현장 사람은 회의실에서 말을 안 해요」
-> - 복선 설치: 발지르와의 신뢰(→2부 7~8화) · 발지르 「1980년 파업」 기억(→2부 7화) · 카이우 「보고서를 고르는 건 호드리구」(→13화) · 노조원 모자에 적힌 「PLR já!」(→2부 7화)
+> - 복선 설치: 발지르와의 신뢰(→2부 7~8화) · 발지르 「1980년 파업」 기억(→2부 7화) · 카이우 「보고서를 고르는 건 호드리구」(→13화) · 발지르 「PLR 3년 미지급」(→2부 7화)
 
 ### 등장인물
 - HELENA — 시니어 매니저, 38세 (주인공)
 - THIAGO — 매니저, 재무·데이터 담당, 33세
 - BIA — 신입 애널리스트, 26세
-- CAIO — 시니어 매니저, 헬레나의 라이벌, 35세
-- VALDIR — 발지르 소우자, ABC 금속노조 대표, 54세
+- CAIO — 시니어 매니저, 엘레나의 라이벌, 35세
+- VALDIR — 발지르 소우자, ABC 금속노조 대표, 61세
 - NEUSA — 네우자 히베이루, Moretti 생산반장, 57세
 - OPERÁRIO — 식당의 노동자
 
@@ -371,8 +371,8 @@
 112. HELENA: Vou entender isso como um elogio, então.
     엘레나: 그럼 칭찬으로 받아들일게요.
 
-113. VALDIR: É um elogio, e também uma promessa: se você cumprir a sua parte, eu cumpro a minha.
-    발지르: 칭찬이오. 그리고 약속이기도 하고. 당신이 당신 몫을 지키면, 나도 내 몫을 지키겠소.
+113. VALDIR: É um elogio, e também uma promessa: se você cumprir a sua parte, eu assino o seu plano.
+    발지르: 칭찬이오. 그리고 약속이기도 하고. 당신이 당신 몫을 지키면, 내가 당신 계획에 서명하겠소.
 
 114. NEUSA: Ele não promete nada para ninguém, moça, então guarda bem isso.
     네우자: 저 사람 아무한테도 약속 같은 거 안 해, 아가씨. 그러니 잘 간직해.

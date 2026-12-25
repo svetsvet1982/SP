@@ -48,8 +48,8 @@
 05. SEU DITO: CEO? A senhora? Ninguém me avisou nada disso.
     세우 지투: CEO요? 아주머니가요? 그런 얘긴 아무도 안 해 줬는데요.
 
-06. HELENA: Foi decidido no sábado, então talvez o aviso ainda não tenha chegado aqui na portaria.
-    엘레나: 토요일에 결정됐거든요. 아마 아직 여기 정문까진 연락이 안 왔나 봐요.
+06. HELENA: Foi decidido pelo conselho, então talvez o aviso ainda não tenha chegado aqui na portaria.
+    엘레나: 이사회에서 결정됐거든요. 아마 아직 여기 정문까진 연락이 안 왔나 봐요.
 
 07. SEU DITO: Sem aviso, eu não posso deixar ninguém entrar. Desculpa, dona, mas essa é a minha regra.
     세우 지투: 연락 없이는 아무도 못 들여보내요. 죄송해요, 아주머니. 그게 제 규칙이에요.
@@ -123,7 +123,7 @@
     지오바나: 공정할 때 잘 감시하지, 마르셀루. 근데 오빠는 그렇게 안 보여.
 
 30. HELENA: Tudo bem, doutora Giovana, porque o Marcelo tem razão: eu não sei muito de autopeças.
-    엘레나: 괜찮아요, 지오바나 박사님. 마르셀루 씨 말이 맞아요. 저는 자동차 부품을 잘 몰라요.
+    엘레나: 괜찮아요, 지오바나 변호사님. 마르셀루 씨 말이 맞아요. 저는 자동차 부품을 잘 몰라요.
 
 31. MARCELO: Pelo menos é honesta.
     마르셀루: 적어도 솔직하긴 하네요.
@@ -235,8 +235,8 @@
 66. HELENA: Explica devagar, então: como foi que a gente chegou a noventa dias?
     엘레나: 그럼 천천히 설명해 줘요. 어떻게 90일이 나온 거예요?
 
-67. THIAGO: O saldo em conta é de trinta milhões, e a empresa queima dez milhões por mês.
-    치아구: 계좌 잔고가 3천만이에요. 그런데 회사는 한 달에 1천만을 태워요.
+67. THIAGO: O saldo em conta é de trinta milhões, e entre prejuízo, estoque e juros, a empresa queima dez milhões por mês.
+    치아구: 계좌 잔고가 3천만이에요. 그런데 적자에 재고, 이자까지 합치면 회사가 한 달에 1천만을 태워요.
 
 68. THIAGO: Trinta dividido por dez dá três meses, ou seja, noventa dias.
     치아구: 3천만 나누기 1천만이면 석 달, 그러니까 90일이에요.
@@ -253,11 +253,11 @@
 72. HELENA: O seu Ângelo sabe disso?
     엘레나: 세우 앙젤루는 알아요?
 
-73. THIAGO: Ele sentia, como ele mesmo disse, mas ninguém nunca mostrou o número para ele.
-    치아구: 느끼고 계셨죠. 직접 그렇게 말씀하셨잖아요. 하지만 아무도 그분께 숫자를 보여 드린 적이 없어요.
+73. THIAGO: Ele sentia, como ele mesmo te disse, mas ninguém nunca mostrou o número para ele.
+    치아구: 느끼고 계셨죠. 당신한테 직접 그렇게 말씀하셨다면서요. 하지만 아무도 그분께 숫자를 보여 드린 적이 없어요.
 
 74. HELENA: Então hoje alguém vai mostrar. Sandra, chama o seu Ângelo e a doutora Giovana, por favor.
-    엘레나: 그럼 오늘 누군가 보여 드리는 거죠. 산드라, 세우 앙젤루와 지오바나 박사님 좀 불러 줘요.
+    엘레나: 그럼 오늘 누군가 보여 드리는 거죠. 산드라, 세우 앙젤루와 지오바나 변호사님 좀 불러 줘요.
 
 75. GIOVANA: Noventa dias... Helena, se isso vazar, os fornecedores cortam o crédito na hora.
     지오바나: 90일이라니... 엘레나, 이게 새 나가면 공급업체들이 바로 외상을 끊을 거예요.

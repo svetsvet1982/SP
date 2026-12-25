@@ -8,7 +8,7 @@
 > - 등장인물: Thiago, Helena, Otávio, Márcia
 > - 경영 개념: 부채 재조정(reestruturação de dívida), 재무약정(covenants: 순부채/EBITDA), 원금 상환 유예(carência), 신뢰할 수 있는 계획의 조건
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B1+ · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
-> - 문법 포인트: 미래 접속법 *Se cumprirmos...*, *Quando a Solaris pagar...*, 접속법 현재 *É preciso que...*
+> - 문법 포인트: 미래 접속법 *Se cumprirmos...*, *...se fizer o que precisa ser feito*, 접속법 현재 *É preciso que...*
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Precisamos de mais prazo.* / *Não é promessa, é resultado.* / *Se cumprirmos as metas...*
 > - 복선 회수: 1화 「넉 달 뒤 5천만」 · 2화 푸르타두 협상 결과 「130일」
@@ -58,7 +58,7 @@
 11. THIAGO: Hoje não é chuva, é uma tempestade que está caindo em cima da gente.
     치아구: 오늘은 비가 아니라 우리 머리 위로 폭풍우가 쏟아지고 있죠.
 
-12. HELENA: Então a gente precisa mostrar que tem um telhado em construção, mesmo que ainda esteja pela metade.
+12. HELENA: Então é preciso que a gente mostre um telhado em construção, mesmo que ainda esteja pela metade.
     엘레나: 그럼 아직 절반밖에 안 됐더라도, 지붕을 짓고 있다는 걸 보여 줘야겠네요.
 
 13. THIAGO: Com tijolo de verdade, que são os cento e trinta dias que a gente conseguiu com o Furtado.
@@ -397,4 +397,4 @@
 
 ## 다음 화 예고
 
-2부 4화 — «Neusa»(네우자) — 작업복을 입고 야간 라인에 나타난 엘레나. 솔라리스에서 불량 클레임이 날아온다. 불량률 4.2%. 네우자와 함께 "왜?"를 다섯 번 묻자, 정비 예산 삭감이 낳은 금형 마모가 드러난다. 그리고 솔라리스의 통보: "2주 뒤 품질 감사. 불합격 시 계약 해지."
+2부 4화 — «Neusa»(네우자) — 작업복을 입고 야간 라인에 나타난 엘레나. 솔라리스에서 불량 클레임이 날아온다. 불량률 4.2%. 네우자와 함께 "왜?"를 다섯 번 묻자, 정비 예산 삭감이 낳은 금형 마모가 드러난다. 그리고 솔라리스의 통보: "다음 주 품질 감사. 불합격 시 계약 해지."

@@ -183,7 +183,7 @@
 ### A CASA DO SEU ÂNGELO (세우 앙젤루의 집)
 
 51. HELENA: Alô? Doutora Giovana?
-    엘레나: 여보세요? 지오바나 박사님?
+    엘레나: 여보세요? 지오바나 변호사님?
 
 52. GIOVANA: Helena, eu soube que você saiu da VLA hoje de manhã. É verdade?
     지오바나: 엘레나, 오늘 아침에 VLA에서 나왔다고 들었어요. 사실이에요?

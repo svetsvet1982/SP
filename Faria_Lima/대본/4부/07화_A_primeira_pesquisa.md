@@ -16,14 +16,14 @@
 
 ### 등장인물
 - HELENA — PRP 캠프 전략 총괄, 39세 (주인공)
-- THIAGO — 캠프 재정 자문(휴가 중), 34세
+- THIAGO — 캠프 재정 자문(Lupa 휴가 중), 34세
 - BIA — 캠프 현장 담당, 27세
 - LÚCIA — 루시아 아란치스 박사, 시장 후보, 52세
 - NELSON — 넬송 파이바, 선거대책위원장, 66세
 - RENATA — 헤나타 리마, 후보 비서실장, 34세
 - FRED — 프레드 바헤투, 마케팅 총괄, 44세
 - GIL — 질, 여론조사업체 대표, 58세
-- CAIO — 카이우 레무스, 카르딩 캠프 전략 총괄, 37세 (전화)
+- CAIO — 카이우 레무스, 카르딩 캠프 전략 총괄, 36세 (전화)
 - APRESENTADOR — TV 뉴스 앵커 / 카르딩 광고 내레이션
 
 ---
@@ -221,14 +221,14 @@
 62. HELENA: O que isso quer dizer?
     엘레나: 그게 무슨 뜻이에요?
 
-63. CAIO: Quer dizer que eu liguei para te dar um conselho de amigo: para de subir.
-    카이우: 친구로서 충고하려고 전화했다는 뜻이에요. 그만 올라가요.
+63. CAIO: Quer dizer que eu liguei como amigo: se eu fosse você, parava de subir.
+    카이우: 친구로서 전화했다는 뜻이에요. 내가 당신이라면 그만 올라가겠어요.
 
 64. HELENA: Parar de subir?
     엘레나: 그만 올라가라고요?
 
-65. CAIO: Nove por cento é bonito, e doze ainda é bonito, mas quinze já vira ameaça.
-    카이우: 9%는 보기 좋아요. 12%도 아직은 괜찮고. 하지만 15%면 위협이 되죠.
+65. CAIO: Nove por cento é bonito, e ainda que suba para doze, tudo bem, mas quinze já vira ameaça.
+    카이우: 9%는 보기 좋아요. 12%로 오른다 해도 괜찮고요. 하지만 15%면 위협이 되죠.
 
 66. CAIO: E ameaça a gente trata de um jeito bem diferente.
     카이우: 그리고 위협은 전혀 다르게 다루거든요.

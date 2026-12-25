@@ -47,7 +47,7 @@
     지오바나: 일주일 전에 서면으로요. 근데 열쇠도 안 돌려주고 답할 생각도 안 하더라고요.
 
 07. SANDRA: O chaveiro chegou, doutora Giovana.
-    산드라: 열쇠공 왔어요, 지오바나 박사님.
+    산드라: 열쇠공 왔어요, 지오바나 변호사님.
 
 08. ERNESTO: Antes de abrir, eu fotografo a gaveta fechada, como prova de que ninguém mexeu antes.
     에르네스투: 열기 전에 닫힌 서랍부터 찍겠소. 그 전엔 아무도 손대지 않았다는 증거로.
@@ -160,7 +160,7 @@
     치아구: 엘레나, TransVale의 숨겨진 시트 기억나요? 거기에도 "R.V."라고 적혀 있었어요.
 
 44. HELENA: Pode ser coincidência, porque tem muito Vasconcelos neste Brasil.
-    엘레나: 엘레나: 우연일 수도 있어요. 브라질엔 바스콘셀루스가 흔하니까요.
+    엘레나: 우연일 수도 있어요. 브라질엔 바스콘셀루스가 흔하니까요.
 
 45. ERNESTO: Pode, e é por isso que a gente não conclui nada hoje, a gente só documenta.
     에르네스투: 그럴 수 있소. 그래서 오늘은 아무것도 결론 내리지 않고 기록만 하는 거요.
@@ -290,7 +290,7 @@
     치아구: 그럼 보호를 잃고 결국 가산세를 다 내야죠.
 
 86. HELENA: E tem mais uma coisa, Thiago: agora a gente sabe de tudo.
-    엘레나: 엘레나: 그리고 하나 더 있어요, 치아구. 이제 우리가 다 안다는 거예요.
+    엘레나: 그리고 하나 더 있어요, 치아구. 이제 우리가 다 안다는 거예요.
 
 87. THIAGO: Sabe o quê?
     치아구: 뭘 알아요?
@@ -347,7 +347,7 @@
     엘레나: 그럼 루멘은요, 마르셀루? 그 R. 바스콘셀루스는 누구예요?
 
 105. MARCELO: Isso não é assunto seu. E eu não fiz nada sozinho, guarde bem isso.
-    마르셀루: 마르셀루: 그건 당신이 알 바 아니야. 그리고 나 혼자 한 게 아니야. 그거 잘 기억해 둬.
+    마르셀루: 그건 당신이 알 바 아니야. 그리고 나 혼자 한 게 아니야. 그거 잘 기억해 둬.
 
 ### A IRMÃ (여동생)
 

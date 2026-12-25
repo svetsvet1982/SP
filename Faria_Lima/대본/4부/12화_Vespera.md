@@ -328,8 +328,8 @@
 97. THIAGO: E a nossa rejeição?
     치아구: 그럼 우리 비호감도는요?
 
-98. GIL: Doze por cento, que é a mais baixa entre os quatro candidatos.
-    질: 12%요. 네 후보 중 가장 낮아요.
+98. GIL: Doze por cento, que é a mais baixa entre os seis candidatos.
+    질: 12%요. 여섯 후보 중 가장 낮아요.
 
 99. HELENA: Então a gente tem uma chance, que é pequena, mas é real.
     엘레나: 그럼 가능성이 있네요. 작긴 하지만 진짜 가능성이요.
@@ -403,4 +403,4 @@
 
 ## 다음 화 예고
 
-4부 13화 — «Segundo turno»(결선투표) — 카르딩 캠프의 공세: "루시아의 전략가는 옛 회사를 팔아넘긴 배신자." 엘레나는 캠프에 사의를 표한다. "내가 문제가 되면, 나가요." 루시아는 거부한다. 카페로 불러낸 카이우가 비밀 거래를 내밀고, 엘레나는 말한다. "당신, 지금 녹음되고 있어요, 카이우."
+4부 13화 — «Segundo turno»(결선투표) — 카르딩 캠프의 공세: "루시아의 전략가는 옛 회사를 팔아넘긴 배신자." 엘레나는 캠프에 사의를 표한다. "내가 문제가 되면, 나가요." 루시아는 거부한다. 빵집으로 불러낸 카이우가 비밀 거래를 내밀고, 엘레나는 말한다. "당신, 지금 녹음되고 있어요, 카이우."

@@ -11,7 +11,7 @@
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Em trinta segundos...* / *Não é "não compre", é "não por esse preço".* / *Vamos condicionar o pagamento.*
 > - 복선 회수: 9화 호드리구의 「요약은 내가 정한다」 · 다섯 개의 레드 플래그
-> - 복선 설치: 레오나르두 「호드리구의 요약엔 '인수 가능'이라고만 돼 있던데」(→3부 11화) · 레오나르두 「Um dia eu vou precisar de você」(→2부 13화) · 호드리구 「Você me colocou numa posição difícil」(→13화)
+> - 복선 설치: 레오나르두 「호드리구의 요약엔 '인수 가능'이라고만 돼 있던데」(→3부 11화) · 레오나르두 「Um dia eu vou precisar de você」(→2부 13화) · 호드리구 「Você me colocou numa posição difícil」(→11화)
 
 ### 등장인물
 - HELENA — 시니어 매니저, 38세 (주인공)

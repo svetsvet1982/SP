@@ -11,7 +11,7 @@
 > - 문법 포인트: 토론 화법 *Concordo em parte, mas...*, *O senhor não respondeu...*, 수사 의문문, 대조 구문
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *O senhor não respondeu à pergunta.* / *Está aqui a minha. Cadê a sua?* / *Concordo em parte, mas...*
-> - 복선 회수: 3화 「언젠가 토론에서 누군가 묻겠죠. 당신 계산서는 어디 있어요?」 · 7화 「실험실 의사」 광고 · 4화 「버스를 타 본 적 없다」
+> - 복선 회수: 3화 「언젠가 토론에서 누군가 묻겠죠. 당신 계산서는 어디 있어요?」 · 7화 「실험실 의사」·「버스를 타 본 적도 없다」 광고
 > - 복선 설치: 카이우의 복도 박수(→13화) · 카르딩이 엘레나에게 「당신 과거나 걱정하시오」(→13화)
 
 ### 등장인물
@@ -21,7 +21,7 @@
 - FRED — 프레드 바헤투, 마케팅 총괄, 44세
 - BIA — 캠프 현장 담당, 27세
 - CARDIM — 아우구스투 카르딩, 현직 상파울루 시장, 재선 도전, 61세
-- CAIO — 카이우 레무스, 카르딩 캠프 전략 총괄, 37세
+- CAIO — 카이우 레무스, 카르딩 캠프 전략 총괄, 36세
 - MEDIADOR — 토론 사회자
 
 ---
@@ -47,8 +47,8 @@
 06. LÚCIA: Thiago, você é bom demais nisso, e eu estou com raiva de você de verdade.
     루시아: 치아구, 이거 너무 잘하네요. 나 진짜로 당신한테 화났어요.
 
-07. THIAGO: Desculpa, doutora, mas eu estudei todos os debates dele, oito anos de vídeo.
-    치아구: 죄송해요, 박사님. 그 사람 토론을 다 공부했거든요. 8년 치 영상을요.
+07. THIAGO: Desculpa, doutora, mas eu estudei todos os debates dele, quatro anos de vídeo.
+    치아구: 죄송해요, 박사님. 그 사람 토론을 다 공부했거든요. 4년 치 영상을요.
 
 08. HELENA: Ele faz o Cardim justamente porque é melhor sofrer aqui do que lá.
     엘레나: 그래서 치아구가 카르딩 역을 하는 거예요. 거기서보다 여기서 고생하는 게 나으니까요.
@@ -112,14 +112,14 @@
 27. LÚCIA: O mapa mostrou que a periferia tinha três vezes menos leitos que o centro.
     루시아: 그 지도는 변두리 병상이 시내보다 세 배 적다는 걸 보여 줬어요.
 
-28. LÚCIA: E esse mapa achou um leito para o Davi em doze minutos, e hoje ele está vivo.
-    루시아: 그리고 그 지도가 12분 만에 다비의 병상을 찾았어요. 그 아이는 지금 살아 있어요.
+28. LÚCIA: E a planilha por trás dele achou um leito para o Davi a doze minutos dali, e hoje ele está vivo.
+    루시아: 그리고 그 지도 뒤에 있던 스프레드시트가 12분 거리에서 다비의 병상을 찾았어요. 그 아이는 지금 살아 있어요.
 
 29. HELENA: Perfeito: responde, número, história, e nenhum adjetivo.
     엘레나: 완벽해요. 대답, 숫자, 이야기. 형용사는 하나도 없이요.
 
-30. THIAGO: Ela me desmontou completamente, e eu, que estudei oito anos de vídeo, nem tenho resposta.
-    치아구: 날 완전히 무너뜨렸네요. 8년 치 영상을 공부한 내가 대답할 말이 없어요.
+30. THIAGO: Ela me desmontou completamente, e eu, que estudei quatro anos de vídeo, nem tenho resposta.
+    치아구: 날 완전히 무너뜨렸네요. 4년 치 영상을 공부한 내가 대답할 말이 없어요.
 
 31. HELENA: E o Cardim também não vai ter. Agora vamos para a pergunta mais difícil.
     엘레나: 카르딩도 없을 거예요. 이제 가장 어려운 질문으로 가요.
@@ -148,14 +148,14 @@
 39. HELENA: Depois de mostrar a sua, a senhora faz a pergunta.
     엘레나: 박사님 걸 보여 준 다음에 질문을 하세요.
 
-40. HELENA: A pergunta que ninguém nunca teve coragem de fazer para ele em oito anos de governo.
-    엘레나: 8년 집권 동안 아무도 그에게 감히 하지 못한 질문을요.
+40. HELENA: A pergunta que ninguém nunca teve coragem de fazer para ele em quatro anos de governo.
+    엘레나: 4년 집권 동안 아무도 그에게 감히 하지 못한 질문을요.
 
 41. LÚCIA: "Cadê a sua conta?"
     루시아: "당신 계산서는 어디 있어요?"
 
-42. HELENA: Exatamente, porque ele promete metrô novo há oito anos e nunca publicou um número.
-    엘레나: 바로 그거예요. 8년째 새 지하철을 약속하면서 숫자 하나 공개한 적이 없으니까요.
+42. HELENA: Exatamente, porque ele promete metrô novo há quatro anos e nunca publicou um número.
+    엘레나: 바로 그거예요. 4년째 새 지하철을 약속하면서 숫자 하나 공개한 적이 없으니까요.
 
 43. BIA: E se ele falar do ônibus, daquele comercial que disse que a senhora nunca andou?
     비아: 버스 얘길 꺼내면요? 박사님이 버스를 타 본 적 없다던 그 광고 말이에요.
@@ -192,8 +192,8 @@
 53. CARDIM: Boa noite, doutora. A senhora prometeu corredor, UBS e moradia, tudo muito lindo.
     카르딩: 안녕하시오, 박사. 당신은 전용차로, 보건소, 주거를 약속했지. 다 참 아름답소.
 
-54. CARDIM: Mas eu governo esta cidade há oito anos e sei quanto custa: a senhora não tem dinheiro.
-    카르딩: 하지만 난 이 도시를 8년 동안 운영해서 얼마가 드는지 아오. 당신한텐 돈이 없소.
+54. CARDIM: Mas eu governo esta cidade há quatro anos e sei quanto custa: a senhora não tem dinheiro.
+    카르딩: 하지만 난 이 도시를 4년 동안 운영해서 얼마가 드는지 아오. 당신한텐 돈이 없소.
 
 55. CARDIM: Como é que a senhora vai pagar, com planilha?
     카르딩: 대체 어떻게 낼 거요? 스프레드시트로?
@@ -246,8 +246,8 @@
 71. HELENA: É agora, a pergunta.
     엘레나: 지금이에요, 그 질문.
 
-72. LÚCIA: Prefeito, o senhor promete metrô novo há oito anos, em duas eleições seguidas.
-    루시아: 시장님, 8년째 새 지하철을 약속하고 계시죠. 선거 두 번 연속으로요.
+72. LÚCIA: Prefeito, o senhor promete metrô novo há quatro anos, em duas eleições seguidas.
+    루시아: 시장님, 4년째 새 지하철을 약속하고 계시죠. 선거 두 번 연속으로요.
 
 73. LÚCIA: Eu mostrei a minha conta, página por página, e a minha pergunta é simples.
     루시아: 저는 제 계산서를 한 장 한 장 보여 드렸습니다. 제 질문은 간단합니다.
@@ -264,14 +264,14 @@
 77. CARDIM: Os estudos técnicos ainda estão em andamento.
     카르딩: 기술 연구가 아직 진행 중이오.
 
-78. LÚCIA: Há oito anos? O senhor não respondeu à pergunta. Quanto custa e de onde vem o dinheiro?
-    루시아: 8년째요? 질문에 답하지 않으셨습니다. 얼마가 들고, 그 돈은 어디서 나오나요?
+78. LÚCIA: Há quatro anos? O senhor não respondeu à pergunta. Quanto custa e de onde vem o dinheiro?
+    루시아: 4년째요? 질문에 답하지 않으셨습니다. 얼마가 들고, 그 돈은 어디서 나오나요?
 
 79. CARDIM: A senhora não entende de obra pública, porque isso não é um posto de saúde.
     카르딩: 당신은 공공사업을 모르오. 이건 보건소가 아니란 말이오.
 
-80. LÚCIA: Não é, é muito maior, e por isso já devia ter conta há oito anos.
-    루시아: 아니죠, 훨씬 크죠. 그러니까 8년 전부터 계산서가 있었어야 했습니다.
+80. LÚCIA: Não é, é muito maior, e por isso já devia ter conta há quatro anos.
+    루시아: 아니죠, 훨씬 크죠. 그러니까 4년 전부터 계산서가 있었어야 했습니다.
 
 ### O ÔNIBUS (버스)
 

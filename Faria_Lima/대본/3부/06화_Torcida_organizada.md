@@ -4,21 +4,21 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 6화 · 서사 기능: 케이스 F 완결 · 언론과의 첫 접촉
-> - 배경: Lupa 사무실 앞 거리(월요일 아침) → Jardim Ângela, 카이우 어머니의 집(전날 일요일 오후) → Mooca의 응원단 아지트 술집(화요일 밤) → 클럽 회원총회장(토요일) → 경기장 관중석
+> - 배경: Lupa 사무실 앞 거리(월요일 아침) → Jardim Ângela, 카이오 어머니의 집(전날 일요일 오후) → Mooca의 응원단 아지트 술집(화요일 밤) → 클럽 회원총회장(토요일) → 경기장 관중석
 > - 등장인물: Seu Jair, Helena, Thiago, Bia, Dona Neide, Bigode, Nicola, Wellington, Zé Carlos, Sócio, Paula
 > - 경영 개념: 위기 커뮤니케이션(청중의 언어로 말하기), 축구 주식회사(SAF) 전환, 에이전트 수수료 상한·이해관계 공시, 지배구조와 회원총회
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2 · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
 > - 문법 포인트: 명령법(구호·연설), 접속법 *Quem ama o clube quer que...*, 비교 구문, 구어 축약(*tá*, *cê*)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Quem ama o clube quer a verdade.* / *Não somos inimigos da torcida.* / *Vamos falar a língua deles.*
-> - 복선 회수: 5화 웰링톤의 「팬들은 클럽을 건드리는 사람을 안 좋아해요」 · 카이우의 어머니 · 제 카를루스의 98년 골
+> - 복선 회수: 5화 웰링톤의 「팬들은 클럽을 건드리는 사람을 안 좋아해요」 · 카이오의 어머니 · 제 카를루스의 98년 골
 > - 복선 설치: 탐사기자 파울라 페하스의 첫 접촉과 명함(→12화) · 파울라 「VLA라는 이름이 다른 취재에서도 나와요」(→11화)
 
 ### 등장인물
 - HELENA — Lupa 공동 창업자, 39세 (주인공)
 - THIAGO — Lupa 공동 창업자, 34세
 - BIA — Lupa 공동 창업자, 27세
-- DONA NEIDE — 도나 네이지, 이적된 선수 카이우의 어머니, 50세
+- DONA NEIDE — 도나 네이지, 이적된 선수 카이오의 어머니, 50세
 - BIGODE — 비고지, 무카 조직 응원단 대표, 45세
 - NICOLA — 니콜라 비앙키, 클럽 회장, 69세
 - WELLINGTON — 웰링톤, 축구 담당 단장, 52세
@@ -77,7 +77,7 @@
 15. BIA: Antes disso, deixa eu contar o que eu achei ontem lá no Jardim Ângela.
     비아: 그 전에 어제 자르징 앙젤라에서 찾은 걸 말할게요.
 
-### A MÃE DO KAIO (카이우의 어머니)
+### A MÃE DO KAIO (카이오의 어머니)
 
 16. DONA NEIDE: Você é a moça de quem a irmã do Zé falou? Entra, e desculpa a casa pequena.
     도나 네이지: 제 카를루스 누이가 말한 아가씨예요? 들어와요. 집이 좁아서 미안해요.
@@ -98,25 +98,25 @@
     비아: 산드루 로부 씨요?
 
 22. DONA NEIDE: Ele mesmo, que apareceu aqui quando o Kaio tinha dezesseis anos, com celular, geladeira e promessa.
-    도나 네이지: 그 사람이요. 카이우가 열여섯 살 때 휴대폰이랑 냉장고랑 약속을 들고 여기 나타났어요.
+    도나 네이지: 그 사람이요. 카이오가 열여섯 살 때 휴대폰이랑 냉장고랑 약속을 들고 여기 나타났어요.
 
 23. BIA: Que promessa?
     비아: 무슨 약속이요?
 
 24. DONA NEIDE: A promessa de levar o Kaio para a Europa e de tirar a gente daqui.
-    도나 네이지: 카이우를 유럽에 데려가고, 우리를 여기서 꺼내 주겠다는 약속이요.
+    도나 네이지: 카이오를 유럽에 데려가고, 우리를 여기서 꺼내 주겠다는 약속이요.
 
 25. DONA NEIDE: Levou ele para Portugal, mas a gente continua aqui, na mesma casa de sempre.
     도나 네이지: 포르투갈로 데려가긴 했죠. 그런데 우린 아직 여기, 늘 살던 그 집에 있어요.
 
 26. BIA: A senhora sabia que o Kaio foi vendido por dez milhões de euros?
-    비아: 카이우가 1천만 유로에 팔렸다는 거 알고 계셨어요?
+    비아: 카이오가 1천만 유로에 팔렸다는 거 알고 계셨어요?
 
 27. DONA NEIDE: Dez milhões? O seu Sandro disse que foi barato, porque o clube precisava do dinheiro.
     도나 네이지: 1천만이요? 산드루 씨는 싸게 팔렸다고 했어요. 클럽이 돈이 필요해서 그랬다고요.
 
 28. BIA: E quanto o Kaio recebeu dessa venda?
-    비아: 그 판매로 카이우는 얼마를 받았어요?
+    비아: 그 판매로 카이오는 얼마를 받았어요?
 
 29. DONA NEIDE: Ele recebe um bom salário lá, mas da venda não recebeu nada, porque isso é do clube e do empresário.
     도나 네이지: 거기서 좋은 월급은 받아요. 그런데 판매 대금은 한 푼도 못 받았어요. 그건 클럽이랑 에이전트 몫이니까요.
@@ -125,7 +125,7 @@
     비아: 도나 네이지, 산드루 씨랑 무슨 서류에 서명하신 적 있어요?
 
 31. DONA NEIDE: Assinei. O Kaio era menor, então eu assinei por ele. Tenho a cópia em algum lugar.
-    도나 네이지: 했죠. 카이우가 미성년자라 내가 대신 서명했어요. 사본이 어딘가 있을 거예요.
+    도나 네이지: 했죠. 카이오가 미성년자라 내가 대신 서명했어요. 사본이 어딘가 있을 거예요.
 
 32. BIA: Posso ver?
     비아: 볼 수 있을까요?
@@ -140,7 +140,7 @@
     도나 네이지: 그냥 형식이라고 했어요. 모든 선수가 서명하는 거라고.
 
 36. BIA: Aqui diz que trinta por cento de qualquer venda futura do Kaio vão para a Lobo Sports.
-    비아: 여기엔 앞으로 카이우가 팔릴 때마다 대금의 30%가 로부 스포츠로 간다고 돼 있어요.
+    비아: 여기엔 앞으로 카이오가 팔릴 때마다 대금의 30%가 로부 스포츠로 간다고 돼 있어요.
 
 37. DONA NEIDE: Trinta por cento? Do meu filho?
     도나 네이지: 30%요? 내 아들 거에서?
@@ -149,7 +149,7 @@
     비아: 그리고 여기 증인으로 다른 서명이 있어요. "웰링톤 소우자 프라두."
 
 39. DONA NEIDE: É o seu Wellington, do clube, que veio junto e disse que era para o bem do Kaio.
-    도나 네이지: 클럽의 웰링톤 씨예요. 같이 와서 카이우를 위한 거라고 했어요.
+    도나 네이지: 클럽의 웰링톤 씨예요. 같이 와서 카이오를 위한 거라고 했어요.
 
 40. BIA: O diretor do clube assinando como testemunha do empresário no contrato de um menino de dezesseis anos.
     비아: 클럽 단장이 열여섯 살 아이 계약서에 에이전트 쪽 증인으로 서명한 거네요.
@@ -158,7 +158,7 @@
     도나 네이지: 이거 잘못된 거죠? 잘못됐다는 느낌이 들어요. 늘 그랬어요.
 
 42. BIA: É errado, dona Neide. A senhora me deixa fotografar, para que a gente possa proteger o Kaio?
-    비아: 잘못된 거 맞아요, 도나 네이지. 카이우를 보호할 수 있게 사진 찍어도 될까요?
+    비아: 잘못된 거 맞아요, 도나 네이지. 카이오를 보호할 수 있게 사진 찍어도 될까요?
 
 43. DONA NEIDE: Pode, porque se for para proteger o meu filho, pode tudo.
     도나 네이지: 찍어요. 내 아들을 보호하는 거라면 뭐든지 돼요.
@@ -223,7 +223,7 @@
     엘레나: 산드루 로부요. 열아홉 건에서 최대 30%를 가져갔어요. 보통은 10%인데요.
 
 63. BIGODE: E o Kaio? O Kaio era nosso, eu vi esse menino jogar desde os doze anos.
-    비고지: 카이우는? 카이우는 우리 애였어. 열두 살 때부터 그 애 뛰는 걸 봤다고.
+    비고지: 카이오는? 카이오는 우리 애였어. 열두 살 때부터 그 애 뛰는 걸 봤다고.
 
 64. HELENA: Foi vendido por dez milhões e, seis meses depois, revendido por trinta, com o mesmo empresário.
     엘레나: 1천만에 팔렸다가 6개월 뒤에 3천만에 되팔렸어요. 같은 에이전트를 통해서요.
@@ -232,13 +232,13 @@
     비고지: 6개월? 6개월 만에 2천만? 그걸 누가 챙긴 거요?
 
 66. HELENA: Não foi o Mooca, nem o Kaio, e muito menos a mãe dele, lá no Jardim Ângela.
-    엘레나: 무카는 아니에요. 카이우도 아니고, 자르징 앙젤라에 사는 그 어머니는 더더욱 아니고요.
+    엘레나: 무카는 아니에요. 카이오도 아니고, 자르징 앙젤라에 사는 그 어머니는 더더욱 아니고요.
 
 67. BIGODE: E o Wellington? O que ele tem a ver com isso?
     비고지: 그럼 웰링톤은? 그 사람이 이거랑 무슨 상관이오?
 
 68. HELENA: Isso aqui é o contrato do Kaio com o empresário. Olha a assinatura da testemunha.
-    엘레나: 이건 카이우와 에이전트의 계약서예요. 증인 서명을 보세요.
+    엘레나: 이건 카이오와 에이전트의 계약서예요. 증인 서명을 보세요.
 
 69. BIGODE: Wellington Souza Prado... Esse desgraçado.
     비고지: 웰링톤 소우자 프라두... 이 망할 놈이.
@@ -267,8 +267,8 @@
 77. BIGODE: Setor laranja? Era o nosso setor. Cê tava com a gente?
     비고지: 주황색 구역? 우리 구역이었는데. 우리랑 같이 있었소?
 
-78. THIAGO: Tava com o meu pai, eu tinha seis anos, e ele chorou no gol do Zé Carlos.
-    치아구: 아빠랑 있었어요. 여섯 살이었는데, 제 카를루스 골에 아빠가 울었어요.
+78. THIAGO: Tava com o meu pai, eu tinha oito anos, e ele chorou no gol do Zé Carlos.
+    치아구: 아빠랑 있었어요. 여덟 살이었는데, 제 카를루스 골에 아빠가 울었어요.
 
 79. BIGODE: Todo mundo chorou, até eu, e olha que eu não choro.
     비고지: 다들 울었지. 나까지. 난 원래 안 우는 사람인데.
@@ -318,7 +318,7 @@
     제 카를루스: 그 서명을 보여 줘, 치아구.
 
 94. THIAGO: É o contrato do Kaio, e a testemunha é Wellington Souza Prado, diretor de futebol do Mooca.
-    치아구: 카이우의 계약서예요. 증인은 웰링톤 소우자 프라두, 무카 축구 담당 단장이고요.
+    치아구: 카이오의 계약서예요. 증인은 웰링톤 소우자 프라두, 무카 축구 담당 단장이고요.
 
 95. SÓCIO: Fora, Wellington! Fora!
     회원: 나가라, 웰링톤! 나가라!

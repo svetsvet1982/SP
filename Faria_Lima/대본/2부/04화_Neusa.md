@@ -308,8 +308,8 @@
 92. KAUÃ: Foi um supervisor, mas ele já saiu da empresa faz tempo.
     카우앙: 감독관 한 분이요. 근데 그분은 회사 나간 지 꽤 됐어요.
 
-93. HELENA: Então a regra saiu junto com ele. Faz o gabarito amanhã, porque eu quero ver funcionando.
-    엘레나: 그럼 그 규칙도 그 사람이랑 같이 나간 거예요. 내일 지그를 만들어요. 작동하는 걸 보고 싶어요.
+93. HELENA: Então a regra saiu junto com ele. Começa o gabarito amanhã, porque eu quero ver funcionando.
+    엘레나: 그럼 그 규칙도 그 사람이랑 같이 나간 거예요. 내일 지그 만들기 시작해요. 작동하는 걸 보고 싶어요.
 
 94. KAUÃ: Sério mesmo? Muito obrigado, dona Helena, eu não vou decepcionar a senhora!
     카우앙: 정말요? 정말 감사합니다, 엘레나 대표님. 실망시켜 드리지 않을게요!
@@ -347,10 +347,10 @@
 105. HELENA: Lê, por favor.
     엘레나: 읽어 줘요.
 
-### AUDITORIA EM DUAS SEMANAS (2주 뒤의 감사)
+### AUDITORIA NA SEMANA QUE VEM (다음 주의 감사)
 
-106. ROGÉRIO: "Assunto: auditoria de qualidade. A Solaris fará auditoria na Moretti em duas semanas."
-    호제리우: "제목: 품질 감사. 솔라리스는 2주 뒤 모레치에 대한 감사를 실시합니다."
+106. ROGÉRIO: "Assunto: auditoria de qualidade. A Solaris fará auditoria na Moretti na semana que vem."
+    호제리우: "제목: 품질 감사. 솔라리스는 다음 주에 모레치에 대한 감사를 실시합니다."
 
 107. ROGÉRIO: "Em caso de reprovação, o contrato de fornecimento será encerrado."
     호제리우: "불합격 시, 공급 계약은 해지됩니다."
@@ -361,8 +361,8 @@
 109. NEUSA: A Ingrid Bauer, aquela alemã, que é a auditora mais dura que tem no Brasil.
     네우자: 잉그리드 바우어, 그 독일 사람이에요. 브라질에서 제일 깐깐한 감사관이죠.
 
-110. HELENA: Temos duas semanas, então quanto tempo leva para deixar a ferramenta reserva pronta?
-    엘레나: 2주가 있네요. 예비 공구를 준비하는 데 얼마나 걸려요?
+110. HELENA: Temos uma semana, então quanto tempo leva para deixar a ferramenta reserva pronta?
+    엘레나: 일주일 있네요. 예비 공구를 준비하는 데 얼마나 걸려요?
 
 111. NEUSA: Dois dias, se os mecânicos novos chegarem amanhã como a senhora disse.
     네우자: 대표님 말씀대로 새 정비공들이 내일 오면 이틀이요.
@@ -370,8 +370,8 @@
 112. HELENA: E o gabarito do Kauã?
     엘레나: 카우앙의 지그는요?
 
-113. KAUÃ: Fica pronto amanhã no almoço, eu prometo para a senhora.
-    카우앙: 내일 점심때 완성돼요. 약속드릴게요.
+113. KAUÃ: Fica pronto antes da auditoria, eu prometo para a senhora.
+    카우앙: 감사 전까지 완성할게요. 약속드려요.
 
 114. ROGÉRIO: E um sistema de qualidade de verdade? Porque isso leva meses para montar.
     호제리우: 그럼 제대로 된 품질 시스템은요? 그건 갖추는 데 몇 달 걸리거든요.

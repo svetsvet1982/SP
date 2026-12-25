@@ -181,8 +181,8 @@
 
 ### O CUNHADO (처남)
 
-51. THIAGO: Pronto, saiu na Junta Comercial: a Vitalmed tem um sócio só, o Paulo Teixeira Sá.
-    치아구: 됐어요, 상업등기소에 나왔어요. 비탈메드는 소유주가 한 명뿐이에요. 파울루 테이셰이라 사.
+51. THIAGO: Pronto, saiu na Junta Comercial: a Vitalmed tem um sócio só, o Paulo Teixeira Brandão.
+    치아구: 됐어요, 상업등기소에 나왔어요. 비탈메드는 소유주가 한 명뿐이에요. 파울루 테이셰이라 브랑당.
 
 52. HELENA: Sá, como o doutor Henrique Sá.
     엘레나: 사. 엔히키 사 박사처럼.

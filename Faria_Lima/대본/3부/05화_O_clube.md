@@ -30,8 +30,8 @@
 01. THIAGO: Olha isso, Helena, a Rua Taquari, onde eu vinha com o meu pai todo domingo quando era moleque.
     치아구: 이것 봐요, 엘레나. 타콰리 거리예요. 어릴 때 일요일마다 아빠랑 여기 왔었어요.
 
-02. HELENA: Em seis anos trabalhando juntos, você nunca me contou que gostava de futebol.
-    엘레나: 6년을 같이 일했는데, 축구 좋아한다는 말은 한 번도 안 했잖아요.
+02. HELENA: Em sete anos trabalhando juntos, você nunca me contou que gostava de futebol.
+    엘레나: 7년을 같이 일했는데, 축구 좋아한다는 말은 한 번도 안 했잖아요.
 
 03. THIAGO: Eu não gosto de futebol, eu gosto do Mooca, e acredite, é bem diferente.
     치아구: 축구를 좋아하는 게 아니라 무카를 좋아하는 거예요. 진짜로, 그건 완전히 달라요.
@@ -200,7 +200,7 @@
     비아: 그럼 이런 판매 한 건에 클럽은 실제로 얼마를 받아요?
 
 57. THIAGO: Depende. Olha a primeira: o lateral Kaio, que foi vendido para Portugal por dez milhões de euros.
-    치아구: 경우마다 달라요. 첫 번째 봐요. 측면 수비수 카이우, 포르투갈에 1천만 유로에 팔렸어요.
+    치아구: 경우마다 달라요. 첫 번째 봐요. 측면 수비수 카이오, 포르투갈에 1천만 유로에 팔렸어요.
 
 58. BIA: E o clube recebeu os dez milhões inteiros?
     비아: 그럼 클럽이 1천만을 다 받았어요?
@@ -242,7 +242,7 @@
     비아: 얼마나 일찍요?
 
 71. THIAGO: O Kaio tinha dezenove anos, e seis meses depois o clube português revendeu ele por trinta milhões.
-    치아구: 카이우는 열아홉 살이었어요. 그런데 6개월 뒤 포르투갈 클럽이 3천만에 되팔았어요.
+    치아구: 카이오는 열아홉 살이었어요. 그런데 6개월 뒤 포르투갈 클럽이 3천만에 되팔았어요.
 
 72. BIA: Trinta? O Mooca vendeu por dez e, seis meses depois, ele já valia trinta?
     비아: 3천만이요? 무카는 1천만에 팔았는데, 6개월 뒤에 벌써 3천만이 됐다고요?
@@ -343,7 +343,7 @@
     엘레나: 제 카를루스, 선물을 받은 아이들 가족 중에 아는 분 있으세요?
 
 104. ZÉ CARLOS: Conheço. A mãe do Kaio ainda mora no Jardim Ângela, do lado da minha irmã.
-    제 카를루스: 알지. 카이우 엄마가 아직 자르징 앙젤라에 살아. 내 누이 옆집에.
+    제 카를루스: 알지. 카이오 엄마가 아직 자르징 앙젤라에 살아. 내 누이 옆집에.
 
 105. BIA: Eu vou lá, porque eu sei falar com mãe de periferia, já que sou filha de uma.
     비아: 제가 갈게요. 변두리 엄마랑 얘기하는 법은 알거든요. 제가 그런 엄마의 딸이니까요.

@@ -17,7 +17,7 @@
 - HELENA — 시니어 매니저, 38세 (주인공)
 - THIAGO — 매니저, 재무·데이터 담당, 33세
 - BIA — 신입 애널리스트, 26세
-- CAIO — 시니어 매니저, 헬레나의 라이벌, 35세
+- CAIO — 시니어 매니저, 엘레나의 라이벌, 35세
 - ZULEICA — VLA 비서실장, 61세
 - RODRIGO — VLA 창립 파트너, 58세
 - WAGNER — Rede Bom Preço CEO
@@ -384,8 +384,8 @@
 116. BIA: Começou às oito e dez, mas no final o cliente disse "muito bem".
     비아: 여덟 시 십 분에 시작했는데, 마지막에 고객이 "아주 잘했다"고 했어요.
 
-117. ZULEICA: Dez minutos de atraso e um "muito bem"? Na Faria Lima, isso é vitória.
-    조이레이카: 10분 지각에 "아주 잘했다"라? 파리아 리마에선 그게 승리예요.
+117. ZULEICA: Dez minutos de atraso, um "muito bem" e ainda faltavam vinte e seis dias? Na Faria Lima, isso é vitória.
+    조이레이카: 10분 지각에 "아주 잘했다", 그것도 26일이나 남기고요? 파리아 리마에선 그게 승리예요.
 
 118. THIAGO: Vou salvar uma cópia do arquivo original em outro lugar, só por precaução.
     치아구: 원본 파일 사본을 다른 곳에 저장해 둘게요. 만약을 위해서.

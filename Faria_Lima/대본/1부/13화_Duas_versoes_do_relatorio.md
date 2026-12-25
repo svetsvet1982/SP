@@ -18,7 +18,7 @@
 - THIAGO — 매니저, 재무·데이터 담당, 33세
 - BIA — 신입 애널리스트, 26세
 - RODRIGO — VLA 창립 파트너, 58세
-- CAIO — 시니어 매니저, 헬레나의 라이벌, 35세
+- CAIO — 시니어 매니저, 엘레나의 라이벌, 35세
 - ÂNGELO — 세우 앙젤루 모레치, 창업주·이사회 의장, 78세
 - MARCELO — 마르셀루 모레치, 장남, CEO, 50세
 - GIOVANA — 지오바나 모레치, 장녀, 변호사·이사, 45세
@@ -216,7 +216,7 @@
     지오바나: 넘어가기 전에 기술적인 질문 하나 해도 될까요?
 
 62. CAIO: Claro, doutora Giovana.
-    카이우: 물론이죠, 지오바나 박사님.
+    카이우: 물론이죠, 지오바나 변호사님.
 
 63. GIOVANA: Se o plano economiza sessenta milhões, por que é que ainda existe um anexo C?
     지오바나: 이 계획이 6천만을 아낀다면, 왜 부록 C가 아직 있는 거죠?
@@ -234,7 +234,7 @@
     지오바나: 그리고 불량 폐기 6%, 그러니까 쓰레기통에 3천만이요. 그것도 예비 데이터예요?
 
 68. CAIO: Doutora, o foco do relatório é o custo de pessoal, e não a manutenção.
-    카이우: 박사님, 보고서의 초점은 정비가 아니라 인건비입니다.
+    카이우: 변호사님, 보고서의 초점은 정비가 아니라 인건비입니다.
 
 69. GIOVANA: Eu sei qual é o foco; o que estou perguntando é por que o foco é esse.
     지오바나: 초점이 뭔지는 알아요. 내가 묻는 건 왜 그게 초점이냐는 거예요.
@@ -246,7 +246,7 @@
     지오바나: 난 이사야, 마르셀루. 이해하는 게 바로 내 의무고.
 
 72. RODRIGO: Doutora Giovana, a VLA estudou todos os cenários, e o cenário principal é o mais seguro.
-    호드리구: 지오바나 박사님, VLA는 모든 시나리오를 검토했고, 주 시나리오가 가장 안전합니다.
+    호드리구: 지오바나 변호사님, VLA는 모든 시나리오를 검토했고, 주 시나리오가 가장 안전합니다.
 
 73. GIOVANA: Mais seguro para quem, senhor Rodrigo?
     지오바나: 누구에게 더 안전하다는 거죠, 호드리구 씨?
@@ -258,7 +258,7 @@
     지오바나: 그럼 부록 C는 누가 썼죠? 오늘 여기서 그 사람 이야기를 꼭 듣고 싶어요.
 
 76. CAIO: O anexo foi escrito pela equipe inteira, doutora, como todo o resto.
-    카이우: 부록은 다른 부분처럼 팀 전체가 썼습니다, 박사님.
+    카이우: 부록은 다른 부분처럼 팀 전체가 썼습니다, 변호사님.
 
 77. GIOVANA: A equipe inteira? A capa diz Caio Lemos e Helena Duarte, então quem é Helena Duarte?
     지오바나: 팀 전체요? 표지엔 카이우 레무스와 엘레나 두아르치라고 돼 있네요. 엘레나 두아르치가 누구죠?
@@ -286,8 +286,8 @@
 84. RODRIGO: Helena!
     호드리구: 엘레나!
 
-85. HELENA: O plano que eu escrevi não tem nenhuma demissão e economiza cinquenta milhões em dois anos.
-    엘레나: 제가 쓴 계획엔 해고가 하나도 없고, 2년간 5천만을 절감합니다.
+85. HELENA: O plano que eu escrevi não tem nenhuma demissão e chega a cinquenta milhões por ano em dois anos.
+    엘레나: 제가 쓴 계획엔 해고가 하나도 없고, 2년 안에 연 5천만 절감에 도달합니다.
 
 86. HELENA: Ele ataca a causa, que são as máquinas paradas, o refugo e o retrabalho, e não as pessoas.
     엘레나: 원인을 공략합니다. 정지된 기계, 불량, 재작업이요. 사람이 아니라요.
@@ -326,13 +326,13 @@
     지오바나: 행동 규범 위반이요? 호드리구 씨, 위반이라면 더 나은 계획을 부록에 숨기는 거겠죠. 당신들이 한 것처럼요.
 
 98. RODRIGO: Ninguém escondeu nada, doutora.
-    호드리구: 아무도 숨기지 않았습니다, 박사님.
+    호드리구: 아무도 숨기지 않았습니다, 변호사님.
 
 99. GIOVANA: Um plano de trinta páginas virou duas, lá na página quarenta e dois, e eu sei ler contrato.
     지오바나: 서른 쪽 계획이 42쪽에서 두 쪽이 됐어요. 난 계약서 읽을 줄 알아요.
 
 100. CAIO: Doutora, o plano da Helena é lento e não resolve o caixa deste ano.
-    카이우: 박사님, 엘레나의 계획은 느리고, 올해 현금 문제를 해결하지 못합니다.
+    카이우: 변호사님, 엘레나의 계획은 느리고, 올해 현금 문제를 해결하지 못합니다.
 
 101. THIAGO: Resolve, se o banco der prazo, e com um plano crível na mão o banco costuma dar.
     치아구: 은행이 기한을 주면 해결돼요. 그리고 믿을 만한 계획을 들고 가면 은행은 보통 줍니다.
@@ -379,7 +379,7 @@
     지오바나: 당신처럼 컨설턴트가 고객 앞에서 자기 파트너와 다른 의견을 내는 건 처음 봤어요.
 
 115. HELENA: Nem eu, doutora, porque foi a primeira vez que eu fiz isso.
-    엘레나: 저도요, 박사님. 저도 처음 해 본 거니까요.
+    엘레나: 저도요, 변호사님. 저도 처음 해 본 거니까요.
 
 116. GIOVANA: Espero que não seja a última. Meu pai gostou de você, e ele é um homem difícil.
     지오바나: 마지막이 아니길 바라요. 아버지가 당신을 마음에 들어 하셨어요. 까다로운 분인데.
@@ -387,8 +387,8 @@
 117. THIAGO: Helena, se amanhã ele te demitir... eu saio junto com você.
     치아구: 엘레나, 내일 그분이 당신을 자르면... 나도 같이 나갈게요.
 
-118. HELENA: Não, Thiago, não decide nada com raiva; amanhã a gente conversa com calma.
-    엘레나: 아니요, 치아구. 화난 채로 아무것도 결정하지 마요. 내일 차분히 얘기해요.
+118. HELENA: Não, Thiago, não decide nada com raiva nem por minha causa; amanhã a gente conversa com calma.
+    엘레나: 아니요, 치아구. 화난 채로, 나 때문에 아무것도 결정하지 마요. 내일 차분히 얘기해요.
 
 119. BIA: Eu tremi a reunião inteira, mas mesmo assim entreguei as cópias.
     비아: 회의 내내 떨었어요. 그래도 사본은 나눠 드렸어요.

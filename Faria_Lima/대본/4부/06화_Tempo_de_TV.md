@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 6화 · 서사 기능: 첫 대중 노출
-> - 배경: Vila Madalena 스튜디오(일요일 오전 9시~오후 4시) → Brasilândia의 동네 축구장(오후 촬영) → 편집실(밤) → 캠프 본부(TV 방송 다음 날 아침)
+> - 배경: Vila Madalena 스튜디오(일요일 오전 9시~오후 4시) → 편집실(밤) → 캠프 본부(TV 방송 다음 날 아침)
 > - 등장인물: Fred, Helena, Lúcia, Tati, Renata, Bia, Kátia, Davi
 > - 경영 개념: 메시지 압축(48초), 30초 광고의 구조(훅–이야기–증거–약속–행동 유도), 진정성과 연출의 경계, 초상권과 동의, 반응 측정
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2~C1 · 도입 15 · 장면1 34 · 장면2 31 · 절정·전환 25 · 마무리 15
@@ -281,8 +281,8 @@
 82. LÚCIA: Kátia, você lembra daquela noite? Porque eu lembro dela todos os dias.
     루시아: 카치아, 그날 밤 기억해요? 나는 하루도 빠짐없이 기억해요.
 
-83. LÚCIA: Era uma da manhã, você tinha rodado três hospitais e o Davi não conseguia respirar.
-    루시아: 새벽 한 시였죠. 당신은 병원 세 곳을 돌았고, 다비는 숨을 못 쉬고 있었어요.
+83. LÚCIA: Era uma da manhã, o Davi não conseguia respirar, você tinha rodado três hospitais, e ele precisava de UTI.
+    루시아: 새벽 한 시였죠. 다비는 숨을 못 쉬었고, 당신은 병원 세 곳을 돌았어요. 그 아이는 중환자실이 필요했어요.
 
 84. LÚCIA: Naquela época, achar um leito levava três horas, ligando de hospital em hospital.
     루시아: 그때는 병상 하나 찾는 데 세 시간이 걸렸어요. 병원마다 일일이 전화를 돌리면서요.
@@ -290,8 +290,8 @@
 85. LÚCIA: A gente tinha feito uma planilha simples, em que cada hospital avisava quando tinha cama.
     루시아: 우린 단순한 스프레드시트를 하나 만들었어요. 병원마다 침대가 비면 거기에 알리는 거였죠.
 
-86. LÚCIA: Naquela noite, a planilha achou uma cama para o Davi em doze minutos.
-    루시아: 그날 밤, 그 스프레드시트가 12분 만에 다비의 침대를 찾았어요.
+86. LÚCIA: Naquela noite, a planilha achou uma cama para o Davi na Vila Penteado, a doze minutos dali.
+    루시아: 그날 밤, 그 스프레드시트가 12분 거리인 빌라 펜테아두에서 다비의 침대를 찾았어요.
 
 87. LÚCIA: Doze minutos, Kátia, e não três horas. Essa foi a diferença entre perder o Davi e tê-lo aqui.
     루시아: 세 시간이 아니라 12분이었어요, 카치아. 그게 다비를 잃느냐, 여기 있느냐의 차이였죠.
@@ -302,8 +302,8 @@
 89. LÚCIA: Que o tempo é o bem mais precioso que a gente tem, e a cidade rouba o tempo de vocês.
     루시아: 시간이 우리가 가진 가장 소중한 것이라는 걸요. 그런데 이 도시가 여러분의 시간을 빼앗고 있어요.
 
-90. LÚCIA: São três horas na fila do posto, seis horas no ônibus, uma vida inteira passando pela janela.
-    루시아: 보건소 줄에서 세 시간, 버스에서 여섯 시간, 창밖으로 지나가 버리는 인생 전체요.
+90. LÚCIA: São cinco horas na fila do posto, seis horas no ônibus, uma vida inteira passando pela janela.
+    루시아: 보건소 줄에서 다섯 시간, 버스에서 여섯 시간, 창밖으로 지나가 버리는 인생 전체요.
 
 91. LÚCIA: Eu vou devolver o tempo das pessoas, com conta feita, do mesmo jeito que achei aquela cama.
     루시아: 나는 사람들의 시간을 돌려드리겠습니다. 계산을 끝낸 채로, 그 침대를 찾았던 것처럼요.

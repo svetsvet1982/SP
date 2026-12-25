@@ -17,7 +17,7 @@
 - THIAGO — 매니저, 재무·데이터 담당, 33세
 - BIA — 신입 애널리스트, 26세 (독자의 대리인)
 - RODRIGO — VLA 창립 파트너, 58세
-- CAIO — 시니어 매니저, 헬레나의 라이벌, 35세
+- CAIO — 시니어 매니저, 엘레나의 라이벌, 35세
 - ZULEICA — VLA 비서실장, 61세
 - CLÓVIS — 빌딩 경비원
 - WAGNER — Rede Bom Preço CEO (가상 고객사)
@@ -284,7 +284,7 @@
     와그너: 안 가져왔다고요? 그럼 뭘 가져왔어요?
 
 84. HELENA: Eu trouxe só uma pergunta. Qual é o problema de verdade?
-    엘레나: 질문 하나만 가져왔어요. 진짜 문제가 뭔가요?
+    엘레나: 질문 하나만 가져왔어요. 진짜 문제가 뭐예요?
 
 85. WAGNER: Eu já falei, é a margem baixa.
     와그너: 이미 말했잖아요, 낮은 이익률이라고.

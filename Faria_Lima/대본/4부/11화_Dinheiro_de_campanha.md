@@ -125,8 +125,8 @@
 31. HELENA: Uma conversa sobre o quê, exatamente?
     엘레나: 정확히 무엇에 관한 대화요?
 
-32. DURVAL: Sobre os contratos de lixo, já que eu tenho um desde o primeiro governo do Cardim.
-    두르바우: 쓰레기 계약에 관해서. 카르딩 1기 때부터 나한테 계약이 하나 있거든.
+32. DURVAL: Sobre os contratos de lixo, já que eu tenho um desde o começo do governo do Cardim.
+    두르바우: 쓰레기 계약에 관해서. 카르딩 취임 때부터 나한테 계약이 하나 있거든.
 
 33. THIAGO: Os contratos de lixo que a Lúcia prometeu renegociar, e que são doze bilhões da conta.
     치아구: 루시아가 재협상하겠다고 약속한 그 쓰레기 계약이요. 계산서의 120억이 거기서 나와요.
@@ -229,8 +229,8 @@
 65. NELSON: Promessa de campanha muda, Lúcia, e todo mundo sabe disso.
     넬송: 선거 공약은 바뀌는 거야, 루시아. 다들 알아.
 
-66. LÚCIA: A minha não muda por dinheiro. Ela muda pela dona Cida, como mudou na rua, lembra?
-    루시아: 내 공약은 돈 때문에 안 바뀌어요. 도나 시다 때문에 바뀌죠. 거리에서 바뀌었던 것처럼요, 기억나요?
+66. LÚCIA: A minha não muda por dinheiro. Eu aceitaria mudar se fosse pela dona Cida, como na rua, lembra?
+    루시아: 내 공약은 돈 때문에 안 바뀌어요. 바꾼다면 도나 시다 때문이겠죠. 거리에서처럼요, 기억나요?
 
 67. NELSON: Então a gente vai perder com honra, e sem TV.
     넬송: 그럼 우린 명예롭게 지는 거야. TV도 없이.

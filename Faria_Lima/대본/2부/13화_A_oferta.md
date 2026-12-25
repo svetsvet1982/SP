@@ -125,7 +125,7 @@
     엘레나: 현명한 사람들도 13%랑 백만 단위까지 우연히 맞히진 않아요, 레오나르두 씨.
 
 32. LEONARDO: Helena, você está me acusando de alguma coisa?
-    레오나르두: 레오나르두: 엘레나, 지금 나한테 뭔가 혐의를 씌우는 거예요?
+    레오나르두: 엘레나, 지금 나한테 뭔가 혐의를 씌우는 거예요?
 
 33. HELENA: Estou perguntando, como fiz na TransVale, e o senhor gostou das minhas perguntas, lembra?
     엘레나: 묻는 거예요, TransVale 때처럼요. 제 질문을 좋아하셨잖아요, 기억나세요?
@@ -285,7 +285,7 @@
     레오나르두: 아니요, 그건 내 정보원한테 없었어요.
 
 84. HELENA: Porque a carta chegou depois que as suas fontes copiaram os papéis.
-    엘레나: 엘레나: 서신이 레오나르두 씨 정보원이 서류를 복사한 뒤에 왔으니까요.
+    엘레나: 서신이 레오나르두 씨 정보원이 서류를 복사한 뒤에 왔으니까요.
 
 85. LEONARDO: Vamos aos números, Helena.
     레오나르두: 숫자 얘기로 가죠, 엘레나.
@@ -300,16 +300,16 @@
     치아구: 남는 게 지분가치예요. 1억 8천이 아니라 2억 6천.
 
 89. LEONARDO: Duzentos e sessenta? Isso é quase quarenta e cinco por cento a mais!
-    레오나르두: 레오나르두: 2억 6천? 거의 45%나 더 높잖아요!
+    레오나르두: 2억 6천? 거의 45%나 더 높잖아요!
 
 90. HELENA: E tem mais, porque o senhor quer o controle total, e controle tem prêmio.
-    엘레나: 엘레나: 그리고 더 있어요. 레오나르두 씨는 경영권 전부를 원하는데, 경영권엔 프리미엄이 붙거든요.
+    엘레나: 그리고 더 있어요. 레오나르두 씨는 경영권 전부를 원하는데, 경영권엔 프리미엄이 붙거든요.
 
 91. LEONARDO: Prêmio, num momento de crise como este?
     레오나르두: 이런 위기 상황에 프리미엄이라고요?
 
-92. HELENA: A crise foi há quatro meses, e hoje a gente tem cento e quarenta dias de caixa.
-    엘레나: 위기는 넉 달 전이었어요. 지금은 현금이 140일 치 있고요.
+92. HELENA: A crise foi há sete meses, e hoje a gente tem cento e quarenta dias de caixa.
+    엘레나: 위기는 일곱 달 전이었어요. 지금은 현금이 140일 치 있고요.
 
 93. LEONARDO: Duzentos e trinta, e esse é o meu limite.
     레오나르두: 2억 3천. 그게 내 한계예요.

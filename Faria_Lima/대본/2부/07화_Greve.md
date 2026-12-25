@@ -11,14 +11,14 @@
 > - 문법 포인트: 접속법 *Exigimos que a empresa pague...*, *Embora...*, 미래 접속법 *Se vocês pararem...*
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Qual é a nossa alternativa?* / *Posição é uma coisa, interesse é outra.* / *Me dá quarenta e oito horas.*
-> - 복선 회수: 1부 12화 발지르의 약속·「1980년 파업」 · 「PLR já!」 모자 · 3화 마르시아의 「파업이 일어날까요?」 · 6화 신문 기사의 여파
+> - 복선 회수: 1부 12화 발지르의 약속·「1980년 파업」 · 1부 12화 「PLR 3년 미지급」 · 3화 마르시아의 「파업이 일어날까요?」 · 6화 신문 기사의 여파
 > - 복선 설치: 크리스치나의 「돈이 어디로 갔죠?」 예고(→8화, 11화) · 발지르의 손자 이야기(→8화) · 치아구의 「장부 전면 공개」 아이디어(→8화)
 
 ### 등장인물
 - HELENA — Indústria Moretti CEO, 38세 (주인공)
 - THIAGO — Indústria Moretti CFO, 33세
 - NEUSA — 네우자 히베이루, 생산반장, 57세
-- VALDIR — 발지르 소우자, ABC 금속노조 대표, 54세
+- VALDIR — 발지르 소우자, ABC 금속노조 대표, 61세
 - CRISTINA — 크리스치나, 노조 간부, Moretti 품질검사원 출신, 41세
 - OPERÁRIO / OPERÁRIA — 집회의 노동자들
 

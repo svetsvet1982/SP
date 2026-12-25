@@ -11,7 +11,7 @@
 > - 문법 포인트: 가정 과거완료 *Você teria sido uma grande política*, 미래 가정 *Ganhando ou perdendo*, 관계사 *aquele que sabe...*
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Apuração encerrada.* / *Consultor bom é aquele que sabe a hora de ir embora.* / *Qual é o problema de verdade?*
-> - 복선 회수: 1부 1화 시그니처 대사 · 1부 조이레이카 「Café primeiro, crise depois」 · 1부 김 여사의 복주머니 · 2부 네우자·발지르 · 10화 도나 시다·다비의 공 · 11화 「1헤알마다 이름이 있다」 · 12화 주란지르의 조카 · 13화 카이우의 문자
+> - 복선 회수: 1부 1화 시그니처 대사 · 1부 조이레이카 「Café primeiro, crise depois」 · 1부 김 여사의 복주머니 · 2부 네우자·발지르 · 10화 도나 시다 · 6화 다비의 공 · 11화 「1헤알마다 이름이 있다」 · 12화 주란지르의 조카 · 13화 카이우의 문자
 > - 복선 설치: 없음 (시리즈 종료)
 
 ### 등장인물
@@ -23,13 +23,13 @@
 - FRED — 프레드 바헤투, 마케팅 총괄, 44세
 - RENATA — 헤나타 리마, 후보 비서실장, 34세
 - GIL — 질, 여론조사업체 대표, 58세
-- ZULEICA — 조이레이카, Lupa 사무실 관리, 63세
+- ZULEICA — 조이레이카, Lupa 사무 총괄, 62세
 - ERNESTO — 에르네스투 살가두 박사, Lupa 고문, 68세
 - JURANDIR — 주란지르 마투스 하원의원, PTB 대표, 61세
 - DONA CIDA — 도나 시다, Paraisópolis 주민 지도자, 63세 (전화)
-- NEUSA — 네우자 히베이루, Moretti 생산반장, 57세 (음성 메시지)
-- VALDIR — 발지르 소우자, ABC 금속노조 대표, 54세 (음성 메시지)
-- KIM — 김은희, Confecções Kim 창업주, 64세 (음성 메시지)
+- NEUSA — 네우자 히베이루, Moretti 생산반장, 58세 (음성 메시지)
+- VALDIR — 발지르 소우자, ABC 금속노조 대표, 62세 (음성 메시지)
+- KIM — 김은희, Confecções Kim 창업주, 65세 (음성 메시지)
 - KÁTIA · DAVI — 카치아와 아들 다비 (영상통화)
 - PAULA — 파울라 페하스, 『Jornal Paulistano』 기자 (전화)
 - CARDIM — 아우구스투 카르딩, 현직 시장 (TV)
@@ -380,7 +380,7 @@
     엘레나: 제대로 된 사진이네요. 컨설턴트는 뒷모습으로 나가니까요.
 
 111. ERNESTO: Auditor não tem amigo, tem evidência. Mas hoje eu abro uma exceção e lhe dou os parabéns.
-    에르네스투: 감사인은 친구가 없고 증거만 있소. 하지만 오늘은 예외를 두고 축하하겠소.
+    에르네스투: 감사인은 친구가 없소, 증거가 있을 뿐이오. 하지만 오늘은 예외를 두고 축하하겠소.
 
 112. BIA: Helena, a página "Cada real tem nome" ainda recebe mensagem, e olha só essa aqui.
     비아: 엘레나, "1헤알마다 이름이 있다" 페이지에 아직도 메시지가 와요. 이거 좀 봐요.

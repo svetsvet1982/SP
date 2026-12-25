@@ -183,8 +183,8 @@
 
 ### O PRESIDENTE FALA (조합장이 말하다)
 
-51. OSVALDO: Eu cheguei aqui em setenta e oito, com dezoito anos e uma enxada na mão.
-    오스발두: 난 78년에 여기 왔소. 열여덟 살에 괭이 하나 들고.
+51. OSVALDO: Eu cheguei aqui em setenta e oito, com vinte e quatro anos e uma enxada na mão.
+    오스발두: 난 78년에 여기 왔소. 스물네 살에 괭이 하나 들고.
 
 52. OSVALDO: Esta cooperativa tinha quarenta cooperados e uma dívida que ninguém queria pagar.
     오스발두: 이 조합엔 조합원이 마흔 명이었고, 아무도 갚으려 하지 않는 빚이 있었소.
@@ -261,8 +261,8 @@
 76. OSVALDO: E quem vai ser o próximo, a Mariana, com vinte e nove anos?
     오스발두: 다음엔 누가 하오? 마리아나? 스물아홉 살짜리가?
 
-77. MARIANA: O senhor tinha dezoito anos e uma enxada, e eu tenho diploma e celular.
-    마리아나: 조합장님은 열여덟 살에 괭이 하나였죠. 저는 졸업장이랑 휴대폰이 있어요.
+77. MARIANA: O senhor tinha vinte e quatro anos e uma enxada, e eu tenho diploma e celular.
+    마리아나: 조합장님은 스물네 살에 괭이 하나였죠. 저는 졸업장이랑 휴대폰이 있어요.
 
 78. TONICO: Ela tem razão, Osvaldo, porque você também era moleque quando chegou aqui.
     토니쿠: 그 애 말이 맞아, 오스발두. 너도 여기 왔을 땐 애송이였잖아.
@@ -394,8 +394,8 @@
 119. THIAGO: Urgente como?
     치아구: 얼마나 급한데?
 
-120. FERNANDA: Eu vou investir cinquenta milhões numa fintech, o comitê é daqui a três semanas e eu tenho uma dúvida.
-    페르난다: 핀테크에 5천만을 투자하려고 해. 위원회가 3주 뒤인데, 의심 가는 게 하나 있어.
+120. FERNANDA: Eu vou investir cinquenta milhões numa fintech, o comitê é daqui a duas semanas e eu tenho uma dúvida.
+    페르난다: 핀테크에 5천만을 투자하려고 해. 위원회가 2주 뒤인데, 의심 가는 게 하나 있어.
 
 ---
 

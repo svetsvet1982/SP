@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 8화 · 서사 기능: 노사 위기 해결 · 첫 번째 의혹 단서
-> - 배경: São Bernardo do Campo, ABC 금속노조 사무실 회의실, 토요일 밤 10시 → 일요일 새벽 6시
+> - 배경: São Bernardo do Campo, ABC 금속노조 사무실 회의실, 금요일 밤 10시 → 토요일 새벽 6시
 > - 등장인물: Valdir, Helena, Thiago, Cristina, Neusa
 > - 경영 개념: 성과 연동 보상(PLR), SMART 목표(구체적·측정 가능·달성 가능·관련성·기한), 윈윈 협상, 장부 공개 경영(open-book management)
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B1+ · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
@@ -17,7 +17,7 @@
 ### 등장인물
 - HELENA — Indústria Moretti CEO, 38세 (주인공)
 - THIAGO — Indústria Moretti CFO, 33세
-- VALDIR — 발지르 소우자, ABC 금속노조 대표, 54세
+- VALDIR — 발지르 소우자, ABC 금속노조 대표, 61세
 - CRISTINA — 크리스치나, 노조 간부, 41세
 - NEUSA — 네우자 히베이루, 생산반장, 57세
 
@@ -26,11 +26,11 @@
 ## 대본
 ### PIZZA ÀS DEZ (밤 열 시의 피자)
 
-01. VALDIR: Dez da noite, quarenta e seis horas depois. A senhora chegou antes do prazo.
-    발지르: 밤 열 시, 46시간 만이구려. 기한 전에 왔소.
+01. VALDIR: Dez da noite, trinta e seis horas depois. A senhora chegou antes do prazo.
+    발지르: 밤 열 시, 36시간 만이구려. 기한 전에 왔소.
 
-02. HELENA: Eu prometi quarenta e oito, então sobraram duas horas de folga para a pizza.
-    엘레나: 48시간이라고 약속했으니, 피자 먹을 여유가 두 시간 남은 거죠.
+02. HELENA: Eu prometi quarenta e oito, então sobraram doze horas de folga para a pizza.
+    엘레나: 48시간이라고 약속했으니, 피자 먹을 여유가 열두 시간 남은 거죠.
 
 03. THIAGO: Trouxe calabresa, mussarela e portuguesa, porque eu não sabia do que o sindicato gosta.
     치아구: 칼라브레자, 모차렐라, 포르투게자 사 왔어요. 노조가 뭘 좋아하는지 몰라서요.

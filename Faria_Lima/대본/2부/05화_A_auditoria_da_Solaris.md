@@ -164,8 +164,8 @@
 45. INGRID: E vocês acharam essa causa raiz sozinhos, sem consultoria?
     잉그리드: 그 근본 원인을 컨설팅 없이 직접 찾았어요?
 
-46. HELENA: Com cinco porquês, numa madrugada, junto com a Neusa e o Rogério.
-    엘레나: 다섯 번의 왜로요. 어느 새벽에 네우자, 호제리우와 함께요.
+46. HELENA: O problema foi encontrado com cinco porquês, numa madrugada, junto com a Neusa e o Rogério.
+    엘레나: 그 문제는 다섯 번의 왜로 찾아냈어요. 어느 새벽에 네우자, 호제리우와 함께요.
 
 47. INGRID: Muito bem. Até aqui, nada me surpreendeu, pelo menos não ainda.
     잉그리드: 좋아요. 여기까진 놀라운 게 없네요. 적어도 아직은요.
