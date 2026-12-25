@@ -67,7 +67,7 @@
     치아구: 좋아요. 대신 파란 펜은 내 거예요.
 
 15. ZULEICA: Vocês parecem duas crianças... Faltam vinte e nove dias, hein. Bom trabalho para vocês.
-    조이레이카: 꼭 애들 같아... 29일 남았어요. 다들 수고해요.
+    조이레이카: 꼭 애들 같네요... 29일 남았어요. 다들 수고해요.
 
 ### A ÁRVORE (나무)
 
@@ -155,8 +155,8 @@
 43. HELENA: Não foi sorte, foi atenção. Continua, Bia.
     엘레나: 운이 아니라 주의력이에요. 계속해요, 비아.
 
-44. BIA: E esse "salário" aqui embaixo de "pessoal"? Acho que também se repete.
-    비아: 그리고 "인건비" 밑에 있는 이 "급여"요. 이것도 겹치는 것 같아요.
+44. BIA: E esse "salário" aqui do lado de "pessoal"? Acho que também se repete.
+    비아: 그리고 "인건비" 옆에 있는 이 "급여"요. 이것도 겹치는 것 같아요.
 
 45. THIAGO: Tá bom, tá bom, eu tiro.
     치아구: 알았어요, 알았어, 지울게요.
@@ -164,7 +164,7 @@
 46. HELENA: E agora, o que está faltando? Porque o "exaustivo" é sempre a parte mais difícil.
     엘레나: 그럼 이제 빠진 건 뭐죠? "전체 포괄"이 늘 제일 어려운 부분이거든요.
 
-47. BIA: Não sei, parece tudo aí.
+47. BIA: Não sei, parece que está tudo aí.
     비아: 모르겠어요, 다 있는 것 같은데요.
 
 48. HELENA: Parece, e é justamente por isso que é difícil.
@@ -199,11 +199,11 @@
 57. HELENA: Então, hipótese um: a promoção está comendo a margem.
     엘레나: 그럼 가설 하나. 할인 행사가 이익률을 갉아먹고 있다.
 
-58. BIA: Hipótese? Mas a gente não precisa ter certeza primeiro, antes de falar?
+58. BIA: Hipótese? Mas a gente não precisa ter certeza antes de falar?
     비아: 가설이요? 말하기 전에 먼저 확신이 있어야 하는 거 아니에요?
 
-59. HELENA: Não, porque hipótese é um palpite organizado que a gente vai testar com dados, um por um.
-    엘레나: 아니요. 가설은 우리가 데이터로 하나하나 검증할, 정리된 추측이에요.
+59. HELENA: Não, porque hipótese é um palpite organizado, e a gente testa cada uma com dados.
+    엘레나: 아니요. 가설은 정리된 추측이고, 하나하나 데이터로 검증하는 거예요.
 
 60. HELENA: Sem hipótese, você analisa tudo e no final não descobre nada.
     엘레나: 가설이 없으면 전부 분석하고도 결국 아무것도 못 찾아요.
@@ -217,7 +217,7 @@
 63. THIAGO: Pessoal, como o Caio disse, só para ser justo com ele, mesmo que eu duvide.
     치아구: 인건비요, 카이우 말대로. 그 사람한테도 공정하게 하자면요. 저도 의심스럽긴 하지만.
 
-64. HELENA: Mas os dados de ontem já mostraram que pessoal subiu pouco, só cinco por cento.
+64. HELENA: Mas os dados de ontem já mostraram que o custo de pessoal subiu pouco, só cinco por cento.
     엘레나: 하지만 어제 데이터로 인건비는 조금, 5%만 올랐다고 이미 나왔잖아요.
 
 65. THIAGO: Mesmo assim, não dá para descartar sem testar, porque isso é método.
@@ -262,8 +262,8 @@
 78. THIAGO: Estranho, o preço dos fornecedores subiu igual à inflação, o que é normal.
     치아구: 이상하네. 공급가는 물가만큼 올랐어요. 그건 정상이에요.
 
-79. HELENA: Então por que o custo da mercadoria subiu tanto, se o preço do fornecedor não subiu?
-    엘레나: 그럼 공급가가 안 올랐는데 상품 원가는 왜 그렇게 많이 올랐죠?
+79. HELENA: Então por que o custo da mercadoria subiu tanto, se o preço do fornecedor só acompanhou a inflação?
+    엘레나: 그럼 공급가는 물가만큼만 올랐는데 상품 원가는 왜 그렇게 많이 올랐죠?
 
 80. THIAGO: Não sei, o número simplesmente não fecha.
     치아구: 모르겠어요. 숫자가 도무지 안 맞아요.
@@ -363,7 +363,7 @@
     엘레나: 지금 와그너한테 전화할게요. 깜짝 방문은 아무한테도 도움이 안 되니까.
 
 111. THIAGO: O diretor de operações, o Sérgio Antunes, não vai gostar nada disso.
-    치아구: 운영 이사 세르지우 안투니스는 이걸 하나도 안 좋아할 거예요.
+    치아구: 운영 이사 세르지우 안투니스는 이걸 전혀 달가워하지 않을 거예요.
 
 112. HELENA: Você conhece ele?
     엘레나: 그 사람 알아요?
@@ -381,7 +381,7 @@
     비아: 조이레이카 여사님, 제가 가지를 찾았어요!
 
 117. ZULEICA: Um galho aqui na Faria Lima? Isso é um milagre.
-    조이레이카: 파리아 리마에서 가지를요? 기적이네.
+    조이레이카: 파리아 리마에서 가지를요? 기적이네요.
 
 118. THIAGO: Um galho de dinheiro no lixo, mas é uma longa história.
     치아구: 쓰레기통에 버린 돈 가지요. 얘기가 길어요.

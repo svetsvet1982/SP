@@ -236,7 +236,7 @@
     비아: 봐도 돼요, 도나 호지?
 
 69. DONA ROSE: Pode. Cada caixa que vai para o lixo, eu anoto aqui.
-    도나 호지: 봐요. 쓰레기통에 가는 상자 하나하나 여기 다 적어 둬요.
+    도나 호지: 봐. 쓰레기통에 가는 상자 하나하나 여기 다 적어 둬.
 
 70. BIA: Que letra bonita, e tem data, produto e quantidade, tudo certinho.
     비아: 글씨가 예쁘네요. 날짜, 품목, 수량까지 다 꼼꼼하게 있어요.
@@ -288,20 +288,20 @@
 85. SÉRGIO: Já acabaram? Porque já são quase duas horas.
     세르지우: 다 끝났어요? 벌써 거의 두 시인데요.
 
-86. HELENA: Quase. Sérgio, posso te fazer uma pergunta antes de ir?
+86. HELENA: Quase. Sérgio, posso fazer uma pergunta ao senhor antes de ir?
     엘레나: 거의요. 세르지우, 가기 전에 질문 하나 해도 될까요?
 
-87. SÉRGIO: Faz, mas seja rápida.
+87. SÉRGIO: Pode fazer, mas seja rápida.
     세르지우: 하세요. 빨리요.
 
 88. HELENA: O seu relatório diz que a perda nesta loja é de um e meio por cento.
-    엘레나: 당신 보고서엔 이 매장 손실이 1.5%라고 되어 있어요.
+    엘레나: 이사님 보고서엔 이 매장 손실이 1.5%라고 되어 있어요.
 
 89. HELENA: Mas o sistema da própria loja diz quase cinco, então por que essa diferença?
     엘레나: 그런데 매장 시스템엔 거의 5%예요. 왜 이런 차이가 나죠?
 
 90. SÉRGIO: Vocês estão me acusando de alguma coisa?
-    세르지우: 지금 나를 뭔가로 고발하는 거예요?
+    세르지우: 지금 나한테 무슨 혐의라도 씌우는 거예요?
 
 91. HELENA: Não, eu estou só perguntando, porque quero entender direitinho como esse número é calculado.
     엘레나: 아니요, 그냥 묻는 거예요. 그 숫자가 어떻게 계산되는지 제대로 알고 싶어서요.
@@ -328,7 +328,7 @@
     세르지우: 그 규칙은 내가 만든 게 아니에요. 경영진이 보기 좋은 숫자를 원했어요.
 
 99. HELENA: E o senhor entregou o número bonito que eles queriam.
-    엘레나: 그리고 당신은 그들이 원하는 보기 좋은 숫자를 갖다 줬고요.
+    엘레나: 그리고 이사님은 그 사람들이 원하는 보기 좋은 숫자를 갖다 주셨고요.
 
 100. SÉRGIO: Eu entreguei o que me pediram, e venho fazendo isso há três anos.
     세르지우: 나는 요구받은 걸 갖다 줬어요. 3년째 그렇게 해 왔고요.
@@ -354,13 +354,13 @@
     세르지우: 이거 다 와그너한테 말할 거죠, 그렇죠?
 
 107. HELENA: Vamos, sim, mas não do jeito que o senhor está pensando.
-    엘레나: 말할 거예요. 하지만 당신이 생각하는 방식으로는 아니에요.
+    엘레나: 말할 거예요. 하지만 이사님이 생각하시는 방식으로는 아니에요.
 
 108. SÉRGIO: E qual seria o outro jeito?
     세르지우: 다른 방식이 뭔데요?
 
 109. HELENA: O problema não é o senhor, é o bônus, é o pedido automático, é a manutenção.
-    엘레나: 문제는 당신이 아니에요. 보너스고, 자동 발주고, 유지보수예요.
+    엘레나: 문제는 이사님이 아니에요. 보너스고, 자동 발주고, 유지보수예요.
 
 110. SÉRGIO: Você acha mesmo que o Wagner vai entender as coisas desse jeito?
     세르지우: 와그너가 정말 그렇게 받아들일 거라고 생각해요?
@@ -371,8 +371,8 @@
 112. SÉRGIO: O que você quer dizer com isso?
     세르지우: 그게 무슨 뜻이에요?
 
-113. HELENA: Pensa nisso até sexta, porque não é para acusar ninguém, é para entender.
-    엘레나: 금요일까지 생각해 봐요. 누굴 고발하려는 게 아니라 이해하려는 거예요.
+113. HELENA: Pense nisso até sexta, porque não é para acusar ninguém, é para entender.
+    엘레나: 금요일까지 생각해 보세요. 누굴 고발하려는 게 아니라 이해하려는 거예요.
 
 114. SÉRGIO: Até sexta, então.
     세르지우: 그럼 금요일까지.

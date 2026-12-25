@@ -59,7 +59,7 @@
     카이우: 아직 있어요, 팀? 슬라이드 템플릿 좀 도와줄까요?
 
 11. THIAGO: Não, obrigado, está tudo sob controle.
-    치아구: 아니요, 괜찮아요. 다 잘 되고 있어요.
+    치아구: 아니요, 괜찮아요. 다 잘되고 있어요.
 
 12. CAIO: Eu conheço o padrão de slides da VLA melhor que ninguém, então deixa comigo.
     카이우: VLA 슬라이드 양식은 내가 누구보다 잘 알아요. 그러니 나한테 맡겨요.
@@ -206,7 +206,7 @@
 58. WAGNER: E por que eu nunca vi esse número em nenhum relatório?
     와그너: 그런데 왜 나는 어느 보고서에서도 이 숫자를 못 봤죠?
 
-59. HELENA: Essa é a segunda parte da história, e são três razões.
+59. HELENA: Essa é a segunda parte da história, e as razões são três.
     엘레나: 그게 이야기의 두 번째 부분입니다. 이유는 세 가지입니다.
 
 60. HELENA: A primeira é que o pedido de frescos é automático e chega igual toda semana, vendendo ou não.
@@ -215,7 +215,7 @@
 61. THIAGO: Oitenta por cento da perda vem de vinte por cento dos produtos, e quase todos são frescos.
     치아구: 손실의 80%가 20% 품목에서 나오는데, 거의 다 신선식품입니다.
 
-62. HELENA: A segunda é que a manutenção foi cortada, e há câmaras frias quebradas há meses.
+62. HELENA: A segunda é que a manutenção foi cortada, e existem câmaras frias quebradas há meses.
     엘레나: 둘째, 유지보수가 삭감돼서 냉장실이 몇 달째 고장 난 채로 있습니다.
 
 63. HELENA: E a terceira é que o bônus dos gerentes depende de uma perda abaixo de dois por cento.
@@ -287,13 +287,13 @@
     세르지우: 그런데 이제 공책 하나 때문에 이익률이 내 탓이라고요?
 
 85. HELENA: Ninguém disse que a culpa é sua, Sérgio.
-    엘레나: 아무도 당신 탓이라고 하지 않았어요, 세르지우.
+    엘레나: 아무도 이사님 탓이라고 하지 않았어요, 세르지우.
 
 86. SÉRGIO: Disseram que o meu relatório estava errado, e na frente de todo mundo.
     세르지우: 내 보고서가 틀렸다고 했잖아요. 그것도 모두 앞에서.
 
 87. HELENA: O seu relatório seguiu a regra direitinho, Sérgio, e é a regra que está errada.
-    엘레나: 당신 보고서는 규칙을 그대로 따랐어요, 세르지우. 틀린 건 그 규칙이에요.
+    엘레나: 이사님 보고서는 규칙을 그대로 따랐어요, 세르지우. 틀린 건 그 규칙이에요.
 
 88. HELENA: Não é culpa de uma pessoa, é do processo.
     엘레나: 한 사람의 잘못이 아니라, 과정의 잘못이에요.
@@ -310,14 +310,14 @@
 92. WAGNER: Fui eu, três anos atrás. Eu queria perda baixa e acabei recebendo perda escondida.
     와그너: 3년 전에 내가 만들었어요. 낮은 손실을 원했는데, 결국 숨겨진 손실을 받았네요.
 
-93. THIAGO: Quando um número vira meta, ele deixa de ser um bom número.
-    치아구: 숫자가 목표가 되는 순간, 그건 좋은 숫자이길 멈춰요.
+93. THIAGO: Quando um número vira meta, ele deixa de ser um bom indicador.
+    치아구: 숫자가 목표가 되는 순간, 그건 더 이상 좋은 지표가 아니게 돼요.
 
 94. SÉRGIO: Então o que vocês querem de mim?
     세르지우: 그럼 나한테 원하는 게 뭐예요?
 
 95. HELENA: Que o senhor lidere a solução, porque ninguém nesta sala conhece as lojas como o senhor.
-    엘레나: 해결을 이끌어 주시는 거요. 이 방에서 당신만큼 매장을 아는 사람은 없으니까요.
+    엘레나: 해결을 이끌어 주시는 거요. 이 방에서 이사님만큼 매장을 아는 사람은 없으니까요.
 
 96. SÉRGIO: Eu, depois de tudo isso?
     세르지우: 내가요, 이 모든 일이 있고 나서?
@@ -329,7 +329,7 @@
     세르지우: 알고 있었어요, 오래전부터. 그런데 아무도 듣고 싶어 하지 않았죠. 경영진은 보기 좋은 숫자를 원했으니까.
 
 99. HELENA: Agora tem gente querendo ouvir, Sérgio. Posso contar com o senhor?
-    엘레나: 이제 듣고 싶어 하는 사람들이 있어요, 세르지우. 당신을 믿어도 될까요?
+    엘레나: 이제 듣고 싶어 하는 사람들이 있어요, 세르지우. 이사님을 믿어도 될까요?
 
 100. SÉRGIO: Pode, mas com uma condição.
     세르지우: 믿어도 돼요. 단, 조건이 하나 있어요.
@@ -346,8 +346,8 @@
 104. RODRIGO: Será um prazer, senhor Wagner.
     호드리구: 영광입니다, 와그너 사장님.
 
-105. WAGNER: Helena, você prometeu trinta dias e entregou em dez. Muito bem.
-    와그너: 엘레나, 30일을 약속하고 열흘 만에 해냈네요. 아주 잘했어요.
+105. WAGNER: Helena, você prometeu trinta dias e entregou em cinco. Muito bem.
+    와그너: 엘레나, 30일을 약속하고 닷새 만에 해냈네요. 아주 잘했어요.
 
 ### DEPOIS DA REUNIÃO (회의가 끝나고)
 

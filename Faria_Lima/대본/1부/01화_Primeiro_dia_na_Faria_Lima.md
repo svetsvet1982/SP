@@ -102,7 +102,7 @@
 24. BIA: No Capão Redondo, zona sul.
     비아: 남부 지역 카팡 헤동두요.
 
-25. CAIO: Capão? Nossa, é longe à beça. E você acorda que horas para chegar aqui?
+25. CAIO: Capão? Nossa, é longe à beça. E a que horas você acorda para chegar aqui?
     카이우: 카팡이요? 세상에, 엄청 멀잖아요. 여기 오려면 몇 시에 일어나요?
 
 26. BIA: Às cinco da manhã, porque são duas horas de ônibus e metrô até aqui.
@@ -135,7 +135,7 @@
 35. BIA: Tá bom, vou tentar te chamar de você, mas não prometo acertar logo de primeira.
     비아: 알겠어요, você라고 불러 볼게요. 근데 처음부터 잘될지는 장담 못 해요.
 
-36. THIAGO: Helena, o Rodrigo chamou todo mundo para a sala grande, e é agora.
+36. THIAGO: Helena, o Rodrigo chamou todo mundo para a sala grande, e é pra agora.
     치아구: 엘레나, 호드리구가 전원 대회의실로 모이래요. 지금 당장요.
 
 37. HELENA: Bia, esse é o Thiago Okamoto, que cuida dos números e de tudo que tem planilha.
@@ -260,7 +260,7 @@
 76. CAIO: Por isso, propomos reduzir quinze por cento do quadro em seis meses.
     카이우: 그래서 6개월 안에 인력 15% 감축을 제안드립니다.
 
-77. WAGNER: Quinze por cento? Isso são quase dois mil funcionários, gente que trabalha comigo há anos.
+77. WAGNER: Quinze por cento? Isso dá quase dois mil funcionários, gente que trabalha comigo há anos.
     와그너: 15%요? 그럼 거의 2천 명이에요. 몇 년씩 나랑 같이 일한 사람들이라고요.
 
 78. CAIO: É o padrão do setor, e os números mostram isso com muita clareza.
@@ -366,7 +366,7 @@
 110. HELENA: O cliente compra confiança, Rodrigo, e confiança não se faz com slide.
     엘레나: 고객은 신뢰를 사요, 호드리구. 신뢰는 슬라이드로 만드는 게 아니고요.
 
-111. RODRIGO: Não, Helena. O cliente compra certeza, não dúvida. Lembre disso sempre que entrar numa sala.
+111. RODRIGO: Não, Helena. O cliente compra certeza, não dúvida. Lembre-se disso sempre que entrar numa sala.
     호드리구: 아니, 엘레나. 고객은 확신을 사지, 의심을 사지 않아요. 회의실에 들어갈 때마다 기억해요.
 
 112. RODRIGO: Você tem trinta dias, e se não tiver resultado, a conta vai para o Caio.
@@ -376,7 +376,7 @@
     엘레나: 30일은 제가 약속한 거예요. 충분할 거예요.
 
 114. RODRIGO: Desculpe, eu preciso atender. Alô, Leonardo? Agora não dá, eu te ligo depois.
-    호드리구: 미안, 이거 받아야 해서. 여보세요, 레오나르두? 지금은 안 돼, 나중에 걸게.
+    호드리구: 미안해요, 이거 받아야 해서요. 여보세요, 레오나르두? 지금은 안 돼, 나중에 걸게.
 
 115. HELENA: O Leonardo da Ipê Capital?
     엘레나: 이페 캐피털의 그 레오나르두요?
@@ -394,7 +394,7 @@
     조이레이카: 내일도 있어요. 그러니 일곱 시 반에 커피, 약속?
 
 120. HELENA: Combinado. Café primeiro, crise depois, e amanhã a gente começa a quebrar esse problema em pedaços.
-    엘레나: 약속. 커피 먼저, 위기는 나중에. 내일은 이 문제를 조각조각 쪼개 봅시다.
+    엘레나: 좋아요. 커피 먼저, 위기는 나중에. 내일은 이 문제를 조각조각 쪼개 봅시다.
 
 ---
 
