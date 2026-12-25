@@ -141,8 +141,8 @@
 40. HENRIQUE: Qualquer um. Um sapato apertado, uma ligação da mãe dele. Eu inventaria dez, se precisasse.
     엔히키: 아무 이유나요. 꽉 끼는 구두, 어머님 전화. 필요하면 저는 열 개라도 지어내겠어요.
 
-41. MINISTRO RUI: (áudio) "Senhora presidente, eminentes pares. Este processo não julga ideias. Julga atos. Atos contra a ordem democrática e contra a Constituição."
-    후이 판사: (음성) "재판장님, 존경하는 동료 재판관 여러분. 본 사건은 사상을 재판하지 않습니다. 행위를 재판합니다. 민주 질서와 헌법에 반하는 행위를."
+41. RUI: (áudio) "Senhora presidente, eminentes pares. Este processo não julga ideias. Julga atos. Atos contra a ordem democrática e contra a Constituição."
+    후이: (음성) "재판장님, 존경하는 동료 재판관 여러분. 본 사건은 사상을 재판하지 않습니다. 행위를 재판합니다. 민주 질서와 헌법에 반하는 행위를."
 
 42. CAPITÃ LORENA: Começou. Agora ele só para depois de duas horas.
     로레나 대위: 시작했어요. 이제 두 시간은 안 멈춰요.
@@ -280,8 +280,8 @@
 
 ### 절정 — 공사 중단 건물 계단 → 옥상, 정오
 
-86. MINISTRO RUI: (áudio) "Não há anistia para quem planejou a ruptura. A democracia não negocia com quem pretendia sepultá-la. Voto pela condenação."
-    후이 판사: (음성) "파괴를 계획한 자에게 사면은 없습니다. 민주주의는 자신을 묻으려 한 자와 협상하지 않습니다. 유죄에 표를 던집니다."
+86. RUI: (áudio) "Não há anistia para quem planejou a ruptura. A democracia não negocia com quem pretendia sepultá-la. Voto pela condenação."
+    후이: (음성) "파괴를 계획한 자에게 사면은 없습니다. 민주주의는 자신을 묻으려 한 자와 협상하지 않습니다. 유죄에 표를 던집니다."
 
 87. TATU: Ele terminou o voto, chefe. Agora vêm os outros, e depois a rampa.
     타투: 판결문 다 읽었어요, 대장. 이제 다른 판사들, 그다음엔 경사로.

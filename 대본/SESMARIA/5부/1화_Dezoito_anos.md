@@ -78,7 +78,7 @@
     비아: 할머니 동네 학교, 여기 모오카에서. 그러니까, 역사적인 거지. 온 가족이 나랑 같이 투표하러 가는 것처럼.
 
 19. DONA KEIKO: Nossa... ara. Minha neta eleitora. Parece que foi ontem que eu trocava a fralda dela.
-    케이코: 어머나…… 세상에. 내 손녀가 유권자라니. 기저귀 갈아 주던 게 엊그제 같은데.
+    도나 케이코: 어머나…… 세상에. 내 손녀가 유권자라니. 기저귀 갈아 주던 게 엊그제 같은데.
 
 20. BIA: Vó, sério? Na frente da Luísa?
     비아: 할머니, 진짜? 루이자 언니 앞에서?
@@ -99,7 +99,7 @@
     루이자: 폰투 세구는 빚이 됐지, 엔히키. 잘됐으면 내가 방송국에서 출퇴근 도장을 찍고 있진 않겠지.
 
 26. DONA KEIKO: Ninguém fala de trabalho hoje, nem que o mundo acabe. Hoje tem bolo de fubá.
-    케이코: 오늘은 세상이 끝나도 아무도 일 얘기 하지 마. 오늘은 옥수수 케이크야.
+    도나 케이코: 오늘은 세상이 끝나도 아무도 일 얘기 하지 마. 오늘은 옥수수 케이크야.
 
 27. BIA: E presente, né? Cadê o presente do meu pai?
     비아: 그리고 선물도 있지? 우리 아빠 선물은 어딨어?
@@ -111,7 +111,7 @@
     비아: 배지? 금속노조…… 1989년?
 
 30. DONA KEIKO: Ele usou esse broche no dia em que votou para presidente pela primeira vez, embora estivesse morrendo de medo.
-    케이코: 그 사람이 처음으로 대통령 뽑으러 간 날 그 배지를 달았어. 무서워 죽을 것 같았는데도.
+    도나 케이코: 그 사람이 처음으로 대통령 뽑으러 간 날 그 배지를 달았어. 무서워 죽을 것 같았는데도.
 
 31. HENRIQUE: Primeira eleição direta depois de vinte e nove anos. Ele chorou na fila como se tivesse ganhado a Copa.
     엔히키: 29년 만의 첫 직선제였지. 월드컵이라도 이긴 것처럼 줄 서서 울었대.
@@ -120,7 +120,7 @@
     비아: 할아버지가 울었어? 경기장에서 심판한테 소리 지르던 그 할아버지가?
 
 33. DONA KEIKO: O mesmo. Homem que grita muito também chora muito, por mais que finja que não.
-    케이코: 바로 그 사람. 많이 소리 지르는 남자가 많이 울기도 해. 아닌 척은 해도.
+    도나 케이코: 바로 그 사람. 많이 소리 지르는 남자가 많이 울기도 해. 아닌 척은 해도.
 
 34. MARCELA: Que presente bonito, Henrique. Quase me faz esquecer a pensão que deveria ter caído na sexta.
     마르셀라: 예쁜 선물이네, 엔히키. 금요일에 들어왔어야 할 양육비를 잊어버릴 뻔했어.
@@ -147,19 +147,19 @@
     마르셀라: 할머니 닮았지. 이 집에서 누가 대장인지 다 알잖아.
 
 42. DONA KEIKO: Eu mando. E mando o Henrique cortar o bolo.
-    케이코: 내가 대장이지. 그리고 엔히키한테 케이크 자르라고 명령한다.
+    도나 케이코: 내가 대장이지. 그리고 엔히키한테 케이크 자르라고 명령한다.
 
 43. HENRIQUE: Cadê a faca, mãe?
     엔히키: 칼 어딨어요, 엄마?
 
 44. DONA KEIKO: Na gaveta. A tesoura não. A tesoura fica na parede.
-    케이코: 서랍에. 가위는 말고. 가위는 벽에 걸어 둔 거야.
+    도나 케이코: 서랍에. 가위는 말고. 가위는 벽에 걸어 둔 거야.
 
 45. BIA: A vó pendurou a tesoura depois de Belém, como se fosse uma relíquia de igreja.
     비아: 할머니가 벨렝 이후로 가위를 걸어 두셨어. 무슨 성당 성물처럼.
 
 46. DONA KEIKO: Tesoura que salvou minha neta não volta a cortar pano.
-    케이코: 내 손녀를 살린 가위는 다시 천을 자르지 않아.
+    도나 케이코: 내 손녀를 살린 가위는 다시 천을 자르지 않아.
 
 47. LUÍSA: Henrique, teu celular está vibrando faz cinco minutos. Brasília de novo?
     루이자: 엔히키, 네 휴대폰이 5분째 울리고 있어. 또 브라질리아야?

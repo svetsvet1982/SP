@@ -20,32 +20,32 @@
 
 ### 도입 — Mooca, Dona Keiko의 부엌, 일요일 점심
 
-01. KEIKO: Ara... Henrique, vem cá. Olha isso aqui.
-    케이코: 아라…… 엔히키, 이리 와 봐. 이것 좀 봐.
+01. DONA KEIKO: Ara... Henrique, vem cá. Olha isso aqui.
+    도나 케이코: 아라…… 엔히키, 이리 와 봐. 이것 좀 봐.
 
 02. HENRIQUE: O que foi, mãe? Queimou o arroz?
     엔히키: 왜요, 엄마? 밥 탔어요?
 
-03. KEIKO: O arroz está perfeito. O que está queimado é isso aqui.
-    케이코: 밥은 완벽해. 탄 건 이거야.
+03. DONA KEIKO: O arroz está perfeito. O que está queimado é isso aqui.
+    도나 케이코: 밥은 완벽해. 탄 건 이거야.
 
 04. HENRIQUE: O extrato do INSS? Desde quando a senhora lê extrato?
     엔히키: 연금 명세서요? 엄마가 언제부터 명세서를 읽으셨어요?
 
-05. KEIKO: Desde que a Bia instalou o aplicativo. Olha a linha de baixo, antes que eu fique mais brava.
-    케이코: 비아가 앱 깔아 준 다음부터. 내가 더 화나기 전에 맨 아래 줄 봐.
+05. DONA KEIKO: Desde que a Bia instalou o aplicativo. Olha a linha de baixo, antes que eu fique mais brava.
+    도나 케이코: 비아가 앱 깔아 준 다음부터. 내가 더 화나기 전에 맨 아래 줄 봐.
 
 06. HENRIQUE: "Contribuição associativa. AAPB." ...
     엔히키: "협회 회비. AAPB." ……
 
-07. KEIKO: Ara, quarenta e dois reais por mês, Henrique?
-    케이코: 아라, 한 달에 42헤알이라니, 엔히키?
+07. DONA KEIKO: Ara, quarenta e dois reais por mês, Henrique?
+    도나 케이코: 아라, 한 달에 42헤알이라니, 엔히키?
 
 08. HENRIQUE: A senhora se associou a alguma coisa, mesmo que tenha sido sem querer?
     엔히키: 엄마 어디 가입하신 데 있어요? 모르고 하셨더라도요.
 
-09. KEIKO: Eu? Eu sou sócia da paróquia e do Corinthians. Só.
-    케이코: 내가? 난 성당이랑 코린치안스 회원이야. 그게 다야.
+09. DONA KEIKO: Eu? Eu sou sócia da paróquia e do Corinthians. Só.
+    도나 케이코: 내가? 난 성당이랑 코린치안스 회원이야. 그게 다야.
 
 10. HENRIQUE: Desde quando isso está saindo? Se for antigo, a gente pede tudo de volta.
     엔히키: 이게 언제부터 빠져나갔어요? 오래된 거면 전부 돌려받으면 돼요.
@@ -59,52 +59,52 @@
 13. BIA: Trinta e oito meses. Dá mil quinhentos e noventa e seis reais.
     비아: 38개월. 1,596헤알이야.
 
-14. KEIKO: Nossa... isso é uma máquina de costura nova.
-    케이코: 세상에…… 재봉틀 새것 한 대 값이네.
+14. DONA KEIKO: Nossa... isso é uma máquina de costura nova.
+    도나 케이코: 세상에…… 재봉틀 새것 한 대 값이네.
 
 15. HENRIQUE: Não é uma máquina, mãe. É um sistema, e a senhora não seria a única vítima.
     엔히키: 재봉틀이 아니에요, 엄마. 시스템이에요. 피해자가 엄마 혼자는 아닐 거고요.
 
 ### 장면 1 — 같은 부엌, 점심 식탁
 
-16. KEIKO: Sistema? Que sistema? Eu nunca assinei nada, filho.
-    케이코: 시스템? 무슨 시스템? 난 아무것도 서명한 적 없다, 얘야.
+16. DONA KEIKO: Sistema? Que sistema? Eu nunca assinei nada, filho.
+    도나 케이코: 시스템? 무슨 시스템? 난 아무것도 서명한 적 없다, 얘야.
 
 17. HENRIQUE: Ninguém ligou pra senhora oferecendo brinde, desconto, qualquer coisa que parecesse vantagem?
     엔히키: 누가 전화해서 사은품이나 할인이나, 뭐든 이득처럼 보이는 걸 준다고 한 적 없어요?
 
-18. KEIKO: Ligam todo dia. Eu digo "não tenho interesse" e desligo antes que eles terminem a frase.
-    케이코: 매일 와. 말 끝나기도 전에 "관심 없어요" 하고 끊지.
+18. DONA KEIKO: Ligam todo dia. Eu digo "não tenho interesse" e desligo antes que eles terminem a frase.
+    도나 케이코: 매일 와. 말 끝나기도 전에 "관심 없어요" 하고 끊지.
 
 19. BIA: A vó é a mais bruta no telefone. Tipo, nível telemarketing ao contrário.
     비아: 할머니가 전화로는 제일 무서워. 그러니까, 역텔레마케팅 수준.
 
-20. KEIKO: Bruta, não. Educada e rápida. Japonês é assim.
-    케이코: 무서운 게 아니야. 예의 바르고 빠른 거지. 일본 사람은 그래.
+20. DONA KEIKO: Bruta, não. Educada e rápida. Japonês é assim.
+    도나 케이코: 무서운 게 아니야. 예의 바르고 빠른 거지. 일본 사람은 그래.
 
 21. HENRIQUE: E alguém veio aqui? Ou puxou conversa com a senhora na rua, lá em 2022?
     엔히키: 누가 집에 온 적은요? 아니면 2022년쯤 길에서 말 건 사람은?
 
-22. KEIKO: Em 2022... Ara. Teve a moça da carteirinha.
-    케이코: 2022년에…… 아라. 그 카드 아가씨가 있었지.
+22. DONA KEIKO: Em 2022... Ara. Teve a moça da carteirinha.
+    도나 케이코: 2022년에…… 아라. 그 카드 아가씨가 있었지.
 
 23. HENRIQUE: Que moça?
     엔히키: 무슨 아가씨요?
 
-24. KEIKO: Bonitinha. Apareceu na igreja e dava carteirinha de desconto na farmácia pra quem quisesse.
-    케이코: 예쁘장했어. 성당에 와서 원하는 사람한테 약국 할인 카드를 나눠 줬어.
+24. DONA KEIKO: Bonitinha. Apareceu na igreja e dava carteirinha de desconto na farmácia pra quem quisesse.
+    도나 케이코: 예쁘장했어. 성당에 와서 원하는 사람한테 약국 할인 카드를 나눠 줬어.
 
 25. HENRIQUE: E a senhora deu o que pra ela?
     엔히키: 그 아가씨한테 뭘 주셨어요?
 
-26. KEIKO: O RG, o CPF. E uma foto. Ela tirou no celular.
-    케이코: 신분증이랑 주민번호. 사진도. 휴대폰으로 찍더라.
+26. DONA KEIKO: O RG, o CPF. E uma foto. Ela tirou no celular.
+    도나 케이코: 신분증이랑 주민번호. 사진도. 휴대폰으로 찍더라.
 
 27. HENRIQUE: E assinou alguma coisa?
     엔히키: 뭐 서명하신 건요?
 
-28. KEIKO: Assinei a lista de presença. Da missa. Era só isso.
-    케이코: 출석부에 서명했지. 미사 출석부. 그게 다야.
+28. DONA KEIKO: Assinei a lista de presença. Da missa. Era só isso.
+    도나 케이코: 출석부에 서명했지. 미사 출석부. 그게 다야.
 
 29. BIA: Pai, isso é golpe de manual: a lista de presença que você assinar vira contrato.
     비아: 아빠, 이거 교과서 사기야. 서명한 출석부가 계약서가 되는 거.
@@ -115,20 +115,20 @@
 31. BIA: No TikTok. Tem um perfil que só explica golpe, caso alguém da família caia num.
     비아: 틱톡에서. 가족 중에 누가 당할까 봐 사기 수법만 설명하는 계정이 있어.
 
-32. KEIKO: E a carteirinha funcionou uma vez. Dez por cento na dipirona.
-    케이코: 그 카드 한 번은 됐어. 해열제 10퍼센트 할인.
+32. DONA KEIKO: E a carteirinha funcionou uma vez. Dez por cento na dipirona.
+    도나 케이코: 그 카드 한 번은 됐어. 해열제 10퍼센트 할인.
 
 33. HENRIQUE: Dez por cento na dipirona. Por mil e seiscentos reais.
     엔히키: 해열제 10퍼센트 할인. 1,600헤알 내고.
 
-34. KEIKO: Não fala assim. Parece que a boba fui eu.
-    케이코: 그렇게 말하지 마. 내가 바보 같잖아.
+34. DONA KEIKO: Não fala assim. Parece que a boba fui eu.
+    도나 케이코: 그렇게 말하지 마. 내가 바보 같잖아.
 
 35. HENRIQUE: Não, mãe. A senhora não foi boba. Foi escolhida, como se fosse um número numa planilha.
     엔히키: 아니요, 엄마. 바보가 아니라, 엑셀 속 숫자처럼 선택된 거예요.
 
-36. KEIKO: Escolhida? Por quem?
-    케이코: 선택? 누구한테?
+36. DONA KEIKO: Escolhida? Por quem?
+    도나 케이코: 선택? 누구한테?
 
 37. HENRIQUE: Por quem precisa de gente com cadastro limpo pra desviar dinheiro sem que ninguém perceba.
     엔히키: 아무도 모르게 돈을 빼돌리려고 기록 깨끗한 사람이 필요한 놈들한테요.
@@ -142,14 +142,14 @@
 40. BIA: Pera. ... AAPB. Endereço: Avenida Adolfo Pinheiro, dois mil quatrocentos e dez. Santo Amaro.
     비아: 잠깐. …… AAPB. 주소는 아돌푸 피녜이루 대로 2410번지. 산투아마루.
 
-41. KEIKO: Santo Amaro? É pertinho. Amanhã, assim que eu acordar, vou lá reclamar.
-    케이코: 산투아마루? 가깝네. 내일 일어나자마자 가서 따져야겠다.
+41. DONA KEIKO: Santo Amaro? É pertinho. Amanhã, assim que eu acordar, vou lá reclamar.
+    도나 케이코: 산투아마루? 가깝네. 내일 일어나자마자 가서 따져야겠다.
 
 42. HENRIQUE: A senhora não vai a lugar nenhum.
     엔히키: 엄마는 아무 데도 안 가세요.
 
-43. KEIKO: Henrique. Eu tenho setenta e dois anos. Eu vou onde eu quiser.
-    케이코: 엔히키. 난 일흔두 살이야. 가고 싶은 데는 내가 간다.
+43. DONA KEIKO: Henrique. Eu tenho setenta e dois anos. Eu vou onde eu quiser.
+    도나 케이코: 엔히키. 난 일흔두 살이야. 가고 싶은 데는 내가 간다.
 
 44. BIA: Isso, vó! Pai, sério, não manda na vó.
     비아: 그렇지, 할머니! 아빠, 진짜, 할머니한테 명령하지 마.
@@ -157,8 +157,8 @@
 45. HENRIQUE: Então eu vou junto, nem que seja só pra carregar a sua bolsa.
     엔히키: 그럼 저도 같이 가요. 가방 들어 드리는 거라도 할게요.
 
-46. KEIKO: Ótimo. Você dirige. Eu falo, porque fui eu que paguei.
-    케이코: 좋아. 넌 운전해. 돈 낸 건 나니까 말은 내가 할게.
+46. DONA KEIKO: Ótimo. Você dirige. Eu falo, porque fui eu que paguei.
+    도나 케이코: 좋아. 넌 운전해. 돈 낸 건 나니까 말은 내가 할게.
 
 47. BIA: Posso postar? Tipo, "minha vó contra a máfia dos aposentados"?
     비아: 올려도 돼? 그러니까, "우리 할머니 대 연금 마피아"?
@@ -174,14 +174,14 @@
 
 ### 장면 2 — Santo Amaro, Avenida Adolfo Pinheiro 2410, 5일 월요일 오전 10시
 
-51. KEIKO: Dois mil quatrocentos e dez. É aqui? Mas isso aqui é nada.
-    케이코: 2410번지. 여기야? 근데 여긴 아무것도 없잖아.
+51. DONA KEIKO: Dois mil quatrocentos e dez. É aqui? Mas isso aqui é nada.
+    도나 케이코: 2410번지. 여기야? 근데 여긴 아무것도 없잖아.
 
 52. HENRIQUE: "Aluga-se. Tratar com o proprietário." E uma porta de aço.
     엔히키: "임대. 소유주와 상담." 그리고 철문 하나.
 
-53. KEIKO: Ara. Eu pago quarenta e dois reais por mês pra uma porta? Se eu soubesse, nem tinha vindo.
-    케이코: 아라. 내가 문짝 하나한테 매달 42헤알을 냈단 말이야? 알았으면 오지도 않았지.
+53. DONA KEIKO: Ara. Eu pago quarenta e dois reais por mês pra uma porta? Se eu soubesse, nem tinha vindo.
+    도나 케이코: 아라. 내가 문짝 하나한테 매달 42헤알을 냈단 말이야? 알았으면 오지도 않았지.
 
 54. JAIR: A senhora também veio reclamar da associação?
     자이르: 할머니도 그 협회 따지러 오셨어요?
@@ -204,8 +204,8 @@
 60. JAIR: Alugaram em 2021 e puseram uma placa. Associação de fachada, ninguém nunca trabalhou aí dentro.
     자이르: 2021년에 세를 얻어서 간판 하나 걸었어요. 껍데기 협회지, 안에서 일한 사람은 아무도 없어요.
 
-61. KEIKO: Nem uma moça? Uma secretária?
-    케이코: 아가씨 하나도? 비서도?
+61. DONA KEIKO: Nem uma moça? Uma secretária?
+    도나 케이코: 아가씨 하나도? 비서도?
 
 62. JAIR: Nem um cachorro, dona. Só chegava carta, tanta carta que o carteiro nem queria mais vir.
     자이르: 개 한 마리도요, 할머니. 편지만 왔어요. 집배원이 오기 싫어할 만큼 엄청나게.
@@ -222,8 +222,8 @@
 66. JAIR: São três caixas. Fica à vontade, embora ninguém nunca tenha vindo buscar.
     자이르: 세 상자예요. 편하게 보세요. 가지러 온 사람은 하나도 없었지만.
 
-67. KEIKO: Nossa... Henrique, olha isso. É tudo letra de velho.
-    케이코: 세상에…… 엔히키, 이것 좀 봐. 전부 노인 글씨야.
+67. DONA KEIKO: Nossa... Henrique, olha isso. É tudo letra de velho.
+    도나 케이코: 세상에…… 엔히키, 이것 좀 봐. 전부 노인 글씨야.
 
 68. HENRIQUE: Reclamações, pedidos de cancelamento... Todos endereçados ao presidente, como se alguém fosse ler.
     엔히키: 항의서, 해지 요청서…… 누가 읽기라도 할 것처럼 전부 대표 앞으로요.
@@ -261,14 +261,14 @@
 79. JAIR: Esses não olhavam pra nada. Só davam ordem, como quem já tivesse feito isso muitas vezes.
     자이르: 그 둘은 아무것도 안 봤어요. 이런 일을 여러 번 해 본 사람처럼 지시만 했죠.
 
-80. KEIKO: Henrique, tem uma carta aqui de uma Dona Zélia. Escrita à mão.
-    케이코: 엔히키, 여기 젤리아라는 분 편지가 있어. 손으로 쓴 거.
+80. DONA KEIKO: Henrique, tem uma carta aqui de uma Dona Zélia. Escrita à mão.
+    도나 케이코: 엔히키, 여기 젤리아라는 분 편지가 있어. 손으로 쓴 거.
 
 81. HENRIQUE: Lê pra mim, mãe.
     엔히키: 읽어 주세요, 엄마.
 
-82. KEIKO: (lendo) "Senhor presidente, eu nunca me associei. Meu marido morreu. Esses quarenta e dois reais são o meu gás."
-    케이코: (읽으며) "대표님, 저는 가입한 적이 없습니다. 남편은 죽었고요. 그 42헤알은 제 가스비입니다."
+82. DONA KEIKO: (lendo) "Senhor presidente, eu nunca me associei. Meu marido morreu. Esses quarenta e dois reais são o meu gás."
+    도나 케이코: (읽으며) "대표님, 저는 가입한 적이 없습니다. 남편은 죽었고요. 그 42헤알은 제 가스비입니다."
 
 83. HENRIQUE: ...
     엔히키: ……
@@ -287,14 +287,14 @@
 87. ZÉLIA: Abriu? Hoje abriu? Alguém atendeu vocês?
     젤리아: 열었어요? 오늘은 열었어요? 누가 상대해 줬어요?
 
-88. KEIKO: Não abriu, não, senhora. Nunca abre. A senhora é a Dona Zélia?
-    케이코: 안 열었어요. 절대 안 열어요. 혹시 젤리아 여사님이세요?
+88. DONA KEIKO: Não abriu, não, senhora. Nunca abre. A senhora é a Dona Zélia?
+    도나 케이코: 안 열었어요. 절대 안 열어요. 혹시 젤리아 여사님이세요?
 
 89. ZÉLIA: Sou. Como a senhora sabe?
     젤리아: 맞아요. 어떻게 아세요?
 
-90. KEIKO: Li a sua carta. Desculpa. Eu também pago os quarenta e dois.
-    케이코: 편지를 읽었어요. 미안해요. 나도 그 42헤알을 내요.
+90. DONA KEIKO: Li a sua carta. Desculpa. Eu também pago os quarenta e dois.
+    도나 케이코: 편지를 읽었어요. 미안해요. 나도 그 42헤알을 내요.
 
 91. ZÉLIA: Então a senhora sabe. Pra que sobre pro remédio, agora eu tomo banho frio três dias por semana.
     젤리아: 그럼 아시겠네. 약값 남기려고 난 이제 일주일에 사흘은 찬물로 씻어요.
@@ -338,8 +338,8 @@
 104. CIDA: Cida. Uma van branca. Escrito "AAPB, cuidando de quem cuidou."
      시다: 시다예요. 흰 승합차. "AAPB, 우리를 돌봤던 분들을 돌봅니다"라고 쓰여 있었어요.
 
-105. KEIKO: E a senhora tomou a vacina?
-     케이코: 그래서 백신은 맞으셨어요?
+105. DONA KEIKO: E a senhora tomou a vacina?
+     도나 케이코: 그래서 백신은 맞으셨어요?
 
 106. CIDA: Não tinha vacina. Tinha só um papel que eles queriam que a gente assinasse. E um bolo.
      시다: 백신은 없었어요. 우리한테 서명하라는 종이만 있었지. 그리고 케이크.

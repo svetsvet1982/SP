@@ -59,16 +59,16 @@
 13. NANDA: Que família estranha. Espero que o almoço seja bom, tio.
     난다: 이상한 가족이네. 점심 맛있길 바라, 아저씨.
 
-14. KEIKO: Henrique! Ara, chegou cedo. Milagre de domingo.
-    케이코: 엔히키! 어머, 일찍 왔네. 일요일의 기적이다.
+14. DONA KEIKO: Henrique! Ara, chegou cedo. Milagre de domingo.
+    도나 케이코: 엔히키! 어머, 일찍 왔네. 일요일의 기적이다.
 
 15. HENRIQUE: Oi, mãe. Trouxe o sorvete. O de flocos.
     엔히키: 엄마. 아이스크림 사 왔어요. 초코칩으로.
 
 ### 장면 1 — Dona Keiko의 식탁
 
-16. KEIKO: Senta, senta. Hoje tem macarronada e tempurá. Aqui a Mooca casa com o Japão.
-    케이코: 앉아, 앉아. 오늘은 마카로나다랑 덴푸라야. 여기선 모오카랑 일본이 한 상에 앉지.
+16. DONA KEIKO: Senta, senta. Hoje tem macarronada e tempurá. Aqui a Mooca casa com o Japão.
+    도나 케이코: 앉아, 앉아. 오늘은 마카로나다랑 덴푸라야. 여기선 모오카랑 일본이 한 상에 앉지.
 
 17. BIA: Oi, pai. Você está com cara de quem não dormiu.
     비아: 아빠 안녕. 잠 한숨도 못 잔 얼굴이네.
@@ -88,8 +88,8 @@
 22. BIA: Mãe, sério? Eu quero que hoje seja um domingo de paz, combinado?
     비아: 엄마, 진짜? 오늘은 평화로운 일요일이었으면 좋겠어, 알았지?
 
-23. KEIKO: Itadakimasu. E não quero que ninguém brigue na minha mesa.
-    케이코: 잘 먹겠습니다. 그리고 내 식탁에선 아무도 싸우지 마.
+23. DONA KEIKO: Itadakimasu. E não quero que ninguém brigue na minha mesa.
+    도나 케이코: 잘 먹겠습니다. 그리고 내 식탁에선 아무도 싸우지 마.
 
 24. HENRIQUE: E o ato de ontem, filha? Como foi lá na Paulista?
     엔히키: 어제 집회는 어땠어, 딸? 파울리스타는 어땠어?
@@ -118,8 +118,8 @@
 32. MARCELA: Ele interroga todo mundo. Até no altar ele perguntou do padre.
     마르셀라: 저 사람은 다 심문해. 결혼식 제단에서도 신부님 신상을 물었다니까.
 
-33. KEIKO: É verdade. Eu estava lá. Que vergonha, nossa.
-    케이코: 맞아. 나도 거기 있었어. 창피해라, 세상에.
+33. DONA KEIKO: É verdade. Eu estava lá. Que vergonha, nossa.
+    도나 케이코: 맞아. 나도 거기 있었어. 창피해라, 세상에.
 
 34. HENRIQUE: O padre tinha sotaque de Portugal, embora dissesse que era baiano.
     엔히키: 그 신부님 바이아 사람이라고 했는데, 억양은 포르투갈이었거든요.
@@ -136,8 +136,8 @@
 38. HENRIQUE: Ninguém liga. E é exatamente por isso que eu reparo.
     엔히키: 아무도 상관 안 하지. 그래서 아빠가 보는 거야.
 
-39. KEIKO: A Bia vai para Brasília em novembro, embora a Marcela não goste. Conta, Bia.
-    케이코: 비아가 11월에 브라질리아 간대. 마르셀라는 탐탁지 않아 하지만. 말해 봐, 비아.
+39. DONA KEIKO: A Bia vai para Brasília em novembro, embora a Marcela não goste. Conta, Bia.
+    도나 케이코: 비아가 11월에 브라질리아 간대. 마르셀라는 탐탁지 않아 하지만. 말해 봐, 비아.
 
 40. HENRIQUE: Brasília?
     엔히키: 브라질리아?
@@ -157,20 +157,20 @@
 45. BIA: Que milagre. Vocês dois concordando.
     비아: 웬일이래. 두 사람이 의견이 맞다니.
 
-46. KEIKO: Bia, a vó postou tua foto do ato no Instagram. Ficou linda.
-    케이코: 비아, 할머니가 네 집회 사진 인스타그램에 올렸어. 예쁘게 나왔더라.
+46. DONA KEIKO: Bia, a vó postou tua foto do ato no Instagram. Ficou linda.
+    도나 케이코: 비아, 할머니가 네 집회 사진 인스타그램에 올렸어. 예쁘게 나왔더라.
 
 47. HENRIQUE: Postou onde, mãe?
     엔히키: 어디에 올리셨어요, 엄마?
 
-48. KEIKO: No meu perfil, com a localização, para que as amigas da igreja vejam.
-    케이코: 내 계정에. 교회 친구들 보라고 위치도 같이.
+48. DONA KEIKO: No meu perfil, com a localização, para que as amigas da igreja vejam.
+    도나 케이코: 내 계정에. 교회 친구들 보라고 위치도 같이.
 
 49. HENRIQUE: Mãe. Tira a localização agora, por favor. Depois eu explico.
     엔히키: 엄마. 지금 위치 지워 주세요, 제발요. 나중에 설명할게요.
 
-50. KEIKO: Ara. Por quê? Todo mundo põe, até o padre da paróquia.
-    케이코: 어머. 왜? 다들 올리는데. 성당 신부님도.
+50. DONA KEIKO: Ara. Por quê? Todo mundo põe, até o padre da paróquia.
+    도나 케이코: 어머. 왜? 다들 올리는데. 성당 신부님도.
 
 ### 장면 2 — 부엌(Henrique와 Marcela) → 거실, 재봉틀 앞(Keiko와 Bia)
 
@@ -246,58 +246,58 @@
 74. BIA: Vó, essa tesoura é mais velha que o pai?
     비아: 할머니, 이 가위 아빠보다 나이 많아?
 
-75. KEIKO: Muito mais. Comprei em 1975, no Bom Retiro. Primeiro salário.
-    케이코: 훨씬 많지. 1975년에 봉헤치루에서 샀어. 첫 월급으로.
+75. DONA KEIKO: Muito mais. Comprei em 1975, no Bom Retiro. Primeiro salário.
+    도나 케이코: 훨씬 많지. 1975년에 봉헤치루에서 샀어. 첫 월급으로.
 
 76. BIA: Primeiro salário numa tesoura? Tipo, sério?
     비아: 첫 월급으로 가위를? 그러니까, 진짜?
 
-77. KEIKO: Costureira sem tesoura boa não come. Segura o pano, Bia.
-    케이코: 재봉사가 좋은 가위 없으면 밥 못 먹어. 천 잡아, 비아.
+77. DONA KEIKO: Costureira sem tesoura boa não come. Segura o pano, Bia.
+    도나 케이코: 재봉사가 좋은 가위 없으면 밥 못 먹어. 천 잡아, 비아.
 
 78. BIA: "Não existe planeta B". Ficou torto, vó.
     비아: "B 행성은 없다". 삐뚤어졌어, 할머니.
 
-79. KEIKO: Torto, mas firme. Igual o teu pai.
-    케이코: 삐뚤어도 튼튼해. 네 아빠처럼.
+79. DONA KEIKO: Torto, mas firme. Igual o teu pai.
+    도나 케이코: 삐뚤어도 튼튼해. 네 아빠처럼.
 
 80. BIA: Ela corta tudo, né? Até esse tecido grosso.
     비아: 이거 다 자르네? 이렇게 두꺼운 천도.
 
-81. KEIKO: Corta pano, linha, até corda de varal. E eu nunca afiei, acredita?
-    케이코: 천, 실, 빨랫줄까지 잘라. 그런데 한 번도 안 갈았어, 믿어져?
+81. DONA KEIKO: Corta pano, linha, até corda de varal. E eu nunca afiei, acredita?
+    도나 케이코: 천, 실, 빨랫줄까지 잘라. 그런데 한 번도 안 갈았어, 믿어져?
 
 82. BIA: Nunca? Em cinquenta anos?
     비아: 한 번도? 50년 동안?
 
-83. KEIKO: Coisa boa não precisa de conserto, filha. Precisa que alguém cuide dela.
-    케이코: 좋은 물건은 고칠 필요 없어, 얘야. 누가 아껴 주기만 하면 돼.
+83. DONA KEIKO: Coisa boa não precisa de conserto, filha. Precisa que alguém cuide dela.
+    도나 케이코: 좋은 물건은 고칠 필요 없어, 얘야. 누가 아껴 주기만 하면 돼.
 
 84. BIA: Vó, você está falando da tesoura ou do pai?
     비아: 할머니, 가위 얘기야 아빠 얘기야?
 
-85. KEIKO: Ara. Esperta demais, essa menina.
-    케이코: 어머. 너무 똑똑하다, 이 아이.
+85. DONA KEIKO: Ara. Esperta demais, essa menina.
+    도나 케이코: 어머. 너무 똑똑하다, 이 아이.
 
 ### 절정 — 오후 2시, 거실 창가 → 집 앞 인도
 
 86. HENRIQUE: Mãe, aquele carro prata. Está aí há quanto tempo?
     엔히키: 엄마, 저 은색 차요. 저기 얼마나 있었어요?
 
-87. KEIKO: Qual? O grandão? Desde antes de você chegar.
-    케이코: 어떤 거? 저 큰 거? 너 오기 전부터.
+87. DONA KEIKO: Qual? O grandão? Desde antes de você chegar.
+    도나 케이코: 어떤 거? 저 큰 거? 너 오기 전부터.
 
 88. HENRIQUE: Alguém desceu?
     엔히키: 누가 내렸어요?
 
-89. KEIKO: Ninguém. Talvez seja visita da dona Teresa, que tem sobrinho rico.
-    케이코: 아무도. 부자 조카가 있는 테레자 아주머니네 손님인가 보지.
+89. DONA KEIKO: Ninguém. Talvez seja visita da dona Teresa, que tem sobrinho rico.
+    도나 케이코: 아무도. 부자 조카가 있는 테레자 아주머니네 손님인가 보지.
 
 90. HENRIQUE: A dona Teresa recebe visita de SUV blindado?
     엔히키: 테레자 아주머니가 방탄 SUV 손님을 받아요?
 
-91. KEIKO: Nossa. Como você sabe que é blindado?
-    케이코: 세상에. 방탄인 건 어떻게 알아?
+91. DONA KEIKO: Nossa. Como você sabe que é blindado?
+    도나 케이코: 세상에. 방탄인 건 어떻게 알아?
 
 92. HENRIQUE: Pelo vidro, que é grosso. E o carro está baixo demais atrás, pelo peso.
     엔히키: 유리가 두꺼워요. 그리고 무게 때문에 뒤가 너무 내려앉았어요.
@@ -403,62 +403,62 @@
 
 ### 마무리 — 저녁 7시, Dona Keiko의 집 현관 계단
 
-126. KEIKO: Senta aqui, filho. Trouxe chá, que é bom para quem não dorme.
-     케이코: 여기 앉아, 아들. 차 가져왔어. 잠 못 자는 사람한테 좋아.
+126. DONA KEIKO: Senta aqui, filho. Trouxe chá, que é bom para quem não dorme.
+     도나 케이코: 여기 앉아, 아들. 차 가져왔어. 잠 못 자는 사람한테 좋아.
 
 127. HENRIQUE: Obrigado, mãe. Elas foram?
      엔히키: 고마워요, 엄마. 둘은 갔어요?
 
-128. KEIKO: A Marcela foi. A Bia fica. Dormiu no sofá, com o celular na mão.
-     케이코: 마르셀라는 갔어. 비아는 남고. 휴대폰 쥔 채로 소파에서 잠들었어.
+128. DONA KEIKO: A Marcela foi. A Bia fica. Dormiu no sofá, com o celular na mão.
+     도나 케이코: 마르셀라는 갔어. 비아는 남고. 휴대폰 쥔 채로 소파에서 잠들었어.
 
 129. HENRIQUE: Com o celular.
      엔히키: 휴대폰을 쥔 채로요.
 
-130. KEIKO: Tirei a localização do Instagram. Não sei por quê, mas tirei.
-     케이코: 인스타그램 위치 지웠어. 왜인지는 모르지만, 지웠어.
+130. DONA KEIKO: Tirei a localização do Instagram. Não sei por quê, mas tirei.
+     도나 케이코: 인스타그램 위치 지웠어. 왜인지는 모르지만, 지웠어.
 
 131. HENRIQUE: Obrigado.
      엔히키: 고마워요.
 
-132. KEIKO: Teu pai também ficava assim, na janela, sem dormir. Isso foi em 1980.
-     케이코: 네 아빠도 그랬어. 잠도 안 자고 창가에서. 1980년 일이야.
+132. DONA KEIKO: Teu pai também ficava assim, na janela, sem dormir. Isso foi em 1980.
+     도나 케이코: 네 아빠도 그랬어. 잠도 안 자고 창가에서. 1980년 일이야.
 
 133. HENRIQUE: Na greve do ABC?
      엔히키: ABC 파업 때요?
 
-134. KEIKO: Tinha um Opala parado aí na frente, com um homem dentro. Três semanas.
-     케이코: 저 앞에 남자 하나 탄 오팔라가 서 있었어. 3주 동안.
+134. DONA KEIKO: Tinha um Opala parado aí na frente, com um homem dentro. Três semanas.
+     도나 케이코: 저 앞에 남자 하나 탄 오팔라가 서 있었어. 3주 동안.
 
 135. HENRIQUE: E o que ele fazia?
      엔히키: 그래서 아빠는 어떻게 했어요?
 
-136. KEIKO: Levava café para o motorista todo dia, com bolacha, para que ele não passasse frio.
-     케이코: 그 운전사가 춥지 않게 매일 커피랑 과자를 갖다줬어.
+136. DONA KEIKO: Levava café para o motorista todo dia, com bolacha, para que ele não passasse frio.
+     도나 케이코: 그 운전사가 춥지 않게 매일 커피랑 과자를 갖다줬어.
 
 137. HENRIQUE: Café para o homem que vigiava a casa?
      엔히키: 집을 감시하던 사람한테 커피를요?
 
-138. KEIKO: Ele dizia: "Quem vigia também tem mãe, Keiko."
-     케이코: 그이가 그랬지. "감시하는 사람도 엄마가 있어, 케이코."
+138. DONA KEIKO: Ele dizia: "Quem vigia também tem mãe, Keiko."
+     도나 케이코: 그이가 그랬지. "감시하는 사람도 엄마가 있어, 케이코."
 
 139. HENRIQUE: E o Opala foi embora?
      엔히키: 그래서 그 오팔라는 갔어요?
 
-140. KEIKO: Foi. Mas depois levaram o teu pai por dois dias. Ele voltou magro.
-     케이코: 갔지. 근데 그다음에 네 아빠를 이틀 동안 끌고 갔어. 말라서 돌아왔지.
+140. DONA KEIKO: Foi. Mas depois levaram o teu pai por dois dias. Ele voltou magro.
+     도나 케이코: 갔지. 근데 그다음에 네 아빠를 이틀 동안 끌고 갔어. 말라서 돌아왔지.
 
 141. HENRIQUE: Você nunca me contou isso, mãe. Em quarenta anos.
      엔히키: 그 얘기 한 번도 안 해 주셨잖아요, 엄마. 40년 동안.
 
-142. KEIKO: Domingo, na nossa família, ninguém conta nada. Você aprendeu comigo.
-     케이코: 우리 집에선 일요일엔 아무도 아무 말 안 해. 너도 나한테 배웠잖니.
+142. DONA KEIKO: Domingo, na nossa família, ninguém conta nada. Você aprendeu comigo.
+     도나 케이코: 우리 집에선 일요일엔 아무도 아무 말 안 해. 너도 나한테 배웠잖니.
 
 143. HENRIQUE: ...
      엔히키: ……
 
-144. KEIKO: Teu telefone está tocando. Atende. Eu vou ver se a Bia acordou.
-     케이코: 전화 울린다. 받아. 난 비아 깼나 보러 갈게.
+144. DONA KEIKO: Teu telefone está tocando. Atende. Eu vou ver se a Bia acordou.
+     도나 케이코: 전화 울린다. 받아. 난 비아 깼나 보러 갈게.
 
 145. TATU: Chefe. Puxei a placa do SUV. Notícia boa e notícia ruim.
      타투: 대장. SUV 번호판 조회했어요. 좋은 소식이랑 나쁜 소식 있어요.

@@ -73,104 +73,104 @@
 17. ÂNCORA: (vídeo) "Henrique Sakamoto Prado, quarenta e seis anos, morador da Mooca. Nos bastidores, já o chamam de «Araponga de Faria Lima»."
     앵커: (영상) "엔히키 사카모투 프라두, 46세, 모오카 거주. 업계에선 벌써 그를 「파리아 리마의 정보원」이라 부릅니다."
 
-18. KEIKO: Ara...
-    케이코: 아라……
+18. DONA KEIKO: Ara...
+    도나 케이코: 아라……
 
 19. HENRIQUE: Mãe, desliga isso.
     엔히키: 엄마, 그거 꺼요.
 
-20. KEIKO: Não. É a primeira vez que meu filho aparece na televisão, mesmo que seja assim.
-    케이코: 싫어. 이렇게라도 내 아들이 TV에 나오는 건 처음이잖아.
+20. DONA KEIKO: Não. É a primeira vez que meu filho aparece na televisão, mesmo que seja assim.
+    도나 케이코: 싫어. 이렇게라도 내 아들이 TV에 나오는 건 처음이잖아.
 
 21. HENRIQUE: Não é uma coisa boa, mãe. Eu preferiria que a senhora não visse.
     엔히키: 좋은 일이 아니에요, 엄마. 안 보셨으면 좋겠어요.
 
-22. KEIKO: Eu sei que não é boa. Eu tenho setenta e dois anos, não sou boba.
-    케이코: 좋은 일 아닌 거 알아. 일흔둘이지, 바보는 아니야.
+22. DONA KEIKO: Eu sei que não é boa. Eu tenho setenta e dois anos, não sou boba.
+    도나 케이코: 좋은 일 아닌 거 알아. 일흔둘이지, 바보는 아니야.
 
 23. HENRIQUE: ...
     엔히키: ……
 
-24. KEIKO: Essa foto. É de onde? Você está com uma cara esquisita, como se tivesse comido algo estragado.
-    케이코: 이 사진. 어디서 찍은 거니? 상한 거라도 먹은 것 같은 얼굴이구나.
+24. DONA KEIKO: Essa foto. É de onde? Você está com uma cara esquisita, como se tivesse comido algo estragado.
+    도나 케이코: 이 사진. 어디서 찍은 거니? 상한 거라도 먹은 것 같은 얼굴이구나.
 
 25. HENRIQUE: Da recepção do escritório. Quinta-feira, sete e dez da manhã, quando a polícia chegou.
     엔히키: 사무실 로비예요. 목요일 아침 7시 10분, 경찰이 왔을 때요.
 
-26. KEIKO: Cara de quem fingiu que não sabia de nada, como sempre.
-    케이코: 아무것도 모르는 척하는 얼굴이네. 늘 그렇듯이.
+26. DONA KEIKO: Cara de quem fingiu que não sabia de nada, como sempre.
+    도나 케이코: 아무것도 모르는 척하는 얼굴이네. 늘 그렇듯이.
 
 27. HENRIQUE: A senhora também percebeu.
     엔히키: 엄마도 알아보셨네요.
 
-28. KEIKO: Você fazia essa cara aos oito anos, quando quebrou minha máquina de costura e culpou o gato.
-    케이코: 여덟 살 때도 이 얼굴이었어. 내 재봉틀 망가뜨리고 고양이 탓을 했을 때.
+28. DONA KEIKO: Você fazia essa cara aos oito anos, quando quebrou minha máquina de costura e culpou o gato.
+    도나 케이코: 여덟 살 때도 이 얼굴이었어. 내 재봉틀 망가뜨리고 고양이 탓을 했을 때.
 
 29. HENRIQUE: Eu nunca confessei aquilo.
     엔히키: 그건 끝까지 자백 안 했는데.
 
-30. KEIKO: Não precisava. Japonês lê cara. Brasileiro lê novela, e às vezes nem isso.
-    케이코: 안 해도 됐어. 일본 사람은 얼굴을 읽어. 브라질 사람은 드라마를 읽고. 그것도 가끔.
+30. DONA KEIKO: Não precisava. Japonês lê cara. Brasileiro lê novela, e às vezes nem isso.
+    도나 케이코: 안 해도 됐어. 일본 사람은 얼굴을 읽어. 브라질 사람은 드라마를 읽고. 그것도 가끔.
 
 31. HENRIQUE: Mãe, a senhora está brava comigo?
     엔히키: 엄마, 저한테 화나셨어요?
 
-32. KEIKO: Você trabalhava pra polícia e me dizia que fazia «consultoria». Se eu soubesse, teria rezado mais.
-    케이코: 경찰 일을 하면서 나한테는 '컨설팅' 한다고 했지. 알았으면 기도를 더 했을 텐데.
+32. DONA KEIKO: Você trabalhava pra polícia e me dizia que fazia «consultoria». Se eu soubesse, teria rezado mais.
+    도나 케이코: 경찰 일을 하면서 나한테는 '컨설팅' 한다고 했지. 알았으면 기도를 더 했을 텐데.
 
 33. HENRIQUE: Eu fazia consultoria. Também.
     엔히키: 컨설팅도 했어요. 그것도.
 
-34. KEIKO: «Também». Seu pai falava «também» quando ia pra greve.
-    케이코: 「그것도」. 네 아버지도 파업 갈 때 「그것도」라고 했어.
+34. DONA KEIKO: «Também». Seu pai falava «também» quando ia pra greve.
+    도나 케이코: 「그것도」. 네 아버지도 파업 갈 때 「그것도」라고 했어.
 
 35. HENRIQUE: E a senhora ficava brava com ele?
     엔히키: 그럼 아버지한테 화내셨어요?
 
-36. KEIKO: Ficava. E fazia marmita pra ele levar, mesmo brava. As duas coisas ao mesmo tempo.
-    케이코: 났지. 그래도 화난 채로 도시락은 싸 줬어. 두 가지를 동시에.
+36. DONA KEIKO: Ficava. E fazia marmita pra ele levar, mesmo brava. As duas coisas ao mesmo tempo.
+    도나 케이코: 났지. 그래도 화난 채로 도시락은 싸 줬어. 두 가지를 동시에.
 
 37. HENRIQUE: ...
     엔히키: ……
 
-38. KEIKO: Olha o celular. A Bia instalou aquele aplicativo do INSS pra que eu visse os descontos. Apitou.
-    케이코: 휴대폰 좀 봐라. 공제 내역 보라고 비아가 INSS 앱을 깔아 줬는데. 울렸어.
+38. DONA KEIKO: Olha o celular. A Bia instalou aquele aplicativo do INSS pra que eu visse os descontos. Apitou.
+    도나 케이코: 휴대폰 좀 봐라. 공제 내역 보라고 비아가 INSS 앱을 깔아 줬는데. 울렸어.
 
 39. HENRIQUE: Deixa eu ver.
     엔히키: 어디 봐요.
 
-40. KEIKO: Eu não entendo essas letrinhas, por mais que eu ponha os óculos. Lê pra mim.
-    케이코: 안경을 써도 이 작은 글씨는 모르겠어. 읽어 주렴.
+40. DONA KEIKO: Eu não entendo essas letrinhas, por mais que eu ponha os óculos. Lê pra mim.
+    도나 케이코: 안경을 써도 이 작은 글씨는 모르겠어. 읽어 주렴.
 
 41. HENRIQUE: «Devolução de desconto indevido. Associação AAPB. Mil quinhentos e doze reais.»
     엔히키: 「무단 공제 환급. AAPB 협회. 1,512헤알.」
 
-42. KEIKO: Mil quinhentos e doze?
-    케이코: 1,512?
+42. DONA KEIKO: Mil quinhentos e doze?
+    도나 케이코: 1,512?
 
 43. HENRIQUE: Quarenta e dois reais vezes trinta e seis meses. Tudo de volta, sem que a senhora precisasse pedir.
     엔히키: 42헤알 곱하기 36개월. 엄마가 요청할 필요도 없이 전부 돌려받으신 거예요.
 
-44. KEIKO: Nossa... Ara, ara. Devolveram.
-    케이코: 세상에…… 아라, 아라. 돌려줬네.
+44. DONA KEIKO: Nossa... Ara, ara. Devolveram.
+    도나 케이코: 세상에…… 아라, 아라. 돌려줬네.
 
 45. HENRIQUE: Foi a senhora e mais quatrocentos e doze mil pessoas que nunca assinaram nada.
     엔히키: 엄마랑, 아무것도 서명한 적 없는 41만 2천 명이요.
 
-46. KEIKO: A dona Zélia também? E o seu Osvaldo?
-    케이코: 젤리아 부인도? 오즈바우두 씨도?
+46. DONA KEIKO: A dona Zélia também? E o seu Osvaldo?
+    도나 케이코: 젤리아 부인도? 오즈바우두 씨도?
 
 47. HENRIQUE: Todos da fila de Santo Amaro, se o sistema não errar.
     엔히키: 산투아마루 줄에 서 있던 분들 전부요. 시스템이 틀리지 않는다면.
 
-48. KEIKO: Então valeu a cara esquisita na televisão, não valeu?
-    케이코: 그럼 TV에 나온 그 이상한 얼굴도 보람이 있었네, 그렇지?
+48. DONA KEIKO: Então valeu a cara esquisita na televisão, não valeu?
+    도나 케이코: 그럼 TV에 나온 그 이상한 얼굴도 보람이 있었네, 그렇지?
 
 49. HENRIQUE: Valeu, mãe?
     엔히키: 보람이 있어요, 엄마?
 
-50. KEIKO: Pra mim, valeu. Pra você, eu não sei. Come o arroz. Está esfriando.
-    케이코: 나한텐 있지. 너한텐 모르겠다. 밥 먹어. 식는다.
+50. DONA KEIKO: Pra mim, valeu. Pra você, eu não sei. Come o arroz. Está esfriando.
+    도나 케이코: 나한텐 있지. 너한텐 모르겠다. 밥 먹어. 식는다.
 
 ### 장면 2 — Higienópolis, Marcela의 아파트 현관, 오후 5시
 

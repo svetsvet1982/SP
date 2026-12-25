@@ -173,110 +173,110 @@
 
 ### 장면 2 — 같은 병실, 새벽 1시 30분 · 복도 자판기 앞
 
-51. MINISTRO RUI: Com licença. A enfermeira disse que eu podia entrar, desde que fossem só cinco minutos.
-    후이 판사: 실례합니다. 간호사가 5분만이라면 들어가도 된다고 해서요.
+51. RUI: Com licença. A enfermeira disse que eu podia entrar, desde que fossem só cinco minutos.
+    후이: 실례합니다. 간호사가 5분만이라면 들어가도 된다고 해서요.
 
 52. TATU: Olha só. Um ministro do Supremo no meu quarto. De pijama?
     타투: 이것 봐라. 대법관님이 내 병실에. 잠옷 차림으로요?
 
-53. MINISTRO RUI: De moletom, sargento. A toga ficou no tribunal, onde ainda está, graças ao senhor.
-    후이 판사: 운동복이요, 중사. 법복은 법원에 두고 왔소. 당신 덕분에 아직 거기 있을 수 있는 거고.
+53. RUI: De moletom, sargento. A toga ficou no tribunal, onde ainda está, graças ao senhor.
+    후이: 운동복이요, 중사. 법복은 법원에 두고 왔소. 당신 덕분에 아직 거기 있을 수 있는 거고.
 
 54. HENRIQUE: Ministro, o senhor não devia estar aqui, sem escolta, depois do que aconteceu.
     엔히키: 판사님, 그런 일이 있었는데 경호도 없이 여기 계시면 안 돼요.
 
-55. MINISTRO RUI: A escolta está no corredor: dois homens dormindo em pé, como se estivessem de guarda num quartel.
-    후이 판사: 경호원은 복도에 있소. 부대 보초라도 서는 것처럼 둘이 선 채로 졸고 있지.
+55. RUI: A escolta está no corredor: dois homens dormindo em pé, como se estivessem de guarda num quartel.
+    후이: 경호원은 복도에 있소. 부대 보초라도 서는 것처럼 둘이 선 채로 졸고 있지.
 
 56. TATU: Igual quartel. Senta, ministro. A cadeira é ruim, mas é democrática.
     타투: 부대랑 똑같네. 앉으세요, 판사님. 의자는 나빠도 민주적이에요.
 
-57. MINISTRO RUI: Eu queria trazer alguma coisa, flores ou um livro. Mas não consegui, por motivos que o senhor imagina.
-    후이 판사: 뭔가 가져오고 싶었소, 꽃이나 책이나. 하지만 짐작하시는 이유로 그러지 못했지.
+57. RUI: Eu queria trazer alguma coisa, flores ou um livro. Mas não consegui, por motivos que o senhor imagina.
+    후이: 뭔가 가져오고 싶었소, 꽃이나 책이나. 하지만 짐작하시는 이유로 그러지 못했지.
 
 58. HENRIQUE: A floricultura estava fechada?
     엔히키: 꽃집이 닫았던가요?
 
-59. MINISTRO RUI: Estava aberta. O meu cartão é que está fechado, para o mundo inteiro, desde a sanção.
-    후이 판사: 열려 있었소. 닫힌 건 내 카드요. 제재 이후로 온 세상에 대해.
+59. RUI: Estava aberta. O meu cartão é que está fechado, para o mundo inteiro, desde a sanção.
+    후이: 열려 있었소. 닫힌 건 내 카드요. 제재 이후로 온 세상에 대해.
 
 60. TATU: A sanção americana? Até pra flor? Isso seria piada se não fosse verdade.
     타투: 미국 제재요? 꽃까지요? 사실이 아니라면 농담이겠네요.
 
-61. MINISTRO RUI: A bandeira do cartão é americana, sargento, e não aceita ministro sancionado, nem pra flor.
-    후이 판사: 카드 브랜드가 미국 거요, 중사. 제재받은 판사는 꽃값조차 안 받아 주지.
+61. RUI: A bandeira do cartão é americana, sargento, e não aceita ministro sancionado, nem pra flor.
+    후이: 카드 브랜드가 미국 거요, 중사. 제재받은 판사는 꽃값조차 안 받아 주지.
 
 62. HENRIQUE: E o banco brasileiro? Ele não deveria obedecer à lei brasileira?
     엔히키: 브라질 은행은요? 브라질 법을 따라야 하는 거 아닌가요?
 
-63. MINISTRO RUI: Deveria. Mas tem medo de perder a conta em Nova York, e me pediu "compreensão".
-    후이 판사: 그래야지. 하지만 뉴욕 계좌를 잃을까 겁내더군. 나한테 "양해"를 구했소.
+63. RUI: Deveria. Mas tem medo de perder a conta em Nova York, e me pediu "compreensão".
+    후이: 그래야지. 하지만 뉴욕 계좌를 잃을까 겁내더군. 나한테 "양해"를 구했소.
 
 64. TATU: Um ministro do Supremo sem banco. Se eu soubesse compor, isso virava samba.
     타투: 은행 없는 대법관. 내가 작곡할 줄 알면 이거 삼바로 만들 텐데.
 
-65. MINISTRO RUI: Já virou piada na internet, e o Itamaraty chama isso de "questão de soberania". Prefiro o samba.
-    후이 판사: 인터넷에선 벌써 농담거리고, 이타마라치는 "주권 문제"라고 부르지. 난 삼바가 낫겠소.
+65. RUI: Já virou piada na internet, e o Itamaraty chama isso de "questão de soberania". Prefiro o samba.
+    후이: 인터넷에선 벌써 농담거리고, 이타마라치는 "주권 문제"라고 부르지. 난 삼바가 낫겠소.
 
 66. HENRIQUE: O senhor aceitaria um café? Tem máquina no corredor, se o senhor quiser esticar as pernas.
     엔히키: 커피 드시겠어요? 다리 좀 펴고 싶으시면 복도에 자판기 있어요.
 
-67. MINISTRO RUI: Aceito. Vamos lá, e deixemos o sargento descansar um minuto.
-    후이 판사: 좋소. 갑시다. 중사는 잠깐 쉬게 두고.
+67. RUI: Aceito. Vamos lá, e deixemos o sargento descansar um minuto.
+    후이: 좋소. 갑시다. 중사는 잠깐 쉬게 두고.
 
 68. TATU: Vão, vão. Eu fico aqui contando bipe.
     타투: 가요, 가요. 난 여기서 삐 소리나 셀게요.
 
-69. MINISTRO RUI: Pronto, cartão. "Transação não autorizada." Até a máquina me julga, sem que eu tenha direito a recurso.
-    후이 판사: 자, 카드. "승인 거부." 자판기까지 날 재판하는군. 항소할 권리도 없이.
+69. RUI: Pronto, cartão. "Transação não autorizada." Até a máquina me julga, sem que eu tenha direito a recurso.
+    후이: 자, 카드. "승인 거부." 자판기까지 날 재판하는군. 항소할 권리도 없이.
 
 70. HENRIQUE: Deixa. Eu pago.
     엔히키: 두세요. 제가 낼게요.
 
-71. MINISTRO RUI: Não, eu tenho moedas em algum bolso. Uai, cadê? Juro que estavam aqui.
-    후이 판사: 아니, 어느 주머니엔가 동전이 있소. 어라, 어디 갔지? 분명 여기 있었는데.
+71. RUI: Não, eu tenho moedas em algum bolso. Uai, cadê? Juro que estavam aqui.
+    후이: 아니, 어느 주머니엔가 동전이 있소. 어라, 어디 갔지? 분명 여기 있었는데.
 
 72. HENRIQUE: Ministro, o senhor está tremendo.
     엔히키: 판사님, 떨고 계세요.
 
-73. MINISTRO RUI: Estou, há três horas. Desde a rampa, como se o corpo só agora tivesse entendido.
-    후이 판사: 그렇소, 세 시간째. 경사로 이후로. 이제야 몸이 이해한 것처럼.
+73. RUI: Estou, há três horas. Desde a rampa, como se o corpo só agora tivesse entendido.
+    후이: 그렇소, 세 시간째. 경사로 이후로. 이제야 몸이 이해한 것처럼.
 
 74. HENRIQUE: O senhor sabia que eles iam tentar, mesmo assim subiu na rampa.
     엔히키: 그들이 시도할 줄 알고 계셨죠. 그런데도 경사로에 서셨고요.
 
-75. MINISTRO RUI: Eu disse ao senhor que eles queriam um mártir, de qualquer lado. Qualquer cadáver serviria.
-    후이 판사: 그들은 순교자를 원한다고 내가 말했잖소. 어느 쪽이든. 어떤 시신이든 쓸모가 있었을 거요.
+75. RUI: Eu disse ao senhor que eles queriam um mártir, de qualquer lado. Qualquer cadáver serviria.
+    후이: 그들은 순교자를 원한다고 내가 말했잖소. 어느 쪽이든. 어떤 시신이든 쓸모가 있었을 거요.
 
 76. HENRIQUE: E ganharam um, só que não aquele que eles escolheram.
     엔히키: 그리고 하나 얻었죠. 자기들이 고른 사람은 아니었지만.
 
-77. MINISTRO RUI: Os mártires de verdade nunca são os que eles escolhem.
-    후이 판사: 진짜 순교자는 결코 그들이 고른 사람이 아니오.
+77. RUI: Os mártires de verdade nunca são os que eles escolhem.
+    후이: 진짜 순교자는 결코 그들이 고른 사람이 아니오.
 
 78. HENRIQUE: O Tatu não é mártir. É um taxista de Ceilândia que deveria estar dirigindo agora.
     엔히키: 타투는 순교자가 아니에요. 지금쯤 운전하고 있어야 할 세일란지아 택시기사예요.
 
-79. MINISTRO RUI: Justamente. Por isso ninguém vai conseguir usar o nome dele, por mais que tente.
-    후이 판사: 바로 그거요. 그래서 아무리 애써도 아무도 그 이름을 이용하지 못할 거요.
+79. RUI: Justamente. Por isso ninguém vai conseguir usar o nome dele, por mais que tente.
+    후이: 바로 그거요. 그래서 아무리 애써도 아무도 그 이름을 이용하지 못할 거요.
 
 80. HENRIQUE: O senhor fala como quem escreve acórdão, mesmo diante de uma máquina de café.
     엔히키: 커피 자판기 앞에서도 판결문 쓰는 사람처럼 말씀하시네요.
 
-81. MINISTRO RUI: Quarenta anos de toga. Eu já não saberia falar de outro jeito, nem se quisesse.
-    후이 판사: 법복 40년이오. 이제 원한다 해도 다른 식으로 말할 줄을 모를 거요.
+81. RUI: Quarenta anos de toga. Eu já não saberia falar de outro jeito, nem se quisesse.
+    후이: 법복 40년이오. 이제 원한다 해도 다른 식으로 말할 줄을 모를 거요.
 
 82. TATU: Ministro! Toma. Uma nota de dez. Do meu bolso da calça.
     타투: 판사님! 받으세요. 10헤알짜리. 제 바지 주머니에서요.
 
-83. MINISTRO RUI: Sargento, eu não posso aceitar. Seria impróprio para um juiz.
-    후이 판사: 중사, 난 받을 수 없소. 판사로서 부적절한 일이오.
+83. RUI: Sargento, eu não posso aceitar. Seria impróprio para um juiz.
+    후이: 중사, 난 받을 수 없소. 판사로서 부적절한 일이오.
 
 84. TATU: Pode. Não é propina, é café. O Supremo não pode ficar sem café, senão a democracia dorme.
     타투: 받으세요. 뇌물 아니고 커피예요. 대법원이 커피가 없으면 민주주의가 졸아요.
 
-85. MINISTRO RUI: Então eu aceito, e fico devendo para sempre, sargento, como se fosse uma dívida de honra.
-    후이 판사: 그럼 받겠소. 그리고 명예의 빚처럼, 영원히 빚지겠소, 중사.
+85. RUI: Então eu aceito, e fico devendo para sempre, sargento, como se fosse uma dívida de honra.
+    후이: 그럼 받겠소. 그리고 명예의 빚처럼, 영원히 빚지겠소, 중사.
 
 ### 절정 — 같은 병실, 새벽 3시
 
