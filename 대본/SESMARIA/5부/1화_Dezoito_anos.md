@@ -467,8 +467,8 @@
 145. HENRIQUE: Sem gravação, dentro da Papuda? Impossível.
      엔히키: 파푸다 안에서 녹음 없이? 불가능해요.
 
-146. DÉBORA: O juiz da execução já autorizou. Hoje à tarde. Fato.
-     데보라: 형집행 판사가 이미 허가했어요. 오늘 오후에. 사실이에요.
+146. DÉBORA: O juiz do caso já autorizou. Hoje à tarde. Fato.
+     데보라: 사건 담당 판사가 이미 허가했어요. 오늘 오후에. 사실이에요.
 
 147. HENRIQUE: Alguém trabalhou rápido por ele.
      엔히키: 누군가 그를 위해 빨리 움직였군요.

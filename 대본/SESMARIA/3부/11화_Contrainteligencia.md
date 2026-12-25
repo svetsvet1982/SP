@@ -174,7 +174,7 @@
 ### 장면 2 — Parque da Cidade 벤치(오전 10시) → Tatu의 택시 안(오후 3시)
 
 51. JACK: Senhor Sakamoto, sinto muito pelo sargento. Sinceramente. Se eu pudesse ter evitado...
-    잭: 사카모토 씨, 중사 일은 유감입니다. 진심으로요. 제가 막을 수 있었다면……
+    잭: 사카모투 씨, 중사 일은 유감입니다. 진심으로요. 제가 막을 수 있었다면……
 
 52. HENRIQUE: Obrigado. Hoje sem corrida?
     엔히키: 고맙습니다. 오늘은 안 뛰어요?
@@ -246,7 +246,7 @@
     엔히키: 못 알아들었어. 미국인은 카나리아가 그냥 새인 줄 알아. 이제 린한테 걸어.
 
 75. LIN: Senhor Sakamoto. Meus sentimentos pelo senhor Walter. De coração.
-    린: 사카모토 씨. 발테르 씨 일 삼가 조의를 표합니다. 진심으로.
+    린: 사카모투 씨. 발테르 씨 일 삼가 조의를 표합니다. 진심으로.
 
 76. HENRIQUE: A senhora sabia o nome verdadeiro dele. Eu nunca falei.
     엔히키: 그 사람 본명을 아시네요. 전 말한 적이 없는데.
@@ -270,7 +270,7 @@
     엔히키: 오늘은 거짓말 안 해요. 보고서 보낼게요. 수표도, 조건도 없이.
 
 83. LIN: Sem cheque? Isso seria mais caro que qualquer cheque, senhor Sakamoto.
-    린: 수표 없이요? 그건 어떤 수표보다 비쌀 거예요, 사카모토 씨.
+    린: 수표 없이요? 그건 어떤 수표보다 비쌀 거예요, 사카모투 씨.
 
 84. HENRIQUE: É. Um dia eu cobro. Nuchi du takara, não é?
     엔히키: 맞아요. 언젠가 받으러 갈게요. 누치 두 타카라, 맞죠?

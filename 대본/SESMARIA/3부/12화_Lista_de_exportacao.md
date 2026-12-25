@@ -157,7 +157,7 @@
     엔히키: 제재가 범죄에서 나왔다는 걸 알면서도, 무슨 확정 판결이라도 되는 듯 유지한다고요.
 
 46. JACK: Meu governo não compra verdade, Senhor Sakamoto. Compra utilidade.
-    잭: 우리 정부는 진실을 사지 않아요, 사카모토 씨. 쓸모를 사죠.
+    잭: 우리 정부는 진실을 사지 않아요, 사카모투 씨. 쓸모를 사죠.
 
 47. HENRIQUE: E a Sesmaria é útil. Mais útil do que o Itamaraty, imagino.
     엔히키: 그리고 세스마리아는 쓸모가 있고요. 이타마라치보다 더 쓸모 있겠죠.

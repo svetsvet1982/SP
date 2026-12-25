@@ -67,7 +67,7 @@
 ### 장면 1 — Parque Ibirapuera, 조깅 코스, 오전 7시
 
 16. JACK: Bom dia, Senhor Sakamoto. Mesmo que eu não soubesse quem o senhor é, diria que corre como analista.
-    잭: 좋은 아침입니다, 사카모토 씨. 당신이 누군지 몰랐더라도, 분석가처럼 뛴다는 건 알아봤을 겁니다.
+    잭: 좋은 아침입니다, 사카모투 씨. 당신이 누군지 몰랐더라도, 분석가처럼 뛴다는 건 알아봤을 겁니다.
 
 17. HENRIQUE: Como é que analista corre?
     엔히키: 분석가는 어떻게 뛰는데요?
@@ -109,7 +109,7 @@
     엔히키: 미나수에도 사람이 있어요?
 
 30. JACK: Nós temos gente onde há disprósio, Senhor Sakamoto. Seria estranho se não tivéssemos.
-    잭: 디스프로슘이 있는 곳엔 우리 사람이 있습니다, 사카모토 씨. 없다면 오히려 이상하겠죠.
+    잭: 디스프로슘이 있는 곳엔 우리 사람이 있습니다, 사카모투 씨. 없다면 오히려 이상하겠죠.
 
 31. HENRIQUE: Bonito. Isso vai num cartão de Natal?
     엔히키: 멋지네요. 그거 크리스마스카드에 넣을 문구예요?
@@ -169,7 +169,7 @@
     엔히키: 확인하세요. 전 계속 뛸 테니까.
 
 50. JACK: Cuidado à tarde, Senhor Sakamoto. Se eu fosse o senhor, não tomaria chá chinês. É muito quente.
-    잭: 오후엔 조심하세요, 사카모토 씨. 제가 당신이라면 중국 차는 안 마실 겁니다. 아주 뜨겁거든요.
+    잭: 오후엔 조심하세요, 사카모투 씨. 제가 당신이라면 중국 차는 안 마실 겁니다. 아주 뜨겁거든요.
 
 ### 장면 2 — Liberdade, 찻집 2층, 오후 3시
 
@@ -210,7 +210,7 @@
     엔히키: 그리고 우리 가족도 아시죠. 고이아스에서 그건 분명해졌고요.
 
 63. LIN: (lendo) "Kamado Sakamoto, nascida em Naha, 1931. Chegou a Santos em 1953. Costureira. Dizia sempre: nuchi du takara."
-    린: (낭독) "사카모토 카마도, 1931년 나하 출생. 1953년 산투스 도착. 재봉사. 늘 말하길: 누치 두 타카라."
+    린: (낭독) "사카모투 카마도, 1931년 나하 출생. 1953년 산투스 도착. 재봉사. 늘 말하길: 누치 두 타카라."
 
 64. HENRIQUE: ...
     엔히키: ……
@@ -276,7 +276,7 @@
     엔히키: 전 차 마시러 왔어요. 수표 얘기는 그쪽이 꺼냈죠.
 
 85. LIN: O senhor mente com educação, senhor Sakamoto. Se sua avó o visse, ficaria orgulhosa.
-    린: 예의 바르게 거짓말하시네요, 사카모토 씨. 할머니가 보셨다면 자랑스러워하셨을 거예요.
+    린: 예의 바르게 거짓말하시네요, 사카모투 씨. 할머니가 보셨다면 자랑스러워하셨을 거예요.
 
 ### 절정 — Mooca, Henrique의 아파트, 저녁 7시
 
@@ -371,7 +371,7 @@
      엔히키: 어디까지?
 
 116. NANDA: Até um servidor dentro do próprio Itamaraty, numa sala da chancelaria que não existe no organograma.
-     난다: 이타마라치 내부 서버까지. 외교부 안에, 조직도에 없는 방이야.
+     난다: 이타마라치 내부 서버까지. 외무부 안에, 조직도에 없는 방이야.
 
 117. HENRIQUE: Você entrou no servidor do Itamaraty? Sem que ninguém soubesse?
      엔히키: 이타마라치 서버에 들어갔다고? 아무도 모르게?
@@ -433,7 +433,7 @@
      엔히키: 이 집 주인이에요. 읽을 권리는 있죠.
 
 136. AGENTE SÍLVIA: (lendo) "Mandado de prisão preventiva e busca. Invasão de dispositivo informático. Sistema do Ministério das Relações Exteriores. Apreensão de todos os equipamentos."
-     실비아 요원: (낭독) "구속 및 압수수색 영장. 정보통신 기기 침입. 외교부 시스템. 모든 장비 압수."
+     실비아 요원: (낭독) "구속 및 압수수색 영장. 정보통신 기기 침입. 외무부 시스템. 모든 장비 압수."
 
 137. NANDA: Tio...
      난다: 아저씨……
