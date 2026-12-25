@@ -190,7 +190,7 @@
     엔히키: 번호판 적어. 전부. 그리고 누가 비아 휴대폰을 추적하고 있는지도 봐.
 
 56. NANDA: Já anotei, mano. Eu sou paranoica de graça, tá ligado?
-    난다: 벌써 적었지. 난 공짜로 의심하는 사람이라고, 알지?
+    난다: 벌써 적었지. 난 돈 안 받고도 의심하는 사람이라고, 알지?
 
 57. HENRIQUE: A Bia chegou?
     엔히키: 비아는 왔어?
@@ -410,7 +410,7 @@
      폰세카: 나시멘투. 주소 네 곳, 문 네 개 열고, 체포는 0명.
 
 128. DÉBORA: Bom dia para o senhor também, doutor Fonseca.
-     데보라: 국장님도 좋은 아침이에요, 폰세카 국장님.
+     데보라: 좋은 아침입니다, 폰세카 국장님. 국장님도요.
 
 129. FONSECA: A imprensa já está ligando, e a cobertura vai ser péssima. Quem é o civil?
      폰세카: 언론에서 벌써 전화가 와. 보도가 아주 험하게 나갈 거야. 그 민간인은 누군가?

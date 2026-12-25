@@ -11,7 +11,7 @@
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 2회: 131·144번 턴).
 > - 문법 초점: presente do subjuntivo (quero que, antes que, a não ser que, para que, por mais que, desde que, é melhor que, embora) · imperfeito do subjuntivo (que eu viesse, não queria que fosse) · futuro do subjuntivo (se alguém descobrir, conforme convier, se ele não tiver) · condicional (seria, veria)
 > - 핵심 어휘: grampo, dossiê, cobertura, mandado, inquérito, sigilo, alvo, ponto de encontro, metadado, vazar/vazamento, araponga
-> - 이번 화의 정치 은어: base aliada, governabilidade, CPI, abafar, vazar, blindar, toma lá dá cá, centrão, emenda
+> - 이번 화의 정치 은어: base aliada, governabilidade, CPI, abafar, vazar, toma lá dá cá, centrão, emenda
 > - 이번 화의 복선 설치: Braga의 제안 「a gente tira o nome da sua filha」(103번 턴 → 편집본에서 Bia가 사라짐 = Henrique에게 누명) · 유출본 속 Débora 「colaboradora」 표기(150번 턴 → 1부 11화 직위해제) · Otávio와 Braga의 「같은 커피」(→ 1부 12화)
 > - 이번 화의 복선 회수: 3화 원본 명단에 Débora 없음 · 3화 1,412번 Bia · 9화 Tatu의 불탄 택시
 
@@ -75,7 +75,7 @@
     엔히키: 됐습니다. 급한 일이니 혼자 오라고 하셨죠.
 
 18. BRAGA: Tudo aqui é urgente. Mas o seu caso é urgente de verdade.
-    브라가: 여기선 다 급해요. 근데 당신 건은 진짜로 급하지.
+    브라가: 여기선 다 급해요. 근데 당신 건은 진짜로 급해요.
 
 19. HENRIQUE: Qual caso?
     엔히키: 무슨 건이요?
@@ -87,7 +87,7 @@
     엔히키: 좋습니다. 연극 없이.
 
 22. BRAGA: Você tem uma lista, um dossiê com mil e oitocentos nomes do Farol.
-    브라가: 당신한테 명단이 있죠. 등대의 이름 1,800개가 담긴 파일.
+    브라가: 당신한테 명단이 있죠. 파롤의 이름 1,800개가 담긴 파일.
 
 23. HENRIQUE: Quem disse isso ao senhor?
     엔히키: 누가 그걸 말해 줬습니까?
@@ -99,7 +99,7 @@
     엔히키: 그럼 명단으로 뭘 하시려고요?
 
 26. BRAGA: Proteger as vítimas, antes que a imprensa faça a cobertura do jeito dela.
-    브라가: 피해자들을 보호하는 거지. 언론이 제멋대로 보도하기 전에.
+    브라가: 피해자들을 보호하는 거죠. 언론이 제멋대로 보도하기 전에.
 
 27. HENRIQUE: A Polícia Federal já tem uma parte, com mandado e inquérito aberto.
     엔히키: 연방경찰이 이미 일부를 갖고 있어요. 영장도 있고 수사도 개시됐고요.
@@ -117,13 +117,13 @@
     엔히키: 멋진 차이네요.
 
 32. BRAGA: Em dez dias, a oposição instala uma CPI, a não ser que a gente aja.
-    브라가: 열흘 뒤면 야당이 국정조사를 열 거야. 우리가 손을 쓰지 않는 한.
+    브라가: 열흘 뒤면 야당이 국정조사를 열 거예요. 우리가 손을 쓰지 않는 한.
 
 33. HENRIQUE: E o que isso tem a ver com o Farol?
-    엔히키: 그게 등대랑 무슨 상관이죠?
+    엔히키: 그게 파롤이랑 무슨 상관이죠?
 
 34. BRAGA: Tudo. O Farol nasceu no governo anterior. Com gente deles.
-    브라가: 전부 상관있죠. 등대는 전 정권 때 태어났어요. 그쪽 사람들 손에서.
+    브라가: 전부 상관있죠. 파롤은 전 정권 때 태어났어요. 그쪽 사람들 손에서.
 
 35. HENRIQUE: E tem gente de vocês na lista também. Como alvo.
     엔히키: 명단엔 당신네 사람들도 있어요. 표적으로요.
@@ -135,7 +135,7 @@
     엔히키: 표적이 된 야당 사람들은요?
 
 38. BRAGA: Esses a gente analisa com carinho, caso a caso, conforme convier.
-    브라가: 그쪽은 신중하게 검토하지. 사안별로, 형편 닿는 대로.
+    브라가: 그쪽은 신중하게 검토하죠. 사안별로, 형편 닿는 대로.
 
 39. HENRIQUE: Ou seja, alguns nomes aparecem. Outros somem.
     엔히키: 그러니까 어떤 이름은 나오고, 어떤 건 사라지고.
@@ -171,7 +171,7 @@
     엔히키: 그럼 전 뭘 얻죠?
 
 50. BRAGA: Ah. Agora sim estamos conversando. Me dá cinco minutos?
-    브라가: 아. 이제야 대화가 되네. 5분만 줄래요?
+    브라가: 아. 이제야 대화가 되네요. 5분만 줄래요?
 
 ### 장면 2 — 같은 집무실, 18시 35분 — Henrique가 대기실에 나간 사이
 
@@ -182,7 +182,7 @@
     케이로스: 브라가, 우리 쪽 사람들이 불안해해. 국정조사 서명이 넘치게 모였어.
 
 53. BRAGA: Calma. Em uma semana, por mais que gritem, a oposição vai ter outro problema.
-    브라가: 진정해. 일주일 뒤면, 아무리 떠들어도 야당한테 다른 문제가 생길 거야.
+    브라가: 진정해요. 일주일 뒤면, 아무리 떠들어도 야당한테 다른 문제가 생길 거예요.
 
 54. QUEIROZ: Que problema?
     케이로스: 무슨 문제?
@@ -248,7 +248,7 @@
     케이로스: 오타비우는? 그 사람도 동의한 거야?
 
 75. BRAGA: O Otávio não precisa estar de acordo. Precisa estar longe.
-    브라가: 오타비우는 동의할 필요 없어요. 멀리 있기만 하면 돼.
+    브라가: 오타비우는 동의할 필요 없어요. 멀리 있기만 하면 돼요.
 
 76. QUEIROZ: Cuidado com aquele velho. Ele lembra de tudo.
     케이로스: 그 노인네 조심해. 뭐든 다 기억해.
@@ -256,11 +256,11 @@
 77. BRAGA: Eu também. Até quinta, Queiroz.
     브라가: 나도 그래요. 목요일에 봐요, 케이로스.
 
-78. TATU: Chefe? É o Tatu, no hotel. A doutora mudou o ponto de encontro.
-    타투: 대장? 타투예요. 호텔이에요. 수사관님이 접선 장소를 바꿨어요.
+78. TATU: Chefe? Tatu. Liguei no fixo da recepção. A doutora mudou o ponto de encontro.
+    타투: 대장? 타투예요. 안내 데스크 유선으로 걸었어요. 수사관님이 접선 장소를 바꿨어요.
 
-79. HENRIQUE: Fala rápido. Estou no Planalto.
-    엔히키: 빨리 말해. 대통령궁이야.
+79. HENRIQUE: Fala rápido. Esse telefone é do Planalto.
+    엔히키: 빨리 말해. 대통령궁 전화야.
 
 80. TATU: O major Aguiar. Agora ele trabalha aí. Assessor do terceiro andar.
     타투: 아기아르 소령이요. 지금 거기서 일해요. 3층 보좌관이래요.
@@ -352,7 +352,7 @@
      엔히키: 그럼 제가 왜 필요하신 거죠?
 
 109. BRAGA: Para ter a versão que ninguém pode contestar. A original. Com o seu nome.
-     브라가: 아무도 반박 못 하는 버전이 필요하니까. 원본. 당신 이름이 붙은.
+     브라가: 아무도 반박 못 하는 버전이 필요하니까요. 원본. 당신 이름이 붙은.
 
 110. HENRIQUE: O senhor quer a minha assinatura na mentira de vocês.
      엔히키: 당신들 거짓말에 제 서명을 원하는군요.
@@ -459,7 +459,7 @@
      엔히키: 저 아니에요.
 
 144. LUÍSA: (lendo) "Exclusivo: os 1.800 nomes do Farol. Lista vazada por ex-agente da Abin." Bah. Eles estão dizendo que foi tu.
-     루이자: (읽으며) "단독: 등대의 이름 1,800개. 전직 아빈 요원이 유출한 명단." 하. 너라고 하고 있어.
+     루이자: (읽으며) "단독: 파롤의 이름 1,800개. 전직 아빈 요원이 유출한 명단." 하. 너라고 하고 있어.
 
 145. HENRIQUE: Procura um número. 1412.
      엔히키: 번호 하나 찾아 봐요. 1,412번.

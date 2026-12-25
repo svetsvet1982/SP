@@ -301,7 +301,7 @@
     엔히키: 지금 8백만짜리 병원 앞인데요. 목초지예요.
 
 92. FLÁVIO: É um hospital em fase de maturação. Termo técnico, caso o senhor queira anotar.
-    플라비우: 숙성 단계에 있는 병원이죠. 적고 싶으시면, 전문 용어예요.
+    플라비우: 숙성 단계에 있는 병원이죠. 전문 용어니까 적어 두셔도 돼요.
 
 93. HENRIQUE: E a Alvorada recebe pela PagLivre. Termo técnico também?
     엔히키: 알보라다는 파그리브리로 돈을 받고요. 그것도 전문 용어예요?

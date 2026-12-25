@@ -253,7 +253,7 @@
 76. LUÍSA: Quanto tu ganha quando um seguidor perde, Dudu?
     루이자: 팔로워 한 명이 잃으면 넌 얼마 벌어, 두두?
 
-77. DUDU: Isso não tem na pauta. Vocês disseram que era sobre sucesso.
+77. DUDU: Isso não estava na pauta. Vocês disseram que era sobre sucesso.
     두두: 그건 질문지에 없었는데요. 성공 얘기라면서요.
 
 78. LUÍSA: Isso é sucesso. Trinta por cento do prejuízo deles. Confirma?

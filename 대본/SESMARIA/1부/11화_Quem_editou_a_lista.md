@@ -43,7 +43,7 @@
     데보라: 폰세카. 그렇겠죠. 기가 막히네.
 
 08. CORREGEDORA: Distintivo e arma na mesa, por favor.
-    감찰관: 신분증이랑 총은 책상 위에 올려 주세요.
+    감찰관: 배지랑 총은 책상 위에 올려 주세요.
 
 09. DÉBORA: Doze anos de Federal. Nenhuma advertência.
     데보라: 연방경찰 12년이에요. 경고 한 번 없이.
@@ -69,7 +69,7 @@
 ### 장면 1 — 오전 10시, Guará II, Débora의 아파트 부엌
 
 16. HENRIQUE: Você abriu a porta. Achei que não ia abrir.
-    엔히키: 문 열어 주셨네요. 안 열 줄 알았는데.
+    엔히키: 문 열어 줬네요. 안 열 줄 알았는데.
 
 17. DÉBORA: Eu também achei. Entra antes que o vizinho filme.
     데보라: 나도 그럴 줄 알았어요. 이웃이 찍기 전에 들어와요.
@@ -81,7 +81,7 @@
     데보라: 앉아요, 발테르 씨. 당신도 내 명단에 있어요. 진짜 명단에.
 
 20. TATU: Positivo. Eu mereço.
-    타투: 맞습니다. 그럴 만하죠.
+    타투: 알겠습니다. 그럴 만하죠.
 
 21. HENRIQUE: Débora. Eu não vazei a lista.
     엔히키: 데보라. 전 명단 안 흘렸어요.
@@ -104,8 +104,8 @@
 27. HENRIQUE: O Braga me ofereceu exatamente isso. Tirar o nome da Bia.
     엔히키: 브라가가 정확히 그걸 제안했어요. 비아 이름을 빼 주겠다고.
 
-28. DÉBORA: E você recusou, embora eles tenham tirado mesmo assim.
-    데보라: 그리고 당신은 거절했죠. 그런데도 그쪽은 결국 지웠고.
+28. DÉBORA: Embora você tenha recusado, eles tiraram o nome mesmo assim.
+    데보라: 당신이 거절했는데도 그쪽은 결국 지웠죠.
 
 29. HENRIQUE: Para parecer que eu aceitei.
     엔히키: 제가 받아들인 것처럼 보이게요.
@@ -266,19 +266,19 @@
     난다: 이름이 아니야, 아저씨. 시스템 사용자야. 별명 같은 거지.
 
 81. HENRIQUE: No Farol os usuários eram OP, AN... E o administrador.
-    엔히키: 등대에선 사용자가 OP, AN이었지. 그리고 관리자.
+    엔히키: 파롤에선 사용자가 OP, AN이었지. 그리고 관리자.
 
 82. NANDA: HSP-01. Eu lembro, tio. Tu ficou pálido naquele dia.
     난다: HSP-01. 기억나, 아저씨. 그날 얼굴 하얘졌잖아.
 
 83. HENRIQUE: Isso não importa agora. SSM não está nos logs do Farol?
-    엔히키: 그건 지금 중요하지 않아. SSM은 등대 로그에 없어?
+    엔히키: 그건 지금 중요하지 않아. SSM은 파롤 로그에 없어?
 
 84. NANDA: Não. É de fora, de outra casa. Talvez seja outra empresa.
     난다: 아니. 외부야. 다른 집안. 어쩌면 다른 회사일지도.
 
 85. DÉBORA: Uma casa maior que o Farol.
-    데보라: 등대보다 더 큰 집이네요.
+    데보라: 파롤보다 더 큰 집이네요.
 
 ### 절정 — 오후 15시, 같은 부엌 — Renato 부검 재검토
 
@@ -373,7 +373,7 @@
      엔히키: 헤나투 건물 엘리베이터에 카메라가 있어요.
 
 116. DÉBORA: A polícia civil disse que o gravador estava com defeito.
-     데보라: 민간경찰은 녹화기가 고장 났었다고 했어요.
+     데보라: 관할 경찰은 녹화기가 고장 났었다고 했어요.
 
 117. HENRIQUE: Gravador com defeito. Escada com câmera quebrada desde 2019.
      엔히키: 고장 난 녹화기. 2019년부터 고장 난 계단 카메라.
@@ -441,7 +441,7 @@
      난다: 모자가 가려. 꼭 건물 자료를 다 공부하고 온 것 같아.
 
 138. TATU: Profissional. Olha a postura. Ombro reto. Isso é quartel.
-     타투: 전문가네. 자세 봐요. 어깨가 곧아. 저건 군대 물 먹은 거예요.
+     타투: 전문가네. 자세 봐요. 어깨가 꼿꼿하고. 저건 군대 물 먹은 거예요.
 
 139. DÉBORA: Ou polícia. Polícia militar.
      데보라: 아니면 경찰. 군경찰.

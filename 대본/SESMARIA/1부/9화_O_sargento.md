@@ -39,7 +39,7 @@
     엔히키: 나중에 전화할게.
 
 07. TATU: Tudo certo, chefe? Ficou com cara de enterro.
-    타투: 괜찮아요, 대장? 장례식 얼굴이 됐네.
+    타투: 괜찮아요, 대장? 초상집 같은 얼굴이네요.
 
 08. HENRIQUE: Tatu. Encosta o carro.
     엔히키: 타투. 차 세워.
@@ -178,31 +178,31 @@
     목소리: 털어놓고 있어. 세일란지아, 노나투네 술집. 안쪽 테이블.
 
 52. HOMEM: Os dois?
-    남자: 둘 다?
+    남자: 둘 다요?
 
 53. VOZ: O taxista e o Prado. O taxista desligou o celular tarde demais.
     목소리: 택시 기사랑 프라두. 택시 기사가 휴대폰을 너무 늦게 껐어.
 
 54. HOMEM: Ordem?
-    남자: 지시는?
+    남자: 지시는요?
 
 55. VOZ: Um aviso. Só o carro, às onze, para que eles entendam o recado.
     목소리: 경고만. 차만. 열한 시에. 메시지를 알아듣게.
 
 56. HOMEM: Só?
-    남자: 그것만?
+    남자: 그것만요?
 
 57. VOZ: Por enquanto. Ninguém dentro. Entendido?
     목소리: 일단은. 안에 아무도 없을 때. 알았나?
 
 58. HOMEM: Entendido.
-    남자: 알았다.
+    남자: 알겠습니다.
 
 59. VOZ: E o celular do sargento? Ainda transmite?
     목소리: 부사관 휴대폰은? 아직 송신되나?
 
 60. HOMEM: Desligado.
-    남자: 꺼졌다.
+    남자: 꺼졌습니다.
 
 61. VOZ: Então o resto da conversa a gente imagina. Talvez seja até melhor.
     목소리: 그럼 나머지 대화는 상상하지. 오히려 그게 나을지도 몰라.
@@ -452,7 +452,7 @@
      엔히키: 됐어. 내가 낼게.
 
 142. TATU: Negativo. Hoje quem paga a conta sou eu. Pelo menos isso.
-     타투: 아니요. 오늘 계산은 내가 해요. 이거라도.
+     타투: 안 됩니다. 오늘 계산은 내가 해요. 이거라도.
 
 143. HENRIQUE: Vai. Eu te espero aqui fora.
      엔히키: 가. 밖에서 기다릴게.

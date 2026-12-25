@@ -27,8 +27,8 @@
 02. HENRIQUE: ...
     엔히키: ……
 
-03. TATU: Chefe? Chefe, responde. Caiu a luz do prédio inteiro.
-    타투: 대장? 대장, 대답해요. 건물 전체 전기가 나갔어요.
+03. TATU: Chefe? Chefe, responde. Caiu a luz do quarteirão inteiro.
+    타투: 대장? 대장, 대답해요. 구역 전체 전기가 나갔어요.
 
 04. OTÁVIO: Mande um abraço para o sargento Ribeiro, que está no estacionamento B.
     오타비우: 히베이루 부사관한테 안부 전해 주게. B 주차장에 있는 그 친구 말이야.
@@ -37,7 +37,7 @@
     엔히키: 타투, 거기서 빠져. 지금.
 
 06. TATU: Negativo, chefe. Não saio daqui antes que o senhor saia daí.
-    타투: 안 됩니다, 대장. 대장이 거기서 나오기 전엔 나 여기서 안 움직여요.
+    타투: 안 됩니다, 대장. 대장이 거기서 나오기 전엔 저 여기서 안 움직여요.
 
 07. NANDA: Tio, o pen drive tá com oitenta e sete por cento. Não entrega, mano.
     난다: 아저씨, USB에 87퍼센트 들어갔어. 넘기지 마, 진짜로.
@@ -159,7 +159,7 @@
     엔히키: 그럼 오늘은요? 라벨이 뭡니까?
 
 46. OTÁVIO: Hoje a etiqueta diz "Farol". E você acha que conhece o conteúdo.
-    오타비우: 오늘 라벨엔 "등대"라고 쓰여 있지. 그리고 자넨 내용을 안다고 생각하고.
+    오타비우: 오늘 라벨엔 "파롤"이라고 쓰여 있지. 그리고 자넨 내용을 안다고 생각하고.
 
 47. HENRIQUE: Eu conheço. Mil e oitocentos alvos de monitoramento.
     엔히키: 압니다. 감시 대상 1,800명.
@@ -193,8 +193,8 @@
 56. HENRIQUE: Pergunte a ela. Talvez ela responda melhor do que eu.
     엔히키: 그분한테 물어보시죠. 저보다 더 잘 대답해 줄지도 모르니까.
 
-57. OTÁVIO: Eu pergunto. Ela responde com "visse" no final. Simpática.
-    오타비우: 물어봤지. 끝에 "알았지?"를 붙여서 대답하더군. 싹싹하던데.
+57. OTÁVIO: Já perguntei. Ela respondeu com "visse" no final. Simpática.
+    오타비우: 벌써 물어봤지. 끝에 "알았지?"를 붙여서 대답하더군. 싹싹하던데.
 
 58. HENRIQUE: O senhor está me mostrando o que sabe, como quem abre um dossiê.
     엔히키: 아시는 걸 저한테 보여 주고 계시네요. 꼭 신상 파일을 펼치듯이.
@@ -295,7 +295,7 @@
     엔히키: 그럼 말씀하세요.
 
 90. OTÁVIO: O Farol não é nosso. Foi coisa de um grupo do governo anterior.
-    오타비우: 등대는 우리 게 아니야. 전 정권의 어떤 무리가 한 짓이지.
+    오타비우: 파롤은 우리 게 아니야. 전 정권의 어떤 무리가 한 짓이지.
 
 91. HENRIQUE: Um grupo.
     엔히키: 어떤 무리라.
@@ -340,7 +340,7 @@
      오타비우: 아니야. 하나는 죄고, 하나는 직업이지.
 
 105. HENRIQUE: O Farol rastreava jornalistas, juízes, adolescentes. Sem mandado, sem inquérito, doutor.
-     엔히키: 등대는 기자, 판사, 십대 아이들까지 추적했어요. 영장도 수사도 없이요, 국장님.
+     엔히키: 파롤은 기자, 판사, 십대 아이들까지 추적했어요. 영장도 수사도 없이요, 국장님.
 
 106. OTÁVIO: E no dia 8 de janeiro? Quem vigiava os que quebraram tudo?
      오타비우: 그럼 1월 8일엔? 다 때려 부순 놈들은 누가 감시했나?
@@ -358,10 +358,10 @@
      오타비우: 포르투갈인들은 이 땅을 조각조각 나눴지. 그리고 조각마다 누가 사는지 적어 뒀어.
 
 111. HENRIQUE: O senhor está defendendo o Farol.
-     엔히키: 지금 등대를 변호하고 계시네요.
+     엔히키: 지금 파롤을 변호하고 계시네요.
 
 112. OTÁVIO: Estou defendendo a ideia. O Farol foi mal usado, o que é diferente.
-     오타비우: 개념을 변호하는 거야. 등대는 잘못 쓰였을 뿐이고, 그건 다른 얘기지.
+     오타비우: 개념을 변호하는 거야. 파롤은 잘못 쓰였을 뿐이고, 그건 다른 얘기지.
 
 113. HENRIQUE: Mal usado por quem?
      엔히키: 누가 잘못 썼는데요?
@@ -379,7 +379,7 @@
      엔히키: 저한테서 원하시는 게 뭡니까?
 
 118. OTÁVIO: Volta. Diretor de Contrainteligência. Quero que você limpe o Farol por dentro.
-     오타비우: 돌아오게. 방첩국장 자리로. 자네가 등대를 안에서 청소해 줬으면 해.
+     오타비우: 돌아오게. 방첩국장 자리로. 자네가 파롤을 안에서 청소해 줬으면 해.
 
 119. HENRIQUE: E os desviados?
      엔히키: 그럼 그 일탈자들은요?
@@ -432,7 +432,7 @@
      오타비우: 여전히 질문으로 대답하는군.
 
 135. HENRIQUE: Última pergunta, então. Quem paga a conta do Farol?
-     엔히키: 그럼 마지막 질문이요. 등대 계산은 누가 합니까?
+     엔히키: 그럼 마지막 질문이요. 파롤 계산은 누가 합니까?
 
 136. OTÁVIO: O contribuinte, como sempre. Esperava outra resposta?
      오타비우: 납세자지, 늘 그렇듯. 다른 대답을 기대했나?

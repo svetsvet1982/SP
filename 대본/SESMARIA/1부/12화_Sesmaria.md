@@ -9,7 +9,7 @@
 > - 반영 현안: P1 (불법 감시 「Abin paralela」 — STF 수사와 기소) · P2 (1.8 사태 이후 사법부와 정보기관)
 > - 난이도: B1+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(낭독 예외 3회: 45·62·141번 턴). Ivan은 「Ainda não.」 한 마디 외에 침묵.
-> - 문법 초점: presente do subjuntivo (antes que, quero que, por mais que, embora, talvez; se tiver) · imperfeito do subjuntivo (como se soubesse) · condicional (esconderia, deveria, gostaria) · orações relativas (que, onde)
+> - 문법 초점: presente do subjuntivo (antes que, quero que, por mais que, embora, talvez; se tiver) · imperfeito do subjuntivo (como se soubesse) · condicional (esconderia, deveria, gostaria) · orações relativas (o que)
 > - 핵심 어휘: araponga, grampo, ponto de encontro, monitoramento, alvo, inquérito, geolocalização, mandado, queimar a fonte, sigilo, cobertura, vazar
 > - 이번 화의 복선 설치: **F4 「Viva a Sesmaria」**(150번 턴 → 5부 10화) · Sesmaria Capital 파트너 채용 제안 메일(141번 턴 → 2부 1화) · Rui가 짚은 관리자 「HSP-01」 질문과 Henrique의 회피(→ 5부 9화) · Ivan의 「Ainda não.」(→ 2부 4화) · Augusto 농장과 Renato 농장의 이웃 관계(→ 3부 Serra Dourada)
 > - 이번 화의 복선 회수: 11화 편집자 서명 「SSM」 = 「SeSMaria」 · 7화 Otávio의 「여섯 개의 이름」 = 기소된 6명 · 8화 「주어진 이름은 골라진 이름」 · 6화 Célia의 증언(Renato의 마지막 복사) · 7화 「Quem planta árvore...」
@@ -149,7 +149,7 @@
     이반: 아직은 아니야.
 
 43. DÉBORA: Ele foi embora. Simplesmente foi embora.
-    데보라: 가 버렸어요. 그냥 가 버렸어.
+    데보라: 가 버렸어요. 그냥 가 버렸네요.
 
 44. TATU: "Ainda não." Chefe, isso é pior que tiro.
     타투: "아직은 아니야"라. 대장, 그건 총보다 무서운데요.
@@ -175,34 +175,34 @@
 ### 장면 2 — 이틀 뒤 오후, 브라질리아 STF, 판사 Rui Albuquerque 집무실
 
 51. RUI: Consta que o senhor é o homem que vazou a lista do Farol.
-    후이: 당신이 등대 명단을 유출한 사람이라고 하던데요.
+    후이: 당신이 파롤 명단을 유출한 사람이라고 하던데요.
 
 52. HENRIQUE: Consta errado, ministro.
-    엔히키: 잘못 알려진 겁니다, 판사님.
+    엔히키: 잘못 알려진 겁니다, 대법관님.
 
 53. RUI: É o que todo réu diz. Mas o senhor não é réu. Ainda.
     후이: 피고인은 다 그렇게 말하죠. 하지만 당신은 피고인이 아니에요. 아직은.
 
 54. HENRIQUE: Eu sou o número sete da lista, ministro? Ou o senhor é?
-    엔히키: 명단 7번이 저입니까, 판사님? 아니면 판사님입니까?
+    엔히키: 명단 7번이 저입니까, 대법관님? 아니면 대법관님입니까?
 
 55. RUI: Eu sou. Monitoramento contínuo. Prioridade alta. Eu li.
     후이: 나죠. 상시 감시. 우선순위 높음. 읽어 봤어요.
 
 56. DÉBORA: Ministro, a lista vazada foi editada. Nós temos o original.
-    데보라: 판사님, 유출된 명단은 편집된 거예요. 저희한테 원본이 있습니다.
+    데보라: 대법관님, 유출된 명단은 편집된 거예요. 저희한테 원본이 있습니다.
 
 57. RUI: Delegada Nascimento. A senhora está afastada, se não me engano.
     후이: 나시멘투 수사관. 내가 잘못 안 게 아니라면 직위해제 중이죠.
 
 58. DÉBORA: Estou, ministro. Por causa da edição.
-    데보라: 그렇습니다, 판사님. 그 편집 때문에요.
+    데보라: 그렇습니다, 대법관님. 그 편집 때문에요.
 
 59. RUI: Então a senhora tem interesse pessoal no inquérito. Anoto.
     후이: 그렇다면 수사관께선 이 수사에 개인적 이해관계가 있군요. 기록해 두죠.
 
 60. HENRIQUE: Ela tem interesse na verdade. O senhor também deveria ter.
-    엔히키: 이 사람은 진실에 관심이 있는 겁니다. 판사님도 그러셔야 하고요.
+    엔히키: 이 사람은 진실에 관심이 있는 겁니다. 대법관님도 그러셔야 하고요.
 
 61. RUI: Cuidado, senhor Prado. Este gabinete não é a Abin. Quero que me mostre.
     후이: 조심하세요, 프라두 씨. 이 집무실은 아빈이 아닙니다. 보여 주시죠.
@@ -229,7 +229,7 @@
     후이: 당신을 조사하는 그 국장이군요.
 
 69. DÉBORA: Ele mesmo, ministro. Que ironia, visse?
-    데보라: 바로 그 사람이에요, 판사님. 아이러니하죠?
+    데보라: 바로 그 사람이에요, 대법관님. 아이러니하죠?
 
 70. RUI: Ironia não é categoria jurídica, delegada.
     후이: 아이러니는 법률 범주가 아니에요, 수사관.
@@ -256,7 +256,7 @@
     후이: 당신의 침묵도 적어 두죠. 여기선 침묵도 기록에 남아요.
 
 78. DÉBORA: Ministro, tem mais. Uma pasta. "Sesmaria."
-    데보라: 판사님, 더 있습니다. 서류철 하나. "세스마리아."
+    데보라: 대법관님, 더 있습니다. 서류철 하나. "세스마리아."
 
 79. RUI: Sesmaria. A terra que o rei dava aos amigos.
     후이: 세스마리아. 왕이 친구들한테 나눠 주던 땅이죠.
@@ -282,7 +282,7 @@
 ### 절정 — 같은 집무실 — 판사의 결정
 
 86. HENRIQUE: Nada, ministro. Um espaço em branco.
-    엔히키: 아무것도요, 판사님. 빈칸이에요.
+    엔히키: 아무것도요, 대법관님. 빈칸이에요.
 
 87. RUI: Um espaço em branco não se denuncia, por mais que a gente queira.
     후이: 빈칸은 기소할 수 없습니다. 아무리 그러고 싶어도.
@@ -330,7 +330,7 @@
      후이: 그럼 이 법정에서 오타비우 씨는 평범한 보좌관 한 명일 뿐입니다.
 
 102. DÉBORA: Ministro, com todo o respeito. Isso é pouco.
-     데보라: 판사님, 외람되지만. 그건 너무 적어요.
+     데보라: 대법관님, 외람되지만. 그건 너무 적어요.
 
 103. RUI: Seis denúncias, delegada. Um coronel. Um delegado federal. Isso é pouco?
      후이: 기소 여섯 건이에요, 수사관. 대령 하나. 연방경찰 간부 하나. 그게 적습니까?
@@ -351,13 +351,13 @@
      엔히키: 포장은 안 뜯어 봤어요. 근데 같다는 데 걸겠습니다.
 
 109. DÉBORA: "Não confie em quem te der nomes." O Renato sabia que iam queimar a fonte.
-     데보라: "이름을 건네는 자를 믿지 마라." 헤나투는 알았던 거예요. 놈들이 정보원을 노출시켜 버릴 거란 걸.
+     데보라: "이름을 주는 사람은 믿지 마." 헤나투는 알았던 거예요. 놈들이 정보원을 노출시켜 버릴 거란 걸.
 
 110. RUI: Então o senhor acha que estes seis foram... sacrificados?
      후이: 그럼 이 여섯 명이…… 희생양이라고 보는 겁니까?
 
 111. HENRIQUE: Escolhidos, ministro. Nome dado é nome escolhido.
-     엔히키: 골라진 거죠, 판사님. 주어진 이름은 골라진 이름이에요.
+     엔히키: 골라진 거죠, 대법관님. 주어진 이름은 골라진 이름이에요.
 
 112. RUI: Mas são culpados?
      후이: 하지만 죄는 있습니까?
@@ -384,13 +384,13 @@
      후이: 나 자신이요. 마흔 살 때. 대가를 알기 전에.
 
 120. DÉBORA: E o meu afastamento, ministro?
-     데보라: 그럼 제 직위해제는요, 판사님?
+     데보라: 그럼 제 직위해제는요, 대법관님?
 
 121. RUI: Suspenso a partir de hoje. Embora corra em sigilo, a edição prova a sua inocência.
      후이: 오늘부로 정지합니다. 비공개로 진행되긴 하지만, 그 편집이 수사관의 무죄를 증명하니까요.
 
 122. DÉBORA: Obrigada, ministro.
-     데보라: 감사합니다, 판사님.
+     데보라: 감사합니다, 대법관님.
 
 123. RUI: Não agradeça. A senhora vai voltar para a mesma PF. Com os mesmos colegas.
      후이: 고마워하지 마세요. 똑같은 연방경찰로 돌아가는 거예요. 똑같은 동료들한테.
@@ -457,8 +457,8 @@
 143. OTÁVIO: Mais um uísque, senador? O lago está bonito hoje.
      오타비우: 위스키 한 잔 더 하시겠습니까, 의원님? 오늘따라 호수가 아름답군요.
 
-144. AUGUSTO: Uai, pode pôr. Seis presos, Otávio. Saiu barato o trem.
-     아우구스투: 그럼, 따르게. 여섯이 잡혔구먼, 오타비우. 그 물건 싸게 먹혔어.
+144. AUGUSTO: Uai, pode pôr. Seis denunciados, Otávio. Saiu barato o trem.
+     아우구스투: 그럼, 따르게. 여섯이 기소됐구먼, 오타비우. 이번 일은 싸게 먹혔어.
 
 145. OTÁVIO: Saiu no preço, senador. Quem planta árvore não colhe a sombra.
      오타비우: 제값에 치렀습니다, 의원님. 나무 심는 자는 그늘을 누리지 못하죠.
@@ -473,7 +473,7 @@
      아우구스투: 흠. 그리고 헤나투네 농장은 우리 농장에서 20킬로미터밖에 안 떨어졌지.
 
 149. AUGUSTO: E o Farol?
-     아우구스투: 그럼 등대는?
+     아우구스투: 그럼 파롤은?
 
 150. OTÁVIO: Morreu. Viva a Sesmaria.
      오타비우: 죽었습니다. 세스마리아 만세.
