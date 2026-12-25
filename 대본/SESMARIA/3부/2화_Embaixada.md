@@ -457,7 +457,7 @@
      엔히키: 난다, 연결돼 있지? 간격 확인해 줘.
 
 144. NANDA: (lendo) "Pulso às 01h04, 01h08, 01h12. Coordenada com seis casas. Arredondando o segundo." Tio, é ele.
-     난다: (읽으며) "펄스 01시 04분, 08분, 12분. 좌표 소수점 여섯 자리. 초 반올림." 삼촌, 그거야.
+     난다: (읽으며) "펄스 01시 04분, 08분, 12분. 좌표 소수점 여섯 자리. 초 반올림." 아저씨, 그거야.
 
 145. HENRIQUE: Quatro minutos.
      엔히키: 4분.
@@ -469,13 +469,13 @@
      엔히키: 파롤의 간격이야. 놈들이 엘레나를 쫓고 있어.
 
 148. NANDA: Pior, tio. O mesmo sinal pegou um segundo aparelho no bar. Às dez e quinze.
-     난다: 더 나빠, 삼촌. 같은 신호가 10시 15분에 그 바에서 기기 하나를 더 잡았어.
+     난다: 더 나빠, 아저씨. 같은 신호가 10시 15분에 그 바에서 기기 하나를 더 잡았어.
 
 149. HENRIQUE: Eu deixei o meu no carro.
      엔히키: 난 내 거 차에 두고 왔는데.
 
 150. NANDA: Não era o seu. Chip americano. O gringo estava lá. Na mesa ao lado.
-     난다: 삼촌 거 아니야. 미국 유심이야. 그 외국인이 거기 있었어. 바로 옆 테이블에.
+     난다: 아저씨 거 아니야. 미국 유심이야. 그 외국인이 거기 있었어. 바로 옆 테이블에.
 
 ---
 

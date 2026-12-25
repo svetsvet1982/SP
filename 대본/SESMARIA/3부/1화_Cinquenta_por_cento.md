@@ -403,7 +403,7 @@
 ### 마무리 — 밤 10시, Capão Redondo, Nanda의 방
 
 126. NANDA: Tio, cê aparece aqui de madrugada com pen drive de gringo, como se fosse a coisa mais normal do mundo?
-     난다: 삼촌, 새벽에 외국인 USB 들고 나타나서는 세상에서 제일 평범한 일인 척하는 거야?
+     난다: 아저씨, 새벽에 외국인 USB 들고 나타나서는 세상에서 제일 평범한 일인 척하는 거야?
 
 127. HENRIQUE: São dez da noite, Nanda.
      엔히키: 밤 10시야, 난다.
@@ -433,7 +433,7 @@
      엔히키: 아니면 급한 사람이거나. 좌표는?
 
 136. NANDA: Seis casas decimais. Um ping a cada quatro minutos. Cê já viu isso antes, eu sei.
-     난다: 소수점 여섯 자리. 4분마다 핑 한 번. 삼촌 이거 전에 본 적 있잖아. 다 알아.
+     난다: 소수점 여섯 자리. 4분마다 핑 한 번. 아저씨 이거 전에 본 적 있잖아. 다 알아.
 
 137. HENRIQUE: No pen drive do Renato.
      엔히키: 헤나투의 USB에서.
@@ -463,7 +463,7 @@
      엔히키: "고객: 외부." 놈들이 팔고 있어.
 
 146. NANDA: Tem mais uma coisa, tio. A data da exportação.
-     난다: 하나 더 있어, 삼촌. 내보낸 날짜.
+     난다: 하나 더 있어, 아저씨. 내보낸 날짜.
 
 147. HENRIQUE: Quando?
      엔히키: 언제?
@@ -475,7 +475,7 @@
      엔히키: 4월에 다들 파롤은 죽었다고 맹세했지.
 
 150. NANDA: Morreu não, tio. Ele só arrumou um cliente gringo.
-     난다: 안 죽었어, 삼촌. 외국인 고객을 하나 잡았을 뿐이야.
+     난다: 안 죽었어, 아저씨. 외국인 고객을 하나 잡았을 뿐이야.
 
 ---
 

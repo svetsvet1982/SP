@@ -4,15 +4,15 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 12화 · 서사 기능: 2부 결산 · 대가
-> - 배경: 2025년 7월 · Lapa, 연방경찰 유치장 정문(월요일 새벽 6시) → Mooca, Dona Keiko의 부엌(같은 날 오전 8시) → Higienópolis, Marcela의 아파트 현관(오후 5시) → Débora의 차 안, Marginal Tietê(밤 9시) → 같은 차 안, Otávio의 전화(밤 9시 30분) → Ibirapuera 공원, 호숫가 벤치(일요일 오전 7시)
-> - 등장인물: Marcela, Henrique, Nanda(전화), Âncora(TV 앵커), Keiko, Bia, Débora, Otávio(전화), Jack
+> - 배경: 2025년 6월 30일~7월 6일(7월 9일 관세 발표 직전) · Lapa, 연방경찰 유치장 정문(월요일 새벽 6시) → Mooca, Dona Keiko의 부엌(같은 날 오전 8시) → Higienópolis, Marcela의 아파트 현관(오후 5시) → Débora의 차 안, Marginal Tietê(밤 9시) → 같은 차 안, Otávio의 전화(밤 9시 30분) → Ibirapuera 공원, 호숫가 벤치(일요일 오전 7시)
+> - 등장인물: Marcela, Henrique, Nanda(전화), Âncora(TV 앵커), Dona Keiko, Bia, Débora, Otávio(전화), Jack
 > - 반영 현안: P4 (INSS 무단 공제 환급) · P5 (「Faria Lima」 수사의 여파) · P3 (STF 봉인된 사법거래) · P6 예고 (미국 관세)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내 · 화 평균 9단어 이상(낭독 턴은 30단어 이내, 예외 3회: 16·17·149번 턴).
 > - 문법 초점: futuro do subjuntivo (se a OAB deixar, se for preciso, se você aceitar, quando eu votar), condicional (seria bom, preferiria, gostaria), imperfeito/mais-que-perfeito do subjuntivo (se eu soubesse, teria rezado; como se tivesse comido; antes que a gente chegasse), presente do subjuntivo (mesmo que seja, por mais que eu ponha)
 > - 핵심 어휘: doleiro, laranja, lavagem de dinheiro, delação premiada, offshore, sonegação, operador financeiro · 1부 어휘 재등장: araponga, vazar/vazamento, sigilo
 > - 이번 화의 복선 설치: F6 Jack의 명함(뒷면 숫자 7 → 3부 11화) · 「No meu país, laranja é suco. No seu, é pessoa.」(→3부 1화 관세) · Bia 「Eu vou votar pela primeira vez」(→5부 12화) · Otávio 「Rosto queimado não volta pro campo」(→3부 1화 실직)
-> - 이번 화의 복선 회수: 11화 로비 카메라 「놀란 얼굴」 → 유출 사진의 출처 · 10화 STF 인가 봉인 · 10화 Lourenço의 Marcela 진술 · 3화 월 42헤알 · Dona Keiko의 재봉가위(F2, 언급) · 「Quem paga a conta?」 — 이번엔 Jack이 답한다
+> - 이번 화의 복선 회수: 11화 로비 카메라 「놀란 얼굴」 → 유출 사진의 출처 · 10화 STF 인가 봉인 · 10화 Lourenço의 Marcela 진술 · 3화 월 42헤알 · Dona Keiko의 재봉틀(어린 Henrique의 거짓말, 언급) · 「Quem paga a conta?」 — 이번엔 Jack이 답한다
 
 ---
 
@@ -29,8 +29,8 @@
 03. MARCELA: Ia sim. Você levanta o ombro esquerdo antes. Doze anos, Henrique.
     마르셀라: 그러려고 했잖아. 당신은 안기 전에 왼쪽 어깨를 들어. 12년이야, 엔히키.
 
-04. HENRIQUE: Como você saiu? A temporária vencia hoje às oito, e ninguém me avisou de nada.
-    엔히키: 어떻게 나왔어? 임시 구금은 오늘 여덟 시에 끝날 예정이었는데, 아무도 나한테 안 알려 줬어.
+04. HENRIQUE: Como você saiu? A temporária prorrogada vencia hoje às oito, e ninguém me avisou de nada.
+    엔히키: 어떻게 나왔어? 연장된 임시 구금은 오늘 여덟 시에 끝날 예정이었는데, 아무도 나한테 안 알려 줬어.
 
 05. MARCELA: O Supremo homologou a delação premiada ontem à noite, sob sigilo, antes que vazasse.
     마르셀라: 대법원이 어젯밤에 사법거래를 승인했어. 유출되기 전에, 비공개로.
@@ -63,7 +63,7 @@
     엔히키: 난다? 아침 여섯 시야.
 
 15. NANDA: Mano, liga a televisão. Qualquer canal. Você é manchete.
-    난다: 야, TV 켜. 아무 채널이나. 너 헤드라인이야.
+    난다: 와, TV 켜. 아무 채널이나. 아저씨 헤드라인이야.
 
 ### 장면 1 — Mooca, Dona Keiko의 부엌, 오전 8시
 
@@ -71,7 +71,7 @@
     앵커: (영상) "단독: 파리아 리마에 잠입한 전직 아빈 요원. 그가 연소 작전의 핵심 증인입니다."
 
 17. ÂNCORA: (vídeo) "Henrique Sakamoto Prado, quarenta e seis anos, morador da Mooca. Nos bastidores, já o chamam de «Araponga de Faria Lima»."
-    앵커: (영상) "엔히키 사카모투 프라두, 46세, 모오카 거주. 업계에선 벌써 그를 「파리아 리마의 정보원」이라 부릅니다."
+    앵커: (영상) "엔히키 사카모투 프라두, 46세, 모오카 거주. 업계에선 벌써 그를 「파리아 리마의 첩보원」이라 부릅니다."
 
 18. DONA KEIKO: Ara...
     도나 케이코: 아라……
@@ -154,7 +154,7 @@
 44. DONA KEIKO: Nossa... Ara, ara. Devolveram.
     도나 케이코: 세상에…… 아라, 아라. 돌려줬네.
 
-45. HENRIQUE: Foi a senhora e mais quatrocentos e doze mil pessoas que nunca assinaram nada.
+45. HENRIQUE: Foram a senhora e mais quatrocentos e doze mil pessoas que nunca assinaram nada.
     엔히키: 엄마랑, 아무것도 서명한 적 없는 41만 2천 명이요.
 
 46. DONA KEIKO: A dona Zélia também? E o seu Osvaldo?
@@ -213,7 +213,7 @@
 63. HENRIQUE: Tudo bem. Na porta.
     엔히키: 알았어. 문 앞에서.
 
-64. BIA: O influencer da GolBet foi preso por lavagem. O Kaio chorou na aula. De alívio.
+64. BIA: O influencer da GolBet foi preso por lavagem de dinheiro. O Kaio chorou na aula. De alívio.
     비아: 골벳 인플루언서가 돈세탁으로 체포됐어. 카이우는 수업 중에 울었어. 안도해서.
 
 65. HENRIQUE: E você?
@@ -255,8 +255,8 @@
 77. HENRIQUE: Bia...
     엔히키: 비아……
 
-78. BIA: Em março eu faço dezoito. Ano que vem eu voto pela primeira vez.
-    비아: 3월이면 열여덟이야. 내년에 처음으로 투표해.
+78. BIA: Ano que vem, em julho, eu faço dezoito. Em outubro, voto pela primeira vez.
+    비아: 내년 7월이면 열여덟이야. 10월엔 처음으로 투표하고.
 
 79. HENRIQUE: Eu sei. Eu já marquei no calendário, caso você me deixe ir junto.
     엔히키: 알아. 달력에 벌써 표시해 놨어. 같이 가게 해 준다면.
@@ -311,13 +311,13 @@
 95. HENRIQUE: Eu não sei. Eu calculo, igual ao Lourenço, que era operador financeiro e sabia tudo.
     엔히키: 몰라요. 계산하는 거죠. 모든 걸 알던 자금책 로렌수처럼.
 
-96. DÉBORA: A operação foi um sucesso, Henrique. Quarenta e uma prisões. Um bilhão bloqueado.
+96. DÉBORA: A operação foi um sucesso, Henrique. Quarenta e uma prisões. Mais de um bilhão bloqueado.
     데보라: 작전은 성공했어요, 엔히키. 체포 41명. 10억 넘게 동결.
 
 97. HENRIQUE: E a Sesmaria Capital? Saiu com alguma acusação, pelo menos sonegação?
     엔히키: 세스마리아 캐피털은요? 혐의 하나라도 나왔어요? 탈세라도?
 
-98. DÉBORA: Nenhuma acusação. A perícia do caderno em branco deu nada. Era papel novo.
+98. DÉBORA: Nenhuma acusação. A perícia do caderno em branco não deu nada. Era papel novo.
     데보라: 혐의 없음. 빈 공책 감식 결과도 아무것도 없었어요. 새 종이였어요.
 
 99. HENRIQUE: Papel novo. Ela trocou o caderno antes que a gente chegasse.
@@ -357,7 +357,7 @@
      오타비우: 늘 말했잖니. 아빈에선 무엇보다 먼저 배우는 규칙이 하나 있어.
 
 111. HENRIQUE: Rosto queimado não volta pro campo.
-     엔히키: 얼굴 탄 요원은 현장에 못 돌아간다.
+     엔히키: 얼굴 팔린 요원은 현장에 못 돌아간다.
 
 112. OTÁVIO: Você lembra. Que bom. A memória é o último patrimônio de um velho.
      오타비우: 기억하는구나. 다행이다. 기억은 늙은이의 마지막 재산이지.
@@ -381,7 +381,7 @@
      오타비우: ……
 
 119. HENRIQUE: O senhor ficou quieto, doutor. O senhor me ensinou o que isso quer dizer.
-     엔히키: 조용해지셨네요, 국장님. 그게 무슨 뜻인지 국장님이 가르쳐 주셨죠.
+     엔히키: 조용해지셨네요, 박사님. 그게 무슨 뜻인지 박사님이 가르쳐 주셨죠.
 
 120. OTÁVIO: Eu te ensinei também a não morder a mão que oferece pão, mesmo que ela esteja suja.
      오타비우: 손이 더럽더라도, 빵을 주는 손은 물지 말라는 것도 가르쳤지.
@@ -395,8 +395,8 @@
 123. HENRIQUE: O senhor conheceu o meu pai?
      엔히키: 우리 아버지를 아셨어요?
 
-124. OTÁVIO: Li a ficha dele, meu filho. Em 1980. Quarenta e um dias.
-     오타비우: 그 사람 기록을 읽었지, 얘야. 1980년에. 41일.
+124. OTÁVIO: Li a ficha dele, meu filho. A de oitenta. Quarenta e um dias.
+     오타비우: 그 사람 기록을 읽었지, 얘야. 80년 거. 41일.
 
 125. OTÁVIO: Dinheiro não dorme. Nem quem conta. Boa noite, Henrique.
      오타비우: 돈은 잠들지 않아. 세는 사람도. 잘 자라, 엔히키.
@@ -415,7 +415,7 @@
 129. HENRIQUE: O senhor fala bem português.
      엔히키: 포르투갈어 잘하시네요.
 
-130. JACK: Falo corretamente. Bem é outra coisa. Minha esposa diz que eu falo "como um manual".
+130. JACK: Falo corretamente. Bem é outra coisa. Minha esposa diz que eu falo «como um manual».
      잭: 정확하게 하죠. 잘하는 건 다른 문제고요. 아내는 제가 '설명서처럼' 말한대요.
 
 131. HENRIQUE: E de onde é o manual?
@@ -473,7 +473,7 @@
      잭: 계산하는 사람이죠.
 
 149. HENRIQUE: (lendo) "Jack Halvorsen. Adido comercial. Embaixada dos Estados Unidos." E atrás, à caneta... um sete.
-     엔히키: (읽으며) "잭 핼버슨. 상무관. 미국 대사관." 그리고 뒷면엔 펜으로…… 숫자 7.
+     엔히키: (읽으며) "잭 할보르센. 상무관. 미국 대사관." 그리고 뒷면엔 펜으로…… 숫자 7.
 
 150. JACK: Guarde o sete, senhor Sakamoto. Em agosto, ele vai valer mais que o real.
      잭: 그 7은 간직하세요, 사카모투 씨. 8월이면 헤알화보다 값이 더 나갈 겁니다.

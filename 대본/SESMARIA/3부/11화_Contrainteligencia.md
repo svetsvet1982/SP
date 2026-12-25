@@ -29,13 +29,13 @@
     마르셀라: 판사가 창피해한 거야. 범죄보다 먼저 들어온 신고라니, 난 처음 봤어.
 
 04. NANDA: Cadê o tio? Ele disse que viria me buscar assim que eu saísse.
-    난다: 삼촌은요? 내가 나오자마자 데리러 온다고 했는데.
+    난다: 아저씨은요? 내가 나오자마자 데리러 온다고 했는데.
 
 05. MARCELA: O Henrique está em Brasília, Fernanda.
     마르셀라: 엔히키는 브라질리아에 있어, 페르난다.
 
 06. NANDA: Ainda? O julgamento foi anteontem. Por que ele e o Tatu ficariam lá tanto tempo?
-    난다: 아직도요? 재판은 그저께였잖아요. 삼촌이랑 타투가 왜 그렇게 오래 남아 있겠어요?
+    난다: 아직도요? 재판은 그저께였잖아요. 아저씨이랑 타투가 왜 그렇게 오래 남아 있겠어요?
 
 07. MARCELA: ...
     마르셀라: ……
@@ -67,7 +67,7 @@
 ### 장면 1 — Ceilândia, Tatu의 집 거실, 밤 11시
 
 16. NANDA: Tio. Cê não chorou ainda, né?
-    난다: 삼촌. 아직 안 울었지?
+    난다: 아저씨. 아직 안 울었지?
 
 17. HENRIQUE: Ainda não. Primeiro o trabalho, depois o resto.
     엔히키: 아직. 일 먼저, 나머진 그다음.
@@ -115,7 +115,7 @@
     엔히키: 세하 도우라다 광상의 가짜 보고서. 희토류 숫자 두 개를 다르게.
 
 32. NANDA: Versão A pro gringo. Versão B pra chinesa. Lê o que cê escreveu.
-    난다: A 버전은 미국 놈, B 버전은 중국 여자. 삼촌이 쓴 거 읽어 봐.
+    난다: A 버전은 미국 놈, B 버전은 중국 여자. 아저씨이 쓴 거 읽어 봐.
 
 33. HENRIQUE: (lendo) "Versão A: teor de dois vírgula um por cento. Disprósio concentrado no Lote Norte, junto à barragem. Amostras coletadas em junho."
     엔히키: (낭독) "A 버전: 함량 2.1퍼센트. 디스프로슘은 댐 옆 북쪽 구획에 집중. 6월 채취 시료."
@@ -139,7 +139,7 @@
     엔히키: 아무도 그걸 못 볼까? 훈련받은 요원도?
 
 40. NANDA: Ninguém lê espaço, tio, nem revisor. Só máquina, e eu, que sou quase máquina.
-    난다: 띄어쓰기는 아무도 안 읽어, 삼촌, 교정자도. 기계만 읽지. 그리고 거의 기계인 나.
+    난다: 띄어쓰기는 아무도 안 읽어, 아저씨, 교정자도. 기계만 읽지. 그리고 거의 기계인 나.
 
 41. HENRIQUE: Ótimo. E a Tereza? O nome dela não pode aparecer, senão ela sofreria retaliação.
     엔히키: 좋아. 테레자는? 그 사람 이름은 나오면 안 돼, 안 그러면 보복당할 거야.
@@ -157,7 +157,7 @@
     엔히키: 난다.
 
 46. NANDA: Tô brincando, tio. Deixa eu brincar, senão eu choro, e aí ninguém trabalha.
-    난다: 농담이야, 삼촌. 농담하게 둬. 안 그러면 울 거고, 그럼 아무도 일 못 해.
+    난다: 농담이야, 아저씨. 농담하게 둬. 안 그러면 울 거고, 그럼 아무도 일 못 해.
 
 47. HENRIQUE: Brinca. Se o Tatu ouvisse, ia rir.
     엔히키: 해. 타투가 들었으면 웃었을 거야.
@@ -281,7 +281,7 @@
 ### 절정 — 이틀 후 밤, Tatu의 집 거실
 
 86. NANDA: Tio. Acorda. Apareceu. Os dois.
-    난다: 삼촌. 일어나. 나왔어. 둘 다.
+    난다: 아저씨. 일어나. 나왔어. 둘 다.
 
 87. HENRIQUE: Os dois? Em quarenta e oito horas? Eu achava que demoraria semanas.
     엔히키: 둘 다? 48시간 만에? 몇 주는 걸릴 줄 알았는데.
@@ -305,13 +305,13 @@
     엔히키: 워싱턴 어디?
 
 94. NANDA: No escritório de lobby, aquele da K Street, onde trabalha o teu amigo Rodrigo.
-    난다: 로비 사무실. 삼촌 친구 호드리구가 일하는 K 스트리트 거기.
+    난다: 로비 사무실. 아저씨 친구 호드리구가 일하는 K 스트리트 거기.
 
 95. HENRIQUE: Então a Lin vendeu também? Seria como se os dois vendessem um pro outro.
     엔히키: 그럼 린도 팔았어? 그럼 둘이 서로한테 판 셈이잖아.
 
 96. NANDA: Não, tio. É aí que fica bonito. Olha os metadados das duas versões.
-    난다: 아니, 삼촌. 여기서부터 멋있어져. 두 버전 메타데이터 봐.
+    난다: 아니, 아저씨. 여기서부터 멋있어져. 두 버전 메타데이터 봐.
 
 97. HENRIQUE: Lê.
     엔히키: 읽어.
@@ -403,13 +403,13 @@
 ### 마무리 — 같은 밤, Tatu의 집 현관
 
 126. NANDA: Tio. Cê tem certeza de que é ele? O "O. L. Vaz"?
-     난다: 삼촌. 진짜 그 사람이야? "O. L. 바스"?
+     난다: 아저씨. 진짜 그 사람이야? "O. L. 바스"?
 
 127. HENRIQUE: Otávio Lacerda Vaz, meu professor, que me ensinou a armadilha do canário.
      엔히키: 오타비우 라세르다 바스. 카나리아 함정을 나한테 가르친 내 스승.
 
 128. NANDA: Então ele saberia que cê fez isso, desde o começo.
-     난다: 그럼 삼촌이 이거 한 걸 그 사람은 처음부터 알았겠네.
+     난다: 그럼 아저씨이 이거 한 걸 그 사람은 처음부터 알았겠네.
 
 129. HENRIQUE: Sabe desde o primeiro relatório, porque professor reconhece a letra do aluno.
      엔히키: 첫 보고서 때부터 알고 있어. 스승은 제자 글씨를 알아보니까.
@@ -433,7 +433,7 @@
      엔히키: 딱 내가 생각한 그대로야. 다만 이제 서명된 문서가 있지.
 
 136. NANDA: Tio, a campainha. Onze e meia da noite.
-     난다: 삼촌, 초인종. 밤 11시 반이야.
+     난다: 아저씨, 초인종. 밤 11시 반이야.
 
 137. HENRIQUE: A vizinha do pudim?
      엔히키: 푸딩 아주머니?
@@ -454,7 +454,7 @@
      엔히키: 대문까지 계단 열일곱. 열여섯. 열다섯.
 
 143. NANDA: Tio, quem é?
-     난다: 삼촌, 누구야?
+     난다: 아저씨, 누구야?
 
 144. OTÁVIO: Boa noite, Henrique. Eu não vim armado. Nem acompanhado.
      오타비우: 잘 있었나, 엔히키. 무기도 없이 왔네. 일행도 없이.

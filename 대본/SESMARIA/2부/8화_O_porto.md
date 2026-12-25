@@ -35,7 +35,7 @@
 05. HENRIQUE: Morto há quatro dias e o crachá ainda vivo. Se fosse descuido, eu não ligaria.
     엔히키: 죽은 지 나흘인데 출입증은 아직 살아 있다. 단순 실수라면 신경 안 쓰겠지만.
 
-06. LUÍSA: Tu queria esperar a delegada? Quando ela conseguir o mandado, o navio já terá saído.
+06. LUÍSA: Tu queria esperar a delegada? Quando ela conseguir o mandado, o navio já vai ter saído.
     루이자: 수사관님을 기다리고 싶었어? 영장 받을 때쯤이면 배는 이미 떠났을 거야.
 
 07. HENRIQUE: A Vitória sabe da Débora, Luísa. Se ela sabe disso, sabe de tudo.
@@ -63,7 +63,7 @@
     이반: 봉인 완료.
 
 15. HENRIQUE: Eu conheço essa voz. Ivan.
-    엔히키: 이 목소리 알아. 이반이야.
+    엔히키: 이 목소리 알아요. 이반이에요.
 
 ### 장면 1 — 냉동 컨테이너 내부, 자정
 
@@ -71,19 +71,19 @@
     루이자: 열어! 문 열라고, 이 개자식아!
 
 17. HENRIQUE: Ele já foi. Economiza o ar, Luísa.
-    엔히키: 벌써 갔어. 공기 아껴, 루이자.
+    엔히키: 벌써 갔어요. 공기 아껴요, 루이자.
 
 18. LUÍSA: Que ar? Não tem ar aqui dentro.
     루이자: 무슨 공기? 여기 공기가 없잖아.
 
-19. HENRIQUE: Tem. Por enquanto. Liga a lanterna do celular. Só a tua.
-    엔히키: 있어. 아직은. 휴대폰 손전등 켜. 네 것만.
+19. HENRIQUE: Tem. Por enquanto. Liga a lanterna do celular. Só a sua.
+    엔히키: 있어요. 아직은. 휴대폰 손전등 켜요. 당신 것만.
 
 20. LUÍSA: Sem sinal. Nem uma barrinha.
     루이자: 신호가 없어. 한 칸도.
 
 21. HENRIQUE: É uma caixa de aço. Nenhum sinal entra. Nenhum sai.
-    엔히키: 강철 상자니까. 신호는 하나도 못 들어오고 못 나가.
+    엔히키: 강철 상자니까요. 신호는 하나도 못 들어오고 못 나가요.
 
 22. LUÍSA: E o rádio do Tatu?
     루이자: 타투 무전기는?
@@ -113,13 +113,13 @@
     루이자: 그걸 그렇게 침착하게 말하냐. 바, 진짜 싫다 너.
 
 31. HENRIQUE: Pode odiar. Mas respira devagar. Conta comigo. Um. Dois. Três.
-    엔히키: 싫어해도 돼. 근데 천천히 숨 쉬어. 나랑 같이 세. 하나. 둘. 셋.
+    엔히키: 싫어해도 돼요. 근데 천천히 숨 쉬어요. 나랑 같이 세요. 하나. 둘. 셋.
 
 32. LUÍSA: Tu conta tudo. Degrau, contêiner, respiração.
     루이자: 넌 뭐든지 세더라. 계단, 컨테이너, 숨.
 
 33. HENRIQUE: Quem conta não entra em pânico. Quatro. Cinco.
-    엔히키: 세는 사람은 패닉에 안 빠져. 넷. 다섯.
+    엔히키: 세는 사람은 패닉에 안 빠져요. 넷. 다섯.
 
 34. LUÍSA: O que tem nessas caixas?
     루이자: 이 상자들엔 뭐가 들었어?
@@ -130,7 +130,7 @@
 36. LUÍSA: E aí?
     루이자: 그래서?
 
-37. HENRIQUE: Ração. De verdade. Vinte caixas de ração, de uma exportadora que parece de fachada.
+37. HENRIQUE: Ração. De verdade. Vinte caixas de ração, de uma exportadora que parece empresa de fachada.
     엔히키: 사료예요. 진짜로. 사료 스무 상자. 유령회사 같은 수출업체 거고요.
 
 38. LUÍSA: Meu amigo morreu por causa de ração de cachorro?
@@ -143,7 +143,7 @@
     루이자: 뒤에? 벽이잖아.
 
 41. HENRIQUE: É uma parede falsa. Bate. Escuta o som.
-    엔히키: 가짜 벽이야. 두드려 봐. 소리 들어 봐.
+    엔히키: 가짜 벽이에요. 두드려 봐요. 소리 들어 봐요.
 
 42. LUÍSA: Oco.
     루이자: 비었네.
@@ -154,14 +154,14 @@
 44. LUÍSA: Tem uma caixa de metal aqui. Com cadeado.
     루이자: 여기 금속 상자 있어. 자물쇠 달린.
 
-45. HENRIQUE: Me dá a tua presilha de cabelo.
-    엔히키: 네 머리핀 줘 봐.
+45. HENRIQUE: Me dá a sua presilha de cabelo.
+    엔히키: 머리핀 좀 줘 봐요.
 
 46. LUÍSA: Tu vai abrir um cadeado com presilha? Isso é filme.
     루이자: 머리핀으로 자물쇠를 연다고? 그건 영화잖아.
 
 47. HENRIQUE: Cadeado chinês de vinte reais. Isso é Brasil.
-    엔히키: 20헤알짜리 중국산 자물쇠야. 이건 브라질이고.
+    엔히키: 20헤알짜리 중국산 자물쇠예요. 이건 브라질이고요.
 
 48. LUÍSA: ...
     루이자: ……
@@ -207,8 +207,8 @@
 61. NANDA: O Brasil, Tatu. O Brasil inteiro é admin, admin, e ninguém troca a senha.
     난다: 브라질이잖아, 타투. 브라질 전체가 admin, admin이야. 아무도 비번을 안 바꿔.
 
-62. NANDA: Achei. TGHU. Foi movido há dez minutos. Pilha de embarque, berço três.
-    난다: 찾았다. TGHU. 10분 전에 옮겨졌어. 선적 대기 적치장, 3번 선석.
+62. NANDA: Achei. TGHU. Entrou na fila de embarque há dez minutos. Berço três.
+    난다: 찾았다. TGHU. 10분 전에 선적 대기열에 올라갔어. 3번 선석.
 
 63. TATU: Embarque? Pra onde?
     타투: 선적? 어디로?
@@ -220,7 +220,7 @@
     타투: 4시. 세 시간 조금 넘게 남았어. 늦기 전에 수사관님한테 전화해.
 
 66. DÉBORA: Tatu? É meia-noite e meia. Fala rápido.
-    데보라: 타투? 자정 반이에요. 빨리 말해요.
+    데보라: 타투? 밤 12시 반이에요. 빨리 말해요.
 
 67. TATU: Os dois estão trancados num contêiner que embarca às quatro, delegada. Foi o Ivan.
     타투: 둘이 4시에 선적되는 컨테이너에 갇혀 있습니다, 수사관님. 이반 짓이에요.
@@ -262,13 +262,13 @@
     타투: 리베이루 하사. 통신병과. 브라질리아. 1989년.
 
 80. ZÉ: O senhor quer o quê, sargento? Fala logo, antes que o supervisor apareça.
-    제: 원하는 게 뭡니까, 중사님? 감독 오기 전에 빨리 말해요.
+    제: 원하는 게 뭡니까, 하사님? 감독 오기 전에 빨리 말해요.
 
-81. TATU: Que o contêiner TGHU desça da pilha antes das quatro. Que ninguém fique sabendo.
-    타투: TGHU 컨테이너를 4시 전에 더미에서 내려 주게. 아무도 모르게.
+81. TATU: Que o contêiner TGHU saia da fila antes das quatro. Que ninguém fique sabendo.
+    타투: TGHU 컨테이너를 4시 전에 대기열에서 빼 주게. 아무도 모르게.
 
 82. ZÉ: Isso é meu emprego, sargento. Tem gente pesada nessa carga, gente que paga propina pra não ser vista.
-    제: 이건 제 밥줄이에요, 중사님. 이 화물엔 거물들이 걸려 있어요. 안 보이려고 뇌물 먹이는 사람들요.
+    제: 이건 제 밥줄이에요, 하사님. 이 화물엔 거물들이 걸려 있어요. 안 보이려고 뇌물 먹이는 사람들요.
 
 83. TATU: Tem duas pessoas vivas dentro dela. Por enquanto. Se fosse seu irmão, você faria o quê?
     타투: 그 안에 살아 있는 사람이 둘 있네. 아직은. 자네 형제라면 어떻게 하겠나?
@@ -285,31 +285,31 @@
     루이자: 머리가 아파.
 
 87. HENRIQUE: É o gás carbônico. Fala menos. Respira pelo nariz.
-    엔히키: 이산화탄소 때문이야. 말 줄여. 코로 숨 쉬어.
+    엔히키: 이산화탄소 때문이에요. 말 줄여요. 코로 숨 쉬어요.
 
 88. LUÍSA: Se eu falar menos, eu enlouqueço. Me deixa falar.
     루이자: 말 줄이면 미쳐 버릴 거야. 말하게 해 줘.
 
 89. HENRIQUE: Então fala baixo.
-    엔히키: 그럼 작게 말해.
+    엔히키: 그럼 작게 말해요.
 
 90. LUÍSA: Tu me usou em Brasília, com aquela lista que tu me deu pela metade.
     루이자: 브라질리아에서 나 이용했잖아. 반쪽짜리 명단 주고.
 
 91. HENRIQUE: Eu te dei uma parte da verdade.
-    엔히키: 진실의 일부를 줬지.
+    엔히키: 진실의 일부를 줬죠.
 
 92. LUÍSA: Uma parte é uma mentira bem-educada, Henrique.
     루이자: 일부라는 건 예의 바른 거짓말이야, 엔히키.
 
-93. HENRIQUE: Todo mundo mente um pouco, e eu não seria exceção.
+93. HENRIQUE: Todo mundo mente um pouco, e eu não sou exceção.
     엔히키: 다들 조금씩 거짓말해요. 저라고 예외는 아니죠.
 
 94. LUÍSA: Quanto? Quanto tu mente?
     루이자: 얼마나? 넌 얼마나 거짓말해?
 
 95. HENRIQUE: Menos do que você acha. Mais do que eu queria.
-    엔히키: 네 생각보단 적게. 내가 원하는 것보단 많이.
+    엔히키: 당신 생각보단 적게요. 내가 원하는 것보단 많이.
 
 96. LUÍSA: Sabe o que eu perdi na enchente? Em Porto Alegre?
     루이자: 홍수 때 내가 뭘 잃었는지 알아? 포르투알레그리에서?
@@ -321,7 +321,7 @@
     루이자: 집은 아무것도 아니야. 엄마 사진들. 한 번도 스캔 안 해 둔 거. 전부.
 
 99. HENRIQUE: Sinto muito.
-    엔히키: 정말 유감이야.
+    엔히키: 정말 유감이에요.
 
 100. LUÍSA: A água subiu até o segundo andar. Eu fiquei três dias no telhado.
      루이자: 물이 2층까지 찼어. 사흘을 지붕 위에 있었어.
@@ -351,25 +351,25 @@
      루이자: 봐. 진실의 일부. 또. 나머지는 언제 말할 건데?
 
 109. HENRIQUE: Espera. Sentiu isso? O chão mexeu.
-     엔히키: 잠깐. 느꼈어? 바닥이 움직였어.
+     엔히키: 잠깐. 느꼈어요? 바닥이 움직였어요.
 
 110. LUÍSA: A gente está subindo. Henrique, a gente está subindo!
      루이자: 우리 올라가고 있어. 엔히키, 우리 올라가고 있다고!
 
 111. HENRIQUE: Segura nas caixas. Não solta. Conta comigo. Um. Dois.
-     엔히키: 상자 잡아. 놓지 마. 나랑 같이 세. 하나. 둘.
+     엔히키: 상자 잡아요. 놓지 마요. 나랑 같이 세요. 하나. 둘.
 
 112. LUÍSA: Três. Quatro. Parou. Por que parou?
      루이자: 셋. 넷. 멈췄어. 왜 멈췄지?
 
 113. HENRIQUE: Desceu. A gente desceu. Escuta. Batidas na porta.
-     엔히키: 내려왔어. 우리 내려왔어. 들어 봐. 문 두드리는 소리.
+     엔히키: 내려왔어요. 우리 내려왔어요. 들어 봐요. 문 두드리는 소리.
 
 114. LUÍSA: Três curtas, uma longa. O que é isso?
      루이자: 짧게 셋, 길게 하나. 저게 뭐야?
 
 115. HENRIQUE: Código de quartel. É o Tatu.
-     엔히키: 부대 신호야. 타투야.
+     엔히키: 부대 신호예요. 타투예요.
 
 116. TATU: Chefe! Afasta da porta! O alicate não é de joalheria!
      타투: 대장! 문에서 떨어져요! 이 절단기 보석상용 아닙니다!
@@ -384,10 +384,10 @@
      루이자: 잠깐. 공책들. 첫 장만 읽어 봐. 빨리.
 
 120. HENRIQUE: (lendo) "Março. AAPB, três vírgula um milhões. Repasse GolBet. Emenda dois mil e vinte e quatro barra novecentos e dezessete."
-     엔히키: (읽으며) "3월. AAPB, 310만. GolBet로 이체. 2024년 의원 예산 917번."
+     엔히키: (읽으며) "3월. AAPB, 310만. 골벳으로 이체. 2024년 의원 예산 917번."
 
 121. HENRIQUE: (lendo) "Destino final: conta-bolsão PagLivre, via offshore. Aprovação: a moça."
-     엔히키: (낭독) "최종 목적지: 파그리브리 통합계좌, 역외 경유. 승인: 그 아가씨."
+     엔히키: (읽으며) "최종 목적지: 파그리브리 통합계좌, 역외 경유. 승인: 그 아가씨."
 
 122. LUÍSA: «A moça». Quem é «a moça»?
      루이자: 「그 아가씨」. 「그 아가씨」가 누구야?
@@ -412,7 +412,7 @@
 128. DÉBORA: Vida não entra no processo. Prova entra. E essa prova está contaminada.
      데보라: 목숨은 사건 기록에 안 들어가요. 증거가 들어가지. 그 증거는 오염됐고.
 
-129. LUÍSA: Contaminada? São seis cadernos de lavagem de dinheiro, com desvio de emenda e tudo!
+129. LUÍSA: Contaminada? São seis cadernos de lavagem de dinheiro, com desvio de emenda parlamentar e tudo!
      루이자: 오염됐다고요? 돈세탁 공책이 여섯 권이에요, 의원 예산 횡령까지 다 있다고요!
 
 130. DÉBORA: Sem cadeia de custódia, visse? Um bom advogado anula tudo em uma semana.
@@ -431,13 +431,13 @@
      데보라: 알아요. 차 바꿨어요. 휴대폰도. 운전기사도.
 
 135. LUÍSA: E de delegacia? Porque alguém daqui fala com ela, e tu sabe disso.
-     루이자: 경찰서는요? 여기 누군가가 그 여자랑 통하잖아. 당신도 알잖아.
+     루이자: 경찰서는요? 여기 누군가가 그 여자랑 통하잖아요. 당신도 알잖아요.
 
 136. DÉBORA: ...
      데보라: ……
 
 137. HENRIQUE: Ela não discordou, Luísa.
-     엔히키: 반박 안 하시네, 루이자.
+     엔히키: 반박 안 하시네요, 루이자.
 
 138. AGENTE: Delegada, com licença. Tem uma advogada na recepção. Pelos cadernos.
      요원: 수사관님, 실례합니다. 안내 데스크에 변호사가 와 있습니다. 공책 건으로요.

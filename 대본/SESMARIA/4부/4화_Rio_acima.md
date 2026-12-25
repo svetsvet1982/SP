@@ -138,7 +138,7 @@
     엔히키: 국립원주민재단 서류엔 원주민 땅이 18만 헥타르라고 돼 있어요.
 
 39. JANDIRA: Vocês contam a terra em hectare. A gente conta em avós.
-    잔지라: 당신들은 땅을 헥타르로 세죠. 우린 조상으로 세요.
+    잔지라: 당신들은 땅을 헥타르로 세죠. 우리는 할머니들로 세죠.
 
 40. HENRIQUE: Em avós? Como assim?
     엔히키: 조상으로요? 무슨 뜻이죠?

@@ -81,7 +81,7 @@
     데보라: 앉아요, 발테르 씨. 당신도 내 명단에 있어요. 진짜 명단에.
 
 20. TATU: Positivo. Eu mereço.
-    타투: 긍정. 그럴 만하죠.
+    타투: 맞습니다. 그럴 만하죠.
 
 21. HENRIQUE: Débora. Eu não vazei a lista.
     엔히키: 데보라. 전 명단 안 흘렸어요.

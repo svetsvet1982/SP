@@ -422,7 +422,7 @@
      엔히키: 아기아르 소령, 코넥타 술, 그 전화 호텔. 전부 캐 와.
 
 132. TATU: Positivo, chefe. Positivo.
-     타투: 긍정, 대장. 긍정.
+     타투: 알겠습니다, 대장. 알겠습니다.
 
 133. HENRIQUE: Domingo você fala com a Débora, comigo do lado, antes que alguém queime a fonte.
      엔히키: 일요일엔 내가 옆에 있을 테니 데보라랑 얘기해. 누가 정보원을 노출시키기 전에.
@@ -452,7 +452,7 @@
      엔히키: 됐어. 내가 낼게.
 
 142. TATU: Negativo. Hoje quem paga a conta sou eu. Pelo menos isso.
-     타투: 부정. 오늘 계산은 내가 해요. 이거라도.
+     타투: 아니요. 오늘 계산은 내가 해요. 이거라도.
 
 143. HENRIQUE: Vai. Eu te espero aqui fora.
      엔히키: 가. 밖에서 기다릴게.

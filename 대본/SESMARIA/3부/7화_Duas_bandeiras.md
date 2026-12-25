@@ -20,7 +20,7 @@
 ### 도입 — Mooca, Henrique의 아파트, 새벽 5시 50분
 
 01. NANDA: Tio. Seu celular. Os dois.
-    난다: 삼촌. 휴대폰. 두 개 다.
+    난다: 아저씨. 휴대폰. 두 개 다.
 
 02. HENRIQUE: Que horas são?
     엔히키: 몇 시야?
@@ -44,7 +44,7 @@
     엔히키: 린이야. 계약서에 서명하듯 글을 쓰지.
 
 09. NANDA: Tio, dois gringos no mesmo dia? Isso é coincidência?
-    난다: 삼촌, 같은 날 외국인 둘? 이게 우연이야?
+    난다: 아저씨, 같은 날 외국인 둘? 이게 우연이야?
 
 10. HENRIQUE: Não existe coincidência com horário marcado.
     엔히키: 시간 약속까지 잡힌 우연은 없어.
@@ -281,7 +281,7 @@
 ### 절정 — Mooca, Henrique의 아파트, 저녁 7시
 
 86. NANDA: E aí, tio? Como foram os encontros românticos?
-    난다: 어땠어, 삼촌? 로맨틱한 데이트들은?
+    난다: 어땠어, 아저씨? 로맨틱한 데이트들은?
 
 87. HENRIQUE: Pega o quadro branco. A gente precisa escrever as mentiras antes que eu esqueça qual contei pra quem.
     엔히키: 화이트보드 가져와. 누구한테 뭘 말했는지 잊기 전에 거짓말을 적어 놔야 해.
@@ -323,7 +323,7 @@
     엔히키: 미국인이 오늘 아침 공원에서 이미 사본을 샀다고. 빵 사듯이.
 
 100. NANDA: Tio, cê é doido? Agora a China acha que cê virou agente duplo dos Estados Unidos.
-     난다: 삼촌, 미쳤어? 이제 중국은 삼촌이 미국 쪽 이중간첩이 됐다고 생각하잖아.
+     난다: 아저씨, 미쳤어? 이제 중국은 아저씨이 미국 쪽 이중간첩이 됐다고 생각하잖아.
 
 101. HENRIQUE: Ou acha que eu sou caro. Tudo depende do que ela fizer amanhã, quando falar com o vendedor.
      엔히키: 아니면 내가 비싸다고 생각하거나. 내일 그녀가 판매자랑 얘기할 때 뭘 하느냐에 다 달렸지.
@@ -347,7 +347,7 @@
      엔히키: 아니면 누가 몇 년 동안 보관해 온 이민 기록이랑 옛날 도청을 합친 거거나.
 
 108. NANDA: Tanto faz. Alguém tá vendendo o Brasil no varejo, tio, como se fosse camelô.
-     난다: 어쨌든 마찬가지야. 누가 노점상처럼 브라질을 소매로 팔고 있다고, 삼촌.
+     난다: 어쨌든 마찬가지야. 누가 노점상처럼 브라질을 소매로 팔고 있다고, 아저씨.
 
 109. HENRIQUE: No varejo não, no atacado. E pros dois lados, sem que nenhum dos dois perceba.
      엔히키: 소매가 아니야, 도매지. 그것도 양쪽에, 둘 다 눈치채지 못하게.
@@ -359,13 +359,13 @@
      엔히키: 후이 판사 파일엔 파롤 서명이 있었어. 우리 할머니 것에도 있는지 알고 싶어.
 
 112. NANDA: Não sei, eu não vi o arquivo dela. Mas hoje eu vi outra coisa que cê ia gostar de saber.
-     난다: 몰라, 그 파일은 못 봤어. 근데 오늘 삼촌이 알고 싶어 할 만한 다른 걸 봤어.
+     난다: 몰라, 그 파일은 못 봤어. 근데 오늘 아저씨이 알고 싶어 할 만한 다른 걸 봤어.
 
 113. HENRIQUE: O quê?
      엔히키: 뭔데?
 
 114. NANDA: Lembra do celular da Helena, do Itamaraty? Eu segui o rastro, mesmo que cê tivesse mandado parar.
-     난다: 이타마라치 엘레나 휴대폰 기억나? 삼촌이 그만하라고 했어도 내가 흔적을 따라갔어.
+     난다: 이타마라치 엘레나 휴대폰 기억나? 아저씨이 그만하라고 했어도 내가 흔적을 따라갔어.
 
 115. HENRIQUE: Até onde?
      엔히키: 어디까지?
@@ -383,7 +383,7 @@
      엔히키: 난다, 그건 연방 범죄야. 그리고 잡히면, 네 전과로는 재범이 될 거고.
 
 120. NANDA: Cê me trouxe pra quê, tio? Pra fazer bolo?
-     난다: 그럼 나 왜 데려왔어, 삼촌? 케이크 구우라고?
+     난다: 그럼 나 왜 데려왔어, 아저씨? 케이크 구우라고?
 
 121. HENRIQUE: Pra que você ficasse viva. E fora da cadeia, de preferência.
      엔히키: 네가 살아 있으라고. 가능하면 감옥 밖에서.
@@ -403,7 +403,7 @@
 ### 마무리 — 같은 곳, 밤 9시
 
 126. NANDA: Tio, a pizza chegou. Abre aí que eu tô sem roupa de gente.
-     난다: 삼촌, 피자 왔어. 문 좀 열어, 나 사람 꼴이 아니야.
+     난다: 아저씨, 피자 왔어. 문 좀 열어, 나 사람 꼴이 아니야.
 
 127. HENRIQUE: Pizzaria não manda quatro entregadores. Nanda, o HD. Agora.
      엔히키: 피자집은 배달원을 넷이나 안 보내. 난다, 하드. 지금.
@@ -436,7 +436,7 @@
      실비아 요원: (낭독) "예방 구금 및 수색 영장. 정보통신 기기 침입. 외교부 시스템. 모든 장비 압수."
 
 137. NANDA: Tio...
-     난다: 삼촌……
+     난다: 아저씨……
 
 138. HENRIQUE: Não fala nada, Nanda. Nem uma palavra sem advogado.
      엔히키: 아무 말도 하지 마, 난다. 변호사 없이는 한마디도.
@@ -463,7 +463,7 @@
      모라이스 요원: 익명 제보. 주소, 층, 시간까지 다 왔어요.
 
 146. NANDA: Tio! Liga pra alguém! Liga pra Luísa!
-     난다: 삼촌! 누구한테든 전화해! 루이자한테 전화해!
+     난다: 아저씨! 누구한테든 전화해! 루이자한테 전화해!
 
 147. HENRIQUE: Eu vou te tirar de lá, Nanda. Eu juro.
      엔히키: 내가 꺼내 줄게, 난다. 맹세해.

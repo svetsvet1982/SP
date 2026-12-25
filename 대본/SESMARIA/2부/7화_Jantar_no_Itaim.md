@@ -11,7 +11,7 @@
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내 · 화 평균 9단어 이상(낭독 턴은 30단어 이내, 예외 1회: 79번 턴).
 > - 문법 초점: futuro do subjuntivo (se ela oferecer, quando ele largar, assim que puder), condicional (seria, juraria, preferiria), imperfeito do subjuntivo (como se fosse, desde que pagasse, por mais errado que estivesse), presente do subjuntivo (antes que, embora), mais-que-perfeito composto (se eu tivesse acordado)
 > - 핵심 어휘: doleiro, laranja, compliance, offshore, empresa de fachada, caixa dois, emenda parlamentar, propina, desvio · 1부 어휘 재등장: escuta, fonte, alvo
-> - 이번 화의 복선 설치: F5 「O Brasil sempre foi das sesmarias.」(→5부 10화) · 제보자의 휴대폰 속 컨테이너 번호 TGHU 482117-3(→2부 8화) · Vitória는 Débora와의 접선을 이미 안다(→2부 11화 「완벽하게 깨끗한」 Sesmaria Capital) · Henrique 아버지의 1980년 파업 41일(→5부)
+> - 이번 화의 복선 설치: F5 「O Brasil sempre foi das sesmarias.」(→5부 10화) · 제보자의 휴대폰 속 컨테이너 번호 TGHU 482117-3(→2부 8화) · Vitória는 Débora와의 접선을 이미 안다(→2부 11화 「완벽하게 깨끗한」 Sesmaria Capital) · Henrique 아버지의 1980년 파업 · 41일 구금(→5부)
 > - 이번 화의 복선 회수: 「Ficou quieto. Isso é um sim.」(1부 1화) — 이번엔 Henrique가 쓴다 · 「Quem paga a conta?」
 
 ---
@@ -44,8 +44,8 @@
 08. HENRIQUE: A senhora dormiu essa semana, delegada?
     엔히키: 이번 주에 잠은 좀 주무셨어요, 수사관님?
 
-09. DÉBORA: Mataram a fonte da Luísa anteontem. Eu durmo quando a gente tiver alguém preso.
-    데보라: 루이자의 제보자가 그저께 살해됐어요. 누군가 잡아넣고 나면 잘 거예요.
+09. DÉBORA: Mataram a fonte da Luísa na segunda. Eu durmo quando a gente tiver alguém preso.
+    데보라: 루이자의 제보자가 월요일에 살해됐어요. 누군가 잡아넣고 나면 잘 거예요.
 
 10. HENRIQUE: O laudo saiu? O que o IML disse?
     엔히키: 부검 결과 나왔어요? 법의학연구소는 뭐래요?
@@ -53,8 +53,8 @@
 11. DÉBORA: Afogamento. Com as duas mãos amarradas. Afogamento, visse?
     데보라: 익사래요. 두 손이 묶인 채로. 익사라니, 참 나.
 
-12. HENRIQUE: Ela me chamou para jantar sozinho, uma semana depois disso. Não seria coincidência demais?
-    엔히키: 그 여자가 저를 혼자 저녁에 불렀어요. 그 일 일주일 뒤에요. 너무 공교롭지 않아요?
+12. HENRIQUE: Ela me chamou para um jantar a sós, três dias depois disso. Não seria coincidência demais?
+    엔히키: 그 여자가 저를 단둘이 저녁 먹자고 불렀어요. 그 일 사흘 뒤에요. 너무 공교롭지 않아요?
 
 13. DÉBORA: Então pergunta pouco e escuta muito. Se ela falar de dinheiro, guarda os nomes. Prova, não opinião.
     데보라: 그럼 적게 묻고 많이 들어요. 돈 얘기가 나오면 이름을 기억해 둬요. 의견 말고 증거.
@@ -115,7 +115,7 @@
 31. HENRIQUE: E as sesmarias vinham dentro das capitanias.
     엔히키: 그리고 그 영지 안에 세스마리아가 있었고요.
 
-32. VITÓRIA: Exato! O donatário dava a terra pra quem ele confiava, desde que pagasse tributo à Coroa. Sesmaria.
+32. VITÓRIA: Exato! O donatário dava a terra a pessoas de confiança, desde que pagasse tributo à Coroa. Sesmaria.
     비토리아: 맞아요! 영주는 믿는 사람한테 땅을 줬죠. 왕실에 세금만 낸다면. 그게 세스마리아.
 
 33. HENRIQUE: E quem estava na terra antes?
@@ -140,7 +140,7 @@
     엔히키: 그럼 당신은요? 직업이 뭡니까?
 
 40. VITÓRIA: Tira o «senhora», pelo amor de Deus. Eu tenho quarenta anos.
-    비토리아: 제발 「당신」 존칭 좀 빼요. 나 마흔이에요.
+    비토리아: 제발 「세뇨라」 소리 좀 빼요. 나 마흔이에요.
 
 41. HENRIQUE: Qual é a sua profissão, Vitória?
     엔히키: 직업이 뭐죠, 비토리아?
@@ -183,8 +183,8 @@
 53. NANDA: Consigo. Mas não me apressa, tá ligado? Placa molhada é bicho sensível.
     난다: 할 수 있어. 근데 재촉하지 마, 알지? 젖은 기판은 예민한 놈이야.
 
-54. LUÍSA: Ele me mandou mensagem às três da manhã. Se eu tivesse acordado, talvez estivesse vivo.
-    루이자: 새벽 세 시에 나한테 메시지를 보냈어. 내가 깨어 있었으면 살아 있을지도 몰라.
+54. LUÍSA: Ele me mandou mensagem às três da manhã. Se eu tivesse acordado, talvez ele estivesse vivo.
+    루이자: 새벽 세 시에 나한테 메시지를 보냈어. 내가 깨어 있었으면 그 사람 살아 있을지도 몰라.
 
 55. NANDA: Ninguém tem culpa de dormir, Luísa.
     난다: 잔 게 죄는 아니잖아, 루이자.
@@ -255,7 +255,7 @@
 77. NANDA: Aqui. Uma sequência de letras e números. Quatro letras, sete números.
     난다: 여기. 문자랑 숫자 조합. 문자 네 개, 숫자 일곱 개.
 
-78. LUÍSA: É código de contêiner. Ele me ensinou numa entrevista, caso um dia precisasse. Lê pra mim.
+78. LUÍSA: É código de contêiner. Ele me ensinou numa entrevista, caso um dia eu precisasse. Lê pra mim.
     루이자: 컨테이너 코드야. 언젠가 필요할지도 모른다고 인터뷰 때 가르쳐 줬어. 읽어 줘.
 
 79. NANDA: (lendo) "T-G-H-U, quatro-oito-dois-um-um-sete-três. Terminal 4. Sexta-feira. Não abrir sozinho."
@@ -335,7 +335,7 @@
 103. HENRIQUE: Atualizou como? Com fintech no lugar de donatário e laranja no lugar de colono?
      엔히키: 어떻게 업데이트했는데요? 영주 대신 핀테크, 소작인 대신 차명인으로요?
 
-104. VITÓRIA: Fintech, fundo, bet, emenda, caixa dois de campanha. A terra mudou de forma. O dono, não.
+104. VITÓRIA: Fintech, fundo, bet, emenda parlamentar, caixa dois de campanha. A terra mudou de forma. O dono, não.
      비토리아: 핀테크, 펀드, 베팅, 의원 예산, 선거 비자금. 땅은 모양을 바꿨어요. 주인은 그대로고.
 
 105. HENRIQUE: E a dona Keiko? Em que capitania ela mora?
@@ -415,7 +415,7 @@
 129. HENRIQUE: Então hoje a gente não fecha.
      엔히키: 그럼 오늘은 마무리 안 하는 걸로.
 
-130. VITÓRIA: Você é teimoso igual a seu pai. Quarenta e um dias.
+130. VITÓRIA: Você é teimoso igual ao seu pai. Quarenta e um dias.
      비토리아: 아버지 닮아서 고집 세네요. 41일.
 
 131. HENRIQUE: Eu quero três por cento. E acesso a todos os fundos, inclusive os que ficam offshore.

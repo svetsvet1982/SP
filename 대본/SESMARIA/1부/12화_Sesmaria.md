@@ -86,7 +86,7 @@
     엔히키: 천천히 내려가.
 
 22. TATU: Positivo. Tem lama no fundo. E... uma caixa de plástico.
-    타투: 긍정. 바닥에 진흙이 있어요. 그리고…… 플라스틱 상자.
+    타투: 확인. 바닥에 진흙이 있어요. 그리고…… 플라스틱 상자.
 
 23. DÉBORA: Lacrada?
     데보라: 밀봉돼 있어요?

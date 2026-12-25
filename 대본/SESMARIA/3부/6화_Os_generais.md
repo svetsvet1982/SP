@@ -323,7 +323,7 @@
     엔히키: 아직은 안 돼.
 
 100. NANDA: Como assim, "ainda não"? Tem plano de assassinato gravado, tio! O que mais você queria?
-     난다: "아직은 아니"라니? 암살 계획이 녹음돼 있다고, 삼촌! 뭘 더 바라?
+     난다: "아직은 아니"라니? 암살 계획이 녹음돼 있다고, 아저씨! 뭘 더 바라?
 
 101. HENRIQUE: Tem uma conversa gravada num canal que eles sabiam que era velho e fácil de abrir.
      엔히키: 낡고 쉽게 뚫린다는 걸 그들도 알던 채널에서 녹음된 대화가 있지.
@@ -430,7 +430,7 @@
      엔히키: 틀어.
 
 135. NANDA: Tô colocando. Prepara o coração, tio, porque não vai ser fácil.
-     난다: 튼다. 마음 단단히 먹어, 삼촌. 쉽지 않을 거야.
+     난다: 튼다. 마음 단단히 먹어, 아저씨. 쉽지 않을 거야.
 
 136. BRITO: Javali um. O velho de toga. Relator. Mineiro.
      브리투: 멧돼지 하나. 법복 입은 늙은이. 주심. 미나스 사람.
@@ -454,7 +454,7 @@
      엔히키: 받을 때까지 다시 걸어. 그리고 세 번째는, 난다?
 
 143. NANDA: Tio...
-     난다: 삼촌……
+     난다: 아저씨……
 
 144. HENRIQUE: O terceiro.
      엔히키: 세 번째.
@@ -472,7 +472,7 @@
      엔히키: 우선순위라.
 
 149. NANDA: A Luísa atendeu. Ela tá chorando, tio. Disse que acabou de receber uma foto.
-     난다: 루이자가 받았어. 울고 있어, 삼촌. 방금 사진을 하나 받았대.
+     난다: 루이자가 받았어. 울고 있어, 아저씨. 방금 사진을 하나 받았대.
 
 150. HENRIQUE: Foto de quê?
      엔히키: 무슨 사진?

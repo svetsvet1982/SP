@@ -271,7 +271,7 @@
     데보라: 알겠습니다, 국장님.
 
 83. FONSECA: "Positivo"? Isso é coisa de milico. Onde aprendeu?
-    폰세카: "포지티부"? 그건 군바리 말이잖아. 어디서 배웠어?
+    폰세카: "포지치부"? 그건 군바리 말이잖아. 어디서 배웠어?
 
 84. DÉBORA: Com um taxista. Boa noite, doutor.
     데보라: 택시기사한테요. 안녕히 가세요, 국장님.

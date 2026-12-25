@@ -414,7 +414,7 @@
      비아: 그럼 뭐? 가만히 있으라고?
 
 129. LUÍSA: Tu desmente com prova. A análise da Nanda, no Ponto Cego, publicada junto, pra que ninguém diga que é choro.
-     루이자: 증거로 반박해. 난다 분석을 퐁투 세구에 같이 올리는 거야. 아무도 징징대는 거라고 못 하게.
+     루이자: 증거로 반박해. 난다 분석을 폰투 세구에 같이 올리는 거야. 아무도 징징대는 거라고 못 하게.
 
 130. NANDA: Tô fazendo. Quadro a quadro, mana. Ninguém mexe com a minha gente.
      난다: 하고 있어. 프레임 하나하나. 아무도 내 사람은 못 건드려.

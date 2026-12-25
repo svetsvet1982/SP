@@ -4,14 +4,14 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 11화 · 서사 기능: 부 절정 · 대규모 작전
-> - 배경: 2025년 7월 · 연방경찰 상파울루 지방청 작전 지휘실 ↔ 14개 주의 현장 무전(새벽 5시 59분~) → Tatu의 택시 안 ↔ Capão Redondo, Nanda의 방(6시 05분) → Jardim Europa, Vitória의 펜트하우스(6시 30분) → Itaim Bibi, Sesmaria Capital 32층(7시 10분) → 같은 층 Henrique의 사무실(9시)
+> - 배경: 2025년 6월 말(목요일) · 연방경찰 상파울루 지방청 작전 지휘실 ↔ 14개 주의 현장 무전(새벽 5시 59분~) → Tatu의 택시 안 ↔ Capão Redondo, Nanda의 방(6시 05분) → Jardim Europa, Vitória의 펜트하우스(6시 30분) → Itaim Bibi, Sesmaria Capital 32층(7시 10분) → 같은 층 Henrique의 사무실(9시)
 > - 등장인물: Débora, Agente Costa(Paulínia 팀), Agente Lima(Vila Olímpia 팀), Agente Sousa(브라질리아 팀), Agente Rocha(Itaim 팀장), Henrique, Tatu, Nanda, Vitória, Bruno, Augusto(전화), Rafael(Sesmaria Capital 컴플라이언스 이사, 가상)
 > - 반영 현안: P5 (「Faria Lima」 수사 — 조직범죄의 연료·핀테크 침투) · P3 (Emendas Pix) · P4 (AAPB) · P14 (GolBet)
-> - 난이도: B2 (작전 어휘: mandado de busca e apreensão, bloqueio de bens, alvo, equipe, câmbio, QAP, cumprimento) · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
+> - 난이도: B2 (작전 어휘: mandado de busca e apreensão, bloqueio judicial, alvo, equipe, câmbio, QAP, cumprimento) · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내 · 화 평균 9단어 이상(낭독 턴은 30단어 이내, 예외 1회: 105번 턴). 도입·장면1은 짧은 턴의 동시다발 교신.
-> - 문법 초점: futuro do subjuntivo (se a Débora não bloquear, se o contador abrir a boca, quer você queira), condicional (estaria, seria, assinaria, adiantaria), imperfeito do subjuntivo (como se não soubesse, como se alguém tivesse avisado, antes que ela caísse), presente do subjuntivo (aconteça o que acontecer, antes que, mesmo que pareça)
+> - 문법 초점: futuro do subjuntivo (se a Débora não bloquear, se o contador abrir a boca), condicional (estaria, seria, assinaria, adiantaria), imperfeito do subjuntivo (como se não soubesse, como se alguém tivesse avisado, antes que ela caísse), presente do subjuntivo (aconteça o que acontecer, antes que, mesmo que pareça, quer você queira, quer não)
 > - 핵심 어휘: doleiro, lavagem de dinheiro, conta-bolsão, compliance, empresa de fachada, caixa dois, emenda parlamentar, propina, desvio, sonegação, sigilo bancário, operador financeiro · 1부 어휘 재등장: vazar/vazamento, sigilo, mandado, inquérito
-> - 이번 화의 복선 설치: PagLivre 지분은 Lourenço 체포 3주 전 델라웨어 펀드로 매각됐다 — 매각 근거는 Henrique 자신이 쓴 「평판 세탁」 보고서(→2부 12화 대가, 5부) · Vitória는 Henrique의 실명 증언 서명 시각까지 안다(→2부 12화 유출) · Augusto 「Café ou água?」(→5부 10화) · 2,700만 헤알이 Itaituba의 DTVM에서 금으로 바뀐다(→4부 타파조스 금 세탁망)
+> - 이번 화의 복선 설치: PagLivre 지분은 작전 3주 전 델라웨어 펀드로 매각됐다 — 매각 근거는 Henrique 자신이 쓴 「평판 세탁」 보고서(→2부 12화 대가, 5부) · Vitória는 Henrique의 실명 증언 서명 시각까지 안다(→2부 12화 유출) · Augusto 「Café ou água?」(→5부 10화) · 2,700만 헤알이 Itaituba의 DTVM에서 금으로 바뀐다(→4부 타파조스 금 세탁망)
 > - 이번 화의 복선 회수: 2부 1화 「PagLivre: limpeza reputacional」 · 2부 2화 델라웨어 투자자 · 7화 Vitória의 「Eu sei que você foi da Abin」 · 10화 「커피는 예스, 물은 노」 · 10화 Lourenço의 「부속서 12번」(PF 내부 유출자)
 
 ---
@@ -35,7 +35,7 @@
 05. DÉBORA: Maranhão?
     데보라: 마라냥?
 
-06. AGENTE SOUSA: Maranhão confirma pelo grupo. Prefeitura e hospital fantasma, por onde passava o desvio da emenda.
+06. AGENTE SOUSA: Maranhão confirma pelo grupo. Prefeitura e hospital fantasma, por onde passava o desvio da emenda parlamentar.
     소자 요원: 마라냥은 단체방으로 확인. 시청이랑 유령 병원. 의원 예산 횡령이 지나간 곳이죠.
 
 07. DÉBORA: Itaim?
@@ -50,8 +50,8 @@
 10. AGENTE COSTA: Entendido.
     코스타 요원: 알겠습니다.
 
-11. DÉBORA: Lembrando: o vazamento de terça foi preso ontem, graças ao anexo doze.
-    데보라: 다시 알린다. 화요일 유출자는 어제 체포됐다. 부속서 12 덕분이다.
+11. DÉBORA: Lembrando: o responsável pelo vazamento foi preso ontem, graças ao anexo doze.
+    데보라: 다시 알린다. 유출 책임자는 어제 체포됐다. 부속서 12 덕분이다.
 
 12. AGENTE LIMA: Então hoje ninguém sabe.
     리마 요원: 그럼 오늘은 아무도 모르는 거네요.
@@ -80,19 +80,19 @@
     타투: 연방경찰 무전이 최대 볼륨이에요, 대장. 월드컵 결승 같네요. 영장만 빼면.
 
 20. HENRIQUE: Desliga, Tatu. Se eu ouvir isso no carro, não vou conseguir fingir surpresa.
-    엔히키: 꺼요, 타투. 차에서 이걸 들으면 놀란 척을 못 할 거예요.
+    엔히키: 꺼, 타투. 차에서 이걸 들으면 놀란 척을 못 할 거야.
 
 21. TATU: Por quê?
     타투: 왜요?
 
 22. HENRIQUE: Porque daqui a uma hora eu chego no escritório como funcionário, como se não soubesse de nada.
-    엔히키: 한 시간 뒤에 아무것도 모르는 척 직원으로 사무실에 들어가야 하니까요.
+    엔히키: 한 시간 뒤에 아무것도 모르는 척 직원으로 사무실에 들어가야 하니까.
 
 23. TATU: O senhor sabe fazer cara de surpreso?
     타투: 놀란 얼굴 할 줄 아세요?
 
-24. HENRIQUE: Não. Por isso eu preciso treinar, enquanto o senhor dirige.
-    엔히키: 못 해요. 그래서 운전하시는 동안 연습해야 해요.
+24. HENRIQUE: Não. Por isso eu preciso treinar, enquanto você dirige.
+    엔히키: 못 해. 그래서 네가 운전하는 동안 연습해야 돼.
 
 25. NANDA: Henrique! Tá ouvindo? Dinheiro saindo da conta-bolsão agora, enquanto a PF entra.
     난다: 엔히키! 들려? 연방경찰 들어가는 동안 통합계좌에서 돈이 빠져나가고 있어. 지금.
@@ -100,8 +100,8 @@
 26. HENRIQUE: Quanto?
     엔히키: 얼마나?
 
-27. NANDA: Seis e quatro, cento e oitenta milhões. Em blocos de nove, pra não disparar alerta.
-    난다: 6시 4분, 1억 8천만. 경보 안 울리게 9씩 쪼개서.
+27. NANDA: Seis e quatro, cento e oitenta milhões. Em blocos de nove mil, pra não disparar alerta.
+    난다: 6시 4분, 1억 8천만. 경보 안 울리게 9천씩 쪼개서.
 
 28. HENRIQUE: Pra onde?
     엔히키: 어디로?
@@ -131,15 +131,15 @@
     엔히키: 로렌수가 잡혀 있는데 누가 누르는 거야?
 
 37. NANDA: Login de um diretor financeiro, com acesso de um IP em Jardim Europa.
-    난다: 재무 이사 계정 로그인. 자르딩 에우로파의 IP에서 접속.
+    난다: 재무 이사 계정 로그인. 자르징 에우로파의 IP에서 접속.
 
 38. HENRIQUE: Jardim Europa.
     엔히키: 자르징 에우로파.
 
 39. TATU: Chefe, Jardim Europa é bairro de gente que não aperta botão nem que a casa caia.
-    타투: 대장, 자르딩 에우로파는 집이 무너져도 직접 버튼 안 누르는 사람들 동네예요.
+    타투: 대장, 자르징 에우로파는 집이 무너져도 직접 버튼 안 누르는 사람들 동네예요.
 
-40. HENRIQUE: Ou de gente que paga um operador pra apertar por ela.
+40. HENRIQUE: Ou de gente que paga um operador financeiro pra apertar por ela.
     엔히키: 아니면 대신 눌러 줄 자금책한테 돈 주는 사람들 동네거나요.
 
 41. NANDA: Seis e oito. Parou. Parou tudo! Bloqueio pegou!
@@ -170,7 +170,7 @@
     코스타 요원: 살아 있고, 불량 휘발유 냄새가 진동합니다.
 
 50. HENRIQUE: Tatu, me deixa na Faria Lima, uma quadra antes, pra ninguém ver o táxi.
-    엔히키: 타투, 파리아 리마에 내려 줘요. 택시 안 보이게 한 블록 전에.
+    엔히키: 타투, 파리아 리마에 내려 줘. 택시 안 보이게 한 블록 전에.
 
 ### 장면 2 — Jardim Europa, Vitória의 펜트하우스, 6시 30분
 
@@ -208,7 +208,7 @@
     아우구스투: 좋은 아침은 무슨, 얘야? 원, 온 나라에 불이 났는데 넌 요가나 하고.
 
 62. VITÓRIA: O país sempre está pegando fogo, pai. É o clima, e a gente aprendeu a vender extintor.
-    비토리아: 나라는 늘 불타고 있어요, 아빠. 기후 탓이죠. 우린 소화기 파는 법을 배웠고.
+    비토리아: 나라는 늘 불타고 있어, 아빠. 기후 탓이지. 우린 소화기 파는 법을 배웠고.
 
 63. AUGUSTO: Três deputados meus estão na televisão com a PF na porta, e você me diz isso?
     아우구스투: 내 의원 셋이 연방경찰을 문 앞에 두고 TV에 나오는데, 그 말이 나오냐?
@@ -220,7 +220,7 @@
     아우구스투: 이 일엔 사법거래 냄새가 나, 비토리아. 그 회계사가 입 열면 여럿 다친다.
 
 66. VITÓRIA: Tem. O contador cantou. Onze nomes, com propina, caixa dois e extrato.
-    비토리아: 나죠. 회계사가 불었어요. 열한 명. 뇌물, 비자금, 거래내역까지.
+    비토리아: 나지. 회계사가 불었어. 열한 명. 뇌물, 비자금, 거래내역까지.
 
 67. AUGUSTO: E o meu nome estaria entre eles?
     아우구스투: 내 이름도 그 안에 있을까?
@@ -250,7 +250,7 @@
     아우구스투: 너희 파리아 리마 사람들은 이해가 안 돼. 농장에선 더 단순했는데, 원.
 
 76. VITÓRIA: Na fazenda era igual, pai. Só tinha menos câmera e mais jagunço.
-    비토리아: 농장에서도 똑같았어요, 아빠. 카메라가 적고 청부업자가 많았을 뿐이지.
+    비토리아: 농장에서도 똑같았어, 아빠. 카메라가 적고 청부업자가 많았을 뿐이지.
 
 77. AUGUSTO: Uai. Café ou água, minha filha?
     아우구스투: 그래. 커피냐, 물이냐, 얘야?
@@ -259,19 +259,19 @@
     비토리아: 커피지, 아빠. 언제나 커피.
 
 79. BRUNO: Vitória, a PF está subindo no nosso prédio. No Itaim.
-    브루누: 비토리아, 연방경찰이 우리 건물로 올라가고 있어. 이타임에.
+    브루누: 비토리아, 연방경찰이 우리 건물로 올라가고 있어요. 이타임에요.
 
 80. VITÓRIA: Que bom. O Rafael já está lá desde as cinco, como eu pedi?
     비토리아: 잘됐네. 라파엘은 내가 부탁한 대로 다섯 시부터 거기 있지?
 
 81. BRUNO: Desde as quatro e meia. Com café para vinte policiais.
-    브루누: 네 시 반부터. 경찰 스무 명분 커피 들고.
+    브루누: 네 시 반부터요. 경찰 스무 명분 커피 들고요.
 
 82. VITÓRIA: Pão de queijo também? Policial com fome procura demais, e a gente não quer isso.
-    비토리아: 팡지케이주도? 배고픈 경찰은 너무 많이 뒤져. 우린 그걸 원치 않고.
+    비토리아: 치즈빵도? 배고픈 경찰은 너무 많이 뒤져. 우린 그걸 원치 않고.
 
 83. BRUNO: Pão de queijo também.
-    브루누: 치즈빵도.
+    브루누: 치즈빵도요.
 
 84. VITÓRIA: E o Henrique?
     비토리아: 엔히키는?
@@ -353,11 +353,11 @@
 109. RAFAEL: Página quarenta. Está lá. A assinatura é sua, Henrique.
      하파엘: 40페이지요. 거기 있어요. 서명은 당신 거예요, 엔히키.
 
-110. HENRIQUE: A minha assinatura estava numa página trinta e nove. A quarenta é nova.
+110. HENRIQUE: A minha assinatura estava na página trinta e nove. A quarenta é nova.
      엔히키: 내 서명은 39페이지에 있었어요. 40페이지는 새로 생긴 거고.
 
-111. RAFAEL: Isso o senhor pode explicar para a perícia, com calma, quando quiser.
-     하파엘: 그건 감식반한테 차분히 설명하시면 돼요. 원하실 때.
+111. RAFAEL: Isso você pode explicar para a perícia, com calma, quando quiser.
+     하파엘: 그건 감식반한테 차분히 설명하면 돼요. 원할 때.
 
 112. DÉBORA: Henrique. Fala comigo. O que é isso?
      데보라: 엔히키. 나랑 얘기해요. 이게 뭐예요?
@@ -374,8 +374,8 @@
 116. DÉBORA: Então a Sesmaria saiu limpa, com o seu atestado de compliance.
      데보라: 그럼 세스마리아는 깨끗하게 빠져나갔네요. 당신의 컴플라이언스 확인서를 들고.
 
-117. HENRIQUE: Quem paga a conta, Débora? Fui eu. Com a minha assinatura.
-     엔히키: 계산은 누가 했냐고요, 데보라? 나예요. 내 서명으로.
+117. HENRIQUE: Quem paga a conta, Débora? Sou eu. Com a minha assinatura.
+     엔히키: 계산은 누가 하냐고요, 데보라? 나예요. 내 서명으로.
 
 118. AGENTE ROCHA: Delegada, sala da CEO. Vazia. Só um vaso de orquídea.
      호샤 요원: 수사관님, CEO실. 비어 있습니다. 난초 화분 하나뿐이에요.
@@ -389,7 +389,7 @@
 121. HENRIQUE: A moça não assina. Não liga. Não existe no papel.
      엔히키: 그 아가씨는 서명을 안 해요. 전화도 안 하고. 서류상 존재하지 않죠.
 
-122. DÉBORA: Rocha, apreende o caderno em branco. Quero perícia de impressão, mesmo que pareça vazio.
+122. DÉBORA: Rocha, apreende o caderno em branco. Quero perícia de sulcos, mesmo que pareça vazio.
      데보라: 호샤, 빈 공책 압수해. 비어 보여도 필압 감식 해.
 
 123. AGENTE ROCHA: Em branco, delegada?
@@ -409,7 +409,7 @@
 127. HENRIQUE: E um bilhão e cem bloqueados, que ninguém vai devolver tão cedo.
      엔히키: 그리고 11억 동결. 당분간 아무도 못 돌려받을 돈이죠.
 
-128. DÉBORA: É a maior operação contra lavagem da história do país. Fato.
+128. DÉBORA: É a maior operação contra lavagem de dinheiro da história do país. Fato.
      데보라: 이 나라 역사상 최대 규모 돈세탁 수사예요. 사실이죠.
 
 129. HENRIQUE: E por que você está com essa cara, se ganhou?
@@ -437,7 +437,7 @@
      타투: 대장, 저 아래 있어요. 기자들 왔어요. 사방에 카메라예요.
 
 137. HENRIQUE: Eu saio pela garagem, antes que alguém me filme.
-     엔히키: 누가 찍기 전에 주차장으로 나갈게요.
+     엔히키: 누가 찍기 전에 주차장으로 나갈게.
 
 138. TATU: Positivo. Garagem B. Vinte e oito degraus até a saída.
      타투: 알겠습니다. B주차장. 출구까지 계단 스물여덟 개.

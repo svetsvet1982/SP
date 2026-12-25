@@ -480,7 +480,7 @@
      엔히키: 난다를 체포할 거예요?
 
 150. NANDA: Tio... tem polícia na minha porta. Dizem que eu invadi o TSE.
-     난다: 삼촌…… 우리 집 문 앞에 경찰이 있어. 내가 TSE에 침입했대.
+     난다: 아저씨…… 우리 집 문 앞에 경찰이 있어. 내가 TSE에 침입했대.
 
 
 ---

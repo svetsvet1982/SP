@@ -7,7 +7,7 @@
 > - 배경: Higienópolis, Avenida Angélica의 Marcela 법률사무소(월요일 오전 8시) → Marcela의 아파트(같은 날 저녁 7시) → 같은 아파트 부엌(밤 11시) → Mooca, Henrique의 아파트(화요일 새벽 5시)
 > - 등장인물: Marcela, Henrique, Secretária(비서), Bia, Nanda, Débora(전화)
 > - 반영 현안: P4 (INSS 무단 공제 — AAPB 회원 명단) · P5 (PagLivre의 offshore 구조) · P14 (GolBet — Bia의 친구)
-> - 난이도: B2 (법률 어휘 집중: sigilo profissional, parte adversa, prova ilícita, cadeia de custódia, mandato, renúncia, procuração, OAB) · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
+> - 난이도: B2 (법률 어휘 집중: sigilo profissional, parte adversa, prova ilícita, fruto da árvore envenenada, mandato, renúncia, procuração, OAB) · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내 · 화 평균 9단어 이상(낭독 턴은 30단어 이내, 예외 1회: 108번 턴).
 > - 문법 초점: futuro do subjuntivo (se passar, quando o juiz ouvir, se você se atrasar), condicional (seria anulado, teria dito, teria que avisar), imperfeito do subjuntivo (se eu contasse, mesmo que a gente explicasse, nem que estivesse), presente do subjuntivo (por mais que, mesmo que não pareça, caso), voz passiva (seria anulado)
 > - 핵심 어휘: laranja, delação premiada, compliance, offshore, empresa de fachada, desvio, sonegação, sigilo bancário · 1부 어휘 재등장: sigilo, mandado
@@ -124,7 +124,7 @@
 34. HENRIQUE: Quem paga a conta, Marcela? De verdade. No fim da fila.
     엔히키: 계산은 누가 해, 마르셀라? 진짜로. 줄 맨 끝에서.
 
-35. MARCELA: Não usa essa frase comigo. Eu ouvi essa frase doze anos no jantar.
+35. MARCELA: Não usa essa frase comigo. Eu ouvi essa frase doze anos seguidos, no jantar.
     마르셀라: 나한테 그 말 쓰지 마. 12년 동안 저녁마다 들었어.
 
 36. HENRIQUE: E nunca respondeu.
@@ -136,8 +136,8 @@
 38. HENRIQUE: ...
     엔히키: ……
 
-39. MARCELA: Dez minutos. Fala o que você veio falar, antes que eu me arrependa.
-    마르셀라: 10분. 내가 후회하기 전에 하러 온 말 해.
+39. MARCELA: Cinco minutos. Fala o que você veio falar, antes que eu me arrependa.
+    마르셀라: 5분. 내가 후회하기 전에 하러 온 말 해.
 
 40. HENRIQUE: O Lourenço vai cair. Semanas, não meses. E vai levar quem estiver perto.
     엔히키: 로렌수는 무너질 거야. 몇 달이 아니라 몇 주 안에. 그리고 곁에 있는 사람을 끌고 갈 거고.
@@ -180,7 +180,7 @@
 52. HENRIQUE: A gente não está brigando, filha. A gente está conversando, como gente adulta.
     엔히키: 싸우는 거 아니야, 딸. 어른답게 대화하는 중이야.
 
-53. BIA: Pai, sério? Vocês conversam no mesmo volume que o Corinthians perde.
+53. BIA: Pai, sério? Vocês conversam no mesmo volume de quando o Corinthians perde.
     비아: 아빠, 진짜? 코린치안스 질 때랑 똑같은 볼륨으로 얘기하잖아.
 
 54. MARCELA: Bia, vai pro seu quarto um minuto.
@@ -189,7 +189,7 @@
 55. BIA: Não. Eu tenho dezessete anos. Eu fico.
     비아: 싫어. 나 열일곱 살이야. 여기 있을 거야.
 
-56. HENRIQUE: Bia, é um assunto de trabalho que você não precisaria ouvir.
+56. HENRIQUE: Bia, é um assunto de trabalho que você não precisa ouvir.
     엔히키: 비아, 네가 들을 필요 없는 일 얘기야.
 
 57. BIA: Trabalho de quem? O seu ou o da mãe? Porque agora é o mesmo, né?
@@ -208,10 +208,10 @@
     비아: 그럼 엄마는 골벳 주인인 회사를 변호할 권리가 있어?
 
 62. HENRIQUE: Como você sabe da GolBet?
-    엔히키: GolBet는 어떻게 알아?
+    엔히키: 골벳은 어떻게 알아?
 
 63. BIA: Pai. Todo mundo da minha sala sabe da GolBet. O Kaio perdeu tudo lá.
-    비아: 아빠. 우리 반 애들 다 GolBet 알아. 카이우는 거기서 다 날렸어.
+    비아: 아빠. 우리 반 애들 다 골벳 알아. 카이우는 거기서 다 날렸어.
 
 64. MARCELA: Perdeu o quê? Ele tem dezessete anos. Quem deixaria um menor apostar?
     마르셀라: 뭘 잃어? 걔 열일곱 살이잖아. 누가 미성년자한테 베팅을 시켜?
@@ -281,7 +281,7 @@
 
 ### 절정 — 같은 아파트, 부엌, 밤 11시
 
-86. MARCELA: Ela vai ficar na sua mãe esta semana. Eu liguei antes que você perguntasse.
+86. MARCELA: Ela vai ficar na casa da sua mãe esta semana. Eu liguei antes que você perguntasse.
     마르셀라: 이번 주엔 당신 어머니 댁에 있을 거야. 당신이 묻기 전에 전화해 뒀어.
 
 87. HENRIQUE: A minha mãe deve estar feliz. E preocupada, como sempre que alguém aparece sem avisar.
@@ -317,7 +317,7 @@
 97. HENRIQUE: O sigilo protege o cliente. Não protege crime em andamento, nem desvio de aposentadoria.
     엔히키: 비밀유지 의무는 의뢰인을 보호해. 진행 중인 범죄나 연금 빼돌리기까진 아니야.
 
-98. MARCELA: Não me dá aula de direito, Henrique. Eu tenho mestrado na USP.
+98. MARCELA: Não me dá aula de direito, Henrique. Eu tenho mestrado pela USP.
     마르셀라: 나한테 법 강의하지 마, 엔히키. 나 USP 석사야.
 
 99. HENRIQUE: Então me dá a aula você, já que sabe tanto.
@@ -338,7 +338,7 @@
 104. MARCELA: A AAPB tem quatrocentos mil associados. Nenhum deles assinou nada, que eu saiba.
      마르셀라: AAPB 회원이 40만 명이야. 내가 아는 한, 그중 누구도 아무것도 서명 안 했어.
 
-105. HENRIQUE: Eu sei. Minha mãe é uma delas.
+105. HENRIQUE: Eu sei. Minha mãe está entre eles.
      엔히키: 알아. 우리 어머니도 그중 한 명이야.
 
 106. MARCELA: Você sabia? E não me disse, mesmo sabendo que eu trabalhava pra eles?
@@ -378,7 +378,7 @@
      엔히키: 줘.
 
 118. MARCELA: Se eu te der isso, eu renuncio ao mandato amanhã. E viro testemunha, talvez delação premiada.
-     마르셀라: 이걸 주면 내일 수임을 사임해야 해. 그리고 증인이 되겠지. 어쩌면 사법거래까지.
+     마르셀라: 이걸 주면 내일 이 사건에서 사임해야 해. 그리고 증인이 되겠지. 어쩌면 사법거래까지.
 
 119. HENRIQUE: E se não der?
      엔히키: 안 주면?
@@ -428,7 +428,7 @@
      엔히키: 그 아가씨. 또.
 
 134. NANDA: Seu celular. Tá tocando. É a Bia.
-     난다: 네 폰. 울리는데. 비아야.
+     난다: 아저씨 폰. 울리는데. 비아야.
 
 135. HENRIQUE: Bia? São cinco e meia. Aconteceu alguma coisa com a vó?
      엔히키: 비아? 다섯 시 반인데. 할머니한테 무슨 일 있어?
@@ -458,10 +458,10 @@
      데보라: 전화할 줄 알았어요.
 
 144. HENRIQUE: Você prendeu a Marcela e não me avisou. Se tivesse avisado, ela já seria testemunha.
-     엔히키: 마르셀라를 체포하고 나한테 알리지도 않았어. 알려 줬으면 그녀는 이미 증인이었을 거야.
+     엔히키: 마르셀라를 체포하고 나한텐 알리지도 않았군요. 알려 줬으면 그 사람은 이미 증인이 됐을 거예요.
 
 145. DÉBORA: Três procurações de offshores do Lourenço, assinadas por ela. Fato.
-     데보라: 로렌수 역외회사 위임장 세 장. 그녀가 서명했어요. 팩트.
+     데보라: 로렌수 역외회사 위임장 세 장. 본인이 서명했어요. 팩트.
 
 146. HENRIQUE: Ela ia virar testemunha. Hoje. Ela me deu tudo ontem à noite.
      엔히키: 오늘 증인이 되려고 했어요. 어젯밤에 나한테 다 줬다고요.
@@ -482,4 +482,4 @@
 
 ## 다음 화 예고
 
-2부 10화 — «Delação» — Marcela의 서류가 무너뜨린 것은 Lourenço였다. 체포된 「회계사」는 연방검찰청 협상실에서 사법거래를 요구하고, 그의 손엔 의회 안의 이름 열한 개가 있다. 제안, 역제안, 침묵 — 그리고 Henrique와 Débora는 처음으로 서로에게 등을 돌린 채 같은 방에 앉는다.
+2부 10화 — «Delação» — Marcela의 서류가 무너뜨린 것은 Lourenço였다. 체포된 「회계사」는 연방경찰 상파울루 지방청 협상실에서 연방검사에게 사법거래를 요구하고, 그의 손엔 의회 안의 이름 열한 개가 있다. 제안, 역제안, 침묵 — 그리고 Henrique와 Débora는 처음으로 서로에게 등을 돌린 채 같은 방에 앉는다.

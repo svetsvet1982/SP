@@ -44,7 +44,7 @@
     오타비우: 자네가 더는 아무도 다치지 않고 친구를 편히 묻었으면 하는 걸세. 그게 다야.
 
 09. NANDA: Tio, não deixa ele entrar.
-    난다: 삼촌, 저 사람 들이지 마.
+    난다: 아저씨, 저 사람 들이지 마.
 
 10. OTÁVIO: Não vou entrar, mocinha. Esta casa não é minha, nem nunca seria.
     오타비우: 안 들어가네, 아가씨. 이 집은 내 것이 아니고, 앞으로도 그럴 리 없지.
@@ -365,7 +365,7 @@
      엔히키: 더 빚졌죠. 근데 그걸로 충분하다는 듯 10헤알만 받겠다고 한 거예요.
 
 114. NANDA: Tio. Ali, no portão. A coroa de flores grande.
-     난다: 삼촌. 저기, 정문에. 커다란 조화.
+     난다: 아저씨. 저기, 정문에. 커다란 조화.
 
 115. HENRIQUE: De quem?
      엔히키: 누가 보낸 거야?
@@ -380,7 +380,7 @@
      엔히키: 조국이 자기 거라고 생각하는 사람.
 
 119. NANDA: Quer que eu tire a faixa, tio? Ninguém ia perceber.
-     난다: 리본 떼 줄까, 삼촌? 아무도 눈치 못 챌 텐데.
+     난다: 리본 떼 줄까, 아저씨? 아무도 눈치 못 챌 텐데.
 
 120. HENRIQUE: Não. Deixa. A trégua acaba quando a terra cobrir o caixão.
      엔히키: 아니. 둬. 휴전은 흙이 관을 덮을 때 끝나.
@@ -412,7 +412,7 @@
      루이자: 그럼 오늘은 내가 낼게. 맥주 세 병, 그리고 그 사람 몫 한 병, 제.
 
 129. NANDA: A matéria da Luísa saiu, tio. Já tem cem mil leituras.
-     난다: 루이자 기사 나왔어, 삼촌. 벌써 조회 10만.
+     난다: 루이자 기사 나왔어, 아저씨. 벌써 조회 10만.
 
 130. LUÍSA: E nenhum robô ainda. Estranho, como se eles estivessem dormindo.
      루이자: 그리고 아직 로봇은 하나도 없어. 이상하지, 잠이라도 자는 것처럼.
@@ -427,7 +427,7 @@
      엔히키: 헤드라인 하나를 잃으면 사람들이 생각하기 전에 하나를 더 사. 더 크고, 더 예쁜 걸로.
 
 134. NANDA: Tio, a lista. A dos relatórios. A gente chamava de quê?
-     난다: 삼촌, 그 목록. 보고서들 목록. 우리가 뭐라고 불렀지?
+     난다: 아저씨, 그 목록. 보고서들 목록. 우리가 뭐라고 불렀지?
 
 135. HENRIQUE: Lista de exportação: tudo que a Sesmaria vendeu pra fora, como se o Brasil fosse armazém.
      엔히키: 수출 목록. 브라질이 창고라도 되는 양 세스마리아가 밖에 판 모든 것.
@@ -463,7 +463,7 @@
      엔히키: 플로레스타 비바. 산을 팔더니. 이제 하늘을 팔겠다는 거야.
 
 146. NANDA: Tio, onde fica essa floresta deles?
-     난다: 삼촌, 그 숲 어디 있는 거야?
+     난다: 아저씨, 그 숲 어디 있는 거야?
 
 147. HENRIQUE: Pará. Perto de Belém. Em terra que alguém vai dizer que é de ninguém.
      엔히키: 파라. 벨렝 근처. 누군가 주인 없는 땅이라고 우길 땅에.

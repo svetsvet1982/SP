@@ -146,7 +146,7 @@
     루이자: 사진엔 절대 안 나오지만 중요한 회의엔 다 있는 늙은 상원의원.
 
 42. HENRIQUE: Augusto Brandão Leme.
-    엔히키: 아우구스투 브랑덩 레미.
+    엔히키: 아우구스투 브랑당 레미.
 
 43. LUÍSA: Ele chega hoje, no camarote do patrocinador. Tu vai falar com ele, ou prefere que eu vá?
     루이자: 오늘 와. 후원사 특별석에. 네가 얘기할 거야, 아니면 내가 갈까?

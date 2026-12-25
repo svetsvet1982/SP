@@ -167,7 +167,7 @@
     엔히키: 어느 레미요?
 
 49. DÉBORA: Leme de Augusto Brandão Leme, o senador cujo nome aparece em todo inquérito e nunca em sentença.
-    데보라: 아우구스투 브랑덩 레미의 레미요. 수사마다 이름이 나오는데 판결문엔 한 번도 안 나오는 상원의원이죠.
+    데보라: 아우구스투 브랑당 레미의 레미요. 수사마다 이름이 나오는데 판결문엔 한 번도 안 나오는 상원의원이죠.
 
 50. HENRIQUE: O dono do centrão. Que família simpática. E as outras regras?
     엔히키: 센트랑의 주인이군. 참 정겨운 집안이네. 나머지 규칙은요?

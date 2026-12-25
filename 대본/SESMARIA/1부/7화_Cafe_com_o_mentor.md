@@ -37,7 +37,7 @@
     엔히키: 타투, 거기서 빠져. 지금.
 
 06. TATU: Negativo, chefe. Não saio daqui antes que o senhor saia daí.
-    타투: 부정, 대장. 대장이 거기서 나오기 전엔 나 여기서 안 움직여요.
+    타투: 안 됩니다, 대장. 대장이 거기서 나오기 전엔 나 여기서 안 움직여요.
 
 07. NANDA: Tio, o pen drive tá com oitenta e sete por cento. Não entrega, mano.
     난다: 아저씨, USB에 87퍼센트 들어갔어. 넘기지 마, 진짜로.
@@ -450,7 +450,7 @@
      오타비우: 히베이루 부사관. 이 시간까지 안 자고 있었나?
 
 141. TATU: ... Positivo, doutor. Taxista não dorme.
-     타투: …… 긍정, 국장님. 택시 기사는 안 잡니다.
+     타투: …… 알겠습니다, 국장님. 택시 기사는 안 잡니다.
 
 142. OTÁVIO: Cuide bem dele, sargento. Ele não sabe se cuidar.
      오타비우: 잘 돌봐 주게, 부사관. 이 친구는 제 몸 하나 못 챙겨.

@@ -275,10 +275,10 @@
     엔히키: ……
 
 84. TATU: Chefe? O senhor está aí? Positivo?
-    타투: 대장? 거기 있어요? 긍정?
+    타투: 대장? 거기 있어요? 들려요?
 
 85. HENRIQUE: Positivo. Fica no hotel e só abre a porta se for a Débora.
-    엔히키: 긍정. 호텔에 있어. 데보라가 아니면 아무한테도 문 열지 마.
+    엔히키: 확인. 호텔에 있어. 데보라가 아니면 아무한테도 문 열지 마.
 
 ### 절정 — 18시 50분, 다시 비서실장 집무실 — 3박자 협상
 

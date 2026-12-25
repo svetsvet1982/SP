@@ -100,7 +100,7 @@
     오타비우: 가림푸 일꾼이랑 감사관이라. 고귀한 증인들이군. 나라면 더 잘 골랐을 텐데.
 
 26. HENRIQUE: E as fotos dos marcos, com GPS, tiradas dentro da terra indígena por uma mulher que conta em avós.
-    엔히키: 그리고 경계 표지 사진들. GPS까지 찍힌. 원주민 보호구역 안에서 할머니 세대로 셈하는 여인이 찍은 거죠.
+    엔히키: 그리고 경계 표지 사진들. GPS까지 찍힌. 원주민 보호구역 안에서 할머니들로 셈하는 여인이 찍은 거죠.
 
 27. OTÁVIO: Você finalmente abriu a boca. Eu já estava com medo de que tivesse desaprendido.
     오타비우: 드디어 입을 열었구나. 말하는 법을 잊어버렸을까 봐 걱정했는데.
