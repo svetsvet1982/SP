@@ -43,7 +43,7 @@
 04. DONA MARIA: Aqui é sempre assim, mas o atendimento é bom, quando finalmente chega a vez da gente.
     도나 마리아: 여긴 늘 이래요. 그래도 진료는 좋아요, 결국 차례가 오기만 하면요.
 
-05. HELENA: E por que a senhora vem aqui, e não em outro hospital que fique mais perto de casa?
+05. HELENA: E por que a senhora vem aqui, e não vai a outro hospital mais perto de casa?
     엘레나: 그런데 왜 집에서 더 가까운 다른 병원 말고 여기로 오세요?
 
 06. DONA MARIA: Porque aqui não cobra nada, e os médicos tratam a gente como gente.
@@ -179,8 +179,8 @@
 
 ### O ESCOPO (범위)
 
-49. AUGUSTO: Então, o que vocês precisam da gente para começar?
-    아우구스투: 그럼, 시작하려면 저희한테서 뭐가 필요해요?
+49. AUGUSTO: Então, do que vocês precisam da nossa parte para começar?
+    아우구스투: 그럼, 시작하려면 저희 쪽에서 뭐가 필요해요?
 
 50. HELENA: Primeiro, um contrato com o escopo bem definido.
     엘레나: 먼저 범위를 명확히 정한 계약서요.
@@ -189,7 +189,7 @@
     아우구스투: 범위요?
 
 52. HELENA: É o que vamos olhar e, tão importante quanto, o que não vamos olhar.
-    엘레나: 우리가 뭘 볼 건지, 그리고 그만큼 중요한, 뭘 안 볼 건지예요.
+    엘레나: 우리가 뭘 볼지예요. 그리고 그만큼 중요한 게 뭘 안 볼지고요.
 
 53. THIAGO: A proposta é esta: o escopo da auditoria é compras e estoque de materiais e remédios dos últimos três anos.
     치아구: 제안은 이래요. 감사 범위는 최근 3년간의 구매, 그리고 재료·약품 재고예요.
@@ -218,7 +218,7 @@
 61. AUGUSTO: Está assinado. Quando vocês começam?
     아우구스투: 서명했어요. 언제 시작해요?
 
-62. HELENA: Agora mesmo. Bia, a farmácia; Thiago, as notas de compra; e eu falo com a compradora.
+62. HELENA: Agora mesmo. Bia, a farmácia; Thiago, as notas de compra; e eu falo com a gerente de compras.
     엘레나: 지금 당장요. 비아는 약품 창고, 치아구는 구매 전표, 나는 구매부장이랑 얘기할게요.
 
 63. VALÉRIA: Sou a Valéria, de compras. O doutor Augusto disse que vocês viriam, então fiquem à vontade.
@@ -287,7 +287,7 @@
     약사: 약, 재료, 장갑, 주사기까지 해서 3천 개쯤요.
 
 84. BIA: E como vocês controlam a validade de tanta coisa?
-    비아: 그 많은 걸 유통기한은 어떻게 관리해요?
+    비아: 그 많은 물건의 유통기한은 어떻게 관리해요?
 
 85. FARMACÊUTICO: Pela regra de que o que vence primeiro sai primeiro. Em teoria.
     약사: 먼저 만료되는 게 먼저 나간다는 규칙대로요. 이론상으로는.
@@ -298,8 +298,8 @@
 87. FARMACÊUTICO: Na prática, quando chega muita coisa de uma vez, não dá tempo de organizar, e o novo acaba ficando na frente.
     약사: 실제론 한꺼번에 많이 들어오면 정리할 시간이 없어서, 새로 온 게 앞에 놓이게 돼요.
 
-88. BIA: E chega muita coisa de uma vez com que frequência?
-    비아: 한꺼번에 많이 들어오는 게 얼마나 자주예요?
+88. BIA: E com que frequência chega tanta coisa de uma vez?
+    비아: 한꺼번에 많이 들어오는 건 얼마나 자주예요?
 
 89. FARMACÊUTICO: Toda semana, como compra emergencial, mesmo quando não está faltando nada.
     약사: 매주요. 긴급 구매로요. 아무것도 안 떨어졌을 때도요.
@@ -319,7 +319,7 @@
 94. BIA: E quantas caixas são?
     비아: 몇 상자나 돼요?
 
-95. FARMACÊUTICO: Eu nunca contei, mas devem ser umas quatrocentas, talvez.
+95. FARMACÊUTICO: Eu nunca contei, mas devem ser umas quatrocentas, mais ou menos.
     약사: 세어 본 적은 없는데, 400상자쯤 될걸요.
 
 96. BIA: Quatrocentas caixas de remédio vencido, enquanto a dona Maria lá em cima ouve que acabou.
@@ -357,8 +357,8 @@
 106. BIA: Thiago, são quatrocentas caixas vencidas, e quase todas da mesma distribuidora, a Vitalmed.
     비아: 치아구, 만료품이 400상자인데 거의 다 같은 유통업체, 비탈메드 거예요.
 
-107. THIAGO: Vitalmed? Eu também cheguei nela, só que por outro caminho.
-    치아구: 비탈메드요? 나도 거기 도착했어요. 다른 길로요.
+107. THIAGO: Vitalmed? Eu também cheguei a ela, só que por outro caminho.
+    치아구: 비탈메드요? 나도 거기까지 갔어요. 다른 길로요.
 
 108. HELENA: Que caminho?
     엘레나: 어떤 길이요?

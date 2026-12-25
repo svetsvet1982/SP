@@ -60,7 +60,7 @@
 11. DÉBORA: Eu estou, porque tenho dois filhos, e este emprego é tudo que eu tenho.
     데보라: 겁먹었어요. 아이가 둘인데, 이 일자리가 내 전부거든요.
 
-12. BIA: Ninguém vai saber que fomos nós que conversamos. Eu prometo.
+12. BIA: Ninguém vai saber que a gente conversou. Eu prometo.
     비아: 우리가 얘기한 건 아무도 모를 거예요. 약속해요.
 
 13. DÉBORA: Todo mundo promete, e depois some.
@@ -123,7 +123,7 @@
     엘레나: 그 목록은 누가 승인했어요?
 
 32. VALÉRIA: O doutor Henrique, que é o diretor do hospital.
-    발레리아: 엔히키 박사님이요. 병원 원장이시니까요.
+    발레리아: 엔히키 박사님이요. 병원 원장님이세요.
 
 33. THIAGO: Nessa lista tem só três fornecedores: Vitalmed, Medsul e Farmabem.
     치아구: 그 목록엔 공급업체가 세 곳뿐이에요. 비탈메드, 메드술, 파르마벵.
@@ -156,7 +156,7 @@
     발레리아: 그럼 왜 저한테 그렇게 많이 물어보세요?
 
 43. HELENA: Porque as regras podem estar erradas, e você pode ajudar a gente a entender onde.
-    엘레나: 규칙이 잘못됐을 수도 있으니까요. 그리고 어디가 잘못됐는지 당신이 이해를 도와줄 수 있고요.
+    엘레나: 규칙이 잘못됐을 수도 있으니까요. 그리고 어디가 잘못됐는지 알아내는 걸 당신이 도와줄 수 있고요.
 
 44. VALÉRIA: Eu preciso voltar ao trabalho. Com licença.
     발레리아: 일하러 돌아가 봐야겠어요. 실례할게요.
@@ -164,7 +164,7 @@
 45. THIAGO: Ela ficou pálida na hora em que eu falei do endereço, você reparou?
     치아구: 내가 주소 얘기를 하자마자 창백해졌어요. 봤어요?
 
-46. HELENA: Eu vi, mas ficar pálida não é prova, porque pode ser medo e pode ser surpresa.
+46. HELENA: Eu vi, mas ficar pálida não é prova, porque pode ser medo ou surpresa.
     엘레나: 봤어요. 하지만 창백해진 건 증거가 아니에요. 두려움일 수도, 놀람일 수도 있으니까.
 
 47. THIAGO: São três empresas com o mesmo endereço e o mesmo contador, ou seja, uma cotação de mentira.
@@ -182,13 +182,13 @@
 ### O CUNHADO (처남)
 
 51. THIAGO: Pronto, saiu na Junta Comercial: a Vitalmed tem um sócio só, o Paulo Teixeira Sá.
-    치아구: 됐어요, 상업등기소에 나왔어요. 비탈메드는 주주가 한 명이에요. 파울루 테이셰이라 사.
+    치아구: 됐어요, 상업등기소에 나왔어요. 비탈메드는 소유주가 한 명뿐이에요. 파울루 테이셰이라 사.
 
 52. HELENA: Sá, como o doutor Henrique Sá.
     엘레나: 사. 엔히키 사 박사처럼.
 
 53. THIAGO: E não é acaso, porque é o irmão da esposa dele. Tem foto no Instagram, numa festa de família.
-    치아구: 우연이 아니에요. 그 부인의 남동생이거든요. 인스타그램에 가족 파티 사진이 있어요.
+    치아구: 우연이 아니에요. 원장 부인의 남동생이거든요. 인스타그램에 가족 파티 사진이 있어요.
 
 54. THIAGO: E a Medsul é da esposa do Paulo, enquanto a Farmabem é de um primo.
     치아구: 그리고 메드술은 파울루의 부인 거고, 파르마벵은 사촌 거예요.
@@ -197,7 +197,7 @@
     엘레나: 그럼 견적 세 개가 다 한 가족한테서 나오는 거네요.
 
 56. ERNESTO: E quem aprova a lista de fornecedores é o cunhado do dono.
-    에르네스투: 그리고 공급업체 목록을 승인하는 사람이 그 주인의 매형이고.
+    에르네스투: 그리고 공급업체 목록을 승인하는 사람은 그 주인의 매형이고 말이오.
 
 57. ERNESTO: Ouvi da porta, porque a parede é fina de novo. É um problema de controle interno. Clássico.
     에르네스투: 문밖에서 들었소. 또 벽이 얇구려. 내부통제 문제요. 전형적이지.
@@ -244,7 +244,7 @@
 71. HELENA: E ainda precisamos de mais uma coisa: alguém que diga como a urgência é criada.
     엘레나: 그리고 하나가 더 필요해요. 긴급이 어떻게 만들어지는지 말해 줄 사람이요.
 
-72. BIA: Eu tenho um encontro hoje às onze da noite com a enfermeira Débora, que me procurou no café.
+72. BIA: Eu tenho um encontro hoje às onze da noite com a enfermeira Débora, que me procurou no refeitório.
     비아: 저 오늘 밤 열한 시에 데보라 간호사랑 약속이 있어요. 식당에서 먼저 저를 찾아왔어요.
 
 73. ERNESTO: Uma testemunha? Ela pediu proteção?
@@ -286,7 +286,7 @@
     비아: 신원은 보호될 거예요. 이름은 어떤 서류에도 나오지 않아요.
 
 85. DÉBORA: Toda segunda-feira, a gente recebe uma lista que vem da diretoria.
-    데보라: 매주 월요일마다 경영진한테서 목록이 하나 내려와요.
+    데보라: 월요일마다 경영진한테서 목록이 하나 내려와요.
 
 86. BIA: Que lista?
     비아: 무슨 목록이요?
@@ -324,7 +324,7 @@
 97. DÉBORA: E aí? Se eu entregar, eles descobrem que fui eu, porque só tem três enfermeiras-chefes.
     데보라: 그다음엔요? 내가 넘기면 나인 걸 알아낼 거예요. 수간호사는 세 명뿐이거든요.
 
-98. BIA: Por isso a gente não vai usar a sua lista, mas pedir as listas de todos os setores.
+98. BIA: Por isso a gente não vai usar a sua lista: vai pedir as listas de todos os setores.
     비아: 그래서 당신 목록은 쓰지 않고, 모든 부서의 목록을 요청할 거예요.
 
 99. BIA: Assim ninguém fica sabendo de onde veio a informação, nem mesmo a diretoria.
@@ -342,8 +342,8 @@
 103. DÉBORA: Por que você está fazendo isso, se nem trabalha aqui?
     데보라: 여기서 일하지도 않으면서 왜 이런 일을 해요?
 
-104. BIA: Porque hoje de manhã tinha uma senhora esperando desde as quatro, e faltava soro.
-    비아: 오늘 아침에 새벽 네 시부터 기다린 할머니가 있었는데, 수액이 없었거든요.
+104. BIA: Porque ontem de manhã tinha uma senhora esperando desde as quatro, e faltava soro.
+    비아: 어제 아침에 새벽 네 시부터 기다린 할머니가 있었는데, 수액이 없었거든요.
 
 105. DÉBORA: A dona Maria. Ela vem toda semana, e sou eu que cuido dela.
     데보라: 도나 마리아요. 매주 오시는데, 내가 돌봐 드려요.

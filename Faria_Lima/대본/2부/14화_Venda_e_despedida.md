@@ -26,6 +26,7 @@
 - ERNESTO — 에르네스투 살가두 박사, 독립이사, 67세
 - ÂNGELO — 세우 앙젤루 모레치, 창업주, 78세
 - GIOVANA — 지오바나 모레치, 장녀, 45세
+- OPERÁRIO / OPERÁRIA — 모레치 공장 노동자들 (단역)
 
 ---
 
@@ -36,7 +37,7 @@
     레오나르두: 엘레나, 계약서에 서명했어요. 이제 모레치는 이페 거예요. 당신이 요구한 세 가지 조건도 그대로 들어갔고요.
 
 02. HELENA: Os empregos, a fábrica em São Bernardo e o nome. Obrigada por ter cumprido cada uma delas.
-    엘레나: 일자리, 상베르나르두 공장, 그리고 이름이요. 하나하나 다 지켜 줘서 고마워요.
+    엘레나: 일자리, 상베르나르두 공장, 그리고 이름이요. 하나하나 다 지켜 주셔서 고마워요.
 
 03. LEONARDO: Está no contrato, e eu cumpro contratos. Dizem que é a minha única virtude, e talvez seja verdade.
     레오나르두: 계약서에 있으니까요. 난 계약은 지켜요. 그게 내 유일한 미덕이라던데, 맞는 말일지도 몰라요.
@@ -44,8 +45,8 @@
 04. HELENA: E o que mais o senhor veio dizer?
     엘레나: 그리고 또 무슨 말씀을 하러 오셨어요?
 
-05. LEONARDO: Uma coisa difícil: o comitê da Ipê decidiu que o CEO, quem traz somos nós.
-    레오나르두: 어려운 얘기예요. 이페 위원회가 CEO는 우리가 데려오기로 결정했어요.
+05. LEONARDO: Uma coisa difícil: o comitê da Ipê decidiu que quem vai trazer o novo CEO somos nós.
+    레오나르두: 어려운 얘기예요. 이페 위원회가 새 CEO는 우리가 데려오기로 결정했어요.
 
 06. HELENA: Entendo.
     엘레나: 알겠어요.
@@ -62,7 +63,7 @@
 10. HELENA: Porque eu não queria que o meu emprego virasse moeda de troca na mesa de negociação.
     엘레나: 제 자리가 협상 테이블에서 거래 수단이 되는 게 싫었으니까요.
 
-11. HELENA: Se eu pedisse o meu cargo, teria que ceder em outra coisa, talvez num emprego da Neusa.
+11. HELENA: Se eu pedisse o meu cargo, teria que ceder em outra coisa, talvez no emprego da Neusa.
     엘레나: 제 자리를 요구했다면 다른 걸 양보해야 했을 거예요. 어쩌면 네우자의 일자리 같은 걸요.
 
 12. LEONARDO: Você é a negociadora mais estranha que eu já conheci, e olha que eu conheci muitas.
@@ -71,8 +72,8 @@
 13. HELENA: E o comitê decidiu isso sozinho, ou alguém sugeriu que eu não ficasse?
     엘레나: 위원회가 혼자 결정한 거예요, 아니면 제가 남지 않게 누가 제안한 거예요?
 
-14. LEONARDO: Alguém comentou que você faz perguntas demais, mas eu não disse quem foi, e não vou dizer.
-    레오나르두: 누가 당신이 질문을 너무 많이 한다고 하더군요. 하지만 누군지는 말 안 했고, 앞으로도 안 할 거예요.
+14. LEONARDO: Alguém comentou que você faz perguntas demais, mas quem foi eu não digo, nem agora nem depois.
+    레오나르두: 누가 당신이 질문을 너무 많이 한다고 하더군요. 하지만 누군지는 지금도, 나중에도 말 안 할 거예요.
 
 15. HELENA: Não precisava dizer, senhor Leonardo.
     엘레나: 말씀 안 하셔도 돼요, 레오나르두 씨.
@@ -92,7 +93,7 @@
     엘레나: 남아도 돼요, 치아구. 숫자를 제대로 아는 사람이 필요할 테니까요.
 
 20. THIAGO: Eles vão precisar de alguém que concorde com eles, e isso eu nunca soube fazer.
-    치아구: 그들한테 필요한 건 자기들한테 동의해 줄 사람이에요. 그건 내가 한 번도 해 본 적이 없어요.
+    치아구: 그들한테 필요한 건 자기들한테 동의해 줄 사람이에요. 그건 내가 한 번도 할 줄 몰랐던 일이고요.
 
 21. SANDRA: Dona Helena, o pessoal todo está me perguntando se é verdade que a senhora vai embora.
     산드라: 엘레나 대표님, 다들 저한테 대표님이 떠나시는 게 사실이냐고 물어봐요.
@@ -106,7 +107,7 @@
 24. HELENA: E você sempre tinha razão.
     엘레나: 그리고 당신은 늘 옳았죠.
 
-25. SANDRA: Eu anotei tudo desses oito meses, porque um dia alguém vai querer ler essa história.
+25. SANDRA: Eu anotei tudo o que aconteceu nesses oito meses, porque um dia alguém vai querer ler essa história.
     산드라: 이 8개월 동안 있었던 일을 다 적어 뒀어요. 언젠가 누군가는 이 이야기를 읽고 싶어 할 테니까요.
 
 26. HELENA: Guarda bem esse caderno, Sandra.
@@ -130,7 +131,7 @@
 32. THIAGO: Três: o fluxo de caixa enviado para o Furtado toda sexta, sem esquecer nenhuma semana.
     치아구: 셋, 매주 금요일 푸르타두에게 현금흐름표 보내기. 한 주도 빠짐없이.
 
-33. THIAGO: Quatro: as parcelas da PLR pagas em dia, sem nenhum atraso, porque foi isso que a gente prometeu.
+33. THIAGO: Quatro: as parcelas da PLR pagas em dia, sem atraso, porque foi isso que a gente prometeu.
     치아구: 넷, PLR 분할금은 하루도 늦지 않게. 그게 우리가 한 약속이니까요.
 
 34. THIAGO: Cinco: o gabarito do Kauã em todas as linhas. Seis: ouvir a Neusa primeiro, antes de decidir.
@@ -170,7 +171,7 @@
     엘레나: 방금 나를 "você"라고 불렀네요.
 
 46. NEUSA: Levei oito meses, mas finalmente consegui, bem na semana em que você vai embora.
-    네우자: 8개월이나 걸렸지만 드디어 됐네요. 하필 당신이 떠나는 주에요.
+    네우자: 8개월이나 걸렸지만 드디어 됐네요. 하필 당신이 떠나는 주예요.
 
 47. HELENA: Missão cumprida, Neusa?
     엘레나: 임무 완수예요, 네우자?
@@ -213,7 +214,7 @@
 59. OPERÁRIO: Discurso! Discurso!
     노동자: 연설! 연설!
 
-60. HELENA: Eu não vou fazer discurso, mas vou dizer só uma coisa, igual ao primeiro dia.
+60. HELENA: Eu não vou fazer discurso, mas vou dizer só uma coisa, como no primeiro dia.
     엘레나: 연설은 안 할게요. 대신 첫날처럼 하나만 말할게요.
 
 61. HELENA: Esta fábrica não precisava de uma presidente, precisava ser ouvida, porque vocês sempre souberam o caminho.
@@ -225,14 +226,14 @@
 63. HELENA: Valdir! Você veio mesmo?
     엘레나: 발지르! 정말 와 주셨어요?
 
-64. VALDIR: Vim, sim. Em quarenta anos de sindicato, é a primeira festa de patrão que eu frequento.
+64. VALDIR: Vim, sim. Em quarenta anos de sindicato, é a primeira festa de patrão a que eu venho.
     발지르: 왔소. 노조 40년 동안 사장 파티에 온 건 이번이 처음이오.
 
 65. VALDIR: Helena, você prometeu três coisas: nenhuma demissão, as contas abertas e a PLR em dia.
     발지르: 엘레나, 당신은 세 가지를 약속했소. 해고 없음, 장부 공개, 그리고 제때 주는 PLR.
 
-66. VALDIR: E as três foram cumpridas, porque você cumpriu cada promessa que fez nesta fábrica.
-    발지르: 세 가지 다 지켜졌소. 당신은 이 공장에서 한 약속을 하나도 빠짐없이 지켰으니까.
+66. VALDIR: E as três foram cumpridas, coisa que eu nunca tinha visto um patrão fazer nesta fábrica.
+    발지르: 세 가지 다 지켜졌소. 이 공장에서 사장이 그러는 건 처음 봤소.
 
 67. CRISTINA: E a primeira parcela da PLR atrasada caiu ontem na conta, exatamente no dia combinado.
     크리스치나: 그리고 밀린 PLR 첫 분할금이 어제 통장에 들어왔어요. 정확히 약속한 날에요.
@@ -299,7 +300,7 @@
 87. THIAGO: O auditor contábil olha o balanço, mas ninguém olha a gestão, que é onde o problema nasce.
     치아구: 회계감사인은 재무제표를 보죠. 하지만 문제가 생기는 경영은 아무도 안 봐요.
 
-88. ERNESTO: Ele tem razão. Fui auditor quarenta anos e conferia números, mas nunca perguntava por quê.
+88. ERNESTO: Ele tem razão. Fui auditor por quarenta anos e conferia números, mas nunca perguntava por quê.
     에르네스투: 그 말이 맞소. 난 40년 동안 감사인으로 숫자는 확인했지만, 왜냐고는 한 번도 묻지 않았소.
 
 89. HELENA: Quem fiscaliza essa gente, então?
@@ -333,7 +334,7 @@
     치아구: 그래요. 우리 걸 차려요.
 
 99. HELENA: Sem clientes, sem escritório e sem dinheiro nenhum.
-    엘레나: 고객도, 사무실도, 돈도 하나 없이요.
+    엘레나: 고객도, 사무실도, 돈 한 푼도 없이요.
 
 100. THIAGO: Com cento e quarenta dias de reserva pessoal, que é o que eu calculei que a gente aguenta.
     치아구: 개인 비상금 140일 치로요. 우리가 버틸 수 있는 기간을 계산해 봤어요.
@@ -365,7 +366,7 @@
     앙젤루: 그렇소. 공장도 잘 돌아가고. 당신 덕분이오.
 
 109. HELENA: Graças à Neusa, ao Kauã e ao Valdir, e ao senhor, que teve coragem de me chamar.
-    엘레나: 네우자, 카우앙, 발지르 덕분이죠. 그리고 저를 불러 주신 용기 있는 세우 앙젤루 덕분이고요.
+    엘레나: 네우자, 카우앙, 발지르 덕분이죠. 그리고 저를 부를 용기를 내 주신 세우 앙젤루 덕분이고요.
 
 110. ÂNGELO: Eu vendi a fábrica, Helena, mas o nome continua na porta, e isso foi por sua causa.
     앙젤루: 난 공장을 팔았소, 엘레나. 하지만 이름은 정문에 남아 있지. 그건 당신 덕분이오.

@@ -49,7 +49,7 @@
     치아구: 아직 못 정했어요. 엘레나는 이걸 원하고 나는 저걸 원해서요.
 
 08. SEU JAIR: Como todo casal.
-    세우 자이르: 다른 부부들처럼.
+    세우 자이르: 부부들이 다 그렇죠.
 
 09. HELENA: Não somos casal, seu Jair, somos sócios.
     엘레나: 부부 아니에요, 세우 자이르. 동업자예요.
@@ -98,8 +98,8 @@
 23. HELENA: Dona Kim, é a Helena! Estou bem, sim, e a loja, está indo bem? Que ótimo!
     엘레나: 김 여사님, 엘레나예요! 네, 잘 지내요. 가게는 잘되세요? 다행이네요!
 
-24. HELENA: Ela disse que a loja não precisa de auditoria, o que ela precisa é de mais costureira.
-    엘레나: 가게엔 감사가 필요 없대요. 필요한 건 재봉사래요.
+24. HELENA: Ela disse que a loja não precisa de auditoria, o que ela precisa é de mais costureiras.
+    엘레나: 가게엔 감사가 필요 없대요. 필요한 건 재봉사를 더 구하는 거래요.
 
 25. THIAGO: Duas ligações de vinte, e já são dois "não".
     치아구: 스무 통 중 두 통에 벌써 "아니요"가 둘이에요.
@@ -149,11 +149,11 @@
 40. HELENA: Ganha menos, mas dorme melhor.
     엘레나: 덜 벌죠. 대신 더 잘 자고요.
 
-41. THIAGO: Dormir não paga aluguel. Eram cento e quarenta dias de reserva, e já sobraram só cento e vinte.
+41. THIAGO: Dormir não paga aluguel. Eram cento e quarenta dias de reserva, e agora só sobram cento e vinte.
     치아구: 잠이 월세를 내 주진 않아요. 비상금이 140일 치였는데 벌써 120일밖에 안 남았어요.
 
-42. HELENA: Então temos vinte dias para o primeiro cliente, e nada de pânico.
-    엘레나: 그럼 첫 고객까지 20일 있는 거예요. 당황하지 말아요.
+42. HELENA: Então temos cento e vinte dias para achar o primeiro cliente, e nada de pânico.
+    엘레나: 그럼 첫 고객을 찾을 시간이 120일 있는 거예요. 당황하지 말아요.
 
 43. THIAGO: Eu não entro em pânico, eu faço planilha de pânico, o que é bem diferente.
     치아구: 난 당황 안 해요. 당황 스프레드시트를 만들 뿐이죠. 그건 완전히 다른 거예요.
@@ -220,8 +220,8 @@
 63. THIAGO: Dentro da VLA? A Lumen fica dentro da própria VLA?
     치아구: VLA 안에요? 루멘이 VLA 안에 있다고요?
 
-64. BIA: Fica, e quem tem a chave é o Rodrigo, e também a dona Zuleica.
-    비아: 있어요. 열쇠는 호드리구가 갖고 있고, 조이레이카 여사님도 갖고 있어요.
+64. BIA: Fica, e a chave só o Rodrigo e a dona Zuleica têm.
+    비아: 있어요. 열쇠는 호드리구랑 조이레이카 여사님만 갖고 있어요.
 
 65. HELENA: A dona Zuleica... Ela falou de gavetas comigo, justamente no meu último dia.
     엘레나: 조이레이카 여사님이... 하필 내 마지막 날 나한테 서랍 얘기를 하셨어요.
@@ -244,7 +244,7 @@
 71. BIA: E eu cruzei isso com uma lista de empresas compradas pela Ipê Capital, que também é pública.
     비아: 그걸 이페 캐피털이 인수한 회사 목록이랑 대조해 봤어요. 그것도 공개된 거고요.
 
-72. BIA: São sete empresas em que a VLA fez diagnóstico e, um ano depois, a Ipê comprou barato.
+72. BIA: São sete empresas que passaram por diagnóstico da VLA e, um ano depois, foram compradas barato pela Ipê.
     비아: VLA가 진단을 하고 1년 뒤에 이페가 싸게 사들인 회사가 일곱 개예요.
 
 73. BIA: Incluindo a Moretti, e a TransVale também.
@@ -253,8 +253,8 @@
 74. THIAGO: Isso é um padrão, Bia, não é coincidência nenhuma.
     치아구: 그건 패턴이에요, 비아. 절대 우연이 아니에요.
 
-75. BIA: É um padrão, só isso, porque são datas e nomes. Ainda não dá pra provar nada.
-    비아: 패턴이죠, 그것뿐이에요. 날짜랑 이름뿐이라서요. 아직 아무것도 증명할 수 없어요.
+75. BIA: É só um padrão, feito de datas e nomes. Ainda não dá pra provar nada.
+    비아: 패턴일 뿐이에요. 날짜랑 이름뿐이라서요. 아직 아무것도 증명할 수 없어요.
 
 76. HELENA: Ela tem razão, porque um padrão levanta suspeita, mas não prova crime nenhum.
     엘레나: 비아 말이 맞아요. 패턴은 의심을 불러일으키지만 범죄를 증명하진 못해요.
@@ -280,19 +280,19 @@
     엘레나: 에르네스투 박사님! 와 주셨네요!
 
 83. ERNESTO: Eu disse que viria quando tivessem uma sala, e isto é uma sala, por pouco.
-    에르네스투: 사무실이 생기면 오겠다고 했지. 이건 사무실이오. 간신히지만.
+    에르네스투: 사무실이 생기면 오겠다고 했소. 이건 사무실이오. 겨우 그렇게 부를 만하지만.
 
 84. BIA: O senhor é o auditor da Moretti? A Helena me falou muito do senhor.
     비아: 모레치 감사인이시죠? 엘레나가 박사님 얘기 많이 했어요.
 
-85. ERNESTO: Ex-auditor. E a senhorita é a do pen drive, que eu ouvi da porta, porque a parede é fina.
+85. ERNESTO: Ex-auditor. E a senhorita é a do pen drive. Ouvi tudo da porta, porque a parede é fina.
     에르네스투: 전직 감사인이오. 그리고 아가씨가 그 USB 주인이군. 벽이 얇아서 문밖에서 다 들었소.
 
 86. HELENA: Então o senhor ouviu tudo. O que acha disso?
     엘레나: 그럼 다 들으셨겠네요. 어떻게 생각하세요?
 
 87. ERNESTO: Acho que vocês estão a um passo do maior erro da vida de vocês.
-    에르네스투: 당신들이 인생 최대의 실수를 저지르기 한 걸음 직전이라고 생각하오.
+    에르네스투: 당신들이 인생 최대의 실수에서 딱 한 걸음 떨어져 있다고 생각하오.
 
 88. THIAGO: Que erro?
     치아구: 무슨 실수요?
