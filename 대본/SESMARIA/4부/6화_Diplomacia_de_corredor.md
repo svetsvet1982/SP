@@ -76,13 +76,13 @@
     유럽 대표: 또 6조예요? 바쿠에서 마무리한 줄 알았는데.
 
 18. NEGOCIADOR: Fechamos as regras. Agora a gente briga pelos números, que é onde mora o dinheiro.
-    협상가: 남미 협상가: 규칙은 정했죠. 이제는 숫자를 두고 싸우는 거예요. 돈이 거기 있으니까.
+    남미 협상가: 규칙은 정했죠. 이제는 숫자를 두고 싸우는 거예요. 돈이 거기 있으니까.
 
 19. DELEGADA EUROPEIA: Sempre os números. E o fundo das florestas tropicais, que vocês tinham prometido?
     유럽 대표: 늘 숫자죠. 그럼 약속했던 열대우림 기금은요?
 
 20. NEGOCIADOR: Promessas lindas. Dinheiro, só depois do jantar, se sobrar.
-    협상가: 남미 협상가: 약속은 아름답죠. 돈은 저녁 먹고 나서, 남으면요.
+    남미 협상가: 약속은 아름답죠. 돈은 저녁 먹고 나서, 남으면요.
 
 21. HENRIQUE: Débora. Mesa da esquerda. Escuta sem que eles percebam.
     엔히키: 데보라. 왼쪽 테이블. 눈치 못 채게 들어 봐.
@@ -106,7 +106,7 @@
     청년 활동가: 실례지만, 여기 콘센트 있어요? 본회의 도중에 폰이 꺼졌어요.
 
 28. GARÇOM: Tomada só atrás do freezer, mana. Pede pro moço ali, que ele não morde.
-    종업원: 콘센트는 냉동고 뒤에만 있어, 언니. 저기 아저씨한테 부탁해. 안 물어.
+    종업원: 콘센트는 냉동고 뒤에만 있어, 아가씨. 저기 아저씨한테 부탁해. 안 물어.
 
 29. HENRIQUE: Pode usar. Eu só estou ocupando a cadeira, enquanto espero alguém.
     엔히키: 쓰세요. 누구 기다리면서 의자만 차지하고 있는 거라서.
@@ -124,7 +124,7 @@
     아시아 대표: 핵심광물 없이는 전환도 없어요. 이 정상회의에 온 사람은 다 알죠.
 
 34. NEGOCIADOR: E quem tem os minerais, na sua opinião?
-    협상가: 남미 협상가: 그럼 당신 생각엔 광물은 누가 갖고 있죠?
+    남미 협상가: 그럼 당신 생각엔 광물은 누가 갖고 있죠?
 
 35. DELEGADO: Quem tem a terra. Ou quem tem o papel da terra, o que nem sempre é a mesma coisa.
     아시아 대표: 땅을 가진 사람이요. 아니면 땅 서류를 가진 사람이거나. 늘 같은 사람은 아니죠.
@@ -159,8 +159,8 @@
 45. GARÇOM: Aquele alto, de terno claro. Pagou e pediu que eu dissesse: "Para o senhor Sakamoto."
     종업원: 저 키 큰 분, 밝은 양복 입은. 계산하고는 "사카모투 씨에게"라고 전해 달래요.
 
-46. DÉBORA: Ele sabe o seu nome. O de verdade, que nem está no crachá.
-    데보라: 네 이름을 알아. 출입증에도 없는 진짜 이름을.
+46. DÉBORA: Ele sabe o seu nome. O Sakamoto, que aqui só eu uso.
+    데보라: 네 이름을 알아. 여기선 나만 쓰는 '사카모투'를.
 
 47. HENRIQUE: Ele sempre soube. Fica aqui, Débora, e me cobre.
     엔히키: 그는 늘 알았어. 여기 있어, 데보라. 엄호해 줘.
@@ -182,8 +182,8 @@
 52. HENRIQUE: Férias na Amazônia? Eu duvido.
     엔히키: 아마존으로 휴가요? 그럴 리가.
 
-53. JACK: Trabalho. O seu nome entrou no nosso pavilhão hoje, às nove e trinta.
-    잭: 일이에요. 오늘 9시 30분에 당신 이름이 우리 파빌리온에 들어왔어요.
+53. JACK: Trabalho. O seu nome entrou hoje, às nove e trinta, no pavilhão que as nossas empresas alugaram.
+    잭: 일이에요. 오늘 9시 30분에 당신 이름이 우리 기업들이 빌린 파빌리온에 들어왔어요.
 
 54. HENRIQUE: Não era eu. E o senhor sabe disso.
     엔히키: 저 아니었어요. 당신도 알잖아요.
@@ -194,14 +194,14 @@
 56. HENRIQUE: E o que diria esse relatório?
     엔히키: 그 보고서엔 뭐라고 쓰여 있을까요?
 
-57. JACK: Que um ex-espião brasileiro visitou o nosso pavilhão, e depois o pavilhão chinês. Isso é suficiente.
-    잭: 브라질 전직 스파이가 우리 파빌리온에 갔다가 중국 파빌리온에도 갔다고요. 그거면 충분하죠.
+57. JACK: Que um ex-espião brasileiro visitou o pavilhão americano, e depois o chinês. Isso é suficiente.
+    잭: 브라질 전직 스파이가 미국 파빌리온에 갔다가 중국 파빌리온에도 갔다고요. 그거면 충분하죠.
 
 58. HENRIQUE: O chinês também? No mesmo dia?
     엔히키: 중국 쪽도요? 같은 날?
 
-59. JACK: Às dez e quarenta. O seu nome é muito turista hoje, senhor Sakamoto.
-    잭: 10시 40분에. 오늘 당신 이름은 관광을 많이 다니네요, 사카모투 씨.
+59. JACK: Às onze e quarenta. O seu nome é muito turista hoje, senhor Sakamoto.
+    잭: 11시 40분에. 오늘 당신 이름은 관광을 많이 다니네요, 사카모투 씨.
 
 60. HENRIQUE: Querem que pareça que eu vendo para os dois lados. Um agente duplo de manual.
     엔히키: 제가 양쪽에 다 판다고 보이게 하려는 거군요. 교과서적인 이중간첩처럼.
@@ -301,8 +301,8 @@
 91. HENRIQUE: O meu nome visitou o seu pavilhão hoje, sem que eu tivesse colocado os pés lá.
     엔히키: 오늘 제가 발도 들이지 않았는데 제 이름이 당신네 파빌리온을 방문했더군요.
 
-92. LIN: Às dez e quarenta. Ficou quatro minutos e não tomou o nosso chá, o que foi um erro.
-    린: 10시 40분이요. 4분 머물렀고 우리 차는 안 마셨어요. 그게 실수였죠.
+92. LIN: Às onze e quarenta. Ficou quatro minutos e não tomou o nosso chá, o que foi um erro.
+    린: 11시 40분이요. 4분 머물렀고 우리 차는 안 마셨어요. 그게 실수였죠.
 
 93. HENRIQUE: A senhora sabe que não era eu.
     엔히키: 저 아니었다는 거 아시잖아요.
@@ -450,7 +450,7 @@
 140. LIN: E isso, o senhor também já sabia.
      린: 그것도 이미 알고 계셨죠.
 
-141. DÉBORA: Henrique. A Luísa achou o dono dos seis barcos que compraram em dinheiro.
+141. DÉBORA: Henrique. A Luísa achou o dono dos seis barcos comprados em dinheiro.
      데보라: 엔히키. 루이자가 현금으로 산 배 여섯 척의 주인을 찾았어.
 
 142. HENRIQUE: Quem? Alguém que a gente conheça?

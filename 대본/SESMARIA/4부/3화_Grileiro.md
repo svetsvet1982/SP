@@ -12,7 +12,7 @@
 > - 문법 초점: 대과거(tinha morrido, tinha sido aberta) · 과거 반사실(se tivesse olhado…, teria visto) · 관계사 cujo/onde · 접속법 현재·과거(antes que, sem que, como se) · 조건법(seria, poderia) · 간접화법(disseram que…)
 > - 핵심 어휘: grilagem/grileiro, crédito de carbono, igarapé, desmatamento, terra indígena, demarcação, cartório, licença ambiental, cúpula · 복습(이전 부): fonte, vazar/vazamento, sigilo, mandado
 > - 이번 화의 복선 설치: 등기소장 Socorro의 조카가 Sesmaria Capital에 근무(→ 이후 수사) · 감사보고서 1차본 「검증 불가 권고」(→12화 증거) · Bia를 찍은 연구소 = Vitória의 Instituto Floresta Viva(→7화)
-> - 복선 회수: 1화 Iraci의 「grilo」 설명 · 1화 Jandira가 말한 망자 Osvaldo Siqueira · 2화 Gerson의 「보아 이스페란사 농장」 · 「Quem paga a conta?」(82번 턴)
+> - 복선 회수: 1화 Iraci의 「grilo」 설명 · 1화 Jandira가 말한 망자 Osvaldo Siqueira · 2화 Nanda가 찾아낸 「보아 에스페란사 농장」 · 「Quem paga a conta?」(82번 턴)
 
 ---
 
@@ -26,8 +26,8 @@
 02. HENRIQUE: Eu sei. Por isso cheguei às sete, antes que chegasse mais alguém.
     엔히키: 압니다. 그래서 다른 사람이 오기 전에 일곱 시에 왔죠.
 
-03. ADEMIR: O senhor é o segundo que me espera nesta porta esta semana, e ainda é quarta-feira.
-    아데미르: 이번 주에 이 문 앞에서 날 기다린 사람이 당신이 두 번째예요. 아직 수요일인데.
+03. ADEMIR: O senhor é o segundo que me espera nesta porta desde sábado, e ainda é segunda-feira.
+    아데미르: 토요일 이후로 이 문 앞에서 날 기다린 사람이 당신이 두 번째예요. 아직 월요일인데.
 
 04. HENRIQUE: Quem foi o primeiro?
     엔히키: 첫 번째는 누구였습니까?
@@ -169,8 +169,8 @@
 49. ADEMIR: Eu tenho a chave, mas ela tem um sobrinho que trabalha na Sesmaria Capital.
     아데미르: 나도 열쇠가 있죠. 하지만 그 여자는 조카가 세스마리아 캐피털에서 일해요.
 
-50. ADEMIR: Fotografa tudo, mas eu quero que o meu nome não saia em jornal nenhum. Isso é sigilo.
-    아데미르: 다 찍어 가요. 근데 내 이름은 어떤 신문에도 안 나왔으면 해요. 그건 비밀이에요.
+50. ADEMIR: Fotografa tudo, mas eu não quero que o meu nome saia em jornal nenhum. Isso fica em sigilo.
+    아데미르: 다 찍어 가요. 근데 내 이름은 어떤 신문에도 안 나왔으면 해요. 이건 비밀로 해 줘요.
 
 ### 장면 2 — 오후, 강변 호텔 방, Nanda와 화상 통화
 
@@ -219,7 +219,7 @@
 65. NANDA: Terra Indígena Igarapé Grande, limite da Funai. Declarada em 2016, mas a demarcação nunca terminou.
     난다: 이가라페 그란지 원주민 보호구역, 국립원주민재단 경계선. 2016년에 선포됐는데 경계 확정은 끝난 적이 없어.
 
-66. HENRIQUE: E quanto um sobrepõe o outro?
+66. HENRIQUE: E quanto um se sobrepõe ao outro?
     엔히키: 둘이 얼마나 겹쳐?
 
 67. NANDA: Vou colocar uma camada em cima da outra, pra você ver com os seus olhos. Olha só.
@@ -240,8 +240,8 @@
 72. HENRIQUE: Arrogância. Eles tinham certeza de que ninguém ia olhar.
     엔히키: 오만이지. 아무도 안 볼 거라고 확신했던 거야.
 
-73. NANDA: Tem mais. Lembra a tal adicionalidade que o norueguês te explicou?
-    난다: 더 있어. 노르웨이 사람들이 설명해 준 그 추가성 기억나?
+73. NANDA: Tem mais. Lembra da tal adicionalidade que o pessoal do fundo te explicou?
+    난다: 더 있어. 기금 사람들이 설명해 준 그 추가성 기억나?
 
 74. HENRIQUE: O dinheiro que se ganha por não desmatar.
     엔히키: 벌목 안 하는 대가로 받는 돈.
@@ -377,11 +377,11 @@
 117. CAIO: ...
      카이우: ……
 
-118. HENRIQUE: Ou você fica com o PDF e com o medo, sozinho, num hotel de Manaus.
-     엔히키: 아니면 마나우스 호텔방에서 PDF랑 두려움을 혼자 끌어안고 있든가.
+118. HENRIQUE: Ou você fica com o PDF e com o medo, sozinho, num quarto de hotel qualquer.
+     엔히키: 아니면 아무 호텔방에서 PDF랑 두려움을 혼자 끌어안고 있든가.
 
 119. CAIO: O senhor é sempre gentil assim?
-     카이우: 아저씨는 원래 이렇게 친절하세요?
+     카이우: 선생님은 원래 이렇게 친절하세요?
 
 120. HENRIQUE: Só com quem eu gosto. As duas versões, Caio, e também a aprovação final.
      엔히키: 좋아하는 사람한테만. 두 버전 다, 카이우. 그리고 최종 승인서도.
@@ -395,8 +395,8 @@
 123. CAIO: Por causa de quem assinou. Eu nunca entendi como uma coisa dessas seria permitida.
      카이우: 서명한 사람 때문에요. 그런 게 어떻게 허용되는지 전혀 이해가 안 됐어요.
 
-124. LUÍSA: Como pode o quê? Fala, Caio.
-     루이자: 뭐가 어떻게 된다는 건데? 말해, 카이우.
+124. LUÍSA: Permitida como? Fala, Caio.
+     루이자: 뭐가 허용된다는 건데? 말해, 카이우.
 
 125. CAIO: A pessoa que aprova o crédito é a mesma que vende o crédito.
      카이우: 배출권을 승인하는 사람이 배출권을 파는 사람이랑 같아요.
@@ -410,7 +410,7 @@
      카이우: 인증기관엔 이사회가 있는데, 그 의장이 프로젝트마다 최종 승인을 해요.
 
 128. LUÍSA: E o presidente é sócio da Floresta Viva?
-     루이자: 그 이사장이 플로레스타 비바 지분을 갖고 있다고?
+     루이자: 그 의장이 플로레스타 비바 지분을 갖고 있다고?
 
 129. CAIO: Não oficialmente. Oficialmente, é "membro independente", como se isso quisesse dizer alguma coisa.
      카이우: 공식적으론 아니죠. 공식적으론 "독립 위원"이에요. 그게 무슨 의미라도 있는 것처럼.
@@ -445,8 +445,8 @@
 139. HENRIQUE: Data?
      엔히키: 날짜는?
 
-140. LUÍSA: Vinte de outubro, duas semanas antes da COP. Como se tivessem planejado o calendário.
-     루이자: 10월 20일. COP 2주 전. 일정을 짜 놓기라도 한 것처럼.
+140. LUÍSA: Vinte de outubro, três semanas antes da COP. Como se tivessem planejado o calendário.
+     루이자: 10월 20일. COP 3주 전. 일정을 짜 놓기라도 한 것처럼.
 
 141. HENRIQUE: Na hora certa para o anúncio na cúpula. Quem assina?
      엔히키: 정상회의 발표에 딱 맞는 시점이네. 서명한 사람은?

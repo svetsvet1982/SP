@@ -68,7 +68,7 @@
 
 ### 장면 1 — 같은 방, 오전 8시 05분
 
-16. HENRIQUE: A Vitória disse que vocês têm um problema de imagem e que precisariam de um relatório limpo.
+16. HENRIQUE: A Vitória disse que vocês têm um problema de imagem e que precisam de um relatório limpo.
     엔히키: 비토리아 말로는 이미지 문제가 있어서 깨끗한 보고서가 필요하다던데요.
 
 17. LOURENÇO: Três reportagens. Duas mentirosas, uma imprecisa. Nenhuma que um juiz aceitaria como prova.
@@ -143,8 +143,8 @@
 40. HENRIQUE: Por que em inglês?
     엔히키: 왜 영어죠?
 
-41. LOURENÇO: O investidor novo é de Delaware e não lê português. Prefere que seja assim.
-    로렌수: 새 투자자가 델라웨어 쪽이라 포르투갈어를 못 읽죠. 본인도 그 편을 좋아하고요.
+41. LOURENÇO: O investidor novo é de Delaware. Não lê português e exige que tudo seja em inglês.
+    로렌수: 새 투자자가 델라웨어 쪽이에요. 포르투갈어를 못 읽어서 전부 영어로 해 달라고 하죠.
 
 42. HENRIQUE: Para escrever qualquer coisa que preste, eu preciso ver as transações. Todas.
     엔히키: 쓸 만한 걸 쓰려면 거래 내역을 봐야 해요. 전부 다.
@@ -179,10 +179,10 @@
     난다: 와, 이 엑셀 만든 사람은 부끄러움이란 걸 모르나 봐.
 
 52. HENRIQUE: Boa noite pra você também, Nanda.
-    엔히키: 너도 좋은 밤이다, 난다.
+    엔히키: 그래, 나도 반갑다, 난다.
 
 53. NANDA: Boa noite, tio. Dez mil e quatrocentas linhas. Tá ligado no que tem aqui?
-    난다: 좋은 밤, 아저씨. 1만 4백 줄. 여기 뭐 있는지 알아?
+    난다: 안녕, 아저씨. 1만 4백 줄. 여기 뭐 있는지 알아?
 
 54. HENRIQUE: Ainda não. Por isso eu atravessei a cidade até o Capão, antes que alguém apagasse alguma coisa.
     엔히키: 아직 몰라. 그래서 누가 뭘 지우기 전에 도시를 가로질러 카팡까지 왔지.
@@ -199,7 +199,7 @@
 58. HENRIQUE: E os CPFs vêm de onde?
     엔히키: 주민번호는 어디서 나오는데?
 
-59. NANDA: Vazamento, mano. Tem banco de dados vendendo no Telegram por dez reais, pra quem quiser.
+59. NANDA: Vazamento, mano. Tem banco de dados à venda no Telegram por dez reais, pra quem quiser.
     난다: 유출이지. 텔레그램에서 데이터베이스를 10헤알에 팔아, 원하는 사람 누구한테나.
 
 60. HENRIQUE: Dez reais por pessoa?
@@ -315,8 +315,8 @@
 96. JÉFERSON: Sei lá. Umas mil pratas? Ele disse que era coisa pequena, que eu nem ia perceber.
     제페르송: 몰라요. 천 헤알쯤? 별거 아니라고, 나는 눈치도 못 챌 거라고 했어요.
 
-97. HENRIQUE: Nove milhões e duzentos mil reais. Em três meses.
-    엔히키: 9백2십만 헤알. 석 달 동안.
+97. HENRIQUE: Nove milhões e duzentos mil reais. Só em março.
+    엔히키: 9백2십만 헤알. 3월 한 달에만요.
 
 98. JÉFERSON: Nove o quê? Para, tio. Isso é zoeira.
     제페르송: 9 뭐요? 그만해요, 아저씨. 장난이죠.
@@ -483,4 +483,4 @@
 
 ## 다음 화 예고
 
-2부 3화 — «Desconto indevido» — 일요일 점심, Dona Keiko의 부엌. Bia가 깔아 준 앱 속 연금 명세서에 가입한 적 없는 「AAPB」 회비가 3년째 빠져나가고 있다. Santo Amaro의 협회 주소는 텅 빈 상가, 그 앞엔 매달 5일마다 노인들이 줄을 선다. 그리고 협회 대표가 사라진다.
+2부 3화 — «Desconto indevido» — 수요일 저녁, Dona Keiko의 부엌. Bia가 깔아 준 앱 속 연금 명세서에 가입한 적 없는 「AAPB」 회비가 3년째 빠져나가고 있다. Santo Amaro의 협회 주소는 텅 빈 상가, 그 앞엔 매달 5일마다 노인들이 줄을 선다. 그리고 협회 대표가 사라진다.

@@ -45,8 +45,8 @@
 08. HENRIQUE: Menor de idade não pode apostar, nem que o pai deixe.
     엔히키: 미성년자는 베팅 못 해. 아빠가 허락해도.
 
-09. BIA: Pai. Usa o CPF do avô. Todo mundo sabe disso.
-    비아: 아빠. 할아버지 주민번호 쓰면 돼. 다 아는 거야.
+09. BIA: Pai. A galera usa o CPF do avô. Todo mundo sabe disso.
+    비아: 아빠. 다들 할아버지 주민번호 써. 다 아는 거야.
 
 10. HENRIQUE: E o pagamento? Se ninguém tem conta no próprio nome, como o dinheiro entra?
     엔히키: 결제는? 자기 이름으로 된 계좌도 없는데, 돈이 어떻게 들어가?
@@ -182,7 +182,7 @@
     루이자: 고마워, 두두. 이쪽은 엔히키, 기사 자문이야. 숫자가 필요할 때를 대비해서.
 
 53. DUDU: Consultor? Mano, ele tem cara de fiscal da Receita, desses que caçam sonegação.
-    두두: 자문? 형, 저 사람 국세청 조사관 얼굴인데. 탈세 잡으러 다니는 그런.
+    두두: 자문? 와, 저 사람 국세청 조사관 얼굴인데. 탈세 잡으러 다니는 그런.
 
 54. HENRIQUE: Pior. Eu sou da Mooca.
     엔히키: 더 나빠요. 모오카 출신이에요.
@@ -197,7 +197,7 @@
     두두: 과이아나지스 옥상에서요. 금 간 폰이랑 큰 꿈 하나로, 가족 여러분.
 
 58. LUÍSA: E hoje?
-    루이자: 그럼 지금은요?
+    루이자: 그럼 지금은?
 
 59. DUDU: Hoje é estúdio, carro, casa pra minha mãe. Tudo com green, se Deus quiser.
     두두: 지금은 스튜디오, 차, 엄마 집. 다 그린으로. 신이 허락하신다면.
@@ -233,7 +233,7 @@
     두두: 늘은 아니에요. 가끔 일부러 져요. 진짜처럼 보이게.
 
 70. LUÍSA: E os teus seguidores apostam com dinheiro de verdade.
-    루이자: 근데 팔로워들은 진짜 돈으로 베팅하잖아요.
+    루이자: 근데 네 팔로워들은 진짜 돈으로 베팅하잖아.
 
 71. DUDU: Eles são adultos. Eles sabem o que fazem, ou deveriam saber.
     두두: 다 어른이에요. 자기가 뭘 하는지 알아요. 아니면 알아야 하고요.
@@ -251,13 +251,13 @@
     두두: 다 알죠. 브라질을 내가 만든 건 아니잖아요.
 
 76. LUÍSA: Quanto tu ganha quando um seguidor perde, Dudu?
-    루이자: 팔로워 한 명이 잃으면 얼마를 벌어요, 두두?
+    루이자: 팔로워 한 명이 잃으면 넌 얼마 벌어, 두두?
 
 77. DUDU: Isso não tem na pauta. Vocês disseram que era sobre sucesso.
     두두: 그건 질문지에 없었는데요. 성공 얘기라면서요.
 
 78. LUÍSA: Isso é sucesso. Trinta por cento do prejuízo deles. Confirma?
-    루이자: 그게 성공이죠. 그 사람들 손실의 30퍼센트. 맞아요?
+    루이자: 그게 성공이지. 그 사람들 손실의 30퍼센트. 맞아?
 
 79. DUDU: Quem te falou isso?
     두두: 누가 그래요?
@@ -266,16 +266,16 @@
     엔히키: 아무도 말할 필요 없어요. 제휴 계약은 표준이라 어떤 변호사든 알아볼 거예요.
 
 81. DUDU: Mano, eu vou chamar a Paty. Isso aqui virou interrogatório.
-    두두: 형, 패티 부를게요. 이거 심문이 됐잖아요.
+    두두: 아 진짜, 패티 부를게요. 이거 심문이 됐잖아요.
 
 82. LUÍSA: Chama. Mas antes, me diz uma coisa só.
-    루이자: 불러요. 근데 그 전에, 딱 하나만.
+    루이자: 불러. 근데 그 전에, 딱 하나만.
 
 83. DUDU: Rápido.
     두두: 빨리요.
 
 84. LUÍSA: Tu deixaria o teu irmão mais novo apostar na GolBet?
-    루이자: 당신 남동생이라면 골벳에서 베팅하게 둘 거예요?
+    루이자: 네 남동생이라면 골벳에서 베팅하게 두겠어?
 
 85. DUDU: ... O meu irmão perdeu a moto lá. Em março.
     두두: …… 내 동생 거기서 오토바이 날렸어요. 3월에.
@@ -295,7 +295,7 @@
     두두: 걔가 내 라이브를 봤어요. 나처럼 딸 줄 알았대요.
 
 90. LUÍSA: E tu não ganha. Ninguém ganha.
-    루이자: 근데 당신은 안 따잖아요. 아무도 안 따요.
+    루이자: 근데 넌 안 따잖아. 아무도 못 따.
 
 91. DUDU: A casa ganha. A casa sempre ganha. Isso eu sei.
     두두: 하우스가 따죠. 하우스는 늘 따요. 그건 알아요.
@@ -303,8 +303,8 @@
 92. HENRIQUE: E quem é a casa, Dudu? Quem paga a conta?
     엔히키: 그럼 하우스는 누구죠, 두두? 계산은 누가 해요?
 
-93. DUDU: A GolBet, uma empresa de Curaçao. Eu nunca vi ninguém de lá, nem que quisesse.
-    두두: 골벳이요. 퀴라소 회사. 보고 싶어도 거기 사람은 한 번도 못 봤어요.
+93. DUDU: A GolBet, uma empresa de Curaçao. Nunca vi ninguém de lá, por mais que eu tenha pedido.
+    두두: 골벳이요. 퀴라소 회사. 몇 번을 부탁해도 거기 사람은 한 번도 못 봤어요.
 
 94. HENRIQUE: E o seu pagamento cai onde?
     엔히키: 당신 돈은 어디로 들어와요?

@@ -71,8 +71,8 @@
 16. TATU: Chegamos. Posto Ipê cento e catorze. Gasolina a quatro e noventa.
     타투: 도착. 이페 주유소 114호점. 휘발유 리터당 4.90.
 
-17. HENRIQUE: Quatro e noventa? Isso é abaixo do preço da refinaria. Nenhum posto honesto conseguiria vender assim.
-    엔히키: 4.90? 정유소 출고가보다 싸잖아. 정직한 주유소라면 이렇게 못 팔아.
+17. HENRIQUE: Quatro e noventa? Isso está abaixo do custo. Nenhum posto honesto conseguiria vender assim.
+    엔히키: 4.90? 원가보다 싸잖아. 정직한 주유소라면 이렇게 못 팔아.
 
 18. TATU: Ou a gasolina é milagre, ou não é gasolina.
     타투: 휘발유가 기적이거나, 휘발유가 아니거나.
@@ -107,14 +107,14 @@
 28. HENRIQUE: Magrão. O senhor é gerente de posto há muito tempo, ou começou depois que a rede foi vendida?
     엔히키: 마그랑. 주유소 관리한 지 오래됐어요, 아니면 체인이 팔린 다음에 시작했어요?
 
-29. MAGRÃO: Deste aqui, seis meses. Antes eu cuidava de um na Itapecerica, que hoje nem existe mais.
-    마그랑: 여기는 6개월. 그전엔 이타페세리카 쪽 하나를 맡았는데, 지금은 없어졌죠.
+29. MAGRÃO: Deste aqui, seis meses. Mas ainda cuido de um na Itapecerica, de vez em quando.
+    마그랑: 여기는 6개월. 그래도 이타페세리카 쪽 하나는 아직 가끔 봐요.
 
 30. HENRIQUE: Na Estrada de Itapecerica? Movimentado por lá?
-    엔히키: 이타페세리카 도로요? 거긴 손님 많았어요?
+    엔히키: 이타페세리카 도로요? 거긴 손님 많아요?
 
 31. MAGRÃO: Movimentado de gente. Gasolina, nem tanto. Por quê?
-    마그랑: 사람은 많았죠. 기름은 별로. 왜요?
+    마그랑: 사람은 많죠. 기름은 별로. 왜요?
 
 32. HENRIQUE: Mania de auditor. Eu conto bomba, conto carro, conto nota, seja onde for.
     엔히키: 감사인 버릇이에요. 어디서든 주유기 세고, 차 세고, 지폐 세죠.
@@ -164,11 +164,11 @@
 47. MAGRÃO: ...
     마그랑: ……
 
-48. HENRIQUE: Ele é piadista, não liga. Vamos? Não queria que me esperassem muito.
-    엔히키: 농담하는 사람이에요, 신경 쓰지 마요. 갈까요? 너무 기다리게 하고 싶진 않네요.
+48. HENRIQUE: Ele é piadista, não liga. Estão me esperando? Não queria que esperassem muito.
+    엔히키: 농담하는 사람이에요, 신경 쓰지 마요. 기다리고 있어요? 너무 기다리게 하고 싶진 않은데.
 
 49. MAGRÃO: Estão. Sobe a escada dos fundos. Sem pressa.
-    마그랑: 기다리죠. 뒤쪽 계단으로 올라가요. 천천히.
+    마그랑: 기다리고 있죠. 뒤쪽 계단으로 올라가요. 천천히.
 
 50. HENRIQUE: Escada de ferro. Dezenove degraus.
     엔히키: 철제 계단. 열아홉 개.
@@ -208,8 +208,8 @@
 61. BIEL: O moleque do Magrão. Eu resolvo isso hoje.
     비에우: 마그랑네 꼬마. 오늘 내가 해결하지.
 
-62. LOURENÇO: Não resolve nada. Moleque morto vira notícia, e notícia custaria mais que o moleque.
-    로렌수: 아무것도 해결하지 마세요. 죽은 꼬마는 뉴스가 되고, 뉴스는 그 꼬마보다 비싸게 먹힐 겁니다.
+62. LOURENÇO: Não resolve nada. Moleque morto vira notícia, e notícia custa mais caro que o moleque.
+    로렌수: 아무것도 해결하지 마세요. 죽은 꼬마는 뉴스가 되고, 뉴스는 그 꼬마보다 비싸게 먹힙니다.
 
 63. CLAYTON: Quanto?
     클레이통: 얼마나?
@@ -376,7 +376,7 @@
      클레이통: 그리고 거기 어머니랑 갔지. 우린 알아.
 
 117. HENRIQUE: Minha mãe paga quarenta e dois reais pra vocês. Quis ver pra onde ia o dinheiro.
-     엔히키: 우리 엄마가 당신들한테 42헤알씩 내요. 그 돈이 어디로 가는지 보고 싶어 했죠.
+     엔히키: 우리 엄마가 당신들한테 42헤알씩 내요. 그 돈이 어디로 가는지 보고 싶었어요.
 
 118. CLAYTON: ... Sua mãe é associada? Rapaz. Isso que é integridade.
      클레이통: …… 어머니가 회원이야? 이야. 그게 진짜 인테그리티네.
@@ -477,7 +477,7 @@
      클레이통: 이반, 세스마리아 사람 알아?
 
 150. IVAN: Não.
-     이반: 아니.
+     이반: 아뇨.
 
 ---
 

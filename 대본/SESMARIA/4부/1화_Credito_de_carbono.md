@@ -11,7 +11,7 @@
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 22단어 이내(낭독 예외 2회: 41·130번 턴).
 > - 문법 초점: 과거 반사실(se tivesse…, teria…) · 대과거(tinha morrido, nunca tinha existido) · 관계사 cujo/onde · 접속법 현재·미래(antes que, se for, quando tiver) · 조건법(seria, chamaria)
 > - 핵심 어휘: garimpo/garimpeiro, grilagem/grileiro, crédito de carbono, ribeirinho, igarapé, desmatamento, terra indígena, demarcação, cartório, mercúrio, balsa · 복습(이전 부): escuta, araponga, inquérito
-> - 이번 화의 복선 설치: 청년대표단을 후원하는 프레-COP 행사를 후원한 「잎사귀 로고의 연구소」(→3화·7화 Instituto Floresta Viva) · Iraci의 「grilo」 설명(→3화) · Jandira의 「Vamos ver.」(→4화 신뢰) · 미행하는 은색 Corolla(→2화)
+> - 이번 화의 복선 설치: 청년대표단 프레-COP 행사를 후원한 「잎사귀 로고의 연구소」(→3화·7화 Instituto Floresta Viva) · Iraci의 「grilo」 설명(→3화) · Jandira의 「Vamos ver.」(→4화 신뢰) · 미행하는 은색 Corolla(→2화)
 > - 복선 회수: 2부 12화 「Araponga de Faria Lima」 보도의 여파 · 3부 10화 Tatu의 죽음(Bia의 질문) · 1부 1화 「Ficou quieto. Isso é um sim.」의 변주 · 「Quem paga」 변주(74번 턴)
 
 ---
@@ -29,8 +29,8 @@
 03. MUNDICO: Mangueiras? O senhor sabe quanto tá a diária lá, agora que a COP encheu a cidade de gringo?
     문지쿠: 망게이라스? COP 때문에 도시가 외국인으로 꽉 찬 요즘, 거기 하룻밤에 얼만지 알아?
 
-04. HENRIQUE: Ainda bem que não sou eu que pago. Se fosse, eu teria ficado num hotel bem mais simples.
-    엔히키: 제가 내는 게 아니라 다행이죠. 제가 냈으면 훨씬 소박한 호텔에 묵었을 거예요.
+04. HENRIQUE: Ainda bem que não sou eu que pago. Se fosse, eu ficaria num hotel bem mais simples.
+    엔히키: 제가 내는 게 아니라 다행이죠. 제가 내는 거라면 훨씬 소박한 호텔에 묵을 거예요.
 
 05. MUNDICO: Ainda bem mesmo. Tão cobrando dez vezes mais, como se a floresta inteira coubesse num quarto.
     문지쿠: 다행이지, 진짜. 숲 전체가 방 하나에 들어가기라도 하는 것처럼 열 배씩 받는다니까.
@@ -70,8 +70,8 @@
 16. INGRID: Senhor Prado. O senhor chegou junto com a chuva, o que em Belém, me disseram, é sinal de pontualidade.
     잉그리드: 프라두 씨. 비랑 같이 도착하셨네요. 벨렝에선 그게 정시라는 뜻이라더군요.
 
-17. HENRIQUE: Me disseram que a chuva das três é o relógio da cidade.
-    엔히키: 오후 세 시 비가 이 도시의 시계라고 들었습니다.
+17. HENRIQUE: Me disseram que aqui a chuva da tarde é o relógio da cidade.
+    엔히키: 여기선 오후 비가 이 도시의 시계라고 들었습니다.
 
 18. INGRID: Sente-se, por favor. Antes que a gente comece, o senhor sabe por que o fundo o contratou?
     잉그리드: 앉으세요. 시작하기 전에, 기금이 왜 당신을 고용했는지 아세요?
@@ -119,10 +119,10 @@
     잉그리드: 플로레스타 비바요. 아직 진짜 원시림이 남아 있는 타파조스 강 유역의 60만 헥타르죠.
 
 33. HENRIQUE: Floresta Viva. Do senador Augusto Brandão Leme.
-    엔히키: 플로레스타 비바. 아우구스투 브랑더웅 레미 상원의원 거군요.
+    엔히키: 플로레스타 비바. 아우구스투 브랑당 레미 상원의원 거군요.
 
-34. INGRID: É da Sesmaria Capital, cuja diretoria não tem nenhum Leme. O senador é apenas... um entusiasta.
-    잉그리드: 세스마리아 캐피털 거예요. 이사진에 레미 집안 사람은 하나도 없고요. 의원은 그냥…… 지지자일 뿐이에요.
+34. INGRID: É da Sesmaria Capital, cuja CEO é a filha dele, não ele. O senador é apenas... um entusiasta.
+    잉그리드: 세스마리아 캐피털 거예요. CEO는 의원이 아니라 그 딸이고요. 의원은 그냥…… 지지자일 뿐이에요.
 
 35. HENRIQUE: Os entusiastas costumam ser os donos, só que com outro nome. Quanto o fundo vai pagar?
     엔히키: 지지자가 보통 주인이죠. 이름만 다를 뿐. 기금은 얼마를 냅니까?
@@ -130,8 +130,8 @@
 36. INGRID: Oitenta milhões de dólares. A assinatura seria no último dia da COP, na frente das câmeras.
     잉그리드: 8천만 달러요. 서명은 COP 마지막 날, 카메라 앞에서 할 예정이에요.
 
-37. HENRIQUE: E por que um fundo norueguês contrataria um araponga de Faria Lima que acabou de sair no jornal?
-    엔히키: 그런데 노르웨이 기금이 왜 막 뉴스에 나온 파리아 리마의 첩보원을 고용합니까?
+37. HENRIQUE: E por que um fundo norueguês contrataria um araponga de Faria Lima que saiu em todos os jornais?
+    엔히키: 그런데 노르웨이 기금이 왜 온 신문에 나온 파리아 리마의 첩보원을 고용합니까?
 
 38. INGRID: Porque o senhor sabe achar o que os outros escondem. E porque, há duas semanas, recebemos isto.
     잉그리드: 남들이 숨기는 걸 찾아낼 줄 아시니까요. 그리고 2주 전에 이걸 받았으니까요.
@@ -312,7 +312,7 @@
     이라시: 이모, 이 사람 경찰 얼굴은 아닌데.
 
 96. JANDIRA: Polícia é que tem cara de polícia, Iraci. Esse aí é pior.
-    잔지라: 경찰 얼굴은 경찰이나 하는 거야, 이라시. 이 사람은 더 나빠.
+    잔지라: 경찰 얼굴을 한 건 경찰이지, 이라시. 이 사람은 그보다 더 나빠.
 
 97. HENRIQUE: Ela tem razão, Iraci. Então vamos negociar: a senhora me dá provas que eu possa usar.
     엔히키: 이모님 말이 맞아요, 이라시. 그럼 거래하죠. 당신은 내가 쓸 수 있는 증거를 주고.
@@ -455,7 +455,7 @@
      잔지라: 그 애를 알아요?
 
 143. HENRIQUE: Bia. Atende. Atende, filha.
-     엔히키: 비아. 받아. 받아라, 딸.
+     엔히키: 비아. 받아. 받아, 우리 딸.
 
 144. BIA: Pai? Tô no alojamento. Tá tudo bem?
      비아: 아빠? 나 숙소야. 괜찮아?

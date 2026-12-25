@@ -24,7 +24,7 @@
     데보라: 타요. 빨리.
 
 02. HENRIQUE: Bom dia pra você também, delegada.
-    엔히키: 당신도 좋은 아침이에요, 수사관님.
+    엔히키: 네, 좋은 아침이에요. 수사관님도요.
 
 03. DÉBORA: Te seguiram até aqui?
     데보라: 여기까지 미행 붙었어요?
@@ -32,7 +32,7 @@
 04. HENRIQUE: Um Gol prata, desde a Radial Leste. Depois desistiu.
     엔히키: 은색 골 한 대요. 하지알 레스치부터. 그러다 포기했어요.
 
-05. DÉBORA: O Gol prata é nosso. Eu queria ver se você ia notar antes que chegasse aqui.
+05. DÉBORA: O Gol prata é nosso. Eu queria ver se você ia notar antes de chegar aqui.
     데보라: 그 은색 골은 우리 차예요. 여기 도착하기 전에 알아채는지 보고 싶었어요.
 
 06. HENRIQUE: Notei na Rua da Mooca. O motorista freia demais.
@@ -44,8 +44,8 @@
 08. HENRIQUE: Umas vinte vezes. "Sesmaria Capital. Convite para uma conversa."
     엔히키: 스무 번쯤요. "세스마리아 캐피털. 대화 초청."
 
-09. DÉBORA: Chegou quatro semanas depois do seu depoimento no STF. Você acha que seria coincidência?
-    데보라: 당신이 대법원에서 증언하고 딱 4주 뒤에 왔어요. 그게 우연일 거라고 봐요?
+09. DÉBORA: Chegou quatro semanas depois do seu depoimento no STF. Você acha que foi coincidência?
+    데보라: 당신이 대법원에서 증언하고 딱 4주 뒤에 왔어요. 그게 우연이라고 봐요?
 
 10. HENRIQUE: Com esse nome, não existe coincidência.
     엔히키: 그 이름이라면 우연 같은 건 없어요.
@@ -100,8 +100,8 @@
 26. HENRIQUE: E gravo?
     엔히키: 녹음은요?
 
-27. DÉBORA: Regra dois. Nada de gravação sem autorização judicial, a não ser que eu consiga um mandado.
-    데보라: 규칙 2조. 법원 허가 없이는 녹음 금지예요. 내가 영장을 받아 내지 않는 한.
+27. DÉBORA: Regra dois. Nada de gravação, a não ser que eu consiga autorização judicial.
+    데보라: 규칙 2조. 녹음은 금지예요. 내가 법원 허가를 받아 내지 않는 한.
 
 28. HENRIQUE: E se eu ouvir alguém confessando um crime na minha frente?
     엔히키: 누가 내 앞에서 범죄를 자백하면요?
@@ -127,13 +127,13 @@
 35. DÉBORA: Conhece porque já fez?
     데보라: 해 봐서 아는 거예요?
 
-36. HENRIQUE: Conheço porque já vi um colega perder um caso inteiro porque o juiz achou que era armação.
+36. HENRIQUE: Conheço porque já vi um colega perder um caso inteiro: o juiz achou que era armação.
     엔히키: 판사가 함정이라고 보는 바람에 동료가 사건 하나를 통째로 날리는 걸 봐서요.
 
 37. DÉBORA: Regra quatro. A gente só se fala por este aparelho, onde quer que você esteja.
     데보라: 규칙 4조. 당신이 어디 있든, 우린 이 기계로만 연락해요.
 
-38. HENRIQUE: Um celular de flip? Sério? Em 2025?
+38. HENRIQUE: Um celular flip? Sério? Em 2025?
     엔히키: 폴더폰이요? 진짜요? 2025년에?
 
 39. DÉBORA: Sem aplicativo, sem nuvem, sem localização. Se alguém quiser te rastrear, vai ter trabalho.
@@ -293,8 +293,8 @@
 89. HENRIQUE: Água. Sem gás.
     엔히키: 물요. 탄산 없는 걸로.
 
-90. VITÓRIA: Você não toma café com estranhos, a não ser que conheça a pessoa há anos. Eu li.
-    비토리아: 낯선 사람이랑은 커피 안 마시죠. 몇 년 알고 지낸 사람이 아니면요. 읽었어요.
+90. VITÓRIA: Você não aceita café de ninguém, a não ser que conheça a pessoa há anos. Eu li.
+    비토리아: 몇 년 알고 지낸 사람이 아니면 누구한테서도 커피 안 받죠. 읽었어요.
 
 91. HENRIQUE: Leu onde?
     엔히키: 어디서 읽었는데요?

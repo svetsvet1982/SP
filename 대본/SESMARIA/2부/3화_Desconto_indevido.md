@@ -4,21 +4,21 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 3화 · 서사 기능: 사건의 개인화
-> - 배경: 2025년 6월 첫 주 · Mooca, Dona Keiko의 부엌(일요일 점심) → Santo Amaro, Avenida Adolfo Pinheiro의 빈 상가와 옆 열쇠가게(5일 월요일 오전) → 같은 상가 앞 인도, 노인들의 줄(정오) → Terminal Jabaquara(다음 날 아침 6시 50분)
-> - 등장인물: Keiko, Henrique, Bia, Jair(열쇠공, 가상), Zélia·Osvaldo·Cida·Nilton(연금 수급자들, 가상), Gerson(AAPB 명의상 대표, 전화, 가상), Débora(플립폰), Voz(정체불명)
+> - 배경: 2025년 6월 첫 주 · Mooca, Dona Keiko의 부엌(수요일 저녁) → Santo Amaro, Avenida Adolfo Pinheiro의 빈 상가와 옆 열쇠가게(5일 목요일 오전) → 같은 상가 앞 인도, 노인들의 줄(정오) → Terminal Jabaquara(다음 날 아침 6시 50분)
+> - 등장인물: Dona Keiko, Henrique, Bia, Jair(열쇠공, 가상), Zélia·Osvaldo·Cida·Nilton(연금 수급자들, 가상), Gerson(AAPB 명의상 대표, 전화, 가상), Débora(플립폰), Voz(정체불명)
 > - 반영 현안: P4 (INSS 연금 무단 「협회비」 공제 사기)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내(낭독 예외 1회: 82번 턴). 낭독 턴은 30단어 이내.
 > - 문법 초점: 미래 접속법(se for, assim que eu acordar, se alguém quiser), 반과거 접속법(como se fosse, se ele estivesse vivo, pra que eu guardasse), 조건법(seria, lembraria, perderia), 현재 접속법(antes que, embora, por mais que)
 > - 핵심 어휘: laranja, desvio/desviar, operador financeiro, desconto indevido, benefício, extrato, associação de fachada, lista de presença, cadastro
-> - 이번 화의 복선 설치: Gerson의 「Eu também sou laranja」와 「Faria Lima의 변호사 사무실」(→2부 8~9화 Marcela) · 「Se eu não aparecer, procura a minha mulher」 · 정체불명의 목소리가 Henrique의 성 「Sakamoto」를 부른다(→2부 4화 Irmandade) · Seu Osvaldo가 기억하는 Henrique 아버지의 파업(→2부 7화, 5부)
+> - 이번 화의 복선 설치: Gerson의 「Eu também sou laranja」와 「Faria Lima의 변호사 사무실」(→2부 8~9화 Marcela) · 「Se eu sumir, procura minha mulher」 · 정체불명의 목소리가 Henrique의 성 「Sakamoto」를 부른다(→2부 4화 Irmandade) · Seu Osvaldo가 기억하는 Henrique 아버지의 파업(→2부 7화, 5부)
 > - 이번 화의 복선 회수: 2부 2화 「Velho tem cadastro limpo」 · 42헤알짜리 입금 수천 건 · Débora의 「Regra cinco: família fora disso」를 Henrique가 깬다 · 계단 세기
 
 ---
 
 ## 대본
 
-### 도입 — Mooca, Dona Keiko의 부엌, 일요일 점심
+### 도입 — Mooca, Dona Keiko의 부엌, 수요일 저녁
 
 01. DONA KEIKO: Ara... Henrique, vem cá. Olha isso aqui.
     도나 케이코: 아라…… 엔히키, 이리 와 봐. 이것 좀 봐.
@@ -50,22 +50,22 @@
 10. HENRIQUE: Desde quando isso está saindo? Se for antigo, a gente pede tudo de volta.
     엔히키: 이게 언제부터 빠져나갔어요? 오래된 거면 전부 돌려받으면 돼요.
 
-11. BIA: Vó, deixa eu ver. Pai, tem desde... março de 2022.
-    비아: 할머니, 나 좀 보자. 아빠, 이거…… 2022년 3월부터야.
+11. BIA: Vó, deixa eu ver. Pai, tem desde... junho de 2022.
+    비아: 할머니, 나 좀 보자. 아빠, 이거…… 2022년 6월부터야.
 
 12. HENRIQUE: Três anos.
     엔히키: 3년.
 
-13. BIA: Trinta e oito meses. Dá mil quinhentos e noventa e seis reais.
-    비아: 38개월. 1,596헤알이야.
+13. BIA: Trinta e seis meses. Dá mil quinhentos e doze reais.
+    비아: 36개월. 1,512헤알이야.
 
 14. DONA KEIKO: Nossa... isso é uma máquina de costura nova.
     도나 케이코: 세상에…… 재봉틀 새것 한 대 값이네.
 
-15. HENRIQUE: Não é uma máquina, mãe. É um sistema, e a senhora não seria a única vítima.
-    엔히키: 재봉틀이 아니에요, 엄마. 시스템이에요. 피해자가 엄마 혼자는 아닐 거고요.
+15. HENRIQUE: Não é uma máquina, mãe. É um sistema. Se fosse só a senhora, seria um erro.
+    엔히키: 재봉틀이 아니에요, 엄마. 시스템이에요. 엄마 혼자였으면 그냥 실수겠죠.
 
-### 장면 1 — 같은 부엌, 점심 식탁
+### 장면 1 — 같은 부엌, 저녁 식탁
 
 16. DONA KEIKO: Sistema? Que sistema? Eu nunca assinei nada, filho.
     도나 케이코: 시스템? 무슨 시스템? 난 아무것도 서명한 적 없다, 얘야.
@@ -118,8 +118,8 @@
 32. DONA KEIKO: E a carteirinha funcionou uma vez. Dez por cento na dipirona.
     도나 케이코: 그 카드 한 번은 됐어. 해열제 10퍼센트 할인.
 
-33. HENRIQUE: Dez por cento na dipirona. Por mil e seiscentos reais.
-    엔히키: 해열제 10퍼센트 할인. 1,600헤알 내고.
+33. HENRIQUE: Dez por cento na dipirona. Por mil e quinhentos reais.
+    엔히키: 해열제 10퍼센트 할인. 1,500헤알 내고.
 
 34. DONA KEIKO: Não fala assim. Parece que a boba fui eu.
     도나 케이코: 그렇게 말하지 마. 내가 바보 같잖아.
@@ -172,7 +172,7 @@
 50. HENRIQUE: Conheço o tipo. Come, Bia, antes que o arroz esfrie.
     엔히키: 그런 부류를 알지. 먹어, 비아. 밥 식기 전에.
 
-### 장면 2 — Santo Amaro, Avenida Adolfo Pinheiro 2410, 5일 월요일 오전 10시
+### 장면 2 — Santo Amaro, Avenida Adolfo Pinheiro 2410, 5일 목요일 오전 10시
 
 51. DONA KEIKO: Dois mil quatrocentos e dez. É aqui? Mas isso aqui é nada.
     도나 케이코: 2410번지. 여기야? 근데 여긴 아무것도 없잖아.
@@ -258,7 +258,7 @@
 78. HENRIQUE: E os dois de terno?
     엔히키: 양복 둘은요?
 
-79. JAIR: Esses não olhavam pra nada. Só davam ordem, como quem já tivesse feito isso muitas vezes.
+79. JAIR: Esses não olhavam pra nada. Só davam ordem, como se já tivessem feito isso muitas vezes.
     자이르: 그 둘은 아무것도 안 봤어요. 이런 일을 여러 번 해 본 사람처럼 지시만 했죠.
 
 80. DONA KEIKO: Henrique, tem uma carta aqui de uma Dona Zélia. Escrita à mão.
@@ -416,7 +416,7 @@
      엔히키: 자바콰라요. 위층 승강장. 길에서 여기까지 계단 스물여덟 개.
 
 130. DÉBORA: Contando degrau de novo. Está nervoso.
-     데보라: 또 계단 세네. 긴장했구나.
+     데보라: 또 계단 세네요. 긴장했군요.
 
 131. HENRIQUE: Estou atento. Seis e cinquenta e oito. Ninguém careca de óculos.
      엔히키: 집중하는 거예요. 6시 58분. 안경 쓴 대머리는 없어요.
@@ -482,4 +482,4 @@
 
 ## 다음 화 예고
 
-2부 4화 — «Posto de gasolina» — 새벽의 Paulínia. Tatu의 새 택시가 불량 연료 냄새 나는 현금 주유소에 멈춘다. Henrique는 Sesmaria의 대리인 자격으로 범죄조직 Irmandade의 「재무 담당」과 마주 앉고, 은어와 함정 질문이 오가는 위장 신분 시험이 시작된다.
+2부 4화 — «Posto de gasolina» — 한밤의 Paulínia. Tatu의 새 택시가 불량 연료 냄새 나는 현금 주유소에 멈춘다. Henrique는 Sesmaria의 대리인 자격으로 범죄조직 Irmandade의 「재무 담당」과 마주 앉고, 은어와 함정 질문이 오가는 위장 신분 시험이 시작된다.

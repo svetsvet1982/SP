@@ -52,7 +52,7 @@
     엔히키: 누가 아프면 어디로 가요?
 
 11. RAIMUNDO: Pra Codó. Duas horas de estrada, se a estrada deixar e se chover pouco.
-    하이문두: 코두로요. 길이 허락하고 비가 덜 오면 두 시간 걸려요.
+    하이문두: 코도로요. 길이 허락하고 비가 덜 오면 두 시간 걸려요.
 
 12. HENRIQUE: E se não der tempo?
     엔히키: 시간이 모자라면요?
@@ -74,7 +74,7 @@
 17. HENRIQUE: Suco. Obrigado, prefeito.
     엔히키: 주스요. 감사합니다, 시장님.
 
-18. VALDOMIRO: Me disseram que o senhor é de um fundo, desses que compram empresa. Seria isso?
+18. VALDOMIRO: Me disseram que o senhor é de um fundo, desses que compram empresa. É isso mesmo?
     발도미루: 회사 사들이는 그런 펀드에서 오셨다던데. 그런 거예요?
 
 19. HENRIQUE: Sesmaria Capital. A gente quer comprar a Alvorada Engenharia.
@@ -86,8 +86,8 @@
 21. HENRIQUE: E o hospital.
     엔히키: 그리고 병원도요.
 
-22. VALDOMIRO: O hospital está na primeira fase. Assim que a segunda emenda cair, a gente começa a segunda.
-    발도미루: 병원은 1단계예요. 두 번째 예산이 들어오는 대로 2단계를 시작하죠.
+22. VALDOMIRO: O hospital está na primeira fase. Assim que a próxima emenda cair, a gente começa a segunda fase.
+    발도미루: 병원은 1단계예요. 다음 예산이 들어오는 대로 2단계를 시작하죠.
 
 23. HENRIQUE: A placa diz "obra concluída".
     엔히키: 간판엔 "공사 완료"라고 돼 있던데요.
@@ -194,13 +194,13 @@
     엔히키: 밤에 여기서 뭘 지키세요?
 
 57. BENTO: Nada. A Alvorada me paga mil e duzentos pra guardar nada, contanto que eu fique calado.
-    벤투: 아무것도. 입 다물고 있는 조건으로 아우보라다가 아무것도 안 지키는 데 1,200을 줘요.
+    벤투: 아무것도. 입 다물고 있는 조건으로 알보라다가 아무것도 안 지키는 데 1,200을 줘요.
 
 58. HENRIQUE: Há quanto tempo?
     엔히키: 언제부터요?
 
-59. BENTO: Dois anos. Melhor emprego que eu já tive. E o mais triste.
-    벤투: 2년째. 내 평생 제일 좋은 일자리요. 제일 슬픈 일자리고.
+59. BENTO: Um ano e pouco. Melhor emprego que eu já tive. E o mais triste.
+    벤투: 1년 좀 넘었소. 내 평생 제일 좋은 일자리요. 제일 슬픈 일자리고.
 
 60. HENRIQUE: Triste por quê?
     엔히키: 왜 슬퍼요?
@@ -242,7 +242,7 @@
     엔히키: 보고서를 보셨어요?
 
 73. BENTO: O engenheiro esqueceu na rede, bêbado. Eu copiei num caderno.
-    벤투: 기사가 술 취해서 해먹에 두고 갔소. 내가 공책에 베껴 놨지.
+    벤투: 기술자가 술 취해서 해먹에 두고 갔소. 내가 공책에 베껴 놨지.
 
 74. HENRIQUE: Por que o senhor copiou?
     엔히키: 왜 베끼셨어요?
@@ -379,7 +379,7 @@
      엔히키: 당신들이 간판 지키라고 돈 주는 사람요.
 
 118. FLÁVIO: Ah, o vigia. Ele fala demais. Vou pedir pra Alvorada que troque o homem.
-     플라비우: 아, 경비. 말이 너무 많아. 아우보라다한테 사람 바꾸라고 해야겠네.
+     플라비우: 아, 경비. 말이 너무 많아. 알보라다한테 사람 바꾸라고 해야겠네.
 
 119. HENRIQUE: Se ele perder o emprego, o relatório diz "risco alto". Em inglês.
      엔히키: 그 사람이 일자리를 잃으면, 보고서엔 "고위험"이라고 써요. 영어로.
@@ -417,7 +417,7 @@
      엔히키: 모래랑 염소로 지은 8백만짜리 병원. 팍리브리로 결제된.
 
 130. DÉBORA: Emenda parlamentar. Se tiver deputado no meio, isso é com o STF, Henrique. Foro privilegiado.
-     데보라: 의원 예산이요. 의원이 끼어 있으면 대법원 소관이에요, 엔히키. 면책 특권 관할이죠.
+     데보라: 의원 예산이요. 의원이 끼어 있으면 대법원 소관이에요, 엔히키. 고위공직자 특별 관할이죠.
 
 131. HENRIQUE: E o dinheiro passa pela mesma conta-bolsão dos aposentados.
      엔히키: 그 돈이 노인들 돈이랑 같은 통합 계좌를 지나가요.
@@ -441,7 +441,7 @@
      엔히키: 규칙 2조. 외우기만 했어요. 밤 10시 31분.
 
 138. DÉBORA: Bom menino. Volta amanhã, no primeiro voo, e não fala com ninguém até chegar.
-     데보라: 착하네. 내일 첫 비행기로 돌아와요. 도착할 때까진 아무하고도 말하지 말고.
+     데보라: 착하네요. 내일 첫 비행기로 돌아와요. 도착할 때까진 아무하고도 말하지 말고.
 
 139. HENRIQUE: E o Seu Bento?
      엔히키: 벤투 씨는요?
@@ -474,7 +474,7 @@
      엔히키: 처음 듣는데.
 
 149. NANDA: Ninguém ouviu. Antes de ser deputado, ele foi doze anos chefe de gabinete.
-     난다: 아무도 몰라. 의원 되기 전에 12년 동안 보좌관실장이었어.
+     난다: 아무도 몰라. 의원 되기 전에 12년 동안 비서실장이었어.
 
 150. NANDA: Do senador Augusto Brandão Leme. O pai da sua chefe, tio.
      난다: 아우구스투 브랑덩 레미 상원의원의. 아저씨 상사 아빠.

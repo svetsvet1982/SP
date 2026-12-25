@@ -9,7 +9,7 @@
 > - 반영 현안: P9 (COP30 블루존 — 유엔 관리 구역 · 개최국 연락창구의 권한), P10 배경(신원 도용 · 디지털 기록 조작)
 > - 난이도: B2+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 22단어 이내(낭독 예외 2회: 22·99번 턴). 유엔 측 인물은 영어·포르투갈어를 섞어 말한다(영어 문장도 22단어 이내).
-> - 문법 초점: 과거 반사실(se eu tivesse perdido…, saberia; podia ter sido pior) · 대과거(tinha levado tiro, não tinha me dito) · 관계사 cujo/onde · 접속법 현재·과거(antes que, para que, como se, mesmo que) · 조건법(seria, assinaria) · 간접화법
+> - 문법 초점: 과거 반사실(se eu tivesse perdido…, saberia; podia ter sido pior) · 대과거(tinham atirado em você, não tinha me dito) · 관계사 cujo/onde · 접속법 현재·과거(antes que, para que, como se, mesmo que) · 조건법(seria, assinaria) · 간접화법
 > - 핵심 어휘: garimpo/garimpeiro, terra indígena, demarcação, cúpula · 복습(이전 부): araponga, Itamaraty
 > - 언어 포인트: 보안·출입 어휘(credencial, crachá, leitor, segunda via, registro de acesso, escolta), 헤시피 말투(visse, arretado), 영어–포르투갈어 코드 스위칭
 > - 이번 화의 복선 설치: 개최국 요청 코드 「AE-PR-01」 — 대통령실 특별보좌관실(→9화 Otávio) · Henrique의 이름이 블루존 안을 돌아다닌다(→6화 「누명」 설계) · Bira의 PF 진술(→12화)
@@ -113,7 +113,7 @@
 30. NAOMI: The Norwegians can appeal. Mas o recurso levaria três dias, no mínimo.
     나오미: 노르웨이 측이 이의를 제기할 순 있어요. 하지만 최소 사흘은 걸릴 거예요.
 
-31. HENRIQUE: Em três dias, a cúpula já vai estar na metade, e eu continuaria aqui fora.
+31. HENRIQUE: Em três dias, a cúpula já vai estar na metade, e eu vou continuar aqui fora.
     엔히키: 사흘이면 정상회의가 벌써 절반이고, 저는 여전히 밖에 있겠죠.
 
 32. NAOMI: Welcome to the UN, Mr. Prado. Aqui tudo demora, menos o que ninguém quer que aconteça.
@@ -199,8 +199,8 @@
 58. HENRIQUE: E você já sabia que eu estava aqui, antes de me ver?
     엔히키: 날 보기 전부터 내가 여기 있는 걸 알았어?
 
-59. DÉBORA: Sabia que você tinha levado tiro no Tapajós. A Luísa me contou, como sempre, antes de você.
-    데보라: 타파조스에서 총 맞을 뻔했다는 건 알았지. 늘 그렇듯 너보다 루이자가 먼저 말해 줬어.
+59. DÉBORA: Sabia que tinham atirado em você no Tapajós. A Luísa me contou, como sempre, antes de você.
+    데보라: 타파조스에서 너한테 총을 쐈다는 건 알았지. 늘 그렇듯 너보다 루이자가 먼저 말해 줬어.
 
 60. HENRIQUE: Ninguém se feriu muito. O Bira levou um raspão no ombro, mas podia ter sido pior.
     엔히키: 크게 다친 사람은 없어. 비라가 어깨를 스쳤는데, 더 나빴을 수도 있었지.

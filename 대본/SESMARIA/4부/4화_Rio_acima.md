@@ -5,11 +5,11 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 4화 · 서사 기능: 신뢰 구축 · 주제 심화
 > - 배경: 2025년 11월 4일 밤, 타파조스 강 상류 — 금광 준설 바지선 옆을 지나는 배 → 이튿날 아침, 같은 배 위 → 같은 날 오후, Igarapé Grande 원주민 마을 → 다음 날 아침, 마을 묘지와 밤나무 숲 오솔길 끝 경계 표지 자리 → 11월 7일 해 질 녘, 돌아오는 강 위
-> - 등장인물: Dico(뱃사공), Jandira, Henrique, Seu Benedito(마을 원로), Dona Mariana(마을 산파·약초꾼), Bira(2화의 채굴꾼)
+> - 등장인물: Tonho(뱃사공), Jandira, Henrique, Seu Benedito(마을 원로), Dona Mariana(마을 산파·약초꾼), Bira(2화의 채굴꾼)
 > - 반영 현안: P8 (불법 금광 준설선 · 경계 표지 이동을 통한 토지 강탈), P9 (탄소 프로젝트의 「출입 금지」 표지판)
 > - 난이도: B2+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 22단어 이내(낭독 예외 1회: 87번 턴).
-> - 문법 초점: 과거 반사실(se ela tivesse ficado…, teria…; devia ter chegado) · 대과거(tinham feito, tinha nascido) · 관계사 cujo/onde/aonde · 접속법 현재·과거(antes que, sem que, como se, mesmo que) · 조건법(seria, saberia)
+> - 문법 초점: 과거 반사실(se ela tivesse ficado…, teria…; devia ter chegado) · 대과거(tinham feito, tinha saído) · 관계사 cujo/onde/aonde · 접속법 현재·과거(antes que, sem que, como se, mesmo que) · 조건법(seria, saberia)
 > - 핵심 어휘: garimpo/garimpeiro, grilagem/grileiro, crédito de carbono, ribeirinho, igarapé, terra indígena, demarcação, cartório, mercúrio, cúpula, balsa · 복습(이전 부): escuta
 > - 언어 포인트: 파라 강변 말투(égua, tu + 2인칭 동사 활용 「tu vieste」「tu conheceste」), 환경·지역 어휘(draga, balsa, igarapé, castanhal, marco, voadeira, andiroba)
 > - 이번 화의 복선 설치: Henrique의 반쯤 된 고백 「Eu também já desenhei um mapa por cima da vida dos outros.」(→5부 Farol 프로토콜 고백) · 살아 있는 증인 Bira(→5화 이후 PF 진술) · Jandira가 COP에 가져갈 「진짜 지도」(→12화 연설) · 「Pescador não anda de farol apagado.」(Farol의 말장난)
@@ -21,8 +21,8 @@
 
 ### 도입 — 타파조스 강 상류, 밤 11시, 작은 배 위
 
-01. DICO: Desliga a lanterna. Agora.
-    지쿠: 손전등 꺼요. 지금.
+01. TONHO: Desliga a lanterna. Agora.
+    토뉴: 손전등 꺼요. 지금.
 
 02. HENRIQUE: O que foi?
     엔히키: 왜 그래요?
@@ -36,23 +36,23 @@
 05. JANDIRA: É a draga do garimpo. Trabalha de noite pra que ninguém veja o que ela faz com o rio.
     잔지라: 금광 준설선이에요. 강에 무슨 짓을 하는지 아무도 못 보게 밤에 일하죠.
 
-06. DICO: Égua, tão no meio do canal. Não dá pra passar sem que eles vejam a gente.
-    지쿠: 이야, 수로 한가운데 있네. 저놈들 눈에 안 띄고는 못 지나가.
+06. TONHO: Égua, tão no meio do canal. Não dá pra passar sem que eles vejam a gente.
+    토뉴: 이야, 수로 한가운데 있네. 저놈들 눈에 안 띄고는 못 지나가.
 
 07. HENRIQUE: Quantos homens costumam ficar numa balsa dessas?
     엔히키: 저런 바지선엔 보통 몇 명이나 있어요?
 
-08. DICO: Uns dez, trabalhando. E dois de espingarda, que não trabalham.
-    지쿠: 일하는 놈 열 명쯤. 그리고 일 안 하는 엽총잡이 둘.
+08. TONHO: Uns dez, trabalhando. E dois de espingarda, que não trabalham.
+    토뉴: 일하는 놈 열 명쯤. 그리고 일 안 하는 엽총잡이 둘.
 
-09. JANDIRA: Desliga o motor, Dico. A gente desce na correnteza.
-    잔지라: 엔진 꺼, 지쿠. 물살 타고 내려가자.
+09. JANDIRA: Desliga o motor, Tonho. A gente desce na correnteza.
+    잔지라: 엔진 꺼, 토뉴. 물살 타고 내려가자.
 
-10. DICO: Sem motor, não tem leme, dona Jandira.
-    지쿠: 엔진 끄면 키가 안 먹어요, 잔지라 씨.
+10. TONHO: Sem motor, não tem leme, dona Jandira.
+    토뉴: 엔진 끄면 키가 안 먹어요, 잔지라 씨.
 
-11. JANDIRA: O rio sabe o caminho, Dico. Ele é mais velho que a draga e vai continuar depois dela.
-    잔지라: 강이 길을 알아, 지쿠. 준설선보다 오래됐고, 준설선이 가고 나서도 남을 거야.
+11. JANDIRA: O rio sabe o caminho, Tonho. Ele é mais velho que a draga e vai continuar depois dela.
+    잔지라: 강이 길을 알아, 토뉴. 준설선보다 오래됐고, 준설선이 가고 나서도 남을 거야.
 
 12. HENRIQUE: E se eles virem a gente, o que acontece?
     엔히키: 저놈들이 우릴 보면 어떻게 되죠?
@@ -86,7 +86,7 @@
 21. JANDIRA: Hum. Pelo menos o senhor é honesto com o próprio coração, o que já é alguma coisa.
     잔지라: 흠. 적어도 자기 심장한텐 정직하네요. 그것만 해도 어디예요.
 
-22. HENRIQUE: É o único que eu nunca consegui enganar, por mais que tivesse tentado.
+22. HENRIQUE: É o único que eu nunca consegui enganar, por mais que eu tenha tentado.
     엔히키: 아무리 애써 봐도 한 번도 못 속인 게 그거 하나예요.
 
 23. JANDIRA: E os seus pais? São de onde, se não for pergunta demais?
@@ -143,17 +143,17 @@
 40. HENRIQUE: Em avós? Como assim?
     엔히키: 조상으로요? 무슨 뜻이죠?
 
-41. JANDIRA: Aquela praia é da minha bisavó. Ela tinha nascido ali e morreu ali, sem nunca ter saído.
+41. JANDIRA: Aquela praia é da minha bisavó. Ela nasceu ali e morreu ali, sem nunca ter saído.
     잔지라: 저 모래톱은 우리 증조할머니 거예요. 거기서 태어나 거기서 돌아가셨죠. 한 번도 떠나지 않고.
 
 42. HENRIQUE: E aquela ilha, mais adiante, de quem seria?
     엔히키: 그럼 저 앞의 섬은 누구 거예요?
 
-43. JANDIRA: Do avô do Dico, que pescava pirarucu com a mão. Pelo menos é o que dizem.
-    잔지라: 지쿠 할아버지 거요. 피라루쿠를 맨손으로 잡았다죠. 적어도 다들 그렇게 말해요.
+43. JANDIRA: Do avô do Tonho, que pescava pirarucu com a mão. Pelo menos é o que dizem.
+    잔지라: 토뉴 할아버지 거요. 피라루쿠를 맨손으로 잡았다죠. 적어도 다들 그렇게 말해요.
 
-44. DICO: Dizem não, dona Jandira. É verdade. Ele mostrava a cicatriz pra quem duvidasse.
-    지쿠: 말만 그런 게 아니에요, 잔지라 아주머니. 진짜예요. 의심하는 사람한텐 흉터를 보여 줬어요.
+44. TONHO: Dizem não, dona Jandira. É verdade. Ele mostrava a cicatriz pra quem duvidasse.
+    토뉴: 말만 그런 게 아니에요, 잔지라 씨. 진짜예요. 의심하는 사람한텐 흉터를 보여 줬어요.
 
 45. JANDIRA: Cada curva que o senhor contou tem um nome, um morto, uma história que nenhum cartório registrou.
     잔지라: 당신이 센 굽이마다 이름이 있어요. 죽은 이가 있고, 어떤 등기소에도 기록 안 된 이야기가 있죠.
@@ -176,76 +176,76 @@
 ### 장면 2 — 같은 날 오후, Igarapé Grande 마을
 
 51. SEU BENEDITO: Jandira. Trouxe um branco, logo agora que a gente estava em paz.
-    베네지투: 베네지투 어르신: 잔지라. 하필 우리가 조용히 지내던 참에 백인을 데려왔구나.
+    세우 베네지투: 잔지라. 하필 우리가 조용히 지내던 참에 백인을 데려왔구나.
 
 52. JANDIRA: Trouxe um que conta as curvas do rio, seu Benedito. É diferente dos outros, acho.
     잔지라: 강 굽이를 세는 사람을 데려왔어요, 베네지투 어르신. 다른 사람들이랑은 좀 다른 것 같아요.
 
 53. SEU BENEDITO: Conta curvas? Então ou é doido, ou é sério. Não tem meio-termo.
-    베네지투: 베네지투 어르신: 굽이를 센다고? 그럼 미쳤거나 진지한 거지. 중간은 없어.
+    세우 베네지투: 굽이를 센다고? 그럼 미쳤거나 진지한 거지. 중간은 없어.
 
 54. HENRIQUE: Às vezes as duas coisas, seu Benedito. Boa tarde, e obrigado por me receber.
     엔히키: 가끔은 둘 다죠, 베네지투 어르신. 안녕하세요. 맞아 주셔서 감사합니다.
 
 55. DONA MARIANA: Ele come peixe, ou é desses que só comem coisa de pacote?
-    마리아나: 마리아나 아주머니: 이 사람 생선 먹어? 아니면 봉지 음식만 먹는 부류야?
+    도나 마리아나: 이 사람 생선 먹어? 아니면 봉지 음식만 먹는 부류야?
 
 56. JANDIRA: Diz que come, mas eu ainda não vi.
     잔지라: 먹는다고는 하는데, 아직 못 봤어요.
 
 57. DONA MARIANA: Então senta. Primeiro come. Depois fala, que de barriga vazia ninguém diz verdade.
-    마리아나: 마리아나 아주머니: 그럼 앉아. 먼저 먹고, 그다음에 말해. 배고프면 아무도 진실을 말 안 하니까.
+    도나 마리아나: 그럼 앉아. 먼저 먹고, 그다음에 말해. 배고프면 아무도 진실을 말 안 하니까.
 
 58. HENRIQUE: Na minha casa é igual. Minha mãe nunca deixou que ninguém falasse com fome.
     엔히키: 우리 집도 똑같아요. 어머니는 배고픈 채로 말하게 내버려 둔 적이 없어요.
 
 59. DONA MARIANA: Tua mãe é sabida. O peixe é daqui, do lago, e não tem mercúrio.
-    마리아나: 마리아나 아주머니: 너희 어머니 현명하구나. 생선은 여기 호수 거야. 수은도 없고.
+    도나 마리아나: 너희 어머니 현명하구나. 생선은 여기 호수 거야. 수은도 없고.
 
 60. HENRIQUE: Como a senhora pode ter certeza, se o rio lá embaixo está envenenado?
     엔히키: 아래쪽 강은 오염됐는데, 어떻게 확신하세요?
 
 61. DONA MARIANA: Porque o lago não tem garimpo. Ainda. Se a balsa chegar aqui, acabou.
-    마리아나: 마리아나 아주머니: 호수엔 금광이 없거든. 아직은. 바지선이 여기까지 오면 끝이야.
+    도나 마리아나: 호수엔 금광이 없거든. 아직은. 바지선이 여기까지 오면 끝이야.
 
 62. SEU BENEDITO: A Jandira disse que tu vieste ver as placas que puseram no nosso cemitério.
-    베네지투: 베네지투 어르신: 잔지라 말로는 네가 우리 묘지에 박아 놓은 표지판을 보러 왔다더구나.
+    세우 베네지투: 잔지라 말로는 네가 우리 묘지에 박아 놓은 표지판을 보러 왔다더구나.
 
 63. HENRIQUE: As placas e os marcos da demarcação, se o senhor deixar.
     엔히키: 표지판이랑 경계 표지요. 허락해 주신다면.
 
 64. SEU BENEDITO: Eu deixo. Os mortos é que precisam deixar, e eles são mais difíceis que eu.
-    베네지투: 베네지투 어르신: 난 허락하지. 허락해야 할 건 죽은 이들이야. 나보다 훨씬 까다롭지.
+    세우 베네지투: 난 허락하지. 허락해야 할 건 죽은 이들이야. 나보다 훨씬 까다롭지.
 
 65. HENRIQUE: Os mortos? Como assim, seu Benedito?
     엔히키: 죽은 이들이요? 무슨 말씀이세요, 베네지투 어르신?
 
 66. SEU BENEDITO: As placas estão no cemitério, onde a minha mulher está enterrada. Em cima dela.
-    베네지투: 베네지투 어르신: 표지판이 묘지에 있어. 우리 집사람이 묻힌 데. 바로 그 위에.
+    세우 베네지투: 표지판이 묘지에 있어. 우리 집사람이 묻힌 데. 바로 그 위에.
 
 67. HENRIQUE: Sinto muito.
     엔히키: 유감입니다.
 
 68. SEU BENEDITO: Sente nada. Tu nem conheceste ela. Mas obrigado por dizer.
-    베네지투: 베네지투 어르신: 미안하긴. 넌 그 사람을 알지도 못했잖아. 그래도 말해 줘서 고맙다.
+    세우 베네지투: 미안하긴. 넌 그 사람을 알지도 못했잖아. 그래도 말해 줘서 고맙다.
 
 69. JANDIRA: Seu Benedito, conta pra ele do homem que os meninos acharam.
     잔지라: 베네지투 어르신, 애들이 발견한 그 남자 얘기 해 주세요.
 
 70. SEU BENEDITO: Ah, o garimpeiro. Os meninos acharam no igarapé, anteontem, quase afogado.
-    베네지투: 베네지투 어르신: 아, 그 채굴꾼. 애들이 그저께 개울에서 찾았어. 거의 물에 빠져 죽을 뻔한 걸.
+    세우 베네지투: 아, 그 채굴꾼. 애들이 그저께 개울에서 찾았어. 거의 물에 빠져 죽을 뻔한 걸.
 
 71. HENRIQUE: Um garimpeiro? Ele estava vivo quando acharam?
     엔히키: 채굴꾼이요? 발견됐을 때 살아 있었어요?
 
 72. DONA MARIANA: Vivo. Quebrado, mas vivo. Cuidei dele com óleo de andiroba, como minha avó me ensinou.
-    마리아나: 마리아나 아주머니: 살아 있었지. 망가졌지만 살아 있었어. 우리 할머니가 가르쳐 준 대로 안지로바 기름으로 돌봤어.
+    도나 마리아나: 살아 있었지. 망가졌지만 살아 있었어. 우리 할머니가 가르쳐 준 대로 안지로바 기름으로 돌봤어.
 
 73. HENRIQUE: Ele disse o nome, ou ainda não consegue falar?
     엔히키: 이름은 말했어요? 아니면 아직 말을 못 해요?
 
 74. DONA MARIANA: Diz que é Bira. Fica perguntando por um paulista que paga cerveja.
-    마리아나: 마리아나 아주머니: 비라래. 맥주 사 주는 상파울루 사람을 계속 찾더라.
+    도나 마리아나: 비라래. 맥주 사 주는 상파울루 사람을 계속 찾더라.
 
 75. HENRIQUE: Bira. Eu posso ver ele agora, antes que ele durma?
     엔히키: 비라. 잠들기 전에 지금 좀 볼 수 있을까요?
@@ -283,7 +283,7 @@
 ### 절정 — 다음 날 아침, 마을 묘지 → 밤나무 숲 오솔길 끝
 
 86. SEU BENEDITO: Aqui. A placa, bem onde a minha mulher descansa.
-    베네지투: 베네지투 어르신: 여기. 그 표지판이야. 바로 우리 집사람이 쉬는 자리에.
+    세우 베네지투: 여기. 그 표지판이야. 바로 우리 집사람이 쉬는 자리에.
 
 87. HENRIQUE: (lendo) "Propriedade privada. Projeto Floresta Viva. Área de conservação. Proibida a entrada. Sesmaria Capital."
     엔히키: (읽으며) "사유지. 플로레스타 비바 프로젝트. 보전 구역. 출입 금지. 세스마리아 캐피털."
@@ -294,8 +294,8 @@
 89. HENRIQUE: Quando eles colocaram essa placa?
     엔히키: 이 표지판은 언제 박았어요?
 
-90. SEU BENEDITO: Em abril, duas semanas depois que a moça loira tinha vindo aqui.
-    베네지투: 베네지투 어르신: 4월에. 금발 아가씨가 여기 다녀가고 2주 뒤에.
+90. SEU BENEDITO: Em abril, duas semanas depois que a moça loira esteve aqui.
+    세우 베네지투: 4월에. 금발 아가씨가 여기 다녀가고 2주 뒤에.
 
 91. HENRIQUE: Moça loira? Que moça era essa?
     엔히키: 금발 아가씨요? 그게 누군데요?
@@ -322,13 +322,13 @@
     잔지라: 그럼 숫자를 줘요. 경계 표지는요? 표지도 꼭 봤으면 해요.
 
 99. SEU BENEDITO: Três horas de caminhada, pela trilha do castanhal, onde os velhos colhiam castanha.
-    베네지투: 베네지투 어르신: 걸어서 세 시간. 어른들이 밤을 따던 밤나무 숲 오솔길로.
+    세우 베네지투: 걸어서 세 시간. 어른들이 밤을 따던 밤나무 숲 오솔길로.
 
 100. HENRIQUE: Vamos.
      엔히키: 가시죠.
 
 101. SEU BENEDITO: Era aqui. O marco da Funai, de concreto, com placa de metal. Estava aqui desde 2016.
-     베네지투: 베네지투 어르신: 여기였어. 국립원주민재단 경계 표지. 콘크리트에 금속판 붙은 거. 2016년부터 여기 있었지.
+     세우 베네지투: 여기였어. 국립원주민재단 경계 표지. 콘크리트에 금속판 붙은 거. 2016년부터 여기 있었지.
 
 102. HENRIQUE: Só sobrou o buraco, como se alguém tivesse arrancado um dente.
      엔히키: 구멍만 남았네요. 누가 이를 뽑아 간 것처럼.
@@ -340,7 +340,7 @@
      엔히키: 표지는 어디로 옮겨 갔어요?
 
 105. SEU BENEDITO: Doze quilômetros pra dentro, pra perto da aldeia, onde as crianças brincam.
-     베네지투: 베네지투 어르신: 12킬로미터 안쪽으로. 마을 가까이, 애들이 노는 데로.
+     세우 베네지투: 12킬로미터 안쪽으로. 마을 가까이, 애들이 노는 데로.
 
 106. HENRIQUE: Doze quilômetros. A terra indígena encolhe e a fazenda cresce. É assim que se faz grilagem hoje.
      엔히키: 12킬로미터. 원주민 땅은 줄고 농장은 커지죠. 요즘 땅 도둑질은 이렇게 하는군요.
@@ -404,8 +404,8 @@
 
 ### 마무리 — 11월 7일 해 질 녘, 돌아오는 강 위
 
-126. DICO: Égua, que céu. Vai chover antes que a gente chegue em Itaituba.
-     지쿠: 이야, 하늘 봐. 이타이투바 도착하기 전에 비 오겠네.
+126. TONHO: Égua, que céu. Vai chover antes que a gente chegue em Itaituba.
+     토뉴: 이야, 하늘 봐. 이타이투바 도착하기 전에 비 오겠네.
 
 127. BIRA: Chuva é bom. Esconde a gente de quem estiver procurando.
      비라: 비 좋지. 우릴 찾는 놈들한테서 가려 주니까.
@@ -449,26 +449,26 @@
 140. JANDIRA: Eu também sei contar, homem da televisão.
      잔지라: 나도 셀 줄은 알아요, 텔레비전 남자.
 
-141. DICO: Dona Jandira. Tem uma voadeira atrás da gente.
-     지쿠: 잔지라 씨. 뒤에 쾌속보트가 따라와요.
+141. TONHO: Dona Jandira. Tem uma voadeira atrás da gente.
+     토뉴: 잔지라 씨. 뒤에 쾌속보트가 따라와요.
 
 142. JANDIRA: Pescador?
      잔지라: 어부야?
 
-143. DICO: Pescador não anda de farol apagado.
-     지쿠: 어부는 불 끄고 안 다녀요.
+143. TONHO: Pescador não anda de farol apagado.
+     토뉴: 어부는 불 끄고 안 다녀요.
 
 144. HENRIQUE: Quantos?
      엔히키: 몇 명이에요?
 
-145. DICO: Três. E outra vindo da frente. Na curva.
-     지쿠: 셋. 그리고 앞에서도 한 척 와요. 저 굽이에서.
+145. TONHO: Três. E outra vindo da frente. Na curva.
+     토뉴: 셋. 그리고 앞에서도 한 척 와요. 저 굽이에서.
 
 146. HENRIQUE: Duzentas e catorze curvas. E eu esqueci de contar esta.
      엔히키: 굽이 이백열넷. 그런데 이건 세는 걸 잊었네.
 
-147. JANDIRA: Bira, deita. Dico, pro igarapé. Agora!
-     잔지라: 비라, 엎드려. 지쿠, 개울 쪽으로. 지금!
+147. JANDIRA: Bira, deita. Tonho, pro igarapé. Agora!
+     잔지라: 비라, 엎드려. 토뉴, 개울 쪽으로. 지금!
 
 148. BIRA: Égua, eles tão levantando alguma coisa...
      비라: 이야, 저놈들 뭘 들어 올리는데……
@@ -476,8 +476,8 @@
 149. HENRIQUE: Todo mundo no fundo do barco!
      엔히키: 전부 배 바닥에 엎드려요!
 
-150. DICO: Tiro! Tão atirando na gente!
-     지쿠: 총이다! 우리한테 쏘고 있어요!
+150. TONHO: Tiro! Tão atirando na gente!
+     토뉴: 총이다! 우리한테 쏘고 있어요!
 
 ---
 

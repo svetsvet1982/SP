@@ -60,7 +60,7 @@
     제르송: 지난달엔 COP가 없었지. 지금은 외국 놈들이 자기 강인 것처럼 강을 쳐다보고 있어.
 
 14. HENRIQUE: Com licença. O senhor compra ouro ou só lava?
-    엔히키: 실례합니다. 금을 사시는 겁니까, 아니면 씻기만 하십니까?
+    엔히키: 실례합니다. 금을 사시는 겁니까, 아니면 세탁만 하십니까?
 
 15. GERSON: ... Quem é o senhor?
     제르송: ……당신 누구요?
@@ -145,7 +145,7 @@
 41. GERSON: Ficou mudo, joalheiro? Parece que o preço assustou o senhor.
     제르송: 말문이 막혔나, 보석상 양반? 가격에 놀란 모양이네.
 
-42. HENRIQUE: O preço é justo. Mas se a Aurum leva tudo, o que sobraria pra mim?
+42. HENRIQUE: O preço é justo. Mas se a Aurum leva tudo, o que sobra pra mim?
     엔히키: 가격은 괜찮아요. 근데 아우룸이 다 가져가면 저한텐 뭐가 남죠?
 
 43. GERSON: Sobra o que eles deixarem. Este ano estão comprando de tudo, como se o ouro fosse acabar.
@@ -186,7 +186,7 @@
 54. ZÉ CARLOS: Joalheiro com mão de quem nunca pegou numa pá na vida.
     제 카를루스: 평생 삽 한 번 안 잡아 본 손을 한 보석상이네.
 
-55. HENRIQUE: Verdade. E o senhor? Se tivesse que contar, já pegou em quantas?
+55. HENRIQUE: Verdade. E o senhor? Se fosse contar, em quantas já pegou?
     엔히키: 맞아요. 아저씨는요? 세어 보자면 삽을 몇 자루나 잡아 봤어요?
 
 56. ZÉ CARLOS: Vinte anos de pá. Vim do Maranhão com dezesseis, achando que ia voltar rico em dois.
@@ -214,37 +214,37 @@
     제 카를루스: 그만두고 뭐 해? 이타이투바에서 아이스크림 팔아? 다른 일자리가 있었으면 진작 그만뒀지.
 
 64. DONA NAZARÉ: Pelo menos picolé não envenena o rio onde meu neto pesca.
-    나자레: 나자레 아주머니: 적어도 아이스크림은 우리 손자가 낚시하는 강에 독을 풀진 않지.
+    도나 나자레: 적어도 아이스크림은 우리 손자가 낚시하는 강에 독을 풀진 않지.
 
 65. ZÉ CARLOS: Lá vem a dona Nazaré com o sermão de sempre.
     제 카를루스: 또 나자레 아주머니가 늘 하던 설교 시작이네.
 
 66. DONA NAZARÉ: Sermão nada. Meu neto treme a mão, Zé, e ele só tem sete anos.
-    나자레: 나자레 아주머니: 설교는 무슨. 우리 손자 손이 떨려, 제. 이제 겨우 일곱 살인데.
+    도나 나자레: 설교는 무슨. 우리 손자 손이 떨려, 제. 이제 겨우 일곱 살인데.
 
 67. HENRIQUE: Treme?
     엔히키: 떨린다고요?
 
 68. DONA NAZARÉ: O médico de Santarém disse que é mercúrio, que vem do peixe que a gente come todo dia.
-    나자레: 나자레 아주머니: 산타렝 의사 말이 수은이래. 우리가 매일 먹는 생선에서 오는.
+    도나 나자레: 산타렝 의사 말이 수은이래. 우리가 매일 먹는 생선에서 오는.
 
 69. HENRIQUE: E vocês continuam comendo o peixe, mesmo sabendo disso?
     엔히키: 그걸 알면서도 계속 그 생선을 드세요?
 
 70. DONA NAZARÉ: O senhor quer que a gente coma o quê, moço? Picolé? Ribeirinho vive do rio.
-    나자레: 나자레 아주머니: 그럼 우리더러 뭘 먹으라고, 젊은이? 아이스크림? 강가 사람은 강으로 먹고살아.
+    도나 나자레: 그럼 우리더러 뭘 먹으라고, 젊은이? 아이스크림? 강가 사람은 강으로 먹고살아.
 
 71. ZÉ CARLOS: Agora ela concorda comigo.
     제 카를루스: 이제야 내 편을 드시네.
 
 72. DONA NAZARÉ: O rio era escuro, moço, escuro e limpo. Quem tivesse visto antes não acreditaria: hoje é café com leite.
-    나자레: 나자레 아주머니: 강은 검었어, 젊은이. 검고 깨끗했지. 예전에 본 사람은 못 믿을 거야. 지금은 밀크커피 색이니.
+    도나 나자레: 강은 검었어, 젊은이. 검고 깨끗했지. 예전에 본 사람은 못 믿을 거야. 지금은 밀크커피 색이니.
 
 73. HENRIQUE: Desde quando o rio está assim?
     엔히키: 강이 언제부터 그렇게 됐어요?
 
 74. DONA NAZARÉ: Desde que chegaram as balsas grandes, as de draga, que trabalham dia e noite.
-    나자레: 나자레 아주머니: 밤낮으로 돌아가는 큰 바지선, 준설선들이 들어오고부터.
+    도나 나자레: 밤낮으로 돌아가는 큰 바지선, 준설선들이 들어오고부터.
 
 75. BIRA: As balsas novas são da firma, e nenhuma tem licença ambiental. Não é mais garimpeiro pequeno.
     비라: 새 바지선들은 그 회사 거야. 환경 허가 받은 건 하나도 없고. 이제 영세 채굴꾼 수준이 아니야.
@@ -284,7 +284,7 @@
 86. GERSON: Voltou, joalheiro. Ou eu deveria dizer araponga, como diz o jornal?
     제르송: 돌아왔군, 보석상 양반. 아니면 신문에서처럼 첩보원이라고 불러야 하나?
 
-87. HENRIQUE: Os dois dão dinheiro. Quem te contou, se não foi o Bira?
+87. HENRIQUE: Os dois dão dinheiro. Quem contou pro senhor, se não foi o Bira?
     엔히키: 둘 다 돈이 되죠. 비라가 아니면 누가 말해 줬어요?
 
 88. GERSON: Meu sobrinho, que viu o senhor no jornal. "Araponga de Faria Lima".
@@ -311,11 +311,11 @@
 95. HENRIQUE: Doze por cento de cinco quilos, todo mês. Quanto daria isso?
     엔히키: 5킬로의 12퍼센트, 매달. 그게 얼마가 되죠?
 
-96. GERSON: Sei lá. Uns setenta mil, por aí.
-    제르송: 몰라. 한 7만쯤 되겠지.
+96. GERSON: Sei lá. Uns quatrocentos mil, por aí.
+    제르송: 몰라. 한 40만쯤 되겠지.
 
-97. HENRIQUE: Setenta mil. E quanto o senhor acha que a Aurum ganha em cima do senhor?
-    엔히키: 7만. 그럼 아우룸은 사장님 덕에 얼마나 번다고 생각해요?
+97. HENRIQUE: Quatrocentos mil. E quanto o senhor acha que a Aurum ganha em cima do senhor?
+    엔히키: 40만. 그럼 아우룸은 사장님 덕에 얼마나 번다고 생각해요?
 
 98. GERSON: Isso não é da minha conta, joalheiro. Eu só peso e pago.
     제르송: 그건 내 알 바 아니야, 보석상 양반. 난 달고 주기만 해.
@@ -345,7 +345,7 @@
      제르송: 그렇게 하면 난 뭘 얻는데?
 
 107. HENRIQUE: Uma delegada que eu conheço. Ela gosta de quem fala primeiro, e a delação premiada existe pra isso.
-     엔히키: 제가 아는 수사관이요. 먼저 입 여는 사람을 좋아하죠. 플리바게닝도 그래서 있는 거고요.
+     엔히키: 제가 아는 수사관이요. 먼저 입 여는 사람을 좋아하죠. 사법거래 제도도 그래서 있는 거고요.
 
 108. GERSON: ...
      제르송: ……
@@ -427,8 +427,8 @@
 133. HENRIQUE: O ouro sujo paga a floresta limpa. Se alguém tivesse seguido o dinheiro antes, teria visto.
      엔히키: 더러운 금이 깨끗한 숲값을 내는군. 누가 진작 돈을 따라갔다면 보였을 텐데.
 
-134. NANDA: E a floresta limpa paga o quê, tá ligado?
-     난다: 그럼 깨끗한 숲은 뭘 사는 건데, 알겠어?
+134. NANDA: E a floresta limpa paga o quê, tio?
+     난다: 그럼 깨끗한 숲은 뭘 사는 건데, 아저씨?
 
 135. HENRIQUE: A eleição do ano que vem, provavelmente. Manda tudo pra Luísa, criptografado, antes que alguém apague.
      엔히키: 아마 내년 선거겠지. 누가 지우기 전에 전부 암호화해서 루이자한테 보내.
@@ -442,23 +442,23 @@
 138. NANDA: Tá contando? Então tá com medo. Você só conta quando acha que alguma coisa vai dar errado.
      난다: 세고 있어? 그럼 무서운 거네. 아저씬 뭔가 잘못될 것 같을 때만 세잖아.
 
-139. HENRIQUE: Estou com cuidado, Nanda. É diferente, embora pareça a mesma coisa.
+139. HENRIQUE: Estou tomando cuidado, Nanda. É diferente, embora pareça a mesma coisa.
      엔히키: 조심하는 거야, 난다. 같은 것 같아도 달라.
 
 140. DONA NAZARÉ: Moço! Moço de São Paulo!
-     나자레: 젊은이! 상파울루 젊은이!
+     도나 나자레: 젊은이! 상파울루 젊은이!
 
 141. HENRIQUE: Dona Nazaré? O que foi?
      엔히키: 나자레 아주머니? 무슨 일이세요?
 
 142. DONA NAZARÉ: O Bira. Levaram o Bira numa voadeira, dois homens que eu nunca tinha visto.
-     나자레: 나자레 아주머니: 비라. 비라를 보트에 태워 데려갔어. 처음 보는 남자 둘이.
+     도나 나자레: 비라. 비라를 보트에 태워 데려갔어. 처음 보는 남자 둘이.
 
 143. HENRIQUE: Pra onde?
      엔히키: 어디로요?
 
 144. DONA NAZARÉ: Rio acima, pro igarapé do Rato. E o terceiro ficou ali, no fim do píer.
-     나자레: 나자레 아주머니: 강 위쪽, 하투 개울로. 그리고 세 번째 놈은 저기 남았어. 부두 끝에.
+     도나 나자레: 강 위쪽, 하투 개울로. 그리고 세 번째 놈은 저기 남았어. 부두 끝에.
 
 145. HENRIQUE: Nanda. Fica na linha e, aconteça o que acontecer, não fala nada.
      엔히키: 난다. 전화 끊지 말고, 무슨 일이 있어도 아무 말 하지 마.
@@ -482,4 +482,4 @@
 
 ## 다음 화 예고
 
-4부 3화 — «Grileiro» — Ivan은 아무것도 하지 않고 돌아섰다. 그것이 경고다. 이튿날 아침, Henrique는 Itaituba 등기소 직원 Ademir를 문 앞에서 기다린다. 1974년에 죽은 남자가 2021년에 서명한 위임장, 귀뚜라미와 함께 서랍에서 늙어 간 종이. Nanda의 위성지도는 Floresta Viva 구역이 원주민 영토와 정확히 겹친다는 것을 보여 주고, Luísa가 합류한다.
+4부 3화 — «Grileiro» — Ivan은 아무것도 하지 않고 돌아섰다. 그것이 경고다. 이튿날 아침, Henrique는 Itaituba 등기소 직원 Ademir를 문 앞에서 기다린다. 1974년에 죽은 남자의 이름으로 2021년 등기에 쓰인 위임장, 귀뚜라미와 함께 서랍에서 늙어 간 종이. Nanda의 위성지도는 Floresta Viva 구역이 원주민 영토와 정확히 겹친다는 것을 보여 주고, Luísa가 합류한다.
