@@ -38,7 +38,7 @@
 06. BARROS: A Quatro está comigo no rádio. Posição confirmada.
     바후스: 4팀은 저랑 같은 채널입니다. 위치 확인됐습니다.
 
-07. HENRIQUE: Era segunda-feira. O prazo do Otávio.
+07. HENRIQUE: Hoje é segunda-feira. O prazo do Otávio.
     엔히키: 월요일이네요. 오타비우가 준 기한.
 
 08. DÉBORA: Silêncio no carro. Você é convidado, não é agente, visse?
@@ -47,7 +47,7 @@
 09. HENRIQUE: Essa é a minha resposta para ele.
     엔히키: 이게 그 사람한테 하는 제 대답이에요.
 
-10. DÉBORA: Sua resposta tem mandado judicial. Agradeça a mim, antes que eu me arrependa.
+10. DÉBORA: Sua resposta tem mandado judicial. Me agradeça antes que eu me arrependa.
     데보라: 당신 대답엔 영장이 붙어 있어요. 내가 후회하기 전에 나한테 고마워해요.
 
 11. DÉBORA: Um minuto. Ninguém entra antes da minha ordem.
@@ -109,7 +109,7 @@
 29. DÉBORA: Pescar. Segunda-feira, cinco da manhã.
     데보라: 낚시라. 월요일 새벽 다섯 시에.
 
-30. HENRIQUE: Pergunta a que horas ele saiu. Quero que ela lembre o minuto exato.
+30. HENRIQUE: Pergunta a que horas ele saiu. Quero que ela se lembre do minuto exato.
     엔히키: 몇 시에 나갔는지 물어봐요. 정확히 몇 분이었는지까지 떠올리게 해요.
 
 31. DÉBORA: Kátia, pergunta a que horas ele saiu de casa.
@@ -178,25 +178,25 @@
     엔히키: 난다. 학교에 있어?
 
 52. NANDA: Desde as seis, tio. Tô parecendo mãe de aluno.
-    난다: 여섯 시부터요, 아저씨. 완전 학부모 같아요.
+    난다: 여섯 시부터, 아저씨. 완전 학부모 같아.
 
 53. HENRIQUE: Algum carro parado? Prata? Vidro escuro?
     엔히키: 서 있는 차 있어? 은색? 선팅한 거?
 
 54. NANDA: Três. Uma van escolar, um Uber e um carro de padaria.
-    난다: 세 대요. 스쿨밴 하나, 우버 하나, 빵집 차 하나.
+    난다: 세 대. 스쿨밴 하나, 우버 하나, 빵집 차 하나.
 
 55. HENRIQUE: Anota as placas, todas, e vê se alguém está rastreando o celular da Bia.
     엔히키: 번호판 적어. 전부. 그리고 누가 비아 휴대폰을 추적하고 있는지도 봐.
 
 56. NANDA: Já anotei, mano. Eu sou paranoica de graça, tá ligado?
-    난다: 벌써 적었죠. 난 공짜로 의심하는 사람이라고요, 알죠?
+    난다: 벌써 적었지. 난 공짜로 의심하는 사람이라고, 알지?
 
 57. HENRIQUE: A Bia chegou?
     엔히키: 비아는 왔어?
 
 58. NANDA: Chegou com a mãe. A mãe me olhou torto.
-    난다: 엄마랑 같이 왔어요. 그 엄마가 날 째려봤어요.
+    난다: 엄마랑 같이 왔어. 그 엄마가 날 째려봤어.
 
 59. HENRIQUE: É a Marcela. Ela olha todo mundo torto.
     엔히키: 마르셀라야. 그 사람은 모두를 째려봐.
@@ -225,7 +225,7 @@
 67. HENRIQUE: ...
     엔히키: ……
 
-68. MARCELA: Você nunca mudou. Leva e busca. Uma semana. Depois a gente conversa.
+68. MARCELA: Você nunca mudou. Eu levo e busco. Uma semana. Depois a gente conversa.
     마르셀라: 당신은 하나도 안 변했어. 데려다주고 데려올게. 일주일. 그다음에 얘기해.
 
 69. DÉBORA: Terminou de cuidar da família? Então vem ver isto.
@@ -240,8 +240,8 @@
 72. HENRIQUE: Os servidores rodaram até umas três horas. Talvez quatro.
     엔히키: 서버가 세 시쯤까지 돌았어요. 어쩌면 네 시까지.
 
-73. DÉBORA: Eles tiveram tempo de desmontar tudo com calma, como se fosse uma mudança.
-    데보라: 놈들은 이사하듯 느긋하게 전부 뜯어 갈 시간이 있었던 거군요.
+73. DÉBORA: Eles tiveram tempo de desmontar tudo, como se fosse uma mudança de casa.
+    데보라: 놈들은 이사하듯 전부 뜯어 갈 시간이 있었던 거군요.
 
 74. HENRIQUE: E de deixar um presente. Ali, na parede.
     엔히키: 그리고 선물을 남길 시간도요. 저기, 벽에.
@@ -287,8 +287,8 @@
 87. HENRIQUE: Duas horas e quarenta. Eu contei.
     엔히키: 2시간 40분이요. 제가 셌어요.
 
-88. DÉBORA: Fato: quatro dias depois, cinco alvos somem na mesma noite.
-    데보라: 사실. 나흘 뒤, 표적 다섯 명이 같은 날 밤에 사라졌어요.
+88. DÉBORA: Fato: quatro dias depois, quatro alvos somem na mesma noite.
+    데보라: 사실. 나흘 뒤, 표적 네 명이 같은 날 밤에 사라졌어요.
 
 89. HENRIQUE: Fato: eu te entreguei a gravação inteira da conversa.
     엔히키: 사실. 전 그 대화 녹음을 통째로 넘겼어요.
@@ -333,7 +333,7 @@
      데보라: 사실. 증거. 기한.
 
 103. HENRIQUE: Fato: o técnico recebeu uma ligação às onze e quarenta. Os metadados confirmam.
-     엔히키: 사실: 기술자는 열한 시 사십 분에 전화를 받았다. 메타데이터가 확인해 주고요.
+     엔히키: 사실. 기술자는 11시 40분에 전화를 받았어요. 메타데이터로 확인되고요.
 
 104. DÉBORA: Fato.
      데보라: 사실.
@@ -406,8 +406,8 @@
 126. DÉBORA: Até o Fonseca ligar. Ou seja, agora.
      데보라: 폰세카가 전화할 때까지. 그러니까, 지금.
 
-127. FONSECA: Nascimento. Cinco endereços, cinco portas abertas, zero presos.
-     폰세카: 나시멘투. 주소 다섯 곳, 문 다섯 개 열고, 체포는 0명.
+127. FONSECA: Nascimento. Quatro endereços, quatro portas abertas, zero presos.
+     폰세카: 나시멘투. 주소 네 곳, 문 네 개 열고, 체포는 0명.
 
 128. DÉBORA: Bom dia para o senhor também, doutor Fonseca.
      데보라: 국장님도 좋은 아침이에요, 폰세카 국장님.

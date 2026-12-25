@@ -19,7 +19,7 @@
 
 ## 대본
 
-### 도입 — ABIN 본부 복도, 밤 22시 47분, 정전
+### 도입 — ABIN 본부 복도, 밤 22시 12분, 정전
 
 01. OTÁVIO: Henrique. Vem tomar um café comigo.
     오타비우: 엔히키. 나랑 커피 한잔하세.
@@ -42,7 +42,7 @@
 07. NANDA: Tio, o pen drive tá com oitenta e sete por cento. Não entrega, mano.
     난다: 아저씨, USB에 87퍼센트 들어갔어. 넘기지 마, 진짜로.
 
-08. HENRIQUE: Vou desligar o fone. Quero que ninguém entre aqui. Ninguém.
+08. HENRIQUE: Vou desligar o fone. Não quero que ninguém entre aqui. Ninguém.
     엔히키: 이어폰 끈다. 아무도 여기 들어오지 마. 아무도.
 
 09. OTÁVIO: Obediente, o sargento. Sempre foi. Vamos de escada?
@@ -66,7 +66,7 @@
 15. OTÁVIO: Com nós dois, meu filho. Terceiro subsolo. A copa velha ainda existe.
     오타비우: 우리 둘 다한테지, 얘야. 지하 3층이야. 옛 탕비실이 아직 있거든.
 
-### 장면 1 — 지하 3층 옛 탕비실, 23시
+### 장면 1 — 지하 3층 옛 탕비실, 22시 20분
 
 16. HENRIQUE: A mesma garrafa térmica. A azul, com a tampa quebrada.
     엔히키: 그 보온병 그대로네요. 뚜껑 깨진 파란 거.
@@ -173,7 +173,7 @@
 50. OTÁVIO: "Ainda." Palavra de quem ainda acredita em final feliz.
     오타비우: "아직." 아직도 해피엔딩을 믿는 사람이 쓰는 말이지.
 
-### 장면 2 — 같은 곳, 23시 30분 — 위협 없는 위협
+### 장면 2 — 같은 곳, 22시 50분 — 위협 없는 위협
 
 51. OTÁVIO: E a Dona Keiko? Ainda faz o almoço de domingo?
     오타비우: 케이코 여사는? 아직도 일요일 점심 차리시나?
@@ -190,11 +190,11 @@
 55. OTÁVIO: E a delegada Nascimento? Ainda acha que você matou o Renato?
     오타비우: 나시멘투 수사관은? 아직도 자네가 헤나투를 죽였다고 생각하나?
 
-56. HENRIQUE: Pergunta pra ela. Talvez ela te responda melhor do que eu.
+56. HENRIQUE: Pergunte a ela. Talvez ela responda melhor do que eu.
     엔히키: 그분한테 물어보시죠. 저보다 더 잘 대답해 줄지도 모르니까.
 
 57. OTÁVIO: Eu pergunto. Ela responde com "visse" no final. Simpática.
-    오타비우: 물어보지. 끝에 "알았지?"를 붙여서 대답하더군. 귀여워.
+    오타비우: 물어봤지. 끝에 "알았지?"를 붙여서 대답하더군. 싹싹하던데.
 
 58. HENRIQUE: O senhor está me mostrando o que sabe, como quem abre um dossiê.
     엔히키: 아시는 걸 저한테 보여 주고 계시네요. 꼭 신상 파일을 펼치듯이.
@@ -280,7 +280,7 @@
 85. HENRIQUE: Eu desliguei o fone. Não tenho gravador.
     엔히키: 이어폰 껐어요. 녹음기 없습니다.
 
-### 절정 — 같은 곳, 자정 — 「국가란 무엇인가」
+### 절정 — 같은 곳, 23시 30분 — 「국가란 무엇인가」
 
 86. OTÁVIO: Tem um no sapato esquerdo. Eu também tenho olhos, meu filho.
     오타비우: 왼쪽 구두에 하나 있잖나. 나도 눈이 있어, 얘야.
@@ -342,7 +342,7 @@
 105. HENRIQUE: O Farol rastreava jornalistas, juízes, adolescentes. Sem mandado, sem inquérito, doutor.
      엔히키: 등대는 기자, 판사, 십대 아이들까지 추적했어요. 영장도 수사도 없이요, 국장님.
 
-106. OTÁVIO: E no 8 de janeiro? Quem vigiava os que quebraram tudo?
+106. OTÁVIO: E no dia 8 de janeiro? Quem vigiava os que quebraram tudo?
      오타비우: 그럼 1월 8일엔? 다 때려 부순 놈들은 누가 감시했나?
 
 107. HENRIQUE: Ninguém. Por isso eles entraram.
@@ -402,7 +402,7 @@
 125. HENRIQUE: E quem corta a árvore? Colhe o quê?
      엔히키: 그럼 나무를 베는 사람은요? 뭘 거두죠?
 
-### 마무리 — 새벽 1시, ABIN 직원 주차장
+### 마무리 — 새벽 0시 50분, ABIN 직원 주차장
 
 126. OTÁVIO: Lenha. Só lenha. Pense até segunda-feira, antes que alguém pense por você.
      오타비우: 땔감. 땔감뿐이지. 월요일까지 생각해 보게. 누가 대신 생각해 버리기 전에.

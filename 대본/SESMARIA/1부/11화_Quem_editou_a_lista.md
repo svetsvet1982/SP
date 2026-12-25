@@ -37,7 +37,7 @@
     데보라: 누가 조사하는데요?
 
 06. CORREGEDORA: A Diretoria de Inteligência, que vai abrir um inquérito com o delegado Fonseca.
-    감찰관: 정보국이요. 폰세카 수사관이 맡아서 조사를 개시할 겁니다.
+    감찰관: 정보국이요. 폰세카 국장이 맡아서 조사를 개시할 겁니다.
 
 07. DÉBORA: O Fonseca. Claro. Arretado.
     데보라: 폰세카. 그렇겠죠. 기가 막히네.
@@ -55,7 +55,7 @@
     데보라: 유감스러워하지 말고. 조사하세요.
 
 12. CORREGEDORA: Delegada, conselho de amiga: é melhor que fique longe do ex-agente da Abin.
-    감찰관: 수사관님, 친구로서 하는 충고예요. 그 전직 ABIN 요원은 멀리하는 게 좋겠어요.
+    감찰관: 수사관님, 친구로서 하는 충고예요. 그 전직 아빈 요원은 멀리하는 게 좋겠어요.
 
 13. DÉBORA: Por quê?
     데보라: 왜요?
@@ -78,7 +78,7 @@
     타투: 안녕하세요, 수사관님. 난 빵 가져왔어요. 대장은 골칫거리 가져왔고.
 
 19. DÉBORA: Senta, seu Walter. O senhor também está na minha lista. A de verdade.
-    데보라: 앉아요, 월테르 씨. 당신도 내 명단에 있어요. 진짜 명단에.
+    데보라: 앉아요, 발테르 씨. 당신도 내 명단에 있어요. 진짜 명단에.
 
 20. TATU: Positivo. Eu mereço.
     타투: 긍정. 그럴 만하죠.
@@ -117,13 +117,13 @@
     타투: 우리 동네에선 이래요. 성냥 하나로 택시 두 대.
 
 32. DÉBORA: Seu Walter, isso não teve graça.
-    데보라: 월테르 씨, 하나도 안 웃겨요.
+    데보라: 발테르 씨, 하나도 안 웃겨요.
 
 33. TATU: Eu sei. Eu choro rindo. É de família.
     타투: 알아요. 난 웃으면서 울어요. 집안 내력이에요.
 
 34. HENRIQUE: Você foi afastada por quanto tempo?
-    엔히키: 직위해제 얼마나 됐어요?
+    엔히키: 직위해제 기간이 얼마나 돼요?
 
 35. DÉBORA: Sessenta dias. Sem distintivo, sem arma e sem acesso a nada sob sigilo.
     데보라: 60일이요. 배지도, 총도 없이. 기밀 자료엔 아무것도 접근 못 하고.
@@ -185,7 +185,7 @@
     난다: 경찰 커피요? 아뇨, 됐어요. 와이파이 있어요?
 
 54. DÉBORA: Tem. Mas não confio nele, caso alguém esteja rastreando a minha rede.
-    데보라: 있어. 하지만 안 믿어. 누가 내 네트워크를 추적하고 있을지도 모르니까.
+    데보라: 있어요. 하지만 안 믿어요. 누가 내 네트워크를 추적하고 있을지도 모르니까요.
 
 55. NANDA: Tranquilo. Eu trouxe o meu. Ninguém confia no meu também.
     난다: 괜찮아요. 내 거 가져왔어요. 내 것도 아무도 안 믿지만.
@@ -206,13 +206,13 @@
     엔히키: 라벨. 내용물이 아니라.
 
 61. NANDA: Isso, tio. A roupa pode mentir. A etiqueta, às vezes, esquece de mentir.
-    난다: 그거예요, 아저씨. 옷은 거짓말할 수 있어요. 라벨은 가끔 거짓말하는 걸 까먹고요.
+    난다: 그거야, 아저씨. 옷은 거짓말할 수 있어. 라벨은 가끔 거짓말하는 걸 까먹고.
 
 62. DÉBORA: E essa etiqueta diz o quê?
     데보라: 그 라벨엔 뭐라고 쓰여 있는데요?
 
-63. NANDA: O arquivo vazado é uma planilha, cujo autor eles apagaram.
-    난다: 유출된 파일은 스프레드시트야. 작성자 이름은 지워 놨고.
+63. NANDA: O arquivo vazado é uma planilha cujo campo de autor foi apagado.
+    난다: 유출된 파일은 스프레드시트예요. 작성자 칸이 지워져 있고요.
 
 64. DÉBORA: Então não tem nada.
     데보라: 그럼 아무것도 없네요.
@@ -257,19 +257,19 @@
     타투: 세르지우…… 세르지우 브라가? 세르지우의 S?
 
 78. DÉBORA: Braga não tem M, seu Walter.
-    데보라: 브라가엔 M이 없어요, 월테르 씨.
+    데보라: 브라가엔 M이 없어요, 발테르 씨.
 
 79. HENRIQUE: E ninguém assinaria com o próprio nome um crime desses.
-    엔히키: 그리고 이런 범죄에 자기 이름으로 서명할 사람은 없지.
+    엔히키: 그리고 이런 범죄에 자기 이름으로 서명할 사람은 없죠.
 
 80. NANDA: Não é nome, tio. É usuário de sistema. Tipo um apelido.
-    난다: 이름이 아니에요, 아저씨. 시스템 사용자예요. 별명 같은 거죠.
+    난다: 이름이 아니야, 아저씨. 시스템 사용자야. 별명 같은 거지.
 
 81. HENRIQUE: No Farol os usuários eram OP, AN... E o administrador.
     엔히키: 등대에선 사용자가 OP, AN이었지. 그리고 관리자.
 
 82. NANDA: HSP-01. Eu lembro, tio. Tu ficou pálido naquele dia.
-    난다: HSP-01. 기억나요, 아저씨. 그날 얼굴 하얘졌잖아요.
+    난다: HSP-01. 기억나, 아저씨. 그날 얼굴 하얘졌잖아.
 
 83. HENRIQUE: Isso não importa agora. SSM não está nos logs do Farol?
     엔히키: 그건 지금 중요하지 않아. SSM은 등대 로그에 없어?
@@ -294,8 +294,8 @@
 89. HENRIQUE: E quem é o legista?
     엔히키: 법의관은 누구였어요?
 
-90. DÉBORA: O substituto. O titular estava de férias. O doutor Arantes.
-    데보라: 대리요. 정식 담당은 휴가 중이었고요. 아란치스 박사님.
+90. DÉBORA: O substituto. O titular, o doutor Arantes, estava de férias.
+    데보라: 대리요. 정식 담당인 아란치스 박사님은 휴가 중이었고요.
 
 91. DÉBORA: Doutor Arantes? Débora Nascimento. O senhor voltou das férias?
     데보라: 아란치스 박사님? 데보라 나시멘투예요. 휴가에서 돌아오셨어요?
@@ -333,8 +333,8 @@
 102. DÉBORA: O senhor assinaria um laudo complementar, mesmo que fosse arriscado?
      데보라: 위험하더라도 보충 소견서에 서명해 주시겠어요?
 
-103. ARANTES: Para quem? A senhora foi afastada ontem. Eu vi no jornal.
-     아란치스: 누구한테요? 수사관님 어제 직위해제됐잖아요. 신문에서 봤어요.
+103. ARANTES: Para quem? A senhora foi afastada hoje. Já deu no jornal.
+     아란치스: 누구한테요? 수사관님 오늘 직위해제됐잖아요. 벌써 뉴스에 나왔어요.
 
 104. DÉBORA: Para o Supremo. Direto para o relator.
      데보라: 대법원에요. 담당 판사한테 직접.
@@ -345,7 +345,7 @@
 106. HENRIQUE: Doutor. O Renato tinha uma mulher. Ela pergunta e ninguém responde.
      엔히키: 박사님. 헤나투에겐 아내가 있어요. 그 사람이 물어도 아무도 대답을 안 해요.
 
-107. ARANTES: Eu tenho sessenta e um anos. Falta pouco para aposentar.
+107. ARANTES: Eu tenho sessenta e um anos. Falta pouco para me aposentar.
      아란치스: 난 예순한 살이에요. 은퇴까지 얼마 안 남았어요.
 
 108. HENRIQUE: Então o senhor não tem nada a perder.
@@ -366,7 +366,7 @@
 113. DÉBORA: Isso é trabalho de profissional. Não de araponga de escritório.
      데보라: 이건 전문가 솜씨예요. 사무실 첩보원 짓이 아니라.
 
-114. TATU: E tem a minha placa queimada. Mesmo estilo. Limpo. Na hora certa.
+114. TATU: E tem o meu táxi queimado. Mesmo estilo. Limpo. Na hora certa.
      타투: 그리고 내 택시 불탄 것도요. 같은 스타일. 깔끔하고. 딱 정시에.
 
 115. HENRIQUE: O prédio do Renato tem câmera no elevador.
@@ -379,7 +379,7 @@
      엔히키: 고장 난 녹화기. 2019년부터 고장 난 계단 카메라.
 
 118. NANDA: Tio, gravador de prédio quase sempre tem backup na nuvem.
-     난다: 아저씨, 건물 녹화기는 거의 항상 클라우드에 백업이 있어요.
+     난다: 아저씨, 건물 녹화기는 거의 항상 클라우드에 백업이 있어.
 
 119. DÉBORA: O síndico. Seu Valdir. Eu tenho o número dele.
      데보라: 관리인. 발지르 씨. 번호 있어요.
@@ -399,7 +399,7 @@
 124. VALDIR: Eu tenho a senha, mas talvez eu não deva dar.
      발지르: 비밀번호는 있는데, 드리면 안 될 것 같아서요.
 
-125. DÉBORA: Seu Valdir. O Renato morava aí doze anos. O senhor gostava dele.
+125. DÉBORA: Seu Valdir. O Renato morou aí doze anos. O senhor gostava dele.
      데보라: 발지르 씨. 헤나투는 거기서 12년을 살았어요. 좋아하셨잖아요.
 
 ### 마무리 — 밤 21시, 같은 부엌 — 복구된 CCTV 영상

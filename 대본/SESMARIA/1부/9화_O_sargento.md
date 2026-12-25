@@ -21,19 +21,19 @@
 ### 도입 — 저녁 19시, Eixo Monumental, Tatu의 택시 안
 
 01. NANDA: Tio, tá sozinho? Fala que tá sozinho.
-    난다: 아저씨, 혼자예요? 혼자라고 말해요.
+    난다: 아저씨, 혼자야? 혼자라고 말해.
 
 02. HENRIQUE: Estou no táxi. Pode falar.
     엔히키: 택시 안이야. 말해도 돼.
 
 03. NANDA: (lendo) "Manutenção de campo, 2021 a 2022. Técnico responsável: W. Ribeiro. Catorze pontos instalados." Tá no log, tio.
-    난다: (읽으며) "현장 유지보수, 2021~2022년. 담당 기술자: W. 히베이루. 설치 지점 14곳." 로그에 있어요, 아저씨.
+    난다: (읽으며) "현장 유지보수, 2021~2022년. 담당 기술자: W. 히베이루. 설치 지점 14곳." 로그에 있어, 아저씨.
 
 04. HENRIQUE: ...
     엔히키: ……
 
 05. NANDA: Tio? Esse W. Ribeiro é quem eu tô pensando?
-    난다: 아저씨? 그 W. 히베이루가 내가 생각하는 그 사람이에요?
+    난다: 아저씨? 그 W. 히베이루가 내가 생각하는 그 사람이야?
 
 06. HENRIQUE: Depois eu te ligo.
     엔히키: 나중에 전화할게.
@@ -85,7 +85,7 @@
 21. TATU: Celular de taxista não desliga, chefe. É meu ganha-pão.
     타투: 택시 기사 휴대폰은 안 꺼요, 대장. 밥줄인데.
 
-22. HENRIQUE: Hoje desliga. Quero que ninguém saiba onde a gente está.
+22. HENRIQUE: Hoje desliga. Não quero que ninguém saiba onde a gente está.
     엔히키: 오늘은 꺼. 우리가 어디 있는지 아무도 몰랐으면 하니까.
 
 23. TATU: Pronto. Desligado. Satisfeito?
@@ -213,7 +213,7 @@
 63. DÉBORA: Sexta-feira, nove da noite. Que surpresa. Com o taxista?
     데보라: 금요일 밤 아홉 시라. 놀랍네요. 그 택시 기사랑?
 
-64. HENRIQUE: Você já viu o log de manutenção, onde aparece o nome dele.
+64. HENRIQUE: Você já viu o log de manutenção, onde aparece o nome dele?
     엔히키: 유지보수 로그 봤죠? 그 사람 이름이 나오는 거.
 
 65. DÉBORA: Hoje à tarde. W. Ribeiro. Catorze ERBs falsas.
@@ -338,8 +338,8 @@
 104. HENRIQUE: Para quê?
      엔히키: 뭐 하러?
 
-105. TATU: O chefe dele queria agradecer pelo telefone fixo. Pessoalmente. Pela voz.
-     타투: 그 사람 윗선이 유선전화로 고맙다고 하고 싶다더라고요. 직접. 목소리로.
+105. TATU: O chefe dele queria me agradecer por telefone fixo. Só a voz, sem rosto.
+     타투: 그 사람 윗선이 유선전화로 고맙다고 하고 싶다더라고요. 얼굴은 없이, 목소리만.
 
 106. HENRIQUE: E o que a voz disse?
      엔히키: 그 목소리가 뭐라던데?
@@ -425,16 +425,16 @@
      타투: 긍정, 대장. 긍정.
 
 133. HENRIQUE: Domingo você fala com a Débora, comigo do lado, antes que alguém queime a fonte.
-     엔히키: 일요일엔 내가 옆에 있을 테니 데보라랑 얘기해. 누가 정보원을 태워 버리기 전에.
+     엔히키: 일요일엔 내가 옆에 있을 테니 데보라랑 얘기해. 누가 정보원을 노출시키기 전에.
 
 134. TATU: A doutora vai me prender, nem que seja por uma noite.
-     타투: 그 박사님이 날 잡아넣을 거예요. 하룻밤이라도.
+     타투: 그 수사관님이 날 잡아넣을 거예요. 하룻밤이라도.
 
 135. HENRIQUE: Talvez. Mas preso, você está vivo.
      엔히키: 그럴지도. 근데 갇혀 있으면 살아는 있지.
 
 136. TATU: Boa. Gostei. Vou mandar fazer camiseta.
-     타투: 좋네. 맘에 들어요. 티셔츠로 찍어야겠다.
+     타투: 좋네요. 맘에 들어요. 티셔츠로 찍어야겠다.
 
 137. HENRIQUE: Vai pra casa. Eu pego um Uber.
      엔히키: 집에 가. 난 우버 탈게.

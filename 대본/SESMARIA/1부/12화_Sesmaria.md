@@ -42,7 +42,7 @@
     클라우지아: 어릴 때 거기 만화책을 숨겼대요. 아버지 몰래.
 
 08. HENRIQUE: E a analista da Abin disse que ele copiou os logs antes que o matassem.
-    엔히키: 그리고 ABIN 분석관 말로는, 그 사람이 살해당하기 전에 로그를 복사했대요.
+    엔히키: 그리고 아빈 분석관 말로는, 그 사람이 살해당하기 전에 로그를 복사했대요.
 
 09. CLÁUDIA: Henrique. Se tiver alguma coisa lá, eu não quero saber.
     클라우지아: 엔히키. 거기 뭐가 있어도 난 알고 싶지 않아요.
@@ -79,8 +79,8 @@
 19. HENRIQUE: Você tem cinquenta e oito anos.
     엔히키: 너 쉰여덟이야.
 
-20. TATU: E o senhor tem medo de altura. Eu vi no Planalto.
-    타투: 대장은 고소공포증 있잖아요. 대통령궁에서 봤어요.
+20. TATU: E o senhor tem medo de altura. Não adianta negar.
+    타투: 대장은 고소공포증 있잖아요. 아니라고 해도 소용없어요.
 
 21. HENRIQUE: Desce devagar.
     엔히키: 천천히 내려가.
@@ -205,7 +205,7 @@
     엔히키: 이 사람은 진실에 관심이 있는 겁니다. 판사님도 그러셔야 하고요.
 
 61. RUI: Cuidado, senhor Prado. Este gabinete não é a Abin. Quero que me mostre.
-    후이: 조심하시오, 프라두 씨. 이 집무실은 ABIN이 아닙니다. 보여 주시죠.
+    후이: 조심하세요, 프라두 씨. 이 집무실은 아빈이 아닙니다. 보여 주시죠.
 
 62. DÉBORA: (lendo) "Registros completos de 2019 a 2025. Mil e oitocentos alvos. Quarenta usuários identificados por cargo e matrícula."
     데보라: (읽으며) "2019년부터 2025년까지 전체 기록. 표적 1,800명. 사용자 40명, 직위와 사번으로 식별."
@@ -223,10 +223,10 @@
     데보라: 페이쇼투 대령. 아기아르 소령. 분석관 한 명. 기술자 한 명.
 
 67. DÉBORA: O diretor da Lumen Serviços. E o delegado Fonseca, da PF.
-    데보라: 루멘 서비스 대표. 그리고 연방경찰 폰세카 경찰관.
+    데보라: 루멘 서비스 대표. 그리고 연방경찰의 폰세카 국장.
 
 68. RUI: O delegado que investiga a senhora.
-    후이: 당신을 조사하는 그 경찰관이군요.
+    후이: 당신을 조사하는 그 국장이군요.
 
 69. DÉBORA: Ele mesmo, ministro. Que ironia, visse?
     데보라: 바로 그 사람이에요, 판사님. 아이러니하죠?
@@ -326,8 +326,8 @@
 100. HENRIQUE: Nenhum.
      엔히키: 하나도요.
 
-101. RUI: Então o doutor Otávio é, para este tribunal, um senhor aposentado.
-     후이: 그럼 이 법정에서 오타비우 씨는 은퇴한 노신사일 뿐입니다.
+101. RUI: Então o doutor Otávio é, para este tribunal, um assessor como outro qualquer.
+     후이: 그럼 이 법정에서 오타비우 씨는 평범한 보좌관 한 명일 뿐입니다.
 
 102. DÉBORA: Ministro, com todo o respeito. Isso é pouco.
      데보라: 판사님, 외람되지만. 그건 너무 적어요.
@@ -351,7 +351,7 @@
      엔히키: 포장은 안 뜯어 봤어요. 근데 같다는 데 걸겠습니다.
 
 109. DÉBORA: "Não confie em quem te der nomes." O Renato sabia que iam queimar a fonte.
-     데보라: "이름을 건네는 자를 믿지 마라." 헤나투는 알았던 거예요. 정보원을 태워 버릴 거란 걸.
+     데보라: "이름을 건네는 자를 믿지 마라." 헤나투는 알았던 거예요. 놈들이 정보원을 노출시켜 버릴 거란 걸.
 
 110. RUI: Então o senhor acha que estes seis foram... sacrificados?
      후이: 그럼 이 여섯 명이…… 희생양이라고 보는 겁니까?
@@ -442,17 +442,17 @@
 138. HENRIQUE: Estava. Não está mais. Eu prometo.
      엔히키: 있었어. 이젠 없어. 약속할게.
 
-139. BIA: Então foi por isso que você me levava pra escola.
-     비아: 그래서 나 학교 데려다준 거구나.
+139. BIA: Então foi por isso que tinha uma moça de boné na escola.
+     비아: 그래서 학교 앞에 모자 쓴 언니가 있었구나.
 
-140. HENRIQUE: Foi. E porque eu gostei. Boa noite, filha.
-     엔히키: 그래. 그리고 좋았으니까. 잘 자, 딸.
+140. HENRIQUE: Foi. Ela é minha amiga. Boa noite, filha.
+     엔히키: 그래. 아빠 친구야. 잘 자, 딸.
 
 141. HENRIQUE: (lendo) "Prezado Henrique, a Sesmaria Capital gostaria de convidá-lo para uma posição de sócio. Vitória Leme, CEO."
      엔히키: (읽으며) "엔히키 씨께, 세스마리아 캐피털은 귀하를 파트너로 모시고자 합니다. 비토리아 레미, CEO."
 
 142. HENRIQUE: Sesmaria. Não é um nome. É um endereço.
-     엔히키: 세스마리아. 이건 이름이 아니야. 주소지.
+     엔히키: 세스마리아. 이건 이름이 아니야. 주소야.
 
 143. OTÁVIO: Mais um uísque, senador? O lago está bonito hoje.
      오타비우: 위스키 한 잔 더 하시겠습니까, 의원님? 오늘따라 호수가 아름답군요.

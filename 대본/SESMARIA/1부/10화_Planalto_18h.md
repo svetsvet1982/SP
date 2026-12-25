@@ -25,7 +25,7 @@
     레치시아: 엔히키 프라두 씨? 브라가 실장님이 여섯 시에 기다리십니다.
 
 02. HENRIQUE: Ele não é ministro. É chefe de gabinete.
-    엔히키: 그분은 장관이 아니죠. 비서실장이지.
+    엔히키: 그분은 장관이 아니죠. 비서실장이죠.
 
 03. LETÍCIA: Aqui dentro, todo mundo é ministro. Celular, por favor.
     레치시아: 이 안에선 다들 장관이에요. 휴대폰 주세요.
@@ -80,14 +80,14 @@
 19. HENRIQUE: Qual caso?
     엔히키: 무슨 건이요?
 
-20. BRAGA: Vamos combinar uma coisa? Quero que não haja teatro entre nós.
-    브라가: 하나 약속할까? 우리 사이엔 연극은 없기로.
+20. BRAGA: Vamos combinar uma coisa? Que não haja teatro entre nós.
+    브라가: 하나 약속할까요? 우리 사이엔 연극은 없기로.
 
 21. HENRIQUE: Combinado. Sem teatro.
     엔히키: 좋습니다. 연극 없이.
 
 22. BRAGA: Você tem uma lista, um dossiê com mil e oitocentos nomes do Farol.
-    브라가: 자네한테 명단이 있지. 등대의 이름 1,800개가 담긴 파일.
+    브라가: 당신한테 명단이 있죠. 등대의 이름 1,800개가 담긴 파일.
 
 23. HENRIQUE: Quem disse isso ao senhor?
     엔히키: 누가 그걸 말해 줬습니까?
@@ -104,8 +104,8 @@
 27. HENRIQUE: A Polícia Federal já tem uma parte, com mandado e inquérito aberto.
     엔히키: 연방경찰이 이미 일부를 갖고 있어요. 영장도 있고 수사도 개시됐고요.
 
-28. BRAGA: A Polícia Federal vazou a operação de segunda. Todo mundo sabe.
-    브라가: 연방경찰은 월요일 작전을 흘렸잖아요. 다들 알아요.
+28. BRAGA: A Polícia Federal vazou a operação da semana passada. Todo mundo sabe.
+    브라가: 연방경찰은 지난주 작전을 흘렸잖아요. 다들 알아요.
 
 29. HENRIQUE: E o Planalto não vaza?
     엔히키: 대통령궁은 안 흘립니까?
@@ -119,7 +119,7 @@
 32. BRAGA: Em dez dias, a oposição instala uma CPI, a não ser que a gente aja.
     브라가: 열흘 뒤면 야당이 국정조사를 열 거야. 우리가 손을 쓰지 않는 한.
 
-33. HENRIQUE: E isso tem o quê com o Farol?
+33. HENRIQUE: E o que isso tem a ver com o Farol?
     엔히키: 그게 등대랑 무슨 상관이죠?
 
 34. BRAGA: Tudo. O Farol nasceu no governo anterior. Com gente deles.
@@ -143,8 +143,8 @@
 40. BRAGA: Ou seja, a gente faz política. É o meu trabalho.
     브라가: 그러니까 정치를 한다는 거죠. 그게 내 일이고.
 
-41. HENRIQUE: O senhor quer a lista para que a CPI morra antes de nascer.
-    엔히키: 실장님은 국정조사가 태어나기도 전에 죽게 하려고 명단을 원하시는 거군요.
+41. HENRIQUE: O senhor quer a lista para que a CPI seja abafada antes de nascer.
+    엔히키: 실장님은 국정조사가 태어나기도 전에 덮어 버리려고 명단을 원하시는 거군요.
 
 42. BRAGA: Abafar? Que palavra feia. Eu quero equilibrar o jogo.
     브라가: 덮는다니? 말이 험하네. 난 균형을 맞추고 싶은 거예요.
@@ -165,7 +165,7 @@
     엔히키: 명단은 지금 제게 없습니다.
 
 48. BRAGA: Eu não pedi agora. Quero que você me traga o original, sem cópia, sob sigilo.
-    브라가: 지금 달라는 게 아니야. 원본을 가져와 주게. 사본 없이, 비밀리에.
+    브라가: 지금 달라는 게 아니에요. 원본을 가져와 줘요. 사본 없이, 비밀리에.
 
 49. HENRIQUE: E o que eu ganho?
     엔히키: 그럼 전 뭘 얻죠?
@@ -257,7 +257,7 @@
     브라가: 나도 그래요. 목요일에 봐요, 케이로스.
 
 78. TATU: Chefe? É o Tatu, no hotel. A doutora mudou o ponto de encontro.
-    타투: 대장? 타투예요. 호텔이에요. 박사님이 접선 장소를 바꿨어요.
+    타투: 대장? 타투예요. 호텔이에요. 수사관님이 접선 장소를 바꿨어요.
 
 79. HENRIQUE: Fala rápido. Estou no Planalto.
     엔히키: 빨리 말해. 대통령궁이야.
@@ -291,14 +291,14 @@
 88. BRAGA: Isso. Proposta: você volta para a Abin. Diretor. Salário de diretor.
     브라가: 맞아요. 제안. 아빈으로 돌아와요. 국장으로. 국장 월급 받고.
 
-89. HENRIQUE: O Otávio me ofereceu a mesma coisa. Semana passada.
-    엔히키: 오타비우가 지난주에 똑같은 걸 제안했어요.
+89. HENRIQUE: O Otávio me ofereceu a mesma coisa. Há quase duas semanas.
+    엔히키: 오타비우가 2주쯤 전에 똑같은 걸 제안했어요.
 
 90. BRAGA: O Otávio oferece. Eu assino. É diferente.
     브라가: 오타비우는 제안하고, 난 서명하죠. 다른 거예요.
 
-91. HENRIQUE: Contraproposta: a lista inteira vai ao Supremo pelo relator, e que seja pública.
-    엔히키: 역제안입니다. 명단 전체를 주심 판사를 통해 대법원에 넘기고, 공개하는 겁니다.
+91. HENRIQUE: Contraproposta: a lista inteira vai para o relator no Supremo. E quero que seja pública.
+    엔히키: 역제안입니다. 명단 전체를 대법원 주심 판사에게 넘깁니다. 그리고 공개되길 원합니다.
 
 92. BRAGA: Inteira? Com os nomes do governo como usuários? Não.
     브라가: 전체를? 정부 쪽 이름이 사용자로 나오는 것까지? 안 돼요.
@@ -331,7 +331,7 @@
      엔히키: 오타비우는 다 알아요. 경비원 이름까지요.
 
 102. BRAGA: Segunda proposta. Esquece a Abin. Pensa na sua família antes que seja tarde.
-     브라가: 두 번째 제안이야. ABIN은 잊게. 늦기 전에 가족 생각을 해.
+     브라가: 두 번째 제안이에요. 아빈은 잊어요. 늦기 전에 가족 생각을 해요.
 
 103. BRAGA: A gente tira o nome da sua filha de qualquer lista. Para sempre.
      브라가: 당신 딸 이름은 어떤 명단에서든 빼 드리죠. 영원히.
@@ -388,7 +388,7 @@
      엔히키: 대답은 '아니요'입니다, 브라가 실장님. 두 제안 모두.
 
 121. BRAGA: Você está cometendo um erro de principiante. Eu não queria que fosse assim.
-     브라가: 자넨 초짜 같은 실수를 하고 있어. 이렇게 되길 바란 건 아닌데.
+     브라가: 당신은 초짜 같은 실수를 하고 있어요. 이렇게 되길 바란 건 아닌데.
 
 122. HENRIQUE: Eu cometi o erro em 2006. Quando entrei nesta cidade.
      엔히키: 그 실수는 2006년에 했죠. 이 도시에 들어왔을 때.
