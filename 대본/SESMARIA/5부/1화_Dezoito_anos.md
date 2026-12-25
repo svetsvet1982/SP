@@ -480,7 +480,7 @@
      엔히키: 무슨 전언이요?
 
 150. DÉBORA: "Outubro chegou mais cedo, meu filho. Eu disse que te esperava."
-     데보라: "10월이 좀 일찍 왔구나, 얘야. 기다린다고 했지."
+     데보라: "10월이 좀 일찍 왔군, 얘야. 기다린다고 했지."
 
 
 ---

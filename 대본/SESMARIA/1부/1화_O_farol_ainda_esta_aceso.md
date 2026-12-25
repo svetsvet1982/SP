@@ -174,7 +174,7 @@
 ### 장면 2 — 같은 날 오후, 브라질리아 Campo da Esperança 묘지
 
 51. OTÁVIO: Meu filho. Você veio.
-    오타비우: 얘야. 왔구나.
+    오타비우: 얘야. 왔군.
 
 52. HENRIQUE: Doutor Otávio. Quanto tempo.
     엔히키: 오타비우 국장님. 오랜만입니다.

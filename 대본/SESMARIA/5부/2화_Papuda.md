@@ -169,7 +169,7 @@
     엔히키: 제 자리가 데워지기도 전에 그런 소식까지 여기 들어와요?
 
 49. OTÁVIO: Saiu no Diário Oficial. Eu leio o Diário Oficial como quem lê romance, procurando o assassino.
-    오타비우: 관보에 났잖아. 난 관보를 소설 읽듯이 읽어. 범인을 찾으면서.
+    오타비우: 관보에 났잖나. 난 관보를 소설 읽듯이 읽어. 범인을 찾으면서.
 
 50. HENRIQUE: E qual é o enredo deste ano, segundo o senhor?
     엔히키: 그럼 국장님 보시기에 올해 줄거리는 뭔데요?
@@ -196,7 +196,7 @@
     엔히키: 그럼 회사요.
 
 57. OTÁVIO: Mais quente. Mas empresa morre, é vendida, é fechada. Procure o que não morre.
-    오타비우: 좀 가까워졌어. 하지만 회사는 죽고, 팔리고, 문을 닫지. 죽지 않는 걸 찾아.
+    오타비우: 좀 가까워졌어. 하지만 회사는 죽고, 팔리고, 문을 닫지. 죽지 않는 걸 찾게.
 
 58. HENRIQUE: Um partido.
     엔히키: 정당이요.
@@ -301,13 +301,13 @@
     엔히키: 전 분석관이었어요. 아무리 저를 그 방에 앉히고 싶으셔도, 전 어떤 시스템도 설계하지 않았어요.
 
 91. OTÁVIO: Não? Tem certeza do que vai dizer agora, meu filho? Pense antes que seja tarde para desdizer.
-    오타비우: 아니라고? 지금 하려는 말에 확신이 있나, 얘야? 말을 물릴 수 없게 되기 전에 생각해 봐.
+    오타비우: 아니라고? 지금 하려는 말에 확신이 있나, 얘야? 말을 물릴 수 없게 되기 전에 생각해 보게.
 
 92. HENRIQUE: Tenho.
     엔히키: 확실합니다.
 
 93. OTÁVIO: Então não diga a mim. Diga à sua filha, um dia, quando ela tiver idade para perdoar.
-    오타비우: 그럼 나한테 말하지 마. 언젠가 자네 딸이 용서할 수 있는 나이가 되면 그 애한테 말해.
+    오타비우: 그럼 나한테 말하지 말게. 언젠가 자네 딸이 용서할 수 있는 나이가 되면 그 애한테 말하게.
 
 94. HENRIQUE: Deixe a Bia fora disso. Eu não quero que o nome dela seja dito nesta sala.
     엔히키: 비아는 빼 주세요. 이 방에서 그 애 이름이 나오는 것도 싫어요.
@@ -373,7 +373,7 @@
      엔히키: 비유는 그만하세요, 교수님. 가짜 영상 3만 개가 밀려오는데 시를 읊으시네요.
 
 115. OTÁVIO: Trinta mil? Subestimou de novo. Refaça as contas como se já estivesse no segundo turno.
-     오타비우: 3만 개? 또 과소평가했군. 이미 결선에 와 있다고 치고 다시 계산해 봐.
+     오타비우: 3만 개? 또 과소평가했군. 이미 결선에 와 있다고 치고 다시 계산해 보게.
 
 116. HENRIQUE: Vamos negociar ou não? Se não for para negociar, eu subo agora.
      엔히키: 협상할 거예요, 말 거예요? 협상할 게 아니면 지금 올라가겠습니다.
@@ -403,7 +403,7 @@
      엔히키: 그럼 말씀하세요, 교수님.
 
 125. OTÁVIO: Três datas. Escute uma vez só. Não repito e não escrevo.
-     오타비우: 날짜 세 개. 한 번만 들어. 반복도 안 하고 적어 주지도 않아.
+     오타비우: 날짜 세 개. 한 번만 듣게. 반복도 안 하고 적어 주지도 않아.
 
 
 ### 마무리 — 면회 종료, 그리고 교도소 주차장

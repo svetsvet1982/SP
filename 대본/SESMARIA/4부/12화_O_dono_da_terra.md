@@ -65,7 +65,7 @@
     엔히키: 할 거예요. 하지만 여기선 아니에요. 바람이 다 날려 버리는 곳에선.
 
 15. OTÁVIO: Meu filho. Você veio até o fim do mapa, como se ainda estivesse cumprindo uma ordem minha.
-    오타비우: 얘야. 지도의 끝까지 왔구나. 아직도 내 명령을 수행하는 것처럼.
+    오타비우: 얘야. 지도의 끝까지 왔군. 아직도 내 명령을 수행하는 것처럼.
 
 ### 장면 1 — 오후 3시, 벨렝으로 돌아가는 연방경찰 비행기 안
 
@@ -73,7 +73,7 @@
     데보라: 팩트: 이반 페트렐리 현행범 체포. 기폭장치 압수. 칩에서 당신 지문이 나왔고요.
 
 17. OTÁVIO: Ivan não fala. Eu escolho bem, e ninguém nunca ofereceu a ele uma delação premiada que valesse a pena.
-    오타비우: 이반은 말 안 해요. 난 사람을 잘 고르거든. 그리고 그 애한테 가치 있는 사법 거래를 제안한 사람도 없고.
+    오타비우: 이반은 말 안 하오. 난 사람을 잘 고르거든. 그리고 그 애한테 가치 있는 사법 거래를 제안한 사람도 없고.
 
 18. DÉBORA: Não precisa falar. O celular dele fala. Recebeu sua ligação às 10h41, um minuto depois que o vídeo caiu.
     데보라: 말할 필요 없어요. 그 휴대폰이 말하니까. 영상이 내려간 1분 뒤인 10시 41분에 당신 전화를 받았죠.
@@ -103,13 +103,13 @@
     엔히키: 그리고 경계 표지 사진들. GPS까지 찍힌. 원주민 보호구역 안에서 할머니들로 셈하는 여인이 찍은 거죠.
 
 27. OTÁVIO: Você finalmente abriu a boca. Eu já estava com medo de que tivesse desaprendido.
-    오타비우: 드디어 입을 열었구나. 말하는 법을 잊어버렸을까 봐 걱정했는데.
+    오타비우: 드디어 입을 열었군. 말하는 법을 잊어버렸을까 봐 걱정했는데.
 
 28. HENRIQUE: O senhor pediu que eu escolhesse. Eu escolhi, no farol, antes mesmo que o senhor terminasse a frase.
     엔히키: 선생님이 고르라고 하셨죠. 전 골랐어요. 등대에서, 선생님이 말을 끝내시기도 전에.
 
 29. OTÁVIO: Escolheu bem. Eu teria escolhido igual, aos quarenta e seis anos, se ainda tivesse coragem.
-    오타비우: 잘 골랐어. 나라도 똑같이 골랐을 거다. 마흔여섯 살 때, 아직 용기가 있었다면.
+    오타비우: 잘 골랐어. 나라도 똑같이 골랐을 걸세. 마흔여섯 살 때, 아직 용기가 있었다면.
 
 30. DÉBORA: Prazo: Belém em duas horas. Audiência de custódia amanhã cedo, com juiz que o senhor não escolheu.
     데보라: 기한: 두 시간 안에 벨렝. 내일 아침 일찍 구속 적부 심문. 당신이 고르지 않은 판사 앞에서요.
@@ -264,19 +264,19 @@
     엔히키: 시작하시죠.
 
 80. OTÁVIO: Senta primeiro. Na minha frente. Como no primeiro dia, em 2006, quando você ainda tinha cabelo preto.
-    오타비우: 먼저 앉아라. 내 앞에. 2006년 첫날처럼. 네 머리가 아직 새까맣던 때.
+    오타비우: 먼저 앉게. 내 앞에. 2006년 첫날처럼. 자네 머리가 아직 새까맣던 때.
 
 81. HENRIQUE: Naquele dia o senhor me perguntou por que eu queria entrar na Abin, como se já soubesse a resposta.
     엔히키: 그날 선생님은 제가 왜 아빈에 들어오고 싶은지 물으셨죠. 답을 이미 아시는 것처럼.
 
 82. OTÁVIO: E você disse: "Pra saber quem manda de verdade." Ninguém tinha respondido assim antes.
-    오타비우: 그리고 넌 말했지. "진짜로 누가 지배하는지 알려고요." 그렇게 대답한 사람은 그전에 없었어.
+    오타비우: 그리고 자넨 말했지. "진짜로 누가 지배하는지 알려고요." 그렇게 대답한 사람은 그전에 없었어.
 
 83. HENRIQUE: E o senhor riu.
     엔히키: 그리고 국장님은 웃으셨고요.
 
 84. OTÁVIO: Ri porque era a resposta certa. E a mais perigosa, para você e para mim.
-    오타비우: 옳은 대답이라서 웃었지. 그리고 가장 위험한 대답이었고. 너한테도, 나한테도.
+    오타비우: 옳은 대답이라서 웃었지. 그리고 가장 위험한 대답이었고. 자네한테도, 나한테도.
 
 85. HENRIQUE: Hoje eu vim perguntar uma coisa só, e queria que o senhor respondesse sem frase pronta.
     엔히키: 오늘은 하나만 물으러 왔어요. 준비된 문장 없이 대답해 주셨으면 해요.
@@ -284,7 +284,7 @@
 ### 절정 — 같은 심문실, 밤 9시 30분
 
 86. OTÁVIO: Pergunte.
-    오타비우: 물어봐라.
+    오타비우: 물어보게.
 
 87. HENRIQUE: Por quê?
     엔히키: 왜요?
@@ -314,7 +314,7 @@
     엔히키: 그래서 더 큰 불로 끄셨죠. 벌목으로, 가림푸로, 죽은 사람들로.
 
 96. OTÁVIO: Apaguei com ordem. Ordem é o nome educado do medo. Se ninguém tivesse feito, o país teria queimado.
-    오타비우: 질서로 껐지. 질서는 두려움의 점잖은 이름이야. 아무도 안 했으면 나라가 타 버렸을 거다.
+    오타비우: 질서로 껐지. 질서는 두려움의 점잖은 이름이야. 아무도 안 했으면 나라가 타 버렸을 걸세.
 
 97. HENRIQUE: E a Jandira? O Renato? O Tatu? Também eram medo, ou só atrapalhavam a licença ambiental de alguém?
     엔히키: 그럼 잔지라는요? 헤나투는? 타투는? 그들도 두려움이었나요, 아니면 누군가의 환경 허가에 방해가 됐을 뿐인가요?
@@ -326,25 +326,25 @@
     엔히키: 그럼 저는요? 왜 저였죠?
 
 100. OTÁVIO: Porque você era o único que eu não conseguia comprar, por mais que eu oferecesse.
-     오타비우: 아무리 많이 제안해도 내가 살 수 없었던 유일한 사람이 너였으니까.
+     오타비우: 아무리 많이 제안해도 내가 살 수 없었던 유일한 사람이 자네였으니까.
 
 101. HENRIQUE: E isso não assustava o senhor?
      엔히키: 그게 무섭지 않으셨어요?
 
 102. OTÁVIO: Assustava. Por isso eu te mantive perto. Medo a gente mantém perto, onde dá pra vigiar.
-     오타비우: 무서웠지. 그래서 널 곁에 뒀어. 두려움은 곁에 두는 거야. 지켜볼 수 있는 곳에.
+     오타비우: 무서웠지. 그래서 자넬 곁에 뒀어. 두려움은 곁에 두는 거야. 지켜볼 수 있는 곳에.
 
 103. HENRIQUE: Vinte anos perto.
      엔히키: 20년을 가까이요.
 
 104. OTÁVIO: E nenhum dia você me decepcionou. Nem hoje, embora hoje doa mais.
-     오타비우: 그리고 넌 단 하루도 날 실망시키지 않았어. 오늘도. 오늘이 더 아프긴 하지만.
+     오타비우: 그리고 자넨 단 하루도 날 실망시키지 않았어. 오늘도. 오늘이 더 아프긴 하지만.
 
 105. HENRIQUE: Hoje eu prendi o senhor.
      엔히키: 오늘 전 국장님을 체포했어요.
 
 106. OTÁVIO: Por isso mesmo. Um aluno que prende o mestre se formou, quer ele queira, quer não.
-     오타비우: 그래서 하는 말이야. 스승을 체포한 제자는 졸업한 거다. 원하든 원하지 않든.
+     오타비우: 그래서 하는 말이야. 스승을 체포한 제자는 졸업한 걸세. 원하든 원하지 않든.
 
 107. HENRIQUE: Eu não quero diploma do senhor.
      엔히키: 국장님 졸업장은 필요 없습니다.
@@ -368,16 +368,16 @@
      엔히키: 그럼 누구죠?
 
 114. OTÁVIO: Você ainda acha que a Sesmaria tem um rosto. Uma sala. Uma mesa onde alguém senta e decide.
-     오타비우: 넌 아직도 세스마리아에 얼굴이 있다고 생각하는구나. 방 하나. 누군가 앉아서 결정하는 책상 하나.
+     오타비우: 자넨 아직도 세스마리아에 얼굴이 있다고 생각하는군. 방 하나. 누군가 앉아서 결정하는 책상 하나.
 
 115. HENRIQUE: Toda conta tem alguém que paga, e eu vou descobrir quem, nem que leve a vida inteira.
      엔히키: 모든 계산엔 돈을 내는 사람이 있어요. 평생이 걸리더라도 누군지 알아낼 거예요.
 
 116. OTÁVIO: E alguém que recebe. Esse você não vê. Nunca viu, embora tenha passado por ele muitas vezes.
-     오타비우: 그리고 받는 사람도 있지. 그 사람은 네 눈에 안 보여. 한 번도 못 봤어. 여러 번 스쳐 지나갔는데도.
+     오타비우: 그리고 받는 사람도 있지. 그 사람은 자네 눈에 안 보여. 한 번도 못 봤어. 여러 번 스쳐 지나갔는데도.
 
 117. OTÁVIO: Eu sou só o jardineiro. O dono da terra você nunca vai tocar.
-     오타비우: 난 그저 정원사일 뿐이야. 땅의 주인에겐 넌 절대 손댈 수 없어.
+     오타비우: 난 그저 정원사일 뿐이야. 땅의 주인에겐 자넨 절대 손댈 수 없네.
 
 118. HENRIQUE: ...
      엔히키: ……
@@ -392,13 +392,13 @@
      오타비우: 감방 안에서 등대를 끌 수 있는 사람은 없어, 얘야. 열쇠를 갖고 있다 해도.
 
 122. OTÁVIO: Um dia você vai ler tudo. Inclusive a primeira página, que você conhece melhor do que imagina.
-     오타비우: 언젠가 넌 전부 읽게 될 거다. 첫 페이지까지. 네가 생각하는 것보다 네가 더 잘 아는 페이지를.
+     오타비우: 언젠가 자넨 전부 읽게 될 걸세. 첫 페이지까지. 자네가 생각하는 것보다 자네가 더 잘 아는 페이지를.
 
 123. HENRIQUE: ...
      엔히키: ……
 
 124. OTÁVIO: Vai, Henrique. A sua filha está te esperando. A minha nunca esperou, e eu entendo por quê.
-     오타비우: 가라, 엔히키. 네 딸이 기다리고 있다. 내 딸은 한 번도 기다리지 않았지. 이유는 알아.
+     오타비우: 가게, 엔히키. 자네 딸이 기다리고 있네. 내 딸은 한 번도 기다리지 않았지. 이유는 알아.
 
 125. HENRIQUE: Adeus, Otávio.
      엔히키: 안녕히 계세요, 오타비우.

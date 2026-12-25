@@ -65,7 +65,7 @@
     엔히키: 오늘은 동료가 필요하거든. 무전기 속 한 단어뿐이라도.
 
 15. OTÁVIO: Meu filho. Você veio.
-    오타비우: 얘야. 왔구나.
+    오타비우: 얘야. 왔군.
 
 ### 장면 1 — 백로 연못과 맹그로브 산책로, 오후 5시
 
@@ -73,7 +73,7 @@
     엔히키: 선생님은 늘 그렇게 말씀하시죠. 제게 선택권이 있는 것처럼. 초대장을 안 보내신 것처럼.
 
 17. OTÁVIO: Você sempre tem escolha. Por isso vem. Olhe as garças, antes que o sol vá embora.
-    오타비우: 넌 언제나 선택권이 있어. 그래서 오는 거지. 해가 지기 전에 백로들을 봐.
+    오타비우: 자넨 언제나 선택권이 있네. 그래서 오는 거지. 해가 지기 전에 백로들을 보게.
 
 18. HENRIQUE: Eu não vim ver passarinho.
     엔히키: 새 구경하러 온 거 아닙니다.
@@ -91,7 +91,7 @@
     엔히키: 제 딸 영상이 그 일격이었습니까?
 
 23. OTÁVIO: Foi a água mexendo. O golpe ainda não veio, e eu preferiria que você não estivesse perto quando viesse.
-    오타비우: 그건 물이 흔들린 거야. 일격은 아직 안 왔어. 그게 올 때 네가 근처에 없었으면 좋겠구나.
+    오타비우: 그건 물이 흔들린 거야. 일격은 아직 안 왔어. 그게 올 때 자네가 근처에 없었으면 좋겠네.
 
 24. HENRIQUE: Quem fez o vídeo?
     엔히키: 그 영상은 누가 만들었죠?
@@ -103,7 +103,7 @@
     엔히키: 그 돈은 누가 냅니까?
 
 27. OTÁVIO: Você já sabe. Pergunte outra coisa, algo que eu ainda possa responder com prazer.
-    오타비우: 넌 이미 알잖니. 다른 걸 물어봐. 내가 아직 기꺼이 대답할 수 있는 걸.
+    오타비우: 자넨 이미 알잖나. 다른 걸 물어보게. 내가 아직 기꺼이 대답할 수 있는 걸.
 
 28. HENRIQUE: O senhor pagou.
     엔히키: 국장님이 내셨죠.
@@ -115,7 +115,7 @@
     엔히키: 아니요. 확인이에요. 제가 기관에 발 들인 첫 주에 선생님이 그 차이를 가르쳐 주셨죠.
 
 31. OTÁVIO: Ensinei. Constatação se sustenta com prova, e prova que não passa por um inquérito não vale nada. Você tem?
-    오타비우: 가르쳤지. 확인은 증거로 버티는 거야. 수사를 통과하지 못하는 증거는 아무 가치도 없고. 너한테 있니?
+    오타비우: 가르쳤지. 확인은 증거로 버티는 거야. 수사를 통과하지 못하는 증거는 아무 가치도 없고. 자네한텐 있나?
 
 32. HENRIQUE: Eu tenho o senhor. Num parque de Belém, no dia do vídeo.
     엔히키: 국장님이 있잖아요. 영상이 퍼진 날, 벨렝의 공원에.
@@ -139,13 +139,13 @@
     엔히키: 조용해지셨네요. 그렇다는 뜻이죠.
 
 39. OTÁVIO: Você usa as minhas frases contra mim. Que bonito. Que previsível. Eu teria feito o mesmo.
-    오타비우: 내 말을 나한테 되쓰는구나. 아름답군. 뻔하고. 나라도 그랬을 거야.
+    오타비우: 내 말을 나한테 되쓰는군. 아름답네. 뻔하고. 나라도 그랬을 거야.
 
 40. HENRIQUE: Eu só tenho as suas frases. O senhor me deu todas, antes que eu aprendesse a escrever as minhas.
     엔히키: 제겐 선생님 말밖에 없어요. 제가 제 말을 쓰는 법을 배우기도 전에 다 주셨으니까.
 
 41. OTÁVIO: Nem todas. Uma você trouxe da Mooca. "Quem paga a conta?"
-    오타비우: 전부는 아니지. 하나는 모오카에서 가져왔잖아. "계산은 누가 하지?"
+    오타비우: 전부는 아니지. 하나는 모오카에서 가져왔잖나. "계산은 누가 하지?"
 
 42. HENRIQUE: Do meu pai. Ele perguntava isso em assembleia do sindicato, quando o patrão dizia que não tinha dinheiro.
     엔히키: 아버지 말이에요. 사장이 돈이 없다고 할 때마다 노조 총회에서 그렇게 물으셨죠.
@@ -163,13 +163,13 @@
     엔히키: 선생님은 두려워하세요. 아니었으면 벨렝까지 오지 않으셨겠죠.
 
 47. OTÁVIO: Eu vim pela COP. O mundo inteiro veio, como se a floresta fosse um palco. Até a sua filha.
-    오타비우: 난 COP 때문에 왔어. 온 세상이 왔지. 숲이 무대라도 되는 것처럼. 네 딸까지.
+    오타비우: 난 COP 때문에 왔어. 온 세상이 왔지. 숲이 무대라도 되는 것처럼. 자네 딸까지.
 
 48. HENRIQUE: Deixa a Bia fora disso.
     엔히키: 비아는 빼 주세요.
 
 49. OTÁVIO: Eu gostaria. Mas foi você quem a trouxe para dentro, muito antes que ela tivesse idade para escolher.
-    오타비우: 나도 그러고 싶어. 하지만 그 애를 끌어들인 건 너야. 그 애가 스스로 선택할 나이가 되기 훨씬 전에.
+    오타비우: 나도 그러고 싶어. 하지만 그 애를 끌어들인 건 자네야. 그 애가 스스로 선택할 나이가 되기 훨씬 전에.
 
 50. HENRIQUE: Como assim?
     엔히키: 무슨 뜻입니까?
@@ -177,7 +177,7 @@
 ### 장면 2 — 전망 등대 「Farol de Belém」 계단, 오후 5시 20분
 
 51. OTÁVIO: Vamos subir o farol. Lá de cima a gente vê a baía inteira, e ninguém escuta o que a gente diz.
-    오타비우: 등대에 올라가자. 위에선 만 전체가 보이고, 우리 얘기를 아무도 못 들어.
+    오타비우: 등대에 올라가세. 위에선 만 전체가 보이고, 우리 얘기를 아무도 못 들어.
 
 52. HENRIQUE: Um farol. O senhor escolheu um farol.
     엔히키: 등대라. 하필 등대를 고르셨군요.
@@ -198,13 +198,13 @@
     엔히키: 감사합니다.
 
 58. OTÁVIO: Você perguntou "como assim". Como a Bia entrou nisso, antes mesmo que você saísse da Agência.
-    오타비우: 넌 "무슨 뜻이냐"고 물었지. 비아가 어떻게 여기 들어왔는지. 네가 기관을 떠나기도 전에.
+    오타비우: 자넨 "무슨 뜻이냐"고 물었지. 비아가 어떻게 여기 들어왔는지. 자네가 기관을 떠나기도 전에.
 
 59. HENRIQUE: Perguntei.
     엔히키: 물었습니다.
 
 60. OTÁVIO: Lista do Farol, número 1.412. Quem você acha que colocou ela lá, e por quê?
-    오타비우: 파롤 명단, 1,412번. 누가 그 애를 거기 넣었다고 생각하니? 그리고 왜?
+    오타비우: 파롤 명단, 1,412번. 누가 그 애를 거기 넣었다고 생각하나? 그리고 왜?
 
 61. HENRIQUE: O sistema.
     엔히키: 시스템이요.
@@ -216,19 +216,19 @@
     엔히키: 왜요?
 
 64. OTÁVIO: Para saber onde você estava, caso você resolvesse sumir. A filha é o endereço do pai.
-    오타비우: 네가 어디 있는지 알려고. 네가 사라지기로 마음먹을 경우를 대비해서. 딸은 아버지의 주소니까.
+    오타비우: 자네가 어디 있는지 알려고. 자네가 사라지기로 마음먹을 경우를 대비해서. 딸은 아버지의 주소니까.
 
 65. HENRIQUE: Doze degraus.
     엔히키: 계단 열두 개.
 
 66. OTÁVIO: Já começou a contar. Nervoso? Você contava assim no primeiro interrogatório que fez.
-    오타비우: 벌써 세기 시작했구나. 긴장되니? 첫 심문 때도 그렇게 셌지.
+    오타비우: 벌써 세기 시작했군. 긴장되나? 첫 심문 때도 그렇게 셌지.
 
 67. HENRIQUE: Atento. Como nasceu o Farol? De verdade, não a versão que o senhor contaria numa CPI.
     엔히키: 집중하는 거예요. 파롤은 어떻게 태어났죠? 진짜로요. 국정조사에서 하실 버전 말고.
 
 68. OTÁVIO: Você sabe a versão oficial. Ferramenta antiterror, 2019, aprovada por gente que nunca leu o protocolo.
-    오타비우: 공식 버전은 알잖니. 대테러 도구, 2019년. 프로토콜을 한 번도 안 읽은 사람들이 승인했지.
+    오타비우: 공식 버전은 알잖나. 대테러 도구, 2019년. 프로토콜을 한 번도 안 읽은 사람들이 승인했지.
 
 69. HENRIQUE: Eu quero a outra.
     엔히키: 다른 버전을 듣고 싶습니다.
@@ -284,13 +284,13 @@
 ### 절정 — 등대 꼭대기 전망대, 과자라 만, 오후 5시 35분
 
 86. OTÁVIO: Chegamos. Olhe. O Ver-o-Peso, a Estação das Docas, a baía do Guajará, onde os ribeirinhos ainda chegam de canoa.
-    오타비우: 다 왔다. 봐라. 베르우페주, 도카스 역, 그리고 강변 주민들이 아직도 카누로 들어오는 과자라 만.
+    오타비우: 다 왔네. 보게. 베르우페주, 도카스 역, 그리고 강변 주민들이 아직도 카누로 들어오는 과자라 만.
 
 87. HENRIQUE: Cinquenta e quatro degraus.
     엔히키: 계단 쉰네 개.
 
 88. OTÁVIO: Sabe por que se chama Ver-o-Peso? Ali a Coroa pesava tudo que entrava pelo rio. E cobrava.
-    오타비우: 왜 베르우페주라고 부르는지 아니? 거기서 왕실이 강으로 들어오는 건 전부 무게를 달았어. 그리고 세금을 매겼지.
+    오타비우: 왜 베르우페주라고 부르는지 아나? 거기서 왕실이 강으로 들어오는 건 전부 무게를 달았어. 그리고 세금을 매겼지.
 
 89. HENRIQUE: Quem paga a conta.
     엔히키: 계산은 누가 하느냐.
@@ -302,7 +302,7 @@
     엔히키: 그리고 세스마리아가 그 저울이고요.
 
 92. OTÁVIO: A Sesmaria é a ordem. Você sabe o que era uma sesmaria, ou a Agência só te ensinou criptografia?
-    오타비우: 세스마리아는 질서야. 세스마리아가 뭐였는지 아니? 아니면 기관에서 암호학만 배웠니?
+    오타비우: 세스마리아는 질서야. 세스마리아가 뭐였는지 아나? 아니면 기관에서 암호학만 배웠나?
 
 93. HENRIQUE: Terra dada pelo rei a quem ele escolhia, sem que ninguém perguntasse quem já estava lá.
     엔히키: 왕이 고른 사람에게 준 땅이요. 거기 누가 이미 있었는지 아무도 묻지 않고.
@@ -338,37 +338,37 @@
      엔히키: 그늘이요?
 
 104. OTÁVIO: Lembra do nosso café em Brasília? "Quem planta árvore não colhe a sombra." Você tinha acabado de entrar.
-     오타비우: 브라질리아에서 마신 커피 기억나니? "나무를 심는 자는 그늘을 거두지 못한다." 넌 막 몰래 들어온 참이었지.
+     오타비우: 브라질리아에서 마신 커피 기억나나? "나무를 심는 자는 그늘을 거두지 못한다." 자넨 막 들어온 참이었지.
 
 105. HENRIQUE: Lembro. O senhor falava de sacrifício, e eu achei que fosse o seu.
      엔히키: 기억해요. 선생님은 희생을 말씀하셨죠. 저는 그게 선생님 희생인 줄 알았어요.
 
 106. OTÁVIO: Você entendeu assim. Era um aviso. Eu plantei a árvore. Você é a sombra, Henrique.
-     오타비우: 네가 그렇게 이해했을 뿐이야. 그건 경고였어. 나무는 내가 심었다. 네가 그 그늘이야, 엔히키.
+     오타비우: 자네가 그렇게 이해했을 뿐이야. 그건 경고였네. 나무는 내가 심었지. 자네가 그 그늘이야, 엔히키.
 
 107. HENRIQUE: ...
      엔히키: ……
 
 108. OTÁVIO: Tudo que você fez foi sombra do que eu plantei. Até a sua dúvida, que eu cultivei como planta rara.
-     오타비우: 네가 한 모든 건 내가 심은 것의 그늘이었어. 네 의심까지도. 난 그걸 희귀한 식물처럼 길렀지.
+     오타비우: 자네가 한 모든 건 내가 심은 것의 그늘이었어. 자네 의심까지도. 난 그걸 희귀한 식물처럼 길렀지.
 
 109. HENRIQUE: A minha dúvida é minha.
      엔히키: 제 의심은 제 겁니다.
 
 110. OTÁVIO: Sua dúvida foi meu melhor investimento. Quem duvida nunca vira chefe, e eu precisava de alguém que nunca quisesse o meu lugar.
-     오타비우: 네 의심은 내 최고의 투자였어. 의심하는 자는 절대 우두머리가 안 돼. 난 내 자리를 절대 탐내지 않을 사람이 필요했지.
+     오타비우: 자네 의심은 내 최고의 투자였어. 의심하는 자는 절대 우두머리가 안 돼. 난 내 자리를 절대 탐내지 않을 사람이 필요했지.
 
 111. HENRIQUE: E o Tatu? Também era sombra?
      엔히키: 그럼 타투는요? 그 사람도 그늘이었습니까?
 
 112. OTÁVIO: O Tatu não estava no plano. Aquilo foi coisa dos generais. Eu lamento, e teria impedido se soubesse.
-     오타비우: 타투는 계획에 없었어. 그건 장군들 짓이었지. 유감이야. 알았더라면 막았을 거다.
+     오타비우: 타투는 계획에 없었어. 그건 장군들 짓이었지. 유감이야. 알았더라면 막았을 걸세.
 
 113. HENRIQUE: O senhor pediu trégua "pelo Tatu", na porta da minha casa, como se a morte dele fosse moeda.
      엔히키: 선생님은 "타투를 위해" 휴전을 청하셨죠. 제 집 문 앞에서. 그의 죽음이 화폐라도 되는 것처럼.
 
 114. OTÁVIO: E cumpri. Dois meses sem tocar em você, embora tivesse todos os motivos.
-     오타비우: 그리고 지켰지. 두 달 동안 너를 건드리지 않았어. 이유는 차고 넘쳤는데도.
+     오타비우: 그리고 지켰지. 두 달 동안 자네를 건드리지 않았어. 이유는 차고 넘쳤는데도.
 
 115. HENRIQUE: Tocou na minha filha.
      엔히키: 제 딸한테는 손대셨죠.
@@ -386,13 +386,13 @@
      엔히키: 분명하게 말씀하세요.
 
 120. OTÁVIO: Hoje à noite tem um voo para São Paulo. Dois lugares. Você e a Bia, antes que a cúpula termine.
-     오타비우: 오늘 밤 상파울루행 비행기가 있어. 두 자리. 너랑 비아. 정상회의가 끝나기 전에.
+     오타비우: 오늘 밤 상파울루행 비행기가 있어. 두 자리. 자네랑 비아. 정상회의가 끝나기 전에.
 
 121. HENRIQUE: E em troca?
      엔히키: 그 대가는요?
 
 122. OTÁVIO: O celular da Jandira. As fotos dos marcos dentro da terra indígena. E o seu silêncio.
-     오타비우: 잔지라의 휴대폰. 원주민 보호구역 안 경계 표지 사진들. 그리고 너의 침묵.
+     오타비우: 잔지라의 휴대폰. 원주민 보호구역 안 경계 표지 사진들. 그리고 자네의 침묵.
 
 123. HENRIQUE: E o vídeo da Bia?
      엔히키: 비아 영상은요?
@@ -418,7 +418,7 @@
      엔히키: 또 조용해지셨네요.
 
 130. OTÁVIO: Não é um sim. É pena. Você ainda acha que eu tenho o botão, como se fosse um homem só.
-     오타비우: "그렇다"는 게 아니야. 연민이지. 넌 아직 내가 버튼을 쥐고 있다고 생각하는구나. 혼자인 사람인 것처럼.
+     오타비우: "그렇다"는 게 아니야. 연민이지. 자넨 아직 내가 버튼을 쥐고 있다고 생각하는군. 혼자인 사람인 것처럼.
 
 131. HENRIQUE: Quem tem?
      엔히키: 그럼 누가 쥐고 있죠?
@@ -430,13 +430,13 @@
      엔히키: 그럼 그 제안은 아무 가치도 없네요. 다가오는 일을 통제하지 못하신다면 제게 팔 것도 없으실 테니까.
 
 134. OTÁVIO: Controlo quem está perto quando vier. Só isso. E é muito, mais do que você imagina.
-     오타비우: 그게 올 때 누가 가까이 있는지는 통제하지. 그것뿐이야. 그리고 그건 대단한 거다. 네 생각보다 훨씬.
+     오타비우: 그게 올 때 누가 가까이 있는지는 통제하지. 그것뿐이야. 그리고 그건 대단한 걸세. 자네 생각보다 훨씬.
 
 135. HENRIQUE: Por que me avisar?
      엔히키: 왜 저한테 경고하시는 거죠?
 
 136. OTÁVIO: Porque você é a única coisa que eu fiz direito, por mais que me custe admitir.
-     오타비우: 네가 내가 제대로 만든 유일한 것이니까. 인정하기 아무리 힘들어도.
+     오타비우: 자네는 내가 제대로 만든 유일한 것이니까. 인정하기 아무리 힘들어도.
 
 137. HENRIQUE: O senhor fez um espião.
      엔히키: 국장님은 스파이 하나를 만드셨죠.
@@ -454,7 +454,7 @@
      엔히키: 제가 녹음 안 한 걸 어떻게 아십니까?
 
 142. OTÁVIO: Porque eu vejo o seu celular. Desligado desde a entrada do parque, como eu teria feito.
-     오타비우: 네 휴대폰이 보이거든. 공원 입구부터 꺼져 있지. 나라도 그랬을 거야.
+     오타비우: 자네 휴대폰이 보이거든. 공원 입구부터 꺼져 있지. 나라도 그랬을 거야.
 
 143. HENRIQUE: ... O Farol.
      엔히키: …… 파롤.
@@ -466,19 +466,19 @@
      엔히키: 왜 여기죠? 왜 지금이고요?
 
 146. OTÁVIO: Porque toda formação tem uma prova final. Esta é a sua.
-     오타비우: 모든 훈련에는 기말시험이 있으니까. 이게 네 시험이야.
+     오타비우: 모든 훈련에는 기말시험이 있으니까. 이게 자네 시험일세.
 
 147. HENRIQUE: Eu não sou mais seu aluno.
      엔히키: 전 이제 국장님 제자가 아닙니다.
 
 148. OTÁVIO: Nunca deixou de ser. Por isso chegou até mim. Sozinho. No horário.
-     오타비우: 한 번도 그만둔 적 없어. 그래서 나한테 왔잖니. 혼자서. 시간 맞춰서.
+     오타비우: 한 번도 그만둔 적 없어. 그래서 나한테 왔잖나. 혼자서. 시간 맞춰서.
 
 149. HENRIQUE: Então?
      엔히키: 그래서요?
 
 150. OTÁVIO: Eu te treinei para chegar exatamente aqui. Agora escolha.
-     오타비우: 난 네가 정확히 여기까지 오도록 훈련시켰다. 이제 선택해라.
+     오타비우: 난 자네가 정확히 여기까지 오도록 훈련시켰네. 이제 선택하게.
 
 ---
 

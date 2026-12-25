@@ -131,7 +131,7 @@
     비토리아: 우리 학교에선 침묵은 기회비용이에요. 가져왔으니 틀어 봐요.
 
 37. HENRIQUE: (áudio) Otávio: "Morreu." — Voz feminina, ao fundo: "Viva a Sesmaria." — Augusto: "Isso, minha filha."
-    엔히키: (음성) 오타비우: "죽었소." — 뒤쪽의 여자 목소리: "세스마리아 만세." — 아우구스투: "그렇지, 우리 딸."
+    엔히키: (음성) 오타비우: "죽었습니다." — 뒤쪽의 여자 목소리: "세스마리아 만세." — 아우구스투: "그렇지, 우리 딸."
 
 38. VITÓRIA: "Isso, minha filha." O meu pai sempre teve timing ruim. Se ele tivesse ficado quieto, ninguém saberia.
     비토리아: "그렇지, 우리 딸." 우리 아빠는 늘 타이밍이 나빠요. 가만히 있었으면 아무도 몰랐을 텐데.
@@ -288,7 +288,7 @@
     비토리아: 우리 아빠는 자기가 땅 주인인 줄 알아요. 난 땅이 누구 건지 정하는 등기소 주인이고요.
 
 88. HENRIQUE: "O dono da terra você nunca vai tocar." Ele me disse isso no Oiapoque, algemado. O Otávio falava de você.
-    엔히키: "땅 주인은 자넨 절대 못 건드려." 오이아포키에서, 수갑 찬 채로 그렇게 말했죠. 오타비우가 당신 얘길 한 거였군요.
+    엔히키: "땅의 주인에겐 자넨 절대 손댈 수 없네." 오이아포키에서, 수갑 찬 채로 그렇게 말했죠. 오타비우가 당신 얘길 한 거였군요.
 
 89. VITÓRIA: O Otávio falava demais no fim. Por isso o legado foi descontinuado, como eu disse.
     비토리아: 오타비우는 말년에 말이 너무 많았어요. 그래서 말했듯이 레거시가 단종된 거죠.

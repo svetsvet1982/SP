@@ -342,37 +342,37 @@
      엔히키: 이 번호 알아요.
 
 106. OTÁVIO: Meu filho. Eu vi o jornal. Você está bem?
-     오타비우: 얘야. 뉴스 봤다. 괜찮니?
+     오타비우: 얘야. 뉴스 봤네. 괜찮나?
 
 107. HENRIQUE: Doutor Otávio. O senhor só liga quando alguém morre ou quando alguém cai.
      엔히키: 오타비우 박사님. 박사님은 누가 죽거나 누가 무너질 때만 전화하시죠.
 
 108. OTÁVIO: Ninguém morreu, graças a Deus. Mas você caiu de um andar alto, meu filho.
-     오타비우: 다행히 아무도 안 죽었지. 하지만 넌 높은 층에서 떨어졌구나, 얘야.
+     오타비우: 다행히 아무도 안 죽었지. 하지만 자넨 높은 층에서 떨어졌군, 얘야.
 
 109. HENRIQUE: Trigésimo segundo.
      엔히키: 32층이요.
 
 110. OTÁVIO: Eu sempre te disse. Na Abin, a gente aprende uma regra antes de todas.
-     오타비우: 늘 말했잖니. 아빈에선 무엇보다 먼저 배우는 규칙이 하나 있어.
+     오타비우: 늘 말했잖나. 아빈에선 무엇보다 먼저 배우는 규칙이 하나 있어.
 
 111. HENRIQUE: Rosto queimado não volta pro campo.
      엔히키: 얼굴 팔린 요원은 현장에 못 돌아간다.
 
 112. OTÁVIO: Você lembra. Que bom. A memória é o último patrimônio de um velho.
-     오타비우: 기억하는구나. 다행이다. 기억은 늙은이의 마지막 재산이지.
+     오타비우: 기억하는군. 다행이네. 기억은 늙은이의 마지막 재산이지.
 
 113. HENRIQUE: O senhor ligou para me consolar ou para me lembrar disso?
      엔히키: 절 위로하려고 전화하셨어요, 아니면 그걸 상기시키려고요?
 
 114. OTÁVIO: Para te oferecer um lugar em Brasília, longe das câmeras de São Paulo, se você aceitar.
-     오타비우: 브라질리아에 자리를 하나 주려고. 네가 받아들인다면, 상파울루 카메라에서 멀리 떨어진 곳에.
+     오타비우: 브라질리아에 자리를 하나 주려고. 자네가 받아들인다면, 상파울루 카메라에서 멀리 떨어진 곳에.
 
 115. HENRIQUE: Que lugar?
      엔히키: 무슨 자리요?
 
 116. OTÁVIO: Um gabinete, uma mesa, um salário. E ninguém perguntando por você, nem pelo seu passado.
-     오타비우: 사무실 하나, 책상 하나, 월급. 그리고 너에 대해서도, 네 과거에 대해서도 묻는 사람 없는 곳.
+     오타비우: 사무실 하나, 책상 하나, 월급. 그리고 자네에 대해서도, 자네 과거에 대해서도 묻는 사람 없는 곳.
 
 117. HENRIQUE: Uma sesmaria pequena. Só pra mim.
      엔히키: 작은 세스마리아네요. 저만을 위한.
@@ -390,7 +390,7 @@
      엔히키: 그 빵을 누가, 무슨 돈으로 샀느냐에 달렸죠.
 
 122. OTÁVIO: Quem paga a conta. Sempre a mesma pergunta. Seu pai também era assim.
-     오타비우: 계산은 누가 하나. 늘 같은 질문이구나. 네 아버지도 그랬지.
+     오타비우: 계산은 누가 하나. 늘 같은 질문이군. 자네 아버지도 그랬지.
 
 123. HENRIQUE: O senhor conheceu o meu pai?
      엔히키: 우리 아버지를 아셨어요?
@@ -399,7 +399,7 @@
      오타비우: 그 사람 기록을 읽었지, 얘야. 80년 거. 41일.
 
 125. OTÁVIO: Dinheiro não dorme. Nem quem conta. Boa noite, Henrique.
-     오타비우: 돈은 잠들지 않아. 세는 사람도. 잘 자라, 엔히키.
+     오타비우: 돈은 잠들지 않아. 세는 사람도. 잘 자게, 엔히키.
 
 ### 마무리 — Ibirapuera 공원, 호숫가 벤치, 일요일 오전 7시
 

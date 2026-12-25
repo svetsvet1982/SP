@@ -51,7 +51,7 @@
     난다: 그렇지. 이제 메일 본문 읽어 줘. 천천히, 진술서 읽듯이.
 
 11. HENRIQUE: (lendo) "Meu filho, se isto chegou, eu morri sem pedir licença. A senha, você já sabe. O Renato te disse."
-    엔히키: (낭독) "얘야, 이게 도착했다면 난 허락도 안 구하고 죽은 거다. 비밀번호는 이미 알 거야. 헤나투가 말해 줬지."
+    엔히키: (낭독) "얘야, 이게 도착했다면 난 허락도 안 구하고 죽은 걸세. 비밀번호는 이미 알 거야. 헤나투가 말해 줬지."
 
 12. NANDA: O Renato? O cara do áudio, lá de 2025?
     난다: 헤나투? 2025년 그 음성메시지 아저씨?

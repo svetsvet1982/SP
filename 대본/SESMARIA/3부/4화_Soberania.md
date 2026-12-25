@@ -79,7 +79,7 @@
     엔히키: 저도요. 주차장에서 여기까지 계단 스물여덟 개.
 
 20. OTÁVIO: Ainda conta, como se a escada fosse fugir. Sente-se, Henrique. Vou ser breve.
-    오타비우: 아직도 세는구나. 계단이 도망이라도 갈 것처럼. 앉게, 엔히키. 짧게 하지.
+    오타비우: 아직도 세는군. 계단이 도망이라도 갈 것처럼. 앉게, 엔히키. 짧게 하지.
 
 21. HENRIQUE: O senhor nunca foi breve.
     엔히키: 국장님은 한 번도 짧으셨던 적이 없죠.
