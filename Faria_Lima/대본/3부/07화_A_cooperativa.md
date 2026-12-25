@@ -70,7 +70,7 @@
     엘레나: 도착했어요. 1960년에 세워진 쿠페르발리예요.
 
 15. BIA: Uai, sô! Que lugar grande.
-    비아: 우와! 엄청 넓네요.
+    비아: 우아이, 소! 엄청 넓네요.
 
 ### O PRESIDENTE (조합장)
 
@@ -176,7 +176,7 @@
 49. OSVALDO: Então não venham me tratar como ladrão.
     오스발두: 그럼 날 도둑 취급하지 마시오.
 
-50. HELENA: Ninguém está fazendo isso, porque a gente só olha os números e faz perguntas, nada mais.
+50. HELENA: Ninguém está fazendo isso. A gente só olha os números e faz perguntas, nada mais.
     엘레나: 아무도 그러지 않아요. 저희는 숫자를 보고 질문할 뿐이에요. 그 이상은 없어요.
 
 ### A MARIANA (마리아나)
@@ -220,11 +220,11 @@
 63. MARIANA: É onde a cooperativa guarda o café e o açúcar antes de vender, a Armazéns Ribeiro.
     마리아나: 조합이 커피와 설탕을 팔기 전에 보관하는 곳이요. 아르마젱스 히베이루.
 
-64. HELENA: Isso tem um nome na teoria, que é problema de agência.
+64. HELENA: Na teoria, isso tem nome: problema de agência.
     엘레나: 이론에선 그걸 부르는 이름이 있어요. 대리인 문제라고 해요.
 
 65. MARIANA: Agência? Como agência de banco?
-    마리아나: 대리인이요? 은행 지점 같은 거요?
+    마리아나: 대리인이요? 은행 대리점 같은 거요?
 
 66. HELENA: Não. Quando o dono contrata alguém para cuidar do negócio, essa pessoa é o agente.
     엘레나: 아니요. 주인이 사업을 맡길 사람을 고용하면, 그 사람이 대리인이에요.
@@ -233,7 +233,7 @@
     엘레나: 문제는 대리인이 주인의 이익보다 자기 이익을 더 챙길 때 생겨요.
 
 68. MARIANA: Então os trezentos cooperados são os donos, e o seu Osvaldo é o agente.
-    마리아나: 그럼 조합원 310명이 주인이고, 세우 오스발두가 대리인이네요.
+    마리아나: 그럼 조합원 300명이 주인이고, 세우 오스발두가 대리인이네요.
 
 69. HELENA: Exato, e quanto mais tempo ele passa sem fiscalização, maior fica o problema.
     엘레나: 맞아요. 그리고 감시 없이 오래 갈수록 문제는 커지죠.
@@ -266,14 +266,14 @@
     엘레나: 총회까지요. 2주 뒤 맞죠?
 
 79. MARIANA: É, com trezentos cooperados, a maioria com mais de sessenta anos, e muitos não leem bem.
-    마리아나: 맞아요. 조합원 310명인데, 대부분 예순이 넘었고 글을 잘 못 읽는 분도 많아요.
+    마리아나: 맞아요. 조합원 300명인데, 대부분 예순이 넘었고 글을 잘 못 읽는 분도 많아요.
 
 80. HELENA: Então o nosso relatório não vai ser em papel.
     엘레나: 그럼 우리 보고서는 종이로 하지 않을게요.
 
 ### O ARMAZÉM (저장고)
 
-81. THIAGO: Achei no contador o contrato com a Armazéns Ribeiro, de dez anos e com renovação automática.
+81. THIAGO: Achei com o contador o contrato com a Armazéns Ribeiro, de dez anos e com renovação automática.
     치아구: 회계사한테서 아르마젱스 히베이루와의 계약서를 찾았어요. 10년짜리에 자동 갱신이에요.
 
 82. THIAGO: A cooperativa paga por espaço reservado, e não por espaço usado, então, cheio ou vazio, paga igual.
@@ -312,7 +312,7 @@
 93. OSVALDO: Do meu filho, que guarda o café daqui há dez anos sem perder um saco.
     오스발두: 내 아들 거지. 10년 동안 여기 커피를 보관하면서 한 자루도 안 잃어버렸소.
 
-94. HELENA: Ninguém duvida da qualidade, seu Osvaldo, porque a pergunta é sobre o preço.
+94. HELENA: Ninguém duvida da qualidade, seu Osvaldo. A pergunta é sobre o preço.
     엘레나: 품질은 아무도 의심하지 않아요, 세우 오스발두. 질문은 가격에 관한 거예요.
 
 95. OSVALDO: O preço é justo, uai, porque ele investiu muito no armazém.
@@ -343,7 +343,7 @@
     조합원: 세우 오스발두... 사실이오? 두 배라는 게?
 
 104. OSVALDO: Compadre, depois a gente conversa.
-    오스발두: 대부, 나중에 얘기하세.
+    오스발두: 이 사람아, 나중에 얘기하세.
 
 105. COOPERADO: Depois não, Osvaldo, porque já são quarenta anos de "depois". Agora.
     조합원: 나중 말고, 오스발두. 벌써 40년이나 "나중에"였소. 지금 하세.
@@ -357,10 +357,10 @@
     엘레나: 가져갈 거예요. 그게 저희 일이고, 저희를 고용한 건 조합원들이니까요.
 
 108. OSVALDO: Seis cooperados contrataram vocês, e não trezentos.
-    오스발두: 조합원 여섯 명이 고용했지. 310명이 아니라.
+    오스발두: 조합원 여섯 명이 고용했지. 300명이 아니라.
 
 109. HELENA: Mas quem vai decidir o que fazer com o relatório são os trezentos, e não a Lupa.
-    엘레나: 하지만 보고서로 뭘 할지는 310명이 정할 거예요. 루파가 아니라요.
+    엘레나: 하지만 보고서로 뭘 할지는 300명이 정할 거예요. 루파가 아니라요.
 
 110. OSVALDO: Vinte e cinco anos, e agora uns jovens e três da capital querem acabar com tudo.
     오스발두: 25년이오. 그런데 이제 젊은 애들 몇이랑 수도에서 온 셋이 다 끝장내려 하는군.
@@ -375,7 +375,7 @@
     엘레나: 그건 총회가 정해요. 제가 아니라요.
 
 114. MARIANA: São duas semanas e trezentos cooperados, e metade não lê bem. Como a gente explica contrato de armazém?
-    마리아나: 2주 남았고 조합원은 310명인데, 절반은 글을 잘 못 읽어요. 저장고 계약서를 어떻게 설명하죠?
+    마리아나: 2주 남았고 조합원은 300명인데, 절반은 글을 잘 못 읽어요. 저장고 계약서를 어떻게 설명하죠?
 
 115. BIA: Com grãos de café: a gente pega cem grãos e mostra quantos ficam com o cooperado.
     비아: 커피콩으로요. 콩 100알을 가지고, 조합원한테 몇 알이 남는지 보여 주는 거예요.

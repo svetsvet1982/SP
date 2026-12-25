@@ -39,8 +39,8 @@
 02. HELENA: Lê.
     엘레나: 읽어 봐요.
 
-03. THIAGO: "Em nome do doutor Henrique Sá, notificamos a Lupa sobre possíveis danos à sua reputação."
-    치아구: "엔히키 사 박사를 대리하여, 그의 명예에 대한 잠재적 손해에 관해 루파에 통지합니다."
+03. THIAGO: "Em nome do doutor Henrique Sá, notificamos a Lupa sobre possíveis danos à reputação do nosso cliente."
+    치아구: "엔히키 사 박사를 대리하여, 우리 의뢰인의 명예에 대한 잠재적 손해에 관해 루파에 통지합니다."
 
 04. THIAGO: "Qualquer acusação sem prova será objeto de ação judicial." É isso que está escrito no final.
     치아구: "증거 없는 어떤 고발도 소송의 대상이 될 것입니다." 마지막에 이렇게 쓰여 있어요.
@@ -54,11 +54,11 @@
 07. BIA: Ótimo? Como é que uma ameaça dessas pode ser uma coisa ótima pra gente?
     비아: 좋다고요? 이런 협박이 어떻게 우리한테 좋은 일일 수가 있어요?
 
-08. ERNESTO: Carta de advogado no meio da auditoria é sinal de que acertamos o lugar.
+08. ERNESTO: Carta de advogado no meio da auditoria é sinal de que acertamos em cheio.
     에르네스투: 감사 도중에 변호사 서한이 온다는 건 우리가 제대로 짚었다는 신호요.
 
-09. ERNESTO: Ninguém gasta dinheiro com advogado para proteger o que não tem nada a esconder.
-    에르네스투: 숨길 게 없는 걸 지키려고 변호사한테 돈을 쓰는 사람은 없소.
+09. ERNESTO: Ninguém gasta dinheiro com advogado quando não tem nada a esconder.
+    에르네스투: 숨길 게 없으면 변호사한테 돈을 쓰는 사람은 없소.
 
 10. HELENA: Mas ele tem razão numa coisa, Ernesto, porque acusação sem prova vira processo, e processo pode quebrar uma empresa pequena como a nossa.
     엘레나: 하지만 한 가지는 맞는 말이에요, 에르네스투. 증거 없는 고발은 소송이 되고, 소송은 우리 같은 작은 회사를 망하게 할 수 있으니까요.
@@ -120,7 +120,7 @@
     치아구: 발레리아, 그 "긴급" 목록이요. 그건 누가 만들었어요?
 
 29. VALÉRIA: Ele ditava e a secretária dele digitava, toda segunda, e eu recebia uma cópia.
-    발레리아: 그분이 불러 주면 비서가 타이핑했어요. 매주 월요일마다요. 저는 사본을 받았고요.
+    발레리아: 그분이 불러 주면 비서가 타이핑했어요. 매주 월요일에요. 저는 사본을 받았고요.
 
 30. VALÉRIA: E aí eu fazia as compras na Vitalmed como se fosse emergência, sem cotação nenhuma.
     발레리아: 그러면 저는 비탈메드에서 긴급인 것처럼 구매했어요. 견적은 하나도 없이요.
@@ -174,7 +174,7 @@
     발레리아: 그럼 여기 제 이메일하고 비밀번호요. 제 앞에서 복사해 주세요.
 
 47. ERNESTO: Na sua frente e com testemunha. Bia, filma a tela, e Thiago, gera o código de integridade.
-    에르네스투: 당신 앞에서, 증인과 함께 하겠소. 비아는 화면을 촬영하고, 치아구는 무결성 코드를 생성해요.
+    에르네스투: 당신 앞에서, 증인과 함께 하겠소. 비아는 화면을 촬영하고, 치아구는 무결성 코드를 만드시오.
 
 48. THIAGO: Hash gerado, então ninguém mexe nesses arquivos sem que a gente fique sabendo.
     치아구: 해시 생성 완료요. 이제 우리가 모르게 이 파일들을 건드릴 수는 없어요.
@@ -215,7 +215,7 @@
     에르네스투: 맞소. 그럼 영향은?
 
 60. BIA: Efeito é o que custou: luvas três vezes mais caras e quatrocentas caixas de remédio vencido no estoque.
-    비아: 영향은 무엇을 치렀나죠. 세 배 비싼 장갑, 그리고 창고에 쌓인 만료된 약 400상자요.
+    비아: 영향은 치른 대가죠. 세 배 비싼 장갑, 그리고 창고에 쌓인 만료된 약 400상자요.
 
 61. THIAGO: Em dinheiro, são seis milhões a mais em três anos, e isso só nos dez itens principais.
     치아구: 돈으로 치면 3년간 6백만이 더 나갔어요. 그것도 주요 10개 품목만으로요.
@@ -236,7 +236,7 @@
     에르네스투: 감정은 변호사가 반박하지만, 사실은 못 하오.
 
 67. HELENA: Os fatos falam por si.
-    엘레나: 사실이 스스로 말하게 하는 거죠.
+    엘레나: 사실이 스스로 말하는 거죠.
 
 68. ERNESTO: Exato. E a recomendação, quero que vocês mesmos escrevam.
     에르네스투: 맞소. 그리고 권고는 여러분이 직접 쓰시오.
@@ -315,13 +315,13 @@
 92. THIAGO: Toda segunda chegava uma lista de itens para pedir como urgentes, mesmo quando não havia falta no estoque.
     치아구: 매주 월요일, 재고가 부족하지 않을 때도 긴급으로 요청할 품목 목록이 왔습니다.
 
-93. ADVOGADO: E quem garante que essa lista existe, se papel se fabrica com facilidade?
+93. ADVOGADO: E quem garante que essa lista existe, se papel qualquer um fabrica?
     변호사: 종이야 얼마든지 만들어 낼 수 있는데, 그 목록이 존재한다는 건 누가 보장하죠?
 
 94. THIAGO: Não é papel. São cento e cinquenta e seis e-mails enviados da conta pessoal do diretor.
     치아구: 종이가 아닙니다. 원장 개인 계정에서 보낸 이메일 156통입니다.
 
-95. THIAGO: E tem o registro da impressora, que mostra a última impressão das listas: quinta, nove e dez da noite.
+95. THIAGO: E tem o registro da impressora, que mostra a última impressão das listas: quinta, às nove e dez da noite.
     치아구: 그리고 프린터 기록도 있습니다. 목록의 마지막 출력은 목요일 밤 아홉 시 십 분입니다.
 
 96. HELENA: Vinte minutos depois, a fragmentadora do setor de compras foi ligada, e há testemunha disso.

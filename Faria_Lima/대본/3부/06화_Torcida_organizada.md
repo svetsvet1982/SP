@@ -71,8 +71,8 @@
 13. BIA: Então com o quê?
     비아: 그럼 뭘로요?
 
-14. HELENA: Com a verdade, dita para eles. Não somos inimigos da torcida, e eles só não sabem disso ainda.
-    엘레나: 진실로요, 그 사람들한테 직접. 우린 팬들의 적이 아니에요. 아직 그걸 모를 뿐이죠.
+14. HELENA: Com a verdade, dita cara a cara. Não somos inimigos da torcida, só que eles ainda não sabem disso.
+    엘레나: 진실로요, 그 사람들한테 얼굴 보고 직접. 우린 팬들의 적이 아니에요. 다만 그 사람들이 아직 그걸 모를 뿐이죠.
 
 15. BIA: Antes disso, deixa eu contar o que eu achei ontem lá no Jardim Ângela.
     비아: 그 전에 어제 자르징 앙젤라에서 찾은 걸 말할게요.
@@ -119,12 +119,12 @@
     비아: 그 판매로 카이우는 얼마를 받았어요?
 
 29. DONA NEIDE: Ele recebe um bom salário lá, mas da venda não recebeu nada, porque isso é do clube e do empresário.
-    도나 네이지: 거기서 좋은 월급은 받아요. 그런데 판매 대금은 한 푼도 못 받았어요. 그건 클럽이랑 에이전트 거래요.
+    도나 네이지: 거기서 좋은 월급은 받아요. 그런데 판매 대금은 한 푼도 못 받았어요. 그건 클럽이랑 에이전트 몫이니까요.
 
 30. BIA: Dona Neide, a senhora chegou a assinar algum papel com o seu Sandro?
     비아: 도나 네이지, 산드루 씨랑 무슨 서류에 서명하신 적 있어요?
 
-31. DONA NEIDE: Assinei, porque o Kaio era menor e eu assinei por ele. Tenho a cópia em algum lugar.
+31. DONA NEIDE: Assinei. O Kaio era menor, então eu assinei por ele. Tenho a cópia em algum lugar.
     도나 네이지: 했죠. 카이우가 미성년자라 내가 대신 서명했어요. 사본이 어딘가 있을 거예요.
 
 32. BIA: Posso ver?
@@ -170,7 +170,7 @@
     치아구: 클럽 쪽에서 협상하면서 에이전트 쪽에서 서명한 거예요. 테이블 양쪽에 다 앉아 있는 거죠.
 
 46. BIA: E a dona Neide disse que outras mães têm papel igual, inclusive lá no Grajaú.
-    비아: 그리고 도나 네이지가 다른 엄마들도 똑같은 서류가 있대요. 그라자우에도요.
+    비아: 그리고 도나 네이지 말로는 다른 엄마들도 똑같은 서류를 갖고 있대요. 그라자우에도요.
 
 47. HELENA: Então não é um caso. É um sistema.
     엘레나: 그럼 한 건이 아니에요. 시스템이죠.
@@ -262,7 +262,7 @@
     비고지: 내가 한 거 아니오. 하지만 누가 했는지는 알지. 오늘로 멈출 거요. 가하의 약속이오.
 
 76. THIAGO: Bigode, eu estava na arquibancada na final de noventa e oito, no setor laranja.
-    치아구: 비고지, 나 98년 결승 때 관중석에 있었어요. 주황색 구역에요.
+    치아구: 비고지, 저 98년 결승 때 관중석에 있었어요. 주황색 구역에요.
 
 77. BIGODE: Setor laranja? Era o nosso setor. Cê tava com a gente?
     비고지: 주황색 구역? 우리 구역이었는데. 우리랑 같이 있었소?
@@ -278,7 +278,7 @@
 
 ### A ASSEMBLEIA (회원총회)
 
-81. NICOLA: Declaro aberta a assembleia, em que a Lupa vai apresentar hoje o resultado da auditoria.
+81. NICOLA: Declaro aberta a assembleia. Hoje a Lupa vai apresentar o resultado da auditoria.
     니콜라: 총회를 시작하겠소. 오늘 루파가 감사 결과를 발표할 거요.
 
 82. WELLINGTON: Presidente, eu protesto, porque esses consultores são contra o clube, e a torcida sabe disso.
@@ -296,7 +296,7 @@
 86. THIAGO: Imaginem que, a cada gol do Mooca, alguém leva um quarto do gol para casa.
     치아구: 상상해 보세요. 무카가 골을 넣을 때마다 누군가 그 골의 4분의 1을 집에 가져간다고요.
 
-87. THIAGO: Nas vendas é assim, porque de cada real que entra, o empresário leva vinte e cinco centavos.
+87. THIAGO: Nas vendas é assim: de cada real que entra, o empresário leva vinte e cinco centavos.
     치아구: 판매가 그래요. 1헤알이 들어올 때마다 에이전트가 25센타부를 가져가요.
 
 88. THIAGO: O normal é dez, mas ele leva o dobro, às vezes o triplo, e em três anos foram cinquenta milhões.
@@ -305,8 +305,8 @@
 89. SÓCIO: Cinquenta milhões! Isso pagaria os salários atrasados!
     회원: 5천만! 그거면 밀린 월급을 다 낼 수 있잖소!
 
-90. THIAGO: Pagaria os salários atrasados por dois anos, e ainda sobraria dinheiro para a base.
-    치아구: 밀린 월급을 2년 치 낼 수 있어요. 그러고도 유소년팀에 쓸 돈이 남고요.
+90. THIAGO: Pagaria os atrasados e mais dois anos de salário, e ainda sobraria dinheiro para a base.
+    치아구: 밀린 월급을 내고도 2년 치 월급을 더 낼 수 있어요. 그러고도 유소년팀에 쓸 돈이 남고요.
 
 91. WELLINGTON: Isso é normal no mercado! Todo empresário cobra comissão!
     웰링톤: 그건 시장에서 정상이에요! 에이전트는 다 수수료를 받아요!
@@ -332,8 +332,8 @@
 98. NICOLA: Doze anos, e eu assinei tudo o que você me trouxe durante esses doze anos.
     니콜라: 12년이야. 그 12년 동안 자네가 가져온 건 다 서명했지.
 
-99. ZÉ CARLOS: Proponho ao conselho o afastamento do diretor de futebol e um teto de dez por cento para comissão.
-    제 카를루스: 이사회에 제안하오. 축구 담당 단장의 직무 배제, 그리고 에이전트 수수료 상한 10%.
+99. ZÉ CARLOS: Proponho à assembleia o afastamento do diretor de futebol e um teto de dez por cento para comissão.
+    제 카를루스: 총회에 제안하오. 축구 담당 단장의 직무 배제, 그리고 에이전트 수수료 상한 10%.
 
 100. ZÉ CARLOS: E um estudo de transformação em SAF, com governança, para que o clube nunca mais dependa de uma pessoa só.
     제 카를루스: 그리고 SAF 전환 검토. 지배구조를 갖춰서, 클럽이 다시는 한 사람에게 의존하지 않도록.

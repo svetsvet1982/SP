@@ -34,7 +34,7 @@
     엘레나: 6년을 같이 일했는데, 축구 좋아한다는 말은 한 번도 안 했잖아요.
 
 03. THIAGO: Eu não gosto de futebol, eu gosto do Mooca, e acredite, é bem diferente.
-    치아구: 축구를 좋아하는 게 아니라 무카를 좋아하는 거예요. 믿어요, 그건 완전히 달라요.
+    치아구: 축구를 좋아하는 게 아니라 무카를 좋아하는 거예요. 진짜로, 그건 완전히 달라요.
 
 04. BIA: E qual é a diferença?
     비아: 그게 뭐가 다른데요?
@@ -64,13 +64,13 @@
     엘레나: 고객에게 이해상충을 서면으로 밝히고, 에르네스투 박사님이 당신 작업을 전부 검토해요.
 
 13. THIAGO: Justo, porque quem esconde conflito acaba virando o problema, e isso eu aprendi com a Moretti.
-    치아구: 공정하네요. 이해상충을 숨기는 사람이 결국 문제가 되니까요. 그건 모레치에서 배웠어요.
+    치아구: 그럴 만하네요. 이해상충을 숨기는 사람이 결국 문제가 되니까요. 그건 모레치에서 배웠어요.
 
 14. BIA: Gol! Gol do Mooca!
     비아: 골! 무카 골이에요!
 
-15. THIAGO: Viu? É um sinal de que a gente vai auditar com sorte.
-    치아구: 봤죠? 우리가 운 좋게 감사하게 될 거라는 신호예요.
+15. THIAGO: Viu? É sinal de que essa auditoria vai dar sorte.
+    치아구: 봤죠? 이번 감사엔 운이 따를 거라는 신호예요.
 
 ### TREZENTOS MILHÕES (3억)
 
@@ -80,8 +80,8 @@
 17. HELENA: Muito prazer, senhor Nicola. O doutor Augusto falou muito bem do senhor.
     엘레나: 반갑습니다, 니콜라 회장님. 아우구스투 박사님이 회장님 칭찬을 많이 하셨어요.
 
-18. NICOLA: O Augusto operou o meu coração duas vezes, uma por causa do médico e outra por causa do clube.
-    니콜라: 아우구스투가 내 심장을 두 번 수술했소. 한 번은 의사 때문에, 한 번은 클럽 때문에.
+18. NICOLA: O Augusto operou o meu coração duas vezes, uma por causa da idade e outra por causa do clube.
+    니콜라: 아우구스투가 내 심장을 두 번 수술했소. 한 번은 나이 때문에, 한 번은 클럽 때문에.
 
 19. HELENA: Antes de começar, preciso fazer uma declaração: o Thiago, nosso sócio, é torcedor do Mooca.
     엘레나: 시작하기 전에 밝혀 둘 게 있어요. 저희 파트너 치아구가 무카 팬이에요.
@@ -111,7 +111,7 @@
     니콜라: 부채가 3억 헤알이오. 선수 급여는 두 달째 밀렸고.
 
 28. NICOLA: E todo ano a gente vende jogadores, e bons jogadores, mas o dinheiro simplesmente some.
-    니콜라: 그리고 해마다 선수를 팔아요, 그것도 좋은 선수들을. 그런데 돈이 그냥 사라져.
+    니콜라: 그리고 해마다 선수를 팔지, 그것도 좋은 선수들을. 그런데 돈이 그냥 사라져.
 
 29. HELENA: Some como?
     엘레나: 어떻게 사라지는데요?
@@ -184,7 +184,7 @@
 51. BIA: São vinte e três vendas em três anos, e cada uma tem o seu contrato e o seu anexo.
     비아: 3년간 판매가 스물세 건이에요. 건마다 계약서랑 부속서가 따로 있고요.
 
-52. THIAGO: Primeiro, a lógica: quando o clube forma um jogador, ele passa a ter os direitos econômicos dele.
+52. THIAGO: Primeiro, a lógica: quando o clube forma um jogador, passa a ter os direitos econômicos dele.
     치아구: 먼저 원리부터요. 클럽이 선수를 키우면 그 선수의 경제적 권리를 갖게 돼요.
 
 53. BIA: Direitos econômicos?
@@ -235,7 +235,7 @@
 68. BIA: Dezenove de vinte e três. Quem é esse empresário? O cara aparece em quase todas as vendas do clube.
     비아: 스물셋 중 열아홉. 이 에이전트는 누구예요? 클럽 판매 거의 전부에 이 사람이 나와요.
 
-69. THIAGO: Não sei, mas tem outra coisa estranha, que é o fato de os jogadores terem sido vendidos muito cedo.
+69. THIAGO: Não sei, mas tem outra coisa estranha: os jogadores foram vendidos muito cedo.
     치아구: 몰라요. 그런데 또 이상한 게 있어요. 선수들이 너무 일찍 팔렸다는 거예요.
 
 70. BIA: Cedo como?
@@ -365,7 +365,7 @@
 110. WELLINGTON: Então chegou a hora, e é um presente do clube para um torcedor de verdade.
     웰링톤: 그럼 때가 된 거죠. 진짜 팬한테 클럽이 주는 선물이에요.
 
-111. WELLINGTON: Pega, que ninguém precisa saber.
+111. WELLINGTON: Pegue, que ninguém precisa saber.
     웰링톤: 받아요. 아무도 알 필요 없어요.
 
 112. THIAGO: Wellington, eu não posso aceitar.
