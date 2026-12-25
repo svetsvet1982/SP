@@ -10,7 +10,7 @@
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B1 · 도입 15 · 장면1 33 · 장면2 30 · 절정·전환 27 · 마무리 15
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Os dados batem?* / *Me conta como funciona aqui.* / *Oitenta por cento vem de vinte.*
-> - 복선 회수: 2화 「dinheiro no lixo」 가지 · 세르지우의 자료 지연
+> - 복선 회수: 2화 「dinheiro no lixo」 가지 · 세르지우의 성의 없는 자료 제출
 > - 복선 설치: 세르지우의 「A diretoria queria número bonito.」(→4화 설득 포인트) · 도나 호지의 공책(→4화 증거) · 중앙 자동발주 시스템(→4화 해법)
 
 ### 등장인물
@@ -165,7 +165,7 @@
     조지아니: 여기 다 그래요. 근데 아무한테도 말하지 마요, 알았죠?
 
 46. BIA: Fica tranquila, porque ninguém vai saber que foi você que me contou isso, eu te garanto.
-    비아: 걱정 마요. 당신이 말해 준 건 아무도 모를 거예요, 장담해요.
+    비아: 걱정 마요. 조지아니 씨가 말해 준 건 아무도 모를 거예요, 장담해요.
 
 47. HELENA: Bia, como estão as coisas aí?
     엘레나: 비아, 거기 상황은 어때요?
@@ -322,7 +322,7 @@
     세르지우: 저기요... 점장들은 손실이 2% 미만이면 보너스를 받아요.
 
 97. BIA: Então ninguém quer registrar a perda como perda, porque perde o bônus.
-    비아: 그러니까 보너스를 잃으니까 아무도 손실을 손실로 기록하고 싶어 하지 않는군요.
+    비아: 그러니까 보너스를 잃을까 봐 아무도 손실을 손실로 기록하고 싶어 하지 않는 거군요.
 
 98. SÉRGIO: Eu não inventei essa regra. A diretoria queria número bonito.
     세르지우: 그 규칙은 내가 만든 게 아니에요. 경영진이 보기 좋은 숫자를 원했어요.

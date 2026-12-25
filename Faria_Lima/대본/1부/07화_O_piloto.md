@@ -82,7 +82,7 @@
     비아: 여보세요? 도나 루르지스? 김 여사님 가게에서 일하는 비아예요.
 
 17. LURDES: Você é da loja da dona Kim? Que alegria, menina! Ela está bem de saúde?
-    루르지스: 김 여사 가게에서 왔다고? 반가워라, 아가씨! 김 여사 건강은 괜찮아요?
+    루르지스: 김 여사 가게에서 왔다고? 반가워라, 아가씨! 김 여사 건강은 괜찮고?
 
 18. BIA: Ela está ótima, graças a Deus. A senhora chegou a receber o link do site novo?
     비아: 아주 잘 지내세요, 다행히도요. 새 사이트 링크는 받아 보셨어요?
@@ -180,8 +180,8 @@
 49. BIA: O problema não é a internet, é o site, porque eles já compram pelo WhatsApp.
     비아: 문제는 인터넷이 아니라 사이트예요. 그분들은 이미 왓츠앱으로 사거든요.
 
-50. DANIEL: Duas semanas de trabalho... e o cliente só queria um zap.
-    다니엘: 2주 동안 일했는데... 고객은 왓츠앱 한 통만 원했네요.
+50. DANIEL: Tantas noites sem dormir... e o cliente só queria um zap.
+    다니엘: 그렇게 밤을 새웠는데... 고객은 왓츠앱 한 통만 원했네요.
 
 ### SIMPLES FUNCIONA (단순한 게 통한다)
 
@@ -396,7 +396,7 @@
 119. RODRIGO: Ele mesmo, e é um cliente grande, então eu não quero surpresa. Amanhã, às oito horas.
     호드리구: 바로 그 사람. 큰 고객이니까 돌발 상황은 원치 않아요. 내일 여덟 시.
 
-120. ZULEICA: Do trabalho da Ipê, é sempre o Rodrigo que cuida pessoalmente. Sempre.
+120. ZULEICA: Quem cuida do trabalho da Ipê é sempre o Rodrigo, pessoalmente. Sempre.
     조이레이카: 이페 일은 늘 호드리구가 직접 챙겨요. 늘.
 
 ---

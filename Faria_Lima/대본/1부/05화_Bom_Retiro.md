@@ -206,8 +206,8 @@
 59. THIAGO: O primeiro grupo é quem vem de excursão, que compra muito, mas poucas vezes no ano.
     치아구: 첫 번째 그룹은 관광버스로 오는 사람들이에요. 많이 사지만 1년에 몇 번 안 와요.
 
-60. THIAGO: Esse grupo caiu trinta por cento em dois anos, o que bate com os ônibus.
-    치아구: 이 그룹은 2년간 30% 줄었는데, 버스 숫자랑 딱 맞아요.
+60. THIAGO: Esse grupo caiu trinta por cento em dois anos, e continua caindo, igual aos ônibus.
+    치아구: 이 그룹은 2년간 30% 줄었고, 버스처럼 계속 줄고 있어요.
 
 61. THIAGO: O segundo grupo é quem não vem até a loja, mas liga e faz o pedido por telefone.
     치아구: 두 번째 그룹은 가게엔 안 오지만 전화로 주문하는 사람들이에요.

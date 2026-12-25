@@ -11,7 +11,7 @@
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Vamos quebrar o problema.* / *Isso se sobrepõe.* / *Mostra o número.*
 > - 복선 회수: 1화 비아의 「상한 과일」 → 「dinheiro no lixo」 가지
-> - 복선 설치: 비아의 첫 「Lá na quebrada a gente chama isso de...」(→시리즈 말버릇) · COO 세르지우의 자료 3일 지연(→3화) · 조이레이카의 카운트다운 「Faltam ... dias」(→4화) · 엘레나–치아구 「6년째 아침 다툼」(→2부 10화)
+> - 복선 설치: 비아의 첫 「Lá na quebrada a gente chama isso de...」(→시리즈 말버릇) · COO 세르지우의 성의 없는 자료 제출(→3화) · 조이레이카의 카운트다운 「Faltam ... dias」(→4화) · 엘레나–치아구 「6년째 아침 다툼」(→2부 10화)
 
 ### 등장인물
 - HELENA — 시니어 매니저, 38세 (주인공)
@@ -368,8 +368,8 @@
 112. HELENA: Você conhece ele?
     엘레나: 그 사람 알아요?
 
-113. THIAGO: Só por e-mail, e ele mandou os dados com três dias de atraso, sem nenhuma explicação.
-    치아구: 이메일로만요. 그런데 데이터를 아무 설명도 없이 사흘이나 늦게 보냈어요.
+113. THIAGO: Só por e-mail. Pedi o relatório de perdas ontem, e ele mandou só o total de cada loja, sem nenhuma explicação.
+    치아구: 이메일로만요. 어제 손실 보고서를 요청했는데, 아무 설명도 없이 매장별 합계만 보냈어요.
 
 114. HELENA: Pode ser só falta de tempo, então não vamos julgar ninguém antes de olhar a pessoa nos olhos.
     엘레나: 그냥 시간이 없었을 수도 있죠. 직접 얼굴 보기 전엔 아무도 판단하지 말아요.

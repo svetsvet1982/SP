@@ -384,7 +384,7 @@
 116. BIA: Começou às oito e dez, mas no final o cliente disse "muito bem".
     비아: 여덟 시 십 분에 시작했는데, 마지막에 고객이 "아주 잘했다"고 했어요.
 
-117. ZULEICA: Dez minutos de atraso, um "muito bem" e ainda faltavam vinte e seis dias? Na Faria Lima, isso é vitória.
+117. ZULEICA: Dez minutos de atraso, um "muito bem" e ainda com vinte e seis dias de sobra? Na Faria Lima, isso é vitória.
     조이레이카: 10분 지각에 "아주 잘했다", 그것도 26일이나 남기고요? 파리아 리마에선 그게 승리예요.
 
 118. THIAGO: Vou salvar uma cópia do arquivo original em outro lugar, só por precaução.

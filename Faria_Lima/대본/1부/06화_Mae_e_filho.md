@@ -316,8 +316,8 @@
 95. KIM: E a blusa da menina do celular? O que acontece com esse MercaJá?
     김 여사: 그럼 휴대폰 아가씨 블라우스는? 그 메르카자는 어떻게 돼요?
 
-96. DANIEL: Eu cancelo, mãe, porque tem trinta dias grátis, e foi o Thiago que achou.
-    다니엘: 해지할게요, 엄마. 30일 무료거든요. 치아구가 찾아냈어요.
+96. DANIEL: Eu cancelo, mãe, porque dá pra cancelar de graça em até trinta dias, e foi o Thiago que achou.
+    다니엘: 해지할게요, 엄마. 30일 안에는 무료로 해지할 수 있거든요. 치아구가 찾아냈어요.
 
 97. THIAGO: Ou você mantém só como um teste pequeno, e aí os números vão dizer o que fazer.
     치아구: 아니면 작은 시험으로만 남겨 둬요. 그럼 어떻게 할지는 숫자가 말해 줄 거예요.
