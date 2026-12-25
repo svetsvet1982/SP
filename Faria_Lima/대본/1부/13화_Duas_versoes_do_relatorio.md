@@ -61,8 +61,8 @@
 11. HELENA: O meu nome num plano que eu nunca aprovei e que eu passei semanas tentando evitar.
     엘레나: 내가 승인한 적도 없고, 몇 주 동안 막으려고 애썼던 계획에 내 이름이.
 
-12. THIAGO: Eu olhei o histórico do arquivo, e adivinha quem trocou a versão de madrugada?
-    치아구: 파일 기록을 봤어요. 새벽에 누가 버전을 바꿨는지 맞혀 볼래요?
+12. THIAGO: Eu olhei o histórico do arquivo, e adivinha quem trocou a versão tarde da noite?
+    치아구: 파일 기록을 봤어요. 밤늦게 누가 버전을 바꿨는지 맞혀 볼래요?
 
 13. HELENA: Deixa eu adivinhar: vinte e três e quarenta e sete, como da outra vez.
     엘레나: 맞혀 볼게요. 23시 47분, 지난번처럼.
@@ -367,7 +367,7 @@
     호드리구: 아니. 당신은 편을 골랐어요. 그리고 그건 VLA 편이 아니었고.
 
 111. CAIO: Parabéns, Helena. Você acabou de terminar a sua carreira aqui dentro.
-    카이우: 축하해요, 엘레나. 방금 여기서의 커리어를 끝냈으니까요.
+    카이우: 축하해요, 엘레나. 방금 여기서의 커리어를 끝냈네요.
 
 112. HELENA: Talvez, Caio, mas pelo menos não terminei com o meu nome numa mentira.
     엘레나: 그럴지도요, 카이우. 하지만 적어도 거짓말에 내 이름을 걸고 끝내진 않았어요.

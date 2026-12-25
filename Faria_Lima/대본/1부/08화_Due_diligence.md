@@ -359,8 +359,8 @@
 108. RODRIGO: Seja mais diplomática, porque é um processo de venda, não um interrogatório.
     호드리구: 좀 더 외교적으로 해요. 매각 절차지, 심문이 아니잖아요.
 
-109. HELENA: Ele disse que já trabalhou com a VLA. Você sabia disso?
-    엘레나: 그 사람이 전에 VLA랑 일했다던데요. 알고 있었어요?
+109. HELENA: Ele disse que já trabalhou com a VLA. O senhor sabia disso?
+    엘레나: 그 사람이 전에 VLA랑 일했다던데요. 알고 계셨어요?
 
 110. RODRIGO: Muita gente já trabalhou com a VLA, Helena. Foque no trabalho.
     호드리구: VLA랑 일해 본 사람은 많아요, 엘레나. 일에 집중해요.

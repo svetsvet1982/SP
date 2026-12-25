@@ -92,8 +92,8 @@
 21. HELENA: Eu conheço essa regra também, e entendo perfeitamente por que o senhor pensa assim.
     엘레나: 저도 그 규칙 알아요. 왜 그렇게 생각하시는지도 충분히 이해하고요.
 
-22. VALDIR: Entende? Em mil novecentos e oitenta, quando eu tinha dezoito anos, fiz a minha primeira greve.
-    발지르: 이해한다고? 1980년, 내가 열여덟 살이었을 때 첫 파업을 했소.
+22. VALDIR: Entende? Em mil novecentos e oitenta, quando eu tinha dezesseis anos, fiz a minha primeira greve.
+    발지르: 이해한다고? 1980년, 내가 열여섯 살이었을 때 첫 파업을 했소.
 
 23. VALDIR: Desde então, eu vi chegar consultor de terno por aqui umas vinte vezes, sempre com a mesma conversa.
     발지르: 그 뒤로 양복 입은 컨설턴트가 여기 오는 걸 스무 번은 봤소. 늘 똑같은 소리를 하면서.
@@ -241,8 +241,8 @@
 70. VALDIR: E quanto isso economiza, somando tudo?
     발지르: 전부 합치면 얼마나 아끼오?
 
-71. THIAGO: Dezoito por cento do custo de produção em dois anos, o que dá uns cinquenta milhões.
-    치아구: 2년 안에 생산비의 18%요. 5천만 정도 되죠.
+71. THIAGO: Uns cinquenta milhões por ano, quando o plano estiver funcionando por inteiro, daqui a dois anos.
+    치아구: 1년에 5천만 정도요. 2년 뒤 계획이 완전히 자리 잡으면요.
 
 72. VALDIR: E o plano de demissão?
     발지르: 해고 계획은?
@@ -365,8 +365,8 @@
 110. HELENA: Pode falar, senhor Valdir.
     엘레나: 말씀하세요, 발지르 씨.
 
-111. VALDIR: Em quarenta anos, você é a primeira consultora que eu não quis expulsar.
-    발지르: 40년 동안, 내가 쫓아내고 싶지 않았던 컨설턴트는 당신이 처음이오.
+111. VALDIR: Em mais de quarenta anos, você é a primeira consultora que eu não quis expulsar.
+    발지르: 40년 넘는 동안, 내가 쫓아내고 싶지 않았던 컨설턴트는 당신이 처음이오.
 
 112. HELENA: Vou entender isso como um elogio, então.
     엘레나: 그럼 칭찬으로 받아들일게요.

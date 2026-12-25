@@ -32,7 +32,7 @@
     치아구: 걱정 마요, VLA가 택시비는 내 주니까. 여기서 밤새는 것의 유일한 장점이죠.
 
 03. HELENA: E o contador do Ricardo, que estava de férias, finalmente voltou?
-    엘레나: 휴가 갔던 히카르두 회계사는 드디어 돌아왔어요?
+    엘레나: 휴가 갔던 히카르두 쪽 회계사는 드디어 돌아왔어요?
 
 04. THIAGO: Voltou ontem e mandou os arquivos às onze da noite, o que, na minha opinião, foi de propósito.
     치아구: 어제 돌아와서 밤 열한 시에 파일을 보냈어요. 제가 보기엔 일부러 그런 거예요.
@@ -62,7 +62,7 @@
     치아구: 고마워요, 조이레이카 여사님. 점심 이후로 아무것도 못 먹어서 어지럽던 참이었어요.
 
 13. ZULEICA: Então come primeiro e deixa a crise pra depois, que vocês conhecem muito bem a regra.
-    조이레이카: 그럼 먼저 먹고 위기는 나중에 해요. 규칙은 다들 잘 알잖아요.
+    조이레이카: 그럼 먼저 먹고 위기는 나중으로 미뤄요. 규칙은 다들 잘 알잖아요.
 
 14. HELENA: Café primeiro, crise depois. Só que hoje a regra mudou um pouco, porque é canja primeiro.
     엘레나: 커피 먼저, 위기는 나중에. 근데 오늘은 규칙이 좀 바뀌었네요. 닭죽 먼저니까요.
@@ -138,8 +138,8 @@
 37. HELENA: E tem mais alguma coisa escondida nessa aba?
     엘레나: 그 시트에 숨겨진 게 또 있어요?
 
-38. THIAGO: Tem, porque os fretes de dezembro foram faturados duas vezes, o que dá mais oito milhões.
-    치아구: 있어요. 12월 운송료가 두 번 청구됐는데, 그게 8백만 더예요.
+38. THIAGO: Tem, porque vários fretes do ano passado foram faturados duas vezes, o que dá mais oito milhões.
+    치아구: 있어요. 작년 운송료 상당수가 두 번 청구됐는데, 그게 8백만 더예요.
 
 39. HELENA: Faturados duas vezes? Isso não é erro.
     엘레나: 두 번 청구됐다고요? 그건 실수가 아니에요.
@@ -302,10 +302,10 @@
     호드리구: 엘레나, 들어 봐요. 이페는 우리 최대 고객이고, 매출의 30%를 차지해요.
 
 91. HELENA: Eu sei, e é justamente por isso que eles merecem a verdade.
-    엘레나: 알아요. 바로 그래서 그들은 진실을 들을 자격이 있죠.
+    엘레나: 알아요. 바로 그래서 그쪽은 진실을 들을 자격이 있죠.
 
 92. RODRIGO: Eles merecem um relatório profissional, e não um alarme de incêndio tocando na sala.
-    호드리구: 그들은 전문적인 보고서를 받을 자격이 있어요. 방 안에서 울리는 화재경보 말고.
+    호드리구: 그쪽은 전문적인 보고서를 받을 자격이 있어요. 방 안에서 울리는 화재경보 말고.
 
 93. RODRIGO: Suaviza a linguagem. Em vez de "fraude", escreve "inconsistências contábeis", que soa bem melhor.
     호드리구: 표현을 부드럽게 해요. "사기" 대신 "회계상 불일치"라고 써요. 훨씬 듣기 좋잖아요.
@@ -375,8 +375,8 @@
 114. BIA: Como foi lá dentro? Vocês dois estão pálidos.
     비아: 안에서 어떻게 됐어요? 두 분 다 창백해요.
 
-115. THIAGO: Foi a primeira briga de verdade entre os dois em seis anos de trabalho juntos.
-    치아구: 6년을 같이 일하면서 두 사람이 처음으로 제대로 싸운 거예요.
+115. THIAGO: Foi a primeira briga de verdade entre os dois, e eles trabalham juntos há onze anos.
+    치아구: 두 사람이 제대로 싸운 건 처음이에요. 같이 일한 지 11년인데요.
 
 116. ZULEICA: Ainda aqui? Tomem, é café forte, que hoje vocês vão precisar.
     조이레이카: 아직 있어요? 받아요, 진한 커피예요. 오늘은 필요할 거예요.

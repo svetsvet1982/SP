@@ -286,8 +286,8 @@
 84. ÂNGELO: Você passou um dia inteiro na linha com a Neusa, e o Marcelo nunca passou nenhum.
     앙젤루: 당신은 네우자랑 라인에서 꼬박 하루를 보냈소. 마르셀루는 단 하루도 없었지.
 
-85. GIOVANA: E conquistou o Valdir em uma tarde, coisa que meu irmão não conseguiu em vinte anos.
-    지오바나: 그리고 오후 한나절에 발지르의 마음을 얻었죠. 오빠는 20년 동안 못 한 일이에요.
+85. GIOVANA: E conquistou o Valdir em uma manhã, coisa que meu irmão não conseguiu em vinte anos.
+    지오바나: 그리고 오전 한나절 만에 발지르의 마음을 얻었죠. 오빠는 20년 동안 못 한 일이에요.
 
 86. HELENA: Aconselhar é uma coisa, mas decidir e responder pelas decisões é outra bem diferente.
     엘레나: 조언하는 것과, 결정하고 그 결정을 책임지는 건 전혀 다른 일이에요.

@@ -207,8 +207,8 @@
 59. RICARDO: Isso é uma questão contábil, e o meu contador cuida disso.
     히카르두: 그건 회계 문제예요. 내 회계사가 처리해요.
 
-60. THIAGO: E os fretes de dezembro faturados duas vezes? Também é questão contábil?
-    치아구: 그럼 두 번 청구된 12월 운송료는요? 그것도 회계 문제예요?
+60. THIAGO: E os fretes faturados duas vezes? Também é questão contábil?
+    치아구: 그럼 두 번 청구된 운송료는요? 그것도 회계 문제예요?
 
 61. RICARDO: Foi erro de sistema, e isso acontece em qualquer empresa.
     히카르두: 시스템 오류였어요. 어느 회사에서나 있는 일이죠.
@@ -284,8 +284,8 @@
 84. LEONARDO: Quanto agora?
     레오나르두: 지금은 얼마요?
 
-85. THIAGO: Pelo EBITDA real, com o múltiplo de mercado, dá uns cento e vinte, já sem a dívida.
-    치아구: 실제 EBITDA에 시장 배수를 적용하면 부채를 빼고 1억 2천만 정도 나와요.
+85. THIAGO: Pelo EBITDA real, com o múltiplo de mercado, dá uns cento e vinte, já sem os caminhões que não existem.
+    치아구: 실제 EBITDA에 시장 배수를 적용하고 없는 트럭 값까지 빼면 1억 2천만 정도 나와요.
 
 86. RICARDO: Cento e vinte? Mas isso é menos da metade!
     히카르두: 1억 2천? 그건 절반도 안 되잖아요!
@@ -339,7 +339,7 @@
     엘레나: 전체 보고서엔 다 있어요. 지금 가지고 계신 그거요.
 
 103. LEONARDO: Eu sei, mas conheço o Rodrigo há trinta e cinco anos, e ele nunca é vago sem motivo.
-    레오나르두: 알아요. 하지만 난 호드리구를 35년째 알고 지냈는데, 그 사람은 이유 없이 애매하게 쓰는 법이 없어요.
+    레오나르두: 알아요. 하지만 난 호드리구를 35년째 알고 지내는데, 그 사람은 이유 없이 애매하게 쓰는 법이 없어요.
 
 104. HELENA: O que o senhor quer dizer com isso?
     엘레나: 그게 무슨 말씀이세요?
@@ -368,7 +368,7 @@
     호드리구: 그리고 당신은 내가 승인하지 않은 한 장을 전달했고요.
 
 112. HELENA: A página fazia parte do relatório, e o senhor mesmo mandou entregar o relatório.
-    엘레나: 그 한 장은 보고서의 일부였어요. 그리고 보고서를 전달하라고 하신 건 바로 호드리구 씨였죠.
+    엘레나: 그 한 장은 보고서의 일부였어요. 그리고 보고서를 전달하라고 직접 지시하셨잖아요.
 
 113. RODRIGO: Você salvou o cliente, eu reconheço. Mas você me colocou numa posição difícil.
     호드리구: 고객을 구한 건 인정해요. 하지만 당신은 나를 곤란한 입장에 빠뜨렸어요.

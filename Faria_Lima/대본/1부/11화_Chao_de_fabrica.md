@@ -53,7 +53,7 @@
     호드리구: TransVale 이후부터요. 당신은 팀으로 일하는 법을 배워야 하니까.
 
 09. THIAGO: Mas ela trabalha em equipe, sim, e trabalha com a gente.
-    치아구: 엘레나도 팀으로 일해요. 우리랑 같이요.
+    치아구: 하지만 엘레나는 팀으로 일하고 있어요. 우리랑 같이요.
 
 10. RODRIGO: Com uma equipe que concorda com ela, o que é bem fácil.
     호드리구: 자기한테 동의하는 팀이랑이죠. 그건 아주 쉬운 일이고.
@@ -157,7 +157,7 @@
     엘레나: 세우 앙젤루, 부탁 하나 드려도 될까요? 생산 현장에서 하루 종일 있고 싶어요.
 
 43. ÂNGELO: Na produção, com todo aquele barulho e a graxa?
-    앙젤루: 생산 현장에서? 그 소음이랑 기름때 속에서?
+    앙젤루: 생산 현장에서 말이오? 그 소음이랑 기름때 속에서?
 
 44. HELENA: É lá que o custo acontece de verdade, e não aqui na sala de reunião.
     엘레나: 비용이 진짜 생기는 곳은 거기예요. 여기 회의실이 아니라.
