@@ -9,7 +9,7 @@
 > - 반영 현안: P7(희토류·핵심광물, 미·중 경쟁) · P6(50% 관세 협상 카드) · P13(디지털 주권)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 20단어 이내(낭독 턴은 30단어 이내, 예외 2회: 63·136번 턴).
-> - 문법 초점: imperfeito do subjuntivo (se eu fosse, como se tivesse, mesmo que quisesse, para que pudesse) · condicional (seria, diria, tomaria, construiríamos) · futuro do subjuntivo (se confirmar, quando falar) · 관계사 cujo/onde · 간접화법(Que a PF tinha apreendido...)
+> - 문법 초점: imperfeito do subjuntivo (se eu fosse, como se tivesse, mesmo que eu quisesse, para que eu pudesse) · condicional (seria, diria, tomaria, construiríamos) · futuro do subjuntivo (se ele confirmar, quando falar) · 관계사 cujo/onde · 간접화법(Que a PF tinha apreendido...)
 > - 핵심 어휘: embaixada, jazida, terras raras, tarifa, golpe, retaliação, sanção, soberania, Itamaraty, chancelaria, contrainteligência, agente duplo (재활용: grampo, mandado, rastro)
 > - 이번 화의 복선: F7 회수 변주(Lin이 오키나와 할머니의 말 「Nuchi du takara」를 안다 → 3부 11화, 5부 6화) · 「두 개의 거짓말」(Jack에게: 「원본은 PF가 압수했다」 / Lin에게: 「미국이 이미 사본을 샀다」 → 3부 11화 역정보 작전의 원형) · Jack의 「PF 안의 친구들」(→ 마무리의 압수수색) · Nanda의 Itamaraty 서버 추적(3부 2화 Helena 휴대폰 감시의 연장)
 
@@ -85,7 +85,7 @@
     엔히키: 봤어요. 파란 모자는 체력이 엉망이던데요.
 
 22. JACK: Ele é contador. Se eu escolhesse a equipe, seria diferente, mas no fim do dia é orçamento.
-    잭: 그 사람 회계사예요. 제가 팀을 고른다면 달랐겠지만, 결국은 예산 문제죠.
+    잭: 그 사람 회계사예요. 제가 팀을 고른다면 다르겠지만, 결국은 예산 문제죠.
 
 23. HENRIQUE: Vocês têm orçamento pra tudo. Menos pra café com gente honesta.
     엔히키: 당신네는 뭐든 예산이 있죠. 정직한 사람이랑 커피 마실 예산만 빼고.
@@ -245,7 +245,7 @@
 74. HENRIQUE: Vocês querem o relatório da Serra Dourada, igual ao americano. Só muda a embaixada.
     엔히키: 당신네도 세하 도우라다 보고서를 원하죠, 미국인처럼. 대사관만 다를 뿐.
 
-75. LIN: Nós queremos a verdade sobre o solo. Eles querem impedir que a gente compre, mesmo que paguemos mais.
+75. LIN: Nós queremos a verdade sobre o solo. Eles querem impedir que a gente compre, mesmo que a gente pague mais.
     린: 우리는 땅에 대한 진실을 원해요. 저쪽은 우리가 돈을 더 내더라도 못 사게 막고 싶고요.
 
 76. HENRIQUE: Pro Brasil dá no mesmo. Seja Washington, seja Pequim, alguém leva a terra embora.
@@ -323,7 +323,7 @@
     엔히키: 미국인이 오늘 아침 공원에서 이미 사본을 샀다고. 빵 사듯이.
 
 100. NANDA: Tio, cê é doido? Agora a China acha que cê virou agente duplo dos Estados Unidos.
-     난다: 아저씨, 미쳤어? 이제 중국은 아저씨이 미국 쪽 이중간첩이 됐다고 생각하잖아.
+     난다: 아저씨, 미쳤어? 이제 중국은 아저씨가 미국 쪽 이중간첩이 됐다고 생각하잖아.
 
 101. HENRIQUE: Ou acha que eu sou caro. Tudo depende do que ela fizer amanhã, quando falar com o vendedor.
      엔히키: 아니면 내가 비싸다고 생각하거나. 내일 그녀가 판매자랑 얘기할 때 뭘 하느냐에 다 달렸지.
@@ -337,8 +337,8 @@
 104. NANDA: Pera. Que arquivo da sua avó?
      난다: 잠깐. 할머니 파일이라니?
 
-105. HENRIQUE: Ela leu pra mim: nome, cidade, navio. E uma frase que só a minha mãe diria.
-     엔히키: 나한테 읽어 줬어. 이름, 도시, 배. 그리고 우리 어머니만 할 법한 말 한마디.
+105. HENRIQUE: Ela leu pra mim: nome, cidade, ano de chegada. E uma frase que só a minha mãe diria.
+     엔히키: 나한테 읽어 줬어. 이름, 도시, 도착 연도. 그리고 우리 어머니만 할 법한 말 한마디.
 
 106. NANDA: Mano... isso é coisa de Farol. Grampo de casa.
      난다: 와…… 이거 파롤 짓이야. 집 도청.
@@ -358,14 +358,14 @@
 111. HENRIQUE: O arquivo do Rui tinha assinatura do Farol. Eu queria saber se o da minha avó também tem.
      엔히키: 후이 판사 파일엔 파롤 서명이 있었어. 우리 할머니 것에도 있는지 알고 싶어.
 
-112. NANDA: Não sei, eu não vi o arquivo dela. Mas hoje eu vi outra coisa que cê ia gostar de saber.
-     난다: 몰라, 그 파일은 못 봤어. 근데 오늘 아저씨이 알고 싶어 할 만한 다른 걸 봤어.
+112. NANDA: Não sei, eu não vi o arquivo dela. Mas no sábado eu vi outra coisa que cê ia gostar de saber.
+     난다: 몰라, 그 파일은 못 봤어. 근데 토요일에 아저씨가 알고 싶어 할 만한 다른 걸 봤어.
 
 113. HENRIQUE: O quê?
      엔히키: 뭔데?
 
 114. NANDA: Lembra do celular da Helena, do Itamaraty? Eu segui o rastro, mesmo que cê tivesse mandado parar.
-     난다: 이타마라치 엘레나 휴대폰 기억나? 아저씨이 그만하라고 했어도 내가 흔적을 따라갔어.
+     난다: 이타마라치 엘레나 휴대폰 기억나? 아저씨가 그만하라고 했어도 내가 흔적을 따라갔어.
 
 115. HENRIQUE: Até onde?
      엔히키: 어디까지?
@@ -433,7 +433,7 @@
      엔히키: 이 집 주인이에요. 읽을 권리는 있죠.
 
 136. AGENTE SÍLVIA: (lendo) "Mandado de prisão preventiva e busca. Invasão de dispositivo informático. Sistema do Ministério das Relações Exteriores. Apreensão de todos os equipamentos."
-     실비아 요원: (낭독) "예방 구금 및 수색 영장. 정보통신 기기 침입. 외교부 시스템. 모든 장비 압수."
+     실비아 요원: (낭독) "구속 및 압수수색 영장. 정보통신 기기 침입. 외교부 시스템. 모든 장비 압수."
 
 137. NANDA: Tio...
      난다: 아저씨……
@@ -456,8 +456,8 @@
 143. AGENTE SÍLVIA: A delegada Débora não está mais no caso. Nem em Brasília.
      실비아 요원: 데보라 수사관은 이제 이 사건에 없어요. 브라질리아에도 없고요.
 
-144. HENRIQUE: Então quem? Como vocês chegaram aqui em seis horas?
-     엔히키: 그럼 누가요? 여섯 시간 만에 여기 어떻게 왔어요?
+144. HENRIQUE: Então quem? Como vocês chegaram aqui em dois dias?
+     엔히키: 그럼 누가요? 이틀 만에 여기 어떻게 왔어요?
 
 145. AGENTE MORAIS: Denúncia anônima. Veio com endereço, andar e horário.
      모라이스 요원: 익명 제보. 주소, 층, 시간까지 다 왔어요.
@@ -481,4 +481,4 @@
 
 ## 다음 화 예고
 
-3부 8화 — «Washington, por telefone» — 미국에서 제재 로비를 벌이는 브라질 정치인의 측근이 Henrique에게 국제전화를 건다. 「그 해커 아가씨, 금방 나올 수도 있어요.」 같은 시각 Ponto Cego 편집실에서는 Luísa가 「미국 파일 속 파롤 서명」 기사의 발행 버튼 앞에 앉는다.
+3부 8화 — «Washington, por telefone» — 미국에서 제재 로비를 벌이는 브라질 정치인의 측근이 Henrique에게 국제전화를 건다. 「그 해커 아가씨, 금방 나올 수도 있어요.」 그날 오후 Ponto Cego 편집실에서는 Luísa가 「미국 파일 속 파롤 서명」 기사의 발행 버튼 앞에 앉는다.

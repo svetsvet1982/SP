@@ -9,7 +9,7 @@
 > - 반영 현안: P9 (COP30 · 탄소배출권 · REDD+), P8 배경(불법 금광 · 토지 강탈)
 > - 난이도: B2+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 22단어 이내(낭독 예외 2회: 41·130번 턴).
-> - 문법 초점: 과거 반사실(se tivesse…, teria…) · 대과거(tinha morrido, nunca tinha existido) · 관계사 cujo/onde · 접속법 현재·미래(antes que, se for, quando tiver) · 조건법(seria, chamaria)
+> - 문법 초점: 과거 반사실(se tivesse…, teria…) · 대과거(tinha morrido, nunca tinha existido) · 관계사 cujo/onde · 접속법 현재·미래(antes que, se não for, quando eu já tiver mostrado) · 조건법(seria, chamaria)
 > - 핵심 어휘: garimpo/garimpeiro, grilagem/grileiro, crédito de carbono, ribeirinho, igarapé, desmatamento, terra indígena, demarcação, cartório, mercúrio, balsa · 복습(이전 부): escuta, araponga, inquérito
 > - 이번 화의 복선 설치: 청년대표단 프레-COP 행사를 후원한 「잎사귀 로고의 연구소」(→3화·7화 Instituto Floresta Viva) · Iraci의 「grilo」 설명(→3화) · Jandira의 「Vamos ver.」(→4화 신뢰) · 미행하는 은색 Corolla(→2화)
 > - 복선 회수: 2부 12화 「Araponga de Faria Lima」 보도의 여파 · 3부 10화 Tatu의 죽음(Bia의 질문) · 1부 1화 「Ficou quieto. Isso é um sim.」의 변주 · 「Quem paga」 변주(74번 턴)

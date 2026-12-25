@@ -214,7 +214,7 @@
     비아: 아빠. 우리 반 애들 다 골벳 알아. 카이우는 거기서 다 날렸어.
 
 64. MARCELA: Perdeu o quê? Ele tem dezessete anos. Quem deixaria um menor apostar?
-    마르셀라: 뭘 잃어? 걔 열일곱 살이잖아. 누가 미성년자한테 베팅을 시켜?
+    마르셀라: 뭘 잃어? 걔 열일곱 살이잖아. 누가 미성년자가 베팅하게 내버려 둬?
 
 65. BIA: Usou o CPF do avô. Quatro mil reais. Por causa daquele influencer que vendia «renda extra».
     비아: 할아버지 주민번호 썼대. 4천 헤알. '부수입' 팔던 그 인플루언서 때문에.
@@ -291,7 +291,7 @@
     마르셀라: 케이코 여사님이 나 밥은 잘 먹냐고 물으셨어. 7년 만에.
 
 89. HENRIQUE: Ela sempre gostou mais de você do que de mim, mesmo depois do divórcio.
-    엔히키: 어머니는 이혼하고 나서도 늘 나보다 당신을 더 좋아했어.
+    엔히키: 어머니는 이혼하고 나서도 늘 나보다 당신을 더 좋아하셨어.
 
 90. MARCELA: É por isso que eu não consigo dormir.
     마르셀라: 그래서 잠을 못 자겠어.
@@ -357,7 +357,7 @@
      마르셀라: 스토리는 올리시잖아. 비아가 말해 줬어.
 
 111. HENRIQUE: Story sim. Contrato com associação fantasma, não. Nem que quisesse.
-     엔히키: 스토리는 올리지. 유령 협회랑 계약은 못 해. 하고 싶어도.
+     엔히키: 스토리는 올리시지. 유령 협회랑 계약은 못 하셔. 하고 싶으셔도.
 
 112. MARCELA: Quando eu vi esse nome, eu fechei o computador e fiquei uma hora olhando a parede.
      마르셀라: 그 이름을 봤을 때 노트북을 닫고 한 시간 동안 벽만 봤어.

@@ -9,7 +9,7 @@
 > - 반영 현안: P7(희토류 정보전) · P6(미·중 사이 정보 매매) · P1(Farol 2번 서버의 「행정 이관」)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 20단어 이내(낭독 턴은 30단어 이내, 예외 3회: 33·98·117번 턴).
-> - 문법 초점: imperfeito do subjuntivo (como se tivesse visto, se o Tatu estivesse aqui, sem que soubessem) · caso + 접속법 현재 (caso te prendam) · condicional (viria, ficariam, seria, perceberia) · 반사실 (se eu pudesse ter evitado, preferia que você tivesse sabido) · embora / quer queira, quer não · 관계절 (que seja invisível, onde trabalha)
+> - 문법 초점: imperfeito do subjuntivo (como se tivesse visto, se o Tatu estivesse aqui, sem que eles soubessem) · caso + 접속법 현재 (caso te prendam) · condicional (viria, ficariam, seria, perceberia) · 반사실 (se eu pudesse ter evitado, preferia que você tivesse sabido) · embora / quer queira, quer não · 관계절 (que seja invisível, onde trabalha)
 > - 핵심 어휘: contrainteligência, agente duplo, embaixada, chanceler, jazida, terras raras, retaliação, sanção, soberania, Itamaraty (재활용: mandado, metadado, queimar)
 > - 이번 화의 복선 회수/설치: **F6 회수** Jack 명함 뒷면 숫자 7 = 「일곱 번째 연락선(Linha Sete)」 — 미 대사관의 비공식 브라질 채널 · **F7 재회수** Lin이 오키나와 할머니를 다시 언급(「Nuchi du takara」 → 5부 6화) · 가짜 보고서 두 벌(카나리아 함정 — 3부 3화 「두 대의 트럭」, 7화 「두 개의 거짓말」의 완성) · 「Quem paga a conta?」 · 「O. L. Vaz」 서명(3부 4화 회수 → 4부) · Otávio의 휴전 제안(→ 3부 12화 장례식)
 
@@ -29,13 +29,13 @@
     마르셀라: 판사가 창피해한 거야. 범죄보다 먼저 들어온 신고라니, 난 처음 봤어.
 
 04. NANDA: Cadê o tio? Ele disse que viria me buscar assim que eu saísse.
-    난다: 아저씨은요? 내가 나오자마자 데리러 온다고 했는데.
+    난다: 아저씨는요? 내가 나오자마자 데리러 온다고 했는데.
 
 05. MARCELA: O Henrique está em Brasília, Fernanda.
     마르셀라: 엔히키는 브라질리아에 있어, 페르난다.
 
 06. NANDA: Ainda? O julgamento foi anteontem. Por que ele e o Tatu ficariam lá tanto tempo?
-    난다: 아직도요? 재판은 그저께였잖아요. 아저씨이랑 타투가 왜 그렇게 오래 남아 있겠어요?
+    난다: 아직도요? 재판은 그저께였잖아요. 아저씨랑 타투가 왜 그렇게 오래 남아 있겠어요?
 
 07. MARCELA: ...
     마르셀라: ……
@@ -115,7 +115,7 @@
     엔히키: 세하 도우라다 광상의 가짜 보고서. 희토류 숫자 두 개를 다르게.
 
 32. NANDA: Versão A pro gringo. Versão B pra chinesa. Lê o que cê escreveu.
-    난다: A 버전은 미국 놈, B 버전은 중국 여자. 아저씨이 쓴 거 읽어 봐.
+    난다: A 버전은 미국 놈, B 버전은 중국 여자. 아저씨가 쓴 거 읽어 봐.
 
 33. HENRIQUE: (lendo) "Versão A: teor de dois vírgula um por cento. Disprósio concentrado no Lote Norte, junto à barragem. Amostras coletadas em junho."
     엔히키: (낭독) "A 버전: 함량 2.1퍼센트. 디스프로슘은 댐 옆 북쪽 구획에 집중. 6월 채취 시료."
@@ -260,7 +260,7 @@
 79. LIN: Sei. Por isso eu atendi no primeiro toque, embora estivesse em reunião.
     린: 알아요. 그래서 회의 중이었는데도 첫 신호에 받았죠.
 
-80. HENRIQUE: Eu menti pra senhora. Os americanos não compraram nada naquele dia, nem no parque.
+80. HENRIQUE: Eu menti pra senhora. Os americanos não compraram nada naquele dia no parque.
     엔히키: 거짓말했어요. 미국인들은 그날 공원에서 아무것도 안 샀어요.
 
 81. LIN: Eu sei. Eu verifiquei, mais discretamente que o senhor Halvorsen faria.
@@ -409,7 +409,7 @@
      엔히키: 오타비우 라세르다 바스. 카나리아 함정을 나한테 가르친 내 스승.
 
 128. NANDA: Então ele saberia que cê fez isso, desde o começo.
-     난다: 그럼 아저씨이 이거 한 걸 그 사람은 처음부터 알았겠네.
+     난다: 그럼 아저씨가 이거 한 걸 그 사람은 처음부터 알았겠네.
 
 129. HENRIQUE: Sabe desde o primeiro relatório, porque professor reconhece a letra do aluno.
      엔히키: 첫 보고서 때부터 알고 있어. 스승은 제자 글씨를 알아보니까.

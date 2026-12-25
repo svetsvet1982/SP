@@ -9,8 +9,8 @@
 > - 반영 현안: P2(쿠데타 모의 장성들의 STF 재판) · P6(재판을 둘러싼 국제 압력)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 20단어 이내(낭독 턴은 30단어 이내, 예외 3회: 41·86·118번 턴 — 법정 판결 낭독 음성).
-> - 문법 초점: imperfeito do subjuntivo (se eu fosse eles, se tivessem avisado, nem que paguem, pra que pareça) · condicional (escolheria, inventaria, chegaria gritando) · 과거 반사실 (se ele tivesse usado o velho, estaria vivo) · futuro do subjuntivo (assim que terminar, quem estiver embaixo) · caso/por mais que
-> - 핵심 어휘: relator, golpe/golpista (재활용: araponga, alvo, fonte)
+> - 문법 초점: imperfeito/mais-que-perfeito do subjuntivo (se eu fosse eles, se tivessem avisado) · presente do subjuntivo (nem que paguem, pra que pareça) · condicional (escolheria, inventaria, chegaria gritando) · 과거 반사실 (se ele tivesse usado o velho, estaria vivo) · futuro do subjuntivo (assim que o voto terminar, quem estiver embaixo) · caso/por mais que
+> - 핵심 어휘: relator, golpe/golpista (재활용: araponga, alvo)
 > - 이번 화의 복선: Plano Bandeira 실행(3부 6화 명단 회수) · Henrique의 계단 세기(옥상까지 「Cento e doze degraus」) · Tatu의 아날로그 군용 무전기 「a velha senhora」(→ 3부 10화 병실, 4부 11화) · Ivan의 한 단어 「Agora.」(1부 12화 「Ainda não.」의 짝) · Diego가 말한 「o homem do Planalto」(→ 3부 11화 Otávio)
 
 ---
@@ -70,7 +70,7 @@
     로레나 대위: 출입증이 없으시네요. 여기 어떻게 들어왔어요?
 
 17. HENRIQUE: Pela porta, com um recado do gabinete do ministro Rui. Ele pediu que eu viesse.
-    엔히키: 문으로요. 후이 판사 집무실 전갈을 갖고요. 판사님이 저더러 와 달라고 하셨어요.
+    엔히키: 문으로요. 후이 판사 집무실 전갈을 갖고요. 대법관님이 저더러 와 달라고 하셨어요.
 
 18. CAPITÃ LORENA: O gabinete não me avisou nada. Se tivessem avisado, o senhor teria credencial.
     로레나 대위: 집무실에선 아무 연락 없었는데요. 연락했다면 출입증이 있으셨겠죠.
@@ -133,7 +133,7 @@
     로레나 대위: 당신이 알 바 아니에요.
 
 38. HENRIQUE: Então não ignora. É só o que eu peço: que a senhora atrase a saída do ministro.
-    엔히키: 그럼 무시하지 마세요. 부탁은 그것뿐이에요. 판사님 퇴장을 늦춰 주세요.
+    엔히키: 그럼 무시하지 마세요. 부탁은 그것뿐이에요. 대법관님 퇴장을 늦춰 주세요.
 
 39. CAPITÃ LORENA: Atrasar o relator, no dia do julgamento do século? Com que motivo?
     로레나 대위: 세기의 재판일에 주심을 늦추라고요? 무슨 이유로요?
@@ -222,7 +222,7 @@
     엔히키: 대위님, 재밍이 그들의 신호예요. 판결문이 끝나자마자 몇 분 안에 드론이 떠요.
 
 67. CAPITÃ LORENA: O ministro ainda está lendo. Se for preciso, eu consigo segurar a sessão.
-    로레나 대위: 판사님은 아직 낭독 중이에요. 필요하면 재판 진행은 붙잡아 둘 수 있어요.
+    로레나 대위: 대법관님은 아직 낭독 중이에요. 필요하면 재판 진행은 붙잡아 둘 수 있어요.
 
 68. HENRIQUE: Segura. E põe gente nos telhados do lado sul.
     엔히키: 붙잡으세요. 그리고 남쪽 지붕에 사람 배치하세요.
@@ -242,8 +242,8 @@
 73. HENRIQUE: Eu não dirijo em Brasília. Aqui não tem esquina, como se a cidade tivesse sido feita pra avião.
     엔히키: 난 브라질리아에선 운전 안 해. 비행기용으로 만든 도시처럼 여긴 모퉁이가 없잖아.
 
-74. TATU: Hoje tem. Eixo Monumental, sentido sul. Devagar.
-    타투: 오늘은 있어요. 에이슈 모누멘타우, 남쪽 방향. 천천히.
+74. TATU: Hoje tem. Eixo Monumental, sentido Rodoviária. Devagar.
+    타투: 오늘은 있어요. 에이슈 모누멘타우, 버스터미널 방향. 천천히.
 
 75. HENRIQUE: Você aprendeu isso no Exército?
     엔히키: 이거 군대에서 배웠어?
@@ -289,8 +289,8 @@
 88. HENRIQUE: Quarenta degraus. Quarenta e um. Quantos andares?
     엔히키: 계단 마흔. 마흔하나. 몇 층이야?
 
-89. TATU: Catorze. Sem elevador. Eu tenho cinquenta e oito anos, chefe.
-    타투: 14층이요. 엘리베이터 없어요. 저 쉰여덟이에요, 대장.
+89. TATU: Sete. Sem elevador. Eu tenho cinquenta e oito anos, chefe.
+    타투: 7층이요. 엘리베이터 없어요. 저 쉰여덟이에요, 대장.
 
 90. HENRIQUE: E eu quarenta e seis. A gente divide a dor.
     엔히키: 난 마흔여섯이야. 고통은 나눠 갖자.
@@ -371,7 +371,7 @@
      엔히키: 조용해졌네. 알고 있었구나. 아니면 적어도 의심했거나.
 
 116. DIEGO: Eu tenho uma filha de dois anos, e eles têm o endereço dela. Se eu recusasse...
-     디에구: 두 살짜리 딸이 있는데, 그 사람들이 딸 주소를 알아요. 제가 거절했다면……
+     디에구: 두 살짜리 딸이 있는데, 그 사람들이 딸 주소를 알아요. 제가 거절하면……
 
 117. TATU: Escuta, Diego. Soldado do Sexto não mata juiz na frente de criança, nem que paguem o dobro.
      타투: 들어, 디에구. 6대대 병사는 두 배를 준다 해도 애들 앞에서 판사를 안 죽여.
@@ -380,7 +380,7 @@
      재판부 재판장: (음성) "결과를 선고합니다. 다수 의견으로 유죄. 이상으로 재판을 마칩니다. 재판관들이 퇴장합니다. 기자단은 주 경사로에서 대기합니다."
 
 119. HENRIQUE: A sessão acabou. Ele vai sair. Diego, pousa os três. Agora.
-     엔히키: 재판 끝났다. 판사님 나온다. 디에구, 세 대 다 착륙시켜. 지금.
+     엔히키: 재판 끝났다. 대법관님 나온다. 디에구, 세 대 다 착륙시켜. 지금.
 
 120. DIEGO: Se eu pousar, eles ficam sabendo. Minha filha...
      디에구: 착륙시키면 그 사람들이 알게 돼요. 우리 딸이……
@@ -403,7 +403,7 @@
 ### 마무리 — 건물 앞 인도, 오후 12시 40분
 
 126. CAPITÃ LORENA: Henrique! Três drones no chão. O ministro está no carro. Seguro.
-     로레나 대위: 엔히키! 드론 세 대 추락. 판사님 차에 타셨어요. 안전해요.
+     로레나 대위: 엔히키! 드론 세 대 추락. 대법관님 차에 타셨어요. 안전해요.
 
 127. HENRIQUE: E o número três?
      엔히키: 3번은요?

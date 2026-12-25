@@ -4,13 +4,13 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 1화 · 서사 기능: 잠입 시작 · 새 적대자 등장
-> - 배경: 2025년 5월 · 상파울루 Mooca, 대형마트 지하주차장(아침 7시) → Itaim Bibi, Sesmaria Capital 32층(오전 9시 40분) → Vitória의 사무실(오전 10시) → Avenida Brigadeiro Faria Lima 거리
+> - 배경: 2025년 5월 · 상파울루 Mooca, 대형마트 지하주차장(아침 7시) → Itaim Bibi, Sesmaria Capital 32층(오전 9시 40분) → Vitória의 사무실(오전 10시 10분) → Avenida Brigadeiro Faria Lima 거리
 > - 등장인물: Débora, Henrique, Bruno(Sesmaria Capital COO, 가상), Vitória, Augusto(전화)
 > - 반영 현안: P5 (조직범죄의 핀테크 침투 — Faria Lima) 도입 · 1부 STF 증언의 여파
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내(낭독 예외 없음 — 150번 턴의 파일명은 15단어 이내 단문). 낭독 턴은 30단어 이내.
 > - 문법 초점: 현재·미래 접속법(se você entrar, assim que, enquanto eu não mandar), 조건법(seria, faria, perguntaria), 양보·조건 접속사(por mais que, mesmo que, a não ser que, custe o que custar), 관계사 cujo
-> - 핵심 어휘: compliance, delação premiada, doleiro, offshore, laranja, lavagem, empresa de fachada (+ 1부: rastrear, mandado, dossiê, inquérito)
+> - 핵심 어휘: compliance, delação premiada, doleiro, offshore, laranja, lavagem, empresa de fachada (+ 1부: rastrear, dossiê, inquérito)
 > - 이번 화의 복선 설치: Débora의 「잠입 규칙 12조」와 플립폰(→2부 9화 Marcela 체포 시 「Regra cinco」 파기) · Vitória가 Henrique의 입버릇 「Quem paga a conta?」를 이미 안다(「Uma pessoa que gosta muito de você」 → Otávio, 2부 7화) · Vitória의 「Isso é um sim」(Otávio 화법의 계승) · 「Mulheres que trabalham com tesoura」(F2 Dona Keiko의 재봉가위 암시) · 직함 「Head de Integridade」(→2부 12화 「Araponga de Faria Lima」)
 > - 이번 화의 복선 회수: 1부 12화 「Sesmaria Capital」 채용 제안 메일 · 1부 1화 「quarenta milhões」 세탁소 · 1부 1화 Paula Rezende = Otávio의 대녀
 
@@ -24,7 +24,7 @@
     데보라: 타요. 빨리.
 
 02. HENRIQUE: Bom dia pra você também, delegada.
-    엔히키: 네, 좋은 아침이에요. 수사관님도요.
+    엔히키: 네, 저도 반가워요, 수사관님.
 
 03. DÉBORA: Te seguiram até aqui?
     데보라: 여기까지 미행 붙었어요?
@@ -428,7 +428,7 @@
      엔히키: "헤드." 우리 엄마는 병 이름인 줄 알겠네요.
 
 134. VITÓRIA: Sua mãe é a Dona Keiko, né? Costureira do Bom Retiro.
-     비토리아: 어머님이 케이코 여사님이죠? 봉헤치루의 재봉사.
+     비토리아: 어머님이 도나 케이코시죠? 봉헤치루의 재봉사.
 
 135. HENRIQUE: Deixa a minha mãe fora disso.
      엔히키: 우리 어머니는 빼요.
@@ -476,7 +476,7 @@
      데보라: 열어요. 파일 이름 읽어 봐요.
 
 150. HENRIQUE: "PagLivre: limpeza reputacional."
-     엔히키: "팍리브리: 평판 세탁."
+     엔히키: "파그리브리: 평판 세탁."
 
 ---
 

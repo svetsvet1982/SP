@@ -9,8 +9,8 @@
 > - 반영 현안: P6(제재·관세 — 강대국의 「덮기」) · P7(희토류 정보의 수출) · P9 예고(COP30 탄소배출권)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 20단어 이내(낭독 턴은 30단어 이내, 예외 3회: 80·141·144번 턴 — 기사 리드, TV 뉴스, Vitória의 발표 영상).
-> - 문법 초점: imperfeito do subjuntivo (preferi que você a ouvisse, nem se viesse, se ela fosse americana, antes que eu odiasse) · condicional (compraria, seria condecorada, derrubaria) · 과거 반사실 (se eu tivesse vendido, não estaria aqui; se não fosse ele) · conforme lhe convier / desde que / até que + 접속법
-> - 핵심 어휘: sanção, soberania, embaixada, Itamaraty, terras raras, tarifa, acórdão, liminar, relator, retaliação, jazida (재활용: dossiê, rastro)
+> - 문법 초점: imperfeito do subjuntivo (preferi que você a ouvisse, nem se ela viesse, se ela fosse americana, antes que eu odiasse) · condicional (compraria, seria condecorada, derrubaria) · 과거 반사실 (se eu tivesse vendido, não estaria aqui; se não fosse ele) · conforme lhe convier / desde que / até que + 접속법
+> - 핵심 어휘: sanção, soberania, embaixada, Itamaraty, terras raras, tarifa, acórdão, liminar, relator, jazida (재활용: dossiê, rastro)
 > - 이번 화의 복선 회수/설치: Otávio의 휴전(3부 11화 회수 → 4부에서 파기) · JACK 「Meu governo não compra verdade. Compra utilidade.」 · 「Quem paga a conta?」(3부 마지막 사용) · Tatu의 음성메시지(3부 10화 회수 — Jéssica가 듣는다) · Rui 판사의 액자 속 10헤알 · **F9를 향한 다리**: 「Floresta Viva」 발표(→ 4부) · Bia의 COP30 청년대표단 선발(→ 4부 1화)
 
 ---
@@ -23,7 +23,7 @@
     엔히키: 휴전이라.
 
 02. OTÁVIO: Até o enterro. Ninguém toca em ninguém, nem você em mim, por mais que tenha vontade.
-    오타비우: 장례 때까지. 아무도 아무를 건드리지 않네. 자네가 아무리 원해도, 자네도 나를.
+    오타비우: 장례 때까지. 아무도 아무를 건드리지 않네. 자네도 나를. 아무리 그러고 싶더라도.
 
 03. HENRIQUE: E o Ivan? Ele também assina essa trégua?
     엔히키: 이반은요? 그자도 이 휴전에 서명합니까?
@@ -76,7 +76,7 @@
     잭: 비꼬시네요, 좋은 신호예요. 주무시긴 했어요?
 
 19. HENRIQUE: Duas horas. Trouxe uma coisa que eu gostaria que o senhor lesse com calma.
-    엔히키: 두 시간. 천천히 읽어 줬으면 하는 걸 가져왔어요.
+    엔히키: 두 시간. 천천히 읽어 보셨으면 하는 걸 가져왔어요.
 
 20. JACK: O relatório do canário. Eu só entendi depois, e o meu analista riu de mim.
     잭: 카나리아 보고서. 저는 나중에야 알았고, 우리 분석관이 날 비웃더군요.
@@ -290,7 +290,7 @@
     제시카: 6년을 말도 안 했는데, 이제 다들 유감이래요. 전엔 아무도 그러지 않았는데.
 
 89. HENRIQUE: Ele deixou uma mensagem pra você na noite do hospital, como se soubesse.
-    엔히키: 알았다는 듯이, 병원에서의 그 밤에 당신한테 메시지를 남겼어요.
+    엔히키: 병원에서 보낸 그 밤에, 알기라도 한 듯이 제시카 씨한테 메시지를 남겼어요.
 
 90. JÉSSICA: Eu vi. Não tive coragem de ouvir, sozinha.
     제시카: 봤어요. 혼자서는 들을 용기가 안 났어요.
@@ -320,7 +320,7 @@
     제시카: 술 마셨어요, 알아요? 그래서 아빠를 미워하게 되기 전에 떠났어요.
 
 99. HENRIQUE: Sabia. Ele disse que você tinha razão. Foi uma das últimas coisas que ele disse.
-    엔히키: 알아요. 당신 말이 맞았다고 했어요. 그게 그 친구 마지막 말 중 하나였어요.
+    엔히키: 알아요. 제시카 씨 말이 맞았다고 했어요. 그게 그 친구 마지막 말 중 하나였어요.
 
 100. JÉSSICA: Ele disse isso? Com essas palavras?
      제시카: 그렇게 말했어요? 그 말 그대로?
@@ -365,7 +365,7 @@
      엔히키: 더 빚졌죠. 근데 그걸로 충분하다는 듯 10헤알만 받겠다고 한 거예요.
 
 114. NANDA: Tio. Ali, no portão. A coroa de flores grande.
-     난다: 아저씨. 저기, 정문에. 커다란 조화.
+     난다: 아저씨. 저기, 정문에. 커다란 근조 화환.
 
 115. HENRIQUE: De quem?
      엔히키: 누가 보낸 거야?
@@ -433,7 +433,7 @@
      엔히키: 수출 목록. 브라질이 창고라도 되는 양 세스마리아가 밖에 판 모든 것.
 
 136. NANDA: Juiz, jornalista, jazida, a avó de Okinawa. Tudo com preço.
-     난다: 판사, 기자, 광맥, 오키나와 할머니. 전부 가격표가 붙었어.
+     난다: 판사, 기자, 광상, 오키나와 할머니. 전부 가격표가 붙었어.
 
 137. HENRIQUE: E o produto principal ainda não entrou na lista, embora já tenha preço.
      엔히키: 그리고 주력 상품은 가격은 이미 붙었는데, 아직 목록에 안 올랐지.

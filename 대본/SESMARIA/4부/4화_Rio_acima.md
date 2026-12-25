@@ -9,7 +9,7 @@
 > - 반영 현안: P8 (불법 금광 준설선 · 경계 표지 이동을 통한 토지 강탈), P9 (탄소 프로젝트의 「출입 금지」 표지판)
 > - 난이도: B2+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 22단어 이내(낭독 예외 1회: 87번 턴).
-> - 문법 초점: 과거 반사실(se ela tivesse ficado…, teria…; devia ter chegado) · 대과거(tinham feito, tinha saído) · 관계사 cujo/onde/aonde · 접속법 현재·과거(antes que, sem que, como se, mesmo que) · 조건법(seria, saberia)
+> - 문법 초점: 과거 반사실(se ela tivesse ficado…, teria…; devia ter chegado) · 대과거(tinham feito, tinha saído) · 관계사 onde/aonde · 접속법 현재·과거(antes que, sem que, como se, mesmo que) · 조건법(seria, contaria)
 > - 핵심 어휘: garimpo/garimpeiro, grilagem/grileiro, crédito de carbono, ribeirinho, igarapé, terra indígena, demarcação, cartório, mercúrio, cúpula, balsa · 복습(이전 부): escuta
 > - 언어 포인트: 파라 강변 말투(égua, tu + 2인칭 동사 활용 「tu vieste」「tu conheceste」), 환경·지역 어휘(draga, balsa, igarapé, castanhal, marco, voadeira, andiroba)
 > - 이번 화의 복선 설치: Henrique의 반쯤 된 고백 「Eu também já desenhei um mapa por cima da vida dos outros.」(→5부 Farol 프로토콜 고백) · 살아 있는 증인 Bira(→5화 이후 PF 진술) · Jandira가 COP에 가져갈 「진짜 지도」(→12화 연설) · 「Pescador não anda de farol apagado.」(Farol의 말장난)
@@ -134,14 +134,14 @@
 37. JANDIRA: Hectare?
     잔지라: 헥타르?
 
-38. HENRIQUE: O processo da Funai fala em cento e oitenta mil hectares de terra indígena.
-    엔히키: 국립원주민재단 서류엔 원주민 땅이 18만 헥타르라고 돼 있어요.
+38. HENRIQUE: O processo da Funai fala em seiscentos mil hectares de terra indígena.
+    엔히키: 국립원주민재단 서류엔 원주민 땅이 60만 헥타르라고 돼 있어요.
 
 39. JANDIRA: Vocês contam a terra em hectare. A gente conta em avós.
     잔지라: 당신들은 땅을 헥타르로 세죠. 우리는 할머니들로 세죠.
 
 40. HENRIQUE: Em avós? Como assim?
-    엔히키: 조상으로요? 무슨 뜻이죠?
+    엔히키: 할머니들로요? 무슨 뜻이죠?
 
 41. JANDIRA: Aquela praia é da minha bisavó. Ela nasceu ali e morreu ali, sem nunca ter saído.
     잔지라: 저 모래톱은 우리 증조할머니 거예요. 거기서 태어나 거기서 돌아가셨죠. 한 번도 떠나지 않고.

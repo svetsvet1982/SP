@@ -9,10 +9,10 @@
 > - 반영 현안: P5 (조직범죄의 연료 유통 침투 — 불량 연료·현금 주유소·핀테크·투자펀드를 통한 세탁)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내(낭독 예외 없음). 낭독 턴은 30단어 이내.
-> - 문법 초점: 미래 접속법(se eles me revistarem, se der ruim, enquanto estiver, assim que abrir), 반과거 접속법 + 조건법(se a polícia quisesse vir, viria; se eu não cuidasse, quem cuidaria), 대과거(já tinha sido pago), 관계사 cujo
+> - 문법 초점: 미래 접속법(se eles me revistarem, se der ruim, enquanto o senhor estiver, assim que ele abrir), 반과거 접속법 + 조건법(se a polícia quisesse vir, viria; se eu não cuidasse disso, quem cuidaria), 대과거(já tinha sido pago), 관계사 cujo
 > - 핵심 어휘: caixa dois, propina, offshore, lavagem, operador, sonegação, delação premiada (+ 1부: escuta, vazamento)
 > - 이번 화의 핵심 어휘(조직 은어): irmão(조직원), a família, sintonia financeira(재무 라인), disciplina(규율·처형 담당), salve(지시·전갈), metanol, fundo(펀드)·cota(지분)·CVM
-> - 이번 화의 복선 설치: 「O preço de verdade foi pago em 2019」(→Sesmaria Capital 설립 연도, 2부 7화) · 「Ela adora jantar」(→2부 7화 「Jantar no Itaim」) · Irmandade의 180개 주유소를 펀드로 「매입」하는 구조(→2부 11화 「Combustão」) · Clayton 「Quem senta nessa mesa, é da família. Pra sempre.」 · Ivan은 Henrique를 「모른다」고 답한다 — 그가 Henrique의 위장을 지켜 준 이유(→2부 후반)
+> - 이번 화의 복선 설치: 「O preço de verdade já tinha sido pago em 2019」(→Sesmaria Capital 설립 연도, 2부 7화) · 「Ela adora um jantar」(→2부 7화 「Jantar no Itaim」) · Irmandade의 180개 주유소를 펀드로 「매입」하는 구조(→2부 11화 「Combustão」) · Clayton 「Quem senta nessa mesa é da família pra sempre」 · Ivan은 Henrique를 「모른다」고 답한다 — 그가 Henrique의 위장을 지켜 준 이유(→2부 후반)
 > - 이번 화의 복선 회수: 2부 2화 Magrão과 이타페세리카 도로의 주유소 · 2부 3화 Gerson의 실종(「Assunto encerrado」)과 목소리가 부른 「Sakamoto」 · 1부 9화 불탄 Tatu의 택시 · 1부 12화 Ivan · 계단 세기 · Tatu의 「Positivo」
 
 ---
@@ -325,7 +325,7 @@
     엔히키: 나머지라뇨? 중고 택시 타고 왔어요. 경찰이 오려고 했으면 좀 더 폼 나게 왔겠죠.
 
 100. CLAYTON: Terceira pergunta. Qual é a taxa da PagLivre por transação?
-     클레이통: 세 번째 질문. 팍리브리 거래 수수료가 몇이지?
+     클레이통: 세 번째 질문. 파그리브리 거래 수수료가 몇이지?
 
 101. HENRIQUE: Zero vírgula oito. Mas taxa é assunto do Lourenço; se você quiser negociar, liga pra ele.
      엔히키: 0.8퍼센트. 근데 수수료는 로렌수 소관이에요. 흥정하고 싶으면 그 사람한테 전화해요.
@@ -345,8 +345,8 @@
 106. BIEL: Demorou. É mentira chegando.
      비에우: 늦네. 거짓말 오는 중이야.
 
-107. HENRIQUE: Porque a associação de vocês vaza, Clayton. Tinha sessenta velhos na calçada quando eu cheguei.
-     엔히키: 당신네 협회가 새니까요, 클레이통. 내가 갔을 때 노인 예순 명이 인도에 서 있었어요.
+107. HENRIQUE: Porque a associação de vocês vaza, Clayton. Juntaram sessenta velhos na calçada enquanto eu estava lá.
+     엔히키: 당신네 협회가 새니까요, 클레이통. 내가 거기 있는 동안 노인 예순 명이 인도에 모였어요.
 
 108. CLAYTON: Sessenta?
      클레이통: 예순 명?
@@ -483,4 +483,4 @@
 
 ## 다음 화 예고
 
-2부 5화 — «Emenda Pix» — 돈의 일부가 마라냥의 인구 9천 명 소도시 São Lázaro do Itapecuru로 흘러간다. 의원 예산으로 「완공」된 시립병원 자리에는 풀밭과 경비원 한 명뿐. 시장은 「toma lá dá cá」를 웃으며 설명하고, 브라질리아의 로비스트는 전화 너머로 예산의 진짜 주인을 흘린다.
+2부 5화 — «Emenda Pix» — 돈의 일부가 마라냥의 인구 9천 명 소도시 São Lázaro do Itapecuru로 흘러간다. 의원 예산으로 「완공」된 시립병원 자리에는 풀밭과 경비원 한 명뿐. 시장은 「toma lá dá cá」라는 말에 손사래를 치며 「우정」이라고 웃어넘기고, 브라질리아의 로비스트는 전화 너머로 예산의 진짜 주인을 흘린다.

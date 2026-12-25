@@ -44,7 +44,7 @@
     텔마: 서사가 끝나면 기술 보고서는 누가 설명하죠?
 
 09. RAMOS: A senhora. Daqui a um ano e pouco. Depois da eleição.
-    하무스: 당신이요. 1년쯤 뒤에. 선거 끝나고.
+    하무스: 당신이요. 1년 남짓 뒤에. 선거 끝나고.
 
 10. OTÁVIO: Calma, os dois. Hoje a tarifa entra em vigor, e o país está com medo de uma retaliação maior.
     오타비우: 진정들 하게. 오늘 관세가 발효되고, 나라는 더 큰 보복을 두려워하고 있어.
@@ -82,13 +82,13 @@
     오타비우: 아직도 세는군. 계단이 도망이라도 갈 것처럼. 앉게, 엔히키. 짧게 하지.
 
 21. HENRIQUE: O senhor nunca foi breve.
-    엔히키: 국장님은 한 번도 짧으셨던 적이 없죠.
+    엔히키: 국장님이 짧게 끝내신 적은 한 번도 없죠.
 
 22. OTÁVIO: Hoje eu sou. Você almoçou com um americano no Shopping Eldorado, como se ninguém fosse notar.
     오타비우: 오늘은 짧게 하지. 자넨 엘도라두 쇼핑몰에서 미국인과 점심을 먹었어. 아무도 모를 거라는 듯이.
 
-23. HENRIQUE: E jantei com ele numa ponte. O senhor também sabe disso?
-    엔히키: 다리 위에서 저녁도 먹었죠. 그것도 아세요?
+23. HENRIQUE: E conversei com ele no carro dele, em cima de uma ponte. O senhor também sabe disso?
+    엔히키: 다리 위에서 그 사람 차를 타고 얘기도 나눴죠. 그것도 아세요?
 
 24. OTÁVIO: Sei. E sei que ele te ofereceu dinheiro, o que eu já esperava que fizesse.
     오타비우: 알지. 그가 자네한테 돈을 제안했다는 것도 알아. 그럴 줄 알았고.
@@ -114,8 +114,8 @@
 31. OTÁVIO: O que eles vão pedir em troca da tarifa. Seria bom que soubéssemos antes que eles pedissem.
     오타비우: 관세 대가로 뭘 요구할지. 그들이 요구하기 전에 우리가 알면 좋겠지.
 
-32. HENRIQUE: O Itamaraty já sabe. Uma conselheira escreveu uma nota sobre isso, que ninguém quis ler.
-    엔히키: 외무부는 이미 압니다. 한 참사관이 그에 관해 보고서를 썼죠. 아무도 읽으려 하지 않았지만.
+32. HENRIQUE: O Itamaraty já sabe. Uma conselheira escreveu uma nota sobre isso, e pediram que ela ficasse calada.
+    엔히키: 외무부는 이미 압니다. 한 참사관이 그에 관해 메모를 썼는데, 입 다물고 있으라는 말만 들었죠.
 
 33. OTÁVIO: A conselheira Saraiva foi afastada. Ela vê fantasmas, como se cada americano fosse espião.
     오타비우: 사라이바 참사관은 배제됐네. 유령을 보는 사람이야. 미국인은 다 스파이인 것처럼.
@@ -314,7 +314,7 @@
     데보라: 아빈으로요. "보충 기술 감정." 5월에. 아무도 나한테 알려 주지 않고.
 
 97. HENRIQUE: A Abin é investigada no mesmo caso. Isso é devolver a faca ao assassino.
-    엔히키: 아빈은 같은 사건 피의 기관이에요. 살인범한테 칼을 돌려주는 거죠.
+    엔히키: 아빈은 같은 사건으로 수사받는 기관이에요. 살인범한테 칼을 돌려주는 거죠.
 
 98. DÉBORA: Foi o que eu escrevi no relatório, com palavras que eu não repetiria aqui.
     데보라: 내가 보고서에 쓴 게 그거예요. 여기선 반복하지 않을 단어들로.
@@ -361,14 +361,14 @@
 112. DÉBORA: E para os chineses?
      데보라: 중국한테는요?
 
-113. HENRIQUE: Ainda não tenho prova. Só um caminhão e uma senhora que, sabe-se lá como, conhece minha avó.
-     엔히키: 아직 증거는 없어요. 트럭 한 대랑, 어떻게 알았는지 우리 할머니를 아는 여자 하나뿐이에요.
+113. HENRIQUE: Ainda não tenho prova. Só um caminhão e uma senhora que, sabe-se lá como, sabe de onde era minha avó.
+     엔히키: 아직 증거는 없어요. 트럭 한 대랑, 어떻게 알았는지 우리 할머니 고향을 아는 여자 하나뿐이에요.
 
 114. DÉBORA: Isso não é prova. Isso é fofoca de família, que nenhum juiz aceitaria.
      데보라: 그건 증거가 아니에요. 집안 소문이죠. 어떤 판사도 안 받아 줄.
 
 115. HENRIQUE: Então me dá prazo. Quanto tempo você teria, se ninguém te atrapalhasse?
-     엔히키: 그럼 기한을 줘요. 아무도 방해 안 하면 당신은 시간이 얼마나 있어요?
+     엔히키: 그럼 기한을 줘요. 아무도 방해 안 한다면 당신한텐 시간이 얼마나 있겠어요?
 
 116. DÉBORA: Fato, prova, prazo. Você aprendeu.
      데보라: 사실, 증거, 기한. 배웠네요.
@@ -411,7 +411,7 @@
 128. HENRIQUE: O mandado?
      엔히키: 영장은요?
 
-129. DÉBORA: Nem cheguei a pedir. Às seis da manhã chegou um e-mail, antes que eu tivesse tomado café.
+129. DÉBORA: Nem cheguei a pedir. Às seis da manhã chegou um e-mail, antes mesmo que eu tomasse café.
      데보라: 신청도 못 했어요. 아침 여섯 시에 이메일이 왔어요. 커피도 마시기 전에.
 
 130. HENRIQUE: De quem?

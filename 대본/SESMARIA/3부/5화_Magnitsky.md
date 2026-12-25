@@ -112,7 +112,7 @@
     후이: (읽으며) "지정된 개인은 미국인과의 모든 거래가 차단된다. 미국 관할 하의 자산과 계좌는 동결된다."
 
 31. HENRIQUE: "O indivíduo." Nem o seu nome eles se deram ao trabalho de escrever?
-    엔히키: "해당 개인." 이름조차 제대로 쓰는 수고는 안 했단 말입니까?
+    엔히키: "해당 개인." 이름 쓰는 수고조차 안 했단 말입니까?
 
 32. RUI: Escreveram. Com o acento errado. Albuquérque.
     후이: 썼지. 강세 부호를 틀리게. 알부케르키.
@@ -120,8 +120,8 @@
 33. HENRIQUE: E o que o senhor perdeu, na prática, desde que a notificação chegou?
     엔히키: 통지서가 온 뒤로 실제로 뭘 잃으셨습니까?
 
-34. RUI: O cartão. O visto. A conta de e-mail. A assinatura do jornal de Nova York.
-    후이: 카드. 비자. 이메일 계정. 뉴욕 신문 구독.
+34. RUI: O cartão. O visto, que a embaixada cancelou. A conta de e-mail. A assinatura do jornal de Nova York.
+    후이: 카드. 대사관이 취소한 비자. 이메일 계정. 뉴욕 신문 구독.
 
 35. HENRIQUE: O e-mail?
     엔히키: 이메일이요?
@@ -222,13 +222,13 @@
     엔히키: 그래서요?
 
 67. RUI: Faltava prova para a prisão preventiva. Faltava muito, e nenhuma liminar resolveria isso.
-    후이: 예방 구금을 하기엔 증거가 부족했어. 한참 부족했지. 어떤 가처분으로도 해결 안 될 만큼.
+    후이: 구속하기엔 증거가 부족했어. 한참 부족했지. 어떤 가처분으로도 해결 안 될 만큼.
 
 68. HENRIQUE: E de repente não faltava mais.
     엔히키: 그런데 갑자기 부족하지 않게 됐군요.
 
-69. RUI: Chegou um envelope sem remetente, direto no meu gabinete, sem que passasse pelo protocolo.
-    후이: 발신인 없는 봉투가 왔네. 접수처를 거치지 않고 내 집무실로 바로.
+69. RUI: Chegou um envelope sem remetente, pelo correio, aqui em casa, sem que passasse pelo protocolo do tribunal.
+    후이: 발신인 없는 봉투가 우편으로 왔네. 법원 접수처를 거치지 않고, 여기 집으로.
 
 70. HENRIQUE: O que tinha dentro?
     엔히키: 안에 뭐가 있었습니까?
@@ -320,7 +320,7 @@
     엔히키: 무슨 일이 일어나는데요?
 
 99. RUI: Eu não sei. Se soubesse, não precisaria do senhor. Alguma coisa. Um evento.
-    후이: 모르네. 알았다면 자네가 필요 없었겠지. 뭔가가. 어떤 사건이.
+    후이: 모르네. 안다면 자네가 필요 없겠지. 뭔가가. 어떤 사건이.
 
 100. HENRIQUE: O senhor recebeu ameaça?
      엔히키: 협박을 받으셨습니까?
@@ -441,8 +441,8 @@
 138. HENRIQUE: E no meio, quem vende.
      엔히키: 그리고 그 가운데엔 파는 자가 있고요.
 
-139. SOUZA: Ministro, o táxi do senhor Prado chegou. Placa de Ceilândia, caso o senhor queira conferir.
-     소자: 대법관님, 프라두 씨 택시가 왔습니다. 세일란지아 번호판이에요. 확인하시려면요.
+139. SOUZA: Ministro, o táxi do senhor Prado chegou. É de Ceilândia, caso o senhor queira conferir.
+     소자: 대법관님, 프라두 씨 택시가 왔습니다. 세일란지아 택시예요. 확인하시려면요.
 
 140. RUI: Souza, anote a placa. Só por precaução.
      후이: 소자, 번호판 적어 두게. 만일을 위해.

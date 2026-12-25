@@ -77,10 +77,10 @@
     클라리시: 그리고 원하는 건요?
 
 19. PAIVA: Perdão judicial. Ou, no máximo, prisão domiciliar sem tornozeleira, se a senhora preferir.
-    파이바: 사면이요. 정 원하시면 최대한 전자발찌 없는 가택연금.
+    파이바: 형 면제요. 정 원하시면 최대한 전자발찌 없는 가택연금.
 
 20. CLARICE: Perdão judicial para o doleiro do crime organizado? O senhor está brincando comigo.
-    클라리시: 조직범죄의 환치기꾼한테 사면이요? 지금 저랑 장난하시는 거죠.
+    클라리시: 조직범죄의 환치기꾼한테 형 면제요? 지금 저랑 장난하시는 거죠.
 
 21. PAIVA: Meu cliente não brinca. Se brincasse, não estaria aqui. Ele não tem senso de humor.
     파이바: 제 의뢰인은 농담 안 합니다. 농담하는 사람이면 여기 없겠죠. 유머 감각이 없어요.
@@ -112,8 +112,8 @@
 30. LOURENÇO: Comigo, a senhora tem onze políticos. E a primeira página do jornal.
     로렌수: 나랑 함께라면, 정치인 열하나. 그리고 신문 1면.
 
-31. CLARICE: Delação premiada sem prova é fofoca premiada, senhor Lourenço.
-    클라리시: 증거 없는 사법거래는 포상받는 뒷담화예요, 로렌수 씨.
+31. CLARICE: Delação premiada sem corroboração é fofoca premiada, senhor Lourenço.
+    클라리시: 증거로 뒷받침되지 않는 사법거래는 포상받는 뒷담화예요, 로렌수 씨.
 
 32. LOURENÇO: Eu não tenho prova. Eu tenho extrato. É melhor.
     로렌수: 난 증거는 없어요. 거래 내역이 있죠. 그게 더 낫고.
@@ -125,7 +125,7 @@
     클라리시: 그런데 당신은 정확히 누구시죠?
 
 35. DÉBORA: Consultor da investigação, sem vínculo formal. Se ele errar, eu respondo por ele.
-    데보라: 수사 자문이에요. 공식 계약은 없고요. 그가 실수하면 제가 책임집니다.
+    데보라: 수사 자문이에요. 공식 계약은 없고요. 이 사람이 실수하면 제가 책임집니다.
 
 36. CLARICE: Sem vínculo formal. Que conveniente. Pode mostrar a amostra, já que insiste.
     클라리시: 공식 계약 없음. 편리하네요. 그렇게 원하시니 샘플 보여 주세요.
@@ -196,7 +196,7 @@
     엔히키: 왜 말 안 했어요? 말했으면 이해했을 거예요.
 
 58. DÉBORA: Porque você ia avisar ela. E ela ia avisar o Lourenço. Prova destruída.
-    데보라: 당신이 그 여자한테 알릴 테니까. 그 여자는 로렌수한테 알렸겠죠. 증거 인멸.
+    데보라: 당신은 그 여자한테 알렸을 테니까요. 그 여자는 로렌수한테 알렸을 거고. 증거 인멸.
 
 59. HENRIQUE: Ela não ia avisar ninguém. Ela me deu o pen drive antes que você chegasse.
     엔히키: 그 사람은 아무한테도 안 알렸을 거예요. 당신이 오기 전에 나한테 USB를 줬다고요.
@@ -262,7 +262,7 @@
     마르셀라: 고마워. 주황색 옷 입은 나를 보는 건 싫어.
 
 80. HENRIQUE: Laranja. Que ironia.
-    엔히키: 오렌지색이라. 아이러니하네.
+    엔히키: 오렌지색이라. 「차명인」이란 뜻도 있지. 아이러니하네.
 
 81. MARCELA: Nem começa. O Lourenço vai falar de mim?
     마르셀라: 시작도 하지 마. 로렌수가 나에 대해 말할까?
@@ -324,7 +324,7 @@
     파이바: 그건 안건이 아닙니다. 계속 그렇게 두셨으면 합니다.
 
 100. LOURENÇO: Está. Tudo está em pauta. A doutora Marcela assinou sem ler.
-     로렌수: 의제예요. 다 의제죠. 마르셀라 변호사는 읽지도 않고 서명했어요.
+     로렌수: 안건이에요. 다 안건이죠. 마르셀라 변호사는 읽지도 않고 서명했어요.
 
 101. HENRIQUE: O senhor pode dizer isso num depoimento, sob juramento?
      엔히키: 그걸 선서하고 진술할 수 있어요?
@@ -406,8 +406,8 @@
 126. CLARICE: Quais condições?
      클라리시: 무슨 조건이요?
 
-127. LOURENÇO: Primeiro, a doutora Marcela. Eu declaro que ela assinou sem conhecimento.
-     로렌수: 첫째, 마르셀라 변호사. 그 여자가 모르고 서명했다고 진술하죠.
+127. LOURENÇO: Primeiro, a doutora Marcela. Eu declaro, como colaborador, que ela assinou sem conhecimento.
+     로렌수: 첫째, 마르셀라 변호사. 협력자로서, 그 여자가 모르고 서명했다고 진술하죠.
 
 128. HENRIQUE: Por quê? O que o senhor ganharia com isso?
      엔히키: 왜요? 그래서 당신이 얻는 게 뭔데요?

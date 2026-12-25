@@ -9,7 +9,7 @@
 > - 반영 현안: P8 (불법 금광 · 「선의 추정(boa-fé)」 영수증을 통한 금 세탁 · DTVM · 수은 오염), P9 연결(금 → 토지 → 탄소배출권)
 > - 난이도: B2+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 22단어 이내(낭독 예외 없음).
-> - 문법 초점: 과거 반사실(se tivesse…, teria…; se eu soubesse, nem teria…) · 대과거(nunca tinha visto, tinha saído) · 관계사 cujo/onde · 접속법 미래(quando chegar, quem tiver assinado) · 접속법 현재·과거(sem que, como se fosse) · 조건법(seria, daria)
+> - 문법 초점: 과거 반사실(se tivesse…, teria…; se eu soubesse, nem teria…) · 대과거(nunca tinha visto, tinha saído) · 관계사 cujo/onde · 접속법 미래(quando a Polícia Federal chegar, quem tiver assinado) · 접속법 현재·과거(sem que, como se fosse) · 조건법(seria, daria)
 > - 핵심 어휘: garimpo/garimpeiro, crédito de carbono, ribeirinho, igarapé, desmatamento, terra indígena, demarcação, cartório, mercúrio, licença ambiental, cúpula, balsa · 복습(이전 부): escuta, araponga, inquérito, laranja, lavagem de dinheiro, delação premiada, offshore, operador financeiro
 > - 이번 화의 복선 설치: 「턱에 흉터 있는 상파울루 남자」(→ Ivan) · 경계 표지를 옮긴 GPS 든 남자들(→4화 증거) · 끌려간 Bira(→4화) · Gerson의 USB 6개월치 영수증(→3화)
 > - 복선 회수: 1화 미행 차량(누군가 먼저 알렸다) · Henrique의 걸음·계단 세기(137번 턴, 부두 판자) · Sesmaria Capital의 FIP 구조(2부)
@@ -54,7 +54,7 @@
     제르송: 12퍼센트. 영수증이 비싸. 요즘처럼 감독관들이 얼굴 내밀고 싶어 할 땐 더더욱.
 
 12. BIRA: Mês passado era oito.
-    비라: 지난달엔 8이었잖아요.
+    비라: 지난달엔 8퍼센트였잖아요.
 
 13. GERSON: Mês passado não tinha COP. Agora tem gringo olhando o rio como se fosse dono dele.
     제르송: 지난달엔 COP가 없었지. 지금은 외국 놈들이 자기 강인 것처럼 강을 쳐다보고 있어.
@@ -128,7 +128,7 @@
     엔히키: 제대로 된 보석상은 수사에 휘말리지 않으려고 사기 전에 조사하죠. 사장님은 안 그래요?
 
 36. GERSON: Eu peso, joalheiro. Quem devia pesquisar é a DTVM, lá em São Paulo, mas eles preferem não saber.
-    제르송: 난 무게만 달아, 보석상 양반. 조사는 상파울루의 DTVM이 해야지. 근데 거긴 모르는 게 편하대.
+    제르송: 난 무게만 달아, 보석상 양반. 조사는 상파울루의 DTVM이 해야지. 근데 거긴 모르는 쪽을 택하지.
 
 37. HENRIQUE: Qual DTVM?
     엔히키: 어느 거래회사요?
@@ -482,4 +482,4 @@
 
 ## 다음 화 예고
 
-4부 3화 — «Grileiro» — Ivan은 아무것도 하지 않고 돌아섰다. 그것이 경고다. 이튿날 아침, Henrique는 Itaituba 등기소 직원 Ademir를 문 앞에서 기다린다. 1974년에 죽은 남자의 이름으로 2021년 등기에 쓰인 위임장, 귀뚜라미와 함께 서랍에서 늙어 간 종이. Nanda의 위성지도는 Floresta Viva 구역이 원주민 영토와 정확히 겹친다는 것을 보여 주고, Luísa가 합류한다.
+4부 3화 — «Grileiro» — Ivan은 아무것도 하지 않고 돌아섰다. 그것이 경고다. 이튿날 아침, Henrique는 Itaituba 등기소 직원 Valdir를 문 앞에서 기다린다. 1974년에 죽은 남자의 이름으로 2021년 등기에 쓰인 위임장, 귀뚜라미와 함께 서랍에서 늙어 간 종이. Nanda의 위성지도는 Floresta Viva 구역이 원주민 영토와 정확히 겹친다는 것을 보여 주고, Luísa가 합류한다.

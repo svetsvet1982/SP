@@ -108,8 +108,8 @@
 29. HENRIQUE: Bonito. Quem escreveu essa frase? O jurídico?
     엔히키: 근사하네요. 그 문장 누가 썼어요? 법무팀?
 
-30. PAULA: Eu mesma. Ontem, às três da manhã, porque eu não queria que outra pessoa te dissesse isso.
-    파울라: 내가 직접. 어젯밤 새벽 세 시에. 다른 사람이 너한테 이 말을 하는 건 싫었으니까.
+30. PAULA: Eu mesma. Hoje de madrugada, às três, porque eu não queria que outra pessoa te dissesse isso.
+    파울라: 내가 직접. 오늘 새벽 세 시에. 다른 사람이 너한테 이 말을 하는 건 싫었으니까.
 
 31. HENRIQUE: Desculpa, Paula. Se eu pudesse escolher, você não estaria no meio disso.
     엔히키: 미안해요, 파울라. 내가 고를 수 있었다면 당신이 이 한가운데 있진 않았을 거예요.

@@ -9,7 +9,7 @@
 > - 반영 현안: P4 (INSS 무단 공제 — Dona Keiko) · P5 (PagLivre) · P3·P14 (emenda·bet 언급)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내 · 화 평균 9단어 이상(낭독 턴은 30단어 이내, 예외 1회: 79번 턴).
-> - 문법 초점: futuro do subjuntivo (se ela oferecer, quando ele largar, assim que puder), condicional (seria, juraria, preferiria), imperfeito do subjuntivo (como se fosse, desde que pagasse, por mais errado que estivesse), presente do subjuntivo (antes que, embora), mais-que-perfeito composto (se eu tivesse acordado)
+> - 문법 초점: futuro do subjuntivo (se ela oferecer, quando ele largar, assim que puder), condicional (seria, juraria, preferiria), imperfeito do subjuntivo (como se fosse, desde que pagassem, por mais errado que estivesse), presente do subjuntivo (antes que, embora), mais-que-perfeito composto (se eu tivesse acordado)
 > - 핵심 어휘: doleiro, laranja, compliance, offshore, empresa de fachada, caixa dois, emenda parlamentar, propina, desvio · 1부 어휘 재등장: escuta, fonte, alvo
 > - 이번 화의 복선 설치: F5 「O Brasil sempre foi das sesmarias.」(→5부 10화) · 제보자의 휴대폰 속 컨테이너 번호 TGHU 482117-3(→2부 8화) · Vitória는 Débora와의 접선을 이미 안다(→2부 11화 「완벽하게 깨끗한」 Sesmaria Capital) · Henrique 아버지의 1980년 파업 · 41일 구금(→5부)
 > - 이번 화의 복선 회수: 「Ficou quieto. Isso é um sim.」(1부 1화) — 이번엔 Henrique가 쓴다 · 「Quem paga a conta?」
@@ -115,14 +115,14 @@
 31. HENRIQUE: E as sesmarias vinham dentro das capitanias.
     엔히키: 그리고 그 영지 안에 세스마리아가 있었고요.
 
-32. VITÓRIA: Exato! O donatário dava a terra a pessoas de confiança, desde que pagasse tributo à Coroa. Sesmaria.
-    비토리아: 맞아요! 영주는 믿는 사람한테 땅을 줬죠. 왕실에 세금만 낸다면. 그게 세스마리아.
+32. VITÓRIA: Exato! O donatário dava a terra a pessoas de confiança, desde que pagassem tributo à Coroa. Sesmaria.
+    비토리아: 맞아요! 영주는 믿는 사람들한테 땅을 줬죠. 그 사람들이 왕실에 세금만 낸다면. 그게 세스마리아.
 
 33. HENRIQUE: E quem estava na terra antes?
     엔히키: 그럼 그 전에 그 땅에 있던 사람들은요?
 
 34. VITÓRIA: Boa pergunta. Ninguém perguntou isso em quinhentos anos, e se alguém perguntasse, ninguém responderia.
-    비토리아: 좋은 질문이에요. 500년 동안 아무도 안 물었죠. 누가 물었어도 아무도 대답 안 했을 거고.
+    비토리아: 좋은 질문이에요. 500년 동안 아무도 안 물었죠. 누가 묻는다 해도 아무도 대답 안 할 거고.
 
 35. HENRIQUE: Alguém perguntou. Ninguém ouviu.
     엔히키: 물어본 사람은 있었죠. 아무도 안 들었을 뿐.
@@ -312,7 +312,7 @@
     엔히키: 전 아직 안 끝났어요.
 
 96. VITÓRIA: Seu pai queria terra pra quem trabalha. Foi isso que o matou devagar.
-    비토리아: 당신 아버지는 일하는 사람에게 땅을 원했죠. 그게 그를 천천히 죽였고요.
+    비토리아: 당신 아버지는 일하는 사람에게 땅을 원했죠. 그게 그 사람을 천천히 죽였고요.
 
 97. HENRIQUE: Ele morreu de câncer.
     엔히키: 암으로 돌아가셨어요.

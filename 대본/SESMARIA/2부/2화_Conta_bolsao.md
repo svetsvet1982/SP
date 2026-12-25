@@ -9,10 +9,10 @@
 > - 반영 현안: P5 (핀테크 통합 계좌를 통한 조직범죄 자금세탁) · P4 (연금 수급자 명의 도용 — 예고)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내(낭독 예외 없음). 낭독 턴은 30단어 이내.
-> - 문법 초점: 미래 접속법(quando decidir, se o senhor quiser, assim que terminar), 조건법(seria, perderia, perguntaria), 반과거 접속법 + 조건법(se eu mentisse, perderia), 양보(embora, mesmo que, por mais que)
+> - 문법 초점: 미래 접속법(quando decidir, se o senhor quiser, assim que o senhor terminar), 조건법(seria, perderia, perguntaria), 반과거 접속법 + 조건법(se eu mentisse, perderia), 양보(embora, mesmo que, por mais que)
 > - 핵심 어휘: conta-bolsão, laranja, lavagem, doleiro, sigilo bancário, operador, compliance, empresa de fachada, sonegação (+ 1부: vazamento, mandado, escuta)
 > - 이번 화의 핵심 어휘: conta-bolsão, laranja, lavagem de dinheiro, CNPJ, Pix picado, compliance
-> - 이번 화의 복선 설치: Lourenço의 「의자 세 개」(→2부 10화 사법거래 협상의 자리 배치) · 「Magrão」과 이타페세리카 도로의 주유소(→2부 4화) · 「Velho tem cadastro limpo」 · 42헤알짜리 입금 수천 건(→2부 3화 Dona Keiko) · Débora 「Isso não é prova. É mapa.」
+> - 이번 화의 복선 설치: Lourenço의 「의자 세 개」(→2부 10화 사법거래 협상의 자리 배치) · 「Magrão」과 이타페세리카 도로의 주유소(→2부 4화) · 「Velho tem cadastro limpo」 · 42헤알짜리 입금 수천 건(→2부 3화 Dona Keiko) · Débora 「Isso não é prova, é mapa」
 > - 이번 화의 복선 회수: 2부 1화 「PagLivre: limpeza reputacional」 · Henrique 「Quem paga a conta?」를 이번엔 Lourenço가 먼저 꺼낸다
 
 ---
@@ -78,7 +78,7 @@
     엔히키: 부정확하다는 건 뭐라고 썼는데요?
 
 19. LOURENÇO: Que a PagLivre movimenta dinheiro do crime organizado e funciona como doleiro digital.
-    로렌수: 팍리브리가 조직범죄 자금을 굴리고 디지털 환치기상 노릇을 한다고요.
+    로렌수: 파그리브리가 조직범죄 자금을 굴리고 디지털 환치기상 노릇을 한다고요.
 
 20. HENRIQUE: E onde está a imprecisão?
     엔히키: 어디가 부정확한데요?
@@ -99,7 +99,7 @@
     로렌수: 솔직하면 시간이 절약되고, 시간은 돈이죠. 거짓말을 하면 둘 다 잃을 겁니다.
 
 26. HENRIQUE: Quantos clientes a PagLivre tem hoje?
-    엔히키: 팍리브리 고객은 지금 몇 명이죠?
+    엔히키: 파그리브리 고객은 지금 몇 명이죠?
 
 27. LOURENÇO: Quatro milhões e duzentos mil. Setenta por cento nunca tiveram conta em banco.
     로렌수: 420만. 그중 70퍼센트는 은행 계좌를 가져 본 적이 없죠.
@@ -114,7 +114,7 @@
     엔히키: 그 4백만 명의 돈은 어디에 있죠?
 
 31. LOURENÇO: Numa conta só. No Banco Meridional. Em nome da PagLivre.
-    로렌수: 계좌 하나에요. 메리지오나우 은행. 팍리브리 명의로.
+    로렌수: 계좌 하나에요. 메리지오나우 은행. 파그리브리 명의로.
 
 32. HENRIQUE: Uma conta-bolsão.
     엔히키: 통합 계좌군요.
@@ -123,7 +123,7 @@
     로렌수: 시장에선 그렇게 부르죠. 난 효율이라고 부르고, 중앙은행은 혁신이라고 부릅니다.
 
 34. HENRIQUE: Então o banco enxerga um cliente só. A PagLivre.
-    엔히키: 그럼 은행 눈엔 고객이 하나뿐이네요. 팍리브리.
+    엔히키: 그럼 은행 눈엔 고객이 하나뿐이네요. 파그리브리.
 
 35. LOURENÇO: O banco enxerga um CNPJ. Os nomes ficam comigo, protegidos pelo sigilo bancário.
     로렌수: 은행은 사업자번호 하나를 보죠. 이름들은 금융 비밀 보장 아래 내가 갖고 있고요.
@@ -230,7 +230,7 @@
     엔히키: 그리고 바깥 은행은 큰 인형만 보지.
 
 69. NANDA: A boneca grande, com o crachá bonitinho da PagLivre.
-    난다: 큰 인형만. 팍리브리 예쁜 명찰 단 거.
+    난다: 큰 인형만. 파그리브리 예쁜 명찰 단 거.
 
 70. HENRIQUE: Quanto passou por essas duzentas contas em março?
     엔히키: 3월에 그 2백 개 계좌로 얼마가 지나갔어?
@@ -292,7 +292,7 @@
     제페르송: 누가 묻는데요?
 
 89. HENRIQUE: A PagLivre. Eu sou da área de integridade e queria que você me explicasse uma coisa.
-    엔히키: 팍리브리요. 인테그리티 부서 사람인데, 하나만 설명해 줬으면 해서요.
+    엔히키: 파그리브리요. 인테그리티 부서 사람인데, 하나만 설명해 줬으면 해서요.
 
 90. JÉFERSON: Integridade? Mano, eu não fiz nada. Eu só emprestei.
     제페르송: 인테그리티? 아저씨, 나 아무것도 안 했어요. 빌려주기만 했어요.

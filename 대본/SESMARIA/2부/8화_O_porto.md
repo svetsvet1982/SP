@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 8화 · 서사 기능: 액션 중간 정점
-> - 배경: 산투스 항 4번 터미널 정문 앞 Tatu의 택시(금요일 23시 50분) → 냉동 컨테이너 TGHU 482117-3 내부(자정~새벽 4시) → 터미널 야적장·크레인 하부(같은 시각) → 다시 컨테이너 내부·개방(새벽 3시 40분) → 연방경찰 산투스 지부, Débora의 사무실(토요일 오후 3시)
+> - 배경: 산투스 항 4번 터미널 정문 앞 Tatu의 택시(금요일 23시 50분) → 냉동 컨테이너 TGHU 482117-3 내부(자정) → 터미널 야적장·크레인 하부(같은 시각) → 다시 컨테이너 내부·개방(새벽 3시 40분) → 연방경찰 산투스 지부, Débora의 사무실(토요일 오후 3시)
 > - 등장인물: Tatu, Henrique, Luísa, Ivan, Nanda, Zé(크레인 기사), Débora, Agente(PF 요원), Marcela
 > - 반영 현안: P5 (조직범죄의 항만·핀테크 침투) · P4 (AAPB) · P14 (GolBet) · P3 (emenda)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
@@ -33,7 +33,7 @@
     루이자: 내 친구 출입증이 아직 돼. 아무도 말소를 안 했어.
 
 05. HENRIQUE: Morto há quatro dias e o crachá ainda vivo. Se fosse descuido, eu não ligaria.
-    엔히키: 죽은 지 나흘인데 출입증은 아직 살아 있다. 단순 실수라면 신경 안 쓰겠지만.
+    엔히키: 죽은 지 나흘인데 출입증은 아직 살아 있네요. 단순 실수라면 신경 안 쓰겠지만요.
 
 06. LUÍSA: Tu queria esperar a delegada? Quando ela conseguir o mandado, o navio já vai ter saído.
     루이자: 수사관님을 기다리고 싶었어? 영장 받을 때쯤이면 배는 이미 떠났을 거야.
@@ -303,7 +303,7 @@
     루이자: 일부라는 건 예의 바른 거짓말이야, 엔히키.
 
 93. HENRIQUE: Todo mundo mente um pouco, e eu não sou exceção.
-    엔히키: 다들 조금씩 거짓말해요. 저라고 예외는 아니죠.
+    엔히키: 다들 조금씩 거짓말해요. 나라고 예외는 아니죠.
 
 94. LUÍSA: Quanto? Quanto tu mente?
     루이자: 얼마나? 넌 얼마나 거짓말해?
@@ -437,7 +437,7 @@
      데보라: ……
 
 137. HENRIQUE: Ela não discordou, Luísa.
-     엔히키: 반박 안 하시네요, 루이자.
+     엔히키: 수사관님이 반박을 안 하시네요, 루이자.
 
 138. AGENTE: Delegada, com licença. Tem uma advogada na recepção. Pelos cadernos.
      요원: 수사관님, 실례합니다. 안내 데스크에 변호사가 와 있습니다. 공책 건으로요.

@@ -9,7 +9,7 @@
 > - 반영 현안: P6(제재 로비·50% 관세) · P10(봇 공격·집단 신고) · P13(「soberania」 프레임 전쟁)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 20단어 이내(낭독 턴은 30단어 이내, 예외 3회: 98·107·143번 턴 — SNS 게시물).
-> - 문법 초점: imperfeito do subjuntivo (se você tivesse lido, se a fonte sumisse, como se fosse, antes que acontecesse) · condicional (eu não ligaria, seria perfeito, protegeria) · 외교적 가정 제안(E se você viesse depor...?) · 조건법 전언(teriam usado) · caso + 접속법 · 관계사 cujo
+> - 문법 초점: imperfeito do subjuntivo (se você tivesse lido, se a fonte sumisse, como se fosse, antes que ele acontecesse) · condicional (eu não ligaria, seria perfeito, protegeria) · 외교적 가정 제안(E se você viesse depor...?) · 조건법 전언(teriam usado) · caso + 접속법 · 관계사 cujo
 > - 핵심 어휘: sanção, tarifa/tarifaço, embaixada, soberania, retaliação, golpista, relator, liminar (재활용: dossiê, inquérito, mandado, fonte, alvo, metadado, compliance)
 > - 이번 화의 복선: 「Quem paga a conta?」(로비 자금 — 「agro e mineração」 → 3부 12화 Augusto) · Marcela가 Nanda의 변호를 맡음(→ 3부 11화 석방) · Plano Bandeira 명단의 Luísa(3부 6화 회수 → 9화) · 봇 계정 생성 시각 「03:00 em ponto」(→ 3부 11화 Sesmaria의 서명)
 
@@ -168,8 +168,8 @@
 49. HENRIQUE: E em troca a Nanda sairia amanhã. Como se fosse um presente da embaixada.
     엔히키: 그 대가로 난다는 내일 나오고요. 대사관 선물이라도 되는 것처럼.
 
-50. RODRIGO: Hoje à tarde, se você quiser. Pensa com calma. Eu te ligo às dez, antes que a matéria saia.
-    호드리구: 원하면 오늘 오후에라도요. 천천히 생각해 봐요. 기사 나가기 전에, 10시에 다시 걸게요.
+50. RODRIGO: Hoje à tarde, se você quiser. Pensa com calma. Eu te ligo às cinco, antes que a matéria saia.
+    호드리구: 원하면 오늘 오후에라도요. 천천히 생각해 봐요. 기사 나가기 전에, 5시에 다시 걸게요.
 
 ### 장면 2 — Bela Vista, 「Ponto Cego」 편집실, 오후 2시
 
@@ -203,7 +203,7 @@
 60. LUÍSA: Às seis. Horário nobre. Antes do jornal da TV.
     루이자: 6시. 황금 시간대. TV 뉴스 전에.
 
-61. ANA BEATRIZ: Antes eu preciso revisar a manchete. Ela é forte demais, e eu não queria que ela caísse.
+61. ANA BEATRIZ: Antes eu preciso revisar a manchete. Ela é forte demais, e eu não queria que a matéria caísse.
     아나 베아트리스: 그 전에 헤드라인을 검토해야 해요. 너무 세서, 기사가 내려가지 않았으면 해서요.
 
 62. LUÍSA: Lê pra ele, Gustavo. Ele que é a fonte.
@@ -275,8 +275,8 @@
 84. ANA BEATRIZ: Satisfeita não. Preparada.
     아나 베아트리스: 만족은 아니고. 준비는 됐어요.
 
-85. HENRIQUE: O Rodrigo vai ligar às dez. Eu não vou atender, mesmo que ele ligue vinte vezes.
-    엔히키: 호드리구가 10시에 전화할 거야. 스무 번을 걸어도 안 받을 거고.
+85. HENRIQUE: O Rodrigo vai ligar às cinco. Eu não vou atender, mesmo que ele ligue vinte vezes.
+    엔히키: 호드리구가 5시에 전화할 거야. 스무 번을 걸어도 안 받을 거고.
 
 ### 절정 — 같은 편집실, 저녁 6시
 
@@ -376,11 +376,11 @@
 117. HENRIQUE: Mal escrito como?
      엔히키: 어떻게 엉망인데?
 
-118. MARCELA: A denúncia anônima chegou às três da manhã do dia vinte e três, como se alguém já soubesse.
-     마르셀라: 익명 제보가 23일 새벽 3시에 들어왔어. 누가 이미 알고 있었던 것처럼.
+118. MARCELA: A denúncia anônima chegou às três da manhã do dia vinte e um, como se alguém já soubesse.
+     마르셀라: 익명 제보가 21일 새벽 3시에 들어왔어. 누가 이미 알고 있었던 것처럼.
 
-119. HENRIQUE: Vinte e três? A Nanda só entrou no servidor no dia vinte e cinco.
-     엔히키: 23일? 난다는 25일에야 서버에 들어갔는데.
+119. HENRIQUE: Vinte e um? A Nanda só entrou no servidor no dia vinte e três.
+     엔히키: 21일? 난다는 23일에야 서버에 들어갔는데.
 
 120. MARCELA: Exato. Alguém denunciou um crime dois dias antes que ele acontecesse.
      마르셀라: 그거야. 누군가 범죄가 일어나기 이틀 전에 신고를 한 거지.

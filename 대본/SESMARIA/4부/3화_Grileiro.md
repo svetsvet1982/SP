@@ -5,11 +5,11 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 3화 · 서사 기능: 범죄의 법적 구조 폭로
 > - 배경: 2025년 11월 3일 아침 7시, Itaituba 부동산 등기소(Cartório de Registro de Imóveis) → 오전, 등기소 기록 보관실 → 오후, 강변 호텔 방(Nanda와 화상 통화) → 저녁, 강변 아사이 노점 → 밤, 같은 노점
-> - 등장인물: Ademir(등기소 직원), Henrique, Nanda(화상·원격), Luísa, Caio Mendes(탄소 인증기관 현장 감사관, 29세)
+> - 등장인물: Valdir(등기소 직원), Henrique, Nanda(화상·원격), Luísa, Caio Mendes(탄소 인증기관 현장 감사관, 29세)
 > - 반영 현안: P8 (그릴라정 — 위조 서류에 의한 토지 강탈 · 자가신고식 농촌환경등록 CAR의 허점), P9 (REDD+ 「추가성」·기준선 조작 · 인증기관의 이해충돌)
 > - 난이도: B2+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 22단어 이내(낭독 예외 2회: 136·147번 턴).
-> - 문법 초점: 대과거(tinha morrido, tinha sido aberta) · 과거 반사실(se tivesse olhado…, teria visto) · 관계사 cujo/onde · 접속법 현재·과거(antes que, sem que, como se) · 조건법(seria, poderia) · 간접화법(disseram que…)
+> - 문법 초점: 대과거(tinha morrido, tinha virado) · 과거 반사실(se tivesse olhado…, teria visto) · 관계사 cujo/onde · 접속법 현재·과거(antes que, sem que, como se) · 조건법(seria, descobriria) · 간접화법(disseram que…)
 > - 핵심 어휘: grilagem/grileiro, crédito de carbono, igarapé, desmatamento, terra indígena, demarcação, cartório, licença ambiental, cúpula · 복습(이전 부): fonte, vazar/vazamento, sigilo, mandado
 > - 이번 화의 복선 설치: 등기소장 Socorro의 조카가 Sesmaria Capital에 근무(→ 이후 수사) · 감사보고서 1차본 「검증 불가 권고」(→12화 증거) · Bia를 찍은 연구소 = Vitória의 Instituto Floresta Viva(→7화)
 > - 복선 회수: 1화 Iraci의 「grilo」 설명 · 1화 Jandira가 말한 망자 Osvaldo Siqueira · 2화 Nanda가 찾아낸 「보아 에스페란사 농장」 · 「Quem paga a conta?」(82번 턴)
@@ -20,157 +20,157 @@
 
 ### 도입 — Itaituba 부동산 등기소 앞, 아침 7시
 
-01. ADEMIR: O cartório só abre às oito, moço. Se o senhor quiser, pode esperar ali na sombra.
-    아데미르: 등기소는 여덟 시에 열어요, 젊은이. 원하시면 저기 그늘에서 기다리세요.
+01. VALDIR: O cartório só abre às oito, moço. Se o senhor quiser, pode esperar ali na sombra.
+    바우지르: 등기소는 여덟 시에 열어요, 젊은이. 원하시면 저기 그늘에서 기다리세요.
 
 02. HENRIQUE: Eu sei. Por isso cheguei às sete, antes que chegasse mais alguém.
     엔히키: 압니다. 그래서 다른 사람이 오기 전에 일곱 시에 왔죠.
 
-03. ADEMIR: O senhor é o segundo que me espera nesta porta desde sábado, e ainda é segunda-feira.
-    아데미르: 토요일 이후로 이 문 앞에서 날 기다린 사람이 당신이 두 번째예요. 아직 월요일인데.
+03. VALDIR: O senhor é o segundo que me espera nesta porta desde sábado, e ainda é segunda-feira.
+    바우지르: 토요일 이후로 이 문 앞에서 날 기다린 사람이 당신이 두 번째예요. 아직 월요일인데.
 
 04. HENRIQUE: Quem foi o primeiro?
     엔히키: 첫 번째는 누구였습니까?
 
-05. ADEMIR: Um homem grande, que não disse o nome. Só pediu que eu abrisse o livro e ficou olhando.
-    아데미르: 덩치 큰 남자요. 이름은 안 댔어요. 장부를 펴 달라더니 그냥 들여다보기만 했죠.
+05. VALDIR: Um homem grande, que não disse o nome. Só pediu que eu abrisse o livro e ficou olhando.
+    바우지르: 덩치 큰 남자요. 이름은 안 댔어요. 장부를 펴 달라더니 그냥 들여다보기만 했죠.
 
 06. HENRIQUE: Que livro?
     엔히키: 무슨 장부요?
 
-07. ADEMIR: O Livro 2, das matrículas. Por que todo mundo quer o mesmo livro, de repente?
-    아데미르: 등기 2권이요. 갑자기 왜 다들 같은 장부를 보려는 거죠?
+07. VALDIR: O Livro 2, das matrículas. Por que todo mundo quer o mesmo livro, de repente?
+    바우지르: 등기 2권이요. 갑자기 왜 다들 같은 장부를 보려는 거죠?
 
 08. HENRIQUE: Porque dentro dele tem uma fazenda que nunca existiu, a não ser no papel.
     엔히키: 그 안에 서류 말고는 존재한 적 없는 농장이 하나 있으니까요.
 
-09. ADEMIR: Toda fazenda aqui existe, moço. Pelo menos no papel, que é o que importa no cartório.
-    아데미르: 여기 농장은 다 존재해요, 젊은이. 적어도 서류상으론. 등기소에선 그게 중요하죠.
+09. VALDIR: Toda fazenda aqui existe, moço. Pelo menos no papel, que é o que importa no cartório.
+    바우지르: 여기 농장은 다 존재해요, 젊은이. 적어도 서류상으론. 등기소에선 그게 중요하죠.
 
 10. HENRIQUE: Boa Esperança, matrícula 4.112. Eu queria ver o original, se o senhor permitir.
     엔히키: 보아 에스페란사, 등기번호 4.112. 허락해 주신다면 원본을 보고 싶습니다.
 
-11. ADEMIR: Original, só com ordem judicial. Sem mandado, eu não posso nem tirar da estante.
-    아데미르: 원본은 법원 명령이 있어야 해요. 영장 없인 선반에서 꺼낼 수도 없어요.
+11. VALDIR: Original, só com ordem judicial. Sem mandado, eu não posso nem tirar da estante.
+    바우지르: 원본은 법원 명령이 있어야 해요. 영장 없인 선반에서 꺼낼 수도 없어요.
 
 12. HENRIQUE: Então eu volto com a ordem. E, se for preciso, com a imprensa também.
     엔히키: 그럼 명령서를 들고 다시 오죠. 필요하면 기자들까지 데리고.
 
-13. ADEMIR: ... Entra. Rápido, antes que a dona Socorro chegue e me veja com o senhor.
-    아데미르: ……들어와요. 빨리. 소코후 여사가 와서 당신이랑 있는 걸 보기 전에.
+13. VALDIR: ... Entra. Rápido, antes que a dona Socorro chegue e me veja com o senhor.
+    바우지르: ……들어와요. 빨리. 소코후 여사가 와서 당신이랑 있는 걸 보기 전에.
 
 14. HENRIQUE: Quem é dona Socorro?
     엔히키: 소코후 씨가 누굽니까?
 
-15. ADEMIR: É a oficial do cartório. Ela assina tudo, e eu só carimbo o que ela manda.
-    아데미르: 등기소장이요. 서명은 다 그 사람이 하고, 난 시키는 대로 도장만 찍어요.
+15. VALDIR: É a oficial do cartório. Ela assina tudo, e eu só carimbo o que ela manda.
+    바우지르: 등기소장이요. 서명은 다 그 사람이 하고, 난 시키는 대로 도장만 찍어요.
 
 ### 장면 1 — 등기소 기록 보관실, 오전
 
-16. HENRIQUE: Matrícula 4.112. Em que ano ela tinha sido aberta?
+16. HENRIQUE: Matrícula 4.112. Em que ano ela foi aberta?
     엔히키: 등기번호 4.112. 몇 년도에 처음 개설된 거죠?
 
-17. ADEMIR: Em 1971. Fazenda Boa Esperança, com três mil hectares. Só isso, naquela época.
-    아데미르: 1971년이요. 보아 에스페란사 농장, 3천 헥타르. 그 당시엔 그게 다였어요.
+17. VALDIR: Em 1971. Fazenda Boa Esperança, com três mil hectares. Só isso, naquela época.
+    바우지르: 1971년이요. 보아 에스페란사 농장, 3천 헥타르. 그 당시엔 그게 다였어요.
 
 18. HENRIQUE: Três mil? A Floresta Viva fala em seiscentos mil. Como é que a conta fecha?
     엔히키: 3천이요? 플로레스타 비바는 60만이라던데. 계산이 어떻게 맞죠?
 
-19. ADEMIR: Ela cresceu. Aqui fazenda cresce igual peixe na cheia, sem que ninguém veja.
-    아데미르: 커진 거죠. 여기선 농장이 홍수철 물고기처럼 커요. 아무도 모르게.
+19. VALDIR: Ela cresceu. Aqui fazenda cresce igual peixe na cheia, sem que ninguém veja.
+    바우지르: 커진 거죠. 여기선 농장이 홍수철 물고기처럼 커요. 아무도 모르게.
 
 20. HENRIQUE: Cresceu como?
     엔히키: 어떻게 커졌습니까?
 
-21. ADEMIR: Por retificação de área. Uma averbação aqui, outra ali, e cada uma empurra a cerca um pouco.
-    아데미르: 면적 정정으로요. 여기 부기 하나, 저기 하나. 하나씩 할 때마다 울타리가 조금씩 밀려나죠.
+21. VALDIR: Por retificação de área. Uma averbação aqui, outra ali, e cada uma empurra a cerca um pouco.
+    바우지르: 면적 정정으로요. 여기 부기 하나, 저기 하나. 하나씩 할 때마다 울타리가 조금씩 밀려나죠.
 
 22. HENRIQUE: Quantas averbações?
     엔히키: 부기가 몇 건입니까?
 
-23. ADEMIR: Nove. A última foi em março de 2021, quando a área já tinha virado seiscentos mil.
-    아데미르: 아홉 번. 마지막이 2021년 3월인데, 그때 이미 면적이 60만이 돼 있었어요.
+23. VALDIR: Nove. A última foi em março de 2021, quando a área já tinha virado seiscentos mil.
+    바우지르: 아홉 번. 마지막이 2021년 3월인데, 그때 이미 면적이 60만이 돼 있었어요.
 
 24. HENRIQUE: Quem pediu a última?
     엔히키: 마지막 건은 누가 신청했죠?
 
-25. ADEMIR: O proprietário, Osvaldo Siqueira. Por procuração, porque ele nunca vinha pessoalmente.
-    아데미르: 소유주인 오스바우두 시케이라요. 위임장으로. 본인은 직접 온 적이 없거든요.
+25. VALDIR: O proprietário, Osvaldo Siqueira. Por procuração, porque ele nunca vinha pessoalmente.
+    바우지르: 소유주인 오스바우두 시케이라요. 위임장으로. 본인은 직접 온 적이 없거든요.
 
 26. HENRIQUE: Osvaldo Siqueira tinha morrido em 1974. Ele não viria nem que quisesse.
     엔히키: 오스바우두 시케이라는 1974년에 죽었어요. 오고 싶어도 못 왔겠죠.
 
-27. ADEMIR: ...
-    아데미르: ……
+27. VALDIR: ...
+    바우지르: ……
 
 28. HENRIQUE: O senhor sabia, e mesmo assim carimbou.
     엔히키: 알고 있었군요. 그런데도 도장을 찍었고.
 
-29. ADEMIR: Eu carimbo, senhor. Eu não vou a velório. Se fosse olhar quem está vivo, não carimbava nada.
-    아데미르: 난 도장 찍는 사람이에요. 장례식엔 안 가요. 누가 살아 있는지 따졌으면 아무것도 못 찍었을 거예요.
+29. VALDIR: Eu carimbo, senhor. Eu não vou a velório. Se fosse olhar quem está vivo, não carimbava nada.
+    바우지르: 난 도장 찍는 사람이에요. 장례식엔 안 가요. 누가 살아 있는지 따졌으면 아무것도 못 찍었을 거예요.
 
 30. HENRIQUE: E quem assinou em nome do morto, se o morto não podia assinar?
     엔히키: 그럼 망자가 서명을 못 하는데, 누가 대신 서명했어요?
 
-31. ADEMIR: Um advogado de Belém, doutor Fabrício Almeida, cujo escritório fica na Doca.
-    아데미르: 벨렝 변호사요. 파브리시우 아우메이다 박사. 사무실이 도카에 있어요.
+31. VALDIR: Um advogado de Belém, doutor Fabrício Almeida, cujo escritório fica na Doca.
+    바우지르: 벨렝 변호사요. 파브리시우 아우메이다 박사. 사무실이 도카에 있어요.
 
 32. HENRIQUE: E o morto teria assinado essa procuração quando, exatamente?
     엔히키: 그럼 망자가 그 위임장에 서명했다는 게 정확히 언제죠?
 
-33. ADEMIR: Em 1973, um ano antes de morrer. Está aqui: papel amarelo, carimbo antigo.
-    아데미르: 1973년, 죽기 1년 전이요. 여기 있어요. 누런 종이, 오래된 도장.
+33. VALDIR: Em 1973, um ano antes de morrer. Está aqui: papel amarelo, carimbo antigo.
+    바우지르: 1973년, 죽기 1년 전이요. 여기 있어요. 누런 종이, 오래된 도장.
 
 34. HENRIQUE: Me deixa ver contra a luz, por favor.
     엔히키: 빛에 좀 비춰 보게 해 주세요.
 
-35. ADEMIR: Pra quê? O senhor acha que alguém teria falsificado isso?
-    아데미르: 왜요? 누가 이걸 위조했을 거라고 생각해요?
+35. VALDIR: Pra quê? O senhor acha que alguém teria falsificado isso?
+    바우지르: 왜요? 누가 이걸 위조했을 거라고 생각해요?
 
 36. HENRIQUE: Porque papel de 1973 não pode ter marca d'água de 1998.
     엔히키: 1973년 종이엔 1998년 워터마크가 있을 수 없으니까요.
 
-37. ADEMIR: ... Meu Deus.
-    아데미르: ……세상에.
+37. VALDIR: ... Meu Deus.
+    바우지르: ……세상에.
 
 38. HENRIQUE: Está aqui, no canto. O papel foi fabricado em 1998, vinte e quatro anos depois da morte dele.
     엔히키: 여기 구석에 있어요. 이 종이는 1998년에 만들어졌어요. 그가 죽고 24년 뒤에.
 
-39. ADEMIR: Eu nunca tinha olhado contra a luz. Ninguém olha. Se eu tivesse olhado, teria visto.
-    아데미르: 빛에 비춰 본 적이 없었어요. 아무도 안 봐요. 봤더라면 알았겠죠.
+39. VALDIR: Eu nunca tinha olhado contra a luz. Ninguém olha. Se eu tivesse olhado, teria visto.
+    바우지르: 빛에 비춰 본 적이 없었어요. 아무도 안 봐요. 봤더라면 알았겠죠.
 
 40. HENRIQUE: É por isso que funciona. E esses furinhos aqui, na margem?
     엔히키: 그래서 통하는 거죠. 여기 가장자리의 작은 구멍들은요?
 
-41. ADEMIR: Grilo. Ou traça. Esse papel ficou numa gaveta com grilo, como se faz desde o tempo do meu avô.
-    아데미르: 귀뚜라미요. 아니면 좀벌레. 이 종이는 귀뚜라미랑 서랍에 있었던 거예요. 우리 할아버지 때부터 하던 식으로.
+41. VALDIR: Grilo. Ou traça. Esse papel ficou numa gaveta com grilo, como se faz desde o tempo do meu avô.
+    바우지르: 귀뚜라미요. 아니면 좀벌레. 이 종이는 귀뚜라미랑 서랍에 있었던 거예요. 우리 할아버지 때부터 하던 식으로.
 
 42. HENRIQUE: Para envelhecer. Uma estudante de Direito me explicou isso semana passada, como se fosse aula.
     엔히키: 늙게 만들려고요. 지난주에 법대생 하나가 수업하듯 설명해 주더군요.
 
-43. ADEMIR: Coisa antiga. Meu avô já contava. Por isso o nome: grileiro, e o crime, grilagem.
-    아데미르: 오래된 수법이에요. 우리 할아버지도 얘기했죠. 그래서 이름이 그릴레이루고, 그 범죄가 그릴라정이에요.
+43. VALDIR: Coisa antiga. Meu avô já contava. Por isso o nome: grileiro, e o crime, grilagem.
+    바우지르: 오래된 수법이에요. 우리 할아버지도 얘기했죠. 그래서 이름이 그릴레이루고, 그 범죄가 그릴라정이에요.
 
 44. HENRIQUE: E quem trouxe este papel ao cartório, se ninguém viu o morto entrar?
     엔히키: 망자가 들어오는 걸 아무도 못 봤다면, 이 종이는 누가 등기소에 가져왔죠?
 
-45. ADEMIR: Ninguém trouxe. Ele simplesmente apareceu no arquivo, em 2020, como se sempre tivesse estado ali.
-    아데미르: 아무도 안 가져왔어요. 2020년에 그냥 서고에 나타났어요. 원래부터 거기 있었던 것처럼.
+45. VALDIR: Ninguém trouxe. Ele simplesmente apareceu no arquivo, em 2020, como se sempre tivesse estado ali.
+    바우지르: 아무도 안 가져왔어요. 2020년에 그냥 서고에 나타났어요. 원래부터 거기 있었던 것처럼.
 
-46. HENRIQUE: Papel não aparece sozinho, seu Ademir. Alguém teria que ter a chave.
-    엔히키: 종이는 혼자 나타나지 않아요, 아데미르 씨. 누군가 열쇠가 있어야 했겠죠.
+46. HENRIQUE: Papel não aparece sozinho, seu Valdir. Alguém teria que ter a chave.
+    엔히키: 종이는 혼자 나타나지 않아요, 바우지르 씨. 누군가 열쇠가 있어야 했겠죠.
 
-47. ADEMIR: Aparece quando alguém tem a chave, e só duas pessoas têm a chave desta sala.
-    아데미르: 누가 열쇠를 가지고 있으면 나타나죠. 이 방 열쇠는 딱 두 사람만 갖고 있어요.
+47. VALDIR: Aparece quando alguém tem a chave, e só duas pessoas têm a chave desta sala.
+    바우지르: 누가 열쇠를 가지고 있으면 나타나죠. 이 방 열쇠는 딱 두 사람만 갖고 있어요.
 
 48. HENRIQUE: O senhor e a dona Socorro.
-    엔히키: 아데미르 씨와 소코후 씨.
+    엔히키: 바우지르 씨와 소코후 씨.
 
-49. ADEMIR: Eu tenho a chave, mas ela tem um sobrinho que trabalha na Sesmaria Capital.
-    아데미르: 나도 열쇠가 있죠. 하지만 그 여자는 조카가 세스마리아 캐피털에서 일해요.
+49. VALDIR: Eu tenho a chave, mas ela tem um sobrinho que trabalha na Sesmaria Capital.
+    바우지르: 나도 열쇠가 있죠. 하지만 그 여자는 조카가 세스마리아 캐피털에서 일해요.
 
-50. ADEMIR: Fotografa tudo, mas eu não quero que o meu nome saia em jornal nenhum. Isso fica em sigilo.
-    아데미르: 다 찍어 가요. 근데 내 이름은 어떤 신문에도 안 나왔으면 해요. 이건 비밀로 해 줘요.
+50. VALDIR: Fotografa tudo, mas eu não quero que o meu nome saia em jornal nenhum. Isso fica em sigilo.
+    바우지르: 다 찍어 가요. 근데 내 이름은 어떤 신문에도 안 나왔으면 해요. 이건 비밀로 해 줘요.
 
 ### 장면 2 — 오후, 강변 호텔 방, Nanda와 화상 통화
 
@@ -181,7 +181,7 @@
     엔히키: 그냥 쳐다보고 갔어. 해치고 싶었으면 그 자리에서 했겠지. 이건 경고야.
 
 53. NANDA: Recado de quê?
-    난다: 무슨 메시지?
+    난다: 무슨 경고인데?
 
 54. HENRIQUE: Que eles sabem onde eu durmo, e que ainda não precisaram fazer nada.
     엔히키: 내가 어디서 자는지 안다는 거. 그리고 아직은 뭘 할 필요가 없었다는 거.
@@ -265,7 +265,7 @@
     엔히키: 그러니까 잔지라네 사람들이 수백 년간 공짜로 해 온 보호를 팔아먹는 거네.
 
 81. NANDA: E cobram oitenta milhões dos noruegueses por isso. Bonito, né?
-    난다: 그걸로 노르웨이 사람들한테 8천만을 받고. 멋지지?
+    난다: 그걸로 노르웨이 사람들한테 8천만 달러를 받고. 멋지지?
 
 82. HENRIQUE: Quem paga a conta é quem já pagou. Com a vida.
     엔히키: 계산은 이미 낸 사람들이 하는 거야. 목숨으로.
@@ -332,7 +332,7 @@
 102. HENRIQUE: E trabalhou. O que tinha na primeira versão que não tem na final?
      엔히키: 그래서 했잖아. 초안엔 있는데 최종본엔 없는 게 뭐야?
 
-103. CAIO: A verdade. Que a área sobrepõe terra indígena. Eu tinha escrito isso na página três.
+103. CAIO: A verdade. Que a área se sobrepõe a uma terra indígena. Eu tinha escrito isso na página três.
      카이우: 진실이요. 그 구역이 원주민 땅과 겹친다는 거. 3페이지에 그렇게 써 놨었어요.
 
 104. HENRIQUE: E o que ficou na versão final?

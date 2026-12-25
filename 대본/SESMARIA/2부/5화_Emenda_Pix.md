@@ -9,10 +9,10 @@
 > - 반영 현안: P3 (「Emendas Pix」 — 사업계획·감독 없이 지자체 계좌로 직접 꽂히는 의원 예산 · 비밀 예산의 후신)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내(낭독 예외 2회: 04·77번 턴). 낭독 턴은 30단어 이내.
-> - 문법 초점: 미래 접속법(se a estrada deixar, assim que cair, enquanto estiver, se tiver), 반과거 접속법 + 조건법(se aparecessem duas, seria melhor; se falasse, seria), 대과거(nem tinha servido), 현재 접속법(antes que, nem que seja, contanto que)
+> - 문법 초점: 미래 접속법(se a estrada deixar, assim que a próxima emenda cair, enquanto a placa estiver, se tiver), 반과거 접속법 + 조건법(se aparecessem duas, seria melhor; se falasse, seria), 대과거(nem tinha servido), 현재 접속법(antes que, nem que a linha seja, contanto que)
 > - 핵심 어휘: emenda parlamentar, propina, caixa dois, desvio, sigilo bancário, conta-bolsão
 > - 이번 화의 핵심 어휘: emenda parlamentar, transferência especial(emenda Pix), toma lá dá cá, base aliada, curral eleitoral, medição de obra, nota fiscal fria, foro privilegiado, gabinete
-> - 이번 화의 복선 설치: 예산 번호 「Emenda 2024/917」(→2부 8화 컨테이너 장부) · 건설사 Alvorada Engenharia의 PagLivre 계좌 · Flávio 「Quem indica é o gabinete do senador」 · Débora 「Foro privilegiado. Não é meu quintal.」(→2부 10화 Lourenço가 내미는 의회 내 이름 11개) · Seu Bento의 공책
+> - 이번 화의 복선 설치: 예산 번호 「Emenda 2024/917」(→2부 8화 컨테이너 장부) · 건설사 Alvorada Engenharia의 PagLivre 계좌 · Flávio 「Quem indica é o gabinete do senador」 · Débora 「Foro privilegiado.」·「O deputado não é meu quintal.」(→2부 10화 Lourenço가 내미는 의회 내 이름 11개) · Seu Bento의 공책
 > - 이번 화의 복선 회수: 2부 1화 Vitória의 아버지 Augusto · 2부 2화 Lourenço의 0.8% · 「Quem paga a conta?」
 
 ---
@@ -104,8 +104,8 @@
 27. HENRIQUE: Como esse dinheiro chegou aqui, prefeito, se a cidade nem tem projeto aprovado?
     엔히키: 시에 승인된 설계도 하나 없는데, 이 돈은 어떻게 여기까지 왔죠, 시장님?
 
-28. VALDOMIRO: Emenda Pix. A coisa mais bonita que Brasília já inventou.
-    발도미루: 에멘다 픽스요. 브라질리아가 만든 것 중에 제일 예쁜 거죠.
+28. VALDOMIRO: Emenda Pix. Transferência especial, no papel. A coisa mais bonita que Brasília já inventou.
+    발도미루: 에멘다 픽스요. 서류상으론 특별 이전금. 브라질리아가 만든 것 중에 제일 예쁜 거죠.
 
 29. HENRIQUE: Por que bonita?
     엔히키: 왜 예쁜데요?
@@ -149,8 +149,8 @@
 42. VALDOMIRO: Seis mil eleitores. O deputado teve cinco mil e oitocentos.
     발도미루: 유권자 6천. 그 의원이 5,800표 받았어요.
 
-43. HENRIQUE: Noventa e sete por cento. Nem na Coreia do Norte.
-    엔히키: 97퍼센트. 북한에서도 안 나오겠네요.
+43. HENRIQUE: Noventa e sete por cento. Nem na Coreia do Norte. Isso tem nome: curral eleitoral.
+    엔히키: 97퍼센트. 북한에서도 안 나오겠네요. 그런 걸 가두리 표밭이라고 하죠.
 
 44. VALDOMIRO: É o carinho do povo, doutor. O povo é grato, por mais que reclame.
     발도미루: 주민들 애정이에요, 선생. 아무리 불평해도 주민들은 고마워해요.
@@ -254,10 +254,10 @@
     엔히키: 그 공책 봐도 될까요?
 
 77. BENTO: (lendo) "Medição três. Estrutura concluída, cem por cento. Valor liberado: dois milhões e cem. Pagamento via PagLivre."
-    벤투: (읽으며) "3차 공정 확인. 골조 완료, 100퍼센트. 지급액 210만. 팍리브리로 지급."
+    벤투: (읽으며) "3차 공정 확인. 골조 완료, 100퍼센트. 지급액 210만. 파그리브리로 지급."
 
-78. HENRIQUE: PagLivre. Uma prefeitura do Maranhão pagando por uma fintech de São Paulo. Isso é desvio com recibo.
-    엔히키: 팍리브리. 마라냥의 시청이 상파울루 핀테크를 통해 돈을 낸다. 영수증 달린 횡령이네요.
+78. HENRIQUE: PagLivre. Uma prefeitura do Maranhão pagando via fintech paulista. É desvio com nota fiscal fria.
+    엔히키: 파그리브리. 마라냥의 시청이 상파울루 핀테크를 통해 돈을 낸다. 가짜 세금계산서로 빼돌린 거네요.
 
 79. BENTO: Eu não entendo dessas palavras. Mas o nome era bonito. Livre.
     벤투: 그런 말은 난 모르오. 근데 이름은 예뻤지. 자유.
@@ -304,7 +304,7 @@
     플라비우: 숙성 단계에 있는 병원이죠. 적고 싶으시면, 전문 용어예요.
 
 93. HENRIQUE: E a Alvorada recebe pela PagLivre. Termo técnico também?
-    엔히키: 알보라다는 팍리브리로 돈을 받고요. 그것도 전문 용어예요?
+    엔히키: 알보라다는 파그리브리로 돈을 받고요. 그것도 전문 용어예요?
 
 94. FLÁVIO: Isso é logística financeira. Por que o senhor está me ligando, Henrique?
     플라비우: 그건 금융 물류죠. 왜 저한테 전화하셨죠, 엔히키?
@@ -414,7 +414,7 @@
      데보라: 그래서 뭘 찾았어요?
 
 129. HENRIQUE: Um hospital de oito milhões feito de areia e cabra. Pago pela PagLivre.
-     엔히키: 모래랑 염소로 지은 8백만짜리 병원. 팍리브리로 결제된.
+     엔히키: 모래랑 염소로 지은 8백만짜리 병원. 파그리브리로 결제된.
 
 130. DÉBORA: Emenda parlamentar. Se tiver deputado no meio, isso é com o STF, Henrique. Foro privilegiado.
      데보라: 의원 예산이요. 의원이 끼어 있으면 대법원 소관이에요, 엔히키. 고위공직자 특별 관할이죠.

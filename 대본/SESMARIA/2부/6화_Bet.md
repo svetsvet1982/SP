@@ -39,7 +39,7 @@
 06. HENRIQUE: Que galera? Você tem dezessete anos.
     엔히키: 무슨 사람들? 넌 열일곱 살이야.
 
-07. BIA: Eu não aposto, relaxa. Mas metade da minha sala aposta, mesmo que ninguém admita.
+07. BIA: Eu não aposto, relaxa. Mas metade da minha sala joga em bet, mesmo que ninguém admita.
     비아: 난 베팅 안 해, 진정해. 근데 아무도 인정은 안 해도 우리 반 절반은 해.
 
 08. HENRIQUE: Menor de idade não pode apostar, nem que o pai deixe.
@@ -52,10 +52,10 @@
     엔히키: 결제는? 자기 이름으로 된 계좌도 없는데, 돈이 어떻게 들어가?
 
 11. BIA: Pix. Cai na hora. Por um aplicativo aí. PagLivre, eu acho.
-    비아: 픽스. 바로 들어가. 무슨 앱으로. 팍리브리였던 것 같아.
+    비아: 픽스. 바로 들어가. 무슨 앱으로. 파그리브리였던 것 같아.
 
 12. HENRIQUE: PagLivre.
-    엔히키: 팍리브리.
+    엔히키: 파그리브리.
 
 13. BIA: Que cara é essa? Você conhece?
     비아: 표정 왜 그래? 알아?
@@ -310,7 +310,7 @@
     엔히키: 당신 돈은 어디로 들어와요?
 
 95. DUDU: Numa conta da PagLivre. Mas eu só fico com metade.
-    두두: 팍리브리 계좌로요. 근데 난 절반만 가져요.
+    두두: 파그리브리 계좌로요. 근데 난 절반만 가져요.
 
 96. LUÍSA: Metade? E a outra metade?
     루이자: 절반? 나머지 절반은?
@@ -322,7 +322,7 @@
     엔히키: 매달 현금 백만을 뺀다고요? 그건 교과서적인 돈세탁이에요, 두두.
 
 99. DUDU: Não. A PagLivre manda entregar aqui, num carro-forte sem logotipo, pra que ninguém pergunte.
-    두두: 아뇨. 아무도 안 묻게 팍리브리가 로고 없는 현금 수송차로 여기까지 보내요.
+    두두: 아뇨. 아무도 안 묻게 파그리브리가 로고 없는 현금 수송차로 여기까지 보내요.
 
 100. LUÍSA: E o cara leva pra onde?
      루이자: 그 남자는 그걸 어디로 가져가요?

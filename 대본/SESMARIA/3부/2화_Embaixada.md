@@ -23,7 +23,7 @@
     엘레나: 외람되지만, 그랜트 씨. 서한은 협상이 아니에요.
 
 02. GRANT: Com todo o respeito, conselheira. A carta é um convite ao diálogo, embora o tom pareça duro.
-    그랜트: 실례지만, 참사관님. 그 서한은 대화로의 초대입니다. 어조가 거칠게 보이긴 해도요.
+    그랜트: 외람되지만, 참사관님. 그 서한은 대화로의 초대입니다. 어조가 거칠게 보이긴 해도요.
 
 03. HELENA: Um convite com data de execução. Primeiro de agosto.
     엘레나: 집행 날짜가 박힌 초대장이네요. 8월 1일.
@@ -105,8 +105,8 @@
 28. HENRIQUE: Ele diz que vende soja americana.
     엔히키: 본인 말로는 미국 콩을 판대.
 
-29. HELENA: Ele nunca falou de soja numa reunião. Nem uma vez, por mais que o tema fosse agricultura.
-    엘레나: 회의에서 콩 얘기는 한 번도 안 했어요. 한 번도요. 주제가 아무리 농업이었어도.
+29. HELENA: Ele nunca falou de soja numa reunião. Nem uma vez, ainda que a pauta fosse agricultura.
+    엘레나: 회의에서 콩 얘기는 한 번도 안 했어요. 한 번도요. 의제가 농업이었는데도요.
 
 30. HENRIQUE: Do que ele fala?
     엔히키: 그럼 무슨 얘길 하는데?
@@ -118,7 +118,7 @@
     엔히키: 그건 정보 업무야. 아니면 방첩이든가. 무역은 아니지.
 
 33. HELENA: Com todo o respeito, Henrique. Hoje, para quem trabalha numa embaixada, é a mesma coisa.
-    엘레나: 실례지만, 엔히키. 요즘 대사관에서 일하는 사람에겐 그게 그거예요.
+    엘레나: 외람되지만, 엔히키. 요즘 대사관에서 일하는 사람에겐 그게 그거예요.
 
 34. HENRIQUE: Você está aqui oficialmente?
     엔히키: 여기 공식적으로 온 거야?
@@ -255,7 +255,7 @@
     엔히키: 그 땅은 누구 거야?
 
 78. HELENA: Oficialmente, de uma mineradora pequena. Na prática, de uma família de senador cujo nome eu não vou dizer.
-    엘레나: 공식적으론 작은 광산 회사 거예요. 실제론 내가 이름을 말하지 않을 어느 상원의원 가문 거고요.
+    엘레나: 공식적으론 작은 광산 회사 거예요. 실제론 어느 상원의원 가문 거고요. 이름은 말 안 할 거예요.
 
 79. HENRIQUE: Leme.
     엔히키: 레미.
@@ -296,7 +296,7 @@
     잭: 브라질리아는 좁죠. 다들 서로 압니다. 우리나라에서도 그건 범죄가 아닐 겁니다.
 
 91. HENRIQUE: Não. É método.
-    엔히키: 아니죠. 방법론이죠.
+    엔히키: 아니죠. 수법이죠.
 
 92. JACK: O senhor leu o documento sobre o ministro?
     잭: 대법관에 관한 문서는 읽으셨습니까?
@@ -439,7 +439,7 @@
      엔히키: 따라가. 차 세 대 간격.
 
 138. TATU: Dois e meio. Eu sou sargento, não sou santo.
-     타투: 두 대 반이요. 전 부사관이지 성인은 아니거든요.
+     타투: 두 대 반이요. 전 중사지 성인군자는 아니거든요.
 
 139. HENRIQUE: O scanner. O que ele mostra?
      엔히키: 스캐너. 뭐가 떠?

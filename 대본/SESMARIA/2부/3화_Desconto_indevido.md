@@ -9,9 +9,9 @@
 > - 반영 현안: P4 (INSS 연금 무단 「협회비」 공제 사기)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 18단어 이내(낭독 예외 1회: 82번 턴). 낭독 턴은 30단어 이내.
-> - 문법 초점: 미래 접속법(se for, assim que eu acordar, se alguém quiser), 반과거 접속법(como se fosse, se ele estivesse vivo, pra que eu guardasse), 조건법(seria, lembraria, perderia), 현재 접속법(antes que, embora, por mais que)
+> - 문법 초점: 미래 접속법(se for, assim que eu acordar, se alguém quiser), 반과거 접속법(como se fosse, se ele estivesse vivo, pediu que eu guardasse), 조건법(seria, saberia, perderia), 현재 접속법(antes que, embora, por mais que)
 > - 핵심 어휘: laranja, desvio/desviar, operador financeiro, desconto indevido, benefício, extrato, associação de fachada, lista de presença, cadastro
-> - 이번 화의 복선 설치: Gerson의 「Eu também sou laranja」와 「Faria Lima의 변호사 사무실」(→2부 8~9화 Marcela) · 「Se eu sumir, procura minha mulher」 · 정체불명의 목소리가 Henrique의 성 「Sakamoto」를 부른다(→2부 4화 Irmandade) · Seu Osvaldo가 기억하는 Henrique 아버지의 파업(→2부 7화, 5부)
+> - 이번 화의 복선 설치: Gerson의 「Eu também sou laranja」와 「Faria Lima의 사무실」(→2부 8~9화 Marcela) · 「Se eu sumir, procura minha mulher」 · 정체불명의 목소리가 Henrique의 성 「Sakamoto」를 부른다(→2부 4화 Irmandade) · Seu Osvaldo가 기억하는 Henrique 아버지의 파업(→2부 7화, 5부)
 > - 이번 화의 복선 회수: 2부 2화 「Velho tem cadastro limpo」 · 42헤알짜리 입금 수천 건 · Débora의 「Regra cinco: família fora disso」를 Henrique가 깬다 · 계단 세기
 
 ---
@@ -47,8 +47,8 @@
 09. DONA KEIKO: Eu? Eu sou sócia da paróquia e do Corinthians. Só.
     도나 케이코: 내가? 난 성당이랑 코린치안스 회원이야. 그게 다야.
 
-10. HENRIQUE: Desde quando isso está saindo? Se for antigo, a gente pede tudo de volta.
-    엔히키: 이게 언제부터 빠져나갔어요? 오래된 거면 전부 돌려받으면 돼요.
+10. HENRIQUE: Desde quando isso está saindo? Se for desconto indevido, a gente pede tudo de volta.
+    엔히키: 이게 언제부터 빠져나갔어요? 부당 공제면 전부 돌려받을 수 있어요.
 
 11. BIA: Vó, deixa eu ver. Pai, tem desde... junho de 2022.
     비아: 할머니, 나 좀 보자. 아빠, 이거…… 2022년 6월부터야.
@@ -106,8 +106,8 @@
 28. DONA KEIKO: Assinei a lista de presença. Da missa. Era só isso.
     도나 케이코: 출석부에 서명했지. 미사 출석부. 그게 다야.
 
-29. BIA: Pai, isso é golpe de manual: a lista de presença que você assinar vira contrato.
-    비아: 아빠, 이거 교과서 사기야. 서명한 출석부가 계약서가 되는 거.
+29. BIA: Pai, isso é golpe de manual: qualquer lista que você assinar vira contrato.
+    비아: 아빠, 이거 교과서 사기야. 뭐든 서명만 하면 그게 계약서가 되는 거.
 
 30. HENRIQUE: Onde você aprendeu isso?
     엔히키: 너 그거 어디서 배웠어?
@@ -192,8 +192,8 @@
 56. JAIR: Jair. Chaveiro há trinta anos, aqui do lado.
     자이르: 자이르요. 바로 옆에서 30년째 열쇠 일 해요.
 
-57. HENRIQUE: Quando foi que eles saíram daqui? O senhor se lembraria da data?
-    엔히키: 그 사람들 언제 나갔어요? 날짜 기억나세요?
+57. HENRIQUE: Quando foi que eles saíram daqui? O senhor saberia dizer a data?
+    엔히키: 그 사람들 언제 나갔어요? 혹시 날짜를 아세요?
 
 58. JAIR: Saíram? Rapaz, eles nunca entraram de verdade.
     자이르: 나갔냐고요? 이 양반아, 제대로 들어온 적도 없어요.

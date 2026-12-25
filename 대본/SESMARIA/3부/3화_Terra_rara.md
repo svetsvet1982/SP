@@ -195,7 +195,7 @@
     엔히키: 세하 도우라다에서 일하셨나요?
 
 58. TEREZA: Dois anos. Fiz o primeiro mapa de teor da jazida, antes que alguém pensasse em esconder.
-    테레자: 2년이요. 누가 숨길 생각을 하기도 전에 그 광상의 첫 품위도를 내가 만들었죠.
+    테레자: 2년이요. 누가 숨길 생각을 하기도 전에 그 광상의 첫 품위 분포도를 내가 만들었죠.
 
 59. HENRIQUE: Teor é a quantidade de minério na rocha?
     엔히키: 품위라는 게 암석 속 광물의 양이죠?

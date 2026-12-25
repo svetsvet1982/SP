@@ -44,8 +44,8 @@
 08. HENRIQUE: Que vírgula?
     엔히키: 무슨 쉼표?
 
-09. MARCELA: «Sem saber, por confiar demais.» Até na absolvição ele me cobra juros.
-    마르셀라: 「모르고, 너무 믿어서.」 무죄로 빼 주면서도 이자를 받아.
+09. MARCELA: «Sem saber, por confiar demais.» Até pra me livrar, ele me cobra juros.
+    마르셀라: 「모르고, 너무 믿어서.」 날 빼 주면서도 이자를 받아.
 
 10. HENRIQUE: Você vai voltar a advogar, se a OAB deixar?
     엔히키: 변호사협회가 허락하면 다시 변호사 일 할 거야?
@@ -154,7 +154,7 @@
 44. DONA KEIKO: Nossa... Ara, ara. Devolveram.
     도나 케이코: 세상에…… 아라, 아라. 돌려줬네.
 
-45. HENRIQUE: Foram a senhora e mais quatrocentos e doze mil pessoas que nunca assinaram nada.
+45. HENRIQUE: A senhora e mais quatrocentas e doze mil pessoas que nunca assinaram nada.
     엔히키: 엄마랑, 아무것도 서명한 적 없는 41만 2천 명이요.
 
 46. DONA KEIKO: A dona Zélia também? E o seu Osvaldo?
@@ -300,7 +300,7 @@
     엔히키: 그 다섯 중에 비토리아랑 커피 마시는 사람은요?
 
 92. DÉBORA: Talvez nenhum. Talvez o gabinete de um deles, onde ninguém assina nada.
-    데보라: 아무도 아닐 수도 있죠. 아니면 아무도 서명 안 하는 그들 중 누군가의 사무실이거나.
+    데보라: 아무도 아닐 수도 있죠. 아니면 그중 한 사람의 사무실이거나. 아무도 서명 안 하는 곳이요.
 
 93. HENRIQUE: Ou talvez a Vitória não precisasse ler. Ela sabia a hora que eu assinei.
     엔히키: 아니면 비토리아는 읽을 필요도 없었거나. 내 서명 시각을 알았으니까.
@@ -308,8 +308,8 @@
 94. DÉBORA: Como você sabe disso?
     데보라: 그건 어떻게 알아요?
 
-95. HENRIQUE: Eu não sei. Eu calculo, igual ao Lourenço, que era operador financeiro e sabia tudo.
-    엔히키: 몰라요. 계산하는 거죠. 모든 걸 알던 자금책 로렌수처럼.
+95. HENRIQUE: Eu não sei. Eu calculo, igual ao Lourenço. Coisa de operador financeiro.
+    엔히키: 몰라요. 계산하는 거죠. 로렌수처럼. 자금책들이 하는 식으로.
 
 96. DÉBORA: A operação foi um sucesso, Henrique. Quarenta e uma prisões. Mais de um bilhão bloqueado.
     데보라: 작전은 성공했어요, 엔히키. 체포 41명. 10억 넘게 동결.

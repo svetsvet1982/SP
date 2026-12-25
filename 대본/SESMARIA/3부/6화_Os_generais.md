@@ -53,7 +53,7 @@
     엘리우: 적은 전화와 앱을 찾지. 이상하게 들려도, 이젠 아무도 무전기를 기억 못 해.
 
 12. BRITO: Positivo, senhor. Chamando "Cevador". Cevador, aqui Toca. Câmbio.
-    브리투: 알겠습니다. "미끼꾼" 호출. 미끼꾼, 여기는 굴. 오버.
+    브리투: 알겠습니다, 장군님. "미끼꾼" 호출. 미끼꾼, 여기는 굴. 오버.
 
 13. HÉLIO: Diga a ele que a batida continua marcada para o dia dois, aconteça o que acontecer.
     엘리우: 무슨 일이 있어도 몰이는 2일로 그대로라고 전하게.
@@ -133,7 +133,7 @@
     엔히키: 타투.
 
 38. TATU: O que fala no rádio. O que diz "positivo, senhor" como se ainda batesse continência.
-    타투: 무전으로 말하는 사람. 아직도 경례하는 것처럼 "네, 장군님" 하는 사람.
+    타투: 무전으로 말하는 사람. 아직도 경례하는 것처럼 "알겠습니다, 장군님" 하는 사람.
 
 39. HENRIQUE: Quem é?
     엔히키: 누군데?
@@ -281,7 +281,7 @@
 ### 절정 — 새벽 4시, Ceilândia, Tatu의 차고
 
 86. TATU: Chefe, eu juro. Os faróis estavam desligados; se não estivessem, eu teria visto.
-    타투: 대장, 맹세해요. 전조등은 꺼져 있었어요. 안 꺼져 있었으면 내가 봤겠죠.
+    타투: 대장, 맹세해요. 전조등은 꺼져 있었어요. 켜져 있었으면 내가 알아챘겠죠.
 
 87. HENRIQUE: A luz do scanner, Tatu. A telinha verde, que dava para ver de longe.
     엔히키: 스캐너 불빛이야, 타투. 멀리서도 보였을 그 초록 화면.
@@ -289,8 +289,8 @@
 88. TATU: Trinta anos de quartel e eu esqueço a telinha. Se o coronel soubesse, ia rir de mim.
     타투: 30년 군 생활에 그 화면을 깜빡하다니. 대령이 알면 날 비웃겠네.
 
-89. HENRIQUE: A gente saiu a tempo, antes que ele chegasse. E temos quatro horas de gravação.
-    엔히키: 그가 오기 전에 제때 빠져나왔어. 그리고 녹음이 네 시간 분량이야.
+89. HENRIQUE: A gente saiu a tempo, antes que ele chegasse. E temos duas horas de gravação.
+    엔히키: 그가 오기 전에 제때 빠져나왔어. 그리고 녹음이 두 시간 분량이야.
 
 90. NANDA: Bom dia, velharada. Quebrei a chave. Bota pra tocar o trecho três, que é o que interessa.
     난다: 좋은 아침, 영감님들. 키 깨졌어. 3번 구간 틀어 봐. 그게 핵심이야.
@@ -365,7 +365,7 @@
      엔히키: 아니면 맞는 계획을 틀린 시간에. 아니면 틀린 표적으로. 우리가 엉뚱한 데로 달려가게.
 
 114. TATU: Chefe, com todo o respeito. Isso é paranoia de nível general, se o senhor me permite.
-     타투: 대장, 실례지만. 이건 장군급 피해망상이에요. 이렇게 말해도 된다면.
+     타투: 대장, 외람되지만. 이건 장군급 피해망상이에요. 이렇게 말해도 된다면.
 
 115. HENRIQUE: É por isso que eu ainda estou vivo, sargento, embora às vezes não pareça.
      엔히키: 그래서 내가 아직 살아 있는 거야, 중사. 가끔은 안 그래 보여도.
@@ -389,7 +389,7 @@
      엔히키: 그럼 2일엔 광장 근처에 가지 마. 아무리 가고 싶어도.
 
 122. TATU: Com todo o respeito, chefe. Negativo.
-     타투: 외람되지만, 대장. 그건 못 따릅니다.
+     타투: 외람되지만, 대장. 안 됩니다.
 
 123. HENRIQUE: Isso é uma ordem, Tatu. Eu não queria ter que repetir.
      엔히키: 이건 명령이야, 타투. 두 번 말하게 하지 마.
@@ -481,4 +481,4 @@
 
 ## 다음 화 예고
 
-3부 7화 — «Duas bandeiras» — 같은 날, 오전엔 조깅 코스의 Jack, 오후엔 Liberdade 찻집의 Lin. 두 사람 모두 같은 파일을 원하고, Henrique는 각자에게 다른 거짓말을 한다. 그날 밤, 두 거짓말을 정리하던 Nanda의 문을 누군가 두드린다.
+3부 7화 — «Duas bandeiras» — 같은 날, 오전엔 조깅 코스의 Jack, 오후엔 Liberdade 찻집의 Lin. 두 사람 모두 같은 파일을 원하고, Henrique는 각자에게 다른 거짓말을 한다. 그날 밤, 두 거짓말을 정리하던 Nanda가 있는 아파트 문을 누군가 두드린다.

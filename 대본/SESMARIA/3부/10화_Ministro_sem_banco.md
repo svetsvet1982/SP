@@ -9,7 +9,7 @@
 > - 반영 현안: P6(Magnitsky 제재 — 판사의 카드가 자판기에서도 거부된다) · P2(재판 다음 날의 정국)
 > - 난이도: B2 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 20단어 이내(낭독 턴은 30단어 이내, 예외 2회: 113·114번 턴 — 음성사서함 안내와 Tatu의 음성메시지).
-> - 문법 초점: imperfeito do subjuntivo (como se fosse, nem que a Globo peça, desde que fossem, sem que ele visse, caso houvesse) · condicional (seria, saberia, pediria) · 과거 반사실 (se tivesse chegado antes, teria economizado) · 판결문식 격식체 · por mais que / embora
+> - 문법 초점: imperfeito do subjuntivo (como se fosse, desde que fossem, sem que ele visse, caso houvesse) · presente do subjuntivo (nem que a Globo peça) · condicional (seria, saberia, pediria) · 과거 반사실 (se ele tivesse chegado meia hora antes / se eu tivesse descoberto isso em 1990, teria economizado) · 판결문식 격식체 · por mais que / embora
 > - 핵심 어휘: sanção, soberania, Itamaraty, acórdão, golpista (재활용: propina)
 > - 이번 화의 복선: **F8 설치** TATU 「Positivo, chefe.」(→ 4부 11화 「Positivo, Tatu.」, 5부 12화) · Henrique의 고백 미수 「Fui eu que escrevi...」(→ 5부 9화 HSP-01) · RUI 「Os mártires de verdade nunca são os que eles escolhem.」 · Tatu의 10헤알 지폐(→ 3부 12화 장례식) · 「a velha senhora」 무전기의 상속(→ 4부 11화)
 
@@ -23,7 +23,7 @@
     파트리시아 박사: 가족이세요?
 
 02. HENRIQUE: Sou o que ele tem aqui, já que a filha não fala com ele. Como ele está?
-    엔히키: 딸이 그 사람이랑 말을 안 하니, 여기선 제가 그 사람한테 있는 전부예요. 상태가 어떤가요?
+    엔히키: 딸이 그 사람이랑 말을 안 해서, 여기 그 사람 곁엔 저뿐이에요. 상태가 어떤가요?
 
 03. DRA. PATRÍCIA: A bala atravessou o fígado. Ele perdeu muito sangue antes de chegar, mais do que o corpo aguenta.
     파트리시아 박사: 총알이 간을 관통했어요. 도착 전에 피를 너무 많이, 몸이 감당할 수 있는 것 이상으로 흘렸고요.
@@ -55,8 +55,8 @@
 12. HENRIQUE: Riu do quê?
     엔히키: 뭐가 웃겼대요?
 
-13. DRA. PATRÍCIA: Disse que o Exército errou a previsão, porque ele achava que morreria de cerveja.
-    파트리시아 박사: 군대 예측이 틀렸대요. 자기는 맥주로 죽을 줄 알았다면서요.
+13. DRA. PATRÍCIA: Disse que errou a previsão, porque sempre achou que morreria de cerveja.
+    파트리시아 박사: 예측이 빗나갔대요. 늘 맥주로 죽을 줄 알았다면서요.
 
 14. HENRIQUE: Posso entrar?
     엔히키: 들어가도 돼요?
@@ -91,7 +91,7 @@
     엔히키: 타투……
 
 24. TATU: Nada de "Tatu" com essa voz, como se eu já tivesse ido. Me conta. O ministro?
-    타투: 이미 간 사람한테 하듯 그런 목소리로 "타투" 하지 마요. 얘기해 줘요. 판사님은?
+    타투: 이미 간 사람한테 하듯 그런 목소리로 "타투" 하지 마요. 얘기해 줘요. 대법관님은?
 
 25. HENRIQUE: Em casa, inteiro. E os generais golpistas foram condenados.
     엔히키: 집에 계셔, 멀쩡하게. 그리고 쿠데타 장군들은 유죄 받았고.
@@ -180,16 +180,16 @@
     타투: 이것 봐라. 대법관님이 내 병실에. 잠옷 차림으로요?
 
 53. RUI: De moletom, sargento. A toga ficou no tribunal, onde ainda está, graças ao senhor.
-    후이: 운동복이요, 중사. 법복은 법원에 두고 왔소. 당신 덕분에 아직 거기 있을 수 있는 거고.
+    후이: 운동복이오, 중사. 법복은 법원에 두고 왔소. 당신 덕분에 아직 거기 있을 수 있는 거고.
 
 54. HENRIQUE: Ministro, o senhor não devia estar aqui, sem escolta, depois do que aconteceu.
-    엔히키: 판사님, 그런 일이 있었는데 경호도 없이 여기 계시면 안 돼요.
+    엔히키: 대법관님, 그런 일이 있었는데 경호도 없이 여기 계시면 안 돼요.
 
 55. RUI: A escolta está no corredor: dois homens dormindo em pé, como se estivessem de guarda num quartel.
     후이: 경호원은 복도에 있소. 부대 보초라도 서는 것처럼 둘이 선 채로 졸고 있지.
 
 56. TATU: Igual quartel. Senta, ministro. A cadeira é ruim, mas é democrática.
-    타투: 부대랑 똑같네. 앉으세요, 판사님. 의자는 나빠도 민주적이에요.
+    타투: 부대랑 똑같네. 앉으세요, 대법관님. 의자는 나빠도 민주적이에요.
 
 57. RUI: Eu queria trazer alguma coisa, flores ou um livro. Mas não consegui, por motivos que o senhor imagina.
     후이: 뭔가 가져오고 싶었소, 꽃이나 책이나. 하지만 짐작하시는 이유로 그러지 못했지.
@@ -237,7 +237,7 @@
     후이: 아니, 어느 주머니엔가 동전이 있소. 어라, 어디 갔지? 분명 여기 있었는데.
 
 72. HENRIQUE: Ministro, o senhor está tremendo.
-    엔히키: 판사님, 떨고 계세요.
+    엔히키: 대법관님, 떨고 계세요.
 
 73. RUI: Estou. Comecei há três horas, como se o corpo só agora tivesse entendido a rampa.
     후이: 그렇소. 세 시간 전부터. 이제야 몸이 경사로 일을 이해한 것처럼.
@@ -267,7 +267,7 @@
     후이: 법복 40년이오. 이제 원한다 해도 다른 식으로 말할 줄을 모를 거요.
 
 82. TATU: Ministro! Toma. Uma nota de dez. Do meu bolso da calça.
-    타투: 판사님! 받으세요. 10헤알짜리. 제 바지 주머니에서요.
+    타투: 대법관님! 받으세요. 10헤알짜리. 제 바지 주머니에서요.
 
 83. RUI: Sargento, eu não posso aceitar. Seria impróprio para um juiz.
     후이: 중사, 난 받을 수 없소. 판사로서 부적절한 일이오.
@@ -281,7 +281,7 @@
 ### 절정 — 같은 병실, 새벽 3시
 
 86. TATU: O ministro foi embora?
-    타투: 판사님 가셨어요?
+    타투: 대법관님 가셨어요?
 
 87. HENRIQUE: Foi. Levou a nota de dez e disse que vai emoldurar, como se fosse um diploma.
     엔히키: 가셨어. 10헤알 가져가셨고, 무슨 졸업장처럼 액자에 넣으시겠대.
@@ -290,7 +290,7 @@
     타투: 액자요? 난 커피 마시라고 준 거지, 박물관 만들라고 준 게 아닌데, 참.
 
 89. HENRIQUE: Ele tomou. Eu paguei sem que ele visse.
-    엔히키: 마셨어. 판사님 모르게 내가 냈어.
+    엔히키: 마셨어. 대법관님 모르게 내가 냈어.
 
 90. TATU: Chefe, o senhor é bom em fazer coisa escondida. Bom até demais.
     타투: 대장, 몰래 뭘 하는 데는 선수네요. 지나칠 정도로.

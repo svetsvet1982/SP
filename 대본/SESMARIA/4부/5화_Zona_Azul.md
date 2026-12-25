@@ -13,7 +13,7 @@
 > - 핵심 어휘: garimpo/garimpeiro, terra indígena, demarcação, cúpula · 복습(이전 부): araponga, Itamaraty
 > - 언어 포인트: 보안·출입 어휘(credencial, crachá, leitor, segunda via, registro de acesso, escolta), 헤시피 말투(visse, arretado), 영어–포르투갈어 코드 스위칭
 > - 이번 화의 복선 설치: 개최국 요청 코드 「AE-PR-01」 — 대통령실 특별보좌관실(→9화 Otávio) · Henrique의 이름이 블루존 안을 돌아다닌다(→6화 「누명」 설계) · Bira의 PF 진술(→12화)
-> - 복선 회수: 3부 4화 Débora의 지방 전보(Tabatinga) · 3부 10화 Tatu의 「Positivo」(130번 턴, 무전 속 한마디에 굳는 Henrique) · 4화 강 위 매복(Bira의 어깨, 같은 밤 Kauã의 보트 피격 → 8화) · 1화 「A polícia veio, comeu peixe e foi embora.」 · Henrique의 숫자 세기(줄 선 사람 208명)
+> - 복선 회수: 3부 4화 Débora의 지방 전보(Tabatinga) · 3부 10화 Tatu의 「Positivo」(130번 턴, 무전 속 한마디에 굳는 Henrique) · 4화 강 위 매복(Bira의 어깨, 같은 밤 Kauã의 보트 피격 → 8화) · 1화 「A polícia veio, comeu peixe… e foi embora.」(78번 턴 「Comeu peixe e foi embora」) · Henrique의 숫자 세기(줄 선 사람 208명)
 
 ---
 
@@ -63,7 +63,7 @@
 14. SEGURANÇA: Sir, a security officer is coming. Wait here, please.
     보안요원: 선생님, 보안 담당관이 오고 있습니다. 여기서 기다리세요.
 
-15. HENRIQUE: Ótimo. Adoro esperar quem vem me explicar alguma coisa que eu já desconfio.
+15. HENRIQUE: Ótimo. Adoro esperar quem vem me explicar alguma coisa de que eu já desconfio.
     엔히키: 좋네요. 이미 짐작 가는 걸 설명해 주러 오는 사람 기다리는 거, 아주 좋아하죠.
 
 ### 장면 1 — 유엔 보안 사무실(컨테이너), 오전 9시 10분
@@ -144,10 +144,10 @@
     나오미: 까다로운 분이시네요, 프라두 씨. 이미 그런 말 들어 보셨겠죠.
 
 41. HENRIQUE: Minha ex-mulher assinaria embaixo, em duas vias e com firma reconhecida.
-    엔히키: 제 전처도 동의할 거예요. 두 부에, 공증까지 받아서.
+    엔히키: 제 전처라면 거기에 서명까지 할 거예요. 두 부에, 공증까지 받아서.
 
 42. NAOMI: Look. Tem uma coisa estranha no sistema. Off the record, para que fique claro.
-    나오미: 이봐요. 시스템에 이상한 게 있어요. 비공식이에요, 분명히 해 두죠.
+    나오미: 저기요. 시스템에 이상한 게 있어요. 비공식이에요, 분명히 해 두죠.
 
 43. HENRIQUE: Off the record é a minha língua materna, senhora Clarke.
     엔히키: 비공식은 제 모국어예요, 클라크 씨.
@@ -215,7 +215,7 @@
     데보라: 누가 나에 대해 그런 소릴 했어요?
 
 64. BIRA: Ele. O joalheiro, que de joalheiro não tem nada.
-    비라: 이 사람이요. 보석상이라면서 보석상은 하나도 아닌 이 사람.
+    비라: 이 사람이요. 보석상이라면서 보석상 같은 구석은 하나도 없는 이 사람.
 
 65. DÉBORA: Joalheiro. Arretado. Pode falar, seu Bira. Estou gravando, e tudo que o senhor disser fica registrado.
     데보라: 보석상이라. 기막히네. 말씀하세요, 비라 씨. 녹음 중이고, 하시는 말은 다 기록돼요.
@@ -226,8 +226,8 @@
 67. DÉBORA: Fato. O senhor viu os dois grupos? Com os seus olhos, sem que ninguém tenha contado?
     데보라: 사실 확인. 두 무리를 다 봤어요? 누가 말해 준 게 아니라 직접 눈으로?
 
-68. BIRA: Com estes dois olhos. E com este ombro furado, que não me deixa mentir.
-    비라: 이 두 눈으로요. 그리고 거짓말 못 하게 하는 이 구멍 난 어깨로.
+68. BIRA: Com estes dois olhos. E com este ombro baleado, que não me deixa mentir.
+    비라: 이 두 눈으로요. 그리고 거짓말 못 하게 하는 이 총 맞은 어깨로.
 
 69. DÉBORA: Prova. O senhor tem foto, vídeo, alguma coisa que um juiz aceite?
     데보라: 증거요. 판사가 받아 줄 만한 사진, 영상, 뭐라도 있어요?
@@ -282,7 +282,7 @@
 
 ### 절정 — 오전 11시, 유엔 보안 사무실
 
-86. NAOMI: Delegada Nascimento. Eu não sabia que vocês dois fossem amigos.
+86. NAOMI: Delegada Nascimento. Eu não sabia que vocês dois eram amigos.
     나오미: 나시멘투 수사관님. 두 분이 친구인 줄은 몰랐네요.
 
 87. DÉBORA: Não somos. Somos colegas de desconfiança, o que é outra coisa.
