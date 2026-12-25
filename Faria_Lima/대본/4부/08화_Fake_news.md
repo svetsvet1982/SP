@@ -199,8 +199,8 @@
 55. LÚCIA: E o que é que eu falo, então?
     루시아: 그럼 나는 뭘 말해요?
 
-56. HELENA: A verdade: que aquela voz não é a senhora. Depois mostra como aquilo foi feito.
-    엘레나: 진실이요. 그 목소리가 박사님이 아니라는 거요. 그다음에 어떻게 만들어졌는지 보여 주세요.
+56. HELENA: A verdade: que aquela voz não é da senhora. Depois, mostre como aquilo foi feito.
+    엘레나: 진실이요. 그 목소리가 박사님 목소리가 아니라는 거요. 그다음에 어떻게 만들어졌는지 보여 주세요.
 
 57. BIA: Eu monto as duas falas lado a lado, a do comercial e a do áudio falso.
     비아: 제가 두 개를 나란히 붙일게요. 광고 속 말이랑 가짜 음성 속 말을요.
@@ -395,7 +395,7 @@
 119. LÚCIA: Helena, o dia acabou, e eu ainda estou de pé. Obrigada.
     루시아: 엘레나, 하루가 끝났는데 나는 아직 서 있네요. 고마워요.
 
-120. HELENA: Agradece ao Fred, ao arquivo bruto e à dona Socorro.
+120. HELENA: Agradeça ao Fred, ao arquivo bruto e à dona Socorro.
     엘레나: 프레드한테 고마워하세요. 원본 파일이랑 도나 소코후한테도요.
 
 ---

@@ -8,7 +8,7 @@
 > - 등장인물: Bia, Helena, Thiago, Dona Socorro
 > - 경영 개념: 포렌식 분석(기록 대조·교차 검증), 패턴 인식과 증거의 차이, 자금 흐름 추적(follow the money), 이해상충 구조도
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2 · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
-> - 문법 포인트: 접속법 대과거 *Se eu tivesse sabido...*, *Se eu soubesse antes...*, 간접화법 정리
+> - 문법 포인트: 접속법 불완료 + 조건법 완료 *Se você soubesse antes, não teria entrado...*, *Se eu soubesse antes...*, 간접화법 정리
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Isso não é coincidência.* / *Se eu soubesse antes...* / *Siga o dinheiro.*
 > - 복선 회수: 1화 비아의 USB(7개 회사) · 1부 9화 「R.V.」 · 2부 11화 루멘의 「R. Vasconcelos」 · 2부 13화 이페 캐피털의 정확한 제안가 · 10화 루카스의 전화와 「VLA의 특별 프로젝트」
@@ -175,7 +175,7 @@
     비아: 엄마, 우리 제 방으로 갈게요. 컴퓨터가 필요해서요.
 
 50. DONA SOCORRO: Vai, que eu levo o café, mas não fiquem até tarde, porque amanhã é domingo e tem missa.
-    도나 소코후: 가라, 커피 갖다 줄게. 근데 너무 늦게까지 있지 마. 내일 일요일이라 미사 있어.
+    도나 소코후: 가라, 커피는 내가 갖다줄게. 근데 다들 너무 늦게까진 있지 말아요. 내일 일요일이라 미사 있어요.
 
 ### O PEN DRIVE (USB)
 

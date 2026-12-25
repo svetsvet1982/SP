@@ -8,7 +8,7 @@
 > - 등장인물: Bia, Helena, Thiago, Mariana, Osvaldo, Tonico, Cooperada, Fernanda(전화)
 > - 경영 개념: 비전문가 대상 쉬운 설명(시각화), 임기 제한, 독립 감사위원회, 계약 재입찰, 이해상충 규정, 투표 설계
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2 · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
-> - 문법 포인트: 접속법 *Proponho que...*, *Que fique registrado...*, 미래 접속법 *Quem votar a favor...*
+> - 문법 포인트: 접속법 *...propõe... que os cinco grãos voltem*, *Que fique registrado...*, 미래 접속법 *Quem aprovar...*
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *De cada cem grãos, quantos ficam com vocês?* / *Não é julgamento, é regra.* / *Doeu, mas era verdade.*
 > - 복선 회수: 7화 커피콩 아이디어 · 저장고 계약 · 토니쿠의 「40년의 나중에」
@@ -20,7 +20,7 @@
 - BIA — Lupa 공동 창업자, 27세
 - OSVALDO — 오스발두 히베이루, Coopervale 조합장, 70세
 - MARIANA — 마리아나, 젊은 조합원, 29세
-- TONICO — 토니쿠, 40년 차 조합원, 오스발두의 대부 친구, 72세
+- TONICO — 토니쿠, 40년 차 조합원, 오스발두 아들의 대부이자 오랜 친구, 72세
 - COOPERADA — 총회의 여성 조합원
 - FERNANDA — 페르난다 이토, 벤처캐피털 투자 심사역, 치아구의 대학 동기 (전화)
 
@@ -125,7 +125,7 @@
     비아: 비용 60알, 조합 15알, 그리고 저장고는 5알만 가져가요. 그래서 20알이 남아요.
 
 32. TONICO: Cinco? Por que lá o armazém leva cinco e aqui leva dez?
-    토니쿠: 5알? 왜 거긴 저장고가 5알이고 여긴 10알이오?
+    토니쿠: 5알? 왜 거긴 저장고가 5알이고 여긴 10알이야?
 
 33. BIA: Essa é a pergunta, seu Tonico, e é a pergunta mais importante de hoje.
     비아: 그게 바로 질문이에요, 토니쿠 씨. 오늘 가장 중요한 질문이요.
@@ -291,7 +291,7 @@
     엘레나: 둘째는 독립 감사위원회예요. 이사진 친척은 한 명도 안 돼요.
 
 86. TONICO: Nem a mulher do compadre Zezinho?
-    토니쿠: 제지뉴 대부 친구 부인도?
+    토니쿠: 제지뉴 영감 부인도?
 
 87. HELENA: Nem ela, nem nenhum parente de quem está sendo fiscalizado.
     엘레나: 그분도요. 감시받는 사람의 친척은 아무도 안 돼요.
@@ -345,7 +345,7 @@
     오스발두: ... 고맙소, 토니쿠.
 
 104. BIA: Eles aplaudiram ele, mesmo depois de votar contra ele.
-    비아: 그분한테 박수를 쳤어요. 그분 반대에 표를 던지고 나서도요.
+    비아: 그분한테 박수를 쳤어요. 그분 뜻과 반대로 투표하고 나서도요.
 
 105. HELENA: Porque a regra não apagou a história, e era exatamente isso que eu queria que acontecesse.
     엘레나: 규칙이 역사를 지우진 않았으니까요. 내가 바란 게 바로 그거예요.

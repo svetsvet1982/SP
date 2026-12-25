@@ -8,7 +8,7 @@
 > - 등장인물: Fernanda, Thiago, Helena, Bia, Lucas, Analista
 > - 경영 개념: 유닛 이코노믹스 — 고객 획득 비용(CAC), 고객 생애가치(LTV), 허영 지표(métricas de vaidade) vs 실질 지표, 활성 사용자(MAU) 정의, 코호트 분석
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2 · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
-> - 문법 포인트: 스타트업 외래어(*pitch*, *growth*, *churn*), 접속법 *Embora cresça...*, 간접화법 *Ele disse que tinham...*
+> - 문법 포인트: 스타트업 외래어(*pitch*, *growth*, *churn*), 접속법 *Embora ela cresça...*, *Quero que vocês sejam...*, 간접화법 *Ele disse que um sócio de lá ajuda...*
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Usuário ativo é o quê, exatamente?* / *Métrica de vaidade.* / *Cada cliente custa mais do que paga.*
 > - 복선 회수: 8화 페르난다의 전화
@@ -321,8 +321,8 @@
 96. HELENA: Então quanto mais a PagFácil cresce, mais dinheiro ela perde.
     엘레나: 그럼 파그파실은 크면 클수록 돈을 더 잃는 거네요.
 
-97. THIAGO: Exatamente, porque aqui o crescimento é o problema, e não a solução.
-    치아구: 정확해요. 여기선 성장이 해결책이 아니라 문제거든요.
+97. THIAGO: Exatamente, porque, embora ela cresça todo mês, aqui o crescimento é o problema, e não a solução.
+    치아구: 정확해요. 매달 성장하긴 해도, 여기선 성장이 해결책이 아니라 문제거든요.
 
 98. LUCAS: Que caras são essas? Vocês acharam algum problema?
     루카스: 그 표정들은 뭐예요? 문제라도 찾았어요?

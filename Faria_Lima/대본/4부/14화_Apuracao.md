@@ -137,10 +137,10 @@
     루시아: 도나 시다, 저예요. 얼마예요?
 
 32. DONA CIDA: Oitenta e quatro por cento, doutora, que é melhor do que no primeiro turno.
-    도나 시다: 84%예요, 박사님. 1차 때보다 더 좋아.
+    도나 시다: 84%예요, 박사님. 1차 때보다 더 좋아요.
 
 33. DONA CIDA: E a fila na escola foi até a esquina, cheia de gente que nunca tinha votado.
-    도나 시다: 학교 앞 줄이 모퉁이까지 갔어. 투표 한 번 안 해 본 사람들로 꽉 찼지.
+    도나 시다: 학교 앞 줄이 모퉁이까지 갔어요. 투표 한 번 안 해 본 사람들로 꽉 찼고요.
 
 34. LÚCIA: Gente que nunca votou? E por que agora?
     루시아: 투표 안 해 본 사람들이요? 왜 이번에요?
@@ -250,7 +250,7 @@
     파울라: 엘레나, 파울라예요. 파티 전에 전할 소식이 하나 있어요.
 
 69. PAULA: O Ministério Público abriu investigação sobre a Pulso, e o Caio vai depor.
-    파울라: 검찰이 펄수 수사를 시작했고, 카이우가 진술할 거예요.
+    파울라: 검찰이 풀수 수사를 시작했고, 카이우가 진술할 거예요.
 
 70. HELENA: Ele vai colaborar?
     엘레나: 협조할까요?

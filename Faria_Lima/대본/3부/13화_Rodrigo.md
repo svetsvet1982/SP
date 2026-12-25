@@ -12,7 +12,7 @@
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Ninguém saiu machucado.* / *Eu não estou à venda.* / *Foi por isso que eu saí.*
 > - 복선 회수: 1부 1화 「O cliente compra certeza, não dúvida」 · 1부 14화 「Você vai voltar」 · 12화 카이우의 문자와 조이레이카의 조건
-> - 복선 설치: 카이우 「정치권에서 제안을 받았다」(→14화, 4부 4화) · 호드리구의 마지막 말 「다음엔 당신이 무엇을 팔지 보자」(→4부)
+> - 복선 설치: 카이우 「정치권에서 제안을 받았다」(→14화, 4부 4화) · 호드리구의 마지막 말 「Da próxima vez, vamos ver o que você vai vender」(다음엔 당신이 뭘 팔지 두고 봅시다 — 119턴 엘레나가 전함, →4부)
 
 ### 등장인물
 - HELENA — Lupa 공동 창업자, 39세 (주인공)
@@ -279,7 +279,7 @@
     호드리구: 카이우? 여기서 뭐 하는 거야?
 
 83. CAIO: Eu sabia que vocês viriam aqui, à mesa onde você senta desde que eu entrei na VLA.
-    카이우: 두 분이 여기 올 줄 알았어요. 제가 VLA에 들어온 뒤로 쭉 앉으시던 자리잖아요.
+    카이우: 두 분이 여기 올 줄 알았어요. 내가 VLA에 들어온 뒤로 당신이 쭉 앉던 자리잖아요.
 
 84. RODRIGO: Senta, que a Helena já está indo embora.
     호드리구: 앉아. 엘레나는 이제 가는 길이야.
@@ -388,8 +388,8 @@
 118. THIAGO: E o Rodrigo? Como ele ficou?
     치아구: 그럼 호드리구는요? 어땠어요?
 
-119. HELENA: Ficou sozinho na mesa de sempre, com uma taça de vinho e a conta.
-    엘레나: 늘 앉던 자리에 혼자 남았어요. 와인 한 잔이랑, 계산서랑.
+119. HELENA: Ficou sozinho na mesa de sempre e, quando eu me levantei, disse: "Da próxima vez, vamos ver o que você vai vender."
+    엘레나: 늘 앉던 자리에 혼자 남았어요. 내가 일어설 때 그러더군요. "다음엔 당신이 뭘 팔지 두고 봅시다."
 
 120. THIAGO: Amanhã às nove a gente protocola, e depois disso, o jornal.
     치아구: 내일 아홉 시에 접수하고, 그다음엔 신문이에요.

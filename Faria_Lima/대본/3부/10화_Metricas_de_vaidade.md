@@ -8,7 +8,7 @@
 > - 등장인물: Lucas, Thiago, Helena, Bia, Fernanda, Investidor
 > - 경영 개념: 감사인의 독립성(지분·선물·호의의 거절), 투자 의사결정과 조건부 투자(마일스톤), 코호트 데이터로 반박하기, 설득에서의 감정과 증거
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2 · 도입 15 · 장면1 35 · 장면2 34 · 절정·전환 21 · 마무리 15
-> - 문법 포인트: 접속법 불완료 *Se eu aceitasse...*, 조건법 *Eu nunca conseguiria...*, 감사 표현 *Obrigada por ter dito não*
+> - 문법 포인트: 접속법 불완료 *Eu queria que vocês dissessem...*, 조건법 *ficaria orgulhoso*, *Eu teria recomendado...*, 감사 표현 *Obrigada por ter dito não*
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Independência não se negocia.* / *Os dados de coorte mostram...* / *Obrigada por ter dito não.*
 > - 복선 회수: 9화 루카스의 「VLA 파트너가 지금도 도와준다」 · 투자 위원회
@@ -143,8 +143,8 @@
 38. BIA: E se o Lucas negar tudo?
     비아: 루카스가 다 부인하면요?
 
-39. THIAGO: Ele me mandou a proposta por mensagem depois: "Pensa com carinho no meio por cento."
-    치아구: 나중에 문자로 제안을 보냈어요. "0.5% 잘 생각해 봐요."
+39. THIAGO: Ele me mandou a proposta por mensagem depois: "Pensa com carinho no meio por cento e, na quinta, mais otimismo."
+    치아구: 나중에 문자로 제안을 보냈어요. "0.5% 잘 생각해 봐요. 목요일엔 좀 더 낙관적으로요."
 
 40. HELENA: Então você tem evidência, e o doutor Ernesto ficaria orgulhoso de você.
     엘레나: 그럼 증거가 있네요. 에르네스투 박사님이 자랑스러워하시겠어요.
@@ -271,8 +271,8 @@
 80. FERNANDA: E uma mudança na definição de usuário ativo nos relatórios que chegam à Aurora.
     페르난다: 그리고 오로라에 오는 보고서의 활성 사용자 정의를 바꾸는 것입니다.
 
-81. LUCAS: Dez milhões? Isso não paga nem seis meses de marketing!
-    루카스: 1천만이요? 그걸로는 마케팅 6개월도 못 버텨요!
+81. LUCAS: Dez milhões? Isso não paga nem dois meses de marketing!
+    루카스: 1천만이요? 그걸로는 마케팅 두 달도 못 버텨요!
 
 82. FERNANDA: Talvez seja hora de gastar menos com marketing e mais com quem já é cliente, Lucas.
     페르난다: 어쩌면 마케팅엔 덜 쓰고, 이미 고객인 사람들한테 더 쓸 때일지도요, 루카스.

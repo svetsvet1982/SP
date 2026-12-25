@@ -112,8 +112,8 @@
 27. DONA CIDA: Essa UBS de vinte e quatro horas, onde é que ela vai ficar?
     도나 시다: 그 24시간 보건소, 그게 어디에 생기는데요?
 
-28. LÚCIA: Em trinta bairros, e uma delas vai ser no Campo Limpo, que é bem perto daqui.
-    루시아: 서른 개 동네에요. 그중 하나가 캄푸 림푸인데, 여기서 아주 가까워요.
+28. LÚCIA: Vão ser trinta unidades, e uma delas vai ser no Campo Limpo, que é bem perto daqui.
+    루시아: 서른 곳에 생겨요. 그중 하나가 캄푸 림푸인데, 여기서 아주 가까워요.
 
 29. DONA CIDA: Perto? Campo Limpo é perto para quem tem carro, e a gente aqui não tem carro.
     도나 시다: 가깝다고요? 캄푸 림푸는 차 있는 사람한테나 가깝지. 여기 우린 차가 없어요.
@@ -261,8 +261,8 @@
 76. THIAGO: Aí são trezentos milhões por ano, o que dá um bilhão e duzentos em quatro anos.
     치아구: 그럼 1년에 3억이고, 4년이면 12억이에요.
 
-77. HELENA: E isso cabe nos onze bilhões que sobraram?
-    엘레나: 그게 남은 110억 안에 들어가요?
+77. HELENA: E isso cabe no que ainda sobra dos onze bilhões?
+    엘레나: 그게 110억 중에 아직 남은 돈으로 돼요?
 
 78. THIAGO: Cabe, com folga, e é barato perto da UBS, porque sem ônibus a UBS vira vitrine.
     치아구: 넉넉하게 들어가요. 보건소에 비하면 싸고요. 버스가 없으면 보건소는 진열장이 되거든요.
@@ -391,8 +391,8 @@
 118. HELENA: Por quê?
     엘레나: 왜요?
 
-119. RENATA: Ele diz que acabou o dinheiro e que a TV da última semana ainda não foi paga.
-    헤나타: 돈이 바닥났대요. 마지막 주 TV 비용을 아직 못 냈대요.
+119. RENATA: Ele diz que acabou o dinheiro e que a TV das duas últimas semanas ainda não foi paga.
+    헤나타: 돈이 바닥났대요. 마지막 2주 TV 비용을 아직 못 냈대요.
 
 120. LÚCIA: Sem dinheiro? A gente está subindo nas pesquisas e não tem dinheiro?
     루시아: 돈이 없다고요? 우리가 지지율이 오르고 있는데 돈이 없다니요?

@@ -8,7 +8,7 @@
 > - 등장인물: Seu Jair, Helena, Thiago, Bia, Ernesto, Zuleica, Paula
 > - 경영 개념: 증거의 연쇄(cadeia de custódia), 내부고발과 법적 보호, 규제기관(CVM)·검찰 신고의 순서, 언론과의 협업 원칙, 소송 리스크 관리
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2 · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
-> - 문법 포인트: 접속법 대과거 *Se eu tivesse falado antes...*, 수동태 *Os comprovantes foram guardados...*, 법률 어휘(*notificação extrajudicial*, *denúncia*, *protocolo*)
+> - 문법 포인트: 접속법 대과거 *Se eu tivesse falado antes...*, 수동태 *Foi cancelada na quinta passada...*, *Ela vai ser protegida?*, 법률 어휘(*notificação extrajudicial*, *denúncia*, *protocolo*)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Sem prova, a gente não fala.* / *Essa empresa tinha muitos segredos.* / *Primeiro o órgão regulador.*
 > - 복선 회수: 1부 14화 조이레이카 「이 회사엔 비밀이 많아요」·「Café primeiro, crise depois」 · 11화 「돈을 따라가라」 · 6화 파울라의 명함 · 4화 에르네스투 「변호사 서한은 우리가 맞혔다는 신호」
@@ -159,8 +159,8 @@
 43. ZULEICA: A Moretti, com aquelas mil e duzentas pessoas, e a sua cara no dia em que você pediu demissão.
     조이레이카: 모레치. 1,200명이나 되는 사람들. 그리고 당신이 사표 낸 날의 그 얼굴.
 
-44. ZULEICA: Eu pensei: essa menina saiu por uma coisa que eu sei há quinze anos, e eu aqui, calada.
-    조이레이카: 생각했지. 이 아이는 내가 15년 동안 알던 일 때문에 나갔는데, 나는 여기서 입 다물고 있구나.
+44. ZULEICA: Eu pensei: se eu tivesse falado antes, essa menina não teria precisado sair, e eu fiquei quinze anos calada.
+    조이레이카: 생각했지. 내가 진작 말했더라면 이 아이가 나갈 필요도 없었을 텐데, 난 15년을 입 다물고 있었구나.
 
 45. BIA: A senhora tem alguma prova, algum papel que mostre isso?
     비아: 증거가 있으세요? 그걸 보여 줄 서류라도요?

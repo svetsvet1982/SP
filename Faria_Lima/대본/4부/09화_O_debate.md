@@ -157,22 +157,22 @@
 42. HELENA: Exatamente, porque ele promete metrô novo há quatro anos e nunca publicou um número.
     엘레나: 바로 그거예요. 4년째 새 지하철을 약속하면서 숫자 하나 공개한 적이 없으니까요.
 
-43. BIA: E se ele falar do ônibus, daquele comercial que disse que a senhora nunca andou?
+43. BIA: E se ele falar do ônibus, daquele comercial que disse que a senhora nunca andou de ônibus?
     비아: 버스 얘길 꺼내면요? 박사님이 버스를 타 본 적 없다던 그 광고 말이에요.
 
-44. LÚCIA: Eu tenho o meu bilhete único de estudante, da faculdade, que está guardado até hoje.
+44. LÚCIA: Eu tenho o meu bilhete de estudante, da faculdade, que está guardado até hoje.
     루시아: 대학 때 쓰던 학생 교통카드가 있어요. 지금까지 간직하고 있죠.
 
-45. FRED: A senhora guardou o bilhete único da faculdade?
+45. FRED: A senhora guardou o bilhete da faculdade?
     프레드: 대학 때 교통카드를 간직했다고요?
 
 46. LÚCIA: Minha mãe guardou, porque ela guardava tudo, e eu nunca joguei fora.
     루시아: 엄마가 간직하셨어요. 뭐든 다 모아 두셨거든요. 나도 한 번도 안 버렸고요.
 
-47. FRED: Isso é ouro, leva também.
+47. FRED: Isso é ouro, leve também.
     프레드: 그거 금이에요. 그것도 가져가요.
 
-48. HELENA: Mas só usa se ele atacar, e não ataca primeiro, nunca.
+48. HELENA: Mas só use se ele atacar, e não ataque primeiro, nunca.
     엘레나: 하지만 그가 공격할 때만 쓰세요. 먼저 공격하진 마세요, 절대로.
 
 49. THIAGO: Ensaio cinco, e desta vez eu vou ser mais cruel.

@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 12화 · 서사 기능: 1차 투표
-> - 배경: 캠프 본부(투표 사흘 전, 마지막 여론조사) → 캠프 본부 앞(이튿날, 주란지르의 지지 선언) → 투표일 밤 캠프 본부 TV 앞(오후 5시~밤 9시)
+> - 배경: 캠프 본부(투표 사흘 전 아침, 마지막 여론조사) → 캠프 본부 앞(같은 날 오전, 주란지르의 지지 선언) → 투표일 밤 캠프 본부 TV 앞(오후 5시~밤 9시)
 > - 등장인물: Apresentador, Renata, Gil, Helena, Thiago, Nelson, Lúcia, Fred, Bia, Jurandir
 > - 경영 개념: 시나리오 플래닝(결선 진출/탈락), 마지막 주 자원 배분, 집계 진행률과 잔여 표의 지역 구성 읽기, 결선 전략의 출발점(격차와 비호감도)
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2~C1 · 도입 15 · 장면1 33 · 장면2 31 · 절정·전환 24 · 마무리 17
@@ -298,7 +298,7 @@
 87. HELENA: A senhora conseguiu, com a dona Cida, com o Jurandir e com trinta e quatro mil doações.
     엘레나: 박사님이 해내신 거예요. 도나 시다, 주란지르, 그리고 기부 3만 4천 건과 함께요.
 
-88. THIAGO: E com a tomada doze, com o bilhete único e com aquele "cadê a sua?" do debate.
+88. THIAGO: E com a tomada doze, com o bilhete de estudante e com aquele "cadê a sua?" do debate.
     치아구: 그리고 테이크 12, 교통카드, 토론 때 그 "당신 건 어디 있죠?"까지요.
 
 89. JURANDIR: Doutora! Itaquera fechou com vocês, e foram sessenta e um por cento!

@@ -8,7 +8,7 @@
 > - 등장인물: Jornaleiro, Helena, Thiago, Bia, Zuleica, Ernesto, Paula(전화), Lúcia, Apresentador(TV)
 > - 경영 개념: 평판 자본과 그 위험, 성장의 원칙(어떤 고객을 받지 않을 것인가), 공익과 비즈니스의 경계, 독립성의 확장
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B2 · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
-> - 문법 포인트: 수동태(보도 문체) *Foi aberto um inquérito...*, 간접화법 *Segundo o jornal...*, 접속법 *Antes que a fama suba...*
+> - 문법 포인트: 수동태(보도 문체) *Foi aberto um inquérito...*, 간접화법 *...segundo o seu Jair*, *Disse que se chama...*, 접속법 *Antes que a fama suba...*
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Isso vai sair amanhã.* / *Fama é o maior risco.* / *Por isso mesmo é você.*
 > - 복선 회수: 12화 파울라와의 합의(규제기관 먼저, 단독 보도는 다음 날) · 조이레이카에게 약속한 네 번째 의자 · 13화 카이우의 「정치 쪽 제안」

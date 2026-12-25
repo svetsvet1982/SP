@@ -241,8 +241,8 @@
 69. NELSON: Vocês duas são iguais: teimosas e perdedoras.
     넬송: 당신 둘은 똑같아. 고집 세고 지는 쪽이지.
 
-70. SIMONE: Desculpa interromper, mas eu ouvi do corredor. Nelson, se essa conversa vazar, a candidatura acaba.
-    시모니: 끼어들어 미안해요, 복도에서 들었어요. 넬송, 이 대화가 새어 나가면 출마 자체가 끝나요.
+70. SIMONE: Desculpa interromper, mas eu ouvi tudo lá da sala. Nelson, se essa conversa vazar, a candidatura acaba.
+    시모니: 끼어들어 미안해요, 저쪽 방에서 다 들었어요. 넬송, 이 대화가 새어 나가면 출마 자체가 끝나요.
 
 71. SIMONE: Caixa dois é crime eleitoral, e a chapa pode ser cassada mesmo depois de eleita.
     시모니: 비자금은 선거 범죄라서, 당선된 뒤에도 당선 무효가 될 수 있어요.

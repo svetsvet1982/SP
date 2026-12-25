@@ -11,7 +11,7 @@
 > - 문법 포인트: 조건 접속법 *Se você sai agora...*, 수동 진행 *Você está sendo gravado*, 반박 화법(인정–전환–증거)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Eu viro o problema, eu saio.* / *Você está sendo gravado, Caio.* / *Ela não traiu ninguém. Ela disse a verdade.*
-> - 복선 회수: 1부 모레치 보고서 교체 · 8화 가짜 음성과 「Pulso Digital」 · 8화 파울라의 「돈을 따라가라」 · 9화 「Cadê o seu?」 · 12화 카이우의 문자
+> - 복선 회수: 1부 모레치 보고서 교체 · 8화 가짜 음성과 「Pulso Digital」 · 8화 파울라의 「돈을 따라가라」 · 9화 「Cadê a sua?」 · 12화 카이우의 문자
 > - 복선 설치: 카이우의 마지막 문자 「A gente era parecido, Helena.」(→14화) · 오차범위 안의 결선(→14화)
 
 ### 등장인물
@@ -42,8 +42,8 @@
 02. CARDIM: Você sabe quem é que faz a estratégia da Lúcia Arantes?
     카르딩: 루시아 아란치스의 전략을 누가 짜는지 아십니까?
 
-03. CARDIM: É Helena Duarte, uma consultora que traiu a empresa onde trabalhou durante doze anos.
-    카르딩: 엘레나 두아르치입니다. 12년 동안 일한 회사를 배신한 컨설턴트죠.
+03. CARDIM: É Helena Duarte, uma consultora que traiu a empresa onde trabalhou durante onze anos.
+    카르딩: 엘레나 두아르치입니다. 11년 동안 일한 회사를 배신한 컨설턴트죠.
 
 04. CARDIM: E que assinou um plano de quatrocentas demissões na Moretti. Está aqui, com o nome dela.
     카르딩: 그리고 모레치에서 400명 해고 계획서에 서명한 사람입니다. 여기 있습니다, 그녀의 이름으로.
@@ -184,8 +184,8 @@
 48. HELENA: Você lembra.
     엘레나: 기억하네.
 
-49. CAIO: Foram doze anos de VLA, e eu lembro de tudo, inclusive do que você fez comigo.
-    카이우: VLA에서 12년이었어. 다 기억해, 네가 나한테 한 일까지.
+49. CAIO: Foram onze anos de VLA, e eu lembro de tudo, inclusive do que você fez comigo.
+    카이우: VLA에서 11년이었어. 다 기억해, 네가 나한테 한 일까지.
 
 50. HELENA: Eu disse a verdade, Caio, e o que você fez, você fez com você mesmo.
     엘레나: 난 진실을 말했어, 카이우. 네가 한 일은 네가 너 자신한테 한 거고.
@@ -230,7 +230,7 @@
     카이우: 난 음성 안 만들어, 엘레나. 만드는 사람을 고용하지. 난 전략가니까.
 
 64. HELENA: A Pulso Digital.
-    엘레나: 펄수 디지털.
+    엘레나: 풀수 디지털.
 
 65. CAIO: Você sempre fez muito bem a lição de casa.
     카이우: 넌 항상 숙제를 아주 잘했지.
@@ -268,8 +268,8 @@
 76. HELENA: E é para você saber que acabou, que a ameaça do áudio acabou aqui.
     엘레나: 그리고 네가 알았으면 해. 끝났다는 걸. 음성 파일 협박은 여기서 끝났어.
 
-77. CAIO: Você vai perder, Helena, porque dez pontos não se tiram em uma semana.
-    카이우: 넌 질 거야, 엘레나. 일주일 안에 10%포인트는 못 뒤집으니까.
+77. CAIO: Você vai perder, Helena, porque dez pontos não se tiram em duas semanas.
+    카이우: 넌 질 거야, 엘레나. 2주 안에 10%포인트는 못 뒤집으니까.
 
 78. HELENA: Pode ser, mas eu perco sem ter aceitado o seu café. Paga o seu.
     엘레나: 그럴 수도. 하지만 지더라도 네 커피는 안 받고 질 거야. 네 건 네가 내.
@@ -316,7 +316,7 @@
     루시아: 이제 제 질문이에요, 시장님.
 
 92. LÚCIA: O senhor conhece uma empresa chamada Pulso Digital?
-    루시아: 펄수 디지털이라는 회사를 아세요?
+    루시아: 풀수 디지털이라는 회사를 아세요?
 
 93. CARDIM: Não, nunca ouvi falar dessa empresa.
     카르딩: 아니요. 그런 회사는 들어 본 적 없습니다.
@@ -349,7 +349,7 @@
     질: 즉석 조사에서 62%가 루시아가 토론에서 이겼다고 봐요.
 
 103. THIAGO: E a busca por "Pulso Digital" subiu mil por cento em dez minutos.
-    치아구: 그리고 "펄수 디지털" 검색량이 10분 만에 1000% 올랐어요.
+    치아구: 그리고 "풀수 디지털" 검색량이 10분 만에 1000% 올랐어요.
 
 104. BIA: Helena, você está chorando?
     비아: 엘레나, 울어요?
@@ -366,7 +366,7 @@
     엘레나: 결국 돈을 끝까지 따라갔군요.
 
 108. PAULA: Foram três transferências da agência para a Pulso, e uma delas no mesmo dia do áudio.
-    파울라: 대행사에서 펄수로 이체가 세 건 있었는데, 그중 한 건은 음성이 나온 바로 그날이에요.
+    파울라: 대행사에서 풀수로 이체가 세 건 있었는데, 그중 한 건은 음성이 나온 바로 그날이에요.
 
 109. PAULA: E a agência recebe ordem de uma pessoa só, que é Caio Lemos.
     파울라: 그리고 그 대행사는 딱 한 사람한테서 지시를 받아요. 카이우 레무스요.
@@ -396,7 +396,7 @@
     엘레나: 아니요. 하지만 한 가지는 맞는 말이에요. 우린 닮았었죠.
 
 118. HELENA: A diferença é uma escolha que se faz todo dia, num café, numa padaria qualquer.
-    엘레나: 차이는 매일 하는 선택 하나야. 커피 한 잔, 어느 빵집에서든.
+    엘레나: 차이는 매일 하는 선택 하나예요. 커피 한 잔 앞에서, 어느 빵집에서든요.
 
 119. GIL: Na última pesquisa, Cardim tem quarenta e oito, e Lúcia, quarenta e sete, dentro da margem.
     질: 마지막 조사에서 카르딩 48%, 루시아 47%예요. 오차범위 안이에요.
@@ -408,4 +408,4 @@
 
 ## 다음 화 예고
 
-4부 14화 — «Apuração»(개표) — 시리즈 대단원. 네우자, 발지르, 김 여사, 조이레이카의 축하 메시지. 개표율 80%까지 열세, 그리고 도나 시다의 전화. 루시아가 부시장 자리를 내밀고, 엘레나는 대답한다. "좋은 컨설턴트는 떠날 때를 아는 사람이에요." 다음 날 아침, 루파 사무실 문이 열린다.
+4부 14화 — «Apuração»(개표) — 시리즈 대단원. 네우자, 발지르, 김 여사, 조이레이카의 축하 메시지. 개표율 80%까지 열세, 그리고 도나 시다의 전화. 루시아가 행정·재정 국장 자리를 내밀고, 엘레나는 대답한다. "좋은 컨설턴트는 떠날 때를 아는 사람이에요." 다음 날 아침, 루파 사무실 문이 열린다.
