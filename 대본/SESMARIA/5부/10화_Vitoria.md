@@ -5,12 +5,12 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 5부 10화 · 서사 기능: 최종 흑막 확정 · 대화 결투
 > - 배경: 상파울루 Itaim Bibi, Sesmaria Capital 타워 앞 Débora의 차(10월 14일 수요일 저녁 7시) → 타워 34층 옥상 테라스(저녁 7시 20분~9시)
-> - 등장인물: Débora, Henrique, Vitória, Segurança(경비원)
+> - 등장인물: Débora, Henrique, Vitória, Segurança(경비원), Fiscal do vídeo(딥페이크 영상 속 참관인)
 > - 반영 현안: P12(결선 불복 서사 — 「부정선거 증거」 패키지) · P10(딥페이크 「후회하는 참관인」 영상) · P1(Farol 아카이브의 「거울」 사본) · P2(선거 불복과 도로 봉쇄)
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 30단어 예외 3회: 37·61·111번 턴).
 > - 문법 초점: 접속법 과거(se fosse condenado, como se, caso), 조건법(seria, ficaria, valeria), 접속법 현재(antes que, a não ser que, por mais que), 수동태(foi gravada, seria assinada, vão ser publicados), 간접화법(Ele te disse isso…), 격식체 협상 화법
-> - 핵심 어휘: urna, apuração, segundo turno, deepfake, boletim de urna, TSE, desinformação, mesário, pesquisa eleitoral, inelegível, totalização, impugnação (복습: escuta, vazar/vazamento, mandado, dossiê, laranja, offshore, empresa de fachada, operador financeiro, contrainteligência, cartório)
+> - 핵심 어휘: urna, apuração, segundo turno, deepfake, boletim de urna, TSE, desinformação, mesário, pesquisa eleitoral, inelegível, totalização, impugnação (복습: escuta, vazar/vazamento, mandado, dossiê, laranja, offshore, empresa de fachada, contrainteligência, cartório)
 > - 이번 화의 복선 회수: **F4** 「Viva a Sesmaria」(1부 12화) — 원본 녹음 두 번째 트랙의 목소리는 Vitória · **F5** 「O Brasil sempre foi das sesmarias」(2부 7화) · **F9** 「O dono da terra você nunca vai tocar」(4부 12화) → «Meu pai acha que é o dono da terra. Eu sou dona do cartório.» · 5부 2화 「cartório」와 「todo sistema tem um espelho」 · 5부 4화 「fiscais arrependidos」·「Minha filha cuida dos números」 · 5부 6화 Nanda 계정 침입 기록 · 5부 8화 SC Participações와 「6시의 변호사」
 > - 이번 화의 복선 설치: 기한 「dia 24, meio-dia」(→5부 11화) · 패키지의 실물 — 서명된 원본 하드 드라이브(→5부 11·12화 운송 차량) · Vitória의 이륙 예정 「Guarulhos, dia 25」(→5부 12화)
 
@@ -36,7 +36,7 @@
     데보라: 무슨 영장으로요? 방문 영장? 이 시간에 그런 데 서명할 판사는 없어요.
 
 06. HENRIQUE: Você é a delegada. Inventa um, ou pelo menos finge que tem.
-    엔히키: 반장은 당신이잖아요. 하나 만들거나, 적어도 있는 척은 해요.
+    엔히키: 수사관은 당신이잖아요. 하나 만들거나, 적어도 있는 척은 해요.
 
 07. DÉBORA: Eu não invento nada, Henrique. Fato, prova, prazo. Nessa ordem, sempre.
     데보라: 난 아무것도 안 만들어요, 엔히키. 사실, 증거, 기한. 늘 이 순서로.
@@ -113,7 +113,7 @@
     비토리아: 그 집에서 보낸 밤이 많아요. 답을 원하면 더 구체적으로 말해야 할 거예요.
 
 31. HENRIQUE: O Otávio diz "Morreu". E, logo depois, alguém diz "Viva a Sesmaria", como se fosse um brinde.
-    엔히키: 오타비우가 "죽었소"라고 하죠. 그리고 곧바로 누군가 건배하듯 "세스마리아 만세"라고 하고요.
+    엔히키: 오타비우가 "죽었습니다"라고 하죠. 그리고 곧바로 누군가 건배하듯 "세스마리아 만세"라고 하고요.
 
 32. VITÓRIA: O Otávio disse as duas coisas. Saiu em todo jornal, e ninguém contestou na época.
     비토리아: 오타비우가 둘 다 말했죠. 모든 신문에 나왔고, 그때 아무도 이의를 제기 안 했어요.
@@ -137,10 +137,10 @@
     비토리아: "그렇지, 우리 딸." 우리 아빠는 늘 타이밍이 나빠요. 가만히 있었으면 아무도 몰랐을 텐데.
 
 39. HENRIQUE: A senhora apagou essa faixa da versão que vazou, pra que o Otávio levasse a culpa sozinho.
-    엔히키: 오타비우 혼자 뒤집어쓰도록 유출된 버전에서 그 트랙을 지운 건 사모님이었군요.
+    엔히키: 오타비우 혼자 뒤집어쓰도록 유출된 버전에서 그 트랙을 지운 건 여사님이었군요.
 
 40. VITÓRIA: Senhora, não. Eu tenho quarenta anos. E eu não apaguei nada, Henrique. Eu editei.
-    비토리아: 사모님은 무슨. 나 마흔이에요. 그리고 아무것도 안 지웠어요, 엔히키. 편집했죠.
+    비토리아: 여사님은 무슨. 나 마흔이에요. 그리고 아무것도 안 지웠어요, 엔히키. 편집했죠.
 
 41. HENRIQUE: Qual é a diferença?
     엔히키: 무슨 차이죠?
@@ -155,7 +155,7 @@
     비토리아: 시스템 교체를 위해서요. 파롤은 죽었고, 누가 눈치채기 전에 우린 업그레이드를 했죠.
 
 45. HENRIQUE: "O Brasil sempre foi das sesmarias. A gente só atualizou o sistema."
-    엔히키: "브라질은 늘 세스마리아의 것이었다. 우린 시스템만 업데이트했을 뿐."
+    엔히키: "브라질은 늘 세스마리아의 땅이었어요. 우린 시스템을 업데이트했을 뿐이죠."
 
 46. VITÓRIA: Você guardou. Jantar no Itaim, 2025. Eu estava inspirada naquela noite, confesso.
     비토리아: 기억하네요. 2025년 이타임의 저녁. 그날 밤 내가 영감이 넘쳤던 건 인정해요.
@@ -205,7 +205,7 @@
     비토리아: 파비우는 때가 되기도 전에 말해요. 그게 매력이죠. 하나 보고 설득력 없는지 말해 봐요.
 
 61. FISCAL DO VÍDEO: (vídeo) "Eu vi o mesário trocar o boletim. Me pagaram para calar. Hoje eu não durmo mais."
-    영상 속 참관인: (영상) "투표 관리원이 보고서를 바꿔치는 걸 봤어요. 입 다물라고 돈을 받았죠. 이제는 잠을 못 자요."
+    영상 속 참관인: (영상) "투표 관리원이 투표소 집계표를 바꿔치는 걸 봤어요. 입 다물라고 돈을 받았죠. 이제는 잠을 못 자요."
 
 62. HENRIQUE: Quatro décimos de segundo antes da última palavra. É deepfake, e da mesma fábrica de julho.
     엔히키: 마지막 단어 앞에 0.4초. 딥페이크예요. 7월과 같은 공장에서 나온.
@@ -217,10 +217,10 @@
     엔히키: 두 번째 겹.
 
 65. VITÓRIA: Dois mil e trezentos boletins de urna, com números diferentes dos que vão ser publicados pelo TSE.
-    비토리아: 투표소 보고서 2,300장. TSE가 공개할 것과 다른 숫자로.
+    비토리아: 투표소 집계표 2,300장. TSE가 공개할 것과 다른 숫자로.
 
 66. HENRIQUE: Boletim de urna tem QR code e assinatura digital. Qualquer pessoa confere em dois minutos.
-    엔히키: 투표소 보고서엔 QR코드랑 전자서명이 있어요. 누구나 2분이면 확인하죠.
+    엔히키: 투표소 집계표엔 QR코드랑 전자서명이 있어요. 누구나 2분이면 확인하죠.
 
 67. VITÓRIA: Qualquer um pode, mas ninguém confere. Você conferiu o seu, no dia quatro?
     비토리아: 누구나 할 수는 있죠. 아무도 안 해서 그렇지. 당신은 4일에 자기 거 확인해 봤어요?
@@ -271,7 +271,7 @@
     엔히키: 승자 없는 선거.
 
 83. VITÓRIA: Uma eleição com um vencedor que vai precisar de mim pra governar, porque ninguém mais vai reconhecê-lo.
-    비토리아: 나 없이는 통치 못 하는 승자가 있는 선거죠. 다른 누구도 그를 인정하지 않을 테니까.
+    비토리아: 나 없이는 통치 못 하는 승자가 있는 선거죠. 다른 누구도 그 사람을 인정하지 않을 테니까.
 
 84. HENRIQUE: Qualquer um dos dois, seja a Teresa ou o Paulo.
     엔히키: 둘 중 누구든. 테레자든 파울루든.
@@ -282,7 +282,7 @@
 ### 절정 — 같은 테라스, 저녁 8시 15분
 
 86. HENRIQUE: E o seu pai sabe disso? Que, pra você, ele é só mais um cavalo?
-    엔히키: 당신 아버지도 알아요? 당신한테 그가 말 한 마리일 뿐이라는 걸?
+    엔히키: 당신 아버지도 알아요? 당신한테 자기가 말 한 마리일 뿐이라는 걸?
 
 87. VITÓRIA: O meu pai acha que é o dono da terra. Eu sou dona do cartório, onde se decide de quem a terra é.
     비토리아: 우리 아빠는 자기가 땅 주인인 줄 알아요. 난 땅이 누구 건지 정하는 등기소 주인이고요.
@@ -360,7 +360,7 @@
      비토리아: (낭독) "기술 검증서: 본 센터는 집계 시스템에 대한 부당 접근을 확인함. 결선 투표 결과의 무결성을 보장할 수 없음."
 
 112. HENRIQUE: Duas frases, pra derrubar mais de cem milhões de votos. É isso que você chama de produto?
-     엔히키: 두 문장으로 1억 표가 넘는 표를 무너뜨린다. 그걸 제품이라고 부르는 거예요?
+     엔히키: 두 문장으로 1억 표가 넘는 투표를 무너뜨린다. 그걸 제품이라고 부르는 거예요?
 
 113. VITÓRIA: Duas frases e uma assinatura certa. É assim que se muda um país, desde sempre.
      비토리아: 두 문장이랑 제대로 된 서명 하나. 나라는 예로부터 그렇게 바뀌어요.

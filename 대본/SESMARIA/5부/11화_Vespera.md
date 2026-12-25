@@ -110,7 +110,7 @@
     엔히키: 테러리스트만, 그것도 법원 영장을 받고. 제가 쓴 건 그거였습니다. 한 단어 한 단어.
 
 30. LUÍSA: E o que fizeram com aquilo que o senhor escreveu, depois que o senhor deixou de olhar?
-    루이자: 그럼 당신이 눈을 뗀 뒤, 사람들은 당신이 쓴 걸로 뭘 했습니까?
+    루이자: 그럼 센터장님이 눈을 뗀 뒤, 사람들은 센터장님이 쓴 걸로 뭘 했습니까?
 
 31. HENRIQUE: Ampliaram em 2021, e eu não li. Não quis ler. Se tivesse lido, talvez tivesse impedido.
     엔히키: 2021년에 범위를 넓혔고, 전 안 읽었어요. 읽기 싫었죠. 읽었더라면 막았을지도 모릅니다.
@@ -119,7 +119,7 @@
     루이자: 제 어머니도 그 시스템 안에 있었습니다. 통화가 녹음된 채로요. 알고 계셨습니까?
 
 33. HENRIQUE: (lendo) "Eu escrevi as regras. Vi meu código em 2025 e calei. Peço desculpas à senhora, à sua mãe, e à Júlia, de dezesseis anos."
-    엔히키: (낭독) "규칙은 제가 썼습니다. 2025년에 제 코드를 보고도 침묵했습니다. 당신께, 당신 어머니께, 그리고 열여섯 살이던 줄리아에게 사과드립니다."
+    엔히키: (낭독) "규칙은 제가 썼습니다. 2025년에 제 코드를 보고도 침묵했습니다. 기자님께, 기자님 어머님께, 그리고 열여섯 살이던 줄리아에게 사과드립니다."
 
 34. LUÍSA: Júlia? Quem seria Júlia?
     루이자: 줄리아요? 줄리아가 누구죠?
@@ -140,16 +140,16 @@
     엔히키: 그건 연방경찰이 수사에서 증거와 함께 말할 겁니다. 전 무엇이 올지만 말할 수 있죠.
 
 40. LUÍSA: E o que vem, segundo o senhor?
-    루이자: 당신 말로는, 무엇이 옵니까?
+    루이자: 센터장님 말씀으로는, 무엇이 옵니까?
 
 41. HENRIQUE: Vídeos de "fiscais arrependidos" e boletins de urna falsos. Todos foram fabricados, e alguns são deepfake.
-    엔히키: "후회하는 참관인" 영상들, 그리고 가짜 투표소 보고서들. 전부 조작됐고, 일부는 딥페이크입니다.
+    엔히키: "후회하는 참관인" 영상들, 그리고 가짜 투표소 집계표들. 전부 조작됐고, 일부는 딥페이크입니다.
 
 42. LUÍSA: E como é que o eleitor comum reconheceria uma falsificação dessas?
     루이자: 평범한 유권자가 그런 위조를 어떻게 알아볼 수 있겠습니까?
 
 43. HENRIQUE: Boletim de urna verdadeiro tem QR code. Aponte o celular, e, se os números não baterem com os do TSE, é mentira.
-    엔히키: 진짜 투표소 보고서엔 QR코드가 있어요. 휴대폰을 대 보시고, TSE 숫자랑 안 맞으면 거짓입니다.
+    엔히키: 진짜 투표소 집계표엔 QR코드가 있어요. 휴대폰을 대 보시고, TSE 숫자랑 안 맞으면 거짓입니다.
 
 44. LUÍSA: E os vídeos, que são bem mais difíceis de checar?
     루이자: 확인하기 훨씬 어려운 영상들은요?
@@ -158,7 +158,7 @@
     엔히키: 너무 많이 울고 너무 적게 보여 주는 사람을 의심하세요. 생각하기 전에 공유하라는 사람도요.
 
 46. LUÍSA: Dizem também que uma hacker da sua equipe teria invadido o sistema do TSE.
-    루이자: 당신 팀의 해커가 TSE 시스템에 침입했다는 말도 있습니다.
+    루이자: 센터장님 팀의 해커가 TSE 시스템에 침입했다는 말도 있습니다.
 
 47. HENRIQUE: O Farol roubou a senha dela. Ela é inocente, e, se houver um culpado, sou eu.
     엔히키: 그 사람 비밀번호는 파롤이 훔친 겁니다. 무죄예요. 죄인이 있다면 접니다.
@@ -178,7 +178,7 @@
     데보라: 엔히키 사카모투 프라두.
 
 52. HENRIQUE: Delegada. Pontual, como sempre. Eu teria ficado decepcionado se você tivesse se atrasado.
-    엔히키: 반장님. 늘 그렇듯 시간 딱 맞추시네요. 늦었으면 실망했을 거예요.
+    엔히키: 수사관님. 늘 그렇듯 시간 딱 맞추시네요. 늦었으면 실망했을 거예요.
 
 53. DÉBORA: Mandado de prisão expedido pelo ministro Albuquerque às oito e trinta e um, enquanto você falava.
     데보라: 알부케르키 대법관이 발부한 체포영장이에요. 당신이 말하는 동안, 8시 31분에.
@@ -202,10 +202,10 @@
     데보라: 카메라 앞이니까 더더욱이요. 나중에 아무도 짜고 한 거라곤 못 하게.
 
 60. HENRIQUE: Ela tem razão, Luísa. Deixa gravar. Se fosse diferente, eu mesmo pediria.
-    엔히키: 반장 말이 맞아, 루이자. 찍게 둬. 안 그랬으면 내가 먼저 부탁했을 거야.
+    엔히키: 수사관 말이 맞아, 루이자. 찍게 둬. 안 그랬으면 내가 먼저 부탁했을 거야.
 
 61. MOTTA: Delegada, o preso deveria ir direto pra carceragem, sem visita e sem telefone, conforme o protocolo.
-    모타: 반장님, 규정상 피의자는 바로 유치장으로 가야 합니다. 면회도 전화도 없이.
+    모타: 수사관님, 규정상 피의자는 바로 유치장으로 가야 합니다. 면회도 전화도 없이.
 
 62. DÉBORA: Não. Ele fica na sala três, com notebook, mas sem internet aberta. E com câmera ligada.
     데보라: 아니요. 3번 방에 둬요. 노트북은 주되 외부 인터넷은 차단하고. 카메라는 켜 두고요.
@@ -274,7 +274,7 @@
     데보라: 그럼 "10월 키트"는요? 그 여자 말로는 "이동 중"이라는 원본은?
 
 84. HENRIQUE: Pra isso eu preciso da Nanda, sem tornozeleira e com café. Muito café.
-    엔히키: 그래서 난다가 필요해요. 발찌 없이, 커피는 들고. 아주 많이.
+    엔히키: 그래서 난다가 필요해요. 발찌는 풀고, 커피도 주고요. 아주 많이.
 
 85. DÉBORA: Café? Logo você, que não aceita nem água de ninguém?
     데보라: 커피요? 남이 주는 물도 안 받는 당신이?
@@ -330,7 +330,7 @@
      데보라: 근데 왜 차로요? 그런 건 다 USB 하나에 들어갈 텐데.
 
 102. NANDA: Porque arquivo na rede a gente derruba. Servidor andando na estrada, não tem como.
-     난다: 네트워크에 있는 파일은 우리가 내릴 수 있으니까. 도로 위를 굴러다니는 서버는 방법이 없고.
+     난다: 네트워크에 있는 파일은 우리가 내릴 수 있으니까요. 도로 위를 굴러다니는 서버는 방법이 없고요.
 
 103. HENRIQUE: "A fazenda de verdade não tem endereço." Foi o que você disse em agosto, e ninguém ouviu.
      엔히키: "진짜 농장은 주소가 없다." 네가 8월에 그랬지. 아무도 안 들었지만.
@@ -339,10 +339,10 @@
      난다: 나 똑똑한 말 했는데 아무도 인정 안 해 줬어. 그게 범죄여야 하는데.
 
 105. DÉBORA: Crédito depois. Agora eu quero o horário de saída.
-     데보라: 인정은 나중에. 지금은 출발 시각이 필요해.
+     데보라: 인정은 나중에요. 지금은 출발 시각이 필요해요.
 
 106. NANDA: Tem um arquivo novo na pasta, que foi criado hoje, às duas da tarde.
-     난다: 폴더에 새 파일이 생겼어. 오늘 오후 2시에 만들어진 거.
+     난다: 폴더에 새 파일이 생겼어요. 오늘 오후 2시에 만들어진 거요.
 
 107. HENRIQUE: Eles ainda usam a mesma pasta, mesmo depois que a fazenda caiu. Arrogância ou pressa.
      엔히키: 아직 그 폴더를 쓰는군. 농장이 털린 뒤에도. 오만이거나 다급하거나.
@@ -410,7 +410,7 @@
      엔히키: 비아. 이 시간에 누가 들여보내 줬어?
 
 128. BIA: A delegada. Dez minutos. Ela disse que era "fato, prova e prazo", sei lá o que isso quer dizer.
-     비아: 반장님이. 10분. "사실, 증거, 기한"이래. 그게 무슨 뜻인지는 모르겠지만.
+     비아: 수사관님이. 10분. "사실, 증거, 기한"이래. 그게 무슨 뜻인지는 모르겠지만.
 
 129. HENRIQUE: É o jeito dela de ser gentil, embora ela nunca vá admitir.
      엔히키: 그게 그 사람이 친절한 방식이야. 본인은 절대 인정 안 하겠지만.
@@ -461,13 +461,13 @@
      비아: 안녕, 아빠. 자. 잘 수 있으면.
 
 145. NANDA: Tio! Delegada! Vem ver. A pasta mudou de novo, agora mesmo.
-     난다: 아저씨! 반장님! 와 봐. 폴더가 또 바뀌었어, 지금 막.
+     난다: 아저씨! 수사관님! 와 봐요. 폴더가 또 바뀌었어, 지금 막.
 
 146. DÉBORA: Fala.
-     데보라: 말해.
+     데보라: 말해요.
 
 147. NANDA: O arquivo das duas sumiu. Entraram dois novos. Duas placas.
-     난다: 2시에 만든 파일이 없어졌어. 새 파일이 두 개 들어왔어. 번호판 두 개.
+     난다: 2시에 만든 파일이 없어졌어요. 새 파일이 두 개 들어왔어요. 번호판 두 개.
 
 148. HENRIQUE: Dois veículos. Que tipo?
      엔히키: 차량 두 대. 어떤 종류야?

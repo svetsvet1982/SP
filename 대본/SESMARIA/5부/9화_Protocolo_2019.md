@@ -9,7 +9,7 @@
 > - 반영 현안: P1(Farol의 기원 — 「테러 대응」 프로토콜의 변질) · P12(결선을 보름 앞둔 시점) · P10(딥페이크 음성 대조)
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 30단어 예외 2회: 101·146번 턴).
-> - 문법 초점: 접속법 과거(se eu falasse, como se, nem se eu quisesse), 조건법(parariam, seria, teria), 과거 반사실(se tivesse lido…, teria…), 대과거(tinha escrito, tinha saído), 간접화법(você disse que…), 수동태(foi usado, foi machucada)
+> - 문법 초점: 접속법 과거(se eu falasse, como se, nem se eu quisesse), 조건법(parariam, seria, teria), 과거 반사실(se tivesse chegado antes…, estariam…; se eu tivesse vigiado…), 대과거(tinha escrito, tinha saído), 간접화법(você disse que…), 수동태(foi usado, foi machucada)
 > - 핵심 어휘: segundo turno, deepfake, disparo em massa, TSE, desinformação, pesquisa eleitoral (복습: araponga, mandado, dossiê, alvo, delação premiada)
 > - 이번 화의 복선 회수: **F10** 「HSP-01」(1부 3화 Nanda의 화면 → 5부 8화 서명란) — Henrique 본인의 고백 · 5부 2화 「Não sei, Débora. Não faço a menor ideia.」(150번 턴, 3월 12일에 대한 답)의 거짓말 · 3부 10화 Tatu의 병실에서 멈춘 고백 · 1부 1화 Bia의 기후 집회 · 1부 7화 Colégio Santa Amália · 5부 1화 「protocolo sem dono」 · 5부 8화 Débora의 「HD 말고 당신한테」
 > - 이번 화의 복선 설치: 할아버지의 1989년 금속노조 배지를 결선날 달겠다는 Bia(→5부 12화) · 공개 날짜 「24 de outubro」— Otávio의 셋째 날짜와 겹침(→5부 11화) · 「lago」 녹음 속 여자 목소리 대조 결과 97%(→5부 10화)
@@ -129,7 +129,7 @@
     엔히키: 그때 내가 쓴 것과, 그 위에 덧쓴 걸 읽었어요. 3년이나 지나서.
 
 36. DÉBORA: Capão Redondo, 2025. A Nanda abre o log, e HSP-01 aparece na tela, na sua frente. Você viu?
-    데보라: 2025년 카팡헤돈두. 난다가 로그를 열고, 당신 눈앞 화면에 HSP-01이 떠요. 봤어요?
+    데보라: 2025년 카팡 헤동두. 난다가 로그를 열고, 당신 눈앞 화면에 HSP-01이 떠요. 봤어요?
 
 37. HENRIQUE: Vi.
     엔히키: 봤어요.
@@ -162,10 +162,10 @@
     데보라: 타투는요? 알고 죽었어요, 아니면 당신이 깨끗하다고 믿은 채 죽게 내버려 뒀어요?
 
 47. HENRIQUE: No hospital, eu tentei contar. Ele dormiu antes que eu tivesse coragem.
-    엔히키: 병원에서 말하려고 했어요. 내가 용기를 내기 전에 그가 먼저 잠들었죠.
+    엔히키: 병원에서 말하려고 했어요. 내가 용기를 내기 전에 타투가 먼저 잠들었죠.
 
 48. DÉBORA: Ou você esperou que ele dormisse. Seria bem mais fácil, não seria?
-    데보라: 아니면 당신이 그가 잠들길 기다렸거나. 그게 훨씬 쉬웠겠죠, 안 그래요?
+    데보라: 아니면 그 사람이 잠들길 기다렸거나. 그게 훨씬 쉬웠겠죠, 안 그래요?
 
 49. HENRIQUE: ...
     엔히키: ……
@@ -257,7 +257,7 @@
     도나 케이코: 가끔은 방법이 있거든. 품이 많이 들 뿐이지.
 
 78. HENRIQUE: Vão falar de mim na televisão, mãe. Coisa feia, que a senhora preferiria não ouvir.
-    엔히키: TV에서 제 얘기가 나올 거예요, 엄마. 안 좋은 얘기로요. 엄마는 안 들으시는 게 나을.
+    엔히키: TV에서 제 얘기가 나올 거예요, 엄마. 엄마는 안 들으시는 게 나을 안 좋은 얘기요.
 
 79. DONA KEIKO: Já falaram em 2025: "Araponga da Faria Lima." O bairro inteiro comentou, e eu sobrevivi.
     도나 케이코: 2025년에도 나왔잖아. "파리아 리마의 첩보원." 동네가 다 수군댔지만 난 살아남았어.
@@ -334,7 +334,7 @@
      비아: …… 줄리아도? 줄리아까지 넣었다고? 걔 열여섯 살이었어!
 
 103. HENRIQUE: Eu escrevi as regras para caçar terroristas. Eles usaram para caçar vocês. E eu deixei.
-     엔히키: 아빠는 테러리스트를 잡으려고 규칙을 썼어. 그들은 그걸 너희를 잡는 데 썼고, 아빠는 그걸 내버려 뒀어.
+     엔히키: 아빠는 테러리스트를 잡으려고 규칙을 썼어. 그 사람들은 그걸 너희를 잡는 데 썼고, 아빠는 그걸 내버려 뒀어.
 
 104. BIA: Espera. Como assim, você escreveu? Você disse que tinha saído da Abin por causa disso.
      비아: 잠깐. 아빠가 썼다니, 무슨 소리야? 그것 때문에 아빈을 나왔다고 했잖아.
@@ -461,11 +461,11 @@
 144. LUÍSA: Tu é um desgraçado, Henrique. E eu vou dormir pensando nisso, se é que vou dormir.
      루이자: 넌 망할 놈이야, 엔히키. 그 생각하면서 잠들 거야. 잠이나 잘 수 있다면.
 
-145. DONA KEIKO: Henrique, entra. O seu celular apitou duas vezes em cima da mesa, e a Bia ficou olhando.
-     도나 케이코: 엔히키, 들어와라. 네 전화가 식탁 위에서 두 번 울렸어. 비아가 계속 쳐다보더라.
+145. DONA KEIKO: Henrique, entra. O seu outro celular, o do trabalho, apitou duas vezes em cima da mesa, e a Bia ficou olhando.
+     도나 케이코: 엔히키, 들어와라. 네 업무용 전화가 식탁 위에서 두 번 울렸어. 비아가 계속 쳐다보더라.
 
 146. CAIO: (áudio) "Chefe, a voz de mulher do lago. Comparei. Noventa e sete por cento. Liga pra delegada. Não me liga."
-     카이우: (음성) "팀장님, 호숫가 그 여자 목소리요. 대조했어요. 97퍼센트예요. 반장님한테 전화하세요. 저 말고요."
+     카이우: (음성) "팀장님, 호숫가 그 여자 목소리요. 대조했어요. 97퍼센트예요. 수사관님한테 전화하세요. 저 말고요."
 
 147. HENRIQUE: Débora. Sou eu. Você ouviu o Caio?
      엔히키: 데보라. 나예요. 카이우 얘기 들었어요?

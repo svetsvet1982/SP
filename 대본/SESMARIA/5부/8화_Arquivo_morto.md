@@ -9,8 +9,8 @@
 > - 반영 현안: P1(Farol 아카이브) · P10(딥페이크 학습 데이터) · P12(결선을 앞둔 시간 압박)
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 30단어 예외 3회: 11·137·145번 턴).
-> - 문법 초점: 접속법 과거(se ninguém fizesse, como se), 조건법(seria, deveria, preferiria), 과거 반사실(se tivesse…, teria…), 수동태(foi lacrado, foram copiadas, foi assinado), 간접화법(ele disse que…), 관계사(cujo, onde)
-> - 핵심 어휘: segundo turno, TSE, mesário, impugnação (복습: monitoramento, vazar/vazamento, rastrear, sigilo, mandado, alvo, inquérito, lavagem de dinheiro, empresa de fachada, operador financeiro)
+> - 문법 초점: 접속법 과거(se ninguém fizesse, como se), 조건법(seria, deveria, preferiria), 과거 반사실(se tivesse…, teria…), 수동태(foi lacrado, foram copiadas, foi assinado), 간접화법(ele disse que…), 관계사(cujo, em que)
+> - 핵심 어휘: segundo turno, TSE, mesário, impugnação (복습: monitorar, vazar/vazamento, rastrear, sigilo, mandado, alvo, inquérito, lavagem de dinheiro, empresa de fachada)
 > - 이번 화의 복선 회수: **F1** 「O farol ainda está aceso.」→ 아카이브 비밀번호 「oFarolAindaEstaAceso」 · Renato의 「Não confie no café.」(1부 1화 → Papuda 교도관의 커피) · Nanda 누명의 실마리(5부 6화 — 2025년 압수 노트북에서 복제된 자격증명) · 꺼진 복도 카메라 11분(5부 7화)
 > - 이번 화의 복선 설치: 「Viva a Sesmaria」 원본 녹음의 두 번째 트랙, 여자 목소리(→5부 10화 F4) · 페이퍼컴퍼니 「SC Participações」(→5부 10화) · Débora의 「거기 뭔가 있으면 HD 말고 당신한테 듣고 싶어요」(→5부 9화) · **F10** 「HSP-01」의 정체 — 서명란 공개(→5부 9화 고백) · 서명일 「12 de março de 2019」= Otávio의 첫째 날짜(5부 2화)
 
@@ -23,8 +23,8 @@
 01. HENRIQUE: Nanda. Tá acordada?
     엔히키: 난다. 깨어 있어?
 
-02. NANDA: Tô de tornozeleira, tio. Desde que me prenderam por uma coisa que eu não fiz, não tenho mais vida pra dormir.
-    난다: 전자발찌 차고 있잖아, 아저씨. 하지도 않은 일로 잡혀 들어간 뒤로 잠잘 인생도 없어.
+02. NANDA: Tô de tornozeleira, tio. Desde que me prenderam por uma coisa que eu não fiz, eu não durmo mais direito.
+    난다: 전자발찌 차고 있잖아, 아저씨. 하지도 않은 일로 잡혀 들어간 뒤로 잠을 제대로 못 자.
 
 03. HENRIQUE: Chegou um e-mail agora. Remetente: o.lacerda.vaz.
     엔히키: 방금 메일이 왔어. 발신인, o.lacerda.vaz.
@@ -88,8 +88,8 @@
 22. CAIO: De gente. Quatro milhões e duzentos mil registros de localização, cada um com nome, hora e endereço.
     카이우: 사람이요. 위치 기록 420만 건. 하나하나에 이름, 시간, 주소가 붙어 있어요.
 
-23. NANDA: Seis anos de Farol, de 2019 até o mês passado. Ninguém desligou nada, por mais que tenham jurado na CPI.
-    난다: 파롤 6년치야. 2019년부터 지난달까지. 국정조사에서 아무리 맹세했어도, 아무도 아무것도 안 껐어.
+23. NANDA: Sete anos de Farol, de 2019 até o mês passado. Ninguém desligou nada, por mais que tenham jurado na CPI.
+    난다: 파롤 7년치야. 2019년부터 지난달까지. 국정조사에서 아무리 맹세했어도, 아무도 아무것도 안 껐어.
 
 24. SÔNIA: Até o mês passado? O sistema foi lacrado em 2025 por ordem judicial. Eu mesma assinei o termo.
     소니아: 지난달까지요? 시스템은 2025년에 법원 명령으로 봉인됐어요. 내가 직접 조서에 서명했고요.
@@ -241,7 +241,7 @@
     데보라: 사실, 근무지 이탈. 증거, 전자 출입 기록. 기한, 오늘 안에 그 기사 이름.
 
 73. ROBSON: Delegada, eu tenho família. Eu não queria que isso acontecesse com ninguém.
-    호브송: 반장님, 저도 가족이 있어요. 누구한테도 이런 일이 생기길 바란 적 없어요.
+    호브송: 수사관님, 저도 가족이 있어요. 누구한테도 이런 일이 생기길 바란 적 없어요.
 
 74. HENRIQUE: Ele também tinha família. Agora me diz quem sugeriu que você fosse ao banheiro.
     엔히키: 그 사람도 가족이 있었어요. 이제 말해 봐요. 누가 화장실 가라고 했죠?
@@ -296,8 +296,8 @@
 90. DÉBORA: Não pra mim.
     데보라: 나한텐 안 달라요.
 
-91. CAIO: A pasta "Clientes" abriu. A Nanda quebrou a senha em menos de uma hora.
-    카이우: "고객" 폴더 열렸어요. 난다가 한 시간도 안 돼서 비밀번호를 풀었어요.
+91. CAIO: A pasta "Clientes" abriu. A Nanda quebrou a senha, mas levou o dia inteiro.
+    카이우: "고객" 폴더 열렸어요. 난다가 비밀번호를 풀었어요. 하루 종일 걸렸지만요.
 
 92. NANDA: Era o aniversário da neta dele, ao contrário. Bicho de hábito, eu não falei?
     난다: 손녀 생일을 거꾸로 쓴 거였어. 습관의 동물일 거라고 했잖아.
@@ -327,7 +327,7 @@
      카이우: 더 있어요. 2025년 4월 음성 파일이에요. 호숫가 상원의원 저택에서 녹음된.
 
 101. HENRIQUE: "Morreu. Viva a Sesmaria." Eu conheço essa gravação. Ela foi usada no inquérito do ano passado.
-     엔히키: "죽었소. 세스마리아 만세." 그 녹음 알아. 작년 수사에서 쓰였지.
+     엔히키: "죽었습니다. 세스마리아 만세." 그 녹음 알아. 작년 수사에서 쓰였지.
 
 102. CAIO: O senhor conhece a versão que vazou. Esta é a original, que tem duas faixas separadas.
      카이우: 유출된 버전을 아시는 거죠. 이건 원본이에요. 트랙이 두 개로 분리돼 있어요.
@@ -416,13 +416,13 @@
      엔히키: 그분이 직접, 카메라 앞에서. 전부 기록에 남았어. 아무도 딴소리 못 하게.
 
 130. NANDA: Então abre a de 2019 comigo, antes que a delegada chegue às oito.
-     난다: 그럼 2019년 거 나랑 열어. 반장님이 8시에 오기 전에.
+     난다: 그럼 2019년 거 나랑 열어. 수사관님이 8시에 오기 전에.
 
 131. HENRIQUE: Por que você quer ver isso?
      엔히키: 그건 왜 보고 싶은데?
 
 132. NANDA: Porque você tá com medo dela, tio. E você nunca teve medo de nada, nem do velho.
-     난다: 아저씨가 반장님을 무서워하니까. 아저씨는 아무것도 안 무서워했잖아. 그 영감조차.
+     난다: 아저씨가 수사관님을 무서워하니까. 아저씨는 아무것도 안 무서워했잖아. 그 영감조차.
 
 133. HENRIQUE: Eu tenho medo de tudo, Nanda. Só falo baixo pra que ninguém perceba.
      엔히키: 난 다 무서워, 난다. 아무도 눈치 못 채게 목소리만 낮출 뿐이야.

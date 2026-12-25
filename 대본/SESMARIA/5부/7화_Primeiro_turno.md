@@ -63,7 +63,7 @@
     엔히키: 들었어요. 엄마, 쟤 가방 좀 들어 주세요. 제 전화인데, 이 시간에 축하하려고 전화할 사람은 없을 거예요.
 
 15. NANDA: Tio, bom dia. Três mil chips acordaram ao mesmo tempo. Agora.
-    난다: 아저씨, 굿모닝. 유심 3천 개가 동시에 깨어났어. 방금.
+    난다: 아저씨, 좋은 아침. 유심 3천 개가 동시에 깨어났어. 방금.
 
 ### 장면 1 — 연방경찰 상파울루 지부 위기상황실, 오전 11시 40분
 
@@ -77,7 +77,7 @@
     데보라: 축하해요. 이제 앉아요. 첫 경보가 화면에 뜬 뒤로 난다가 입을 안 다물어요.
 
 19. NANDA: Porque ninguém me escuta, delegada. E, acreditem ou não, os chips tão quietos de novo.
-    난다: 아무도 내 말을 안 들으니까요, 반장님. 그리고 믿든 말든, 유심들은 다시 조용해졌어요.
+    난다: 아무도 내 말을 안 들으니까요, 수사관님. 그리고 믿든 말든, 유심들은 다시 조용해졌어요.
 
 20. HENRIQUE: Quietos desde quando?
     엔히키: 언제부터 조용했어?
@@ -92,13 +92,13 @@
     데보라: 사실, 활성 번호 3천 개. 증거, 불법 메시지는 하나도 없음. 기한, 5시까지.
 
 24. NANDA: E eu aqui de tornozeleira, com um agente respirando no meu cangote, como se eu fosse a dona da fazenda.
-    난다: 그리고 난 전자발찌 차고, 요원이 바로 뒤에 붙어서 감시하는 중이야. 내가 무슨 농장 주인이라도 되는 것처럼.
+    난다: 그리고 난 전자발찌 차고, 요원이 바로 뒤에 붙어서 감시하고 있고요. 내가 무슨 농장 주인이라도 되는 것처럼.
 
 25. DÉBORA: A conta que invadiu o sistema do TSE está no seu nome, Nanda. Até que alguém prove o contrário, você é suspeita.
     데보라: TSE 시스템에 침입한 계정은 당신 명의예요, 난다. 누군가 반대를 증명할 때까지 당신은 용의자고요.
 
 26. NANDA: Mano, se eu tivesse invadido, a senhora nunca ia saber. Tá ligada?
-    난다: 와, 내가 침입했으면 반장님은 절대 몰랐을걸요. 알아요?
+    난다: 와, 내가 침입했으면 수사관님은 절대 몰랐을걸요. 알아요?
 
 27. HENRIQUE: Isso não ajuda, Nanda.
     엔히키: 그건 도움이 안 돼, 난다.
@@ -116,7 +116,7 @@
     엔히키: 투표기 교체 건수는요? 지역적인 패턴이 있었다면 벌써 알려 주셨겠죠?
 
 32. SÍLVIA: Quarenta e uma no país, dentro da média. E os boletins de urna estão sendo impressos e afixados normalmente.
-    실비아: 전국에 마흔한 대, 평균 수준이에요. 투표소별 개표 보고서도 정상적으로 출력돼 게시되고 있고요.
+    실비아: 전국에 마흔한 대, 평균 수준이에요. 투표소 집계표도 정상적으로 출력돼 게시되고 있고요.
 
 33. HENRIQUE: E a tela de divulgação? Aquela que tentaram invadir semana passada, cujo acesso vocês prometeram isolar?
     엔히키: 결과 발표 화면은요? 지난주 침입 시도가 있었고, 접근을 격리하겠다고 약속하신 그거요.
@@ -142,8 +142,8 @@
 40. DÉBORA: Abre. Na tela grande.
     데보라: 열어요. 큰 화면에.
 
-41. VOZ DO VÍDEO: (vídeo) "Urgente. A candidata Teresa Moraes Lins passou mal no comitê e foi levada às pressas para o hospital."
-    영상 속 목소리: (영상) "속보입니다. 테레자 모라이스 린스 후보가 선거사무소에서 쓰러져 급히 병원으로 이송됐습니다."
+41. VOZ DO VÍDEO: (vídeo) "Urgente. A candidata Teresa Moraes Lins passou mal agora há pouco no comitê e foi levada às pressas para o hospital."
+    영상 속 목소리: (영상) "속보입니다. 테레자 모라이스 린스 후보가 방금 전 선거사무소에서 쓰러져 급히 병원으로 이송됐습니다."
 
 42. VOZ DO VÍDEO: (vídeo) "Fontes da equipe dizem que ela não tem condições de assumir. A família pede orações."
     영상 속 목소리: (영상) "캠프 관계자들은 후보가 직무를 수행할 상태가 아니라고 전했습니다. 가족은 기도를 부탁했습니다."
@@ -158,13 +158,13 @@
     카이우: 마지막 단어 앞에 0.4초. 7월 영상을 만든 그 손이에요, 팀장님.
 
 46. HENRIQUE: E o locutor diz "agora", como se fosse ao vivo. Só que às treze e dez ela estava votando diante das câmeras.
-    엔히키: 그리고 앵커는 생방송인 것처럼 "지금"이라고 하지. 근데 1시 10분에 그 사람은 카메라 앞에서 투표 중이었어.
+    엔히키: 그리고 앵커는 생방송인 것처럼 "방금"이라고 하지. 근데 1시 10분에 그 사람은 카메라 앞에서 투표 중이었어.
 
 47. CAIO: Mas o vídeo não mostra horário nenhum, chefe. Como é que a gente provaria isso pra quem já compartilhou?
     카이우: 그런데 영상엔 시간이 하나도 안 나오는데요, 팀장님. 이미 공유한 사람들한테 그걸 어떻게 증명하죠?
 
 48. NANDA: Mostra sim, nos metadados. O arquivo foi renderizado às onze e quatro, ou seja, antes mesmo de ela votar.
-    난다: 나와요, 메타데이터에. 파일 렌더링이 11시 4분이야. 그러니까 후보가 투표하기도 전이라고.
+    난다: 나와, 메타데이터에. 파일 렌더링이 11시 4분이야. 그러니까 후보가 투표하기도 전이라고.
 
 49. DÉBORA: Quantas pessoas já viram?
     데보라: 벌써 몇 명이나 봤어요?
@@ -202,7 +202,7 @@
     질베르투: 여보세요? 누구세요? 이건 캠프 내부 번호인데.
 
 60. HENRIQUE: Henrique Prado, do núcleo eleitoral da Abin. Preciso saber onde a candidata está, Gilberto, e preciso saber agora.
-    엔히키: 아빈 선거 대응팀의 엔히키 프라두입니다. 후보가 어디 있는지 알아야 합니다, 질베르투 씨. 지금 당장요.
+    엔히키: 아빈 선거방첩센터의 엔히키 프라두입니다. 후보가 어디 있는지 알아야 합니다, 질베르투 씨. 지금 당장요.
 
 61. GILBERTO: Abin? E como eu vou saber que você é da Abin, e não mais um golpista querendo informação?
     질베르투: 아빈이요? 당신이 아빈인지, 정보 캐려는 또 다른 사기꾼인지 내가 어떻게 압니까?
@@ -300,7 +300,7 @@
     데보라: 그럼 뭘 원했는데요?
 
 92. HENRIQUE: Que ninguém acreditasse em mais nada. Nem no ao vivo, nem no TSE, nem no boletim de urna.
-    엔히키: 아무도 더는 아무것도 못 믿게 하는 거요. 생방송도, TSE도, 개표 보고서도.
+    엔히키: 아무도 더는 아무것도 못 믿게 하는 거요. 생방송도, TSE도, 투표소 집계표도.
 
 93. CAIO: Os áudios saem de outro lote, de quinhentos chips, todos registrados na região de Ribeirão Preto.
     카이우: 음성은 다른 묶음에서 나옵니다. 유심 500개, 전부 히베이랑프레투 지역 등록이에요.
@@ -312,7 +312,7 @@
     데보라: 말했죠. 그리고 같은 주에 당신 계정이 TSE에 들어갔고요. 나한텐 우연치곤 너무해요.
 
 96. NANDA: Delegada, olha pra mim. Se eu quisesse derrubar a eleição, eu não estaria do lado de cá da tela.
-    난다: 반장님, 날 봐요. 내가 선거를 무너뜨리고 싶었으면 화면 이쪽 편에 있지 않았을 거예요.
+    난다: 수사관님, 날 봐요. 내가 선거를 무너뜨리고 싶었으면 화면 이쪽 편에 있지 않았을 거예요.
 
 97. DÉBORA: Eu olho para prova, Nanda. Não para olho.
     데보라: 난 증거를 봐요, 난다. 눈빛 말고.
@@ -360,7 +360,7 @@
      엔히키: 좋아. 농담은 거짓말보다 빨리 달려. 가끔은.
 
 112. CAIO: Cinco da tarde. Seções fechadas, e a apuração já começou, com os primeiros boletins chegando ao TSE.
-     카이우: 오후 5시. 투표소 마감. 개표가 시작됐고, 첫 보고서들이 TSE로 들어오고 있습니다.
+     카이우: 오후 5시. 투표소 마감. 개표가 시작됐고, 첫 투표소 집계표들이 TSE로 들어오고 있습니다.
 
 113. DÉBORA: Acabou?
      데보라: 끝난 거예요?
@@ -434,7 +434,7 @@
      비아: 나 무서웠어, 알아? 그러니까, 내 표가 안 세어지거나 누가 바꿔 버릴까 봐.
 
 136. HENRIQUE: Contou. Ele está impresso num boletim de urna, numa escola da Mooca, assinado pelo mesário e pelos fiscais.
-     엔히키: 세어졌어. 모오카의 한 학교에서 투표소 개표 보고서에 찍혀 나왔고, 관리원이랑 참관인들이 서명했어.
+     엔히키: 세어졌어. 모오카의 한 학교에서 투표소 집계표에 찍혀 나왔고, 투표 관리원이랑 참관인들이 서명했어.
 
 137. BIA: Mas, se todo mundo achar que é mentira, adianta alguma coisa? Mesmo que o papel exista?
      비아: 근데 모두가 거짓말이라고 생각하면, 그게 소용 있어? 종이가 있다고 해도?
@@ -461,7 +461,7 @@
      엔히키: 엄마 부엌에요. 빨리 말해요.
 
 145. DÉBORA: É o Otávio. Os policiais penais o encontraram na cela da Papuda, às dez e quarenta.
-     데보라: 오타비우예요. 교도관들이 10시 40분에 파푸다 감방에서 그를 발견했어요.
+     데보라: 오타비우예요. 교도관들이 10시 40분에 파푸다 감방에서 발견했어요.
 
 146. HENRIQUE: Encontraram como?
      엔히키: 발견됐다니, 어떻게요?

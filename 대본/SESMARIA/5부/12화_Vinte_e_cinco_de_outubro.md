@@ -9,7 +9,7 @@
 > - 반영 현안: P12(결선 투표 — 결과는 화면 밖, 「apuração concluída」로만) · P10(딥페이크 패키지 압수) · P1(Farol 작성자의 증언) · P2(불발된 도로 봉쇄)
 > - 난이도: C1 · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내(낭독 30단어 예외 2회: 70·133번 턴). 당선자는 이름도 득표도 말하지 않는다.
-> - 문법 초점: 접속법 과거(se fosse paciente, como se, se estivesse vivo), 조건법(teria, seria, adoraria), 과거 반사실(se você tivesse assinado…, eu teria…), 수동태(foi apreendida, foi cancelado, foi proclamado), 간접화법(ele disse que…), 격식체 청문회 화법
+> - 문법 초점: 접속법 과거(se fosse paciente, como se, se estivesse vivo), 조건법(teria, seria, adoraria), 과거 반사실(se você tivesse assinado…, eu teria…), 수동태(foi apreendida, foi cancelado, resultado proclamado), 간접화법(ele disse que…), 격식체 청문회 화법
 > - 핵심 어휘: urna, apuração, deepfake, disparo em massa, boletim de urna, TSE, desinformação, mesário, pesquisa eleitoral, inelegível, totalização, impugnação (복습: fonte, mandado, dossiê, inquérito, lavagem de dinheiro, delação premiada, desvio, cartório)
 > - 이번 화의 복선 회수: **F2** Dona Keiko의 재봉가위(부엌 벽 — 5부 1화) · **F8** 「Positivo, chefe.」(Débora가 처음으로 그 말을 받아들임) · 「Toda fonte mente um pouco」 최종 변주(133번 턴) · 「Quem paga a conta?」 최종 답(149~150번 턴: 돈의 흐름 → 책임) · 할아버지의 1989년 금속노조 배지(5부 1화·9화·11화) · 5부 7화 구급차 딥페이크(→진짜 운반 차량) · 5부 10화 Vitória의 과룰류스 전세기 · 5부 11화 「둘 중 하나는 미끼」 · 5부 9화 Bia의 「사과 목록」
 > - 마지막 5턴(146~150)은 기획안 대사를 그대로 사용.
@@ -68,19 +68,19 @@
 ### 장면 1 — 앙향게라 고속도로 검문소, 새벽 4시 40분
 
 16. AGENTE DA PRF: Delegada, ela não vai reduzir. Tá a cento e vinte, de sirene, e não responde ao rádio.
-    고속도로경찰: 반장님, 안 줄일 겁니다. 사이렌 켜고 120으로 달리는데, 무전에도 응답이 없어요.
+    고속도로경찰: 수사관님, 안 줄일 겁니다. 사이렌 켜고 120으로 달리는데, 무전에도 응답이 없어요.
 
 17. DÉBORA: Fecha as duas faixas com as viaturas, sem luz até o último segundo, pra que ela não tenha tempo de desviar.
     데보라: 순찰차로 두 차로 다 막아요. 마지막 순간까지 경광등 끄고. 피할 시간이 없게.
 
 18. AGENTE DA PRF: E se fosse paciente de verdade, delegada? A gente estaria atrasando um socorro.
-    고속도로경찰: 진짜 환자면요, 반장님? 그럼 우리가 응급 구조를 늦추는 거잖아요.
+    고속도로경찰: 진짜 환자면요, 수사관님? 그럼 우리가 응급 구조를 늦추는 거잖아요.
 
 19. DÉBORA: Então eu chamo o SAMU e peço desculpa pessoalmente. Mas fecha, agora.
     데보라: 그럼 응급센터 불러서 내가 직접 사과하죠. 하지만 막아요, 지금.
 
 20. NANDA: Ela freou! Mano, ela freou. Tá parando no acostamento, devagarinho.
-    난다: 브레이크 밟았어! 와, 밟았어. 갓길에 천천히 서고 있어.
+    난다: 브레이크 밟았어요! 와, 밟았어요. 갓길에 천천히 서고 있어요.
 
 21. DÉBORA: Desce do veículo devagar. Mãos no capô, onde eu possa ver.
     데보라: 천천히 차에서 내려요. 손은 보닛 위에, 내가 볼 수 있는 데.
@@ -116,28 +116,28 @@
     데보라: 조용해졌네요. 그건 그렇다는 뜻이라고 친구한테 배웠죠. 열어요.
 
 32. AGENTE DA PRF: Delegada... não tem maca. Tem um rack de servidor, ligado e piscando.
-    고속도로경찰: 반장님…… 들것이 없습니다. 서버 랙이 있어요. 켜진 채로 깜빡이고 있어요.
+    고속도로경찰: 수사관님…… 들것이 없습니다. 서버 랙이 있어요. 켜진 채로 깜빡이고 있어요.
 
 33. NANDA: Não desliga! Pelo amor de Deus, não desliga, que ele pode apagar tudo sozinho. Puxa a rede primeiro.
-    난다: 끄지 마! 제발 끄지 마. 혼자서 다 지워 버릴 수도 있어. 네트워크부터 뽑아.
+    난다: 끄지 마요! 제발 끄지 마요. 혼자서 다 지워 버릴 수도 있어요. 네트워크부터 뽑아요.
 
 34. DÉBORA: Qual cabo?
-    데보라: 어느 케이블?
+    데보라: 어느 케이블요?
 
 35. NANDA: O azul, que é a antena de satélite. Depois o resto, com calma, como se fosse uma bomba.
-    난다: 파란 거. 위성 안테나야. 나머진 그다음에, 천천히. 폭탄 다루듯이.
+    난다: 파란 거요. 위성 안테나예요. 나머진 그다음에, 천천히요. 폭탄 다루듯이.
 
 36. DÉBORA: Puxei. E tem uma maleta presa no rack, lacrada, com etiqueta de escritório de advocacia.
-    데보라: 뽑았어. 그리고 랙에 서류가방이 묶여 있어. 봉인됐고, 법률사무소 꼬리표가 붙어 있어.
+    데보라: 뽑았어요. 그리고 랙에 서류가방이 묶여 있어요. 봉인됐고, 법률사무소 꼬리표가 붙어 있어요.
 
 37. HENRIQUE: É o original: os boletins de urna impressos e o HD assinado, que seriam entregues aos advogados do partido.
-    엔히키: 원본이에요. 인쇄된 투표소 보고서들이랑 서명된 하드. 당 변호인단한테 전달될 예정이었던.
+    엔히키: 원본이에요. 인쇄된 투표소 집계표들이랑 서명된 하드. 당 변호인단한테 전달될 예정이었던.
 
 38. DÉBORA: Fato: apreendido. Prova: está na minha mão. Prazo: quinze horas e pouco até as oito da noite.
     데보라: 사실, 압수. 증거, 내 손에 있음. 기한, 밤 8시까지 15시간 남짓.
 
 39. NANDA: Sem esse servidor, o disparo em massa das 20h01 não tem de onde sair. A não ser que exista outro.
-    난다: 이 서버 없으면 20시 1분 대량 발송은 나갈 데가 없어. 다른 게 또 있지 않은 한.
+    난다: 이 서버 없으면 20시 1분 대량 발송은 나갈 데가 없어요. 다른 게 또 있지 않은 한요.
 
 40. HENRIQUE: E o caminhão? Já pararam, ou ele continua andando?
     엔히키: 트럭은요? 벌써 세웠어요, 아니면 계속 달리고 있어요?
@@ -152,10 +152,10 @@
     데보라: 카메라 달린 미끼네요. 그 여자 정말 다 생각했군요. 아니면 적어도 그렇다고 믿거나.
 
 44. HENRIQUE: Quase tudo. Ela não pensou numa delegada que não gosta de TV e não cai em isca.
-    엔히키: 거의 다요. TV 싫어하고 미끼도 안 무는 반장은 생각 못 했죠.
+    엔히키: 거의 다요. TV 싫어하고 미끼도 안 무는 수사관은 생각 못 했죠.
 
 45. MOTORISTA: Eu sou só o motorista, doutora. Eu só dirijo o que mandam, sem perguntar o que tem atrás.
-    운전사: 난 그냥 운전사예요, 반장님. 뒤에 뭐가 있는지 안 묻고 시키는 대로 몰 뿐이라고요.
+    운전사: 난 그냥 운전사예요, 수사관님. 뒤에 뭐가 있는지 안 묻고 시키는 대로 몰 뿐이라고요.
 
 46. HENRIQUE: Ex-ROTA?
     엔히키: 전직 로타죠?
@@ -193,7 +193,7 @@
     비아: 안 그러셔도 돼요. 아빠가 잡혀가겠다고 자청한 거예요. 그러니까, 설명하기 복잡해요.
 
 57. DONA KEIKO: Vai, menina, que tem fila atrás de você e o mesário está esperando.
-    도나 케이코: 어서 가, 얘야. 뒤에 줄 섰고 관리원도 기다린다.
+    도나 케이코: 어서 가, 얘야. 뒤에 줄 섰고 투표 관리원도 기다린다.
 
 58. BIA: ...
     비아: ……
@@ -217,7 +217,7 @@
     카이우: ……
 
 65. NANDA: Nada. Nenhum vídeo, nenhum boletim falso. Os chips tão mudos, como se alguém tivesse cortado a língua deles.
-    난다: 아무것도. 영상 하나도, 가짜 보고서도 없어. 누가 혀라도 잘라 버린 것처럼 유심들이 다 벙어리야.
+    난다: 아무것도. 영상 하나도, 가짜 집계표도 없어. 누가 혀라도 잘라 버린 것처럼 유심들이 다 벙어리야.
 
 66. CAIO: Os grupos de caminhoneiros também estão calmos. Só tem gente mandando foto de churrasco e de neto.
     카이우: 트럭 운전사 단톡방들도 조용해요. 바비큐랑 손주 사진만 올라와요.
@@ -225,7 +225,7 @@
 67. HENRIQUE: Sem vídeo, ninguém fecha estrada, porque ninguém tem raiva emprestada pra gastar.
     엔히키: 영상이 없으면 아무도 도로를 안 막아. 쓸 빌린 분노가 없으니까.
 
-68. SÍLVIA: Henrique? Disseram que eu podia falar com você, mesmo estando preso. Eu não acreditaria se não ouvisse.
+68. SÍLVIA: Henrique? Disseram que eu podia falar com você, mesmo com você preso. Eu não acreditaria se não ouvisse.
     실비아: 엔히키? 당신이 수감 중이어도 통화해도 된다고 하더군요. 직접 안 들었으면 안 믿었을 거예요.
 
 69. HENRIQUE: Doutora. Como está a tela de divulgação? Alguém tentou alguma coisa?
@@ -247,7 +247,7 @@
     데보라: 비토리아 레미? 연방경찰입니다. 같이 가 주셔야겠어요.
 
 75. VITÓRIA: Delegada. Eu tenho um voo, tipo, agora. Seria melhor a gente conversar outro dia.
-    비토리아: 반장님. 나 비행기 있어요. 그러니까, 지금. 다른 날 얘기하는 게 좋겠네요.
+    비토리아: 수사관님. 나 비행기 있어요. 그러니까, 지금. 다른 날 얘기하는 게 좋겠네요.
 
 76. DÉBORA: Tinha. O seu plano de voo foi cancelado há dez minutos, por ordem judicial.
     데보라: 있었죠. 당신 비행 계획은 10분 전에 법원 명령으로 취소됐어요.
@@ -259,7 +259,7 @@
     데보라: 오타비우 라세르다 바스 가중살인. 디기톡신과 보온병 하나. 덤으로 돈세탁까지.
 
 79. VITÓRIA: Isso é narrativa, delegada. Qualquer advogado pediria a impugnação dessa prova em uma semana.
-    비토리아: 그건 서사일 뿐이에요, 반장님. 변호사라면 누구나 일주일이면 그 증거에 이의를 제기할걸요.
+    비토리아: 그건 서사일 뿐이에요, 수사관님. 변호사라면 누구나 일주일이면 그 증거에 이의를 제기할걸요.
 
 80. DÉBORA: É fato. O técnico da Vigilare fez delação premiada às seis da tarde, e contou quem pagou o café.
     데보라: 사실이에요. 비질라리 기사가 오후 6시에 사법거래를 했어요. 누가 커피값을 냈는지 털어놨죠.
@@ -321,7 +321,7 @@
     엔히키: 치르죠. 그리고 당신도요, 비토리아. 아니라고 믿고 싶겠지만.
 
 99. VITÓRIA: Eu? Eu tenho os melhores advogados do país. Você tem uma delegada e uma hacker de Capão.
-    비토리아: 나요? 난 이 나라 최고의 변호사들이 있어요. 당신은 반장 하나랑 카팡 출신 해커 하나 있고.
+    비토리아: 나요? 난 이 나라 최고의 변호사들이 있어요. 당신은 수사관 하나랑 카팡 출신 해커 하나 있고.
 
 100. HENRIQUE: E um arquivo de dois teras, um técnico com medo e uma maleta com a sua digital.
      엔히키: 그리고 2테라짜리 아카이브, 겁먹은 기사 하나, 당신 지문 묻은 가방 하나.
@@ -452,7 +452,7 @@
      엔히키: 3월이라. 늘 3월이네. 그 달이 날 쫓아다니는 것 같아.
 
 142. DONA KEIKO: Delegada, fica pra jantar. Tem missoshiru e peixe, e seria falta de educação recusar.
-     도나 케이코: 반장님, 저녁 먹고 가요. 된장국이랑 생선 있어요. 거절하면 실례예요.
+     도나 케이코: 수사관님, 저녁 먹고 가요. 된장국이랑 생선 있어요. 거절하면 실례예요.
 
 143. DÉBORA: Obrigada, dona Keiko. Mas eu tenho uma investigação aberta, e ela está sentada na sua cozinha.
      데보라: 감사해요, 케이코 여사님. 근데 전 진행 중인 수사가 있어서요. 그게 지금 여사님 부엌에 앉아 있고요.
