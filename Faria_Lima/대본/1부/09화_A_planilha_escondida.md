@@ -43,7 +43,7 @@
 06. THIAGO: Porque quem manda arquivo tarde da noite espera que ninguém tenha energia pra ler com atenção.
     치아구: 밤늦게 파일 보내는 사람은 아무도 꼼꼼히 읽을 기운이 없길 바라거든요.
 
-07. ZULEICA: Eu sabia que era vocês quando vi a luz acesa no décimo oitavo andar às duas da manhã.
+07. ZULEICA: Eu sabia que eram vocês quando vi a luz acesa no décimo oitavo andar às duas da manhã.
     조이레이카: 새벽 두 시에 18층 불이 켜진 걸 보고 당신들인 줄 알았어요.
 
 08. HELENA: Dona Zuleica! O que a senhora está fazendo aqui a essa hora?
@@ -56,7 +56,7 @@
     비아: 닭죽! 여사님은 진짜 천사예요.
 
 11. ZULEICA: Anjo não, sou mãe de consultor, o que é bem pior.
-    조이레이카: 천사는 무슨. 컨설턴트 엄마지. 그게 훨씬 힘들어요.
+    조이레이카: 천사는 무슨요. 컨설턴트 엄마예요. 그게 훨씬 고되죠.
 
 12. THIAGO: Obrigado, dona Zuleica, porque eu não como nada desde o almoço e já estava ficando tonto.
     치아구: 고마워요, 조이레이카 여사님. 점심 이후로 아무것도 못 먹어서 어지럽던 참이었어요.
@@ -91,7 +91,7 @@
     비아: 뭘 회수한다는 거예요?
 
 22. THIAGO: De dinheiro que nunca entrou no caixa, e você entende melhor se olhar a primeira linha.
-    치아구: 금고에 한 번도 안 들어온 돈이요. 첫 줄을 보면 더 잘 이해될 거예요.
+    치아구: 현금으로는 한 번도 안 들어온 돈이요. 첫 줄을 보면 더 잘 이해될 거예요.
 
 23. HELENA: "MaxVarejo", com quarenta milhões de reais pendentes.
     엘레나: "막스바레주". 미수금이 4천만 헤알이네요.
@@ -172,7 +172,7 @@
     엘레나: 알아요. 이건 심각해요.
 
 49. THIAGO: É mais que grave, porque explica como alguém vai pagar trezentos milhões por uma empresa que vale muito menos.
-    치아구: 심각한 정도가 아니에요. 훨씬 덜 나가는 회사에 왜 3억을 내게 되는지 설명이 되니까요.
+    치아구: 심각한 정도가 아니에요. 훨씬 덜 나가는 회사에 어떻게 3억을 내게 되는지 설명이 되니까요.
 
 50. HELENA: Então vamos calcular, com calma, quanto ela vale de verdade.
     엘레나: 그럼 차분하게 진짜 가치가 얼마인지 계산해 봐요.
@@ -218,8 +218,8 @@
 63. BIA: Cento e vinte e seis milhões.
     비아: 1억 2천6백만.
 
-64. THIAGO: E ainda por cima a gente tem que descontar a dívida escondida dos caminhões.
-    치아구: 게다가 트럭 관련 숨은 부채도 빼야 해요.
+64. THIAGO: E ainda por cima a gente tem que descontar o valor dos caminhões que já não existem.
+    치아구: 게다가 이제 없는 트럭 값도 빼야 해요.
 
 65. HELENA: Então a Ipê vai pagar trezentos milhões por uma empresa que vale cento e poucos.
     엘레나: 그럼 이페는 1억 남짓한 회사에 3억을 내는 거네요.
@@ -236,8 +236,8 @@
 69. HELENA: Não vamos especular, vamos listar as bandeiras vermelhas uma por uma. Bia, escreve.
     엘레나: 추측은 하지 말고 레드 플래그를 하나씩 정리해요. 비아, 적어요.
 
-70. BIA: Um: quarenta milhões de dívida perdida, sem nenhuma provisão no balanço.
-    비아: 하나: 재무제표에 충당금이 전혀 없는 4천만 헤알 부실 채권.
+70. BIA: Um: quarenta milhões em créditos incobráveis, sem nenhuma provisão no balanço.
+    비아: 하나: 재무제표에 충당금이 전혀 없는 4천만 헤알 회수 불능 채권.
 
 71. BIA: Dois: oito milhões em fretes que foram faturados duas vezes.
     비아: 둘: 두 번 청구된 운송료 8백만.
@@ -267,7 +267,7 @@
     엘레나: 네. 문제가 생기면 저 하나로 끝나게요.
 
 80. THIAGO: Não, porque o cálculo é meu e eu vou junto com você.
-    치아구: 아니요. 계산은 내가 했으니까 나도 같이 가요.
+    치아구: 아니요. 계산은 제가 했으니까 저도 같이 가요.
 
 ### SUAVIZA A LINGUAGEM (표현을 부드럽게 해)
 
@@ -348,8 +348,8 @@
 
 ### EU NÃO VOU APAGAR (지우지 않을 거예요)
 
-106. HELENA: Tudo bem, eu suavizo a linguagem como o senhor pediu. Mas não vou apagar.
-    엘레나: 알겠어요, 말씀하신 대로 표현은 부드럽게 할게요. 하지만 지우진 않아요.
+106. HELENA: Tudo bem, eu suavizo a linguagem como o senhor pediu. Agora, apagar? Eu não vou apagar.
+    엘레나: 알겠어요, 말씀하신 대로 표현은 부드럽게 할게요. 그런데 지우라고요? 지우진 않을 거예요.
 
 107. RODRIGO: O que isso significa?
     호드리구: 그게 무슨 뜻이죠?
@@ -361,7 +361,7 @@
     호드리구: 지금 나한테 도전하는 거예요?
 
 110. HELENA: Eu estou fazendo exatamente o trabalho que o senhor mesmo me ensinou a fazer.
-    엘레나: 당신이 직접 가르쳐 준 일을 그대로 하고 있는 거예요.
+    엘레나: 직접 가르쳐 주신 일을 그대로 하고 있는 거예요.
 
 111. RODRIGO: Saiam, os dois. Eu vou pensar.
     호드리구: 나가요, 둘 다. 생각해 볼게요.

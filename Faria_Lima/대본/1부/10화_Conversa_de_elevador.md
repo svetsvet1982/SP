@@ -65,7 +65,7 @@
 13. HELENA: Diretor não lê anexo, mas sempre lê uma página que alguém coloca na mão dele.
     엘레나: 이사들은 부록은 안 읽지만, 누가 손에 쥐여 준 한 장은 꼭 읽거든요.
 
-14. THIAGO: Mas isso não é desobedecer o Rodrigo na cara dele?
+14. THIAGO: Mas isso não é desobedecer ao Rodrigo na cara dele?
     치아구: 그거 호드리구를 대놓고 거역하는 거 아니에요?
 
 15. HELENA: Não, porque ele mandou entregar o relatório, e essa página faz parte do relatório.
@@ -92,7 +92,7 @@
     엘레나: 25층에 도착할 때까지 30초만 저한테 주시겠어요?
 
 22. LEONARDO: Dou. Pode falar.
-    레오나르두: 드리죠. 말해요.
+    레오나르두: 그러죠. 말해 봐요.
 
 23. HELENA: Em trinta segundos: a TransVale vale menos da metade do preço que vocês vão pagar.
     엘레나: 30초로 말씀드리면, TransVale는 지불하시려는 가격의 절반 가치도 안 됩니다.
@@ -109,8 +109,8 @@
 27. LEONARDO: Isso não estava no resumo que eu recebi.
     레오나르두: 그건 내가 받은 요약엔 없었어요.
 
-28. HELENA: Está nesta página, em cinco pontos, e tudo com documento que comprova.
-    엘레나: 이 한 장에 다섯 가지로 있어요. 전부 증빙 서류가 있고요.
+28. HELENA: Está nesta página, em cinco pontos, e cada um tem documento que comprova.
+    엘레나: 이 한 장에 다섯 가지로 있어요. 하나하나 증빙 서류가 있고요.
 
 29. LEONARDO: Então você está me dizendo para não comprar a empresa?
     레오나르두: 그럼 회사를 사지 말라는 건가요?
@@ -130,8 +130,8 @@
 34. THIAGO: Helena, você fez isso tudo dentro de um elevador?
     치아구: 엘레나, 그걸 다 엘리베이터 안에서 한 거예요?
 
-35. HELENA: O elevador foi sorte, mas a página já estava pronta desde ontem.
-    엘레나: 엘리베이터는 운이었어요. 하지만 한 장짜리는 어제부터 준비돼 있었죠.
+35. HELENA: O elevador foi sorte, mas a página já estava pronta desde cedo.
+    엘레나: 엘리베이터는 운이었어요. 하지만 한 장짜리는 아침부터 준비돼 있었죠.
 
 36. LEONARDO: Thiago, me explica esses dezoito milhões, e devagar, que eu quero entender cada passo.
     레오나르두: 치아구, 그 1천8백만 설명해 봐요. 천천히. 한 단계씩 다 이해하고 싶으니까.
@@ -241,7 +241,7 @@
     히카르두: 당신은 내 사업을 이해하기엔 너무 젊어요, 아가씨.
 
 71. HELENA: Talvez, mas o seu banco entende, já que os cinquenta caminhões vendidos estão no nome dele.
-    엘레나: 그럴지도요. 하지만 당신 은행은 이해하죠. 팔린 트럭 50대가 은행 명의로 돼 있으니까요.
+    엘레나: 그럴지도요. 하지만 거래하시는 은행은 이해하던데요. 팔린 트럭 50대가 은행 명의로 돼 있으니까요.
 
 72. RICARDO: Leonardo, você vai acreditar nessa gente ou em mim?
     히카르두: 레오나르두, 이 사람들을 믿을 거예요, 나를 믿을 거예요?
@@ -284,14 +284,14 @@
 84. LEONARDO: Quanto agora?
     레오나르두: 지금은 얼마요?
 
-85. THIAGO: Pelo EBITDA real, com o múltiplo de mercado, dá uns duzentos e dez, já sem a dívida.
-    치아구: 실제 EBITDA에 시장 배수를 적용하면 부채를 빼고 2억 1천만 정도 나와요.
+85. THIAGO: Pelo EBITDA real, com o múltiplo de mercado, dá uns cento e vinte, já sem a dívida.
+    치아구: 실제 EBITDA에 시장 배수를 적용하면 부채를 빼고 1억 2천만 정도 나와요.
 
-86. RICARDO: Duzentos e dez? Mas isso é trinta por cento a menos!
-    히카르두: 2억 1천? 그건 30%나 적잖아요!
+86. RICARDO: Cento e vinte? Mas isso é menos da metade!
+    히카르두: 1억 2천? 그건 절반도 안 되잖아요!
 
-87. HELENA: E mais noventa milhões, se o EBITDA voltar a trinta milhões em dois anos.
-    엘레나: 그리고 2년 안에 EBITDA가 3천만으로 돌아가면 9천만을 더 받으시는 거예요.
+87. HELENA: E mais cento e oitenta milhões, se o EBITDA voltar a trinta milhões em dois anos.
+    엘레나: 그리고 2년 안에 EBITDA가 3천만으로 돌아가면 1억 8천만을 더 받으시는 거예요.
 
 88. RICARDO: Quer dizer que, se voltar a trinta, eu recebo os trezentos inteiros?
     히카르두: 그러니까 30으로 돌아가면 3억을 다 받는다는 거예요?
@@ -308,8 +308,8 @@
 92. THIAGO: Se ela não pagar, esse mesmo dinheiro serve para proteger o comprador.
     치아구: 안 갚으면 그 돈이 인수자를 보호하는 데 쓰이고요.
 
-93. LEONARDO: Gostei, porque assim ninguém perde, desde que esteja falando a verdade.
-    레오나르두: 마음에 드네요. 이렇게 하면 진실을 말하는 한 아무도 손해를 안 보니까.
+93. LEONARDO: Gostei, porque assim ninguém perde, desde que todo mundo esteja falando a verdade.
+    레오나르두: 마음에 드네요. 이렇게 하면 다들 진실을 말하는 한 아무도 손해를 안 보니까.
 
 94. RICARDO: E se eu não aceitar?
     히카르두: 내가 거절하면요?
@@ -339,13 +339,13 @@
     엘레나: 전체 보고서엔 다 있어요. 지금 가지고 계신 그거요.
 
 103. LEONARDO: Eu sei, mas conheço o Rodrigo há trinta e cinco anos, e ele nunca é vago sem motivo.
-    레오나르두: 알아요. 하지만 난 호드리구를 35년 알았는데, 그 사람은 이유 없이 애매하게 쓰는 법이 없어요.
+    레오나르두: 알아요. 하지만 난 호드리구를 35년째 알고 지냈는데, 그 사람은 이유 없이 애매하게 쓰는 법이 없어요.
 
 104. HELENA: O que o senhor quer dizer com isso?
     엘레나: 그게 무슨 말씀이세요?
 
-105. LEONARDO: Nada, esquece. Obrigado pelos trinta segundos, que acabaram valendo noventa milhões.
-    레오나르두: 아무것도 아니에요, 잊어요. 30초 고마웠어요. 결국 9천만 가치가 있었네요.
+105. LEONARDO: Nada, esquece. Obrigado pelos trinta segundos, que acabaram valendo cento e oitenta milhões.
+    레오나르두: 아무것도 아니에요, 잊어요. 30초 고마웠어요. 결국 1억 8천만 가치가 있었네요.
 
 ### UMA POSIÇÃO DIFÍCIL (곤란한 입장)
 
@@ -362,19 +362,19 @@
     호드리구: 고객은 보호받았죠. 그리고 난 부실한 요약을 보낸 파트너처럼 보이게 됐고요.
 
 110. HELENA: O senhor mandou exatamente o resumo que quis mandar.
-    엘레나: 당신은 보내고 싶었던 요약을 그대로 보냈을 뿐이에요.
+    엘레나: 보내고 싶으셨던 요약을 그대로 보내신 거예요.
 
 111. RODRIGO: E você entregou uma página que eu não aprovei.
     호드리구: 그리고 당신은 내가 승인하지 않은 한 장을 전달했고요.
 
 112. HELENA: A página fazia parte do relatório, e o senhor mesmo mandou entregar o relatório.
-    엘레나: 그 한 장은 보고서의 일부였어요. 그리고 보고서를 전달하라고 하신 건 당신이었죠.
+    엘레나: 그 한 장은 보고서의 일부였어요. 그리고 보고서를 전달하라고 하신 건 바로 호드리구 씨였죠.
 
 113. RODRIGO: Você salvou o cliente, eu reconheço. Mas você me colocou numa posição difícil.
     호드리구: 고객을 구한 건 인정해요. 하지만 당신은 나를 곤란한 입장에 빠뜨렸어요.
 
 114. HELENA: Não fui eu que coloquei o senhor nessa posição, Rodrigo, foi o resumo.
-    엘레나: 당신을 그 입장에 빠뜨린 건 제가 아니에요, 호드리구. 요약이 그랬죠.
+    엘레나: 그 입장에 빠뜨린 건 제가 아니에요, 호드리구. 요약이 그랬죠.
 
 115. RODRIGO: Cuidado com a sua língua, Helena, porque talento abre portas, mas arrogância fecha.
     호드리구: 말조심해요, 엘레나. 재능은 문을 열지만, 오만은 문을 닫으니까.

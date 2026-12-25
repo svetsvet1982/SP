@@ -17,7 +17,7 @@
 - HELENA — 시니어 매니저, 38세 (주인공)
 - THIAGO — 매니저, 재무·데이터 담당, 33세
 - BIA — 신입 애널리스트, 26세
-- CAIO — 시니어 매니저, 헬레나의 라이벌, 35세
+- CAIO — 시니어 매니저, 엘레나의 라이벌, 35세
 - RODRIGO — VLA 창립 파트너, 58세
 - ÂNGELO — 세우 앙젤루 모레치, Indústria Moretti 창업주·이사회 의장, 78세
 - MARCELO — 마르셀루 모레치, 장남, CEO, 50세
@@ -53,7 +53,7 @@
     호드리구: TransVale 이후부터요. 당신은 팀으로 일하는 법을 배워야 하니까.
 
 09. THIAGO: Mas ela trabalha em equipe, sim, e trabalha com a gente.
-    치아구: 그런데 이 사람 팀으로 일해요. 우리랑 같이요.
+    치아구: 엘레나도 팀으로 일해요. 우리랑 같이요.
 
 10. RODRIGO: Com uma equipe que concorda com ela, o que é bem fácil.
     호드리구: 자기한테 동의하는 팀이랑이죠. 그건 아주 쉬운 일이고.
@@ -65,7 +65,7 @@
     엘레나: 좋아요, 카이우. 그럼 첫 질문은 내가 할게요. 낭비가 어디 있죠?
 
 13. CAIO: Na folha de pagamento, como sempre acontece nessas empresas antigas.
-    카이우: 급여 대장에요. 이런 오래된 회사는 늘 그렇죠.
+    카이우: 급여 쪽이죠. 이런 오래된 회사는 늘 그렇잖아요.
 
 14. HELENA: Isso a gente vai ver lá na fábrica.
     엘레나: 그건 공장에 가서 보면 알겠죠.
@@ -90,8 +90,8 @@
 20. ÂNGELO: Tinha catorze, e cheguei da Itália só com o meu pai e uma mala.
     앙젤루: 열네 살이었소. 아버지랑 가방 하나만 들고 이탈리아에서 왔지.
 
-21. ÂNGELO: Esta prensa aqui foi a primeira máquina da fábrica, e ainda funciona até hoje.
-    앙젤루: 이 프레스가 공장의 첫 번째 기계요. 오늘날까지 아직 돌아가지.
+21. ÂNGELO: Esta prensa aqui foi a primeira máquina da fábrica, e funciona até hoje.
+    앙젤루: 이 프레스가 공장의 첫 번째 기계요. 지금도 돌아가지.
 
 22. CAIO: Impressionante, mas uma prensa de sessenta anos não pode ser eficiente, não é?
     카이우: 인상적이네요. 하지만 60년 된 프레스가 효율적일 순 없죠?
@@ -124,16 +124,16 @@
     엘레나: 카이우, 우리 여기 온 지 겨우 한 시간 됐어요.
 
 32. CAIO: O setor inteiro tem o mesmo problema, e eu conheço bem os números dele.
-    카이우: 그리고 업계 전체가 같은 문제를 갖고 있어요. 난 숫자를 잘 알거든요.
+    카이우: 업계 전체가 같은 문제를 안고 있어요. 그 숫자는 내가 잘 알아요.
 
 33. MARCELO: O Caio entende do assunto, e o Rodrigo me disse que ele era o melhor.
-    마르셀루: 카이우는 이 분야를 아네요. 호드리구도 그가 최고라고 했어요.
+    마르셀루: 카이우는 이 분야를 잘 알아요. 호드리구도 그가 최고라고 했고요.
 
 34. HELENA: O senhor conhece bem o Rodrigo?
     엘레나: 호드리구를 잘 아세요?
 
 35. MARCELO: O Rodrigo é amigo da família há anos, e já fez outros trabalhos para a gente.
-    마르셀루: 호드리구는 몇 년째 우리 집안 친구예요. 전에도 우리 일을 해 준 적이 있고요.
+    마르셀루: 호드리구는 오래전부터 우리 집안 친구예요. 전에도 우리 일을 해 준 적이 있고요.
 
 36. HELENA: Outros trabalhos? Isso eu não sabia.
     엘레나: 다른 일이요? 그건 몰랐네요.
@@ -221,7 +221,7 @@
 63. MARCELO: Dezoito? Isso é impossível.
     마르셀루: 18%요? 말도 안 돼요.
 
-64. THIAGO: O padrão do setor é cinco, o que significa que o senhor tem mais de três vezes isso.
+64. THIAGO: O padrão do setor é cinco, ou seja, vocês estão em mais do triplo disso.
     치아구: 업계 표준은 5%예요. 그러니까 그보다 세 배가 넘는 거죠.
 
 65. CAIO: Isso é problema de manutenção, e não muda em nada a nossa conclusão.
@@ -251,8 +251,8 @@
 73. THIAGO: É mais que o prejuízo inteiro da empresa, e sem precisar demitir ninguém.
     치아구: 회사 전체 적자보다 많아요. 아무도 해고할 필요 없이요.
 
-74. CAIO: Mas a folha custa cento e vinte milhões, o que é muito maior.
-    카이우: 하지만 급여는 1억 2천만이에요. 훨씬 크잖아요.
+74. CAIO: Mas a folha custa cento e oitenta milhões, o que é muito maior.
+    카이우: 하지만 급여는 1억 8천만이에요. 훨씬 크잖아요.
 
 75. THIAGO: É maior, mas a folha não está crescendo, enquanto o refugo e as paradas estão.
     치아구: 더 크죠. 하지만 급여는 늘지 않는데, 불량이랑 정지 시간은 늘고 있어요.
@@ -284,13 +284,13 @@
     비아: 30년이요? 그럼 작업복에 단 그 배지는 뭐예요?
 
 84. NEUSA: É de trinta anos de casa, que o seu Ângelo entrega pessoalmente, e eu tenho dois: vinte e trinta.
-    네우자: 근속 30년 배지예요. 세우 앙젤루가 직접 줘요. 난 두 개 있어요, 20년이랑 30년.
+    네우자: 근속 30년 배지예요. 세우 앙젤루가 직접 주시죠. 난 두 개 있어요, 20년이랑 30년.
 
 85. HELENA: Dona Neusa, me conta como funciona tudo aqui, desde o começo do turno.
-    엘레나: 도나 네우자, 여기가 어떻게 돌아가는지 교대 시작부터 얘기해 주세요.
+    엘레나: 네우자 여사님, 여기가 어떻게 돌아가는지 교대 시작부터 얘기해 주세요.
 
 86. NEUSA: O turno começa às seis, e às seis e meia alguma máquina já parou.
-    네우자: 교대는 여섯 시에 시작하는데, 여섯 시 반이면 벌써 어떤 기계가 서 있어요.
+    네우자: 교대는 여섯 시에 시작하는데, 여섯 시 반이면 벌써 기계 하나는 서 있어요.
 
 87. HELENA: Todo dia?
     엘레나: 매일이요?
@@ -305,7 +305,7 @@
     네우자: 정비팀을 불러요. 근데 공장 전체에 정비공이 두 명뿐이에요.
 
 91. HELENA: Dois? Para quantas máquinas?
-    엘레나: 두 명이요? 기계 몇 대에요?
+    엘레나: 두 명이요? 기계 몇 대예요?
 
 92. NEUSA: Cento e oitenta, e antes eram oito mecânicos, mas cortaram seis há dois anos.
     네우자: 180대요. 전엔 정비공이 여덟 명이었는데, 2년 전에 여섯 명을 잘랐어요.
@@ -325,8 +325,8 @@
 97. NEUSA: Olha essa caixa, que é tudo retrabalho: gente boa refazendo o que a máquina estragou.
     네우자: 이 상자 봐요, 다 재작업이에요. 좋은 사람들이 기계가 망친 걸 다시 만들고 있어요.
 
-98. HELENA: Então o seu pessoal não está sobrando, mas consertando o que a manutenção não faz.
-    엘레나: 그럼 직원들이 남아도는 게 아니라, 정비가 안 하는 걸 고치고 있는 거네요.
+98. HELENA: Então o seu pessoal não está sobrando, e sim consertando o que a manutenção deixou de fazer.
+    엘레나: 그럼 직원들이 남아도는 게 아니라, 정비가 못 한 걸 고치고 있는 거네요.
 
 99. NEUSA: Finalmente alguém entendeu, porque em trinta anos ninguém da diretoria me perguntou isso.
     네우자: 드디어 누가 알아들었네. 30년 동안 경영진 누구도 이걸 안 물어봤거든요.
@@ -340,7 +340,7 @@
 102. ÂNGELO: O Marcelo acha que o problema é gente, mas eu acho que o problema é esquecer da gente.
     앙젤루: 마르셀루는 사람이 문제라고 생각하지. 하지만 나는 사람을 잊은 게 문제라고 생각하오.
 
-103. ÂNGELO: Fábrica é gente, não é máquina. A máquina só faz o que a gente cuida.
+103. ÂNGELO: Fábrica é gente, não é máquina. A máquina só rende o quanto a gente cuida dela.
     앙젤루: 공장은 사람이지, 기계가 아니오. 기계는 사람이 돌보는 만큼만 일하지.
 
 104. HELENA: Seu Ângelo, eu vou levar tudo isso para o relatório, e com números.
