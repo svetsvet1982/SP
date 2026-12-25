@@ -93,7 +93,7 @@
     크리스치나: 회사가 망할 거라면, 우린 그 전에 받고 싶어요. 그게 다예요.
 
 22. HELENA: Você é...?
-    엘레나: 당신은...?
+    엘레나: 누구시죠...?
 
 23. CRISTINA: Cristina, diretora do sindicato, e trabalhei doze anos na inspeção de qualidade desta fábrica.
     크리스치나: 크리스치나, 노조 간부예요. 이 공장 품질검사에서 12년 일했고요.
@@ -274,7 +274,7 @@
 ### EM CIMA DO CAMINHÃO (트럭 위에서)
 
 81. VALDIR: Pessoal! A presidente pediu para falar, então vamos ouvir, e depois a assembleia decide.
-    발지르: 여러분! 대표가 발언을 청했소. 들어 봅시다. 그다음에 총회가 결정합니다.
+    발지르: 여러분! 대표가 발언을 청했소. 들어 봅시다. 그다음에 총회가 결정하오.
 
 82. HELENA: Bom dia a todos. Eu não vou pedir para vocês voltarem ao trabalho agora.
     엘레나: 여러분, 안녕하세요. 지금 일하러 돌아오라고 부탁하진 않을게요.

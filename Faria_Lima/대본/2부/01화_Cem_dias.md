@@ -167,8 +167,8 @@
 44. ROGÉRIO: Isso eu falo há anos, mas ninguém nesta empresa escuta a qualidade.
     호제리우: 그건 제가 몇 년째 하는 말이에요. 근데 이 회사에선 아무도 품질 말을 안 들어요.
 
-45. HELENA: Agora alguém escuta, Rogério, e espero que você continue falando, mesmo quando incomodar.
-    엘레나: 이제 듣는 사람이 있어요, 호제리우. 불편한 말이라도 계속해 주길 바라요.
+45. HELENA: Agora alguém escuta, Rogério, e é importante que você continue falando, mesmo quando incomodar.
+    엘레나: 이제 듣는 사람이 있어요, 호제리우. 불편한 말이라도 계속해 주는 게 중요해요.
 
 46. FÁBIO: Dona Helena, uma última coisa: a Solaris está insatisfeita, com muita reclamação de qualidade.
     파비우: 대표님, 마지막으로 하나만요. 솔라리스가 불만이 많아요. 품질 클레임이 엄청나요.
@@ -203,7 +203,7 @@
     엘레나: 좋아요. 그게 제가 바라는 거예요. 그런데 이 서랍은 왜 잠겨 있어요?
 
 56. SANDRA: Essa? O seu Marcelo levou a chave e disse que eram papéis pessoais.
-    산드라: 그거요? 마르셀루 씨가 열쇠를 가져갔어요. 개인 서류라고 하셨고요.
+    산드라: 그거요? 마르셀루 씨가 열쇠를 가져가셨어요. 개인 서류라고 하셨고요.
 
 57. HELENA: Pessoais, na mesa do CEO?
     엘레나: CEO 책상에 개인 서류를요?
@@ -263,7 +263,7 @@
     지오바나: 90일이라니... 엘레나, 이게 새 나가면 공급업체들이 바로 외상을 끊을 거예요.
 
 76. ÂNGELO: E os funcionários entram em pânico e começam a pedir demissão, sempre os melhores primeiro.
-    앙젤루: 그리고 직원들이 겁에 질려 사표를 내기 시작하지. 늘 제일 유능한 사람부터.
+    앙젤루: 그리고 직원들은 겁에 질려 사표를 내기 시작할 거요. 늘 제일 유능한 사람부터.
 
 77. HELENA: Eu sei, mas eles já sentem que algo está errado, tanto que todos falam da lista.
     엘레나: 알아요. 하지만 다들 이미 뭔가 잘못됐다는 걸 느껴요. 모두 명단 얘기를 할 정도로요.
@@ -342,7 +342,7 @@
 101. HELENA: Eu não peço que vocês acreditem hoje. Espero que vocês confiem em mim aos poucos.
     엘레나: 오늘 당장 믿어 달라고는 안 할게요. 조금씩 저를 믿어 주시길 바라요.
 
-102. OPERÁRIO: A senhora disse lá em cima que são cem dias, é isso?
+102. OPERÁRIO: Disseram que a senhora falou em cem dias lá em cima, é isso?
     노동자: 위에서 100일이라고 하셨다면서요, 맞아요?
 
 103. HELENA: Cem dias, e vocês vão ver os números toda semana, no mural do refeitório.
@@ -356,7 +356,7 @@
 
 ### A VERDADE LÁ DE CIMA (위에서 온 진실)
 
-106. NEUSA: Dona Helena, posso dizer uma coisa antes da senhora subir?
+106. NEUSA: Dona Helena, posso dizer uma coisa antes de a senhora subir?
     네우자: 엘레나 대표님, 올라가시기 전에 하나 말해도 돼요?
 
 107. HELENA: Pode, Neusa. Sempre.

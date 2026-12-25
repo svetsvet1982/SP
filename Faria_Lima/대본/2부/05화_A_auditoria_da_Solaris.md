@@ -87,7 +87,7 @@
     호제리우: 저입니다. 호제리우라고 하고, 품질 관리자예요.
 
 20. INGRID: E o senhor responde a quem?
-    잉그리드: 당신은 누구에게 보고하죠?
+    잉그리드: 그럼 누구에게 보고하시죠?
 
 21. ROGÉRIO: Até a semana passada, ao diretor industrial, mas desde segunda eu respondo direto à presidente.
     호제리우: 지난주까지는 생산이사에게 보고했는데, 월요일부터는 대표님께 직접 보고해요.
@@ -132,7 +132,7 @@
     네우자: 이쪽으로요. 계단 조심하세요, 좀 위험하거든요.
 
 35. INGRID: A senhora é a chefe da produção?
-    잉그리드: 당신이 생산반장인가요?
+    잉그리드: 생산반장이세요?
 
 36. NEUSA: Sou eu, sim. Meu nome é Neusa, e eu tenho trinta anos de casa.
     네우자: 네, 저예요. 네우자고, 근속 30년이에요.
@@ -167,7 +167,7 @@
 46. HELENA: O problema foi encontrado com cinco porquês, numa madrugada, junto com a Neusa e o Rogério.
     엘레나: 그 문제는 다섯 번의 왜로 찾아냈어요. 어느 새벽에 네우자, 호제리우와 함께요.
 
-47. INGRID: Muito bem. Até aqui, nada me surpreendeu, pelo menos não ainda.
+47. INGRID: Muito bem. Até aqui, nada me surpreendeu, pelo menos por enquanto.
     잉그리드: 좋아요. 여기까진 놀라운 게 없네요. 적어도 아직은요.
 
 48. INGRID: Item cinco, estoque de produto acabado: quero abrir uma caixa que esteja pronta para envio.
@@ -360,7 +360,7 @@
     잉그리드: 조건부예요, 네우자 씨. 조건이 세 가지 있으니까요.
 
 109. INGRID: Rastreabilidade em trinta dias, defeito abaixo de meio por cento e uma nova auditoria em noventa dias.
-    잉그리드: 30일 안에 추적성, 90일 안에 불량률 0.5% 미만, 그리고 90일 뒤 재감사예요.
+    잉그리드: 30일 안에 추적성, 불량률 0.5% 미만, 그리고 90일 뒤 재감사예요.
 
 110. HELENA: Aceitamos as três.
     엘레나: 세 가지 다 받아들입니다.

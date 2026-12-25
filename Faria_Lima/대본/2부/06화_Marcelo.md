@@ -8,11 +8,11 @@
 > - 등장인물: Sandra, Helena, Thiago, Furtado(전화), Giovana, Marcelo, Ângelo
 > - 경영 개념: 기업 지배구조(governança corporativa), 이사회와 경영진의 역할 분리, 독립이사, 비밀유지·이해상충 규정, 위기 시 언론 대응
 > - 난이도 · 턴 수: 대사 120턴 · 난이도 B1+ · 도입 15 · 장면1 35 · 장면2 30 · 절정·전환 25 · 마무리 15
-> - 문법 포인트: 접속법 *Duvido que...*, *Não é justo que...*, 접속법 불완료 *Se o senhor tivesse falado comigo...*
+> - 문법 포인트: 접속법 *Duvido que...*, *Não é justo que...*, 접속법 과거완료 *Se você tivesse falado comigo...*
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Isso vazou de dentro.* / *O conselho decide, não a família.* / *Eu não sou sua inimiga.*
 > - 복선 회수: 1부 13화 지오바나의 관심 · 3화 은행의 독립이사 조건 · 1화 「90일」(이사회만 알던 숫자)
-> - 복선 설치: 마르셀루의 상처 「아버지는 늘 남을 더 믿었다」(→12화) · 마르셀루 「내 서랍은 건드리지 마」(→11화) · 독립이사 후보로 은퇴 감사인 이름 언급(→10화 에르네스투)
+> - 복선 설치: 마르셀루의 상처 「아버지는 늘 남을 더 믿었다」(→12화) · 마르셀루 「내 서랍은 건드리지 마」(→11화) · 독립이사 후보로 은퇴 감사인 언급(→10화 에르네스투)
 
 ### 등장인물
 - HELENA — Indústria Moretti CEO, 38세 (주인공)
@@ -258,7 +258,7 @@
     엘레나: 마르셀루, 나는 당신 적이 아니에요. 나도 이 회사가 살아남아야 해요, 당신만큼이나요.
 
 76. MARCELO: Duvido que você saiba do que eu preciso de verdade.
-    마르셀루: 내가 진짜 뭐가 필요한지 당신이 알지 의심스럽네요.
+    마르셀루: 내가 진짜 뭘 원하는지 당신이 알 것 같지 않네요.
 
 77. HELENA: Se você tivesse falado comigo antes de falar com o jornal, talvez eu soubesse.
     엘레나: 신문에 얘기하기 전에 나한테 얘기했더라면, 어쩌면 알았을지도요.

@@ -176,7 +176,7 @@
 49. EDSON: Boa sorte, porque ele é osso duro e nunca deu um dia de prazo para ninguém.
     에지송: 행운을 빌어요. 그 사람 만만치 않거든요. 누구한테도 하루도 기한을 준 적이 없어요.
 
-50. THIAGO: Então a gente não vai pedir prazo nenhum, a gente vai propor uma troca que interesse a ele.
+50. THIAGO: Então a gente não vai pedir prazo nenhum. A gente vai propor uma troca que interesse a ele.
     치아구: 그럼 기한은 안 달라고 할 거예요. 그 사람한테도 이득인 교환을 제안할 거예요.
 
 ### TREZE SEMANAS (13주)
@@ -259,7 +259,7 @@
 76. HELENA: E se ele disser não?
     엘레나: 그가 거절하면요?
 
-77. THIAGO: Aí, em trinta dias, a gente paga os vinte milhões e fica com só dez no banco.
+77. THIAGO: Aí, em trinta dias, a gente paga os vinte milhões e fica só com dez no banco.
     치아구: 그럼 30일 뒤에 2천만을 내고 은행엔 1천만만 남죠.
 
 78. HELENA: E em quarenta dias a gente não consegue pagar o salário de ninguém.

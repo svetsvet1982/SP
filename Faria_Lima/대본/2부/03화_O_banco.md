@@ -115,9 +115,9 @@
     치아구: 그런데 매년 반복되는 손실은 일회성이 아니라, 그 자체가 사업 모델이에요.
 
 30. OTÁVIO: Em quatro meses vence uma parcela de cinquenta milhões. Vocês têm esse dinheiro disponível?
-    오타비우: 넉 달 뒤에 5천만 원금이 만기예요. 그 돈 준비돼 있으세요?
+    오타비우: 넉 달 뒤에 5천만짜리 원금 상환분이 만기예요. 그 돈 준비돼 있으세요?
 
-31. HELENA: Não temos, e sendo sincera, não vamos ter esse dinheiro em quatro meses.
+31. HELENA: Não temos, e, sendo sincera, não vamos ter esse dinheiro em quatro meses.
     엘레나: 없습니다. 솔직히 말씀드리면, 넉 달 안에 그 돈이 생기지도 않을 거예요.
 
 32. OTÁVIO: Então vieram pedir o quê, exatamente?
@@ -135,7 +135,7 @@
 36. OTÁVIO: Todo cliente em crise diz isso, senhora Helena, e é a frase mais comum que eu escuto nesta sala.
     오타비우: 위기에 빠진 고객은 다 그렇게 말해요, 엘레나 씨. 이 방에서 제가 제일 자주 듣는 말이죠.
 
-37. HELENA: Eu imagino, então deixa eu dizer uma coisa que os outros clientes normalmente não dizem.
+37. HELENA: Eu imagino, então deixe eu dizer uma coisa que os outros clientes normalmente não dizem.
     엘레나: 그렇겠죠. 그럼 다른 고객들이 보통 안 하는 말을 하나 할게요.
 
 38. HELENA: O problema da Moretti não é o mercado, é um desperdício interno que ninguém quis enxergar.
@@ -258,7 +258,7 @@
     마르시아: 두 분 다 거짓말을 정말 못하시네요. 이 방에선 아주 드문 일이에요.
 
 77. OTÁVIO: Doutora, com todo respeito, sinceridade não paga uma parcela de cinquenta milhões.
-    오타비우: 박사님, 외람되지만 솔직함으로 5천만 원금을 갚을 순 없어요.
+    오타비우: 박사님, 외람되지만 솔직함으로 5천만 상환분을 갚을 순 없어요.
 
 78. MÁRCIA: Não paga, mas a mentira custa muito mais caro, e eu vi isso de perto com o Marcelo.
     마르시아: 못 갚죠. 하지만 거짓말은 훨씬 비싸요. 마르셀루 때 내가 바로 옆에서 봤거든요.
