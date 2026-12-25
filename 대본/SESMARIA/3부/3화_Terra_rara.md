@@ -132,7 +132,7 @@
 37. JOÃOZINHO: Moço, eu já falei demais pra um guaraná. Se o Geraldo soubesse, eu tava frito.
     주앙지뉴: 이봐요, 과라나 한 잔치고는 너무 많이 말했어. 제라우두가 알면 난 끝장이야.
 
-38. TATU: Ô, Cida! Uma cerveja pro Joãozinho. A guaraná dele acabou.
+38. TATU: Ô, Cida! Uma cerveja pro Joãozinho. O guaraná dele acabou.
     타투: 어이, 시다 씨! 주앙지뉴한테 맥주 한 병. 과라나 다 떨어졌대.
 
 39. JOÃOZINHO: ...
@@ -180,7 +180,7 @@
     엔히키: 둘 다 아닙니다. 시다가 보냈어요. 그게 도움이 된다면요.
 
 53. TEREZA: A Cida manda todo mundo pra mim. Depois eu é que aguento. Entra.
-    테레자: 시다는 다 나한테 보내. 그 뒷감당은 내가 하고. 들어와요.
+    테레자: 시다는 다 나한테 보내요. 그 뒷감당은 내가 하고요. 들어와요.
 
 54. TATU: Bonita a coleção de pedras, dona Tereza.
     타투: 돌 컬렉션 멋지네요, 테레자 씨.
@@ -386,7 +386,7 @@
      아우구스투: 허. 공학을 좋아하는구먼. 농장에 커피 마시러 오시오. 갓 구운 치즈빵에.
 
 121. HENRIQUE: Eu não tomo café com quem tem guarda armado na porteira, por melhor que seja o pão de queijo.
-     엔히키: 대문에 무장 경비를 세운 사람과는 커피 안 마십니다. 빵지케이주가 아무리 맛있어도요.
+     엔히키: 대문에 무장 경비를 세운 사람과는 커피 안 마십니다. 치즈빵이 아무리 맛있어도요.
 
 122. AUGUSTO: Então toma com o Geraldo. Ele leva o senhor até a estrada.
      아우구스투: 그럼 제라우두랑 마시시오. 큰길까지 바래다줄 테니.
@@ -438,7 +438,7 @@
 137. LIN: Agora eu represento um consórcio de mineração e transição energética. Meu nome é Lin Qiao.
      린: 지금은 광업·에너지 전환 컨소시엄을 대표합니다. 제 이름은 린 차오예요.
 
-138. HENRIQUE: E o que o consórcio gostaria de um consultor desempregado?
+138. HENRIQUE: E o que um consórcio desses ia querer com um consultor desempregado?
      엔히키: 그 컨소시엄이 실직한 컨설턴트한테 뭘 원하죠?
 
 139. LIN: Conversar. O senhor esteve hoje na porteira da Serra Dourada, como se fosse comprar a mina.
@@ -453,7 +453,7 @@
 142. HENRIQUE: E um deles é seu.
      엔히키: 그리고 그중 하나가 당신 거고요.
 
-143. LIN: Um deles é nosso. O outro pertence a alguém que o senhor já conheceu no shopping Eldorado.
+143. LIN: Um deles é nosso. O outro pertence a alguém que o senhor já conheceu no Shopping Eldorado.
      린: 하나는 저희 거예요. 다른 하나는 선생님이 엘도라두 쇼핑몰에서 이미 만나 본 사람 거고요.
 
 144. HENRIQUE: ...
@@ -466,7 +466,7 @@
      엔히키: 그럼 무엇 때문에요?
 
 147. LIN: Para mostrar que nós conhecemos o senhor melhor do que os americanos.
-     린: 우리가 미국인들보다 당신을 더 잘 안다는 걸 보여 드리려고요.
+     린: 우리가 미국인들보다 선생님을 더 잘 안다는 걸 보여 드리려고요.
 
 148. HENRIQUE: Ninguém me conhece tão bem assim.
      엔히키: 저를 그렇게 잘 아는 사람은 없어요.

@@ -38,7 +38,7 @@
     후이: 법관 생활 40년인데, 워싱턴에서 누가 허락해 주지 않으면 빵 여섯 개도 못 사는군.
 
 07. SOUZA: Ministro, eu pago. Deixa comigo, antes que a fila comece a reclamar.
-    소자: 장관님, 제가 낼게요. 줄 선 사람들이 불평하기 전에 맡겨 주세요.
+    소자: 대법관님, 제가 낼게요. 줄 선 사람들이 불평하기 전에 맡겨 주세요.
 
 08. RUI: Não, Souza. Juiz não aceita nem pão de segurança, por mais que esteja com fome. Princípio.
     후이: 아니, 소자. 판사는 아무리 배고파도 경호원한테 빵 한 조각 얻어먹지 않아. 원칙이야.
@@ -70,19 +70,19 @@
     후이: 엔히키 프라두 씨. 시간을 지키는군. 이 도시에선 점점 보기 드문 미덕이지.
 
 17. HENRIQUE: Ministro. Da última vez que nos vimos, eu estava do outro lado da mesa.
-    엔히키: 장관님. 지난번 뵈었을 땐 제가 탁자 반대편에 있었죠.
+    엔히키: 대법관님. 지난번 뵈었을 땐 제가 탁자 반대편에 있었죠.
 
 18. RUI: Em abril. O senhor depôs por três horas sem advogado, como se não tivesse nada a temer.
     후이: 4월이었지. 변호사도 없이 세 시간을 증언했어. 두려울 게 하나도 없다는 듯이.
 
 19. HENRIQUE: Advogado custa caro. E, se eu estivesse mentindo, teria contratado um.
-    엔히키: 변호사는 비싸요. 그리고 제가 거짓말을 하고 있었다면 하나 샀겠죠.
+    엔히키: 변호사는 비싸요. 그리고 제가 거짓말을 하고 있었다면 변호사를 선임했겠죠.
 
 20. RUI: A verdade também custa caro, senhor Prado. Às vezes, mais do que qualquer um poderia pagar.
     후이: 진실도 비싸다네, 프라두 씨. 때로는 누구도 감당 못 할 만큼.
 
 21. HENRIQUE: Por que o senhor me chamou aqui, ministro, a esta hora?
-    엔히키: 이 시간에 저를 왜 부르셨습니까, 장관님?
+    엔히키: 이 시간에 저를 왜 부르셨습니까, 대법관님?
 
 22. RUI: Sente-se. Aceita um café?
     후이: 앉게. 커피 한잔하겠나?
@@ -99,8 +99,8 @@
 26. RUI: Educação é o que nos resta, considerando as circunstâncias em que eu me encontro.
     후이: 예의만 남았지. 내가 처한 상황을 생각하면.
 
-27. HENRIQUE: O senhor está falando da sanção que a embaixada anunciou na semana passada.
-    엔히키: 지난주 대사관이 발표한 제재 말씀이시군요.
+27. HENRIQUE: O senhor está falando da sanção que o Tesouro americano anunciou na semana passada.
+    엔히키: 지난주 미국 재무부가 발표한 제재 말씀이시군요.
 
 28. RUI: Estou falando de tudo. A sanção é apenas o acórdão; falta a fundamentação, que ninguém quis escrever.
     후이: 전부 말하는 걸세. 제재는 판결 주문일 뿐이야. 이유가 빠졌지. 아무도 쓰려 하지 않은.
@@ -111,7 +111,7 @@
 30. RUI: (lendo) "O indivíduo designado fica bloqueado de qualquer transação com pessoas americanas. Bens e contas sob jurisdição americana ficam congelados."
     후이: (읽으며) "지정된 개인은 미국인과의 모든 거래가 차단된다. 미국 관할 하의 자산과 계좌는 동결된다."
 
-31. HENRIQUE: "O indivíduo." Nem o seu nome eles teriam se dado ao trabalho de escrever direito?
+31. HENRIQUE: "O indivíduo." Nem o seu nome eles se deram ao trabalho de escrever?
     엔히키: "해당 개인." 이름조차 제대로 쓰는 수고는 안 했단 말입니까?
 
 32. RUI: Escreveram. Com o acento errado. Albuquérque.
@@ -160,10 +160,10 @@
     후이: 대부들의 도시지. 세워질 때부터. 그런데 대답하게. 그 파일을 봤나, 안 봤나?
 
 47. HENRIQUE: Vi. Trinta e duas páginas, com seus jantares e suas madrugadas, como se o senhor fosse um suspeito.
-    엔히키: 봤습니다. 32쪽. 저녁 식사와 새벽 외출까지. 장관님이 무슨 용의자라도 되는 것처럼.
+    엔히키: 봤습니다. 32쪽. 저녁 식사와 새벽 외출까지. 대법관님이 무슨 용의자라도 되는 것처럼.
 
 48. RUI: Minhas madrugadas são visitas ao meu irmão, que tem câncer e mora na Asa Sul.
-    후이: 내 새벽 외출은 형 병문안이네. 암에 걸려 아자 수우에 살지.
+    후이: 내 새벽 외출은 형 병문안이네. 암에 걸려 아자 술에 살지.
 
 49. HENRIQUE: O dossiê diz "encontro com jornalista".
     엔히키: 파일엔 "기자와 접촉"이라고 돼 있던데요.
@@ -173,7 +173,7 @@
 
 ### 장면 2 — 자정, 같은 서재
 
-51. DONA LÚCIA: Rui, são meia-noite. O remédio da pressão.
+51. DONA LÚCIA: Rui, é meia-noite. O remédio da pressão.
     도나 루시아: 후이, 자정이에요. 혈압약.
 
 52. RUI: Obrigado, Lúcia. Este é o senhor Prado. Aquele do depoimento.
@@ -207,7 +207,7 @@
     후이: ……
 
 62. HENRIQUE: O senhor ficou em silêncio. No tribunal, isso tem nome, e o senhor o conhece melhor do que eu.
-    엔히키: 침묵하셨군요. 법정에선 그걸 부르는 이름이 있죠. 장관님이 저보다 잘 아실 테고.
+    엔히키: 침묵하셨군요. 법정에선 그걸 부르는 이름이 있죠. 대법관님이 저보다 잘 아실 테고.
 
 63. RUI: Direito de não se autoincriminar. Mas eu não sou réu, ainda que muitos gostassem que eu fosse.
     후이: 자기부죄 거부권. 하지만 난 피고가 아니네. 많은 이들이 그러길 바라겠지만.
@@ -341,25 +341,25 @@
      후이: 나도 그렇게 생각했네. 그리고 그 넥타이는, 내가 판정한다면, 멋졌지.
 
 106. HENRIQUE: Proposta: eu procuro o vendedor, e o senhor me dá o envelope para que eu compare.
-     엔히키: 제안입니다. 제가 판매자를 찾고, 장관님은 비교해 볼 수 있게 봉투를 주시죠.
+     엔히키: 제안입니다. 제가 판매자를 찾고, 대법관님은 비교해 볼 수 있게 봉투를 주시죠.
 
 107. RUI: O envelope não sai deste cofre. É a minha confissão, e eu não a entregaria a ninguém.
      후이: 봉투는 이 금고에서 안 나가. 내 자백이야. 누구에게도 넘기지 않을 걸세.
 
 108. HENRIQUE: É também a prova, a única que liga o Farol a 2021 e ao senhor.
-     엔히키: 증거이기도 하죠. 파롤을 2021년과, 그리고 장관님과 잇는 유일한 증거.
+     엔히키: 증거이기도 하죠. 파롤을 2021년과, 그리고 대법관님과 잇는 유일한 증거.
 
 109. RUI: ...
      후이: ……
 
 110. HENRIQUE: Contraproposta: eu só fotografo, aqui, na sua frente, sem que o papel saia da sala.
-     엔히키: 역제안. 사진만 찍겠습니다. 여기서, 장관님 앞에서. 종이는 방 밖으로 안 나가고요.
+     엔히키: 역제안. 사진만 찍겠습니다. 여기서, 대법관님 앞에서. 종이는 방 밖으로 안 나가고요.
 
 111. RUI: E se a foto vazar?
      후이: 그 사진이 새어 나가면?
 
 112. HENRIQUE: Então o senhor perderia a toga, e eu perderia a única pessoa honesta deste caso.
-     엔히키: 그럼 장관님은 법복을 잃고, 저는 이 사건의 유일하게 정직한 사람을 잃겠죠.
+     엔히키: 그럼 대법관님은 법복을 잃고, 저는 이 사건의 유일하게 정직한 사람을 잃겠죠.
 
 113. RUI: O senhor me acha honesto, depois de tudo o que eu acabei de contar?
      후이: 내가 방금 털어놓은 걸 다 듣고도 날 정직하다고 생각하나?
@@ -442,7 +442,7 @@
      엔히키: 그리고 그 가운데엔 파는 자가 있고요.
 
 139. SOUZA: Ministro, o táxi do senhor Prado chegou. Placa de Ceilândia, caso o senhor queira conferir.
-     소자: 장관님, 프라두 씨 택시가 왔습니다. 세일란지아 번호판이에요. 확인하시려면요.
+     소자: 대법관님, 프라두 씨 택시가 왔습니다. 세일란지아 번호판이에요. 확인하시려면요.
 
 140. RUI: Souza, anote a placa. Só por precaução.
      후이: 소자, 번호판 적어 두게. 만일을 위해.
@@ -481,4 +481,4 @@
 
 ## 다음 화 예고
 
-3부 6화 — «Os generais» — 고이아스 산자락, 예비역 장군 Hélio Moura Fontes의 사냥 오두막. Henrique와 Tatu는 옛 신호정보 기술로 「Plano Bandeira」의 교신을 가로챈다. 녹음 속 장군들은 재판일을 「작전일」이라 부르고, Tatu는 그 목소리 중 하나를 기억해 낸다.
+3부 6화 — «Os generais» — 고이아스 산자락, 예비역 장군 Hélio Moura Fontes의 사냥 오두막. Henrique와 Tatu는 옛 신호정보 기술로 「Plano Bandeira」의 교신을 가로챈다. 녹음 속 장군들은 재판일을 사냥 은어로 「몰이(batida)」의 날이라 부르고, Tatu는 그 목소리 중 하나를 기억해 낸다.

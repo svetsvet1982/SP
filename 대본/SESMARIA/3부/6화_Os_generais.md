@@ -31,8 +31,8 @@
 04. HÉLIO: "Senhor", Paiva. Mesmo aqui. A disciplina começa na sala, ou não começa em lugar nenhum.
     엘리우: "장군님"이라고 하게, 파이바. 여기서도. 규율은 거실에서 시작되네. 아니면 어디서도 시작되지 않지.
 
-05. PAIVA: Somos os dois da reserva, homem. Ninguém manda em ninguém, como se ainda estivéssemos no quartel.
-    파이바: 우린 둘 다 예비역이야. 아무도 누구한테 명령 못 해. 아직 부대에 있는 것도 아니고.
+05. PAIVA: Somos os dois da reserva, homem. Ninguém manda em ninguém, por mais que o senhor queira.
+    파이바: 우린 둘 다 예비역이야. 아무리 그러고 싶어도 아무도 누구한테 명령 못 해.
 
 06. HÉLIO: Eu mando. E, se não mandasse, o senhor já estaria preso como os outros.
     엘리우: 내가 명령하네. 내가 명령하지 않았다면 자넨 다른 이들처럼 벌써 잡혀 들어갔을 거야.
@@ -67,7 +67,7 @@
 ### 장면 1 — 같은 밤, 오두막이 내려다보이는 언덕, Tatu의 택시
 
 16. TATU: Pegou, chefe. Canal seis. O senhor escutou o "câmbio"?
-    타투: 잡혔어요, 대장. 6번 채널. "이상"이라는 거 들으셨어요?
+    타투: 잡혔어요, 대장. 6번 채널. "오버"라는 거 들으셨어요?
 
 17. HENRIQUE: Escutei um chiado. Se você não me dissesse, eu acharia que era rádio de pesca.
     엔히키: 지직거리는 소리만 들었어. 네가 말 안 했으면 낚시 무전인 줄 알았을 거야.
@@ -118,7 +118,7 @@
     타투: 그래도 내일 아침까지요. 대신 컴퓨터보단 덜 투덜대니까, 그것만 해도 도움이 되죠.
 
 33. HENRIQUE: Você está tremendo.
-    엔히키: 너 떨고 있다.
+    엔히키: 너 떨고 있잖아.
 
 34. TATU: É o frio do cerrado, que não tem educação, como diz o general.
     타투: 세하두의 추위 때문이에요. 장군 말마따나 예의가 없는.
@@ -243,7 +243,7 @@
     이반: 끄라니까.
 
 74. HÉLIO: Desligue, Brito. Se o homem que paga manda desligar, a gente desliga.
-    엘리우: 꺼, 브리투. 돈 내는 사람이 끄라면 끄는 거야.
+    엘리우: 끄게, 브리투. 돈 내는 사람이 끄라면 끄는 거야.
 
 75. BRITO: Sim, senhor. Desligado.
     브리투: 네, 장군님. 껐습니다.
@@ -292,7 +292,7 @@
 89. HENRIQUE: A gente saiu a tempo, antes que ele chegasse. E temos quatro horas de gravação.
     엔히키: 그가 오기 전에 제때 빠져나왔어. 그리고 녹음이 네 시간 분량이야.
 
-90. NANDA: Bom dia, velharada. A chave quebrou. Bota pra tocar o trecho três, que é o que interessa.
+90. NANDA: Bom dia, velharada. Quebrei a chave. Bota pra tocar o trecho três, que é o que interessa.
     난다: 좋은 아침, 영감님들. 키 깨졌어. 3번 구간 틀어 봐. 그게 핵심이야.
 
 91. HÉLIO: (áudio) "Três javalis. O velho de toga sai do tribunal às dezoito. A ceva fica na saída do anexo."
@@ -377,7 +377,7 @@
      엔히키: 미안. 그렇게 부르면 안 되는데. 네가 아직 부대에 있는 것처럼.
 
 118. TATU: Pode chamar. Faz tempo que ninguém me chama de sargento sem raiva.
-     타투: 불러도 돼요. 화 안 내고 부사관이라고 불러 준 사람, 오랜만이에요.
+     타투: 불러도 돼요. 화 안 내고 중사라고 불러 준 사람, 오랜만이에요.
 
 119. HENRIQUE: O coronel Brito. Se te visse, ele te reconheceria?
      엔히키: 브리투 대령 말이야. 너를 보면 알아볼까?
@@ -389,7 +389,7 @@
      엔히키: 그럼 2일엔 광장 근처에 가지 마. 아무리 가고 싶어도.
 
 122. TATU: Com todo o respeito, chefe. Negativo.
-     타투: 외람되지만, 대장. 부정입니다.
+     타투: 외람되지만, 대장. 그건 못 따릅니다.
 
 123. HENRIQUE: Isso é uma ordem, Tatu. Eu não queria ter que repetir.
      엔히키: 이건 명령이야, 타투. 두 번 말하게 하지 마.

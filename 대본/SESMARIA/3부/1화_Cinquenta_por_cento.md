@@ -49,14 +49,14 @@
 10. ZÉ CARLOS: Tarifa por causa de processo no Supremo? Se fosse por comércio, eu até entenderia. Mas isso?
     제 카를루스: 대법원 재판 때문에 관세를? 무역 때문이라면 이해라도 하겠어. 그런데 이건?
 
-11. FÁBIO: Desde ontem à noite, Zé.
-    파비우: 어젯밤부터요, 제.
+11. FÁBIO: É o que todo mundo pergunta desde ontem à noite, Zé.
+    파비우: 어젯밤부터 다들 그걸 묻고 있어요, 제.
 
 12. REGINA: Caio, quem está negociando em Brasília? Eu queria que alguém me desse um nome, só um.
     헤지나: 카이우, 브라질리아에서 누가 협상하고 있어요? 누가 이름 하나만 대 줬으면 좋겠어요, 딱 하나만.
 
 13. CAIO: O Itamaraty diz que "acompanha", a chancelaria não fala em retaliação, e o Planalto fala em "soberania".
-    카이우: 외무부는 "주시하고 있다"고 하고, 장관실은 보복 얘기는 안 하고, 대통령궁은 "주권"을 얘기해요.
+    카이우: 외무부는 "주시하고 있다"고 하고, 외무장관실은 보복 얘기는 안 하고, 대통령궁은 "주권"을 얘기해요.
 
 14. ZÉ CARLOS: Soberania não paga frete, sô.
     제 카를루스: 주권이 운임을 내주진 않잖아, 이 사람아.
@@ -73,43 +73,43 @@
     엔히키: 봤어요. 그리고 저를 위층이 아니라 여기 아래로 부르신 것도 봤고요.
 
 18. PAULA: Lá em cima tem gente que preferia que você nem entrasse no prédio hoje.
-    파울라: 위층엔 당신이 오늘 건물에 들어오지도 않았으면 하는 사람들이 있어요.
+    파울라: 위층엔 네가 오늘 건물에 들어오지도 않았으면 하는 사람들이 있어.
 
 19. HENRIQUE: Os sócios ou os clientes?
     엔히키: 파트너들이요, 고객들이요?
 
 20. PAULA: Os dois. Seu rosto passou no Jornal Nacional, Henrique, como se você fosse o alvo da semana.
-    파울라: 둘 다요. 당신 얼굴이 조르나우 나시오나우에 나왔어요, 엔히키. 무슨 이번 주의 표적이라도 된 것처럼.
+    파울라: 둘 다. 네 얼굴이 조르나우 나시오나우에 나왔잖아, 엔히키. 무슨 이번 주의 표적이라도 된 것처럼.
 
 21. HENRIQUE: "O araponga de Faria Lima". Até que o apelido é bom.
     엔히키: "파리아 리마의 스파이". 별명은 나쁘지 않던데요.
 
-22. PAULA: Três clientes cancelaram ontem. Dois hoje de manhã, antes que eu tivesse tempo de ligar para eles.
-    파울라: 어제 고객 셋이 계약을 취소했어요. 오늘 아침엔 둘, 내가 전화할 틈도 없이요.
+22. PAULA: Ontem eu falei para três clientes que você talvez voltasse. Dois cancelaram antes que eu tivesse tempo de explicar.
+    파울라: 어제 고객 세 곳에 네가 돌아올지도 모른다고 했어. 두 곳은 내가 설명할 틈도 없이 계약을 취소했고.
 
 23. HENRIQUE: Por minha causa ou por causa da tarifa?
     엔히키: 저 때문에요, 관세 때문에요?
 
 24. PAULA: Por sua causa. A tarifa, na verdade, aumentou a demanda, o que torna tudo ainda mais irônico.
-    파울라: 당신 때문이죠. 사실 관세 덕분에 수요는 늘었어요. 그래서 더 아이러니하고요.
+    파울라: 너 때문이지. 사실 관세 덕분에 수요는 늘었어. 그래서 더 아이러니하고.
 
 25. HENRIQUE: Claro. Todo exportador quer saber quem tem dívida escondida.
     엔히키: 당연하죠. 수출업자들은 다 누가 빚을 숨겼는지 알고 싶어 하니까.
 
 26. PAULA: E nenhum quer que um ex-espião abra os livros dele, por mais competente que ele seja.
-    파울라: 그리고 아무도 전직 스파이가 자기 장부를 여는 건 원치 않아요. 그가 아무리 유능해도요.
+    파울라: 그리고 아무도 전직 스파이가 자기 장부를 여는 건 원치 않아. 그 사람이 아무리 유능해도.
 
-27. HENRIQUE: Então é isso. Estou demitido.
-    엔히키: 그러니까 그거네요. 저 잘린 거죠.
+27. HENRIQUE: Então é isso. Eu não volto.
+    엔히키: 그러니까 그거네요. 전 못 돌아가는 거죠.
 
-28. PAULA: Você é consultor. Consultor não é demitido. O contrato simplesmente não é renovado, como se ninguém tivesse decidido nada.
-    파울라: 당신은 컨설턴트예요. 컨설턴트는 해고되지 않아요. 계약이 그냥 갱신되지 않을 뿐이죠. 아무도 결정한 적 없는 것처럼.
+28. PAULA: Aqui ninguém diz "não". A volta simplesmente não acontece, como se ninguém tivesse decidido nada.
+    파울라: 여기선 아무도 "안 돼"라고 안 해. 복귀가 그냥 안 이뤄질 뿐이지. 아무도 결정한 적 없는 것처럼.
 
 29. HENRIQUE: Bonito. Quem escreveu essa frase? O jurídico?
     엔히키: 근사하네요. 그 문장 누가 썼어요? 법무팀?
 
 30. PAULA: Eu mesma. Ontem, às três da manhã, porque eu não queria que outra pessoa te dissesse isso.
-    파울라: 내가 직접요. 어젯밤 새벽 세 시에. 다른 사람이 당신한테 이 말을 하는 건 싫었으니까요.
+    파울라: 내가 직접. 어젯밤 새벽 세 시에. 다른 사람이 너한테 이 말을 하는 건 싫었으니까.
 
 31. HENRIQUE: Desculpa, Paula. Se eu pudesse escolher, você não estaria no meio disso.
     엔히키: 미안해요, 파울라. 내가 고를 수 있었다면 당신이 이 한가운데 있진 않았을 거예요.
@@ -127,13 +127,13 @@
     엔히키: 대답하는 데 2초 걸리셨으니까요.
 
 36. PAULA: Ele ligou. Perguntou se você estava bem, como se ainda fosse seu chefe.
-    파울라: 전화했어요. 당신 괜찮냐고 묻더군요. 아직도 당신 상관인 것처럼.
+    파울라: 했어. 너 괜찮냐고 묻더라. 아직도 네 상관인 것처럼.
 
 37. HENRIQUE: Só isso?
     엔히키: 그게 다예요?
 
 38. PAULA: Perguntou se você tinha planos. Eu disse que não sabia, o que, aliás, era verdade.
-    파울라: 당신한테 계획이 있냐고 물었어요. 모른다고 했죠. 그건 사실이기도 했고요.
+    파울라: 너한테 계획이 있냐고 물었어. 모른다고 했지. 그건 사실이기도 했고.
 
 39. HENRIQUE: Era verdade. Agora não é mais.
     엔히키: 그땐 사실이었죠. 이제는 아니에요.
@@ -165,11 +165,11 @@
 48. PAULA: Sete? Isso é um código?
     파울라: 일곱? 그게 암호야?
 
-49. HENRIQUE: É um cartão de visita que me deram no parque. Chegou atrasado uma semana.
-    엔히키: 공원에서 받은 명함이에요. 일주일 늦게 도착했네요.
+49. HENRIQUE: É um cartão de visita que me deram num parque, domingo passado.
+    엔히키: 지난 일요일에 공원에서 받은 명함이에요.
 
 50. PAULA: Henrique. Seja lá quem for, não aceita nada sem ler, mesmo que pareça uma oferta boa.
-    파울라: 엔히키. 누구든 간에, 읽어 보기 전엔 아무것도 받지 마요. 좋은 제안처럼 보여도요.
+    파울라: 엔히키. 누구든 간에, 읽어 보기 전엔 아무것도 받지 마. 좋은 제안처럼 보여도.
 
 ### 장면 2 — 정오, Shopping Eldorado 푸드코트
 
@@ -179,8 +179,8 @@
 52. HENRIQUE: Prado. Sakamoto é da minha mãe.
     엔히키: 프라두예요. 사카모투는 어머니 성이고요.
 
-53. JACK: Eu sei. Mas "Sakamoto" é mais fácil de pronunciar para um americano que nunca morou em Mooca.
-    잭: 압니다. 하지만 모오카에 살아 본 적 없는 미국인에겐 "사카모토"가 발음하기 쉬워서요.
+53. JACK: Eu sei. Mas "Sakamoto" é mais fácil de pronunciar para um americano que nunca morou na Mooca.
+    잭: 압니다. 하지만 모오카에 살아 본 적 없는 미국인에겐 "사카모투"가 발음하기 쉬워서요.
 
 54. HENRIQUE: E mais fácil de lembrar num relatório.
     엔히키: 보고서에서 기억하기도 더 쉽겠죠.
@@ -191,7 +191,7 @@
 56. HENRIQUE: Por que aqui? Um shopping, no meio do dia?
     엔히키: 왜 여기죠? 쇼핑몰, 그것도 한낮에?
 
-57. JACK: Porque aqui ninguém escuta ninguém. Mesmo que alguém tentasse, todos estão olhando o celular.
+57. JACK: Porque aqui ninguém escuta ninguém. Mesmo que alguém tentasse, estariam todos olhando o celular.
     잭: 여긴 아무도 남의 말을 안 들으니까요. 누가 엿들으려 해도 다들 휴대폰만 보고 있죠.
 
 58. HENRIQUE: E as câmeras?
@@ -276,7 +276,7 @@
     엔히키: 무슨 시스템이요?
 
 85. JACK: Não aqui. O parmegiana chegou. Coma. Depois a gente conversa no meu carro, onde é mais seguro.
-    잭: 여기선 안 됩니다. 파르메자나 나왔네요. 드세요. 그다음에 더 안전한 제 차에서 얘기하죠.
+    잭: 여기선 안 됩니다. 파르메지아나 나왔네요. 드세요. 그다음에 더 안전한 제 차에서 얘기하죠.
 
 ### 절정 — 오후 1시 반, 쇼핑몰 지하 주차장, Jack의 차 안
 
@@ -325,7 +325,7 @@
 100. JACK: Se isso for verdade, ele não é juiz. É militante.
      잭: 이게 사실이면 그는 판사가 아닙니다. 운동가죠.
 
-101. HENRIQUE: "Tema provável." Se tivesse ouvido a ligação, quem escreveu isso não usaria "provável".
+101. HENRIQUE: "Tema provável." Se tivesse ouvido a ligação, quem escreveu isso não teria usado "provável".
      엔히키: "추정 주제." 이걸 쓴 사람이 통화를 들었다면 "추정"이란 말은 안 썼겠죠.
 
 102. JACK: Então?
@@ -346,8 +346,8 @@
 107. HENRIQUE: Confiável para quem? Para quem vende ou para quem compra?
      엔히키: 누구한테 믿을 만한데요? 파는 쪽이요, 사는 쪽이요?
 
-108. JACK: O senhor faz perguntas demais para um homem que, até ontem, estava desempregado.
-     잭: 어제까지 실업자였던 사람치고는 질문이 너무 많으시군요.
+108. JACK: O senhor faz perguntas demais para um homem que está desempregado desde a semana passada.
+     잭: 지난주부터 실업자인 사람치고는 질문이 너무 많으시군요.
 
 109. HENRIQUE: E o senhor sabe demais para um adido comercial.
      엔히키: 그쪽은 상무관치고는 아는 게 너무 많고요.
@@ -426,8 +426,8 @@
 133. HENRIQUE: Como você sabe?
      엔히키: 어떻게 알아?
 
-134. NANDA: O corretor ortográfico ficou gravado: "pt-BR". Se fosse profissional, teria apagado. Erro de amador.
-     난다: 맞춤법 검사기가 기록돼 있어. "pt-BR". 프로였으면 지웠겠지. 초짜 실수야.
+134. NANDA: O idioma do corretor ficou gravado nos metadados: "pt-BR". Se fosse profissional, teria apagado. Erro de amador.
+     난다: 맞춤법 검사기 언어가 메타데이터에 남아 있어. "pt-BR". 프로였으면 지웠겠지. 초짜 실수야.
 
 135. HENRIQUE: Ou de alguém com pressa. E as coordenadas?
      엔히키: 아니면 급한 사람이거나. 좌표는?
@@ -481,4 +481,4 @@
 
 ## 다음 화 예고
 
-3부 2화 — «Embaixada» — 브라질리아. 미 대사관 리셉션에 초대받은 Henrique는 외무부 외교관 Helena Saraiva와 10년 만에 마주친다. 「Com todo o respeito」로 시작하는 외교의 언어와, 아무 말도 하지 않는 정보의 언어 사이에서, Jack은 두 번째 제안을 내민다.
+3부 2화 — «Embaixada» — 브라질리아. 미 대사관 리셉션에 초대받은 Henrique는 외무부 외교관 Helena Saraiva와 11년 만에 마주친다. 「Com todo o respeito」로 시작하는 외교의 언어와, 아무 말도 하지 않는 정보의 언어 사이에서, Jack은 두 번째 제안을 내민다.

@@ -37,14 +37,14 @@
 06. TELMA: Ninguém pode "tirar" um sistema do Banco Central, por mais que o boné diga isso. É mentira.
     텔마: 아무도 중앙은행 시스템을 "빼앗을" 순 없어요. 모자에 아무리 그렇게 써 있어도요. 거짓말이에요.
 
-07. RAMOS: Não é mentira. É narrativa. E narrativa boa vale mais que qualquer nota técnica que a senhora escrevesse.
+07. RAMOS: Não é mentira. É narrativa. E narrativa boa vale mais que qualquer nota técnica que a senhora escreva.
     하무스: 거짓말이 아니라 서사죠. 잘 만든 서사는 당신이 쓸 어떤 기술 보고서보다 가치가 있어요.
 
 08. TELMA: E quando a narrativa acabar, quem explica a nota técnica?
     텔마: 서사가 끝나면 기술 보고서는 누가 설명하죠?
 
-09. RAMOS: A senhora. Daqui a seis meses. Depois da eleição.
-    하무스: 당신이요. 6개월 뒤에. 선거 끝나고.
+09. RAMOS: A senhora. Daqui a um ano e pouco. Depois da eleição.
+    하무스: 당신이요. 1년쯤 뒤에. 선거 끝나고.
 
 10. OTÁVIO: Calma, os dois. Hoje a tarifa entra em vigor, e o país está com medo de uma retaliação maior.
     오타비우: 진정들 하게. 오늘 관세가 발효되고, 나라는 더 큰 보복을 두려워하고 있어.
@@ -84,7 +84,7 @@
 21. HENRIQUE: O senhor nunca foi breve.
     엔히키: 국장님은 한 번도 짧으셨던 적이 없죠.
 
-22. OTÁVIO: Hoje eu sou. Você almoçou com um americano no shopping Eldorado, como se ninguém fosse notar.
+22. OTÁVIO: Hoje eu sou. Você almoçou com um americano no Shopping Eldorado, como se ninguém fosse notar.
     오타비우: 오늘은 짧게 하지. 자넨 엘도라두 쇼핑몰에서 미국인과 점심을 먹었어. 아무도 모를 거라는 듯이.
 
 23. HENRIQUE: E jantei com ele numa ponte. O senhor também sabe disso?
@@ -111,7 +111,7 @@
 30. TELMA: O que vocês querem saber dos americanos, exatamente?
     텔마: 미국에 대해 정확히 뭘 알고 싶은 거죠?
 
-31. OTÁVIO: O que eles vão pedir em troca da tarifa. Seria bom que soubéssemos antes que eles peçam.
+31. OTÁVIO: O que eles vão pedir em troca da tarifa. Seria bom que soubéssemos antes que eles pedissem.
     오타비우: 관세 대가로 뭘 요구할지. 그들이 요구하기 전에 우리가 알면 좋겠지.
 
 32. HENRIQUE: O Itamaraty já sabe. Uma conselheira escreveu uma nota sobre isso, que ninguém quis ler.
@@ -180,7 +180,7 @@
     엔히키: 너네 집은 네 택시랑 똑같구나.
 
 53. TATU: Confortável e cheia de equipamento ilegal. Obrigado. Começou.
-    타투: 편하고 불법 장비투성이죠. 고마워요. 시작했다.
+    타투: 편하고 불법 장비투성이죠. 고마워요. 시작했어요.
 
 54. MEDIADOR: Boa noite. Tema de hoje: tarifa, Pix e soberania. Deputada Sandra, por favor.
     진행자: 안녕하십니까. 오늘의 주제는 관세, 픽스, 그리고 주권입니다. 산드라 의원님, 말씀하시죠.
@@ -195,7 +195,7 @@
     산드라: 의원님은 누구 편입니까? 브라질입니까, 아니면 쿠데타를 지지하고 이제 워싱턴에 박수 치는 쪽입니까?
 
 58. CLÓVIS: Do lado do exportador de café que vai quebrar em setembro, se nada mudar.
-    클로비스: 아무것도 안 바뀌면 9월에 망할 커피 수출업자 편이오.
+    클로비스: 아무것도 안 바뀌면 9월에 망할 커피 수출업자 편입니다.
 
 59. TATU: Esse aí fala bem. Pena que mente bem também, como se tivesse feito curso.
     타투: 저 사람 말 잘하네. 아쉽게도 거짓말도 잘해요. 학원이라도 다닌 것처럼.
@@ -249,7 +249,7 @@
     타투: 1위래요, 대장. 코린치안스보다 위에.
 
 76. HENRIQUE: Isso é grave. Isso é muito grave.
-    엔히키: 그건 심각하다. 아주 심각해.
+    엔히키: 그거 심각하네. 아주 심각해.
 
 77. TATU: Quem soltou a foto quer o quê, se não for dinheiro?
     타투: 사진을 흘린 사람은 돈이 아니라면 뭘 원하는 거죠?
@@ -276,7 +276,7 @@
     엔히키: 데보라야. 자기 번호로는 절대 안 거는데.
 
 85. DÉBORA: Desliga a televisão. EPTG, posto vinte e quatro horas. Agora, antes que alguém te ligue.
-    데보라: TV 꺼. EPTG, 24시간 주유소. 지금. 누가 전화하기 전에.
+    데보라: TV 꺼요. EPTG, 24시간 주유소. 지금요. 누가 전화하기 전에.
 
 ### 절정 — 밤 11시, EPTG 도로변 24시간 주유소
 
@@ -287,49 +287,49 @@
     엔히키: 타투가 코시냐 사느라 멈췄어요.
 
 88. DÉBORA: Ele fica no carro. Você e eu, aqui. Fala baixo, como se a gente estivesse discutindo gasolina.
-    데보라: 그는 차에 있어. 너랑 나는 여기. 작게 말해. 기름값 얘기라도 하는 것처럼.
+    데보라: 그는 차에 있으라고 해요. 당신이랑 나는 여기서. 작게 말해요. 기름값 얘기라도 하는 것처럼.
 
 89. HENRIQUE: Você viu o debate?
     엔히키: 토론 봤어요?
 
 90. DÉBORA: Vi. Você virou meme. Parabéns, eu nunca teria conseguido isso.
-    데보라: 봤어. 너 밈 됐더라. 축하해. 나 같으면 절대 못 했을 거야.
+    데보라: 봤어요. 밈이 됐더군요. 축하해요. 나 같으면 절대 못 했을 거예요.
 
 91. HENRIQUE: Não foi por isso que você me chamou.
     엔히키: 그것 때문에 부른 건 아니잖아요.
 
 92. DÉBORA: Não. Fato: o servidor dois do Farol, que estava apreendido, sumiu do depósito da PF.
-    데보라: 아니. 팩트: 압수돼 있던 파롤 2번 서버가 연방경찰 창고에서 사라졌어.
+    데보라: 아니요. 팩트: 압수돼 있던 파롤 2번 서버가 연방경찰 창고에서 사라졌어요.
 
 93. HENRIQUE: Sumiu como? Servidor pesa oitenta quilos.
     엔히키: 어떻게 사라져요? 서버는 80킬로나 나가는데.
 
 94. DÉBORA: Não foi roubado. Foi transferido com papel e carimbo, como se fosse rotina.
-    데보라: 도난이 아니야. 서류와 도장을 갖춰서 이관됐어. 일상 업무인 것처럼.
+    데보라: 도난이 아니에요. 서류와 도장을 갖춰서 이관됐어요. 일상 업무인 것처럼.
 
 95. HENRIQUE: Para onde?
     엔히키: 어디로요?
 
 96. DÉBORA: Para a Abin. "Perícia técnica complementar." Em maio, sem que ninguém me avisasse.
-    데보라: 아빈으로. "보충 기술 감정." 5월에. 아무도 나한테 알려 주지 않고.
+    데보라: 아빈으로요. "보충 기술 감정." 5월에. 아무도 나한테 알려 주지 않고.
 
 97. HENRIQUE: A Abin é investigada no mesmo caso. Isso é devolver a faca ao assassino.
     엔히키: 아빈은 같은 사건 피의 기관이에요. 살인범한테 칼을 돌려주는 거죠.
 
 98. DÉBORA: Foi o que eu escrevi no relatório, com palavras que eu não repetiria aqui.
-    데보라: 내가 보고서에 쓴 게 그거야. 여기선 반복하지 않을 단어들로.
+    데보라: 내가 보고서에 쓴 게 그거예요. 여기선 반복하지 않을 단어들로.
 
 99. HENRIQUE: E a prova? Quem assinou a transferência?
     엔히키: 증거는요? 이관에 누가 서명했어요?
 
-100. DÉBORA: Um diretor da PF, a pedido de um ofício do Planalto que chegou numa sexta à noite.
-     데보라: 연방경찰 국장 하나. 금요일 밤에 도착한 대통령궁 공문의 요청으로.
+100. DÉBORA: Um diretor da PF, atendendo a um ofício do Planalto que chegou numa sexta à noite.
+     데보라: 연방경찰 국장급 간부 한 명이요. 금요일 밤에 도착한 대통령궁 공문에 따라서요.
 
 101. HENRIQUE: Ofício assinado por quem?
      엔히키: 그 공문은 누가 서명했죠?
 
 102. DÉBORA: Não tem nome, só o cargo, como se a assinatura fosse dispensável: "Assessoria Especial da Presidência."
-     데보라: 이름은 없어. 직함뿐이야. 서명은 없어도 된다는 듯이. "대통령 특별보좌실."
+     데보라: 이름은 없어요. 직함뿐이에요. 서명은 없어도 된다는 듯이. "대통령 특별보좌실."
 
 103. HENRIQUE: ...
      엔히키: ……
@@ -338,7 +338,7 @@
      데보라: 말이 없네요. 거기서 누가 일하는지 알잖아요.
 
 105. HENRIQUE: Eu sei que trabalham doze pessoas lá, e que qualquer uma poderia ter assinado.
-     엔히키: 거기 열두 명이 일한다는 건 알아. 누구든 서명했을 수 있다는 것도.
+     엔히키: 거기 열두 명이 일한다는 건 알아요. 누구든 서명했을 수 있다는 것도.
 
 106. DÉBORA: E uma delas te chamou de "meu filho" hoje de manhã. Às oito e quarenta.
      데보라: 그중 하나가 오늘 아침 8시 40분에 당신을 "얘야"라고 불렀죠.
@@ -353,22 +353,22 @@
      엔히키: 그거 어디서 구했어요?
 
 110. DÉBORA: No mesmo lugar onde o deputado conseguiu a foto. Alguém está vendendo tudo, como se fosse feira.
-     데보라: 의원이 사진을 구한 바로 그곳에서. 누가 장터처럼 전부 팔고 있어.
+     데보라: 의원이 사진을 구한 바로 그곳에서요. 누가 장터처럼 전부 팔고 있어요.
 
 111. HENRIQUE: O Farol vende para os americanos. Eu tenho o arquivo, caso você precise.
-     엔히키: 파롤은 미국에 팔고 있어. 내게 파일이 있어. 필요하다면.
+     엔히키: 파롤은 미국에 팔고 있어요. 내게 파일이 있어요. 필요하다면요.
 
 112. DÉBORA: E para os chineses?
      데보라: 중국한테는요?
 
 113. HENRIQUE: Ainda não tenho prova. Só um caminhão e uma senhora que, sabe-se lá como, conhece minha avó.
-     엔히키: 아직 증거는 없어. 트럭 한 대랑, 어떻게 알았는지 우리 할머니를 아는 여자 하나뿐.
+     엔히키: 아직 증거는 없어요. 트럭 한 대랑, 어떻게 알았는지 우리 할머니를 아는 여자 하나뿐이에요.
 
 114. DÉBORA: Isso não é prova. Isso é fofoca de família, que nenhum juiz aceitaria.
-     데보라: 그건 증거가 아니야. 집안 소문이지. 어떤 판사도 안 받아 줄.
+     데보라: 그건 증거가 아니에요. 집안 소문이죠. 어떤 판사도 안 받아 줄.
 
 115. HENRIQUE: Então me dá prazo. Quanto tempo você teria, se ninguém te atrapalhasse?
-     엔히키: 그럼 기한을 줘. 아무도 방해 안 하면 넌 시간이 얼마나 있어?
+     엔히키: 그럼 기한을 줘요. 아무도 방해 안 하면 당신은 시간이 얼마나 있어요?
 
 116. DÉBORA: Fato, prova, prazo. Você aprendeu.
      데보라: 사실, 증거, 기한. 배웠네요.
@@ -383,10 +383,10 @@
      엔히키: 기한이요, 데보라.
 
 120. DÉBORA: Amanhã eu peço mandado para buscar o servidor na Abin. Sozinha, se precisar, nem que seja por liminar.
-     데보라: 내일 아빈에서 서버를 찾아오려고 영장을 신청할 거야. 필요하면 혼자서라도. 가처분으로라도.
+     데보라: 내일 아빈에서 서버를 찾아오려고 영장을 신청할 거예요. 필요하면 혼자서라도. 가처분으로라도.
 
 121. HENRIQUE: Eles vão saber antes que você saia de casa, Débora.
-     엔히키: 네가 집을 나서기도 전에 그들이 알 거야, 데보라.
+     엔히키: 당신이 집을 나서기도 전에 그들이 알 거예요, 데보라.
 
 122. DÉBORA: Por isso eu te chamei hoje. Se eu sumir, você sabe por quê.
      데보라: 그래서 오늘 부른 거예요. 내가 사라지면, 당신은 이유를 알죠.
@@ -395,7 +395,7 @@
      엔히키: 당신 안 사라져요.
 
 124. DÉBORA: Visse? Até você fala como político agora, como se promessa resolvesse alguma coisa.
-     데보라: 봤지? 이젠 너도 정치인처럼 말하네. 약속으로 뭐가 해결되는 것처럼.
+     데보라: 봤죠? 이젠 당신도 정치인처럼 말하네요. 약속으로 뭐가 해결되는 것처럼.
 
 125. HENRIQUE: Toma cuidado, delegada. É sério.
      엔히키: 조심해요, 수사관님. 진심이에요.
@@ -412,13 +412,13 @@
      엔히키: 영장은요?
 
 129. DÉBORA: Nem cheguei a pedir. Às seis da manhã chegou um e-mail, antes que eu tivesse tomado café.
-     데보라: 신청도 못 했어. 아침 여섯 시에 이메일이 왔어. 커피도 마시기 전에.
+     데보라: 신청도 못 했어요. 아침 여섯 시에 이메일이 왔어요. 커피도 마시기 전에.
 
 130. HENRIQUE: De quem?
      엔히키: 누구한테서요?
 
 131. DÉBORA: Da Direção-Geral. Eu estou fora do caso Farol a partir de hoje, como se eu nunca tivesse existido.
-     데보라: 본청에서. 오늘부로 파롤 사건에서 빠졌어. 내가 존재한 적도 없었던 것처럼.
+     데보라: 본청에서요. 오늘부로 파롤 사건에서 빠졌어요. 내가 존재한 적도 없었던 것처럼.
 
 132. HENRIQUE: Com que justificativa?
      엔히키: 무슨 명분으로요?
@@ -430,19 +430,19 @@
      엔히키: 그 사진을 쓴 거군요. 어제 그 사진.
 
 135. DÉBORA: Usaram a foto do posto, a de ontem à noite, onde aparecemos você e eu.
-     데보라: 주유소 사진을 썼어. 어젯밤 거. 너랑 내가 나오는.
+     데보라: 주유소 사진을 썼어요. 어젯밤 거. 당신이랑 내가 나오는.
 
 136. HENRIQUE: Ninguém seguiu a gente. O Tatu checou duas vezes.
      엔히키: 아무도 우릴 안 따라왔어요. 타투가 두 번이나 확인했다고요.
 
-137. DÉBORA: Ninguém precisou seguir. Posto tem câmera, e meu celular estava no bolso, o que bastaria.
-     데보라: 미행할 필요도 없었어. 주유소엔 카메라가 있고, 내 휴대폰은 주머니에 있었어. 그거면 충분하지.
+137. DÉBORA: Ninguém precisou seguir. Posto tem câmera, e meu celular estava no bolso, o que já bastava.
+     데보라: 미행할 필요도 없었어요. 주유소엔 카메라가 있고, 내 휴대폰은 주머니에 있었어요. 그거면 충분하죠.
 
 138. HENRIQUE: Quatro minutos.
      엔히키: 4분 간격.
 
-139. DÉBORA: Quatro minutos. Eu também estou no Farol, Henrique, desde abril, embora ninguém me tivesse contado.
-     데보라: 4분. 나도 파롤에 들어 있어, 엔히키. 4월부터. 아무도 말해 주지 않았지만.
+139. DÉBORA: Quatro minutos. Eu também estou no Farol, Henrique, desde abril, embora ninguém tivesse me contado.
+     데보라: 4분. 나도 파롤에 들어 있어요, 엔히키. 4월부터. 아무도 말해 주지 않았지만.
 
 140. HENRIQUE: E agora? Suspensão?
      엔히키: 이제 어떻게 돼요? 정직이에요?
@@ -481,4 +481,4 @@
 
 ## 다음 화 예고
 
-3부 5화 — «Magnitsky» — 미국의 제재로 신용카드도, 은행 앱도 막힌 STF 판사 Rui Albuquerque. 그는 판결문 같은 문장으로 Henrique를 관저에 부르고, 자신 역시 한때 Farol의 정보를 받아 본 적이 있다고 털어놓는다.
+3부 5화 — «Magnitsky» — 미국의 제재로 신용카드도, 이메일도, 미국 비자도 막힌 STF 판사 Rui Albuquerque. 그는 판결문 같은 문장으로 Henrique를 관저에 부르고, 자신 역시 한때 Farol의 정보를 받아 본 적이 있다고 털어놓는다.

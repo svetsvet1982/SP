@@ -82,7 +82,7 @@
     엔히키: 넌 새벽 4시에 에스플라나다에서 커피를 가져왔고.
 
 21. HELENA: Café horrível. Mas era o único aberto.
-    엘레나: 끔찍한 커피였지. 근데 문 연 데가 거기뿐이었어.
+    엘레나: 끔찍한 커피였죠. 근데 문 연 데가 거기뿐이었어요.
 
 22. HENRIQUE: Era o melhor café da minha vida. Sete a um, lembra?
     엔히키: 내 인생 최고의 커피였어. 7대 1, 기억나?
@@ -124,7 +124,7 @@
     엔히키: 여기 공식적으로 온 거야?
 
 35. HELENA: Estou aqui para sorrir. Oficialmente.
-    엘레나: 웃으러 왔어. 공식적으로.
+    엘레나: 웃으러 왔어요. 공식적으로.
 
 36. HENRIQUE: E extraoficialmente?
     엔히키: 비공식적으로는?
@@ -148,18 +148,18 @@
     엔히키: 옛 버릇이야. 출구를 세거든.
 
 43. HELENA: Quantas?
-    엘레나: 몇 개야?
+    엘레나: 몇 개요?
 
 44. HENRIQUE: Quatro. E dois seguranças que, pelo jeito, não são da embaixada.
     엔히키: 넷. 그리고 보아하니 대사관 소속이 아닌 경호원 둘.
 
 45. HELENA: São de quem?
-    엘레나: 누구 소속인데?
+    엘레나: 누구 소속인데요?
 
-46. HENRIQUE: Sapato brasileiro, corte de cabelo de quartel. Se eu fosse você, ficaria preocupada. Te dizem alguma coisa?
-    엔히키: 브라질 구두에 군대식 머리. 내가 당신이라면 걱정하겠어. 뭐 짚이는 거 있어?
+46. HENRIQUE: Sapato brasileiro, corte de cabelo de quartel. Isso te diz alguma coisa? Se eu fosse você, ficaria atenta.
+    엔히키: 브라질 구두에 군대식 머리. 뭐 짚이는 거 있어? 내가 너라면 조심하겠어.
 
-47. HELENA: Me dizem que eu preciso sair daqui agora, antes que alguém me veja falando com você.
+47. HELENA: Me diz que eu preciso sair daqui agora, antes que alguém me veja falando com você.
     엘레나: 지금 당장 나가야 한다는 거요. 누가 당신이랑 얘기하는 날 보기 전에.
 
 48. HENRIQUE: Pontão do Lago Sul. Daqui a uma hora?
@@ -174,7 +174,7 @@
 ### 장면 2 — 밤 10시, Pontão do Lago Sul, 호숫가 바
 
 51. HELENA: Desliga o celular. Não, melhor: deixa no carro.
-    엘레나: 휴대폰 꺼. 아니, 그보다 차에 두고 와.
+    엘레나: 휴대폰 꺼요. 아니, 그보다 차에 두고 와요.
 
 52. HENRIQUE: Já deixei. E o seu?
     엔히키: 벌써 두고 왔어. 네 건?
@@ -186,7 +186,7 @@
     엔히키: 그럼 작게 말하고 호수 쪽에 등을 돌려. 거기선 목소리가 덜 퍼지니까.
 
 55. HELENA: Você continua paranoico.
-    엘레나: 여전히 편집증이네.
+    엘레나: 여전히 편집증이네요.
 
 56. HENRIQUE: Eu continuo vivo, o que, na minha profissão, é quase a mesma coisa.
     엔히키: 난 아직 살아 있어. 내 직업에선 그게 거의 같은 말이야.
@@ -200,19 +200,19 @@
 59. HENRIQUE: Quem escreveu essa nota?
     엔히키: 그 메모 누가 썼어?
 
-60. HELENA: Eu. Na semana passada, para o secretário-geral, que pediu que eu não falasse com ninguém.
-    엘레나: 나요. 지난주에, 사무총장에게. 그는 아무에게도 말하지 말라고 했죠.
+60. HELENA: Eu. Na semana passada, para o secretário-geral. Ele leu e pediu que eu não falasse com ninguém.
+    엘레나: 나요. 지난주에, 사무총장에게. 그는 읽고 나서 아무에게도 말하지 말라고만 했죠.
 
-61. HENRIQUE: E o que ele respondeu?
-    엔히키: 뭐라고 답했어?
+61. HENRIQUE: E o que ele fez?
+    엔히키: 그래서 그 사람은 뭘 했어?
 
 62. HELENA: Nada. Três dias depois, eu fui tirada da equipe de negociação, sem que ninguém me explicasse por quê.
-    엘레나: 아무 말도요. 사흘 뒤 난 협상팀에서 빠졌어요. 아무도 이유를 설명해 주지 않은 채.
+    엘레나: 아무것도요. 사흘 뒤 난 협상팀에서 빠졌어요. 아무도 이유를 설명해 주지 않은 채.
 
 63. HENRIQUE: Por falar demais ou por acertar demais?
     엔히키: 말이 너무 많아서? 아니면 너무 정확해서?
 
-64. HELENA: Pelas duas coisas. No Itamaraty, acertar alto é falta de educação, e falar de retaliação, pior ainda.
+64. HELENA: Pelas duas coisas. No Itamaraty, acertar em voz alta é falta de educação, e falar de retaliação, pior ainda.
     엘레나: 둘 다요. 외무부에선 큰 소리로 맞히는 건 무례고, 보복을 입에 올리는 건 더 나쁘죠.
 
 65. HENRIQUE: Quem tinha acesso aos números?
@@ -261,7 +261,7 @@
     엔히키: 레미.
 
 80. HELENA: Você disse. Eu não.
-    엘레나: 네가 말했어. 난 안 했고.
+    엘레나: 당신이 말했어요. 난 안 했고요.
 
 81. HENRIQUE: E os americanos querem a pedra.
     엔히키: 그리고 미국이 그 돌을 원하고.
@@ -322,7 +322,7 @@
 99. HENRIQUE: Ela não trabalha para vocês.
     엔히키: 그녀는 당신들을 위해 일하지 않아요.
 
-100. JACK: Ainda não. Mas ela foi tirada da negociação, e uma pessoa com raiva faria coisas que nunca faria antes.
+100. JACK: Ainda não. Mas ela foi tirada da negociação, e uma pessoa com raiva faz coisas que antes nunca teria feito.
      잭: 아직은요. 하지만 그녀는 협상에서 밀려났고, 화난 사람은 전엔 절대 안 했을 일을 하죠.
 
 101. HENRIQUE: Como o senhor sabe disso, se ela me contou há apenas duas horas?
@@ -340,8 +340,8 @@
 105. HENRIQUE: E em troca?
      엔히키: 그 대가로는요?
 
-106. JACK: Em troca, eu te digo quem vendeu o arquivo do ministro, o que vale mais do que dinheiro.
-     잭: 대가로, 장관 파일을 판 자가 누군지 알려 드리죠. 돈보다 값진 거예요.
+106. JACK: Em troca, eu digo ao senhor quem vendeu o arquivo do ministro, o que vale mais do que dinheiro.
+     잭: 대가로, 대법관 파일을 판 자가 누군지 알려 드리죠. 돈보다 값진 거예요.
 
 107. HENRIQUE: ...
      엔히키: ……
