@@ -82,7 +82,7 @@
     엘레나: 사과하든지 나가든지 하래요.
 
 18. BIA: E você?
-    비아: 그래서요?
+    비아: 엘레나는요?
 
 19. HELENA: Vou escrever uma carta, mas não a que ele quer que eu escreva.
     엘레나: 편지를 쓸 거예요. 하지만 그분이 원하는 편지는 아니고요.
@@ -96,7 +96,7 @@
 22. THIAGO: Então eu escrevo a minha também, hoje mesmo.
     치아구: 그럼 나도 오늘 바로 쓸게요.
 
-23. HELENA: Não, Thiago, eu já disse ontem que você não decide nada por minha causa.
+23. HELENA: Não, Thiago, eu já disse ontem para você não decidir nada por minha causa.
     엘레나: 안 돼요, 치아구. 어제 말했잖아요. 나 때문에 아무것도 결정하지 말라고.
 
 24. THIAGO: Não é por sua causa, Helena. É por causa da página quarenta e dois.
@@ -172,7 +172,7 @@
     조이레이카: 엘레나, 하나만. 가기 전에 그냥 알고 있으라고.
 
 48. ZULEICA: Essa empresa tem muitos segredos, e um dia alguém vai precisar abrir as gavetas.
-    조이레이카: 이 회사엔 비밀이 많아요. 언젠가 누군가는 그 서랍들을 열어야 할 거예요.
+    조이레이카: 이 회사엔 비밀이 많아. 언젠가 누군가는 그 서랍들을 열어야 할 거야.
 
 49. HELENA: Que gavetas, dona Zuleica? Do que a senhora está falando?
     엘레나: 무슨 서랍이요, 조이레이카 여사님? 무슨 말씀이세요?
@@ -201,12 +201,12 @@
     지오바나: 직접 말하고 싶어 하세요. 이탈리아 분이시라 중요한 얘기는 식탁에서만 하시거든요.
 
 57. ÂNGELO: Entra, Helena, entra e senta aqui no jardim, entre o tomate e o manjericão que eu mesmo plantei.
-    앙젤루: 들어와요, 엘레나, 들어와. 여기 정원에 앉아요. 내가 직접 심은 토마토랑 바질 사이에.
+    앙젤루: 들어오시오, 엘레나, 어서. 여기 정원에 앉으시오. 내가 직접 심은 토마토랑 바질 사이에.
 
 58. HELENA: Que lugar bonito, seu Ângelo.
     엘레나: 정말 아름다운 곳이네요, 세우 앙젤루.
 
-59. ÂNGELO: Minha mulher fez este jardim e morreu há dez anos, mas eu continuo regando todo dia.
+59. ÂNGELO: Foi a minha mulher que fez este jardim; ela morreu há dez anos, mas eu continuo regando todo dia.
     앙젤루: 아내가 만든 정원이오. 10년 전에 세상을 떠났지만, 나는 매일 계속 물을 주고 있소.
 
 60. ÂNGELO: Aceita um vinho? É de uma uva que o meu pai trouxe da Itália quando veio para cá.
@@ -225,7 +225,7 @@
     앙젤루: 첫 번째는 내 아들을 위해 쓴 거고, 두 번째는 내 공장을 위해 쓴 거더군.
 
 65. HELENA: Essa é a melhor descrição que alguém já fez dos dois relatórios, seu Ângelo.
-    엘레나: 두 보고서에 대해 누가 한 설명 중 가장 정확하네요, 세우 앙젤루.
+    엘레나: 두 보고서를 두고 지금껏 들은 설명 중 최고네요, 세우 앙젤루.
 
 66. ÂNGELO: Helena, vou ser franco com você: o meu filho está matando a empresa.
     앙젤루: 엘레나, 솔직하게 말하겠소. 내 아들이 회사를 죽이고 있소.
@@ -264,7 +264,7 @@
     지오바나: 월요일에 이사회가 표결해요. 아버지와 제가 마르셀루를 대표 자리에서 물러나게 할 거예요.
 
 78. HELENA: Tirar o Marcelo? O seu próprio filho, seu Ângelo?
-    엘레나: 마르셀루 씨를요? 친아드님을요, 세우 앙젤루?
+    엘레나: 마르셀루 씨를 내보낸다고요? 친아드님을요, 세우 앙젤루?
 
 79. ÂNGELO: Ele continua no conselho e continua meu filho, mas não continua CEO.
     앙젤루: 이사회엔 남소. 내 아들로도 남고. 하지만 CEO로는 아니오.
@@ -287,7 +287,7 @@
     앙젤루: 당신은 네우자랑 라인에서 꼬박 하루를 보냈소. 마르셀루는 단 하루도 없었지.
 
 85. GIOVANA: E conquistou o Valdir em uma tarde, coisa que meu irmão não conseguiu em vinte anos.
-    지오바나: 그리고 오후 한나절에 발지르를 얻었죠. 오빠는 20년 동안 못 한 일이에요.
+    지오바나: 그리고 오후 한나절에 발지르의 마음을 얻었죠. 오빠는 20년 동안 못 한 일이에요.
 
 86. HELENA: Aconselhar é uma coisa, mas decidir e responder pelas decisões é outra bem diferente.
     엘레나: 조언하는 것과, 결정하고 그 결정을 책임지는 건 전혀 다른 일이에요.
@@ -320,7 +320,7 @@
     지오바나: 그건 아버지 대신 제가 받아들일게요. 모든 문을 제가 직접 열어 드릴게요.
 
 96. HELENA: E a terceira: quem escolhe o CFO sou eu.
-    엘레나: 그리고 셋째: CFO는 제가 정합니다.
+    엘레나: 그리고 셋째, CFO는 제가 정합니다.
 
 97. ÂNGELO: E você já tem um nome em mente?
     앙젤루: 이미 생각한 이름이 있소?
@@ -354,7 +354,7 @@
 106. BIA: CEO? Helena, você vai ser CEO da Moretti, de verdade?
     비아: CEO요? 엘레나, 진짜로 모레치 CEO가 되시는 거예요?
 
-107. HELENA: Vou, e o Thiago vai ser CFO, e eu queria muito você com a gente, Bia.
+107. HELENA: Vou, e o Thiago vai ser o CFO. E eu queria muito você com a gente, Bia.
     엘레나: 네. 그리고 치아구는 CFO가 되고요. 비아, 당신도 꼭 우리랑 같이 갔으면 해요.
 
 108. BIA: Eu... posso pensar até amanhã?

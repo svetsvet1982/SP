@@ -46,7 +46,7 @@
     엘레나: 저 이제 컨설턴트 아니에요, 세우 지투. 이제 새 CEO예요.
 
 05. SEU DITO: CEO? A senhora? Ninguém me avisou nada disso.
-    세우 지투: CEO요? 당신이요? 그런 얘긴 아무도 안 해 줬는데요.
+    세우 지투: CEO요? 아주머니가요? 그런 얘긴 아무도 안 해 줬는데요.
 
 06. HELENA: Foi decidido no sábado, então talvez o aviso ainda não tenha chegado aqui na portaria.
     엘레나: 토요일에 결정됐거든요. 아마 아직 여기 정문까진 연락이 안 왔나 봐요.
@@ -73,7 +73,7 @@
     엘레나: 잘하신 거예요, 세우 지투. 연락 없이 오는 사람이면 누구한테든 그렇게 해 주시길 바라요.
 
 14. NEUSA: Seis e quarenta da manhã, e a chefe chegou antes do turno, o que é novidade por aqui.
-    네우자: 아침 여섯 시 사십 분인데 대표가 교대 전에 왔네. 여기선 처음 있는 일이야.
+    네우자: 아침 여섯 시 사십 분인데 대표님이 교대 전에 오셨네요. 여기선 처음 있는 일이에요.
 
 15. HELENA: Eu queria ver a fábrica acordar, Neusa, antes de ver qualquer planilha.
     엘레나: 어떤 표보다 먼저 공장이 깨어나는 걸 보고 싶었어요, 네우자.
@@ -84,7 +84,7 @@
     앙젤루: 여러분, 좋은 아침이오. 이미 알다시피 오늘부터 새 대표가 왔소.
 
 17. ÂNGELO: Ela é a Helena Duarte, e este é o novo diretor financeiro, Thiago Okamoto.
-    앙젤루: 이쪽이 엘레나 두아르치고, 이쪽은 새 재무이사 치아구 오카모토요.
+    앙젤루: 이분이 엘레나 두아르치고, 이쪽은 새 재무이사 치아구 오카모토요.
 
 18. FÁBIO: Bom dia. Eu sou o Fábio, diretor comercial, e estou na Moretti há doze anos.
     파비우: 좋은 아침입니다. 영업이사 파비우입니다. 모레치에서 12년째예요.
@@ -128,7 +128,7 @@
 31. MARCELO: Pelo menos é honesta.
     마르셀루: 적어도 솔직하긴 하네요.
 
-32. HELENA: Por isso eu quero propor uma coisa para vocês, que é um plano de cem dias.
+32. HELENA: Por isso eu quero propor uma coisa para vocês: um plano de cem dias.
     엘레나: 그래서 여러분께 하나 제안하고 싶어요. 100일 계획이요.
 
 33. FÁBIO: Cem dias de quê?
@@ -161,8 +161,8 @@
 42. FÁBIO: Então como é que a gente vai sair do prejuízo sem cortar ninguém?
     파비우: 그럼 아무도 안 자르고 적자에서 어떻게 벗어나요?
 
-43. HELENA: Com máquina parada, refugo e retrabalho, porque o desperdício aqui é maior que o prejuízo.
-    엘레나: 서 있는 기계, 불량, 재작업으로요. 여기선 낭비가 적자보다 크거든요.
+43. HELENA: Atacando a máquina parada, o refugo e o retrabalho, porque o desperdício aqui é maior que o prejuízo.
+    엘레나: 서 있는 기계, 불량, 재작업을 잡아서요. 여기선 낭비가 적자보다 크거든요.
 
 44. ROGÉRIO: Isso eu falo há anos, mas ninguém nesta empresa escuta a qualidade.
     호제리우: 그건 제가 몇 년째 하는 말이에요. 근데 이 회사에선 아무도 품질 말을 안 들어요.
@@ -197,7 +197,7 @@
     엘레나: 그럼 저 회의실에 있는 어떤 이사보다도 이 회사를 잘 알겠네요.
 
 54. SANDRA: Eu conheço os segredos de todos, mas não conto nenhum.
-    산드라: 다들 비밀은 알죠. 하지만 하나도 말 안 해요.
+    산드라: 모두의 비밀을 알죠. 하지만 하나도 말 안 해요.
 
 55. HELENA: Ótimo, porque é isso que eu espero de você. E por que essa gaveta está trancada?
     엘레나: 좋아요. 그게 제가 바라는 거예요. 그런데 이 서랍은 왜 잠겨 있어요?
@@ -218,7 +218,7 @@
     엘레나: 왜 그렇게 얼굴이 창백해요?
 
 61. THIAGO: Eu entrei em todas as contas do banco às sete da manhã, antes de todo mundo chegar.
-    치아구: 아침 일곱 시에, 다들 오기 전에 은행 계좌를 전부 들어가 봤어요.
+    치아구: 아침 일곱 시에, 다들 오기 전에 은행 계좌를 전부 열어 봤어요.
 
 62. HELENA: E?
     엘레나: 그래서요?
@@ -232,7 +232,7 @@
 65. THIAGO: O relatório usou os números que o Marcelo deu, e os números do banco são outros.
     치아구: 보고서는 마르셀루가 준 숫자를 썼어요. 은행 숫자는 전혀 달라요.
 
-66. HELENA: Explica devagar, então: como foi que a gente chegou em noventa dias?
+66. HELENA: Explica devagar, então: como foi que a gente chegou a noventa dias?
     엘레나: 그럼 천천히 설명해 줘요. 어떻게 90일이 나온 거예요?
 
 67. THIAGO: O saldo em conta é de trinta milhões, e a empresa queima dez milhões por mês.
@@ -279,7 +279,7 @@
 80. NEUSA: Pessoal! Silêncio, que a dona Helena vai falar com o turno da manhã e o da tarde juntos!
     네우자: 여러분! 조용! 엘레나 대표님이 오전조, 오후조 다 같이 모아 놓고 말씀하실 거예요!
 
-81. HELENA: Bom dia. Eu sou a Helena, e desde hoje sou a presidente da Moretti.
+81. HELENA: Bom dia. Eu sou a Helena, e a partir de hoje sou a presidente da Moretti.
     엘레나: 안녕하세요. 엘레나예요. 오늘부터 모레치 대표입니다.
 
 82. OPERÁRIO: E a lista? Quem vai pra rua?
@@ -330,7 +330,7 @@
 97. OPERÁRIO: E o Valdir? O sindicato já sabe disso tudo?
     노동자: 발지르는요? 노조도 이거 다 알아요?
 
-98. HELENA: Vai saber hoje à tarde, porque eu mesma vou contar pessoalmente, antes do jornal.
+98. HELENA: Vai saber hoje à tarde, porque eu mesma vou contar, antes de sair no jornal.
     엘레나: 오늘 오후에 알게 될 거예요. 신문보다 먼저 제가 직접 말할 거니까요.
 
 99. OPERÁRIA: E se a gente ajudar e a empresa fechar mesmo assim?
@@ -381,7 +381,7 @@
     치아구: 산드라한테 뭐라고 했대요. 산드라는 늘 그렇듯 적어 뒀고요.
 
 114. SANDRA: "Ela contou dos noventa dias, mas tem muita coisa nesta empresa que ela não sabe."
-    산드라: "90일 얘기는 했군. 하지만 이 회사엔 그녀가 모르는 게 많아."
+    산드라: "90일 얘기는 했군. 하지만 이 회사엔 그 여자가 모르는 게 많아."
 
 115. HELENA: Muita coisa que eu não sei... e uma gaveta que continua trancada.
     엘레나: 내가 모르는 게 많다라... 그리고 아직 잠겨 있는 서랍.

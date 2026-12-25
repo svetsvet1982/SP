@@ -87,7 +87,7 @@
     네우자: 발지르, 이 아가씨 말 좀 들어 봐. 나랑 하루 종일 라인에 있으면서 불평 한마디 안 했어.
 
 20. VALDIR: Neusa, você conhece a regra tão bem quanto eu: quando consultor chega, demissão vem atrás.
-    발지르: 네우자, 규칙은 당신도 나만큼 알잖아. 컨설턴트가 오면 해고가 뒤따라오지.
+    발지르: 네우자, 규칙은 당신도 나만큼 알잖소. 컨설턴트가 오면 해고가 뒤따라오지.
 
 21. HELENA: Eu conheço essa regra também, e entendo perfeitamente por que o senhor pensa assim.
     엘레나: 저도 그 규칙 알아요. 왜 그렇게 생각하시는지도 충분히 이해하고요.
@@ -113,10 +113,10 @@
 28. THIAGO: Helena, você tem certeza? Isso não foi aprovado por ninguém lá na VLA.
     치아구: 엘레나, 확실해요? 이건 VLA에서 아무도 승인 안 했어요.
 
-29. HELENA: São números da produção, Thiago, e a Neusa já conhece todos eles de cor.
+29. HELENA: São números da produção, Thiago, e a Neusa já sabe todos eles de cor.
     엘레나: 생산 숫자예요, 치아구. 네우자는 이미 다 외우고 있어요.
 
-30. NEUSA: Conheço, só que eu nunca vi tudo isso escrito num papel.
+30. NEUSA: Sei, só que eu nunca vi tudo isso escrito num papel.
     네우자: 알지. 다만 그걸 다 종이에 적어 놓은 건 한 번도 못 봤어.
 
 31. VALDIR: Está bem. Mostra.
@@ -126,7 +126,7 @@
     치아구: 모레치는 1년에 2천만을 잃어요. 그건 이미 아시죠.
 
 33. VALDIR: Sei, porque a empresa repete isso em toda negociação de salário, ano após ano.
-    발지르: 알지. 회사가 해마다 임금 협상 때마다 그 말을 되풀이하니까.
+    발지르: 알지. 회사가 해마다 임금 협상 때면 그 말을 되풀이하니까.
 
 34. THIAGO: Agora vem o porquê: as máquinas ficam paradas dezoito por cento do tempo.
     치아구: 이제 이유요. 기계가 전체 시간의 18% 동안 서 있어요.
@@ -167,7 +167,7 @@
 46. HELENA: E existe outro plano, sem nenhuma demissão, que é justamente o que eu vim mostrar.
     엘레나: 그리고 해고가 하나도 없는 다른 계획도 있어요. 제가 보여 드리러 온 게 바로 그거예요.
 
-47. VALDIR: Por que você está me contando isso, se isso vai contra a sua própria empresa?
+47. VALDIR: Por que você está me contando isso, se vai contra a sua própria empresa?
     발지르: 이건 당신 회사에 반하는 일인데, 왜 나한테 이걸 말하는 거요?
 
 48. HELENA: Porque a gente não veio demitir ninguém. A gente veio resolver o problema de verdade.
@@ -185,13 +185,13 @@
     발지르: 그럼 그 다른 계획을 보여 주시오. 10분은 이미 지났지만, 나머지를 듣고 싶소.
 
 52. HELENA: Tem outro caminho. Chama-se produção enxuta, ou "lean", como dizem em inglês.
-    엘레나: 다른 길이 있어요. 린 생산이라고 하는데, 영어로는 "린"이라고 해요.
+    엘레나: 다른 길이 있어요. 군살 없는 생산, 영어로는 "린"이라고 하죠.
 
 53. BIA: Enxuta quer dizer sem gordura, ou seja, sem nenhum desperdício no processo.
-    비아: 린은 군살이 없다는 뜻이에요. 그러니까 공정에 낭비가 하나도 없다는 거죠.
+    비아: 군살이 없다는 건, 공정에 낭비가 하나도 없다는 뜻이에요.
 
 54. VALDIR: Sem gordura? Isso é só um jeito bonito de dizer "menos gente" na folha.
-    발지르: 군살이 없다? 그건 급여 대장에 "사람을 줄인다"를 예쁘게 말하는 것뿐이잖소.
+    발지르: 군살이 없다? 그건 "급여 대장에서 사람을 줄인다"는 말을 예쁘게 포장한 것뿐이잖소.
 
 55. HELENA: Não, a gordura não é gente; é máquina parada, peça no lixo e retrabalho.
     엘레나: 아니요, 군살은 사람이 아니에요. 서 있는 기계, 버려지는 부품, 재작업이죠.
@@ -200,7 +200,7 @@
     엘레나: 첫 단계는 정비공을 다시 고용하는 거예요. 정비가 다시 최우선이 되도록요.
 
 57. THIAGO: Seis mecânicos custam um milhão por ano, enquanto as paradas custam vinte.
-    치아구: 정비공 여섯 명은 1년에 1백만이 드는데, 정지 시간은 2천만이 들어요.
+    치아구: 정비공 여섯 명은 1년에 100만이 드는데, 정지 시간은 2천만이 들어요.
 
 58. VALDIR: E o segundo passo?
     발지르: 두 번째 단계는?
@@ -212,7 +212,7 @@
     발지르: 현장 사람한테 일을 더 시킨다고? 그것도 한 푼도 더 안 주고?
 
 61. HELENA: Com treinamento e com participação no resultado da economia, que é justamente o que o senhor negocia.
-    엘레나: 교육과 함께요. 그리고 절감 성과 분배와 함께요. 그게 바로 발지르 씨가 협상하실 부분이고요.
+    엘레나: 교육도 하고, 절감한 만큼 성과도 나눠요. 그게 바로 발지르 씨가 협상하시는 부분이고요.
 
 62. VALDIR: Participação no resultado? A empresa não paga PLR há três anos, moça.
     발지르: 성과 분배? 회사는 3년째 PLR을 안 주고 있소, 아가씨.
@@ -265,7 +265,7 @@
 78. VALDIR: Os outros também diziam isso, só que os números deles sempre terminavam em demissão.
     발지르: 다른 사람들도 그렇게 말했소. 다만 그 사람들 숫자는 늘 해고로 끝났지.
 
-79. HELENA: Porque eles só olhavam uma linha da planilha, que era a folha de pagamento.
+79. HELENA: Porque eles só olhavam uma linha da planilha: a folha de pagamento.
     엘레나: 그 사람들은 표에서 한 줄만 봤으니까요. 급여 대장이요.
 
 80. VALDIR: Está bem, vamos para o refeitório, porque o pessoal precisa ouvir isso direto de você.
@@ -298,7 +298,7 @@
     카이우: 저... 공식적으로 400명이라고 말한 사람은 없어요.
 
 89. VALDIR: Mas está no seu plano, ou não está?
-    발지르: 하지만 당신 계획엔 있지. 아니오?
+    발지르: 하지만 당신 계획엔 들어 있소, 아니오?
 
 90. CAIO: É só um cenário, um dos cenários possíveis que a gente analisou.
     카이우: 그냥 시나리오예요. 저희가 검토한 가능한 시나리오 중 하나요.
@@ -313,7 +313,7 @@
     발지르: 그렇지. 하지만 망친 건 우리가 아니오. 정비공을 자른 사람들이지.
 
 94. CAIO: Helena, você expôs o projeto ao sindicato, e isso é muito grave.
-    카이우: 엘레나, 프로젝트를 노조에 노출했어요. 이건 아주 심각한 일이에요.
+    카이우: 엘레나, 프로젝트를 노조에 다 드러냈어요. 이건 아주 심각한 일이에요.
 
 95. HELENA: Eu mostrei números da produção para quem produz, e sinceramente não vejo o problema.
     엘레나: 생산하는 사람들에게 생산 숫자를 보여 줬을 뿐이에요. 솔직히 뭐가 문제인지 모르겠네요.

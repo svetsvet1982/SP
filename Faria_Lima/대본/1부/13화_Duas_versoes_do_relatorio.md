@@ -41,7 +41,7 @@
     엘레나: 어느 보고서요?
 
 05. THIAGO: O do Caio, com as quatrocentas demissões, exatamente como ele queria.
-    치아구: 카이우 거요. 해고 400명짜리, 딱 그가 원하던 대로요.
+    치아구: 카이우 거요. 해고 400명짜리, 딱 카이우가 원하던 대로요.
 
 06. BIA: E o nosso?
     비아: 우리 건요?
@@ -124,16 +124,16 @@
     엘레나: 그럼 봉 프레수 때, 23시 47분에도 그냥 업데이트만 한 거예요?
 
 32. RODRIGO: Chega. Isso é uma briga interna, e aqui não é hora nem lugar para ela.
-    호드리구: 그만. 이건 내부 싸움이에요. 여긴 그럴 때도 장소도 아니에요.
+    호드리구: 그만. 이건 내부 싸움이에요. 지금은 그럴 때도, 여긴 그럴 자리도 아니에요.
 
 33. HELENA: Rodrigo, então só uma pergunta. Para quem a gente trabalha?
     엘레나: 호드리구, 그럼 질문 하나만요. 우리는 누구를 위해 일하죠?
 
-34. RODRIGO: Quem assina o contrato é o Marcelo, e isso responde a sua pergunta.
+34. RODRIGO: Quem assina o contrato é o Marcelo, e isso responde à sua pergunta.
     호드리구: 계약서에 서명하는 건 마르셀루예요. 그게 당신 질문에 대한 답이고요.
 
-35. HELENA: Quem paga é a empresa, e quem sofre as demissões são mil e duzentas pessoas.
-    엘레나: 돈을 내는 건 회사예요. 그리고 해고로 고통받는 건 1,200명이고요.
+35. HELENA: Quem paga é a empresa, e quem sofre as consequências são mil e duzentas pessoas.
+    엘레나: 돈을 내는 건 회사예요. 그리고 그 결과를 감당하는 건 1,200명이고요.
 
 36. RODRIGO: Você está confundindo consultoria com caridade, Helena.
     호드리구: 컨설팅이랑 자선을 혼동하고 있군요, 엘레나.
@@ -225,7 +225,7 @@
     카이우: 부록 C는... 보완적 대안입니다. 훨씬 덜 중요한 거죠.
 
 65. GIOVANA: Eu li o anexo ontem, e ele fala de máquinas paradas dezoito por cento do tempo.
-    지오바나: 어젯밤에 부록을 읽었어요. 기계가 시간의 18% 동안 서 있다고 나와 있던데요.
+    지오바나: 어제 부록을 읽었어요. 기계가 시간의 18% 동안 서 있다고 나와 있던데요.
 
 66. CAIO: São dados preliminares.
     카이우: 예비 데이터입니다.
@@ -252,7 +252,7 @@
     지오바나: 누구에게 더 안전하다는 거죠, 호드리구 씨?
 
 74. RODRIGO: Para a empresa, naturalmente.
-    호드리구: 당연히 회사에요.
+    호드리구: 당연히 회사 입장에서죠.
 
 75. GIOVANA: Então quem escreveu o anexo C? Eu gostaria muito de ouvir essa pessoa aqui, hoje.
     지오바나: 그럼 부록 C는 누가 썼죠? 오늘 여기서 그 사람 이야기를 꼭 듣고 싶어요.
@@ -323,7 +323,7 @@
     호드리구: 이사 여러분, 사과드립니다. 이건 저희 팀의 심각한 행동 규범 위반입니다.
 
 97. GIOVANA: Falha de conduta? Senhor Rodrigo, falha seria esconder um plano melhor no anexo, como fizeram.
-    지오바나: 행동 규범 위반이요? 호드리구 씨, 위반이라면 더 나은 계획을 부록에 숨기는 거겠죠. 지금처럼요.
+    지오바나: 행동 규범 위반이요? 호드리구 씨, 위반이라면 더 나은 계획을 부록에 숨기는 거겠죠. 당신들이 한 것처럼요.
 
 98. RODRIGO: Ninguém escondeu nada, doutora.
     호드리구: 아무도 숨기지 않았습니다, 박사님.
@@ -366,7 +366,7 @@
 110. RODRIGO: Não. Você escolheu um lado, e não foi o lado da VLA.
     호드리구: 아니. 당신은 편을 골랐어요. 그리고 그건 VLA 편이 아니었고.
 
-111. CAIO: Parabéns, Helena, porque você acabou de terminar a sua carreira aqui dentro.
+111. CAIO: Parabéns, Helena. Você acabou de terminar a sua carreira aqui dentro.
     카이우: 축하해요, 엘레나. 방금 여기서의 커리어를 끝냈으니까요.
 
 112. HELENA: Talvez, Caio, mas pelo menos não terminei com o meu nome numa mentira.
@@ -393,7 +393,7 @@
 119. BIA: Eu tremi a reunião inteira, mas mesmo assim entreguei as cópias.
     비아: 회의 내내 떨었어요. 그래도 사본은 나눠 드렸어요.
 
-120. HELENA: Entregou, e a sua voz não tremeu, só as mãos, e isso é coragem.
+120. HELENA: Entregou, sim. A sua voz não tremeu, só as mãos, e isso é coragem.
     엘레나: 나눠 줬죠. 목소리는 안 떨었어요. 손만 떨었지. 그게 용기예요.
 
 ---
