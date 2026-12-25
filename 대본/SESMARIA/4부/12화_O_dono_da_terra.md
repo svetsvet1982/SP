@@ -5,15 +5,15 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 12화 · 서사 기능: **메인 아크 완결 · 4부작 엔딩**
 > - 배경: 2025년 11월 21일 오후 1시, 아마파주 Oiapoque 외곽 비포장 활주로 → 오후 3시, 벨렝으로 돌아가는 연방경찰 비행기 안 → 밤 9시, 벨렝 연방경찰 청사 심문실 → 11월 22일 정오, COP30 폐막 총회장 → 같은 날 해 질 녘, 과마(Guamá) 강 위의 작은 배
-> - 등장인물: Otávio, Débora, Henrique, Piloto(Otávio의 단발기 조종사), Agente Paiva(연방경찰 요원), Augusto(성명문), Jandira, Bia, Kauã, Luísa
+> - 등장인물: Otávio, Débora, Henrique, Piloto(Otávio의 단발기 조종사), Agente Paiva(연방경찰 요원), Jandira, Bia, Kauã, Luísa (Augusto의 성명은 Débora가 낭독 — 화자 아님)
 > - 반영 현안: P9 (COP30 폐막 · 탄소배출권 인증 취소) · P8 (토지 강탈 등록의 무효화) · P1 (Farol은 아직 켜져 있다)
 > - 난이도: B2+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 22단어 이내(낭독 예외 3회: 37·130·150번 턴, 30단어 이내).
-> - 문법 초점: 과거 반사실 가정(se o barqueiro tivesse vindo, eu estaria na Guiana; se ninguém tivesse feito, o país teria queimado) · 대과거(tinha assinado, tinha previsto) · 접속법 과거(pediu que eu escolhesse, como se fosse, antes que o mundo virasse a página) · 조건법(seria, teria escolhido) · 관계절(cujo, onde, a quem, o que) · 간접화법(o laudo diz que ele estava…)
+> - 문법 초점: 과거 반사실 가정(se o barqueiro tivesse vindo, eu estaria na Guiana; se ninguém tivesse feito, o país teria queimado) · 대과거(tinha escondido, tinha pedido, tinha respondido) · 접속법(pediu que eu escolhesse, como se fosse, antes que o mundo vire a página) · 조건법(teria escolhido, assinaria, preferiria) · 관계절(cujo, onde, a quem, o que) · 간접화법(o laudo diz que ele estava…)
 > - 핵심 어휘: garimpo/garimpeiro · crédito de carbono · cartório · grilagem · terra indígena · demarcação · licença ambiental · cúpula · mercúrio · desmatamento · ribeirinho (재등장: delação premiada, lavagem de dinheiro, laranja, sigilo)
 > - **4부작 단독 엔딩 설계**: 149번 턴(HENRIQUE: «Hoje? Ninguém. Hoje a gente só olha o rio.»)에서 4부작이 닫힌다. **150번 턴은 5부 연결 훅** — 확장 시즌을 보지 않는 시청자에게는 「끝나지 않은 세계」의 여운으로만 작동하도록 한 줄로 둔다.
 > - 언어 포인트: 체포·심문 어휘(voz de prisão, direito de permanecer calado, advogado, depoimento, flagrante) · Otávio의 마지막 은유(정원사·정원·주인) · 폐막 연설의 시적 문장
-> - 복선 회수: **F9 설치** 「Eu sou só o jardineiro. O dono da terra você nunca vai tocar.」(117번 턴 → 5부 10화) · 9화 「정원사」 은유의 완결 · 4화 「Vocês contam a terra em hectare. A gente conta em avós.」·Jandira의 「진짜 지도」(130번 턴) · 3화 감사보고서 1차본(증거) · 4화 증인 Bira · 1화 Fundo Nordlys의 22일 기한 · 7화 「Quem paga a conta?」 Bia 버전 → 마지막 장면 · 1부 1화 「Meu filho. Você veio.」의 역전(02번 턴) · Henrique의 계단 세기의 마지막 변주(135번 턴)
+> - 복선 회수: **F9 설치** 「Eu sou só o jardineiro. O dono da terra você nunca vai tocar.」(117번 턴 → 5부 10화) · 9화 「정원사」 은유의 완결 · 4화 「Vocês contam a terra em hectare. A gente conta em avós.」·Jandira의 「진짜 지도」(130번 턴) · 3화 감사보고서 1차본(증거) · 2화 증인 Bira · 1화 Fundo Nordlys의 22일 기한 · 7화 「Quem paga a conta?」 Bia 버전 → 마지막 장면 · 1부 1화 「Meu filho. Você veio.」의 역전(02번 턴) · Henrique의 계단 세기의 마지막 변주(135번 턴)
 > - 5부를 향한 복선: Otávio 「Um dia você vai ler tudo. Inclusive a primeira página.」(122번 턴 → 5부 8화 아카이브·5부 9화 HSP-01) · 「Ninguém desliga um farol de dentro de uma cela.」(Farol은 살아 있다) · 발신자 없는 문자(150번 턴)
 
 ---
@@ -22,11 +22,11 @@
 
 ### 도입 — Oiapoque 외곽 비포장 활주로, 오후 1시
 
-01. OTÁVIO: Atrasaram, delegada. Eu esperava vocês às doze e meia, se o rádio do aeroclube estivesse funcionando.
-    오타비우: 늦었군요, 경감. 비행클럽 무전기가 제대로 작동했다면 12시 반에 올 줄 알았는데.
+01. OTÁVIO: Atrasaram, delegada. Se o rádio do aeroclube funcionasse, vocês teriam chegado às doze e meia.
+    오타비우: 늦었군요, 수사관. 비행클럽 무전기가 제대로 됐으면 12시 반엔 왔을 텐데.
 
 02. HENRIQUE: E eu esperava o senhor do outro lado do rio, na Guiana, tomando café francês.
-    엔히키: 저는 선생님이 강 건너 가이아나에서 프랑스 커피를 드시고 계실 줄 알았죠.
+    엔히키: 저는 선생님이 강 건너 프랑스령 기아나에서 프랑스 커피를 드시고 계실 줄 알았죠.
 
 03. OTÁVIO: Eu também. Se o barqueiro francês tivesse vindo, eu estaria lá. Dinheiro também tem fronteira.
     오타비우: 나도 그랬지. 프랑스 뱃사공이 왔더라면 난 거기 있었을 거야. 돈에도 국경이 있더군.
@@ -35,7 +35,7 @@
     데보라: 오타비우 라세르다 바스. 당신을 체포합니다. 이번엔 전화 한 통으로 해결될 일이 아니에요.
 
 05. OTÁVIO: Por quê, exatamente? Gosto de precisão, sobretudo quando é a minha liberdade que está em jogo.
-    오타비우: 정확히 무슨 혐의로? 난 정확한 걸 좋아해요. 특히 내 자유가 걸려 있을 때는.
+    오타비우: 정확히 무슨 혐의로? 난 정확한 걸 좋아하오. 특히 내 자유가 걸려 있을 때는.
 
 06. DÉBORA: Organização criminosa. Terrorismo. Lavagem de dinheiro. Homicídio de Renato Duarte. A lista continua no avião.
     데보라: 범죄 조직. 테러. 자금 세탁. 헤나투 두아르치 살인. 나머지 목록은 비행기 안에서 계속하죠.
@@ -47,10 +47,10 @@
     데보라: 당신은 묵비권이 있어요. 그걸 쓰시길 권하죠.
 
 09. OTÁVIO: Calado eu fico quando quero, minha filha. Não por direito, nem porque alguém sugeriu.
-    오타비우: 입은 내가 다물고 싶을 때 다물어요, 아가씨. 권리 때문도, 누가 권해서도 아니고.
+    오타비우: 입은 내가 다물고 싶을 때 다무는 거요, 아가씨. 권리 때문도, 누가 권해서도 아니고.
 
 10. PILOTO: Doutora, eu só pilotei. Ele disse que era pescaria, e eu juro que não teria vindo se soubesse.
-    조종사: 경감님, 전 비행기만 몰았어요. 낚시 간다고 했어요. 알았으면 절대 안 왔을 거라고 맹세해요.
+    조종사: 수사관님, 전 비행기만 몰았어요. 낚시 간다고 했어요. 알았으면 절대 안 왔을 거라고 맹세해요.
 
 11. DÉBORA: Paiva, leva o piloto. Depoimento separado, antes que ele combine versão com alguém.
     데보라: 파이바, 조종사 데려가. 따로 진술받아. 누구랑 말 맞추기 전에.
@@ -65,7 +65,7 @@
     엔히키: 할 거예요. 하지만 여기선 아니에요. 바람이 다 날려 버리는 곳에선.
 
 15. OTÁVIO: Meu filho. Você veio até o fim do mapa, como se ainda estivesse cumprindo uma ordem minha.
-    오타비우: 아들아. 지도의 끝까지 왔구나. 아직도 내 명령을 수행하는 것처럼.
+    오타비우: 얘야. 지도의 끝까지 왔구나. 아직도 내 명령을 수행하는 것처럼.
 
 ### 장면 1 — 오후 3시, 벨렝으로 돌아가는 연방경찰 비행기 안
 
@@ -102,8 +102,8 @@
 26. HENRIQUE: E as fotos dos marcos, com GPS, tiradas dentro da terra indígena por uma mulher que conta em avós.
     엔히키: 그리고 경계 표지 사진들. GPS까지 찍힌. 원주민 보호구역 안에서 할머니 세대로 셈하는 여인이 찍은 거죠.
 
-27. OTÁVIO: Você finalmente abriu a boca. Eu já estava achando que tivesse desaprendido.
-    오타비우: 드디어 입을 열었구나. 말하는 법을 잊어버린 줄 알았는데.
+27. OTÁVIO: Você finalmente abriu a boca. Eu já estava com medo de que tivesse desaprendido.
+    오타비우: 드디어 입을 열었구나. 말하는 법을 잊어버렸을까 봐 걱정했는데.
 
 28. HENRIQUE: O senhor pediu que eu escolhesse. Eu escolhi, no farol, antes mesmo que o senhor terminasse a frase.
     엔히키: 선생님이 고르라고 하셨죠. 전 골랐어요. 등대에서, 선생님이 말을 끝내시기도 전에.
@@ -186,7 +186,7 @@
     데보라: 변호사를 선임할 권리가 있어요. 난 당신이 선임했으면 좋겠고요.
 
 54. OTÁVIO: Advogado é para quem tem dúvida. Eu não tenho nenhuma, nem teria motivo para ter.
-    오타비우: 변호사는 의심이 있는 사람이 쓰는 거요. 난 의심이 하나도 없어요. 가질 이유도 없고.
+    오타비우: 변호사는 의심이 있는 사람이 쓰는 거요. 난 의심이 하나도 없소. 가질 이유도 없고.
 
 55. DÉBORA: O senhor comanda a organização conhecida como Sesmaria, cujas empresas aparecem em três offshores?
     데보라: 당신이 세스마리아로 알려진 조직을 지휘합니까? 그 회사들이 역외회사 세 곳에 등장하는데요.
@@ -195,7 +195,7 @@
     오타비우: 난 은퇴한 특별보좌관이오. 원예를 좋아하지. 아실 텐데.
 
 57. DÉBORA: O senhor ordenou a morte de Renato Duarte, que tinha pedido para desligar o Farol?
-    데보라: 파로우를 끄자고 했던 헤나투 두아르치의 살해를 지시했습니까?
+    데보라: 파롤을 끄자고 했던 헤나투 두아르치의 살해를 지시했습니까?
 
 58. OTÁVIO: Renato caiu da janela. Está no laudo que a própria Polícia Federal assinou.
     오타비우: 헤나투는 창문에서 떨어졌소. 연방경찰이 직접 서명한 보고서에 나와 있지.
@@ -210,7 +210,7 @@
     데보라: 플로레스타 비바가 후원하던 관에서 촬영된 베아트리스 프라두의 가짜 영상을 지시했습니까?
 
 62. OTÁVIO: Eu não sei mexer em celular, delegada. Pergunte ao meu neto, se ele existisse.
-    오타비우: 난 휴대폰 다룰 줄 모르오, 경감. 내 손자한테 물어보시오. 손자가 있다면.
+    오타비우: 난 휴대폰 다룰 줄 모르오, 수사관. 내 손자한테 물어보시오. 손자가 있다면.
 
 63. DÉBORA: O senhor não tem neto.
     데보라: 당신은 손자가 없잖아요.
@@ -224,7 +224,7 @@
 66. OTÁVIO: Explodiu alguma coisa? Se tivesse explodido, eu teria ouvido.
     오타비우: 뭐가 터지기라도 했소? 터졌으면 내가 들었을 텐데.
 
-67. DÉBORA: Não. Graças a uma menina de dezessete anos e uma bateria, que ela tirou com as próprias mãos.
+67. DÉBORA: Não. Graças a uma menina de dezessete anos e a uma bateria, que ela tirou com as próprias mãos.
     데보라: 아뇨. 열일곱 살 여자아이와 배터리 하나 덕분이죠. 그 애가 자기 손으로 뺀 배터리요.
 
 68. OTÁVIO: ... A Bia. Eu sabia que ela tinha o sangue do avô, que também nunca aceitava ordem.
@@ -284,7 +284,7 @@
 ### 절정 — 같은 심문실, 밤 9시 30분
 
 86. OTÁVIO: Pergunte.
-    오타비우: 묻게.
+    오타비우: 물어봐라.
 
 87. HENRIQUE: Por quê?
     엔히키: 왜요?
@@ -305,7 +305,7 @@
     오타비우: 두려웠기 때문이야, 엔히키. 평생. 두려움이 없었다면 난 평범한 사람이 됐겠지.
 
 93. HENRIQUE: Medo de quê?
-    엔히키: 뭐가요?
+    엔히키: 뭐가 두려우셨는데요?
 
 94. OTÁVIO: Do país sem dono. Eu vi este país pegar fogo três vezes, e jurei que não veria a quarta.
     오타비우: 주인 없는 나라. 이 나라가 세 번 불타는 걸 봤어. 네 번째는 보지 않겠다고 맹세했지.
@@ -328,7 +328,7 @@
 100. OTÁVIO: Porque você era o único que eu não conseguia comprar, por mais que eu oferecesse.
      오타비우: 아무리 많이 제안해도 내가 살 수 없었던 유일한 사람이 너였으니까.
 
-101. HENRIQUE: E isso não te assustava?
+101. HENRIQUE: E isso não assustava o senhor?
      엔히키: 그게 무섭지 않으셨어요?
 
 102. OTÁVIO: Assustava. Por isso eu te mantive perto. Medo a gente mantém perto, onde dá pra vigiar.
@@ -377,7 +377,7 @@
      오타비우: 그리고 받는 사람도 있지. 그 사람은 네 눈에 안 보여. 한 번도 못 봤어. 여러 번 스쳐 지나갔는데도.
 
 117. OTÁVIO: Eu sou só o jardineiro. O dono da terra você nunca vai tocar.
-     오타비우: 난 그저 정원사일 뿐이야. 땅의 주인에겐 자넨 절대 손댈 수 없어.
+     오타비우: 난 그저 정원사일 뿐이야. 땅의 주인에겐 넌 절대 손댈 수 없어.
 
 118. HENRIQUE: ...
      엔히키: ……
@@ -388,8 +388,8 @@
 120. HENRIQUE: E o Farol? Continua aceso?
      엔히키: 그럼 파롤은요? 아직 켜져 있습니까?
 
-121. OTÁVIO: Ninguém desliga um farol de dentro de uma cela, meu filho, nem que tivesse a chave.
-     오타비우: 감방 안에서 등대를 끌 수 있는 사람은 없어, 아들아. 열쇠를 갖고 있다 해도.
+121. OTÁVIO: Ninguém desliga um farol de dentro de uma cela, meu filho, nem que tenha a chave.
+     오타비우: 감방 안에서 등대를 끌 수 있는 사람은 없어, 얘야. 열쇠를 갖고 있다 해도.
 
 122. OTÁVIO: Um dia você vai ler tudo. Inclusive a primeira página, que você conhece melhor do que imagina.
      오타비우: 언젠가 넌 전부 읽게 될 거다. 첫 페이지까지. 네가 생각하는 것보다 네가 더 잘 아는 페이지를.
@@ -415,7 +415,7 @@
      비아: 아주머니 떨고 계셔?
 
 129. KAUÃ: Não. Ela só fica parada antes de falar, igual garça, como se estivesse esperando o peixe.
-     카우앙: 아니. 이모는 말하기 전에 그냥 가만히 서 있어. 왜가리처럼. 물고기를 기다리는 것처럼.
+     카우앙: 아니. 이모는 말하기 전에 그냥 가만히 서 있어. 백로처럼. 물고기를 기다리는 것처럼.
 
 130. JANDIRA: (lendo) "Vocês contam a terra em hectare. A gente conta em avós. Hoje, pela primeira vez, vocês nos ouviram contar."
      잔지라: (낭독) "여러분은 땅을 헥타르로 셉니다. 우리는 할머니들로 셉니다. 오늘, 처음으로, 여러분은 우리가 세는 소리를 들었습니다."
@@ -451,7 +451,7 @@
      비아: 아빠 벨렝에 나 때문에 온 거야, 일 때문에 온 거야?
 
 141. HENRIQUE: Pelo trabalho. E fiquei por você, mesmo quando o trabalho teria me levado embora.
-     엔히키: 일 때문에. 그리고 너 때문에 남았어. 일 때문이었으면 떠났을 때도.
+     엔히키: 일 때문에. 그리고 너 때문에 남았어. 일만 생각했으면 벌써 떠났을 때도.
 
 142. BIA: ... Essa foi a resposta mais honesta da sua vida, e você nem precisou contar degrau.
      비아: …… 그건 아빠 인생에서 가장 솔직한 대답이었어. 계단도 안 세고.

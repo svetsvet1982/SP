@@ -6,11 +6,11 @@
 > - 부/화: 4부 9화 · 서사 기능: 흑막 확정 · 대화 결투 2 ※ **2인 대화극(two-hander)**
 > - 배경: 같은 날 오후 4시 50분, Mangal das Garças 공원 입구(전화) → 백로 연못과 맹그로브 산책로 → 전망 등대 「Farol de Belém」 계단 → 등대 꼭대기 전망대, 과자라(Guajará) 만을 내려다보며 → 해 질 녘, 다시 계단
 > - 등장인물: Henrique, Otávio / Débora(도입, 전화), 등대 경비원
-> - 반영 현안: P1 (Farol의 기원 — 「테러 대응용」 도구의 변질) · P8·P9 (땅의 소유와 「질서」의 철학) · P10 (어제의 딥페이크)
+> - 반영 현안: P1 (Farol의 기원 — 「테러 대응용」 도구의 변질) · P8·P9 (땅의 소유와 「질서」의 철학) · P10 (같은 날 아침의 딥페이크)
 > - 난이도: B2+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - **두 사람 대화 비율**: Henrique–Otávio 133턴 / 150턴 (88.7%) — 비(非)2인 턴: 001–014(Débora 통화), 054·056·057(경비원)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 22단어 이내(낭독 예외 없음).
-> - 문법 초점: 과거 반사실 가정(se não tivesse, não teria vindo; se ele tivesse me ouvido, ainda estaria vivo; teria impedido se soubesse) · 대과거(tinha escrito, tinha mandado) · 접속법 과거·조건법의 정중 화법(eu gostaria que, seria melhor que, como se fosse) · 관계절(cujo, onde, o que, a quem) · 양보절(por mais que, embora, ainda que)
+> - 문법 초점: 과거 반사실 가정(se não tivesse, não teria vindo; se ele tivesse me ouvido, ainda estaria vivo; teria impedido se soubesse) · 대과거(tinha escrito, tinha acabado de entrar) · 접속법 과거·조건법의 정중 화법(eu preferiria que, eu gostaria, como se fosse) · 관계절(cujo, onde, o que, a quem) · 양보절(por mais que, embora, ainda que)
 > - 핵심 어휘: garimpo · crédito de carbono · cartório · grileiro · demarcação · terra indígena · desmatamento · mercúrio · licença ambiental · cúpula · ribeirinho (재등장: mandado, inquérito, dossiê)
 > - 언어 포인트: Otávio의 역사·속담 화법(Lei das Sesmarias de 1375, a Coroa, Casa do Haver-o-Peso) · 심문 리듬(1:1) · 협상 3박자(제안–역제안–침묵: 120~130번 턴)
 > - 이번 화의 복선 설치: 「Uma página, um protocolo, uma boa intenção.」 앞의 Henrique의 침묵(72~73번 턴 — 5부 9화 HSP-01 / 숨은 상처) · 「Todo jardim começa com alguém que achava plantar outra coisa.」(→5부) · 「Ninguém tem um botão só.」(→10화 두 개의 폭발물) · Otávio가 아직 Henrique의 휴대폰 위치를 본다(Farol은 살아 있다 → 5부)
@@ -26,7 +26,7 @@
     데보라: 혼자 들어가겠다는 거죠. 사실이에요?
 
 02. HENRIQUE: Fato. A mensagem dizia "sozinho". E dizia "meu filho", como se nada tivesse acontecido nesses anos todos.
-    엔히키: 팩트. 메시지에 "혼자"라고 했어. 그리고 "내 아들"이라고. 그동안 아무 일도 없었던 것처럼.
+    엔히키: 팩트. 메시지에 "혼자"라고 했어. 그리고 "얘야"라고. 그동안 아무 일도 없었던 것처럼.
 
 03. DÉBORA: Só uma pessoa te chama assim.
     데보라: 당신을 그렇게 부르는 사람은 한 명뿐이죠.
@@ -56,7 +56,7 @@
     데보라: 기한: 한 시간. 그 뒤엔 영장이 있든 없든 들어가요. 날 막지 말아요.
 
 12. HENRIQUE: Uma hora. Positivo.
-    엔히키: 한 시간. 알았어요.
+    엔히키: 한 시간. 포지치부.
 
 13. DÉBORA: Você nunca fala "positivo".
     데보라: 당신은 "포지치부"라는 말 절대 안 쓰잖아요.
@@ -73,13 +73,13 @@
     엔히키: 선생님은 늘 그렇게 말씀하시죠. 제게 선택권이 있는 것처럼. 초대장을 안 보내신 것처럼.
 
 17. OTÁVIO: Você sempre tem escolha. Por isso vem. Olhe as garças, antes que o sol vá embora.
-    오타비우: 넌 언제나 선택권이 있어. 그래서 오는 거지. 해가 지기 전에 왜가리들을 봐.
+    오타비우: 넌 언제나 선택권이 있어. 그래서 오는 거지. 해가 지기 전에 백로들을 봐.
 
 18. HENRIQUE: Eu não vim ver passarinho.
     엔히키: 새 구경하러 온 거 아닙니다.
 
 19. OTÁVIO: Garça não é passarinho. É paciência com asas. Fica horas parada, como se não quisesse nada.
-    오타비우: 왜가리는 작은 새가 아니야. 날개 달린 인내지. 몇 시간이고 서 있어. 아무것도 원하지 않는 것처럼.
+    오타비우: 백로는 그냥 작은 새가 아니야. 날개 달린 인내지. 몇 시간이고 서 있어. 아무것도 원하지 않는 것처럼.
 
 20. HENRIQUE: E depois?
     엔히키: 그다음엔요?
@@ -112,7 +112,7 @@
     오타비우: 그건 질문이 아니야, 엔히키.
 
 30. HENRIQUE: Não. É uma constatação. O senhor me ensinou a diferença na primeira semana em que eu pisei na Agência.
-    엔히키: 아니요. 확인이에요. 제가 기관에 처음 발 들인 첫 주에 선생님이 그 차이를 가르쳐 주셨죠.
+    엔히키: 아니요. 확인이에요. 제가 기관에 발 들인 첫 주에 선생님이 그 차이를 가르쳐 주셨죠.
 
 31. OTÁVIO: Ensinei. Constatação se sustenta com prova, e prova que não passa por um inquérito não vale nada. Você tem?
     오타비우: 가르쳤지. 확인은 증거로 버티는 거야. 수사를 통과하지 못하는 증거는 아무 가치도 없고. 너한테 있니?
@@ -127,7 +127,7 @@
     엔히키: 존재하지 않는 번호로 저한테 연락한 노인이죠. 자기라는 걸 제가 알길 바라는 것처럼.
 
 35. OTÁVIO: Números existem, meu filho. Pessoas é que desaparecem, quando ninguém se lembra de procurar.
-    오타비우: 번호는 존재해, 아들아. 사라지는 건 사람이지. 아무도 찾을 생각을 안 할 때.
+    오타비우: 번호는 존재해, 얘야. 사라지는 건 사람이지. 아무도 찾을 생각을 안 할 때.
 
 36. HENRIQUE: Como o Renato.
     엔히키: 헤나투처럼요.
@@ -204,7 +204,7 @@
     엔히키: 물었습니다.
 
 60. OTÁVIO: Lista do Farol, número 1.412. Quem você acha que colocou ela lá, e por quê?
-    오타비우: 파로우 명단, 1,412번. 누가 그 애를 거기 넣었다고 생각하니? 그리고 왜?
+    오타비우: 파롤 명단, 1,412번. 누가 그 애를 거기 넣었다고 생각하니? 그리고 왜?
 
 61. HENRIQUE: O sistema.
     엔히키: 시스템이요.
@@ -225,7 +225,7 @@
     오타비우: 벌써 세기 시작했구나. 긴장되니? 첫 심문 때도 그렇게 셌지.
 
 67. HENRIQUE: Atento. Como nasceu o Farol? De verdade, não a versão que o senhor contaria numa CPI.
-    엔히키: 집중하는 거예요. 파로우는 어떻게 태어났죠? 진짜로요. 국정조사에서 하실 버전 말고.
+    엔히키: 집중하는 거예요. 파롤은 어떻게 태어났죠? 진짜로요. 국정조사에서 하실 버전 말고.
 
 68. OTÁVIO: Você sabe a versão oficial. Ferramenta antiterror, 2019, aprovada por gente que nunca leu o protocolo.
     오타비우: 공식 버전은 알잖니. 대테러 도구, 2019년. 프로토콜을 한 번도 안 읽은 사람들이 승인했지.
@@ -263,8 +263,8 @@
 79. HENRIQUE: Trinta e um degraus. E o Renato?
     엔히키: 계단 서른한 개. 그럼 헤나투는요?
 
-80. OTÁVIO: O Renato quis desligar o que ajudou a ligar. Se ele tivesse me ouvido, ainda estaria vivo. Isso é impossível.
-    오타비우: 헤나투는 자기가 켜는 걸 도운 걸 끄려고 했어. 내 말을 들었으면 아직 살아 있었겠지. 그건 불가능한 일이야.
+80. OTÁVIO: O Renato quis desligar o que ajudou a ligar. Se ele tivesse me ouvido, ainda estaria vivo. Mas ele nunca ouvia ninguém.
+    오타비우: 헤나투는 자기가 켜는 걸 도운 걸 끄려고 했어. 내 말을 들었으면 아직 살아 있었겠지. 하지만 그 애는 누구 말도 듣지 않았어.
 
 81. HENRIQUE: Por isso caiu do sétimo andar.
     엔히키: 그래서 7층에서 떨어졌군요.
@@ -323,7 +323,7 @@
     오타비우: 사는 것과 소유하는 건 달라. 주인 없는 땅은 가림푸가 되고, 전쟁이 되고, 벌목의 연기가 돼.
 
 99. HENRIQUE: E agora a Floresta Viva é a dona, graças a um grileiro com caneta e carimbo.
-    엔히키: 그리고 이제 플로레스타 비바가 주인이죠. 펜과 도장을 든 땅 투기꾼 덕분에.
+    엔히키: 그리고 이제 플로레스타 비바가 주인이죠. 펜과 도장을 든 땅 도둑 덕분에.
 
 100. OTÁVIO: A Floresta Viva mantém a floresta de pé, com contrato e licença ambiental. Isso é ordem.
      오타비우: 플로레스타 비바는 숲을 지키고 있어. 계약과 환경 허가를 갖고. 그게 질서야.
@@ -338,13 +338,13 @@
      엔히키: 그늘이요?
 
 104. OTÁVIO: Lembra do nosso café em Brasília? "Quem planta árvore não colhe a sombra." Você tinha acabado de entrar.
-     오타비우: 브라질리아에서 마신 커피 기억나니? "나무를 심는 자는 그늘을 거두지 못한다." 넌 막 들어왔을 때였지.
+     오타비우: 브라질리아에서 마신 커피 기억나니? "나무를 심는 자는 그늘을 거두지 못한다." 넌 막 몰래 들어온 참이었지.
 
 105. HENRIQUE: Lembro. O senhor falava de sacrifício, e eu achei que fosse o seu.
      엔히키: 기억해요. 선생님은 희생을 말씀하셨죠. 저는 그게 선생님 희생인 줄 알았어요.
 
 106. OTÁVIO: Você entendeu assim. Era um aviso. Eu plantei a árvore. Você é a sombra, Henrique.
-     오타비우: 자네가 그렇게 이해했을 뿐이야. 그건 경고였어. 나무는 내가 심었네. 자네가 그 그늘이야, 엔히키.
+     오타비우: 네가 그렇게 이해했을 뿐이야. 그건 경고였어. 나무는 내가 심었다. 네가 그 그늘이야, 엔히키.
 
 107. HENRIQUE: ...
      엔히키: ……
@@ -426,7 +426,7 @@
 132. OTÁVIO: Ninguém tem um botão só. É por isso que funciona, e é por isso que ninguém consegue desligar.
      오타비우: 버튼을 혼자 가진 사람은 없어. 그래서 작동하는 거야. 그래서 아무도 끄지 못하는 거고.
 
-133. HENRIQUE: Então a sua oferta não vale nada. Se o senhor não controla o que vem, não teria o que me vender.
+133. HENRIQUE: Então a sua oferta não vale nada. Se o senhor não controla o que vem, não tem o que me vender.
      엔히키: 그럼 그 제안은 아무 가치도 없네요. 다가오는 일을 통제하지 못하신다면 제게 팔 것도 없으실 테니까.
 
 134. OTÁVIO: Controlo quem está perto quando vier. Só isso. E é muito, mais do que você imagina.
@@ -444,11 +444,11 @@
 138. OTÁVIO: Fiz um homem que pergunta. Isso o Brasil não produz mais, nem que pague em dólar.
      오타비우: 질문하는 사람을 만들었지. 그런 건 브라질이 더 이상 못 만들어. 달러로 준대도.
 
-139. HENRIQUE: A Débora entra em quinze minutos. O senhor sai algemado, e o seu dossiê vai junto.
-     엔히키: 데보라가 15분 뒤에 들어와요. 선생님은 수갑 차고 나가실 거고, 선생님 서류철도 같이 가요.
+139. HENRIQUE: A Débora entra a qualquer minuto. O senhor sai algemado, e o seu dossiê vai junto.
+     엔히키: 데보라가 곧 들어와요. 선생님은 수갑 차고 나가실 거고, 선생님 서류철도 같이 가요.
 
 140. OTÁVIO: Com base em quê? Numa conversa sem gravação, cuja única testemunha é uma garça?
-     오타비우: 무슨 근거로? 녹음도 없는 대화, 증인이라곤 왜가리 한 마리뿐인데?
+     오타비우: 무슨 근거로? 녹음도 없는 대화, 증인이라곤 백로 한 마리뿐인데?
 
 141. HENRIQUE: Como o senhor sabe que eu não gravei?
      엔히키: 제가 녹음 안 한 걸 어떻게 아십니까?
@@ -466,19 +466,19 @@
      엔히키: 왜 여기죠? 왜 지금이고요?
 
 146. OTÁVIO: Porque toda formação tem uma prova final. Esta é a sua.
-     오타비우: 모든 훈련에는 기말시험이 있으니까. 이게 자네 시험이야.
+     오타비우: 모든 훈련에는 기말시험이 있으니까. 이게 네 시험이야.
 
 147. HENRIQUE: Eu não sou mais seu aluno.
      엔히키: 전 이제 국장님 제자가 아닙니다.
 
 148. OTÁVIO: Nunca deixou de ser. Por isso chegou até mim. Sozinho. No horário.
-     오타비우: 한 번도 그만둔 적 없어. 그래서 나한테 왔잖나. 혼자서. 시간 맞춰서.
+     오타비우: 한 번도 그만둔 적 없어. 그래서 나한테 왔잖니. 혼자서. 시간 맞춰서.
 
 149. HENRIQUE: Então?
      엔히키: 그래서요?
 
 150. OTÁVIO: Eu te treinei para chegar exatamente aqui. Agora escolha.
-     오타비우: 난 자네가 정확히 여기까지 오도록 훈련시켰네. 이제 선택하게.
+     오타비우: 난 네가 정확히 여기까지 오도록 훈련시켰다. 이제 선택해라.
 
 ---
 

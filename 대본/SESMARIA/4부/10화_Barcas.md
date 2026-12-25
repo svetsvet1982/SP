@@ -9,11 +9,11 @@
 > - 반영 현안: P10 (예약 게시된 딥페이크 — 「미리 쓰인 자백」) · P8 (가림푸용 산업 폭약의 유통 · 「합법」 세금계산서) · P9 (COP30 마지막 날 원주민 선단 행진 barqueata)
 > - 난이도: B2+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 22단어 이내(낭독 예외 1회: 06번 턴 — 영상 재생, 30단어 이내).
-> - 문법 초점: 과거 반사실 가정(se eu tivesse gravado, a gente teria um mandado; se o senhor soubesse, não teria aceitado) · 대과거(tinha descido, tinham pintado) · 접속법 과거(como se fosse, queria que aceitasse, pediu que amarrasse) · 시간·조건·양보절(a não ser que, caso, antes que, mesmo que, por mais que) · 관계절(cujo, onde, o que)
+> - 문법 초점: 과거 반사실 가정(se eu tivesse gravado, ele teria falado outra coisa; se eu soubesse, não teria aceitado) · 접속법 대과거(como se tivessem pintado, como se alguém já tivesse escrito) · 접속법 과거(como se fosse, queria que a senhora me ouvisse, pagou pra que eu levasse) · 시간·조건·양보절(a não ser que, caso, antes que, mesmo que, por mais que) · 관계절(cujo, onde, o que)
 > - 핵심 어휘: garimpo · balsa · desmatamento · mercúrio · crédito de carbono · terra indígena · demarcação · cúpula · ribeirinho · igarapé · cartório · licença ambiental · grilagem (재등장: vazar, mandado, laranja, empresa de fachada)
 > - 언어 포인트: 작전 어휘(posição, antibombas, mandado, colaborar formalmente) · 폭약 어휘 쉬운 설명(emulsão, espoleta, cordel, material de desmonte, nota fiscal) · 강 어휘(voadeira, trapiche, barqueata, maré) · 심문 1:1 리듬(90~116번 턴)
 > - 이번 화의 복선 설치: Bia가 아버지에게 건넨 Dona Keiko의 재봉가위(F2 → 11화 밧줄 절단) · 「Positivo」를 처음 진심으로 쓰는 Henrique(→11화 「Positivo, Tatu」) · 만조 시각(→11화) · 두 번째 폭발물(→11화)
-> - 복선 회수: 9화 Otávio의 「Ninguém tem um botão só」 · 8화 「영상이 무기를 먼저 말한다」 · 2화 Itaituba DTVM · 8화 Seu Benedito의 「Esperando」(Ivan은 늘 지켜본다) · 4화 증인 Bira · 「Ficou quieto」의 Jandira 버전(85번 턴) · 7화 「Celular ligado」의 반전
+> - 복선 회수: 9화 Otávio의 「Ninguém tem um botão só」 · 8화 「영상이 무기를 먼저 말한다」 · 2화 Itaituba DTVM · 8화 생선 장수 Seu Dico의 목격담(부두에서 기다리던 Ivan — Ivan은 늘 지켜본다) · 「Ficou quieto」의 Jandira 버전(85번 턴) · 7화 「Celular ligado」의 반전
 
 ---
 
@@ -33,7 +33,7 @@
 04. HENRIQUE: Agendado? Post de quê?
     엔히키: 예약? 무슨 게시물인데?
 
-05. NANDA: Outro deepfake. Não é a Bia. É o Kauã. Vou dar o play, mas eu queria que o senhor tivesse sentado.
+05. NANDA: Outro deepfake. Não é a Bia. É o Kauã. Vou dar o play, mas eu queria que você estivesse sentado.
     난다: 또 딥페이크예요. 비아가 아니에요. 카우앙이에요. 재생할게요. 근데 아저씨가 앉아 계셨으면 좋겠어요.
 
 06. KAUÃ (DEEPFAKE): (vídeo) "Fomos nós. A floresta não pede licença. Hoje, na Docas, ela se defendeu. E vai se defender de novo."
@@ -176,7 +176,7 @@
 ### 장면 2 — 정오, 과마 강변 원주민 야영지
 
 51. JANDIRA: O homem que conta degraus. Senta. A rede tá livre.
-    잔지라: 계단 세는 남자로군. 앉아요. 해먹 비어 있어.
+    잔지라: 계단 세는 남자로군. 앉아. 해먹 비어 있어.
 
 52. HENRIQUE: Obrigado, dona Jandira. Eu vim pedir uma coisa difícil, e queria que a senhora me ouvisse até o fim.
     엔히키: 감사합니다, 잔지라 아주머니. 어려운 부탁을 드리러 왔어요. 끝까지 들어 주셨으면 해요.
@@ -212,7 +212,7 @@
     엔히키: 아무도 안 죽었으면 하는 거예요. 다른 방법이 있었으면 이런 부탁 안 드렸을 거예요.
 
 63. JANDIRA: A gente morre quando não vai, seu Henrique. Só que devagar, como morre o rio com mercúrio.
-    잔지라: 우린 안 가면 죽어요, 엔히키 씨. 다만 천천히. 수은 먹은 강이 죽어 가듯이.
+    잔지라: 우린 안 가면 죽어, 엔히키 씨. 다만 천천히. 수은 먹은 강이 죽어 가듯이.
 
 64. BIA: Dona Jandira, meu pai tá falando sério. Fizeram um vídeo do Kauã, igual fizeram comigo.
     비아: 잔지라 아주머니, 아빠 진지해요. 카우앙 영상을 만들었어요. 저한테 한 것처럼.
@@ -322,7 +322,7 @@
     하이문두: ……
 
 99. HENRIQUE: Ficou quieto. Isso é um sim.
-    엔히키: 조용해지셨네. 있다는 뜻이군요.
+    엔히키: 조용해지셨네요. 있다는 뜻이죠.
 
 100. RAIMUNDO: Égua, que gente chata. Tenho. Me deram, e eu achei que fosse sorte.
      하이문두: 에구아, 피곤한 사람들이네. 있어요. 받았어요. 난 운이 좋은 줄 알았지.
@@ -334,7 +334,7 @@
      하이문두: 관광업 하는 남자요. 칠한 고속보트를 도카스까지 끌고 가 달라고 3천을 줬어요.
 
 103. HENRIQUE: Pintada de urucum.
-     엔히키: 우루쿵으로 칠한.
+     엔히키: 우루쿰으로 칠한.
 
 104. RAIMUNDO: É. Disse que era pra foto, pro evento dos índios. Se eu soubesse, não teria aceitado.
      하이문두: 네. 사진용이라던데요. 인디오들 행사용이라고. 알았으면 안 받았을 거예요.
@@ -373,7 +373,7 @@
      데보라: 이반.
 
 116. RAIMUNDO: Eu tenho três filhos, doutora. Eu levo turista. Eu não mato ninguém, nem nunca mataria.
-     하이문두: 저 애가 셋이에요, 경감님. 관광객 태우는 사람이에요. 사람 안 죽여요. 절대 안 죽일 거고요.
+     하이문두: 저 애가 셋이에요, 수사관님. 관광객 태우는 사람이에요. 사람 안 죽여요. 절대 안 죽일 거고요.
 
 117. HENRIQUE: Então amanhã o senhor leva a voadeira, do jeito que ele mandou, como se nada tivesse mudado.
      엔히키: 그럼 내일 아저씨가 그 보트를 몰아요. 그놈이 시킨 그대로. 아무것도 안 바뀐 것처럼.
@@ -388,10 +388,10 @@
      데보라: 엔히키, 이건 작전이에요. 승인이 필요해요. 난 이걸 비공식으로 하고 싶지 않아요.
 
 121. HENRIQUE: Prazo, delegada. Quanto tempo leva a sua autorização, se tudo correr bem?
-     엔히키: 기한이요, 경감님. 다 잘 풀리면 승인까지 얼마나 걸려요?
+     엔히키: 기한이요, 수사관님. 다 잘 풀리면 승인까지 얼마나 걸려요?
 
-122. DÉBORA: Mais do que até as dez e quinze. ... Droga.
-     데보라: 10시 15분보다는 오래. …… 젠장.
+122. DÉBORA: Mais tempo do que a gente tem até as dez e quinze. ... Droga.
+     데보라: 10시 15분까지 남은 시간보다 오래. …… 젠장.
 
 123. DÉBORA: Seu Raimundo, o senhor vai colaborar. Formalmente. Agora, antes que eu mude de ideia.
      데보라: 하이문두 씨, 협조하는 거예요. 정식으로. 지금. 내 마음이 바뀌기 전에.
@@ -407,8 +407,8 @@
 126. BIA: Pai. Amanhã eu vou no barco da dona Jandira. Com o Kauã.
      비아: 아빠. 내일 나 잔지라 아주머니 배에 탈 거야. 카우앙이랑.
 
-127. HENRIQUE: Eu sei. Não vou proibir, mesmo que eu quisesse.
-     엔히키: 알아. 안 막을 거야. 막고 싶더라도.
+127. HENRIQUE: Eu sei. Não vou proibir, por mais que eu queira.
+     엔히키: 알아. 안 막을 거야. 아무리 막고 싶어도.
 
 128. BIA: Sério? Sem discurso?
      비아: 진짜? 잔소리도 없이?
@@ -425,7 +425,7 @@
 132. BIA: Toma. A tesoura da vó. Pra dar sorte.
      비아: 이거 받아. 할머니 가위. 행운의 부적.
 
-133. HENRIQUE: A vó te fez jurar que trazia de volta, e ela nunca perdoaria se você quebrasse a promessa.
+133. HENRIQUE: A vó te fez jurar que ia trazer de volta, e ela nunca perdoaria se você quebrasse a promessa.
      엔히키: 할머니가 꼭 다시 가져오겠다고 맹세시켰잖아. 약속 어기면 절대 용서 안 하실 거야.
 
 134. BIA: Por isso. Agora você tem que voltar pra me devolver, inteiro.
@@ -455,8 +455,8 @@
 142. DÉBORA: Ninguém confirmou que o Ivan vai estar lá.
      데보라: 이반이 거기 온다고 확인된 건 없어요.
 
-143. HENRIQUE: Ele sempre fica pra ver. O peixeiro disse: "esperando". Ninguém espera se não quiser ver o final.
-     엔히키: 그놈은 늘 남아서 봐. 생선 장수가 말했잖아. "기다리고 있었다"고. 결말을 보고 싶지 않으면 아무도 안 기다려.
+143. HENRIQUE: Ele sempre fica pra ver. O peixeiro viu ele no cais, esperando, sem pressa. Ninguém espera se não quiser ver o final.
+     엔히키: 그놈은 늘 남아서 봐. 생선 장수가 봤잖아. 부두에서 서두르지도 않고 기다리던 걸. 결말을 보고 싶지 않으면 아무도 안 기다려.
 
 144. NANDA: Tio... espera. Uma coisa não fecha. O peso.
      난다: 아저씨…… 잠깐만요. 하나가 안 맞아요. 무게요.
@@ -470,8 +470,8 @@
 147. DÉBORA: E?
      데보라: 그래서?
 
-148. NANDA: As caixas no isopor somam cem quilos. Só cem.
-     난다: 스티로폼 상자 안에 든 건 다 합쳐서 100킬로예요. 딱 100.
+148. NANDA: As caixas de isopor somam cem quilos. Só cem.
+     난다: 스티로폼 상자들은 다 합쳐서 100킬로예요. 딱 100.
 
 149. HENRIQUE: Cem quilos na voadeira. E os outros cem?
      엔히키: 보트에 100킬로. 그럼 나머지 100은?

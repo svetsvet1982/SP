@@ -4,12 +4,12 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 11화 · 서사 기능: 4부 액션 정점
-> - 배경: 2025년 11월 21일, COP30 마지막 날. 오전 9시 55분, 과자라 만 일대 무전 교차 → 10시 05분, 원주민 선단 행진(barqueata) 한가운데 Jandira의 배 ↔ Estação das Docas 부두 → 10시 15분, 도카스 밑 선착장(trapiche)과 교각 → 10시 25분, 만조의 교각 · 표류하는 지원선 · 도카스 산책로 → 10시 50분 이후, 도카스 부두
+> - 배경: 2025년 11월 21일, COP30 마지막 날. 오전 9시 55분, 과자라 만 일대 무전 교차 → 10시 05분, 원주민 선단 행진(barqueata) 한가운데 Jandira의 배 ↔ Estação das Docas 부두 → 10시 15분, 도카스 밑 선착장(trapiche)과 교각 → 10시 22분, 만조의 교각 · 표류하는 지원선 · 도카스 산책로 → 10시 50분 이후, 도카스 부두
 > - 등장인물: Débora, Henrique, Luísa, Nanda, Raimundo, Lobato(연방경찰 폭발물처리반 부사관), Bia, Kauã, Jandira, Ivan
 > - 반영 현안: P8 (가림푸 폭약) · P9 (COP30 원주민 선단 행진) · P10 (예약 게시된 「자백」 영상의 차단)
 > - 난이도: B2+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 22단어 이내(낭독 예외 없음). **Ivan의 대사는 모두 5단어 이하, 단 한 번 6단어(70번 턴 — 그의 생애 가장 긴 대사).**
-> - 문법 초점: 과거 반사실 가정(se a Bia não tivesse ligado o celular, eu não teria ouvido; se eu tivesse esperado, a maré teria levado) · 대과거(tinha trocado, tinha doado) · 접속법 과거·현재(antes que a maré suba, como se fosse, nem que eu tenha que) · 조건법(seria, levaria) · 관계절(cujo piloto, onde, o que)
+> - 문법 초점: 과거 반사실 가정(se a Bia não tivesse me dado, eu já teria me afogado; se tivessem cancelado, eles teriam vencido) · 대과거(tinha combinado, tinha salvado) · 접속법 과거·현재(antes que esse barco se mexa, como se fosse, nem que eu tenha que) · 조건법(conseguiria, diria) · 관계절(cuja geolocalização, onde, o que)
 > - 핵심 어휘: balsa · ribeirinho · igarapé · cúpula · crédito de carbono · demarcação · garimpo/garimpeiro · mercúrio · desmatamento · grileiro (재등장: rastrear, geolocalização)
 > - 언어 포인트: 무전 화법(Na escuta, Copiado, Negativo, Positivo, Câmbio) · 폭발물 처리 지시(fita, bateria, chip, fio, detonador) · 조수 어휘(maré, preamar, enchente, pilar, trapiche)
 > - 복선 회수: **F2** Dona Keiko의 재봉가위로 밧줄 절단(103~106번 턴) · **F8** 「Positivo, Tatu.」(125번 턴) · 10화 「Celular ligado」 규칙(그 덕에 Bia가 해체 지시를 받는다) · 10화 두 번째 폭발물 · 10화 Raimundo의 방탄조끼 · 9화 「Ninguém tem um botão só」 · 8화 Ivan의 「Depois.」 · 1부 12화 Ivan의 「Ainda não.」 · 계단 세기의 변주(물 높이 세기)
@@ -51,8 +51,8 @@
 10. HENRIQUE: Então não está em terra. Está na água, onde ninguém revista nada.
     엔히키: 그럼 땅에 있는 게 아니야. 물 위에 있어. 아무도 검문 안 하는 곳.
 
-11. DÉBORA: Duzentas embarcações, Henrique. Nem se eu tivesse um navio inteiro conseguiria revistar todas.
-    데보라: 배가 200척이에요, 엔히키. 배 한 척을 통째로 갖고 있어도 다 뒤질 순 없어요.
+11. DÉBORA: Duzentas embarcações, Henrique. Nem se eu tivesse um batalhão inteiro, conseguiria revistar todas.
+    데보라: 배가 200척이에요, 엔히키. 1개 대대가 있어도 다 뒤질 순 없어요.
 
 12. HENRIQUE: Bia. Tá me ouvindo? Eu preciso que você fique com o celular na mão.
     엔히키: 비아. 들려? 휴대폰 손에 꼭 쥐고 있어.
@@ -75,7 +75,7 @@
     비아: 아름다워요, 잔지라 아주머니. 떠다니는 도시 같아요. 강이 길을 열어 준 것처럼.
 
 18. KAUÃ: Uma cidade com bandeira, maracá e motor rabeta, que veio de cada igarapé do Pará.
-    카우앙: 깃발이랑 마라카랑 라베타 모터가 있는 도시. 파라의 이가라페마다에서 온 거야.
+    카우앙: 깃발이랑 마라카랑 라베타 모터가 있는 도시. 파라 곳곳의 이가라페에서 온 거야.
 
 19. BIA: Kauã, aquele barco branco, com o logo de folha. O que é? Ele não tava na lista.
     비아: 카우앙, 저 흰 배. 잎사귀 로고 붙은 거. 저게 뭐야? 명단에 없었는데.
@@ -128,7 +128,7 @@
 35. JANDIRA: Duzentos barcos não viram de uma vez, homem. Nem se eu gritasse até perder a voz.
     잔지라: 배 200척이 한 번에 방향을 못 틀어, 이 사람아. 목이 쉬도록 소리쳐도.
 
-36. KAUÃ: Mas um barco vira. O dela, se alguém tiver coragem de pilotar.
+36. KAUÃ: Mas um barco vira. Aquele ali, se alguém tiver coragem de pilotar.
     카우앙: 근데 배 한 척은 틀 수 있어요. 저 배요. 누가 몰 용기만 있다면.
 
 37. BIA: Kauã, o que você vai fazer? Me fala antes de fazer.
@@ -149,8 +149,8 @@
 42. HENRIQUE: Bia, não!
     엔히키: 비아, 안 돼!
 
-43. BIA: Pai, ele não sabe mexer em detonador. Eu tô com o seu celular e sei o que fazer, se alguém me guiar.
-    비아: 아빠, 쟤는 기폭장치 못 다뤄. 아빠 휴대폰은 나한테 있고, 누가 알려 주면 어떻게 할지 알아.
+43. BIA: Pai, ele não sabe mexer em detonador. Eu tô com o celular ligado e sei o que fazer, se alguém me guiar.
+    비아: 아빠, 쟤는 기폭장치 못 다뤄. 난 휴대폰 켜 놨고, 누가 알려 주면 어떻게 할지 알아.
 
 44. LUÍSA: Henrique, olha o trapiche. Embaixo da escada. Homem de boné, que tá ali desde que eu cheguei.
     루이자: 엔히키, 선착장 봐. 계단 밑에. 모자 쓴 남자. 내가 왔을 때부터 거기 있었어.
@@ -223,8 +223,8 @@
 66. IVAN: Tua filha?
     이반: 네 딸?
 
-67. HENRIQUE: Ela está no barco branco, indo pro largo, com o detonador do seu lado. Se você apertar, mata ela.
-    엔히키: 그 애가 흰 배에 타고 넓은 데로 가고 있어. 네 기폭장치 바로 옆에서. 누르면 그 애가 죽어.
+67. HENRIQUE: Ela está no barco branco, indo pro largo, do lado da sua bomba. Se você apertar, mata ela.
+    엔히키: 그 애가 흰 배에 타고 넓은 데로 가고 있어. 네 폭탄 바로 옆에서. 누르면 그 애가 죽어.
 
 68. IVAN: Azar.
     이반: 운이 없군.
@@ -253,7 +253,7 @@
 76. IVAN: Maré sobe.
     이반: 물이 차오른다.
 
-77. HENRIQUE: Você vai me deixar aqui? Pra afogar, como se fosse um acidente?
+77. HENRIQUE: Você vai me deixar aqui? Pra eu me afogar, como se fosse um acidente?
     엔히키: 날 여기 두고 갈 거야? 사고처럼 익사하게?
 
 78. IVAN: Ainda não. Depois.
@@ -262,7 +262,7 @@
 79. HENRIQUE: Ivan!
     엔히키: 이반!
 
-80. DÉBORA: Henrique, onde ele foi? Me diz pra onde, que eu mando gente.
+80. DÉBORA: Henrique, pra onde ele foi? Me diz pra onde, que eu mando gente.
     데보라: 엔히키, 그놈 어디로 갔어요? 방향만 말해요, 사람 보낼게.
 
 81. HENRIQUE: Escada acima. Pro deque da Docas. Ele quer ver de cima, como se fosse um espetáculo.
@@ -327,7 +327,7 @@
 100. BIA: Cortando a fita. Só a fita. Nenhum fio, juro.
      비아: 테이프 자르는 중. 테이프만. 전선은 하나도 안 건드려, 맹세해.
 
-101. HENRIQUE: Tesoura. A tesoura da minha mãe. No bolso. Se a Bia não tivesse me dado, eu já teria afogado.
+101. HENRIQUE: Tesoura. A tesoura da minha mãe. No bolso. Se a Bia não tivesse me dado, eu já teria me afogado.
      엔히키: 가위. 우리 어머니 가위. 주머니에. 비아가 안 줬으면 난 벌써 빠져 죽었을 거야.
 
 102. DÉBORA: Henrique, que tesoura? Você tá delirando?
@@ -340,7 +340,7 @@
      엔히키: 나일론 밧줄. 두꺼워. 잘라 줘요, 어머니. 잘라 줘요.
 
 105. HENRIQUE: ... Uma volta. Duas.
-     엔히키: …… 한 가닥. 두 가닥.
+     엔히키: …… 한 바퀴. 두 바퀴.
 
 106. HENRIQUE: Soltou! Mãe, desculpa a tesoura molhada. A senhora ia brigar comigo se visse.
      엔히키: 풀렸다! 어머니, 가위 젖게 해서 죄송해요. 보셨으면 저 혼내셨을 거예요.
@@ -393,7 +393,7 @@
 122. LUÍSA: E eu filmei tudo: a prisão, ao vivo, com dois milhões assistindo. Ninguém vai poder dizer que foram os indígenas.
      루이자: 그리고 난 다 찍었어. 체포 장면 생중계, 200만 명 시청. 원주민들 짓이라고 아무도 못 할 거야.
 
-123. DÉBORA: Henrique, câmbio. Situação? Se você tiver ferido, eu chamo o resgate.
+123. DÉBORA: Henrique, câmbio. Situação? Se você estiver ferido, eu chamo o resgate.
      데보라: 엔히키, 응답해요. 상황은요? 다쳤으면 구조대 부를게요.
 
 124. HENRIQUE: Molhado. Vivo. Bia salva. Positivo.
@@ -431,17 +431,17 @@
 134. KAUÃ: Tremeu depois. Antes, não. Isso é o que vale, aqui e em qualquer igarapé.
      카우앙: 떤 건 나중이었어. 그 전엔 아니었고. 그게 중요한 거야. 여기서든 어느 이가라페에서든.
 
-135. JANDIRA: Homem da televisão. A barqueata passou. Ninguém morreu, e o mundo viu a gente viva.
-     잔지라: 텔레비전 양반. 시위대가 지나갔어. 아무도 안 죽었고, 세상이 우리가 살아 있는 걸 봤어.
+135. JANDIRA: Homem dos degraus. A barqueata passou. Ninguém morreu, e o mundo viu a gente viva.
+     잔지라: 계단 세는 양반. 시위대가 지나갔어. 아무도 안 죽었고, 세상이 우리가 살아 있는 걸 봤어.
 
 136. HENRIQUE: A senhora tinha razão. O rio só tem uma rota. Se tivessem cancelado, eles teriam vencido.
      엔히키: 아주머니 말씀이 맞았어요. 강엔 길이 하나뿐이죠. 취소했으면 그놈들이 이겼을 거예요.
 
 137. JANDIRA: E hoje ela foi nossa, sem desmatamento, sem mercúrio, sem grileiro na frente.
-     잔지라: 그리고 오늘 그 길은 우리 거였어. 벌목도, 수은도, 앞을 막는 땅 투기꾼도 없이.
+     잔지라: 그리고 오늘 그 길은 우리 거였어. 벌목도, 수은도, 앞을 막는 땅 도둑도 없이.
 
 138. RAIMUNDO: Doutora, posso tirar o colete? Tô fervendo aqui dentro, parece que eu tô num forno de farinha.
-     하이문두: 경감님, 조끼 벗어도 돼요? 안에서 푹푹 쪄요. 마니오크 가루 굽는 화덕에 들어간 것 같아요.
+     하이문두: 수사관님, 조끼 벗어도 돼요? 안에서 푹푹 쪄요. 마니오크 가루 굽는 화덕에 들어간 것 같아요.
 
 139. DÉBORA: Pode, seu Raimundo. Mas leva pra casa. É seu, pra que seus filhos saibam o que o senhor fez.
      데보라: 벗으세요, 하이문두 씨. 근데 집에 가져가요. 아저씨 거예요. 애들이 아빠가 뭘 했는지 알게.
@@ -450,7 +450,7 @@
      하이문두: 에구아! 우리 애들 난리 나겠네.
 
 141. DÉBORA: Henrique. O Ivan não diz uma palavra, nem quando eu falo em delação.
-     데보라: 엔히키. 이반이 한마디도 안 해요. 협조 얘기를 꺼내도요.
+     데보라: 엔히키. 이반이 한마디도 안 해요. 사법거래 얘기를 꺼내도요.
 
 142. HENRIQUE: Nem vai dizer. Ele só faz o que mandam. A pergunta é quem manda, e de onde.
      엔히키: 앞으로도 안 할 거야. 그놈은 시키는 것만 해. 문제는 누가, 어디서 시키느냐지.
@@ -474,7 +474,7 @@
      데보라: 단발기 한 대. 20분 전에 이륙. 비행 계획서상 목적지는 마카파.
 
 149. HENRIQUE: Macapá, não. Ele vai pro norte. Pra fronteira.
-     엔히키: 마카파가 아니에요. 북쪽으로 가는 거예요. 국경으로.
+     엔히키: 마카파가 아니야. 북쪽으로 가는 거야. 국경으로.
 
 150. DÉBORA: Oiapoque. O Otávio está fugindo do Brasil.
      데보라: 오이아포키. 오타비우가 브라질을 빠져나가려 하고 있어요.

@@ -90,7 +90,7 @@
     타이스: 끝내준다, 비아. 할 말 다 했네.
 
 23. RAQUEL: Entendo a frustração. Mas linguagem acordada exige consenso, e bastaria que um país vetasse pra cair tudo.
-    하켈: 답답한 건 이해해요. 하지만 합의 문구는 합의가 필요하고, 한 나라만 거부해도 전부 무너져요.
+    하켈: 답답한 건 이해해요. 하지만 합의 문구는 만장일치가 필요하고, 한 나라만 거부해도 전부 무너져요.
 
 24. RODRIGO: Galera, sendo realista... "garimpo" pega mal com os patrocinadores, e eu não queria que a gente perdesse o apoio.
     호드리구: 얘들아, 현실적으로…… "가림푸"는 후원사들한테 인상이 안 좋아. 우리가 후원을 잃지 않았으면 좋겠어.
@@ -104,7 +104,7 @@
 27. BIA: O governo?
     비아: 정부?
 
-28. RAQUEL: Em parte. O Pavilhão Jovem tem apoio privado, cujos nomes estão publicados. Tudo transparente, como manda a regra.
+28. RAQUEL: Em parte. O Pavilhão Jovem tem apoiadores privados, cujos nomes estão publicados. Tudo transparente, como manda a regra.
     하켈: 일부는요. 청년관은 민간 후원을 받는데, 후원사 이름은 전부 공개돼 있어요. 규정대로 전부 투명하게요.
 
 29. BIA: Apoio de quem?
@@ -135,7 +135,7 @@
     호드리구: 있어. 그래서 인증이 필요한 거야. 이미 베어 버린 숲의 탄소배출권을 아무도 못 팔게.
 
 38. BIA: E quem certifica? Quem vende? Quem compra? E quem garante que não tinha um grileiro lá antes?
-    비아: 그럼 인증은 누가 해? 파는 건 누구고? 사는 건 누구야? 그 전에 땅 투기꾼이 없었다는 건 누가 보장해?
+    비아: 그럼 인증은 누가 해? 파는 건 누구고? 사는 건 누구야? 그 전에 땅 도둑이 없었다는 건 누가 보장해?
 
 39. RAQUEL: Bia, é uma declaração de duas páginas. Não é um inquérito da Polícia Federal.
     하켈: 비아, 두 쪽짜리 선언문이에요. 연방경찰 수사가 아니라고요.
@@ -162,7 +162,7 @@
     비아: 저한테 묻지도 않고 제 이름을 넣으셨어요? 제가 다른 일정이 있었으면요?
 
 47. RAQUEL: Provisoriamente. É uma honra, Beatriz. Uma vitrine que muita gente da sua idade adoraria ter.
-    하켈: 임시로요. 영광스러운 일이에요, 베아트리스. 또래 많은 사람들이 갖고 싶어 할 쇼윈도죠.
+    하켈: 임시로요. 영광스러운 일이에요, 베아트리스. 네 또래라면 누구나 갖고 싶어 할 쇼윈도죠.
 
 48. TAÍS: Vitrine pra quem, maninha? Pra ti ou pra eles, que precisam de uma cara jovem pra vender floresta?
     타이스: 누구 쇼윈도인데, 얘? 너 거야, 숲을 팔려고 젊은 얼굴이 필요한 그 사람들 거야?
@@ -193,8 +193,8 @@
 56. BIA: O Brasil inteiro me contou. Tava em todo jornal, antes mesmo que ele tivesse coragem de me ligar.
     비아: 브라질 전체가 얘기해 줬어요. 아빠가 나한테 전화할 용기를 내기도 전에 모든 뉴스에 나왔으니까.
 
-57. VITÓRIA: Pois é. E mesmo que eu quisesse, não guardaria rancor. Tipo, zero.
-    비토리아: 그렇지. 그리고 그러고 싶어도 난 원한 같은 거 안 품어. 진짜, 하나도.
+57. VITÓRIA: Pois é. E, mesmo que tivesse motivo, eu não guardaria rancor. Tipo, zero.
+    비토리아: 그렇지. 그리고 이유가 있다 해도 난 원한 같은 거 안 품어. 진짜, 하나도.
 
 58. BIA: Por que não?
     비아: 왜요?
@@ -235,8 +235,8 @@
 70. BIA: E o seu é bom?
     비아: 그럼 당신 건 좋은 사업이에요?
 
-71. VITÓRIA: Um milhão de hectares de pé. Sem garimpo, sem boi, sem balsa nos igarapés. Isso é ruim?
-    비토리아: 백만 헥타르의 숲이 서 있어. 가림푸도 없고, 소도 없고, 이가라페에 바지선도 없어. 그게 나빠?
+71. VITÓRIA: Seiscentos mil hectares de pé. Sem garimpo, sem boi, sem balsa nos igarapés. Isso é ruim?
+    비토리아: 60만 헥타르의 숲이 서 있어. 가림푸도 없고, 소도 없고, 이가라페에 바지선도 없어. 그게 나빠?
 
 72. BIA: Depende de quem morava lá antes, e de quem assinou no cartório que a terra era sua.
     비아: 그 전에 거기 누가 살았는지, 그리고 그 땅이 당신 거라고 등기소에서 누가 서명했는지에 따라 다르죠.
@@ -283,7 +283,7 @@
 ### 절정 — 과마 강변 원주민 야영지, 저녁 7시
 
 86. KAUÃ: Tu cortas pano igual costureira, como se tivesses feito isso a vida inteira. Quem te ensinou?
-    카우앙: 너 평생 해 온 것처럼 천을 재봉사처럼 자르네. 누가 가르쳐 줬어?
+    카우앙: 너 재봉사처럼 천을 자르네. 평생 해 온 사람처럼. 누가 가르쳐 줬어?
 
 87. BIA: Minha vó. A tesoura é dela. Ela só deixou que eu trouxesse se jurasse devolver inteira.
     비아: 우리 할머니. 이 가위도 할머니 거야. 온전하게 돌려주겠다고 맹세해야만 가져가게 해 주셨어.
@@ -330,8 +330,8 @@
 101. BIA: A dona Jandira?
      비아: 잔지라 아주머니가?
 
-102. KAUÃ: Ela mesma. Duas semanas depois, apareceram as placas, como se alguém tivesse registrado a terra num cartório de Belém.
-     카우앙: 바로 그분. 2주 뒤에 표지판이 생겼어. 누가 벨렝 등기소에 땅을 등록하기라도 한 것처럼.
+102. KAUÃ: Ela mesma. Duas semanas depois, apareceram as placas, como se alguém tivesse registrado a terra num cartório de Itaituba.
+     카우앙: 바로 그분. 2주 뒤에 표지판이 생겼어. 누가 이타이투바 등기소에 땅을 등록하기라도 한 것처럼.
 
 103. BIA: Que placas?
      비아: 무슨 표지판?
@@ -393,7 +393,7 @@
 122. BIA: Ficou quieto de novo. A vó tem razão.
      비아: 또 조용해졌네. 할머니 말이 맞아.
 
-123. HENRIQUE: Bia, tem gente perigosa atrás da tia dele, gente que já tinha ameaçado ela antes da cúpula. E de você.
+123. HENRIQUE: Bia, tem gente perigosa atrás da tia dele, gente que já tinha ameaçado ela antes da cúpula. E atrás de você também.
      엔히키: 비아, 위험한 사람들이 저 애 이모를 노리고 있어. 정상회의 전부터 그분을 협박하던 사람들이야. 그리고 너도.
 
 124. BIA: Então eu vou falar mais alto, pra que todo mundo veja o que tão fazendo com eles.

@@ -9,7 +9,7 @@
 > - 반영 현안: P10 (AI 딥페이크 · 음성 복제 · 조직적 동시 유포 disparo coordenado) · P8/P9 배경(경계 표지 사진이라는 증거)
 > - 난이도: B2+ · 턴 수: 150 (도입 15 · 장면1 35 · 장면2 35 · 절정 40 · 마무리 25)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 22단어 이내(낭독 예외 2회: 91·150번 턴 — 영상 재생, 30단어 이내).
-> - 문법 초점: 과거 반사실 가정(se eu não tivesse desligado, eles teriam achado; sem eles, eu nunca teria chegado) · 접속법 과거(como se soubesse, pediu que escondesse, como se tivesse apertado) · 시간·양보·조건절(antes que, a não ser que, por mais que, nem que, desde que, caso) · 관계절(cuja tia, que tinha chegado) · 조건법(precisaria, daria, mataria, adoraria)
+> - 문법 초점: 과거 반사실 가정(se eu não tivesse desligado, eles teriam achado; sem eles, eu nunca teria chegado) · 접속법 과거(como se soubesse, pediu que escondesse, como se alguém tivesse apertado) · 시간·양보·조건절(antes que, a não ser que, por mais que, nem que, desde que, caso) · 관계절(cuja tia, que tinha chegado) · 조건법(precisaria, daria, mataria, adoraria)
 > - 핵심 어휘: ribeirinho · balsa · garimpo · grileiro · terra indígena · demarcar · crédito de carbono · cúpula · licença ambiental (재등장: mandado)
 > - 언어 포인트: 시장 언어(rasa 아사이 바구니, garrafada 약초술, banho de cheiro 향기 목욕, pitiú 비린내, filhote·dourada·pescada 생선 이름) · 파라 말투(égua, maninho, curumim, tu + 2인칭 동사) · 디지털 어휘(clonagem de voz, perícia, disparo coordenado, perfil, visualização)
 > - 이번 화의 복선 설치: 「Filho de Nazaré」 아사이 배(→11화 강 위의 길) · 영상이 「무기」를 말한다 — 아직 일어나지 않은 일을 위한 여론 준비(→10화) · Ivan의 「Depois.」(→11화) · Jandira 「Acredito no rio.」
@@ -45,8 +45,8 @@
 08. HENRIQUE: Ela é menor de idade e sumiu no meio da madrugada. Isso não basta?
     엔히키: 미성년자가 한밤중에 사라졌어. 그걸로 부족해?
 
-09. DÉBORA: Pra mim, basta. Pra delegacia, só depois de vinte e quatro horas, a não ser que alguém registre um sequestro. Prazo.
-    데보라: 나한텐 충분해요. 경찰서 입장에선 24시간이 지나야 해요. 누가 납치 신고를 하지 않는 한. 기한이죠.
+09. DÉBORA: Pra mim, basta. Menor desaparecido é busca imediata. Mas ninguém se mexe, a não ser que alguém registre a ocorrência.
+    데보라: 나한텐 충분해요. 미성년자 실종은 즉시 수색 대상이에요. 하지만 누가 신고를 접수하지 않는 한 아무도 안 움직여요.
 
 10. HENRIQUE: Então a gente pergunta. Do jeito antigo, como se a gente ainda trabalhasse sem satélite.
     엔히키: 그럼 물어보자. 옛날 방식으로. 위성 없이 일하던 시절처럼.
@@ -75,28 +75,28 @@
     엔히키: 열일곱 살 여자애요. 노란 후드티. 원주민 청년이랑 같이 있었어요. 그 청년 이모가 과마 강변에서 야영 중이고요.
 
 18. MANECO: Menina e curumim... Eu não vi, que eu tava carregando rasa. Mas a Dona Rosa vê tudo.
-    마네쿠: 여자애랑 쿠루밍이라…… 난 바구니 나르느라 못 봤어. 근데 도나 호자는 다 봐.
+    마네쿠: 여자애랑 쿠루밍이라…… 난 바구니 나르느라 못 봤어요. 근데 도나 호자는 다 봐요.
 
 19. DÉBORA: Quem é Dona Rosa?
     데보라: 도나 호자가 누구예요?
 
 20. MANECO: A erveira. Barraca das garrafadas. Diz que fui eu que mandei, senão ela nem abre a boca.
-    마네쿠: 약초 장수. 약초술 파는 노점. 내가 보냈다고 해. 안 그러면 입도 안 열 거야.
+    마네쿠: 약초 장수요. 약초술 파는 노점. 내가 보냈다고 하세요. 안 그러면 입도 안 열 거예요.
 
 21. DONA ROSA: Banho de cheiro pra amor, pra dinheiro, pra inveja... Qual é o teu?
-    도나 호자: 사랑에 좋은 향기 목욕, 돈에 좋은 거, 시기 막는 거…… 당신은 뭐가 필요해요?
+    도나 호자: 사랑에 좋은 향기 목욕, 돈에 좋은 거, 시기 막는 거…… 어느 걸로 줄까?
 
 22. HENRIQUE: Pra achar gente. A senhora tem?
     엔히키: 사람 찾는 거요. 그런 것도 있어요?
 
-23. DONA ROSA: Tenho pra achar marido. Gente perdida é mais caro, ainda mais se tiver alguém procurando junto.
+23. DONA ROSA: Tenho pra achar marido. Pra gente perdida, é mais caro, ainda mais se tiver alguém procurando junto.
     도나 호자: 남편 찾는 건 있지. 잃어버린 사람은 더 비싸. 특히 같이 찾는 다른 사람이 있으면.
 
 24. HENRIQUE: Quanto?
     엔히키: 얼마요?
 
 25. DONA ROSA: Depende. Quem é a perdida?
-    도나 호자: 사람 나름이지. 잃어버린 게 누군데요?
+    도나 호자: 사람 나름이지. 잃어버린 게 누군데?
 
 26. HENRIQUE: Minha filha. Passou por aqui de madrugada com um rapaz, e eu daria tudo pra saber pra onde foram.
     엔히키: 제 딸이요. 새벽에 청년 하나랑 여기를 지나갔어요. 어디로 갔는지 알 수만 있다면 뭐든 드릴게요.
@@ -113,7 +113,7 @@
 30. DÉBORA: Por que não? A senhora teria ajudado, se fosse outro dia?
     데보라: 왜 안 된다고 하셨어요? 다른 날이었으면 도와주셨을까요?
 
-31. DONA ROSA: Teria. Mas tinha dois homens olhando. De boné. Calados, como se já soubessem onde ela ia.
+31. DONA ROSA: Teria. Mas tinha dois homens olhando. De boné. Calados, como se já soubessem aonde ela ia.
     도나 호자: 도와줬겠지. 근데 남자 둘이 보고 있었어. 모자 쓰고. 말없이. 그 애가 어디로 갈지 이미 아는 것처럼.
 
 32. DÉBORA: Calados como?
@@ -138,7 +138,7 @@
     엔히키: 공짜는 안 돼요. 받으세요.
 
 39. DONA ROSA: Égua, que homem teimoso. Vai, vai logo.
-    도나 호자: 에구아, 고집도 세라. 가요, 얼른 가.
+    도나 호자: 에구아, 고집도 세라. 가, 얼른 가.
 
 40. SEU DICO: Dourada fresquinha, filhote, pescada! Olha o pitiú de primeira!
     세우 지쿠: 싱싱한 도라다, 필료치, 페스카다! 이 비린내 좀 맡아 봐, 일등품이야!
@@ -170,7 +170,7 @@
 49. DÉBORA: Ivan.
     데보라: 이반.
 
-50. SEU DICO: O "Filho de Nazaré" atraca no Porto do Sal. Vai rápido, antes que ele chegue primeiro.
+50. SEU DICO: O "Filho de Nazaré" atraca no Porto do Sal. Vai rápido, antes que ele chegue lá.
     세우 지쿠: "필류 지 나자레"는 포르투 두 사우에 대. 빨리 가. 그놈이 먼저 도착하기 전에.
 
 ### 장면 2 — Porto do Sal, 아사이 배 「Filho de Nazaré」, 오전 6시
@@ -208,7 +208,7 @@
 61. KAUÃ: Esse. Eu nunca esqueço a cara de quem atira em mim, por mais que o tempo passe.
     카우앙: 그거요. 나한테 총 쏜 놈 얼굴은 절대 안 잊어요. 시간이 아무리 지나도.
 
-62. HENRIQUE: Bia, por que o celular desligado? Você nunca desliga, nem quando eu peço.
+62. HENRIQUE: Bia, por que você desligou o celular? Você nunca desliga, nem quando eu peço.
     엔히키: 비아, 휴대폰은 왜 꺼 놨어? 넌 내가 부탁해도 절대 안 끄잖아.
 
 63. BIA: Você me ensinou. "Celular ligado é coleira." Lembra?
@@ -217,7 +217,7 @@
 64. HENRIQUE: Eu disse isso?
     엔히키: 내가 그런 말을 했어?
 
-65. BIA: Quando eu tinha doze anos. Você disse, e eu revirei o olho como se fosse a coisa mais idiota do mundo.
+65. BIA: Quando eu tinha doze anos. Você disse, e eu revirei os olhos como se fosse a coisa mais idiota do mundo.
     비아: 내가 열두 살 때. 아빠가 그 말 했을 때 난 세상에서 제일 바보 같은 소리인 것처럼 눈을 굴렸지.
 
 66. HENRIQUE: E agora?
@@ -248,7 +248,7 @@
     엔히키: 소리 안 지르게 도와줘. 안 셌으면 벌써 여러 번 소리 질렀을 거야.
 
 75. BIA: ... Pai, o Kauã tem as fotos. Os marcos que o grileiro botou no cemitério.
-    비아: …… 아빠, 카우앙한테 사진 있어. 그 땅 투기꾼이 묘지에 박아 놓은 경계 표지들.
+    비아: …… 아빠, 카우앙한테 사진 있어. 그 땅 도둑이 묘지에 박아 놓은 경계 표지들.
 
 76. KAUÃ: Com GPS, data e hora. Minha tia tirou uma por uma, dentro da terra indígena que nunca terminaram de demarcar.
     카우앙: GPS랑 날짜, 시간까지 있어요. 이모가 하나하나 찍었어요. 끝내 경계 확정이 안 된 원주민 보호구역 안에서.
@@ -310,7 +310,7 @@
     비아: 근데 내 목소리야. 내 후드티야. "있었어"라고 말하는 내 말투까지.
 
 95. NANDA: Clonagem de voz, mana. Trinta segundos de áudio já bastam, desde que a pessoa fale natural.
-    난다: 음성 복제야, 언니. 30초짜리 음성이면 충분해. 자연스럽게 말하기만 했다면.
+    난다: 음성 복제야, 얘. 30초짜리 음성이면 충분해. 자연스럽게 말하기만 하면.
 
 96. BIA: "Oi, gente. Eu sou a Bia, de São Paulo." Eu falei isso ontem. Se eu soubesse pra quê...
     비아: "안녕, 여러분. 저는 상파울루에서 온 비아예요." 어제 그 말 했어. 무슨 용도인지 알았더라면……
@@ -357,23 +357,23 @@
 110. HENRIQUE: Vou perguntar pra quem sabe. ... Vitória.
      엔히키: 아는 사람한테 물어보죠. …… 비토리아.
 
-111. VITÓRIA: Henrique! Que horror esse vídeo. Eu tô chocada, de verdade, como se tivessem feito com a minha filha.
-     비토리아: 엔히키! 그 영상 끔찍하더라. 정말 충격받았어. 내 딸한테 그런 것처럼.
+111. VITÓRIA: Henrique! Que horror esse vídeo. Eu tô chocada, de verdade, como se tivessem feito comigo.
+     비토리아: 엔히키! 그 영상 끔찍하더라. 정말 충격받았어. 나한테 그런 것처럼.
 
 112. HENRIQUE: É o teste de câmera da minha filha. Gravado pela sua assessora, no pavilhão que você patrocina.
      엔히키: 그거 내 딸 카메라 테스트야. 당신 보좌관이, 당신이 후원하는 관에서 찍은 거.
 
 113. VITÓRIA: Gente, todo mundo filma a Bia. Ela tem quarenta mil seguidores; qualquer um poderia ter pegado aquilo.
-     비토리아: 얘, 다들 비아를 찍어. 팔로워가 4만이야. 누구라도 그걸 가져갔을 수 있어.
+     비토리아: 아니, 다들 비아를 찍어. 팔로워가 4만이야. 누구라도 그걸 가져갔을 수 있어.
 
 114. HENRIQUE: Quarenta e dois.
      엔히키: 4만 2천.
 
 115. VITÓRIA: ... Viu? Até você sabe o número.
-     비토리아: …… 봐. 당신도 숫자를 알잖아.
+     비토리아: …… 봐. 너도 숫자를 알잖아.
 
 116. HENRIQUE: Você cancelou o painel?
-     엔히키: 패널은 취소했나?
+     엔히키: 패널은 취소했어?
 
 117. VITÓRIA: Às sete. Por segurança. Do jeito que tá a internet, seria irresponsável deixar que ela subisse no palco.
      비토리아: 7시에. 안전 때문에. 인터넷 분위기가 이런데, 그 애를 무대에 올리는 건 무책임한 일이지.
@@ -390,8 +390,8 @@
 121. VITÓRIA: Fala.
      비토리아: 해 봐.
 
-122. HENRIQUE: Quem ganha se o mundo achar que os indígenas têm armas uma semana antes do fim da cúpula?
-     엔히키: 정상회의가 끝나기 일주일 전에 원주민들이 무기를 갖고 있다고 세상이 믿으면 누가 이득을 봐?
+122. HENRIQUE: Quem ganha se o mundo achar que os indígenas têm armas a poucos dias do fim da cúpula?
+     엔히키: 정상회의가 끝나기 며칠 전에 원주민들이 무기를 갖고 있다고 세상이 믿으면 누가 이득을 봐?
 
 123. VITÓRIA: Ninguém ganha com violência. Por isso a gente investe em floresta, com licença ambiental e tudo certinho.
      비토리아: 폭력으로 이득 보는 사람은 없어. 그래서 우린 숲에 투자하는 거야. 환경 허가까지 다 제대로 받아서.
@@ -429,7 +429,7 @@
      비아: 다들 나를 내보냈어. "대표단을 지키기 위해서"래. 사실인지 묻는 사람도 없었어.
 
 134. KAUÃ: Bia... minha tia tá ligando. Ela quer falar contigo.
-     카우앙: 비아…… 이모가 전화했어. 너랑 얘기하고 싶대.
+     카우앙: 비아…… 이모한테서 전화 와. 너랑 얘기하고 싶대.
 
 135. BIA: Eu não tenho coragem. Se ela me odiasse, eu ia entender.
      비아: 나 용기 안 나. 나를 미워하신다 해도 이해할 거야.
