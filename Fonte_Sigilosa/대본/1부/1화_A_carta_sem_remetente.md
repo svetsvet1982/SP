@@ -46,10 +46,10 @@
     지구: 호드리구예요, 제. 근데 지구라고 불러도 돼요. 다들 그렇게 불러요.
 
 011. WESLEY: Licença! Alguém me ajuda com esse monitor? Pesa mais que a minha moto.
-    웨슬리: 실례! 이 모니터 좀 같이 들어 줄 사람? 내 오토바이보다 무거워.
+    웨슬리: 실례! 이 모니터 좀 같이 들어 줄 사람 있어요? 제 오토바이보다 무거워요.
 
 012. ANA CLARA: Deixa comigo, Wesley. Segura desse lado, mano.
-    아나 클라라: 나한테 맡겨, 웨슬리. 그쪽 잡아, 야.
+    아나 클라라: 저한테 맡겨요, 웨슬리. 그쪽 잡아요, 오빠.
 
 013. WESLEY: Cuidado com a escada. O terceiro degrau tá solto.
     웨슬리: 계단 조심해. 세 번째 계단 헐거워.
@@ -94,7 +94,7 @@
     지구: 무슨 단체 게임처럼요? 진심이에요, 치아구?
 
 027. TIAGO: Sério. A gente vai trabalhar junto por muito tempo. Espero.
-    치아구: 진심이에요. 우린 오래 같이 일할 거니까요. 그러길 바라고요.
+    치아구: 진심이야. 우린 오래 같이 일할 거니까. 그러길 바라고.
 
 028. HELENA: Começa você, então. Foi você que chamou todo mundo.
     엘레나: 그럼 너부터 해. 다들 네가 불렀잖아.
@@ -130,16 +130,16 @@
     엘레나: 그러고는 얘가 국장 책상에 사원증을 던졌지. 내가 거기 있었어.
 
 039. WESLEY: Na mesa? Caramba. Isso que é saída.
-    웨슬리: 책상에요? 와. 그게 진짜 퇴장이지.
+    웨슬리: 책상에요? 와. 그게 진짜 퇴장이죠.
 
 040. TIAGO: Não foi bonito, Wesley. Foi caro. Agora eu pago o aluguel sozinho.
-    치아구: 멋있지 않았어요, 웨슬리. 비쌌죠. 이제 월세를 혼자 내니까.
+    치아구: 멋있지 않았어, 웨슬리. 비쌌지. 이제 월세를 혼자 내니까.
 
 041. ANA CLARA: E a reportagem da merenda? Morreu?
     아나 클라라: 그럼 급식 기사는요? 죽었어요?
 
 042. TIAGO: Morreu no jornal. Mas as minhas anotações estão na gaveta.
-    치아구: 신문사에선 죽었죠. 하지만 내 취재 메모는 서랍에 있어요.
+    치아구: 신문사에선 죽었지. 하지만 내 취재 메모는 서랍에 있어.
 
 043. HELENA: Anotação velha sem fonte nova não vale nada, Tiago. Você sabe.
     엘레나: 새 취재원 없는 옛날 메모는 아무 가치 없어, 치아구. 알잖아.
@@ -214,7 +214,7 @@
     베아트리스: 필요하면 스무 번이요. 소송 하나면 작은 매체는 문 닫아요, 치아구.
 
 067. TIAGO: Por falar em fechar... Digo, como estão as contas?
-    치아구: 문 닫는 얘기가 나왔으니 말인데… 지구, 돈 사정은 어때요?
+    치아구: 문 닫는 얘기가 나왔으니 말인데… 지구, 돈 사정은 어때?
 
 068. DIGO: Temos dinheiro pra quatro meses. Cinco, se o Zé continuar dando pastel.
     지구: 넉 달 버틸 돈이 있어요. 제 아저씨가 파스텔 계속 주면 다섯 달.
@@ -223,7 +223,7 @@
     웨슬리: 넉 달? 그다음엔?
 
 070. TIAGO: Depois a gente precisa ter publicado uma coisa que faça barulho.
-    치아구: 그 전에 크게 터지는 기사 하나는 내 놔야죠.
+    치아구: 그 전에 크게 터지는 기사 하나는 내 놔야지.
 
 071. HELENA: Barulho não. Uma coisa verdadeira. O barulho vem depois.
     엘레나: 터지는 거 말고. 진실한 거. 소리는 나중에 따라와.
@@ -244,7 +244,7 @@
     아나 클라라: 시내 월세요. 매주 쫓겨나는 사람들이 있어요.
 
 077. HELENA: Tudo bom. Tudo grande. Mas falta uma coisa em todas.
-    엘레나: 다 좋아요. 다 큰 얘기고. 그런데 전부 하나가 빠졌어요.
+    엘레나: 다 좋아. 다 큰 얘기고. 그런데 전부 하나가 빠졌어.
 
 078. TIAGO: Uma fonte de dentro.
     치아구: 내부 취재원이요.
@@ -256,7 +256,7 @@
     웨슬리: 좋은 사진은 의견이 아니에요, 엘레나 선생님.
 
 081. HELENA: Desculpa, Wesley. Opinião com foto viva, então.
-    엘레나: 미안해요, 웨슬리. 그럼 살아 있는 사진 붙인 의견.
+    엘레나: 미안해, 웨슬리. 그럼 살아 있는 사진 붙인 의견.
 
 082. TIAGO: Um minuto, gente. É a minha filha ligando.
     치아구: 잠깐만요, 여러분. 딸이 전화했네요.
@@ -283,7 +283,7 @@
     아나 클라라: 딸이 화났어요?
 
 090. TIAGO: Filha de quinze anos. É pior que procurador. E a mãe é procuradora.
-    치아구: 열다섯 살 딸이에요. 검사보다 무서워요. 근데 걔 엄마가 검사예요.
+    치아구: 열다섯 살 딸이야. 검사보다 무서워. 근데 걔 엄마가 검사야.
 
 091. BEATRIZ: A doutora Renata? Do Ministério Público Federal?
     베아트리스: 헤나타 검사님이요? 연방검찰청의?
@@ -301,7 +301,7 @@
     지구: 그런데 우린 신문사 자료가 없잖아요?
 
 096. TIAGO: Não. Ficou tudo no servidor do Diário. Só tenho as minhas anotações.
-    치아구: 없죠. 전부 「Diário」 서버에 남았어요. 내 메모만 있어요.
+    치아구: 없지. 전부 「Diário」 서버에 남았어. 내 메모만 있어.
 
 097. BEATRIZ: E nem pode usar os documentos de lá. Seria um problema sério.
     베아트리스: 거기 자료는 쓰면 안 돼요. 심각한 문제가 될 거예요.
@@ -316,7 +316,7 @@
     아나 클라라: 귀여우셔라, 엘레나 선생님. 엄하기만 하신 줄 알았는데.
 
 101. HELENA: Eu sou durona. Isso foi só cansaço. Que horas são?
-    엘레나: 나 엄해요. 방금 건 피곤해서 그래요. 지금 몇 시죠?
+    엘레나: 나 엄해. 방금 건 피곤해서 그래. 지금 몇 시지?
 
 102. DIGO: Quase dez. O Zé já deve estar fechando lá embaixo.
     지구: 거의 열 시요. 제 아저씨 지금쯤 아래층 닫고 있겠네요.
@@ -364,7 +364,7 @@
     웨슬리: 먼저 사진 찍을게요. 봉투, 글씨, 전부 다.
 
 117. TIAGO: Foto boa é foto viva, né? Vai, Wesley.
-    치아구: 좋은 사진은 살아 있는 사진이다, 이거죠? 찍어요, 웨슬리.
+    치아구: 좋은 사진은 살아 있는 사진이다, 이거지? 찍어, 웨슬리.
 
 118. WESLEY: Pronto. Frente, verso e o carimbo... não tem carimbo. Veio na mão.
     웨슬리: 됐어요. 앞면, 뒷면, 그리고 소인은… 소인이 없네. 직접 가져온 거예요.
@@ -391,7 +391,7 @@
     아나 클라라: 식품, 학교, 접시… 다 음식이잖아요. 급식이에요?
 
 126. TIAGO: Venda para a Secretaria Municipal de Educação. É merenda, sim.
-    치아구: 판매처가 시 교육국이에요. 급식 맞아요.
+    치아구: 판매처가 시 교육국이야. 급식 맞아.
 
 127. HELENA: Que coincidência. Justo a pauta que o jornal matou.
     엘레나: 우연도 참. 하필 신문사가 죽인 그 기사네.
@@ -415,7 +415,7 @@
     지구: 근데 여기 구석 좀 봐요. 도장으로 찍은 코드가 있어요. "FZ-0937".
 
 134. TIAGO: Isso não é da prefeitura. Nunca vi esse código.
-    치아구: 이건 시청 코드가 아니에요. 처음 보는 코드예요.
+    치아구: 이건 시청 코드가 아니야. 처음 보는 코드야.
 
 135. DIGO: Vou pesquisar amanhã cedo. Pode ser código interno de alguma empresa.
     지구: 내일 아침에 찾아볼게요. 어느 회사 내부 코드일 수도 있어요.
@@ -424,7 +424,7 @@
     아나 클라라: 봉투 바닥에 종이가 더 있어요, 치아구.
 
 137. TIAGO: É a última nota. Tem alguma coisa escrita à mão atrás.
-    치아구: 마지막 영수증이에요. 뒷면에 손으로 쓴 게 있어요.
+    치아구: 마지막 영수증이야. 뒷면에 손으로 쓴 게 있어.
 
 138. WESLEY: Escrita à mão? Vira pra luz. Deixa eu fotografar.
     웨슬리: 손글씨요? 불빛 쪽으로 돌려 봐요. 찍을게요.
@@ -454,7 +454,7 @@
     치아구: 있어요. 질문 밑에 단어 하나만.
 
 147. WESLEY: Fala logo, chefe. Tô nervoso aqui.
-    웨슬리: 빨리 말해요, 대장. 나 지금 떨려요.
+    웨슬리: 빨리 말해요, 대장. 저 지금 떨려요.
 
 148. ZÉ: Gente, eu vou fechar! Alguém quer mais um pastel?
     제: 얘들아, 나 문 닫는다! 파스텔 하나 더 먹을 사람?

@@ -163,7 +163,7 @@
     마리나: 저 피켓에 뭐라고 쓰여 있어요? 엄마를 뭐라고 부르는 거예요?
 
 050. WESLEY: "Fora, traidora." Três pessoas. Cartaz de gráfica. Bem impresso.
-    웨슬리: 「꺼져라, 배신자.」 세 명. 인쇄소에서 뽑은 피켓. 아주 잘 뽑았네.
+    웨슬리: 「꺼져라, 배신자.」 세 명. 인쇄소에서 뽑은 피켓. 아주 잘 뽑았네요.
 
 051. TIAGO: Cartaz de gráfica às nove da manhã. E a prisão foi às seis.
     치아구: 아침 9시에 인쇄소 피켓이라. 체포는 6시였는데.
@@ -214,7 +214,7 @@
     지구: 게시물 8만 개. 계정 절반이 최근 2주 안에 만들어졌어요.
 
 067. WESLEY: Robô.
-    웨슬리: 봇이네.
+    웨슬리: 봇이네요.
 
 068. DIGO: Muitos. Mesma foto de bandeira, mesmas três frases, mesmo horário. Tô guardando a lista.
     지구: 엄청 많아요. 같은 국기 사진, 같은 세 문장, 같은 시각. 목록 저장해 두고 있어요.
@@ -439,7 +439,7 @@
     마리나: 출석부! 엄마는 종이로 출석 불러요. 자기 손글씨로.
 
 142. WESLEY: Papel de novo. Essa mulher vai ser salva pelo papel.
-    웨슬리: 또 종이네. 이분은 종이가 살리겠다.
+    웨슬리: 또 종이네요. 이분은 종이가 살리겠어요.
 
 143. TIAGO: Digo. Diz de novo, devagar. Pra gente anotar a frase certa.
     치아구: 지구. 다시 말해 봐, 천천히. 정확한 문장으로 적어 두게.

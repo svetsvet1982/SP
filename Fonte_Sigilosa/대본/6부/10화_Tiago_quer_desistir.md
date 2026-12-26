@@ -76,7 +76,7 @@
     치아구: 루미 에이전시가 내일 문을 닫는다고요. 미안하다고요.
 
 021. WESLEY: Chegamos. O Digo veio comigo na garupa. Quase vomitou.
-    웨슬리: 왔어. 지구가 내 뒤에 타고 왔어. 토할 뻔했어.
+    웨슬리: 왔어요. 지구가 제 뒤에 타고 왔어요. 토할 뻔했어요.
 
 022. DIGO: Eu não quase vomitei. Eu calculei a nossa chance de morrer.
     지구: 토할 뻔한 거 아니에요. 우리가 죽을 확률을 계산했을 뿐이에요.
@@ -88,7 +88,7 @@
     치아구: 앉으세요, 베아트리스. 다들 앉아. 짧게 할게.
 
 025. WESLEY: Quando você diz que vai ser curto, nunca é.
-    웨슬리: 너 짧게 한다고 할 때마다 한 번도 짧은 적 없어.
+    웨슬리: 짧게 한다고 할 때마다 한 번도 짧은 적 없잖아요.
 
 026. TIAGO: Hoje é. Eu vou fechar a agência. Amanhã eu tiro o site do ar.
     치아구: 오늘은 짧아. 에이전시 닫을 거야. 내일 사이트 내릴 거야.
@@ -115,7 +115,7 @@
     치아구: 그리고 웨슬리. 수사 종결됐다는 말은 빼고 네 입건 기록을 갖다 붙였지.
 
 034. WESLEY: Cortaram a nota de baixo. No print, parece que eu fui condenado.
-    웨슬리: 아래 메모를 잘라 냈어. 캡처만 보면 내가 유죄 판결 받은 것 같아.
+    웨슬리: 아래 메모를 잘라 냈어요. 캡처만 보면 제가 유죄 판결 받은 것 같아요.
 
 035. TIAGO: Não importa. O print já rodou. Ninguém lê a correção.
     치아구: 상관없어. 캡처는 이미 돌았어. 정정은 아무도 안 읽어.
@@ -139,7 +139,7 @@
     제: 다들 커피. 그리고 치즈 파스텔. 빈속으로는 아무것도 못 닫아요.
 
 042. WESLEY: E a Ana Clara? Ela sabe disso?
-    웨슬리: 아나 클라라는? 걔도 알아?
+    웨슬리: 아나 클라라는요? 걔도 알아요?
 
 043. TIAGO: Ela tá lá dentro, no turno da noite. Sem celular até as duas.
     치아구: 그 안에 있어, 야간 근무. 두 시까지 휴대폰 없어.
@@ -148,7 +148,7 @@
     치아구: 그것도 이유야. 그 애 혼자 그곳에 들어가 있어. 나 때문에.
 
 045. WESLEY: Por sua causa nada. Ela escolheu. Ela sempre escolhe.
-    웨슬리: 너 때문은 무슨. 걔가 고른 거야. 걔는 늘 자기가 골라.
+    웨슬리: 치아구 때문은 무슨요. 걔가 고른 거예요. 걔는 늘 자기가 골라요.
 
 046. DIGO: E quantos apoiadores saíram, Tiago? Você olhou o número?
     지구: 후원자는 몇 명 빠졌어요, 치아구? 숫자 봤어요?
@@ -181,10 +181,10 @@
     치아구: 대가 문제예요. 이 일의 값은 누가 치러요? 내가 아니에요.
 
 056. TIAGO: É a minha filha. É a Helena. São vocês.
-    치아구: 내 딸이에요. 엘레나예요. 당신들이에요.
+    치아구: 내 딸이에요. 엘레나예요. 여러분이에요.
 
 057. WESLEY: Telefone, Tiago. Tá tocando. Brasília.
-    웨슬리: 전화, 치아구. 울린다. 브라질리아.
+    웨슬리: 전화요, 치아구. 울려요. 브라질리아예요.
 
 058. TIAGO: Marcos. Alô.
     치아구: 마르쿠스. 여보세요.
@@ -235,7 +235,7 @@
     치아구: 아무하고도 안 했어. 중환자실 문을 보면서 생각했지.
 
 074. DIGO: Então você tem uma fonte. Uma só. O seu medo.
-    지구: 그럼 출처가 하나네요. 딱 하나. 당신의 두려움.
+    지구: 그럼 출처가 하나네요. 딱 하나. 치아구의 두려움.
 
 075. TIAGO: Não começa, Digo.
     치아구: 시작하지 마, 지구.
@@ -244,7 +244,7 @@
     지구: 할 거예요. 엘레나가 여기 있었으면 뭐라고 했을까요?
 
 077. WESLEY: Ela ia dizer pra você sentar e calar a boca. Com carinho.
-    웨슬리: 앉아서 입 다물라고 했겠지. 다정하게.
+    웨슬리: 앉아서 입 다물라고 했겠죠. 다정하게.
 
 078. DIGO: Ela ia dizer: duas fontes antes de qualquer conclusão.
     지구: 이렇게 말했을 거예요. 어떤 결론이든 내리기 전에 출처 둘.
@@ -268,7 +268,7 @@
     지구: 두 번째 출처는 그 사람들이 원하는 거예요. 숫자를 봐요.
 
 085. DIGO: O vídeo não te derrubou. A gente mostrou que quem postou era robô.
-    지구: 영상은 당신을 못 넘어뜨렸어요. 처음 올린 게 봇이라는 걸 우리가 밝혔잖아요.
+    지구: 영상은 치아구를 못 넘어뜨렸어요. 처음 올린 게 봇이라는 걸 우리가 밝혔잖아요.
 
 086. DIGO: Os robôs não te derrubaram. A gente achou a Pulso.
     지구: 봇들도 못 넘어뜨렸고요. 우리가 풀수를 찾아냈어요.
@@ -280,10 +280,10 @@
     지구: 그리고 사람을 공격하기 시작했어요. 가족, 건강, 과거.
 
 089. WESLEY: Igual na rua. Quando o cara não te alcança, ele ameaça tua mãe.
-    웨슬리: 길거리랑 똑같네. 상대가 널 못 잡으면 네 엄마를 협박하지.
+    웨슬리: 길거리랑 똑같네요. 상대가 못 잡으면 엄마를 협박하죠.
 
 090. DIGO: Exato. O objetivo do dossiê não é provar nada. É te cansar.
-    지구: 바로 그거예요. 신상 파일의 목적은 뭘 증명하는 게 아니에요. 당신을 지치게 하는 거예요.
+    지구: 바로 그거예요. 신상 파일의 목적은 뭘 증명하는 게 아니에요. 치아구를 지치게 하는 거예요.
 
 091. DIGO: Se você fechar amanhã, o dossiê funcionou. Cem por cento.
     지구: 내일 닫으면 그 파일은 성공한 거예요. 백 퍼센트.
@@ -310,10 +310,10 @@
     지구: 제가 아는 누구랑 똑같아요. 지금 문 닫겠다는 누구.
 
 099. WESLEY: E eu? Ninguém perguntou de mim. Eu não vou parar de fotografar.
-    웨슬리: 나는? 아무도 나한테 안 물어보네. 난 사진 안 멈춰.
+    웨슬리: 저는요? 아무도 저한테 안 물어보네요. 전 사진 안 멈춰요.
 
 100. WESLEY: Com agência ou sem agência. Foto boa é foto viva.
-    웨슬리: 에이전시가 있든 없든. 좋은 사진은 살아 있는 사진이야.
+    웨슬리: 에이전시가 있든 없든요. 좋은 사진은 살아 있는 사진이에요.
 
 101. ZÉ: Tiago. Vem cá um minuto. Atrás do balcão. Quero te mostrar uma coisa.
     제: 치아구. 잠깐 이리 와 봐요. 계산대 뒤로. 보여 줄 게 있어요.
@@ -361,7 +361,7 @@
     제: 그러고는 영상 속 남자는 당신처럼 말하지 않는다고 하더라고요.
 
 116. WESLEY: Ela tem razão. Você nunca ia dizer "o senhor". Você diz "cê".
-    웨슬리: 그분 말이 맞아. 넌 절대 「선생님」이라고 안 해. 「너」라고 하지.
+    웨슬리: 그분 말이 맞아요. 치아구는 절대 「선생님」이라고 안 해요. 「너」라고 하죠.
 
 117. TIAGO: Zé... por que o senhor nunca me mostrou isso?
     치아구: 제… 왜 이걸 한 번도 안 보여 줬어요?
@@ -409,7 +409,7 @@
     치아구: 끊었어. 늘 내가 대답하기 전에 끊어.
 
 132. WESLEY: Igual ao pai. E aí? A gente vai precisar de fita pra fechar as caixas?
-    웨슬리: 아빠 닮았네. 그래서? 상자 닫을 테이프 필요해?
+    웨슬리: 아빠 닮았네요. 그래서요? 상자 닫을 테이프 필요해요?
 
 133. TIAGO: Ainda não sei, Wesley. Eu não sei.
     치아구: 아직 모르겠어, 웨슬리. 모르겠어.
@@ -439,7 +439,7 @@
     치아구: 켜 주세요. 오늘만이라도. 내일 보죠.
 
 142. WESLEY: "Agência Lume". Ficou torto desde a mudança. Mas acende.
-    웨슬리: 「루미 에이전시」. 이사 온 뒤로 비뚤어졌어. 그래도 불은 들어오네.
+    웨슬리: 「루미 에이전시」. 이사 온 뒤로 비뚤어졌어요. 그래도 불은 들어오네요.
 
 143. DIGO: Uma e cinquenta. A Ana Clara sai do turno daqui a dez minutos.
     지구: 한 시 오십 분. 아나 클라라가 10분 뒤에 근무 끝나요.
@@ -448,7 +448,7 @@
     치아구: 출입구에서 휴대폰 찾아서 문자 보내. 늘 두 시에.
 
 145. WESLEY: Hoje ela tá adiantada. Olha. Tá vibrando.
-    웨슬리: 오늘은 빠르네. 봐. 진동 온다.
+    웨슬리: 오늘은 빠르네요. 봐요. 진동 와요.
 
 146. TIAGO: É dela. Duas mensagens seguidas.
     치아구: 그 애야. 문자 두 개 연달아.

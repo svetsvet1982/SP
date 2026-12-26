@@ -163,7 +163,7 @@
     베아트리스: 맞아요. 당분간 이르마 할머니는 빼 두죠.
 
 050. WESLEY: E os outros quarenta e dois?
-    웨슬리: 그럼 나머지 마흔두 명은?
+    웨슬리: 그럼 나머지 마흔두 명은요?
 
 051. DIGO: Mais da metade mora em Itaquera. Perto da borracharia.
     지구: 절반 넘게 이타케라에 살아요. 수리점 근처요.

@@ -292,10 +292,10 @@
     지구: 영수증 스무 장 외웠어요. 이름, 도시, 그램. 버스에서 다 적었어요.
 
 093. ANA CLARA: No ônibus? O Rafael não andava de ônibus!
-    아나 클라라: 버스에서요? 하파에우은 버스 안 탄다면서요!
+    아나 클라라: 버스에서요? 하파에우는 버스 안 탄다면서요!
 
 094. DIGO: O Rafael desceu na Faria Lima. Quem pegou o ônibus foi o Digo.
-    지구: 하파에우은 파리아 리마에서 내렸어요. 버스 탄 건 지구고요.
+    지구: 하파에우는 파리아 리마에서 내렸어요. 버스 탄 건 지구고요.
 
 095. TIAGO: Vinte nomes. Dá pra checar. Se esses vendedores existirem, a gente acha.
     치아구: 이름 스무 개. 확인할 수 있어. 판매자들이 진짜 있으면 우리가 찾아.
@@ -304,7 +304,7 @@
     지구: 세 명은 국세청에서 확인했어요. 죽은 사람 CPF예요. 2019년부터.
 
 097. WESLEY: Morto vendendo ouro. Agora eu já vi de tudo.
-    웨슬리: 죽은 사람이 금을 팔아. 별꼴을 다 보네.
+    웨슬리: 죽은 사람이 금을 팔아요. 별꼴을 다 보네요.
 
 098. ZÉ: Igual o meu fornecedor de cachaça. Ninguém sabe onde ele mora.
     제: 내 카샤사 납품업자랑 똑같네. 어디 사는지 아무도 몰라.

@@ -133,7 +133,7 @@
     펠리피: 그럼 커피 더 내릴게요. 긴 하루가 되겠네요?
 
 040. ANA CLARA: Esse menino é bom demais pra ser verdade.
-    아나 클라라: 얘는 너무 착해서 진짜 같지가 않아.
+    아나 클라라: 얘는 너무 착해서 진짜 같지가 않아요.
 
 041. HELENA: O Corvo disse pra não confiar em ninguém novo. Cuidado com o café.
     엘레나: 코르부가 새로 온 사람은 믿지 말랬지. 커피 조심해.
@@ -157,16 +157,16 @@
     지구: 가져오는 데 한 시간, 대조에 한 시간. 두 시간이요.
 
 048. WESLEY: E enquanto isso, a gente faz o quê? Eu e a Ana?
-    웨슬리: 그동안 우린 뭐 해요? 나랑 아나는?
+    웨슬리: 그동안 우린 뭐 해요? 저랑 아나는?
 
 049. TIAGO: Pensem em como fotografar um terminal sem entrar nele.
-    치아구: 안 들어가고 터미널 찍는 방법을 생각해 봐요.
+    치아구: 안 들어가고 터미널 찍는 방법을 생각해 봐.
 
 050. WESLEY: Teleobjetiva. Do outro lado do canal, em Guarujá. Eu conheço lá.
     웨슬리: 망원렌즈요. 운하 건너편 과루자에서. 거기 제가 알아요.
 
 051. ANA CLARA: Você conhece todo lugar que tem moto, mano.
-    아나 클라라: 넌 오토바이 다니는 데는 다 알지, 야.
+    아나 클라라: 오토바이 다니는 데는 다 알죠, 오빠.
 
 052. WESLEY: Guarujá eu conheço desde moleque. Tenho um amigo lá.
     웨슬리: 과루자는 꼬맹이 때부터 알아. 거기 친구도 있고.
@@ -391,7 +391,7 @@
     아나 클라라: 그럼 제가 들어갈게요. 청소부든 안내원이든. 저한테 맡겨요.
 
 126. TIAGO: Ana, lá ninguém fala de cozinha. Fala de frete, guia, porão, conhecimento.
-    치아구: 아나, 거긴 주방 얘기 안 해요. 운임, 신고서, 화물칸, 선하증권 얘기죠.
+    치아구: 아나, 거긴 주방 얘기 안 해. 운임, 신고서, 화물칸, 선하증권 얘기지.
 
 127. ANA CLARA: Eu aprendo. Aprendi a cortar cebola em dois dias.
     아나 클라라: 배우면 돼요. 양파 써는 것도 이틀 만에 배웠어요.
@@ -445,7 +445,7 @@
     지구: 채용 공고예요. 어제 올라왔어요.
 
 144. ANA CLARA: Vaga de quê? Faxineira? Eu falei!
-    아나 클라라: 무슨 자리요? 청소부? 내가 말했잖아요!
+    아나 클라라: 무슨 자리요? 청소부? 제가 말했잖아요!
 
 145. DIGO: Não. Escuta só.
     지구: 아뇨. 들어 봐요.

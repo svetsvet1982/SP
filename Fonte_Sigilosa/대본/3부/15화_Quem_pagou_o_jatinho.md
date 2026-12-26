@@ -73,13 +73,13 @@
     엘레나: 고마워. 지구, 넌 우리랑 같이 내려가.
 
 020. ANA CLARA: Wesley, me leva no Tietê? Pega a Kombi do Zé.
-    아나 클라라: 웨슬리, 치에테까지 태워 줄래? 제 아저씨 콤비 가져가.
+    아나 클라라: 웨슬리, 치에테까지 태워 줄래요? 제 아저씨 콤비 가져가요.
 
 021. WESLEY: Ali, de casaco cinza. Óculos escuros. Perto da plataforma.
     웨슬리: 저기, 회색 코트. 선글라스. 승강장 근처.
 
 022. ANA CLARA: É ela. Dona Sandra! Aqui!
-    아나 클라라: 그 사람이야. 도나 산드라! 여기요!
+    아나 클라라: 그 사람이에요. 도나 산드라! 여기요!
 
 023. SANDRA: Não grita meu nome. E "dona", não. Já te ensinei isso.
     산드라: 내 이름 소리치지 마. 그리고 '도나'는 빼. 가르쳐 줬잖아.
@@ -202,7 +202,7 @@
     지구: 운항사: 「세우 아주우 항공택시」. 본사는 바후에리.
 
 063. TIAGO: Táxi aéreo. Então o Senador pode dizer que alugou.
-    치아구: 항공택시. 그럼 의원은 빌렸다고 할 수 있겠네.
+    치아구: 항공택시. 그럼 의원은 빌렸다고 할 수 있겠네요.
 
 064. BEATRIZ: Pode. Mas aí ele tem que mostrar o recibo. E a declaração no Senado.
     베아트리스: 그렇죠. 근데 그럼 영수증을 보여 줘야 해요. 상원 신고서도요.
@@ -250,10 +250,10 @@
     베아트리스: 웨슬리, 인도에서. 공공장소. 격납고엔 들어가지 마요.
 
 079. WESLEY: Fica tranquila, doutora. Eu sou fotógrafo, não sou atriz.
-    웨슬리: 걱정 마요, 변호사님. 난 사진가지 배우가 아니에요.
+    웨슬리: 걱정 마요, 변호사님. 전 사진가지 배우가 아니에요.
 
 080. ANA CLARA: Ei! Eu ouvi isso.
-    아나 클라라: 야! 다 들었어.
+    아나 클라라: 와! 다 들었어요.
 
 081. SANDRA: Vocês são sempre assim? Brigando e rindo ao mesmo tempo?
     산드라: 여러분은 늘 이래요? 싸우면서 동시에 웃고?
@@ -337,7 +337,7 @@
     엘레나: 코르부는 늘 한 걸음 먼저 와. 아니면 같이 오든가.
 
 108. TIAGO: Lê a carta, Helena. Sua voz é melhor pra isso.
-    치아구: 편지 읽어 줘요, 엘레나. 이런 건 당신 목소리가 나아요.
+    치아구: 편지 읽어 줘요, 엘레나. 이런 건 엘레나 목소리가 나아요.
 
 109. HELENA: "Tiago. A pasta amarela mostra quem recebe. Agora pergunte quem leva."
     엘레나: 「치아구. 노란 폴더는 누가 받는지 보여 줍니다. 이제 누가 실어 나르는지 물으세요.」

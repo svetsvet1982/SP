@@ -48,7 +48,7 @@
     지구: 파라주 강가에 사는 사람들한테요.
 
 011. ANA CLARA: Começou dramático. Gostei.
-    아나 클라라: 시작부터 극적이네. 맘에 들어.
+    아나 클라라: 시작부터 극적이네요. 맘에 들어요.
 
 012. WESLEY: Cheguei. Trouxe as fotos do prédio da Aurora. Em alta.
     웨슬리: 왔어요. 오로라 빌딩 사진 가져왔어요. 고화질로.
@@ -117,7 +117,7 @@
     지구: 면적은 48헥타르. 축구장 예순 개쯤이에요.
 
 034. WESLEY: Parece grande.
-    웨슬리: 커 보이는데요.
+    웨슬리: 커 보이는데.
 
 035. DIGO: Normal pra garimpo pequeno. Com draga, no máximo trinta quilos por ano.
     지구: 소규모 금광으론 보통이에요. 준설기를 돌려도 1년에 최대 30킬로.
@@ -159,7 +159,7 @@
     제: 10억! 난 여기서 파스텔 10센타부 갖고 납품업자랑 싸우는데.
 
 048. WESLEY: E de onde sai tanto ouro, se não sai da PLG?
-    웨슬리: PLG에서 안 나오면 그 많은 금이 어디서 나와요?
+    웨슬리: PLG에서 안 나오면 그 많은 금이 어디서 나와?
 
 049. DIGO: Essa é a segunda parte. Wesley, apaga a luz. Vou projetar o mapa.
     지구: 그게 두 번째 부분이에요. 웨슬리, 불 좀 꺼 줘요. 지도 띄울게요.
@@ -189,7 +189,7 @@
     지구: 지금은 밀크커피 색이에요. 구덩이투성이고요.
 
 058. WESLEY: E essa risca reta no meio do mato? Parece estrada.
-    웨슬리: 숲 한가운데 이 곧은 줄은요? 길 같은데.
+    웨슬리: 숲 한가운데 이 곧은 줄은? 길 같은데.
 
 059. DIGO: Não é estrada. É pista de pouso. Oitocentos metros. Não existe em nenhum registro.
     지구: 길이 아니에요. 활주로예요. 800미터. 어떤 기록에도 없어요.
@@ -225,7 +225,7 @@
     웨슬리: 그리고 너무 싼 휘발유는 늘 섞은 거예요. 오토바이 기사는 다 알아요.
 
 070. ANA CLARA: Batizada?
-    아나 클라라: 섞었다고?
+    아나 클라라: 섞었다고요?
 
 071. WESLEY: Misturada. Com solvente, com água. O motor engasga e morre na subida.
     웨슬리: 섞었다고. 용제나 물로. 엔진이 콜록대다가 오르막에서 꺼져.
@@ -339,13 +339,13 @@
     지구: PLG 317에 판매자가 312명이에요. 48헥타르짜리 금광에.
 
 108. ANA CLARA: Trezentas pessoas num quadradinho? Nem no metrô da Sé.
-    아나 클라라: 그 조그만 데 300명이요? 세(Sé)역 지하철도 그렇진 않겠다.
+    아나 클라라: 그 조그만 데 300명이요? 세(Sé)역 지하철도 그렇진 않겠어요.
 
 109. DIGO: E todos venderam pra mesma DTVM. Sempre no mesmo dia da semana. Quarta-feira.
     지구: 다들 같은 DTVM에 팔았어요. 늘 같은 요일에. 수요일.
 
 110. WESLEY: Será que o jatinho ia pro Pará nas quartas?
-    웨슬리: 혹시 전용기가 수요일마다 파라에 간 거 아닐까요?
+    웨슬리: 혹시 전용기가 수요일마다 파라에 간 거 아닐까?
 
 111. DIGO: Assim que eu tiver o histórico de voos do PR-AUR, eu te falo.
     지구: PR-AUR 비행 기록 손에 넣는 대로 말해 줄게요.

@@ -61,10 +61,10 @@
     웨슬리: 나한테 맡겨. 앗, 그거 네 대사지, 아나?
 
 016. ANA CLARA: Hoje eu te empresto, mano.
-    아나 클라라: 오늘은 빌려줄게.
+    아나 클라라: 오늘은 빌려줄게요.
 
 017. WESLEY: Dez anos de moto em São Paulo. E eu tenho carteira de caminhão.
-    웨슬리: 상파울루에서 오토바이만 십 년이야. 트럭 면허도 있고.
+    웨슬리: 상파울루에서 오토바이만 십 년이에요. 트럭 면허도 있고요.
 
 018. BEATRIZ: Antes de tudo: lembram das três regras? Wesley, repete pra mim.
     베아트리스: 무엇보다 먼저, 세 가지 규칙 기억하죠? 웨슬리, 다시 말해 봐요.
@@ -442,7 +442,7 @@
     베아트리스: 이게 보도 가능하냐고요? 거의요. 창고 주인이 누군지 알아야 해요.
 
 143. WESLEY: Por isso eu filmei o portão. Digo, vai pro final. Último minuto.
-    웨슬리: 그래서 정문을 찍은 거야. 지구, 끝으로 가 봐. 마지막 1분.
+    웨슬리: 그래서 정문을 찍은 거예요. 지구, 끝으로 가 봐. 마지막 1분.
 
 144. DIGO: Tá. Caminhão saindo... portão abrindo... tem uma placa lá em cima.
     지구: 네. 트럭 나가고… 문 열리고… 위에 간판이 있어요.

@@ -37,7 +37,7 @@
     제: 옆에 자리도 비워 뒀어요. 다음 기사 자리. 그다음 기사 자리도.
 
 008. WESLEY: E a minha foto do prato? Também tá aí?
-    웨슬리: 내 급식판 사진은요? 그것도 있어요?
+    웨슬리: 제 급식판 사진은요? 그것도 있어요?
 
 009. ZÉ: Embaixo do título. Bem grande. O prato do menino com frango.
     제: 제목 밑에요. 아주 크게. 닭고기 담긴 꼬마 식판.
@@ -52,7 +52,7 @@
     지구: 조회수 삼백만. 새 월정액 후원자 팔천 명.
 
 013. TIAGO: Oito mil? Isso paga o aluguel?
-    치아구: 팔천 명? 그걸로 월세 내요?
+    치아구: 팔천 명? 그걸로 월세 내?
 
 014. DIGO: Paga o aluguel, os salários e até o pastel do Zé.
     지구: 월세, 월급, 제의 파스텔값까지 내요.
@@ -124,7 +124,7 @@
     웨슬리: 맞는 말씀이야. 너 또 다른 주방에 들어갈걸, 아나. 내기해도 돼.
 
 037. ANA CLARA: Deixa comigo. Mas só se tiver pastel.
-    아나 클라라: 나한테 맡겨. 대신 파스텔 있는 데만.
+    아나 클라라: 저한테 맡겨요. 대신 파스텔 있는 데만요.
 
 038. ZÉ: E não esquece quem foi seu melhor chefe, hein, Clarice?
     제: 누가 네 최고의 사장님이었는지 잊지 마라, 응, 클라리시?
@@ -193,7 +193,7 @@
     웨슬리: 차에서 카메라 가져올게요. 팀 전체 사진 찍고 싶어요.
 
 060. TIAGO: Leva a chave do meu carro. A câmera ficou no banco de trás.
-    치아구: 내 차 열쇠 가져가요. 카메라 뒷좌석에 있어요.
+    치아구: 내 차 열쇠 가져가. 카메라 뒷좌석에 있어.
 
 061. ZÉ: Dona Irma, a senhora prefere pastel de carne ou de palmito?
     제: 도나 이르마, 고기 파스텔이 좋으세요, 팔미토 파스텔이 좋으세요?
@@ -205,7 +205,7 @@
     베아트리스: 치아구, 일 얘기 딱 1분만 해도 돼요?
 
 064. TIAGO: Você nunca para, né, Beatriz?
-    치아구: 당신은 절대 안 쉬죠, 베아트리스?
+    치아구: 베아트리스는 절대 안 쉬죠?
 
 065. BEATRIZ: Nunca. O Daniel pediu cópia da decisão da juíza. Isso é estranho.
     베아트리스: 절대요. 다니에우가 판사 결정문 사본을 요청했어요. 이상해요.
@@ -220,19 +220,19 @@
     웨슬리: 치아구! 밖으로 나와 봐요! 빨리!
 
 069. TIAGO: Que foi? Alguém bateu no carro?
-    치아구: 왜요? 누가 차를 박았어요?
+    치아구: 왜? 누가 차를 박았어?
 
 070. WESLEY: Pior. Os quatro pneus. Cortados. Com faca.
     웨슬리: 더 나빠요. 타이어 네 개. 찢겼어요. 칼로.
 
 071. ANA CLARA: O quê?! Os quatro?
-    아나 클라라: 뭐?! 네 개 다?
+    아나 클라라: 뭐요?! 네 개 다요?
 
 072. WESLEY: Os quatro. Corte limpo, do lado. Isso não foi criança brincando.
     웨슬리: 네 개 다. 옆면을 깔끔하게. 애들 장난이 아니에요.
 
 073. TIAGO: Deixa eu ver... Caramba. Tá tudo no chão.
-    치아구: 좀 봐요… 세상에. 다 주저앉았네.
+    치아구: 좀 보자… 세상에. 다 주저앉았네.
 
 074. HELENA: Ninguém toca em nada. Wesley, fotografa tudo.
     엘레나: 아무것도 만지지 마. 웨슬리, 전부 찍어.
@@ -241,7 +241,7 @@
     웨슬리: 벌써 찍고 있어요. 그리고 앞유리에 쪽지가 있어요.
 
 076. TIAGO: Um papel? Lê.
-    치아구: 쪽지요? 읽어 봐요.
+    치아구: 쪽지? 읽어 봐.
 
 077. WESLEY: Só uma frase, escrita à mão: "Quem paga a conta agora?"
     웨슬리: 손글씨로 딱 한 줄이요. 「이제 누가 대가를 치르지?」
@@ -250,7 +250,7 @@
     아나 클라라: 치아구 말버릇을 썼어요. 역겨워.
 
 079. TIAGO: Pelo menos eles leram a matéria.
-    치아구: 적어도 기사는 읽었다는 거네요.
+    치아구: 적어도 기사는 읽었다는 거네.
 
 080. HELENA: Não é hora de piada, Tiago.
     엘레나: 농담할 때가 아니야, 치아구.
@@ -280,7 +280,7 @@
     웨슬리: 순식간이었어요. 한 시간 전엔 차가 멀쩡했어요. 제가 지나갔거든요.
 
 089. TIAGO: Igual à noite do fechamento. Rápido e sem testemunha.
-    치아구: 마감하던 밤이랑 똑같네요. 순식간에, 목격자 없이.
+    치아구: 마감하던 밤이랑 똑같네. 순식간에, 목격자 없이.
 
 090. HELENA: Primeiro o cabo da internet. Agora os pneus. Isso tem método.
     엘레나: 처음엔 인터넷 케이블. 이번엔 타이어. 수법이 있어.

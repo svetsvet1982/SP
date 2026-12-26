@@ -19,7 +19,7 @@
     치아구: 아나는 여섯 시에 나갔어. 쪽지도 없고. 문자 답도 없어.
 
 002. WESLEY: Ela volta. A Ana sempre volta gritando. Quando não grita, aí eu me preocupo.
-    웨슬리: 돌아올 거야. 아나는 늘 소리 지르면서 돌아와. 소리를 안 지르면 그때 걱정하는 거지.
+    웨슬리: 돌아올 거예요. 아나는 늘 소리 지르면서 돌아와요. 소리를 안 지르면 그때 걱정하는 거죠.
 
 003. DIGO: Ela tem razão em metade, Tiago. Você sabe disso.
     지구: 아나 말도 반은 맞아요, 치아구. 알잖아요.
@@ -58,7 +58,7 @@
     치아구: 규칙. 아무도 마르쿠스한테 말하지 마. 아무도 그 애 겁주지 마.
 
 015. WESLEY: E se o garoto já estiver assustado?
-    웨슬리: 그 애가 이미 겁먹은 상태면?
+    웨슬리: 그 애가 이미 겁먹은 상태면요?
 
 016. TIAGO: Então trata ele como fonte. Vítima até prova em contrário.
     치아구: 그럼 취재원으로 대해. 반대 증거가 나올 때까진 피해자야.
@@ -67,7 +67,7 @@
     지구: 그 애 독촉장 주소가 옛날 고지서에 있어요. 앙코라 채권추심. 타구아칭가 노르치.
 
 018. WESLEY: Eu vou na frente. De moto. Motoboy entra em qualquer lugar.
-    웨슬리: 내가 먼저 갈게. 오토바이로. 배달 기사는 어디든 들어가.
+    웨슬리: 제가 먼저 갈게요. 오토바이로요. 배달 기사는 어디든 들어가요.
 
 019. DIGO: E eu fico no carro, com o laptop e o fone no seu ouvido.
     지구: 전 노트북 들고 차에 있을게요. 형 귀에 이어폰 꽂고.
@@ -316,13 +316,13 @@
     가브리에우: 복사해도 돼요. 그 지도는 이미 매일 밤 꿈에 나와요.
 
 101. DIGO: PDF de quatro páginas. Mapa de satélite, pontinhos com horário. Não é print.
-    지구: 네 쪽짜리 PDF. 위성 지도에 시간 찍힌 점들. 캡처가 아니야.
+    지구: 네 쪽짜리 PDF. 위성 지도에 시간 찍힌 점들. 캡처가 아니에요.
 
 102. WESLEY: É o quê, então?
     웨슬리: 그럼 뭔데?
 
 103. DIGO: Relatório gerado por software. Vamos ver os metadados. Quem criou, com quê.
-    지구: 소프트웨어로 만든 보고서야. 메타데이터 보자. 누가, 뭘로 만들었는지.
+    지구: 소프트웨어로 만든 보고서예요. 메타데이터 볼게요. 누가, 뭘로 만들었는지.
 
 104. GABRIEL: Dá pra saber isso?
     가브리에우: 그런 것도 알 수 있어요?
@@ -337,7 +337,7 @@
     웨슬리: 파롤.
 
 108. DIGO: O anexo do contrato da Sentinela. Na operação de Santos. "Análise de informações."
-    지구: 센티넬라 계약서 부속서에 있던 거. 산투스 작전 때. 「정보 분석」.
+    지구: 센티넬라 계약서 부속서에 있던 거요. 산투스 작전 때. 「정보 분석」.
 
 109. WESLEY: A operação que matou o Tico. O Farol tava lá. Iluminando quem?
     웨슬리: 치쿠를 죽인 그 작전. 파롤이 거기 있었지. 누굴 비추면서?
@@ -427,7 +427,7 @@
     가브리에우: 그런 것 같아요. 아빠가 그랬어요. 「경정이 추심을 막아 줄 거다」.
 
 138. WESLEY: Tiago, você ouviu? O número do escritório. O do Digo.
-    웨슬리: 치아구, 들었어? 그 사무실 번호. 지구가 찾은 거.
+    웨슬리: 치아구, 들었어요? 그 사무실 번호. 지구가 찾은 거요.
 
 139. TIAGO: Ouvi. Ninguém faz nada hoje. Traz o garoto pra um lugar seguro, se ele quiser.
     치아구: 들었어. 오늘은 아무도 아무것도 하지 마. 그 애가 원하면 안전한 데로 데려와.

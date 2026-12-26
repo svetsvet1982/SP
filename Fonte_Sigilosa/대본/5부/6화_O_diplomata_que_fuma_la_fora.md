@@ -109,7 +109,7 @@
     니코: 아무도 안 읽었다는 뜻이죠. 결정은 이미 내려져 있었고요.
 
 032. WESLEY: Tradução simultânea. Gostei desse cara.
-    웨슬리: 동시통역이네. 이 사람 맘에 든다.
+    웨슬리: 동시통역이네요. 이 사람 맘에 들어요.
 
 033. TIAGO: E a Altamar reclamou?
     치아구: 알타마르는 항의했어요?
@@ -151,7 +151,7 @@
     니코: 그래서 3등 서기관을 보냈어요. 3등 서기관은 아무도 안 찍거든요.
 
 046. WESLEY: Errado. Eu acabei de fotografar.
-    웨슬리: 틀렸어요. 나 방금 찍었는데.
+    웨슬리: 틀렸어요. 저 방금 찍었는데요.
 
 047. TIAGO: Nico, quem ganhou a chamada? A Nordvik?
     치아구: 니코, 공모는 누가 이겼어요? 노르드비크?
@@ -373,7 +373,7 @@
     니코: 이름은 당신이 말했어요. 전 담배만 피운다니까요, 기억하죠?
 
 120. WESLEY: Tiago, o Marcos chegou no carro. Tá perguntando de você.
-    웨슬리: 치아구, 마르쿠스가 차에 왔어요. 당신 찾아요.
+    웨슬리: 치아구, 마르쿠스가 차에 왔어요. 치아구 찾아요.
 
 121. TIAGO: Nico, você ainda tem esse parecer? Uma cópia?
     치아구: 니코, 그 의견서 아직 있어요? 사본이라도?

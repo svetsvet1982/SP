@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 13화 · 서사 기능: 클라이맥스 〔절정〕
-> - 배경: 아자 노르치(SQN) 임시 숙소(12화 다음 날 밤 9시, 도나 시다와 딸 루아나의 통화 — 귀향을 미루고 숙소에 머묾) → 하원 별관(Anexo) 17호 의원실(밤 10시 40분) → 별관 지하 파쇄기실 · 주차장 3번 출구(밤 11시) → 국회 본회의장 기자석(자정, 국회 합동회의) / 숙소(스캔·송출) / 상파울루 사무실(펠리피, 화상)
+> - 배경: 아자 노르치(SQN) 임시 숙소(12화 사흘 뒤 월요일 밤 9시, 도나 시다와 딸 루아나의 통화 — 귀향을 미루고 숙소에 머묾) → 하원 별관(Anexo) 17호 의원실(밤 10시 40분) → 별관 지하 파쇄기실 · 주차장 3번 출구(밤 11시) → 국회 본회의장 기자석(자정, 국회 합동회의) / 숙소(스캔·송출) / 상파울루 사무실(펠리피, 화상)
 > - 등장인물: DONA CIDA, BEATRIZ, TIAGO, HELENA, MARCOS, DIGO, ANA CLARA, FELIPE(화상), WESLEY, SANDRA, BARRETO, RAIMUNDO(별관 청소 노동자), RONALDO(별관 검문 경비원), JOEL, VALADARES, TEODORO(회의 주재 의장, 상원의원), RAQUEL(야당 하원의원 하켈 안드라지)
 > - 반영 현안: 의원 예산 'Emendas Pix'(transferências especiais)의 추적 의무를 없애는 심야 법안 「PLN 14」 — 대법원 투명성 명령을 입법으로 무력화하려는 시도 · 증거 파쇄 지시와 원본 보존(검찰 제출) · 반론권(발라다리스 측 "국가안보 정보 유출" 협박을 따옴표로 그대로 게재)
 > - 난이도: B1+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
@@ -193,7 +193,7 @@
     엘레나: 웨슬리, 너는 별관 주차장 3번 출구로 가. 오토바이로.
 
 060. WESLEY: Já tô de capacete. Moto alugada, tanque cheio. No Eixão ninguém me alcança.
-    웨슬리: 벌써 헬멧 썼어요. 렌트한 오토바이, 기름 가득. 에이성에선 아무도 날 못 따라와요.
+    웨슬리: 벌써 헬멧 썼어요. 렌트한 오토바이, 기름 가득. 에이성에선 아무도 절 못 따라와요.
 
 061. SANDRA: Carla, são dez e quarenta. A pasta amarela já foi pra fragmentadora?
     산드라: 카를라, 10시 40분이야. 노란 폴더 파쇄기에 넣었어?
@@ -244,13 +244,13 @@
     아나 클라라: 10분입니다, 의원님. 맡겨 주세요.
 
 077. ANA CLARA: Wesley, tá me ouvindo? Fone ligado. Tô no elevador.
-    아나 클라라: 웨슬리, 들려? 이어폰 켰어. 엘리베이터야.
+    아나 클라라: 웨슬리, 들려요? 이어폰 켰어요. 엘리베이터예요.
 
 078. WESLEY: Ouvindo. Tô na rua de trás do Anexo. Motor ligado.
     웨슬리: 들려. 별관 뒷길이야. 시동 걸어 놨어.
 
 079. ANA CLARA: Desci no subsolo. A pasta tá na bolsa. Na máquina vai papel em branco.
-    아나 클라라: 지하에 왔어. 폴더는 가방 안. 기계엔 빈 종이 넣을 거야.
+    아나 클라라: 지하에 왔어요. 폴더는 가방 안. 기계엔 빈 종이 넣을 거예요.
 
 080. RAIMUNDO: Boa noite, moça. Picotando papel a essa hora? Noite de votação, né?
     하이문두: 안녕하세요, 아가씨. 이 시간에 파쇄해요? 표결하는 밤이라 그렇죠?
@@ -262,7 +262,7 @@
     하이문두: 빈 종이네? 흠. 여긴 종이가 사람보다 비싸지. 난 아무것도 못 봤어요.
 
 083. ANA CLARA: Obrigada. Wesley, tô indo pra garagem. Saída três. Tem fila na revista.
-    아나 클라라: 고마워요. 웨슬리, 주차장으로 가. 3번 출구. 검사 줄이 있어.
+    아나 클라라: 고마워요. 웨슬리, 주차장으로 가요. 3번 출구. 검사 줄이 있어요.
 
 084. RONALDO: Boa noite. Crachá e bolsa na esteira, por favor. Ordem da segurança hoje.
     호나우두: 안녕하세요. 출입증이랑 가방 벨트에 올려 주세요. 오늘 경비 지시입니다.
@@ -307,7 +307,7 @@
     웨슬리: 보인다! 가로등 옆이야. 타, 카를라 누니스.
 
 098. ANA CLARA: A Carla Nunes acabou de pedir demissão. Acelera, Wesley.
-    아나 클라라: 카를라 누니스는 방금 사표 냈어. 밟아, 웨슬리.
+    아나 클라라: 카를라 누니스는 방금 사표 냈어요. 밟아요, 웨슬리.
 
 099. WESLEY: Helena, tô com ela. E com a pasta. Vinte minutos até a Asa Norte.
     웨슬리: 엘레나, 데리고 있어요. 폴더도요. 아자 노르치까지 20분.

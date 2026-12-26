@@ -37,19 +37,19 @@
     아나 클라라: 엄마가 새벽 여섯 시에 문자 보냈어요. 울면서요.
 
 008. WESLEY: Minha foto da cozinha tá na capa de três sites.
-    웨슬리: 내 주방 사진이 사이트 세 곳 메인에 걸렸어요.
+    웨슬리: 제 주방 사진이 사이트 세 곳 메인에 걸렸어요.
 
 009. WESLEY: Com crédito, pelo menos. "Foto: Wesley Santos, Agência Lume."
-    웨슬리: 최소한 크레디트는 달았네. 「사진: 웨슬리 산투스, 루미 에이전시.」
+    웨슬리: 최소한 크레디트는 달았네요. 「사진: 웨슬리 산투스, 루미 에이전시.」
 
 010. TIAGO: E o Diário Paulista?
-    치아구: 「Diário Paulista」는요?
+    치아구: 「Diário Paulista」는?
 
 011. DIGO: Publicou também. "Segundo a Agência Lume..." Citaram a gente.
     지구: 거기도 냈어요. 「루미 에이전시에 따르면…」 우릴 인용했어요.
 
 012. TIAGO: O jornal que matou essa matéria agora cita a gente. Que ironia.
-    치아구: 이 기사를 죽인 신문이 이제 우릴 인용하네요. 아이러니하네.
+    치아구: 이 기사를 죽인 신문이 이제 우릴 인용하네. 아이러니하네.
 
 013. HELENA: Não comemora ainda. A repercussão é a parte mais perigosa.
     엘레나: 아직 축하하지 마. 파장이 제일 위험한 단계야.
@@ -82,7 +82,7 @@
     웨슬리: 켰어요. 시작해요.
 
 023. TIAGO: É o secretário de Educação. Tá suando.
-    치아구: 교육국장이네. 땀 흘리고 있어요.
+    치아구: 교육국장이네. 땀 흘리고 있네.
 
 024. DIGO: Ele vai ler uma nota. Eu leio junto pra vocês.
     지구: 성명서 읽을 건가 봐요. 제가 같이 읽어 드릴게요.
@@ -94,7 +94,7 @@
     아나 클라라: 직무정지! 수입차 타던 그 남자!
 
 027. TIAGO: Afastado não é preso. Mas é um começo.
-    치아구: 직무정지는 구속이 아니에요. 그래도 시작은 시작이죠.
+    치아구: 직무정지는 구속이 아니야. 그래도 시작은 시작이지.
 
 028. BEATRIZ: E é a palavra certa. Afastado. Não "demitido", não "preso". Cuidado no texto.
     베아트리스: 그 단어가 정확해요. 직무정지. 「해고」도 「구속」도 아니에요. 기사에 조심해서 써요.
@@ -121,7 +121,7 @@
     헤젠지: 그 에이전시라는 데는 생긴 지 일주일 됐어요. 그 사람들 돈은 누가 댑니까?
 
 036. TIAGO: Olha só. Agora ele também quer saber quem paga a conta.
-    치아구: 이것 봐요. 이젠 저 사람도 누가 돈 내는지 궁금하대.
+    치아구: 이것 봐. 이젠 저 사람도 누가 돈 내는지 궁금하대.
 
 037. HELENA: Não ri, Tiago. Ele tá virando o jogo contra a gente.
     엘레나: 웃지 마, 치아구. 판을 우리 쪽으로 뒤집으려는 거야.
@@ -132,8 +132,8 @@
 039. BEATRIZ: Pode processar. Calúnia é mentira. A gente publicou documentos.
     베아트리스: 고소하라죠. 무고는 거짓말을 해야 성립해요. 우린 문서를 공개했고요.
 
-040. BEATRIZ: E publicamos a resposta dele também. Ele não pode dizer que não foi ouvido.
-    베아트리스: 그 사람 반론도 실었어요. 자기 입장을 안 들어 줬다고는 못 해요.
+040. BEATRIZ: E pedimos a resposta dele antes. Ele não pode dizer que não foi ouvido.
+    베아트리스: 그 사람 반론도 미리 요청했어요. 자기 입장을 안 들어 줬다고는 못 해요.
 
 041. HELENA: Então coloca essa entrevista na matéria. Palavra por palavra.
     엘레나: 그럼 그 기자회견도 기사에 넣어. 한 마디도 빼지 말고.
@@ -151,7 +151,7 @@
     웨슬리: 이제 어떡해요? 우리도 반박해요?
 
 046. TIAGO: Não. A gente não briga na televisão. A gente continua apurando.
-    치아구: 아니요. 텔레비전에서 싸우진 않아요. 계속 취재하는 거죠.
+    치아구: 아니. 텔레비전에서 싸우진 않아. 계속 취재하는 거지.
 
 047. ANA CLARA: Mas é tão injusto! Ele falou dos aposentados como se fossem nada.
     아나 클라라: 그래도 너무 억울해요! 연금 받는 분들을 아무것도 아닌 것처럼 말했잖아요.
@@ -169,7 +169,7 @@
     지구: 치아구, 이메일 봐요. NutriMais가 입장문 보냈어요.
 
 052. TIAGO: Lê aí.
-    치아구: 읽어 봐요.
+    치아구: 읽어 봐.
 
 053. DIGO: "A empresa vai colaborar com as autoridades." Só isso. Uma frase.
     지구: 「회사는 당국에 협조할 것이다.」 그게 다예요. 한 문장.
@@ -397,13 +397,13 @@
     웨슬리: 아나, 너 우냐?
 
 128. ANA CLARA: Não, mano. É a cebola da salada.
-    아나 클라라: 아니거든. 샐러드 양파 때문이야.
+    아나 클라라: 아니거든요. 샐러드 양파 때문이에요.
 
 129. WESLEY: Essa salada não tem cebola, mano.
     웨슬리: 그 샐러드에 양파 없거든.
 
 130. ANA CLARA: Cala a boca e tira a foto, Wesley.
-    아나 클라라: 입 다물고 사진이나 찍어, 웨슬리.
+    아나 클라라: 입 다물고 사진이나 찍어요, 웨슬리.
 
 131. TIAGO: Nove da noite. Helena, vai pra casa. Você não dorme há dois dias.
     치아구: 밤 아홉 시예요. 엘레나, 집에 가세요. 이틀째 못 주무셨잖아요.

@@ -19,25 +19,25 @@
     웨슬리: 4시 45분. 오자스쿠는 아직 자고 있네.
 
 002. ANA CLARA: Eu não dormi nada. Ensaiei a Clarice a noite inteira.
-    아나 클라라: 나 한숨도 못 잤어. 밤새 클라리시 연습했어.
+    아나 클라라: 저 한숨도 못 잤어요. 밤새 클라리시 연습했어요.
 
 003. WESLEY: Repete a palavra de código.
     웨슬리: 암호 다시 말해 봐.
 
 004. ANA CLARA: "Vou comprar pão." E você vem me buscar na hora.
-    아나 클라라: "빵 사러 갈게." 그럼 너는 바로 데리러 오는 거고.
+    아나 클라라: "빵 사러 갈게." 그럼 오빠는 바로 데리러 오는 거고요.
 
 005. WESLEY: Eu fico no posto de gasolina da esquina. Até a uma da tarde.
     웨슬리: 모퉁이 주유소에 있을게. 오후 한 시까지.
 
 006. ANA CLARA: E as três regras: não participar, interesse público, saída.
-    아나 클라라: 그리고 규칙 세 개. 가담 금지, 공익, 출구.
+    아나 클라라: 그리고 규칙 세 개요. 가담 금지, 공익, 출구.
 
 007. WESLEY: Beleza. Agora tira o "Deixa comigo" da cara. Cara de Clarice.
     웨슬리: 좋아. 이제 얼굴에서 "맡겨" 표정 지워. 클라리시 얼굴로.
 
 008. ANA CLARA: Assim? Olho baixo, ombro pra frente.
-    아나 클라라: 이렇게? 눈 내리깔고, 어깨 움츠리고.
+    아나 클라라: 이렇게요? 눈 내리깔고, 어깨 움츠리고.
 
 009. WESLEY: Caramba. Parece outra pessoa. Vai lá.
     웨슬리: 와. 딴 사람 같아. 가 봐.
@@ -397,13 +397,13 @@
     도나 그라사: 아홉 시. 쉬는 시간. 가서 폰 봐, 얼른.
 
 128. ANA CLARA: Wesley, tô no armário. Tô bem. Hoje não precisa de pão.
-    아나 클라라: 웨슬리, 나 사물함 앞이야. 괜찮아. 오늘 빵은 필요 없어.
+    아나 클라라: 웨슬리, 저 사물함 앞이에요. 괜찮아요. 오늘 빵은 필요 없어요.
 
 129. WESLEY: Recebido. Tô no posto. Algum número?
     웨슬리: 받았어. 주유소에 있어. 숫자 건진 거 있어?
 
 130. ANA CLARA: Cento e vinte no papel, trinta na panela. Carne. Anota, mano.
-    아나 클라라: 서류에 120, 솥에 30. 고기. 적어 둬.
+    아나 클라라: 서류에 120, 솥에 30. 고기. 적어 둬요.
 
 131. DONA GRAÇA: Uma hora. Acabou o turno, Clarice. Sobreviveu.
     도나 그라사: 한 시. 근무 끝났어, 클라리시. 살아남았네.

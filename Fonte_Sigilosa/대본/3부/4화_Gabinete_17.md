@@ -121,10 +121,10 @@
     웨슬리: 그럴 줄 알았어. 마르쿠스 말 끝나기도 전에.
 
 036. ANA CLARA: Mano, eu fui cozinheira na NutriMais. Assessora é promoção.
-    아나 클라라: 야, 나 NutriMais에서 주방 보조도 했어. 보좌관이면 승진이지.
+    아나 클라라: 와, 저 NutriMais에서 주방 보조도 했어요. 보좌관이면 승진이죠.
 
 037. TIAGO: Lá era cozinha, Ana. Aqui é o coração do poder.
-    치아구: 거긴 주방이었잖아요, 아나. 여긴 권력의 심장이에요.
+    치아구: 거긴 주방이었잖아, 아나. 여긴 권력의 심장이야.
 
 038. ANA CLARA: Coração tem gaveta também. E eu sei abrir gaveta.
     아나 클라라: 심장에도 서랍은 있어요. 그리고 전 서랍 여는 법을 알죠.
@@ -232,7 +232,7 @@
     마르쿠스: 하원 15년 차. 규칙이 곧 그 사람이야. 실수도 다 잡아내고.
 
 073. TIAGO: Então vamos ensaiar. Marcos, você faz a Sandra.
-    치아구: 그럼 연습해 봐요. 마르쿠스, 산드라 역 해 주세요.
+    치아구: 그럼 연습해 보죠. 마르쿠스, 산드라 역 해 주세요.
 
 074. MARCOS: Com prazer. Senta aí, Carla. Boa tarde. A senhora é de onde?
     마르쿠스: 기꺼이. 앉아, 카를라. 안녕하세요. 어디 출신이시죠?
@@ -427,7 +427,7 @@
     지구: 저도요. 숫자는 거짓말 안 해요. 근데 누가 숫자를 지우고 있잖아요.
 
 138. TIAGO: Ana, a decisão é sua. Você é quem vai entrar.
-    치아구: 아나, 결정은 아나 몫이에요. 들어가는 사람은 아나니까.
+    치아구: 아나, 결정은 아나 몫이야. 들어가는 사람은 아나니까.
 
 139. ANA CLARA: Marcos, você acha mesmo que daqui a três meses tá tudo igual?
     아나 클라라: 마르쿠스, 정말 세 달 뒤에도 다 그대로일 거라고 생각해요?
@@ -445,7 +445,7 @@
     아나 클라라: 제가 「두통」이라고 하면 치아구가 바로 데리러 와요.
 
 144. TIAGO: Eu fico no estacionamento do Anexo. O dia inteiro, se precisar.
-    치아구: 별관 주차장에 있을게요. 필요하면 하루 종일.
+    치아구: 별관 주차장에 있을게. 필요하면 하루 종일.
 
 145. MARCOS: Vocês são teimosos. Isso é coisa de paulista.
     마르쿠스: 고집들 하고는. 이게 상파울루 사람들이지.

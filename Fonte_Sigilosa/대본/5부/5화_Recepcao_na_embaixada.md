@@ -40,7 +40,7 @@
     웨슬리: 옆 공터, 차 위요. 유리 테라스가 통째로 보여요.
 
 009. WESLEY: Palavra de saída: "chuva". Se eu falar, você sai. Combinado?
-    웨슬리: 탈출 암호는 「비」. 내가 말하면 나와요. 알았죠?
+    웨슬리: 탈출 암호는 「비」. 제가 말하면 나와요. 알았죠?
 
 010. TIAGO: Combinado. Regra três da Beatriz.
     치아구: 알았어. 베아트리스의 규칙 3조.
@@ -69,8 +69,8 @@
 018. RECEPCIONISTA: Tomás Reis... Sim, está na lista. Sejam bem-vindos à embaixada de Norrhavn.
     접수 담당: 토마스 헤이스… 네, 명단에 있습니다. 노르하븐 대사관에 오신 걸 환영합니다.
 
-019. TIAGO: Meu nome tá na lista. Como você conseguiu isso em dois dias?
-    치아구: 내 이름이 명단에 있네. 이틀 만에 어떻게 한 거예요?
+019. TIAGO: Meu nome tá na lista. Como você conseguiu isso de um dia pro outro?
+    치아구: 제 이름이 명단에 있네요. 하룻밤 사이에 어떻게 한 거예요?
 
 020. MARCOS: Vinte e cinco anos de canapé, meu filho. Tenho gente em todo lugar.
     마르쿠스: 카나페 25년이야, 이 친구야. 어딜 가나 내 사람이 있어.
@@ -166,7 +166,7 @@
     헨리크: 다행히 브라질 과학은 한 사람보다 크죠.
 
 051. WESLEY: Tiago, atenção. Valadares entrando. Porta principal. Vindo na sua direção.
-    웨슬리: 치아구, 주의. 발라다리스 입장. 정문. 당신 쪽으로 와요.
+    웨슬리: 치아구, 주의. 발라다리스 입장. 정문. 치아구 쪽으로 와요.
 
 052. HENRIK: Senador! Que honra. O senhor chegou na hora certa.
     헨리크: 의원님! 영광입니다. 딱 맞춰 오셨네요.
@@ -184,7 +184,7 @@
     헨리크: 법안을 위하여. 그리고 숲을 위하여, 의원님. 언제나 숲을 위하여.
 
 057. WESLEY: Fotografei o brinde. Os dois copos no mesmo quadro. Lindo.
-    웨슬리: 건배 찍었어요. 잔 두 개가 한 프레임에. 예술이네.
+    웨슬리: 건배 찍었어요. 잔 두 개가 한 프레임에. 예술이네요.
 
 058. MARCOS: Senador! Boa noite. Deixa eu roubar o senhor um minutinho.
     마르쿠스: 의원님! 안녕하세요. 잠깐만 제가 모셔 갈게요.
@@ -196,7 +196,7 @@
     치아구: 웨슬리, 저 사람이 나 봤어?
 
 061. WESLEY: Não. O Marcos virou ele de costas pra você. Profissional.
-    웨슬리: 아뇨. 마르쿠스가 의원을 당신 쪽으로 등 돌려 세웠어요. 프로네.
+    웨슬리: 아뇨. 마르쿠스가 의원을 치아구 쪽으로 등 돌려 세웠어요. 프로네요.
 
 062. TIAGO: Onze cartões até agora. Dois adidos, três diretores, um banqueiro.
     치아구: 지금까지 명함 열한 장. 주재관 둘, 이사 셋, 은행가 하나.
@@ -400,7 +400,7 @@
     마르쿠스: 그럼 내가 저쪽으로 갈게. 웨이터 찾는 사람처럼 옆에 서 있을게.
 
 129. WESLEY: Fica onde tá, Tiago. Eu pego pela janela do terraço. Deixa a foto comigo.
-    웨슬리: 있는 데 있어요, 치아구. 테라스 창문으로 잡을게요. 사진은 나한테 맡겨요.
+    웨슬리: 있는 데 있어요, 치아구. 테라스 창문으로 잡을게요. 사진은 저한테 맡겨요.
 
 130. TIAGO: Tá bom. Mas eu quero ver com meus olhos.
     치아구: 알았어. 그래도 내 눈으로 보고 싶어.
@@ -412,7 +412,7 @@
     치아구: 거울로 둘 다 보여. 마르쿠스도 옆에 등 돌리고 서 있고.
 
 133. WESLEY: Tiago, o Valadares tá no bar. A três metros de você. Não vira.
-    웨슬리: 치아구, 발라다리스가 바에 있어요. 당신한테서 3미터. 돌아보지 마요.
+    웨슬리: 치아구, 발라다리스가 바에 있어요. 치아구한테서 3미터. 돌아보지 마요.
 
 134. TIAGO: Não virei. Wesley, fala comigo. O que tá acontecendo?
     치아구: 안 돌았어. 웨슬리, 말해 줘. 무슨 일이야?
@@ -436,7 +436,7 @@
     프라치스: 와인 가져올게요. 거기서 움직이지 마요, 알았죠.
 
 141. WESLEY: Ele foi? Esse joalheiro aparece sempre na hora errada.
-    웨슬리: 갔어요? 그 보석상은 꼭 안 좋은 타이밍에 나타나네.
+    웨슬리: 갔어요? 그 보석상은 꼭 안 좋은 타이밍에 나타나네요.
 
 142. TIAGO: Ou na hora certa. Pra ele.
     치아구: 아니면 딱 좋은 타이밍이거나. 그 사람한텐.
@@ -448,7 +448,7 @@
     치아구: 보고 있어. 뭔가 작은 거. 검은색.
 
 145. WESLEY: O Marcos tá do lado deles. Nem olha. Quieto, tô focando.
-    웨슬리: 마르쿠스가 바로 옆에 있어요. 쳐다보지도 않네. 조용, 초점 맞추는 중.
+    웨슬리: 마르쿠스가 바로 옆에 있어요. 쳐다보지도 않네요. 조용, 초점 맞추는 중.
 
 146. TIAGO: Ela estendeu a mão. Ele também.
     치아구: 국장이 손을 내밀었어. 헨리크도.

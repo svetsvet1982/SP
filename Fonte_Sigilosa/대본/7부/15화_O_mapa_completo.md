@@ -46,7 +46,7 @@
     웨슬리: 벌써 브라질리아를 떴어요. 어디로 갔는지 아무도 몰라요. 아빠도.
 
 011. HELENA: Melhor assim. Beatriz, o que a gente pode fazer com essa cópia?
-    엘레나: 그게 낫지. 베아트리스, 이 사본으로 우리가 뭘 할 수 있어?
+    엘레나: 그게 낫지. 베아트리스, 이 사본으로 우리가 뭘 할 수 있어요?
 
 012. BEATRIZ: Hoje? Olhar. Entender. Nada sai desta sala.
     베아트리스: 오늘요? 보기. 이해하기. 이 방 밖으로는 아무것도 안 나가요.
@@ -55,7 +55,7 @@
     베아트리스: 감정 전에 보도하면, 페하스 쪽 변호인단은 잔치를 벌이겠죠.
 
 014. HELENA: E as duas fontes? Um HD é uma fonte. Uma só.
-    엘레나: 그리고 출처 둘은? 하드디스크는 출처 하나야. 하나뿐.
+    엘레나: 그리고 출처 둘은요? 하드디스크는 출처 하나예요. 하나뿐.
 
 015. DIGO: Eu pensei nisso. Helena, olha a parede.
     지구: 그 생각 했어요. 엘레나, 벽 보세요.
@@ -82,7 +82,7 @@
     지구: 「이걸 읽고 있다면, 제가 직접 설명하지 못한 거예요. 식판부터 시작하세요. 모든 건 가장 적게 가진 사람들에게서 시작됐어요.」
 
 023. ANA CLARA: Os pratos. Jardim Esperança. A minha escola.
-    아나 클라라: 식판. 자르징 에스페란사. 내 모교.
+    아나 클라라: 식판. 자르징 에스페란사. 제 모교.
 
 024. DIGO: Primeiro andar do mapa: merenda e aposentadoria. NutriMais, Sabor Escolar, Prato Cheio.
     지구: 지도 1층: 급식과 연금. NutriMais, Sabor Escolar, Prato Cheio.
@@ -142,7 +142,7 @@
     지구: 3층: 브라질리아. 그림자 예산. 픽스 예산.
 
 043. ANA CLARA: A planilha amarela. Eu lembro do gabinete. Da minha mão tremendo.
-    아나 클라라: 노란 스프레드시트. 그 의원실 기억나요. 떨리던 내 손도.
+    아나 클라라: 노란 스프레드시트. 그 의원실 기억나요. 떨리던 제 손도.
 
 044. DIGO: No HD, a planilha amarela tem uma coluna a mais. "Retorno". Em porcentagem.
     지구: 하드 속 노란 표엔 칸이 하나 더 있어요. 「회수」. 퍼센트로.
@@ -250,7 +250,7 @@
     지구: 6층: 대량 생산된 거짓말. Pulso Digital, 바후에리.
 
 079. ANA CLARA: A fábrica. Onde eu fui a Bianca Torres.
-    아나 클라라: 그 공장. 내가 비앙카 토레스였던 곳.
+    아나 클라라: 그 공장. 제가 비앙카 토레스였던 곳.
 
 080. DIGO: E o caixa dois. As campanhas pagavam "consultoria digital". O dinheiro voltava pra Sentinela.
     지구: 그리고 비자금. 캠프들이 「디지털 컨설팅」비를 내고. 돈은 센티넬라로 돌아갔어요.
@@ -313,7 +313,7 @@
     웨슬리: 그거 그 사람한테 말할 거야?
 
 100. ANA CLARA: ...Hoje não. Mas vou. Digo, sobe. O topo.
-    아나 클라라: …오늘은 아니고. 하지만 할 거야. 지구, 올라가요. 꼭대기.
+    아나 클라라: …오늘은 아니고요. 하지만 할 거예요. 지구, 올라가요. 꼭대기.
 
 101. DIGO: O topo tem quatro nomes. Todo pagamento, todo andar, sobe pra eles.
     지구: 꼭대기엔 이름이 넷. 모든 지급, 모든 층이 그들한테 올라가요.
@@ -352,7 +352,7 @@
     아나 클라라: 전 믿어요. 이 벽 밑에서 자랐으니까. 카팡에선 안 봐도 지도가 느껴졌어요.
 
 113. WESLEY: Merenda pouca. Polícia demais. E ninguém sabia por quê.
-    웨슬리: 급식은 적고. 경찰은 넘치고. 아무도 이유를 몰랐지.
+    웨슬리: 급식은 적고. 경찰은 넘치고. 아무도 이유를 몰랐죠.
 
 114. TIAGO: Agora a gente sabe. Cada prato vazio tem uma linha até o topo.
     치아구: 이제 우린 알아. 빈 식판마다 꼭대기까지 줄이 하나씩 있어.
@@ -397,10 +397,10 @@
     베아트리스: 꿈꾸세요. 전 이메일 지켜볼게요. 습관이라.
 
 128. HELENA: Hábito bom. Que horas são?
-    엘레나: 좋은 습관이지. 몇 시야?
+    엘레나: 좋은 습관이에요. 몇 시야?
 
 129. WESLEY: Onze e dez. Quem pede pizza?
-    웨슬리: 11시 10분. 피자 누가 시켜?
+    웨슬리: 11시 10분. 피자 누가 시켜요?
 
 130. BEATRIZ: Ninguém. Acabou de chegar uma intimação eletrônica. Do Supremo.
     베아트리스: 아무도요. 방금 전자 송달이 왔어요. 대법원에서.
@@ -412,7 +412,7 @@
     베아트리스: 주심 대법관의 가처분. 페하스 그룹 신청. 10시 50분 서명.
 
 133. HELENA: Lê. Devagar.
-    엘레나: 읽어. 천천히.
+    엘레나: 읽어 봐요. 천천히.
 
 134. BEATRIZ: "Proíbe-se a Agência Lume de publicar qualquer conteúdo extraído de documentos subtraídos do Grupo Ferraz, sob pena de multa."
     베아트리스: 「루미 에이전시는 페하스 그룹에서 빼돌린 문서에서 나온 어떠한 내용도 게시할 수 없다. 위반 시 벌금.」

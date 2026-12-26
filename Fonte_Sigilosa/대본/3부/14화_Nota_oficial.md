@@ -58,7 +58,7 @@
     지구: 「루미 에이전시는 불투명한 이해관계의 자금을 받는 가짜뉴스 매체로, 한 공인의 명예를 공격하고 있다.」
 
 015. WESLEY: "Interesses obscuros." A gente divide pastel no fiado, mano.
-    웨슬리: 「불투명한 이해관계.」 우린 파스텔도 외상으로 나눠 먹는데, 참.
+    웨슬리: 「불투명한 이해관계.」 우린 파스텔도 외상으로 나눠 먹는데요, 참.
 
 016. BEATRIZ: Ele não processou. Reparem. Ele xinga, mas não entra com ação.
     베아트리스: 소송은 안 했어요. 잘 보세요. 욕은 해도 소송은 안 걸어요.
@@ -88,7 +88,7 @@
     웨슬리: 12분. 그래서? 상원의원 보좌관은 빠르잖아.
 
 025. DIGO: Três páginas, Wesley. Com o valor do hospital, os leitos, a planilha.
-    지구: 세 장이야, 웨슬리. 병원 금액, 병상 수, 스프레드시트까지.
+    지구: 세 장이에요, 웨슬리. 병원 금액, 병상 수, 스프레드시트까지.
 
 026. DIGO: E o nome completo da Dona Cida. Maria Aparecida Duarte. Só na última versão.
     지구: 그리고 도나 시다의 풀네임. 마리아 아파레시다 두아르치. 마지막 버전에만 넣었던 거예요.
@@ -160,10 +160,10 @@
     바헤투: 실장은 이미 면직됐습니다. 사법부가 제 역할을 하길 바랍니다.
 
 049. WESLEY: Jogou a mulher na fogueira. Ao vivo.
-    웨슬리: 그 여자를 불구덩이에 던졌네. 생방송으로.
+    웨슬리: 그 여자를 불구덩이에 던졌네요. 생방송으로.
 
 050. ANA CLARA: Vinte anos naquele gabinete. Ela sabia o aniversário de todo mundo. Até o meu falso.
-    아나 클라라: 그 의원실에서 20년. 모든 사람 생일을 다 알았어요. 내 가짜 생일까지.
+    아나 클라라: 그 의원실에서 20년. 모든 사람 생일을 다 알았어요. 제 가짜 생일까지.
 
 051. TIAGO: Cê tá com pena dela, Ana?
     치아구: 그 사람이 안됐어, 아나?
@@ -343,7 +343,7 @@
     엘레나: 점심값 누가 냈는지. 봐, 치아구. 네 질문이 법이 될 뻔했네.
 
 110. TIAGO: Quase. Mas já tá na pauta. Ué, meu celular. Número de Brasília.
-    치아구: 될 뻔했죠. 그래도 안건엔 올랐어요. 어, 내 전화. 브라질리아 번호.
+    치아구: 될 뻔했죠. 그래도 안건엔 올랐어요. 어, 제 전화. 브라질리아 번호.
 
 111. HEITOR: Tiago Moreira! Heitor Lisboa. Lembra de mim? O vinho do Lago Sul?
     에이토르: 치아구 모레이라! 에이토르 리스보아예요. 기억해요? 라구 술의 와인?
@@ -403,7 +403,7 @@
     아나 클라라: 전 비행기에서 잤어요. 파쇄기 꿈 꿨어요.
 
 130. WESLEY: Eu sonhei com o Eixão. Sem semáforo, sem fim.
-    웨슬리: 난 에이성 꿈. 신호등도 없고 끝도 없고.
+    웨슬리: 전 에이성 꿈이요. 신호등도 없고 끝도 없고요.
 
 131. TIAGO: Ana, todo mundo já foi. Cê não vai pra casa?
     치아구: 아나, 다들 갔어. 집에 안 가?

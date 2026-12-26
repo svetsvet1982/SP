@@ -97,7 +97,7 @@
     지구: 주요 행선지: 아랍에미리트. 구매자는 하나: 두바이의 카마르 불리언 FZE.
 
 028. ANA CLARA: Qamar o quê? Parece nome de perfume.
-    아나 클라라: 카마르 뭐요? 향수 이름 같네.
+    아나 클라라: 카마르 뭐요? 향수 이름 같네요.
 
 029. DIGO: "Qamar" é "lua" em árabe. Eu pesquisei.
     지구: '카마르'는 아랍어로 '달'이에요. 찾아봤어요.
@@ -112,13 +112,13 @@
     웨슬리: 지구, 그 넥타이 뭐야, 친구? 은행원 같은데.
 
 033. DIGO: É o uniforme da Faria Lima, Wesley. Às nove tenho um call com o Fred.
-    지구: 파리아 리마 유니폼이야, 웨슬리. 9시에 프레드랑 콜 있어.
+    지구: 파리아 리마 유니폼이에요, 웨슬리. 9시에 프레드랑 콜 있어요.
 
 034. WESLEY: "Um call." Ouviu, Ana? Mal começou lá e já fala igual a eles.
     웨슬리: 「콜」이래. 들었어, 아나? 거기 들어간 지 얼마 안 됐는데 벌써 그 사람들처럼 말해.
 
 035. DIGO: Se eu não falar assim, eles desconfiam. Lá ninguém "conversa". Todo mundo "alinha".
-    지구: 이렇게 안 말하면 의심해. 거긴 아무도 '대화'를 안 해. 다들 '얼라인'하지.
+    지구: 이렇게 안 말하면 의심해요. 거긴 아무도 '대화'를 안 해요. 다들 '얼라인'하죠.
 
 036. ANA CLARA: E ninguém "trabalha". Todo mundo "entrega resultado".
     아나 클라라: 그리고 아무도 '일'을 안 하죠. 다들 '결과를 딜리버'하죠.
@@ -163,7 +163,7 @@
     지구: 그럼 공개 숫자로 가죠. 작년: 두바이로 3.2톤.
 
 050. WESLEY: Três toneladas. Isso dá quantas barras?
-    웨슬리: 3톤. 그럼 금괴 몇 개예요?
+    웨슬리: 3톤. 그럼 금괴 몇 개야?
 
 051. DIGO: Barra padrão de refinaria tem doze quilos e meio. Umas duzentas e cinquenta.
     지구: 정련소 표준 금괴가 12.5킬로예요. 한 250개쯤.

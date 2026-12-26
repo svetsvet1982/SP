@@ -16,7 +16,7 @@
 ## 대본
 
 001. WESLEY: Catorze horas, Tiago. O Nico não lê mensagem, não atende, nada.
-    웨슬리: 열네 시간째야, 치아구. 니코가 메시지도 안 읽고, 전화도 안 받아, 아무것도.
+    웨슬리: 열네 시간째예요, 치아구. 니코가 메시지도 안 읽고, 전화도 안 받아요, 아무것도.
 
 002. DIGO: O último sinal do celular dele foi ontem, às cinco, no Setor de Embaixadas.
     지구: 마지막 휴대폰 신호는 어제 다섯 시, 대사관 구역이에요.
@@ -34,13 +34,13 @@
     베아트리스: 잘못은 나중에 따지죠. 지금은요, 소피 어디 있어요?
 
 007. WESLEY: Tá chegando do hotel, de táxi. Com um saco de pão de queijo. Calma, sorrindo.
-    웨슬리: 호텔에서 택시 타고 오는 중이야. 빵지케이주 봉지 들고. 차분하게, 웃으면서.
+    웨슬리: 호텔에서 택시 타고 오는 중이에요. 빵지케이주 봉지 들고. 차분하게, 웃으면서.
 
 008. DIGO: Ela ainda não sabe da foto. Pelo menos, eu acho que não.
     지구: 아직 사진은 모르고 있어요. 적어도 제 생각엔요.
 
 009. WESLEY: Olha aqui. A mão dela, o pen drive passando. Foto boa é foto viva.
-    웨슬리: 여기 봐. 그 여자 손, USB가 넘어가는 순간. 좋은 사진은 살아 있는 사진이지.
+    웨슬리: 여기 봐요. 그 여자 손, USB가 넘어가는 순간. 좋은 사진은 살아 있는 사진이죠.
 
 010. ANA CLARA: E o homem de boné. Entrou no mesmo carro preto da Sentinela.
     아나 클라라: 그리고 모자 쓴 남자. 센티넬라의 그 검은 차에 탔고요.
@@ -115,7 +115,7 @@
     소피: 「텔레모벨」이요? 좀 과했죠, 인정해요. 그럼 '셀룰라르'로. 이게 낫나요?
 
 034. DIGO: Nossa. Mudou o sotaque em uma frase.
-    지구: 와. 한 문장 만에 억양이 바뀌었네.
+    지구: 와. 한 문장 만에 억양이 바뀌었네요.
 
 035. SOPHIE: Sotaque é figurino, Digo. A Ana Clara sabe disso melhor do que ninguém.
     소피: 억양은 의상이에요, 지구. 아나 클라라가 누구보다 잘 알죠.
@@ -181,7 +181,7 @@
     소피: 아무도 침입 안 했어요, 변호사님. 당신들이 비밀번호를 줬잖아요.
 
 056. WESLEY: Caramba. E o pior é que ela tem razão.
-    웨슬리: 젠장. 최악인 건 그 말이 맞다는 거야.
+    웨슬리: 젠장. 최악인 건 그 말이 맞다는 거예요.
 
 057. TIAGO: Por quê, Sophie? Você sentou nesta mesa. Comeu com a gente.
     치아구: 왜요, 소피? 이 테이블에 앉았잖아요. 우리랑 밥도 먹고.
@@ -256,10 +256,10 @@
     소피: 리스본으로, 그다음엔 북쪽으로. 브라질 여권으로요.
 
 081. DIGO: O passaporte do menino de 1989.
-    지구: 1989년 그 아이의 여권이네.
+    지구: 1989년 그 아이의 여권이네요.
 
 082. WESLEY: Sete da noite. São dez e meia agora.
-    웨슬리: 저녁 일곱 시. 지금 열 시 반이야.
+    웨슬리: 저녁 일곱 시. 지금 열 시 반이에요.
 
 083. HELENA: Tiago, a gente não é polícia.
     엘레나: 치아구, 우린 경찰이 아니야.
@@ -373,13 +373,13 @@
     치아구: 웨슬리? 여섯 시 반이야. 말해 봐.
 
 120. WESLEY: Portão doze. Ele tá na fila. Terno claro, mala pequena, tranquilo.
-    웨슬리: 12번 게이트. 줄 서 있어. 밝은 양복, 작은 가방, 태연해.
+    웨슬리: 12번 게이트. 줄 서 있어요. 밝은 양복, 작은 가방, 태연해요.
 
 121. WESLEY: Dois caras de jaqueta chegaram perto. Mostraram o distintivo.
-    웨슬리: 재킷 입은 남자 둘이 다가갔어. 배지를 보여 줬어.
+    웨슬리: 재킷 입은 남자 둘이 다가갔어요. 배지를 보여 줬어요.
 
 122. WESLEY: Ele não correu. Só ajeitou a gravata. Mano, que frieza.
-    웨슬리: 안 뛰었어. 넥타이만 고쳤어. 와, 얼마나 냉정한지.
+    웨슬리: 안 뛰었어요. 넥타이만 고쳤어요. 와, 얼마나 냉정한지.
 
 123. ARRUDA: Senhor Moreira? Arruda. O suspeito foi detido no embarque.
     아후다 경정: 모레이라 씨? 아후다입니다. 용의자는 탑승구에서 체포됐습니다.
@@ -397,10 +397,10 @@
     아후다 경정: 오늘 안에 진술을 받을 겁니다. 나머진 비공개로 진행돼요.
 
 128. WESLEY: Tiago, antes de entrar no carro, ele olhou pra mim. E sorriu.
-    웨슬리: 치아구, 차에 타기 전에 날 쳐다봤어. 그리고 웃었어.
+    웨슬리: 치아구, 차에 타기 전에 절 쳐다봤어요. 그리고 웃었어요.
 
 129. WESLEY: Disse: "Avisa o Tomás que o churrasco fica pra próxima, véi."
-    웨슬리: 그러더라. 「토마스한테 바비큐는 다음으로 미루자고 전해 줘, 친구.」
+    웨슬리: 그러더라고요. 「토마스한테 바비큐는 다음으로 미루자고 전해 줘, 친구.」
 
 130. TIAGO: O churrasco da recepção. Ele sempre soube quem era o Tomás Reis.
     치아구: 리셉션 때 그 바비큐 초대. 처음부터 알고 있었던 거야, 토마스 헤이스가 누군지.

@@ -30,8 +30,8 @@
 005. ANA CLARA: A senhora assina a pesagem?
     아나 클라라: 아주머니가 계량 기록에 서명하세요?
 
-006. DONA GRAÇA: Todo dia, há seis anos. O Valdir me dá a caneta e o número.
-    도나 그라사: 6년째 매일. 발지르가 펜이랑 숫자를 줘.
+006. DONA GRAÇA: Todo dia, há quatro anos. O Valdir me dá a caneta e o número.
+    도나 그라사: 4년째 매일. 발지르가 펜이랑 숫자를 줘.
 
 007. DONA GRAÇA: O número do papel é um. O da balança é outro.
     도나 그라사: 서류 숫자가 따로 있고, 저울 숫자가 따로 있어.
@@ -273,8 +273,8 @@
 086. CLÁUDIA: Leio pra vocês: "O requerido declara possuir apenas um veículo popular e conta-salário."
     클라우지아: 읽어 드릴게요. "피고는 소형 승용차 한 대와 급여 계좌만을 보유하고 있음을 신고한다."
 
-087. TIAGO: Um carro popular? Eu vi ele descer de um importado semana passada.
-    치아구: 소형차요? 지난주에 수입차에서 내리는 걸 제가 봤는데요.
+087. TIAGO: Um carro popular? O Wesley viu ele descer de um importado semana passada.
+    치아구: 소형차요? 지난주에 수입차에서 내리는 걸 웨슬리가 봤는데요.
 
 088. CLÁUDIA: O preto? Esse está no nome da empresa do cunhado.
     클라우지아: 검은색이요? 그건 매부 회사 명의예요.

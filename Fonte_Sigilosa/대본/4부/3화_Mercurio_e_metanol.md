@@ -408,7 +408,7 @@
     제: 그리고 Pix도 한 계좌로만 받았어. 알보페이. 난 그게 세련된 줄 알았지.
 
 131. TIAGO: Digo? Anota. Bebidas do Juninho. Kombi branca. Recebia pela AlvoPay.
-    치아구: 지구? 적어요. 「주니뉴네 음료」. 흰색 콤비. 알보페이로 받았대요.
+    치아구: 지구? 적어. 「주니뉴네 음료」. 흰색 콤비. 알보페이로 받았대.
 
 132. DIGO: AlvoPay de novo? Tá. Assim que eu achar a conta, te ligo.
     지구: 또 알보페이요? 알았어요. 계좌 찾는 대로 전화할게요.
@@ -423,7 +423,7 @@
     지구: 이타이투바요. 두 시간 땅에 있다가 상파울루로 바로 돌아와요.
 
 136. TIAGO: Duas horas. Tempo de carregar alguma coisa pesada.
-    치아구: 두 시간. 뭔가 무거운 걸 싣기엔 충분하네요.
+    치아구: 두 시간. 뭔가 무거운 걸 싣기엔 충분하네.
 
 137. HELENA: Tiago. O Seu Gilberto tá chamando. Ele ouviu tudo.
     엘레나: 치아구. 지우베르투 씨가 불러. 다 들었대.
@@ -441,7 +441,7 @@
     지우베르투: 질 나쁜 디젤이었지. 섞은 거. 준설기 모터가 매주 고장 났어요.
 
 142. ANA CLARA: O mesmo dono no combustível e no ouro.
-    아나 클라라: 연료랑 금의 주인이 같다는 거네.
+    아나 클라라: 연료랑 금의 주인이 같다는 거네요.
 
 143. GILBERTO: Vocês querem saber pra onde vai o ouro? De verdade?
     지우베르투: 금이 어디로 가는지 알고 싶소? 진짜로?

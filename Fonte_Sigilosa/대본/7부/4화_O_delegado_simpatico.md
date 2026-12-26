@@ -25,13 +25,13 @@
     베아트리스: 커피는 괜찮아요. 설탕은 넣되, 약속은 넣지 말고.
 
 004. WESLEY: Chegamos. Sede da Polícia Federal. Eu fico no carro, com o motor ligado.
-    웨슬리: 다 왔어. 연방경찰 본부. 난 차에 있을게, 시동 켜 놓고.
+    웨슬리: 다 왔어요. 연방경찰 본부. 전 차에 있을게요, 시동 켜 놓고요.
 
 005. TIAGO: Motor ligado por quê, Wesley? A gente vai conversar, não fugir.
     치아구: 시동은 왜 켜 놔, 웨슬리? 얘기하러 가는 거지 도망치는 게 아니잖아.
 
 006. WESLEY: Força do hábito. Motoboy nunca desliga o motor.
-    웨슬리: 버릇이야. 모토보이는 절대 시동 안 꺼.
+    웨슬리: 버릇이에요. 모토보이는 절대 시동 안 꺼요.
 
 007. BEATRIZ: Lembra o que ele disse ao telefone? "Gostaria de oferecer proteção ao senhor."
     베아트리스: 전화로 뭐라고 했는지 기억나요? 「기자님께 신변 보호를 제안드리고 싶습니다.」
@@ -46,7 +46,7 @@
     치아구: 보호엔 언제나 청구서가 붙어요, 변호사님. 문제는 누가 내느냐죠.
 
 011. WESLEY: Telefone. É o Digo. Põe no viva-voz?
-    웨슬리: 전화 왔어. 지구야. 스피커로 돌릴까?
+    웨슬리: 전화 왔어요. 지구예요. 스피커로 돌릴까요?
 
 012. DIGO: Tiago, chegou a conta detalhada do celular do Marcos. Dez meses inteiros.
     지구: 치아구, 마르쿠스 휴대폰 상세 내역서 왔어요. 열 달 치 전부요.
@@ -292,7 +292,7 @@
     지구: 브라질리아 유선 번호. 지역번호 61. 매번 같은 번호. 스물세 번.
 
 093. ANA CLARA: Fixo? Quem ainda liga pra telefone fixo hoje em dia?
-    아나 클라라: 유선? 요즘 누가 유선 전화에 걸어요?
+    아나 클라라: 유선이요? 요즘 누가 유선 전화에 걸어요?
 
 094. DIGO: Quem não quer deixar rastro no celular do outro. Curtas. Sempre depois das dez.
     지구: 상대 휴대폰에 흔적을 안 남기고 싶은 사람이요. 짧은 통화. 항상 열 시 이후.
@@ -304,7 +304,7 @@
     지구: 이거 봐요. 지난 월요일, 새벽 네 시 삼십일 분.
 
 097. ANA CLARA: Segunda? O dia do backup do servidor. Quatro e dezessete.
-    아나 클라라: 월요일? 서버 백업 날이잖아요. 네 시 십칠 분.
+    아나 클라라: 월요일이요? 서버 백업 날이잖아요. 네 시 십칠 분.
 
 098. DIGO: Catorze minutos depois do servidor ligar na Asa Norte, o Marcos ligou pra esse fixo.
     지구: 아자 노르치에서 서버가 켜지고 14분 뒤에, 마르쿠스가 이 유선 번호에 전화했어요.
@@ -406,7 +406,7 @@
     레미: 그게 아직도 다른가요? 좋은 하루 되세요, 치아구 씨. 그리고 믿는 사람들을 조심하세요.
 
 131. WESLEY: Uma hora e dez. Achei que tinham prendido vocês.
-    웨슬리: 한 시간 십 분. 너희 잡혀간 줄 알았어.
+    웨슬리: 한 시간 십 분. 두 분 잡혀간 줄 알았어요.
 
 132. TIAGO: Quase. Com café e sorriso. Wesley, tira a gente daqui. Devagar.
     치아구: 거의. 커피랑 미소로. 웨슬리, 여기서 빼 줘. 천천히.
@@ -421,13 +421,13 @@
     베아트리스: 빵집 맞은편 컨설팅 사무실에서요. 감식과 금고가 아니라.
 
 136. WESLEY: Então quem levou o servidor pra PF foi quem ligou ele de madrugada.
-    웨슬리: 그럼 서버를 연방경찰로 가져간 건 새벽에 그걸 켠 놈이네.
+    웨슬리: 그럼 서버를 연방경찰로 가져간 건 새벽에 그걸 켠 놈이네요.
 
 137. TIAGO: Ou ninguém levou nada. E o cofre da perícia é só uma história bonita.
     치아구: 아니면 아무도 아무것도 안 가져갔거나. 감식과 금고는 그냥 그럴듯한 이야기고.
 
 138. WESLEY: Teu celular. É o Marcos.
-    웨슬리: 네 전화. 마르쿠스야.
+    웨슬리: 치아구 전화예요. 마르쿠스예요.
 
 139. MARCOS: Tiago! Fiquei sabendo que você foi na PF hoje. Tá tudo bem?
     마르쿠스: 치아구! 오늘 연방경찰 갔다며. 괜찮아?
@@ -442,7 +442,7 @@
     치아구: 밤에 말할게요. 운전 중이에요. 끊어요.
 
 143. WESLEY: Você não tá dirigindo.
-    웨슬리: 너 운전 안 하잖아.
+    웨슬리: 치아구는 운전 안 하잖아요.
 
 144. TIAGO: Eu sei. E ninguém da equipe contou pra ele. Ninguém.
     치아구: 알아. 그리고 팀에서 그 사람한테 말한 사람은 없어. 아무도.

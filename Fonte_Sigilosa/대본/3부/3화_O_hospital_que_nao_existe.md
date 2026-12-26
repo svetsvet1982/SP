@@ -37,13 +37,13 @@
     지구: 병원 공사가 70퍼센트 완료됐대요.
 
 008. WESLEY: Setenta por cento? Então já tem parede, telhado, tudo.
-    웨슬리: 70퍼센트요? 그럼 벽이고 지붕이고 다 있겠네.
+    웨슬리: 70퍼센트? 그럼 벽이고 지붕이고 다 있겠네.
 
 009. DIGO: Segundo: a empresa da obra. Construtora Vereda Forte. Recebeu trinta e oito milhões.
     지구: 둘째, 시공사. 콘스트루토라 베레다 포르치. 3,800만 받았어요.
 
 010. TIAGO: Trinta e oito dos quarenta e dois. Quase tudo.
-    치아구: 4,200만 중에 3,800만. 거의 다네요.
+    치아구: 4,200만 중에 3,800만. 거의 다네.
 
 011. DIGO: E terceiro: o endereço da obra. Estrada do Capim, quilômetro quatro. Com coordenadas.
     지구: 그리고 셋째, 공사 주소. 카핑 길 4킬로미터 지점. 좌표까지 있어요.
@@ -76,13 +76,13 @@
     지구: 연결 중… 됐어요. 여러분, 이게 상 미게우 다 베레다예요. 위에서 본 모습.
 
 021. ANA CLARA: Que pequenininha. Uma igreja, uma praça e três ruas.
-    아나 클라라: 진짜 작다. 성당 하나, 광장 하나, 길 세 개.
+    아나 클라라: 진짜 작네요. 성당 하나, 광장 하나, 길 세 개.
 
 022. DIGO: Seis ruas, pra ser justo. E aqui, a estrada do Capim. Saindo pro leste.
     지구: 공평하게 말하면 여섯 개요. 그리고 여기가 카핑 길. 동쪽으로 빠지는.
 
 023. TIAGO: Vai até o quilômetro quatro. Devagar, Digo.
-    치아구: 4킬로미터 지점까지 가요. 천천히, 지구.
+    치아구: 4킬로미터 지점까지 가 봐. 천천히, 지구.
 
 024. DIGO: Quilômetro dois... três... Aqui. As coordenadas do relatório. Bem no centro.
     지구: 2킬로… 3킬로… 여기요. 보고서에 있는 좌표. 딱 한가운데.
@@ -154,7 +154,7 @@
     웨슬리: 우리 동네 보건소는 다섯 시면 문 닫아요. 의사도 없고 약도 없고.
 
 047. WESLEY: E aqui tem quarenta e dois milhões virando capim.
-    웨슬리: 근데 여기선 4,200만이 풀이 되고 있네.
+    웨슬리: 근데 여기선 4,200만이 풀이 되고 있네요.
 
 048. TIAGO: Quem paga a conta? Quem precisa de hospital e não tem.
     치아구: 계산은 누가 하냐고요? 병원이 필요한데 없는 사람들이죠.
@@ -268,7 +268,7 @@
     치아구: 시장님? 시장님? 끊었네요.
 
 085. WESLEY: Desligou na sua cara.
-    웨슬리: 대놓고 끊었네.
+    웨슬리: 대놓고 끊었네요.
 
 086. MARCOS: Eu avisei. Prefeito pequeno vive de emenda. Se ela fala, a verba some.
     마르쿠스: 내가 말했지. 작은 도시 시장은 예산 배정으로 먹고살아. 입 열면 돈이 끊겨.
@@ -343,7 +343,7 @@
     아나 클라라: 카팡 헤동두 경험이에요. 거기선 낮엔 아무도 아무 말 안 해요.
 
 110. TIAGO: Nove e meia. Vou tomar banho. Se tocar, me chama.
-    치아구: 9시 반이네. 샤워할게요. 울리면 불러요.
+    치아구: 9시 반이네요. 샤워할게요. 울리면 불러요.
 
 111. WESLEY: Tocou! Número desconhecido. DDD sessenta e dois.
     웨슬리: 울린다! 모르는 번호예요. 지역번호 62.

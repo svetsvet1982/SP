@@ -67,7 +67,7 @@
     치아구: 제 침묵이요.
 
 018. BEATRIZ: O seu silêncio. E como transformar ele em direito, não em confissão.
-    베아트리스: 당신의 침묵. 그리고 그걸 자백이 아니라 권리로 만드는 법.
+    베아트리스: 치아구의 침묵. 그리고 그걸 자백이 아니라 권리로 만드는 법.
 
 019. ANA CLARA: E a gente trabalha onde? Aqui no flat, a duas quadras da padaria?
     아나 클라라: 그럼 어디서 일해요? 여기 플랫에서, 그 빵집에서 두 블록 떨어진 데서?
@@ -217,7 +217,7 @@
     치아구: 한 번은 타자기로 친 편지였어요. 마지막 줄만 손글씨로.
 
 068. ANA CLARA: E aquele convite, com o recado escrito atrás.
-    아나 클라라: 그리고 그 초대장, 뒷면에 메모 적힌 거.
+    아나 클라라: 그리고 그 초대장, 뒷면에 메모 적힌 거요.
 
 069. TIAGO: Isso. Letra pequena, inclinada. Caneta azul. Sempre a mesma.
     치아구: 맞아. 작고 기울어진 글씨. 파란 펜. 늘 똑같아.
@@ -319,7 +319,7 @@
     웨슬리: 트레스 포데리스 광장, 오후 두 시. 33도에 그늘 하나 없네.
 
 102. ANA CLARA: Quem desenhou essa praça não gostava de gente. Só de foto.
-    아나 클라라: 이 광장 설계한 사람은 사람 안 좋아했나 봐. 사진만 좋아하고.
+    아나 클라라: 이 광장 설계한 사람은 사람 안 좋아했나 봐요. 사진만 좋아하고요.
 
 103. WESLEY: Então desenhou pra mim. Olha a estátua na frente do Supremo.
     웨슬리: 그럼 날 위해 설계했네. 대법원 앞 조각상 봐.
@@ -334,19 +334,19 @@
     치아구: 아니면 코르부가 누군지 모르려고. 나처럼.
 
 107. WESLEY: Fica do lado dela. Foto boa. Dois que não sabem quem é o Corvo.
-    웨슬리: 그 옆에 서 봐. 좋은 사진이다. 코르부가 누군지 모르는 둘.
+    웨슬리: 그 옆에 서 봐요. 좋은 사진이네요. 코르부가 누군지 모르는 둘.
 
 108. TIAGO: Foto boa é foto viva. Ela tá viva?
     치아구: 좋은 사진은 살아 있는 사진이라며. 저 여신 살아 있어?
 
 109. WESLEY: Hoje? Depende do ministro relator.
-    웨슬리: 오늘은? 주심 대법관한테 달렸지.
+    웨슬리: 오늘은요? 주심 대법관한테 달렸죠.
 
 110. DIGO: Saiu a distribuição. Tá no site. Já tem relator.
     지구: 배당 나왔어요. 사이트에 떴어요. 주심 정해졌어요.
 
 111. ANA CLARA: Quem? Fala o nome!
-    아나 클라라: 누구? 이름 말해!
+    아나 클라라: 누구요? 이름 말해요!
 
 112. BEATRIZ: Ninguém fala nome de ministro em praça pública. Nem aqui, nem no grupo.
     베아트리스: 광장에서 대법관 이름 말하는 사람 없어요. 여기서도, 단체방에서도.
@@ -358,7 +358,7 @@
     베아트리스: 도움은 되죠. 보장은 아니고. 대법관은 예측 가능한 걸 싫어해요.
 
 115. BEATRIZ: Vou entrar e entregar o memorial no gabinete. Ninguém me segue. Tiago, você fica.
-    베아트리스: 들어가서 집무실에 의견서 전달할게요. 아무도 따라오지 마요. 치아구, 당신은 여기 있어요.
+    베아트리스: 들어가서 집무실에 의견서 전달할게요. 아무도 따라오지 마요. 치아구는 여기 있어요.
 
 116. TIAGO: Por quê? O habeas corpus é meu.
     치아구: 왜요? 제 인신보호 청구인데요.
@@ -418,13 +418,13 @@
     베아트리스: 생중계로 나갈 거예요. 공짜로. 이제 차로 가요, 다 녹기 전에.
 
 135. WESLEY: Tiago, acorda. Sete da manhã. Seu celular tá tocando faz um minuto.
-    웨슬리: 치아구, 일어나. 아침 일곱 시야. 휴대폰 벌써 1분째 울려.
+    웨슬리: 치아구, 일어나요. 아침 일곱 시예요. 휴대폰 벌써 1분째 울려요.
 
 136. TIAGO: Quem é? Se for o Marcos, diz que eu morri de seca.
     치아구: 누구야? 마르쿠스면 나 건조해서 말라 죽었다고 해.
 
 137. WESLEY: Não é o Marcos. Número fixo. Prefixo sessenta e um. Brasília.
-    웨슬리: 마르쿠스 아니야. 유선 번호. 지역번호 61. 브라질리아.
+    웨슬리: 마르쿠스 아니에요. 유선 번호. 지역번호 61. 브라질리아.
 
 138. ANA CLARA: Fixo, sete da manhã? Ninguém liga de fixo. Só banco e polícia.
     아나 클라라: 아침 일곱 시에 유선? 유선으로 거는 사람 없어요. 은행이랑 경찰 빼고.

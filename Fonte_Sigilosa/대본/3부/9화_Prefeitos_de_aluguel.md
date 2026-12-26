@@ -31,10 +31,10 @@
     지구: 버스터미널이 여기서 멀어요? 벌써 도착했어야 하는데.
 
 006. WESLEY: Aqui tudo é longe, Digo. Rodoviária, hotel, Congresso. Tudo do lado de nada.
-    웨슬리: 여긴 다 멀어요, 지구. 터미널, 호텔, 의회. 다 허허벌판 옆이야.
+    웨슬리: 여긴 다 멀어, 지구. 터미널, 호텔, 의회. 다 허허벌판 옆이야.
 
 007. DIGO: Meu celular de novo. Alerta de umidade: doze por cento. Um deserto.
-    지구: 또 휴대폰이네. 습도 경보, 12퍼센트. 사막이에요.
+    지구: 또 휴대폰이네요. 습도 경보, 12퍼센트. 사막이에요.
 
 008. DIGO: Oi, Felipe. Tô no viva-voz com o pessoal. Fala.
     지구: 어, 펠리피. 다들 있는 데서 스피커폰이야. 말해.
@@ -184,13 +184,13 @@
     웨슬리: 치아구. 티 내지 말고요. 구석 소파에 앉은 남자. 모자 쓰고, 무릎에 신문.
 
 057. TIAGO: O que tem ele?
-    치아구: 그 사람이 왜요?
+    치아구: 그 사람이 왜?
 
 058. WESLEY: Chegou logo depois da Dona Cida. E não abriu o jornal. Só olha pro chão.
     웨슬리: 도나 시다 오자마자 들어왔어요. 신문은 펴지도 않고. 바닥만 봐요.
 
 059. TIAGO: Talvez esteja esperando alguém. Fica de olho.
-    치아구: 누굴 기다리는 걸지도요. 지켜봐요.
+    치아구: 누굴 기다리는 걸지도. 지켜봐.
 
 060. WESLEY: Tô de olho. Sempre.
     웨슬리: 보고 있어요. 늘.
@@ -235,7 +235,7 @@
     지구: 후원자 마흔세 명. 전부 3천에서 5천 헤알 사이.
 
 074. TIAGO: Funcionários da construtora?
-    치아구: 건설사 직원들이에요?
+    치아구: 건설사 직원들이야?
 
 075. DIGO: Vou cruzar com o cadastro de empregados da Vereda Forte. É público também.
     지구: 베레다 포르치 직원 명부랑 대조해 볼게요. 그것도 공개 자료예요.
@@ -250,7 +250,7 @@
     지구: 나머지 열두 명은요? 고이아스 사람이 아니에요. 주소가 상파울루예요.
 
 079. TIAGO: São Paulo? Que bairro?
-    치아구: 상파울루요? 어느 동네요?
+    치아구: 상파울루? 어느 동네?
 
 080. DIGO: Itaquera. Guaianases. Zona Leste. Espera... eu conheço esses nomes.
     지구: 이타케라. 과이아나지스. 동부 지역. 잠깐만요… 이 이름들 알아요.
@@ -262,7 +262,7 @@
     지구: 우리 첫 기사요. 연금 수급자들. 58헤알 공제.
 
 083. TIAGO: Lê um nome, Digo.
-    치아구: 이름 하나 읽어 봐요, 지구.
+    치아구: 이름 하나 읽어 봐, 지구.
 
 084. DIGO: Irma da Conceição Pereira. Setenta e poucos anos. Doou quatro mil reais pro Barreto.
     지구: 이르마 다 콘세이성 페레이라. 70대. 바헤투한테 4천 헤알 후원.
@@ -295,13 +295,13 @@
     지구: 다들 베껴 쓰는 스프레드시트예요. 숫자는 거짓말 안 해요. 사람이 하죠.
 
 094. TIAGO: Ana Clara, tá me ouvindo? Pode falar?
-    치아구: 아나 클라라, 들려요? 통화 괜찮아요?
+    치아구: 아나 클라라, 들려? 통화 괜찮아?
 
 095. ANA CLARA: Tô no banheiro do Anexo, falando baixo. A Sandra tá fria comigo desde aquela noite.
     아나 클라라: 별관 화장실이에요, 작게 말할게요. 그날 밤 이후로 산드라가 저한테 쌀쌀해요.
 
 096. TIAGO: O Digo achou a dona Irma na lista de doadores do Barreto.
-    치아구: 지구가 바헤투 후원자 명단에서 도나 이르마를 찾았어요.
+    치아구: 지구가 바헤투 후원자 명단에서 도나 이르마를 찾았어.
 
 097. ANA CLARA: A dona Irma?! Mano... ela não sabe nem usar o caixa eletrônico.
     아나 클라라: 도나 이르마요?! 세상에… 그분 현금인출기도 못 쓰세요.
@@ -313,7 +313,7 @@
     엘레나: 오늘은 안 돼. 산드라가 아무것도 눈치 못 채게 하는 게 중요해. 오늘은 모험하지 마.
 
 100. ANA CLARA: Tá bom. Hoje a Carla só faz café. Beijo, gente.
-    아나 클라라: 알았어요. 오늘 카를라는 커피만 타요. 다들 안녕.
+    아나 클라라: 알았어요. 오늘 카를라는 커피만 타요. 다들 이따 봬요.
 
 101. DONA CIDA: Vocês falaram de lista de nomes. Eu também já fui um nome numa lista.
     도나 시다: 이름 목록 얘기들 하셨죠. 나도 목록 속 이름이었던 적이 있어요.
@@ -399,8 +399,8 @@
 128. HELENA: Espero que a senhora pense com calma. E que converse com a sua filha.
     엘레나: 차분히 생각해 보시면 좋겠어요. 따님하고도 이야기해 보시고요.
 
-129. DONA CIDA: Me deixa dormir uma noite. Amanhã eu dou a resposta. Prometo.
-    도나 시다: 하룻밤만 자고요. 내일 답을 줄게요. 약속해요.
+129. DONA CIDA: Me deixa pensar uns dias. Na quinta eu dou a resposta. Prometo.
+    도나 시다: 며칠만 생각할게요. 목요일에 답을 줄게요. 약속해요.
 
 130. TIAGO: O tempo que a senhora precisar, Dona Cida. A gente espera.
     치아구: 필요하신 만큼 시간 쓰세요, 도나 시다. 기다릴게요.
@@ -415,7 +415,7 @@
     웨슬리: 치아구. 모자 쓴 남자, 아직 저기 있어요.
 
 134. TIAGO: Desde as três da tarde?
-    치아구: 오후 3시부터요?
+    치아구: 오후 3시부터?
 
 135. WESLEY: Cinco horas e meia. Não pediu nem água. Não abriu o jornal nenhuma vez.
     웨슬리: 다섯 시간 반째예요. 물 한 잔도 안 시켰어요. 신문도 한 번을 안 폈고요.
@@ -439,7 +439,7 @@
     도나 시다: 확실하진 않아요. 근데 똑같은 모자였어요. 매표소 근처에서. 신문 들고.
 
 142. TIAGO: Digo, o quarto tá no seu nome. Quem mais sabe que ela tá aqui?
-    치아구: 지구, 방은 당신 이름으로 잡혀 있죠. 시장님이 여기 계신 걸 또 누가 알아요?
+    치아구: 지구, 방은 네 이름으로 잡혀 있지. 시장님이 여기 계신 걸 또 누가 알아?
 
 143. DIGO: Só a equipe. Mais ninguém.
     지구: 우리 팀뿐이에요. 다른 사람은 없어요.
@@ -460,7 +460,7 @@
     도나 시다: 주차장으로라. 영화처럼. 이제 아까보다 더 무섭네요.
 
 149. TIAGO: Wesley, e ele? Se mexeu?
-    치아구: 웨슬리, 그 남자는요? 움직였어요?
+    치아구: 웨슬리, 그 남자는? 움직였어?
 
 150. WESLEY: Não. Continua sentado. Olhando pro chão. Como quem tem a noite inteira pra esperar.
     웨슬리: 아뇨. 계속 앉아 있어요. 바닥만 보면서. 밤새 기다릴 시간이 있는 사람처럼.

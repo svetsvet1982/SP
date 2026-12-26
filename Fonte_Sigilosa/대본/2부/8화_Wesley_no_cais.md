@@ -22,7 +22,7 @@
     아나 클라라: 그래서요? 뭐라고 대답했어요?
 
 003. TIAGO: "Talvez na fila da padaria, coronel." Ele riu. Disse que Santos é pequena.
-    치아구: "빵집 줄에서였나 보죠, 대령님." 그 사람이 웃더라. 산투스는 좁다면서.
+    치아구: "빵집 줄에서였나 보죠, 대령님." 그 사람이 웃더라고요. 산투스는 좁다면서.
 
 004. HELENA: E foi embora? Sem mais nada?
     엘레나: 그리고 갔어? 아무 말 없이?
@@ -79,13 +79,13 @@
     웨슬리: 고마워, 펠리피. 돌아올 때 마실 커피 따뜻하게 둬. 아나, 들려?
 
 022. ANA CLARA: Tô. Meia-noite e quarenta. Onde você tá, mano?
-    아나 클라라: 들려. 12시 40분이야. 어디야, 너?
+    아나 클라라: 들려요. 12시 40분이에요. 어디예요?
 
 023. WESLEY: No mangue, atrás da cerca. Pé na lama até o tornozelo.
     웨슬리: 맹그로브, 철조망 뒤. 발목까지 진흙이야.
 
 024. ANA CLARA: Tá vendo o cais três?
-    아나 클라라: 3번 선석 보여?
+    아나 클라라: 3번 선석 보여요?
 
 025. WESLEY: Tô. Pela lente, parece que eu tô do lado dos contêineres.
     웨슬리: 보여. 렌즈로 보면 컨테이너 바로 옆에 있는 것 같아.
@@ -97,7 +97,7 @@
     웨슬리: 찾았어. 빨간색, 문이 나 쪽으로 있어. 운 좋다.
 
 028. ANA CLARA: Tem alguém perto?
-    아나 클라라: 근처에 누구 있어?
+    아나 클라라: 근처에 누구 있어요?
 
 029. WESLEY: Ninguém. Só um guindaste parado. E muito mosquito.
     웨슬리: 아무도. 멈춰 있는 크레인 하나뿐. 그리고 모기 엄청.
@@ -109,7 +109,7 @@
     웨슬리: 웃긴 게 뭔지 알아? 나 예전에 여기 옆에서 일했어.
 
 032. ANA CLARA: Aqui no porto? Você nunca contou.
-    아나 클라라: 여기 항구에서? 그런 얘기 한 번도 안 했잖아.
+    아나 클라라: 여기 항구에서요? 그런 얘기 한 번도 안 했잖아요.
 
 033. WESLEY: Eu tinha dezenove anos. Entregava peça de navio de moto.
     웨슬리: 열아홉 살 때. 오토바이로 배 부품을 배달했어.
@@ -118,7 +118,7 @@
     웨슬리: 매일 밤 이 길로 다녔어. 치쿠는 뒤에 타고 다녔고.
 
 035. ANA CLARA: O Tico de quem você falou? O do Guarujá?
-    아나 클라라: 네가 말한 그 치쿠? 과루자 사는?
+    아나 클라라: 오빠가 말한 그 치쿠요? 과루자 사는?
 
 036. WESLEY: Esse. Ele mora aqui perto, no morro. Tem uma oficina de moto.
     웨슬리: 걔. 여기 근처 언덕 동네 살아. 오토바이 정비소 해.
@@ -127,7 +127,7 @@
     웨슬리: 못 본 지 한 5년 됐어. 내가 무심했지.
 
 038. ANA CLARA: Espera. Tô ouvindo um carro. É aí?
-    아나 클라라: 잠깐. 차 소리 들려. 거기야?
+    아나 클라라: 잠깐. 차 소리 들려요. 거기예요?
 
 039. WESLEY: É aqui. Uma caminhonete branca. Parou do lado do vermelho.
     웨슬리: 여기야. 흰색 픽업트럭. 빨간 컨테이너 옆에 섰어.
@@ -163,7 +163,7 @@
     웨슬리: 아나, 봉인 잘랐어. 손에 든 펜치 찍고 있어.
 
 050. ANA CLARA: Tá pegando o número do contêiner na mesma foto?
-    아나 클라라: 같은 사진에 컨테이너 번호도 나와?
+    아나 클라라: 같은 사진에 컨테이너 번호도 나와요?
 
 051. WESLEY: Tá. Número, alicate, lacre cortado. Tudo no mesmo quadro.
     웨슬리: 나와. 번호, 펜치, 잘린 봉인. 전부 한 화면에.
@@ -178,7 +178,7 @@
     지구: 여덟 곱하기 스물다섯… 200킬로. 저울이랑 똑같아요.
 
 055. ANA CLARA: Meu Deus. Wesley, você tá filmando também?
-    아나 클라라: 세상에. 웨슬리, 영상도 찍고 있어?
+    아나 클라라: 세상에. 웨슬리, 영상도 찍고 있어요?
 
 056. WESLEY: Foto. Vídeo de noite treme. Foto boa é foto viva.
     웨슬리: 사진. 밤엔 영상이 흔들려. 좋은 사진은 살아 있는 사진이야.
@@ -217,7 +217,7 @@
     발테르: 지금 가고 있어. 그쪽일 줄 알았어.
 
 068. ANA CLARA: Wesley, sai daí! Sai agora!
-    아나 클라라: 웨슬리, 거기서 나와! 당장!
+    아나 클라라: 웨슬리, 거기서 나와요! 당장!
 
 069. WESLEY: Tô saindo. A moto tá no posto, a trezentos metros.
     웨슬리: 나가고 있어. 오토바이는 주유소에 있어, 300미터 거리.
@@ -229,7 +229,7 @@
     지구: "그쪽일 줄 알았다"고 했어요? 어떻게 알았다는 거죠?
 
 072. ANA CLARA: Depois, Digo! Wesley, fala comigo!
-    아나 클라라: 나중에, 지구! 웨슬리, 말 좀 해!
+    아나 클라라: 나중에, 지구! 웨슬리, 말 좀 해요!
 
 073. WESLEY: Correndo. Na lama. A câmera tá no peito. Tá segura.
     웨슬리: 뛰고 있어. 진흙에서. 카메라는 가슴에 있어. 안전해.
@@ -247,7 +247,7 @@
     웨슬리: 뒤에 오토바이 두 대. 상향등 켰어.
 
 078. ANA CLARA: Vai pra balsa! Pra Santos!
-    아나 클라라: 페리 타! 산투스로!
+    아나 클라라: 페리 타요! 산투스로!
 
 079. WESLEY: Balsa? Fila de carro e câmera. Eu fico preso lá.
     웨슬리: 페리? 차 줄에 카메라에. 거기 갇혀.
@@ -271,7 +271,7 @@
     웨슬리: 이제 장터 골목. 바닥에 해체된 노점이 깔려 있어.
 
 086. ANA CLARA: Cuidado!
-    아나 클라라: 조심해!
+    아나 클라라: 조심해요!
 
 087. WESLEY: Passei. Um deles não passou. Ouvi o barulho.
     웨슬리: 지나갔어. 한 놈은 못 지나갔어. 소리 들었어.
@@ -286,7 +286,7 @@
     웨슬리: 모토보이 할 때 금요일마다 여기로 지름길 탔어.
 
 091. ANA CLARA: E ainda cabe? A viela?
-    아나 클라라: 아직 들어가져? 그 골목?
+    아나 클라라: 아직 들어가져요? 그 골목?
 
 092. WESLEY: Vamos descobrir agora.
     웨슬리: 지금 알게 되겠지.
@@ -301,13 +301,13 @@
     웨슬리: 반대편으로 나왔어. 뒤에 아무도 없어. 아나, 배터리 다 돼 가.
 
 096. ANA CLARA: Vai pra onde? Não volta pro terminal!
-    아나 클라라: 어디로 가? 터미널로 돌아가지 마!
+    아나 클라라: 어디로 가요? 터미널로 돌아가지 마요!
 
 097. WESLEY: Vou pro Tico. A oficina dele é aqui em cima.
     웨슬리: 치쿠한테 갈게. 정비소가 바로 위야.
 
 098. ANA CLARA: Liga quando chegar. Promete.
-    아나 클라라: 도착하면 전화해. 약속해.
+    아나 클라라: 도착하면 전화해요. 약속해요.
 
 099. WESLEY: Não liga pra mim. Eu ligo. Se o celular...
     웨슬리: 나한테 전화하지 마. 내가 할게. 휴대폰이…

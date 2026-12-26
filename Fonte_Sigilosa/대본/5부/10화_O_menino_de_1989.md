@@ -172,13 +172,13 @@
     치아구: 그건 에이전시가 낸다. 기꺼이.
 
 053. WESLEY: O Prates tava lá. Me atendeu pessoalmente. Perguntou se eu era de Brasília.
-    웨슬리: 프라치스가 있었어요. 직접 응대하더라고요. 나보고 브라질리아 사람이냐고 묻던데요.
+    웨슬리: 프라치스가 있었어요. 직접 응대하더라고요. 저보고 브라질리아 사람이냐고 묻던데요.
 
 054. WESLEY: Eu disse que era de São Paulo. Ele riu: "Paulista sempre tem pressa."
     웨슬리: 상파울루라고 했죠. 웃으면서 "파울리스타는 늘 바쁘죠" 하더라고요.
 
 055. ANA CLARA: E o sotaque? Perfeito?
-    아나 클라라: 억양은? 완벽했어?
+    아나 클라라: 억양은? 완벽했어요?
 
 056. WESLEY: Perfeito demais. Parecia locutor de rádio de Brasília.
     웨슬리: 너무 완벽해. 브라질리아 라디오 아나운서 같더라.
@@ -262,7 +262,7 @@
     달바: 잠깐만요. 89년 장부는 저 안쪽에 있어요. 끊지 마세요.
 
 083. ANA CLARA: "Aqui não acontece nada." Coitada. Tá acontecendo agora.
-    아나 클라라: "여긴 아무 일도 안 일어나요." 안됐다. 지금 일어나고 있는데.
+    아나 클라라: "여긴 아무 일도 안 일어나요." 안됐다. 지금 일어나고 있는데요.
 
 084. WESLEY: Cidade pequena guarda tudo. Até o que a cidade grande apaga.
     웨슬리: 작은 동네는 다 간직해. 큰 도시가 지우는 것까지.

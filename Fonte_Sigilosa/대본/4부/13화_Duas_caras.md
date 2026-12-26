@@ -34,7 +34,7 @@
     엘레나: 출처 둘. 내 규칙을 쓰는구나.
 
 007. DIGO: Então existe outra fonte. Outro ouvido. Quem é, Felipe?
-    지구: 그럼 다른 출처가 있다는 거네. 다른 귀. 누구야, 펠리피?
+    지구: 그럼 다른 출처가 있다는 거네요. 다른 귀. 누구야, 펠리피?
 
 008. FELIPE: Eu não sei. Juro. Ele só repetia: "Você não é o único, Felipe."
     펠리피: 몰라요. 맹세해요. 그 사람은 그 말만 했어요. 「너만 있는 게 아니야, 펠리피.」
@@ -49,7 +49,7 @@
     아나 클라라: 아니. 오늘은 나한테 말 걸지 마.
 
 012. WESLEY: O celular dele tá vibrando. Em cima da mesa. Número sem nome.
-    웨슬리: 쟤 휴대폰 진동 온다. 책상 위에서. 이름 없는 번호.
+    웨슬리: 쟤 휴대폰 진동 와요. 책상 위에서. 이름 없는 번호.
 
 013. TIAGO: Lê pra gente, Felipe. Em voz alta.
     치아구: 우리한테 읽어 줘, 펠리피. 소리 내서.
@@ -58,7 +58,7 @@
     펠리피: 「내일 19시. 같은 벤치. 다나카 관련 새 소식 가져와.」
 
 015. DIGO: Tanaka. Eles ainda acham que o Rafael Tanaka pode voltar pra Aurora.
-    지구: 다나카. 아직도 하파에우 다나카가 오로라로 돌아갈 수 있다고 생각하네.
+    지구: 다나카. 아직도 하파에우 다나카가 오로라로 돌아갈 수 있다고 생각하네요.
 
 016. BEATRIZ: Ninguém responde nada. Nem "ok", nem emoji. Desliga isso, Felipe.
     베아트리스: 아무도 답장하지 마세요. 「ok」도, 이모티콘도. 그거 꺼요, 펠리피.
@@ -142,7 +142,7 @@
     웨슬리: 진짜 그 사람이지. 그래도 쟤가 두들겨 맞는 건 보고 싶지 않아.
 
 043. HELENA: Beatriz, me diz o que é possível. Sem crime e sem mentir pro leitor.
-    엘레나: 베아트리스, 뭐가 가능한지 말해 줘. 범죄 없이, 독자한테 거짓말도 없이.
+    엘레나: 베아트리스, 뭐가 가능한지 말해 줘요. 범죄 없이, 독자한테 거짓말도 없이.
 
 044. BEATRIZ: Um encontro em lugar público. Ele vai como ele mesmo. Ninguém paga, ninguém ameaça.
     베아트리스: 공공장소에서의 만남. 본인으로서 가는 거예요. 아무도 돈 안 주고, 아무도 협박 안 하고.
@@ -178,7 +178,7 @@
     지구: 쟤 휴대폰은 내가 갖고 있을게요. 꺼서 서랍에, 내일까지.
 
 055. WESLEY: E ele dorme onde? Aqui?
-    웨슬리: 그럼 쟤는 어디서 자? 여기서?
+    웨슬리: 그럼 쟤는 어디서 자요? 여기서?
 
 056. HELENA: Aqui. No sofá lá de cima. Eu fico também.
     엘레나: 여기서. 위층 소파에서. 나도 남을게.
@@ -415,13 +415,13 @@
     베아트리스: 경찰서랑 쟤 어머니한테 전화했어요. 어머니도 아무것도 모르세요.
 
 134. ANA CLARA: Ele fugiu. Ou levaram ele. E eu nem sei qual dos dois eu prefiro.
-    아나 클라라: 도망쳤거나. 누가 데려갔거나. 근데 난 어느 쪽이 나은지도 모르겠어.
+    아나 클라라: 도망쳤거나. 누가 데려갔거나. 근데 전 어느 쪽이 나은지도 모르겠어요.
 
 135. WESLEY: Ele disse não, Ana. Na cara do coronel. Isso eu ouvi.
     웨슬리: 걔가 「아니요」라고 했어, 아나. 대령 면전에서. 그건 내가 들었어.
 
 136. ANA CLARA: Eu também ouvi, mano. Por isso tá doendo mais.
-    아나 클라라: 나도 들었어. 그래서 더 아픈 거야.
+    아나 클라라: 저도 들었어요. 그래서 더 아픈 거예요.
 
 137. TIAGO: Wesley, as fotos. Quantas dá pra publicar?
     치아구: 웨슬리, 사진. 몇 장이나 쓸 수 있어?

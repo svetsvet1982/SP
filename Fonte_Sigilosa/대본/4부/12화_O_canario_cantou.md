@@ -106,7 +106,7 @@
     지구: 그리고 기기에 이름이 있어요. 본인이 붙였죠. "파우타."
 
 031. ANA CLARA: Claro. A cachorra. Tudo nele é a cachorra.
-    아나 클라라: 그렇지. 강아지. 걔는 뭐든 다 강아지야.
+    아나 클라라: 그렇죠. 강아지. 걔는 뭐든 다 강아지예요.
 
 032. DIGO: O "Pauta" aparece aqui em duas madrugadas. Duas e catorze. Três e meia.
     지구: "파우타"가 새벽에 두 번 여기 접속해요. 두 시 십사 분. 세 시 반.
@@ -391,7 +391,7 @@
     엘레나: 알아, 펠리피. 그래서 아픈 거야.
 
 126. BEATRIZ: Felipe, o que você fez pode ser crime. O que fizeram com você também.
-    베아트리스: 펠리피, 당신이 한 일은 범죄일 수 있어요. 당신한테 한 짓도 그렇고요.
+    베아트리스: 펠리피, 펠리피가 한 일은 범죄일 수 있어요. 그 사람들이 펠리피한테 한 짓도 그렇고요.
 
 127. FELIPE: Vocês vão me entregar pra polícia?
     펠리피: 저 경찰에 넘기실 거예요?

@@ -31,7 +31,7 @@
     아나 클라라: 제시카는 베아트리스네 소파에서 이틀 밤 잤어요. 진짜로 잤대요.
 
 006. BEATRIZ: Ela dormiu. Eu, não. Os advogados da Pulso já mandaram três notificações.
-    베아트리스: 그 사람은 잤죠. 난 못 잤어요. Pulso 변호사들이 벌써 통지서를 세 통 보냈어요.
+    베아트리스: 그 사람은 잤죠. 전 못 잤어요. Pulso 변호사들이 벌써 통지서를 세 통 보냈어요.
 
 007. TIAGO: Dizendo o quê?
     치아구: 뭐라고요?
@@ -67,7 +67,7 @@
     치아구: 안 돼. 후보의 감사는 선전이 돼. 우린 선거운동 안 해.
 
 018. ANA CLARA: Eu disse que você ia dizer isso. Aí eles disseram que iam mandar flores.
-    아나 클라라: 당신이 그렇게 말할 거라고 했죠. 그랬더니 꽃을 보내겠대요.
+    아나 클라라: 치아구가 그렇게 말할 거라고 했죠. 그랬더니 꽃을 보내겠대요.
 
 019. TIAGO: Flores também não. Se quiserem, mandem pro hospital da Helena.
     치아구: 꽃도 안 돼. 굳이 보내고 싶으면 엘레나 병원으로 보내라고 해.
@@ -85,7 +85,7 @@
     타이나: 파일 두 개를 분석했습니다. 게시된 영상, 그리고 사진기자의 원본.
 
 024. WESLEY: O meu. Gravado do carro, com teleobjetiva, na recepção da embaixada.
-    웨슬리: 내 거요. 대사관 리셉션 때 차에서 망원렌즈로 찍은 거.
+    웨슬리: 제 거예요. 대사관 리셉션 때 차에서 망원렌즈로 찍은 거.
 
 025. TAINÁ: O vídeo falso tem quarenta e dois segundos. Trinta quadros por segundo.
     타이나: 가짜 영상은 42초입니다. 초당 30프레임.

@@ -37,13 +37,13 @@
     지구: 지원자가 아기였을 때 사진이요. "전 태어날 때부터 기자였습니다"래요.
 
 008. ANA CLARA: Esse aí eu quero entrevistar. Só pela coragem.
-    아나 클라라: 그 사람은 내가 면접 보고 싶다. 용기 하나만 보고.
+    아나 클라라: 그 사람은 내가 면접 보고 싶네요. 용기 하나만 보고.
 
 009. BEATRIZ: Antes da reportagem da merenda, ninguém mandava currículo pra cá.
     베아트리스: 급식 기사 전엔 아무도 여기로 이력서 안 보냈는데요.
 
 010. HELENA: Antes ninguém sabia que a gente existia. Agora sabem até onde o Tiago estaciona.
-    엘레나: 전엔 우리가 있는 줄도 몰랐지. 이젠 치아구가 어디 주차하는지까지 알아.
+    엘레나: 전엔 우리가 있는 줄도 몰랐죠. 이젠 치아구가 어디 주차하는지까지 알아요.
 
 011. TIAGO: Muito engraçado, Helena. Quatro pneus novos. Bom, novos não. Usados.
     치아구: 아주 웃기네요, 엘레나. 새 타이어 네 개. 뭐, 새 건 아니고. 중고요.
@@ -175,7 +175,7 @@
     펠리피: 파우타요. 취재 아이템이요.
 
 054. ANA CLARA: Mentira! Ele chamou o cachorro de Pauta!
-    아나 클라라: 말도 안 돼! 강아지 이름을 '파우타'라고 지었대!
+    아나 클라라: 말도 안 돼! 강아지 이름을 '파우타'라고 지었대요!
 
 055. HELENA: Última pergunta. Um amigo me disse: não confie em ninguém novo.
     엘레나: 마지막 질문. 어떤 친구가 그러더라. 새로 오는 사람은 믿지 말라고.
@@ -325,7 +325,7 @@
     치아구: 페하스 그룹 창고 얘기를 했어요. 거기 쌀만 있는 게 아니래요.
 
 104. WESLEY: O galpão que eu filmei. Tinha carga pra exportação lá dentro.
-    웨슬리: 내가 찍은 그 창고. 안에 수출용 화물이 있었죠.
+    웨슬리: 제가 찍은 그 창고. 안에 수출용 화물이 있었죠.
 
 105. TIAGO: Ele disse "caixas de metal que ninguém abre". E depois: "Siga os contêineres."
     치아구: "아무도 안 여는 쇠상자"라고 했어요. 그리고 "컨테이너를 따라가세요."
@@ -352,7 +352,7 @@
     엘레나: 강아지 이름을 파우타라고 지은 인턴이지. 아주 위험해.
 
 113. WESLEY: O moleque sabe até o meu café. Se for espião, é espião bom.
-    웨슬리: 그 녀석 내 커피까지 알아요. 스파이면 유능한 스파이네.
+    웨슬리: 그 녀석 제 커피까지 알아요. 스파이면 유능한 스파이네.
 
 114. TIAGO: Eu não tô falando do Felipe. Tô falando de fonte nova, de gente que aparece.
     치아구: 펠리피 얘기하는 게 아니에요. 새 취재원, 갑자기 나타나는 사람들 얘기예요.
@@ -391,7 +391,7 @@
     엘레나: 그리고 세 가지 규칙 기억해. 특히 세 번째.
 
 126. ANA CLARA: Sempre uma saída. Eu sei, eu sei.
-    아나 클라라: 언제나 출구를 만든다. 알아요, 알아.
+    아나 클라라: 언제나 출구를 만든다. 알아요, 알아요.
 
 127. FELIPE: Pastel chegou! Posso entrar? Ainda tá quente!
     펠리피: 파스텔 왔어요! 들어가도 돼요? 아직 뜨거워요!
@@ -400,7 +400,7 @@
     치아구: 들어와, 펠리피. 회의 끝.
 
 129. BEATRIZ: Ele lembrou do palmito. Tá bom, eu já gosto dele.
-    베아트리스: 팔미토 기억했네. 그래요, 벌써 맘에 들어요.
+    베아트리스: 팔미토 기억했네요. 그래요, 벌써 맘에 들어요.
 
 130. TIAGO: Felipe, à tarde me ajuda com as caixas da merenda. Vão pro arquivo morto.
     치아구: 펠리피, 오후엔 급식 상자 정리 좀 도와줘. 보관 창고로 갈 거야.

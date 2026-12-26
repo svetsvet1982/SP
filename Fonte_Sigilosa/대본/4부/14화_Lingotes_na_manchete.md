@@ -148,13 +148,13 @@
     치아구: 끊었어요.
 
 045. ANA CLARA: Ele falou de mim? Falou de mim, não falou?
-    아나 클라라: 내 얘기 했죠? 내 얘기 한 거 맞죠?
+    아나 클라라: 제 얘기 했죠? 제 얘기 한 거 맞죠?
 
 046. TIAGO: Mandou lembranças pra moça de Capão Redondo.
     치아구: 카팡 헤동두 아가씨한테 안부 전하래.
 
 047. ANA CLARA: Velho educado. Esse é o pior tipo.
-    아나 클라라: 예의 바른 노인네. 제일 질 나쁜 부류야.
+    아나 클라라: 예의 바른 노인네. 제일 질 나쁜 부류예요.
 
 048. BEATRIZ: A frase entra inteira. Entre aspas, sem adjetivo. Isso é publicável.
     베아트리스: 그 문장 그대로 넣어요. 따옴표 안에, 형용사 없이. 이건 게재 가능해요.
@@ -244,7 +244,7 @@
     레치시아: 그리고 프레드가 당신 찾았대요, 다나카. 당신이 「퍼포먼스가 엄청 좋았다」고.
 
 077. DIGO: Diz pra ele que eu entreguei resultado. Só não pra ele.
-    지구: 결과는 확실히 냈다고 전해 줘요. 다만 그 사람한테가 아니라서 그렇지.
+    지구: 결과는 확실히 냈다고 전해 줘요. 다만 그 사람한테가 아니라서 그렇죠.
 
 078. TIAGO: Agora o combustível. A segunda matéria sai às duas da tarde.
     치아구: 이제 연료 차례야. 두 번째 기사는 오후 2시에 나가.
@@ -289,7 +289,7 @@
     마르쿠스: 벌써 핀테크 새 규정을 요구하는 상원의원도 있어. 「은행 아닌 은행」이라나.
 
 092. TIAGO: Os mesmos que andavam no jatinho da Aurora?
-    치아구: 오로라 전용기 타고 다니던 그 사람들이?
+    치아구: 오로라 전용기 타고 다니던 그 사람들이요?
 
 093. MARCOS: Alguns. Aqui em Brasília, ninguém diz não. Nem pra regra nova, nem pro jatinho.
     마르쿠스: 몇 명은. 여기 브라질리아에선 아무도 '아니오'라고 안 해. 새 규정에도, 전용기에도.

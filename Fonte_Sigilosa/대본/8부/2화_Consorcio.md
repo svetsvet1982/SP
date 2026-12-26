@@ -157,7 +157,7 @@
     마르틴: 주식회사 넷, 국경 근처 농장 하나, 그리고 등기소에 친구가 아주 많죠.
 
 048. WESLEY: Fazenda na fronteira. Bom lugar pra quem um dia precisa sumir.
-    웨슬리: 국경 농장이라. 언젠가 사라져야 할 사람한텐 딱 좋은 데네.
+    웨슬리: 국경 농장이라. 언젠가 사라져야 할 사람한텐 딱 좋은 데네요.
 
 049. LUKAS: Agora o mais difícil. As línguas e as leis são diferentes. Os horários também.
     루카스: 이제 제일 어려운 거. 언어도 법도 다르죠. 시간도요.

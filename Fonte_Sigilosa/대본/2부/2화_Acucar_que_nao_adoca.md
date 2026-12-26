@@ -58,10 +58,10 @@
     지구: 설탕.
 
 015. ANA CLARA: Açúcar? Eu esperava cocaína, no mínimo.
-    아나 클라라: 설탕? 최소한 코카인은 기대했는데.
+    아나 클라라: 설탕? 최소한 코카인은 기대했는데요.
 
 016. DIGO: Você não errou. Cocaína dentro do açúcar.
-    지구: 틀리진 않았어. 설탕 안에 코카인.
+    지구: 틀리진 않았어요. 설탕 안에 코카인.
 
 017. HELENA: Fecha a porta, Wesley.
     엘레나: 문 닫아, 웨슬리.
@@ -115,13 +115,13 @@
     지구: FerrazLog 운송물류. 페하스 그룹 계열. 본사는 산투스.
 
 034. WESLEY: O galpão que eu filmei. Os contêineres saíam de lá?
-    웨슬리: 내가 찍은 창고. 컨테이너가 거기서 나갔던 거예요?
+    웨슬리: 제가 찍은 창고. 컨테이너가 거기서 나갔던 거예요?
 
 035. DIGO: Ainda não sei. O galpão fica em São Paulo. A carga desce de caminhão.
     지구: 아직 몰라요. 창고는 상파울루에 있어요. 화물은 트럭으로 내려가고요.
 
 036. ANA CLARA: Açúcar que não adoça. Dá até título de matéria.
-    아나 클라라: 달지 않은 설탕. 기사 제목으로도 되겠다.
+    아나 클라라: 달지 않은 설탕. 기사 제목으로도 되겠네요.
 
 037. HELENA: Título depois. Digo, e o exportador? Era sempre o mesmo?
     엘레나: 제목은 나중에. 지구, 수출업자는? 매번 같았어?
@@ -145,7 +145,7 @@
     웨슬리: 거긴 이름은 알아요. 좌안에 있어요, 과루자 쪽.
 
 044. ANA CLARA: Você conhece tudo na Baixada, né, mano?
-    아나 클라라: 너 바이샤다는 다 알지, 그치?
+    아나 클라라: 바이샤다는 다 알죠, 그쵸?
 
 045. WESLEY: Passei a infância no Guarujá. Meu amigo Tico ainda mora lá. Tem oficina de moto.
     웨슬리: 어린 시절을 과루자에서 보냈어. 친구 치쿠가 아직 거기 살아. 오토바이 정비소 해.
@@ -166,7 +166,7 @@
     베아트리스: 흥미롭네요. 그럼 제당 공장은 아무것도 몰랐을지도요.
 
 051. HELENA: Ou sabia e fingia. A gente não sabe. Ainda.
-    엘레나: 아니면 알면서 모른 척했거나. 우린 몰라. 아직은.
+    엘레나: 아니면 알면서 모른 척했거나요. 우린 몰라요. 아직은.
 
 052. TIAGO: Digo, quanto vale uma carga dessas? Em dinheiro.
     치아구: 지구, 그런 화물은 얼마나 해? 돈으로.
@@ -370,7 +370,7 @@
     웨슬리: 치쿠가 하역 인부 몇 명 알아요. 근데 인부들은 말을 잘 안 해요. 무서워하죠.
 
 119. ANA CLARA: Medo de quê?
-    아나 클라라: 뭘 무서워해?
+    아나 클라라: 뭘 무서워해요?
 
 120. WESLEY: De perder o emprego. Ou coisa pior.
     웨슬리: 일자리 잃는 거. 아니면 더 나쁜 거.

@@ -76,7 +76,7 @@
     제: 두 판 튀길게. 브라질리아엔 빵지케이주는 있어도 진짜 파스텔은 없거든.
 
 021. BEATRIZ: Vamos ao papel. Pra CPI, você é testemunha. Pro texto, você é investigado.
-    베아트리스: 서류로 갑시다. CPI 말로는 당신은 증인이에요. 문구상으로는 피의자고요.
+    베아트리스: 서류로 갑시다. CPI 말로는 치아구는 증인이에요. 문구상으로는 피의자고요.
 
 022. TIAGO: Você já disse isso na quinta, doutora. Qual é a diferença na prática?
     치아구: 목요일에도 그 말 하셨잖아요, 변호사님. 실제로는 뭐가 다른데요?
@@ -118,7 +118,7 @@
     아나 클라라: 비앙카는 저잖아요. 그건 이미 알고요. 뭘 원하는 거예요, 제 사인?
 
 035. BEATRIZ: Querem que o Tiago diga que você entrou com nome falso. Ao vivo. Sob compromisso.
-    베아트리스: 당신이 가짜 이름으로 들어갔다고 치아구 입으로 말하게 하고 싶은 거예요. 생중계로. 서약한 채로.
+    베아트리스: 아나 클라라가 가짜 이름으로 들어갔다고 치아구 입으로 말하게 하고 싶은 거예요. 생중계로. 서약한 채로.
 
 036. TIAGO: E aí a infiltração vira crime de falsidade. Na boca do próprio editor.
     치아구: 그럼 잠입이 신분 위장 범죄가 되는 거지. 편집장 본인 입으로.
@@ -220,61 +220,61 @@
     치아구: 지금 가요, 제. 다들, 한 시간 안에 짐 싸.
 
 069. WESLEY: Tiago. Aqui no depósito do Zé ninguém ouve. Quatro dias. Quando você vai contar?
-    웨슬리: 치아구. 제 아저씨 창고에선 아무도 못 들어. 나흘이야. 언제 말할 거야?
+    웨슬리: 치아구. 제 아저씨 창고에선 아무도 못 들어요. 나흘이에요. 언제 말할 거예요?
 
 070. TIAGO: Em Brasília. Hoje à noite. Depois que ele for embora.
     치아구: 브라질리아에서. 오늘 밤. 그 사람이 간 다음에.
 
 071. WESLEY: Por que não aqui? O Digo acabou de pedir pra mandar tudo pra ele.
-    웨슬리: 왜 여기선 안 돼? 지구가 방금 전부 그 사람한테 보내자고 했잖아.
+    웨슬리: 왜 여기선 안 돼요? 지구가 방금 전부 그 사람한테 보내자고 했잖아요.
 
 072. TIAGO: Por isso. Se eles soubessem hoje, o Marcos ia perceber na voz deles.
     치아구: 그러니까. 오늘 알게 되면, 마르쿠스가 다들 목소리에서 눈치챌 거야.
 
 073. WESLEY: E na sua voz ele não percebe?
-    웨슬리: 네 목소리에선 눈치 못 채고?
+    웨슬리: 치아구 목소리에선 눈치 못 채고요?
 
 074. TIAGO: A minha voz já é desconfiada desde mil novecentos e noventa e oito.
     치아구: 내 목소리는 1998년부터 원래 의심이 많았어.
 
 075. WESLEY: É. Isso é verdade.
-    웨슬리: 그래. 그건 맞아.
+    웨슬리: 그래요. 그건 맞아요.
 
 076. TIAGO: E tem outra coisa. Eu quero ver a cara dele antes. Com a foto na cabeça.
     치아구: 그리고 또 있어. 그 전에 그 사람 얼굴을 보고 싶어. 사진을 머릿속에 넣은 채로.
 
 077. WESLEY: Pra quê?
-    웨슬리: 뭐 하러?
+    웨슬리: 뭐 하러요?
 
 078. TIAGO: Pra saber se eu ainda acredito nele. Ou se só queria acreditar.
     치아구: 내가 아직 그 사람을 믿는지 알려고. 아니면 그냥 믿고 싶었던 건지.
 
 079. WESLEY: E se eu estivesse errado? Se fosse outro cara de camisa azul?
-    웨슬리: 내가 틀렸으면? 파란 셔츠 입은 다른 남자였으면?
+    웨슬리: 제가 틀렸으면요? 파란 셔츠 입은 다른 남자였으면요?
 
 080. TIAGO: Você ampliou vinte vezes. Eu ampliei mais trinta, sozinho, no domingo.
     치아구: 넌 스무 번 확대했지. 난 일요일에 혼자 서른 번 더 했어.
 
 081. WESLEY: No dia da eleição? Em vez de votar?
-    웨슬리: 선거 날에? 투표는 안 하고?
+    웨슬리: 선거 날에요? 투표는 안 하고요?
 
 082. TIAGO: Depois de votar. Voto é sagrado. Mas a foto não mudou nenhuma vez.
     치아구: 투표하고 나서. 투표는 신성한 거니까. 근데 사진은 한 번도 안 바뀌더라.
 
 083. WESLEY: Vinte e cinco anos de Congresso, Tiago. Ele te ensinou a fazer tesourinha.
-    웨슬리: 국회 25년이야, 치아구. 너한테 테조리냐 도는 법도 가르쳐 줬잖아.
+    웨슬리: 국회 25년이에요, 치아구. 치아구한테 테조리냐 도는 법도 가르쳐 줬잖아요.
 
 084. TIAGO: E onde ficava a melhor padaria da cidade. Na quadra ao lado.
     치아구: 그리고 도시 최고의 빵집이 어딘지도. 바로 옆 블록.
 
 085. WESLEY: A mesma padaria.
-    웨슬리: 바로 그 빵집.
+    웨슬리: 바로 그 빵집이요.
 
 086. TIAGO: A mesma. Como se ele quisesse que alguém visse.
     치아구: 그 빵집. 누가 보길 바라기라도 한 것처럼.
 
 087. WESLEY: Ou como se ele achasse que ninguém ia olhar.
-    웨슬리: 아니면 아무도 안 볼 거라고 생각한 것처럼.
+    웨슬리: 아니면 아무도 안 볼 거라고 생각한 것처럼요.
 
 088. ZÉ: Rapazes! As caixas não descem sozinhas! Tão fofocando aí embaixo?
     제: 이 녀석들아! 상자가 혼자 내려가냐! 아래서 수다 떠는 거냐?
@@ -316,7 +316,7 @@
     마르쿠스: 그 변호사 참… 알았어. 그럼 여섯 시, 도착장에서. 피켓까지 들고.
 
 101. WESLEY: Ele parecia tão normal no telefone.
-    웨슬리: 전화로는 너무 평범해 보였어.
+    웨슬리: 전화로는 너무 평범해 보였어요.
 
 102. TIAGO: É isso que me assusta. Vamos, as caixas do Zé.
     치아구: 그게 무서운 거야. 가자, 제 아저씨 상자.
@@ -331,25 +331,25 @@
     치아구: 웨슬리가 비행기 무서워해. 누가 손 잡아 줘야지.
 
 106. WESLEY: Eu?... É. Tenho. Muito. Desde criança.
-    웨슬리: 내가?… 응. 무서워. 엄청. 어릴 때부터.
+    웨슬리: 제가요?… 응. 무서워. 엄청. 어릴 때부터.
 
 107. ANA CLARA: Mentira. Você pilotava moto na Marginal na chuva, mano.
-    아나 클라라: 거짓말. 너 비 오는 날 마르지나우에서 오토바이 몰았잖아.
+    아나 클라라: 거짓말. 웨슬리는 비 오는 날 마르지나우에서 오토바이 몰았잖아요.
 
 108. WESLEY: Moto não voa, Ana.
     웨슬리: 오토바이는 안 날잖아, 아나.
 
 109. ANA CLARA: Tá. Aproveitem o banheiro. Eu vou dormir até o Planalto.
-    아나 클라라: 그래. 화장실 잘 쓰세요. 난 플라나우투까지 잘래.
+    아나 클라라: 그래요. 화장실 잘 쓰세요. 전 플라나우투까지 잘래요.
 
 110. WESLEY: Você mente bem demais, Tiago. Isso me preocupa.
-    웨슬리: 너 거짓말 너무 잘한다, 치아구. 그게 걱정돼.
+    웨슬리: 거짓말 너무 잘해요, 치아구. 그게 걱정돼요.
 
 111. TIAGO: Eu não minto. Eu escolho o que não falo. Aprendi com a Beatriz.
     치아구: 거짓말 안 해. 말 안 할 걸 고르는 거지. 베아트리스한테 배웠어.
 
 112. WESLEY: Daqui a duas horas você vai abraçar ele. Como se nada tivesse acontecido.
-    웨슬리: 두 시간 뒤에 그 사람을 껴안을 거잖아. 아무 일 없었던 것처럼.
+    웨슬리: 두 시간 뒤에 그 사람을 껴안을 거잖아요. 아무 일 없었던 것처럼.
 
 113. TIAGO: Como se nada tivesse acontecido. Vou repetir isso até pousar.
     치아구: 아무 일 없었던 것처럼. 착륙할 때까지 되뇔 거야.
@@ -367,37 +367,37 @@
     바누자: 용기는 아침 비행기에서 다 떨어졌어요, 손님. 그래도 과자는 맛있어요.
 
 118. WESLEY: Tiago, posso perguntar uma coisa feia?
-    웨슬리: 치아구, 안 좋은 거 하나 물어봐도 돼?
+    웨슬리: 치아구, 안 좋은 거 하나 물어봐도 돼요?
 
 119. TIAGO: Hoje é dia de coisa feia. Pergunta.
     치아구: 오늘은 안 좋은 거 묻는 날이야. 물어봐.
 
 120. WESLEY: Se fosse a Ana na foto, você ia esperar quatro dias pra falar?
-    웨슬리: 사진에 있는 게 아나였으면, 말하는 데 나흘이나 기다렸을까?
+    웨슬리: 사진에 있는 게 아나였으면, 말하는 데 나흘이나 기다렸을까요?
 
 121. TIAGO: Não sei. Talvez nem quatro horas. Talvez eu nunca falasse.
     치아구: 모르겠어. 네 시간도 안 기다렸을지도. 아예 말 안 했을지도 모르고.
 
 122. WESLEY: Foi o que eu pensei. Quanto mais perto, mais difícil.
-    웨슬리: 나도 그렇게 생각했어. 가까울수록 더 어렵지.
+    웨슬리: 저도 그렇게 생각했어요. 가까울수록 더 어렵죠.
 
 123. TIAGO: Se eu tivesse olhado com mais atenção aquela noite no Lago Sul...
     치아구: 그날 밤 라구 술에서 좀 더 자세히 봤더라면…
 
 124. WESLEY: Eu tirei a foto. Só peguei as costas do homem. Lembra?
-    웨슬리: 내가 사진 찍었지. 그 남자 뒷모습만 잡혔어. 기억나?
+    웨슬리: 제가 사진 찍었죠. 그 남자 뒷모습만 잡혔어요. 기억나요?
 
 125. TIAGO: Lembro. Ele disse "uma fonte antiga". E eu aceitei. Como sempre.
     치아구: 기억나. "옛날 취재원"이라고 했지. 그리고 난 받아들였어. 늘 그랬듯이.
 
 126. WESLEY: Quer que eu procure essa foto hoje à noite?
-    웨슬리: 오늘 밤에 그 사진 찾아볼까?
+    웨슬리: 오늘 밤에 그 사진 찾아볼까요?
 
 127. TIAGO: Quero. Mas quem compara é o Digo. Ele vai querer provar que é mentira.
     치아구: 응. 근데 비교는 지구가 해. 걔는 거짓이라는 걸 증명하고 싶어 할 거야.
 
 128. WESLEY: E se ele conseguir provar?
-    웨슬리: 증명해 내면?
+    웨슬리: 증명해 내면요?
 
 129. TIAGO: Aí eu pago o jantar pra todo mundo. E peço desculpa ao Marcos.
     치아구: 그럼 내가 모두 저녁 쏜다. 그리고 마르쿠스한테 사과하고.
@@ -418,7 +418,7 @@
     지구: 뭐라고 써 있어요? 「Agência Lume — Excursão CPI」? 단체관광 피켓을 만들었어요!
 
 135. WESLEY: Tiago. Respira.
-    웨슬리: 치아구. 숨 쉬어.
+    웨슬리: 치아구. 숨 쉬어요.
 
 136. TIAGO: Tô respirando. Quinze por cento de umidade, mas tô.
     치아구: 쉬고 있어. 습도 15퍼센트지만, 쉬고 있어.

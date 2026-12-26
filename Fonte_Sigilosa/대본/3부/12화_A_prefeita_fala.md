@@ -46,7 +46,7 @@
     베아트리스: 그럼 동의서를 읽어 드려요. 전부. 천천히.
 
 011. HELENA: Pode deixar. Eu leio.
-    엘레나: 걱정 마. 내가 읽을게.
+    엘레나: 걱정 마요. 제가 읽을게요.
 
 012. BEATRIZ: E é importante que ela saiba que pode desistir. Até o último minuto.
     베아트리스: 그리고 마지막 순간까지 그만둘 수 있다는 걸 꼭 아셔야 해요.
@@ -73,7 +73,7 @@
     엘레나: 오늘은 아니야, 지구. 오늘은 도나 시다의 날이야.
 
 020. WESLEY: Falando nela. Tem um carro parando lá embaixo. É ela, com a prima.
-    웨슬리: 말하니까 오시네. 밑에 차 한 대 서요. 그분이에요, 사촌이랑.
+    웨슬리: 말하니까 오시네요. 밑에 차 한 대 서요. 그분이에요, 사촌이랑.
 
 021. DONA CIDA: Bom dia, gente. Desculpa a demora. Aqui é tudo longe, né?
     도나 시다: 다들 안녕하세요. 늦어서 미안해요. 여긴 뭐든 다 멀죠?
@@ -268,7 +268,7 @@
     베아트리스: 녹화본 보여 줘요. 전부. 서명한 동의서도.
 
 085. HELENA: Tá aqui. Ela leu e assinou. Com a voltinha no "C".
-    엘레나: 여기. 읽고 서명하셨어. 'C'에 고리 달아서.
+    엘레나: 여기요. 읽고 서명하셨어요. 'C'에 고리 달아서요.
 
 086. BEATRIZ: Ótimo. Agora a pergunta de sempre. Isso é publicável?
     베아트리스: 좋아요. 이제 늘 하는 질문. 이거 보도할 수 있나?
@@ -309,8 +309,8 @@
 098. MIRELA: Sobre o quê, exatamente?
     미렐라: 정확히 무엇에 관해서죠?
 
-099. TIAGO: Sobre um hospital em Goiás que não existe. Prazo: amanhã, seis da tarde.
-    치아구: 고이아스에 존재하지 않는 병원에 관해서요. 기한은 내일 오후 6시예요.
+099. TIAGO: Sobre um hospital em Goiás que não existe. Prazo: segunda, seis da tarde.
+    치아구: 고이아스에 존재하지 않는 병원에 관해서요. 기한은 월요일 오후 6시예요.
 
 100. MIRELA: Vou verificar e retorno, senhor Tiago. Boa tarde.
     미렐라: 확인해 보고 연락드리겠습니다, 치아구 씨. 좋은 오후 되세요.
@@ -418,7 +418,7 @@
     베아트리스: 바로 그거예요, 도나 시다. 의원 예산은 국가 기밀이 아니에요. 공공의 돈이에요.
 
 135. HELENA: Então a ameaça é vazia?
-    엘레나: 그럼 빈 협박이야?
+    엘레나: 그럼 빈 협박이에요?
 
 136. BEATRIZ: Juridicamente, quase. Mas processo não serve pra ganhar. Serve pra assustar. E custa caro.
     베아트리스: 법적으론 거의요. 근데 소송은 이기려고 하는 게 아니에요. 겁주려고 하는 거죠. 그리고 비싸요.

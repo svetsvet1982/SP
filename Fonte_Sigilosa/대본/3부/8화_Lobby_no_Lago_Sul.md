@@ -16,7 +16,7 @@
 ## 대본
 
 001. WESLEY: Ponte JK. O Lago Sul é do outro lado. Aqui até ponte tem arquiteto famoso.
-    웨슬리: JK 다리예요. 건너편이 라구 술이고. 여긴 다리도 유명 건축가 작품이네.
+    웨슬리: JK 다리예요. 건너편이 라구 술이고. 여긴 다리도 유명 건축가 작품이네요.
 
 002. MARCOS: Bem-vindos ao Lago Sul. Aqui mora quem decide. Ou quem paga quem decide.
     마르쿠스: 라구 술에 온 걸 환영해. 여긴 결정하는 사람이 살아. 아니면 결정하는 사람한테 돈 대는 사람이.
@@ -52,10 +52,10 @@
     마르쿠스: 누가 물으면 기자라고 해. 로비스트 파티에 기자가 오는 건 흔한 일이야.
 
 013. WESLEY: Eu fico no carro, na rua de trás. Com a lente grande.
-    웨슬리: 난 뒷길에 차 세워 두고 있을게요. 망원렌즈 끼고.
+    웨슬리: 전 뒷길에 차 세워 두고 있을게요. 망원렌즈 끼고.
 
 014. TIAGO: Fone no ouvido, Wesley. Eu vou falando baixinho.
-    치아구: 이어폰 꽂아요, 웨슬리. 내가 작게 계속 말할게요.
+    치아구: 이어폰 꽂아, 웨슬리. 내가 작게 계속 말할게.
 
 015. MARCOS: Peraí, meu celular. Oi, Gabriel. Agora não, filho. Tô trabalhando.
     마르쿠스: 잠깐, 전화 왔다. 어, 가브리에우. 지금은 안 돼, 아들. 일하는 중이야.
@@ -73,7 +73,7 @@
     마르쿠스: 괜찮아. 스물 몇 살짜리 아들들이 다 그렇지. 다 왔다.
 
 020. WESLEY: Olha esse portão. Mais segurança que no Congresso.
-    웨슬리: 저 대문 좀 봐요. 의회보다 경비가 더 삼엄하네.
+    웨슬리: 저 대문 좀 봐요. 의회보다 경비가 더 삼엄하네요.
 
 021. HEITOR: Marcos Prado! O homem que sabe de tudo antes do Diário Oficial!
     에이토르: 마르쿠스 프라두! 관보보다 먼저 다 아는 사람!
@@ -106,7 +106,7 @@
     에이토르: 공식적으론 안 왔죠. 실례할게요, 방금 장관 한 분이 오셨네.
 
 031. TIAGO: Wesley, tá ouvindo? Jardim enorme, piscina, um quarteto tocando bossa nova.
-    치아구: 웨슬리, 들려요? 정원은 엄청 넓고, 수영장 있고, 사중주가 보사노바 연주해요.
+    치아구: 웨슬리, 들려? 정원은 엄청 넓고, 수영장 있고, 사중주가 보사노바 연주해.
 
 032. WESLEY: Daqui eu vejo os carros. Muita placa oficial estacionada na rua.
     웨슬리: 여기선 차들이 보여요. 관용 번호판이 길에 잔뜩 서 있어요.
@@ -160,7 +160,7 @@
     마르쿠스: 상원의원은 늦게 와. 상원의원은 늘 늦게 오지. 그게 거물의 표시야.
 
 049. TIAGO: Wesley, guarda isso. Embaixada, Planalto, agro. Só falta o dinheiro.
-    치아구: 웨슬리, 기억해 둬요. 대사관, 대통령궁, 농업. 돈만 빠졌네.
+    치아구: 웨슬리, 기억해 둬. 대사관, 대통령궁, 농업. 돈만 빠졌네.
 
 050. WESLEY: O dinheiro chegou agora. Carro preto, placa de São Paulo. Adesivo da FerrazLog no vidro.
     웨슬리: 돈 방금 도착했어요. 검은 차, 상파울루 번호판. 유리에 FerrazLog 스티커.
@@ -316,13 +316,13 @@
     에이토르: 나한테요, 치아구. 늘 나한테지. 테라스 가 봐요. 브라질리아 최고의 경치예요.
 
 101. TIAGO: Wesley, tô no terraço. O lago tá escuro. Tem duas pessoas lá na ponta.
-    치아구: 웨슬리, 테라스예요. 호수가 캄캄해요. 저 끝에 두 사람이 있어요.
+    치아구: 웨슬리, 테라스야. 호수가 캄캄해. 저 끝에 두 사람이 있어.
 
 102. WESLEY: Tô vendo pela lente. Um senhor de cabelo branco. E um cara de terno azul.
     웨슬리: 렌즈로 보여요. 백발 노신사 한 명. 그리고 파란 양복 입은 남자.
 
 103. TIAGO: É o Valadares. Vou ficar atrás da palmeira. Não fala nada agora.
-    치아구: 발라다리스예요. 야자수 뒤에 있을게요. 지금은 아무 말 하지 마요.
+    치아구: 발라다리스야. 야자수 뒤에 있을게. 지금은 아무 말 하지 마.
 
 104. VALADARES: Mauro, a noite está seca, mas o vinho está ótimo. Pelo menos isso.
     발라다리스: 마우루, 밤공기는 건조해도 와인은 훌륭하네. 그거라도 다행이지.
@@ -364,7 +364,7 @@
     웨슬리: 치아구, 조심해요. 상원의원 경호원 하나가 테라스로 가요.
 
 117. TIAGO: Tô saindo.
-    치아구: 빠질게요.
+    치아구: 빠질게.
 
 118. VALADARES: Tiago Moreira! Atrás de uma palmeira? Que jeito curioso de apreciar a vista.
     발라다리스: 치아구 모레이라! 야자수 뒤에서? 경치 감상하는 방법 한번 특이하군.
@@ -406,13 +406,13 @@
     발라다리스: 좋은 기자는 나랑 점심 먹는 기자야. 남의 집 저녁은 체하기 십상이지.
 
 131. TIAGO: Wesley, cadê o Marcos? Não vejo ele faz meia hora.
-    치아구: 웨슬리, 마르쿠스 어디 있어요? 30분째 안 보여요.
+    치아구: 웨슬리, 마르쿠스 어디 있어? 30분째 안 보여.
 
 132. WESLEY: Não sei. Do carro eu só vejo o jardim da frente.
     웨슬리: 몰라요. 차에선 앞 정원밖에 안 보여요.
 
 133. TIAGO: Vou dar uma volta pela piscina.
-    치아구: 수영장 쪽으로 한 바퀴 돌아볼게요.
+    치아구: 수영장 쪽으로 한 바퀴 돌아볼게.
 
 134. ANDERS: Senhor Moreira, já vai embora? A festa está só começando.
     안데르스: 모레이라 씨, 벌써 가세요? 파티는 이제 시작인데요.
@@ -424,28 +424,28 @@
     안데르스: 프라두 씨요? 정원 안쪽으로 가는 걸 봤어요. 나무들 근처로.
 
 137. TIAGO: Obrigado. Wesley, achei. Ele tá no canto escuro, perto do muro.
-    치아구: 고마워요. 웨슬리, 찾았어요. 담장 옆 어두운 구석에 있어요.
+    치아구: 고마워요. 웨슬리, 찾았어. 담장 옆 어두운 구석에 있어.
 
 138. WESLEY: Sozinho?
     웨슬리: 혼자요?
 
 139. TIAGO: Não. Tá falando com alguém. Um homem. De costas pra mim.
-    치아구: 아뇨. 누구랑 얘기하고 있어요. 남자예요. 나한테 등을 지고 있어요.
+    치아구: 아니. 누구랑 얘기하고 있어. 남자야. 나한테 등을 지고 있어.
 
 140. WESLEY: Dá pra ver o rosto?
     웨슬리: 얼굴 보여요?
 
 141. TIAGO: Não. A luz da piscina tá atrás dele. Só vejo a silhueta.
-    치아구: 아뇨. 수영장 조명이 그 사람 뒤에 있어요. 실루엣밖에 안 보여요.
+    치아구: 아니. 수영장 조명이 그 사람 뒤에 있어. 실루엣밖에 안 보여.
 
 142. WESLEY: Conversa longa?
     웨슬리: 오래 얘기해요?
 
 143. TIAGO: Curta. Muito curta. O homem já tá indo embora. Pelo portão lateral.
-    치아구: 짧아요. 아주 짧아요. 남자가 벌써 가요. 옆문으로.
+    치아구: 짧아. 아주 짧아. 남자가 벌써 가. 옆문으로.
 
 144. WESLEY: O portão lateral dá na minha rua. Saiu um carro agora. Sem farol.
-    웨슬리: 옆문이면 내 쪽 길로 나와요. 방금 차 한 대 나갔어요. 전조등도 안 켜고.
+    웨슬리: 옆문이면 제 쪽 길로 나와요. 방금 차 한 대 나갔어요. 전조등도 안 켜고.
 
 145. MARCOS: Tiago! Te procurei pela casa inteira. Vamos? Amanhã eu acordo cedo.
     마르쿠스: 치아구! 집 안을 다 뒤졌잖아. 갈까? 내일 일찍 일어나야 해.

@@ -19,37 +19,37 @@
     웨슬리: 꽉 잡아요, 대장. 아침 일곱 시 하지아우 레스치는 전쟁이에요.
 
 002. TIAGO: Eu tô segurando! Você pilota como quem foge da polícia!
-    치아구: 잡고 있어요! 경찰한테 쫓기는 사람처럼 모네요!
+    치아구: 잡고 있어! 경찰한테 쫓기는 사람처럼 모네!
 
 003. WESLEY: Oito anos de motoboy. A gente não foge. A gente chega.
     웨슬리: 배달 8년 했어요. 우린 도망 안 가요. 도착하지.
 
 004. TIAGO: Repete o endereço pra mim. O vento levou a minha memória.
-    치아구: 주소 다시 말해 줘요. 바람에 기억이 날아갔어요.
+    치아구: 주소 다시 말해 줘. 바람에 기억이 날아갔어.
 
 005. WESLEY: Rua das Pitangueiras, quatrocentos e doze. Três empresas, um número só.
     웨슬리: 피탕게이라스 거리 412번지. 회사 셋, 번지는 하나.
 
 006. TIAGO: Duzentas toneladas de arroz saindo de um endereço. Quero ver esse armazém.
-    치아구: 주소 하나에서 쌀 200톤이 나간다. 그 창고 좀 봐야겠어요.
+    치아구: 주소 하나에서 쌀 200톤이 나간다. 그 창고 좀 봐야겠어.
 
 007. WESLEY: Armazém? Na Pitangueiras? Duvido. Lá é tudo casa pequena.
     웨슬리: 창고요? 피탕게이라스에? 글쎄요. 거긴 다 작은 집이에요.
 
 008. TIAGO: O Digo olhou no mapa de satélite. Disse que é um telhado comum.
-    치아구: 지구가 위성 지도로 봤대요. 평범한 지붕 하나래요.
+    치아구: 지구가 위성 지도로 봤대. 평범한 지붕 하나래.
 
 009. WESLEY: Satélite é bom. Mas rua é melhor. Chegamos. Itaquera, chefe.
     웨슬리: 위성도 좋죠. 근데 거리가 더 나아요. 다 왔어요. 이타케라예요, 대장.
 
 010. TIAGO: Olha o estádio ali. Eu nunca tinha vindo tão perto.
-    치아구: 저기 경기장 보이네요. 이렇게 가까이 와 본 건 처음이에요.
+    치아구: 저기 경기장 보이네. 이렇게 가까이 와 본 건 처음이야.
 
 011. WESLEY: Paulistano do centro só vem pra Itaquera em dia de jogo.
     웨슬리: 시내 사람들은 경기 있는 날에만 이타케라 와요.
 
 012. TIAGO: Culpado. Qual é a rua?
-    치아구: 인정. 어느 거리예요?
+    치아구: 인정. 어느 거리야?
 
 013. WESLEY: Essa aqui. Trezentos e oitenta... quatrocentos... quatrocentos e dez...
     웨슬리: 여기요. 380… 400… 410…
@@ -61,19 +61,19 @@
     웨슬리: "토니뉴 타이어. 24시간 타이어 수리."
 
 016. TIAGO: Cadê a NutriMais? Cadê a Sabor Escolar? Cadê a Prato Cheio?
-    치아구: NutriMais는 어디 있어요? 사보르 에스콜라르는? 프라투 셰이우는?
+    치아구: NutriMais는 어디 있어? 사보르 에스콜라르는? 프라투 셰이우는?
 
 017. WESLEY: Cadê o arroz, né? Aqui só tem pneu velho e cachorro dormindo.
     웨슬리: 쌀은 어디 있냐고요. 여긴 헌 타이어랑 자는 개뿐인데.
 
 018. TIAGO: Vamos com calma. Se eu chegar perguntando de empresa, ele fecha a porta.
-    치아구: 천천히 가요. 다짜고짜 회사 얘기 꺼내면 문 닫을 거예요.
+    치아구: 천천히 가자. 다짜고짜 회사 얘기 꺼내면 문 닫을 거야.
 
 019. WESLEY: Pode deixar. O pneu de trás da minha moto tá meio murcho mesmo.
     웨슬리: 걱정 마요. 내 오토바이 뒷바퀴 마침 바람 좀 빠졌거든요.
 
 020. TIAGO: Meio murcho de verdade?
-    치아구: 진짜로 빠진 거예요?
+    치아구: 진짜로 빠진 거야?
 
 021. WESLEY: De verdade. Eu não minto pra borracheiro. É regra de motoboy.
     웨슬리: 진짜요. 타이어 수리공한테는 거짓말 안 해요. 배달 기사 규칙이에요.
@@ -340,7 +340,7 @@
     웨슬리: 대장, 모퉁이에 검은 차 서 있어요. 창문 선팅했고요.
 
 109. TIAGO: Faz tempo?
-    치아구: 오래됐어요?
+    치아구: 오래됐어?
 
 110. WESLEY: Chegou agora. Não desligou o motor.
     웨슬리: 방금 왔어요. 시동도 안 껐어요.
@@ -382,13 +382,13 @@
     웨슬리: 검은 차 떠났어요. 천천히 가더라고요.
 
 123. TIAGO: Ele viu a gente. Com certeza viu.
-    치아구: 우릴 봤어요. 분명히 봤어요.
+    치아구: 우릴 봤어. 분명히 봤어.
 
 124. WESLEY: E eu vi ele. A placa terminava em sete, quatro. Guardei.
     웨슬리: 나도 걔 봤어요. 번호판 끝이 7, 4였어요. 기억해 뒀어요.
 
 125. TIAGO: Vamos sair daqui. Tem uma padaria na avenida?
-    치아구: 여기서 나가요. 대로에 빵집 있어요?
+    치아구: 여기서 나가자. 대로에 빵집 있어?
 
 126. WESLEY: Tem. Pão na chapa e café coado. Dois minutos.
     웨슬리: 있어요. 철판 토스트에 드립 커피. 2분 거리예요.
@@ -400,25 +400,25 @@
     지구: 치아구! 프라투 셰이우 소유주 찾았어요. 안토니우 카를루스 히베이루.
 
 129. TIAGO: O Toninho. Acabei de tomar café com ele.
-    치아구: 토니뉴네요. 방금 같이 커피 마셨어요.
+    치아구: 토니뉴네. 방금 같이 커피 마셨어.
 
 130. DIGO: E tem mais. A Ana Clara vai amanhã na escola dela. A EMEF Jardim Esperança.
     지구: 그리고 또 있어요. 아나 클라라가 내일 자기 모교에 간대요. 자르징 에스페란사 초등학교요.
 
 131. TIAGO: Fala pra ela ir com cuidado. Hoje apareceu um carro preto aqui.
-    치아구: 조심해서 가라고 전해 줘요. 오늘 여기 검은 차가 나타났어요.
+    치아구: 조심해서 가라고 전해 줘. 오늘 여기 검은 차가 나타났어.
 
 132. DIGO: Carro preto? Tá tudo bem aí?
     지구: 검은 차요? 거기 괜찮아요?
 
 133. TIAGO: Tá. Depois eu explico. Avisa a Helena e a Beatriz.
-    치아구: 괜찮아요. 나중에 설명할게요. 엘레나랑 베아트리스한테 알려 줘요.
+    치아구: 괜찮아. 나중에 설명할게. 엘레나랑 베아트리스한테 알려 줘.
 
 134. WESLEY: Senta aí, chefe. Moço, dois pães na chapa e dois cafés, por favor.
     웨슬리: 앉아요, 대장. 저기요, 철판 토스트 둘이랑 커피 두 잔 주세요.
 
 135. TIAGO: A gente tem um nome, mas perdeu a fonte. Ele não vai falar.
-    치아구: 이름 하나는 얻었는데 취재원은 놓쳤네요. 그 사람 입 안 열 거예요.
+    치아구: 이름 하나는 얻었는데 취재원은 놓쳤네. 그 사람 입 안 열 거야.
 
 136. WESLEY: Talvez não precise. Lembra que eu tirei umas fotos lá dentro?
     웨슬리: 그럴 필요 없을지도요. 내가 안에서 사진 몇 장 찍은 거 기억나요?
@@ -430,37 +430,37 @@
     웨슬리: 타이어, 카운터, 벽까지. 좋은 사진은 살아 있는 사진이에요, 대장.
 
 139. TIAGO: Mostra. O que é isso na parede, atrás do balcão?
-    치아구: 보여 줘요. 카운터 뒤 벽에 있는 이거 뭐예요?
+    치아구: 보여 줘. 카운터 뒤 벽에 있는 이거 뭐야?
 
 140. WESLEY: Um calendário. Deixa eu dar zoom.
     웨슬리: 달력이요. 확대해 볼게요.
 
 141. TIAGO: Tem a foto de um homem sorrindo. De terno e gravata.
-    치아구: 웃고 있는 남자 사진이 있네요. 양복에 넥타이 매고.
+    치아구: 웃고 있는 남자 사진이 있네. 양복에 넥타이 매고.
 
 142. WESLEY: "Paulo Rezende. Vereador. Trabalho e família." É propaganda política.
     웨슬리: "파울루 헤젠지. 시의원. 일과 가족." 선거 홍보물이에요.
 
 143. TIAGO: Um vereador na parede da borracharia de um laranja. Interessante.
-    치아구: 명의대여자의 타이어 가게 벽에 시의원이라. 흥미롭네요.
+    치아구: 명의대여자의 타이어 가게 벽에 시의원이라. 흥미롭네.
 
 144. WESLEY: Pode ser só brinde. Todo comércio ganha calendário de político.
     웨슬리: 그냥 기념품일 수도 있어요. 가게마다 정치인 달력 하나씩은 받으니까.
 
 145. TIAGO: Pode ser. E que pilha de cartas é essa, no balcão?
-    치아구: 그럴 수도. 그럼 카운터 위에 쌓인 이 편지들은 뭐죠?
+    치아구: 그럴 수도. 그럼 카운터 위에 쌓인 이 편지들은 뭐지?
 
 146. WESLEY: Peraí. Zoom de novo. Tem um envelope grandão em cima.
     웨슬리: 잠깐만요. 다시 확대. 맨 위에 큼직한 봉투가 하나 있어요.
 
 147. TIAGO: Lê o destinatário, Wesley. Devagar.
-    치아구: 받는 사람 읽어 봐요, 웨슬리. 천천히.
+    치아구: 받는 사람 읽어 봐, 웨슬리. 천천히.
 
 148. WESLEY: "Ao ilustríssimo senhor Antônio Carlos Ribeiro..."
     웨슬리: "안토니우 카를루스 히베이루 귀하…"
 
 149. TIAGO: Só isso? Tem mais alguma coisa embaixo do nome?
-    치아구: 그게 다예요? 이름 밑에 뭐 더 있어요?
+    치아구: 그게 다야? 이름 밑에 뭐 더 있어?
 
 150. WESLEY: Tem. "Representante da Associação Nacional dos Aposentados Unidos."
     웨슬리: 있어요. "전국은퇴자연합회 대표 귀하."

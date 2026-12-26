@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 10화 · 서사 기능: 잠입 위기
-> - 배경: 아자 노르치(SQN) 임시 숙소(아침 7시, 습도 12% 경보) → 하원 별관(Anexo) 17호 의원실(오전 8시~) → 의회 복도 화장실(아나 클라라와 숙소 팀의 통화) → 17호 의원실(저녁 7시)
+> - 배경: 아자 노르치(SQN) 임시 숙소(9화 다음 날 화요일 아침 7시, 습도 12% 경보) → 하원 별관(Anexo) 17호 의원실(오전 8시~) → 의회 복도 화장실(아나 클라라와 숙소 팀의 통화) → 17호 의원실(저녁 7시)
 > - 등장인물: WESLEY, ANA CLARA, HELENA, TIAGO, DIGO, SANDRA, THAÍS(17호 의원실 인턴), BARRETO, JOEL
 > - 반영 현안: 의원 예산 'Emendas Pix'(유령 병원에 대한 언론 문의를 "알아보고 연락드리겠습니다"로 막는 의원실) · 예산 투명성 조항을 겨냥한 법안 「PLN 14」 표결 예고
 > - 난이도: B1+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
@@ -19,7 +19,7 @@
     웨슬리: 아침 7시인데 벌써 목이 바싹 말랐어. 여긴 대체 뭐 하는 데냐.
 
 002. ANA CLARA: Umidade de doze por cento. A Defesa Civil mandou alerta no celular.
-    아나 클라라: 습도 12퍼센트래. 민방위에서 휴대폰으로 경보 보냈어.
+    아나 클라라: 습도 12퍼센트래요. 민방위에서 휴대폰으로 경보 보냈어요.
 
 003. HELENA: Bebe água, Ana. E leva a garrafinha. Lá dentro o ar-condicionado piora tudo.
     엘레나: 물 마셔, 아나. 물병도 챙기고. 안에선 에어컨 때문에 더 심해.
@@ -43,7 +43,7 @@
     엘레나: 내가 했어. 호텔에서 나와서 타과칭가에 있는 사촌 집에서 잤대.
 
 010. WESLEY: E aquele cara do saguão? Ficou lá sentado até meia-noite. Eu vi.
-    웨슬리: 그 로비에 있던 남자는요? 자정까지 거기 앉아 있었어요. 내가 봤어요.
+    웨슬리: 그 로비에 있던 남자는요? 자정까지 거기 앉아 있었어요. 제가 봤어요.
 
 011. DIGO: Tirou foto dele, Wesley?
     지구: 사진 찍었어요, 웨슬리?
@@ -442,19 +442,19 @@
     웨슬리: 아나, 7시 10분이야. 차고에서 시동 켜 놓고 있어. 어디야?
 
 143. ANA CLARA: Tô descendo. Dia longo, mano. Mas eu tô viva.
-    아나 클라라: 내려가는 중. 긴 하루였어. 그래도 살아 있어.
+    아나 클라라: 내려가는 중이에요. 긴 하루였어요. 그래도 살아 있어요.
 
 144. WESLEY: Graças a Deus. A Helena já ligou três vezes.
     웨슬리: 다행이다. 엘레나가 벌써 세 번 전화했어.
 
 145. ANA CLARA: Peraí. Esqueci a garrafinha na mesa. Sem água eu não chego viva na Asa Norte.
-    아나 클라라: 잠깐. 물병을 책상에 두고 왔어. 물 없으면 아자 노르치까지 살아서 못 가.
+    아나 클라라: 잠깐만요. 물병을 책상에 두고 왔어요. 물 없으면 아자 노르치까지 살아서 못 가요.
 
 146. WESLEY: Rápido, mano. Dois minutos.
     웨슬리: 빨리 와. 2분.
 
 147. ANA CLARA: Shh. A porta da sala dela tá aberta. Ela tá no telefone. Fica na linha.
-    아나 클라라: 쉿. 실장 방 문이 열려 있어. 통화 중이야. 끊지 말고 들어.
+    아나 클라라: 쉿. 실장 방 문이 열려 있어요. 통화 중이에요. 끊지 말고 들어요.
 
 148. SANDRA: Sim, sou eu. Não, não é sobre o Deputado. É outra coisa.
     산드라: 네, 저예요. 아뇨, 의원님 일 아니에요. 다른 일이에요.

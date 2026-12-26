@@ -136,7 +136,7 @@
     프레드: 금은 미래의 자산입니다. 그리고 오로라는 결과를 냅니다. 건배!
 
 041. WESLEY: Tiago, ESG? Ouro responsável? Esses caras têm coragem, mano.
-    웨슬리: 치아구, ESG요? 책임 있는 금? 이 사람들 배짱 좋네, 진짜.
+    웨슬리: 치아구, ESG요? 책임 있는 금? 이 사람들 배짱 좋네요, 진짜.
 
 042. TIAGO: Ouro de terra indígena com selo verde. Fotografa o banner, Wesley.
     치아구: 원주민 땅에서 나온 금에 친환경 인증이라. 현수막 찍어, 웨슬리.

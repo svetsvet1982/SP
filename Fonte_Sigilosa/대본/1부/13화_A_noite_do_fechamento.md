@@ -34,7 +34,7 @@
     베아트리스: 기사 전면 금지요. 게재하면 시간당 10만 헤알 벌금이고요.
 
 007. WESLEY: Cem mil por hora? Nem vendendo a moto toda.
-    웨슬리: 시간당 10만? 오토바이를 통째로 팔아도 안 되겠네.
+    웨슬리: 시간당 10만? 오토바이를 통째로 팔아도 안 되겠네요.
 
 008. TIAGO: E quem decide? Quando?
     치아구: 누가 결정해요? 언제요?
@@ -61,7 +61,7 @@
     지구: 전 서버 지킬게요. 우리가 게재하면 공격이 들어올 거예요.
 
 016. WESLEY: Eu e a Ana Clara revisamos fotos e vídeos. Rosto de criança, nenhum.
-    웨슬리: 나랑 아나 클라라가 사진이랑 영상 검토할게요. 애들 얼굴은 하나도 안 나가게.
+    웨슬리: 저랑 아나 클라라가 사진이랑 영상 검토할게요. 애들 얼굴은 하나도 안 나가게.
 
 017. BEATRIZ: E eu escrevo a defesa. Preciso de todos os documentos numa pasta só.
     베아트리스: 전 변론서를 쓸게요. 모든 문서를 한 폴더에 모아 주세요.
@@ -130,7 +130,7 @@
     웨슬리: 트럭 영상 준비됐어요. 번호판도 보이고 창고도 보여요.
 
 039. TIAGO: E a placa do galpão? "Grupo Ferraz Alimentos"?
-    치아구: 창고 간판은요? 「Grupo Ferraz Alimentos」?
+    치아구: 창고 간판은? 「Grupo Ferraz Alimentos」?
 
 040. WESLEY: Nítida. Foto boa é foto viva.
     웨슬리: 선명해요. 좋은 사진은 살아 있는 사진이죠.
@@ -166,7 +166,7 @@
     도나 그라사: 아니. 우리 집만 쳐다봤어. 두 번이나.
 
 051. TIAGO: Ana, pergunta se ela quer tirar o nome dela da matéria.
-    치아구: 아나, 기사에서 이름 빼고 싶으신지 여쭤봐요.
+    치아구: 아나, 기사에서 이름 빼고 싶으신지 여쭤봐.
 
 052. ANA CLARA: Dona Graça, a senhora pode desistir. Ninguém vai ficar bravo.
     아나 클라라: 도나 그라사, 그만두셔도 돼요. 아무도 뭐라 안 해요.
@@ -187,7 +187,7 @@
     지구: 치아구, 문제 생겼어요. 사이트에 분당 만 건씩 접속이 들어와요.
 
 058. TIAGO: Mas a matéria nem saiu ainda!
-    치아구: 기사는 아직 나가지도 않았잖아요!
+    치아구: 기사는 아직 나가지도 않았잖아!
 
 059. DIGO: Exato. Não são leitores. São robôs. Alguém quer derrubar o servidor.
     지구: 바로 그거예요. 독자가 아니에요. 봇이에요. 누가 서버를 다운시키려는 거예요.
@@ -199,7 +199,7 @@
     지구: 진정하세요. 사이트를 예비 서버로 옮길게요. 10분이요.
 
 062. WESLEY: Dez minutos não é muito, não?
-    웨슬리: 10분이면 너무 긴 거 아니에요?
+    웨슬리: 10분이면 너무 긴 거 아니야?
 
 063. DIGO: Dez minutos não é nada. A gente tem até a meia-noite.
     지구: 10분은 아무것도 아니에요. 우린 자정까지 시간 있어요.
@@ -283,7 +283,7 @@
     베아트리스: 그리고 판사가 딱 찾아낼 문장이 바로 그거예요.
 
 090. TIAGO: Tá bom. Corta. Mas fica registrado: eu odeio quando vocês têm razão.
-    치아구: 알았어요. 잘라요. 근데 기록해 둬요. 당신들 말이 맞을 때 진짜 싫어요.
+    치아구: 알았어요. 잘라요. 근데 기록해 둬요. 여러분 말이 맞을 때 진짜 싫어요.
 
 091. HELENA: Fica registrado. Agora escreve só o que dá pra provar.
     엘레나: 기록해 둘게. 이제 증명할 수 있는 것만 써.
@@ -331,7 +331,7 @@
     아나 클라라: 열한 시 십 분이요. 50분 남았어요.
 
 106. WESLEY: Calma. Meu celular tem internet. Plano de motoboy nunca falha.
-    웨슬리: 진정해요. 내 폰에 데이터 있어요. 모토보이 요금제는 절대 안 끊겨요.
+    웨슬리: 진정해요. 제 폰에 데이터 있어요. 모토보이 요금제는 절대 안 끊겨요.
 
 107. WESLEY: Pronto. Celular virou roteador. Senha: "fotoviva".
     웨슬리: 됐다. 폰으로 핫스팟 켰어요. 비밀번호는 「fotoviva」.
@@ -346,7 +346,7 @@
     지구: 저도 웨슬리 폰으로 사이트를 예비 서버에 올렸어요.
 
 111. TIAGO: Wesley, você salvou a noite.
-    치아구: 웨슬리, 당신이 오늘 밤을 살렸어요.
+    치아구: 웨슬리, 네가 오늘 밤을 살렸어.
 
 112. WESLEY: Salvei não. Emprestei. Depois vocês pagam meus dados.
     웨슬리: 살린 게 아니라 빌려준 거예요. 데이터 요금은 나중에 내 줘요.
@@ -442,7 +442,7 @@
     엘레나: 진정해. 아직 버튼 안 눌렀어.
 
 143. WESLEY: Um minuto pra meia-noite, chefe. Na hora que você queria.
-    웨슬리: 자정 1분 전이에요, 대장. 딱 원하던 시간이네.
+    웨슬리: 자정 1분 전이에요, 대장. 딱 원하던 시간이네요.
 
 144. DIGO: Último teste. Site no ar, robôs bloqueados. Tudo verde.
     지구: 마지막 점검. 사이트 정상, 봇 차단. 전부 초록불.

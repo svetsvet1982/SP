@@ -52,7 +52,7 @@
     웨슬리: 아무도 안 죽었어, 아나. 앉아.
 
 013. ANA CLARA: Você também tá com essa cara, Wesley. Desde o avião. Desde antes.
-    아나 클라라: 너도 그 표정이야, 웨슬리. 비행기에서부터. 그 전부터.
+    아나 클라라: 웨슬리도 그 표정이에요. 비행기에서부터. 그 전부터요.
 
 014. DIGO: Vocês dois sabem alguma coisa que a gente não sabe.
     지구: 두 사람, 우리가 모르는 걸 알고 있네요.
@@ -73,7 +73,7 @@
     치아구: 아뇨. 사라진 서버 얘기예요. 그리고 매주 그 서버를 물어본 사람 얘기고요.
 
 020. WESLEY: Liguei o notebook na TV. Vou mostrar uma foto. Só olhem. Depois falem.
-    웨슬리: 노트북 TV에 연결했어. 사진 하나 보여 줄게. 그냥 봐. 말은 그다음에.
+    웨슬리: 노트북 TV에 연결했어요. 사진 하나 보여 드릴게요. 그냥 보세요. 말은 그다음에요.
 
 021. WESLEY: Asa Norte. Quarta passada, sete e quarenta e dois da manhã. Padaria Pão do Planalto.
     웨슬리: 아자 노르치. 지난 수요일 아침 7시 42분. 「Padaria Pão do Planalto」.
@@ -82,16 +82,16 @@
     지구: 마르쿠스 빵집이네요. 우리 처음 왔을 때부터 그 얘기 했잖아요.
 
 023. WESLEY: Eu tava fotografando a porta do outro lado da rua. A sala do servidor.
-    웨슬리: 길 건너편 문을 찍고 있었어. 서버가 접속한 그 사무실.
+    웨슬리: 길 건너편 문을 찍고 있었어요. 서버가 접속한 그 사무실.
 
 024. WESLEY: Agora olhem a varanda. Vou ampliar.
-    웨슬리: 이제 테라스를 봐. 확대할게.
+    웨슬리: 이제 테라스를 보세요. 확대할게요.
 
 025. ANA CLARA: Dois homens. Um de paletó, sentado reto. O outro de camisa azul, meio de costas.
     아나 클라라: 남자 둘. 하나는 재킷 입고 꼿꼿이 앉았고. 다른 하나는 파란 셔츠, 반쯤 등 돌리고.
 
 026. WESLEY: Próxima. Sete e quarenta e três. Ele vira pro balcão.
-    웨슬리: 다음 장. 7시 43분. 카운터 쪽으로 고개 돌려.
+    웨슬리: 다음 장. 7시 43분. 카운터 쪽으로 고개 돌려요.
 
 027. DIGO: Não.
     지구: 아니야.
@@ -112,10 +112,10 @@
     웨슬리: 아나.
 
 033. ANA CLARA: Não, Wesley! Eu abracei ele! No aeroporto! Na frente de todo mundo!
-    아나 클라라: 아니, 웨슬리! 내가 그 사람 껴안았다고! 공항에서! 다들 보는 앞에서!
+    아나 클라라: 아니요, 웨슬리! 제가 그 사람 껴안았다고요! 공항에서! 다들 보는 앞에서!
 
 034. ANA CLARA: E vocês sabiam. Vocês dois sabiam e deixaram eu abraçar ele.
-    아나 클라라: 그리고 둘은 알고 있었고. 알면서 내가 껴안게 놔뒀어.
+    아나 클라라: 그리고 둘은 알고 있었고요. 알면서 제가 껴안게 놔뒀어요.
 
 035. TIAGO: Se você soubesse, teria abraçado?
     치아구: 알았으면 껴안았겠어?
@@ -142,7 +142,7 @@
     지구: 마르쿠스는 정치부 기자예요. 별별 사람이랑 다 커피 마셔요. 그게 일이라고요.
 
 043. ANA CLARA: Com o Quintela, Digo? O homem que mandou seguir a gente em Santos?
-    아나 클라라: 킨텔라랑, 지구? 산투스에서 우릴 미행시킨 그 사람이랑?
+    아나 클라라: 킨텔라랑요, 지구? 산투스에서 우릴 미행시킨 그 사람이랑요?
 
 044. DIGO: Talvez fosse uma entrevista. Talvez ele estivesse apurando a Sentinela pra gente.
     지구: 인터뷰였을 수도 있죠. 우리 대신 센티넬라를 취재하고 있었을지도 모르고요.
@@ -184,7 +184,7 @@
     치아구: 그럼 뭐라고 하겠어? "옛날 취재원. 사진 싫어하는 사람들."
 
 057. WESLEY: Ele já disse isso uma vez. Naquela festa de lobista no Lago Sul.
-    웨슬리: 그 말 한 번 했었어. 라구 술 로비스트 파티 때.
+    웨슬리: 그 말 한 번 했었어요. 라구 술 로비스트 파티 때.
 
 058. DIGO: A festa do Heitor? Isso faz tempo, Wesley.
     지구: 에이토르 파티요? 그거 오래전이잖아요, 웨슬리.
@@ -196,7 +196,7 @@
     치아구: 그 전에. 웨슬리, 비행기에서 나한테 한 말 해 봐.
 
 061. WESLEY: Em Santos, todo mundo olhou pra mim por causa de uma placa de moto.
-    웨슬리: 산투스에서 오토바이 번호판 하나 때문에 다들 날 쳐다봤잖아.
+    웨슬리: 산투스에서 오토바이 번호판 하나 때문에 다들 절 쳐다봤잖아요.
 
 062. ANA CLARA: Wesley, isso é diferente...
     아나 클라라: 웨슬리, 그건 다르지…
@@ -229,10 +229,10 @@
     치아구: 이따가. 먼저 라구 술. 웨슬리, 파티 사진.
 
 072. WESLEY: Achei. Pasta "Lago Sul, festa Heitor". Onze e cinquenta da noite. Só as costas.
-    웨슬리: 찾았어. 「라구 술, 에이토르 파티」 폴더. 밤 11시 50분. 뒷모습만.
+    웨슬리: 찾았어요. 「라구 술, 에이토르 파티」 폴더. 밤 11시 50분. 뒷모습만.
 
 073. ANA CLARA: Não dá pra ver nada. É uma sombra na frente da piscina.
-    아나 클라라: 아무것도 안 보이잖아. 수영장 앞 그림자일 뿐이야.
+    아나 클라라: 아무것도 안 보이잖아요. 수영장 앞 그림자일 뿐이에요.
 
 074. DIGO: Pra você é uma sombra. Pra mim é geometria. Me dá o notebook.
     지구: 아나한텐 그림자죠. 저한텐 기하학이에요. 노트북 줘요.
@@ -253,7 +253,7 @@
     지구: 이 남자는… 스물여섯 줄. 1미터 80 조금 넘어요.
 
 080. ANA CLARA: Metade dos homens de Brasília tem isso, Digo.
-    아나 클라라: 브라질리아 남자 절반은 그 정도 돼, 지구.
+    아나 클라라: 브라질리아 남자 절반은 그 정도 돼요, 지구.
 
 081. DIGO: Eu sei. Por isso não para aí. Wesley, tem foto do Quintela de corpo inteiro?
     지구: 알아요. 그래서 거기서 안 멈추는 거예요. 웨슬리, 킨텔라 전신사진 있어요?
@@ -289,7 +289,7 @@
     지구: 빵집에서, 앉아 있을 때도 오른쪽 어깨가 낮아요. 커피잔을 들고 있는데도.
 
 092. ANA CLARA: E no Lago Sul?
-    아나 클라라: 라구 술에서는?
+    아나 클라라: 라구 술에서는요?
 
 093. DIGO: Espera. Tô ajustando o contraste. A luz da piscina estoura tudo.
     지구: 잠깐만요. 대비 조정 중이에요. 수영장 불빛 때문에 다 날아갔어요.
@@ -331,7 +331,7 @@
     치아구: 그리고 나한텐 옛날 취재원이라고 했지. 20년 전.
 
 106. WESLEY: Talvez fosse mesmo. Mas fonte antiga não quer dizer fonte inocente.
-    웨슬리: 진짜 그랬을 수도 있지. 근데 옛날 취재원이라고 깨끗한 취재원이란 법은 없어.
+    웨슬리: 진짜 그랬을 수도 있죠. 근데 옛날 취재원이라고 깨끗한 취재원이란 법은 없어요.
 
 107. BEATRIZ: Juridicamente, o Wesley tem razão. Duas conversas não fazem um crime.
     베아트리스: 법적으로는 웨슬리 말이 맞아요. 대화 두 번으로 범죄가 되진 않아요.
@@ -343,7 +343,7 @@
     웨슬리: 치쿠가 누구였는지는 내가 너보다 잘 알아, 아나.
 
 110. ANA CLARA: ... Desculpa, Wesley. Desculpa. Eu não pensei.
-    아나 클라라: …미안, 웨슬리. 미안해. 생각을 못 했어.
+    아나 클라라: …미안해요, 웨슬리. 미안해요. 생각을 못 했어요.
 
 111. WESLEY: Tudo bem. Eu só quero ter certeza antes de odiar alguém. Odiar cansa.
     웨슬리: 괜찮아. 누굴 미워하기 전에 확실히 하고 싶을 뿐이야. 미워하는 거 지쳐.
@@ -397,7 +397,7 @@
     아나 클라라: 머리는 진짜로 벌써 아파요.
 
 128. WESLEY: Tiago, falta alguém saber.
-    웨슬리: 치아구, 알아야 할 사람이 한 명 더 있어.
+    웨슬리: 치아구, 알아야 할 사람이 한 명 더 있어요.
 
 129. TIAGO: Falta. São onze horas em São Paulo também. Ela deve estar acordada.
     치아구: 그래. 상파울루도 지금 열한 시야. 깨어 계실 거야.

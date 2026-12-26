@@ -319,7 +319,7 @@
     웨슬리: 여덟 시 십오 분. 타, 타. 빵집에서 따라온 사람 없어.
 
 102. ANA CLARA: Me leva pro Zé. Eu preciso de um pastel e de gente honesta.
-    아나 클라라: 제 아저씨네로 데려가. 파스텔이랑 정직한 사람들이 필요해.
+    아나 클라라: 제 아저씨네로 데려가 줘요. 파스텔이랑 정직한 사람들이 필요해요.
 
 103. ZÉ: Pastel de queijo e um guaraná pra Bianca. Ou é Ana hoje?
     제: 비앙카한테 치즈 파스텔이랑 과라나. 아니면 오늘은 아나야?
@@ -367,7 +367,7 @@
     아나 클라라: 여섯 시. 제시카가 여섯 시에 나간다고 했어요. 단톡방 황금 시간대.
 
 118. JÚLIA: E o teu, Ana? O dos óculos? Kkk. Esse achei em dois grupos. De tia.
-    쥴리아: 아나 언니 건? 돋보기 거? ㅋㅋ 그건 단톡방 두 개에서 찾았어. 이모들 방.
+    쥴리아: 아나 언니 건요? 돋보기 거요? ㅋㅋ 그건 단톡방 두 개에서 찾았어요. 이모들 방.
 
 119. DIGO: Duzentas e doze visualizações. A Júlia fez o gráfico. Uma linha reta.
     지구: 조회수 이백십이. 쥴리아가 그래프 그렸어요. 일직선이에요.
@@ -376,7 +376,7 @@
     아나 클라라: 일직선. 완벽해. 그게 제가 거기서 하는 일이에요.
 
 121. BEATRIZ: Espera. Ana, os teus roteiros estão indo pro ar. Isso me preocupa.
-    베아트리스: 잠깐만요. 아나, 당신 대본이 실제로 나가고 있어요. 그게 걱정돼요.
+    베아트리스: 잠깐만요. 아나, 대본이 실제로 나가고 있어요. 그게 걱정돼요.
 
 122. ANA CLARA: Vão. Mas eu só escrevo verdade chata. Verdade chata não viraliza.
     아나 클라라: 나가요. 근데 전 지루한 진실만 써요. 지루한 진실은 안 퍼져요.
@@ -424,7 +424,7 @@
     지구: 열려고 하지 마요, 아나. 접속 기록이 남으면 정체가 드러나요.
 
 137. ANA CLARA: Deixa comigo. Eu não vou forçar nada.
-    아나 클라라: 맡겨. 억지로 하는 건 없을 거야.
+    아나 클라라: 맡겨요. 억지로 하는 건 없을 거예요.
 
 138. GIOVANA: Terça-feira, gente! Oito e dez e eu já tô atrasada com vocês.
     지오바나: 화요일이에요, 여러분! 8시 10분인데 벌써 늦었어요.

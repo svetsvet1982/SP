@@ -376,7 +376,7 @@
     지구: 오늘 숫자요. 체포영장 아홉 건, 업체 세 곳, 터미널 하나 통째로.
 
 121. TIAGO: E a FerrazLog? Tá na lista?
-    치아구: FerrazLog는요? 명단에 있어요?
+    치아구: FerrazLog는? 명단에 있어?
 
 122. DIGO: Não aparece. Só a Despachos Litoral e dois fiscais da Receita.
     지구: 안 보여요. Despachos Litoral하고 세관 감독관 두 명뿐이에요.
@@ -439,7 +439,7 @@
     웨슬리: 여기 있어요. 연방경찰이 센티넬라 건물에서 상자 들고 나와요.
 
 142. ANA CLARA: Então tão investigando a Sentinela também! Isso é bom, não é?
-    아나 클라라: 그럼 센티넬라도 수사하는 거네! 잘된 거잖아, 그치?
+    아나 클라라: 그럼 센티넬라도 수사하는 거네요! 잘된 거잖아요, 그쵸?
 
 143. WESLEY: Espera. A porta abriu de novo. É o Quintela.
     웨슬리: 잠깐. 문이 또 열렸어요. 킨텔라예요.

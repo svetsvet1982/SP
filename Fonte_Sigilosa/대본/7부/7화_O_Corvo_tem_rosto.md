@@ -16,19 +16,19 @@
 ## 대본
 
 001. WESLEY: Nove e meia. A Torre de TV, do outro lado do Eixo. Tem certeza, Tiago?
-    웨슬리: 아홉 시 반. 축로 건너편에 TV 타워. 확실해, 치아구?
+    웨슬리: 아홉 시 반. 축로 건너편에 TV 타워. 확실해요, 치아구?
 
 002. TIAGO: Não. Mas eu vou.
     치아구: 아니. 그래도 갈 거야.
 
 003. WESLEY: Lê a mensagem de novo. Em voz alta.
-    웨슬리: 문자 다시 읽어 봐. 소리 내서.
+    웨슬리: 문자 다시 읽어 봐요. 소리 내서요.
 
 004. TIAGO: "Torre de TV, dez da noite. Seu corvo." Número desconhecido. Já foi desligado.
     치아구: 「TV 타워, 밤 10시. 당신의 까마귀.」 모르는 번호. 벌써 꺼졌어.
 
 005. WESLEY: Desligado cinco minutos depois da mensagem. Igual orelhão. Igual pena preta.
-    웨슬리: 문자 오고 5분 만에 꺼졌지. 공중전화처럼. 검은 깃털처럼.
+    웨슬리: 문자 오고 5분 만에 꺼졌죠. 공중전화처럼. 검은 깃털처럼.
 
 006. TIAGO: A Beatriz tá ligando. Vou pôr no viva-voz.
     치아구: 베아트리스 전화야. 스피커로 돌릴게.
@@ -37,7 +37,7 @@
     베아트리스: 치아구, 난 아직도 함정 같아요. 나라면 안 가요.
 
 008. TIAGO: Se fosse você, iria com um habeas corpus no bolso.
-    치아구: 당신이라면 인신보호 청구서를 주머니에 넣고 가겠죠.
+    치아구: 변호사님이라면 인신보호 청구서를 주머니에 넣고 가겠죠.
 
 009. BEATRIZ: Exatamente. Hoje um senador perguntou três vezes quem é o Corvo. Ao vivo.
     베아트리스: 바로 그거예요. 오늘 상원의원이 코르부가 누구냐고 세 번 물었어요. 생중계로.
@@ -46,7 +46,7 @@
     치아구: 그리고 전 세 번 다 사실대로 답했죠. 모른다고.
 
 011. BEATRIZ: E se alguém quisesse justamente ver quem aparece pra encontrar você?
-    베아트리스: 근데 누가 바로 그걸 보고 싶어 한다면요? 누가 당신을 만나러 나타나는지?
+    베아트리스: 근데 누가 바로 그걸 보고 싶어 한다면요? 누가 치아구를 만나러 나타나는지?
 
 012. WESLEY: Por isso eu tô aqui, doutora. Com a teleobjetiva e o tanque cheio.
     웨슬리: 그래서 제가 여기 있잖아요, 변호사님. 망원렌즈랑 기름 가득 채운 차로.
@@ -70,19 +70,19 @@
     치아구: 전 자요. 내일 아침에 얘기해요. 잘 자요.
 
 019. WESLEY: Você mentiu bonito.
-    웨슬리: 거짓말 깔끔하게 하네.
+    웨슬리: 거짓말 깔끔하게 하네요.
 
 020. TIAGO: Aprendi com ele. Para ali, perto da feira. Daqui eu vou sozinho.
     치아구: 그 사람한테 배웠지. 저기 장터 옆에 세워. 여기서부턴 혼자 갈게.
 
 021. WESLEY: Sozinho? A mensagem não falou nada de sozinho.
-    웨슬리: 혼자? 문자엔 혼자 오라는 말 없었잖아.
+    웨슬리: 혼자요? 문자엔 혼자 오라는 말 없었잖아요.
 
 022. TIAGO: O Corvo nunca escreve o óbvio. Fica no carro. Se eu sumir, você sabe onde.
     치아구: 코르부는 뻔한 건 안 써. 차에 있어. 내가 사라지면 어딘지 알잖아.
 
 023. WESLEY: Se você sumir, eu derrubo essa torre. Vai logo.
-    웨슬리: 너 사라지면 저 탑 무너뜨린다. 얼른 가.
+    웨슬리: 치아구 사라지면 저 탑 무너뜨릴 거예요. 얼른 가요.
 
 024. SEBASTIÃO: Boa noite. O mirante fechou às oito, senhor.
     세바스치앙: 안녕하세요. 전망대는 여덟 시에 닫았습니다, 선생님.
@@ -121,7 +121,7 @@
     치아구: 웨슬리, 전망대야. 텅 비었어. 바람이랑 불 켜진 에스플라나다뿐이야.
 
 036. WESLEY: Daqui eu vejo a grade. Ninguém subiu depois de você.
-    웨슬리: 여기서 철문이 보여. 너 다음으로 올라간 사람 없어.
+    웨슬리: 여기서 철문이 보여요. 치아구 다음으로 올라간 사람 없어요.
 
 037. ISABELA: Ninguém precisou subir. Eu já estava aqui. Desliga, por favor.
     이자벨라: 아무도 올라올 필요가 없었죠. 전 이미 여기 있었으니까. 전화 끊어 주세요.

@@ -133,7 +133,7 @@
     대법원장: 피신청인 에이전시 측, 베아트리스 라세르다 변호사.
 
 040. WESLEY: Olha ela. Olha a postura. Parece que vai fotografar o tribunal inteiro.
-    웨슬리: 저기 봐요. 저 자세. 법정 전체를 사진 찍을 것 같네.
+    웨슬리: 저기 봐요. 저 자세. 법정 전체를 사진 찍을 것 같네요.
 
 041. BEATRIZ: Senhora Presidente, senhores ministros. Vou começar pelo texto, não por mim.
     베아트리스: 대법원장님, 대법관 여러분. 저 자신이 아니라 조문으로 시작하겠습니다.
@@ -211,7 +211,7 @@
     지구: 두 번째 표. 주심 의견에 동조. 2대 0.
 
 066. WESLEY: Dois a zero e ainda nem escureceu.
-    웨슬리: 2대 0인데 아직 해도 안 졌네.
+    웨슬리: 2대 0인데 아직 해도 안 졌네요.
 
 067. ANA CLARA: Calma, gente. Jogo se vira no segundo tempo.
     아나 클라라: 진정해요, 여러분. 경기는 후반에 뒤집히는 거예요.
@@ -322,7 +322,7 @@
     지구: 「반대 의견. 저널리즘은 자기 잘못에 책임을 진다. 다만 사후에.」 5대 4!
 
 103. ANA CLARA: Cinco! Falta um! Um só!
-    아나 클라라: 다섯! 하나 남았어! 딱 하나!
+    아나 클라라: 다섯! 하나 남았어요! 딱 하나!
 
 104. HELENA: Ou falta empatar. Calma. Agora o decano.
     엘레나: 아니면 동점이 되거나. 진정해. 이제 최선임이야.

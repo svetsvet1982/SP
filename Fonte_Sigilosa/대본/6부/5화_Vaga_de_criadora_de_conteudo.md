@@ -28,7 +28,7 @@
     웨슬리: 잘 됐다. 생머리, 짙은 색, 일자 앞머리, 화학 선생님 안경.
 
 005. ANA CLARA: Grau zero. A ótica do teu amigo me olhou como se eu fosse louca.
-    아나 클라라: 도수 없는 거야. 네 친구 안경점에서 나를 미친 사람 보듯 하더라.
+    아나 클라라: 도수 없는 거예요. 웨슬리 친구 안경점에서 저를 미친 사람 보듯 하더라고요.
 
 006. DIGO: Bom dia. O perfil da Bianca tá no ar. Seis vídeos, todos gravados por você.
     지구: 좋은 아침이에요. 비앙카 계정 열렸어요. 영상 여섯 개, 전부 직접 찍은 거.
@@ -46,7 +46,7 @@
     아나 클라라: 꽉 찬 버스 영상이 제일 떴어요. 조회수 만 이천.
 
 011. BEATRIZ: Ótimo. Agora as regras, de novo, em voz alta. Pra eu dormir hoje.
-    베아트리스: 좋아요. 이제 규칙, 다시, 소리 내서요. 내가 오늘 밤에 잘 수 있게.
+    베아트리스: 좋아요. 이제 규칙, 다시, 소리 내서요. 제가 오늘 밤에 잘 수 있게.
 
 012. ANA CLARA: Um: nenhum crime. Dois: interesse público maior que o dano. Três: saída sempre.
     아나 클라라: 하나, 범죄 금지. 둘, 공익이 피해보다 클 것. 셋, 출구는 언제나.

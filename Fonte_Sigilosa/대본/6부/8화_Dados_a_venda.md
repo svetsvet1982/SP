@@ -184,10 +184,10 @@
     엘레나: 그리고 웨슬리를 가까이 둬. 멀리서, 그래도 가까이.
 
 057. WESLEY: Eu fico na mesa do pastel. Ninguém desconfia de motoboy comendo pastel.
-    웨슬리: 난 파스텔 가게 테이블에 있을게. 파스텔 먹는 배달꾼은 아무도 의심 안 해.
+    웨슬리: 전 파스텔 가게 테이블에 있을게요. 파스텔 먹는 배달꾼은 아무도 의심 안 해요.
 
 058. DIGO: Você não é mais motoboy, Wesley.
-    지구: 당신 이제 배달꾼 아니잖아요, 웨슬리.
+    지구: 이제 배달꾼 아니잖아요, 웨슬리.
 
 059. WESLEY: A cara continua sendo. Isso ajuda.
     웨슬리: 얼굴은 아직 배달꾼이야. 그게 도움이 돼.

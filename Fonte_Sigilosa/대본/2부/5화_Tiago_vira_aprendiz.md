@@ -34,7 +34,7 @@
     웨슬리: 너, 지구? 항구 사무실에? 와이파이 없으면 기절하잖아.
 
 007. DIGO: Eu levo o roteador.
-    지구: 공유기 들고 가면 되지.
+    지구: 공유기 들고 가면 되죠.
 
 008. FELIPE: Eu também posso ir, se precisar. Ninguém me conhece.
     펠리피: 필요하면 저도 갈 수 있어요. 아무도 절 몰라요.
@@ -46,19 +46,19 @@
     펠리피: 알겠어요. 그냥 돕고 싶었어요.
 
 011. TIAGO: Gente, faz um teste comigo. Ana, o que é um conhecimento de embarque?
-    치아구: 여러분, 테스트 하나 해요. 아나, 선하증권이 뭐예요?
+    치아구: 여러분, 테스트 하나 해요. 아나, 선하증권이 뭐야?
 
 012. ANA CLARA: É... o documento da carga no navio. O Digo falou ontem.
     아나 클라라: 그게… 배에 실린 화물 서류요. 어제 지구가 말했잖아요.
 
 013. TIAGO: E se o contêiner perde o navio? O que acontece com a guia?
-    치아구: 그럼 컨테이너가 배를 놓치면요? 신고서는 어떻게 돼요?
+    치아구: 그럼 컨테이너가 배를 놓치면? 신고서는 어떻게 돼?
 
 014. ANA CLARA: ... Pergunta outra coisa.
     아나 클라라: …다른 거 물어봐요.
 
 015. TIAGO: Na entrevista, a Dora vai perguntar isso. E coisa pior.
-    치아구: 면접에서 도라가 그걸 물을 거예요. 더 심한 것도요.
+    치아구: 면접에서 도라가 그걸 물을 거야. 더 심한 것도.
 
 016. HELENA: E você sabe responder, claro.
     엘레나: 그리고 넌 대답할 줄 안다, 이거지.
@@ -82,7 +82,7 @@
     아나 클라라: 먼저 수염. 언제부터 면도 안 했어요?
 
 023. TIAGO: Desde sábado. Tô parecendo um náufrago.
-    치아구: 토요일부터요. 조난자 같죠.
+    치아구: 토요일부터. 조난자 같지.
 
 024. ANA CLARA: Perfeito. Mais uma semana e você é outro homem. Barba cheia.
     아나 클라라: 완벽해요. 일주일만 더 지나면 딴사람이에요. 수염 덥수룩하게.
@@ -91,7 +91,7 @@
     웨슬리: 그리고 안경. 안경이 다 바꿔요. 슈퍼맨도 안경 쓰니까 아무도 못 알아봤잖아요.
 
 026. DIGO: Isso é história em quadrinhos, Wesley.
-    지구: 그건 만화잖아, 웨슬리.
+    지구: 그건 만화잖아요, 웨슬리.
 
 027. WESLEY: E funcionava, não funcionava?
     웨슬리: 그래도 통했잖아, 안 그래?
@@ -181,13 +181,13 @@
     베아트리스: 언제나 출구가 있다. 이번 출구는 누구예요?
 
 056. WESLEY: Eu e a Ana. A gente fica no carro, na esquina do escritório.
-    웨슬리: 나랑 아나요. 사무실 모퉁이 차 안에 있을게요.
+    웨슬리: 저랑 아나요. 사무실 모퉁이 차 안에 있을게요.
 
 057. ANA CLARA: E a palavra de código. Se você mandar "pastel de palmito", a gente entra.
     아나 클라라: 그리고 암호. "팔미토 파스텔"이라고 보내면 우리가 들어가요.
 
 058. TIAGO: Pastel de palmito? Só a Beatriz pede isso.
-    치아구: 팔미토 파스텔? 그건 베아트리스밖에 안 시켜요.
+    치아구: 팔미토 파스텔? 그건 베아트리스밖에 안 시켜.
 
 059. ANA CLARA: Exatamente. E a Beatriz vai estar em São Paulo. Por isso é código.
     아나 클라라: 바로 그거예요. 근데 베아트리스는 상파울루에 있을 거잖아요. 그래서 암호죠.
@@ -202,7 +202,7 @@
     아나 클라라: 어디 봐요. 수염 좋고, 안경 좋고. 자세는 엉망.
 
 063. TIAGO: Horrível como?
-    치아구: 엉망이라니요?
+    치아구: 엉망이라니?
 
 064. ANA CLARA: Ombro pra baixo. Você é um auxiliar cansado, sem emprego. Não um herói.
     아나 클라라: 어깨 내려요. 일자리 잃은 지친 보조원이지, 영웅이 아니에요.
@@ -322,19 +322,19 @@
     도라: 돼요. 안쪽에 있어요. 오래 걸리지 말고.
 
 103. TIAGO: Ana, sou eu. Fala baixo. Fui contratado. Começo agora.
-    치아구: 아나, 나예요. 작게 말해요. 채용됐어요. 지금 시작해요.
+    치아구: 아나, 나야. 작게 말할게. 채용됐어. 지금 시작해.
 
 104. ANA CLARA: Já? Nossa. E documento? Ela não pediu RG?
     아나 클라라: 벌써요? 와. 서류는요? 신분증 안 달래요?
 
 105. TIAGO: Não. Primeiro mês é por fora, sem carteira. Ninguém pergunta nada.
-    치아구: 아뇨. 첫 달은 비공식이라 근로 수첩도 없어요. 아무도 아무것도 안 물어요.
+    치아구: 아니. 첫 달은 비공식이라 근로 수첩도 없어. 아무도 아무것도 안 물어.
 
 106. WESLEY: Escritório que paga por fora e tem prêmio na parede. Sei.
     웨슬리: 비공식으로 돈 주면서 벽엔 상패 걸린 사무실이라. 그렇겠지.
 
 107. TIAGO: Tem mesmo. Três prêmios e um certificado da Receita. O Seu Arlindo tinha razão.
-    치아구: 진짜 있어요. 상패 셋에 세관 인증서 하나. 세우 아를린두 말이 맞았어요.
+    치아구: 진짜 있어. 상패 셋에 세관 인증서 하나. 세우 아를린두 말이 맞았어.
 
 108. ANA CLARA: Vai lá. Lembra: ombro pra baixo. A gente tá na esquina.
     아나 클라라: 가요. 기억해요, 어깨 내리고. 우린 모퉁이에 있어요.
@@ -415,25 +415,25 @@
     치아구: "야적장에서 교체. O." 야적장에서 교체?
 
 134. TIAGO: Foto. Rápido. Uma, duas. Pronto. Mandei. Liga, Ana. Liga logo.
-    치아구: 사진. 빨리. 한 장, 두 장. 됐다. 보냈어. 전화해요, 아나. 빨리요.
+    치아구: 사진. 빨리. 한 장, 두 장. 됐다. 보냈어. 전화해, 아나. 빨리.
 
 135. ANA CLARA: Recebi! "Trocar no pátio"? Que pátio, Tiago?
     아나 클라라: 받았어요! "야적장에서 교체"? 무슨 야적장이요, 치아구?
 
 136. TIAGO: O pátio do terminal. Onde os contêineres esperam o navio.
-    치아구: 터미널 야적장. 컨테이너들이 배를 기다리는 곳이요.
+    치아구: 터미널 야적장. 컨테이너들이 배를 기다리는 곳이야.
 
 137. WESLEY: E esse "O" no final? É uma assinatura?
     웨슬리: 끝에 "O"는요? 서명이에요?
 
 138. TIAGO: Não sei. Pode ser qualquer coisa. Pode ser alguém.
-    치아구: 몰라요. 뭐든 될 수 있어요. 누군가일 수도 있고.
+    치아구: 몰라. 뭐든 될 수 있어. 누군가일 수도 있고.
 
 139. ANA CLARA: Tiago, regra número um. Essa você não carimba.
     아나 클라라: 치아구, 1조예요. 그건 도장 찍지 마요.
 
 140. TIAGO: Não vou carimbar. Vou deixar no fim da pilha.
-    치아구: 안 찍어요. 더미 맨 밑에 둘게요.
+    치아구: 안 찍어. 더미 맨 밑에 둘게.
 
 141. ANA CLARA: E procura outras guias com esse "O". Mas devagar.
     아나 클라라: 그리고 "O" 적힌 다른 신고서도 찾아봐요. 근데 천천히요.
@@ -445,7 +445,7 @@
     아나 클라라: 짧은 머리, 큰 가방, 통화 중. 그 사람이에요?
 
 144. TIAGO: É a Dora. Ela disse uma hora. Passaram vinte minutos. Desliga.
-    치아구: 도라예요. 한 시간이라더니 20분밖에 안 지났어요. 끊어요.
+    치아구: 도라야. 한 시간이라더니 20분밖에 안 지났어. 끊어.
 
 145. DORA: Esqueci a pasta da Receita. Lemos, quantas você já carimbou?
     도라: 세관 서류철을 깜빡했네. 레무스, 몇 장 찍었어요?

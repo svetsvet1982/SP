@@ -64,7 +64,7 @@
     접수원: 잠시만요. 여기 방문자 명부에 서명해 주세요.
 
 017. WESLEY: Tiago. Olha a linha de cima. Oito e meia da manhã.
-    웨슬리: 치아구. 윗줄 봐. 아침 여덟 시 반.
+    웨슬리: 치아구. 윗줄 봐요. 아침 여덟 시 반.
 
 018. TIAGO: "Nordvik Minerals. Gabinete da Diretoria." Uma hora e meia antes da gente.
     치아구: 「노르드비크 미네랄스. 국장실.」 우리보다 한 시간 반 먼저네.
@@ -310,7 +310,7 @@
     치아구: 감사합니다, 국장님. 노력은 해 볼게요. 근데 질문이 저희 특기라서요.
 
 099. WESLEY: No elevador eu posso falar? Ela puxou a manga três vezes. Sempre no braço esquerdo.
-    웨슬리: 엘리베이터에선 말해도 되지? 저 사람 소매를 세 번 끌어내렸어. 항상 왼팔.
+    웨슬리: 엘리베이터에선 말해도 되죠? 저 사람 소매를 세 번 끌어내렸어요. 항상 왼팔.
 
 100. TIAGO: Guarda isso pra noite. Agora eu quero saber uma coisa. Digo, tá na linha?
     치아구: 그건 밤에 얘기하자. 지금은 하나 알고 싶어. 지구, 연결됐어?
@@ -331,10 +331,10 @@
     지구: 연방 관보. 「루시아 아마랄」. 최근 1년. 검색 중.
 
 106. ANA CLARA: Enquanto ele busca: eu passei na UnB hoje cedo. O laboratório dela tava fechado.
-    아나 클라라: 검색하는 동안. 나 오늘 아침에 UnB 들렀어. 교수님 연구실 닫혀 있었어.
+    아나 클라라: 검색하는 동안. 저 오늘 아침에 UnB 들렀어요. 교수님 연구실 닫혀 있었어요.
 
 107. ANA CLARA: Um aluno disse que ela não aparece no laboratório desde a audiência.
-    아나 클라라: 학생 하나가 그러는데 공청회 이후로 연구실에 안 나오신대.
+    아나 클라라: 학생 하나가 그러는데 공청회 이후로 연구실에 안 나오신대요.
 
 108. DIGO: Achei. Portaria da ANMC. Publicada no dia doze do mês passado.
     지구: 찾았어요. ANMC 고시. 지난달 12일 자 게재.
@@ -406,10 +406,10 @@
     치아구: 알겠습니다, 교수님. 감사합니다. 그리고… 조심하세요.
 
 131. WESLEY: Dez da noite. Agora sim. Vem ver a foto, todo mundo.
-    웨슬리: 밤 열 시. 이제 됐다. 다들 와서 사진 봐.
+    웨슬리: 밤 열 시. 이제 됐다. 다들 와서 사진 봐요.
 
 132. ANA CLARA: É a da mão no queixo, mano?
-    아나 클라라: 턱에 손 올린 그거야?
+    아나 클라라: 턱에 손 올린 그거예요?
 
 133. WESLEY: Essa. Por isso eu pedi a mão no queixo. A manga desce sozinha.
     웨슬리: 그거. 그래서 턱에 손 올려 달라고 한 거야. 소매가 저절로 내려가거든.
@@ -418,19 +418,19 @@
     치아구: 손목 보려고 사진을 연출한 거구나.
 
 135. WESLEY: Foto boa é foto viva. Às vezes a gente dá uma ajudinha pra ela viver.
-    웨슬리: 좋은 사진은 살아 있는 사진이야. 가끔은 살아나게 좀 도와주고.
+    웨슬리: 좋은 사진은 살아 있는 사진이에요. 가끔은 살아나게 좀 도와주고요.
 
 136. BEATRIZ: Eticamente, sugerir uma pose não é problema. Pode continuar.
     베아트리스: 윤리적으로 포즈 제안은 문제없어요. 계속해요.
 
 137. WESLEY: Zoom. Olha o relógio. Ouro rosé. Mostrador azul. Pequenininho, discreto.
-    웨슬리: 확대. 시계 봐. 로즈골드. 파란 문자판. 작고 수수해.
+    웨슬리: 확대. 시계 봐요. 로즈골드. 파란 문자판. 작고 수수해요.
 
 138. DIGO: Discreto nada. Eu conheço esse modelo. Suíço. Edição limitada. Trezentas peças no mundo.
     지구: 수수하긴요. 저 모델 알아요. 스위스제. 한정판. 전 세계 300개.
 
 139. ANA CLARA: Quanto custa um negócio desses?
-    아나 클라라: 저런 건 얼마야?
+    아나 클라라: 저런 건 얼마예요?
 
 140. DIGO: Preço de catálogo: noventa mil dólares. Uns quinhentos mil reais.
     지구: 카탈로그 가격 9만 달러. 한 50만 헤알.
@@ -454,16 +454,16 @@
     엘레나: 그 사람이 이제 그렇게 기술관료도, 깐깐하지도 않다면 모를까.
 
 147. ANA CLARA: E ela puxava a manga. Ela sabe que o relógio fala.
-    아나 클라라: 그리고 소매를 끌어내렸지. 시계가 말을 한다는 걸 아는 거야.
+    아나 클라라: 그리고 소매를 끌어내렸죠. 시계가 말을 한다는 걸 아는 거예요.
 
 148. TIAGO: Quem paga a conta de um relógio desses?
     치아구: 저런 시계, 계산은 누가 하는 걸까?
 
 149. WESLEY: Não sei quem pagou. Mas eu sei fazer conta.
-    웨슬리: 누가 냈는지는 몰라. 근데 계산은 할 줄 알지.
+    웨슬리: 누가 냈는지는 몰라요. 근데 계산은 할 줄 알죠.
 
 150. WESLEY: O relógio no pulso da diretora custa mais que um ano inteiro do salário dela.
-    웨슬리: 국장 손목에 있는 시계는 그 사람 1년 치 연봉보다 비싸.
+    웨슬리: 국장 손목에 있는 시계는 그 사람 1년 치 연봉보다 비싸요.
 
 ---
 

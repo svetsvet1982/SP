@@ -22,19 +22,19 @@
     치아구: 같은 테이블에서. 되면 같은 의자에서.
 
 003. ANA CLARA: Se fosse eu, jogava o café quente na cara dele.
-    아나 클라라: 나 같으면 뜨거운 커피를 얼굴에 부어 버릴 거예요.
+    아나 클라라: 저 같으면 뜨거운 커피를 얼굴에 부어 버릴 거예요.
 
 004. TIAGO: Por isso quem vai sou eu, Ana. Não você.
     치아구: 그래서 내가 가는 거야, 아나. 네가 아니라.
 
 005. WESLEY: Eu fico do outro lado da rua. No mesmo lugar da foto. Com a teleobjetiva.
-    웨슬리: 난 길 건너편에 있을게. 사진 찍었던 그 자리. 망원렌즈 들고.
+    웨슬리: 전 길 건너편에 있을게요. 사진 찍었던 그 자리. 망원렌즈 들고요.
 
 006. DIGO: E com fone. O Wesley escuta tudo pelo seu microfone. Eu gravo daqui.
     지구: 이어폰도요. 웨슬리는 치아구 마이크로 다 들어요. 전 여기서 녹음하고요.
 
 007. BEATRIZ: Gravar uma conversa de que você participa é legal, Tiago. Publicar é outra história.
-    베아트리스: 당신이 참여한 대화를 녹음하는 건 합법이에요, 치아구. 보도는 별개 문제고요.
+    베아트리스: 본인이 참여한 대화를 녹음하는 건 합법이에요, 치아구. 보도는 별개 문제고요.
 
 008. TIAGO: Ninguém vai publicar nada, doutora. Hoje eu não pergunto nada. Só como.
     치아구: 아무도 아무것도 안 내보내요, 변호사님. 오늘은 아무것도 안 물어요. 먹기만 해요.
@@ -58,7 +58,7 @@
     치아구: 내가 「밤에 말할게요」 하고 아무 말도 안 한 다음이네.
 
 015. WESLEY: Então ele foi perguntar pro outro lado.
-    웨슬리: 그래서 반대편한테 물어보러 간 거네.
+    웨슬리: 그래서 반대편한테 물어보러 간 거네요.
 
 016. ANA CLARA: Tiago, e se ele perguntar da CPI? Do Corvo? Do servidor?
     아나 클라라: 치아구, CPI 물어보면요? 까마귀는요? 서버는요?
@@ -67,7 +67,7 @@
     치아구: 그 사람이 이미 아는 진실만 말할 거야. 한 마디도 더는 안 해.
 
 018. WESLEY: Sete e quinze. Ele chega às sete e meia. Todo dia, igual relógio.
-    웨슬리: 일곱 시 십오 분. 그 사람 일곱 시 반에 와. 매일, 시계처럼.
+    웨슬리: 일곱 시 십오 분. 그 사람 일곱 시 반에 와요. 매일, 시계처럼요.
 
 019. ANA CLARA: Vai. E tenta não engasgar com o pão de queijo.
     아나 클라라: 가요. 빵지케이주 먹다가 사레들리지나 말고요.
@@ -166,7 +166,7 @@
     마르쿠스: 알지. TV 기자 하나가 로비에서 널 봤대. 나한테 문자 보냈어.
 
 051. WESLEY: Ontem ele disse "um conhecido, no corredor". Hoje é repórter de TV na portaria.
-    웨슬리: 어제는 「아는 사람이, 복도에서」라고 했어. 오늘은 TV 기자가 로비에서래.
+    웨슬리: 어제는 「아는 사람이, 복도에서」라고 했어요. 오늘은 TV 기자가 로비에서래요.
 
 052. TIAGO: Foi rápido. Eu nem fiquei muito tempo lá.
     치아구: 빠르네요. 거기 오래 있지도 않았는데.
@@ -226,7 +226,7 @@
     마르쿠스: 아무도. 한 번도. 여기 누구한테 물어봐도 돼.
 
 071. WESLEY: Ele mexeu no relógio três vezes. E não para de olhar o prédio da frente.
-    웨슬리: 시계를 세 번 만졌어. 그리고 맞은편 건물을 계속 봐.
+    웨슬리: 시계를 세 번 만졌어요. 그리고 맞은편 건물을 계속 봐요.
 
 072. TIAGO: Bonito esse prédio aí da frente. Segundo andar é escritório de consultoria, né?
     치아구: 저 앞 건물 예쁘네요. 2층은 컨설팅 사무실이죠?
@@ -235,7 +235,7 @@
     마르쿠스: 몰라. 신경 써 본 적 없어. 사무실, 병원… 여긴 다 똑같아.
 
 074. WESLEY: Segundo andar. Persiana meio aberta. Tem luz acesa lá dentro.
-    웨슬리: 2층. 블라인드가 반쯤 열려 있어. 안에 불이 켜져 있고.
+    웨슬리: 2층. 블라인드가 반쯤 열려 있어요. 안에 불이 켜져 있고요.
 
 075. TIAGO: O Leme disse que o servidor de Barueri tá com ele.
     치아구: 레미 말로는 바후에리 서버가 자기한테 있대요.
@@ -298,7 +298,7 @@
     마르쿠스: 다행이네. 내가 누굴 감싸 준다고 생각한 사람도 있었거든.
 
 095. WESLEY: Ninguém perguntou nada disso. Ele tá fazendo a lista sozinho.
-    웨슬리: 아무도 그런 거 안 물었는데. 혼자서 목록을 줄줄 읊고 있네.
+    웨슬리: 아무도 그런 거 안 물었는데요. 혼자서 목록을 줄줄 읊고 있네요.
 
 096. TIAGO: Você quer que eu pergunte alguma coisa, Marcos?
     치아구: 제가 뭘 물어봐 줬으면 좋겠어요, 마르쿠스?
@@ -331,7 +331,7 @@
     치아구: 사진가들 얘기죠. 좋아하는 요일이 있대요. 전 빛은 하나도 몰라요.
 
 106. WESLEY: Ficou branco. Largou o pão de queijo no meio.
-    웨슬리: 하얗게 질렸어. 빵지케이주를 먹다 말고 내려놨어.
+    웨슬리: 하얗게 질렸어요. 빵지케이주를 먹다 말고 내려놨어요.
 
 107. MARCOS: Tiago, se alguém tivesse me visto aqui com alguém, eu ia querer saber.
     마르쿠스: 치아구, 누가 여기서 내가 누구랑 있는 걸 봤다면, 난 알고 싶을 거야.
@@ -373,7 +373,7 @@
     베아트리스: CPI 출석은 해야 해요. 하지만 취재원에 대해선 침묵할 수 있어요.
 
 120. BEATRIZ: E não podem te tratar como investigado. Nem te prender por ficar calado.
-    베아트리스: 그리고 당신을 피의자로 다룰 수 없어요. 침묵했다고 체포할 수도 없고요.
+    베아트리스: 그리고 치아구를 피의자로 다룰 수 없어요. 침묵했다고 체포할 수도 없고요.
 
 121. TIAGO: Então é dia quatro, às dez. Com a Constituição e a liminar no bolso.
     치아구: 그럼 4일 열 시네요. 헌법이랑 가처분 결정문을 주머니에 넣고.
@@ -412,13 +412,13 @@
     치아구: 안 도망가요. 길 쪽 보고 있잖아요. 경치가 좋아서요.
 
 133. WESLEY: Ele deixou o celular na mesa. Virado pra cima.
-    웨슬리: 휴대폰을 테이블에 두고 갔어. 화면을 위로 해서.
+    웨슬리: 휴대폰을 테이블에 두고 갔어요. 화면을 위로 해서요.
 
 134. TIAGO: Deixou. Do lado do jornal dobrado. Igualzinho à foto.
     치아구: 두고 갔네. 접힌 신문 옆에. 사진이랑 똑같이.
 
 135. WESLEY: Não encosta, Tiago. A Beatriz te mata.
-    웨슬리: 손대지 마, 치아구. 베아트리스가 너 죽일 거야.
+    웨슬리: 손대지 마요, 치아구. 베아트리스가 치아구 죽일 거예요.
 
 136. TIAGO: Não vou encostar. Só tô olhando a mesa. A mesa é da padaria.
     치아구: 안 대. 테이블만 보는 거야. 테이블은 빵집 거잖아.
@@ -439,25 +439,25 @@
     아만시우: 그럼 그러세요. 카드 단말기 금방 가져올게요.
 
 142. WESLEY: Tiago. O celular dele acendeu. Tô vendo a luz pela lente.
-    웨슬리: 치아구. 그 사람 휴대폰 켜졌어. 렌즈로 불빛이 보여.
+    웨슬리: 치아구. 그 사람 휴대폰 켜졌어요. 렌즈로 불빛이 보여요.
 
 143. TIAGO: Eu também. Vibrou duas vezes. Chegou mensagem.
     치아구: 나도 봐. 두 번 진동했어. 메시지 왔네.
 
 144. WESLEY: Dá pra ler? Daqui eu só vejo a luz.
-    웨슬리: 읽을 수 있어? 여기선 불빛밖에 안 보여.
+    웨슬리: 읽을 수 있어요? 여기선 불빛밖에 안 보여요.
 
 145. TIAGO: Número sem nome. Começa com sessenta e um.
     치아구: 저장 안 된 번호. 61로 시작해.
 
 146. WESLEY: O ramal do Leme?
-    웨슬리: 레미 내선?
+    웨슬리: 레미 내선이요?
 
 147. TIAGO: Não. É celular. Outro número. Aparece uma prévia da mensagem.
     치아구: 아니. 휴대폰이야. 다른 번호. 메시지 미리보기가 떠.
 
 148. WESLEY: Lê pra mim. Rápido. Ele tá saindo do banheiro.
-    웨슬리: 읽어 줘. 빨리. 화장실에서 나오고 있어.
+    웨슬리: 읽어 줘요. 빨리요. 화장실에서 나오고 있어요.
 
 149. DIGO: Tiago, eu tô gravando. Lê em voz alta, do jeito que tá escrito.
     지구: 치아구, 저 녹음 중이에요. 쓰여 있는 그대로 소리 내서 읽어 주세요.

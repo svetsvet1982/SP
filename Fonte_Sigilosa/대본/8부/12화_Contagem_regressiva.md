@@ -61,7 +61,7 @@
     아나 클라라: 쥴리아한테서 문자 왔어요. 「나 없이 올리지 마요.」 헤나타랑 있대요.
 
 016. TIAGO: Fala pra ela que vai ver ao vivo. Pelo celular da mãe.
-    치아구: 생중계로 보게 될 거라고 전해 줘요. 엄마 폰으로.
+    치아구: 생중계로 보게 될 거라고 전해 줘. 엄마 폰으로.
 
 017. DIGO: O Marcos também mandou, do hospital: "Publiquem tudo. Inclusive eu."
     지구: 마르쿠스도 병원에서 보냈어요. 「전부 내보내. 나까지.」
@@ -103,7 +103,7 @@
     베아트리스: 바로 그거예요. 사실, 출처, 문서. 의견은 저쪽한테 총알이 돼요.
 
 030. HELENA: Você disse exatamente isso na nossa primeira noite de fechamento.
-    엘레나: 너 우리 첫 마감 날 밤에도 딱 그 말 했어.
+    엘레나: 베아트리스는 우리 첫 마감 날 밤에도 딱 그 말 했어요.
 
 031. BEATRIZ: Advogada boa não muda de argumento. Só de tribunal.
     베아트리스: 좋은 변호사는 논거를 안 바꿔요. 법정만 바꾸죠.
@@ -115,7 +115,7 @@
     지구: 컨소시엄 언론사마다 하나씩. 우리 걸 다운시켜도 기사는 취리히에 살아 있어요.
 
 034. WESLEY: E se derrubarem os doze?
-    웨슬리: 열두 개를 다 다운시키면요?
+    웨슬리: 열두 개를 다 다운시키면?
 
 035. DIGO: Aí não é robô, Wesley. É o fim do mundo. Tenho plano pra isso também.
     지구: 그럼 그건 봇이 아니라 세상의 종말이죠, 웨슬리. 그것도 대책 있어요.
@@ -130,7 +130,7 @@
     지구: 분당 10만 건. 지난번엔 만 건이었죠. 우리도 컸고, 저쪽도 컸어요.
 
 039. HELENA: Beatriz, a sua parte. Os nomes.
-    엘레나: 베아트리스, 네 차례야. 이름들.
+    엘레나: 베아트리스, 이제 차례예요. 이름들.
 
 040. BEATRIZ: Otávio Ferraz, Augusto Valadares, Edgar Quintela, Ernesto Salgueiro. Todos com direito de resposta registrado.
     베아트리스: 오타비우 페하스, 아우구스투 발라다리스, 에드가르 킨텔라, 에르네스투 사우게이루. 전원 반론 요청 기록 있어요.
@@ -172,13 +172,13 @@
     베아트리스: 오늘은 이름 하나도 안 나가요. 숫자만요. 나올지 말지는 피해자 각자가 정해요.
 
 053. HELENA: E os cadernos? Os meus?
-    엘레나: 노트는? 내 노트들.
+    엘레나: 노트는요? 내 노트들.
 
 054. BEATRIZ: Publicáveis. Mas uma pergunta: a senhora tinha prometido sigilo a alguém, nos anos noventa?
     베아트리스: 게재 가능해요. 근데 하나만요. 90년대에 누군가한테 비밀 보장을 약속했었어요?
 
 055. HELENA: A uma pessoa só. Ela morreu em dois mil e dez. Me liberou antes.
-    엘레나: 딱 한 사람한테. 2010년에 세상을 떠났어. 그 전에 풀어 줬고.
+    엘레나: 딱 한 사람한테요. 2010년에 세상을 떠났어요. 그 전에 풀어 줬고요.
 
 056. TIAGO: Você nunca me contou isso.
     치아구: 그 얘긴 한 번도 안 하셨잖아요.
@@ -340,7 +340,7 @@
     오타비우: 내가 서명했소. 구조를 짠 건 다른 사람들이라 해도, 서명한 건 나요.
 
 109. HELENA: Beatriz, ele tá confessando. Ao vivo.
-    엘레나: 베아트리스, 저 사람 자백하고 있어. 실시간으로.
+    엘레나: 베아트리스, 저 사람 자백하고 있어요. 실시간으로.
 
 110. BEATRIZ: Tá. E ele foi avisado da gravação. Continua, Tiago.
     베아트리스: 그러네요. 녹음 고지도 받았고요. 계속해요, 치아구.
@@ -415,7 +415,7 @@
     엘레나: 최종본 읽자. 소리 내서. 처음부터.
 
 134. TIAGO: De novo, Helena? Com o coração na boca?
-    치아구: 또요, 엘레나? 심장이 입으로 튀어나올 것 같은데?
+    치아구: 또요, 엘레나? 심장이 입으로 튀어나올 것 같은데요?
 
 135. HELENA: Principalmente agora. Texto lido em voz alta não esconde erro.
     엘레나: 지금이니까. 소리 내서 읽은 글은 실수를 못 숨겨.

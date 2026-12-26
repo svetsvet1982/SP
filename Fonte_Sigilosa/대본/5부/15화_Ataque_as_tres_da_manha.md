@@ -31,7 +31,7 @@
     치아구: 여는 중… 검은 화면. 그리고 흰 글씨 한 줄.
 
 006. DIGO: Lê alto. Quero ouvir que não é pesadelo meu.
-    지구: 크게 읽어 봐요. 내 악몽이 아니라는 걸 듣고 싶어요.
+    지구: 크게 읽어 봐요. 제 악몽이 아니라는 걸 듣고 싶어요.
 
 007. TIAGO: "Agência Lume. Jornalismo independente. De quem paga mais."
     치아구: 「루미 에이전시. 독립 저널리즘. 더 많이 내는 사람으로부터.」
@@ -55,7 +55,7 @@
     치아구: 지금 가. 15분. 웨슬리 불러.
 
 014. DIGO: Já chamei. Ele tá na moto. Disse que chega antes de você.
-    지구: 이미 불렀어요. 오토바이 타고 오는 중이에요. 당신보다 먼저 도착한대요.
+    지구: 이미 불렀어요. 오토바이 타고 오는 중이에요. 치아구보다 먼저 도착한대요.
 
 015. TIAGO: Claro que chega. Ex-motoboy não respeita semáforo de madrugada.
     치아구: 당연하지. 전직 모토보이는 새벽 신호등 안 지키니까.
@@ -67,7 +67,7 @@
     치아구: 말해.
 
 018. DIGO: Tem gente marcando o seu nome nas redes. Desde as três e meia. Muito.
-    지구: 소셜미디어에서 당신 이름을 태그하는 사람들이 있어요. 세 시 반부터. 엄청 많이.
+    지구: 소셜미디어에서 치아구 이름을 태그하는 사람들이 있어요. 세 시 반부터. 엄청 많이.
 
 019. TIAGO: Marcando por quê?
     치아구: 왜 태그하는데?
@@ -76,7 +76,7 @@
     지구: 아직 몰라요. 빨리 와요. 오늘 길어질 것 같아요.
 
 021. WESLEY: Três e quarenta. Cheguei primeiro, falei. A porta tava trancada, normal.
-    웨슬리: 세 시 사십 분. 내가 먼저 왔지, 말했잖아. 문은 잠겨 있었어, 평소처럼.
+    웨슬리: 세 시 사십 분. 제가 먼저 왔죠, 말했잖아요. 문은 잠겨 있었어요, 평소처럼.
 
 022. TIAGO: Ninguém entrou aqui, então. O ataque veio de fora.
     치아구: 그럼 여긴 아무도 안 들어왔네. 공격은 밖에서 온 거고.
@@ -133,7 +133,7 @@
     지구: 그럴 수도요. 가설이 세 개예요. 좋은 건 하나도 없고요.
 
 040. WESLEY: A Sophie disse "ainda tem um ouvido". Parece que o ouvido também tem dedo.
-    웨슬리: 소피가 「아직 귀가 있다」고 했지. 그 귀엔 손가락도 달린 모양이야.
+    웨슬리: 소피가 「아직 귀가 있다」고 했죠. 그 귀엔 손가락도 달린 모양이에요.
 
 041. TIAGO: Ninguém acusa ninguém hoje. Hoje a gente bota o site no ar.
     치아구: 오늘은 아무도 누굴 탓하지 않아. 오늘은 사이트부터 살린다.
@@ -157,7 +157,7 @@
     치아구: 사이트 없이 여섯 시간. 사람들이 뭐라고 할까?
 
 048. WESLEY: Que a gente fugiu. Que a gente tem o que esconder.
-    웨슬리: 우리가 도망갔다고. 숨길 게 있다고.
+    웨슬리: 우리가 도망갔다고. 숨길 게 있다고요.
 
 049. TIAGO: Beatriz já sabe?
     치아구: 베아트리스는 알아?
@@ -181,7 +181,7 @@
     치아구: 이번엔 진짜 침입이죠. 아무도 그들에게 비밀번호를 준 적 없으니까.
 
 056. BEATRIZ: Isso você não sabe, Tiago. E eu também não.
-    베아트리스: 그건 당신도 몰라요, 치아구. 나도 모르고요.
+    베아트리스: 그건 치아구도 몰라요. 나도 모르고요.
 
 057. TIAGO: ...É. Ninguém sabe.
     치아구: …그렇네요. 아무도 모르죠.
@@ -190,7 +190,7 @@
     지구: 됐어요. 새 서버 켰어요. 이제 기다리는 거죠.
 
 059. WESLEY: Ouviu isso? Escada. Barulho de tênis. É a Ana Clara.
-    웨슬리: 들었어? 계단. 운동화 소리. 아나 클라라다.
+    웨슬리: 들었어요? 계단. 운동화 소리. 아나 클라라예요.
 
 060. ANA CLARA: Gente! Vocês viram o vídeo? Vocês não viram o vídeo!
     아나 클라라: 여러분! 영상 봤어요? 못 봤구나!
@@ -199,13 +199,13 @@
     치아구: 무슨 영상, 아나?
 
 062. ANA CLARA: O seu, Tiago. Cinco e dez da manhã e já tem trezentas mil visualizações.
-    아나 클라라: 당신 영상이요, 치아구. 아침 5시 10분인데 벌써 조회수 30만이에요.
+    아나 클라라: 치아구 영상이요. 아침 5시 10분인데 벌써 조회수 30만이에요.
 
 063. WESLEY: Põe na tela grande.
     웨슬리: 큰 화면에 띄워.
 
 064. ANA CLARA: Olha. É você. De terno, com taça de vinho. Numa festa chique.
-    아나 클라라: 봐요. 당신이에요. 양복 입고, 와인잔 들고. 고급 파티에서.
+    아나 클라라: 봐요. 치아구예요. 양복 입고, 와인잔 들고. 고급 파티에서.
 
 065. TIAGO: É a recepção da embaixada. Esse é o terno do Tomás Reis.
     치아구: 대사관 리셉션이네. 이건 토마스 헤이스 양복이고.
@@ -259,7 +259,7 @@
     치아구: 우리 취재를 가져다가 무기로 만든 거야.
 
 082. DIGO: E a voz deve vir das suas entrevistas. Podcast, palestra, tudo público.
-    지구: 그리고 목소리는 당신 인터뷰들에서 나왔겠죠. 팟캐스트, 강연, 다 공개돼 있으니까.
+    지구: 그리고 목소리는 치아구 인터뷰들에서 나왔겠죠. 팟캐스트, 강연, 다 공개돼 있으니까.
 
 083. ANA CLARA: Quatrocentas mil. Agora. Tá subindo enquanto a gente fala.
     아나 클라라: 40만이요. 지금. 우리가 말하는 동안에도 올라가요.
@@ -322,7 +322,7 @@
     지구: 증거는 있어요. 웨슬리의 원본 영상. 봉투도, 흰머리 남자도 없는 거.
 
 103. WESLEY: Naquele minuto, você tava falando com o garçom. Sobre canapé.
-    웨슬리: 그 순간에 너 웨이터랑 얘기하고 있었어. 카나페에 대해서.
+    웨슬리: 그 순간에 치아구는 웨이터랑 얘기하고 있었어요. 카나페에 대해서요.
 
 104. TIAGO: Sobre canapé. A grande corrupção do Tomás Reis.
     치아구: 카나페에 대해서라. 토마스 헤이스의 엄청난 부패네.
@@ -337,7 +337,7 @@
     베아트리스: 사진은요. 영상 전체는 아니에요. 거기 손님들 얼굴이 있어요.
 
 108. DIGO: Eu borro os rostos. Mostro só você, o garçom e o relógio da parede.
-    지구: 얼굴은 흐리게 할게요. 당신이랑 웨이터, 벽시계만 보여 줄게요.
+    지구: 얼굴은 흐리게 할게요. 치아구랑 웨이터, 벽시계만 보여 줄게요.
 
 109. HELENA: E um perito independente. Que não seja nosso amigo. Duas fontes, Tiago.
     엘레나: 그리고 독립 감정인. 우리 친구가 아닌 사람으로. 출처 둘이야, 치아구.
@@ -406,7 +406,7 @@
     헤나타: 그럼 서둘러. 아니면 여섯 시 반 정각에 전화하든가.
 
 131. WESLEY: Vamos de moto. Em vinte minutos eu te deixo na porta dela.
-    웨슬리: 오토바이로 가자. 20분이면 그 집 앞에 내려 줄게.
+    웨슬리: 오토바이로 가요. 20분이면 그 집 앞에 내려 줄게요.
 
 132. TIAGO: Digo, você segura o site?
     치아구: 지구, 사이트 맡아 줄래?
@@ -421,40 +421,40 @@
     치아구: 아무하고도 싸우지 마, 아나. 원본 나오면 링크만 보내.
 
 136. ANA CLARA: Deixa comigo. Eu sou educada quando quero.
-    아나 클라라: 맡겨요. 나 마음먹으면 예의 발라요.
+    아나 클라라: 맡겨요. 저 마음먹으면 예의 발라요.
 
 137. WESLEY: Capacete. Segura firme. Hoje eu respeito o semáforo. Quase todos.
-    웨슬리: 헬멧. 꽉 잡아. 오늘은 신호등 지킬게. 거의 다.
+    웨슬리: 헬멧. 꽉 잡아요. 오늘은 신호등 지킬게요. 거의 다.
 
 138. TIAGO: Seis e vinte e cinco. Ainda dá tempo.
     치아구: 여섯 시 이십오 분. 아직 시간 있어.
 
 139. WESLEY: O que você vai dizer pra ela?
-    웨슬리: 그 애한테 뭐라고 할 건데?
+    웨슬리: 그 애한테 뭐라고 할 거예요?
 
 140. TIAGO: A verdade. Que o pai dela nunca vendeu matéria nenhuma.
     치아구: 진실. 아빠는 기사 하나 판 적 없다고.
 
 141. WESLEY: Ela vai acreditar. Ela é sua filha.
-    웨슬리: 믿을 거야. 네 딸이잖아.
+    웨슬리: 믿을 거예요. 치아구 딸이잖아요.
 
 142. TIAGO: É por isso mesmo, Wesley. Ela aprendeu comigo a desconfiar.
     치아구: 바로 그래서야, 웨슬리. 그 애는 나한테 의심하는 법을 배웠거든.
 
 143. WESLEY: Duas fontes, né?
-    웨슬리: 출처 둘, 그거지?
+    웨슬리: 출처 둘, 그거죠?
 
 144. TIAGO: Duas fontes. E agora a segunda fonte contra mim é a minha própria cara.
     치아구: 출처 둘. 그런데 이번엔 나를 겨누는 두 번째 출처가 내 얼굴이야.
 
 145. WESLEY: Seis e vinte e oito. Tá vibrando. Teu celular.
-    웨슬리: 여섯 시 이십팔 분. 진동 와. 네 휴대폰.
+    웨슬리: 여섯 시 이십팔 분. 진동 와요. 치아구 휴대폰.
 
 146. TIAGO: É ela. "Ju". Dois minutos antes do despertador.
     치아구: 그 애야. 「주」. 알람 2분 전에.
 
 147. WESLEY: Atende, Tiago. Ela não liga a essa hora por nada.
-    웨슬리: 받아, 치아구. 이 시간에 괜히 전화할 애가 아니야.
+    웨슬리: 받아요, 치아구. 이 시간에 괜히 전화할 애가 아니에요.
 
 148. TIAGO: Ju? Bom dia, filha. Você já acordou?
     치아구: 주? 좋은 아침, 딸. 벌써 일어났어?

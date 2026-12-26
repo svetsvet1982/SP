@@ -79,13 +79,13 @@
     웨슬리: 저기 봐. 나왔어. 치아구랑 그 아저씨. 은색 차.
 
 022. ANA CLARA: Vão pro terminal de novo. Segue, mas de longe, mano.
-    아나 클라라: 또 터미널 가네. 따라가, 근데 멀리서, 야.
+    아나 클라라: 또 터미널 가네. 따라가요, 근데 멀리서요.
 
 023. WESLEY: De longe é a minha especialidade. Dez anos de moto em São Paulo.
     웨슬리: 멀리서 따라가는 건 내 전문이야. 상파울루에서 오토바이 10년.
 
 024. ANA CLARA: Hoje é carro, Wesley. Não inventa de passar entre os caminhões.
-    아나 클라라: 오늘은 차야, 웨슬리. 트럭 사이로 끼어들 생각 하지 마.
+    아나 클라라: 오늘은 차예요, 웨슬리. 트럭 사이로 끼어들 생각 하지 마요.
 
 025. WESLEY: Liga pro Digo. Ele quer saber tudo antes do Tiago entrar.
     웨슬리: 지구한테 전화해. 치아구 들어가기 전에 다 알고 싶어 했잖아.
@@ -94,7 +94,7 @@
     아나 클라라: 지구? 스피커폰이에요. 터미널 가는 중이에요. 오늘은 하루 종일이래요.
 
 027. DIGO: Beleza. E o navio?
-    지구: 좋아. 배는?
+    지구: 좋아요. 배는요?
 
 028. ANA CLARA: Zeeland Star. Sai às cinco da tarde pra Antuérpia.
     아나 클라라: 질란드 스타. 오후 5시에 앤트워프로 출항.
@@ -115,7 +115,7 @@
     웨슬리: 맞은편 버스 정류장. 정류장에 있는 사람은 아무도 안 쳐다보거든.
 
 034. DIGO: Felipe, deixa eles trabalharem. Ana, me manda qualquer foto que o Tiago mandar.
-    지구: 펠리피, 일하게 둬. 아나, 치아구가 보내는 사진은 다 나한테 보내.
+    지구: 펠리피, 일하게 둬. 아나, 치아구가 보내는 사진은 다 저한테 보내요.
 
 035. ANA CLARA: Combinado. Tchau, gente.
     아나 클라라: 알았어요. 끊을게요.
@@ -274,7 +274,7 @@
     켈리: 그럼 해 봐요. 저 무전 좀 받고 올게요. 2번 게이트에 트럭이 걸렸대요.
 
 087. TIAGO: Ana, tô sozinho na balança. Trinta segundos. O Digo tá aí?
-    치아구: 아나, 저울 부스에 나 혼자예요. 30초. 지구 거기 있어요?
+    치아구: 아나, 저울 부스에 나 혼자야. 30초. 지구 거기 있어?
 
 088. ANA CLARA: Tá no viva-voz. Fala.
     아나 클라라: 스피커폰으로 듣고 있어요. 말해요.
@@ -310,7 +310,7 @@
     아나 클라라: 휴지통에서도 지워요.
 
 099. TIAGO: E o 74109? O da guia "Trocar no pátio"? Digitei. Só tem a entrada.
-    치아구: 그리고 74109는요? "야적장에서 교체" 신고서 그거. 쳐 봤는데 반입 기록만 있어요.
+    치아구: 그리고 74109는? "야적장에서 교체" 신고서 그거. 쳐 봤는데 반입 기록만 있어.
 
 100. DIGO: Então esse ainda tá no pátio. Ainda não pesaram de novo. Ou ainda não trocaram.
     지구: 그럼 그건 아직 야적장에 있는 거예요. 아직 재계량 전이거나. 아직 안 바꿨거나.
@@ -376,7 +376,7 @@
     오다이르: 고마워하지 마요. 차 가지러 갈게요. 5시에 출입구에서 기다려요.
 
 121. TIAGO: Ana, rápido. Tô indo pra portaria. Às cinco eu saio.
-    치아구: 아나, 짧게요. 출입구로 가는 중이에요. 5시에 나가요.
+    치아구: 아나, 짧게. 출입구로 가는 중이야. 5시에 나가.
 
 122. ANA CLARA: Tiago, regra três. Se alguém te parar, você avisa.
     아나 클라라: 치아구, 3조예요. 누가 붙잡으면 알려요.
@@ -391,22 +391,22 @@
     지구: 치아구, 하나 더요. 열네 개 다 같은 저울을 거쳤어요. 같은 부스요.
 
 126. TIAGO: A cabine da Kelly. Mas ela não sabe de nada. Ela só pesa.
-    치아구: 켈리 씨 부스네요. 근데 그 사람은 아무것도 몰라요. 재기만 하죠.
+    치아구: 켈리 씨 부스네. 근데 그 사람은 아무것도 몰라. 재기만 하지.
 
 127. DIGO: Ela pesa, o fiscal libera, a Dora carimba. E ninguém lê.
     지구: 켈리는 재고, 세관원은 통과시키고, 도라는 도장 찍고. 그리고 아무도 안 읽죠.
 
 128. TIAGO: Ninguém lê papel. Ninguém lê contêiner.
-    치아구: 아무도 서류를 안 읽어요. 컨테이너도 안 읽고.
+    치아구: 아무도 서류를 안 읽어. 컨테이너도 안 읽고.
 
 129. ANA CLARA: Mas alguém vigia. Senão não tinha tanta câmera.
     아나 클라라: 그래도 누군가는 지켜보고 있어요. 아니면 카메라가 이렇게 많을 리 없죠.
 
 130. TIAGO: O Seu Arlindo mandou descobrir isso. Quem vigia o terminal.
-    치아구: 세우 아를린두가 그걸 알아내랬어요. 누가 터미널을 지키는지.
+    치아구: 세우 아를린두가 그걸 알아내랬어. 누가 터미널을 지키는지.
 
 131. ANA CLARA: Cinco da tarde. O navio tá apitando. Ouviu, Wesley?
-    아나 클라라: 오후 5시야. 배가 기적을 울려. 들었어, 웨슬리?
+    아나 클라라: 오후 5시예요. 배가 기적을 울려요. 들었어요, 웨슬리?
 
 132. WESLEY: Ouvi. O Zeeland tá saindo. Vinte e dois contêineres da Litoral lá dentro.
     웨슬리: 들었어. 질란드가 나간다. 리토라우 컨테이너 스물두 개 싣고.
@@ -418,28 +418,28 @@
     웨슬리: 열네 개는 알잖아. 사진은 지구한테 있고. 좋은 사진은 살아 있는 사진이야.
 
 135. ANA CLARA: Olha, a portaria. É o Tiago! Sozinho.
-    아나 클라라: 봐, 출입구. 치아구야! 혼자네.
+    아나 클라라: 봐요, 출입구. 치아구예요! 혼자네요.
 
 136. WESLEY: Liga pra ele. Vê se tá tudo bem.
     웨슬리: 전화해 봐. 괜찮은지 확인해.
 
 137. TIAGO: Ana. Tô na portaria. O Odair foi buscar o carro.
-    치아구: 아나. 출입구예요. 오다이르는 차 가지러 갔어요.
+    치아구: 아나. 출입구야. 오다이르는 차 가지러 갔어.
 
 138. ANA CLARA: Você tá bem? Sua voz tá estranha.
     아나 클라라: 괜찮아요? 목소리가 이상해요.
 
 139. TIAGO: Tô. Só cansado. Dez horas de porto e um pastel de queijo.
-    치아구: 괜찮아요. 그냥 피곤해요. 항구에서 열 시간에 치즈 파스텔 하나.
+    치아구: 괜찮아. 그냥 피곤해. 항구에서 열 시간에 치즈 파스텔 하나.
 
 140. ANA CLARA: Hoje você janta com a gente. Pastel de verdade. Não de código.
     아나 클라라: 오늘 저녁은 우리랑 먹어요. 진짜 파스텔로. 암호 말고.
 
 141. TIAGO: Espera. Essa portaria... De manhã a gente entrou pelo portão dos caminhões.
-    치아구: 잠깐. 이 출입구… 아침엔 트럭 게이트로 들어왔거든요.
+    치아구: 잠깐. 이 출입구… 아침엔 트럭 게이트로 들어왔거든.
 
 142. TIAGO: Aqui é diferente. Câmera nova, catraca nova. Guarda de uniforme preto.
-    치아구: 여긴 달라요. 새 카메라, 새 개찰구. 검은 제복의 경비.
+    치아구: 여긴 달라. 새 카메라, 새 개찰구. 검은 제복의 경비.
 
 143. WESLEY: Tô vendo daqui com a lente. Tem um logo grande em cima da catraca.
     웨슬리: 여기서 렌즈로 보여요. 개찰구 위에 큰 로고가 있어요.
@@ -448,7 +448,7 @@
     아나 클라라: 파란 방패. 가운데 눈 하나. 이상하네.
 
 145. TIAGO: O Odair disse que a segurança mudou de empresa no ano passado.
-    치아구: 오다이르가 그랬어요. 작년에 보안 업체가 바뀌었다고.
+    치아구: 오다이르가 그랬어. 작년에 보안 업체가 바뀌었다고.
 
 146. TIAGO: E que o meu crachá definitivo depende dessa segurança.
     치아구: 그리고 내 정식 출입증은 그 보안 쪽에 달렸다고.
@@ -460,7 +460,7 @@
     웨슬리: 줌 했는데 햇빛이 반사돼요. 치아구, 직접 읽어 봐요. 머리 바로 위에 있어요.
 
 149. TIAGO: Tô vendo. Letra prateada, embaixo do olho.
-    치아구: 보여요. 은색 글씨, 눈 아래에.
+    치아구: 보여. 은색 글씨, 눈 아래에.
 
 150. TIAGO: "Sentinela – Segurança Portuária."
     치아구: "센티넬라 – 항만 보안."

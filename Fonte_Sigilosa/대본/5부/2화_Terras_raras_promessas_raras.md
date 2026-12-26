@@ -19,10 +19,10 @@
     마르쿠스: 하원 제2별관. 12호 회의실. 올해 제일 붐비는 공청회에 온 걸 환영해.
 
 002. ANA CLARA: Disputada mesmo. Tem fila até a escada. Metade de terno, metade de cocar.
-    아나 클라라: 진짜 붐비네. 계단까지 줄이야. 반은 정장, 반은 깃털 머리장식.
+    아나 클라라: 진짜 붐비네요. 계단까지 줄이에요. 반은 정장, 반은 깃털 머리장식.
 
 003. WESLEY: E crachá de empresa pra todo lado. Olha os cordões. Tudo azul-marinho igual.
-    웨슬리: 그리고 사방에 회사 출입증이야. 목걸이 줄 봐. 전부 똑같은 남색.
+    웨슬리: 그리고 사방에 회사 출입증이에요. 목걸이 줄 봐요. 전부 똑같은 남색.
 
 004. MARCOS: Credenciais de imprensa. Quatro. Eu falei que conseguia.
     마르쿠스: 기자 출입증. 네 장. 구해 온다고 했잖아.
@@ -88,7 +88,7 @@
     발라다리스: 영광은 제 몫입니다, 위원장님. 하지만 빨리 갑시다. 세계는 브라질을 기다려 주지 않아요.
 
 025. WESLEY: Primeira frase e já tem manchete.
-    웨슬리: 첫마디부터 헤드라인이네.
+    웨슬리: 첫마디부터 헤드라인이네요.
 
 026. PRESIDENTE: Com a palavra, Henrik Dahl, representante da Nordvik Minerals para a América do Sul.
     위원장: 노르드비크 미네랄스 남미 대표 헨리크 달 씨, 발언하십시오.
@@ -100,7 +100,7 @@
     헨리크: 노르드비크는 브라질을 광산으로 보지 않습니다. 동반자로 봅니다.
 
 029. ANA CLARA: Ele fala português melhor que eu. Mas parece manual de instruções.
-    아나 클라라: 저 사람 포르투갈어 나보다 잘해. 근데 무슨 사용설명서 같아.
+    아나 클라라: 저 사람 포르투갈어 저보다 잘해요. 근데 무슨 사용설명서 같아요.
 
 030. HENRIK: Prevemos investir doze bilhões de reais em dez anos. Oito mil empregos diretos.
     헨리크: 10년간 120억 헤알 투자를 계획하고 있습니다. 직접 고용 8천 명입니다.
@@ -121,7 +121,7 @@
     헨리크: 저희가 배출하는 탄소는 1톤도 빠짐없이 거기서 상쇄됩니다. 말하자면 탄소 중립이죠.
 
 036. WESLEY: É a mesma foto de drone do site. Mesma luz, mesmo rio.
-    웨슬리: 사이트에 있던 그 드론 사진이야. 같은 빛, 같은 강.
+    웨슬리: 사이트에 있던 그 드론 사진이에요. 같은 빛, 같은 강.
 
 037. DIGO: E de novo sem coordenada. Oitenta mil hectares que ninguém sabe onde ficam.
     지구: 이번에도 좌표가 없어요. 아무도 어딘지 모르는 8만 헥타르.
@@ -184,7 +184,7 @@
     주레마: 외람되지만, 의원님. 마비는 수은 섞인 강이에요. 그건 제가 직접 봤습니다.
 
 057. ANA CLARA: Gostei dela. Anota o nome, Tiago.
-    아나 클라라: 저 사람 맘에 들어. 이름 적어 둬요, 치아구.
+    아나 클라라: 저 사람 맘에 들어요. 이름 적어 둬요, 치아구.
 
 058. TIAGO: Já anotei. Jurema Tavares. Rio Limpo.
     치아구: 벌써 적었어. 주레마 타바리스. 히우 림푸.
@@ -196,7 +196,7 @@
     위원장: 그러시죠. 와이우루 씨, 화상으로. 5분입니다. 짧게 부탁드립니다.
 
 061. ANA CLARA: Cinco? Todo mundo teve dez.
-    아나 클라라: 5분? 다들 10분 받았잖아.
+    아나 클라라: 5분? 다들 10분 받았잖아요.
 
 062. WAIURU: Bom dia. Eu sou Waiuru, do povo Ararirá. Vocês me ouvem bem?
     와이우루: 안녕하세요. 아라리라 부족 와이우루입니다. 잘 들립니까?
@@ -226,7 +226,7 @@
     웨슬리: 끊긴 게 아냐. 영상은 계속 나와. 말하고 있잖아. 소리만 끈 거야.
 
 071. ANA CLARA: Ele tá mexendo a boca e ninguém ouve. Que cena horrível, mano.
-    아나 클라라: 입은 움직이는데 아무도 못 들어. 끔찍한 장면이야, 진짜.
+    아나 클라라: 입은 움직이는데 아무도 못 들어요. 끔찍한 장면이에요, 진짜.
 
 072. PRESIDENTE: Lamentamos. Parece que houve um problema técnico na conexão.
     위원장: 유감입니다. 연결에 기술적인 문제가 있었던 것 같습니다.
@@ -292,7 +292,7 @@
     루시아: 저는 연구 없는 구덩이에 반대합니다, 의원님. 발전은 연설이 아니라 시추기로 잽니다.
 
 093. ANA CLARA: Nossa. Ela acabou com ele.
-    아나 클라라: 와. 저분이 완전히 끝내 버렸네.
+    아나 클라라: 와. 저분이 완전히 끝내 버렸네요.
 
 094. MARCOS: Cuidado. Em Brasília, quem ganha o debate às vezes perde o cargo.
     마르쿠스: 조심해. 브라질리아에선 토론에서 이긴 사람이 가끔 자리를 잃거든.
@@ -307,7 +307,7 @@
     헨리크: 저희는 공동체를 존중하지 않는 활동은 결코 하지 않을 것입니다. 저희의 약속입니다.
 
 098. WESLEY: Colete com nome bordado do lado do coração. Que compromisso.
-    웨슬리: 심장 쪽에 이름 수놓은 조끼. 대단한 약속이네.
+    웨슬리: 심장 쪽에 이름 수놓은 조끼. 대단한 약속이네요.
 
 099. PRESIDENTE: Agradeço a todos. A relatoria vai considerar cada contribuição. Está encerrada a audiência.
     위원장: 모두 감사합니다. 보고위원실이 모든 의견을 검토할 것입니다. 공청회를 마칩니다.
@@ -376,7 +376,7 @@
     헨리크: 허가받은 지질 조사입니다. 원주민 땅 밖이고요. 모든 건 포럼에서 해명될 겁니다. 실례하겠습니다.
 
 121. WESLEY: "Seria esclarecido." De novo o condicional.
-    웨슬리: 「해명될 겁니다.」 또 조건법이네.
+    웨슬리: 「해명될 겁니다.」 또 조건법이네요.
 
 122. VALADARES: Tiago Moreira! De volta a Brasília. Gostou da nossa democracia participativa?
     발라다리스: 치아구 모레이라! 브라질리아에 돌아왔구먼. 우리 참여 민주주의 마음에 들어요?
@@ -442,7 +442,7 @@
     베아트리스: 표결도, 공지도, 사유도 없이 바뀌었네요. 이건 수정안도 아니에요.
 
 143. WESLEY: Igual ao microfone. Ninguém desligou. Só apagou.
-    웨슬리: 마이크랑 똑같네. 아무도 안 껐는데. 그냥 꺼졌대.
+    웨슬리: 마이크랑 똑같네요. 아무도 안 껐는데. 그냥 꺼졌대요.
 
 144. HELENA: Lê o parágrafo, Digo. Devagar. Palavra por palavra.
     엘레나: 그 항 읽어, 지구. 천천히. 한 단어씩.
@@ -451,7 +451,7 @@
     지구: 「단일 항. 본문 규정에서 다음은 예외로 한다…」
 
 146. ANA CLARA: Em português, Digo, pelo amor de Deus.
-    아나 클라라: 사람 말로 해, 지구, 제발.
+    아나 클라라: 사람 말로 해요, 지구, 제발.
 
 147. DIGO: É português de Brasília. Calma. "...a lavra de pesquisa, quando autorizada pela agência reguladora."
     지구: 브라질리아 말이에요. 잠깐만요. 「…규제기관이 허가한 연구 채굴은.」

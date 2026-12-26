@@ -16,49 +16,49 @@
 ## 대본
 
 001. WESLEY: Barueri, onze e quarenta da noite. Bloco C. Terceiro andar todo aceso.
-    웨슬리: 바후에리, 밤 열한 시 사십 분. C동. 3층이 통째로 불 켜져 있어.
+    웨슬리: 바후에리, 밤 열한 시 사십 분. C동. 3층이 통째로 불 켜져 있어요.
 
 002. TIAGO: Aquilo é a Pulso Digital? Parece consultório de dentista chique.
     치아구: 저게 풀수 디지털이야? 고급 치과 같네.
 
 003. WESLEY: Vidro fumê, logo azul, planta na recepção. Normal demais.
-    웨슬리: 짙은 유리, 파란 로고, 로비엔 화분. 너무 평범해.
+    웨슬리: 짙은 유리, 파란 로고, 로비엔 화분. 너무 평범하네요.
 
 004. TIAGO: O Digo disse que o pagamento dos robôs terminava aqui. Três mil contas.
     치아구: 지구 말로는 봇 결제가 전부 여기서 끝났대. 계정 3천 개.
 
 005. WESLEY: Três mil perfis fake e um vaso de planta. Combina.
-    웨슬리: 가짜 계정 3천 개에 화분 하나. 잘 어울리네.
+    웨슬리: 가짜 계정 3천 개에 화분 하나. 잘 어울리네요.
 
 006. TIAGO: Abaixa o vidro só um pouco. Quero ouvir a rua.
     치아구: 창문 조금만 내려 봐. 바깥 소리 좀 듣게.
 
 007. WESLEY: E você abaixa esse boné. Tua cara tá em todo celular do Brasil.
-    웨슬리: 넌 그 모자나 푹 눌러써. 네 얼굴이 전국 휴대폰마다 떠 있어.
+    웨슬리: 그 모자나 푹 눌러써요. 얼굴이 전국 휴대폰마다 떠 있어요.
 
 008. TIAGO: Não é a minha cara. É uma montagem da minha cara.
     치아구: 내 얼굴 아니야. 내 얼굴로 만든 합성이지.
 
 009. WESLEY: Pro porteiro, dá na mesma. Ontem passou de três milhões de visualizações.
-    웨슬리: 경비원한텐 그게 그거야. 어제 조회수 3백만 넘었어.
+    웨슬리: 경비원한텐 그게 그거예요. 어제 조회수 3백만 넘었어요.
 
 010. TIAGO: Eu sei o número. A Júlia me manda o print toda manhã.
     치아구: 숫자 알아. 쥴리아가 매일 아침 캡처를 보내 줘.
 
 011. WESLEY: Ela tá melhor?
-    웨슬리: 그 애는 좀 나아?
+    웨슬리: 그 애는 좀 나아요?
 
 012. TIAGO: Tá brava. Disse que ia descobrir quem fez isso antes da polícia.
     치아구: 화가 나 있어. 누가 했는지 경찰보다 먼저 찾아내겠대.
 
 013. WESLEY: Puxou o pai.
-    웨슬리: 아빠 닮았네.
+    웨슬리: 아빠 닮았네요.
 
 014. TIAGO: Puxou a mãe. A Renata nunca perdeu uma briga.
     치아구: 엄마 닮았지. 헤나타는 싸움에서 져 본 적이 없어.
 
 015. WESLEY: Peraí. Teu celular tá vibrando. É o Digo.
-    웨슬리: 잠깐. 네 휴대폰 울린다. 지구야.
+    웨슬리: 잠깐만요. 휴대폰 울려요. 지구예요.
 
 016. DIGO: Cês tão aí? Me fala o que cês tão vendo.
     지구: 거기 도착했어요? 뭐가 보이는지 말해 줘요.
@@ -79,7 +79,7 @@
     지구: 그 사람 프로필에 고정된 문장이 있어요. 「참여가 새로운 진실이다.」
 
 022. WESLEY: Mó frase de palestra motivacional. Dá vontade de vomitar.
-    웨슬리: 완전 자기계발 강연 문구네. 토 나와.
+    웨슬리: 완전 자기계발 강연 문구네요. 토 나와요.
 
 023. TIAGO: Digo, quantas pessoas trabalham aí, segundo o registro?
     치아구: 지구, 등록상으로 거기 몇 명 일해?
@@ -88,25 +88,25 @@
     지구: 등록된 직원은 열두 명이요. 근데 불 켜진 건 오십 명은 되겠어요.
 
 025. WESLEY: Doze com carteira, o resto por fora. Clássico.
-    웨슬리: 열두 명은 정식, 나머진 비공식. 뻔하지.
+    웨슬리: 열두 명은 정식, 나머진 비공식. 뻔하죠.
 
 026. TIAGO: Preciso de alguém lá dentro. Ou pelo menos na porta.
     치아구: 안에 누가 있어야 해. 적어도 문 앞까지는.
 
 027. WESLEY: Deixa eu adivinhar. Esse alguém sou eu.
-    웨슬리: 맞혀 볼까. 그 누군가가 나겠지.
+    웨슬리: 맞혀 볼까요. 그 누군가가 저겠죠.
 
 028. TIAGO: Você foi motoboy dez anos. Ninguém olha pra entregador.
     치아구: 너 10년 동안 오토바이 배달했잖아. 배달 기사는 아무도 안 쳐다봐.
 
 029. WESLEY: Tem uma pizzaria vinte e quatro horas ali na esquina. Eu compro uma.
-    웨슬리: 저 모퉁이에 24시간 피자집 있어. 하나 살게.
+    웨슬리: 저 모퉁이에 24시간 피자집 있어요. 하나 살게요.
 
 030. TIAGO: E diz que foi pedido pelo aplicativo. Pro terceiro andar.
     치아구: 그리고 앱으로 주문 들어온 거라고 해. 3층으로.
 
 031. WESLEY: A mochila térmica tá no porta-malas. Velhos hábitos.
-    웨슬리: 보온 배달 가방 트렁크에 있어. 옛날 버릇이지.
+    웨슬리: 보온 배달 가방 트렁크에 있어요. 옛날 버릇이죠.
 
 032. DIGO: Wesley, sem foto lá dentro. Só olho. Combinado?
     지구: 웨슬리, 안에선 사진 금지. 눈으로만. 알았죠?
@@ -232,19 +232,19 @@
     치아구: 웨슬리, 천천히 돌아와. 뛰지 마. 그 사람 문에서 보고 있어.
 
 073. WESLEY: Calabresa. Quer um pedaço? A Pulso Digital pagou.
-    웨슬리: 칼라브레자. 한 조각 먹을래? 풀수 디지털이 냈어.
+    웨슬리: 칼라브레자. 한 조각 먹을래요? 풀수 디지털이 냈어요.
 
 074. TIAGO: Engraçadinho. Fala. O que você viu?
     치아구: 웃기시네. 말해 봐. 뭘 봤어?
 
 075. WESLEY: Armarinhos pra celular. Ninguém sobe com telefone. Nem o pessoal da limpeza.
-    웨슬리: 휴대폰 사물함. 아무도 전화기 들고 못 올라가. 청소하는 분들도.
+    웨슬리: 휴대폰 사물함. 아무도 전화기 들고 못 올라가요. 청소하는 분들도요.
 
 076. WESLEY: O moleque disse que o chefe chama tudo de "só marketing".
-    웨슬리: 그 꼬맹이가 그러는데 사장은 뭐든 「그냥 마케팅」이라고 부른대.
+    웨슬리: 그 꼬맹이가 그러는데 사장은 뭐든 「그냥 마케팅」이라고 부른대요.
 
 077. WESLEY: E que eles soltam vídeo em mil perfis. Da empresa.
-    웨슬리: 그리고 회사 계정 천 개에 영상을 푼대.
+    웨슬리: 그리고 회사 계정 천 개에 영상을 푼대요.
 
 078. DIGO: Mil perfis da empresa. Bate com a minha planilha. Um terço da rede.
     지구: 회사 계정 천 개. 제 스프레드시트랑 맞아요. 네트워크의 3분의 1.
@@ -253,25 +253,25 @@
     치아구: 그 브루누 X는? 어떤 인상이었어?
 
 080. WESLEY: Desconfiado que nem cachorro de ferro-velho. Ele perguntou da minha moto.
-    웨슬리: 고물상 개처럼 의심이 많아. 내 오토바이가 어딨냐고 물었어.
+    웨슬리: 고물상 개처럼 의심이 많아요. 제 오토바이가 어디 있냐고 물었어요.
 
 081. TIAGO: E mandou o porteiro anotar tudo que parar na frente.
     치아구: 그리고 경비원한테 앞에 서는 건 다 적으라고 시켰고.
 
 082. WESLEY: Então o carro do Zé já era. Vou ter que avisar o Zé.
-    웨슬리: 그럼 제 아저씨 차는 끝났네. 아저씨한테 말해야겠다.
+    웨슬리: 그럼 제 아저씨 차는 끝났네요. 아저씨한테 말해야겠어요.
 
 083. TIAGO: Duas e meia. Ainda tá tudo aceso.
     치아구: 두 시 반. 아직도 불이 다 켜져 있어.
 
 084. WESLEY: Escuta isso. Esse barulho vem do chão, perto da grade.
-    웨슬리: 이 소리 들어 봐. 바닥에서 나, 철망 근처에서.
+    웨슬리: 이 소리 들어 봐요. 바닥에서 나요, 철망 근처에서.
 
 085. TIAGO: Ventilador. Um ventilador grande. Lá embaixo, no subsolo.
     치아구: 환풍기네. 큰 환풍기. 저 아래, 지하에서.
 
 086. WESLEY: Escritório de marketing com ar-condicionado no porão a noite inteira?
-    웨슬리: 마케팅 사무실이 지하에 에어컨을 밤새 틀어?
+    웨슬리: 마케팅 사무실이 지하에 에어컨을 밤새 틀어요?
 
 087. DIGO: Isso é servidor. Máquina esquenta. Precisa de ar gelado vinte e quatro horas.
     지구: 그거 서버예요. 기계는 열이 나요. 24시간 찬바람이 필요해요.
@@ -286,19 +286,19 @@
     치아구: 어쩌면. 엘레나라면 그러겠지. 어쩌면은 출처가 아니라고.
 
 091. WESLEY: Quatro horas. Olha. Uma van entrando no estacionamento. Sem logotipo.
-    웨슬리: 네 시. 봐. 승합차 한 대가 주차장으로 들어가. 로고 없어.
+    웨슬리: 네 시예요. 봐요. 승합차 한 대가 주차장으로 들어가요. 로고 없어요.
 
 092. TIAGO: Agora pode usar a câmera. Daqui. Sem flash.
     치아구: 이제 카메라 써도 돼. 여기서. 플래시 없이.
 
 093. WESLEY: Foto boa é foto viva. Dois caras. Caixas pesadas. Descendo pela rampa.
-    웨슬리: 좋은 사진은 살아 있는 사진. 남자 둘. 무거운 상자. 경사로로 내려가.
+    웨슬리: 좋은 사진은 살아 있는 사진이죠. 남자 둘. 무거운 상자. 경사로로 내려가요.
 
 094. TIAGO: Pra baixo. Pro subsolo, não pro terceiro andar.
     치아구: 아래로. 3층이 아니라 지하로.
 
 095. WESLEY: Peguei a placa da van. E a cara de um. O outro tá de capuz.
-    웨슬리: 승합차 번호판 찍었어. 한 명 얼굴도. 다른 한 명은 후드 썼어.
+    웨슬리: 승합차 번호판 찍었어요. 한 명 얼굴도요. 다른 한 명은 후드 썼어요.
 
 096. DIGO: Me manda as fotos. Mas não pelo grupo. Me entrega o cartão amanhã, em mão.
     지구: 사진 보내 줘요. 근데 단톡방으로 말고요. 내일 메모리 카드 직접 줘요.
@@ -310,7 +310,7 @@
     지구: 새 비밀번호가 한 번 만에 뚫렸어요. 전 제 키보드도 안 믿어요.
 
 099. WESLEY: Tiago. Olha a porta. O Bruno tá na calçada. Olhando pra cá.
-    웨슬리: 치아구. 문 쪽 봐. 브루누가 인도에 나왔어. 여길 보고 있어.
+    웨슬리: 치아구. 문 쪽 봐요. 브루누가 인도에 나왔어요. 여길 보고 있어요.
 
 100. TIAGO: Ele tá com uma caneta. Tá anotando a placa. Liga o carro. Devagar.
     치아구: 펜 들고 있어. 번호판 적고 있어. 시동 걸어. 천천히.
@@ -325,7 +325,7 @@
     지구: 「콘텐츠 크리에이터 모집. 정치 감각 우대. 철저한 기밀 유지. 즉시 근무. 업계 이상 보수.」
 
 104. WESLEY: Sensibilidade política. Que jeito bonito de dizer "sabe mentir sobre político".
-    웨슬리: 정치 감각이라. 「정치인 관련 거짓말 잘함」을 참 예쁘게도 말하네.
+    웨슬리: 정치 감각이라. 「정치인 관련 거짓말 잘함」을 참 예쁘게도 말하네요.
 
 105. TIAGO: Fecha quando, a vaga?
     치아구: 공고 마감은 언제야?
@@ -358,7 +358,7 @@
     지구: 전 안 돼요. 제 이름이 사이트 제작진 명단에 있어요. 걔네가 사이트를 털었고요.
 
 115. WESLEY: Eu também queimei. O Bruno X viu minha cara ontem à noite.
-    웨슬리: 나도 끝났어. 브루누 X가 어젯밤에 내 얼굴 봤어.
+    웨슬리: 저도 끝났어요. 브루누 X가 어젯밤에 제 얼굴 봤어요.
 
 116. HELENA: E o Tiago é a pessoa mais conhecida do Brasil nesta semana.
     엘레나: 그리고 치아구는 이번 주 브라질에서 제일 유명한 사람이고.
@@ -373,7 +373,7 @@
     베아트리스: 후보에 대한 거짓 영상을 요구하면 그걸 쓰는 건 우리예요.
 
 120. HELENA: Regra número um. Não participar de nenhum crime. Você que escreveu, Beatriz.
-    엘레나: 규칙 1조. 어떤 범죄에도 가담하지 않는다. 당신이 쓴 거잖아, 베아트리스.
+    엘레나: 규칙 1조. 어떤 범죄에도 가담하지 않는다. 직접 쓴 거잖아요, 베아트리스.
 
 121. BEATRIZ: Eu escrevi. Escrever um roteiro não é crime. Publicar uma calúnia, sim.
     베아트리스: 제가 썼죠. 대본을 쓰는 건 범죄가 아니에요. 비방을 퍼뜨리는 건 범죄고요.
@@ -388,7 +388,7 @@
     엘레나: 그리고 새 얼굴이 필요하지. 우리 사이트에 한 번도 안 나온 얼굴.
 
 125. WESLEY: Todo mundo da equipe tem foto na página "Quem somos". Quase todo mundo.
-    웨슬리: 팀원 다 「우리는 누구인가」 페이지에 사진 있잖아. 거의 다.
+    웨슬리: 팀원 다 「우리는 누구인가」 페이지에 사진 있잖아요. 거의 다요.
 
 126. DIGO: A Ana Clara nunca deixou. Ela disse que repórter de campo não tem cara.
     지구: 아나 클라라는 끝까지 안 올렸죠. 현장 기자는 얼굴이 없어야 한대서.
@@ -418,7 +418,7 @@
     치아구: 아나, 이건 너한테 부탁 안 할 거야. 쥴리아한테 그런 짓을 한 뒤엔.
 
 135. ANA CLARA: O senhor não pediu. Eu tô me oferecendo. É diferente.
-    아나 클라라: 부탁하신 거 아니에요. 제가 자원하는 거예요. 그건 다르죠.
+    아나 클라라: 선배님이 부탁하신 거 아니에요. 제가 자원하는 거예요. 그건 다르죠.
 
 136. HELENA: Ela disse "o senhor". Quando ela te chama de senhor, já decidiu.
     엘레나: 쟤가 「선배님」이라고 했어. 너한테 그렇게 부를 땐 이미 결정한 거야.
@@ -433,7 +433,7 @@
     아나 클라라: 그럼 진짜 영상을 찍을게요. 케이크 레시피. 꽉 찬 버스 얘기.
 
 140. WESLEY: Vídeo de busão lotado ela faz de olho fechado. Ela mora em Capão.
-    웨슬리: 꽉 찬 버스 영상은 눈 감고도 찍어. 카팡에 살잖아.
+    웨슬리: 꽉 찬 버스 영상은 눈 감고도 찍어요. 카팡에 살잖아요.
 
 141. HELENA: Regra três, Ana. Uma saída. Sempre. Como você sai de lá sem celular?
     엘레나: 규칙 3조, 아나. 출구. 언제나. 휴대폰 없이 거기서 어떻게 나올 건데?
@@ -442,7 +442,7 @@
     아나 클라라: 점심시간에 정문으로요. 매일. 그리고 누가 절 기다려 주면 돼요.
 
 143. WESLEY: Eu espero. Com outro carro. O do Zé já tá anotado.
-    웨슬리: 내가 기다릴게. 다른 차로. 제 아저씨 차는 이미 적혔으니까.
+    웨슬리: 제가 기다릴게요. 다른 차로요. 제 아저씨 차는 이미 적혔으니까요.
 
 144. TIAGO: Helena? A senhora sempre diz a última palavra.
     치아구: 엘레나? 마지막 말은 늘 선생님이 하시잖아요.

@@ -79,7 +79,7 @@
     웨슬리: 밤 열 시에 기자한테 전화하는 노인은 겁먹은 거예요. 그게 다예요.
 
 022. ANA CLARA: Ou tá armando alguma coisa. Mas, mano, ele disse "todo o resto".
-    아나 클라라: 아니면 뭘 꾸미는 거거나. 근데 야, "나머지 전부"라잖아.
+    아나 클라라: 아니면 뭘 꾸미는 거거나요. 근데 "나머지 전부"라잖아요.
 
 023. HELENA: Ele disse muitas coisas bonitas. Contador é pago pra isso.
     엘레나: 예쁜 말은 많이 했지. 회계사는 그걸로 돈 버는 사람이야.
@@ -94,7 +94,7 @@
     지구: 나머지 열두 개는 그 사람만 만든 구조를 거쳐요. 다른 사람은 아무도 몰라요.
 
 027. ANA CLARA: Então é isso. Ele é a chave das doze. A gente precisa dele.
-    아나 클라라: 그럼 답 나왔네. 그 사람이 열두 개의 열쇠예요. 우린 그 사람이 필요해요.
+    아나 클라라: 그럼 답 나왔네요. 그 사람이 열두 개의 열쇠예요. 우린 그 사람이 필요해요.
 
 028. HELENA: A gente precisa de provas, Ana. Não de um sócio.
     엘레나: 우리한테 필요한 건 증거야, 아나. 동업자가 아니라.
@@ -148,7 +148,7 @@
     제: 그럼 무슨 돈을 줘도 안 되죠, 엘레나 여사. 그럼 벽에 걸어 놔야지.
 
 045. ANA CLARA: Tá, tá, entendi. Mas ninguém aqui quer tirar o nome dele pra sempre.
-    아나 클라라: 알았어요, 알았어. 근데 그 이름을 영원히 빼자는 사람은 아무도 없잖아요.
+    아나 클라라: 알았어요, 알았어요. 근데 그 이름을 영원히 빼자는 사람은 아무도 없잖아요.
 
 046. ANA CLARA: Primeiro o coronel cai. Depois a gente vê o contador.
     아나 클라라: 먼저 대령을 무너뜨리고, 회계사는 그다음에 보자는 거예요.
@@ -205,7 +205,7 @@
     베아트리스: 거래는 없어요. 약속도 없고요. 대신 대화는 해요. 그리고 녹음하는 거죠.
 
 064. HELENA: Gravar escondido? Beatriz, isso é grampo.
-    엘레나: 몰래 녹음? 베아트리스, 그건 도청이야.
+    엘레나: 몰래 녹음? 베아트리스, 그건 도청이에요.
 
 065. BEATRIZ: Não é. Grampo é interceptar a conversa dos outros, sem ordem judicial. Isso é crime.
     베아트리스: 아니에요. 도청은 영장 없이 남의 대화를 가로채는 거예요. 그건 범죄죠.
@@ -217,10 +217,10 @@
     지구: 상대가 몰라도요?
 
 068. BEATRIZ: Mesmo assim. Você é parte da conversa. A palavra dita a você também é sua.
-    베아트리스: 그래도요. 당사자니까요. 당신한테 한 말은 당신 것이기도 해요.
+    베아트리스: 그래도요. 당사자니까요. 자기한테 한 말은 자기 것이기도 해요.
 
 069. HELENA: Legal não é o mesmo que ético, doutora.
-    엘레나: 합법이 곧 윤리는 아니야, 변호사님.
+    엘레나: 합법이 곧 윤리는 아니에요, 변호사님.
 
 070. BEATRIZ: Concordo. Por isso eu trouxe de volta as três regras.
     베아트리스: 동의해요. 그래서 규칙 3조를 다시 꺼낸 거예요.
@@ -391,7 +391,7 @@
     베아트리스: 아직은요. 그 명령이 여러분 입을 막았다 해도, 취재까지 막진 못했어요.
 
 126. HELENA: Belo lide, Beatriz. Você devia ter sido jornalista.
-    엘레나: 멋진 리드 문장이네, 베아트리스. 기자를 했어야 했어.
+    엘레나: 멋진 리드 문장이네요, 베아트리스. 기자를 했어야 했어요.
 
 127. BEATRIZ: E ganhar o que vocês ganham? Não, obrigada.
     베아트리스: 여러분만큼 벌면서요? 아뇨, 사양할게요.

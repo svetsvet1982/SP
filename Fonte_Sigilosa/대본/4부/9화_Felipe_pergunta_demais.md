@@ -52,7 +52,7 @@
     베아트리스: 다들 좋은 아침. 내가 왜 토요일에 여기 있는지 누가 설명 좀 해 줘요.
 
 013. TIAGO: Porque o Digo talvez tenha que sair da Aurora. Precisamos de você.
-    치아구: 지구가 오로라에서 나와야 할지도 몰라서요. 당신이 필요해요.
+    치아구: 지구가 오로라에서 나와야 할지도 몰라서요. 베아트리스가 필요해요.
 
 014. BEATRIZ: Regra número três. Sempre uma saída. Qual é a saída do Digo?
     베아트리스: 3조. 늘 출구가 있어야 한다. 지구의 출구는 뭐예요?
@@ -85,7 +85,7 @@
     웨슬리: 그럼 내 사진이 세상에 하나뿐인 거야? 비싸게 받아야겠다.
 
 024. ANA CLARA: Cobra em vinho. Barolo dois mil e dez.
-    아나 클라라: 와인으로 받아. 바롤로 2010년산.
+    아나 클라라: 와인으로 받아요. 바롤로 2010년산.
 
 025. HELENA: Salgueiro... Eu conheço esse nome. Dos anos noventa. Um caso de banco.
     엘레나: 사우게이루… 그 이름 알아. 90년대. 어느 은행 사건.
@@ -172,7 +172,7 @@
     펠리피: 지금 가요, 엘레나 선생님. 그 프린터는 저를 싫어해요.
 
 053. DIGO: O menino quer saber até o meu cartão de metrô.
-    지구: 저 녀석은 내 지하철 카드까지 알고 싶어 하네.
+    지구: 저 녀석은 제 지하철 카드까지 알고 싶어 하네요.
 
 054. TIAGO: Ele é assim. Quer aprender tudo. No começo anotava até o cardápio do Zé.
     치아구: 원래 그래. 다 배우고 싶어 하지. 처음엔 제 아저씨 메뉴판까지 적었잖아.
@@ -184,7 +184,7 @@
     펠리피: 여러분, 죄송해요. 엄마가 전화해요. 아래층에서 받을게요.
 
 057. ANA CLARA: Ele sempre desce pra falar com a mãe. Que fofo.
-    아나 클라라: 저 애는 엄마랑 통화할 때 늘 내려가더라. 귀여워.
+    아나 클라라: 저 애는 엄마랑 통화할 때 늘 내려가더라고요. 귀여워요.
 
 058. HELENA: Tiago. Almoço. Lá embaixo. Só nós dois.
     엘레나: 치아구. 점심. 아래층에서. 우리 둘만.
@@ -463,7 +463,7 @@
     치아구: 선생님이 직접 그러셨잖아요. 다른 사람들이랑 똑같이. 더도 덜도 아니게.
 
 150. TIAGO: Escreve o meu nome também, Helena.
-    치아구: 내 이름도 써요, 엘레나.
+    치아구: 제 이름도 써요, 엘레나.
 
 ---
 

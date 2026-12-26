@@ -67,7 +67,7 @@
     베아트리스: 「귀하」. 증인석의 진술인. 서류상으론 증인, 실제론 표적.
 
 018. WESLEY: O Valadares chegou. Terno azul. Tá cumprimentando a imprensa um por um.
-    웨슬리: 발라다리스 왔어. 파란 양복. 기자들하고 한 명씩 인사하고 있어.
+    웨슬리: 발라다리스 왔어요. 파란 양복. 기자들하고 한 명씩 인사하고 있어요.
 
 019. DIGO: E a deputada Tatiana Rocha, da oposição. Sentou na ponta. Com uma pasta grossa.
     지구: 그리고 야당 타치아나 호샤 의원. 끝자리에 앉았어요. 두꺼운 서류철 들고.
@@ -388,7 +388,7 @@
     지구: 생중계 십이만 명. 「취재원 비닉」이 전국 실시간 화제 1위예요.
 
 125. WESLEY: E o corte da deputada já tem meio milhão de visualizações. Em dez minutos.
-    웨슬리: 그리고 그 의원 장면 클립이 벌써 조회수 오십만이야. 십 분 만에.
+    웨슬리: 그리고 그 의원 장면 클립이 벌써 조회수 오십만이에요. 십 분 만에요.
 
 126. BEATRIZ: E o pedido de detenção por desobediência? Alguém apresentou?
     베아트리스: 불복종으로 구금하자는 요청은요? 누가 냈어요?
@@ -430,16 +430,16 @@
     베아트리스: 오른쪽 복도로요. 웨슬리가 차를 옆문 출구로 가져왔어요.
 
 139. WESLEY: Andando. Sem parar pra selfie, Tiago.
-    웨슬리: 걸어. 셀카 찍느라 멈추지 말고, 치아구.
+    웨슬리: 걸어요. 셀카 찍느라 멈추지 말고요, 치아구.
 
 140. TIAGO: Ninguém pediu selfie.
     치아구: 아무도 셀카 안 찍자던데.
 
 141. WESLEY: Três pessoas pediram. Você nem ouviu. Tava no mundo da lua.
-    웨슬리: 세 명이 찍자 그랬어. 넌 듣지도 못했지. 넋이 나가 있었으니까.
+    웨슬리: 세 명이 찍자 그랬어요. 치아구는 듣지도 못했죠. 넋이 나가 있었으니까요.
 
 142. BEATRIZ: Se você tivesse respondido uma única pergunta, a gente estaria no inferno agora.
-    베아트리스: 당신이 질문 하나에라도 답했더라면, 우린 지금 지옥에 있을 거예요.
+    베아트리스: 치아구가 질문 하나에라도 답했더라면, 우린 지금 지옥에 있을 거예요.
 
 143. TIAGO: Se a senhora não tivesse me ensinado o artigo, eu teria respondido todas.
     치아구: 변호사님이 그 조항을 안 가르쳐 주셨더라면, 전 전부 답했을 거예요.
@@ -457,7 +457,7 @@
     치아구: 봇 아니야, 지구. 봇은 이렇게 안 써.
 
 148. WESLEY: Escreve como, então? Lê.
-    웨슬리: 그럼 어떻게 쓰는데? 읽어 봐.
+    웨슬리: 그럼 어떻게 쓰는데요? 읽어 봐요.
 
 149. BEATRIZ: Tiago? Você ficou pálido. O que diz?
     베아트리스: 치아구? 얼굴이 하얘졌어요. 뭐라고 돼 있어요?

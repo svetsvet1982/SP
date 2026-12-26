@@ -85,7 +85,7 @@
     아나 클라라: 그건 연습하면 돼요, 지구. 나도 연극 전엔 수줍었어요.
 
 024. DIGO: Você? Tímida? Você entrou num gabinete de deputado fingindo ser outra pessoa!
-    지구: 당신이요? 수줍어요? 다른 사람인 척 의원실에 들어간 사람이!
+    지구: 아나가요? 수줍어요? 다른 사람인 척 의원실에 들어간 사람이!
 
 025. ANA CLARA: Depois do teatro, Digo. Depois.
     아나 클라라: 연극 하고 나서요, 지구. 하고 나서.
@@ -304,10 +304,10 @@
     레치시아: 축하해요. 채용되기도 전에 잘렸어요.
 
 097. ANA CLARA: Digo! Pensa no Rafael. O que o Rafael quer?
-    아나 클라라: 지구! 하파에우을 생각해요. 하파에우은 뭘 원해요?
+    아나 클라라: 지구! 하파에우를 생각해요. 하파에우는 뭘 원해요?
 
 098. DIGO: O Rafael quer... um bônus gordo e um apartamento na Vila Olímpia.
-    지구: 하파에우은… 두둑한 보너스랑 빌라 올림피아 아파트를 원해요.
+    지구: 하파에우는… 두둑한 보너스랑 빌라 올림피아 아파트를 원해요.
 
 099. LETÍCIA: Agora sim. Fala isso com cara de quem nunca andou de ônibus.
     레치시아: 이제 됐네. 버스 한 번도 안 타 본 얼굴로 말해요.
@@ -397,7 +397,7 @@
     웨슬리: 「파스텔.」 '파스텔'이 들리면 5분 안에 로비에 가 있을게.
 
 128. DIGO: Pastel. Tá. Fácil de lembrar. Eu tô sempre com fome mesmo.
-    지구: 파스텔. 알았어요. 외우기 쉽네. 어차피 전 늘 배고파요.
+    지구: 파스텔. 알았어요. 외우기 쉽네요. 어차피 전 늘 배고파요.
 
 129. LETÍCIA: Agora a entrevista. Eu falo com a Paula hoje. Deve ser segunda de manhã.
     레치시아: 이제 면접. 오늘 파울라한테 얘기할게요. 아마 월요일 아침일 거예요.
@@ -433,13 +433,13 @@
     지구: 저 안… 네. 안녕히 가세요.
 
 140. ANA CLARA: Ela é ótima. Eu queria ela no meu elenco.
-    아나 클라라: 저 사람 최고다. 내 극단에 데려오고 싶어.
+    아나 클라라: 저 사람 최고예요. 내 극단에 데려오고 싶어요.
 
 141. HELENA: Digo. Tem certeza? Ainda dá tempo de dizer não.
     엘레나: 지구. 확실해? 아직 '아니'라고 할 시간 있어.
 
-142. DIGO: Não tenho certeza nenhuma. Mas eu vi o seu Vito pedindo pra acenderem a luz.
-    지구: 하나도 확실하지 않아요. 근데 세우 비투가 불 좀 켜 달라고 하는 걸 봤어요.
+142. DIGO: Não tenho certeza nenhuma. Mas eu ouvi o seu Vito pedindo pra acenderem a luz.
+    지구: 하나도 확실하지 않아요. 근데 세우 비투가 불 좀 켜 달라고 하는 걸 들었어요.
 
 143. HELENA: Então vai. E volta inteiro.
     엘레나: 그럼 가. 그리고 멀쩡하게 돌아와.

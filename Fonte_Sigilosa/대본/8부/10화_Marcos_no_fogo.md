@@ -64,7 +64,7 @@
     웨슬리: 내가 그랬냐? 그랬지. 근데 그건 생일 파티 얘기였어, 꼬맹아.
 
 017. WESLEY: Deixa eu ver... Caramba. Eu conheço essa cara.
-    웨슬리: 어디 보자… 세상에. 나 이 얼굴 알아.
+    웨슬리: 어디 보자… 세상에. 나 이 얼굴 알아요.
 
 018. TIAGO: Conhece de onde?
     치아구: 어디서 아는데?
@@ -274,7 +274,7 @@
     아나 클라라: 베이비시터 아니고 짝꿍이야. 내일 네 목록 읽는 법 좀 가르쳐 줘.
 
 087. HELENA: Beatriz, vai com ele. O que o Marcos disser pode virar prova.
-    엘레나: 베아트리스, 같이 가. 마르쿠스가 하는 말이 증거가 될 수도 있어.
+    엘레나: 베아트리스, 같이 가요. 마르쿠스가 하는 말이 증거가 될 수도 있어요.
 
 088. BEATRIZ: Eu já tinha comprado a passagem enquanto a delegada falava.
     베아트리스: 경정님이 말하는 동안 벌써 비행기표 사 놨어요.
@@ -298,7 +298,7 @@
     마르쿠스: 치아구. 비행기에서 잤어? 공항에서 밤새운 얼굴이네.
 
 095. TIAGO: Passei. E você tá com cara de quem perdeu uma discussão.
-    치아구: 밤새웠지. 넌 말싸움에서 진 얼굴이고.
+    치아구: 밤새웠죠. 마르쿠스는 말싸움에서 진 얼굴이고요.
 
 096. MARCOS: Não teve discussão. Foi rápido. Só lembro do cheiro de pneu da garagem.
     마르쿠스: 말싸움 같은 건 없었어. 순식간이었지. 주차장 타이어 냄새만 기억나.
@@ -307,19 +307,19 @@
     베아트리스: 그 얘긴 지금 안 해도 돼요, 마르쿠스. 그건 경찰이 맡을 부분이에요.
 
 098. MARCOS: Beatriz. Você também veio. Então é sério.
-    마르쿠스: 베아트리스. 당신도 왔네. 그럼 심각한 거군.
+    마르쿠스: 베아트리스. 변호사님까지 왔네요. 그럼 심각한 거군요.
 
 099. MARCOS: E a Ana Clara?
     마르쿠스: 아나 클라라는?
 
 100. TIAGO: Ficou com a Júlia. Ontem seguiram a Júlia, Marcos. Um homem do Quintela.
-    치아구: 쥴리아랑 있어. 어제 누가 쥴리아를 따라왔어, 마르쿠스. 킨텔라 사람이.
+    치아구: 쥴리아랑 있어요. 어제 누가 쥴리아를 따라왔어요, 마르쿠스. 킨텔라 사람이요.
 
 101. MARCOS: A menina tá bem?
     마르쿠스: 애는 괜찮아?
 
 102. TIAGO: Se escondeu sozinha e ainda fotografou o cara. Tá melhor que nós dois.
-    치아구: 혼자 숨고 그 남자 사진까지 찍었어. 우리 둘보다 낫지.
+    치아구: 혼자 숨고 그 남자 사진까지 찍었어요. 우리 둘보다 낫죠.
 
 103. MARCOS: Filha de jornalista. Coitada.
     마르쿠스: 기자 딸이네. 가엾게도.
@@ -328,7 +328,7 @@
     마르쿠스: 치아구, 그놈들이 내 폰이랑 노트북을 가져갔어. 왜인지 알아?
 
 105. TIAGO: Você vai me dizer.
-    치아구: 네가 말해 주겠지.
+    치아구: 마르쿠스가 말해 주겠죠.
 
 106. MARCOS: Porque o Quintela finalmente entendeu uma coisa. Eu gravava ele.
     마르쿠스: 킨텔라가 마침내 하나를 깨달았거든. 내가 자길 녹음하고 있었다는 걸.
@@ -343,7 +343,7 @@
     마르쿠스: 그가 가브리에우 일로 도와주겠다고 했을 때, 난 이미 녹음기를 켜 놨었어.
 
 110. TIAGO: Por quê? Se você já ia aceitar?
-    치아구: 왜? 어차피 받아들일 거였으면서?
+    치아구: 왜요? 어차피 받아들일 거였으면서요?
 
 111. MARCOS: Porque eu sabia que ia aceitar. E que um dia precisaria provar isso.
     마르쿠스: 받아들일 걸 알았으니까. 그리고 언젠가 그걸 증명해야 할 거란 것도.
@@ -352,7 +352,7 @@
     마르쿠스: 늙은 기자는 자기 두려움까지 녹음하는 법이야.
 
 113. TIAGO: Quantas conversas?
-    치아구: 대화가 몇 개야?
+    치아구: 대화가 몇 개예요?
 
 114. MARCOS: Quarenta e sete. Do Lago Sul até a mensagem sobre o Gabriel, semana passada.
     마르쿠스: 마흔일곱 개. 라구 술부터 지난주 가브리에우 얘기가 담긴 메시지까지.
@@ -376,7 +376,7 @@
     마르쿠스: 그러고는 「알아 두면 좋겠군.」 그게 다야. 그날 너한테 말했어야 했는데.
 
 121. TIAGO: Devia.
-    치아구: 그랬어야지.
+    치아구: 그랬어야죠.
 
 122. MARCOS: Eu sei. Por isso veio você, e não a Ana Clara.
     마르쿠스: 알아. 그래서 아나 클라라가 아니라 네가 온 거고.
@@ -391,7 +391,7 @@
     마르쿠스: 펜드라이브에 있어. 봉투에 넣어서. 빵집 아만시우한테.
 
 126. TIAGO: Na padaria? Onde você se encontrava com o Quintela?
-    치아구: 빵집에? 네가 킨텔라 만나던 거기?
+    치아구: 빵집에요? 마르쿠스가 킨텔라 만나던 거기요?
 
 127. MARCOS: É onde ele se sente em casa. E ninguém revista a própria casa.
     마르쿠스: 그가 자기 집처럼 편하게 여기는 데니까. 자기 집을 뒤지는 사람은 없거든.
@@ -403,22 +403,22 @@
     베아트리스: 무엇보다 먼저요. 대화 당사자가 직접 한 녹음은 합법이에요. 도청이면 범죄겠지만요.
 
 130. BEATRIZ: Você estava em todas as conversas? Sem exceção?
-    베아트리스: 모든 대화에 당신이 직접 있었어요? 예외 없이?
+    베아트리스: 모든 대화에 마르쿠스가 직접 있었어요? 예외 없이?
 
 131. MARCOS: Em todas. Eu era o interlocutor. Infelizmente, era eu.
-    마르쿠스: 전부. 대화 당사자는 나였어. 불행히도, 나였지.
+    마르쿠스: 전부요. 대화 당사자는 나였어요. 불행히도, 나였죠.
 
 132. BEATRIZ: Então é prova. E é matéria. Mas também é a sua confissão.
-    베아트리스: 그럼 증거예요. 기사이기도 하고요. 그런데 당신의 자백이기도 해요.
+    베아트리스: 그럼 증거예요. 기사이기도 하고요. 그런데 마르쿠스의 자백이기도 해요.
 
 133. MARCOS: Eu sei ler, Beatriz. Vinte e cinco anos de Congresso.
-    마르쿠스: 나도 읽을 줄 알아, 베아트리스. 의회 25년이야.
+    마르쿠스: 나도 읽을 줄 알아요, 베아트리스. 의회 25년이에요.
 
 134. BEATRIZ: Você vai precisar de um advogado. Não de mim. Eu defendo a agência.
     베아트리스: 변호사가 필요할 거예요. 제가 아니라요. 전 에이전시를 변호하니까.
 
 135. TIAGO: Vou ligar pro Amâncio agora. Antes que o Quintela pense na padaria.
-    치아구: 지금 아만시우한테 전화할게. 킨텔라가 빵집을 떠올리기 전에.
+    치아구: 지금 아만시우한테 전화할게요. 킨텔라가 빵집을 떠올리기 전에.
 
 136. AMÂNCIO: Pão do Planalto, bom dia!
     아만시우: 팡 두 플라나우투입니다, 안녕하세요!
@@ -442,7 +442,7 @@
     마르쿠스: 치아구. 이게 나가면 킨텔라는 무너져. 하지만 나도 같이 무너져.
 
 143. TIAGO: Eu sei. O seu nome vai estar na matéria. Inteiro.
-    치아구: 알아. 네 이름이 기사에 들어갈 거야. 빠짐없이.
+    치아구: 알아요. 마르쿠스 이름이 기사에 들어갈 거예요. 빠짐없이.
 
 144. MARCOS: Tem que estar. Se eu sair limpo, a matéria fica suja.
     마르쿠스: 들어가야지. 내가 깨끗하게 빠지면 기사가 더러워져.
@@ -451,7 +451,7 @@
     마르쿠스: 엘레나한테 전해 줘. 용서는 안 빌어. 편집만 잘해 달라고.
 
 146. TIAGO: E pra Ana Clara?
-    치아구: 아나 클라라한테는?
+    치아구: 아나 클라라한테는요?
 
 147. MARCOS: Pra Ana Clara, nada. Ela tem razão. Deixa ela ter razão.
     마르쿠스: 아나 클라라한테는 아무 말도. 걔 말이 맞아. 맞게 내버려 둬.

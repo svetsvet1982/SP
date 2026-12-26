@@ -31,19 +31,19 @@
     헤나타: 여기서 변호사처럼 생각하는 사람이 하나는 있네. 안녕, 딸. 얌전히 있어.
 
 006. JÚLIA: Tchau, mãe! ...Ela foi? Tio Digo! Cadê o computador bom?
-    쥴리아: 안녕, 엄마! …갔어? 지구 삼촌! 좋은 컴퓨터 어딨어?
+    쥴리아: 안녕, 엄마! …갔어? 지구 삼촌! 좋은 컴퓨터 어디 있어요?
 
 007. DIGO: Aqui. Senta. E não me chama de "tio". Eu tenho trinta e um anos.
     지구: 여기. 앉아. 그리고 「삼촌」이라고 부르지 마. 나 서른한 살이야.
 
 008. JÚLIA: Tá bom, tio. Brincadeira! Olha, eu trouxe a planilha.
-    쥴리아: 알았어, 삼촌. 농담이야! 봐, 스프레드시트 가져왔어.
+    쥴리아: 알았어요, 삼촌. 농담이에요! 봐요, 스프레드시트 가져왔어요.
 
 009. DIGO: Deixa eu ver... Duzentas e catorze contas? Com print, data e link?
     지구: 어디 보자… 계정 214개? 캡처, 날짜, 링크까지?
 
 010. JÚLIA: E o que postavam. E quando mudavam de nome. Tem coluna pra isso.
-    쥴리아: 뭘 올렸는지도. 이름을 언제 바꿨는지도. 그거 따로 칸이 있어.
+    쥴리아: 뭘 올렸는지도요. 이름을 언제 바꿨는지도요. 그거 따로 칸이 있어요.
 
 011. ANA CLARA: Mano, essa menina organizou melhor que a gente. Tiago, que vergonha.
     아나 클라라: 와, 얘가 우리보다 정리를 더 잘했어요. 치아구, 창피한 줄 알아요.
@@ -52,7 +52,7 @@
     치아구: 자랑스럽기도 하고 창피하기도 해. 아빠한텐 너무 벅차.
 
 013. JÚLIA: Tem cor também. Vermelho é robô com certeza. Amarelo é "talvez gente".
-    쥴리아: 색깔도 있어. 빨강은 확실한 봇. 노랑은 「아마 사람」.
+    쥴리아: 색깔도 있어요. 빨강은 확실한 봇. 노랑은 「아마 사람」.
 
 014. DIGO: "Talvez gente." Vou roubar essa categoria.
     지구: 「아마 사람」이라. 그 분류 내가 훔쳐 간다.
@@ -70,7 +70,7 @@
     지구: 「팔려 간 기자는 당신의 클릭을 받을 자격이 없다. 지워지기 전에 공유하라.」 세 시 오십일 분.
 
 019. JÚLIA: "Antes que apaguem." Eles sempre dizem isso. É pra pessoa ter pressa.
-    쥴리아: 「지워지기 전에.」 걔네 맨날 그 말 해. 사람들 마음 급하게 하려고.
+    쥴리아: 「지워지기 전에.」 걔네 맨날 그 말 해요. 사람들 마음 급하게 하려고요.
 
 020. TIAGO: Pressa é inimiga da dúvida. Bom. Vamos ver quem são esses três mil.
     치아구: 서두름은 의심의 적이지. 좋아. 그 3천 개가 누군지 보자.
@@ -79,7 +79,7 @@
     지구: 첫 단계. 계정 생성 날짜. 그래프 봐.
 
 022. JÚLIA: Tem uns picos. Tipo prédio em desenho de criança.
-    쥴리아: 뾰족한 게 몇 개 있네. 애들이 그린 빌딩처럼.
+    쥴리아: 뾰족한 게 몇 개 있네요. 애들이 그린 빌딩처럼.
 
 023. DIGO: Cada pico é um lote. Centenas de contas criadas na mesma hora.
     지구: 뾰족한 게 하나의 묶음이야. 같은 시간에 만든 계정 수백 개.
@@ -97,19 +97,19 @@
     지구: 맞아요. 3년 전 건 「데스페르타 피라치닝가」 묶음이고. 쥴리아, 네 목록. 교차해 볼게.
 
 028. JÚLIA: Cruzar é tipo procurar quem tá nas duas?
-    쥴리아: 교차한다는 게 양쪽에 다 있는 걸 찾는 거야?
+    쥴리아: 교차한다는 게 양쪽에 다 있는 걸 찾는 거예요?
 
 029. DIGO: Isso. Interseção. Matemática que finalmente serve pra alguma coisa.
     지구: 그렇지. 교집합. 드디어 쓸모 있는 수학.
 
 030. JÚLIA: Minha professora de matemática ia amar você.
-    쥴리아: 우리 수학 선생님이 삼촌 엄청 좋아하겠다.
+    쥴리아: 우리 수학 선생님이 삼촌 엄청 좋아하겠어요.
 
 031. DIGO: Pronto. Das suas duzentas e catorze, cento e setenta e uma estão nos três mil.
     지구: 됐다. 네 214개 중에 171개가 그 3천 개 안에 있어.
 
 032. JÚLIA: Cento e setenta e uma! Eu sabia que não era coisa da minha cabeça!
-    쥴리아: 171개! 내 착각이 아닐 줄 알았다고!
+    쥴리아: 171개! 내 착각이 아닐 줄 알았다고요!
 
 033. TIAGO: Você nunca achou que era da sua cabeça. Você só não tinha prova.
     치아구: 넌 착각이라고 생각한 적 없어. 증거가 없었을 뿐이지.
@@ -121,13 +121,13 @@
     지구: 이제 출처 하나가 생긴 거야. 진정해.
 
 036. JÚLIA: Duas fontes, né? Vocês e essa mania.
-    쥴리아: 출처 둘, 그거지? 다들 그 버릇.
+    쥴리아: 출처 둘, 그거죠? 다들 그 버릇.
 
 037. HELENA: Essa mania já salvou seu pai de muita bobagem, menina.
     엘레나: 그 버릇이 네 아빠를 숱한 헛짓에서 구해 줬단다, 아가씨.
 
 038. JÚLIA: Helena! Oi! Eu não sabia que você tava aí.
-    쥴리아: 엘레나! 안녕! 거기 계신 줄 몰랐어요.
+    쥴리아: 엘레나! 안녕하세요! 거기 계신 줄 몰랐어요.
 
 039. HELENA: Eu tô sempre aí. Digo, qual é a segunda fonte?
     엘레나: 난 늘 여기 있어. 지구, 두 번째 출처는 뭐야?
@@ -154,7 +154,7 @@
     지구: 세 번째 목록. 루시아 교수님 때 계정들. 「배신자 교수」.
 
 047. JÚLIA: Eu também tenho essas! Coluna G!
-    쥴리아: 그것도 나 있어! G열!
+    쥴리아: 그것도 저 있어요! G열!
 
 048. DIGO: Novecentas e oitenta em comum. E as doze do pôr do sol estão todas aqui.
     지구: 980개가 겹쳐요. 그리고 노을 사진 열두 개는 전부 여기 있어요.
@@ -163,13 +163,13 @@
     웨슬리: 이제 노을을 맘 편히 못 보겠다.
 
 050. JÚLIA: Wesley! Você chegou quando?
-    쥴리아: 웨슬리! 언제 왔어?
+    쥴리아: 웨슬리! 언제 왔어요?
 
 051. WESLEY: Agora. Trouxe pastel. O Zé disse que menina que trabalha come de graça.
     웨슬리: 방금. 파스텔 가져왔어. 제 아저씨가 일하는 아가씨는 공짜래.
 
 052. JÚLIA: Eu nem trabalho aqui.
-    쥴리아: 나 여기서 일도 안 하는데.
+    쥴리아: 저 여기서 일도 안 하는데요.
 
 053. WESLEY: Hoje trabalha. Bem-vinda à Lume. O salário é pastel.
     웨슬리: 오늘은 하는 거야. 루미에 온 걸 환영해. 월급은 파스텔이고.
@@ -232,7 +232,7 @@
     치아구: 커피 마시고 돌아와서 버튼을 누른 거네.
 
 073. JÚLIA: E domingo de manhã não tem nada. Zero. Robô não vai à missa.
-    쥴리아: 그리고 일요일 아침엔 아무것도 없어. 0. 봇은 미사 안 가잖아.
+    쥴리아: 그리고 일요일 아침엔 아무것도 없어요. 0. 봇은 미사 안 가잖아요.
 
 074. HELENA: Mas quem cuida do robô vai. Ou dorme. Gente, de novo.
     엘레나: 하지만 봇 돌보는 사람은 가지. 아니면 자거나. 또 사람이야.
@@ -241,13 +241,13 @@
     지구: 그리고 쥴리아가 찾은 맞춤법 실수도 있어요. 「concerteza」, 붙여 쓴 거.
 
 076. JÚLIA: Tá em quatrocentos posts. Eu contei.
-    쥴리아: 게시물 4백 개에 있어. 내가 셌어.
+    쥴리아: 게시물 4백 개에 있어요. 제가 셌어요.
 
 077. DIGO: Quatrocentos e nove. Você errou por nove.
     지구: 409개. 아홉 개 틀렸네.
 
 078. JÚLIA: Nove que eu não tinha print. Não conta.
-    쥴리아: 그 아홉 개는 캡처가 없었어. 안 쳐.
+    쥴리아: 그 아홉 개는 캡처가 없었어요. 안 쳐요.
 
 079. TIAGO: Então alguém escreve os textos. À mão. E é sempre a mesma pessoa que erra.
     치아구: 그럼 누군가 글을 쓰는 거야. 손으로. 그리고 틀리는 건 늘 같은 사람이고.
@@ -310,7 +310,7 @@
     베아트리스: 여기서 청소년이 네트워크 분석을 한다던데요. 그거 공개해도 되는 거예요?
 
 099. JÚLIA: Eu sou publicável?
-    쥴리아: 나 공개해도 돼요?
+    쥴리아: 저 공개해도 돼요?
 
 100. BEATRIZ: Você, não. Seu trabalho, talvez. Se os dados forem públicos.
     베아트리스: 너는 안 돼. 네 작업은, 아마도. 데이터가 공개된 거라면.
@@ -325,7 +325,7 @@
     지구: 이제 돈이요. 이 게시물 일부는 협찬 노출이었어요. 더 많이 보이게 돈을 낸 거죠.
 
 104. JÚLIA: "Patrocinado." Aquele escrito pequenininho embaixo do nome.
-    쥴리아: 「협찬」. 이름 밑에 쪼그맣게 써 있는 거.
+    쥴리아: 「협찬」. 이름 밑에 쪼그맣게 써 있는 거요.
 
 105. DIGO: Isso. E a Vibra tem uma biblioteca de anúncios. Pública. Mostra quem pagou.
     지구: 맞아. 그리고 비브라엔 광고 라이브러리가 있어. 공개돼 있고. 누가 돈 냈는지 보여 줘.
@@ -367,13 +367,13 @@
     쥴리아: 했어요. 그리고 「데스페르타 피라치닝가」는 「concerteza」를 틀렸고. 다른 것도 틀렸을지 몰라요.
 
 118. JÚLIA: Peraí. Tem um print. Do ano passado. Embaixo tava escrito "patrocinado".
-    쥴리아: 잠깐. 캡처가 하나 있어. 작년 거. 밑에 「협찬」이라고 써 있었어.
+    쥴리아: 잠깐만요. 캡처가 하나 있어요. 작년 거요. 밑에 「협찬」이라고 써 있었어요.
 
 119. DIGO: Do ano passado? A biblioteca guarda anúncio por sete anos. Me passa a data.
     지구: 작년 거? 라이브러리는 광고를 7년 보관해. 날짜 줘 봐.
 
 120. JÚLIA: Deixa eu achar... aqui. O dia seguinte da matéria da merenda.
-    쥴리아: 찾아볼게… 여기. 급식 기사 다음 날.
+    쥴리아: 찾아볼게요… 여기요. 급식 기사 다음 날이요.
 
 121. DIGO: Buscando... Achei. A montagem do Pinóquio. Impulsionada por três dias.
     지구: 검색 중… 찾았다. 피노키오 합성. 사흘 동안 협찬 노출.
@@ -400,7 +400,7 @@
     베아트리스: 사업자번호는 공개 정보예요. 조회해도 돼요. 화면마다 캡처하고요, 지구.
 
 129. JÚLIA: Ele vai fazer print do meu print. Isso é tipo inception.
-    쥴리아: 삼촌이 내 캡처를 캡처하는 거네. 완전 인셉션이다.
+    쥴리아: 삼촌이 내 캡처를 캡처하는 거네요. 완전 인셉션이에요.
 
 130. HELENA: Isso é tipo jornalismo, querida. Mesma coisa, menos efeito especial.
     엘레나: 그건 저널리즘 같은 거란다, 얘야. 똑같은데 특수효과만 없지.

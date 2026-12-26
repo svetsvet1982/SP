@@ -37,7 +37,7 @@
     베아트리스: 대답하지 마요. 침묵은 거짓말이 아니에요. 자백도 아니고요.
 
 008. WESLEY: A Helena tá ligando. No meu celular, que o seu ficou no escritório.
-    웨슬리: 엘레나 선배 전화예요. 내 폰으로요. 당신 건 사무실에 두고 왔잖아요.
+    웨슬리: 엘레나 선배 전화예요. 내 폰으로요. 치아구 건 사무실에 두고 왔잖아요.
 
 009. HELENA: Tiago. Uma coisa só. Tudo o que ele disser hoje é uma fonte. Uma.
     엘레나: 치아구. 하나만. 오늘 그 사람이 하는 말은 전부 출처 하나야. 딱 하나.

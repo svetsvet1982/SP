@@ -327,8 +327,8 @@
 104. TIAGO: Cadernos. Uns dez cadernos de capa preta. Tudo escrito à mão.
     치아구: 공책이네요. 검은 표지 공책이 열 권쯤. 전부 손글씨예요.
 
-105. ARLINDO: O meu livro-caixa. Eu anotava tudo. Toda noite, antes de dormir.
-    아를린두: 내 장부야. 전부 적었어. 매일 밤, 자기 전에.
+105. ARLINDO: O meu livro-caixa. Eu anotava tudo. Toda noite. Aposentado, os amigos do cais me ditavam.
+    아를린두: 내 장부야. 전부 적었어. 매일 밤. 은퇴한 뒤엔 부두 친구들이 불러 줬지.
 
 106. HELENA: Tudo o quê?
     엘레나: 전부 뭘요?

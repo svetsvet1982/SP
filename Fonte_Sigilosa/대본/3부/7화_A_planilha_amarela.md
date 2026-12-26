@@ -154,7 +154,7 @@
     아나 클라라: 의원이 노란 폴더를 읽고 있어요. 「10이 아니라 12」라고 했어요.
 
 047. TIAGO: Doze o quê? Milhões?
-    치아구: 12가 뭐예요? 백만 헤알?
+    치아구: 12가 뭐야? 백만 헤알?
 
 048. ANA CLARA: Não sei. Mas falou do Senador. "O Senador combinou dez com os outros."
     아나 클라라: 몰라요. 근데 상원의원 얘기를 했어요. 「다른 사람들하고는 10으로 정했다」고.
@@ -235,7 +235,7 @@
     웨슬리: 플래시 꺼. 그리고 사진 찍자마자 하나씩 지구한테 보내.
 
 074. ANA CLARA: Já sei, Wesley. Não sou amadora.
-    아나 클라라: 알아, 웨슬리. 나 초보 아니거든.
+    아나 클라라: 알아요, 웨슬리. 저 초보 아니거든요.
 
 075. ANA CLARA: Pronto. Tá na minha mão. Uma pasta amarela comum, de papelaria.
     아나 클라라: 됐어요. 손에 있어요. 문구점에서 파는 평범한 노란 폴더예요.
@@ -253,7 +253,7 @@
     아나 클라라: 「의원」. 「지자체」. 「금액」. 그리고 마지막 칸엔 기호 하나뿐이에요. 퍼센트.
 
 080. TIAGO: Porcentagem de quê?
-    치아구: 무슨 퍼센트요?
+    치아구: 무슨 퍼센트?
 
 081. ANA CLARA: Primeira linha: "Lúcio Barreto. São Miguel da Vereda, Goiás. Quarenta e dois milhões. Doze por cento."
     아나 클라라: 첫 줄이요. 「루시우 바헤투. 상미게우 다 베레다, 고이아스. 4천2백만. 12퍼센트.」
@@ -337,7 +337,7 @@
     지구: 사진 들어오는 거 보여요… 선명해요. 완벽해요.
 
 108. TIAGO: Agora guarda tudo do jeito que tava. Na mesma ordem.
-    치아구: 이제 전부 원래대로 넣어요. 순서 그대로.
+    치아구: 이제 전부 원래대로 넣어. 순서 그대로.
 
 109. ANA CLARA: Página um em cima, página três embaixo. Etiqueta virada pra frente.
     아나 클라라: 1쪽이 위, 3쪽이 아래. 라벨은 앞쪽으로.
@@ -409,7 +409,7 @@
     웨슬리: 왔다! 야, 너 얼굴 하얘.
 
 132. ANA CLARA: Branca de medo, Wesley. Ela perguntou onde eu moro.
-    아나 클라라: 무서워서 하얘진 거야, 웨슬리. 산드라가 나 어디 사냐고 물었어.
+    아나 클라라: 무서워서 하얘진 거예요, 웨슬리. 산드라가 저 어디 사냐고 물었어요.
 
 133. BEATRIZ: E você respondeu a verdade. Isso foi inteligente. Mentira pequena cai rápido.
     베아트리스: 그리고 사실대로 답했죠. 현명했어요. 작은 거짓말은 금방 들통나요.
@@ -424,7 +424,7 @@
     지구: 전부 합치면 Pix 예산 6억 1천만 헤알이에요.
 
 137. TIAGO: E a coluna da porcentagem? Quanto dá?
-    치아구: 퍼센트 칸은요? 얼마나 돼요?
+    치아구: 퍼센트 칸은? 얼마나 돼?
 
 138. DIGO: Em média, dez por cento. Uns sessenta milhões voltando pra alguém.
     지구: 평균 10퍼센트. 6천만 헤알쯤이 누군가한테 돌아가요.
@@ -445,13 +445,13 @@
     지구: 잠깐만요. 마지막 장, 합계 근처에. 손으로 쓴 게 있어요.
 
 144. WESLEY: Amplia. A foto da terceira página ficou meio escura.
-    웨슬리: 확대해 봐요. 셋째 장 사진이 좀 어둡게 나왔어요.
+    웨슬리: 확대해 봐. 셋째 장 사진이 좀 어둡게 나왔어.
 
 145. DIGO: Ampliando... Caneta azul. Letra pequena, do lado do total.
     지구: 확대 중… 파란 볼펜. 작은 글씨예요, 합계 옆에.
 
 146. TIAGO: Uma assinatura?
-    치아구: 서명이에요?
+    치아구: 서명이야?
 
 147. DIGO: Não. Uma palavra, dois pontos e um número.
     지구: 아뇨. 단어 하나, 쌍점, 그리고 숫자 하나.

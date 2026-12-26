@@ -16,13 +16,13 @@
 ## 대본
 
 001. TIAGO: Sete e quarenta. Anexo Quatro. Você ainda pode desistir, Ana.
-    치아구: 7시 40분. 제4별관이에요. 아직 그만둘 수 있어요, 아나.
+    치아구: 7시 40분. 제4별관이야. 아직 그만둘 수 있어, 아나.
 
 002. ANA CLARA: Desistir depois daquela discussão de ontem? Nem pensar.
     아나 클라라: 어제 그 논쟁까지 하고 그만둔다고요? 말도 안 돼요.
 
 003. TIAGO: O Marcos ficou chateado. Mas no fim ele disse: "Aqui ninguém diz não."
-    치아구: 마르쿠스가 서운해했어요. 그래도 결국 「여긴 아무도 '아니오'라고 안 해」 하더라고요.
+    치아구: 마르쿠스가 서운해했어. 그래도 결국 「여긴 아무도 '아니오'라고 안 해」 하더라.
 
 004. ANA CLARA: Ele disse isso com uma cara de quem queria dizer não.
     아나 클라라: '아니오'라고 하고 싶은 얼굴로 그 말을 했죠.
@@ -40,7 +40,7 @@
     아나 클라라: 카를라 누니스. 고이아니아. 행정학. 정치 좋아하고 건기는 싫어함.
 
 009. TIAGO: Vai lá, Carla. Eu fico aqui no estacionamento.
-    치아구: 가요, 카를라. 전 여기 주차장에 있을게요.
+    치아구: 가, 카를라. 난 여기 주차장에 있을게.
 
 010. JOEL: Bom dia, moça. Crachá ou documento, por favor.
     조엘: 안녕하세요, 아가씨. 출입증이나 신분증 주세요.
@@ -358,7 +358,7 @@
     아나 클라라: 그 전에 화장실 좀 다녀와도 될까요? 금방이요.
 
 115. TIAGO: Alô? Tá tudo bem? Falou "dor de cabeça"?
-    치아구: 여보세요? 괜찮아요? 「두통」이라고 했어요?
+    치아구: 여보세요? 괜찮아? 「두통」이라고 했어?
 
 116. ANA CLARA: Não. Tô no banheiro. Fala baixo. Tenho um minuto.
     아나 클라라: 아니요. 화장실이에요. 작게 말해요. 1분 있어요.
@@ -367,19 +367,19 @@
     아나 클라라: 고이아스 시장 두 명이 「예산 서류에 서명하러」 왔어요. 다 만들어진 걸로.
 
 118. TIAGO: Prontos? Feitos pelo gabinete?
-    치아구: 다 만들어진 거요? 의원실이 만든?
+    치아구: 다 만들어진 거? 의원실이 만든?
 
 119. ANA CLARA: Pela Sandra. Eles nem leem. Assinam e voltam.
     아나 클라라: 산드라가요. 그 사람들 읽지도 않아요. 서명하고 돌아가요.
 
 120. TIAGO: E se alguém não assina, como a Dona Cida?
-    치아구: 그럼 누가 서명을 안 하면요, 도나 시다처럼?
+    치아구: 그럼 누가 서명을 안 하면? 도나 시다처럼?
 
 121. ANA CLARA: Talvez alguém assine por ela. Preciso ir. Tem gente na pia.
     아나 클라라: 누가 대신 서명할지도 모르죠. 가야 해요. 세면대에 누가 있어요.
 
 122. TIAGO: Cuidado. E não bebe só café. Bebe água.
-    치아구: 조심해요. 그리고 커피만 마시지 말고 물도 마셔요.
+    치아구: 조심해. 그리고 커피만 마시지 말고 물도 마셔.
 
 123. SANDRA: Sete da noite. Todo mundo foi embora. Senta aqui, Carla.
     산드라: 저녁 일곱 시. 다들 갔네요. 여기 앉아요, 카를라.

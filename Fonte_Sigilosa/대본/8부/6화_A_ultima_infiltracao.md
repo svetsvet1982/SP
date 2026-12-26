@@ -58,7 +58,7 @@
     지구: 7번 테이블. 「에르네스투 사우게이루 씨 외 1인」. 오늘 2시에 참석 확인.
 
 015. ANA CLARA: Peraí. Ele não disse que hoje não ia estar no país?
-    아나 클라라: 잠깐. 오늘이면 이 나라에 없을 거라고 하지 않았어요?
+    아나 클라라: 잠깐만요. 오늘이면 이 나라에 없을 거라고 하지 않았어요?
 
 016. TIAGO: Disse. Ou mentiu, ou veio se despedir.
     치아구: 그랬지. 거짓말했거나, 작별 인사하러 왔거나.
@@ -166,7 +166,7 @@
     치아구: 그리고 헤나타가 허락했어. 조용한 경호랑 뒷문 출구를 조건으로.
 
 051. ANA CLARA: Até o Corvo tem porta de saída. Gostei.
-    아나 클라라: 까마귀한테도 출구가 있네. 좋아요.
+    아나 클라라: 까마귀한테도 출구가 있네요. 좋아요.
 
 052. DONA GRAÇA: Que corvo? Tem bicho na cozinha?
     도나 그라사: 무슨 까마귀? 주방에 짐승 들어왔어?
@@ -193,7 +193,7 @@
     웨슬리: 상원의원이요. 그리고 페하스 쪽 변호사 다니에우. 둘 다 제 뒷좌석에 있어요.
 
 060. BEATRIZ: Wesley, a mesma regra. Você é parte da conversa no carro, ou não grava. Entendeu?
-    베아트리스: 웨슬리, 같은 규칙이에요. 차 안 대화에 당신도 끼든가, 아니면 녹음하지 마요. 알았죠?
+    베아트리스: 웨슬리, 같은 규칙이에요. 차 안 대화에 웨슬리도 끼든가, 아니면 녹음하지 마요. 알았죠?
 
 061. WESLEY: Boa noite, senador. Boa noite, doutor. O ar-condicionado tá bom assim?
     웨슬리: 안녕하십니까, 의원님. 안녕하십니까, 변호사님. 에어컨 이 정도면 괜찮으세요?
@@ -301,7 +301,7 @@
     베아트리스: 리스본, 자기 것 아닌 아파트, 대법원의 한 표. 이거 보도할 수 있는 건가요?
 
 096. HELENA: Hoje, nada é publicável. Hoje é apuração. Segunda fonte pra cada frase.
-    엘레나: 오늘은 아무것도 못 내. 오늘은 취재야. 문장마다 두 번째 출처.
+    엘레나: 오늘은 아무것도 못 내요. 오늘은 취재예요. 문장마다 두 번째 출처.
 
 097. DIGO: O apartamento de Lisboa eu acho. O registro de imóveis de lá é público.
     지구: 리스본 아파트는 제가 찾을게요. 거기 부동산 등기는 공개돼 있어요.
@@ -424,7 +424,7 @@
     도나 그라사: 오자스쿠에서 배운 거야. 떠나기로 마음먹은 사람은 친절해지거든.
 
 137. TIAGO: Ela tem razão. Wesley, e o carro do contador?
-    치아구: 맞는 말씀이야. 웨슬리, 회계사 차는?
+    치아구: 맞는 말씀이에요. 웨슬리, 회계사 차는?
 
 138. WESLEY: Tô com os motoristas. O dele disse: "Depois da festa, estrada. Nada de aeroporto."
     웨슬리: 기사들이랑 같이 있어요. 그 사람 기사가 그러더라고요. "파티 끝나면 고속도로. 공항은 안 가."

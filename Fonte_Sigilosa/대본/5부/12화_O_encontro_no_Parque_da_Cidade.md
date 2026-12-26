@@ -40,7 +40,7 @@
     지구: 그리고 보이지 않는 표시가 있어요. 셋째 줄에 이중 띄어쓰기. 이 사본에만요.
 
 009. ANA CLARA: O canário do Felipe, versão diplomática.
-    아나 클라라: 펠리피 카나리아의 외교관 버전이네.
+    아나 클라라: 펠리피 카나리아의 외교관 버전이네요.
 
 010. BEATRIZ: Se ela aparecer em algum lugar, a gente sabe que saiu daqui.
     베아트리스: 그게 어디에든 나타나면, 여기서 나갔다는 걸 아는 거죠.
@@ -52,16 +52,16 @@
     치아구: 거실 노트북에 둘게요. 열어 둔 채로요. 그리고 저녁 먹으면서 자축하듯 얘기하고요.
 
 013. ANA CLARA: E eu faço o resto. Alegria demais, voz alta, vinho na mão.
-    아나 클라라: 나머진 내가 할게요. 과하게 신나서, 큰 목소리로, 와인 들고.
+    아나 클라라: 나머진 제가 할게요. 과하게 신나서, 큰 목소리로, 와인 들고.
 
 014. WESLEY: E eu?
-    웨슬리: 나는?
+    웨슬리: 저는요?
 
 015. TIAGO: Você dorme cedo. Amanhã à tarde, Parque da Cidade. Teleobjetiva.
     치아구: 넌 일찍 자. 내일 오후, 시티 공원. 망원렌즈.
 
 016. WESLEY: Ela disse quatro e meia. Eu chego às três.
-    웨슬리: 네 시 반이라고 했죠. 난 세 시에 갈게요.
+    웨슬리: 네 시 반이라고 했죠. 전 세 시에 갈게요.
 
 017. TIAGO: Isso. Quem chega na hora não vê quem chegou antes.
     치아구: 그래. 제시간에 오는 사람은 먼저 와 있던 사람을 못 봐.
@@ -292,7 +292,7 @@
     웨슬리: 보네, 선글라스. 종이 신문을 읽어요. 요즘 누가 종이 신문을 읽어요.
 
 093. ANA CLARA: Só espião e o meu avô.
-    아나 클라라: 스파이랑 우리 할아버지만 읽지.
+    아나 클라라: 스파이랑 우리 할아버지만 읽죠.
 
 094. WESLEY: Peraí. Ele tirou os óculos pra limpar. Eu conheço essa cara.
     웨슬리: 잠깐. 렌즈 닦으려고 선글라스 벗었어요. 저 얼굴 알아요.
@@ -316,7 +316,7 @@
     치아구: 웨슬리, 찍히고 있어?
 
 101. WESLEY: Tô pegando. Ela sentou do lado dele. Nenhum beijo, nenhum abraço. Colega de Lisboa?
-    웨슬리: 찍고 있어요. 그 남자 옆에 앉았어요. 볼 키스도, 포옹도 없어요. 리스본 동료라고?
+    웨슬리: 찍고 있어요. 그 남자 옆에 앉았어요. 볼 키스도, 포옹도 없어요. 리스본 동료라고요?
 
 102. ANA CLARA: Tô passando atrás deles. Correndo. Ouvi uma frase só.
     아나 클라라: 지금 그 사람들 뒤로 지나가요. 뛰면서. 한 문장만 들었어요.
@@ -364,7 +364,7 @@
     지구: 「단독: 브라질을 외국 언론에 넘기는 ANMC 배신자 6인.」
 
 117. ANA CLARA: Os nossos seis. Os seis nomes inventados.
-    아나 클라라: 우리 여섯 명이네. 지어낸 이름 여섯 개.
+    아나 클라라: 우리 여섯 명이네요. 지어낸 이름 여섯 개.
 
 118. DIGO: Com a nossa marca. Espaço duplo na terceira linha. É a cópia do pen drive.
     지구: 우리 표시도 있어요. 셋째 줄 이중 띄어쓰기. USB에 들어간 그 사본이에요.
@@ -382,7 +382,7 @@
     지구: 네. 제일 먼저 나선 것 중 하나예요. 20분에 공유 1,200회. 거의 다 봇이에요.
 
 123. WESLEY: Ainda bem que essa gente não existe. Imagina se existisse.
-    웨슬리: 그 사람들이 실존 인물이 아니라 다행이다. 진짜 있었으면 어쩔 뻔했어.
+    웨슬리: 그 사람들이 실존 인물이 아니라 다행이다. 진짜 있었으면 어쩔 뻔했어요.
 
 124. TIAGO: Ninguém real, ninguém em risco. A Beatriz pediu, a gente cumpriu.
     치아구: 진짜 사람 없음, 위험해질 사람 없음. 베아트리스가 부탁했고, 우린 지켰어.

@@ -49,13 +49,13 @@
     베아트리스: 답변 마감은 오늘 여섯 시. 보도는 자정. 전부 기록으로 남기고요.
 
 012. ANA CLARA: E quem liga? Eu tô louca pra falar com a NutriMais.
-    아나 클라라: 전화는 누가 해요? 나 NutriMais랑 통화하고 싶어 죽겠는데.
+    아나 클라라: 전화는 누가 해요? 저 NutriMais랑 통화하고 싶어 죽겠는데요.
 
 013. TIAGO: Você, não. A Patrícia conhece a voz da Clarice.
     치아구: 넌 안 돼. 파트리시아가 클라리시 목소리를 알아.
 
 014. ANA CLARA: Mas a Clarice não existe mais. Agora sou eu.
-    아나 클라라: 클라리시는 이제 없는데요. 이젠 나예요.
+    아나 클라라: 클라리시는 이제 없는데요. 이젠 저예요.
 
 015. HELENA: Por isso mesmo. Você fica quieta e anota.
     엘레나: 그러니까 더더욱. 넌 조용히 받아 적어.
@@ -460,7 +460,7 @@
     베아트리스: 보도 금지요. 기사가 태어나기도 전에 검열하겠다는 거예요.
 
 149. TIAGO: Então eles não querem responder. Querem calar a gente.
-    치아구: 결국 답할 생각은 없다는 거네요. 우리 입을 막겠다는 거지.
+    치아구: 결국 답할 생각은 없다는 거네요. 우리 입을 막겠다는 거죠.
 
 150. BEATRIZ: Protocolado às seis e quarenta. A juíza de plantão decide antes da meia-noite.
     베아트리스: 6시 40분에 접수됐어요. 당직 판사가 자정 전에 결정한대요.

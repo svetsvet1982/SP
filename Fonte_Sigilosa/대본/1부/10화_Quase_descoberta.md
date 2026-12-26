@@ -61,19 +61,19 @@
     치아구: 아나 클라라한테 전화해. 지금. 저 사람이 누구한테 전화하기 전에.
 
 016. ANA CLARA: Alô? Tiago, são onze da noite. Eu acordo às quatro.
-    아나 클라라: 여보세요? 치아구, 밤 열한 시예요. 나 네 시에 일어나요.
+    아나 클라라: 여보세요? 치아구, 밤 열한 시예요. 저 네 시에 일어나요.
 
 017. TIAGO: O Rezende me reconheceu. E correu falar com o dono da NutriMais.
     치아구: 헤젠지가 날 알아봤어. 그러고는 NutriMais 사장한테 쪼르르 달려갔고.
 
 018. ANA CLARA: Caramba. Ele sabe de mim?
-    아나 클라라: 세상에. 나에 대해서도 알아요?
+    아나 클라라: 세상에. 저에 대해서도 알아요?
 
 019. TIAGO: Não sei. Por isso amanhã você não vai trabalhar.
     치아구: 몰라. 그러니까 내일은 출근하지 마.
 
 020. ANA CLARA: Vou, sim. Se eu faltar amanhã, aí sim eles desconfiam. Deixa comigo.
-    아나 클라라: 갈 거예요. 내일 빠지면 그때야말로 의심받아요. 나한테 맡겨요.
+    아나 클라라: 갈 거예요. 내일 빠지면 그때야말로 의심받아요. 저한테 맡겨요.
 
 021. DONA GRAÇA: Bom dia, Clarice. Cinco horas e você já tá com essa cara?
     도나 그라사: 좋은 아침, 클라리시. 새벽 다섯 시부터 얼굴이 왜 그래?
@@ -220,7 +220,7 @@
     아나 클라라: 고마워요. 5분이면 돌아와요.
 
 069. ANA CLARA: Tiago? Fala baixo. Tô trancada no banheiro da cozinha.
-    아나 클라라: 치아구? 작게 말해요. 나 주방 화장실에 숨어 있어요.
+    아나 클라라: 치아구? 작게 말해요. 저 주방 화장실에 숨어 있어요.
 
 070. TIAGO: Ana! Tá tudo bem? Tô com a Helena e a Beatriz no viva-voz.
     치아구: 아나! 괜찮아? 엘레나랑 베아트리스도 스피커폰으로 듣고 있어.
@@ -235,7 +235,7 @@
     아나 클라라: 그럴지도요. 근데 아무것도 못 찾았어요. 동료 한 분이 도와줬어요.
 
 074. BEATRIZ: Que colega? Ela sabe quem você é?
-    베아트리스: 어떤 동료요? 그분이 당신 정체를 알아요?
+    베아트리스: 어떤 동료요? 그분이 아나 클라라 정체를 알아요?
 
 075. ANA CLARA: A Dona Graça. Acho que ela desconfia. Mas ela me protegeu.
     아나 클라라: 그라사 아주머니요. 눈치챈 것 같아요. 그래도 절 감싸 줬어요.
@@ -283,7 +283,7 @@
     베아트리스: 이상한 걸 물으면 너무 많이 지어내지 마세요.
 
 090. ANA CLARA: Beatriz, eu fiz teatro dez anos. Improviso é comigo.
-    아나 클라라: 베아트리스, 나 연극만 10년 했어요. 즉흥은 내 전문이에요.
+    아나 클라라: 베아트리스, 저 연극만 10년 했어요. 즉흥은 제 전문이에요.
 
 091. HELENA: Eu dei uma semana. A semana acabou. Mas a pauta é sua, Tiago.
     엘레나: 난 일주일 줬어. 그 일주일은 끝났고. 그래도 네 기사야, 치아구.
@@ -304,7 +304,7 @@
     치아구: 그리고 위험하면 암호 대. "빵 사러 갈게." 웨슬리가 근처에 있어.
 
 097. ANA CLARA: Hoje eu não vou comprar pão nenhum. Sou só a Clarice da cebola.
-    아나 클라라: 오늘 빵 살 일 없어요. 난 그냥 양파 써는 클라리시예요.
+    아나 클라라: 오늘 빵 살 일 없어요. 전 그냥 양파 써는 클라리시예요.
 
 098. DONA GRAÇA: Clarice! A Patrícia tá te esperando. Anda, menina!
     도나 그라사: 클라리시! 파트리시아가 기다려. 서둘러, 얘!
@@ -403,7 +403,7 @@
     발지르: 맡겨 두세요. 저울 근처엔 얼씬도 못 하게 할게요.
 
 130. ANA CLARA: Tiago, é meio-dia. Tô viva. E amanhã eu volto.
-    아나 클라라: 치아구, 정오예요. 나 살아 있어요. 그리고 내일 또 와요.
+    아나 클라라: 치아구, 정오예요. 저 살아 있어요. 그리고 내일 또 와요.
 
 131. TIAGO: Ufa. Agora termina o turno e vai direto pra casa.
     치아구: 휴. 이제 근무 끝나면 곧장 집으로 가.

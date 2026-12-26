@@ -364,7 +364,7 @@
     엘레나: 타이어 수리공이 전국 단체 대표라. 출세했네.
 
 117. BEATRIZ: Calma. Ana Clara, a dona Graça sabe que você é jornalista?
-    베아트리스: 잠깐만요. 아나 클라라, 그라사 씨는 당신이 기자인 거 알아요?
+    베아트리스: 잠깐만요. 아나 클라라, 그라사 씨는 아나가 기자인 거 알아요?
 
 118. ANA CLARA: Não. Ela acha que eu sou a Clarice da cozinha.
     아나 클라라: 아뇨. 주방의 클라리시인 줄 알아요.
@@ -400,7 +400,7 @@
     베아트리스: 그런 협약은 실제로 있어요. 하지만 수급자가 동의해야 해요. 서면으로요.
 
 129. TIAGO: A dona Irma nunca autorizou nada.
-    치아구: 이르마 할머니는 아무것도 동의한 적 없잖아.
+    치아구: 이르마 할머니는 아무것도 동의한 적 없잖아요.
 
 130. ANA CLARA: Ela só assina o caderno da igreja e a receita do médico.
     아나 클라라: 할머니는 교회 출석부랑 병원 처방전에만 서명하신대요.

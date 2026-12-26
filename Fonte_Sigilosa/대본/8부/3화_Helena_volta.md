@@ -112,7 +112,7 @@
     엘레나: 그러니까 할 일은 이거야. 선마다 두 번째 출처를 붙여. 하드디스크 밖에서.
 
 033. WESLEY: Duzentas e catorze linhas? Isso é trabalho pra um ano.
-    웨슬리: 214개를? 1년짜리 일이잖아요.
+    웨슬리: 214개를요? 1년짜리 일이잖아요.
 
 034. HELENA: É trabalho pra duas semanas. Metade já tá feita. Vocês só não sabem.
     엘레나: 2주짜리 일이야. 절반은 이미 돼 있어. 너희가 모를 뿐이지.
@@ -256,7 +256,7 @@
     웨슬리: 계약서 서명에도?
 
 081. DIGO: Assina um sócio. Um diretor. Um procurador. Ele, nunca.
-    지구: 동업자가 서명해요. 이사가. 대리인이. 그 사람은 절대 안 하고.
+    지구: 동업자가 서명해요. 이사가. 대리인이. 그 사람은 절대 안 하고요.
 
 082. BEATRIZ: Então juridicamente a Sentinela fez tudo. E o Quintela é um senhor educado de óculos.
     베아트리스: 그럼 법적으로는 센티넬라가 다 한 거예요. 킨텔라는 안경 쓴 점잖은 신사고요.
@@ -286,7 +286,7 @@
     지구: 31개요. 검은 선 전체 43개 중에서.
 
 091. WESLEY: Então o problema do mapa tem nome. E usa óculos.
-    웨슬리: 그럼 지도의 문제엔 이름이 있네. 안경도 쓰고.
+    웨슬리: 그럼 지도의 문제엔 이름이 있네요. 안경도 쓰고.
 
 092. HELENA: Ele sempre foi o buraco do mapa. Em noventa e cinco também.
     엘레나: 그 사람은 늘 지도의 구멍이었어. 95년에도.
@@ -295,7 +295,7 @@
     베아트리스: 엘레나, 두 번째 출처가 없으면 그 31개는 못 나가요.
 
 094. HELENA: Eu sei. Eu mesma ia cortar.
-    엘레나: 알아. 내가 먼저 잘랐을 거야.
+    엘레나: 알아요. 내가 먼저 잘랐을 거예요.
 
 095. TIAGO: Então a matéria sai com o dinheiro e a caneta. Sem as mãos.
     치아구: 그럼 기사는 돈과 펜만 갖고 나가겠네요. 손은 빼고.
@@ -445,7 +445,7 @@
     에르네스투: 여러분 일을 존경하는 사람입니다. 그분은 알 겁니다.
 
 144. ANA CLARA: Tiago. Pra você. Voz educada. Educada demais.
-    아나 클라라: 치아구. 당신 전화예요. 목소리가 점잖아요. 너무 점잖아요.
+    아나 클라라: 치아구. 치아구 찾는 전화예요. 목소리가 점잖아요. 너무 점잖아요.
 
 145. HELENA: Atende, Tiago. E alguém anota a hora.
     엘레나: 받아, 치아구. 그리고 누가 시간 좀 적어.

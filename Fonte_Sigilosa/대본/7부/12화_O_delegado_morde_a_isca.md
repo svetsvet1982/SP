@@ -16,25 +16,25 @@
 ## 대본
 
 001. WESLEY: Seis e vinte. Daqui eu vejo a rampa inteira do estacionamento do anexo.
-    웨슬리: 여섯 시 이십 분. 여기서 별관 주차장 경사로가 다 보여.
+    웨슬리: 여섯 시 이십 분. 여기서 별관 주차장 경사로가 다 보여요.
 
 002. TIAGO: E eles? Eles veem a gente?
     치아구: 저쪽은? 저쪽에서 우리 보여?
 
 003. WESLEY: Carro prata, vidro escuro, atrás de um ônibus de turismo. Ninguém olha pra carro prata.
-    웨슬리: 은색 차, 짙은 선팅, 관광버스 뒤. 은색 차는 아무도 안 쳐다봐.
+    웨슬리: 은색 차, 짙은 선팅, 관광버스 뒤. 은색 차는 아무도 안 쳐다봐요.
 
 004. BEATRIZ: Eu continuo achando que devia estar lá embaixo, do lado do Samuel.
     베아트리스: 전 여전히 아래 사무에우 옆에 있어야 한다고 생각해요.
 
 005. TIAGO: Se você estiver do lado, ninguém aparece. Você parece advogada a cem metros.
-    치아구: 당신이 옆에 있으면 아무도 안 나타나요. 100미터 밖에서도 변호사 티가 나요.
+    치아구: 변호사님이 옆에 있으면 아무도 안 나타나요. 100미터 밖에서도 변호사 티가 나요.
 
 006. BEATRIZ: Vou considerar isso um elogio. E o som? A gente ouve daqui?
     베아트리스: 칭찬으로 들을게요. 소리는요? 여기서 들려요?
 
 007. WESLEY: Microfone direcional na câmera. Pega até quarenta metros. Tamo a trinta.
-    웨슬리: 카메라에 지향성 마이크. 40미터까지 잡아. 우린 30미터.
+    웨슬리: 카메라에 지향성 마이크. 40미터까지 잡아요. 우린 30미터예요.
 
 008. TIAGO: Digo? Tá na escuta?
     치아구: 지구? 듣고 있어?
@@ -55,7 +55,7 @@
     마르쿠스: 여섯 시 사십 분. 우리가 정한 대로.
 
 014. WESLEY: Então ele vem.
-    웨슬리: 그럼 오겠네.
+    웨슬리: 그럼 오겠네요.
 
 015. TIAGO: Ou manda alguém. O Leme não suja a própria mão.
     치아구: 아니면 누굴 보내거나. 레미는 자기 손을 안 더럽혀.
@@ -82,10 +82,10 @@
     치아구: 사무에우네. 시간 딱 맞추고.
 
 023. WESLEY: E um carro preto entrando na rampa. Sem giroflex. Placa de Brasília.
-    웨슬리: 그리고 검은 차가 경사로로 들어와. 경광등 없이. 브라질리아 번호판.
+    웨슬리: 그리고 검은 차가 경사로로 들어와요. 경광등 없이. 브라질리아 번호판.
 
 024. WESLEY: Dois homens descendo. O da frente eu conheço. Sorriso de político.
-    웨슬리: 남자 둘이 내려. 앞에 사람 알아. 정치인 같은 미소.
+    웨슬리: 남자 둘이 내려요. 앞에 사람 알아요. 정치인 같은 미소.
 
 025. TIAGO: O Leme. Veio pessoalmente.
     치아구: 레미. 직접 왔네.
@@ -130,7 +130,7 @@
     레미: 그럼 대법관님께 그분 비서관이 왜 연방경찰을 방해했는지 설명드려야겠죠.
 
 039. WESLEY: Tô pegando tudo. Rosto, distintivo, a mão dele estendida.
-    웨슬리: 다 찍고 있어. 얼굴, 배지, 내민 손.
+    웨슬리: 다 찍고 있어요. 얼굴, 배지, 내민 손.
 
 040. SAMUEL: Eu não vou reagir. Mas registro que entrego sob protesto. Sem mandado.
     사무에우: 저항하진 않겠습니다. 다만 항의하며 넘긴다는 걸 분명히 해 두죠. 영장 없이.
@@ -160,7 +160,7 @@
     치아구: 아니면 전부 자기 방식대로 했거나. 웨슬리, 이쪽으로 와?
 
 049. WESLEY: Tá. Olhando direto pro nosso vidro. Sorrindo.
-    웨슬리: 와. 우리 유리창을 똑바로 보면서. 웃으면서.
+    웨슬리: 와요. 우리 유리창을 똑바로 보면서. 웃으면서.
 
 050. LEME: Senhor Moreira! Que coincidência. Pode baixar o vidro? Só um pouquinho.
     레미: 모레이라 씨! 이런 우연이. 창문 좀 내려 주시겠어요? 조금만.
@@ -193,7 +193,7 @@
     레미: 위에서 흥미로운 사람이라도 만나셨나요? 다들 좋은 밤 되세요.
 
 060. WESLEY: Como ele sabe da Torre? Eu tava no carro. Ninguém seguiu a gente.
-    웨슬리: 저 사람이 타워 일을 어떻게 알아? 나 차에 있었잖아. 아무도 안 따라왔어.
+    웨슬리: 저 사람이 타워 일을 어떻게 알아요? 전 차에 있었잖아요. 아무도 안 따라왔어요.
 
 061. TIAGO: Ninguém precisava seguir. Os celulares tavam no nosso bolso.
     치아구: 따라올 필요가 없었지. 휴대폰이 우리 주머니에 있었으니까.
@@ -205,13 +205,13 @@
     치아구: 그건 나중에. 지금은 영상이 있잖아. 헤나타한테 보내.
 
 064. WESLEY: Enviando. Quatro minutos de vídeo, setenta fotos. Com hora e GPS.
-    웨슬리: 보내는 중. 영상 4분, 사진 70장. 시간이랑 GPS 포함.
+    웨슬리: 보내는 중이에요. 영상 4분, 사진 70장. 시간이랑 GPS 포함.
 
 065. BEATRIZ: Tiago, você tá pálido. Quem você encontrou na Torre de TV?
     베아트리스: 치아구, 얼굴이 하얘요. TV 타워에서 누굴 만났어요?
 
 066. TIAGO: Ninguém que eu possa contar dentro de um carro. Nem pra você.
-    치아구: 차 안에서 말할 수 있는 사람은 아니에요. 당신한테도요.
+    치아구: 차 안에서 말할 수 있는 사람은 아니에요. 변호사님한테도요.
 
 067. RENATA: Recebi. Tô vendo. Meu Deus, ele nem disfarça.
     헤나타: 받았어. 보고 있어. 세상에, 숨기지도 않네.
@@ -328,7 +328,7 @@
     치아구: "정치적 음모." 짜기라도 한 것처럼.
 
 105. WESLEY: Ou como se alguém tivesse escrito o texto pros dois.
-    웨슬리: 아니면 누가 둘한테 대본을 써 준 것처럼.
+    웨슬리: 아니면 누가 둘한테 대본을 써 준 것처럼요.
 
 106. RENATA: Nove da noite, sede da PF. Você espera no corredor. Não fala com ninguém.
     헤나타: 밤 아홉 시, 연방경찰 본부. 넌 복도에서 기다려. 아무하고도 말하지 마.

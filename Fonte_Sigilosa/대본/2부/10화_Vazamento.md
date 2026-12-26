@@ -40,7 +40,7 @@
     웨슬리: 부두 사진은 괜찮았는데 너무 어두웠어요. 한 장 더 필요해요.
 
 009. ANA CLARA: Outra noite no cais, mano? Depois daquela correria toda?
-    아나 클라라: 또 부두에서 밤새게, 야? 그 난리를 치고 나서?
+    아나 클라라: 또 부두에서 밤새게요? 그 난리를 치고 나서?
 
 010. WESLEY: Foto boa é foto viva. A outra quase me matou, mas tá viva.
     웨슬리: 좋은 사진은 살아 있는 사진이야. 저번 건 날 죽일 뻔했지만, 살아 있잖아.
@@ -67,7 +67,7 @@
     웨슬리: 고맙다, 펠리피. 내가 설탕 안 넣고 마시는 거 기억하는 건 너뿐이야.
 
 018. ANA CLARA: Eu fico no carro, na avenida. Se der ruim, você corre pra mim.
-    아나 클라라: 난 대로변 차에 있을게. 일이 꼬이면 나한테 뛰어와.
+    아나 클라라: 전 대로변 차에 있을게요. 일이 꼬이면 저한테 뛰어와요.
 
 019. HELENA: E ninguém fala disso fora desta sala. Nem por telefone.
     엘레나: 그리고 이 얘기는 이 방 밖에서 아무도 하지 마. 전화로도.
@@ -76,43 +76,43 @@
     치아구: 좋아요. 월요일 새벽 두 시. 9번 창고.
 
 021. ANA CLARA: Wes, segunda-feira, duas e cinco. Tá me ouvindo?
-    아나 클라라: 웨스, 월요일 새벽 두 시 오 분이야. 내 말 들려?
+    아나 클라라: 웨스, 월요일 새벽 두 시 오 분이에요. 제 말 들려요?
 
 022. WESLEY: Tô. Tô em cima do muro do armazém nove. Fala baixo.
     웨슬리: 들려. 9번 창고 담 위야. 작게 말해.
 
 023. ANA CLARA: Tá vendo o contêiner? O da FerrazLog?
-    아나 클라라: 컨테이너 보여? FerrazLog 거?
+    아나 클라라: 컨테이너 보여요? FerrazLog 거?
 
 024. WESLEY: Tô vendo a fileira. Azul, com o nome em branco. Tá tudo quieto.
     웨슬리: 줄지어 있는 거 보여. 파란색에 하얀 글씨. 다 조용해.
 
 025. ANA CLARA: Quieto demais? Ou quieto normal?
-    아나 클라라: 너무 조용해? 아니면 그냥 보통 조용해?
+    아나 클라라: 너무 조용해요? 아니면 그냥 보통 조용해요?
 
 026. WESLEY: Quieto de porto. Só o guindaste e o barulho da água.
     웨슬리: 항구식 조용함. 크레인 소리랑 물소리뿐이야.
 
 027. ANA CLARA: E o guarda da balança? Já saiu?
-    아나 클라라: 저울 경비는? 나갔어?
+    아나 클라라: 저울 경비는요? 나갔어요?
 
 028. WESLEY: Peraí... Tem luz na guarita. Não era pra ter luz agora.
     웨슬리: 잠깐만… 초소에 불이 켜져 있어. 지금은 불이 켜져 있으면 안 되는데.
 
 029. ANA CLARA: Quantos?
-    아나 클라라: 몇 명이야?
+    아나 클라라: 몇 명이에요?
 
 030. WESLEY: Um, dois... três. Três caras parados. Olhando pro muro.
     웨슬리: 하나, 둘… 셋. 세 명이 서 있어. 담 쪽을 보고 있어.
 
 031. ANA CLARA: Olhando pro seu muro?
-    아나 클라라: 네가 있는 담을?
+    아나 클라라: 오빠가 있는 담을요?
 
 032. WESLEY: Pro meu muro, Clara. Pro lugar exato onde eu tô.
     웨슬리: 내 담을, 클라라. 내가 있는 바로 그 자리를.
 
 033. ANA CLARA: Desce. Agora. Esquece a foto.
-    아나 클라라: 내려와. 당장. 사진은 잊어.
+    아나 클라라: 내려와요. 당장. 사진은 잊어요.
 
 034. WESLEY: Calma. Vou descer devagar. Se eu correr, eles correm atrás.
     웨슬리: 진정해. 천천히 내려갈게. 내가 뛰면 쟤네도 쫓아와.
@@ -127,7 +127,7 @@
     자일송: 목에 카메라 건 고양이? 내려와, 사진사. 우린 너 기다리고 있었어.
 
 038. ANA CLARA: Wes! Wes, quem é esse? Responde!
-    아나 클라라: 웨스! 웨스, 그거 누구야? 대답해!
+    아나 클라라: 웨스! 웨스, 그거 누구예요? 대답해요!
 
 039. WESLEY: Liga o carro. Tô indo pela rua do canal. A pé.
     웨슬리: 시동 걸어. 운하 길로 갈게. 걸어서.
@@ -151,7 +151,7 @@
     웨슬리: 아니야. 먼저 와 있었어. 날 기다리고 있었던 거야. 그 사람이 그렇게 말했어.
 
 046. ANA CLARA: Eu ouvi. "A gente tava te esperando, fotógrafo." Assim mesmo.
-    아나 클라라: 나도 들었어요. "우린 너 기다리고 있었어, 사진사." 딱 그렇게요.
+    아나 클라라: 저도 들었어요. "우린 너 기다리고 있었어, 사진사." 딱 그렇게요.
 
 047. BEATRIZ: Eles encostaram em você? Pegaram a câmera?
     베아트리스: 몸에 손댔어요? 카메라 뺏었어요?
@@ -160,7 +160,7 @@
     웨슬리: 아뇨. 웃기만 했어요. 그냥 가게 놔뒀어요. 그게 더 나빠요.
 
 049. TIAGO: Pior por quê?
-    치아구: 왜 더 나빠요?
+    치아구: 왜 더 나빠?
 
 050. WESLEY: Porque é recado. Quem deixa você ir quer que você conte pros outros.
     웨슬리: 경고니까요. 보내 주는 건, 다른 사람들한테 가서 전하라는 뜻이에요.
@@ -199,7 +199,7 @@
     지구: 저, 치아구, 엘레나, 아나 클라라, 베아트리스, 그리고 웨슬리 형.
 
 062. ANA CLARA: E o Felipe. Ele tava aqui, fazendo café.
-    아나 클라라: 그리고 펠리피. 여기서 커피 내리고 있었잖아.
+    아나 클라라: 그리고 펠리피. 여기서 커피 내리고 있었잖아요.
 
 063. FELIPE: Tava, sim. Podem olhar meu celular, se quiserem. Sem problema.
     펠리피: 있었죠. 원하시면 제 휴대폰 보셔도 돼요. 괜찮아요.
@@ -247,22 +247,22 @@
     웨슬리: 아무도 날 안 따라왔어. 버스 타고 갔어. 오토바이는 숨겨 놨고.
 
 078. TIAGO: Escondida onde?
-    치아구: 어디에 숨겼는데요?
+    치아구: 어디에 숨겼는데?
 
 079. WESLEY: Na oficina do Tico, em Guarujá. Desde aquela noite.
-    웨슬리: 과루자에 있는 치쿠 정비소에. 그날 밤부터.
+    웨슬리: 과루자에 있는 치쿠 정비소에. 그날 밤부터요.
 
 080. TIAGO: Na mesma oficina onde você se escondeu? Onde eles podem ter visto a placa?
-    치아구: 웨슬리가 숨었던 그 정비소요? 그 사람들이 번호판을 봤을 수도 있는 데에?
+    치아구: 웨슬리가 숨었던 그 정비소? 그 사람들이 번호판을 봤을 수도 있는 데에?
 
 081. WESLEY: O que você tá querendo dizer, Tiago?
-    웨슬리: 무슨 말이 하고 싶은 건데, 치아구?
+    웨슬리: 무슨 말이 하고 싶은 건데요, 치아구?
 
 082. TIAGO: Só tô perguntando. O Tico sabia que você ia voltar pro cais?
-    치아구: 그냥 묻는 거예요. 치쿠는 웨슬리가 부두에 다시 간다는 거 알았어요?
+    치아구: 그냥 묻는 거야. 치쿠는 웨슬리가 부두에 다시 간다는 거 알았어?
 
 083. WESLEY: Sabia que eu ia voltar. Eu contei. Ele é meu irmão.
-    웨슬리: 다시 간다는 건 알았지. 내가 말했어. 걘 내 형제야.
+    웨슬리: 다시 간다는 건 알았죠. 내가 말했어요. 걘 내 형제예요.
 
 084. ANA CLARA: Irmão de consideração, gente. Eles cresceram juntos em Guarujá.
     아나 클라라: 친형제나 다름없다는 거예요, 다들. 과루자에서 같이 컸대요.
@@ -292,16 +292,16 @@
     웨슬리: 다 나한테만 묻잖아요. 당신들한텐 아무도 아무것도 안 물었고.
 
 093. TIAGO: Wes, eu perguntei pra todo mundo. A lista tá ali na parede.
-    치아구: 웨스, 모두한테 물었어요. 명단이 저기 벽에 있잖아요.
+    치아구: 웨스, 모두한테 물었어. 명단이 저기 벽에 있잖아.
 
 094. WESLEY: A lista tem sete nomes. Mas só tem uma placa, né? A minha.
-    웨슬리: 명단엔 이름이 일곱 개지. 근데 번호판은 하나뿐이잖아? 내 거.
+    웨슬리: 명단엔 이름이 일곱 개죠. 근데 번호판은 하나뿐이잖아요? 내 거.
 
 095. ANA CLARA: Tiago, para. Você tá tratando o Wesley como suspeito.
     아나 클라라: 치아구, 그만해요. 웨슬리를 용의자 취급하고 있잖아요.
 
 096. TIAGO: Tô tratando como jornalista. É o que a gente faz com qualquer um.
-    치아구: 기자로서 대하는 거예요. 누구한테나 그렇게 하잖아요.
+    치아구: 기자로서 대하는 거야. 누구한테나 그렇게 하잖아.
 
 097. WESLEY: Qualquer um. Beleza. Agora eu sou qualquer um.
     웨슬리: 아무나. 좋네. 이제 난 아무나구나.
@@ -313,13 +313,13 @@
     웨슬리: 생각하잖아요. 다들 얼굴에 쓰여 있어요. 지구 얼굴에도.
 
 100. DIGO: Wes, eu... eu só olhei os números.
-    지구: 웨스, 난… 난 숫자만 본 거예요.
+    지구: 웨스, 저… 전 숫자만 본 거예요.
 
 101. WESLEY: Os números não mentem, né? As pessoas, sim. Tipo eu.
     웨슬리: 숫자는 거짓말을 안 한다, 그치? 사람은 하고. 나 같은 사람.
 
 102. TIAGO: Não foi isso que ele quis dizer.
-    치아구: 그런 뜻으로 한 말 아니에요.
+    치아구: 그런 뜻으로 한 말 아니야.
 
 103. WESLEY: Sabe o que eu fazia antes daqui, Tiago? Entregava pizza de madrugada.
     웨슬리: 내가 여기 오기 전에 뭐 했는지 알아요, 치아구? 새벽에 피자 배달했어요.
@@ -337,7 +337,7 @@
     웨슬리: 여긴 다를 줄 알았어요. 여기선 아무도 날 그렇게 안 볼 줄 알았다고요.
 
 108. TIAGO: Ninguém tá te olhando assim. Eu só preciso saber como eles sabiam.
-    치아구: 아무도 그렇게 안 봐요. 그 사람들이 어떻게 알았는지 알아야 할 뿐이에요.
+    치아구: 아무도 그렇게 안 봐. 그 사람들이 어떻게 알았는지 알아야 할 뿐이야.
 
 109. WESLEY: Então descobre. Sem mim.
     웨슬리: 그럼 알아내요. 나 없이.
@@ -352,13 +352,13 @@
     웨슬리: 받아요. 지난주 메모리카드. 당신들 거예요.
 
 113. TIAGO: Wes, guarda isso. Você não vai embora assim.
-    치아구: 웨스, 그거 넣어 둬요. 이렇게 가는 거 아니에요.
+    치아구: 웨스, 그거 넣어 둬. 이렇게 가는 거 아니야.
 
 114. WESLEY: Vou, sim. Foto boa é foto viva. E eu tô vivo. Por enquanto.
     웨슬리: 가요. 좋은 사진은 살아 있는 사진. 그리고 난 살아 있어요. 아직은.
 
 115. ANA CLARA: Wesley! Espera, mano! Wesley!
-    아나 클라라: 웨슬리! 기다려, 야! 웨슬리!
+    아나 클라라: 웨슬리! 기다려요! 웨슬리!
 
 116. BEATRIZ: Ele bateu a porta tão forte que o quadro da escada caiu.
     베아트리스: 문을 얼마나 세게 닫았는지 계단 액자가 떨어졌어요.
@@ -367,7 +367,7 @@
     아나 클라라: 축하해요, 치아구. 다들 축하해요.
 
 118. TIAGO: Clara, eu fiz a pergunta que eu tinha que fazer.
-    치아구: 클라라, 난 해야 할 질문을 한 거예요.
+    치아구: 클라라, 난 해야 할 질문을 한 거야.
 
 119. ANA CLARA: Você fez do jeito que a polícia fazia com ele. Igualzinho.
     아나 클라라: 경찰이 그 사람한테 하던 방식 그대로 했어요. 똑같이.
@@ -376,7 +376,7 @@
     엘레나: 그만, 둘 다. 아나 클라라, 쫓아가 봐.
 
 121. ANA CLARA: Agora ele não quer me ver. Eu conheço o Wes.
-    아나 클라라: 지금은 나 보기 싫을 거예요. 웨스는 내가 알아요.
+    아나 클라라: 지금은 저 보기 싫을 거예요. 웨스는 제가 알아요.
 
 122. FELIPE: Deixa que eu vou. Eu tento acalmar o Wesley.
     펠리피: 제가 갈게요. 제가 웨슬리 형을 달래 볼게요.

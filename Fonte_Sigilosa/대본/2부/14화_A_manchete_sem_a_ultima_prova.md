@@ -34,7 +34,7 @@
     펠리피: 더블 에스프레소요. 아나 클라라 누나는 박하차. 커피를 벌써 세 잔 마셔서요.
 
 007. ANA CLARA: Esse menino me assusta, gente. Ele sabe mais de mim que a minha mãe.
-    아나 클라라: 얘 좀 무섭다, 다들. 우리 엄마보다 나를 더 잘 알아.
+    아나 클라라: 얘 좀 무섭네요, 다들. 우리 엄마보다 저를 더 잘 알아요.
 
 008. HELENA: Concentra, pessoal. Faltam dez minutos. Digo, o texto tá no sistema?
     엘레나: 집중들 해. 10분 남았어. 지구, 기사 시스템에 올라갔어?
@@ -130,7 +130,7 @@
     베아트리스: 저쪽 논리로는 비싼 운임은 계약 자유예요. 비싸게 받는 건 범죄가 아니죠.
 
 039. HELENA: E não é mesmo. O crime tá no que o frete esconde.
-    엘레나: 실제로 아니지. 범죄는 그 운임이 숨기는 것에 있어.
+    엘레나: 실제로 아니죠. 범죄는 그 운임이 숨기는 것에 있어요.
 
 040. BEATRIZ: E é isso que a gente não mostrou. Pra onde ia o dinheiro.
     베아트리스: 그리고 그걸 우린 못 보여 줬어요. 돈이 어디로 갔는지.
@@ -199,7 +199,7 @@
     웨슬리: 다들, 이것 좀 봐요. 치쿠 기사가 1위예요.
 
 062. ANA CLARA: Mais lida que a dos contêineres? Sério?
-    아나 클라라: 컨테이너 기사보다 더 많이 읽혀? 진짜?
+    아나 클라라: 컨테이너 기사보다 더 많이 읽혀요? 진짜요?
 
 063. WESLEY: Sério. Por causa do vídeo da vizinha. Todo mundo tá compartilhando.
     웨슬리: 진짜. 이웃집 아주머니 영상 때문에. 다들 퍼 나르고 있어.
@@ -256,13 +256,13 @@
     웨슬리: 치쿠가 좋아했을 거예요. 자기 엄마는 무서운 게 없다고 늘 그랬거든요.
 
 081. ANA CLARA: Ei, Wes... você tá bem?
-    아나 클라라: 저기, 웨스… 괜찮아?
+    아나 클라라: 저기, 웨스… 괜찮아요?
 
 082. WESLEY: Não me chama de Wes, Ana. Só o Tico me chamava assim.
     웨슬리: 웨스라고 부르지 마, 아나. 그렇게 부른 건 치쿠뿐이었어.
 
 083. ANA CLARA: Desculpa, mano. Eu não sabia.
-    아나 클라라: 미안, 몰랐어.
+    아나 클라라: 미안해요, 몰랐어요.
 
 084. WESLEY: Tudo bem. Tô bem. Tô trabalhando. É o que eu sei fazer.
     웨슬리: 괜찮아. 나 괜찮아. 일하고 있잖아. 내가 할 줄 아는 게 이거야.
@@ -421,7 +421,7 @@
     펠리피: 아직요. 그래도 남을게요. 누군가는 지구 형 서버를 꺼야 하잖아요.
 
 136. DIGO: Verdade. Ele desliga sem quebrar nada. Melhor que eu.
-    지구: 맞아요. 얘는 아무것도 안 망가뜨리고 꺼요. 나보다 나아요.
+    지구: 맞아요. 얘는 아무것도 안 망가뜨리고 꺼요. 저보다 나아요.
 
 137. HELENA: Toma a minha, então. Amanhã cedo você me devolve. Antes das nove.
     엘레나: 그럼 내 거 가져가. 내일 아침에 돌려줘. 아홉 시 전에.

@@ -247,10 +247,10 @@
     아나 클라라: 싫다고 했죠. 사촌이 데리러 온다고.
 
 078. WESLEY: O primo era eu. Tava no carro do outro lado da rua. Ela saiu tremendo.
-    웨슬리: 그 사촌이 나야. 길 건너 차에 있었어. 얘 떨면서 나왔어.
+    웨슬리: 그 사촌이 저예요. 길 건너 차에 있었어요. 얘 떨면서 나왔어요.
 
 079. ANA CLARA: Tremendo de frio, Wesley. Não exagera.
-    아나 클라라: 추워서 떤 거야, 웨슬리. 오버하지 마.
+    아나 클라라: 추워서 떤 거예요, 웨슬리. 오버하지 마요.
 
 080. HELENA: Senta, Ana. Tira essa peruca. Respira primeiro.
     엘레나: 앉아, 아나. 그 가발 벗고. 숨부터 쉬어.
@@ -262,7 +262,7 @@
     지구: 아무것도 못 찍었어요? 캡처 하나도?
 
 083. ANA CLARA: Celular fica no armarinho, Digo. Eu decorei. Memória de atriz.
-    아나 클라라: 휴대폰은 1층 사물함에 있어, 지구. 외웠어. 배우 기억력이지.
+    아나 클라라: 휴대폰은 1층 사물함에 있어요, 지구. 외웠어요. 배우 기억력이죠.
 
 084. TIAGO: Então fala. Devagar. Do jeito que tava escrito.
     치아구: 그럼 말해 봐. 천천히. 쓰여 있던 그대로.
@@ -322,19 +322,19 @@
     아나 클라라: 2009년 입건. 오토바이 장물. 맨 아래에 "수사 종결".
 
 103. WESLEY: Eu tinha dezenove anos. Comprei uma moto usada de um cara. Era roubada.
-    웨슬리: 열아홉 살이었어. 어떤 놈한테 중고 오토바이를 샀는데. 훔친 거였어.
+    웨슬리: 열아홉 살이었어요. 어떤 놈한테 중고 오토바이를 샀는데. 훔친 거였어요.
 
 104. WESLEY: Fiquei uma noite na delegacia. Saí sem acusação. Nunca fui condenado.
-    웨슬리: 경찰서에서 하룻밤 잤어. 기소 없이 나왔고. 유죄 판결 받은 적 없어.
+    웨슬리: 경찰서에서 하룻밤 잤어요. 기소 없이 나왔고요. 유죄 판결 받은 적 없어요.
 
 105. ANA CLARA: Tinha mais. Dizia que você "alega que não sabia" e que chorou contando.
-    아나 클라라: 더 있었어. 네가 "몰랐다고 주장"하고, 얘기하면서 울었다고.
+    아나 클라라: 더 있었어요. 웨슬리가 "몰랐다고 주장"하고, 얘기하면서 울었다고요.
 
 106. WESLEY: Chorou contando. Peraí. Isso não tá em processo nenhum.
     웨슬리: 얘기하면서 울었다. 잠깐. 그건 어느 서류에도 없어.
 
 107. WESLEY: Eu contei essa história uma vez só. Aqui. Nesta mesa. Pra vocês.
-    웨슬리: 그 얘긴 딱 한 번 했어. 여기서. 이 테이블에서. 너희한테.
+    웨슬리: 그 얘긴 딱 한 번 했어요. 여기서. 이 테이블에서. 여러분한테.
 
 108. ZÉ: Foi no aniversário do Digo. Eu servi a cerveja. Eu lembro.
     제: 지구 생일날이었지. 내가 맥주 날랐어. 기억나.
@@ -400,19 +400,19 @@
     지구: 아나, 파일에 메타데이터 있었어요? 작성자, 날짜, 구석에 뭐라도?
 
 129. ANA CLARA: Tinha. No rodapé. "Criado por: admin." E uma data.
-    아나 클라라: 있었어. 맨 아래에. "작성자: admin." 그리고 날짜 하나.
+    아나 클라라: 있었어요. 맨 아래에요. "작성자: admin." 그리고 날짜 하나.
 
 130. DIGO: Que data? Você decorou?
     지구: 무슨 날짜요? 외웠어요?
 
 131. ANA CLARA: Decorei porque achei estranho. Catorze de julho.
-    아나 클라라: 이상해서 외웠어. 7월 14일.
+    아나 클라라: 이상해서 외웠어요. 7월 14일.
 
 132. DIGO: Catorze de julho... deste ano?
     지구: 7월 14일… 올해요?
 
 133. ANA CLARA: Deste ano. Às onze e doze da noite.
-    아나 클라라: 올해. 밤 열한 시 십이 분.
+    아나 클라라: 올해요. 밤 열한 시 십이 분.
 
 134. DIGO: Peraí. Deixa eu pensar. O canário do Felipe foi em julho.
     지구: 잠깐만요. 생각 좀 해 볼게요. 펠리피 카나리아 함정이 7월이었어요.
@@ -421,7 +421,7 @@
     치아구: 7일. 금요일. 그날 바로 책상 비웠지.
 
 136. WESLEY: E depois disso foi pra proteção de testemunha. Sem celular, sem nada.
-    웨슬리: 그다음엔 증인 보호로 들어갔고. 휴대폰도 없이, 아무것도 없이.
+    웨슬리: 그다음엔 증인 보호로 들어갔고요. 휴대폰도 없이, 아무것도 없이.
 
 137. DIGO: Então o arquivo foi criado uma semana depois que o Felipe saiu.
     지구: 그럼 파일은 펠리피가 나가고 일주일 뒤에 만들어진 거예요.
@@ -433,7 +433,7 @@
     엘레나: 그럴 수도 있지, 치아구. 아닐 수도 있고. 아직 여기 아무도 몰라.
 
 140. WESLEY: O Felipe tava trancado com a polícia. E alguém escrevendo sobre a gente.
-    웨슬리: 펠리피는 경찰이랑 갇혀 있었어. 그동안 누군가는 우리에 대해 쓰고 있었고.
+    웨슬리: 펠리피는 경찰이랑 갇혀 있었어요. 그동안 누군가는 우리에 대해 쓰고 있었고요.
 
 141. DIGO: Escrevendo, não. Sabendo. Sabendo o que a gente fala nesta mesa.
     지구: 쓰고 있던 게 아니에요. 알고 있던 거죠. 우리가 이 테이블에서 하는 말을.

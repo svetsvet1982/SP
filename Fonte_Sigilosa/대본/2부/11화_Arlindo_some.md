@@ -25,7 +25,7 @@
     아나 클라라: 문이 살짝 열려 있어요. 보여요? 안 잠겼어요.
 
 004. TIAGO: Ele tranca a porta com duas chaves. Sempre. Até pra descer pra padaria.
-    치아구: 어르신은 문을 열쇠 두 개로 잠그세요. 항상. 빵집 내려가실 때도요.
+    치아구: 어르신은 문을 열쇠 두 개로 잠그셔. 항상. 빵집 내려가실 때도.
 
 005. DONA ZULMIRA: Moço! Vocês são parentes do seu Arlindo?
     도나 줄미라: 젊은이! 아를린두 씨 친척이에요?
@@ -79,103 +79,103 @@
     아나 클라라: 서랍이 다 바닥에 있어요. 종이도 사방에 흩어져 있고.
 
 022. TIAGO: Ele guardava tudo. Guias, conhecimentos de embarque, recibos de mil novecentos e oitenta e cinco.
-    치아구: 어르신은 다 모아 두셨어요. 통관 서류, 선하증권, 1985년 영수증까지.
+    치아구: 어르신은 다 모아 두셨어. 통관 서류, 선하증권, 1985년 영수증까지.
 
 023. ANA CLARA: Isso aqui é um lacre? Tem um monte de lacres velhos nessa caixa.
     아나 클라라: 이거 봉인이에요? 이 상자에 오래된 봉인이 잔뜩 있어요.
 
 024. TIAGO: A coleção dele. Ele dizia: "Lacre não fala, mas conta tudo."
-    치아구: 어르신 수집품이에요. 늘 그러셨죠. "봉인은 말을 안 하지만, 다 알려 준다."
+    치아구: 어르신 수집품이야. 늘 그러셨지. "봉인은 말을 안 하지만, 다 알려 준다."
 
 025. ANA CLARA: Quem fez isso não queria os lacres. Tão todos aqui.
     아나 클라라: 이 짓을 한 사람은 봉인을 원한 게 아니네요. 다 여기 있어요.
 
 026. TIAGO: Queria outra coisa. Procuraram em todo canto.
-    치아구: 다른 걸 원했어요. 구석구석 다 뒤졌네요.
+    치아구: 다른 걸 원했어. 구석구석 다 뒤졌네.
 
 027. ANA CLARA: A estante. Olha. Tinha uma fileira de cadernos aqui. Tá a marca na poeira.
     아나 클라라: 책장. 봐요. 여기 공책이 한 줄 있었어요. 먼지에 자국이 남았어요.
 
 028. TIAGO: Os cadernos pretos. Ele anotava tudo neles. Trinta anos de porto.
-    치아구: 검은 공책들. 거기에 다 적으셨어요. 항구에서 보낸 30년을.
+    치아구: 검은 공책들. 거기에 다 적으셨어. 항구에서 보낸 30년을.
 
 029. ANA CLARA: Sumiram. Não tem nenhum no chão.
     아나 클라라: 없어졌어요. 바닥에도 하나도 없어요.
 
 030. TIAGO: Então levaram os cadernos. Ou levaram ele junto com os cadernos.
-    치아구: 그럼 공책을 가져간 거예요. 아니면 공책이랑 어르신을 같이 데려갔거나.
+    치아구: 그럼 공책을 가져간 거야. 아니면 공책이랑 어르신을 같이 데려갔거나.
 
 031. ANA CLARA: Ou ele levou. Pode ter fugido antes.
     아나 클라라: 아니면 어르신이 챙겨 가셨거나. 먼저 피하셨을 수도 있어요.
 
 032. TIAGO: Fugido de pijama? Olha os chinelos dele ali, do lado da cama.
-    치아구: 잠옷 바람으로요? 저기 침대 옆에 슬리퍼 봐요.
+    치아구: 잠옷 바람으로? 저기 침대 옆에 슬리퍼 봐.
 
 033. ANA CLARA: Os óculos também. Em cima da mesa.
     아나 클라라: 안경도요. 식탁 위에.
 
 034. TIAGO: Ele não lê nada sem esses óculos. Nem o jornal.
-    치아구: 저 안경 없으면 아무것도 못 읽으세요. 신문도요.
+    치아구: 저 안경 없으면 아무것도 못 읽으셔. 신문도.
 
 035. ANA CLARA: E a xícara de café, meio cheia. Ainda tem a colher dentro.
     아나 클라라: 커피잔도 반쯤 차 있어요. 아직 숟가락이 꽂혀 있고.
 
 036. TIAGO: Ele tava tomando café quando eles entraram. Quase meia-noite.
-    치아구: 커피 드시고 계실 때 그놈들이 들어온 거예요. 거의 자정에.
+    치아구: 커피 드시고 계실 때 그놈들이 들어온 거야. 거의 자정에.
 
 037. ANA CLARA: Café à meia-noite?
     아나 클라라: 자정에 커피를요?
 
 038. TIAGO: Ele dizia que café de despachante não tem hora. O navio chegava de madrugada.
-    치아구: 통관사 커피엔 시간이 없다고 하셨어요. 배는 새벽에 들어왔으니까.
+    치아구: 통관사 커피엔 시간이 없다고 하셨어. 배는 새벽에 들어왔으니까.
 
 039. ANA CLARA: Tiago, não tem sangue. Isso é bom, né?
     아나 클라라: 치아구, 피는 없어요. 그건 좋은 거죠?
 
 040. TIAGO: Não sei o que é bom. Não sei mais nada.
-    치아구: 뭐가 좋은 건지 모르겠어요. 이제 아무것도 모르겠어요.
+    치아구: 뭐가 좋은 건지 모르겠어. 이제 아무것도 모르겠어.
 
 041. ANA CLARA: Respira. Vou fotografar tudo antes de alguém mexer em qualquer coisa.
     아나 클라라: 숨 쉬어요. 누가 뭘 건드리기 전에 다 사진 찍어 둘게요.
 
 042. TIAGO: Faz isso. O Wesley... o Wesley ia saber fotografar isso direito.
-    치아구: 그래요. 웨슬리라면… 웨슬리라면 이걸 제대로 찍을 텐데.
+    치아구: 그래. 웨슬리라면… 웨슬리라면 이걸 제대로 찍을 텐데.
 
 043. ANA CLARA: O Wesley não tá aqui. Por sua causa, aliás.
-    아나 클라라: 웨슬리는 여기 없어요. 그나저나 당신 때문이죠.
+    아나 클라라: 웨슬리는 여기 없어요. 그나저나 치아구 씨 때문이죠.
 
 044. TIAGO: Eu sei, Clara. Não precisa repetir.
-    치아구: 알아요, 클라라. 다시 말 안 해도 돼요.
+    치아구: 알아, 클라라. 다시 말 안 해도 돼.
 
 045. ANA CLARA: Desculpa. Saiu. Eu também tô nervosa.
-    아나 클라라: 미안해요. 그냥 튀어나왔어요. 나도 신경이 곤두서 있어서.
+    아나 클라라: 미안해요. 그냥 튀어나왔어요. 저도 신경이 곤두서 있어서.
 
 046. TIAGO: O telefone verde. Arrancaram o fio da parede.
-    치아구: 초록색 전화기. 벽에서 선을 뜯어 놨어요.
+    치아구: 초록색 전화기. 벽에서 선을 뜯어 놨어.
 
 047. ANA CLARA: Por isso não tocava. Mas e o celular?
     아나 클라라: 그래서 안 울렸구나. 그럼 휴대폰은요?
 
 048. TIAGO: Não tá aqui. Ele levava no bolso da camisa. Sempre.
-    치아구: 여기 없어요. 셔츠 주머니에 넣고 다니셨거든요. 항상.
+    치아구: 여기 없어. 셔츠 주머니에 넣고 다니셨거든. 항상.
 
 049. ANA CLARA: Liga de novo.
     아나 클라라: 다시 걸어 봐요.
 
 050. TIAGO: Caixa postal. "Aqui é o Arlindo. Deixe o recado depois do apito."
-    치아구: 음성사서함이에요. "아를린두입니다. 삐 소리 후에 메시지 남기세요."
+    치아구: 음성사서함이야. "아를린두입니다. 삐 소리 후에 메시지 남기세요."
 
 051. ANA CLARA: A voz dele é tão calma.
     아나 클라라: 목소리가 정말 차분하시네요.
 
 052. TIAGO: Trinta anos de porto. Ele já viu de tudo. Nada assustava o seu Arlindo.
-    치아구: 항구에서 30년이에요. 별걸 다 보셨죠. 어르신을 겁먹게 하는 건 없었어요.
+    치아구: 항구에서 30년이야. 별걸 다 보셨지. 어르신을 겁먹게 하는 건 없었어.
 
 053. ANA CLARA: Tiago, a gente precisa ir na polícia. Agora.
     아나 클라라: 치아구, 경찰서 가야 해요. 지금.
 
 054. TIAGO: Polícia. Claro. Registrar o desaparecimento.
-    치아구: 경찰. 그렇죠. 실종 신고.
+    치아구: 경찰. 그렇지. 실종 신고.
 
 055. ANA CLARA: Liga pra Beatriz no caminho. Ela sabe o que a gente tem que falar.
     아나 클라라: 가는 길에 베아트리스한테 전화해요. 뭐라고 해야 할지 알 거예요.
@@ -319,28 +319,28 @@
     아나 클라라: 밤 여덟 시 반인데 아무것도 안 먹었잖아요. 받아요, 구운 빵.
 
 102. TIAGO: Fui eu, Clara. Fui eu que bati na porta dele.
-    치아구: 나 때문이에요, 클라라. 그분 집 문을 두드린 게 나예요.
+    치아구: 나 때문이야, 클라라. 그분 집 문을 두드린 게 나야.
 
 103. ANA CLARA: Foi a Helena que deu o nome dele.
     아나 클라라: 이름을 준 건 엘레나잖아요.
 
 104. TIAGO: E fui eu que fui lá. Ele não queria falar. Eu insisti três vezes.
-    치아구: 찾아간 건 나예요. 어르신은 말하기 싫어하셨어요. 세 번이나 졸랐어요.
+    치아구: 찾아간 건 나야. 어르신은 말하기 싫어하셨어. 세 번이나 졸랐어.
 
 105. TIAGO: Ele me contava do porto antigo e eu ficava feliz. "Fonte boa", eu pensava.
-    치아구: 옛날 항구 얘기를 해 주시면 난 신났죠. '좋은 취재원이다', 그렇게만 생각했어요.
+    치아구: 옛날 항구 얘기를 해 주시면 난 신났지. '좋은 취재원이다', 그렇게만 생각했어.
 
 106. ANA CLARA: Ele quis falar, Tiago. Ninguém obriga o seu Arlindo a nada.
     아나 클라라: 어르신이 말하고 싶으셨던 거예요, 치아구. 누구도 그분한테 억지로 못 시켜요.
 
 107. TIAGO: Eu prometi que ninguém ia saber dele. Eu prometi, Clara.
-    치아구: 아무도 그분에 대해 모르게 하겠다고 약속했어요. 약속했다고요, 클라라.
+    치아구: 아무도 그분에 대해 모르게 하겠다고 약속했어. 약속했다고, 클라라.
 
 108. ANA CLARA: E alguém soube. Mas não foi você que contou.
-    아나 클라라: 그리고 누군가 알게 됐죠. 하지만 말한 건 당신이 아니에요.
+    아나 클라라: 그리고 누군가 알게 됐죠. 하지만 말한 건 치아구 씨가 아니에요.
 
 109. TIAGO: Hoje de manhã eu acusei o Wesley. Agora eu nem sei quem acusar.
-    치아구: 오늘 아침엔 웨슬리를 몰아세웠어요. 지금은 누굴 탓해야 할지도 모르겠어요.
+    치아구: 오늘 아침엔 웨슬리를 몰아세웠어. 지금은 누굴 탓해야 할지도 모르겠어.
 
 110. ANA CLARA: Seu telefone. É o Digo.
     아나 클라라: 전화 와요. 지구예요.
@@ -349,7 +349,7 @@
     지구: 치아구, 뉴스 보고 있어요? 과루자 작전이요.
 
 112. TIAGO: A gente tá numa padaria em Santos. O que aconteceu?
-    치아구: 우리 산투스 빵집에 있어요. 무슨 일이에요?
+    치아구: 우리 산투스 빵집에 있어. 무슨 일이야?
 
 113. DIGO: Teve tiroteio no bairro do Tico. Três mortos. Um deles é mecânico de moto.
     지구: 치쿠네 동네에서 총격이 있었어요. 세 명 사망. 그중 한 명이 오토바이 정비사래요.
@@ -361,25 +361,25 @@
     지구: 이름은 아직 안 나왔어요. 근데 사이트에 나온 사진이… 치쿠네 정비소예요.
 
 116. ANA CLARA: Vou ligar pro Wes. Wes? Wes, atende... Wes, sou eu.
-    아나 클라라: 웨스한테 전화할게요. 웨스? 웨스, 받아… 웨스, 나야.
+    아나 클라라: 웨스한테 전화할게요. 웨스? 웨스, 받아요… 웨스, 저예요.
 
 117. WESLEY: Clara. Mataram o Tico.
     웨슬리: 클라라. 치쿠가 죽었어.
 
 118. ANA CLARA: Ai, Wes. Onde você tá?
-    아나 클라라: 아, 웨스. 너 어디야?
+    아나 클라라: 아, 웨스. 어디예요?
 
 119. WESLEY: Na frente da oficina. Com a dona Neide. Tá cheio de polícia aqui.
     웨슬리: 정비소 앞이야. 네이지 아주머니랑. 여기 경찰 천지야.
 
 120. TIAGO: A gente vai pra aí. A balsa sai em quinze minutos.
-    치아구: 우리 그리로 갈게요. 페리가 십오 분 뒤에 떠나요.
+    치아구: 우리 그리로 갈게. 페리가 십오 분 뒤에 떠나.
 
 121. WESLEY: Você, não. Não quero você aqui.
     웨슬리: 당신은 오지 마요. 여기 오는 거 싫어요.
 
 122. ANA CLARA: Ele quer ir, Wes. Ele quer te pedir desculpa. Deixa.
-    아나 클라라: 오고 싶어 해, 웨스. 너한테 사과하고 싶대. 그냥 오게 해.
+    아나 클라라: 오고 싶어 해요, 웨스. 오빠한테 사과하고 싶대요. 그냥 오게 해요.
 
 123. WESLEY: ...Vem. Mas não fala nada de porto pra dona Neide.
     웨슬리: …와요. 근데 네이지 아주머니한테 항구 얘긴 하지 마요.
@@ -424,13 +424,13 @@
     웨슬리: 치아구. 아침엔 당신들이 날 끄나풀 보듯 봤어요. 밤엔 내 형제가 죽었고요.
 
 137. TIAGO: Eu errei, Wes. Errei feio. Me desculpa.
-    치아구: 내가 잘못했어요, 웨스. 아주 크게. 미안해요.
+    치아구: 내가 잘못했어, 웨스. 아주 크게. 미안해.
 
 138. WESLEY: Desculpa fica pra depois. Eu volto. Não por você. Pelo Tico. E pelo seu Arlindo.
     웨슬리: 사과는 나중에 해요. 돌아갈게요. 당신 때문이 아니라. 치쿠 때문에. 그리고 아를린두 어르신 때문에.
 
 139. ANA CLARA: Você já sabe do seu Arlindo?
-    아나 클라라: 아를린두 어르신 일 벌써 알아?
+    아나 클라라: 아를린두 어르신 일 벌써 알아요?
 
 140. WESLEY: O Digo me mandou mensagem. Um sumiu ontem, outro morreu hoje. Coincidência não existe.
     웨슬리: 지구가 문자 보냈어. 한 사람은 어제 사라지고, 한 사람은 오늘 죽었어. 우연은 없어.
@@ -445,25 +445,25 @@
     아나 클라라: 새벽 한 시예요. 마지막 페리. 치아구, 산투스로 돌아갈까요?
 
 144. TIAGO: Passa antes no prédio do seu Arlindo. Só pra ver se ele voltou.
-    치아구: 먼저 아를린두 어르신 건물에 들러요. 돌아오셨는지만 보게요.
+    치아구: 먼저 아를린두 어르신 건물에 들르자. 돌아오셨는지만 보게.
 
 145. ANA CLARA: Tá tudo escuro. A dona Zulmira já dormiu.
     아나 클라라: 다 깜깜해요. 줄미라 아주머니도 주무시나 봐요.
 
 146. TIAGO: Clara, olha a porta. Tem uma coisa enfiada no vão.
-    치아구: 클라라, 문 봐요. 틈새에 뭐가 꽂혀 있어요.
+    치아구: 클라라, 문 봐. 틈새에 뭐가 꽂혀 있어.
 
 147. ANA CLARA: De tarde não tinha nada aí. Eu fotografei essa porta.
-    아나 클라라: 낮에는 아무것도 없었어요. 내가 이 문 사진 찍었다고요.
+    아나 클라라: 낮에는 아무것도 없었어요. 제가 이 문 사진 찍었다고요.
 
 148. TIAGO: É uma pena de pássaro. Preta, comprida.
-    치아구: 새 깃털이에요. 검고, 길어요.
+    치아구: 새 깃털이야. 검고, 길어.
 
 149. ANA CLARA: Pena de quê? De urubu?
     아나 클라라: 무슨 깃털이요? 대머리독수리?
 
 150. TIAGO: Não sei. Mas alguém deixou aqui pra mim. Uma pena preta... de corvo.
-    치아구: 모르겠어요. 하지만 누군가 날 위해 여기 두고 갔어요. 검은 깃털… 까마귀 깃털.
+    치아구: 모르겠어. 하지만 누군가 날 위해 여기 두고 갔어. 검은 깃털… 까마귀 깃털.
 
 ---
 

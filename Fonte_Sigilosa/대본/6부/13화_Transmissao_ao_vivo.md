@@ -40,7 +40,7 @@
     치아구: 거기서 나와, 아나. 지금. 일정표 전체만으로도 충분해.
 
 009. ANA CLARA: Metade é boato, Tiago. Inteiro é prova. Foi você que me ensinou.
-    아나 클라라: 절반은 소문이에요, 치아구. 전부여야 증거죠. 그거 가르쳐 준 게 당신이에요.
+    아나 클라라: 절반은 소문이에요, 치아구. 전부여야 증거죠. 그거 가르쳐 준 게 치아구잖아요.
 
 010. DIGO: Ela tem razão. Sem o arquivo de projeto, eles vão dizer que a gente montou.
     지구: 아나 말이 맞아요. 프로젝트 파일 없으면 저쪽은 우리가 조작했다고 할 거예요.
@@ -49,7 +49,7 @@
     치아구: 그럼 기다리지 말자. 자정에 지운다면, 우린 그 전에 공개한다.
 
 012. BEATRIZ: Publica o quê, Tiago? A matéria ainda tá na minha revisão.
-    베아트리스: 뭘 공개해요, 치아구? 기사는 아직 내 검토 중이에요.
+    베아트리스: 뭘 공개해요, 치아구? 기사는 아직 제 검토 중이에요.
 
 013. TIAGO: Ao vivo, doutora. Hoje, às nove. Antes de apagarem tudo.
     치아구: 생방송으로요, 변호사님. 오늘 아홉 시. 저쪽이 다 지우기 전에.
@@ -61,7 +61,7 @@
     치아구: 그럼 변호사님이 카메라 옆에 계세요. 필요하면 끊어 주시고요.
 
 016. BEATRIZ: Isso é publicável? Hoje quem responde é você.
-    베아트리스: 이거 공개 가능한가요? 오늘은 당신이 대답해 봐요.
+    베아트리스: 이거 공개 가능한가요? 오늘은 치아구가 대답해 봐요.
 
 017. TIAGO: Holerites da Sentinela, mensagens internas, o vídeo da Lívia. É publicável.
     치아구: 센티넬라 급여 명세서, 사내 메시지, 리비아 영상. 공개 가능합니다.
@@ -196,7 +196,7 @@
     치아구: 그럼 그 마지막 말을 방송에 내보내죠. 한 글자도 안 빼고.
 
 061. ANA CLARA: Digo, tô no porão. O Bruno subiu pra uma reunião com o Caio.
-    아나 클라라: 지구, 나 지하예요. 브루누는 카이우랑 회의하러 올라갔어요.
+    아나 클라라: 지구, 저 지하예요. 브루누는 카이우랑 회의하러 올라갔어요.
 
 062. DIGO: Te ouço baixinho. Tá com o celular da costura?
     지구: 소리가 작게 들려요. 끈에 꿰맨 휴대폰 갖고 있어요?
@@ -214,13 +214,13 @@
     지구: 그게 금이에요. 일정표는 이미 있어요. 없던 건 조작의 증거였죠.
 
 067. ANA CLARA: Mandando. A barrinha tá em três por cento. Mó devagar, mano.
-    아나 클라라: 보내는 중. 진행 막대 3퍼센트. 완전 느려, 진짜.
+    아나 클라라: 보내는 중이에요. 진행 막대 3퍼센트. 완전 느려요, 진짜.
 
 068. DIGO: É o tamanho. São arquivos de projeto, com todas as camadas da montagem.
     지구: 용량 때문이에요. 프로젝트 파일이라 조작한 레이어가 전부 들어 있어요.
 
 069. ANA CLARA: E a outra metade da "Lume_espioes". Com a minha cara, a sua, a do Tiago.
-    아나 클라라: 그리고 「루미_첩자들」 나머지 절반. 내 얼굴, 당신 얼굴, 치아구 얼굴.
+    아나 클라라: 그리고 「루미_첩자들」 나머지 절반. 제 얼굴, 지구 얼굴, 치아구 얼굴.
 
 070. DIGO: Depois. Primeiro a da Lívia. Ela é a eleição. A gente é só a gente.
     지구: 그건 나중에. 리비아 거 먼저요. 그쪽은 선거고. 우린 그냥 우리니까.
@@ -229,7 +229,7 @@
     치아구: 지구, 2분 남았어. 아나는 어때?
 
 072. DIGO: Doze por cento. E o Caio respondeu. Tá no seu e-mail.
-    지구: 12퍼센트. 그리고 카이우가 답했어요. 당신 이메일에요.
+    지구: 12퍼센트. 그리고 카이우가 답했어요. 치아구 이메일에요.
 
 073. TIAGO: Lê.
     치아구: 읽어.
@@ -241,7 +241,7 @@
     치아구: 「그냥 마케팅」이라. 완벽해. 웨슬리, 조명.
 
 076. WESLEY: Luz da Copa ligada. Tô gravando também, pro arquivo. Três, dois...
-    웨슬리: 월드컵 조명 켰어. 기록용으로 따로 녹화도 해. 셋, 둘…
+    웨슬리: 월드컵 조명 켰어요. 기록용으로 따로 녹화도 해요. 셋, 둘…
 
 077. TIAGO: Boa noite. Eu sou o Tiago Moreira. O homem do vídeo que vocês viram.
     치아구: 안녕하세요. 치아구 모레이라입니다. 여러분이 본 그 영상 속 남자입니다.
@@ -373,7 +373,7 @@
     웨슬리: 아나, 하역장이야, 시동 걸어 놨어. 비상구. 40초.
 
 120. ANA CLARA: A porta emperrou! Peraí... Foi! Tô na rampa!
-    아나 클라라: 문이 걸렸어! 잠깐… 열렸다! 경사로야!
+    아나 클라라: 문이 걸렸어요! 잠깐… 열렸다! 경사로예요!
 
 121. WESLEY: Capacete. Sobe. Segura em mim e não olha pra trás.
     웨슬리: 헬멧. 타. 나 꽉 잡고 뒤돌아보지 마.
@@ -382,10 +382,10 @@
     치아구: 웨슬리? 말 좀 해. 아나 너랑 있어?
 
 123. WESLEY: Tá na garupa. Rindo. Ela tá rindo, Tiago.
-    웨슬리: 뒤에 탔어. 웃고 있어. 웃고 있다고, 치아구.
+    웨슬리: 뒤에 탔어요. 웃고 있어요. 웃고 있다니까요, 치아구.
 
 124. ANA CLARA: Rindo e tremendo, mano. Uma coisa não exclui a outra.
-    아나 클라라: 웃으면서 떨고 있어, 진짜. 둘이 같이 될 수 있거든.
+    아나 클라라: 웃으면서 떨고 있어요, 진짜. 둘이 같이 될 수 있거든요.
 
 125. TIAGO: Os arquivos estão salvos. Fora daquele prédio. Em três lugares diferentes.
     치아구: 파일은 안전합니다. 그 건물 밖에. 세 군데 서로 다른 곳에.

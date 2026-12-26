@@ -103,7 +103,7 @@
     아나 클라라: 강제 노동 기사 때문에요. 아무도 의심 안 했어요.
 
 030. TIAGO: E a matéria saiu?
-    치아구: 그 기사 나왔어요?
+    치아구: 그 기사 나왔어?
 
 031. ANA CLARA: Saiu. Três fábricas fechadas. Eu era atriz, lembra? Sei virar outra pessoa.
     아나 클라라: 나왔죠. 공장 세 곳이 문 닫았어요. 저 배우였잖아요. 딴 사람 되는 건 자신 있어요.
@@ -151,7 +151,7 @@
     웨슬리: 아니요, 엘레나. 나오는 법을 알아야 한다고 했지, 들어가지 말란 말은 안 했어요.
 
 046. ANA CLARA: Valeu, mano.
-    아나 클라라: 고마워, 웨슬리.
+    아나 클라라: 고마워요, 웨슬리.
 
 047. DIGO: E outra coisa. Sem prova de dentro, os números ficam pela metade.
     지구: 그리고 하나 더요. 안쪽 증거 없으면 숫자는 반쪽짜리예요.
@@ -316,7 +316,7 @@
     아나 클라라: 가담 금지. 공익. 출구. 외웠어요.
 
 101. TIAGO: Agora o mais difícil. Quem é você lá dentro?
-    치아구: 이제 제일 어려운 거요. 거기서 당신은 누구예요?
+    치아구: 이제 제일 어려운 거. 거기서 넌 누구야?
 
 102. ANA CLARA: Não posso ser Ana Clara Vieira. Meu nome tá em matéria publicada.
     아나 클라라: 아나 클라라 비에이라일 순 없어요. 제 이름이 기사에 나와 있잖아요.
@@ -331,7 +331,7 @@
     웨슬리: 클라리시? 왜?
 
 106. ANA CLARA: Clarice parece Clara. Se alguém me chamar, eu viro a cabeça na hora.
-    아나 클라라: 클라리시가 클라라랑 비슷하잖아. 누가 부르면 바로 돌아볼 수 있어.
+    아나 클라라: 클라리시가 클라라랑 비슷하잖아요. 누가 부르면 바로 돌아볼 수 있어요.
 
 107. BEATRIZ: Esperto. E Souza tem em todo lugar. Ninguém vai procurar.
     베아트리스: 영리하네요. 소우자는 어디에나 있으니 아무도 안 찾아볼 거고요.
@@ -349,7 +349,7 @@
     엘레나: 흠. 그건 부정 못 하겠네.
 
 112. TIAGO: E trabalho anterior? A NutriMais vai pedir referência.
-    치아구: 전 직장은요? NutriMais가 경력 확인할 거예요.
+    치아구: 전 직장은? NutriMais가 경력 확인할 거야.
 
 113. ZÉ: Licença! Desculpa, eu ouvi tudo de novo.
     제: 실례! 미안, 또 다 들었어.
@@ -382,7 +382,7 @@
     아나 클라라: 머리 묶고, 화장 안 하고, 안경 쓰고. 그리고 말투도 바꾸고.
 
 123. TIAGO: Outro jeito de falar? Mostra.
-    치아구: 말투를 바꿔요? 보여 줘 봐요.
+    치아구: 말투를 바꿔? 보여 줘 봐.
 
 124. ANA CLARA: "Bom dia, moço. Eu vim pela vaga de auxiliar. Eu sou a Clarice."
     아나 클라라: "안녕하세요, 아저씨. 주방 보조 자리 때문에 왔어요. 클라리시예요."
@@ -406,37 +406,37 @@
     아나 클라라: 채용 메일로 보내요, 지구. 지금 바로.
 
 131. TIAGO: Oito da noite. Todo mundo foi embora, e você ainda tá aqui.
-    치아구: 밤 여덟 시예요. 다들 갔는데 아직 있네요.
+    치아구: 밤 여덟 시야. 다들 갔는데 아직 있네.
 
 132. ANA CLARA: Tô ensaiando a Clarice. Ela não fala "Deixa comigo". Ela fala "Tá bom, senhor".
     아나 클라라: 클라리시 연습 중이에요. 걔는 "맡겨요" 안 해요. "네, 알겠습니다" 하죠.
 
 133. TIAGO: Ana, posso ser sincero?
-    치아구: 아나, 솔직하게 말해도 돼요?
+    치아구: 아나, 솔직하게 말해도 돼?
 
 134. ANA CLARA: Sempre.
     아나 클라라: 언제나요.
 
 135. TIAGO: Se acontecer alguma coisa com você, quem paga a conta sou eu.
-    치아구: 당신한테 무슨 일 생기면, 그 대가는 내가 치러요.
+    치아구: 너한테 무슨 일 생기면, 그 대가는 내가 치러.
 
 136. ANA CLARA: Ninguém vai pagar nada. Eu tenho três regras e um motoboy.
     아나 클라라: 아무도 대가 안 치러요. 저한텐 규칙 세 개랑 모토보이 하나가 있어요.
 
 137. TIAGO: E a Helena?
-    치아구: 엘레나는요?
+    치아구: 엘레나는?
 
 138. ANA CLARA: A Helena disse sim. Do jeito dela, mas disse.
     아나 클라라: 엘레나는 좋다고 했어요. 그분 방식대로지만, 했어요.
 
 139. TIAGO: E se a NutriMais nunca ligar?
-    치아구: NutriMais가 끝내 전화 안 하면요?
+    치아구: NutriMais가 끝내 전화 안 하면?
 
 140. ANA CLARA: Liga, sim. Vaga de cinco da manhã ninguém quer.
     아나 클라라: 해요. 새벽 다섯 시 자리는 아무도 원하지 않으니까.
 
 141. TIAGO: Esse é o celular da Clarice tocando?
-    치아구: 지금 울리는 거 클라리시 폰이에요?
+    치아구: 지금 울리는 거 클라리시 폰이야?
 
 142. ANA CLARA: É. Número desconhecido. Shh. Agora eu sou ela.
     아나 클라라: 네. 모르는 번호. 쉿. 지금부터 저는 클라리시예요.

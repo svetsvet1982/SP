@@ -52,7 +52,7 @@
     웨슬리: 안녕, 쥴리아. 너네 아빠 오토바이에서 세 번은 떨어질 뻔했어.
 
 013. JÚLIA: Oi, Wesley. Pai, olha pra mim. Jura que é mentira.
-    쥴리아: 안녕, 웨슬리. 아빠, 나 봐. 거짓말이라고 맹세해.
+    쥴리아: 안녕하세요, 웨슬리. 아빠, 나 봐. 거짓말이라고 맹세해.
 
 014. TIAGO: Juro. Mas não acredita só porque eu tô jurando.
     치아구: 맹세해. 근데 아빠가 맹세한다고 그냥 믿지는 마.
@@ -388,7 +388,7 @@
     치아구: 기사들이랑 문장 하나만요. 형용사 없이. 「영상은 가짜입니다. 누가 제작했는지 취재 중입니다.」
 
 125. BEATRIZ: "Quem o produziu." Você escreve igual advogado quando tá com medo, Tiago.
-    베아트리스: 「누가 그것을 제작했는지」라. 당신은 겁날 때 변호사처럼 쓰네요, 치아구.
+    베아트리스: 「누가 그것을 제작했는지」라. 겁날 때는 변호사처럼 쓰네요, 치아구.
 
 126. TIAGO: Falando, eu diria "quem fez ele". No site, a gente capricha.
     치아구: 말로 하면 「누가 그거 만들었는지」겠죠. 사이트에선 격식 좀 차리는 거예요.

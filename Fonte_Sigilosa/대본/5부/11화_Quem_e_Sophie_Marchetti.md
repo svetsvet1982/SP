@@ -31,7 +31,7 @@
     지구: 좋은 소식이요. 루카스가 답했어요. 어제 산에서 돌아왔대요. 열 시에 전화한대요.
 
 006. ANA CLARA: Finalmente. Suíço de férias é mais difícil de achar que o Corvo.
-    아나 클라라: 드디어. 휴가 간 스위스 사람은 코르부보다 찾기 어렵다니까.
+    아나 클라라: 드디어. 휴가 간 스위스 사람은 코르부보다 찾기 어렵다니까요.
 
 007. WESLEY: Sem sinal no alto da montanha. Igual a gente na quebrada.
     웨슬리: 산꼭대기엔 신호가 없잖아. 우리 동네랑 똑같지.
@@ -67,7 +67,7 @@
     지구: 국제 컨소시엄 기자. 광업과 금융범죄 전문.
 
 018. WESLEY: E muito simpática. Ela lembra o nome de todo mundo. Até do porteiro.
-    웨슬리: 그리고 엄청 친절하지. 모든 사람 이름을 기억해. 경비 아저씨 이름까지.
+    웨슬리: 그리고 엄청 친절하죠. 모든 사람 이름을 기억해요. 경비 아저씨 이름까지.
 
 019. BEATRIZ: Gente simpática demais, no meu escritório, a gente chama de "parte contrária".
     베아트리스: 너무 친절한 사람을 우리 사무실에선 "상대방"이라고 불러요.
@@ -121,7 +121,7 @@
     루카스: 물론이죠. 지금 코디네이터한테 쓸게요. 답이 빨라요. 진짜 포르투갈 사람이에요.
 
 036. WESLEY: "De verdade." Ele falou isso sem querer.
-    웨슬리: "진짜." 저 사람 무심코 그 말 했네.
+    웨슬리: "진짜." 저 사람 무심코 그 말 했네요.
 
 037. TIAGO: Lukas, ela tem e-mail do consórcio. Cartão. Tudo.
     치아구: 루카스, 그 사람은 컨소시엄 이메일도 있어요. 명함도. 다요.
@@ -187,7 +187,7 @@
     루카스: 기자는 휴가가 없어요. 신호가 나쁠 뿐이죠. 내일 봬요.
 
 058. ANA CLARA: Gente. Ela dormiu aqui. Comeu pão de queijo com a gente. Riu das minhas piadas.
-    아나 클라라: 여러분. 그 여자 여기서 잤어요. 우리랑 빵지케이주 먹었고요. 내 농담에 웃었고요.
+    아나 클라라: 여러분. 그 여자 여기서 잤어요. 우리랑 빵지케이주 먹었고요. 제 농담에 웃었고요.
 
 059. WESLEY: Riu de todas. Isso devia ter sido o primeiro sinal.
     웨슬리: 전부 다 웃었지. 그게 첫 번째 신호였어야 했는데.
@@ -217,7 +217,7 @@
     지구: 그리고 그 사이트들요? 네 개가 같은 달에 만들어졌어요. 같은 서버에서요.
 
 068. ANA CLARA: Criaram até os jornais onde ela trabalhava. Isso é cenografia.
-    아나 클라라: 그 여자가 일했다는 매체까지 만들었네. 이건 무대 세트예요.
+    아나 클라라: 그 여자가 일했다는 매체까지 만들었네요. 이건 무대 세트예요.
 
 069. WESLEY: E a foto? A do perfil, com o rio atrás?
     웨슬리: 사진은? 프로필에 있는 거, 뒤에 강 있는 거.

@@ -117,8 +117,8 @@
 034. LORENA: Ela foi até a janela. Disse que tinha um homem na esquina. Parado.
     로레나: 창가로 갔어요. 모퉁이에 남자가 있다고 했어요. 가만히 서 있는.
 
-035. LORENA: Disse que já tinha visto ele de manhã. No metrô. Com a mesma jaqueta.
-    로레나: 아침에 이미 본 사람이래요. 지하철에서요. 같은 재킷 입고.
+035. LORENA: Disse que já tinha visto ele de manhã. Na esquina da escola. Com a mesma jaqueta.
+    로레나: 아침에 이미 본 사람이래요. 학교 앞 모퉁이에서요. 같은 재킷 입고.
 
 036. RENATA: Meu Deus. Lorena, ele falou com ela? Chegou perto?
     헤나타: 세상에. 로레나, 그 남자가 쥴리아한테 말 걸었어? 가까이 왔어?
@@ -187,7 +187,7 @@
     엘레나: 메시지야. 내 서랍처럼. 걔 보라고. 그리고 너 보라고.
 
 058. TIAGO: A sua gaveta era uma gaveta, Helena. Isso é a minha filha!
-    치아구: 당신 서랍은 서랍이었죠, 엘레나. 이건 내 딸이라고요!
+    치아구: 선배 서랍은 서랍이었죠, 엘레나. 이건 내 딸이라고요!
 
 059. HELENA: Eu sei, Tiago. Por isso eu tô falando baixo. Alguém aqui precisa.
     엘레나: 알아, 치아구. 그래서 내가 조용히 말하는 거야. 누군가는 그래야 하니까.

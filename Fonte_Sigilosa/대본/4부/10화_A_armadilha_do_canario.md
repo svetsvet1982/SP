@@ -91,7 +91,7 @@
     치아구: 촬영 날짜요. "수요일 밤에 웨슬리가 세우 아주우 격납고를 찍는다."
 
 026. HELENA: Em Barueri. Se a Céu Azul trancar o hangar na quarta, foi a Ana.
-    엘레나: 바후에리에서. 수요일에 세우 아주우이 격납고를 걸어 잠그면, 아나야.
+    엘레나: 바후에리에서. 수요일에 세우 아주우가 격납고를 걸어 잠그면, 아나야.
 
 027. TIAGO: E quem fica olhando o hangar? Eu não posso pedir pro Wesley.
     치아구: 그럼 격납고는 누가 지켜봐요? 웨슬리한테 부탁할 순 없잖아요.
@@ -220,7 +220,7 @@
     치아구: 수요일 밤에 웨슬리가 세우 아주우 격납고를 찍으러 가. 바후에리에서.
 
 069. ANA CLARA: Ué. E por que você tá me contando isso? Eu não vou junto.
-    아나 클라라: 응? 근데 그걸 왜 저한테 말해요? 전 같이 안 가는데.
+    아나 클라라: 네? 근데 그걸 왜 저한테 말해요? 전 같이 안 가는데.
 
 070. TIAGO: Pra você ficar com o celular ligado. Caso ele precise de ajuda.
     치아구: 휴대폰 켜 두라고. 걔가 도움이 필요할 수도 있으니까.
@@ -235,19 +235,19 @@
     베아트리스: 아침 아홉 시에 문을 닫아요, 엘레나? 누가 우리 고소했어요?
 
 074. HELENA: Ainda não. Segunda-feira a gente protocola uma denúncia no Banco Central.
-    엘레나: 아직은. 월요일에 중앙은행에 진정서를 접수할 거야.
+    엘레나: 아직은요. 월요일에 중앙은행에 진정서를 접수할 거예요.
 
 075. BEATRIZ: Segunda? Com quais documentos? Eu não vi nada pronto.
     베아트리스: 월요일이요? 무슨 서류로요? 준비된 걸 하나도 못 봤는데요.
 
 076. HELENA: Você vê no fim de semana. Se alguém perguntar, você não sabe de nada.
-    엘레나: 주말에 보게 될 거야. 누가 물으면, 넌 아무것도 몰라.
+    엘레나: 주말에 보게 될 거예요. 누가 물으면, 베아트리스는 아무것도 몰라요.
 
 077. BEATRIZ: Eu nunca sei de nada antes de ler. Mas por que você tá sussurrando?
     베아트리스: 전 읽기 전엔 원래 아무것도 몰라요. 근데 왜 속삭여요?
 
 078. HELENA: Mania de correspondente. Em Beirute a gente sussurrava até no banheiro.
-    엘레나: 특파원 버릇이야. 베이루트에선 화장실에서도 속삭였거든.
+    엘레나: 특파원 버릇이에요. 베이루트에선 화장실에서도 속삭였거든요.
 
 079. BEATRIZ: Aqui é a Bela Vista, Helena. O único perigo é o pastel do Zé.
     베아트리스: 여긴 벨라비스타예요, 엘레나. 유일한 위험은 제 아저씨 파스텔이고요.
@@ -343,7 +343,7 @@
     아나 클라라: 어제 웨슬리한테 전화했어요. 사진 어떻게 됐나 해서. 격납고 얘기는 금시초문이래요.
 
 110. WESLEY: Mas eu sabia de uma tal de Priscila. Que ela nunca ouviu falar.
-    웨슬리: 근데 난 프리실라라는 사람을 알고 있었지. 얘는 들어 본 적도 없는.
+    웨슬리: 근데 전 프리실라라는 사람을 알고 있었죠. 얘는 들어 본 적도 없는.
 
 111. ANA CLARA: Cada um com uma historinha diferente. Eu fiz teatro, Tiago. Eu conheço roteiro.
     아나 클라라: 사람마다 다른 이야기를 하나씩. 저 연극했어요, 치아구. 대본은 알아본다고요.
@@ -364,7 +364,7 @@
     엘레나: 누군가 넘기고 있다고는 생각해. 누군지는 몰라. 그래서 더는 아무것도 짐작 안 해.
 
 117. WESLEY: De novo, mano. Em Santos você me olhou com essa mesma cara.
-    웨슬리: 또네, 형. 산투스에서도 나를 딱 그 얼굴로 봤잖아요.
+    웨슬리: 또네요, 형. 산투스에서도 저를 딱 그 얼굴로 봤잖아요.
 
 118. TIAGO: Eu lembro. E pedi desculpa. Desta vez ninguém tá acusando você.
     치아구: 기억해. 사과도 했고. 이번엔 아무도 널 탓하는 게 아니야.
@@ -385,13 +385,13 @@
     베아트리스: 들어가도 돼요? 계단에서 고함이 들려서요. 월요일 일이랑 관련 있어요?
 
 124. HELENA: Tem, Beatriz. Não existe denúncia nenhuma no Banco Central.
-    엘레나: 있어, 베아트리스. 중앙은행 진정서 같은 건 없어.
+    엘레나: 있어요, 베아트리스. 중앙은행 진정서 같은 건 없어요.
 
 125. BEATRIZ: Eu imaginei. Você nunca sussurra comigo. Juridicamente, é limpo. Humanamente, é feio.
     베아트리스: 그럴 줄 알았어요. 저한테 속삭인 적이 없잖아요. 법적으론 깨끗해요. 인간적으론 보기 흉하고요.
 
 126. HELENA: É feio. Mais feio é ter alguém contando a nossa vida pro Quintela.
-    엘레나: 흉하지. 더 흉한 건 누군가 우리 사정을 킨텔라한테 다 일러바치는 거고.
+    엘레나: 흉하죠. 더 흉한 건 누군가 우리 사정을 킨텔라한테 다 일러바치는 거고요.
 
 127. WESLEY: E se o canário cantar? Quando vocês descobrirem quem é, vão fazer o quê?
     웨슬리: 그럼 카나리아가 울면요? 누군지 알게 되면, 어떻게 할 건데요?

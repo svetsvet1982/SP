@@ -16,7 +16,7 @@
 ## 대본
 
 001. WESLEY: Cruzeiro Velho. Nove e cinco. A feira já fechou. Rua vazia.
-    웨슬리: 크루제이루 벨류. 9시 5분. 장터는 벌써 닫았어. 거리도 텅 비었고.
+    웨슬리: 크루제이루 벨류. 9시 5분. 장터는 벌써 닫았어요. 거리도 텅 비었고요.
 
 002. TIAGO: Ela mandou "chuva" às oito e meia. A palavra de emergência.
     치아구: 여덟 시 반에 「chuva」를 보냈어. 비상 암호어.
@@ -70,7 +70,7 @@
     마르쿠스: 알아보겠다고. 한 시간 벌었어, 어쩌면 그보다 덜. 거기서 나와.
 
 019. WESLEY: Nossos celulares tão desligados e sem chip desde a tarde. Ele achou pela mãe.
-    웨슬리: 우리 폰은 오후부터 꺼 놨고 칩도 뺐어. 어머니 쪽으로 찾은 거야.
+    웨슬리: 우리 폰은 오후부터 꺼 놨고 칩도 뺐어요. 어머니 쪽으로 찾은 거예요.
 
 020. ISABELA: Pra onde a gente vai? Não existe lugar seguro pra mim nesta cidade.
     이자벨라: 우리 어디로 가요? 이 도시에 저한테 안전한 곳은 없어요.
@@ -196,7 +196,7 @@
     이자벨라: 40분. 다른 사람이 되기까지.
 
 061. WESLEY: Carro no fundo da casa paroquial. Isabela, banco de trás, deitada. Tiago, do meu lado.
-    웨슬리: 차는 사제관 뒤에 있어요. 이자벨라는 뒷좌석에 누워요. 치아구는 내 옆.
+    웨슬리: 차는 사제관 뒤에 있어요. 이자벨라는 뒷좌석에 누워요. 치아구는 제 옆이에요.
 
 062. ISABELA: Deitada? Como nos filmes?
     이자벨라: 누워요? 영화처럼요?
@@ -211,7 +211,7 @@
     이자벨라: 가방에 있어요. 약속한 여러분 몫의 사본도요. 받아요.
 
 066. WESLEY: Saindo do Cruzeiro. Nove e quarenta e oito.
-    웨슬리: 크루제이루 빠져나간다. 9시 48분.
+    웨슬리: 크루제이루 빠져나가요. 9시 48분.
 
 067. TIAGO: Digo, saímos. Alguma coisa aí?
     치아구: 지구, 출발했어. 거기 뭐 있어?
@@ -271,7 +271,7 @@
     치아구: 모퉁이에 있던 그 차 확실해?
 
 086. WESLEY: Placa de São Paulo. Eu conheço essa placa. Anotei uma vez.
-    웨슬리: 상파울루 번호판. 이 번호판 알아. 한 번 적어 둔 적 있어.
+    웨슬리: 상파울루 번호판. 이 번호판 알아요. 한 번 적어 둔 적 있어요.
 
 087. TIAGO: De onde?
     치아구: 어디서?
@@ -289,7 +289,7 @@
     치아구: 어떻게?
 
 092. WESLEY: Se eu fosse pelo Eixo Monumental, ele me fecharia no primeiro semáforo. Vou pro norte.
-    웨슬리: 축로로 가면 첫 신호등에서 막힐 거야. 북쪽으로 간다.
+    웨슬리: 축로로 가면 첫 신호등에서 막힐 거예요. 북쪽으로 가요.
 
 093. ISABELA: Norte? A Procuradoria fica pro outro lado!
     이자벨라: 북쪽이요? 검찰청은 반대쪽이잖아요!
@@ -301,19 +301,19 @@
     치아구: 가속했어. 범퍼에 바짝 붙었어.
 
 096. WESLEY: Deixa colar. Agora, a tesourinha. Ninguém entra numa tesourinha a oitenta.
-    웨슬리: 붙으라 그래. 이제 테조리냐. 테조리냐에 80으로 들어가는 사람은 없어.
+    웨슬리: 붙으라 그래요. 이제 테조리냐. 테조리냐에 80으로 들어가는 사람은 없어요.
 
 097. ISABELA: Você tá a oitenta!
     이자벨라: 지금 80이잖아요!
 
 098. WESLEY: Tava. Agora tô no Eixão. Olha pra trás, Tiago.
-    웨슬리: 아까는요. 지금은 이샹이에요. 뒤 봐, 치아구.
+    웨슬리: 아까는요. 지금은 이샹이에요. 뒤 봐요, 치아구.
 
 099. TIAGO: Ele errou a saída. Passou reto pelo Eixinho.
     치아구: 출구를 놓쳤어. 이시뉴로 그냥 직진했어.
 
 100. WESLEY: Errou não. Vai voltar. Em Brasília, tudo volta pro mesmo lugar.
-    웨슬리: 놓친 거 아니야. 돌아올 거야. 브라질리아에선 다 같은 자리로 돌아오거든.
+    웨슬리: 놓친 거 아니에요. 돌아올 거예요. 브라질리아에선 다 같은 자리로 돌아오거든요.
 
 101. TIAGO: Digo, Eixão descendo pro sul. Avisa a Renata: dez minutos.
     치아구: 지구, 이샹 타고 남쪽으로 내려가는 중. 헤나타한테 알려, 10분.
@@ -340,7 +340,7 @@
     치아구: 머리 위가 버스터미널이야. 10시 15분. 도시가 텅 비었어.
 
 109. WESLEY: Vazia demais. Faróis no retrovisor. O sedã voltou pelo Eixinho.
-    웨슬리: 너무 비었지. 백미러에 헤드라이트. 세단이 이시뉴로 돌아왔어.
+    웨슬리: 너무 비었죠. 백미러에 헤드라이트. 세단이 이시뉴로 돌아왔어요.
 
 110. ISABELA: Como ele sabe? Ninguém aqui tá com telefone ligado!
     이자벨라: 어떻게 알아요? 여기 아무도 폰 안 켰는데!
@@ -349,13 +349,13 @@
     웨슬리: 몰라요. 찍는 거예요. 이샹은 직선이니까. 기다리기만 하면 되죠.
 
 112. WESLEY: Segura. Próxima tesourinha. Agora sim, a gente some.
-    웨슬리: 꽉 잡아요. 다음 테조리냐. 이번엔 진짜 사라진다.
+    웨슬리: 꽉 잡아요. 다음 테조리냐. 이번엔 진짜 사라져요.
 
 113. TIAGO: Ele não entrou. Passou direto. Wesley, ele passou direto!
     치아구: 안 들어왔어. 그냥 지나갔어. 웨슬리, 지나갔다고!
 
 114. WESLEY: Na tesourinha você vira três vezes pra direita pra ir pra esquerda. Ele esqueceu.
-    웨슬리: 테조리냐에선 왼쪽으로 가려면 오른쪽으로 세 번 꺾어. 그걸 잊었네.
+    웨슬리: 테조리냐에선 왼쪽으로 가려면 오른쪽으로 세 번 꺾어요. 그걸 잊었네요.
 
 115. WESLEY: SAF Sul. Garagem lateral. Chegamos. Dez e vinte e dois.
     웨슬리: SAF 술. 옆 주차장. 도착. 10시 22분.
@@ -373,7 +373,7 @@
     치아구: 웨슬리, 깨끗한 폰. 베아트리스한테 걸어.
 
 120. WESLEY: Morreu. Bateria. Comprado hoje, carregado nunca.
-    웨슬리: 죽었어. 배터리. 오늘 사서 한 번도 충전 안 했거든.
+    웨슬리: 죽었어요. 배터리. 오늘 사서 한 번도 충전 안 했거든요.
 
 121. TIAGO: Então só sobra o meu.
     치아구: 그럼 내 것밖에 안 남았네.
@@ -385,7 +385,7 @@
     치아구: 내 걸 켜면 파롤이 몇 초 만에 날 찾아.
 
 124. WESLEY: Se você não ligar, aquele farol alto acha a gente antes.
-    웨슬리: 안 켜면 저 상향등이 먼저 우릴 찾을걸.
+    웨슬리: 안 켜면 저 상향등이 먼저 우릴 찾을걸요.
 
 125. TIAGO: Ligando. Renata, sou eu. Garagem lateral. Agora.
     치아구: 켠다. 헤나타, 나야. 옆 주차장. 지금.

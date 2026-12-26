@@ -31,13 +31,13 @@
     웨슬리: 아무도 너 안 봐. 여기선 다들 휴대폰만 봐.
 
 006. ANA CLARA: Digo, é a Ana. Tô no viva-voz com o Wesley. Lembra: você é o Rafael.
-    아나 클라라: 지구, 아나예요. 웨슬리랑 스피커폰이에요. 기억해요, 당신은 하파에우이에요.
+    아나 클라라: 지구, 아나예요. 웨슬리랑 스피커폰이에요. 기억해요, 지구는 하파에우예요.
 
 007. ANA CLARA: O Rafael não tem medo. O Rafael tem pressa.
-    아나 클라라: 하파에우은 겁 안 내요. 하파에우은 바빠요.
+    아나 클라라: 하파에우는 겁 안 내요. 하파에우는 바빠요.
 
 008. DIGO: O Rafael tem pressa. O Rafael corre no Ibirapuera. O Rafael quer bônus.
-    지구: 하파에우은 바쁘다. 하파에우은 이비라푸에라를 뛴다. 하파에우은 보너스를 원한다.
+    지구: 하파에우는 바쁘다. 하파에우는 이비라푸에라를 뛴다. 하파에우는 보너스를 원한다.
 
 009. WESLEY: E se der ruim?
     웨슬리: 일 꼬이면?
@@ -199,7 +199,7 @@
     카밀라: 다나카? 난 카밀라. 프레드가 층 구경시켜 주래.
 
 062. DIGO: Prazer, Camila. Hoje é quarta, meu primeiro dia. Pode me chamar de Rafael.
-    지구: 반가워요, 카밀라. 오늘 수요일, 첫날이에요. 하파에우이라고 불러도 돼요.
+    지구: 반가워요, 카밀라. 오늘 수요일, 첫날이에요. 하파에우라고 불러도 돼요.
 
 063. CAMILA: Aqui ninguém usa primeiro nome. Você vai ser Tanaka pra sempre.
     카밀라: 여기선 아무도 이름 안 불러. 넌 영원히 다나카야.
@@ -316,7 +316,7 @@
     지구: 스코프. 죄송해요. 금요일까지요.
 
 101. ANA CLARA: Nove da noite e ainda de colete? O Rafael pegou gosto!
-    아나 클라라: 밤 아홉 시인데 아직 조끼예요? 하파에우이 맛 들였네!
+    아나 클라라: 밤 아홉 시인데 아직 조끼예요? 하파에우가 맛 들였네요!
 
 102. DIGO: Esqueci que tava usando. Ele gruda na pele.
     지구: 입고 있는 것도 잊었어요. 피부에 달라붙어요.

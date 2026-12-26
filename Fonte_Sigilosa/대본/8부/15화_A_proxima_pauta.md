@@ -40,7 +40,7 @@
     지구: 스물세 번. 내가 셌어요. 스프레드시트에 있어요.
 
 009. ANA CLARA: Claro que tá. O Digo tem planilha até de tombo.
-    아나 클라라: 당연히 있겠지. 지구는 넘어진 것까지 스프레드시트로 관리해.
+    아나 클라라: 당연히 있겠죠. 지구는 넘어진 것까지 스프레드시트로 관리해요.
 
 010. DIGO: Chefe de dados agora, Ana. Respeita o cargo.
     지구: 이제 데이터팀장이에요, 아나. 직함 좀 존중해 줘요.
@@ -115,7 +115,7 @@
     지구: 마르쿠스한테 이메일 왔어요. 전체 앞으로. 읽을까요?
 
 034. TIAGO: Lê.
-    치아구: 읽어요.
+    치아구: 읽어.
 
 035. DIGO: "Fisioterapia indo bem. Já ando de muleta. Aqui em Brasília, alguém finalmente disse não."
     지구: 「재활 잘되고 있음. 이제 목발 짚고 걸어. 여기 브라질리아에서 드디어 누군가 '아니요'라고 했다.」
@@ -199,7 +199,7 @@
     제: 상자는 그만! 다들 내려와. 오늘 파티는 바에서 한다.
 
 062. WESLEY: Vou na frente. Cuidado com o terceiro degrau, gente. Pela última vez.
-    웨슬리: 내가 먼저 갈게. 세 번째 계단 조심해요, 여러분. 이게 마지막이야.
+    웨슬리: 내가 먼저 갈게요. 세 번째 계단 조심해요, 여러분. 이게 마지막이에요.
 
 063. DIGO: Pela última vez. Vou chorar por causa de um degrau. Que vergonha.
     지구: 마지막이라니. 계단 하나 때문에 울겠네. 창피하게.
@@ -376,10 +376,10 @@
     제: 난 파스텔 튀기고 있었거든. 돌아보니까 바닥에 있더라고. 똑같이.
 
 121. WESLEY: Ninguém toca. Deixa eu fotografar antes. Frente, verso.
-    웨슬리: 아무도 손대지 마. 내가 먼저 찍을게. 앞면, 뒷면.
+    웨슬리: 아무도 손대지 마요. 내가 먼저 찍을게요. 앞면, 뒷면.
 
 122. WESLEY: Sem carimbo. Veio na mão. Em letra de forma: "Agência Lume."
-    웨슬리: 소인 없음. 직접 가져온 거야. 또박또박 정자로, 「루미 에이전시」.
+    웨슬리: 소인 없음. 직접 가져온 거예요. 또박또박 정자로, 「루미 에이전시」.
 
 123. DIGO: Só "Agência Lume". Desta vez não tem o nome do Tiago.
     지구: 「루미 에이전시」만. 이번엔 치아구 이름이 없어요.
@@ -409,7 +409,7 @@
     치아구: 영수증. 계약서. 지도 한 장. 그리고 구석에 처음 보는 코드.
 
 132. DIGO: Deixa eu ver. Não é da Ferraz. Não é de ninguém que a gente conhece.
-    지구: 나 좀 봐요. 페하스 코드가 아니에요. 우리가 아는 누구 것도 아니고요.
+    지구: 어디 좀 봐요. 페하스 코드가 아니에요. 우리가 아는 누구 것도 아니고요.
 
 133. ANA CLARA: Uma rede nova?
     아나 클라라: 새 네트워크?

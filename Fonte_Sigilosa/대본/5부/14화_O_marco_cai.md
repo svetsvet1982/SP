@@ -43,7 +43,7 @@
     루카스: 여기 있어요. 6시 정각에 내요, 거기랑 여기서 동시에. 당신 제목으로요.
 
 010. WESLEY: Seis horas. Vai, Tiago. Lê a manchete.
-    웨슬리: 여섯 시. 가자, 치아구. 헤드라인 읽어.
+    웨슬리: 여섯 시. 가요, 치아구. 헤드라인 읽어요.
 
 011. TIAGO: "Parecer técnico foi alterado de madrugada; autora do texto original foi presa como espiã."
     치아구: 「기술 의견서, 새벽에 수정돼… 원본 작성자는 간첩으로 체포」
@@ -67,7 +67,7 @@
     치아구: 아니면 마르쿠스. 어제 일곱 시부터 의회에 있잖아요.
 
 018. WESLEY: Olha aí. Tocou. Marcos.
-    웨슬리: 봐. 울린다. 마르쿠스.
+    웨슬리: 봐요. 울려요. 마르쿠스.
 
 019. TIAGO: Fala, Marcos. Já leram aí?
     치아구: 말해요, 마르쿠스. 거기도 읽었어요?
@@ -139,7 +139,7 @@
     지구: 빨간색은 지정되지 않은 연방 공유지. 겹치는 부분 보세요.
 
 042. ANA CLARA: Mano... é quase tudo vermelho.
-    아나 클라라: 와… 거의 다 빨간색이네.
+    아나 클라라: 와… 거의 다 빨간색이네요.
 
 043. DIGO: Setenta e dois por cento. O cadastro foi feito por "proprietários" que não existem.
     지구: 72퍼센트요. 존재하지 않는 「소유주」들이 등록을 했어요.
@@ -187,7 +187,7 @@
     헨리크: 이 대화는… 저희 변호사들과 하시는 게 낫겠군요. 좋은 하루 되십시오.
 
 058. WESLEY: Desligou. Educado até pra fugir.
-    웨슬리: 끊었네. 도망갈 때도 예의 바르네.
+    웨슬리: 끊었네요. 도망갈 때도 예의 바르네요.
 
 059. BEATRIZ: Anota: resposta registrada às sete e dez. Direito de resposta cumprido.
     베아트리스: 적어 둬요. 7시 10분 답변 기록. 반론권 이행 완료.
@@ -199,7 +199,7 @@
     치아구: 열 시 반. 연방경찰 지방청. 교수님이 곧 나오실 거예요.
 
 062. WESLEY: Tem câmera de tudo que é canal. Os mesmos que chamaram ela de traidora.
-    웨슬리: 온갖 채널 카메라가 다 와 있네. 그 사람을 매국노라고 불렀던 바로 그 채널들.
+    웨슬리: 온갖 채널 카메라가 다 와 있네요. 그 사람을 매국노라고 불렀던 바로 그 채널들.
 
 063. MARINA: Tiago! Ela vai sair. O juiz revogou a prisão. A acusação foi retirada.
     마리나: 치아구! 엄마 나와요. 판사가 구속을 취소했어요. 혐의도 취하됐고요.
@@ -274,7 +274,7 @@
     지구: 셋은 게시물을 지웠어요. 나머진 아무 일 없었다는 듯 그대로예요.
 
 087. WESLEY: E já tão falando de outra coisa. De futebol, de novela.
-    웨슬리: 그리고 벌써 딴 얘기들 해. 축구, 드라마.
+    웨슬리: 그리고 벌써 딴 얘기들 해요. 축구, 드라마.
 
 088. DIGO: Doze foram criados na mesma semana. Com a mesma foto de pôr do sol.
     지구: 열둘이 같은 주에 만들어졌어요. 같은 노을 사진으로.
@@ -331,7 +331,7 @@
     엘레나: 대사의 건배사네. 리셉션에서 웃으면서 경고했지.
 
 106. WESLEY: Telefone de novo. Esse eu conheço. O do salão da embaixada.
-    웨슬리: 또 전화. 이건 알아. 대사관 리셉션장의 그 사람.
+    웨슬리: 또 전화. 이건 알아요. 대사관 리셉션장의 그 사람.
 
 107. ANDERS: Senhor Moreira. Anders Holm. Estou ligando de forma, digamos, não oficial.
     안데르스: 모레이라 씨. 안데르스 홀름입니다. 말하자면, 비공식적으로 전화드립니다.
@@ -388,7 +388,7 @@
     마르쿠스: 그 사람은 적이 필요해. 어제는 교수였고. 오늘은 너희야.
 
 125. TIAGO: Vocês, Marcos? Você também assina essa matéria.
-    치아구: 너희라뇨, 마르쿠스? 그 기사엔 당신 이름도 있어요.
+    치아구: 너희라뇨, 마르쿠스? 그 기사엔 마르쿠스 이름도 있어요.
 
 126. MARCOS: Força de expressão, Tiago. Força de expressão. Eu tô com vocês.
     마르쿠스: 말이 그렇다는 거지, 치아구. 말이 그렇다는 거야. 난 너희 편이야.
@@ -424,7 +424,7 @@
     베아트리스: 그리고 「리스본 컨소시엄」은 어제 사이트를 내렸고요.
 
 137. ANA CLARA: Nem se despediu de mim. Que falta de educação.
-    아나 클라라: 나한텐 작별 인사도 안 하고. 예의도 없지.
+    아나 클라라: 저한텐 작별 인사도 안 하고. 예의도 없죠.
 
 138. HELENA: Ela se despediu do Tiago. Com um presente.
     엘레나: 치아구한텐 작별 인사 했지. 선물까지 주고.
@@ -457,7 +457,7 @@
     엘레나: 그럴 수도. 출처 둘이야, 치아구. 독에도.
 
 148. WESLEY: O Felipe tá em proteção de testemunha. Ele não ouve mais nada daqui.
-    웨슬리: 펠리피는 증인 보호 중이야. 여기 얘긴 더 이상 아무것도 못 들어.
+    웨슬리: 펠리피는 증인 보호 중이에요. 여기 얘긴 더 이상 아무것도 못 들어요.
 
 149. ANA CLARA: Pois é. Esse é o problema.
     아나 클라라: 그러니까요. 그게 문제예요.

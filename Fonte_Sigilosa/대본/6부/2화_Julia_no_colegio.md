@@ -118,7 +118,7 @@
     웨슬리: 내가 망보고 있어. 휴대폰 나타나면 헬멧으로 가려 줄게.
 
 035. JÚLIA: Para, Wesley. Não me faz rir agora. Eu tô brava.
-    쥴리아: 하지 마, 웨슬리. 지금 웃기지 마. 나 화났어.
+    쥴리아: 하지 마요, 웨슬리. 지금 웃기지 마요. 나 화났어요.
 
 036. TIAGO: Me mostra o grupo. Só se você quiser.
     치아구: 단톡방 보여 줘. 네가 원하면.
@@ -154,7 +154,7 @@
     웨슬리: 가끔은 다음 표적이 될까 봐 겁나서 웃기도 해.
 
 047. JÚLIA: Isso não é desculpa.
-    쥴리아: 그건 변명이 안 돼.
+    쥴리아: 그건 변명이 안 돼요.
 
 048. WESLEY: Não é. É só explicação.
     웨슬리: 안 되지. 그냥 설명일 뿐이야.
@@ -358,13 +358,13 @@
     치아구: 걔가 우리 둘보다 나은 탐정이라는 일이 생겼어. 말해, 주.
 
 115. JÚLIA: Oi, tio Digo. Quem mandou o vídeo pra minha sala foi o "Desperta Piratininga".
-    쥴리아: 안녕, 지구 삼촌. 우리 반에 영상 보낸 건 「데스페르타 피라치닝가」야.
+    쥴리아: 안녕하세요, 지구 삼촌. 우리 반에 영상 보낸 건 「데스페르타 피라치닝가」예요.
 
 116. DIGO: Tio, não. Peraí, tô abrindo... Conta criada há três anos. Pouco post. Picos estranhos.
     지구: 삼촌 아니라니까. 잠깐, 여는 중… 3년 전에 만든 계정. 게시물 적음. 이상하게 튀는 구간들.
 
 117. JÚLIA: Ano passado ele mandou uma montagem do meu pai pra minha amiga.
-    쥴리아: 작년에 걔가 우리 아빠 합성 사진을 내 친구한테 보냈어.
+    쥴리아: 작년에 걔가 우리 아빠 합성 사진을 제 친구한테 보냈어요.
 
 118. DIGO: Ano passado? Então ele tá de olho em vocês desde a merenda.
     지구: 작년에요? 그럼 급식 기사 때부터 두 사람을 지켜본 거네요.
@@ -376,7 +376,7 @@
     지구: 1분만요, 검사님… 쥴리아, 어제 이상한 계정 몇 개가 널 팔로우했어?
 
 121. JÚLIA: Vinte e três. Eu tenho o print de todos.
-    쥴리아: 스물세 개. 전부 캡처 있어.
+    쥴리아: 스물세 개요. 전부 캡처 있어요.
 
 122. DIGO: Dezoito deles seguem o Desperta Piratininga. E o Desperta Piratininga segue os dezoito.
     지구: 그중 열여덟 개가 「데스페르타 피라치닝가」를 팔로우해. 「데스페르타 피라치닝가」도 그 열여덟 개를 팔로우하고.

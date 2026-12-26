@@ -73,43 +73,43 @@
     웨슬리: 혼자서? 괜찮겠어, 아나?
 
 020. ANA CLARA: Não. Mas eu vou. Me ajuda com a caixa, mano.
-    아나 클라라: 아니. 그래도 할 거야. 상자 좀 같이 들어 줘.
+    아나 클라라: 아니요. 그래도 할 거예요. 상자 좀 같이 들어 줘요.
 
 021. ANA CLARA: Primeira gaveta. Canetas, post-its, um carregador. O meu carregador, aliás.
-    아나 클라라: 첫 번째 서랍. 펜, 포스트잇, 충전기. 내 충전기네, 그러고 보니.
+    아나 클라라: 첫 번째 서랍. 펜, 포스트잇, 충전기. 제 충전기네요, 그러고 보니.
 
 022. WESLEY: Ele pegou emprestado no primeiro mês. Nunca devolveu.
     웨슬리: 걔가 첫 달에 빌려 갔잖아. 안 돌려주고.
 
 023. ANA CLARA: Foi a única coisa que ele tirou de mim e eu sabia.
-    아나 클라라: 걔가 나한테서 가져간 것 중에 내가 알던 건 그거 하나였어.
+    아나 클라라: 걔가 저한테서 가져간 것 중에 제가 알던 건 그거 하나였어요.
 
 024. WESLEY: Pesado isso, mano.
     웨슬리: 그 말 무겁다.
 
 025. ANA CLARA: Tudo é pesado hoje. Olha. Um porta-retrato.
-    아나 클라라: 오늘은 다 무거워. 봐. 액자.
+    아나 클라라: 오늘은 다 무거워요. 봐요. 액자.
 
 026. WESLEY: A Pauta. De gravata-borboleta. No dia em que ele trouxe ela aqui.
     웨슬리: 파우타네. 나비넥타이 매고. 걔가 여기 처음 데려온 날.
 
 027. ANA CLARA: "Primeiro dia da Pauta na Lume." Ele escreveu atrás, olha.
-    아나 클라라: 「파우타의 루미 첫 출근.」 뒤에 적어 놨어, 봐.
+    아나 클라라: 「파우타의 루미 첫 출근.」 뒤에 적어 놨어요, 봐요.
 
 028. WESLEY: E você deu pão de queijo pra ela, escondida do Zé.
     웨슬리: 그리고 넌 제 몰래 빵지케이주를 줬지.
 
 029. ANA CLARA: Ela comeu dois. E vomitou na escada.
-    아나 클라라: 두 개나 먹었어. 그리고 계단에 토했지.
+    아나 클라라: 두 개나 먹었어요. 그리고 계단에 토했죠.
 
 030. WESLEY: E o Felipe limpou, rindo. Ninguém finge uma risada daquelas.
     웨슬리: 펠리피는 웃으면서 치웠고. 그런 웃음은 아무도 못 꾸며.
 
 031. ANA CLARA: Ator finge. Eu fingi risadas assim durante anos.
-    아나 클라라: 배우는 꾸며. 나도 몇 년 동안 그런 웃음 꾸몄어.
+    아나 클라라: 배우는 꾸며요. 저도 몇 년 동안 그런 웃음 꾸몄어요.
 
 032. ANA CLARA: É isso que me mata. Eu devia ter visto. Eu sei como se finge.
-    아나 클라라: 그게 날 미치게 해. 내가 알아챘어야 했어. 꾸미는 법을 아는 사람이잖아, 내가.
+    아나 클라라: 그게 절 미치게 해요. 제가 알아챘어야 했어요. 꾸미는 법을 아는 사람이잖아요, 제가.
 
 033. WESLEY: Ninguém viu, Ana. Nem a Helena. E a Helena vê tudo.
     웨슬리: 아무도 못 봤어, 아나. 엘레나도. 엘레나는 다 보는데도.
@@ -121,7 +121,7 @@
     웨슬리: 대학 학자금 대출. 그 8만 7천 헤알.
 
 036. ANA CLARA: E aqui tem uma lista. Com a letra dele. "Pra ser jornalista de verdade."
-    아나 클라라: 그리고 여기 목록이 있어. 걔 글씨로. 「진짜 기자가 되려면.」
+    아나 클라라: 그리고 여기 목록이 있어요. 걔 글씨로. 「진짜 기자가 되려면.」
 
 037. WESLEY: Lê.
     웨슬리: 읽어 봐.
@@ -133,7 +133,7 @@
     웨슬리: 셋째는 했네. 파리아 리마 그 벤치에서.
 
 040. ANA CLARA: O dois ele fez ao contrário. Durante meses.
-    아나 클라라: 둘째는 거꾸로 했고. 몇 달 동안.
+    아나 클라라: 둘째는 거꾸로 했고요. 몇 달 동안.
 
 041. ZÉ: Licença. Trouxe café. Sem canela. Hoje ninguém quer canela.
     제: 실례. 커피 가져왔다. 시나몬 없이. 오늘은 아무도 시나몬 안 원할 거야.
@@ -154,7 +154,7 @@
     제: 그럴지도. 8만 7천이면 무서울 만하지.
 
 047. ANA CLARA: Última gaveta. Trancada.
-    아나 클라라: 마지막 서랍. 잠겨 있어.
+    아나 클라라: 마지막 서랍. 잠겨 있어요.
 
 048. WESLEY: E a chave?
     웨슬리: 열쇠는?
@@ -172,16 +172,16 @@
     웨슬리: 치아구가 항구에서 「레무스」가 될 때 걔가 빌려준 그거?
 
 053. ANA CLARA: Esses. Ele guardou. Como prova, ou como lembrança. Não sei.
-    아나 클라라: 그거. 간직하고 있었네. 증거로든, 추억으로든. 모르겠어.
+    아나 클라라: 그거요. 간직하고 있었네요. 증거로든, 추억으로든. 모르겠어요.
 
 054. ANA CLARA: No caderno, datas e horários. Tudo o que ele contou pro coronel.
-    아나 클라라: 공책엔 날짜랑 시간. 대령한테 말한 게 전부 적혀 있어.
+    아나 클라라: 공책엔 날짜랑 시간. 대령한테 말한 게 전부 적혀 있어요.
 
 055. WESLEY: Isso é da Renata, não da gente.
     웨슬리: 그건 헤나타 거지, 우리 게 아니야.
 
 056. ANA CLARA: Eu sei. A Beatriz vai entregar. Mas tem uma última página.
-    아나 클라라: 알아. 베아트리스가 넘길 거야. 근데 마지막 장이 하나 있어.
+    아나 클라라: 알아요. 베아트리스가 넘길 거예요. 근데 마지막 장이 하나 있어요.
 
 057. ANA CLARA: "Se vocês lerem isso, eu já saí. Cuidem da Pauta. Minha mãe tem alergia."
     아나 클라라: 「이걸 읽으실 때면 전 이미 떠났을 거예요. 파우타를 부탁해요. 엄마가 알레르기가 있어요.」
@@ -193,7 +193,7 @@
     제: 아래층에. 걔 엄마가 어제 데려왔어. 내 계산대 밑에서 자고 있다.
 
 060. ANA CLARA: Então a Pauta fica. A Pauta é da Lume.
-    아나 클라라: 그럼 파우타는 여기 있는 거야. 파우타는 루미 거야.
+    아나 클라라: 그럼 파우타는 여기 있는 거예요. 파우타는 루미 거예요.
 
 061. ZÉ: Falando em ficar. Liguei pro Seu Vito agora. Tá no viva-voz. Vem ouvir.
     제: 있는 얘기가 나와서 말인데. 방금 비투 양반한테 전화했어. 스피커 켜 놨다. 와서 들어.
@@ -256,7 +256,7 @@
     엘레나: 그럼 네가 말해 봐.
 
 081. TIAGO: Que a culpa não é minha. Que ninguém viu.
-    치아구: 내 잘못이 아니라고. 아무도 못 봤다고.
+    치아구: 제 잘못이 아니라고. 아무도 못 봤다고.
 
 082. HELENA: Errado. A culpa é um pouco sua. E um pouco minha.
     엘레나: 틀렸어. 조금은 네 잘못이야. 그리고 조금은 내 잘못이고.
@@ -334,7 +334,7 @@
     제: 치아구! 오토바이 기사가 왔어. 좀 달라. 제복에, 흰 장갑. 이걸 가져왔어.
 
 107. WESLEY: Luva branca? Nunca vi motoboy de luva branca. E olha que eu fui motoboy.
-    웨슬리: 흰 장갑? 흰 장갑 낀 기사는 처음 보네. 나도 오토바이 기사였는데.
+    웨슬리: 흰 장갑? 흰 장갑 낀 기사는 처음 보네요. 저도 오토바이 기사였는데.
 
 108. ZÉ: Pediu assinatura. Do Tiago Moreira. Só dele.
     제: 서명해 달래. 치아구 모레이라. 본인만.
@@ -346,7 +346,7 @@
     베아트리스: 아직 열지 마요. 소환장일 수도 있어요. 아니면 아주 예의 바른 협박이거나.
 
 111. HELENA: Ameaça não vem com selo de cera. Abre.
-    엘레나: 협박은 밀랍 봉인을 안 해. 열어.
+    엘레나: 협박은 밀랍 봉인을 안 해요. 열어.
 
 112. TIAGO: "A Embaixada tem a honra de convidar o senhor Tiago Moreira e a equipe da Agência Lume..."
     치아구: 「대사관은 치아구 모레이라 님과 루미 에이전시 여러분을 정중히 초대합니다…」
@@ -379,7 +379,7 @@
     베아트리스: 특별 초청이라. 아무도 이유 없이 경비견을 저녁에 초대하진 않죠.
 
 122. HELENA: Às vezes convida. Pra ver se o cão aceita comida da mão.
-    엘레나: 가끔은 해. 그 개가 손에서 먹이를 받아먹는지 보려고.
+    엘레나: 가끔은 해요. 그 개가 손에서 먹이를 받아먹는지 보려고요.
 
 123. TIAGO: Ou pra saber quanto o cão custa. Quem paga a conta desse jantar?
     치아구: 아니면 그 개 몸값이 얼만지 알아보려고. 이 만찬, 누가 계산하는 거죠?
@@ -391,7 +391,7 @@
     마르쿠스: 그 포럼? 장관, 의원, 규제기관. 다들 가. 아무도 안 간다고 안 해.
 
 126. TIAGO: E você, Marcos? Vai estar lá?
-    치아구: 마르쿠스, 당신은요? 거기 갈 거예요?
+    치아구: 마르쿠스는요? 거기 갈 거예요?
 
 127. MARCOS: Eu? Eu tô em todo lugar que tem canapé. Depois a gente conversa.
     마르쿠스: 나? 난 카나페 있는 데는 다 있지. 나중에 얘기하자.
@@ -418,7 +418,7 @@
     베아트리스: 그런데 봉투는 봉해져서 왔어요. 밀랍 봉인까지. 대사관에서.
 
 135. WESLEY: Então o Corvo escreveu antes do selo.
-    웨슬리: 그럼 코르부가 봉인하기 전에 썼다는 거네.
+    웨슬리: 그럼 코르부가 봉인하기 전에 썼다는 거네요.
 
 136. ANA CLARA: Então o Corvo tava do lado de dentro. Perto do convite. Perto da Nordvik.
     아나 클라라: 그럼 코르부가 안쪽에 있었다는 거예요. 초대장 가까이. 노르드비크 가까이.
@@ -436,7 +436,7 @@
     치아구: 잠깐. 먼저 깃털이 하나 있어. 검은 거. 종이 구석에 붙어 있어.
 
 141. WESLEY: A pena de sempre. É a assinatura.
-    웨슬리: 늘 그 깃털이네. 그게 서명이지.
+    웨슬리: 늘 그 깃털이네요. 그게 서명이죠.
 
 142. ZÉ: Um corvo que entra em embaixada. Esse bicho voa alto.
     제: 대사관까지 드나드는 까마귀라. 그 녀석 높이도 난다.

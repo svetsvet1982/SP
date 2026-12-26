@@ -19,7 +19,7 @@
     베아트리스: 진정해요. 지금 결정문 전체를 읽을게요. 천천히. 아무도 끊지 마요.
 
 002. HELENA: Lê tudo, Beatriz. Inclusive o que o Daniel não mandou ler.
-    엘레나: 전부 읽어, 베아트리스. 다니에우가 읽으라고 안 한 데까지.
+    엘레나: 전부 읽어요, 베아트리스. 다니에우가 읽으라고 안 한 데까지.
 
 003. BEATRIZ: "Decisão monocrática. O ministro relator, em caráter liminar, acolhe o pedido do Grupo Ferraz."
     베아트리스: 「단독 결정. 주심 대법관은 가처분으로서 페하스 그룹의 신청을 받아들인다.」
@@ -43,7 +43,7 @@
     치아구: 그리고 체포 부분. 그건 벌써 외웠어요.
 
 010. BEATRIZ: "Responsabilidade pessoal do editor-chefe. Prisão em flagrante." Uma linha publicada, e você sai algemado.
-    베아트리스: 「편집장 개인 책임. 현행범 체포.」 한 줄만 게시돼도 당신은 수갑 차고 나가요.
+    베아트리스: 「편집장 개인 책임. 현행범 체포.」 한 줄만 게시돼도 치아구는 수갑 차고 나가요.
 
 011. WESLEY: Um ministro sozinho decidiu isso? Às onze da noite?
     웨슬리: 대법관 혼자서 이걸 정했다고요? 밤 열한 시에요?
@@ -109,7 +109,7 @@
     베아트리스: 그쪽은 안 잊었어요. 때를 기다린 거죠. 전부 같은 날에.
 
 032. WESLEY: E o salário? E o aluguel do Zé?
-    웨슬리: 월급은? 제 아저씨 집세는?
+    웨슬리: 월급은요? 제 아저씨 집세는요?
 
 033. ZÉ: O aluguel espera. O pastel também espera. Quem não espera é a polícia, ó.
     제: 집세는 기다려도 돼. 파스텔도 기다리고. 근데 경찰은 안 기다리네, 봐.
@@ -208,7 +208,7 @@
     치아구: 그리고 하드디스크. 집행관이 계단을 올라왔을 땐, 이미 여기서 나간 뒤였어.
 
 065. ANA CLARA: Saiu? Pra onde? Ele não tava na sua mochila?
-    아나 클라라: 나갔다고요? 어디로요? 당신 배낭에 있던 거 아니에요?
+    아나 클라라: 나갔다고요? 어디로요? 치아구 배낭에 있던 거 아니에요?
 
 066. TIAGO: Tava. Até o Zé abrir a porta do bar. Depois, não.
     치아구: 있었지. 제가 바 문을 열 때까지는. 그다음엔 아니고.
@@ -295,10 +295,10 @@
     베아트리스: 알아요, 엘레나. 가처분은 법정에서도, 거리에서도 이겨야죠.
 
 094. HELENA: Não. Se o plenário abrir a porta, a matéria tem que estar pronta.
-    엘레나: 아니. 전원합의체가 문을 열면, 기사가 준비돼 있어야 해.
+    엘레나: 아니에요. 전원합의체가 문을 열면, 기사가 준비돼 있어야 해요.
 
 095. HELENA: Duas fontes em cada linha. Senão a gente ganha no Supremo e perde na verdade.
-    엘레나: 줄마다 출처 둘. 안 그러면 대법원에선 이기고 진실에선 지는 거야.
+    엘레나: 줄마다 출처 둘. 안 그러면 대법원에선 이기고 진실에선 지는 거예요.
 
 096. DIGO: Helena, sem servidor eu não checo nem a previsão do tempo.
     지구: 엘레나, 서버 없으면 일기예보도 확인 못 해요.
@@ -364,7 +364,7 @@
     치아구: 믿어 줘서 고맙다, 지구. 아주 감동이야.
 
 117. DIGO: Não é confiança. É matemática. Quanto menos você sabe, menos eles arrancam.
-    지구: 믿음이 아니에요. 수학이에요. 당신이 덜 알수록 그쪽이 덜 뜯어내요.
+    지구: 믿음이 아니에요. 수학이에요. 치아구가 덜 알수록 그쪽이 덜 뜯어내요.
 
 118. ZÉ: Então a primeira fica aqui. No meu cofre. Essa todo mundo já sabe mesmo.
     제: 그럼 첫 번째는 여기 있는 거지. 내 금고에. 그건 어차피 다 아는 거고.
@@ -379,7 +379,7 @@
     제: 경찰, 단속반, 깡패. 다들 이 카운터에 앉아 봤지. 금고 연 놈은 없었어.
 
 122. WESLEY: Uma cópia fica comigo. Na mochila da moto. Motoboy não para, ninguém acha.
-    웨슬리: 사본 하나는 내가 가져. 오토바이 가방에. 모토보이는 멈추질 않으니 아무도 못 찾아.
+    웨슬리: 사본 하나는 내가 가져요. 오토바이 가방에. 모토보이는 멈추질 않으니 아무도 못 찾아요.
 
 123. DIGO: Wesley! A regra era não contar!
     지구: 웨슬리! 말 안 하는 게 규칙이었잖아요!
@@ -415,7 +415,7 @@
     제: 외상이지. 첫날부터 이 에이전시는 외상이랑 고집으로 먹고살잖아.
 
 134. ANA CLARA: Ontem à noite a gente tinha até capa. O Kauã com os dois pratos.
-    아나 클라라: 어젯밤엔 표지까지 있었는데. 접시 두 개 든 카우아.
+    아나 클라라: 어젯밤엔 표지까지 있었는데요. 접시 두 개 든 카우아.
 
 135. TIAGO: E vai. Só não sabemos quando.
     치아구: 낼 거야. 언제인지만 모를 뿐.
@@ -457,7 +457,7 @@
     베아트리스: 검증하겠죠. 언급된 사람들한테 반론을 요청하고. 그리고 게재하겠죠. 그게 그 사람 일이니까.
 
 148. WESLEY: Igual à gente. Só que sem ministro no pescoço.
-    웨슬리: 우리랑 똑같네. 목에 대법관만 안 걸려 있을 뿐.
+    웨슬리: 우리랑 똑같네요. 목에 대법관만 안 걸려 있을 뿐.
 
 149. DIGO: Tiago? Que cara é essa? Você tá pensando alguma coisa perigosa.
     지구: 치아구? 그 표정 뭐예요? 뭔가 위험한 생각 하고 있죠.

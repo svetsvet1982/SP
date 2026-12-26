@@ -37,13 +37,13 @@
     헤나타: 그 사람이 그제 레미를 붙잡았어. 커피보다 무겁지.
 
 008. WESLEY: Bom dia. Se é que é dia. O menino dormiu no carro, na garagem.
-    웨슬리: 좋은 아침. 아침이라면. 애는 주차장 차 안에서 잤어.
+    웨슬리: 좋은 아침. 아침이라면. 애는 주차장 차 안에서 잤어요.
 
 009. TIAGO: Onde vocês acharam ele?
     치아구: 어디서 찾았어?
 
 010. WESLEY: No ponto de motoboy de Taguatinga. Dormindo no banco, de capacete vermelho.
-    웨슬리: 타구아칭가 오토바이 배달 대기소. 빨간 헬멧 쓴 채로 벤치에서 자고 있더라.
+    웨슬리: 타구아칭가 오토바이 배달 대기소. 빨간 헬멧 쓴 채로 벤치에서 자고 있더라고요.
 
 011. RENATA: Sem celular, sem Farol. Ele sumiu do mapa sem saber.
     헤나타: 휴대폰이 없으니 파롤도 없지. 자기도 모르게 지도에서 사라진 거야.
@@ -52,7 +52,7 @@
     치아구: 웨슬리, 오늘 팀에 그 사람이 누군지 말할 거야. 어제 차 안에서 허락받았어.
 
 013. WESLEY: Já era hora. E o Marcos não dormiu. Ficou olhando o filho dormir.
-    웨슬리: 그럴 때도 됐지. 마르쿠스는 한숨도 안 잤어. 아들 자는 것만 보고 있더라.
+    웨슬리: 그럴 때도 됐죠. 마르쿠스는 한숨도 안 잤어요. 아들 자는 것만 보고 있더라고요.
 
 014. RENATA: Igual guarda de banco. Eu vi pela porta, às quatro.
     헤나타: 은행 경비원처럼. 네 시에 문틈으로 봤어.
@@ -301,7 +301,7 @@
     마르쿠스: 만나지. 이게 끝나면. 아만시우네 데려가서 빵지케이주 사 줄게.
 
 096. WESLEY: Escolhe outra padaria, Marcos. Essa aí já tem foto demais.
-    웨슬리: 다른 빵집 골라요, 마르쿠스. 거긴 이미 사진이 너무 많아.
+    웨슬리: 다른 빵집 골라요, 마르쿠스. 거긴 이미 사진이 너무 많아요.
 
 097. MARCOS: ...Justo. Outra padaria.
     마르쿠스: …맞네. 다른 빵집.

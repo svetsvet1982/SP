@@ -163,37 +163,37 @@
     치아구: 안녕히 계세요, 감독관님.
 
 050. TIAGO: Digo? Sou eu. Saí agora da sala do Ramos. Eugênio Ramos.
-    치아구: 지구? 나예요. 방금 하무스 방에서 나왔어요. 에우제니우 하무스.
+    치아구: 지구? 나야. 방금 하무스 방에서 나왔어. 에우제니우 하무스.
 
 051. DIGO: Ramos? Peraí, deixa eu procurar a matrícula dele nos documentos.
     지구: 하무스요? 잠깐만요, 서류에서 그 사람 직원 번호 찾아볼게요.
 
 052. TIAGO: Ele recebeu uma ligação. "Pode avisar o coronel. Canal verde, como sempre."
-    치아구: 전화를 받았어요. "대령님께 전해 주세요. 늘 그렇듯 녹색 채널이라고."
+    치아구: 전화를 받았어. "대령님께 전해 주세요. 늘 그렇듯 녹색 채널이라고."
 
 053. DIGO: Achei. Tiago, os catorze contêineres. Todos liberados pela mesma matrícula.
     지구: 찾았어요. 치아구, 컨테이너 열네 개. 전부 같은 직원 번호로 통관됐어요.
 
 054. TIAGO: A do Ramos?
-    치아구: 하무스 번호요?
+    치아구: 하무스 번호?
 
 055. DIGO: A do Eugênio Ramos. Catorze de catorze. Os números não mentem.
     지구: 에우제니우 하무스. 열네 개 중 열네 개. 숫자는 거짓말 안 해요.
 
 056. TIAGO: As pessoas, sim. Principalmente as que carimbam sem ler.
-    치아구: 사람은 하죠. 특히 읽지도 않고 도장 찍는 사람들은.
+    치아구: 사람은 하지. 특히 읽지도 않고 도장 찍는 사람들은.
 
 057. DIGO: E tem mais: em seis desses dias, ele era o único fiscal de plantão.
     지구: 그리고 더 있어요. 그중 엿새는 그 사람이 유일한 당직 감독관이었어요.
 
 058. TIAGO: Então a Receita sabia. Pelo menos um homem da Receita sabia.
-    치아구: 그럼 세관은 알고 있었던 거네요. 적어도 세관 사람 하나는.
+    치아구: 그럼 세관은 알고 있었던 거네. 적어도 세관 사람 하나는.
 
 059. DIGO: Isso ainda não prova suborno. Prova que ele assinou.
     지구: 그게 뇌물 증거는 아직 아니에요. 서명했다는 증거죠.
 
 060. TIAGO: Duas fontes, né? Vou ligar pra Helena. E depois eu tenho um café marcado.
-    치아구: 출처 두 개, 그쵸? 엘레나한테 전화할게요. 그리고 그다음엔 커피 약속이 있어요.
+    치아구: 출처 두 개, 그치? 엘레나한테 전화할게. 그리고 그다음엔 커피 약속이 있어.
 
 061. RENATA: Você tá de barba. E de óculos. Parece o meu professor de química.
     헤나타: 수염 길렀네. 안경도 쓰고. 내 화학 선생님 같아.
@@ -325,10 +325,10 @@
     엘레나: 다 있어. 베아트리스, 지구, 아나 클라라, 펠리피. 그리고 웨슬리.
 
 104. WESLEY: Fala, Tiago.
-    웨슬리: 안녕, 치아구.
+    웨슬리: 안녕하세요, 치아구.
 
 105. TIAGO: Wesley. Bom te ver aí de novo.
-    치아구: 웨슬리. 거기 다시 있는 거 보니 좋네요.
+    치아구: 웨슬리. 거기 다시 있는 거 보니 좋네.
 
 106. HELENA: Primeiro: a Renata. O que ela disse?
     엘레나: 먼저, 헤나타. 뭐래?
@@ -400,7 +400,7 @@
     웨슬리: 배터리 방전. 밤 아홉 시에. 근무 시작하자마자.
 
 129. ANA CLARA: E o Tico tava com a chave na mão. Fechando a porta da oficina.
-    아나 클라라: 그리고 치쿠는 손에 열쇠를 들고 있었어. 정비소 셔터를 닫으면서.
+    아나 클라라: 그리고 치쿠는 손에 열쇠를 들고 있었어요. 정비소 셔터를 닫으면서.
 
 130. HELENA: A gente vai contar essa história também. Com nome, com hora, com bateria.
     엘레나: 이 이야기도 쓸 거야. 이름이랑, 시각이랑, 배터리까지.
@@ -412,7 +412,7 @@
     지구: 그런 카메라는 언제 충전하고 언제 꺼지는지 다 기록해요. 로그가 있어요.
 
 133. TIAGO: E a Rose? A vizinha que filmou da janela?
-    치아구: 호지는요? 창문에서 찍었다는 이웃?
+    치아구: 호지는? 창문에서 찍었다는 이웃?
 
 134. WESLEY: Tô conversando com ela devagar. Sem pressa. Ela tem dois filhos.
     웨슬리: 천천히 얘기하고 있어요. 서두르지 않고. 애가 둘이에요.
@@ -424,7 +424,7 @@
     치아구: 며칠만 더요. FerrazLog 배가 금요일에 떠나요.
 
 137. BEATRIZ: Regra três, Tiago. Sempre uma saída. Qual é a sua saída?
-    베아트리스: 3조예요, 치아구. 늘 출구를 만든다. 당신 출구는 뭐예요?
+    베아트리스: 3조예요, 치아구. 늘 출구를 만든다. 치아구 씨 출구는 뭐예요?
 
 138. TIAGO: A Ana Clara no carro. O Wesley na avenida. E o celular sempre carregado.
     치아구: 차에 아나 클라라. 대로에 웨슬리. 그리고 늘 충전된 휴대폰.
@@ -433,7 +433,7 @@
     웨슬리: 그 경찰 카메라랑은 다르네요.
 
 140. TIAGO: Bem diferente. Peraí, tá tocando. É a Dora.
-    치아구: 많이 다르죠. 잠깐, 전화 와요. 도라예요.
+    치아구: 많이 다르지. 잠깐, 전화 와요. 도라예요.
 
 141. HELENA: Atende no viva-voz. A gente fica quieto.
     엘레나: 스피커폰으로 받아. 우린 조용히 있을게.

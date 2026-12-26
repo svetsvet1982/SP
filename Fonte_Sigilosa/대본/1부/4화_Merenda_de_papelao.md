@@ -79,7 +79,7 @@
     웨슬리: 열두 시 십 분. 와, 동네가 별로 안 변했네?
 
 022. ANA CLARA: A padaria virou igreja. O resto tá igualzinho, mano.
-    아나 클라라: 빵집이 교회가 됐네. 나머진 그대로야.
+    아나 클라라: 빵집이 교회가 됐네요. 나머진 그대로예요.
 
 023. SEU NONATO: Pois não? Visita só com hora marcada na secretaria.
     세우 노나투: 무슨 일이세요? 방문은 행정실에 예약하셔야 돼요.
@@ -100,7 +100,7 @@
     웨슬리: 카메라는 넣어 둘게, 알지? 손이랑 식탁만 찍을 거야.
 
 029. ANA CLARA: Tá. Olha o refeitório, Wesley. Cadê o cheiro de feijão?
-    아나 클라라: 응. 급식실 좀 봐, 웨슬리. 콩 요리 냄새가 어디 갔지?
+    아나 클라라: 네. 급식실 좀 봐요, 웨슬리. 콩 요리 냄새가 어디 갔지?
 
 030. WESLEY: Não tem cheiro de nada. Só de produto de limpeza.
     웨슬리: 아무 냄새도 안 나. 세제 냄새뿐이야.
@@ -184,7 +184,7 @@
     웨슬리: 아나, 급식 아주머니 테이블. 저 상자들 봐.
 
 057. ANA CLARA: "NutriMais Alimentação". Tá escrito em todas.
-    아나 클라라: "NutriMais 알리멘타상". 전부 그렇게 쓰여 있어.
+    아나 클라라: "NutriMais 알리멘타상". 전부 그렇게 쓰여 있어요.
 
 058. WESLEY: Caixa grande, pacote pequeno. Foto boa é foto viva.
     웨슬리: 상자는 큰데 봉지는 작네. 좋은 사진은 살아 있는 사진이지.
@@ -325,7 +325,7 @@
     웨슬리: 창문에서 정문이 보여요. 여기서 찍을게요.
 
 104. ANA CLARA: Quantas caixas ele tá descarregando, Wesley?
-    아나 클라라: 몇 상자 내리고 있어, 웨슬리?
+    아나 클라라: 몇 상자 내리고 있어요, 웨슬리?
 
 105. WESLEY: Quatro. Pequenas. E ele tá com pressa, mana.
     웨슬리: 네 개. 작은 거. 그리고 엄청 서두르고 있어.
@@ -340,7 +340,7 @@
     웨슬리: 트럭 번호판 적었어. 문에 로고도 있어. NutriMais.
 
 109. ANA CLARA: Eu vou lá falar com o motorista.
-    아나 클라라: 나 가서 기사랑 얘기할래.
+    아나 클라라: 저 가서 기사랑 얘기할래요.
 
 110. WESLEY: Não vai. Ele te vê, e a Dona Lourdes paga o pato.
     웨슬리: 가지 마. 그 사람이 너 보면 도나 루르지스가 덤터기 써.
@@ -361,19 +361,19 @@
     웨슬리: 너 전화 와, 아나. 치아구야.
 
 116. TIAGO: Ana Clara? Como tá aí na escola?
-    치아구: 아나 클라라? 학교는 어때요?
+    치아구: 아나 클라라? 학교는 어때?
 
 117. ANA CLARA: Pior do que eu pensava, Tiago. As crianças comem bolacha no almoço.
     아나 클라라: 생각보다 심해요, 치아구. 애들이 점심으로 비스킷 먹어요.
 
 118. TIAGO: Bolacha? E a diretora fala?
-    치아구: 비스킷이요? 교장은 얘기해 줘요?
+    치아구: 비스킷? 교장은 얘기해 줘?
 
 119. ANA CLARA: Fala, mas anônima. E ela tem um ano de guias de entrega.
     아나 클라라: 해 주신대요, 익명으로요. 그리고 1년 치 납품 확인서가 있어요.
 
 120. TIAGO: Ótimo. Isso o Digo pode cruzar com os pagamentos da prefeitura.
-    치아구: 좋아요. 그건 지구가 시청 지급 내역이랑 대조할 수 있어요.
+    치아구: 좋아. 그건 지구가 시청 지급 내역이랑 대조할 수 있어.
 
 121. DONA LOURDES: Voltei. Olha o que ele me fez assinar agora.
     도나 루르지스: 왔어. 방금 뭐에 서명시켰는지 봐.
@@ -388,13 +388,13 @@
     웨슬리: 고기요? 제가 상자 봤어요. 소시지랑 비스킷이었어요.
 
 125. TIAGO: Ana, a guia diz uma coisa e a caixa diz outra?
-    치아구: 아나, 확인서랑 상자 내용이 다르다고요?
+    치아구: 아나, 확인서랑 상자 내용이 다르다고?
 
 126. ANA CLARA: Exatamente. A carne existe só no papel.
     아나 클라라: 바로 그거예요. 고기는 서류에만 있어요.
 
 127. TIAGO: Mas a empresa vai dizer que a escola desvia a carne. Que a diretora mente.
-    치아구: 그런데 회사는 학교가 고기를 빼돌린다고 할 거예요. 교장이 거짓말한다고요.
+    치아구: 그런데 회사는 학교가 고기를 빼돌린다고 할 거야. 교장이 거짓말한다고.
 
 128. DONA LOURDES: Eu? Desviar carne? Eu trago bolo de casa pras crianças!
     도나 루르지스: 내가? 고기를 빼돌려? 난 애들 주려고 집에서 케이크까지 구워 오는데!
@@ -403,7 +403,7 @@
     아나 클라라: 알아요, 도나 루르지스. 그래도 치아구 말이 맞아요. 반대쪽 증거가 필요해요.
 
 130. TIAGO: A carne sai de algum lugar, Ana. A pergunta é: pra onde ela vai?
-    치아구: 고기는 어딘가에서 출발해요, 아나. 문제는 그게 어디로 가느냐죠.
+    치아구: 고기는 어딘가에서 출발해, 아나. 문제는 그게 어디로 가느냐지.
 
 131. ZÉ: Sete da noite e ninguém comeu? Toma, pastel de carne pra todo mundo.
     제: 저녁 일곱 시인데 아무도 안 먹었어? 자, 다들 고기 파스텔이야.
@@ -439,7 +439,7 @@
     아나 클라라: 주방 보조라…
 
 142. TIAGO: Nem pensa, Ana Clara.
-    치아구: 생각도 하지 마요, 아나 클라라.
+    치아구: 생각도 하지 마, 아나 클라라.
 
 143. ANA CLARA: Já pensei, Tiago. Eu vi a mão do Kauã segurando aquela bolacha.
     아나 클라라: 벌써 생각했어요, 치아구. 비스킷 쥔 카우아 손을 봤다고요.

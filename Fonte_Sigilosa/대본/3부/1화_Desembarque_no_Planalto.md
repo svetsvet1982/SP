@@ -28,7 +28,7 @@
     웨슬리: 18? 상파울루였으면 사막 습도예요.
 
 005. ANA CLARA: Mano, minha boca já tá rachando. E a gente nem saiu do aeroporto.
-    아나 클라라: 야, 벌써 입술 갈라져. 아직 공항도 안 나왔는데.
+    아나 클라라: 와, 벌써 입술 갈라져요. 아직 공항도 안 나왔는데요.
 
 006. MARCOS: Então vocês chegaram na época certa. A seca é a melhor professora daqui.
     마르쿠스: 그럼 딱 맞춰 왔네. 건기가 여기서 제일 좋은 선생이거든.
@@ -61,7 +61,7 @@
     아나 클라라: 아나 클라라요. 배우는 예전 얘기고요. 지금은 일할 때만 거짓말해요.
 
 016. WESLEY: Wesley. Foto.
-    웨슬리: 웨슬리. 사진.
+    웨슬리: 웨슬리요. 사진.
 
 017. MARCOS: Gostei. Paulistano fala rápido. Esse aí, pelo menos, fala pouco.
     마르쿠스: 마음에 드네. 상파울루 사람은 말이 빠른데, 이 친구는 적어도 말이 적어.
@@ -82,16 +82,16 @@
     마르쿠스: 브라질리아는 차를 위해 설계됐거든. 여기선 꺾는 게 아니라 '테조리냐'를 타.
 
 023. WESLEY: Tesourinha? Tipo tesoura pequena?
-    웨슬리: 테조리냐? 작은 가위 같은 거?
+    웨슬리: 테조리냐? 작은 가위 같은 거요?
 
 024. MARCOS: É o desenho do viaduto. Visto de cima, parece uma tesoura. Olha ali.
     마르쿠스: 입체교차로 모양이야. 위에서 보면 가위처럼 생겼어. 저기 봐.
 
 025. WESLEY: Pra moto isso deve ser um parque de diversão.
-    웨슬리: 오토바이 타기엔 놀이공원이겠네.
+    웨슬리: 오토바이 타기엔 놀이공원이겠네요.
 
 026. ANA CLARA: Pra quem anda a pé, deve ser um labirinto.
-    아나 클라라: 걸어 다니는 사람한텐 미로겠지.
+    아나 클라라: 걸어 다니는 사람한텐 미로겠죠.
 
 027. MARCOS: Quem anda a pé aqui é turista ou jornalista sem carro.
     마르쿠스: 여기서 걸어 다니는 건 관광객이거나 차 없는 기자야.
@@ -181,7 +181,7 @@
     베아트리스: 이분은 누구예요?
 
 056. HELENA: O Marcos, Bia. Nosso homem em Brasília.
-    엘레나: 마르쿠스야, 비아. 우리의 브라질리아 사람.
+    엘레나: 마르쿠스예요, 비아. 우리의 브라질리아 사람이에요.
 
 057. BEATRIZ: Prazer, Marcos. Espero que o senhor saiba guardar segredo.
     베아트리스: 반가워요, 마르쿠스. 비밀은 지킬 줄 아시길 바라요.
@@ -217,7 +217,7 @@
     호샤: 그럼 빨리 통과하겠네요. 출입증은 항상 가슴에, 보이게. 좋은 방문 되세요.
 
 068. ANA CLARA: Mano, até o crachá tem lugar certo.
-    아나 클라라: 야, 출입증도 붙이는 자리가 정해져 있어.
+    아나 클라라: 와, 출입증도 붙이는 자리가 정해져 있네요.
 
 069. MARCOS: Aqui tudo tem lugar, Ana. Até o sorriso.
     마르쿠스: 여긴 다 자리가 있어, 아나. 웃음까지도.
@@ -289,7 +289,7 @@
     마르쿠스: 그리고 엘리베이터에선 아무 말도 안 해. "좋은 아침"도 너무 힘줘서는 안 하고.
 
 092. ANA CLARA: Mano, isso aqui é pior que presídio. Tem regra pra tudo.
-    아나 클라라: 야, 여기 교도소보다 심하다. 모든 게 다 규칙이야.
+    아나 클라라: 와, 여기 교도소보다 심하네요. 모든 게 다 규칙이에요.
 
 093. MARCOS: Fala baixo, por favor. E "mano" aqui... talvez seja melhor guardar.
     마르쿠스: 목소리 좀 낮춰. 그리고 여기서 '마누'는… 아껴 두는 게 좋겠다.
@@ -337,7 +337,7 @@
     엘레나: 지구는 어디 갔어? 방금까지 같이 있었는데.
 
 108. TIAGO: Vou ligar. Digo? Cê tá onde?
-    치아구: 전화해 볼게요. 지구? 어디예요?
+    치아구: 전화해 볼게요. 지구? 어디야?
 
 109. DIGO: Eu fui ao banheiro e saí no Anexo Quatro. Como isso é possível?
     지구: 화장실 갔는데 제4별관으로 나왔어요. 이게 어떻게 가능해요?
@@ -415,7 +415,7 @@
     아만시우: 상파울루 사람? 그럼 조용히 해요. 저기 밖에서 상원 사람들이 커피 마시니까.
 
 134. ANA CLARA: Até na padaria?
-    아나 클라라: 빵집에서까지?
+    아나 클라라: 빵집에서까지요?
 
 135. MARCOS: Principalmente na padaria. Mas a mesa do fundo é minha. Lá ninguém escuta.
     마르쿠스: 빵집이 제일 그래. 근데 맨 안쪽 테이블은 내 자리야. 거긴 아무도 못 들어.

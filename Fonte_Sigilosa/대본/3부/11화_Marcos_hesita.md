@@ -202,7 +202,7 @@
     웨슬리: 어떻게 친절했는데? 커피라도 줬어?
 
 063. ANA CLARA: Me deu uma pilha de papel velho pra arquivar. Longe da pasta amarela.
-    아나 클라라: 오래된 서류 한 무더기를 주면서 정리하래. 노란 폴더랑 멀리 떨어진 데서.
+    아나 클라라: 오래된 서류 한 무더기를 주면서 정리하래요. 노란 폴더랑 멀리 떨어진 데서요.
 
 064. TIAGO: Ela tá te afastando. Ana, a gente conversou com o Marcos hoje cedo.
     치아구: 너를 떼어 놓는 거야. 아나, 오늘 아침에 마르쿠스랑 얘기했어.

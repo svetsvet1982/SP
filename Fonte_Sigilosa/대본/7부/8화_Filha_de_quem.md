@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 7부 8화 · 서사 기능: 윤리적 딜레마
-> - 배경: 7화 다음 날 아침 7시, 브라질리아 숙소(치아구·웨슬리 → 엘레나와 영상통화) → 오후, 크루제이루 벨류의 작은 성당 사제관(이자벨라의 은신처, 엘레나는 태블릿) → 오후 4시, 숙소(베아트리스, 엘레나 태블릿) → 저녁, 숙소(마르쿠스 방문, 팀)
+> - 배경: 7화 다음 날 아침 7시, 브라질리아 숙소(치아구·웨슬리 → 엘레나와 영상통화) → 오후, 크루제이루 벨류의 작은 성당 사제관(이자벨라의 은신처, 엘레나는 태블릿) → 오후 4시, 숙소(베아트리스, 엘레나 태블릿) → 늦은 오후, 숙소(마르쿠스 방문, 팀)
 > - 등장인물: WESLEY, TIAGO, HELENA(영상통화), ISABELA, BEATRIZ, ZÉ(전화), MARCOS, ANA CLARA, DIGO
 > - 반영 현안: 해킹·유출 자료 보도의 정당성 논쟁(2019년 수사팀 메시지 유출 보도 — 취득 경위 vs 공익, 진위는 별도 검증) · 기업 내부고발과 영업 비밀 · 사법협조(colaboração premiada)
 > - 난이도: B2+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
@@ -16,31 +16,31 @@
 ## 대본
 
 001. WESLEY: Sete da manhã e você já tá no terceiro café. Dormiu?
-    웨슬리: 아침 일곱 신데 벌써 커피 세 잔째네. 잤어?
+    웨슬리: 아침 일곱 신데 벌써 커피 세 잔째네요. 잤어요?
 
 002. TIAGO: Duas horas. Talvez menos.
     치아구: 두 시간. 어쩌면 그보다 덜.
 
 003. WESLEY: Você desceu daquela torre branco que nem papel. Quem era, Tiago?
-    웨슬리: 그 탑에서 종이처럼 하얗게 질려서 내려왔잖아. 누구였어, 치아구?
+    웨슬리: 그 탑에서 종이처럼 하얗게 질려서 내려왔잖아요. 누구였어요, 치아구?
 
 004. TIAGO: Não posso te dizer, Wesley. Nem pra você.
     치아구: 말 못 해, 웨슬리. 너한테도.
 
 005. WESLEY: Nem pra mim? Eu guardei a foto da padaria só com você.
-    웨슬리: 나한테도? 빵집 사진도 너랑 나만 알고 있었잖아.
+    웨슬리: 저한테도요? 빵집 사진도 치아구랑 저만 알고 있었잖아요.
 
 006. TIAGO: Eu sei. Se eu pudesse contar pra alguém, você seria o primeiro.
     치아구: 알아. 누구한테 말할 수 있다면 네가 첫 번째일 거야.
 
 007. WESLEY: Beleza. Não gosto, mas entendo. Foto boa também tem negativo guardado.
-    웨슬리: 좋아. 마음엔 안 들지만 이해해. 좋은 사진도 안 꺼낸 필름이 있는 법이지.
+    웨슬리: 좋아요. 마음엔 안 들지만 이해해요. 좋은 사진도 안 꺼낸 필름이 있는 법이죠.
 
 008. TIAGO: Me deixa sozinho dez minutos? Preciso ligar pra Helena.
     치아구: 10분만 혼자 있게 해 줄래? 엘레나한테 전화해야 해.
 
 009. WESLEY: Vou buscar pão. Mas não no Amâncio.
-    웨슬리: 빵 사 올게. 근데 아만시우네는 말고.
+    웨슬리: 빵 사 올게요. 근데 아만시우네는 말고요.
 
 010. HELENA: Tiago? Que cara é essa? Parece que viu um fantasma.
     엘레나: 치아구? 얼굴이 왜 그래? 유령이라도 본 것 같네.
@@ -220,13 +220,13 @@
     베아트리스: 가정이라. 오후 네 시에, 엘레나까지 태블릿에 띄워 놓고. 취재원이 누구예요?
 
 069. TIAGO: Não posso dizer. Nem pra você.
-    치아구: 말 못 해요. 당신한테도.
+    치아구: 말 못 해요. 변호사님한테도.
 
 070. BEATRIZ: Eu sou sua advogada, Tiago.
-    베아트리스: 난 당신 변호사예요, 치아구.
+    베아트리스: 난 치아구 변호사예요, 치아구.
 
 071. TIAGO: Por isso mesmo. Se você não souber, ninguém pode te obrigar a dizer na CPI.
-    치아구: 그러니까요. 당신이 모르면, 아무도 CPI에서 말하라고 강요 못 하죠.
+    치아구: 그러니까요. 변호사님이 모르면, 아무도 CPI에서 말하라고 강요 못 하죠.
 
 072. BEATRIZ: Tá. Então hipoteticamente: documentos internos, copiados sem autorização. Pra gente publicar.
     베아트리스: 좋아요. 그럼 가정으로. 내부 문서, 허락 없이 복사한 것. 우리가 보도하려고.
@@ -268,7 +268,7 @@
     엘레나: 검증 덕분이지. 검증 없는 공익은 법복 입은 뒷말이야.
 
 085. BEATRIZ: Helena, se você estivesse aqui, eu juro que não falaria assim com você.
-    베아트리스: 엘레나, 당신이 여기 있었으면 맹세코 이렇게 말 안 할 거예요.
+    베아트리스: 엘레나, 엘레나가 여기 있었으면 맹세코 이렇게 말 안 할 거예요.
 
 086. HELENA: Se eu estivesse aí, você falaria mais alto. Eu te conheço.
     엘레나: 내가 거기 있었으면 넌 더 크게 말했겠지. 내가 널 알아.
@@ -277,7 +277,7 @@
     치아구: 존경하는 두 분이 아직 오지도 않은 하드 하나로 싸우시네요.
 
 088. BEATRIZ: Não é briga, Tiago. É o seu futuro. Publicável e verdadeiro são duas perguntas.
-    베아트리스: 싸움 아니에요, 치아구. 당신 앞날이에요. 보도 가능성과 사실 여부는 별개의 질문이에요.
+    베아트리스: 싸움 아니에요, 치아구. 치아구 앞날이에요. 보도 가능성과 사실 여부는 별개의 질문이에요.
 
 089. HELENA: Nisso eu concordo. A legitimidade é dela. A verdade é nossa.
     엘레나: 그건 동의해. 정당성은 베아트리스 몫. 진실은 우리 몫이야.
@@ -289,7 +289,7 @@
     엘레나: 출처 두 개. 드디어 누가 내 말을 하네.
 
 092. BEATRIZ: Eu sempre falei. Você é que só escuta quando é você falando.
-    베아트리스: 난 늘 그렇게 말했어요. 당신이 자기 입으로 말할 때만 듣는 거죠.
+    베아트리스: 난 늘 그렇게 말했어요. 엘레나가 자기 입으로 말할 때만 듣는 거죠.
 
 093. TIAGO: E a fonte? Se ela copiou documento da empresa, o que acontece com ela?
     치아구: 그럼 취재원은요? 회사 문서를 복사했으면, 그 사람은 어떻게 돼요?
@@ -307,7 +307,7 @@
     치아구: 검찰이라. 정확히 누구랑요?
 
 098. BEATRIZ: Com uma procuradora que você conhece muito bem.
-    베아트리스: 당신이 아주 잘 아는 검사랑요.
+    베아트리스: 치아구가 아주 잘 아는 검사랑요.
 
 099. TIAGO: A Renata. Não. Ainda não.
     치아구: 헤나타. 안 돼요. 아직은.
@@ -382,13 +382,13 @@
     치아구: 갔어. 웨슬리랑.
 
 123. ANA CLARA: Wesley, quem apareceu lá em cima?
-    아나 클라라: 웨슬리, 저 위에 누가 나왔어?
+    아나 클라라: 웨슬리, 저 위에 누가 나왔어요?
 
 124. WESLEY: Eu fui de motorista, mana. Fiquei no carro. Não vi nada.
     웨슬리: 난 운전만 했어. 차에 있었고. 아무것도 못 봤어.
 
 125. ANA CLARA: Nem você sabe? Nossa. Isso é sério mesmo.
-    아나 클라라: 너도 몰라? 와. 이거 진짜 심각하네.
+    아나 클라라: 웨슬리도 몰라요? 와. 이거 진짜 심각하네요.
 
 126. BEATRIZ: Eu também não sei, Ana. E ele tem razões jurídicas pra isso.
     베아트리스: 나도 몰라요, 아나. 그리고 치아구한텐 그럴 만한 법적인 이유가 있어요.
@@ -421,7 +421,7 @@
     웨슬리: 아나, 진정해. 마르쿠스한테 무슨 일이 있었는지 아직 몰라.
 
 136. ANA CLARA: Eu sei o que vi na foto. Ele rindo com o Quintela.
-    아나 클라라: 사진에서 본 건 알아. 킨텔라랑 웃고 있었어.
+    아나 클라라: 사진에서 본 건 알아요. 킨텔라랑 웃고 있었어요.
 
 137. DIGO: Tiago, eu entendo a lógica. Menos gente sabe, menos vaza. Os números dizem isso.
     지구: 치아구, 논리는 알아요. 아는 사람이 적을수록 덜 새죠. 숫자도 그렇게 말하고요.
@@ -448,7 +448,7 @@
     웨슬리: 아나…
 
 145. ANA CLARA: Não, Wesley. Deixa eu terminar. Eu me infiltrei numa cozinha por essa equipe.
-    아나 클라라: 아니, 웨슬리. 끝까지 말하게 해 줘. 난 이 팀 때문에 주방에 잠입까지 했어.
+    아나 클라라: 아니요, 웨슬리. 끝까지 말하게 해 줘요. 전 이 팀 때문에 주방에 잠입까지 했어요.
 
 146. ANA CLARA: Num gabinete. Numa fábrica de mentira. Com nome falso e cara de verdade.
     아나 클라라: 의원실에도. 거짓말 공장에도. 가짜 이름에 진짜 얼굴로.

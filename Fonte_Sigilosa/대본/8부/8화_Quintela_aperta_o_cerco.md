@@ -163,7 +163,7 @@
     치아구: 오늘부터 회의는 휴대폰 없이. 신발 상자에 넣어서, 방 밖에.
 
 050. WESLEY: Igual nos anos noventa. A Helena vai adorar.
-    웨슬리: 90년대처럼. 엘레나가 아주 좋아하겠네.
+    웨슬리: 90년대처럼. 엘레나가 아주 좋아하겠네요.
 
 051. DIGO: A pergunta é desde quando. Desde quando eles veem a gente?
     지구: 문제는 언제부터냐예요. 언제부터 우릴 보고 있었을까요?
@@ -271,7 +271,7 @@
     베아트리스: 왔어요. 엘레나, 괜찮으세요? 아무도 그 잔 건드리지 마요.
 
 086. HELENA: Tô inteira, Beatriz. Só com raiva. Raiva é saudável na minha idade.
-    엘레나: 멀쩡해, 베아트리스. 화가 날 뿐이지. 내 나이엔 화가 건강에 좋아.
+    엘레나: 멀쩡해요, 베아트리스. 화가 날 뿐이죠. 내 나이엔 화가 건강에 좋아요.
 
 087. BEATRIZ: Boletim de ocorrência hoje. Invasão de domicílio. E pedido de perícia na xícara.
     베아트리스: 오늘 바로 신고해요. 주거 침입. 그리고 잔 감식 요청.
@@ -283,7 +283,7 @@
     베아트리스: 상관없어요. 기록으로 남는 게 중요해요. 서류는 기억이에요, 웨슬리.
 
 090. HELENA: Papel é memória. Por isso eles queriam o meu.
-    엘레나: 서류는 기억이지. 그래서 내 걸 원한 거야.
+    엘레나: 서류는 기억이죠. 그래서 내 걸 원한 거예요.
 
 091. TIAGO: O que tem nesses cadernos que assusta tanto um coronel?
     치아구: 그 노트에 뭐가 있길래 대령이 그렇게 겁을 내요?
@@ -304,7 +304,7 @@
     베아트리스: 엘레나, 오늘은 여기서 주무시면 안 돼요. 내일도요.
 
 097. HELENA: Eu durmo onde eu quiser, Beatriz. ...Mas hoje aceito o sofá de alguém.
-    엘레나: 난 내가 자고 싶은 데서 자, 베아트리스. …근데 오늘은 누구네 소파 신세 질게.
+    엘레나: 난 내가 자고 싶은 데서 자요, 베아트리스. …근데 오늘은 누구네 소파 신세 질게요.
 
 098. WESLEY: O sofá lá de casa é de couro. Rasgado, mas é couro.
     웨슬리: 우리 집 소파는 가죽이에요. 찢어졌지만 가죽은 가죽이에요.
@@ -340,7 +340,7 @@
     치아구: 내 전화. 발신자 표시 제한.
 
 109. BEATRIZ: Viva-voz. Você é parte da conversa, Tiago. Pode gravar. Grava.
-    베아트리스: 스피커로요. 당신은 대화 당사자예요, 치아구. 녹음해도 돼요. 녹음해요.
+    베아트리스: 스피커로요. 치아구는 대화 당사자예요, 치아구. 녹음해도 돼요. 녹음해요.
 
 110. TIAGO: Alô?
     치아구: 여보세요?

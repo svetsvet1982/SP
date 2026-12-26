@@ -46,7 +46,7 @@
     웨슬리: 또 시작이다.
 
 011. ANA CLARA: Corvo é alguém que vê tudo de cima. Alguém lá de dentro.
-    아나 클라라: 까마귀는 위에서 다 내려다보는 존재야. 안쪽에 있는 누군가라고.
+    아나 클라라: 까마귀는 위에서 다 내려다보는 존재예요. 안쪽에 있는 누군가라고요.
 
 012. DIGO: Ou alguém que gosta de Edgar Allan Poe.
     지구: 아니면 에드거 앨런 포 팬이거나.
@@ -55,7 +55,7 @@
     아나 클라라: 그럴 수도. 그래도 난 내부자에 걸래요.
 
 014. HELENA: Apostar não é apurar, Ana Clara. Cadê os papéis, Tiago?
-    엘레나: 내기는 취재가 아니에요, 아나 클라라. 서류 어디 있어, 치아구?
+    엘레나: 내기는 취재가 아니야, 아나 클라라. 서류 어디 있어, 치아구?
 
 015. TIAGO: Aqui. Num saco plástico, como a Beatriz mandou.
     치아구: 여기요. 베아트리스가 시킨 대로 비닐봉지에 넣어 뒀어요.
@@ -67,13 +67,13 @@
     치아구: 나만 만졌어요, 노란 장갑 끼고. 그나저나 예쁘던데요.
 
 018. HELENA: Então vamos ao que interessa. Digo, você trabalhou a noite toda?
-    엘레나: 그럼 본론으로 가요. 지구, 밤새 작업했어요?
+    엘레나: 그럼 본론으로 가자. 지구, 밤새 작업했어?
 
 019. DIGO: A noite toda. E tenho números. Muitos números.
     지구: 밤새요. 숫자가 나왔어요. 아주 많이요.
 
 020. TIAGO: Fala. A gente tá ouvindo.
-    치아구: 말해 봐요. 다 듣고 있어요.
+    치아구: 말해 봐. 다 듣고 있어.
 
 021. DIGO: Primeiro: são quarenta e sete notas fiscais. De março a agosto deste ano.
     지구: 첫째, 영수증은 마흔일곱 장이에요. 올해 3월부터 8월까지.
@@ -88,13 +88,13 @@
     지구: 하나도요. 고객이 딱 하나. 그것부터 이상해요.
 
 025. TIAGO: E os valores?
-    치아구: 금액은요?
+    치아구: 금액은?
 
 026. DIGO: Eu comparei com o Portal da Transparência. Os contratos existem. Estão lá.
     지구: 투명성 포털이랑 대조해 봤어요. 계약은 실제로 있어요. 거기 올라와 있어요.
 
 027. HELENA: Os contratos existem. Isso não quer dizer que as notas são verdadeiras.
-    엘레나: 계약이 있다. 그렇다고 영수증이 진짜라는 뜻은 아니죠.
+    엘레나: 계약이 있다. 그렇다고 영수증이 진짜라는 뜻은 아니지.
 
 028. DIGO: Calma, dona Helena. Chego lá. Agora, o arroz.
     지구: 잠깐만요, 엘레나 선생님. 거기까지 갈게요. 먼저 쌀.
@@ -112,7 +112,7 @@
     지구: 슈퍼마켓 여섯 곳을 조사했어요. 평균 1킬로에 6헤알이에요.
 
 033. TIAGO: Então o quilo na nota custa o triplo.
-    치아구: 그럼 영수증의 킬로당 가격이 세 배네요.
+    치아구: 그럼 영수증의 킬로당 가격이 세 배네.
 
 034. DIGO: Exatamente o triplo. Dezoito contra seis. Três vezes mais.
     지구: 정확히 세 배요. 18 대 6. 세 배 비싸요.
@@ -124,7 +124,7 @@
     지구: 그렇죠. 많이 사면 덜 내요. 근데 여기선 시청이 더 냈어요.
 
 037. TIAGO: E quanto arroz eles venderam?
-    치아구: 쌀을 얼마나 팔았는데요?
+    치아구: 쌀을 얼마나 팔았는데?
 
 038. DIGO: Duzentas toneladas em seis meses. Só de arroz.
     지구: 여섯 달에 200톤이요. 쌀만요.
@@ -145,13 +145,13 @@
     웨슬리: 그럼 그 값은 누가 치르는데요?
 
 044. TIAGO: Ei, essa frase é minha.
-    치아구: 어이, 그건 내 대사예요.
+    치아구: 어이, 그건 내 대사야.
 
 045. WESLEY: Agora é da agência, chefe.
     웨슬리: 이제 에이전시 거예요, 대장.
 
 046. HELENA: E o feijão? A carne? Você olhou o resto?
-    엘레나: 콩은? 고기는? 나머지도 봤어요?
+    엘레나: 콩은? 고기는? 나머지도 봤어?
 
 047. DIGO: Olhei. Feijão, o dobro. Carne moída, duas vezes e meia.
     지구: 봤어요. 콩은 두 배. 다진 고기는 두 배 반.
@@ -166,28 +166,28 @@
     지구: 저도 그 생각 했어요. 다른 납품업체들은 거의 시장가로 받아요.
 
 051. TIAGO: Quais outros fornecedores?
-    치아구: 다른 납품업체 어디요?
+    치아구: 다른 납품업체 어디?
 
 052. DIGO: A prefeitura compra de umas vinte empresas. Dezessete cobram preço normal.
     지구: 시청은 스무 곳 정도에서 사요. 그중 열일곱 곳은 정상 가격이에요.
 
 053. ANA CLARA: E três cobram o triplo. Adivinha quais.
-    아나 클라라: 그리고 세 곳이 세 배를 받는다. 어딘지 맞혀 봐.
+    아나 클라라: 그리고 세 곳이 세 배를 받는다. 어딘지 맞혀 봐요.
 
 054. DIGO: NutriMais, Sabor Escolar e Prato Cheio. As três do envelope.
     지구: NutriMais, 사보르 에스콜라르, 프라투 셰이우. 봉투 속 그 세 곳.
 
 055. TIAGO: Os números não mentem, né, Digo?
-    치아구: 숫자는 거짓말 안 한다, 그거죠, 지구?
+    치아구: 숫자는 거짓말 안 한다, 그거지, 지구?
 
 056. DIGO: Os números não mentem. As pessoas, sim.
     지구: 숫자는 거짓말 안 해요. 사람이 하죠.
 
 057. HELENA: Muito bonito. Mas agora eu quero saber outra coisa.
-    엘레나: 아주 멋져요. 그런데 이제 다른 걸 알고 싶네요.
+    엘레나: 아주 멋져. 그런데 이제 다른 걸 알고 싶네.
 
 058. HELENA: Como você sabe que o Corvo não fabricou essas notas?
-    엘레나: 코르부가 이 영수증을 위조하지 않았다는 건 어떻게 알아요?
+    엘레나: 코르부가 이 영수증을 위조하지 않았다는 건 어떻게 알아?
 
 059. DIGO: Pela chave de acesso. Toda nota eletrônica tem uma, com quarenta e quatro números.
     지구: 접근 키로요. 전자 영수증엔 다 있어요, 숫자 마흔네 자리짜리.
@@ -196,7 +196,7 @@
     지구: 재무국 사이트에서 조회했어요. 한 장 한 장.
 
 061. TIAGO: E aí?
-    치아구: 그래서요?
+    치아구: 그래서?
 
 062. DIGO: Quarenta e seis existem. São autênticas. Uma não aparece no sistema.
     지구: 마흔여섯 장은 있어요. 진본이에요. 한 장이 시스템에 안 나와요.
@@ -208,7 +208,7 @@
     지구: 마지막 거요. 뒷면에 질문이 적힌 그거.
 
 065. TIAGO: Então essa o Corvo pode ter inventado. Ou ela vem de outro lugar.
-    치아구: 그럼 그건 코르부가 지어냈을 수도 있겠네요. 아니면 다른 데서 왔거나.
+    치아구: 그럼 그건 코르부가 지어냈을 수도 있겠네. 아니면 다른 데서 왔거나.
 
 066. DIGO: Ou é cópia de um documento interno. E o código FZ aparece em todas.
     지구: 아니면 내부 문서 사본이거나요. 그리고 FZ 코드는 전부에 찍혀 있어요.
@@ -220,7 +220,7 @@
     지구: 아직 몰라요. 밤새 찾았는데. 아무것도 없어요.
 
 069. HELENA: Bom. Notas autênticas. Preço três vezes maior. E agora?
-    엘레나: 좋아요. 진짜 영수증. 세 배 비싼 가격. 그래서 이제?
+    엘레나: 좋아. 진짜 영수증. 세 배 비싼 가격. 그래서 이제?
 
 070. TIAGO: Agora a gente tem uma pauta, Helena. Uma pauta de verdade.
     치아구: 이제 기삿거리가 생긴 거죠, 엘레나. 진짜 기삿거리요.
@@ -247,7 +247,7 @@
     아나 클라라: 여러분, 진정해요. 두 분 다 맞는 말 아니에요?
 
 078. HELENA: Não. Só eu tenho razão. Ele tem pressa.
-    엘레나: 아니요. 나만 맞아요. 얘는 급한 거고.
+    엘레나: 아니. 나만 맞아. 얘는 급한 거고.
 
 079. TIAGO: Eu tenho pressa porque tem criança comendo bolacha no almoço!
     치아구: 급하죠, 애들이 점심으로 비스킷을 먹고 있으니까요!
@@ -298,7 +298,7 @@
     웨슬리: 그럼 난요? 여기서 종이만 보고 있어요, 아니면 거리로 나가요?
 
 095. TIAGO: Daqui a pouco. Digo, e as empresas? Quem são os donos?
-    치아구: 조금 있다가요. 지구, 업체들은요? 주인이 누구예요?
+    치아구: 조금 있다가. 지구, 업체들은? 주인이 누구야?
 
 096. DIGO: Isso eu ia mostrar agora. Olha a data de abertura das três.
     지구: 지금 그거 보여 드리려던 참이에요. 세 곳 설립일 보세요.
@@ -319,16 +319,16 @@
     웨슬리: 같은 날 세운 회사 세 개. 쌍둥이네, 친구.
 
 102. ANA CLARA: Trigêmeas.
-    아나 클라라: 세쌍둥이지.
+    아나 클라라: 세쌍둥이죠.
 
 103. HELENA: Isso já é interessante. Quem são os sócios?
-    엘레나: 이건 흥미롭네요. 지분 가진 사람은 누구예요?
+    엘레나: 이건 흥미롭네. 지분 가진 사람은 누구야?
 
 104. DIGO: Cada uma tem um sócio diferente. Nomes comuns. Nenhum tem outra empresa.
     지구: 각각 소유주가 달라요. 흔한 이름들. 다른 회사를 가진 사람은 없어요.
 
 105. TIAGO: Ninguém abre empresa de alimentação do nada e vende milhões no primeiro ano.
-    치아구: 아무도 갑자기 식품 회사 차려서 첫해에 수백만을 팔진 않아요.
+    치아구: 아무도 갑자기 식품 회사 차려서 첫해에 수백만을 팔진 않아.
 
 106. DIGO: Vendem desde o primeiro mês. O primeiro contrato saiu em fevereiro de vinte e dois.
     지구: 첫 달부터 팔았어요. 첫 계약이 22년 2월에 나왔거든요.
@@ -340,13 +340,13 @@
     지구: 아무것도 없이요. 사이트도 없고. 되는 전화번호도 없어요. 세 곳 다 걸어 봤어요.
 
 109. TIAGO: E o que aconteceu?
-    치아구: 그래서 어떻게 됐어요?
+    치아구: 그래서 어떻게 됐어?
 
 110. DIGO: NutriMais: caixa postal. Sabor Escolar: número não existe. Prato Cheio: uma pizzaria.
     지구: NutriMais는 음성사서함. 사보르 에스콜라르는 없는 번호. 프라투 셰이우는 피자집.
 
 111. WESLEY: Uma pizzaria? Pediu uma de calabresa, pelo menos?
-    웨슬리: 피자집? 칼라브레자 피자라도 시켰어요?
+    웨슬리: 피자집? 칼라브레자 피자라도 시켰어?
 
 112. DIGO: Pedi. Chegou fria.
     지구: 시켰죠. 식어서 왔어요.
@@ -364,7 +364,7 @@
     아나 클라라: 그거예요! 현장! 저한테 맡겨요, 지금 갈게요.
 
 117. TIAGO: Calma, Ana Clara. Primeiro a gente vê o endereço.
-    치아구: 잠깐, 아나 클라라. 일단 주소부터 봐요.
+    치아구: 잠깐, 아나 클라라. 일단 주소부터 보자.
 
 118. BEATRIZ: E ninguém vai a lugar nenhum sem me avisar. Combinado?
     베아트리스: 그리고 저한테 말 안 하고 아무 데도 가지 마세요. 약속해요?
@@ -394,16 +394,16 @@
     아나 클라라: 저 거기 다녔어요. 1학년부터 8학년까지.
 
 127. TIAGO: Sério? Então você conhece a escola.
-    치아구: 정말요? 그럼 그 학교 잘 알겠네요.
+    치아구: 정말? 그럼 그 학교 잘 알겠네.
 
 128. ANA CLARA: Conheço a escola, a diretora e a merendeira. Ou conhecia.
     아나 클라라: 학교도, 교장 선생님도, 급식 아주머니도 알아요. 알았었죠.
 
 129. HELENA: Guarda isso, Ana Clara. Primeiro, as empresas. Depois, a escola.
-    엘레나: 그건 아껴 둬요, 아나 클라라. 먼저 업체, 그다음 학교.
+    엘레나: 그건 아껴 둬, 아나 클라라. 먼저 업체, 그다음 학교.
 
 130. TIAGO: Digo, o endereço. Onde ficam as três empresas?
-    치아구: 지구, 주소요. 세 업체는 어디 있어요?
+    치아구: 지구, 주소. 세 업체는 어디 있어?
 
 131. DIGO: Tá na ficha da Receita Federal. Começo pela NutriMais.
     지구: 연방국세청 등록 정보에 있어요. NutriMais부터 볼게요.
@@ -415,7 +415,7 @@
     웨슬리: 이타케라는 알아요. 거기 배달 많이 했어요.
 
 134. TIAGO: E a Sabor Escolar?
-    치아구: 사보르 에스콜라르는요?
+    치아구: 사보르 에스콜라르는?
 
 135. DIGO: Espera, tá carregando. A internet desse prédio é do século passado.
     지구: 잠깐만요, 로딩 중이에요. 이 건물 인터넷은 지난 세기 거예요.
@@ -433,7 +433,7 @@
     지구: 찾았어요. 사보르 에스콜라르, 피탕게이라스 거리 412번지. 이타케라.
 
 140. ANA CLARA: O mesmo endereço?
-    아나 클라라: 같은 주소?
+    아나 클라라: 같은 주소요?
 
 141. DIGO: O mesmo número. Sem sala, sem andar, sem nada.
     지구: 같은 번지요. 호수도, 층도, 아무것도 없이.
@@ -460,7 +460,7 @@
     엘레나: 회사 세 개. 하루. 주소 하나.
 
 149. TIAGO: Wesley, amanhã às sete. Itaquera. Leva a câmera.
-    치아구: 웨슬리, 내일 일곱 시. 이타케라. 카메라 챙겨요.
+    치아구: 웨슬리, 내일 일곱 시. 이타케라. 카메라 챙겨.
 
 150. WESLEY: E dois capacetes, chefe. Vamos ver o que tem no quatrocentos e doze.
     웨슬리: 헬멧도 두 개요, 대장. 412번지에 뭐가 있는지 보러 가죠.

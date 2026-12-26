@@ -64,7 +64,7 @@
     지구: 거는 중이에요! 여보세요? 여자, 58세, 기절했어요. 심장이 안 좋아요.
 
 017. WESLEY: Ela tá respirando. Fraco, mas tá. Afrouxa a gola dela.
-    웨슬리: 숨은 쉬어. 약하지만 쉬고 있어. 옷깃 좀 풀어 줘.
+    웨슬리: 숨은 쉬어요. 약하지만 쉬고 있어요. 옷깃 좀 풀어 줘요.
 
 018. ZÉ: O remédio! Ela toma remédio às oito. Tá na bolsa, eu sei.
     제: 약! 여덟 시마다 약 먹잖아. 가방에 있어, 내가 알아.
@@ -103,7 +103,7 @@
     지구: 파일에 있었잖아요. 아나 클라라가 읊었죠. "벨라비스타 심장병원에서 정기 진료."
 
 030. WESLEY: E "faltou à última consulta". Eles sabiam que ela não tava se cuidando.
-    웨슬리: 그리고 "지난번 진료에 안 감". 몸 안 챙기는 걸 그놈들이 알고 있었어.
+    웨슬리: 그리고 "지난번 진료에 안 감". 몸 안 챙기는 걸 그놈들이 알고 있었어요.
 
 031. BEATRIZ: Sabiam que ela era o coração da equipe. Literalmente.
     베아트리스: 이 팀의 심장이 엘레나라는 걸 알았던 거죠. 말 그대로.
@@ -175,7 +175,7 @@
     베아트리스: 들었어요. 그리고 대기실에서 결론 내리는 일은 없을 거예요.
 
 054. WESLEY: Ela ia dizer isso. Se tivesse aqui, ela ia dizer exatamente isso.
-    웨슬리: 엘레나라면 그렇게 말했을 거야. 여기 있었으면 딱 그렇게.
+    웨슬리: 엘레나라면 그렇게 말했을 거예요. 여기 있었으면 딱 그렇게요.
 
 055. TIAGO: Ela vai dizer. Ela vai sair dessa e vai brigar comigo de novo.
     치아구: 말할 거야. 이겨 내고 나랑 또 싸울 거야.
@@ -190,7 +190,7 @@
     치아구: 여덟 시에 나와. 웨슬리가 데리러 가.
 
 059. WESLEY: Busco. E conto no carro. Não por mensagem.
-    웨슬리: 데리러 갈게. 차에서 말할게. 문자로 말고.
+    웨슬리: 데리러 갈게요. 차에서 말할게요. 문자로 말고요.
 
 060. TIAGO: É o Marcos. De Brasília. Alô, Marcos.
     치아구: 마르쿠스예요. 브라질리아. 여보세요, 마르쿠스.
@@ -289,13 +289,13 @@
     치아구: 카테터 검사 중이야. 안정됐어, 아나.
 
 092. ANA CLARA: Hospital do Coração da Bela Vista. Igual na ficha. Eu li isso, Tiago.
-    아나 클라라: 벨라비스타 심장병원. 파일에 있던 그대로. 내가 그걸 읽었어요, 치아구.
+    아나 클라라: 벨라비스타 심장병원. 파일에 있던 그대로. 제가 그걸 읽었어요, 치아구.
 
 093. ANA CLARA: Eu li em voz alta pra vocês. E não fiz nada.
     아나 클라라: 여러분한테 소리 내서 읽어 줬어요. 그리고 아무것도 안 했어요.
 
 094. BEATRIZ: Fazer o quê? Você leu uma ficha. Você não causou uma arritmia.
-    베아트리스: 뭘 해요? 당신은 파일을 읽었을 뿐이에요. 부정맥을 일으킨 게 아니에요.
+    베아트리스: 뭘 해요? 아나는 파일을 읽었을 뿐이에요. 부정맥을 일으킨 게 아니에요.
 
 095. ANA CLARA: Hoje o Bruno perguntou se eu tinha os ganchos da "velha cardíaca".
     아나 클라라: 오늘 브루누가 "심장 할머니" 먹잇감 다 썼냐고 물었어요.
@@ -304,7 +304,7 @@
     아나 클라라: 여섯 시에 벨라비스타에 구급차 왔다는 얘기를 했어요. 벌써 알고 있다고.
 
 097. WESLEY: Às seis. Ela caiu às quatro e pouco.
-    웨슬리: 여섯 시. 엘레나는 네 시 조금 넘어서 쓰러졌는데.
+    웨슬리: 여섯 시. 엘레나는 네 시 조금 넘어서 쓰러졌는데요.
 
 098. TIAGO: Eles têm alguém olhando a nossa porta. Ou ouvindo.
     치아구: 우리 문 앞을 보는 누군가가 있는 거야. 아니면 듣는 누군가.
@@ -325,7 +325,7 @@
     엘레나: 치아구. 얼굴이 엉망이네.
 
 104. TIAGO: Você também, Helena. Pela primeira vez a gente combina.
-    치아구: 당신도요, 엘레나. 처음으로 우리 둘이 똑같네요.
+    치아구: 선생님도요, 엘레나. 처음으로 우리 둘이 똑같네요.
 
 105. HELENA: Engraçadinho. Que horas são?
     엘레나: 웃기긴. 몇 시야?
@@ -448,7 +448,7 @@
     엘레나: 화난 채로 내보내지 않겠다고. 화나면 이름을 틀려.
 
 145. TIAGO: Prometo. Mas você vai estar lá pra conferir.
-    치아구: 약속해요. 근데 당신이 거기서 확인해 줄 거잖아요.
+    치아구: 약속해요. 근데 선생님이 거기서 확인해 주실 거잖아요.
 
 146. HELENA: Talvez. Talvez não. Meu coração não assina contrato, Tiago.
     엘레나: 어쩌면. 아닐 수도. 내 심장은 계약서에 서명을 안 해, 치아구.

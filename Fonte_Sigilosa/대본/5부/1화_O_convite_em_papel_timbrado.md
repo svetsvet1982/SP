@@ -28,7 +28,7 @@
     웨슬리: 부잣집 결혼식은 빨간 밀랍 봉인 같은 거 안 해요, 제.
 
 005. ANA CLARA: Nem com entregador de luva branca. Ele nem pediu assinatura.
-    아나 클라라: 흰 장갑 낀 배달원도 안 오고. 그 사람 서명도 안 받아 갔어.
+    아나 클라라: 흰 장갑 낀 배달원도 안 오고. 그 사람 서명도 안 받아 갔어요.
 
 006. TIAGO: Papel timbrado, envelope creme, brasão sem país. Tudo muito bem pensado.
     치아구: 공식 레터헤드, 크림색 봉투, 나라 없는 문장. 전부 아주 잘 계산된 거야.
@@ -79,7 +79,7 @@
     지구: 노르드비크 미네랄스. 40년 전 노르하븐에서 설립. 북유럽의 작은 왕국이에요.
 
 022. ANA CLARA: Norrhavn? Nunca ouvi falar. Fica onde, no mapa?
-    아나 클라라: 노르하븐? 처음 들어 봐. 지도에서 어디야?
+    아나 클라라: 노르하븐? 처음 들어 봐요. 지도에서 어디예요?
 
 023. DIGO: Entre muito gelo e muito dinheiro. Cinco milhões de habitantes, um fundo soberano enorme.
     지구: 엄청난 얼음과 엄청난 돈 사이요. 인구 500만에 거대한 국부펀드.
@@ -91,7 +91,7 @@
     지구: 「플로레스타 비바 노르드비크」. 아마존 탄소 상쇄 프로젝트예요. 나무 사진이 잔뜩.
 
 026. WESLEY: Foto de drone. Bonita demais pra ser verdade.
-    웨슬리: 드론 사진. 진짜라기엔 너무 예뻐.
+    웨슬리: 드론 사진. 진짜라기엔 너무 예뻐요.
 
 027. DIGO: Eles vendem crédito de carbono dessa floresta. Para empresas europeias compensarem a poluição delas.
     지구: 그 숲의 탄소 배출권을 팔아요. 유럽 기업들이 자기네 오염을 상쇄하라고.
@@ -112,7 +112,7 @@
     지구: 광물 탐사 신청이 있어요. 수십 건. 미나스엔 리튬, 북부엔 희토류.
 
 033. ANA CLARA: No norte. Perto da terra do Waiuru?
-    아나 클라라: 북부. 와이우루 씨네 땅 근처?
+    아나 클라라: 북부. 와이우루 씨네 땅 근처요?
 
 034. DIGO: Três pedidos encostam na Terra Indígena Ararirá. Um deles entra lá dentro.
     지구: 세 건이 아라리라 원주민 보호구역에 붙어 있어요. 하나는 안까지 들어가고요.
@@ -163,7 +163,7 @@
     치아구: 알아요, 엘레나. 서랍에 둘게요. 초대장 옆에.
 
 050. WESLEY: Falando no convite. Eu fotografei o carro do entregador ontem. Da janela.
-    웨슬리: 초대장 얘기 나온 김에. 어제 창문에서 배달원 차를 찍었어.
+    웨슬리: 초대장 얘기 나온 김에. 어제 창문에서 배달원 차를 찍었어요.
 
 051. WESLEY: Carro preto. Placa azul. Corpo diplomático.
     웨슬리: 검은 차. 파란 번호판. 외교단 차량.
@@ -367,7 +367,7 @@
     엘레나: 아무한테도, 치아구. 펠리피 이후의 규칙이야. 마르쿠스 벌주는 거 아니야.
 
 118. WESLEY: Ouvi "carro" e "mil quilômetros" da escada. Eu dirijo. Ninguém mais encosta no volante.
-    웨슬리: 계단에서 '차'랑 '천 킬로'가 들리던데. 운전은 내가 해. 아무도 핸들 손대지 마.
+    웨슬리: 계단에서 '차'랑 '천 킬로'가 들리던데요. 운전은 제가 해요. 아무도 핸들 손대지 마요.
 
 119. BEATRIZ: Eu vou de avião, como gente civilizada. Chego na segunda.
     베아트리스: 전 비행기로 갈게요, 문명인답게. 월요일에 도착해요.
@@ -388,10 +388,10 @@
     지구: 밤 열한 시. 네 시간째 도로 위. 거의 히베이랑 프레투예요.
 
 125. WESLEY: E eu ainda tô inteiro. Alguém me passa um pastel.
-    웨슬리: 난 아직 멀쩡해. 누가 파스텔 하나만 줘.
+    웨슬리: 전 아직 멀쩡해요. 누가 파스텔 하나만 줘요.
 
 126. ANA CLARA: Toma, mano. O último de carne. O Digo comeu seis.
-    아나 클라라: 자, 여기. 고기 마지막 거. 지구가 여섯 개 먹었어.
+    아나 클라라: 자, 여기. 고기 마지막 거. 지구가 여섯 개 먹었어요.
 
 127. DIGO: Cinco. E meio. Gente, eu tô lendo o texto do Marco dos Minerais. Inteiro.
     지구: 다섯 개 반. 여러분, 저 핵심광물 규제법 전문 읽고 있어요. 통째로.
@@ -409,7 +409,7 @@
     웨슬리: 새벽 두 시. 우베를란지아 주유소. 다리 펴게 5분.
 
 132. ANA CLARA: Nossa, que frio. Ninguém me avisou que Minas tem inverno de madrugada.
-    아나 클라라: 와, 춥다. 미나스 새벽엔 겨울이라고 아무도 안 알려 줬잖아.
+    아나 클라라: 와, 춥다. 미나스 새벽엔 겨울이라고 아무도 안 알려 줬잖아요.
 
 133. TIAGO: Meu celular. O Marcos, de novo. Às duas da manhã.
     치아구: 내 휴대폰. 또 마르쿠스야. 새벽 두 시에.

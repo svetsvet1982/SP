@@ -31,10 +31,10 @@
     지구: 마르쿠스 비법이에요. 방에 젖은 수건 걸어 두면 코피 안 나고 일어나요.
 
 006. ANA CLARA: Eu acordei com o nariz sangrando. Então o truque é mentira.
-    아나 클라라: 난 코피 나서 깼는데. 그럼 그 비법 거짓말이네.
+    아나 클라라: 전 코피 나서 깼는데요. 그럼 그 비법 거짓말이네요.
 
 007. TIAGO: Ou você pendurou a toalha seca. Digo, achou alguma coisa?
-    치아구: 아니면 수건을 마른 채로 걸었거나. 지구, 뭐 좀 찾았어요?
+    치아구: 아니면 수건을 마른 채로 걸었거나. 지구, 뭐 좀 찾았어?
 
 008. DIGO: Achei. Mas espera o Marcos. Ele pediu pra ninguém falar disso sem ele.
     지구: 찾았어요. 근데 마르쿠스 기다려요. 자기 없을 때 아무도 그 얘기 하지 말래요.
@@ -109,7 +109,7 @@
     마르쿠스: 그렇지. 이제 멋진 부분이 나와. 'Pix 예산'이라고 들어 봤어?
 
 032. ANA CLARA: Pix? Tipo o Pix do celular? Que eu uso pra pagar o açaí?
-    아나 클라라: Pix요? 휴대폰 Pix요? 내가 아사이 값 낼 때 쓰는 거?
+    아나 클라라: Pix요? 휴대폰 Pix요? 제가 아사이 값 낼 때 쓰는 거요?
 
 033. MARCOS: O nome oficial é "transferência especial". Mas todo mundo chama de Pix. Por quê?
     마르쿠스: 공식 명칭은 '특별 이전'이야. 근데 다들 Pix라고 불러. 왜일까?
@@ -148,7 +148,7 @@
     지구: 이론상으론요. 실제론 데이터 절반이 비어 있어요. 이 칸 보세요. 「용도: 미기재.」
 
 045. WESLEY: "Não informado." Quarenta vezes seguidas.
-    웨슬리: '미기재'. 40번 연속이네.
+    웨슬리: '미기재'. 40번 연속이네요.
 
 046. MARCOS: A lei manda. O sistema finge que obedece. Brasília é isso.
     마르쿠스: 법은 명령하고, 시스템은 따르는 척하지. 브라질리아가 그래.
@@ -226,7 +226,7 @@
     지구: 됐어요. 여러분, TV로 와서 보세요. 두 칸. 왼쪽은 장부. 오른쪽은 예산 배정.
 
 071. TIAGO: Foi meia hora mesmo, Wesley. Ganhou a aposta.
-    치아구: 정말 30분 걸렸네요, 웨슬리. 내기 이겼어요.
+    치아구: 정말 30분 걸렸네, 웨슬리. 내기 이겼어.
 
 072. DIGO: Vou mostrar três. Primeiro pagamento pra V.: catorze de março do ano passado. Oitocentos mil.
     지구: 세 개 보여 드릴게요. V.에게 간 첫 번째. 작년 3월 14일. 80만 헤알.
@@ -250,13 +250,13 @@
     지구: 7월 4일. 또 그 세 의원. Pix 예산. 똑같아요.
 
 079. WESLEY: Dois dias depois de novo. Que estranho.
-    웨슬리: 또 이틀 뒤네. 이상하다.
+    웨슬리: 또 이틀 뒤네요. 이상해요.
 
 080. ANA CLARA: Estranho nada. Isso tá parecendo combinado.
-    아나 클라라: 이상하긴 뭐가. 짜고 치는 것 같은데.
+    아나 클라라: 이상하긴 뭐가요. 짜고 치는 것 같은데요.
 
 081. TIAGO: Calma. A gente ainda não sabe o que uma coisa tem a ver com a outra.
-    치아구: 진정해요. 둘이 무슨 관계인지 아직 몰라요.
+    치아구: 진정해. 둘이 무슨 관계인지 아직 몰라.
 
 082. HELENA: Exato. Duas vezes ainda pode ser coincidência. Digo, tem mais?
     엘레나: 맞아. 두 번은 아직 우연일 수 있어. 지구, 더 있어?
@@ -376,7 +376,7 @@
     지구: 죄송해요, 변호사님! 너무 신나서요.
 
 121. TIAGO: Digo, e a cidade? Você disse "a mesma cidade de sempre".
-    치아구: 지구, 그 도시는요? '늘 가던 그 도시'라고 했잖아요.
+    치아구: 지구, 그 도시는? '늘 가던 그 도시'라고 했잖아.
 
 122. DIGO: Isso. Eu somei tudo por destino. Qual cidade recebeu mais dinheiro dos três.
     지구: 맞아요. 전부 도착지별로 합쳐 봤어요. 세 사람한테 돈을 제일 많이 받은 도시.
@@ -388,7 +388,7 @@
     지구: 틀렸어요. 큰 도시도 아니고. 중간 도시도 아니에요.
 
 125. WESLEY: Fala logo, Digo. O café tá esfriando.
-    웨슬리: 빨리 말해요, 지구. 커피 식어요.
+    웨슬리: 빨리 말해, 지구. 커피 식어.
 
 126. DIGO: São Miguel da Vereda. Goiás. Já ouviram falar?
     지구: 상 미게우 다 베레다. 고이아스. 들어 봤어요?
@@ -400,7 +400,7 @@
     지구: 4,200만 헤알이에요. 예산 한 건으로요. 바헤투 의원 거예요.
 
 129. TIAGO: Quarenta e dois milhões? Numa cidade que nem o Marcos conhece?
-    치아구: 4,200만이요? 마르쿠스도 모르는 도시에?
+    치아구: 4,200만? 마르쿠스도 모르는 도시에?
 
 130. HELENA: Quantas pessoas moram lá, Digo?
     엘레나: 거기 몇 명이나 살아, 지구?
@@ -409,13 +409,13 @@
     지구: 통계청 기준으로 주민 8,100명이요.
 
 132. ANA CLARA: Oito mil? Cabe todo mundo num estádio pequeno.
-    아나 클라라: 8천 명? 작은 경기장 하나에 다 들어가겠네.
+    아나 클라라: 8천 명? 작은 경기장 하나에 다 들어가겠네요.
 
 133. HELENA: Quarenta e dois milhões dá mais de cinco mil reais por habitante.
     엘레나: 4,200만이면 주민 1인당 5천 헤알이 넘어.
 
 134. TIAGO: E o portal diz pra que é o dinheiro?
-    치아구: 그럼 포털에 그 돈이 뭐에 쓰이는지 나와요?
+    치아구: 그럼 포털에 그 돈이 뭐에 쓰이는지 나와?
 
 135. DIGO: Claro que não. "Objeto: não informado." É emenda Pix, lembra?
     지구: 당연히 안 나오죠. 「용도: 미기재.」 Pix 예산이잖아요, 기억나요?
@@ -433,7 +433,7 @@
     지구: 시청 페이지 찾았어요. 그리고 시 관보도요, PDF로.
 
 140. TIAGO: E aí? O que eles dizem que fizeram com o dinheiro?
-    치아구: 그래서요? 그 돈으로 뭘 했다고 해요?
+    치아구: 그래서? 그 돈으로 뭘 했다고 해?
 
 141. DIGO: Tem uma foto de abril do ano passado. Pedra fundamental. Faixa, banda, deputado sorrindo.
     지구: 작년 4월 사진이 있어요. 기공식이요. 현수막, 악단, 웃는 의원.
@@ -445,7 +445,7 @@
     지구: 바헤투요. 새것 같은 흰 안전모 쓰고. 손엔 금색 삽 들고.
 
 144. ANA CLARA: Pá dourada. Clássico. Ninguém nunca cavou nada com pá dourada.
-    아나 클라라: 금색 삽. 전형적이네. 금색 삽으로 뭘 판 사람은 아무도 없어.
+    아나 클라라: 금색 삽. 전형적이네요. 금색 삽으로 뭘 판 사람은 아무도 없어요.
 
 145. HELENA: E o que tá escrito na faixa?
     엘레나: 현수막엔 뭐라고 쓰여 있어?

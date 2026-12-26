@@ -37,13 +37,13 @@
     지구: 여덟 시 십오 분. 그 사람이랑.
 
 008. ANA CLARA: Então eu fico aqui na ponta. De costas pra porta.
-    아나 클라라: 그럼 난 여기 끝자리에 앉을게. 문 등지고.
+    아나 클라라: 그럼 전 여기 끝자리에 앉을게요. 문 등지고요.
 
 009. WESLEY: Ana, ninguém vai te obrigar a nada.
     웨슬리: 아나, 아무도 너한테 뭐 강요 안 해.
 
 010. ANA CLARA: Eu sei, mano. Por isso eu escolho: não vou olhar pra cara dele.
-    아나 클라라: 알아, 오빠. 그러니까 내가 고르는 거야. 그 사람 얼굴 안 볼 거야.
+    아나 클라라: 알아요, 오빠. 그러니까 제가 고르는 거예요. 그 사람 얼굴 안 볼 거예요.
 
 011. DIGO: Eu passei a noite pensando nas senhas. Troquei três vezes.
     지구: 밤새 비밀번호 생각만 했어요. 세 번이나 바꿨는데.
@@ -124,19 +124,19 @@
     베아트리스: 그 전에 법적인 거 하나. 마르쿠스, 변호사가 필요해요. 제가 아니라.
 
 037. MARCOS: Por que não a senhora?
-    마르쿠스: 왜 변호사님은 안 되는데?
+    마르쿠스: 왜 변호사님은 안 돼요?
 
 038. BEATRIZ: Porque eu advogo pra Lume. E a Lume, neste caso, é a vítima.
     베아트리스: 전 루미 변호사니까요. 그리고 이 사건에서 루미는 피해자고요.
 
 039. BEATRIZ: Se eu te defendesse, trairia eles. Já basta uma traição nesta mesa.
-    베아트리스: 제가 당신을 변호하면, 이 사람들을 배신하는 거예요. 이 테이블엔 배신 하나로 충분해요.
+    베아트리스: 제가 마르쿠스를 변호하면, 이 사람들을 배신하는 거예요. 이 테이블엔 배신 하나로 충분해요.
 
 040. DIGO: O Tiago tem uma ideia. Me contou às três da manhã. Eu odiei.
     지구: 치아구한테 아이디어가 있어요. 새벽 세 시에 들었는데. 정말 싫었어요.
 
 041. WESLEY: Se o Digo odiou, deve ser boa.
-    웨슬리: 지구가 싫어했으면, 좋은 거겠네.
+    웨슬리: 지구가 싫어했으면, 좋은 거겠네요.
 
 042. TIAGO: O Quintela acha que o Marcos ainda é dele. Ninguém sabe do carro.
     치아구: 킨텔라는 마르쿠스가 아직 자기 사람인 줄 알아. 차 안 일은 아무도 몰라.
@@ -154,7 +154,7 @@
     엘레나: 한 곳. 이중첩자가 아는 게 거의 없었거든.
 
 047. ANA CLARA: Ótimo. A gente vai pôr o espião deles de novo dentro de casa.
-    아나 클라라: 잘됐네. 그쪽 스파이를 다시 우리 집 안에 들이겠다는 거네.
+    아나 클라라: 잘됐네요. 그쪽 스파이를 다시 우리 집 안에 들이겠다는 거네요.
 
 048. TIAGO: Ele não volta pra dentro. Fica na porta. Só sabe o que a gente deixar.
     치아구: 안으로 들어오는 거 아니야. 문간에 있는 거지. 우리가 허락한 것만 알고.
@@ -217,7 +217,7 @@
     치아구: 알아.
 
 068. ANA CLARA: Você sabe quem é o Corvo. Você e a Helena. Ela nem piscou.
-    아나 클라라: 코르부가 누군지 알죠. 당신이랑 엘레나. 엘레나는 눈도 깜빡 안 했어요.
+    아나 클라라: 코르부가 누군지 알죠. 치아구랑 엘레나. 엘레나는 눈도 깜빡 안 했어요.
 
 069. HELENA: Ana, quanto menos gente souber, menos gente corre perigo.
     엘레나: 아나, 아는 사람이 적을수록, 위험한 사람도 적어.
@@ -256,7 +256,7 @@
     마르쿠스: 이름 하나 있어. 사무에우 브리투. 대법원 20년. 2010년에 내 취재원이었어.
 
 081. ANA CLARA: Fonte dele. Ótimo. Mais uma pessoa que confiou no Marcos.
-    아나 클라라: 저 사람 취재원. 잘됐네. 마르쿠스를 믿었던 사람이 하나 더.
+    아나 클라라: 저 사람 취재원. 잘됐네요. 마르쿠스를 믿었던 사람이 하나 더.
 
 082. DIGO: Peraí. Samuel Britto... O ministro dele tá na lista do Farol. Eu vi ontem.
     지구: 잠깐만요. 사무에우 브리투… 그 사람이 모시는 대법관이 「Farol」 명단에 있어요. 어제 봤어요.
@@ -265,7 +265,7 @@
     지구: 2년 치 동선 기록. 집, 재판관실, 일요일 미사까지.
 
 084. WESLEY: Então o Samuel tem motivo pra ajudar.
-    웨슬리: 그럼 사무에우도 도울 이유가 있네.
+    웨슬리: 그럼 사무에우도 도울 이유가 있네요.
 
 085. HELENA: Motivo não é consentimento. Liga pra ele. Do celular do Digo. Agora.
     엘레나: 이유가 동의는 아니야. 전화해. 지구 휴대폰으로. 지금.
@@ -334,7 +334,7 @@
     베아트리스: 셋. 마르쿠스. 이 사람은 범죄를 저질렀어요. 이용한다고 지워지지 않아요.
 
 107. MARCOS: Eu sei. Depois disso, eu procuro o Ministério Público. Colaboração premiada.
-    마르쿠스: 알아. 이거 끝나면 검찰 찾아갈게. 사법 협조.
+    마르쿠스: 알아요. 이거 끝나면 검찰 찾아갈게요. 사법 협조.
 
 108. BEATRIZ: Quatro: a Renata. Ela devia saber hoje. Não amanhã.
     베아트리스: 넷. 헤나타. 오늘 알아야 해요. 내일이 아니라.
@@ -379,7 +379,7 @@
     아나 클라라: 당신 위해서 한 거 아니에요. 사무에우가 안 다치게 한 거지.
 
 122. WESLEY: Amanhã eu fico no estacionamento do anexo. Teleobjetiva. Se alguém aparecer, eu pego.
-    웨슬리: 내일 난 별관 주차장에 있을게. 망원렌즈. 누가 나타나면, 찍는다.
+    웨슬리: 내일 전 별관 주차장에 있을게요. 망원렌즈. 누가 나타나면, 찍을게요.
 
 123. DIGO: E eu cuido do celular do Marcos. Quem liga, quando, de onde.
     지구: 전 마르쿠스 휴대폰 맡을게요. 누가, 언제, 어디서 거는지.
@@ -454,7 +454,7 @@
     지구: 끊었어요. 41초.
 
 147. WESLEY: Nem uma pausa. Nem um "ahn".
-    웨슬리: 한 번도 안 멈췄어. "어…" 소리 한 번 없이.
+    웨슬리: 한 번도 안 멈췄어요. "어…" 소리 한 번 없이.
 
 148. HELENA: Você respirou depois, Marcos. Do jeito que a Ana falou.
     엘레나: 다음에 숨 쉬었네, 마르쿠스. 아나가 말한 대로.

@@ -48,7 +48,7 @@
     엘레나: 정리해 봐, 지구. 빨리, 우리 취재원 오기 전에.
 
 011. DIGO: Jatinho PR-AUR. Operado pela Céu Azul Táxi Aéreo, em Barueri.
-    지구: 전용기 PR-AUR. 운항은 바후에리의 「세우 아즈우 항공택시」.
+    지구: 전용기 PR-AUR. 운항은 바후에리의 「세우 아주우 항공택시」.
 
 012. DIGO: Dono no papel: Fundo Alvorada Multimercado. Gestora: Aurora Capital. Endereço: logo ali.
     지구: 서류상 소유주는 「알보라다 멀티마켓 펀드」. 운용사는 오로라 캐피털. 주소는 바로 저기.
@@ -129,7 +129,7 @@
     웨슬리: 좋은 아침. 블록 세 바퀴 돌았어요. 여기선 오토바이가 수상한 거예요.
 
 038. ANA CLARA: Suspeita? Aqui tá cheio de motoboy, Wes... Wesley.
-    아나 클라라: 수상하다고? 여기 배달 오토바이 천지인데, 웨스… 웨슬리.
+    아나 클라라: 수상하다고요? 여기 배달 오토바이 천지인데요, 웨스… 웨슬리.
 
 039. WESLEY: Motoboy entrega e some. Motoboy parado, o segurança já fotografa.
     웨슬리: 배달 기사는 배달하고 사라져. 가만히 서 있으면 경비가 바로 사진 찍어.

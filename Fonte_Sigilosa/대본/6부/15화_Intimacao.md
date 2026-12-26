@@ -76,13 +76,13 @@
     치아구: 오늘이 원래 리비아 영상 나가는 날이었지. 대신 소환장을 보냈네.
 
 021. BEATRIZ: Eles te chamam de testemunha. Mas o texto te trata como investigado.
-    베아트리스: 증인이라고 부르지만, 문구는 당신을 피의자로 다뤄요.
+    베아트리스: 증인이라고 부르지만, 문구는 치아구를 피의자로 다뤄요.
 
 022. TIAGO: Testemunha de quê? Do meu próprio crime?
     치아구: 뭘 증언하는데요? 제 범죄를요?
 
 023. BEATRIZ: Exato. "Obtenção ilícita de informações." Eles querem saber como você soube.
-    베아트리스: 바로 그거예요. 「불법 정보 취득」. 당신이 어떻게 알았는지를 알고 싶은 거죠.
+    베아트리스: 바로 그거예요. 「불법 정보 취득」. 치아구가 어떻게 알았는지를 알고 싶은 거죠.
 
 024. DIGO: Achei o requerimento no site do Senado. Tem uma lista de perguntas anexada.
     지구: 상원 사이트에서 요청서 찾았어요. 질문 목록이 첨부돼 있어요.
@@ -97,7 +97,7 @@
     아나 클라라: 비앙카를 원한대요. 귀엽네. 비앙카는 바후에리 경사로에서 죽었는데.
 
 028. BEATRIZ: Não brinca. Eles sabem que a Bianca é você. Querem ouvir isso da boca dele.
-    베아트리스: 농담 말아요. 비앙카가 당신인 거 저쪽도 알아요. 그걸 이 사람 입으로 듣고 싶은 거예요.
+    베아트리스: 농담 말아요. 비앙카가 아나인 거 저쪽도 알아요. 그걸 이 사람 입으로 듣고 싶은 거예요.
 
 029. TIAGO: Então o alvo não é a Pulso. Nem a Sentinela. São as fontes.
     치아구: 그럼 표적은 Pulso가 아니네요. 센티넬라도 아니고. 취재원들이에요.
@@ -244,10 +244,10 @@
     치아구: 웨슬리, 어젯밤에 돌아왔지. 거기 어땠어?
 
 077. WESLEY: Dois dias num carro alugado, na frente do prédio. Asa Norte, quadra comercial.
-    웨슬리: 렌터카 안에서 이틀, 건물 앞에서. 아자 노르치, 상업 블록.
+    웨슬리: 렌터카 안에서 이틀이요, 건물 앞에서. 아자 노르치, 상업 블록.
 
 078. WESLEY: O IP é de uma sala no segundo andar. Placa de "consultoria". Mais nada.
-    웨슬리: IP는 2층 사무실 거야. 「컨설팅」 간판. 그 이상은 없어.
+    웨슬리: IP는 2층 사무실 거예요. 「컨설팅」 간판. 그 이상은 없어요.
 
 079. DIGO: Consultoria de quê?
     지구: 무슨 컨설팅인데요?
@@ -259,13 +259,13 @@
     치아구: 사진은?
 
 082. WESLEY: Novecentas. Porta, carro, placa, calçada. Ainda não olhei nem metade.
-    웨슬리: 900장. 문, 차, 번호판, 인도. 아직 절반도 못 봤어.
+    웨슬리: 900장이요. 문, 차, 번호판, 인도. 아직 절반도 못 봤어요.
 
 083. TIAGO: Olha hoje. Com calma. Foto boa é...
     치아구: 오늘 봐. 천천히. 좋은 사진은…
 
 084. WESLEY: Foto viva. Eu sei. As de lá tão meio mortas.
-    웨슬리: 살아 있는 사진. 알아. 거기서 찍은 건 좀 죽어 있어.
+    웨슬리: 살아 있는 사진. 알아요. 거기서 찍은 건 좀 죽어 있어요.
 
 085. ZÉ: Tiago, sua filha tá subindo. E a mãe dela tá estacionando em fila dupla.
     제: 치아구, 딸 올라간다. 애 엄마는 이중 주차 중이고.
@@ -330,8 +330,8 @@
 105. ZÉ: Parece aquário. Gente lá dentro, sem saber que tá dentro.
     제: 어항 같네. 안에 사람들이 있는데, 자기가 안에 있는 줄 모르는.
 
-106. WESLEY: Essa é a praça de alimentação do shopping. A Lince comendo yakisoba.
-    웨슬리: 이건 쇼핑몰 푸드코트. 야키소바 먹는 린스.
+106. WESLEY: Essa é a praça de alimentação do shopping. A Lince sentada perto do yakisoba.
+    웨슬리: 이건 쇼핑몰 푸드코트. 야키소바 가게 옆에 앉은 린스.
 
 107. ZÉ: Essa que vendia dados de doente? Com essa cara de prima?
     제: 아픈 사람들 정보 팔던 그 여자? 저렇게 사촌 동생 같은 얼굴로?
@@ -361,109 +361,109 @@
     치아구: 웨슬리? 아직 있어? 집 열쇠를 책상에 두고 갔어.
 
 116. WESLEY: Tá do lado do teclado. Senta um minuto. Tô nas fotos de Brasília.
-    웨슬리: 키보드 옆에 있어. 잠깐 앉아. 브라질리아 사진 보는 중이야.
+    웨슬리: 키보드 옆에 있어요. 잠깐 앉아요. 브라질리아 사진 보는 중이에요.
 
 117. TIAGO: Achou o homem do servidor?
     치아구: 서버 남자 찾았어?
 
 118. WESLEY: Não. Achei porta, carro, placa, calçada. Novecentas vezes.
-    웨슬리: 아니. 문, 차, 번호판, 인도. 900번.
+    웨슬리: 아뇨. 문, 차, 번호판, 인도. 900번이요.
 
 119. WESLEY: Essa aqui: quarta-feira, sete e quarenta e dois. A melhor luz que eu peguei lá.
-    웨슬리: 이거. 수요일 일곱 시 사십이 분. 거기서 잡은 빛 중에 제일 좋아.
+    웨슬리: 이거요. 수요일 일곱 시 사십이 분. 거기서 잡은 빛 중에 제일 좋아요.
 
 120. TIAGO: É só uma porta, Wesley.
     치아구: 그냥 문이잖아, 웨슬리.
 
 121. WESLEY: A porta tá no meio. Olha o fundo. Do outro lado da rua.
-    웨슬리: 문은 가운데 있지. 배경을 봐. 길 건너편.
+    웨슬리: 문은 가운데 있죠. 배경을 봐요. 길 건너편.
 
 122. TIAGO: Uma padaria. Toldo verde. Mesas na varanda.
     치아구: 빵집이네. 초록 차양. 테라스에 테이블.
 
 123. WESLEY: Lê o letreiro.
-    웨슬리: 간판 읽어 봐.
+    웨슬리: 간판 읽어 봐요.
 
 124. TIAGO: "Padaria Pão do Planalto." A padaria do Amâncio.
     치아구: 「Padaria Pão do Planalto」. 아만시우네 빵집.
 
 125. WESLEY: A do Marcos. Ele toma café lá toda manhã. Ele mesmo disse hoje.
-    웨슬리: 마르쿠스 단골집. 매일 아침 거기서 커피 마신대. 오늘 자기 입으로 그랬잖아.
+    웨슬리: 마르쿠스 단골집이요. 매일 아침 거기서 커피 마신대요. 오늘 자기 입으로 그랬잖아요.
 
 126. TIAGO: Wesley, metade da Asa Norte toma café lá.
     치아구: 웨슬리, 아자 노르치 사람 절반은 거기서 커피 마셔.
 
 127. WESLEY: Eu sei. Eu também pensei isso. Lá, eu olhava a porta, não a padaria.
-    웨슬리: 알아. 나도 그렇게 생각했어. 거기선 문만 봤지, 빵집은 안 봤어.
+    웨슬리: 알아요. 저도 그렇게 생각했어요. 거기선 문만 봤지, 빵집은 안 봤어요.
 
 128. WESLEY: Hoje fui ampliar uma placa de carro. O carro tava na frente da varanda.
-    웨슬리: 오늘 차 번호판 하나 확대하려고 했어. 그 차가 테라스 앞에 서 있었거든.
+    웨슬리: 오늘 차 번호판 하나 확대하려고 했어요. 그 차가 테라스 앞에 서 있었거든요.
 
 129. TIAGO: E?
     치아구: 그래서?
 
 130. WESLEY: E na varanda tem uma mesa. Dois homens. Um de frente pra câmera.
-    웨슬리: 그리고 테라스에 테이블 하나. 남자 둘. 하나는 카메라 쪽을 보고 있어.
+    웨슬리: 그리고 테라스에 테이블 하나. 남자 둘. 하나는 카메라 쪽을 보고 있어요.
 
 131. TIAGO: Amplia.
     치아구: 확대해.
 
 132. WESLEY: Ampliando. Granulado, mas dá. Teleobjetiva, uns quarenta metros.
-    웨슬리: 확대 중. 입자가 거칠지만 보여. 망원렌즈, 40미터쯤.
+    웨슬리: 확대 중이에요. 입자가 거칠지만 보여요. 망원렌즈, 40미터쯤.
 
 133. TIAGO: O de frente tá sentado reto. Paletó escuro. Xícara na mão.
     치아구: 정면 남자는 꼿꼿이 앉아 있네. 짙은 재킷. 손엔 커피잔.
 
 134. WESLEY: Postura de quartel. Eu conheço esse jeito de sentar.
-    웨슬리: 군대식 자세. 저렇게 앉는 거 알아.
+    웨슬리: 군대식 자세. 저렇게 앉는 거 알아요.
 
 135. TIAGO: E o outro? O de lado?
     치아구: 다른 사람은? 옆으로 앉은 사람.
 
 136. WESLEY: Meio de costas. Camisa azul. Jornal de papel dobrado em cima da mesa.
-    웨슬리: 반쯤 등을 돌렸어. 파란 셔츠. 테이블 위에 접힌 종이 신문.
+    웨슬리: 반쯤 등을 돌렸어요. 파란 셔츠. 테이블 위에 접힌 종이 신문.
 
 137. TIAGO: Muita gente ainda lê jornal de papel em Brasília.
     치아구: 브라질리아엔 아직 종이 신문 읽는 사람 많아.
 
 138. WESLEY: E uma dúzia de pão de queijo no prato. Pra dois.
-    웨슬리: 그리고 접시엔 빵지케이주 한 다스. 두 사람이서.
+    웨슬리: 그리고 접시엔 빵지케이주 한 다스. 두 사람이서요.
 
 139. TIAGO: Olha os metadados de novo. Data, hora, lugar.
     치아구: 메타데이터 다시 봐. 날짜, 시간, 장소.
 
 140. WESLEY: Quarta, sete e quarenta e dois. GPS na Asa Norte. Não é montagem, Tiago.
-    웨슬리: 수요일, 일곱 시 사십이 분. GPS는 아자 노르치. 합성 아니야, 치아구.
+    웨슬리: 수요일, 일곱 시 사십이 분. GPS는 아자 노르치. 합성 아니에요, 치아구.
 
 141. TIAGO: Eu sei. Você nem sabe fazer montagem.
     치아구: 알아. 넌 합성할 줄도 모르잖아.
 
 142. WESLEY: Sete e quarenta e três. O de camisa azul vira pro balcão. Rindo.
-    웨슬리: 일곱 시 사십삼 분. 파란 셔츠가 카운터 쪽으로 고개를 돌려. 웃으면서.
+    웨슬리: 일곱 시 사십삼 분. 파란 셔츠가 카운터 쪽으로 고개를 돌려요. 웃으면서.
 
 143. TIAGO: Passa essa. Devagar.
     치아구: 그거 넘겨 봐. 천천히.
 
 144. WESLEY: Antes... quem mais vai ver isso?
-    웨슬리: 그 전에… 이거 누가 또 보게 되는 거야?
+    웨슬리: 그 전에… 이거 누가 또 보게 되는 거예요?
 
 145. TIAGO: Ninguém. Nem a Ana, nem o Digo, nem a Helena. Por enquanto, só nós dois.
     치아구: 아무도. 아나도, 지구도, 엘레나도. 당분간은 우리 둘만.
 
 146. WESLEY: Então fala você. Eu já olhei vinte vezes.
-    웨슬리: 그럼 네가 말해. 난 벌써 스무 번 봤어.
+    웨슬리: 그럼 치아구가 말해요. 전 벌써 스무 번 봤어요.
 
 147. TIAGO: O de paletó, com postura de quartel... é o coronel Quintela.
     치아구: 재킷 입은 사람, 군대식 자세… 킨텔라 대령이야.
 
 148. WESLEY: E o de camisa azul? Com o jornal e o pão de queijo?
-    웨슬리: 그럼 파란 셔츠는? 신문이랑 빵지케이주 앞에 있는?
+    웨슬리: 그럼 파란 셔츠는요? 신문이랑 빵지케이주 앞에 있는?
 
 149. TIAGO: Me diz que eu tô errado, Wesley.
     치아구: 내가 틀렸다고 말해 줘, 웨슬리.
 
 150. WESLEY: Não tá. É o Marcos, Tiago. Na varanda do Amâncio, com o Quintela.
-    웨슬리: 안 틀렸어. 마르쿠스야, 치아구. 아만시우네 테라스에서, 킨텔라랑.
+    웨슬리: 안 틀렸어요. 마르쿠스예요, 치아구. 아만시우네 테라스에서, 킨텔라랑.
 
 ---
 

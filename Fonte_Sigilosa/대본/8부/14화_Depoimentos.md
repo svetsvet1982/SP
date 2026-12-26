@@ -19,7 +19,7 @@
     웨슬리: 브라질리아, 아침 여덟 시인데 해가 벌써 세금 걷고 있네.
 
 002. ANA CLARA: Três semanas depois da publicação e você ainda reclama do sol, mano.
-    아나 클라라: 공개하고 3주나 지났는데 아직도 햇볕 타령이야, 야.
+    아나 클라라: 공개하고 3주나 지났는데 아직도 햇볕 타령이에요, 오빠.
 
 003. WESLEY: Reclamo. É o único que não foi preso.
     웨슬리: 타령하지. 안 잡혀간 건 쟤뿐이잖아.
@@ -70,7 +70,7 @@
     아를린두: 알지. 30년 동안 그 「V.」를 쓰면서 이름은 입에 못 올렸어. 오늘은 말할 거야.
 
 019. RENATA: Vamos entrar. O juiz é pontual e não gosta de jornalista no corredor.
-    헤나타: 들어가죠. 판사님이 시간 칼같이 지키고, 복도에 기자 있는 거 싫어하셔.
+    헤나타: 들어가죠. 판사님이 시간 칼같이 지키고, 복도에 기자 있는 거 싫어하세요.
 
 020. WESLEY: Ninguém gosta de jornalista no corredor. Por isso a gente fica.
     웨슬리: 복도의 기자를 좋아하는 사람은 없어요. 그래서 우리가 남아 있는 거고.
@@ -166,7 +166,7 @@
     펠리피: 진심이었어요. 그 방에서 유일하게 정직한 커피였죠.
 
 051. RENATA: Gente, a sessão vai voltar. A Isabela depõe agora. Depois, o Marcos.
-    헤나타: 여러분, 다시 시작해요. 이제 이자벨라가 증언하고, 다음이 마르쿠스야.
+    헤나타: 여러분, 다시 시작해요. 이제 이자벨라가 증언하고, 다음이 마르쿠스예요.
 
 052. ISABELA: Excelência, eu fui o Corvo. Mandei os primeiros documentos num envelope pardo.
     이자벨라: 재판장님, 제가 「까마귀」였습니다. 첫 문서들을 갈색 봉투에 넣어 보냈습니다.
@@ -196,19 +196,19 @@
     판사: 한 시간 휴정합니다.
 
 061. ANA CLARA: Wesley, segura isso aqui um minuto. Não, deixa. Eu mesma levo.
-    아나 클라라: 웨슬리, 이것 좀 잠깐 들어 줘. 아니, 됐어. 내가 가져갈게.
+    아나 클라라: 웨슬리, 이것 좀 잠깐 들어 줘요. 아니, 됐어요. 내가 가져갈게요.
 
 062. WESLEY: Café? Pra quem é esse café, mana?
     웨슬리: 커피? 그거 누구 주려고, 야?
 
 063. ANA CLARA: Pra quem precisa. Sem açúcar, que é como ele toma.
-    아나 클라라: 필요한 사람. 설탕 없이. 그 사람은 그렇게 마시거든.
+    아나 클라라: 필요한 사람. 설탕 없이. 그 사람은 그렇게 마시거든요.
 
 064. WESLEY: Você sabe como ele toma café?
     웨슬리: 그 사람이 커피 어떻게 마시는지 알아?
 
 065. ANA CLARA: Eu sei como todo mundo toma. É o meu trabalho.
-    아나 클라라: 난 모든 사람이 어떻게 마시는지 알아. 그게 내 일이야.
+    아나 클라라: 난 모든 사람이 어떻게 마시는지 알아요. 그게 내 일이에요.
 
 066. ANA CLARA: Marcos.
     아나 클라라: 마르쿠스.
@@ -388,7 +388,7 @@
     니코: 그리고 노르하븐이 대사를 "협의차" 소환했어요. 외교 언어로는 망신이라는 뜻이죠.
 
 125. TIAGO: Wesley, liga pro Waiuru. Ele mandou mensagem às seis.
-    치아구: 웨슬리, 와이우루한테 전화해 봐요. 여섯 시에 메시지 보냈던데.
+    치아구: 웨슬리, 와이우루한테 전화해 봐. 여섯 시에 메시지 보냈던데.
 
 126. WAIURU: Tiago. Hoje cedo as balsas desceram o rio. Uma atrás da outra.
     와이우루: 치아구. 오늘 아침 일찍 채굴선들이 강을 따라 내려갔어. 줄줄이.
@@ -436,13 +436,13 @@
     웨슬리: 쥴리아는요? 명단에 있어요?
 
 141. TIAGO: Tá. A Renata chorou quando leu. A Júlia, não. Disse que já sabia.
-    치아구: 있어요. 헤나타는 읽고 울었어요. 쥴리아는 안 울고요. 이미 알고 있었대요.
+    치아구: 있어. 헤나타는 읽고 울었어. 쥴리아는 안 울고. 이미 알고 있었대.
 
 142. DIGO: TV. Câmara. Votação nominal. Lei do lobby e câmera corporal obrigatória.
     지구: TV 보세요. 하원. 기명 투표. 로비 규제법이랑 바디캠 의무화.
 
 143. ANA CLARA: O placar! Lê o placar, Digo!
-    아나 클라라: 결과! 결과 읽어 줘, 지구!
+    아나 클라라: 결과! 결과 읽어 줘요, 지구!
 
 144. DIGO: Aprovadas as duas. Agora vai pro Senado. Sem o Valadares lá dentro.
     지구: 둘 다 통과. 이제 상원으로 가요. 발라다리스 없는 상원으로.

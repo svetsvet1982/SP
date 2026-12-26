@@ -19,13 +19,13 @@
     웨슬리: 열 시 사십 분. 풀수 주차장 꽉 찼어. 금요일 밤에.
 
 002. ANA CLARA: Bônus triplo, mano. Ninguém falta. Foi o que a Jéssica falou.
-    아나 클라라: 보너스 세 배잖아. 아무도 안 빠져. 제시카가 그랬어.
+    아나 클라라: 보너스 세 배잖아요. 아무도 안 빠져요. 제시카가 그랬어요.
 
 003. WESLEY: E você vai entrar lá com essa cara de quem não dormiu.
     웨슬리: 그리고 넌 그 못 잔 얼굴로 들어가겠다고.
 
 004. ANA CLARA: Cara de quem não dormiu é uniforme lá dentro. Ninguém repara.
-    아나 클라라: 못 잔 얼굴이 거기선 유니폼이야. 아무도 신경 안 써.
+    아나 클라라: 못 잔 얼굴이 거기선 유니폼이에요. 아무도 신경 안 써요.
 
 005. TIAGO: Ana, tô no viva-voz com a Beatriz. Ela decidiu. Mas tem condições.
     치아구: 아나, 베아트리스랑 스피커로 연결했어. 결정했대. 근데 조건이 있어.
@@ -52,7 +52,7 @@
     웨슬리: 그리고 휴대폰은 배낭 끈에 꿰매 넣었어. 끈까지 더듬는 사람은 없어.
 
 013. ANA CLARA: Na portaria eles só pedem o celular que a gente mostra. Peraí, tá vibrando.
-    아나 클라라: 출입구에선 우리가 꺼내 보이는 폰만 달라고 해. 잠깐, 진동 온다.
+    아나 클라라: 출입구에선 우리가 꺼내 보이는 폰만 달라고 해요. 잠깐, 진동 와요.
 
 014. JÉSSICA: Bianca? Ai, de novo. Ana. Desculpa. Você já entrou?
     제시카: 비앙카? 아, 또. 아나. 미안. 벌써 들어갔어?
@@ -121,73 +121,73 @@
     브루누: 보이네. 켈빈은 이틀째 집에도 안 가고 여기 있어. 너도 그렇게 해.
 
 036. ANA CLARA: Wesley, tô no banheiro. Meia-noite e cinquenta. Tá me ouvindo?
-    아나 클라라: 웨슬리, 화장실이야. 열두 시 오십 분. 들려?
+    아나 클라라: 웨슬리, 화장실이에요. 열두 시 오십 분. 들려요?
 
 037. WESLEY: Ouvindo. Tô na rua de trás, farol apagado. Vejo a porta dos fumantes.
     웨슬리: 들려. 뒷길이야, 전조등 끄고. 흡연자 출입문이 보여.
 
 038. ANA CLARA: O Bruno me deu trinta legendas e um sermão. Ele desconfia de mim.
-    아나 클라라: 브루누가 자막 서른 개랑 설교를 줬어. 나 의심해.
+    아나 클라라: 브루누가 자막 서른 개랑 설교를 줬어요. 저 의심해요.
 
 039. WESLEY: Ele desconfia até da própria sombra. É o trabalho dele. Respira.
     웨슬리: 그 사람은 자기 그림자도 의심해. 그게 그 사람 일이야. 숨 쉬어.
 
 040. ANA CLARA: Respirei. Quando ele sair pra fumar, você me avisa. E quando voltar, também.
-    아나 클라라: 쉬었어. 담배 피우러 나가면 알려 줘. 들어올 때도.
+    아나 클라라: 쉬었어요. 담배 피우러 나가면 알려 줘요. 들어올 때도요.
 
 041. WESLEY: Ana, ele saiu. Isqueiro na mão. Duas e quatro. Vai.
     웨슬리: 아나, 나왔어. 라이터 들고. 두 시 사 분. 가.
 
 042. ANA CLARA: Tô na escada. A porta do porão tá presa com o balde. Valeu, Dona Benedita.
-    아나 클라라: 계단이야. 지하 문이 양동이로 받쳐져 있어. 고마워요, 베네지타 아줌마.
+    아나 클라라: 계단이에요. 지하 문이 양동이로 받쳐져 있어요. 고마워요, 베네지타 아줌마.
 
 043. ANA CLARA: Ela tá lá no fundo, de fone, cantando pagode. Nem me viu.
-    아나 클라라: 저 안쪽에서 이어폰 끼고 파고지 부르고 있어. 나 보지도 못했어.
+    아나 클라라: 저 안쪽에서 이어폰 끼고 파고지 부르고 있어요. 저 보지도 못했어요.
 
 044. WESLEY: Melhor assim. Como é aí dentro?
     웨슬리: 그게 낫지. 안은 어때?
 
 045. ANA CLARA: Frio. E um barulho de geladeira gigante. Parece um açougue de computador.
-    아나 클라라: 추워. 거대한 냉장고 소리가 나. 컴퓨터 정육점 같아.
+    아나 클라라: 추워요. 거대한 냉장고 소리가 나요. 컴퓨터 정육점 같아요.
 
 046. WESLEY: São os servidores. Conta eles. O Digo pediu.
     웨슬리: 서버들이야. 세어 봐. 지구가 부탁했어.
 
 047. ANA CLARA: Um, dois, três, quatro. O quarto fica embaixo, no canto. Sem etiqueta.
-    아나 클라라: 하나, 둘, 셋, 넷. 네 번째는 아래, 구석에 있어. 라벨도 없어.
+    아나 클라라: 하나, 둘, 셋, 넷. 네 번째는 아래, 구석에 있어요. 라벨도 없어요.
 
 048. ANA CLARA: A tela do servidor dois tá acesa. Aberta. A Jéssica tinha razão.
-    아나 클라라: 서버 2번 화면이 켜져 있어. 열려 있고. 제시카 말이 맞았어.
+    아나 클라라: 서버 2번 화면이 켜져 있어요. 열려 있고요. 제시카 말이 맞았어요.
 
 049. WESLEY: Primeiro foto, depois cópia. Foi o que o Digo disse.
     웨슬리: 먼저 사진, 그다음 복사. 지구가 그렇게 말했어.
 
 050. ANA CLARA: Fotografando a lista. Pasta "Projeto Castanho". Dentro: "versão final", "brutos", "D-3".
-    아나 클라라: 목록 찍는 중. 「Projeto Castanho」 폴더. 안에 「최종본」, 「원본 소스」, 「D-3」.
+    아나 클라라: 목록 찍는 중이에요. 「Projeto Castanho」 폴더. 안에 「최종본」, 「원본 소스」, 「D-3」.
 
 051. ANA CLARA: Na "D-3" tem vinte e dois vídeos. Alvo: Castanho. Data: quinta.
-    아나 클라라: 「D-3」에 영상 스물두 개. 대상: 카스타뉴. 날짜: 목요일.
+    아나 클라라: 「D-3」에 영상 스물두 개요. 대상: 카스타뉴. 날짜: 목요일.
 
 052. WESLEY: Castanho. A candidata a governadora? A Lívia?
     웨슬리: 카스타뉴. 주지사 후보? 리비아?
 
 053. ANA CLARA: Ela mesma. E tem outra pasta do lado: "Lume_espioes".
-    아나 클라라: 바로 그 사람. 그리고 옆에 폴더가 하나 더 있어. 「Lume_espioes」.
+    아나 클라라: 바로 그 사람요. 그리고 옆에 폴더가 하나 더 있어요. 「Lume_espioes」.
 
 054. ANA CLARA: Sete subpastas. Uma por pessoa. "Moreira", "Digo", "Wesley". Tem até "Bianca_Ana".
-    아나 클라라: 하위 폴더 일곱 개. 한 사람에 하나씩. 「모레이라」, 「지구」, 「웨슬리」. 「비앙카_아나」까지 있어.
+    아나 클라라: 하위 폴더 일곱 개. 한 사람에 하나씩. 「모레이라」, 「지구」, 「웨슬리」. 「비앙카_아나」까지 있어요.
 
 055. WESLEY: Sete? A gente é seis. Quem é o sétimo?
     웨슬리: 일곱? 우린 여섯인데. 일곱 번째는 누구야?
 
 056. ANA CLARA: "Ze_bar". Até o Zé, Wesley. O homem do pastel virou espião.
-    아나 클라라: 「제_바」. 제 아저씨까지야, 웨슬리. 파스텔 아저씨가 간첩이 됐어.
+    아나 클라라: 「제_바」. 제 아저씨까지예요, 웨슬리. 파스텔 아저씨가 간첩이 됐어요.
 
 057. WESLEY: Se o Zé é espião, eu sou astronauta. Continua.
     웨슬리: 제 아저씨가 간첩이면 난 우주비행사다. 계속해.
 
 058. ANA CLARA: Tem uma planilha: "cronograma_grande". Colunas: data, alvo, quantidade, canal.
-    아나 클라라: 스프레드시트가 있어. 「cronograma_grande」. 열은 날짜, 대상, 수량, 채널.
+    아나 클라라: 스프레드시트가 있어요. 「cronograma_grande」. 열은 날짜, 대상, 수량, 채널.
 
 059. ANA CLARA: "D-3: Castanho, vinte e dois vídeos. D-2: Lume, campanha 'agentes estrangeiros'."
     아나 클라라: 「D-3: 카스타뉴, 영상 22개. D-2: 루미, '외국 요원' 캠페인.」
@@ -199,40 +199,40 @@
     웨슬리: 다 찍었어? 그럼 이제 USB. 빨리.
 
 062. ANA CLARA: Tirei da bota. Conectado. Arrastando as pastas. A barrinha apareceu.
-    아나 클라라: 부츠에서 꺼냈어. 꽂았어. 폴더 끌어다 놓는 중. 진행 막대 떴어.
+    아나 클라라: 부츠에서 꺼냈어요. 꽂았어요. 폴더 끌어다 놓는 중이에요. 진행 막대 떴어요.
 
 063. WESLEY: Quanto tempo ela diz?
     웨슬리: 얼마나 걸린대?
 
 064. ANA CLARA: Vinte e seis minutos. O cigarro do Bruno dura quinze.
-    아나 클라라: 26분. 브루누 담배는 15분짜리야.
+    아나 클라라: 26분이요. 브루누 담배는 15분짜리예요.
 
 065. WESLEY: Então começa pelo menor. A planilha. Depois os vídeos finais.
     웨슬리: 그럼 작은 것부터. 스프레드시트. 그다음 최종본 영상.
 
 066. ANA CLARA: Planilha, foi. Os brutos eu deixo. São enormes, mano. Arquivos de projeto.
-    아나 클라라: 스프레드시트, 됐어. 원본 소스는 놔둘게. 엄청 커. 프로젝트 파일이야.
+    아나 클라라: 스프레드시트, 됐어요. 원본 소스는 놔둘게요. 엄청 커요. 프로젝트 파일이에요.
 
 067. ANA CLARA: Trinta por cento. O ventilador desse servidor faz mais barulho que meu coração.
-    아나 클라라: 30퍼센트. 이 서버 팬 소리가 내 심장 소리보다 커.
+    아나 클라라: 30퍼센트. 이 서버 팬 소리가 제 심장 소리보다 커요.
 
 068. WESLEY: Ana. Ele apagou o cigarro. Cedo. Tá voltando pra dentro.
     웨슬리: 아나. 담배 껐어. 일찍. 안으로 들어간다.
 
 069. ANA CLARA: Já? Foram só nove minutos. Quarenta e oito por cento.
-    아나 클라라: 벌써? 9분밖에 안 됐는데. 48퍼센트.
+    아나 클라라: 벌써요? 9분밖에 안 됐는데. 48퍼센트.
 
 070. WESLEY: Regra três, Ana. Ele não foi pro elevador. Foi pra escada.
     웨슬리: 규칙 3조, 아나. 엘리베이터 말고. 계단 쪽으로 갔어.
 
 071. ANA CLARA: Tirei o pen drive. Tá na bota. Droga, a pasta ficou aberta na tela!
-    아나 클라라: USB 뽑았어. 부츠에 넣었어. 젠장, 화면에 폴더가 열린 채야!
+    아나 클라라: USB 뽑았어요. 부츠에 넣었어요. 젠장, 화면에 폴더가 열린 채예요!
 
 072. WESLEY: Esquece a tela. Sai pela doca. Agora.
     웨슬리: 화면은 잊어. 하역장으로 나와. 지금.
 
 073. ANA CLARA: Se eu sumir, amanhã ele procura a Bianca. Fica quieto. Agora é teatro.
-    아나 클라라: 내가 사라지면 내일 비앙카를 찾을 거야. 조용히 있어. 이제부턴 연극이야.
+    아나 클라라: 제가 사라지면 내일 비앙카를 찾을 거예요. 조용히 있어요. 이제부턴 연극이에요.
 
 074. BRUNO: Bianca? Cê tá fazendo o quê aqui embaixo, garota?
     브루누: 비앙카? 여기 아래서 뭐 하는 거야, 아가씨?
@@ -322,13 +322,13 @@
     웨슬리: 여섯 시 십 분. 타, 빨리. 괜찮아? USB는?
 
 103. ANA CLARA: Na bota. Meu pé virou cofre. Cinquenta e um por cento, Wesley.
-    아나 클라라: 부츠에. 내 발이 금고가 됐어. 51퍼센트야, 웨슬리.
+    아나 클라라: 부츠에요. 제 발이 금고가 됐어요. 51퍼센트예요, 웨슬리.
 
 104. WESLEY: E aquele choro? Até eu acreditei, e eu tava ouvindo tudo.
     웨슬리: 그 울음은 뭐였어? 다 듣고 있던 나까지 믿었어.
 
 105. ANA CLARA: Lição um do teatro: pensa numa coisa verdadeira. Eu pensei na Helena.
-    아나 클라라: 연기 첫 수업. 진짜인 걸 하나 떠올려. 난 엘레나를 떠올렸어.
+    아나 클라라: 연기 첫 수업. 진짜인 걸 하나 떠올려. 전 엘레나를 떠올렸어요.
 
 106. ZÉ: Pastel de queijo pra quem não dormiu. Ou seja, pra todo mundo.
     제: 못 잔 사람들 위한 치즈 파스텔. 그러니까, 전부 다.

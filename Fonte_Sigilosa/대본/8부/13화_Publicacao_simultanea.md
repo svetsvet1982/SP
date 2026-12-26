@@ -46,7 +46,7 @@
     제: 순서가 반대예요, 엘레나 여사님. 하느님은 발전기 안 날라요.
 
 011. TIAGO: Digo, perdemos alguma coisa? O texto, as fotos, o servidor espelho?
-    치아구: 지구, 뭐 날아간 거 있어요? 원고, 사진, 미러 서버는?
+    치아구: 지구, 뭐 날아간 거 있어? 원고, 사진, 미러 서버는?
 
 012. DIGO: Nada. O nobreak segurou quatro minutos. A cópia em Zurique nem piscou.
     지구: 없어요. UPS가 4분 버텼어요. 취리히 사본은 깜빡하지도 않았고요.
@@ -109,19 +109,19 @@
     베아트리스: 마지막 법률 검토예요. 엘레나, 11시 이후에 리드 바뀌었어요?
 
 032. HELENA: Mudou uma palavra. Tirei "suposto". Agora tem documento, não suposição.
-    엘레나: 한 단어 바꿨어. "의혹"을 뺐지. 이젠 추측이 아니라 문서가 있으니까.
+    엘레나: 한 단어 바꿨어요. "의혹"을 뺐죠. 이젠 추측이 아니라 문서가 있으니까요.
 
 033. BEATRIZ: Documento, duas fontes e direito de resposta registrado. Isso é publicável.
     베아트리스: 문서, 출처 둘, 반론 요청 기록까지. 이건 게재 가능해요.
 
 034. ANA CLARA: Ela disse! A doutora disse "isso é publicável" sem ponto de interrogação!
-    아나 클라라: 말했다! 변호사님이 물음표 없이 "게재 가능해요"라고 했어!
+    아나 클라라: 말했다! 변호사님이 물음표 없이 "게재 가능해요"라고 했어요!
 
 035. BEATRIZ: Não se acostume. Amanhã eu volto a perguntar.
     베아트리스: 익숙해지지 마요. 내일부터 다시 물어볼 거니까.
 
 036. TIAGO: Digo, a nota de direito de resposta tá no pé de cada matéria?
-    치아구: 지구, 반론 요청 안내가 기사마다 맨 끝에 붙어 있어요?
+    치아구: 지구, 반론 요청 안내가 기사마다 맨 끝에 붙어 있어?
 
 037. DIGO: Tá. Ferraz, Valadares, Sentinela, Salgueiro e Nordvik. Só um respondeu.
     지구: 붙어 있어요. 페하스, 발라다리스, 센티넬라, 사우게이루, 노르드비크. 답한 건 한 명뿐.
@@ -169,7 +169,7 @@
     루카스: 10. 9. 8…
 
 052. WESLEY: Foto. Ninguém se mexe. Essa aqui é viva.
-    웨슬리: 사진. 아무도 움직이지 마. 이건 살아 있는 사진이야.
+    웨슬리: 사진. 아무도 움직이지 마요. 이건 살아 있는 사진이에요.
 
 053. LUKAS: Três. Dois. Um. Publiquem.
     루카스: 3. 2. 1. 게재.
@@ -190,7 +190,7 @@
     루카스: 제네바. 「브라질의 금, 스위스의 정련소, 그리고 질문 하나 — 누가 그 값을 치르나?」
 
 059. ANA CLARA: Viu? Até o suíço usou. A frase tá voltando pra casa pelo correio.
-    아나 클라라: 봤죠? 스위스 사람까지 썼어요. 그 말이 우편으로 집에 돌아오는 중이네.
+    아나 클라라: 봤죠? 스위스 사람까지 썼어요. 그 말이 우편으로 집에 돌아오는 중이네요.
 
 060. LUKAS: Brasil, Agência Lume. É a vez de vocês. Leiam.
     루카스: 브라질, 루미 에이전시. 너희 차례야. 읽어.
@@ -349,7 +349,7 @@
     헤나타: 연방경찰이 두 곳 다 들어갔어. 서랍은 비었고, 컴퓨터엔 디스크가 없어.
 
 112. WESLEY: Ele já tinha limpado tudo antes de a gente apertar o botão.
-    웨슬리: 우리가 버튼 누르기 전에 벌써 다 치워 놨네.
+    웨슬리: 우리가 버튼 누르기 전에 벌써 다 치워 놨네요.
 
 113. HELENA: Claro que tinha. Ele sempre sai um dia antes. Desde noventa e cinco.
     엘레나: 당연하지. 그 사람은 늘 하루 먼저 빠져. 95년부터 그랬어.
@@ -376,16 +376,16 @@
     마르쿠스: 나갔지? 괜찮아. 나갈 만하지.
 
 121. BEATRIZ: Marcos, você gravou conversas das quais participou. Isso é prova lícita, não grampo.
-    베아트리스: 마르쿠스, 당신이 직접 참여한 대화를 녹음한 거예요. 그건 도청이 아니라 합법적 증거예요.
+    베아트리스: 마르쿠스, 직접 참여한 대화를 녹음한 거예요. 그건 도청이 아니라 합법적 증거예요.
 
 122. BEATRIZ: Mas publicar te expõe. Você entende que pode ser processado também?
-    베아트리스: 하지만 공개하면 당신도 드러나요. 당신도 기소될 수 있다는 거 알죠?
+    베아트리스: 하지만 공개하면 마르쿠스도 드러나요. 기소될 수도 있다는 거 알죠?
 
 123. MARCOS: Entendo. Caso o juiz já tenha decidido me processar, vai ter material de sobra.
-    마르쿠스: 알아. 판사가 날 기소하기로 이미 마음먹었다면, 자료는 차고 넘칠 거야.
+    마르쿠스: 알아요. 판사가 날 기소하기로 이미 마음먹었다면, 자료는 차고 넘칠 거예요.
 
 124. MARCOS: Isso é a minha matéria, Beatriz. A única que eu não vendi.
-    마르쿠스: 이게 내 기사야, 베아트리스. 내가 팔아넘기지 않은 유일한 기사.
+    마르쿠스: 이게 내 기사예요, 베아트리스. 내가 팔아넘기지 않은 유일한 기사.
 
 125. HELENA: E as minhas notas. Noventa e cinco. Um café com o capitão Q.
     엘레나: 그리고 내 노트. 95년. Q 대위와의 커피 한 잔.
@@ -412,7 +412,7 @@
     웨슬리: 대령은 감감무소식이에요. 공항도, 국경도, 도로도.
 
 133. ANA CLARA: Sumiu como sempre. Igual fumaça de cigarro em jardim de embaixada.
-    아나 클라라: 늘 그랬듯 사라졌네. 대사관 정원의 담배 연기처럼.
+    아나 클라라: 늘 그랬듯 사라졌네요. 대사관 정원의 담배 연기처럼.
 
 134. HELENA: Ele não some. Ele escolhe onde aparecer.
     엘레나: 그 사람은 사라지지 않아. 어디서 나타날지 고를 뿐이지.

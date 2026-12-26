@@ -124,7 +124,7 @@
     지구: 여는 중. 의견서 제12호, 최종본. 어제 오후 5시에 게시됐어요.
 
 037. ANA CLARA: Duas horas antes da recepção. Que pontualidade.
-    아나 클라라: 리셉션 두 시간 전이네요. 시간 한번 잘 지키시네.
+    아나 클라라: 리셉션 두 시간 전이네요. 시간 한번 잘 지키시네요.
 
 038. DIGO: "Conclusão: riscos gerenciáveis. Recomenda-se a aprovação, com medidas de compensação."
     지구: 「결론: 위험은 관리 가능함. 보상 조치를 전제로 승인을 권고함.」
@@ -214,7 +214,7 @@
     아나 클라라: 파일 주민등록증 같은 거예요?
 
 067. DIGO: Tipo RG. Quem criou, quando, em qual programa, quem modificou por último.
-    지구: 딱 그거. 누가 만들었는지, 언제, 무슨 프로그램으로, 마지막으로 누가 고쳤는지.
+    지구: 딱 그거예요. 누가 만들었는지, 언제, 무슨 프로그램으로, 마지막으로 누가 고쳤는지.
 
 068. DIGO: Preliminar: criada por "lamaral", dia três, às quatro da tarde. Computador da UnB.
     지구: 예비본. 작성자 「lamaral」, 3일 오후 4시. 브라질리아대 컴퓨터.
@@ -325,7 +325,7 @@
     루시아: 잘 자요. 그리고… 그 사람들 조심해요. 너무 많이 웃어요.
 
 104. WESLEY: Ela é das boas.
-    웨슬리: 좋은 분이네.
+    웨슬리: 좋은 분이네요.
 
 105. MARCOS: É. Das boas e das que arrumam inimigo grande. Brasília não perdoa isso.
     마르쿠스: 그래. 좋은 사람이고, 큰 적을 만드는 사람이지. 브라질리아는 그런 걸 용서 안 해.

@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 5부 4화 · 서사 기능: 새 협업자(위장 첩자) 등장
-> - 배경: 브라질리아 팀 숙소(3화 모니카 국장 인터뷰 다음 날 밤 9시, 웨슬리의 손목시계 사진) → 같은 숙소 거실(마르쿠스가 공항에서 데려온 소피 합류) → 같은 거실(소피의 유럽 자료 · 위성사진) → 현관 앞(밤 11시, 소피가 호텔로 떠나기 직전)
+> - 배경: 브라질리아 팀 숙소(3화 모니카 국장 인터뷰 그날 목요일 밤 9시, 웨슬리의 손목시계 사진) → 같은 숙소 거실(마르쿠스가 공항에서 데려온 소피 합류) → 같은 거실(소피의 유럽 자료 · 위성사진) → 현관 앞(밤 11시, 소피가 호텔로 떠나기 직전)
 > - 등장인물: WESLEY, DIGO, ANA CLARA, BEATRIZ, TIAGO, HELENA, MARCOS, SOPHIE
 > - 반영 현안: 탄소배출권 그린워싱 — 유럽 항공사들이 「Floresta Viva Nordvik」 크레딧으로 비행을 '상쇄', 오래된 숲에 새 울타리와 주변 목초지(→14화 공유지 불법 점유) · 고위 공직자의 소득과 맞지 않는 사치품(투명성 포털의 연봉 vs 한정판 시계) · 언론인으로 위장한 기업정보 요원(이번 화에선 아직 드러나지 않음)
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
@@ -22,7 +22,7 @@
     지구: 와. 문자판 브랜드까지 읽히네요.
 
 003. ANA CLARA: Mano, isso aí brilha mais que lustre de novela.
-    아나 클라라: 야, 저거 드라마 세트 샹들리에보다 더 번쩍인다.
+    아나 클라라: 와, 저거 드라마 세트 샹들리에보다 더 번쩍여요.
 
 004. DIGO: Pesquisei o modelo. Suíço, edição limitada. Uns quinhentos mil reais.
     지구: 모델 찾아봤어요. 스위스제, 한정판. 50만 헤알쯤 해요.
@@ -54,8 +54,8 @@
 013. ANA CLARA: Alguém já conseguiu falar com ela?
     아나 클라라: 그분이랑 통화된 사람 있어요?
 
-014. TIAGO: Liguei duas vezes. Ela disse que não fala de nada por telefone.
-    치아구: 두 번 전화했어. 전화로는 아무 얘기도 안 하신대.
+014. TIAGO: A Helena ligou duas vezes. Ela disse que não fala de nada por telefone.
+    치아구: 엘레나가 두 번 전화했어. 전화로는 아무 얘기도 안 하신대.
 
 015. TIAGO: "Telefone é coisa do diabo, moço." Palavras dela.
     치아구: 「전화는 악마의 물건이에요, 젊은이.」 그분 말 그대로야.
@@ -175,7 +175,7 @@
     소피: 루카스가 미리 귀띔해 줬어요. 「치아구는 누가 돈 내냐고 물을 거야.」
 
 054. WESLEY: O Lukas fala de você até nas férias, Tiago.
-    웨슬리: 루카스는 휴가 중에도 당신 얘길 하나 봐요, 치아구.
+    웨슬리: 루카스는 휴가 중에도 치아구 얘길 하나 봐요.
 
 055. SOPHIE: E o relógio? Vi a foto no ecrã quando entrei.
     소피: 그리고 그 시계요? 들어오면서 「에크랑」에 뜬 사진 봤어요.
@@ -265,10 +265,10 @@
     소피: 그럼 우리 둘이네요. 드문 기쁨이에요.
 
 084. ANA CLARA: Digo, cê tá vermelho.
-    아나 클라라: 지구, 너 얼굴 빨개졌어.
+    아나 클라라: 지구, 얼굴 빨개졌어요.
 
 085. DIGO: É o calor de Brasília. Seco demais.
-    지구: 브라질리아 더위 때문이야. 너무 건조해서.
+    지구: 브라질리아 더위 때문이에요. 너무 건조해서요.
 
 086. TIAGO: Sophie, sexta tem recepção na embaixada de Norrhavn. A Nordvik vai estar lá.
     치아구: 소피, 금요일에 노르하븐 대사관에서 리셉션이 있어요. 노르드비크도 올 거고요.
@@ -289,13 +289,13 @@
     베아트리스: 규칙 3조. 언제나 출구. 출구가 뭐예요, 치아구?
 
 092. TIAGO: O Wesley fica no carro, lá fora. Eu fico com o ponto no ouvido.
-    치아구: 웨슬리가 밖에서 차에 있어요. 난 귀에 이어피스 꽂고요.
+    치아구: 웨슬리가 밖에서 차에 있어요. 전 귀에 이어피스 꽂고요.
 
 093. WESLEY: Se eu falar "chuva", ele sai. Sem discutir.
-    웨슬리: 내가 「비」라고 하면 나와요. 토 달지 말고.
+    웨슬리: 제가 「비」라고 하면 나와요. 토 달지 말고요.
 
 094. ANA CLARA: Chuva em Brasília, na seca? Vai parecer código mesmo.
-    아나 클라라: 건기 브라질리아에 비? 진짜 암호처럼 들리겠다.
+    아나 클라라: 건기 브라질리아에 비? 진짜 암호처럼 들리겠네요.
 
 095. SOPHIE: E o nome? Que nome vão dar ao Tiago?
     소피: 이름은요? 치아구한테 무슨 이름을 줄 거예요?
@@ -325,7 +325,7 @@
     지구: 위성에 돌려 볼게요. 1분만요.
 
 104. WESLEY: Lá vem ele com o satélite. Ninguém fala com ele agora.
-    웨슬리: 또 위성 시작이네. 이제 아무도 쟤한테 말 못 걸어.
+    웨슬리: 또 위성 시작이네요. 이제 아무도 쟤한테 말 못 걸어요.
 
 105. TIAGO: Sophie, por que você não publica sozinha? O consórcio é grande.
     치아구: 소피, 왜 혼자 보도하지 않아요? 컨소시엄은 크잖아요.
@@ -361,7 +361,7 @@
     아나 클라라: 이 사람 잘해요, 대장. 엄청.
 
 116. WESLEY: Boa até demais.
-    웨슬리: 좀 지나치게 잘하네.
+    웨슬리: 좀 지나치게 잘하네요.
 
 117. MARCOS: Wesley, para com isso. É a primeira ajuda de verdade que chega de fora.
     마르쿠스: 웨슬리, 그만해. 밖에서 처음 온 진짜 도움이야.
