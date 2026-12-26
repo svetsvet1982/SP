@@ -28,7 +28,7 @@
      토마스: 뚜껑이 한참 전부터 뻑뻑해서 고치려고 가져왔어. 그거 건드리지 마, 딸, 부탁이야.
 
 003. BIA: Mas tá aparecendo uma mensagem na tela, uma atrás da outra. Tá escrito alguma coisa... com o meu nome, pai. O meu nome inteiro.
-     비아: 근데 화면에 문자가 하나씩 계속 떠. 뭐라고 써 있어... 내 이름이 있어, 아빠. 내 이름 전부.
+     비아: 근데 화면에 문자가 하나씩 계속 떠. 뭐라고 쓰여 있어... 내 이름이 있어, 아빠. 내 이름 전부.
 
 004. MENSAGEM: "Ministro Rangel. Sua filha sai da escola às doze e quarenta. Portão azul. Mochila verde. Bonita."
      문자: 「랑제우 외교관. 당신 딸은 12시 40분에 하교하지. 파란 문. 초록 가방. 예쁘더군.」
@@ -195,7 +195,7 @@
      루이자: 정보 활동이죠. 내 일이에요.
 
 058. TOMÁS: Se eu tirar aquele documento do cofre, o Caio morre. Eles descobrem tudo que ele contou, e quem ele entregou. E o Lucas fica sem pai.
-     토마스: 내가 그 문서를 금고에서 빼면 카이우는 죽어요. 그가 뭘 말했는지, 누굴 넘겼는지 그쪽이 다 알게 되니까. 그리고 루카스는 아빠를 잃고.
+     토마스: 내가 그 문서를 금고에서 빼면 카이우는 죽어요. 카이우가 뭘 말했는지, 누굴 넘겼는지 그쪽이 다 알게 되니까. 그리고 루카스는 아빠를 잃고.
 
 059. LUÍZA: E se você não tirar?
      루이자: 안 빼면요?
@@ -269,7 +269,7 @@
      루이자: 그건 범죄예요, 토마스. 사법 기밀 누설. 사법 방해. 감옥 가요. 감옥 가기 전에 파면부터 되고요.
 
 082. TOMÁS: Então se eu fizer, eles ganham duas vezes. Ficam com o Caio, que vira um homem morto, e ficam comigo também. Preso, desmoralizado, fora do Itamaraty.
-     토마스: 그럼 내가 그러면 그쪽은 두 번 이기는 거네요. 카이우를 갖고, 그 친구는 죽은 목숨이 되고, 나까지 가져요. 구속되고, 망신당하고, 외교부에서 쫓겨난 채로.
+     토마스: 그러니까 내가 그렇게 하면 그쪽은 두 번 이기는 거네요. 카이우를 갖고, 그 친구는 죽은 목숨이 되고, 나까지 가져요. 구속되고, 망신당하고, 외교부에서 쫓겨난 채로.
 
 083. BIA: Viu? Eles não querem o papel, pai. O papel é a isca. Eles querem você fora do jogo. É isso.
      비아: 봤지? 그 사람들은 종이를 원하는 게 아니야, 아빠. 종이는 미끼야. 아빠를 판에서 빼고 싶은 거야. 그거야.
@@ -308,7 +308,7 @@
      마리나: 봐. 안 아프잖아.
 
 095. LUÍZA: Então primeira regra, e essa não tem exceção: o celular da lata não pode saber de nada disso. Nem uma palavra perto dele.
-     루이자: 그럼 첫째 규칙, 예외 없어요. 통 속 휴대폰은 이 일을 하나도 알면 안 돼요. 그 근처에선 한 마디도요.
+     루이자: 그럼 첫째 규칙, 예외 없어요. 통 속 휴대폰은 이 일을 하나도 알면 안 돼요. 그 근처에선 한마디도요.
 
 096. TOMÁS: Só que a mensagem veio justamente pelo celular da lata. Então eles sabem que eu sei do programa espião. A gente achava que estava enganando eles.
      토마스: 그런데 문자가 하필 통 속 휴대폰으로 왔어요. 그럼 그쪽은 내가 스파이웨어를 안다는 걸 아는 거죠. 우린 그쪽을 속이고 있다고 생각했는데.
@@ -340,7 +340,7 @@
      마리나: 나도 도착할 때까지 어디로 가는지 모르는 거예요?
 
 105. PRATES: Nem a senhora. É assim que funciona, não é pessoal. Quanto menos gente sabe, menos gente pode ser obrigada a contar.
-     프라치스: 당신도요. 원래 그렇게 하는 거예요. 개인적인 감정이 아니에요. 아는 사람이 적을수록 억지로 털어놓을 사람도 적으니까.
+     프라치스: 마리나 씨도요. 원래 그렇게 하는 거예요. 개인적인 감정이 아니에요. 아는 사람이 적을수록 억지로 털어놓을 사람도 적으니까.
 
 106. PRATES: Segundo: ninguém tira o acordo do Caio do cofre. Nem eu, nem o juiz, nem você. Nunca. Aquele papel é a vida de um homem e o futuro de um menino.
      프라치스: 둘째, 아무도 카이우 합의서를 금고에서 안 빼요. 나도, 판사도, 당신도. 절대로. 그 서류는 한 사람의 목숨이고 한 아이의 미래예요.
@@ -420,13 +420,13 @@
 ### 마무리 (131~150) — 거짓말을 아는 사람
 
 131. PRATES: A equipe de São Paulo já está na frente do prédio, seguindo a última posição do sinal. É um prédio comercial de vinte andares, vidro espelhado, portaria com catraca.
-     프라치스: 상파울루 팀이 신호가 마지막으로 잡힌 위치를 따라 그 건물 앞에 가 있어요. 20층짜리 상업 빌딩이래요. 반사 유리에 출입구엔 개찰기가 있고요.
+     프라치스: 상파울루 팀이 신호가 마지막으로 잡힌 위치를 따라 그 건물 앞에 가 있어요. 20층짜리 상업 빌딩이래요. 반사 유리에 로비엔 출입 게이트가 있고요.
 
 132. TOMÁS: Quem ocupa?
      토마스: 누가 입주해 있어요?
 
 133. PRATES: Quarenta empresas. Bancos, escritórios de advocacia, consultorias, até uma clínica de estética no térreo. O tipo de prédio onde todo mundo cumprimenta no elevador e ninguém se conhece.
-     프라치스: 40개 회사요. 은행, 로펌, 컨설팅사, 1층엔 피부과까지. 엘리베이터에서 다들 인사는 하는데 서로 아무도 모르는 그런 건물이죠.
+     프라치스: 40개 회사요. 은행, 로펌, 컨설팅사, 1층엔 미용 클리닉까지. 엘리베이터에서 다들 인사는 하는데 서로 아무도 모르는 그런 건물이죠.
 
 134. LUÍZA: Alguma com nome de cidade que afundou?
      루이자: 가라앉은 도시 이름 가진 데 있어요?

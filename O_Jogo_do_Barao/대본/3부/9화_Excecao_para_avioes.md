@@ -131,7 +131,7 @@
      카를라: 투표하는 작은 도시들이죠. 선거를 좌우하는 주에 있는.
 
 037. TOMÁS: E a Embraer tem fábrica nos Estados Unidos? Gente americana trabalhando pra vocês?
-     토마스: 엠브라에르는 미국에 공장이 있어요? 당신들 밑에서 일하는 미국인이요?
+     토마스: 엠브라에르는 미국에 공장이 있어요? 거기서 일하는 미국인 직원도 있고요?
 
 038. CARLA: Tem, em Melbourne, na Flórida, onde a gente monta jatos executivos. São centenas de empregos diretos. E fora isso tem fornecedores espalhados em mais de vinte estados americanos.
      카를라: 있어요. 플로리다 멜버른에서 비즈니스 제트기를 조립해요. 직접 고용만 수백 명이고요. 그 밖에 20개 넘는 주에 협력업체가 흩어져 있어요.
@@ -194,13 +194,13 @@
      카를라: 잠깐만요. 미국 업계가 직접 엠브라에르를 위해 로비하게 하겠다는 거예요? 워싱턴 안에서?
 
 058. TOMÁS: Não pela Embraer. Eu quero que a indústria americana faça lobby por ela mesma. Ela depende de vocês, só que ainda não percebeu o quanto.
-     토마스: 엠브라에르를 위해서가 아니라요. 미국 업계가 자기 자신을 위해 로비하게 하는 거죠. 당신들한테 기대고 있는데, 얼마나 기대는지 아직 모를 뿐이에요.
+     토마스: 엠브라에르를 위해서가 아니라요. 미국 업계가 자기 자신을 위해 로비하게 하는 거죠. 엠브라에르한테 기대고 있는데, 얼마나 기대는지 아직 모를 뿐이에요.
 
 059. CARLA: Engraçado. A gente sempre tratou como a nossa maior fraqueza o fato de depender dos clientes americanos. E o senhor quer usar isso como força.
      카를라: 재밌네요. 우린 미국 고객에 의존한다는 걸 늘 최대 약점으로 여겨 왔어요. 그런데 그걸 힘으로 쓰겠다는 거군요.
 
 060. TOMÁS: Dependência é uma via de mão dupla, Carla. Quem depende de você também te segura, porque se você cair, ele cai junto. A gente só precisa que eles olhem pra baixo e vejam isso.
-     토마스: 의존은 양방향 도로예요, 카를라. 당신에게 기대는 사람은 당신을 붙잡아 주기도 해요. 당신이 넘어지면 같이 넘어지니까. 그쪽이 발밑을 내려다보고 그걸 알아채게만 하면 돼요.
+     토마스: 의존은 양방향 도로예요, 카를라. 누가 나한테 기대고 있으면 그 사람은 나를 붙잡아 주기도 해요. 내가 넘어지면 자기도 같이 넘어지니까. 그쪽이 발밑을 내려다보고 그걸 알아채게만 하면 돼요.
 
 ### 장면2 (061~100) — 두 개의 숫자
 
@@ -217,7 +217,7 @@
      카렌: 카를라! 방금 뉴스 봤어요. 무슨 일이에요? 미국 지역 항공을 죽이려는 거예요, 그런 거예요?
 
 065. CARLA: Não somos nós, Karen. É o seu governo. Olha, eu estou aqui com um diplomata brasileiro e ele quer conversar com você. Vale a pena ouvir.
-     카를라: 우리가 아니에요, 카렌. 당신네 정부죠. 저기, 지금 브라질 외교관이랑 같이 있는데 당신이랑 얘기하고 싶대요. 들어 볼 만해요.
+     카를라: 우리가 아니에요, 카렌. 당신네 정부죠. 저기, 지금 브라질 외교관이랑 같이 있는데 카렌이랑 얘기하고 싶대요. 들어 볼 만해요.
 
 066. TOMÁS: Senhora Whitfield, Tomás Rangel. Uma pergunta direta: quanto custa pras regionais uma tarifa de vinte e cinco por cento no E175?
      토마스: 휘트필드 씨, 토마스 랑제우입니다. 단도직입으로 묻죠. E175에 25퍼센트 관세면 지역 항공사들은 얼마를 치르죠?
@@ -375,7 +375,7 @@
      홀리스: 그럼 4.1은요?
 
 117. TOMÁS: É um número que alguém vendeu pro seu colega. Um número que não saiu desta delegação. Eu não reconheço.
-     토마스: 누가 당신 동료한테 판 숫자죠. 이 대표단에서 나온 숫자가 아니에요. 저는 인정하지 않습니다.
+     토마스: 누군가 홀리스 씨 동료분께 판 숫자죠. 이 대표단에서 나온 숫자가 아니에요. 저는 인정하지 않습니다.
 
 118. HOLLIS: ...Eu entendo. E acho que eu vou ter uma conversa com o meu colega. Uma conversa longa.
      홀리스: ...알겠어요. 그리고 동료랑 얘기 좀 해야겠네요. 길게요.

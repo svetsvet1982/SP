@@ -113,7 +113,7 @@
      토마스: 큰 소리로 말하면 비싸게 치니까요. 그리고 브라질리아에선 다들 계산은 할 줄 알죠.
 
 031. TELES: Custa o acordo com os americanos, se o Lacerda resolver fazer barulho. E o presidente não arrisca. Não até quarta.
-     텔리스: 라세르다가 소란을 피우기로 하면 미국과의 합의를 대가로 치르죠. 그리고 대통령은 모험 안 해요. 수요일까진.
+     텔리스: 라세르다가 소란을 피우기로 하면 그 값은 미국과의 합의예요. 그리고 대통령은 모험 안 해요. 수요일까진.
 
 032. LUÍZA: E depois de quarta?
      루이자: 수요일 이후엔요?
@@ -167,7 +167,7 @@
      프라치스: 몰라요. 내가 준 휴대폰은 꺼진 채로 부엌 식탁 위에 있었어요. 옆에 손으로 쓴 쪽지 한 장이랑.
 
 049. TOMÁS: O que dizia?
-     토마스: 뭐라고 써 있었어요?
+     토마스: 뭐라고 쓰여 있었어요?
 
 050. PRATES: "Diga ao Tomás que eu não fugi dele. Fugi de quem está mais alto. Relaxa, irmão."
      프라치스: 「토마스한테 전해 줘요. 그 친구한테서 도망친 게 아니라고. 더 높은 데 있는 사람한테서 도망친 거라고. 걱정 마, 형제.」
@@ -179,7 +179,7 @@
      루이자: 보아비스타에서도 그랬잖아요, 기억나요? 똑같은 말로요. "그 안에. 나보다 높은 데."
 
 053. TOMÁS: E agora alguém mais alto que ele assinou o meu afastamento. Coincidência demais pra uma semana só.
-     토마스: 그리고 지금 그보다 높은 누군가가 내 직무정지에 서명했죠. 일주일 사이에 우연치곤 너무 많아요.
+     토마스: 그리고 지금 카이우보다 높은 누군가가 내 직무정지에 서명했죠. 일주일 사이에 우연치곤 너무 많아요.
 
 054. PRATES: A chanceler.
      프라치스: 장관이요.
@@ -210,14 +210,14 @@
 062. CAMPOS: Hoje o Brasil e os Estados Unidos assinam um acordo que protege o trabalho brasileiro, o trabalhador do campo, da fábrica e da cidade.
      캄푸스: 오늘 브라질과 미국은 브라질의 노동을, 농촌과 공장과 도시의 노동자를 지키는 합의에 서명합니다.
 
-063. CAMPOS: Açúcar e etanol sem tarifa. Aviões protegidos. E a tarifa geral cai de 25 pra 10 por cento. Isso é emprego garantido, é comida na mesa.
+063. CAMPOS: Açúcar e etanol sem tarifa. Aviões protegidos. E a tarifa geral cai de vinte e cinco pra dez por cento. Isso é emprego garantido, é comida na mesa.
      캄푸스: 설탕과 에탄올은 관세에서 풀리고, 항공기는 보호되며, 일반 관세는 25퍼센트에서 10퍼센트로 내려갑니다. 이건 지켜진 일자리이고, 식탁 위의 밥입니다.
 
 064. CAMPOS: E o Pix continua do Brasil. Como eu prometi, lá no começo, quando muita gente duvidou.
      캄푸스: 그리고 Pix는 약속대로 브라질의 것으로 남습니다. 처음에 많은 이들이 의심했을 때 제가 약속했던 대로요.
 
 065. LUÍZA: Tudo seu. Cada vírgula. E nem uma palavra sobre quem escreveu cada uma delas.
-     루이자: 다 당신 거예요. 쉼표 하나까지. 그런데 그걸 하나하나 누가 썼는지는 한 마디도 없네요.
+     루이자: 다 당신 거예요. 쉼표 하나까지. 그런데 그걸 하나하나 누가 썼는지는 한마디도 없네요.
 
 066. VERA: Agradeço à equipe do Itamaraty, que trabalhou com discrição e competência. E ao Senado Federal, que acompanhou todo o processo de perto.
      베라: 조용하고 유능하게 일해 준 이타마라치 팀에 감사합니다. 그리고 모든 과정을 가까이서 지켜봐 준 연방 상원에도요.
@@ -339,19 +339,19 @@
      토마스: 산치아구 단타스. 1961년.
 
 105. DITO: Esse senhor contava que o San Tiago foi chamado de comunista, de traidor, de vendido. Tudo no mesmo mês, às vezes no mesmo jornal. E ele aguentava tudo de gravata, sem levantar a voz.
-     디투: 그분 말이, 산치아구가 공산주의자, 배신자, 매국노 소리를 다 들었대요. 한 달 만에, 어떨 땐 같은 신문에서요. 그런데 그분은 넥타이 매고 목소리 한 번 안 높이고 다 견뎠대요.
+     디투: 그분 말이, 산치아구가 공산주의자, 배신자, 매국노 소리를 다 들었대요. 전부 같은 달에, 어떨 땐 같은 신문에서요. 그런데 그분은 넥타이 매고 목소리 한 번 안 높이고 다 견뎠대요.
 
 106. TOMÁS: Por causa da política externa independente, que começou com o Afonso Arinos e ele continuou. O Brasil não queria escolher lado na Guerra Fria. Queria negociar com todo mundo, pensando no próprio interesse.
-     토마스: 독자 외교 때문이었죠. 아폰수 아리누스가 시작하고 그가 이어 간. 브라질은 냉전에서 편을 고르고 싶지 않았어요. 자기 이익을 생각하면서 모두와 협상하고 싶었죠.
+     토마스: 독자 외교 때문이었죠. 아폰수 아리누스가 시작하고 단타스가 이어 간. 브라질은 냉전에서 편을 고르고 싶지 않았어요. 자기 이익을 생각하면서 모두와 협상하고 싶었죠.
 
 107. DITO: Isso. E em Punta del Este, quando os americanos quiseram expulsar Cuba da OEA, o Brasil não acompanhou. Se absteve. Na frente de todo mundo.
      디투: 그거요. 그리고 푼타델에스테에서 미국이 쿠바를 미주기구에서 쫓아내려 했을 때, 브라질은 따라가지 않았어요. 기권했죠. 모두가 보는 앞에서.
 
 108. TOMÁS: Mil novecentos e sessenta e dois. Ele defendia a não intervenção e a autodeterminação. Dizia que não se expulsa um país por causa do regime que ele tem.
-     토마스: 1962년. 그는 불간섭과 민족자결을 내세웠죠. 체제를 이유로 나라를 쫓아내선 안 된다고 했어요.
+     토마스: 1962년. 단타스는 불간섭과 민족자결을 내세웠죠. 체제를 이유로 나라를 쫓아내선 안 된다고 했어요.
 
 109. DITO: E aqui no Brasil chamaram ele de traidor por isso. No Congresso, nos jornais, até na rua, gente que nunca tinha lido um tratado na vida.
-     디투: 그리고 여기 브라질에선 그것 때문에 그를 배신자라고 불렀어요. 의회에서, 신문에서, 길거리에서까지요. 평생 조약 하나 안 읽어 본 사람들이.
+     디투: 그리고 여기 브라질에선 그것 때문에 그분을 배신자라고 불렀어요. 의회에서, 신문에서, 길거리에서까지요. 평생 조약 하나 안 읽어 본 사람들이.
 
 110. TOMÁS: E o Juscelino, antes dele?
      토마스: 그 전엔 주셀리누는요?

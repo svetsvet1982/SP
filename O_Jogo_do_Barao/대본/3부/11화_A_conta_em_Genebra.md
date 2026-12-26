@@ -125,7 +125,7 @@
      토마스: 고마워요, 텔리스.
 
 035. TELES: Não agradece. Eu passei quatro meses sendo suspeito, com gente me olhando torto no corredor. Eu sei exatamente como é.
-     텔리스: 고마워하지 마요. 복도에서 사람들이 곁눈질하는 걸 받으면서 넉 달을 용의자로 지냈어요. 그게 어떤지 정확히 알아요.
+     텔리스: 고마워하지 마요. 복도에서 사람들 곁눈질을 견디면서 넉 달을 용의자로 지냈어요. 그게 어떤지 정확히 알아요.
 
 036. PRATES: Rangel. Antes da audiência, uma coisa que você precisa saber, e que talvez mude o seu humor. A perícia finalmente abriu o segundo celular do Valdemar.
      프라치스: 랑제우. 청문회 전에 알아야 할 게 있어요. 기분이 좀 바뀔지도 몰라요. 감식팀이 드디어 발데마르 두 번째 휴대폰을 열었어요.
@@ -262,7 +262,7 @@
      라세르다: 「하나 읽겠소. '리우, 세하 아주우 20퍼센트는 당신들 몫으로 해 줄 수 있어요. 나머진 미국으로. 금액은 합의한 대로.'」
 
 080. LACERDA: Vinte por cento, senhores. Nem um a mais, nem um a menos. Exatamente o que a China levou no leilão.
-     라세르다: 20퍼센트요, 여러분. 하나도 더하지도 빼지도 않고. 중국이 입찰에서 가져간 딱 그만큼이지.
+     라세르다: 20퍼센트요, 여러분. 더도 덜도 아니고, 중국이 입찰에서 가져간 딱 그만큼이지.
 
 081. TELES: Mas isso é o resultado de um leilão público. Depois do leilão, qualquer pessoa sabia esse número. Estava em todos os jornais.
      텔리스: 하지만 그건 공개 입찰 결과예요. 입찰이 끝나고 나면 누구나 그 숫자를 알았어요. 모든 신문에 실렸으니까요.
@@ -304,7 +304,7 @@
      라세르다: 랑제우 씨의 손글씨 메모가 붙은. 그런데 이게 어디서 나왔느냐? 바로 이 정부에 관한 가짜 숫자를 퍼뜨린 블로거 자료에서 나왔소.
 
 094. LACERDA: Está claro, senhores. O senhor vazava os próprios documentos. E depois, com a cara mais limpa do mundo, culpava os outros e ainda posava de caçador de espiões.
-     라세르다: 분명하지 않소, 여러분. 당신은 자기 문서를 흘렸소. 그러고는 세상에서 가장 태연한 얼굴로 남 탓을 하고, 스파이 사냥꾼 행세까지 했던 거요.
+     라세르다: 명백하오, 여러분. 당신은 자기 문서를 흘렸소. 그러고는 세상에서 가장 태연한 얼굴로 남 탓을 하고, 스파이 사냥꾼 행세까지 했던 거요.
 
 095. TOMÁS: Senador, posso ver?
      토마스: 의원님, 볼 수 있겠습니까?
@@ -316,7 +316,7 @@
      토마스: ...제 글씨가 맞습니다.
 
 098. LACERDA: Obrigado. Era o que eu precisava ouvir, e o que o país precisava ouvir. Mais nada, presidente da sessão.
-     라세르다: 고맙소. 내가 듣고 싶던 말이자 국민이 듣고 싶던 말이오. 더 없습니다, 의장님.
+     라세르다: 고맙소. 내가 듣고 싶던 말이자 국민이 듣고 싶던 말이오. 이상이오, 의장님.
 
 099. IARA: Senhor Rangel, o senhor quer responder? Tem a palavra pelo tempo que precisar. O senador já usou o dele.
      이아라: 랑제우 씨, 답변하시겠습니까? 필요한 만큼 발언하세요. 의원님은 이미 자기 시간을 다 쓰셨으니까요.
@@ -348,7 +348,7 @@
      이아라: 그걸 아신다니, 제네바에 계좌가 있으십니까?
 
 108. TOMÁS: Não, senadora. Mas a minha analista tem uma tia que mora lá.
-     토마스: 아니요, 의원님. 하지만 제 분석관 이모가 거기 사세요.
+     토마스: 아니요, 의원님. 하지만 제 분석관의 이모가 거기 사세요.
 
 109. LUÍZA: É verdade, senadora. Ela é enfermeira lá há anos. Acabou de me mandar a foto do extrato dela, agora mesmo. Dia antes do mês. Posso mostrar pra comissão.
      루이자: 사실이에요, 의원님. 거기서 오래 간호사로 일하세요. 방금 이모 내역서 사진을 보내 주셨어요. 일이 월보다 먼저예요. 위원회에 보여 드릴 수 있어요.
@@ -372,7 +372,7 @@
      토마스: 유출자를 찾기 위한 덫이었습니다, 의원님. 사본마다 다른 사람에게 줬어요. 맨눈으로는 안 보이는 워터마크를 넣어서요. 하나가 새면 그 사본이 직접 누구 건지 말해 주도록.
 
 116. IARA: Então, se eu entendi bem, o documento que o próprio senador apresentou como prova contra o senhor pode dizer a quem ele foi entregue. A prova pode depor.
-     이아라: 그럼 제가 제대로 이해했다면, 의원님이 당신에 대한 증거로 직접 제출한 문서가 누구한테 전달된 건지 알려 줄 수 있겠네요. 증거가 증언을 할 수 있다는 거죠.
+     이아라: 그럼 제가 제대로 이해했다면, 의원님이 랑제우 씨를 겨냥한 증거로 직접 제출한 문서가 누구한테 전달된 건지 알려 줄 수 있겠네요. 증거가 증언을 할 수 있다는 거죠.
 
 117. TOMÁS: Pode, senadora. Basta uma lâmpada ultravioleta, dessas de perícia. Daqui a cinco minutos a gente sabe.
      토마스: 그렇습니다, 의원님. 감식용 자외선 램프 하나면 돼요. 5분이면 알 수 있습니다.
@@ -384,7 +384,7 @@
      이아라: 아니요, 의원님, 감정이죠. 이 방에 증거를 가져오신 건 의원님이에요. 이제 증거가 말할 거고, 의원님은 들으셔야죠.
 
 120. LACERDA: Eu peço a suspensão da sessão.
-     라세르다: 회의 정회를 요청하오.
+     라세르다: 정회를 요청하오.
 
 121. IARA: Negado. O senhor convocou. O senhor espera.
      이아라: 기각합니다. 의원님이 소집하셨으니 기다리세요.
@@ -425,7 +425,7 @@
      토마스: 압니다, 의원님.
 
 133. IARA: E o Planalto, reparei, não apareceu pra defender o senhor. Nem uma nota, nem um tuíte, nem um assessor de segundo escalão.
-     이아라: 그리고 보니까 대통령실은 당신을 변호하러 나타나지 않았네요. 성명도, 트윗도, 하급 보좌관 하나도 없이.
+     이아라: 그리고 보니까 대통령실은 랑제우 씨를 변호하러 나타나지 않았네요. 성명도, 트윗도, 하급 보좌관 하나도 없이.
 
 134. TOMÁS: O mérito é do governo. A culpa é minha. Era o combinado desde o primeiro dia.
      토마스: 공은 정부 것, 탓은 제 것. 첫날부터 그게 약속이었으니까요.
@@ -443,7 +443,7 @@
      토마스: 모르셨으니까요.
 
 139. TELES: Ela podia ter dito que confiava em você. Não custava nada, Rangel. Uma frase. Depois de tudo que você fez por esse governo neste ano.
-     텔리스: 당신을 믿는다고 말할 수도 있었죠. 돈 드는 것도 아니잖아요, 랑제우. 한 마디인데. 당신이 올해 이 정부를 위해 한 걸 생각하면.
+     텔리스: 당신을 믿는다고 말할 수도 있었죠. 돈 드는 것도 아니잖아요, 랑제우. 한마디인데. 당신이 올해 이 정부를 위해 한 걸 생각하면.
 
 140. TOMÁS: Podia.
      토마스: 그럴 수도 있었죠.
