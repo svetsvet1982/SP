@@ -196,8 +196,8 @@
 058. TOMÁS: E por que voltou em vinte e cinco?
      토마스: 그럼 왜 25년에 돌아왔어요?
 
-059. SÁ: Porque a minha melhor amiga chegou ao sétimo andar. E eu queria ver de perto, depois de trinta e cinco anos, o que ela tinha feito com o lugar que era pra ser meu.
-     사: 내 가장 친한 친구가 7층에 올라갔으니까요. 35년 만에, 내 자리였어야 할 그곳에서 그녀가 뭘 했는지 가까이서 보고 싶었어요.
+059. SÁ: Porque a minha melhor amiga chegou ao sétimo andar. E eu queria ver de perto, depois de trinta e sete anos, o que ela tinha feito com o lugar que era pra ser meu.
+     사: 내 가장 친한 친구가 7층에 올라갔으니까요. 37년 만에, 내 자리였어야 할 그곳에서 그녀가 뭘 했는지 가까이서 보고 싶었어요.
 
 060. TOMÁS: Ver ou cobrar?
      토마스: 보려고요, 받아 내려고요?

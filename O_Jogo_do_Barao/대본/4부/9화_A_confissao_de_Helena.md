@@ -371,8 +371,8 @@
 115. HELENA: Explica.
      엘레나: 설명해요.
 
-116. TOMÁS: Daqui a três semanas, o Brasil leva a proposta do Atlântico Sul à ONU. E ele quer, mais do que qualquer coisa, saber onde a gente vai assinar.
-     토마스: 3주 뒤 브라질이 남대서양 제안을 UN에 가져가요. 그리고 그는 무엇보다도 우리가 어디서 서명할지 알고 싶어 하죠.
+116. TOMÁS: Daqui a cinco semanas, o Brasil leva a proposta do Atlântico Sul à ONU. E ele quer, mais do que qualquer coisa, saber onde a gente vai assinar.
+     토마스: 5주 뒤 브라질이 남대서양 제안을 UN에 가져가요. 그리고 그는 무엇보다도 우리가 어디서 서명할지 알고 싶어 하죠.
 
 117. HELENA: Porque quem souber o lugar pode sabotar.
      엘레나: 장소를 알면 방해할 수 있으니까.
