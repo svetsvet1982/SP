@@ -7,7 +7,7 @@
 > - 배경: 2026년 12월 1일(화). NAS 창고, 대통령실 지하 위기 상황실, 상황실 복도
 > - 등장인물: Dito, Tomás, Luíza, Helena, Vera, Caio, Teles, General Brandão(국방부 대표, 첫 등장), Campos(대통령)
 > - 반영 현안: N2(미승인 장기화), N4(외국 개입 수사), N15(11월 30일 포스두이구아수 행사 결과). 미국의 대법관 제재 검토는 극중 설정(2025년 실제 제재 전례를 각색)
-> - 역사 사례: H3 아크리 매입·페트로폴리스 조약(1903) — 061~080 · H23 1977년 군사협정 파기(재언급) — 049~052
+> - 역사 사례: H3 아크리 매입·페트로폴리스 조약(1903) — 061~080 · H23 1977년 군사협정 파기(재언급) — 046~052
 > - 기법 장면: 설득 — 101~130(대통령 앞 최종 변론) · 음모 — 001~020(공원 사진 유출)
 > - 난이도: B1+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 14단어 이상, 1턴 35단어 이내, 30단어 이상 장문 6턴 이상). 문서·방송 낭독도 같은 상한(예외 없음).
@@ -20,8 +20,8 @@
 
 ### 도입 (001~020) — 다리 위의 사진, 공원의 사진
 
-001. DITO: Bom dia, doutor! Olha a foto que saiu em todos os jornais. Ponte da Amizade, ontem à tarde. O governador argentino e o nosso ministro, os dois sorrindo, de mão dada, igual compadre em batizado.
-     디투: 좋은 아침이에요, 박사님! 신문마다 나온 이 사진 좀 보세요. 어제 오후 우정의 다리. 아르헨티나 주지사랑 우리 장관이 둘 다 웃으면서 손을 잡고 있어요. 세례식 날 대부들처럼요.
+001. DITO: Bom dia, doutor! Olha a foto que saiu em todos os jornais. Ponte Tancredo Neves, ontem à tarde. O governador argentino e o nosso ministro, os dois sorrindo, de mão dada, igual compadre em batizado.
+     디투: 좋은 아침이에요, 박사님! 신문마다 나온 이 사진 좀 보세요. 어제 오후 탄크레두 네베스 다리. 아르헨티나 주지사랑 우리 장관이 둘 다 웃으면서 손을 잡고 있어요. 세례식 날 대부들처럼요.
 
 002. LUÍZA: Memorando do gás assinado. Inspeção conjunta da ABACC confirmada. E o Ferro ficou em Buenos Aires, calado, sem um único post sobre o assunto.
      루이자: 가스 양해각서 서명 완료. ABACC 합동 사찰 확정. 그리고 페후는 부에노스아이레스에서 입 다물고 있었어요. 그 얘긴 게시물 하나 안 올리고요.
@@ -154,7 +154,7 @@
 044. VERA: O que acontece no dia seguinte, general?
      베라: 그다음 날엔 무슨 일이 생기죠, 장군님?
 
-045. BRANDÃO: Eles expulsam um nosso, porque reciprocidade não é só coisa de diplomata. Depois cortam a cooperação militar. Peças, treinamento, satélite, uma coisa de cada vez.
+045. BRANDÃO: Eles expulsam um dos nossos, porque reciprocidade não é só coisa de diplomata. Depois cortam a cooperação militar. Peças, treinamento, satélite, uma coisa de cada vez.
      브랑당: 그쪽이 우리 사람 하나를 추방하겠죠. 상호주의는 외교관만 하는 게 아니니까요. 그다음엔 군사 협력을 끊고요. 부품, 훈련, 위성, 하나씩.
 
 046. TOMÁS: Igual a setenta e sete.
@@ -259,16 +259,16 @@
      토마스: 전쟁은 원한을 남기고, 조약은 영수증을 남기죠.
 
 079. BRANDÃO: Eu sou militar, Rangel. Passei a vida me preparando pra guerra. Mas guerra, pra mim, é o fracasso da diplomacia. Não a continuação.
-     브랑당: 난 군인이오, 랑제우. 평생 전쟁을 준비하며 살았소. 하지만 내게 전쟁은 외교의 연장이 아니라 외교의 실패요.
+     브랑당: 난 군인입니다, 랑제우. 평생 전쟁을 준비하며 살았습니다. 하지만 내게 전쟁은 외교의 연장이 아니라 외교의 실패입니다.
 
 080. TOMÁS: Então o senhor e eu estamos do mesmo lado nesta sala, general, mesmo que a gente tenha chegado aqui por caminhos bem diferentes.
      토마스: 그럼 이 방에서 장군님과 저는 같은 편이네요. 여기까지 온 길은 서로 아주 달라도요.
 
 081. BRANDÃO: Não se apresse. Eu ainda não sei se confio em quem joga xadrez com a CIA.
-     브랑당: 서두르지 마시오. CIA랑 체스 두는 사람을 믿어도 될지 아직 모르겠으니.
+     브랑당: 서두르지 마십시오. CIA랑 체스 두는 사람을 믿어도 될지 아직 모르겠으니까요.
 
 082. TOMÁS: Justo. Eu também não confiaria.
-     토마스: 공정하시네요. 저라도 안 믿을 겁니다.
+     토마스: 그러실 만하죠. 저라도 안 믿을 겁니다.
 
 083. LUÍZA: Tomás. Tenho uma coisa sobre as fotos. E acho que você vai gostar, ou pelo menos o general vai.
      루이자: 토마스. 사진에 관해 뭐 하나 찾았어요. 마음에 드실 거예요. 적어도 장군님은요.
@@ -300,8 +300,8 @@
 092. BRANDÃO: Um senador usando dinheiro público pra seguir um diplomata?
      브랑당: 상원의원이 세금으로 외교관을 미행했다고요?
 
-093. TOMÁS: Um senador cuja campanha tem um tesoureiro nos livros de um lavador do PCC. São dois fios, general, que levam pro mesmo novelo.
-     토마스: 자기 캠프 회계책임자가 PCC 세탁업자 장부에 오른 상원의원이죠. 실 두 가닥이 같은 실타래로 이어지는 겁니다, 장군님.
+093. TOMÁS: Um senador que coordena uma campanha cujo tesoureiro aparece nos livros de um lavador do PCC. São dois fios, general, que levam pro mesmo novelo.
+     토마스: 회계책임자가 PCC 세탁업자 장부에 오른 캠프를 지휘하는 상원의원이죠. 실 두 가닥이 같은 실타래로 이어지는 겁니다, 장군님.
 
 094. BRANDÃO: Isso é verdade?
      브랑당: 그게 사실입니까?
@@ -310,7 +310,7 @@
      엘레나: 기밀입니다, 장군님. 하지만 사실이에요.
 
 096. BRANDÃO: Então a foto não é sobre o xadrez. É sobre tirar o senhor do tabuleiro.
-     브랑당: 그럼 이 사진은 체스 얘기가 아니군요. 당신을 판에서 치우려는 거지.
+     브랑당: 그럼 이 사진은 체스 얘기가 아니군요. 당신을 판에서 치우려는 거고요.
 
 097. TOMÁS: E sobre mais uma coisa, general. Tirar o único canal que ainda funciona com Washington, justo na semana em que Washington ameaça o nosso Supremo.
      토마스: 그리고 하나 더요, 장군님. 워싱턴과 아직 통하는 유일한 채널을 끊으려는 거죠. 하필 워싱턴이 우리 대법원을 위협하는 이번 주에.
@@ -431,7 +431,7 @@
      베라: 대통령님, 그건 좀...
 
 135. CAMPOS: Não é protocolo, eu sei, chanceler. É por isso mesmo. Já faz mais de um mês que a gente segue o protocolo, e o protocolo ainda não trouxe o reconhecimento.
-     캄푸스: 절차가 아니라는 거 압니다, 장관. 그래서 그러는 거예요. 한 달 넘게 절차대로 해 왔는데, 절차로는 아직 승인을 못 받아 왔잖아요.
+     캄푸스: 절차가 아니라는 거 압니다, 장관. 그래서 그러는 거예요. 한 달 넘게 절차대로 해 왔는데, 절차로는 아직 승인을 못 받았잖아요.
 
 136. CAMPOS: Cinco minutos, Rangel. Se der certo, Miami tem fotografia completa. Se der errado...
      캄푸스: 5분이에요, 랑제우. 잘되면 마이애미 사진은 완성되고. 잘못되면...
@@ -443,10 +443,10 @@
      캄푸스: 잘못되면 어디로도 못 돌아갑니다, 랑제우. 그리고 난 왜 당신을 믿었는지 해명해야 하겠죠. 다들 좋은 하루 보내요.
 
 139. HELENA: Cinco minutos. Com o secretário de Estado americano, sozinho, numa semana em que eles ameaçam o nosso Supremo. Você tem noção do que acabou de aceitar?
-     엘레나: 5분이요. 그것도 미국이 우리 대법원을 위협하는 주에, 미국 국무장관이랑 단독으로요. 방금 뭘 받아들였는지 실감 나요?
+     엘레나: 5분이요. 그것도 미국이 우리 대법원을 위협하는 주에, 미국 국무장관이랑 단독으로요. 방금 뭘 받아들였는지 알기는 해요?
 
 140. TOMÁS: Tenho. O Barão negociou o Acre em menos tempo, eu acho.
-     토마스: 있어요. 남작은 아크리를 그보다 짧게 협상했을 것 같은데요.
+     토마스: 알아요. 남작은 아크리를 그보다 짧게 협상했을 것 같은데요.
 
 141. HELENA: O Barão levou meses.
      엘레나: 남작은 몇 달 걸렸어요.
@@ -461,7 +461,7 @@
      토마스: 말씀하십시오, 장군님.
 
 145. BRANDÃO: Hoje eu confiei no senhor, e na frente do presidente, o que no meu mundo vale como assinatura. Não me faça me arrepender. Positivo?
-     브랑당: 오늘은 당신을 믿었소. 그것도 대통령 앞에서. 내 세계에선 그게 서명이나 마찬가지요. 후회하게 하지 마시오. 알겠소?
+     브랑당: 오늘은 당신을 믿었습니다. 그것도 대통령 앞에서요. 내 세계에선 그게 서명이나 마찬가지입니다. 후회하게 하지 마십시오. 알겠습니까?
 
 146. TOMÁS: Positivo, general.
      토마스: 알겠습니다, 장군님.

@@ -4,10 +4,10 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 1부 8화 · 서사 기능: 아르헨티나 축의 개입, 대통령 대 대통령 관계를 국가 대 국가 관계에서 분리
-> - 배경: 2026년 11월 16일(월)~18일(수). 장관실, 리우데자네이루 ABACC 본부(히우브랑쿠 대로), 콩고냐스행 항공편 대신 리우 해변 산책로, 밤의 NAS 창고
+> - 배경: 2026년 11월 16일(월)~18일(수). 장관실, 리우데자네이루 ABACC 본부(히우브랑쿠 대로), 밤의 NAS 창고
 > - 등장인물: Tomás, Luíza, Dito, Helena, Vera, Teles, Bermúdez(아르헨티나 ABACC 대표, 첫 등장), Ferro(아르헨티나 대통령, TV 연설), Governador Salas(네우켄주 주지사, 화상, 신규)
 > - 반영 현안: N15(아르헨티나 대통령의 모욕과 대사 소환), N2(미승인 동조 움직임)
-> - 역사 사례: H8 포스두이구아수 선언(1985)과 과달라하라 협정·ABACC 창설(1991) — 063~082
+> - 역사 사례: H8 포스두이구아수 선언(1985)과 과달라하라 협정·ABACC 창설(1991) — 068~080
 > - 기법 장면: 설득 — 101~130(주지사 채널과 아르헨티나 헌법 124조)
 > - 난이도: B1+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 14단어 이상, 1턴 35단어 이내, 30단어 이상 장문 6턴 이상). 문서·방송 낭독도 같은 상한(문서 낭독 1회: 118). 베르무데스는 포어 중심에 스페인어 감탄사(che, mirá, dale)만 섞는다.
@@ -106,7 +106,7 @@
      토마스: 질문을 바꾸자는 겁니다. "페후에게 어떻게 대응하나"가 아니라,
 
 029. TOMÁS: É "quem na Argentina precisa do Brasil mais do que o Ferro precisa de Washington".
-     토마스: "아르헨티나에서 페후가 워싱턴을 필요로 하는 것보다 브라질을 더 필요로 하는 사람은 누군가"예요.
+     토마스: "아르헨티나에서, 페후가 워싱턴을 필요로 하는 것보다 더 절실하게 브라질을 필요로 하는 사람은 누군가"예요.
 
 030. VERA: E quem seria?
      베라: 그게 누군데요?
@@ -237,7 +237,7 @@
      베르무데스: 너희도 너희 걸 갖고 있었잖아, 순진한 척하지 마. 서로 의심하는 두 군사정권이 각자 꿈속엔 폭탄을, 악몽 속엔 상대를 품고 있었어. 그랬다고.
 
 072. TOMÁS: Aí veio a democracia dos dois lados. Em oitenta e cinco, Sarney e Alfonsín se encontraram em Foz, dois presidentes civis recém-chegados.
-     토마스: 그러다 양쪽에 민주주의가 왔지. 85년에 막 취임한 민간인 대통령 둘, 사르네이와 알폰신이 포스에서 만났고.
+     토마스: 그러다 양쪽에 민주주의가 왔지. 85년에 막 취임한 문민 대통령 둘, 사르네이와 알폰신이 포스에서 만났고.
 
 073. BERMÚDEZ: Na inauguração da ponte Tancredo Neves. No dia trinta, assinaram uma declaração sobre energia nuclear pacífica.
      베르무데스: 탄크레두 네베스 다리 개통 때. 30일에 평화적 원자력에 관한 선언에 서명했지.
@@ -297,12 +297,12 @@
      베르무데스: 페후도 그렇다고 말할 배짱은 없을걸. 외국 돈을 엄청 좋아하거든. 연설마다 투자해 달라고 하잖아.
 
 092. LUÍZA: Então um memorando de gás entre Neuquén e o nosso Ministério de Minas e Energia.
-     루이자: 그럼 네우켄주와 우리 광물에너지부 사이의 가스 양해각서네요.
+     루이자: 그럼 네우켄주와 우리 광업에너지부 사이의 가스 양해각서네요.
 
 093. TOMÁS: Assinado na ponte. No dia trinta. Com inspetores da ABACC de testemunha.
      토마스: 다리 위에서 서명하는 거야. 30일에. ABACC 사찰관들을 증인으로 세우고.
 
-094. BERMÚDEZ: Você é louco. Mas é o tipo de loucura que o Alfonsín teria gostado.
+094. BERMÚDEZ: Você é louco. Mas é o tipo de loucura de que o Alfonsín teria gostado.
      베르무데스: 넌 미쳤어. 근데 알폰신이 좋아했을 그런 광기야.
 
 095. TOMÁS: Você conhece o governador de Neuquén?
@@ -377,10 +377,10 @@
      토마스: 진지하고 합법적입니다, 장관님. 핵심 문장을 읽어 드리죠.
 
 118. TOMÁS: "As partes cooperarão na integração gasífera regional, em benefício dos trabalhadores e das indústrias dos dois povos."
-     토마스: 「양측은 두 나라 국민의 노동자와 산업을 위해 지역 가스 통합에 협력한다.」
+     토마스: 「양측은 두 국민의 노동자와 산업에 이익이 되도록 지역 가스 통합에 협력한다.」
 
 119. VERA: Dos dois povos. Não dos dois governos.
-     베라: 두 나라 국민이라. 두 정부가 아니라.
+     베라: 두 국민이라. 두 정부가 아니라.
 
 120. TOMÁS: Exato. Os povos não se xingaram. Quem xingou foi um homem, num palanque.
      토마스: 바로 그겁니다. 국민끼리는 욕한 적이 없으니까요. 욕한 건 연단 위의 한 사람이에요.
@@ -444,8 +444,8 @@
 139. TOMÁS: Ótimo. Então por que a sua voz tá estranha?
      토마스: 잘됐네. 그런데 목소리가 왜 이상해?
 
-140. BERMÚDEZ: Porque hoje à tarde, antes de eu ligar pra ele, alguém da Casa Rosada me ligou.
-     베르무데스: 오늘 오후에 내가 주지사한테 전화하기도 전에 대통령궁에서 누가 전화했거든.
+140. BERMÚDEZ: Porque ontem à tarde, antes de eu ligar pra ele, alguém da Casa Rosada me ligou.
+     베르무데스: 어제 오후에, 내가 주지사한테 전화하기도 전에 대통령궁에서 누가 전화했거든.
 
 141. TOMÁS: Pra quê?
      토마스: 왜?
@@ -453,8 +453,8 @@
 142. BERMÚDEZ: Pra perguntar se eu tinha me encontrado com um diplomata brasileiro no Rio. Assim, direto, sem nem dizer bom dia.
      베르무데스: 리우에서 브라질 외교관을 만났느냐고 물으려고. 그렇게 대뜸, 인사도 없이.
 
-143. LUÍZA: Hoje? Antes de qualquer telefonema?
-     루이자: 오늘이요? 전화하기도 전에요?
+143. LUÍZA: Ontem? Antes de qualquer telefonema?
+     루이자: 어제요? 전화하기도 전에요?
 
 144. BERMÚDEZ: Antes. E sabiam o seu nome, Tomás. E o da sua analista.
      베르무데스: 전에. 그리고 네 이름도 알고 있었어, 토마스. 네 분석관 이름까지.

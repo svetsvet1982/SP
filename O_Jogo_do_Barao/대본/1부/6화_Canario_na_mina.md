@@ -8,7 +8,7 @@
 > - 등장인물: Dito, Tomás, Luíza, Helena, Vera, Caio, Teles(대통령실 보좌관, 첫 등장), Bia
 > - 반영 현안: N5(마이애미 G20 전 장관 회담 준비), N2(미승인)
 > - 역사 사례: 없음. 디투 할아버지의 광산 카나리아 일화(인물 서사) — 001~012
-> - 기법 장면: 거짓말(가짜 정보) — 041~060, 089~096 · 유출 — 141~150
+> - 기법 장면: 거짓말(가짜 정보) — 041~086 · 유출 — 087~091(공용 프린터), 141~150
 > - 난이도: B1+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 14단어 이상, 1턴 35단어 이내, 30단어 이상 장문 6턴 이상). 문서·방송 낭독도 같은 상한(문서 낭독 1회: 143).
 > - 카나리아 배분표(극 중 비밀): 휴대폰(스파이웨어) 3 · 엘레나 4 · 베라 5 · 카이우 6 · 텔리스 7 · 루이자 8
@@ -128,7 +128,7 @@
      엘레나: 나도요? 날 의심해요?
 
 036. TOMÁS: Desconfio de todo mundo que tem a chave do meu arquivo. A senhora mesma disse que tinha uma, e eu não esqueço quem tem chave de quê.
-     토마스: 내 인사 파일 열쇠를 가진 사람은 다 의심해요. 사무총장님도 하나 있다고 직접 말씀하셨잖아요. 난 누가 뭘 열 열쇠를 가졌는지 안 잊어요.
+     토마스: 내 인사 파일 열쇠를 가진 사람은 다 의심해요. 사무총장님도 하나 있다고 직접 말씀하셨잖아요. 누가 무슨 열쇠를 가졌는지 난 안 잊어요.
 
 037. HELENA: Disse. E fico feliz que você tenha ouvido. Quatro, então.
      엘레나: 그랬죠. 잘 들었다니 다행이네요. 그럼 4로 해요.
@@ -143,7 +143,7 @@
      토마스: 당신은 안 받아도 돼요. 이 안에 있고, 같이 짰고, 덫도 알잖아요. 시험을 아는 사람을 시험하는 건 의미가 없어요.
 
 041. HELENA: Não. Ninguém fica de fora. Nem ela. Nem eu. Essa é a regra, e regra que tem exceção vira favor.
-     엘레나: 아니요. 아무도 빠지면 안 돼요. 그 사람도, 나도. 그게 규칙이에요. 예외가 있는 규칙은 특혜가 되거든요.
+     엘레나: 아니요. 아무도 빠지면 안 돼요. 루이자도, 나도. 그게 규칙이에요. 예외가 있는 규칙은 특혜가 되거든요.
 
 042. LUÍZA: A doutora tem razão. Se eu fico de fora e alguma coisa vaza, todo mundo nesse prédio vai dizer que fui eu. Prefiro estar na lista e ser descartada com prova.
      루이자: 사무총장님 말씀이 맞아요. 제가 빠졌는데 뭐라도 새 나가면, 이 건물 사람들 전부 저라고 할 거예요. 차라리 명단에 들어가서 증거로 혐의를 벗는 게 나아요.
@@ -396,7 +396,7 @@
      비아: 아빠, 디투 아저씨가 그러는데 남작도 한 번 졌대. 아빠도 질 거야?
 
 124. TOMÁS: Talvez, filha. Mas se eu perder, vai ser pela pessoa certa. Isso o Barão também sabia.
-     토마스: 그럴지도, 딸. 하지만 진다면 맞는 상대한테 질 거야. 그건 남작도 알았어.
+     토마스: 그럴지도, 딸. 하지만 진다면 옳은 사람을 위해서 질 거야. 그건 남작도 알았어.
 
 125. BIA: Isso não faz sentido nenhum.
      비아: 그거 하나도 말이 안 돼.
@@ -431,7 +431,7 @@
      토마스: 제목 읽어 줘요.
 
 135. DITO: "Itamaraty blefa com boicote latino-americano a Miami."
-     디투: 「이타마라치, 마이애미 남미 보이콧으로 블러핑」.
+     디투: 「이타마라치, 중남미의 마이애미 보이콧으로 블러핑」.
 
 136. TOMÁS: Blefa. Ele sabe que é blefe. Isso já é interessante, porque quem vazou não contou só o número, contou também o que o número era.
      토마스: 블러핑이라. 블러핑인 걸 알고 있네요. 그것부터 흥미로워요. 흘린 사람이 숫자만 말한 게 아니라, 그 숫자가 뭔지까지 말했다는 거니까.

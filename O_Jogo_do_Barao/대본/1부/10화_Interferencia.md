@@ -203,7 +203,7 @@
 
 ### 장면2 (061~100) — 세 번째 판
 
-061. WHITCOMB: Terceira partida. Eu ganhei uma, você empatou outra, e eu ainda acho que aquele empate foi sorte sua. Hoje eu quero ganhar de novo.
+061. WHITCOMB: Terceira partida. Eu ganhei uma, a outra deu empate, e eu ainda acho que aquele empate foi sorte sua. Hoje eu quero ganhar de novo.
      휘트컴: 세 번째 판이네요. 한 판은 내가 이겼고, 한 판은 비겼죠. 그 무승부는 아직도 당신 운이었다고 생각하지만요. 오늘은 또 이기고 싶어요.
 
 062. TOMÁS: Hoje eu trouxe uma coisa melhor que xadrez, Daniel. Um problema em comum.
@@ -275,8 +275,8 @@
 084. WHITCOMB: Você está escrevendo o nosso comunicado pra nós.
      휘트컴: 지금 우리 성명을 대신 써 주고 있군요.
 
-085. TOMÁS: Estou só deixando uma peça pendurada, Daniel, como no xadrez. Pra você ter uma saída elegante, e não precisar admitir que estava esperando uma.
-     토마스: 체스처럼 말 하나를 걸어 둘 뿐이에요, 대니얼. 당신한테 우아한 퇴로가 생기게요. 그걸 기다리고 있었다고 인정할 필요도 없게.
+085. TOMÁS: Estou só deixando uma casa livre pro seu rei, Daniel, como no xadrez. Pra você ter uma saída elegante, e não precisar admitir que estava esperando uma.
+     토마스: 체스처럼 당신 킹이 빠져나갈 칸 하나를 비워 두는 것뿐이에요, 대니얼. 당신한테 우아한 퇴로가 생기게요. 그걸 기다리고 있었다고 인정할 필요도 없게.
 
 086. WHITCOMB: E se eu não aceitar?
      휘트컴: 내가 안 받아들이면요?
@@ -392,7 +392,7 @@
      루이자: 대통령실 누군가가 장관 기한 전에 '미국 배후' 버전을 팔려고 했네요. 이건 우연이 아니에요. 우연일 확률은 거의 0이에요.
 
 123. TOMÁS: Alguém com pressa de que a crise com Washington fique sem volta.
-     토마스: 워싱턴과의 위기가 돌이킬 수 없게 되길 서두르는 누군가죠.
+     토마스: 워싱턴과의 위기를 서둘러 돌이킬 수 없게 만들고 싶은 누군가죠.
 
 124. LUÍZA: Quem quer a briga. Lembra? No primeiro dia você falou isso: um quer o silêncio, o outro quer a briga. E a gente nunca soube qual era qual.
      루이자: 싸움을 원하는 쪽. 기억나요? 첫날 그렇게 말했잖아요. 한쪽은 침묵을, 다른 쪽은 싸움을 원한다고. 그리고 우린 어느 쪽이 누군지 끝내 몰랐죠.

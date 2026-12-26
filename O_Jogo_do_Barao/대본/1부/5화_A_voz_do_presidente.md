@@ -83,7 +83,7 @@
 ### 장면1 (021~060) — 대통령실 비상회의
 
 021. VERA: Bom dia. Ou o que sobrou dele. O presidente acordou com esse áudio no celular e quer um desmentido em uma hora, no máximo.
-     베라: 좋은 아침이에요. 남은 게 있다면요. 대통령이 이 음성을 휴대폰으로 들으며 깨셨고, 늦어도 한 시간 안에 부인 성명을 원하세요.
+     베라: 좋은 아침이에요. 남은 게 있다면요. 대통령이 아침에 눈뜨자마자 휴대폰으로 이 음성을 들으셨고, 늦어도 한 시간 안에 부인 성명을 원하세요.
 
 022. CAIO: Desmentido é pouco, chanceler. Tem que dizer de onde veio, dar nome, apontar o dedo. Isso tem cara de CIA, cheiro de CIA, jeito de CIA.
      카이우: 부인으론 부족해요, 장관님. 출처를 말해야죠. 이름을 대고 손가락질을 해야 해요. 이건 딱 봐도 CIA 얼굴에, CIA 냄새에, CIA 수법이에요.
@@ -133,22 +133,22 @@
 037. HELENA: Significa que eu protejo a senhora de saber o que não precisa saber. Por enquanto. Quando precisar, a senhora vai ser a primeira.
      엘레나: 장관님이 몰라도 될 걸 모르시게 보호해 드린다는 뜻이에요. 지금은요. 아셔야 할 때가 오면, 장관님이 제일 먼저 아실 거예요.
 
-038. LUÍZA: Com licença. Eu preciso do arquivo original do áudio. Não o que chegou no seu celular, o primeiro que circulou, o arquivo zero.
+038. LUÍZA: Com licença. Eu preciso do arquivo original do áudio. Não o que chegou no celular de vocês, o primeiro que circulou, o arquivo zero.
      루이자: 실례합니다. 음성 원본 파일이 필요해요. 여러분 휴대폰에 온 거 말고, 처음 퍼진 거, 0번 파일이요.
 
 039. CAIO: Original? Isso já foi compartilhado dez milhões de vezes.
      카이우: 원본? 그거 벌써 천만 번은 공유됐어.
 
-040. LUÍZA: Por isso mesmo. Cada compartilhamento comprime o arquivo e apaga um pouco de detalhe, tipo xerox de xerox. O primeiro ainda guarda as impressões digitais de quem fez, se a gente souber procurar.
+040. LUÍZA: Por isso mesmo. Cada compartilhamento comprime o arquivo e apaga um pouco dos detalhes, tipo xerox de xerox. O primeiro ainda guarda as impressões digitais de quem fez, se a gente souber procurar.
      루이자: 바로 그래서요. 공유될 때마다 파일이 압축되면서 디테일이 조금씩 지워져요. 복사본을 또 복사하는 것처럼요. 첫 번째 파일엔 만든 사람의 지문이 아직 남아 있어요. 잘 찾을 줄만 알면요.
 
-041. HELENA: A Polícia Federal já pediu às plataformas. Chega em uma hora.
+041. HELENA: A Polícia Federal já pediu o arquivo às plataformas. Chega em uma hora.
      엘레나: 연방경찰이 이미 플랫폼에 요청했어요. 한 시간 뒤에 와요.
 
 042. VERA: Uma hora é o prazo do presidente.
      베라: 한 시간이면 대통령이 준 기한이에요.
 
-043. TOMÁS: Então pede duas horas pra ele. E pede, por favor, que ele não fale nada até lá. Nem nota, nem post, nem entrevista na porta.
+043. TOMÁS: Então peça duas horas pra ele. E peça, por favor, que ele não fale nada até lá. Nem nota, nem post, nem entrevista na porta.
      토마스: 그럼 두 시간 달라고 하세요. 그리고 제발 그때까지 아무 말도 하지 마시라고 하세요. 성명도, 게시물도, 문 앞 인터뷰도요.
 
 044. CAIO: O presidente calado com um áudio desses na rua? Você enlouqueceu de vez.
@@ -161,7 +161,7 @@
      엘레나: 나한테 전화 왔네요. 중국 대사관. 리우 참사관이에요.
 
 047. LIU: Senhora Secretária-Geral, bom dia. Desculpe a hora, sei que a manhã de vocês está difícil. Uma pergunta simples, por favor, e eu não tomo mais o seu tempo.
-     리우: 사무총장님, 안녕하십니까. 이른 시간에 죄송합니다. 그쪽 아침이 힘드신 거 압니다. 간단한 질문 하나만 드리고, 더는 시간을 뺏지 않겠습니다.
+     리우: 사무총장님, 안녕하십니까. 이른 시간에 죄송합니다. 오늘 아침 경황이 없으신 거 압니다. 간단한 질문 하나만 드리고, 더는 시간을 뺏지 않겠습니다.
 
 048. HELENA: Pois não, conselheiro.
      엘레나: 말씀하세요, 참사관님.
@@ -182,7 +182,7 @@
      리우: 천천히 가야 멀리 간다지요, 사무총장님. 하지만 오늘은 빨리 가셔야 할지도요.
 
 054. VERA: Agora a China. Daqui a pouco a Rússia liga perguntando do Pix.
-     베라: 이젠 중국이네. 좀 있으면 러시아가 Pix 얘기 물으러 전화하겠어요.
+     베라: 이젠 중국이네요. 좀 있으면 러시아가 Pix 얘기 물으러 전화하겠어요.
 
 055. CAIO: Tá vendo? Um áudio e meio mundo ligando. Isso é uma operação contra o Brasil, coordenada, profissional. Tem que apontar os americanos antes que eles apontem a gente.
      카이우: 봤죠? 음성 하나에 세상 절반이 전화하잖아요. 이건 브라질을 노린 작전이에요, 조직적이고 전문적인. 미국이 우릴 지목하기 전에 우리가 먼저 지목해야 해요.
@@ -200,7 +200,7 @@
      베라: 두 시간이에요. 1분도 더는 안 돼요. 그 뒤엔 카이우가 원하는 성명을 내가 쓸 거예요.
 
 060. HELENA: Duas horas, Luíza. É tudo seu.
-     엘레나: 두 시간이에요, 루이자. 전부 당신 거예요.
+     엘레나: 두 시간이에요, 루이자. 이제 당신 손에 달렸어요.
 
 ### 장면2 (061~100) — 벨렝의 잡음, 워싱턴의 의심
 
@@ -319,7 +319,7 @@
      디투: 세상에. 마이크가 그동안 박사님이랑 같이 다닌 거네요. 차에도, 점심 자리에도, 화장실에도...
 
 099. LUÍZA: Calma, seu Dito. Ainda é hipótese, e hipótese não é prova. Vou precisar de quarenta minutos com esse aparelho, sem ninguém respirando no meu pescoço.
-     루이자: 진정하세요, 디투 아저씨. 아직 가설이고, 가설은 증거가 아니에요. 이 기계랑 40분이 필요해요. 아무도 제 뒤에서 숨 몰아쉬지 않는 상태로요.
+     루이자: 진정하세요, 디투 아저씨. 아직 가설이고, 가설은 증거가 아니에요. 이 기계랑 40분이 필요해요. 아무도 제 뒤에서 목을 빼고 지켜보지 않는 상태로요.
 
 100. TOMÁS: A gente tem cinquenta até o prazo da chanceler.
      토마스: 장관 기한까지 50분 남았어요.

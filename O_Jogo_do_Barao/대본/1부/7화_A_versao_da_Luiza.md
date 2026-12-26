@@ -38,7 +38,7 @@
      루이자: 저는 덫을 알고 있었어요, 사무총장님. 같이 만들었잖아요.
 
 007. LUÍZA: Só uma idiota vazaria o próprio canarinho, sabendo que ele tinha um número só dela. Eu sou muita coisa, doutora. Teimosa, chata, desconfiada. Idiota, não.
-     루이자: 자기만의 숫자가 붙은 걸 알면서 자기 카나리아를 흘리는 건 바보나 하는 짓이에요. 저는 여러 가지예요, 사무총장님. 고집 세고, 깐깐하고, 의심 많고. 하지만 바보는 아니에요.
+     루이자: 자기만의 숫자가 붙은 걸 알면서 자기 카나리아를 흘리는 건 바보나 하는 짓이에요. 저한테 흠은 많아요, 사무총장님. 고집 세고, 깐깐하고, 의심 많고. 하지만 바보는 아니에요.
 
 008. HELENA: Ou é esperta o bastante pra contar exatamente com esse raciocínio. Os melhores que eu conheci sempre usaram a própria evidência como álibi.
      엘레나: 아니면 딱 그 논리를 노릴 만큼 영리하거나요. 내가 아는 최고수들은 늘 자기 증거를 알리바이로 썼어요.
@@ -47,10 +47,10 @@
      루이자: 그건 순환논리예요, 사무총장님. 제가 멍청하면 제가 한 거고, 똑똑해도 제가 한 거고. 그럼 뭐든 다 저한테 불리한 증거가 되잖아요.
 
 010. TOMÁS: Ela tem razão, Helena.
-     토마스: 그 사람 말이 맞아요, 엘레나.
+     토마스: 루이자 말이 맞아요, 엘레나.
 
 011. HELENA: Você defende ela?
-     엘레나: 그 사람 편을 드는 거예요?
+     엘레나: 루이자 편을 드는 거예요?
 
 012. TOMÁS: Eu defendo a lógica. E a lógica diz que ainda falta uma peça. Quando falta peça, quem acusa primeiro geralmente acusa errado.
      토마스: 논리 편을 드는 거예요. 그리고 논리상 아직 한 조각이 빠졌어요. 조각이 빠졌을 때 먼저 고발하는 사람은 대개 엉뚱한 사람을 고발하죠.
@@ -204,7 +204,7 @@
 ### 장면2 (061~100) — 두 개의 출처
 
 061. LUÍZA: E aí? Ela quer a minha cabeça?
-     루이자: 어때요? 장관이 제 목을 원해요?
+     루이자: 어때요? 장관님이 제 목을 원하세요?
 
 062. TOMÁS: Quer. Mas deu vinte e quatro horas. Até amanhã de manhã.
      토마스: 원해요. 하지만 24시간을 줬어요. 내일 아침까지요.
@@ -231,7 +231,7 @@
      루이자: 확률이요? 높아요, 꽤 높아요. 하지만 저도 블러핑이란 말 들었어요, 토마스. 그 방에, 당신 옆자리에 앉아 있었으니까. 그건 저한테 불리하죠.
 
 070. TOMÁS: Você está se acusando?
-     토마스: 지금 자백하는 거예요?
+     토마스: 지금 스스로를 범인으로 모는 거예요?
 
 071. LUÍZA: Estou sendo honesta. Isso não me inocenta, só complica. Preciso de outra coisa, alguma coisa que não dependa da minha palavra.
      루이자: 정직한 거예요. 이걸로 결백해지진 않아요, 복잡해질 뿐이죠. 다른 게 필요해요. 제 말에 기대지 않는 뭔가가.
@@ -309,7 +309,7 @@
      토마스: 하지만 정보기술실 제페르송은 아니죠.
 
 096. DITO: O Jefferson me deve três caronas e um pão de queijo. Eu chamo, e ele vem correndo.
-     디투: 제페르송은 나한테 세 번 태워 준 거랑 치즈빵 하나 빚졌어요. 제가 부르면 뛰어올 거예요.
+     디투: 제페르송은 저한테 차 얻어 탄 빚이 세 번에, 치즈빵 하나 빚이 있어요. 제가 부르면 뛰어올 거예요.
 
 097. LUÍZA: Tomás. Por que você tá me ajudando?
      루이자: 토마스. 왜 날 도와줘요?
@@ -317,11 +317,11 @@
 098. TOMÁS: Porque se não foi você, alguém quer que pareça que foi. E isso me interessa mais do que o vazamento em si. Quem arma um culpado sempre deixa as digitais na armação.
      토마스: 당신이 아니라면, 누군가 당신처럼 보이길 원하는 거니까요. 난 그게 유출 자체보다 더 궁금해요. 누명을 씌우는 사람은 늘 그 함정에 지문을 남기거든요.
 
-099. LUÍZA: E se foi eu?
+099. LUÍZA: E se fui eu?
      루이자: 만약 제가 했다면요?
 
 100. TOMÁS: Aí você é a melhor mentirosa que eu já conheci. E eu vou querer saber como, porque no meu ofício isso vale mais que diploma.
-     토마스: 그럼 당신은 내가 만난 최고의 거짓말쟁이겠죠. 그럼 어떻게 했는지 알고 싶을 거예요. 내 일에선 그게 학위보다 값지니까.
+     토마스: 그럼 당신은 내가 만난 최고의 거짓말쟁이겠죠. 어떻게 했는지 꼭 알고 싶을 거고요. 내 일에선 그게 학위보다 값지니까.
 
 ### 절정·반전 (101~130) — 프린터의 기억
 
@@ -457,7 +457,7 @@
      토마스: 그럼 어제 오후에 대통령실 사람 누군가가 그 대장에 이름과 시간을 적었겠네요. 우리가 찾아볼 줄은 꿈에도 모르고.
 
 144. DITO: Deixa eu ligar pro Severino, da portaria. Ele é meu compadre, não me nega nada.
-     디투: 경비실 세베리누한테 전화해 볼게요. 제 사돈이라 저한텐 뭐든 안 거절해요.
+     디투: 경비실 세베리누한테 전화해 볼게요. 우리 애 대부라 제 부탁은 절대 안 거절해요.
 
 145. LUÍZA: Se tiver um nome, a gente fecha isso hoje, antes do prazo da chanceler.
      루이자: 이름이 있으면 오늘, 장관님 기한 전에 끝낼 수 있어요.
@@ -466,13 +466,13 @@
      디투: 세베리누? 나 디투야. 어제 오후에 대통령실 누가 대장에 서명했는지 말해 줘.
 
 147. DITO: Como assim? ... Tem certeza? ... Tá. Obrigado, compadre.
-     디투: 무슨 소리야? ... 확실해? ... 알았어. 고마워, 사돈.
+     디투: 무슨 소리야? ... 확실해? ... 알았어. 고마워, 친구.
 
 148. TOMÁS: E aí, Dito?
      토마스: 어때요, 디투?
 
-149. DITO: O livro de ontem sumiu, doutor. A página da tarde foi arrancada, com cuidado, rente à costura. Só a de ontem. As outras estão todas lá, intactas, uma por uma.
-     디투: 어제 대장이 없어졌대요, 박사님. 오후 페이지가 철한 데를 따라 조심스럽게 뜯겨 나갔대요. 어제 것만요. 다른 페이지는 한 장 한 장 멀쩡하게 다 있대요.
+149. DITO: O registro de ontem sumiu, doutor. A página da tarde foi arrancada, com cuidado, rente à costura. Só a de ontem. As outras estão todas lá, intactas, uma por uma.
+     디투: 어제 기록이 없어졌대요, 박사님. 오후 페이지가 철한 데를 따라 조심스럽게 뜯겨 나갔대요. 어제 것만요. 다른 페이지는 한 장 한 장 멀쩡하게 다 있대요.
 
 150. TOMÁS: Então alguém do Planalto esteve aqui ontem. E teve tempo de apagar até o próprio nome.
      토마스: 그럼 대통령실의 누군가가 어제 여기 왔었네요. 자기 이름까지 지울 시간이 있었고요.

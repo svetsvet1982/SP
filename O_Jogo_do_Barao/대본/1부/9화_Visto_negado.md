@@ -8,7 +8,7 @@
 > - 등장인물: Tomás, Luíza, Dito, Prates, Helena, Whitcomb(전화), Arango(콜롬비아 마약단속 협력관, 첫 등장)
 > - 반영 현안: N8(PCC·CV 테러조직 지정 이후 양국 수사 당국자 비자 상호 보류), N3(패배 후보 캠프)
 > - 역사 사례: 없음. 대신 타바칭가-레티시아 쌍둥이 국경도시 묘사 — 071~076
-> - 기법 장면: 거짓말(휘트컴의 부인) — 027~040 · 비밀(3자 교환) — 101~130
+> - 기법 장면: 거짓말(휘트컴의 부인) — 026~040 · 비밀(3자 교환) — 101~130
 > - 난이도: B1+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 14단어 이상, 1턴 35단어 이내, 30단어 이상 장문 6턴 이상). 문서·방송 낭독도 같은 상한(문서 낭독 1회: 141). 아랑구는 포어 중심에 스페인어 감탄사(hombre, mira, parce)만 섞는다.
 > - 복선 설치: '캄비스타'의 장부(→1부 10화, 2부 3화) · 바스투스 캠프 회계책임자 질베르투 세나(→1부 10화, 4부 11화) · 솔리몽이스강 선박 데이터(→2부 7화) · 사촌 농장 송금 기록(→2부 3화)
@@ -109,7 +109,7 @@
      토마스: 알죠. 그래서 하필 이 별명을 모른다는 게 이상하네요. 지난 10년 돈세탁 보고서마다 나오는 이름인데.
 
 030. WHITCOMB: Meu amigo, o assunto de vistos está acima do meu salário. Isso eu posso dizer, e é só isso que eu posso dizer.
-     휘트컴: 내 친구, 비자 문제는 내 월급 수준 위의 일이에요. 그건 말해 줄 수 있어요. 말할 수 있는 건 그게 다고요.
+     휘트컴: 내 친구, 비자 문제는 내 직급으론 어림없는 일이에요. 그건 말해 줄 수 있어요. 말할 수 있는 건 그게 다고요.
 
 031. TOMÁS: Eu não perguntei de vistos.
      토마스: 비자는 안 물어봤는데요.
@@ -153,7 +153,7 @@
 044. HELENA: Por onde?
      엘레나: 어디로요?
 
-045. TOMÁS: Por um terceiro país. Um que fale com a DEA todo dia, que tenha confiança dos americanos, e que fale com a gente também, sem briga de visto no meio.
+045. TOMÁS: Por um terceiro país. Um que fale com a DEA todo dia, que tenha a confiança dos americanos, e que fale com a gente também, sem briga de visto no meio.
      토마스: 제3국으로요. DEA랑 매일 얘기하고, 미국의 신뢰도 받고, 우리랑도 얘기하는 나라. 중간에 비자 싸움 없이요.
 
 046. PRATES: Colômbia.
@@ -216,7 +216,7 @@
      루이자: 그럼 바로 본론이요. 캄비스타.
 
 065. ARANGO: Ah, mira. A analista que lê Constituição no avião. O Ignacio me falou de você, disse que você calcula probabilidade até de chover no almoço.
-     아랑구: 아, 보라고. 비행기에서 헌법 읽는 분석관이군요. 이그나시우한테 얘기 들었어요. 점심때 비 올 확률까지 계산한다던데.
+     아랑구: 아, 이것 봐요. 비행기에서 헌법 읽는 분석관이군요. 이그나시우한테 얘기 들었어요. 점심때 비 올 확률까지 계산한다던데.
 
 066. LUÍZA: O Ignacio fala demais.
      루이자: 이그나시우는 말이 너무 많네요.
@@ -325,7 +325,7 @@
 
 ### 절정·반전 (101~130) — 배와 장부의 교환
 
-101. PRATES: Dados do Solimões pra um adido estrangeiro, sem ordem judicial? Rangel, você sabe o que está pedindo? Se isso vaza, quem responde sindicância sou eu, não você.
+101. PRATES: Dados do Solimões pra um adido estrangeiro, sem ordem judicial? Rangel, você sabe o que está pedindo? Se isso vaza, quem responde a sindicância sou eu, não você.
      프라치스: 법원 명령 없이 외국 협력관한테 솔리몽이스 데이터를 주라고요? 랑제우, 무슨 부탁인지 알아요? 이게 새면 감찰받는 건 당신이 아니라 나예요.
 
 102. TOMÁS: Sei. Estou pedindo pra senhora trocar barcos por nomes.
@@ -433,7 +433,7 @@
      토마스: 누구요?
 
 136. LUÍZA: O Cambista anotava quem pedia cada transferência, uma por uma, com a letra certinha. Ele era organizado, o homem que em dez anos ninguém conseguiu pegar. Ironia, né?
-     루이자: 캄비스타는 송금마다 누가 요청했는지 하나하나 반듯한 글씨로 적어 뒀어요. 10년 동안 아무도 못 잡은 사람이 꼼꼼하기까지 했던 거죠. 아이러니하게도.
+     루이자: 캄비스타는 송금마다 누가 요청했는지 하나하나 반듯한 글씨로 적어 뒀어요. 10년 동안 아무도 못 잡은 사람이 꼼꼼하기까지 했던 거죠. 아이러니하죠?
 
 137. PRATES: Fala o nome, analista.
      프라치스: 이름 말해요, 분석관.
@@ -462,8 +462,8 @@
 145. TOMÁS: A campanha, a fuga, o crime e a mentira. Quatro coisas que pareciam histórias separadas, e todas elas passam pela mesma avenida de São Paulo, talvez até pelo mesmo prédio.
      토마스: 캠프, 도주, 범죄, 거짓말. 따로따로인 이야기 같았던 네 가지가 전부 상파울루의 같은 대로를 지나가네요. 어쩌면 같은 건물까지도요.
 
-146. HELENA: Ninguém fala disso fora desta sala. Nem com a chanceler. Ainda não.
-     엘레나: 이 방 밖에선 아무도 이 얘기 하지 마요. 장관님한테도요. 아직은.
+146. HELENA: Isso fica entre nós. Ninguém fala disso fora desta sala, nem com a chanceler. Ainda não.
+     엘레나: 이건 우리끼리만이에요. 이 방 밖에선 아무도 이 얘기 하지 마요. 장관님한테도요. 아직은.
 
 147. TOMÁS: A senhora está usando a frase dela.
      토마스: 사무총장님이 장관님 대사를 쓰시네요.

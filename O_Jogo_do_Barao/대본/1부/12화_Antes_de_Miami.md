@@ -72,7 +72,7 @@
 017. EMBAIXADOR: A reunião é às onze, no Departamento de Estado. O secretário Reardon chega às dez e cinquenta, e ele é conhecido por ser pontual, quase britânico.
      대사: 회담은 11시, 국무부에서 합니다. 리어든 장관은 10시 50분에 도착해요. 시간 잘 지키기로 유명하죠. 거의 영국 사람처럼요.
 
-018. TOMÁS: Dez e cinquenta às dez e cinquenta e cinco. Cinco minutos, no corredor, de pé, sem cadeira e sem café.
+018. TOMÁS: Das dez e cinquenta às dez e cinquenta e cinco. Cinco minutos, no corredor, de pé, sem cadeira e sem café.
      토마스: 10시 50분에서 55분까지. 5분. 복도에서 선 채로, 의자도 커피도 없이.
 
 019. EMBAIXADOR: Se ele chegar atrasado, quatro.
@@ -247,8 +247,8 @@
 074. TOMÁS: A mesma rede que pagou o deepfake com uma empresa de Delaware. E foi o seu próprio Tesouro, secretário, que ajudou a descobrir que essa rede é brasileira, e não americana.
      토마스: 델라웨어 회사로 딥페이크 값을 낸 바로 그 조직입니다. 그리고 그 조직이 미국이 아니라 브라질 쪽이라는 걸 밝히는 데 도운 게 바로 장관님 재무부였죠.
 
-075. REARDON: Então eu decidi uma avaliação com base numa frase falsa.
-     리어든: 그럼 난 가짜 문장을 근거로 검토를 결정한 셈이군요.
+075. REARDON: Então eu decidi abrir uma avaliação com base numa frase falsa.
+     리어든: 그럼 난 가짜 문장을 근거로 검토에 들어가기로 결정한 셈이군요.
 
 076. TOMÁS: O senhor decidiu com o que chegou à mesa, secretário. Como qualquer um teria decidido, no seu lugar, naquela semana. A culpa é de quem fabricou a frase, não de quem leu.
      토마스: 장관님은 책상에 올라온 걸로 결정하셨죠. 그 주에 그 자리에 있었다면 누구라도 그랬을 겁니다. 잘못은 읽은 쪽이 아니라 그 문장을 만든 쪽에 있어요.
@@ -447,7 +447,7 @@
      비아: 아빠 그거 끔찍해. 그래도 축하해.
 
 140. DITO: Doutor, bem-vindo de volta! A recepção é no Palácio, com tudo que tem direito. E olha, até a chanceler sorriu hoje, eu vi com esses olhos.
-     디투: 박사님, 돌아오신 걸 환영해요! 리셉션은 궁에서 해요. 갖출 건 다 갖췄고요. 그리고 오늘은 장관님도 웃으셨어요. 제 이 눈으로 봤다니까요.
+     디투: 박사님, 돌아오신 걸 환영해요! 리셉션은 이타마라치 궁에서 해요. 갖출 건 다 갖췄고요. 그리고 오늘은 장관님도 웃으셨어요. 제 이 눈으로 봤다니까요.
 
 141. LUÍZA: Tomás. Antes da festa. Uma palavra. Aqui, longe da lata.
      루이자: 토마스. 파티 전에 한마디만요. 여기, 통에서 멀리.
