@@ -62,8 +62,8 @@
 014. LUÍZA: Eu sei.
      루이자: 알아요.
 
-015. TOMÁS: Quando o meu pai morreu, foi ele que me levou pro hospital. Dirigiu a noite inteira até Corumbá, sem dormir, e na volta ainda dirigiu de novo pra eu poder chorar em paz.
-     토마스: 아버지 돌아가셨을 때 날 병원에 데려다준 게 그 사람이에요. 한숨도 안 자고 코룸바까지 밤새 운전했고, 돌아올 때도 내가 마음 놓고 울 수 있게 또 운전해 줬어요.
+015. TOMÁS: Quando o meu pai morreu, foi ele que me levou pro hospital. Dirigiu a noite inteira e o dia seguinte até Corumbá, quase sem dormir, e na volta ainda dirigiu de novo pra eu poder chorar em paz.
+     토마스: 아버지 돌아가셨을 때 날 병원에 데려다준 게 그 사람이에요. 거의 잠도 안 자고 코룸바까지 밤새, 그리고 이튿날 내내 운전했고, 돌아올 때도 내가 마음 놓고 울 수 있게 또 운전해 줬어요.
 
 016. DITO: Doutor. Quer um copo d'água? Um café? Qualquer coisa?
      디투: 박사님. 물 한 잔 드릴까요? 커피라도? 뭐든요?
