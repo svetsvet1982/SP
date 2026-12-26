@@ -475,5 +475,5 @@
 149. ROSA: Que gesto?
      로사: 무슨 제스처요?
 
-150. TOMÁS: Um que fale mais alto que qualquer microfone, senhora Benítez. Me deixa pensar até amanhã.
+150. TOMÁS: Um que fale mais alto que qualquer microfone, senhora Benítez. Me deixe pensar até amanhã.
      토마스: 어떤 마이크보다 큰 소리를 내는 제스처요, 베니테스 씨. 내일까지 생각해 볼게요.
