@@ -6,9 +6,9 @@
 > - 부/화: 4부 2화 · 서사 기능: 이타이푸 부속서 C 재협상, 과거의 염탐 상처, 양쪽을 동시에 엿듣는 제3자
 > - 교체 슬롯: **S4-A안** — 임시 연장 만료 직전 재협상. 현실에서 서명이 끝나 비준 단계라면 101~130을 '파라과이 의회 비준 위기'로 교체
 > - 배경: 2027년 8월 23일(월)~25일(수). 아순시온 로사의 집 저녁, 이타이푸 공동 협상장 복도, 화상 연결된 NAS, 브라질 대표단 숙소 호텔
-> - 등장인물: Tomás, Rosa, Vice-ministro Arnaldo Giménez(파라과이 외교차관, 신규), Embaixador Fonseca(브라질 이타이푸 수석협상관, 신규), Luíza(화상), Prates(전화), Dito(전화)
+> - 등장인물: Tomás, Rosa, Vice-ministro Arnaldo Giménez(파라과이 외교차관, 신규), Embaixador Fonseca(브라질 이타이푸 수석협상관, 신규), Luíza(화상), Prates(전화)
 > - 반영 현안: N16(부속서 C — 요금·잉여 전력 판매 조건), N17(2025년 보도된 파라과이 협상단 해킹 의혹). 이타이푸 건설비 채무 2023년 완납(실제)
-> - 역사 사례: H5 3국동맹전쟁(1864~70)과 파라과이 인구 손실 — 021~040
+> - 역사 사례: H5 3국동맹전쟁(1864~70)과 파라과이 인구 손실 — 021~028
 > - 기법 장면: 유출(과거의 상처) — 001~040 · 음모(제3자의 이중 염탐) — 061~100 · 설득 — 101~130
 > - 난이도: C1 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 17단어 이상, 1턴 50단어 이내, 30단어 이상 장문 10턴 이상). 문서·방송 낭독도 같은 상한. 로사·히메네스는 과라니어 감탄사(Che ra'a, Nde, Ha'e)만 섞는다.
@@ -53,13 +53,13 @@
 011. ROSA: Todas, senhor Rangel. Aqui no Paraguai, toda conversa com brasileiro tem uma guerra embaixo da mesa, mesmo quando a conversa é sobre futebol ou sobre o preço da soja. A gente sorri, serve a comida, e a guerra fica ali, quietinha.
      로사: 전부요, 랑제우 씨. 여기 파라과이에선 브라질 사람과의 대화마다 식탁 밑에 전쟁이 하나 있어요. 축구 얘기를 하든 콩값 얘기를 하든요. 우린 웃고 음식을 내지만, 전쟁은 거기 조용히 남아 있죠.
 
-012. GIMÉNEZ: Isso aqui é chipa guasu, bolo de milho com queijo. Dizem que é igualzinho ao que fazem em Corumbá, eu soube.
+012. GIMÉNEZ: Isso aqui é chipa guasu, bolo de milho com queijo. Me contaram que é igualzinho ao que fazem lá em Corumbá.
      히메네스: 이건 치파 과수예요. 치즈 넣은 옥수수 케이크. 코룸바에서 만드는 거랑 똑같다고 들었어요.
 
 013. TOMÁS: A minha mãe chama de sopa paraguaia.
      토마스: 우리 어머니는 소파 파라과이라고 하세요.
 
-014. ROSA: Sopa paraguaia é outra coisa, embora seja parecida. Do mesmo milho, da mesma panela, mas cada um jura que o seu é o verdadeiro. Como os nossos países, aliás, que brigam há século e meio sobre quem inventou o quê.
+014. ROSA: Sopa paraguaia é outra coisa, embora seja parecida. Do mesmo milho, da mesma panela, mas cada um jura que o seu é o verdadeiro. Como os nossos países, aliás, que brigam há um século e meio sobre quem inventou o quê.
      로사: 소파 파라과이는 다른 거예요, 비슷하긴 해도. 같은 옥수수, 같은 냄비인데 서로 자기 게 진짜라고 우기죠. 그러고 보니 우리 두 나라처럼요. 누가 뭘 먼저 만들었는지로 한 세기 반을 싸우는.
 
 015. TOMÁS: E o Anexo C? A senhora disse lá em Brasília que o meu governo não fez proposta séria.
@@ -217,7 +217,7 @@
      히메네스: 그 서버는 어디 있죠?
 
 065. LUÍZA: Num data center em São Paulo. Alugado por uma empresa de fachada que não tem funcionário, não tem site, só tem um sócio em Delaware.
-     루이자: 상파울루 데이터센터에요. 유령 회사가 빌렸는데, 직원도 없고 웹사이트도 없고, 델라웨어에 지분 보유자 하나만 있어요.
+     루이자: 상파울루 데이터센터예요. 유령 회사가 빌렸는데, 직원도 없고 웹사이트도 없고, 델라웨어에 지분 보유자 하나만 있어요.
 
 066. ROSA: Delaware?
      로사: 델라웨어요?
@@ -377,8 +377,8 @@
 117. FONSECA: A não ser quem é financiado pelas termelétricas.
      폰세카: 화력발전소 돈 받는 사람만 빼고.
 
-118. TOMÁS: E esses vão ter que explicar por que votam contra energia barata. Em público, na frente do eleitor, em ano de campanha.
-     토마스: 그리고 그 사람들은 왜 싼 전기에 반대하는지 설명해야겠죠. 공개적으로, 유권자 앞에서, 선거철에.
+118. TOMÁS: E esses vão ter que explicar por que votam contra energia barata. Em público, na frente do eleitor, com eleição no ano que vem.
+     토마스: 그리고 그 사람들은 왜 싼 전기에 반대하는지 설명해야겠죠. 공개적으로, 유권자 앞에서, 선거를 1년 앞두고.
 
 119. ROSA: Embaixador Fonseca, boa noite. O Paraguai aceita discutir as duas propostas. Amanhã, na mesa oficial, com ata e tudo.
      로사: 폰세카 대사님, 안녕하세요. 파라과이는 두 제안 모두 논의할 수 있어요. 내일, 공식 테이블에서, 회의록까지 남기고.
@@ -387,7 +387,7 @@
      폰세카: 듣고 계셨소?
 
 121. ROSA: Estou na varanda, embaixador. Em Assunção, todo mundo ouve tudo da varanda; é a nossa agência de inteligência mais antiga e mais eficiente.
-     로사: 베란다에 있었어요, 대사님. 아순시온에선 다들 베란다에서 다 들어요. 우리나라에서 제일 오래되고 제일 유능한 정보기관이죠.
+     로사: 베란다에 있어요, 대사님. 아순시온에선 다들 베란다에서 다 들어요. 우리나라에서 제일 오래되고 제일 유능한 정보기관이죠.
 
 122. GIMÉNEZ: E o laudo conjunto começa segunda. Os nossos técnicos já estão prontos e, sinceramente, curiosos. Não é todo dia que um brasileiro entrega o celular pra gente olhar.
      히메네스: 공동 감정은 월요일에 시작해요. 우리 기술진은 이미 준비됐어요. 솔직히 궁금해서 못 견디고요. 브라질 사람이 휴대폰을 보라고 내주는 일이 매일 있는 건 아니니까.
@@ -424,8 +424,8 @@
 132. TOMÁS: O que houve?
      토마스: 무슨 일이에요?
 
-133. FONSECA: A Polícia Federal fez uma varredura de rotina nos nossos quartos, depois do que você contou no jantar. Eu achei que era exagero, excesso de zelo de quem viu filme demais. Não era.
-     폰세카: 당신이 저녁에 한 얘기를 듣고 연방경찰이 우리 방들을 정기 점검했소. 난 영화를 너무 본 사람의 지나친 조심이라고 생각했지. 아니었소.
+133. FONSECA: A Polícia Federal fez uma varredura de emergência nos nossos quartos, depois do que você contou no jantar. Eu achei que era exagero, excesso de zelo de quem viu filme demais. Não era.
+     폰세카: 당신이 저녁에 한 얘기를 듣고 연방경찰이 우리 방들을 긴급 점검했소. 난 영화를 너무 본 사람의 지나친 조심이라고 생각했지. 아니었소.
 
 134. PRATES: Rangel. Eu mandei dois técnicos junto com a delegação, por precaução, sem fazer barulho. E eles acharam.
      프라치스: 랑제우. 혹시 몰라서 대표단에 기술자 둘을 조용히 붙여 보냈어요. 그리고 찾아냈어요.
@@ -469,7 +469,7 @@
 147. ROSA: Isso a minha bisavó não ia acreditar. Ela ia rir, depois ia benzer a casa, e depois ia esconder a chipa, só por garantia.
      로사: 우리 증조할머니는 그걸 안 믿으실 거예요. 웃으시고, 집에 성호를 그으시고, 그다음엔 혹시 몰라 치파를 숨기셨겠죠.
 
-148. TOMÁS: Então a gente vai precisar de um gesto em que ela acreditasse, um gesto capaz de tirar a chipa do esconderijo.
+148. TOMÁS: Então a gente vai precisar de um gesto em que ela acredite, um gesto capaz de tirar a chipa do esconderijo.
      토마스: 그럼 그분이 믿으실 만한 제스처가 필요하겠네요. 숨겨 둔 치파도 꺼내게 만들 제스처요.
 
 149. ROSA: Que gesto?

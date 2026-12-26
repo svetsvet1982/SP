@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 8화 · 서사 기능: 국경 총격과 합성 영상, 서약 붕괴 위기와 도시의 분노 진정
-> - 배경: 2027년 2월 2일(화). 파카라이마 아콜리다 분류소 출구, 북부사령부 이동 지휘소, 파카라이마 중앙 광장, 보아비스타 군 병원
+> - 배경: 2027년 2월 2일(화). 파카라이마 아콜리다 분류소 출구, 북부사령부 이동 지휘소, 파카라이마 중앙 광장, 보아비스타 종합병원
 > - 등장인물: Tomás, Luíza, Aline, Brandão, Rivas(전화→광장 화상), Cabo Jéssica Lima(국가방위군 상병, 신규), Prates, Caio(전화), Vera(전화), Moradora Dona Socorro(파카라이마 상인, 신규)
 > - 반영 현안: N9(파카라이마 국가방위군 주둔, 이주민 유입), N10(판결 직전 국경 긴장)
 > - 역사 사례: 2018년 8월 파카라이마 주민들의 이주민 캠프 습격 사건(실제) — 091~098
@@ -35,8 +35,8 @@
 005. TOMÁS: E a interiorização?
      토마스: 내륙 재정착은요?
 
-006. ALINE: Voo de amanhã cedo pra Campo Grande, junto com outras famílias da lista. Depois, ônibus pra Corumbá. Tudo como o senhor pediu, sem nenhuma marcação especial na lista, nada que chame atenção.
-     알리니: 내일 아침 명단의 다른 가족들이랑 같이 캄푸그란지행 비행기를 타요. 그다음 코룸바행 버스요. 명단에 눈에 띌 만한 특별 표시 하나 없이, 다 말씀하신 대로요.
+006. ALINE: Voo de amanhã cedo pra Campo Grande, junto com outras famílias do programa. Depois, ônibus pra Corumbá. Tudo como o senhor pediu, sem nenhuma marcação especial na lista, nada que chame atenção.
+     알리니: 내일 아침 프로그램의 다른 가족들이랑 같이 캄푸그란지행 비행기를 타요. 그다음 코룸바행 버스요. 명단에 눈에 띌 만한 특별 표시 하나 없이, 다 말씀하신 대로요.
 
 007. LUÍZA: O menino mais novo está com uma camisa do Flamengo.
      루이자: 작은 애가 플라멩구 셔츠를 입었네요.
@@ -112,7 +112,7 @@
 030. BRANDÃO: Do lado brasileiro? Tem certeza?
      브랑당: 브라질 쪽에서? 확실하오?
 
-031. LUÍZA: O portão dois fica a quatrocentos metros do marco. Com prédio, muro e árvore no meio. Nenhum fuzil venezuelano acerta daqui com essa precisão, general, nem com atirador de elite.
+031. LUÍZA: O portão dois fica a quatrocentos metros do marco. Com prédio, muro e árvore no meio. Nenhum fuzil venezuelano acerta aqui, lá de longe, com essa precisão, general, nem com atirador de elite.
      루이자: 2번 게이트는 표지석에서 400미터예요. 중간엔 건물, 담, 나무가 있고요. 베네수엘라 쪽 소총으론 그 정확도로 여기 못 맞혀요, 장군님. 저격수라도요.
 
 032. BRANDÃO: Então quem atirou?
@@ -234,8 +234,8 @@
 070. TOMÁS: Terceira coisa?
      토마스: 셋째는요?
 
-071. LUÍZA: Os uniformes. A insígnia é da Guarda Nacional Bolivariana de antes de janeiro. O governo interino trocou em março, e ninguém mais usa a antiga, nem pra foto, nem em desfile.
-     루이자: 군복이요. 휘장이 1월 이전 볼리바르 국가방위대 거예요. 임시정부가 3월에 바꿨고, 이젠 사진 찍을 때도, 행진할 때도 옛날 걸 안 써요.
+071. LUÍZA: Os uniformes. A insígnia é da Guarda Nacional Bolivariana de antes de janeiro do ano passado. O governo interino trocou em março, e ninguém mais usa a antiga, nem pra foto, nem em desfile.
+     루이자: 군복이요. 휘장이 작년 1월 이전 볼리바르 국가방위대 거예요. 임시정부가 3월에 바꿨고, 이젠 사진 찍을 때도, 행진할 때도 옛날 걸 안 써요.
 
 072. BRANDÃO: Então é falso.
      브랑당: 그럼 가짜군.
@@ -252,8 +252,8 @@
 076. TOMÁS: Deixa eu adivinhar o cliente.
      토마스: 고객을 맞혀 볼까요.
 
-077. LUÍZA: Não precisa. É o mesmo cliente que hospedou os anúncios do deepfake em outubro. Mesma conta, mesmo cartão de pagamento.
-     루이자: 그럴 필요 없어요. 10월에 딥페이크 광고를 올렸던 그 고객이에요. 같은 계정, 같은 결제 카드.
+077. LUÍZA: Não precisa. É o mesmo cliente que hospedou os anúncios do deepfake em novembro. Mesma conta, mesmo cartão de pagamento.
+     루이자: 그럴 필요 없어요. 11월에 딥페이크 광고를 올렸던 그 고객이에요. 같은 계정, 같은 결제 카드.
 
 078. BRANDÃO: A tal consultoria da Faria Lima.
      브랑당: 그 파리아 리마 컨설팅사군.
@@ -326,7 +326,7 @@
 
 ### 절정·반전 (101~130) — 광장의 스크린
 
-101. BRANDÃO: Você quer pôr uma ferida, numa cama de hospital, pra falar com uma praça furiosa? Rangel, isso não é diplomacia, é exposição.
+101. BRANDÃO: Você quer pôr uma soldada ferida, numa cama de hospital, pra falar com uma praça furiosa? Rangel, isso não é diplomacia, é exposição.
      브랑당: 병원 침대에 누운 부상자를 성난 광장 앞에 세우겠다는 거요? 랑제우, 그건 외교가 아니라 구경거리로 만드는 거요.
 
 102. TOMÁS: Quero pôr a única testemunha que todo mundo nesta cidade vai respeitar, general. Não um diplomata, não um general. Uma cabo da Guarda, filha daqui.
@@ -353,7 +353,7 @@
 109. BRANDÃO: Liguem o telão da praça. Câmera no hospital.
      브랑당: 광장 대형 스크린 켜. 병원에 카메라 연결하고.
 
-110. JÉSSICA: Boa tarde. Eu sou a cabo Jéssica Lima, da Guarda. Nasci aqui, na rua da igreja. Muitos de vocês me conhecem desde pequena.
+110. JÉSSICA: Bom dia. Eu sou a cabo Jéssica Lima, da Guarda. Nasci aqui, na rua da igreja. Muitos de vocês me conhecem desde pequena.
      제시카: 안녕하세요. 저는 국가방위군 제시카 리마 상병입니다. 여기, 성당 길에서 태어났어요. 많은 분들이 저를 어릴 때부터 아실 거예요.
 
 111. JÉSSICA: Eu estava no portão dois, de costas pra fronteira, organizando a fila. O tiro veio da minha frente. Da rua. Eu vi o clarão do disparo antes mesmo de sentir a dor.
@@ -371,7 +371,7 @@
 115. JÉSSICA: E as pessoas da fila não fizeram nada contra mim. Pelo contrário: uma senhora venezuelana segurou a minha mão, apertado, até o médico chegar.
      제시카: 줄 서 있던 사람들은 저한테 아무 짓도 안 했어요. 오히려 베네수엘라 아주머니 한 분이 의사 올 때까지 제 손을 꽉 잡아 줬어요.
 
-116. JÉSSICA: Por favor. Não façam com eles o que fizeram em 2018. Eu era criança, mas eu lembro da fumaça e do choro. Eu lembro de tudo, e não quero ver de novo.
+116. JÉSSICA: Por favor. Não façam com eles o que fizeram em dois mil e dezoito. Eu era criança, mas eu lembro da fumaça e do choro. Eu lembro de tudo, e não quero ver de novo.
      제시카: 제발요. 2018년에 했던 일을 저 사람들한테 하지 마세요. 그때 전 어렸지만 연기랑 울음소리를 기억해요. 다 기억해요. 다시는 보고 싶지 않아요.
 
 117. SOCORRO: ...Gente. Vamos pra casa. A menina falou.
@@ -380,11 +380,11 @@
 118. ALINE: Eles estão indo embora, doutor. Devagar, mas estão. A praça está esvaziando.
      알리니: 사람들이 돌아가고 있어요, 박사님. 천천히지만 가고 있어요. 광장이 비고 있어요.
 
-119. BRANDÃO: Quinhentas pessoas desfeitas por uma cabo de vinte e dois anos, deitada numa cama de hospital. Em toda a minha carreira de farda, eu nunca vi isso.
+119. BRANDÃO: Quinhentas pessoas dispersadas por uma cabo de vinte e dois anos, deitada numa cama de hospital. Em toda a minha carreira de farda, eu nunca vi isso.
      브랑당: 병원 침대에 누운 스물두 살 상병 하나가 500명을 돌려보냈군. 군복 입고 평생 이런 건 처음 보오.
 
 120. TOMÁS: E pela verdade, general. Só que a verdade só funciona quando quem diz é alguém de casa. Se fosse eu falando, um diplomata de Brasília, eles teriam jogado pedra no telão.
-     토마스: 그리고 진실이요, 장군님. 다만 진실은 집안사람이 말할 때만 먹히죠. 브라질리아에서 온 외교관인 제가 말했으면 스크린에 돌을 던졌을 거예요.
+     토마스: 그리고 진실 덕분이기도 하죠, 장군님. 다만 진실은 집안사람이 말할 때만 먹히죠. 브라질리아에서 온 외교관인 제가 말했으면 스크린에 돌을 던졌을 거예요.
 
 121. RIVAS: Hermano. Eu vi tudo pela transmissão da internet. Posso falar com a sua cidade? Só um minuto.
      리바스: 형제여. 인터넷 중계로 다 봤소. 당신네 도시에 말을 해도 되겠소? 1분만.

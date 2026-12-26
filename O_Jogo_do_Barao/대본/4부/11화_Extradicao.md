@@ -7,7 +7,7 @@
 > - 배경: 2027년 11월 8일(월)~11일(목). NAS 지하 창고, 108블록 선술집, 마이애미 이민법원 심리 결과(전화), 국회 앞 카페, 7층 장관실
 > - 등장인물: Tomás, Luíza, Prates, Helena, Dito, Lacerda(전화), Whitcomb(전화), Marina, Vera, Sofía(전화)
 > - 반영 현안: 패배 후보 바스투스의 미국 망명 신청(교체 슬롯 S5 — 기각), 브라질의 범죄인 인도 요청(우루과이), 현직 상원의원 수사
-> - 역사 사례: 2015년 11월 현직 상원의원 델시지우 두 아마라우 체포 — 대법원 명령, 상원 표결 59 대 13으로 유지 — 121~126
+> - 역사 사례: 2015년 11월 현직 상원의원 델시지우 두 아마라우 체포 — 대법원 명령, 상원 표결 59 대 13으로 유지 — 121~125
 > - 기법 장면: 공갈(역공의 유혹) — 021~060 · 설득 — 061~100 · 배신(장관) — 101~130
 > - 난이도: C1 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 17단어 이상, 1턴 50단어 이내, 30단어 이상 장문 10턴 이상). 문서·방송 낭독도 같은 상한. 기사 낭독 1회(101).
@@ -92,7 +92,7 @@
      라세르다: 거래하려고 전화했어요. 어른 대 어른으로, 관중도 마이크도 없이. 당신한테도 서류가 있고, 나한테도 있죠. 서류랑 서류를 맞바꾸면 다들 편히 잘 수 있어요.
 
 024. TOMÁS: O senhor tem uma conta falsa em Genebra. No meu nome.
-     토마스: 의원님은 제네바 가짜 계좌가 있죠. 제 이름으로 된.
+     토마스: 의원님한텐 제네바 가짜 계좌가 있죠. 제 이름으로 된.
 
 025. LACERDA: Que eu posso retirar amanhã de manhã. Uma nota curta: "erro de assessoria", com pedido de desculpas e tudo. Você volta ao cargo. Limpo, com crachá novo.
      라세르다: 내일 아침이라도 철회할 수 있죠. 짧은 해명 하나면 돼요. "보좌진 실수", 사과까지 붙여서. 당신은 복직하고요. 깨끗하게, 새 출입증 달고.
@@ -155,7 +155,7 @@
      디투: 박사님, 주제넘지만요. 아버님이라면 뭐라고 하셨을까요?
 
 045. TOMÁS: Ele ia citar o telegrama número nove, Dito, como sempre. Quando mentem sobre você, você não negocia a mentira. Você publica a chave.
-     토마스: 늘 그랬듯 9호 전보를 인용하셨겠죠, 디투. 누가 당신에 대해 거짓말하면, 그 거짓말을 흥정하지 마라. 열쇠를 공개하라.
+     토마스: 늘 그랬듯 9호 전보를 인용하셨겠죠, 디투. 누가 너에 대해 거짓말하면, 그 거짓말을 흥정하지 마라. 열쇠를 공개해라.
 
 046. LUÍZA: Publicar. Pra quem?
      루이자: 공개라. 누구한테요?
@@ -194,7 +194,7 @@
      프라치스: 못 닿으면요?
 
 058. TOMÁS: Ela chega. Ela é a melhor repórter que eu conheço, Prates, de longe. E a mais teimosa, que é o que conta nessas horas. Ela não larga um osso.
-     토마스: 닿을 거예요. 내가 아는 최고의 기자예요, 프라치스. 단연코. 그리고 제일 고집 세죠. 이럴 땐 그게 중요하고요. 한번 문 건 절대 안 놓아요.
+     토마스: 닿을 거예요. 제가 아는 최고의 기자예요, 프라치스. 단연코. 그리고 제일 고집 세죠. 이럴 땐 그게 중요하고요. 한번 문 건 절대 안 놓아요.
 
 059. DITO: E o senhor foi casado com ela.
      디투: 그리고 박사님은 그분이랑 결혼했었죠.
@@ -256,73 +256,73 @@
      휘트컴: 체크예요, 친구. 하지만 판은 아직 안 끝났어요. 킹한테 아직 도망갈 칸이 있으니까.
 
 078. MARINA: Você me chamou num café bem na frente do Congresso, com deputado entrando e saindo. Isso é de propósito?
-     마리나: 의원들이 들락날락하는 국회 바로 앞 카페로 불러냈네요. 일부러 그런 거예요?
+     마리나: 의원들이 들락날락하는 국회 바로 앞 카페로 불러냈네. 일부러 그런 거야?
 
 079. TOMÁS: Tudo que eu faço é de propósito, Marina. Você sabe.
-     토마스: 내가 하는 건 다 일부러예요, 마리나. 알잖아요.
+     토마스: 내가 하는 건 다 일부러야, 마리나. 알잖아.
 
 080. MARINA: Inclusive o divórcio.
      마리나: 이혼까지도.
 
 081. TOMÁS: Esse foi ideia sua.
-     토마스: 그건 당신 생각이었잖아요.
+     토마스: 그건 네 생각이었잖아.
 
 082. MARINA: E foi a melhor que eu tive. Fala logo, que eu tenho fechamento às seis. O que você quer?
-     마리나: 그리고 내 최고의 생각이었죠. 빨리 말해요. 6시에 마감이 있어요. 뭘 원해요?
+     마리나: 그리고 내 최고의 생각이었지. 빨리 말해. 6시에 마감이 있어. 뭘 원해?
 
 083. TOMÁS: Você me disse uma vez, na cozinha da nossa casa, com uma xícara na mão: "Fonte é fonte. Nem pra você."
-     토마스: 당신이 언젠가 우리 집 부엌에서 컵을 들고 그랬죠. "출처는 출처예요. 당신한테도 안 돼요."
+     토마스: 네가 언젠가 우리 집 부엌에서 컵을 들고 그랬지. "출처는 출처야. 너한테도 안 돼."
 
 084. MARINA: E continua valendo.
-     마리나: 지금도 유효해요.
+     마리나: 지금도 유효해.
 
 085. TOMÁS: Então hoje eu inverto a regra. Dessa vez, eu sou a sua fonte. E você vai me proteger como protege qualquer um.
-     토마스: 그럼 오늘은 그 규칙을 뒤집죠. 이번엔 내가 당신 출처예요. 그리고 당신은 누구라도 지키듯 나를 지켜 줄 거고요.
+     토마스: 그럼 오늘은 그 규칙을 뒤집자. 이번엔 내가 네 출처야. 그리고 넌 누구라도 지키듯 나를 지켜 줄 거고.
 
 086. MARINA: Você? O homem que nunca falou com jornalista em vinte anos de carreira? Que desligava o telefone quando eu perguntava do trabalho?
-     마리나: 당신이? 20년 경력 동안 기자랑 말 한마디 안 한 사람이? 내가 일 얘기 물으면 전화를 끊던 사람이?
+     마리나: 네가? 20년 경력 동안 기자랑 말 한마디 안 한 사람이? 내가 일 얘기 물으면 전화를 끊던 사람이?
 
 087. TOMÁS: Eu falei com uma. Toda noite. Por muitos anos.
-     토마스: 한 명이랑은 했죠. 매일 밤. 오랫동안.
+     토마스: 한 명이랑은 했지. 매일 밤. 오랫동안.
 
 088. MARINA: Isso não conta. O que tem no envelope?
-     마리나: 그건 안 쳐줘요. 봉투엔 뭐가 있어요?
+     마리나: 그건 안 쳐줘. 봉투엔 뭐가 있어?
 
 089. TOMÁS: Nada secreto, eu juro. Só documento público. Um contrato de cartório, um processo americano, uma página do Diário Oficial, umas atas do Senado. Tudo que você poderia pedir sozinha.
-     토마스: 비밀은 하나도 없어요, 맹세해요. 공개 문서뿐이에요. 등기소 계약서 하나, 미국 소송 하나, 관보 한 면, 상원 회의록 몇 개. 전부 당신 혼자서도 청구할 수 있는 것들이에요.
+     토마스: 비밀은 하나도 없어, 맹세해. 공개 문서뿐이야. 등기소 계약서 하나, 미국 소송 하나, 관보 한 면, 상원 회의록 몇 개. 전부 너 혼자서도 청구할 수 있는 것들이야.
 
 090. MARINA: E o caminho entre eles?
-     마리나: 그 사이를 잇는 길은요?
+     마리나: 그 사이를 잇는 길은?
 
 091. TOMÁS: O caminho você faz. Do seu jeito, com as suas fontes, no seu ritmo. E se não chegar, se faltar uma ponte, você não publica. Essa é a única condição.
-     토마스: 길은 당신이 내요. 당신 방식으로, 당신 출처로, 당신 속도로. 그리고 못 닿으면, 다리 하나라도 비면 보도하지 마요. 그게 유일한 조건이에요.
+     토마스: 길은 네가 내. 네 방식으로, 네 출처로, 네 속도로. 그리고 못 닿으면, 다리 하나라도 비면 보도하지 마. 그게 유일한 조건이야.
 
 092. MARINA: Por que você não usa isso pra voltar ao cargo? Você poderia, e ninguém ia te culpar.
-     마리나: 왜 이걸로 복직하지 않아요? 할 수 있잖아요. 아무도 당신 탓 안 할 거예요.
+     마리나: 왜 이걸로 복직하지 않아? 할 수 있잖아. 아무도 널 탓하지 않을 거야.
 
 093. TOMÁS: Poderia. E ia virar o homem de bengala, Marina. Com um crachá pendurado no pescoço no lugar da bengala, mas o mesmo homem.
-     토마스: 할 수 있죠. 그러면 지팡이 짚은 그 남자가 될 거예요, 마리나. 지팡이 대신 목에 출입증을 건, 하지만 똑같은 남자.
+     토마스: 할 수 있지. 그러면 지팡이 짚은 그 남자가 될 거야, 마리나. 지팡이 대신 목에 출입증을 건, 하지만 똑같은 남자.
 
 094. MARINA: A Bia vai perguntar o que você fez hoje. Ela sempre pergunta, no jantar, antes da sobremesa. E ela percebe quando eu invento.
-     마리나: 비아가 오늘 당신이 뭘 했냐고 물을 거예요. 늘 저녁 먹을 때, 디저트 전에 묻거든요. 그리고 내가 지어내면 알아채요.
+     마리나: 비아가 오늘 네가 뭘 했냐고 물을 거야. 늘 저녁 먹을 때, 디저트 전에 묻거든. 그리고 내가 지어내면 알아채.
 
 095. TOMÁS: Diz pra ela que eu publiquei a chave.
      토마스: 열쇠를 공개했다고 전해 줘요.
 
 096. MARINA: Ela vai entender, pode ter certeza. O Dito contou a história do Barão pra ela umas cinquenta vezes, cada vez com um detalhe novo.
-     마리나: 알아들을 거예요, 확실해요. 디투가 남작 얘기를 쉰 번은 해 줬거든요. 매번 새로운 디테일을 붙여서.
+     마리나: 알아들을 거야, 확실해. 디투가 남작 얘기를 쉰 번은 해 줬거든. 매번 새로운 디테일을 붙여서.
 
 097. TOMÁS: Quanto tempo você precisa?
-     토마스: 시간이 얼마나 필요해요?
+     토마스: 시간이 얼마나 필요해?
 
 098. MARINA: Pra fazer direito, checando tudo duas vezes? Uma semana.
-     마리나: 다 두 번씩 확인하면서 제대로 하려면요? 일주일.
+     마리나: 다 두 번씩 확인하면서 제대로 하려면? 일주일.
 
 099. TOMÁS: Você tem dois dias. A votação é daqui a três semanas, e a chanceler precisa estar fora da cadeira antes disso.
-     토마스: 이틀 있어요. 표결이 3주 뒤고, 장관은 그 전에 자리에서 물러나야 해요.
+     토마스: 이틀 있어. 표결이 3주 뒤고, 장관은 그 전에 자리에서 물러나야 해.
 
 100. MARINA: Dois dias. Típico. Você nunca me deu tempo pra nada, Tomás. Nem pra casar, nem pra separar, nem pra apurar.
-     마리나: 이틀이라. 역시. 당신은 나한테 뭘 하든 시간을 준 적이 없어요, 토마스. 결혼할 때도, 헤어질 때도, 취재할 때도.
+     마리나: 이틀이라. 역시. 넌 나한테 뭘 하든 시간을 준 적이 없어, 토마스. 결혼할 때도, 헤어질 때도, 취재할 때도.
 
 ### 절정·반전 (101~130) — 수요일 새벽 6시
 
@@ -434,7 +434,7 @@
      엘레나: 10시 42분. 서명했어요.
 
 136. LUÍZA: E, pela lei, quem assume interinamente é a Secretária-Geral. Ou seja, a senhora.
-     루이자: 그리고 법에 따라 임시 직무는 사무총장이 맡죠. 그러니까 장관님이요.
+     루이자: 그리고 법에 따라 임시 직무는 사무총장이 맡죠. 그러니까 사무총장님이요.
 
 137. HELENA: Eu sei, Luíza. A ironia não me escapou. A minha carta continua na gaveta, e agora eu ganho a cadeira de cima.
      엘레나: 알아요, 루이자. 그 아이러니를 모르진 않아요. 내 사직서는 아직 서랍에 있는데, 이제 윗자리까지 얻게 됐네요.

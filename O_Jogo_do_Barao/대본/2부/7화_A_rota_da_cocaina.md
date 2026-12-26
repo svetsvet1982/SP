@@ -7,7 +7,7 @@
 > - 배경: 2027년 1월 25일(월)~27일(수). 코룸바(토마스의 고향) 어머니 집 부엌, 볼리비아 푸에르토키하로 국경 검문소, 파카라이마 성당 뒤뜰, 보아비스타 호텔 방
 > - 등장인물: Tomás, Luíza, Dona Cida(토마스의 어머니, 신규), Mateo Quispe(볼리비아 국경 차관, 첫 등장), Prates(전화), Arango(전화), Rivas, Dito(전화)
 > - 반영 현안: N8(PCC와 국경 범죄), N9(베네수엘라 임시정부 내부 부패). 볼리비아-브라질 가스관(가스볼)은 실제
-> - 역사 사례: H3 아크리 매입·페트로폴리스 조약(1903) — 볼리비아 쪽 시각 — 041~056
+> - 역사 사례: H3 아크리 매입·페트로폴리스 조약(1903) — 볼리비아 쪽 시각 — 041~049
 > - 기법 장면: 비밀 — 101~130(망명 조건) · 거짓말(리바스의 진의) — 091~100
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 15단어 이상, 1턴 40단어 이내, 30단어 이상 장문 8턴 이상). 문서·방송 낭독도 같은 상한. 키스피는 포어 중심에 스페인어 감탄사(pues, caramba)만 섞는다.
@@ -25,7 +25,7 @@
 002. TOMÁS: Já tô sentado, delegada. No subsolo, a gente sempre senta.
      토마스: 이미 앉아 있어요, 경정님. 지하에선 늘 앉아 있죠.
 
-003. PRATES: As notas de frete mostram a rota inteira, do começo ao fim. E a primeira surpresa é essa: a cocaína não vem da Venezuela. Ela só passa por lá, de passagem, como turista.
+003. PRATES: As notas de frete mostram a rota inteira, do começo ao fim. E a primeira surpresa é essa: a cocaína não vem da Venezuela. Ela só está de passagem por lá, como turista.
      프라치스: 화물 영수증이 경로 전체를 처음부터 끝까지 보여 줘요. 첫 번째 놀라운 점은 이거예요. 코카인은 베네수엘라에서 오는 게 아니에요. 관광객처럼 거길 잠깐 지나갈 뿐이죠.
 
 004. LUÍZA: Vem de onde?
@@ -71,7 +71,7 @@
      토마스: 1903년부터 의심했죠. 솔직히 말하면 이유가 없진 않고요.
 
 018. DITO: Doutor, vai pra Corumbá? Então leva um abraço pra dona Cida, por favor. E diz que o Dito mandou lembrança.
-     디투: 박사님, 코룸바 가세요? 그럼 시다 여사님께 안부 좀 전해 주세요. 디투가 안부 전하더라고요.
+     디투: 박사님, 코룸바 가세요? 그럼 시다 여사님께 꼭 좀 인사 전해 주세요. 디투가 안부 묻더라고요.
 
 019. TOMÁS: Você conhece a minha mãe, Dito?
      토마스: 우리 어머니를 알아요, 디투?
@@ -112,7 +112,7 @@
      루이자: 그거 누구한테 말씀하신 적 있으세요?
 
 031. DONA CIDA: Pra todo mundo, minha filha. Pro padre, pro vereador, pro delegado, pra rádio. Desde que o Tomás era menino. E ninguém faz nada, nunca.
-     시다 여사: 모두한테 했지, 아가씨. 신부님, 시의원, 경찰서장, 라디오까지. 토마스 어릴 때부터. 근데 아무도 아무것도 안 해, 한 번도.
+     시다 여사: 모두한테 했죠, 아가씨. 신부님, 시의원, 경찰서장, 라디오까지. 토마스 어릴 때부터요. 근데 아무도 아무것도 안 해요, 한 번도.
 
 032. TOMÁS: Hoje alguém vai fazer, mãe.
      토마스: 오늘은 누군가 할 거예요, 엄마.
@@ -178,7 +178,7 @@
      토마스: 네. 비행기가 그쪽에서 떠서 우리 쪽에 내려요.
 
 053. QUISPE: Saem do nosso, sim, não vou negar. Mas quem compra está do lado de vocês, senhor Rangel. E quem paga a pista também. O dinheiro vem do seu lado do rio.
-     키스피: 우리 쪽에서 뜨는 건 맞아요, 부정 안 해요. 하지만 사는 사람은 그쪽에 있죠, 랑제우 씨. 활주로 값 내는 사람도요. 돈은 당신네 강변에서 와요.
+     키스피: 우리 쪽에서 뜨는 건 맞아요, 부정 안 해요. 하지만 사는 사람은 그쪽에 있죠, 랑제우 씨. 활주로 값 내는 사람도요. 돈은 강 건너 당신네 쪽에서 와요.
 
 054. LUÍZA: O senhor tem como provar?
      루이자: 증명하실 수 있어요?
@@ -204,7 +204,7 @@
 ### 장면2 (061~100) — 성당 뒤뜰의 대령
 
 061. ARANGO: Rangel! O colombiano favorito do Brasil, ao seu dispor. Tenho uma coisa que vai completar a sua rota, e você vai gostar.
-     아랑구: 랑제우! 브라질이 제일 좋아하는 콜롬비아 사람, 대기 중이에요. 당신 경로를 완성할 게 있는데, 마음에 들 거예요.
+     아랑구: 랑제우! 브라질이 제일 좋아하는 콜롬비아 사람, 언제든 분부만 내려요. 당신 경로를 완성할 게 있는데, 마음에 들 거예요.
 
 062. TOMÁS: Fala, Felipe.
      토마스: 말해요, 펠리페.
@@ -237,7 +237,7 @@
      토마스: 중간쯤이요. 하지만 중요한 걸 갖고 있을 확률은 높아요. 그리고 리바스라면 그 둘은 대개 같이 오죠.
 
 072. RIVAS: Hermano. Aqui, atrás da igreja. Ninguém vem aqui depois da missa, nem o padre.
-     리바스: 형제여. 여기, 성당 뒤로. 미사 끝나면 아무도 안 오는 데요, 신부도.
+     리바스: 형제여. 여기, 성당 뒤로. 미사 끝나면 아무도 안 오는 곳이오, 신부조차.
 
 073. TOMÁS: O senhor parece cansado, coronel.
      토마스: 피곤해 보이시네요, 대령님.
@@ -273,7 +273,7 @@
      루이자: 보호를 요청하시는 거군요.
 
 084. RIVAS: Pra minha mulher e meus dois filhos, não pra mim. Eu fico. Um coronel que foge vira traidor, e um traidor não protege mais ninguém.
-     리바스: 내 아내와 두 아이를 위해서요, 나 말고. 난 남겠소. 도망치는 대령은 반역자가 되고, 반역자는 더는 아무도 지키지 못하오.
+     리바스: 내 아내와 두 아들을 위해서지, 나를 위해서가 아니오. 난 남겠소. 도망치는 대령은 반역자가 되고, 반역자는 더는 아무도 지키지 못하오.
 
 085. TOMÁS: O senhor acha mesmo que eu posso dar asilo à família de um coronel da ativa? Em silêncio, sem ninguém saber, nem o meu próprio governo?
      토마스: 현역 대령 가족에게 정말 조용히 망명을 줄 수 있다고 생각하세요? 아무도 모르게, 우리 정부조차 모르게요?
@@ -423,7 +423,7 @@
 132. TOMÁS: Cento e doze arquivos. Planilhas, mapas, áudios.
      토마스: 파일 112개. 스프레드시트, 지도, 음성 파일.
 
-133. LUÍZA: As contas do Moncada. Transferências pra Panamá, várias, quase toda semana. E algumas pra uma conta em Miami.
+133. LUÍZA: As contas do Moncada. Transferências pro Panamá, várias, quase toda semana. E algumas pra uma conta em Miami.
      루이자: 몬카다 계좌예요. 파나마로 거의 매주 여러 번 송금했어요. 그리고 몇 번은 마이애미 계좌로도요.
 
 134. TOMÁS: Miami de novo.

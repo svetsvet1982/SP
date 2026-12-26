@@ -6,13 +6,13 @@
 > - 부/화: 3부 10화 · 서사 기능: 딸을 이용한 공갈, 토마스의 거짓말과 고립, "왜 아빠 혼자이길 원할까"라는 딸의 질문
 > - 기획 변경: 협박범의 요구는 기획서의 '세하 아주우 조건'(3부 4화에서 종결) 대신 **카이우의 사법 협력 합의서**로 바꿈
 > - 배경: 2027년 7월 26일(월)~28일(수). 마리나의 아파트, NAS 창고, 연방경찰 청사, 플라누 필로투 버스터미널 사물함, 밤의 디투 차 안
-> - 등장인물: Tomás, Bia, Marina, Luíza, Dito, Helena, Prates, Caio(전화), MENSAGEM(협박 문자 낭독)
+> - 등장인물: Tomás, Bia, Marina, Luíza, Dito, Helena, Prates, MENSAGEM(협박 문자 낭독)
 > - 반영 현안: 없음(인물 회차). 3부 8화 비아에게 온 사진의 후속
 > - 제도 사례: 통제된 배송(연방경찰의 '통제된 작전' 응용) — 101~120
 > - 기법 장면: **공갈** — 001~020, 041~060 · **거짓말(토마스)** — 021~040 · 설득(딸의 질문) — 081~100
 > - 난이도: B2+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 16단어 이상, 1턴 45단어 이내, 30단어 이상 장문 9턴 이상). 문서·방송 낭독도 같은 상한(협박 문자 낭독: 004, 006).
-> - 복선 설치: 위치추적기 신호가 끊긴 파리아 리마 건물(→4부 5화) · 가짜 합의서의 정체가 들킬 것(→3부 11화 누명) · 엘레나가 토마스의 거짓말을 알고 있음(→3부 11화, 4부 9화)
+> - 복선 설치: 위치추적기 신호가 끊긴 파리아 리마 건물(→4부 8화) · 가짜 합의서의 정체가 들킬 것(→3부 11화 누명) · 엘레나가 토마스의 거짓말을 알고 있음(→3부 11화, 4부 9화)
 > - 1부 6화 회수: 비아가 본 비스킷 통
 
 ---
@@ -99,7 +99,7 @@
      엘레나: 편히 다녀와요. 어머니는 한 분뿐이잖아요. 전담반은 기다릴게요. 급한 건 그때까지 텔리스가 맡으면 돼요. 그 사람은 내가 지휘를 맡기면 좋아서 어쩔 줄 모르거든요.
 
 026. LUÍZA: Tomás. Você acabou de mentir pra Helena. Sua mãe não caiu coisa nenhuma. Eu falei com ela ontem à noite, e ela estava ótima, fazendo doce de leite.
-     루이자: 토마스. 방금 엘레나한테 거짓말했네요. 어머님은 넘어지시긴커녕이에요. 어젯밤에 통화했는데 둘세 지 레이치 만들면서 아주 멀쩡하셨어요.
+     루이자: 토마스. 방금 엘레나한테 거짓말했네요. 어머님은 넘어지신 적도 없어요. 어젯밤에 통화했는데 둘세 지 레이치 만들면서 아주 멀쩡하셨어요.
 
 027. TOMÁS: Você falou com a minha mãe?
      토마스: 우리 엄마랑 통화했어요?
@@ -287,13 +287,13 @@
      비아: 아빠는 우리한텐 거짓말을 못하니까.
 
 088. TOMÁS: Com quem eu amo, eu minto mal.
-     토마스: 사랑하는 사람한텐 거짓말을 못 하지.
+     토마스: 사랑하는 사람한텐 거짓말을 못하지.
 
 089. BIA: Então não mente. Conta pra eles. Pra moça da Abin, que já sabe mesmo. Pra delegada. Pra mãe. Ninguém aqui quer que você fique sozinho.
      비아: 그럼 거짓말하지 마. 말해. 어차피 다 아는 ABIN 언니한테. 경정님한테. 엄마한테. 여기 아무도 아빠가 혼자 있길 원하지 않아.
 
-090. MARINA: E pra mim, por favor. Eu sou jornalista, Tomás. Proteger quem está em perigo e ninguém achar é metade do meu ofício. Eu sei esconder uma criança melhor que qualquer polícia.
-     마리나: 나한테도, 제발. 난 기자야, 토마스. 위험에 처한 사람을 아무도 못 찾게 지키는 게 내 일의 절반이야. 애 하나 숨기는 건 어느 경찰보다 잘해.
+090. MARINA: E pra mim, por favor. Eu sou jornalista, Tomás. Proteger fonte em perigo, num lugar onde ninguém acha, é metade do meu ofício. Eu sei esconder uma criança melhor que qualquer polícia.
+     마리나: 나한테도, 제발. 난 기자야, 토마스. 위험에 처한 취재원을 아무도 못 찾는 곳에 숨겨 지키는 게 내 일의 절반이야. 애 하나 숨기는 건 어느 경찰보다 잘해.
 
 091. TOMÁS: Marina...
      토마스: 마리나...
@@ -342,7 +342,7 @@
 105. PRATES: Nem a senhora. É assim que funciona, não é pessoal. Quanto menos gente sabe, menos gente pode ser obrigada a contar.
      프라치스: 당신도요. 원래 그렇게 하는 거예요. 개인적인 감정이 아니에요. 아는 사람이 적을수록 억지로 털어놓을 사람도 적으니까.
 
-106. PRATES: Segundo: ninguém tira o acordo do Caio do cofre. Nem eu, nem o juiz, nem o senhor. Nunca. Aquele papel é a vida de um homem e o futuro de um menino.
+106. PRATES: Segundo: ninguém tira o acordo do Caio do cofre. Nem eu, nem o juiz, nem você. Nunca. Aquele papel é a vida de um homem e o futuro de um menino.
      프라치스: 둘째, 아무도 카이우 합의서를 금고에서 안 빼요. 나도, 판사도, 당신도. 절대로. 그 서류는 한 사람의 목숨이고 한 아이의 미래예요.
 
 107. TOMÁS: E o armário quarenta e sete?
@@ -419,8 +419,8 @@
 
 ### 마무리 (131~150) — 거짓말을 아는 사람
 
-131. PRATES: A equipe de São Paulo chegou na frente pela última posição do sinal. É um prédio comercial de vinte andares, vidro espelhado, portaria com catraca.
-     프라치스: 상파울루 팀이 신호 마지막 위치로 앞에 도착했어요. 20층짜리 상업 빌딩이래요. 반사 유리에 출입구엔 개찰기가 있고요.
+131. PRATES: A equipe de São Paulo já está na frente do prédio, seguindo a última posição do sinal. É um prédio comercial de vinte andares, vidro espelhado, portaria com catraca.
+     프라치스: 상파울루 팀이 신호가 마지막으로 잡힌 위치를 따라 그 건물 앞에 가 있어요. 20층짜리 상업 빌딩이래요. 반사 유리에 출입구엔 개찰기가 있고요.
 
 132. TOMÁS: Quem ocupa?
      토마스: 누가 입주해 있어요?
@@ -431,13 +431,13 @@
 134. LUÍZA: Alguma com nome de cidade que afundou?
      루이자: 가라앉은 도시 이름 가진 데 있어요?
 
-135. PRATES: Décimo oitavo andar. Atlântida Consultoria. E no décimo sétimo, logo embaixo, Leme e Associados. O senhor conhece os dois nomes, imagino.
+135. PRATES: Décimo oitavo andar. Atlântida Consultoria. E no décimo sétimo, logo embaixo, Leme e Associados. Você conhece os dois nomes, imagino.
      프라치스: 18층. 아틀란치다 컨설팅. 그리고 바로 아래 17층엔 레미 앤 어소시에이츠. 두 이름 다 아실 거라 생각해요.
 
 136. TOMÁS: A consultoria e a advogada. Um andar de distância. Uma escada só. Ela nem precisa sair do prédio pra receber ordem.
      토마스: 컨설팅사와 변호사. 한 층 차이네요. 계단 하나. 지시를 받으러 건물을 나설 필요도 없겠어요.
 
-137. PRATES: Sem mandado, eu não entro. E com um envelope falso como única prova, que fomos nós que fabricamos, nenhum juiz de São Paulo me dá mandado. Seria rir da minha cara.
+137. PRATES: Sem mandado, eu não entro. E com um envelope falso como única prova, que fomos nós que fabricamos, nenhum juiz de São Paulo me dá mandado. Iam rir da minha cara.
      프라치스: 영장 없인 못 들어가요. 그리고 우리가 만든 가짜 봉투가 유일한 증거라면 상파울루 어느 판사도 영장을 안 내줘요. 대놓고 비웃겠죠.
 
 138. TOMÁS: Mas agora a gente sabe onde ele mora.
@@ -455,7 +455,7 @@
 142. TOMÁS: Deu, filha. Graças a você. A gente jogou em time, do jeito que você mandou, e ninguém se machucou.
      토마스: 잘됐어, 딸. 네 덕분에. 네가 시킨 대로 팀으로 뒀고, 아무도 안 다쳤어.
 
-143. BIA: Então agora você fica me devendo um jantar. Igual a mamãe. E eu escolho o lugar.
+143. BIA: Então agora você fica me devendo um jantar. Igual à mamãe. E eu escolho o lugar.
      비아: 그럼 이제 아빠는 나한테도 저녁 빚졌어. 엄마처럼. 장소는 내가 고를 거야.
 
 144. TOMÁS: Dois jantares, você escolhe os dois. E um canguru de pelúcia, do tamanho que você quiser.
@@ -465,7 +465,7 @@
      루이자: 토마스. 책상 전화요. 엘레나예요.
 
 146. HELENA: Tomás. Boa noite. Como está a sua mãe?
-     엘레나: 토마스. 좋은 저녁이에요. 어머님은 어때요?
+     엘레나: 토마스. 안녕하세요. 어머님은 어때요?
 
 147. TOMÁS: Melhor, Helena. Obrigado.
      토마스: 나아지셨어요, 엘레나. 고마워요.

@@ -54,7 +54,7 @@
      엘레나: 출입증이 필요해요. 그리고 창고 열쇠도요. 모욕적인 거 알아요. 미안해요.
 
 012. TOMÁS: A chave do depósito fica com a Luíza, se a senhora não se importa. O núcleo não fecha só porque eu saí. Tem trabalho correndo, e ela sabe tudo que eu sei.
-     토마스: 괜찮으시다면 창고 열쇠는 루이자가 가져요. 내가 나간다고 전담반이 문 닫는 건 아니니까. 진행 중인 일이 있고, 루이자는 내가 아는 걸 다 알아요.
+     토마스: 괜찮으시다면 창고 열쇠는 루이자한테 맡겨 주세요. 내가 나간다고 전담반이 문 닫는 건 아니니까. 진행 중인 일이 있고, 루이자는 내가 아는 걸 다 알아요.
 
 013. HELENA: Eu concordo. Ela fica como responsável interina, a partir de hoje. Eu assino ainda nesta manhã, antes que alguém tenha outra ideia.
      엘레나: 동의해요. 오늘부터 루이자가 임시 책임자를 맡아요. 누가 다른 생각을 하기 전에 오늘 오전 중에 서명할게요.
@@ -170,7 +170,7 @@
      토마스: 뭐라고 써 있었어요?
 
 050. PRATES: "Diga ao Tomás que eu não fugi dele. Fugi de quem está mais alto. Relaxa, irmão."
-     프라치스: 「토마스한테 전해 줘요. 당신한테서 도망친 게 아니라고. 더 높은 데 있는 사람한테서 도망친 거라고. 걱정 마, 형제.」
+     프라치스: 「토마스한테 전해 줘요. 그 친구한테서 도망친 게 아니라고. 더 높은 데 있는 사람한테서 도망친 거라고. 걱정 마, 형제.」
 
 051. TOMÁS: "De quem está mais alto."
      토마스: "더 높은 데 있는 사람"이라.
@@ -315,7 +315,7 @@
 097. MARINA: E o canguru de pelúcia. Ela não esqueceu. Ela não esquece nada, igualzinha a você.
      마리나: 그리고 캥거루 인형. 걔 안 잊었어. 아무것도 안 잊어. 너랑 똑같이.
 
-098. DITO: Eu levo o senhor, doutor. Mas antes eu passo em casa, se o senhor não se importa. Tenho uma coisa pra te dar, e não dá mais pra esperar.
+098. DITO: Eu levo o senhor, doutor. Mas antes eu passo em casa, se o senhor não se importa. Tenho uma coisa pra dar pro senhor, e não dá mais pra esperar.
      디투: 제가 모셔다드릴게요, 박사님. 근데 괜찮으시면 먼저 우리 집에 들를게요. 드려야 할 게 있는데, 더는 미룰 수가 없어서요.
 
 099. TOMÁS: Uma coisa?
@@ -399,7 +399,7 @@
      토마스: 말해요.
 
 125. LUÍZA: A Helena passou aqui agora, sem avisar. Pediu pra ver o arquivo morto, especificamente a parte dos anos noventa. Ela nunca desceu aqui, nem uma vez desde que o núcleo abriu.
-     루이자: 엘레나가 방금 예고 없이 들렀어요. 폐기 문서고를 보자고, 콕 집어 90년대 칸을요. 전담반 생긴 뒤로 여기 한 번도 안 내려왔던 사람이에요.
+     루이자: 엘레나가 방금 예고 없이 들렀어요. 옛 문서고를 보자고, 콕 집어 90년대 칸을요. 전담반 생긴 뒤로 여기 한 번도 안 내려왔던 사람이에요.
 
 126. TOMÁS: E?
      토마스: 그래서요?

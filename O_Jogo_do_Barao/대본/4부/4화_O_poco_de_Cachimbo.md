@@ -7,7 +7,7 @@
 > - 배경: 2027년 9월 13일(월)~15일(수). 디투의 차고, 브라질리아 호텔 카페(뒤프렌), 해군 기술센터 연락사무소, 엘레나의 집 베란다(밤)
 > - 등장인물: Tomás, Luíza, Dito, Dufresne, Almirante Cardoso(해군 핵추진 프로그램 책임자, 신규), Bermúdez(전화), Helena
 > - 반영 현안: 브라질 핵추진 잠수함 사업과 IAEA·ABACC의 해군 연료 특별 절차 협의(실제 진행 중인 협의를 각색)
-> - 역사 사례: H7 1986년 신문의 카심부 갱도 보도와 1990년 9월 대통령의 공개 봉쇄 — 001~020, 121~130 · H9 1975년 브라질-서독 핵협정과 미국의 압박, 이후 해군의 독자 원심분리기 개발 — 061~080
+> - 역사 사례: H7 1986년 신문의 카심부 갱도 보도와 1990년 9월 대통령의 공개 봉쇄 — 001~020, 121~130 · H9 1975년 브라질-서독 핵협정과 미국의 압박, 이후 해군의 독자 원심분리기 개발 — 057~071
 > - 기법 장면: 비밀 — 001~020, 121~150 · 공갈(프랑스) — 021~040 · 설득 — 081~100
 > - 난이도: C1 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 17단어 이상, 1턴 50단어 이내, 30단어 이상 장문 10턴 이상). 문서·방송 낭독도 같은 상한(005, 011 문서 낭독 포함).
@@ -33,7 +33,7 @@
      루이자: 첫 번째 문서. 워싱턴 대사관 전문, 90년 8월, "비밀" 등급. 종이는 누렇게 바랬지만 전부 읽을 수 있어요. 누군가 아주 조심스럽게, 세 번 접어서 보관했어요.
 
 005. TOMÁS: "Fontes deste governo demonstram conhecimento detalhado das centrífugas de Aramar. Número, modelo e localização. Informação só pode ter origem interna brasileira."
-     토마스: 「이곳 정부 소식통이 아라마르 원심분리기를 상세히 알고 있음. 수량, 모델, 위치. 정보는 브라질 내부에서만 나왔을 수 있음.」
+     토마스: 「이곳 정부 소식통이 아라마르 원심분리기를 상세히 알고 있음. 수량, 모델, 위치. 정보는 브라질 내부에서 나왔을 수밖에 없음.」
 
 006. LUÍZA: Aramar, o centro da Marinha em Iperó, onde fizeram as centrífugas do programa paralelo. O mesmo programa do poço da Serra do Cachimbo, que um jornal revelou em oitenta e seis.
      루이자: 아라마르. 이페루에 있는 해군 센터요. 비밀 프로그램 원심분리기를 만든 데죠. 86년에 한 신문이 폭로한 카심부 산맥 갱도와 같은 프로그램이고요.
@@ -56,7 +56,7 @@
 012. DITO: Responsabilização de um servidor. Isso aí, no português da rua, quer dizer escolher um culpado, doutor, qualquer um, desde que caiba no papel.
      디투: 직원 한 명에게 책임을. 그거 길거리 말로 하면 범인 하나 고르라는 거예요, 박사님. 서류에만 맞으면 아무나.
 
-013. LUÍZA: E o terceiro documento é o que você já leu. O relatório assinado por ela, escolhendo o Sá. Com a sua letra, Tomás, você reconheceu na hora.
+013. LUÍZA: E o terceiro documento é o que você já leu. O relatório assinado por ela, escolhendo o Sá. Com a letra dela, Tomás, você reconheceu na hora.
      루이자: 세 번째 문서는 이미 읽은 거예요. 그분이 서명한 보고서, 사를 고르는. 당신도 그 필체를 바로 알아봤잖아요, 토마스.
 
 014. TOMÁS: E o quarto?
@@ -225,8 +225,8 @@
 067. ALMIRANTE: Um. Angra 2. O segundo, Angra 3, está em obra até hoje, mais de cinquenta anos depois do acordo. Virou piada de engenheiro.
      제독: 한 기. 앙그라 2호. 두 번째인 앙그라 3호는 협정 후 50년이 넘은 지금도 공사 중이오. 엔지니어들 농담거리가 됐지.
 
-068. DITO: Eu levei um ministro na inauguração da obra, em oitenta e quatro. Tinha bolo, tinha banda, tinha discurso. Só não tinha reator.
-     디투: 84년에 공사 기공식에 장관을 모셔 갔어요. 케이크도 있고, 악단도 있고, 연설도 있었죠. 원자로만 없었어요.
+068. DITO: O meu pai levou um ministro na inauguração da obra, em oitenta e quatro. Ele contava: tinha bolo, tinha banda, tinha discurso. Só não tinha reator.
+     디투: 84년에 우리 아버지가 공사 기공식에 장관을 모셔 갔대요. 케이크도 있고, 악단도 있고, 연설도 있었다고요. 원자로만 없었고요.
 
 069. ALMIRANTE: E aí a Marinha decidiu. Se ninguém vai nos ensinar, a gente aprende sozinho. Em segredo, com o nosso dinheiro e com a nossa cabeça.
      제독: 그래서 해군이 결심했소. 아무도 안 가르쳐 주면 혼자 배우겠다. 비밀리에, 우리 돈과 우리 머리로.
@@ -351,7 +351,7 @@
      토마스: 디투 차고에요. 1990년부터. 방수포 밑, 낡은 자전거 뒤에요.
 
 109. HELENA: O Dito. Claro. Mandaram ele queimar tudo, eu me lembro do dia. E ele guardou. Sempre achei que o Dito era o único homem honesto daquele prédio.
-     엘레나: 디투라. 그렇겠죠. 전부 태우라고 했어요, 그날이 기억나요. 그런데 간직했군요. 디투가 그 건물에서 유일하게 정직한 사람이라고 늘 생각했어요.
+     엘레나: 디투라. 그렇겠죠. 그 사람한테 전부 태우라고 했어요, 그날이 기억나요. 그런데 간직했군요. 디투가 그 건물에서 유일하게 정직한 사람이라고 늘 생각했어요.
 
 110. TOMÁS: Ele achou que um dia alguém ia precisar da verdade. E que, nesse dia, não ia ser ele a decidir quem merecia.
      토마스: 언젠가 누가 진실이 필요할 거라 생각했대요. 그리고 그날이 오면 누가 자격이 있는지 정하는 건 자기가 아닐 거라고.

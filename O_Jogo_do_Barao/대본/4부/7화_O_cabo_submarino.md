@@ -82,7 +82,7 @@
 
 ### 장면1 (021~060) — 프라이아두푸투루의 육양국
 
-021. KIALA: Kamba! Tomás Rangel. Finalmente, em carne e osso. A Amara fala de você como se fosse um parente, desses que a gente não vê há anos mas que sempre têm lugar na mesa.
+021. KIALA: Kamba! Tomás Rangel. Finalmente, em carne e osso. A Amara fala do senhor como se fosse um parente, desses que a gente não vê há anos mas que sempre têm lugar na mesa.
      키알라: 친구여! 토마스 랑제우. 드디어 실물로 뵙네요. 아마라가 당신 얘기를 친척처럼 해요. 몇 년째 못 봤어도 식탁엔 늘 자리가 있는 그런 친척 말이에요.
 
 022. TOMÁS: Vice-ministro Kiala. Obrigado pela nota. E pelo nome.
@@ -124,7 +124,7 @@
 034. DITO: Eu nunca dirigi pro Azeredo. Entrei no Itamaraty em oitenta e nove. Ele já tinha saído havia muito tempo.
      디투: 전 아제레두 장관을 모신 적이 없어요. 89년에 이타마라치에 들어왔거든요. 그분은 이미 오래전에 나가셨고요.
 
-035. LUÍZA: Mas o senhor fala "no tempo do Azeredo" toda hora, seu Dito. Desde o primeiro dia em que eu te conheci.
+035. LUÍZA: Mas o senhor fala "no tempo do Azeredo" toda hora, seu Dito. Desde o primeiro dia em que eu conheci o senhor.
      루이자: 그런데 맨날 "아제레두 장관 시절엔" 하시잖아요, 디투 아저씨. 제가 처음 뵌 날부터요.
 
 036. DITO: Porque quem dirigia pro Azeredo era o meu pai. Benedito Souza. O primeiro. Eu sou o segundo Benedito, e passei a vida inteira ouvindo as histórias do primeiro.
@@ -250,7 +250,7 @@
      키알라: 2013년이요? 2013년에 무슨 일이 있었죠? 그해 루안다에선 우리가 다른 일로 바빴거든요.
 
 076. TOMÁS: Um ex-analista americano revelou que a agência de segurança dos Estados Unidos espionava a presidenta do Brasil. Não um ministério, não um general: a própria presidenta, os telefonemas, os e-mails.
-     토마스: 미국 전직 분석가가 미국 안보국이 브라질 대통령을 감청했다고 폭로했어요. 부처도 아니고 장군도 아니고, 대통령 본인을요. 전화도, 이메일도.
+     토마스: 미국 전직 분석가가 미국 국가안보국이 브라질 대통령을 감청했다고 폭로했어요. 부처도 아니고 장군도 아니고, 대통령 본인을요. 전화도, 이메일도.
 
 077. LUÍZA: E a Petrobras, que é o que mais incomodou os técnicos. E o Ministério de Minas e Energia, com as informações do pré-sal.
      루이자: 그리고 페트로브라스요. 기술자들이 제일 불쾌해한 게 그거였죠. 그리고 프레살 정보를 가진 광물에너지부도요.
@@ -309,8 +309,8 @@
 095. TOMÁS: Vinte e quatro países. Dos dois lados do oceano. E nenhum deles pensou em cabo, o que é compreensível, porque em oitenta e seis ninguém imaginava que o mundo inteiro ia conversar por fios no fundo do mar.
      토마스: 24개국이요. 바다 양쪽에서. 그리고 아무도 케이블은 생각 안 했죠. 이해는 돼요. 86년엔 온 세상이 바다 밑 선으로 대화하게 될 줄 아무도 몰랐으니까.
 
-096. LUÍZA: Você quer ressuscitar um tratado de oitenta e seis pra proteger fibra óptica. Isso é tão você que eu nem fico surpresa.
-     루이자: 86년 조약을 되살려서 광섬유를 지키겠다는 거군요. 너무 당신다워서 놀랍지도 않네요.
+096. LUÍZA: Você quer ressuscitar uma resolução de oitenta e seis pra proteger fibra óptica. Isso é tão você que eu nem fico surpresa.
+     루이자: 86년 결의를 되살려서 광섬유를 지키겠다는 거군요. 너무 당신다워서 놀랍지도 않네요.
 
 097. TOMÁS: Primeiro eu quero saber quem instalou esse armário.
      토마스: 우선 이 함을 누가 설치했는지 알고 싶어요.

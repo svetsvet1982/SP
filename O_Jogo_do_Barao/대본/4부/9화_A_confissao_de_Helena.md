@@ -38,23 +38,23 @@
 006. TOMÁS: Fui. Como a senhora sabe?
      토마스: 갔어요. 어떻게 아세요?
 
-007. HELENA: Ele me mandou uma mensagem às sete. Uma palavra só, sem ponto final, sem assinatura, porque ele sabe que não precisa assinar: "Encantador."
-     엘레나: 그 사람이 7시에 문자를 보냈어요. 딱 한 단어. 마침표도 서명도 없이요. 서명할 필요가 없다는 걸 아니까. 「매력적이더군.」
+007. HELENA: Ele me mandou uma mensagem ontem, às sete. Uma palavra só, sem ponto final, sem assinatura, porque ele sabe que não precisa assinar: "Encantador."
+     엘레나: 그 사람이 어제 7시에 문자를 보냈어요. 딱 한 단어. 마침표도 서명도 없이요. 서명할 필요가 없다는 걸 아니까. 「매력적이더군.」
 
 008. TOMÁS: Ele manda mensagem pra senhora. Com essa intimidade.
-     토마스: 그 사람이 장관님께 문자를 보내는군요. 그렇게 허물없이.
+     토마스: 그 사람이 사무총장님께 문자를 보내는군요. 그렇게 허물없이.
 
 009. HELENA: Toda semana, há dois anos. Às vezes nem é texto, é só uma foto, sempre a mesma: o bilhete do Leitão. Pra eu não esquecer quem manda.
      엘레나: 2년째 매주요. 가끔은 글도 없이 사진 한 장뿐이에요. 늘 같은 사진, 레이탕의 쪽지. 누가 주인인지 잊지 말라고.
 
 010. TOMÁS: Ele me ligou quando eu já estava saindo do prédio. Simpático, educado, aquela voz de quem está servindo chá. E disse uma coisa sobre a senhora.
-     토마스: 제가 건물을 나설 때 전화가 왔어요. 친절하고 예의 바르게, 차라도 따라 주는 듯한 목소리로요. 그리고 장관님에 대해 한마디 하더군요.
+     토마스: 제가 건물을 나설 때 전화가 왔어요. 친절하고 예의 바르게, 차라도 따라 주는 듯한 목소리로요. 그리고 사무총장님에 대해 한마디 하더군요.
 
 011. HELENA: Que eu sei quem vazou Cachimbo.
      엘레나: 내가 카심부를 누가 흘렸는지 안다고.
 
 012. TOMÁS: Em setembro, a senhora me olhou nos olhos e disse que não sabia. Que ninguém sabia. E eu acreditei, aliás, sem pensar duas vezes.
-     토마스: 9월에 장관님은 제 눈을 보면서 모른다고 하셨어요. 아무도 몰랐다고. 그리고 전 두 번 생각도 안 하고 믿었고요.
+     토마스: 9월에 사무총장님은 제 눈을 보면서 모른다고 하셨어요. 아무도 몰랐다고. 그리고 전 두 번 생각도 안 하고 믿었고요.
 
 013. HELENA: Eu disse.
      엘레나: 그렇게 말했죠.
@@ -78,7 +78,7 @@
      엘레나: 나였어요.
 
 020. TOMÁS: A senhora.
-     토마스: 장관님이.
+     토마스: 사무총장님이.
 
 ### 장면1 (021~060) — 1990년 9월
 
@@ -94,7 +94,7 @@
 024. TOMÁS: Por quê?
      토마스: 왜요?
 
-025. HELENA: Eu ia às reuniões de sigilo com o Sá. Eu era a que fazia a ata, a mocinha do caderno, que ninguém olha duas vezes. E foi assim que eu vi o desenho do poço.
+025. HELENA: Eu ia às reuniões de sigilo com o Sá. Eu era a que fazia a ata, a mocinha do caderno, pra quem ninguém olha duas vezes. E foi assim que eu vi o desenho do poço.
      엘레나: 사랑 같이 기밀 회의에 갔어요. 회의록 쓰는 사람이 나였죠. 공책 든 아가씨, 아무도 두 번 쳐다보지 않는. 그렇게 수직갱 도면을 봤어요.
 
 026. HELENA: Trezentos metros. Uma largura que só serve pra uma coisa, que é teste. E um coronel, tranquilo, dizendo que o presidente "não precisava saber detalhes".
@@ -140,7 +140,7 @@
      엘레나: 레이탕은 똑똑했어요. 우리가 인정하고 싶었던 것보다 훨씬. 그의 계산은 간단했죠. 그 회의에 간 이타마라치 사람은 둘뿐이었으니까. 사와 나.
 
 040. TOMÁS: Ele sabia que era a senhora.
-     토마스: 장관님인 걸 알았군요.
+     토마스: 사무총장님인 걸 알았군요.
 
 041. HELENA: Ele me chamou na sala dele, fechou a porta devagar, sentou, cruzou as mãos em cima da mesa. E disse, sem levantar a voz: "Eu sei que foi você."
      엘레나: 날 자기 방으로 불렀어요. 문을 천천히 닫고, 앉아서, 책상 위에 손을 모았죠. 그리고 목소리도 안 높이고 말했어요. "자네인 거 알아."
@@ -155,7 +155,7 @@
      엘레나: "기자랑 점심 먹는 서른 살 야심가. 아무도 이상하게 여기지 않을 거고, 아무도 편들지 않을 거야. 그게 제일 쉬워."
 
 045. TOMÁS: E ele mandou a senhora escrever o nome. Com a sua própria letra.
-     토마스: 그리고 장관님더러 이름을 쓰라고 했고요. 장관님 자신의 글씨로.
+     토마스: 그리고 사무총장님더러 이름을 쓰라고 했고요. 사무총장님 자신의 글씨로.
 
 046. HELENA: Porque assim eu nunca ia falar, entende? Ele não precisava me ameaçar, nem me vigiar. Quem escreve o nome do inocente vira cúmplice pra sempre, e o cúmplice se vigia sozinho.
      엘레나: 그래야 내가 절대 말을 못 하니까요, 알겠어요? 날 협박할 필요도, 감시할 필요도 없었어요. 무고한 사람 이름을 쓴 사람은 영원히 공범이 되고, 공범은 스스로를 감시하거든요.
@@ -213,8 +213,8 @@
 063. HELENA: E a agenda da chanceler em Washington. E o nome do hotel em Assunção. Coisas pequenas, uma de cada vez. Somadas, enormes.
      엘레나: 그리고 워싱턴에서의 장관 일정. 아순시온 호텔 이름도. 한 번에 하나씩, 작은 것들이었죠. 합치면 엄청났지만.
 
-064. HELENA: Eu anotei tudo: "Novembro de vinte e seis, cópias três e quatro. Dezembro, agenda de Washington. Abril de vinte e sete, quatro vírgula um. Agosto, hotel."
-     엘레나: 다 적어 놨어요. 「26년 11월, 사본 3·4번. 12월, 워싱턴 일정. 27년 4월, 4.1. 8월, 호텔.」
+064. HELENA: Eu anotei tudo: "Novembro de vinte e seis, cópias três e quatro. Dezembro, agenda de Washington. Julho de vinte e sete, quatro vírgula um. Agosto, hotel."
+     엘레나: 다 적어 놨어요. 「26년 11월, 사본 3·4번. 12월, 워싱턴 일정. 27년 7월, 4.1. 8월, 호텔.」
 
 065. TOMÁS: A senhora anotou.
      토마스: 기록해 두셨군요.
@@ -241,7 +241,7 @@
      엘레나: 2024년엔 베라가 사무총장이었어요. 난 차장이었고. 먼저 다 읽고 나중에 서명하는 사람이요.
 
 073. TOMÁS: A chanceler.
-     토마스: 장관님이요.
+     토마스: 지금 장관님이요.
 
 074. HELENA: A nossa chanceler, sim. E eu herdei a cadeira dela no sétimo andar, com tudo que vinha junto.
      엘레나: 그래요, 우리 장관님. 그리고 7층에서 내가 그녀 자리를 물려받았죠. 거기 딸려 오는 모든 것과 함께.
@@ -289,7 +289,7 @@
      엘레나: 그리고 당신한테 똑같이 썼죠. "국가는 이름이 필요해." 90년엔 그 이름이 사였고, 2024년엔 당신이었어요. 얼굴만 바뀌고 비법은 같아요.
 
 089. TOMÁS: E a senhora ficou calada.
-     토마스: 그리고 장관님은 입을 다물었고요.
+     토마스: 그리고 사무총장님은 입을 다물었고요.
 
 090. HELENA: Pela segunda vez. E a segunda vez é pior, muito pior, porque na primeira eu tinha vinte e um anos e uma desculpa. Na segunda eu tinha cinquenta e cinco e nenhuma.
      엘레나: 두 번째로요. 그리고 두 번째가 더 나빠요. 훨씬 더. 처음엔 스물한 살이었고 핑계가 있었으니까. 두 번째엔 쉰다섯이었고, 핑계가 하나도 없었어요.
@@ -306,8 +306,8 @@
 094. HELENA: Ou os dois são a mesma pessoa.
      엘레나: 아니면 둘이 같은 사람이거나.
 
-095. TOMÁS: O Sá me disse, hoje, com aquele sorriso, que sabe quem abriu a conta em Genebra no meu nome. Como quem oferece um doce.
-     토마스: 사가 오늘 그 미소를 지으며 말했어요. 제 이름으로 제네바 계좌를 연 사람을 안다고. 사탕이라도 내미는 것처럼.
+095. TOMÁS: O Sá me disse, ontem, com aquele sorriso, que sabe quem abriu a conta em Genebra no meu nome. Como quem oferece um doce.
+     토마스: 사가 어제 그 미소를 지으며 말했어요. 제 이름으로 제네바 계좌를 연 사람을 안다고. 사탕이라도 내미는 것처럼.
 
 096. HELENA: Claro que sabe. Ele vende pra todos os lados, Tomás, e cobra de cada um o preço que cada um aguenta. Inclusive dos que ele já decidiu trair.
      엘레나: 당연히 알죠. 그는 모든 쪽에 팔아요, 토마스. 각자 감당할 수 있는 만큼 값을 받으면서. 이미 배신하기로 마음먹은 사람들한테까지.
@@ -351,16 +351,16 @@
      엘레나: 난 소우자 단타스가 아니에요, 토마스. 난 그 조사 쪽이에요.
 
 109. TOMÁS: Em noventa, a senhora foi o Souza Dantas, sim. Desobedeceu, arriscou tudo, pra salvar uma coisa maior do que a carreira. Isso ninguém tira da senhora.
-     토마스: 90년엔 소우자 단타스였어요, 분명히. 따르지 않고 모든 걸 걸었죠. 경력보다 더 큰 걸 구하려고. 그건 아무도 장관님한테서 빼앗을 수 없어요.
+     토마스: 90년엔 소우자 단타스였어요, 분명히. 따르지 않고 모든 걸 걸었죠. 경력보다 더 큰 걸 구하려고. 그건 아무도 사무총장님한테서 빼앗을 수 없어요.
 
 110. TOMÁS: O erro foi depois. Foi quando a senhora deixou o Leitão pegar a sua coragem e transformar, com a sua própria letra, na desgraça de outro homem.
-     토마스: 잘못은 그다음이에요. 레이탕이 장관님의 용기를 가져다가, 장관님 자신의 글씨로, 다른 사람의 불행으로 바꾸게 내버려 둔 것.
+     토마스: 잘못은 그다음이에요. 레이탕이 사무총장님의 용기를 가져다가, 사무총장님 자신의 글씨로, 다른 사람의 불행으로 바꾸게 내버려 둔 것.
 
 111. HELENA: E por isso eu tenho que sair.
      엘레나: 그러니까 난 나가야 해요.
 
 112. TOMÁS: Não. Por isso a senhora tem que ficar. Mais um pouco, umas semanas. Sair agora seria a coisa mais fácil, e a senhora já escolheu o fácil vezes demais.
-     토마스: 아뇨. 그러니까 남아 계셔야 해요. 조금만 더, 몇 주만. 지금 나가는 건 제일 쉬운 길이고, 장관님은 이미 쉬운 길을 너무 많이 택하셨어요.
+     토마스: 아뇨. 그러니까 남아 계셔야 해요. 조금만 더, 몇 주만. 지금 나가는 건 제일 쉬운 길이고, 사무총장님은 이미 쉬운 길을 너무 많이 택하셨어요.
 
 113. HELENA: Você quer que eu continue mentindo?
      엘레나: 계속 거짓말하라는 거예요?
@@ -384,13 +384,13 @@
      엘레나: 그리고 나한테 가짜 장소를 주겠다는 거군요. 내가 넘기도록.
 
 120. TOMÁS: Vou dar um lugar pra senhora. Outro, diferente, pro Caio. E outro ainda pra chanceler. Cada um com o seu, e ninguém sabe do outro.
-     토마스: 장관님께 장소 하나. 카이우한테는 다른 장소 하나. 그리고 장관한테 또 하나. 각자 자기 것만 알고, 다른 사람 것은 몰라요.
+     토마스: 사무총장님께 장소 하나. 카이우한테는 다른 장소 하나. 그리고 장관한테 또 하나. 각자 자기 것만 알고, 다른 사람 것은 몰라요.
 
 121. HELENA: A canária. A sua armadilha do ano passado.
      엘레나: 카나리아. 작년의 당신 덫.
 
 122. TOMÁS: A mesma. Só que dessa vez a senhora sabe que é canária, e não precisa ser só o passarinho na gaiola. Pode me ajudar a armar.
-     토마스: 같은 거예요. 다만 이번엔 장관님이 카나리아라는 걸 아시죠. 그러니 새장 속 새로만 있을 필요가 없어요. 덫을 놓는 걸 도우실 수 있죠.
+     토마스: 같은 거예요. 다만 이번엔 사무총장님이 카나리아라는 걸 아시죠. 그러니 새장 속 새로만 있을 필요가 없어요. 덫을 놓는 걸 도우실 수 있죠.
 
 123. HELENA: E se ele aparecer justamente no lugar que eu passar? O que acontece comigo?
      엘레나: 하필 내가 넘긴 장소에 그가 나타나면요? 난 어떻게 되는 거죠?
@@ -408,13 +408,13 @@
      엘레나: 내 죄책감을 도구로 쓰고 있군요. 냉정하게.
 
 128. TOMÁS: Estou. E foi a senhora que me ensinou. Primeiro ano, terceiro andar, eu ainda sem saber onde ficava o banheiro: "A culpa é o único motor que não para."
-     토마스: 네. 그리고 그걸 가르쳐 주신 게 장관님이에요. 첫해, 3층에서요. 전 아직 화장실이 어딘지도 모르던 때였죠. "죄책감은 멈추지 않는 유일한 엔진이다."
+     토마스: 네. 그리고 그걸 가르쳐 주신 게 사무총장님이에요. 첫해, 3층에서요. 전 아직 화장실이 어딘지도 모르던 때였죠. "죄책감은 멈추지 않는 유일한 엔진이다."
 
 129. HELENA: Eu disse isso?
      엘레나: 내가 그런 말을 했어요?
 
 130. TOMÁS: Disse. Falando do Barão, numa aula sobre as fronteiras. Eu achei que era sobre ele. Hoje eu sei: era sobre a senhora.
-     토마스: 하셨죠. 남작 얘기를 하면서, 국경에 관한 강의에서요. 남작 얘긴 줄 알았어요. 이제 알겠네요. 장관님 얘기였다는 걸.
+     토마스: 하셨죠. 남작 얘기를 하면서, 국경에 관한 강의에서요. 남작 얘긴 줄 알았어요. 이제 알겠네요. 사무총장님 얘기였다는 걸.
 
 ### 마무리 (131~150) — 선술집
 
@@ -437,7 +437,7 @@
      토마스: 무슨 얘기를 했어요, 디투? 기억나요?
 
 137. DITO: Lembro de uma, porque achei esquisita na hora. Ele dizia assim: "Vera, quem escreve o nome manda. Quem é o nome obedece." E ela anotava, doutor. Anotava!
-     디투: 하나는 기억나요. 그때 이상하다 싶었거든요. 그분이 이러셨어요. "베라, 이름을 쓰는 사람이 지배해. 이름이 되는 사람은 복종하고." 그리고 그분이 받아 적더라고요, 박사님. 받아 적었어요!
+     디투: 하나는 기억나요. 그때 이상하다 싶었거든요. 그분이 이러셨어요. "베라, 이름을 쓰는 사람이 지배해. 이름이 되는 사람은 복종하고." 그리고 베라 여사님이 받아 적더라고요, 박사님. 받아 적었어요!
 
 138. LUÍZA: Que gente.
      루이자: 무슨 사람들이 그래요.
@@ -455,19 +455,19 @@
      토마스: 그건 마지막 카나리아예요.
 
 143. MARINA: Tomás, sou eu. Achei o nome do repórter. Jaime Fontes. E você não vai acreditar: ele foi o meu primeiro chefe, na redação, quando eu era foca.
-     마리나: 토마스, 나예요. 그 기자 이름 찾았어요. 자이미 폰치스. 그리고 믿기지 않겠지만, 그 사람이 내 첫 번째 편집장이었어요. 내가 수습기자일 때.
+     마리나: 토마스, 나야. 그 기자 이름 찾았어. 자이미 폰치스. 그리고 믿기지 않겠지만, 그 사람이 내 첫 번째 편집장이었어. 내가 수습기자일 때.
 
 144. TOMÁS: E a viúva? Você falou com ela?
-     토마스: 미망인은요? 통화했어요?
+     토마스: 미망인은? 통화했어?
 
-145. MARINA: Falei agora há pouco. Ela vendeu o arquivo em vinte e quatro, pra uma consultoria de São Paulo. Pagou bem, ela disse, e foi muito educado.
-     마리나: 방금 통화했어요. 24년에 상파울루 컨설팅사에 자료를 팔았대요. 값을 잘 쳐줬고, 아주 정중했다고 하더라고요.
+145. MARINA: Falei agora há pouco. Ela vendeu o arquivo em vinte e quatro, pra uma consultoria de São Paulo. O homem pagou bem, ela disse, e foi muito educado.
+     마리나: 방금 통화했어. 24년에 상파울루 컨설팅사에 자료를 팔았대. 그 남자가 값을 잘 쳐줬고, 아주 정중했다고 하더라.
 
 146. MARINA: Mas ela guardou uma coisa que ele não levou, porque estava na gaveta da cabeceira. O último caderno do Jaime. Quer saber o que está escrito?
-     마리나: 그런데 그 사람이 안 가져간 게 하나 있어요. 침대 머리맡 서랍에 있었거든요. 자이미의 마지막 공책. 뭐라고 적혀 있는지 알고 싶어요?
+     마리나: 그런데 그 사람이 안 가져간 게 하나 있어. 침대 머리맡 서랍에 있었거든. 자이미의 마지막 공책. 뭐라고 적혀 있는지 알고 싶어?
 
 147. TOMÁS: Quero.
-     토마스: 네.
+     토마스: 응.
 
 148. MARINA: "A fonte de Cachimbo era uma menina corajosa. Mas o nome que publicaram depois foi pedido por uma moça de óculos. V."
      마리나: 「카심부의 제보자는 용감한 소녀였다. 하지만 나중에 보도된 이름은 안경 쓴 아가씨가 요청한 것이다. V.」
@@ -476,4 +476,4 @@
      엘레나: 토마스. 문자 읽었어요. 여기 베란다에서 두 번이나. 대답은 '네'예요. 남을게요. 그리고 그한테 거짓말할게요. 마지막으로.
 
 150. TOMÁS: Ainda não pede demissão. Preciso que ele acredite que a senhora está do lado dele.
-     토마스: 아직 사직하지 마세요. 그 사람이 장관님이 자기편이라고 믿게 해야 하니까요.
+     토마스: 아직 사직하지 마세요. 그 사람이 사무총장님이 자기편이라고 믿게 해야 하니까요.

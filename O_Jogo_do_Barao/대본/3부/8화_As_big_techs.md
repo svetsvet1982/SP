@@ -107,13 +107,13 @@
      토마스: 그리고 늘 이자 붙여 돌려드리죠.
 
 029. CAIO: Tomás. Eu vi a notícia. Eu juro que não fui eu, cara. Eu nem tinha o documento, você sabe disso melhor que ninguém.
-     카이우: 토마스. 뉴스 봤어. 맹세하는데 나 아니야. 나 그 문서 갖고 있지도 않았잖아. 너가 누구보다 잘 알잖아.
+     카이우: 토마스. 뉴스 봤어. 맹세하는데 나 아니야. 나 그 문서 갖고 있지도 않았잖아. 네가 누구보다 잘 알잖아.
 
 030. TOMÁS: Eu sei, Caio.
      토마스: 알아, 카이우.
 
 031. CAIO: Mas tem uma coisa que eu acho que você precisa saber. O Consultor nunca me pediu esse texto. Nenhuma vez.
-     카이우: 근데 너가 알아야 할 것 같은 게 하나 있어. 컨설턴트는 그 글을 나한테 달라고 한 적이 없어. 한 번도.
+     카이우: 근데 네가 알아야 할 것 같은 게 하나 있어. 컨설턴트는 그 글을 나한테 달라고 한 적이 없어. 한 번도.
 
 032. TOMÁS: Nunca?
      토마스: 한 번도?
@@ -217,7 +217,7 @@
      토마스: 그래서?
 
 065. MARINA: O domínio foi registrado por um revendedor paulista de hospedagem. E não é qualquer um: é o mesmo que hospedou o vídeo falso de Pacaraima.
-     마리나: 도메인이 상파울루 호스팅 재판매 업체로 등록됐어. 그것도 아무 데나가 아니라, 파카라이마 가짜 영상을 올렸던 바로 그 업체야.
+     마리나: 도메인이 상파울루 호스팅 재판매 업체를 통해 등록됐어. 그것도 아무 데나가 아니라, 파카라이마 가짜 영상을 올렸던 바로 그 업체야.
 
 066. TOMÁS: Espera. Como você sabe do vídeo de Pacaraima? Isso nunca saiu em jornal nenhum.
      토마스: 잠깐. 파카라이마 영상은 어떻게 알아? 그건 어느 신문에도 안 나왔는데.
@@ -291,8 +291,8 @@
 089. MARINA: Você disse isso pra analista também, aposto. Com essa mesma cara de quem está confessando um crime e espera ser absolvido no mesmo minuto.
      마리나: 그 분석관한테도 그 말 했겠지, 분명히. 죄를 고백하면서 그 자리에서 바로 용서받길 바라는 바로 그 얼굴로.
 
-090. TOMÁS: Disse um elogio parecido. Mas pra ela foi sobre planilha, não sobre padaria.
-     토마스: 비슷한 칭찬을 했지. 근데 그 사람한텐 빵집이 아니라 스프레드시트 얘기였어.
+090. TOMÁS: Usei a mesma frase. Mas pra ela foi elogio, e sobre planilha, não sobre padaria.
+     토마스: 같은 말을 했지. 근데 그 사람한텐 칭찬이었고, 빵집이 아니라 스프레드시트 얘기였어.
 
 091. MARINA: Aceito. Pela metade. A outra metade você paga em jantar, num restaurante de verdade, não naquele lugar de pastel. E com a Bia junto.
      마리나: 받아 줄게. 반만. 나머지 반은 저녁으로 갚아. 그 파스텔 가게 말고 제대로 된 식당에서. 비아도 같이.
@@ -348,7 +348,7 @@
      루이자: 실례지만 사무총장님, 사진 찍히려고 사본이 방 밖에 나갈 필요는 없어요. 30초쯤이랑 빈 책상 하나면 돼요.
 
 108. HELENA: Você está me acusando, Luíza?
-     엘레나: 날 고발하는 거예요, 루이자?
+     엘레나: 지금 날 범인으로 모는 거예요, 루이자?
 
 109. LUÍZA: Estou descrevendo uma possibilidade, só isso. Foi a senhora que me ensinou a fazer isso: listar todas as hipóteses antes de descartar qualquer uma.
      루이자: 가능성을 설명하는 것뿐이에요. 그렇게 하라고 가르쳐 주신 게 사무총장님이에요. 어느 하나를 버리기 전에 모든 가설을 나열하라고요.
@@ -424,8 +424,8 @@
 132. TOMÁS: Obrigado, delegada.
      토마스: 고마워요, 경정님.
 
-133. PRATES: E a Secretária-Geral mandou a lista de visitantes da sala dela, como prometeu, sem eu precisar pedir duas vezes. Trinta e quatro nomes na semana. Eu já cruzei com a agenda oficial do ministério.
-     프라치스: 그리고 사무총장님이 약속대로, 두 번 부탁할 필요도 없이 집무실 방문자 명단을 보냈어요. 지난주에 서른네 명. 벌써 외교부 공식 일정과 대조해 봤어요.
+133. PRATES: E a Secretária-Geral mandou a lista de visitantes da sala dela, como prometeu, sem eu precisar pedir duas vezes. Cento e trinta e quatro nomes na semana. Eu já cruzei com a agenda oficial do ministério.
+     프라치스: 그리고 사무총장님이 약속대로, 두 번 부탁할 필요도 없이 집무실 방문자 명단을 보냈어요. 지난주에 134명. 벌써 외교부 공식 일정과 대조해 봤어요.
 
 134. TOMÁS: Algum conhecido?
      토마스: 아는 이름 있어요?
@@ -451,11 +451,11 @@
 141. TOMÁS: Ainda não sei. Ou ainda não quero saber. Às vezes, Luíza, a resposta está na nossa frente há meses e a gente finge que não vê.
      토마스: 아직 몰라요. 아니면 아직 알고 싶지 않거나. 루이자, 가끔은 답이 몇 달째 눈앞에 있는데 못 본 척하기도 하잖아요.
 
-142. DITO: Doutor. O celular de mesa. É a Bia. Ela tá chorando.
+142. DITO: Doutor. O telefone da mesa. É a Bia. Ela tá chorando.
      디투: 박사님. 책상 전화요. 비아예요. 울고 있어요.
 
 143. TOMÁS: Bia? Filha, o que foi?
-     토마스: 비아? 딸, 무슨 일이야?
+     토마스: 비아? 우리 딸, 무슨 일이야?
 
 144. BIA: Pai... alguém me mandou uma mensagem. Numa rede social. De uma conta sem foto, sem nome, que eu nunca vi.
      비아: 아빠... 누가 메시지를 보냈어. SNS로. 사진도 이름도 없는, 처음 보는 계정에서.
@@ -464,7 +464,7 @@
      토마스: 무슨 메시지?
 
 146. BIA: Uma foto. Do seu escritório. O do subsolo. Com a mesa, o arquivo e a lata de biscoito.
-     비아: 사진 한 장. 아빠 사무실. 지하에 있는 거. 책상이랑 문서고랑 비스킷 통이 나온.
+     비아: 사진 한 장. 아빠 사무실. 지하에 있는 거. 책상이랑 서류함이랑 비스킷 통이 나온.
 
 147. TOMÁS: Só a foto?
      토마스: 사진만?

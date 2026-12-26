@@ -7,8 +7,8 @@
 > - 배경: 2027년 9월 20일(월)~23일(목). 108블록 선술집, 장관실(화상), 상파울루주 이페로 아라마르 해군 센터 정문, 아르헨티나 필카니예우(화상)
 > - 등장인물: Tomás, Luíza, Dito, Bermúdez, Almirante Cardoso, Vera, Lucía Ferrer(ABACC 아르헨티나 사찰관, 신규), Diputado Martín Ocampo(아르헨티나 강경파 하원의원, TV, 신규), Marina(전화), Seu Lourenço(108블록 선술집 주인), Dufresne(프랑스 측)
 > - 반영 현안: N15(양국 대통령 간 갈등 지속), 핵잠수함 연료 검증(4부 4화 후속). 해군 원자로용 저농축(20% 미만) 원칙은 실제 계획을 반영
-> - 역사 사례: H8 1987년 사르네이의 필카니예우 방문, 1988년 알폰신의 아라마르 방문, 1991년 ABACC — 061~080
-> - 기법 장면: 거짓말(강경파 보고서) — 001~040 · 설득 — 081~130(깜짝 상호사찰)
+> - 역사 사례: H8 1987년 사르네이의 필카니예우 방문, 1988년 알폰신의 아라마르 방문, 1991년 ABACC — 064~076
+> - 기법 장면: 거짓말(강경파 보고서) — 001~040 · 설득 — 101~130(깜짝 상호사찰)
 > - 난이도: C1 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 17단어 이상, 1턴 50단어 이내, 30단어 이상 장문 10턴 이상). 문서·방송 낭독도 같은 상한. 베르무데스·페헤르는 스페인어 감탄사(che, mirá, dale, boludo 제외)만 섞는다.
 > - 복선 설치: 보고서 부록의 "기술 자료 제공: 아틀란치다"(→4부 8화) · 레오나르두 사의 몬테비데오 체류(→4부 10화)
@@ -74,7 +74,7 @@
 018. DITO: De novo esse homem. Parece novela das oito, sabe? Muda o capítulo, muda a cidade, mas o vilão é sempre o mesmo.
      디투: 또 그 사람이네요. 꼭 8시 연속극 같아요, 그렇죠? 회차가 바뀌고 도시가 바뀌어도 악당은 늘 같은 사람이에요.
 
-019. BERMÚDEZ: Ele nunca saiu, seu Dito. Só muda de assunto. Um mês é o comércio, no outro é a fronteira, agora é o urânio.
+019. BERMÚDEZ: Ele nunca saiu, seu Dito. Só muda de assunto. Num mês é o comércio, no outro é a fronteira, agora é o urânio.
      베르무데스: 그 사람은 사라진 적이 없어요, 디투 씨. 주제만 바꿀 뿐이죠. 한 달은 무역, 다음 달은 국경, 이번엔 우라늄.
 
 020. TOMÁS: E os números do relatório? De onde vieram?
@@ -122,7 +122,7 @@
      베라: 어떻게 보여 줘요? 해군 프로그램은 기밀이에요. 제독들이 그 기밀을 얼마나 지키려 드는지 당신도 잘 알잖아요.
 
 034. TOMÁS: O reator é sigiloso, chanceler. O urânio, não. São coisas diferentes, embora pareçam a mesma. E a ABACC já tem acesso ao material, então não estamos abrindo nada que já não esteja aberto.
-     토마스: 원자로는 기밀이죠, 장관님. 우라늄은 아니에요. 같은 것처럼 보여도 서로 다른 거예요. 그리고 ABACC는 이미 그 물질에 접근권이 있으니, 우린 이미 열려 있지 않은 걸 여는 게 아니에요.
+     토마스: 원자로는 기밀이죠, 장관님. 우라늄은 아니에요. 같은 것처럼 보여도 서로 다른 거예요. 그리고 ABACC는 이미 그 물질에 접근권이 있으니, 우리가 새로 여는 건 하나도 없어요. 이미 열려 있는 거니까요.
 
 035. BERMÚDEZ: Acesso programado. Com aviso prévio, data marcada, tudo combinado.
      베르무데스: 일정 잡힌 접근이지. 사전 통보에, 날짜 정하고, 다 맞춰 놓고.
@@ -133,14 +133,14 @@
 037. BERMÚDEZ: Sem aviso? Che, a Marinha nunca vai aceitar. Eu conheço militar, e militar odeia surpresa mais do que odeia argentino.
      베르무데스: 통보 없이? 야, 해군은 절대 안 받아들일걸. 내가 군인을 알아. 군인은 아르헨티나 사람보다 기습을 더 싫어해.
 
-038. ALMIRANTE: A Marinha está ouvindo, senhor Bermúdez. O Rangel me ligou antes de você chegar e, confesso, eu também achei que ia recusar.
+038. ALMIRANTE: A Marinha está ouvindo, senhor Bermúdez. O Rangel me ligou antes de o senhor chegar e, confesso, eu também achei que ia recusar.
      제독: 해군이 듣고 있소, 베르무데스 씨. 당신이 오기 전에 랑제우가 전화했지. 고백하자면 나도 거절할 줄 알았소.
 
 039. BERMÚDEZ: Almirante.
      베르무데스: 제독님.
 
 040. ALMIRANTE: A Marinha aceita. Com uma condição.
-     제독: 해군은 받아들이오. 조건 하나와 함께.
+     제독: 해군은 받아들이오. 단, 조건이 하나 있소.
 
 041. TOMÁS: A mesma que eu ia propor.
      토마스: 제가 제안하려던 거랑 같겠네요.
@@ -216,8 +216,8 @@
 064. LUÍZA: O senhor Bermúdez falou do professor dele. Ele estava em Pilcaniyeu em oitenta e sete, quando tudo isso começou?
      루이자: 베르무데스 씨가 스승 얘기를 했죠. 그분이 87년에, 이 모든 게 시작될 때 필카니예우에 있었어요?
 
-065. BERMÚDEZ: Estava. Era jovem, quase um menino ainda. E ele viu o Sarney entrar, com os próprios olhos.
-     베르무데스: 있었지. 젊었어, 거의 애송이였대. 그리고 사르네이가 들어오는 걸 자기 눈으로 봤대.
+065. BERMÚDEZ: Estava. Tinha acabado de assumir o laboratório, ainda novo no cargo. E ele viu o Sarney entrar, com os próprios olhos.
+     베르무데스: 있었지. 막 연구실을 맡아서 아직 자리가 낯설 때였대. 그리고 사르네이가 들어오는 걸 자기 눈으로 봤대.
 
 066. DITO: O Sarney foi a Pilcaniyeu? Pois eu nunca ouvi falar disso, e olha que eu acompanhava política naquela época.
      디투: 사르네이가 필카니예우에 갔어요? 난 그런 얘기 처음 듣네요. 그때 정치 뉴스 꼬박꼬박 챙겨 보던 사람인데도.
@@ -289,7 +289,7 @@
      루이자: 루카스예요.
 
 089. TOMÁS: No mesmo prédio do Sá.
-     토마스: 사랑 같은 건물에.
+     토마스: 사와 같은 건물에.
 
 090. MARINA: Dois andares abaixo.
      마리나: 두 층 아래에.
@@ -395,7 +395,7 @@
 123. VERA: As fotos. Inspetores argentinos em Aramar, brasileiros em Pilcaniyeu, no mesmo horário. Estão em todos os jornais de Buenos Aires, nas capas, nos sites, nos telejornais da manhã.
      베라: 사진들 때문에요. 아라마르의 아르헨티나 사찰관, 필카니예우의 브라질 사찰관, 같은 시각에. 부에노스아이레스 모든 신문에 났어요. 1면에, 인터넷에, 아침 뉴스에.
 
-124. VERA: E com uma manchete que eu mesma não teria escrito melhor: "Brasil e Argentina abrem as portas uns aos outros. De novo."
+124. VERA: E com uma manchete que eu mesma não teria escrito melhor: "Brasil e Argentina abrem as portas um ao outro. De novo."
      베라: 헤드라인은 내가 써도 이보다 잘 못 썼을 거예요. 「브라질과 아르헨티나, 서로에게 문을 열다. 다시 한번.」
 
 125. TOMÁS: E o Ferro?
@@ -430,7 +430,7 @@
 134. TOMÁS: Sem "questões técnicas"?
      토마스: "기술적 문제" 없이요?
 
-135. DUFRESNE: As questões técnicas, monsieur, foram resolvidas por um argentino de setenta e oito anos que abriu um portão na Patagônia. A engenharia francesa agradece, e confesso que um pouco envergonhada.
+135. DUFRESNE: As questões técnicas, monsieur, foram resolvidas por um argentino de setenta e oito anos que abriu um portão na Patagônia. A engenharia francesa agradece, e, confesso, um pouco envergonhada.
      뒤프렌: 기술적 문제는요, 무슈, 파타고니아에서 문을 연 일흔여덟 살 아르헨티나 사람이 풀었죠. 프랑스 공학이 감사드려요. 솔직히 좀 민망해하면서요.
 
 136. BERMÚDEZ: Tomás. Antes de eu voltar pra Buenos Aires. Eu tenho uma coisa pra te mostrar, sobre o relatório, e acho que você não vai gostar.

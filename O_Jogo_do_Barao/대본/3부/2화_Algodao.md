@@ -7,8 +7,8 @@
 > - 배경: 2027년 3월 29일(월)~31일(수). 상원 본회의 중계, 이타마라치 사무총장실, NAS 창고, 마리나 집 앞, 신문사 근처 카페
 > - 등장인물: Tomás, Luíza, Dito, Helena, Teles, Vera, Lacerda(상원 연설), Prates(전화), Marina, Hollis(전화), Bia
 > - 반영 현안: N6(25%·12.5% 관세, WTO 협의). 2025년 제정된 브라질 경제상호주의법(지식재산권 의무 정지를 포함한 대응 조치 허용, 실제)
-> - 역사 사례: H11 WTO 면화 분쟁 — 2002년 제소, 2009년 교차보복 승인, 2010년 미국의 면화협회 보상금 합의 — 041~070
-> - 기법 장면: 공갈(합법적 교차보복 위협) — 081~100 · 유출(의도적) — 101~120 · 배신(마리나와의 신뢰) — 131~150
+> - 역사 사례: H11 WTO 면화 분쟁 — 2002년 제소, 2009년 교차보복 승인, 2010년 미국의 면화협회 보상금 합의 — 021~060
+> - 기법 장면: 유출(의도적) — 061~100 · 공갈(합법적 교차보복 위협) — 101~130 · 배신(마리나와의 신뢰) — 131~150
 > - 난이도: B2+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 16단어 이상, 1턴 45단어 이내, 30단어 이상 장문 9턴 이상). 문서·방송 낭독도 같은 상한.
 > - 복선 설치: 엘레나의 2009년 제네바(→4부 9화) · 마리나의 "난 도구가 아니야"(→3부 8화 "이번엔 내 출처가 아니야") · 라세르다 수사 보류(→3부 3화)
@@ -56,7 +56,7 @@
      토마스: 뭐가 더요?
 
 013. PRATES: Um número que bata com o dele. Ou uma conversa em que o nome apareça. Senador tem foro privilegiado, e o Supremo não autoriza nada com base num apelido salvo num celular.
-     프라치스: 그 사람 번호와 일치하는 번호. 아니면 이름이 나오는 대화. 상원의원은 특권 재판 대상이라, 대법원은 휴대폰에 저장된 별명 하나 갖고는 아무것도 허가 안 해요.
+     프라치스: 그 사람 번호와 일치하는 번호. 아니면 이름이 나오는 대화. 상원의원은 대법원에서만 재판받는 특권이 있는데, 대법원은 휴대폰에 저장된 별명 하나 갖고는 아무것도 허가 안 해요.
 
 014. TOMÁS: E os outros dois celulares?
      토마스: 나머지 두 대는요?
@@ -82,7 +82,7 @@
 ### 장면1 (021~060) — 엘레나의 제네바
 
 021. HELENA: Eu estava lá, em Genebra. Era conselheira da missão na OMC. Faz tanto tempo que às vezes parece que foi outra pessoa, mais nova e bem mais otimista.
-     엘레나: 내가 거기 있었어요, 제네바에. WTO 대표부 참사관이었죠. 너무 오래전이라 가끔은 다른 사람 일 같아요. 더 젊고 훨씬 낙관적이던 사람.
+     엘레나: 나 거기 있었어요, 제네바에. WTO 대표부 참사관이었죠. 너무 오래전이라 가끔은 다른 사람 일 같아요. 더 젊고 훨씬 낙관적이던 사람.
 
 022. LUÍZA: A senhora negociou o caso do algodão?
      루이자: 사무총장님이 면화 사건을 협상하셨어요?
@@ -94,7 +94,7 @@
      텔리스: 브라질은 2002년에 WTO에서 미국을 제소했죠. 워싱턴이 미국 면화에 주던 보조금 때문에.
 
 025. HELENA: Subsídios que baixavam o preço mundial, porque o americano podia vender barato e continuar ganhando. Enquanto isso, os produtores brasileiros perdiam dinheiro em cada fardo que vendiam, por melhor que fosse o algodão deles.
-     엘레나: 그 보조금이 국제 가격을 끌어내렸어요. 미국 농가는 싸게 팔아도 계속 돈을 벌 수 있었으니까요. 그동안 브라질 생산자들은 목화가 아무리 좋아도 꾸러미 하나 팔 때마다 손해를 봤고요.
+     엘레나: 그 보조금이 국제 가격을 끌어내렸어요. 미국 농가는 싸게 팔아도 계속 돈을 벌 수 있었으니까요. 그동안 브라질 생산자들은 면화가 아무리 좋아도 한 포대 팔 때마다 손해를 봤고요.
 
 026. HELENA: Ganhamos. Uma vez. Eles recorreram. Ganhamos de novo. E eles, simplesmente, não cumpriram. Ganhar na OMC e não levar nada, isso também acontece.
      엘레나: 이겼어요. 한 번. 그쪽이 항소했죠. 또 이겼어요. 그리고 그쪽은, 그냥, 이행하지 않았어요. WTO에서 이기고도 아무것도 못 얻는 일, 그것도 있는 일이에요.
@@ -163,10 +163,10 @@
      루이자: 첫 관세 폭탄 뒤에 의회가 통과시킨 그거요?
 
 048. TELES: Essa. E ela permite, entre outras coisas, suspender obrigações de propriedade intelectual em resposta a medidas unilaterais de outro país contra o Brasil.
-     텔리스: 그거요. 그 법은 무엇보다, 다른 나라가 브라질에 일방적 조치를 취하면 그 대응으로 지식재산권 의무를 정지할 수 있게 해요.
+     텔리스: 그거요. 그 법은 여러 조치 가운데 하나로, 다른 나라가 브라질에 일방적 조치를 취하면 그 대응으로 지식재산권 의무를 정지하는 것도 허용해요.
 
 049. TOMÁS: Então a arma do algodão já existe, e está guardada na gaveta desde dois mil e vinte e cinco. Só nunca foi usada, nem pra assustar.
-     토마스: 그럼 면화 때 무기가 이미 있고, 2025년부터 서랍 속에 들어 있는 거네요. 겁주는 데조차 써 본 적이 없을 뿐.
+     토마스: 그럼 면화 때의 그 무기가 이미 있고, 2025년부터 서랍 속에 들어 있는 거네요. 겁주는 데조차 써 본 적이 없을 뿐.
 
 050. HELENA: Falta um decreto. Um decreto regulamentando quais patentes, quais direitos, por quanto tempo. Sem isso, a lei é só uma ameaça bonita, e Washington sabe ler lei tão bem quanto a gente.
      엘레나: 시행령 하나가 빠졌어요. 어떤 특허, 어떤 권리를, 얼마 동안 정지할지 정하는 시행령. 그게 없으면 그 법은 그냥 멋진 위협일 뿐이에요. 그리고 워싱턴도 우리만큼 법을 읽을 줄 알죠.
@@ -463,7 +463,7 @@
      비아: 아빠가 뭐 잘못했어?
 
 146. TOMÁS: O pai fez uma coisa certa do jeito errado, filha.
-     토마스: 아빠가 옳은 일을 잘못된 방식으로 했어, 딸.
+     토마스: 아빠가 옳은 일을 잘못된 방식으로 했어, 우리 딸.
 
 147. MARINA: Fonte é fonte, Tomás. Isso eu sempre respeitei, a vida inteira, mesmo quando custou caro. Mas eu não sou ferramenta.
      마리나: 출처는 출처야, 토마스. 그건 평생 존중했어, 대가가 컸을 때도. 하지만 난 도구가 아니야.

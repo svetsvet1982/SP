@@ -7,8 +7,8 @@
 > - 배경: 2027년 8월 30일(월)~9월 2일(목). 리우 국립역사박물관 안뜰, 국방부 전략실(화상), 대통령실 소회의실, 아순시온 로사의 사무실(화상), 밤의 선술집
 > - 등장인물: Tomás, Luíza, Dito, Brandão(국방부 전략실장으로 이동), Dra. Celina Abreu(국립역사박물관장, 신규), Vera, Teles, Fonseca, Rosa(화상), Deputado Ronaldo Pires(라세르다 계열 하원의원, TV, 신규)
 > - 반영 현안: N16(부속서 C 타결 직전)
-> - 역사 사례: H6 엘 크리스티아누 대포 — 파라과이 교회 종을 녹여 만든 대포, 1868년 우마이타 함락 때 노획, 리우 국립역사박물관 소장 · 우루과이의 전리품 반환(1885), 아르헨티나의 반환(1954), 1943년 바르가스의 전쟁 채무 탕감 — 021~060
-> - 기법 장면: 설득 — 041~100(군과 박물관) · 유출 — 131~150
+> - 역사 사례: H6 엘 크리스티아누 대포 — 파라과이 교회 종을 녹여 만든 대포, 1868년 우마이타 함락 때 노획, 리우 국립역사박물관 소장 · 우루과이의 전리품 반환(1885), 아르헨티나의 반환(1954), 1943년 바르가스의 전쟁 채무 탕감 — 004~020
+> - 기법 장면: 설득 — 021~100(군과 박물관) · 유출 — 131~150
 > - 난이도: C1 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 17단어 이상, 1턴 50단어 이내, 30단어 이상 장문 10턴 이상). 문서·방송 낭독도 같은 상한.
 > - 복선 설치: 여덟 명의 원(엘레나 제외)에서 샌 정보(→4부 10화 최종 판별) · 브랑당의 "이번엔 내가 당신을 믿었소"(→4부 11화)
@@ -124,7 +124,7 @@
 034. TOMÁS: O senhor lembra do Acre? O Barão pagou pela terra em vez de brigar por ela, e os militares da época acharam aquilo humilhante, uma fraqueza, um país comprando o que podia tomar.
      토마스: 아크리 기억하세요? 남작은 싸우는 대신 땅값을 치렀죠. 당시 군인들은 그걸 굴욕이라고, 약함이라고 여겼어요. 빼앗을 수 있는 걸 돈 주고 사는 나라라고.
 
-035. BRANDÃO: E cento e vinte anos depois ninguém discute o Acre, eu sei, eu sei. Você já usou essa comigo, Rangel, e não foi faz tanto tempo assim. Mas tudo bem, continue, pelo visto você não vai parar.
+035. BRANDÃO: E cento e vinte anos depois ninguém discute o Acre, eu sei, eu sei. Você já usou essa comigo, Rangel, e não faz tanto tempo assim. Mas tudo bem, continue, pelo visto você não vai parar.
      브랑당: 그리고 120년 뒤 아무도 아크리를 문제 삼지 않는다, 알아요, 안다고. 그 얘긴 전에 나한테 써먹었잖소, 랑제우. 그것도 얼마 전에. 하지만 좋소, 계속하시오. 보아하니 멈출 생각도 없는 것 같으니.
 
 036. TOMÁS: Usei porque funcionou. O senhor confiou em mim naquele dia.
@@ -155,7 +155,7 @@
      셀리나: 명판도 달고요, 장군님. 「브라질 국민이 파라과이 국민에게 대여함」. 포르투갈어, 스페인어, 과라니어로. 그 전쟁의 세 언어로. 그럼 브라질이 대포의 출처를 잊었다고 아무도 말 못 하죠.
 
 045. TOMÁS: E, antes de ir, uma exposição conjunta, aqui no Rio, durante seis meses. Com curadoria dos dois países, sentados na mesma mesa, discutindo cada legenda. Uma coisa é devolver um objeto, outra é contar a história juntos.
-     토마스: 그리고 가기 전에 여기 리우에서 6개월간 공동 전시회를 여는 거예요. 두 나라가 공동 기획하고, 한 테이블에 앉아서 설명문 하나하나를 논의하면서. 물건을 돌려주는 것과 이야기를 함께 하는 건 다른 일이니까요.
+     토마스: 그리고 가기 전에 여기 리우에서 6개월간 공동 전시회를 여는 거예요. 두 나라가 공동 기획하고, 한 테이블에 앉아서 설명문 하나하나를 논의하면서. 물건을 돌려주는 것과 이야기를 함께 들려주는 건 다른 일이니까요.
 
 046. CELINA: Contando a guerra pelos dois lados. Isso nunca foi feito, nem aqui nem lá. E é justamente o que falta, general, depois de cento e sessenta anos.
      셀리나: 전쟁을 양쪽 시각으로 이야기하는 거죠. 여기서도 거기서도 한 번도 안 해 본 일이에요. 그게 바로 빠져 있는 거예요, 장군님. 160년이 지나도록.
@@ -194,7 +194,7 @@
      토마스: 감사합니다, 장군님.
 
 058. BRANDÃO: Não agradeça. Se der errado, eu vou dizer a todo mundo que a ideia foi de um diplomata afastado, falando do pátio de um museu. E vou dormir tranquilo, porque estarei dizendo a verdade.
-     브랑당: 고마워하지 마시오. 잘못되면 박물관 안뜰에서 전화한 정지된 외교관 아이디어였다고 다들한테 말할 거요. 그리고 편히 잘 거요. 사실을 말하는 거니까.
+     브랑당: 고마워하지 마시오. 잘못되면 박물관 안뜰에서 전화한 정지된 외교관 아이디어였다고 모두에게 말할 거요. 그리고 편히 잘 거요. 사실을 말하는 거니까.
 
 059. TOMÁS: É a verdade.
      토마스: 사실이니까요.
@@ -211,7 +211,7 @@
      토마스: 대여요, 장관님. 99년간. 그리고 어떤 마이크도 엿들을 수 없는 걸로 부속서 C를 마무리하는 거죠. 그건 서류에 있는 게 아니라 기억에 있으니까요.
 
 063. FONSECA: Os paraguaios concordaram em princípio com o mercado livre, chanceler. O texto está quase pronto. Mas falta a confiança, e sem ela ninguém assina nada. Eles querem ver se o Brasil mudou de verdade.
-     폰세카: 파라과이는 자유시장 건에 원칙적으로 동의했소, 장관님. 문안은 거의 다 됐소. 하지만 신뢰가 부족하고, 신뢰 없인 아무도 서명하지 않지. 그쪽은 브라질이 정말 변했는지 보고 싶어 해요.
+     폰세카: 파라과이는 자유시장 건에 원칙적으로 동의했소, 장관님. 문안은 거의 다 됐소. 하지만 신뢰가 부족하고, 신뢰 없인 아무도 서명하지 않지. 그쪽은 브라질이 정말 변했는지 보고 싶어 하오.
 
 064. TOMÁS: A confiança não se negocia, embaixador. Se mostra.
      토마스: 신뢰는 협상하는 게 아니에요, 대사님. 보여 주는 거죠.

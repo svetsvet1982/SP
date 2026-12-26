@@ -21,7 +21,7 @@
 ### 도입 (001~020) — 영화제 폐막식
 
 001. LIU: Ministro Rangel, que bom que o senhor veio. Sinceramente, o encerramento do Ano da Cultura não seria o mesmo sem a presença do senhor. Eu fiz questão de guardar esta poltrona.
-     리우: 랑제우 외교관님, 와 주셔서 정말 기쁩니다. 솔직히 문화의 해 폐막식은 당신이 없었다면 같지 않았을 거예요. 이 좌석은 일부러 비워 뒀습니다.
+     리우: 랑제우 외교관님, 와 주셔서 정말 기쁩니다. 솔직히 문화의 해 폐막식은 외교관님이 안 계셨다면 같지 않았을 거예요. 이 좌석은 일부러 비워 뒀습니다.
 
 002. TOMÁS: Obrigado, conselheiro, mas o Ano da Cultura foi em 2026, se não me engano. A gente já está em maio de 2027, e a festa continua.
      토마스: 감사합니다, 참사관님. 그런데 제 기억이 맞다면 문화의 해는 2026년이었죠. 벌써 2027년 5월인데 잔치는 계속되고 있네요.
@@ -66,7 +66,7 @@
      토마스: 수출업체는 셋인데 배는 31척이라.
 
 016. LUÍZA: Exato. E eu cruzei as datas: são todos os navios que saíram do Brasil na mesma semana do leilão de Serra Azul. Nenhum a mais, nenhum a menos. A chance de isso ser coincidência é praticamente zero.
-     루이자: 맞아요. 날짜를 대조해 봤는데, 세하 아주우 입찰 주에 브라질을 떠난 배 전부예요. 한 척도 더 많지도 적지도 않아요. 우연일 확률은 사실상 0이에요.
+     루이자: 맞아요. 날짜를 대조해 봤는데, 세하 아주우 입찰 주에 브라질을 떠난 배 전부예요. 더도 덜도 아니고 딱 그 배들이에요. 우연일 확률은 사실상 0이에요.
 
 017. DITO: Era esse o final do filme.
      디투: 그게 영화 결말이었네요.
@@ -97,7 +97,7 @@
 025. PATRÍCIA: Olha, a China está usando um motivo técnico pra justificar uma decisão política. É diferente de mentir, sabe? Quer dizer, um pouco diferente.
      파트리시아: 그러니까, 중국은 정치적 결정을 정당화하려고 기술적 이유를 쓰는 거예요. 거짓말과는 좀 다르죠. 아니, 조금은 다르다고 해야겠네요.
 
-026. LUÍZA: E a decisão política tem nome: Serra Azul. Os americanos ficaram com quarenta por cento do consórcio, e eles, que se achavam favoritos, ficaram com vinte.
+026. LUÍZA: E a decisão política tem nome: Serra Azul. Os americanos ficaram com quarenta por cento do consórcio, e os chineses, que se achavam favoritos, ficaram com vinte.
      루이자: 그리고 그 정치적 결정엔 이름이 있죠. 세하 아주우요. 미국은 컨소시엄 40퍼센트를 가져갔고, 자기들이 유력하다고 생각한 중국은 20퍼센트였으니까요.
 
 027. TELES: E o Japão levou a tecnologia. Ou seja, a China ficou em terceiro lugar justamente na própria especialidade, que é terra rara. Isso dói.
@@ -157,7 +157,7 @@
 045. VERA: E se eles acharem alguma coisa? De verdade?
      베라: 그쪽이 진짜로 뭘 찾아내면요?
 
-046. PATRÍCIA: Não vão achar. Eu conheço esse sistema há muitos anos, chanceler, e ponho a minha carreira nisso.
+046. PATRÍCIA: Não vão achar. Eu conheço esse sistema há muitos anos, chanceler, e aposto a minha carreira nisso.
      파트리시아: 못 찾아요. 전 이 시스템을 오래 알아 왔어요, 장관님. 제 경력을 걸죠.
 
 047. TELES: E os trinta e um navios?
@@ -216,7 +216,7 @@
 064. TOMÁS: Trinta e um navios parados. Um final forte.
      토마스: 배 31척 정지. 강렬한 결말이었죠.
 
-065. LIU: O senhor me dá poder demais, ministro. A alfândega é independente, toma as próprias decisões. Eu sou só um conselheiro comercial que gosta de cinema.
+065. LIU: O senhor me atribui poder demais, ministro. A alfândega é independente, toma as próprias decisões. Eu sou só um conselheiro comercial que gosta de cinema.
      리우: 저를 너무 대단하게 보시는군요, 외교관님. 해관은 독립적이고 스스로 결정합니다. 전 그냥 영화 좋아하는 상무 참사관일 뿐이에요.
 
 066. TOMÁS: E eu sou só um diplomata de segunda classe. Então vamos conversar como dois funcionários sem poder nenhum, que é sempre a conversa mais honesta.
@@ -252,7 +252,7 @@
 076. TOMÁS: Quem contou?
      토마스: 누가 전했죠?
 
-077. LIU: Uma fonte. Que nós pagamos bem.
+077. LIU: Uma fonte. A quem pagamos bem.
      리우: 어떤 출처요. 우리가 돈을 잘 주는.
 
 078. TOMÁS: Talvez seja hora de pagar um pouco menos e perguntar um pouco mais. Fonte bem paga costuma contar o que o cliente quer ouvir.
@@ -288,7 +288,7 @@
 088. TOMÁS: Eu sabia. O que mais?
      토마스: 그럴 줄 알았습니다. 뭐가 더 필요하죠?
 
-089. LIU: Os americanos estão montando um clube, de minerais críticos. Chamam de parceria de segurança mineral, um nome bonito. E eles querem o Brasil dentro, porque sem o Brasil o clube fica pequeno.
+089. LIU: Os americanos estão montando um clube de minerais críticos. Chamam de parceria de segurança mineral, um nome bonito. E eles querem o Brasil dentro, porque sem o Brasil o clube fica pequeno.
      리우: 미국이 클럽을 하나 만들고 있어요. 핵심 광물 클럽이요. 광물 안보 파트너십이라고, 이름은 그럴듯하죠. 그리고 브라질을 안에 넣고 싶어 해요. 브라질 없이는 클럽이 작으니까요.
 
 090. TOMÁS: Querem.
@@ -396,7 +396,7 @@
      리우: 해관이 내일 아침 발표할 겁니다. 문구는 이렇습니다. "공동 확인 결과 화물이 기준을 충족. 하역 허가."
 
 124. TOMÁS: E a chanceler fala ao meio-dia, como combinado. Nem um minuto antes.
-     토마스: 그리고 장관님은 약속대로 정오에 말씀하시죠. 1분도 먼저가 아니라.
+     토마스: 그리고 장관님은 약속대로 정오에 말씀하시죠. 1분도 앞당기지 않고요.
 
 125. VERA: "O Brasil não integra clubes ou blocos excludentes. Mantém relações com todos, com base em regras."
      베라: "브라질은 배타적 클럽이나 블록에 가입하지 않는다. 규칙에 기초해 모두와 관계를 유지한다."
@@ -414,7 +414,7 @@
      토마스: 당연히 하겠죠. 하지만 그쪽 은행은 이미 돈을 넣고 세하 아주우 안에 들어와 있어요. 그러니 광산 안에서 불평할 거고, 안에서 불평하는 사람은 문을 박차고 나가지 않아요.
 
 130. LIU: O senhor é um homem difícil de punir, ministro.
-     리우: 당신은 벌주기 힘든 사람이군요, 외교관님.
+     리우: 외교관님은 벌주기 힘든 분이시군요.
 
 ### 마무리 (131~150) — 차를 남긴 참사관
 
@@ -455,7 +455,7 @@
      루이자: 해관이 배를 멈출 때 쓴 그 보고서네요.
 
 143. LIU: A alfândega usou o relatório como pretexto. Isso eu não vou negar, ministro, seria um insulto à sua inteligência. E agora, depois de Sorriso, sabemos que era falso.
-     리우: 해관은 그 보고서를 명분으로 썼어요. 그건 부정하지 않겠습니다, 외교관님. 당신 지성에 대한 모욕일 테니까요. 그리고 소히주 이후로 이제 그게 가짜였다는 걸 압니다.
+     리우: 해관은 그 보고서를 명분으로 썼어요. 그건 부정하지 않겠습니다, 외교관님. 외교관님의 지성에 대한 모욕일 테니까요. 그리고 소히주 이후로 이제 그게 가짜였다는 걸 압니다.
 
 144. TOMÁS: Por que está me contando isso, conselheiro?
      토마스: 왜 이걸 말씀해 주시는 거죠, 참사관님?
@@ -466,14 +466,14 @@
 146. TOMÁS: E o que mais essa consultoria ofereceu?
      토마스: 그 컨설팅사가 또 뭘 제안했죠?
 
-147. LIU: As posições do Brasil para a cúpula do BRICS, em Nova Délhi. Especificamente, sobre o sistema de pagamentos, que é justamente o assunto mais sensível da reunião.
-     리우: 뉴델리 브릭스 정상회의에 대한 브라질 입장이요. 구체적으로는 결제 시스템에 관한 것인데, 그게 바로 회의에서 가장 민감한 주제죠.
+147. LIU: As posições do Brasil para a reunião ministerial do BRICS em Nova Délhi. Especificamente, sobre o sistema de pagamentos, que é justamente o assunto mais sensível da reunião.
+     리우: 뉴델리 브릭스 장관회의에 대한 브라질 입장이요. 구체적으로는 결제 시스템에 관한 것인데, 그게 바로 회의에서 가장 민감한 주제죠.
 
 148. TOMÁS: E a China comprou?
      토마스: 중국이 샀나요?
 
 149. LIU: Ainda não. Depois do que aconteceu com a soja, eu achei melhor perguntar primeiro ao senhor se valia a pena.
-     리우: 아직요. 대두 일이 있고 나니, 그만한 가치가 있는지 당신께 먼저 물어보는 게 낫겠다 싶었어요.
+     리우: 아직요. 대두 일이 있고 나니, 그만한 가치가 있는지 외교관님께 먼저 여쭤보는 게 낫겠다 싶었어요.
 
 150. TOMÁS: Não compre, conselheiro. Em Nova Délhi eu entrego de graça. E verdadeiro.
      토마스: 사지 마세요, 참사관님. 뉴델리에서 공짜로 드릴게요. 진짜로.

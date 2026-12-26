@@ -7,7 +7,7 @@
 > - 배경: 2027년 4월 12일(월)~14일(수). 워싱턴 주미 대사관, 미 무역대표부 회의실, 듀폰서클 근처 호텔 로비, 밤의 대사관 정원
 > - 등장인물: Tomás, Teles, Embaixador Castilho, Hollis, Cláudio Reis(사탕수수 생산자협회 회장, 신규), Luíza(전화), Caio(전화), Vera(전화), Lacerda(라디오 인터뷰)
 > - 반영 현안: N7(설탕 시장 접근 확대 ↔ 에탄올 관세 완화), N6(관세)
-> - 역사·제도 사례: 2017~2020년 브라질의 미국산 에탄올 무관세 할당(실제) — 061~072 · 브라질 사탕수수 비수확기(12~3월) — 073~080
+> - 역사·제도 사례: 브라질 사탕수수 비수확기(12~3월) — 061~069 · 2017~2020년 브라질의 미국산 에탄올 무관세 할당(실제) — 070~075
 > - 기법 장면: 거짓말(라세르다 쪽 '대두 양보' 허위 정보) — 001~020 · 설득 — 101~130 · 음모(역이용) — 131~150
 > - 난이도: B2+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 16단어 이상, 1턴 45단어 이내, 30단어 이상 장문 9턴 이상). 문서·방송 낭독도 같은 상한.
@@ -107,7 +107,7 @@
      텔리스: 브라질은 세계 최대 설탕 생산국이에요, 홀리스 씨. 그런데도 미국에 들어가는 할당량은 최소 수준이죠. 거의 상징적인.
 
 029. HOLLIS: A cota existe por causa dos produtores de beterraba e de cana da Flórida e da Louisiana. Eu não inventei a cota, senhor Teles, eu só administro.
-     홀리스: 그 할당은 플로리다와 루이지애나의 사탕무·사탕수수 생산자들 때문에 있는 거예요. 내가 만든 게 아니에요, 텔리스 씨. 난 관리할 뿐이죠.
+     홀리스: 그 할당은 사탕무 생산자들과 플로리다·루이지애나의 사탕수수 생산자들 때문에 있는 거예요. 내가 만든 게 아니에요, 텔리스 씨. 난 관리할 뿐이죠.
 
 030. TELES: E a tarifa brasileira sobre o etanol existe por causa dos produtores de cana de São Paulo. Eu também não inventei.
      텔리스: 그리고 브라질의 에탄올 관세는 상파울루 사탕수수 생산자들 때문에 있는 거고요. 저도 만든 사람이 아니에요.
@@ -170,7 +170,7 @@
      홀리스: 아직은. 당신이 쓰기 시작한 뒤로 그 단어가 싫어졌어요. 이젠 우리 팀 누가 "아직"이라고만 해도 신경이 곤두서요.
 
 050. TELES: Precisamos de uma pausa, senhora Hollis. Pra consultar Brasília antes de qualquer resposta, porque a palavra final não é nossa.
-     텔리스: 휴정이 필요해요, 홀리스 씨. 답하기 전에 브라질리아와 협의하려고요. 최종 결정은 우리 몫이 아니니까요.
+     텔리스: 정회가 필요해요, 홀리스 씨. 답하기 전에 브라질리아와 협의하려고요. 최종 결정은 우리 몫이 아니니까요.
 
 051. HOLLIS: Amanhã às dez. Com uma proposta, por favor. Não com mais uma consulta. Eu já tenho consultas suficientes pra encher uma gaveta.
      홀리스: 내일 10시요. 제안을 가져오세요, 부탁이에요. 협의를 또 가져오지 말고. 협의라면 서랍 하나를 채울 만큼 이미 있으니까.
@@ -246,7 +246,7 @@
 074. TELES: E o Iowa vende o que nunca conseguiu vender com tarifa. Sem tirar um emprego sequer em São Paulo.
      텔리스: 그리고 아이오와는 관세 때문에 못 팔던 걸 팔고요. 상파울루에서 일자리 하나 안 뺏고.
 
-075. TOMÁS: Isso é o que o usineiro paulista precisa ouvir. Pronto, aí está a resposta da pergunta da Hollis. Veio de Ribeirão Preto, em dezoito horas.
+075. TOMÁS: Isso é o que o usineiro paulista precisa ouvir. Pronto, aí está a resposta à pergunta da Hollis. Veio de Ribeirão Preto, em dezoito horas.
      토마스: 그게 상파울루 공장주가 들어야 할 말이네요. 됐어요, 홀리스 질문의 답이 여기 있네요. 히베이랑프레투에서 18시간 걸려 왔고요.
 
 076. REIS: E o senador do Mato Grosso? Ele está falando em soja na rádio desde cedo, doutor.
@@ -277,7 +277,7 @@
      토마스: 그 문장...
 
 085. LUÍZA: Está no memorando falso que a gente escreveu pro Caio. Palavra por palavra, até a vírgula.
-     루이자: 우리가 카이우한테 쓴 가짜 메모에 있는 거예요. 한 글자도, 쉼표 하나도 안 틀리고.
+     루이자: 우리가 카이우한테 써 준 가짜 메모에 있는 거예요. 한 글자도, 쉼표 하나도 안 틀리고.
 
 086. TELES: O memorando falso? O da posição dura?
      텔리스: 가짜 메모요? 강경 입장 그거요?
@@ -326,11 +326,11 @@
 
 ### 절정·반전 (101~130) — 아이오와가 들어야 할 문장
 
-101. HOLLIS: Dez horas, senhor Rangel. Eu cumpri a minha parte e dormi pouco. O senhor tem a resposta da minha pergunta?
+101. HOLLIS: Dez horas, senhor Rangel. Eu cumpri a minha parte e dormi pouco. O senhor tem a resposta à minha pergunta?
      홀리스: 10시예요, 랑제우 씨. 난 내 몫을 했고, 잠도 별로 못 잤어요. 내 질문에 대한 답 가져왔어요?
 
 102. TOMÁS: Tenho. E a senhora tem a da minha?
-     토마스: 가져왔죠. 그쪽은 제 질문의 답 있으세요?
+     토마스: 가져왔죠. 홀리스 씨는 제 질문의 답을 가져오셨어요?
 
 103. HOLLIS: Tenho. Os senadores do Iowa precisam ouvir uma frase, uma só: "O etanol americano entra no Brasil." Com número, de preferência um número grande e redondo.
      홀리스: 있어요. 아이오와 상원의원들은 한 문장을, 딱 한 문장을 들어야 해요. "미국 에탄올이 브라질에 들어간다." 숫자와 함께요. 될 수 있으면 크고 딱 떨어지는 숫자로.
@@ -354,7 +354,7 @@
      홀리스: 넉 달만요?
 
 110. REIS: Os quatro meses sem cana no Brasil, senhora. A entressafra. É justamente quando mais precisamos de etanol, e quando o preço do posto sobe e todo mundo reclama.
-     헤이스: 브라질에 사탕수수가 없는 넉 달이에요, 부인. 비수확기. 바로 우리가 에탄올이 제일 필요할 때고, 주유소 값이 올라서 다들 불평할 때죠.
+     헤이스: 브라질에 사탕수수가 없는 넉 달이에요, 협상관님. 비수확기. 바로 우리가 에탄올이 제일 필요할 때고, 주유소 값이 올라서 다들 불평할 때죠.
 
 111. HOLLIS: Então o etanol americano entra quando vocês precisam dele. Não quando ele atrapalha.
      홀리스: 그럼 미국 에탄올은 당신들이 필요할 때 들어가는 거군요. 방해될 때가 아니라.

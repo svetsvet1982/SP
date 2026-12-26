@@ -84,7 +84,7 @@
 
 ### 장면1 (021~060) — 건조한 협상관
 
-021. HOLLIS: Bom dia. Megan Hollis. Eu vou ser objetiva, porque o meu voo de volta é às oito e eu não pretendo perder.
+021. HOLLIS: Bom dia. Megan Hollis. Eu vou ser objetiva, porque o meu voo de volta é às oito e eu não pretendo perdê-lo.
      홀리스: 안녕하세요. 메건 홀리스입니다. 돌아가는 비행기가 8시고 놓칠 생각이 없으니 단도직입적으로 말하겠습니다.
 
 022. VERA: Seja bem-vinda, senhora Hollis. O Brasil também prefere objetividade, então estamos começando bem.
@@ -94,7 +94,7 @@
      홀리스: 좋습니다. 세 가지입니다. 첫째, Pix는 미국 카드 네트워크를 불공평하게 대합니다. 조사 보고서에 기록돼 있어요.
 
 024. HOLLIS: É um sistema público, gratuito, que concorre diretamente com empresas privadas. Quando o regulador também é o concorrente, isso distorce o mercado. É simples assim.
-     홀리스: 공공의, 무료 시스템이 민간 기업과 직접 경쟁합니다. 규제기관이 경쟁자이기도 하면 시장이 왜곡되죠. 그렇게 간단한 겁니다.
+     홀리스: 무료 공공 시스템이 민간 기업과 직접 경쟁합니다. 규제기관이 경쟁자이기도 하면 시장이 왜곡되죠. 그렇게 간단한 겁니다.
 
 025. TELES: Com todo respeito, o Pix é gratuito para pessoas físicas, senhora Hollis. As empresas pagam tarifa. Não é exatamente de graça, como andam dizendo em Washington.
      텔리스: 실례지만, Pix는 개인에게만 무료입니다, 홀리스 씨. 기업은 수수료를 내요. 워싱턴에서 말하는 것처럼 완전히 공짜는 아니죠.
@@ -105,14 +105,14 @@
 027. VERA: O Pix não está em negociação.
      베라: Pix는 협상 대상이 아닙니다.
 
-028. HOLLIS: Eu ouvi dizer isso na televisão, chanceler. Então eu vou anotar, para o meu relatório: o Brasil se recusa a discutir o ponto um.
-     홀리스: TV에서 그 말 들었습니다, 장관님. 그럼 보고서용으로 적어 두죠. 브라질은 첫째 사항 논의를 거부한다.
+028. HOLLIS: Eu ouvi a senhora dizer isso na televisão, chanceler. Então eu vou anotar, para o meu relatório: o Brasil se recusa a discutir o ponto um.
+     홀리스: TV에서 그렇게 말씀하시는 걸 들었습니다, 장관님. 그럼 보고서용으로 적어 두죠. 브라질은 첫째 사항 논의를 거부한다.
 
 029. TOMÁS: Com licença. O Brasil não se recusa a discutir, senhora Hollis. A gente discute o que a senhora quiser. Só não aceita mudar o Pix, o que é bem diferente.
      토마스: 실례합니다. 브라질은 논의를 거부하는 게 아닙니다, 홀리스 씨. 원하시는 건 뭐든 논의하죠. 다만 Pix를 바꾸는 걸 받아들이지 않을 뿐이에요. 그건 전혀 다른 얘기고요.
 
 030. HOLLIS: E qual é a diferença, senhor...?
-     홀리스: 그 차이가 뭐죠, 그러니까...?
+     홀리스: 그 차이가 뭐죠, 성함이...?
 
 031. TOMÁS: Rangel. Tomás Rangel. A diferença é que a gente pode conversar sobre tudo o que está em volta do Pix. E em volta, acredite, tem bastante coisa.
      토마스: 랑제우입니다. 토마스 랑제우. 차이는, Pix 주변의 것에 대해선 전부 얘기할 수 있다는 거죠. 그리고 믿으셔도 돼요, 주변엔 꽤 많은 게 있습니다.
@@ -139,7 +139,7 @@
      토마스: 그럼 문제는 규칙이 아니네요. 적용하는 쪽의 크기죠.
 
 039. HOLLIS: ...O senhor tem uma forma irritante de estar certo, senhor Rangel.
-     홀리스: ...당신은 짜증 나게 옳은 방식을 갖고 있군요, 랑제우 씨.
+     홀리스: ...당신은 사람 짜증 나게 옳은 말만 하는군요, 랑제우 씨.
 
 040. TOMÁS: Me disseram isso em Genebra também.
      토마스: 제네바에서도 그런 말을 들었습니다.
@@ -225,7 +225,7 @@
      토마스: 어디든요? 외국 기관도?
 
 067. TELES: Inclusive. Tem banco estrangeiro no Pix desde o primeiro dia. E aplicativos de pagamento de empresas americanas também, que, aliás, funcionam muito bem por aqui.
-     텔리스: 포함이요. 첫날부터 외국 은행이 Pix에 있었어요. 미국 기업의 결제 앱도 있고요. 게다가 여기서 아주 잘 돌아가요.
+     텔리스: 네, 외국 기관도요. 첫날부터 외국 은행이 Pix에 있었어요. 미국 기업의 결제 앱도 있고요. 게다가 여기서 아주 잘 돌아가요.
 
 068. LUÍZA: Então o Pix já é aberto pras empresas americanas. Hoje, agora.
      루이자: 그럼 Pix는 이미 미국 기업에 열려 있는 거네요. 지금 당장도.
@@ -264,7 +264,7 @@
      토마스: "브라질, Pix를 그대로 지키다." 둘 다 사실이에요, 장관님. 누구도 누구한테 거짓말할 필요가 없어요.
 
 080. VERA: Você não para de fazer isso, Rangel. Duas manchetes verdadeiras pro mesmo fato. Eu não sei se admiro ou se fico com medo.
-     베라: 당신은 그걸 멈추질 않네요, 랑제우. 같은 사실에 진짜 헤드라인 두 개. 감탄해야 할지 무서워해야 할지 모르겠어요.
+     베라: 당신은 매번 이런 식이네요, 랑제우. 같은 사실에 진짜 헤드라인 두 개. 감탄해야 할지 무서워해야 할지 모르겠어요.
 
 081. DITO: Doutor, o seu amigo do Planalto tá lá na portaria. Com crachá de visitante, de novo. O porteiro já até conhece ele, perguntou se era parente do senhor.
      디투: 박사님, 대통령실 친구분이 경비실에 왔어요. 방문자 출입증 달고요, 또. 경비가 이젠 얼굴을 알아서, 박사님 친척이냐고 묻더라고요.
@@ -309,7 +309,7 @@
      토마스: 제네바처럼.
 
 095. CAIO: Como em Genebra. Tomás... eu não sabia de Genebra. Juro por tudo. Aquilo foi antes de mim, antes de eu entrar nessa história.
-     카이우: 제네바처럼. 토마스... 제네바는 몰랐어. 정말 맹세해. 그건 나 전이었어, 내가 이 일에 끼기 전.
+     카이우: 제네바처럼. 토마스... 제네바는 몰랐어. 정말 맹세해. 그건 내가 이 일에 끼기 전, 나보다 먼저 있었던 일이야.
 
 096. TOMÁS: Eu sei. Você me disse em Boa Vista.
      토마스: 알아. 보아비스타에서 말했잖아.
@@ -318,7 +318,7 @@
      루이자: 그럼 수요일까지 그 사람한테 입장을 하나 넘겨야 하네요. 안 그러면 의심할 테니까.
 
 098. CAIO: A que vocês escreverem.
-     카이우: 당신들이 쓴 걸로요.
+     카이우: 너희가 써 주는 걸로.
 
 099. TOMÁS: Então a gente escreve uma posição falsa. Dura, fechada, sem nenhuma oferta sobre o Pix. Do jeito que ele espera que o Brasil seja.
      토마스: 그럼 가짜 입장을 쓰자. 강경하고 꽉 막힌 걸로, Pix에 관해선 아무 제안도 없는. 그 사람이 기대하는 브라질 모습 그대로.
@@ -382,7 +382,7 @@
 118. VERA: Ofereceram?
      베라: 주겠다고요?
 
-119. HOLLIS: Uma empresa de lobby, chanceler. Disse que o Brasil não ia oferecer nada sobre o Pix. Nada mesmo, nem um gesto, que vocês iam chegar aqui de braços cruzados.
+119. HOLLIS: Uma empresa de lobby, chanceler. Disse que o Brasil não ia oferecer nada sobre o Pix. Nada mesmo, nem um gesto. Que vocês iam chegar aqui de braços cruzados.
      홀리스: 로비 회사가요, 장관님. 브라질은 Pix에 관해 아무것도 내놓지 않을 거라고 했어요. 정말 아무것도, 손짓 하나도. 여러분이 팔짱 끼고 올 거라고요.
 
 120. HOLLIS: E aqui estão vocês, oferecendo um grupo de trabalho.
@@ -407,7 +407,7 @@
      홀리스: 내가 끊기 전에 말해 버렸어요. 그건 내 잘못이 아니고, 내가 내린 결정도 바꾸지 않아요.
 
 127. HOLLIS: Eu levo o grupo de trabalho a Washington. Não é uma vitória, e eu não vou vender como vitória. Mas é um começo, e um começo é mais do que eu esperava levar.
-     홀리스: 실무그룹 안은 워싱턴에 가져가겠어요. 승리는 아니고, 승리라고 포장하지도 않을 거예요. 하지만 시작은 되죠. 그리고 시작이면 내가 가져갈 거라 예상했던 것보다 많아요.
+     홀리스: 실무그룹 안은 워싱턴에 가져가겠어요. 승리는 아니고, 승리라고 포장하지도 않을 거예요. 하지만 시작은 되죠. 그리고 시작이라도, 내가 가져갈 거라 예상했던 것보다는 많아요.
 
 128. VERA: E a tarifa?
      베라: 관세는요?

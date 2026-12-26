@@ -8,8 +8,8 @@
 > - 배경: 2027년 6월 7일(월)~9일(수). 뉴델리 브라질 대사관, 장관회의장(바라트 만다팜), 회의장 정원, 대사관 옥상
 > - 등장인물: Tomás, Luíza, Teles, Vera, Menon, Volkov(러시아 비료 공기업 부사장, 첫 등장), Liu, Thandiwe Ndlovu(남아공 브릭스 셰르파, 첫 등장), Hollis(전화), Dito(전화)
 > - 반영 현안: N13(브릭스 — 비료·무역·결제), N6(미국 관세 — 탈달러 결제 참여국 추가 관세 위협). 브라질 비료 수입 의존(약 85%), 아마조나스 아우타지스 칼륨 사업(실제)
-> - 역사 사례: H12 바르가스의 줄타기 — 1940~42년 미·독 사이에서 볼타헤돈다 제철소 자금과 나타우 기지 — 061~078
-> - 기법 장면: 공갈(미국·러시아) — 021~060 · 설득 — 101~130 · 유출 무력화(공개) — 091~100
+> - 역사 사례: H12 바르가스의 줄타기 — 1940~42년 미·독 사이에서 볼타헤돈다 제철소 자금과 나타우 기지 — 066~076
+> - 기법 장면: 공갈(미국·러시아) — 021~060 · 설득 — 101~130 · 유출 무력화(공개) — 094~100
 > - 난이도: B2+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 16단어 이상, 1턴 45단어 이내, 30단어 이상 장문 9턴 이상). 문서·방송 낭독도 같은 상한. 볼코프는 냉소적 단문, 은데들루는 냉철한 논리.
 > - 복선 설치: 메논에게 요청한 "나중의 한 표"(→4부 12화 UN) · 은데들루의 아파르트헤이트 제재 경험(→4부 8화 남대서양 연합) · 볼코프의 "겨울"(→4부)
@@ -42,8 +42,8 @@
 007. TELES: Um dia antes da reunião sobre pagamentos. Isso não é coincidência, é calendário. Alguém em Washington sentou com a agenda do BRICS aberta na mesa.
      텔리스: 결제 회의 하루 전이라. 이건 우연이 아니라 일정이에요. 워싱턴의 누군가가 브릭스 일정표를 책상에 펴 놓고 앉아 있었던 거죠.
 
-008. VERA: E o nosso acordo do açúcar? A gente assinou há um mês, com foto e aperto de mão. Isso ainda vale alguma coisa ou já virou papel?
-     베라: 우리 설탕 합의는요? 한 달 전에 사진 찍고 악수까지 하며 서명했잖아요. 그게 아직 의미가 있어요, 아니면 벌써 종이 쪼가리예요?
+008. VERA: E o nosso acordo do açúcar? A gente assinou há quase dois meses, com foto e aperto de mão. Isso ainda vale alguma coisa ou já virou papel?
+     베라: 우리 설탕 합의는요? 두 달 가까이 전에 사진 찍고 악수까지 하며 서명했잖아요. 그게 아직 의미가 있어요, 아니면 벌써 종이 쪼가리예요?
 
 009. HOLLIS: Senhor Rangel. Hollis. Eu vou ser direta, como sempre.
      홀리스: 랑제우 씨. 홀리스예요. 늘 그렇듯 직설적으로 말할게요.
@@ -183,7 +183,7 @@
      토마스: 있죠, 물론. 덜 내고, 더 늦게 내고, 브라질 물량엔 근처도 못 가는 고객들이요. 그만큼 사는 데는 없어요. 그건 저보다 당신이 더 잘 아시고요.
 
 054. VOLKOV: O senhor está me ameaçando com o próprio cliente?
-     볼코프: 고객 자신을 걸고 나를 협박하는 거요?
+     볼코프: 자기가 고객이라는 걸 무기로 나를 협박하는 거요?
 
 055. TOMÁS: Estou só lembrando que o inverno chega pra todos. Inclusive pra quem fica sem cliente.
      토마스: 겨울은 모두에게 온다는 걸 상기시켜 드리는 것뿐이죠. 고객을 잃는 사람한테도.
@@ -208,8 +208,8 @@
 061. TELES: Você enfrentou o russo usando justamente a fraqueza do Brasil, que é a dependência. Eu achei que ia dar errado no meio.
      텔리스: 바로 브라질의 약점, 그러니까 의존성으로 러시아 사람을 상대했네요. 중간에 틀어질 줄 알았어요.
 
-062. TOMÁS: Fraqueza dos dois lados vira força, Teles. Quem depende do outro também é dependido. Ele precisa vender tanto quanto a gente precisa comprar.
-     토마스: 양쪽의 약점은 힘이 되죠, 텔리스. 기대는 쪽은 기대지는 쪽이기도 하니까. 우리가 사야 하는 만큼 그도 팔아야 해요.
+062. TOMÁS: Fraqueza dos dois lados vira força, Teles. Quem depende do outro também tem o outro dependendo dele. Ele precisa vender tanto quanto a gente precisa comprar.
+     토마스: 양쪽의 약점은 힘이 되죠, 텔리스. 남에게 기대는 쪽은 남이 기대는 쪽이기도 하니까. 우리가 사야 하는 만큼 그도 팔아야 해요.
 
 063. THANDIWE: Bonita frase. Thandiwe Ndlovu, sherpa da África do Sul. Eu estava ouvindo do jardim, confesso. Desculpem, mas aqui as paredes são finas e as árvores, curiosas.
      탄디웨: 멋진 말이네요. 남아공 셰르파 탄디웨 은데들루예요. 정원에서 듣고 있었어요, 고백하자면. 미안해요, 여긴 벽은 얇고 나무들은 호기심이 많아서요.
@@ -334,7 +334,7 @@
      메논: 신사 숙녀 여러분, 좋은 아침입니다. 인도 의장국은 무역금융 정산 시범사업 신설을 제안합니다. 자율 참여이고, 모든 회원국에 열려 있으며, 의무 가입 기한은 없습니다.
 
 103. VOLKOV: Voluntário? A Rússia esperava um sistema próprio do BRICS. Independente.
-     볼코프: 자율이라고요? 러시아는 브릭스 독자 시스템을 기대했소. 독립적인.
+     볼코프: 자율이라니? 러시아는 브릭스 독자 시스템을 기대했소. 독립적인.
 
 104. MENON: E é compatível com os sistemas existentes, senhor Volkov. Com todos eles, sem exceção.
      메논: 그리고 기존 시스템과 호환됩니다, 볼코프 씨. 예외 없이 전부와요.
@@ -402,7 +402,7 @@
 125. TOMÁS: Autazes continua devagar, no ritmo de sempre. Enquanto os navios continuarem chegando no horário.
      토마스: 아우타지스는 늘 그렇듯 천천히 갑니다. 배가 계속 제때 오는 한.
 
-126. VOLKOV: O senhor é um vendedor melhor do que diplomata.
+126. VOLKOV: O senhor é melhor como vendedor do que como diplomata.
      볼코프: 당신은 외교관보다 장사꾼이 더 어울리는군.
 
 127. TOMÁS: No Brasil, as duas profissões são a mesma, senhor Volkov.
@@ -437,7 +437,7 @@
 136. TOMÁS: Pode.
      토마스: 하세요.
 
-137. THANDIWE: A África do Sul viveu sob sanções durante o apartheid, durante muitos anos. Naquele período, nós aprendemos, com muito custo, a sobreviver no meio dos gigantes.
+137. THANDIWE: A África do Sul viveu sob sanções durante o apartheid, por muitos anos. Naquele período, nós aprendemos, com muito custo, a sobreviver no meio dos gigantes.
      탄디웨: 남아공은 아파르트헤이트 시절 오랫동안 제재 아래 살았어요. 그 시기에 우린 큰 대가를 치르며 거인들 사이에서 살아남는 법을 배웠죠.
 
 138. THANDIWE: Mas nunca aprendemos a fazer os gigantes trabalharem pra gente, como vocês fizeram hoje. Sobreviver é uma coisa; usar a força do outro é outra, bem diferente.
@@ -471,7 +471,7 @@
      메논: 한 표요? 무엇에 대한?
 
 148. TOMÁS: Ainda não sei. Mas vai ser em Nova York, mais tarde. E vai ser importante, daqueles que a gente lembra depois.
-     토마스: 아직 몰라요. 하지만 뉴욕에서일 거예요, 나중에. 그리고 중요할 거예요. 나중에 두고두고 기억할 그런 표요.
+     토마스: 아직 몰라요. 하지만 뉴욕에서일 거예요, 나중에. 그리고 중요할 거예요. 두고두고 기억할 그런 표요.
 
 149. MENON: Um cheque em branco.
      메논: 백지수표군요.

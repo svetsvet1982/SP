@@ -5,9 +5,9 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 3부 9화 · 서사 기능: 항공기 관세 예외 위기를 '미국 항공업계의 의존'으로 뒤집기, 두 개의 숫자로 내부자 판별
 > - 배경: 2027년 7월 19일(월)~22일(목). NAS 창고, 상조제두스캄푸스 엠브라에르 본사 회의실, 워싱턴 무역대표부, 대사관 계단
-> - 등장인물: Tomás, Luíza, Teles, Helena, Caio(전화), Prates(전화), Carla Menezes(엠브라에르 대관 담당 부사장, 신규), Hollis, Karen Whitfield(미국 지역항공사협회 로비스트, 신규), Embaixador Castilho, Dito(전화)
+> - 등장인물: Tomás, Luíza, Teles, Helena, Carla Menezes(엠브라에르 대관 담당 부사장, 신규), Hollis, Karen Whitfield(미국 지역항공사협회 로비스트, 신규), Embaixador Castilho, Dito
 > - 반영 현안: N6(301조 관세 — 항공기 관련 예외 품목). 미국 지역항공사의 E175 의존과 조종사 노조 '스코프 조항'(실제), 엠브라에르 플로리다 멜버른 공장(실제)
-> - 역사 사례: H15 엠브라에르 vs 봄바디어 WTO 분쟁(1996~2002) — 041~056
+> - 역사 사례: H15 엠브라에르 vs 봄바디어 WTO 분쟁(1996~2002) — 041~053
 > - 기법 장면: 설득 — 061~100(약점을 카드로) · 유출 — 101~130(양보 하한선) · 비밀 — 131~150
 > - 난이도: B2+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 16단어 이상, 1턴 45단어 이내, 30단어 이상 장문 9턴 이상). 문서·방송 낭독도 같은 상한. 카렌은 실무형 미국 영어식 표현을 섞지 않고 간결한 포어로.
@@ -116,7 +116,7 @@
      카를라: 미국 대형 항공사 조종사 노조들이 자기 일자리를 지키려고, 지역 항공사가 운항할 수 있는 비행기 크기를 계약으로 제한해요. 안 그러면 대형사가 전부 하청을 줄 테니까요.
 
 032. CARLA: São setenta e seis assentos e um peso máximo. E o único jato moderno que cabe certinho nesse limite, hoje, é o nosso. Não é sorte, é projeto.
-     카를라: 76석에 최대 중량 하나. 그리고 지금 그 한도에 딱 들어가는 유일한 현대 제트기가 우리 거예요. 운이 아니라 설계죠.
+     카를라: 76석에 최대 중량 제한이요. 그리고 지금 그 한도에 딱 들어가는 유일한 현대 제트기가 우리 거예요. 운이 아니라 설계죠.
 
 033. TOMÁS: Então as regionais americanas não têm alternativa.
      토마스: 그럼 미국 지역 항공사들은 대안이 없네요.
@@ -182,7 +182,7 @@
      카를라: 있죠. 문제는 워싱턴에선 아무도 기억 못 한다는 거예요. 거기 기억력은 임기 하나 가요. 그것도 가면 다행이고요.
 
 054. TOMÁS: Então a gente lembra por eles. Mas não com a nossa voz, que eles não escutam. Com a voz de quem eles escutam.
-     토마스: 그럼 우리가 대신 기억하게 해 주죠. 하지만 우리 목소리로는 안 돼요. 그쪽은 우리 말을 안 들으니까. 그쪽이 귀 기울이는 사람들의 목소리로.
+     토마스: 그럼 우리가 대신 기억해 주죠. 하지만 우리 목소리로는 안 돼요. 그쪽은 우리 말을 안 들으니까. 그쪽이 귀 기울이는 사람들의 목소리로.
 
 055. CARLA: E quem é que eles escutam?
      카를라: 그쪽이 누구 말을 듣는데요?
@@ -199,7 +199,7 @@
 059. CARLA: Engraçado. A gente sempre tratou como a nossa maior fraqueza o fato de depender dos clientes americanos. E o senhor quer usar isso como força.
      카를라: 재밌네요. 우린 미국 고객에 의존한다는 걸 늘 최대 약점으로 여겨 왔어요. 그런데 그걸 힘으로 쓰겠다는 거군요.
 
-060. TOMÁS: Dependência é uma estrada de duas mãos, Carla. Quem depende de você também te segura, porque se você cair, ele cai junto. A gente só precisa que eles olhem pra baixo e vejam isso.
+060. TOMÁS: Dependência é uma via de mão dupla, Carla. Quem depende de você também te segura, porque se você cair, ele cai junto. A gente só precisa que eles olhem pra baixo e vejam isso.
      토마스: 의존은 양방향 도로예요, 카를라. 당신에게 기대는 사람은 당신을 붙잡아 주기도 해요. 당신이 넘어지면 같이 넘어지니까. 그쪽이 발밑을 내려다보고 그걸 알아채게만 하면 돼요.
 
 ### 장면2 (061~100) — 두 개의 숫자
@@ -316,10 +316,10 @@
      루이자: 가방에요.
 
 098. TOMÁS: Isso não quer dizer nada, Luíza. Tem mil motivos pra alguém levar um papel pra casa.
-     토마스: 그게 아무 뜻도 아니에요, 루이자. 서류를 집에 가져갈 이유는 천 가지는 돼요.
+     토마스: 그건 아무 의미도 없어요, 루이자. 서류를 집에 가져갈 이유는 천 가지는 돼요.
 
 099. LUÍZA: Você disse isso exatamente com a mesma voz de quando falava do Caio. Lembra? "Não quer dizer nada."
-     루이자: 카이우 얘기할 때랑 정확히 똑같은 목소리로 말했어요. 기억나요? "아무 뜻도 아니에요."
+     루이자: 카이우 얘기할 때랑 정확히 똑같은 목소리로 말했어요. 기억나요? "아무 의미도 없어요."
 
 100. TOMÁS: ...Eu sei.
      토마스: ...알아요.
@@ -338,7 +338,7 @@
 104. KAREN: Bom dia a todos. Karen Whitfield, associação das companhias regionais. A associação pediu pra participar como observadora, e eu trouxe a tabela das cidades, caso alguém tenha dúvida.
      카렌: 모두 안녕하세요. 지역항공사협회 카렌 휘트필드입니다. 협회가 참관인으로 참여하겠다고 요청했고요, 혹시 의문이 있으실까 봐 도시 표를 가져왔어요.
 
-105. HOLLIS: Muito bem, Rangel. Você trouxe a indústria americana pra mesa contra o governo americano. Confesso que nunca tinha visto isso.
+105. HOLLIS: Muito bem, Rangel. O senhor trouxe a indústria americana pra mesa contra o governo americano. Confesso que nunca tinha visto isso.
      홀리스: 잘하셨네요, 랑제우. 미국 업계를 미국 정부에 맞서 테이블로 데려왔군요. 솔직히 이런 건 처음 봐요.
 
 106. TOMÁS: Eu trouxe a indústria americana pra mesa a favor dela mesma, senhora Hollis. Contra ninguém. Ela só veio defender o que é dela.
@@ -369,12 +369,12 @@
      루이자: 4.1이라.
 
 115. TOMÁS: Senhora Hollis, vou ser bem claro. A taxa mínima será a que a OCDE publicar no próximo trimestre. Nem mais, nem menos. É a regra que vale pra todos, inclusive pros senhores.
-     토마스: 홀리스 씨, 분명히 말씀드리죠. 최저 이자율은 OECD가 다음 분기에 발표하는 수치가 될 겁니다. 그 이상도 이하도 아니게요. 모두에게 적용되는 규칙이고, 귀국도 예외가 아니죠.
+     토마스: 홀리스 씨, 분명히 말씀드리죠. 최저 이자율은 OECD가 다음 분기에 발표하는 수치가 될 겁니다. 그 이상도 그 이하도 아닙니다. 모두에게 적용되는 규칙이고, 귀국도 예외가 아니죠.
 
 116. HOLLIS: E os quatro vírgula um?
      홀리스: 그럼 4.1은요?
 
-117. TOMÁS: São um número que alguém vendeu pro seu colega. Um número que não saiu desta delegação. Eu não reconheço.
+117. TOMÁS: É um número que alguém vendeu pro seu colega. Um número que não saiu desta delegação. Eu não reconheço.
      토마스: 누가 당신 동료한테 판 숫자죠. 이 대표단에서 나온 숫자가 아니에요. 저는 인정하지 않습니다.
 
 118. HOLLIS: ...Eu entendo. E acho que eu vou ter uma conversa com o meu colega. Uma conversa longa.

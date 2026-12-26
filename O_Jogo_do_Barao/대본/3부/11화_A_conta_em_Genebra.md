@@ -83,7 +83,7 @@
 ### 장면1 (021~060) — 소환장
 
 021. HELENA: "Esclarecimentos sobre a conduta do servidor Tomás Rangel em negociações internacionais."
-     엘레나: 「국제 협상에서의 토마스 랑제우 직원의 행동에 관한 해명」.
+     엘레나: 「국제 협상에서 공무원 토마스 랑제우가 보인 처신에 관한 해명」.
 
 022. LUÍZA: É convocação de comissão, não convite. Ele não pode recusar, e se recusar vira manchete do mesmo jeito: "Diplomata foge do Senado."
      루이자: 위원회 소환이에요, 초대가 아니라. 거부할 수 없어요. 거부해도 어차피 헤드라인이 되고요. 「외교관, 상원을 피해 달아나다」.
@@ -154,7 +154,7 @@
 044. LUÍZA: Não. A gente fica na plateia. E no celular, no seu ouvido, o tempo todo. Você vai estar sozinho na cadeira, não na sala.
      루이자: 아니요. 우린 방청석에 있을 거예요. 그리고 휴대폰으로, 당신 귀에, 내내요. 의자엔 혼자 앉아도 방에 혼자 있는 건 아니에요.
 
-045. DITO: E eu fico na porta, doutor. Com o motor ligado. Igual no tempo do Azeredo, quando a gente nunca sabia se ia sair de lá aplaudido ou fugido. Uma vez foi os dois no mesmo dia.
+045. DITO: E eu fico na porta, doutor. Com o motor ligado. Igual no tempo do Azeredo, quando a gente nunca sabia se ia sair de lá aplaudido ou fugido. Uma vez foram os dois no mesmo dia.
      디투: 저는 문 앞에 있을게요, 박사님. 시동 걸어 두고. 아제레두 장관 시절처럼요. 그땐 박수 받으며 나올지 도망치듯 나올지 알 수가 없었거든요. 하루에 둘 다였던 적도 있어요.
 
 046. MARINA: Tomás. A Bia está bem, comendo, dormindo, brigando comigo. Ela pediu pra eu te dizer uma coisa antes da audiência.
@@ -175,7 +175,7 @@
 051. LUÍZA: Uma hora pra audiência. Vamos organizar. O que a gente sabe de concreto, sem achismo?
      루이자: 청문회까지 한 시간. 정리하죠. 짐작 말고 확실하게 아는 게 뭐죠?
 
-052. TOMÁS: Que o Lacerda tem alguma coisa que parece prova. E que, numa audiência transmitida ao vivo, ninguém vai parar pra checar nada. A emoção chega antes da perícia, e quando a perícia chega, já ninguém está assistindo.
+052. TOMÁS: Que o Lacerda tem alguma coisa que parece prova. E que, numa audiência transmitida ao vivo, ninguém vai parar pra checar nada. A emoção chega antes da perícia, e quando a perícia chega, ninguém mais está assistindo.
      토마스: 라세르다가 증거처럼 보이는 걸 갖고 있다는 거. 그리고 생중계되는 청문회에선 아무도 멈춰서 확인하지 않을 거라는 거. 감정이 감정(鑑定)보다 먼저 도착하고, 감정 결과가 나올 땐 이미 아무도 안 보고 있죠.
 
 053. LUÍZA: Então a gente vai checar ao vivo.
@@ -214,7 +214,7 @@
      라세르다: 「증거 1: 제네바 방크 레마니크 계좌 내역. 명의자: 토마스 알부케르키 랑제우. 2024년 3월 개설. 잔액: 230만 달러.」
 
 064. LACERDA: Março de 2024. Guardem essa data, senhores, porque ela vai voltar. O senhor estava em Genebra nessa época, não estava, senhor Rangel? Não precisa pensar muito.
-     라세르다: 2024년 3월. 여러분, 이 날짜를 기억해 두시오. 다시 나올 테니. 랑제우 씨, 당신 그때 제네바에 있었지 않소? 오래 생각할 필요 없소.
+     라세르다: 2024년 3월. 여러분, 이 날짜를 기억해 두시오. 다시 나올 테니. 랑제우 씨, 당신 그때 제네바에 있지 않았소? 오래 생각할 필요 없소.
 
 065. TOMÁS: Estava. Na negociação da OMC.
      토마스: 있었습니다. WTO 협상 때문에.
@@ -226,7 +226,7 @@
      토마스: 그 협상이죠.
 
 068. LACERDA: E os depósitos nessa conta vieram de onde, o senhor sabe? Ou prefere que eu diga, aqui, na frente das câmeras?
-     라세르다: 그럼 그 계좌 입금이 어디서 왔는지 아시오? 아니면 여기 카메라 앞에서 내가 말해 줄까?
+     라세르다: 그럼 그 계좌 입금이 어디서 왔는지 아시오? 아니면 여기 카메라 앞에서 내가 말해 주겠소?
 
 069. TOMÁS: Eu não sabia nem que a conta existia, senador. Então, por favor, diga o senhor.
      토마스: 전 그 계좌가 있는지도 몰랐습니다, 의원님. 그러니 말씀해 주시죠.
@@ -243,8 +243,8 @@
 073. IARA: Curioso, senador. Normalmente é a certificação que mostra a verdade. Sem ela, o que a gente tem é uma opinião bem impressa.
      이아라: 묘하네요, 의원님. 보통은 인증이 진실을 보여 주죠. 그게 없으면 잘 인쇄된 의견일 뿐이에요.
 
-074. LUÍZA: Tomás. A fonte do extrato. Olha o canto inferior direito, perto da data. Tem alguma coisa errada ali.
-     루이자: 토마스. 내역서 서체요. 오른쪽 아래 모서리, 날짜 근처 봐요. 거기 뭔가 이상해요.
+074. LUÍZA: Tomás. A data do extrato. Olha o canto inferior direito, perto da data. Tem alguma coisa errada ali.
+     루이자: 토마스. 내역서 날짜요. 오른쪽 아래 모서리, 날짜 근처 봐요. 거기 뭔가 이상해요.
 
 075. TOMÁS: Senador, com a sua permissão, posso ver o documento de perto? Daqui da mesa eu não consigo ler os detalhes.
      토마스: 의원님, 허락해 주신다면 문서를 가까이서 봐도 되겠습니까? 여기 자리에선 세부가 안 읽혀서요.
@@ -359,7 +359,7 @@
 111. LACERDA: E o senhor esperava que a China fosse admitir?
      라세르다: 중국이 인정할 거라고 기대했소?
 
-112. IARA: Senador, pensa comigo: a China ia se acusar de comprar um diplomata brasileiro em rede nacional, ao vivo? Ia confessar crime pra ajudar o senhor? Por favor. Nem o senhor acredita nisso.
+112. IARA: Senador, pense comigo: a China ia se acusar de comprar um diplomata brasileiro em rede nacional, ao vivo? Ia confessar crime pra ajudar o senhor? Por favor. Nem o senhor acredita nisso.
      이아라: 의원님, 같이 생각해 보세요. 중국이 전국 생방송에서 브라질 외교관을 매수했다고 스스로 자백하겠어요? 의원님 도우려고 범죄를 털어놓겠어요? 제발요. 의원님도 그건 안 믿으시잖아요.
 
 113. TOMÁS: Prova três. Sim, é a minha letra. E é a minha letra porque eu escrevi seis versões desse roteiro, à mão, uma por uma, cada uma com um número diferente. Foi uma noite longa.
@@ -401,7 +401,7 @@
 125. TOMÁS: Que a perícia seja feita pela Polícia Federal, em sigilo, com cadeia de custódia. Não aqui, ao vivo, na frente das câmeras.
      토마스: 감정은 연방경찰이 증거 보관 절차를 지켜 비공개로 하게 해 주십시오. 여기서 카메라 앞에 생방송으로 말고요.
 
-126. IARA: O senhor está abrindo mão de se defender ao vivo? Agora, que o senhor está ganhando?
+126. IARA: O senhor está abrindo mão de se defender ao vivo? Agora que o senhor está ganhando?
      이아라: 생방송에서 자신을 변호할 기회를 포기하시는 겁니까? 이기고 있는 지금?
 
 127. TOMÁS: Eu estou protegendo uma investigação, senadora. O nome que a lâmpada vai mostrar não é o meu. Mas esse nome não pode ir pra televisão antes da polícia, senão quem está por trás dele some no mesmo dia.
@@ -424,7 +424,7 @@
 132. TOMÁS: Eu sei, senadora.
      토마스: 압니다, 의원님.
 
-133. IARA: E o Planalto, reparei, não apareceu pra te defender. Nem uma nota, nem um tuíte, nem um assessor de segundo escalão.
+133. IARA: E o Planalto, reparei, não apareceu pra defender o senhor. Nem uma nota, nem um tuíte, nem um assessor de segundo escalão.
      이아라: 그리고 보니까 대통령실은 당신을 변호하러 나타나지 않았네요. 성명도, 트윗도, 하급 보좌관 하나도 없이.
 
 134. TOMÁS: O mérito é do governo. A culpa é minha. Era o combinado desde o primeiro dia.
@@ -442,7 +442,7 @@
 138. TOMÁS: Ela não sabia.
      토마스: 모르셨으니까요.
 
-139. TELES: Ela podia ter dito que confiava em você. Custava nada, Rangel. Uma frase. Depois de tudo que você fez por esse governo neste ano.
+139. TELES: Ela podia ter dito que confiava em você. Não custava nada, Rangel. Uma frase. Depois de tudo que você fez por esse governo neste ano.
      텔리스: 당신을 믿는다고 말할 수도 있었죠. 돈 드는 것도 아니잖아요, 랑제우. 한 마디인데. 당신이 올해 이 정부를 위해 한 걸 생각하면.
 
 140. TOMÁS: Podia.

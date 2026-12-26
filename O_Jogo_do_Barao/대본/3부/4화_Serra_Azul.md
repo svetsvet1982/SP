@@ -7,8 +7,8 @@
 > - 배경: 2027년 4월 19일(월)~23일(금). 이타마라치 소회의실 세 곳(미·중·일 연속 면담), 고이아스 미나수 인근 세하 아주우 광산 사무소, 광업청 입찰장, 밤의 NAS
 > - 등장인물: Tomás, Luíza, Teles, Vera, Dito, Whitcomb, Liu, Mori Kenji(일본 자원 협상가, 첫 등장), Eng. Ana Furtado(세하 아주우 광산 기술이사, 신규), Caio(전화), Prates(전화)
 > - 반영 현안: N11(희토류 — 세계 매장량 약 4분의 1, 미국 개발금융기관 금융, 대통령의 '광물 주권'). 2023년 중국의 희토류 분리·정제 기술 수출 금지(실제), 2010년 중·일 희토류 수출 중단 사태(실제)
-> - 역사 사례: H13 일본-브라질 세하두 개발 협력(PRODECER, 1979~2001) — 061~074
-> - 기법 장면: 음모 — 101~130(입찰가 유출) · 거짓말(가짜 최저가) — 081~100 · 반전 — 141~150(희생된 졸)
+> - 역사 사례: H13 일본-브라질 세하두 개발 협력(PRODECER, 1979~2001) — 061~071
+> - 기법 장면: 음모 — 101~130(입찰가 유출) · 거짓말(가짜 최저가) — 081~100 · 반전 — 131~150(희생된 졸)
 > - 난이도: B2+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 16단어 이상, 1턴 45단어 이내, 30단어 이상 장문 9턴 이상). 문서·방송 낭독도 같은 상한. 모리는 극존칭과 짧은 문장(긴 턴도 짧은 문장을 이어 붙인다).
 > - 복선 설치: 일본 측 현지 대리 로펌 = 레미 변호사 사무소(→4부 8화) · 아우룸 미네랄스의 '일부러 진 입찰'(→3부 6화) · 리우의 경고 "미국과 너무 빨리 간다"(→3부 5화)
@@ -32,14 +32,14 @@
 004. LUÍZA: E, enquanto isso, todo mundo resolveu querer a mesma mina. Americanos, chineses, japoneses. Três potências olhando pro mesmo buraco no chão de Goiás.
      루이자: 그리고 그사이에 다들 같은 광산을 원하게 됐어요. 미국, 중국, 일본. 강대국 셋이 고이아스 땅에 난 같은 구멍을 쳐다보고 있죠.
 
-005. TELES: Serra Azul, em Goiás. Argila iônica. É a jazida de terras raras pesadas mais rara fora da China, e talvez a mais fácil de explorar.
-     텔리스: 세하 아주우, 고이아스예요. 이온성 점토. 중국 밖에선 가장 드문 중희토류 광상이고, 어쩌면 개발하기도 제일 쉬운 곳이에요.
+005. TELES: Serra Azul, em Goiás. Argila iônica. É a jazida de terras raras pesadas mais promissora fora da China, e talvez a mais fácil de explorar.
+     텔리스: 세하 아주우, 고이아스예요. 이온성 점토. 중국 밖에선 가장 유망한 중희토류 광상이고, 어쩌면 개발하기도 제일 쉬운 곳이에요.
 
 006. TOMÁS: E o presidente prometeu na campanha que terra rara não se vende. Disse isso em todos os comícios, se eu não me engano.
      토마스: 그리고 대통령은 선거 때 희토류는 안 판다고 약속했고요. 제 기억이 맞다면 유세 때마다 그 말을 했죠.
 
 007. VERA: Não se vende crua. Foi o que ele quis dizer, e é o que a gente vai dizer que ele disse. Agora a gente precisa transformar essa frase de palanque num edital de verdade.
-     베라: 원광으로는 안 판다는 뜻이었어요. 그분이 그런 뜻이었다고 우리가 말할 거고요. 이제 그 유세장 문장을 진짜 입찰 공고로 바꿔야 해요.
+     베라: 원광으로는 안 판다. 그게 그분 뜻이었고, 그분이 그렇게 말했다고 우리도 말할 거예요. 이제 그 유세장 문장을 진짜 입찰 공고로 바꿔야 해요.
 
 008. TELES: O problema é que ninguém no Brasil sabe separar terra rara em escala industrial. Ninguém. Em laboratório, sim, a gente faz, e faz bem; numa fábrica, de tonelada em tonelada, todo dia, não.
      텔리스: 문제는 브라질에 희토류를 산업 규모로 분리할 줄 아는 데가 없다는 거예요. 하나도요. 실험실에선 해요, 잘하기도 하고요. 그런데 공장에서 매일 톤 단위로는 못 해요.
@@ -184,8 +184,8 @@
 054. TOMÁS: Por que o Japão quer isso tanto?
      토마스: 일본은 왜 그걸 그렇게 원하죠?
 
-055. MORI: Setembro de dois mil e dez. Um barco de pesca chinês. Uma ilha em disputa. Uma prisão. Uma semana depois...
-     모리: 2010년 9월. 중국 어선 한 척. 분쟁 중인 섬 하나. 체포 한 건. 일주일 뒤...
+055. MORI: Setembro de dois mil e dez. Um barco de pesca chinês. Uma ilha em disputa. Uma prisão. Duas semanas depois...
+     모리: 2010년 9월. 중국 어선 한 척. 분쟁 중인 섬 하나. 체포 한 건. 2주 뒤...
 
 056. MORI: As terras raras pararam de chegar ao Japão. Sem anúncio. Sem lei. Sem explicação. Os navios simplesmente não vieram. As fábricas olhavam pro porto vazio.
      모리: 희토류가 일본에 안 들어오기 시작했습니다. 발표도 없이. 법도 없이. 설명도 없이. 배가 그냥 안 왔어요. 공장들은 텅 빈 항구만 바라봤습니다.
@@ -193,7 +193,7 @@
 057. TOMÁS: Navios que demoram.
      토마스: 오래 걸리는 배들이군요.
 
-058. MORI: O senhor ouviu o conselheiro chinês, eu vejo. O Japão nunca esqueceu. Desde então, procuramos um segundo fornecedor. Com calma. Com método.
+058. MORI: Vejo que o senhor ouviu o conselheiro chinês. O Japão nunca esqueceu. Desde então, procuramos um segundo fornecedor. Com calma. Com método.
      모리: 중국 참사관 얘기를 들으셨군요. 일본은 그 일을 잊은 적이 없습니다. 그때부터 두 번째 공급처를 찾고 있죠. 차분하게. 체계적으로.
 
 059. MORI: Um que não pare os navios por causa de um barco de pesca.
@@ -301,7 +301,7 @@
      텔리스: 어떻게요?
 
 093. TOMÁS: A gente coloca o mesmo número falso, com os mesmos centavos, numa planilha do Ministério de Minas. Uma daquelas que vazam fácil, que circulam por e-mail sem ninguém perguntar de onde vieram.
-     토마스: 그 가짜 숫자를 센트까지 똑같이 광물에너지부 스프레드시트에도 넣는 거죠. 잘 새는 그런 거요. 어디서 왔는지 아무도 묻지 않고 이메일로 돌아다니는 거.
+     토마스: 그 가짜 숫자를 센트까지 똑같이 광업에너지부 스프레드시트에도 넣는 거죠. 잘 새는 그런 거요. 어디서 왔는지 아무도 묻지 않고 이메일로 돌아다니는 거.
 
 094. LUÍZA: Duas fontes confirmando a mesma mentira.
      루이자: 같은 거짓말을 확인해 주는 출처 둘.
@@ -430,8 +430,8 @@
 134. LUÍZA: Uma empresa de fachada. Feita pra participar de um leilão só, e desaparecer logo depois.
      루이자: 유령 회사네요. 입찰 하나에 참여하고 바로 사라지려고 만든.
 
-135. PRATES: E o procurador que registrou a Aurum é o mesmo que registrou a Meridian. As mesmas iniciais, L. S.
-     프라치스: 그리고 아우룸 등록 대리인이 메리디언 등록 대리인이랑 같아요. 똑같은 이니셜, L. S.
+135. PRATES: E o procurador que registrou a Aurum é o mesmo que abriu a conta da Meridian. As mesmas iniciais, L. S.
+     프라치스: 그리고 아우룸 등록 대리인이 메리디언 계좌를 연 대리인이랑 같아요. 똑같은 이니셜, L. S.
 
 136. TOMÁS: Então a Aurum não era cliente do Consultor. Era do Consultor.
      토마스: 그럼 아우룸은 컨설턴트의 고객이 아니었네요. 컨설턴트 소유였죠.
@@ -464,7 +464,7 @@
      프라치스: 레미 앤 어소시에이츠. 파리아 리마.
 
 146. LUÍZA: A doutora Beatriz Leme. A advogada do Valdemar.
-     루이자: 베아트리스 레미 변호사. 발데마르 변호사.
+     루이자: 베아트리스 레미 변호사. 발데마르 쪽 변호사요.
 
 147. TELES: Então o Consultor perdeu o leilão com uma empresa. E ganhou com outra, pela porta dos fundos.
      텔리스: 그럼 컨설턴트는 한 회사로 지고, 다른 회사로 뒷문으로 이긴 거네요.
@@ -476,4 +476,4 @@
      디투: 그 사람이 카이우 씨한테 말했다던 것처럼요, 박사님. "난 더 오래 뒀다."
 
 150. TOMÁS: Então está na hora de eu aprender a jogar como ele.
-     토마스: 그럼 이제 내가 그 사람처럼 두는 법을 배울 때가 됐네요.
+     토마스: 그럼 이제 제가 그 사람처럼 두는 법을 배울 때가 됐네요.

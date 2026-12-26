@@ -7,7 +7,7 @@
 > - 배경: 2027년 6월 21일(월)~22일(화). 스트라스부르 유럽의회 앞 트랙터 시위, 브라질 EU 대표부 회의실, 의회 위원회 공청회장, 일강(L'Ill) 강변
 > - 등장인물: Tomás, Luíza(전화), Dito(전화), Embaixadora Lúcia Barros(주EU 브라질 대사, 신규), Klaus Becker(독일, 첫 등장), Dufresne, Hélène Marchand(프랑스 출신 유럽의회 의원, 신규), Zé Raimundo(화상)
 > - 반영 현안: N12(메르코수르-EU 협정 2026년 5월 잠정 적용, 유럽의회의 EU 사법재판소 회부와 판단 대기), N18(COP30 이후 열대우림 기금)
-> - 역사 사례: H14 랍스터 전쟁(1961~63) — "랍스터가 뛰어서 움직이니 물고기라면 캥거루는 새" — 061~080 · "브라질은 진지한 나라가 아니다"의 실제 발화자(드골이 아닌 브라질 대사) — 071~080
+> - 역사 사례: H14 랍스터 전쟁(1961~63) — "랍스터가 뛰어서 움직이니 물고기라면 캥거루는 새" — 061~071 · "브라질은 진지한 나라가 아니다"의 실제 발화자(드골이 아닌 브라질 대사) — 072~080
 > - 기법 장면: 거짓말(역사의 오인용) — 001~020, 101~120 · 설득 — 101~130
 > - 난이도: B2+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 16단어 이상, 1턴 45단어 이내, 30단어 이상 장문 9턴 이상). 문서·방송 낭독도 같은 상한. 인용 낭독(003)도 같은 상한.
@@ -47,7 +47,7 @@
 009. TOMÁS: Essa mesma, Dito.
      토마스: 바로 그거예요, 디투.
 
-010. LÚCIA: Agora, o que importa. O acordo vale provisoriamente desde maio passado, mas o Tribunal de Justiça europeu ainda vai opinar, e ninguém sabe quando.
+010. LÚCIA: Agora, o que importa. O acordo vale provisoriamente desde maio do ano passado, mas o Tribunal de Justiça europeu ainda vai opinar, e ninguém sabe quando.
      루시아: 이제 중요한 얘기요. 협정은 작년 5월부터 잠정 적용 중이지만, 유럽 사법재판소가 아직 의견을 내야 하고, 그게 언제일지는 아무도 몰라요.
 
 011. TOMÁS: E se o tribunal disser que a divisão do acordo foi ilegal?
@@ -65,7 +65,7 @@
 015. TOMÁS: E a audiência de amanhã?
      토마스: 내일 공청회는요?
 
-016. LÚCIA: É na comissão de comércio internacional. A Marchand fala primeiro, com o tempo que quiser, e o Brasil tem dez minutos de resposta. Nem um segundo a mais, porque o presidente da comissão é famoso por cortar o microfone.
+016. LÚCIA: É na comissão de comércio internacional. A Marchand fala primeiro, com o tempo que quiser, e o Brasil tem dez minutos de resposta. Nem um segundo a mais, porque a presidente da comissão é famosa por cortar o microfone.
      루시아: 국제통상위원회에서 해요. 마르샹이 원하는 만큼 먼저 발언하고, 브라질은 10분 답변권이 있어요. 1초도 더는 없어요. 위원장이 마이크 끄기로 유명하거든요.
 
 017. TOMÁS: Dez minutos.
@@ -103,7 +103,7 @@
 027. BECKER: Caiu, eu sei. Mas eleitor não lê estatística, Herr Rangel. Eleitor lê faixa de trator.
      베커: 줄었죠, 압니다. 하지만 유권자는 통계를 안 읽어요, 랑제우 씨. 트랙터 현수막을 읽죠.
 
-028. TOMÁS: Então o que a Alemanha precisa?
+028. TOMÁS: Então do que a Alemanha precisa?
      토마스: 그럼 독일엔 뭐가 필요하죠?
 
 029. BECKER: Uma cláusula. Verificável. Uma cláusula que ligue o acordo comercial ao fundo das florestas. Ou seja, um mecanismo que funcione sozinho, e não uma promessa que dependa de boa vontade.
@@ -166,8 +166,8 @@
 048. DUFRESNE: ...O senhor sabe disso?
      뒤프렌: ...그걸 아세요?
 
-049. TOMÁS: Todo diplomata brasileiro que estudou a guerra da lagosta sabe. É quase uma piada interna do Itamaraty. Fora da casa, quase ninguém mais sabe.
-     토마스: 랍스터 전쟁을 공부한 브라질 외교관은 다 알죠. 이타마라치 안에선 거의 내부 농담이에요. 밖에선 거의 아무도 모르지만요.
+049. TOMÁS: Todo diplomata brasileiro que estudou a guerra da lagosta sabe. É praticamente uma piada interna do Itamaraty. Fora da casa, quase ninguém mais sabe.
+     토마스: 랍스터 전쟁을 공부한 브라질 외교관은 다 알죠. 이타마라치에선 사실상 내부 농담이에요. 밖에선 거의 아무도 모르지만요.
 
 050. DUFRESNE: E o senhor vai dizer isso amanhã? Na audiência?
      뒤프렌: 그걸 내일 공청회에서 말할 건가요?
@@ -207,8 +207,8 @@
 061. LUÍZA: Tomás, me explica essa história do canguru direito. Eu tô anotando pra Bia, porque ela tem um trabalho de história pra entregar e eu prometi ajudar.
      루이자: 토마스, 그 캥거루 얘기 제대로 설명해 줘요. 비아한테 적어 주려고요. 역사 숙제를 내야 하는데 도와주기로 약속했거든요.
 
-062. TOMÁS: Mil novecentos e sessenta e um. Pescadores franceses começam a pescar lagosta na costa de Pernambuco, perto da nossa costa, mas, segundo eles, em águas internacionais.
-     토마스: 1961년. 프랑스 어부들이 페르남부쿠 해안에서 랍스터를 잡기 시작해요. 우리 해안 근처지만, 그 사람들 말로는 공해에서요.
+062. TOMÁS: Mil novecentos e sessenta e um. Pescadores franceses começam a pescar lagosta no litoral de Pernambuco, a poucas milhas da nossa costa, mas, segundo eles, em águas internacionais.
+     토마스: 1961년. 프랑스 어부들이 페르남부쿠 앞바다에서 랍스터를 잡기 시작해요. 우리 해안에서 몇 해리 안 되는 곳이지만, 그 사람들 말로는 공해에서요.
 
 063. DITO: Na plataforma continental. Meu pai dizia que a lagosta era nossa, que nasceu e cresceu no nosso chão, e que o francês estava pescando no quintal dos outros. Ele ficava bravo só de lembrar, doutor.
      디투: 대륙붕에서요. 우리 아버지는 그 랍스터가 우리 거라고 하셨어요. 우리 땅에서 나고 자랐는데 프랑스 사람이 남의 마당에서 잡고 있다고요. 떠올리기만 해도 화를 내셨어요, 박사님.
@@ -318,7 +318,7 @@
 098. TOMÁS: Vou usar os números da França a favor da França. A gendarmaria fez um ótimo trabalho, e alguém precisa dizer isso em voz alta.
      토마스: 프랑스 숫자로 프랑스를 칭찬하는 거죠. 헌병대가 훌륭하게 해냈고, 누군가는 그걸 크게 말해 줘야 하니까요.
 
-099. DUFRESNE: Você é impossível.
+099. DUFRESNE: O senhor é impossível.
      뒤프렌: 당신은 못 말리겠네요.
 
 100. TOMÁS: Me dizem isso em várias línguas.
@@ -395,7 +395,7 @@
 123. TOMÁS: Rastreada do pasto ao porto. Os inspetores europeus podem visitar as fazendas quando quiserem, sem aviso prévio. Aliás, inspetores chineses visitaram fazendas brasileiras no mês passado e não encontraram nada. A porta está aberta, deputada.
      토마스: 목장에서 항구까지 추적됩니다. 유럽 검역관은 언제든 사전 통보 없이 농장을 방문하셔도 돼요. 참고로 지난달 중국 검역관들도 브라질 농장을 다녀갔는데 아무것도 못 찾았어요. 문은 열려 있습니다, 의원님.
 
-124. LÚCIA: Rangel, o presidente da comissão vai propor uma recomendação favorável ao tribunal, com a cláusula alemã incluída. Pela contagem que eu fiz, passa com folga.
+124. LÚCIA: Rangel, a presidente da comissão vai propor uma recomendação favorável ao tribunal, com a cláusula alemã incluída. Pela contagem que eu fiz, passa com folga.
      루시아: 랑제우, 위원장이 독일 조항을 넣어서 재판소에 우호적 권고를 내자고 제안할 거예요. 제가 세어 본 바로는 여유 있게 통과해요.
 
 125. TOMÁS: E a deputada?
@@ -418,8 +418,8 @@
 
 ### 마무리 (131~150) — 일강 강변의 청구서
 
-131. DUFRESNE: Bravo, monsieur. Em tantos anos de Parlamento, eu nunca tinha visto a Marchand perder a voz.
-     뒤프렌: 브라보예요. 의회에서 그 오랜 세월 동안 마르샹이 말문 막힌 건 처음 봐요.
+131. DUFRESNE: Bravo, monsieur. Em tantos anos acompanhando o Parlamento, eu nunca tinha visto a Marchand perder a voz.
+     뒤프렌: 브라보예요. 의회를 지켜본 그 오랜 세월 동안 마르샹이 말문 막힌 건 처음 봐요.
 
 132. TOMÁS: Ela não perdeu a voz. Perdeu uma frase.
      토마스: 말문이 막힌 게 아니라 문장 하나를 잃었죠.

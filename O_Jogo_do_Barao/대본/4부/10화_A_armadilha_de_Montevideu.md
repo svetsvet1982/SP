@@ -89,7 +89,7 @@
      토마스: 카이우.
 
 023. CAIO: Eu pensei muito no que ia dizer, sabe? No ônibus, no banho, de madrugada, olhando o rio da janela. Ensaiei umas dez versões, umas mais dignas, outras nem tanto. E esqueci todas no segundo em que te vi.
-     카이우: 무슨 말 할지 진짜 많이 생각했어. 버스에서, 샤워하면서, 새벽에 창밖 강을 보면서. 열 가지 버전쯤 연습했지. 좀 품위 있는 것도, 별로인 것도. 그런데 널 보는 순간 다 잊어버렸다.
+     카이우: 무슨 말 할지 진짜 많이 생각했어. 버스에서, 샤워하면서, 새벽에 창밖 강을 보면서. 열 가지 버전쯤 연습했지. 좀 품위 있는 것도, 별로인 것도. 그런데 널 보는 순간 다 잊어버렸어.
 
 024. TOMÁS: Então começa pelo Lucas. O resto pode esperar.
      토마스: 그럼 루카스부터 얘기해. 나머진 기다려도 돼.
@@ -103,8 +103,8 @@
 027. CAIO: Você sabe?
      카이우: 알고 있어?
 
-028. TOMÁS: Ele me contou, na Faria Lima, todo satisfeito. Disse que você fugiu dele e acabou indo morar justamente no andar de baixo. Achou graça.
-     토마스: 그 사람이 말해 줬어. 파리아 리마에서, 아주 흡족해하면서. 네가 자기한테서 도망쳐 놓고 하필 바로 아래층에 살게 됐다고. 재밌어하더라.
+028. TOMÁS: Ele me contou, na Faria Lima, todo satisfeito. Disse que você fugiu dele e acabou indo morar justamente dois andares abaixo. Achou graça.
+     토마스: 그 사람이 말해 줬어. 파리아 리마에서, 아주 흡족해하면서. 네가 자기한테서 도망쳐 놓고 하필 두 층 아래에 살게 됐다고. 재밌어하더라.
 
 029. CAIO: Ele acha que foi acaso, que eu sou um coitado sem opção. Não foi acaso, Tomás. Eu escolhi o prédio. Eu escolhi o andar.
      카이우: 그 사람은 우연인 줄 알아. 내가 선택지 없는 불쌍한 놈인 줄 알지. 우연 아니야, 토마스. 내가 그 건물을 골랐어. 층도 내가 골랐고.
@@ -113,7 +113,7 @@
      토마스: 왜?
 
 031. CAIO: Porque ele me ofereceu emprego. De contador. Com aquele jeito dele, quase carinhoso: "Já que você vai fugir, meu filho, foge trabalhando pra mim."
-     카이우: 일자리를 제안했거든. 회계 담당. 그 사람 특유의, 거의 다정한 말투로. "어차피 도망칠 거면, 얘야, 나 밑에서 일하면서 도망쳐."
+     카이우: 일자리를 제안했거든. 회계 담당. 그 사람 특유의, 거의 다정한 말투로. "어차피 도망칠 거면, 얘야, 내 밑에서 일하면서 도망쳐."
 
 032. TOMÁS: E você aceitou.
      토마스: 그리고 받아들였고.
@@ -160,7 +160,7 @@
 046. SOFÍA: O lorde Ponsonby. Que disse, segundo a tradição, que o Uruguai seria um algodão entre dois cristais. A frase mais famosa que um estrangeiro já falou sobre nós.
      소피아: 폰선비 경. 전해지기로는 우루과이가 두 크리스털 사이의 솜이 될 거라고 했지. 외국인이 우리에 대해 한 말 중에 제일 유명한 말이야.
 
-047. CAIO: Pra o Brasil e a Argentina não se quebrarem um no outro.
+047. CAIO: Pra que o Brasil e a Argentina não se quebrassem um no outro.
      카이우: 브라질이랑 아르헨티나가 서로 부딪혀 깨지지 않게.
 
 048. SOFÍA: E o algodão, com o tempo, aprendeu a ouvir os dois cristais ao mesmo tempo. É o nosso ofício. Por isso, Tomás, você sempre me liga primeiro, antes de ligar pra Buenos Aires.
@@ -393,7 +393,7 @@
      토마스: 아무도 체포하러 가는 게 아니에요, 루이자. 파리아 리마 때부터 그 사람이 빚진 커피 한 잔 마시러 가죠. 그리고 그 사람이 상황을 깨닫는 동안 얼굴을 보려고요.
 
 123. SÁ: Tomás. Que surpresa agradável. Eu achei que ia ver seis delegações, uns discursos chatos e uma assinatura. Vejo só você.
-     사: 토마스. 반가운 놀라움이군요. 대표단 여섯에, 지루한 연설 몇 개, 서명식을 볼 줄 알았는데. 당신만 보이네요.
+     사: 토마스. 뜻밖에 반갑군요. 대표단 여섯에, 지루한 연설 몇 개, 서명식을 볼 줄 알았는데. 당신만 보이네요.
 
 124. TOMÁS: A reunião foi ontem à noite. Na casa de uma uruguaia, em Pocitos. Com empanadas.
      토마스: 회의는 어젯밤이었어요. 포시토스의 우루과이 사람 집에서. 엠파나다랑.
@@ -422,7 +422,7 @@
      사: 그녀는 날 지켜 준 적이 없어요, 친구. 늘 자기 자신을 지켰죠. 내가 감탄할 만큼 우아하게. 90년처럼.
 
 132. TOMÁS: Em noventa ela entregou o bilhete. Em vinte e quatro, escreveu a nota. É sempre ela que segura a caneta, e nunca é o nome dela que aparece no papel. Isso acabou hoje.
-     토마스: 90년엔 쪽지를 건넸고, 24년엔 그 메모를 썼죠. 펜을 쥐는 건 늘 그녀인데, 종이에 나오는 건 한 번도 그녀 이름이 아니었어요. 그건 오늘로 끝났어요.
+     토마스: 90년엔 쪽지를 건넸고, 24년엔 제네바 쪽지를 썼죠. 펜을 쥐는 건 늘 그녀인데, 종이에 나오는 건 한 번도 그녀 이름이 아니었어요. 그건 오늘로 끝났어요.
 
 133. SÁ: E agora? Vai me prender aqui, no Uruguai, num salão vazio, com uma xícara de café na mão? Seria uma foto muito bonita.
      사: 그래서 이제? 여기 우루과이에서, 텅 빈 연회장에서, 커피잔 든 날 체포하게요? 사진은 아주 근사하겠네요.
@@ -449,7 +449,7 @@
      카이우: 그럼 난, 토마스? 5층으로 돌아가? 아무것도 못 본 척하고?
 
 141. TOMÁS: Não. Hoje você, a Marta e o Lucas dormem na casa da Sofía, longe daquele prédio. Amanhã cedo, Brasília. Acabou o quinto andar, Caio. Você não deve mais nada a ele.
-     토마스: 아니. 오늘은 너랑 마르타랑 루카스는 그 건물에서 멀리, 소피아 집에서 자. 내일 아침 일찍 브라질리아. 5층은 끝났어, 카이우. 넌 이제 그 사람한테 빚진 거 없어.
+     토마스: 아니. 오늘 밤엔 너랑 마르타랑 루카스 모두 그 건물에서 멀리 떨어진 소피아 집에서 자. 내일 아침 일찍 브라질리아. 5층은 끝났어, 카이우. 넌 이제 그 사람한테 빚진 거 없어.
 
 142. PRATES: Com proteção à testemunha, desde o aeroporto. E o caderno vai direto pro inquérito, com cadeia de custódia e tudo.
      프라치스: 공항에서부터 증인 보호를 받고요. 공책은 증거 보관 절차까지 다 밟아서 바로 수사로 넘어가요.

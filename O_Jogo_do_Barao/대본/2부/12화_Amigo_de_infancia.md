@@ -7,7 +7,7 @@
 > - 배경: 2027년 2월 17일(수) 밤 — 아사술 바 「베이루트」 / 디투의 차 안 · 2027년 3월 16일(화) — 보아비스타 북부사령부 강당, 브랑쿠강 강변
 > - 등장인물: Tomás, Caio, Helena, Prates, Dito, Luíza, Vera, Brandão, Persaud, Rivas, Tuxaua Arlindo, Sofía, Menon(화상)
 > - 반영 현안: N9·N10(판결 이후 국경 협력), N4(허위정보 조직). 척수성 근위축증(AME) 유전자 치료제의 고가 문제는 브라질의 실제 사회 문제
-> - 제도 사례: 조직범죄법(2013)의 '통제된 작전'과 '사법 협력 감형(colaboração premiada)' — 061~080
+> - 제도 사례: 조직범죄법(2013)의 '통제된 작전'과 '사법 협력 감형(colaboração premiada)' — 065~080
 > - 기법 장면: 배신(고백) — 021~060 · **공갈(토마스가 처음으로 쓰는 공갈)** — 081~100 · 설득 — 101~130(선언)
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 15단어 이상, 1턴 40단어 이내, 30단어 이상 장문 8턴 이상). 문서·방송 낭독도 같은 상한(선언문 낭독: 112).
@@ -20,7 +20,7 @@
 ### 도입 (001~020) — 같은 바, 같은 테이블
 
 001. CAIO: Barãozinho! Duas noites seguidas no Beirute, hein? Desse jeito eu vou começar a achar que você sente saudade de mim. Ou do quibe, que convenhamos, é bem melhor que eu.
-     카이우: 꼬마 남작! 이틀 연속 베이루트라니, 응? 이러다간 너 나 보고 싶었던 걸로 생각하겠다. 아니면 키베겠지. 솔직히 키베가 나보다 훨씬 낫잖아.
+     카이우: 꼬마 남작! 이틀 연속 베이루트라니, 응? 이러다간 네가 나 보고 싶어서 그러는 줄 알겠다. 아니면 키베겠지. 솔직히 키베가 나보다 훨씬 낫잖아.
 
 002. TOMÁS: Senta, Caio.
      토마스: 앉아, 카이우.
@@ -108,7 +108,7 @@
 029. CAIO: Aí apareceu um homem. Num jantar em São Paulo, desses de empresário. Disse que era consultor, que admirava o meu trabalho, que o Brasil precisava de gente como eu, gente séria.
      카이우: 그때 한 남자가 나타났어. 상파울루의 사업가들 저녁 자리에서. 자기는 컨설턴트래. 내 일을 존경한다고, 브라질엔 나 같은 사람, 진지한 사람이 필요하다고.
 
-030. CAIO: Uma semana depois, a clínica ligou. Remédio pago. Dez milhões, à vista, por uma fundação desconhecida que eu nunca tinha ouvido falar. Eu chorei no telefone.
+030. CAIO: Uma semana depois, a clínica ligou. Remédio pago. Dez milhões, à vista, por uma fundação da qual eu nunca tinha ouvido falar. Eu chorei no telefone.
      카이우: 일주일 뒤에 병원에서 전화가 왔어. 약값이 지불됐다고. 1천만을 일시불로, 들어 본 적도 없는 재단이. 전화기 붙잡고 울었어.
 
 031. TOMÁS: E o preço?
@@ -249,7 +249,7 @@
      프라치스: 이렇게 돌아가요. 경찰이 작은 물고기만 잡는 대신 조직을 안에서 추적하려고 당신 체포를 미루는 거예요. 전부 법원 허가 아래, 철저히 비공개로요, 멘동사 씨.
 
 076. HELENA: Na prática, você continua no Planalto, na mesma sala. Continua falando com o Consultor. Mas o que você passa pra ele, a partir de hoje, quem escolhe somos nós, palavra por palavra.
-     엘레나: 실제로는 당신은 같은 방, 대통령실에 계속 있고, 컨설턴트와 계속 연락해요. 하지만 오늘부터 그 사람한테 뭘 넘길지는 우리가 한 마디 한 마디 정해요.
+     엘레나: 실제로는 대통령실 같은 방에 계속 있으면서, 컨설턴트와도 계속 연락해요. 하지만 오늘부터 그 사람한테 뭘 넘길지는 우리가 한 마디 한 마디 정해요.
 
 077. CAIO: Em outras palavras, vocês querem que eu vire agente duplo. Igual em filme.
      카이우: 다시 말해 날 이중첩자로 만들고 싶은 거군요. 영화에서처럼.
@@ -352,7 +352,7 @@
 109. VERA: Pelo Brasil, assino como anfitriã e testemunha, com muito orgulho.
      베라: 브라질은 주최국이자 증인으로, 큰 자부심을 갖고 서명합니다.
 
-110. VERA: E, se me permitem, digo uma coisa fora do roteiro. A ideia desta comissão não foi minha, apesar da minha assinatura estar aqui em cima. Foi do ministro Rangel, e ele merece ouvir isso.
+110. VERA: E, se me permitem, digo uma coisa fora do roteiro. A ideia desta comissão não foi minha, apesar de a minha assinatura estar aqui em cima. Foi do ministro Rangel, e ele merece ouvir isso.
      베라: 그리고 허락해 주신다면 시나리오에 없는 말을 하나 하죠. 제 서명이 맨 위에 있지만, 이 위원회 아이디어는 제 것이 아니었어요. 랑제우 외교관 거였죠. 그 사람은 이 말을 들을 자격이 있어요.
 
 111. LUÍZA: Ela disse isso? Em público? No microfone? Eu preciso gravar isso pra mostrar pra Helena.

@@ -8,7 +8,7 @@
 > - 등장인물: Tomás, Luíza, Dito, Marina(전화), Dra. Regina Macedo(국가석유청 입찰 국장, 신규), Cacique Edmilson Karipuna(카리푸나족 추장, 신규), Mark Delaney(미국 석유 메이저 로비스트, 신규), Becker(화상), Dufresne(전화), Persaud
 > - 반영 현안: N18(적도 연안 해저유전 — 2025년 아마존 하구 시추 인허가, COP30 이후 열대우림 기금), N10(판결 이후 가이아나 해역 유전)
 > - 역사 사례: 없음(현안 집중 회차)
-> - 기법 장면: 음모(입찰 조작) — 021~060 · 공갈(환경 스캔들) — 041~060 · 설득 — 101~130
+> - 기법 장면: 음모(입찰 조작) — 021~060 · 공갈(환경 스캔들) — 036~060 · 설득 — 101~130
 > - 난이도: C1 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 17단어 이상, 1턴 50단어 이내, 30단어 이상 장문 10턴 이상). 문서·방송 낭독도 같은 상한. 델라니는 매끄러운 영업 화법.
 > - 복선 설치: 유령 컨소시엄 '이퀘토리얼 오프쇼어'(L. S.)(→4부 8화) · 환경단체와 입찰자를 동시에 후원한 손(→4부 8화) · 페르사우드의 증언(→4부 8화)
@@ -35,8 +35,8 @@
 005. MARINA: Por quê? Ele te convidou. Foi ele que abriu a porta, Tomás, e uma porta dessas não fica aberta pra sempre.
      마리나: 왜? 초대했잖아. 문을 연 건 그 사람이야, 토마스. 그런 문은 영원히 열려 있지 않아.
 
-006. TOMÁS: Porque quem vai a um convite sem cartas na mão, joga com as cartas do anfitrião. E o anfitrião, nesse caso, passou trinta anos embaralhando o baralho.
-     토마스: 손에 패도 없이 초대에 가면 주인 패로 두게 되니까. 그리고 이번 주인은 30년 동안 그 카드를 섞어 온 사람이야.
+006. TOMÁS: Porque quem vai a um convite sem cartas na mão joga com as cartas do anfitrião. E o anfitrião, nesse caso, passou mais de trinta anos embaralhando essas cartas.
+     토마스: 손에 패도 없이 초대에 응하면 주인이 준 패로 치게 되니까. 그리고 이번 주인은 30년 넘게 그 패를 섞어 온 사람이야.
 
 007. LUÍZA: E que cartas você quer?
      루이자: 무슨 패를 원하는데요?
@@ -50,11 +50,11 @@
 010. TOMÁS: A Margem Equatorial.
      토마스: 적도 연안이군요.
 
-011. LUÍZA: Cinco blocos. Ao lado de onde a Petrobras perfura desde dois mil e vinte e cinco, depois daquela briga enorme pela licença. E perto da fronteira marítima com a Guiana.
-     루이자: 광구 다섯 개. 페트로브라스가 그 엄청난 인허가 싸움 끝에 2025년부터 시추하는 곳 옆이에요. 그리고 가이아나 해양 경계 근처고요.
+011. LUÍZA: Cinco blocos. Ao lado de onde a Petrobras perfura desde dois mil e vinte e cinco, depois daquela briga enorme pela licença. E perto da fronteira marítima com a Guiana Francesa.
+     루이자: 광구 다섯 개. 페트로브라스가 그 엄청난 인허가 싸움 끝에 2025년부터 시추하는 곳 옆이에요. 그리고 프랑스령 기아나와의 해양 경계 근처고요.
 
 012. DITO: Petróleo e fronteira. Isso nunca dá coisa boa. Meu pai dizia que onde tem óleo embaixo da terra, tem confusão em cima dela.
-     디투: 석유랑 국경이라. 그건 늘 좋은 꼴을 못 봐요. 우리 아버지가 그랬죠. 땅 밑에 기름이 있으면 땅 위엔 난리가 난다고.
+     디투: 석유랑 국경이라. 그 둘이 엮이면 좋은 꼴을 못 봐요. 우리 아버지가 그랬죠. 땅 밑에 기름이 있으면 땅 위엔 난리가 난다고.
 
 013. LUÍZA: E tem uma coisa estranha. Três empresas desistiram de concorrer na semana passada, uma atrás da outra, em quatro dias. Todas pelo mesmo motivo: "pressão ambiental".
      루이자: 그리고 이상한 게 있어요. 지난주 세 회사가 나흘 사이에 줄줄이 입찰을 포기했어요. 전부 같은 이유로요. "환경 압박".
@@ -78,12 +78,12 @@
      루이자: 맞혀 봐요.
 
 020. TOMÁS: Delaware. Com um procurador de iniciais L. S.
-     토마스: 델라웨어. 이니셜 L. S.인 대리인과 함께.
+     토마스: 델라웨어. 대리인 이니셜은 L. S.고요.
 
 ### 장면1 (021~060) — 경쟁자가 사라지는 입찰
 
 021. REGINA: Rangel. A Luíza me disse que você queria ver os documentos do leilão. Você está afastado, sabia? Formalmente, eu nem deveria estar falando com você.
-     헤지나: 랑제우. 루이자가 입찰 서류를 보고 싶어 한다더군요. 정지 상태인 거 알죠? 공식적으로는 이렇게 얘기하는 것조차 안 되는 거예요.
+     헤지나: 랑제우. 루이자 말로는 당신이 입찰 서류를 보고 싶어 한다던데요. 정지 상태인 거 알죠? 공식적으로는 이렇게 얘기하는 것조차 안 되는 거예요.
 
 022. TOMÁS: Sei, doutora. Por isso eu vim pela porta dos fundos, sem crachá, sem agenda e sem pedir café, pra não deixar rastro na portaria.
      토마스: 압니다, 국장님. 그래서 뒷문으로 왔어요. 출입증도, 일정도 없이, 커피도 안 청하고요. 안내 데스크에 흔적 안 남기려고.
@@ -95,7 +95,7 @@
      토마스: 국장님도 세 회사가 같은 주에 포기한 게 이상하다고 생각하시니까요. 그리고 지금 아무도 들여다보지 않으면, 나중에 책임지는 건 제가 아니라 석유청이니까요.
 
 025. REGINA: ...Acho.
-     헤지나: ...그렇죠.
+     헤지나: ...이상하긴 하죠.
 
 026. LUÍZA: E o consórcio Equatorial? Quem são os sócios?
      루이자: 이퀘토리얼 컨소시엄은요? 지분 보유자가 누구죠?
@@ -220,7 +220,7 @@
      에드밀송: 한 곳도요. 런던에서 멋진 현수막에 멋진 사진 찍으며 시위했죠. 티셔츠엔 원주민 그림까지 그려 놓고. 우린 여기 사는데, 여기 온 사람은 없었어요.
 
 066. TOMÁS: E se o petróleo viesse com condição? Uma parte do dinheiro indo pro mangue, todo ano, sem depender de governo. E vocês decidindo como gastar.
-     토마스: 석유에 조건이 붙는다면요? 돈 일부가 정부 사정과 상관없이 매년 맹그로브로 가고. 그 쓰임을 여러분이 정하는.
+     토마스: 석유에 조건이 붙는다면요? 돈 일부가 정부 사정과 상관없이 매년 맹그로브로 가고, 그 쓰임은 여러분이 정하는 거죠.
 
 067. EDMILSON: A gente decidindo? Isso nunca aconteceu, nem com governo, nem com empresa, nem com ONG. Sempre vem alguém de fora decidir por nós e depois vai embora, e quem fica com o problema somos nós.
      에드밀송: 우리가 정한다고요? 그런 적은 한 번도 없었어요. 정부도, 회사도, NGO도. 늘 밖에서 누가 와서 우리 대신 정하고는 떠나 버리고, 문제는 우리한테 남죠.
@@ -390,7 +390,7 @@
      헤지나: 결과입니다. 회사들이 참석한 공개 회의에서 낭독합니다. 1번 광구: 미국 회사. 서명 보너스: 최저가의 네 배.
 
 122. LUÍZA: Quatro vezes. Com competição, o Brasil ganhou quatro vezes mais. Era isso que o consórcio sem rosto ia tirar do país, em silêncio, sem ninguém notar.
-     루이자: 네 배라. 경쟁이 붙으니 브라질이 네 배를 더 벌었네요. 얼굴 없는 컨소시엄이 아무도 모르게 조용히 이 나라에서 빼 가려던 게 바로 그거였어요.
+     루이자: 네 배라. 경쟁이 붙으니 브라질이 네 배를 받았네요. 얼굴 없는 컨소시엄이 아무도 모르게 조용히 이 나라에서 빼 가려던 게 바로 그거였어요.
 
 123. REGINA: Blocos dois e três: as que tinham desistido e voltaram. Bloco quatro: Petrobras. Bloco cinco: sem oferta.
      헤지나: 2번, 3번 광구: 포기했다가 돌아온 회사들. 4번: 페트로브라스. 5번: 응찰 없음.
@@ -443,7 +443,7 @@
      페르사우드: 아니요. 장관이 당장 체포하라고 했어요. 하지만 경찰이 호텔에 갔을 땐 이미 출국한 뒤였죠.
 
 139. TOMÁS: Como ele era?
-     토마스: 어떻게 생겼었어요?
+     토마스: 어떤 사람이었어요?
 
 140. PERSAUD: Sessenta e poucos anos. Elegante, muito educado, do tipo que levanta quando uma mulher entra na sala. Falava inglês com sotaque de Oxford e português de Brasília.
      페르사우드: 예순 남짓. 우아하고, 아주 예의 바르고. 여자가 방에 들어오면 일어서는 그런 사람이요. 옥스퍼드 억양 영어에 브라질리아 포르투갈어.
@@ -469,8 +469,8 @@
 147. PERSAUD: O senhor sabe quem é, não sabe?
      페르사우드: 누군지 아시죠?
 
-148. TOMÁS: Sei, doutora. E agora eu tenho cartas na mão.
-     토마스: 압니다, 박사님. 그리고 이제 제 손에 패가 생겼네요.
+148. TOMÁS: Sei, embaixadora. E agora eu tenho cartas na mão.
+     토마스: 압니다, 대사님. 그리고 이제 제 손에 패가 생겼네요.
 
 149. LUÍZA: Você vai à Faria Lima?
      루이자: 파리아 리마에 갈 거예요?

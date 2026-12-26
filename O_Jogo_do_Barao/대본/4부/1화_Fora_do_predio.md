@@ -7,7 +7,7 @@
 > - 배경: 2027년 8월 6일(금)~9일(월). 아사술 108블록 세우 로렌수의 선술집, 연방경찰 청사 복도(엘레나 소환), 마리나의 차, 밤의 선술집
 > - 등장인물: Tomás, Luíza, Dito, Marina, Prates, Helena, Seu Lourenço(선술집 주인, 신규), Amara Okafor(나이지리아 대사, 첫 등장), Rosa Benítez(파라과이 이타이푸 협상 대표, 첫 등장)
 > - 반영 현안: N16(이타이푸 부속서 C — 극중 '1년 임시 연장 후 2027년 12월 만료'), 남대서양 해저 케이블(4부 7화 예고)
-> - 역사 사례: H16 아라시 지 카르발류(함부르크 영사관, 1938~42)와 소우자 단타스(비시 프랑스 대사), 1937년 비밀 회람 1.127호 — 041~066 · H25 사보이아 사건(재언급) — 067~070
+> - 역사 사례: H16 아라시 지 카르발류(함부르크 영사관, 1938~42)와 소우자 단타스(비시 프랑스 대사), 1937년 비밀 회람 1.127호 — 046~066 · H25 사보이아 사건(재언급) — 067~070
 > - 기법 장면: 비밀(비공식 작전) — 071~110 · 설득 — 111~130
 > - 난이도: **C1** · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 17단어 이상, 1턴 50단어 이내, 30단어 이상 장문 10턴 이상). 문서·방송 낭독도 같은 상한. 오카포르는 격식 있는 영어식 포어, 로사는 과라니어 감탄사(Che ra'a, Nde)만 섞는다.
@@ -216,8 +216,8 @@
 064. TOMÁS: É exatamente isso que eu preciso saber antes de abrir a caixa inteira. Porque, dependendo da resposta, o que tem lá dentro vira prova ou vira desculpa.
      토마스: 바로 그걸 상자를 다 열기 전에 알아야 해요. 답에 따라 그 안에 든 게 증거가 될 수도, 변명이 될 수도 있으니까요.
 
-065. DITO: E teve também o embaixador Souza Dantas, na França ocupada. Esse deu centenas de vistos contra as ordens do Rio, e não escondia, não, assinava com o próprio nome.
-     디투: 그리고 소우자 단타스 대사도 있었죠, 점령된 프랑스에서. 그분은 리우의 명령을 어기고 비자를 수백 장 내줬어요. 숨기지도 않았어요, 자기 이름으로 서명했죠.
+065. DITO: E teve também o embaixador Souza Dantas, na França de Vichy. Esse deu centenas de vistos contra as ordens do Rio, e não escondia, não, assinava com o próprio nome.
+     디투: 그리고 소우자 단타스 대사도 있었죠, 비시 프랑스에서. 그분은 리우의 명령을 어기고 비자를 수백 장 내줬어요. 숨기지도 않았어요, 자기 이름으로 서명했죠.
 
 066. LUÍZA: E foi punido por isso. Processo administrativo. E morreu esquecido em Paris, enquanto o Itamaraty fingia que ele nunca tinha existido.
      루이자: 그리고 그 때문에 처벌받았죠. 징계 절차. 그리고 파리에서 잊힌 채 죽었어요. 이타마라치는 그런 사람이 없었던 척하는 동안.
@@ -235,7 +235,7 @@
      마리나: 그리고 넌 네가 그 명단에 있다고 생각해?
 
 071. TOMÁS: Não. Eu acho que, fora do prédio, eu posso fazer o que eles fizeram sem ninguém me cobrar protocolo. É uma diferença pequena, mas é a que me interessa agora.
-     토마스: 아니. 내 생각엔, 건물 밖에선 그 사람들이 한 걸 아무도 내게 절차를 따지지 않고 할 수 있다는 거야. 작은 차이지만, 지금 나한테 중요한 건 그거야.
+     토마스: 아니. 내 생각은, 건물 밖에선 아무도 절차를 따지지 않으니까 그 사람들이 한 일을 나도 할 수 있다는 거야. 작은 차이지만, 지금 나한테 중요한 건 그거야.
 
 072. LUÍZA: E o que você vai fazer?
      루이자: 그래서 뭘 할 건데요?
@@ -261,7 +261,7 @@
 079. TOMÁS: Montar um núcleo fora do núcleo. Gente que não está no organograma de ninguém, que não aparece em folha de ponto, e que, se alguém perguntar, só estava tomando café comigo.
      토마스: 전담반 밖의 전담반을 만드는 거예요. 누구의 조직도에도 없고, 출근부에도 안 나오는 사람들로. 누가 물으면 그냥 나랑 커피 마시고 있었을 뿐인 사람들.
 
-080. DITO: Igualzinho a dona Aracy fazia, né? Com quem ela confiava, de boca fechada, e bem longe da mesa do cônsul.
+080. DITO: Igualzinho ao que a dona Aracy fazia, né? Com gente em quem ela confiava, de boca fechada, e bem longe da mesa do cônsul.
      디투: 아라시 여사가 하던 거랑 똑같네요? 믿는 사람들이랑, 입 꾹 다물고, 영사 책상에서 멀찍이.
 
 081. LOURENÇO: Doutor, desculpa interromper, mas tem uma senhora estrangeira lá fora procurando o senhor. Bem vestida, motorista esperando na esquina. Disse que é embaixadora.
@@ -270,7 +270,7 @@
 082. TOMÁS: Aqui? No boteco?
      토마스: 여기요? 선술집에?
 
-083. LOURENÇO: Pois é. Ela disse que foi informada que o senhor agora despacha na terceira mesa, e eu não tive coragem de dizer que não.
+083. LOURENÇO: Pois é. Ela disse que foi informada de que o senhor agora despacha na terceira mesa, e eu não tive coragem de dizer que não.
      로렌수: 그러게요. 박사님이 요즘 세 번째 테이블에서 업무 보신다고 들었대요. 아니라고 말할 용기가 안 나더라고요.
 
 084. OKAFOR: Ministro Rangel. Amara Okafor, embaixadora da Nigéria. Peço desculpas por invadir o seu escritório desta maneira, sem agendamento prévio, o que não é do meu feitio.
@@ -280,7 +280,7 @@
      토마스: 제 사무실엔 이제 철판 빵과 융드립 커피가 있습니다, 대사님. 앉으시죠. 의자는 딱딱해도 정직합니다.
 
 086. OKAFOR: Eu vim aqui, ministro, justamente porque o senhor não está mais no governo. Isso, para mim, é uma vantagem considerável, se me permite a franqueza.
-     오카포르: 당신이 더 이상 정부에 없기 때문에 온 거예요. 솔직히 말씀드려도 된다면, 저한텐 그게 상당한 장점이거든요.
+     오카포르: 외교관님, 바로 당신이 더 이상 정부에 없기 때문에 온 거예요. 솔직히 말씀드려도 된다면, 저한텐 그게 상당한 장점이거든요.
 
 087. TOMÁS: Pra mim também, às vezes.
      토마스: 저한테도 가끔은요.
@@ -316,10 +316,10 @@
      토마스: 그리고 브라질 쪽에서 누가 엿듣고 있다고 보시는군요.
 
 098. OKAFOR: Acho que os nossos cabos também estão sendo escutados, como os seus telegramas foram. Eu li sobre a Guiana, ministro. Com bastante atenção, aliás.
-     오카포르: 우리 케이블도 도청되고 있다고 봐요. 당신네 전문이 그랬던 것처럼요. 기아나 얘기 읽었어요, 외교관님. 그것도 꽤 주의 깊게.
+     오카포르: 우리 케이블도 도청되고 있다고 봐요. 당신네 전문이 그랬던 것처럼요. 가이아나 얘기 읽었어요, 외교관님. 그것도 꽤 주의 깊게.
 
 099. TOMÁS: Quem contou da Guiana?
-     토마스: 기아나 얘긴 누가 해 줬어요?
+     토마스: 가이아나 얘긴 누가 해 줬어요?
 
 100. OKAFOR: Uma francesa muito elegante, num jantar em Abuja. Ela me disse, entre a sobremesa e o licor: "Problema que ninguém resolve? Procure o homem da terceira mesa."
      오카포르: 아주 우아한 프랑스 여자요, 아부자의 만찬에서. 디저트와 리큐어 사이에 이러더군요. "아무도 못 푸는 문제가 있으면 세 번째 테이블의 남자를 찾아가라."
@@ -424,7 +424,7 @@
 132. LUÍZA: O seu boteco virou ministério, seu Lourenço.
      루이자: 선술집이 부처가 됐네요, 로렌수 씨.
 
-133. ROSA: Senhor Rangel. Rosa Benítez, negociadora paraguaia de Itaipu. Nós nunca nos falamos, e eu achei que nunca fôssemos nos falar. Che ra'a, até hoje.
+133. ROSA: Senhor Rangel. Rosa Benítez, negociadora paraguaia de Itaipu. Nós nunca nos falamos, e eu achei que nunca iríamos nos falar. Che ra'a, até hoje.
      로사: 랑제우 씨. 로사 베니테스, 파라과이 이타이푸 협상 대표예요. 우린 대화한 적이 없죠. 앞으로도 그럴 일 없을 줄 알았어요. 친구여, 오늘까진.
 
 134. TOMÁS: Senhora Benítez. Eu sei quem a senhora é, claro. Mas Itaipu nunca foi meu assunto, nem quando eu estava dentro do prédio.
@@ -433,8 +433,8 @@
 135. ROSA: Por isso mesmo eu vim. O senhor não tem as mãos sujas de Itaipu, e no seu governo isso é quase uma raridade.
      로사: 바로 그래서 왔어요. 당신 손엔 이타이푸 때가 안 묻었으니까. 당신네 정부에선 그게 거의 희귀한 일이죠.
 
-136. TOMÁS: E o que a senhora precisa de um diplomata afastado, que hoje não assina nem a conta do café?
-     토마스: 오늘은 커피값 영수증에도 서명 못 하는 정지된 외교관한테 뭐가 필요하신데요?
+136. TOMÁS: E o que a senhora quer de um diplomata afastado, que hoje não assina nem a conta do café?
+     토마스: 오늘은 커피값 영수증에도 서명 못 하는 정지된 외교관한테 뭘 원하시는데요?
 
 137. ROSA: De alguém que me diga a verdade. Porque o seu governo não diz, e já faz tempo que não diz.
      로사: 사실을 말해 줄 사람이요. 당신네 정부는 안 하니까. 안 한 지도 꽤 됐고요.
