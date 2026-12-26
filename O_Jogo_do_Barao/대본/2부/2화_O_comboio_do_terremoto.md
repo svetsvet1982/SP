@@ -7,7 +7,7 @@
 > - 배경: 2026년 12월 18일(금)~19일(토). 보아비스타 북부사령부 회의실(브라질리아 화상 연결), 파카라이마 세관 창고, BV-8 표지석, 밤의 사령부
 > - 등장인물: Tomás, Luíza, Brandão, Aline, Rivas, Prates(연방경찰), Helena·Vera·Teles(화상), Dito(전화)
 > - 반영 현안: N9(베네수엘라 임시정부, 지진 이재민). 야노마미 원주민 보호구역 불법 금 채굴과 수은 유입은 2023년 보건 비상사태 이후 지속되는 실제 문제를 각색
-> - 역사 사례: 없음. 야노마미 보건 비상사태(2023)를 배경 정보로만 언급 — 061~068
+> - 역사 사례: 없음. 야노마미 보건 비상사태(2023)를 배경 정보로만 언급 — 035~041
 > - 기법 장면: 거짓말(호송대 목록) — 021~060 · 설득 — 101~126(통과 대신 공군 수송)
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 15단어 이상, 1턴 40단어 이내, 30단어 이상 장문 8턴 이상). 문서·방송 낭독도 같은 상한(문서 낭독: 014).
@@ -73,8 +73,8 @@
 018. VERA: Aqui diz trinta geradores.
      베라: 여기엔 발전기 30대라고 돼 있어요.
 
-019. LUÍZA: Então a conta não fecha, chanceler. Trinta geradores pequenos funcionam um ano inteiro com dois caminhões-tanque, quer dizer, dois. Não doze.
-     루이자: 그럼 계산이 안 맞아요, 장관님. 소형 발전기 30대면 탱크로리 2대로 1년 내내 돌려요. 그러니까 2대예요. 12대가 아니라.
+019. LUÍZA: Então a conta não fecha, chanceler. Trinta geradores pequenos funcionam uns dois meses com dois caminhões-tanque, quer dizer, dois. Não doze.
+     루이자: 그럼 계산이 안 맞아요, 장관님. 소형 발전기 30대면 탱크로리 2대로 두 달은 돌려요. 그러니까 2대예요. 12대가 아니라.
 
 020. TOMÁS: Então tem dez caminhões-tanque que não estão levando o que dizem levar.
      토마스: 그럼 탱크로리 10대는 싣는다고 한 걸 안 싣고 있는 거네요.
@@ -127,7 +127,7 @@
      프라치스: 바로 그거예요. 그 길이 야노마미 원주민 보호구역 근처를 지나요. 단속을 그렇게 해도 불법 금 채굴이 실제로 멈춘 적 없는 곳이죠.
 
 036. ALINE: Desculpem a interrupção, mas isso eu conheço de perto. O meu primeiro trabalho de verdade foi na emergência Yanomami, em dois mil e vinte e três, logo depois de sair da escola.
-     알리니: 끼어들어 죄송한데, 이건 제가 가까이서 알아요. 제 첫 제대로 된 임무가 학교를 막 나온 직후, 2023년 야노마미 비상사태였어요.
+     알리니: 끼어들어 죄송한데, 이건 제가 가까이서 알아요. 학교를 막 나와서 처음 맡은 제대로 된 임무가 2023년 야노마미 비상사태였어요.
 
 037. TOMÁS: A emergência sanitária.
      토마스: 보건 비상사태요.
@@ -291,7 +291,7 @@
      프라치스: 그럼 제가 독을 잘못 짚었고 수은이 아닐 수도 있네요. 그냥 불법 채굴용 연료일 수도.
 
 090. LUÍZA: Que também é crime, aliás. E também passa perto da terra Yanomami, ou seja, o problema é o mesmo, só muda o veneno.
-     루이자: 그것도 범죄죠, 덧붙이자면. 그것도 야노마미 땅 근처를 지나고요. 그러니까 문제는 같아요. 독만 바뀌는 거지.
+     루이자: 참고로 그것도 범죄죠. 그것도 야노마미 땅 근처를 지나고요. 그러니까 문제는 같아요. 독만 바뀌는 거지.
 
 091. TOMÁS: Diesel ou mercúrio, a pergunta não muda, só o laudo. O comboio, do jeito que está, não pode atravessar o Brasil.
      토마스: 디젤이든 수은이든 질문은 같아요. 바뀌는 건 감정서뿐이죠. 지금 그대로라면 호송대가 브라질을 가로질러선 안 돼요.
@@ -361,7 +361,7 @@
 112. VERA: Aprovado. Pela Força Aérea, sem estrada. E com fotógrafo oficial no primeiro voo, porque se é pra ter foto, que seja a nossa.
      베라: 승인합니다. 공군으로, 도로 없이. 그리고 첫 비행엔 공식 사진사를 태워요. 어차피 사진이 나올 거라면 우리 사진이어야죠.
 
-113. RIVAS: Hermano. Você me chamou de novo. Já tem a resposta de Brasília?
+113. RIVAS: Hermano. O senhor me chamou de novo. Já tem a resposta de Brasília?
      리바스: 형제여. 또 불렀군. 브라질리아 답이 나왔소?
 
 114. TOMÁS: Tenho, coronel. O Brasil não autoriza o comboio terrestre.
@@ -435,7 +435,7 @@
 136. ALINE: O que houve, general? O senhor está com cara de quem viu assombração.
      알리니: 무슨 일이에요, 장군님? 유령이라도 본 얼굴이신데요.
 
-137. BRANDÃO: Uma patrulha do Exército achou marcas de pneu numa trilha que, em tese, só passa moto e gente a pé. Perto de Uiramutã.
+137. BRANDÃO: Uma patrulha do Exército achou marcas de pneu numa trilha onde, em tese, só passa moto e gente a pé. Perto de Uiramutã.
      브랑당: 육군 순찰대가 원래는 오토바이나 사람만 다니는 오솔길에서 타이어 자국을 발견했소. 우이라무탕 근처에서.
 
 138. TOMÁS: Uiramutã fica onde?
@@ -445,13 +445,13 @@
      알리니: 호라이마 최북단, 지도 맨 위쪽이요. 베네수엘라, 가이아나와 맞닿은 3국 국경이요.
 
 140. BRANDÃO: Marcas de caminhão pesado, carregado, afundando na terra. Fresquinhas. De ontem e de hoje.
-     브랑당: 짐을 가득 싣고 땅에 푹 파묻힌 중량 트럭 자국이오. 따끈따끈하지. 어제랑 오늘 거요.
+     브랑당: 짐을 가득 실어 땅이 푹 파인 중량 트럭 자국이오. 따끈따끈하지. 어제랑 오늘 거요.
 
 141. LUÍZA: Ontem e hoje. Os dois dias em que todo mundo, sem exceção, estava olhando pro comboio.
      루이자: 어제와 오늘. 모두가, 하나도 빠짐없이 호송대만 쳐다보던 이틀이네요.
 
 142. PRATES: Inclusive a minha balança. E o meu scanner.
-     프라치스: 내 저울하고 스캐너까지 포함해서요.
+     프라치스: 제 저울하고 스캐너까지 포함해서요.
 
 143. BRANDÃO: E pra onde iam as marcas? Adivinha, Rangel.
      브랑당: 그 자국이 어디로 갔는지 아시오? 맞혀 보시오, 랑제우.

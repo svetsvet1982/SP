@@ -9,7 +9,7 @@
 > - 등장인물: Tomás, Luíza, Dito, Helena, Vera, Caio, Dra. Grace Persaud(가이아나 국경위원회 대사, 첫 등장), Rivas(화상→현장)
 > - 반영 현안: N10(에세키보 ICJ 판결 대기, 베네수엘라의 관할권 부정과 1966년 제네바 협정 주장)
 > - 역사 사례: H1 피라라 문제(1904) — 061~082 · 1899년 파리 중재 판정(영국령 기아나-베네수엘라)과 1966년 제네바 협정 — 029~040
-> - 기법 장면: 설득 — 101~130(판결 전 '판결 이후' 서약) · 유출 — 141~150
+> - 기법 장면: 설득 — 101~130(판결 전 '판결 이후' 서약) · 유출 — 140~150
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 15단어 이상, 1턴 40단어 이내, 30단어 이상 장문 8턴 이상). 문서·방송 낭독도 같은 상한(문서 낭독: 121). 페르사우드는 영어식 표현(Indeed, with respect)만 섞는다.
 > - 복선 설치: 손으로 쓴 초안과 디투의 '아날로그 배송'(→2부 11화) · 초안을 받아 간 대통령실 결재 라인(→2부 11화) · 원주민 이동 보장 조항(→2부 10화 공동 지도)
@@ -35,8 +35,8 @@
 005. LUÍZA: E como a gente se comunica? Por pombo?
      루이자: 그럼 어떻게 연락해요? 비둘기로요?
 
-006. DITO: Pelo Dito, ué. Trinta e cinco anos levando papel de um prédio pro outro, debaixo de chuva, de sol, de greve, e nunca perdi um. Nem unzinho.
-     디투: 디투로요, 당연하죠. 35년 동안 비 오나 해 뜨나 파업 중에도 이 건물 저 건물로 서류를 날랐는데, 하나도 안 잃어버렸어요. 단 한 장도요.
+006. DITO: Pelo Dito, ué. Trinta e sete anos levando papel de um prédio pro outro, debaixo de chuva, de sol, de greve, e nunca perdi um. Nem unzinho.
+     디투: 디투로요, 당연하죠. 37년 동안 비 오나 해 뜨나 파업 중에도 이 건물 저 건물로 서류를 날랐는데, 하나도 안 잃어버렸어요. 단 한 장도요.
 
 007. TOMÁS: À mão, Dito. Papel escrito à mão, dentro de um envelope fechado, e você entrega pessoalmente, olho no olho. Sem cópia, sem foto, sem nada que passe por uma tela.
      토마스: 손으로요, 디투. 손으로 쓴 종이를 봉한 봉투에 넣어서, 얼굴 보고 직접 전달하는 거예요. 사본도 사진도, 화면을 거치는 건 아무것도 없이요.
@@ -109,8 +109,8 @@
 029. PERSAUD: "O Brasil apoia a decisão da Corte e reconhece a validade do laudo de 1899."
      페르사우드: "브라질은 재판소 결정을 지지하며 1899년 판정의 유효성을 인정한다."
 
-030. LUÍZA: O laudo arbitral de Paris. Aquele que deu o Essequibo à Guiana Inglesa, quando ela ainda era colônia britânica.
-     루이자: 파리 중재 판정이요. 에세키보를 영국령 기아나에 준 거요, 거기가 아직 영국 식민지였을 때.
+030. LUÍZA: O laudo arbitral de Paris. Aquele que deu o Essequibo à Guiana, quando ela ainda era a Guiana Inglesa, colônia britânica.
+     루이자: 파리 중재 판정이요. 에세키보를 가이아나에 준 거요, 거기가 아직 영국 식민지, 영국령 기아나였을 때.
 
 031. PERSAUD: Que deu à Guiana o que sempre foi dela. Indeed.
      페르사우드: 늘 가이아나 것이었던 걸 가이아나에 준 거죠. 그렇고말고요.
@@ -133,7 +133,7 @@
 037. VERA: E deixa de ser vizinho dos dois pra virar aliado de um só.
      베라: 그리고 두 나라의 이웃에서 한 나라만의 동맹이 되는 거고요.
 
-038. PERSAUD: Chanceler, com respeito: neutralidade diante de uma ameaça também é uma forma de escolher. Quem fica parado enquanto o vizinho é ameaçado já escolheu um lado.
+038. PERSAUD: Chanceler, with respect: neutralidade diante de uma ameaça também é uma forma de escolher. Quem fica parado enquanto o vizinho é ameaçado já escolheu um lado.
      페르사우드: 장관님, 외람되지만 위협 앞의 중립도 선택의 한 형태입니다. 이웃이 위협받는 동안 가만히 있는 사람은 이미 편을 고른 거예요.
 
 039. VERA: E escolher antes da sentença é uma forma de não respeitar a Corte.
@@ -213,8 +213,8 @@
 063. LUÍZA: Me explica de novo, mas rápido, por favor. Eu só sei que o Brasil perdeu e que ninguém gosta de falar disso.
      루이자: 다시 설명해 줘요, 근데 빨리요. 브라질이 졌다는 거랑, 다들 그 얘기 하기 싫어한다는 것만 알아요.
 
-064. TOMÁS: A mesma Guiana Inglesa de hoje. Só que do outro lado da mesa estava o Brasil, não a Venezuela. A disputa era pela região do rio Pirara, lá em cima, perto de Roraima.
-     토마스: 오늘 얘기하는 그 영국령 기아나예요. 다만 테이블 맞은편에 있던 게 베네수엘라가 아니라 브라질이었죠. 분쟁 지역은 저 위, 호라이마 근처 피라라강 일대였고요.
+064. TOMÁS: A mesma Guiana Inglesa do laudo de Paris. Só que do outro lado da mesa estava o Brasil, não a Venezuela. A disputa era pela região do rio Pirara, lá em cima, perto de Roraima.
+     토마스: 파리 판정에 나온 그 영국령 기아나예요. 다만 테이블 맞은편에 있던 게 베네수엘라가 아니라 브라질이었죠. 분쟁 지역은 저 위, 호라이마 근처 피라라강 일대였고요.
 
 065. DITO: Os ingleses diziam que era deles, o Brasil dizia que era nosso, e ficou nesse vai e vem por décadas. Igual briga de cerca entre vizinho do interior.
      디투: 영국은 자기 땅이라 하고, 브라질은 우리 땅이라 하고, 그렇게 수십 년을 밀고 당겼죠. 시골 이웃끼리 울타리 싸움하듯이요.
@@ -250,7 +250,7 @@
      토마스: 그게 우리한테 아무도 없는 권위를 줘요. 미국도 유럽도 없는 권위. 지고도 계속 이웃으로 남은 쪽의 권위요.
 
 076. LUÍZA: A gente sabe o que é perder no tribunal e continuar vizinho.
-     루이자: 우린 법정에서 지고도 이웃으로 남는 게 뭔지 안다.
+     루이자: 우린 법정에서 지고도 이웃으로 남는 게 뭔지 안다, 이거네요.
 
 077. TOMÁS: Isso. E é exatamente isso que a Venezuela precisa ouvir agora. Não de um juiz, não de Washington, mas de quem já perdeu.
      토마스: 그거요. 그리고 지금 베네수엘라가 들어야 할 말이 바로 그거예요. 판사도 워싱턴도 아닌, 이미 져 본 쪽한테서요.
@@ -270,7 +270,7 @@
 082. LUÍZA: Uma promessa sobre o depois, feita antes. Pra que ninguém saiba se ganhou ou perdeu na hora de prometer. É o único momento em que a chance é igual pros dois.
      루이자: 다음에 관한 약속을 미리 하는 거네요. 약속할 땐 누가 이겼는지 졌는지 아무도 모르게. 확률이 양쪽에 똑같은 유일한 순간이죠.
 
-083. TOMÁS: Exato. Quem promete sem saber se vai ganhar, promete com honestidade.
+083. TOMÁS: Exato. Quem promete sem saber se vai ganhar promete com honestidade.
      토마스: 맞아요. 이길지 모르는 채로 약속하는 사람은 정직하게 약속하죠.
 
 084. DITO: Igual aposta de futebol antes do jogo, doutor. Antes do apito todo mundo topa, todo mundo é corajoso. Depois que sai o gol, ninguém mais quer apostar.
@@ -292,7 +292,7 @@
      토마스: 그 지역 원주민은 계속 자유롭게 오간다. 와피샤나, 마쿠시, 파타모나. 그 사람들은 국경이란 게 생기기 훨씬 전부터 양쪽에 걸쳐 살았거든요.
 
 090. LUÍZA: Isso a Venezuela pode aceitar sem aceitar a Corte. Não tem uma palavra sobre jurisdição ali.
-     루이자: 그건 베네수엘라가 재판소를 인정하지 않고도 받아들일 수 있겠네요. 관할권에 관한 말이 한 마디도 없으니까.
+     루이자: 그건 베네수엘라가 재판소를 인정하지 않고도 받아들일 수 있겠네요. 관할권에 관한 말이 한마디도 없으니까.
 
 091. TOMÁS: E a Guiana pode aceitar sem desistir da Corte.
      토마스: 그리고 가이아나는 재판소를 포기하지 않고도 받아들일 수 있고요.
@@ -309,8 +309,8 @@
 095. CAIO: À mão? Tomás, pelo amor de Deus. O Planalto precisa aprovar qualquer texto que fale de fronteira, você sabe disso melhor do que eu. Me manda por e-mail e pronto.
      카이우: 손으로? 토마스, 제발. 국경 관련 문안은 대통령실 승인이 필요하다는 거, 너도 나보다 잘 알잖아. 이메일로 보내, 그럼 끝이야.
 
-096. TOMÁS: Não tem e-mail, Caio, não dessa vez. Tem papel. Eu levo pessoalmente pra você amanhã cedo.
-     토마스: 이메일은 없어, 카이우, 이번엔 안 돼. 종이만 있어. 내일 아침에 내가 직접 갖다줄게.
+096. TOMÁS: Não tem e-mail, Caio, não dessa vez. Tem papel. O Dito leva pessoalmente pra você amanhã cedo.
+     토마스: 이메일은 없어, 카이우, 이번엔 안 돼. 종이만 있어. 내일 아침에 디투가 직접 갖다줄 거야.
 
 097. CAIO: Papel? Que é isso, mil novecentos e quatro?
      카이우: 종이? 뭐야, 지금이 1904년이야?
@@ -335,8 +335,8 @@
 103. PERSAUD: Coronel Rivas.
      페르사우드: 리바스 대령.
 
-104. RIVAS: Doutora Persaud. Sempre um prazer, de verdade. Mesmo quando a senhora tenta roubar dois terços do meu país com um carimbo de Haia.
-     리바스: 페르사우드 박사. 늘 반갑소, 진심이오. 박사가 헤이그 도장 하나로 내 나라 3분의 2를 훔치려 할 때조차도.
+104. RIVAS: Doutora Persaud. Sempre um prazer, de verdade. Mesmo quando a senhora tenta roubar um bom pedaço do meu país com um carimbo de Haia.
+     리바스: 페르사우드 박사. 늘 반갑소, 진심이오. 박사가 헤이그 도장 하나로 내 나라 땅을 한 뭉텅이 훔치려 할 때조차도.
 
 105. PERSAUD: Dois terços do meu país, coronel. Desde mil oitocentos e noventa e nove, indeed.
      페르사우드: 내 나라 3분의 2죠, 대령. 1899년부터요, 분명히.
@@ -384,7 +384,7 @@
      페르사우드: 그럼 가이아나는 재판소를 포기하는 게 아니고요?
 
 120. TOMÁS: Não desiste de nada, doutora, nem de uma vírgula do processo. Só promete não precisar de tanque pra fazer valer o que ganhar.
-     토마스: 아무것도 포기하지 않으십니다, 박사님. 소송에서 쉼표 하나도요. 이긴 걸 지키려고 탱크가 필요하지 않게 하겠다고 약속할 뿐이죠.
+     토마스: 아무것도 포기하지 않습니다, 박사님. 소송에서 쉼표 하나도요. 이긴 걸 지키려고 탱크가 필요하지 않게 하겠다고 약속할 뿐이죠.
 
 121. TOMÁS: Eu escrevi à mão. Leio: "Qualquer que seja a decisão sobre a controvérsia, as partes renunciam ao uso da força e garantem a livre circulação dos povos indígenas."
      토마스: 손으로 썼습니다. 읽죠. 「분쟁에 관한 결정이 어떻든, 당사국은 무력 사용을 포기하고 원주민의 자유 왕래를 보장한다.」

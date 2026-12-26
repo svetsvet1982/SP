@@ -8,7 +8,7 @@
 > - 등장인물: Tomás, Luíza, Dito, Helena, Caio, Prates(전화), VOZ DE CAIO·VOZ DE MONCADA(녹음 속 목소리)
 > - 반영 현안: N4(외국 개입·허위정보), N9(베네수엘라 부패 장군과 범죄 경로)
 > - 역사 사례: 없음(인물 회차)
-> - 기법 장면: **배신** — 001~040(녹음), 121~150(확인) · 거짓말(마지막 카나리아) — 081~100 · 유출 — 101~120
+> - 기법 장면: **배신** — 001~040(녹음), 121~150(확인) · 거짓말(마지막 카나리아) — 079~100 · 유출 — 101~120
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 15단어 이상, 1턴 40단어 이내, 30단어 이상 장문 8턴 이상). 문서·방송 낭독도 같은 상한. 녹음 속 대사도 같은 상한을 지킨다.
 > - 회수: 1부 1화 접근권자 5인 · 1부 1화 "세 번째 인용" 문자 · 1부 2화 출국 경고 문자 기지국 · 1부 3화 "대통령실 친구" · 1부 7화 visitante-Planalto · 1부 12화 국제보좌관실 3층 · 2부 7화 USB · 2부 10화 명단 사본
@@ -72,7 +72,7 @@
      토마스: 아니요, 디투, 고마워요. 계속 틀어 줘요, 루이자. 끝까지, 하나도 건너뛰지 말고.
 
 018. VOZ DE MONCADA: E o pagamento? Do jeito de sempre, ou mudou alguma coisa com essa confusão toda?
-     몬카다의 목소리: 대금은? 늘 하던 대로요, 아니면 이 난리 통에 뭐가 바뀌었소?
+     몬카다의 목소리: 대금은? 늘 하던 식이오, 아니면 이 난리 통에 뭐가 바뀌었소?
 
 019. VOZ DE CAIO: Do jeito de sempre. Pelo pessoal da Faria Lima. Eles depositam em Miami, numa conta que não tem o meu nome. Eu não toco em nada aqui no Brasil, nem um centavo.
      카이우의 목소리: 늘 하던 대로요. 파리아 리마 사람들 통해서요. 마이애미에, 제 이름이 없는 계좌로 입금해요. 저는 여기 브라질에선 한 푼도 안 건드려요.
@@ -418,8 +418,8 @@
 
 ### 마무리 (131~150) — 마지막 1분
 
-131. LUÍZA: Tem mais uma coisa, e eu preciso te contar. Eu não terminei o arquivo de trinta e oito minutos ontem.
-     루이자: 하나 더 있어요. 말해야겠어요. 어제 38분짜리 파일을 끝까지 안 들었어요.
+131. LUÍZA: Tem mais uma coisa, e eu preciso te contar. Eu não terminei o arquivo de trinta e oito minutos anteontem.
+     루이자: 하나 더 있어요. 말해야겠어요. 그저께 38분짜리 파일을 끝까지 안 들었어요.
 
 132. TOMÁS: Quanto falta?
      토마스: 얼마나 남았어요?
@@ -445,8 +445,8 @@
 139. VOZ DE MONCADA: Como o senhor tem tanta certeza?
      몬카다의 목소리: 어떻게 그렇게 확신하오?
 
-140. VOZ DE CAIO: Porque a gente é amigo há vinte anos, general. Eu conheço ele melhor do que a mulher dele conhece. Ele confia em mim mais do que em si mesmo.
-     카이우의 목소리: 우린 20년 친구니까요, 장군님. 전 그 사람 아내보다 그 사람을 더 잘 알아요. 그는 자기 자신보다 저를 더 믿어요.
+140. VOZ DE CAIO: Porque a gente é amigo há vinte anos, general. Eu conheço ele melhor do que a ex-mulher dele conhecia. Ele confia em mim mais do que em si mesmo.
+     카이우의 목소리: 우린 20년 친구니까요, 장군님. 전 그 사람 전처보다 그 사람을 더 잘 알아요. 그는 자기 자신보다 저를 더 믿어요.
 
 141. VOZ DE MONCADA: Amizade é uma coisa perigosa.
      몬카다의 목소리: 우정은 위험한 거요.

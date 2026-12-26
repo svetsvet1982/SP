@@ -7,7 +7,7 @@
 > - 배경: 2027년 1월 14일(목)~16일(토). 장관실, 이타마라치 조약의 방(서명식), 북부사령부 화상, NAS 창고, 시립공원 벤치
 > - 등장인물: Tomás, Luíza, Dito, Vera, Helena, Rivas, Persaud, Brandão(화상), Whitcomb, Rajiv Menon(인도 국방조달 차관, 전화, 첫 등장), Esteves(브라질 우주청 국장, 신규)
 > - 반영 현안: N10(에세키보 판결 대기), N9(베네수엘라 민병대). 알칸타라 기지와 미국의 기술보호협정(2019, 실제)
-> - 역사 사례: H4 알칸타라 로켓 폭발(2003, 21명 사망) — 061~076 · 아마조니아-1 위성(2021년 인도 발사, 실제) — 079~086
+> - 역사 사례: H4 알칸타라 로켓 폭발(2003, 21명 사망) — 061~076 · 아마조니아-1 위성(2021년 인도 발사, 실제) — 077~080
 > - 기법 장면: 거짓말(블러핑) — 101~130 · 음모 — 041~060(알칸타라 조건)
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 15단어 이상, 1턴 40단어 이내, 30단어 이상 장문 8턴 이상). 문서·방송 낭독도 같은 상한.
@@ -47,7 +47,7 @@
 009. VERA: Ou pra qualquer lugar do mundo. Eu sei, eu sei. Eu fui descuidada, quis ser rápida e fui burra. Isso fica... não. Isso não fica entre nós, não pode ficar.
      베라: 아니면 세상 어디로든요. 알아요, 알아요. 내가 부주의했어요. 빨리 하려다 바보짓을 했죠. 이건 우리끼리... 아니요. 이건 우리끼리 둘 일이 아니에요, 그래선 안 되죠.
 
-010. TOMÁS: Obrigado por me contar, chanceler. Não era obrigada a fazer isso. Foi corajoso.
+010. TOMÁS: Obrigado por me contar, chanceler. Não era obrigada a fazer isso. Foi corajoso da sua parte.
      토마스: 말씀해 주셔서 감사합니다, 장관님. 꼭 그러실 필요는 없었는데요. 용기 있으셨어요.
 
 011. VERA: Não foi coragem, Rangel. Foi medo de você descobrir sozinho e escrever tudo numa daquelas suas notas interpretativas, com nota de rodapé e tudo.
@@ -86,7 +86,7 @@
      페르사우드: 대령. 제가 먼저 서명할까요, 나중에 할까요?
 
 022. RIVAS: Depois, doutora, por gentileza. Pra Venezuela não parecer que pediu primeiro. Lá em Caracas, essas coisas pequenas viram manchete.
-     리바스: 나중에요, 박사, 부탁하오. 베네수엘라가 먼저 청한 것처럼 안 보이게. 카라카스에선 이런 사소한 게 헤드라인이 되거든.
+     리바스: 나중에 하시오, 박사. 부탁하오. 베네수엘라가 먼저 청한 것처럼 안 보이게. 카라카스에선 이런 사소한 게 헤드라인이 되거든.
 
 023. PERSAUD: E pra Guiana não parecer que cedeu primeiro, eu prefiro antes. Em Georgetown, indeed, as coisas pequenas também viram manchete.
      페르사우드: 그런데 가이아나가 먼저 양보한 것처럼 안 보이려면 전 먼저 하고 싶네요. 조지타운에서도 정말이지 사소한 게 헤드라인이 돼요.
@@ -124,17 +124,17 @@
 034. BRANDÃO: O senhor tem certeza, coronel?
      브랑당: 확실하오, 대령?
 
-035. RIVAS: Certeza nenhuma, general, e é justamente por isso. Eu disse que não são meus. Não disse que sei de quem são. São duas frases bem diferentes.
-     리바스: 확실한 건 없소, 장군, 바로 그래서요. 난 내 사람들이 아니라고 했지, 누구 사람인지 안다고는 안 했소. 완전히 다른 두 문장이오.
+035. RIVAS: Certeza nenhuma, general, e é justamente esse o ponto. Eu disse que não são meus. Não disse que sei de quem são. São duas frases bem diferentes.
+     리바스: 확실한 건 없소, 장군, 바로 그게 요점이오. 난 내 사람들이 아니라고 했지, 누구 사람인지 안다고는 안 했소. 완전히 다른 두 문장이오.
 
 036. TOMÁS: Coletivos?
      토마스: 콜렉티보요?
 
-037. RIVAS: Gente sem dono desde janeiro. Ou, pior, com um dono novo que paga melhor que o governo e não aparece em foto nenhuma.
-     리바스: 1월 이후 주인 없는 놈들이오. 아니면 더 나쁘게, 정부보다 돈을 더 주고 사진엔 절대 안 나오는 새 주인이 생겼거나.
+037. RIVAS: Gente sem dono desde janeiro do ano passado. Ou, pior, com um dono novo que paga melhor que o governo e não aparece em foto nenhuma.
+     리바스: 작년 1월 이후 주인 없는 놈들이오. 아니면 더 나쁘게, 정부보다 돈을 더 주고 사진엔 절대 안 나오는 새 주인이 생겼거나.
 
-038. PERSAUD: A cem quilômetros da fronteira com a Guiana, coronel. E um dia depois de vocês prometerem, diante de testemunha, não usar a força.
-     페르사우드: 가이아나 국경에서 100킬로미터예요, 대령. 그것도 증인 앞에서 무력을 안 쓰겠다고 약속한 바로 다음 날에요.
+038. PERSAUD: A poucos quilômetros da fronteira com a Guiana, coronel. E no mesmo dia em que vocês prometeram, diante de testemunha, não usar a força.
+     페르사우드: 가이아나 국경에서 몇 킬로미터 거리예요, 대령. 그것도 증인 앞에서 무력을 안 쓰겠다고 약속한 바로 그날에요.
 
 039. RIVAS: O governo prometeu, doutora. Os coletivos não assinaram nada, nem sabem ler o que a gente assinou.
      리바스: 정부가 약속한 거요, 박사. 콜렉티보는 아무것도 서명 안 했소. 우리가 뭘 서명했는지 읽을 줄도 모르지.
@@ -182,7 +182,7 @@
      휘트컴: 이것도 그래요, 거짓말 안 할게요. 오늘 아침에 찍은 호라이마산 고해상도 사진이에요. 천막 개수까지 셀 수 있어요.
 
 054. BRANDÃO: E o cartão?
-     브랑당: 카드는요?
+     브랑당: 카드는 뭐요?
 
 055. WHITCOMB: Alcântara, general. O acordo de salvaguardas de dois mil e dezenove já permite lançamentos americanos de lá, como o senhor sabe.
      휘트컴: 알칸타라요, 장군님. 아시다시피 2019년 기술보호협정으로 이미 거기서 미국 발사가 가능하죠.
@@ -194,7 +194,7 @@
      이스테비스: 전용이요? 브라질 발사 기지에서요?
 
 058. WHITCOMB: É uma troca justa, se vocês pensarem bem. Vocês ganham olhos agora, quando precisam. E nós ganhamos uma porta pro espaço bem no equador.
-     휘트컴: 잘 생각해 보면 공정한 거래예요. 당신들은 필요한 지금 눈을 얻고, 우린 적도 바로 위의 우주 관문을 얻고요.
+     휘트컴: 잘 생각해 보면 공정한 거래예요. 당신들은 필요한 지금 눈을 얻고, 우린 적도 코앞의 우주 관문을 얻고요.
 
 059. TOMÁS: Daniel, você trouxe um presente ou uma fatura?
      토마스: 대니얼, 선물을 가져온 거예요, 청구서를 가져온 거예요?
@@ -210,7 +210,7 @@
 062. TOMÁS: Por favor.
      토마스: 그러세요.
 
-063. ESTEVES: Vinte e dois de agosto de 2003. Eu tinha vinte e sete anos, era um técnico jovem. Estava a dois quilômetros da torre quando ouvi o barulho.
+063. ESTEVES: Vinte e dois de agosto de dois mil e três. Eu tinha vinte e sete anos, era um técnico jovem. Estava a dois quilômetros da torre quando ouvi o barulho.
      이스테비스: 2003년 8월 22일. 전 스물일곱 살, 젊은 기술자였어요. 그 소리를 들었을 때 발사탑에서 2킬로미터 떨어져 있었죠.
 
 064. LUÍZA: O VLS.

@@ -1,0 +1,9 @@
+body{font-family:"WenQuanYi Zen Hei",sans-serif;font-size:10.5pt;line-height:1.55;color:#111;max-width:none}
+h1{font-size:18pt;page-break-before:always;border-bottom:2px solid #333;padding-bottom:4px}
+h1:first-of-type{page-break-before:avoid}
+h2{font-size:14pt;color:#234}
+h3{font-size:12pt;color:#345;margin-top:1.2em}
+blockquote{background:#f3f4f6;border-left:4px solid #999;margin:8px 0;padding:6px 12px;font-size:9pt}
+table{border-collapse:collapse;font-size:9pt}td,th{border:1px solid #aaa;padding:3px 6px}
+p{margin:0 0 6px}
+.title{text-align:center;margin-top:35%}

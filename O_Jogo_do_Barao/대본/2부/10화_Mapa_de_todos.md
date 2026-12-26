@@ -5,7 +5,7 @@
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 10화 · 서사 기능: 판결 이후의 공백을 메우는 '사람의 지도' 위원회 구상, 위원 명단 사전 유출
 > - 배경: 2027년 2월 10일(수)~15일(월). 대통령 집무실, 연방경찰 보아비스타 지부 조사실 복도, 호라이마산 아래 마쿠시 마을, 3자 화상 회의, 밤의 NAS
-> - 등장인물: Campos(대통령), Tomás, Luíza, Helena, Vera, Prates, Valdemar Cunha(체포됨), Dra. Beatriz Leme(파리아 리마 변호사, 신규), Tuxaua Arlindo(마쿠시 공동체 지도자, 신규), Persaud(화상), Rivas(화상), Sofía(화상), Menon(화상), Dito, Bastos(SNS 게시물 낭독)
+> - 등장인물: Campos(대통령), Tomás, Luíza, Helena, Vera, Prates, Valdemar Cunha(체포됨), Dra. Beatriz Leme(파리아 리마 변호사, 신규), Tuxaua Arlindo(마쿠시 공동체 지도자, 신규), Persaud(화상), Rivas(화상), Sofía(화상), Menon(화상), Dito, Bastos(SNS 게시물, 루이자가 낭독 — 화자 아님)
 > - 반영 현안: N10(판결 이후 국경 관리), N9(국경 원주민·이주). 마쿠시·와피샤나·파타모나는 실존 민족이며, 등장 인물은 가상
 > - 역사 사례: H1 피라라 문제 — "지도가 그들 것이라 졌다" — 061~070
 > - 기법 장면: 설득 — 061~100(원주민 지도자의 동의), 101~130(3국 참여 설계) · 유출 — 141~150
@@ -88,8 +88,8 @@
 022. TOMÁS: Prometo tentar, presidente.
      토마스: 노력해 보겠다고 약속드리죠, 대통령님.
 
-023. PRATES: Rangel, aqui é de Boa Vista. O Valdemar chegou ao meio-dia de ontem, em ponto. O coronel entregou na ponte, como tinha prometido, com os três celulares num saco lacrado.
-     프라치스: 랑제우, 보아비스타예요. 발데마르는 어제 정오 정각에 왔어요. 대령이 약속대로 다리에서 넘겼어요. 휴대폰 세 대는 봉인한 봉투에 담아서요.
+023. PRATES: Rangel, aqui é de Boa Vista. O Valdemar chegou hoje ao meio-dia, em ponto. O coronel entregou na ponte, como tinha prometido, com os três celulares num saco lacrado.
+     프라치스: 랑제우, 보아비스타예요. 발데마르는 오늘 정오 정각에 왔어요. 대령이 약속대로 다리에서 넘겼어요. 휴대폰 세 대는 봉인한 봉투에 담아서요.
 
 024. TOMÁS: E ele está falando? Qualquer coisa, delegada, nem que seja pra reclamar da comida?
      토마스: 말은 하고 있어요? 뭐라도요, 경정님. 밥 투정이라도?
@@ -104,7 +104,7 @@
      프라치스: 파리아 리마에서요. 베아트리스 레미 변호사. 지금 여기 복도에서 제가 피고인인 것처럼 쳐다보고 있어요.
 
 028. LEME: Delegada. Vou ser objetiva, pra não perdermos tempo. O meu cliente não vai prestar depoimento hoje. Nem amanhã. Isso está claro?
-     레미: 경정님. 시간 낭비 안 하게 짧게 말하죠. 제 의뢰인은 오늘 진술하지 않을 겁니다. 내일도요. 분명히 해 두죠.
+     레미: 경정님. 시간 낭비 안 하게 짧게 말하죠. 제 의뢰인은 오늘 진술하지 않을 겁니다. 내일도요. 분명히 알아들으셨죠?
 
 029. PRATES: Claríssimo, doutora. É direito dele.
      프라치스: 아주 분명합니다, 변호사님. 그건 그 사람 권리니까요.
@@ -226,7 +226,7 @@
      아를린두: 그리고 우리 가족은 갈라졌어요. 하루아침에 반은 가이아나 사람이, 반은 브라질 사람이 됐죠. 아무도 우리한테 아무것도 묻지 않고.
 
 068. TOMÁS: No Itamaraty a gente aprende assim: perdemos o Pirara porque o mapa era deles. Os ingleses tinham feito o trabalho de campo, tinham desenhado, tinham nomeado. O Brasil não tinha.
-     토마스: 이타마라치에선 이렇게 배워요. 지도가 그쪽 거라서 피라라를 잃었다고. 영국은 현지 조사를 하고, 그리고, 이름을 붙였죠. 브라질은 그러지 않았고요.
+     토마스: 이타마라치에선 이렇게 배워요. 지도가 그쪽 거라서 피라라를 잃었다고. 영국은 현지 조사를 하고, 지도를 그리고, 이름을 붙였죠. 브라질은 그러지 않았고요.
 
 069. ARLINDO: E nenhum dos dois perguntou pra gente.
      아를린두: 그리고 두 쪽 다 우리한텐 안 물었죠.
@@ -261,7 +261,7 @@
 079. ARLINDO: A moça entende.
      아를린두: 아가씨는 아는군요.
 
-080. LUÍZA: Eu só faço conta, tuxaua. Mas sei quando falta um número, e no mapa deles sempre faltou vocês.
+080. LUÍZA: Eu só faço conta, tuxaua. Mas sei quando falta um número, e no mapa deles sempre faltaram vocês.
      루이자: 전 계산만 해요, 투샤우아. 그래도 숫자가 빠진 건 알아요. 그리고 그 사람들 지도엔 늘 여러분이 빠져 있었죠.
 
 081. ARLINDO: E quem fica com o mapa depois? Porque da última vez o mapa foi pra Londres e nunca mais voltou.
@@ -326,8 +326,8 @@
 
 ### 절정·반전 (101~130) — 사람의 지도 위원회
 
-101. PERSAUD: Um mapa de pessoas, e não da fronteira. Eu gosto da ideia, senhor Rangel, mas preciso perguntar como ministra: a Guiana não perde nada com isso?
-     페르사우드: 국경이 아니라 사람의 지도라. 아이디어는 마음에 들어요, 랑제우 씨. 그래도 장관으로서 물어봐야겠네요. 가이아나가 그걸로 잃는 건 없나요?
+101. PERSAUD: Um mapa de pessoas, e não da fronteira. Eu gosto da ideia, senhor Rangel, mas preciso perguntar como embaixadora: a Guiana não perde nada com isso?
+     페르사우드: 국경이 아니라 사람의 지도라. 아이디어는 마음에 들어요, 랑제우 씨. 그래도 대사로서 물어봐야겠네요. 가이아나가 그걸로 잃는 건 없나요?
 
 102. TOMÁS: Nada, doutora. A linha fica exatamente onde a Corte colocou. O mapa vai por cima dela, como uma camada a mais, não no lugar dela.
      토마스: 없습니다, 박사님. 선은 재판소가 그은 자리 그대로예요. 지도는 그 선 위에 한 겹 더 얹히는 거지, 그 선을 대신하는 게 아니에요.
@@ -383,8 +383,8 @@
 119. SOFÍA: E os nomes dos representantes? Quando saem? Montevidéu precisa saber com quem vai sentar à mesa.
      소피아: 대표들 이름은요? 언제 나와요? 몬테비데오도 누구와 한 테이블에 앉을지 알아야 하거든요.
 
-120. TOMÁS: Os indígenas decidem em roda, no tempo deles, uma lua. Os governos mandam os nomes até sexta, sem desculpa.
-     토마스: 원주민들은 자기들 속도로 둘러앉아 정해요. 달 한 번. 정부들은 금요일까지 이름을 보내고요. 핑계 없이.
+120. TOMÁS: Os indígenas decidem em roda, no tempo deles, uma lua. Os governos mandam os nomes até amanhã, sem desculpa.
+     토마스: 원주민들은 자기들 속도로 둘러앉아 정해요. 달 한 번. 정부들은 내일까지 이름을 보내고요. 핑계 없이.
 
 121. HELENA: E o anúncio oficial?
      엘레나: 공식 발표는요?
@@ -405,7 +405,7 @@
      루이자: 기술적인 질문 하나요. 종이 명단 사본은 몇 부나 생겨요?
 
 127. HELENA: Três. A da chanceler. A do Planalto, pra aprovação. E a minha.
-     엘레나: 세 부요. 장관님 거. 승인용 대통령실 거. 그리고 내 거.
+     엘레나: 세 부요. 장관님 거. 승인용 대통령실 거. 그리고 제 거.
 
 128. TOMÁS: E a do Planalto vai pra quem?
      토마스: 대통령실 건 누구한테 가요?

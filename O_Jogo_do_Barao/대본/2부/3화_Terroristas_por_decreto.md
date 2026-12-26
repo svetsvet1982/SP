@@ -7,7 +7,7 @@
 > - 배경: 2026년 12월 21일(월)~22일(화). 보아비스타 공군기지 격납고 회의실, 북부사령부 작전실, 활주로 옆
 > - 등장인물: Tomás, Luíza, Brandão, Whitcomb, Prates, Helena(전화), Caio(전화), Dito(전화)
 > - 반영 현안: N8(미국의 PCC·CV 테러조직 지정, 무력 사용 우려). '정밀 조치' 통보는 극중 설정
-> - 역사·제도 사례: 브라질 격추법(마약 항공기 격추를 허용한 1998년 법, 2004년 시행령) — 061~070
+> - 역사·제도 사례: 브라질 격추법(마약 항공기 격추를 허용한 1998년 법, 2004년 시행령) — 061~068
 > - 기법 장면: 공갈(미국) — 021~060 · 설득 — 101~130(공동 표적 선정위원회)
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 15단어 이상, 1턴 40단어 이내, 30단어 이상 장문 8턴 이상). 문서·방송 낭독도 같은 상한(문서 낭독: 141).
@@ -65,8 +65,8 @@
 015. WHITCOMB: Daqui mesmo. De Roraima. Uma trilha perto de Uiramutã, que vocês já devem conhecer. E um galpão perto de Mucajaí.
      휘트컴: 바로 여기요. 호라이마. 여러분도 이미 아실 우이라무탕 근처 오솔길. 그리고 무카자이 근처 창고 하나.
 
-016. BRANDÃO: Uiramutã. A trilha que a minha patrulha achou ontem.
-     브랑당: 우이라무탕. 우리 순찰대가 어제 찾은 그 오솔길이군.
+016. BRANDÃO: Uiramutã. A trilha que a minha patrulha achou no sábado.
+     브랑당: 우이라무탕. 우리 순찰대가 토요일에 찾은 그 오솔길이군.
 
 017. WHITCOMB: Nós vimos antes, general, com todo respeito. Os caminhões saíram da Venezuela, cruzaram a fronteira de madrugada e terminaram nesse galpão.
      휘트컴: 외람되지만 우린 그 전에 봤습니다, 장군님. 트럭들은 베네수엘라에서 나와 새벽에 국경을 넘었고, 그 창고에서 멈췄어요.
@@ -217,7 +217,7 @@
      루이자: 제 기억이 맞다면, 명령을 따르지 않는 마약 밀수 의심 항공기를 공군이 격추할 수 있게 한 법이죠.
 
 065. BRANDÃO: Depois de todas as etapas, e são muitas. Identificar, avisar pelo rádio, mandar pousar, dar tiro de aviso. Só então, e com ordem lá de cima, do comandante da Aeronáutica.
-     브랑당: 모든 단계를 거친 다음이오. 단계도 많지. 식별, 무선 경고, 착륙 명령, 경고 사격. 그다음에야, 그것도 공군 사령관의 윗선 명령이 있어야.
+     브랑당: 모든 단계를 거친 다음이오. 단계도 많지. 식별, 무선 경고, 착륙 명령, 경고 사격. 그다음에야, 그것도 윗선, 공군 사령관의 명령이 있어야.
 
 066. TOMÁS: Então o Brasil já combate o tráfico com força, e faz tempo. Com a lei dele. E com os passos dele.
      토마스: 그럼 브라질은 이미 오래전부터 무력으로 마약과 싸우고 있네요. 자기 법으로. 자기 절차로.
@@ -253,7 +253,7 @@
      토마스: 그거예요. 바로 그거.
 
 077. BRANDÃO: O quê?
-     브랑당: 뭐가요?
+     브랑당: 뭐가 말이오?
 
 078. TOMÁS: Vamos trocar a pergunta. Não é "deixamos ou não os americanos atacarem".
      토마스: 질문을 바꿉시다. "미국이 공격하게 둘 거냐 말 거냐"가 아니라,
@@ -330,7 +330,7 @@
      휘트컴: 좋은 아침이에요. 솔직히 잠을 설쳤어요. 장군님이 밤새 내 방문 앞에 병사를 세워 놨는데, 그 친구가 기침을 하더라고요.
 
 102. BRANDÃO: Pra sua segurança.
-     브랑당: 당신 안전을 위해서요.
+     브랑당: 당신 안전을 위해서였소.
 
 103. WHITCOMB: Claro. Tomás, a proposta.
      휘트컴: 그렇겠죠. 토마스, 제안을 들어 볼까요.
@@ -347,11 +347,11 @@
 107. PRATES: É o primeiro alvo. Em quarenta e oito horas. O mandado sai hoje à noite, o juiz já está com o pedido na mesa.
      프라치스: 첫 번째 표적이요. 48시간 안에. 영장은 오늘 밤에 나와요. 판사님 책상에 이미 청구서가 올라가 있어요.
 
-108. WHITCOMB: Quarenta e oito? Vocês disseram setenta e duas, ontem, nesta mesma sala.
-     휘트컴: 48시간이요? 어제 바로 이 방에서 72시간이라더니.
+108. WHITCOMB: Quarenta e oito? Eu dei setenta e duas, ontem, nesta mesma sala.
+     휘트컴: 48시간이요? 어제 바로 이 방에서 내가 72시간을 줬는데.
 
-109. TOMÁS: Eu disse que precisava de setenta e duas. Não disse que ia usar todas.
-     토마스: 72시간이 필요하다고 했죠. 다 쓰겠다곤 안 했어요.
+109. TOMÁS: Você me deu setenta e duas, Daniel. Eu não disse que ia usar todas.
+     토마스: 당신이 72시간을 줬죠, 대니얼. 다 쓰겠다곤 안 했어요.
 
 110. WHITCOMB: Certo. E o que Washington diz em público? Porque alguém lá vai ter que subir no púlpito e explicar por que não houve ataque.
      휘트컴: 좋아요. 그럼 워싱턴은 공개적으로 뭐라고 하죠? 거기서 누군가는 단상에 올라가 왜 공격이 없었는지 설명해야 할 테니까요.
@@ -428,7 +428,7 @@
      엘레나: 그리고 카이우는 화가 났어요. 전국 방송 공개 규탄을 원했는데, 이젠 복도를 다니며 당신이 물러졌다고 하고 다녀요.
 
 134. TOMÁS: O Caio sempre quer a briga, Helena, desde a faculdade. Esta semana, pela primeira vez, eu queria entender por quê.
-     토마스: 카이우는 대학 때부터 늘 싸움을 원했어요, 엘레나. 이번 주엔 처음으로 그 이유가 알고 싶었는데.
+     토마스: 카이우는 대학 때부터 늘 싸움을 원했어요, 엘레나. 이번 주 처음으로 그 이유를 알고 싶어졌어요.
 
 135. PRATES: Rangel. O comitê fez a primeira reunião agora, e foi mais rápida do que eu esperava, porque os americanos chegaram com a lista pronta. Três alvos.
      프라치스: 랑제우. 위원회가 방금 첫 회의를 했는데, 미국 쪽이 명단을 다 만들어 와서 생각보다 빨리 끝났어요. 표적 세 개요.

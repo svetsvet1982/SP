@@ -8,7 +8,7 @@
 > - 등장인물: Tomás, Luíza, Brandão(북부사령관으로 부임), Major Aline Moura(아콜리다 작전 조정관, 신규), Yusmary(베네수엘라 이주민, 신규), Coronel Rivas(베네수엘라 임시정부 국경사령관, 첫 등장), Helena(전화), Dito(전화)
 > - 반영 현안: N9(1월 미군 작전으로 베네수엘라 대통령 체포, 임시 대통령 체제, 6월 대지진, 파카라이마 국가방위군 주둔), N5(마이애미 G20 이후)
 > - 역사 사례: H26 아콜리다 작전(2018~) — 033~050
-> - 기법 장면: 설득 — 101~130(국경 공동 등록 창구) · 비밀 — 125~130(리바스 부관의 사진 촬영)
+> - 기법 장면: 설득 — 101~130(국경 공동 등록 창구) · 비밀 — 124~130(리바스 부관의 사진 촬영)
 > - 난이도: **B2** · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 15단어 이상, 1턴 40단어 이내, 30단어 이상 장문 8턴 이상). 문서·방송 낭독도 같은 상한. 리바스와 유스마리는 포어 중심에 스페인어 감탄사(hermano, mire, Dios mío)만 섞는다.
 > - 언어 초점(B2): 접속법 현재·과거, 미래 접속법(Se vocês aceitarem..., Quando ele chegar...), 조건문
@@ -36,8 +36,8 @@
 005. LUÍZA: Desistiu e caminhou até Pacaraima. Mil e oitocentas pessoas por dia.
      루이자: 포기하고 파카라이마까지 걸어온 거예요. 하루 1,800명이.
 
-006. TOMÁS: Engraçado, né? Faz uma semana que a gente estava em Miami tirando fotografia completa, todo mundo sorrindo, e agora isso.
-     토마스: 묘하죠? 일주일 전만 해도 우린 마이애미에서 다들 웃으며 완성된 사진을 찍고 있었는데, 이제 이거네요.
+006. TOMÁS: Engraçado, né? Faz uma semana que a gente estava em Miami tirando a foto oficial, todo mundo sorrindo, e agora isso.
+     토마스: 묘하죠? 일주일 전만 해도 우린 마이애미에서 다들 웃으며 공식 사진을 찍고 있었는데, 이제 이거네요.
 
 007. LUÍZA: A foto saiu bonita, isso eu admito. O presidente ao lado do anfitrião, bandeira no fundo, aperto de mão. Ninguém lembrou do xadrez.
      루이자: 사진 잘 나온 건 인정해요. 대통령이 주최국 대통령 옆에 서고, 뒤엔 국기, 악수까지. 아무도 체스 얘기는 안 했죠.
@@ -84,7 +84,7 @@
 ### 장면1 (021~060) — 파카라이마 분류소
 
 021. BRANDÃO: Rangel. Bem-vindo ao Norte. Já vou avisando: aqui a gente não joga xadrez, porque não tem tabuleiro, nem tempo. A gente joga com o que tem.
-     브랑당: 랑제우. 북부에 온 걸 환영하오. 미리 말해 두지. 여기선 체스 안 둡니다. 판도 없고 시간도 없으니까. 가진 걸로 두는 거요.
+     브랑당: 랑제우. 북부에 온 걸 환영하오. 미리 말해 두지. 여기선 체스 안 두오. 판도 없고 시간도 없으니까. 가진 걸로 두는 거요.
 
 022. TOMÁS: General. Parabéns pelo novo comando.
      토마스: 장군님. 새 사령부 부임 축하드립니다.
@@ -311,7 +311,7 @@
      브랑당: 베네수엘라 호송대가 브라질 영토로? 제복 입고?
 
 096. RIVAS: Com escolta, general, claro. Não dá pra mandar caminhão de comida sozinho no meio de milícia. A estrada pela Gran Sabana está destruída. A de vocês, não.
-     리바스: 호위를 붙여서요, 장군, 당연히. 민병대 한복판에 식량 트럭을 혼자 보낼 순 없으니까. 그란사바나 쪽 길은 무너졌소. 당신네 길은 멀쩡하고.
+     리바스: 호위를 붙여서지, 장군, 당연히. 민병대 한복판에 식량 트럭을 혼자 보낼 순 없으니까. 그란사바나 쪽 길은 무너졌소. 당신네 길은 멀쩡하고.
 
 097. TOMÁS: Isso é um pedido grande pra uma primeira conversa, coronel.
      토마스: 첫 대화치곤 큰 부탁이네요, 대령님.
@@ -387,14 +387,14 @@
 120. TOMÁS: Então somamos as duas coisas na mesma mesa. Em Brasília.
      토마스: 그럼 두 가지를 같은 테이블에 올리죠. 브라질리아에서.
 
-121. RIVAS: Aceito levar a proposta à presidenta, e vou levar com bons olhos. Em princípio, ela vai gostar.
-     리바스: 그 제안을 임시 대통령께 전하겠소. 좋게 보고 전하지. 원칙적으로는 좋아하실 거요.
+121. RIVAS: Aceito levar a proposta à presidenta, e eu, pessoalmente, vejo com bons olhos. Em princípio, ela vai gostar.
+     리바스: 그 제안을 임시 대통령께 전하겠소. 나 개인적으로도 좋게 보오. 원칙적으로는 좋아하실 거요.
 
 122. TOMÁS: Em princípio?
      토마스: 원칙적으로는이요?
 
 123. RIVAS: Na Venezuela, tudo é em princípio até o fim.
-     리바스: 베네수엘라에선 끝날 때까지 전부 원칙적으로요.
+     리바스: 베네수엘라에선 끝날 때까지 전부 원칙적이오.
 
 124. LUÍZA: Tomás. Discretamente. Olha o assessor do coronel.
      루이자: 토마스. 티 안 나게요. 대령 부관 좀 봐요.

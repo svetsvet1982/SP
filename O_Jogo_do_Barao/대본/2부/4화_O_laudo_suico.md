@@ -4,14 +4,14 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 4화 · 서사 기능: 프랑스 축 개입. 기아나 불법 금 채굴과 잠수함 협력의 연계 위협
-> - 배경: 2026년 12월 29일(화)~30일(수). 오이아포크 국경 다리(브라질-프랑스령 기아나), 생조르주 헌병대 유치장, 오이아포크 강변 식당
+> - 배경: 2026년 12월 29일(화)~30일(수)(도입은 12월 24일·28일 전화). 오이아포크 국경 다리(브라질-프랑스령 기아나), 생조르주 헌병대 유치장, 오이아포크 강변 식당
 > - 등장인물: Tomás, Luíza, Dufresne(프랑스 국방협력관, 첫 등장), Cônsul Renata Siqueira(카옌 주재 브라질 영사, 신규), Zé Raimundo(구금된 브라질 금 채굴꾼, 신규), Prates(전화), Helena(전화), Dito(전화)
 > - 반영 현안: 프랑스령 기아나의 브라질인 불법 금 채굴(실제 장기 현안), 브라질-프랑스 잠수함 협력(2008년 협정, 실제), N12(메르코수르-EU 협정에 대한 프랑스 반대 여론)
-> - 역사 사례: H2 아마파 문제 — 1895년 아마파 충돌, 1900년 스위스 연방평의회 중재 판정(리우 브랑쿠) — 061~082
+> - 역사 사례: H2 아마파 문제 — 1895년 아마파 충돌, 1900년 스위스 연방평의회 중재 판정(리우 브랑쿠) — 077~093
 > - 기법 장면: 공갈(프랑스) — 021~060 · 설득 — 101~130(공동 순찰과 귀환 프로그램)
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 15단어 이상, 1턴 40단어 이내, 30단어 이상 장문 8턴 이상). 문서·방송 낭독도 같은 상한. 뒤프렌은 포어 중심에 프랑스어 감탄사(mon Dieu, voilà, bon)만 섞는다.
-> - 복선 설치: 뒤프렌이 인용한 토마스의 내부 전문 문장(→2부 11화) · 잠수함 연료 조항(→4부 4화) · 무카자이 압수 서류(→2부 7화)
+> - 복선 설치: 뒤프렌이 인용한 토마스의 내부 전문 문장(→2부 11화) · 핵잠수함 협력 "재검토" 압박(015, →4부 4~5화) · 무카자이 압수 서류(→2부 7화)
 > - 2부 3화 연결: 성탄 전야 무카자이 창고 작전 성공
 
 ---
@@ -125,7 +125,7 @@
      토마스: 그러니까 프랑스는 자국 채굴꾼도 통제 못 하는 나라를 못 믿는다.
 
 035. DUFRESNE: O senhor disse. Eu sou mais educada.
-     뒤프렌: 당신이 말했어요. 전 그보다 예의 바르고요.
+     뒤프렌: 그건 당신이 한 말이에요. 전 그보다 예의 바르고요.
 
 036. TOMÁS: Madame, vamos ser francos, já que estamos em cima de um rio e ninguém está ouvindo. Vocês estão usando quarenta homens pobres como argumento numa votação em Paris, e eles nem sabem disso.
      토마스: 뒤프렌 씨, 강 위에 있고 아무도 안 듣고 있으니 솔직해지죠. 파리 표결의 논거로 가난한 사람 40명을 쓰고 있잖아요. 정작 그 사람들은 그걸 모르고요.
@@ -143,7 +143,7 @@
      토마스: 압니다. 그리고 파리에선 잘 모르지만, 프랑스에서 가장 긴 육상 국경은 브라질과 맞닿아 있죠. 독일도 스페인도 벨기에도 아니라.
 
 041. DUFRESNE: Setecentos e trinta quilômetros. Eu sei, acredite, sei de cor. É a fronteira que mais me dá trabalho, e a que menos aparece no mapa da escola, lá em Paris.
-     뒤프렌: 730킬로미터. 알아요. 믿어요, 외우고 있어요. 제일 골치 아픈 국경이죠. 파리의 학교 지도엔 제일 안 보이는 국경이기도 하고요.
+     뒤프렌: 730킬로미터. 알아요. 정말이에요, 외우고 있어요. 제일 골치 아픈 국경이죠. 파리의 학교 지도엔 제일 안 보이는 국경이기도 하고요.
 
 042. LUÍZA: Uma pergunta de número, se a senhora permite. Quanto ouro sai da Guiana por garimpo ilegal por ano? A senhora sabe?
      루이자: 숫자 질문 하나 해도 될까요? 불법 채굴로 기아나에서 1년에 금이 얼마나 나가는지 아세요?
@@ -161,7 +161,7 @@
      토마스: 그럼 금 채굴은 강 양쪽의 문제네요. 장관님 말씀처럼요.
 
 047. DUFRESNE: O senhor usa as minhas frases contra mim. Isso é muito francês.
-     뒤프렌: 내 말로 날 공격하는군요. 아주 프랑스적이에요.
+     뒤프렌: 제 말로 절 공격하시네요. 아주 프랑스적이에요.
 
 048. TOMÁS: Aprendi com os melhores. Em mil e novecentos.
      토마스: 최고한테 배웠죠. 1900년에.
@@ -402,9 +402,9 @@
      토마스: 잠수함은 처음부터 판에 오른 적이 없어요, 뒤프렌 씨. 당신도 알잖아요. 프랑스가 마라냥 채굴꾼 때문에 다 버리기엔 시간과 돈과 위신을 너무 많이 쏟았죠.
 
 126. DUFRESNE: O senhor está me chamando de blefadora?
-     뒤프렌: 지금 날 블러핑하는 사람이라고 하는 거예요?
+     뒤프렌: 지금 절 블러핑하는 사람이라고 하시는 거예요?
 
-127. TOMÁS: Estou te chamando de boa jogadora. É diferente.
+127. TOMÁS: Estou chamando a senhora de boa jogadora. É diferente.
      토마스: 좋은 플레이어라고 하는 거죠. 그건 달라요.
 
 128. DUFRESNE: ...Bon. Eu levo a proposta a Paris, e defendo, o que já é muito. A patrulha, os doze, o programa.
@@ -457,7 +457,7 @@
 143. DUFRESNE: Porque eu li. Hoje de manhã. Antes do senhor chegar à ponte.
      뒤프렌: 읽었으니까요. 오늘 아침에. 당신이 다리에 오기도 전에.
 
-144. LUÍZA: Quem te deu?
+144. LUÍZA: Quem deu isso à senhora?
      루이자: 누가 줬어요?
 
 145. DUFRESNE: Ninguém me deu, mademoiselle, é diferente. Me ofereceram. Uma consultoria de São Paulo, muito educada, muito discreta. Por um preço.
@@ -473,7 +473,7 @@
      토마스: 왜 저한테 말해 주시는 거죠?
 
 149. DUFRESNE: Porque hoje o senhor foi honesto comigo sobre o submarino. Na cara, sem rodeio. Igual ao telegrama, palavra por palavra.
-     뒤프렌: 오늘 잠수함 얘기를 내 앞에서 에두르지 않고 솔직하게 했으니까요. 전문 내용 그대로, 한 마디도 다르지 않게.
+     뒤프렌: 오늘 잠수함 얘기를 제 앞에서 에두르지 않고 솔직하게 했으니까요. 전문 내용 그대로, 한 마디도 다르지 않게.
 
 150. DUFRESNE: Cuidado com quem lê seus telegramas antes de você, monsieur. Ele vende pra todo mundo.
      뒤프렌: 당신보다 먼저 당신 전문을 읽는 사람을 조심해요. 그 사람은 아무한테나 팔아요.

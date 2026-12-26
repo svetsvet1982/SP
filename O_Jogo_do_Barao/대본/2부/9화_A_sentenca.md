@@ -41,7 +41,7 @@
 007. CORTE: "A fronteira estabelecida pelo laudo é a fronteira entre a Guiana e a Venezuela."
      재판소: 「판정이 정한 경계가 가이아나와 베네수엘라 사이의 국경이다.」
 
-008. DITO: Pronto, acabou a novela. O Essequibo é da Guiana, igualzinho era em mil oitocentos e noventa e nove. Cento e tantos anos de briga pra voltar pro mesmo lugar.
+008. DITO: Pronto, acabou a novela. O Essequibo é da Guiana, igualzinho como era em mil oitocentos e noventa e nove. Cento e tantos anos de briga pra voltar pro mesmo lugar.
      디투: 됐네요, 드라마 끝났어요. 에세키보는 가이아나 거예요, 1899년이랑 똑같이요. 백몇십 년을 싸워서 결국 제자리로 돌아온 거죠.
 
 009. HELENA: Agora começa o dia seguinte.
@@ -71,8 +71,8 @@
 017. TOMÁS: Ainda não. A presidenta interina fala às oito da noite, em cadeia nacional, e até lá o governo dela ficou proibido de abrir a boca.
      토마스: 아직이요. 임시 대통령이 밤 8시에 전국 방송으로 발표해요. 그때까지 그쪽 정부는 입도 뻥끗 못 하게 돼 있어요.
 
-018. HELENA: Dez horas até ela falar. Dez horas de silêncio oficial, quer dizer, dez horas pra alguém sem farda oficial fazer besteira na fronteira.
-     엘레나: 발표까지 10시간이네요. 공식적인 침묵 10시간. 다시 말하면, 공식 군복을 안 입은 누군가가 국경에서 사고 치기에 충분한 10시간이요.
+018. HELENA: Doze horas até ela falar. Doze horas de silêncio oficial, quer dizer, doze horas pra alguém sem farda oficial fazer besteira na fronteira.
+     엘레나: 발표까지 12시간이네요. 공식적인 침묵 12시간. 다시 말하면, 공식 군복을 안 입은 누군가가 국경에서 사고 치기에 충분한 12시간이요.
 
 019. DITO: Doutor, chegou o aviso: reunião de crise no Planalto às duas. E olha só, o senador Lacerda também foi convidado.
      디투: 박사님, 공지 왔어요. 2시에 대통령실 위기 회의래요. 그리고 보세요, 라세르다 상원의원도 초대됐대요.
@@ -142,8 +142,8 @@
 040. MONCADA: A pátria sabe defender o que é seu. Sempre soube. Com ou sem papel assinado em Brasília.
      몬카다: 조국은 자기 것을 지킬 줄 압니다. 언제나 그랬습니다. 브라질리아에서 서명한 종이가 있든 없든.
 
-041. LACERDA: Ouviram? "Com ou sem papel." Aí está a famosa promessa de vocês, desmanchando ao vivo, no horário nobre.
-     라세르다: 들었소? "종이가 있든 없든." 저게 당신들의 그 유명한 약속이오. 황금 시간대에 생방송으로 녹아내리고 있군.
+041. LACERDA: Ouviram? "Com ou sem papel." Aí está a famosa promessa de vocês, desmanchando ao vivo, em plena tarde.
+     라세르다: 들었소? "종이가 있든 없든." 저게 당신들의 그 유명한 약속이오. 대낮에 생방송으로 녹아내리고 있군.
 
 042. TELES: Ele não é o governo, senador. É um general falando por conta própria.
      텔리스: 저 사람은 정부가 아니에요, 의원님. 자기 멋대로 떠드는 장군일 뿐이죠.
@@ -243,7 +243,7 @@
 073. RIVAS: Isso pode me matar.
      리바스: 그러다 내가 죽을 수도 있소.
 
-074. TOMÁS: Coronel, pensa comigo. O Moncada já sabe que o senhor sabe, o senhor mesmo me disse isso. Ou seja, ele já quer te matar. Hoje, amanhã, quando der.
+074. TOMÁS: Coronel, pensa comigo. O Moncada já sabe que o senhor sabe, o senhor mesmo me disse isso. Ou seja, ele já quer matar o senhor. Hoje, amanhã, quando der.
      토마스: 대령님, 같이 생각해 봐요. 몬카다는 대령님이 안다는 걸 이미 알아요. 대령님이 직접 그러셨죠. 다시 말해, 그자는 이미 대령님을 죽이고 싶어 해요. 오늘이든 내일이든, 기회만 되면.
 
 075. RIVAS: ...Isso é verdade.
@@ -359,8 +359,8 @@
 111. DITO: Vixe. Ela demitiu o homem ao vivo.
      디투: 아이고. 생방송으로 그 사람을 해임했네요.
 
-112. LUÍZA: Seis horas depois de ele ameaçar usar a força. Seis horas. Isso deve ser recorde de carreira curta.
-     루이자: 그 사람이 무력을 쓰겠다고 협박한 지 여섯 시간 만에요. 여섯 시간. 최단 경력 기록일 거예요.
+112. LUÍZA: Seis horas depois de ele ameaçar usar a força. Seis horas. Isso deve ser recorde mundial de queda.
+     루이자: 그 사람이 무력을 쓰겠다고 협박한 지 여섯 시간 만에요. 여섯 시간. 몰락 세계 기록일 거예요.
 
 113. HELENA: A raiva do dia tem um endereço agora. E não é a Guiana.
      엘레나: 오늘의 분노에 이제 주소가 생겼네요. 가이아나가 아니라.
