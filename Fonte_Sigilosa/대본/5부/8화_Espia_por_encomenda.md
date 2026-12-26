@@ -16,7 +16,7 @@
 ## 대본
 
 001. WESLEY: Cinco e cinquenta e oito. O carro continua lá. Quase quatro horas parado.
-    웨슬리: 5시 58분. 차가 아직 저기 있어. 거의 네 시간째 서 있네.
+    웨슬리: 5시 58분. 차가 아직 저기 있어요. 거의 네 시간째 서 있네요.
 
 002. ANA CLARA: Por que eles não entram logo? Tão esperando o quê?
     아나 클라라: 왜 바로 안 들어가요? 뭘 기다리는 거예요?
@@ -34,13 +34,13 @@
     아나 클라라: 네 시에 왔어요. 마리나요. 안에 엄마랑 같이 있어요.
 
 007. WESLEY: Seis em ponto. Desceram. Mais dois carros chegando. Colete, caixa de papelão.
-    웨슬리: 6시 정각. 내렸어. 차 두 대 더 온다. 조끼에, 종이 상자에.
+    웨슬리: 6시 정각. 내렸어요. 차 두 대 더 와요. 조끼에, 종이 상자에.
 
 008. TIAGO: Fotografa tudo. Mas da calçada. A gente não entra.
     치아구: 다 찍어. 대신 인도에서. 우린 안 들어가.
 
 009. WESLEY: Foto boa é foto viva. Mas hoje eu queria que fosse foto errada.
-    웨슬리: 좋은 사진은 살아 있는 사진이지. 근데 오늘은 틀린 사진이었으면 좋겠다.
+    웨슬리: 좋은 사진은 살아 있는 사진이죠. 근데 오늘은 틀린 사진이었으면 좋겠어요.
 
 010. ANA CLARA: Eles tão levando o computador. E caixas. Muitas caixas de papel.
     아나 클라라: 컴퓨터 들고 나와요. 그리고 상자. 종이 상자가 엄청 많아요.
@@ -64,7 +64,7 @@
     루시아: 아나 클라라! 모두한테 말해 줘요, 내가 '안 된다'고 썼다고!
 
 017. WESLEY: Puseram ela no banco de trás. Sem algema, pelo menos.
-    웨슬리: 뒷좌석에 태웠어. 수갑은 안 채웠네, 그나마.
+    웨슬리: 뒷좌석에 태웠어요. 수갑은 안 채웠네요, 그나마.
 
 018. MARINA: Vocês são os jornalistas? Os da ligação de madrugada?
     마리나: 기자분들이세요? 새벽에 전화한 분들?
@@ -151,7 +151,7 @@
     마리나: 42통이요? 저한테도 42통은 안 보내요.
 
 046. WESLEY: Tiago, olha ali. Chegaram as TVs grandes. Tão entrevistando um deputado.
-    웨슬리: 치아구, 저기 봐요. 큰 방송사들 왔어요. 하원의원 하나 인터뷰하네.
+    웨슬리: 치아구, 저기 봐요. 큰 방송사들 왔어요. 하원의원 하나 인터뷰하네요.
 
 047. TIAGO: Já? Às nove da manhã? Quem organizou essa fila de microfone?
     치아구: 벌써? 아침 9시에? 누가 이 마이크 줄을 세워 놨지?
@@ -172,7 +172,7 @@
     아나 클라라: 세 시간 만에 피켓 뽑는 사람은 없어요. 미리 준비돼 있었던 거예요.
 
 053. WESLEY: Fiz foto dos três. Não têm cara de quem acordou de madrugada.
-    웨슬리: 세 명 다 찍었어요. 새벽에 일어난 얼굴들은 아니네.
+    웨슬리: 세 명 다 찍었어요. 새벽에 일어난 얼굴들은 아니네요.
 
 054. MARINA: Minha mãe passou trinta anos estudando as pedras deste país. Trinta anos.
     마리나: 우리 엄마는 30년 동안 이 나라 돌을 연구했어요. 30년이요.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: a prisão temporária(임시 구금) · o mandado de busca(수색 영장) · a espionagem / a espiã(간첩 행위/여간첩) · a adidância comercial(무역관) · a jazida(매장지) · os autos(수사·소송 기록) · a quebra do sigilo telefônico(통신 기록 조회) · a antena / o registro da antena(기지국/기지국 기록) · o vazamento(유출) · o regime de urgência(긴급 처리) · a lista de chamada(출석부) · o indício(정황 증거)
-- 문법 1: 수동태 — "A professora é presa", "os e-mails foram enviados", "o discurso parece escrito antes da prisão", "a urgência pedida à tarde", "Essa mulher vai ser salva pelo papel".
+- 문법 1: 수동태 — "Professora da UnB é presa", "os e-mails foram enviados", "o discurso parece escrito antes da prisão", "a urgência pedida à tarde", "Essa mulher vai ser salva pelo papel".
 - 문법 2: 조건법·외교적 완곡어법 — 니코 "Não seria prudente…", "Em tese…", "Digamos que…"; 베아트리스 "seria um tiro no próprio pé", "poderia compartilhar…?"; 소피 "Ele seria um ótimo ator", "Ela poderia ter programado o envio".
 - 말투 대비: 소피의 리스본식("permitam-me", "incómoda", "podes ampliar?", "o ecrã", "Tenho de ligar", "Envio já") vs 마리나의 브라질 구어("arquivinho", "Juro por Deus", "telefone é pra falar").

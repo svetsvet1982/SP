@@ -16,7 +16,7 @@
 ## 대본
 
 001. ZÉ: Sexta-feira, gente! Hoje o bar é de vocês. Tudo por conta da casa.
-    제: 금요일이에요, 여러분! 오늘 바는 당신들 거예요. 전부 가게가 쏩니다.
+    제: 금요일이에요, 여러분! 오늘 바는 여러분 거예요. 전부 가게가 쏩니다.
 
 002. TIAGO: Por conta da casa? Zé, quem paga a conta hoje?
     치아구: 가게가 쏜다고요? 제, 그럼 오늘 계산은 누가 해요?
@@ -247,7 +247,7 @@
     웨슬리: 손글씨로 딱 한 줄이요. 「이제 누가 대가를 치르지?」
 
 078. ANA CLARA: Eles usaram a sua frase. Que nojo.
-    아나 클라라: 당신 말버릇을 썼어요. 역겨워.
+    아나 클라라: 치아구 말버릇을 썼어요. 역겨워.
 
 079. TIAGO: Pelo menos eles leram a matéria.
     치아구: 적어도 기사는 읽었다는 거네요.
@@ -394,7 +394,7 @@
     엘레나: 뭐라고 하는 거야, 치아구?
 
 127. TIAGO: Que você ia cortar a frase dele. Ele te conhece, Helena.
-    치아구: 그 말이면 당신이 잘라 낼 거래요. 당신을 알아요, 엘레나.
+    치아구: 엘레나가 그 말을 잘라 낼 거래요. 엘레나를 알아요, 이 사람.
 
 128. CORVO: Eu vi a foto do prato. O menino com o frango.
     코르부: 급식판 사진 봤어요. 닭고기 앞의 그 아이.
@@ -430,7 +430,7 @@
     치아구: 누가 돈을 내는가?
 
 139. CORVO: Isso. E por onde o dinheiro sai do país.
-    코르부: 그거예요. 그리고 그 돈이 어디로 나라 밖에 나가는지.
+    코르부: 그거예요. 그리고 그 돈이 어디로 나라 밖으로 나가는지.
 
 140. BEATRIZ: Tiago, cuidado. Não promete nada pra ninguém.
     베아트리스: 치아구, 조심해요. 아무한테도 아무것도 약속하지 마요.

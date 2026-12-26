@@ -85,7 +85,7 @@
     베아트리스: 세 배 비싸네요. 그건 판사가 1초 만에 이해해요.
 
 024. DIGO: Os números não mentem. As pessoas, sim.
-    지구: 숫자는 거짓말 안 해요. 사람이 하지.
+    지구: 숫자는 거짓말 안 해요. 사람이 하죠.
 
 025. HELENA: Tiago, vem cá. Primeiro parágrafo. Lê comigo.
     엘레나: 치아구, 이리 와. 첫 문단. 나랑 같이 읽어.
@@ -228,8 +228,8 @@
 071. JUÍZA MÁRCIA: E os acusados? Vocês ouviram o outro lado?
     마르시아 판사: 의혹 당사자들은요? 상대방 입장은 들었나요?
 
-072. BEATRIZ: Pedimos resposta ontem, com prazo até hoje às vinte e duas horas.
-    베아트리스: 어제 반론을 요청했고, 기한은 오늘 밤 10시까지였습니다.
+072. BEATRIZ: Pedimos resposta hoje à tarde, com prazo até as dezoito horas.
+    베아트리스: 오늘 오후에 반론을 요청했고, 기한은 저녁 6시까지였습니다.
 
 073. JUÍZA MÁRCIA: E eles responderam?
     마르시아 판사: 답변은 왔나요?
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: a liminar(가처분) · o plantão(당직) · a juíza(판사) · indeferir / indeferido(기각하다/기각된) · a censura prévia(사전 검열) · o direito de resposta(반론권) · o fechamento(마감) · publicável(게재 가능한) · o servidor(서버) · a fonte(출처) · o boletim de ocorrência(경찰 신고서) · a multa(벌금)
 - 문법 1: 시간 표현 — "às dezoito e quarenta", "Onze e cinquenta e nove", "Faltam cinquenta minutos", "Um minuto pra meia-noite"(faltar + 남은 시간).
-- 문법 2: 「ir + 부정사」 미래와 조건 — "Vai ter ataque", "A juíza vai dar a liminar", "Se for sim, você aperta"(se + 접속법 미래 for는 관용으로만 노출).
-- 문법 3: 명령법 구어형 — "Lê comigo", "Corta", "Guarda tudo", "Aperta logo", "Me mande tudo por e-mail"(판사의 격식 명령 mande vs 팀의 구어 manda 대비).
+- 문법 2: 「ir + 부정사」 미래와 조건 — "vai ter ataque", "A juíza vai dar a liminar", "Se for sim, você aperta"(se + 접속법 미래 for는 관용으로만 노출).
+- 문법 3: 명령법 구어형 — "Lê comigo", "Corta", "Guarda tudo", "aperta logo", "Me mande tudo por e-mail"(판사의 격식 명령 mande vs 팀의 구어 manda 대비).

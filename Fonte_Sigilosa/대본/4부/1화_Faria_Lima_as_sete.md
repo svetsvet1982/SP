@@ -197,7 +197,7 @@
 060. HELENA: Quando ela chegar, deixa o Digo começar. Ele fala a língua dos números.
     엘레나: 그 사람 오면 지구가 먼저 시작해. 숫자 말을 하니까.
 
-061. LETÍCIA: Vocês são da agência? Desculpa. Meu call atrasou e o carro travou na Rebouças.
+061. LETÍCIA: Vocês são da agência? Desculpa. Meu call atrasou e o trânsito travou na Rebouças.
     레치시아: 에이전시 분들이죠? 죄송해요. 콜이 늦게 끝나고 차가 헤보사스에서 막혔어요.
 
 062. DIGO: Letícia? Eu sou o Digo. A gente se falou por mensagem.
@@ -270,7 +270,7 @@
     치아구: 이름을 한 번도 못 봤어요?
 
 085. LETÍCIA: Eu via planilhas. Pessoas, não. Só códigos. "Cliente A7."
-    레치시아: 전 스프레드시트를 봤어요. 사람은 안 봐요. 코드만. 「고객 A7」.
+    레치시아: 전 스프레드시트를 봤어요. 사람은 못 봤고요. 코드만. 「고객 A7」.
 
 086. DIGO: E o jatinho? O PR-AUR?
     지구: 전용기는요? PR-AUR?
@@ -348,7 +348,7 @@
     아나 클라라: 와, 대단해요. 첫해에 퍼포먼스 내려면 어떻게 해야 돼요?
 
 111. BERNARDO: Letícia Martins? Não acredito. Sumiu do mapa, hein?
-    베르나르두: 레치시아 마르칭스? 말도 안 돼. 완전히 사라졌더니, 응?
+    베르나르두: 레치시아 마르칭스? 말도 안 돼. 완전히 잠수 탔었죠?
 
 112. LETÍCIA: Bernardo! Pois é. Agora faço mentoria. Esses são meus mentorados.
     레치시아: 베르나르두! 그러게요. 요즘 멘토링 해요. 이쪽은 제 멘티들이고요.
@@ -438,7 +438,7 @@
     레치시아: 다 걸렸죠. 근데 그건 번아웃이었고.
 
 141. HELENA: Não. Algo que não era burnout.
-    엘레나: 아니. 번아웃이 아닌 거.
+    엘레나: 아니요. 번아웃이 아닌 거요.
 
 142. LETÍCIA: ...O fundo do andar. Depois da copa.
     레치시아: …층 안쪽이요. 탕비실 지나서.

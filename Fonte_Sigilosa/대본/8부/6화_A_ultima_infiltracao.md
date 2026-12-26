@@ -190,7 +190,7 @@
     치아구: 누군데?
 
 059. WESLEY: O senador. E o Daniel, advogado dos Ferraz. Os dois no meu banco de trás.
-    웨슬리: 상원의원이요. 그리고 페하스 쪽 변호사 다니에우. 둘 다 내 뒷좌석에요.
+    웨슬리: 상원의원이요. 그리고 페하스 쪽 변호사 다니에우. 둘 다 제 뒷좌석에 있어요.
 
 060. BEATRIZ: Wesley, a mesma regra. Você é parte da conversa no carro, ou não grava. Entendeu?
     베아트리스: 웨슬리, 같은 규칙이에요. 차 안 대화에 당신도 끼든가, 아니면 녹음하지 마요. 알았죠?

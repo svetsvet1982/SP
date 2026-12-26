@@ -70,7 +70,7 @@
     웨슬리: 일곱 시 십오 분. 그 사람 일곱 시 반에 와. 매일, 시계처럼.
 
 019. ANA CLARA: Vai. E tenta não engasgar com o pão de queijo.
-    아나 클라라: 가요. 팡 지 케이주 먹다가 사레들리지나 말고요.
+    아나 클라라: 가요. 빵지케이주 먹다가 사레들리지나 말고요.
 
 020. TIAGO: Se eu engasgar, o Wesley tira foto. Foto boa é foto viva.
     치아구: 사레들리면 웨슬리가 찍어 주겠지. 좋은 사진은 살아 있는 사진이니까.
@@ -130,7 +130,7 @@
     마르쿠스: 별 볼 일 없는 거였어. 거절했지. 얘기할 가치도 없어.
 
 039. TIAGO: Então não conta. Come o pão de queijo.
-    치아구: 그럼 얘기하지 마세요. 팡 지 케이주나 드세요.
+    치아구: 그럼 얘기하지 마세요. 빵지케이주나 드세요.
 
 040. MARCOS: É que eu sei como é. Em Brasília, todo encontro vira fofoca.
     마르쿠스: 내가 알아서 그래. 브라질리아에선 모든 만남이 소문이 되거든.
@@ -157,7 +157,7 @@
     치아구: 고마워요, 아만시우 씨. 이게 어떤 취재원보다 낫네요.
 
 048. MARCOS: Fonte não engorda. Pão de queijo, sim.
-    마르쿠스: 취재원은 살 안 쪄. 팡 지 케이주는 찌지.
+    마르쿠스: 취재원은 살 안 쪄. 빵지케이주는 찌지.
 
 049. TIAGO: Ontem eu fui na Polícia Federal. Mas isso você já sabe.
     치아구: 어제 연방경찰에 갔었어요. 근데 그건 이미 아시죠.
@@ -274,7 +274,7 @@
     마르쿠스: 공부하고 있어. 인턴 자리도 구했고. 다 괜찮아. 착한 애야.
 
 087. MARCOS: Se ele tivesse algum problema, eu te contaria. A gente é amigo, Tiago.
-    마르쿠스: 걔한테 무슨 문제가 있으면 너한테 말했겠지. 우린 친구잖아, 치아구.
+    마르쿠스: 걔한테 무슨 문제가 있으면 너한테 말하지. 우린 친구잖아, 치아구.
 
 088. TIAGO: Claro. A gente é amigo.
     치아구: 그럼요. 우린 친구죠.
@@ -331,7 +331,7 @@
     치아구: 사진가들 얘기죠. 좋아하는 요일이 있대요. 전 빛은 하나도 몰라요.
 
 106. WESLEY: Ficou branco. Largou o pão de queijo no meio.
-    웨슬리: 하얗게 질렸어. 팡 지 케이주를 먹다 말고 내려놨어.
+    웨슬리: 하얗게 질렸어. 빵지케이주를 먹다 말고 내려놨어.
 
 107. MARCOS: Tiago, se alguém tivesse me visto aqui com alguém, eu ia querer saber.
     마르쿠스: 치아구, 누가 여기서 내가 누구랑 있는 걸 봤다면, 난 알고 싶을 거야.
@@ -349,7 +349,7 @@
     마르쿠스: 무슨 사진?
 
 112. TIAGO: Qualquer foto. Força de expressão. O pão de queijo esfriou. Pede mais?
-    치아구: 아무 사진이나요. 말이 그렇다는 거죠. 팡 지 케이주 식었네요. 더 시킬까요?
+    치아구: 아무 사진이나요. 말이 그렇다는 거죠. 빵지케이주 식었네요. 더 시킬까요?
 
 113. MARCOS: Amâncio! Mais meia dúzia. E um copo d'água. A garganta tá seca.
     마르쿠스: 아만시우! 반 다스 더. 물도 한 잔. 목이 타.
@@ -406,7 +406,7 @@
     치아구: 기억나죠. 제가 여기 온 첫날 그러셨잖아요. 바로 이 빵집에서.
 
 131. MARCOS: Vou ao banheiro. Café de Brasília passa rápido. Não foge, hein?
-    마르쿠스: 화장실 좀 갔다 올게. 브라질리아 커피는 금방 내려가거든. 도망가지 마?
+    마르쿠스: 화장실 좀 갔다 올게. 브라질리아 커피는 금방 내려가거든. 도망가지 마, 알았지?
 
 132. TIAGO: Não fujo. Tô de frente pra rua. Gosto da vista.
     치아구: 안 도망가요. 길 쪽 보고 있잖아요. 경치가 좋아서요.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: explicar demais(지나치게 해명하다) · a fonte antiga(오래된 취재원) · o contato / a pessoa de contato(인맥) · cobrir a PF(연방경찰을 출입하다) · a coletiva(기자회견) · o depoimento(진술) · o informante(정보원) · a liminar parcialmente concedida(가처분 일부 인용) · o ministro relator(담당 대법관) · comparecer(출석하다) · o direito ao silêncio(침묵권) · a prévia da mensagem(메시지 미리보기) · fechar a conta(계산하다)
-- 문법 1: 접속법 과거 가정문 — "Se alguém visse a gente e contasse errado, ia parecer...", "Se você desse os nomes, ele cuidaria...", "Se eu desse os nomes, eu não seria mais jornalista", "Se você soubesse..., entenderia", "Se eu soubesse, eu não diria nem pra mim mesmo".
+- 문법 1: 접속법 과거 가정문 — "Se alguém visse a gente e contasse errado, ia parecer...", "Se você desse os nomes, ele cuidaria...", "Se eu desse os nomes, eu não seria mais jornalista", "Se você soubesse..., entenderia", "Se eu soubesse, Marcos, eu não diria nem pra mim mesmo".
 - 문법 2: 접속법 과거완료 — "Se alguém tivesse me visto aqui com alguém, eu ia querer saber", "Se ele tivesse algum problema, eu te contaria"(접속법 과거), "Como se nada tivesse acontecido".
 - 문법 3: 구어 조건법 대용 ia + 부정사("ia parecer", "ia querer") vs 격식 조건법("cuidaria", "entenderia") — 같은 인물 안에서 긴장할수록 격식체가 섞이는 마르쿠스의 말투.

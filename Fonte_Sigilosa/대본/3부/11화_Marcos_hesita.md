@@ -16,7 +16,7 @@
 ## 대본
 
 001. MARCOS: Seu Amâncio, bom dia! Dois cafezinhos e uma dúzia de pão de queijo.
-    마르쿠스: 아만시우 씨, 좋은 아침! 커피 두 잔이랑 팡 지 케이주 한 다스요.
+    마르쿠스: 아만시우 씨, 좋은 아침! 커피 두 잔이랑 빵지케이주 한 다스요.
 
 002. AMÂNCIO: Bom dia, seu Marcos. Trouxe gente nova hoje? Sotaque de São Paulo.
     아만시우: 좋은 아침이에요, 마르쿠스 씨. 오늘은 새 얼굴이네요? 상파울루 억양인데.
@@ -37,7 +37,7 @@
     마르쿠스: 유명한 게 아니라 아는 사람이 많은 거지. 브라질리아에선 상원의원이 유명하고 기자는 그냥 얼굴만 알려지는 거야.
 
 008. AMÂNCIO: Dois cafezinhos. O pão de queijo sai em cinco minutos.
-    아만시우: 커피 두 잔이요. 팡 지 케이주는 5분 뒤에 나와요.
+    아만시우: 커피 두 잔이요. 빵지케이주는 5분 뒤에 나와요.
 
 009. MARCOS: Obrigado, seu Amâncio. Então, Tiago. Você me chamou às seis da manhã. Fala.
     마르쿠스: 고마워요, 아만시우 씨. 자, 치아구. 새벽 6시에 날 불러냈잖아. 말해 봐.
@@ -121,7 +121,7 @@
     마르쿠스: 당연히 없지. 여기 브라질리아에선 아무도 '아니오'라고 안 해. '알아볼게' 하고 사라지지.
 
 036. AMÂNCIO: Pão de queijo saindo! Cuidado que tá pelando.
-    아만시우: 팡 지 케이주 나왔어요! 엄청 뜨거우니까 조심하세요.
+    아만시우: 빵지케이주 나왔어요! 엄청 뜨거우니까 조심하세요.
 
 037. MARCOS: Obrigado, seu Amâncio. Come, Helena. Você tá com cara de quem não dormiu.
     마르쿠스: 고마워요, 아만시우 씨. 먹어, 엘레나. 한숨도 못 잔 얼굴이야.
@@ -141,8 +141,8 @@
 042. MARCOS: Tiago, todo mundo me viu com vocês. Na festa do Heitor, inclusive.
     마르쿠스: 치아구, 다들 내가 너희랑 다니는 거 봤어. 에이토르 파티에서도.
 
-043. TIAGO: Falando nisso. Na festa, no canto da varanda. Com quem você conversava?
-    치아구: 그 얘기 나온 김에요. 파티 때, 테라스 구석에서. 누구랑 얘기했어요?
+043. TIAGO: Falando nisso. Na festa, no canto do jardim. Com quem você conversava?
+    치아구: 그 얘기 나온 김에요. 파티 때, 정원 구석에서. 누구랑 얘기했어요?
 
 044. MARCOS: Com uma fonte antiga. Gente que não gosta de foto.
     마르쿠스: 옛날 취재원. 사진 찍히는 거 싫어하는 사람들.
@@ -229,7 +229,7 @@
     펠리피: 호텔 이름도 물었어요. 전 몰랐죠. 근데 다들 어디 묵고 계세요?
 
 072. TIAGO: Melhor você não saber, Felipe. Pra sua segurança.
-    치아구: 모르는 게 나아, 펠리피. 너 안전을 위해서.
+    치아구: 모르는 게 나아, 펠리피. 네 안전을 위해서.
 
 073. FELIPE: Claro, claro. Faz sentido. Desculpa.
     펠리피: 그럼요, 그럼요. 맞는 말이에요. 죄송해요.
@@ -325,7 +325,7 @@
     마르쿠스: 내일의 커피 자리랑, 엘레나. 브라질리아에선 일하려고 저녁을 먹는 거야.
 
 104. TIAGO: Vai com cuidado. O Eixão de noite é uma pista de corrida.
-    치아구: 조심해서 가요. 밤의 에이숑은 경주장이에요.
+    치아구: 조심해서 가요. 밤의 에이성은 경주장이에요.
 
 105. MARCOS: Você tá virando brasiliense, Tiago. Boa noite, gente.
     마르쿠스: 너 브라질리아 사람 다 됐다, 치아구. 다들 잘 자.
@@ -454,7 +454,7 @@
     엘레나: 마르쿠스 일이야.
 
 147. DIGO: O Marcos? O nosso Marcos? Do pão de queijo?
-    지구: 마르쿠스요? 우리 마르쿠스? 팡 지 케이주 사 오는?
+    지구: 마르쿠스요? 우리 마르쿠스? 빵지케이주 사 오는?
 
 148. HELENA: Esse mesmo. Não faz nada agora. Só lembra do que eu vou dizer.
     엘레나: 그래, 그 사람. 지금은 아무것도 하지 마. 내가 하는 말만 기억해 둬.
@@ -472,4 +472,4 @@
 - 핵심 어휘: adiar(미루다) · a pauta(의사일정) · ir a plenário(본회의에 올라가다) · o recesso(휴회) · a nota oficial(공식 성명) · o crachá(출입증) · o portal da transparência(투명성 포털) · o plano de trabalho(사업 계획) · o depoimento(증언) · o direito de resposta(반론권) · o registro de ligações(통화 기록) · a tesourinha / o Eixão(입체교차로 / 남북 간선도로)
 - 문법 1: 접속법 현재 — 의지·바람 "Eu quero que vocês adiem a matéria", "Espero que vocês não se arrependam"; 가능성 "Talvez ele saiba alguma coisa", "Talvez nunca seja nada", "Pode ser que a gente precise dele depois"; 시간절 "antes que ela durma".
 - 문법 2: 접속법 미래 맛보기 — "Se vocês mexerem com o Valadares", "Se o PLN catorze passar", "Se ela aceitar".
-- 문법 3: 레지스터 대비 — 빵집 주인의 "seu Marcos"·"o senhor" 격식 vs 팀의 "cê/tá/né" 구어 · 마르쿠스의 브라질리아 관용구 "Ninguém diz não. Diz 'vamos ver'. E some."
+- 문법 3: 레지스터 대비 — 빵집 주인의 "seu Marcos" 격식 vs 팀의 "tá/né" 구어 · 마르쿠스의 브라질리아 관용구 「Aqui em Brasília, ninguém diz não. Diz "vamos ver". E some.」

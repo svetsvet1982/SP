@@ -102,7 +102,7 @@
 029. ANA CLARA: Ela comeu dois. E vomitou na escada.
     아나 클라라: 두 개나 먹었어. 그리고 계단에 토했지.
 
-030. WESLEY: E o Felipe limpou, rindo. Ninguém finge uma risada daquela.
+030. WESLEY: E o Felipe limpou, rindo. Ninguém finge uma risada daquelas.
     웨슬리: 펠리피는 웃으면서 치웠고. 그런 웃음은 아무도 못 꾸며.
 
 031. ANA CLARA: Ator finge. Eu fingi risadas assim durante anos.
@@ -117,8 +117,8 @@
 034. ANA CLARA: Segunda gaveta. Carta do banco. "Fies — parcelas em atraso." Seis meses.
     아나 클라라: 두 번째 서랍. 은행 편지. 「학자금 대출 — 연체」. 6개월.
 
-035. WESLEY: O empréstimo da faculdade. Os quarenta mil.
-    웨슬리: 대학 학자금 대출. 그 4만 헤알.
+035. WESLEY: O empréstimo da faculdade. Os oitenta e sete mil.
+    웨슬리: 대학 학자금 대출. 그 8만 7천 헤알.
 
 036. ANA CLARA: E aqui tem uma lista. Com a letra dele. "Pra ser jornalista de verdade."
     아나 클라라: 그리고 여기 목록이 있어. 걔 글씨로. 「진짜 기자가 되려면.」
@@ -150,8 +150,8 @@
 045. WESLEY: Às vezes é só gente com medo de dever.
     웨슬리: 가끔은 그냥 빚지는 게 무서운 사람이에요.
 
-046. ZÉ: Pode ser. Quarenta mil dá muito medo.
-    제: 그럴지도. 4만이면 무서울 만하지.
+046. ZÉ: Pode ser. Oitenta e sete mil dá muito medo.
+    제: 그럴지도. 8만 7천이면 무서울 만하지.
 
 047. ANA CLARA: Última gaveta. Trancada.
     아나 클라라: 마지막 서랍. 잠겨 있어.
@@ -274,7 +274,7 @@
     치아구: 애정에도. 그거 루미 매뉴얼에 넣을게요.
 
 087. HELENA: E o coronel disse: "Você não é o único." Isso te preocupa?
-    엘레나: 그리고 대령이 그랬지. 「너만 있는 게 아니야.」 그거 신경 쓰여?
+    엘레나: 그리고 대령이 그랬지. 「자네만 있는 게 아니야.」 그거 신경 쓰여?
 
 088. TIAGO: Me tira o sono. Mas eu não vou caçar fantasma na minha própria equipe.
     치아구: 잠이 안 와요. 하지만 우리 팀 안에서 유령 사냥은 안 할 거예요.
@@ -427,10 +427,10 @@
     엘레나: 아니면 초대 명단 만드는 사람 가까이거나.
 
 138. TIAGO: A cada vez, chega mais perto. Ele, ou ela.
-    치아구: 매번 더 가까이 와요. 그 사람이든, 그녀든.
+    치아구: 매번 더 가까이 와요. 남자든, 여자든.
 
 139. DIGO: Ele, ela, o Corvo. Lê logo, Tiago, por favor.
-    지구: 그든 그녀든 코르부든. 빨리 읽어요, 치아구, 제발.
+    지구: 남자든 여자든 코르부든. 빨리 읽어요, 치아구, 제발.
 
 140. TIAGO: Espera. Primeiro tem uma pena. Preta. Presa no canto do papel.
     치아구: 잠깐. 먼저 깃털이 하나 있어. 검은 거. 종이 구석에 붙어 있어.

@@ -391,7 +391,7 @@
     치아구: 그 전에 무슨 일이 있었나요? 논쟁이나, 의견서라든가?
 
 126. LÚCIA: Eu estava avaliando um projeto grande. No norte. Poucos dias depois, chegou o e-mail.
-    루시아: 큰 프로젝트를 평가하고 있었어요. 북부에서. 며칠 뒤에 그 이메일이 왔죠.
+    루시아: 큰 프로젝트를 평가하고 있었어요. 북부 거요. 며칠 뒤에 그 이메일이 왔죠.
 
 127. TIAGO: Que projeto, professora?
     치아구: 어떤 프로젝트요, 교수님?
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: a diretora / o gabinete da diretoria(국장 / 국장실) · o parecer técnico(기술 의견서) · em elaboração(작성 중) · o conselho consultivo(자문위원회) · a portaria(고시) · ser dispensado(해촉되다) · no interesse da administração(행정상의 필요에 따라) · o livro de visitas(방문자 명부) · o Diário Oficial da União(연방 관보) · o Portal da Transparência(투명성 포털) · o salário bruto(세전 급여) · pedir off(비보도를 요청하다)
-- 문법 1: 조건법으로 말 아끼기 — "Não saberia dizer", "o número estaria no portal", "Não seria apropriado", "Minha opinião não seria relevante", "Não seria correto", "Seria ótimo revê-los", "Eu diria até…".
-- 문법 2: 수동태 — "A agência foi criada para isso", "a agência foi consultada?", "a agência é ouvida", "Quando ele for concluído"(접속법 미래 수동), "foi dispensada", "Publicada no dia doze".
+- 문법 1: 조건법으로 말 아끼기 — "Não saberia dizer", "o número estaria no nosso portal", "Não seria apropriado", "Minha opinião pessoal não seria relevante", "Não seria correto", "Seria ótimo revê-los", "Eu diria até…".
+- 문법 2: 수동태 — "A agência foi criada justamente para isso", "a agência foi consultada?", "a agência é ouvida", "Quando ele for concluído"(접속법 미래 수동), "foi dispensada", "Publicada no dia doze".
 - 문법 3: 완곡 표현 — "Digamos que é uma orientação", "Em tese… Na prática", "Mas ganha melhor, digamos", "Não se acostume".

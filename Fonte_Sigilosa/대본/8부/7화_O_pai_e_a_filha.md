@@ -25,7 +25,7 @@
     도나 그라사: 봤지. 아버지 앞에서 눈 감는 딸은 기도하는 거야. 아니면 작별하는 거고.
 
 004. ANA CLARA: A senhora devia escrever roteiro, dona Graça.
-    아나 클라라: 그라사 아주머니는 대본을 쓰셔야 해요.
+    아나 클라라: 도나 그라사는 대본을 쓰셔야 해요.
 
 005. DONA GRAÇA: Eu escrevo cardápio. Dá no mesmo. Bandeja de canapé, mesa sete. Vai.
     도나 그라사: 난 메뉴를 쓰지. 그게 그거야. 카나페 쟁반, 7번 테이블. 가.
@@ -64,7 +64,7 @@
     도나 그라사: 그럼 앞치마 안주머니에 손 넣어 봐.
 
 017. ANA CLARA: Tem um papel aqui. É a letra da senhora?
-    아나 클라라: 여기 종이가 있네요. 아주머니 글씨예요?
+    아나 클라라: 여기 종이가 있네요. 도나 그라사 글씨예요?
 
 018. DONA GRAÇA: Regra três: "Sempre uma saída." A porta da copa dá na escada de serviço.
     도나 그라사: 3조. 「언제나 출구를.」 배선실 문은 직원 계단으로 이어져.

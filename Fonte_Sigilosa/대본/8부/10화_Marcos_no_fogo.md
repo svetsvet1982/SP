@@ -16,7 +16,7 @@
 ## 대본
 
 001. TIAGO: Respira, filha. Agora mostra a foto. Devagar.
-    치아구: 숨 좀 쉬어, 딸. 이제 사진 보여 줘. 천천히.
+    치아구: 숨 좀 쉬어, 우리 딸. 이제 사진 보여 줘. 천천히.
 
 002. JÚLIA: Aqui. Ele tava na esquina da escola. Depois no metrô. Depois aqui na rua.
     쥴리아: 여기. 학교 모퉁이에 있었어. 그다음엔 지하철. 그다음엔 바로 이 거리.
@@ -123,7 +123,7 @@
 036. HELENA: Quando eu cheguei, já tinham aberto a gaveta dos cadernos. Só aquela.
     엘레나: 내가 도착했을 땐 이미 노트 서랍을 열어 놨더라. 딱 그 서랍만.
 
-037. DIGO: Mas os cadernos já não estavam lá. Você tinha trazido tudo pra cá.
+037. DIGO: Mas os cadernos já não estavam lá. A senhora tinha trazido tudo pra cá.
     지구: 근데 노트는 이미 거기 없었잖아요. 다 여기로 가져오셨으니까.
 
 038. HELENA: Semana passada. Instinto velho. Trinta anos de Quintela ensinam a desconfiar de gaveta.
@@ -198,10 +198,10 @@
 061. TIAGO: Meu celular. Número de Brasília. Alô?
     치아구: 제 폰이네. 브라질리아 번호예요. 여보세요?
 
-062. ARRUDA: Moreira? Delegado Arruda, da Polícia Federal. O senhor tá sentado?
+062. ARRUDA: Moreira? Delegada Arruda, da Polícia Federal. O senhor tá sentado?
     아후다: 모레이라 씨? 연방경찰 아후다 경정입니다. 앉아 계십니까?
 
-063. TIAGO: Não. Fala logo, delegado.
+063. TIAGO: Não. Fala logo, delegada.
     치아구: 아니요. 바로 말씀하세요, 경정님.
 
 064. ARRUDA: O Marcos Prado foi atacado. Na garagem do prédio dele, há uma hora.
@@ -240,7 +240,7 @@
 075. ARRUDA: Vou deixar dois agentes na porta do quarto. Só entra quem eu autorizar.
     아후다: 병실 앞에 요원 둘을 세워 두겠습니다. 제가 허락한 사람만 들어갑니다.
 
-076. TIAGO: Obrigado, delegado. De verdade.
+076. TIAGO: Obrigado, delegada. De verdade.
     치아구: 고맙습니다, 경정님. 진심으로요.
 
 077. DIGO: Pensem nos horários. Júlia às cinco e quarenta, aqui. Marcos às nove, lá.
@@ -276,13 +276,13 @@
 087. HELENA: Beatriz, vai com ele. O que o Marcos disser pode virar prova.
     엘레나: 베아트리스, 같이 가. 마르쿠스가 하는 말이 증거가 될 수도 있어.
 
-088. BEATRIZ: Eu já tinha comprado a passagem enquanto o delegado falava.
+088. BEATRIZ: Eu já tinha comprado a passagem enquanto a delegada falava.
     베아트리스: 경정님이 말하는 동안 벌써 비행기표 사 놨어요.
 
 089. HELENA: E Tiago... leva perguntas. Não leva raiva. Raiva não anota nada.
     엘레나: 그리고 치아구… 질문을 가져가. 분노는 두고. 분노는 아무것도 받아 적지 못해.
 
-090. BEATRIZ: Nove e quinze. Terceiro andar. Olha os agentes do Arruda na porta.
+090. BEATRIZ: Nove e quinze. Terceiro andar. Olha os agentes da Arruda na porta.
     베아트리스: 아홉 시 십오 분. 3층이에요. 문 앞에 아후다 쪽 요원들 보이죠.
 
 091. ARRUDA: Moreira, doutora Lacerda. Ele acordou às sete e perguntou por vocês.
@@ -429,13 +429,13 @@
 138. AMÂNCIO: Tá debaixo da caixa registradora desde julho. Ele tá bem?
     아만시우: 7월부터 계산대 밑에 있어요. 그분 괜찮아요?
 
-139. TIAGO: Vai ficar. Um delegado chamado Arruda vai buscar. Só entrega pra ele.
+139. TIAGO: Vai ficar. Uma delegada chamada Arruda vai buscar. Só entrega pra ela.
     치아구: 괜찮아질 거예요. 아후다라는 경정이 가지러 갈 거예요. 그분한테만 주세요.
 
-140. ARRUDA: Eu mesmo vou. Original pra perícia. Cópia lacrada pra doutora, com termo assinado.
+140. ARRUDA: Eu mesma vou. Original pra perícia. Cópia lacrada pra doutora, com termo assinado.
     아후다: 제가 직접 가죠. 원본은 감식으로. 봉인된 사본은 변호사님께, 서명한 확인서와 함께.
 
-141. BEATRIZ: Cadeia de custódia impecável. O senhor sabe agradar uma advogada, delegado.
+141. BEATRIZ: Cadeia de custódia impecável. A senhora sabe agradar uma advogada, delegada.
     베아트리스: 증거 보관 절차가 완벽하네요. 변호사 기분 맞출 줄 아시네요, 경정님.
 
 142. MARCOS: Tiago. Quando isso sair, o Quintela cai. Mas eu caio junto.

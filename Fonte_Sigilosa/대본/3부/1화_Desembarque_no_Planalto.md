@@ -73,7 +73,7 @@
     마르쿠스: 택시? 여긴 다 멀어, 치아구. 차 없으면 존재하지도 않는 거야.
 
 020. MARCOS: Por isso trouxe o carro do meu cunhado. Espero que ninguém tenha alergia a cachorro.
-    마르쿠스: 그래서 매형 차를 가져왔지. 개 알레르기 있는 사람 없길 바라.
+    마르쿠스: 그래서 처남 차를 가져왔지. 개 알레르기 있는 사람 없길 바라.
 
 021. DIGO: Marcos, por que aqui não tem esquina? Faz dez minutos que eu procuro uma.
     지구: 마르쿠스, 여긴 왜 길모퉁이가 없어요? 10분째 찾고 있어요.
@@ -133,7 +133,7 @@
     엘레나: 팡 두 플라나우투가 아직 있어? 아직도 거기서 매일 먹어?
 
 040. MARCOS: Todo dia, há vinte anos. O pão de queijo de lá já sabe meu nome.
-    마르쿠스: 20년째 매일. 거기 팡 지 케이주는 이제 내 이름도 알아.
+    마르쿠스: 20년째 매일. 거기 빵지케이주는 이제 내 이름도 알아.
 
 041. MARCOS: Opa, desculpa. Meu filho tá ligando. Um minuto.
     마르쿠스: 앗, 미안. 아들 전화네. 잠깐만.
@@ -406,7 +406,7 @@
     마르쿠스: 여기서 아무도 고소 안 하는 건 하늘뿐이야. 찍어.
 
 131. AMÂNCIO: Marcos! Trouxe gente nova? Pão de queijo pra todo mundo?
-    아만시우: 마르쿠스! 새 사람들 데려왔네? 다들 팡 지 케이주?
+    아만시우: 마르쿠스! 새 사람들 데려왔네? 다들 빵지케이주?
 
 132. MARCOS: Pra todo mundo, Amâncio. E café. Esse povo é de São Paulo, toma café forte.
     마르쿠스: 다들, 아만시우. 커피도. 이 사람들 상파울루 출신이라 진한 커피 마셔.
@@ -472,4 +472,4 @@
 - 핵심 어휘: a seca(건기) · a umidade(습도) · a tesourinha(입체교차로) · o Eixão(에이성 대로) · a Esplanada(에스플라나다) · a superquadra / SQN(슈퍼블록) · o crachá(출입증) · o cafezinho(커피 자리) · a bancada(의원단) · o lobista(로비스트) · o gabinete(의원실) · o plenário / a galeria(본회의장 / 방청석) · o Anexo(별관) · Vossa Excelência(의원님)
 - 문법 1: 접속법 현재 — "Espero que ninguém tenha alergia", "É importante que ninguém fale da FerrazLog", "Espero que o senhor saiba guardar segredo", "Espero que vocês entendam", "talvez seja melhor guardar".
 - 문법 2: 격식 호칭 대비 — 의회의 "Vossa Excelência", "Deputado", "Doutora", "a senhora" vs 팀의 구어 "Mano", "Cê tá onde?", "tá".
-- 문법 3: 「Aqui ninguém diz não. Diz 'vou ver'.」 — ir + 부정사의 완곡한 거절(vou ver, vai ver).
+- 문법 3: 「Aqui em Brasília, ninguém diz não. Diz "vou ver".」 — ir + 부정사의 완곡한 거절(vou ver, vai ver).

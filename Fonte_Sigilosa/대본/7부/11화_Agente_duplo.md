@@ -114,7 +114,7 @@
 033. MARCOS: Eu passei adiante no mesmo dia. Não tenho desculpa.
     마르쿠스: 그날 바로 넘겼어. 변명 못 해.
 
-034. HELENA: Trinta anos. Se alguém me dissesse isso em janeiro, eu teria rido também.
+034. HELENA: Trinta anos. Se alguém tivesse me dito isso em janeiro, eu teria rido também.
     엘레나: 30년이야. 1월에 누가 이 얘기를 했으면, 그때도 웃었을 거야.
 
 035. TIAGO: Helena, a gente precisa decidir o que fazer. Hoje.
@@ -175,7 +175,7 @@
     마르쿠스: 믿지 마. 내가 너희라면, 안 믿을 거야.
 
 054. DIGO: Então a gente monta tudo como se ele fosse mentir. De novo.
-    지구: 그럼 그가 또 거짓말할 거라고 치고 다 짜죠.
+    지구: 그럼 저 사람이 또 거짓말할 거라고 치고 다 짜죠.
 
 055. DIGO: Ele liga daqui. No viva-voz. Com todo mundo ouvindo. O celular dele fica comigo.
     지구: 여기서 전화해요. 스피커폰으로. 다 듣는 앞에서. 휴대폰은 제가 갖고 있고요.
@@ -241,7 +241,7 @@
     치아구: 그러니까 그쪽 눈엔 코르부가 대법원 사람일 수 있지.
 
 076. MARCOS: Um assessor de gabinete. Gente que vê tudo e que ninguém vê.
-    마르쿠스: 재판관실 비서관. 모든 걸 보는데 아무도 안 보는 사람들.
+    마르쿠스: 재판관실 비서관. 모든 걸 보는데 아무 눈에도 안 띄는 사람들.
 
 077. BEATRIZ: Para. Um nome falso tem um dono verdadeiro. Uma pessoa real vira alvo.
     베아트리스: 잠깐. 가짜 이름에도 진짜 주인이 있어요. 실존 인물이 표적이 되는 거예요.
@@ -460,7 +460,7 @@
     엘레나: 다음에 숨 쉬었네, 마르쿠스. 아나가 말한 대로.
 
 149. MARCOS: Eu respiro assim faz um ano, Helena.
-    마르쿠스: 1년째 이렇게 숨 쉬었어, 엘레나.
+    마르쿠스: 1년째 이렇게 숨 쉬고 있어, 엘레나.
 
 150. ANA CLARA: A voz dele nem tremeu. Foi com essa voz que ele mentiu pra gente.
     아나 클라라: 목소리 하나 안 떨렸어요. 저 목소리로 우리한테 거짓말했던 거예요.
@@ -472,4 +472,4 @@
 - 핵심 어휘: o agente duplo(이중첩자) · a isca / o nome falso(미끼 / 가짜 이름) · o flagrante preparado vs o flagrante esperado(함정 유도형 현행범 vs 대기형 현행범) · o consentimento(동의) · a gravação lícita / a escuta(합법 녹화 / 도청) · o mandado(영장) · o conflito de interesses(이해충돌) · a colaboração premiada(사법 협조) · o assessor de gabinete(재판관실 비서관) · a quebra de sigilo bancário(금융 비밀 해제) · o segredo de justiça(비공개 재판) · verossímil(그럴듯한)
 - 문법 1: 접속법 과거 가정문 — "Se eu te defendesse, trairia eles", "Se a gente pusesse um inocente na mira..., seria crime", "Se eu fosse vocês, eu não confiaria", "Se eu soubesse, teria medo...", "Se a Renata soubesse hoje, teria que registrar".
 - 문법 2: como se + 접속법 과거/과거완료 — "como se ele fosse mentir", "como se nada tivesse acontecido"; queria que + 접속법 과거완료 "Eu queria que você tivesse rido junto. E esquecido."
-- 문법 3: 혼합 가정(과거 사실에 반하는 조건 + 과거 결과) "Se alguém me dissesse isso em janeiro, eu teria rido também" · 접속법 미래 "Quem cometer crime com ela", "Se alguém pedir seu celular", "Se alguém aparecer" · 간접 명령 "Fala pra ele que...", "Então que ouça".
+- 문법 3: 과거 사실의 반대 가정(se + 접속법 과거완료 + 조건법 완료) "Se alguém tivesse me dito isso em janeiro, eu teria rido também" · 접속법 미래 "Quem cometer crime com ela", "Se alguém pedir seu celular", "Se alguém aparecer" · 간접 명령 "Fala pra ele que...", "Então que ouça".

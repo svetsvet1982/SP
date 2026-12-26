@@ -46,7 +46,7 @@
     베아트리스: 「편집장 개인 책임. 현행범 체포.」 한 줄만 게시돼도 당신은 수갑 차고 나가요.
 
 011. WESLEY: Um ministro sozinho decidiu isso? Às onze da noite?
-    웨슬리: 대법관 혼자서 이걸 정했다고? 밤 열한 시에?
+    웨슬리: 대법관 혼자서 이걸 정했다고요? 밤 열한 시에요?
 
 012. BEATRIZ: Sozinho. Liminar monocrática. O plenário ainda nem sabe que esse processo existe.
     베아트리스: 혼자요. 단독 가처분. 전원합의체는 이 사건이 있는지도 아직 몰라요.
@@ -76,7 +76,7 @@
     베아트리스: 그리고 아무도 아무것도 올리지 마요. 스토리도, 게시물도, 돌려 까기도. 알았죠?
 
 021. WESLEY: Entendido. Nem foto do café do aeroporto.
-    웨슬리: 알았어. 공항 커피 사진도 안 올릴게.
+    웨슬리: 알았어요. 공항 커피 사진도 안 올릴게요.
 
 022. ZÉ: Chegaram! Nove da manhã e com cara de velório. Café ou pastel primeiro?
     제: 왔구나! 아침 아홉 시부터 초상집 얼굴들이네. 커피 먼저냐, 파스텔 먼저냐?
@@ -153,7 +153,7 @@
 046. BEATRIZ: E é aí que o mandado esbarra, senhor Nelson. No artigo quinto da Constituição.
     베아트리스: 그리고 영장은 바로 거기서 막혀요, 네우송 씨. 헌법 제5조에서.
 
-047. BEATRIZ: Inciso catorze. É assegurado o sigilo da fonte, quando necessário ao exercício profissional.
+047. BEATRIZ: Inciso catorze. É resguardado o sigilo da fonte, quando necessário ao exercício profissional.
     베아트리스: 14호. 직업 수행에 필요한 경우 취재원 비닉은 보장된다.
 
 048. DANIEL: Ninguém quer as fontes, doutora. Queremos só o material dos Ferraz.
@@ -229,7 +229,7 @@
     베아트리스: 제220조. 「정치적·이념적·예술적 성격의 모든 검열은 금지된다.」
 
 072. ANA CLARA: Então o ministro não leu a Constituição?
-    아나 클라라: 그럼 그 대법관은 헌법도 안 읽었대요?
+    아나 클라라: 그럼 그 대법관은 헌법도 안 읽은 거예요?
 
 073. BEATRIZ: Leu. Diz que não é censura. É proteção da intimidade e da segurança nacional.
     베아트리스: 읽었죠. 검열이 아니래요. 사생활과 국가 안보 보호래요.
@@ -253,7 +253,7 @@
     베아트리스: 우리가 거짓말하면 나중에 소송하면 돼요. 하지만 미리 입을 틀어막을 순 없어요.
 
 080. WESLEY: Saquei. Primeiro a foto, depois a briga.
-    웨슬리: 알았어. 사진이 먼저, 싸움은 나중.
+    웨슬리: 알았어요. 사진이 먼저, 싸움은 나중.
 
 081. TIAGO: Então por que um ministro assina uma coisa dessas?
     치아구: 그럼 대법관이 왜 이런 걸 서명해요?

@@ -4,12 +4,12 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 4부 10화 · 서사 기능: 첩자 색출 작전
-> - 배경: 상파울루 벨라비스타 — 2층 사무실(9화에 이어 토요일 자정 넘어, 엘레나와 치아구 단둘이 용의자 리스트 앞) → 1층 「Bar do Zé」·사무실·계단(월요일 아침, 미끼 나눠 주기) → 사무실(월요일 저녁, 지구) → 바후에리 격납고 앞·헤아 아우구스타 빵집(수·목) → 사무실(목요일 오후, 아나 클라라·웨슬리·베아트리스의 항의) → 사무실(목요일 밤 9시, 펠리피)
-> - 등장인물: TIAGO, HELENA, ZÉ, ANA CLARA, BEATRIZ, WESLEY, DIGO, MARCOS(전화), FELIPE
+> - 배경: 상파울루 벨라비스타 — 2층 사무실(9화에 이어 토요일 자정 넘어, 엘레나와 치아구 단둘이 용의자 리스트 앞) → 1층 「Bar do Zé」·사무실·계단(월요일 아침, 미끼 나눠 주기) → 사무실(월요일 저녁, 지구) → 바후에리 격납고 앞·후아 아우구스타 빵집(수·목) → 사무실(목요일 오후, 아나 클라라·웨슬리·베아트리스의 항의) → 사무실(목요일 밤 9시, 펠리피)
+> - 등장인물: TIAGO, HELENA, ZÉ, ANA CLARA, BEATRIZ, WESLEY, DIGO, MARCOS(전화, 대사 없음), FELIPE
 > - 반영 현안: 조직범죄의 합법 경제 침투(Aurora 계열 연료·핀테크·펀드 — 미끼 정보의 무대) · 내부 유출 색출 — '카나리아 함정'(배신자 계보의 첫 방법)과 그 윤리적 대가
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(문서·녹취 낭독 예외 최대 2회, 25단어 이내).
-> - 이번 화의 복선: 미끼 일곱 개 — 아나 클라라(수요일 밤 Céu Azul 격납고 촬영) · 웨슬리(가짜 취재원 '프리실라', 목요일 11시 헤아 아우구스타 빵집) · 베아트리스(월요일 중앙은행 진정서) · 지구(루카스가 정련소 고객 명단 확보) · 마르쿠스(Céu Azul 조종사 취재원 — 울리지 않는 카나리아, →7부) · 펠리피(금요일 금 데스크 서버 복사, →11·12화) · 치아구(리스트에 스스로 이름) · 제는 리스트에서 지움("제였으면 파스텔 속까지 알았을 것") · 엘레나 "돌아오는 거짓말이 주인 이름을 말해 준다" · 웨슬리 "의심받는 기분"(2부 10~11화) · 지구에게 "금요일엔 아무것도 하지 마"(→11화) · 펠리피의 '엄마 전화'와 강아지 파우타(→12화) · 엘레나가 펠리피에게 미끼를 건넨 시각 = 목요일 밤 9시 20분경(→12화 메타데이터)
+> - 이번 화의 복선: 미끼 일곱 개 — 아나 클라라(수요일 밤 Céu Azul 격납고 촬영) · 웨슬리(가짜 취재원 '프리실라', 목요일 11시 후아 아우구스타 빵집) · 베아트리스(월요일 중앙은행 진정서) · 지구(루카스가 정련소 고객 명단 확보) · 마르쿠스(Céu Azul 조종사 취재원 — 울리지 않는 카나리아, →7부) · 펠리피(금요일 금 데스크 서버 복사, →11·12화) · 치아구(리스트에 스스로 이름) · 제는 리스트에서 지움("제였으면 파스텔 속까지 알았을 것") · 엘레나 "돌아오는 거짓말이 주인 이름을 말해 준다" · 웨슬리 "의심받는 기분"(2부 10~11화) · 지구에게 "금요일엔 아무것도 하지 마"(→11화) · 펠리피의 '엄마 전화'와 강아지 파우타(→12화) · 엘레나가 펠리피에게 미끼를 건넨 시각 = 목요일 밤 9시 20분경(→12화 메타데이터)
 
 ---
 
@@ -31,7 +31,7 @@
     치아구: 저, 엘레나, 지구, 아나 클라라, 웨슬리, 베아트리스, 펠리피, 마르쿠스. 그리고 제 아저씨.
 
 006. HELENA: O Zé, não. Se fosse o Zé, a Aurora saberia até o recheio do pastel.
-    엘레나: 제는 빼. 제였으면 Aurora가 파스텔 속까지 알았을 거야.
+    엘레나: 제는 빼. 제였으면 오로라가 파스텔 속까지 알았을 거야.
 
 007. TIAGO: Concordo. Risca o Zé. Mas os outros ficam.
     치아구: 동의해요. 제 아저씨는 지워요. 하지만 나머지는 남아요.
@@ -42,8 +42,8 @@
 009. TIAGO: O Ernesto disse "Tanaka". Ele sabia do Digo antes do Digo abrir a boca.
     치아구: 에르네스투가 "다나카"라고 했어요. 지구가 입도 열기 전에 알고 있었던 거죠.
 
-010. HELENA: E hoje de manhã o Felipe perguntou a que horas o Digo entra e sai da Aurora.
-    엘레나: 그리고 오늘 아침 펠리피가 지구가 Aurora에 몇 시에 들어가고 나오는지 물었어.
+010. HELENA: Hoje cedo o Felipe perguntou a que horas o Digo entra e sai da Aurora.
+    엘레나: 오늘 아침 일찍 펠리피가 지구가 오로라에 몇 시에 들어가고 나오는지 물었어.
 
 011. TIAGO: O Felipe pergunta tudo, Helena. Ele já perguntou o nome do meu dentista.
     치아구: 펠리피는 뭐든 물어요, 엘레나. 제 치과 의사 이름까지 물어봤다니까요.
@@ -70,7 +70,7 @@
     엘레나: 사람마다 서로 다른 가짜 정보를 하나씩 받아. 그 사람 것만. 아무도 모르게.
 
 019. TIAGO: E quando uma dessas mentiras chegar à Aurora, a gente sabe quem contou.
-    치아구: 그러다 그 거짓말 중 하나가 Aurora에 닿으면, 누가 말했는지 아는 거고요.
+    치아구: 그러다 그 거짓말 중 하나가 오로라에 닿으면, 누가 말했는지 아는 거고요.
 
 020. HELENA: Exato. A mentira que voltar diz o nome do dono.
     엘레나: 바로 그거야. 돌아오는 거짓말이 주인 이름을 말해 주지.
@@ -88,10 +88,10 @@
     엘레나: 그럼 걔 건 지루해야 해. 일정 같은 거. 일정을 의심하는 사람은 없거든.
 
 025. TIAGO: Uma data de foto. "Quarta à noite, o Wesley fotografa o hangar da Céu Azul."
-    치아구: 촬영 날짜요. "수요일 밤에 웨슬리가 Céu Azul 격납고를 찍는다."
+    치아구: 촬영 날짜요. "수요일 밤에 웨슬리가 세우 아주우 격납고를 찍는다."
 
 026. HELENA: Em Barueri. Se a Céu Azul trancar o hangar na quarta, foi a Ana.
-    엘레나: 바후에리에서. 수요일에 Céu Azul이 격납고를 걸어 잠그면, 아나야.
+    엘레나: 바후에리에서. 수요일에 세우 아주우이 격납고를 걸어 잠그면, 아나야.
 
 027. TIAGO: E quem fica olhando o hangar? Eu não posso pedir pro Wesley.
     치아구: 그럼 격납고는 누가 지켜봐요? 웨슬리한테 부탁할 순 없잖아요.
@@ -103,13 +103,13 @@
     치아구: 좋네요. 제 수요일 밤은 정해졌고. 웨슬리는요?
 
 030. HELENA: Pro Wesley, uma fonte falsa. Uma secretária da Aurora que quer falar com a gente.
-    엘레나: 웨슬리한텐 가짜 취재원. 우리랑 얘기하고 싶어 하는 Aurora 비서.
+    엘레나: 웨슬리한텐 가짜 취재원. 우리랑 얘기하고 싶어 하는 오로라 비서.
 
 031. TIAGO: Nome? Ele vai perguntar o nome. O Wesley não confia em gente sem nome.
     치아구: 이름은요? 분명 이름부터 물을 거예요. 웨슬리는 이름 없는 사람은 안 믿어요.
 
 032. HELENA: Priscila. Encontro na quinta, às onze, numa padaria da Rua Augusta.
-    엘레나: 프리실라. 목요일 열한 시, 헤아 아우구스타의 빵집에서 만나기로.
+    엘레나: 프리실라. 목요일 열한 시, 후아 아우구스타의 빵집에서 만나기로.
 
 033. TIAGO: E se alguém da Sentinela aparecer na padaria...
     치아구: 그리고 센티넬라 쪽 누가 그 빵집에 나타나면…
@@ -130,7 +130,7 @@
     엘레나: 그 사람한텐 법적인 거. "월요일에 중앙은행에 진정서를 접수한다."
 
 039. TIAGO: Se o compliance da Aurora entrar em pânico, o Digo vê lá de dentro.
-    치아구: Aurora 컴플라이언스 팀이 난리가 나면, 지구가 안에서 보겠네요.
+    치아구: 오로라 컴플라이언스 팀이 난리가 나면, 지구가 안에서 보겠네요.
 
 040. HELENA: Isso. E o Digo, que também tá na lista, recebe a dele.
     엘레나: 그렇지. 그리고 지구도 리스트에 있으니까, 자기 걸 받아.
@@ -154,7 +154,7 @@
     엘레나: 벌써 승낙했어. 스위스 사람은 절차를 사랑하거든.
 
 047. TIAGO: E o Marcos? Ele tá em Brasília. Nem sabe direito da Aurora.
-    치아구: 마르쿠스는요? 브라질리아에 있잖아요. Aurora 얘기도 잘 몰라요.
+    치아구: 마르쿠스는요? 브라질리아에 있잖아요. 오로라 얘기도 잘 몰라요.
 
 048. HELENA: Justamente. Quem tá longe ouve menos, mas ouve. Ele entra também.
     엘레나: 바로 그래서야. 멀리 있으면 덜 듣지만, 듣긴 들어. 그 사람도 넣어.
@@ -163,7 +163,7 @@
     치아구: 그 사람 건 뭔데요?
 
 050. HELENA: "A gente tem um piloto da Céu Azul como fonte." Uma frase, num telefonema.
-    엘레나: "Céu Azul 조종사 한 명이 우리 취재원이다." 전화 한 통에 한 문장.
+    엘레나: "세우 아주우 조종사 한 명이 우리 취재원이다." 전화 한 통에 한 문장.
 
 051. TIAGO: Se demitirem um piloto amanhã, coitado do piloto.
     치아구: 내일 조종사 한 명이 잘리면, 그 조종사만 불쌍하네요.
@@ -181,7 +181,7 @@
     치아구: 왜 위험해요? 스물네 살짜리 인턴인데.
 
 056. HELENA: Porque a isca dele fala do Digo. Do Digo dentro da Aurora.
-    엘레나: 걔 미끼는 지구 얘기거든. Aurora 안에 있는 지구.
+    엘레나: 걔 미끼는 지구 얘기거든. 오로라 안에 있는 지구.
 
 057. TIAGO: Não. Se for ele, a gente joga o Digo na boca do lobo.
     치아구: 안 돼요. 걔가 맞으면, 우리가 지구를 늑대 입에 던지는 거예요.
@@ -196,7 +196,7 @@
     엘레나: 자기가 미끼라는 건 알게 될 거야. 누구 미끼인지만 모를 뿐.
 
 061. ZÉ: Bom dia, dona Helena! Café com canela e cara de quem não dormiu.
-    제: 안녕하세요, 엘레나 여사님! 계피 커피에 밤샌 얼굴이시네.
+    제: 안녕하세요, 엘레나 선생님! 시나몬 커피에 밤샌 얼굴이시네.
 
 062. HELENA: Dormi três horas, Zé. Um pão na chapa, por favor.
     엘레나: 세 시간 잤어, 제. 버터 토스트 하나 줘.
@@ -217,7 +217,7 @@
     제: 안 들리긴! 나 다 들어, 아가씨. 뭘 옮길지 고를 뿐이지.
 
 068. TIAGO: Quarta à noite, o Wesley vai fotografar o hangar da Céu Azul. Em Barueri.
-    치아구: 수요일 밤에 웨슬리가 Céu Azul 격납고를 찍으러 가. 바후에리에서.
+    치아구: 수요일 밤에 웨슬리가 세우 아주우 격납고를 찍으러 가. 바후에리에서.
 
 069. ANA CLARA: Ué. E por que você tá me contando isso? Eu não vou junto.
     아나 클라라: 응? 근데 그걸 왜 저한테 말해요? 전 같이 안 가는데.
@@ -259,7 +259,7 @@
     웨슬리: 말해요, 대장. 세 광장 취재 늦었어요.
 
 082. TIAGO: Apareceu uma fonte. Uma secretária da Aurora. Chama Priscila.
-    치아구: 취재원이 하나 생겼어. Aurora 비서야. 이름은 프리실라.
+    치아구: 취재원이 하나 생겼어. 오로라 비서야. 이름은 프리실라.
 
 083. WESLEY: Priscila de quê?
     웨슬리: 프리실라 뭔데요?
@@ -283,7 +283,7 @@
     웨슬리: 흠. 나눈다. 알았어요, 치아구. 목요일, 열한 시, 아우구스타.
 
 090. TIAGO: Marcos? Rapidinho. A gente tem um piloto da Céu Azul como fonte. Fica entre nós.
-    치아구: 마르쿠스? 짧게요. Céu Azul 조종사 한 명이 우리 취재원이에요. 우리끼리만 알아요.
+    치아구: 마르쿠스? 짧게요. 세우 아주우 조종사 한 명이 우리 취재원이에요. 우리끼리만 아는 걸로 해요.
 
 091. DIGO: Sete da noite, tô morto. O Fred me fez refazer o modelo três vezes.
     지구: 저녁 일곱 시인데 죽겠어요. 프레드가 모델을 세 번이나 다시 짜게 했어요.
@@ -292,7 +292,7 @@
     엘레나: 앉아, 지구. 뭐 좀 먹어. 그다음에 우리 얘기 좀 해.
 
 093. DIGO: "A gente precisa conversar." Frase de fim de namoro. Fui demitido?
-    지구: "우리 얘기 좀 해." 이별할 때 하는 말인데. 저 잘려요?
+    지구: "우리 얘기 좀 해." 이별할 때 하는 말인데. 저 잘렸어요?
 
 094. TIAGO: Não. Você vai ser isca.
     치아구: 아니. 넌 미끼가 될 거야.
@@ -301,7 +301,7 @@
     지구: 미끼요? 지렁이처럼요? 쥐덫의 치즈처럼요?
 
 096. HELENA: Tipo isso. Uma pessoa da equipe vai ouvir uma mentira sobre você. Sobre a Aurora.
-    엘레나: 비슷해. 팀원 한 명이 너에 관한 거짓말을 듣게 될 거야. Aurora에 관한.
+    엘레나: 비슷해. 팀원 한 명이 너에 관한 거짓말을 듣게 될 거야. 오로라에 관한.
 
 097. DIGO: Que pessoa? Quem?
     지구: 누구요? 누군데요?
@@ -358,7 +358,7 @@
     엘레나: 너희, 나, 치아구, 전부 다. 각자 다른 거짓말을 하나씩 받았어.
 
 115. ANA CLARA: Então vocês acham que um de nós entrega a gente pra Aurora.
-    아나 클라라: 그러니까 우리 중 한 명이 우리를 Aurora에 팔아넘긴다고 생각하는 거네요.
+    아나 클라라: 그러니까 우리 중 한 명이 우리를 오로라에 팔아넘긴다고 생각하는 거네요.
 
 116. HELENA: Eu acho que alguém entrega. Não sei quem. Por isso não acho mais nada.
     엘레나: 누군가 넘기고 있다고는 생각해. 누군지는 몰라. 그래서 더는 아무것도 짐작 안 해.
@@ -397,7 +397,7 @@
     웨슬리: 그럼 카나리아가 울면요? 누군지 알게 되면, 어떻게 할 건데요?
 
 128. TIAGO: Primeiro, ter certeza. Duas fontes. Depois, a gente decide junto.
-    치아구: 먼저, 확실히 할 거야. 소스 두 개. 그다음에 같이 정해.
+    치아구: 먼저, 확실히 할 거야. 취재원 둘. 그다음에 같이 정해.
 
 129. ANA CLARA: Junto. Tá. Mas eu quero saber uma coisa: o Felipe também recebeu?
     아나 클라라: 같이. 좋아요. 근데 하나만 알고 싶어요. 펠리피도 받았어요?
@@ -424,7 +424,7 @@
     치아구: 기사 얘기로 좀 다퉜어. 흔한 일이야. 내일이면 풀려.
 
 137. FELIPE: E o Digo? Faz dias que não sobe aqui. Tá tudo bem lá na Aurora?
-    펠리피: 지구 형은요? 며칠째 위에 안 올라오던데. Aurora에선 다 괜찮대요?
+    펠리피: 지구 형은요? 며칠째 위에 안 올라오던데. 오로라에선 다 괜찮대요?
 
 138. HELENA: Tá. Ele tá indo muito bem. Até demais.
     엘레나: 응. 아주 잘하고 있어. 너무 잘해서 탈이지.

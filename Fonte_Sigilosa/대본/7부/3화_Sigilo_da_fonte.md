@@ -31,7 +31,7 @@
     마르쿠스: 필요하면 말해. 대법관 집무실에 아는 사람 있어. 부탁만 해.
 
 006. TIAGO: Obrigado. Se precisar, eu peço. Guarda um pão de queijo pra mim.
-    치아구: 고마워요. 필요하면 부탁할게요. 팡 지 케이주 하나 남겨 둬요.
+    치아구: 고마워요. 필요하면 부탁할게요. 빵지케이주 하나 남겨 둬요.
 
 007. MARCOS: Guardo uma dúzia. Fala pra Ana que eu mandei um beijo.
     마르쿠스: 한 다스 남겨 둘게. 아나한테 내 안부 전해 줘.
@@ -73,7 +73,7 @@
     아나 클라라: 그럼 어디서 일해요? 여기 플랫에서, 그 빵집에서 두 블록 떨어진 데서?
 
 020. BEATRIZ: Um colega de faculdade emprestou uma sala. Setor de Autarquias Sul. Vinte minutos.
-    베아트리스: 대학 동기가 사무실 하나 빌려줬어요. 세토르 지 아우타르키아스 술. 20분 뒤에 출발해요.
+    베아트리스: 대학 동기가 사무실 하나 빌려줬어요. 세토르 지 아우타르키아스 술. 20분 거리예요.
 
 021. VALÉRIO: Bia! Entra. Sala, café e um Código que ninguém abre há anos.
     발레리우: 비아! 들어와. 회의실, 커피, 그리고 몇 년째 아무도 안 펴 본 법전.
@@ -244,7 +244,7 @@
     지구: 기억나요. 오버라고 생각했죠. 지금은 맞았다고 생각해요.
 
 077. TIAGO: Se eu soubesse quem é, alguém podia arrancar isso de mim. Uma CPI, por exemplo.
-    치아구: 내가 누군지 알면, 누군가 그걸 나한테서 뜯어낼 수 있어. 예를 들면 CPI 같은 데서.
+    치아구: 내가 코르부가 누군지 알면, 누군가 그걸 나한테서 뜯어낼 수 있어. 예를 들면 CPI 같은 데서.
 
 078. WESLEY: Ou alguém da equipe. Sem querer. Ou querendo.
     웨슬리: 아니면 팀의 누군가가. 모르고. 아니면 알고서.
@@ -421,7 +421,7 @@
     웨슬리: 치아구, 일어나. 아침 일곱 시야. 휴대폰 벌써 1분째 울려.
 
 136. TIAGO: Quem é? Se for o Marcos, diz que eu morri de seca.
-    치아구: 누구야? 마르쿠스면 나 가뭄에 말라 죽었다고 해.
+    치아구: 누구야? 마르쿠스면 나 건조해서 말라 죽었다고 해.
 
 137. WESLEY: Não é o Marcos. Número fixo. Prefixo sessenta e um. Brasília.
     웨슬리: 마르쿠스 아니야. 유선 번호. 지역번호 61. 브라질리아.

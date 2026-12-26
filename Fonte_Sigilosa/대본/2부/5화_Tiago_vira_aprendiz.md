@@ -39,8 +39,8 @@
 008. FELIPE: Eu também posso ir, se precisar. Ninguém me conhece.
     펠리피: 필요하면 저도 갈 수 있어요. 아무도 절 몰라요.
 
-009. HELENA: Felipe, você tá aqui faz duas semanas. Estagiário não se infiltra.
-    엘레나: 펠리피, 넌 온 지 2주야. 인턴은 잠입 안 해.
+009. HELENA: Felipe, você tá aqui faz uma semana. Estagiário não se infiltra.
+    엘레나: 펠리피, 넌 온 지 일주일이야. 인턴은 잠입 안 해.
 
 010. FELIPE: Entendi. Só queria ajudar.
     펠리피: 알겠어요. 그냥 돕고 싶었어요.
@@ -145,7 +145,7 @@
     아나 클라라: 급식 때 외웠죠. 가담 금지, 공익, 출구.
 
 044. BEATRIZ: Aquelas eram pra você. Agora são pro Tiago. Regra número um: nenhum crime.
-    베아트리스: 그건 당신 거였고, 이번엔 치아구 거예요. 1조: 어떤 범죄에도 가담하지 않는다.
+    베아트리스: 그건 아나 씨 거였고, 이번엔 치아구 씨 거예요. 1조: 어떤 범죄에도 가담하지 않는다.
 
 045. BEATRIZ: Se a Dora mandar você trocar um lacre, você faz o quê?
     베아트리스: 도라가 봉인을 바꾸라고 하면 어떻게 할 거예요?
@@ -406,7 +406,7 @@
     치아구: 다녀오세요, 오다이르 씨.
 
 131. TIAGO: Exportador: Usina Boa Safra. Açúcar. Transportadora: FerrazLog. Destino: Antuérpia.
-    치아구: 수출업체 우지나 보아 사프라. 설탕. 운송사 페하스로그. 목적지 앤트워프.
+    치아구: 수출업체 우지나 보아 사프라. 설탕. 운송사 FerrazLog. 목적지 앤트워프.
 
 132. TIAGO: Lacre número sete, quatro, um, zero, nove. E aqui embaixo, escrito à mão...
     치아구: 봉인 번호 7, 4, 1, 0, 9. 그리고 여기 아래 손글씨로…
@@ -415,7 +415,7 @@
     치아구: "야적장에서 교체. O." 야적장에서 교체?
 
 134. TIAGO: Foto. Rápido. Uma, duas. Pronto. Mandei. Liga, Ana. Liga logo.
-    치아구: 사진. 빨리. 한 장, 두 장. 됐다. 보냈어. 전화해, 아나. 빨리.
+    치아구: 사진. 빨리. 한 장, 두 장. 됐다. 보냈어. 전화해요, 아나. 빨리요.
 
 135. ANA CLARA: Recebi! "Trocar no pátio"? Que pátio, Tiago?
     아나 클라라: 받았어요! "야적장에서 교체"? 무슨 야적장이요, 치아구?
@@ -469,6 +469,6 @@
 
 ## 제작 메모 (낭독하지 않음)
 - 핵심 어휘: aprendiz — 견습생 / disfarce — 위장 / currículo — 이력서 / entrevista — 면접 / carimbo·carimbar — 도장·도장을 찍다 / guia — 신고서 / conferente — 검수원 / cais — 부두 / pátio — 야적장 / lacre — 봉인 / carteira (de trabalho) — 근로 수첩 / por fora — 비공식으로, 장부 밖에서
-- 문법 포인트 1: 미완료과거로 지어낸 이력 말하기 — "Eu trabalhava em Paranaguá", "Eu era auxiliar", "Meu pai era estivador", "Quando eu era menino, eu vinha ver os navios", "Ele falava do porto no jantar".
+- 문법 포인트 1: 미완료과거로 지어낸 이력 말하기 — "Eu... trabalhava... em Paranaguá", "Eu era auxiliar", "Meu pai era estivador", "Quando eu era menino, eu vinha ver os navios", "Ele falava do porto no jantar".
 - 문법 포인트 2: 완료과거로 끊어진 사건 — "Saiu numa sexta e não voltou na segunda", "Fui contratado", "Esqueci a pasta". 배경(미완료) 속에서 일어난 한 번의 일.
 - 문법 포인트 3: 조건 "Se + 직설법 현재" — "Se você sabe, não carimba", 그리고 접속법 미래 관용 "Se der problema", "Se uma regra falhar".

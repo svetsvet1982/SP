@@ -117,8 +117,8 @@
 034. RENATA: Tá usando ela de escudo. Sem dizer o nome. Esperto.
     헤나타: 그 사람을 방패로 쓰는 거야. 이름은 안 대고. 영리하네.
 
-035. DANIEL: A publicação, a duas semanas de uma eleição, seria uma interferência no voto.
-    다니에우: 선거 2주 전의 보도는 투표에 대한 개입이 될 것입니다.
+035. DANIEL: A publicação, a uma semana de uma eleição, seria uma interferência no voto.
+    다니에우: 선거 1주일 전의 보도는 투표에 대한 개입이 될 것입니다.
 
 036. DANIEL: Depois de publicado, nenhum direito de resposta devolve a reputação de ninguém.
     다니에우: 일단 보도되고 나면, 어떤 반론권도 누구의 명예도 되돌려 주지 못합니다.
@@ -301,7 +301,7 @@
     쥴리아: 아빠, 듣고 있어? 우리가 4대 3이야!
 
 096. TIAGO: Tô ouvindo, filha. A escada inteira tá ouvindo.
-    치아구: 듣고 있어, 딸. 계단 전체가 다 듣고 있어.
+    치아구: 듣고 있어, 우리 딸. 계단 전체가 다 듣고 있어.
 
 097. DIGO: Oitavo: relator. "Prova ilícita contamina a matéria." Quatro a quatro. Nove e quarenta.
     지구: 여덟 번째. 주심 쪽. 「불법 증거는 기사를 오염시킨다.」 4대 4. 9시 40분.
@@ -358,7 +358,7 @@
     베아트리스: 손잡기는 계약서에 없었는데요.
 
 115. TIAGO: Nem pão de queijo.
-    치아구: 팡지케이주도 없었죠.
+    치아구: 빵지케이주도 없었죠.
 
 116. PRESIDENTE: Senhores ministros, o placar está empatado. Cabe a esta presidência o voto de desempate.
     대법원장: 대법관 여러분, 표결이 동수입니다. 결정 투표는 본 대법원장의 몫입니다.
@@ -438,8 +438,8 @@
 141. RENATA: Tiago. Eu continuo sendo procuradora. Mas hoje eu torci como mãe.
     헤나타: 치아구. 난 여전히 검사야. 그래도 오늘은 엄마로서 응원했어.
 
-142. TIAGO: Eu ouvi a Júlia gritando "seis a cinco" dois andares abaixo.
-    치아구: 두 층 아래에서 쥴리아가 「6대 5」 외치는 거 들었어.
+142. TIAGO: Eu ouvi a Júlia gritando "seis a cinco" lá de baixo.
+    치아구: 아래층에서 쥴리아가 「6대 5」 외치는 거 들었어.
 
 143. JÚLIA: Pai, vou guardar esse caderno. Placar do primeiro julgamento que eu vi.
     쥴리아: 아빠, 이 공책 간직할 거야. 내가 처음 본 재판의 점수판.
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: o plenário do STF(대법원 전원합의체) · o ministro relator / o decano(주심 / 최선임 대법관) · a sustentação oral(구두 변론) · o referendo da liminar(가처분 인준) · cassar / a cassação(취소하다/취소) · abrir divergência / acompanhar o relator(반대 의견을 내다/주심에 동조하다) · o placar(점수, 표결 결과) · o voto de desempate(결정 투표) · a censura prévia(사전 검열) · o sigilo da fonte(취재원 비닉) · a prova ilícita(불법 증거) · a apuração dos fatos(사실 규명)
 - 문법 1: 복합 접속법 — "Embora a liminar tenha sido concedida de boa-fé…", "Caso alguém tenha cometido crime…, que responda", "um caso em que a prova tivesse saído de casa"(과거완료 접속법).
-- 문법 2: 법정 레지스터 — "Excelentíssima Senhora Presidente, egrégio Plenário", "peço vênia ao relator", "Com a palavra…", "É o relatório", 접속법 명령 "Que se julgue primeiro. Que se publique depois." vs 바의 중계 구어("Dois a zero e ainda nem escureceu", "Gol da Lume!").
-- 문법 3: 과거완료 — "Eu nunca tinha visto…", 접속법 현재 조건 "Caso esta Corte mantenha a liminar, o eleitor votará sem saber."
+- 문법 2: 법정 레지스터 — "Excelentíssima Senhora Presidente, egrégio Plenário", "peço vênia ao relator", "Com a palavra…", "É o relatório", 접속법 명령 "Que se julgue primeiro. Que se publique depois." vs 바의 중계 구어("Dois a zero e ainda nem escureceu", "gol da Lume!").
+- 문법 3: 과거완료 — "Mas nunca tinha visto…", 접속법 현재 조건 "Caso esta Corte mantenha a liminar, o eleitor votará sem saber."

@@ -222,8 +222,8 @@
 069. TIAGO: Alguém tira a droga no porto. Vende na Europa. Ganha em euro.
     치아구: 누가 항구에서 마약을 빼내요. 유럽에서 팔아요. 유로로 벌죠.
 
-070. PIETER: Sim. E esse dinheiro precisa voltar ao Brasil. Para pagar a... como vocês dizem... a Firma.
-    피터르: 네. 그 돈은 브라질로 돌아가야 해요. 그… 당신들 말로… '피르마'에 주려고.
+070. PIETER: E esse dinheiro precisa voltar ao Brasil. Para pagar a... como vocês dizem... a Firma.
+    피터르: 그 돈은 브라질로 돌아가야 해요. 그… 당신들 말로… '피르마'에 주려고.
 
 071. TIAGO: Então a Noordzee paga um frete gordo. E o dinheiro volta como frete.
     치아구: 그래서 노르트제이가 부풀린 운임을 내는 거네요. 돈이 운임으로 돌아오는 거죠.
@@ -345,8 +345,8 @@
 110. TIAGO: E o que aconteceu com essa empresa?
     치아구: 그 회사는 어떻게 됐어요?
 
-111. ARLINDO: Fechou. Abriu outra, com outro nome. Depois outra. A empresa mais limpa é a mais suja.
-    아를린두: 문 닫았지. 다른 이름으로 하나 열었어. 그다음 또 하나. 제일 깨끗한 회사가 제일 더러운 법이야.
+111. ARLINDO: Fechou. Abriu outra, com outro nome. A empresa mais limpa é a mais suja.
+    아를린두: 문 닫았지. 다른 이름으로 하나 열었어. 제일 깨끗한 회사가 제일 더러운 법이야.
 
 112. HELENA: Pergunta pra ele se dá pra provar. Com documento brasileiro.
     엘레나: 증명할 수 있는지 물어봐. 브라질 서류로.
@@ -375,7 +375,7 @@
 120. TIAGO: Que carro? O senhor viu quem tava dentro?
     치아구: 무슨 차요? 안에 누가 있는지 보셨어요?
 
-121. ARLINDO: Prata. Vidro escuro. A tarde toda. Depois foi embora. Deve ser nada.
+121. ARLINDO: Prata. Vidro escuro. A tarde toda. Depois foi embora. Não deve ser nada.
     아를린두: 은색. 선팅한 창. 오후 내내. 그러다 갔어. 별일 아니겠지.
 
 122. TIAGO: Seu Arlindo, se ele voltar, o senhor me liga. Na hora.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: o frete(운임) · o conhecimento de embarque(선하증권) · a empresa de fachada / o escritório virtual(페이퍼컴퍼니·가상 사무실) · o laranja(명의대여자·바지 사장) · a alfândega(세관, 외국) · o armazém(창고) · a conta / o titular / a agência(계좌·예금주·지점) · o processo(소송) · o anexo(부록) · a ata(회의록) · lavar dinheiro(돈세탁하다)
-- 문법 1: 완료과거 vs 미완료과거 — 회상 "A gente trabalhava junto em Bruxelas", "A Helena fumava dois maços… e escrevia muito rápido" vs 사건 "Eu fui ao endereço ontem", "Eu liguei para o asilo. A enfermeira riu."
+- 문법 1: 완료과거 vs 미완료과거 — 회상 "A gente trabalhava junto em Bruxelas", "A Helena fumava dois maços por dia. E escrevia muito rápido" vs 사건 "Eu fui ao endereço ontem", "Eu liguei para o asilo. A enfermeira riu."
 - 문법 2: 「quando + 미완료과거, 완료과거」 — "Eu trabalhava na Rua Quinze quando apareceu o primeiro." / "Medo eu tinha antes. Agora tenho paciência."
 - 문법 3: ir + 부정사 — "Vou ligar pro seu Arlindo", "Vou guardar o caderno", "Então vocês vão escrever rápido", "segunda ele vai visitar um senhor em Santos".

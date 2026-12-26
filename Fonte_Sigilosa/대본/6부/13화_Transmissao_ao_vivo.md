@@ -132,7 +132,7 @@
 039. BEATRIZ: Quero. Seu rosto vai ficar na internet pra sempre. Não tem volta.
     베아트리스: 알고 싶어요. 당신 얼굴은 인터넷에 영원히 남아요. 되돌릴 수 없어요.
 
-040. JÉSSICA: Meus textos também ficaram. Aquela professora nunca teve volta.
+040. JÉSSICA: Meus textos também ficaram. Aquele professor nunca teve volta.
     제시카: 제 글도 남았어요. 그 선생님도 되돌릴 수가 없었고요.
 
 041. TIAGO: Você pode falar de costas. Com a voz alterada. Ninguém vai te julgar.
@@ -199,7 +199,7 @@
     아나 클라라: 지구, 나 지하예요. 브루누는 카이우랑 회의하러 올라갔어요.
 
 062. DIGO: Te ouço baixinho. Tá com o celular da costura?
-    지구: 소리가 작게 들려요. 안감에 꿰맨 휴대폰 갖고 있어요?
+    지구: 소리가 작게 들려요. 끈에 꿰맨 휴대폰 갖고 있어요?
 
 063. ANA CLARA: Na alça da mochila. Na entrada eles só pedem o celular que a gente mostra.
     아나 클라라: 가방 끈 안에요. 입구에선 우리가 꺼내 보이는 휴대폰만 걷어 가거든요.
@@ -291,16 +291,16 @@
 092. TIAGO: Por que você saiu, Jéssica?
     치아구: 왜 나왔나요, 제시카?
 
-093. JÉSSICA: Um roteiro meu chegou numa professora do interior. Ela quase tirou a própria vida.
+093. JÉSSICA: Um roteiro meu chegou num professor do interior. Ele quase tirou a própria vida.
     제시카: 제 대본 하나가 지방의 한 선생님한테 닿았어요. 그분은 스스로 목숨을 끊을 뻔했어요.
 
-094. JÉSSICA: Eu soube pelo jornal da cidade dela. Lavei a mão vinte vezes naquele dia.
+094. JÉSSICA: Eu soube pelo jornal da cidade dele. Lavei a mão vinte vezes naquele dia.
     제시카: 그 동네 신문 보고 알았어요. 그날 손을 스무 번 씻었어요.
 
-095. BEATRIZ: Tiago, o chat. Tão pedindo o nome da professora. Não dá.
+095. BEATRIZ: Tiago, o chat. Tão pedindo o nome do professor. Não dá.
     베아트리스: 치아구, 채팅창. 선생님 이름을 대래요. 안 돼요.
 
-096. TIAGO: Ninguém vai dizer o nome dela aqui. Ela já pagou caro demais por essa fábrica.
+096. TIAGO: Ninguém vai dizer o nome dele aqui. Ele já pagou caro demais por essa fábrica.
     치아구: 여기서 그분 이름은 아무도 말하지 않습니다. 이 공장 때문에 이미 너무 큰 대가를 치렀어요.
 
 097. DIGO: Tiago... a Ana tá em sessenta por cento. Mas tem coisa estranha no servidor.
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: a transmissão ao vivo / a live(생방송) · apagar os arquivos(파일을 지우다) · o script(스크립트) · o arquivo de projeto / a camada(프로젝트 파일 / 레이어) · o holerite(급여 명세서) · o roteiro de ódio(혐오 대본) · viralizar(퍼지다) · o grupo de zap(단톡방) · o disparo(대량 발송) · o mandado de busca e apreensão(압수수색 영장) · o juiz de plantão(당직 판사) · o direito de resposta(반론권)
 - 문법 1: 간접화법 — "O Caio dizia que mentira era palavra feia"(dizia que + 미완료과거), "O dono disse que aquilo era só marketing", "Disse também que o jurídico ia agir"(ia + 부정사 = 직접화법의 vai), "A Jéssica disse que os servidores ficavam no fundo".
-- 문법 2: 과거완료와 경과 시간 — "A Ana tinha saído fazia vinte minutos", "Ontem eram quatro".
-- 문법 3: 구어 축약·대명사 위치 — "Me empresta", "Te ouço", "Que que cê tá fazendo", "Mó devagar, mano", "tá/tô/pra" vs 공문 낭독체 "Todos os arquivos serão apagados", 베아트리스의 "Documento é documento".
+- 문법 2: 과거완료와 경과 시간 — "A Ana tinha saído fazia vinte minutos", "Eram quatro".
+- 문법 3: 구어 축약·대명사 위치 — "Me empresta", "Te ouço", "Que que cê tá fazendo", "Mó devagar, mano", "tá/tô/pra" vs 공문 낭독체 "todos os arquivos serão apagados", 베아트리스의 "Documento é documento".

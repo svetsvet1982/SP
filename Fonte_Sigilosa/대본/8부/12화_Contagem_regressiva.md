@@ -174,7 +174,7 @@
 053. HELENA: E os cadernos? Os meus?
     엘레나: 노트는? 내 노트들.
 
-054. BEATRIZ: Publicáveis. Mas uma pergunta: você tinha prometido sigilo a alguém, nos anos noventa?
+054. BEATRIZ: Publicáveis. Mas uma pergunta: a senhora tinha prometido sigilo a alguém, nos anos noventa?
     베아트리스: 게재 가능해요. 근데 하나만요. 90년대에 누군가한테 비밀 보장을 약속했었어요?
 
 055. HELENA: A uma pessoa só. Ela morreu em dois mil e dez. Me liberou antes.
@@ -202,25 +202,25 @@
     치아구: 상원부터 할게요. 발라다리스 의원실. 스피커폰.
 
 063. GILBERTO: Gabinete do senador Augusto Valadares, boa noite. Gilberto, chefe de gabinete.
-    질베르투: 아우구스투 발라다리스 의원실입니다. 수석보좌관 질베르투입니다.
+    지우베르투: 아우구스투 발라다리스 의원실입니다. 수석보좌관 지우베르투입니다.
 
 064. TIAGO: Gilberto, Tiago Moreira, da Agência Lume. O senador recebeu as nossas perguntas?
-    치아구: 질베르투 씨, 루미 에이전시의 치아구 모레이라입니다. 의원님이 저희 질문 받으셨죠?
+    치아구: 지우베르투 씨, 루미 에이전시의 치아구 모레이라입니다. 의원님이 저희 질문 받으셨죠?
 
 065. GILBERTO: Recebeu. O senador não vai comentar. Ele está em viagem.
-    질베르투: 받으셨습니다. 의원님은 논평하지 않으실 겁니다. 출장 중이십니다.
+    지우베르투: 받으셨습니다. 의원님은 논평하지 않으실 겁니다. 출장 중이십니다.
 
 066. TIAGO: Viagem? Numa sexta, às onze da noite, a uma semana do segundo turno?
     치아구: 출장이요? 금요일 밤 11시에, 결선 일주일 앞두고요?
 
 067. GILBERTO: Agenda internacional. É tudo o que eu posso dizer.
-    질베르투: 해외 일정입니다. 제가 드릴 수 있는 말은 그게 전부입니다.
+    지우베르투: 해외 일정입니다. 제가 드릴 수 있는 말은 그게 전부입니다.
 
 068. TIAGO: Pra onde, Gilberto?
-    치아구: 어디로요, 질베르투 씨?
+    치아구: 어디로요, 지우베르투 씨?
 
 069. GILBERTO: Boa noite, senhor Moreira.
-    질베르투: 안녕히 계십시오, 모레이라 씨.
+    지우베르투: 안녕히 계십시오, 모레이라 씨.
 
 070. HELENA: Escreve exatamente isso: "O gabinete informou que o senador está em viagem internacional."
     엘레나: 딱 그대로 써. 「의원실은 의원이 해외 출장 중이라고 밝혔다.」
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: a contagem regressiva(카운트다운) · o fechamento(마감) · o lide(리드 문장) · a manchete / o título(헤드라인/제목) · o direito de resposta(반론권) · o prazo(기한) · o chefe de gabinete(수석보좌관) · a caixa postal / deixar recado(음성사서함/메시지를 남기다) · as ilações(억측) · publicável(게재 가능한) · o consórcio / a redação(컨소시엄/편집국) · o gerador(발전기)
-- 문법 1: 과거완료 — "Você tinha prometido sigilo a alguém?", "Quando soube, o Quintela já tinha seguido a Isabela por meses", "Eu tinha contratado um homem", "a nossa família tinha sido honesta"(간접화법 속 과거완료).
+- 문법 1: 과거완료 — "A senhora tinha prometido sigilo a alguém?", "Quando soube, o Quintela já tinha seguido a Isabela por meses", "Eu tinha contratado um homem", "a nossa família tinha sido honesta"(간접화법 속 과거완료).
 - 문법 2: 복합 접속법·접속법 과거 — "Embora outros tenham desenhado o esquema, quem assinava era eu", "Vocês disseram que pagavam quando ficassem famosos", "Deixe recado, se ainda fizer sentido"(접속법 미래).
 - 문법 3: 레지스터 전환 — 헤드라인·리드 문체("Documentos e gravações obtidos pela Lume mostram que…") vs 공식 성명("não se manifestará sobre ilações jornalísticas") vs 회장의 격식 명령 "Escrevam." vs 제의 구어("Ô de cima!").

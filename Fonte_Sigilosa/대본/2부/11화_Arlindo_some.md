@@ -52,7 +52,7 @@
     아나 클라라: 누구 부르셨어요?
 
 013. DONA ZULMIRA: Chamar quem, minha filha? Aqui ninguém chama ninguém. Eu fechei a janela.
-    도나 줄미라: 누굴 불러, 아가씨? 여긴 아무도 아무도 안 불러. 난 창문 닫았지.
+    도나 줄미라: 누굴 불러, 아가씨? 여긴 아무도 누굴 안 불러. 난 창문 닫았지.
 
 014. TIAGO: E a senhora ouviu a voz dele? Do seu Arlindo?
     치아구: 그럼 어르신 목소리는 들으셨어요? 아를린두 어르신?
@@ -73,7 +73,7 @@
     도나 줄미라: 어머나! 그 양반 그렇게 깔끔했는데. 종이 한 장 한 장 다 파일에 넣고.
 
 020. TIAGO: Era, não. É. Ele é organizado. Ele tá vivo, dona Zulmira.
-    치아구: 했던 게 아니라, 해요. 깔끔한 분이에요. 살아 계세요, 줄미라 아주머니.
+    치아구: 깔끔했던 게 아니라, 깔끔해요. 깔끔한 분이에요. 살아 계세요, 줄미라 아주머니.
 
 021. ANA CLARA: As gavetas tão todas no chão. E os papéis espalhados por tudo.
     아나 클라라: 서랍이 다 바닥에 있어요. 종이도 사방에 흩어져 있고.
@@ -304,7 +304,7 @@
     아나 클라라: 순찰차가 생기면요? 왜요? 오늘은 없어요?
 
 097. MOURÃO: Hoje à noite tem a Operação Maré Alta, em Guarujá. Não sobra ninguém.
-    모랑: 오늘 밤엔 과루자에서 '만조 작전'이 있어요. 남는 사람이 없어요.
+    모랑: 오늘 밤엔 과루자에서 '마레 아우타 작전'이 있어요. 남는 사람이 없어요.
 
 098. TIAGO: Então ninguém vai procurar o seu Arlindo hoje.
     치아구: 그럼 오늘은 아무도 아를린두 어르신을 안 찾는다는 거네요.

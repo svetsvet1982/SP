@@ -238,7 +238,7 @@
     쥴리아: 지운다고 없던 일이 되진 않아, 다비. 그 스티커 백 명쯤 폰에 있어.
 
 075. DAVI: Eu sei. Mandei mensagem pra todo mundo dizendo que era montagem.
-    다비: 알아. 그래서 다들한테 그거 조작이라고 메시지 보냈어.
+    다비: 알아. 그래서 모두한테 그거 조작이라고 메시지 보냈어.
 
 076. TIAGO: Isso desfaz um pouco. Obrigado, Davi.
     치아구: 그건 조금 되돌려 주지. 고맙다, 다비.
@@ -295,7 +295,7 @@
     치아구: 그라사 아주머니! 목소리 들으니 반가워요.
 
 094. DONA GRAÇA: Aquele dia eu disse que ia esperar, em vez de acreditar. Esperei.
-    도나 그라사: 그날 믿는다 대신 기다리겠다고 했잖아요. 기다렸어요.
+    도나 그라사: 그날 믿는 대신 기다리겠다고 했잖아요. 기다렸어요.
 
 095. DONA GRAÇA: Não cancelei a ajuda, viu? E hoje pus mais dez reais. De desculpa.
     도나 그라사: 후원은 안 끊었어요, 알죠? 그리고 오늘 10헤알 더 넣었어요. 미안해서.
@@ -358,7 +358,7 @@
     헤낭: 저희는 검토가 끝나는 즉시 콘텐츠를 삭제했습니다.
 
 115. BEATRIZ: No quarto dia. Então eu repito: por que não tiraram antes da denúncia?
-    베아트리스: 나흘째에요. 그러니 다시 묻죠. 왜 신고 전에 내리지 않았어요?
+    베아트리스: 나흘째예요. 그러니 다시 묻죠. 왜 신고 전에 내리지 않았어요?
 
 116. BEATRIZ: Três mil perfis, mesmo minuto, mesma frase. O algoritmo de vocês não viu isso?
     베아트리스: 프로필 3천 개, 같은 분, 같은 문장. 당신네 알고리즘은 그걸 못 봤어요?
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: a perícia / o laudo / a perita(감정 / 감정서 / 감정인) · o quadro(프레임) · o fundo(배경) · os metadados(메타데이터) · a montagem(조작·합성) · o impulsionamento(유료 부스팅) · a moderação de conteúdo(콘텐츠 관리) · o dever de cuidado(주의 의무) · os termos de uso(이용약관) · a auditoria / a prestação de contas(회계 감사 / 선거비용 보고) · o caixa dois(비자금) · a figurinha(메신저 스티커)
-- 문법 1: 간접화법 — "Disse que não sabia de servidor nenhum", "O juiz disse que os valores não batem com o serviço"(현재 유효한 사실은 현재형 유지), "Eu disse que você ia dizer isso", "Me contaram que você falou por mim", "A perita disse que o cara quase não pisca".
-- 문법 2: 레지스터 대비 — 기업 화법 "Responderei o restante por escrito", "Não comentamos casos específicos", 수동태 "Os valores serão reavaliados" vs 10대 구어 "Foi mó idiota", "Tipo, ninguém", "Kkk", "Mano".
-- 문법 3: 대명사 위치 — 구어 "Me pergunta", "Me contaram", "Ninguém me zoou" vs 격식 "Responderei", 그리고 조건법 완료 "Eu também teria perguntado".
+- 문법 1: 간접화법 — "Disse que não sabia de servidor nenhum", "O juiz disse que os valores não batem com o serviço"(현재 유효한 사실은 현재형 유지), "Eu disse que você ia dizer isso", "Me contaram que você falou por mim", "a perita disse que o cara do vídeo quase não pisca".
+- 문법 2: 레지스터 대비 — 기업 화법 "Responderei o restante por escrito", "Não comentamos casos específicos", 수동태 "Os valores serão... reavaliados" vs 10대 구어 "Foi mó idiota", "Tipo, ninguém", "Kkk", "Mano".
+- 문법 3: 대명사 위치 — 구어 "me pergunta", "Me contaram", "Ninguém me zoou" vs 격식 "Responderei", 그리고 조건법 완료 "Eu também teria esperado".

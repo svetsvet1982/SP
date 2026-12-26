@@ -196,7 +196,7 @@
     베아트리스: 적어요. "시의원은 보도를 정치 탄압이라고 불렀다." 이건 실을 수 있어요.
 
 061. DIGO: Terceira ligação. NutriMais Alimentação, Osasco.
-    지구: 세 번째 통화. NutriMais 식품, 오자스쿠.
+    지구: 세 번째 통화. NutriMais 알리멘타상, 오자스쿠.
 
 062. PATRÍCIA: NutriMais, bom dia... quer dizer, boa tarde. Patrícia falando.
     파트리시아: NutriMais입니다, 좋은 아침... 아니, 안녕하세요. 파트리시아예요.
@@ -256,7 +256,7 @@
     치아구: 잘린다면 사장 때문이지, 우리 때문이 아니야.
 
 081. TIAGO: Quarta: a associação dos aposentados. O telefone é da borracharia do Toninho.
-    치아구: 네 번째, 은퇴자 협회. 번호가 토니뉴네 타이어 가게야.
+    치아구: 네 번째, 은퇴자 연합회. 번호가 토니뉴네 타이어 가게야.
 
 082. TONINHO: Borracharia, pode falar.
     토니뉴: 타이어 가게요, 말씀하세요.
@@ -268,7 +268,7 @@
     토니뉴: 기억하죠. 젊은 양반, 내가 말했잖아요. 이름만 빌려줬다고.
 
 085. TIAGO: O senhor preside uma associação que desconta dinheiro de quarenta mil aposentados.
-    치아구: 선생님이 은퇴자 4만 명의 연금에서 돈을 떼는 협회 대표예요.
+    치아구: 선생님이 은퇴자 4만 명의 연금에서 돈을 떼는 연합회 대표예요.
 
 086. TONINHO: Quarenta mil? Eu nem sabia que era tanto. Juro por Deus.
     토니뉴: 4만 명? 그렇게 많은 줄은 몰랐어요. 하늘에 맹세해요.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: o direito de resposta(반론권) · o acusado(의혹 당사자) · a assessoria (de imprensa)(홍보실) · o prazo(마감·기한) · por escrito(서면으로) · gravar / gravado(녹음하다/녹음된) · o processo(소송) · os danos morais(정신적 손해) · ameaçar(협박하다) · a liminar(가처분) · a censura(검열) · publicável(보도 가능한)
-- 문법 1: 현재진행 「estar + 현재분사」 — "Estamos fazendo uma reportagem", "O senhor está nos ameaçando?", "A ligação está sendo gravada"(수동 진행).
+- 문법 1: 현재진행 「estar + 현재분사」 — "Estamos fazendo uma reportagem", "O senhor está nos ameaçando, doutor?", "A ligação está sendo gravada"(수동 진행).
 - 문법 2: 간접 명령·전달 — "Pergunta se ele quer responder por escrito", "Pode mandar subir".
 - 문법 3: 관용적 접속법 — "Espero que eu tenha saído bem", "Caso vocês mudem de ideia".

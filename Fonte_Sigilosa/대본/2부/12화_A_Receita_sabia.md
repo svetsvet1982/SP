@@ -193,7 +193,7 @@
     지구: 그게 뇌물 증거는 아직 아니에요. 서명했다는 증거죠.
 
 060. TIAGO: Duas fontes, né? Vou ligar pra Helena. E depois eu tenho um café marcado.
-    치아구: 소스 두 개, 그쵸? 엘레나한테 전화할게요. 그리고 그다음엔 커피 약속이 있어요.
+    치아구: 출처 두 개, 그쵸? 엘레나한테 전화할게요. 그리고 그다음엔 커피 약속이 있어요.
 
 061. RENATA: Você tá de barba. E de óculos. Parece o meu professor de química.
     헤나타: 수염 길렀네. 안경도 쓰고. 내 화학 선생님 같아.
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: a Alfândega / a Receita Federal(세관/연방국세청) · o fiscal(감독관) · o canal verde(녹색 채널, 무검사 통관) · carimbar / o carimbo(도장 찍다/도장) · liberar(통관시키다) · a matrícula(직원 번호) · o plantão(당직) · o suborno(뇌물) · o mandado(영장) · o direito de resposta(반론권) · a Lei de Acesso à Informação(정보공개법) · a bateria descarregada(방전된 배터리)
 - 문법 1: 완료과거 vs 미완료과거 — 하무스의 회상 "Quando eu comecei, a gente conferia tudo. Abria contêiner, pesava saco por saco… eram três fiscais", 헤나타 "Você também pedia… E você nunca saía."
-- 문법 2: ir + 부정사 — "Vai ter uma operação", "Eu não vou poder te proteger", "Vou recorrer da resposta", "A empresa vai responder?"
+- 문법 2: ir + 부정사 — "Vai ter uma operação", "não vou poder te proteger", "Vou recorrer da resposta", "A empresa vai responder?"
 - 문법 3: 명령법 구어형 — "Entra. Fecha a porta.", "Aprende calado.", "Sai agora.", "Não atrasa."

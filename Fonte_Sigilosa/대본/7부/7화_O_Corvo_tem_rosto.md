@@ -97,7 +97,7 @@
     치아구: 맞아요. 누가 묻느냐에 따라 다르지만.
 
 028. SEBASTIÃO: Pergunta o Sebastião, vigia da noite. Me pediram pra deixar o senhor subir.
-    세바스치앙: 야간 경비 세바스치앙가 묻습니다. 선생님을 올려 보내 달라는 부탁을 받았어요.
+    세바스치앙: 야간 경비 세바스치앙이 묻습니다. 선생님을 올려 보내 달라는 부탁을 받았어요.
 
 029. TIAGO: Quem pediu?
     치아구: 누가 부탁했는데요?
@@ -211,7 +211,7 @@
     이자벨라: 제가 함정이었다면 벌써 닫혔겠죠. 뭐든 물어보세요.
 
 066. TIAGO: O orelhão do Bar do Zé. A voz no telefone era de homem.
-    치아구: 제네 바 공중전화. 전화 목소리는 남자였어요.
+    치아구: 바 두 제 공중전화. 전화 목소리는 남자였어요.
 
 067. ISABELA: Era de um aplicativo. Todo mundo acha que corvo é macho.
     이자벨라: 앱 목소리였어요. 다들 까마귀는 수컷인 줄 알죠.
@@ -313,7 +313,7 @@
     이자벨라: 준법감시실 직원은 아무도 안 쳐다봐요. 그게 제 최고의 까마귀 옷이에요.
 
 100. TIAGO: Desde o primeiro envelope, Isabela. Por que só agora mostrar o rosto?
-    치아구: 첫 봉투 이후로 내내였잖아요, 이자벨라. 왜 이제야 얼굴을 보여요?
+    치아구: 첫 봉투 때부터였잖아요, 이자벨라. 왜 이제야 얼굴을 보여요?
 
 101. ISABELA: Porque hoje um senador perguntou por mim. Na televisão, em rede nacional.
     이자벨라: 오늘 상원의원이 저를 찾았으니까요. 텔레비전에서, 전국 생중계로.
@@ -472,4 +472,4 @@
 - 핵심 어휘: o mirante(전망대) · o vigia(경비) · o centro de custo(비용 센터) · auditar / a auditora(감사하다 / 감사관) · a diretora de compliance(준법감시 책임자) · o carimbo(도장) · o selo de cera(밀랍 봉인) · a lista de convidados(초청 명단) · o rastro digital(디지털 흔적) · a proteção a testemunhas(증인 보호) · o habeas corpus(인신보호 청구) · a ronda(순찰)
 - 문법 1: 현재 사실의 반대 가정(se + 접속법 과거 + 조건법) — "Se fosse eu, não iria", "Se eu soubesse, não diria", "Se você fosse uma armadilha, seria a melhor da minha vida", "Se eu sumisse amanhã, seria como assinar o meu nome".
 - 문법 2: 과거 사실의 반대 가정과 조건법 완료 — "Se eu soubesse disso naquela noite, teria comido menos canapé", "Ela já teria fechado", "Teria comido mais"(se절 생략형).
-- 문법 3: 소망·가정의 접속법 과거 — "E se alguém quisesse ver quem aparece?", "Eu também queria que meu pai fosse só um homem que vende arroz", "E se eu precisasse de você com urgência?", "Se eu pudesse escolher uma pessoa, seria ela".
+- 문법 3: 소망·가정의 접속법 과거 — "E se alguém quisesse justamente ver quem aparece pra encontrar você?", "Eu também queria que meu pai fosse só um homem que vende arroz", "E se eu precisasse de você com urgência?", "Se eu pudesse escolher uma pessoa, seria ela".

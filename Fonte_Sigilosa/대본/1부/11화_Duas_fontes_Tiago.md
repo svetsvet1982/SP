@@ -9,7 +9,7 @@
 > - 반영 현안: 학교 급식 예산 비리(두 번 계량·공무원 뒷돈) · 연금 부당공제(매달 R$ 58) · 노인 명의 차명 정치후원(연소득 10% 한도 초과)
 > - 난이도: B1 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(문서·녹취 낭독 예외 최대 2회, 25단어 이내).
-> - 이번 화의 복선: 도나 그라사의 앞치마를 아나 클라라가 물려받음(→8부 6화) · 차명 후원 노인 명단 "같은 CPF, 같은 주소"(→3부 9화) · 봉투 배달원의 「Prato Cheio」 로고 유니폼 · 실비우의 수입차가 매부 회사 명의(→12화 반론권 통화) · 도나 그라사의 "마지막 서명"
+> - 이번 화의 복선: 도나 그라사가 앞치마를 도로 맡아 둠, "언젠가 또 필요할 거야"(→15화, 8부 6화) · 차명 후원 노인 명단 "같은 CPF, 같은 주소"(→3부 9화) · 봉투 배달원의 「Prato Cheio」 로고 유니폼 · 실비우의 수입차가 매부 회사 명의(→12화 반론권 통화) · 도나 그라사의 "마지막 서명"
 
 ---
 
@@ -96,8 +96,8 @@
 027. HELENA: Assinar contrato é o trabalho dele. Carro caro não é crime.
     엘레나: 계약서에 서명하는 게 그 사람 일이야. 비싼 차는 범죄가 아니고.
 
-028. DIGO: Mas é estranho. O salário dele é de onze mil reais por mês.
-    지구: 그래도 이상하잖아요. 월급이 한 달에 1만 1천 헤알인데.
+028. DIGO: Mas é estranho. O salário dele é de catorze mil reais por mês.
+    지구: 그래도 이상하잖아요. 월급이 한 달에 1만 4천 헤알인데.
 
 029. DIGO: O carro custa quatrocentos mil. Os números não mentem. As pessoas, sim.
     지구: 차는 40만 헤알이에요. 숫자는 거짓말 안 해요. 사람이 하죠.
@@ -382,7 +382,7 @@
     지구: 할머니만 그런 것도 아니에요. 같은 명단에 은퇴자가 수십 명이에요.
 
 123. DONA GRAÇA: Os mesmos da tal associação que tira cinquenta e oito?
-    도나 그라사: 58헤알 떼 가는 그 협회 사람들이랑 같은 사람들이야?
+    도나 그라사: 58헤알 떼 가는 그 연합회 사람들이랑 같은 사람들이야?
 
 124. DIGO: Os mesmos. Mesmo CPF, mesmo endereço.
     지구: 똑같아요. 같은 납세자 번호, 같은 주소.
@@ -456,7 +456,7 @@
 147. ANA CLARA: Tá aqui, Valdir. Avental e crachá. Obrigada por tudo.
     아나 클라라: 여기요, 발지르. 앞치마랑 사원증. 그동안 감사했어요.
 
-148. DONA GRAÇA: E o meu avental velho volta comigo, menina. Um dia você vai precisar dele de novo.
+148. DONA GRAÇA: O meu avental velho volta comigo, menina. Um dia você vai precisar dele de novo.
     도나 그라사: 내 낡은 앞치마는 내가 도로 가져갈게, 얘. 언젠가 또 필요할 날이 올 거야.
 
 149. ANA CLARA: Obrigada, Dona Graça. A gente se vê logo. Lá fora.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: a fonte(출처·취재원) · a planilha(계량표·스프레드시트) · assinar(서명하다) · a pesagem(계량) · o envelope(봉투) · a lista de bens(재산 목록) · em nome de(~명의로) · o segredo de justiça(비공개 재판) · doar / a doação(기부하다/후원) · a renda(소득) · o nome(이름·명의) · o crachá(사원증)
-- 문법 1: 완료과거 vs 미완료과거 — "chegava um envelope", "Ele abria e contava"(반복된 과거 습관) vs "Ele se divorciou há dois anos"(완결된 사건).
-- 문법 2: 「poder + 부정사」로 허락 구하기·가능성 — "A gente pode usar o seu nome?", "A matéria pode sair sem os nomes".
+- 문법 1: 완료과거 vs 미완료과거 — "chegava um envelope", "Ele abria na cozinha e contava"(반복된 과거 습관) vs "O Sílvio se divorciou há dois anos"(완결된 사건).
+- 문법 2: 「poder + 부정사」로 허락 구하기·가능성 — "a gente pode usar o seu nome?", "a matéria pode sair sem os nomes".
 - 문법 3: 「ir + 부정사」 근접미래 — "Um dia você vai precisar dele", "Vou ter medo de quê?".

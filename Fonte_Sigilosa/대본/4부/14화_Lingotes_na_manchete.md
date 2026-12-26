@@ -67,7 +67,7 @@
     치아구: 거의 다요. 하나 빠졌어요. 제일 중요한 거.
 
 018. HELENA: A do Ernesto Salgueiro.
-    엘레나: 에르네스투 사우게이루.
+    엘레나: 에르네스투 사우게이루 거.
 
 019. TIAGO: Ontem ele não atendeu. Mandei e-mail, mensagem, carta registrada.
     치아구: 어제는 안 받았어요. 이메일, 문자, 등기 우편까지 보냈는데.
@@ -148,7 +148,7 @@
     치아구: 끊었어요.
 
 045. ANA CLARA: Ele falou de mim? Falou de mim, não falou?
-    아나 클라라: 내 얘기 했죠? 나 얘기한 거 맞죠?
+    아나 클라라: 내 얘기 했죠? 내 얘기 한 거 맞죠?
 
 046. TIAGO: Mandou lembranças pra moça de Capão Redondo.
     치아구: 카팡 헤동두 아가씨한테 안부 전하래.

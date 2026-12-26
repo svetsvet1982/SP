@@ -43,7 +43,7 @@
     치아구: 엘레나가 그렇게 물을 거야. 베아트리스도.
 
 010. NICO: Desculpe. O senhor teria um isqueiro? O meu morreu.
-    니코: 실례합니다. 라이터 있으세요? 제 건 죽었어요.
+    니코: 실례합니다. 라이터 있으세요? 제 건 다 됐어요.
 
 011. TIAGO: Não fumo. Parei faz dez anos.
     치아구: 담배 안 피워요. 10년 전에 끊었어요.
@@ -196,7 +196,7 @@
     니코: 누구랑 얘기하세요? 귀에 누가 있죠, 그렇죠?
 
 061. TIAGO: Tem. Meu nome não é Tomás. Sou jornalista. Tiago Moreira, da Agência Lume.
-    치아구: 있어요. 내 이름은 토마스가 아니에요. 기자예요. 아젠시아 루미의 치아구 모레이라.
+    치아구: 있어요. 내 이름은 토마스가 아니에요. 기자예요. 루미 에이전시의 치아구 모레이라.
 
 062. WESLEY: Caramba, Tiago. Assim, de uma vez?
     웨슬리: 세상에, 치아구. 그렇게 한 번에요?
@@ -235,7 +235,7 @@
     니코: 셋째는 당신이 말한 그 사람이 맞다는 확신이 들면 말할게요.
 
 074. TIAGO: Justo. Eu faria o mesmo.
-    치아구: 공정하네요. 나라도 그럴 거예요.
+    치아구: 그럴 만하네요. 나라도 그럴 거예요.
 
 075. PRATES: Nico! Tomás! Olha os fumantes escondidos. Trouxe vinho pra todo mundo.
     프라치스: 니코! 토마스! 숨은 흡연자들 좀 봐. 다들 마시라고 와인 가져왔어요.
@@ -357,7 +357,7 @@
 114. NICO: Com todo o respeito, o diplomatês é a única língua que me protege.
     니코: 실례지만, 외교관 말이 절 지켜 주는 유일한 언어예요.
 
-115. NICO: Em tese, um parecer técnico não muda. A geologia não muda de um mês para outro.
+115. NICO: Em tese, parecer técnico não muda. A geologia não muda de um mês para outro.
     니코: 이론상 기술 의견서는 안 바뀌어요. 지질은 한 달 만에 바뀌지 않으니까요.
 
 116. TIAGO: Mas a assinatura pode mudar. Quem assinou o parecer que vocês leram?
@@ -451,7 +451,7 @@
     니코: 우리가 졌으니까요. 진 사람은 항상 서류를 더 꼼꼼히 읽거든요.
 
 146. TIAGO: E o que você leu, que os outros não leram?
-    치아구: 다른 사람들이 안 읽은 걸 당신은 뭘 읽었어요?
+    치아구: 다른 사람들은 안 읽었는데 당신은 읽은 게 뭐예요?
 
 147. NICO: Duas coisas. Vou dizer uma vez só. Depois eu entro.
     니코: 두 가지요. 한 번만 말할게요. 그러고 들어갈 거예요.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: o terceiro secretário(3등 서기관) · a chamada pública(공모) · a sala de dados(데이터룸) · o parecer técnico(기술 의견서) · a agência reguladora(규제기관) · o marco legal vigente(현행 법적 체계) · a nota(외교 서한) · os critérios(기준) · o papel timbrado(레터헤드 종이) · o diplomatês(외교관 말투) · em off / a fonte(비보도 / 취재원) · a consultoria(컨설팅 회사)
-- 문법 1: 조건법 = 거절 아닌 거절 — "Eu não diria isso", "Não seria do nosso interesse aparecer na foto", "Seria muito arriscado"(치아구: "Isso não é um não"), "um relógio que o meu embaixador não poderia comprar", "Eu faria o mesmo"
+- 문법 1: 조건법 = 거절 아닌 거절 — "Eu não diria isso", "não seria do nosso interesse aparecer na foto", "Seria muito arriscado"(치아구: "Isso não é um não"), "um relógio que o meu embaixador não poderia comprar", "Eu faria o mesmo"
 - 문법 2: 수동태와 과거완료 수동 — "A proposta foi analisada com o maior cuidado", "Ele foi convidado", "o parecer que foi publicado", "A decisão já tinha sido tomada"
 - 완곡어법 해독: "Digamos que…", "Em tese…", "Com todo o respeito…", "Gostaríamos de compreender os critérios"(= 너희가 훔쳤다), "segue rigorosamente o marco legal"(= 하소연이나 해), 브라질 관용 "reclamar com o bispo"

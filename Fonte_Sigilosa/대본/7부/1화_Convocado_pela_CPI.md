@@ -43,7 +43,7 @@
     웨슬리: 카운트다운은 로켓이나 하는 거야, 지구.
 
 010. DIGO: Ou de bomba. Depende do ponto de vista.
-    지구: 아니면 폭탄이나. 보는 관점에 따라 다르지.
+    지구: 아니면 폭탄이나요. 보는 관점에 따라 다르죠.
 
 011. BEATRIZ: Bom dia. Ninguém fala em bomba nesta sala. Principalmente com a CPI ouvindo.
     베아트리스: 좋은 아침. 이 방에서 폭탄 얘기 금지예요. CPI가 듣고 있을 땐 특히.
@@ -73,7 +73,7 @@
     치아구: 네 시 비행기예요, 제. 한 판 다 튀길 시간 있어요.
 
 020. ZÉ: Vou fritar duas. Brasília tem pão de queijo, mas pastel de verdade, não.
-    제: 두 판 튀길게. 브라질리아엔 팡 지 케이주는 있어도 진짜 파스텔은 없거든.
+    제: 두 판 튀길게. 브라질리아엔 빵지케이주는 있어도 진짜 파스텔은 없거든.
 
 021. BEATRIZ: Vamos ao papel. Pra CPI, você é testemunha. Pro texto, você é investigado.
     베아트리스: 서류로 갑시다. CPI 말로는 당신은 증인이에요. 문구상으로는 피의자고요.
@@ -115,7 +115,7 @@
     베아트리스: Pulso에 대해 여러분이 어떻게 알았느냐에 대한 거예요. 급여 명세서, 비앙카, 코르부.
 
 034. ANA CLARA: A Bianca sou eu. Isso eles já sabem. Querem o quê, meu autógrafo?
-    아나 클라라: 비앙카는 나잖아요. 그건 이미 알고. 뭘 원하는데, 내 사인?
+    아나 클라라: 비앙카는 저잖아요. 그건 이미 알고요. 뭘 원하는 거예요, 제 사인?
 
 035. BEATRIZ: Querem que o Tiago diga que você entrou com nome falso. Ao vivo. Sob compromisso.
     베아트리스: 당신이 가짜 이름으로 들어갔다고 치아구 입으로 말하게 하고 싶은 거예요. 생중계로. 서약한 채로.
@@ -225,8 +225,8 @@
 070. TIAGO: Em Brasília. Hoje à noite. Depois que ele for embora.
     치아구: 브라질리아에서. 오늘 밤. 그 사람이 간 다음에.
 
-071. WESLEY: Por que não aqui? A Ana acabou de pedir pra mandar tudo pra ele.
-    웨슬리: 왜 여기선 안 돼? 아나가 방금 전부 그 사람한테 보내자고 했잖아.
+071. WESLEY: Por que não aqui? O Digo acabou de pedir pra mandar tudo pra ele.
+    웨슬리: 왜 여기선 안 돼? 지구가 방금 전부 그 사람한테 보내자고 했잖아.
 
 072. TIAGO: Por isso. Se eles soubessem hoje, o Marcos ia perceber na voz deles.
     치아구: 그러니까. 오늘 알게 되면, 마르쿠스가 다들 목소리에서 눈치챌 거야.
@@ -406,16 +406,16 @@
     기장: 승무원은 착륙 준비 바랍니다. 브라질리아 기온 31도, 습도 15퍼센트입니다.
 
 131. DIGO: Quinze por cento? Isso é umidade de deserto. Meu nariz já tá sangrando de medo.
-    지구: 15퍼센트? 사막 습도잖아. 코에서 벌써 겁나서 피 날 것 같아.
+    지구: 15퍼센트요? 사막 습도잖아요. 코에서 벌써 겁나서 피 날 것 같아요.
 
 132. BEATRIZ: Bebam água. Ninguém fala com a imprensa no desembarque. Nós somos a imprensa, eu sei.
-    베아트리스: 물 마셔요. 도착장에서 아무도 기자랑 얘기하지 마요. 우리가 기자인 거 알아요.
+    베아트리스: 물 마셔요. 도착장에서 아무도 기자랑 얘기하지 마요. 우리가 기자인 건 나도 알아요.
 
 133. ANA CLARA: Olha lá! No portão! O Marcos com um cartaz!
     아나 클라라: 저기 봐요! 게이트에! 마르쿠스가 피켓 들고 있어요!
 
 134. DIGO: O que tá escrito? "Agência Lume — Excursão CPI"? Ele fez cartaz de excursão!
-    지구: 뭐라고 써 있어? 「Agência Lume — Excursão CPI」? 단체관광 피켓을 만들었어!
+    지구: 뭐라고 써 있어요? 「Agência Lume — Excursão CPI」? 단체관광 피켓을 만들었어요!
 
 135. WESLEY: Tiago. Respira.
     웨슬리: 치아구. 숨 쉬어.
@@ -430,7 +430,7 @@
     아나 클라라: 마르쿠스! 더 탔네요. 브라질리아가 잘 맞나 봐요.
 
 139. MARCOS: É a seca. Ela bronzeia e enruga ao mesmo tempo. Digo! O homem dos números!
-    마르쿠스: 가뭄 탓이야. 피부를 태우면서 주름도 만들지. 지구! 숫자의 사나이!
+    마르쿠스: 건기 탓이야. 피부를 태우면서 주름도 만들지. 지구! 숫자의 사나이!
 
 140. DIGO: Marcos, você fez cartaz de excursão. Sério.
     지구: 마르쿠스, 단체관광 피켓을 만들다니요. 진짜.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: a intimação / a convocação(소환장 / 소환) · a testemunha / o investigado(증인 / 피의자) · prestar compromisso(진실 서약을 하다) · o falso testemunho(위증) · o direito ao silêncio(진술거부권) · produzir prova contra si(자기에게 불리한 증거를 만들다) · a desobediência(불복종) · o habeas corpus preventivo(예방적 인신보호 청구) · o réu(피고인) · o sigilo da fonte(취재원 비닉) · o desembarque(도착장) · o pouso(착륙)
-- 문법 1: 접속법 과거 + 조건(가정문) — "Se a gente ficasse aqui, eu ia roer as unhas", "Se eles soubessem hoje, o Marcos ia perceber", "E se eu estivesse errado? Se fosse outro cara?", "Se fosse a Ana na foto, você ia esperar?" (구어에서는 조건법 대신 ir 미완료과거 + 부정사가 흔함)
+- 문법 1: 접속법 과거 + 조건(가정문) — "Se a gente ficasse aqui, eu ia roer as unhas", "Se eles soubessem hoje, o Marcos ia perceber", "E se eu estivesse errado? Se fosse outro cara de camisa azul?", "Se fosse a Ana na foto, você ia esperar quatro dias pra falar?" (구어에서는 조건법 대신 ir 미완료과거 + 부정사가 흔함)
 - 문법 2: como se + 접속법 — "Eu trabalho como se estivesse", "Como se ele quisesse que alguém visse", "Como se ele achasse que ninguém ia olhar", "Como se nada tivesse acontecido"(과거완료 접속법)
 - 문법 3: 과거 사실 반대 가정 — "Se eu soubesse que ia dar nisso, tinha escolhido…"(구어 tinha = teria), "Se eu tivesse olhado com mais atenção…"(뒷절 생략)

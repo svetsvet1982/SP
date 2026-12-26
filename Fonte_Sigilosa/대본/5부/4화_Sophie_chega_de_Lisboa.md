@@ -45,7 +45,7 @@
 010. HELENA: Então é uma pergunta. Ainda não é uma matéria.
     엘레나: 그럼 그건 질문이야. 아직 기사는 아니고.
 
-011. TIAGO: Uma diretora que diz "deixo as decisões técnicas com os técnicos".
+011. TIAGO: Uma diretora que diz "questões técnicas, eu deixo para os técnicos".
     치아구: 「기술적 판단은 기술자에게 맡깁니다」라고 말하는 국장.
 
 012. DIGO: E a técnica foi afastada do conselho no mês passado. A professora Lúcia.
@@ -198,8 +198,8 @@
 061. HELENA: E o que o consórcio quer de nós, Sophie?
     엘레나: 그럼 컨소시엄은 우리한테서 뭘 원하는 거예요, 소피?
 
-062. SOPHIE: Pés no chão. Vocês estão aqui. Nós estamos a dez mil quilômetros.
-    소피: 발로 뛰는 거요. 여러분은 여기 있고, 우린 만 킬로미터 밖에 있죠.
+062. SOPHIE: Pés no chão. Vocês estão aqui. Nós estamos a sete mil quilômetros.
+    소피: 발로 뛰는 거요. 여러분은 여기 있고, 우린 7천 킬로미터 밖에 있죠.
 
 063. SOPHIE: Nós temos os papéis europeus. Vocês têm as pessoas brasileiras.
     소피: 우리한텐 유럽 서류가 있고, 여러분한텐 브라질 사람들이 있어요.
@@ -304,7 +304,7 @@
     엘레나: 그것도 이 방에 남아요.
 
 097. SOPHIE: Justo. Aprendo rápido. Sou uma aluna aplicada.
-    소피: 공정하네요. 전 빨리 배워요. 성실한 학생이거든요.
+    소피: 그럴 만하네요. 전 빨리 배워요. 성실한 학생이거든요.
 
 098. TIAGO: Se a gente trabalhasse junto, você começaria por onde?
     치아구: 우리가 같이 일한다면, 어디서부터 시작하겠어요?
@@ -343,7 +343,7 @@
     소피: 죄송해요, 엘레나 씨. 리스본에선 「c」가 아직 살아 있어요.
 
 110. HELENA: Aqui ele morreu faz tempo. Junto com a minha paciência.
-    엘레나: 여기선 오래전에 죽었어. 내 인내심이랑 같이.
+    엘레나: 여기선 오래전에 죽었어요. 제 인내심이랑 같이.
 
 111. DIGO: Gente. Achei. As coordenadas batem com uma área no sul do Pará.
     지구: 여러분. 찾았어요. 좌표가 파라 남부 지역이랑 맞아요.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: o consórcio(컨소시엄) · a parceria / a publicação simultânea(협업 / 동시 보도) · o relatório anual / a nota de rodapé(연차 보고서 / 각주) · o marco regulatório(규제 체계·법안) · o crédito de carbono / compensar(탄소배출권 / 상쇄하다) · o registro / o número de série(등록부 / 일련번호) · o Diário Oficial(관보) · o Portal da Transparência(투명성 포털) · afastar do conselho(위원회에서 해임하다) · o servidor / o backup / encriptado(서버 / 백업 / 암호화된) · a isca(미끼)
-- 문법 1: 조건법(futuro do pretérito) — "O sucesso dependeria…", "Seria possível descobrir…", "Vocês conseguiriam esse registro?", "Isso daria um alcance enorme", "Eu também desconfiaria", "Eu também não diria", "Se a gente trabalhasse junto, você começaria por onde?"
+- 문법 1: 조건법(futuro do pretérito) — "O sucesso no Brasil dependeria…", "Seria possível descobrir…", "Vocês conseguiriam esse registro?", "Isso daria um alcance enorme", "Eu, no seu lugar, também desconfiaria", "eu também não diria", "Se a gente trabalhasse junto, você começaria por onde?"
 - 문법 2: 수동태(ser + 과거분사) — "Esse modelo é vendido em só três lojas", "onde foi comprado", "Ela foi afastada do conselho", "Já foi ouvida?", "que já foi atacado uma vez"; 진행 수동 "estão a ser geridos"(유럽식)
 - 언어 대비: 소피의 유럽 포르투갈어 표현 — estar a + 부정사(estamos a investigar, estão a ver) · telemóvel(=celular) · ecrã(=tela) · casa de banho(=banheiro) · facto(=fato) · vossos(=de vocês) · trabalhámos(유럽식 악센트). 브라질 화자는 쓰지 않음.

@@ -222,19 +222,19 @@
 069. BRAGA: Eu quero ver o notebook inteiro. Mas quem decide é o seu chefe.
     브라가: 전 노트북 전체를 보고 싶습니다. 하지만 결정은 팀장님이 하시죠.
 
-070. FRED: Braga, só um segundo. Tô no telefone com o seu Ernesto.
-    프레드: 브라가 씨, 잠깐만요. 에르네스투 선생님이랑 통화 중이에요.
+070. FRED: Braga, só um segundo. Tô no telefone com o doutor Ernesto.
+    프레드: 브라가 씨, 잠깐만요. 에르네스투 박사님이랑 통화 중이에요.
 
-071. FRED: Sim, seu Ernesto. Ele tá aqui. Não, nada até agora. Tô de olho, sim senhor.
-    프레드: 네, 선생님. 여기 있습니다. 아뇨, 아직 아무것도요. 잘 지켜보고 있습니다.
+071. FRED: Sim, doutor. Ele tá aqui. Não, nada até agora. Tô de olho, sim senhor.
+    프레드: 네, 박사님. 여기 있습니다. 아뇨, 아직 아무것도요. 잘 지켜보고 있습니다.
 
-072. CAMILA: Tanaka, quem é esse seu Ernesto? O Fred tá suando.
-    카밀라: 다나카, 에르네스투 선생님이 누구야? 프레드가 땀을 흘려.
+072. CAMILA: Tanaka, é o doutor Ernesto. Olha o Fred suando.
+    카밀라: 다나카, 에르네스투 박사님이야. 프레드 땀 흘리는 것 좀 봐.
 
-073. DIGO: Um cliente importante, acho. Desses que não precisam de cartão pra entrar.
-    지구: 중요한 고객이겠죠. 들어올 때 카드가 필요 없는 그런 분.
+073. DIGO: Aquele da festa. Desses que não precisam de cartão pra entrar.
+    지구: 파티 때 그분이네요. 들어올 때 카드가 필요 없는 그런 분.
 
-074. FRED: Pode deixar. Antes do fim do dia. Boa tarde, seu Ernesto.
+074. FRED: Pode deixar. Antes do fim do dia. Boa tarde, doutor.
     프레드: 맡겨 주십시오. 오늘 안에요. 좋은 오후 보내십시오.
 
 075. FRED: Tanaka. A gente precisa alinhar uma coisa. Rapidinho.
@@ -306,8 +306,8 @@
 097. WESLEY: Pode olhar, doutor. Só não pode abrir. Tá lacrado.
     웨슬리: 보세요, 선생님. 열면 안 돼요. 봉인돼 있어서.
 
-098. FRED: Braga! O seu Ernesto de novo. Ele quer falar com você.
-    프레드: 브라가 씨! 에르네스투 선생님 또 전화예요. 당신이랑 통화하시겠대요.
+098. FRED: Braga! O doutor Ernesto de novo. Ele quer falar com você.
+    프레드: 브라가 씨! 에르네스투 박사님 또 전화예요. 당신이랑 통화하시겠대요.
 
 099. BRAGA: Senhor Tanaka, não sai daqui. Eu volto em um minuto.
     브라가: 다나카 씨, 여기서 움직이지 마십시오. 1분 안에 돌아옵니다.
@@ -391,7 +391,7 @@
     웨슬리: 헤보사스 대로에서 차 따돌리기가 제 전공이죠.
 
 126. DIGO: O meu celular da Aurora tá tocando. É o Fred.
-    지구: Aurora 업무폰이 울려요. 프레드예요.
+    지구: 오로라 업무폰이 울려요. 프레드예요.
 
 127. TIAGO: Atende. Calmo. Você é o Rafael. A sua mãe tá no hospital.
     치아구: 받아. 침착하게. 넌 하파에우야. 어머니가 병원에 계셔.

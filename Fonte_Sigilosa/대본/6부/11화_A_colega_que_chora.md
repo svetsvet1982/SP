@@ -9,7 +9,7 @@
 > - 반영 현안: 가짜뉴스 공장 노동자 — 학자금 빚과 '마케팅'이라는 이름의 혐오 대본 · 허위 영상이 실제 사람에게 남기는 피해(지방 교사의 자살 시도) · 선거 비자금 — 캠프들이 선거기금으로 '디지털 컨설팅' 지출을 신고하고, 실제 인건비는 다른 회사가 대며, 신고 금액과 실제 작업의 차이가 장부 밖으로 돈 · 선거 회계 보고(prestação de contas)와 공개 자료 대조
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(문서·녹취 낭독 예외 최대 2회, 25단어 이내).
-> - 이번 화의 복선: 제시카(26, 광고학 전공, 학자금 대출 잔액 R$ 71 mil, 어머니는 가사도우미)는 대본을 쓸 때마다 손을 씻음 — 부엌 비누가 반쯤 닳음 · 제시카의 대본 「레지스트루의 교사가 학생들을 세뇌한다」(합성 사진 포함) → 역사 교사 오스마르 호샤가 약을 삼키고 입원, 지금은 살아 있으나 학교를 그만둠 — 여동생의 게시물 캡처를 제시카가 1년째 보관(→13화 생방송 증언, 8부 14화 증언대) · 사내 메신저 「Eco」의 캡처 · 급여 명세서 지급처 「Sentinela Consultoria Ltda.」(→ 8화 린스의 '군인 출신 보안회사' 확인) · 선거 캠프 9곳이 Pulso에 신고한 '디지털 컨설팅' 지출 합계 R$ 6,3 milhões(대부분 선거기금), 공식 계정 게시물은 몇십 개뿐, 사내 주문은 고객 코드별 공격 영상 수천 개 — 돈이 직원 월급으로 쓰이지 않고 Pulso 밖으로 다시 나감(→7부 15화 지도, 8부 14화 결산) · 치아구가 3부 에이토르의 '선거 메뉴'("디저트는 주방으로 돌아온다")를 떠올림 · 카이우의 회의 녹음은 없음, 제시카의 기억뿐 — 베아트리스 "출처 둘이 필요해"(→12화 원본 확보) · 훅: "Semana que vem sai o grande. Três dias antes da eleição."
+> - 이번 화의 복선: 제시카(25, 광고학 전공, 학자금 대출 잔액 R$ 71 mil, 어머니는 가사도우미)는 대본을 쓸 때마다 손을 씻음 — 부엌 비누가 거의 다 닳음 · 제시카의 대본 「레지스트루의 교사가 학생들을 세뇌한다」(합성 사진 포함) → 역사 교사 오스마르 호샤가 약을 삼키고 입원, 지금은 살아 있으나 학교를 그만둠 — 여동생의 게시물 캡처를 제시카가 1년째 보관(→13화 생방송 증언, 8부 14화 증언대) · 사내 메신저 「Eco」의 캡처 · 급여 명세서 지급처 「Sentinela Consultoria Ltda.」(→ 8화 린스의 '군인 출신 보안회사' 확인) · 선거 캠프 9곳이 Pulso에 신고한 '디지털 컨설팅' 지출 합계 R$ 6,3 milhões(대부분 선거기금), 공식 계정 게시물은 몇십 개뿐, 사내 주문은 고객 코드별 공격 영상 수천 개 — 돈이 직원 월급으로 쓰이지 않고 Pulso 밖으로 다시 나감(→7부 15화 지도, 8부 14화 결산) · 치아구가 3부 에이토르의 '선거 메뉴'("디저트는 주방으로 돌아온다")를 떠올림 · 카이우의 회의 녹음은 없음, 제시카의 기억뿐 — 베아트리스 "출처 둘이 필요해"(→12화 원본 확보) · 훅: "Semana que vem sai o grande. Três dias antes da eleição."
 
 ---
 
@@ -130,7 +130,7 @@
     치아구: 그럼 언제 바뀌었어요?
 
 039. JÉSSICA: No segundo mês. Chegou a primeira lista de alvos. Com foto e endereço.
-    제시카: 두 달째에요. 첫 번째 표적 목록이 왔어요. 사진이랑 주소까지.
+    제시카: 두 달째예요. 첫 번째 표적 목록이 왔어요. 사진이랑 주소까지.
 
 040. JÉSSICA: Aí eu pensei: é só um vídeo. Ninguém acredita nessas coisas. Kkk, tipo.
     제시카: 그때 생각했죠. 그냥 영상이잖아. 이런 거 누가 믿어. ㅋㅋ, 그런 식으로.
@@ -276,10 +276,10 @@
 087. TIAGO: O Quintela. De novo o Quintela.
     치아구: 킨텔라. 또 킨텔라야.
 
-088. ANA CLARA: O Lince disse que o maior cliente era uma empresa de segurança. Tocada por militar.
+088. ANA CLARA: A Lince disse que o maior cliente era uma empresa de segurança. Tocada por militar.
     아나 클라라: 린스가 그랬잖아요. 제일 큰 고객이 군인이 운영하는 보안회사라고.
 
-089. DIGO: Agora a gente sabe o nome. Primeira fonte: o Lince. Segunda: o holerite.
+089. DIGO: Agora a gente sabe o nome. Primeira fonte: a Lince. Segunda: o holerite.
     지구: 이제 이름을 알아요. 첫째 출처, 린스. 둘째, 급여 명세서.
 
 090. JÉSSICA: Peraí. Quem é esse coronel? É perigoso?
@@ -397,7 +397,7 @@
     아나 클라라: 가. 기다릴게. 여기 급한 사람 없어.
 
 128. TIAGO: Ana, o sabonete na pia. Tá quase no fim. Era novo, aposto.
-    치아구: 아나, 세면대 비누. 거의 다 닳았어. 새 거였을 텐데.
+    치아구: 아나, 싱크대 비누. 거의 다 닳았어. 새 거였을 텐데.
 
 129. ANA CLARA: Ela compra um por semana. Ela me contou rindo. Mas não era riso.
     아나 클라라: 일주일에 하나씩 산대요. 웃으면서 얘기했어요. 근데 웃음이 아니었어요.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: o roteiro(대본) · viralizar(퍼지다) · o engajamento(참여도) · o print(캡처) · o chat interno(사내 메신저) · os metadados / o cabeçalho(메타데이터 / 헤더) · o holerite(급여 명세서) · a fonte pagadora(지급처) · o CNPJ / o sócio administrador(사업자번호 / 대표 이사) · a prestação de contas(선거 회계 보고) · o fundo eleitoral(선거기금) · o caixa dois(비자금) · por fora / sem nota(장부 밖으로 / 영수증 없이)
-- 문법 1: 간접화법의 시제 이동 — "Ele disse que a gente ia gerenciar a reputação"(vai → ia), "Ele disse que tinha um projeto especial"(tem → tinha), "Ela disse que vocês protegem a fonte"(일반적 사실은 현재 유지), "Ele pediu pra ninguém escrever nada"(명령 → pedir pra + 부정사).
+- 문법 1: 간접화법의 시제 이동 — "Ele disse que a gente ia "gerenciar a reputação""(vai → ia), "Ele disse que tinha um projeto especial"(tem → tinha), "Ela disse que vocês protegem a fonte"(일반적 사실은 현재 유지), "Ele pediu pra ninguém escrever nada"(명령 → pedir pra + 부정사).
 - 문법 2: 대명사 위치 — 구어 "Me encaminha o e-mail", "Me fizeram abrir MEI", "Ela me contou rindo" vs 격식이라면 "Encaminhe-me". 축약 tô/tá/pra/peraí.
-- 문법 3: 레지스터 대비 — 제시카의 은어(mano, tipo, mó, kkk, viralizar) vs 베아트리스의 법률어(falsidade na prestação de contas, fonte pagadora, prestação de serviço).
+- 문법 3: 레지스터 대비 — 제시카의 은어(mano, tipo, kkk, viralizar) vs 베아트리스의 법률어(falsidade na prestação de contas, fonte pagadora, prestação de serviço).

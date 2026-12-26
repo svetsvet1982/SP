@@ -109,7 +109,7 @@
     두두: 아무도 안 쓴 건 안 먹혀서야, 비앙카. 원래 그래.
 
 032. ANA CLARA: "Lívia Castanho usa óculos de leitura desde os quarenta." Essa é nova.
-    아나 클라라: 「리비아 카스타뉴는 마흔부터 돋보기를 썼다.」 이건 새거네.
+    아나 클라라: 「리비아 카스타뉴는 마흔부터 돋보기를 쓴다.」 이건 새거네.
 
 033. DUDU: Kkkkk. Mano, isso é tão ruim que chega a ser bom.
     두두: ㅋㅋㅋㅋ 와, 너무 구려서 오히려 좋다.
@@ -123,7 +123,7 @@
 036. ANA CLARA: Minha tia compartilha. Minha tia compartilha tudo.
     아나 클라라: 우리 이모는 공유해. 우리 이모는 뭐든 공유해.
 
-037. JÉSSICA: Terminei a da juíza. Já volto.
+037. JÉSSICA: Terminei o da juíza. Já volto.
     제시카: 판사 거 끝냈어요. 금방 올게요.
 
 038. DUDU: Lá vai ela. Lavar a mão.
@@ -178,7 +178,7 @@
     제시카: 당신 글은 너무 점잖아요. 여기선 아무도 안 점잖아요.
 
 055. ANA CLARA: Você também não parece gostar muito daqui.
-    아나 클라라: 당신도 여기 별로 안 좋아하는 것 같은데.
+    아나 클라라: 너도 여기 별로 안 좋아하는 것 같은데.
 
 056. JÉSSICA: Eu gosto do salário. Tenho FIES. Faltam trinta e uma parcelas.
     제시카: 월급은 좋아해요. 학자금 대출이 있거든요. 31회 남았어요.
@@ -244,7 +244,7 @@
     아나 클라라: 그럼 왜 저는 안 잘라요?
 
 077. CAIO: Porque o cliente ligou hoje cedo. E a Lívia vai precisar de muita gente.
-    카이우: 오늘 아침에 고객이 전화했거든요. 리비아한텐 사람이 많이 필요할 거라.
+    카이우: 오늘 아침에 고객이 전화했거든요. 그리고 리비아 건엔 사람이 많이 필요할 거예요.
 
 078. CAIO: Ele disse que queria a Lívia sangrando até o dia da eleição.
     카이우: 고객 말이, 리비아를 선거 날까지 피 흘리게 하고 싶대요.
@@ -277,7 +277,7 @@
     제시카: 오늘 두 번째. 아니, 세 번째. 세고 있죠?
 
 088. ANA CLARA: Tô. Você conta parcela, eu conto lavagem.
-    아나 클라라: 응. 당신은 할부를 세고, 난 손 씻는 걸 세.
+    아나 클라라: 응. 넌 할부를 세고, 난 손 씻는 걸 세.
 
 089. JÉSSICA: Engraçadinha. É só sabonete. Não é confissão.
     제시카: 웃기셔. 그냥 비누예요. 고해성사 아니고.
@@ -288,7 +288,7 @@
 091. JÉSSICA: Porque não sai.
     제시카: 안 지워지니까요.
 
-092. ANA CLARA: O quê não sai?
+092. ANA CLARA: O que não sai?
     아나 클라라: 뭐가 안 지워지는데?
 
 093. JÉSSICA: Esquece. Tinta de caneta. Eu já te disse.
@@ -352,7 +352,7 @@
     엘레나: 좋은 질문이야, 지구. 잘 간직해. 그건 좋아요 수로 알아낼 수 있는 게 아니야.
 
 113. JÚLIA: Pai, posso mostrar? Eu e o Digo achamos o vídeo da juíza.
-    쥴리아: 아빠, 보여 줘도 돼? 나랑 지구 오빠가 판사 영상 찾았어.
+    쥴리아: 아빠, 보여 줘도 돼? 나랑 지구 삼촌이 판사 영상 찾았어.
 
 114. TIAGO: Júlia, você devia estar fazendo lição.
     치아구: 쥴리아, 너 숙제하고 있어야 하잖아.
@@ -463,13 +463,13 @@
     제시카: 판사 모델 찾았어요, 비앙카?
 
 150. ANA CLARA: Ainda não. Mas em "Imprensa" tem uma pasta. "Agência Lume".
-    아나 클라라: 아직요. 근데 「언론」 안에 폴더가 하나 있어. 「Agência Lume」.
+    아나 클라라: 아직. 근데 「언론」 안에 폴더가 하나 있어. 「Agência Lume」.
 
 ---
 
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: o alvo / os alvos do dia(표적 / 오늘의 표적) · o banco de frases(문장 은행) · viralizar / bombar(퍼지다) · o grupo de zap(단톡방) · o corte / tirar do contexto(편집 / 맥락을 빼다) · o placar / as visualizações / os views(점수표 / 조회수) · engajar / o engajamento negativo(참여를 끌다 / 부정적 참여) · a meta(목표) · a pasta / o acesso / só leitura(폴더 / 접근 권한 / 읽기 전용) · a checagem(팩트체크) · o horário nobre(황금 시간대)
-- 문법 1: 간접화법 보고 — "A coordenadora disse que eu tinha que deixar ela doente", "Disse que o público eram pessoas ansiosas", "Ele disse que queria a Lívia sangrando", "A Jéssica disse que ia às seis"(현재 → 미완료과거, vai → ia).
-- 문법 2: 대명사 위치 — 구어 문두 "Me leva pro Zé", "Me fala", "Te dei acesso" vs 부정문 "Eu não quis te incomodar", "Não me chama…"; 구어 목적격 "deixar ela doente"(격식이면 deixá-la).
+- 문법 1: 간접화법 보고 — "A coordenadora disse que eu tinha que deixar ela "doente e fraca"", "Disse que o público eram pessoas ansiosas", "Ele disse que queria a Lívia sangrando", "A Jéssica disse que ia às seis"(현재 → 미완료과거, vai → ia).
+- 문법 2: 대명사 위치 — 구어 문두 "Me leva pro Zé", "Me fala", "Te dei acesso" vs 부정문 "Eu não quis te incomodar"; 구어 목적격 "deixar ela "doente e fraca""(격식이면 deixá-la).
 - 문법 3: SNS 은어 — "kkk", "mano", "mó forte", "eita", "moleza", "slow burn", "views", "story"; 카이우의 완곡어("engajamento negativo sustentado")와 대비.

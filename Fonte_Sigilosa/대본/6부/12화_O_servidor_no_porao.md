@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 6부 12화 · 서사 기능: 증거 확보 · 노출 위험
-> - 배경: 바후에리 「Pulso Digital」 뒷길에 세운 웨슬리의 차(11화 그날 밤 10시 40분, 선거 아흐레 전 금요일) → Pulso 사무실 야간조(밤 11시 반~새벽 1시, 출입구에서 휴대폰 맡김) → 지하 서버실(새벽 2시 4분~2시 20분, 청소 시간에 양동이로 받쳐 둔 문) → 지하 복도(브루누 X와의 즉흥 연기) → 웨슬리의 차(아침 6시 10분) → 벨라비스타 사무소(이튿날 토요일 오후 2시~5시, USB 내용 확인·반론 요청 통화) → Pulso 사무실(저녁 6시~7시 5분, 사내 메신저 「Eco」 알림)
+> - 배경: 바후에리 「Pulso Digital」 뒷길에 세운 웨슬리의 차(11화 그날 밤 10시 40분, 선거 아흐레 전 금요일) → Pulso 사무실 야간조(밤 11시 반~새벽 1시, 출입구에서 휴대폰 맡김) → 지하 서버실(새벽 2시 4분~2시 20분, 청소 시간에 양동이로 받쳐 둔 문) → 지하 복도(브루누 X와의 즉흥 연기) → 웨슬리의 차(아침 6시 10분) → 벨라비스타 사무소(이튿날 토요일 오후 2시~5시 15분, USB 내용 확인·반론 요청 통화) → Pulso 사무실(저녁 6시~7시 5분, 사내 메신저 「Eco」 알림)
 > - 등장인물: ANA CLARA, WESLEY, TIAGO, BEATRIZ, JÉSSICA(전화), BRUNO, DIGO, ZÉ, CAIO(통화)
 > - 반영 현안: 선거 딥페이크 — 주지사 후보를 겨냥한 조작 영상 묶음과 '선거 사흘 전' 발사 일정표 · 언론인을 '외국 첩자'로 모는 낙인 캠페인 · 잠입 취재의 법적 한계(복사·촬영만, 동료의 사생활 제외, 공익과 직결된 증거만) · 출처의 독립성 검증(내부 증언 + 문서) · 반론권(direito de resposta) — 보도 전 상대방에게 답할 기회를 주되 취재원을 드러내지 않는 질문법
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
@@ -217,7 +217,7 @@
     아나 클라라: 30퍼센트. 이 서버 팬 소리가 내 심장 소리보다 커.
 
 068. WESLEY: Ana. Ele apagou o cigarro. Cedo. Tá voltando pra dentro.
-    웨슬리: 아나. 담배 껐어. 일찍. 안으로 들어가.
+    웨슬리: 아나. 담배 껐어. 일찍. 안으로 들어간다.
 
 069. ANA CLARA: Já? Foram só nove minutos. Quarenta e oito por cento.
     아나 클라라: 벌써? 9분밖에 안 됐는데. 48퍼센트.
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: o servidor / o rack(서버 / 랙) · o pen drive(USB) · a barrinha(진행 막대) · a pasta / a subpasta(폴더 / 하위 폴더) · a planilha / o cronograma(스프레드시트 / 일정표) · os brutos / o arquivo de projeto / a camada(원본 소스 / 프로젝트 파일 / 레이어) · os metadados(메타데이터) · a ficha(신상 카드) · a fachada(위장 가게) · a terceirização(외주) · o direito de resposta(반론권) · o vazamento(유출) · a caixa postal(음성사서함) · o jurídico(법무팀)
 - 문법 1: 간접화법의 시제 이동 — "O Caio falou que o turno ia até as cinco"(vai → ia), "Ele disse que eu escrevia como quem odeia jornalista"(escreve → escrevia), "A Jéssica disse que o grande ia sair três dias antes", "A advogada disse que a empresa não comentava contratos privados"(não comenta → não comentava), "Ela disse que só viu a lousa", "A Ana disse que tinha uma pasta minha".
-- 문법 2: 대명사 위치 — 브라질 구어의 문두 대명사 "Me olhou da porta", "Me mandou e-mail", 의문 "Quem te contou isso?" vs 격식이라면 "Contaram-lhe". 축약 tô/tá/pra/cê/peraí, 은어 mano, mó, "Que susto".
+- 문법 2: 대명사 위치 — 브라질 구어의 문두 대명사 "Me olhou da porta", 동사 앞 "Minha mãe me mandou e-mail", 의문 "Quem te contou isso?" vs 격식이라면 "Contaram-lhe". 축약 tô/tá/pra/cê/peraí, 은어 mano, "Que susto".
 - 문법 3: 레지스터 대비 — 브루누의 거친 명령형("Anda", "Senta", "Sobe", "Faz igual"), 베아트리스의 법률 조건문("Sem resposta, não sai", "só o que for prova de crime eleitoral" — 접속법 미래 for), 카이우의 매끄러운 기업 말투("Terceirização. É legal.", "A que devo?"), 사내 메시지의 수동태 낭독체 "serão apagados".

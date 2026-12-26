@@ -472,4 +472,4 @@
 - 핵심 어휘: a imagem de satélite(위성사진) · as coordenadas(좌표) · o pasto / o capim(목초지 / 풀) · o relatório de execução(집행 보고서) · a obra / concluída(공사 / 완료된) · a construtora(시공사) · o terreno(부지) · a prefeita / o mandato(여시장 / 임기) · a verba(예산) · o carimbo(직인) · a assinatura(서명) · gravar / autorizar(녹음하다 / 허락하다)
 - 문법 1: 접속법 현재 — "Talvez a coordenada esteja errada", "Espero que a senhora tenha um minuto", "É importante que a senhora entenda", "Talvez ela queira conversar", "Eu quero que ninguém saiba o meu nome", "Quem pergunta isso já espera que alguém mande".
 - 문법 2: 격식 호칭 — 공무원·연장자 앞의 "a senhora", "o senhor", "prefeita", "Dona Cida" vs 팀끼리 "cê", "tá", "quebrada".
-- 문법 3: 「se + 접속법 미래」 맛보기 — "se a estrada estiver boa", "Se ela ligar, não prometam nada".
+- 문법 3: 「se + 접속법 미래」 맛보기 — "se a estrada de terra estiver boa", "Se ela ligar, não prometam nada".

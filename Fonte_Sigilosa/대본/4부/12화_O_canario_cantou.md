@@ -93,8 +93,8 @@
 026. DIGO: Principalmente. Quem chega aqui pela primeira vez usa o de visita.
     지구: 특히 그거요. 처음 오는 사람은 손님용을 쓰니까요.
 
-027. DIGO: O Felipe ganhou a senha da redação depois de um mês. O celular nunca trocou.
-    지구: 펠리피는 한 달 뒤에 직원용 비번을 받았어요. 근데 휴대폰은 한 번도 안 바꿨어요.
+027. DIGO: O Felipe ganhou a senha da redação depois de um mês. Nunca trocou de rede.
+    지구: 펠리피는 한 달 뒤에 직원용 비번을 받았어요. 근데 네트워크를 한 번도 안 바꿨어요.
 
 028. BEATRIZ: Por que alguém prefere ficar na rede de visita?
     베아트리스: 왜 굳이 손님용 네트워크에 남아 있죠?
@@ -384,8 +384,8 @@
 123. FELIPE: Foi o melhor currículo que eu já fiz. E eu fiz pra te entregar.
     펠리피: 제가 만든 이력서 중에 제일 잘 만든 거였어요. 형을 넘기려고 만든 거였는데.
 
-124. FELIPE: Mas a Pauta é de verdade. A minha mãe é de verdade. O café com canela também.
-    펠리피: 그래도 파우타는 진짜예요. 우리 엄마도 진짜고요. 계피 커피도요.
+124. FELIPE: Mas a Pauta é de verdade. A minha mãe também. E o café com canela.
+    펠리피: 그래도 파우타는 진짜예요. 우리 엄마도요. 시나몬 커피도요.
 
 125. HELENA: Eu sei, Felipe. É isso que dói.
     엘레나: 알아, 펠리피. 그래서 아픈 거야.
@@ -427,7 +427,7 @@
     지구: 복사본 두 개, 문 하나. 우린 자물쇠를 한 번도 안 바꿨어요.
 
 138. WESLEY: Segunda de manhã eu troco. Eu mesmo. Hoje à noite eu durmo aqui.
-    웨슬리: 월요일 아침에 내가 바꿀게. 직접. 오늘 밤은 여기서 잘게요.
+    웨슬리: 월요일 아침에 제가 바꿀게요. 직접요. 오늘 밤은 여기서 잘게요.
 
 139. DIGO: E a Sentinela? Eles vão saber que o Felipe caiu?
     지구: 센티넬라는요? 펠리피가 걸린 걸 알게 될까요?
@@ -444,7 +444,7 @@
 143. HELENA: Fala.
     엘레나: 말해.
 
-144. FELIPE: Eu não era o único ouvido deles. Tinha coisa que eles sabiam e eu nunca contei.
+144. FELIPE: Eu não era o único ouvido deles. Eles sabiam coisas que eu nunca contei.
     펠리피: 저만 그 사람들 귀였던 게 아니에요. 제가 말한 적 없는 걸 그 사람들은 알고 있었어요.
 
 145. TIAGO: Que coisa?
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: o chaveiro(열쇠집) · a cópia da chave(복사 열쇠) · a fechadura(자물쇠) · o roteador(공유기) · o registro(기록, 로그) · a rede de visita(손님용 네트워크) · a metadata / os metadados(메타데이터) · o backup(백업) · o indício(정황 증거) · a confissão(자백) · o termo de confidencialidade(비밀유지 서약서) · o financiamento estudantil(학자금 대출) · os juros(이자) · a ameaça(협박)
 - 문법 1: 인칭부정사 — "Antes de vocês decidirem qualquer coisa", "Pra eu programar certinho", "Pra não te incomodar", "Sem o seu nome aparecer"(부정사의 의미상 주어를 명시).
-- 문법 2: 접속법 — 미래 "Se eu parar de rir… eu não sei o que vem depois", 현재 "Antes que a gente fale por você", 미완료 "Mesmo que não fosse eu".
+- 문법 2: 접속법 — 미래 "Se eu parar de rir... eu não sei o que vem depois", 현재 "Antes que a gente fale por você", 미완료 "Mesmo que não fosse eu".
 - 문법 3: 과거완료와 미완료로 쌓는 진술 — "Como quem já tinha combinado", "Eu só contei que vocês tinham ido falar com ele", "Ele me contava rindo", "No começo, eles só queriam a agenda".

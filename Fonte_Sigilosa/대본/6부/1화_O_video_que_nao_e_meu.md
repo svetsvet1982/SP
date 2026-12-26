@@ -9,14 +9,14 @@
 > - 반영 현안: 선거 가짜뉴스·딥페이크 — 기자를 겨냥한 합성 '뒷돈' 영상의 기계적 확산(매시간 두 배) · 플랫폼 신고의 자동 응답("커뮤니티 가이드라인에 따라 검토") · 후원자 이탈과 재단 지원 '보류' · 영상 공유 4시간 반 만에 같은 의원이 검찰에 고발 · 선거 약 3주 반 전
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(문서·녹취 낭독 예외 최대 2회, 25단어 이내).
-> - 이번 화의 복선: 쥴리아 "원본이랑 증거 하나 더 — 출처 둘"(→2·3화 쥴리아의 목록) · 로레나의 아빠 "네 아빠는 끝났다"(→2화 로레나) · 오늘은 집에 있고 내일 학교 간다(→2화) · 조회수는 아침 8시 정각에 두 배 증가를 멈춤 — 웨슬리 "교대가 끝난 것처럼"(→3화 야간 근무 패턴) · 후원자 412명 탈퇴(→10화) · 「Fundação Ipê Amarelo」 지원 '보류'(→14화 후원 복귀) · 도나 그라사 "믿는다가 아니라 기다리겠다"(→10화 제의 벽) · 감정인이 "선거철"이라며 거절(→14화 타이나) · 새 관리자 비밀번호는 지구와 치아구만 앎, 단체방 금지(→7부, 설명 금지) · 첫 게시자는 「Olho do Cerrado」가 아니라 삭제된 「verdade.nua.sp」 — 새벽 3시 24분 생성, 가입 절차 9초, 정확히 4분 뒤 3시 28분 게시 · 훅 "사람이 아니에요."
+> - 이번 화의 복선: 쥴리아 "원본이랑 증거 하나 더 — 출처 둘"(→2·3화 쥴리아의 목록) · 로레나의 아빠 "네 아빠는 끝났다"(→2화 로레나) · 오늘은 집에 있고 내일 학교 간다(→2화) · 조회수는 아침 8시 정각에 두 배 증가를 멈춤 — 웨슬리 "교대가 끝난 것처럼"(→3화 야간 근무 패턴) · 후원자 230명 해지(오전 10시 기준, →10화 누적 412명) · 「Fundação Ipê Amarelo」 지원 '보류'(→14화 후원 복귀) · 도나 그라사 "믿는다가 아니라 기다리겠다"(→10화 제의 벽) · 감정인이 "선거철"이라며 거절(→14화 타이나) · 새 관리자 비밀번호는 지구와 치아구만 앎, 단체방 금지(→7부, 설명 금지) · 첫 게시자는 「Olho do Cerrado」가 아니라 삭제된 「verdade.nua.sp」 — 새벽 3시 24분 생성, 가입 절차 9초, 정확히 4분 뒤 3시 28분 게시 · 훅 "사람이 아니에요."
 
 ---
 
 ## 대본
 
 001. TIAGO: Não, filha. Não é verdade. Eu nunca disse aquilo. Nunca.
-    치아구: 아니, 딸. 사실 아니야. 아빠는 그런 말 한 적 없어. 절대.
+    치아구: 아니야, 우리 딸. 사실 아니야. 아빠는 그런 말 한 적 없어. 절대.
 
 002. JÚLIA: Mas é a sua voz, pai. A sua cara. Até o terno feio.
     쥴리아: 근데 아빠 목소리잖아. 아빠 얼굴이고. 그 못생긴 양복까지.
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: viralizar(퍼지다·바이럴되다) · as visualizações(조회수) · dobrar(두 배가 되다) · o perfil / o hater / lacrador(계정 / 악플러 / '사이다' 치는 사람) · cancelar(손절하다·해지하다) · o apoiador mensal(월정액 후원자) · suspender o repasse(지원금 집행을 보류하다) · a denúncia / a remoção(신고 / 삭제) · as diretrizes de comunidade(커뮤니티 가이드라인) · o perito(감정인) · os metadados(메타데이터) · a conta descartável(일회용 계정) · o cadastro(가입 절차)
 - 문법 1: 간접화법의 시제 이동 — "Uma senhora escreveu que **tinha** orgulho… que agora **tinha** vergonha", "Disseram só que **iam** analisar", "Ela disse que **ia** esperar", 이중 간접화법 "A Lorena disse que o pai dela disse que você tá acabado".
-- 문법 2: 대명사 위치와 레지스터 — 구어 "Me manda o original", "Me diz o que vocês sabem", "quem fez ele" vs 문어 "quem **o** produziu"(125~126턴에서 직접 대비). "derrubar a gente"(구어) ↔ "derrubar-nos"(격식).
-- 문법 3: 구어 축약 tá·tô·pra·né·"Kkkk" vs 접속법 관용 "até que a situação **seja** esclarecida", "como se **desligassem** uma máquina", "qualquer coisa que eu **disser**".
+- 문법 2: 대명사 위치와 레지스터 — 구어 "Me manda o original", "Me diz o que vocês já sabem", "quem fez ele" vs 문어 "quem **o** produziu"(125~126턴에서 직접 대비). "derrubar a gente"(구어) ↔ "derrubar-nos"(격식).
+- 문법 3: 구어 축약 tá·tô·pra·né·"Kkkk" vs 접속법 관용 "até que a situação **seja** devidamente esclarecida", "como se **desligassem** uma máquina", "qualquer coisa que eu **disser**".

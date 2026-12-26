@@ -138,7 +138,7 @@
 041. DIGO: Tá. Três mil e quinhentos reais. Doze de setembro de 2024.
     지구: 있어요. 3,500헤알. 2024년 9월 12일.
 
-042. ANA CLARA: Três mil e quinhentos. Semana passada ela me deu bolo e reclamou do preço do remédio.
+042. ANA CLARA: Três mil e quinhentos. Semana passada ela me deu bolo e reclamou do remédio caro.
     아나 클라라: 3,500. 지난주에 저한테 케이크 주시면서 약값 비싸다고 하셨는데.
 
 043. TIAGO: Ela nunca teve três mil e quinhentos reais sobrando na conta.
@@ -232,7 +232,7 @@
     치아구: 어르신은 시의원 팬이세요?
 
 073. SEU OSVALDO: Fã? Eu nem sei direito o que ele faz. Mas é simpático, cumprimenta todo mundo.
-    세우 오스바우두: 팬은 무슨. 뭐 하는 사람인지도 잘 몰라. 그래도 친절해, 다들한테 인사하고.
+    세우 오스바우두: 팬은 무슨. 뭐 하는 사람인지도 잘 몰라. 그래도 친절해, 누구한테나 인사하고.
 
 074. TIAGO: O senhor já ajudou na campanha dele? Com dinheiro?
     치아구: 선거 때 도와주신 적 있어요? 돈으로요?
@@ -285,8 +285,8 @@
 090. WESLEY: Peguei ele no palco, com o telão do vereador atrás.
     웨슬리: 무대 위에 선 거 찍었어요. 뒤에 시의원 대형 화면까지 같이.
 
-091. TIAGO: Wesley, no papel, o dono da NutriMais não é o Toninho?
-    치아구: 웨슬리, 서류상으론 NutriMais 주인이 토니뉴 아니었어?
+091. TIAGO: Wesley, no papel, o dono da NutriMais não é o cunhado do Toninho?
+    치아구: 웨슬리, 서류상으론 NutriMais 주인이 토니뉴 처남 아니었어?
 
 092. WESLEY: No papel, é. Mas quem sobe no palco é esse Haroldo.
     웨슬리: 서류상으론 그렇죠. 근데 무대에 올라가는 건 이 아롤두네요.
@@ -469,6 +469,6 @@
 
 ## 제작 메모 (낭독하지 않음)
 - 핵심 어휘: doação/doar(후원/후원하다) · doador(후원자) · campanha(선거운동) · vereador(시의원) · eleição(선거) · limite(한도) · renda(소득) · pessoa física(개인) · cartório(등기소) · ata(회의록) · apoiador(지지자) · festa de aniversário(생일 파티)
-- 문법 1: 직설법 현재 vs 완료과거 — "Empresa não pode doar"(규칙) / "Ele doou cinco mil"(사실) / "Ninguém doou"(부정).
-- 문법 2: 비교·배수 표현 — "quase cinco vezes o limite", "mais da metade", "só mil reais".
+- 문법 1: 직설법 현재 vs 완료과거 — "empresa não pode doar"(규칙) / "Doou cinco mil reais"(사실) / "nunca deu um centavo"(부정).
+- 문법 2: 비교·배수 표현 — "Quase cinco vezes o limite", "Mais da metade", "Só mil reais".
 - 문법 3: 노인·정치인 앞의 존칭 o senhor/vereador와 팀 내부의 você·tá·pra 구어 대비.

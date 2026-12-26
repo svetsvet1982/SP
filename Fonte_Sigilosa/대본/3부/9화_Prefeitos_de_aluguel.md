@@ -9,7 +9,7 @@
 > - 반영 현안: 의원 예산 'Emendas Pix' — 지방 시장의 서명을 빌려 쓰는 구조, 거부한 도시의 예산 단절 · 2015년 기업 후원 금지 이후 공사 업체 직원·명의자의 쪼개기 '개인 후원'(1부 연금 피해 노인 명의 재등장) · 여성 후보 30% 할당과 선거기금 여성 몫을 악용한 허수아비 여성 후보
 > - 난이도: B1+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(문서·녹취 낭독 예외 최대 2회, 25단어 이내).
-> - 이번 화의 복선: 호텔 로비의 낯선 남자 — 모자, 무릎 위 신문, 바닥만 봄, 아침에 버스터미널 매표소 근처에서도 본 것 같다는 도나 시다(→10화) · 펠리피가 "무슨 호텔이에요?"라고 묻고 지구가 알려 줌, 엘레나 "호텔 이름은 우리 밖으로 안 나가게"(→4부 펠리피 적발 · 14화) · 도나 시다의 허수아비 후보 이력 — 2년 전 부시장 시절 주의원 후보, 11표, 선거기금 R$ 180 mil 중 R$ 170 mil이 고이아니아 인쇄소 '홍보물'(→12화 실명 증언 · 8부 14화) · 위조 서명엔 'C'의 고리가 없음(→12화 증거) · 후원자 명단 속 1부 연금 피해자 Irma da Conceição Pereira, Osvaldo Ribeiro — "같은 이름 목록이 손에서 손으로"(→6부 데이터 브로커) · 거부한 시장 세우 발지미루(Lagoa Rasa)의 무너진 다리 · 도나 시다는 타과칭가 사촌 집으로 피신(→10화)
+> - 이번 화의 복선: 호텔 로비의 낯선 남자 — 모자, 무릎 위 신문, 바닥만 봄, 아침에 버스터미널 매표소 근처에서도 본 것 같다는 도나 시다(→10화) · 펠리피가 "무슨 호텔이에요?"라고 묻고 지구가 알려 줌, 엘레나 "호텔 이름은 우리 밖으로 안 나가게"(→4부 펠리피 적발 · 14화) · 도나 시다의 허수아비 후보 이력 — 2년 전 부시장 시절 주의원 후보, 11표, 선거기금 R$ 180 mil 중 R$ 170 mil이 고이아니아 인쇄소 '홍보물'(→12화 실명 증언 · 8부 14화) · 위조 서명엔 'C'의 고리가 없음(→12화 증거) · 후원자 명단 속 1부 연금 피해자 Irma da Conceição Pereira, Osvaldo Ribeiro — "같은 이름 목록이 손에서 손으로"(→6부 데이터 브로커) · 거부한 시장 세우 바우도미루(Lagoa Rasa)의 무너진 다리 · 도나 시다는 타과칭가 사촌 집으로 피신(→10화)
 
 ---
 
@@ -58,7 +58,7 @@
     엘레나: 지구, 다음부턴 호텔 이름은 우리 밖으로 내보내지 마.
 
 015. DIGO: Era o Felipe, Helena. O estagiário que traz pão de queijo pra todo mundo.
-    지구: 펠리피였잖아요, 엘레나. 다들한테 빵지케이주 사 오는 인턴.
+    지구: 펠리피였잖아요, 엘레나. 모두한테 빵지케이주 사 오는 인턴.
 
 016. HELENA: Eu sei. É só um hábito velho de correspondente.
     엘레나: 알아. 그냥 특파원 시절 버릇이야.
@@ -72,11 +72,11 @@
 019. TIAGO: Dona Cida! Seja bem-vinda. A senhora fez boa viagem?
     치아구: 도나 시다! 어서 오세요. 오시는 길은 괜찮으셨어요?
 
-020. DONA CIDA: Quatro horas de ônibus e quarenta minutos de táxi. Lá, eu atravesso a cidade a pé.
+020. DONA CIDA: Quatro horas de ônibus e quarenta minutos de táxi. Lá, atravesso a cidade a pé.
     도나 시다: 버스로 네 시간, 택시로 40분. 우리 동네는 걸어서 시내를 다 다니는데.
 
 021. HELENA: Sente-se, Dona Cida. Café? Água? O ar daqui seca a garganta.
-    엘레나: 앉으세요, 도나 시다. 커피? 물? 여기 공기는 목이 말라요.
+    엘레나: 앉으세요, 도나 시다. 커피? 물? 여긴 공기가 건조해서 목이 말라요.
 
 022. DONA CIDA: Água, por favor. Meu nariz tá parecendo papel.
     도나 시다: 물 주세요. 코가 종이처럼 버석거려요.
@@ -112,7 +112,7 @@
     엘레나: 어디로 나갔는데요?
 
 033. DONA CIDA: Pra construtora. A Vereda Forte. Eu nem escolhi a empresa. Já veio escolhida de Brasília.
-    도나 시다: 건설사로요. 베헤다 포르치. 업체도 내가 고른 게 아니에요. 브라질리아에서 정해져서 왔어요.
+    도나 시다: 건설사로요. 베레다 포르치. 업체도 내가 고른 게 아니에요. 브라질리아에서 정해져서 왔어요.
 
 034. TIAGO: Do gabinete do Deputado Barreto?
     치아구: 바헤투 의원실에서요?
@@ -166,7 +166,7 @@
     치아구: 서명을 안 빌려주는 사람은요?
 
 051. DONA CIDA: Fica sem nada. O seu Valdomiro, de Lagoa Rasa, disse não. Depois, nenhum centavo.
-    도나 시다: 아무것도 못 받아요. 라고아 하자의 발지미루 시장이 거절했어요. 그 뒤론 한 푼도 안 왔죠.
+    도나 시다: 아무것도 못 받아요. 라고아 하자의 바우도미루 시장이 거절했어요. 그 뒤론 한 푼도 안 왔죠.
 
 052. HELENA: Nenhuma emenda?
     엘레나: 예산 배정이 하나도요?
@@ -196,7 +196,7 @@
     웨슬리: 보고 있어요. 늘.
 
 061. TIAGO: Dona Cida, e a construtora? A Vereda Forte construiu alguma coisa?
-    치아구: 도나 시다, 건설사는요? 베헤다 포르치가 뭘 짓긴 했어요?
+    치아구: 도나 시다, 건설사는요? 베레다 포르치가 뭘 짓긴 했어요?
 
 062. DONA CIDA: Uma placa. Uma placa bonita, com o desenho do hospital. E um portão.
     도나 시다: 간판 하나요. 병원 그림 들어간 예쁜 간판. 그리고 대문 하나.
@@ -208,7 +208,7 @@
     도나 시다: 그 소들은 벤투 영감네 거예요. 목초지도 그 사람 거고요. 그래도 소들은 배불리 먹죠.
 
 065. HELENA: E os funcionários da Vereda Forte? A senhora conhece algum?
-    엘레나: 베헤다 포르치 직원들은요? 아시는 사람 있어요?
+    엘레나: 베레다 포르치 직원들은요? 아시는 사람 있어요?
 
 066. DONA CIDA: Conheço todos. Cidade pequena. O motorista, o vigia, a moça do escritório.
     도나 시다: 다 알죠. 작은 동네니까. 운전기사, 경비, 사무실 아가씨.
@@ -220,7 +220,7 @@
     치아구: 자기 주머니에서요?
 
 069. DONA CIDA: O vigia ganha um salário mínimo. Disse que doou cinco mil reais. E riu.
-    도나 시다: 그 경비는 최저임금 받아요. 5천 헤알 후원했다더라고요. 그러고는 웃어요.
+    도나 시다: 그 경비는 최저임금 받아요. 5천 헤알 후원했다더라고요. 그러고는 웃더라고요.
 
 070. DIGO: Isso eu consigo ver. As doações são públicas. Tá tudo no site do Tribunal Eleitoral.
     지구: 그건 제가 볼 수 있어요. 후원 내역은 공개거든요. 선거법원 사이트에 다 있어요.
@@ -229,7 +229,7 @@
     엘레나: 그럼 봐. 지금.
 
 072. DIGO: Doadores da campanha do Barreto, última eleição. Filtro por São Miguel da Vereda.
-    지구: 바헤투 지난 선거 후원자. 상미게우 다 베헤다로 걸러 볼게요.
+    지구: 바헤투 지난 선거 후원자. 상 미게우 다 베레다로 걸러 볼게요.
 
 073. DIGO: Quarenta e três doadores. Todos entre três e cinco mil reais.
     지구: 후원자 마흔세 명. 전부 3천에서 5천 헤알 사이.
@@ -238,7 +238,7 @@
     치아구: 건설사 직원들이에요?
 
 075. DIGO: Vou cruzar com o cadastro de empregados da Vereda Forte. É público também.
-    지구: 베헤다 포르치 직원 명부랑 대조해 볼게요. 그것도 공개 자료예요.
+    지구: 베레다 포르치 직원 명부랑 대조해 볼게요. 그것도 공개 자료예요.
 
 076. DIGO: Trinta e um batem. Motorista, vigia, auxiliar de escritório.
     지구: 서른한 명 일치해요. 운전기사, 경비, 사무 보조.
@@ -288,7 +288,7 @@
 091. TIAGO: São, Dona Cida. Aposentados de São Paulo. Nunca ouviram falar da sua cidade.
     치아구: 그럼요, 도나 시다. 상파울루 연금 수급자들이에요. 시장님 도시 이름도 못 들어 봤을걸요.
 
-092. HELENA: Não é coisa de um vereador só. É a mesma lista, passando de mão em mão.
+092. HELENA: Não é coisa de um vereador só. É a mesma lista, de mão em mão.
     엘레나: 시의원 한 명이 한 짓이 아니야. 같은 목록이 손에서 손으로 넘어가는 거지.
 
 093. DIGO: Uma planilha que todo mundo copia. Os números não mentem. As pessoas, sim.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: o prefeito / a prefeita(시장) · a assinatura(서명) · assinar(서명하다) · o termo de recebimento(인수 확인서) · alugar / de aluguel(빌려주다·임대하다 / 빌려 온) · a construtora(건설사) · o doador / a doação(후원자 / 후원) · o fundo eleitoral(선거기금) · a cota(할당) · a candidata(여성 후보) · a urna(투표함·전자투표기) · o santinho(후보 홍보 쪽지)
-- 문법 1: 접속법 현재 — "Vocês querem que eu reserve um quarto?", "A gente precisa que a senhora conte isso", "É importante que a Sandra não perceba nada", "Ninguém quer que a senhora decida hoje", "Espero que a senhora pense com calma. E que converse com a sua filha.", "Talvez seja a mais importante" · 조건절 "Se acontecer alguma coisa com ela..."(접속법 미래 맛보기)
+- 문법 1: 접속법 현재 — "Vocês querem que eu reserve um quarto pra prefeita?", "A gente precisa que a senhora conte isso", "É importante que a Sandra não perceba nada", "Ninguém quer que a senhora decida hoje", "Espero que a senhora pense com calma. E que converse com a sua filha.", "Talvez seja a mais importante" · 조건절 "Se acontecer alguma coisa com ela..."(접속법 미래 맛보기)
 - 문법 2: 격식 호칭 — 팀이 시장에게 a senhora / "Seja bem-vinda", "Sente-se" vs 도나 시다의 소박한 "Seu Tiago", 변호사에게 "Doutora" · 지구↔펠리피의 구어 "Fala", "Tô no viva-voz"
-- 문법 3: 완료과거 vs 미완료과거 — "O seu Valdomiro disse não. A ponte caiu." vs "Eu era vice-prefeita", "Ele 'doava' pro Rezende sem saber"
+- 문법 3: 완료과거 vs 미완료과거 — "O seu Valdomiro, de Lagoa Rasa, disse não", "A ponte de lá caiu na chuva" vs "Eu era vice-prefeita", '"Doava" pro Rezende sem saber'

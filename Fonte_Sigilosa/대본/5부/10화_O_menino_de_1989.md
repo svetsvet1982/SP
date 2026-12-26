@@ -124,7 +124,7 @@
     치아구: 손님 누구나라. 새벽 세 시에도? 지구, 시각.
 
 037. DIGO: Vários foram enviados de madrugada. Loja fechada. Mas a rede continua ligada.
-    지구: 여러 통이 새벽에 발송됐어요. 매장은 닫혀 있을 때요. 그래도 망은 계속 켜져 있죠.
+    지구: 여러 통이 새벽에 발송됐어요. 매장 문 닫은 시간이죠. 그래도 망은 계속 켜져 있어요.
 
 038. ANA CLARA: Ou alguém tava lá dentro de madrugada. Com a chave.
     아나 클라라: 아니면 새벽에 누가 안에 있었던 거죠. 열쇠를 갖고.
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: o histórico de acesso / o endereço IP(접속 기록 / IP 주소) · a rede aberta(열린 망) · a Junta Comercial(상업등기소) · a naturalidade(출생지) · a certidão de nascimento / de óbito(출생증명서 / 사망증명서) · o cartório de registro civil(민사등기소) · a segunda via(재발급본) · a procuração / o despachante(위임장 / 대행업자) · o homônimo(동명이인) · a identidade falsa(위조 신분) · a declaração de conflito de interesses(이해충돌 신고서) · os honorários de consultoria(자문료) · o agente de constituição(설립 대리인)
 - 문법 1: 수동태(ser + 과거분사) — "De onde foram enviados?", "Vários foram enviados de madrugada", "a professora foi acusada", "O óbito foi registrado em Goiânia", "Segunda via emitida em março de 2006", "Isso devia ter sido corrigido", "A espiã foi fabricada por um espião".
-- 문법 2: 조건법·완곡어법 — "Esse IP seria de onde?", "Seria útil mandar…", "Eu também pediria", "Seria possível a senhora consultar…?", "A senhora poderia olhar / mandar…?", "Digamos que…", "Com todo o respeito…".
+- 문법 2: 조건법·완곡어법 — "E esse IP seria de onde, exatamente?", "Seria útil mandar…", "Eu também pediria", "Seria possível a senhora consultar…?", "A senhora poderia olhar / mandar…?", "Digamos que…", "Com todo o respeito…".
 - 말투 대비: 소피의 리스본식 표현(estou a ver, equipa, Está tudo bem) vs 팀의 브라질 구어(tá, pra, Me dá, Deixa comigo) · 달바의 고이아스 시골 구어("moço", "Vai com Deus", "anjinho").

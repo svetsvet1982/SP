@@ -48,8 +48,8 @@
 011. MARCOS: Tiago, o que tá acontecendo? Você me ligou de um telefone público.
     마르쿠스: 치아구, 무슨 일이야? 공중전화로 전화했잖아.
 
-012. TIAGO: Ainda tem pelo de cachorro nesse banco. O carro do seu cunhado, né?
-    치아구: 이 시트엔 아직 개털이 있네요. 매형 차 맞죠?
+012. TIAGO: Ainda tem pelo de cachorro nesse banco. Voltou pro carro do cunhado, é?
+    치아구: 이 시트엔 아직 개털이 있네요. 다시 처남 차예요?
 
 013. MARCOS: O mesmo. Lembra? No primeiro dia, vocês todos espirrando.
     마르쿠스: 그 차야. 기억나? 첫날, 너희 다 재채기하고.
@@ -100,7 +100,7 @@
     마르쿠스: 별일 아니었으니까. 앉아서, 커피 한 잔 시키고, 갔어.
 
 029. TIAGO: Uma dúzia de pão de queijo. Pra dois. Vinte e cinco minutos de conversa.
-    치아구: 팡 지 케이주 한 다스. 두 사람 몫. 대화는 25분.
+    치아구: 빵지케이주 한 다스. 두 사람 몫. 대화는 25분.
 
 030. MARCOS: Vocês me seguiram? O Wesley ficou me fotografando?
     마르쿠스: 너희 날 미행했어? 웨슬리가 날 찍고 다녔어?
@@ -151,7 +151,7 @@
     마르쿠스: 라구 술? 그 파티? 그거 1년 전이야, 치아구.
 
 046. TIAGO: "Fonte antiga. Gente que não gosta de foto." O Digo confirmou. Era o Quintela.
-    치아구: "옛날 취재원. 사진 싫어하는 사람들." 지구가 확인했어요. 킨텔라였어요.
+    치아구: "오래된 취재원. 사진 싫어하는 사람들." 지구가 확인했어요. 킨텔라였어요.
 
 047. MARCOS: Você tá montando um quebra-cabeça com peça de outro jogo.
     마르쿠스: 너 다른 퍼즐 조각으로 그림을 맞추고 있어.
@@ -186,7 +186,7 @@
 057. MARCOS: Se você quisesse a verdade, teria me perguntado no primeiro dia.
     마르쿠스: 진실을 원했으면, 첫날 나한테 물어봤겠지.
 
-058. TIAGO: Se eu perguntasse no primeiro dia, você teria me contado?
+058. TIAGO: Se eu tivesse perguntado no primeiro dia, você teria me contado?
     치아구: 첫날 물어봤으면, 말해 줬을 거예요?
 
 059. MARCOS: ...Qual é a terceira coisa?
@@ -295,7 +295,7 @@
     치아구: 빵집에서 그 얘기를 당신이 먼저 꺼냈죠. 묻지도 않았는데.
 
 094. MARCOS: Quem tem culpa fala primeiro. Ouvi isso de deputado por vinte e cinco anos.
-    마르쿠스: 죄 있는 사람이 먼저 말하는 법이지. 의원들한테서 25년을 봐 온 건데.
+    마르쿠스: 죄 있는 사람이 먼저 말하는 법이지. 의원들한테서 25년 동안 들어 온 말이야.
 
 095. TIAGO: E em julho? O piloto da Céu Azul?
     치아구: 그럼 7월엔요? Céu Azul 조종사?

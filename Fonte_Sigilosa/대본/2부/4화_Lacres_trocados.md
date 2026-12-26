@@ -18,8 +18,8 @@
 001. FELIPE: Bom dia! Café passado. Com canela pra Helena, cappuccino pra Ana.
     펠리피: 좋은 아침이에요! 커피 내렸어요. 엘레나 씨는 시나몬, 아나 씨는 카푸치노.
 
-002. HELENA: Felipe, você decorou o café de todo mundo em duas semanas?
-    엘레나: 펠리피, 2주 만에 모두 커피 취향을 다 외운 거야?
+002. HELENA: Felipe, você decorou o café de todo mundo em uma semana?
+    엘레나: 펠리피, 일주일 만에 모두 커피 취향을 다 외운 거야?
 
 003. FELIPE: E o Digo, com leite de aveia. Hoje com uma colher de açúcar.
     펠리피: 지구 씨는 귀리 우유. 오늘은 설탕 한 스푼 넣었어요.
@@ -106,7 +106,7 @@
     지구: 터미널 조회에도 봉인 번호가 있어요. 반입할 때요.
 
 031. HELENA: Então o mesmo contêiner tem o número anotado duas vezes.
-    엘레나: 그러니까 같은 컨테이너 번호가 두 번 적혀 있는 거네.
+    엘레나: 그러니까 컨테이너 하나에 봉인 번호가 두 번 적혀 있는 거네.
 
 032. DIGO: Isso. Quando entra no terminal e quando o navio sai.
     지구: 맞아요. 터미널에 들어올 때, 그리고 배가 떠날 때.
@@ -145,7 +145,7 @@
     지구: 그래서 설탕을 넣었구나. 맛 숨기려고.
 
 044. TIAGO: Foco, gente. Digo, quanto tempo pra cruzar tudo?
-    치아구: 집중해요, 여러분. 지구, 전부 대조하는 데 얼마나 걸려요?
+    치아구: 집중해요, 여러분. 지구, 전부 대조하는 데 얼마나 걸려?
 
 045. DIGO: O robô puxa um contêiner a cada três segundos. Faz a conta.
     지구: 로봇이 3초에 컨테이너 하나씩 가져와요. 계산해 봐요.
@@ -286,10 +286,10 @@
     웨슬리: 그 열네 개는 어디로 갔어요?
 
 091. DIGO: Doze pra Antuérpia, dois pra Roterdã. Todos de açúcar. Todos da FerrazLog.
-    지구: 열둘은 앤트워프, 둘은 로테르담. 전부 설탕. 전부 페하스로그.
+    지구: 열둘은 앤트워프, 둘은 로테르담. 전부 설탕. 전부 FerrazLog.
 
 092. BEATRIZ: Calma. A FerrazLog leva metade do açúcar do porto. Isso sozinho não prova nada.
-    베아트리스: 진정해요. 페하스로그는 항구 설탕의 절반을 실어요. 그것만으론 증명이 안 돼요.
+    베아트리스: 진정해요. FerrazLog는 항구 설탕의 절반을 실어요. 그것만으론 증명이 안 돼요.
 
 093. DIGO: Concordo. Por isso eu olhei outra coluna. A do despachante.
     지구: 동의해요. 그래서 다른 열을 봤어요. 통관사 열.
@@ -364,7 +364,7 @@
     치아구: 지금 거긴 누가 맡고 있어요?
 
 117. ARLINDO: A Dora. Era menina, servia café. Hoje carimba mais que cartório.
-    아를린두: 도라. 커피 나르던 꼬마였는데, 지금은 등기소보다 도장을 더 찍어.
+    아를린두: 도라. 커피 나르던 꼬마였는데, 지금은 공증 사무소보다 도장을 더 찍어.
 
 118. TIAGO: Seu Arlindo, a gente tem catorze números. Posso levar pro senhor?
     치아구: 세우 아를린두, 우리한테 번호가 열네 개 있어요. 가져가도 될까요?
@@ -469,6 +469,6 @@
 
 ## 제작 메모 (낭독하지 않음)
 - 핵심 어휘: lacre — 봉인 / contêiner — 컨테이너 / conhecimento de embarque — 선하증권 / guia de exportação — 수출 신고서 / despachante — 통관사 / terminal — 터미널 / navio — 배 / carga — 화물 / porão — 화물칸 / frete — 운임 / estivador — 하역 노동자 / aprendiz — 견습생 / vaga — 채용 자리
-- 문법 포인트 1: 완료과거 vs 미완료과거 — "Sábado eu fui a Santos"(한 번의 사건) vs "Ele trabalhava no porto quando você ainda usava fralda", "Eu descarregava navio quando era moço"(과거의 배경·습관).
-- 문법 포인트 2: 미완료과거의 반복·습관 — "Ele fotografava os papéis", "eu cobria o porto quando era foca". 'quando + 미완료과거'로 시절을 말한다.
+- 문법 포인트 1: 완료과거 vs 미완료과거 — "Sábado eu e a Helena fomos a Santos"(한 번의 사건) vs "Ele trabalhava no porto quando o Tiago ainda usava fralda", "Eu descarregava navio quando era moço"(과거의 배경·습관).
+- 문법 포인트 2: 미완료과거의 반복·습관 — "Quando eu trabalhava, era um escritório pequeno", "eu cobria o porto quando era foca". 'quando + 미완료과거'로 시절을 말한다.
 - 문법 포인트 3: 구어 강조 "Aí é que tá"(바로 그거야), "Quem precisa é você" — quem … é 분열문.

@@ -106,7 +106,7 @@
     지구: 1등급 쌀, 5킬로 한 포대. 영수증엔 90헤알.
 
 031. WESLEY: Noventa reais num pacote de arroz? Nem arroz de sushi, mano.
-    웨슬리: 쌀 한 포대에 90헤알? 초밥 쌀도 그렇겐 안 해, 형.
+    웨슬리: 쌀 한 포대에 90헤알? 초밥 쌀도 그렇겐 안 해, 친구.
 
 032. DIGO: Eu pesquisei em seis supermercados. A média é seis reais o quilo.
     지구: 슈퍼마켓 여섯 곳을 조사했어요. 평균 1킬로에 6헤알이에요.
@@ -145,7 +145,7 @@
     웨슬리: 그럼 그 값은 누가 치르는데요?
 
 044. TIAGO: Ei, essa frase é minha.
-    치아구: 야, 그건 내 대사예요.
+    치아구: 어이, 그건 내 대사예요.
 
 045. WESLEY: Agora é da agência, chefe.
     웨슬리: 이제 에이전시 거예요, 대장.
@@ -175,7 +175,7 @@
     아나 클라라: 그리고 세 곳이 세 배를 받는다. 어딘지 맞혀 봐.
 
 054. DIGO: NutriMais, Sabor Escolar e Prato Cheio. As três do envelope.
-    지구: 누트리마이스, 사보르 에스콜라르, 프라투 셰이우. 봉투 속 그 세 곳.
+    지구: NutriMais, 사보르 에스콜라르, 프라투 셰이우. 봉투 속 그 세 곳.
 
 055. TIAGO: Os números não mentem, né, Digo?
     치아구: 숫자는 거짓말 안 한다, 그거죠, 지구?
@@ -214,7 +214,7 @@
     지구: 아니면 내부 문서 사본이거나요. 그리고 FZ 코드는 전부에 찍혀 있어요.
 
 067. ANA CLARA: Em todas? E o que é "FZ"?
-    아나 클라라: 전부에? 근데 "FZ"가 뭔데?
+    아나 클라라: 전부에요? 근데 "FZ"가 뭔데요?
 
 068. DIGO: Não sei ainda. Procurei a noite toda. Nada.
     지구: 아직 몰라요. 밤새 찾았는데. 아무것도 없어요.
@@ -304,7 +304,7 @@
     지구: 지금 그거 보여 드리려던 참이에요. 세 곳 설립일 보세요.
 
 097. DIGO: NutriMais: dez de janeiro de dois mil e vinte e dois.
-    지구: 누트리마이스, 2022년 1월 10일.
+    지구: NutriMais, 2022년 1월 10일.
 
 098. DIGO: Sabor Escolar: dez de janeiro de dois mil e vinte e dois.
     지구: 사보르 에스콜라르, 2022년 1월 10일.
@@ -316,7 +316,7 @@
     지구: 2022년 1월 10일. 같은 날, 같은 등기소.
 
 101. WESLEY: Três empresas abertas no mesmo dia. Gêmeas, mano.
-    웨슬리: 같은 날 세운 회사 세 개. 쌍둥이네, 형.
+    웨슬리: 같은 날 세운 회사 세 개. 쌍둥이네, 친구.
 
 102. ANA CLARA: Trigêmeas.
     아나 클라라: 세쌍둥이지.
@@ -343,7 +343,7 @@
     치아구: 그래서 어떻게 됐어요?
 
 110. DIGO: NutriMais: caixa postal. Sabor Escolar: número não existe. Prato Cheio: uma pizzaria.
-    지구: 누트리마이스는 음성사서함. 사보르 에스콜라르는 없는 번호. 프라투 셰이우는 피자집.
+    지구: NutriMais는 음성사서함. 사보르 에스콜라르는 없는 번호. 프라투 셰이우는 피자집.
 
 111. WESLEY: Uma pizzaria? Pediu uma de calabresa, pelo menos?
     웨슬리: 피자집? 칼라브레자 피자라도 시켰어요?
@@ -357,7 +357,7 @@
 114. TIAGO: Então o que você quer, Helena? Me diz o que falta.
     치아구: 그럼 뭘 원하세요, 엘레나? 뭐가 빠졌는지 말해 주세요.
 
-115. HELENA: Quero ver essas empresas com os olhos. Na rua. Onde elas ficam?
+115. HELENA: Quero ver essas empresas com os próprios olhos. Na rua. Onde elas ficam?
     엘레나: 그 회사들을 눈으로 보고 싶어. 현장에서. 어디 있는데?
 
 116. ANA CLARA: Isso! Rua! Deixa comigo, eu vou agora.
@@ -388,7 +388,7 @@
     아나 클라라: 카팡에? 목록에 자르징 에스페란사 있어요? 그 시립초등학교?
 
 125. DIGO: Deixa eu ver... Tem. EMEF Jardim Esperança. Fornecedor: NutriMais.
-    지구: 어디 보자… 있어요. 자르징 에스페란사 시립초등학교. 납품업체, 누트리마이스.
+    지구: 어디 보자… 있어요. 자르징 에스페란사 시립초등학교. 납품업체, NutriMais.
 
 126. ANA CLARA: Eu estudei lá. Da primeira à oitava série.
     아나 클라라: 저 거기 다녔어요. 1학년부터 8학년까지.
@@ -406,7 +406,7 @@
     치아구: 지구, 주소요. 세 업체는 어디 있어요?
 
 131. DIGO: Tá na ficha da Receita Federal. Começo pela NutriMais.
-    지구: 연방국세청 등록 정보에 있어요. 누트리마이스부터 볼게요.
+    지구: 연방국세청 등록 정보에 있어요. NutriMais부터 볼게요.
 
 132. DIGO: Rua das Pitangueiras, quatrocentos e doze. Itaquera. Zona leste.
     지구: 피탕게이라스 거리 412번지. 이타케라. 동부 지역.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: nota fiscal—영수증 · chave de acesso—(전자영수증) 접근 키 · Portal da Transparência—투명성 포털 · preço de mercado—시장 가격 · o triplo / o dobro—세 배 / 두 배 · fornecedor—납품업체 · sócio—지분 소유자 · empresa de fachada—유령회사 · cartório—등기소 · endereço—주소 · apuração—취재·검증 · sigilo da fonte—취재원 비밀
-- 문법 1: 숫자와 비교 — "o triplo", "duas vezes e meia", "três vezes mais", "acima do mercado", 큰 수 읽기(um milhão e duzentos mil).
+- 문법 1: 숫자와 비교 — "o triplo", "duas vezes e meia", "Três vezes mais", "acima do mercado", 큰 수 읽기(um milhão e duzentos mil).
 - 문법 2: 완료과거 1·3인칭 — "Eu comparei / pesquisei / consultei / liguei", "a prefeitura pagou", "eles venderam".
 - 문법 3: 대명사 위치(브라질식 동사 앞) — "Me diz o que falta", "Não me diz que…".

@@ -64,19 +64,19 @@
     펠리피: 웨슬리 형, 가져가시라고 커피 탔어요. 블랙, 설탕 없이, 진하게.
 
 017. WESLEY: Valeu, moleque. Você lembra do café de todo mundo, né?
-    웨슬리: 고맙다, 꼬맹이. 넌 모두 커피 취향을 다 기억하더라.
+    웨슬리: 고맙다, 꼬맹이. 넌 모두의 커피 취향을 다 기억하더라.
 
 018. FELIPE: É meu jeito. E você vai por qual lado? Que horas, exatamente?
-    펠리피: 제 버릇이에요. 근데 어느 쪽으로 가요? 정확히 몇 시에요?
+    펠리피: 제 버릇이에요. 근데 어느 쪽으로 가요? 정확히 몇 시예요?
 
 019. WESLEY: Cerca do mangue, meia-noite e meia. Por quê?
     웨슬리: 맹그로브 쪽 철조망, 12시 반. 왜?
 
-020. FELIPE: Só pra saber, se precisar te buscar. Boa sorte, Wes.
-    펠리피: 혹시 데리러 가야 할까 봐서요. 행운을 빌어요, 웨스.
+020. FELIPE: Só pra saber, se precisar te buscar. Boa sorte, Wesley.
+    펠리피: 혹시 데리러 가야 할까 봐서요. 행운을 빌어요, 웨슬리.
 
-021. WESLEY: "Wes", não. Só o Tico me chama assim. Ana, tá me ouvindo?
-    웨슬리: "웨스"는 하지 마. 그렇게 부르는 건 치쿠뿐이야. 아나, 들려?
+021. WESLEY: Valeu, Felipe. Guarda o café quente pra volta. Ana, tá me ouvindo?
+    웨슬리: 고마워, 펠리피. 돌아올 때 마실 커피 따뜻하게 둬. 아나, 들려?
 
 022. ANA CLARA: Tô. Meia-noite e quarenta. Onde você tá, mano?
     아나 클라라: 들려. 12시 40분이야. 어디야, 너?

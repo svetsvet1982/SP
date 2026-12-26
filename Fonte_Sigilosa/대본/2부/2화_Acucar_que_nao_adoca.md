@@ -52,7 +52,7 @@
     웨슬리: 저 녀석 계단 내려가는 게 나 오토바이 타는 것보다 빠르네.
 
 013. ANA CLARA: Pronto, cheguei. Café do Zé na mão. Qual é a bomba, Digo?
-    아나 클라라: 됐다, 왔어. 제 아저씨 커피 들고. 무슨 폭탄이야, 지구?
+    아나 클라라: 됐다, 왔어요. 제 아저씨 커피 들고. 무슨 폭탄이에요, 지구?
 
 014. DIGO: Açúcar.
     지구: 설탕.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: a apreensão(압수) · o açúcar cristal(백설탕) · a usina(제당 공장) · o exportador / o importador(수출업자 / 수입업자) · a transportadora / a empresa de logística(운송사 / 물류 회사) · o terminal(터미널) · o conhecimento de embarque(선하증권) · o navio(배) · o porão(화물칸) · o frete(운임) · o despachante aduaneiro(관세 통관사) · o cartório / reconhecer firma(공증 사무소 / 서명 인증)
-- 문법 1: 완료과거 vs 미완료과거 — "A polícia chegou, o escritório estava vazio"(사건 + 배경), "Eu ia pro cais todo dia"(과거 습관) vs "Eu cobri o porto em noventa e um".
+- 문법 1: 완료과거 vs 미완료과거 — "Quando a polícia chegou, o escritório estava vazio"(사건 + 배경), "Eu ia pro cais todo dia"(과거 습관) vs "Antes da Europa, eu cobri o porto".
 - 문법 2: 「ir + 부정사」와 미완료과거의 'ia' — "Como se alguém fosse tirar rápido"(관용), "Você ia dormir"(~했을 거야).
 - 문법 3: 수량·비교 — "Das dezessete, onze saíram de Santos", "Duzentos quilos vezes trinta mil".

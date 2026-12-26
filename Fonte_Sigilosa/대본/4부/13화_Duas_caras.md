@@ -102,7 +102,7 @@
 029. DIGO: Ninguém aparece no banco. E o coronel descobre que o Felipe caiu.
     지구: 벤치엔 아무도 안 나오죠. 그리고 대령은 펠리피가 들켰다는 걸 알게 되고요.
 
-030. WESLEY: E o cara do banco some. Igual a todos eles somem.
+030. WESLEY: E o cara do banco some. Igual todos eles somem.
     웨슬리: 벤치에 올 놈은 사라지고. 그놈들이 다 그렇듯이.
 
 031. BEATRIZ: E se vocês mandarem ele, e alguma coisa acontecer com ele? A culpa é nossa.
@@ -111,8 +111,8 @@
 032. BEATRIZ: Jornalista não é polícia. Não faz operação, não usa agente infiltrado.
     베아트리스: 기자는 경찰이 아니에요. 작전도 안 하고, 첩자도 안 써요.
 
-033. TIAGO: O Digo passou três semanas infiltrado na Aurora, Beatriz.
-    치아구: 지구는 3주 동안 오로라에 잠입해 있었어요, 베아트리스.
+033. TIAGO: O Digo passou um mês infiltrado na Aurora, Beatriz.
+    치아구: 지구는 한 달 동안 오로라에 잠입해 있었어요, 베아트리스.
 
 034. BEATRIZ: Com as três regras. Com saída. E porque ele quis.
     베아트리스: 세 가지 규칙을 지키면서요. 출구도 있었고요. 그리고 본인이 원해서였죠.
@@ -123,8 +123,8 @@
 036. ANA CLARA: Querer? Ele quis muita coisa. Quis o dinheiro do coronel, por exemplo.
     아나 클라라: 원해야 한다고요? 쟨 원한 게 많았죠. 예를 들면 대령 돈.
 
-037. DIGO: Não foi só dinheiro. O empréstimo estudantil dele tá em quarenta mil.
-    지구: 돈만은 아니었어요. 쟤 학자금 대출이 4만 헤알이에요.
+037. DIGO: Não foi só dinheiro. O empréstimo estudantil dele tá em oitenta e sete mil.
+    지구: 돈만은 아니었어요. 쟤 학자금 대출이 8만 7천 헤알이에요.
 
 038. ANA CLARA: Você tá defendendo ele, Digo? Ele quase te entregou na sexta!
     아나 클라라: 지금 쟤 편드는 거예요, 지구? 금요일에 쟤 때문에 들킬 뻔했잖아요!
@@ -409,7 +409,7 @@
     웨슬리: 이게 벤치에 남아 있었어요. 열쇠 두 개. 우리 사무실 복사 열쇠요.
 
 132. HELENA: "Duas cópias, moço?" Ele devolveu as duas.
-    엘레나: 「두 개 복사해요, 젊은이?」 두 개 다 돌려줬네.
+    엘레나: 「두 개 복사해, 젊은이?」 두 개 다 돌려줬네.
 
 133. BEATRIZ: Liguei pra delegacia e pra mãe dele. Ela também não sabe de nada.
     베아트리스: 경찰서랑 쟤 어머니한테 전화했어요. 어머니도 아무것도 모르세요.
@@ -418,7 +418,7 @@
     아나 클라라: 도망쳤거나. 누가 데려갔거나. 근데 난 어느 쪽이 나은지도 모르겠어.
 
 135. WESLEY: Ele disse não, Ana. Na cara do coronel. Isso eu ouvi.
-    웨슬리: 걔 아니라고 했어, 아나. 대령 면전에서. 그건 내가 들었어.
+    웨슬리: 걔가 「아니요」라고 했어, 아나. 대령 면전에서. 그건 내가 들었어.
 
 136. ANA CLARA: Eu também ouvi, mano. Por isso tá doendo mais.
     아나 클라라: 나도 들었어. 그래서 더 아픈 거야.
@@ -447,8 +447,8 @@
 144. TIAGO: O notebook que o Wesley tirou de lá na sexta?
     치아구: 금요일에 웨슬리가 거기서 빼 온 그 노트북?
 
-145. DIGO: Esse. Era o único arquivo com senha. Levei seis dias pra quebrar.
-    지구: 그거요. 비밀번호 걸린 파일은 그거 하나였어요. 뚫는 데 엿새 걸렸어요.
+145. DIGO: Esse. Era o único arquivo com senha. Levei dois dias pra quebrar.
+    지구: 그거요. 비밀번호 걸린 파일은 그거 하나였어요. 뚫는 데 이틀 걸렸어요.
 
 146. HELENA: E qual era a senha?
     엘레나: 비밀번호가 뭐였는데?

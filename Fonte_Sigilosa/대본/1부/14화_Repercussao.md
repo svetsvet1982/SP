@@ -352,7 +352,7 @@
     카우아: 누나, 신문에 나온 그 누나죠? 엄마가 폰으로 보여 줬어요.
 
 113. ANA CLARA: Sou. Eu estudei aqui, sabia? Nessa mesma mesa.
-    아나 클라라: 맞아. 누나도 여기 다녔다, 알아? 바로 이 식탁에서 먹었어.
+    아나 클라라: 맞아. 누나도 여기 다녔어, 알아? 바로 이 식탁에서 먹었어.
 
 114. KAUÃ: E tinha bolacha no seu tempo?
     카우아: 누나 때도 비스킷 줬어요?

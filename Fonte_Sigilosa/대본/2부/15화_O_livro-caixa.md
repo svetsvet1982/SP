@@ -67,7 +67,7 @@
     지구: 찾는 중이에요. 봉헤치루, 조제 파울리누 거리 근처. 1920년대에 지은 작은 교회예요.
 
 018. FELIPE: Eu posso ir junto, Tiago? Quero aprender. Trabalho de campo.
-    펠리피: 저도 같이 가도 돼요, 선배? 배우고 싶어요. 현장 취재요.
+    펠리피: 저도 같이 가도 돼요, 치아구 씨? 배우고 싶어요. 현장 취재요.
 
 019. TIAGO: Hoje não, Felipe. Pouca gente. Vou só com a Helena. Ela conhece o Arlindo.
     치아구: 오늘은 안 돼, 펠리피. 최소 인원으로 가야 해. 엘레나랑만 갈게. 엘레나가 아를린두 씨를 알거든.
@@ -201,8 +201,8 @@
 062. ARLINDO: Senta, rapaz. História boa se conta sentado.
     아를린두: 앉게, 이 사람아. 좋은 얘기는 앉아서 하는 법이야.
 
-063. ARLINDO: Era uma terça-feira. Chovia muito. Eu tava esquentando a sopa.
-    아를린두: 화요일이었지. 비가 억수로 왔어. 난 수프를 데우고 있었고.
+063. ARLINDO: Era um domingo. Chovia muito. Eu tava esquentando a sopa.
+    아를린두: 일요일이었지. 비가 억수로 왔어. 난 수프를 데우고 있었고.
 
 064. ARLINDO: Aí alguém bateu na porta. Três batidas, devagar.
     아를린두: 그때 누가 문을 두드렸어. 세 번, 천천히.
@@ -460,7 +460,7 @@
     치아구: 흐릿하네요. 읽는 것 좀 도와줘요, 엘레나.
 
 149. HELENA: Lê você. A letra é dele, mas a pergunta agora é sua.
-    엘레나: 네가 읽어. 글씨는 그의 것이지만, 이제 질문은 네 거야.
+    엘레나: 네가 읽어. 글씨는 이분 거지만, 이제 질문은 네 거야.
 
 150. TIAGO: "V." E embaixo, com a letra tremida: "Brasília, gabinete do Senado."
     치아구: 「V.」 그리고 그 밑에, 떨리는 글씨로. 「브라질리아, 상원 의원실.」
@@ -470,7 +470,7 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: o livro-caixa(장부) · anotar(적다) · o lacre(봉인) · o frete(운임) · o recebedor(수령인) · a coluna(칸) · o despachante(통관사) · a Receita(세관) · o envelope pardo(누런 봉투) · a pena(깃털) · a capela(작은 교회) · o gabinete(의원실)
-- 문법 1: 완료과거 vs 미완료과거 — 아를린두의 회상 "Era uma terça-feira. Chovia muito. Eu tava esquentando a sopa. Aí alguém bateu na porta."(배경=미완료, 사건=완료) / "Quando eu trabalhava no porto, eu via tudo e ficava calado."
+- 문법 1: 완료과거 vs 미완료과거 — 아를린두의 회상 "Era um domingo. Chovia muito. Eu tava esquentando a sopa. Aí alguém bateu na porta."(배경=미완료, 사건=완료) / "Quando eu trabalhava no porto, eu via tudo e ficava calado."
 - 문법 2: ir + 부정사 · 미완료과거 ia + 부정사 — "Eu vou cuidar disso", "vou morrer curioso?", "Disse que vocês iam entender o recado".
 - 문법 3: 「faz + 기간」 — "Faz trinta anos que eu não venho", "Faz três semanas", "Moça eu não sou faz tempo".
 

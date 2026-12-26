@@ -172,7 +172,7 @@
     지구: 1분 30초였어요. 숫자는 거짓말 안 해요. 사람이 하죠.
 
 053. WESLEY: Frase de camiseta, mano.
-    웨슬리: 티셔츠에 새길 문구네, 형.
+    웨슬리: 티셔츠에 새길 문구네, 친구.
 
 054. DIGO: Vou mandar fazer. Você compra a primeira.
     지구: 만들어 볼게요. 첫 장은 웨슬리 씨가 사요.
@@ -385,7 +385,7 @@
     지구: 이름 읽어 줘요, 치아구. 제가 받아 적을게요.
 
 124. TIAGO: NutriMais Alimentação. Sabor Escolar Limitada. Prato Cheio Comércio.
-    치아구: 누트리마이스 식품. 사보르 에스콜라르 유한회사. 프라투 셰이우 상사.
+    치아구: NutriMais 식품. 사보르 에스콜라르 유한회사. 프라투 셰이우 상사.
 
 125. ANA CLARA: Alimentação, escolar, prato... Isso é comida. É merenda?
     아나 클라라: 식품, 학교, 접시… 다 음식이잖아요. 급식이에요?
@@ -403,7 +403,7 @@
     지구: 1등급 쌀, 1킬로에 18헤알. 이게 맞아요?
 
 130. WESLEY: Dezoito? No mercado do meu bairro é seis, mano.
-    웨슬리: 18? 우리 동네 마트에선 6헤알이야, 형.
+    웨슬리: 18? 우리 동네 마트에선 6헤알이야, 친구.
 
 131. BEATRIZ: Calma. Ninguém sabe se esses papéis são verdadeiros.
     베아트리스: 진정해요. 이 서류가 진짜인지 아무도 몰라요.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: pauta—기삿거리 · reunião de pauta—기사 회의 · fonte (de dentro)—(내부) 취재원 · merenda escolar—학교 급식 · anunciante—광고주 · nota fiscal—영수증(세금계산서) · envelope—봉투 · remetente—발신인 · carimbo—소인/도장 · crachá—사원증 · aluguel—월세 · Secretaria Municipal de Educação—시 교육국
-- 문법 1: 완료과거 vs 미완료과거 — "Eu passei seis meses…"(완결된 일) / "Eu era chefe…", "comida que não chegava…"(배경·반복).
+- 문법 1: 완료과거 vs 미완료과거 — "Eu passei seis meses…"(완결된 일) / "eu era chefe…", "comida que não chegava…"(배경·반복).
 - 문법 2: 명령법(tu형 구어 명령) — "Abre devagar", "Lê os nomes", "Fala logo", "Não abre assim".
 - 문법 3: ir + 부정사 미래 — "Vou pesquisar amanhã", "ela vai perguntar isso", "eu vou fechar".

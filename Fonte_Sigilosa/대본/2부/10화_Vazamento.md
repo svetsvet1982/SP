@@ -9,7 +9,7 @@
 > - 반영 현안: 항만 마약 밀수(민간 보안업체의 항만 통제) · 거리에서 반복되는 경찰 불심검문(웨슬리의 모토보이 시절 회상)
 > - 난이도: B1 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(문서·녹취 낭독 예외 최대 2회, 25단어 이내).
-> - 이번 화의 복선: 지구의 브라질리아 계좌(6월 운임 세 번 → 15화 「V.」) · 펠리피가 촬영 장소·시각을 되묻고 "커피 준비"를 핑계로 복창함 · 펠리피 "제가 용의자 1번이네요"(아무도 의심하지 않음) · 펠리피가 웨슬리를 쫓아 나가 혼자 받은 짧은 통화 "Santos. Amanhã cedo."(→11화 아를린두 실종) · 경비 자일송 "여긴 주인이 있다"(센티넬라) · 웨슬리 오토바이가 과루자 치쿠 정비소에 숨겨져 있음(→11화) · 웨슬리가 두고 간 지난주 메모리카드 · 웨슬리 "의심받는 기분"(→7부 마르쿠스 의심 때 신중론) · 치아구가 월요일 오후 아를린두에게 서류를 갖다주기로 한 약속(9화 → 11화 실종)
+> - 이번 화의 복선: 지구의 브라질리아 계좌(6월 운임 세 번 → 15화 「V.」) · 펠리피가 촬영 장소·시각을 되묻고 "커피 준비"를 핑계로 복창함 · 펠리피 "제가 용의자 1번이네요"(아무도 의심하지 않음) · 펠리피가 웨슬리를 쫓아 나가 혼자 받은 짧은 통화 "Santos. Amanhã cedo."(→11화 아를린두 실종) · 경비 자일송 "여긴 주인이 있다"(센티넬라) · 웨슬리 오토바이가 과루자 치쿠 정비소에 숨겨져 있음(→11화) · 웨슬리가 두고 간 지난주 메모리카드 · 웨슬리 "의심받는 기분"(→7부 마르쿠스 의심 때 신중론) · 치아구가 월요일 아침 아를린두에게 서류를 갖다주기로 한 약속(9화 → 11화 실종)
 
 ---
 
@@ -31,7 +31,7 @@
     베아트리스: 위험의 크기도 달라지죠. 아직은 이 중 어느 것도 보도 못 해요.
 
 006. HELENA: Duas fontes, Tiago. Uma planilha não é fonte.
-    엘레나: 소스 두 개야, 치아구. 스프레드시트는 소스가 아니야.
+    엘레나: 출처 두 개야, 치아구. 스프레드시트는 출처가 아니야.
 
 007. TIAGO: Eu sei. Por isso a gente precisa da foto da troca do lacre.
     치아구: 알아요. 그래서 봉인 바꾸는 장면 사진이 필요한 거예요.
@@ -211,7 +211,7 @@
     펠리피: 그럼 제가 용의자 1번이네요. 몸수색하셔도 돼요!
 
 066. HELENA: Ninguém vai revistar ninguém. Senta, Felipe. Você nem sabe onde fica o porto.
-    엘레나: 아무도 아무도 안 뒤져. 앉아, 펠리피. 넌 항구가 어디 있는지도 모르잖아.
+    엘레나: 아무도 누굴 뒤지지 않아. 앉아, 펠리피. 넌 항구가 어디 있는지도 모르잖아.
 
 067. FELIPE: Sei, sim, dona Helena. No fim da Anchieta.
     펠리피: 알아요, 엘레나 선생님. 앙시에타 고속도로 끝에요.
@@ -223,7 +223,7 @@
     엘레나: 그래도 9번 창고는 몰랐잖아.
 
 070. TIAGO: Não sabia. E o seu Arlindo jamais. Ele trabalhava naquele porto quando eu era criança.
-    치아구: 몰랐죠. 그리고 어르신은 절대 아니에요. 제가 어릴 때부터 그 항구에서 일하던 분이에요.
+    치아구: 몰랐죠. 그리고 어르신은 절대 아니에요. 제가 어릴 때 이미 그 항구에서 일하시던 분이에요.
 
 071. DIGO: Pronto. Varri o escritório inteiro. Nenhum grampo, nenhum aparelho estranho.
     지구: 됐어요. 사무실 전체 훑었어요. 도청기도, 이상한 장비도 없어요.
@@ -253,13 +253,13 @@
     웨슬리: 과루자에 있는 치쿠 정비소에. 그날 밤부터.
 
 080. TIAGO: Na mesma oficina onde você se escondeu? Onde eles podem ter visto a placa?
-    치아구: 형이 숨었던 그 정비소에요? 그 사람들이 번호판을 봤을 수도 있는 데에?
+    치아구: 웨슬리가 숨었던 그 정비소요? 그 사람들이 번호판을 봤을 수도 있는 데에?
 
 081. WESLEY: O que você tá querendo dizer, Tiago?
     웨슬리: 무슨 말이 하고 싶은 건데, 치아구?
 
 082. TIAGO: Só tô perguntando. O Tico sabia que você ia voltar pro cais?
-    치아구: 그냥 묻는 거예요. 치쿠는 형이 부두에 다시 간다는 거 알았어요?
+    치아구: 그냥 묻는 거예요. 치쿠는 웨슬리가 부두에 다시 간다는 거 알았어요?
 
 083. WESLEY: Sabia que eu ia voltar. Eu contei. Ele é meu irmão.
     웨슬리: 다시 간다는 건 알았지. 내가 말했어. 걘 내 형제야.
@@ -292,7 +292,7 @@
     웨슬리: 다 나한테만 묻잖아요. 당신들한텐 아무도 아무것도 안 물었고.
 
 093. TIAGO: Wes, eu perguntei pra todo mundo. A lista tá ali na parede.
-    치아구: 웨스, 다들한테 물었어요. 명단이 저기 벽에 있잖아요.
+    치아구: 웨스, 모두한테 물었어요. 명단이 저기 벽에 있잖아요.
 
 094. WESLEY: A lista tem sete nomes. Mas só tem uma placa, né? A minha.
     웨슬리: 명단엔 이름이 일곱 개지. 근데 번호판은 하나뿐이잖아? 내 거.
@@ -391,7 +391,7 @@
     치아구: 가 봐. 그리고 내가… 나한테 전화하라고 전해 줘.
 
 126. FELIPE: Pode deixar, Tiago. Eu volto já.
-    펠리피: 맡겨 주세요, 치아구. 금방 올게요.
+    펠리피: 맡겨 주세요, 치아구 씨. 금방 올게요.
 
 127. FELIPE: Wesley! Wesley, espera! ... Droga. Já entrou no ônibus.
     펠리피: 웨슬리 형! 형, 기다려요! … 젠장. 벌써 버스에 탔네.
@@ -415,7 +415,7 @@
     치아구: 어때, 펠리피? 얘기해 봤어?
 
 134. FELIPE: Não deu, Tiago. Ele já tinha entrado no ônibus. Desculpa.
-    펠리피: 안 됐어요, 치아구. 벌써 버스에 타 버렸어요. 죄송해요.
+    펠리피: 안 됐어요, 치아구 씨. 벌써 버스에 타 버렸어요. 죄송해요.
 
 135. HELENA: Ele volta. O Wesley sempre volta. Mas a gente errou o tom.
     엘레나: 돌아올 거야. 웨슬리는 늘 돌아와. 그래도 우리가 말을 잘못했어.
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: o vazamento / vazar(유출/새다) · o cais(부두) · o armazém(창고) · a guarita(초소) · a mudança de turno(교대) · a balança(저울) · o lacre(봉인) · o navio(배) · o frete(운임) · a placa(번호판) · o grampo(도청기) · X9(끄나풀, 은어) · a caixa postal(음성사서함)
 - 문법 1: 완료과거 vs 미완료과거 — 배경은 미완료("Eu tava no muro fazia dez minutos. Tava tudo escuro."), 사건은 완료("Aí acendeu a luz da guarita.") / 반복된 과거 습관 "A polícia me parava toda semana", "Ele dizia: Despachante que não atende perde o navio."
-- 문법 2: ir + 부정사(가까운 미래·계획) — "Vou pelo muro do armazém nove", "Vou deixar uma garrafa de café", 과거 속 미래 "Sabia que eu ia voltar", "Ia me mostrar uma coisa hoje."
+- 문법 2: ir + 부정사(가까운 미래·계획) — "Vou pelo muro do armazém nove", "Vou deixar uma garrafa de café", 과거 속 미래 "Sabia que eu ia voltar", "Hoje eu ia levar os papéis pra ele."
 - 문법 3: 「fazia + 기간」 과거 시점의 경과 — "Eu tava no muro fazia dez minutos."

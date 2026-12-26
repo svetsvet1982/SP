@@ -115,7 +115,7 @@
     베아트리스: 법적으로는 말이 돼요. 오늘 협약서에 서명하면 정식 협조자가 되죠.
 
 034. BEATRIZ: E aí qualquer ameaça contra ela vira crime contra uma testemunha do Estado.
-    베아트리스: 그러면 그녀에 대한 위협은 전부 국가 증인에 대한 범죄가 돼요.
+    베아트리스: 그러면 그 사람에 대한 위협은 전부 국가 증인에 대한 범죄가 돼요.
 
 035. HELENA: E se ela não chegar? Se pegarem vocês no caminho?
     엘레나: 도착 못 하면? 가는 길에 잡히면?
@@ -397,7 +397,7 @@
     헤나타: 이자벨라 페하스 씨? 헤나타 시케이라예요. 손 줘요. 엘리베이터까지, 멈추지 말고.
 
 128. ISABELA: O carro... o carro parou no portão.
-    이자벨라: 차가… 차가 정문 앞에 섰어요.
+    이자벨라: 차가… 차가 주차장 입구 앞에 섰어요.
 
 129. RENATA: Deixa parar. Quarto andar. Esta é a minha sala. Pode entrar, Isabela.
     헤나타: 서라 그래요. 4층이에요. 여기가 제 사무실. 들어와요, 이자벨라.
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: a palavra de emergência(비상 암호어) · a casa paroquial(사제관) · o colaborador / o termo de colaboração(협조자 / 협약서) · a testemunha do Estado(국가 증인) · o mandado(영장) · despistar(따돌리다) · a tesourinha / o Eixão / o Eixinho(브라질리아 입체교차로 / 남북 중심 간선도로 / 그 옆 보조도로) · o ramal(내선) · a autorização(허가) · o farol alto(상향등 — 「Farol」과의 말장난) · a mensagem de voz(음성 메시지) · a prova(증거)
 - 문법 1: 현재 사실의 반대 가정(se + 접속법 과거 + 조건법) — "Se eu desse a ele um destino falso, ele mandaria os homens pra lá", "Se eu fosse pelo Eixo Monumental, ele me fecharia no primeiro semáforo", "Se o senhor me ligasse amanhã, eu mentiria de novo", "Se fosse eu, faria igual".
-- 문법 2: 과거 사실의 반대 가정(se + 접속법 과거완료 + 조건법 완료) — "Se eu tivesse ido à polícia no primeiro dia, teria encontrado o Leme", 혼합형 "Se eu quisesse entregar a fonte, eu teria dito 'Cruzeiro' uma hora atrás", "Se eu soubesse, não teria ligado"(현재 지식의 부재 → 과거 행동).
+- 문법 2: 과거 사실의 반대 가정(se + 접속법 과거완료 + 조건법 완료) — "Se você tivesse ido à polícia no primeiro dia, teria encontrado o Leme", 혼합형 "Se eu quisesse entregar a fonte, eu teria dito 'Cruzeiro' uma hora atrás", "Se eu soubesse, não teria ligado"(현재 지식의 부재 → 과거 행동).
 - 문법 3: 미래완료와 접속법 미래 — "Se for verdade, você terá feito um grande favor ao Gabriel"(se + 접속법 미래 + 미래완료, 위협의 완곡 표현) · "Se não for... bom."(말줄임 위협) · "Achei que fosse seguro"(과거 시점의 판단 + 접속법 과거).

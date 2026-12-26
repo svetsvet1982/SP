@@ -63,8 +63,8 @@
 016. HELENA: Bom dia. Já vi que ninguém dormiu.
     엘레나: 좋은 아침. 아무도 못 잤구나.
 
-017. TIAGO: Helena, o endereço do Toninho tá nos recibos de ouro. O mesmo da NutriMais, lá do começo.
-    치아구: 엘레나, 토니뉴 주소가 금 영수증에 있어요. 맨 처음 뉴트리마이스랑 같은 주소요.
+017. TIAGO: Helena, o endereço do Toninho tá nos recibos. O mesmo da NutriMais, lá do começo.
+    치아구: 엘레나, 토니뉴 주소가 영수증에 있어요. 맨 처음 뉴트리마이스랑 같은 주소요.
 
 018. HELENA: Então a rede é a mesma. Só trocou de roupa.
     엘레나: 그럼 같은 조직이네. 옷만 갈아입은 거야.
@@ -82,7 +82,7 @@
     엘레나: 난 커피 마시기 전엔 농담 안 해, 지구.
 
 023. HELENA: Lukas Brunner. Jornalista investigativo. Conheci a chefe dele quando eu era correspondente.
-    엘레나: 루카스 브루너. 탐사기자야. 내가 특파원일 때 그 사람 선배를 알았어.
+    엘레나: 루카스 브루너. 탐사기자야. 내가 특파원일 때 그 사람 상사를 알게 됐어.
 
 024. TIAGO: E por que um suíço vai querer falar de garimpo no Brasil?
     치아구: 근데 스위스 사람이 왜 브라질 불법 채굴 얘기를 하고 싶겠어요?
@@ -109,7 +109,7 @@
     웨슬리: 좋은 아침이요, 여러분. 제 아저씨 파스텔 가져왔어요. 서비스래요.
 
 032. WESLEY: Digo, que gravata é essa, mano? Parece funcionário de banco.
-    웨슬리: 지구, 그 넥타이 뭐야, 형? 은행원 같은데.
+    웨슬리: 지구, 그 넥타이 뭐야, 친구? 은행원 같은데.
 
 033. DIGO: É o uniforme da Faria Lima, Wesley. Às nove tenho um call com o Fred.
     지구: 파리아 리마 유니폼이야, 웨슬리. 9시에 프레드랑 콜 있어.
@@ -187,7 +187,7 @@
     펠리피: 다 됐어요! 카메라, 마이크, 큰 화면. 이제 들어가셔도 돼요, 엘레나 선생님.
 
 058. TIAGO: Valeu, Felipe. Você salvou a manhã.
-    치아구: 고마워, 펠리피. 네가 아침을 살렸다.
+    치아구: 고마워, 펠리피. 네가 아침을 살렸네.
 
 059. FELIPE: Eu sempre quis ver uma investigação internacional de perto. Posso ficar?
     펠리피: 국제 공동취재를 가까이서 보는 게 늘 꿈이었어요. 있어도 돼요?
@@ -411,7 +411,7 @@
 132. DIGO: Caramba. Se eu chegar atrasado, o Fred me manda "alinhar expectativas".
     지구: 큰일이다. 늦게 도착하면 프레드가 '기대치를 얼라인'하자고 할 거예요.
 
-133. WESLEY: Vai de moto comigo. Em quinze minutos cê tá na Faria Lima. De gravata e tudo.
+133. WESLEY: Vai de moto comigo. Quinze minutos e cê tá na Faria Lima. De gravata e tudo.
     웨슬리: 내 오토바이 타고 가. 15분이면 파리아 리마야. 넥타이 매고 그대로.
 
 134. DIGO: Com essa gravata no vento? Tá bom. Lukas, prazer. Até a próxima call.

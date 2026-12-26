@@ -22,7 +22,7 @@
     베아트리스: 가격이 맞았을 뿐이에요, 마르쿠스. 태워 줘서 고마워요.
 
 003. MARCOS: Amanhã, sete horas, no Amâncio? Pão de queijo por minha conta, Tiago.
-    마르쿠스: 내일 일곱 시, 아만시우네? 팡 지 케이주는 내가 쏠게, 치아구.
+    마르쿠스: 내일 일곱 시, 아만시우네? 빵지케이주는 내가 쏠게, 치아구.
 
 004. TIAGO: Amanhã eu te ligo. A Beatriz quer começar cedo o habeas corpus.
     치아구: 내일 전화할게요. 베아트리스가 인신보호 청구를 일찍 시작하고 싶어 해서요.
@@ -34,7 +34,7 @@
     아나 클라라: 잘 가요, 마르쿠스! 피켓 고마워요! 기념으로 간직할게요.
 
 007. DIGO: Ele foi? O elevador desceu. Agora eu posso falar mal do cartaz em paz.
-    지구: 갔어? 엘리베이터 내려갔다. 이제 피켓 흉 마음 놓고 볼 수 있겠네.
+    지구: 갔어요? 엘리베이터 내려갔어요. 이제 피켓 흉 마음 놓고 볼 수 있겠네요.
 
 008. TIAGO: Ninguém fala mal de nada ainda. Todo mundo senta. Celulares na cozinha, por favor.
     치아구: 아직 아무도 흉보지 마. 다들 앉아. 휴대폰은 부엌에 둬, 부탁이야.
@@ -55,7 +55,7 @@
     아나 클라라: 너도 그 표정이야, 웨슬리. 비행기에서부터. 그 전부터.
 
 014. DIGO: Vocês dois sabem alguma coisa que a gente não sabe.
-    지구: 둘이 우리가 모르는 걸 알고 있구나.
+    지구: 두 사람, 우리가 모르는 걸 알고 있네요.
 
 015. TIAGO: Sabemos. Desde quinta à noite. Eu pedi pro Wesley não contar.
     치아구: 알아. 목요일 밤부터. 내가 웨슬리한테 말하지 말라고 했어.
@@ -79,7 +79,7 @@
     웨슬리: 아자 노르치. 지난 수요일 아침 7시 42분. 「Padaria Pão do Planalto」.
 
 022. DIGO: A padaria do Marcos. Ele fala dela desde a nossa primeira vinda.
-    지구: 마르쿠스 빵집이네. 우리 처음 왔을 때부터 그 얘기 했잖아.
+    지구: 마르쿠스 빵집이네요. 우리 처음 왔을 때부터 그 얘기 했잖아요.
 
 023. WESLEY: Eu tava fotografando a porta do outro lado da rua. A sala do servidor.
     웨슬리: 길 건너편 문을 찍고 있었어. 서버가 접속한 그 사무실.
@@ -136,28 +136,28 @@
     아나 클라라: …5분. 아니 3분.
 
 041. DIGO: Gente, para. É um café. Dois homens tomando café numa padaria.
-    지구: 다들, 그만. 커피잖아. 빵집에서 커피 마시는 남자 둘.
+    지구: 다들, 그만해요. 커피잖아요. 빵집에서 커피 마시는 남자 둘.
 
 042. DIGO: O Marcos é repórter político. Toma café com todo tipo de gente. É o trabalho.
-    지구: 마르쿠스는 정치부 기자야. 별별 사람이랑 다 커피 마셔. 그게 일이라고.
+    지구: 마르쿠스는 정치부 기자예요. 별별 사람이랑 다 커피 마셔요. 그게 일이라고요.
 
 043. ANA CLARA: Com o Quintela, Digo? O homem que mandou seguir a gente em Santos?
     아나 클라라: 킨텔라랑, 지구? 산투스에서 우릴 미행시킨 그 사람이랑?
 
 044. DIGO: Talvez fosse uma entrevista. Talvez ele estivesse apurando a Sentinela pra gente.
-    지구: 인터뷰였을 수도 있지. 우리 대신 센티넬라를 취재하고 있었을지도 모르고.
+    지구: 인터뷰였을 수도 있죠. 우리 대신 센티넬라를 취재하고 있었을지도 모르고요.
 
 045. WESLEY: Sem caderno? Sem gravador? Com uma dúzia de pão de queijo?
-    웨슬리: 수첩도 없이? 녹음기도 없이? 팡 지 케이주 한 다스 놓고?
+    웨슬리: 수첩도 없이? 녹음기도 없이? 빵지케이주 한 다스 놓고?
 
 046. DIGO: O Marcos não usa caderno. Ele grava tudo de cabeça. Ele mesmo diz.
-    지구: 마르쿠스는 수첩 안 써. 다 머리에 녹음해. 본인이 그래.
+    지구: 마르쿠스는 수첩 안 써요. 다 머리에 녹음해요. 본인이 그래요.
 
 047. DIGO: Ele me ensinou a pedir dado na Câmara. Me levou pra almoçar no meu aniversário.
-    지구: 하원에서 자료 요청하는 법도 그 사람이 가르쳐 줬어. 내 생일엔 점심도 사 줬고.
+    지구: 하원에서 자료 요청하는 법도 그 사람이 가르쳐 줬어요. 제 생일엔 점심도 사 줬고요.
 
 048. DIGO: Se ele fosse da Sentinela, a gente já teria caído há muito tempo.
-    지구: 그 사람이 센티넬라 쪽이었으면, 우린 진작 무너졌을 거야.
+    지구: 그 사람이 센티넬라 쪽이었으면, 우린 진작 무너졌을 거예요.
 
 049. BEATRIZ: Ou não. Às vezes vale mais manter de pé quem você escuta.
     베아트리스: 아니면 아니죠. 엿듣는 상대는 무너뜨리지 않는 게 더 이득일 때도 있어요.
@@ -187,7 +187,7 @@
     웨슬리: 그 말 한 번 했었어. 라구 술 로비스트 파티 때.
 
 058. DIGO: A festa do Heitor? Isso faz tempo, Wesley.
-    지구: 에이토르 파티? 그거 오래전이잖아, 웨슬리.
+    지구: 에이토르 파티요? 그거 오래전이잖아요, 웨슬리.
 
 059. WESLEY: Faz. Mas eu guardo tudo. Até foto ruim. Principalmente foto ruim.
     웨슬리: 오래됐지. 근데 난 다 보관해. 못 나온 사진까지. 특히 못 나온 사진은.
@@ -208,10 +208,10 @@
     웨슬리: 나 문 쾅 닫고 나갔잖아. 기억나? 의심받는 게 뭔지 알아.
 
 065. WESLEY: E quem era o vazamento? O Felipe. Que trazia café pra todo mundo.
-    웨슬리: 근데 새는 구멍이 누구였어? 펠리피. 다들한테 커피 갖다주던.
+    웨슬리: 근데 새는 구멍이 누구였어? 펠리피. 모두한테 커피 갖다주던 애.
 
 066. DIGO: Viu? Ele tá do meu lado.
-    지구: 봤지? 내 편이잖아.
+    지구: 봤죠? 제 편이잖아요.
 
 067. WESLEY: Não tô do lado de ninguém. Uma foto só não prova nada, pra nenhum lado.
     웨슬리: 난 누구 편도 아니야. 사진 한 장으론 아무것도 증명 못 해. 어느 쪽으로도.
@@ -235,28 +235,28 @@
     아나 클라라: 아무것도 안 보이잖아. 수영장 앞 그림자일 뿐이야.
 
 074. DIGO: Pra você é uma sombra. Pra mim é geometria. Me dá o notebook.
-    지구: 너한텐 그림자지. 나한텐 기하학이야. 노트북 줘.
+    지구: 아나한텐 그림자죠. 저한텐 기하학이에요. 노트북 줘요.
 
 075. TIAGO: Você vai fazer isso pra provar que não é ele?
     치아구: 그 사람 아니라는 거 증명하려고 하는 거지?
 
 076. DIGO: Vou. E quando eu provar, todo mundo pede desculpa pro Marcos amanhã de manhã.
-    지구: 응. 증명하면 내일 아침 다들 마르쿠스한테 사과해.
+    지구: 네. 증명하면 내일 아침 다들 마르쿠스한테 사과하는 거예요.
 
 077. TIAGO: Combinado. E eu pago o pão de queijo.
-    치아구: 좋아. 그리고 팡 지 케이주는 내가 살게.
+    치아구: 좋아. 그리고 빵지케이주는 내가 살게.
 
 078. DIGO: Primeiro, a altura. O muro atrás tem tijolo aparente. Cada fileira, uns sete centímetros.
-    지구: 먼저 키. 뒤 담장이 노출 벽돌이야. 한 줄에 7센티쯤.
+    지구: 먼저 키. 뒤 담장이 노출 벽돌이에요. 한 줄에 7센티쯤.
 
 079. DIGO: O homem tem... vinte e seis fileiras. Um metro e oitenta e poucos.
-    지구: 이 남자는… 스물여섯 줄. 1미터 80 조금 넘어.
+    지구: 이 남자는… 스물여섯 줄. 1미터 80 조금 넘어요.
 
 080. ANA CLARA: Metade dos homens de Brasília tem isso, Digo.
     아나 클라라: 브라질리아 남자 절반은 그 정도 돼, 지구.
 
 081. DIGO: Eu sei. Por isso não para aí. Wesley, tem foto do Quintela de corpo inteiro?
-    지구: 알아. 그래서 거기서 안 멈추는 거야. 웨슬리, 킨텔라 전신사진 있어?
+    지구: 알아요. 그래서 거기서 안 멈추는 거예요. 웨슬리, 킨텔라 전신사진 있어요?
 
 082. WESLEY: Santos. Na porta da Polícia Federal, apertando a mão do delegado. Lembram?
     웨슬리: 산투스. 연방경찰 문 앞에서 경정이랑 악수하던 거. 기억나?
@@ -271,34 +271,34 @@
     베아트리스: 파티 남자는요?
 
 086. DIGO: Um e oitenta e três, oitenta e cinco. Margem de erro. Não prova nada.
-    지구: 1미터 83에서 85. 오차 범위야. 아무것도 증명 못 해.
+    지구: 1미터 83에서 85. 오차 범위예요. 아무것도 증명 못 해요.
 
 087. DIGO: Agora os ombros. Em Santos, o ombro direito dele é mais baixo.
-    지구: 이제 어깨. 산투스 사진에서 저 사람 오른쪽 어깨가 더 낮아.
+    지구: 이제 어깨. 산투스 사진에서 저 사람 오른쪽 어깨가 더 낮아요.
 
 088. WESLEY: Eu reparei nisso na época. Achei que era o peso da pasta.
     웨슬리: 그때 나도 눈치챘어. 서류 가방 무게 때문인 줄 알았지.
 
 089. DIGO: Não tem pasta. Ele tá apertando a mão com a direita. O ombro continua baixo.
-    지구: 가방 없어. 오른손으로 악수하는데도 어깨가 계속 낮아.
+    지구: 가방 없어요. 오른손으로 악수하는데도 어깨가 계속 낮아요.
 
 090. TIAGO: Lesão antiga. De quartel, talvez.
     치아구: 오래된 부상. 군대에서 다쳤겠지.
 
 091. DIGO: Na padaria, sentado: ombro direito baixo. Mesmo com a xícara na mão.
-    지구: 빵집에서, 앉아 있을 때도 오른쪽 어깨가 낮아. 커피잔을 들고 있는데도.
+    지구: 빵집에서, 앉아 있을 때도 오른쪽 어깨가 낮아요. 커피잔을 들고 있는데도.
 
 092. ANA CLARA: E no Lago Sul?
     아나 클라라: 라구 술에서는?
 
 093. DIGO: Espera. Tô ajustando o contraste. A luz da piscina estoura tudo.
-    지구: 잠깐. 대비 조정 중이야. 수영장 불빛 때문에 다 날아갔어.
+    지구: 잠깐만요. 대비 조정 중이에요. 수영장 불빛 때문에 다 날아갔어요.
 
 094. BEATRIZ: Ninguém fala. Deixa o menino trabalhar.
     베아트리스: 다들 조용. 일하게 놔둬요.
 
 095. DIGO: Ombro direito... mais baixo. Uns três centímetros. A mesma diferença.
-    지구: 오른쪽 어깨가… 더 낮아. 3센티쯤. 같은 차이야.
+    지구: 오른쪽 어깨가… 더 낮아요. 3센티쯤. 같은 차이예요.
 
 096. DIGO: E o cabelo. Nuca raspada, corte de quartel. Na festa e na padaria.
     지구: 그리고 머리. 뒷목 바짝 민 군대식 머리. 파티에서도, 빵집에서도.
@@ -307,7 +307,7 @@
     웨슬리: 그날 밤 전조등 안 켜고 옆문으로 나간 차는?
 
 098. DIGO: Não tem placa na foto. Mas tem o formato da lanterna. SUV preto, modelo grande.
-    지구: 사진엔 번호판이 없어. 근데 후미등 모양이 있지. 검은 대형 SUV.
+    지구: 사진엔 번호판이 없어요. 근데 후미등 모양이 있죠. 검은 대형 SUV.
 
 099. WESLEY: O carro na frente da padaria. Aquele que eu fui ampliar. SUV preto.
     웨슬리: 빵집 앞 차. 내가 번호판 확대하려던 그 차. 검은 SUV.
@@ -319,13 +319,13 @@
     아나 클라라: 지구?
 
 102. DIGO: Os números não mentem. As pessoas, sim.
-    지구: 숫자는 거짓말 안 해. 사람이 하지.
+    지구: 숫자는 거짓말 안 해요. 사람이 하죠.
 
 103. DIGO: Eu queria muito que os números mentissem hoje.
-    지구: 오늘만큼은 숫자가 거짓말해 줬으면 정말 좋겠어.
+    지구: 오늘만큼은 숫자가 거짓말해 줬으면 정말 좋겠어요.
 
 104. DIGO: O homem do Lago Sul é o Quintela. O Marcos conversava com ele naquela noite.
-    지구: 라구 술의 남자는 킨텔라야. 그날 밤 마르쿠스가 얘기하던 사람.
+    지구: 라구 술의 남자는 킨텔라예요. 그날 밤 마르쿠스가 얘기하던 사람.
 
 105. TIAGO: E me disse que era uma fonte antiga. De vinte anos atrás.
     치아구: 그리고 나한텐 옛날 취재원이라고 했지. 20년 전.
@@ -349,13 +349,13 @@
     웨슬리: 괜찮아. 누굴 미워하기 전에 확실히 하고 싶을 뿐이야. 미워하는 거 지쳐.
 
 112. DIGO: Tem uma coisa a favor dele. O canário. Lembram?
-    지구: 그 사람한테 유리한 게 하나 있어. 카나리아. 기억나?
+    지구: 그 사람한테 유리한 게 하나 있어요. 카나리아. 기억나요?
 
 113. TIAGO: O piloto da Céu Azul. A mentira que eu contei só pra ele.
     치아구: Céu Azul 조종사. 그 사람한테만 한 거짓말.
 
 114. DIGO: Nunca voltou. Ninguém trancou hangar nenhum. O canário dele não cantou.
-    지구: 한 번도 안 돌아왔어. 아무도 격납고를 안 잠갔지. 그 사람 카나리아는 안 울었어.
+    지구: 한 번도 안 돌아왔어요. 아무도 격납고를 안 잠갔죠. 그 사람 카나리아는 안 울었어요.
 
 115. BEATRIZ: Isso pesa a favor. Ou ele não repassou, ou...
     베아트리스: 그건 유리하게 작용하죠. 넘기지 않았거나, 아니면…
@@ -393,7 +393,7 @@
 126. TIAGO: Então não olha. Diz que tá com dor de cabeça. Por causa da seca.
     치아구: 그럼 보지 마. 머리 아프다고 해. 건조해서 그렇다고.
 
-127. ANA CLARA: Dor de cabeça eu já tô de verdade.
+127. ANA CLARA: Com dor de cabeça eu já tô, de verdade.
     아나 클라라: 머리는 진짜로 벌써 아파요.
 
 128. WESLEY: Tiago, falta alguém saber.
@@ -409,7 +409,7 @@
     엘레나: 치아구. 밤 열한 시에 화상 통화라. 좋은 소식이거나, 아주 나쁜 소식이거나.
 
 132. TIAGO: Como a senhora tá, Helena? A Beatriz disse que o médico liberou caminhada.
-    치아구: 몸은 좀 어떠세요, 엘레나? 의사가 산책은 해도 된다고 했다면서요.
+    치아구: 몸은 좀 어떠세요, 엘레나? 베아트리스 말로는 의사가 산책은 해도 된다고 했다면서요.
 
 133. HELENA: Liberou. Dez minutos no quarteirão, com a vizinha segurando meu braço. Fala logo.
     엘레나: 해도 된대. 동네 한 바퀴 10분, 이웃이 팔 붙잡고. 빨리 말해.
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: o indício(정황) · a prova(증거) · publicável(보도 가능한) · a difamação / o processo por difamação(명예훼손 / 명예훼손 소송) · a margem de erro(오차 범위) · o tijolo aparente / a fileira(노출 벽돌 / 줄) · a lanterna(차량 후미등) · o farol(전조등) · a isca / o canário(미끼 / 카나리아 함정) · repassar(넘기다, 전달하다) · o vazamento(유출, 새는 구멍) · o registro de ligações(통화 기록)
 - 문법 1: 과거 사실 반대 가정(se + 접속법 과거완료 + 조건법 완료) — "Se você soubesse, teria abraçado?", "Eu teria jogado a mala na cabeça dele!", "Se eu tivesse dito sem prova, você teria me escutado?", "a gente já teria caído há muito tempo"
-- 문법 2: 현재 사실 반대 가정(se + 접속법 과거 + 조건법) — "Se ele fosse da Sentinela…", "Se a gente publicasse isso, o processo viria antes do almoço", "A Helena diria isso, se estivesse aqui", "Nenhum juiz condenaria alguém por isso"
+- 문법 2: 현재 사실 반대 가정(se + 접속법 과거 + 조건법) — "Se ele fosse da Sentinela…", "Se a gente publicasse isso, o processo por difamação viria antes do almoço", "A Helena diria isso agora, se estivesse aqui", "Nenhum juiz condenaria alguém por isso"
 - 문법 3: querer que + 접속법 과거 / 추측의 talvez — "uma reunião que eu queria que não precisasse existir", "Eu queria muito que os números mentissem hoje", "Talvez fosse uma entrevista. Talvez ele estivesse apurando", "Talvez ele também não tenha dito"(접속법 현재완료)

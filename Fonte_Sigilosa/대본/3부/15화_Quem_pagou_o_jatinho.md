@@ -79,7 +79,7 @@
     웨슬리: 저기, 회색 코트. 선글라스. 승강장 근처.
 
 022. ANA CLARA: É ela. Dona Sandra! Aqui!
-    아나 클라라: 그 사람이야. 산드라 실장님! 여기요!
+    아나 클라라: 그 사람이야. 도나 산드라! 여기요!
 
 023. SANDRA: Não grita meu nome. E "dona", não. Já te ensinei isso.
     산드라: 내 이름 소리치지 마. 그리고 '도나'는 빼. 가르쳐 줬잖아.
@@ -291,8 +291,8 @@
 092. SANDRA: Eu. A mão era minha. A ordem, não. Chamavam de "taxa de segurança".
     산드라: 저요. 손은 제 손이었어요. 지시는 아니고요. '보안 수수료'라고 불렀어요.
 
-093. DIGO: Três por cento de quarenta e dois milhões. Um milhão, duzentos e sessenta mil. Só de um hospital.
-    지구: 4,200만의 3%. 126만 헤알. 병원 하나에서만요.
+093. DIGO: Três por cento: um milhão, duzentos e sessenta mil. Só de um hospital.
+    지구: 3%면 126만 헤알. 병원 하나에서만요.
 
 094. SANDRA: Segurança de quê, eu nunca soube. Nunca vi ninguém da Sentinela no gabinete.
     산드라: 무슨 보안인지는 끝내 몰랐어요. 의원실에서 센티넬라 사람을 본 적도 없고요.
@@ -411,8 +411,8 @@
 132. ANA CLARA: A senhora vai voltar pra Brasília? Depois disso tudo?
     아나 클라라: 브라질리아로 돌아가세요? 이 모든 일 뒤에?
 
-133. SANDRA: Minha casa é lá, menina. Meu cachorro também. Lá ninguém diz não. Eu vou aprender a dizer.
-    산드라: 내 집이 거기야, 아가씨. 우리 개도. 거기선 아무도 '아니오'라고 안 해. 난 그 말을 배울 거야.
+133. SANDRA: Minha casa é lá. Meu cachorro também. Lá ninguém diz não. Vou aprender a dizer.
+    산드라: 내 집이 거기야. 우리 개도. 거기선 아무도 '아니오'라고 안 해. 난 그 말을 배울 거야.
 
 134. BEATRIZ: Antes, procure o Ministério Público. Com advogado. Espero que a senhora vá.
     베아트리스: 그 전에 검찰을 찾아가세요. 변호사와 함께요. 꼭 가시길 바라요.

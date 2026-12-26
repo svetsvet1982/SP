@@ -25,7 +25,7 @@
     지구: 장부랑, 선풍기랑, 비행기 소리 나는 가습기랑요.
 
 004. WESLEY: E a toalha molhada pendurada na sala? Foi você?
-    웨슬리: 거실에 걸린 젖은 수건은요? 그것도 당신이에요?
+    웨슬리: 거실에 걸린 젖은 수건은요? 그것도 지구가 한 거예요?
 
 005. DIGO: Truque do Marcos. Toalha molhada no quarto e você acorda sem sangrar o nariz.
     지구: 마르쿠스 비법이에요. 방에 젖은 수건 걸어 두면 코피 안 나고 일어나요.
@@ -46,7 +46,7 @@
     웨슬리: 인터폰이다. 그 사람인가 봐요.
 
 011. MARCOS: Bom dia, Lume! Pão de queijo do Amâncio, ainda quente. E jornal de papel.
-    마르쿠스: 좋은 아침, 루미! 아만시우네 팡 지 케이주, 아직 따끈해. 그리고 종이 신문.
+    마르쿠스: 좋은 아침, 루미! 아만시우네 빵지케이주, 아직 따끈해. 그리고 종이 신문.
 
 012. ANA CLARA: Jornal de papel? Marcos, cê é de qual século?
     아나 클라라: 종이 신문이요? 마르쿠스, 어느 세기 사람이에요?
@@ -355,7 +355,7 @@
     베아트리스: 메시지 어디에도 '뇌물'이라는 단어 아무도 안 쓰길 바라요. 약속했죠?
 
 114. ANA CLARA: Combinado, doutora. A gente escreve "pão de queijo".
-    아나 클라라: 약속해요, 변호사님. '팡 지 케이주'라고 쓸게요.
+    아나 클라라: 약속해요, 변호사님. '빵지케이주'라고 쓸게요.
 
 115. BEATRIZ: Engraçadinha. Marcos, o senhor concorda com a análise?
     베아트리스: 재밌네요. 마르쿠스, 이 분석에 동의하세요?
@@ -396,8 +396,8 @@
 127. MARCOS: Nunca. E olha que eu conheço prefeito até de distrito.
     마르쿠스: 처음 들어. 나 읍장까지 다 아는 사람인데.
 
-128. DIGO: Quarenta e dois milhões de reais. Em dois anos. Barreto na frente, os outros atrás.
-    지구: 4,200만 헤알이에요. 2년 동안. 바헤투가 제일 많고, 나머지가 뒤따라요.
+128. DIGO: Quarenta e dois milhões de reais. Numa emenda só. Do Barreto.
+    지구: 4,200만 헤알이에요. 예산 한 건으로요. 바헤투 의원 거예요.
 
 129. TIAGO: Quarenta e dois milhões? Numa cidade que nem o Marcos conhece?
     치아구: 4,200만이요? 마르쿠스도 모르는 도시에?
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: a emenda parlamentar(의원 예산 배정) · a transferência especial / a emenda Pix(특별 이전 / Pix 예산) · a verba(예산·자금) · o orçamento(예산안) · a prefeitura(시청) · o plano de trabalho(작업 계획서) · rastreável / rastrear(추적 가능한 / 추적하다) · o Portal da Transparência(투명성 포털) · o objeto(용도) · a coincidência / o padrão(우연 / 패턴) · a empreiteira(건설사) · a pedra fundamental(머릿돌·기공식) · o leito(병상)
 - 문법 1: 접속법 현재 — "O Supremo exige que todo esse dinheiro seja rastreável", "Pode ser que a gente precise", "Espero que ninguém escreva", "É importante que a gente não corra", "Talvez seja um adiantamento".
-- 문법 2: 비교·누적 표현 — "Uma coincidência é acaso. Duas é sorte. Três já é padrão." / "Sete de sete", "dois ou três dias depois", "mais de cinco mil reais por habitante".
-- 문법 3: 격식과 구어 — 마르쿠스의 "o Senador", "Doutora, o senhor concorda?" vs "cê é de qual século?", "Tá parecendo combinado".
+- 문법 2: 비교·누적 표현 — "Uma coincidência é acaso." / "Duas coincidências é sorte. Três coincidências já é padrão." / "Sete de sete", "dois ou três dias depois", "mais de cinco mil reais por habitante".
+- 문법 3: 격식과 구어 — 마르쿠스의 "o Senador", 베아트리스의 "Marcos, o senhor concorda com a análise?"·마르쿠스의 "doutora" vs "cê é de qual século?", "Isso tá parecendo combinado.".

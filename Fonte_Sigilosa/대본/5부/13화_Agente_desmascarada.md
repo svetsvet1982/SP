@@ -181,7 +181,7 @@
     소피: 아무도 침입 안 했어요, 변호사님. 당신들이 비밀번호를 줬잖아요.
 
 056. WESLEY: Caramba. E o pior é que ela tem razão.
-    웨슬리: 젠장. 더 최악인 건 맞는 말이라는 거야.
+    웨슬리: 젠장. 최악인 건 그 말이 맞다는 거야.
 
 057. TIAGO: Por quê, Sophie? Você sentou nesta mesa. Comeu com a gente.
     치아구: 왜요, 소피? 이 테이블에 앉았잖아요. 우리랑 밥도 먹고.
@@ -295,7 +295,7 @@
     베아트리스: 다니에우 모우라 프라치스. 보석상. 열아홉 시, 리스본행 비행기.
 
 094. ARRUDA: Esse nome não é novo pra nós. Faltava uma peça. Talvez a senhora tenha trazido.
-    아후다 경정: 그 이름은 처음이 아니에요. 한 조각이 모자랐죠. 어쩌면 변호사님이 가져오셨네요.
+    아후다 경정: 그 이름은 처음이 아니에요. 한 조각이 모자랐죠. 어쩌면 변호사님이 가져오셨는지도 모르겠네요.
 
 095. ARRUDA: Ele tem passaporte diplomático? Algum cargo na embaixada?
     아후다 경정: 외교관 여권이 있나요? 대사관에 무슨 직책이라도?
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: a inteligência corporativa(기업정보) · subcontratar(하청을 주다) · o denunciante(내부 고발자) · a notícia-crime(범죄 신고) · a contrainteligência(방첩) · a certidão de nascimento / de óbito(출생/사망 증명서) · a identidade falsa(위조 신분) · a imunidade diplomática(외교관 면책특권) · o passaporte diplomático(외교관 여권) · ser detido no embarque(탑승구에서 체포되다) · correr em sigilo(비공개로 진행되다) · o figurino(의상)
 - 문법 1: 조건법 — "Eu teria feito o mesmo", "Negar seria perda de tempo", "Eu diria que vocês vão gostar", "Eu a escreveria, se fosse jornalista", "A senhora teria documentos?"(정중한 요청).
-- 문법 2: 수동태(ser + 과거분사, 성·수 일치) — "Os e-mails foram escritos por ele", "Tudo foi copiado", "O suspeito foi detido", "Nada foi invadido", "Ele vai ser ouvido".
+- 문법 2: 수동태(ser + 과거분사, 성·수 일치) — "Os e-mails foram escritos por ele", "Tudo o que a gente apurou em três semanas foi copiado", "O suspeito foi detido", "Nada foi invadido", "Ele vai ser ouvido".
 - 문법 3: 외교적 완곡어법 — "Digamos que…", "Com todo o respeito", "Não seria do interesse de ninguém", "Em tese".

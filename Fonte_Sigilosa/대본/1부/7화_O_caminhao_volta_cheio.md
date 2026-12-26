@@ -48,7 +48,7 @@
 011. TIAGO: A senhora roubou a minha frase.
     치아구: 제 대사를 뺏으셨네요.
 
-012. HELENA: Só temos uma testemunha. Duas fontes, Tiago. A gente precisa ver com os olhos.
+012. HELENA: Só temos uma testemunha. Duas fontes, Tiago. A gente precisa ver com os próprios olhos.
     엘레나: 증인은 하나뿐이야. 출처 두 개, 치아구. 우리 눈으로 직접 봐야 해.
 
 013. ANA CLARA: Tem um jeito. O motorista do caminhão pediu demissão ontem.
@@ -469,6 +469,6 @@
 
 ## 제작 메모 (낭독하지 않음)
 - 핵심 어휘: caminhão(트럭) · saco(포대) · balança(저울) · nota(송장) · carga(짐) · descarregar(짐을 내리다) · galpão(창고) · rota(경로) · placa(번호판/간판) · atacadista(도매의) · dinheiro vivo(현금) · proibida a venda(판매 금지)
-- 문법 1: 명령법(긍정·부정) — "Pega um copo", "Fica quieto", "Não desce", "Volta pra Osasco".
-- 문법 2: 현재진행 estar + 현재분사 — "Tá gravando?", "Eles tão tirando os sacos", "Tô olhando o relógio".
-- 문법 3: 구어 축약 tá/tô/tão/pra/pros — 웨슬리·자이르의 현장 말투와 엘레나의 단정한 말투 대비.
+- 문법 1: 명령법(긍정·부정) — "Pega um copo", "fica quieto", "não desce", "Volta pra Osasco".
+- 문법 2: 현재진행 estar + 현재분사 — "tá gravando?", "Eles tão tirando os sacos", "Tô olhando o relógio".
+- 문법 3: 구어 축약 tá/tô/tão/pra/pras — 웨슬리·자이르의 현장 말투와 엘레나의 단정한 말투 대비.

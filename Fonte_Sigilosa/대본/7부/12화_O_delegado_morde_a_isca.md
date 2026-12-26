@@ -69,7 +69,7 @@
 018. RENATA: Vocês armaram uma isca pra um delegado da PF? Sem me avisar?
     헤나타: 연방경찰 경정한테 미끼를 놨다고? 나한테 말도 없이?
 
-019. TIAGO: Se eu te avisasse ontem, você registraria. E o registro ia parar na PF.
+019. TIAGO: Se eu tivesse te avisado ontem, você teria registrado. E o registro ia parar na PF.
     치아구: 어제 말했으면, 넌 기록했을 거야. 그리고 그 기록은 연방경찰로 갔겠지.
 
 020. RENATA: Tô indo pro Supremo. Não mexe em nada até eu chegar.
@@ -345,7 +345,7 @@
 110. ARRUDA: Eu vi o vídeo. Duas vezes. O delegado Leme tem quinze anos de casa.
     아후다: 영상 봤어요. 두 번. 레미 경정은 15년 근무했어요.
 
-111. ARRUDA: Se alguém me dissesse isso ontem, eu pediria provas. Hoje eu tenho.
+111. ARRUDA: Se alguém tivesse me dito isso ontem, eu teria pedido provas. Hoje eu tenho.
     아후다: 어제 누가 이 얘기를 했으면, 증거를 달라고 했을 거예요. 오늘은 있네요.
 
 112. RENATA: O juiz assinou a preventiva às oito e cinquenta. Abuso de autoridade e fraude processual.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: o mandado de busca e apreensão(압수수색 영장) · o auto de apreensão(압수 조서) · a prova ilícita(위법 증거) · a interceptação(감청) · o abuso de autoridade(직권남용) · a fraude processual(증거 조작) · a prisão preventiva(구속) · a Corregedoria(감찰) · afastar / prender(직무 정지시키다 / 구속하다) · a requisição da CPI(CPI 요청) · o pedido de resposta(반론 요청) · a conspiração política(정치적 음모) · lacrar(봉인하다)
-- 문법 1: 접속법 과거 가정문(현재 반사실) — "Se o senhor colaborasse, isso terminaria em cinco minutos", "Se eu fosse o senhor, pensaria muito", "Se alguém me dissesse isso ontem, eu pediria provas", "Se eu te avisasse ontem, você registraria".
-- 문법 2: 과거 가정(접속법 과거완료 + 조건법 완료) "Se o Leme tivesse feito um auto, teria se protegido" · como se + 접속법 과거완료 "Como se tivessem combinado", "como se alguém tivesse escrito o texto pros dois".
+- 문법 1: 접속법 과거 가정문(현재 반사실) — "Se o senhor colaborasse, isso terminaria em cinco minutos", "Se eu fosse o senhor, pensaria muito".
+- 문법 2: 과거 가정(접속법 과거완료 + 조건법 완료) "Se o Leme tivesse feito um auto, teria se protegido", "Se alguém tivesse me dito isso ontem, eu teria pedido provas", "Se eu tivesse te avisado ontem, você teria registrado" · como se + 접속법 과거완료 "Como se tivessem combinado", "como se alguém tivesse escrito o texto pros dois".
 - 문법 3: 레지스터 대비 — 경찰 관료어 "Atendendo a uma requisição da CPI", "Registrado, doutor", 직접목적 대명사 후치 "protegê-lo" vs 구어 "Tamo a trinta", "Tá na escuta?", "Não mexe em nada" · 부정사 구문 "antes de a gente bater na porta".

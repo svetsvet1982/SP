@@ -61,7 +61,7 @@
     치아구: 내가 폰을 켰어, 헤나타. 주차장에서. 그래서 킨텔라가 안 거야.
 
 016. RENATA: Se você não tivesse ligado, ela estaria no portão com aquele carro atrás.
-    헤나타: 네가 안 켰으면 그 사람은 그 차를 등에 달고 아직 정문에 서 있었겠지.
+    헤나타: 네가 안 켰으면 그 사람은 그 차를 등에 달고 아직 주차장 입구에 서 있었겠지.
 
 017. RENATA: Às oito começa o depoimento dela. Você não entra, Tiago.
     헤나타: 여덟 시에 그 사람 진술 시작이야. 넌 못 들어와, 치아구.
@@ -244,9 +244,9 @@
     아나 클라라: 경정님, 베아트리스가 이거 보냈어요. 가브리에우 서류요. 변호사 서명 끝난 거.
 
 077. GABRIEL: Você é a Ana Clara? A que se fingiu de cozinheira?
-    가브리에우: 아나 클라라 누나세요? 주방 보조로 위장했던?
+    가브리에우: 아나 클라라 누나세요? 요리사로 위장했던?
 
-078. ANA CLARA: De cozinheira, de assessora, de roteirista. Sou eu.
+078. ANA CLARA: De auxiliar de cozinha, de assessora, de roteirista. Sou eu.
     아나 클라라: 주방 보조, 보좌관, 작가. 다 나야.
 
 079. GABRIEL: Meu pai falava de você. Que você era a melhor da equipe.
@@ -298,7 +298,7 @@
     가브리에우: 아빠, 우리 다시 만날 수 있어요?
 
 095. MARCOS: Vai. Quando isso acabar. Eu te levo pra comer pão de queijo no Amâncio.
-    마르쿠스: 만나지. 이게 끝나면. 아만시우네 데려가서 팡 지 케이주 사 줄게.
+    마르쿠스: 만나지. 이게 끝나면. 아만시우네 데려가서 빵지케이주 사 줄게.
 
 096. WESLEY: Escolhe outra padaria, Marcos. Essa aí já tem foto demais.
     웨슬리: 다른 빵집 골라요, 마르쿠스. 거긴 이미 사진이 너무 많아.

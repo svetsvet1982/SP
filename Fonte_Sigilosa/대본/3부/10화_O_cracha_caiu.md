@@ -39,7 +39,7 @@
 008. TIAGO: Ótimo. E a Dona Cida? Alguém falou com ela depois do hotel?
     치아구: 좋아. 도나 시다는? 호텔 일 이후로 누가 통화했어?
 
-009. HELENA: Eu falei. Ela saiu do hotel e foi dormir na casa de uma prima, em Taguatinga.
+009. HELENA: Falei. Ela saiu do hotel e foi dormir na casa de uma prima, em Taguatinga.
     엘레나: 내가 했어. 호텔에서 나와서 타과칭가에 있는 사촌 집에서 잤대.
 
 010. WESLEY: E aquele cara do saguão? Ficou lá sentado até meia-noite. Eu vi.
@@ -124,7 +124,7 @@
     산드라: 무슨 병원?
 
 037. THAÍS: Ele disse "o hospital de São Miguel da Vereda". Duzentos leitos.
-    타이스: 「상미겔 다 베레다 병원」이라고 했어요. 200병상짜리.
+    타이스: 「상 미게우 다 베레다 병원」이라고 했어요. 200병상짜리.
 
 038. SANDRA: Responda o de sempre, Thaís. Carla, qual é a resposta padrão pra imprensa?
     산드라: 늘 하던 대로 답해, 타이스. 카를라, 기자한테 하는 기본 답변이 뭐지?
@@ -145,7 +145,7 @@
     바헤투: 그 고이아니아 블로거는 뭐야? 어디서 굴러온 애송이야?
 
 044. SANDRA: Ninguém, Deputado. Já resolvemos. Ele vai verificar e retornar.
-    산드라: 아무것도 아닙니다, 의원님. 처리했어요. 알아보고 연락한다고 해 뒀습니다.
+    산드라: 아무것도 아닙니다, 의원님. 처리했어요. 이제 그쪽이 알아보고 연락하겠죠.
 
 045. BARRETO: Ótimo. E a moça nova? Já sabe fazer café ou só sabe sorrir?
     바헤투: 좋아. 그리고 새로 온 아가씨는? 커피는 탈 줄 알아, 아니면 웃을 줄만 알아?
@@ -181,7 +181,7 @@
     아나 클라라: 명함이요? 치과 거겠죠.
 
 056. SANDRA: Não é do dentista. "Ana Clara Vieira. Repórter. Agência Lume. São Paulo."
-    산드라: 치과 아닌데. 「아나 클라라 비에이라. 기자. 아젠시아 루미. 상파울루.」
+    산드라: 치과 아닌데. 「아나 클라라 비에이라. 기자. 루미 에이전시. 상파울루.」
 
 057. ANA CLARA: Ah, isso. Nossa, eu esqueci completamente disso.
     아나 클라라: 아, 그거요. 세상에, 완전히 까먹고 있었네요.
@@ -223,7 +223,7 @@
     아나 클라라: 완전 딴판이죠. 버스 한 번 안 타 본 얼굴이었어요.
 
 070. SANDRA: Agência Lume... Eu conheço esse nome. Foi esse pessoal que pediu entrevista ao Senador.
-    산드라: 아젠시아 루미… 아는 이름인데. 상원의원님께 인터뷰 요청한 그 사람들이야.
+    산드라: 루미 에이전시… 아는 이름인데. 상원의원님께 인터뷰 요청한 그 사람들이야.
 
 071. ANA CLARA: É mesmo? Então eles tão rondando o gabinete. Que perigo.
     아나 클라라: 정말요? 그럼 의원실 주변을 맴돌고 있는 거네요. 위험하다.

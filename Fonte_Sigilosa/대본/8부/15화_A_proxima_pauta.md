@@ -292,7 +292,7 @@
     쥴리아: 나도 해도 돼요? 인턴이지만 식구잖아요.
 
 093. RENATA: Pode, filha.
-    헤나타: 해도 돼, 딸.
+    헤나타: 해도 돼, 우리 딸.
 
 094. JÚLIA: À Lume, que me ensinou a desconfiar. E ao meu pai, que pergunta demais.
     쥴리아: 의심하는 법을 가르쳐 준 루미에게. 그리고 질문이 너무 많은 우리 아빠에게.

@@ -9,7 +9,7 @@
 > - 반영 현안: 외국 정부의 관세·제재 압박 — 대사의 웃는 건배사 "통과되지 않으면 교역이 '재검토'될 수도" · 탄소 상쇄 그린워싱 — "토지 등기는 연필로 쓰였다" · 원주민 보호구역 '연구 채굴' 조문 · 외국 정보기관의 브라질 신분 세탁 요원(어린 시절만 흐릿한 보석상)
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(문서·녹취 낭독 예외 최대 2회, 25단어 이내).
-> - 이번 화의 복선: 위장명 「Tomás Reis」 — 마르쿠스가 이틀 만에 초대 명단에 올림, "어딜 가나 내 사람이 있다"(→7부, 설명 금지) · 탈출 암호 「비」(쓰이지 않음) · 발라다리스와 모니카는 치아구의 얼굴을 앎 — 마르쿠스가 발라다리스를 등 돌려 세움 · 헨리크 "숲의 땅은 현지 파트너 소유", "등기는 연필로"(→14화 grilagem) · 헨리크 "그 교수는 건설적이지 않았다"(→7·8화 루시아) · 대사 "교역 재검토"(→14화 관세 카드) · 프라치스 — 완벽한 브라질리아 말투("véi", "massa", 아자 술 108 블록), 고이아스의 이름 없는 작은 동네, "갓난아기 때 떠났다", 학교는 "여러 군데" — 세 번 말을 돌림(→10화 1989년 생후 8개월 사망 아이) · 프라치스 "모니카 시계는 제네바 물건", 헨리크는 단골 손님, 금박 글씨 명함을 주고 치아구의 번호를 받아 감, "마르캉은 늘 중요한 사람 곁에" · 안데르스 "우리 전에 만난 적 있다, 라구 술"(3부 8화) — "숲은 투표를 안 한다" · 마르쿠스 "다니에우징은 10년째 리셉션마다" · 명함 열한 장 · 마르쿠스가 USB 전달 순간 국장 바로 옆에 등 돌리고 서 있음(→7화 "명함처럼 보였다", 설명 금지) · 훅: 모니카 국장이 헨리크에게 작은 검은 USB를 건넴(웨슬리가 테라스 창으로 4장 촬영, 치아구는 바 거울로 목격 →14화 공개)
+> - 이번 화의 복선: 위장명 「Tomás Reis」 — 마르쿠스가 이틀 만에 초대 명단에 올림, "어딜 가나 내 사람이 있다"(→7부, 설명 금지) · 탈출 암호 「비」(쓰이지 않음) · 발라다리스와 모니카는 치아구의 얼굴을 앎 — 마르쿠스가 발라다리스를 등 돌려 세움 · 헨리크 "숲의 땅은 현지 파트너 소유", "등기는 연필로"(→14화 grilagem) · 헨리크 "그 교수는 건설적이지 않았다"(→7·8화 루시아) · 대사 "교역 재검토"(→14화 관세 카드) · 프라치스 — 완벽한 브라질리아 말투("véi", "candango", 아자 술 108 블록), 고이아스의 이름 없는 작은 동네, "갓난아기 때 떠났다", 학교는 "여러 군데" — 세 번 말을 돌림(→10화 1989년 생후 8개월 사망 아이) · 프라치스 "모니카 시계는 제네바 물건", 헨리크는 단골 손님, 금박 글씨 명함을 주고 치아구의 번호를 받아 감, "마르캉은 늘 중요한 사람 곁에" · 안데르스 "우리 전에 만난 적 있다, 라구 술"(3부 8화) — "숲은 투표를 안 한다" · 마르쿠스 "다니에우징은 10년째 리셉션마다" · 명함 열한 장 · 마르쿠스가 USB 전달 순간 국장 바로 옆에 등 돌리고 서 있음(→7화 "명함처럼 보였다", 설명 금지) · 훅: 모니카 국장이 헨리크에게 작은 검은 USB를 건넴(웨슬리가 테라스 창으로 4장 촬영, 치아구는 바 거울로 목격 →14화 공개)
 
 ---
 
@@ -244,7 +244,7 @@
     치아구: 토마스 헤이스입니다. 반갑습니다. 외교관이세요?
 
 077. PRATES: Que nada. Joalheiro. Loja no Lago Sul. Pedra brasileira pra cliente estrangeiro.
-    프라치스: 무슨요. 보석상이에요. 라구 술에 가게가 있어요. 외국 손님한테 브라질 보석 팔죠.
+    프라치스: 에이, 아니에요. 보석상이에요. 라구 술에 가게가 있어요. 외국 손님한테 브라질 보석 팔죠.
 
 078. PRATES: Venho a toda recepção. Diplomata adora levar uma esmeralda pra casa.
     프라치스: 리셉션마다 와요. 외교관들은 에메랄드 하나씩 집에 가져가는 걸 좋아하거든요.
@@ -426,8 +426,8 @@
 137. TIAGO: Daqui a pouco, Daniel. Tô esperando um amigo.
     치아구: 이따가요, 다니에우. 친구 기다리는 중이라서요.
 
-138. PRATES: O Marcão? Tá ali na coluna, do lado da diretora. Sempre perto de quem importa, né?
-    프라치스: 마르캉? 저기 기둥에 있네, 국장 옆에. 늘 중요한 사람 곁에 있다니까, 그쵸?
+138. PRATES: O Marcão? Tá na coluna, do lado da diretora. Sempre perto de quem importa, né?
+    프라치스: 마르캉? 기둥 쪽에 있네, 국장 옆에. 늘 중요한 사람 곁에 있다니까, 그쵸?
 
 139. TIAGO: É. Sempre.
     치아구: 네. 늘 그렇죠.
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: a embaixada / a recepção(대사관 / 리셉션) · o corpo diplomático · o adido(주재관) · o setor comercial(상무과) · a lista de convidados(초대 명단) · o brinde / brindar(건배 / 건배하다) · a revisão do comércio(교역 재검토) · a tarifa(관세) · a compensação de carbono / a certificadora(탄소 상쇄 / 인증기관) · a questão fundiária / o registro de terra(토지 문제 / 토지 등기) · o joalheiro(보석상) · o ponto(이어피스)
 - 문법 1: 조건법의 외교적 완곡 — "o nosso comércio poderia passar por uma revisão", "Seria um prazer enviar o relatório", "Eu diria que os dois", "Ele nunca faria uma ameaça"; "Gostaríamos de agradecer…"(정중한 바람)
-- 문법 2: 수동태(ser + 과거분사) — "Cada tonelada é compensada por árvores", "os registros de terra foram escritos a lápis", "o marco será aprovado", "se não for aprovado"(접속법 미래 수동)
-- 언어 대비: 외국인 화자(헨리크·대사·안데르스)의 격식체("Com todo o respeito", "Digamos que…", "Seria um prazer") vs 프라치스의 너무 완벽한 브라질리아 구어("véi", "massa", "candango", "o Plano", "superquadra")
+- 문법 2: 수동태(ser + 과거분사) — "Cada tonelada que nós extraímos é compensada por árvores", "os registros de terra aqui foram escritos a lápis", "o marco será aprovado", "se não for aprovado"(접속법 미래 수동)
+- 언어 대비: 외국인 화자(헨리크·대사·안데르스)의 격식체("Com todo o respeito", "Digamos que…", "Seria um prazer") vs 프라치스의 너무 완벽한 브라질리아 구어("véi", "candango", "o Plano", "superquadra")

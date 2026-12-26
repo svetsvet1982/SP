@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 8부 9화 · 서사 기능: 개인적 최대 위기
-> - 배경: 8화 직후 오후 2시 50분, 센트루 베아트리스 법률사무소(헤나타의 전화) → 오후 3시 반, 「Colégio Jardim das Acácias」 교무실(헤나타·베라·로레나) · 지하철 아나 호자 역 출구(치아구·웨슬리) · 베아트리스 사무실(지구·엘레나·베아트리스, 스피커폰) → 오후 5시 20분~42분, 비르케이루 거리 일대 · 쥴리아 휴대폰의 마지막 위치 → 오후 5시 50분, 벨라비스타 1층 「Bar do Zé」 창고
+> - 배경: 8화 직후 오후 2시 50분, 센트루 베아트리스 법률사무소(헤나타의 전화) → 오후 3시 반, 「Colégio Jardim das Acácias」 교무실(헤나타·베라·로레나) · 지하철 아나 호자 역 출구(치아구·웨슬리) · 베아트리스 사무실(지구·엘레나·베아트리스, 스피커폰) → 오후 5시 20분~42분, 베르게이루 거리 일대 · 쥴리아 휴대폰의 마지막 위치 → 오후 5시 50분, 벨라비스타 1층 「Bar do Zé」 창고
 > - 등장인물: TIAGO, RENATA(전화 → 바), WESLEY, BEATRIZ, HELENA, DIGO, VERA, LORENA(쥴리아의 친구), ARRUDA(전화), ANA CLARA(전화), ZÉ(전화 → 바), JÚLIA
 > - 반영 현안: 불법 위치추적 감시 「Farol」과 기자 가족 — 미성년 자녀를 겨냥한 '경고' 게시물 · 위치 공유가 보호이자 노출이 되는 역설 · 실종 신고 초기 대응(공공장소·사람 많은 곳·가족 위치 앱) · 미성년자 보호(안전 수위: 납치·폭력 없음, 긴장만)
 > - 난이도: C1 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
@@ -172,7 +172,7 @@
     치아구: 말해.
 
 053. DIGO: "sol.de.sampa". Foto de pôr do sol. Parado desde a sua convocação. Hoje, às duas.
-    지구: 「sol.de.sampa」. 노을 사진 계정. 당신 소환 이후로 잠잠했어요. 오늘 두 시에.
+    지구: 「sol.de.sampa」. 노을 사진 계정. 치아구 소환 이후로 잠잠했어요. 오늘 두 시에.
 
 054. DIGO: O portão do colégio. "Boa tarde, filha de jornalista." Quarenta curtidas. Todas de robô.
     지구: 학교 정문. 「안녕, 기자 딸.」 좋아요 마흔 개. 전부 봇이에요.
@@ -301,7 +301,7 @@
     아나 클라라: 맡겨요. 올 때까지 있을게요. 자정이 되더라도요.
 
 096. WESLEY: Cinco e vinte, Tiago. Rodei a Vergueiro inteira. Fui até o Centro Cultural.
-    웨슬리: 다섯 시 이십 분이에요, 치아구. 비르케이루 거리 전부 돌았어요. 문화센터까지 갔어요.
+    웨슬리: 다섯 시 이십 분이에요, 치아구. 베르게이루 거리 전부 돌았어요. 문화센터까지 갔어요.
 
 097. WESLEY: Biblioteca, rampa, jardim. Nada. Se ela fez o que eu disse, não ficou parada.
     웨슬리: 도서관, 경사로, 정원. 없어요. 내가 말한 대로 했다면 한곳에 가만있진 않았을 거예요.
@@ -462,7 +462,7 @@
 149. TIAGO: Mostrar o quê, Ju?
     치아구: 뭘 보여 줘, 주?
 
-150. JÚLIA: Pai, eu tirei foto do homem que me seguiu. Do jeito que o Wesley me ensinou.
+150. JÚLIA: Pai, tirei foto do homem que me seguiu. Do jeito que o Wesley me ensinou.
     쥴리아: 아빠, 나를 따라온 남자 사진 찍었어. 웨슬리 아저씨한테 배운 대로.
 
 ---

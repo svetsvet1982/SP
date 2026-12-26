@@ -91,7 +91,7 @@
     웨슬리: 지구한테 전화해. 치아구 들어가기 전에 다 알고 싶어 했잖아.
 
 026. ANA CLARA: Digo? Tá no viva-voz. Eles tão indo pro terminal. Hoje é o dia inteiro.
-    아나 클라라: 지구? 스피커폰이야. 터미널 가는 중이야. 오늘은 하루 종일이래.
+    아나 클라라: 지구? 스피커폰이에요. 터미널 가는 중이에요. 오늘은 하루 종일이래요.
 
 027. DIGO: Beleza. E o navio?
     지구: 좋아. 배는?
@@ -118,7 +118,7 @@
     지구: 펠리피, 일하게 둬. 아나, 치아구가 보내는 사진은 다 나한테 보내.
 
 035. ANA CLARA: Combinado. Tchau, gente.
-    아나 클라라: 알았어. 끊을게.
+    아나 클라라: 알았어요. 끊을게요.
 
 036. ODAIR: Lemos, você fuma?
     오다이르: 레무스, 담배 피워요?
@@ -280,22 +280,22 @@
     아나 클라라: 스피커폰으로 듣고 있어요. 말해요.
 
 089. TIAGO: Digo, me dita os catorze números. Rápido. Eu digito aqui.
-    치아구: 지구, 열네 개 번호 불러 줘요. 빨리. 여기서 칠게요.
+    치아구: 지구, 열네 개 번호 불러 줘. 빨리. 여기서 칠게.
 
 090. DIGO: Primeiro: FRLU 317029.
     지구: 첫 번째. FRLU 317029.
 
 091. TIAGO: Entrada: 26.900. Repesagem: 27.110. Mais duzentos e dez. Próximo.
-    치아구: 반입 2만 6900. 재계량 2만 7110. 210 늘었어요. 다음.
+    치아구: 반입 2만 6900. 재계량 2만 7110. 210 늘었어. 다음.
 
 092. DIGO: Vou mandar a lista inteira no seu celular. É mais rápido.
     지구: 목록 통째로 휴대폰에 보낼게요. 그게 빨라요.
 
 093. TIAGO: Recebi. Digitando... Mais cento e noventa. Mais duzentos e cinco. Mais duzentos.
-    치아구: 받았어요. 치는 중… 190 늘고. 205 늘고. 200 늘고.
+    치아구: 받았어. 치는 중… 190 늘고. 205 늘고. 200 늘고.
 
 094. TIAGO: Os catorze, Digo. Todos repesados antes do navio. Todos com uns duzentos quilos a mais.
-    치아구: 열네 개 전부예요, 지구. 다 출항 전에 재계량됐고. 다 200킬로쯤 늘었어요.
+    치아구: 열네 개 전부야, 지구. 다 출항 전에 재계량됐고. 다 200킬로쯤 늘었어.
 
 095. DIGO: Lacre trocado e duzentos quilos a mais. A mesma história, catorze vezes.
     지구: 봉인 바뀌고 200킬로 늘고. 같은 이야기가 열네 번.
@@ -454,7 +454,7 @@
     치아구: 그리고 내 정식 출입증은 그 보안 쪽에 달렸다고.
 
 147. ANA CLARA: Então quem decide se você fica é essa empresa.
-    아나 클라라: 그럼 당신이 남을지 말지는 그 회사가 정하는 거네요.
+    아나 클라라: 그럼 치아구 씨가 남을지 말지는 그 회사가 정하는 거네요.
 
 148. WESLEY: Dei zoom, mas tem reflexo. Tiago, lê você. Tá em cima da sua cabeça.
     웨슬리: 줌 했는데 햇빛이 반사돼요. 치아구, 직접 읽어 봐요. 머리 바로 위에 있어요.
@@ -469,6 +469,6 @@
 
 ## 제작 메모 (낭독하지 않음)
 - 핵심 어휘: balança — 저울 / pesagem·repesagem — 계량·재계량 / tíquete de pesagem — 계량표 / peso bruto — 총중량 / crachá (provisório) — (임시) 출입증 / portão·portaria — 게이트·출입구 / catraca — 개찰구 / pátio — 야적장 / cais — 부두 / guindaste — 크레인 / convés — 갑판 / porão — 화물칸 / fiscal — 세관원
-- 문법 포인트 1: 완료과거 vs 미완료과거 — "Eu carregava saco… Depois virei conferente", "Antes a gente via a carga"(옛 습관·배경) vs "Mudou de empresa no ano passado", "Ontem você só olhou pro chão", "Ele foi embora"(한 번의 사건).
+- 문법 포인트 1: 완료과거 vs 미완료과거 — "Eu carregava saco, igual ao seu pai", "Antes a gente via a carga"(옛 습관·배경) vs "Mudou de empresa no ano passado", "Ontem você só olhou pro chão", "Ele foi embora"(한 번의 사건).
 - 문법 포인트 2: ir + 부정사와 진행형 — "Vou tirar uma foto", "Vou buscar o carro", "Vou mandar a lista", "Tô indo pra portaria", "tô apagando".
-- 문법 포인트 3: 강조 "quem … sou eu / é essa empresa" — "Quem se complica sou eu", "Quem decide se você fica é essa empresa".
+- 문법 포인트 3: 강조 "quem … sou eu / é essa empresa" — "quem se complica sou eu", "quem decide se você fica é essa empresa".

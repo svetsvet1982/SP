@@ -58,7 +58,7 @@
     엘레나: 의원실 나흘째. 노란 폴더는 아직 서랍에 있대. 닫힌 채로.
 
 015. TIAGO: Ótimo. Que continue fechada. Por enquanto.
-    치아구: 좋네요. 계속 닫혀 있으라죠. 당분간은.
+    치아구: 좋네요. 계속 닫혀 있으면 좋겠네요. 당분간은.
 
 016. HELENA: Hoje você só escuta. Deixa ele falar. Gente poderosa adora falar.
     엘레나: 오늘은 듣기만 해. 그 사람이 말하게 둬. 권력자들은 말하는 걸 좋아해.
@@ -88,10 +88,10 @@
     마르쿠스: 의원님. 하나도 안 변하셨네요.
 
 025. VALADARES: Mudo, sim. Mais cabelo branco, menos paciência. E você, quem é?
-    발라다리스: 변했지. 흰머리는 늘고 참을성은 줄고. 그리고 자네는 누구죠?
+    발라다리스: 변했지. 흰머리는 늘고 참을성은 줄고. 그리고 이쪽은 누구죠?
 
 026. WESLEY: Wesley Santos. Fotógrafo da Agência Lume.
-    웨슬리: 웨슬리 산투스입니다. 아젠시아 루미 사진기자예요.
+    웨슬리: 웨슬리 산투스입니다. 루미 에이전시 사진기자예요.
 
 027. VALADARES: Wesley! As fotos do porto. O guindaste no nevoeiro. Bonita demais.
     발라다리스: 웨슬리! 항구 사진들. 안개 속 크레인. 정말 아름다웠어요.
@@ -421,7 +421,7 @@
     발라다리스: 「생각해 보겠습니다.」 벌써 브라질리아처럼 말하네. 일주일만 더 있으면 보좌관 되겠어.
 
 136. TIAGO: Deus me livre, Senador.
-    치아구: 맙소사요, 의원님.
+    치아구: 절대 사양입니다, 의원님.
 
 137. VALADARES: Ha! Leva um livro. Machado. Presente. Pra viagem de volta a São Paulo.
     발라다리스: 하! 책 한 권 가져가요. 마샤두. 선물이에요. 상파울루 돌아가는 길에 읽게.
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: o Senador(상원의원) · a assessoria de imprensa(공보실) · as transferências especiais(특별 이전금 = emendas Pix) · o plano de trabalho(사업 계획) · fiscalizar(감시하다) · rastreável(추적 가능한) · a bancada(의원 모임) · o lobby(로비) · a Esplanada(에스플라나다) · o coador de pano(천 커피 필터) · a prudência(신중함) · "a sós"(단둘이)
 - 문법 1: 접속법 현재 — "Espero que o senhor entenda a origem", "É fundamental que o povo saiba", "Espero que ela seja bem escrita", "Que não atrapalhe ninguém", "É importante que o senhor saiba com quem anda", "Mandou que tudo seja rastreável".
-- 문법 2: 미래·조건 — "O senhor terá uma bela matéria"(격식체 단순미래), "Se fosse aqui, votaria", "Pouca gente teria"(조건법 맛보기).
+- 문법 2: 미래·조건 — "O senhor terá uma bela matéria"(격식체 단순미래), "se fosse aqui, votaria", "Pouca gente teria"(조건법 맛보기).
 - 문법 3: 격식 호칭과 친밀 호칭의 섞임 — 발라다리스는 "o senhor"와 "Tiago", "meu filho", "Marcão"을 오가며 거리를 조절한다; 치아구는 끝까지 "Senador".

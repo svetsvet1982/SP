@@ -357,8 +357,8 @@
 114. WESLEY: O Toninho que tremia quando a gente perguntou das empresas.
     웨슬리: 우리가 업체 얘기 물었을 때 덜덜 떨던 그 토니뉴.
 
-115. TIAGO: E aquela carta na mesa dele: "Ao presidente da Associação Nacional dos Aposentados Unidos."
-    치아구: 그리고 그 사람 책상 위에 있던 편지. "전국은퇴자연합회 대표 귀하."
+115. TIAGO: E aquela carta no balcão dele: "Representante da Associação Nacional dos Aposentados Unidos."
+    치아구: 그리고 그 사람 카운터 위에 있던 편지. "전국은퇴자연합회 대표 귀하."
 
 116. HELENA: Um borracheiro presidente de uma associação nacional. Que carreira, hein.
     엘레나: 타이어 수리공이 전국 단체 대표라. 출세했네.
@@ -381,7 +381,7 @@
 122. HELENA: A Beatriz tem razão. Um dia você vai ter que contar a verdade pra ela.
     엘레나: 베아트리스 말이 맞아. 언젠가는 그분한테 사실대로 말해야 해.
 
-123. ANA CLARA: Eu sei. Mas se eu contar agora, ela perde o emprego. Ou eu perco a matéria.
+123. ANA CLARA: Eu sei. Mas se eu contar agora, ela perde o emprego. Ou perco a matéria.
     아나 클라라: 알아요. 근데 지금 말하면 그분이 일자리를 잃거나, 제가 기사를 잃어요.
 
 124. TIAGO: Ninguém perde nada hoje. Hoje a gente só entende o tamanho disso.
@@ -469,6 +469,6 @@
 
 ## 제작 메모 (낭독하지 않음)
 - 핵심 어휘: assinatura/assinar(서명/서명하다) · contrato(계약) · funcionário público(공무원) · salário(월급) · protocolo(민원 접수 번호) · reclamação(민원·불만) · aposentado/aposentadoria(연금 수급자/연금) · extrato(명세서) · desconto(공제) · mensalidade(월 회비) · associação(단체·협회) · autorizar(동의하다)
-- 문법 1: 완료과거(pretérito perfeito) — "Ele assinou", "Liguei", "Ninguém autorizou", "Mandei pro Digo".
+- 문법 1: 완료과거(pretérito perfeito) — "ele assinou", "Liguei", "nunca autorizou nada", "Mandei pro Digo".
 - 문법 2: o senhor/a senhora 존칭 — 민원실 직원·공무원·노인 앞의 치아구와 아나 클라라 vs 팀 안의 você.
 - 문법 3: 숫자 읽기 — cinquenta e oito, dois mil e oitenta e oito, quatrocentos mil, quarenta mil.

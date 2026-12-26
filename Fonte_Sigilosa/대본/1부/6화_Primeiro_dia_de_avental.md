@@ -470,5 +470,5 @@
 ## 제작 메모 (낭독하지 않음)
 - 핵심 어휘: avental — 앞치마 / touca — 위생모 / crachá — 사원증 / balança — 저울 / pesar·pesagem — 달다·계량 / folha de pesagem — 계량 장부 / prancheta — 서류판 / caminhão·doca — 트럭·하역장 / câmara fria — 냉동실 / novata — 신참 / turno·intervalo — 근무 교대·쉬는 시간 / sobrar — 남다
 - 문법 포인트 1: 수동태 맛보기 — "A carne já foi pesada", "Aqui tudo é pesado duas vezes"(ser + 과거분사).
-- 문법 포인트 2: 명령법 연쇄(구어 tu형) — "Lava até o cotovelo", "Pega desse lado", "Faz o que eu faço e não pensa muito", "Você não pergunta"(평서형으로 내리는 명령).
-- 문법 포인트 3: 관용 표현 — "Não é da sua conta"(네 알 바 아니다; 시리즈 말버릇 "Quem paga a conta?"와 conta의 다른 쓰임 비교), "Ele late, mas morde pouco".
+- 문법 포인트 2: 명령법 연쇄(구어 tu형) — "Lava até o cotovelo", "Pega desse lado", "Faz o que eu faço e não pensa muito", "você não pergunta"(평서형으로 내리는 명령).
+- 문법 포인트 3: 관용 표현 — "não é da sua conta"(네 알 바 아니다; 시리즈 말버릇 "Quem paga a conta?"와 conta의 다른 쓰임 비교), "Ele late, mas morde pouco".

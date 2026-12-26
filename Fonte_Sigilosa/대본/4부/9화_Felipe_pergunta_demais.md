@@ -31,7 +31,7 @@
     아나 클라라: 모든 직원이 아니었어요. '다나카'라고 했어요. 만나기도 전에 이름을 알았다고요.
 
 006. DIGO: O Fred deve ter falado de mim. Ele fala das minhas planilhas pra todo mundo.
-    지구: 프레드가 제 얘길 했겠죠. 제 스프레드시트 얘길 다들한테 하니까.
+    지구: 프레드가 제 얘길 했겠죠. 제 스프레드시트 얘길 아무한테나 하니까.
 
 007. HELENA: Pode ser. Mas um homem como aquele não guarda nome de analista júnior.
     엘레나: 그럴 수도. 하지만 그런 사람은 주니어 애널리스트 이름을 기억해 두지 않아.
@@ -241,10 +241,10 @@
     엘레나: 그럴지도. 아니면 우리 얘기였거나. 루미 안에 있는 누군가.
 
 076. ZÉ: Dois cafés. Bem fortes, que a cara de vocês tá pedindo.
-    제: 커피 두 잔. 아주 진하게, 두 분 얼굴이 그걸 원하네.
+    제: 커피 두 잔. 아주 진하게요. 두 분 얼굴이 그걸 원하네요.
 
-077. ZÉ: Tudo bem. Ô, e aquele menino de vocês, o Felipe? Que educação.
-    제: 알았어요. 아, 그리고 거기 그 애, 펠리피 말이에요. 참 예의 바르더라.
+077. ZÉ: Ô, e aquele menino de vocês, o Felipe? Que educação.
+    제: 아, 그리고 거기 그 애, 펠리피 말이에요. 참 예의 바르더라.
 
 078. HELENA: Educado, sim. Por quê, Zé?
     엘레나: 예의 바르지. 왜, 제?

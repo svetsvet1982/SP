@@ -19,7 +19,7 @@
     치아구: 「금은 비행기로 나가요. 누구 비행기인지는 다들 알아요.」
 
 002. TIAGO: O Gilberto disse isso ontem e virou pro lado. Dormiu na hora.
-    치아구: 지우베르투가 어제 그 말 하고는 돌아눕더라. 바로 잠들었어.
+    치아구: 지우베르투가 어제 그 말 하고는 돌아눕더라고요. 바로 잠들었어요.
 
 003. HELENA: Ele não precisava dizer o nome. A gente sabe qual é o avião.
     엘레나: 이름은 말할 필요도 없었지. 어느 비행기인지 우린 알잖아.
@@ -36,11 +36,11 @@
 007. ZÉ: Trinta anos tomando cachaça no meu balcão. E fui eu que servi aquela.
     제: 30년을 내 카운터에서 카샤사를 마셨는데. 그 잔을 따라 준 게 나야.
 
-008. WESLEY: Não foi culpa sua, Zé. Você comprou do fornecedor de sempre.
-    웨슬리: 아저씨 잘못 아니에요. 늘 사던 납품업자한테 산 거잖아요.
+008. WESLEY: Não foi culpa sua, Zé. Você comprou como sempre compra.
+    웨슬리: 아저씨 잘못 아니에요. 늘 하던 대로 산 거잖아요.
 
-009. ZÉ: Do fornecedor de sempre, com preço de nunca. Eu devia ter desconfiado.
-    제: 늘 사던 데서, 처음 보는 가격으로. 의심했어야 했는데.
+009. ZÉ: Como sempre, com preço de nunca. Eu devia ter desconfiado.
+    제: 늘 하던 대로, 처음 보는 가격으로. 의심했어야 했는데.
 
 010. HELENA: Zé, a gente vai descobrir de onde veio aquela garrafa. Prometo.
     엘레나: 제, 그 병이 어디서 왔는지 우리가 밝혀낼게. 약속해.
@@ -153,7 +153,7 @@
 046. ZÉ: Não é. Nada disso é justo.
     제: 반칙이지. 이 모든 게 다 반칙이야.
 
-047. DIGO: E aquela chamada com Ararirá. As crianças com mercúrio no sangue.
+047. DIGO: E aquela chamada com a Ararirá. As crianças com mercúrio no sangue.
     지구: 아라리라랑 한 그 영상통화도요. 피에 수은이 든 아이들.
 
 048. DIGO: Tá bom. Tá bom! Eu vou. Mas com condições.
@@ -193,7 +193,7 @@
     치아구: 다나카. 상파울루 전화번호부마다 다나카가 있어.
 
 060. ANA CLARA: E Rafael na frente. Rafael Tanaka. Cara de quem corre no Ibirapuera às seis.
-    아나 클라라: 앞에 하파엘. 하파엘 다나카. 새벽 여섯 시에 이비라푸에라 뛰는 얼굴.
+    아나 클라라: 앞에 하파에우. 하파에우 다나카. 새벽 여섯 시에 이비라푸에라 뛰는 얼굴.
 
 061. LETÍCIA: Boa tarde. O senhor do bar disse que eu ia achar vocês aqui em cima.
     레치시아: 안녕하세요. 바 사장님이 위층에 가면 있을 거라더군요.
@@ -223,7 +223,7 @@
     레치시아: 자, 시작하죠. 난 프레드, 당신 미래의 팀장이에요. 똑바로 앉아요.
 
 070. LETÍCIA: "E aí, Rafael. Me conta tua trajetória. Em dois minutos. Tô com um call."
-    레치시아: 「그래, 하파엘. 커리어 얘기 좀 해 봐. 2분 안에. 나 콜 있어.」
+    레치시아: 「그래, 하파에우. 커리어 얘기 좀 해 봐. 2분 안에. 나 콜 있어.」
 
 071. DIGO: Bom, eu gosto muito de números e trabalhei com análise de dados...
     지구: 음, 전 숫자를 아주 좋아하고 데이터 분석 일을 했고…
@@ -259,10 +259,10 @@
     레치시아: 완벽해요. 혹시 은행에서 일하셨어요?
 
 082. HELENA: Fui correspondente em Londres. Lá eles falam assim, só que sem o português.
-    엘레나: 런던 특파원이었어. 거기선 그렇게 말하지, 포르투갈어만 빼고.
+    엘레나: 런던 특파원이었어요. 거기선 그렇게 말하죠, 포르투갈어만 빼고.
 
 083. LETÍCIA: Agora você, Rafael. Se o Fred perguntar do seu último emprego, você diz o quê?
-    레치시아: 이제 당신, 하파엘. 프레드가 지난 직장을 물으면 뭐라고 할 거예요?
+    레치시아: 이제 당신, 하파에우. 프레드가 지난 직장을 물으면 뭐라고 할 거예요?
 
 084. DIGO: Que eu trabalhava numa... consultoria de dados? Pequena?
     지구: 데이터… 컨설팅에서 일했다고요? 작은 데?
@@ -295,7 +295,7 @@
     레치시아: 인사팀 파울라가 나한테 빚이 있어요. 휴가를 두 번 대신 메워 줬거든요.
 
 094. LETÍCIA: Próxima pergunta. "Rafael, por que a Aurora?"
-    레치시아: 다음 질문. 「하파엘, 왜 오로라지?」
+    레치시아: 다음 질문. 「하파에우, 왜 오로라지?」
 
 095. DIGO: Porque... eu quero entender de onde vem o ouro de vocês?
     지구: 왜냐하면… 당신들 금이 어디서 오는지 알고 싶어서요?
@@ -304,10 +304,10 @@
     레치시아: 축하해요. 채용되기도 전에 잘렸어요.
 
 097. ANA CLARA: Digo! Pensa no Rafael. O que o Rafael quer?
-    아나 클라라: 지구! 하파엘을 생각해요. 하파엘은 뭘 원해요?
+    아나 클라라: 지구! 하파에우을 생각해요. 하파에우은 뭘 원해요?
 
 098. DIGO: O Rafael quer... um bônus gordo e um apartamento na Vila Olímpia.
-    지구: 하파엘은… 두둑한 보너스랑 빌라 올림피아 아파트를 원해요.
+    지구: 하파에우은… 두둑한 보너스랑 빌라 올림피아 아파트를 원해요.
 
 099. LETÍCIA: Agora sim. Fala isso com cara de quem nunca andou de ônibus.
     레치시아: 이제 됐네. 버스 한 번도 안 타 본 얼굴로 말해요.
@@ -322,10 +322,10 @@
     펠리피: 여러분, 이력서 제가 도와도 될까요? 대학 때 동기들 거 전부 제가 만들었어요.
 
 103. DIGO: Sério? Eu ia fazer no Word mesmo. Fonte Arial.
-    지구: 진짜? 난 그냥 워드로 하려고 했는데. 아리알 폰트로.
+    지구: 진짜? 난 그냥 워드로 하려고 했는데. 에어리얼 폰트로.
 
 104. LETÍCIA: Arial? Na Faria Lima? Ninguém nem abre.
-    레치시아: 아리알? 파리아 리마에서? 아무도 안 열어 봐요.
+    레치시아: 에어리얼? 파리아 리마에서? 아무도 안 열어 봐요.
 
 105. FELIPE: Deixa comigo. Uma página, fundo branco, fonte moderna. Tipo currículo de banco.
     펠리피: 맡겨 주세요. 한 장, 흰 배경, 모던한 폰트. 은행 이력서 스타일로요.
@@ -358,13 +358,13 @@
     펠리피: 그럼요, 그럼요. 그냥 돕고 싶었어요.
 
 115. HELENA: Letícia, uma pergunta. O que você sabe da mesa de ouro?
-    엘레나: 레치시아, 하나 물어볼게. 금 데스크에 대해 뭘 알아?
+    엘레나: 레치시아, 하나 물어볼게요. 금 데스크에 대해 뭘 알아요?
 
 116. LETÍCIA: Sei que fica atrás de um vidro. E que eu nunca entrei.
     레치시아: 유리 뒤에 있다는 거요. 그리고 난 한 번도 못 들어갔다는 거.
 
 117. LETÍCIA: Quando você chegar lá, Rafael, não olha pro vidro. Quem olha demais some.
-    레치시아: 거기 가면, 하파엘, 유리 쪽 쳐다보지 마요. 너무 쳐다보는 사람은 사라져요.
+    레치시아: 거기 가면, 하파에우, 유리 쪽 쳐다보지 마요. 너무 쳐다보는 사람은 사라져요.
 
 118. DIGO: Some como?
     지구: 사라진다니, 어떻게요?
@@ -372,7 +372,7 @@
 119. LETÍCIA: Demissão por "fit cultural". Ninguém é demitido na Faria Lima. Só "não tinha fit".
     레치시아: '컬처 핏' 때문에 해고. 파리아 리마에선 아무도 안 잘려요. 그냥 '핏이 안 맞았던' 거죠.
 
-120. TIAGO: Então, quando ele entrar, faz o trabalho chato. Bem feito. E espera.
+120. TIAGO: Então, quando você entrar, faz o trabalho chato. Bem feito. E espera.
     치아구: 그럼 들어가면 지루한 일을 해. 잘. 그리고 기다려.
 
 121. HELENA: Assim que ele ganhar confiança, as portas abrem sozinhas.
@@ -427,7 +427,7 @@
     치아구: 그거 내 대사인 거 알아요?
 
 138. LETÍCIA: Agora é de nós dois. Tchau, Rafael. Para de suar.
-    레치시아: 이제 우리 둘 거죠. 안녕, 하파엘. 땀 좀 그만 흘려요.
+    레치시아: 이제 우리 둘 거죠. 안녕, 하파에우. 땀 좀 그만 흘려요.
 
 139. DIGO: Eu não... Tá. Tchau.
     지구: 저 안… 네. 안녕히 가세요.
@@ -457,13 +457,13 @@
     펠리피: 이름은 맨 위에 크게요. 딱 있어야 할 대로.
 
 148. FELIPE: Rafael Tanaka.
-    펠리피: 하파엘 다나카.
+    펠리피: 하파에우 다나카.
 
 149. FELIPE: Rafael... Tanaka. Rafael Tanaka. Soa bem, né? Fácil de lembrar.
-    펠리피: 하파엘… 다나카. 하파엘 다나카. 어감 좋죠? 외우기 쉬워요.
+    펠리피: 하파에우… 다나카. 하파에우 다나카. 어감 좋죠? 외우기 쉬워요.
 
 150. FELIPE: Rafael Tanaka. Pronto. Agora eu não esqueço mais.
-    펠리피: 하파엘 다나카. 됐다. 이제 안 잊어버려요.
+    펠리피: 하파에우 다나카. 됐다. 이제 안 잊어버려요.
 
 ---
 
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: o currículo(이력서) · a vaga(채용 자리) · o analista júnior(주니어 애널리스트) · a indicação / indicar(추천) · o crachá(출입증) · a portaria(로비·경비실) · o fornecedor(납품업자) · o metanol(메탄올) · o garimpo(채굴) · o diploma(졸업장) · o documento com foto(사진 신분증) · o colete(조끼)
 - 파리아 리마 말투 vs 팀 구어: "entregar resultado", "performar", "alinhar o budget", "fazer um call", "o board", "deadline", "boutique", "fit cultural" ↔ "Traduz, por favor", "Combinem o dinheiro antes da reunião".
-- 문법 1: 접속법 미래 — "Se o Fred perguntar…", "Quando você chegar lá…", "quando ele entrar", "Assim que ele ganhar confiança", "se alguém perguntar demais", "Se eu ouvir 'pastel'", "se eu disser 'saio'", "se pedirem documento".
+- 문법 1: 접속법 미래 — "Se o Fred perguntar…", "Quando você chegar lá…", "quando você entrar", "Assim que ele ganhar confiança", "se alguém perguntar demais", "Se eu ouvir 'pastel'", "se eu disser 'saio'", "se pedirem documento".
 - 문법 2: 인칭부정사 — "Antes de vocês decidirem…", "pedindo pra acenderem a luz", "Pra eu colocar", "Pra eu deixar o currículo impresso".

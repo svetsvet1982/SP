@@ -9,7 +9,7 @@
 > - 반영 현안: 용도 지정 없이 지자체로 바로 송금되는 의원 예산('Emendas Pix') — 의원별 배정액과 '%'(리베이트 비율)가 적힌 비공식 배분표 · 대법원의 투명성 명령을 비웃는 장부 밖 '병렬 예산'
 > - 난이도: B1+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(문서·녹취 낭독 예외 최대 2회, 25단어 이내).
-> - 이번 화의 복선: 「Sentinela: 3%」 — 합계 옆 손글씨 메모(→6부 가짜뉴스 공장의 자금줄) · 발라다리스가 산투스 기사에서 뺀 브라질리아 계좌·위장명 '레무스'·검은 뿔테 안경을 앎(6화) — 엘레나 "의심에도 두 개의 출처"(→14화 유난히 빠른 성명 · 7부) · 마르쿠스의 망설임 "오늘은 말아요", "내 이름도 걸려 있다"(→11화) · 바헤투 "상원의원은 다른 사람들과 10%, 나랑은 12%"(배분 비율을 발라다리스가 정함) · 산드라가 돌아와 열린 서랍을 확인하고 "어디 살아?"라고 물음(→10화 신원 확인) · 청소 노동자 하이문두 "여기선 종이가 사람보다 비싸"(자체, 13화 탈출 때 재등장 가능)
+> - 이번 화의 복선: 「Sentinela: 3%」 — 합계 옆 손글씨 메모(→6부 가짜뉴스 공장의 자금줄) · 발라다리스가 산투스 기사에서 뺀 브라질리아 계좌·위장명 '레무스'·검은 뿔테 안경을 앎(6화) — 엘레나 "의심에도 출처 두 개"(→14화 유난히 빠른 성명 · 7부) · 마르쿠스의 망설임 "오늘은 하지 마", "내 이름도 걸려 있다"(→11화) · 바헤투 "상원의원은 다른 사람들과 10%, 나랑은 12%"(배분 비율을 발라다리스가 정함) · 산드라가 돌아와 열린 서랍을 확인하고 "어디 산다고 했지?"라고 물음(→10화 신원 확인) · 청소 노동자 하이문두 "여기선 종이가 사람보다 비싸"(자체, 13화 탈출 때 재등장 가능)
 
 ---
 
@@ -256,7 +256,7 @@
     치아구: 무슨 퍼센트요?
 
 081. ANA CLARA: Primeira linha: "Lúcio Barreto. São Miguel da Vereda, Goiás. Quarenta e dois milhões. Doze por cento."
-    아나 클라라: 첫 줄이요. 「루시우 바헤투. 상미게우 다 베헤다, 고이아스. 4천2백만. 12퍼센트.」
+    아나 클라라: 첫 줄이요. 「루시우 바헤투. 상미게우 다 베레다, 고이아스. 4천2백만. 12퍼센트.」
 
 082. DIGO: Quarenta e dois milhões. O hospital. O hospital que não existe.
     지구: 4천2백만. 병원이에요. 존재하지 않는 병원.
@@ -441,8 +441,8 @@
 142. ANA CLARA: A Dona Cida. Ela vem pra Brasília. Ela pode confirmar o hospital.
     아나 클라라: 도나 시다요. 브라질리아로 오잖아요. 병원 건은 그분이 확인해 줄 수 있어요.
 
-143. DIGO: Espera. Última página, embaixo do total. Tem uma coisa escrita à mão.
-    지구: 잠깐만요. 마지막 장, 합계 밑에. 손으로 쓴 게 있어요.
+143. DIGO: Espera. Última página, perto do total. Tem uma coisa escrita à mão.
+    지구: 잠깐만요. 마지막 장, 합계 근처에. 손으로 쓴 게 있어요.
 
 144. WESLEY: Amplia. A foto da terceira página ficou meio escura.
     웨슬리: 확대해 봐요. 셋째 장 사진이 좀 어둡게 나왔어요.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: a pasta(폴더) · a gaveta(서랍) · trancar(잠그다) · a planilha(스프레드시트) · a coluna(칸) · a porcentagem(퍼센트) · o total(합계) · a emenda(의원 예산 배정) · o plenário(본회의장) · a votação(표결) · a bancada(원내 교섭단체) · Vossa Excelência(의원님 — 격식 호칭)
-- 문법 1: 접속법 현재 — 요청·바람 뒤: "ela pediu que a Carla fique até tarde", "Quero que você só ouça", "Espero que a senhora não pense que eu...", "Talvez seja melhor esperar" / 조건의 접속법 미래 맛보기: "E se a gaveta estiver aberta?"
-- 문법 2: 격식 명령(3인칭) vs 구어 명령 — 산드라 "organize / fale baixo / vá buscar / feche / apague / deixe / pegue" vs 팀 "lê devagar / tira de novo / amplia / respira"
-- 문법 3: 격식 호칭 — "Vossa Excelência aceita um café?"(3인칭 동사), 실수 "Excelência e Deputado na mesma frase?" · "o senhor / a senhora" vs "cê, tá, mano"
+- 문법 1: 접속법 현재 — 요청·바람 뒤: "ela pediu que a Carla fique até tarde", "Quero que você só ouça", "Espero que a senhora não pense que eu...", "Talvez seja melhor esperar" / 조건의 접속법 미래 맛보기: "E se a gaveta estiver aberta, Doutora?"
+- 문법 2: 격식 명령(3인칭) vs 구어 명령 — 산드라 "organize / fale baixo / vá buscar / feche / pegue" vs 팀 "lê devagar / tira de novo / amplia / respira"
+- 문법 3: 격식 호칭 — "Vossa Excelência aceita um café, Deputado?"(3인칭 동사), 실수 "Excelência e Deputado na mesma frase?" · "o senhor / a senhora" vs "cê, tá, mano"

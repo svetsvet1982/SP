@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: a sessão / a reunião(청문회 / 회의) · o número regimental(의사정족수) · o depoente(진술인) · o relator(보고위원) · Vossa Excelência / Vossa Senhoria(의원님 / 귀하) · pela ordem(의사진행 발언) · constar em ata(회의록에 기재하다) · o sigilo da fonte(취재원 비닉) · a presunção de inocência(무죄 추정) · a liminar(가처분) · suspender / reabrir a reunião(정회 / 속개) · a nota pública(공식 성명) · o palanque(유세 연단) · o segundo turno(결선 투표)
-- 문법 1: 가정문 — "Se Vossa Senhoria soubesse quem é o Corvo, revelaria?" / "Se eu soubesse, eu protegeria", "E se o Corvo fosse um criminoso?"(접속법 과거 + 조건법).
+- 문법 1: 가정문 — "Se Vossa Senhoria soubesse quem é o Corvo, revelaria a esta comissão?" / "Se eu soubesse, senador, eu protegeria", "E se o Corvo fosse um criminoso?"(접속법 과거 + 조건법).
 - 문법 2: 과거 사실 반대 — "Se você tivesse respondido uma única pergunta, a gente estaria no inferno agora"(혼합 가정: 과거 조건 → 현재 결과), "Se a senhora não tivesse me ensinado o artigo, eu teria respondido todas".
 - 문법 3: 의회 격식체 — 비인칭·수동 구문("Havendo número regimental, declaro aberta...", "Fica registrado", "Peço que conste em ata", "Concedida"), 접속법 명령("Peço que Vossa Excelência formule perguntas", "a polícia que investigue").

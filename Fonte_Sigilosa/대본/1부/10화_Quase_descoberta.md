@@ -9,7 +9,7 @@
 > - 반영 현안: 학교 급식 예산 비리(두 번 계량·부풀린 수량) · 연금 부당공제(도나 이르마의 INSS 명세서)
 > - 난이도: B1 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(문서·녹취 낭독 예외 최대 2회, 25단어 이내).
-> - 이번 화의 복선: 도나 그라사의 앞치마 안주머니(→8부 6화, 아나 클라라 마지막 잠입 때 다시 등장) · 헤젠지가 NutriMais 대표에게 간 "윗선의 지시"(→12화 반론권 통화) · 목요일 소고기 300kg 납품(→11화) · 파트리시아의 두 번째 경력 조회 전화를 받은 제(→15화 축하 자리 농담) · 암호 「Vou comprar pão」 · 엘레나의 "일주일" 만료
+> - 이번 화의 복선: 도나 그라사의 앞치마 안주머니(→8부 6화, 아나 클라라 마지막 잠입 때 다시 등장) · 헤젠지가 NutriMais 대표에게 간 "윗선의 지시"(→12화 반론권 통화) · 수요일 소고기 300kg 납품(→11화) · 파트리시아의 두 번째 경력 조회 전화를 받은 제(→15화 축하 자리 농담) · 암호 「Vou comprar pão」 · 엘레나의 "일주일" 만료
 
 ---
 
@@ -135,8 +135,8 @@
 040. ANA CLARA: Como a senhora sabe?
     아나 클라라: 그걸 어떻게 아세요?
 
-041. DONA GRAÇA: Eu tenho olho, menina. Te vi no depósito na terça.
-    도나 그라사: 나도 눈이 있어, 얘. 화요일에 창고에서 너 봤어.
+041. DONA GRAÇA: Eu tenho olho, menina. Te vi no depósito semana passada.
+    도나 그라사: 나도 눈이 있어, 얘. 지난주에 창고에서 너 봤어.
 
 042. DONA GRAÇA: Me dá esse celular. Meu avental tem um bolso por dentro.
     도나 그라사: 그 폰 이리 줘. 내 앞치마에 안주머니가 있어.
@@ -258,8 +258,8 @@
 081. ANA CLARA: Se eu filmar a balança amanhã, a gente tem a prova da carne.
     아나 클라라: 내일 저울을 찍으면 고기 증거까지 확보하는 거예요.
 
-082. DIGO: Ela tem razão. No sistema, toda quinta tem entrega de carne bovina.
-    지구: 아나 말이 맞아요. 시스템상 매주 목요일에 소고기 납품이 있어요.
+082. DIGO: Ela tem razão. No sistema, toda quarta tem entrega de carne bovina.
+    지구: 아나 말이 맞아요. 시스템상 매주 수요일에 소고기 납품이 있어요.
 
 083. DIGO: Trezentos quilos na nota. Se chegar cem, são duzentos quilos de dinheiro.
     지구: 송장엔 300킬로. 100킬로만 들어오면 200킬로어치가 돈인 거죠.
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: o celular(휴대폰) · a galeria(사진첩) · a senha(비밀번호) · desconfiar(의심하다) · a ordem de cima(윗선의 지시) · o vestiário(탈의실) · o avental(앞치마) · o turno(근무조) · a nota (fiscal)(송장·영수증) · a balança(저울) · vigiar(감시하다) · ficar de olho(지켜보다)
 - 문법 1: 명령법 구어형 — "Toma", "Pega", "Fica calma", "Liga pra Ana Clara", "não inventa demais"(브라질 구어의 직설법형 명령).
-- 문법 2: 「ficar + 형용사/현재분사」 — "Fica calma", "fiquei te esperando", "fica de olho nela".
+- 문법 2: 「ficar + 형용사/현재분사」 — "Fica calma", "Fiquei te esperando", "fica de olho nela".
 - 문법 3: 「há + 기간」 vs 「faz + 기간」 — "Eu trabalho lá há seis anos", "Você começou faz pouco tempo".

@@ -211,7 +211,7 @@
     아나 클라라: 그리고 빵집. 장담하는데 아만시우한테 매일 전화할걸요.
 
 066. DIGO: Quase. Encomenda pão de queijo às seis e meia. Quarenta e duas vezes.
-    지구: 거의요. 여섯 시 반에 팡 지 케이주를 주문해요. 마흔두 번.
+    지구: 거의요. 여섯 시 반에 빵지케이주를 주문해요. 마흔두 번.
 
 067. HELENA: Bom dia. Tô ouvindo vocês. A câmera tá ligada?
     엘레나: 좋은 아침. 너희 목소리 들려. 카메라 켜져 있니?
@@ -352,7 +352,7 @@
     레미: 제가 위험하다고 생각하시는 겁니까?
 
 113. TIAGO: Acho que eu não conheço o senhor. E as minhas fontes conhecem menos ainda.
-    치아구: 제가 경정님을 모른다고 생각해요. 제 취재원들은 더 모르고요.
+    치아구: 제가 경정님을 모른다는 거죠. 제 취재원들은 더 모르고요.
 
 114. LEME: Justo. Então pense nisso. Se uma fonte sua morresse amanhã, o senhor se perdoaria?
     레미: 맞는 말씀이에요. 그럼 이걸 생각해 보세요. 기자님 취재원이 내일 죽는다면, 자신을 용서하실 수 있겠습니까?
@@ -450,7 +450,7 @@
 145. BEATRIZ: Telefone de novo. É o Digo. Viva-voz.
     베아트리스: 또 전화예요. 지구예요. 스피커로.
 
-146. DIGO: Tiago, achei o fixo. O número que o Marcos chama de madrugada.
+146. DIGO: Tiago, achei o fixo. O número que o Marcos liga de madrugada.
     지구: 치아구, 유선 번호 찾았어요. 마르쿠스가 새벽에 거는 그 번호요.
 
 147. TIAGO: Fala o número, Digo. Devagar.

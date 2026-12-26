@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 6부 4화 · 서사 기능: 표적 정찰
-> - 배경: 바후에리 알파빌 쪽 사무단지 「Condomínio Empresarial Alameda Norte」 C동 맞은편, 제의 낡은 은색 골(Gol) 안(3화 다음 날 밤 11시 40분, 지구 전화) → C동 경비실 앞·흡연 구역(새벽 1시 무렵, 웨슬리가 배달 기사로 접근) → 같은 차 안(새벽 3시~4시 반, 지하 주차장의 승합차, 채용 공고) → 벨라비스타 사무실(같은 날 아침 9시, 팀 회의)
+> - 배경: 바후에리 알파빌 쪽 사무단지 「Condomínio Empresarial Alameda Norte」 C동 맞은편, 제의 낡은 은색 골(Gol) 안(3화 다음 날 밤 11시 40분, 지구 전화) → C동 경비실 앞·흡연 구역(자정 무렵, 웨슬리가 배달 기사로 접근) → 같은 차 안(새벽 2시 반~4시 무렵, 지하 주차장의 승합차, 채용 공고) → 벨라비스타 사무실(같은 날 아침 9시, 팀 회의)
 > - 등장인물: WESLEY, TIAGO, DIGO(전화 → 사무실), SEU GENIVALDO(C동 야간 경비, 60대), RAFA(하파, Pulso의 영상 편집자, 20대 초반), BRUNO(브루누 X, Pulso 야간조 팀장), HELENA, BEATRIZ, ANA CLARA
 > - 반영 현안: 선거 가짜뉴스·딥페이크 — 평범한 '마케팅·평판 관리' 회사로 위장한 콘텐츠 공장(새벽까지 켜진 불, 입구 사물함에 맡기는 휴대폰, "선거철은 우리한테 블랙프라이데이") · 선거 '디지털 컨설팅' 시장(→11화 비자금)
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
@@ -94,7 +94,7 @@
     치아구: 안에 누가 있어야 해. 적어도 문 앞까지는.
 
 027. WESLEY: Deixa eu adivinhar. Esse alguém sou eu.
-    웨슬리: 맞혀 볼까. 그 누가가 나지.
+    웨슬리: 맞혀 볼까. 그 누군가가 나겠지.
 
 028. TIAGO: Você foi motoboy dez anos. Ninguém olha pra entregador.
     치아구: 너 10년 동안 오토바이 배달했잖아. 배달 기사는 아무도 안 쳐다봐.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: o perfil fake(가짜 계정) · viralizar(퍼지다, 뜨다) · o corte / a legenda(편집 컷 / 자막) · o grupo de zap / o story(단톡방 / 스토리) · o algoritmo(알고리즘) · a gestão de reputação(평판 관리) · o engajamento(참여도) · a vaga / o anúncio de vaga(일자리 / 채용 공고) · o diferencial(우대 사항) · o sigilo(기밀) · o servidor / o subsolo(서버 / 지하) · a calúnia(비방·명예훼손)
-- 문법 1: 간접화법 — "O Digo disse que o pagamento terminava aqui", "Disse que ia descobrir quem fez isso", "Ela disse que repórter de campo não tem cara"(직접화법 현재 → 간접화법 미완료과거/ir 미완료과거+부정사).
+- 문법 1: 간접화법 — "O Digo disse que o pagamento dos robôs terminava aqui", "Disse que ia descobrir quem fez isso", "Ela disse que repórter de campo não tem cara"(직접화법 현재 → 간접화법 미완료과거/ir 미완료과거+부정사).
 - 문법 2: 브라질 구어 대명사 위치 — "Me fala o que cês tão vendo", "Me mostra o pedido", "Me manda as fotos", "Me dá um minuto"(문두 대명사) vs 격식 "Eu não vou te pedir isso".
 - 문법 3: 구어 축약과 은어 — tá, tô, cês, pra, né, "mano", "mó", "trampo", "kkk", "busão"; 경비원·변호사의 표준어와 대비.

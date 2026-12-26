@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: o denunciante interno(내부 고발자) · a isca / o anzol(미끼 / 낚싯바늘) · a marca invisível(보이지 않는 표시) · o sigilo da fonte(취재원 비밀 보호) · o direito de resposta(반론권) · a nota oficial(공식 입장문) · a apuração interna(내부 조사) · repudiar insinuações(암시를 거부하다) · a legislação(법령) · a sustentabilidade(지속 가능성) · a teleobjetiva(망원렌즈) · o compartilhamento / o robô(공유 / 봇) · em tese / na prática(원칙적으로 / 실제로는)
-- 문법 1: 수동태(ser + 과거분사) — "O notebook da sala foi aberto", "O arquivo foi copiado pra um pen drive", "O parecer foi alterado às duas e catorze", "Tá sendo verificada"(진행 수동), 엘레나·아나 클라라의 지적 "Ninguém fez nada. Tudo foi feito." — 수동태가 행위자를 지우는 방식.
+- 문법 1: 수동태(ser + 과거분사) — "O notebook da sala foi aberto", "O arquivo "lista_ANMC" foi copiado pra um pen drive", "O parecer foi alterado às duas e catorze", "Tá sendo verificada"(진행 수동), 엘레나·아나 클라라의 지적 "Ninguém fez nada. Tudo foi feito." — 수동태가 행위자를 지우는 방식.
 - 문법 2: 조건법·완곡어법 — "Isso seria enorme", "Gostaríamos de ouvir…", "A senhora poderia informar?", "Isso seria objeto de apuração interna", "Eu não comentaria", "Digamos que…", "Em tese".
 - 말투 대비: 소피는 팀 앞에선 리스본식("contem-me", "convosco", "deixou-me", "corres") → 브리치스와의 통화에선 완전한 브라질 구어("Tô no hotel", "Já tá rodando?", "Isso não fui eu que pedi").

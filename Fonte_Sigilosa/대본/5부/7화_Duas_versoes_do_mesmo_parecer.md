@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 5부 7화 · 서사 기능: 결정적 증거 〔중간 반전〕
-> - 배경: 브라질리아 아사 수우(Asa Sul)의 임대 숙소(리셉션이 끝난 밤 자정 10분 — 치아구는 아직 「토마스 헤이스」의 정장 차림) → 같은 숙소 거실, 인터넷을 끊은 노트북 앞(자정 반) → 루시아 교수와 스피커폰 통화(새벽 0시 50분경) → 숙소, 지구의 알림음(새벽 2시 15분)
+> - 배경: 브라질리아 아자 노르치(Asa Norte)의 임대 숙소(리셉션이 끝난 밤 자정 10분 — 치아구는 아직 「토마스 헤이스」의 정장 차림) → 같은 숙소 거실, 인터넷을 끊은 노트북 앞(자정 반) → 루시아 교수와 스피커폰 통화(새벽 0시 50분경) → 숙소, 지구의 알림음(새벽 2시 15분)
 > - 등장인물: TIAGO, ANA CLARA, HELENA, MARCOS, SOPHIE, BEATRIZ, WESLEY, DIGO, LÚCIA(전화)
 > - 반영 현안: 규제기관 포획 — 같은 번호의 기술 의견서가 결론만 뒤집혀 공개(「위험 높음, 승인 불가」 → 「위험 관리 가능, 승인 권고」) · 대수층 깊이 수치 조작(8m → 40m)과 원주민 보호구역 내 연구 채굴 · 3부 PLN 14의 Pix 추적 무력화 조항이 「Marco dos Minerais Críticos」 제31조로 재등장 · 문서 메타데이터 검증과 '수동태 보도'의 법적 한계
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
@@ -204,7 +204,7 @@
 063. BEATRIZ: Perdeu a licitação. Fonte com rancor é fonte com agenda.
     베아트리스: 입찰에서 졌잖아요. 앙심 품은 취재원은 속셈 있는 취재원이에요.
 
-064. SOPHIE: Mas quase todas as fontes têm agenda, não? A questão é se o documento é verdadeiro.
+064. SOPHIE: Mas todas as fontes têm agenda, não? A questão é se o documento é verdadeiro.
     소피: 하지만 속셈 없는 취재원이 어디 있나요? 문제는 문서가 진짜냐는 거죠.
 
 065. DIGO: Isso eu consigo ver. Metadados. Todo PDF carrega uma ficha de identidade.
@@ -268,7 +268,7 @@
     루시아: 여보세요? 누구예요? 은행이면, 난 카드 하나도 없어요.
 
 085. ANA CLARA: Professora, é a Ana Clara. Da audiência. A do pão de queijo.
-    아나 클라라: 교수님, 아나 클라라예요. 공청회 때. 빵 지 케이주 그 사람이요.
+    아나 클라라: 교수님, 아나 클라라예요. 공청회 때. 빵지케이주 그 사람이요.
 
 086. LÚCIA: Ah, a moça da imprensa! Tudo bem, querida? Aconteceu alguma coisa?
     루시아: 아, 기자 아가씨! 잘 지내요? 무슨 일 있어요?
@@ -316,7 +316,7 @@
     치아구: 교수님, 내일 아침 일찍 그 사본을 받으러 가도 될까요?
 
 101. LÚCIA: Às sete. Café passado na hora. E tragam a moça do pão de queijo.
-    루시아: 일곱 시. 갓 내린 커피 줄게요. 빵 지 케이주 아가씨도 데려와요.
+    루시아: 일곱 시. 갓 내린 커피 줄게요. 빵지케이주 아가씨도 데려와요.
 
 102. TIAGO: Combinado. Boa noite, professora.
     치아구: 그렇게 할게요. 안녕히 주무세요, 교수님.
@@ -472,4 +472,4 @@
 - 핵심 어휘: o parecer técnico(기술 의견서) · a versão preliminar / final(예비본/최종본) · a lavra de pesquisa(연구 채굴) · o aquífero / o lençol freático(대수층/지하수면) · a compensação(보상) · os metadados(메타데이터) · o gabinete(비서실) · a rubrica(약식 서명) · o voto divergente(반대 의견) · afastar do conselho(자문위원에서 해임하다) · a Lei de Acesso à Informação(정보공개법) · o corpo diplomático(외교단)
 - 문법 1: 수동태(ser + 과거분사) — "O parecer foi alterado pelo gabinete", "Publicado ontem", "Ela foi afastada do conselho", "Recomenda-se a aprovação"(se 수동). 베아트리스·소피의 "수동태는 주어를 숨긴다".
 - 문법 2: 조건법·완곡어법 — "Seria mais seguro", "Seria possível pedir…?", "Ninguém notaria", "Digamos que…", "Com todo o respeito…".
-- 말투 대비: 소피의 리스본식 표현("estou a olhar", "estou a ver", "toda a gente", "preciso de mandar", "convosco"→"com vocês" 자기 교정) vs 팀의 브라질 구어("tá", "pra", "Valeu", "Deixa comigo").
+- 말투 대비: 소피의 리스본식 표현("estava a olhar", "estou a ver", "toda a gente", "preciso de mandar", "convosco"→"com vocês" 자기 교정) vs 팀의 브라질 구어("tá", "pra", "Valeu", "Deixa comigo").

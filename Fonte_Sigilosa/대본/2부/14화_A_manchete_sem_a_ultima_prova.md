@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 2부 14화 · 서사 기능: 보도 · 소송
-> - 배경: 벨라비스타 사무소(작전 열흘 뒤 월요일 아침 9시, 게재 순간) → 같은 날 오후(소송·반론 요청 통화, 치쿠 기사 반응, 주 의회 생중계) → 저녁 8시(사무소 문 닫기) → 밤 9시 반, 근처 열쇠집
+> - 배경: 벨라비스타 사무소(작전 약 2주 뒤 월요일 아침 9시, 게재 순간) → 같은 날 오후(소송·반론 요청 통화, 치쿠 기사 반응, 주 의회 생중계) → 저녁 8시(사무소 문 닫기) → 밤 9시 반, 근처 열쇠집
 > - 등장인물: ZÉ, FELIPE, ANA CLARA, HELENA, DIGO, TIAGO, BEATRIZ, WESLEY, DANIEL(FerrazLog 변호인, 전화), QUINTELA(전화), SEU BENEDITO(열쇠집 주인)
 > - 반영 현안: 군경 작전의 민간인 희생과 경찰 바디캠 의무화 논쟁(이웃의 휴대폰 영상) · 언론 상대 거액 명예훼손 소송 · 항만 마약 밀수와 운임 돈세탁 · 불법 위치추적 감시(센티넬라의 '정보 분석' 용역과 소프트웨어 「Farol」)
 > - 난이도: B1 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
@@ -16,7 +16,7 @@
 ## 대본
 
 001. ZÉ: Café pra todo mundo! Hoje é dia de manchete, gente. Trouxe pão de queijo.
-    제: 다들 커피요! 오늘은 헤드라인 나가는 날이잖아요. 팡 지 케이주도 가져왔어요.
+    제: 다들 커피요! 오늘은 헤드라인 나가는 날이잖아요. 빵지케이주도 가져왔어요.
 
 002. FELIPE: Deixa que eu distribuo, seu Zé. Eu sei o de cada um.
     펠리피: 제가 나눠 드릴게요, 제 아저씨. 누가 뭐 마시는지 다 알아요.
@@ -24,8 +24,8 @@
 003. ZÉ: Sabe? Então prova, rapaz.
     제: 안다고? 그럼 증명해 봐, 젊은이.
 
-004. FELIPE: Helena, café puro, sem açúcar. Digo, com leite e dois açúcares. Wesley, pingado.
-    펠리피: 엘레나 선생님은 설탕 없는 블랙. 지구 형은 우유에 설탕 둘. 웨슬리 형은 우유 조금.
+004. FELIPE: Helena, com canela, sem açúcar. Digo, leite de aveia. Wesley, preto e forte.
+    펠리피: 엘레나 선생님은 시나몬, 설탕 없이. 지구 형은 귀리 우유. 웨슬리 형은 진한 블랙.
 
 005. ZÉ: E o Tiago?
     제: 치아구는?
@@ -118,7 +118,7 @@
     베아트리스: 급식 땐 그쪽 이름이 거의 안 나왔죠. 이번엔 첫 문단에 있어요.
 
 035. TIAGO: E o que eles dizem no processo?
-    치아구: 소장엔 뭐라고 써 있어요?
+    치아구: 소장엔 뭐라고 쓰여 있어요?
 
 036. BEATRIZ: Que a agência acusa sem prova. Que a FerrazLog só transportava a carga.
     베아트리스: 우리가 증거 없이 고발한다고요. FerrazLog는 화물을 운송만 했다고요.
@@ -213,8 +213,8 @@
 066. WESLEY: Tinha. Muito medo. A dona Neide foi de porta em porta.
     웨슬리: 무서워했지. 엄청. 도나 네이지가 집집마다 문을 두드리셨어.
 
-067. WESLEY: A Jaqueline, do segundo andar, filmava da janela quando os policiais chegaram.
-    웨슬리: 2층 사는 자케리니 씨가 경찰들 왔을 때 창문에서 찍고 있었어.
+067. WESLEY: A Rose, do segundo andar, filmava da janela quando os policiais chegaram.
+    웨슬리: 2층 사는 호지 씨가 경찰들 왔을 때 창문에서 찍고 있었어.
 
 068. ANA CLARA: E o vídeo mostra o Tico baixando a porta da oficina. Sem arma nenhuma.
     아나 클라라: 영상엔 치쿠가 정비소 셔터를 내리는 게 나와요. 총 같은 건 없이.
@@ -292,7 +292,7 @@
     치아구: 이름, 지구.
 
 093. DIGO: Sentinela Segurança Portuária. O mesmo CNPJ do terminal.
-    지구: 센티넬라 항만 보안. 터미널이랑 같은 사업자 번호예요.
+    지구: 센티넬라 항만 보안. 터미널에 있는 그 회사랑 같은 사업자 번호예요.
 
 094. WESLEY: A Sentinela? A empresa do Quintela trabalhou na operação que matou o Tico?
     웨슬리: 센티넬라? 킨텔라 회사가 치쿠를 죽인 그 작전에서 일했다고?
@@ -426,14 +426,14 @@
 137. HELENA: Toma a minha, então. Amanhã cedo você me devolve. Antes das nove.
     엘레나: 그럼 내 거 가져가. 내일 아침에 돌려줘. 아홉 시 전에.
 
-138. FELIPE: Antes das oito, Helena. Com o seu café puro. Prometo.
-    펠리피: 여덟 시 전에요, 선생님. 블랙커피랑 같이. 약속해요.
+138. FELIPE: Antes das oito, Helena. Com o seu café com canela. Prometo.
+    펠리피: 여덟 시 전에요, 선생님. 시나몬 커피랑 같이. 약속해요.
 
 139. TIAGO: Felipe, você é bom demais pra ser estagiário. Cuidado, vão te contratar.
     치아구: 펠리피, 넌 인턴 하기엔 너무 잘해. 조심해, 누가 채 간다.
 
 140. FELIPE: Tomara, Tiago. É o que eu mais quero. Trabalhar com vocês.
-    펠리피: 그러면 좋겠어요, 선배. 제일 바라는 게 그거예요. 여러분이랑 일하는 거.
+    펠리피: 그러면 좋겠어요, 치아구 씨. 제일 바라는 게 그거예요. 여러분이랑 일하는 거.
 
 141. HELENA: Vamos, Tiago. Eu te dou uma carona até o metrô.
     엘레나: 가자, 치아구. 지하철역까지 태워 줄게.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: a manchete(헤드라인) · o subtítulo(부제) · o frete(운임) · o lacre(봉인) · a ação por danos morais(명예훼손 손해배상 소송) · a petição(소장) · o direito de resposta(반론권) · a câmera corporal(바디캠) · a bateria descarregada(배터리 방전) · o Diário Oficial(관보) · a licitação(입찰) · o anexo(부속서) · o chaveiro(열쇠집)
-- 문법 1: 완료과거 vs 미완료과거 — "A Jaqueline filmava da janela quando os policiais chegaram"(진행 중인 배경 + 끼어든 사건), "Na merenda, o nome deles quase não aparecia" / "A gente publicou meia verdade hoje".
+- 문법 1: 완료과거 vs 미완료과거 — "A Rose filmava da janela quando os policiais chegaram"(진행 중인 배경 + 끼어든 사건), "Na merenda, o nome deles quase não aparecia" / "A gente publicou meia verdade hoje".
 - 문법 2: ir + 부정사 — "o processo vai correr em São Paulo", "você vai ter aula prática", "o senhor vai responder na justiça", "Vou ligar pro Quintela".
 - 문법 3: 「Tomara」·「Pode deixar que…」 관용 — "E sem botão de desligar, tomara", "Tomara, Tiago", "Pode deixar que eu fecho o escritório".

@@ -361,7 +361,7 @@
     지구: 「플라나우투 프로젝트. 활성 표적 437. 언론 212. 사법부 96. 입법부 129. 2021년부터.」
 
 116. WESLEY: Quatrocentos e trinta e sete pessoas. Seguidas no bolso.
-    웨슬리: 437명. 주머니 속까지 따라다녀진 거네.
+    웨슬리: 437명. 주머니 속 휴대폰으로 미행당한 거네.
 
 117. DIGO: Jornalista, juiz, deputado. Anos de caminho. Quem dorme onde, quem almoça com quem.
     지구: 기자, 판사, 의원. 몇 년 치 동선. 누가 어디서 자는지, 누가 누구랑 점심 먹는지.
@@ -442,7 +442,7 @@
     가브리에우: 첫 달에 그만뒀더라면 이런 일은 하나도 안 일어났을 텐데.
 
 143. WESLEY: Se, se, se. Eu também tenho os meus. Um amigo meu morreu numa operação.
-    웨슬리: 만약, 만약. 나도 그런 거 있어. 내 친구가 작전 중에 죽었거든.
+    웨슬리: 만약, 만약, 만약. 나도 그런 거 있어. 내 친구가 작전 중에 죽었거든.
 
 144. GABRIEL: Por causa do Farol?
     가브리에우: 파롤 때문에요?
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: a aposta online / a bet(온라인 도박) · o empréstimo(대출) · a carteira (de dívidas)(채권 묶음) · a recuperação de crédito / a cobrança(채권추심 / 독촉) · o boleto(고지서) · pagar à vista(일시불로 내다) · o sócio(주주·출자자) · o rastreamento / rastrear(추적 / 추적하다) · a localização do aparelho(기기 위치) · a ordem judicial(법원 영장) · o alvo(표적) · os metadados(메타데이터)
-- 문법 1: 과거 사실의 반대 가정 — "Se eu tivesse parado no primeiro mês, nada disso teria acontecido", "Se ele tivesse apagado tudo, a gente não estaria tendo essa conversa"(혼합 가정: 과거 조건 → 현재 결과).
+- 문법 1: 과거 사실의 반대 가정 — "Se eu tivesse parado no primeiro mês, nada disso teria acontecido", "Se ele tivesse apagado tudo mesmo, a gente não estaria tendo essa conversa"(혼합 가정: 과거 조건 → 현재 결과).
 - 문법 2: 소망·가정의 접속법 과거 — "Eu queria que continuasse assim", 미래 접속법 "E se o garoto já estiver assustado?" 대비.
 - 문법 3: 간접화법과 과거 속의 미래 — "Disse que a minha dívida tinha 'novo dono'", "Disse que dinheiro não interessava", "Meu pai dizia: 'O delegado vai segurar a cobrança'".

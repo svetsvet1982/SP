@@ -300,7 +300,7 @@
 095. DIGO: Camila, quem é aquele senhor? Todo mundo virou estátua.
     지구: 카밀라, 저 어르신 누구예요? 다들 동상이 됐네요.
 
-096. CAMILA: O doutor Ernesto Salgueiro. Ninguém sabe o que ele faz. Todo mundo sabe quem ele é.
+096. CAMILA: Doutor Ernesto Salgueiro. Ninguém sabe o que ele faz. Todo mundo sabe quem ele é.
     카밀라: 에르네스투 사우게이루 박사님. 아무도 그분이 뭘 하는지 몰라요. 다들 그분이 누군지는 알죠.
 
 097. DIGO: Ele é sócio da Aurora?
@@ -324,8 +324,8 @@
 103. ERNESTO: Vocês acham que o dinheiro é poder. Não é. O dinheiro é água.
     에르네스투: 여러분은 돈이 힘이라고 생각하죠. 아니에요. 돈은 물이에요.
 
-104. ERNESTO: A água não discute com a pedra. Ela contorna. E sempre encontra o lugar mais baixo.
-    에르네스투: 물은 바위와 싸우지 않아요. 돌아가지요. 그리고 늘 가장 낮은 곳을 찾아가요.
+104. ERNESTO: A água não discute com a pedra. Ela contorna. Sempre encontra o lugar mais baixo.
+    에르네스투: 물은 바위와 싸우지 않아요. 돌아가지요. 늘 가장 낮은 곳을 찾아가요.
 
 105. ERNESTO: O nosso trabalho é preparar o caminho. Com paciência. Ao Aurora Ouro Responsável.
     에르네스투: 우리 일은 그 길을 닦는 거예요. 인내심을 갖고. 「오로라 책임 있는 금」을 위하여.

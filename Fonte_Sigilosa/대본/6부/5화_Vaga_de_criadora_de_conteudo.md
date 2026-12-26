@@ -355,7 +355,7 @@
     카이우: …그게 다예요?
 
 114. ANA CLARA: Só isso. Trinta segundos, com pausa.
-    아나 클라라: 그게 다예요. 쉬는 시간까지 30초.
+    아나 클라라: 그게 다예요. 쉼까지 넣어서 30초.
 
 115. CAIO: Bianca, isso é um obituário. Pior: é um currículo. Não tem vilão, nem gancho.
     카이우: 비앙카, 이건 부고예요. 아니, 더 나빠, 이력서예요. 악당도 없고 훅도 없어요.
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: a criadora de conteúdo(콘텐츠 크리에이터) · o roteiro(대본) · o gancho(훅) · a trilha(배경음악) · bombar / viralizar(뜨다) · o engajamento(참여도) · a lacração / lacrar(사이다 발언 / 한 방 먹이다) · enquadrar(프레임을 짜다) · o processo(소송) · compartilhar(공유하다) · o contrato PJ / a nota fiscal(개인사업자 계약 / 세금계산서) · o sigilo(기밀)
 - 문법 1: 간접화법 — "Ele disse que pagavam por engajamento", "Disse que não dormia direito", "Meu investidor me perguntou se a gente fazia política. Eu disse que a gente fazia emoção"(현재 → 미완료과거, 의문문 → se).
-- 문법 2: 대명사 위치 — 브라질 구어 문두 "Me espera aqui", "Me sinto entrando…", "Não me chama de Ana" vs 격식 회피; 조건법 "Eu reescreveria inteiro".
+- 문법 2: 대명사 위치 — 브라질 구어 문두 "me espera aqui", "Me sinto entrando…", "Não me chama de Ana" vs 격식 회피; 조건법 "Eu reescreveria inteiro".
 - 문법 3: 레지스터 대비 — 카이우의 스타트업·마케팅 어휘("isso é só marketing", "a gente enquadra") vs 구투·아나 클라라의 구어 은어("kkk", "lacração", "busão", "tipo isso").

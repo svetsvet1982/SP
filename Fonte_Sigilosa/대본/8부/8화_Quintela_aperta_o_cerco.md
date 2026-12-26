@@ -346,7 +346,7 @@
     치아구: 여보세요?
 
 111. QUINTELA: Senhor Moreira, boa tarde. Desculpe ligar no escritório da doutora Beatriz.
-    킨텔라: 모레이라 씨, 안녕하십니까. 베아트리스 변호사님 사무실로 전화드려 죄송합니다.
+    킨텔라: 모레이라 씨, 안녕하십니까. 베아트리스 변호사님 사무실에 계신데 전화드려 죄송합니다.
 
 112. TIAGO: Coronel Quintela. Que honra. O senhor nunca me liga.
     치아구: 킨텔라 대령님. 영광이네요. 저한테 전화하신 적이 없잖아요.
@@ -456,8 +456,8 @@
 147. DIGO: Duas e quarenta e oito. ...Seu celular de novo. É a Renata.
     지구: 두 시 사십팔 분이요. …또 전화 와요. 헤나타예요.
 
-148. RENATA: Tiago? A Júlia te ligou? Ela tá com você? Me fala que ela tá com você.
-    헤나타: 치아구? 쥴리아가 너한테 전화했어? 너랑 있어? 너랑 있다고 말해 줘.
+148. RENATA: A Júlia te ligou? Ela tá com você? Me fala que ela tá com você.
+    헤나타: 쥴리아가 너한테 전화했어? 너랑 있어? 너랑 있다고 말해 줘.
 
 149. TIAGO: Não. Ela tá na escola. Renata, o que houve?
     치아구: 아니. 학교에 있잖아. 헤나타, 무슨 일이야?

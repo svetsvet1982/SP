@@ -318,7 +318,7 @@
     소니아: 오늘은 여기까지요. 쉬어야 해요. 오후에 다시 오셔도 돼요.
 
 101. TIAGO: Meu celular. É o Zé. Zé? Calma, fala devagar.
-    치아구: 전화 왔다. 제예요. 제? 진정하고, 천천히 말해요.
+    치아구: 전화 왔네요. 제예요. 제? 진정하고, 천천히 말해요.
 
 102. ZÉ: Tiago, o Seu Vito! Ele acordou e não enxerga! Não enxerga nada!
     제: 치아구, 세우 비투가! 일어났는데 안 보인대! 아무것도!

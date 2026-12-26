@@ -219,7 +219,7 @@
 068. DIGO: E todos citam a PLG trezentos e dezessete. A que produz quarenta vezes mais.
     지구: 그리고 전부 PLG 317번을 적어요. 40배 더 생산한다는 그거.
 
-069. ANA CLARA: A que cai em cima de Ararirá.
+069. ANA CLARA: A que cai em cima da Ararirá.
     아나 클라라: 아라리라 땅 위에 겹치는 그거요.
 
 070. DIGO: Essa.
@@ -283,7 +283,7 @@
     펠리피: 그렇네요. 지구 씨가 그 사람들보다 훨씬 똑똑해요.
 
 090. BEATRIZ: E continua assim. Se alguém achar um pen drive, o Rafael Tanaka morre.
-    베아트리스: 앞으로도 그렇게 해요. 누가 USB 하나라도 찾으면 하파엘 다나카는 끝이에요.
+    베아트리스: 앞으로도 그렇게 해요. 누가 USB 하나라도 찾으면 하파에우 다나카는 끝이에요.
 
 091. HELENA: Então como a gente prova que a letra é de uma pessoa só?
     엘레나: 그럼 글씨가 한 사람 거라는 걸 어떻게 증명하지?
@@ -292,10 +292,10 @@
     지구: 영수증 스무 장 외웠어요. 이름, 도시, 그램. 버스에서 다 적었어요.
 
 093. ANA CLARA: No ônibus? O Rafael não andava de ônibus!
-    아나 클라라: 버스에서요? 하파엘은 버스 안 탄다면서요!
+    아나 클라라: 버스에서요? 하파에우은 버스 안 탄다면서요!
 
 094. DIGO: O Rafael desceu na Faria Lima. Quem pegou o ônibus foi o Digo.
-    지구: 하파엘은 파리아 리마에서 내렸어요. 버스 탄 건 지구고요.
+    지구: 하파에우은 파리아 리마에서 내렸어요. 버스 탄 건 지구고요.
 
 095. TIAGO: Vinte nomes. Dá pra checar. Se esses vendedores existirem, a gente acha.
     치아구: 이름 스무 개. 확인할 수 있어. 판매자들이 진짜 있으면 우리가 찾아.
@@ -391,7 +391,7 @@
     지우베르투: 그 사람이 날 밝았냐고 계속 물어요. 그게 자꾸 생각하게 만들어요.
 
 126. ZÉ: É o Vito. Fala pra ele que o Zé mandou um abraço.
-    제: 비투야. 제가 안부 전한다고 말해 줘요.
+    제: 비투야. '제'가 안부 전한다고 말해 줘요.
 
 127. GILBERTO: Falo. Boa noite, jornalista.
     지우베르투: 전할게요. 잘 자요, 기자 양반.
@@ -400,7 +400,7 @@
     엘레나: 첫 번째 출처: 영수증. 두 번째: 자기 영수증을 한 번도 직접 안 써 본 판매자.
 
 129. TIAGO: Duas fontes, Helena.
-    치아구: 두 개의 출처예요, 엘레나.
+    치아구: 출처 두 개예요, 엘레나.
 
 130. HELENA: Duas fontes. Agora falta saber quem segura essa caneta azul.
     엘레나: 두 개. 이제 그 파란 펜을 쥔 사람이 누군지만 알면 돼.

@@ -9,7 +9,7 @@
 > - 반영 현안: 선거 가짜뉴스 — 같은 시각 같은 문장을 올리는 계정 3천 개의 조직적 확산(생성 '묶음'·교대 근무형 게시 시간표) · 한 네트워크가 정치인 옹호·학자 공격·기자 공격에 번갈아 동원됨 · 돈 내고 노출을 늘린 '협찬 게시물'과 명의 대여 결제자(→11화 선거 '컨설팅' 비자금) · 공개 데이터만으로 하는 네트워크 분석과 미성년 협력자 보호
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 15단어 이내(문서·녹취 낭독 예외 최대 2회, 25단어 이내).
-> - 이번 화의 복선: 헤나타·베아트리스 "미성년자는 기사에 이름도 목소리도 손도 안 나온다" · 쥴리아의 스프레드시트 — 214개 계정, 빨강 = 확실한 봇 / 노랑 = '아마 사람'(→10화 408개, →8부 9화) · 새벽 3시 51분 「기자는 팔렸다. 지워지기 전에 공유하라」 계정 3천 개 · 생성 묶음 셋(3년 전·3월·지난달) · 쥴리아 목록 171개, 3부 「Deixa o senador trabalhar」 발라다리스 옹호 계정 640개, 5부 「professora traidora」 계정 980개와 겹침, 노을 사진 12개 전부 포함 · 어젯밤 300개 계정의 「Lívia Castanho esconde doença grave」 시험 게시(→12화 리비아 딥페이크, →8화 건강 앱 데이터) — 쥴리아 "할머니는 병 얘기면 다 믿어" · 게시는 밤 10시~아침 8시, 새벽 3시 20분간 휴식, 일요일 아침 0 — 「verdade.nua.sp」는 휴식 끝난 4분 뒤 생성(→4화 야간조·브루누 X) · 「concerteza」 409개 = 손으로 쓰는 작가가 있음(→6화 제시카) · 마르쿠스 "어디서 나왔는지 벌써 알아냈어?" — 지구의 새 규칙 "친구한테도 안 말한다"(설명 금지, →7부) · 명의 대여 결제자 47명(빵집·자동차 부품점·연금 생활자, 1부 '모르는 기부자' 수법) · 작년 피노키오 합성의 협찬 결제 기록 끝에 남은 사업자번호 · 훅 「Pulso Digital Ltda.」, 바후에리 알파빌(→4화)
+> - 이번 화의 복선: 헤나타·베아트리스 "미성년자는 기사에 이름도 목소리도 손도 안 나온다" · 쥴리아의 스프레드시트 — 214개 계정, 빨강 = 확실한 봇 / 노랑 = '아마 사람'(→10화 408개, →8부 9화) · 새벽 3시 51분 「팔려 간 기자는 당신의 클릭을 받을 자격이 없다. 지워지기 전에 공유하라」 계정 3천 개 · 생성 묶음 셋(3년 전·3월·지난달) · 쥴리아 목록 171개, 3부 「Deixa o senador trabalhar」 발라다리스 옹호 계정 640개, 5부 「professora traidora」 계정 980개와 겹침, 노을 사진 12개 전부 포함 · 어젯밤 300개 계정의 「Lívia Castanho esconde doença grave」 시험 게시(→12화 리비아 딥페이크, →8화 건강 앱 데이터) — 쥴리아 "할머니는 병 얘기면 다 믿어" · 게시는 밤 10시~아침 8시, 새벽 3시 20분간 휴식, 일요일 아침 0 — 「verdade.nua.sp」는 휴식 끝난 4분 뒤 생성(→4화 야간조·브루누 X) · 「concerteza」 409개 = 손으로 쓰는 작가가 있음(→6화 제시카) · 마르쿠스 "어디서 나왔는지 벌써 알아냈어?" — 지구의 새 규칙 "친구한테도 안 말한다"(설명 금지, →7부) · 명의 대여 결제자 47명(빵집·자동차 부품점·연금 생활자, 1부 '모르는 기부자' 수법) · 작년 피노키오 합성의 협찬 결제 기록 끝에 남은 사업자번호 · 훅 「Pulso Digital Ltda.」, 바후에리 알파빌(→4화)
 
 ---
 
@@ -58,7 +58,7 @@
     지구: 「아마 사람」이라. 그 분류 내가 훔쳐 간다.
 
 015. TIAGO: E o Desperta Piratininga? Seu computador rodou o fim de semana inteiro?
-    치아구: 「아코르다 SP」는? 네 컴퓨터 주말 내내 돌렸어?
+    치아구: 「데스페르타 피라치닝가」는? 네 컴퓨터 주말 내내 돌렸어?
 
 016. DIGO: Rodou. E achei a frase. A mesma frase, no mesmo minuto, em três mil contas.
     지구: 돌렸죠. 그리고 문장을 찾았어요. 같은 문장이, 같은 분에, 계정 3천 개에서.
@@ -94,7 +94,7 @@
     아나 클라라: 지난달이면 「올류 두 세하두」 묶음이네요.
 
 027. DIGO: Exato. O de três anos é o do Desperta Piratininga. Júlia, sua lista. Vou cruzar.
-    지구: 맞아요. 3년 전 건 「아코르다 SP」 묶음이고. 쥴리아, 네 목록. 교차해 볼게.
+    지구: 맞아요. 3년 전 건 「데스페르타 피라치닝가」 묶음이고. 쥴리아, 네 목록. 교차해 볼게.
 
 028. JÚLIA: Cruzar é tipo procurar quem tá nas duas?
     쥴리아: 교차한다는 게 양쪽에 다 있는 걸 찾는 거야?
@@ -334,7 +334,7 @@
     아나 클라라: 그럼 이름만 보면 끝이에요?
 
 107. DIGO: Seria, se eles fossem burros. Olha os pagadores.
-    지구: 그쪽이 바보라면요. 결제자들 봐요.
+    지구: 그쪽이 바보라면 그렇겠죠. 결제자들 봐요.
 
 108. DIGO: "Padaria Bom Gosto, Osasco." "Auto Peças Irmãos Lima." "Joana Ribeiro de Souza, aposentada."
     지구: 「봉 고스투 빵집, 오자스쿠.」 「이르마웅스 리마 자동차 부품.」 「조아나 히베이루 지 소우자, 연금 생활자.」
@@ -364,7 +364,7 @@
     엘레나: 다는 아니지. 네 아빠가 그러는데, 네가 프로그래밍하는 사람은 실수한다고 했다며.
 
 117. JÚLIA: Disse. E o Desperta Piratininga errou o "concerteza". Talvez tenha errado outra coisa.
-    쥴리아: 했어요. 그리고 「아코르다 SP」는 「concerteza」를 틀렸고. 다른 것도 틀렸을지 몰라요.
+    쥴리아: 했어요. 그리고 「데스페르타 피라치닝가」는 「concerteza」를 틀렸고. 다른 것도 틀렸을지 몰라요.
 
 118. JÚLIA: Peraí. Tem um print. Do ano passado. Embaixo tava escrito "patrocinado".
     쥴리아: 잠깐. 캡처가 하나 있어. 작년 거. 밑에 「협찬」이라고 써 있었어.
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: o robô / o bot(봇) · o lote de contas(계정 묶음) · cruzar dados / a interseção(데이터 교차 / 교집합) · a planilha(스프레드시트) · impulsionar / o post patrocinado(협찬 노출하다 / 협찬 게시물) · a biblioteca de anúncios(광고 라이브러리) · o pagador / o laranja(결제자 / 명의 대여자) · o código de faturamento(청구 코드) · o CNPJ(사업자등록번호) · o turno da noite(야간조) · o alvo(표적) · a desinformação(허위정보)
 - 문법 1: 간접화법의 겹침 — "A mãe disse que você **falava**", "Seu pai me contou que você disse que quem programa **erra**", "Me disseram que **tem** uma adolescente…", "Eu falei isso na madrugada do ataque".
-- 문법 2: 대명사 위치 — 구어 "Me passa a data", "me fala", "me conta primeiro", "Não me chama de tio" vs 격식 문장 속 "eles ainda não **se escondiam** direito", "Quem paga a conta tem endereço".
+- 문법 2: 대명사 위치 — 구어 "Me passa a data", "me fala", "me conta primeiro", "não me chama de "tio"" vs 격식 문장 속 "eles ainda não **se escondiam** direito", "Quem paga a conta tem endereço".
 - 문법 3: 접속법 — "Compartilhe antes que **apaguem**"(목적·시간 접속사), "Se os dados **forem** públicos"(미래 접속법), "Seria, se eles **fossem** burros"(가정), "Talvez **tenha errado** outra coisa"(완료 접속법).

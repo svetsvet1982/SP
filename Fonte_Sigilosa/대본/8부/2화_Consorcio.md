@@ -102,7 +102,7 @@
 029. TIAGO: Obrigado a todos. Eu sou o Tiago, da Lume. A agência que não pode escrever.
     치아구: 다들 고맙습니다. 루미의 치아구입니다. 글을 쓸 수 없는 에이전시죠.
 
-030. OLIVER: Primeira desconfiança: por que nós? Vocês querem que a gente faça o crime por vocês?
+030. OLIVER: Primeira desconfiança: por que nós? Vocês querem que a gente cometa o crime por vocês?
     올리버: 첫 번째 의심. 왜 우리죠? 당신들 대신 우리더러 범죄를 저지르라는 겁니까?
 
 031. BEATRIZ: Publicar a verdade em Londres não é crime, senhor Pike. No máximo, é processo.

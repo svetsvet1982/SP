@@ -31,7 +31,7 @@
     엘레나: 2주 뒤에. 여기서 시장들 회의가 있대.
 
 006. TIAGO: Até lá, ela quer que a gente prove alguma coisa. Ela tem medo.
-    치아구: 그때까지 우리가 뭔가 증명해 주길 바래요. 무서워하고 있어요.
+    치아구: 그때까지 우리가 뭔가 증명해 주길 바라요. 무서워하고 있어요.
 
 007. ANA CLARA: Medo de quê? A assinatura falsa é dela, mas a culpa não é.
     아나 클라라: 뭐가 무서운데요? 가짜 서명이 그분 거긴 해도 잘못은 아니잖아요.
@@ -49,7 +49,7 @@
     웨슬리: 누가 문 열었어요? 열쇠 소리 났는데.
 
 012. MARCOS: Bom dia, São Paulo! Pão de queijo da Pão do Planalto, ainda quentinho.
-    마르쿠스: 좋은 아침, 상파울루! 팡 두 플라나우투 팡 지 케이주야. 아직 따끈해.
+    마르쿠스: 좋은 아침, 상파울루! 팡 두 플라나우투 빵지케이주야. 아직 따끈해.
 
 013. ANA CLARA: Marcos, você é um anjo. Aqui não tem padaria perto de nada.
     아나 클라라: 마르쿠스, 천사예요. 여긴 빵집이 어디에도 안 가까워요.
@@ -81,11 +81,11 @@
 022. DIGO: Peraí. Deixa eu abrir a planilha. Barreto, Barreto... achei.
     지구: 잠깐만요. 스프레드시트 좀 열고요. 바헤투, 바헤투… 찾았다.
 
-023. DIGO: Ele mandou onze milhões em emenda Pix pra São Miguel da Vereda.
-    지구: 이 사람이 상 미게우 다 베레다에 Pix 예산 1,100만 헤알을 보냈어요.
+023. DIGO: Ele mandou a emenda Pix inteira pra São Miguel da Vereda.
+    지구: 이 사람이 Pix 예산 한 건을 통째로 상 미게우 다 베레다에 보냈어요.
 
-024. TIAGO: Onze dos quarenta e dois milhões do hospital.
-    치아구: 병원 4,200만 헤알 중에 1,100만.
+024. TIAGO: Os quarenta e dois milhões do hospital. De uma vez só.
+    치아구: 병원 4,200만 헤알이요. 한 번에 다.
 
 025. DIGO: E a data da transferência bate com uma linha do livro-caixa do Arlindo.
     지구: 송금 날짜도 아를린두 장부 한 줄이랑 맞아요.
@@ -136,19 +136,19 @@
     지구: 벌써 걸고 있어요. 노트북으로 영상통화요.
 
 041. BEATRIZ: Bom dia, Brasília. Pela cara de vocês, alguém quer se infiltrar.
-    베아트리스: 좋은 아침, 브라질리아. 얼굴들 보니 누가 잠입하고 싶은가 보네.
+    베아트리스: 좋은 아침이에요, 브라질리아. 얼굴들 보니 누가 잠입하고 싶은가 보네요.
 
 042. ANA CLARA: Eu, doutora. Num gabinete da Câmara.
     아나 클라라: 저요, 변호사님. 하원 의원실에요.
 
 043. BEATRIZ: Gabinete. Isso é publicável? Antes de tudo: as três regras.
-    베아트리스: 의원실이라. 그거 보도 가능해? 무엇보다 먼저, 규칙 세 개.
+    베아트리스: 의원실이라. 그거 보도 가능해요? 무엇보다 먼저, 규칙 세 개요.
 
 044. ANA CLARA: Não cometer crime. Interesse público maior que o dano. Sempre ter saída.
     아나 클라라: 범죄 안 하기. 공익이 피해보다 클 것. 항상 출구 만들기.
 
 045. BEATRIZ: Ótimo. Agora o problema: contrato com nome falso é crime.
-    베아트리스: 좋아. 이제 문제. 가짜 이름으로 계약하면 범죄야.
+    베아트리스: 좋아요. 이제 문제. 가짜 이름으로 계약하면 범죄예요.
 
 046. MARCOS: Ela não precisa de contrato no começo. O RH da Câmara demora um mês.
     마르쿠스: 처음엔 계약이 필요 없어. 하원 인사과는 한 달은 걸려.
@@ -157,10 +157,10 @@
     마르쿠스: 그동안 자원봉사 협력자로 들어가. 월급 없이. 흔한 일이야.
 
 048. BEATRIZ: Então é importante que ela não assine nada. Nenhum documento oficial.
-    베아트리스: 그럼 아무것도 서명하지 않는 게 중요해. 어떤 공문서도.
+    베아트리스: 그럼 아무것도 서명하지 않는 게 중요해요. 어떤 공문서도요.
 
 049. BEATRIZ: E que ela não receba um centavo. Nem vale-transporte.
-    베아트리스: 그리고 한 푼도 받지 않을 것. 교통비조차.
+    베아트리스: 그리고 한 푼도 받지 않을 것. 교통비조차요.
 
 050. WESLEY: Nem vale-transporte? Aqui sem carro ela não existe, doutora.
     웨슬리: 교통비도요? 여기선 차 없으면 존재하지도 않는다는데요, 변호사님.
@@ -169,7 +169,7 @@
     치아구: 제가 매일 데려다주고 데려올게요. 해결.
 
 052. BEATRIZ: E o nome? Qual nome ela vai usar?
-    베아트리스: 그리고 이름은? 어떤 이름 쓸 건데?
+    베아트리스: 그리고 이름은요? 어떤 이름 쓸 거예요?
 
 053. ANA CLARA: Carla. Carla Nunes. Primeiro nome curto. Eu viro quando chamam.
     아나 클라라: 카를라. 카를라 누니스. 이름은 짧게요. 부르면 돌아볼 수 있게.
@@ -187,13 +187,13 @@
     지구: 이력서는 오늘 제가 만들게요. 대학, 인턴십, 다 앞뒤 맞게.
 
 058. BEATRIZ: Currículo pode. Diploma falso, não. Ninguém mostra papel falso.
-    베아트리스: 이력서는 돼. 가짜 졸업장은 안 돼. 가짜 서류는 아무도 안 내밀어.
+    베아트리스: 이력서는 돼요. 가짜 졸업장은 안 돼요. 가짜 서류는 아무도 안 내밀어요.
 
 059. ANA CLARA: Ninguém pede diploma de voluntária, doutora.
     아나 클라라: 자원봉사자한테 졸업장 달라는 사람은 없어요, 변호사님.
 
 060. BEATRIZ: Espero que você tenha razão. Felipe quer falar. Tô passando a tela.
-    베아트리스: 네 말이 맞기를 바라. 펠리피가 할 말 있대. 화면 넘길게.
+    베아트리스: 아나 말이 맞기를 바라요. 펠리피가 할 말 있대요. 화면 넘길게요.
 
 061. FELIPE: Oi, gente! Saudade de vocês. O escritório tá silencioso demais.
     펠리피: 안녕하세요, 여러분! 보고 싶어요. 사무실이 너무 조용해요.
@@ -397,7 +397,7 @@
     엘레나: 우연 한 번은 우연이지. 두 번째가 나오는지 보자.
 
 128. DIGO: E o plano diz: "Hospital Regional, obras em andamento". Em andamento, gente!
-    지구: 계획서에 이렇게 써 있어요. 「지역 병원, 공사 진행 중」. 진행 중이래요!
+    지구: 계획서에 이렇게 쓰여 있어요. 「지역 병원, 공사 진행 중」. 진행 중이래요!
 
 129. ANA CLARA: Em andamento? No satélite só tem boi pastando.
     아나 클라라: 진행 중이요? 위성사진엔 풀 뜯는 소밖에 없는데요.
@@ -427,7 +427,7 @@
     지구: 저도요. 숫자는 거짓말 안 해요. 근데 누가 숫자를 지우고 있잖아요.
 
 138. TIAGO: Ana, a decisão é sua. Você é quem vai entrar.
-    치아구: 아나, 결정은 당신 몫이에요. 들어가는 사람은 당신이니까.
+    치아구: 아나, 결정은 아나 몫이에요. 들어가는 사람은 아나니까.
 
 139. ANA CLARA: Marcos, você acha mesmo que daqui a três meses tá tudo igual?
     아나 클라라: 마르쿠스, 정말 세 달 뒤에도 다 그대로일 거라고 생각해요?
@@ -472,4 +472,4 @@
 - 핵심 어휘: o gabinete(의원실) · o Anexo(별관) · a vaga(빈자리) · a indicação(추천) · a emenda Pix(Pix 예산) · o plano de trabalho(사업 계획) · a licença-maternidade(출산휴가) · a votação(표결) · a liderança(원내지도부) · a umidade(습도) · a seca(건기) · o cafezinho(커피 자리)
 - 문법 1: 접속법 현재 — "Espero que a senhora me dê uma chance", "É importante que ela não assine nada", "Eu só tô pedindo que vocês pensem bem", "Espero que você tenha razão".
 - 문법 2: 격식 호칭 대비 — "a senhora"(실장), "Deputado/Vossa Excelência"(의원) vs 상파울루 구어 "mano", "cê", "tá".
-- 문법 3: 접속법 미래 + 미래완료 — "Quando o momento for bom, as provas já vão ter sumido."(때가 되면 이미 사라져 있을 것)
+- 문법 3: 접속법 미래 + 미래완료 — "Quando o momento for bom, Marcos, as provas já vão ter sumido."(때가 되면 이미 사라져 있을 것)

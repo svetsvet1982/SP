@@ -90,7 +90,7 @@
 025. ISABELA: Helena Bastos. Eu li a senhora antes de ler o Tiago.
     이자벨라: 엘레나 바스투스. 치아구 기사보다 선생님 글을 먼저 읽었어요.
 
-026. HELENA: Então você sabe que eu corto frase. Cortei muitas suas.
+026. HELENA: Então você sabe que eu corto frase. Cortei muitas das suas.
     엘레나: 그럼 내가 문장 자르는 사람인 것도 알겠네. 당신 문장 많이 잘랐어.
 
 027. ISABELA: Cortou bem. Eu aprendi a escrever uma linha só.
@@ -322,7 +322,7 @@
     치아구: 먹었어요, 제. 빵. 지금은 통화 못 해요. 누가 문 두드려요.
 
 103. MARCOS: Bom dia, bom dia! Ou boa tarde. Trouxe pão de queijo do Amâncio!
-    마르쿠스: 좋은 아침! 아니, 좋은 오후! 아만시우네 팡 지 케이주 사 왔어!
+    마르쿠스: 좋은 아침! 아니, 좋은 오후! 아만시우네 빵지케이주 사 왔어!
 
 104. TIAGO: Marcos. Não sabia que você vinha.
     치아구: 마르쿠스. 오시는 줄 몰랐어요.
@@ -334,7 +334,7 @@
     베아트리스: 고마워요, 마르쿠스. 마침 나가려던 참이에요.
 
 107. MARCOS: E a Ana Clara? Ana! Pão de queijo quentinho!
-    마르쿠스: 아나 클라라는? 아나! 따끈한 팡 지 케이주야!
+    마르쿠스: 아나 클라라는? 아나! 따끈한 빵지케이주야!
 
 108. ANA CLARA: Tô sem fome. Vou tomar um ar.
     아나 클라라: 배 안 고파요. 바람 좀 쐬고 올게요.
@@ -391,7 +391,7 @@
     아나 클라라: 너도 몰라? 와. 이거 진짜 심각하네.
 
 126. BEATRIZ: Eu também não sei, Ana. E ele tem razões jurídicas pra isso.
-    베아트리스: 나도 몰라요, 아나. 그리고 그건 법적인 이유가 있어요.
+    베아트리스: 나도 몰라요, 아나. 그리고 치아구한텐 그럴 만한 법적인 이유가 있어요.
 
 127. ANA CLARA: Razões jurídicas. Lindo. E a Helena? A Helena sabe?
     아나 클라라: 법적인 이유라. 근사하네요. 엘레나는요? 엘레나는 알아요?
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: a casa paroquial(사제관) · a auditoria(감사) · arquivado(종결 처리된) · o beneficiário(수령인) · o HD externo(외장 하드) · a obtenção irregular(부정한 취득) · a prova ilícita(위법 수집 증거) · o processo penal(형사 재판) · o precedente(판례) · o interesse público(공익) · autenticar / a checagem(진위를 보증하다 / 검증) · o segredo empresarial(영업 비밀) · a colaboração premiada(사법협조)
 - 문법 1: 과거 사실의 반대 가정 — "Se eu não tivesse visto aquela foto, talvez tivesse parado no primeiro envelope"(se + 접속법 과거완료 + 접속법 과거완료/조건법 완료).
-- 문법 2: 현재 사실의 반대 가정 — "Se eu pudesse contar pra alguém, você seria o primeiro", "Se você estivesse aqui, eu não falaria assim", "Se ele aparecesse, eu seria o último a saber", 축약형 "Se confiasse, contaria".
+- 문법 2: 현재 사실의 반대 가정 — "Se eu pudesse contar pra alguém, você seria o primeiro", "se você estivesse aqui, eu juro que não falaria assim com você", "Se ele aparecesse, eu seria o último a saber", 축약형 "Se confiasse, contaria".
 - 문법 3: como se + 접속법 과거 / 미래 접속법 — "Como se fosse um presente", "Eu entrego quando for a hora", "Quando alguém puder me proteger".

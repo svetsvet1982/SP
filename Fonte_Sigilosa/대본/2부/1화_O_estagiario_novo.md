@@ -310,7 +310,7 @@
     엘레나: 봤지? 너무 영리해. 고기랑 치즈로 사 와.
 
 099. FELIPE: Seis de carne, quatro de queijo. E um de palmito pra Beatriz, que é vegetariana.
-    펠리피: 고기 여섯, 치즈 넷. 그리고 채식하시는 베아트리스 씨는 팔미투 하나.
+    펠리피: 고기 여섯, 치즈 넷. 그리고 채식하시는 베아트리스 씨는 팔미토 하나.
 
 100. TIAGO: Fecha a porta quando sair, Felipe. Obrigado.
     치아구: 나갈 때 문 닫아 줘, 펠리피. 고마워.
@@ -367,7 +367,7 @@
     치아구: 포스트잇은 안 쳐. 포스트잇은 기억력이야.
 
 118. HELENA: Duas fontes, Tiago. O Corvo é uma. E a gente nem sabe quem ele é.
-    엘레나: 두 개의 취재원, 치아구. 코르부가 하나야. 그리고 우린 그가 누군지도 몰라.
+    엘레나: 출처 두 개, 치아구. 코르부가 그중 하나야. 그리고 우린 그가 누군지도 몰라.
 
 119. TIAGO: Por isso a gente começa pelos números. Digo, o Grupo Ferraz exporta o quê?
     치아구: 그래서 숫자부터 시작하는 거죠. 지구, 페하스 그룹은 뭘 수출해?
@@ -400,7 +400,7 @@
     치아구: 들어와, 펠리피. 회의 끝.
 
 129. BEATRIZ: Ele lembrou do palmito. Tá bom, eu já gosto dele.
-    베아트리스: 팔미투 기억했네. 그래요, 벌써 맘에 들어요.
+    베아트리스: 팔미토 기억했네. 그래요, 벌써 맘에 들어요.
 
 130. TIAGO: Felipe, à tarde me ajuda com as caixas da merenda. Vão pro arquivo morto.
     치아구: 펠리피, 오후엔 급식 상자 정리 좀 도와줘. 보관 창고로 갈 거야.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: o currículo(이력서) · o estagiário / o estágio(인턴 / 인턴십) · a bolsa(인턴 수당) · o termo de confidencialidade(비밀유지 서약서) · o pneu(타이어) · o boletim de ocorrência(경찰 신고서) · a pauta(취재 아이템) · o porto(항구) · o contêiner(컨테이너) · a exportação(수출) · a carga(화물) · o post-it(포스트잇 메모)
-- 문법 1: 완료과거 vs 미완료과거 — "Antes ninguém mandava currículo"(과거의 습관·상태) vs "Ele chamou o cachorro de Pauta", "Eu ouvi três vezes"(끝난 한 번의 사건).
-- 문법 2: 「ir + 부정사」 미래 — "Vou trabalhar no porto?", "Vão pro arquivo morto", "Daqui a um mês eu não vou ser novo".
+- 문법 1: 완료과거 vs 미완료과거 — "Antes da reportagem da merenda, ninguém mandava currículo pra cá"(과거의 습관·상태) vs "Ele chamou o cachorro de Pauta", "Eu ouvi três vezes"(끝난 한 번의 사건).
+- 문법 2: 「ir + 부정사」 미래 — "Vou trabalhar no porto?", "Vão pro arquivo morto", "Porque daqui a um mês eu não vou ser novo".
 - 문법 3: 「faltar」 — "Faltam duas"(두 개 남았다), 「daqui a + 기간」 — "daqui a um mês".

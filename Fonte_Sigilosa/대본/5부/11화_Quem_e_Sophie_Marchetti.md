@@ -4,7 +4,7 @@
 
 > **표기 전용 정보 (낭독하지 않음)**
 > - 부/화: 5부 11화 · 서사 기능: 신원 검증
-> - 배경: 아사 수우 임대 숙소 거실(10화 다음 날 아침 7시 — 소피는 "외교부 커피 약속"으로 외출, 마르쿠스는 새벽 6시에 화난 채 귀가) → 같은 거실, 루카스와 화상통화(오전 10시, 휴가 복귀) → 같은 거실, 지구의 신원 검증(기사 이력 · 도메인 · 이미지 역검색)과 아나 클라라의 '억양 분석' → 같은 거실(정오, 빵 지 케이주를 들고 돌아온 소피)
+> - 배경: 아사 수우 임대 숙소 거실(10화 다음 날 아침 7시 — 소피는 "외교부 커피 약속"으로 외출, 마르쿠스는 새벽 6시에 화난 채 귀가) → 같은 거실, 루카스와 화상통화(오전 10시, 휴가 복귀) → 같은 거실, 지구의 신원 검증(기사 이력 · 도메인 · 이미지 역검색)과 아나 클라라의 '억양 분석' → 같은 거실(정오, 빵지케이주를 들고 돌아온 소피)
 > - 등장인물: TIAGO, HELENA, DIGO, ANA CLARA, WESLEY, BEATRIZ, LUKAS(화상), SOPHIE
 > - 반영 현안: 언론인으로 위장한 기업정보 요원 — 진짜와 하이픈 하나 다른 가짜 도메인(26개월 전 등록), 같은 달 같은 서버에 만들어진 '소규모 매체'들의 2년짜리 기사 이력, 실존 인물(토리노 부동산 중개인)의 사진을 가공한 프로필 · 외국 매체 사칭이 해커보다 싸고 효과적인 이유("사람들이 문을 열어 준다")
 > - 난이도: B2 · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·전환 30 · 마무리 20)
@@ -36,7 +36,7 @@
 007. WESLEY: Sem sinal no alto da montanha. Igual a gente na quebrada.
     웨슬리: 산꼭대기엔 신호가 없잖아. 우리 동네랑 똑같지.
 
-008. BEATRIZ: Antes da ligação, uma regra. O que for dito com o Lukas fica nesta sala.
+008. BEATRIZ: Antes da ligação, uma regra. O que for conversado com o Lukas fica nesta sala.
     베아트리스: 통화 전에 규칙 하나요. 루카스랑 나눈 얘기는 이 방 안에만 둬요.
 
 009. TIAGO: A Sophie volta quando?
@@ -187,7 +187,7 @@
     루카스: 기자는 휴가가 없어요. 신호가 나쁠 뿐이죠. 내일 봬요.
 
 058. ANA CLARA: Gente. Ela dormiu aqui. Comeu pão de queijo com a gente. Riu das minhas piadas.
-    아나 클라라: 여러분. 그 여자 여기서 잤어요. 우리랑 빵 지 케이주 먹었고요. 내 농담에 웃었고요.
+    아나 클라라: 여러분. 그 여자 여기서 잤어요. 우리랑 빵지케이주 먹었고요. 내 농담에 웃었고요.
 
 059. WESLEY: Riu de todas. Isso devia ter sido o primeiro sinal.
     웨슬리: 전부 다 웃었지. 그게 첫 번째 신호였어야 했는데.
@@ -289,7 +289,7 @@
     베아트리스: 맞아요. 억양은 증거가 아니라 단서예요. 법정에선 0점이죠.
 
 092. ANA CLARA: No teatro vale muito. Ela tá atuando. E mal.
-    아나 클라라: 연극에선 큰 점수예요. 저 여자 연기하고 있어요. 그것도 못하게.
+    아나 클라라: 연극에선 큰 점수예요. 저 여자 연기하고 있어요. 그것도 엉망으로.
 
 093. WESLEY: Pior que o Felipe. O Felipe pelo menos era paulista de verdade.
     웨슬리: 펠리피보다 못하네. 펠리피는 적어도 진짜 파울리스타였잖아.
@@ -325,7 +325,7 @@
     아나 클라라: 맡겨 줘요.
 
 104. SOPHIE: Bom dia, equipa! Trouxe pão de queijo. Um pedido de desculpas por ontem à noite.
-    소피: 좋은 아침이에요, 여러분! 빵 지 케이주 사 왔어요. 어젯밤 일 사과하는 뜻으로요.
+    소피: 좋은 아침이에요, 여러분! 빵지케이주 사 왔어요. 어젯밤 일 사과하는 뜻으로요.
 
 105. ANA CLARA: Ai, que fofa! A gente é que pede desculpas. O Digo é desconfiado de nascença.
     아나 클라라: 아, 귀여워라! 사과는 우리가 해야죠. 지구는 원래 타고나길 의심이 많아요.
@@ -400,7 +400,7 @@
     소피: 물론이죠, 변호사님. 문제를 만들 생각은 없었어요.
 
 129. ANA CLARA: Ninguém acha isso, querida. Toma mais um pão de queijo.
-    아나 클라라: 아무도 그렇게 생각 안 해요, 자기. 빵 지 케이주 하나 더 먹어요.
+    아나 클라라: 아무도 그렇게 생각 안 해요, 자기. 빵지케이주 하나 더 먹어요.
 
 130. SOPHIE: Obrigada. Vou descansar um bocadinho. Se precisarem, liguem para o telemóvel.
     소피: 고마워요. 잠깐 좀 쉴게요. 필요하면 텔레모벨로 전화 주세요.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: o consórcio(컨소시엄) · o domínio / registrar um domínio(도메인 / 도메인을 등록하다) · o dono oculto(비공개 소유자) · a fraude(사기) · a inteligência corporativa(기업정보) · a busca reversa de imagem(이미지 역검색) · a foto montada / alterada(짜깁기·가공된 사진) · o currículo(이력) · a cenografia(무대 세트) · o sotaque / a melodia(억양 / 억양 곡선) · a pista vs a prova(단서 vs 증거) · a isca(미끼) · em mãos(직접 건네서)
-- 문법 1: 수동태(ser + 과거분사) — "O domínio foi registrado há vinte e seis meses", "Ninguém foi enviado ao Brasil", "Quatro deles foram criados no mesmo mês", "O rosto foi alterado", "o rosto dela foi usado", "Isso devia ter sido o primeiro sinal".
+- 문법 1: 수동태(ser + 과거분사) — "O domínio com hífen foi registrado há vinte e seis meses", "Ninguém foi enviado ao Brasil", "Quatro deles foram criados no mesmo mês", "O rosto foi alterado", "o rosto dela foi usado", "Isso devia ter sido o primeiro sinal".
 - 문법 2: 조건법·완곡어법 — "seria possível confirmar…?", "Lisboa diria…", "Eu tomaria uma bica", "Seria tão bom ajudar…", "Com todo o respeito".
 - 언어 대비(이번 화의 핵심): 유럽 포르투갈어 — 대명사 후치 "contou-me", "Conheci-o", "Liga-me"; "estar a + 부정사"; telemóvel / equipa / convosco / cá / bocadinho / pequeno-almoço / bica / elétrico vs 브라질 포르투갈어 — 대명사 전치 "Me liga"; celular / café da manhã / "Tô morta". 엘레나·베아트리스의 원칙: 억양은 단서(pista)일 뿐 증거(prova)가 아니다.

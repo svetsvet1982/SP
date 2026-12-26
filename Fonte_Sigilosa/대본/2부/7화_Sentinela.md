@@ -67,7 +67,7 @@
     치아구: 왜 차단돼요? 오늘 아침엔 멀쩡히 됐는데.
 
 018. JAILSON: Não sei, não. O coronel quer falar com o senhor. Na sala da segurança.
-    자일송: 저는 몰라요. 대령님이 뵙자세요. 보안사무실에서요.
+    자일송: 저는 몰라요. 대령님이 보자고 하세요. 보안사무실에서요.
 
 019. TIAGO: Ana, se eu não ligar em uma hora, liga pra Dora.
     치아구: 아나, 한 시간 안에 내가 전화 안 하면 도라한테 전화해.
@@ -148,7 +148,7 @@
     킨텔라: 조금 있다가요. 제 터미널에서 일하는 사람은 알아 두고 싶어서요.
 
 045. QUINTELA: O senhor não é jovem pra aprendiz. Quantos anos tem?
-    킨텔라: 견습생치곤 젊지 않으시네요. 몇이세요?
+    킨텔라: 견습생치곤 젊지 않으시네요. 몇 살이세요?
 
 046. TIAGO: Quarenta e um. Comecei tarde. Ou melhor, recomecei.
     치아구: 마흔하나요. 늦게 시작했죠. 아니, 다시 시작했죠.

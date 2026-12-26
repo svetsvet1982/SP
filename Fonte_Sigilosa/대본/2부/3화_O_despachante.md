@@ -16,7 +16,7 @@
 ## 대본
 
 001. TIAGO: Rua do Comércio, Centro Histórico de Santos. É aqui, Helena? Esse prédio?
-    치아구: 상업 거리, 산투스 구시가지. 여기예요, 엘레나? 이 건물?
+    치아구: 코메르시우 거리, 산투스 구시가지. 여기예요, 엘레나? 이 건물?
 
 002. HELENA: É o endereço que a sobrinha dele me deu. Terceiro andar, sem elevador.
     엘레나: 그분 조카가 준 주소야. 3층, 엘리베이터 없음.
@@ -100,7 +100,7 @@
     아를린두: 들어와, 아가씨, 들어와. 이 젊은이는? 남편인가?
 
 029. HELENA: Deus me livre. É o Tiago, meu ex-aluno. Hoje ele é o meu chefe.
-    엘레나: 맙소사요. 치아구, 제 옛 제자예요. 지금은 제 상사고요.
+    엘레나: 무슨 말씀을요. 치아구, 제 옛 제자예요. 지금은 제 상사고요.
 
 030. TIAGO: Prazer, seu Arlindo. Chefe é modo de dizer. Quem manda é ela.
     치아구: 반갑습니다, 세우 아를린두. 상사는 말이 그렇고요. 시키는 건 이 사람이에요.
@@ -175,7 +175,7 @@
     엘레나: 기억나요. 제 손에서 죽은 첫 기사였어요.
 
 054. TIAGO: Então somos dois. Eu também saí de um jornal por isso.
-    치아구: 그럼 저희 둘이네요. 저도 그것 때문에 신문사 나왔어요.
+    치아구: 그럼 저도 마찬가지네요. 저도 그것 때문에 신문사 나왔어요.
 
 055. ARLINDO: Eu sei quem você é, moço. Você é o da merenda. Eu leio.
     아를린두: 네가 누군지 알아, 젊은이. 급식 그 친구지. 나 읽어.
@@ -436,7 +436,7 @@
     치아구: 최고예요. 물류상, 보안 인증, 아이들 사회공헌 사업까지.
 
 141. HELENA: No site, eles falam em "transparência total".
-    엘레나: 사이트엔 '완전한 투명성'이라고 써 있어요.
+    엘레나: 사이트엔 '완전한 투명성'이라고 쓰여 있어요.
 
 142. ARLINDO: Transparência total. Hum. E a segurança do terminal, quem faz?
     아를린두: 완전한 투명성이라. 흠. 그럼 터미널 보안은 누가 맡지?
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: o despachante(통관사) · o lacre(봉인) · cortar o lacre(봉인을 자르다) · o carimbo(도장) · a guia(통관 신고서) · o fiscal da Receita(세관 감독관) · o pátio(야적장) · a balança(저울) · o cais(부두) · o estivador(하역 인부) · o conhecimento de embarque(선하증권) · a alfândega(세관) · rip-on / rip-off(립온 / 립오프)
-- 문법 1: 미완료과거로 하는 회상 vs 완료과거의 사건 — "A carga vinha solta", "O cais cheirava a café", "Ele pescava todo domingo" vs "Um domingo ele foi pescar e não voltou", "Meu carro pegou fogo".
+- 문법 1: 미완료과거로 하는 회상 vs 완료과거의 사건 — "A carga vinha solta", "O cais cheirava a café", "Ele pescava todo domingo" vs "Um domingo, ele foi pescar e não voltou", "o meu carro pegou fogo".
 - 문법 2: 명령법 복수(vocês형) — "Me tragam os números", "Liguem no meu fixo", "nunca falem de lacre".
-- 문법 3: 「basta + 부정사」, 「pra + 부정사」 — "Basta comparar os números", "Pra abrir, tem que cortar".
+- 문법 3: 「basta + 부정사」, 「pra + 부정사」 — "basta comparar os números", "Pra abrir, tem que cortar".

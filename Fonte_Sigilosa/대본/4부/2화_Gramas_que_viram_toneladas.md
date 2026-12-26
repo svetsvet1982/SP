@@ -306,7 +306,7 @@
     치아구: 금광은요? DTVM은?
 
 097. LETÍCIA: Isso era com a mesa de ouro. E da mesa de ouro, eu já falei.
-    레치시아: 그건 금 데스크 일이에요. 금 데스크는, 제가 이미 말했잖아요.
+    레치시아: 그건 금 데스크 일이었어요. 금 데스크는, 제가 이미 말했잖아요.
 
 098. ANA CLARA: Ninguém pergunta.
     아나 클라라: 아무도 안 묻는다.
@@ -339,7 +339,7 @@
     지구: PLG 317에 판매자가 312명이에요. 48헥타르짜리 금광에.
 
 108. ANA CLARA: Trezentas pessoas num quadradinho? Nem no metrô da Sé.
-    아나 클라라: 그 조그만 데 300명이요? 세 역 지하철도 그렇진 않겠다.
+    아나 클라라: 그 조그만 데 300명이요? 세(Sé)역 지하철도 그렇진 않겠다.
 
 109. DIGO: E todos venderam pra mesma DTVM. Sempre no mesmo dia da semana. Quarta-feira.
     지구: 다들 같은 DTVM에 팔았어요. 늘 같은 요일에. 수요일.

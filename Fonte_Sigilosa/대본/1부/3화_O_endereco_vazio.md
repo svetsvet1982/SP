@@ -61,7 +61,7 @@
     웨슬리: "토니뉴 타이어. 24시간 타이어 수리."
 
 016. TIAGO: Cadê a NutriMais? Cadê a Sabor Escolar? Cadê a Prato Cheio?
-    치아구: 누트리마이스는 어디 있어요? 사보르 에스콜라르는? 프라투 셰이우는?
+    치아구: NutriMais는 어디 있어요? 사보르 에스콜라르는? 프라투 셰이우는?
 
 017. WESLEY: Cadê o arroz, né? Aqui só tem pneu velho e cachorro dormindo.
     웨슬리: 쌀은 어디 있냐고요. 여긴 헌 타이어랑 자는 개뿐인데.
@@ -145,7 +145,7 @@
     치아구: 아뇨. 솔직히 말씀드릴게요. 회사 세 곳 때문에 왔어요.
 
 044. TIAGO: NutriMais, Sabor Escolar e Prato Cheio. Todas registradas neste endereço.
-    치아구: 누트리마이스, 사보르 에스콜라르, 프라투 셰이우. 전부 이 주소로 등록돼 있어요.
+    치아구: NutriMais, 사보르 에스콜라르, 프라투 셰이우. 전부 이 주소로 등록돼 있어요.
 
 045. TONINHO: Registradas aqui? Não. O senhor tá enganado.
     토니뉴: 여기로 등록됐다고? 아니에요. 잘못 아셨네.
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: borracharia—타이어 수리점 · borracheiro—타이어 수리공 · pneu furado / murcho—펑크 난 / 바람 빠진 타이어 · laranja—명의대여자 · sócio—(명의상) 소유주 · assinar—서명하다 · cartório—등기소 · envelope—봉투 · ameaça / ameaçar—협박 / 협박하다 · vereador—시의원 · propaganda política—선거 홍보물 · destinatário—수신인
 - 문법 1: 미완료과거(반복·배경) vs 완료과거(사건) — "Eu devia pra todo mundo", "quinhentos reais pagavam o remédio" / "Aí apareceu um homem", "Assinei", "Ele pagou o almoço".
-- 문법 2: o senhor 존칭과 3인칭 동사 — "O senhor trabalha aqui…?", "O senhor assinou…?", "O senhor ficou pálido".
+- 문법 2: o senhor 존칭과 3인칭 동사 — "O senhor trabalha aqui…?", "o senhor assinou…?", "O senhor ficou pálido".
 - 문법 3: 구어 명령법 — "Encosta ali", "Fala a verdade", "Vai embora", "Esquece que veio aqui".

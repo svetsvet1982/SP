@@ -39,8 +39,8 @@
 008. HELENA: Tomando café. Depois eu vou trabalhar. Lá em cima.
     엘레나: 커피 마시는 중. 그다음엔 일하러 갈 거야. 위층에서.
 
-009. TIAGO: A doutora Odete disse um mês de repouso. Você voltou de Brasília anteontem!
-    치아구: 오데치 선생님이 한 달 안정하랬잖아요. 브라질리아에서 그저께 돌아오셨으면서!
+009. TIAGO: A doutora Odete disse um mês de repouso. Você voltou de Brasília faz três dias!
+    치아구: 오데치 선생님이 한 달 안정하랬잖아요. 브라질리아에서 사흘 전에 돌아오셨으면서!
 
 010. HELENA: Em Brasília eu também não podia estar. E estava. E ninguém morreu.
     엘레나: 브라질리아에도 있으면 안 됐지. 그래도 있었고. 아무도 안 죽었어.

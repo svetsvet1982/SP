@@ -130,7 +130,7 @@
     제: 치아구 전화! 카운터 전화랑 휴대폰이 동시에 울린다.
 
 039. JÉSSICA: Tiago? É a Jéssica. Eu vi no jornal. Eles vão me chamar também?
-    제시카: 치아구 씨? 제시카예요. 뉴스 봤어요. 저도 부를까요?
+    제시카: 치아구 씨? 제시카예요. 뉴스 봤어요. 저도 부르려나요?
 
 040. TIAGO: Seu nome não tá no requerimento. E da minha boca ele não sai.
     치아구: 요청서에 당신 이름은 없어요. 그리고 내 입에서도 안 나가요.
@@ -330,11 +330,11 @@
 105. ZÉ: Parece aquário. Gente lá dentro, sem saber que tá dentro.
     제: 어항 같네. 안에 사람들이 있는데, 자기가 안에 있는 줄 모르는.
 
-106. WESLEY: Essa é a praça de alimentação do shopping. O Lince comendo yakisoba.
+106. WESLEY: Essa é a praça de alimentação do shopping. A Lince comendo yakisoba.
     웨슬리: 이건 쇼핑몰 푸드코트. 야키소바 먹는 린스.
 
-107. ZÉ: Esse que vendia dados de doente? Com essa cara de primo?
-    제: 아픈 사람들 정보 팔던 그놈? 저렇게 사촌 동생 같은 얼굴로?
+107. ZÉ: Essa que vendia dados de doente? Com essa cara de prima?
+    제: 아픈 사람들 정보 팔던 그 여자? 저렇게 사촌 동생 같은 얼굴로?
 
 108. WESLEY: Com essa cara. Essa é o corredor do hospital. A Ana dormindo na cadeira.
     웨슬리: 저 얼굴로요. 이건 병원 복도. 의자에서 자는 아나.
@@ -427,7 +427,7 @@
     치아구: 브라질리아엔 아직 종이 신문 읽는 사람 많아.
 
 138. WESLEY: E uma dúzia de pão de queijo no prato. Pra dois.
-    웨슬리: 그리고 접시엔 팡 지 케이주 한 다스. 두 사람이서.
+    웨슬리: 그리고 접시엔 빵지케이주 한 다스. 두 사람이서.
 
 139. TIAGO: Olha os metadados de novo. Data, hora, lugar.
     치아구: 메타데이터 다시 봐. 날짜, 시간, 장소.
@@ -457,7 +457,7 @@
     치아구: 재킷 입은 사람, 군대식 자세… 킨텔라 대령이야.
 
 148. WESLEY: E o de camisa azul? Com o jornal e o pão de queijo?
-    웨슬리: 그럼 파란 셔츠는? 신문이랑 팡 지 케이주 앞에 있는?
+    웨슬리: 그럼 파란 셔츠는? 신문이랑 빵지케이주 앞에 있는?
 
 149. TIAGO: Me diz que eu tô errado, Wesley.
     치아구: 내가 틀렸다고 말해 줘, 웨슬리.

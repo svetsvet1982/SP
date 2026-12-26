@@ -250,7 +250,7 @@
     엘레나: 콩 수프. 그리고 쪽파.
 
 079. MARCOS: Hm. Então tá. Amanhã cedo eu levo pão de queijo pro apartamento.
-    마르쿠스: 흠. 그래, 알았어. 내일 아침에 숙소로 빵 지 케이주 사 갈게.
+    마르쿠스: 흠. 그래, 알았어. 내일 아침에 숙소로 빵지케이주 사 갈게.
 
 080. MARCOS: Ah, Tiago: a urgência passou com quarenta e um votos. Ninguém disse não.
     마르쿠스: 아, 치아구. 긴급 처리 41표로 통과됐어. 아무도 '아니오'라고 안 했지.

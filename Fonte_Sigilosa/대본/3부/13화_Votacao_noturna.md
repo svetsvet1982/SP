@@ -31,7 +31,7 @@
     치아구: 누가 보낸 경고일까요? 짐작 가는 데 있으세요?
 
 006. DONA CIDA: Em São Miguel, a polícia só aparece quando alguém de Brasília liga.
-    도나 시다: 상미게우에선 브라질리아에서 누가 전화해야만 경찰이 와요.
+    도나 시다: 상 미게우에선 브라질리아에서 누가 전화해야만 경찰이 와요.
 
 007. HELENA: A senhora quer voltar pra casa? Ninguém aqui vai julgar a senhora.
     엘레나: 댁에 돌아가고 싶으세요? 여기선 아무도 탓하지 않아요.
@@ -46,19 +46,19 @@
     도나 시다: 약속해요, 변호사님. 어차피 여긴 다 멀잖아요. 차 없으면 전 없는 사람이에요.
 
 011. MARCOS: Boa noite, pessoal. Desculpa o atraso. A tesourinha da Asa Norte tava parada.
-    마르쿠스: 안녕하세요, 여러분. 늦어서 미안해요. 아자 노르치 입체교차로가 꽉 막혀서요.
+    마르쿠스: 안녕, 다들. 늦어서 미안해. 아자 노르치 입체교차로가 꽉 막혀서.
 
 012. TIAGO: Marcos, cê tá com cara de quem trouxe notícia ruim.
     치아구: 마르쿠스, 안 좋은 소식 가져온 얼굴인데요.
 
 013. MARCOS: Eu errei feio. O PLN 14 entrou na pauta da sessão do Congresso. Hoje, meia-noite.
-    마르쿠스: 제가 크게 틀렸어요. PLN 14가 국회 합동회의 안건에 올랐어요. 오늘, 자정이에요.
+    마르쿠스: 내가 크게 틀렸어. PLN 14가 국회 합동회의 안건에 올랐어. 오늘, 자정이야.
 
 014. DIGO: "Não vai a plenário tão cedo." Foi o que você disse, Marcos.
     지구: 「그렇게 빨리 본회의에 안 올라간다.」 그렇게 말했잖아요, 마르쿠스.
 
 015. MARCOS: Eu sei. Alguém mexeu na pauta às seis da tarde. Sem aviso nenhum.
-    마르쿠스: 알아요. 누가 저녁 6시에 안건을 바꿨어요. 예고 하나 없이.
+    마르쿠스: 알아. 누가 저녁 6시에 안건을 바꿨어. 예고 하나 없이.
 
 016. DIGO: "Nas transferências especiais, ficam dispensadas a indicação do objeto e a prestação de contas aos órgãos de controle."
     지구: 「특별 이전의 경우, 사업 목적의 명시와 감사 기관에 대한 회계 보고를 면제한다.」
@@ -70,25 +70,25 @@
     지구: 흔적 없는 Pix요. 돈이 어디로 가는지 아무도 말할 필요가 없어요. 영영.
 
 019. TIAGO: Quem paga a conta? São Miguel paga. Com um hospital de capim.
-    치아구: 누가 계산하냐고요? 상미게우가 하죠. 풀밭 병원으로.
+    치아구: 누가 계산하냐고요? 상 미게우가 하죠. 풀밭 병원으로.
 
 020. HELENA: Meia-noite, pra ninguém olhar. Então alguém vai olhar. A matéria sai na votação.
     엘레나: 아무도 안 보게 자정에 한다고. 그럼 누군가는 보게 되겠지. 기사는 표결 때 나간다.
 
 021. MARCOS: Helena, espera. Talvez seja melhor a gente esperar a votação passar.
-    마르쿠스: 엘레나, 잠깐만요. 표결 끝날 때까지 기다리는 게 나을지도 몰라요.
+    마르쿠스: 엘레나, 잠깐만. 표결 끝날 때까지 기다리는 게 나을지도 몰라.
 
 022. HELENA: Esperar? Pra noticiar uma lei que já foi aprovada?
     엘레나: 기다려? 이미 통과된 법을 보도하려고?
 
 023. MARCOS: Pra checar mais. Uma matéria dessas, sem a última prova, pode virar contra nós.
-    마르쿠스: 더 확인하려고요. 이런 기사는 마지막 증거 없이 나가면 역풍 맞을 수 있어요.
+    마르쿠스: 더 확인하려고. 이런 기사는 마지막 증거 없이 나가면 역풍 맞을 수 있어.
 
 024. TIAGO: A gente tem fotos, satélite e uma prefeita falando. Que prova falta, Marcos?
     치아구: 우린 사진, 위성사진, 증언하는 시장님까지 있어요. 무슨 증거가 더 필요해요, 마르쿠스?
 
 025. MARCOS: O original. Foto de celular, o advogado deles chama de montagem amanhã cedo.
-    마르쿠스: 원본이요. 휴대폰 사진은 내일 아침이면 저쪽 변호사가 조작이라고 할 거예요.
+    마르쿠스: 원본. 휴대폰 사진은 내일 아침이면 저쪽 변호사가 조작이라고 할 거야.
 
 026. BEATRIZ: Nisso ele tem razão. Com o papel original, a defesa deles fica bem mais difícil.
     베아트리스: 그 점은 맞아요. 원본 서류가 있으면 저쪽이 방어하기가 훨씬 어려워져요.
@@ -148,7 +148,7 @@
     아나 클라라: 조엘이요. 야간 근무예요. 주차장 3번 출구에서요.
 
 045. MARCOS: O segurança? Ana, cuidado. Aqui em Brasília, ninguém diz não. Mas também ninguém diz sim.
-    마르쿠스: 그 경비원이요? 아나, 조심해요. 여기 브라질리아에선 아무도 '아니오'라고 안 해요. '예'라고도 안 하고요.
+    마르쿠스: 그 경비원? 아나, 조심해. 여기 브라질리아에선 아무도 '아니오'라고 안 해. '예'라고도 안 하고.
 
 046. ANA CLARA: O Joel já me salvou uma vez, Marcos. Eu confio nele.
     아나 클라라: 조엘은 이미 한 번 절 구해 줬어요, 마르쿠스. 전 그분 믿어요.
@@ -193,7 +193,7 @@
     엘레나: 웨슬리, 너는 별관 주차장 3번 출구로 가. 오토바이로.
 
 060. WESLEY: Já tô de capacete. Moto alugada, tanque cheio. No Eixão ninguém me alcança.
-    웨슬리: 벌써 헬멧 썼어요. 렌트한 오토바이, 기름 가득. 에이샹에선 아무도 날 못 따라와요.
+    웨슬리: 벌써 헬멧 썼어요. 렌트한 오토바이, 기름 가득. 에이성에선 아무도 날 못 따라와요.
 
 061. SANDRA: Carla, são dez e quarenta. A pasta amarela já foi pra fragmentadora?
     산드라: 카를라, 10시 40분이야. 노란 폴더 파쇄기에 넣었어?
@@ -316,13 +316,13 @@
     엘레나: 좋아. 지구, 스캐너 준비해. 한 장마다 날짜와 시간.
 
 101. MARCOS: Tiago, senta aqui. Tribuna de imprensa. Daqui a gente vê o plenário inteiro.
-    마르쿠스: 치아구, 여기 앉아요. 기자석이에요. 여기서 본회의장 전체가 보여요.
+    마르쿠스: 치아구, 여기 앉아. 기자석이야. 여기서 본회의장 전체가 보여.
 
 102. TIAGO: Tá mais cheio do que eu pensava. Pra uma sessão de meia-noite.
     치아구: 생각보다 사람이 많네요. 자정 회의치고는.
 
 103. MARCOS: Quando tem verba em jogo, a bancada inteira aparece. Até de pijama.
-    마르쿠스: 예산이 걸리면 의원단이 다 나와요. 잠옷 차림으로라도.
+    마르쿠스: 예산이 걸리면 의원단이 다 나와. 잠옷 차림으로라도.
 
 104. TIAGO: Olha lá. O Valadares. Tá indo pra tribuna.
     치아구: 저기 봐요. 발라다리스. 연단으로 가요.
@@ -337,7 +337,7 @@
     치아구: 시장이 잘 안다고요. 누가 도나 시다한테 뭐라도 물어본 적 있는지 물어보라죠.
 
 108. MARCOS: Fala baixo. Aqui até as paredes têm assessor.
-    마르쿠스: 목소리 낮춰요. 여긴 벽에도 보좌관이 있어요.
+    마르쿠스: 목소리 낮춰. 여긴 벽에도 보좌관이 있어.
 
 109. HELENA: Tiago, a pasta chegou. O Digo tá escaneando. Bate com as fotos, folha por folha.
     엘레나: 치아구, 폴더 도착했어. 지구가 스캔 중이야. 사진이랑 한 장씩 다 맞아.
@@ -370,7 +370,7 @@
     치아구: 이제 누가 휴대폰 보기를 기다리는 거죠.
 
 119. MARCOS: Não precisa esperar muito. Olha a bancada da oposição.
-    마르쿠스: 오래 안 기다려도 돼요. 야당 의원석 봐요.
+    마르쿠스: 오래 안 기다려도 돼. 야당 의원석 봐.
 
 120. RAQUEL: Questão de ordem, senhor Presidente! Questão de ordem!
     하켈: 의사진행 발언입니다, 의장님! 의사진행 발언!
@@ -385,13 +385,13 @@
     하켈: 그리고 이름과 퍼센트가 적힌 스프레드시트. 우리가 자정에 표결하는 게 이겁니까?
 
 124. MARCOS: Olha o telão. A câmera pegou o tablet dela. A matéria tá na tela.
-    마르쿠스: 대형 화면 봐요. 카메라가 그 의원 태블릿을 잡았어요. 기사가 화면에 떴어요.
+    마르쿠스: 대형 화면 봐. 카메라가 그 의원 태블릿을 잡았어. 기사가 화면에 떴어.
 
 125. TIAGO: O satélite. O pasto. As vacas. No telão do Congresso Nacional.
     치아구: 위성사진. 목초지. 소들. 국회 대형 화면에.
 
 126. MARCOS: Vinte e cinco anos aqui. Nunca vi o plenário ficar tão quieto.
-    마르쿠스: 여기서 25년. 본회의장이 이렇게 조용한 건 처음 봐요.
+    마르쿠스: 여기서 25년. 본회의장이 이렇게 조용한 건 처음 봐.
 
 127. BARRETO: Senhor Presidente, isso é fake news! É um site de São Paulo!
     바헤투: 의장님, 이건 가짜뉴스입니다! 상파울루의 사이트라고요!
@@ -436,34 +436,34 @@
     치아구: 아드님이요? 별일 없어요?
 
 141. MARCOS: Tá. Coisa de filho. Sempre liga na pior hora.
-    마르쿠스: 괜찮아요. 아들 일이죠. 꼭 제일 나쁜 때 전화해요.
+    마르쿠스: 괜찮아. 아들 일이지. 꼭 제일 나쁜 때 전화해.
 
 142. TIAGO: Hoje quem paga a conta não é São Miguel. Pelo menos hoje.
-    치아구: 오늘 계산하는 건 상미게우가 아니에요. 적어도 오늘은.
+    치아구: 오늘 계산하는 건 상 미게우가 아니에요. 적어도 오늘은.
 
 143. MARCOS: Não comemora ainda. Adiada não é derrubada. Aqui em Brasília, ninguém diz não.
-    마르쿠스: 아직 축배 들지 마요. 연기는 부결이 아니에요. 여기 브라질리아에선 아무도 '아니오'라고 안 해요.
+    마르쿠스: 아직 축배 들지 마. 연기는 부결이 아니야. 여기 브라질리아에선 아무도 '아니오'라고 안 해.
 
 144. TIAGO: Eles dizem "fica adiada".
     치아구: 대신 '연기합니다'라고 하죠.
 
 145. MARCOS: Agora você tá aprendendo. Espera. Olha lá embaixo. Terceira fila.
-    마르쿠스: 이제 좀 배우셨네요. 잠깐. 저 아래 봐요. 셋째 줄.
+    마르쿠스: 이제 좀 배우네. 잠깐. 저 아래 봐. 셋째 줄.
 
 146. TIAGO: O Barreto tá vermelho. Gritando com um assessor.
     치아구: 바헤투가 시뻘게졌네요. 보좌관한테 소리 지르고 있어요.
 
 147. MARCOS: Não o Barreto. Do lado. O Valadares.
-    마르쿠스: 바헤투 말고. 그 옆. 발라다리스요.
+    마르쿠스: 바헤투 말고. 그 옆. 발라다리스.
 
 148. TIAGO: Ele não saiu? Todo mundo tá saindo.
     치아구: 안 나갔어요? 다들 나가는데.
 
 149. MARCOS: Não. Tá sentado, sozinho. Olhando o celular. Lendo a matéria, acho.
-    마르쿠스: 안 나갔어요. 혼자 앉아 있어요. 휴대폰 보면서. 기사 읽는 것 같아요.
+    마르쿠스: 안 나갔어. 혼자 앉아 있어. 휴대폰 보면서. 기사 읽는 것 같아.
 
 150. MARCOS: E tá sorrindo, Tiago. O homem tá sorrindo.
-    마르쿠스: 그리고 웃고 있어요, 치아구. 그 사람, 웃고 있어요.
+    마르쿠스: 그리고 웃고 있어, 치아구. 그 사람, 웃고 있어.
 
 ---
 
@@ -472,4 +472,4 @@
 - 핵심 어휘: a votação(표결) · a pauta(안건) · o plenário(본회의장) · a tribuna de imprensa(기자석) · o painel(전광판) · a questão de ordem(의사진행 발언) · adiar / fica adiada(연기하다) · picotar / a fragmentadora(파쇄하다/파쇄기) · a revista(소지품 검사) · o subsolo(지하) · a bancada(의원단) · o Ministério Público(검찰)
 - 문법 1: 접속법 현재 — 의무·필요("É importante que a senhora não saia", "Quero que você leve só isso. E que não abra"), 바람("Espero que Vossas Excelências entendam", "Espero que a senhora saiba", "Tomara que essa pasta faça o mesmo barulho"), 목적("para que os líderes se reúnam"), 시간("Antes que alguém pergunte", "Quando a Helena mandar").
 - 문법 2: 격식 호칭 대비 — 본회의장의 "Senhor Presidente", "Vossas Excelências", "Com a palavra a Deputada…" / 의원실의 "Deputado", "Vossa Excelência", "Sim, senhora" vs 팀의 "cê", "tá", "mano" 없는 긴장된 구어.
-- 문법 3: 수동·비인칭 관용 — "Encerrada a discussão", "Em votação o projeto", "ficam dispensadas", "Está encerrada a sessão".
+- 문법 3: 수동·비인칭 관용 — "Encerrada a discussão", "Em votação o Projeto de Lei…", "ficam dispensadas", "Está encerrada a sessão".

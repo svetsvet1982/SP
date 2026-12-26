@@ -55,7 +55,7 @@
     지구: 제가 읽을게요. 벌써 외웠어요. 서른 번은 읽었어요.
 
 014. DIGO: "A Agência Lume é um veículo de fake news, financiado por interesses obscuros, que ataca a honra de um homem público."
-    지구: 「Agência Lume는 불투명한 이해관계의 자금을 받는 가짜뉴스 매체로, 한 공인의 명예를 공격하고 있다.」
+    지구: 「루미 에이전시는 불투명한 이해관계의 자금을 받는 가짜뉴스 매체로, 한 공인의 명예를 공격하고 있다.」
 
 015. WESLEY: "Interesses obscuros." A gente divide pastel no fiado, mano.
     웨슬리: 「불투명한 이해관계.」 우린 파스텔도 외상으로 나눠 먹는데, 참.
@@ -196,37 +196,37 @@
     치아구: 전화 울려요. 브라질리아. 마르쿠스예요.
 
 061. MARCOS: Tiago! Cês tão bem aí? Aqui o Congresso tá pegando fogo.
-    마르쿠스: 치아구! 거긴 다들 괜찮아요? 여기 국회는 불타고 있어요.
+    마르쿠스: 치아구! 거긴 다들 괜찮아? 여기 국회는 불타고 있어.
 
 062. TIAGO: Fogo bom ou fogo ruim?
     치아구: 좋은 불이에요, 나쁜 불이에요?
 
 063. MARCOS: Depende do lado. A oposição protocolou o pedido de CPI hoje de manhã.
-    마르쿠스: 어느 편이냐에 따라 다르죠. 야당이 오늘 아침 국정조사 요구서를 제출했어요.
+    마르쿠스: 어느 편이냐에 따라 다르지. 야당이 오늘 아침 국정조사 요구서를 제출했어.
 
 064. HELENA: CPI? Quantas assinaturas precisa?
-    엘레나: 국정조사? 서명이 몇 명 필요해요?
+    엘레나: 국정조사? 서명이 몇 명 필요해?
 
 065. MARCOS: Na Câmara, cento e setenta e uma. Um terço. Já têm cento e vinte.
-    마르쿠스: 하원에선 171명. 의원 3분의 1이요. 벌써 120명 모였어요.
+    마르쿠스: 하원에선 171명. 의원 3분의 1. 벌써 120명 모였어.
 
 066. DIGO: Faltam cinquenta e uma. Dá pra conseguir?
     지구: 51명 남았네요. 가능할까요?
 
 067. MARCOS: Aqui em Brasília, ninguém diz não. Mas assinar, assinar mesmo... é outra história.
-    마르쿠스: 여기 브라질리아에선 아무도 '아니오'라고 안 해요. 근데 진짜로 서명하는 건… 다른 얘기죠.
+    마르쿠스: 여기 브라질리아에선 아무도 '아니오'라고 안 해. 근데 진짜로 서명하는 건… 다른 얘기지.
 
 068. MARCOS: Muita gente tá naquela planilha. Ninguém quer que a CPI abra a gaveta deles.
-    마르쿠스: 그 스프레드시트에 있는 사람이 많아요. 국정조사가 자기 서랍 여는 걸 원하는 사람은 없죠.
+    마르쿠스: 그 스프레드시트에 있는 사람이 많아. 국정조사가 자기 서랍 여는 걸 원하는 사람은 없지.
 
 069. TIAGO: E o Valadares? Falou alguma coisa além da nota?
     치아구: 발라다리스는요? 성명 말고 뭐라도 했어요?
 
 070. MARCOS: Almoçou no Senado, tranquilo. Rindo. Chamando cada jornalista pelo nome.
-    마르쿠스: 상원에서 태연하게 점심 먹었어요. 웃으면서. 기자마다 이름 불러 가며.
+    마르쿠스: 상원에서 태연하게 점심 먹었어. 웃으면서. 기자마다 이름 불러 가며.
 
 071. MARCOS: Até me chamou. "Marcos, jornalista bom é jornalista que almoça comigo."
-    마르쿠스: 저까지 불렀어요. 「마르쿠스, 좋은 기자는 나랑 점심 먹는 기자야.」
+    마르쿠스: 나까지 불렀어. 「마르쿠스, 좋은 기자는 나랑 점심 먹는 기자야.」
 
 072. TIAGO: E você almoçou?
     치아구: 그래서 먹었어요?
@@ -235,16 +235,16 @@
     마르쿠스: 커피만 한 잔. 서서. 내가 겁먹었다고 생각 안 하게.
 
 074. HELENA: Marcos, a que horas a assessoria dele soltou a nota? Você viu chegar?
-    엘레나: 마르쿠스, 그쪽 보좌진이 성명을 몇 시에 냈어요? 들어오는 거 봤어요?
+    엘레나: 마르쿠스, 그쪽 보좌진이 성명을 몇 시에 냈어? 들어오는 거 봤어?
 
 075. MARCOS: Vi no grupo de jornalistas. Meia-noite e pouco. Por quê?
-    마르쿠스: 기자 단톡방에서 봤어요. 자정 조금 넘어서. 왜요?
+    마르쿠스: 기자 단톡방에서 봤어. 자정 조금 넘어서. 왜?
 
 076. HELENA: Por nada. Curiosidade de editora velha.
-    엘레나: 그냥요. 늙은 에디터의 호기심이죠.
+    엘레나: 그냥. 늙은 에디터의 호기심이지.
 
 077. MARCOS: Curiosidade de editora velha costuma virar pauta. Tenho que ir. A comissão vai começar.
-    마르쿠스: 늙은 에디터의 호기심은 대개 기삿거리가 되죠. 가 봐야 해요. 위원회 시작해요.
+    마르쿠스: 늙은 에디터의 호기심은 대개 기삿거리가 되지. 가 봐야 해. 위원회 시작해.
 
 078. TIAGO: Valeu, Marcos. Liga quando tiver as assinaturas.
     치아구: 고마워요, 마르쿠스. 서명 모이면 전화 줘요.
@@ -403,7 +403,7 @@
     아나 클라라: 전 비행기에서 잤어요. 파쇄기 꿈 꿨어요.
 
 130. WESLEY: Eu sonhei com o Eixão. Sem semáforo, sem fim.
-    웨슬리: 난 에이샹 꿈. 신호등도 없고 끝도 없고.
+    웨슬리: 난 에이성 꿈. 신호등도 없고 끝도 없고.
 
 131. TIAGO: Ana, todo mundo já foi. Cê não vai pra casa?
     치아구: 아나, 다들 갔어. 집에 안 가?

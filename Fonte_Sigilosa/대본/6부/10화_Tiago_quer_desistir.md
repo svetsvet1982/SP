@@ -45,8 +45,8 @@
 010. TIAGO: Ela caiu aqui, Zé. Bem aqui. Do lado dessa mesa.
     치아구: 여기서 쓰러졌어요, 제. 바로 여기. 이 책상 옆에서.
 
-011. ZÉ: Eu sei. Fui eu que liguei pra ambulância, lembra?
-    제: 알아요. 구급차 부른 게 나잖아요, 기억나요?
+011. ZÉ: Eu sei. Fui eu que subi correndo, lembra?
+    제: 알아요. 뛰어 올라온 게 나잖아요, 기억나요?
 
 012. TIAGO: E o coração dela tava num arquivo. Num dossiê sobre a gente.
     치아구: 그리고 그분 심장 얘기가 파일에 있었어요. 우리에 관한 신상 파일에.
@@ -82,7 +82,7 @@
     지구: 토할 뻔한 거 아니에요. 우리가 죽을 확률을 계산했을 뿐이에요.
 
 023. BEATRIZ: Boa noite. O Zé disse que você tinha uma coisa séria pra dizer.
-    베아트리스: 안녕하세요. 제가 그러는데 심각하게 할 말이 있다면서요.
+    베아트리스: 안녕하세요. 제한테 들었는데 심각하게 할 말이 있다면서요.
 
 024. TIAGO: Senta, Beatriz. Senta todo mundo. Vou ser curto.
     치아구: 앉으세요, 베아트리스. 다들 앉아. 짧게 할게.
@@ -111,11 +111,11 @@
 032. DIGO: Eu sei o que tem no dossiê. Fui eu que organizei tudo.
     지구: 파일에 뭐가 있는지 알아요. 그걸 정리한 게 저예요.
 
-033. TIAGO: E o Wesley. Puseram uma ficha criminal que nem é tua.
-    치아구: 그리고 웨슬리. 네 것도 아닌 전과 기록을 갖다 붙였지.
+033. TIAGO: E o Wesley. Puseram a tua passagem sem dizer que foi arquivada.
+    치아구: 그리고 웨슬리. 수사 종결됐다는 말은 빼고 네 입건 기록을 갖다 붙였지.
 
-034. WESLEY: É de um Wesley Santos de Guarulhos. Tem uns quinhentos no Brasil.
-    웨슬리: 과룰류스에 사는 웨슬리 산투스 거야. 브라질에 오백 명은 있어.
+034. WESLEY: Cortaram a nota de baixo. No print, parece que eu fui condenado.
+    웨슬리: 아래 메모를 잘라 냈어. 캡처만 보면 내가 유죄 판결 받은 것 같아.
 
 035. TIAGO: Não importa. O print já rodou. Ninguém lê a correção.
     치아구: 상관없어. 캡처는 이미 돌았어. 정정은 아무도 안 읽어.
@@ -189,8 +189,8 @@
 058. TIAGO: Marcos. Alô.
     치아구: 마르쿠스. 여보세요.
 
-059. MARCOS: Tiago, fiquei sabendo da Helena agora. Como ela tá? E você?
-    마르쿠스: 치아구, 방금 엘레나 소식 들었어. 어때? 너는?
+059. MARCOS: Tiago, liguei pra saber da Helena. Como ela tá hoje? E você?
+    마르쿠스: 치아구, 엘레나 소식 들으려고 전화했어. 오늘은 어때? 너는?
 
 060. TIAGO: Ela tá estável. Eu tô... fechando a agência, Marcos.
     치아구: 그분은 안정적이에요. 저는… 에이전시 닫으려고요, 마르쿠스.
@@ -267,8 +267,8 @@
 084. DIGO: A segunda fonte é o que eles querem. Vamos olhar os números.
     지구: 두 번째 출처는 그 사람들이 원하는 거예요. 숫자를 봐요.
 
-085. DIGO: O vídeo não te derrubou. A perícia mostrou que era montagem.
-    지구: 영상은 당신을 못 넘어뜨렸어요. 감정에서 합성이라고 나왔잖아요.
+085. DIGO: O vídeo não te derrubou. A gente mostrou que quem postou era robô.
+    지구: 영상은 당신을 못 넘어뜨렸어요. 처음 올린 게 봇이라는 걸 우리가 밝혔잖아요.
 
 086. DIGO: Os robôs não te derrubaram. A gente achou a Pulso.
     지구: 봇들도 못 넘어뜨렸고요. 우리가 풀수를 찾아냈어요.
@@ -426,7 +426,7 @@
 137. BEATRIZ: Ótimo. Aí você tem duas fontes. O Digo e o inferno.
     베아트리스: 좋네요. 그럼 출처가 둘이네요. 지구, 그리고 지옥.
 
-138. ZÉ: Uma da manhã e quarenta. Vou baixar a porta, gente. A Pauta quer paz.
+138. ZÉ: Uma e quarenta da manhã. Vou baixar a porta, gente. A Pauta quer paz.
     제: 새벽 한 시 사십 분. 셔터 내릴게요, 여러분. 파우타가 조용한 걸 원해요.
 
 139. TIAGO: Zé, espera. O letreiro lá de cima. Eu apaguei hoje à tarde.
@@ -439,7 +439,7 @@
     치아구: 켜 주세요. 오늘만이라도. 내일 보죠.
 
 142. WESLEY: "Agência Lume". Ficou torto desde a mudança. Mas acende.
-    웨슬리: 「아젠시아 루미」. 이사 온 뒤로 비뚤어졌어. 그래도 불은 들어오네.
+    웨슬리: 「루미 에이전시」. 이사 온 뒤로 비뚤어졌어. 그래도 불은 들어오네.
 
 143. DIGO: Uma e cinquenta. A Ana Clara sai do turno daqui a dez minutos.
     지구: 한 시 오십 분. 아나 클라라가 10분 뒤에 근무 끝나요.
@@ -469,7 +469,7 @@
 
 ## 제작 메모 (낭독하지 않음)
 
-- 핵심 어휘: desistir(포기하다) · fechar de vez(아예 닫다) · tirar o site do ar(사이트를 내리다) · o dossiê(신상 파일) · o print(캡처) · a correção(정정) · o apoiador(후원자) · a perícia(감정) · a montagem(합성) · o perfil fake(가짜 계정) · o hater / lacrar(악플러 / 이기다·끝장내다) · a medida protetiva(보호 조치) · depor(증언하다)
+- 핵심 어휘: desistir(포기하다) · fechar de vez(아예 닫다) · tirar o site do ar(사이트를 내리다) · o dossiê(신상 파일) · o print(캡처) · a correção(정정) · o apoiador(후원자) · a perícia(감정) · o perfil fake(가짜 계정) · o hater / lacrar(악플러 / 이기다·끝장내다) · a medida protetiva(보호 조치) · depor(증언하다)
 - 문법 1: 간접화법 — "O Zé disse que você tinha uma coisa séria pra dizer", "O Digo me contou que você ia fechar", "Ele disse que a família dele já passou por coisa pior", "Ela me perguntou se o vídeo era verdade"(직설법 현재 → 미완료과거, 의문문 → se).
 - 문법 2: 가정·비현실 — "Se a Helena estivesse aqui, ela ia dizer o quê?"(접속법 과거 + 구어의 ia + 부정사), 대비로 현실 조건 "Se você fechar amanhã, o dossiê funcionou"(접속법 미래).
-- 문법 3: 대명사 위치와 구어 — "Me diz o que precisa assinar", "Te amo", "Eu te ligo amanhã"(브라질 구어의 문두·동사 앞 대명사) · 축약 tô/tá/pra/cê · 은어 "mó suspeita", "lacrar", "perfil fake".
+- 문법 3: 대명사 위치와 구어 — "me diz o que precisa assinar", "Te amo", "Eu te ligo amanhã"(브라질 구어의 문두·동사 앞 대명사) · 축약 tô/tá/pra/cê · 은어 "mó suspeita", "lacrar", "perfil fake".

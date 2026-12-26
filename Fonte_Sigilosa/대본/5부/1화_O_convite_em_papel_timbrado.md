@@ -172,7 +172,7 @@
     베아트리스: 그럼 회사가 보낸 게 아니라 대사관이 보낸 거네요. 그럼 얘기가 달라지죠.
 
 053. ANA CLARA: Muda como? Uma festa é uma festa, Beatriz.
-    아나 클라라: 어떻게 달라져요? 파티는 파티지, 베아트리스.
+    아나 클라라: 어떻게 달라져요? 파티는 파티죠, 베아트리스.
 
 054. BEATRIZ: Quando uma empresa convida, é marketing. Quando um governo convida, é política externa.
     베아트리스: 기업이 초대하면 마케팅이에요. 정부가 초대하면 외교 정책이고요.
@@ -313,7 +313,7 @@
     치아구: 엘레나. 잠깐 저랑 올라가실래요? 위층에.
 
 100. HELENA: Leva o café. O Zé vai cobrar de qualquer jeito.
-    엘레나: 커피 들고 와. 어차피 제가 돈 받을 테니까.
+    엘레나: 커피 들고 와. 어차피 제는 돈 받을 테니까.
 
 101. TIAGO: Fala a verdade. Você não gostou da pressa do Marcos.
     치아구: 솔직히 말해 봐요. 마르쿠스가 서두르는 게 맘에 안 드시죠.
@@ -351,7 +351,7 @@
 112. TIAGO: Que jeito?
     치아구: 어떤 방식이요?
 
-113. HELENA: De carro. Hoje à noite. Lista de passageiro é a primeira leitura do Quintela.
+113. HELENA: De carro. Hoje à noite. Lista de passageiros é a primeira leitura do Quintela.
     엘레나: 차로. 오늘 밤에. 탑승객 명단은 킨텔라가 제일 먼저 읽는 거야.
 
 114. TIAGO: Mil quilômetros de estrada. O Wesley vai adorar.

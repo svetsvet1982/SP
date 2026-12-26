@@ -79,7 +79,7 @@
     도나 시다: 다들 안녕하세요. 늦어서 미안해요. 여긴 뭐든 다 멀죠?
 
 022. TIAGO: Bom dia, Dona Cida. A senhora tomou café? Tem pão de queijo.
-    치아구: 안녕하세요, 도나 시다. 아침은 드셨어요? 팡 지 케이주 있어요.
+    치아구: 안녕하세요, 도나 시다. 아침은 드셨어요? 빵지케이주 있어요.
 
 023. DONA CIDA: Tomei na casa da minha prima. Em Taguatinga o café é mais forte.
     도나 시다: 사촌 집에서 먹었어요. 타과칭가 커피가 더 진해요.
@@ -97,7 +97,7 @@
     엘레나: 도나 시다, 무엇보다 먼저 서류 하나 읽어 드릴게요. 천천히요.
 
 028. HELENA: A senhora autoriza a Agência Lume a publicar esta entrevista, com nome e imagem.
-    엘레나: 귀하는 아젠시아 루미가 이 인터뷰를 실명과 얼굴과 함께 보도하는 것에 동의합니다.
+    엘레나: 귀하는 루미 에이전시가 이 인터뷰를 실명과 얼굴과 함께 보도하는 것에 동의합니다.
 
 029. HELENA: E a senhora pode desistir a qualquer momento antes da publicação.
     엘레나: 그리고 보도 전이라면 언제든 철회할 수 있습니다.
@@ -127,10 +127,10 @@
     치아구: 도나 시다, 성함 전체와 직책을 말씀해 주세요.
 
 038. DONA CIDA: Maria Aparecida Duarte. Prefeita de São Miguel da Vereda, Goiás. Oito mil habitantes.
-    도나 시다: 마리아 아파레시다 두아르치. 고이아스주 상미겔 다 베레다 시장. 인구 8천 명이에요.
+    도나 시다: 마리아 아파레시다 두아르치. 고이아스주 상 미게우 다 베레다 시장. 인구 8천 명이에요.
 
 039. TIAGO: A senhora conhece o Hospital Regional de São Miguel da Vereda?
-    치아구: 「상미겔 다 베레다 지역 병원」을 아세요?
+    치아구: 「상 미게우 다 베레다 지역 병원」을 아세요?
 
 040. DONA CIDA: Conheço o nome. No papel. Na minha cidade, eu nunca vi um tijolo.
     도나 시다: 이름은 알아요. 서류에서요. 우리 도시에선 벽돌 한 장 못 봤어요.
@@ -249,8 +249,8 @@
 078. TIAGO: Última pergunta. Por que a senhora decidiu falar com nome e rosto?
     치아구: 마지막 질문이에요. 왜 실명에 얼굴까지 걸고 말하기로 하셨어요?
 
-079. DONA CIDA: Porque São Miguel não tem nem ambulância. Doente vai na caçamba de caminhonete. E no papel tem um hospital de duzentos leitos.
-    도나 시다: 상미겔엔 구급차도 없으니까요. 환자는 픽업트럭 짐칸에 실려 가요. 그런데 서류 위엔 200병상 병원이 있대요.
+079. DONA CIDA: São Miguel não tem nem ambulância. Doente vai na caçamba. No papel, duzentos leitos.
+    도나 시다: 상 미게우엔 구급차도 없어요. 환자는 트럭 짐칸에 실려 가요. 서류 위엔 200병상이 있는데요.
 
 080. WESLEY: Corta. Gravado. Dona Cida, isso foi... isso foi forte.
     웨슬리: 컷. 녹화 끝. 도나 시다, 그거… 그거 진짜 대단했어요.
@@ -298,7 +298,7 @@
     미렐라: 안녕하세요. 공보실 미렐라입니다. 무슨 일이시죠?
 
 095. TIAGO: Tiago Moreira, da Agência Lume. Mirela, nós já nos falamos. Na entrevista.
-    치아구: 아젠시아 루미의 치아구 모레이라예요. 미렐라 씨, 인터뷰 때 뵀죠.
+    치아구: 루미 에이전시의 치아구 모레이라예요. 미렐라 씨, 인터뷰 때 뵀죠.
 
 096. MIRELA: Claro, senhor Tiago. O Senador gostou muito do senhor.
     미렐라: 그럼요, 치아구 씨. 상원의원님이 아주 마음에 들어 하셨어요.
@@ -328,13 +328,13 @@
     산드라: 루시우 바헤투 의원실입니다, 안녕하세요.
 
 105. TIAGO: Boa tarde. Tiago Moreira, da Agência Lume. Eu gostaria de falar com o Deputado.
-    치아구: 안녕하세요. 아젠시아 루미의 치아구 모레이라입니다. 의원님과 통화하고 싶습니다.
+    치아구: 안녕하세요. 루미 에이전시의 치아구 모레이라입니다. 의원님과 통화하고 싶습니다.
 
 106. SANDRA: Agência Lume. O Deputado não está. É sobre o quê?
-    산드라: 아젠시아 루미. 의원님은 안 계세요. 무슨 일이시죠?
+    산드라: 루미 에이전시. 의원님은 안 계세요. 무슨 일이시죠?
 
 107. TIAGO: Sobre o Hospital de São Miguel da Vereda. E uma assinatura falsa da prefeita.
-    치아구: 상미겔 다 베레다 병원에 관해서요. 그리고 시장의 위조 서명에 관해서요.
+    치아구: 상 미게우 다 베레다 병원에 관해서요. 그리고 시장의 위조 서명에 관해서요.
 
 108. SANDRA: Vou verificar e retorno.
     산드라: 확인해 보고 연락드리겠습니다.
@@ -358,7 +358,7 @@
     치아구: 바이아에 간 기자 얘길 물었어. 아나, 그 사람 퍼즐을 맞추고 있어.
 
 115. ANA CLARA: Amanhã eu volto lá do mesmo jeito. Sem mim, a pasta amarela some.
-    아나 클라라: 내일도 그래도 다시 가요. 제가 없으면 노란 폴더는 사라져요.
+    아나 클라라: 그래도 내일 다시 갈 거예요. 제가 없으면 노란 폴더는 사라져요.
 
 116. DIGO: Gente! O meu celular. O Barreto tá ligando pro número da agência.
     지구: 여러분! 제 휴대폰이요. 바헤투가 사무실 번호로 전화하고 있어요.
@@ -409,7 +409,7 @@
     베아트리스: 왔어요. 그쪽 법률사무소 이메일. 10분 만이에요. 읽을게요.
 
 132. BEATRIZ: "Em caso de publicação, a Agência Lume será denunciada por vazamento de informações sigilosas de interesse da segurança nacional."
-    베아트리스: 「보도 시 아젠시아 루미를 국가안보 관련 기밀 정보 유출 혐의로 고발할 것입니다.」
+    베아트리스: 「보도 시 루미 에이전시를 국가안보 관련 기밀 정보 유출 혐의로 고발할 것입니다.」
 
 133. DONA CIDA: Segurança nacional? Minha gente, eu falei de vaca e de pasto.
     도나 시다: 국가안보라고요? 세상에, 난 소랑 풀밭 얘기밖에 안 했는데.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: o depoimento(증언) · o termo de consentimento(동의서) · a assinatura(서명) · a emenda Pix(Pix 예산) · a transferência(송금) · a candidata laranja / a candidatura(허수아비 후보 / 후보 등록) · o fundo eleitoral(선거기금) · o santinho(선거 전단) · o direito de resposta(반론권) · manifestar-se(입장을 표명하다) · o prazo(기한) · a viatura(경찰차)
-- 문법 1: 접속법 현재 — 바람·요청 "Espero que vocês não comecem sem mim", "Solicitamos que o Senador se manifeste", "Espero que ninguém se aproveite dela", "Quero que o senhor vá pro inferno"; 판단 "É importante que ela saiba"; 의심 "Não sei se a senhora deve vir"(직설법과 비교).
-- 문법 2: 접속법 미래(조건·시간) — "Se eu desistir, desisto de mim", "Se vocês perguntarem da planilha", "se a lei passar", "Quando você estiver fora do gabinete".
+- 문법 1: 접속법 현재 — 바람·요청 "Espero que vocês não comecem a gravar sem mim", "Solicitamos que o Senador se manifeste", "Espero que ninguém se aproveite dela", "Quero que o senhor vá pro inferno"; 판단 "É importante que ela saiba"; 의심 "Não sei se a senhora deve vir"(직설법과 비교).
+- 문법 2: 접속법 미래(조건·시간) — "Se eu desistir, desisto de mim", "Se vocês perguntarem da planilha", "Quando você estiver fora do gabinete".
 - 문법 3: 레지스터 — 서면 반론 요청의 격식("Solicitamos que…", "Pois não?", "Vou verificar e retorno") vs 도나 시다의 내륙 구어("minha filha", "meu filho", "Minha gente") · 바헤투의 "O senhor sabe com quem está falando?"(권위주의 관용구).

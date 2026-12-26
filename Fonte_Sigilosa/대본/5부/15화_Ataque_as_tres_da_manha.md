@@ -268,7 +268,7 @@
     웨슬리: 처음 올린 게 누구야?
 
 085. DIGO: Deixa eu ver... Um perfil chamado "Olho do Cerrado". Criado no mês passado.
-    지구: 어디 보자… 「주권 브라질」이라는 프로필. 지난달에 만들어졌어요.
+    지구: 어디 보자… 「올류 두 세하두」라는 프로필. 지난달에 만들어졌어요.
 
 086. DIGO: E os primeiros a compartilhar... Olha a foto de perfil.
     지구: 그리고 처음 공유한 계정들… 프로필 사진 봐요.
@@ -471,7 +471,7 @@
 
 - 핵심 어휘: derrubar o site(사이트를 다운시키다) · o painel de administrador(관리자 화면) · o backup fora da rede(오프라인 백업) · o boletim de ocorrência(경찰 신고서) · o deepfake / o conteúdo manipulado(딥페이크 / 조작된 콘텐츠) · a propina(뒷돈) · tirar uma matéria do ar(기사를 내리다) · as visualizações(조회수) · compartilhar(공유하다) · o desmentido(해명·반박) · o perito / o laudo(감정인 / 감정서) · notificar as plataformas(플랫폼에 통지하다) · a representação(고발)
 - 문법 1: 수동태와 'ser/estar + 과거분사'의 대비 — "Isso já foi publicado", "O grupo foi invadido", "A porta tava trancada", "bem-feito demais pra ser amador".
-- 문법 2: 조건법·접속법의 완곡 — "Quer que eu fale com alguém?", "Um perito que não seja nosso amigo"(관계절 접속법), "Mentira corre mais que Uber"(비교).
+- 문법 2: 조건법·접속법의 완곡 — "Quer que eu fale com alguém?", "E um perito independente. Que não seja nosso amigo."(관계절 접속법), "Mentira corre mais que Uber"(비교).
 - 문법 3: 구어 축약과 레지스터 — "tá", "tô", "pra", "peraí", "teu celular"(브라질 구어의 혼용) vs 베아트리스의 법률어 "Tudo vira prova", "registro o boletim de ocorrência".
 
 ## 5부 마무리 메모 (제작 참고, 낭독하지 않음)

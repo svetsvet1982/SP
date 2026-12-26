@@ -19,7 +19,7 @@
     엘레나: 다섯 시 오십 분. 10분 남았어. 베아트리스 전엔 아무도 아무것도 누르지 마.
 
 002. BEATRIZ: Dois pareceres, a Halden de Delaware, a foto do pen drive. Tudo com documento.
-    베아트리스: 의견서 두 개, 델라웨어의 할덴, USB 사진. 전부 문서가 있어요.
+    베아트리스: 의견서 두 개, 델라웨어의 할든, USB 사진. 전부 문서가 있어요.
 
 003. BEATRIZ: E a Nordvik e a diretora tiveram o direito de resposta. Isso é publicável.
     베아트리스: 노르드비크와 국장 쪽에도 반론 기회를 줬고요. 이건 게재 가능해요.
@@ -90,7 +90,7 @@
 025. MARCOS: Eu. E continua valendo. Mas hoje, deixa eu comemorar um pouco.
     마르쿠스: 나지. 그리고 여전히 맞는 말이야. 그래도 오늘은 좀 축하하게 해 줘.
 
-026. DIGO: E o artigo da lavra de pesquisa? E o da Pix escondido?
+026. DIGO: E o artigo da lavra de pesquisa? E o do Pix escondido?
     지구: 연구 채굴 조항은요? 숨겨 둔 Pix 조항은?
 
 027. MARCOS: Os dois caem com o texto. Sem votação, não existe artigo nenhum.
@@ -348,8 +348,8 @@
 111. ANDERS: Não temos comentário sobre o senhor Prates. Ele não tem nenhuma relação conosco.
     안데르스: 프라치스 씨에 대해선 드릴 말씀이 없습니다. 저희와는 아무 관계도 없습니다.
 
-112. TIAGO: Mas protestaram no Itamaraty no dia seguinte. Coincidência rápida.
-    치아구: 그런데 바로 다음 날 외교부에 항의하셨네요. 빠른 우연이군요.
+112. TIAGO: Mas protestaram no Itamaraty logo depois da prisão. Coincidência rápida.
+    치아구: 그런데 체포 직후에 외교부에 항의하셨네요. 빠른 우연이군요.
 
 113. ANDERS: O protesto é sobre a cobertura hostil a uma empresa do nosso país.
     안데르스: 항의는 우리나라 기업에 대한 적대적 보도에 관한 겁니다.
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: retirar da pauta(의사일정에서 빼다) · adiar indefinidamente(무기한 연기하다) · pedir demissão / colocar o cargo à disposição(사임하다) · o crédito de carbono(탄소 크레디트) · a compensação(상쇄) · a terra pública não destinada(지정되지 않은 공유지) · a grilagem(공유지 불법 점유) · a sobreposição(중첩) · revogar a prisão(구속을 취소하다) · a reparação por danos morais(정신적 손해 배상) · a nota de protesto(항의 각서) · o Itamaraty(브라질 외교부) · em conluio com(~와 결탁하여)
-- 문법 1: 수동태 — "O parecer técnico foi alterado", "A autora foi presa", "A acusação foi retirada", "Os créditos foram certificados", "O Brasil foi atacado"; 과거완료 수동 "o nome tinha sido roubado".
+- 문법 1: 수동태 — "Parecer técnico foi alterado", "autora do texto original foi presa", "A acusação foi retirada", "Os créditos foram certificados", "O Brasil foi atacado"; 과거완료 수동 "o nome tinha sido roubado".
 - 문법 2: 조건법과 접속법 과거의 완곡 — "Seria injusto culpar a empresa", "Seria melhor com os nossos advogados", "Seria lamentável se agricultores brasileiros pagassem…", "A senhora falaria com a gente?"
 - 문법 3: 목적의 para que + 접속법 — "para que os fatos sejam esclarecidos com serenidade"; 'como se + 접속법 과거완료' — "como se nada tivesse acontecido".

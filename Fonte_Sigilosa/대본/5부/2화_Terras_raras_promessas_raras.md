@@ -118,7 +118,7 @@
     헨리크: 아마존 숲 8만 헥타르가 저희 회사에 의해 보호되고 있습니다.
 
 035. HENRIK: Cada tonelada de carbono que emitimos é compensada lá. Somos, digamos, carbono neutro.
-    헨리크: 저희가 배출하는 탄소는 1톤까지 모두 거기서 상쇄됩니다. 말하자면 탄소 중립이죠.
+    헨리크: 저희가 배출하는 탄소는 1톤도 빠짐없이 거기서 상쇄됩니다. 말하자면 탄소 중립이죠.
 
 036. WESLEY: É a mesma foto de drone do site. Mesma luz, mesmo rio.
     웨슬리: 사이트에 있던 그 드론 사진이야. 같은 빛, 같은 강.

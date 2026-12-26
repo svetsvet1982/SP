@@ -184,7 +184,7 @@
     브루누: 주재 기자. 별거 중. 늘 같은 빵집에서 커피 마심. 쓸 만한 먹잇감 없음.
 
 057. ANA CLARA: Sem gancho. Coitado, nem pra ser odiado ele serve.
-    아나 클라라: 먹잇감도 없대. 불쌍하게, 미움받을 거리도 없네.
+    아나 클라라: 먹잇감도 없대. 불쌍해라, 미움받는 데도 쓸모가 없네.
 
 058. BRUNO: Falta a última. A atriz. Ana Clara Vieira.
     브루누: 마지막 하나 남았어. 그 배우. 아나 클라라 비에이라.
@@ -361,7 +361,7 @@
     엘레나: 우연은 증거가 아니야. 그 반대도 마찬가지고. 출처 둘.
 
 116. ANA CLARA: Helena... tem a sua parte também. Não sei se você quer ouvir.
-    아나 클라라: 엘레나… 당신 부분도 있어요. 듣고 싶으실지 모르겠어요.
+    아나 클라라: 엘레나… 엘레나 부분도 있어요. 듣고 싶으실지 모르겠어요.
 
 117. HELENA: Quero. Eu sempre quero ouvir o pior primeiro.
     엘레나: 듣고 싶어. 난 늘 제일 나쁜 걸 먼저 듣고 싶어.
@@ -385,7 +385,7 @@
     엘레나: 지금은 아니야, 치아구. 지금은 적어. 묻는 건 나중에.
 
 124. ZÉ: Helena, a senhora tá pálida. Quer um copo d'água?
-    제: 엘레나, 얼굴이 하얘요. 물 한 잔 줄까요?
+    제: 엘레나, 얼굴이 하얘요. 물 한 잔 드릴까요?
 
 125. HELENA: É o seu café, Zé. Forte demais pra essa hora. Já passa.
     엘레나: 당신 커피 탓이야, 제. 이 시간엔 너무 진해. 금방 괜찮아져.

@@ -19,7 +19,7 @@
     도라: 레무스! 일곱 시 반인데 아직 재킷 입고 있어? 벗어.
 
 002. TIAGO: Bom dia pra senhora também, dona Dora.
-    치아구: 실장님도 좋은 아침이에요, 도라 실장님.
+    치아구: 도라 실장님도 좋은 아침이에요.
 
 003. DORA: Bom dia é pra quem tem tempo. O coronel te espera às nove.
     도라: 좋은 아침은 시간 많은 사람이나 하는 거고. 대령님이 아홉 시에 기다리셔.
@@ -73,7 +73,7 @@
     치아구: 열 시까지 내가 전화 안 하면 엘레나한테 연락해.
 
 020. ANA CLARA: Regra três, Tiago. A saída. Qual é a sua saída hoje?
-    아나 클라라: 3번 규칙이에요, 치아구. 출구. 오늘 출구가 어디예요?
+    아나 클라라: 3조예요, 치아구. 출구. 오늘 출구가 어디예요?
 
 021. TIAGO: O portão dos caminhões, perto da balança. Eu conheço o caminho.
     치아구: 트럭 출입구. 저울동 옆. 길은 알아.
@@ -85,7 +85,7 @@
     치아구: 그럼 즉흥으로 가야지. 너한테 배웠잖아.
 
 024. ANA CLARA: Isso não me deixa nada tranquila, viu?
-    아나 클라라: 그 말 하나도 안 위로되거든요?
+    아나 클라라: 그 말 하나도 위로가 안 되거든요?
 
 025. JAILSON: Senhor Lemos? Nove em ponto. O coronel gosta de pontualidade. Pode entrar.
     자일송: 레무스 씨? 아홉 시 정각이네요. 대령님은 시간 잘 지키는 걸 좋아하세요. 들어가세요.
@@ -258,8 +258,8 @@
 081. TIAGO: Azul? Tem uns cinquenta contêineres azuis aqui, Wesley!
     치아구: 파란 거? 여기 파란 컨테이너가 쉰 개는 있어, 웨슬리!
 
-082. WESLEY: O da Noordzee, mano. Aquele que a gente fotografou de noite.
-    웨슬리: 노르트제이 거요, 형. 우리가 밤에 찍었던 그거.
+082. WESLEY: O da FerrazLog, mano. Aquele com o nome em branco.
+    웨슬리: FerrazLog 거요, 형. 하얀 글씨 있는 거.
 
 083. TIAGO: Achei. Tô na fila da balança. Tem gente da Receita correndo aqui.
     치아구: 찾았다. 저울 대기 줄이야. 세관 사람들이 막 뛰어다녀.
@@ -382,7 +382,7 @@
     지구: 안 보여요. Despachos Litoral하고 세관 감독관 두 명뿐이에요.
 
 123. FELIPE: Tiago, quer que eu avise a Beatriz? Ou ligo pra mais alguém?
-    펠리피: 선배, 베아트리스 변호사님께 알릴까요? 아니면 다른 분한테도 연락할까요?
+    펠리피: 치아구 씨, 베아트리스 변호사님께 알릴까요? 아니면 다른 분한테도 연락할까요?
 
 124. TIAGO: Só a Beatriz, Felipe. Valeu.
     치아구: 베아트리스만, 펠리피. 고마워.

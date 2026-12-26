@@ -190,7 +190,7 @@
     치아구: 차단 전에 캡처? 누가 그런 걸 가르쳤어?
 
 059. JÚLIA: Ninguém. Aprendi sozinha. Tem muita coisa que vocês não sabem, pai.
-    쥴리아: 아무도. 혼자 배웠어. 아빠네가 모르는 게 많아, 아빠.
+    쥴리아: 아무도. 혼자 배웠어. 어른들이 모르는 게 많아, 아빠.
 
 060. TIAGO: Vamos pra casa. Sua mãe vai sair do trabalho mais cedo hoje.
     치아구: 집에 가자. 엄마가 오늘 일찍 퇴근한대.
@@ -283,10 +283,10 @@
     헤나타: 그래도 하나는 사과했네.
 
 090. JÚLIA: Ele disse que recebeu de um perfil. "Desperta Piratininga". Às seis e cinquenta.
-    쥴리아: 어떤 계정한테 받았대. 「아코르다 SP」. 여섯 시 오십 분에.
+    쥴리아: 어떤 계정한테 받았대. 「데스페르타 피라치닝가」. 여섯 시 오십 분에.
 
 091. TIAGO: Desperta Piratininga. Não conheço.
-    치아구: 「아코르다 SP」. 모르는 건데.
+    치아구: 「데스페르타 피라치닝가」. 모르는 건데.
 
 092. JÚLIA: Eu conheço. É por isso que eu não consigo dormir.
     쥴리아: 난 알아. 그래서 잠이 안 오는 거야.
@@ -313,7 +313,7 @@
     쥴리아: 어떤 계정. 캡처 저장해 놨어. 위에 이름 봐.
 
 100. TIAGO: "Desperta Piratininga." O mesmo.
-    치아구: 「아코르다 SP」. 같은 거네.
+    치아구: 「데스페르타 피라치닝가」. 같은 거네.
 
 101. JÚLIA: O mesmo @. Ele mudou a foto três vezes. Mas o @ nunca mudou.
     쥴리아: 아이디가 똑같아. 프로필 사진은 세 번 바꿨어. 근데 아이디는 그대로야.
@@ -334,7 +334,7 @@
     치아구: 헤나타, 혼내는 건 나중에. 주, 계속해.
 
 107. JÚLIA: O Desperta Piratininga fica parado meses. Aí, do nada, posta cem coisas num dia.
-    쥴리아: 「아코르다 SP」는 몇 달씩 잠잠해. 그러다 갑자기 하루에 백 개씩 올려.
+    쥴리아: 「데스페르타 피라치닝가」는 몇 달씩 잠잠해. 그러다 갑자기 하루에 백 개씩 올려.
 
 108. TIAGO: Em que dias?
     치아구: 어떤 날에?
@@ -358,7 +358,7 @@
     치아구: 걔가 우리 둘보다 나은 탐정이라는 일이 생겼어. 말해, 주.
 
 115. JÚLIA: Oi, tio Digo. Quem mandou o vídeo pra minha sala foi o "Desperta Piratininga".
-    쥴리아: 안녕, 지구 삼촌. 우리 반에 영상 보낸 건 「아코르다 SP」야.
+    쥴리아: 안녕, 지구 삼촌. 우리 반에 영상 보낸 건 「데스페르타 피라치닝가」야.
 
 116. DIGO: Tio, não. Peraí, tô abrindo... Conta criada há três anos. Pouco post. Picos estranhos.
     지구: 삼촌 아니라니까. 잠깐, 여는 중… 3년 전에 만든 계정. 게시물 적음. 이상하게 튀는 구간들.
@@ -379,7 +379,7 @@
     쥴리아: 스물세 개. 전부 캡처 있어.
 
 122. DIGO: Dezoito deles seguem o Desperta Piratininga. E o Desperta Piratininga segue os dezoito.
-    지구: 그중 열여덟 개가 「아코르다 SP」를 팔로우해. 「아코르다 SP」도 그 열여덟 개를 팔로우하고.
+    지구: 그중 열여덟 개가 「데스페르타 피라치닝가」를 팔로우해. 「데스페르타 피라치닝가」도 그 열여덟 개를 팔로우하고.
 
 123. TIAGO: Um condomínio fechado. Todo mundo se conhece.
     치아구: 폐쇄형 단지네. 다들 서로 아는.
@@ -412,7 +412,7 @@
     치아구: 갈게. 지구, 내일 아침 일찍 사무실?
 
 133. DIGO: Às sete. E vou deixar o computador vasculhando o Desperta Piratininga a noite toda.
-    지구: 일곱 시요. 그리고 밤새 컴퓨터로 「아코르다 SP」를 훑게 해 둘게요.
+    지구: 일곱 시요. 그리고 밤새 컴퓨터로 「데스페르타 피라치닝가」를 훑게 해 둘게요.
 
 134. TIAGO: Boa noite, Ju. Desculpa por hoje.
     치아구: 잘 자, 주. 오늘 일 미안해.
@@ -454,7 +454,7 @@
     치아구: 그건 아빠가 가르친 게 아닌데.
 
 147. JÚLIA: Não. Foi o Desperta Piratininga. Ele sempre escreve "concerteza" tudo junto.
-    쥴리아: 응. 「아코르다 SP」가 가르쳐 줬어. 걔는 맨날 「concerteza」를 붙여 써.
+    쥴리아: 응. 「데스페르타 피라치닝가」가 가르쳐 줬어. 걔는 맨날 「concerteza」를 붙여 써.
 
 148. TIAGO: Ju... quantas coisas assim você sabe?
     치아구: 주… 너 그런 걸 얼마나 알고 있는 거야?
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: o grupo da sala / o grupo de zap(반 단톡방) · a figurinha(스티커) · encaminhado com frequência(자주 전달됨) · o print / tirar print(캡처 / 캡처하다) · bloquear(차단하다) · o perfil fake(가짜 계정) · o story(스토리) · a bolha(필터 버블) · "mó vergonha"(완전 쪽팔려) · a liminar(가처분) · declarar-se impedida(회피하다) · o assédio(괴롭힘) · registrar ocorrência(신고하다)
 - 문법 1: 간접화법 — "Disse que compartilhar montagem **pode** dar processo", "Um menino perguntou **se era** verdade", "Ele disse que **recebeu** de um perfil", "Você disse uma vez que quem guarda prova não **precisa** gritar", 과거완료 "uma amiga **tinha me mandado**", "quem **tinha mandado**".
-- 문법 2: 대명사 위치(브라질 구어) — 문두 사접 "Me mostra o grupo", "Me dá um minuto", "Não me faz rir", "Não se faz de bobo comigo", 구어 목적격 "seguir **ele**", "chamava **ela** de traidora" vs 격식 "Eu **me** declarei impedida".
+- 문법 2: 대명사 위치(브라질 구어) — 문두 접어 "Me mostra o grupo", "Me dá um minuto", 부정 구어 명령 "Não me faz rir", "Não se faz de bobo comigo", 구어 목적격 "seguir **ele**", "chamava **ela** de traidora" vs 격식 "Eu **me** declarei impedida".
 - 문법 3: 구어 축약과 10대 은어 — tá, tô, pra, tão(estão), "kkk", "mó", "do nada", "Tio, não".

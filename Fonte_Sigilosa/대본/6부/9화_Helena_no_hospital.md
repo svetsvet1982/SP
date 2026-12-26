@@ -256,7 +256,7 @@
     치아구: 괜찮아요. 거기 있어요. 다 알려 드릴게요.
 
 081. MARCOS: De tudo, hein? Qual é o quarto? Quero mandar flores.
-    마르쿠스: 다 알려 줘야 해? 몇 호실이야? 꽃 보내고 싶어서.
+    마르쿠스: 다 알려 줘야 한다? 몇 호실이야? 꽃 보내고 싶어서.
 
 082. TIAGO: Ainda não sei o quarto. Ela tá na emergência.
     치아구: 아직 병실은 몰라요. 응급실에 있어요.
@@ -325,7 +325,7 @@
     엘레나: 치아구. 얼굴이 엉망이네.
 
 104. TIAGO: Você também, Helena. Pela primeira vez a gente combina.
-    치아구: 당신도요, 엘레나. 처음으로 우리 맞춰 입었네요.
+    치아구: 당신도요, 엘레나. 처음으로 우리 둘이 똑같네요.
 
 105. HELENA: Engraçadinho. Que horas são?
     엘레나: 웃기긴. 몇 시야?
@@ -470,6 +470,6 @@
 ## 제작 메모 (낭독하지 않음)
 
 - 핵심 어휘: desmaiar(기절하다) · a arritmia(부정맥) · o cateterismo(심장 카테터 검사) · o marca-passo(심박조율기) · estável(안정된) · o repouso total(절대 안정) · a emergência / o plantão(응급실 / 당직) · o SAMU(응급 구조대, 192) · a consulta(진료) · a certidão de óbito(사망 진단서) · o foca(풋내기 기자) · a pista vs a prova(단서 vs 증거)
-- 문법 1: 간접화법 — "Perguntou se a matéria tinha saído", "Ela me disse que ninguém sabia", "O Bruno perguntou se eu tinha os ganchos", "A doutora disse que talvez você precise…"(전달문 속 접속법), "Disse que vai trazer chocolate".
-- 문법 2: 브라질 구어 대명사 위치·명령 — "me escuta", "Fica comigo", "me conta", "me promete uma coisa", "me manda quando souber", "Não fala assim".
-- 문법 3: 미래 가정과 접속법 — "Se eu não estiver aqui…", "Se a gente errar, eles ganham", "Uma que mostre o dado saindo da Pulso", "Quando souber".
+- 문법 1: 간접화법 — "Perguntou se a matéria tinha saído", "Ela me disse que ninguém sabia", "o Bruno perguntou se eu tinha os ganchos", "A doutora disse que talvez você precise…"(전달문 속 접속법), "Disse que vai trazer chocolate".
+- 문법 2: 브라질 구어 대명사 위치·명령 — "me escuta", "Fica comigo", "Me conta", "me promete uma coisa", "me manda quando souber", "Não fala assim".
+- 문법 3: 미래 가정과 접속법 — "Se eu não estiver aqui…", "Se a gente errar, eles ganham", "Uma... que mostre o dado... saindo da Pulso", "quando souber".

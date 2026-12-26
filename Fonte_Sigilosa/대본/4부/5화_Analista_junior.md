@@ -31,13 +31,13 @@
     웨슬리: 아무도 너 안 봐. 여기선 다들 휴대폰만 봐.
 
 006. ANA CLARA: Digo, é a Ana. Tô no viva-voz com o Wesley. Lembra: você é o Rafael.
-    아나 클라라: 지구, 아나예요. 웨슬리랑 스피커폰이에요. 기억해요, 당신은 하파엘이에요.
+    아나 클라라: 지구, 아나예요. 웨슬리랑 스피커폰이에요. 기억해요, 당신은 하파에우이에요.
 
 007. ANA CLARA: O Rafael não tem medo. O Rafael tem pressa.
-    아나 클라라: 하파엘은 겁 안 내요. 하파엘은 바빠요.
+    아나 클라라: 하파에우은 겁 안 내요. 하파에우은 바빠요.
 
 008. DIGO: O Rafael tem pressa. O Rafael corre no Ibirapuera. O Rafael quer bônus.
-    지구: 하파엘은 바쁘다. 하파엘은 이비라푸에라를 뛴다. 하파엘은 보너스를 원한다.
+    지구: 하파에우은 바쁘다. 하파에우은 이비라푸에라를 뛴다. 하파에우은 보너스를 원한다.
 
 009. WESLEY: E se der ruim?
     웨슬리: 일 꼬이면?
@@ -49,10 +49,10 @@
     웨슬리: 그래. 이제 가. 나오면 이모티콘 보내. 아무거나.
 
 012. DIGO: Tá. Desligando. Bom dia. Tenho entrevista às nove. Rafael Tanaka.
-    지구: 네. 끊어요. 안녕하세요. 9시에 면접 있어요. 하파엘 다나카요.
+    지구: 네. 끊어요. 안녕하세요. 9시에 면접 있어요. 하파에우 다나카요.
 
 013. PAULA: Rafael! Sou a Paula, do RH. A Letícia falou muito de você.
-    파울라: 하파엘! 인사팀 파울라예요. 레치시아가 얘기 많이 했어요.
+    파울라: 하파에우! 인사팀 파울라예요. 레치시아가 얘기 많이 했어요.
 
 014. DIGO: Prazer, Paula. Espero que ela tenha falado bem.
     지구: 반가워요, 파울라. 좋게 말했길 바라요.
@@ -121,7 +121,7 @@
     지구: 피벗 테이블 써도 돼요?
 
 036. FRED: Pode usar até reza. Começa.
-    프레드: 기도를 써도 돼. 시작해.
+    프레드: 기도까지 써도 돼. 시작해.
 
 037. FRED: Enquanto você faz, eu respondo uns e-mails. Finge que eu não tô aqui.
     프레드: 하는 동안 난 메일 좀 답할게. 나 없는 셈 쳐.
@@ -199,7 +199,7 @@
     카밀라: 다나카? 난 카밀라. 프레드가 층 구경시켜 주래.
 
 062. DIGO: Prazer, Camila. Hoje é quarta, meu primeiro dia. Pode me chamar de Rafael.
-    지구: 반가워요, 카밀라. 오늘 수요일, 첫날이에요. 하파엘이라고 불러도 돼요.
+    지구: 반가워요, 카밀라. 오늘 수요일, 첫날이에요. 하파에우이라고 불러도 돼요.
 
 063. CAMILA: Aqui ninguém usa primeiro nome. Você vai ser Tanaka pra sempre.
     카밀라: 여기선 아무도 이름 안 불러. 넌 영원히 다나카야.
@@ -316,7 +316,7 @@
     지구: 스코프. 죄송해요. 금요일까지요.
 
 101. ANA CLARA: Nove da noite e ainda de colete? O Rafael pegou gosto!
-    아나 클라라: 밤 아홉 시인데 아직 조끼예요? 하파엘이 맛 들였네!
+    아나 클라라: 밤 아홉 시인데 아직 조끼예요? 하파에우이 맛 들였네!
 
 102. DIGO: Esqueci que tava usando. Ele gruda na pele.
     지구: 입고 있는 것도 잊었어요. 피부에 달라붙어요.
@@ -355,7 +355,7 @@
     베아트리스: 본인은 번아웃으로 나왔다고 했죠. 둘 중 한 버전은 빠진 게 있어요.
 
 114. HELENA: Duas fontes, Tiago. Vale pra Letícia também.
-    엘레나: 두 개의 출처야, 치아구. 레치시아한테도 마찬가지야.
+    엘레나: 출처 두 개야, 치아구. 레치시아한테도 마찬가지야.
 
 115. TIAGO: Eu sei. Amanhã eu pergunto pra ela. Com calma.
     치아구: 알아요. 내일 물어볼게요. 차분하게.
@@ -370,7 +370,7 @@
     펠리피: 와. 출입증은 지구 씨가 갖고 다녀요, 아니면 로비에 맡겨요?
 
 119. BEATRIZ: Fica com ele. E não sai da mochila dele. Nem pra mostrar pra gente.
-    베아트리스: 지구가 갖고 있어요. 그리고 가방에서 꺼내지도 마요. 우리한테 보여 주려고도요.
+    베아트리스: 지구가 갖고 있어요. 그리고 가방 밖으로 안 나와요. 우리한테 보여 줄 때도요.
 
 120. FELIPE: Claro. Faz sentido. Desculpa, curiosidade de estagiário.
     펠리피: 그럼요. 맞는 말이에요. 죄송해요, 인턴의 호기심이에요.

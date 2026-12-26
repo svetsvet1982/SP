@@ -460,7 +460,7 @@
     치아구: 자백하러 오신 겁니까, 대령님?
 
 149. QUINTELA: Confessar? Não, senhor Moreira. Vim antes que viessem me buscar. É mais elegante.
-    킨텔라: 자백? 아니오, 모레이라 씨. 잡으러 오기 전에 내 발로 온 것뿐이오. 그게 더 품위 있으니까.
+    킨텔라: 자백? 아니요, 모레이라 씨. 잡으러 오기 전에 내 발로 온 것뿐이오. 그게 더 품위 있으니까.
 
 150. QUINTELA: E agora, se o senhor me dá licença... Vou chamar meu advogado.
     킨텔라: 그럼 이제, 실례하겠소… 변호사를 부르겠소.

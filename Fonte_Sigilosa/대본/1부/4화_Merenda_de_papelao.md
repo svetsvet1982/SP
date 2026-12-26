@@ -16,7 +16,7 @@
 ## 대본
 
 001. ZÉ: Dois cafés pretos e um pão na chapa. Vocês voltaram tarde ontem, hein?
-    제: 블랙커피 두 잔에 버터 토스트 하나. 어제 늦게들 들어왔지?
+    제: 블랙커피 두 잔에 철판 토스트 하나. 어제 늦게들 들어왔지?
 
 002. WESLEY: Itaquera, Zé. Borracharia do Toninho.
     웨슬리: 이타케라요, 제. 토니뉴네 타이어 수리점.
@@ -46,7 +46,7 @@
     엘레나: 달력 하나랑 편지 한 통으론 아무것도 증명 못 해. 출처 두 개야, 치아구.
 
 011. TIAGO: Eu sei. Mas a pergunta continua a mesma: quem paga a conta?
-    치아구: 알아요. 그래도 질문은 그대로예요. 계산은 누가 하느냐.
+    치아구: 알아요. 그래도 질문은 그대로예요. 그 값은 누가 치르느냐.
 
 012. DIGO: Enquanto vocês passeavam, eu abri os contratos da NutriMais com a prefeitura.
     지구: 두 분이 돌아다니는 동안 저는 NutriMais랑 시청 계약서를 열어 봤어요.
@@ -57,11 +57,11 @@
 014. ANA CLARA: Deixa eu ver essa lista, Digo.
     아나 클라라: 그 목록 좀 보여 줘요, 지구.
 
-015. ANA CLARA: Espera... EMEF Jardim Esperança? Gente, essa é a minha escola!
-    아나 클라라: 잠깐만… 자르징 에스페란사 초등학교? 여러분, 여기 제 학교예요!
+015. ANA CLARA: Olha ela aqui... EMEF Jardim Esperança. Gente, hoje eu volto pra minha escola!
+    아나 클라라: 여기 있다… 자르징 에스페란사 초등학교. 여러분, 저 오늘 제 학교에 다시 가요!
 
-016. WESLEY: Sua escola de criança, mana? Lá no Capão?
-    웨슬리: 너 어릴 때 다닌 학교? 카팡 거기?
+016. WESLEY: Hoje mesmo, mana? Lá no Capão?
+    웨슬리: 오늘 바로? 카팡 거기?
 
 017. ANA CLARA: Fiquei lá dos seis aos catorze anos. Conheço cada canto daquele pátio.
     아나 클라라: 여섯 살부터 열네 살까지 다녔어. 그 운동장 구석구석 다 알아.
@@ -370,7 +370,7 @@
     치아구: 비스킷이요? 교장은 얘기해 줘요?
 
 119. ANA CLARA: Fala, mas anônima. E ela tem um ano de guias de entrega.
-    아나 클라라: 해 주세요, 익명으로요. 그리고 1년 치 납품 확인서가 있어요.
+    아나 클라라: 해 주신대요, 익명으로요. 그리고 1년 치 납품 확인서가 있어요.
 
 120. TIAGO: Ótimo. Isso o Digo pode cruzar com os pagamentos da prefeitura.
     치아구: 좋아요. 그건 지구가 시청 지급 내역이랑 대조할 수 있어요.
@@ -450,7 +450,7 @@
 145. ANA CLARA: E a empresa mente pra seiscentas crianças todo dia, Helena.
     아나 클라라: 그 회사는 매일 아이 육백 명한테 거짓말하잖아요, 엘레나.
 
-146. WESLEY: Ela tem um ponto, hein.
+146. WESLEY: Ela tem razão, hein.
     웨슬리: 일리 있네요.
 
 147. TIAGO: Amanhã a gente discute isso com calma. Com a Beatriz aqui.

@@ -42,7 +42,7 @@
 009. HELENA: E ninguém fala da pasta amarela. É importante que eles não desconfiem de nada.
     엘레나: 그리고 노란 폴더 얘기는 아무도 꺼내지 마. 저쪽이 아무것도 눈치채지 않는 게 중요해.
 
-010. MARCOS: Regra um: copo na mão, mas bebe devagar. Regra dois: nada de anotar na frente deles.
+010. MARCOS: Regra um: copo na mão, bebe devagar. Regra dois: nada de anotar na frente deles.
     마르쿠스: 규칙 하나, 잔은 들되 천천히 마셔. 규칙 둘, 그 사람들 앞에선 절대 메모하지 마.
 
 011. TIAGO: E a regra três?
@@ -259,7 +259,7 @@
     치아구: 그 여성들은요?
 
 082. HEITOR: Muitas nem fazem campanha. Têm zero voto. Às vezes nem votam nelas mesmas.
-    에이토르: 상당수는 선거운동도 안 해요. 득표 0. 가끔은 자기 자신한테도 안 찍지.
+    에이토르: 상당수는 선거운동도 안 해요. 득표 0. 가끔은 자기 자신도 안 찍지.
 
 083. HEITOR: O dinheiro passa por elas como água no cano. E cai na campanha de outro.
     에이토르: 돈은 수도관에 물 흐르듯 그 여자들을 지나가요. 그리고 딴 사람 선거로 떨어지지.
@@ -375,7 +375,7 @@
 120. VALADARES: No terraço? Tiago, Tiago. Você é melhor jornalista do que mentiroso. É um elogio.
     발라다리스: 테라스에서? 치아구, 치아구. 자네는 거짓말쟁이보다 기자로 훨씬 낫네. 칭찬일세.
 
-121. VALADARES: Mauro, este é o rapaz de São Paulo. O que lê a nota fiscal dos outros.
+121. VALADARES: Mauro, este é o rapaz de São Paulo. O que lê nota fiscal dos outros.
     발라다리스: 마우루, 이 친구가 그 상파울루 청년이야. 남의 영수증 읽는 그 친구.
 
 122. MAURO: Já ouvi falar. Boa noite.
@@ -460,7 +460,7 @@
     치아구: 로비스트 파티에서 옛날 취재원을요?
 
 149. MARCOS: Aqui em Brasília, ninguém diz não, Tiago. E ninguém diz o nome da fonte. Vamos.
-    마르쿠스: 여기 브라질리아에선 아무도 '아니오'라고 안 해, 치아구. 취재원 이름도 안 말하고. 가자.
+    마르쿠스: 여기 브라질리아에선 아무도 '아니오'라고 안 해, 치아구. 취재원 이름도 말 안 하고. 가자.
 
 150. WESLEY: Tiago... eu tentei a foto. Só peguei as costas dele. Nem rosto, nem placa.
     웨슬리: 치아구… 사진 찍으려고 했어요. 뒷모습만 잡혔어요. 얼굴도, 번호판도 없이.
@@ -471,5 +471,5 @@
 
 - 핵심 어휘: o lobby / o lobista(로비 / 로비스트) · o projeto de lei(법안) · doar / a doação(후원하다 / 후원) · o doador(후원자) · a pessoa física(개인) · o fundo eleitoral(선거기금) · a candidata(여성 후보) · pegar emprestado / emprestar(빌리다 / 빌려주다) · a construtora(건설사) · o cardápio / o menu(차림표 / 메뉴) · a gorjeta(팁) · em off(비보도로)
 - 문법 1: 접속법 현재 — "É importante que eles não desconfiem", "Diga a eles que fiquem tranquilos", "Espero que você goste de peixe. E espero que entenda uma coisa."
-- 문법 2: 격식 vs 구어 — 발라다리스의 o senhor 없는 반말식 친근함("meu filho", "Tiago, Tiago") vs 치아구의 "Senador", "O senhor é da FerrazLog?" · 에이토르 "'senhor' não, por favor. Aqui é Heitor."
+- 문법 2: 격식 vs 구어 — 발라다리스의 o senhor 없는 반말식 친근함("meu filho", "Tiago, Tiago") vs 치아구의 "Senador", "O senhor é da FerrazLog, não é?" · 에이토르 "'senhor' não, por favor. Aqui é Heitor."
 - 문법 3: pegar emprestado(빌리다) · emprestado(빌린) vs emprestar(빌려주다) — "O partido pega o nome emprestado", "a empresa doa com nome emprestado"
