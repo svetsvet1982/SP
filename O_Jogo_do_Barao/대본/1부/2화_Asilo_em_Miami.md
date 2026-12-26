@@ -12,7 +12,7 @@
 > - 난이도: B1+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 14단어 이상, 1턴 35단어 이내, 30단어 이상 장문 6턴 이상). 문서·방송 낭독도 같은 상한(문서 낭독 2회: 118, 143).
 > - 복선 설치: 탬파 연방법원 소송과 브라질의 공개 답변서(→4부 11화) · 출국 경고 문자의 기지국(→2부 11화) · 휘트컴 "망명은 판사가 정한다"(→1부 4화) · 토마스의 코룸바 기억(→2부 7화)
-> - 1화 연결: 카이우의 "세 번째 인용" 문자 — 토마스는 묻지 않기로 한다(016~020)
+> - 1화 연결: 카이우의 "세 번째 인용" 문자 — 토마스는 묻지 않기로 한다(007~014)
 
 ---
 
@@ -131,7 +131,7 @@
      엘레나: 봤습니다, 장관님. 마침 출국 경위를 논의하던 참이었어요.
 
 037. VERA: A saída já não importa, Helena. O que importa é a volta. Eu quero um pedido de extradição hoje, assinado e protocolado.
-     베라: 출국은 이제 중요하지 않아요, 엘레나. 중요한 건 귀국이죠. 오늘 인도 요청을 내고 싶어요. 서명하고 접수까지 해서요.
+     베라: 출국은 이제 중요하지 않아요, 엘레나. 중요한 건 귀국이죠. 오늘 중으로 인도 요청서가 나와야 해요. 서명하고 접수까지 끝내서요.
 
 038. VERA: E uma nota dura, sem rodeios. Os Estados Unidos não podem abrigar quem atacou a nossa democracia e ainda chamar isso de liberdade.
      베라: 강경한 성명도요, 돌려 말하지 말고. 미국이 우리 민주주의를 공격한 사람을 숨겨 주면서 그걸 자유라고 부를 순 없어요.
@@ -193,7 +193,7 @@
 057. VERA: E isso fica entre nós. Ninguém comenta a mensagem do piloto.
      베라: 그리고 이건 우리끼리만이에요. 조종사 문자 얘기는 아무도 하지 마요.
 
-058. PRATES: A mensagem é sigilo de inquérito, chanceler. Ninguém comenta.
+058. PRATES: A mensagem está sob sigilo de inquérito, chanceler. Ninguém comenta.
      프라치스: 그 문자는 수사 기밀입니다, 장관님. 아무도 말 안 합니다.
 
 059. HELENA: Vinte e quatro horas, Tomás. Você vive pedindo tempo e eu vivo dando, e um dia desses alguém lá em cima vai me perguntar por quê.
@@ -316,7 +316,7 @@
      비아: 아빠? 일하는데 전화해서 미안. 지금 쉬는 시간이라서. 아빠 또 텔레비전에 나와? 우리 반 애가 봤대.
 
 098. TOMÁS: Não, filha. Hoje quem tá na televisão é outra pessoa.
-     토마스: 아니, 딸. 오늘 텔레비전에 나오는 건 다른 사람이야.
+     토마스: 아니야, 우리 딸. 오늘 텔레비전에 나오는 건 다른 사람이야.
 
 099. BIA: Na escola falaram que você vazou um segredo, um segredo do governo. Eu disse que não, mas... É verdade?
      비아: 학교에서 아빠가 비밀을 흘렸대. 정부 비밀을. 난 아니라고 했는데... 진짜야?
@@ -381,7 +381,7 @@
      토마스: 「나는 혐의를 정식으로 통지받은 적이 없다. 기록을 열람한 적도 없다. 변호인 선임도 허락받지 못했다.」
 
 119. HELENA: Três "nunca". Forte.
-     엘레나: '결코'가 세 번이네요. 세군요.
+     엘레나: '결코'가 세 번이네요. 강하네요.
 
 120. LUÍZA: E três mentiras. Ele foi notificado em março do ano passado, pessoalmente, e assinou o recibo. Tá aqui, ó, com a letra dele.
      루이자: 거짓말도 세 개고요. 작년 3월에 직접 통지받았고, 수령증에 서명까지 했어요. 여기 보세요, 본인 글씨로요.
@@ -390,7 +390,7 @@
      루이자: 변호인단이 기록 사본을 열일곱 번 신청했어요. 열일곱 번이요! 접수 번호랑 날짜까지 붙여서 전부 받았고요. 열람을 못 하는 사람은 열일곱 번이나 신청 안 하죠.
 
 122. TOMÁS: E participaram de onze audiências. Com o nome do advogado em cada ata.
-     토마스: 공판에도 열한 번 참석했어요. 회의록마다 변호인 이름이 있고요.
+     토마스: 공판에도 열한 번 참석했어요. 조서마다 변호인 이름이 있고요.
 
 123. HELENA: Vocês têm os documentos?
      엘레나: 그 문서들 갖고 있어요?
@@ -425,7 +425,7 @@
      토마스: 금요일 명단은요?
 
 133. LUÍZA: Ela não falou mais nisso. O que, no caso dela, quer dizer "por enquanto".
-     루이자: 더는 말 안 하던데요. 그 장관한텐 '일단은'이란 뜻이겠지만.
+     루이자: 더는 말 안 하던데요. 장관님한텐 '일단은'이란 뜻이겠지만.
 
 134. DITO: Doutor, a delegada tá no telefone. Disse que é urgente.
      디투: 박사님, 경정님 전화예요. 급하대요.
@@ -476,4 +476,4 @@
      루이자: 아니면 같은 사람한테서요.
 
 150. TOMÁS: Então vamos trocar a pergunta. Quem, neste quarteirão, quer o Bastos longe e Washington calada?
-     토마스: 그럼 질문을 바꿉시다. 이 구역에서 바스투스는 멀리, 워싱턴은 조용히 있길 바라는 사람이 누굴까?
+     토마스: 그럼 질문을 바꿉시다. 이 구역에서 바스투스는 멀리, 워싱턴은 조용히 있길 바라는 사람이 누굴까요?

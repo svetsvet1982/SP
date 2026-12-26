@@ -77,7 +77,7 @@
      토마스: 아니요, 달라요. 한쪽은 침묵을 원하고, 다른 쪽은 싸움을 원하죠.
 
 020. HELENA: Então descubra qual dos dois. Você tem até Miami, Senhor Ministro.
-     엘레나: 그럼 둘 중 누군지 알아내요. 마이애미 전까지예요, 장관님.
+     엘레나: 그럼 둘 중 누군지 알아내요. 마이애미 전까지예요, 외교관님.
 
 ### 장면1 (021~060) — 불가능한 임무, 그리고 장관
 
@@ -251,8 +251,8 @@
 076. LUÍZA: Obrigada, seu Dito. O senhor trabalha aqui há quanto tempo?
      루이자: 고마워요, 디투 아저씨. 여기서 일하신 지 얼마나 되셨어요?
 
-077. DITO: Trinta e cinco anos, minha filha. Dirigi pra nove chanceleres, um mais nervoso que o outro. Vi muito telegrama voar, muita porta bater e muito doutor sair daqui de cabeça baixa.
-     디투: 35년이요, 아가씨. 장관 아홉 분을 모셨죠. 한 분 한 분 다 예민하셨어요. 날아다니는 전문도, 쾅 닫히는 문도, 고개 숙이고 나가는 박사님들도 많이 봤어요.
+077. DITO: Trinta e sete anos, minha filha. Dirigi pra nove chanceleres, um mais nervoso que o outro. Vi muito telegrama voar, muita porta bater e muito doutor sair daqui de cabeça baixa.
+     디투: 37년이요, 아가씨. 장관 아홉 분을 모셨죠. 한 분 한 분 다 예민하셨어요. 날아다니는 전문도, 쾅 닫히는 문도, 고개 숙이고 나가는 박사님들도 많이 봤어요.
 
 078. LUÍZA: Já viu vazamento assim?
      루이자: 이런 유출도 보셨어요?
@@ -341,7 +341,7 @@
      카이우: 계십니까! 위층에서 그러던데, 꼬마 남작님이 문서고 전망까지 딸린 새 사무실을 얻었다며. 직접 와서 확인 안 할 수가 없지.
 
 106. TOMÁS: Caio! Quem te deixou descer aqui?
-     토마스: 카이우! 누가 너를 여기까지 내려보냈어?
+     토마스: 카이우! 누가 여기까지 내려오게 해 줬어?
 
 107. CAIO: Crachá do Planalto abre qualquer porta, irmão. Até porta de depósito.
      카이우: 대통령실 출입증이면 어느 문이든 열려, 형제. 창고 문까지도.
@@ -418,7 +418,7 @@
 ### 마무리 (131~150) — 남작의 흉상 앞에서
 
 131. TOMÁS: E a frase inventada é exatamente a que Washington precisava ouvir. Não é uma mentira qualquer, é uma mentira sob medida, feita pro leitor certo.
-     토마스: 그리고 그 지어낸 문장이 딱 워싱턴이 듣고 싶던 말이고요. 아무 거짓말이 아니에요. 딱 맞는 독자를 위해 맞춤으로 지은 거짓말이죠.
+     토마스: 그리고 그 지어낸 문장이 딱 워싱턴이 듣고 싶던 말이고요. 아무렇게나 한 거짓말이 아니에요. 딱 맞는 독자를 위해 맞춤으로 지은 거짓말이죠.
 
 132. LUÍZA: Pra justificar o silêncio. Fica fácil, né? "Eles querem cortar a cooperação. Por que a gente vai reconhecer?"
      루이자: 침묵을 정당화하려고요. 쉬워지잖아요. "저쪽은 협력을 끊겠다는데 우리가 왜 승인해?"
@@ -439,13 +439,13 @@
      토마스: 넷이죠. 내가 아직 떠올리지 못한 사람까지 치면.
 
 138. DITO: Doutor, já são dez da noite. O senhor nem almoçou direito. E o Barão lá em cima também precisa dormir, coitado, depois de um dia desses.
-     디투: 박사님, 벌써 밤 10시예요. 점심도 제대로 안 드셨잖아요. 위층 남작님도 주무셔야죠, 불쌍하게. 이런 하루를 보내셨으니.
+     디투: 박사님, 벌써 밤 10시예요. 점심도 제대로 안 드셨잖아요. 위층 남작님도 주무셔야죠, 가엾게도. 이런 하루를 보내셨으니.
 
 139. TOMÁS: Dito, o Barão perdeu alguma vez?
      토마스: 디투, 남작이 진 적도 있어요?
 
 140. DITO: Perdeu o Pirara, em mil novecentos e quatro. Pros ingleses. Quem foi defender a nossa causa foi o Nabuco, e ele sofreu muito com aquilo, coitado.
-     디투: 1904년에 피라라를 잃었죠. 영국한테요. 우리 쪽 주장을 변호하러 간 게 나부쿠였는데, 그 일로 많이 괴로워했대요, 불쌍하게.
+     디투: 1904년에 피라라를 잃었죠. 영국한테요. 우리 쪽 주장을 변호하러 간 게 나부쿠였는데, 그 일로 많이 괴로워했대요, 딱하게도.
 
 141. TOMÁS: E por que perderam?
      토마스: 왜 졌는데요?
@@ -454,7 +454,7 @@
      디투: 판사가 읽은 지도가 그쪽 거였거든요. 우리 게 아니라. 중재자가 이탈리아 국왕이었는데, 영국 사람들이 들려준 대로 그 이야기를 읽은 거죠.
 
 143. TOMÁS: O mapa era deles. E hoje, mais de cem anos depois, o texto que Washington lê também não é o nosso. A história adora rimar.
-     토마스: 지도가 그쪽 거였다. 그리고 백 년도 더 지난 지금, 워싱턴이 읽는 글도 우리 게 아니고요. 역사는 운을 맞추는 걸 좋아하죠.
+     토마스: 지도가 그쪽 거였군요. 그리고 백 년도 더 지난 지금, 워싱턴이 읽는 글도 우리 게 아니고요. 역사는 운을 맞추는 걸 좋아하죠.
 
 144. LUÍZA: Então a gente precisa fazer Washington ler o original.
      루이자: 그럼 워싱턴이 원본을 읽게 만들어야겠네요.

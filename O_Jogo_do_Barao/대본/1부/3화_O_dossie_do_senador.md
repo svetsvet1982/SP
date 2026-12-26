@@ -94,7 +94,7 @@
      토마스: 왜 부르셨습니까?
 
 025. LACERDA: Direto. Também gosto. Então vou ser direto também: hoje a sua chanceler precisa de um nome pra imprensa, e o prazo dela acaba no fim da tarde.
-     라세르다: 직설적이군. 그것도 좋아. 그럼 나도 직설적으로 말하지. 오늘 자네 장관한테 언론에 줄 이름이 필요하고, 그 마감은 오늘 오후 늦게 끝나.
+     라세르다: 직설적이군. 그것도 좋아. 그럼 나도 직설적으로 말하지. 오늘 자네 장관한테 언론에 줄 이름이 필요하고, 그 마감이 오늘 늦은 오후지.
 
 026. TOMÁS: O senhor está bem informado.
      토마스: 잘 아시네요.
@@ -151,7 +151,7 @@
      토마스: 읽어 보시죠.
 
 044. LACERDA: "Há fortes indícios de que o servidor Rangel repassou a posição brasileira. Recomenda-se afastamento discreto, sem processo, para evitar escândalo."
-     라세르다: 「랑제우 직원이 브라질 입장을 넘겼다는 강한 정황이 있음. 스캔들을 피하기 위해 징계 절차 없이 조용히 전보할 것을 권고함.」
+     라세르다: 「공무원 랑제우가 브라질 입장을 넘겼다는 강한 정황이 있음. 스캔들을 피하기 위해 징계 절차 없이 조용히 전보할 것을 권고함.」
 
 045. TOMÁS: Afastamento discreto. Então foi por isso que eu fui parar no protocolo. E eu passei dois anos achando que era só falta de sorte.
      토마스: 조용한 전보라. 그래서 제가 의전과로 간 거였군요. 2년 동안 그냥 운이 없었던 줄로만 알았는데.
@@ -279,7 +279,7 @@
      토마스: 공갈은 어둠 속에서만 통해요. 곰팡이 같은 거죠, 알아요? 내가 불을 켜면 그 종이는 나를 위협하는 물건이 아니라 그 사람에게 불리한 증거가 되는 거예요.
 
 086. LUÍZA: Acender como? Mostrando pra todo mundo que você é suspeito de Genebra?
-     루이자: 어떻게 켜요? 당신이 제네바 건 용의자라고 다들한테 보여 주게요?
+     루이자: 어떻게 켜요? 당신이 제네바 건 용의자라고 모두한테 보여 주게요?
 
 087. TOMÁS: Pedindo pra reabrir Genebra. Oficialmente. Hoje.
      토마스: 제네바 조사를 재개해 달라고 요청하는 거죠. 공식적으로. 오늘.
@@ -338,10 +338,10 @@
      토마스: 아닙니다, 장관님. 이번엔 아닙니다. 2년 전 제네바 조사 재개를 요청합니다. 저에 관한 겁니다. 서면으로, 제 이름과 서명을 넣어서요.
 
 105. VERA: O senhor quer ser investigado de novo? Hoje? Justo hoje? Olha, isso facilita muito a minha vida. O senhor praticamente se entregou de bandeja.
-     베라: 다시 조사받고 싶다고요? 오늘? 하필 오늘? 이거 내 일을 아주 쉽게 해 주는데요. 거의 쟁반에 받쳐서 자기를 바치는 셈이네요.
+     베라: 다시 조사받고 싶다고요? 오늘? 하필 오늘? 이거 내 일을 아주 쉽게 해 주는데요. 제 발로 쟁반에 올라앉은 셈이네요.
 
 106. TOMÁS: Facilita. Mas antes a senhora precisa saber por quê.
-     토마스: 쉽게 해 드리죠. 하지만 먼저 이유를 아셔야 합니다.
+     토마스: 쉬워지시겠죠. 하지만 먼저 이유를 아셔야 합니다.
 
 107. TOMÁS: Hoje de manhã, o senador Lacerda me chamou ao gabinete dele e me mostrou uma nota interna da corregedoria. Do meu arquivo funcional, chanceler. Daqui de dentro.
      토마스: 오늘 아침 라세르다 의원이 저를 자기 사무실로 불러서 감찰실 내부 메모를 보여 줬습니다. 제 인사 파일에 있던 겁니다, 장관님. 바로 이 안에서 나간 거요.
@@ -380,7 +380,7 @@
      엘레나: 대통령실 누구한테요?
 
 119. VERA: Pra assessoria internacional. Os dois assessores de sempre.
-     베라: 국제 보좌관실이요. 늘 하던 보좌관 두 명.
+     베라: 국제 보좌관실이요. 늘 받던 그 보좌관 두 명.
 
 120. LUÍZA: Os mesmos dois que tinham o relatório da Abin.
      루이자: ABIN 보고서를 갖고 있던 그 두 명이네요.

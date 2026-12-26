@@ -11,7 +11,7 @@
 > - 기법 장면: 공갈(미국의 '조건 없는 조건') — 035~058 · 거짓말(토마스의 블러핑) — 101~130
 > - 난이도: B1+ · 턴 수: 150 (도입 20 · 장면1 40 · 장면2 40 · 절정·반전 30 · 마무리 20)
 > - 규칙: 지문 없음. 전 화 100% 「화자명: 대사」. 단문과 장문을 섞는다(평균 14단어 이상, 1턴 35단어 이내, 30단어 이상 장문 6턴 이상). 문서·방송 낭독도 같은 상한.
-> - 복선 설치: "남미 대통령 세 명이 물었다"는 블러핑(→1부 12화 회수) · 소피아 페헤이라 채널(→4부 10화) · 워싱턴이 읽은 것은 편집본(→1부 12화, 4부 8화) · 세하 아주우 광산 첫 언급(→3부 4화)
+> - 복선 설치: "남미 대통령 세 명이 물었다"는 블러핑(→1부 12화 회수) · 소피아 페레이라 채널(→4부 10화) · 워싱턴이 읽은 것은 편집본(→1부 12화, 4부 8화) · 세하 아주우 광산 첫 언급(→3부 4화)
 
 ---
 
@@ -93,7 +93,7 @@
 024. TOMÁS: Lendo meu nome no jornal. E a sua família?
      토마스: 신문에서 제 이름 읽고 있죠. 당신 가족은요?
 
-025. WHITCOMB: Em Virgínia, reclamando do frio, como todo ano nesta época. Eu, sinceramente, prefiro o calor de Brasília, mesmo com essa secura.
+025. WHITCOMB: Na Virgínia, reclamando do frio, como todo ano nesta época. Eu, sinceramente, prefiro o calor de Brasília, mesmo com essa secura.
      휘트컴: 버지니아에서 춥다고 투덜대고 있어요. 해마다 이맘때면 그렇죠. 난 솔직히 브라질리아 더위가 좋아요. 이 건조함까지 포함해서요.
 
 026. TOMÁS: Daniel, a gente se conhece há anos. Pode falar sem abertura. Pula a teoria e vai direto pro meio-jogo, que eu não tenho a manhã inteira.
@@ -395,7 +395,7 @@
      토마스: 내 제안은 없어요. 난 아무도 대표 안 하니까. 하지만 당신 비숍이 떨어지게 생겼네요.
 
 124. WHITCOMB: Estou vendo. Você também deixa peça pendurada de propósito.
-     휘트컴: 보여요. 당신도 일부러 말을 걸어 두는군요.
+     휘트컴: 보여요. 당신도 일부러 말을 무방비로 두는군요.
 
 125. TOMÁS: Às vezes. Quando o adversário precisa de uma saída elegante e não quer admitir que precisa.
      토마스: 가끔요. 상대에게 우아한 퇴로가 필요한데, 필요하다고 인정하긴 싫어할 때.
@@ -441,8 +441,8 @@
 138. TOMÁS: Daniel, você leu o relatório inteiro? Ou só a matéria?
      토마스: 대니얼, 보고서 전체를 읽었어요? 아니면 기사만?
 
-139. WHITCOMB: Eu li o que chegou na minha mesa. Como todo mundo. Boa tarde, meu amigo.
-     휘트컴: 내 책상에 올라온 걸 읽었죠. 다들 그렇듯. 좋은 오후 되세요, 내 친구.
+139. WHITCOMB: Eu li o que chegou na minha mesa. Como todo mundo. Bom dia, meu amigo.
+     휘트컴: 내 책상에 올라온 걸 읽었죠. 다들 그렇듯. 좋은 하루 되세요, 내 친구.
 
 140. DITO: E aí, doutor? Ganhou?
      디투: 어떻게 됐어요, 박사님? 이기셨어요?
