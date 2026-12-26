@@ -356,7 +356,7 @@
      마리나: 무슨 48시간?
 
 111. TOMÁS: Marina, me responde uma coisa, como jornalista, não como ex-mulher. A sua fonte tem algum documento que mostre o governo americano? Ou só uma conta em Miami?
-     토마스: 마리나, 하나만 대답해 줘. 전 부인 말고 기자로서. 네 출처가 미국 정부라는 걸 보여 주는 문서를 갖고 있어? 아니면 마이애미 계좌뿐이야?
+     토마스: 마리나, 하나만 대답해 줘. 전 부인 말고 기자로서. 네 출처한테 미국 정부가 했다는 걸 보여 주는 문서가 있어? 아니면 마이애미 계좌뿐이야?
 
 112. MARINA: ...Uma conta em Miami. E uma empresa de Delaware.
      마리나: ...마이애미 계좌. 그리고 델라웨어 회사.
@@ -374,7 +374,7 @@
      마리나: 그사이 다른 신문이 먼저 내면?
 
 117. TOMÁS: Aí outro jornal vai publicar a metade errada, e vai ter que corrigir na segunda-feira. E você vai publicar a certa depois, sem precisar corrigir nada.
-     토마스: 그럼 다른 신문은 틀린 반쪽을 내고, 월요일에 정정해야 하겠지. 그리고 넌 나중에 맞는 걸 내고, 아무것도 정정할 필요 없고.
+     토마스: 그럼 다른 신문은 틀린 반쪽을 내고, 월요일에 정정해야겠지. 그리고 넌 나중에 맞는 걸 내고, 아무것도 정정할 필요 없고.
 
 118. MARINA: Fonte é fonte, Tomás. Mas fato é fato. Vinte e quatro horas.
      마리나: 출처는 출처야, 토마스. 하지만 사실은 사실이지. 24시간.
@@ -398,7 +398,7 @@
      루이자: 싸움을 원하는 쪽. 기억나요? 첫날 그렇게 말했잖아요. 한쪽은 침묵을, 다른 쪽은 싸움을 원한다고. 그리고 우린 어느 쪽이 누군지 끝내 몰랐죠.
 
 125. TOMÁS: Lembro. E agora eu acho que os dois trabalham pro mesmo patrão.
-     토마스: 기억해요. 그리고 이제 보니 둘 다 같은 주인을 위해 일하는 것 같아요.
+     토마스: 기억해요. 그리고 이제 보니 둘 다 같은 주인 밑에서 일하는 것 같아요.
 
 126. HELENA: Tomás. A Polícia Federal recebeu uma coisa agora. Pelo canal técnico.
      엘레나: 토마스. 연방경찰이 방금 뭘 받았어요. 기술 채널로요.

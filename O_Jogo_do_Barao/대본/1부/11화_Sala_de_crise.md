@@ -20,7 +20,7 @@
 
 ### 도입 (001~020) — 다리 위의 사진, 공원의 사진
 
-001. DITO: Bom dia, doutor! Olha a foto que saiu em todos os jornais. Ponte Tancredo Neves, ontem à tarde. O governador argentino e o nosso ministro, os dois sorrindo, de mão dada, igual compadre em batizado.
+001. DITO: Bom dia, doutor! Olha a foto que saiu em todos os jornais. Ponte Tancredo Neves, ontem à tarde. O governador argentino e o nosso ministro, os dois sorrindo, de mãos dadas, igual compadre em batizado.
      디투: 좋은 아침이에요, 박사님! 신문마다 나온 이 사진 좀 보세요. 어제 오후 탄크레두 네베스 다리. 아르헨티나 주지사랑 우리 장관이 둘 다 웃으면서 손을 잡고 있어요. 세례식 날 대부들처럼요.
 
 002. LUÍZA: Memorando do gás assinado. Inspeção conjunta da ABACC confirmada. E o Ferro ficou em Buenos Aires, calado, sem um único post sobre o assunto.
@@ -247,7 +247,7 @@
      토마스: 그거요. 페트로폴리스 조약. 브라질은 대포 한 발 안 쏘고 아크리를 샀어요.
 
 075. BRANDÃO: Os militares da época acharam humilhante, eu li isso na academia. Pagar, e caro, por uma terra que já era nossa de fato, com brasileiro morando e lutando nela.
-     브랑당: 당시 군인들은 굴욕이라 여겼죠. 사관학교에서 읽었습니다. 브라질 사람이 살면서 싸우던, 사실상 이미 우리 땅에 그것도 비싼 돈을 낸다고요.
+     브랑당: 당시 군인들은 굴욕이라 여겼죠. 사관학교에서 읽었습니다. 브라질 사람이 살며 싸우던, 사실상 이미 우리 땅이던 곳을 돈 주고, 그것도 비싸게 산다고요.
 
 076. TOMÁS: Acharam. E, cento e vinte anos depois, o Acre é brasileiro e ninguém discute. Nem a Bolívia, nem tribunal nenhum, nem livro de história de lado nenhum.
      토마스: 그랬죠. 그리고 120년이 지난 지금, 아크리는 브라질 땅이고 아무도 문제 삼지 않아요. 볼리비아도, 어느 법정도, 어느 쪽 역사책도요.
@@ -271,7 +271,7 @@
      토마스: 그러실 만하죠. 저라도 안 믿을 겁니다.
 
 083. LUÍZA: Tomás. Tenho uma coisa sobre as fotos. E acho que você vai gostar, ou pelo menos o general vai.
-     루이자: 토마스. 사진에 관해 뭐 하나 찾았어요. 마음에 드실 거예요. 적어도 장군님은요.
+     루이자: 토마스. 사진에 관해 뭐 하나 찾았어요. 마음에 들 거예요. 적어도 장군님은요.
 
 084. TOMÁS: Fala.
      토마스: 말해요.
@@ -351,10 +351,10 @@
      텔리스: 금요일에 들어왔습니다, 대통령님. 금융정보기관끼리의 기술 채널로요. 주말 요약본에 넣어 보냈습니다.
 
 109. CAMPOS: No resumo do Caio ou no seu?
-     캄푸스: 카이우 요약본이요, 당신 거요?
+     캄푸스: 카이우 요약본에요, 아니면 당신 요약본에요?
 
 110. TELES: No meu, presidente.
-     텔리스: 제 거요, 대통령님.
+     텔리스: 제 요약본에요, 대통령님.
 
 111. CAMPOS: Caio, por que isso não estava no seu?
      캄푸스: 카이우, 그게 왜 당신 요약본엔 없었죠?
@@ -440,7 +440,7 @@
      토마스: 잘못되면 의전과로 돌아가겠습니다.
 
 138. CAMPOS: Se der errado, você não volta pra lugar nenhum, Rangel, e eu vou ter que explicar por que confiei em você. Bom dia a todos.
-     캄푸스: 잘못되면 어디로도 못 돌아갑니다, 랑제우. 그리고 난 왜 당신을 믿었는지 해명해야 하겠죠. 다들 좋은 하루 보내요.
+     캄푸스: 잘못되면 어디로도 못 돌아갑니다, 랑제우. 그리고 난 왜 당신을 믿었는지 해명해야겠죠. 다들 좋은 하루 보내요.
 
 139. HELENA: Cinco minutos. Com o secretário de Estado americano, sozinho, numa semana em que eles ameaçam o nosso Supremo. Você tem noção do que acabou de aceitar?
      엘레나: 5분이요. 그것도 미국이 우리 대법원을 위협하는 주에, 미국 국무장관이랑 단독으로요. 방금 뭘 받아들였는지 알기는 해요?

@@ -432,7 +432,7 @@
      루이자: 가라앉은 도시 이름 가진 데 있어요?
 
 135. PRATES: Décimo oitavo andar. Atlântida Consultoria. E no décimo sétimo, logo embaixo, Leme e Associados. Você conhece os dois nomes, imagino.
-     프라치스: 18층. 아틀란치다 컨설팅. 그리고 바로 아래 17층엔 레미 앤 어소시에이츠. 두 이름 다 아실 거라 생각해요.
+     프라치스: 18층. 아틀란치다 컨설팅. 그리고 바로 아래 17층엔 레미 이 아소시아두스. 두 이름 다 아실 거라 생각해요.
 
 136. TOMÁS: A consultoria e a advogada. Um andar de distância. Uma escada só. Ela nem precisa sair do prédio pra receber ordem.
      토마스: 컨설팅사와 변호사. 한 층 차이네요. 계단 하나. 지시를 받으러 건물을 나설 필요도 없겠어요.

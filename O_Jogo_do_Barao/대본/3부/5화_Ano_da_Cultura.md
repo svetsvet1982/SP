@@ -98,7 +98,7 @@
      파트리시아: 그러니까, 중국은 정치적 결정을 정당화하려고 기술적 이유를 쓰는 거예요. 거짓말과는 좀 다르죠. 아니, 조금은 다르다고 해야겠네요.
 
 026. LUÍZA: E a decisão política tem nome: Serra Azul. Os americanos ficaram com quarenta por cento do consórcio, e os chineses, que se achavam favoritos, ficaram com vinte.
-     루이자: 그리고 그 정치적 결정엔 이름이 있죠. 세하 아주우요. 미국은 컨소시엄 40퍼센트를 가져갔고, 자기들이 유력하다고 생각한 중국은 20퍼센트였으니까요.
+     루이자: 그리고 그 정치적 결정엔 이름이 있죠. 세하 아주우요. 미국은 컨소시엄 40퍼센트를 가져갔고, 자기들이 유력하다고 생각한 중국은 20퍼센트에 그쳤으니까요.
 
 027. TELES: E o Japão levou a tecnologia. Ou seja, a China ficou em terceiro lugar justamente na própria especialidade, que é terra rara. Isso dói.
      텔리스: 일본은 기술을 가져갔고요. 그러니까 중국은 하필 자기 전공인 희토류에서 3등을 한 거예요. 그건 아프죠.
@@ -136,7 +136,7 @@
 038. TOMÁS: É "como deixar a China dizer que ela mesma verificou".
      토마스: "중국이 자기가 직접 확인했다고 말하게 하려면 어떻게 하나"예요.
 
-039. LUÍZA: Faz sentido. Se a própria China verificar e achar a soja limpa, ela pode liberar os navios sem perder a cara, porque quem decidiu foi ela.
+039. LUÍZA: Faz sentido. Se a própria China verificar e achar a soja limpa, ela pode liberar os navios sem perder a face, porque quem decidiu foi ela.
      루이자: 말이 되네요. 중국이 직접 확인해서 깨끗하다고 하면, 결정한 게 자기들이니까 체면 안 잃고 배를 풀어 줄 수 있죠.
 
 040. TOMÁS: E sem a gente ter que dizer, em público, que eles mentiram. Ninguém recua quando é chamado de mentiroso.
@@ -197,7 +197,7 @@
      토마스: 그건 차 마시면서 알아낼게요.
 
 059. LUÍZA: Chá com o homem que te ameaçou com um filme. Pela minha conta, a chance de ser só chá é bem baixa.
-     루이자: 영화로 당신을 협박한 남자랑 차를요. 제 계산으론 그냥 차일 확률은 꽤 낮아요.
+     루이자: 영화로 협박해 온 남자랑 차를요. 제 계산으론 그냥 차일 확률은 꽤 낮아요.
 
 060. TOMÁS: O filme foi elegante, Luíza. E ameaça elegante merece resposta elegante, não grito nem comunicado de imprensa.
      토마스: 영화는 우아했잖아요, 루이자. 우아한 협박엔 고함이나 보도자료가 아니라 우아한 답이 필요하죠.
@@ -244,7 +244,7 @@
      리우: ...그건 몰랐습니다.
 
 074. TOMÁS: Os americanos também perderam o que queriam, conselheiro. Ninguém em Pequim contou essa parte da história?
-     토마스: 미국도 원하던 걸 잃었어요, 참사관님. 베이징에서 아무도 이야기의 그 부분은 안 했나요?
+     토마스: 미국도 원하던 걸 잃었어요, 참사관님. 베이징에서는 아무도 그 대목은 얘기 안 하던가요?
 
 075. LIU: Em Pequim contaram outra versão. A de que o Brasil, no fim das contas, entregou a mina aos americanos e deixou umas migalhas para a China não reclamar.
      리우: 베이징엔 다른 버전이 전해졌어요. 결국 브라질이 광산을 미국에 넘기고, 중국이 불평하지 않게 부스러기만 남겼다는.
@@ -315,7 +315,7 @@
 097. LIU: E a chanceler diria isso em público? Com essas palavras, diante das câmeras?
      리우: 장관이 그걸 공개적으로 말할까요? 그 표현 그대로, 카메라 앞에서?
 
-098. TOMÁS: Diria, se a China disser em público que a soja brasileira passou na verificação conjunta. No mesmo dia, pra ninguém achar que um lado cedeu primeiro.
+098. TOMÁS: Diria, se a China dissesse em público que a soja brasileira passou na verificação conjunta. No mesmo dia, pra ninguém achar que um lado cedeu primeiro.
      토마스: 말하겠죠. 중국이 브라질 대두가 공동 확인을 통과했다고 공개적으로 말한다면요. 같은 날에요. 어느 한쪽이 먼저 굽혔다고 아무도 생각하지 않게.
 
 099. LIU: Uma frase por uma frase.
@@ -421,7 +421,7 @@
 131. GERVÁSIO: Doutor, o senhor não quer levar um saco de soja pra Brasília? De lembrança? É da boa, eu mesmo escolho.
      제르바지우: 박사님, 브라질리아에 대두 한 자루 가져가실래요? 기념으로요? 좋은 걸로 제가 직접 골라 드릴게요.
 
-132. TOMÁS: Leva pra doutora Zhang, seu Gervásio. Ela trabalhou mais que eu hoje, e merece muito mais.
+132. TOMÁS: Leve pra doutora Zhang, seu Gervásio. Ela trabalhou mais que eu hoje, e merece muito mais.
      토마스: 장 박사님께 드리세요, 제르바지우 씨. 오늘 그분이 저보다 일을 더 했고, 받을 자격도 훨씬 있어요.
 
 133. ZHANG: Eu não posso aceitar presente. Regra da alfândega.
@@ -467,7 +467,7 @@
      토마스: 그 컨설팅사가 또 뭘 제안했죠?
 
 147. LIU: As posições do Brasil para a reunião ministerial do BRICS em Nova Délhi. Especificamente, sobre o sistema de pagamentos, que é justamente o assunto mais sensível da reunião.
-     리우: 뉴델리 브릭스 장관회의에 대한 브라질 입장이요. 구체적으로는 결제 시스템에 관한 것인데, 그게 바로 회의에서 가장 민감한 주제죠.
+     리우: 뉴델리 브릭스 장관회의에서 브라질이 내놓을 입장이요. 구체적으로는 결제 시스템에 관한 것인데, 그게 바로 회의에서 가장 민감한 주제죠.
 
 148. TOMÁS: E a China comprou?
      토마스: 중국이 샀나요?

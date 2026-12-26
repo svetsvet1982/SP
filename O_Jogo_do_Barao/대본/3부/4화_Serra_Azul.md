@@ -461,7 +461,7 @@
      토마스: 어디요?
 
 145. PRATES: Leme e Associados. Faria Lima.
-     프라치스: 레미 앤 어소시에이츠. 파리아 리마.
+     프라치스: 레미 이 아소시아두스. 파리아 리마.
 
 146. LUÍZA: A doutora Beatriz Leme. A advogada do Valdemar.
      루이자: 베아트리스 레미 변호사. 발데마르 쪽 변호사요.

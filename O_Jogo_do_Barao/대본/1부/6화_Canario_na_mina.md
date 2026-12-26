@@ -33,7 +33,7 @@
      루이자: 그게 우리 문제랑 무슨 상관이에요, 디투 아저씨? 죄송한데 시간이 없어서요.
 
 005. DITO: Calma que eu chego lá. Ele levava um canarinho numa gaiolinha de madeira, pendurada no cinto. Lá embaixo, no escuro, onde nem Deus enxerga.
-     디투: 진정해요, 금방 거기까지 가요. 할아버지는 허리띠에 작은 나무 새장을 매달고, 거기 카나리아를 넣어 가지고 내려가셨어요. 저 밑 어둠 속, 하느님도 안 보이는 데로요.
+     디투: 진정해요, 이제 그 얘기 나와요. 할아버지는 허리띠에 작은 나무 새장을 매달고, 거기 카나리아를 넣어 가지고 내려가셨어요. 저 밑 어둠 속, 하느님도 안 보이는 데로요.
 
 006. LUÍZA: Pra quê? Pra cantar?
      루이자: 왜요? 노래하라고요?
@@ -53,7 +53,7 @@
 011. LUÍZA: Você vai fazer a armadilha clássica? Cada pessoa recebe uma versão diferente do mesmo documento, e a versão que vaza entrega quem vazou?
      루이자: 그 고전적인 덫 놓으려고요? 같은 문서를 사람마다 다른 버전으로 주고, 새어 나간 버전으로 누가 흘렸는지 알아내는 거?
 
-012. TOMÁS: A mais velha de todas. E justamente por isso ainda funciona, porque ninguém acha que alguém, em pleno 2026, ainda usa um truque desses.
+012. TOMÁS: A mais velha de todas. E justamente por isso ainda funciona, porque ninguém acha que alguém, em pleno 2026, ainda use um truque desses.
      토마스: 제일 오래된 거요. 바로 그래서 아직 통하죠. 2026년에 아직도 그런 수를 쓰는 사람이 있다고 아무도 생각 안 하니까.
 
 013. LUÍZA: Qual documento?
@@ -110,7 +110,7 @@
      엘레나: 신문이 아니라 워싱턴에서 나오면요?
 
 030. TOMÁS: Aí também sabemos. Só que fica mais caro.
-     토마스: 그것도 알 수 있죠. 대가가 더 클 뿐이고.
+     토마스: 그것도 알 수 있죠. 대가가 더 클 뿐이죠.
 
 031. LUÍZA: Distribuição. Quem recebe qual número?
      루이자: 배분은요? 누가 어떤 숫자를 받죠?
@@ -253,7 +253,7 @@
      텔리스: 랑제우 씨. 호드리구 텔리스입니다. 인사한 적이 없죠.
 
 077. TOMÁS: Não. O senhor é o outro assessor que recebeu o relatório da Abin.
-     토마스: 없죠. 당신이 ABIN 보고서를 받은 다른 보좌관이시군요.
+     토마스: 없죠. ABIN 보고서를 받으신 다른 보좌관이시군요.
 
 078. TELES: Recebi e não li. Eu não confio em papel. Papel viaja, passa de mão em mão, aparece em lugar que ninguém mandou.
      텔리스: 받았는데 안 읽었습니다. 난 종이를 안 믿어요. 종이는 돌아다니거든요. 이 손 저 손 거쳐서 아무도 안 보낸 데서 나타나죠.
@@ -283,7 +283,7 @@
      텔리스: 상냥할 시간이 없어요. 카이우가 우리 둘 몫으로 상냥하니까. 가끔은 3층 전체 몫으로요.
 
 087. LUÍZA: Recebi o meu. Oito presidentes. Vou imprimir pra ler no papel, que na tela eu não consigo revisar direito.
-     루이자: 내 거 받았어요. 대통령 여덟 명. 종이로 읽게 출력할게요. 화면으로는 제대로 검토가 안 돼서요.
+     루이자: 제 거 받았어요. 대통령 여덟 명. 종이로 읽게 출력할게요. 화면으로는 제대로 검토가 안 돼서요.
 
 088. TOMÁS: Imprimir onde?
      토마스: 어디서 출력해요?
@@ -387,7 +387,7 @@
      엘레나: 내 건 여기서 안 나가요. 내 서랍에서 자고 있죠. 잠가 놓고, 열쇠는 내 주머니에.
 
 121. LUÍZA: O oito tá na minha bolsa. E o três tá na lata.
-     루이자: 8은 내 가방에 있어요. 3은 통 속에 있고.
+     루이자: 8은 제 가방에 있어요. 3은 통 속에 있고.
 
 122. DITO: Doutor, deixa eu levar a Bia pra casa. Tá ficando tarde e a menina já bocejou umas dez vezes.
      디투: 박사님, 비아는 제가 집에 데려다줄게요. 늦었어요. 애가 벌써 하품을 열 번은 했어요.

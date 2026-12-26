@@ -161,7 +161,7 @@
      뒤프렌: 프랑스 사람은 다 장군이 말했다고 생각해요. 사실 브라질 사람도요. 아무도 직접 듣지 못한 가장 유명한 문장이죠.
 
 047. TOMÁS: Porque ele não disse.
-     토마스: 그가 말하지 않았으니까요.
+     토마스: 장군이 그런 말을 안 했으니까요.
 
 048. DUFRESNE: ...O senhor sabe disso?
      뒤프렌: ...그걸 아세요?
@@ -262,7 +262,7 @@
      디투: 여기 이 디투가 남작님 인용을 지어내는 거랑 똑같네요, 박사님. 몇 번 그런 적 있다고 고백할게요. 근데 늘 좋은 뜻이었어요.
 
 080. TOMÁS: Igualzinho, Dito. Só que a sua é bonita. A do embaixador virou arma.
-     토마스: 똑같죠, 디투. 다만 당신 건 아름답고, 그 대사 건 무기가 됐어요.
+     토마스: 똑같죠, 디투. 다만 디투 건 아름답고, 그 대사 건 무기가 됐어요.
 
 081. LÚCIA: E a carne? Ela vai falar de carne também, Rangel, e com foto de boi em área desmatada.
      루시아: 쇠고기는요? 그 사람이 쇠고기 얘기도 할 거예요, 랑제우. 벌채 지역 소 사진까지 들고요.
@@ -289,7 +289,7 @@
      토마스: 제 하이문두 씨요.
 
 089. LUÍZA: O garimpeiro do Maranhão? Aquele do pé infeccionado, que você encontrou no meio do mato?
-     루이자: 마라냥 출신 그 채굴꾼이요? 당신이 숲 한가운데서 만난, 발 감염됐던 사람?
+     루이자: 마라냥 출신 그 채굴꾼이요? 숲 한가운데서 만났다던, 발 감염됐던 사람?
 
 090. TOMÁS: Ele mesmo. Lembra do programa de retorno? A União Europeia financiou a metade, o que, aliás, quase ninguém aqui no Parlamento sabe.
      토마스: 그 사람이요. 귀환 프로그램 기억나요? EU가 절반을 댔잖아요. 그런데 사실 여기 의회에선 그걸 아는 사람이 거의 없어요.
@@ -297,14 +297,14 @@
 091. LÚCIA: E deu certo?
      루시아: 효과가 있었어요?
 
-092. TOMÁS: Deu. Voltaram 312 garimpeiros, e 280 deles estão empregados no Amapá, com salário e carteira. O Zé, por exemplo, opera guindaste no porto de Santana.
+092. TOMÁS: Deu. Voltaram trezentos e doze garimpeiros, e duzentos e oitenta deles estão empregados no Amapá, com salário e carteira. O Zé, por exemplo, opera guindaste no porto de Santana.
      토마스: 있었죠. 채굴꾼 312명이 돌아왔고, 그중 280명이 아마파에서 월급 받으며 정식으로 일하고 있어요. 예를 들어 제 씨는 산타나 항구에서 크레인을 몰아요.
 
 093. DUFRESNE: E o garimpo na Guiana caiu?
      뒤프렌: 기아나 채굴은 줄었나요?
 
 094. TOMÁS: Trinta por cento em seis meses. Mas a senhora deve ter o número oficial da gendarmaria, que é mais preciso que o meu.
-     토마스: 6개월 만에 30퍼센트요. 그런데 당신은 제 것보다 정확한 헌병대 공식 숫자를 갖고 계실 텐데요.
+     토마스: 6개월 만에 30퍼센트요. 그런데 뒤프렌 씨는 제 것보다 정확한 헌병대 공식 수치를 갖고 계실 텐데요.
 
 095. DUFRESNE: Tenho. Vinte e oito por cento. O senhor arredondou pra cima.
      뒤프렌: 있죠. 28퍼센트예요. 반올림하셨네요.
@@ -319,7 +319,7 @@
      토마스: 프랑스 숫자로 프랑스를 칭찬하는 거죠. 헌병대가 훌륭하게 해냈고, 누군가는 그걸 크게 말해 줘야 하니까요.
 
 099. DUFRESNE: O senhor é impossível.
-     뒤프렌: 당신은 못 말리겠네요.
+     뒤프렌: 정말 못 말리겠네요.
 
 100. TOMÁS: Me dizem isso em várias línguas.
      토마스: 여러 언어로 그 말을 들어요.
@@ -431,7 +431,7 @@
      루이자: 토마스. 비아가 방금 문자 보냈어요. "아빠, 선생님이 캥거루 엄청 좋아했어. 내년 수업에 쓰겠대."
 
 135. TOMÁS: Diz pra ela que a nota de rodapé foi sua.
-     토마스: 각주는 당신이 단 거라고 전해 줘요.
+     토마스: 각주는 루이자가 단 거라고 전해 줘요.
 
 136. DITO: Doutor, todo mundo aqui no Itamaraty viu, ao vivo, no corredor, em volta da televisão. Até a dona Helena riu, e olha que eu trabalho aqui há muito tempo e nunca tinha visto.
      디투: 박사님, 여기 이타마라치 사람들 다 복도에서 TV 앞에 모여 생중계로 봤어요. 엘레나 사무총장님도 웃으셨어요. 저 여기서 오래 일했는데 그런 건 처음 봤다니까요.
@@ -454,7 +454,7 @@
 142. DUFRESNE: De uma consultoria. Brasileira. Que oferece "argumentos" contra o acordo a quem pagar.
      뒤프렌: 컨설팅사요. 브라질 거. 협정 반대 "논거"를 돈 내는 쪽에 팔죠.
 
-143. TOMÁS: A mesma que me ofereceu a vocês na Guiana.
+143. TOMÁS: A mesma que ofereceu o meu telegrama a vocês na Guiana.
      토마스: 기아나에서 당신들한테 제 전문을 팔려던 그 회사군요.
 
 144. DUFRESNE: A mesma. Ela vende pros dois lados, sem nenhum constrangimento. Vendeu o dossiê pra Marchand e, na mesma semana, ofereceu a Paris um outro dossiê contra ela.
@@ -469,7 +469,7 @@
 147. TOMÁS: Então ele perdeu dinheiro.
      토마스: 그럼 그 사람이 돈을 잃었겠네요.
 
-148. DUFRESNE: Perdeu dinheiro e perdeu a cara, na frente dos clientes. E, no negócio dele, a cara vale mais que o dinheiro.
+148. DUFRESNE: Perdeu dinheiro e perdeu a face, na frente dos clientes. E, no negócio dele, a face vale mais que o dinheiro.
      뒤프렌: 돈도 잃고 체면도 잃었죠, 고객들 앞에서. 그리고 그 사람 장사에선 체면이 돈보다 값져요.
 
 149. DUFRESNE: Bravo, Rangel. Mas alguém vai cobrar essa conta de você.

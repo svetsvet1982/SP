@@ -49,7 +49,7 @@
      홀리스: 랑제우 씨. 홀리스예요. 늘 그렇듯 직설적으로 말할게요.
 
 010. TOMÁS: Bom dia, senhora Hollis. Ou boa noite, aí. Eu já perdi a conta dos fusos horários, mas, pelo jeito, a senhora também não dormiu.
-     토마스: 좋은 아침입니다, 홀리스 씨. 거긴 좋은 밤이겠네요. 시차는 이제 셀 수도 없지만, 보아하니 당신도 못 주무셨군요.
+     토마스: 좋은 아침입니다, 홀리스 씨. 거긴 좋은 밤이겠네요. 시차는 이제 셀 수도 없지만, 보아하니 홀리스 씨도 못 주무셨군요.
 
 011. HOLLIS: Se o Brasil assinar qualquer sistema de pagamento contra o dólar em Nova Délhi, o acordo do açúcar morre. E quero deixar claro desde já: não vai ser por minha causa.
      홀리스: 브라질이 뉴델리에서 반달러 결제 시스템에 뭐든 서명하면 설탕 합의는 죽어요. 지금부터 분명히 해 두고 싶은데, 나 때문은 아닐 거예요.
@@ -67,10 +67,10 @@
      홀리스: 고마워하지 마요. 다음 경고를 안 해도 되게 도와줘요.
 
 016. LUÍZA: E tem a outra frente. O russo chegou ontem à noite, sem avisar ninguém, e já pediu reunião com você às dez em ponto.
-     루이자: 다른 전선도 있어요. 러시아 사람이 어젯밤 아무한테도 안 알리고 도착했는데, 벌써 10시 정각에 당신이랑 보자고 했어요.
+     루이자: 다른 전선도 있어요. 러시아 사람이 어젯밤 아무한테도 안 알리고 도착했는데, 벌써 10시 정각에 만나자고 했어요.
 
 017. TELES: Sergei Volkov. Oficialmente, vice-presidente da estatal russa de fertilizantes. Extraoficialmente, umas outras coisas que ninguém confirma e ninguém nega. Em Brasília, quem lida com ele costuma dizer que ele fala pouco e lembra de tudo.
-     텔리스: 세르게이 볼코프. 공식적으로는 러시아 비료 국영기업 부사장이에요. 비공식적으로는 아무도 확인도 부정도 안 하는 다른 직함들이 있고요. 브라질리아에서 그를 상대해 본 사람들은 말은 적고 기억은 다 한다고들 해요.
+     텔리스: 세르게이 볼코프. 공식적으로는 러시아 비료 국영기업 부사장이에요. 비공식적으로는 아무도 확인도 부정도 안 하는 다른 직함들이 있고요. 브라질리아에서 그 사람을 상대해 본 사람들은 말은 적고 기억은 다 한다고들 해요.
 
 018. TOMÁS: Fertilizante. A outra metade da soja.
      토마스: 비료라. 대두의 나머지 반쪽이네요.
@@ -180,7 +180,7 @@
      볼코프: 다른 고객들도 있소.
 
 053. TOMÁS: Existem, claro. Clientes que pagam menos, que demoram mais pra pagar, e que não compram nem de longe o volume do Brasil. Nenhum compra, e o senhor sabe disso melhor que eu.
-     토마스: 있죠, 물론. 덜 내고, 더 늦게 내고, 브라질 물량엔 근처도 못 가는 고객들이요. 그만큼 사는 데는 없어요. 그건 저보다 당신이 더 잘 아시고요.
+     토마스: 있죠, 물론. 덜 내고, 더 늦게 내고, 브라질 물량엔 근처도 못 가는 고객들이요. 그만큼 사는 데는 없어요. 그건 저보다 볼코프 씨가 더 잘 아시고요.
 
 054. VOLKOV: O senhor está me ameaçando com o próprio cliente?
      볼코프: 자기가 고객이라는 걸 무기로 나를 협박하는 거요?
@@ -198,7 +198,7 @@
      볼코프: 아마조나스의 칼륨 광산이군. 아직 아무것도 생산 못 하잖소.
 
 059. TOMÁS: Ainda. Mas cada navio russo que atrasa em julho vira um argumento a mais em Brasília pra ela produzir mais rápido. O senhor estaria financiando o seu próprio concorrente.
-     토마스: 아직은요. 하지만 7월에 늦는 러시아 배 한 척 한 척이 브라질리아에선 더 빨리 생산하자는 논거가 돼요. 당신이 자기 경쟁자에게 돈을 대 주는 셈이죠.
+     토마스: 아직은요. 하지만 7월에 늦는 러시아 배 한 척 한 척이 브라질리아에선 더 빨리 생산하자는 논거가 돼요. 결국 자기 경쟁자에게 돈을 대 주시는 셈이죠.
 
 060. VOLKOV: Eu vou pensar na sua meteorologia, ministro.
      볼코프: 당신의 기상 예보를 생각해 보겠소, 외교관.
@@ -209,16 +209,16 @@
      텔리스: 바로 브라질의 약점, 그러니까 의존성으로 러시아 사람을 상대했네요. 중간에 틀어질 줄 알았어요.
 
 062. TOMÁS: Fraqueza dos dois lados vira força, Teles. Quem depende do outro também tem o outro dependendo dele. Ele precisa vender tanto quanto a gente precisa comprar.
-     토마스: 양쪽의 약점은 힘이 되죠, 텔리스. 남에게 기대는 쪽은 남이 기대는 쪽이기도 하니까. 우리가 사야 하는 만큼 그도 팔아야 해요.
+     토마스: 양쪽의 약점은 힘이 되죠, 텔리스. 남에게 기대는 쪽은 남이 기대는 쪽이기도 하니까. 우리가 사야 하는 만큼 저쪽도 팔아야 해요.
 
 063. THANDIWE: Bonita frase. Thandiwe Ndlovu, sherpa da África do Sul. Eu estava ouvindo do jardim, confesso. Desculpem, mas aqui as paredes são finas e as árvores, curiosas.
      탄디웨: 멋진 말이네요. 남아공 셰르파 탄디웨 은데들루예요. 정원에서 듣고 있었어요, 고백하자면. 미안해요, 여긴 벽은 얇고 나무들은 호기심이 많아서요.
 
 064. TOMÁS: Senhora Ndlovu. Ouvir do jardim é a especialidade de todo mundo aqui. Pelo menos a senhora teve a gentileza de confessar, o que, nesta cidade, já é quase um gesto de amizade.
-     토마스: 은데들루 씨. 정원에서 엿듣는 건 여기 다들 전문이죠. 적어도 당신은 고백할 만큼 친절했네요. 이 도시에선 그것만으로도 거의 우정의 표시예요.
+     토마스: 은데들루 씨. 정원에서 엿듣는 건 여기 다들 전문이죠. 적어도 은데들루 씨는 고백할 만큼 친절하셨네요. 이 도시에선 그것만으로도 거의 우정의 표시예요.
 
 065. THANDIWE: Então vou ser franca. A África do Sul também está entre americanos e russos, com uma pressão parecida e menos margem do que vocês. Eu queria entender, com método, como o Brasil sai disso.
-     탄디웨: 그럼 솔직히 말할게요. 남아공도 비슷한 압박을 받으며 미국과 러시아 사이에 끼어 있어요. 여유는 당신들보다 적고요. 브라질이 어떻게 빠져나가는지 체계적으로 이해하고 싶었어요.
+     탄디웨: 그럼 솔직히 말할게요. 남아공도 비슷한 압박을 받으며 미국과 러시아 사이에 끼어 있어요. 여유는 브라질보다 적고요. 브라질이 어떻게 빠져나가는지 체계적으로 이해하고 싶었어요.
 
 066. TOMÁS: Do mesmo jeito que o Getúlio Vargas saiu, em mil novecentos e quarenta. A história é velha, senhora Ndlovu, mas o mecanismo continua novinho.
      토마스: 1940년에 제툴리우 바르가스가 빠져나간 것과 같은 방식으로요. 이야기는 오래됐지만, 은데들루 씨, 그 원리는 아직 새것 같아요.
@@ -226,7 +226,7 @@
 067. THANDIWE: Vargas? O presidente brasileiro da guerra?
      탄디웨: 바르가스요? 전쟁 때 브라질 대통령?
 
-068. TELES: Ele mesmo. Em 1940, o mundo estava em guerra, e tanto os Estados Unidos quanto a Alemanha queriam o Brasil do seu lado, cada um por um motivo.
+068. TELES: Ele mesmo. Em mil novecentos e quarenta, o mundo estava em guerra, e tanto os Estados Unidos quanto a Alemanha queriam o Brasil do seu lado, cada um por um motivo.
      텔리스: 바로 그 사람이에요. 1940년에 세계는 전쟁 중이었고, 미국도 독일도 각자 이유로 브라질을 자기편에 두고 싶어 했죠.
 
 069. TOMÁS: E o Brasil queria uma coisa só: uma siderúrgica. O país simplesmente não fabricava aço em escala, sabe? E ninguém, nem americano nem europeu, queria financiar isso.
@@ -263,13 +263,13 @@
      루이자: 인도요?
 
 080. TOMÁS: Pensa comigo. A Índia preside essa reunião, controla a pauta e não quer brigar nem com os Estados Unidos nem com a Rússia. Ela tem o mesmo problema que a gente, só que maior e com mais poder.
-     토마스: 같이 생각해 봐요. 이 회의 의장국은 인도고, 의제를 쥐고 있고, 미국과도 러시아와도 싸우고 싶어 하지 않아요. 우리랑 같은 문제를 가졌는데, 더 크고 힘도 더 세죠.
+     토마스: 같이 생각해 봐요. 이 회의 의장국은 인도고, 의제를 쥐고 있고, 미국과도 러시아와도 싸우고 싶어 하지 않아요. 우리랑 같은 문제를 안고 있는데, 더 크고 힘도 더 세죠.
 
 081. MENON: Vocês estão falando de mim no jardim? Eu ouvi o nome do meu país lá do corredor.
      메논: 정원에서 내 얘기 하는 거예요? 복도에서 우리나라 이름이 들렸는데.
 
 082. TOMÁS: Rajiv. Eu preciso de uma coisa da Índia.
-     토마스: 라지브. 인도한테 필요한 게 하나 있어요.
+     토마스: 라지브. 인도한테 부탁할 게 하나 있어요.
 
 083. MENON: De novo? Da última vez foi satélite.
      메논: 또요? 지난번엔 위성이었잖아요.
@@ -290,13 +290,13 @@
      메논: 미국 시스템과 호환이라. 러시아가 질색하겠네요.
 
 089. TOMÁS: Vão. Mas não vão poder dizer não à Índia. Ninguém diz não à Índia nesta sala, nem a Rússia, que precisa de vocês como compradores.
-     토마스: 하겠죠. 하지만 인도한테 싫다고는 못 해요. 이 방에선 아무도 인도한테 싫다고 못 하죠. 구매자로 당신들이 필요한 러시아조차도요.
+     토마스: 하겠죠. 하지만 인도한테 싫다고는 못 해요. 이 방에선 아무도 인도한테 싫다고 못 하죠. 인도가 구매자로 꼭 필요한 러시아조차도요.
 
 090. MENON: E os americanos?
      메논: 그럼 미국은요?
 
 091. TOMÁS: Os americanos também não vão querer punir a Índia. Eles precisam de vocês contra a China, e ninguém pune o aliado de que precisa.
-     토마스: 미국도 인도를 벌주고 싶진 않겠죠. 중국 견제에 당신들이 필요하고, 필요한 동맹을 벌주는 사람은 없으니까요.
+     토마스: 미국도 인도를 벌주고 싶진 않겠죠. 중국 견제에 인도가 필요하고, 필요한 동맹을 벌주는 사람은 없으니까요.
 
 092. THANDIWE: Então, se eu entendi bem, vocês estão escondendo um sistema de pagamento atrás do único país que ninguém nesta reunião pode atacar.
      탄디웨: 그럼 제가 제대로 이해했다면, 이 회의에서 아무도 공격할 수 없는 유일한 나라 뒤에 결제 시스템을 숨기는 거네요.
@@ -441,7 +441,7 @@
      탄디웨: 남아공은 아파르트헤이트 시절 오랫동안 제재 아래 살았어요. 그 시기에 우린 큰 대가를 치르며 거인들 사이에서 살아남는 법을 배웠죠.
 
 138. THANDIWE: Mas nunca aprendemos a fazer os gigantes trabalharem pra gente, como vocês fizeram hoje. Sobreviver é uma coisa; usar a força do outro é outra, bem diferente.
-     탄디웨: 하지만 오늘 당신들이 한 것처럼 거인들을 우리 일에 쓰는 법은 못 배웠어요. 살아남는 것과 상대의 힘을 쓰는 건 전혀 다른 일이에요.
+     탄디웨: 하지만 오늘 브라질이 한 것처럼 거인들을 우리 일에 쓰는 법은 못 배웠어요. 살아남는 것과 상대의 힘을 쓰는 건 전혀 다른 일이에요.
 
 139. TOMÁS: O Atlântico Sul tem dois lados, senhora Ndlovu, e os dois sofrem com os mesmos gigantes. Talvez a gente possa aprender juntos.
      토마스: 남대서양엔 양쪽 해안이 있죠, 은데들루 씨. 그리고 양쪽 다 같은 거인들 때문에 고생하고요. 함께 배울 수 있을지도 몰라요.
@@ -456,19 +456,19 @@
      토마스: 라지브.
 
 143. MENON: Hoje vocês deram à Índia o palco inteiro: a proposta, o nome, a liderança. Os jornais indianos vão falar disso por uma semana, e o meu ministro está muito, muito feliz.
-     메논: 오늘 당신들은 인도에 무대 전체를 줬어요. 제안, 이름, 주도권까지. 인도 신문들은 일주일 내내 이 얘기를 할 거고, 우리 장관은 아주, 아주 기뻐하고 있어요.
+     메논: 오늘 브라질은 인도에 무대 전체를 줬어요. 제안, 이름, 주도권까지. 인도 신문들은 일주일 내내 이 얘기를 할 거고, 우리 장관은 아주, 아주 기뻐하고 있어요.
 
 144. TOMÁS: A Índia mereceu.
      토마스: 인도는 그럴 자격이 있었죠.
 
 145. MENON: Tomás, nenhum país dá o palco de graça. Eu trabalho nisso há tempo demais pra acreditar em presente. Vocês nos deram o palco. O que querem em troca?
-     메논: 토마스, 무대를 공짜로 주는 나라는 없어요. 선물을 믿기엔 이 일을 너무 오래 했죠. 당신들은 우리한테 무대를 줬어요. 대가로 뭘 원하죠?
+     메논: 토마스, 무대를 공짜로 주는 나라는 없어요. 선물을 믿기엔 이 일을 너무 오래 했죠. 브라질은 우리한테 무대를 줬어요. 대가로 뭘 원하죠?
 
 146. TOMÁS: Um voto, Rajiv.
      토마스: 한 표요, 라지브.
 
 147. MENON: Um voto? Sobre o quê?
-     메논: 한 표요? 무엇에 대한?
+     메논: 한 표요? 뭐에 관한 거죠?
 
 148. TOMÁS: Ainda não sei. Mas vai ser em Nova York, mais tarde. E vai ser importante, daqueles que a gente lembra depois.
      토마스: 아직 몰라요. 하지만 뉴욕에서일 거예요, 나중에. 그리고 중요할 거예요. 두고두고 기억할 그런 표요.

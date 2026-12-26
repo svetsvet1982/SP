@@ -60,13 +60,13 @@
      토마스: 출력본이 몇 부 있었죠?
 
 014. TELES: Quatro, todas numeradas, como sempre. Uma pra chanceler, uma pra mim, uma pra Secretária-Geral e uma pra você. Eu mesmo distribuí, em mãos.
-     텔리스: 늘 그렇듯 번호 매긴 네 부요. 장관님, 저, 사무총장님, 그리고 당신. 제가 직접 손으로 나눠 드렸어요.
+     텔리스: 늘 그렇듯 번호 매긴 네 부요. 장관님, 저, 사무총장님, 그리고 랑제우 몫이요. 제가 직접 손으로 나눠 드렸어요.
 
 015. TOMÁS: E o Caio?
      토마스: 카이우는요?
 
 016. TELES: O Caio não recebeu. Foi você mesmo que pediu pra ele ficar fora dessa, lembra? Você disse que, depois de tudo, era melhor ele não chegar perto de nenhum papel sensível.
-     텔리스: 카이우는 안 받았어요. 이번엔 빼 달라고 한 게 바로 당신이잖아요, 기억나요? 그 모든 일 이후로 민감한 서류엔 가까이 안 가는 게 낫겠다고 했잖아요.
+     텔리스: 카이우는 안 받았어요. 이번엔 빼 달라고 한 게 바로 랑제우였잖아요, 기억나요? 그 모든 일 이후로 민감한 서류엔 가까이 안 가는 게 낫겠다고 했잖아요.
 
 017. LUÍZA: Então não foi o Caio.
      루이자: 그럼 카이우는 아니네요.
@@ -97,11 +97,11 @@
 025. HOLLIS: Eu sinto muito, de verdade. E Washington também, do jeito dela. Mas o fato é que esse memorando agora é veneno nos dois países, e ninguém quer ser visto bebendo veneno.
      홀리스: 진심으로 유감이에요. 워싱턴도 나름대로 그렇고요. 하지만 사실 이제 그 양해각서는 두 나라 모두에서 독이에요. 독을 마시는 모습을 보이고 싶은 사람은 없죠.
 
-026. TOMÁS: Talvez não. Talvez ainda dê pra tirar o veneno do copo. Me dá vinte e quatro horas.
+026. TOMÁS: Talvez não. Talvez ainda dê pra tirar o veneno do copo. Me dê vinte e quatro horas.
      토마스: 아닐 수도 있어요. 아직 잔에서 독을 빼낼 수 있을지도 모르죠. 24시간만 주세요.
 
 027. HOLLIS: O senhor sempre pede tempo.
-     홀리스: 당신은 늘 시간을 달라고 하네요.
+     홀리스: 랑제우 씨는 늘 시간을 달라고 하네요.
 
 028. TOMÁS: E sempre devolvo com juros.
      토마스: 그리고 늘 이자 붙여 돌려드리죠.
@@ -140,7 +140,7 @@
      텔리스: 지난번엔 다들 나라고 생각했잖아요. 넉 달 동안 내가 복도에 들어가면 사람들이 말을 멈췄어요. 그걸 다시 겪고 싶지 않아요.
 
 040. TOMÁS: Eu sei, Teles, e eu não esqueci como foi. E a Helena, se você quer saber a minha opinião, te deve um pedido de desculpas.
-     토마스: 알아요, 텔리스. 그게 어땠는지 안 잊었어요. 그리고 제 생각을 묻는다면, 엘레나가 당신한테 사과할 빚이 있죠.
+     토마스: 알아요, 텔리스. 그게 어땠는지 안 잊었어요. 그리고 제 생각을 묻는다면, 엘레나가 텔리스한테 사과를 해야죠.
 
 041. TELES: Ela pediu. Ontem, na sala dela, com a porta fechada. Foi a primeira vez em vinte anos que eu vi a Helena pedir desculpa a alguém.
      텔리스: 했어요. 어제, 자기 방에서 문 닫고요. 20년 만에 처음으로 엘레나가 누군가에게 사과하는 걸 봤어요.
@@ -152,16 +152,16 @@
      토마스: 사진 찍으셨어요?
 
 044. VERA: Não! Eu aprendi, Rangel. Eu aprendi da pior maneira, mas aprendi.
-     베라: 아니요! 배웠어요, 랑제우. 제일 나쁜 방식으로 배웠지만, 배웠다고요.
+     베라: 아니요! 배웠어요, 랑제우. 아주 호되게 배웠지만, 배웠다고요.
 
 045. LUÍZA: E a sua, Tomás?
-     루이자: 당신 건요, 토마스?
+     루이자: 토마스 건요?
 
 046. TOMÁS: Na gaveta trancada, aqui no depósito, desde sexta à tarde. A chave está com você.
-     토마스: 잠긴 서랍에요. 여기 창고에, 금요일 오후부터. 열쇠는 당신한테 있고.
+     토마스: 잠긴 서랍에요. 여기 창고에, 금요일 오후부터. 열쇠는 루이자가 갖고 있고.
 
 047. LUÍZA: Está lá. Acabei de conferir, agora mesmo, antes de você perguntar. Intacta, na mesma posição, com o clipe no mesmo lugar em que eu deixei.
-     루이자: 거기 있어요. 당신이 묻기 전에 방금 확인했어요. 그대로예요. 같은 자리에, 클립도 제가 둔 그 위치에.
+     루이자: 거기 있어요. 묻기 전에 방금 확인했어요. 그대로예요. 같은 자리에, 클립도 제가 둔 그 위치에.
 
 048. TOMÁS: Falta uma.
      토마스: 하나 남았네요.
@@ -182,7 +182,7 @@
      엘레나: 날 의심하는 거예요?
 
 054. TOMÁS: Eu desconfio de todo mundo que tem a chave de alguma coisa, Helena. Foi a senhora que me ensinou isso, no meu primeiro ano nesta casa.
-     토마스: 뭐든 열쇠를 가진 사람은 다 의심해요, 엘레나. 이 집에서의 제 첫해에 그걸 가르쳐 주신 게 사무총장님이잖아요.
+     토마스: 뭐든 열쇠를 가진 사람은 다 의심해요, 엘레나. 제가 이 집에 온 첫해에 그걸 가르쳐 주신 게 사무총장님이잖아요.
 
 055. HELENA: ...Ensinei.
      엘레나: ...가르쳤죠.
@@ -211,7 +211,7 @@
      토마스: 생각한 게 아니라 확인한 거야. 그건 달라. 난 모두를 확인해, 마리나. 확인할 필요가 없었으면 하는 사람까지도.
 
 063. MARINA: Você e as suas diferenças. Enquanto você verificava, eu passei a noite inteira investigando esse portal, com três xícaras de café e nenhuma ajuda.
-     마리나: 너랑 네 그 차이들. 네가 확인하는 동안 난 커피 세 잔 마시면서 아무 도움 없이 밤새 그 사이트를 조사했어.
+     마리나: 또 그 '다르다' 타령이지. 네가 확인하는 동안 난 커피 세 잔 마시면서 아무 도움 없이 밤새 그 사이트를 조사했어.
 
 064. TOMÁS: E?
      토마스: 그래서?
@@ -271,7 +271,7 @@
      토마스: 그건 말 못 해. 지금은 안 되고, 기자한테는 안 돼. 그게 너라도.
 
 083. MARINA: Então não é sua. Se fosse sua, você diria na hora, sem pensar. Você nunca protegeu a si mesmo, Tomás. Só protege os outros.
-     마리나: 그럼 네 건 아니네. 네 거면 생각도 안 하고 바로 말했겠지. 넌 자기 자신을 감싼 적이 없잖아, 토마스. 남들만 감싸지.
+     마리나: 그럼 네 건 아니네. 네 거면 생각도 안 하고 바로 말했겠지. 넌 너 자신을 감싼 적이 없잖아, 토마스. 남들만 감싸지.
 
 084. TOMÁS: Você me conhece bem demais.
      토마스: 넌 날 너무 잘 알아.
@@ -360,7 +360,7 @@
      토마스: 하루 서른 명이라. 그럼 질문은 누가 사본을 가졌냐가 아니라 누가 여길 다녀갔냐로 바뀌네요. 명단 있으세요?
 
 112. HELENA: Tenho. E vou entregar à delegada, hoje mesmo, como manda o procedimento. Não a você, Tomás. Nesta casa, quem investiga não pode ser quem está sendo investigado ao lado de mim.
-     엘레나: 있어요. 그리고 절차대로 오늘 바로 경정한테 줄 거예요. 당신 말고요, 토마스. 이 집에선 나와 나란히 조사받는 사람이 조사하는 사람이 될 수는 없어요.
+     엘레나: 있어요. 그리고 절차대로 오늘 바로 경정한테 줄 거예요. 토마스한테 말고요. 이 집에선 나와 나란히 조사받는 사람이 조사하는 사람이 될 수는 없어요.
 
 113. TOMÁS: Justo.
      토마스: 공정하네요.
@@ -380,7 +380,7 @@
 118. VERA: Rangel, o Planalto quer cancelar o memorando. Dizem que agora ele é tóxico e que ninguém vai querer defender um texto que já nasceu como escândalo.
      베라: 랑제우, 대통령실이 양해각서를 취소하고 싶어 해요. 이제 독이 됐고, 이미 스캔들로 태어난 글을 아무도 변호하고 싶어 하지 않을 거래요.
 
-119. TOMÁS: Não cancela, chanceler. Publica.
+119. TOMÁS: Não cancele, chanceler. Publique.
      토마스: 취소하지 마세요, 장관님. 공개하세요.
 
 120. VERA: Publicar? Ele já foi publicado, Rangel. Pelo portal, pra quem quiser ver. O país inteiro já leu, ou pelo menos já leu a manchete, que é o que importa.
@@ -411,7 +411,7 @@
      홀리스: 상관들이 싫어하겠죠. 그러고 나서 받아들일 거예요. 결국 대안은 양해각서 전체를 잃는 거고, 그건 훨씬 더 싫어할 테니까요.
 
 129. HOLLIS: O senhor transforma todo vazamento numa vitrine. Eu ainda não sei se isso é genial ou perigoso.
-     홀리스: 당신은 모든 유출을 쇼윈도로 바꾸네요. 그게 천재적인 건지 위험한 건지 아직 모르겠어요.
+     홀리스: 랑제우 씨는 모든 유출을 쇼윈도로 바꾸네요. 그게 천재적인 건지 위험한 건지 아직 모르겠어요.
 
 130. TOMÁS: É a única coisa que funciona contra quem vive de escuro. Luz não prende ninguém, mas espanta muita gente.
      토마스: 어둠으로 먹고사는 사람한텐 그것만 통하니까요. 빛이 누굴 잡아들이진 않지만, 많은 사람을 쫓아내죠.
@@ -430,7 +430,7 @@
 134. TOMÁS: Algum conhecido?
      토마스: 아는 이름 있어요?
 
-135. PRATES: Vários. Mas um me chamou atenção: o senador Lacerda esteve lá na quinta-feira. Oficialmente, pra uma "visita de cortesia" da comissão.
+135. PRATES: Vários. Mas um me chamou a atenção: o senador Lacerda esteve lá na quinta-feira. Oficialmente, pra uma "visita de cortesia" da comissão.
      프라치스: 여럿이요. 그런데 하나가 눈에 띄었어요. 라세르다 의원이 목요일에 거기 왔었어요. 공식적으로는 위원회 "예방"이라고.
 
 136. LUÍZA: Na quinta. Um dia antes da versão de sexta. Pela minha experiência, isso não costuma ser coincidência.

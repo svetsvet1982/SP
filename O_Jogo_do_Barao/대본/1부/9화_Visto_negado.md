@@ -34,7 +34,7 @@
 005. PRATES: Olho por olho. Só que, no meio disso, a cooperação ficou parada, cega dos dois olhos, e quem agradece é o crime.
      프라치스: 눈에는 눈이죠. 근데 그 사이에서 공조는 멈췄어요. 두 눈이 다 멀었고, 고마워하는 건 범죄 조직이고요.
 
-006. DITO: Desde que os americanos chamaram o PCC de terrorista, ninguém mais conversa com ninguém. Parece briga de vizinho por causa de muro, doutor. Eu já vi muita dessa.
+006. DITO: Desde que os americanos chamaram o PCC de terrorista, ninguém mais conversa com ninguém. Parece briga de vizinho por causa de muro, doutor. Eu já vi muitas dessas.
      디투: 미국이 PCC를 테러 조직이라고 부른 뒤로 아무도 서로 얘기를 안 해요. 꼭 담장 때문에 싸우는 이웃 같아요, 박사님. 그런 건 많이 봤죠.
 
 007. TOMÁS: Eles chamam de terrorista. A gente chama de crime organizado. E, enquanto a gente discute o nome, o crime continua muito bem organizado.
@@ -68,7 +68,7 @@
      디투: 체스 두는 그 미국 사람한테 전화하시게요?
 
 017. TOMÁS: Vou. Mas do telefone de mesa, do jeito oficial. O da lata fica dormindo.
-     토마스: 할 거예요. 책상 전화로, 공식적으로요. 통에 든 건 재워 두고.
+     토마스: 걸 거예요. 책상 전화로, 공식적으로요. 통에 든 건 재워 두고.
 
 018. PRATES: Ele não vai confirmar nada, Rangel. Prisão sob sigilo não se confirma. Nem pra aliado, nem pra imprensa, nem pra mãe do preso.
      프라치스: 아무것도 확인 안 해 줄 거예요, 랑제우. 비공개 체포는 확인 안 해요. 동맹한테도, 언론한테도, 수감자 어머니한테도요.
@@ -109,7 +109,7 @@
      토마스: 알죠. 그래서 하필 이 별명을 모른다는 게 이상하네요. 지난 10년 돈세탁 보고서마다 나오는 이름인데.
 
 030. WHITCOMB: Meu amigo, o assunto de vistos está acima do meu salário. Isso eu posso dizer, e é só isso que eu posso dizer.
-     휘트컴: 내 친구, 비자 문제는 내 직급으론 어림없는 일이에요. 그건 말해 줄 수 있어요. 말할 수 있는 건 그게 다고요.
+     휘트컴: 이봐요, 친구. 비자 문제는 내 직급으론 어림없는 일이에요. 그건 말해 줄 수 있어요. 말할 수 있는 건 그게 다고요.
 
 031. TOMÁS: Eu não perguntei de vistos.
      토마스: 비자는 안 물어봤는데요.
@@ -127,7 +127,7 @@
      프라치스: 수감자를 모르는 사람은 그걸 비자랑 엮지 않죠. 그건 수감자를 깔고 앉아 있는 사람이나 하는 짓이에요.
 
 036. TOMÁS: Exato. O Cambista está preso. E os americanos estão usando ele como moeda.
-     토마스: 맞아요. 캄비스타는 잡혀 있어요. 그리고 미국은 그를 협상 카드로 쓰고 있고요.
+     토마스: 맞아요. 캄비스타는 잡혀 있어요. 그리고 미국은 그 사람을 협상 카드로 쓰고 있고요.
 
 037. LUÍZA: Moeda pra quê?
      루이자: 무슨 협상 카드요?
@@ -312,7 +312,7 @@
      토마스: 해요.
 
 097. ARANGO: Por que você quer tanto esses livros? Não é só pelo PCC. Eu vejo na sua cara, e eu não preciso de dados da DEA pra isso.
-     아랑구: 왜 그렇게 그 장부를 원해요? PCC 때문만은 아니잖아요. 얼굴에 써 있어요. 그걸 보는 데 DEA 데이터는 필요 없죠.
+     아랑구: 왜 그렇게 그 장부를 원해요? PCC 때문만은 아니잖아요. 얼굴에 쓰여 있어요. 그걸 보는 데 DEA 데이터는 필요 없죠.
 
 098. TOMÁS: Porque um avião saiu de uma fazenda em Mato Grosso numa noite de outubro.
      토마스: 10월 어느 밤에 마투그로수의 한 농장에서 비행기가 떴거든요.
@@ -325,7 +325,7 @@
 
 ### 절정·반전 (101~130) — 배와 장부의 교환
 
-101. PRATES: Dados do Solimões pra um adido estrangeiro, sem ordem judicial? Rangel, você sabe o que está pedindo? Se isso vaza, quem responde a sindicância sou eu, não você.
+101. PRATES: Dados do Solimões pra um adido estrangeiro, sem ordem judicial? Rangel, você sabe o que está pedindo? Se isso vaza, quem responde à sindicância sou eu, não você.
      프라치스: 법원 명령 없이 외국 협력관한테 솔리몽이스 데이터를 주라고요? 랑제우, 무슨 부탁인지 알아요? 이게 새면 감찰받는 건 당신이 아니라 나예요.
 
 102. TOMÁS: Sei. Estou pedindo pra senhora trocar barcos por nomes.
@@ -335,7 +335,7 @@
      프라치스: 그 배 데이터가 엉뚱한 손에 들어가면요?
 
 104. LUÍZA: A gente filtra antes. Tira as embarcações da Marinha, dos ribeirinhos que levam farinha e peixe, dos barcos de turismo, tudo que for gente comum.
-     루이자: 그 전에 걸러 내면 돼요. 해군 선박, 밀가루랑 생선 실어 나르는 강변 주민 배, 관광선, 평범한 사람들 배는 전부 빼고요.
+     루이자: 그 전에 걸러 내면 돼요. 해군 선박, 카사바 가루랑 생선 실어 나르는 강변 주민 배, 관광선, 평범한 사람들 배는 전부 빼고요.
 
 105. LUÍZA: Sobram só as que já estão nos nossos relatórios de suspeita. Que, aliás, a Colômbia vai investigar de qualquer jeito, com ou sem a gente.
      루이자: 그럼 이미 우리 의심 목록에 있는 배만 남아요. 그런데 그 배들은 우리가 있든 없든 콜롬비아가 어차피 수사할 거고요.
@@ -362,10 +362,10 @@
      엘레나: 경정님, 그거 거의 랑제우 말투였어요.
 
 113. PRATES: Ele é contagioso. Igual gripe.
-     프라치스: 저 사람은 전염돼요. 감기처럼.
+     프라치스: 저 사람은 전염성이 있어요. 감기처럼.
 
-114. DITO: Doutor, chegou um motoqueiro lá na portaria, todo apressado, com um envelope. E em cima do envelope está escrito só uma palavra: "arepa".
-     디투: 박사님, 경비실에 오토바이 배달원이 왔어요. 엄청 급하게요. 봉투를 하나 들고 왔는데, 봉투 위에 딱 한 단어만 써 있어요. "아레파".
+114. DITO: Doutor, chegou um motoqueiro lá na portaria, todo apressado, com um envelope. E em cima do envelope está escrita só uma palavra: "arepa".
+     디투: 박사님, 경비실에 오토바이 배달원이 왔어요. 엄청 급하게요. 봉투를 하나 들고 왔는데, 봉투 위에 딱 한 단어만 쓰여 있어요. "아레파".
 
 115. LUÍZA: Já? Ele disse amanhã à noite.
      루이자: 벌써요? 내일 밤이라더니.
@@ -426,7 +426,7 @@
 133. TOMÁS: Justo o PCC, que eles mesmos chamaram de terrorista. Eles montaram a armadilha e agora o pé que está dentro é o do próprio protegido.
      토마스: 하필 자기들이 테러 조직이라고 부른 PCC라니. 덫은 자기들이 놓았는데, 지금 거기 걸린 발은 자기들이 보호하는 사람 발이에요.
 
-134. LUÍZA: Calma. Tem um nome ainda. Na coluna de quem autorizou o pagamento.
+134. LUÍZA: Calma. Ainda tem um nome. Na coluna de quem autorizou o pagamento.
      루이자: 잠깐만요. 이름이 하나 더 있어요. 지급 승인자 칸에.
 
 135. TOMÁS: Quem?
@@ -445,7 +445,7 @@
      디투: 숨 쉬어요, 아가씨. 진짜 영상 속 대통령처럼요, 기억나요? 말하기 전에 숨을 쉬었잖아요. 그걸 보고 진짜인 줄 알았죠.
 
 140. LUÍZA: "Solicitante". Aqui. Leio exatamente como está.
-     루이자: "요청자". 여기요. 써 있는 그대로 읽을게요.
+     루이자: "요청자". 여기요. 쓰여 있는 그대로 읽을게요.
 
 141. LUÍZA: "Solicitante: G. Sena, tesoureiro, Comitê Bastos Presidente. Contato via escritório Faria Lima."
      루이자: 「요청자: G. 세나, 회계책임자, 바스투스 대선 캠프. 연락은 파리아 리마 사무소 경유.」

@@ -78,7 +78,7 @@
      루이자: 일곱 시 정각이요. 엘레나 사무총장님이 당신도 오래요. 그리고 딱 하나 부탁했어요. 먼저 말하지 말라고요. 제 말 아니고 그분 말이에요.
 
 020. TOMÁS: Eu nunca falo primeiro. Só falo melhor.
-     토마스: 난 먼저 말한 적 없어요. 더 잘 말할 뿐이지.
+     토마스: 난 먼저 말한 적 없어요. 더 잘 말할 뿐이죠.
 
 ### 장면1 (021~060) — 대통령실 비상회의
 
@@ -94,7 +94,7 @@
 024. CAIO: Prova? Eles se recusam a reconhecer a eleição e, na mesma semana, aparece um áudio desses do nada. Precisa desenhar? Precisa de mais o quê?
      카이우: 증거요? 저쪽이 선거 승인을 거부하는데, 같은 주에 이런 음성이 갑자기 튀어나왔어요. 그림을 그려 드려야 해요? 뭐가 더 필요해요?
 
-025. VERA: O Caio tem um ponto, Helena. Gostando ou não, o povo quer ouvir que alguém de fora atacou a gente. Isso une o país.
+025. VERA: O Caio não está de todo errado, Helena. Gostando ou não, o povo quer ouvir que alguém de fora atacou a gente. Isso une o país.
      베라: 카이우 말에도 일리가 있어요, 엘레나. 좋든 싫든, 국민은 외부에서 우릴 공격했다는 말을 듣고 싶어 해요. 그게 나라를 하나로 묶죠.
 
 026. TOMÁS: E se não foi alguém de fora?
@@ -106,7 +106,7 @@
 028. TOMÁS: Hoje é exatamente dia de sutileza. Se a gente acusar a CIA sem prova e depois a prova apontar pra outro lado, perde Miami e perde a cara.
      토마스: 오늘이야말로 섬세해야 할 날이야. 증거 없이 CIA를 탓했는데 나중에 증거가 딴 데를 가리키면, 마이애미도 잃고 체면도 잃어.
 
-029. VERA: Miami já está perdida, Rangel. Você ouviu o áudio? Depois disso, ninguém nesse país vai acreditar em reconhecimento americano nenhum, nem que venha assinado.
+029. VERA: Miami já está perdida, Rangel. O senhor ouviu o áudio? Depois disso, ninguém nesse país vai acreditar em reconhecimento americano nenhum, nem que venha assinado.
      베라: 마이애미는 이미 물 건너갔어요, 랑제우. 음성 들었죠? 그걸 듣고 나면 이 나라에서 미국의 승인을 믿을 사람은 없어요. 서명해서 보내 줘도요.
 
 030. HELENA: A não ser que a gente prove que o áudio é falso. Rápido, com método, e sem gritar.
@@ -190,7 +190,7 @@
 056. TOMÁS: Caio, por que você quer tanto que seja a CIA?
      토마스: 카이우, 넌 왜 그렇게 CIA였으면 좋겠어?
 
-057. CAIO: Eu não quero nada, irmão. Eu quero que o presidente pareça forte, só isso. Num dia desses, parecer forte é metade do trabalho.
+057. CAIO: Eu não quero nada, irmão. Eu quero que o presidente pareça forte, só isso. Num dia como esse, parecer forte é metade do trabalho.
      카이우: 난 아무것도 안 바라, 형제. 대통령이 강해 보였으면 할 뿐이야. 이런 날엔 강해 보이는 게 일의 절반이라고.
 
 058. TOMÁS: Forte é ter razão depois. Não gritar antes.
@@ -255,7 +255,7 @@
 077. DITO: Doutor, o seu celular pessoal. Número americano de novo.
      디투: 박사님, 개인 휴대폰이요. 또 미국 번호예요.
 
-078. WHITCOMB: Tomás. Eu vou ser curto. Isso foi muito feio.
+078. WHITCOMB: Tomás. Eu vou ser breve. Isso foi muito feio.
      휘트컴: 토마스. 짧게 할게요. 이건 정말 추했어요.
 
 079. TOMÁS: O áudio? Concordo. É falso, Daniel.
@@ -286,12 +286,12 @@
      토마스: 그럼 그 테이블에 세 번째 사람이 있었던 거예요, 대니얼.
 
 088. WHITCOMB: No parque não tinha ninguém. Só pombos.
-     휘트컴: 공원엔 아무도 없었어요. 비둘기뿐이었지.
+     휘트컴: 공원엔 아무도 없었어요. 비둘기뿐이었죠.
 
 089. TOMÁS: Talvez um pombo tivesse um microfone.
      토마스: 비둘기 한 마리가 마이크를 갖고 있었을지도 모르죠.
 
-090. WHITCOMB: Ou o seu bolso. Eu não vou dizer mais nada por telefone, você entende por quê. Cuide do seu telefone, meu amigo. Eu cuido do meu.
+090. WHITCOMB: Ou o seu bolso. Eu não vou dizer mais nada por telefone, você entende por quê. Cuida do seu telefone, meu amigo. Eu cuido do meu.
      휘트컴: 아니면 당신 주머니가요. 전화로는 더 말 안 할게요, 왜인지 알죠. 휴대폰 조심해요, 내 친구. 난 내 거 챙길 테니.
 
 091. LUÍZA: O que ele disse?
@@ -318,15 +318,15 @@
 098. DITO: Vixe Maria. O microfone tava andando com o doutor esse tempo todo, no carro, no almoço, no banheiro...
      디투: 세상에. 마이크가 그동안 박사님이랑 같이 다닌 거네요. 차에도, 점심 자리에도, 화장실에도...
 
-099. LUÍZA: Calma, seu Dito. Ainda é hipótese, e hipótese não é prova. Vou precisar de quarenta minutos com esse aparelho, sem ninguém respirando no meu pescoço.
-     루이자: 진정하세요, 디투 아저씨. 아직 가설이고, 가설은 증거가 아니에요. 이 기계랑 40분이 필요해요. 아무도 제 뒤에서 목을 빼고 지켜보지 않는 상태로요.
+099. LUÍZA: Calma, seu Dito. Ainda é hipótese, e hipótese não é prova. Vou precisar de quarenta minutos com esse aparelho, sem ninguém respirando no meu cangote.
+     루이자: 진정하세요, 디투 아저씨. 아직 가설이고, 가설은 증거가 아니에요. 이 기계랑 40분이 필요해요. 아무도 제 등 뒤에서 들여다보지 않는 데서요.
 
 100. TOMÁS: A gente tem cinquenta até o prazo da chanceler.
      토마스: 장관 기한까지 50분 남았어요.
 
 ### 절정·반전 (101~130) — 부인하지 않는 부인
 
-101. HELENA: Tempo esgotando. O que vocês têm?
+101. HELENA: O tempo tá acabando. O que vocês têm?
      엘레나: 시간 다 돼 가요. 뭐가 있어요?
 
 102. TOMÁS: Prova técnica de que o áudio é falso. E uma proposta pro presidente.
@@ -393,7 +393,7 @@
      엘레나: 당신 안을 골랐어요. CIA 얘기도 없이. 카이우는 아무 말 없이 방을 나갔어요. 장관님한테도 한마디 안 하고요.
 
 123. LUÍZA: Tomás. Terminei o seu celular.
-     루이자: 토마스. 당신 휴대폰 다 봤어요.
+     루이자: 토마스. 휴대폰 다 봤어요.
 
 124. TOMÁS: E?
      토마스: 그래서요?

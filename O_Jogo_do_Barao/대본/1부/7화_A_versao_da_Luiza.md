@@ -23,7 +23,7 @@
      토마스: 파울루 브리투 블로그에 숫자가 나왔어요. 대통령 여덟 명. 이 시간이면 벌써 에스플라나다 휴대폰마다 다 돌았을 거예요.
 
 002. LUÍZA: Oito. O meu.
-     루이자: 여덟. 내 거네요.
+     루이자: 여덟. 제 거네요.
 
 003. HELENA: O seu, Luíza. O único oito que existia.
      엘레나: 당신 거예요, 루이자. 세상에 하나뿐인 8이었죠.
@@ -99,11 +99,11 @@
 026. TOMÁS: Dei a todos. Inclusive à Secretária-Geral e a mim mesmo.
      토마스: 모두에게 줬습니다. 사무총장님한테도, 저 자신한테도요.
 
-027. VERA: Isso não melhora nada. Você me fez de suspeita, na minha própria casa, como se eu fosse uma estagiária qualquer.
-     베라: 그런다고 나아지는 건 없어요. 날 용의자로 만들었잖아요. 내 부처에서, 무슨 인턴 다루듯이.
+027. VERA: Isso não melhora nada. Você me tratou como suspeita, na minha própria casa, como se eu fosse uma estagiária qualquer.
+     베라: 그런다고 나아지는 건 없어요. 날 용의자 취급했잖아요. 내 부처에서, 무슨 인턴 다루듯이.
 
-028. TOMÁS: Fiz todos de suspeitos, chanceler. É o único jeito de inocentar alguém. Se só um é suspeito, ninguém consegue provar nada a favor dele.
-     토마스: 모두를 용의자로 만들었습니다, 장관님. 누군가의 결백을 밝히려면 그 방법뿐이에요. 용의자가 한 명뿐이면 그 사람에게 유리한 건 아무것도 증명할 수 없거든요.
+028. TOMÁS: Tratei todos como suspeitos, chanceler. É o único jeito de inocentar alguém. Se só um é suspeito, ninguém consegue provar nada a favor dele.
+     토마스: 모두를 똑같이 용의자로 대했습니다, 장관님. 누군가의 결백을 밝히려면 그 방법뿐이에요. 용의자가 한 명뿐이면 그 사람에게 유리한 건 아무것도 증명할 수 없거든요.
 
 029. VERA: E agora? Washington leu que o Brasil blefou com oito presidentes. O secretário Reardon vai entrar na reunião de quinta rindo.
      베라: 그래서 이제 어쩌죠? 워싱턴은 브라질이 대통령 여덟 명으로 블러핑했다고 읽었어요. 리어든 장관은 목요일 회담에 웃으면서 들어오겠죠.
@@ -258,13 +258,13 @@
      토마스: 블로그가 신빙성 주려고 두 번째 장 사진을 올렸어요. 모서리 봐요, 여기 아래. 주머니에 넣었던 것처럼 접힌 자국이 선명해요.
 
 079. LUÍZA: O meu não tem dobra. Nunca dobrei. Eu odeio papel dobrado.
-     루이자: 내 건 접힌 데가 없어요. 접은 적이 없어요. 전 접힌 종이 질색이에요.
+     루이자: 제 건 접힌 데가 없어요. 접은 적이 없어요. 전 접힌 종이 질색이에요.
 
 080. TOMÁS: Então existem duas cópias do oito. A sua, lisa. E outra, dobrada.
      토마스: 그럼 8이 두 장 있는 거예요. 반듯한 당신 거. 그리고 접힌 다른 하나.
 
 081. DITO: Impressora do corredor? Aquela tem memória de elefante, doutor. Lembra de tudo, só não lembra de funcionar quando a gente precisa.
-     디투: 복도 프린터요? 그건 코끼리 기억력을 가졌어요, 박사님. 다 기억해요. 우리가 필요할 때 작동하는 것만 빼고요.
+     디투: 복도 프린터요? 그건 코끼리처럼 기억력이 좋아요, 박사님. 다 기억해요. 우리가 필요할 때 작동하는 것만 빼고요.
 
 082. TOMÁS: Como assim, Dito?
      토마스: 무슨 뜻이에요, 디투?
@@ -315,7 +315,7 @@
      루이자: 토마스. 왜 날 도와줘요?
 
 098. TOMÁS: Porque se não foi você, alguém quer que pareça que foi. E isso me interessa mais do que o vazamento em si. Quem arma um culpado sempre deixa as digitais na armação.
-     토마스: 당신이 아니라면, 누군가 당신처럼 보이길 원하는 거니까요. 난 그게 유출 자체보다 더 궁금해요. 누명을 씌우는 사람은 늘 그 함정에 지문을 남기거든요.
+     토마스: 당신이 아니라면, 누군가 당신 짓처럼 보이게 하려는 거니까요. 난 그게 유출 자체보다 더 궁금해요. 누명을 씌우는 사람은 늘 그 함정에 지문을 남기거든요.
 
 099. LUÍZA: E se fui eu?
      루이자: 만약 제가 했다면요?
@@ -353,7 +353,7 @@
      제페르송: 패널 재출력엔 사용자가 안 남아요. 익명이에요. 그래서 그 기능이 싫은 거고요. 끄자고 몇 번을 요청했는지 몰라요. 근데 아무도 결재를 안 해 줘요. 여기선 보안은 늘 내일 문제예요.
 
 110. LUÍZA: Mas prova que existiram duas cópias. E que a segunda não foi minha. Isso já muda a história.
-     루이자: 하지만 두 장이 있었다는 건 증명되죠. 두 번째는 제 게 아니라는 것도. 그것만으로도 얘기가 달라져요.
+     루이자: 하지만 두 장이 있었다는 건 증명되죠. 두 번째는 제 것이 아니라는 것도. 그것만으로도 얘기가 달라져요.
 
 111. TOMÁS: Prova que existiram duas. Não prova quem pegou a segunda.
      토마스: 두 장이 있었다는 건 증명되죠. 두 번째를 누가 가져갔는지는 아니고요.
@@ -386,15 +386,15 @@
      토마스: 어제 오후에 그 계정 누가 썼어요?
 
 121. JEFFERSON: A conta é uma só. A senha fica num papel na portaria, escrita à mão. Todo visitante usa a mesma, e ela não muda há anos, nem quando troca o governo.
-     제페르송: 계정은 하나뿐이에요. 비밀번호는 정문 경비실에 손글씨로 적힌 종이에 있고요. 방문자는 다 같은 걸 쓰는데, 몇 년째, 정권이 바뀌어도 안 바뀌었어요.
+     제페르송: 계정은 하나뿐이에요. 비밀번호는 정문 경비실에 손글씨로 적힌 종이에 있고요. 방문자는 다 같은 걸 쓰고요. 그 비밀번호는 몇 년째 그대로예요. 정권이 바뀌어도요.
 
 122. DITO: Num papel na portaria. Igual no tempo do Azeredo. Ministro troca, governo troca, o papelzinho da portaria fica. Nada muda nesta casa.
-     디투: 경비실 종이에. 아제레두 장관 시절이랑 똑같네. 장관이 바뀌고 정부가 바뀌어도 경비실 그 쪽지는 그대로예요. 이 집은 바뀌는 게 없어요.
+     디투: 경비실 종이에. 아제레두 장관 시절이랑 똑같네요. 장관이 바뀌고 정부가 바뀌어도 경비실 그 쪽지는 그대로예요. 이 집은 바뀌는 게 없어요.
 
 123. LUÍZA: Então a pessoa que apagou o rastro veio do Planalto. Ou quer que pareça que veio.
      루이자: 그럼 흔적을 지운 사람은 대통령실에서 왔어요. 아니면 그렇게 보이고 싶은 거거나.
 
-124. TOMÁS: Quem queria te incriminar imprimiu a sua cópia de novo. Quem queria se esconder apagou o histórico. São dois gestos, com duas intenções diferentes.
+124. TOMÁS: Quem queria incriminar você imprimiu a sua cópia de novo. Quem queria se esconder apagou o histórico. São dois gestos, com duas intenções diferentes.
      토마스: 당신을 엮으려는 사람이 당신 사본을 다시 뽑았고, 숨으려는 사람이 기록을 지웠어요. 행동이 둘이고, 의도도 둘이에요.
 
 125. LUÍZA: Pode ser a mesma pessoa.
@@ -445,7 +445,7 @@
      루이자: 받아 줄게요. 커피 한 잔으로. 창고 커피 말고 좋은 걸로.
 
 140. DITO: Ei! O meu café é ótimo. Trinta e sete anos coando café nesta casa e ninguém nunca reclamou na minha frente.
-     디투: 저기요! 내 커피 훌륭하거든요. 이 집에서 37년 커피 내렸는데, 내 앞에서 불평한 사람은 한 명도 없었어요.
+     디투: 저기요! 제 커피 훌륭하거든요. 이 집에서 37년 커피 내렸는데, 제 앞에서 불평한 사람은 한 명도 없었어요.
 
 141. TOMÁS: Dito, a senha dos visitantes fica na portaria. A portaria tem um livro, não tem?
      토마스: 디투, 방문자 비밀번호가 경비실에 있다면서요. 경비실엔 방문 대장이 있잖아요?

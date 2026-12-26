@@ -63,7 +63,7 @@
 014. VERA: Os seus cinco minutos. Antes da minha reunião. Não me envergonhe, Rangel, porque se você errar lá dentro, quem paga a conta lá fora sou eu.
      베라: 당신의 5분이죠. 내 회담 전의. 날 망신시키지 마요, 랑제우. 당신이 안에서 틀리면 밖에서 값을 치르는 건 나니까.
 
-015. TOMÁS: Se eu envergonhar, a senhora diz que nunca me conheceu.
+015. TOMÁS: Se eu envergonhar a senhora, é só dizer que nunca me conheceu.
      토마스: 망신시키면 저를 모른다고 하시면 됩니다.
 
 016. VERA: Eu já ensaiei essa frase.
@@ -120,7 +120,7 @@
      토마스: 공개된 한 페이지를 보여 주는 거죠. 뭘 결론 내릴지는 그쪽 문제고요.
 
 033. HELENA: Boa sorte. E lembra: você é um diplomata de segunda classe diante de um secretário de Estado. Ele pode simplesmente olhar o relógio e ir embora.
-     엘레나: 행운을 빌어요. 그리고 잊지 마요. 당신은 국무장관이랑 한 방에 있는 2등 외교관일 뿐이에요. 그쪽은 그냥 시계 보고 나가 버려도 돼요.
+     엘레나: 행운을 빌어요. 그리고 잊지 마요. 당신은 국무장관 앞에 선 2등급 외교관일 뿐이에요. 그쪽은 그냥 시계 보고 나가 버려도 돼요.
 
 034. TOMÁS: Com um documento de primeira classe no bolso, Helena. E, numa sala dessas, quem tem o melhor papel nem sempre é quem tem o maior cargo.
      토마스: 주머니엔 1등급 문서가 있고요, 엘레나. 그리고 그런 방에선 제일 높은 사람이 늘 제일 좋은 패를 쥐고 있는 건 아니죠.
@@ -245,7 +245,7 @@
      리어든: 누가요?
 
 074. TOMÁS: A mesma rede que pagou o deepfake com uma empresa de Delaware. E foi o seu próprio Tesouro, secretário, que ajudou a descobrir que essa rede é brasileira, e não americana.
-     토마스: 델라웨어 회사로 딥페이크 값을 낸 바로 그 조직입니다. 그리고 그 조직이 미국이 아니라 브라질 쪽이라는 걸 밝히는 데 도운 게 바로 장관님 재무부였죠.
+     토마스: 델라웨어 회사로 딥페이크 값을 낸 바로 그 조직입니다. 그리고 그 조직이 미국이 아니라 브라질 쪽이라는 걸 밝히는 데 도움을 준 게 바로 장관님 재무부였죠.
 
 075. REARDON: Então eu decidi abrir uma avaliação com base numa frase falsa.
      리어든: 그럼 난 가짜 문장을 근거로 검토에 들어가기로 결정한 셈이군요.
@@ -271,7 +271,7 @@
 082. TOMÁS: Tecnicamente, um país que ajuda a investigar um ataque a uma eleição está respeitando essa eleição.
      토마스: 기술적으로, 선거 공격 수사를 돕는 나라는 그 선거를 존중하고 있는 겁니다.
 
-083. REARDON: Os Estados Unidos não "reconhecem" eleições, senhor Rangel. Reconhecemos governos, quando precisa, e mesmo isso a gente evita. Isso não é linguagem nossa.
+083. REARDON: Os Estados Unidos não "reconhecem" eleições, senhor Rangel. Reconhecemos governos, quando é preciso, e mesmo isso a gente evita. Isso não é linguagem nossa.
      리어든: 미국은 선거를 "승인"하지 않아요, 랑제우 씨. 필요할 때 정부를 승인하긴 하지만, 그것도 웬만하면 피하죠. 그건 우리 표현이 아니에요.
 
 084. TOMÁS: Eu sei. Então não use a palavra. Use outra. "Respeito" basta.
@@ -432,7 +432,7 @@
      토마스: 명예로운 무승부죠. 두 킹 다 서 있잖아요. 그리고 아무도 집에 가서 어떻게 졌는지 해명할 필요가 없고요.
 
 135. WHITCOMB: Cuidado, meu amigo. Hoje você ganhou uma frase, mas quem escreveu aquela frase falsa ainda está na sua casa, e provavelmente sentado perto de você.
-     휘트컴: 조심해요, 내 친구. 오늘 당신은 문장 하나를 얻었지만, 그 가짜 문장을 쓴 사람은 아직 당신네 집에 있어요. 아마 당신 가까이 앉아 있을 거고요.
+     휘트컴: 조심해요, 친구. 오늘 당신은 문장 하나를 얻었지만, 그 가짜 문장을 쓴 사람은 아직 당신네 집에 있어요. 아마 당신 가까이 앉아 있을 거고요.
 
 136. TOMÁS: Eu sei, Daniel.
      토마스: 알아요, 대니얼.

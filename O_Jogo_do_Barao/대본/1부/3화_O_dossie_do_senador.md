@@ -44,7 +44,7 @@
      디투: 박사님, 봉투가 왔어요. 상원에서요. 양복 입은 청년이 직접 들고 왔는데, 수령증도 안 기다리고 가 버리더라고요.
 
 009. TOMÁS: Do Senado? Eu nunca recebi nada do Senado, Dito. Nem convite de Natal, nem cartão de aniversário, nada. Isso não é bom sinal.
-     토마스: 상원에서요? 상원에서 뭘 받아 본 적이 없는데요, 디투. 성탄 카드도, 생일 카드도, 아무것도요. 이건 좋은 징조가 아니에요.
+     토마스: 상원에서요? 상원에서 뭘 받아 본 적이 없는데요, 디투. 성탄절 초대장도, 생일 카드도, 아무것도요. 이건 좋은 징조가 아니에요.
 
 010. LUÍZA: Abre.
      루이자: 열어 봐요.
@@ -71,7 +71,7 @@
      토마스: 그럼 둘 중 뭔지 알아 올게요. 돌아와서 말씀드리죠.
 
 018. HELENA: Dito, você leva ele. E espera na porta do Anexo.
-     엘레나: 디투, 당신이 데려다줘요. 별관 입구에서 기다리고.
+     엘레나: 디투, 이 사람 좀 데려다줘요. 별관 입구에서 기다리고.
 
 019. DITO: Positivo, doutora. Igual no tempo do Azeredo. Motor ligado, olho no retrovisor e rádio desligado, que é pra ouvir quem chega.
      디투: 알겠습니다, 사무총장님. 아제레두 장관 시절처럼요. 시동 걸어 두고, 백미러 보고, 누가 오는지 들리게 라디오는 꺼 두고요.
@@ -177,7 +177,7 @@
 052. TOMÁS: E a segunda coisa?
      토마스: 두 번째는요?
 
-053. LACERDA: Esse seu núcleo novo no subsolo, que todo mundo acha que é segredo. Quero saber o que vocês acharam sobre o voo. Só isso, nada demais.
+053. LACERDA: Esse seu núcleo novo no subsolo, que todo mundo acha que é segredo. Quero saber o que vocês descobriram sobre o voo. Só isso, nada demais.
      라세르다: 다들 비밀인 줄 아는, 지하에 새로 생긴 그 전담반 말이야. 비행기에 대해 뭘 알아냈는지 알고 싶어. 그것뿐이야, 별것 아니지.
 
 054. TOMÁS: Que voo, senador?
@@ -222,7 +222,7 @@
      루이자: 다 말해 봐요. 안 마신 커피부터.
 
 067. TOMÁS: Ele tem uma nota da corregedoria sobre Genebra. Sem assinatura. Diz que eu entreguei a posição brasileira, e recomenda me afastar em silêncio, sem processo.
-     토마스: 제네바 건 감찰 메모를 갖고 있어요. 서명 없이. 내가 브라질 입장을 넘겼다고 써 있고, 징계 절차 없이 조용히 날 치우라고 권고하고 있어요.
+     토마스: 제네바 건 감찰 메모를 갖고 있어요. 서명 없이. 내가 브라질 입장을 넘겼다고 쓰여 있고, 징계 절차 없이 조용히 날 치우라고 권고하고 있어요.
 
 068. LUÍZA: E entregou?
      루이자: 넘겼어요?
@@ -252,7 +252,7 @@
      프라치스: 그럴 리가요. 그건 사무총장실에서만 나온 얘기예요.
 
 077. LUÍZA: Quem estava lá? Você, eu, a doutora Helena, a delegada e a chanceler.
-     루이자: 거기 누가 있었죠? 당신, 나, 엘레나 사무총장님, 경정님, 그리고 장관님.
+     루이자: 거기 누가 있었죠? 당신, 저, 엘레나 사무총장님, 경정님, 그리고 장관님.
 
 078. PRATES: Cinco pessoas. De novo cinco.
      프라치스: 다섯 명이네요. 또 다섯 명.
@@ -311,7 +311,7 @@
 096. PRATES: Mais uma coisa sobre a fazenda do primo. Puxei os registros da pista.
      프라치스: 사촌 농장 얘기 하나 더요. 활주로 기록을 뽑아 봤어요.
 
-097. PRATES: Nos últimos seis meses, quarenta voos. Quase todos pro norte. Roraima e fronteira com a Guiana. Pra uma fazenda no Mato Grosso, isso é uma rota no mínimo muito curiosa.
+097. PRATES: Nos últimos seis meses, quarenta voos. Quase todos pro norte. Roraima e fronteira com a Guiana. Pra uma fazenda em Mato Grosso, isso é uma rota no mínimo muito curiosa.
      프라치스: 지난 6개월간 비행 40회. 거의 다 북쪽이에요. 호라이마하고 가이아나 국경. 마투그로수에 있는 농장치고는, 아무리 좋게 봐도 아주 묘한 노선이죠.
 
 098. TOMÁS: Pra uma fazenda de soja, é muito voo pro lado errado.
@@ -338,7 +338,7 @@
      토마스: 아닙니다, 장관님. 이번엔 아닙니다. 2년 전 제네바 조사 재개를 요청합니다. 저에 관한 겁니다. 서면으로, 제 이름과 서명을 넣어서요.
 
 105. VERA: O senhor quer ser investigado de novo? Hoje? Justo hoje? Olha, isso facilita muito a minha vida. O senhor praticamente se entregou de bandeja.
-     베라: 다시 조사받고 싶다고요? 오늘? 하필 오늘? 이거 내 일을 아주 쉽게 해 주는데요. 제 발로 쟁반에 올라앉은 셈이네요.
+     베라: 다시 조사받고 싶다고요? 오늘? 하필 오늘? 이거 내 일을 아주 쉽게 해 주는데요. 아주 제 발로 걸어 들어오셨네요.
 
 106. TOMÁS: Facilita. Mas antes a senhora precisa saber por quê.
      토마스: 쉬워지시겠죠. 하지만 먼저 이유를 아셔야 합니다.
@@ -460,7 +460,7 @@
      토마스: 그럼 아시겠네요. 의원님이 가진 그 메모가 이제 범죄 증거라는 걸.
 
 145. LACERDA: Prova é o que um juiz aceita, meu filho, nem mais nem menos. E juízes, como todo mundo nesta cidade, também tomam café. Às vezes, até do meu, sabia?
-     라세르다: 증거란 판사가 받아들이는 거야, 젊은이. 더도 덜도 아니고. 그리고 판사들도 이 도시 사람들처럼 커피를 마시지. 가끔은 내 커피도, 알고 있었나?
+     라세르다: 증거란 판사가 받아들이는 거야, 젊은이. 더도 덜도 아니고. 그리고 판사들도 이 도시 사람들처럼 커피를 마시지. 가끔은 내 커피까지 말이야. 알고 있었나?
 
 146. TOMÁS: O meu, ele não vai tomar.
      토마스: 제 커피는 안 마실 겁니다.

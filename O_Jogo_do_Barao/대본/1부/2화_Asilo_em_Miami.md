@@ -42,10 +42,10 @@
      루이자: 그럼 친구분은 우리가 세 번째 인용을 보고 있는 걸 어떻게 알았을까요?
 
 008. TOMÁS: Talvez ele só tenha lido a matéria com atenção. A terceira é a mais explosiva, quer dizer, é justamente a que um assessor do Planalto, com faro político, ia notar primeiro.
-     토마스: 그냥 기사를 꼼꼼히 읽었을 수도 있죠. 세 번째가 제일 폭발적이니까요. 그러니까, 정치 감각 있는 대통령실 보좌관이라면 제일 먼저 눈에 띌 대목이에요.
+     토마스: 그냥 기사를 꼼꼼히 읽었을 수도 있죠. 세 번째가 제일 폭발적이니까요. 그러니까, 정치 감각 있는 대통령실 보좌관이라면 제일 먼저 알아챌 대목이에요.
 
 009. LUÍZA: Ontem ele disse que só leu o resumo, lembra? "Quem tem tempo pra oitenta páginas." E gente que só lê resumo não fica contando citação.
-     루이자: 어제는 요약본만 읽었다면서요, 기억나요? "80페이지 읽을 시간이 어딨어." 요약본만 읽는 사람은 인용 순서 같은 거 안 세요.
+     루이자: 어제는 요약본만 읽었다면서요, 기억나요? "80페이지 읽을 시간이 어딨어." 요약본만 읽는 사람은 인용 같은 거 하나하나 안 세요.
 
 010. TOMÁS: Você quer que eu ligue pra ele e pergunte?
      토마스: 내가 전화해서 물어보길 바라요?
@@ -140,10 +140,10 @@
      토마스: 외람되지만 장관님, 강경 성명이야말로 그 사람이 원하는 겁니다.
 
 040. VERA: O senhor de novo. Explique.
-     베라: 또 당신이군요. 설명해 보세요.
+     베라: 또 그쪽이군요. 설명해 보세요.
 
 041. TOMÁS: Ele disse "perseguido", chanceler. Essa é a palavra-chave de tudo. Se o governo grita, ele ganha a prova que não tinha. Cada adjetivo nosso vira mais um anexo no processo dele.
-     토마스: 그 사람은 "박해"라고 했습니다, 장관님. 그게 모든 것의 핵심어예요. 정부가 소리를 지르면 없던 증거가 생기는 거죠. 우리가 쓰는 형용사 하나하나가 그 사람 소송의 첨부 자료 하나가 더 되는 겁니다.
+     토마스: 그 사람은 "박해"라고 했습니다, 장관님. 그게 모든 것의 핵심어예요. 정부가 소리를 지르면 없던 증거가 생기는 거죠. 우리가 쓰는 형용사 하나하나가 그 사람 소송에 첨부 자료로 하나씩 더 붙는 겁니다.
 
 042. VERA: E se o governo fica calado, parece fraco.
      베라: 정부가 가만있으면 약해 보이고요.
@@ -161,7 +161,7 @@
      엘레나: 인정하긴 싫지만 이 사람 말이 맞아요, 장관님. 미국 망명은 법원을 거쳐요. 그리고 법원은 성명 따위에 감동하지 않죠.
 
 047. TOMÁS: Então vamos trocar a pergunta. Não é "como trazer ele de volta".
-     토마스: 그러니 질문을 바꿉시다. "어떻게 그를 데려오나"가 아니라,
+     토마스: 그러니 질문을 바꿉시다. "어떻게 그 사람을 데려오나"가 아니라,
 
 048. TOMÁS: É "em que história um juiz americano vai acreditar".
      토마스: "미국 판사가 어떤 이야기를 믿을까"입니다.
@@ -179,7 +179,7 @@
      토마스: 선거는 일요일에 끝났습니다, 장관님. 이제 봐야 할 사람은 판사예요.
 
 053. VERA: Cuidado com o tom, Rangel. O senhor ainda está na minha lista de sexta-feira.
-     베라: 말조심해요, 랑제우. 당신은 아직 내 금요일 명단에 있어요.
+     베라: 말조심해요, 랑제우. 아직 내 금요일 명단에 올라 있어요.
 
 054. TOMÁS: Eu sei. Por isso preciso acertar esta.
      토마스: 압니다. 그래서 이번 건 꼭 맞혀야 하고요.
@@ -268,7 +268,7 @@
      토마스: 징계 절차를 밟았죠. 누구는 영웅이라 했고, 누구는 무책임하다 했어요. 솔직히 양쪽 다 조금씩은 맞았고요.
 
 082. TOMÁS: Eu vi o carro passar na frente da padaria, bem cedinho. Nunca esqueci a cara dele: cansado, sujo de estrada, com medo, mas com uma certeza que eu, até hoje, nunca tive.
-     토마스: 그 차가 이른 아침에 빵집 앞을 지나가는 걸 봤어요. 그 사람 얼굴을 잊을 수가 없어요. 지치고, 길 먼지를 뒤집어쓰고, 겁에 질렸지만, 나는 지금까지도 가져 본 적 없는 확신이 있었죠.
+     토마스: 그 차가 이른 아침에 빵집 앞을 지나가는 걸 봤어요. 그 사람 얼굴을 잊을 수가 없어요. 지치고, 길 먼지를 뒤집어쓰고, 겁에 질렸지만, 나는 지금까지도 가져 본 적 없는 확신이 서려 있었죠.
 
 083. LUÍZA: Bonita história, de verdade. Mas a gente não tem carro nem embaixada em Miami. E eu duvido que o Bastos aceite carona.
      루이자: 좋은 이야기네요, 진심으로요. 근데 우린 마이애미에 차도 대사관도 없잖아요. 바스투스가 차를 얻어 탈 것 같지도 않고요.
@@ -298,7 +298,7 @@
      루이자: 그러니까 우리가 내는 답변은 전부 기록에 남는다는 거죠.
 
 092. TOMÁS: Fica. Pra imprensa, pro Congresso americano e pra qualquer juiz de asilo ler.
-     토마스: 남죠. 언론도, 미국 의회도, 어느 망명 판사도 읽을 수 있게.
+     토마스: 남죠. 언론도, 미국 의회도, 어떤 망명 판사든 읽을 수 있게.
 
 093. LUÍZA: Uma resposta completa, então. Em inglês. Com cada audiência, cada advogado, cada recurso, cada prazo cumprido. Tipo assim, a biografia judicial dele inteirinha.
      루이자: 그럼 완전한 답변서네요. 영어로. 공판 하나하나, 변호인 하나하나, 항소 하나하나, 지켜진 기한 하나하나까지. 말하자면 그 사람의 재판 일대기 전부요.
@@ -310,7 +310,7 @@
      루이자: 그건 일주일짜리 작업인데요.
 
 096. TOMÁS: A gente tem vinte e quatro horas. E um revisor de inglês que não dorme.
-     토마스: 우린 24시간 있어요. 그리고 잠 안 자는 영어 검수자도 하나 있고요.
+     토마스: 우리한텐 24시간 있어요. 그리고 잠 안 자는 영어 검수자도 하나 있고요.
 
 097. BIA: Pai? Desculpa ligar no trabalho, é que eu tô no intervalo. Você tá na televisão de novo? Uma menina da minha sala disse que viu.
      비아: 아빠? 일하는데 전화해서 미안. 지금 쉬는 시간이라서. 아빠 또 텔레비전에 나와? 우리 반 애가 봤대.
@@ -461,7 +461,7 @@
      토마스: 8시 55분이면 난 아직 여기서 루이자랑 인용문을 대조하고 있었어요. 디투도 여기 있었으니 확인해 줄 수 있고요.
 
 145. PRATES: Eu sei. Por isso liguei pro senhor primeiro. Antes de ligar pra chanceler.
-     프라치스: 알아요. 그래서 장관님보다 당신한테 먼저 전화한 거예요.
+     프라치스: 알아요. 그래서 장관님보다 랑제우 씨한테 먼저 전화한 거예요.
 
 146. TOMÁS: Obrigado, delegada. Acho.
      토마스: 고맙습니다, 경정님. 아마도요.

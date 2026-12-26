@@ -84,7 +84,7 @@
 021. TOMÁS: Até Miami? A cúpula do G20 é em dezembro. Isso é daqui a pouquinho, e a senhora tá falando como se fosse uma reunião de departamento.
      토마스: 마이애미 전까지요? G20 정상회의는 12월인데요. 코앞이잖아요. 그런데 무슨 부서 회의 얘기하듯 말씀하시네요.
 
-022. HELENA: Seis semanas. Até lá, Washington precisa dizer, com todas as letras, que respeita a nossa eleição. Porque o presidente não pode chegar em Miami sem essa frase.
+022. HELENA: Seis semanas. Até lá, Washington precisa dizer, com todas as letras, que respeita a nossa eleição. Porque o presidente não pode chegar a Miami sem essa frase.
      엘레나: 6주예요. 그때까지 워싱턴이 우리 선거를 존중한다고, 분명한 말로 밝히게 해야 해요. 대통령이 그 한 문장 없이 마이애미에 갈 수는 없으니까.
 
 023. TOMÁS: Isso não é trabalho de protocolo. É trabalho de chanceler.
@@ -130,13 +130,13 @@
      엘레나: 장관님, 이쪽은 토마스 랑제우예요. 보고서 번역을 검수했습니다.
 
 037. VERA: Ah, então é o senhor. O marido da jornalista.
-     베라: 아, 당신이군요. 그 기자 남편.
+     베라: 아, 그럼 그쪽이군요. 그 기자 남편.
 
 038. TOMÁS: Ex-marido, chanceler. Faz quatro anos.
      토마스: 전남편입니다, 장관님. 4년 됐습니다.
 
 039. VERA: Para os americanos, isso é detalhe, senhor Rangel. Casado, separado, tanto faz. Eles já perguntaram o seu nome, e eu não gostei nada do tom da pergunta.
-     베라: 미국 사람들한텐 그런 건 사소해요, 랑제우 씨. 결혼했든 갈라섰든 상관없죠. 벌써 당신 이름을 물어봤어요. 그런데 묻는 말투가 영 마음에 안 들더군요.
+     베라: 미국 사람들한텐 그런 건 사소해요, 랑제우 씨. 결혼했든 갈라섰든 상관없죠. 벌써 랑제우 씨 이름을 물어봤어요. 그런데 묻는 말투가 영 마음에 안 들더군요.
 
 040. TOMÁS: Já? Então alguém deu o meu nome antes de o jornal sair.
      토마스: 벌써요? 그럼 누가 신문 나오기 전에 제 이름을 줬다는 거네요.
@@ -163,7 +163,7 @@
      토마스: 외람되지만 장관님, 이 방 밖의 누군가는 이미 알고 있습니다.
 
 048. VERA: Helena, eu preciso de um nome até sexta. Um nome pra imprensa, entendeu? Não precisa ser bonito. Precisa ser convincente.
-     베라: 엘레나, 금요일까지 이름 하나가 필요해요. 언론에 줄 이름, 알겠죠? 그럴듯하게 예쁠 필요는 없어요. 설득력만 있으면 돼요.
+     베라: 엘레나, 금요일까지 이름 하나가 필요해요. 언론에 줄 이름, 알겠죠? 보기 좋을 필요는 없어요. 설득력만 있으면 돼요.
 
 049. HELENA: A senhora vai ter um nome. Mas vai ser o nome certo.
      엘레나: 이름은 드릴게요. 하지만 맞는 이름일 거예요.
@@ -207,10 +207,10 @@
      디투: 지하에 오신 걸 환영합니다, 박사님. 책상 닦아 놨어요, 거의 다요. 구석에 쌓인 건 안 건드렸어요. 거긴 누구 건지 아무도 모르는 서류라서요.
 
 062. TOMÁS: Isso aqui é um arquivo morto, Dito.
-     토마스: 여긴 폐기 문서 창고잖아요, 디투.
+     토마스: 여긴 죽은 문서 창고잖아요, 디투.
 
 063. DITO: Morto, não, doutor. Dormindo. Tem telegrama aqui do tempo do Barão, tudo amarelinho, que ninguém abre faz anos. Se papel falasse, essa sala não calava a boca.
-     디투: 폐기라뇨, 박사님. 자고 있는 거죠. 남작님 시절 전문도 있어요. 다 누렇게 바래서 몇 년째 아무도 안 열어 본 거요. 종이가 말을 할 줄 알면 이 방은 입을 다물 날이 없을 거예요.
+     디투: 죽다뇨, 박사님. 자고 있는 거죠. 남작님 시절 전문도 있어요. 다 누렇게 바래서 몇 년째 아무도 안 열어 본 거요. 종이가 말을 할 줄 알면 이 방은 입을 다물 날이 없을 거예요.
 
 064. LUÍZA: Você deve ser o tradutor. Luíza Ferraz, Abin. Eu escrevi aquele relatório.
      루이자: 당신이 그 번역가군요. 루이자 페하스, ABIN이에요. 그 보고서, 제가 썼어요.
@@ -294,7 +294,7 @@
      토마스: 그러려면 유출된 문서를 직접 본 유일한 사람이랑 얘기해야겠네요.
 
 091. LUÍZA: A sua ex-mulher. Ela não vai te contar a fonte.
-     루이자: 당신 전처요. 출처는 절대 안 알려 줄 텐데요.
+     루이자: 전 부인분이요. 출처는 절대 안 알려 줄 텐데요.
 
 092. TOMÁS: Não vou pedir a fonte. Vou fazer outra pergunta.
      토마스: 출처는 안 물어요. 다른 질문을 할 거예요.
@@ -326,7 +326,7 @@
 ### 절정·반전 (101~130) — 친구의 방문, 그리고 세 번째 인용
 
 101. MARINA: Tomás, a Bia viu o jornal. Ela perguntou se você tá encrencado, e eu, sinceramente, não soube o que responder pra ela.
-     마리나: 토마스, 비아가 신문 봤어. 아빠 곤란해진 거냐고 묻더라. 솔직히 나도 뭐라고 대답해야 할지 모르겠더라.
+     마리나: 토마스, 비아가 신문 봤어. 아빠 곤란해진 거냐고 묻더라. 솔직히 나도 뭐라고 대답해야 할지 몰랐어.
 
 102. TOMÁS: Fala pra ela que o pai dela tá trabalhando. Só isso.
      토마스: 아빠는 일하는 중이라고 전해 줘. 그것만.
