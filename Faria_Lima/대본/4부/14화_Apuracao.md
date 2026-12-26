@@ -11,7 +11,7 @@
 > - 문법 포인트: 가정 과거완료 *Você teria sido uma grande política*, 미래 가정 *Ganhando ou perdendo*, 관계사 *aquele que sabe...*
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Apuração encerrada.* / *Consultor bom é aquele que sabe a hora de ir embora.* / *Qual é o problema de verdade?*
-> - 복선 회수: 1부 1화 시그니처 대사 · 1부 조이레이카 「Café primeiro, crise depois」 · 1부 김 여사의 복주머니 · 2부 네우자·발지르 · 10화 도나 시다 · 6화 다비의 공 · 11화 「1헤알마다 이름이 있다」 · 12화 주란지르의 조카 · 13화 카이우의 문자
+> - 복선 회수: 1부 1화 시그니처 대사 · 1부 조이레이카 「Café primeiro, crise depois」 · 1부 김 여사의 복주머니 · 2부 네우자·발지르 · 10화 도나 시다 · 6화 다비의 공 · 11화 「1헤알마다 이름이 있다」 · 12화 주란지르의 조카 · 13화 카이우의 문자 · 3부 13화 호드리구 「Da próxima vez, vamos ver o que você vai vender」(109~110턴)
 > - 복선 설치: 없음 (시리즈 종료)
 
 ### 등장인물
@@ -373,11 +373,11 @@
 108. ZULEICA: Ainda não, porque são oito e meia, e crise só chega às nove.
     조이레이카: 아직요. 여덟 시 반이잖아요. 위기는 아홉 시에나 와요.
 
-109. ERNESTO: Saiu no jornal, e você aparece na foto de costas, descendo do palco.
-    에르네스투: 신문에 났소. 무대에서 내려가는 뒷모습으로 사진에 나왔더군.
+109. ERNESTO: O Rodrigo mandou o jornal com a sua foto de costas e um bilhete: "E então, o que você vendeu?"
+    에르네스투: 호드리구가 당신 뒷모습 사진이 실린 신문을 보내왔소. 쪽지도 있더군. "그래서, 뭘 팔았어요?"
 
-110. HELENA: É a foto certa, porque consultor sai de costas.
-    엘레나: 제대로 된 사진이네요. 컨설턴트는 뒷모습으로 나가니까요.
+110. HELENA: Responda que nada, Ernesto, porque consultor sai de costas e de mãos vazias.
+    엘레나: 아무것도 안 팔았다고 답해 주세요, 에르네스투. 컨설턴트는 뒷모습으로, 빈손으로 나가니까요.
 
 111. ERNESTO: Auditor não tem amigo, tem evidência. Mas hoje eu abro uma exceção e lhe dou os parabéns.
     에르네스투: 감사인은 친구가 없소, 증거가 있을 뿐이오. 하지만 오늘은 예외를 두고 축하하겠소.

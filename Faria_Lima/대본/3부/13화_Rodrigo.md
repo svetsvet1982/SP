@@ -12,7 +12,7 @@
 > - 규칙: 지문(narração) 없음. 전 화 100% 「화자명: 대사」. 1턴 25단어 이내. 단문 나열을 피하고 접속사·관계절로 이어진 문장 위주.
 > - 핵심 표현: *Ninguém saiu machucado.* / *Eu não estou à venda.* / *Foi por isso que eu saí.*
 > - 복선 회수: 1부 1화 「O cliente compra certeza, não dúvida」 · 1부 14화 「Você vai voltar」 · 12화 카이우의 문자와 조이레이카의 조건
-> - 복선 설치: 카이우 「정치권에서 제안을 받았다」(→14화, 4부 4화) · 호드리구의 마지막 말 「Da próxima vez, vamos ver o que você vai vender」(다음엔 당신이 뭘 팔지 두고 봅시다 — 119턴 엘레나가 전함, →4부)
+> - 복선 설치: 카이우 「정치권에서 제안을 받았다」(→14화, 4부 4화) · 호드리구의 마지막 말 「Da próxima vez, vamos ver o que você vai vender」(다음엔 당신이 뭘 팔지 두고 봅시다 — 119턴 엘레나가 전함, →4부 14화)
 
 ### 등장인물
 - HELENA — Lupa 공동 창업자, 39세 (주인공)
