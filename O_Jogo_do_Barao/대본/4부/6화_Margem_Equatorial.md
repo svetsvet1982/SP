@@ -45,7 +45,7 @@
      토마스: 그 사람이 지금 뭘 팔고 있는지. 판 거 말고요. 과거는 알 만큼 알아요. 모자란 건 지금 하고 있는 장사를 이해하는 거죠.
 
 009. LUÍZA: Então eu tenho uma notícia. O leilão de blocos de petróleo na Foz do Amazonas é quinta-feira, e tem coisa ali que não fecha.
-     루이자: 그럼 소식이 있어요. 아마존 하구 석유 광구 입찰이 목요일인데, 거기 아귀가 안 맞는 게 있어요.
+     루이자: 그럼 전할 소식이 있어요. 아마존 하구 석유 광구 입찰이 목요일인데, 거기 아귀가 안 맞는 게 있어요.
 
 010. TOMÁS: A Margem Equatorial.
      토마스: 적도 연안이군요.
@@ -83,7 +83,7 @@
 ### 장면1 (021~060) — 경쟁자가 사라지는 입찰
 
 021. REGINA: Rangel. A Luíza me disse que você queria ver os documentos do leilão. Você está afastado, sabia? Formalmente, eu nem deveria estar falando com você.
-     헤지나: 랑제우. 루이자 말로는 당신이 입찰 서류를 보고 싶어 한다던데요. 정지 상태인 거 알죠? 공식적으로는 이렇게 얘기하는 것조차 안 되는 거예요.
+     헤지나: 랑제우. 루이자 말로는 입찰 서류를 보고 싶어 한다던데요. 직무정지 상태인 거 알죠? 공식적으로는 이렇게 얘기하는 것조차 안 되는 거예요.
 
 022. TOMÁS: Sei, doutora. Por isso eu vim pela porta dos fundos, sem crachá, sem agenda e sem pedir café, pra não deixar rastro na portaria.
      토마스: 압니다, 국장님. 그래서 뒷문으로 왔어요. 출입증도, 일정도 없이, 커피도 안 청하고요. 안내 데스크에 흔적 안 남기려고.
@@ -149,7 +149,7 @@
      루이자: 포기한 세 곳도 같은 걸 받았을까요?
 
 043. DELANEY: Eu perguntei pros colegas, discretamente, num jantar. Duas receberam, cada uma com o seu esqueleto no armário. A terceira não quis dizer, o que, no nosso meio, já é uma resposta.
-     델라니: 동료들한테 저녁 자리에서 슬쩍 물어봤어요. 두 곳이 받았대요. 각자 감춰 둔 치부를 가지고. 세 번째는 말하길 꺼리더군요. 우리 업계에선 그게 곧 대답이죠.
+     델라니: 동료들한테 저녁 자리에서 슬쩍 물어봤어요. 두 곳이 받았대요. 각자 자기 치부가 담긴 걸로. 세 번째는 말하길 꺼리더군요. 우리 업계에선 그게 곧 대답이죠.
 
 044. TOMÁS: Então não foi pressão ambiental. Foi chantagem vestida de ambientalismo, o que é pior, porque usa uma causa verdadeira pra esconder um interesse falso.
      토마스: 그럼 환경 압박이 아니었네요. 환경주의로 위장한 공갈이었죠. 그게 더 나빠요. 진짜 대의를 이용해서 가짜 이해관계를 숨기니까요.
@@ -188,7 +188,7 @@
      델라니: 외교관님, 시간이 없으니 단도직입적으로 말씀드리죠. 우리 회사는 내일 아침에 결정해요. 자료집이 나가면 우리도 나가요. 유럽에서 그런 그림을 버틸 미국 이사회는 없어요.
 
 056. TOMÁS: E se o dossiê não valer mais nada?
-     토마스: 그 자료집이 더는 아무 가치가 없어진다면요?
+     토마스: 그 자료집이 더는 아무 가치도 없게 된다면요?
 
 057. DELANEY: Como assim?
      델라니: 무슨 뜻이죠?
@@ -225,7 +225,7 @@
 067. EDMILSON: A gente decidindo? Isso nunca aconteceu, nem com governo, nem com empresa, nem com ONG. Sempre vem alguém de fora decidir por nós e depois vai embora, e quem fica com o problema somos nós.
      에드밀송: 우리가 정한다고요? 그런 적은 한 번도 없었어요. 정부도, 회사도, NGO도. 늘 밖에서 누가 와서 우리 대신 정하고는 떠나 버리고, 문제는 우리한테 남죠.
 
-068. BECKER: Herr Rangel. O fundo das florestas tropicais pode receber esse dinheiro sem problema nenhum. Ele já tem regras pra conselhos indígenas, aprovadas e testadas. Não seria preciso inventar a roda.
+068. BECKER: Herr Rangel. O fundo das florestas tropicais pode receber esse dinheiro sem problema nenhum. Ele já tem regras pra conselhos indígenas, aprovadas e testadas. Não seria preciso reinventar a roda.
      베커: 랑제우 씨. 열대우림 기금이 그 돈을 문제없이 받을 수 있어요. 승인되고 검증된 원주민 위원회 규정이 이미 있거든요. 바퀴를 새로 발명할 필요가 없어요.
 
 069. TOMÁS: Então não precisa criar nada, nem lei nova, nem órgão novo. Só ligar o leilão ao fundo que já existe.
@@ -240,7 +240,7 @@
 072. TOMÁS: Três coisas. Primeira: quem ganhar deposita uma parte da receita no fundo, todo ano, vinculada à produção. Quanto mais petróleo sair, mais dinheiro entra pro mangue.
      토마스: 세 가지요. 첫째, 낙찰자는 수익 일부를 매년 기금에 넣는다. 생산량에 연동해서. 석유가 많이 나올수록 맹그로브로 가는 돈도 많아지는 거죠.
 
-073. TOMÁS: Segunda: o conselho do fundo na foz tem maioria de indígenas e pescadores locais. Não consulta, não audiência pública. Voto.
+073. TOMÁS: Segunda: o conselho do fundo na foz tem maioria de indígenas e pescadores locais. Nada de consulta, nada de audiência pública. Voto.
      토마스: 둘째, 하구 기금 위원회는 원주민과 현지 어민이 다수를 차지한다. 자문도 아니고 공청회도 아니고, 표결권이요.
 
 074. TOMÁS: Terceira: todo concorrente declara o beneficiário final, a pessoa de carne e osso que fica com o lucro. Nome e CPF. Ou passaporte.
@@ -262,7 +262,7 @@
      델라니: "멕시코만에 기름을 쏟은 석유사, 이제 아마존 맹그로브에 돈을 대다." 외교관님, 그건 우리 이사회가 삽니다. 웃으면서 사죠. 돈을 주고라도 갖고 싶은 헤드라인이에요.
 
 080. LUÍZA: A chantagem só funciona se vocês tiverem vergonha. Se vocês contarem primeiro, ela morre, porque não sobra nada pra ser revelado.
-     루이자: 공갈은 당신들이 부끄러워할 때만 통해요. 먼저 털어놓으면 죽죠. 폭로할 게 하나도 안 남으니까요.
+     루이자: 공갈은 그쪽이 부끄러워할 때만 통해요. 먼저 털어놓으면 죽죠. 폭로할 게 하나도 안 남으니까요.
 
 081. TOMÁS: Chantagem só funciona no escuro, Luíza tem razão. A gente não vai negociar com ela nem fugir dela. A gente acende a luz.
      토마스: 공갈은 어둠 속에서만 통해요. 루이자 말이 맞아요. 우린 공갈과 협상하지도, 피하지도 않을 거예요. 불을 켜는 거죠.
@@ -408,7 +408,7 @@
      토마스: 산호초가 스스로를 지켰어요, 추장님. 여러분 생각을 물어볼 사람이 필요했을 뿐이죠. 몇 세기 동안 아무도 안 했던 일을요.
 
 128. EDMILSON: O senhor perguntou.
-     에드밀송: 당신이 물어봤죠.
+     에드밀송: 선생님이 물어보셨죠.
 
 129. TOMÁS: A Luíza perguntou. Eu só copiei a pergunta.
      토마스: 루이자가 물어봤어요. 전 그 질문을 따라 했을 뿐이고.

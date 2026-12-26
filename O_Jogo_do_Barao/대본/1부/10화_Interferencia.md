@@ -474,5 +474,5 @@
 149. LUÍZA: Então ele já desconfia que a gente tem os livros do Cambista. Ou, pelo menos, que naquele envelope da arepa tinha alguma coisa que ele não queria que a gente visse.
      루이자: 그럼 그 사람은 우리가 캄비스타 장부를 가졌다는 걸 벌써 눈치챈 거네요. 적어도 그 아레파 봉투 안에 우리가 보면 안 될 뭔가가 들어 있었다는 건요.
 
-150. TOMÁS: Ou alguém já contou pra ele. Do mesmo jeito que contaram das três palavras.
-     토마스: 아니면 누가 벌써 말해 줬거나요. 그 세 단어를 말해 줬던 것처럼.
+150. TOMÁS: Ou alguém já contou pra ele. Do mesmo jeito que contaram das quatro palavras.
+     토마스: 아니면 누가 벌써 말해 줬거나요. 그 네 단어를 말해 줬던 것처럼.

@@ -47,7 +47,7 @@
      루이자: 이카바루라. 금광 마을이에요. 금하고 다이아몬드.
 
 010. TOMÁS: E por que passar pelo Brasil? Ikabarú tem estrada própria, pelo que eu lembro do mapa.
-     토마스: 왜 브라질을 거쳐야 하죠? 제가 기억하는 지도로는 이카바루에 자기 길이 있는데.
+     토마스: 왜 브라질을 거쳐야 하죠? 제 기억으론 지도상 이카바루로 가는 길이 따로 있는데요.
 
 011. VERA: Segundo eles, a estrada venezuelana pra lá caiu no terremoto, houve um deslizamento enorme, e agora só se chega pelo nosso lado.
      베라: 그쪽 말로는 거기로 가는 베네수엘라 길이 지진 때 무너졌대요. 큰 산사태가 났고, 이제 우리 쪽으로만 갈 수 있다는군요.
@@ -82,7 +82,7 @@
 ### 장면1 (021~060) — 연료통 속의 무게
 
 021. PRATES: Bom dia. Cheguei agora de Brasília, direto do aeroporto. A doutora Helena pediu que eu viesse dar uma olhada pessoalmente.
-     프라치스: 안녕하세요. 방금 브라질리아에서 공항에서 곧장 왔어요. 엘레나 사무총장님이 직접 가서 보라고 하셔서요.
+     프라치스: 안녕하세요. 방금 브라질리아에서 왔어요. 공항에서 곧장요. 엘레나 사무총장님이 직접 가서 보라고 하셔서요.
 
 022. TOMÁS: Delegada. Bem-vinda ao Norte. Aqui não tem lata de biscoito, mas tem mistério.
      토마스: 경정님. 북부에 온 걸 환영해요. 여긴 비스킷 통은 없지만 미스터리는 있어요.
@@ -121,7 +121,7 @@
      프라치스: 수은이 이카바루로 안 갈 수도 있죠.
 
 034. TOMÁS: Fica no caminho, então. Cai do caminhão antes de chegar.
-     토마스: 그럼 가는 길에 떨군다. 도착하기 전에 트럭에서 내리는 거군요.
+     토마스: 그럼 도중에 남는 거군요. 도착하기 전에 트럭에서 빠지는 거죠.
 
 035. PRATES: Exato. A estrada passa perto da Terra Indígena Yanomami, onde o garimpo ilegal, apesar de todas as operações, nunca parou de verdade.
      프라치스: 바로 그거예요. 그 길이 야노마미 원주민 보호구역 근처를 지나요. 단속을 그렇게 해도 불법 금 채굴이 실제로 멈춘 적 없는 곳이죠.
@@ -142,7 +142,7 @@
      알리니: 거의 다 밖에서요. 가이아나, 베네수엘라. 온갖 방법으로 국경을 넘어왔어요. 병으로, 탱크로, 배낭으로, 가끔은 식료품 사이에 끼워서.
 
 041. TOMÁS: E agora pode entrar em caminhão-tanque com escolta militar e carimbo humanitário.
-     토마스: 그리고 이제는 군 호위와 인도주의 도장을 단 탱크로리로 들어올 수 있게 됐네요.
+     토마스: 그리고 이제는 군 호위를 받고 인도주의 도장을 찍은 탱크로리로 들어올 수 있게 됐네요.
 
 042. LUÍZA: O carimbo humanitário é o disfarce perfeito, e eles sabem disso. Ninguém quer ser o país que barrou remédio, ainda mais com câmera ligada.
      루이자: 인도주의 도장은 완벽한 위장이에요. 그쪽도 알고요. 의약품을 막은 나라가 되고 싶은 사람은 없죠. 카메라가 돌아가고 있으면 더더욱.
@@ -160,7 +160,7 @@
      토마스: 문이 둘인데 둘 다 같은 나쁜 데로 통하네요. 누군가 공들여 우리 앞에 차려 놓은 선택이죠.
 
 047. VERA: Então qual é a terceira porta, Rangel? Você sempre tem uma, nem que seja uma janela no fundo da casa.
-     베라: 그럼 세 번째 문은 뭐예요, 랑제우? 당신은 늘 하나 있잖아요. 집 뒤쪽 창문이라도요.
+     베라: 그럼 세 번째 문은 뭐예요, 랑제우? 늘 하나쯤은 있잖아요. 집 뒤쪽 창문이라도요.
 
 048. TOMÁS: Ainda não sei, chanceler, e prefiro não inventar. Primeiro eu preciso ver se a delegada tem razão, porque sem isso qualquer porta é chute.
      토마스: 아직 모르겠습니다, 장관님. 지어내고 싶지도 않고요. 우선 경정님 말이 맞는지 봐야 해요. 그게 없으면 어떤 문이든 찍기니까요.
@@ -180,7 +180,7 @@
 053. VERA: Porque é.
      베라: 느리니까요.
 
-054. TOMÁS: Por isso funciona, chanceler. A melhor mentira é a que todo mundo já acredita, porque ninguém pensa em conferir.
+054. TOMÁS: Por isso funciona, chanceler. A melhor mentira é aquela em que todo mundo já acredita, porque ninguém pensa em conferir.
      토마스: 그래서 먹히는 겁니다, 장관님. 최고의 거짓말은 다들 이미 믿고 있는 거죠. 아무도 확인해 볼 생각을 안 하니까요.
 
 055. HELENA: E se o caminhão de amostra for limpo?
@@ -206,17 +206,17 @@
 061. RIVAS: Um caminhão de amostra? Hermano, a burocracia brasileira é famosa no continente inteiro, todo mundo comenta, mas assim já é demais.
      리바스: 견본 트럭? 형제여, 브라질 관료제가 대륙 전체에서 유명하고 다들 수군대긴 하지만, 이건 너무하오.
 
-062. TOMÁS: Eu sei, coronel, eu sei. Mas pensa pelo lado prático: se a Receita vir um, libera os outros trinta e nove muito mais rápido.
+062. TOMÁS: Eu sei, coronel, eu sei. Mas pense pelo lado prático: se a Receita vir um, libera os outros trinta e nove muito mais rápido.
      토마스: 압니다, 대령님, 알아요. 하지만 실리적으로 생각해 보세요. 세관이 한 대를 보면 나머지 39대를 훨씬 빨리 풀어 줄 거예요.
 
 063. RIVAS: E qual caminhão vocês querem? Escolham, hermano, eu não tenho nada a esconder.
-     리바스: 그래 어느 트럭을 원하오? 골라 보시오, 형제. 난 숨길 게 없으니.
+     리바스: 그래, 어느 트럭을 원하오? 골라 보시오, 형제. 난 숨길 게 없으니.
 
 064. TOMÁS: Um de remédio. E um de combustível. Pra Receita ver os dois tipos.
      토마스: 의약품 트럭 하나. 연료 트럭 하나. 세관이 두 종류를 다 보게요.
 
 065. RIVAS: Dois, então. Já não é um. Amanhã vão ser três, hermano?
-     리바스: 그럼 둘이네. 하나가 아니잖소. 내일은 셋이 되겠군, 형제?
+     리바스: 그럼 둘이군. 하나가 아니잖소. 내일은 셋이 되겠군, 형제?
 
 066. TOMÁS: Burocracia brasileira, coronel. Sempre pede mais um papel.
      토마스: 브라질 관료제니까요, 대령님. 늘 서류 한 장을 더 달라죠.
@@ -311,7 +311,7 @@
 096. LUÍZA: Tem. Pista de terra, mil e duzentos metros. Os garimpeiros usam pra levar ouro e trazer de tudo.
      루이자: 있어요. 비포장, 1,200미터. 금광 사람들이 금을 실어 내고 온갖 걸 들여오는 데 써요.
 
-097. BRANDÃO: Um Hércules pousa em mil e duzentos metros de terra sem drama nenhum. Já fizemos isso no Haiti, em condição muito pior.
+097. BRANDÃO: Um Hércules pousa em mil e duzentos metros de terra sem drama nenhum. Já fizemos isso no Haiti, em condições muito piores.
      브랑당: 허큘리스 수송기는 비포장 1,200미터에 별 탈 없이 내릴 수 있소. 아이티에서 훨씬 나쁜 조건에서도 해 봤지.
 
 098. TOMÁS: Então a terceira porta é o céu.
@@ -382,7 +382,7 @@
 119. RIVAS: Todo o combustível? Os doze caminhões, hermano?
      리바스: 연료 전부? 탱크로리 12대 다, 형제?
 
-120. TOMÁS: O combustível que trinta geradores precisam, nem uma gota a menos. A nossa analista fez a conta.
+120. TOMÁS: O combustível de que trinta geradores precisam, nem uma gota a menos. A nossa analista fez a conta.
      토마스: 발전기 30대에 필요한 만큼이요. 한 방울도 모자라지 않게. 우리 분석관이 계산했습니다.
 
 121. RIVAS: A moça da conta. Claro.
@@ -427,7 +427,7 @@
      루이자: 말이 안 돼요, 토마스. 디젤 트럭 10대를 통과시키려던 사람이 왜 약 실은 비행기 세 대를 복권이라도 당첨된 것처럼 웃으며 받죠? 진 사람은 그렇게 안 웃어요.
 
 134. TOMÁS: Porque talvez o comboio nunca tenha sido o plano. Talvez fosse só a coisa que eles queriam que a gente olhasse.
-     토마스: 어쩌면 호송대가 애초에 계획이 아니었으니까요. 우리가 쳐다보길 바란 물건이었을 뿐인지도 모르죠.
+     토마스: 어쩌면 호송대가 애초에 계획이 아니었으니까요. 그쪽이 우리 눈을 끌고 싶었던 것일 뿐인지도 모르죠.
 
 135. BRANDÃO: Rangel. Major Aline. Aqui, agora.
      브랑당: 랑제우. 알리니 소령. 여기로, 지금.

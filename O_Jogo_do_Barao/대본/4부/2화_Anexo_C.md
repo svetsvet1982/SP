@@ -83,7 +83,7 @@
 ### 장면1 (021~060) — 식탁 밑의 전쟁
 
 021. TOMÁS: A senhora falou de uma guerra embaixo da mesa. Qual é a sua?
-     토마스: 식탁 밑에 전쟁이 있다고 하셨죠. 당신 건 뭔가요?
+     토마스: 식탁 밑에 전쟁이 있다고 하셨죠. 베니테스 씨의 전쟁은 뭔가요?
 
 022. ROSA: A da minha bisavó. Ela tinha oito anos em mil oitocentos e setenta, quando a guerra acabou, e passou o resto da vida contando o que viu naqueles anos. Contava sem chorar, o que era pior, porque a gente chorava por ela.
      로사: 우리 증조할머니 거요. 1870년에 전쟁이 끝났을 때 여덟 살이었는데, 평생 그 시절에 본 걸 이야기하며 사셨어요. 울지도 않고 얘기하셨는데, 그게 더 아팠죠. 우리가 대신 울었으니까.
@@ -205,7 +205,7 @@
 ### 장면2 (061~100) — 같은 서버
 
 061. LUÍZA: Tomás, tá me ouvindo? Eu recebi a amostra do programa do celular paraguaio hoje cedo e passei a tarde inteira comparando com o do seu.
-     루이자: 토마스, 들려요? 오늘 아침에 파라과이 휴대폰 프로그램 샘플을 받아서 오후 내내 당신 거랑 비교했어요.
+     루이자: 토마스, 들려요? 오늘 아침에 파라과이 휴대폰 프로그램 샘플을 받아서 오후 내내 토마스 거랑 비교했어요.
 
 062. TOMÁS: E?
      토마스: 그래서요?
@@ -250,7 +250,7 @@
      로사: 2025년엔 진짜 당신네 정부였어요, 랑제우 씨. 그것도 연극이었다고는 하지 마세요.
 
 076. TOMÁS: Não foi teatro, foi o meu governo, sim. E quem fez agora sabia que vocês lembrariam. É justamente por isso que funciona: ninguém precisa inventar a desconfiança, só acordá-la, e ela levanta sozinha, com fome.
-     토마스: 연극 아니었어요. 우리 정부 맞아요. 그리고 이번에 한 쪽은 당신들이 그걸 기억할 줄 알았죠. 바로 그래서 먹히는 거예요. 불신을 지어낼 필요 없이 깨우기만 하면 되니까. 그럼 그건 배고픈 채로 혼자 일어나요.
+     토마스: 연극 아니었어요. 우리 정부 맞아요. 그리고 이번 짓을 한 쪽은 당신들이 그걸 기억할 줄 알았죠. 바로 그래서 먹히는 거예요. 불신을 지어낼 필요 없이 깨우기만 하면 되니까. 그럼 그건 배고픈 채로 혼자 일어나요.
 
 077. LUÍZA: Uma ferida antiga é o melhor lugar pra plantar uma mentira nova.
      루이자: 오래된 상처가 새 거짓말을 심기 제일 좋은 데죠.
@@ -265,16 +265,16 @@
      로사: ...아니요.
 
 081. TOMÁS: E num laudo conjunto? Técnicos paraguaios e brasileiros na mesma sala, analisando os dois celulares lado a lado, cada um vendo o que o outro vê.
-     토마스: 공동 감정서라면요? 파라과이와 브라질 기술진이 한 방에서 두 휴대폰을 나란히 분석하는 거예요. 서로가 보는 걸 서로 보면서.
+     토마스: 공동 감정서라면요? 파라과이와 브라질 기술진이 한 방에서 두 휴대폰을 나란히 분석하는 거예요. 상대가 보는 걸 각자 똑같이 보면서.
 
 082. GIMÉNEZ: Os nossos técnicos olhando o seu celular?
      히메네스: 우리 기술진이 당신 휴대폰을 본다고요?
 
 083. TOMÁS: O meu celular. Com tudo que ele ouviu desde outubro, cada reunião, cada telefonema. Eu não tenho mais nada a esconder, vice-ministro.
-     토마스: 제 휴대폰을요. 10월 이후 그게 엿들은 전부와 함께. 회의 하나하나, 통화 하나하나. 전 이제 숨길 게 없어요, 차관님.
+     토마스: 제 휴대폰을요. 10월부터 그게 엿들은 것까지 전부요. 회의 하나하나, 통화 하나하나. 전 이제 숨길 게 없어요, 차관님.
 
 084. ROSA: O senhor entregaria o próprio celular pro Paraguai?
-     로사: 당신 휴대폰을 파라과이에 넘기겠다고요?
+     로사: 자기 휴대폰을 파라과이에 넘기겠다고요?
 
 085. TOMÁS: Pra provar que o Brasil e o Paraguai foram espionados pela mesma mão, entrego. Hoje, se quiserem. Agora, em cima desta mesa, do lado da chipa.
      토마스: 브라질과 파라과이가 같은 손에 염탐당했다는 걸 증명할 수 있다면 넘기죠. 원하시면 오늘이라도. 지금 이 식탁 위, 치파 옆에라도.
@@ -301,7 +301,7 @@
      로사: 그럼 부속서 C는요?
 
 093. TOMÁS: O Anexo C depende de uma pergunta que ninguém fez ainda, nem do seu lado nem do meu.
-     토마스: 부속서 C는 아직 아무도 안 한 질문에 달렸어요. 당신 쪽도 우리 쪽도.
+     토마스: 부속서 C는 아직 아무도 안 한 질문에 달렸어요. 그쪽에서도 우리 쪽에서도.
 
 094. ROSA: Qual?
      로사: 뭔데요?
@@ -316,13 +316,13 @@
      히메네스: 공장들이죠.
 
 098. TOMÁS: As fábricas do mercado livre. Que hoje pagam caro, caríssimo, pra termelétrica, porque não têm alternativa, e que adorariam pagar menos pro Paraguai, se a lei deixasse.
-     토마스: 자유시장 공장들이요. 대안이 없어서 지금은 화력발전소에 아주 비싸게 내고 있죠. 법만 허락하면 파라과이엔 덜 내고 싶어 할 거고요.
+     토마스: 자유시장 공장들이요. 대안이 없어서 지금은 화력발전소에 아주 비싸게 내고 있죠. 법만 허락하면 파라과이에서 더 싸게 사고 싶어 할 거고요.
 
 099. ROSA: E o Paraguai, pela primeira vez em mais de quarenta anos, ganharia mais do que o preço de custo.
      로사: 그리고 파라과이는 40여 년 만에 처음으로 원가보다 더 벌고요.
 
 100. TOMÁS: E as termelétricas perdem. E os políticos que elas financiam também, o que explica muita coisa sobre quem anda torcendo contra este acordo.
-     토마스: 그리고 화력발전소는 잃죠. 그쪽이 돈 대는 정치인들도요. 누가 이 합의가 깨지길 바라는지 그걸로 많은 게 설명되죠.
+     토마스: 그리고 화력발전소는 잃죠. 그쪽이 돈 대는 정치인들도요. 누가 이 합의가 깨지길 바라는지도 그걸로 꽤 설명되죠.
 
 ### 절정·반전 (101~130) — 관광객의 제안
 
@@ -381,7 +381,7 @@
      토마스: 그리고 그 사람들은 왜 싼 전기에 반대하는지 설명해야겠죠. 공개적으로, 유권자 앞에서, 선거를 1년 앞두고.
 
 119. ROSA: Embaixador Fonseca, boa noite. O Paraguai aceita discutir as duas propostas. Amanhã, na mesa oficial, com ata e tudo.
-     로사: 폰세카 대사님, 안녕하세요. 파라과이는 두 제안 모두 논의할 수 있어요. 내일, 공식 테이블에서, 회의록까지 남기고.
+     로사: 폰세카 대사님, 안녕하세요. 파라과이는 두 제안 모두 논의하는 데 동의해요. 내일, 공식 테이블에서, 회의록까지 남기고.
 
 120. FONSECA: A senhora estava ouvindo?
      폰세카: 듣고 계셨소?
@@ -418,14 +418,14 @@
 
 ### 마무리 (131~150) — 호텔의 도청기
 
-131. FONSECA: Rangel, é meia-noite, desculpa a hora, eu sei que não é educado. Mas você precisa vir agora ao hotel da delegação.
+131. FONSECA: Rangel, é meia-noite, desculpe a hora, eu sei que não é educado. Mas você precisa vir agora ao hotel da delegação.
      폰세카: 랑제우, 자정이오. 시간이 이래서 미안하오, 예의가 아닌 건 아오. 하지만 지금 당장 대표단 호텔로 와야겠소.
 
 132. TOMÁS: O que houve?
      토마스: 무슨 일이에요?
 
 133. FONSECA: A Polícia Federal fez uma varredura de emergência nos nossos quartos, depois do que você contou no jantar. Eu achei que era exagero, excesso de zelo de quem viu filme demais. Não era.
-     폰세카: 당신이 저녁에 한 얘기를 듣고 연방경찰이 우리 방들을 긴급 점검했소. 난 영화를 너무 본 사람의 지나친 조심이라고 생각했지. 아니었소.
+     폰세카: 당신이 저녁에 한 얘기를 듣고 연방경찰이 우리 방들을 긴급 점검했소. 난 과민 반응이라고, 영화를 너무 많이 본 사람의 지나친 조심이라고 생각했지. 아니었소.
 
 134. PRATES: Rangel. Eu mandei dois técnicos junto com a delegação, por precaução, sem fazer barulho. E eles acharam.
      프라치스: 랑제우. 혹시 몰라서 대표단에 기술자 둘을 조용히 붙여 보냈어요. 그리고 찾아냈어요.
@@ -445,8 +445,8 @@
 139. PRATES: Não parece. O modelo é o mesmo encontrado no hotel de Boa Vista em março, na comitiva venezuelana. Mesmo fabricante, mesmo jeito de instalar, até a mesma fita isolante, segundo os técnicos.
      프라치스: 그런 것 같진 않아요. 3월에 보아비스타 호텔 베네수엘라 수행단에서 나온 것과 같은 모델이에요. 같은 제조사, 같은 설치 방식. 기술자들 말로는 절연 테이프까지 같대요.
 
-140. TOMÁS: Na Venezuela, nos espionaram fingindo ser venezuelanos. Aqui, fingindo ser paraguaios. A fantasia muda, o ator é o mesmo.
-     토마스: 거기선 베네수엘라 사람인 척 우릴 엿듣고, 여기선 파라과이 사람인 척 엿듣는 거죠. 의상은 바뀌어도 배우는 같아요.
+140. TOMÁS: Em Boa Vista, nos espionaram fingindo ser venezuelanos. Aqui, fingindo ser paraguaios. A fantasia muda, o ator é o mesmo.
+     토마스: 보아비스타에선 베네수엘라 사람인 척 우릴 엿듣고, 여기선 파라과이 사람인 척 엿듣는 거죠. 의상은 바뀌어도 배우는 같아요.
 
 141. GIMÉNEZ: Senhor Rangel. A delegada me ligou agora há pouco. Eu quero dizer uma coisa, com toda a clareza: não foi o Paraguai.
      히메네스: 랑제우 씨. 경정이 방금 전화했어요. 하나 분명히 말하고 싶어요. 파라과이가 아니에요.
@@ -464,9 +464,9 @@
      로사: 그럼 브라질도 피해자네요.
 
 146. TOMÁS: O Brasil também é vítima, senhora Benítez. Pela primeira vez em Itaipu, estamos do mesmo lado da ferida.
-     토마스: 브라질도 피해자예요, 베니테스 씨. 이타이푸에서 처음으로 우리가 같은 상처의 같은 편에 섰네요.
+     토마스: 브라질도 피해자예요, 베니테스 씨. 이타이푸에서 처음으로 우리가 상처의 같은 쪽에 서 있네요.
 
-147. ROSA: Isso a minha bisavó não ia acreditar. Ela ia rir, depois ia benzer a casa, e depois ia esconder a chipa, só por garantia.
+147. ROSA: Nisso a minha bisavó não ia acreditar. Ela ia rir, depois ia benzer a casa, e depois ia esconder a chipa, só por garantia.
      로사: 우리 증조할머니는 그걸 안 믿으실 거예요. 웃으시고, 집에 성호를 그으시고, 그다음엔 혹시 몰라 치파를 숨기셨겠죠.
 
 148. TOMÁS: Então a gente vai precisar de um gesto em que ela acredite, um gesto capaz de tirar a chipa do esconderijo.

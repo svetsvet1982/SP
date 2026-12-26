@@ -106,7 +106,7 @@
 028. TOMÁS: Vale, sim. Serve pra transformar o passado do Brasil numa suspeita sobre o presente. Você pega um papel de trinta e sete anos atrás, tira do contexto, e de repente ele parece notícia de ontem.
      토마스: 쓸모 있어. 브라질의 과거를 현재에 대한 의심으로 바꾸는 데. 37년 전 종이 한 장을 맥락에서 떼어 내면, 갑자기 어제 뉴스처럼 보이거든.
 
-029. VERA: Rangel. Eu vi o deputado argentino, o vídeo está circulando em todo lugar. O Planalto quer uma nota dura, hoje ainda, algo como "O Brasil repudia acusações infundadas."
+029. VERA: Rangel. Eu vi o deputado argentino, o vídeo está circulando em todo lugar. O Planalto quer uma nota dura, ainda hoje, algo como "O Brasil repudia acusações infundadas."
      베라: 랑제우. 아르헨티나 의원 봤어요. 영상이 사방에 돌고 있어요. 대통령실이 오늘 안으로 강경 성명을 원해요. "브라질은 근거 없는 비난을 규탄한다" 같은 거요.
 
 030. TOMÁS: E aí o deputado responde no dia seguinte, o Ferro tuíta, a gente responde de novo, e em uma semana ninguém lembra do urânio, só da briga. É exatamente o que eles querem, chanceler.
@@ -119,7 +119,7 @@
      토마스: 믿어 달라고 하지 않는 거요. 보여 주는 거죠.
 
 033. VERA: Mostrar como? O programa da Marinha é sigiloso, e você sabe muito bem o quanto os almirantes defendem esse sigilo.
-     베라: 어떻게 보여 줘요? 해군 프로그램은 기밀이에요. 제독들이 그 기밀을 얼마나 지키려 드는지 당신도 잘 알잖아요.
+     베라: 어떻게 보여 줘요? 해군 프로그램은 기밀이에요. 제독들이 그 기밀을 얼마나 지키려 드는지 잘 알잖아요.
 
 034. TOMÁS: O reator é sigiloso, chanceler. O urânio, não. São coisas diferentes, embora pareçam a mesma. E a ABACC já tem acesso ao material, então não estamos abrindo nada que já não esteja aberto.
      토마스: 원자로는 기밀이죠, 장관님. 우라늄은 아니에요. 같은 것처럼 보여도 서로 다른 거예요. 그리고 ABACC는 이미 그 물질에 접근권이 있으니, 우리가 새로 여는 건 하나도 없어요. 이미 열려 있는 거니까요.
@@ -204,14 +204,14 @@
 
 ### 장면2 (061~100) — 비밀을 보여 준 라이벌들
 
-061. TOMÁS: É meu, chanceler. Eu sei.
-     토마스: 제 탓이죠, 장관님. 압니다.
+061. TOMÁS: Fica na minha conta, chanceler. Eu sei.
+     토마스: 제 책임이죠, 장관님. 압니다.
 
 062. BERMÚDEZ: Che, você ainda aceita essa? Depois do afastamento, depois de tudo que te fizeram passar?
      베르무데스: 야, 너 아직도 그걸 받아들여? 직무정지를 당하고, 그 온갖 일을 겪고도?
 
 063. TOMÁS: Eu aceito porque é verdade, Ignacio. Quem decide é ela, e ela responde pela decisão. Quem arrisca sou eu, e eu respondo pelo risco. Assim funciona, e eu prefiro assim.
-     토마스: 사실이니까 받아들이는 거야, 이그나시우. 결정은 장관이 하고, 그 결정에 대한 책임도 장관이 져. 위험은 내가 지고, 그 위험에 대한 책임은 내가 지고. 그렇게 돌아가는 거고, 난 그게 좋아.
+     토마스: 사실이니까 받아들이는 거야, 이그나시우. 결정은 장관이 하고, 결정의 책임도 장관이 져. 위험은 내가 무릅쓰고, 위험의 책임은 내가 져. 그렇게 돌아가는 거고, 난 그게 좋아.
 
 064. LUÍZA: O senhor Bermúdez falou do professor dele. Ele estava em Pilcaniyeu em oitenta e sete, quando tudo isso começou?
      루이자: 베르무데스 씨가 스승 얘기를 했죠. 그분이 87년에, 이 모든 게 시작될 때 필카니예우에 있었어요?
@@ -223,7 +223,7 @@
      디투: 사르네이가 필카니예우에 갔어요? 난 그런 얘기 처음 듣네요. 그때 정치 뉴스 꼬박꼬박 챙겨 보던 사람인데도.
 
 067. BERMÚDEZ: Em julho de oitenta e sete, seu Dito. Foi o primeiro presidente estrangeiro a ver a usina de enriquecimento que a Argentina mantinha em segredo. Imagine o tamanho do gesto.
-     베르무데스: 87년 7월이에요, 디투 씨. 아르헨티나가 비밀로 해 온 농축 시설을 본 첫 외국 대통령이었죠. 그게 얼마나 큰 몸짓이었는지 상상해 보세요.
+     베르무데스: 87년 7월이에요, 디투 씨. 아르헨티나가 비밀로 해 온 농축 시설을 본 첫 외국 대통령이었죠. 그게 얼마나 큰 제스처였는지 상상해 보세요.
 
 068. BERMÚDEZ: O meu professor contou que os militares argentinos estavam furiosos. Um brasileiro, justamente um brasileiro, dentro do segredo deles. Pra eles era como entregar a chave de casa pro vizinho com quem você briga há cem anos.
      베르무데스: 스승님 말로는 아르헨티나 군인들이 격분했대요. 브라질 사람이, 하필 브라질 사람이 자기들 비밀 안에 들어왔으니까. 그 사람들한텐 백 년 동안 싸워 온 이웃한테 집 열쇠를 넘겨주는 거나 마찬가지였죠.
@@ -253,7 +253,7 @@
      토마스: 더 좋죠, 제독님. 대통령은 뭐든 연설로, 유세로, 헤드라인으로 바꾸고, 기술자는 뭐든 숫자로 바꾸니까요. 숫자는 정당도 없고 박수도 필요 없어요.
 
 077. MARINA: Tomás. Eu achei uma coisa sobre o seu homem de noventa. Não foi fácil, mas achei, e você vai gostar.
-     마리나: 토마스. 네 그 90년 사람에 대해 뭘 찾았어. 쉽진 않았는데 찾았어. 너 좋아할 거야.
+     마리나: 토마스. 네 그 90년 사람에 대해 뭔가 찾았어. 쉽진 않았는데 찾았어. 너 좋아할 거야.
 
 078. TOMÁS: O Sá?
      토마스: 사?
@@ -336,7 +336,7 @@
      제독: 환영하오, 사찰관. 모든 문이 열려 있고, 내 장교들이 원하는 곳 어디든 안내할 거요. 원자로 설계 문만 빼고. 그건 아시다시피 협정 밖이니까.
 
 104. FERRER: O projeto não é da nossa conta. O urânio é.
-     페헤르: 설계는 우리 소관이 아닙니다. 우라늄이 소관이죠.
+     페헤르: 설계는 우리 소관이 아닙니다. 우라늄은 소관이죠.
 
 105. LUÍZA: Tomás. Pilcaniyeu. Os brasileiros acabaram de entrar. O diretor abriu o portão pessoalmente, de casaco e cachecol, no meio do vento da Patagônia.
      루이자: 토마스. 필카니예우요. 브라질 사람들이 방금 들어갔어요. 소장이 외투에 목도리 차림으로, 파타고니아 바람을 맞으며 직접 문을 열었어요.
@@ -396,7 +396,7 @@
      베라: 사진들 때문에요. 아라마르의 아르헨티나 사찰관, 필카니예우의 브라질 사찰관, 같은 시각에. 부에노스아이레스 모든 신문에 났어요. 1면에, 인터넷에, 아침 뉴스에.
 
 124. VERA: E com uma manchete que eu mesma não teria escrito melhor: "Brasil e Argentina abrem as portas um ao outro. De novo."
-     베라: 헤드라인은 내가 써도 이보다 잘 못 썼을 거예요. 「브라질과 아르헨티나, 서로에게 문을 열다. 다시 한번.」
+     베라: 헤드라인은 내가 직접 썼어도 이보다 잘 쓰진 못했을 거예요. 「브라질과 아르헨티나, 서로에게 문을 열다. 다시 한번.」
 
 125. TOMÁS: E o Ferro?
      토마스: 페후는요?
@@ -473,7 +473,7 @@
      토마스: 나라가 그 사람한테 했던 방식대로요. 문서는 있고 증거는 없이.
 
 149. MARINA: Tomás. O porteiro de Montevidéu ligou de novo, nervoso. O senhor do sétimo andar desceu até a portaria e perguntou por você. Pelo seu nome, Tomás.
-     마리나: 토마스. 몬테비데오 경비원이 또 전화했어, 겁먹은 목소리로. 7층 신사가 경비실까지 내려와서 네 얘기를 물었대. 네 이름을 대면서, 토마스.
+     마리나: 토마스. 몬테비데오 경비원이 또 전화했어, 겁먹은 목소리로. 7층 신사가 경비실까지 내려와서 너를 찾았대. 네 이름을 대면서, 토마스.
 
 150. MARINA: Ele disse: "Se o Rangel quiser conversar, eu estou no Brasil semana que vem. Ele sabe o endereço."
      마리나: 그 사람이 그랬대. "랑제우가 얘기하고 싶으면, 다음 주에 브라질에 있을 거요. 주소는 그가 알지."

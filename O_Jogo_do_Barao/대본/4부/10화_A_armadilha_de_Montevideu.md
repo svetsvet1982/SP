@@ -36,7 +36,7 @@
      소피아: 겁먹었어. 누가 지나갈 때마다 문 쪽을 보는 걸 보면 멀리서도 알겠더라. 그런데 너한테 한마디 그대로 전해 달래. "걱정 마, 형제. 이번엔 진짜야."
 
 006. LUÍZA: Tomás, antes de você comprar passagem, escuta: você está afastado. Não pode viajar a serviço, e se alguém descobrir, isso vira mais um item no seu processo, e a comissão vai adorar.
-     루이자: 토마스, 비행기표 사기 전에 들어요. 당신은 정지 상태예요. 공무로 출장 못 가요. 누가 알기라도 하면 당신 징계 건에 항목이 하나 더 붙고, 위원회는 아주 좋아할 거예요.
+     루이자: 토마스, 비행기표 사기 전에 들어요. 당신 지금 직무 정지 중이에요. 공무로 출장 못 가요. 누가 알기라도 하면 당신 징계 건에 항목이 하나 더 붙고, 위원회는 아주 좋아할 거예요.
 
 007. TOMÁS: Eu não vou a serviço do Brasil. Vou como consultor de Angola, que me convidou oficialmente, pra reunião preparatória do Atlântico Sul.
      토마스: 브라질 공무로 가는 게 아니에요. 앙골라 자문으로 가요. 앙골라가 공식 초청했어요. 남대서양 준비 회의에.
@@ -57,7 +57,7 @@
      루이자: 카나리아. 최종판이네요.
 
 013. TOMÁS: A última, prometo. Depois dessa, eu aposento o passarinho, dou alpiste pra ele e deixo cantar em paz na varanda.
-     토마스: 마지막이에요, 약속해요. 이번 후엔 그 새를 은퇴시킬 거예요. 모이 주고 베란다에서 편히 노래하게 둘 거예요.
+     토마스: 마지막이에요, 약속해요. 이번이 끝나면 그 새를 은퇴시킬 거예요. 모이 주고 베란다에서 편히 노래하게 둘 거예요.
 
 014. PRATES: Rangel, eu vou junto, nem discute. A polícia uruguaia aceitou cooperar, de maneira informal por enquanto. Pela Sofía, não por nós, que fique claro.
      프라치스: 랑제우, 나도 가요. 따지지 마요. 우루과이 경찰이 일단 비공식적으로 협조하기로 했어요. 우리 덕이 아니라 소피아 덕이에요. 분명히 해 두죠.
@@ -74,7 +74,7 @@
 018. PRATES: Então a gente não prende ninguém. Só observa, fotografa e anota, como turista curioso de câmera no pescoço. O resto fica pra depois, com papel.
      프라치스: 그럼 아무도 체포 못 해요. 목에 카메라 건 호기심 많은 관광객처럼, 지켜보고 사진 찍고 적기만 하죠. 나머진 서류 갖춰서 나중에요.
 
-019. TOMÁS: Por enquanto, observar é o bastante. O que eu preciso não é prender, é ver quem aparece onde. Isso já responde a pergunta.
+019. TOMÁS: Por enquanto, observar é o bastante. O que eu preciso não é prender, é ver quem aparece onde. Isso já responde à pergunta.
      토마스: 지금은 보는 걸로 충분해요. 필요한 건 체포가 아니라 누가 어디에 나타나는지 보는 거예요. 그것만으로 질문에 답이 나오니까요.
 
 020. SOFÍA: Vem logo, Tomás. O seu irmão já tomou três garrafas térmicas de mate, e no ritmo que vai, o Uruguai fica sem erva antes do almoço. E eu vou ter que pedir ajuda humanitária ao Paraguai.
@@ -193,8 +193,8 @@
 057. TOMÁS: Pagamento pra ele? Não dele?
      토마스: 그 사람한테 주는 돈? 그 사람이 내는 게 아니라?
 
-058. CAIO: "Março de 2024. Serviço: posição mínima OMC. Fonte: V. Pago à fonte via gabinete L.: trezentos mil dólares."
-     카이우: 「2024년 3월. 서비스: WTO 최저선. 출처: V. 출처 지급, L. 사무실 경유: 30만 달러.」
+058. CAIO: "Março de dois mil e vinte e quatro. Serviço: posição mínima OMC. Fonte: V. Pago à fonte via gabinete L.: trezentos mil dólares."
+     카이우: 「2024년 3월. 서비스: WTO 최저선. 출처: V. 출처에 지급, L. 사무실 경유: 30만 달러.」
 
 059. TOMÁS: V.
      토마스: V.
@@ -243,7 +243,7 @@
 073. CAIO: E se eu não estiver?
      카이우: 내가 깨끗하지 않으면?
 
-074. TOMÁS: Aí eu preciso saber antes do juiz. E prefiro saber por mim do que por um advogado do Sá.
+074. TOMÁS: Aí eu preciso saber antes do juiz. E prefiro saber por mim a saber por um advogado do Sá.
      토마스: 그럼 판사보다 먼저 알아야지. 사의 변호사한테 듣느니 내가 직접 알아내는 게 나아.
 
 075. CAIO: ...Relaxa, irmão. Faz o teste. No seu lugar, eu faria igualzinho, e talvez com menos educação.
@@ -253,7 +253,7 @@
      루이자: 각자 장소는 어떻게 받아요? 늘 쓰던 경로여야 해요. 아니면 의심할 테니까.
 
 077. TOMÁS: A Helena, por mim. Por telefone, no celular normal. Do jeito que ela sempre recebe informação minha, sem nada de diferente.
-     토마스: 엘레나는 나한테서. 평소 휴대폰으로 전화해서요. 늘 저한테서 정보를 받던 방식 그대로, 달라지는 거 하나 없이.
+     토마스: 엘레나는 저한테서요. 평소 휴대폰으로 전화해서요. 늘 저한테서 정보를 받던 방식 그대로, 달라지는 거 하나 없이.
 
 078. TOMÁS: O Caio, agora, aqui, na frente de vocês. E depois ele volta pro quinto andar como se nada tivesse acontecido.
      토마스: 카이우는 지금, 여기서, 여러분 앞에서. 그리고 아무 일 없었던 것처럼 5층으로 돌아가요.
@@ -304,10 +304,10 @@
      토마스: 앙골라, 나이지리아, 남아공, 아르헨티나, 우루과이. 그리고 브라질은 좀 삐딱한 방식으로, 앙골라 자문을 통해서.
 
 094. LUÍZA: O Brasil, representado por um diplomata suspenso que trabalha pra Angola, numa cozinha em Pocitos. O Barão ia ter um troço.
-     루이자: 포시토스의 부엌에서, 앙골라를 위해 일하는 정지된 외교관이 대표하는 브라질이라. 남작이 보면 기절하겠네요.
+     루이자: 포시토스의 부엌에서, 앙골라를 위해 일하는 직무 정지된 외교관이 대표하는 브라질이라. 남작이 보면 기절하겠네요.
 
 095. TOMÁS: O Itamaraty já teve representantes mais estranhos, acredite. E o Barão, aliás, adorava uma solução que ninguém esperava.
-     토마스: 이타마라치엔 더 이상한 대표도 있었어요, 믿어요. 그리고 남작은 아무도 예상 못 한 해법을 아주 좋아했고요.
+     토마스: 이타마라치엔 더 이상한 대표도 있었어요, 정말이에요. 그리고 남작은 아무도 예상 못 한 해법을 아주 좋아했고요.
 
 096. SOFÍA: E na quinta de manhã? Quem fica onde?
      소피아: 그럼 목요일 아침엔? 누가 어디 있어?
@@ -413,7 +413,7 @@
 129. SÁ: E agora você sabe quem é a minha fonte. Parabéns, de verdade, foi elegante. Só que isso não muda nada, meu caro. Saber nunca mudou nada nesse país. Provar, talvez. E você não pode provar.
      사: 이제 내 출처가 누군지 알았군요. 진심으로 축하해요. 우아했어요. 다만 그래 봐야 달라지는 건 없어요, 친구. 이 나라에선 안다고 뭐가 달라진 적이 없죠. 증명하면 또 모를까. 그런데 당신은 증명 못 해요.
 
-130. TOMÁS: Muda uma coisa. Agora o senhor também sabe que ela não te protege mais.
+130. TOMÁS: Muda uma coisa. Agora o senhor também sabe que ela não protege mais o senhor.
      토마스: 하나는 달라지죠. 이제 그녀가 더는 당신을 지켜 주지 못한다는 걸 당신도 알게 됐으니까.
 
 ### 마무리 (131~150) — 장관의 전화

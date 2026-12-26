@@ -33,10 +33,10 @@
      카이우의 목소리: 그럴 겁니다, 장군님, 믿으셔도 돼요. 대통령실은 카니발 전엔 거기 아무도 안 보낼 거예요. 브라질리아에선 카니발 전엔 아무도 일 안 해요.
 
 005. VOZ DE MONCADA: E o tal comitê com os americanos? O galpão de Mucajaí caiu na semana passada, com tudo dentro. Isso não estava no acordo.
-     몬카다의 목소리: 그 미국인들이랑 하는 위원회는? 지난주에 무카자이 창고가 안에 든 것째 털렸소. 그건 약속에 없던 일이오.
+     몬카다의 목소리: 그 미국인들이랑 하는 위원회는? 지난주에 무카자이 창고가 안에 든 물건까지 통째로 털렸소. 그건 약속에 없던 일이오.
 
 006. VOZ DE CAIO: Isso foi o Rangel. Ele age sem avisar ninguém, nem a chanceler, nem o Planalto. Eu fiquei sabendo junto com o senhor, pela televisão.
-     카이우의 목소리: 그건 랑제우 짓이에요. 아무한테도, 장관한테도 대통령실한테도 말 안 하고 움직여요. 저도 장군님이랑 같이 TV 보고 알았어요.
+     카이우의 목소리: 그건 랑제우 짓이에요. 아무한테도, 장관한테도 대통령실에도 말 안 하고 움직여요. 저도 장군님이랑 같이 TV 보고 알았어요.
 
 007. LUÍZA: É a voz dele.
      루이자: 그 사람 목소리예요.
@@ -63,7 +63,7 @@
      루이자: 알아요.
 
 015. TOMÁS: Quando o meu pai morreu, foi ele que me levou pro hospital. Dirigiu a noite inteira e o dia seguinte até Corumbá, quase sem dormir, e na volta ainda dirigiu de novo pra eu poder chorar em paz.
-     토마스: 아버지 돌아가셨을 때 날 병원에 데려다준 게 그 사람이에요. 거의 잠도 안 자고 코룸바까지 밤새, 그리고 이튿날 내내 운전했고, 돌아올 때도 내가 마음 놓고 울 수 있게 또 운전해 줬어요.
+     토마스: 아버지 돌아가셨을 때 날 병원에 데려다준 게 그 사람이에요. 밤새, 그리고 이튿날 내내, 거의 잠도 안 자고 코룸바까지 운전했고, 돌아올 때도 내가 마음 놓고 울 수 있게 또 운전해 줬어요.
 
 016. DITO: Doutor. Quer um copo d'água? Um café? Qualquer coisa?
      디투: 박사님. 물 한 잔 드릴까요? 커피라도? 뭐든요?
@@ -155,7 +155,7 @@
      토마스: ...맞는 말이에요.
 
 045. DITO: E tem mais. A página do livro da portaria sumiu justamente naquele dia. Eu achei estranho, achei mesmo. Mas pensei: ele é amigo do doutor, deve ser bobagem.
-     디투: 그리고 또 있어요. 경비실 대장 페이지가 하필 그날 없어졌어요. 이상하다 싶었죠, 정말로요. 근데 생각했어요. 박사님 친구분인데, 별일 아니겠지.
+     디투: 그리고 또 있어요. 하필 그날 경비실 출입 대장 페이지가 없어졌어요. 이상하다 싶었죠, 정말로요. 근데 생각했어요. 박사님 친구분인데, 별일 아니겠지.
 
 046. TOMÁS: Era.
      토마스: 친구였죠.
@@ -173,16 +173,16 @@
      엘레나: 진짜면요?
 
 051. TOMÁS: Se for verdadeiro, ele está em tudo. No relatório da Abin, no voo do Bastos, no número do roteiro, na lista da comissão. Cada vazamento desde outubro passa pela mesa dele.
-     토마스: 진짜면 그는 모든 데 있는 거예요. ABIN 보고서에도, 바스투스 비행기에도, 시나리오 숫자에도, 위원회 명단에도. 10월 이후 모든 유출이 그 사람 책상을 거친 거죠.
+     토마스: 진짜면 그 사람은 모든 일에 끼어 있는 거예요. ABIN 보고서에도, 바스투스 비행기에도, 시나리오 숫자에도, 위원회 명단에도. 10월 이후 모든 유출이 그 사람 책상을 거친 거죠.
 
 052. HELENA: Em tudo.
-     엘레나: 전부에.
+     엘레나: 모든 일에.
 
 053. TOMÁS: Em tudo. Desde o primeiro dia, desde a primeira citação que vazou em outubro.
-     토마스: 전부에요. 첫날부터, 10월에 처음 샌 그 인용부터요.
+     토마스: 모든 일에요. 첫날부터, 10월에 처음 샌 그 인용부터요.
 
 054. HELENA: E o Teles? Ele também tinha acesso a quase tudo isso.
-     엘레나: 텔리스는요? 그 사람도 그 대부분에 접근할 수 있었잖아요.
+     엘레나: 텔리스는요? 그 사람도 거의 다 접근할 수 있었잖아요.
 
 055. TOMÁS: O Teles estava em viagem quando a lista da comissão chegou ao Planalto. Quem assinou o recibo foi o Caio, com a letra dele, com a data certa.
      토마스: 위원회 명단이 대통령실에 갔을 때 텔리스는 출장 중이었어요. 수령증엔 카이우가 자기 필체로, 정확한 날짜까지 써서 서명했고요.
@@ -220,7 +220,7 @@
      루이자: 그리고 파리아 리마 변호사는 보아비스타에서 외국 증거를 어떻게 무효로 만드는지 이미 보여 줬고요. 자면서도 할 사람이에요.
 
 066. TOMÁS: Se a gente for com isso agora, o Caio diz deepfake, a advogada diz prova ilegal, a imprensa diz perseguição política. E ele sai pela porta da frente, sorrindo, de terno.
-     토마스: 지금 이걸 들고 가면 카이우는 딥페이크라고 하고, 변호사는 불법 증거라고 하고, 언론은 정치 탄압이라고 하겠죠. 그럼 그는 양복 차림으로 웃으며 정문으로 걸어 나가요.
+     토마스: 지금 이걸 들고 가면 카이우는 딥페이크라고 하고, 변호사는 불법 증거라고 하고, 언론은 정치 탄압이라고 하겠죠. 그럼 그 사람은 양복 차림으로 웃으며 정문으로 걸어 나가요.
 
 067. HELENA: Então o quê?
      엘레나: 그럼 어떻게 해요?
@@ -250,13 +250,13 @@
      엘레나: 그게 새면...
 
 076. TOMÁS: Se vazar, só pode ter saído daquela mesa. E se sair com a minha voz, quer dizer que ele gravou. No bolso, debaixo do guardanapo, sei lá onde.
-     토마스: 새면 그 테이블에서만 나올 수 있어요. 그리고 내 목소리로 나오면, 그가 녹음했다는 뜻이죠. 주머니에서든, 냅킨 밑에서든, 어디서든.
+     토마스: 새면 그 테이블에서만 나올 수 있어요. 그리고 내 목소리로 나오면, 그 사람이 녹음했다는 뜻이죠. 주머니에서든, 냅킨 밑에서든, 어디서든.
 
 077. LUÍZA: E você aguenta? Sentar com ele, rir das mesmas piadas, beber, abraçar na saída, sabendo de tudo?
      루이자: 견딜 수 있어요? 다 알면서 그 사람이랑 앉아서 같은 농담에 웃고, 마시고, 나갈 때 껴안는 거?
 
 078. TOMÁS: Ele fez isso comigo por quatro meses, Luíza. Todo dia, olhando no meu olho. Eu aguento uma noite.
-     토마스: 그는 나한테 넉 달을 그렇게 했어요, 루이자. 매일 내 눈을 보면서. 난 하룻밤은 견딜 수 있어요.
+     토마스: 그 사람은 넉 달 동안 나한테 그렇게 했어요, 루이자. 매일 내 눈을 보면서. 난 하룻밤은 견딜 수 있어요.
 
 079. CAIO: Barãozinho! No Beirute! Não acredito, faz quanto tempo, irmão? Dez anos? Olha esse lugar, não mudou nada, até a toalha é a mesma.
      카이우: 꼬마 남작! 베이루트에서! 믿을 수가 없네, 얼마 만이야, 형제? 10년? 여기 좀 봐, 하나도 안 변했어. 식탁보까지 그대로네.
@@ -307,7 +307,7 @@
      토마스: 공군 기지에서 새벽 6시 공군기로. 다 잘되면 밤에 돌아와.
 
 095. CAIO: Vou rezar por você, sério. Caracas, hoje, não é lugar pra diplomata sozinho. Ainda mais um diplomata que derrubou um general.
-     카이우: 널 위해 기도할게, 진짜로. 요즘 카라카스는 외교관 혼자 갈 데가 아니야. 장군 하나를 쓰러뜨린 외교관이라면 더더욱.
+     카이우: 널 위해 기도할게, 진짜로. 요즘 카라카스는 외교관 혼자 갈 데가 아니야. 장군 하나를 끌어내린 외교관이라면 더더욱.
 
 096. TOMÁS: Você sempre cuidou de mim, Caio. Desde sempre. Às vezes eu acho que cuidou até demais.
      토마스: 넌 늘 날 챙겨 줬지, 카이우. 처음부터. 가끔은 너무 챙긴 것 같기도 하고.
@@ -321,7 +321,7 @@
 099. CAIO: E nunca ninguém soube, até hoje. Viu? Eu guardo segredo. Vinte anos e nem uma palavra.
      카이우: 그리고 지금까지 아무도 몰랐지. 봤지? 난 비밀은 지켜. 20년 동안 한 마디도 안 했어.
 
-100. TOMÁS: Viu. Você guarda.
+100. TOMÁS: Vi. Você guarda.
      토마스: 그러네. 지키네.
 
 ### 절정·반전 (101~130) — 다음 날 아침
@@ -393,18 +393,18 @@
      토마스: 그럼 뭐가 나올까요, 경정님? 블로거들은 보통 제보자 이름을 안 남기잖아요.
 
 123. PRATES: De quem o blogueiro recebeu o arquivo, e a que horas. E eu aposto um almoço que o caminho passa pela Faria Lima antes de chegar nele.
-     프라치스: 블로거가 누구한테서, 몇 시에 파일을 받았는지요. 점심 한 끼 걸고 장담하는데, 그한테 가기 전에 파리아 리마를 거쳤을 거예요.
+     프라치스: 블로거가 누구한테서, 몇 시에 파일을 받았는지요. 점심 한 끼 걸고 장담하는데, 블로거한테 가기 전에 파리아 리마를 거쳤을 거예요.
 
 124. TOMÁS: Pede, delegada. Mas espera eu falar com ele antes.
      토마스: 요청하세요, 경정님. 하지만 제가 그 사람과 먼저 얘기할 때까지 기다려 주세요.
 
-125. PRATES: Você vai avisar o suspeito? Rangel, isso não é como a polícia trabalha.
+125. PRATES: Você vai avisar o suspeito? Rangel, não é assim que a polícia trabalha.
      프라치스: 용의자한테 미리 알리겠다고요? 랑제우, 경찰은 그렇게 일하지 않아요.
 
 126. TOMÁS: Eu não vou avisar, vou olhar na cara dele. Antes da polícia, antes da imprensa, antes de tudo. Eu devo isso a vinte anos, delegada. Depois ele é todo seu.
      토마스: 알리려는 게 아니라 얼굴을 보려는 거예요. 경찰보다, 언론보다, 무엇보다 먼저요. 20년에 대한 예의죠, 경정님. 그다음엔 전부 경정님 몫이에요.
 
-127. HELENA: Tomás, isso é perigoso. Ele pode destruir provas, apagar o celular, ligar pra Faria Lima. Pode fugir, igual o Bastos fugiu pra Miami.
+127. HELENA: Tomás, isso é perigoso. Ele pode destruir provas, apagar o celular, ligar pra Faria Lima. Pode fugir, como o Bastos fugiu pra Miami.
      엘레나: 토마스, 그건 위험해요. 증거를 없앨 수도, 휴대폰을 지울 수도, 파리아 리마에 전화할 수도 있어요. 바스투스가 마이애미로 도망쳤듯이 도망칠 수도 있고요.
 
 128. TOMÁS: Não vai. O passaporte diplomático dele está comigo desde ontem à noite.
@@ -446,7 +446,7 @@
      몬카다의 목소리: 어떻게 그렇게 확신하오?
 
 140. VOZ DE CAIO: Porque a gente é amigo há vinte anos, general. Eu conheço ele melhor do que a ex-mulher dele conhecia. Ele confia em mim mais do que em si mesmo.
-     카이우의 목소리: 우린 20년 친구니까요, 장군님. 전 그 사람 전처보다 그 사람을 더 잘 알아요. 그는 자기 자신보다 저를 더 믿어요.
+     카이우의 목소리: 우린 20년 친구니까요, 장군님. 전 그 사람 전처보다 그 사람을 더 잘 알아요. 그 사람은 자기 자신보다 저를 더 믿어요.
 
 141. VOZ DE MONCADA: Amizade é uma coisa perigosa.
      몬카다의 목소리: 우정은 위험한 거요.

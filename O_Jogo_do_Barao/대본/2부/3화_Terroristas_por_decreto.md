@@ -95,7 +95,7 @@
      토마스: 정확히 뭘 통보하는 건데요?
 
 025. WHITCOMB: De que uma "ação de precisão" contra esse galpão está sendo avaliada, neste momento, em Washington, nas salas onde eu não entro.
-     휘트컴: 그 창고에 대한 "정밀 조치"가 지금 이 순간 워싱턴에서, 내가 못 들어가는 방들에서 검토되고 있다는 거요.
+     휘트컴: 그 창고에 대한 "정밀 조치"가 지금 이 순간 워싱턴에서, 내가 못 들어가는 방들에서 검토되고 있다는 거예요.
 
 026. LUÍZA: Ação de precisão. Drone.
      루이자: 정밀 조치라. 드론이네요.
@@ -127,7 +127,7 @@
 035. TOMÁS: Duas ameaças na mesma sala. Isso já é uma reunião de cúpula.
      토마스: 한 방에 협박이 두 개라. 이 정도면 정상회담이네요.
 
-036. WHITCOMB: Tomás, entenda uma coisa: eu vim pessoalmente justamente pra evitar o pior. Se eu não viesse, ninguém avisava, e vocês iam saber pela televisão.
+036. WHITCOMB: Tomás, entenda uma coisa: eu vim pessoalmente justamente pra evitar o pior. Se eu não viesse, ninguém avisaria, e vocês iam saber pela televisão.
      휘트컴: 토마스, 이건 알아 둬요. 최악을 피하려고 직접 온 거예요. 내가 안 왔으면 아무도 알려 주지 않았을 거고, 여러분은 텔레비전으로 알게 됐겠죠.
 
 037. TOMÁS: Eu sei, Daniel, e agradeço, de verdade. Mas você entende o que significa um ataque aqui, neste lugar, neste ano?
@@ -143,7 +143,7 @@
      휘트컴: 그 베네수엘라 사람이요?
 
 041. TOMÁS: Ele mesmo. Há uma semana ele me ligou de noite e perguntou: "Se Washington fez aqui, quem garante que não faz aí?"
-     토마스: 바로 그 사람이요. 일주일 전에 밤에 전화해서 물었어요. "워싱턴이 여기서 했다면, 거기서 안 한다고 누가 장담하나?"
+     토마스: 바로 그 사람이요. 일주일 전에 밤에 전화해서 물었어요. "워싱턴이 여기서 했다면, 거기서 안 한다고 누가 장담하오?"
 
 042. TOMÁS: Se vocês atacarem Roraima, ele vai ter a resposta, e vai repetir em todos os palanques de Caracas. E a América do Sul inteira também vai ter, de Bogotá a Buenos Aires.
      토마스: 당신들이 호라이마를 공격하면 그 사람은 답을 얻게 되고, 카라카스의 모든 연단에서 되풀이하겠죠. 보고타부터 부에노스아이레스까지 남미 전체도 답을 얻게 될 거고요.
@@ -194,7 +194,7 @@
      휘트컴: 그랬네요. 미안해요. 하지만 사실이에요.
 
 058. TOMÁS: Me dá o nome do hotel onde você está. Amanhã cedo, antes do café, eu te levo uma proposta que você possa defender em Washington sem passar vergonha, e eu também em Brasília.
-     토마스: 묵는 호텔 이름 알려 줘요. 내일 아침 일찍, 커피 마시기 전에 당신이 워싱턴에서 망신당하지 않고 밀어붙일 수 있는, 나도 브라질리아에서 그럴 수 있는 제안을 가져갈게요.
+     토마스: 묵는 호텔 이름 알려 줘요. 내일 아침 일찍, 커피 마시기 전에 당신이 워싱턴에서 망신당하지 않고 내세울 수 있는, 나도 브라질리아에서 그럴 수 있는 제안을 가져갈게요.
 
 059. WHITCOMB: Eu fico na base, se o general permitir. Não quero ser visto na cidade, porque em Boa Vista um americano de terno chama mais atenção que um elefante na praça, e eu não quero foto.
      휘트컴: 장군님이 허락하시면 기지에 머물게요. 시내에서 눈에 띄고 싶지 않아서요. 보아비스타에선 양복 입은 미국인이 광장의 코끼리보다 눈에 잘 띄거든요. 사진 찍히고 싶지 않아요.
@@ -265,18 +265,18 @@
      프라치스: 연방경찰이죠.
 
 081. TOMÁS: Isso. Com a informação deles, que é boa. Com o mandado do nosso juiz, que é a lei. E com a tropa do general cercando, que é a força. Os três juntos, e ninguém sozinho.
-     토마스: 그렇죠. 그쪽 정보로. 정보는 좋으니까. 우리 판사의 영장으로. 그게 법이니까. 그리고 장군님 병력이 포위한 채로. 그게 힘이고요. 셋이 함께, 누구도 혼자서가 아니라.
+     토마스: 그렇죠. 그쪽 정보로. 정보는 좋으니까. 우리 판사의 영장으로. 그게 법이니까. 그리고 장군님 병력이 포위한 채로. 그게 힘이고요. 셋이 함께요. 누구 혼자가 아니라.
 
 082. BRANDÃO: E o que os americanos ganham com isso? Porque eles não vão aceitar ficar só olhando.
      브랑당: 그걸로 미국은 뭘 얻소? 구경만 하는 걸 받아들일 사람들이 아닌데.
 
 083. TOMÁS: O que eles realmente querem, general, por baixo de todo o discurso. Resultado. Prisão, droga apreendida, fotografia.
-     토마스: 그 모든 말 아래에서 그쪽이 진짜 원하는 걸요, 장군님. 성과요. 체포, 압수한 마약, 사진.
+     토마스: 온갖 말 뒤에서 그쪽이 진짜 원하는 거요, 장군님. 성과요. 체포, 압수한 마약, 사진.
 
 084. LUÍZA: E documentos. Um drone não dá documento nenhum. Uma operação policial dá, e dá muito.
      루이자: 그리고 서류요. 드론은 서류를 하나도 못 줘요. 경찰 작전은 주죠. 아주 많이요.
 
-085. TOMÁS: Pensa como eles pensam. Pra Washington, terrorista preso com informação americana vale muito mais que galpão queimado, porque preso fala, entrega nome, entrega conta, e galpão queimado não.
+085. TOMÁS: Pense como eles pensam. Pra Washington, terrorista preso com informação americana vale muito mais que galpão queimado, porque preso fala, entrega nome, entrega conta, e galpão queimado não.
      토마스: 그쪽 식으로 생각해 보세요. 워싱턴 입장에선 미국 정보로 잡은 테러리스트가 불탄 창고보다 훨씬 값져요. 잡힌 사람은 말을 하고 이름도 계좌도 불지만, 불탄 창고는 말이 없으니까요.
 
 086. PRATES: E se eles quiserem participar?
@@ -360,7 +360,7 @@
      토마스: 이런 식이죠. "미국 정보로 브라질 연방경찰이 테러 조직 기반 시설을 해체했다." 정보의 공은 당신들이 가져가는 거예요.
 
 112. WHITCOMB: "Terrorista." Vocês aceitam a palavra?
-     휘트컴: "테러." 그 단어를 받아들이는 거예요?
+     휘트컴: "테러리스트." 그 단어를 받아들이는 거예요?
 
 113. TOMÁS: Vocês dizem a palavra de vocês. Nós dizemos a nossa: "organização criminosa". Cada um no seu comunicado, e ninguém corrige o outro.
      토마스: 당신들은 당신들 단어를 써요. 우린 우리 걸 쓰죠. "범죄 조직". 각자 성명에서요. 그리고 서로 고쳐 주지 않고.
@@ -401,7 +401,7 @@
 125. TOMÁS: Nem uma ruim.
      토마스: 나쁜 수도요.
 
-126. WHITCOMB: Eu levo isso a Washington hoje mesmo. Acho que aceitam, porque no fim do dia ninguém lá discute com número. Resultado é resultado.
+126. WHITCOMB: Eu levo isso a Washington hoje mesmo. Acho que aceitam, porque no fim das contas ninguém lá discute com número. Resultado é resultado.
      휘트컴: 오늘 바로 워싱턴에 가져갈게요. 받아들일 것 같아요. 결국 거기선 아무도 숫자랑 안 싸우거든요. 성과는 성과니까.
 
 127. BRANDÃO: E o drone?
@@ -428,7 +428,7 @@
      엘레나: 그리고 카이우는 화가 났어요. 전국 방송 공개 규탄을 원했는데, 이젠 복도를 다니며 당신이 물러졌다고 하고 다녀요.
 
 134. TOMÁS: O Caio sempre quer a briga, Helena, desde a faculdade. Esta semana, pela primeira vez, eu queria entender por quê.
-     토마스: 카이우는 대학 때부터 늘 싸움을 원했어요, 엘레나. 이번 주 처음으로 그 이유를 알고 싶어졌어요.
+     토마스: 카이우는 대학 때부터 늘 싸움을 원했어요, 엘레나. 이번 주에 처음으로 그 이유를 알고 싶어졌어요.
 
 135. PRATES: Rangel. O comitê fez a primeira reunião agora, e foi mais rápida do que eu esperava, porque os americanos chegaram com a lista pronta. Três alvos.
      프라치스: 랑제우. 위원회가 방금 첫 회의를 했는데, 미국 쪽이 명단을 다 만들어 와서 생각보다 빨리 끝났어요. 표적 세 개요.

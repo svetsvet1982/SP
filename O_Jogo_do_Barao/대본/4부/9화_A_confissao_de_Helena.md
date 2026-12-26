@@ -94,7 +94,7 @@
 024. TOMÁS: Por quê?
      토마스: 왜요?
 
-025. HELENA: Eu ia às reuniões de sigilo com o Sá. Eu era a que fazia a ata, a mocinha do caderno, pra quem ninguém olha duas vezes. E foi assim que eu vi o desenho do poço.
+025. HELENA: Eu ia às reuniões de sigilo com o Sá. Eu era a que fazia a ata, a mocinha do caderno, pra quem ninguém olhava duas vezes. E foi assim que eu vi o desenho do poço.
      엘레나: 사랑 같이 기밀 회의에 갔어요. 회의록 쓰는 사람이 나였죠. 공책 든 아가씨, 아무도 두 번 쳐다보지 않는. 그렇게 수직갱 도면을 봤어요.
 
 026. HELENA: Trezentos metros. Uma largura que só serve pra uma coisa, que é teste. E um coronel, tranquilo, dizendo que o presidente "não precisava saber detalhes".
@@ -122,7 +122,7 @@
      엘레나: 로도비아리아의 탁자에서 냅킨에 지도를 그렸어요. 파스텔 하나랑 사탕수수 주스 사이에서. 그는 그걸 접어 셔츠 주머니에 넣었고, 닷새 만에 보도했어요.
 
 034. TOMÁS: E uma semana depois, o presidente foi lá e jogou a pá de cal. Literalmente.
-     토마스: 그리고 일주일 뒤 대통령이 직접 가서 석회를 던졌죠. 말 그대로요.
+     토마스: 그리고 일주일 뒤 대통령이 직접 가서 석회 한 삽을 끼얹었죠. 말 그대로요.
 
 035. HELENA: Eu assisti na televisão do refeitório do Itamaraty, sentada do lado do Sá. E ele chorou, Tomás. Chorou de alegria, com o garfo na mão, na frente de todo mundo.
      엘레나: 이타마라치 구내식당 텔레비전으로 봤어요. 사 옆에 앉아서. 그리고 그가 울었어요, 토마스. 기뻐서, 포크를 든 채로, 모두가 보는 앞에서.
@@ -155,7 +155,7 @@
      엘레나: "기자랑 점심 먹는 서른 살 야심가. 아무도 이상하게 여기지 않을 거고, 아무도 편들지 않을 거야. 그게 제일 쉬워."
 
 045. TOMÁS: E ele mandou a senhora escrever o nome. Com a sua própria letra.
-     토마스: 그리고 사무총장님더러 이름을 쓰라고 했고요. 사무총장님 자신의 글씨로.
+     토마스: 그리고 사무총장님더러 이름을 쓰라고 했고요. 직접, 사무총장님 손글씨로.
 
 046. HELENA: Porque assim eu nunca ia falar, entende? Ele não precisava me ameaçar, nem me vigiar. Quem escreve o nome do inocente vira cúmplice pra sempre, e o cúmplice se vigia sozinho.
      엘레나: 그래야 내가 절대 말을 못 하니까요, 알겠어요? 날 협박할 필요도, 감시할 필요도 없었어요. 무고한 사람 이름을 쓴 사람은 영원히 공범이 되고, 공범은 스스로를 감시하거든요.
@@ -205,7 +205,7 @@
 ### 장면2 (061~100) — 2년, 그리고 제네바
 
 061. HELENA: Ele nunca pediu dinheiro, e isso é o mais perverso. Pedia coisas pequenas, quase gentis, como quem pede o sal na mesa. "Só uma data, Helena." "Só um número."
-     엘레나: 돈은 한 번도 요구 안 했어요. 그게 제일 악랄한 점이죠. 작은 걸, 거의 다정하게 원했어요. 식탁에서 소금 좀 달라는 듯이. "날짜 하나만, 엘레나." "숫자 하나만."
+     엘레나: 돈은 한 번도 요구 안 했어요. 그게 제일 악랄한 점이죠. 작은 걸 부탁했죠, 거의 다정하게. 식탁에서 소금 좀 달라는 듯이. "날짜 하나만, 엘레나." "숫자 하나만."
 
 062. TOMÁS: A cópia três. A cópia quatro. O "quatro vírgula um".
      토마스: 사본 3번. 사본 4번. "4.1".
@@ -256,7 +256,7 @@
      토마스: 저 말고도 여섯 명이 더 있었어요.
 
 078. HELENA: E a Vera. Que tinha a posição mínima numa pasta azul, aquela que nunca saía da bolsa dela. E que, na véspera, jantou com um senador.
-     엘레나: 그리고 베라도요. 최저선을 파란 서류철에 갖고 있었죠. 늘 핸드백에서 꺼내지 않던 그 서류철. 그리고 그 전날 밤 상원의원과 저녁을 먹었고요.
+     엘레나: 그리고 베라도요. 최저선을 파란 서류철에 갖고 있었죠. 핸드백 밖으로 나오는 법이 없던 그 서류철. 그리고 그 전날 밤 상원의원과 저녁을 먹었고요.
 
 079. TOMÁS: O Lacerda.
      토마스: 라세르다.
@@ -321,7 +321,7 @@
 099. TOMÁS: E agora?
      토마스: 그럼 지금은요?
 
-100. HELENA: Agora eu já acabei, Tomás. Só falta assinar. A carta está na gaveta da escrivaninha, datada de amanhã, escrita à mão, com a minha letra redondinha de sempre.
+100. HELENA: Agora eu já estou acabada, Tomás. Só falta assinar. A carta está na gaveta da escrivaninha, datada de amanhã, escrita à mão, com a minha letra redondinha de sempre.
      엘레나: 이제 난 이미 끝났어요, 토마스. 서명만 남았죠. 사직서는 책상 서랍에 있어요. 내일 날짜로, 손으로 쓴 거예요. 늘 그렇듯 동글동글한 내 글씨로.
 
 ### 절정·반전 (101~130) — 사직서
@@ -354,7 +354,7 @@
      토마스: 90년엔 소우자 단타스였어요, 분명히. 따르지 않고 모든 걸 걸었죠. 경력보다 더 큰 걸 구하려고. 그건 아무도 사무총장님한테서 빼앗을 수 없어요.
 
 110. TOMÁS: O erro foi depois. Foi quando a senhora deixou o Leitão pegar a sua coragem e transformar, com a sua própria letra, na desgraça de outro homem.
-     토마스: 잘못은 그다음이에요. 레이탕이 사무총장님의 용기를 가져다가, 사무총장님 자신의 글씨로, 다른 사람의 불행으로 바꾸게 내버려 둔 것.
+     토마스: 잘못은 그다음이에요. 레이탕이 사무총장님의 용기를 가져다가, 사무총장님 손글씨로, 다른 사람의 불행으로 바꾸게 내버려 둔 것.
 
 111. HELENA: E por isso eu tenho que sair.
      엘레나: 그러니까 난 나가야 해요.
@@ -475,5 +475,5 @@
 149. HELENA: Tomás. Eu li a sua mensagem, duas vezes, aqui na varanda. A resposta é sim. Eu fico. E minto pra ele, pela última vez.
      엘레나: 토마스. 문자 읽었어요. 여기 베란다에서 두 번이나. 대답은 '네'예요. 남을게요. 그리고 그한테 거짓말할게요. 마지막으로.
 
-150. TOMÁS: Ainda não pede demissão. Preciso que ele acredite que a senhora está do lado dele.
+150. TOMÁS: Ainda não peça demissão. Preciso que ele acredite que a senhora está do lado dele.
      토마스: 아직 사직하지 마세요. 그 사람이 사무총장님이 자기편이라고 믿게 해야 하니까요.

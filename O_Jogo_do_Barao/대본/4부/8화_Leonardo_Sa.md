@@ -20,14 +20,14 @@
 
 ### 도입 (001~020) — 상파울루행 고속도로
 
-001. DITO: Doutor, faltam quarenta minutos pra Faria Lima, se a Marginal não travar. O senhor tem certeza? Ainda dá tempo de eu pegar o retorno e a gente voltar pra Brasília como se nada.
+001. DITO: Doutor, faltam quarenta minutos pra Faria Lima, se a Marginal não travar. O senhor tem certeza? Ainda dá tempo de eu pegar o retorno e a gente voltar pra Brasília como se nada tivesse acontecido.
      디투: 박사님, 마르지나우가 안 막히면 파리아 리마까지 40분 남았어요. 정말 가실 거예요? 아직 유턴해서 아무 일 없던 것처럼 브라질리아로 돌아갈 시간 있어요.
 
 002. TOMÁS: Tenho, Dito. Ele me convidou duas vezes. Recusar uma terceira seria falta de educação, e eu não quero dar a ele esse prazer.
      토마스: 네, 디투. 두 번 초대받았어요. 세 번째도 거절하면 실례죠. 그 사람한테 그런 즐거움을 주고 싶진 않아요.
 
 003. PRATES: Rangel, a sala vai estar limpa de escuta. De escuta nossa, quero dizer, porque eles vão ter varrido tudo antes de você chegar. Leva um microfone, pelo menos um pequeno.
-     프라치스: 랑제우, 그 방엔 도청기가 없을 거예요. 우리 도청기 말이에요. 당신이 오기 전에 저쪽이 싹 쓸어 놨을 테니까. 마이크 하나 차고 가요. 작은 거라도.
+     프라치스: 랑제우, 그 방엔 도청기가 없을 거예요. 우리 도청기 말이에요. 오기 전에 저쪽이 싹 쓸어 놨을 테니까. 마이크 하나 차고 가요. 작은 거라도.
 
 004. TOMÁS: Ele vai procurar, delegada, e vai achar, porque é isso que ele faz há trinta anos. E quando achar, a conversa acaba antes de começar.
      토마스: 그 사람이 찾을 거예요, 경정님. 그리고 찾아낼 거예요. 30년째 그 일만 해 온 사람이니까. 찾으면 대화는 시작도 전에 끝나죠.
@@ -53,7 +53,7 @@
 011. PRATES: Você quer usar o espião dele como o nosso gravador. Eu já vi muita coisa nessa polícia, Rangel, mas essa é nova.
      프라치스: 그 사람 스파이웨어를 우리 녹음기로 쓰겠다는 거군요. 랑제우, 경찰 생활하면서 별걸 다 봤지만 이건 처음이네요.
 
-012. TOMÁS: Ele mesmo instalou. Seria pena desperdiçar.
+012. TOMÁS: Ele mesmo instalou. Seria uma pena desperdiçar.
      토마스: 직접 설치해 준 건데요. 버리면 아깝죠.
 
 013. LUÍZA: Probabilidade de ele perceber?
@@ -66,7 +66,7 @@
      디투: 우리 아버지 시절엔요, 박사님, 그런 걸 "고양이한테 독 탄 우유 먹이기"라고 했어요. 똑똑한 고양이일수록 자기 코를 제일 믿는다고 하셨죠.
 
 016. TOMÁS: Seu pai era mais perigoso que o Azeredo, Dito.
-     토마스: 당신 아버지가 아제레두보다 위험한 분이었네요, 디투.
+     토마스: 아버님이 아제레두보다 더 위험한 분이었네요, 디투.
 
 017. DITO: Era. Mas só dirigia.
      디투: 그랬죠. 운전만 했지만요.
@@ -78,7 +78,7 @@
      토마스: 한 시간 안에 안 나오면, 그 사람이 이야기를 전부 하고 있다는 뜻이에요. 37년 치 이야기가 그보다 짧을 리 없으니까요.
 
 020. PRATES: Ou porque você aceitou a proposta.
-     프라치스: 아니면 당신이 제안을 받아들였거나.
+     프라치스: 아니면 제안을 받아들였거나.
 
 ### 장면1 (021~060) — 18층
 
@@ -97,7 +97,7 @@
 025. TOMÁS: Leonardo Sá.
      토마스: 레오나르두 사.
 
-026. SÁ: Tomás Rangel. Senta, meu caro, senta, que a cadeira é boa e a conversa vai ser longa. Café? É de Minas, torrado na semana. Não de cápsula; cápsula é para quem tem pressa.
+026. SÁ: Tomás Rangel. Senta, meu caro, senta, que a cadeira é boa e a conversa vai ser longa. Café? É de Minas, torrado esta semana. Não de cápsula; cápsula é para quem tem pressa.
      사: 토마스 랑제우. 앉아요, 친구, 앉아요. 의자도 좋고 얘기도 길 테니까. 커피? 미나스 거예요, 이번 주에 볶은. 캡슐 아니고요. 캡슐은 바쁜 사람들이나 마시는 거죠.
 
 027. TOMÁS: Aceito.
@@ -119,7 +119,7 @@
      사: 휴대폰으로, 전보로, 친구들로요. 좋은 친구들을 뒀어요, 친구. 비싸지만 좋은. 몇몇은 당신 생각보다 훨씬 싸게 먹혔지만.
 
 033. TOMÁS: O Caio, por exemplo.
-     토마스: 카이우 같은.
+     토마스: 예를 들면 카이우요.
 
 034. SÁ: O Caio foi barato. Uma criança doente sai barato, porque o pai não negocia, só implora. É triste, eu sei, mas é mercado.
      사: 카이우는 쌌어요. 아픈 아이는 싸게 먹혀요. 아버지가 흥정을 안 하고 애원만 하니까. 슬프죠, 알아요. 하지만 그게 시장이에요.
@@ -196,8 +196,8 @@
 058. TOMÁS: E por que voltou em vinte e cinco?
      토마스: 그럼 왜 25년에 돌아왔어요?
 
-059. SÁ: Porque a minha melhor amiga chegou ao sétimo andar. E eu queria ver de perto, depois de trinta e sete anos, o que ela tinha feito com o lugar que era pra ser meu.
-     사: 내 가장 친한 친구가 7층에 올라갔으니까요. 37년 만에, 내 자리였어야 할 그곳에서 그녀가 뭘 했는지 가까이서 보고 싶었어요.
+059. SÁ: Porque a minha melhor amiga chegou ao sétimo andar. E eu queria ver de perto, depois de trinta e cinco anos, o que ela tinha feito com o lugar que era pra ser meu.
+     사: 내 가장 친한 친구가 7층에 올라갔으니까요. 35년 만에, 내 자리였어야 할 그곳에서 그 친구가 뭘 했는지 가까이서 보고 싶었어요.
 
 060. TOMÁS: Ver ou cobrar?
      토마스: 보려고요, 받아 내려고요?
@@ -205,7 +205,7 @@
 ### 장면2 (061~100) — 시장에는 수요가 있었을 뿐
 
 061. SÁ: Cobrar é uma palavra feia, de agiota. Eu prefiro "atender a demanda". O mercado pediu, eu entreguei, e entreguei bem. Não é culpa minha se o mercado tem mau gosto.
-     사: 받아 낸다는 건 못생긴 말이에요. 사채업자 말이죠. 난 "수요 충족"이 좋아요. 시장이 원했고, 난 납품했고, 잘 납품했죠. 시장 취향이 나쁜 건 내 탓이 아니에요.
+     사: 받아 낸다는 건 험한 말이에요. 사채업자 말이죠. 난 "수요 충족"이 좋아요. 시장이 원했고, 난 납품했고, 잘 납품했죠. 시장 취향이 나쁜 건 내 탓이 아니에요.
 
 062. TOMÁS: Os vídeos falsos da eleição.
      토마스: 선거 딥페이크 영상들.
@@ -223,7 +223,7 @@
      토마스: 아빈 보고서. 어느 버전에도 없던 그 새 문장. 누군가 루이자 말투를 흉내 내서 쓴.
 
 067. SÁ: Ah, essa é a minha favorita, de longe. A Luíza escreve bem, com aquela precisão de quem conta tudo. Mas eu escrevo como ela escreveria com medo, e ninguém percebeu a diferença.
-     사: 아, 그건 단연코 내가 제일 좋아하는 거예요. 루이자는 글을 잘 쓰죠. 뭐든 세어 보는 사람 특유의 정확함으로. 하지만 난 그녀가 겁먹었을 때 쓸 법하게 써요. 그리고 아무도 차이를 못 알아챘죠.
+     사: 아, 그건 단연코 내가 제일 좋아하는 거예요. 루이자는 글을 잘 쓰죠. 뭐든 세어 보는 사람 특유의 정확함으로. 하지만 난 루이자가 겁먹었을 때 쓸 법하게 써요. 그리고 아무도 차이를 못 알아챘죠.
 
 068. TOMÁS: E vendeu pra quem?
      토마스: 그리고 누구한테 팔았어요?
@@ -253,7 +253,7 @@
      토마스: 그리고 포르탈레자 케이블.
 
 077. SÁ: Esse eu confesso que me orgulha. Um armário de energia, uma caixa de sapato com um computador dentro. Dois anos e meio. Ninguém abriu. É o tipo de obra que nenhum museu vai expor.
-     사: 그건 솔직히 자랑스러워요. 전력 함 하나, 컴퓨터 든 신발 상자 하나. 2년 반. 아무도 안 열었죠. 어느 박물관도 전시하지 않을 그런 작품이에요.
+     사: 그건 솔직히 자랑스러워요. 배전함 하나, 컴퓨터 든 신발 상자 하나. 2년 반. 아무도 안 열었죠. 어느 박물관도 전시하지 않을 그런 작품이에요.
 
 078. TOMÁS: Até Angola abrir.
      토마스: 앙골라가 열 때까지는.
@@ -333,7 +333,7 @@
      토마스: 고용이요.
 
 103. SÁ: Você está afastado. Sem salário integral. Com uma conta falsa em Genebra no seu nome e metade de Brasília achando que ela é verdadeira.
-     사: 당신은 정지 상태예요. 월급도 깎였고. 당신 이름으로 된 제네바 가짜 계좌까지 있고, 브라질리아 절반은 그게 진짜라고 믿죠.
+     사: 당신은 직무정지 상태예요. 월급도 깎였고. 당신 이름으로 된 제네바 가짜 계좌까지 있고, 브라질리아 절반은 그게 진짜라고 믿죠.
 
 104. TOMÁS: Que o senhor abriu.
      토마스: 당신이 연 계좌죠.
@@ -368,7 +368,7 @@
 114. TOMÁS: O senhor sabe onde o Caio está.
      토마스: 카이우가 어디 있는지 아시죠.
 
-115. SÁ: Montevidéu. Quinto andar. No meu prédio. O pobre achou que fugia de mim e veio morar dois andares embaixo. Eu cumprimento o menino no elevador; é um garoto educado.
+115. SÁ: Montevidéu. Quinto andar. No meu prédio. O pobre achou que fugia de mim e veio morar dois andares abaixo. Eu cumprimento o menino no elevador; é um garoto educado.
      사: 몬테비데오. 5층. 내 건물이에요. 불쌍하게도 나한테서 도망친다면서 바로 두 층 아래 와서 살더라고요. 엘리베이터에서 그 애한테 인사해요. 예의 바른 아이예요.
 
 116. TOMÁS: E o senhor deixou.
@@ -387,7 +387,7 @@
      토마스: 누구한테요?
 
 121. SÁ: Pra todo mundo que está mais alto que a Helena. Ministros, generais, gente que hoje dá entrevista sobre ética. Inclusive pra mim.
-     사: 엘레나보다 높은 모든 사람한테요. 장관들, 장군들, 오늘날 윤리에 대해 인터뷰하는 사람들. 나를 포함해서.
+     사: 엘레나보다 높은 모든 사람한테요. 장관들, 장군들, 요즘 윤리를 주제로 인터뷰하는 사람들. 나를 포함해서.
 
 122. TOMÁS: E se eu recusar a sociedade?
      토마스: 제가 동업을 거절하면요?
@@ -419,7 +419,7 @@
 ### 마무리 (131~150) — 지팡이 끝의 질문
 
 131. SÁ: Então você trouxe uma carta. Muito bem, eu respeito isso. Eu também trouxe uma. Quer ver a minha?
-     사: 그러니까 카드 한 장을 가져왔군요. 좋아요, 그건 인정하죠. 나도 하나 가져왔어요. 내 것 볼래요?
+     사: 그러니까 패 한 장을 가져왔군요. 좋아요, 그건 인정하죠. 나도 하나 가져왔어요. 내 것 볼래요?
 
 132. TOMÁS: Pode mostrar.
      토마스: 보여 주세요.
@@ -428,7 +428,7 @@
      사: 내가 떨어지면, 당신 제네바 계좌를 연 사람도 같이 떨어져요. 그게 누군지 아는 건 나뿐이니까. 그리고 내가 없으면 당신 이름은 아무도 다시 열지 않을 서류철 속에서 영영 더럽혀진 채로 남죠.
 
 134. TOMÁS: Isso não é carta. É ameaça.
-     토마스: 그건 카드가 아니에요. 협박이죠.
+     토마스: 그건 패가 아니에요. 협박이죠.
 
 135. SÁ: No meu ramo, é a mesma coisa. Bom café?
      사: 내 업계에선 같은 거예요. 커피 맛있었어요?

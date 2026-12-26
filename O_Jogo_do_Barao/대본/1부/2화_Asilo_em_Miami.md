@@ -109,8 +109,8 @@
 029. HELENA: E tem mais. Mostra pra eles, delegada.
      엘레나: 더 있어요. 보여 드려요, 경정님.
 
-030. PRATES: Às vinte e cinquenta e cinco, o piloto recebeu uma mensagem no celular. Curta, de um número desconhecido. Três palavras.
-     프라치스: 밤 8시 55분, 조종사가 휴대폰으로 문자를 받았습니다. 모르는 번호에서 온 짧은 문자요. 세 단어였어요.
+030. PRATES: Às vinte e cinquenta e cinco, o piloto recebeu uma mensagem no celular. Curta, de um número desconhecido. Quatro palavras.
+     프라치스: 밤 8시 55분, 조종사가 휴대폰으로 문자를 받았습니다. 모르는 번호에서 온 짧은 문자요. 네 단어였어요.
 
 031. LUÍZA: Quais?
      루이자: 뭐라고요?

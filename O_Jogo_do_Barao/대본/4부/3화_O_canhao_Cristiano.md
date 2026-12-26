@@ -85,7 +85,7 @@
 021. BRANDÃO: Rangel. Eu estou no meio de uma reunião de planejamento e você me liga pra falar de um canhão de cento e sessenta anos? Diga logo, porque o meu tempo hoje é curto.
      브랑당: 랑제우. 난 기획 회의 중인데, 160년 된 대포 얘기 하려고 전화했소? 빨리 말하시오. 오늘은 시간이 없으니까.
 
-022. TOMÁS: E de Itaipu, general. As duas coisas estão ligadas, mais do que parece. Me dá cinco minutos e eu explico, prometo.
+022. TOMÁS: E de Itaipu, general. As duas coisas estão ligadas, mais do que parece. Me dê cinco minutos e eu explico, prometo.
      토마스: 그리고 이타이푸 얘기도요, 장군님. 둘이 보기보다 훨씬 깊이 연결돼 있어요. 5분만 주세요. 설명할게요, 약속해요.
 
 023. BRANDÃO: Você está afastado, Rangel. E me liga do pátio de um museu, como se fosse a coisa mais natural do mundo. Isso, por si só, já me deixa nervoso.
@@ -125,7 +125,7 @@
      토마스: 아크리 기억하세요? 남작은 싸우는 대신 땅값을 치렀죠. 당시 군인들은 그걸 굴욕이라고, 약함이라고 여겼어요. 빼앗을 수 있는 걸 돈 주고 사는 나라라고.
 
 035. BRANDÃO: E cento e vinte anos depois ninguém discute o Acre, eu sei, eu sei. Você já usou essa comigo, Rangel, e não faz tanto tempo assim. Mas tudo bem, continue, pelo visto você não vai parar.
-     브랑당: 그리고 120년 뒤 아무도 아크리를 문제 삼지 않는다, 알아요, 안다고. 그 얘긴 전에 나한테 써먹었잖소, 랑제우. 그것도 얼마 전에. 하지만 좋소, 계속하시오. 보아하니 멈출 생각도 없는 것 같으니.
+     브랑당: 그리고 120년 뒤 아무도 아크리를 문제 삼지 않는다, 알고 있소, 안다고. 그 얘긴 전에 나한테 써먹었잖소, 랑제우. 그것도 얼마 전에. 하지만 좋소, 계속하시오. 보아하니 멈출 생각도 없는 것 같으니.
 
 036. TOMÁS: Usei porque funcionou. O senhor confiou em mim naquele dia.
      토마스: 먹혔으니까 썼죠. 그날 장군님은 절 믿어 주셨어요.
@@ -152,7 +152,7 @@
      브랑당: 아순시온에 있는 브라질 유산이라.
 
 044. CELINA: E com uma placa, general. "Comodato do povo brasileiro ao povo paraguaio." Em português, espanhol e guarani, as três línguas daquela guerra. Assim ninguém pode dizer que o Brasil esqueceu de onde o canhão saiu.
-     셀리나: 명판도 달고요, 장군님. 「브라질 국민이 파라과이 국민에게 대여함」. 포르투갈어, 스페인어, 과라니어로. 그 전쟁의 세 언어로. 그럼 브라질이 대포의 출처를 잊었다고 아무도 말 못 하죠.
+     셀리나: 명판도 달고요, 장군님. "브라질 국민이 파라과이 국민에게 대여함." 포르투갈어, 스페인어, 과라니어로. 그 전쟁의 세 언어로. 그럼 브라질이 대포의 출처를 잊었다고 아무도 말 못 하죠.
 
 045. TOMÁS: E, antes de ir, uma exposição conjunta, aqui no Rio, durante seis meses. Com curadoria dos dois países, sentados na mesma mesa, discutindo cada legenda. Uma coisa é devolver um objeto, outra é contar a história juntos.
      토마스: 그리고 가기 전에 여기 리우에서 6개월간 공동 전시회를 여는 거예요. 두 나라가 공동 기획하고, 한 테이블에 앉아서 설명문 하나하나를 논의하면서. 물건을 돌려주는 것과 이야기를 함께 들려주는 건 다른 일이니까요.
@@ -172,13 +172,13 @@
 050. TOMÁS: Até o vizinho, general. Inimigo foi há cento e sessenta anos.
      토마스: 이웃에게까지요, 장군님. 적이었던 건 160년 전이에요.
 
-051. CELINA: E o Exército paraguaio recebe na ponte da Amizade. Militar entrega pra militar, com continência, sem político no meio da foto.
+051. CELINA: E o Exército paraguaio recebe na Ponte da Amizade. Militar entrega pra militar, com continência, sem político no meio da foto.
      셀리나: 그리고 파라과이 육군이 우정의 다리에서 받는 거죠. 군인이 군인에게, 거수경례하면서. 사진 한가운데 정치인 없이.
 
 052. BRANDÃO: Militar entregando pra militar. Isso, pelo menos, os meus oficiais entendem.
      브랑당: 군인이 군인에게 건넨다라. 그건 적어도 우리 장교들이 이해하겠군.
 
-053. TOMÁS: Não é rendição, general. É um gesto entre soldados. Talvez o mais nobre que um exército pode fazer em tempo de paz, porque só quem venceu pode devolver. Quem perdeu não tem o que devolver.
+053. TOMÁS: Não é rendição, general. É um gesto entre soldados. Talvez o mais nobre que um exército possa fazer em tempo de paz, porque só quem venceu pode devolver. Quem perdeu não tem o que devolver.
      토마스: 항복이 아닙니다, 장군님. 군인 사이의 예우죠. 어쩌면 평화 시에 군대가 할 수 있는 가장 고귀한 일이요. 돌려줄 수 있는 건 이긴 쪽뿐이니까. 진 쪽은 돌려줄 게 없으니까요.
 
 054. BRANDÃO: Você fala como se tivesse ensaiado.
@@ -188,7 +188,7 @@
      토마스: 비행기에서 연습했어요. 정지된 사람은 시간이 많으니까.
 
 056. BRANDÃO: Está bem. Eu levo ao comandante do Exército ainda hoje. Se ele aceitar, o ministro aceita; o ministro nunca contraria o comandante em assunto de honra. Mas não espere resposta antes de amanhã.
-     브랑당: 좋소. 오늘 중으로 육군 참모총장한테 가져가겠소. 그가 받아들이면 장관도 받아들일 거요. 명예 문제에서 장관은 참모총장을 거스른 적이 없으니까. 하지만 내일 전엔 답을 기대하지 마시오.
+     브랑당: 좋소. 오늘 중으로 육군 참모총장한테 가져가겠소. 총장이 받아들이면 장관도 받아들일 거요. 명예 문제에서 장관은 참모총장을 거스른 적이 없으니까. 하지만 내일 전엔 답을 기대하지 마시오.
 
 057. TOMÁS: Obrigado, general.
      토마스: 감사합니다, 장군님.
@@ -220,10 +220,10 @@
      텔리스: 비용은요? 실제로 그 크기 대포를 빌려주는 데 얼마나 들어요?
 
 066. CELINA: Transporte, seguro e uma exposição. Menos que um jantar de cúpula, com certeza, e dura bem mais na memória das pessoas. Se a gente fizer as contas direito, é o gesto mais barato da década.
-     셀리나: 운송, 보험, 그리고 전시회 하나. 정상회의 만찬보다 확실히 덜 들어요. 그리고 사람들 기억엔 훨씬 오래 남죠. 제대로 계산하면 이 10년 동안 가장 싼 제스처예요.
+     셀리나: 운송, 보험, 그리고 전시회 하나. 정상회의 만찬보다 확실히 덜 들어요. 그리고 사람들 기억엔 훨씬 오래 남죠. 제대로 계산하면 최근 10년 사이 가장 싼 제스처예요.
 
 067. VERA: E o Congresso? Você sabe muito bem o que vão dizer: que estamos entregando a história do Brasil de presente, embrulhada pra viagem. E a oposição vai adorar a manchete.
-     베라: 의회는요? 뭐라고 할지 잘 알잖아요. 우리가 브라질 역사를 선물 포장까지 해서 넘긴다고 하겠죠. 야당은 그 헤드라인을 아주 좋아하겠죠.
+     베라: 의회는요? 뭐라고 할지 잘 알잖아요. 우리가 브라질 역사를 선물 포장까지 해서 넘긴다고 하겠죠. 야당은 그 헤드라인을 아주 반길 거고요.
 
 068. TOMÁS: A história continua aqui, chanceler. Na exposição, no livro, na sala de aula. O que vai embora é o bronze. Um país não fica menor por devolver um sino, chanceler. Fica maior.
      토마스: 역사는 여기 남아요, 장관님. 전시회에, 책에, 교실에. 떠나는 건 청동이죠. 나라는 종 하나 돌려준다고 작아지지 않아요, 장관님. 커지죠.
@@ -300,7 +300,7 @@
 092. ROSA: A minha bisavó rezava pelos sinos de Humaitá, senhor Rangel. Todo domingo. Dizia que eles tinham ido pro Brasil e nunca mais tinham tocado, e que por isso Deus ouvia menos o Paraguai.
      로사: 우리 증조할머니는 우마이타 종들을 위해 기도하셨어요, 랑제우 씨. 일요일마다. 종들이 브라질로 가서 다시는 안 울렸다고, 그래서 하느님이 파라과이 말을 덜 들으신다고 하셨죠.
 
-093. CELINA: Não podem mais tocar, senhora, isso é verdade. Viraram canhão. Mas podem voltar pra casa, e às vezes voltar já é uma forma de tocar. Pelo menos é o que eu acredito, depois de uma vida inteira cuidando de objetos.
+093. CELINA: Não podem mais tocar, senhora, isso é verdade. Viraram canhão. Mas podem voltar pra casa, e às vezes voltar já é uma forma de tocar. Pelo menos é nisso que eu acredito, depois de uma vida inteira cuidando de objetos.
      셀리나: 이젠 울릴 수 없어요, 부인. 그건 사실이에요. 대포가 됐으니까. 하지만 집으로 돌아갈 수는 있어요. 그리고 때로는 돌아가는 것 자체가 울리는 방식이죠. 적어도 평생 유물을 돌봐 온 저는 그렇게 믿어요.
 
 094. ROSA: Senhor Rangel. Isso foi ideia sua.
@@ -313,7 +313,7 @@
      로사: 뭐라고 해야 할지 모르겠네요.
 
 097. TOMÁS: Diga sim ao mercado livre. E à cláusula de revisão a cada cinco anos, que é o que protege o seu país do próximo governo que esquecer de vocês.
-     토마스: 자유시장에 예라고 해 주세요. 그리고 5년마다 재검토 조항에도요. 그게 당신 나라를 잊어버릴 다음 정부로부터 지켜 주는 장치니까.
+     토마스: 자유시장에 예라고 해 주세요. 그리고 5년마다 재검토 조항에도요. 그게 그쪽 나라를 잊어버릴 다음 정부로부터 지켜 주는 장치니까.
 
 098. ROSA: O senhor é impossível.
      로사: 당신은 못 말려요.
@@ -335,7 +335,7 @@
 103. FONSECA: Com o mercado livre. Trinta por cento da sobra paraguaia pode ser vendida diretamente no mercado livre brasileiro, a preço de mercado, sem passar pela estatal. Era o que eles queriam desde o começo.
      폰세카: 자유시장 포함이오. 파라과이 잉여분의 30퍼센트를 국영 회사를 거치지 않고 브라질 자유시장에 시장가로 직접 팔 수 있소. 처음부터 그쪽이 원하던 거였소.
 
-104. TELES: E a tarifa pros consumidores brasileiros cai, o que é ótimo pra todo mundo. Porque a dívida acabou e a competição aumentou ao mesmo tempo. O consumidor vai sentir isso na conta de luz.
+104. TELES: E a tarifa pros consumidores brasileiros cai, o que é ótimo pra todo mundo. Porque a dívida acabou e a concorrência aumentou ao mesmo tempo. O consumidor vai sentir isso na conta de luz.
      텔리스: 그리고 브라질 소비자 요금은 내려가요. 모두에게 좋은 일이죠. 채무는 끝났고 동시에 경쟁은 늘었으니까. 소비자는 전기 요금 고지서에서 그걸 느낄 거예요.
 
 105. TOMÁS: E as termelétricas?
@@ -461,7 +461,7 @@
      토마스: 그러니까 유출이 오히려 육군이 그 아이디어를 묻는 대신 지키게 만들었네요. 흘린 사람은 대포를 죽이려다 오히려 방탄을 입혀 준 셈이에요.
 
 145. BRANDÃO: Militar não gosta de ser pressionado por político, nunca gostou. Quem vazou não conhece militar, Rangel. Ele achou que ia empurrar o Exército contra o governo, e empurrou pro outro lado.
-     브랑당: 군인은 정치인한테 압박받는 걸 싫어하오. 예전부터 그랬지. 흘린 사람은 군인을 모르는군, 랑제우. 육군을 정부 반대편으로 밀어붙일 줄 알았겠지만, 반대쪽으로 민 거요.
+     브랑당: 군인은 정치인한테 압박받는 걸 싫어하오. 예전부터 그랬지. 흘린 사람은 군인을 모르는군, 랑제우. 육군을 정부 반대편으로 밀어붙일 줄 알았겠지만, 오히려 정부 쪽으로 민 거요.
 
 146. LUÍZA: Ou conhece política demais. E militar de menos.
      루이자: 아니면 정치는 너무 잘 알고, 군인은 너무 모르거나.

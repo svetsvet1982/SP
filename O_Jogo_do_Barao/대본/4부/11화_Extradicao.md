@@ -26,7 +26,7 @@
 002. TOMÁS: Começa pela vermelha.
      토마스: 빨간 것부터요.
 
-003. LUÍZA: A chanceler. Primeiro, o caderno do Caio, aquela linha que a gente já conhece de cor: "V., março de 2024, posição mínima, trezentos mil dólares."
+003. LUÍZA: A chanceler. Primeiro, o caderno do Caio, aquela linha que a gente já conhece de cor: "V., março de dois mil e vinte e quatro, posição mínima, trezentos mil dólares."
      루이자: 장관. 먼저 카이우 공책. 우리가 이미 외워 버린 그 줄이요. "V., 2024년 3월, 최저선, 30만 달러."
 
 004. LUÍZA: Mais o telegrama reservado do Carrasco, com a minha assinatura e o carimbo de leitura. Só ela leu, o sistema confirma. E mesmo assim o Sá apareceu lá, pontualmente, de bengala.
@@ -75,7 +75,7 @@
      루이자: 그런데 3주 뒤면 뉴욕 표결이에요. 계산이 안 맞아요, 토마스. 한쪽은 6개월, 다른 쪽은 21일.
 
 019. TOMÁS: Com a chanceler sentada na cadeira do Brasil, discursando sobre soberania de dados, enquanto vende os nossos por baixo da mesa.
-     토마스: 장관이 브라질 자리에 앉아서 데이터 주권에 대해 연설하는 채로요. 책상 밑으로는 우리 걸 팔면서.
+     토마스: 그동안 장관은 브라질 자리에 앉아 데이터 주권을 연설하겠죠. 책상 밑으로는 우리 걸 팔면서.
 
 020. DITO: Doutor, o seu celular normal está tocando. Olha o número. É o senador.
      디투: 박사님, 평소 휴대폰 울려요. 번호 보세요. 그 상원의원이에요.
@@ -83,43 +83,43 @@
 ### 장면1 (021~060) — 마지막 거래 제안
 
 021. LACERDA: Rangel. Eu soube de Montevidéu, claro, Brasília inteira já sabe. Parabéns, sinceramente. Você é melhor do que eu pensava, e olha que eu pensava bem de você.
-     라세르다: 랑제우. 몬테비데오 얘기 들었어요. 물론 브라질리아 전체가 벌써 알죠. 진심으로 축하해요. 생각보다 대단하네요. 원래도 좋게 생각했는데 말이죠.
+     라세르다: 랑제우. 몬테비데오 얘기 들었네. 물론 브라질리아 전체가 벌써 알지. 진심으로 축하하네. 생각보다 대단하군. 원래도 자넬 좋게 생각했는데 말이야.
 
 022. TOMÁS: Senador. O senhor liga pra me dar parabéns?
      토마스: 의원님. 축하하려고 전화하셨어요?
 
 023. LACERDA: Ligo pra fazer um acordo. Entre adultos, sem plateia, sem microfone. Você tem papéis. Eu tenho papéis. A gente pode trocar papel por papel e todo mundo dorme em paz.
-     라세르다: 거래하려고 전화했어요. 어른 대 어른으로, 관중도 마이크도 없이. 당신한테도 서류가 있고, 나한테도 있죠. 서류랑 서류를 맞바꾸면 다들 편히 잘 수 있어요.
+     라세르다: 거래하려고 걸었네. 어른 대 어른으로, 관중도 마이크도 없이. 자네한테도 서류가 있고, 나한테도 있지. 서류랑 서류를 맞바꾸면 다들 편히 잘 수 있어.
 
 024. TOMÁS: O senhor tem uma conta falsa em Genebra. No meu nome.
      토마스: 의원님한텐 제네바 가짜 계좌가 있죠. 제 이름으로 된.
 
 025. LACERDA: Que eu posso retirar amanhã de manhã. Uma nota curta: "erro de assessoria", com pedido de desculpas e tudo. Você volta ao cargo. Limpo, com crachá novo.
-     라세르다: 내일 아침이라도 철회할 수 있죠. 짧은 해명 하나면 돼요. "보좌진 실수", 사과까지 붙여서. 당신은 복직하고요. 깨끗하게, 새 출입증 달고.
+     라세르다: 내일 아침이라도 철회할 수 있지. 짧은 해명 하나면 돼. "보좌진 실수", 사과까지 붙여서. 자넨 복직하고. 깨끗하게, 새 출입증 달고.
 
 026. TOMÁS: E em troca?
      토마스: 그 대가로요?
 
 027. LACERDA: A pasta azul some. E a vermelha também, se você quiser, isso eu deixo a seu critério, de coração. Eu, francamente, não me importo com a Vera. Ela que se vire, sempre se virou.
-     라세르다: 파란 서류철이 사라지는 거죠. 원하면 빨간 것도요. 그건 진심으로 당신 판단에 맡길게요. 솔직히 난 베라는 신경 안 써요. 알아서 하라고 해요. 늘 알아서 해 왔으니까.
+     라세르다: 파란 서류철이 사라지는 거지. 원하면 빨간 것도. 그건 진심으로 자네 판단에 맡기겠네. 솔직히 난 베라는 신경 안 써. 알아서 하라지. 늘 알아서 해 왔으니까.
 
 028. TOMÁS: O senhor sabe até das cores das pastas.
      토마스: 서류철 색깔까지 아시네요.
 
 029. LACERDA: Eu sei de tudo que entra no Itamaraty, Rangel. Há dez anos. Papel, gente, café. Aquele prédio não tem segredo pra mim, só tem atraso.
-     라세르다: 난 이타마라치에 들어가는 건 다 알아요, 랑제우. 10년째. 서류든, 사람이든, 커피든. 그 건물엔 나한테 비밀은 없어요. 늦게 알게 되는 게 있을 뿐이지.
+     라세르다: 난 이타마라치에 들어가는 건 다 아네, 랑제우. 10년째. 서류든, 사람이든, 커피든. 그 건물엔 나한테 비밀은 없어. 늦게 알게 되는 게 있을 뿐이지.
 
 030. TOMÁS: Então o senhor sabe, melhor do que ninguém, que eu não faço esse tipo de acordo. Nem por telefone, nem pessoalmente.
      토마스: 그럼 제가 이런 거래 안 한다는 것도 누구보다 잘 아시겠죠. 전화로든, 직접 만나서든.
 
 031. LACERDA: Você fez. Em fevereiro. Não se faça de santo comigo, Rangel. Eu tenho fonte boa.
-     라세르다: 했잖아요. 2월에. 나한테 성인군자인 척하지 마요, 랑제우. 내 출처는 좋아요.
+     라세르다: 했잖나. 2월에. 나한테 성인군자인 척하지 말게, 랑제우. 내 출처는 확실해.
 
 032. TOMÁS: Fiz. Uma vez. E aprendi que custa caro, muito mais caro do que parece na hora de apertar a mão.
      토마스: 했죠. 한 번. 그리고 비싸다는 걸 배웠어요. 악수하는 순간 보이는 것보다 훨씬 비싸다는 걸.
 
 033. LACERDA: Pensa até amanhã. Às nove da manhã, a minha oferta expira. Igual a um iogurte, Rangel. Depois disso, azeda, e quem passa mal é você.
-     라세르다: 내일까지 생각해요. 아침 9시면 내 제안은 만료돼요. 요구르트처럼요, 랑제우. 그 뒤엔 상하고, 탈 나는 건 당신이에요.
+     라세르다: 내일까지 생각해 보게. 아침 9시면 내 제안은 만료되네. 요구르트처럼 말이야, 랑제우. 그 뒤엔 상하고, 탈 나는 건 자네야.
 
 034. LUÍZA: Ele está desesperado.
      루이자: 절박하네요.
@@ -137,7 +137,7 @@
      루이자: 그리고 장관은 "개인 사정"으로 사표를 내고요.
 
 039. TOMÁS: E eu volto ao cargo, com tapinha nas costas. E ninguém fica sabendo de nada. E o país continua exatamente como estava: sem saber quem vendeu o quê, nem por quanto.
-     토마스: 그리고 난 등 두드림 받으며 복직하고. 아무도 아무것도 모르고. 나라는 지금 그대로죠. 누가 뭘 팔았는지, 얼마에 팔았는지도 모른 채.
+     토마스: 그리고 난 다들 어깨 두드려 주는 가운데 복직하고. 아무도 아무것도 모르고. 나라는 지금 그대로죠. 누가 뭘 팔았는지, 얼마에 팔았는지도 모른 채.
 
 040. PRATES: Isso tem um nome, Rangel.
      프라치스: 그런 건 이름이 있어요, 랑제우.
@@ -277,7 +277,7 @@
      마리나: 지금도 유효해.
 
 085. TOMÁS: Então hoje eu inverto a regra. Dessa vez, eu sou a sua fonte. E você vai me proteger como protege qualquer um.
-     토마스: 그럼 오늘은 그 규칙을 뒤집자. 이번엔 내가 네 출처야. 그리고 넌 누구라도 지키듯 나를 지켜 줄 거고.
+     토마스: 그럼 오늘은 그 규칙을 뒤집자. 이번엔 내가 네 출처야. 그리고 넌 다른 출처들처럼 나를 지켜 줄 거고.
 
 086. MARINA: Você? O homem que nunca falou com jornalista em vinte anos de carreira? Que desligava o telefone quando eu perguntava do trabalho?
      마리나: 네가? 20년 경력 동안 기자랑 말 한마디 안 한 사람이? 내가 일 얘기 물으면 전화를 끊던 사람이?
@@ -307,12 +307,12 @@
      마리나: 비아가 오늘 네가 뭘 했냐고 물을 거야. 늘 저녁 먹을 때, 디저트 전에 묻거든. 그리고 내가 지어내면 알아채.
 
 095. TOMÁS: Diz pra ela que eu publiquei a chave.
-     토마스: 열쇠를 공개했다고 전해 줘요.
+     토마스: 열쇠를 공개했다고 전해 줘.
 
 096. MARINA: Ela vai entender, pode ter certeza. O Dito contou a história do Barão pra ela umas cinquenta vezes, cada vez com um detalhe novo.
      마리나: 알아들을 거야, 확실해. 디투가 남작 얘기를 쉰 번은 해 줬거든. 매번 새로운 디테일을 붙여서.
 
-097. TOMÁS: Quanto tempo você precisa?
+097. TOMÁS: De quanto tempo você precisa?
      토마스: 시간이 얼마나 필요해?
 
 098. MARINA: Pra fazer direito, checando tudo duas vezes? Uma semana.
@@ -366,7 +366,7 @@
      베라: 24년에 라세르다가 위원장이었어요. 난 장관이 되고 싶었어요. 이 건물에 들어온 첫날부터 30년 동안 원했죠. 그리고 그 사람한텐 표가 있었어요. 전부, 손바닥 안에.
 
 114. VERA: Ele pediu a posição mínima "pra preparar o Senado", com aquela cara de estadista que ele faz nas sessões. Eu dei. Achei que era política, só política, do tipo que todo mundo faz e ninguém confessa.
-     베라: 그는 회의 때 짓는 그 정치가 같은 얼굴로 "상원을 준비시키려고" 최저선을 달라고 했어요. 줬죠. 정치인 줄 알았어요. 그냥 정치, 다들 하면서 아무도 털어놓지 않는 그런 종류의.
+     베라: 그는 회의 때 짓는 그 정치가 같은 얼굴로 "상원을 준비시키려고" 최저선을 달라고 했어요. 줬죠. 정치라고 생각했어요. 그냥 정치, 다들 하면서 아무도 털어놓지 않는 그런 종류의.
 
 115. TOMÁS: E quando vazou pros americanos?
      토마스: 그리고 미국에 새어 나갔을 땐요?
@@ -411,7 +411,7 @@
      베라: 뭘 하라고요?
 
 129. TOMÁS: Pra escrever o seu próprio nome. Dessa vez, no lugar certo. Não numa nota sobre outro, não num caderno de propina. Numa carta de demissão.
-     토마스: 장관님 자신의 이름을 쓰시라고요. 이번엔 제자리에. 남에 관한 쪽지도, 뇌물 장부도 아닌 곳에. 사직서에.
+     토마스: 장관님 이름을 직접 쓰시라고요. 이번엔 제자리에. 남에 관한 쪽지도, 뇌물 장부도 아닌 곳에. 사직서에.
 
 130. VERA: Isso fica entre nós, Rangel?
      베라: 이건 우리끼리만 아는 걸로 해 줄래요, 랑제우?
@@ -425,7 +425,7 @@
      베라: 당신은 자리를 되찾겠죠. 알잖아요. 그다음에 뭐가 올지 생각해 봤어요? 승진하고, 방이 생기고, 비밀이 생기겠죠. 당신이 다음 차례예요.
 
 133. TOMÁS: O próximo o quê?
-     토마스: 다음 무엇이요?
+     토마스: 다음 뭐 말씀이세요?
 
 134. VERA: O próximo que acha que é diferente. Todos nós achamos, um dia, Rangel. Eu também achei, com vinte e poucos anos, sentada no banco de trás daquele carro, anotando tudo que ele dizia.
      베라: 자기는 다르다고 생각하는 다음 사람. 우리 모두 한때는 그렇게 생각해요, 랑제우. 나도 그랬어요. 스물 몇 살 때, 그 차 뒷자리에 앉아서 그가 하는 말을 전부 받아 적으면서.

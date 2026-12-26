@@ -243,7 +243,7 @@
      엘레나: 그 파기가 브라질리아에서 일주일간 박수를 받았다는 거요. 사설, 연설, 지지 전문까지. 갑자기 다들 민족주의자가 됐죠.
 
 074. HELENA: E custou anos de cooperação militar, peças, treinamento, confiança. E confiança, Tomás, é a única coisa que não se compra de volta com dinheiro.
-     엘레나: 그리고 몇 년 치 군사 협력과 부품, 훈련, 신뢰를 대가로 치렀죠. 그리고 신뢰는요, 토마스, 돈으로 되살 수 없는 유일한 거예요.
+     엘레나: 하지만 그 대가로 몇 년 치 군사 협력과 부품, 훈련, 신뢰를 잃었죠. 그리고 신뢰는요, 토마스, 돈으로 되살 수 없는 유일한 거예요.
 
 075. DITO: O aplauso chega na hora. A conta chega depois. Pelo correio.
      디투: 박수는 바로 오고요. 청구서는 나중에 와요. 우편으로.
@@ -267,7 +267,7 @@
      루이자: 그게 뭔데요?
 
 082. TOMÁS: Uma fotografia. A cúpula de Miami é a vitrine deles. O anfitrião quer a mesa cheia, todo mundo sorrindo, ninguém faltando. No fundo, é só pra isso que serve uma cúpula.
-     토마스: 사진 한 장이요. 마이애미 정상회의는 그들의 쇼윈도예요. 주최국은 테이블이 꽉 차길 원하죠. 다들 웃고, 빠진 사람 하나 없이. 결국 정상회의란 그러라고 있는 거예요.
+     토마스: 사진 한 장이요. 마이애미 정상회의는 그쪽 쇼윈도예요. 주최국은 테이블이 꽉 차길 원하죠. 다들 웃고, 빠진 사람 하나 없이. 결국 정상회의란 그러라고 있는 거예요.
 
 083. HELENA: O Brasil é membro do G20. A cadeira vazia apareceria em todos os jornais.
      엘레나: 브라질은 G20 회원국이에요. 빈 의자는 모든 신문에 실리겠죠.
@@ -391,8 +391,8 @@
 122. WHITCOMB: Então a sua proposta é: primeiro a frase, depois o negócio. Sem ligação nenhuma entre uma coisa e outra, pelo menos no papel.
      휘트컴: 그러니까 당신 제안은, 먼저 문장, 그다음에 거래. 둘 사이에 아무 연결 없이. 적어도 서류상으로는.
 
-123. TOMÁS: Minha proposta é nenhuma. Eu não represento ninguém. Mas o seu bispo está pendurado.
-     토마스: 내 제안은 없어요. 난 아무도 대표 안 하니까. 하지만 당신 비숍이 떨어지게 생겼네요.
+123. TOMÁS: Não tenho proposta nenhuma. Eu não represento ninguém. Mas o seu bispo está pendurado.
+     토마스: 제안 같은 건 없어요. 난 아무도 대표 안 하니까. 하지만 당신 비숍이 떨어지게 생겼네요.
 
 124. WHITCOMB: Estou vendo. Você também deixa peça pendurada de propósito.
      휘트컴: 보여요. 당신도 일부러 말을 무방비로 두는군요.
@@ -430,7 +430,7 @@
      토마스: 내 보고서가 아니에요.
 
 135. WHITCOMB: E diz que vocês pensam em cortar a cooperação de inteligência. Isso pesou em Washington, Tomás, pesou muito. Tem gente lá que leu aquilo três vezes.
-     휘트컴: 그리고 당신들이 정보 협력을 끊을 생각이라고 쓰여 있죠. 그게 워싱턴에서 무게가 컸어요, 토마스, 아주 컸어요. 거기엔 그걸 세 번이나 읽은 사람도 있어요.
+     휘트컴: 그리고 당신들이 정보 협력을 끊을 생각이라고 쓰여 있죠. 그게 워싱턴에선 크게 작용했어요, 토마스, 아주 크게요. 거기엔 그걸 세 번이나 읽은 사람도 있어요.
 
 136. TOMÁS: Pesou quanto?
      토마스: 얼마나요?
@@ -457,7 +457,7 @@
      토마스: 워싱턴이 그 지어낸 문장을 읽었어요. 세 번째 인용을, 한 단어도 빠짐없이요. 그리고 그게 진짜라고 믿고 있어요.
 
 144. LUÍZA: Então o silêncio deles tem uma causa. E a causa foi fabricada aqui, a poucos metros da gente, por alguém que sabia exatamente o que Washington ia sentir ao ler.
-     루이자: 그럼 그쪽 침묵엔 이유가 있네요. 그리고 그 이유는 여기서 만들어진 거고요. 우리한테서 몇 미터 안 떨어진 곳에서, 워싱턴이 읽고 나서 어떻게 느낄지 정확히 아는 누군가가요.
+     루이자: 그럼 그쪽 침묵엔 이유가 있네요. 그리고 그 이유는 여기서 만들어진 거고요. 우리한테서 몇 미터 안 떨어진 곳에서, 워싱턴이 읽고 어떻게 느낄지 정확히 아는 누군가가 만든 거예요.
 
 145. HELENA: E você não pode corrigir sem admitir que o relatório existe. Se o Itamaraty disser "a frase é falsa", está dizendo também, sem querer, que todo o resto é verdadeiro.
      엘레나: 보고서가 존재한다는 걸 인정하지 않고는 바로잡을 수도 없고요. 이타마라치가 "그 문장은 가짜"라고 하면, 본의 아니게 나머지는 전부 진짜라고 말하는 셈이 되니까.

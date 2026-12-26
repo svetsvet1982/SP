@@ -41,10 +41,10 @@
 007. PRATES: Sumiu, evaporou, ninguém sabe. Mas o cofre era dele, sem dúvida. Vou levar semanas lendo, e já pedi reforço.
      프라치스: 사라졌어요. 증발했죠. 아무도 몰라요. 하지만 금고는 틀림없이 그 사람 거예요. 읽는 데 몇 주는 걸릴 거라 벌써 지원을 요청했어요.
 
-008. TOMÁS: Me avisa quando achar alguma coisa com "Faria Lima" escrito.
+008. TOMÁS: Me avise quando achar alguma coisa com "Faria Lima" escrito.
      토마스: "파리아 리마"라고 적힌 게 나오면 알려 줘요.
 
-009. HELENA: Tomás. Pausa no Norte, que agora apareceu outra coisa. Agora é o extremo norte. Amapá.
+009. HELENA: Tomás. Pausa no Norte, que acabou de aparecer outra coisa. Agora é o extremo norte. Amapá.
      엘레나: 토마스. 북부는 잠깐 멈춰요. 다른 일이 생겼어요. 이번엔 최북단이에요. 아마파.
 
 010. TOMÁS: O que houve no Amapá? Lá em cima costuma ser tudo tão quieto.
@@ -97,7 +97,7 @@
 025. DUFRESNE: Mon Dieu, não, eu não teria tanto talento. É de um embaixador francês do século dezenove. Nós, franceses, temos frases pra tudo, até pra perder.
      뒤프렌: 세상에, 아니요. 제가 그런 재주는 없어요. 19세기 프랑스 대사 거예요. 우리 프랑스인은 모든 일에 명언이 있죠. 지는 일에도요.
 
-026. TOMÁS: Então me dá uma frase pros quarenta brasileiros presos em Saint-Georges.
+026. TOMÁS: Então me dê uma frase pros quarenta brasileiros presos em Saint-Georges.
      토마스: 그럼 생조르주에 갇힌 브라질 사람 40명에 맞는 명언 하나 주세요.
 
 027. DUFRESNE: "A lei é a mesma dos dois lados do rio." Essa é do meu ministro. De ontem, aliás, e saiu em todos os telejornais.
@@ -139,7 +139,7 @@
 039. DUFRESNE: A Guiana é França, monsieur. Tão França quanto Paris, com o mesmo euro e a mesma bandeira. Departamento ultramarino.
      뒤프렌: 기아나는 프랑스예요. 같은 유로, 같은 국기를 쓰는, 파리만큼이나 프랑스죠. 해외 도(道)예요.
 
-040. TOMÁS: Eu sei. E a maior fronteira terrestre da França é com o Brasil, coisa que pouca gente em Paris sabe. Não com a Alemanha nem a Espanha, nem com a Bélgica.
+040. TOMÁS: Eu sei. E a maior fronteira terrestre da França é com o Brasil, coisa que pouca gente em Paris sabe. Não com a Alemanha, nem com a Espanha, nem com a Bélgica.
      토마스: 압니다. 그리고 파리에선 잘 모르지만, 프랑스에서 가장 긴 육상 국경은 브라질과 맞닿아 있죠. 독일도 스페인도 벨기에도 아니라.
 
 041. DUFRESNE: Setecentos e trinta quilômetros. Eu sei, acredite, sei de cor. É a fronteira que mais me dá trabalho, e a que menos aparece no mapa da escola, lá em Paris.
@@ -231,7 +231,7 @@
 069. ZÉ RAIMUNDO: E o ouro daqui é mais fácil, isso é verdade. Mas eu, o que eu queria mesmo, era um emprego. De carteira assinada, com férias, com décimo terceiro, igual gente.
      제 하이문두: 그리고 여기 금이 캐기 쉬운 건 사실이에요. 근데 저는요, 진짜 원하는 건 일자리예요. 정식 고용에, 휴가도 있고 13월 급여도 있는, 사람 사는 것처럼요.
 
-070. TOMÁS: Se tivesse emprego no Amapá, o senhor voltava?
+070. TOMÁS: Se tivesse emprego no Amapá, o senhor voltaria?
      토마스: 아마파에 일자리가 있으면 돌아가시겠어요?
 
 071. ZÉ RAIMUNDO: Amanhã. Com esse pé, até rastejando.
@@ -330,7 +330,7 @@
      뒤프렌: 그래서요? 그 사람들이 어떻게 사는지 보셨어요, 아니면 아직도 파리가 과장한다고 생각하세요?
 
 102. TOMÁS: Vi. E vi uma coisa que a senhora talvez não tenha visto: nenhum deles quer viver assim. Eles querem emprego, não ouro.
-     토마스: 봤어요. 그리고 어쩌면 당신이 못 봤을 것도 봤죠. 아무도 그렇게 살고 싶어 하지 않아요. 그 사람들은 금이 아니라 일자리를 원해요.
+     토마스: 봤어요. 그리고 어쩌면 못 보셨을 것도 봤죠. 아무도 그렇게 살고 싶어 하지 않아요. 그 사람들은 금이 아니라 일자리를 원해요.
 
 103. DUFRESNE: Bon. E o que a França ganha com o desejo deles?
      뒤프렌: 좋아요. 그 사람들 바람으로 프랑스가 얻는 건 뭐죠?
@@ -399,7 +399,7 @@
      뒤프렌: 그럼 잠수함은요?
 
 125. TOMÁS: O submarino nunca esteve em jogo, madame, e a senhora sabe. A França investiu tempo, dinheiro e prestígio demais nele pra largar tudo por causa de garimpeiro do Maranhão.
-     토마스: 잠수함은 처음부터 판에 오른 적이 없어요, 뒤프렌 씨. 당신도 알잖아요. 프랑스가 마라냥 채굴꾼 때문에 다 버리기엔 시간과 돈과 위신을 너무 많이 쏟았죠.
+     토마스: 잠수함은 처음부터 판에 오른 적이 없어요, 뒤프렌 씨. 잘 아시잖아요. 프랑스가 마라냥 채굴꾼 때문에 다 버리기엔 시간과 돈과 위신을 너무 많이 쏟았죠.
 
 126. DUFRESNE: O senhor está me chamando de blefadora?
      뒤프렌: 지금 절 블러핑하는 사람이라고 하시는 거예요?
@@ -454,7 +454,7 @@
 142. TOMÁS: ...Como a senhora sabe disso?
      토마스: ...그걸 어떻게 아시죠?
 
-143. DUFRESNE: Porque eu li. Hoje de manhã. Antes do senhor chegar à ponte.
+143. DUFRESNE: Porque eu li. Hoje de manhã. Antes de o senhor chegar à ponte.
      뒤프렌: 읽었으니까요. 오늘 아침에. 당신이 다리에 오기도 전에.
 
 144. LUÍZA: Quem deu isso à senhora?
@@ -472,8 +472,8 @@
 148. TOMÁS: Por que está me contando?
      토마스: 왜 저한테 말해 주시는 거죠?
 
-149. DUFRESNE: Porque hoje o senhor foi honesto comigo sobre o submarino. Na cara, sem rodeio. Igual ao telegrama, palavra por palavra.
+149. DUFRESNE: Porque hoje o senhor foi honesto comigo sobre o submarino. Na cara, sem rodeios. Igual ao telegrama, palavra por palavra.
      뒤프렌: 오늘 잠수함 얘기를 제 앞에서 에두르지 않고 솔직하게 했으니까요. 전문 내용 그대로, 한 마디도 다르지 않게.
 
-150. DUFRESNE: Cuidado com quem lê seus telegramas antes de você, monsieur. Ele vende pra todo mundo.
+150. DUFRESNE: Cuidado com quem lê seus telegramas antes do senhor, monsieur. Ele vende pra todo mundo.
      뒤프렌: 당신보다 먼저 당신 전문을 읽는 사람을 조심해요. 그 사람은 아무한테나 팔아요.

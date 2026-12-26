@@ -19,7 +19,7 @@
 
 ### 도입 (001~020) — 같은 바, 같은 테이블
 
-001. CAIO: Barãozinho! Duas noites seguidas no Beirute, hein? Desse jeito eu vou começar a achar que você sente saudade de mim. Ou do quibe, que convenhamos, é bem melhor que eu.
+001. CAIO: Barãozinho! Duas noites seguidas no Beirute, hein? Desse jeito eu vou começar a achar que você sente saudade de mim. Ou do quibe, que, convenhamos, é bem melhor que eu.
      카이우: 꼬마 남작! 이틀 연속 베이루트라니, 응? 이러다간 네가 나 보고 싶어서 그러는 줄 알겠다. 아니면 키베겠지. 솔직히 키베가 나보다 훨씬 낫잖아.
 
 002. TOMÁS: Senta, Caio.
@@ -96,7 +96,7 @@
 025. TOMÁS: Você me contou, naquela época. Uma dose. Milhões.
      토마스: 그때 말해 줬었지. 한 번 맞는 데 수백만.
 
-026. CAIO: Dez milhões de reais. Uma injeção, uma só. E em 2024, o processo no SUS ia levar dois anos, com advogado, com perícia, com recurso do governo.
+026. CAIO: Dez milhões de reais. Uma injeção, uma só. E em dois mil e vinte e quatro, o processo no SUS ia levar dois anos, com advogado, com perícia, com recurso do governo.
      카이우: 1천만 헤알. 주사 한 대, 딱 한 대. 그런데 2024년에 공공의료 소송은 2년이 걸린다고 했어. 변호사에, 감정에, 정부 항소까지.
 
 027. CAIO: E o Lucas não tinha dois anos, Tomás. Os médicos foram claros, olhando pra mim e pra Marta: ou toma agora, ou para de andar. E depois para de respirar sozinho.
@@ -210,16 +210,16 @@
      토마스: 일어나. 바람 좀 쐬자.
 
 063. CAIO: Vai me entregar pra polícia? Assim, sem mais nem menos, depois de vinte anos?
-     카이우: 날 경찰에 넘길 거야? 이렇게, 아무렇지도 않게, 20년 만에?
+     카이우: 날 경찰에 넘길 거야? 이렇게, 아무렇지도 않게, 20년을 알고 지냈는데?
 
 064. TOMÁS: A polícia já está no carro do Dito, Caio. Ali na esquina. Desde que você chegou.
      토마스: 경찰은 벌써 디투 차에 있어, 카이우. 저 모퉁이에. 네가 도착했을 때부터.
 
 065. PRATES: Boa noite, senhor Mendonça. Delegada Sônia Prates, Polícia Federal. Pode sentar no banco de trás, por favor. Ninguém aqui vai algemar o senhor.
-     프라치스: 안녕하세요, 멘동사 씨. 연방경찰 소니아 프라치스 경정입니다. 뒷자리에 앉으세요. 여기서 당신한테 수갑 채울 사람은 없어요.
+     프라치스: 안녕하세요, 멘동사 씨. 연방경찰 소니아 프라치스 경정입니다. 뒷자리에 앉으세요. 여기서 멘동사 씨한테 수갑 채울 사람은 없어요.
 
 066. HELENA: Boa noite, Caio.
-     엘레나: 안녕, 카이우.
+     엘레나: 안녕하세요, 카이우.
 
 067. CAIO: Doutora Helena. A senhora também?
      카이우: 엘레나 사무총장님. 사무총장님까지요?
@@ -231,10 +231,10 @@
      디투: 그럼 블록 한 바퀴 돌게요. 천천히, 아주 천천히. 오늘은 아무도 급하지 않으니까.
 
 070. PRATES: Senhor Mendonça, eu vou ser direta. Eu tenho duas opções pro senhor. A primeira é simples: prisão preventiva, hoje, agora.
-     프라치스: 멘동사 씨, 단도직입적으로 말할게요. 선택지가 두 개 있어요. 첫째는 간단해요. 예방 구금. 오늘, 지금 당장.
+     프라치스: 멘동사 씨, 단도직입적으로 말할게요. 선택지가 두 개 있어요. 첫째는 간단해요. 구속이에요. 오늘, 지금 당장.
 
 071. PRATES: Com base na gravação do Beirute, nos registros da impressora, no recibo da lista da comissão e no depoimento do motorista, que viu o senhor no terceiro andar, perto da impressora.
-     프라치스: 근거는 베이루트 녹음, 프린터 기록, 위원회 명단 수령증, 그리고 3층 프린터 근처에서 당신을 본 운전기사 진술이에요.
+     프라치스: 근거는 베이루트 녹음, 프린터 기록, 위원회 명단 수령증, 그리고 3층 프린터 근처에서 멘동사 씨를 본 운전기사 진술이에요.
 
 072. CAIO: E a segunda?
      카이우: 두 번째는요?
@@ -246,7 +246,7 @@
      카이우: 통제된 작전이라.
 
 075. PRATES: Funciona assim: a polícia adia a sua prisão pra acompanhar a organização por dentro, em vez de pegar só o peixe pequeno. Tudo com autorização judicial e sob sigilo absoluto, senhor Mendonça.
-     프라치스: 이렇게 돌아가요. 경찰이 작은 물고기만 잡는 대신 조직을 안에서 추적하려고 당신 체포를 미루는 거예요. 전부 법원 허가 아래, 철저히 비공개로요, 멘동사 씨.
+     프라치스: 이렇게 돌아가요. 경찰이 작은 물고기만 잡는 대신 조직을 안에서 추적하려고 멘동사 씨 체포를 미루는 거예요. 전부 법원 허가 아래, 철저히 비공개로요, 멘동사 씨.
 
 076. HELENA: Na prática, você continua no Planalto, na mesma sala. Continua falando com o Consultor. Mas o que você passa pra ele, a partir de hoje, quem escolhe somos nós, palavra por palavra.
      엘레나: 실제로는 대통령실 같은 방에 계속 있으면서, 컨설턴트와도 계속 연락해요. 하지만 오늘부터 그 사람한테 뭘 넘길지는 우리가 한 마디 한 마디 정해요.
@@ -258,10 +258,10 @@
      토마스: 네가 망가뜨린 걸 고치길 바라는 거야, 카이우. 아직 가능한 유일한 방법으로.
 
 079. CAIO: E se o Consultor descobrir? Vocês não conhecem essa gente.
-     카이우: 컨설턴트가 알아채면? 당신들은 그 사람들을 몰라요.
+     카이우: 컨설턴트가 알아채면? 여러분은 그 사람들을 몰라요.
 
 080. PRATES: A Polícia Federal protege o senhor e a sua família. A Marta e o Lucas. Discretamente, sem viatura na porta, sem ninguém na escola saber.
-     프라치스: 연방경찰이 당신과 가족을 보호해요. 마르타와 루카스. 조용히요. 집 앞에 경찰차도 없이, 학교에서 아무도 모르게.
+     프라치스: 연방경찰이 멘동사 씨와 가족을 보호해요. 마르타와 루카스. 조용히요. 집 앞에 경찰차도 없이, 학교에서 아무도 모르게.
 
 081. CAIO: E se eu disser não?
      카이우: 내가 싫다고 하면?
@@ -285,13 +285,13 @@
      토마스: 진실을 걸고야, 카이우. 진실만. 루카스는 그 진실 중에 내가 달랐으면 했던 유일한 부분이고.
 
 088. HELENA: Caio, me escuta. Ninguém aqui quer o Lucas crescendo sem pai, ninguém. Mas também ninguém aqui vai deixar você continuar vendendo o país, pedaço por pedaço.
-     엘레나: 카이우, 내 말 들어요. 여기 누구도 루카스가 아빠 없이 크길 바라지 않아요, 아무도. 하지만 당신이 나라를 한 조각씩 계속 팔게 둘 사람도 없어요.
+     엘레나: 카이우, 내 말 들어요. 여기 누구도 루카스가 아빠 없이 크길 바라지 않아요, 아무도. 하지만 나라를 한 조각씩 계속 팔아넘기게 내버려 둘 사람도 없어요.
 
 089. CAIO: E o dinheiro? Eu devo dez milhões a uma fundação fantasma. Essa gente não esquece dívida.
      카이우: 그 돈은요? 유령 재단에 1천만을 빚졌어요. 그 사람들은 빚을 안 잊어요.
 
 090. PRATES: Uma fundação que pagou remédio com dinheiro de lavagem, senhor Mendonça. Quando isso chegar no juiz, essa dívida vai ser problema deles, não seu.
-     프라치스: 세탁 자금으로 약값을 낸 재단이죠, 멘동사 씨. 그게 판사한테 가면 그 빚은 당신 문제가 아니라 그쪽 문제가 될 거예요.
+     프라치스: 세탁 자금으로 약값을 낸 재단이죠, 멘동사 씨. 그게 판사한테 가면 그 빚은 멘동사 씨 문제가 아니라 그쪽 문제가 될 거예요.
 
 091. CAIO: Tomás. Olha pra mim, só uma pergunta. Se eu aceitar, você me perdoa?
      카이우: 토마스. 날 봐, 하나만 물을게. 내가 받아들이면 날 용서할 거야?
@@ -303,7 +303,7 @@
      카이우: 언젠가는?
 
 094. TOMÁS: Um dia, talvez. Quando o Lucas for grande e perguntar o que o pai fez. E você conseguir responder olhando pra ele, sem mentir nenhuma vírgula.
-     토마스: 언젠가는, 아마. 루카스가 커서 아빠가 뭘 했냐고 묻고, 네가 걔 눈을 보면서 쉼표 하나 거짓말 없이 답할 수 있을 때.
+     토마스: 언젠가는, 아마. 루카스가 커서 아빠가 뭘 했냐고 묻고, 네가 걔 눈을 보면서 쉼표 하나까지 거짓 없이 답할 수 있을 때.
 
 095. CAIO: ...Eu aceito.
      카이우: ...받아들일게.
@@ -332,7 +332,7 @@
      토마스: 마을에서 말씀하신 대로 달 한 번이네요. 하루도 안 빠지고.
 
 103. ARLINDO: Uma lua e três dias. Os três dias foram de propósito, sabe? A gente atrasou pra ver se o senhor tinha paciência de verdade. Tinha.
-     아를린두: 달 한 번하고 사흘이요. 그 사흘은 일부러 그런 거예요, 아세요? 당신한테 진짜 인내심이 있는지 보려고 늦췄어요. 있더군요.
+     아를린두: 달 한 번하고 사흘이요. 그 사흘은 일부러 그런 거예요, 아세요? 정말 인내심이 있으신지 보려고 늦췄어요. 있더군요.
 
 104. PERSAUD: A Guiana assina.
      페르사우드: 가이아나는 서명합니다.

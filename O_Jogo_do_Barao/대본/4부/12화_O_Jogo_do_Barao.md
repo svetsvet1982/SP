@@ -46,7 +46,7 @@
 009. TOMÁS: Por enquanto, a senhora é a chanceler, com tudo que isso pesa. E eu preciso que a senhora esteja na sala, sentada na cadeira do Brasil.
      토마스: 당분간은 장관님이 장관이세요. 그 무게까지 전부 포함해서요. 그리고 그 방에, 브라질 자리에 앉아 계셔 주셔야 해요.
 
-010. LUÍZA: O quadro é este, sem enfeite: os Estados Unidos querem pedir votação. A China quer emendar o artigo três. E a Rússia, como sempre, quer adiar pra ano que vem, sem dizer por quê.
+010. LUÍZA: O quadro é este, sem enfeite: os Estados Unidos querem pedir votação. A China quer emendar o artigo três. E a Rússia, como sempre, quer adiar pro ano que vem, sem dizer por quê.
      루이자: 상황은 이래요, 꾸밈없이. 미국은 표결을 요구하려 해요. 중국은 3조를 수정하려 하고. 그리고 러시아는 늘 그렇듯 이유도 말 안 하고 내년으로 연기하려 하고요.
 
 011. KIALA: E se qualquer um dos três votar contra, kamba, metade da Ásia e da Europa vai junto, porque ninguém quer brigar com dono de cabo.
@@ -64,7 +64,7 @@
 015. DITO: Doutor. O Maracanazo não. Por favor. Eu tinha um tio que nunca se recuperou, morreu falando do gol do Ghiggia.
      디투: 박사님. 마라카나소 얘긴 하지 마세요. 제발요. 끝내 못 이겨 낸 삼촌이 있었어요. 돌아가실 때까지 기지아 골 얘기를 하셨죠.
 
-016. HELENA: Dito, aliás, o que você está fazendo em Nova York? Eu não lembro de ter visto o seu nome na lista da delegação.
+016. HELENA: Dito, aliás, o que você está fazendo em Nova York? Eu não me lembro de ter visto o seu nome na lista da delegação.
      엘레나: 그나저나 디투, 뉴욕엔 왜 왔어요? 대표단 명단에서 이름을 본 기억이 없는데.
 
 017. DITO: A dona Helena pediu um motorista de confiança, lembra? E de confiança, de verdade, nesse Itamaraty, eu sou o único que sobrou.
@@ -264,28 +264,28 @@
      토마스: 미국에 지금 대사님께 드리는 말 그대로 했죠.
 
 081. VOLKOV: Senhor Rangel. A Rússia não tem pressa nenhuma. Adiar um ano não mata ninguém, e textos apressados costumam envelhecer mal.
-     볼코프: 랑제우 씨. 러시아는 전혀 급하지 않아요. 1년 미룬다고 누가 죽진 않죠. 그리고 서두른 문서는 대개 늙으면서 탈이 나요.
+     볼코프: 랑제우 씨. 러시아는 전혀 급하지 않소. 1년 미룬다고 누가 죽진 않지. 그리고 서두른 문서는 대개 곱게 늙지 못하오.
 
 082. TOMÁS: Washington não vai bloquear. Pequim também não. Só Moscou pediria adiamento, e todo mundo ia ver quem segurou o Atlântico Sul.
      토마스: 워싱턴은 막지 않을 거예요. 베이징도요. 연기를 요청하는 건 모스크바뿐일 테고, 남대서양을 붙잡은 게 누군지 다들 보게 되겠죠.
 
 083. VOLKOV: Sozinhos, nós não pedimos nada, não é o nosso estilo, nunca foi. Mas eu não acredito que os americanos aceitaram. Não acredito mesmo, senhor Rangel.
-     볼코프: 우리 혼자선 아무것도 요청 안 해요. 우리 스타일이 아니죠, 예전부터. 하지만 미국이 받아들였다는 건 못 믿겠네요. 정말로요, 랑제우 씨.
+     볼코프: 우리 혼자선 아무것도 요청하지 않소. 우리 방식이 아니오, 예전부터. 하지만 미국이 받아들였다는 건 못 믿겠소. 정말 못 믿겠소, 랑제우 씨.
 
 084. TOMÁS: Então espere a segunda-feira. E veja quem levanta a mão.
      토마스: 그럼 월요일까지 기다리세요. 누가 손을 드는지 보시고.
 
 085. VOLKOV: E se ninguém levantar?
-     볼코프: 아무도 안 들면요?
+     볼코프: 아무도 안 들면 어떻게 되오?
 
 086. TOMÁS: Aí a Rússia vota com a África. Com Angola, Nigéria, África do Sul. Seus parceiros de tantas décadas, que estão sentados ali, olhando.
-     토마스: 그럼 러시아는 아프리카와 같이 가는 거죠. 앙골라, 나이지리아, 남아공과. 수십 년 된 당신들의 파트너들이 저기 앉아서 지켜보고 있어요.
+     토마스: 그럼 러시아는 아프리카와 같이 가는 거죠. 앙골라, 나이지리아, 남아공과. 수십 년을 함께한 당신들의 파트너들이 저기 앉아서 지켜보고 있어요.
 
 087. KIALA: Mano Volkov. Angola lembra muito bem quem ajudou em setenta e cinco. E vai lembrar, com a mesma memória, quem atrapalhou agora.
      키알라: 볼코프 형님. 앙골라는 75년에 누가 도왔는지 아주 잘 기억해요. 그리고 같은 기억력으로 지금 누가 방해하는지도 기억할 거고요.
 
 088. VOLKOV: Isso também é ameaça?
-     볼코프: 그것도 협박인가요?
+     볼코프: 그것도 협박이오?
 
 089. KIALA: Em Angola, kamba, isso se chama memória.
      키알라: 앙골라에선요, 친구, 그걸 기억이라고 해요.
@@ -374,7 +374,7 @@
      토마스: 거셨죠. 초안을 세 대표단에 하나씩 파셨잖아요. 그쪽에서 안 썼고요.
 
 117. SÁ: Porque você disse a cada uma que as outras duas não iam bloquear. Precisamente. Elegante, simples, quase vulgar de tão simples.
-     사: 당신이 각각에 나머지 둘은 안 막을 거라고 했으니까. 바로 그거예요. 우아하고, 단순하고, 저속할 만큼 단순하죠.
+     사: 당신이 각 나라에 나머지 둘은 안 막을 거라고 했으니까. 바로 그거예요. 우아하고, 단순하고, 저속할 만큼 단순하죠.
 
 118. TOMÁS: O senhor sabia?
      토마스: 알고 계셨어요?

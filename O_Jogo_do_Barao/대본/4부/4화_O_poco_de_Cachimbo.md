@@ -57,7 +57,7 @@
      디투: 직원 한 명에게 책임을. 그거 길거리 말로 하면 범인 하나 고르라는 거예요, 박사님. 서류에만 맞으면 아무나.
 
 013. LUÍZA: E o terceiro documento é o que você já leu. O relatório assinado por ela, escolhendo o Sá. Com a letra dela, Tomás, você reconheceu na hora.
-     루이자: 세 번째 문서는 이미 읽은 거예요. 그분이 서명한 보고서, 사를 고르는. 당신도 그 필체를 바로 알아봤잖아요, 토마스.
+     루이자: 세 번째 문서는 이미 읽은 거예요. 그분이 서명한 보고서, 사를 고르는. 그 필체, 바로 알아봤잖아요, 토마스.
 
 014. TOMÁS: E o quarto?
      토마스: 네 번째는요?
@@ -98,7 +98,7 @@
      토마스: 외교에 우연은 없죠.
 
 026. DUFRESNE: O senhor aprendeu bem. Então vou direto: o submarino nuclear. Paris tem uma condição nova, e ela não é negociável. Eu prefiro dizer isso logo, em vez de fingir que estamos conversando sobre o tempo.
-     뒤프렌: 잘 배우셨네요. 그럼 바로 말할게요. 핵잠수함 얘기예요. 파리에 새 조건이 생겼고, 협상 대상이 아니에요. 날씨 얘기하는 척하느니 바로 말하는 게 낫겠어요.
+     뒤프렌: 잘 배우셨네요. 그럼 바로 말할게요. 핵잠수함 얘기예요. 파리에 새 조건이 생겼고, 협상 대상이 아니에요. 날씨 얘기하는 척하느니 처음부터 털어놓는 게 낫겠어요.
 
 027. TOMÁS: Eu estou afastado, madame. Quem decide submarino é a Marinha; a senhora devia falar com eles, não comigo. Hoje eu não represento nem a mim mesmo, oficialmente.
      토마스: 전 정지 상태예요, 뒤프렌 씨. 잠수함은 해군이 결정하죠. 제가 아니라 그쪽이랑 얘기하셔야죠. 오늘 전 공식적으로는 저 자신도 대표하지 못해요.
@@ -204,7 +204,7 @@
 
 ### 장면2 (061~100) — 1975년의 목줄
 
-061. ALMIRANTE: Então escuta. 1975. O presidente Geisel assina com a Alemanha Ocidental o maior acordo nuclear do mundo, naquela época. Um país do Terceiro Mundo comprando o futuro inteiro de uma vez.
+061. ALMIRANTE: Então escute. 1975. O presidente Geisel assina com a Alemanha Ocidental o maior acordo nuclear do mundo, naquela época. Um país do Terceiro Mundo comprando o futuro inteiro de uma vez.
      제독: 그럼 들어 보시오. 1975년. 가이젤 대통령이 서독과 당시 세계 최대 핵 협정에 서명하오. 제3세계 나라가 미래 전체를 한 번에 사들인 거지.
 
 062. ALMIRANTE: Oito reatores. E, mais importante que os reatores, a tecnologia de enriquecimento. Tudo que o Brasil precisava pra dominar o ciclo do combustível, do minério ao reator, sem depender de ninguém.
@@ -396,13 +396,13 @@
      엘레나: ...몰라요. 지금도 몰라요. 그때는 아무도 몰랐어요. 정부는 막 카메라 앞에서 카심부 갱도를 덮어 버린 참이었죠. 그래서 이름이 필요했던 거예요. 그것도 빨리.
 
 124. TOMÁS: E ele foi demitido. E a senhora subiu. Ele perdeu tudo, e a senhora ganhou uma carreira.
-     토마스: 그리고 그는 파면됐고, 당신은 올라갔고요. 그는 전부 잃었고, 당신은 경력을 얻었죠.
+     토마스: 그리고 그 사람은 파면됐고, 사무총장님은 올라갔고요. 그 사람은 전부 잃었고, 사무총장님은 경력을 얻었죠.
 
 125. HELENA: Eu subi. Trinta e sete anos subindo, posto por posto, embaixada por embaixada. Com aquele bilhete no fundo do estômago, como uma pedra que nunca desce.
      엘레나: 올라갔죠. 37년 동안, 직급 하나하나, 대사관 하나하나 올라갔어요. 그 쪽지를 뱃속 깊이 품은 채로. 절대 내려가지 않는 돌멩이처럼.
 
 126. TOMÁS: E em dois mil e vinte e cinco ele voltou. Depois de trinta e cinco anos de silêncio, de repente.
-     토마스: 그리고 2025년에 그가 돌아왔고요. 35년의 침묵 끝에, 갑자기요.
+     토마스: 그리고 2025년에 그 사람이 돌아왔고요. 35년의 침묵 끝에, 갑자기요.
 
 127. HELENA: Com uma cópia do bilhete. E uma do meu relatório. E uma pergunta, feita com a voz mais calma do mundo.
      엘레나: 쪽지 사본과 내 보고서 사본을 들고. 그리고 세상에서 제일 차분한 목소리로 던진 질문 하나와 함께.
@@ -419,7 +419,7 @@
 ### 마무리 (131~150) — 덮은 구덩이
 
 131. HELENA: Ainda não, Tomás. Hoje eu já falei mais do que em trinta e sete anos, e a minha garganta não está acostumada.
-     엘레나: 아직은 아니에요, 토마스. 오늘 37년 동안 한 것보다 더 많이 말했어요. 내 목이 거기 익숙하지 않아요.
+     엘레나: 아직은 아니에요, 토마스. 오늘 37년 동안 한 것보다 더 많이 말했어요. 목이 그런 데 익숙하지 않아서요.
 
 132. TOMÁS: A senhora passou informação pra ele, não passou? A cópia três. A cópia quatro. O número da Embraer. Uma coisa de cada vez, pra ninguém perceber o desenho.
      토마스: 그 사람한테 정보를 넘기셨죠, 아니에요? 사본 3번. 사본 4번. 엠브라에르 숫자. 아무도 전체 그림을 못 보게 하나씩.
@@ -428,7 +428,7 @@
      엘레나: 오늘은 그 질문에 답하지 않겠어요.
 
 134. TOMÁS: A Polícia Federal vai perguntar exatamente a mesma coisa, e com menos paciência do que eu. E ela não vai se contentar com silêncio.
-     토마스: 연방경찰도 똑같이 물을 거예요. 저보다 인내심도 적게. 그리고 침묵에 만족하지 않을 거고요.
+     토마스: 연방경찰도 똑같이 물을 거예요. 저보다 훨씬 참을성 없이요. 그리고 침묵에 만족하지 않을 거고요.
 
 135. HELENA: E eu vou responder pra Polícia Federal. Depois de responder pra você. Não antes. Eu devo isso a você, Tomás.
      엘레나: 그리고 연방경찰한테도 답할 거예요. 당신한테 답한 다음에. 그 전엔 아니고요. 당신한테 그 정도는 빚졌어요, 토마스.

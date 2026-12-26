@@ -20,7 +20,7 @@
 ### 도입 (001~020) — 부에노스아이레스의 연설
 
 001. FERRO: O Brasil escolheu um presidiário. De novo. E a Argentina, que tem memória e tem dignidade, não vai aplaudir esse espetáculo.
-     페후: 브라질은 또 죄수를 뽑았습니다. 또다시요. 기억과 품위를 가진 아르헨티나는 이 쇼에 박수 치지 않을 겁니다.
+     페후: 브라질은 또 죄수를 뽑았습니다. 또다시요. 기억할 줄 알고 품위도 있는 아르헨티나는 이 쇼에 박수 치지 않을 겁니다.
 
 002. FERRO: Vamos esperar a posição de Washington antes de reconhecer qualquer coisa. Os amigos sérios a gente consulta primeiro.
      페후: 무엇이든 승인하기 전에 워싱턴의 입장을 기다릴 겁니다. 진지한 친구에겐 먼저 묻는 법이니까요.
@@ -94,7 +94,7 @@
      베라: 당신은 늘 그 말이죠. 뭐든 상대가 원하는 거래.
 
 025. TOMÁS: Porque quase sempre é, chanceler. Ele vive de briga, a política dele é feita de inimigo. Cada resposta nossa vira um comício pra ele, com palco, microfone e aplauso garantido.
-     토마스: 거의 늘 그러니까요, 장관님. 그 사람은 싸움으로 먹고살아요. 그 사람 정치는 적으로 만들어진 거예요. 우리 대응 하나하나가 그 사람한테 무대와 마이크, 박수까지 보장된 유세장이 되죠.
+     토마스: 거의 늘 그러니까요, 장관님. 그 사람은 싸움으로 먹고살아요. 그 사람 정치는 적이 있어야 굴러가요. 우리 대응 하나하나가 그 사람한테 무대와 마이크, 박수까지 보장된 유세장이 되죠.
 
 026. TELES: Ele tem razão nisso, chanceler. Em julho, depois que a gente chamou o embaixador, a popularidade do Ferro subiu quatro pontos.
      텔리스: 그 점은 맞습니다, 장관님. 7월에 우리가 대사를 불러들인 뒤로 페후 지지율이 4포인트 올랐어요.
@@ -166,7 +166,7 @@
      텔리스: 브라질-아르헨티나 우정의 날이요. 포스두이구아수 선언 기념일이죠.
 
 049. TOMÁS: O Teles leu meu pensamento. Ou leu meu papel.
-     토마스: 텔리스 씨가 내 생각을 읽었네요. 아니면 내 종이를 읽었거나.
+     토마스: 텔리스 씨가 제 생각을 읽었네요. 아니면 제 종이를 읽었거나.
 
 050. TELES: Eu não leio papel, Rangel. Eu leio calendário. Calendário não vaza, e todo mundo tem um.
      텔리스: 난 종이는 안 읽어요, 랑제우. 달력을 읽죠. 달력은 새 나가지도 않고, 누구나 하나씩 갖고 있어요.
@@ -216,7 +216,7 @@
      루이자: 두 분 축구 얘기 할 거예요, 아니면 그쪽 대통령 얘기 할 거예요? 저 리우에 오후 한나절밖에 없거든요.
 
 065. BERMÚDEZ: Mirá, ela é direta. Gostei. Sobre o presidente, eu peço desculpas. Como argentino, e como alguém que ainda gosta muito do Brasil.
-     베르무데스: 보라고, 직설적이네. 마음에 들어. 대통령 일은 사과할게. 아르헨티나 사람으로서, 그리고 아직도 브라질을 많이 좋아하는 사람으로서.
+     베르무데스: 이것 봐, 직설적이네. 마음에 들어. 대통령 일은 사과할게. 아르헨티나 사람으로서, 그리고 아직도 브라질을 많이 좋아하는 사람으로서.
 
 066. TOMÁS: Não precisa pedir desculpa. Precisa me ajudar.
      토마스: 사과할 필요 없어. 도와주면 돼.
@@ -326,13 +326,13 @@
 ### 절정·반전 (101~130) — 헌법 124조
 
 101. SALAS: Boa noite, senhor Rangel. O Ignacio me contou a sua ideia, e eu passei o dia pensando nela. Eu tenho perguntas, e não são poucas.
-     살라스: 안녕하십니까, 랑제우 씨. 이그나시우한테 당신 생각을 듣고 하루 종일 그 생각만 했습니다. 질문이 있어요. 적지 않습니다.
+     살라스: 안녕하십니까, 랑제우 씨. 이그나시우한테 구상을 듣고 하루 종일 그 생각만 했습니다. 질문이 있어요. 적지 않습니다.
 
 102. TOMÁS: Pois não, governador.
      토마스: 말씀하십시오, 주지사님.
 
 103. SALAS: O Brasil compraria gás de Neuquén mesmo com o meu presidente chamando o seu de presidiário?
-     살라스: 우리 대통령이 당신네 대통령을 죄수라고 부르는데도 브라질이 네우켄 가스를 살까요?
+     살라스: 우리 대통령이 귀국 대통령을 죄수라고 부르는데도 브라질이 네우켄 가스를 살까요?
 
 104. TOMÁS: O Brasil compra gás, governador. Não compra discurso. E a fábrica em São Paulo não pergunta o que o presidente de vocês disse na televisão.
      토마스: 브라질은 가스를 삽니다, 주지사님. 연설을 사는 게 아니라. 상파울루 공장은 그쪽 대통령이 텔레비전에서 뭐라고 했는지 묻지 않아요.
@@ -344,7 +344,7 @@
      루이자: 아르헨티나 헌법 124조입니다, 주지사님. 주는 국가 외교 정책에 부합하고 의회가 인지하는 한 국제 협약을 맺을 수 있어요.
 
 107. SALAS: A sua assessora conhece a nossa Constituição melhor que muitos deputados nossos.
-     살라스: 당신 보좌관이 우리 헌법을 우리 의원들보다 잘 아는군요.
+     살라스: 이 보좌관분이 우리 헌법을 우리 의원들보다 잘 아는군요.
 
 108. LUÍZA: Analista. Da Abin. E eu li ontem à noite, no avião, entre um biscoito e outro.
      루이자: 분석관이에요. ABIN 소속. 그리고 어젯밤 비행기에서 과자 먹는 틈틈이 읽었어요.
@@ -367,7 +367,7 @@
 114. TOMÁS: E o Brasil vai parecer o país que nem ouviu o xingamento.
      토마스: 그리고 브라질은 욕설을 듣지도 못한 나라처럼 보이겠죠.
 
-115. SALAS: Esse é o melhor insulto de volta. A indiferença. Não tem resposta pra ela, nem em espanhol nem em português.
+115. SALAS: Essa é a melhor resposta a um insulto. A indiferença. Não tem resposta pra ela, nem em espanhol nem em português.
      살라스: 그게 최고의 되갚음이죠. 무관심. 거기엔 스페인어로도 포르투갈어로도 대꾸할 말이 없거든요.
 
 116. VERA: Rangel, o Teles me mostrou o rascunho. Um memorando com uma província, não com um país. Isso é sério?

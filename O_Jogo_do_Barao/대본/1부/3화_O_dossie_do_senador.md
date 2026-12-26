@@ -189,11 +189,11 @@
 056. LACERDA: Fazenda tem pista. Pista tem avião. Isso não é crime em Mato Grosso. Lá, quem não tem avião não chega a lugar nenhum, a estrada mais próxima fica a horas.
      라세르다: 농장엔 활주로가 있고, 활주로엔 비행기가 있지. 마투그로수에선 그게 죄가 아니야. 거기선 비행기 없으면 아무 데도 못 가. 제일 가까운 도로도 몇 시간 거리니까.
 
-057. LACERDA: E aquela mensagem pro piloto, de três palavras, qualquer um podia ter mandado. Um curioso, um funcionário qualquer, um maluco com celular.
-     라세르다: 그리고 조종사한테 간 세 단어짜리 문자는 아무나 보낼 수 있었어. 호기심 많은 사람이든, 아무 직원이든, 휴대폰 든 미친놈이든.
+057. LACERDA: E aquela mensagem pro piloto, de quatro palavras, qualquer um podia ter mandado. Um curioso, um funcionário qualquer, um maluco com celular.
+     라세르다: 그리고 조종사한테 간 네 단어짜리 문자는 아무나 보낼 수 있었어. 호기심 많은 사람이든, 아무 직원이든, 휴대폰 든 미친놈이든.
 
-058. TOMÁS: Que mensagem de três palavras, senador?
-     토마스: 무슨 세 단어짜리 문자 말씀이십니까, 의원님?
+058. TOMÁS: Que mensagem de quatro palavras, senador?
+     토마스: 무슨 네 단어짜리 문자 말씀이십니까, 의원님?
 
 059. LACERDA: Ora... a que todo mundo comenta. Você sabe qual.
      라세르다: 아니... 다들 얘기하는 그거 말이야. 자네도 알잖아.
@@ -245,8 +245,8 @@
 074. LUÍZA: O quê?
      루이자: 뭔데요?
 
-075. TOMÁS: Ele sabia da mensagem pro piloto. Das três palavras.
-     토마스: 조종사한테 간 문자를 알고 있었어요. 세 단어라는 것까지.
+075. TOMÁS: Ele sabia da mensagem pro piloto. Das quatro palavras.
+     토마스: 조종사한테 간 문자를 알고 있었어요. 네 단어라는 것까지.
 
 076. PRATES: Impossível. Isso só foi dito na sala da Secretária-Geral.
      프라치스: 그럴 리가요. 그건 사무총장실에서만 나온 얘기예요.
@@ -364,8 +364,8 @@
 113. VERA: Pior?
      베라: 더 불리한 거요?
 
-114. TOMÁS: Ele sabia da mensagem pro piloto. As três palavras. Que só foram ditas naquela sala, na frente da senhora, e que a delegada classificou como sigilo de inquérito.
-     토마스: 조종사 문자를 알고 있었습니다. 세 단어까지. 그 방에서, 장관님 앞에서만 나온 얘기고, 경정님이 수사 기밀로 지정한 내용인데요.
+114. TOMÁS: Ele sabia da mensagem pro piloto. As quatro palavras. Que só foram ditas naquela sala, na frente da senhora, e que a delegada classificou como sigilo de inquérito.
+     토마스: 조종사 문자를 알고 있었습니다. 네 단어까지. 그 방에서, 장관님 앞에서만 나온 얘기고, 경정님이 수사 기밀로 지정한 내용인데요.
 
 115. VERA: Isso é impossível. Ninguém daquela sala falaria com o Lacerda. Eu conheço cada pessoa que estava lá, e ninguém ali tem motivo pra ajudar aquele homem.
      베라: 말도 안 돼요. 그 방에 있던 사람 중 누구도 라세르다랑 얘기 안 해요. 거기 있던 사람은 내가 다 알아요. 그 사람을 도와줄 이유가 있는 사람은 아무도 없어요.

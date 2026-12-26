@@ -27,7 +27,7 @@
 002. TOMÁS: Quatro vezes mais em dois meses. Por que agora?
      토마스: 두 달 만에 네 배라. 왜 하필 지금이죠?
 
-003. LUÍZA: Olha, o terremoto foi em junho, só que a reconstrução em Caracas só parou em novembro, quando acabou o dinheiro. Foi aí que a curva virou.
+003. LUÍZA: Olha, o terremoto foi em junho, mas a reconstrução em Caracas só parou em novembro, quando acabou o dinheiro. Foi aí que a curva virou.
      루이자: 보세요, 지진은 6월이었는데요, 카라카스 재건은 11월에야 멈췄어요. 돈이 떨어졌을 때요. 곡선이 꺾인 게 바로 그때예요.
 
 004. TOMÁS: Quer dizer, quem perdeu a casa em junho e ainda esperou até novembro, achando que alguém ia aparecer, agora simplesmente desistiu.
@@ -51,7 +51,7 @@
 010. TOMÁS: Num avião da Força Aérea, Dito. Sem café, sem janela e com um barulho que não deixa ninguém pensar direito.
      토마스: 공군 수송기예요, 디투. 커피도 없고 창문도 없고, 소음 때문에 생각도 제대로 못 하겠어요.
 
-011. DITO: Então escuta o que eu vou dizer: leva casaco. Todo mundo acha que Roraima é só calor, e de dia é mesmo, mas a serra de Pacaraima esfria de noite que é uma beleza.
+011. DITO: Então escute o que eu vou dizer: leve casaco. Todo mundo acha que Roraima é só calor, e de dia é mesmo, mas a serra de Pacaraima esfria de noite que é uma beleza.
      디투: 그럼 제 말 들으세요. 겉옷 챙기세요. 다들 호라이마는 덥기만 한 줄 알아요. 낮엔 정말 덥죠. 그런데 파카라이마 산은 밤이면 아주 기가 막히게 추워져요.
 
 012. TOMÁS: Como você sabe?
@@ -116,14 +116,14 @@
 031. BRANDÃO: E a população daqui está cansada, Rangel. Não é ódio, é cansaço. Ontem teve protesto na frente do abrigo, com faixa e tudo.
      브랑당: 그리고 여기 주민들은 지쳤소, 랑제우. 미움이 아니라 피로요. 어제 쉼터 앞에서 현수막까지 걸고 시위가 있었소.
 
-032. TOMÁS: Major, me explica a Acolhida como se eu nunca tivesse ouvido falar.
+032. TOMÁS: Major, me explique a Acolhida como se eu nunca tivesse ouvido falar.
      토마스: 소령님, 아콜리다를 제가 처음 듣는 것처럼 설명해 주세요.
 
 033. ALINE: Começou em dois mil e dezoito. Na época, a crise venezuelana já tinha anos, quer dizer, ninguém foi pego de surpresa, só que a escala surpreendeu.
      알리니: 2018년에 시작됐어요. 그때 베네수엘라 위기는 이미 몇 년째였어요. 그러니까 아무도 기습당한 건 아닌데, 규모가 놀라웠던 거죠.
 
 034. ALINE: Boa Vista estava sobrecarregada, completamente. Tinha gente dormindo na praça, na rodoviária, em qualquer canto onde coubesse um papelão.
-     알리니: 보아비스타가 완전히 과부하였어요. 사람들이 광장에서, 버스터미널에서, 골판지 한 장 깔 데만 있으면 어디서든 잤어요.
+     알리니: 보아비스타가 완전히 과부하 상태였어요. 사람들이 광장에서, 버스터미널에서, 골판지 한 장 깔 데만 있으면 어디서든 잤어요.
 
 035. ALINE: Então o governo federal montou três coisas, que até hoje são a base de tudo: ordenamento da fronteira, abrigo e interiorização.
      알리니: 그래서 연방정부가 세 가지를 만들었어요. 지금까지도 모든 것의 기본이죠. 국경 정리, 쉼터, 내륙 재정착.
@@ -132,7 +132,7 @@
      루이자: 국경 정리라는 게 분류란 뜻이에요?
 
 037. ALINE: Triagem, documento, vacina. A ideia é simples: quem entra sai daqui com CPF e carteira de vacinação, ou seja, existindo pro Estado brasileiro.
-     알리니: 분류, 서류, 예방접종이요. 생각은 단순해요. 여기 들어온 사람은 납세자 번호랑 예방접종 카드를 들고 나가요. 말하자면 브라질 국가에 존재하게 되는 거죠.
+     알리니: 분류, 서류, 예방접종이요. 생각은 단순해요. 여기 들어온 사람은 납세자 번호랑 예방접종 카드를 들고 나가요. 말하자면 브라질 국가 기록상 존재하는 사람이 되는 거죠.
 
 038. TOMÁS: E a interiorização leva as pessoas pra onde tem trabalho.
      토마스: 그리고 내륙 재정착은 사람들을 일자리 있는 곳으로 보내는 거고요.
@@ -153,7 +153,7 @@
      루이자: 서류가 없으면 누가 누군지 어떻게 알아요?
 
 044. ALINE: Não sabemos. E é isso que me tira o sono.
-     알리니: 몰라요. 그게 제 잠을 앗아 가는 거고요.
+     알리니: 몰라요. 그것 때문에 잠이 안 와요.
 
 045. BRANDÃO: Pensa comigo: no meio de onze mil pessoas honestas, que só querem trabalhar, pode ter cinquenta que não são. E cinquenta já fazem um estrago enorme.
      브랑당: 같이 생각해 봅시다. 일만 하고 싶은 정직한 1만 1천 명 사이에 그렇지 않은 50명이 섞여 있을 수 있소. 50명이면 이미 엄청난 피해를 낼 수 있지.
@@ -227,7 +227,7 @@
      토마스: 그리고 대령님은 제복은 그대로 두고 대통령만 바꾸신 분이고요.
 
 068. RIVAS: Touché, hermano. Mas veja bem: a farda é da pátria, não de um homem. Os presidentes passam, uns mais rápido que outros.
-     리바스: 한 방 먹었소, 형제. 하지만 잘 보시오. 제복은 한 사람이 아니라 조국의 것이오. 대통령은 지나가지. 누구는 남보다 빨리.
+     리바스: 한 방 먹었소, 형제. 하지만 잘 보시오. 제복은 한 사람이 아니라 조국의 것이오. 대통령은 지나가지. 남보다 빨리 지나가는 이도 있고.
 
 069. TOMÁS: Nisso concordamos. Um amigo argentino disse quase a mesma coisa, palavra por palavra, sobre outra instituição.
      토마스: 그건 동의합니다. 아르헨티나 친구도 다른 기관을 두고 거의 토씨 하나 안 틀리고 같은 말을 했죠.
@@ -336,7 +336,7 @@
 103. RIVAS: Documentar?
      리바스: 서류를 만든다?
 
-104. TOMÁS: Pensa nessas pessoas. Perderam tudo no terremoto, a casa, o emprego, às vezes a família, e inclusive a identidade. Chegam aqui sem nome, coronel.
+104. TOMÁS: Pense nessas pessoas. Perderam tudo no terremoto, a casa, o emprego, às vezes a família, e inclusive a identidade. Chegam aqui sem nome, coronel.
      토마스: 이 사람들을 생각해 보세요. 지진으로 다 잃었어요. 집도, 일자리도, 때로는 가족도, 신분증까지요. 이름 없이 여기 도착해요, 대령님.
 
 105. TOMÁS: E se houvesse funcionários consulares venezuelanos aqui, dentro da triagem da Acolhida, sentados na mesma tenda que os nossos?
@@ -408,7 +408,7 @@
 127. BRANDÃO: Turista não fotografa saída de emergência.
      브랑당: 관광객은 비상구를 안 찍소.
 
-128. TOMÁS: Deixa ele fotografar, general. Se a gente proibir, ele percebe que a gente viu. E agora eu sei que eles querem conhecer o nosso lado.
+128. TOMÁS: Deixe ele fotografar, general. Se a gente proibir, ele percebe que a gente viu. E agora eu sei que eles querem conhecer o nosso lado.
      토마스: 찍게 두세요, 장군님. 막으면 우리가 봤다는 걸 눈치챌 거예요. 그리고 이제 저쪽이 우리 쪽을 알고 싶어 한다는 걸 알았으니까요.
 
 129. BRANDÃO: E isso é bom?
@@ -440,7 +440,7 @@
 137. TOMÁS: Agradecer o quê? Eu não fiz nada por ela.
      토마스: 뭘 고마워해요? 난 아무것도 안 해 줬는데.
 
-138. LUÍZA: Você ouviu, Tomás. Parece pouco, mas ela disse que ninguém ouvia desde junho, nem o governo, nem a família, ninguém.
+138. LUÍZA: Você ouviu, Tomás. Parece pouco, mas ela disse que ninguém a ouvia desde junho, nem o governo, nem a família, ninguém.
      루이자: 들어 줬잖아요, 토마스. 별거 아닌 것 같아도, 6월 이후로 아무도 안 들어 줬대요. 정부도, 가족도, 아무도요.
 
 139. TOMÁS: Ela disse também que eles têm gente aqui dentro.

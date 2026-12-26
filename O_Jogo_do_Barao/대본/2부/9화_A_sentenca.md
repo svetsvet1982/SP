@@ -50,7 +50,7 @@
 010. TOMÁS: O dia que a gente preparou antes.
      토마스: 우리가 미리 준비해 둔 그날이요.
 
-011. PERSAUD: Senhor Rangel! A Guiana venceu! Eu ainda estou tremendo, sabe? Mas eu fiz questão de ligar, porque eu queria que o senhor fosse o primeiro estrangeiro a saber de mim.
+011. PERSAUD: Senhor Rangel! A Guiana venceu! Eu ainda estou tremendo, sabe? Mas eu fiz questão de ligar, porque eu queria que o senhor fosse o primeiro estrangeiro a saber por mim.
      페르사우드: 랑제우 씨! 가이아나가 이겼어요! 아직도 손이 떨려요. 그래도 꼭 전화하고 싶었어요. 외국인 중에 제일 먼저 저한테서 듣길 바랐거든요.
 
 012. TOMÁS: Parabéns, doutora, de coração. Foi uma vitória limpa, no tribunal, do jeito certo. E a senhora lembra da promessa?
@@ -71,8 +71,8 @@
 017. TOMÁS: Ainda não. A presidenta interina fala às oito da noite, em cadeia nacional, e até lá o governo dela ficou proibido de abrir a boca.
      토마스: 아직이요. 임시 대통령이 밤 8시에 전국 방송으로 발표해요. 그때까지 그쪽 정부는 입도 뻥끗 못 하게 돼 있어요.
 
-018. HELENA: Doze horas até ela falar. Doze horas de silêncio oficial, quer dizer, doze horas pra alguém sem farda oficial fazer besteira na fronteira.
-     엘레나: 발표까지 12시간이네요. 공식적인 침묵 12시간. 다시 말하면, 공식 군복을 안 입은 누군가가 국경에서 사고 치기에 충분한 12시간이요.
+018. HELENA: Doze horas até ela falar. Doze horas de silêncio oficial, quer dizer, doze horas pra alguém sem farda nenhuma fazer besteira na fronteira.
+     엘레나: 발표까지 12시간이네요. 공식적인 침묵 12시간. 다시 말하면, 군복도 안 입은 누군가가 국경에서 사고 치기에 충분한 12시간이요.
 
 019. DITO: Doutor, chegou o aviso: reunião de crise no Planalto às duas. E olha só, o senador Lacerda também foi convidado.
      디투: 박사님, 공지 왔어요. 2시에 대통령실 위기 회의래요. 그리고 보세요, 라세르다 상원의원도 초대됐대요.
@@ -142,7 +142,7 @@
 040. MONCADA: A pátria sabe defender o que é seu. Sempre soube. Com ou sem papel assinado em Brasília.
      몬카다: 조국은 자기 것을 지킬 줄 압니다. 언제나 그랬습니다. 브라질리아에서 서명한 종이가 있든 없든.
 
-041. LACERDA: Ouviram? "Com ou sem papel." Aí está a famosa promessa de vocês, desmanchando ao vivo, em plena tarde.
+041. LACERDA: Ouviram? "Com ou sem papel." Aí está a famosa promessa de vocês, se desmanchando ao vivo, em plena tarde.
      라세르다: 들었소? "종이가 있든 없든." 저게 당신들의 그 유명한 약속이오. 대낮에 생방송으로 녹아내리고 있군.
 
 042. TELES: Ele não é o governo, senador. É um general falando por conta própria.
@@ -160,7 +160,7 @@
 046. BRANDÃO: Aí eu preciso de reforço. Dois batalhões. Hoje, chanceler, não amanhã, porque amanhã pode ser tarde demais pra Pacaraima.
      브랑당: 그럼 증원이 필요하오. 2개 대대. 오늘이오, 장관. 내일이 아니라. 내일이면 파카라이마엔 너무 늦을 수 있으니까.
 
-047. VERA: General, entenda o meu lado. Reforço militar no dia da sentença vai parecer que o Brasil espera guerra, e quem espera guerra às vezes acaba ganhando uma.
+047. VERA: General, entenda o meu lado. Reforço militar no dia da sentença vai dar a impressão de que o Brasil espera guerra, e quem espera guerra às vezes acaba ganhando uma.
      베라: 장군님, 제 입장도 이해해 주세요. 판결 당일 군 증원이면 브라질이 전쟁을 예상하는 것처럼 보일 거예요. 전쟁을 기다리는 사람은 가끔 진짜로 하나 얻게 되죠.
 
 048. BRANDÃO: Com todo o respeito, chanceler, eu prefiro parecer preparado a parecer surpreso.
@@ -179,7 +179,7 @@
      브랑당: 좋소. 그럼 당신은 8시까지 뭘 하겠소?
 
 053. TOMÁS: Vou ajudar a presidenta interina a ter um inimigo dentro de casa. Pra não precisar de um fora.
-     토마스: 임시 대통령이 집 안에 적을 하나 갖게 도울 겁니다. 밖에 적이 필요 없게요.
+     토마스: 임시 대통령이 집 안에 적을 하나 두도록 도울 겁니다. 밖에서 적을 찾을 필요가 없게요.
 
 054. LACERDA: Você está dizendo que vai se meter na política interna da Venezuela? Um diplomata brasileiro, de dentro do Planalto?
      라세르다: 베네수엘라 내정에 끼어들겠다는 말인가? 브라질 외교관이, 대통령실 안에서?
@@ -211,7 +211,7 @@
      토마스: 몬카다 계좌만요. 파나마랑 마이애미로 간 송금, 날짜랑 금액이랑 은행까지요.
 
 063. LUÍZA: E as gravações dele com os comandantes? Aquelas sobre a escolta da cocaína são as mais pesadas, porque ali é a voz dele, não é planilha.
-     루이자: 지휘관들과의 녹음은요? 코카인 호위에 관한 그것들이 제일 무거워요. 거긴 스프레드시트가 아니라 그 사람 목소리니까요.
+     루이자: 지휘관들과의 녹음은요? 코카인 호위 얘기가 담긴 게 제일 무거워요. 거긴 스프레드시트가 아니라 그 사람 목소리니까요.
 
 064. TOMÁS: Essas também. E repara numa coisa: o Rivas tirou tudo isso da inteligência do próprio governo dele. Não é prova nossa. A gente só devolve.
      토마스: 그것도요. 그리고 이거 하나 봐요. 리바스는 그걸 전부 자기 정부 정보부에서 빼 온 거예요. 우리 증거가 아니에요. 우린 돌려줄 뿐이에요.
@@ -234,7 +234,7 @@
 070. TOMÁS: Sopa paraguaia. Ela acha que é sopa, porque o nome diz sopa, mas não é. É bolo de milho com queijo. Ninguém consegue convencer a minha mãe.
      토마스: 소파 파라과이죠. 이름에 수프가 들어가니까 수프라고 생각하시는데, 아니에요. 치즈 넣은 옥수수 케이크예요. 아무도 우리 어머니를 설득 못 해요.
 
-071. RIVAS: Muito bem. Agora fala. O que o senhor quer de mim hoje?
+071. RIVAS: Muito bem. Agora fale. O que o senhor quer de mim hoje?
      리바스: 좋소. 이제 말하시오. 오늘 나한테 원하는 게 뭐요?
 
 072. TOMÁS: Que o senhor leve as contas do Moncada pessoalmente pra presidenta. Antes do discurso, coronel, porque depois do discurso já não adianta.
@@ -252,7 +252,7 @@
 076. TOMÁS: Então é melhor que ele perca o cargo, a escolta e o poder antes de conseguir.
      토마스: 그럼 그자가 성공하기 전에 자리와 호위와 권력을 잃는 게 낫죠.
 
-077. RIVAS: Mas me explica uma coisa. O que a presidenta ganha demitindo um general justamente no dia em que perdeu o Essequibo? Vai parecer fraqueza, hermano.
+077. RIVAS: Mas me explique uma coisa. O que a presidenta ganha demitindo um general justamente no dia em que perdeu o Essequibo? Vai parecer fraqueza, hermano.
      리바스: 그런데 하나만 설명해 보시오. 하필 에세키보를 잃은 날 장군을 해임해서 임시 대통령이 얻는 게 뭐요? 약해 보일 거요, 형제.
 
 078. TOMÁS: Ganha um culpado que não é estrangeiro. Um general corrupto, ligado ao tráfico, que vendeu a farda pra quem pagou mais.
@@ -291,7 +291,7 @@
 089. RIVAS: Está bem. Mande os arquivos. Eu estou a uma hora do palácio, vou de helicóptero, e entrego na mão dela, sem intermediário.
      리바스: 좋소. 파일 보내시오. 궁까지 한 시간 거리요. 헬기로 가서 중간에 아무도 거치지 않고 그 사람 손에 직접 넘기겠소.
 
-090. LUÍZA: Mandar como? Pelo e-mail? Pelo celular? Tudo vaza.
+090. LUÍZA: Mandar como? Por e-mail? Por celular? Tudo vaza.
      루이자: 어떻게 보내요? 이메일로? 휴대폰으로? 다 새요.
 
 091. TOMÁS: Nada digital. Pelo adido militar venezuelano em Brasília, em mão, num envelope fechado. O Dito leva até a embaixada.
@@ -319,7 +319,7 @@
      루이자: 토마스. 그 사람 믿어요?
 
 099. TOMÁS: Eu confio no medo que ele tem do Moncada. Lealdade a gente perde num dia ruim, mas medo de quem quer te matar não passa. É mais forte que qualquer lealdade.
-     토마스: 몬카다에 대한 그 사람의 두려움을 믿어요. 충성심은 운 나쁜 하루에도 잃을 수 있지만, 날 죽이려는 사람에 대한 두려움은 사라지지 않아요. 어떤 충성심보다 강하죠.
+     토마스: 그 사람이 몬카다를 두려워하는 마음을 믿어요. 충성심은 운 나쁜 하루에도 잃을 수 있지만, 자기를 죽이려는 사람에 대한 두려움은 사라지지 않아요. 어떤 충성심보다 강하죠.
 
 100. LUÍZA: Você está ficando assustador.
      루이자: 당신 점점 무서워지네요.
@@ -405,7 +405,7 @@
      토마스: 무슨 일로요?
 
 127. VERA: Pra agradecer, eu acho. Ou pra perguntar que documento você devolveu, e pra quem. Aliás, eu também quero saber, e eu sou a sua chefe.
-     베라: 감사하려고겠죠. 아니면 무슨 문서를 누구한테 돌려줬는지 물으려고. 그런데 나도 알고 싶어요. 난 당신 상관이잖아요.
+     베라: 고맙다고 하려는 거겠죠. 아니면 무슨 문서를 누구한테 돌려줬는지 물으려고. 그런데 나도 알고 싶어요. 난 당신 상관이잖아요.
 
 128. TOMÁS: Um documento que nunca foi nosso, chanceler.
      토마스: 우리 것이었던 적이 없는 문서요, 장관님.
@@ -414,7 +414,7 @@
      베라: 그 대답은 나한테 안 통해요.
 
 130. TOMÁS: Mas serve pra senhora não saber o que não precisa saber. Se amanhã alguém perguntar, a senhora pode dizer que não sabe, e vai ser verdade. É o que a Helena diria.
-     토마스: 하지만 장관님이 몰라도 될 걸 모르시게 해 드리죠. 내일 누가 물으면 모른다고 하실 수 있고, 그게 사실일 거예요. 엘레나가 그렇게 말할 거예요.
+     토마스: 하지만 장관님이 몰라도 될 걸 모르시게 해 드리죠. 내일 누가 물으면 모른다고 하실 수 있고, 그게 사실일 거예요. 엘레나라면 그렇게 말했을 거예요.
 
 ### 마무리 (131~150) — 새벽의 체포
 
@@ -428,7 +428,7 @@
      루이자: 몰라요. 근데 회의실 영상을 다시 봤어요. 임시 대통령이 몬카다 이름을 말한 바로 그 순간에 휴대폰을 집었어요. 전도 후도 아니고, 딱 그 이름에서요.
 
 134. TOMÁS: Um senador brasileiro que fica nervoso quando um general venezuelano cai.
-     토마스: 베네수엘라 장군이 쓰러지면 초조해하는 브라질 상원의원이라.
+     토마스: 베네수엘라 장군이 실각하면 초조해하는 브라질 상원의원이라.
 
 135. DITO: Doutor, deixa eu contar: entreguei o envelope na embaixada às cinco e dez. E o adido nem abriu, viu? Olhou pra mim, agradeceu e mandou direto, como se já estivesse esperando.
      디투: 박사님, 보고드릴게요. 5시 10분에 대사관에 봉투 전달했어요. 근데 무관은 열어 보지도 않았어요. 절 보고 고맙다 하더니 바로 보냈어요. 이미 기다리고 있었던 것처럼요.

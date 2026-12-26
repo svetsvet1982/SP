@@ -51,7 +51,7 @@
      토마스: 앙골라가 걱정하고 있고, 그럴 이유가 있다는 건 알았죠, 장관님. 이름은 그쪽 결정이에요. 제가 부탁한 것도 아니고, 솔직히 기대하지도 않았어요.
 
 011. VERA: Você está afastado, Rangel. E um governo estrangeiro te nomeia consultor numa investigação brasileira. Você entende a posição em que isso me coloca?
-     베라: 당신은 정지 상태예요, 랑제우. 그런데 외국 정부가 브라질 조사에 당신을 자문으로 지명하다니. 이게 날 어떤 처지에 놓는지 알아요?
+     베라: 직무정지 상태예요, 랑제우. 그런데 외국 정부가 브라질 조사에 당신을 자문으로 지명하다니. 이게 날 어떤 처지에 놓는지 알아요?
 
 012. TOMÁS: Investigação conjunta, chanceler. Metade angolana.
      토마스: 공동 조사입니다, 장관님. 절반은 앙골라 거죠.
@@ -63,7 +63,7 @@
      토마스: 이타마라치에서 앙골라를 거절하는 사람은 없죠, 장관님. 1975년부터 그건 거의 이 부처의 불문율이에요.
 
 015. VERA: Você planejou isso.
-     베라: 당신이 이걸 계획했군요.
+     베라: 이걸 계획한 거군요.
 
 016. TOMÁS: Eu planejei pedir ajuda a quem se lembra do Brasil, só isso. O resto foi gratidão angolana, que, pelo visto, tem memória mais longa que a nossa.
      토마스: 브라질을 기억하는 사람한테 도움을 청할 계획이었을 뿐이에요. 나머진 앙골라의 고마움이죠. 보아하니 그쪽 기억이 우리보다 기네요.
@@ -83,7 +83,7 @@
 ### 장면1 (021~060) — 프라이아두푸투루의 육양국
 
 021. KIALA: Kamba! Tomás Rangel. Finalmente, em carne e osso. A Amara fala do senhor como se fosse um parente, desses que a gente não vê há anos mas que sempre têm lugar na mesa.
-     키알라: 친구여! 토마스 랑제우. 드디어 실물로 뵙네요. 아마라가 당신 얘기를 친척처럼 해요. 몇 년째 못 봤어도 식탁엔 늘 자리가 있는 그런 친척 말이에요.
+     키알라: 친구여! 토마스 랑제우. 드디어 실물로 뵙네요. 아마라가 선생님 얘기를 친척처럼 해요. 몇 년째 못 봤어도 식탁엔 늘 자리가 있는 그런 친척 말이에요.
 
 022. TOMÁS: Vice-ministro Kiala. Obrigado pela nota. E pelo nome.
      토마스: 키알라 차관님. 구상서 감사합니다. 그리고 이름도요.
@@ -131,10 +131,10 @@
      디투: 아제레두 장관 운전을 한 건 우리 아버지였거든요. 베네디투 소우자. 첫 번째 베네디투. 전 두 번째 베네디투고, 평생 첫 번째 베네디투 얘기를 들으며 살았어요.
 
 037. TOMÁS: O seu pai.
-     토마스: 당신 아버지가요.
+     토마스: 아버님이요.
 
 038. DITO: Ele levou o Azeredo pra reunião com o Geisel na noite do reconhecimento. Contava essa história todo Natal, sempre do mesmo jeito, e a gente fingia que não sabia o final só pra ele contar de novo.
-     디투: 승인하던 날 밤 아제레두 장관을 가이젤 대통령 회의에 모셔다드렸대요. 크리스마스마다 늘 똑같이 그 얘기를 하셨죠. 우린 다시 듣고 싶어서 결말을 모르는 척했고요.
+     디투: 승인하던 날 밤 아제레두 장관을 가이젤 대통령과의 회의에 모셔다드렸대요. 크리스마스마다 늘 똑같이 그 얘기를 하셨죠. 우린 다시 듣고 싶어서 결말을 모르는 척했고요.
 
 039. DITO: O Azeredo desceu do carro e disse: "Hoje o Brasil vai fazer o que ninguém espera."
      디투: 아제레두 장관이 차에서 내리며 그랬대요. "오늘 브라질은 아무도 예상 못 한 일을 할 거야."
@@ -143,7 +143,7 @@
      키알라: 그리고 했죠, 형님. 앙골라는 절대 안 잊었어요.
 
 041. TOMÁS: Então "no tempo do Azeredo" é o tempo do seu pai. Esse tempo todo, Dito, você estava falando dele, e eu achando que falava de você.
-     토마스: 그럼 "아제레두 장관 시절"은 당신 아버지 시절이네요. 그동안 내내 아버지 얘기를 하고 있었던 거군요, 디투. 난 당신 얘기인 줄 알았는데.
+     토마스: 그럼 "아제레두 장관 시절"은 아버님 시절이네요. 그동안 내내 아버님 얘기를 하고 있었던 거군요, 디투. 난 디투 본인 얘기인 줄 알았는데.
 
 042. DITO: É. Eu fiquei com as histórias dele. E com a frase. No começo eu contava pra parecer importante; depois virou costume, e aí já era tarde pra corrigir. Desculpa, doutor. Eu devia ter contado.
      디투: 네. 아버지 얘기들이랑 그 말을 물려받았죠. 처음엔 대단해 보이려고 그랬는데, 나중엔 버릇이 돼서 바로잡기엔 너무 늦어 버렸어요. 죄송해요, 박사님. 말씀드렸어야 했는데.
@@ -178,7 +178,7 @@
 052. OKAFOR: Acompanho de Lagos, ministro. Nossos técnicos refizeram as medições e confirmam: a perda começou em março de vinte e cinco, não antes.
      오카포르: 라고스에서 지켜보고 있어요, 외교관님. 우리 기술진이 다시 측정해서 확인했어요. 손실은 25년 3월에 시작됐어요. 그 전이 아니라.
 
-053. TOMÁS: E as negociações nigerianas, embaixadora, começaram a vazar quando? Me lembra a data exata, por favor.
+053. TOMÁS: E as negociações nigerianas, embaixadora, começaram a vazar quando? Me lembre a data exata, por favor.
      토마스: 나이지리아 협상은요, 대사님, 새기 시작한 게 언제였죠? 정확한 날짜를 다시 말씀해 주세요.
 
 054. OKAFOR: Em abril. Um mês depois.
@@ -188,7 +188,7 @@
      루이자: 우연일 확률은요?
 
 056. TOMÁS: Você sabe a resposta, Luíza.
-     토마스: 답은 당신도 알잖아요, 루이자.
+     토마스: 답은 루이자도 알잖아요.
 
 057. LUÍZA: Zero. Quer dizer, matematicamente não é zero, mas, com duas datas assim e o mesmo cabo, eu não apostaria um real. Em diplomacia não existe coincidência.
      루이자: 0이요. 그러니까 수학적으로 0은 아니지만, 날짜 두 개가 이렇게 붙고 같은 케이블이면 1헤알도 안 걸어요. 외교에 우연은 없으니까.
@@ -217,7 +217,7 @@
      루이자: 그 복사본은 어디로 가요?
 
 065. PRATES: Pra um pequeno computador escondido num armário de energia, do tamanho de uma caixa de sapato. Que manda os dados por uma linha separada, que não aparece em nenhuma planta.
-     프라치스: 전력 함에 숨긴 신발 상자만 한 작은 컴퓨터로요. 그게 별도 회선으로 데이터를 보내요. 어느 도면에도 안 나오는 회선으로.
+     프라치스: 배전함에 숨긴 신발 상자만 한 작은 컴퓨터로요. 그게 별도 회선으로 데이터를 보내요. 어느 도면에도 안 나오는 회선으로.
 
 066. KIALA: Separada pra onde?
      키알라: 별도 회선이 어디로 가는데요?
@@ -240,7 +240,7 @@
 072. TOMÁS: E o Itamaraty com as embaixadas em Luanda, Lagos, Pretória. Tudo. Dois anos e meio de diplomacia lidos por alguém que nunca foi convidado pra mesa.
      토마스: 그리고 이타마라치와 루안다, 라고스, 프리토리아 대사관 간 연락도요. 전부. 2년 반 치 외교를, 테이블에 초대받은 적도 없는 누군가가 읽은 거죠.
 
-073. DITO: Igual a 2013, doutor. Com os americanos.
+073. DITO: Igual a dois mil e treze, doutor. Com os americanos.
      디투: 2013년이랑 같네요, 박사님. 미국 사람들 때처럼.
 
 074. TOMÁS: Igual, Dito. Só que dessa vez não foi um governo. E isso, de certa forma, é mais perigoso, porque governo pelo menos tem que dar satisfação a alguém.
@@ -250,13 +250,13 @@
      키알라: 2013년이요? 2013년에 무슨 일이 있었죠? 그해 루안다에선 우리가 다른 일로 바빴거든요.
 
 076. TOMÁS: Um ex-analista americano revelou que a agência de segurança dos Estados Unidos espionava a presidenta do Brasil. Não um ministério, não um general: a própria presidenta, os telefonemas, os e-mails.
-     토마스: 미국 전직 분석가가 미국 국가안보국이 브라질 대통령을 감청했다고 폭로했어요. 부처도 아니고 장군도 아니고, 대통령 본인을요. 전화도, 이메일도.
+     토마스: 전직 미국 정보 분석가가, 미 국가안보국이 브라질 대통령을 감청했다고 폭로했어요. 부처도 아니고 장군도 아니고, 대통령 본인을요. 전화도, 이메일도.
 
 077. LUÍZA: E a Petrobras, que é o que mais incomodou os técnicos. E o Ministério de Minas e Energia, com as informações do pré-sal.
      루이자: 그리고 페트로브라스요. 기술자들이 제일 불쾌해한 게 그거였죠. 그리고 프레살 정보를 가진 광물에너지부도요.
 
 078. TOMÁS: A presidenta cancelou uma visita de Estado a Washington. A primeira em quase vinte anos. Foi um gesto raro, porque ninguém cancela convite da Casa Branca sem pagar um preço.
-     토마스: 대통령은 워싱턴 국빈방문을 취소했죠. 거의 20년 만의 첫 국빈방문이었는데. 드문 몸짓이었어요. 백악관 초청을 취소하면서 대가를 안 치르는 사람은 없으니까요.
+     토마스: 대통령은 워싱턴 국빈방문을 취소했죠. 거의 20년 만의 첫 국빈방문이었는데. 드문 제스처였어요. 백악관 초청을 취소하면서 대가를 안 치르는 사람은 없으니까요.
 
 079. KIALA: E o Brasil fez o quê, além de cancelar?
      키알라: 취소 말고 브라질은 뭘 했어요?
@@ -271,7 +271,7 @@
      키알라: 결의안이라. 멋지네요. 뭐가 달라졌어요, 아니면 다른 것들처럼 서랍에 처박혔어요?
 
 083. TOMÁS: Mudou a conversa, vice-ministro. Antes, espionar cabo era rotina, coisa que todo mundo fazia e ninguém comentava. Depois, virou escândalo. E quando uma coisa vira escândalo, ela fica mais cara.
-     토마스: 대화가 달라졌죠, 차관님. 전엔 케이블 감청이 다들 하면서도 아무도 입에 안 올리는 일상이었어요. 그 뒤론 스캔들이 됐고요. 그리고 뭔가가 스캔들이 되면 비용이 비싸지죠.
+     토마스: 대화가 달라졌죠, 차관님. 전엔 케이블 감청이 다들 하면서도 아무도 입에 안 올리는 일상이었어요. 그 뒤론 스캔들이 됐고요. 그리고 뭔가가 스캔들이 되면 치러야 할 대가가 커지죠.
 
 084. OKAFOR: E agora quem espiona não é um governo. É uma empresa. Ninguém fez resolução pra isso, porque ninguém imaginou que uma consultoria teria a ousadia de um Estado.
      오카포르: 그리고 지금 감청하는 건 정부가 아니라 회사예요. 그걸 다룬 결의안은 아무도 안 만들었죠. 컨설팅사가 국가만큼 대담할 거라곤 아무도 상상 못 했으니까요.
@@ -310,7 +310,7 @@
      토마스: 24개국이요. 바다 양쪽에서. 그리고 아무도 케이블은 생각 안 했죠. 이해는 돼요. 86년엔 온 세상이 바다 밑 선으로 대화하게 될 줄 아무도 몰랐으니까.
 
 096. LUÍZA: Você quer ressuscitar uma resolução de oitenta e seis pra proteger fibra óptica. Isso é tão você que eu nem fico surpresa.
-     루이자: 86년 결의를 되살려서 광섬유를 지키겠다는 거군요. 너무 당신다워서 놀랍지도 않네요.
+     루이자: 86년 결의를 되살려서 광섬유를 지키겠다는 거군요. 너무 토마스다워서 놀랍지도 않네요.
 
 097. TOMÁS: Primeiro eu quero saber quem instalou esse armário.
      토마스: 우선 이 함을 누가 설치했는지 알고 싶어요.
@@ -377,7 +377,7 @@
 117. DITO: Eu vou com ele até o carro, doutor. Não que ele vá fugir, mas é melhor ter companhia. Igual no tempo do meu pai, que nunca deixava ninguém andar sozinho no estacionamento.
      디투: 제가 차까지 같이 갈게요, 박사님. 도망칠 것 같아서가 아니라, 동행이 있는 게 나으니까요. 우리 아버지 시절처럼요. 아버지는 누구도 주차장에서 혼자 걷게 두지 않으셨거든요.
 
-118. KIALA: Tomás. Enquanto ele busca. Angola quer dizer uma coisa, e eu prefiro dizer agora, aqui, longe dos microfones.
+118. KIALA: Tomás. Enquanto ele vai buscar. Angola quer dizer uma coisa, e eu prefiro dizer agora, aqui, longe dos microfones.
      키알라: 토마스. 그 사람이 가지러 간 동안. 앙골라가 하고 싶은 말이 있어요. 지금 여기서, 마이크 없는 데서 말하고 싶네요.
 
 119. TOMÁS: Pode dizer.

@@ -20,7 +20,7 @@
 
 ### 도입 (001~020) — 대통령의 질문
 
-001. CAMPOS: Rangel. Senta, senta, fica à vontade. Eu queria agradecer pessoalmente, olhando no olho, porque ontem foi um dia que podia muito bem ter acabado em guerra.
+001. CAMPOS: Rangel. Sente, sente, fique à vontade. Eu queria agradecer pessoalmente, olhando no olho, porque ontem foi um dia que podia muito bem ter acabado em guerra.
      캄푸스: 랑제우. 앉아요, 앉아요, 편하게. 직접 눈을 보고 고맙다고 하고 싶었어요. 어제는 충분히 전쟁으로 끝날 수도 있었던 날이었으니까.
 
 002. TOMÁS: Obrigado, presidente. Mas quem cumpriu a palavra, diante do país dela, foi a presidenta interina. O mérito é dela.
@@ -33,7 +33,7 @@
      토마스: 그 문서는 그쪽 정부 거였습니다, 대통령님. 전 그게 밤 8시 전에 제자리로 돌아가게 했을 뿐이에요.
 
 005. CAMPOS: A chanceler me avisou que você ia responder exatamente assim, palavra por palavra. Tudo bem, não vou insistir.
-     캄푸스: 장관이 당신이 정확히 그렇게, 토씨 하나 안 틀리고 대답할 거라고 미리 말해 주더군요. 좋아요, 더 묻지 않을게요.
+     캄푸스: 장관이 미리 말해 주더군요. 딱 그렇게, 토씨 하나 안 틀리고 대답할 거라고. 좋아요, 더 묻지 않을게요.
 
 006. CAMPOS: Mas eu tenho uma pergunta de presidente, e essa você vai ter que responder. E agora? A sentença saiu, a crise passou. O que acontece na fronteira daqui pra frente?
      캄푸스: 대신 대통령으로서 질문이 하나 있어요. 이건 대답해야 해요. 이제 어쩌죠? 판결은 났고 위기는 지나갔어요. 앞으로 국경에선 무슨 일이 생기죠?
@@ -41,7 +41,7 @@
 007. TOMÁS: Agora, presidente, a fronteira continua igual. As pessoas que vivem nela, não.
      토마스: 이제 국경은 그대로입니다, 대통령님. 그 위에 사는 사람들은 아니고요.
 
-008. CAMPOS: Explica.
+008. CAMPOS: Explique.
      캄푸스: 설명해 봐요.
 
 009. TOMÁS: Macuxi, Wapixana, Patamona. São povos que vivem nos três países ao mesmo tempo, presidente. Caçam num, plantam noutro, enterram os mortos no terceiro, e nunca pediram passaporte pra isso.
@@ -62,11 +62,11 @@
 014. TOMÁS: Trilhas, aldeias, postos de saúde, rios envenenados por garimpo. Onde as pessoas atravessam, quando atravessam e, o mais importante, por quê. Uma criança doente, uma festa, um enterro.
      토마스: 오솔길, 마을, 보건소, 채굴로 오염된 강. 사람들이 어디로, 언제 건너는지, 그리고 제일 중요한 건 왜 건너는지요. 아픈 아이 때문인지, 잔치 때문인지, 장례 때문인지.
 
-015. CAMPOS: Bonito no papel, Rangel. Mas e isso resolve o quê, na prática, pra um governo que tem eleição no ano que vem?
+015. CAMPOS: Bonito no papel, Rangel. Mas isso aí resolve o quê, na prática, pra um governo que tem eleição no ano que vem?
      캄푸스: 종이 위에선 근사하네요, 랑제우. 그런데 내년에 선거가 있는 정부한테 그게 실제로 뭘 해결해 주죠?
 
 016. TOMÁS: Dá aos três países alguma coisa pra fazer juntos depois da sentença. Qualquer coisa, presidente, desde que não seja brigar pela linha.
-     토마스: 판결 다음 날 세 나라가 함께할 일을 주는 거예요. 뭐든지요, 대통령님. 선을 두고 싸우는 것만 아니라면.
+     토마스: 판결 이후에 세 나라가 함께할 일을 주는 거예요. 뭐든지요, 대통령님. 선을 두고 싸우는 것만 아니라면.
 
 017. CAMPOS: Mas a Venezuela não reconhece a sentença, ela mesma disse isso na TV. Vai participar de um mapa?
      캄푸스: 그런데 베네수엘라는 판결을 인정 안 하잖아요. 자기 입으로 TV에서 그랬고요. 지도 작업에 참여할까요?
@@ -115,8 +115,8 @@
 031. PRATES: Os celulares foram entregues pelo governo venezuelano junto com o preso, doutora, por cooperação jurídica formal. Está tudo documentado.
      프라치스: 휴대폰은 베네수엘라 정부가 피의자와 함께 넘겨준 거예요, 변호사님. 공식 사법 공조로요. 전부 문서로 남아 있어요.
 
-032. LEME: Cooperação com um governo interino que o próprio Brasil nem sabe direito se é legítimo. Boa sorte explicando isso no tribunal, delegada.
-     레미: 브라질 스스로도 정통성을 제대로 확신 못 하는 임시정부와의 공조라. 법정에서 그걸 설명하는 데 행운을 빌어요, 경정님.
+032. LEME: Cooperação com um governo interino que o próprio Brasil nem sabe direito se é legítimo. Boa sorte pra explicar isso no tribunal, delegada.
+     레미: 브라질 스스로도 정통성을 제대로 확신 못 하는 임시정부와의 공조라. 법정에서 그거 설명하시느라 고생 좀 하시겠네요, 경정님.
 
 033. VALDEMAR: Doutora. Doutora, espera. A senhora falou com eles? Com o pessoal lá de cima? Eles sabem que eu não abri a boca?
      발데마르: 변호사님. 변호사님, 잠깐만요. 그쪽이랑 얘기했어요? 저 위 사람들이랑? 내가 입 안 열었다는 거 알아요?
@@ -128,13 +128,13 @@
      루이자: "저 위 사람들"이라. 흥미롭네요.
 
 036. LEME: E quem é a senhora?
-     레미: 당신은 누구죠?
+     레미: 그쪽은 누구시죠?
 
 037. LUÍZA: Analista. Da Abin. E a senhora é de qual escritório, doutora? Eu não peguei o nome.
      루이자: 분석관이요. ABIN 소속. 변호사님은 어느 로펌이세요? 이름을 못 들었네요.
 
 038. LEME: De um escritório que atende quem precisa, quando precisa. Boa tarde.
-     레미: 필요한 사람을, 필요할 때 돕는 로펌이죠. 좋은 오후 되세요.
+     레미: 필요한 사람을, 필요할 때 돕는 로펌이죠. 그럼 이만.
 
 039. PRATES: Reparou? Ela falou cinco minutos e não disse o nome do escritório em nenhum momento.
      프라치스: 봤어요? 5분을 떠들면서 로펌 이름은 한 번도 말 안 했네요.
@@ -170,7 +170,7 @@
      엘레나: 그럴 필요도 없었어요. 페르사우드 박사는 당신을 믿어서 받아들였고, 대령은 당신한테 빚져서 받아들였죠. 본인도 빚진 걸 알고요.
 
 050. TOMÁS: Confiança e dívida. Os dois melhores alicerces da diplomacia.
-     토마스: 신뢰와 빚. 외교의 두 가지 최고 기초네요.
+     토마스: 신뢰와 빚. 외교를 떠받치는 최고의 두 기둥이네요.
 
 051. HELENA: E os indígenas? Você perguntou a eles?
      엘레나: 원주민들은요? 그분들한테 물어봤어요?
@@ -194,7 +194,7 @@
      토마스: 잠깐만요, 디투. 내가 가기로 정하기도 전에 예약했어요? 난 방금, 10초 전에 정했는데요.
 
 058. DITO: Doutor, eu dirijo pra chanceleres há quase quarenta anos. Quase quarenta! Eu sei quando alguém vai viajar antes da própria pessoa saber. É o olhar, a pessoa começa a olhar pro mapa da parede.
-     디투: 박사님, 저 40년 가까이 장관들 운전해요. 40년이요! 본인보다 먼저 누가 출장 갈지 알죠. 눈빛이에요. 사람이 벽에 걸린 지도를 쳐다보기 시작하거든요.
+     디투: 박사님, 저 40년 가까이 장관님들 차를 몰았어요. 40년이요! 본인보다 먼저 누가 출장 갈지 알죠. 눈빛이에요. 사람이 벽에 걸린 지도를 쳐다보기 시작하거든요.
 
 059. LUÍZA: E o presidente? Você prometeu dormir uma noite inteira, e o voo sai às seis. A conta não fecha.
      루이자: 대통령은요? 하룻밤 푹 자겠다고 약속했는데 비행기는 6시에 떠요. 계산이 안 맞아요.
@@ -238,7 +238,7 @@
      아를린두: 뭘 물어보고 싶으신데요?
 
 072. TOMÁS: Por onde vocês passam. Onde ficam os parentes. Que rio o garimpo envenenou. Onde falta posto de saúde, e onde o posto existe mas nunca tem remédio.
-     토마스: 어디로 다니시는지. 친척들이 어디 사는지. 채굴이 어느 강을 오염시켰는지. 보건소가 어디 없는지, 그리고 보건소는 있는데 약이 늘 없는 곳은 어딘지.
+     토마스: 어디로 다니시는지. 친척들이 어디 사는지. 채굴이 어느 강을 오염시켰는지. 어디에 보건소가 없는지, 그리고 보건소는 있는데 약이 늘 없는 곳은 어딘지.
 
 073. ARLINDO: E pra que serve isso pro governo? Porque governo nenhum vem até aqui por bondade.
      아를린두: 그게 정부한테 무슨 쓸모가 있죠? 어느 정부도 선의로 여기까지 오진 않으니까요.
@@ -335,7 +335,7 @@
 103. RIVAS: E a Venezuela, hermano? Participar disso não é, no fundo, reconhecer a sentença?
      리바스: 베네수엘라는, 형제? 여기 참여하는 게 결국 판결을 인정하는 게 아니오?
 
-104. TOMÁS: É reconhecer que tem gente morando lá. Isso até o seu presidente antigo reconhecia, coronel, e olha que ele não reconhecia quase nada.
+104. TOMÁS: É reconhecer que tem gente morando lá. Isso até o seu antigo presidente reconhecia, coronel, e olha que ele não reconhecia quase nada.
      토마스: 거기 사람이 산다는 걸 인정하는 거죠. 그건 예전 대통령도 인정했잖아요, 대령님. 그 사람은 거의 아무것도 인정 안 했는데도요.
 
 105. RIVAS: Touché, hermano.
@@ -434,7 +434,7 @@
      토마스: 그래서요?
 
 136. LUÍZA: E nada vazou. Ainda. Eu monitorei tudo, os blogs, os grupos, as contas de sempre. É a primeira vez desde outubro que um segredo dura três dias.
-     루이자: 그리고 아무것도 안 샜어요. 아직은. 블로그, 단톡방, 늘 보던 계정들까지 다 감시했어요. 10월 이후 비밀이 사흘 간 건 처음이에요.
+     루이자: 그리고 아무것도 안 샜어요. 아직은. 블로그, 단톡방, 늘 보던 계정들까지 다 감시했어요. 10월 이후 비밀이 사흘을 버틴 건 처음이에요.
 
 137. TOMÁS: Não comemora.
      토마스: 축하하지 마요.

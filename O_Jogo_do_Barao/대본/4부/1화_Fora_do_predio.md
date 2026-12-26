@@ -110,7 +110,7 @@
      토마스: 그래서요?
 
 030. PRATES: E ela se recusa a responder qualquer pergunta. Disse uma frase só, uma única, e pediu que eu repetisse pra você palavra por palavra.
-     프라치스: 그리고 어떤 질문에도 답을 거부해요. 딱 한 마디만 했어요, 딱 하나. 그리고 그걸 당신한테 토씨 하나 안 틀리고 전해 달래요.
+     프라치스: 그리고 어떤 질문에도 답을 거부해요. 딱 한 마디만 했어요, 딱 하나. 그리고 그걸 랑제우 씨한테 토씨 하나 안 틀리고 전해 달래요.
 
 031. TOMÁS: Qual?
      토마스: 뭔데요?
@@ -220,13 +220,13 @@
      디투: 그리고 소우자 단타스 대사도 있었죠, 비시 프랑스에서. 그분은 리우의 명령을 어기고 비자를 수백 장 내줬어요. 숨기지도 않았어요, 자기 이름으로 서명했죠.
 
 066. LUÍZA: E foi punido por isso. Processo administrativo. E morreu esquecido em Paris, enquanto o Itamaraty fingia que ele nunca tinha existido.
-     루이자: 그리고 그 때문에 처벌받았죠. 징계 절차. 그리고 파리에서 잊힌 채 죽었어요. 이타마라치는 그런 사람이 없었던 척하는 동안.
+     루이자: 그리고 그 때문에 처벌받았죠. 징계 절차. 그리고 파리에서 잊힌 채 죽었어요. 이타마라치가 그런 사람은 있지도 않았던 척하는 사이에.
 
 067. TOMÁS: E o Saboia, em dois mil e treze, atravessando a fronteira com o senador boliviano no carro. Também sem autorização, também com a carreira posta em jogo.
      토마스: 그리고 2013년의 사보이아. 볼리비아 상원의원을 차에 태우고 국경을 넘었죠. 그것도 허가 없이, 그것도 경력을 걸고.
 
 068. MARINA: Que lista bonita, hein. Uma galeria inteira de gente punida por fazer o certo. Muito inspirador pra quem está afastado.
-     마리나: 명단 참 멋지네. 옳은 일을 하고 벌받은 사람들의 갤러리 하나가 통째로. 정지된 사람한텐 아주 감동적이겠어.
+     마리나: 명단 참 멋지네. 옳은 일 하다 벌받은 사람들로 꽉 찬 갤러리야. 정지된 사람한텐 아주 감동적이겠어.
 
 069. TOMÁS: Nenhum deles tinha autorização. Todos tinham razão.
      토마스: 아무도 허가가 없었어. 다들 옳았지.
@@ -253,7 +253,7 @@
      마리나: 그러니까 더더욱 내가 먼저 찾고 싶은 거야. 그 사람이 학교 앞에 나타날 마음을 먹기 전에.
 
 077. TOMÁS: Segunda: entender o que a Helena tem a ver com ele. Não em noventa, isso a caixa conta. Hoje.
-     토마스: 둘째, 엘레나가 그 사람과 무슨 관계인지 이해하는 거. 90년의 관계는 상자가 말해 줘요. 지금의 관계요.
+     토마스: 둘째, 엘레나가 그 사람과 무슨 관계인지 이해하는 거. 90년 말고요. 그건 상자가 말해 줄 테니까. 지금 관계요.
 
 078. LUÍZA: E a terceira?
      루이자: 셋째는요?
@@ -280,7 +280,7 @@
      토마스: 제 사무실엔 이제 철판 빵과 융드립 커피가 있습니다, 대사님. 앉으시죠. 의자는 딱딱해도 정직합니다.
 
 086. OKAFOR: Eu vim aqui, ministro, justamente porque o senhor não está mais no governo. Isso, para mim, é uma vantagem considerável, se me permite a franqueza.
-     오카포르: 외교관님, 바로 당신이 더 이상 정부에 없기 때문에 온 거예요. 솔직히 말씀드려도 된다면, 저한텐 그게 상당한 장점이거든요.
+     오카포르: 외교관님이 더 이상 정부에 계시지 않기 때문에, 바로 그래서 온 거예요. 솔직히 말씀드려도 된다면, 저한텐 그게 상당한 장점이거든요.
 
 087. TOMÁS: Pra mim também, às vezes.
      토마스: 저한테도 가끔은요.
@@ -297,8 +297,8 @@
 091. TOMÁS: Vazamento interno?
      토마스: 내부 유출인가요?
 
-092. OKAFOR: Nós achamos que não. Trocamos a delegação inteira, do chefe ao estagiário, e o vazamento continuou exatamente igual. Os técnicos acham que o problema está no cabo.
-     오카포르: 아니라고 봐요. 대표단을 단장부터 인턴까지 통째로 바꿨는데도 유출은 똑같이 계속됐어요. 기술진은 문제가 케이블에 있다고 봐요.
+092. OKAFOR: Nós acreditamos que não. Trocamos a delegação inteira, do chefe ao estagiário, e o vazamento continuou exatamente igual. Os técnicos acham que o problema está no cabo.
+     오카포르: 아니라고 생각해요. 대표단을 단장부터 인턴까지 통째로 바꿨는데도 유출은 똑같이 계속됐어요. 기술진은 문제가 케이블에 있다고 봐요.
 
 093. TOMÁS: No cabo submarino.
      토마스: 해저 케이블이요.
@@ -330,7 +330,7 @@
      토마스: 뒤프렌이군요.
 
 102. OKAFOR: Ela não disse o nome. Mas falou do senhor com... como se diz em português? Um respeito irritado. Como quem elogia um adversário que a fez perder uma partida.
-     오카포르: 이름은 안 밝혔어요. 하지만 당신 얘기를... 포르투갈어로 뭐라고 하죠? 짜증 섞인 존경으로 했어요. 자기한테 한 판 이긴 상대를 칭찬하는 사람처럼.
+     오카포르: 이름은 안 밝혔어요. 하지만 외교관님 얘기를... 포르투갈어로 뭐라고 하죠? 짜증 섞인 존경으로 했어요. 자기한테 한 판 이긴 상대를 칭찬하는 사람처럼.
 
 103. LUÍZA: É assim que todo mundo fala dele.
      루이자: 다들 그렇게 얘기하죠.
@@ -402,13 +402,13 @@
      루이자: 뉴델리에서 남아공 사람도 거의 같은 말을 했어요. 말은 달랐지만 어조는 똑같았어요.
 
 126. OKAFOR: A Thandiwe. Ela também jantou com a francesa, e falou do senhor do mesmo jeito, pelo que me contaram.
-     오카포르: 탄디웨죠. 그 사람도 그 프랑스 여자랑 저녁 먹었어요. 듣기로는 당신 얘기도 똑같이 했대요.
+     오카포르: 탄디웨죠. 그 사람도 그 프랑스 여자랑 저녁 먹었어요. 듣기로는 외교관님 얘기도 똑같이 했대요.
 
 127. TOMÁS: Quer dizer que a Dufresne está montando uma rede pra mim. Sem me avisar, sem me pedir licença, como quem arruma a casa de um amigo que viajou.
-     토마스: 그러니까 뒤프렌이 나 몰래 날 위한 네트워크를 짜고 있다는 거네요. 알리지도, 허락을 구하지도 않고. 여행 간 친구 집을 정리해 주는 사람처럼.
+     토마스: 그러니까 뒤프렌이 날 위한 네트워크를 짜고 있다는 거네요. 나한테 알리지도, 허락을 구하지도 않고. 여행 간 친구 집을 정리해 주는 사람처럼.
 
 128. OKAFOR: Ela disse que alguém ia cobrar uma conta do senhor, cedo ou tarde. E que, quando isso acontecesse, o senhor precisaria de amigos fora do prédio.
-     오카포르: 조만간 누군가 당신한테 청구서를 내밀 거라고 했어요. 그리고 그때가 되면 당신은 건물 밖에 친구가 필요할 거라고.
+     오카포르: 조만간 누군가 외교관님한테 청구서를 내밀 거라고 했어요. 그리고 그때가 되면 건물 밖에 친구가 필요하실 거라고.
 
 129. DITO: Fora do prédio. Igualzinho o doutor disse hoje de manhã, com o pão na mão.
      디투: 건물 밖이라. 박사님이 오늘 아침에 빵 들고 하신 말이랑 똑같네요.
