@@ -161,7 +161,7 @@
      리우: 배에 관한 관찰이죠.
 
 047. MORI: Senhor Rangel. É uma honra. Mori Kenji. Peço desculpas por ser o último. Peço desculpas também pelo horário.
-     모리: 랑제우 씨. 영광입니다. 모리 겐지입니다. 마지막 순서라 송구합니다. 시간도 송구합니다.
+     모리: 랑제우 씨. 영광입니다. 모리 겐지입니다. 마지막 순서라 송구합니다. 점심시간이라 그것도 송구합니다.
 
 048. TOMÁS: O último a falar costuma ser o que mais ouviu, senhor Mori. E, às vezes, o que mais entendeu.
      토마스: 마지막에 말하는 사람이 대개 제일 많이 들은 사람이죠, 모리 씨. 그리고 가끔은 제일 많이 이해한 사람이고요.
@@ -205,13 +205,13 @@
 ### 장면2 (061~100) — 세하두의 기억
 
 061. MORI: Acho que o Brasil já foi parceiro do Japão uma vez. Num campo muito diferente. Quando o senhor era criança, talvez.
-     모리: 브라질은 이미 한 번 일본의 동반자였다고 생각합니다. 아주 다른 분야에서. 아마 당신이 어렸을 때쯤.
+     모리: 브라질은 이미 한 번 일본의 동반자였다고 생각합니다. 아주 다른 분야에서. 아마 랑제우 씨가 어렸을 때쯤.
 
 062. TOMÁS: O Cerrado.
      토마스: 세하두군요.
 
 063. MORI: O PRODECER. Mil novecentos e setenta e nove. Meu pai trabalhou nele. Pela agência de cooperação japonesa. Ele falava do Cerrado no jantar. Todas as noites.
-     모리: PRODECER. 1979년. 우리 아버지가 거기서 일하셨습니다. 일본 국제협력기구 소속으로. 저녁마다 식탁에서 세하두 얘기를 하셨죠. 매일 밤.
+     모리: PRODECER. 1979년. 제 아버지가 거기서 일하셨습니다. 일본 국제협력기구 소속으로. 저녁마다 식탁에서 세하두 얘기를 하셨죠. 매일 밤.
 
 064. DITO: O Cerrado, doutor, era mato baixo e terra ácida. Ninguém plantava nada. Meu tio, que era de Goiás, dizia que lá nem capim crescia direito, que até a vaca passava reto.
      디투: 세하두는요, 박사님, 키 작은 덤불에 산성 땅이었어요. 아무도 뭘 안 심었죠. 고이아스 출신 우리 삼촌 말로는 거긴 풀도 제대로 안 자라서 소도 그냥 지나쳤대요.
@@ -234,7 +234,7 @@
 070. TOMÁS: E agora o Japão quer plantar de novo. Dessa vez, terra rara. Uma semente que leva dez anos pra dar fruto.
      토마스: 그리고 이제 일본은 다시 심고 싶은 거군요. 이번엔 희토류를. 열매 맺는 데 10년 걸리는 씨앗을요.
 
-071. MORI: Com uma diferença. Dessa vez, o óxido fica com quem ensinou também. Uma parte, pelo menos. Aprendemos com a soja.
+071. MORI: Com uma diferença. Desta vez, o óxido fica com quem ensinou também. Uma parte, pelo menos. Aprendemos com a soja.
      모리: 하나 다른 점이 있습니다. 이번엔 가르친 쪽도 산화물을 갖는 겁니다. 적어도 일부는. 대두에서 배웠습니다.
 
 072. TOMÁS: Então temos três peças, Teles. O americano tem dinheiro. O japonês tem tecnologia. O chinês tem o mercado. Nenhum deles tem tudo, e é exatamente isso que nos salva.
@@ -247,7 +247,7 @@
      토마스: 더 좋죠. 같은 조각을 두고 싸울 사람이 없으니까.
 
 075. ANA: Desculpem o atraso, a estrada estava um horror. Ana Furtado, diretora técnica de Serra Azul. Vim direto de Minaçu, ainda com a poeira da mina na bota.
-     아나: 늦어서 죄송해요, 길이 엉망이었어요. 세하 아주우 기술이사 아나 푸르타두예요. 미나수에서 바로 왔어요. 장화에 광산 먼지도 아직 그대로고요.
+     아나: 늦어서 죄송해요, 길이 엉망이었어요. 세하 아주우 기술이사 아나 푸르타두예요. 미나수에서 바로 왔어요. 작업화에 광산 먼지도 아직 그대로고요.
 
 076. TOMÁS: Engenheira. A senhora pode me explicar o que sai da mina? Como se eu não soubesse nada, porque eu não sei.
      토마스: 엔지니어님. 광산에서 뭐가 나오는지 설명해 주시겠어요? 제가 아무것도 모르는 것처럼요. 실제로 모르니까요.
@@ -418,7 +418,7 @@
 
 ### 마무리 (131~150) — 희생된 졸
 
-131. PRATES: Rangel. Pedi os dados da Aurum Minerals, como você pediu. E tem uma coisa estranha, bem estranha.
+131. PRATES: Rangel. Levantei os dados da Aurum Minerals, como você pediu. E tem uma coisa estranha, bem estranha.
      프라치스: 랑제우. 부탁한 대로 아우룸 미네랄스 자료를 뽑았어요. 그런데 이상한 게 있어요, 아주 이상한 게.
 
 132. TOMÁS: Fala.

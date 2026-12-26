@@ -33,7 +33,7 @@
      텔리스: 대두요? 대두는 의제에도 없는데요, 대사님. 문서 어느 판에도, 우리가 버린 초안에도 들어간 적이 없어요.
 
 005. EMBAIXADOR: Agora está. Pelo menos na cabeça dos produtores brasileiros, que é onde mais importa pra quem vota.
-     대사: 이제 있죠. 적어도 브라질 생산자들 머릿속엔요. 표를 셈하는 사람한텐 거기가 제일 중요하고요.
+     대사: 이제 있죠. 적어도 브라질 생산자들 머릿속엔요. 표를 던지는 사람들한텐 거기가 제일 중요하고요.
 
 006. LUÍZA: Tomás. O senador Lacerda deu entrevista numa rádio do Mato Grosso agora há pouco. Eu gravei. Vocês precisam ouvir isso.
      루이자: 토마스. 라세르다 의원이 방금 마투그로수 라디오에서 인터뷰를 했어요. 녹음해 뒀어요. 이건 들어 보셔야 해요.
@@ -190,7 +190,7 @@
 056. TOMÁS: É a única que importa.
      토마스: 그게 유일하게 중요한 질문이죠.
 
-057. HOLLIS: Eu respondo amanhã. Se o senhor responder uma minha.
+057. HOLLIS: Eu respondo amanhã. Se o senhor responder uma das minhas.
      홀리스: 내일 답할게요. 당신이 내 질문 하나에 답한다면.
 
 058. TOMÁS: Qual?
@@ -467,7 +467,7 @@
      토마스: 뭐라고?
 
 147. CAIO: "Mande lembranças ao Rangel. Diga que o xadrez dele é bom. Mas que eu jogo há mais tempo."
-     카이우: "랑제우한테 안부 전해. 그 사람 체스 실력이 좋다고. 하지만 난 그보다 오래 뒀다고."
+     카이우: "랑제우한테 안부 전하게. 그 사람 체스 실력이 좋다고. 하지만 난 그보다 오래 뒀다고."
 
 148. LUÍZA: Ele sabe.
      루이자: 알고 있어요.

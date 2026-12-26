@@ -61,7 +61,7 @@
 013. LUÍZA: As duas coisas juntas são raras. E perigosas, porque uma pessoa honesta não blefa, e aí fica muito mais difícil saber onde está o limite dela.
      루이자: 그 둘이 같이 있는 건 드물죠. 위험하기도 하고요. 정직한 사람은 블러핑을 안 하니까, 그 사람 한계선이 어딘지 알아내기가 훨씬 어려워져요.
 
-014. VERA: Rangel, você vai sentar na mesa amanhã. Ao lado do Teles.
+014. VERA: Rangel, você vai sentar à mesa amanhã. Ao lado do Teles.
      베라: 랑제우, 내일 당신도 테이블에 앉아요. 텔리스 옆에.
 
 015. TOMÁS: Como o quê, chanceler?
@@ -118,7 +118,7 @@
      토마스: 랑제우입니다. 토마스 랑제우. 차이는, Pix 주변의 것에 대해선 전부 얘기할 수 있다는 거죠. 그리고 믿으셔도 돼요, 주변엔 꽤 많은 게 있습니다.
 
 032. HOLLIS: O homem do xadrez. Eu li sobre o senhor no avião. Muito bem. Ponto dois.
-     홀리스: 체스 두는 사람이군요. 비행기에서 당신 기사를 읽었어요. 좋습니다. 둘째 사항.
+     홀리스: 체스 두는 사람이군요. 비행기에서 당신에 관한 기사를 읽었어요. 좋습니다. 둘째 사항.
 
 033. HOLLIS: As decisões dos tribunais brasileiros sobre plataformas digitais americanas. Em especial, a responsabilidade das plataformas pelo conteúdo que os usuários publicam.
      홀리스: 미국 디지털 플랫폼에 관한 브라질 법원 판결들. 특히 이용자가 올린 콘텐츠에 대한 플랫폼 책임 문제요.
@@ -264,7 +264,7 @@
      토마스: "브라질, Pix를 그대로 지키다." 둘 다 사실이에요, 장관님. 누구도 누구한테 거짓말할 필요가 없어요.
 
 080. VERA: Você não para de fazer isso, Rangel. Duas manchetes verdadeiras pro mesmo fato. Eu não sei se admiro ou se fico com medo.
-     베라: 당신은 매번 이런 식이네요, 랑제우. 같은 사실에 진짜 헤드라인 두 개. 감탄해야 할지 무서워해야 할지 모르겠어요.
+     베라: 매번 이런 식이네요, 랑제우. 같은 사실에 진짜 헤드라인 두 개. 감탄해야 할지 무서워해야 할지 모르겠어요.
 
 081. DITO: Doutor, o seu amigo do Planalto tá lá na portaria. Com crachá de visitante, de novo. O porteiro já até conhece ele, perguntou se era parente do senhor.
      디투: 박사님, 대통령실 친구분이 경비실에 왔어요. 방문자 출입증 달고요, 또. 경비가 이젠 얼굴을 알아서, 박사님 친척이냐고 묻더라고요.
@@ -302,7 +302,7 @@
 092. TOMÁS: E o que a Kestrel faz com as posições?
      토마스: 케스트럴은 그 입장을 갖고 뭘 하는데?
 
-093. CAIO: Entrega pros negociadores americanos, embrulhado como "inteligência de mercado". Por isso eles sempre sabem o nosso limite antes da gente abrir a boca. Sempre.
+093. CAIO: Entrega pros negociadores americanos, embrulhadas como "inteligência de mercado". Por isso eles sempre sabem o nosso limite antes da gente abrir a boca. Sempre.
      카이우: 미국 협상관들한테 넘기지. "시장 정보"로 포장해서. 그래서 그쪽은 늘 우리가 입을 열기도 전에 우리 한계선을 알아. 늘.
 
 094. TOMÁS: Como em Genebra.
@@ -407,7 +407,7 @@
      홀리스: 내가 끊기 전에 말해 버렸어요. 그건 내 잘못이 아니고, 내가 내린 결정도 바꾸지 않아요.
 
 127. HOLLIS: Eu levo o grupo de trabalho a Washington. Não é uma vitória, e eu não vou vender como vitória. Mas é um começo, e um começo é mais do que eu esperava levar.
-     홀리스: 실무그룹 안은 워싱턴에 가져가겠어요. 승리는 아니고, 승리라고 포장하지도 않을 거예요. 하지만 시작은 되죠. 그리고 시작이라도, 내가 가져갈 거라 예상했던 것보다는 많아요.
+     홀리스: 실무그룹 안은 워싱턴에 가져가겠어요. 승리는 아니고, 승리라고 포장하지도 않을 거예요. 하지만 시작은 되죠. 그리고 시작만 해도 내가 가져가리라 예상했던 것보다는 많아요.
 
 128. VERA: E a tarifa?
      베라: 관세는요?
@@ -471,7 +471,7 @@
 147. TOMÁS: E?
      토마스: 그래서요?
 
-148. PRATES: Conversas sobre frete e garimpo, a maior parte. Nada demais, nada que a gente já não soubesse. Mas tem um contato que aparece toda semana, sem falta. Salvo como "Senador".
+148. PRATES: Conversas sobre frete e garimpo, a maior parte. Nada de mais, nada que a gente já não soubesse. Mas tem um contato que aparece toda semana, sem falta. Salvo como "Senador".
      프라치스: 대부분 화물이랑 금광 얘기예요. 별거 없어요, 우리가 모르던 건 없고요. 그런데 매주 빠짐없이 나오는 연락처가 하나 있어요. "상원의원"으로 저장된.
 
 149. LUÍZA: Senador.

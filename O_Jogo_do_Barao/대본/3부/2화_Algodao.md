@@ -267,7 +267,7 @@
      토마스: 그걸 어떻게 알아요?
 
 082. DITO: Ué, eu levava a Bia na escola quando o senhor estava em Genebra. E depois a gente passava na padaria, e a dona Marina me pagava um pingado. Toda vez. Era a mesma mesa.
-     디투: 아이고, 박사님 제네바 계실 때 제가 비아를 학교에 데려다줬잖아요. 그다음엔 빵집에 들렀고, 마리나 씨가 우유 커피를 사 주셨죠. 매번요. 그때도 같은 테이블이었어요.
+     디투: 아니, 박사님 제네바 계실 때 제가 비아를 학교에 데려다줬잖아요. 그다음엔 빵집에 들렀고, 마리나 씨가 우유 커피를 사 주셨죠. 매번요. 그때도 같은 테이블이었어요.
 
 083. LUÍZA: E o envelope vai aparecer na mesa dela?
      루이자: 그럼 봉투가 그 사람 테이블에 나타나는 거예요?
@@ -276,7 +276,7 @@
      디투: 두고 간 거죠, 루이자 씨. 그 사람보다 먼저 그 테이블에서 커피 마시고 뒤도 안 돌아보고 나간 정신없는 아저씨가.
 
 085. TOMÁS: Você?
-     토마스: 당신이요?
+     토마스: 직접요?
 
 086. DITO: Eu, não, doutor. Meu cunhado. Ninguém conhece meu cunhado.
      디투: 저 말고요, 박사님. 우리 매형이요. 아무도 우리 매형을 몰라요.
@@ -329,7 +329,7 @@
      루이자: 났어요, 여러분. 「조르나우 두 플라나우투」 1면 톱이에요, 사진까지 실렸어요. 「정부, 미국 특허 정지 준비」.
 
 102. DITO: E a assinatura da matéria?
-     디투: 기사 서명은요?
+     디투: 기사는 누구 이름으로 나갔어요?
 
 103. LUÍZA: Marina Rangel. Com três fontes ouvidas. Ela não ficou só no envelope: checou com o Ministério da Saúde e com a Receita antes de escrever uma linha.
      루이자: 마리나 랑제우. 취재원 세 명 확인. 봉투만 믿고 쓴 게 아니에요. 한 줄 쓰기 전에 보건부랑 국세청까지 확인했어요.
@@ -447,7 +447,7 @@
 140. MARINA: Você não me deu uma notícia. Você me deu uma missão. Sem me perguntar.
      마리나: 넌 나한테 뉴스를 준 게 아니야. 임무를 줬지. 묻지도 않고.
 
-141. TOMÁS: Se eu perguntasse, você teria recusado.
+141. TOMÁS: Se eu tivesse perguntado, você teria recusado.
      토마스: 물어봤으면 넌 거절했을 거잖아.
 
 142. MARINA: Exatamente. Por isso você tinha que perguntar.
