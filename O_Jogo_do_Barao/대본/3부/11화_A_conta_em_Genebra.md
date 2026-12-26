@@ -106,14 +106,14 @@
 028. TOMÁS: A senhora vai estar lá, chanceler?
      토마스: 장관님도 오세요?
 
-029. VERA: Eu não posso, e você sabe por quê. Se o governo aparecer sentado ao seu lado, deixa de ser sobre você e vira uma briga entre Planalto e Senado, e essa briga o Planalto não quer agora.
-     베라: 못 가요. 이유는 당신도 알죠. 정부가 당신 옆에 앉으면 더 이상 당신 문제가 아니라 대통령실과 상원의 싸움이 돼요. 대통령실은 지금 그 싸움을 원하지 않고요.
+029. VERA: Eu não posso, e o senhor sabe por quê. Se o governo aparecer sentado ao seu lado, deixa de ser sobre o senhor e vira uma briga entre Planalto e Senado, e essa briga o Planalto não quer agora.
+     베라: 못 가요. 이유는 랑제우 씨도 알죠. 정부가 옆에 앉으면 더 이상 랑제우 씨 문제가 아니라 대통령실과 상원의 싸움이 돼요. 대통령실은 지금 그 싸움을 원하지 않고요.
 
 030. TOMÁS: E se o governo não aparecer, parece que me abandonou. E quem está assistindo vai tirar a conclusão mais simples.
      토마스: 정부가 안 나타나면 날 버린 것처럼 보이고요. 그리고 보는 사람들은 가장 단순한 결론을 내리겠죠.
 
 031. VERA: Eu avisei, Rangel, lá no começo, na primeira reunião. Se der certo, é nosso. Se der errado, é seu.
-     베라: 처음부터, 첫 회의 때 말했잖아요, 랑제우. 잘되면 우리 거, 잘못되면 당신 거라고.
+     베라: 처음부터, 첫 회의 때 말했잖아요, 랑제우. 잘되면 우리 거, 잘못되면 랑제우 씨 거라고.
 
 032. TOMÁS: A senhora avisou.
      토마스: 말씀하셨죠.

@@ -44,25 +44,25 @@
 008. DITO: Angola escolheu o doutor. Pelo nome, com sobrenome e tudo. Isso aí não é coisa que se vê todo dia, não, viu? Nem no tempo do Azeredo.
      디투: 앙골라가 박사님을 골랐네요. 성까지 다 넣어서 이름으로요. 이런 건 매일 보는 일이 아니에요, 정말. 아제레두 장관 시절에도 없던 일이에요.
 
-009. VERA: Rangel. Você sabia disso?
+009. VERA: Rangel. O senhor sabia disso?
      베라: 랑제우. 이거 알고 있었어요?
 
 010. TOMÁS: Eu sabia que Angola estava preocupada, chanceler, e que tinha motivos pra estar. O nome foi decisão deles; eu não pedi e, sinceramente, não esperava.
      토마스: 앙골라가 걱정하고 있고, 그럴 이유가 있다는 건 알았죠, 장관님. 이름은 그쪽 결정이에요. 제가 부탁한 것도 아니고, 솔직히 기대하지도 않았어요.
 
-011. VERA: Você está afastado, Rangel. E um governo estrangeiro te nomeia consultor numa investigação brasileira. Você entende a posição em que isso me coloca?
-     베라: 직무정지 상태예요, 랑제우. 그런데 외국 정부가 브라질 조사에 당신을 자문으로 지명하다니. 이게 날 어떤 처지에 놓는지 알아요?
+011. VERA: O senhor está afastado, Rangel. E um governo estrangeiro nomeia o senhor consultor numa investigação brasileira. O senhor entende a posição em que isso me coloca?
+     베라: 직무정지 상태예요, 랑제우. 그런데 외국 정부가 브라질 조사에 랑제우 씨를 자문으로 지명하다니. 이게 날 어떤 처지에 놓는지 알아요?
 
 012. TOMÁS: Investigação conjunta, chanceler. Metade angolana.
      토마스: 공동 조사입니다, 장관님. 절반은 앙골라 거죠.
 
-013. VERA: E eu não posso recusar Angola, e você sabe muito bem disso.
-     베라: 그리고 난 앙골라를 거절할 수 없고요. 당신도 그걸 잘 알고 있죠.
+013. VERA: E eu não posso recusar Angola, e o senhor sabe muito bem disso.
+     베라: 그리고 난 앙골라를 거절할 수 없고요. 랑제우 씨도 그걸 잘 알고 있죠.
 
 014. TOMÁS: Ninguém no Itamaraty recusa Angola, chanceler. Desde mil novecentos e setenta e cinco, é quase uma regra não escrita da Casa.
      토마스: 이타마라치에서 앙골라를 거절하는 사람은 없죠, 장관님. 1975년부터 그건 거의 이 부처의 불문율이에요.
 
-015. VERA: Você planejou isso.
+015. VERA: O senhor planejou isso.
      베라: 이걸 계획한 거군요.
 
 016. TOMÁS: Eu planejei pedir ajuda a quem se lembra do Brasil, só isso. O resto foi gratidão angolana, que, pelo visto, tem memória mais longa que a nossa.

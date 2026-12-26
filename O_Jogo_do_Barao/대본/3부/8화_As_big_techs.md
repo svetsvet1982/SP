@@ -20,7 +20,7 @@
 
 ### 도입 (001~020) — 통째로 실린 초안
 
-001. VERA: Rangel. Você leu? "Governo entrega a soberania digital às big techs americanas." E não é só a manchete, não. Publicaram o texto inteiro, do começo ao fim.
+001. VERA: Rangel. O senhor leu? "Governo entrega a soberania digital às big techs americanas." E não é só a manchete, não. Publicaram o texto inteiro, do começo ao fim.
      베라: 랑제우. 읽었어요? 「정부, 디지털 주권을 미국 빅테크에 넘기다」. 제목만이 아니에요. 전문을 처음부터 끝까지 실었어요.
 
 002. TOMÁS: Li, chanceler. As doze páginas.
@@ -145,7 +145,7 @@
 041. TELES: Ela pediu. Ontem, na sala dela, com a porta fechada. Foi a primeira vez em vinte anos que eu vi a Helena pedir desculpa a alguém.
      텔리스: 했어요. 어제, 자기 방에서 문 닫고요. 20년 만에 처음으로 엘레나가 누군가에게 사과하는 걸 봤어요.
 
-042. VERA: A minha cópia também está comigo, Rangel. Na bolsa, desde sexta. Eu durmo com essa bolsa do lado da cama, se você quer saber.
+042. VERA: A minha cópia também está comigo, Rangel. Na bolsa, desde sexta. Eu durmo com essa bolsa do lado da cama, se o senhor quer saber.
      베라: 내 사본도 나한테 있어요, 랑제우. 금요일부터 가방에요. 알고 싶다면 말하는데, 그 가방을 침대 옆에 두고 자요.
 
 043. TOMÁS: A senhora fotografou?
@@ -395,7 +395,7 @@
 123. TOMÁS: Isso. Esquerda e direita comentam à vontade, quanto quiserem. E o texto deixa de ser um segredo vazado. Vira uma proposta aberta, que qualquer um pode criticar e ninguém pode vender.
      토마스: 그거예요. 좌파든 우파든 원하는 만큼 마음껏 의견을 내라고 하고. 그러면 글은 유출된 비밀이 아니라 열린 제안이 되죠. 누구나 비판할 수 있고, 아무도 팔 수 없는.
 
-124. VERA: Igual em Nova Délhi. Você não cansa de repetir o truque.
+124. VERA: Igual em Nova Délhi. O senhor não cansa de repetir o truque.
      베라: 뉴델리 때처럼요. 그 수법을 질리지도 않고 반복하네요.
 
 125. TOMÁS: Igual. Se o Consultor vende segredo, a gente para de ter segredo. Ele pode ser esperto, mas não consegue vender o que está na vitrine de graça.

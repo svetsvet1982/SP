@@ -469,7 +469,7 @@
 147. TOMÁS: O celular normal está tocando. É de Brasília. Número do gabinete.
      토마스: 평소 휴대폰이 울려요. 브라질리아에서요. 장관실 번호예요.
 
-148. VERA: Rangel. É a chanceler. Me conta: como foi a reunião em Montevidéu? Correu tudo bem?
+148. VERA: Rangel. É a chanceler. Me conte: como foi a reunião em Montevidéu? Correu tudo bem?
      베라: 랑제우. 장관이에요. 말해 봐요. 몬테비데오 회의는 어땠어요? 다 잘됐어요?
 
 149. TOMÁS: Tudo como planejado, chanceler. Até o café.

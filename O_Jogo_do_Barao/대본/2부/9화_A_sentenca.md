@@ -193,8 +193,8 @@
 057. TOMÁS: Isso fica entre nós, chanceler.
      토마스: 그건 우리끼리만이에요, 장관님.
 
-058. VERA: Você e essa frase. Vai, vai logo.
-     베라: 당신이랑 그 대사. 가요, 얼른 가 봐요.
+058. VERA: O senhor e essa frase. Vá, vá logo.
+     베라: 또 그 대사네요. 가요, 얼른 가 봐요.
 
 059. LACERDA: Ministro Rangel. Um conselho de quem está há muito tempo nesta cidade: cuidado com documentos dos outros. Eles costumam ter dono.
      라세르다: 랑제우 외교관. 이 도시에 오래 있었던 사람의 충고 하나 하지. 남의 문서는 조심하게. 대개 주인이 있으니까.
@@ -398,14 +398,14 @@
 124. TOMÁS: Milícia sem patrão é só gente armada perdida no mato.
      토마스: 주인 없는 민병대는 그냥 숲에서 길 잃은 무장한 사람들이죠.
 
-125. VERA: Rangel. O presidente quer falar com você amanhã cedo. Pessoalmente, no gabinete dele, não por telefone.
-     베라: 랑제우. 대통령이 내일 아침 당신을 직접 보고 싶어 해요. 전화가 아니라 집무실에서요.
+125. VERA: Rangel. O presidente quer falar com o senhor amanhã cedo. Pessoalmente, no gabinete dele, não por telefone.
+     베라: 랑제우. 대통령이 내일 아침 직접 만나고 싶어 해요. 전화가 아니라 집무실에서요.
 
 126. TOMÁS: Pra quê?
      토마스: 무슨 일로요?
 
-127. VERA: Pra agradecer, eu acho. Ou pra perguntar que documento você devolveu, e pra quem. Aliás, eu também quero saber, e eu sou a sua chefe.
-     베라: 고맙다고 하려는 거겠죠. 아니면 무슨 문서를 누구한테 돌려줬는지 물으려고. 그런데 나도 알고 싶어요. 난 당신 상관이잖아요.
+127. VERA: Pra agradecer, eu acho. Ou pra perguntar que documento o senhor devolveu, e pra quem. Aliás, eu também quero saber, e eu sou a sua chefe.
+     베라: 고맙다고 하려는 거겠죠. 아니면 무슨 문서를 누구한테 돌려줬는지 물으려고. 그런데 나도 알고 싶어요. 난 랑제우 씨 상관이잖아요.
 
 128. TOMÁS: Um documento que nunca foi nosso, chanceler.
      토마스: 우리 것이었던 적이 없는 문서요, 장관님.

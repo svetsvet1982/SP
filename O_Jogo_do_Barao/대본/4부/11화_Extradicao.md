@@ -344,19 +344,19 @@
 106. HELENA: Tomás. Sobe. Sétimo andar. A chanceler quer falar com você, agora. Se te barrarem por falta de crachá, eu desço e te levo pela mão.
      엘레나: 토마스. 올라와요. 7층. 장관이 당신과 지금 얘기하고 싶대요. 출입증 없다고 막으면 내가 내려가서 손잡고 데려갈게요.
 
-107. VERA: Senta, Rangel. Café?
+107. VERA: Sente, Rangel. Café?
      베라: 앉아요, 랑제우. 커피?
 
 108. TOMÁS: Não, obrigado, chanceler. Eu já tomei um em Montevidéu, no Carrasco, e ainda está pesando no estômago.
      토마스: 아뇨, 괜찮습니다, 장관님. 몬테비데오 카라스코에서 한 잔 마셨는데 아직도 속에 얹혀 있어서요.
 
-109. VERA: Então foi você. O Carrasco.
-     베라: 그럼 당신이었군요. 카라스코.
+109. VERA: Então foi o senhor. O Carrasco.
+     베라: 그럼 랑제우 씨였군요. 카라스코.
 
 110. TOMÁS: Foi a senhora, chanceler. Eu só escolhi o salão.
      토마스: 장관님이셨죠. 전 연회장만 골랐을 뿐이에요.
 
-111. VERA: Você sabe por que eu fiz?
+111. VERA: O senhor sabe por que eu fiz?
      베라: 내가 왜 그랬는지 알아요?
 
 112. TOMÁS: Eu sei como. O porquê eu queria ouvir da senhora, com a sua voz, sem intermediário.
@@ -395,7 +395,7 @@
 123. TOMÁS: O Supremo mandou prender. E o Senado, que podia ter derrubado a prisão, votou. Cinquenta e nove a treze. Manteve a prisão de um dos seus.
      토마스: 대법원이 체포를 명령했어요. 그리고 체포를 뒤집을 수도 있었던 상원이 표결했죠. 59 대 13. 자기 식구의 체포를 유지했어요.
 
-124. VERA: Você está dizendo que o Lacerda vai ser o segundo.
+124. VERA: O senhor está dizendo que o Lacerda vai ser o segundo.
      베라: 라세르다가 두 번째가 될 거란 말이군요.
 
 125. TOMÁS: Estou dizendo que o Senado já mostrou uma vez que sabe votar contra um dos seus, quando a vergonha fica maior que o corporativismo.
@@ -421,8 +421,8 @@
 131. TOMÁS: Não, chanceler. Dessa vez, não fica.
      토마스: 아뇨, 장관님. 이번엔 안 됩니다.
 
-132. VERA: Você vai ter o cargo de volta, sabe disso. Já pensou no que vem depois? Vai subir, vai ganhar sala, vai ganhar segredo. Vai ser o próximo.
-     베라: 당신은 자리를 되찾겠죠. 알잖아요. 그다음에 뭐가 올지 생각해 봤어요? 승진하고, 방이 생기고, 비밀이 생기겠죠. 당신이 다음 차례예요.
+132. VERA: O senhor vai ter o cargo de volta, sabe disso. Já pensou no que vem depois? Vai subir, vai ganhar sala, vai ganhar segredo. Vai ser o próximo.
+     베라: 랑제우 씨는 자리를 되찾겠죠. 알잖아요. 그다음에 뭐가 올지 생각해 봤어요? 승진하고, 방이 생기고, 비밀이 생기겠죠. 랑제우 씨가 다음 차례예요.
 
 133. TOMÁS: O próximo o quê?
      토마스: 다음 뭐 말씀이세요?

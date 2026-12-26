@@ -20,8 +20,8 @@
 
 ### 도입 (001~020) — 장관의 고백
 
-001. VERA: Rangel. Fecha a porta, por favor. Eu preciso te dizer uma coisa antes que você descubra sozinho, porque eu sei que você ia descobrir. Você sempre descobre, mais cedo ou mais tarde.
-     베라: 랑제우. 문 좀 닫아 줘요. 당신이 혼자 알아내기 전에 말해 줄 게 있어요. 어차피 알아낼 테니까. 당신은 늘 알아내잖아요, 언젠가는.
+001. VERA: Rangel. Feche a porta, por favor. Eu preciso dizer ao senhor uma coisa antes que o senhor descubra sozinho, porque eu sei que o senhor ia descobrir. O senhor sempre descobre, mais cedo ou mais tarde.
+     베라: 랑제우. 문 좀 닫아 줘요. 혼자 알아내기 전에 말해 줄 게 있어요. 어차피 알아낼 테니까. 랑제우 씨는 늘 알아내잖아요, 언젠가는.
 
 002. TOMÁS: Sobre o texto que a rádio de Caracas leu?
      토마스: 카라카스 라디오가 읽은 그 글 얘기인가요?
@@ -50,8 +50,8 @@
 010. TOMÁS: Obrigado por me contar, chanceler. Não era obrigada a fazer isso. Foi corajoso da sua parte.
      토마스: 말씀해 주셔서 감사합니다, 장관님. 꼭 그러실 필요는 없었는데요. 용기 있으셨어요.
 
-011. VERA: Não foi coragem, Rangel. Foi medo de você descobrir sozinho e escrever tudo numa daquelas suas notas interpretativas, com nota de rodapé e tudo.
-     베라: 용기가 아니에요, 랑제우. 당신이 혼자 알아내서 그 해석 메모에, 각주까지 달아서 다 써 버릴까 봐 겁나서예요.
+011. VERA: Não foi coragem, Rangel. Foi medo de o senhor descobrir sozinho e escrever tudo numa daquelas suas notas interpretativas, com nota de rodapé e tudo.
+     베라: 용기가 아니에요, 랑제우. 혼자 알아내서 그 해석 메모에, 각주까지 달아서 다 써 버릴까 봐 겁나서예요.
 
 012. HELENA: E tem uma notícia boa no meio da ruim, pra variar. A presidenta interina da Venezuela foi à TV ontem à noite, em cadeia nacional.
      엘레나: 그리고 웬일로 나쁜 소식 사이에 좋은 소식도 있어요. 베네수엘라 임시 대통령이 어젯밤 TV에 나왔어요, 전국 동시 방송으로요.

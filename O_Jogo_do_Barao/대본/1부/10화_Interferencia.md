@@ -150,7 +150,7 @@
 043. TOMÁS: Não esqueci. Pode ser. Então vamos perguntar a eles.
      토마스: 안 잊었어. 그럴 수도 있지. 그럼 그쪽한테 물어보자.
 
-044. VERA: Perguntar à CIA se ela fez? Você é ingênuo, Rangel?
+044. VERA: Perguntar à CIA se ela fez? O senhor é ingênuo, Rangel?
      베라: CIA한테 했냐고 물어본다고요? 순진한 거예요, 랑제우?
 
 045. TOMÁS: Não à CIA, chanceler. Ao Tesouro americano. Eles podem ver quem é o dono real da conta de Miami, porque banco americano é obrigado a saber, pelo menos no papel.
@@ -195,8 +195,8 @@
 058. TOMÁS: Estrangeira, chanceler. Não americana. A palavra faz diferença, e daqui a um ano a senhora vai agradecer por ter escolhido essa.
      토마스: 외국 개입이죠, 장관님. 미국 개입이 아니라. 그 단어가 차이를 만들어요. 1년 뒤엔 그 단어를 고르신 걸 다행으로 여기실 거예요.
 
-059. VERA: Você e as suas palavras.
-     베라: 당신이랑 당신 단어들.
+059. VERA: O senhor e as suas palavras.
+     베라: 랑제우 씨는 또 그놈의 단어 타령이네요.
 
 060. HELENA: Liga pro seu enxadrista, Tomás.
      엘레나: 그 체스 친구한테 전화해요, 토마스.

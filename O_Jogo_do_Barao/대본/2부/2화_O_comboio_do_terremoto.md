@@ -159,7 +159,7 @@
 046. TOMÁS: Duas portas e as duas dão no mesmo lugar ruim. É o tipo de escolha que alguém montou pra gente, com cuidado.
      토마스: 문이 둘인데 둘 다 같은 나쁜 데로 통하네요. 누군가 공들여 우리 앞에 차려 놓은 선택이죠.
 
-047. VERA: Então qual é a terceira porta, Rangel? Você sempre tem uma, nem que seja uma janela no fundo da casa.
+047. VERA: Então qual é a terceira porta, Rangel? O senhor sempre tem uma, nem que seja uma janela no fundo da casa.
      베라: 그럼 세 번째 문은 뭐예요, 랑제우? 늘 하나쯤은 있잖아요. 집 뒤쪽 창문이라도요.
 
 048. TOMÁS: Ainda não sei, chanceler, e prefiro não inventar. Primeiro eu preciso ver se a delegada tem razão, porque sem isso qualquer porta é chute.

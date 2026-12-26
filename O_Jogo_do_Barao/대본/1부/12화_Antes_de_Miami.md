@@ -60,8 +60,8 @@
 013. TOMÁS: Cabe em cinco minutos, chanceler.
      토마스: 5분 안에 들어갑니다, 장관님.
 
-014. VERA: Os seus cinco minutos. Antes da minha reunião. Não me envergonhe, Rangel, porque se você errar lá dentro, quem paga a conta lá fora sou eu.
-     베라: 당신의 5분이죠. 내 회담 전의. 날 망신시키지 마요, 랑제우. 당신이 안에서 틀리면 밖에서 값을 치르는 건 나니까.
+014. VERA: Os seus cinco minutos. Antes da minha reunião. Não me envergonhe, Rangel, porque se o senhor errar lá dentro, quem paga a conta lá fora sou eu.
+     베라: 주어진 5분이에요. 내 회담 전에요. 날 망신시키지 마요, 랑제우. 안에서 틀리면 밖에서 값을 치르는 건 나니까.
 
 015. TOMÁS: Se eu envergonhar a senhora, é só dizer que nunca me conheceu.
      토마스: 망신시키면 저를 모른다고 하시면 됩니다.
@@ -327,7 +327,7 @@
 
 ### 절정·반전 (101~130) — 성명
 
-101. VERA: E então, Rangel? Ele te expulsou da sala, ou pelo menos te deixou terminar a primeira frase?
+101. VERA: E então, Rangel? Ele expulsou o senhor da sala, ou pelo menos deixou o senhor terminar a primeira frase?
      베라: 그래서요, 랑제우? 방에서 쫓겨났어요? 아니면 적어도 첫 문장은 끝내게 해 줬어요?
 
 102. TOMÁS: Não, chanceler. Ele leu a página quarenta e um.

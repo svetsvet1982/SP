@@ -112,13 +112,13 @@
 030. TOMÁS: E aí o deputado responde no dia seguinte, o Ferro tuíta, a gente responde de novo, e em uma semana ninguém lembra do urânio, só da briga. É exatamente o que eles querem, chanceler.
      토마스: 그럼 그 의원이 다음 날 반박하고, 페후가 트윗하고, 우린 또 반박하고, 일주일 뒤엔 아무도 우라늄은 기억 못 하고 싸움만 기억하죠. 그게 바로 저쪽이 원하는 거예요, 장관님.
 
-031. VERA: E o que você propõe, então?
+031. VERA: E o que o senhor propõe, então?
      베라: 그럼 뭘 제안하는데요?
 
 032. TOMÁS: Não pedir que acreditem. Mostrar.
      토마스: 믿어 달라고 하지 않는 거요. 보여 주는 거죠.
 
-033. VERA: Mostrar como? O programa da Marinha é sigiloso, e você sabe muito bem o quanto os almirantes defendem esse sigilo.
+033. VERA: Mostrar como? O programa da Marinha é sigiloso, e o senhor sabe muito bem o quanto os almirantes defendem esse sigilo.
      베라: 어떻게 보여 줘요? 해군 프로그램은 기밀이에요. 제독들이 그 기밀을 얼마나 지키려 드는지 잘 알잖아요.
 
 034. TOMÁS: O reator é sigiloso, chanceler. O urânio, não. São coisas diferentes, embora pareçam a mesma. E a ABACC já tem acesso ao material, então não estamos abrindo nada que já não esteja aberto.

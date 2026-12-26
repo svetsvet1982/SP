@@ -26,7 +26,7 @@
 002. TOMÁS: Em janeiro, Teles. A promessa era pra janeiro, e quem prometeu fomos nós. Já estamos em abril.
      토마스: 1월이었죠, 텔리스. 약속은 1월이었고, 약속한 건 우리였어요. 벌써 4월이에요.
 
-003. VERA: Janeiro em Brasília é abril em qualquer lugar do mundo, Rangel. Você já devia saber disso a essa altura.
+003. VERA: Janeiro em Brasília é abril em qualquer lugar do mundo, Rangel. O senhor já devia saber disso a essa altura.
      베라: 브라질리아의 1월은 세상 어디서든 4월이에요, 랑제우. 이쯤 되면 알 때도 됐잖아요.
 
 004. LUÍZA: E, enquanto isso, todo mundo resolveu querer a mesma mina. Americanos, chineses, japoneses. Três potências olhando pro mesmo buraco no chão de Goiás.
@@ -56,7 +56,7 @@
 012. TELES: Japão, um pouco. Estados Unidos, começando. Austrália, tentando.
      텔리스: 일본이 조금. 미국은 시작하는 중. 호주는 시도 중.
 
-013. VERA: E hoje você recebe os três, Rangel, um depois do outro. Americano às dez, chinês às onze, japonês ao meio-dia. Sem almoço, infelizmente.
+013. VERA: E hoje o senhor recebe os três, Rangel, um depois do outro. Americano às dez, chinês às onze, japonês ao meio-dia. Sem almoço, infelizmente.
      베라: 그리고 오늘 셋을 다 만나요, 랑제우. 차례로. 미국 10시, 중국 11시, 일본 정오. 안됐지만 점심은 없어요.
 
 014. TOMÁS: Em salas diferentes?

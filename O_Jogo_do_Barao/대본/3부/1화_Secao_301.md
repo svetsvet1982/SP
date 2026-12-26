@@ -61,8 +61,8 @@
 013. LUÍZA: As duas coisas juntas são raras. E perigosas, porque uma pessoa honesta não blefa, e aí fica muito mais difícil saber onde está o limite dela.
      루이자: 그 둘이 같이 있는 건 드물죠. 위험하기도 하고요. 정직한 사람은 블러핑을 안 하니까, 그 사람 한계선이 어딘지 알아내기가 훨씬 어려워져요.
 
-014. VERA: Rangel, você vai sentar à mesa amanhã. Ao lado do Teles.
-     베라: 랑제우, 내일 당신도 테이블에 앉아요. 텔리스 옆에.
+014. VERA: Rangel, o senhor vai sentar à mesa amanhã. Ao lado do Teles.
+     베라: 랑제우, 내일 협상 테이블에 같이 앉아요. 텔리스 옆에.
 
 015. TOMÁS: Como o quê, chanceler?
      토마스: 무슨 자격으로요, 장관님?
@@ -73,7 +73,7 @@
 017. TOMÁS: E o Pix?
      토마스: Pix는요?
 
-018. VERA: O Pix é inegociável, Rangel. Você não ouviu o que eu acabei de dizer?
+018. VERA: O Pix é inegociável, Rangel. O senhor não ouviu o que eu acabei de dizer?
      베라: Pix는 협상 대상이 아니라니까요, 랑제우. 내가 방금 한 말 못 들었어요?
 
 019. TOMÁS: Ouvi, ouvi muito bem. Por isso mesmo eu preciso pensar em como negociar sem negociar, quer dizer, como mexer em tudo em volta sem tocar na peça.
@@ -206,7 +206,7 @@
 
 ### 장면2 (061~100) — Pix는 이미 열려 있다
 
-061. VERA: Você disse que vai trazer o Pix? Na frente dela? Você enlouqueceu, Rangel? O Pix é inegociável! Eu passei a semana inteira repetindo isso na televisão!
+061. VERA: O senhor disse que vai trazer o Pix? Na frente dela? O senhor enlouqueceu, Rangel? O Pix é inegociável! Eu passei a semana inteira repetindo isso na televisão!
      베라: Pix를 가져온다고요? 그 사람 앞에서? 미쳤어요, 랑제우? Pix는 협상 대상이 아니라니까요! 내가 일주일 내내 TV에서 그 말만 했다고요!
 
 062. TOMÁS: Eu disse que vou trazer, chanceler. Não disse que vou entregar.
@@ -263,7 +263,7 @@
 079. TOMÁS: "Brasil mantém o Pix intacto." As duas são verdade, chanceler. Ninguém precisa mentir pra ninguém.
      토마스: "브라질, Pix를 그대로 지키다." 둘 다 사실이에요, 장관님. 누구도 누구한테 거짓말할 필요가 없어요.
 
-080. VERA: Você não para de fazer isso, Rangel. Duas manchetes verdadeiras pro mesmo fato. Eu não sei se admiro ou se fico com medo.
+080. VERA: O senhor não para de fazer isso, Rangel. Duas manchetes verdadeiras pro mesmo fato. Eu não sei se admiro ou se fico com medo.
      베라: 매번 이런 식이네요, 랑제우. 같은 사실에 진짜 헤드라인 두 개. 감탄해야 할지 무서워해야 할지 모르겠어요.
 
 081. DITO: Doutor, o seu amigo do Planalto tá lá na portaria. Com crachá de visitante, de novo. O porteiro já até conhece ele, perguntou se era parente do senhor.
@@ -426,14 +426,14 @@
 132. TOMÁS: Pois não, chanceler.
      토마스: 말씀하세요, 장관님.
 
-133. VERA: Hoje foi bom, foi muito bom. Mas eu preciso te dizer uma coisa que não é minha, Rangel. Eu só estou entregando o recado. É do Planalto.
+133. VERA: Hoje foi bom, foi muito bom. Mas eu preciso dizer ao senhor uma coisa que não é minha, Rangel. Eu só estou entregando o recado. É do Planalto.
      베라: 오늘은 잘됐어요, 아주 잘됐어요. 그런데 내 말이 아닌 걸 하나 전해야 해요, 랑제우. 난 전달만 하는 거예요. 대통령실 말이에요.
 
 134. TOMÁS: Diga.
      토마스: 말씀하세요.
 
 135. VERA: Em Boa Vista, eu disse em público que a ideia do mapa era sua. Achei que era justo, e era. Mas o Planalto não gostou nada.
-     베라: 보아비스타에서 지도 아이디어가 당신 거라고 공개적으로 말했죠. 그게 공정하다고 생각했고, 실제로 공정했어요. 그런데 대통령실이 전혀 안 좋아했어요.
+     베라: 보아비스타에서 지도 아이디어가 랑제우 씨 거라고 공개적으로 말했죠. 그게 공정하다고 생각했고, 실제로 공정했어요. 그런데 대통령실이 전혀 안 좋아했어요.
 
 136. TOMÁS: Por quê?
      토마스: 왜요?
@@ -442,13 +442,13 @@
      베라: 선거 다음 해엔 외교관이 장관보다 인기 있으면 안 된대요. 그쪽 말이에요, 내 말이 아니라. 난 옮길 뿐이에요.
 
 138. VERA: Então, nesta negociação, resolva, por favor. Mas o mérito é do governo. Só do governo. O seu nome não aparece em nenhum comunicado.
-     베라: 그러니까 이번 협상은 해결해 줘요. 하지만 공은 정부 거예요. 오직 정부. 어떤 발표문에도 당신 이름은 안 나와요.
+     베라: 그러니까 이번 협상은 해결해 줘요. 하지만 공은 정부 거예요. 오직 정부. 어떤 발표문에도 랑제우 씨 이름은 안 나와요.
 
 139. TOMÁS: O mérito sempre foi do governo, chanceler. Eu trabalho pra ele, não pra mim. Nunca precisei do meu nome no jornal.
      토마스: 공은 늘 정부 거였습니다, 장관님. 전 정부를 위해 일하지, 저를 위해 일하는 게 아니니까요. 신문에 이름 나는 게 필요했던 적도 없고요.
 
-140. VERA: Eu sei. Mas dessa vez eu não posso te defender em público, entende? Deu errado, é seu. Deu certo, é nosso. É assim que eles querem.
-     베라: 알아요. 하지만 이번엔 공개적으로 당신을 감싸 줄 수 없어요, 알겠어요? 잘못되면 당신 탓, 잘되면 우리 공. 그쪽이 그렇게 원해요.
+140. VERA: Eu sei. Mas dessa vez eu não posso defender o senhor em público, entende? Deu errado, é seu. Deu certo, é nosso. É assim que eles querem.
+     베라: 알아요. 하지만 이번엔 공개적으로 랑제우 씨를 감싸 줄 수 없어요, 알겠어요? 잘못되면 랑제우 씨 탓, 잘되면 우리 공. 그쪽이 그렇게 원해요.
 
 141. TOMÁS: Isso tem nome, chanceler.
      토마스: 그걸 부르는 말이 있죠, 장관님.

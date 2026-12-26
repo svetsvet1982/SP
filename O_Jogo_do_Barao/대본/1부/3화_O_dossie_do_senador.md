@@ -410,7 +410,7 @@
      토마스: 행동하는 것처럼 보이고, 단호해 보이죠. 그리고 때가 되기 전엔 아무도 태우지 않고요.
 
 129. VERA: E se a investigação de Genebra concluir contra o senhor?
-     베라: 제네바 조사가 당신한테 불리하게 결론 나면요?
+     베라: 제네바 조사가 랑제우 씨한테 불리하게 결론 나면요?
 
 130. TOMÁS: Aí a senhora vai ter o nome. E vai ser o nome certo.
      토마스: 그럼 장관님은 이름을 갖게 되시겠죠. 그리고 그게 맞는 이름일 겁니다.

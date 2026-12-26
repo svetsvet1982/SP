@@ -317,7 +317,7 @@
 098. TOMÁS: É meu. Eu lembro, chanceler. Se der certo, é do governo.
      토마스: 제 탓이죠. 기억합니다, 장관님. 잘되면 정부 공이고요.
 
-099. VERA: Você não precisava repetir.
+099. VERA: O senhor não precisava repetir.
      베라: 굳이 반복할 필요는 없었어요.
 
 100. TOMÁS: Precisava. Pra eu lembrar também.

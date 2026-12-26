@@ -93,13 +93,13 @@
 024. TOMÁS: Seis e sete.
      토마스: 6이랑 7이요.
 
-025. VERA: Você me deu um número falso. A mim. A chanceler da República.
+025. VERA: O senhor me deu um número falso. A mim. A chanceler da República.
      베라: 나한테 가짜 숫자를 줬군요. 나한테. 공화국 외교장관한테.
 
 026. TOMÁS: Dei a todos. Inclusive à Secretária-Geral e a mim mesmo.
      토마스: 모두에게 줬습니다. 사무총장님한테도, 저 자신한테도요.
 
-027. VERA: Isso não melhora nada. Você me tratou como suspeita, na minha própria casa, como se eu fosse uma estagiária qualquer.
+027. VERA: Isso não melhora nada. O senhor me tratou como suspeita, na minha própria casa, como se eu fosse uma estagiária qualquer.
      베라: 그런다고 나아지는 건 없어요. 날 용의자 취급했잖아요. 내 부처에서, 무슨 인턴 다루듯이.
 
 028. TOMÁS: Tratei todos como suspeitos, chanceler. É o único jeito de inocentar alguém. Se só um é suspeito, ninguém consegue provar nada a favor dele.
@@ -153,7 +153,7 @@
 044. TOMÁS: A mesma diferença entre roubar uma carta e ter a carta roubada. Num caso a pessoa é ladra; no outro, é a vítima do ladrão.
      토마스: 편지를 훔치는 것과 편지를 도둑맞는 것의 차이죠. 한쪽은 도둑이고, 다른 쪽은 그 도둑의 피해자고요.
 
-045. VERA: Você tem certeza de que ela não fez?
+045. VERA: O senhor tem certeza de que ela não fez?
      베라: 그 사람이 안 했다고 확신해요?
 
 046. TOMÁS: Não. Mas tenho certeza de uma coisa estranha no blog.
@@ -177,8 +177,8 @@
 052. TOMÁS: No depósito. Com o meu celular grampeado em cima da mesa.
      토마스: 창고에서요. 도청된 제 휴대폰을 책상 위에 둔 채로.
 
-053. VERA: O seu celular estava grampeado e você não me contou?
-     베라: 당신 휴대폰이 도청당했는데 나한테 말을 안 했다고요?
+053. VERA: O seu celular estava grampeado e o senhor não me contou?
+     베라: 랑제우 씨 휴대폰이 도청당했는데 나한테 말을 안 했다고요?
 
 054. TOMÁS: Estou contando agora, chanceler. Isso fica entre nós.
      토마스: 지금 말씀드리는 겁니다, 장관님. 이건 우리끼리만이에요.
@@ -189,13 +189,13 @@
 056. TOMÁS: Desculpe. É que ela funciona tão bem.
      토마스: 죄송합니다. 너무 잘 먹히는 말이라서요.
 
-057. VERA: Vinte e quatro horas, Rangel, e eu estou sendo generosa. Se você não provar que não foi ela, ela volta pra Abin amanhã, e sem carta de recomendação nenhuma, entendeu?
+057. VERA: Vinte e quatro horas, Rangel, e eu estou sendo generosa. Se o senhor não provar que não foi ela, ela volta pra Abin amanhã, e sem carta de recomendação nenhuma, entendeu?
      베라: 24시간이에요, 랑제우. 이것도 너그럽게 봐준 거예요. 그 사람이 아니라는 걸 증명 못 하면, 내일 ABIN으로 돌려보내요. 추천서 한 장 없이요, 알겠어요?
 
 058. TOMÁS: E se eu provar?
      토마스: 증명하면요?
 
-059. VERA: Aí você me explica como um celular grampeado entrou na minha casa sem eu saber, e há quanto tempo ele anda por aqui.
+059. VERA: Aí o senhor me explica como um celular grampeado entrou na minha casa sem eu saber, e há quanto tempo ele anda por aqui.
      베라: 그럼 도청된 휴대폰이 어떻게 내 부처에 나 몰래 들어왔는지, 얼마나 오래 여기 돌아다녔는지 설명해요.
 
 060. TOMÁS: Combinado. Vou precisar das duas respostas de qualquer jeito.

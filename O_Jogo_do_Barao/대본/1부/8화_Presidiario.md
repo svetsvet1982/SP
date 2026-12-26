@@ -81,7 +81,7 @@
 
 ### 장면1 (021~060) — 요요와 가스관
 
-021. VERA: Rangel. Você viu o Ferro. Eu quero o embaixador em Brasília amanhã, na minha mesa, antes do almoço.
+021. VERA: Rangel. O senhor viu o Ferro. Eu quero o embaixador em Brasília amanhã, na minha mesa, antes do almoço.
      베라: 랑제우. 페후 봤죠. 내일 점심 전까지 대사를 브라질리아로, 내 책상 앞으로 불러들이고 싶어요.
 
 022. TELES: Bom dia. O Planalto me mandou pra ouvir. Só ouvir.
@@ -90,8 +90,8 @@
 023. TOMÁS: Chanceler, chamar o embaixador de novo é exatamente o que o Ferro quer.
      토마스: 장관님, 대사를 또 부르는 건 페후가 딱 원하는 겁니다.
 
-024. VERA: Você sempre diz isso. Tudo é o que o outro quer.
-     베라: 당신은 늘 그 말이죠. 뭐든 상대가 원하는 거래.
+024. VERA: O senhor sempre diz isso. Tudo é o que o outro quer.
+     베라: 랑제우 씨는 늘 그 말이죠. 뭐든 상대가 원하는 거래.
 
 025. TOMÁS: Porque quase sempre é, chanceler. Ele vive de briga, a política dele é feita de inimigo. Cada resposta nossa vira um comício pra ele, com palco, microfone e aplauso garantido.
      토마스: 거의 늘 그러니까요, 장관님. 그 사람은 싸움으로 먹고살아요. 그 사람 정치는 적이 있어야 굴러가요. 우리 대응 하나하나가 그 사람한테 무대와 마이크, 박수까지 보장된 유세장이 되죠.
@@ -117,7 +117,7 @@
 032. TELES: Sessenta por cento dos carros que a Argentina exporta vêm pro Brasil.
      텔리스: 아르헨티나 수출 자동차의 60퍼센트가 브라질로 와요.
 
-033. VERA: E você quer negociar com governadores? Pulando o presidente deles, assim, na cara dura?
+033. VERA: E o senhor quer negociar com governadores? Pulando o presidente deles, assim, na cara dura?
      베라: 주지사들이랑 협상하겠다고요? 그쪽 대통령을 그렇게 뻔뻔하게 건너뛰고?
 
 034. TOMÁS: Não pulando. Contornando. Como água em volta de pedra. A pedra continua lá, mas o rio chega no mar do mesmo jeito.
@@ -412,8 +412,8 @@
 129. TOMÁS: Fica em Buenos Aires. Comprando as flores da festa.
      토마스: 부에노스아이레스에 남습니다. 행사 꽃을 사면서요.
 
-130. VERA: Você é insuportável, Rangel. Mas hoje foi útil.
-     베라: 당신은 정말 참기 힘든 사람이에요, 랑제우. 그래도 오늘은 쓸모 있었어요.
+130. VERA: O senhor é insuportável, Rangel. Mas hoje foi útil.
+     베라: 정말 참기 힘든 사람이에요, 랑제우. 그래도 오늘은 쓸모 있었어요.
 
 ### 마무리 (131~150) — 밤의 경고
 

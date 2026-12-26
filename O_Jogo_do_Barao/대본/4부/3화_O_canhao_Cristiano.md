@@ -204,7 +204,7 @@
 
 ### 장면2 (061~100) — 여덟 명의 원
 
-061. VERA: Um canhão. Deixa eu ver se entendi: você quer que o Brasil devolva um canhão pra fechar Itaipu. Você está afastado há semanas e continua inventando política externa num museu.
+061. VERA: Um canhão. Deixa eu ver se entendi: o senhor quer que o Brasil devolva um canhão pra fechar Itaipu. O senhor está afastado há semanas e continua inventando política externa num museu.
      베라: 대포라. 내가 제대로 이해했는지 봅시다. 이타이푸를 마무리하려고 브라질이 대포를 돌려주길 바라는군요. 정지된 지 몇 주째인데 박물관에서 계속 외교 정책을 만들고 있군요.
 
 062. TOMÁS: Emprestar, chanceler, por noventa e nove anos. E fechar o Anexo C com uma coisa que microfone nenhum consegue ouvir, porque não está no papel, está na memória.
@@ -222,7 +222,7 @@
 066. CELINA: Transporte, seguro e uma exposição. Menos que um jantar de cúpula, com certeza, e dura bem mais na memória das pessoas. Se a gente fizer as contas direito, é o gesto mais barato da década.
      셀리나: 운송, 보험, 그리고 전시회 하나. 정상회의 만찬보다 확실히 덜 들어요. 그리고 사람들 기억엔 훨씬 오래 남죠. 제대로 계산하면 최근 10년 사이 가장 싼 제스처예요.
 
-067. VERA: E o Congresso? Você sabe muito bem o que vão dizer: que estamos entregando a história do Brasil de presente, embrulhada pra viagem. E a oposição vai adorar a manchete.
+067. VERA: E o Congresso? O senhor sabe muito bem o que vão dizer: que estamos entregando a história do Brasil de presente, embrulhada pra viagem. E a oposição vai adorar a manchete.
      베라: 의회는요? 뭐라고 할지 잘 알잖아요. 우리가 브라질 역사를 선물 포장까지 해서 넘긴다고 하겠죠. 야당은 그 헤드라인을 아주 반길 거고요.
 
 068. TOMÁS: A história continua aqui, chanceler. Na exposição, no livro, na sala de aula. O que vai embora é o bronze. Um país não fica menor por devolver um sino, chanceler. Fica maior.
@@ -243,7 +243,7 @@
 073. TOMÁS: Nem a Secretária-Geral.
      토마스: 사무총장님도요.
 
-074. VERA: Você não confia na Helena?
+074. VERA: O senhor não confia na Helena?
      베라: 엘레나를 안 믿어요?
 
 075. TOMÁS: Eu estou afastado, chanceler. Afastado não confia em ninguém. Só conta.
