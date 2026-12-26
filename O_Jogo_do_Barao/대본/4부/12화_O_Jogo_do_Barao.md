@@ -157,7 +157,7 @@
      토마스: 게릴라와도, 장군과도, 독재자와도, 아무도 마주 앉고 싶어 하지 않던 사람과도. 그걸 순진하다고 부르는 사람도 있었죠. 그에겐 그냥 일이었고요.
 
 046. HELENA: E morreu em Bagdá. Em dois mil e três. Num atentado contra o escritório da ONU, quando era Alto Comissário para os Direitos Humanos.
-     엘레나: 그리고 바그다드에서 죽었죠. 2003년. UN 사무소를 노린 테러로요. 유엔 인권최고대표였을 때.
+     엘레나: 그리고 바그다드에서 죽었죠. 2003년. UN 사무소를 노린 테러로요. UN 인권최고대표였을 때.
 
 047. TOMÁS: E no dia seguinte, o mundo descobriu, tarde demais, que um brasileiro estava segurando muita coisa sozinho, com as duas mãos.
      토마스: 그리고 다음 날 세상은 너무 늦게 알게 됐죠. 한 브라질 사람이 혼자서, 두 손으로 많은 걸 떠받치고 있었다는 걸.
@@ -203,8 +203,8 @@
 
 ### 장면2 (061~100) — 세 개의 복도
 
-061. HOLLIS: Rangel. Agora eu estou na missão da ONU, acredita? Me promoveram por causa do nosso acordo do ano passado. Ironia, né?
-     홀리스: 랑제우. 이젠 UN 대표부에 있어요. 믿겨요? 작년 우리 합의 덕에 승진했죠. 아이러니하죠?
+061. HOLLIS: Rangel. Agora eu estou na missão da ONU, acredita? Me promoveram por causa do nosso acordo de agosto. Ironia, né?
+     홀리스: 랑제우. 이젠 UN 대표부에 있어요. 믿겨요? 8월 우리 합의 덕에 승진했죠. 아이러니하죠?
 
 062. TOMÁS: Parabéns, Megan, merecido. Então eu vou ser direto, que você gosta, e a gente economiza o café.
      토마스: 축하해요, 메건. 받을 만하죠. 그럼 단도직입으로 갈게요. 그걸 좋아하잖아요. 커피값도 아끼고요.
@@ -254,7 +254,7 @@
 077. LIU: E tentou vender a China pros outros. Eu disse isso ao senhor em julho, com todas as letras.
      리우: 그리고 중국을 남들한테 팔려고도 했죠. 7월에 분명하게 말씀드렸어요.
 
-078. TOMÁS: Disse. E pensa na foto de amanhã nos jornais de Lagos e Luanda: uma China que protege cabos africanos fica muito melhor do que uma China que emenda a proteção dos cabos africanos.
+078. TOMÁS: Disse. E pense na foto de amanhã nos jornais de Lagos e Luanda: uma China que protege cabos africanos fica muito melhor do que uma China que emenda a proteção dos cabos africanos.
      토마스: 하셨죠. 그리고 내일 라고스와 루안다 신문에 실릴 사진을 생각해 보세요. 아프리카 케이블을 지키는 중국이, 아프리카 케이블 보호를 수정하는 중국보다 훨씬 보기 좋죠.
 
 079. LIU: O senhor disse o mesmo aos americanos?
@@ -272,7 +272,7 @@
 083. VOLKOV: Sozinhos, nós não pedimos nada, não é o nosso estilo, nunca foi. Mas eu não acredito que os americanos aceitaram. Não acredito mesmo, senhor Rangel.
      볼코프: 우리 혼자선 아무것도 요청 안 해요. 우리 스타일이 아니죠, 예전부터. 하지만 미국이 받아들였다는 건 못 믿겠네요. 정말로요, 랑제우 씨.
 
-084. TOMÁS: Então espera a segunda-feira. E veja quem levanta a mão.
+084. TOMÁS: Então espere a segunda-feira. E veja quem levanta a mão.
      토마스: 그럼 월요일까지 기다리세요. 누가 손을 드는지 보시고.
 
 085. VOLKOV: E se ninguém levantar?
@@ -365,7 +365,7 @@
      홀리스: 당신... 랑제우. 언젠가 내 회고록에 쓸 거예요. 한 장을 통째로, 제목에 당신 이름을 넣어서. 아무도 안 믿겠지만.
 
 114. DITO: Doutor. A recepção. Ele chegou. Na porta da missão. De bengala, de terno claro, cumprimentando todo mundo como se fosse o anfitrião.
-     디투: 박사님. 리셉션이요. 그 사람이 왔어요. 대표부 정문에. 지팡이 짚고, 밝은 정장 차림으로, 자기가 주인이라도 되는 것처럼 다들 하고 인사하면서요.
+     디투: 박사님. 리셉션이요. 그 사람이 왔어요. 대표부 정문에. 지팡이 짚고, 밝은 정장 차림으로, 자기가 주인이라도 되는 것처럼 모두와 인사하면서요.
 
 115. SÁ: Tomás. Parabéns, de verdade, sem ironia. Consenso na Assembleia Geral, com as três grandes caladas. Eu teria apostado contra, e olha que eu raramente perco aposta.
      사: 토마스. 진심으로 축하해요, 비꼬는 거 아니에요. 총회 컨센서스라니, 큰 나라 셋이 입을 다문 채로. 난 반대에 걸었을 거예요. 그리고 난 내기에서 좀처럼 안 지는 사람이죠.

@@ -26,8 +26,8 @@
 002. TOMÁS: Tenho, Dito. Ele me convidou duas vezes. Recusar uma terceira seria falta de educação, e eu não quero dar a ele esse prazer.
      토마스: 네, 디투. 두 번 초대받았어요. 세 번째도 거절하면 실례죠. 그 사람한테 그런 즐거움을 주고 싶진 않아요.
 
-003. PRATES: Rangel, a sala vai estar limpa de escuta. A deles, não a nossa, porque eles vão ter varrido tudo antes de você chegar. Leva um microfone, pelo menos um pequeno.
-     프라치스: 랑제우, 그 방엔 도청기가 없을 거예요. 저쪽 게 아니라 우리 것 말이에요. 당신이 오기 전에 싹 쓸어 놨을 테니까. 마이크 하나 차고 가요. 작은 거라도.
+003. PRATES: Rangel, a sala vai estar limpa de escuta. De escuta nossa, quero dizer, porque eles vão ter varrido tudo antes de você chegar. Leva um microfone, pelo menos um pequeno.
+     프라치스: 랑제우, 그 방엔 도청기가 없을 거예요. 우리 도청기 말이에요. 당신이 오기 전에 저쪽이 싹 쓸어 놨을 테니까. 마이크 하나 차고 가요. 작은 거라도.
 
 004. TOMÁS: Ele vai procurar, delegada, e vai achar, porque é isso que ele faz há trinta anos. E quando achar, a conversa acaba antes de começar.
      토마스: 그 사람이 찾을 거예요, 경정님. 그리고 찾아낼 거예요. 30년째 그 일만 해 온 사람이니까. 찾으면 대화는 시작도 전에 끝나죠.
@@ -190,7 +190,7 @@
 056. SÁ: Oxford, depois Londres. Empresas de inteligência privada, nos anos noventa, quando isso ainda era novidade. Ex-espiões vendendo o que sabiam a bancos, a petroleiras, a quem pagasse.
      사: 옥스퍼드, 그다음 런던. 90년대 민간 정보회사들이요. 그때만 해도 새로운 업종이었죠. 전직 스파이들이 아는 걸 은행에, 석유회사에, 돈 내는 사람 누구에게나 팔던.
 
-057. SÁ: E eu descobri que eu era muito bom nisso. Melhor do que eu jamais fui diplomata, o que, convenhamos, diz alguma coisa sobre as duas profissões.
+057. SÁ: E eu descobri que eu era muito bom nisso. Melhor do que eu jamais fui como diplomata, o que, convenhamos, diz alguma coisa sobre as duas profissões.
      사: 그리고 내가 그 일을 아주 잘한다는 걸 알았어요. 외교관이었을 때보다 훨씬. 솔직히 그게 두 직업에 대해 뭔가를 말해 주지 않나요.
 
 058. TOMÁS: E por que voltou em vinte e cinco?
@@ -210,7 +210,7 @@
 062. TOMÁS: Os vídeos falsos da eleição.
      토마스: 선거 딥페이크 영상들.
 
-063. SÁ: Eu não fiz vídeo nenhum. Eu vendi espaço de anúncio, como qualquer agência. Quem comprou, colocou o que quis. Você culpa o dono da parede pelo que pintam nela?
+063. SÁ: Eu não fiz vídeo nenhum. Eu vendi espaço de anúncio, como qualquer agência. Quem comprou colocou o que quis. Você culpa o dono da parede pelo que pintam nela?
      사: 난 영상을 만든 적 없어요. 여느 대행사처럼 광고 공간을 팔았죠. 산 사람이 원하는 걸 넣은 거고. 벽에 누가 낙서했다고 벽 주인을 탓해요?
 
 064. TOMÁS: Com o cartão de crédito da Atlântida.
@@ -223,7 +223,7 @@
      토마스: 아빈 보고서. 어느 버전에도 없던 그 새 문장. 누군가 루이자 말투를 흉내 내서 쓴.
 
 067. SÁ: Ah, essa é a minha favorita, de longe. A Luíza escreve bem, com aquela precisão de quem conta tudo. Mas eu escrevo como ela escreveria com medo, e ninguém percebeu a diferença.
-     사: 아, 그게 내 최애예요. 단연코. 루이자는 글을 잘 쓰죠. 뭐든 세어 보는 사람 특유의 정확함으로. 하지만 난 그녀가 겁먹었을 때 쓸 법하게 써요. 그리고 아무도 차이를 못 알아챘죠.
+     사: 아, 그건 단연코 내가 제일 좋아하는 거예요. 루이자는 글을 잘 쓰죠. 뭐든 세어 보는 사람 특유의 정확함으로. 하지만 난 그녀가 겁먹었을 때 쓸 법하게 써요. 그리고 아무도 차이를 못 알아챘죠.
 
 068. TOMÁS: E vendeu pra quem?
      토마스: 그리고 누구한테 팔았어요?
@@ -252,8 +252,8 @@
 076. TOMÁS: E o cabo de Fortaleza.
      토마스: 그리고 포르탈레자 케이블.
 
-077. SÁ: Esse eu confesso que me orgulha. Um armário de energia, uma caixa de sapato com um computador dentro. Três anos. Ninguém abriu. É o tipo de obra que nenhum museu vai expor.
-     사: 그건 솔직히 자랑스러워요. 전력 함 하나, 컴퓨터 든 신발 상자 하나. 3년. 아무도 안 열었죠. 어느 박물관도 전시하지 않을 그런 작품이에요.
+077. SÁ: Esse eu confesso que me orgulha. Um armário de energia, uma caixa de sapato com um computador dentro. Dois anos e meio. Ninguém abriu. É o tipo de obra que nenhum museu vai expor.
+     사: 그건 솔직히 자랑스러워요. 전력 함 하나, 컴퓨터 든 신발 상자 하나. 2년 반. 아무도 안 열었죠. 어느 박물관도 전시하지 않을 그런 작품이에요.
 
 078. TOMÁS: Até Angola abrir.
      토마스: 앙골라가 열 때까지는.
@@ -286,7 +286,7 @@
      토마스: 1908년. 아르헨티나 외무장관 세발로스가 남작의 비밀 전보를 손에 넣었다고 해요. 산티아고 공사관으로 보낸 거라면서.
 
 088. TOMÁS: Decifrado, segundo ele. Provando que o Brasil planejava atacar a Argentina. E publica uma versão falsa, que incendeia a imprensa dos dois lados do Prata.
-     토마스: 그의 말로는 해독본이라며. 브라질이 아르헨티나를 공격하려 했다는 증거라고. 그리고 가짜 판본을 공개하죠. 라플라타강 양쪽 언론에 불을 지른.
+     토마스: 그의 말로는 해독한 거래요. 브라질이 아르헨티나를 공격하려 했다는 증거라고. 그리고 가짜 판본을 공개하죠. 라플라타강 양쪽 언론에 불을 지른.
 
 089. SÁ: E o Barão?
      사: 그래서 남작은요?
