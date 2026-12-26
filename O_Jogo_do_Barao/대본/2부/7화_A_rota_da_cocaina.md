@@ -41,13 +41,13 @@
      프라치스: 코룸바 국경으로요. 농장 목초지 한가운데 숨겨 둔 활주로들이요. 소형기가 레이더에 안 잡히게 늘 밤에, 낮게 날아요.
 
 008. LUÍZA: Corumbá. Não é a sua cidade?
-     루이자: 코룸바요. 당신 고향 아니에요?
+     루이자: 코룸바요. 토마스 고향 아니에요?
 
 009. TOMÁS: É. Minha mãe mora lá até hoje, na mesma casa onde eu cresci. A duas quadras do rio Paraguai.
      토마스: 맞아요. 어머니가 아직 거기, 제가 자란 그 집에 사세요. 파라과이강에서 두 블록 떨어진 데요.
 
 010. PRATES: E tem mais. Algumas fazendas são de Mato Grosso do Sul, outras de Mato Grosso, uma rede inteira de pistas. E uma delas, infelizmente, você conhece muito bem.
-     프라치스: 더 있어요. 몇몇 농장은 마투그로수두술, 몇몇은 마투그로수예요. 활주로가 그물처럼 깔려 있죠. 그리고 그중 하나는, 안타깝게도 당신도 아주 잘 아는 데고요.
+     프라치스: 더 있어요. 몇몇 농장은 마투그로수두술, 몇몇은 마투그로수예요. 활주로가 그물처럼 깔려 있죠. 그리고 그중 하나는, 안타깝게도 아주 잘 아시는 데고요.
 
 011. TOMÁS: A do primo do senador.
      토마스: 상원의원 사촌 농장.
@@ -133,7 +133,7 @@
      루이자: 그리고 가스관도 바로 옆을 지나가고요.
 
 038. QUISPE: O Gasbol. O nosso gás esquenta São Paulo há quase trinta anos, as fábricas, os chuveiros, os fogões. E, pues, vocês nunca agradecem. Nem uma vez.
-     키스피: 가스볼이요. 우리 가스가 30년 가까이 상파울루를 데우고 있죠. 공장도, 샤워기도, 가스레인지도요. 그런데 당신들은 고맙다는 말을 안 해요. 단 한 번도.
+     키스피: 가스볼이요. 우리 가스가 30년 가까이 상파울루를 데우고 있죠. 공장도, 샤워기도, 가스레인지도요. 그런데 그쪽은 고맙다는 말을 안 해요. 단 한 번도.
 
 039. TOMÁS: Obrigado, vice-ministro. Oficialmente.
      토마스: 감사합니다, 차관님. 공식적으로요.
@@ -267,7 +267,7 @@
      토마스: 그걸 왜 저한테 말씀하시죠?
 
 082. RIVAS: Porque o Moncada sabe que eu sei, hermano. E na Venezuela de hoje, quem sabe demais não é preso, não é julgado. Simplesmente desaparece numa estrada qualquer.
-     리바스: 몬카다는 내가 안다는 걸 알거든, 형제. 그리고 지금 베네수엘라에선 너무 많이 아는 사람은 체포도 재판도 안 받소. 그냥 어느 길 위에서 사라지지.
+     리바스: 몬카다는 내가 안다는 걸 알고 있소, 형제. 그리고 지금 베네수엘라에선 너무 많이 아는 사람은 체포도 재판도 안 받소. 그냥 어느 길 위에서 사라지지.
 
 083. LUÍZA: O senhor está pedindo proteção.
      루이자: 보호를 요청하시는 거군요.
@@ -297,7 +297,7 @@
      루이자: 어떤 증거요?
 
 092. RIVAS: Gravações. A inteligência do meu governo grava o Moncada há um bom tempo, porque ninguém em Caracas confia nele. E ele não sabe.
-     리바스: 녹음이오. 카라카스에선 아무도 그를 안 믿으니, 우리 정부 정보부가 꽤 오래전부터 몬카다를 녹음하고 있소. 그는 모르고.
+     리바스: 녹음이오. 카라카스에선 아무도 몬카다를 안 믿으니, 우리 정부 정보부가 꽤 오래전부터 녹음하고 있소. 본인은 모르고.
 
 093. TOMÁS: E o senhor tem cópia.
      토마스: 그리고 대령님은 사본을 갖고 계시고.
@@ -383,7 +383,7 @@
      토마스: 그럼 USB는요?
 
 120. RIVAS: O senhor me deu a sua mãe como garantia, hermano, e isso não é pouco. Então eu dou o pendrive agora mesmo. Como a minha garantia.
-     리바스: 당신은 당신 어머니를 담보로 줬소, 형제. 그건 작은 게 아니지. 그러니 나도 지금 당장 USB를 주겠소. 내 담보로.
+     리바스: 당신은 어머니를 담보로 줬소, 형제. 그건 작은 게 아니지. 그러니 나도 지금 당장 USB를 주겠소. 내 담보로.
 
 121. TOMÁS: Agora? Antes da família chegar?
      토마스: 지금이요? 가족이 도착하기 전에?
@@ -475,4 +475,4 @@
      토마스: 듣고 싶어요, 무엇보다도요. 하지만 오늘 들으면 내일은 아무것도 못 할 거예요, 전 저를 알거든요. 그리고 내일 우린 산을 상대해야 하고요.
 
 150. TOMÁS: Guarda na gaveta. Trancada. A chave fica com você.
-     토마스: 서랍에 넣어요. 잠가서. 열쇠는 당신이 갖고 있어요.
+     토마스: 서랍에 넣어요. 잠가서. 열쇠는 루이자가 갖고 있어요.

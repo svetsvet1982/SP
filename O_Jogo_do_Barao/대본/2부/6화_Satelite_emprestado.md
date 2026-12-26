@@ -86,7 +86,7 @@
      페르사우드: 대령. 제가 먼저 서명할까요, 나중에 할까요?
 
 022. RIVAS: Depois, doutora, por gentileza. Pra Venezuela não parecer que pediu primeiro. Lá em Caracas, essas coisas pequenas viram manchete.
-     리바스: 나중에 하시오, 박사. 부탁하오. 베네수엘라가 먼저 청한 것처럼 안 보이게. 카라카스에선 이런 사소한 게 헤드라인이 되거든.
+     리바스: 나중에 하시오, 박사. 부탁하오. 베네수엘라가 먼저 청한 것처럼 안 보이게. 카라카스에선 이런 사소한 게 헤드라인이 되오.
 
 023. PERSAUD: E pra Guiana não parecer que cedeu primeiro, eu prefiro antes. Em Georgetown, indeed, as coisas pequenas também viram manchete.
      페르사우드: 그런데 가이아나가 먼저 양보한 것처럼 안 보이려면 전 먼저 하고 싶네요. 조지타운에서도 정말이지 사소한 게 헤드라인이 돼요.
@@ -98,13 +98,13 @@
      리바스: 당신은 뭐든 해결책이 있군, 형제.
 
 026. TOMÁS: Pra tudo, não. Pra caneta, sim.
-     토마스: 뭐든은 아니고요. 펜 문제는 있죠.
+     토마스: 뭐든은 아니고요. 펜 문제라면 있죠.
 
 027. VERA: E pelo Brasil, como testemunha, assino eu. Pronto. Está assinado, senhores. Pela primeira vez em muito tempo, os três na mesma folha.
      베라: 그리고 브라질은 증인으로 내가 서명하죠. 됐습니다. 서명 완료예요, 여러분. 정말 오랜만에 세 나라가 같은 종이 위에 있네요.
 
 028. PERSAUD: Senhor Rangel. A Guiana não vai esquecer o que o senhor fez aqui.
-     페르사우드: 랑제우 씨. 가이아나는 당신이 여기서 한 일을 잊지 않을 거예요.
+     페르사우드: 랑제우 씨. 가이아나는 여기서 하신 일을 잊지 않을 거예요.
 
 029. RIVAS: Nem a Venezuela, hermano. Pro bem ou pro mal.
      리바스: 베네수엘라도 마찬가지요, 형제. 좋든 나쁘든.
@@ -194,13 +194,13 @@
      이스테비스: 전용이요? 브라질 발사 기지에서요?
 
 058. WHITCOMB: É uma troca justa, se vocês pensarem bem. Vocês ganham olhos agora, quando precisam. E nós ganhamos uma porta pro espaço bem no equador.
-     휘트컴: 잘 생각해 보면 공정한 거래예요. 당신들은 필요한 지금 눈을 얻고, 우린 적도 코앞의 우주 관문을 얻고요.
+     휘트컴: 잘 생각해 보면 공정한 거래예요. 여러분은 필요한 지금 눈을 얻고, 우린 적도 코앞의 우주 관문을 얻고요.
 
 059. TOMÁS: Daniel, você trouxe um presente ou uma fatura?
      토마스: 대니얼, 선물을 가져온 거예요, 청구서를 가져온 거예요?
 
 060. WHITCOMB: Em Washington, a diferença é a data de vencimento.
-     휘트컴: 워싱턴에선 그 차이가 만기일뿐이에요.
+     휘트컴: 워싱턴에선 둘의 차이는 만기일뿐이에요.
 
 ### 장면2 (061~100) — 알칸타라의 상처, 인도의 전화
 
@@ -225,7 +225,7 @@
 067. DITO: Eu lembro, doutor. O Brasil inteiro chorou junto. Meu sobrinho, que era moleque, queria ser engenheiro de foguete. Depois daquilo, desistiu e foi fazer direito.
      디투: 기억나요, 박사님. 온 나라가 같이 울었죠. 어렸던 제 조카가 로켓 엔지니어가 되고 싶어 했는데, 그 일 뒤로 포기하고 법대 갔어요.
 
-068. ESTEVES: O programa espacial nunca se recuperou de verdade, sabe? Perdemos gente, tempo e confiança ao mesmo tempo. Por isso Alcântara, pra nós que ficamos, é uma ferida aberta até hoje.
+068. ESTEVES: O programa espacial nunca se recuperou de verdade, sabe? Perdemos gente, tempo e confiança de uma vez só. Por isso Alcântara, pra nós que ficamos, é uma ferida aberta até hoje.
      이스테비스: 우주 계획은 그 뒤로 제대로 회복된 적이 없어요. 사람과 시간과 신뢰를 한꺼번에 잃었거든요. 그래서 남은 우리한테 알칸타라는 지금까지도 아물지 않은 상처예요.
 
 069. TOMÁS: E entregar uma plataforma exclusiva a outro país é cutucar essa ferida com o dedo.
@@ -256,7 +256,7 @@
      토마스: 이스테비스, 아마조니아-1은 누가 발사했죠?
 
 078. ESTEVES: A Índia. Foguete indiano, em dois mil e vinte e um, lá de Sriharikota. Foi o primeiro satélite totalmente brasileiro a subir, e subiu num foguete deles, o que diz muito sobre a nossa situação.
-     이스테비스: 인도요. 2021년에 스리하리코타에서 인도 로켓으로요. 처음으로 완전히 브라질이 만든 위성이 올라갔는데, 그쪽 로켓을 타고 올라간 거죠. 우리 처지를 잘 보여 주는 일이에요.
+     이스테비스: 인도요. 2021년에 스리하리코타에서 인도 로켓으로요. 완전히 브라질 기술로 만든 첫 위성이 올라갔는데, 그쪽 로켓을 타고 올라간 거죠. 우리 처지를 잘 보여 주는 일이에요.
 
 079. TOMÁS: E a Índia tem satélite de alta resolução?
      토마스: 인도엔 고해상도 위성이 있어요?
@@ -414,12 +414,12 @@
      휘트컴: 인도 눈보다는요. 아니면 더 나쁘게, 중국 눈보다는.
 
 130. TOMÁS: Então o blefe não te convenceu. A verdade convenceu.
-     토마스: 그럼 블러핑이 당신을 설득한 게 아니네요. 진실이 설득했지.
+     토마스: 그럼 블러핑이 당신을 설득한 게 아니네요. 진실이 설득한 거죠.
 
 ### 마무리 (131~150) — 사진 속의 번호판
 
 131. WHITCOMB: A verdade e o blefe, Tomás. Com você, os dois sempre vêm juntos, no mesmo envelope. Boa sorte com as fotos.
-     휘트컴: 진실과 블러핑이죠, 토마스. 당신은 늘 그 둘이 같은 봉투에 담겨 와요. 사진 잘 봐요.
+     휘트컴: 진실과 블러핑이죠, 토마스. 당신한텐 늘 그 둘이 같은 봉투에 담겨 와요. 사진 잘 봐요.
 
 132. LUÍZA: Chegaram. Doze imagens, todas de hoje cedo. Resolução de trinta centímetros, Tomás. Dá pra ler placa de carro, se o ângulo ajudar.
      루이자: 왔어요. 사진 열두 장, 전부 오늘 아침 거예요. 해상도 30센티미터예요, 토마스. 각도만 맞으면 차 번호판도 읽혀요.

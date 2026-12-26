@@ -54,7 +54,7 @@
      토마스: 아직 그걸 기억해요?
 
 012. LUÍZA: Eu lembro de tudo que me deixa nervosa. É uma lista comprida, Tomás, e você está nela várias vezes.
-     루이자: 날 불안하게 만드는 건 다 기억해요. 그 목록이 꽤 길어요, 토마스. 당신도 여러 번 올라 있고요.
+     루이자: 날 불안하게 만드는 건 다 기억해요. 그 목록이 꽤 길어요, 토마스. 본인도 여러 번 올라 있고요.
 
 013. ALINE: Cabo Jéssica, abre o portão dois. Grupo da vacina saindo.
      알리니: 제시카 상병, 2번 게이트 열어요. 예방접종 그룹 나가요.
@@ -101,7 +101,7 @@
      토마스: 픽업트럭은요?
 
 027. LUÍZA: Sumiu. Saiu acelerando pela BR, sentido Boa Vista, antes de qualquer um conseguir levantar a cabeça.
-     루이자: 사라졌어요. 누가 고개 들기도 전에 BR 도로로 보아비스타 방향으로 내뺐어요.
+     루이자: 사라졌어요. 누가 고개 들기도 전에 BR 고속도로를 타고 보아비스타 쪽으로 내뺐어요.
 
 028. BRANDÃO: Rangel! O que aconteceu aqui?
      브랑당: 랑제우! 여기서 무슨 일이오?
@@ -170,7 +170,7 @@
      토마스: 1분이요.
 
 050. RIVAS: Dios mío. Então alguém sabia que eles estavam ali. Alguém sabia a hora, a fila, o portão.
-     리바스: 세상에. 그럼 누군가 그들이 거기 있다는 걸 알았던 거요. 시간도, 줄도, 게이트도.
+     리바스: 세상에. 그럼 누군가 내 가족이 거기 있다는 걸 알았던 거요. 시간도, 줄도, 게이트도.
 
 051. LUÍZA: Ou alguém sabia que o senhor tirou fotos daquele portão em dezembro.
      루이자: 아니면 대령님이 12월에 그 게이트 사진을 찍었다는 걸 누군가 알았거나요.
@@ -383,8 +383,8 @@
 119. BRANDÃO: Quinhentas pessoas dispersadas por uma cabo de vinte e dois anos, deitada numa cama de hospital. Em toda a minha carreira de farda, eu nunca vi isso.
      브랑당: 병원 침대에 누운 스물두 살 상병 하나가 500명을 돌려보냈군. 군복 입고 평생 이런 건 처음 보오.
 
-120. TOMÁS: E pela verdade, general. Só que a verdade só funciona quando quem diz é alguém de casa. Se fosse eu falando, um diplomata de Brasília, eles teriam jogado pedra no telão.
-     토마스: 그리고 진실 덕분이기도 하죠, 장군님. 다만 진실은 집안사람이 말할 때만 먹히죠. 브라질리아에서 온 외교관인 제가 말했으면 스크린에 돌을 던졌을 거예요.
+120. TOMÁS: E pela verdade, general. Mas a verdade só funciona quando quem diz é alguém de casa. Se fosse eu falando, um diplomata de Brasília, eles teriam jogado pedra no telão.
+     토마스: 그리고 진실 덕분이기도 해요, 장군님. 다만 진실은 집안사람이 말할 때만 먹히죠. 브라질리아에서 온 외교관인 제가 말했으면 스크린에 돌을 던졌을 거예요.
 
 121. RIVAS: Hermano. Eu vi tudo pela transmissão da internet. Posso falar com a sua cidade? Só um minuto.
      리바스: 형제여. 인터넷 중계로 다 봤소. 당신네 도시에 말을 해도 되겠소? 1분만.
@@ -414,7 +414,7 @@
      토마스: 루이자. 증거 없이는 안 돼요.
 
 130. LUÍZA: Eu sei. Por isso eu disse só pra você.
-     루이자: 알아요. 그래서 당신한테만 말한 거예요.
+     루이자: 알아요. 그래서 토마스한테만 말한 거예요.
 
 ### 마무리 (131~150) — 수술실에서 나온 총알
 

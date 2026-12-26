@@ -50,7 +50,7 @@
 010. TOMÁS: A doutora Persaud?
      토마스: 페르사우드 박사요?
 
-011. HELENA: Ela mesma, e com muita pressa. A Corte de Haia pode publicar a sentença do Essequibo a qualquer dia, e ela não quer ser pega de surpresa.
+011. HELENA: Ela mesma, e com muita pressa. A Corte de Haia pode publicar a sentença do Essequibo a qualquer momento, e ela não quer ser pega de surpresa.
      엘레나: 바로 그분이요, 그것도 아주 서두르고 있어요. 헤이그 재판소가 에세키보 판결을 언제든 낼 수 있는데, 허를 찔리고 싶지 않은 거죠.
 
 012. LUÍZA: Os guianenses diziam novembro. Já é janeiro.
@@ -220,7 +220,7 @@
      디투: 영국은 자기 땅이라 하고, 브라질은 우리 땅이라 하고, 그렇게 수십 년을 밀고 당겼죠. 시골 이웃끼리 울타리 싸움하듯이요.
 
 066. TOMÁS: Até que os dois aceitaram um juiz de fora. O rei da Itália, Vítor Emanuel III. E os dois prometeram cumprir o que ele decidisse.
-     토마스: 그러다 둘 다 외부 판사를 받아들였어요. 이탈리아 국왕, 비토리오 에마누엘레 3세. 그리고 둘 다 그가 뭘 결정하든 따르겠다고 약속했죠.
+     토마스: 그러다 둘 다 외부 판사를 받아들였어요. 이탈리아 국왕, 비토리오 에마누엘레 3세. 그리고 둘 다 국왕이 뭘 결정하든 따르겠다고 약속했죠.
 
 067. LUÍZA: E o Nabuco defendeu o Brasil.
      루이자: 그리고 나부쿠가 브라질을 변호했고요.
@@ -268,7 +268,7 @@
      토마스: 판결 전에 두 나라가 하는 약속으로요. 판결 후에 뭘 할지에 대한. 작은 거지만, 둘 다 서명한 걸로요.
 
 082. LUÍZA: Uma promessa sobre o depois, feita antes. Pra que ninguém saiba se ganhou ou perdeu na hora de prometer. É o único momento em que a chance é igual pros dois.
-     루이자: 다음에 관한 약속을 미리 하는 거네요. 약속할 땐 누가 이겼는지 졌는지 아무도 모르게. 확률이 양쪽에 똑같은 유일한 순간이죠.
+     루이자: '이후'에 관한 약속을 미리 하는 거네요. 약속할 땐 누가 이겼는지 졌는지 아무도 모르게. 확률이 양쪽에 똑같은 유일한 순간이죠.
 
 083. TOMÁS: Exato. Quem promete sem saber se vai ganhar promete com honestidade.
      토마스: 맞아요. 이길지 모르는 채로 약속하는 사람은 정직하게 약속하죠.
@@ -452,7 +452,7 @@
      토마스: 왜요?
 
 142. LUÍZA: Uma rádio de Caracas. Tá lendo um texto no ar, agora mesmo. O seu texto, Tomás.
-     루이자: 카라카스 라디오요. 지금 방송에서 글을 읽고 있어요. 당신 글이요, 토마스.
+     루이자: 카라카스 라디오요. 지금 방송에서 글을 읽고 있어요. 토마스가 쓴 글이요.
 
 143. TOMÁS: O quê?
      토마스: 뭐라고요?
